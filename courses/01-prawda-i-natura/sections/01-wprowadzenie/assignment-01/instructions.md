@@ -179,6 +179,42 @@ Fikcyjna karta opisuje sytuację, w której redaktor przekazał niezgodną z dok
 
 Napisz zdanie pierwotne i poprawione oraz krótkie wyjaśnienie, dlaczego korekta nie zmniejsza rzetelności przekazu. Prowadzący ocenia zgodność z faktami, logiczne ograniczenie wniosku i poszanowanie osób w granicach dotychczasowych kryteriów; nie zmienia wag i nie wymaga ujawnienia życia prywatnego. Karty są ćwiczeniem pomocniczym, nie dodatkowym komponentem oceny. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabela jest alternatywą tekstową. Oba źródła sprawdzono 27.12.2026 (EN, odsyłacze bez reprodukcji).
 
+## Pracownia IV – od faktów do uzasadnionej normy
+
+Esej o prawdzie może obejmować zarówno pytania dotyczące tego, co się stało, jak i pytania o to, co należałoby zrobić. W [OpenStax 8.1, The Fact-Value Distinction](https://openstax.org/books/introduction-philosophy/pages/8-1-the-fact-value-distinction) przedstawiono dyskusję filozoficzną o relacji między opisem a oceną moralną. Samo odnotowanie popularności określonej praktyki nie wystarcza do uzasadnienia jej słuszności. Również odwołanie do określonej normy wymaga wyjaśnienia, w jaki sposób zdaniem autora esej odnosi ją do ustalonych faktów. Rozróżnienie nie przesądza stanowiska w sporze o obiektywność wartości, nie oznacza również, że ludzkie działanie można rozpatrywać bez wiedzy o faktach.
+
+### Stacja A. Liczba, założenie i wniosek
+
+W fikcyjnym biuletynie grupy badawczej podano, że 18 z 24 autorów ankiety zgadza się z publikacją niezweryfikowanej informacji. Uczestnik rozpisuje argument, zanim zacznie oceniać jego konkluzję.
+
+| Typ zdania | Modelowy przykład | Pytanie kontrolne |
+|---|---|---|
+| Opisowe | 18 z 24 odpowiedzi było przychylnych publikacji. | Czy liczebność i pytanie są znane? |
+| Rachunkowe | 18/24 = 75%. | Czy mianownik odpowiada zebranym odpowiedziom? |
+| Normatywne | Redaktor powinien unikać wprowadzania odbiorców w błąd. | Jaką rację moralną podano? |
+| Wniosek praktyczny | Redaktor nie powinien powoływać się wyłącznie na wynik ankiety jako uzasadnienie prawdziwości wiadomości. | Czy wniosek wynika z racji? |
+
+Liczba 75% opisuje odpowiedzi, nie prawdziwość wiadomości. W dodatkowym wariancie rozesłano 40 zaproszeń do ankiety, ale odpowiedziały 24 osoby. Nie należy utożsamiać proporcji wśród odpowiedzi z opinią całej grupy, ponieważ stanowiska pozostałych 16 osób nie są znane. Nie świadczy sama w sobie również o tym, że publikacja jest właściwa albo niewłaściwa. Autor eseju może przywołać [KKK 2468–2469](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.index.html) jako źródło opisujące cnotę prawdomówności i odpowiedzialność w relacjach. Powinien następnie otwarcie pokazać, jak wykorzystuje ten argument w ocenie hipotetycznej decyzji. Uczestnik nie musi przyjmować stanowiska jako osobistego wyznania, lecz powinien poprawnie opisać treść nauczania katolickiego.
+
+### Stacja B. Sześć przypadków redakcyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| EE19 | Wiele osób uważa pewien opis za prawdziwy. Autor uznaje to za dowód. | Odróżnić popularność przekonania od dowodów dotyczących przedmiotu twierdzenia. |
+| EE20 | Opis zachowania przedstawiono bez zaznaczenia, że następne zdanie jest oceną moralną. | Wydzielić przesłankę normatywną i uzasadnić jej zastosowanie. |
+| EE21 | Z deklarowanego celu organizacji wyprowadzono wniosek, że zawsze działa prawidłowo. | Oddzielić deklarację od sprawdzalnych działań. |
+| EE22 | Prawdziwy fakt podano bez okoliczności istotnych dla zrozumienia. | Ustalić, czy pominięcie zmieniło sens przekazu; chronić prywatność. |
+| EE23 | Esej odwołuje się do normy katolickiej, ale nie wskazuje, jak wiąże ją z przypadkiem. | Wyjaśnić związek normy z argumentem i jego ograniczeniem. |
+| EE24 | Autor poprawia cudzy błąd, lecz własną hipotezę przedstawia jako fakt. | Zaznaczyć status własnego wniosku i umożliwić jego sprawdzenie. |
+
+### Stacja C. Przygotowanie krótkiego kontrargumentu
+
+W modelowym sporze osoba A twierdzi, że wystarczy powtórzyć krążącą informację, o ile nie jest się jej pierwszym autorem. Osoba B wskazuje, że przekazanie niepotwierdzonego zdania może wpływać na decyzje odbiorców. Zbuduj dla A możliwie rzeczowy kontrargument, np. że nie zawsze da się sprawdzić każdą wiadomość przed rozmową. Następnie zaproponuj odpowiedź, która odróżnia niepewność deklarowaną od twierdzenia przedstawianego bez zastrzeżeń. Nie rozstrzygaj intencji hipotetycznych osób. Wniosek może wskazywać potrzebę zachowania ostrożności, jawnego oznaczenia źródła i skorygowania przekazu, jeśli ujawni się błąd. W eseju uwzględnij także, że ochrona prywatności nie oznacza obowiązku zatajenia zagrożenia.
+
+### Stacja D. Samoocena z użyciem źródeł
+
+Przed oddaniem zaznacz w swoim tekście jednym sposobem przesłanki opisowe, innym normatywne, a osobno wnioski. Sprawdź, czy podano identyfikowalny odsyłacz przy każdym istotnym powołaniu się na dokument, a parafrazy nie oznaczono jako cytatu. W wersji dostępnej możesz stosować litery O, N, W zamiast kolorów. Usuń oznaczenia przed oddaniem, jeżeli prowadzący tego wymaga, zachowując jasną strukturę argumentacji. To niewiążąca karta pomocnicza w ramach dotychczasowych kryteriów; nie zmienia objętości pracy, terminów lub punktacji. Oba źródła odczytano 27.12.2026, EN; linki bez reprodukcji. Wcześniejszy H5P pozostaje powiązany z warsztatem, a powyższe karty są jego rozszerzeniem.
+
 ## Uzgodnienia dla prowadzącego (przed publikacją)
 
 | Pole | Rozbieżność lub status | Wymagane uzgodnienie |
