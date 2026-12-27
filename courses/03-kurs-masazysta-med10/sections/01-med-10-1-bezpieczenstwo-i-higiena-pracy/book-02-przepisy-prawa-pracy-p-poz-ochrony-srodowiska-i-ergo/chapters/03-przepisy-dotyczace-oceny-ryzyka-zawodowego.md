@@ -122,6 +122,38 @@ Trzy fikcyjne arkusze oznaczono W1, W2 i W3. W1 opisuje jedno stanowisko, W2 dod
 
 W 40 kartach fikcyjnych 32 mają datę dokonania oceny, 29 wskazują osoby dokonujące oceny, a 26 mają oba zapisy. Oba pola: 26/40 = 65%; przynajmniej jedno: 35/40 = 87,5%. Pięć nie ma żadnego. Tylko datę ma sześć, tylko osoby trzy. Prowadzący prosi o sprawdzenie sumy 26 + 6 + 3 + 5 = 40. Wynik ilościowy opisuje wyłącznie zestaw pól; nie świadczy o jakości oceny ani o poziomie realnego zagrożenia. Punkty: po dwa za karty RZ13–18, cztery za obliczenia i dwa za prawidłowe rozróżnienie dat. Uczestnik ma uzasadnić odpowiedź własnymi słowami.
 
+## 9. Organizacja pracy jako element oceny ryzyka
+
+[EU-OSHA][5] omawia psychospołeczne czynniki ryzyka wynikające z organizacji pracy i warunków społecznych, m.in. niejasnych wymagań, nadmiernego obciążenia i niedostatecznie zorganizowanego wsparcia. Nie należy traktować ich wyłącznie jako osobistych cech pracownika. W gabinecie masażu modelowe zadanie może obejmować nie tylko realizację usługi, ale także przygotowanie stanowiska, dokumentowanie, przekaz informacji i czynności organizacyjne. Jeżeli w planie uwzględniono wyłącznie czas głównego zadania, pozostałe czynności mogą pozostać niewidoczne. Nie wnioskujemy jednak o konkretnym poziomie ryzyka z liczby wizyt ani nie projektujemy grafiku dla rzeczywistej placówki.
+
+[Państwowa Inspekcja Pracy][2] wskazuje, że ocena powinna uwzględniać rzeczywiste warunki, w tym zmianę organizacji pracy. Udział pracowników może pomagać rozpoznać problemy, których nie widać w formalnym opisie stanowiska. W praktyce znaczenie ma możliwość bezpiecznego zgłaszania trudności i rozpatrzenia ich przez właściwą rolę bez automatycznego przypisywania winy. W ramach kursu nie przeprowadzamy ankiet z danymi osobowymi ani nie oceniamy stanu psychicznego uczestników.
+
+### Stacja J. Kalendarz fikcyjnych zadań
+
+Prowadzący przekazuje modelowy plan dnia z trzema rodzajami zapisów: zadanie główne, prace pomocnicze oraz zadania administracyjne. W jednej wersji przewidziano potwierdzony czas każdej kategorii, druga wymienia wyłącznie zadania główne. Uczestnik porównuje zakresy, wskazuje nieujęte czynności i zapisuje pytania do właściwej oceny. Nie ustala bezpiecznej liczby usług ani długości przerwy dla realnej osoby. Ocena dokumentu dotyczy widoczności rzeczywistych obowiązków, a nie skuteczności pracy.
+
+| Obszar | Pytanie do fikcyjnego opisu |
+|---|---|
+| Obciążenie zadaniami | Czy opis uwzględnia wszystkie rodzaje czynności? |
+| Odpowiedzialność | Czy zadania i granice roli są jasne? |
+| Wsparcie | Czy znany jest bezpieczny kanał zgłoszenia problemu? |
+| Zmiana | Czy opis odzwierciedla aktualną organizację pracy? |
+
+### Stacja K. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| RZ19 | W planie czasu pracy pominięto zadania przygotowawcze. | Wskazać niepełny opis czynności, nie określać poziomu ryzyka z samego grafiku. |
+| RZ20 | Pracownik ma sprzeczne polecenia, brak odpowiedzialnej roli. | Zgłosić problem organizacyjny i potrzebę wyjaśnienia. |
+| RZ21 | Trudność zamieniono na ocenę charakteru pracownika. | Rozdzielić warunki pracy od przypisywania cech osobistych. |
+| RZ22 | Zgłoszenie wiąże się z obawą przed utratą prywatności. | Zachować właściwy poufny kanał i nie ujawniać danych w kursie. |
+| RZ23 | Wprowadzono nową organizację pracy, zachowano starszy wynik oceny bez przeglądu. | Wskazać potrzebę właściwego przeglądu. |
+| RZ24 | Spadek liczby zgłoszeń uznano za dowód zniknięcia ryzyka. | Rozpoznać inne możliwe przyczyny zmiany liczby zgłoszeń; wymaga ona oceny. |
+
+### Stacja L. Dwa mianowniki
+
+W 30 fikcyjnych kartach 24 ujmują prace pomocnicze, 22 mają określoną rolę kontaktową, 18 obydwa pola. Kompletność obu: 60%. Co najmniej jedno: 28/30 ≈ 93,3%, dwie nie mają żadnego. Uczestnik podaje mianownik każdej wartości; nie określa rzeczywistego stresu, ryzyka ani zdolności zawodowej. Po dwa punkty za RZ19–24 i cztery za obliczenia oraz wskazanie ograniczeń. H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
+
 ## Źródła
 
 1. Kodeks pracy. [Tekst jednolity ogłoszony 1.09.2026, Dz.U. 2026 poz. 1245, art. 226](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text/I/D20261245.pdf#page=82), PL.
@@ -134,5 +166,8 @@ W 40 kartach fikcyjnych 32 mają datę dokonania oceny, 29 wskazują osoby dokon
 
 [3]: https://oira.osha.europa.eu/en/how-carry-out-risk-assessment
 [4]: https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/srodki-ochrony-indywidualnej/
+
+5. EU-OSHA. [Psychosocial issues][5], EN.
+[5]: https://oshwiki.osha.europa.eu/en/themes/psychosocial-issues
 
 Sprawdzono 27.12.2026. Odsyłacze bez reprodukcji materiałów źródłowych. Usunięto szablon nieadekwatnych technik masażu z podrozdziału dotyczącego przepisów. Dalsze pogłębienie, niezależna weryfikacja prawna, BHP i Moodle pozostają otwarte.
