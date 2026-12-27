@@ -1,55 +1,33 @@
 # 6.6.4. Układanie kamieni
 
-*Rozdział szczegółowy (podrozdział) tematu 6.6 — Masaż gorącymi kamieniami bazaltowymi*
+> Materiał dydaktyczny do recenzji BHP i klinicznej, bez nadawania kwalifikacji MED.10. Wszystkie karty są fikcyjne. Nie stosujemy gorących ani zimnych kamieni na osobach, nie ogrzewamy urządzeń, nie wykonujemy pomiarów na ciele i nie przeprowadzamy zabiegów.
 
-## Dlaczego to ważne
+## Istota i granice praktyki
 
-Hot stone massage: kamienie bazaltowe ogrzewane do 50-65°C (maks. termostat!); test temperatury NA WEWNĘTRZNEJ stronie przedramienia masażysty PRZED aplikacją. Przeciwwskazania: neuropatia cukrzycowa i inne zaburzenia czucia (oparzenie bez bólu!), choroby naczyń obwodowych, ciąża (okolica brzucha/dołu lędźwiowego), dzieci. Kamienie zimne— kontrastowo, krótko, ostrożnie u astmatyków.
+Układanie elementów jest zagadnieniem przestrzennym, ale rysunek nie określa bezpiecznego kontaktu cieplnego. Nie przygotowujemy mapy aplikacji na ciało. Na planie stanowiska rozpoznajemy wyłącznie strefy organizacyjne, drogi dostępu i zasady postępowania z wyposażeniem bez kontaktu.
 
-## Istota zagadnienia — ujęcie systematyczne
+## Pracownia dokumentacyjna
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Odczytaj sześć kart i dla każdej zapisz źródło informacji, rozpoznaną lukę lub sprzeczność i właściwy kierunek działania bez wykonywania zabiegu. Wpisy dotyczą fikcyjnego stanowiska. Rozstrzygnięcie rzeczywistej sprawy należy do właściwych osób.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| T4.1 | Schemat organizacji przedstawiono jako instrukcję ułożenia na ciele. | Wyraźnie oddzielić oba cele. |
+| T4.2 | W planie pozostawiono element na drodze przejścia. | Zgłosić przeszkodę organizacyjną. |
+| T4.3 | Użyto ilustracji bez legendy. | Uzupełnić tekstowy opis. |
+| T4.4 | Z góry założono, że osłona eliminuje ryzyko. | Nie składać gwarancji. |
+| T4.5 | Zmiana planu nie została przekazana zespołowi. | Potwierdzić aktualną wersję. |
+| T4.6 | Osoba nie wyraża zgody. | Nie prowadzić czynności. |
 
-## Metodyka postępowania — krok po kroku
+## Samoocena
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+Po dwa punkty za rozpoznanie luki oraz uzasadnione rozwiązanie każdej karty. Wynik nie jest kwalifikacją do masażu ani dopuszczeniem sprzętu do użycia. Błędy narażające osoby wymagają poprawy niezależnie od punktacji. Niezależna recenzja i pilotaż Moodle pozostają otwarte.
 
-## Scenariusz sytuacyjny (studium przypadku)
+## Źródła
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+- [NHS: Burns and scalds](https://www.nhs.uk/conditions/Burns-and-scalds/)
+- [PIP: Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego)
 
-## Najczęstsze błędy początkujących
-
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
-
-## Pytania utrwalające
-
-1. Omów mechanizmy leżące u podstaw: Układanie kamieni. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
-
-## Słowniczek minimalny
-
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
-
----
-
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+Odsyłacze zweryfikowano 27.12.2026; bez reprodukcji materiałów źródłowych.
 
 <!-- subch-v2 -->

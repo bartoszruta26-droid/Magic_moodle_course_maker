@@ -1,61 +1,34 @@
 # 6.6.6. Przeciwwskazania: neuropatia, cukrzyca, choroby naczyń, ciąża, choroby skóry
 
-*Rozdział szczegółowy (podrozdział) tematu 6.6 — Masaż gorącymi kamieniami bazaltowymi*
+> Materiał dydaktyczny do recenzji BHP i klinicznej, bez nadawania kwalifikacji MED.10. Wszystkie karty są fikcyjne. Nie stosujemy gorących ani zimnych kamieni na osobach, nie ogrzewamy urządzeń, nie wykonujemy pomiarów na ciele i nie przeprowadzamy zabiegów.
 
-## Dlaczego to ważne
+## Istota i granice praktyki
 
-Uszkodzenia nerwów obwodowych (parkinsonizm, stwardnienie rozsiane, porażenie pp.) wymagają indywidualnej kwalifikacji lekarskiej. Masaż: normalizuje napięcie mięśni (spastyczność — techniki wolne, hamujące; wiotkie — pobudzające, oklepywanie), poprawia trofikę tkanek unaczynionych zniesionymi nerwami, wspiera propriocepcję. UWAGA: przy zaburzeniach czucia klient nie zgłosi bólu — siła nacisku musi być asekuracyjnie niska.
+Zaburzenia czucia, cukrzyca z powikłaniami, choroby naczyniowe i zmiany skórne wymagają właściwej oceny, a ograniczenie nacisku nie eliminuje ryzyka termicznego. Parkinsonizm i stwardnienie rozsiane nie są po prostu uszkodzeniami nerwów obwodowych. W ciąży ryzyko ucisku dużych naczyń dotyczy dłuższego leżenia na plecach, nie na brzuchu (NHS, informacja o aktywności, nie protokół masażu). Nie przedstawiamy instrukcji zabiegu w ciąży ani połogu.
 
-Ciąża — fizjologia: progesteron (relaksacja więzadeł, refluks), estrogen (obrzęki, żyły), relaksyna (stawy krzyżowo-biodrowe), a po 16.–20. tygodniu macica uciska żyłę główną dolną w leżeniu przodem (zespół żyły głównej dolnej: nudności, spadek ciśnienia). Pozycje: leżenie boczne (preferowanie lewej strony) z poduszkami, półsiedząca, klękorębna lub siedząca oparta — bez leżenia przodem po 16.–20. tygodniu. Techniki: delikatny drenaż nóg (obrzęki fizjologiczne), rozluźnienie lędźwi, pośladków i grzbietu (ból kręgosłupa dotyczy 50–70% ciężarnych), oddech przeponowy, relaksacja. Przeciwwskazania: nadciśnienie indukowane ciążą/stan przedrzucawkowy (STOP!), krwawienie, pęknięte błony płodowe, łożysko przodujące, ciąża wysokiego ryzyka bez zgody lekarza; tradycyjnie unika się silnej stymulacji wybranych punktów akupresury (SP6, LI4) i technik „indukujących” — dowody są ograniczone, ostrożność etyczna pozostaje. Połóg: 6 tygodni regeneracji (involucja macicy, lochia), diastasis recti (test >2 cm nad pępkiem — program specjalistyczny), blizna po cesarskim cięciu lub kroczu (masaż po pełnym zagojeniu — adhezje), nabrzmienie piersi (DELICATNY drenaż, nigdy agresywny!), baby blues versus depresja poporodowa (skala EPDS → lekarz), anemia i zmęczenie — masaż krótki, wspierający, możliwy w domu.
+## Pracownia dokumentacyjna
 
-## Rozwinięcie zagadnienia
+Odczytaj sześć kart i dla każdej zapisz źródło informacji, rozpoznaną lukę lub sprzeczność i właściwy kierunek działania bez wykonywania zabiegu. Wpisy dotyczą fikcyjnego stanowiska. Rozstrzygnięcie rzeczywistej sprawy należy do właściwych osób.
 
-Ciąża — fizjologia: progesteron (relaksacja więzadeł, refluks), estrogen (obrzęki, żyły), relaksyna (stawy krzyżowo-biodrowe), a po 16.–20. tygodniu macica uciska żyłę główną dolną w leżeniu przodem (zespół żyły głównej dolnej: nudności, spadek ciśnienia). Pozycje: leżenie boczne (preferowanie lewej strony) z poduszkami, półsiedząca, klękorębna lub siedząca oparta — bez leżenia przodem po 16.–20. tygodniu. Techniki: delikatny drenaż nóg (obrzęki fizjologiczne), rozluźnienie lędźwi, pośladków i grzbietu (ból kręgosłupa dotyczy 50–70% ciężarnych), oddech przeponowy, relaksacja. Przeciwwskazania: nadciśnienie indukowane ciążą/stan przedrzucawkowy (STOP!), krwawienie, pęknięte błony płodowe, łożysko przodujące, ciąża wysokiego ryzyka bez zgody lekarza; tradycyjnie unika się silnej stymulacji wybranych punktów akupresury (SP6, LI4) i technik „indukujących” — dowody są ograniczone, ostrożność etyczna pozostaje. Połóg: 6 tygodni regeneracji (involucja macicy, lochia), diastasis recti (test >2 cm nad pępkiem — program specjalistyczny), blizna po cesarskim cięciu lub kroczu (masaż po pełnym zagojeniu — adhezje), nabrzmienie piersi (DELICATNY drenaż, nigdy agresywny!), baby blues versus depresja poporodowa (skala EPDS → lekarz), anemia i zmęczenie — masaż krótki, wspierający, możliwy w domu.
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| T6.1 | Nieustalona wrażliwość cieplna. | Odstąpić; nie wykonywać prób czucia. |
+| T6.2 | Cukrzycę uznano za zawsze identyczne ryzyko. | Nie generalizować; właściwa ocena. |
+| T6.3 | W notatce leczenie naczyniowe bez szczegółów. | Nie kwalifikować na podstawie fragmentu. |
+| T6.4 | Ciąża i prośba o gorące kamienie. | Nie dobierać temperatury ani pozycji; właściwa konsultacja. |
+| T6.5 | Otwarta zmiana skóry. | Nie wykonywać czynności; właściwa pomoc. |
+| T6.6 | Nagła duszność w modelu. | W rzeczywistości pomoc alarmowa ma pierwszeństwo. |
 
-## Istota zagadnienia — ujęcie systematyczne
+## Samoocena
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Po dwa punkty za rozpoznanie luki oraz uzasadnione rozwiązanie każdej karty. Wynik nie jest kwalifikacją do masażu ani dopuszczeniem sprzętu do użycia. Błędy narażające osoby wymagają poprawy niezależnie od punktacji. Niezależna recenzja i pilotaż Moodle pozostają otwarte.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+## Źródła
 
-## Metodyka postępowania — krok po kroku
+- [ADA: Foot Complications](https://diabetes.org/about-diabetes/complications/foot-complications)
+- [NHS: Exercising in pregnancy](https://www.nhs.uk/best-start-in-life/pregnancy/exercising-in-pregnancy/)
+- [Pacjent.gov.pl: Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy)
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
-
-## Scenariusz sytuacyjny (studium przypadku)
-
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
-
-## Najczęstsze błędy początkujących
-
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
-
-## Pytania utrwalające
-
-1. Omów mechanizmy leżące u podstaw: Przeciwwskazania: neuropatia, cukrzyca, choroby naczyń, ciąża, choroby skóry. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
-
-## Słowniczek minimalny
-
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
-
----
-
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+Odsyłacze zweryfikowano 27.12.2026; bez reprodukcji materiałów źródłowych.
 
 <!-- subch-v2 -->

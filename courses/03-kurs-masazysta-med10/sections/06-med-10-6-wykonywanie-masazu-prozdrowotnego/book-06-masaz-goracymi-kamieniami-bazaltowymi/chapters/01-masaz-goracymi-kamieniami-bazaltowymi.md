@@ -1,112 +1,59 @@
 # 6.6. Masaż gorącymi kamieniami bazaltowymi
 
+> Materiał dydaktyczny do recenzji BHP i klinicznej, bez nadawania kwalifikacji MED.10. Wszystkie karty są fikcyjne. Nie stosujemy gorących ani zimnych kamieni na osobach, nie ogrzewamy urządzeń, nie wykonujemy pomiarów na ciele i nie przeprowadzamy zabiegów.
+
 ## Wprowadzenie
 
-Moduł obejmuje masaż prozdrowotny: masaż relaksacyjny, kosmetyczny twarzy, głowy, stóp i dłoni, bańką chińską oraz działania edukacyjne i popularyzację zachowań prozdrowotnych.
+Bezpieczeństwo termiczne jest nadrzędne wobec planowanego zabiegu. W szczególności nie istnieje jedna nastawa, która potwierdza bezpieczeństwo dla każdej osoby. Usunięto z materiału powtarzające się szablony z uniwersalnym zakresem ogrzewania, próbami na przedramieniu wykonującego, domyślną zmianą techniki, uniwersalnym czasem i uproszczonymi zaleceniami dla kobiet w ciąży. Wcześniejsza wersja pozostaje w historii Git do porównania w audycie. Nowy materiał jest ćwiczeniem dokumentacyjnym, nie instrukcją zabiegu. Przed użytkiem dydaktycznym wymaga recenzji merytorycznej i prawnej. MEN wskazuje, że kwalifikacji MED.10 technika masażysty nie uzyskuje się poprzez KKZ; ukończenie tego materiału nie zastępuje państwowych wymagań.
 
-Temat „6.6. Masaż gorącymi kamieniami bazaltowymi” realizuje 10 zagadnień szczegółowych ze spisu treści kursu. Opanowanie ich jest warunkiem zaliczenia modułu i niezbędnym przygotowaniem do części praktycznej egzaminu potwierdzającego kwalifikację MED.10.
+## Zakres tematu i odrębne podrozdziały
 
-## Cele szczegółowe — po tym temacie uczestnik potrafi:
+- [6.6.1. Bezpieczeństwo termiczne ](02-bezpieczenstwo-termiczne.md)
+- [6.6.2. Przygotowanie kamieni ](03-przygotowanie-kamieni.md)
+- [6.6.3. Test temperatury ](04-test-temperatury.md)
+- [6.6.4. Układanie kamieni ](05-ukladanie-kamieni.md)
+- [6.6.5. Techniki głaskania i rozcierania ](06-techniki-glaskania-i-rozcierania.md)
+- [6.6.6. Przeciwwskazania: neuropatia, cukrzyca, choroby naczyń, ciąża, choroby skóry ](07-przeciwwskazania-neuropatia-cukrzyca-choroby-naczyn-.md)
+- [6.6.7. Ryzyko oparzenia ](08-ryzyko-oparzenia.md)
+- [6.6.8. Higiena kamieni ](09-higiena-kamieni.md)
+- [6.6.9. Czas zabiegu ](10-czas-zabiegu.md)
+- [6.6.10. Dokumentacja i zgoda ](11-dokumentacja-i-zgoda.md)
 
-- Rozpoznajesz strukturę, mechanizm i kolejność czynności opisanych w tym zagadnieniu — **6.6.1 6.6.1. Bezpieczeństwo termiczne**.
-- Omawiasz przebieg postępowania krok po kroku, wskazując etapy kluczowe dla bezpieczeństwa klienta — **6.6.2 6.6.2. Przygotowanie kamieni**.
-- Wykonujesz ćwiczenie praktyczne w warunkach szkolnych, przestrzegając zasad higieny i ergonomii — **6.6.3 6.6.3. Test temperatury**.
-- Analizujesz przykłady z literatury zawodowej i omawiasz wnioski na forum grupy — **6.6.4 6.6.4. Układanie kamieni**.
-- Stosujesz zdobytą wiedzę w planowaniu działania, uwzględniając przeciwwskazania i granice kompetencji — **6.6.5 6.6.5. Techniki głaskania i rozcierania**.
-- Oceniasz jakość własnego wykonania według check-listy i formułujesz plan doskonalenia — **6.6.6 6.6.6. Przeciwwskazania: neuropatia, cukrzyca, choroby naczyń, ciąża, choroby skóry**.
-- Rozpoznajesz strukturę, mechanizm i kolejność czynności opisanych w tym zagadnieniu — **6.6.7 6.6.7. Ryzyko oparzenia**.
-- Omawiasz przebieg postępowania krok po kroku, wskazując etapy kluczowe dla bezpieczeństwa klienta — **6.6.8 6.6.8. Higiena kamieni**.
-- Wykonujesz ćwiczenie praktyczne w warunkach szkolnych, przestrzegając zasad higieny i ergonomii — **6.6.9 6.6.9. Czas zabiegu**.
-- Analizujesz przykłady z literatury zawodowej i omawiasz wnioski na forum grupy — **6.6.10 6.6.10. Dokumentacja i zgoda**.
+| Obszar | Co można sprawdzić w modelu | Czego nie rozstrzyga |
+|---|---|---|
+| Sprzęt | Identyfikator i właściwa instrukcja | Bezpieczeństwo rzeczywistego kontaktu |
+| Osoba | Zgłoszenie i zakres zgody | Rozpoznanie lub indywidualna kwalifikacja |
+| Higiena | Status i odpowiedzialność | Skuteczność niezweryfikowanej procedury |
+| Czas | Plan, zdarzenie i zapis | Bezpieczny czas ekspozycji |
 
-## Zagadnienia szczegółowe
+## Pracownia zbiorcza
 
-### 6.6.1. Bezpieczeństwo termiczne
+We wszystkich 60 kartach należy odróżniać informację, brak, decyzję o odstąpieniu i właściwe przekazanie. W przykładowym rejestrze papierowym 15 spośród 20 kart ma identyfikator urządzenia, 12 datę kontroli, a 10 oba pola. Udziały: 75%, 60%, 50%; co najmniej jedno pole 17/20 (85%); trzy karty bez żadnego. To ocena kompletności dokumentów, nie bezpiecznej temperatury.
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+~~~mermaid
+flowchart TD
+ A[Planowane działanie] --> B[Właściwe informacje i zgoda]
+ B --> C{Brak danych lub zagrożenie?}
+ C -->|Tak| D[Odstąp i przekaż właściwej osobie]
+ C -->|Nie| E[Weryfikacja przez właściwe osoby]
+ E --> F[Udokumentuj ustalony status]
+~~~
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+Alternatywa: najpierw sprawdzić dostępność informacji i zakres zgody. Niejasność lub zagrożenie wymaga odstąpienia i właściwego przekazania. W rzeczywistym zagrożeniu życia lub zdrowia 112/999.
 
-### 6.6.2. Przygotowanie kamieni
+[H5P — mapa bezpieczeństwa termicznego](../h5p/6_6_mapa_bezpieczenstwa_termicznego.h5p): autorska klikana infografika, czteroklatkowa animacja GIF bez zapętlenia, trzy zadania z decyzją. Tekstowa alternatywa: powyższa tabela i karty w podrozdziałach. Pakiet wymaga bibliotek z manifestu; renderowanie i import do Moodle nieprzetestowane.
 
-Hot stone massage: kamienie bazaltowe ogrzewane do 50-65°C (maks. termostat!); test temperatury NA WEWNĘTRZNEJ stronie przedramienia masażysty PRZED aplikacją. Przeciwwskazania: neuropatia cukrzycowa i inne zaburzenia czucia (oparzenie bez bólu!), choroby naczyń obwodowych, ciąża (okolica brzucha/dołu lędźwiowego), dzieci. Kamienie zimne— kontrastowo, krótko, ostrożnie u astmatyków.
+## Źródła
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+- [NHS: Burns and scalds](https://www.nhs.uk/conditions/Burns-and-scalds/)
+- [ADA: Foot Complications](https://diabetes.org/about-diabetes/complications/foot-complications)
+- [CDC: Environmental Infection Control](https://www.cdc.gov/infection-control/hcp/environmental-control/summary-recommendations.html)
+- [NHS: Exercising in pregnancy](https://www.nhs.uk/best-start-in-life/pregnancy/exercising-in-pregnancy/)
+- [RPP: Prawo do zgody](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych)
+- [Pacjent.gov.pl: Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy)
+- [MEN: Technik masażysta](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14)
+- [PIP: Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego)
 
-### 6.6.3. Test temperatury
+Odsyłacze zweryfikowano 27.12.2026. Potrzebna dalsza rozbudowa wszystkich tematów do celu objętości i niezależna recenzja.
 
-Uszkodzenia nerwów obwodowych (parkinsonizm, stwardnienie rozsiane, porażenie pp.) wymagają indywidualnej kwalifikacji lekarskiej. Masaż: normalizuje napięcie mięśni (spastyczność — techniki wolne, hamujące; wiotkie — pobudzające, oklepywanie), poprawia trofikę tkanek unaczynionych zniesionymi nerwami, wspiera propriocepcję. UWAGA: przy zaburzeniach czucia klient nie zgłosi bólu — siła nacisku musi być asekuracyjnie niska.
-
-Pierwsza pomoc urazowa: krwotok — ucisk bezpośredni, w razie potrzeby opaska uciskowa, uniesienie kończyny; rana — płukanie solą fizjologiczną, jałowy opatrunek, nie usuwać ciał wbitych; złamanie lub podejrzenie urazu — immobilizacja w zastanej pozycji (szyny, temblaki, poduszki), chłodzenie przez tkaninę 10–20 min, ewakuacja lub PRM zależnie od ciężkości; oparzenie — chłodzić letnią bieżącą wodą min. 20 min, nie nakładać tłuszczów, luźny jałowy opatrunek; zmiażdżenie — ryzyko zespołu zmiażdżenia, pilna pomoc. Zasada ogólna: nie prostuj, nie badaj „na siłę”, nie podawaj leków.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 6.6.4. Układanie kamieni
-
-Hot stone massage: kamienie bazaltowe ogrzewane do 50-65°C (maks. termostat!); test temperatury NA WEWNĘTRZNEJ stronie przedramienia masażysty PRZED aplikacją. Przeciwwskazania: neuropatia cukrzycowa i inne zaburzenia czucia (oparzenie bez bólu!), choroby naczyń obwodowych, ciąża (okolica brzucha/dołu lędźwiowego), dzieci. Kamienie zimne— kontrastowo, krótko, ostrożnie u astmatyków.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 6.6.5. Techniki głaskania i rozcierania
-
-Uszkodzenia nerwów obwodowych (parkinsonizm, stwardnienie rozsiane, porażenie pp.) wymagają indywidualnej kwalifikacji lekarskiej. Masaż: normalizuje napięcie mięśni (spastyczność — techniki wolne, hamujące; wiotkie — pobudzające, oklepywanie), poprawia trofikę tkanek unaczynionych zniesionymi nerwami, wspiera propriocepcję. UWAGA: przy zaburzeniach czucia klient nie zgłosi bólu — siła nacisku musi być asekuracyjnie niska.
-
-Pierwsza pomoc urazowa: krwotok — ucisk bezpośredni, w razie potrzeby opaska uciskowa, uniesienie kończyny; rana — płukanie solą fizjologiczną, jałowy opatrunek, nie usuwać ciał wbitych; złamanie lub podejrzenie urazu — immobilizacja w zastanej pozycji (szyny, temblaki, poduszki), chłodzenie przez tkaninę 10–20 min, ewakuacja lub PRM zależnie od ciężkości; oparzenie — chłodzić letnią bieżącą wodą min. 20 min, nie nakładać tłuszczów, luźny jałowy opatrunek; zmiażdżenie — ryzyko zespołu zmiażdżenia, pilna pomoc. Zasada ogólna: nie prostuj, nie badaj „na siłę”, nie podawaj leków.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 6.6.6. Przeciwwskazania: neuropatia, cukrzyca, choroby naczyń, ciąża, choroby skóry
-
-Uszkodzenia nerwów obwodowych (parkinsonizm, stwardnienie rozsiane, porażenie pp.) wymagają indywidualnej kwalifikacji lekarskiej. Masaż: normalizuje napięcie mięśni (spastyczność — techniki wolne, hamujące; wiotkie — pobudzające, oklepywanie), poprawia trofikę tkanek unaczynionych zniesionymi nerwami, wspiera propriocepcję. UWAGA: przy zaburzeniach czucia klient nie zgłosi bólu — siła nacisku musi być asekuracyjnie niska.
-
-Ciąża — fizjologia: progesteron (relaksacja więzadeł, refluks), estrogen (obrzęki, żyły), relaksyna (stawy krzyżowo-biodrowe), a po 16.–20. tygodniu macica uciska żyłę główną dolną w leżeniu przodem (zespół żyły głównej dolnej: nudności, spadek ciśnienia). Pozycje: leżenie boczne (preferowanie lewej strony) z poduszkami, półsiedząca, klękorębna lub siedząca oparta — bez leżenia przodem po 16.–20. tygodniu. Techniki: delikatny drenaż nóg (obrzęki fizjologiczne), rozluźnienie lędźwi, pośladków i grzbietu (ból kręgosłupa dotyczy 50–70% ciężarnych), oddech przeponowy, relaksacja. Przeciwwskazania: nadciśnienie indukowane ciążą/stan przedrzucawkowy (STOP!), krwawienie, pęknięte błony płodowe, łożysko przodujące, ciąża wysokiego ryzyka bez zgody lekarza; tradycyjnie unika się silnej stymulacji wybranych punktów akupresury (SP6, LI4) i technik „indukujących” — dowody są ograniczone, ostrożność etyczna pozostaje. Połóg: 6 tygodni regeneracji (involucja macicy, lochia), diastasis recti (test >2 cm nad pępkiem — program specjalistyczny), blizna po cesarskim cięciu lub kroczu (masaż po pełnym zagojeniu — adhezje), nabrzmienie piersi (DELICATNY drenaż, nigdy agresywny!), baby blues versus depresja poporodowa (skala EPDS → lekarz), anemia i zmęczenie — masaż krótki, wspierający, możliwy w domu.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 6.6.7. Ryzyko oparzenia
-
-Pierwsza pomoc urazowa: krwotok — ucisk bezpośredni, w razie potrzeby opaska uciskowa, uniesienie kończyny; rana — płukanie solą fizjologiczną, jałowy opatrunek, nie usuwać ciał wbitych; złamanie lub podejrzenie urazu — immobilizacja w zastanej pozycji (szyny, temblaki, poduszki), chłodzenie przez tkaninę 10–20 min, ewakuacja lub PRM zależnie od ciężkości; oparzenie — chłodzić letnią bieżącą wodą min. 20 min, nie nakładać tłuszczów, luźny jałowy opatrunek; zmiażdżenie — ryzyko zespołu zmiażdżenia, pilna pomoc. Zasada ogólna: nie prostuj, nie badaj „na siłę”, nie podawaj leków.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 6.6.8. Higiena kamieni
-
-Hot stone massage: kamienie bazaltowe ogrzewane do 50-65°C (maks. termostat!); test temperatury NA WEWNĘTRZNEJ stronie przedramienia masażysty PRZED aplikacją. Przeciwwskazania: neuropatia cukrzycowa i inne zaburzenia czucia (oparzenie bez bólu!), choroby naczyń obwodowych, ciąża (okolica brzucha/dołu lędźwiowego), dzieci. Kamienie zimne— kontrastowo, krótko, ostrożnie u astmatyków.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 6.6.9. Czas zabiegu
-
-Czas trwania zabiegu masażu: jednostka: głaskanie 2–3 powtórzenia, region 5–10 min, kończyna 10–15, grzbiet 15–20, masaż pełny klasyczny 45–60 min; relaksacyjny 30–60; biurowy 10–20; sportowy predyspozycyjny 10–20, regeneracyjny 20–40; drenaż segmentu 20–45; Shantala 10–20; kamienie 45–75. Zasady: pierwszy zabieg krótszy (reakcja nieznana), senior/dziecko/chory 20–35 min, serie 10–15 zabiegów z przerwami i oceną efektu. Niedocenianie czasu = ryzyko: przegrzanie tkanki, przeciążenie krążenia, hipotonia, zmęczenie terapeuty → utrata precyzji. Przecenianie = brak adherencji i koszt. Czas licz realnie: wlicz transfer, wywiad, dokumentację (bufor 10 min). Karta odnotowuje plan vs wykonanie. Szanuj zegar — szanujesz pacjenta i siebie.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 6.6.10. Dokumentacja i zgoda
-
-Dokumentacja masażysty: karta pacjenta (wywiad, przeciwwskazania, kwalifikacja), karta zabiegowa (czas, techniki, reakcje), zgody (zabieg, RODO), skierowania i karty zdarzeń niepożądanych. Standard: wpisy niezwłoczne, czytelne, datowane, podpisane; przechowywanie zabezpieczone; prawo pacjenta do kopii (ustawa o prawach pacjenta). To nie formalność— to obrona dobra pacjenta i Ciebie samego.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-## Bezpieczeństwo i etyka
-
-- Przed przystąpieniem do działania zweryfikuj występowanie przeciwwskazań (bezwzględnych i względnych) — w razie wątpliwości skonsultuj się z lekarzem kierującym.
-- Działaj wyłącznie w granicach kompetencji masażysty: nie rozpoznajesz chorób, nie stawiasz rozpoznań i nie modyfikujesz zaleceń lekarskich na własną rękę.
-- Stosuj zasady aseptyki i antyseptyki oraz higieny stanowiska pracy zgodnie z procedurami zakładowymi (załącznik I).
-- Szanuj godność, prywatność i autonomię klienta: uzyskaj świadomą zgodę, dbaj o poufność danych i komfort termiczny podczas zabiegu.
-
-## Podsumowanie
-
-Temat 6.6 wiąże wiedzę teoretyczną z praktyką manualną. Regularne powtarzanie materiału, ćwiczenia w parach oraz rzetelna samoocena według check-list (załącznik F) prowadzą do biegłości, która służy realnemu dobru drugiego człowieka — zgodnie z zasadą „primum non nocere”.
-
-**Pytania utrwalające:**
-
-1. Omów zagadnienie: 6.6.1. Bezpieczeństwo termiczne.
-2. Omów zagadnienie: 6.6.2. Przygotowanie kamieni.
-3. Omów zagadnienie: 6.6.3. Test temperatury.
-4. Omów zagadnienie: 6.6.4. Układanie kamieni.
-
-## Struktura rozdziału
-
-Szczegółowe opracowania zagadnień tego tematu znajdują się w podrozdziałach niniejszej książki (lista po lewej). Rozdział zbiorczy służy powtórce i przeglądowi programu.
-
-<!-- subch-v1 -->
+<!-- subch-v2 -->

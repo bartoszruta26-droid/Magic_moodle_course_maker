@@ -1,55 +1,33 @@
 # 6.6.7. Ryzyko oparzenia
 
-*Rozdział szczegółowy (podrozdział) tematu 6.6 — Masaż gorącymi kamieniami bazaltowymi*
+> Materiał dydaktyczny do recenzji BHP i klinicznej, bez nadawania kwalifikacji MED.10. Wszystkie karty są fikcyjne. Nie stosujemy gorących ani zimnych kamieni na osobach, nie ogrzewamy urządzeń, nie wykonujemy pomiarów na ciele i nie przeprowadzamy zabiegów.
 
-## Dlaczego to ważne
+## Istota i granice praktyki
 
-Pierwsza pomoc urazowa: krwotok — ucisk bezpośredni, w razie potrzeby opaska uciskowa, uniesienie kończyny; rana — płukanie solą fizjologiczną, jałowy opatrunek, nie usuwać ciał wbitych; złamanie lub podejrzenie urazu — immobilizacja w zastanej pozycji (szyny, temblaki, poduszki), chłodzenie przez tkaninę 10–20 min, ewakuacja lub PRM zależnie od ciężkości; oparzenie — chłodzić letnią bieżącą wodą min. 20 min, nie nakładać tłuszczów, luźny jałowy opatrunek; zmiażdżenie — ryzyko zespołu zmiażdżenia, pilna pomoc. Zasada ogólna: nie prostuj, nie badaj „na siłę”, nie podawaj leków.
+Oparzenie jest możliwym zdarzeniem niepożądanym. NHS opisuje pierwszą pomoc po oparzeniu: chłodzenie chłodną bieżącą wodą przez 20 minut, bez lodu i tłustych preparatów; nie odrywa się przyklejonego materiału. Przy poważnym urazie lub zagrożeniu zdrowia i życia niezwłocznie wezwij właściwą pomoc alarmową w Polsce 112/999. Podczas kursu nie symulujemy kontaktu z rozgrzanym przedmiotem i nie oceniamy głębokości oparzenia.
 
-## Istota zagadnienia — ujęcie systematyczne
+## Pracownia dokumentacyjna
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Odczytaj sześć kart i dla każdej zapisz źródło informacji, rozpoznaną lukę lub sprzeczność i właściwy kierunek działania bez wykonywania zabiegu. Wpisy dotyczą fikcyjnego stanowiska. Rozstrzygnięcie rzeczywistej sprawy należy do właściwych osób.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| T7.1 | Zgłoszenie bólu zignorowano do końca wizyty. | Przerwać ekspozycję, właściwa pomoc. |
+| T7.2 | Ktoś proponuje lód na oparzenie. | Nie stosować; źródło NHS. |
+| T7.3 | Raport opisuje brak bólu jako dowód braku oparzenia. | Nie wnioskować w ten sposób. |
+| T7.4 | W modelu zgłoszono ciężki uraz. | W rzeczywistości natychmiastowa pomoc alarmowa. |
+| T7.5 | Zdjęcie ma zastąpić ocenę personelu. | Nie rozpoznawać na odległość. |
+| T7.6 | Formularz zdarzenia jest niepełny. | Nie opóźniać pomocy dla formularza. |
 
-## Metodyka postępowania — krok po kroku
+## Samoocena
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+Po dwa punkty za rozpoznanie luki oraz uzasadnione rozwiązanie każdej karty. Wynik nie jest kwalifikacją do masażu ani dopuszczeniem sprzętu do użycia. Błędy narażające osoby wymagają poprawy niezależnie od punktacji. Niezależna recenzja i pilotaż Moodle pozostają otwarte.
 
-## Scenariusz sytuacyjny (studium przypadku)
+## Źródła
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+- [NHS: Burns and scalds](https://www.nhs.uk/conditions/Burns-and-scalds/)
+- [Pacjent.gov.pl: Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy)
 
-## Najczęstsze błędy początkujących
-
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
-
-## Pytania utrwalające
-
-1. Omów mechanizmy leżące u podstaw: Ryzyko oparzenia. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
-
-## Słowniczek minimalny
-
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
-
----
-
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+Odsyłacze zweryfikowano 27.12.2026; bez reprodukcji materiałów źródłowych.
 
 <!-- subch-v2 -->
