@@ -1,0 +1,71 @@
+::PULM_FORM_10_08_CEL_FORMAT_01::Czy P3 z brakującym Z zachowuje cel pierwotny {
+=Nie#Brakuje wymaganej treści
+~Tak przez niższy koszt#Koszt nie zastępuje treści
+~Tak przez nazwę#Nazwa nie wystarcza
+}
+
+::PULM_FORM_10_08_CEL_FORMAT_02::Które warianty A i B zachowują wymagane własne U {
+=Oba#Oba posiadają własne U
+~Wyłącznie A#B również je ma
+~Wyłącznie B#A również je ma
+}
+
+::PULM_FORM_10_08_CEL_FORMAT_03::Co wiadomo o autorstwie F {
+=Pozostaje nieznane#Nie podano informacji
+~Na pewno własne#Brak danych nie dowodzi autorstwa
+~Na pewno podstawione#Brak danych nie dowodzi zastąpienia
+}
+
+::PULM_FORM_10_08_CEL_FORMAT_04::Ile kredytów kosztuje X dla trzech kartek {
+=15#Trzy razy pięć
+~13#To koszt Y
+~5#To koszt pojedynczej kartki X
+}
+
+::PULM_FORM_10_08_CEL_FORMAT_05::Ile kosztuje Y dla pięciu pełnych kartek {
+=19#Cztery plus pięć razy trzy
+~25#To koszt X
+~15#Nie uwzględnia okładki
+}
+
+::PULM_FORM_10_08_CEL_FORMAT_06::Czy Z zachowuje trzy własne komentarze {
+=Nie#Jedna treść nie zastępuje trzech
+~Tak przez wspólną okładkę#Okładka nie rozstrzyga treści
+~Tak przez niski koszt#Koszt nie zastępuje treści
+}
+
+::PULM_FORM_10_08_CEL_FORMAT_07::Który kanał jest potwierdzony w A {
+=P#Tylko P jest dostępny
+~Q#Q jest niedostępny
+~Oba#Nie oba
+}
+
+::PULM_FORM_10_08_CEL_FORMAT_08::Co wiadomo o Q w E po aktualizacji {
+=Nadal nieznane#Nie podano nowego wpisu
+~Potwierdzone#Zmiana dotyczyła D
+~Niedostępne#Brak danych nie dowodzi niedostępności
+}
+
+::PULM_FORM_10_08_CEL_FORMAT_09::Kto tworzy U w V2 {
+=Autor A#Organizator tylko przepisuje
+~Organizator#Przepisanie nie jest autorstwem
+~Nie wiadomo#Tabela podaje A
+}
+
+::PULM_FORM_10_08_CEL_FORMAT_10::Czego brakuje dla pełnego potwierdzenia V4 {
+=Sprawdzenia L#Źródło L niepotwierdzone
+~Własnego U#U zachowane
+~Każdego elementu#Nie brakuje wszystkich danych
+}
+
+::PULM_FORM_10_08_CEL_FORMAT_11::Który projekt J jest zgodny z C2 jako katalogiem skrótowym {
+=J2#J2 ma T i L oraz właściwy katalog
+~J3#J3 nie ma L
+~J5 bezwarunkowo#Katalog J5 nieznany
+}
+
+::PULM_FORM_10_08_CEL_FORMAT_12::Czy nowy cel C2 unieważnia stary C1 {
+=Nie#Są to dwa zakresy katalogu
+~Tak zawsze#Nowa wersja nie znosi wcześniejszej
+~Tak przez niższy koszt#Koszt nie zmienia celu
+}
