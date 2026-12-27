@@ -280,7 +280,7 @@ Białko należy interpretować w kontekście wieku. Systematyczny przegląd bada
 
 ### 8.5. Glukoza i stosunek PMR/krew
 
-Glukoza PMR zależy od glikemii i transportu przez barierę. Do interpretacji należy pobrać glukozę krwi w zbliżonym czasie, najlepiej zgodnie z protokołem laboratorium.
+Glukoza PMR zależy od glikemii i transportu przez barierę. Interpretacja ilorazu wymaga właściwego powiązania czasowego oznaczeń. W kontekście podejrzenia bakteryjnego zapalenia opon NICE NG240 opisuje oznaczenie glukozy krwi bezpośrednio przed punkcją (zalecenie 1.4.13), o której bezpieczeństwie decyduje uprawniony zespół kliniczny.
 
 Obniżony stosunek glukozy PMR do glukozy krwi może występować w:
 - bakteryjnym zapaleniu opon;
@@ -289,6 +289,27 @@ Obniżony stosunek glukozy PMR do glukozy krwi może występować w:
 - wybranych chorobach zapalnych i metabolicznych.
 
 Nieprawidłowość nie jest swoista. Prawidłowa glukoza nie wyklucza zakażenia, szczególnie we wczesnym stadium lub po leczeniu.
+
+<a id="pmr-glukoza-powiazanie"></a>
+
+#### 8.5.1. Dwie wartości, wspólne jednostki i powiązanie czasowe
+
+[NICE NG240, 1.4.13–1.4.18](https://www.nice.org.uk/guidance/ng240/chapter/Recommendations) oraz [WHO 2025, s. 30](https://iris.who.int/bitstream/handle/10665/381006/9789240108042-eng.pdf#page=46) przedstawiają znaczenie stosunku glukozy PMR do glukozy krwi w ocenie podejrzenia zapalenia opon, w kontekście innych danych. Sam iloraz nie rozstrzyga etiologii i nie wyklucza zakażenia. Podane źródła nie zastępują kompetencji klinicznych ani obowiązujących lokalnie procedur. Nie pobieramy próbek, nie kwalifikujemy do punkcji i nie ustalamy leczenia.
+
+Modelowy rachunek: 3 mmol/l w PMR, 6 mmol/l we krwi, oznaczenia właściwie powiązane. Iloraz 3/6 = 0,5 jest bezwymiarowy. Gdy raport podaje tę samą wielkość w odmiennych jednostkach, należy najpierw je ujednolicić, nie dzielić wartości bez przeliczenia. Wartość 0,5 nie jest samodzielnym wynikiem rozpoznania.
+
+| Karta | Dane modelowe | Właściwy odczyt |
+|---|---|---|
+| PMR1 | 3 mmol/l i 6 mmol/l, właściwie powiązane oznaczenia | Iloraz 0,5, nie rozpoznanie. |
+| PMR2 | Glukoza PMR 3 mmol/l, brak glukozy krwi | Brak podstawy do obliczenia ilorazu. |
+| PMR3 | Wynik krwi pochodzi z poprzedniego tygodnia | Rachunek nie dowodzi powiązania czasowego. |
+| PMR4 | Wartości zapisano w różnych jednostkach | Najpierw potwierdzić jednostki, nie podstawiać bez przeliczenia. |
+| PMR5 | Raport nie określa czasu pobrania, jedynie czas autoryzacji | Zachować brak; nie utożsamiać daty autoryzacji z pobraniem. |
+| PMR6 | Pojedynczy prawidłowy parametr uznano za wykluczenie zakażenia | Nie wykluczać; konieczna właściwa ocena kliniczna. |
+
+**Sprawdzenie:** po dwa punkty za każdą kartę, cztery za uzasadnienie ilorazu i ograniczenia. W realnej sytuacji ostrego zagrożenia należy niezwłocznie wezwać właściwą pomoc. Nie czekać na uzupełnienie modelowego raportu.
+
+[H5P — glukoza PMR i krwi](h5p/12_05_glukoza_pmr_i_krwi.h5p): cztery hotspoty, cztery slajdy, autorski czteroklatkowy GIF (3,2 s bez zapętlenia), trzy pytania decyzyjne z odrębnymi objaśnieniami odpowiedzi. Alternatywa tekstowa: tabela i rachunek. Pakiet content-only, render i import Moodle oraz niezależna recenzja kliniczna pozostają otwarte.
 
 ### 8.6. Mleczany
 

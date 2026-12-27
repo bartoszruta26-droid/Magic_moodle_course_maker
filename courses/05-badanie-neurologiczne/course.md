@@ -949,6 +949,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Biomarkery neurodegeneracji
 - Przeciwciała neuronalne
 - Ograniczenia interpretacji biomarkerów
+- [Warsztat ilorazu glukozy PMR/krew](12_5_badania_plynu_mozgowo_rdzeniowego_i_biomarkery.md#pmr-glukoza-powiazanie) · [H5P](h5p/12_05_glukoza_pmr_i_krwi.h5p)
 
 ### 12.6. Technologie oceny ruchu i funkcji
 - Analiza chodu
