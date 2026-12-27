@@ -965,7 +965,7 @@ Każdy wynik powinien zawierać:
 
 ### 21.3. Przykładowy zapis – 30-second Chair Stand
 
-„30-second Chair Stand: 9 pełnych wstań w 30 s; krzesło 43 cm, ręce skrzyżowane; bez pomocy fizycznej. W ostatnich powtórzeniach zmniejszenie szybkości i narastające pochylanie tułowia. Wymagana asekuracja kontaktowa. Wynik poniżej wartości odniesienia CDC dla grupy wieku i płci; wymaga interpretacji w kontekście siły, równowagi, bólu i historii upadków.”
+„30-second Chair Stand: 9 pełnych wstań w 30 s; krzesło 43 cm, ręce skrzyżowane; bez pomocy fizycznej. W ostatnich powtórzeniach zmniejszenie szybkości i narastające pochylanie tułowia. Wymagana asekuracja kontaktowa. Bez metryki grupy wieku i płci nie można ustalić kategorii względem tabeli CDC; interpretacja wymaga też uwzględnienia siły, równowagi, bólu i historii upadków.”
 
 ### 21.4. Przykładowy zapis – próba wspięć
 
@@ -1315,6 +1315,32 @@ Najważniejsze zasady:
 10. W razie objawów alarmowych przerwij rutynowe badanie i uruchom pilne postępowanie.
 
 Rzetelna ocena funkcjonalna nie polega na uzyskaniu jak największej liczby powtórzeń. Polega na bezpiecznym wykonaniu zadania, właściwym doborze protokołu, obserwacji jakości ruchu i uczciwym opisaniu ograniczeń wyniku.
+
+---
+
+## 28.1. Warsztat: wynik zerowy, przerwanie i warunki odniesienia
+
+Wyłącznie fikcyjne formularze, bez wykonywania prób na uczestnikach. [CDC STEADI, 30-second Chair Stand](https://www.cdc.gov/steadi/media/pdfs/steadi-assessment-30sec-508.pdf) [2] określa szczególne znaczenie wyniku zerowego w swoim protokole, jeżeli do wstania potrzebne jest użycie rąk. Nie przenosimy tej reguły automatycznie na inne próby, na brak danych lub na sytuację, kiedy próby w ogóle nie rozpoczęto ze względów bezpieczeństwa. Odczytujemy nazwę, wersję, warunki i status; nie wymuszamy wykonania ani nie rozstrzygamy przyczyny ograniczenia.
+
+| Pole | Modelowa informacja |
+|---|---|
+| Protokół | Czy formularz dotyczy tej samej wersji testu? |
+| Status | Wynik, zatrzymanie, niewykonanie lub nieustalone |
+| Warunki | Czy opisano pomoc, wyposażenie i kontekst? |
+| Wniosek | Czy stosowana wartość odniesienia dotyczy tej populacji? |
+
+### Stacja A. Sześć kart decyzji dokumentacyjnych
+
+1. **FD1:** raport CDC zawiera zero oraz opis wymaganej pomocy rąk. Zachowaj oba pola; zero dotyczy konkretnego protokołu, nie całości funkcji.
+2. **FD2:** próby nie rozpoczęto z powodu obaw o bezpieczeństwo. Nie zastępuj statusu wynikiem zero.
+3. **FD3:** inny opis zawiera dziewięć powtórzeń, lecz nie podaje grupy odniesienia. Nie deklaruj wyniku poniżej średniej.
+4. **FD4:** w dwóch raportach zastosowano odmienne punkty końcowe 5xSTS. Nie wyciągaj wniosku o zmianie czasu bez sprawdzenia porównywalności.
+5. **FD5:** dokument domowy dotyczy używania odpowiedniej pomocy, gabinetowy ma nieustalone warunki. Zachowaj oba konteksty, nie dawaj globalnej oceny samodzielności.
+6. **FD6:** karta zawiera nagły ciężki deficyt zamiast liczby. W sytuacji faktycznej natychmiastowa pomoc 112/999, nie kończenie próby dla uzyskania wyniku.
+
+### Stacja B. Odczyt tabeli bez stosowania jej do pacjenta
+
+W modelowym raporcie pozostaw brak metryki wieku i kategorii tabeli normatywnej. Zapisz: „Wynik podano, ale nie można zweryfikować porównania z tabelą”. Porównaj to z przykładem w sekcji 21.3. Ocena karty: dwa punkty za każdy przypadek i cztery za uzasadnienie ograniczeń. [H5P — cztery pola wyniku funkcjonalnego](h5p/04_06_cztery_pola_wyniku_funkcjonalnego.h5p) zawiera klikaną infografikę, porównanie, animację i trzy pytania; alternatywa tekstowa powyżej. Nie testowano jeszcze importu ani renderowania Moodle. Źródło CDC sprawdzono 27.12.2026.
 
 ---
 
