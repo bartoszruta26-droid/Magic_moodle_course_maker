@@ -28,6 +28,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 1.3.2. Wykwit pierwotny i wtórny
 - 1.3.3. Hipoteza a rozpoznanie
 
+[Teoria](modul-01/01-03/rozdzial.md)
+
 ## Moduł 2. Anatomia i fizjologia skóry
 
 ### 2.1. Warstwy skóry
