@@ -63,8 +63,37 @@ Samoocena: po 1 pkt za rozpoznanie problemu i za właściwe uzasadnienie, maks. 
 
 **[H5P: cztery pola historii choroby](modul-02/02-01/chronologia.h5p)**: autorska klikana infografika, cztery wybierane etapy pojęciowe, trzy decyzje oraz GIF 4 klatki/3,2 s bez zapętlenia. Alternatywa tekstowa: tabela i sześć kart. Pakiet content-only; pilotaż importu i dostępności Moodle pozostaje otwarty.
 
+## 6. Stacja D — rozróżnienie epizodu, tła i odstępu między objawami
+
+Wiele relacji ma postać historii z przerwami. Nie wolno scalić wszystkich odnotowanych dni w jeden ciągły epizod, jeśli nie wiadomo, co zachodziło pomiędzy nimi. Oś czasu powinna oddzielać okres obserwowany, okres bez informacji i okres, w którym osoba opisuje brak dolegliwości. To trzy różne stany dokumentacji. W drugim z nich nie wiadomo, czy dolegliwości występowały. W trzecim istnieje relacja o ich braku, ale nie jest to dowód określonej przyczyny ani zakończenia choroby.
+
+Przykład modelowy: w dniu 1 osoba zgłasza trudność w porannym przygotowaniu posiłku, w dniu 3 relacjonuje wykonanie czynności z pomocą, dnia 4 nie ma zapisu, dnia 6 deklaruje brak dotychczasowej trudności podczas tej samej czynności. Różnica między dniami 1 i 6 wynosi pięć dni. Nie można jednak stwierdzić, że objaw trwał dokładnie pięć dni. Wykonanie czynności z pomocą nie jest równoważne ani jej niewykonaniu, ani wykonaniu samodzielnemu.
+
+Uczestnicy zaznaczają na papierowej osi czasu daty i źródła, a potem przygotowują dwa zdania: co wiadomo, czego nie ustalono. Przy każdej dacie podają rodzaj informacji (relacja osoby, opis opiekuna, dokument), nie przypisując źródłom identycznego znaczenia klinicznego. Jeśli na karcie występuje ostre pogorszenie, zadaniem nie jest przedłużanie wywiadu, lecz wskazanie potrzeby pilnej profesjonalnej oceny.
+
+## 7. Stacja E — funkcjonowanie w kontekście i priorytet rozmówcy
+
+Klasyfikacja WHO [ICF](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/) [4] pomaga opisać funkcje ciała, działania człowieka, uczestnictwo w życiu i warunki środowiskowe. Nie jest listą rozpoznań reumatologicznych. W podręczniku praktycznym WHO [5] rozróżnia się wykonywanie czynności w rzeczywistych warunkach i zdolność ocenianą w określonym środowisku. Kursant nie nadaje kodów ani kwalifikatorów na podstawie uproszczonej historii. Zamiast tego uczy się opisywać to, czego dana informacja naprawdę dotyczy.
+
+| Karta | Relacja fikcyjna | Co zapisać i czego nie wnioskować |
+|---|---|---|
+| RH7 | Piątek: trudność z otwarciem opakowania. Sobota: brak zapisu. Niedziela: wykonano zadanie. | Trzy stany dokumentacji; sobota pozostaje nieznana. Nie określamy dokładnego czasu epizodu. |
+| RH8 | Osoba przygotowuje posiłek z pomocą domownika. | Wykonano czynność w określonych warunkach; brak podstaw do oceny samodzielnej zdolności. |
+| RH9 | W domu osoba wykonuje czynność, ale nie podejmuje jej w miejscu pracy z powodu innego wyposażenia. | Dwa środowiska; odnotować barierę organizacyjną, nie przypisywać różnicy automatycznie chorobie. |
+| RH10 | Najważniejszym celem osoby jest udział w spotkaniach rodzinnych, nie liczba kroków. | Zapisać priorytet uczestnictwa; nie zastępować go arbitralnie wskaźnikiem ruchowym. |
+| RH11 | Opiekun podaje inną datę początku niż osoba. | Zachować obie relacje i ich źródła; wspólna dokładna data nie została ustalona. |
+| RH12 | W modelu pojawia się nowe ostre pogorszenie stanu ogólnego. | Nowa informacja zmienia pilność oceny; wcześniejszy dziennik nie uzasadnia opóźnienia pomocy. |
+
+### Przekazanie w trzech zdaniach
+
+Pierwsze zdanie formułuje obecną zgłaszaną trudność i czas. Drugie opisuje warunki wykonania czynności i priorytet osoby. Trzecie wskazuje rozbieżność albo lukę, istotną dla zespołu prowadzącego. Nie opisuje się motywacji ani „współpracy” osoby na podstawie braku zapisu w dzienniku. Nie ocenia się życia rodzinnego. Przykład: „Według karty z dnia 1 osoba miała trudność podczas przygotowania posiłku. Dnia 3 wykonała czynność z pomocą, a jej celem jest zachowanie udziału w życiu rodzinnym. Brak danych z dnia 4; nie ustalono ciągłości objawów”.
+
+Punktacja: po 1 pkt za określenie źródła, czasu, kontekstu i granicy wniosku w każdej karcie, maks. 24 pkt. Omówienie jest konieczne, gdy uczestnik utożsamia brak danych z poprawą, nadaje rozpoznanie bez podstaw albo opóźnia pilną ocenę. Wynik odpowiada wyłącznie analizie fikcyjnego materiału, nie kompetencji do badania.
+
 ## Źródła
 
 1. NICE. [NG100 Rheumatoid arthritis in adults: management](https://www.nice.org.uk/guidance/ng100/chapter/recommendations), EN.
 2. NHS. [Septic arthritis](https://www.nhs.uk/conditions/septic-arthritis/), EN.
 3. Arthritis UK. [What is a pain diary and how do I start one?](https://versusarthritis.org/news/2023/january/what-is-a-pain-diary-and-how-do-i-start-one), EN. Odsyłacze odczytano 27.12.2026; bez kopiowania grafik.
+4. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/), EN, odczyt 27.12.2026.
+5. WHO. [ICF practical manual, kwalifikatory wykonania i zdolności, s. 41](https://www.who.int/docs/default-source/classification/icf/drafticfpracticalmanual2.pdf#page=41), EN, dokument roboczy 2013, odczyt 27.12.2026. Odsyłacze bez kopiowania grafik lub klasyfikacji.
