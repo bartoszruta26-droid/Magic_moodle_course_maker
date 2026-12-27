@@ -56,3 +56,24 @@ W zbiorze 24 modelowych komunikatów 18 ma potwierdzenie odebrania, 15 potwierdz
 
 Proponowane rozwiązanie tekstowe: „Odbiorca otrzymał modelową informację. Nie potwierdzono jeszcze, czy uzgodniony krok został wykonany. Sprawa pozostaje otwarta”. Nie wprowadzamy żadnych rzeczywistych danych, nie ustawiamy procedur placówki, nie zastępujemy kontaktu z kwalifikowanym personelem.
 
+
+## Stacja G. Przedstawianie danych dwiema równoważnymi formami
+
+W dwóch wymyślonych zbiorach A i B po 100 kart odnotowano zdarzenie Q odpowiednio w 6 i 10 przypadkach w tym samym czasie. Nie są to dane rzeczywistych badań ani korzyści leczenia. Zapisz: 6 na 100 i 10 na 100, różnica 4 punkty procentowe. Dodatkowo przedstaw tę samą różnicę w języku jakościowym bez sugerowania pewności: „W modelowym zbiorze B odnotowano cztery zdarzenia więcej na sto kart”. Uczestnik może wykonać diagram z opisem tekstowym albo prostą tabelę. Nie przedstawia wyniku jako prognozy stanu zdrowia.
+
+W kolejnej rundzie zbiór C ma 10 zdarzeń na 200 kart. Przeliczenie daje 5 na 100. Porównanie C i B wymaga odróżnienia liczników od odsetków. Prowadzący zmienia informację o okresie: A i C mogą dotyczyć różnych przedziałów czasowych. Zadanie nie polega na obliczeniu wspólnej wielkości, lecz na wskazaniu, że poprawna arytmetyka nie wystarcza do poprawnej interpretacji.
+
+## Stacja H. Sześć przypadków związanych z liczbami i decyzją
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| KP13 | Podano dwie liczby zdarzeń, bez mianowników. | Nie ogłaszać różnicy odsetków. |
+| KP14 | W modelu spadek z 10 do 6 na 100 nazwano spadkiem o 4%. | Uściślić: 4 punkty procentowe; miara względna jest odrębna. |
+| KP15 | Dwie wartości opisano dla różnych okresów. | Ustalić porównywalność przed uogólnieniem. |
+| KP16 | Osoba chce zrozumieć informację, lecz potrzebuje innego formatu. | Zaproponować równoważną formę lub właściwe wsparcie. |
+| KP17 | Prowadzący naciska na wybór na podstawie modelowej liczby. | Wycofać presję, przypomnieć zakres ćwiczenia. |
+| KP18 | Fikcyjna karta opisuje nagłe zagrożenie, a formularz pozostaje niekompletny. | W realnym przypadku priorytet właściwej pomocy, nie kompletowania danych. |
+
+## Stacja I. Uczciwa informacja o brakach
+
+W modelu nie ma danych pozwalających odnieść wynik bezpośrednio do osoby. Zamiast mówić „twój wynik będzie taki”, uczestnik zapisuje: „Te liczby opisują przykładową grupę; nie podano danych umożliwiających ocenę indywidualną”. Następnie przygotowuje jedno zrozumiałe pytanie do właściwego zespołu, bez sugerowania konkretnego leczenia. Kolega dokonuje teach-back na podstawie neutralnych danych, a prowadzący ocenia, czy informacja jest poprawna i nie wykracza poza fakty. W tym ćwiczeniu nie ma realnych pacjentów ani danych osobowych. 

@@ -21,7 +21,7 @@ Komunikacja pozwala ustalić, jakie pytania osoba wnosi do kontaktu z zespołem,
 
 ## 3. Zastosowanie
 
-[Pracownia komunikacji](praktyka.md) zawiera sześć stacji, dwanaście kart i ćwiczenia z dokumentacji.
+[Pracownia komunikacji](praktyka.md) zawiera dziewięć stacji, osiemnaście kart i ćwiczenia z dokumentacji.
 [Karta prowadzącego](prowadzacy.md) określa kryteria oceny.
 [Multimedia i H5P](media.md) zawierają interaktywną mapę, animację oraz zadania z wyjaśnieniami.
 
@@ -40,6 +40,20 @@ W [NICE NG197](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-
 
 [RPP, prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji) [7] opisuje znaczenie poufności i przewidzianych prawem przypadków przekazywania informacji. W modelowej komunikacji nie uzupełniamy danych zdrowotnych, nie kontaktujemy się z osobami trzecimi i nie wykorzystujemy realnych przykładów. Konkretna podstawa i zakres przekazania w prawdziwej opiece wymagają właściwej oceny. Źródła zagraniczne służą edukacji komunikacyjnej, nie zastępują polskiego prawa.
 
+## 5. Komunikowanie liczb i niepewności bez wywierania nacisku
+
+Rozmowa o wynikach i rokowaniu wymaga określenia źródła, rodzaju miary oraz tego, dla jakiej grupy i jakiego okresu zebrano dane. W [NICE NG197 1.4](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=15) wskazano użyteczność podawania częstości naturalnych, spójnych mianowników oraz objaśniania ryzyka bezwzględnego i niepewności. Nie należy ukrywać różnic między źródłami ani podawać liczby odnoszącej się do populacji jako pewnej prognozy konkretnej osoby. [RPP, prawo do informacji – fundament świadomego leczenia](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia) [8] wskazuje potrzebę przystępnego objaśniania informacji i odpowiedniego dokumentowania. Osoba może pytać i wyrażać potrzeby komunikacyjne.
+
+| Pole | Co należy rozróżnić |
+|---|---|
+| Mianownik | Do jakiej liczby kart lub osób odnosi się wynik? |
+| Czas | Czy obie porównywane informacje mają ten sam okres? |
+| Wynik | Czy mierzono to samo zdarzenie? |
+| Zakres | Czy dane dotyczą grupy podobnej do tej opisywanej? |
+| Niepewność | Jakiej informacji nie udało się potwierdzić? |
+
+W zadaniach nie formułujemy indywidualnych zaleceń i nie oceniamy decyzji terapeutycznych. Zamiast układać zdania perswazyjne, porządkujemy aktualne, już potwierdzone informacje oraz pytania do uprawnionego personelu.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji), PL.
@@ -50,5 +64,7 @@ W [NICE NG197](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-
 5. NICE. [Shared decision making NG197](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making-pdf-66142087186885#page=11), EN.
 6. AHRQ. [Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN.
 7. RPP. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji), PL.
+
+8. RPP. [Prawo pacjenta do informacji – fundament świadomego leczenia](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia), PL. [NICE NG197, 1.4](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=15), EN; do analizy komunikacji.
 
 Odsyłacze zweryfikowane 27.12.2026; bez reprodukcji materiałów źródłowych.

@@ -7,3 +7,7 @@ Po dwa punkty za rozpoznanie bariery i jej adekwatne rozwiązanie w każdej karc
 ## Klucz stacji D–F
 
 KP7–12: odrębność odbioru od sensu, zrozumienie od zgody, otwarta czynność, sprawdzenie wersji, ochrona informacji, bezzwłoczna pomoc przy zagrożeniu. Po dwa punkty za sześć kart, cztery za proporcje, dwa za ograniczenie. Kryterium dotyczy informacji, nie stanu zdrowia lub decyzji pacjenta. Nie zmieniamy konfiguracji Moodle.
+
+## Klucz stacji G–I
+
+KP13–18: mianownik, punkty procentowe, czas, dostępność, brak presji, bezpieczeństwo. Po dwa punkty za każdą kartę, cztery za poprawne proporcje, dwa za ograniczenie zakresu. Nie są to oceny kliniczne. H5P pozostaje powiązany z poprzednimi stacjami, nowe karty stanowią rozszerzenie tekstowe.
