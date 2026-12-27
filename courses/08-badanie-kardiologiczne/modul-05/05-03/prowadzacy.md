@@ -5,3 +5,7 @@ Przygotuj wyłącznie fikcyjne karty KP1–6. Po dwa punkty za każdą kartę, c
 ## Klucz stacji D–F
 
 Po dwa punkty za KP7–12, cztery za odrębne mianowniki i dwa za rozróżnienie dostępności od potwierdzonego przeglądu. Nie przypisujemy odpowiedzialności rzeczywistym osobom ani nie oceniamy decyzji terapeutycznych.
+
+## Klucz stacji G–I
+
+Po dwa punkty za KP13–18, cztery za wskazanie pochodzenia i wersji dokumentu oraz dwa za potwierdzenie zakresu komunikatu. Nie przyznajemy punktów za proponowanie zmiany leczenia. Wszelkie dane są fikcyjne.

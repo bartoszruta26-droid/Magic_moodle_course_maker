@@ -39,6 +39,17 @@ Plan może zawierać badania, których rezultat lub opis nie został jeszcze udo
 
 W fikcyjnych kartach warto rozdzielić: badanie zaplanowane, wykonane, wynik oczekiwany, wynik dostępny, potwierdzony przegląd i uzgodnione kolejne działanie. Każdy status odnosi się do innego pytania. Nie przyjmujemy, że wynik dostępny w systemie oznacza jego kliniczną ocenę. Brak wyniku nie jest wynikiem prawidłowym.
 
+## 5. Uzgodnienie informacji o lekach a decyzja terapeutyczna
+
+[WHO – Medication safety in transitions of care, 1.2][6] odróżnia proces uzgadniania informacji o stosowanych lekach od przeglądu terapii. Celem pierwszego jest ustalenie i rzetelne przekazanie aktualnej listy oraz wyjaśnienie rozbieżności przez właściwe osoby. Drugi polega na profesjonalnej ocenie leczenia. [NICE NG5, 1.2–1.3][7] omawia również informowanie o zmianach i ich powodach w czasie przekazywania opieki. W kursie ćwiczymy wyłącznie czytanie fikcyjnych rekordów: nie wykonujemy uzgadniania rzeczywistej farmakoterapii, nie zalecamy dawkowania ani zamiany leków. Jeśli w dokumentacji występują różnice, zachowujemy źródła, daty i zakres potrzebnego wyjaśnienia. Powtórzenie pozycji w dwóch wykazach nie dowodzi ich dwukrotnego stosowania, a brak wpisu nie dowodzi odstawienia preparatu.
+
+| Pole informacji | Granica wniosku |
+|---|---|
+| Relacja o stosowaniu | Nie musi pokrywać się z wcześniejszym zleceniem. |
+| Dokument ze starszego epizodu | Nie przesądza o aktualnych decyzjach. |
+| Uzasadniona zmiana | Wymaga dokumentacji; nie dopisujemy jej przyczyny. |
+| Rozbieżność otwarta | Wymaga rozstrzygnięcia przez odpowiednią rolę. |
+
 ## Źródła
 
 1. Pacjent.gov.pl. [Kiedy wezwać karetkę][1], PL.
@@ -54,5 +65,11 @@ W fikcyjnych kartach warto rozdzielić: badanie zaplanowane, wykonane, wynik ocz
 
 [4]: https://www.ahrq.gov/patient-safety/settings/hospital/red/toolkit/redtool3a.html
 [5]: https://www.nice.org.uk/guidance/ng27/chapter/Recommendations
+
+6. WHO. [Medication safety in transitions of care, rozdział 1.2][6], EN.
+7. NICE. [NG5 Medicines optimisation, zalecenia 1.2–1.3][7], EN.
+
+[6]: https://www.who.int/docs/default-source/patient-safety/who-uhc-sds-2019-9-eng.pdf#page=14
+[7]: https://www.nice.org.uk/guidance/ng5/chapter/Recommendations
 
 Odczyt 27.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.

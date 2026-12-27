@@ -39,3 +39,23 @@ Prowadzący daje notatkę A zawierającą informację o wykonanym badaniu X, lec
 ## Stacja F. Rachunek statusów
 
 W 24 fikcyjnych rekordach 18 dotyczy wykonanych badań, 14 zawiera dostępny wynik, a 9 spośród tych 14 ma osobne potwierdzenie przeglądu. Wykonanie: 75%; dostępność: 58,3%; przegląd: 37,5% wszystkich kart, 64,3% kart z wynikiem. Nie wynika z tego, że w pozostałych przypadkach wynik rzeczywiście nie został oceniony; brak osobnej adnotacji nie jest automatycznie dowodem braku działania. W [AHRQ RED](https://www.ahrq.gov/patient-safety/settings/hospital/red/toolkit/redtool3a.html) odszukaj część dotyczącą oczekujących wyników. H5P pozostaje powiązany z warsztatem planu, bez konieczności odtwarzania animacji.
+
+
+## Stacja G. Trzy dokumenty, jedna rozbieżność
+
+Na kartach zastosowano wyłącznie oznaczenia X, Y i Z, bez nazw preparatów i schematów dawkowania. W pierwszej karcie osoba relacjonuje stosowanie X, w starszym wykazie jest X i Y, a kolejny dokument wymienia Y i Z. Uczestnik nie układa samodzielnie aktualnej listy do zastosowania; stwierdza, że dostępne informacje różnią się i wymagają uzgodnienia przez właściwy zespół. W modelowym przekazie odróżnia relację osoby, datowany dokument i nieustalony status. Zapisuje pytanie o powód rozbieżności, bez samodzielnego rozstrzygnięcia.
+
+## Stacja H. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KP13 | X występuje w dwóch wykazach, lecz nie podano dat. | Nie wnioskować o jednoczesnym stosowaniu; ustalić wersje. |
+| KP14 | Y nie widnieje w nowym dokumencie, brak informacji o zmianie. | Zachować otwarte pytanie, nie uznać samoczynnie za odstawiony. |
+| KP15 | Powód zmiany Z został zapisany jako domysł osoby przepisującej. | Odróżnić źródłowy zapis decyzji od interpretacji. |
+| KP16 | W wykazie nie uwzględniono produktu bez recepty, który osoba zgłasza. | Przekazać informację właściwemu personelowi bez oceny sposobu stosowania. |
+| KP17 | Dwa zespoły posługują się różnymi aktualnymi wersjami dokumentu. | Wskazać konieczność ustalenia odpowiedzialności i wersji. |
+| KP18 | Fikcyjna osoba chce wykonać samodzielną zamianę na podstawie różnic wykazów. | Nie sugerować zmiany; wskazać potrzebę kontaktu z prowadzącym. |
+
+## Stacja I. Potwierdzenie komunikatu
+
+Zespół przedstawia notatkę o nieuzgodnionej rozbieżności w dwóch zdaniach, druga osoba powtarza własnymi słowami, której informacji brakuje i kto powinien ją wyjaśnić. Prowadzący sprawdza zachowanie niepewności, a nie zasadność terapii. Materiały źródłowe: [WHO](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9) i [NICE NG5](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations). H5P pozostaje powiązany z warsztatem planu. Nie wykorzystujemy danych prawdziwych osób.
