@@ -1,0 +1,71 @@
+::PULM_01_07_01_wspolne::A obejmuje numery 01–12, B 09–18. Ile kart jest wspólnych {
+=4#09, 10, 11, 12
+~12#To cały margines A
+~10#To cały margines B
+}
+
+::PULM_01_07_02_unia::Ile kart ma co najmniej jeden znak przy A 12, B 10, wspólne 4 {
+=18#12 plus 10 minus 4
+~22#Podwójnie policzono wspólne
+~14#To dokładnie jeden znak
+}
+
+::PULM_01_07_03_jedno::W partii 20 kart jest 8 tylko A i 6 tylko B. Ile ma dokładnie jeden znak {
+=14#Oba pola są rozłączne
+~18#To uwzględnia także oba znaki
+~4#To wspólna część
+}
+
+::PULM_01_07_04_dolna::Przy N 20, A 12 i B 10 jaka jest dolna granica wspólnej części {
+=2#Suma marginesów przekracza N o dwa
+~0#Wymagałoby 22 różnych kart
+~10#To górna granica
+}
+
+::PULM_01_07_05_gorna::Przy A 12, B 10 jaka jest górna granica wspólnej części {
+=10#Nie więcej niż mniejszy margines
+~12#Więcej niż całe B
+~22#Podwójna liczba wpisów
+}
+
+::PULM_01_07_06_niezal::Która wspólna proporcja spełnia warunek niezależności przy marginesach 0,6 i 0,5 {
+=0,3#Iloczyn dwóch proporcji
+~0,1#Najmniejsza część nie musi być niezależna
+~0,5#Największa część nie musi być niezależna
+}
+
+::PULM_01_07_07_partie::W C1 i C2 wspólne proporcje wynoszą 0,64 i 0,04 przy równych liczebnościach. Jaki jest wspólny udział łączny {
+=0,34#Średnia o równych wagach
+~0,25#To iloczyn globalnych marginesów
+~0,68#To suma bez podziału
+}
+
+::PULM_01_07_08_warunek::Wśród 25 kart B jest 17 z A. Jaki udział A wśród B {
+=17/25#Mianownik to B
+~17/50#To wspólny udział całego zbioru
+~25/50#To globalny margines
+}
+
+::PULM_01_07_09_kopie::Wydruk powtarza dwie karty z nieznanym B. Co zmienia się w liczbie unikalnych kart {
+=Nic#Kopie opisują te same numery
+~Wzrasta o dwa#Powtórzenie nie tworzy kart
+~Maleje o dwa#Kopie nie usuwają obiektów
+}
+
+::PULM_01_07_10_granice::W D znane oba to 3, a tylko dwie pozycje z nieznanym B mają A. Jaki zakres obu znaków {
+=3–5#Tylko dwa pola mogą zwiększyć część wspólną
+~3–7#Pozostałe dwa nie mają A
+~0–3#Znamy już trzy wspólne karty
+}
+
+::PULM_01_07_11_brak::Czy nieznany zapis B jest brakiem znaku B {
+=Nie#To granica informacji
+~Tak zawsze#Nieznany nie oznacza zera
+~Tak po wydruku#Kopia nie dostarcza obserwacji
+}
+
+::PULM_01_07_12_kompletne::Czy 3/12 kompletnych zapisów określa dokładnie udział obu znaków w 16 kartach {
+=Nie#W pełnej partii zakres to 3/16–5/16
+~Tak#Pomija cztery niekompletne karty
+~Tak po dodaniu kopii#Kopie nie rozwiązują braku
+}
