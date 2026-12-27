@@ -1,0 +1,39 @@
+# 2.1. Warstwy skóry
+
+[Spis treści](../../course.md) · [Praktyka](praktyka.md) · [Materiały](media.md)
+
+**Projekt do niezależnej recenzji dermatologicznej.** Cel tematu 2500–3500 słów. Warsztaty wykorzystują autorskie modele papierowe oraz fikcyjne opisy. Nie wykonujemy badań na skórze uczestników, nie powodujemy zmian, nie pobieramy materiału i nie zalecamy leczenia.
+
+## 2.1.1. Naskórek
+
+Naskórek stanowi najbardziej powierzchowną część skóry. Zbudowany jest z nabłonka wielowarstwowego płaskiego rogowaciejącego. Keratynocyty w kolejnych warstwach różnią się stopniem dojrzewania, a ich przemiany współtworzą barierę. Warstwa rogowa ogranicza utratę wody i przenikanie czynników zewnętrznych. Naskórek nie zawiera własnej sieci naczyń krwionośnych; pozostaje zależny od zaopatrzenia przez tkanki położone głębiej. Melanocyty uczestniczą w nadawaniu barwy i ochronie przed promieniowaniem UV, ale pigmentacja nie powinna być utożsamiana z rozpoznaniem choroby.
+
+W typowym naskórku wyróżnia się warstwę podstawną, kolczystą, ziarnistą i rogową. W grubej skórze dłoni i podeszew występuje również warstwa jasna. Różnice budowy związane są z funkcjami części ciała. Naskórek nie jest więc warstwą o jednakowej grubości w każdym miejscu.
+
+W praktyce dydaktycznej można porównywać schematy anatomiczne i odróżniać widoczną powierzchnię od struktur niewidocznych. Sam obraz łuszczenia nie informuje wiarygodnie o wszystkich przyczynach ani rzeczywistej głębokości procesu. [OpenStax 5.1](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin) zawiera schematy i przykładowe obrazy budowy skóry; w tym kursie pozostają wyłącznie odsyłaczami.
+
+## 2.1.2. Skóra właściwa
+
+Skóra właściwa jest tkanką łączną pod naskórkiem. Zawiera między innymi włókna kolagenowe i sprężyste, naczynia, nerwy oraz struktury związane z przydatkami. Część brodawkowa położona powierzchownie współtworzy połączenie z naskórkiem; głębsza część siateczkowa zawiera bardziej zwarte pęczki włókien łącznotkankowych. Rozdzielenie tych warstw w modelu pomaga zrozumieć, dlaczego dane o powierzchni nie rozstrzygają wszystkich zjawisk w tkankach.
+
+Strefa błony podstawnej stanowi ważny obszar połączenia naskórka i skóry właściwej. Jej szczegółowa architektura ma znaczenie w medycynie, również przy interpretacji zmian pęcherzowych. Nie przypisujemy jednak poziomu rozdzielenia warstw na podstawie samego słowa „pęcherz” w opisie. To wymaga właściwych badań i kompetentnej interpretacji. [DermNet, Structure of the dermis and subcutis](https://dermnetnz.org/cme/principles/structure-of-the-dermis-and-subcutis) opisuje budowę warstw i strefę połączenia.
+
+## 2.1.3. Tkanka podskórna
+
+Tkanka podskórna leży poniżej skóry właściwej. Zawiera tkankę łączną i tłuszczową, w zmiennych proporcjach. Uczestniczy w izolacji cieplnej, magazynowaniu energii i amortyzacji. Grubość różni się zależnie od lokalizacji i między osobami.
+
+Warto zauważyć różnicę terminologiczną. OpenStax 5.1 opisuje skórę w ścisłym znaczeniu jako naskórek i skórę właściwą, a hipodermę jako warstwę leżącą pod skórą. [DermNet – Structure of normal skin](https://dermnetnz.org/topics/the-structure-of-normal-skin) przedstawia trzy części w klinicznym schemacie. Oba ujęcia można stosować, dopóki jawnie podajemy konwencję. Nie ma potrzeby uznawać jednego źródła za błędne wyłącznie na podstawie liczby warstw.
+
+![Schemat trzech przedziałów: naskórek, skóra właściwa z dwiema częściami i tkanka podskórna; bez zachowania skali](schemat.svg)
+
+Schemat autorski, pojęciowy, nie histologiczny i nie przedstawiający realnej osoby. Pokazuje kolejność, ale nie proporcje ani rzeczywistą głębokość klinicznej zmiany.
+
+| Przedział | Główna funkcja pojęciowa | Czego sam opis powierzchni nie ustala |
+|---|---|---|
+| Naskórek | Bariera | Przyczyny uszkodzenia bariery. |
+| Skóra właściwa | Podpora, unaczynienie i unerwienie | Dokładnej głębokości procesu. |
+| Tkanka podskórna | Izolacja i amortyzacja | Rodzaju tkanki zmienionej w rzeczywistej chorobie. |
+
+W praktyce opisuj nazwę struktury, lokalizację, źródło danych i granicę obserwacji. Nie wolno na potrzeby nauki uciskać zmian, nacinać skóry, pobierać materiału ani odtwarzać uszkodzeń. W rzeczywistej sytuacji objawów ciężkiego zakażenia, nasilonego bólu z gwałtownym pogorszeniem lub innych oznak zagrożenia potrzebna jest profesjonalna pomoc niezależnie od modelu anatomicznego.
+
+Przejdź do [trzech stacji i sześciu kart](praktyka.md) oraz [H5P](warstwy.h5p).
