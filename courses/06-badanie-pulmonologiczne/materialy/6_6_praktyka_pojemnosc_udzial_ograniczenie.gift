@@ -1,0 +1,71 @@
+::PULM_FORM_6_06_POJEMNOSC_01::P wynosi 12, Z wynosi 9, R wynosi 8. Liczba nieprzyjętych zgłoszeń wynosi {
+=Jeden#Dziewięć minus osiem
+~Cztery#To wolne miejsca
+~Dwanaście#To pojemność
+}
+
+::PULM_FORM_6_06_POJEMNOSC_02::A przyjęła 8, B przyjęła 6, P A wynosi 12. Udział A w sumie to {
+=8/14#Mianownikiem jest suma R
+~8/12#To wykorzystanie A
+~6/14#To udział B
+}
+
+::PULM_FORM_6_06_POJEMNOSC_03::A przyjęła 8 i ma 12 miejsc. Wykorzystanie A wynosi {
+=8/12#P jest mianownikiem
+~8/14#To inny ułamek
+~12/8#Odwrócono licznik
+}
+
+::PULM_FORM_6_06_POJEMNOSC_04::Lokale mają granice 8 i 4, limit wspólny 10. Górna granica sumy wynosi {
+=Dziesięć#Obowiązuje również limit wspólny
+~Dwanaście#Pomijamy wspólny limit
+~Dwadzieścia dwa#Nie dodaje się C do granic
+}
+
+::PULM_FORM_6_06_POJEMNOSC_05::Czy obliczona granica sumy jest faktycznym przyjęciem {
+=Nie#To możliwość, nie zapis R
+~Tak zawsze#Brakuje informacji o R
+~Tak przy dodatnich zgłoszeniach#Dodatnie zgłoszenia nie dowodzą realizacji
+}
+
+::PULM_FORM_6_06_POJEMNOSC_06::A maksymalnie 7, B maksymalnie 6, suma 9. Minimalna A wynosi {
+=Trzy#B może uzupełnić najwyżej sześć
+~Zero#B przekroczyłaby granicę
+~Siedem#To maksimum A
+}
+
+::PULM_FORM_6_06_POJEMNOSC_07::A maksymalnie 7, B maksymalnie 6, suma 14. Czy istnieje para {
+=Nie#Łącznie co najwyżej trzynaście
+~Tak po zaokrągleniu#Nie zmieniamy danych
+~Tak przy A równej 7#B musiałaby wynosić siedem
+}
+
+::PULM_FORM_6_06_POJEMNOSC_08::R A maleje z 9 na 8, suma maleje z 15 na 10. Udział A {
+=Rośnie#Z 60 do 80 procent
+~Maleje#Licznik maleje, ale zmienia się mianownik
+~Nie zmienia się#Ułamki nie są równe
+}
+
+::PULM_FORM_6_06_POJEMNOSC_09::Czy udział B dopełnia udział A do jedności przy dwóch rozłącznych kategoriach {
+=Tak#Oba udziały mają wspólną sumę
+~Nie nigdy#Mają wspólny mianownik
+~Tylko gdy pojemności równe#Pojemności nie są mianownikami udziału
+}
+
+::PULM_FORM_6_06_POJEMNOSC_10::Czy wykorzystanie B dopełnia wykorzystanie A do jedności {
+=Niekoniecznie#Mianowniki są lokalne
+~Zawsze#Nie ma takiej reguły
+~Tylko przy parzystych liczbach#Parzystość nie rozstrzyga
+}
+
+::PULM_FORM_6_06_POJEMNOSC_11::M3 ma A 4, B 5 i deklarowaną sumę 8. Co zapisać {
+=Niezgodność sumy#Cztery plus pięć daje dziewięć
+~A musi być błędne#Nie wiemy które pole jest błędne
+~B musi być błędne#Nie wiemy które pole jest błędne
+}
+
+::PULM_FORM_6_06_POJEMNOSC_12::Co oznacza wykonalna para w tej pracowni {
+=Zgodność z regułami katalogu#To papierowy model
+~Potwierdzony wynik kliniczny#Nie ma danych medycznych
+~Pewność faktycznego przyjęcia#Możliwość nie jest obserwacją
+}
