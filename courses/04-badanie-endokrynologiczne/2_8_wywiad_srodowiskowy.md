@@ -1330,3 +1330,21 @@ Dobrze przeprowadzony wywiad środowiskowy nie obiecuje znalezienia jednej przyc
 25. World Health Organization. **Environmental Health Criteria and chemical risk assessment resources.** Dostęp: https://www.who.int/health-topics/chemical-safety
 
 > **Uwaga aktualizacyjna:** źródła internetowe i akty prawne należy sprawdzać ponownie przed wykorzystaniem materiału w praktyce. W szczególności należy korzystać z aktualnego tekstu przepisów, lokalnych procedur medycyny pracy i najnowszych wytycznych dla konkretnego czynnika. Materiał ma charakter dydaktyczny i nie zastępuje indywidualnej konsultacji medycznej, toksykologicznej ani oceny higieny pracy.
+
+## 29. Pracownia dokumentacyjna — źródło twierdzenia o możliwej ekspozycji
+
+[ATSDR: Taking an Exposure History Case Study](https://www.atsdr.cdc.gov/environmental-medicine/hcp/csemtakinganexposurehistory/index.html) (aktualizacja 9.09.2026) omawia znaczenie wywiadu środowiskowego i zawodowego przy nieswoistych objawach. [WHO: Human Health Risk Assessment Toolkit, wyd. 2](https://www.who.int/publications/i/item/9789240035720) rozróżnia informacje o zagrożeniu, ekspozycji i odpowiadającym im ryzyku. W tym ćwiczeniu nie wykonujemy oceny ryzyka chemicznego, nie pobieramy materiałów ani nie analizujemy rzeczywistej ekspozycji. Posługujemy się wyłącznie hipotetycznymi informacjami, bez danych osobowych i nazw produktów. 
+
+| Karta | Modelowy zapis | Właściwe rozróżnienie |
+|---|---|---|
+| WS1 | Dokument opisuje zagrożenie związane z produktem, ale brak informacji o kontakcie konkretnej osoby. | Zagrożenie nie przesądza o indywidualnej ekspozycji. |
+| WS2 | Data dokumentu jest znana, czas możliwego kontaktu nieustalony. | Nie utożsamiać daty dokumentu z datą kontaktu. |
+| WS3 | W notatce wskazano nowy objaw po zmianie miejsca pracy. | Zależność czasowa nie rozstrzyga przyczyny. |
+| WS4 | W źródle opisano ogólną populację, lecz użyto twierdzenia o konkretnej osobie. | Zachować zakres danych i nie przypisywać indywidualnego efektu. |
+| WS5 | Nie ma informacji o wcześniejszej sytuacji zdrowotnej. | Oznaczyć brak; nie wnioskować, że wcześniej nie występowały objawy. |
+| WS6 | Nowe ciężkie pogorszenie w trakcie zbierania informacji. | W realnym zagrożeniu pilna pomoc, bez czekania na dokumentację. |
+
+Student przygotowuje cztery pola: źródło, czas, kontekst i brak. Nie stwierdza zatrucia ani nie proponuje metod oczyszczania organizmu. Prowadzący sprawdza poprawność odróżnienia faktu od hipotezy oraz nieprzekraczanie granic kompetencji. W razie rzeczywistego zagrożenia pierwszeństwo ma odpowiednia pomoc medyczna.
+
+[H5P — cztery pola informacji o ekspozycji](h5p/02_08_cztery_pola_wywiadu_srodowiskowego.h5p): cztery hotspoty, cztery wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i opis. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle. Źródła odczytano 27.12.2026; materiał i pakiet do niezależnej recenzji klinicznej.
+
