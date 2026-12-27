@@ -79,6 +79,79 @@ flowchart TD
 
 Zaliczenie: po 0–4 punkty za rozróżnienia immunologiczne, wywiad i dokumentację, ocenę informacji, prawidłowe obliczenie oraz rozpoznanie sytuacji alarmowej. Próg dydaktyczny 16/20 po naprawieniu błędów krytycznych. 
 
+
+## 6. Pracownia D — ten sam wynik, różne populacje i różne mianowniki
+
+W rozważaniach o badaniach alergologicznych ważna jest różnica między techniczną możliwością pomiaru przeciwciał a znaczeniem wyniku dla konkretnego pytania klinicznego. Europejskie Towarzystwo Alergologii i Immunologii Klinicznej w wytycznej rozpoznawania alergii pokarmowej zależnej od IgE [5] kładzie nacisk na ukierunkowany wywiad i dobór dalszej diagnostyki do problemu. Uzasadnieniem rozpoczęcia warsztatu od kontekstu jest możliwość błędnego przypisania dodatniego pomiaru do choroby. W praktyce klinicznej metoda, cel oraz populacja mają znaczenie; w tej pracowni nie wykonujemy żadnych pomiarów ani nie wyliczamy indywidualnego ryzyka.
+
+### Stanowisko D1. Dwie tablice po sto umownych przypadków
+
+Zakładamy całkowicie abstrakcyjny wynik binarny i umowną klasyfikację referencyjną. Model nie odpowiada żadnemu rzeczywistemu testowi alergologicznemu ani wartości granicznej. W roboczym opisie, przygotowanym celowo jako zadanie audytowe, napisano, że obie grupy mają tę samą czułość i swoistość, a różnią się udziałem etykiety R+. Sprawdź to twierdzenie przed wyciągnięciem wniosku.
+
+| Grupa | Dodatni przy etykiecie R+ | Ujemny przy R+ | Dodatni przy R− | Ujemny przy R− |
+|---|---:|---:|---:|---:|
+| A (100 kart) | 18 | 2 | 18 | 62 |
+| B (100 kart) | 36 | 4 | 12 | 48 |
+
+**Uwaga dotycząca doboru liczb:** w grupie A czułość modelowa wynosi 18/20 = 90%, a swoistość 62/80 = 77,5%. W grupie B wynosiłyby one odpowiednio 36/40 = 90% i 48/60 = 80%. Swoistości nie są identyczne; właśnie dlatego najpierw sprawdzamy zdanie opisujące tabelę. Skoryguj je: obie grupy mają jednakową czułość, ale różnią się również swoistością. Nie wolno przypisywać całej zmiany udziału potwierdzeń wyłącznie udziałowi etykiety R+ w grupie na podstawie tych dwóch zestawów.
+
+Następnie prowadzący podaje **zmieniony model A2**: 18 dodatnich i 2 ujemne przy R+, 16 dodatnich i 64 ujemne przy R−. Tym razem wartości czułości i swoistości są równe modelowi B: 90% i 80%. Stosujemy tylko A2 i B do porównania wpływu składu grup.
+
+| Wielkość | A2 | B |
+|---|---:|---:|
+| Udział R+ w grupie | 20/100 = 20% | 40/100 = 40% |
+| Czułość względem R+ | 18/20 = 90% | 36/40 = 90% |
+| Swoistość względem R− | 64/80 = 80% | 48/60 = 80% |
+| Udział R+ wśród dodatnich | 18/34 = 52,94% | 36/48 = 75% |
+| Udział R− wśród ujemnych | 64/66 = 96,97% | 48/52 = 92,31% |
+
+Obliczenia dotyczą wyłącznie fikcyjnej klasyfikacji. Przykład nie służy wyznaczaniu progów, interpretacji rzeczywistego stężenia IgE ani ocenie, czy konkretna osoba może spożyć produkt. Wartość predykcyjna wymaga odpowiedniej definicji choroby i metody odniesienia; zastosowanie do innych grup bez sprawdzenia założeń byłoby nieuprawnione. Uczestnik powinien umieć wyjaśnić zmianę mianownika, zamiast wypowiadać się o konkretnych decyzjach żywieniowych.
+
+### Stanowisko D2. Sprawdź, co właściwie zmierzono
+
+Otrzymujesz cztery syntetyczne opisy: dodatni pomiar swoistych przeciwciał, opis przebytego zdarzenia, uogólnione twierdzenie reklamowe o „odporności” oraz liczbę punktów z własnego kwestionariusza. Dla każdej karty określ rodzaj danych i pytanie, na które nie można odpowiedzieć za jej pomocą. Jedna karta może mieć wartość informacyjną dotyczącą przebytej reakcji, lecz nie wystarczać do ustalenia mechanizmu. Inna opisuje określony analit, lecz nie ustala samodzielnie klinicznej alergii.
+
+| Karta | Dane w modelu | Pole nieuprawnionego wniosku |
+|---|---|---|
+| M1 | Wynik swoisty bez historii ekspozycji | Czy występowała reakcja kliniczna? |
+| M2 | Zapis zdarzenia bez kompletnej listy składników | Który składnik miał znaczenie? |
+| M3 | Wysoki wynik panelu IgG | Czy jest dowód alergii, nietolerancji lub potrzeby eliminacji? |
+| M4 | Reklamowy opis zmiany punktacji | Jaka jest definicja wyniku i walidacja w danej populacji? |
+
+W przypadku M3 przydatnym źródłem do omówienia jest informacja AAAAI [6] o braku podstaw stosowania paneli IgG jako rozpoznania alergii lub nietolerancji pokarmowej. Wyjaśniamy tę niepewność bez zawstydzania osoby, która otrzymała taki raport. Nie zalecamy ani ponownego narażenia, ani eliminacji produktu, ani suplementu na podstawie kart warsztatowych.
+
+### Stanowisko D3. Sześć przypadków dotyczących zakresu danych
+
+| Karta | Sytuacja w fikcyjnym modelu | Odpowiedź i uzasadnienie |
+|---|---|---|
+| DI1 | W modelu A wszystkie dodatnie karty uznano za R+. | Wśród 36 dodatnich 18 ma R+; pozostałych 18 ma R−. Wynik nie jest etykietą referencyjną. |
+| DI2 | W modelu B uczestnik liczy 36/100 i nazywa wynik czułością. | To udział prawdziwie dodatnich w całej grupie; czułość liczymy w odniesieniu do 40 kart R+. |
+| DI3 | Uznano A i B za różniące się wyłącznie składem grupy. | Skontrolować swoistość, następnie użyć modelu A2 i B do takiego porównania. |
+| DI4 | Do raportu M1 dopisano stopień ciężkości choroby, choć brak opisu zdarzeń. | Nie wnioskować o ciężkości przebiegu z samego wyniku; właściwy specjalista ocenia kontekst. |
+| DI5 | Sprzedawca panelu powołuje się na bardzo dużą liczbę mierzonych parametrów. | Ilość parametrów nie stanowi walidacji diagnostycznej; żądać informacji o badaniach i przeznaczeniu metody, bez kwalifikowania osób. |
+| DI6 | Osoba w fikcyjnym opisie nagle ma objawy oddechowe i krążeniowe po ekspozycji. | Przerwać zabawę w interpretację tabel; w realnym zagrożeniu natychmiast wezwać pomoc (112/999). |
+
+### Stanowisko D4. Komunikat bez stygmatyzacji
+
+Przygotuj dla fikcyjnej osoby trzy zdania. Pierwsze wskazuje, co naprawdę zapisano: „W raporcie oznaczono swoiste przeciwciała”. Drugie określa ograniczenie: „Brak danych pozwalających ustalić kliniczne znaczenie tego wyniku”. Trzecie wskazuje bezpieczny kierunek: „Zestawienie raportu z przebiegiem zdarzeń wymaga właściwej konsultacji”. Nie używaj określenia „słaba odporność”, jeżeli tego nie mierzono, i nie sugeruj, że osoba odpowiada moralnie za występowanie reakcji. W szczególności nie twórz gotowego planu leczenia, diety, diagnostyki lub zaleceń dotyczących ekspozycji.
+
+### Stanowisko D5. Audyt informacji o jakości metody
+
+W fikcyjnym abstrakcie pojawia się zdanie „test jest skuteczny w 90 procentach”. W grupie A2 czułość wynosi 90%, lecz nie jest to wystarczająca charakterystyka całego modelu. Najpierw ustal, jak nazwano miarę, wobec jakiej klasyfikacji ją wyznaczono i jaki jest mianownik. Następnie zapytaj, czy grupa uczestników odpowiada grupie, dla której ktoś próbuje sformułować wniosek. W ćwiczeniu nie wystawiamy ocen konkretnym laboratoriom ani nie testujemy produktów. Porównujemy napisy na kartach z dostarczonymi fikcyjnymi liczbami.
+
+Przygotuj trzy kartoniki opisujące status danych: określone, nieokreślone i sprzeczne. Karta P zawiera liczbę oraz nazwę wskaźnika i mianownik. Karta Q zawiera samą liczbę, karta R zawiera dwa niezgodne mianowniki. Zaznacz P jako określoną względem tych pól (nie oznacza to jeszcze poprawności pomiaru), Q jako nieokreśloną, R jako sprzeczną. W żadnym z przypadków nie uzupełniaj liczby przez domysł.
+
+Na zakończenie przypisz pytania audytowe do dwóch ról: recenzenta metodologicznego i specjalisty oceniającego znaczenie kliniczne. Pierwsza rola sprawdzi definicję populacji, klasyfikacji referencyjnej i obliczeń; druga oceni miejsce badania w kontekście rzeczywistej opieki, jeżeli jest do tego uprawniona. Własnym zadaniem uczestnika jest wykrycie luki i przekazanie neutralnego pytania. Nie jest nim dobieranie realnych badań lub diagnoz. 
+
+### Samoocena
+
+Przelicz niezależnie równania dla A2 i B, następnie sprawdź, czy wszystkie cztery liczby w każdej tablicy sumują się do 100. Oceń każdą kartę według dwóch kryteriów: rozpoznanie właściwego mianownika lub rodzaju informacji oraz uzasadniona granica wnioskowania. Jeżeli odpowiedź proponuje eksperyment żywieniowy na człowieku, należy ją poprawić niezależnie od poprawności arytmetycznej. Warsztat ocenia kompetencje analityczne, nie uprawnienia kliniczne.
+
+### Interaktywny H5P
+
+[Wynik, wywiad, grupa i wniosek](h5p/12_1_wynik_wywiad_grupa_wniosek.h5p) — autorska klikana infografika pojęciowa, cztery wybierane etapy oraz trzy pytania decyzyjne z objaśnieniami. GIF: cztery klatki/3,2 s, bez zapętlenia. Autor: opracowanie kursowe z pomocą ChatGPT, 27.12.2026; bez cudzych zdjęć, dźwięku i danych osobowych. Tekstowa alternatywa: tablice D1–D3. Pakiet content-only, zależności w manifeście; działanie i dostępność na platformie docelowej do weryfikacji. Odrębna licencja publiczna materiału własnego nie została ustalona.
+
+
 ## Bibliografia
 
 1. ASCIA. *Allergy Testing*. [Informacja o testach](https://allergy.org.au/patients/fast-facts/allergy-testing-2/).
@@ -86,4 +159,7 @@ Zaliczenie: po 0–4 punkty za rozróżnienia immunologiczne, wywiad i dokumenta
 3. ASCIA. *Food Allergy Testing*. [Informacje](https://allergy.org.au/patients/food-allergy-4/).
 4. Resuscitation Council UK. *Special circumstances guidelines*. 2025. [Sekcja dotycząca anafilaksji](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines).
 
-Źródła sprawdzono 24.12.2026; niezależna recenzja i próba importu Moodle pozostają do wykonania.
+5. EAACI. [Guidelines on the diagnosis of IgE-mediated food allergy](https://eaaci.org/guidelines-position-papers/eaaci-guidelines-on-the-diagnosis-of-ige-mediated-food-allergy/), EN, wytyczna i omówienie wydawcy.
+6. AAAAI. [The myth of IgG food panel testing](https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/igg-food-test), EN; informacja towarzystwa. Oba źródła odczytano 27.12.2026; publiczne odsyłacze, bez reprodukcji materiałów.
+
+Źródła 1–4 sprawdzono 24.12.2026; niezależna recenzja i próba importu Moodle pozostają do wykonania.
