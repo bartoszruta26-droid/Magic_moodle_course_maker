@@ -109,6 +109,38 @@ W drugim etapie karta podaje jedynie etykietę „standard care”. Zadaniem jes
 
 W dwóch wymyślonych grupach po 60 uczestników odnotowano dane końcowe dla 48 i 54 osób. Kompletność wynosi 80% i 90%, różnica 10 punktów procentowych; to 6 kart więcej w grupie drugiej. Nie jest to różnica skuteczności ani ryzyka szkód. [CONSORT 2025, pozycja 27](https://www.consort-spirit.org/item27-harms) [6] wymaga odpowiedniej prezentacji informacji o szkodach według grup; zdarzenie niepożądane nie zawsze jest skutkiem interwencji. Nie wyprowadzamy wniosków o bezpieczeństwie z samego odsetka kompletności. Dwa punkty za każdą kartę FZ7–12 i cztery za rachunek wraz z ograniczeniem. Dotychczasowe animowane H5P pozostaje bez zmian; dodatkowe ćwiczenie tekstowe, do niezależnego przeglądu.
 
+## Pracownia VI. Definicja wyniku, czas obserwacji i niepewność
+
+Opis efektu technologii powinien odpowiadać na rzeczywiste pytanie badania. [CONSORT 2025, pozycja 14](https://www.consort-spirit.org/item14-outcomes) [7] wskazuje, że dla każdego wyniku należy określić mierzoną zmienną, sposób jej analizy na poziomie uczestnika, sposób podsumowania grupy oraz punkt czasowy. Nie można zastąpić tego opisu słowem „poprawa”. Na przykład zmiana od stanu wyjściowego i wartość końcowa mogą wymagać innej interpretacji. Wynik zmierzony bezpośrednio po zdarzeniu nie odpowiada sam przez się na pytanie o trwałość korzyści. [CONSORT 2025, pozycja 26][8] odnosi się do raportowania liczebności, wyniku w grupach, oszacowania różnicy i jej precyzji. Standard raportowania nie jest gwarancją skuteczności ani bezpieczeństwa.
+
+### Stacja VI.1. Dwie różne definicje wyniku
+
+Na całkowicie fikcyjnych kartach technologia X jest porównana z metodą Y. Pierwsza karta opisuje średnią zmianę umownej miary funkcji po tygodniu, druga liczbę osób spełniających wcześniej określone kryterium po miesiącu. Uczestnik zapisuje, że miary nie są zamienne. Nie definiujemy klinicznego progu, nie przypisujemy go konkretnym urządzeniom, osobom ani chorobom.
+
+| Pole | Pytanie do raportu |
+|---|---|
+| Zmienna | Co rzeczywiście mierzono? |
+| Metryka | Czy analizowano zmianę, wartość końcową lub inną miarę? |
+| Agregacja | Czy podano średnią, odsetek czy inną charakterystykę? |
+| Czas | Czy wynik dotyczy tego samego punktu obserwacji? |
+
+### Stacja VI.2. Sześć kart krytycznej lektury
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| FZ13 | W tytule „poprawa funkcji”, w danych jedynie krótkotrwałe samopoczucie. | Zachować faktyczną zmienną, nie rozszerzać wniosku. |
+| FZ14 | Wynik bezpośredni i miesięczny przedstawiono jako zamienne. | Rozdzielić punkty czasowe. |
+| FZ15 | Średnia grupowa została uznana za wynik każdego uczestnika. | Odróżnić podsumowanie od danych indywidualnych. |
+| FZ16 | Wynik korzystny opisano bez zaplanowanego wyniku głównego. | Sprawdzić protokół i kompletność raportowania; nie zakładać celowego zatajenia. |
+| FZ17 | Brak przedziału ufności. | Odnotować nieznaną precyzję; nie deklarować pewności efektu. |
+| FZ18 | Dane syntetyczne przedstawiono jako parametry zabiegu. | Wycofać twierdzenie; nie ustalać żadnych parametrów ani nie uruchamiać urządzeń. |
+
+### Stacja VI.3. Model niepewności
+
+Hipotetyczna różnica średnich X−Y wynosi 0,8 jednostki, a umowny przedział ufności 95% od −0,4 do 2,0 jednostek. Przedział obejmuje zero, a także różnice dodatnie i ujemne. Nie można stwierdzić równoważności metod wyłącznie na podstawie takiego przedziału. Nie podano skali znaczenia praktycznego, więc nie przypisujemy różnicy znaczenia klinicznego. W drugim raporcie brakuje przedziału; uczestnik nie wylicza go bez danych ani nie uzupełnia domysłem. Oceniane są mianownik, definicja wyniku, interpretacja ograniczeń oraz zachowanie bezpieczeństwa. Dotychczasowy H5P pozostaje powiązany z warsztatem, a karty stanowią jego tekstowe uzupełnienie.
+
+[8]: https://www.consort-spirit.org/item-26-numbers-analysed
+
 ## 8. Źródła
 
 1. NICE. Osteoarthritis in over 16s: diagnosis and management. NG226. 2022. [Zalecenia](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations).
@@ -119,5 +151,8 @@ W dwóch wymyślonych grupach po 60 uczestników odnotowano dane końcowe dla 48
 
 5. CONSORT 2025. [Item 24a: Intervention and comparator](https://www.consort-spirit.org/item24a-interventionandcomparator), EN.
 6. CONSORT 2025. [Item 27: Harms](https://www.consort-spirit.org/item27-harms), EN. Odsyłacze zweryfikowano 27.12.2026.
+
+7. CONSORT 2025. [Item 14: Outcomes](https://www.consort-spirit.org/item14-outcomes), EN.
+8. CONSORT 2025. [Item 26: Numbers analysed](https://www.consort-spirit.org/item-26-numbers-analysed), EN. Odczyt 27.12.2026.
 
 Recenzja przez fizjoterapeutę z kompetencjami w fizykoterapii i próbny import Moodle pozostają otwarte.
