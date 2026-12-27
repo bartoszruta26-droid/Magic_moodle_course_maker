@@ -705,7 +705,7 @@ Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta określa m.in. prawo pacjent
 
 ### 18.2. Rozporządzenie w sprawie dokumentacji medycznej
 
-Na dzień opracowania rozdziału tekst jednolity rozporządzenia Ministra Zdrowia z 6 kwietnia 2020 r. ogłoszono w Dz.U. z 2026 r. poz. 1391. W szczególności:
+Tekst jednolity rozporządzenia Ministra Zdrowia z 6 kwietnia 2020 r. ogłoszono w Dz.U. z 2026 r. poz. 1391; należy uwzględnić również nowelizację z 25 listopada 2026 r., poz. 1573, obowiązującą od 1 grudnia 2026 r. (zob. § 33). W szczególności:
 
 - § 1 określa zasadę prowadzenia dokumentacji elektronicznej oraz warunki dopuszczalnego prowadzenia jej w postaci papierowej;
 - § 2 rozróżnia dokumentację indywidualną i zbiorczą oraz wewnętrzną i zewnętrzną;
@@ -736,7 +736,7 @@ Dane o zdrowiu należą do szczególnych kategorii danych osobowych. W praktyce 
 - ochronę ekranu i dokumentów przed osobami postronnymi;
 - bezpieczne przekazywanie dokumentacji;
 - korzystanie wyłącznie z zatwierdzonych systemów;
-- pseudonimizację materiałów dydaktycznych;
+- stosowanie w tym kursie wyłącznie całkowicie fikcyjnych materiałów dydaktycznych; pseudonimizacja rzeczywistych danych nie oznacza ich anonimizacji;
 - zakaz umieszczania danych pacjenta w prywatnych komunikatorach lub niezatwierdzonych usługach;
 - zgłaszanie incydentów zgodnie z procedurą podmiotu.
 
@@ -1542,5 +1542,23 @@ W opisie:
 **Oczekiwany rezultat:** uczestnik przygotowuje rzetelny, zwięzły i klinicznie użyteczny opis badania fizykalnego, umożliwiający kontynuację opieki bez nadinterpretacji i bez przekraczania kompetencji.
 
 ---
+
+## 33. Warsztat: korekta wpisu i status konsultacji po zmianie przepisów
+
+W oparciu o [Dz.U. 2026 poz. 1391, § 4](https://eli.gov.pl/api/acts/DU/2026/1391/text/O/D20261391.pdf#page=6) oraz [nowelizację poz. 1573](https://eli.gov.pl/eli/DU/2026/1573/ogl) analizujemy wyłącznie fikcyjne karty dokumentacji. Wpisy i ich zmiany wymagają oznaczenia autora; przy błędnym wpisie papierowym zachowuje się widoczny ślad korekty z przyczyną, datą i oznaczeniem osoby. System elektroniczny musi chronić integralność i identyfikowalność. Nowelizacja z 25.11.2026 weszła w życie 1.12.2026; wprowadza m.in. kartę konsultacji oraz opis konsultacji medycznej związane z systemem e-Konsylium (§ 68c–68d). W kursie nie tworzymy rzeczywistych dokumentów systemowych; wymagają one właściwego zakresu i roli. Nie należy traktować samej karty jako potwierdzenia, że powstał także opis konsultacji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| A | Prawa strona w tekście, lewa w tabeli | Zachować rozbieżność, autor potwierdza korektę. |
+| B | Błędny wpis papierowy zaproponowano usunąć | Zachować ślad korekty zgodnie z § 4 ust. 6. |
+| C | Elektronicznie zmieniono jednostkę bez oznaczenia autora | Wskazać konieczność identyfikowalności i integralności. |
+| D | Dostępna karta konsultacji, brak opisu | Nie potwierdzać zakończenia na podstawie samej karty. |
+| E | Materiał ćwiczeniowy miał być kopią autentycznego dokumentu | Użyć całkowicie fikcyjnych danych, nie reprodukować dokumentacji. |
+| F | Zgłoszenie alarmowe, formularz niepełny | W realnym zagrożeniu pomoc natychmiast, nie oczekiwanie na formularz. |
+
+**Stacja 1:** dla A–C rozdziel informację pierwotną, korektę, historię zmiany i odpowiedzialność. **Stacja 2:** dla D–F odróżnij rodzaj dokumentu, potwierdzony status i granicę dalszego działania. [RPP – prawo do dokumentacji](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej) jest uzupełniającym źródłem dotyczącym dostępu, nie podstawą wpisywania danych do materiału edukacyjnego.
+
+[H5P: wpis, korekta, karta, opis](h5p/03_11_wpis_korekta_karta_opis.h5p) — hotspoty, porównanie obrazów, autorski GIF i trzy zadania. Alternatywa tekstowa: tabela i dwie stacje. Źródła PL zweryfikowane 27.12.2026. Recenzja kliniczna, prawna i testy Moodle otwarte; pełny audyt wszystkich aktualizacji prawnych i klinicznych rozdziału pozostaje otwarty.
+
 
 *Koniec rozdziału 3.11. Następny punkt konspektu: 4.1. Wprowadzenie do diagnostyki laboratoryjnej.*

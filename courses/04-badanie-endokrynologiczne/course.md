@@ -430,6 +430,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Funkcjonalna ocena sprawności ruchowej
 
 ### 3.11. Dokumentacja wyników badania fizykalnego
+- [Warsztat korekt i konsultacji oraz H5P](3_11_dokumentacja_wynikow_badania_fizykalnego.md#33-warsztat-korekta-wpisu-i-status-konsultacji-po-zmianie-przepisów) — 6 kart, 2 stacje; do recenzji.
 - Schematyczny zapis badania ogólnego
 - Dokumentowanie parametrów antropometrycznych
 - Dokumentowanie badania tarczycy i węzłów chłonnych
