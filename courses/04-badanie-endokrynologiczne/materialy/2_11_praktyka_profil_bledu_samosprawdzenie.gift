@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_02_11_FORM_PROFIL_BLEDU_01::W stacji A odsetek K→M w dziale A wynosi {
+=4/10#Mianownik to bazowa K w A
+~2/10#To wartość B
+~4/20#Nie cały dział
+}
+
+::ENDO_02_11_FORM_PROFIL_BLEDU_02::Czy zgodność ogółem w A rozstrzyga równość profilu? {
+=Nie#Kierunki różnią się w tabeli
+~Tak#Suma ukrywa kierunki
+~Tak jeśli liczba kart równa#Równe liczebności nie wystarczą
+}
+
+::ENDO_02_11_FORM_PROFIL_BLEDU_03::W stacji B M→K w A i B ma odsetek {
+=3/10 w obu#6/20 i 3/10 są równe
+~6/10 w A i 3/10 w B#Mianownik A to 20
+~1/10 w obu#To odsetek K→M
+}
+
+::ENDO_02_11_FORM_PROFIL_BLEDU_04::Dlaczego ogólna zgodność w B może być różna mimo równego profilu? {
+=Różny skład etykiet bazowych#A ma więcej M z wyższym odsetkiem pomyłek
+~Inna definicja K#Klucz jest wspólny
+~Brak wpisów#Wszystkie wpisy są podane
+}
+
+::ENDO_02_11_FORM_PROFIL_BLEDU_05::W C liczba zapisanych K w A wynosi {
+=10#9 plus 1 daje 10
+~12#12 to bazowa liczba K
+~14#Nie dodajemy do 12 dwóch kart
+}
+
+::ENDO_02_11_FORM_PROFIL_BLEDU_06::W C różnica liczby K zapisanej względem bazowej w B wynosi {
+=+2#6 wobec 4 daje plus 2
+~−2#To różnica A
+~0#Liczba się zmienia
+}
+
+::ENDO_02_11_FORM_PROFIL_BLEDU_07::Czy 8 zapisanych K wobec 8 bazowych wyklucza pomyłki? {
+=Nie#Zmiany mogą się równoważyć
+~Tak#Suma nie pokazuje zamian
+~Tak kiedy równe mianowniki#Równość mianowników nie rozstrzyga
+}
+
+::ENDO_02_11_FORM_PROFIL_BLEDU_08::W D wśród kart o znanym Z odsetek K→M w A wynosi {
+=1/6#Znanych zapisów jest sześć
+~1/8#To dolna granica po uzupełnieniu
+~3/8#To górna granica
+}
+
+::ENDO_02_11_FORM_PROFIL_BLEDU_09::Dwa puste pola w D są {
+=Nieustalone#Brak wpisu pozostał brakiem
+~Oba M#Brak nie jest M
+~Oba K#Brak nie jest K
+}
+
+::ENDO_02_11_FORM_PROFIL_BLEDU_10::W E znak Ł należy w V2 do {
+=M#V2 jawnie zmienia Ł
+~K#To definicja V1
+~Nieustalone#Regułę V2 podano
+}
+
+::ENDO_02_11_FORM_PROFIL_BLEDU_11::Przed porównaniem E potrzebny jest {
+=Wspólny jawny klucz#Definicja musi być porównywalna
+~Identyczna liczba K w zapisie#Napis nie rozstrzyga znaczenia
+~Tylko liczba działów#Nie wystarcza liczba działów
+}
+
+::ENDO_02_11_FORM_PROFIL_BLEDU_12::Co wolno wnioskować z całego modelu? {
+=Właściwości podanych fikcyjnych tabel#Dokumentujemy wyłącznie papierowy model
+~Przyczynę błędów osób#Nie badano osób
+~Wynik kliniczny#Nie zawiera danych medycznych
+}
