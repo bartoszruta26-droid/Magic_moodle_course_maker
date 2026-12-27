@@ -94,11 +94,52 @@ Oceniaj 20 punktami: poprawność mapy mechanizmu (4), rozpoznanie ograniczeń d
 
 Samokontrola: Czy potrafisz wskazać różnicę między uszkodzeniem i dysfunkcją? Czy powtarzanie pomiaru może być przydatne, ale nie może opóźniać pomocy? Dlaczego zapalenie nie zawsze oznacza zakażenie? Dlaczego objaw nie jest rozpoznaniem? Odpowiedzi powinny wskazywać mechanizm, dane i granicę kompetencji, nie tylko odtwarzać definicje.
 
+## 8. Warsztat E. Czynniki ryzyka, mechanizm i przyczynowość
+
+W opisie procesu chorobowego trzeba odróżnić biologicznie wiarygodne wyjaśnienie od empirycznego dowodu jego udziału w konkretnym przypadku. Hipoteza może być racjonalna, ale niekompletna. Czynniki ryzyka są związane z prawdopodobieństwem zdarzenia w określonym kontekście, a nie z pewnością wystąpienia choroby u danej osoby. W ćwiczeniu nie obliczamy indywidualnego ryzyka i nie przypisujemy rozpoznań. Porównujemy jedynie sztuczne zbiory liczebności oraz sformułowania.
+
+CDC w [Field Epidemiology Manual, rozdział Analyzing and Interpreting Data](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html) [5] rozróżnia miary związku i ocenę przyczynowości. Interpretując związek, trzeba uwzględnić m.in. sposób doboru osób, jakość pomiaru, czynniki zakłócające. Definicję czynnika ryzyka porównaj z terminem [Risk Factors w MeSH NLM](https://www.ncbi.nlm.nih.gov/mesh/68012307) [6]. Wnioski o mechanizmach nie powinny usuwać niepewności co do konkretnej etiologii.
+
+### 8.1. Stacja E1. Rachunek na danych umownych
+
+W dwóch fikcyjnych grupach po 100 kart stwierdzono odpowiednio 10 i 5 zdarzeń o jednakowo określonym wyniku. Obie grupy opisują ten sam okres obserwacji. Różnica odsetków = 10% − 5% = 5 punktów procentowych. Iloraz odsetków = 10% / 5% = 2. Żadna z tych liczb nie wskazuje sama w sobie przyczyny. Nie są to dane rzeczywistych pacjentów ani ocena skuteczności konkretnej terapii.
+
+W drugiej parze zbiorów odnotowano 20/200 i 9/90 zdarzeń. Oba odsetki wynoszą 10%, mimo że liczby zdarzeń różnią się ponad dwukrotnie. Uczestnik wyjaśnia, dlaczego samo porównanie liczników prowadzi do błędnego wniosku.
+
+W kolejnej parze kart określono 8/80 i 12/120 zdarzeń w różnych okresach. Oba ilorazy wynoszą 10%, ale bez ujednolicenia czasu nie można automatycznie uznać częstości za porównywalną. Celem jest odróżnienie poprawnej arytmetyki od zasadności interpretacji.
+
+### 8.2. Stacja E2. Czego nie rozstrzyga następstwo czasowe?
+
+Fikcyjna osoba zgłasza osłabienie, po kilku dniach przyjmuje dowolny produkt X, a później informuje o poprawie. W tekście nie ma informacji o innych zdarzeniach, leczeniu, naturalnym przebiegu choroby ani porównaniu. Uczestnicy przygotowują dwie wersje komunikatu: jedną zgodną z faktami, drugą z błędem przyczynowym. Prawidłowy opis zachowuje kolejność zdarzeń, ale nie przypisuje produktowi efektu. W praktyce nie należy na podstawie takiego opisu zachęcać innych osób do stosowania produktu. 
+
+### 8.3. Stacja E3. Sześć kart kontrolnych
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| G | Grupa A: 10/100; B: 5/100 | Oblicz 5 p.p., iloraz 2; brak dowodu przyczynowego. |
+| H | Dwa zbiory mają ten sam odsetek, inne liczebności | Nie utożsamiaj liczby zdarzeń z ryzykiem. |
+| I | Zmieniła się definicja wyniku między dwiema obserwacjami | Najpierw ocenić porównywalność definicji, nie ogłaszać zmiany chorobowości. |
+| J | Obserwacja po produkcie X bez kontroli | Oddziel kolejność i hipotezę. |
+| K | Dwie grupy różnią się strukturą wieku i stanem wyjściowym | Wskazać potencjalne zakłócenie; nie rozstrzygać jego wielkości bez danych. |
+| L | W relacji występuje ciężkie nagłe pogorszenie i dyskusja o mechanizmie | W rzeczywistym zagrożeniu pierwszeństwo ma odpowiednia natychmiastowa pomoc, nie debata. |
+
+Kryterium: odrębnie oceniamy rachunek, poprawne użycie jednostki, ograniczenia i bezpieczeństwo. Nie wykonujemy żadnych eksperymentów na uczestnikach. 
+
+### 8.4. Interaktywna infografika
+
+[H5P: dane, czas, czynnik, wniosek](h5p/13_1_dane_czas_czynnik_wniosek.h5p) — cztery hotspoty, porównanie obrazów, autorska animacja GIF, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: stacje E1–E3. Pakiet wymaga testu renderowania Moodle oraz recenzji klinicznej i metodologicznej.
+
+
 ## Bibliografia — Vancouver
 
 1. National Cancer Institute. Inflammation. NCI Dictionary of Cancer Terms [Internet; dostęp 2026-12-23]. https://www.cancer.gov/publications/dictionaries/cancer-terms/def/inflammation
 2. National Cancer Institute. Edema. NCI Dictionary of Cancer Terms [Internet; dostęp 2026-12-23]. https://www.cancer.gov/publications/dictionaries/cancer-terms/def/edema
 3. World Health Organization. Sepsis [Internet]. 3 May 2024 [dostęp 2026-12-23]. https://www.who.int/news-room/fact-sheets/detail/sepsis
 4. National Institute for Health and Care Excellence. Suspected sepsis in people aged 16 or over: recognition, assessment and early management. NG253. Evaluating risk [Internet]. 2025 [dostęp 2026-12-23]. https://www.nice.org.uk/guidance/ng253/chapter/Evaluating-risk
+
+5. CDC. Field Epidemiology Manual: Analyzing and Interpreting Data. [Internet; 27.12.2026]. https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html
+6. NLM. MeSH: Risk Factors. [Internet; 27.12.2026]. https://www.ncbi.nlm.nih.gov/mesh/68012307
+
+Publiczne odsyłacze EN, bez reprodukcji materiałów źródłowych. Grafiki i animacja H5P opracowane na potrzeby kursu; licencja repo do sprawdzenia przed dystrybucją.
 
 **Przed publikacją:** niezależny przegląd kliniczny, sprawdzenie polskich procedur ratunkowych dla zakresu rzeczywistej praktyki, kontrola redakcyjna i pilotaż w Moodle. Diagram zapisany jako kod z alternatywą tekstową, nie potwierdzono renderowania. Rozdział nie wyczerpuje modułu patologii.

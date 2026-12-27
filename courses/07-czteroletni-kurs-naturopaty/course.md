@@ -57,7 +57,7 @@
 ### Rok I · Semestr II
 
 - **Moduł 13:** Patologia ogólna i patofizjologia
-  - [13.1. Od mechanizmu do obserwacji i bezpiecznej decyzji](13_1_patologia_ogolna_i_patofizjologia.md) — szkic do recenzji.
+  - [13.1. Od mechanizmu do obserwacji i bezpiecznej decyzji](13_1_patologia_ogolna_i_patofizjologia.md) — opracowanie praktyczne do recenzji; [H5P](h5p/13_1_dane_czas_czynnik_wniosek.h5p).
 - **Moduł 14:** Semiologia medyczna
   - [14.1. Wywiad, precyzyjny opis objawów i przekazywanie informacji](14_1_semiologia_medyczna.md) — szkic do recenzji.
 - **Moduł 15:** Higiena medyczna i zdrowie środowiskowe
