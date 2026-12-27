@@ -33,10 +33,19 @@ flowchart TD
 
 Alternatywa tekstowa: ustal cel i zakres, sprawdź potrzebę informacji, odnotuj potwierdzone warunki, rozpoznaj braki oraz właściwy kontakt. W rzeczywistym nagłym zagrożeniu zdrowia lub życia pomoc alarmowa 112/999 ma pierwszeństwo.
 
+## 3. Zgodność identyfikacji i zakresu świadczenia
+
+[WHO – Patient Identification](https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf) [4] wskazuje, że prawidłowe powiązanie osoby z przewidzianą dla niej opieką obejmuje więcej niż samo odnalezienie nazwiska. Zaleca wykorzystanie co najmniej dwóch identyfikatorów związanych z osobą; położenie lub numer sali nie jest właściwym identyfikatorem. [Joint Commission – National Performance Goals 2026](https://digitalassets.jointcommission.org/api/public/content/9ca80055182b4274842a5780a94f2c82?v=149%EF%BF%BD#page=1) [5] przedstawia zbliżony wymóg w kontekście amerykańskiej akredytacji szpitali. Nie są to polskie przepisy ani instrukcja dostępu do realnego systemu.
+
+W przygotowaniu trzeba rozdzielić zgodność identyfikacji, zgodność planowanego świadczenia, zakres informacji i zgodę. Potwierdzenie jednego warunku nie potwierdza pozostałych. W razie niespójności nie zgadujemy, której osoby dotyczy dokument, nie zmieniamy sposobu identyfikacji bez właściwej procedury i nie rozpoczynamy rutynowej czynności na podstawie domysłu. W nagłym zagrożeniu bezpieczeństwo i właściwa pomoc mają pierwszeństwo. W materiałach kursowych używamy wyłącznie umownych kodów, bez nazwisk, dat urodzenia czy numerów dokumentów rzeczywistych osób.
+
 ## Źródła
 
 1. RPP. [Rola świadomej zgody i informacji medycznej](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta), PL.
 2. CDC. [Standard Precautions for All Patient Care](https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html), EN.
 3. NICE. [CG138: Patient experience in adult NHS services](https://www.nice.org.uk/guidance/cg138/evidence/full-guideline-185142637#page=29), EN.
+
+4. WHO. [Patient Identification, Patient Safety Solutions](https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf), 2007, EN.
+5. Joint Commission. [National Performance Goals for Hospitals, 2026](https://digitalassets.jointcommission.org/api/public/content/9ca80055182b4274842a5780a94f2c82?v=149%EF%BF%BD#page=1), EN.
 
 Odczytano 27.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.
