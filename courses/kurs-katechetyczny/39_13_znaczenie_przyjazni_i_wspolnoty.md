@@ -55,10 +55,38 @@ Za każdą kartę przyznaj dwa punkty: za dostrzeżenie potrzeby oraz proponowan
 
 [H5P: cztery wybory wspólnoty](h5p/39_13_cztery_wybory_wspolnoty.h5p) — autorska klikana infografika, porównanie obrazów, krótki GIF, trzy zadania z decyzją. Alternatywa tekstowa: tabela i warsztaty powyżej. Pakiet wymaga testu renderowania Moodle i dostępności.
 
+## Warsztat D. Wspólnota, która jest otwarta na osoby spoza własnej grupy
+
+[KKK 1939–1942](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html) [4] łączy solidarność z braterstwem i odpowiedzialnością społeczną. Wspólnotowa przyjaźń nie oznacza tworzenia kręgu zamkniętego, do którego dostęp zależy od bezwarunkowej lojalności wobec organizatora. Można okazywać szczególną troskę przyjaciołom, jednocześnie respektując prawa, potrzeby i godność osób nieuczestniczących w bliskiej relacji. W czasie zajęć nie oceniamy, kto jest prawdziwym przyjacielem, ani nie rozstrzygamy osobistych więzi uczestników.
+
+W [orędziu Franciszka z 20 listopada 2021 r. na dzień osób z niepełnosprawnościami](https://press.vatican.va/content/francesco/pl/messages/pont-messages/2021/documents/papa-francesco_20211120_messaggio-disabilita.html) [5] papież akcentuje miejsce każdej osoby w życiu Kościoła. W praktycznym projekcie uczestnictwa nie zakładamy, że osoba z niepełnosprawnością zawsze potrzebuje pomocy innej osoby lub że jest wyłącznie odbiorcą inicjatyw. Może sama zaproponować rozwiązanie, odmówić pomocy albo wybrać inną formę udziału.
+
+### Stacja D1. Zaproszenie i granice współpracy
+
+Fikcyjna grupa przygotowuje wspólny projekt edukacyjny. Jedna osoba chce przygotować tekst, inna woli pomóc przez sprawdzenie źródeł, trzecia nie chce brać udziału. Prowadzący proponuje równe poszanowanie tych decyzji oraz uczciwy podział zadań wśród osób, które wyraziły chęć udziału. Nie przedstawia odmowy jako braku solidarności bez znajomości okoliczności. Uczestnik sporządza kartę z trzema polami: zaproszenie, dobrowolny wybór, odpowiedzialność za przyjęte zadanie. Brak odpowiedzi pozostawia jako niewiadomą.
+
+### Stacja D2. Sześć kart decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PW7 | Projekt otwarty dla grupy reklamowany jest jako dostępny tylko dla znajomych organizatora. | Wyjaśnić jawne warunki i unikać arbitralnego wykluczenia. |
+| PW8 | Osoba przyjęła jedno zadanie, dopisano jej dwa kolejne. | Uzgadniać dalszą współpracę; nie utożsamiać jednej zgody z każdą przyszłą. |
+| PW9 | Osoba chce sama zdecydować o formie wsparcia. | Zapytać o preferencje, nie wyręczać bez zgody. |
+| PW10 | Grupa interpretuje odmowę udziału jako powód do publicznego wstydu. | Uszanować granicę, nie oceniać wartości osoby po frekwencji. |
+| PW11 | Wspólnota chce podziękować wolontariuszowi publicznie, ale nie zna jego preferencji. | Uzgodnić formę podziękowania i szanować prywatność. |
+| PW12 | Fikcyjna relacja opisuje groźbę za odejście z grupy. | Nie wymuszać rozmowy z osobą grożącą; szukać bezpiecznego wsparcia i właściwej pomocy. |
+
+### Stacja D3. Różne jednostki w ocenie projektu
+
+W fikcyjnym projekcie zaproszono 20 osób, 12 dobrowolnie wybrało zadanie, pięć odmówiło, trzy nie odpowiedziały. Udziały to 60%, 25% i 15%. Spośród 17 odpowiedzi 12/17 ≈ 70,6% stanowiły decyzje o udziale. Wynik dotyczy odpowiedzi na zaproszenie, nie jakości przyjaźni, wiary czy solidarności. Nie przypisujemy osobom, które nie odpowiedziały, odmowy ani zobowiązania. Po dwa punkty za karty PW7–12, cztery za obliczenia oraz nazwanie ograniczenia. Animowany pakiet wcześniejszego ćwiczenia pozostaje bez zmian; dodatkowe karty stanowią jego tekstowe uzupełnienie.
+
 ## Źródła
 
 1. Franciszek. *Christus vivit*, 25.03.2019, 151–157, PL, odsyłacz powyżej.
 2. Franciszek. *Fratelli tutti*, 3.10.2020, 93–95, EN, odsyłacz powyżej.
 3. Konwencja o prawach dziecka, 1989, art. 12, 15, 16, UNICEF, EN.
+
+4. KKK. [Human solidarity](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html), 1939–1942, EN.
+5. Franciszek. [Orędzie na Międzynarodowy Dzień Osób Niepełnosprawnych](https://press.vatican.va/content/francesco/pl/messages/pont-messages/2021/documents/papa-francesco_20211120_messaggio-disabilita.html), 20.11.2021, PL.
 
 Odczytano 27.12.2026. Odsyłacze publiczne, bez reprodukcji dokumentów, licencje redystrybucyjne niepotwierdzone. Autorskie grafiki H5P; cel 2500–3500 słów, recenzja teologiczna i pedagogiczna oraz Moodle otwarte.
