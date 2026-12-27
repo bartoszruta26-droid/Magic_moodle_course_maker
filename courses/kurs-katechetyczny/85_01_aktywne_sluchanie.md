@@ -86,6 +86,31 @@ W odniesieniu do karty K oficjalna informacja [Rzecznika Praw Dziecka z 12.10.20
 
 W modelowym zestawie 20 parafraz 12 zachowuje treść wypowiedzi i możliwość korekty, 5 zachowuje treść, lecz pomija możliwość korekty, a 3 zawierają dopisane intencje. To rozłączne kategorie opisujące dokumenty: 60%, 25% i 15%. Nie jest to ocena wiary lub moralności osób. Uczestnik przygotowuje neutralną poprawę trzech fikcyjnych komunikatów i zaznacza, czy koryguje sens, formę, czy błędnie przypisany motyw. Po dwa punkty za karty G–L, cztery za obliczenia oraz wskazanie ograniczenia. Animowany pakiet wcześniejszego ćwiczenia pozostaje bez zmian; dodatkowe karty są jego tekstowym rozszerzeniem.
 
+## Warsztat 7. Słuchanie poprzez tekst i komunikację cyfrową
+
+[Fratelli tutti, 200 i 203–205][5] wskazuje, że nie każda intensywna wymiana wiadomości jest dialogiem, a możliwość rozważenia innych perspektyw może pomagać uczciwiej rozpoznawać rzeczywistość. W katechezie prowadzonej na odległość warto rozróżniać wypowiedź, czas jej odczytania i odpowiedź. Brak natychmiastowej reakcji na wiadomość nie jest dowodem lekceważenia, odrzucenia ani zgody. Różne formy komunikowania się mogą być potrzebne dla różnych osób. Uczestnik powinien zachować dobrowolność odpowiedzi i nie oczekiwać od rozmówcy nieprzerwanej dostępności.
+
+### Stacja A. Pełny sens krótkiej wiadomości
+
+Na fikcyjnej karcie widnieje tekst: „Mogę przeczytać materiały, ale nie obiecuję udziału w rozmowie dzisiaj”. W skróconej notatce zapisano wyłącznie „mogę”. Zadanie polega na wskazaniu, która część zmienia znaczenie wypowiedzi, i zaproponowaniu neutralnego streszczenia. Model: „Osoba deklaruje możliwość przeczytania materiałów, nie potwierdza udziału w rozmowie dzisiaj”. Wysłuchanie w formie pisemnej oznacza wierność także zastrzeżeniom i słowom odmowy. Prowadzący nie wykorzystuje rzeczywistych zrzutów ekranu, nie żąda numerów telefonu ani danych kont.
+
+### Stacja B. Sześć kart decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| M | W wiadomości występują dwa możliwe znaczenia, ale jedno przypisano autorowi bez pytania. | Zaznaczyć niepewność i umożliwić autorowi doprecyzowanie. |
+| N | Ktoś nie odpowiedział podczas planowanej dyskusji. | Nie utożsamiać braku odpowiedzi z odmową, zgodą lub złą wolą. |
+| O | Przekazano skrót wypowiedzi bez zastrzeżenia, które ogranicza jej sens. | Poprawić skrót i wyraźnie zaznaczyć korektę. |
+| P | Prowadzący chce publicznie pokazać prywatną wiadomość, aby wykazać rację. | Nie wykorzystać wiadomości bez właściwego uprawnienia; użyć wymyślonej karty. |
+| Q | Uczestnik potrzebuje czasu na zapoznanie się z tekstem. | Pozostawić możliwość późniejszej odpowiedzi, bez przymusu. |
+| R | W fikcyjnej wiadomości pojawia się sygnał realnego zagrożenia. | W sytuacji faktycznej skorzystać z właściwej pomocy; nie zastępować działania dyskusją w grupie. |
+
+### Stacja C. Ocena warunków dialogu
+
+Przygotuj dwa przykłady odpowiedzi: jeden zawiera presję na natychmiastowe wyjaśnienie prywatnych okoliczności, drugi potwierdza otrzymanie wiadomości i daje możliwość dobrowolnej dalszej rozmowy. Rozpoznaj cel oraz ryzyko w każdym z nich. Uczestnik redaguje drugi komunikat tak, aby jasno wskazywał, czego jeszcze nie wiadomo. Nie ustanawia się automatycznej normy czasu reakcji we wszystkich relacjach; pilne sprawy bezpieczeństwa mają inny charakter niż ćwiczenie katechetyczne. Po dwa punkty za każdą kartę, dodatkowo informacja zwrotna o jasności parafrazy i ochronie granic. Nie ocenia się osobistych przekonań. Dotychczasowy H5P pozostaje powiązany z warsztatem, a karty M–R stanowią jego tekstowe uzupełnienie.
+
+[5]: https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=54
+
 ## Ocena
 
 Za każdą kartę A–F przyznaj dwa punkty: jeden za poprawne rozróżnienie wypowiedzi i interpretacji, drugi za odpowiedź respektującą wolność i bezpieczeństwo. Maksymalnie 12 punktów. Błąd dotyczący bezpieczeństwa wymaga omówienia niezależnie od sumy. Ocena ta służy wyłącznie ćwiczeniu, nie ustala progu zaliczenia kursu.
@@ -101,5 +126,7 @@ Za każdą kartę A–F przyznaj dwa punkty: jeden za poprawne rozróżnienie wy
 3. Gov.pl. Informacja o pomocy dla osób doznających przemocy domowej; link powyżej, sprawdzony 27.12.2026.
 
 4. Rzecznik Praw Dziecka. [Telefon Zaufania Rzecznika Praw Dziecka w nowej odsłonie, 12.10.2026](https://brpd.gov.pl/2026/10/12/telefon-zaufania-rzecznika-praw-dziecka-w-nowej-odslonie-kazda-rozmowa-ma-znaczenie/), PL; sprawdzono 27.12.2026.
+
+5. Franciszek. [Fratelli tutti, nr 200, 203–205](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=54), PL; odczyt 27.12.2026.
 
 Dokumenty źródłowe są publicznie dostępne, przywołane własnymi słowami; nie potwierdzono licencji pozwalającej na redystrybucję całości. Nie skopiowano nagrań. Infografika i animacja w pakiecie H5P stanowią autorskie materiały dydaktyczne. 
