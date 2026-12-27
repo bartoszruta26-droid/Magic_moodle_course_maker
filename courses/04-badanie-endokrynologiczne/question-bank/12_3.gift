@@ -1,0 +1,23 @@
+::E123_A1::T stałe, A rośnie o 2 i reszta sumuje się do -2. Co oznacza bilans? {=Suma zmian 0#Wzrost netto równoważy spadek. ~Dwa nowe żetony#Nie ma nowych żetonów w tym modelu. ~T zwiększa się o 2#T pozostaje stałe.}
+
+::E123_A2::A wzrasta o 2 w dwóch kartach. Czy kontrast musi być identyczny? {=Nie#Inne kategorie mogą zmaleć. ~Tak#Wzrost A nie określa pozostałych. ~Tylko przy parzystym T#Parzystość nie rozstrzyga.}
+
+::E123_B1::Czy ten sam wektor netto dowodzi tych samych przejść ID? {=Nie#Różne historie mogą mieć wspólny bilans. ~Tak#Suma nie zachowuje identyfikatorów. ~Tylko gdy C ma zmianę 0#Zero netto nie oznacza braku przejść.}
+
+::E123_B2::C otrzymuje jeden żeton i traci jeden. Zmiana netto C? {=0#Jeden minus jeden daje zero. ~2#Dwa to liczba wejść i wyjść. ~-1#Pomija wejście.}
+
+::E123_C1::A\=4 przy T\=12, potem A\=4 przy T\=16. Udział A? {=Maleje#Mianownik wzrasta. ~Rośnie#Licznik pozostaje ten sam. ~Bez zmian#Zmiana T zmienia udział.}
+
+::E123_C2::A\=4 z 12 i A\=6 z 18. Co jest równe? {=Udział#Obie proporcje wynoszą jedną trzecią. ~Liczba A#Liczby różnią się. ~Długość okna#T wzrosło.}
+
+::E123_D1::A ma 4 żetony, X ma 4, wspólne 2. A lub X? {=6#4+4 minus dwa daje sześć. ~8#Osiem liczy wspólne dwukrotnie. ~2#Dwa to część wspólna.}
+
+::E123_D2::Dodatkowy znak X na żetonie A jest nową jednostką czasu? {=Nie#To odrębna etykieta tego samego ID. ~Tak#Nie zmienia T. ~Tylko gdy X jest czerwony#Kolor nie zmienia definicji.}
+
+::E123_E1::T\=12, A\=5,C\=2, B i D nieznane. Ile B+D? {=5#12 minus 5 minus 2 daje 5. ~0#Braku nie zastępuj zerem. ~7#7 to A+C.}
+
+::E123_E2::B+D\=5 oznacza osobno B\=5,D\=0? {=Nie#Możliwe są inne podziały. ~Tak#Brak podziału. ~Tylko przy dodatnim A#A nie ustala podziału.}
+
+::E123_E3::D\=1 i B+D\=5. B? {=4#B wynika z różnicy, to rekonstrukcja. ~5#5 oznacza sumę. ~1#1 to D.}
+
+::E123_E4::Co podpisać przy porównaniu budżetów? {=T, kategorie, liczby i status zmian#Pozwala ustalić kontrast. ~Tylko udział A#Sam udział nie określa liczby. ~Tylko nazwę karty#Sama nazwa nie zawiera definicji.}
