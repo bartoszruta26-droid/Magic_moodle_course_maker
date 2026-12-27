@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::PULM_03_07_FORM_ZRODLO_FILTR_01::Co oznacza S w papierowym modelu? {
+=Początkowe liczby żetonów w ustalonych pozycjach#Tak, karta wejścia zawiera cztery liczby.
+~Zawsze wartość końcową#Y jest wynikiem po mnożeniu.
+~Rzeczywistą funkcję zdrowotną#Nie posługujemy się danymi medycznymi.
+}
+
+::PULM_03_07_FORM_ZRODLO_FILTR_02::Co oznacza G w modelu? {
+=Współczynniki przypisane poszczególnym pozycjom#Tak, każdy współczynnik ma odpowiadającą pozycję.
+~Nazwy realnych częstotliwości#Pozycje są abstrakcyjne.
+~Wynik końcowy#Y powstaje po mnożeniu.
+}
+
+::PULM_03_07_FORM_ZRODLO_FILTR_03::S w c wynosi 2, G w c wynosi 4. Jaki Y? {
+=8#Tak, mnożymy dwa przez cztery.
+~6#Dodawanie to inna reguła.
+~2#Przy G równym 1 otrzymalibyśmy 2.
+}
+
+::PULM_03_07_FORM_ZRODLO_FILTR_04::Słupki zachowują miejsca, ale maksimum zmienia się z a na c. Co to znaczy? {
+=Inna pozycja ma największą wartość#Tak, zmieniła się relacja wielkości.
+~Etykiety a i c przestawiono#Nie zmieniono etykiet w modelu.
+~Ustalono diagnozę#Nie ma żadnych danych klinicznych.
+}
+
+::PULM_03_07_FORM_ZRODLO_FILTR_05::Dwie różne pary S i G dają ten sam Y. Co wiadomo? {
+=Obie są zgodne z zadanym modelem#Tak, zgodność nie wybiera jednej historii.
+~Obie mają identyczne S#Różne wejścia mogą się kompensować.
+~Ustalono jedyną historię#Jedna wartość wyjściowa nie identyfikuje pary.
+}
+
+::PULM_03_07_FORM_ZRODLO_FILTR_06::G w b wynosi zero, S w b nieznane, skończone. Jaki Y? {
+=Zero w modelu#Tak, reguła mnożenia daje zero.
+~Zawsze nieznany#Tu zero współczynnika ustala wynik.
+~Zawsze jeden#Nie jest to dodawanie.
+}
+
+::PULM_03_07_FORM_ZRODLO_FILTR_07::G w b wynosi 1, S w b nieznane. Jaki Y? {
+=Nieznany#Współczynnik zachowuje nieznaną wartość.
+~Zero#Brak danych nie jest zerem.
+~Jeden#Jeden to współczynnik, nie wynik.
+}
+
+::PULM_03_07_FORM_ZRODLO_FILTR_08::D1 i D2 mają to samo G i inne S. Co wolno stwierdzić? {
+=Zmieniono udokumentowane źródło modelowe#Tak, obie karty wejścia są dostępne.
+~Na pewno zmieniono filtr#G pozostaje bez zmian.
+~Ustalono stan głosu#Nie ma nagrań ani klinicznych wartości.
+}
+
+::PULM_03_07_FORM_ZRODLO_FILTR_09::Y1 ma sumę 16, Y3 jest dwukrotnością Y1. Co z udziałami? {
+=Pozostają takie same#Tak, licznik i mianownik rosną dwukrotnie.
+~Zawsze się podwajają#Iloraz dwóch podwojonych liczb nie zmienia się.
+~Stają się zerowe#Przy tym samym profilu udziały pozostają.
+}
+
+::PULM_03_07_FORM_ZRODLO_FILTR_10::Dwie karty mają po 16 żetonów. Co o profilach? {
+=Mogą być różne#Suma nie zachowuje składników.
+~Muszą być identyczne#Różne zestawy mogą sumować się do 16.
+~Muszą mieć maksimum w a#Maksimum zależy od rozkładu.
+}
+
+::PULM_03_07_FORM_ZRODLO_FILTR_11::Suma wszystkich pozycji wynosi zero. Co z udziałem Y_i w sumie? {
+=Nie jest zdefiniowany#Nie dzielimy przez zero.
+~Zawsze 100 procent#Nie można ustalić takiego udziału.
+~Zawsze zero procent#Dzielenie przez zero nie jest zdefiniowane.
+}
+
+::PULM_03_07_FORM_ZRODLO_FILTR_12::Czy z modelu można rozpoznać stan zdrowia? {
+=Nie, to wyłącznie papierowy model#Tak, zadanie uczy relacji matematycznych.
+~Tak, po maksimum#Największy słupek nie jest wskaźnikiem medycznym.
+~Tak, po sumie#Suma żetonów nie jest pomiarem klinicznym.
+}
