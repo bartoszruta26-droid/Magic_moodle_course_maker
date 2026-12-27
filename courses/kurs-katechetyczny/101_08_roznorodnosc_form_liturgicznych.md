@@ -60,11 +60,45 @@ Alternatywa tekstowa: od opisu przechodzimy do rozpoznania tradycji i języka, n
 
 Roboczy arkusz: po dwa punkty za poprawne rozróżnienie i wskazanie ograniczenia w sześciu kartach, dodatkowo cztery za wskazanie źródła w dwóch stacjach. Nie ocenia się osobistej wiary ani przynależności. Cel objętości 2500–3500 słów pozostaje do realizacji.
 
+## 6. Pracownia C — przekład, adaptacja i status tekstu
+
+Rozpoznanie języka liturgii nie odpowiada jeszcze na pytanie o pochodzenie, przeznaczenie lub status konkretnego tekstu. W [Sacrosanctum Concilium 36](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_sp.html) [5] Sobór rozważa rolę łaciny i języków narodowych w obrządku łacińskim oraz odpowiedzialność właściwych władz. Dokument z 1963 r. należy czytać łącznie z późniejszymi normami, nie jako pełną odpowiedź na bieżący stan prawny. [Dekret wykonujący dyspozycje kan. 838 KPK z 22 października 2021 r.](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/10/22/211022b.html) [6] rozróżnia rolę właściwej konferencji biskupów oraz czynności Stolicy Apostolskiej dotyczące przekładów i adaptacji. Nie należy przenosić tej regulacji mechanicznie na każdą tradycję Kościołów wschodnich. Materiał nie stanowi orzeczenia o legalności poszczególnych celebracji.
+
+### Stacja C1. Metryka przed interpretacją
+
+Zespołom przydzielamy trzy fikcyjne opisy: tekst przetłumaczony do pracowni dydaktycznej, fragment podpisany jako oficjalna księga oraz notatkę o lokalnej potrzebie duszpasterskiej. Zadaniem jest uzupełnienie metryki, nie przygotowanie nowego tekstu liturgicznego. Jeśli na drugiej karcie nie ma wydawcy, daty ani tytułu księgi, sam nagłówek nie wystarcza do potwierdzenia jej statusu. W trzeciej karcie wskazujemy różnicę między potrzebą a formalnym uprawnieniem. Nie wymagamy odgrywania obrzędu.
+
+| Pole | Pytanie |
+|---|---|
+| Rodzaj tekstu | Czy to przekład roboczy, dokument, czy księga? |
+| Przeznaczenie | Czy materiał ma służyć analizie, czy jest opisany jako liturgiczny? |
+| Zakres | Jaka tradycja i wspólnota są wskazane? |
+| Metryka | Kto wydał, kiedy, jaka wersja? |
+| Status | Co można potwierdzić ze źródła, czego nie? |
+
+### Stacja C2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| RL7 | Przekład przygotowany przez kursanta nazwano zatwierdzonym tekstem liturgicznym. | Oznaczyć wersję roboczą i odrębny status. |
+| RL8 | Tłumaczenie internetowe ma nieustalonego wydawcę. | Nie przypisywać zatwierdzenia na podstawie wyglądu. |
+| RL9 | Ulotka powołuje się na konstytucję z 1963 r., ignorując późniejsze normy. | Ustalić chronologię i zakres, nie rozstrzygać konkretnej sprawy bez recenzji. |
+| RL10 | Zastosowano kan. 838 wprost do każdej tradycji wschodniej. | Rozróżnić zakres KPK i właściwe źródła dla Kościołów wschodnich. |
+| RL11 | Osoba pierwszy raz poznaje tradycję w innym języku. | Zaproponować objaśnienie pojęć bez egzaminowania z osobistej wiary. |
+| RL12 | Materiał edukacyjny uznano za źródło formalnych uprawnień. | Rozróżnić nauczanie i ocenę dydaktyczną od norm prawnych. |
+
+### Stacja C3. Różne języki, jeden temat
+
+Uczestnik porównuje nagłówki paragrafu 36 w angielskiej i hiszpańskiej wersji oficjalnej konstytucji. Przygotowuje polski opis tego, czego paragraf dotyczy, bez odtwarzania długich fragmentów. W drugim kroku odnotowuje, że tłumaczenie informacyjne dokumentu soborowego nie jest księgą do sprawowania sakramentu. Prowadzący ocenia zgodność zakresu, daty i metryki, nie proponuje żadnej zmiany obrzędu. Dotychczasowy H5P pozostaje powiązany z czterema polami tematu; nowe stacje rozbudowują alternatywę tekstową. Do recenzji teologicznej i kanonistycznej.
+
 ## Źródła
 
 1. KKK. [Liturgical Diversity and the Unity of the Mystery](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2.html), 1200–1209, EN.
 2. Sobór Watykański II. [Sacrosanctum Concilium](https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html), 4, 22, 37–40, EN.
 3. Sobór Watykański II. [Orientalium Ecclesiarum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html), 2–6, EN.
 4. KKK [wersja hiszpańska](https://www.vatican.va/archive/catechism_sp/p2s1c2a2_sp.html), 1200–1209, do porównania przekładu terminów, ES.
+
+5. Sobór Watykański II. [Sacrosanctum Concilium, nr 36](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_sp.html), ES.
+6. Kongregacja Kultu Bożego i Dyscypliny Sakramentów. [Dekret wykonujący dyspozycje kan. 838 KPK, 22.10.2021](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/10/22/211022b.html), EN.
 
 Źródła odczytano 27.12.2026; odsyłacze bez reprodukcji materiałów źródłowych.
