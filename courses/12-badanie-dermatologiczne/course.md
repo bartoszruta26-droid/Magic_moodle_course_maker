@@ -373,3 +373,5 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 18.3.1. Kryteria i błędy krytyczne
 - 18.3.2. Informacja zwrotna
 - 18.3.3. Ponowne wykonanie
+
+- [3.2 Ekspozycje: wykład](modul-03/03-02/rozdzial.md) · [pracownia](modul-03/03-02/praktyka.md) · [multimedia i H5P](modul-03/03-02/media.md).
