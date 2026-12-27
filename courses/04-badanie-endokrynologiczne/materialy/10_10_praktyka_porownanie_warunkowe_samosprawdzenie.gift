@@ -1,0 +1,71 @@
+::ENDO_FORM_10_10_01_warunek::L ma X 2/8, Y 3/8. Kontrast Y minus X wynosi {
+=1/8#Odejmujesz udziały w tym samym wierszu.
+~3/8#To udział Y, nie różnica.
+~1/3#To nie jest różnica tych ułamków.
+}
+
+::ENDO_FORM_10_10_02_sklad::W A oba warianty mają te same udziały w każdej kategorii, lecz różne udziały łączne. Dlaczego? {
+=Odmienne liczebności kategorii#Struktura dostawy waży udziały.
+~Błąd każdego odczytu#Nie wynika to z tabeli.
+~Wszystkie udziały są równe między kategoriami#L i H są odmienne.
+}
+
+::ENDO_FORM_10_10_03_wagi::Równe wagi kategorii oznaczają {
+=Jawny hipotetyczny wspólny rozkład#Nie jest to koniecznie fizyczna dostawa.
+~Wszystkie dostawy miały jednakowy skład#Wagi umowne nie zmieniają danych.
+~Usunięcie kategorii H#H pozostaje w porównaniu.
+}
+
+::ENDO_FORM_10_10_04_szansa::Udział J wynosi 1/4. Szansa J względem nie-J wynosi {
+=1/3#Jedna część J wobec trzech bez J.
+~1/4#To udział w całości.
+~3#Odwrócono kolejność.
+}
+
+::ENDO_FORM_10_10_05_stala::Iloraz szans Y/X równy 2 w trzech wierszach oznacza {
+=Stałość na skali ilorazu szans#Kontrast udziału może się zmieniać.
+~Udział Y jest dwukrotny względem X#Szansa nie jest udziałem.
+~D zawsze wynosi zero#Stały iloraz 2 nie oznacza równości.
+}
+
+::ENDO_FORM_10_10_06_zero::X ma 0/6, Y ma 2/6. Co można podać? {
+=D wynosi 1/3, iloraz szans nie ma skończonej wartości#Mianownik ilorazu szans to zero.
+~D nie jest dostępne#Mamy oba dodatnie mianowniki udziałów.
+~Należy dopisać jeden J do X#Nie wolno zmieniać fikcyjnych danych.
+}
+
+::ENDO_FORM_10_10_07_zwrot::D kolejno plus 1/5, zero i minus 1/5 oznacza {
+=Zmianę kierunku warunkowego kontrastu#Dwa skrajne wiersze mają przeciwny znak.
+~Jednakowy udział we wszystkich wierszach#Jedynie środkowy kontrast jest zerowy.
+~Brak danych w środku#Zero jest ustalonym wynikiem.
+}
+
+::ENDO_FORM_10_10_08_suma::W C oba udziały łączne są równe. Co dalej? {
+=Zachowaj kontrasty warunkowe#Przeciwne różnice znoszą się w sumie.
+~Usuń przeciwne wiersze#Są częścią danych.
+~Uznaj każdy wiersz za równy#Agregat tego nie dowodzi.
+}
+
+::ENDO_FORM_10_10_09_brak::W D w H wariant Y ma nieudokumentowany udział i brak odczytów. Wniosek? {
+=Nie można ustalić D w H#Brak mianownika nie oznacza zera.
+~D wynosi minus 3/4#Wstawiono nieuzasadnione zero.
+~D wynosi zero#Nie ma porównywalnego odczytu.
+}
+
+::ENDO_FORM_10_10_10_nowe::Po dostawie danych H zmienia się kontrast pełny. Oznacza to {
+=Poszerzenie dostępnego zakresu#Pierwotne dwa wiersze pozostały niezmienione.
+~Obalenie każdego wcześniejszego rachunku#Wniosek o dwóch wierszach był poprawny.
+~Zmianę definicji kategorii#Dostarczono nowe odczyty, nie nową definicję.
+}
+
+::ENDO_FORM_10_10_11_kategoria::Kategoria zawiera wyłącznie kupony z J. Co oznacza równy udział jeden? {
+=Wynik wymuszony definicją zbioru#Nie odpowiada na pierwotne pytanie o wcześniejsze kategorie.
+~Brak jakichkolwiek różnic w tabeli pierwotnej#Dawne kategorie nie są porównane.
+~Potwierdzenie stałego ilorazu szans#Dla udziału jeden iloraz ten nie jest określony.
+}
+
+::ENDO_FORM_10_10_12_zakres::D jest dodatnie w L i ujemne w H. Jaki podpis jest właściwy? {
+=Kierunek zależy od wspólnej kategorii#Podaj także przyjętą skalę.
+~Y zawsze daje większy udział#H przeczy temu zdaniu.
+~X i Y nie dają się nigdy porównać#Możliwe są porównania w poszczególnych wierszach.
+}

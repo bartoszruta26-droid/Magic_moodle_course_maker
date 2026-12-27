@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-labelledby="t d">
+<title id="t">Cztery kroki porównania warunkowego</title>
+<desc id="d">A: skład różny, wspólne udziały. B: stały iloraz szans, zmienne różnice. C: różnica zmienia znak. D: brak odczytów nie jest zerem. Wszystkie dane to fikcyjne papierowe kupony.</desc>
+<rect width="920" height="520" fill="#eef2f6"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Ta sama kategoria, odmienny wariant</text>
+<text x="35" y="74" font-size="17">Katalog kart: X i Y • żadnych danych rzeczywistych</text>
+<rect x="30" y="100" width="420" height="180" rx="14" fill="#dbeafe"/>
+<text x="48" y="129" font-size="21" font-weight="bold">A. Wspólny wiersz</text>
+<text x="48" y="156" font-size="17">L: X 8/40, Y 2/10 → D = 0</text>
+<rect x="60" y="171" width="150" height="15" fill="#1e40af"/><rect x="60" y="197" width="150" height="15" fill="#1e40af"/>
+<text x="223" y="185" font-size="16">1/5</text><text x="223" y="211" font-size="16">1/5</text>
+<text x="48" y="256" font-size="17">Inny skład ≠ inny kontrast warunkowy</text>
+<rect x="470" y="100" width="420" height="180" rx="14" fill="#fef3c7"/>
+<text x="488" y="129" font-size="21" font-weight="bold">B. Wybierz skalę</text>
+<text x="488" y="158" font-size="17">Szanse X: 1/4, 1, 3</text>
+<text x="488" y="185" font-size="17">Szanse Y: 1/2, 2, 6</text>
+<text x="488" y="218" font-size="20" font-weight="bold">Y/X = 2, 2, 2</text>
+<text x="488" y="255" font-size="17">D: 2/15, 1/6, 3/28</text>
+<rect x="30" y="300" width="420" height="190" rx="14" fill="#dcfce7"/>
+<text x="48" y="330" font-size="21" font-weight="bold">C. Zmiana kierunku D</text>
+<path d="M75 405 H400" stroke="#334155" stroke-width="2"/>
+<path d="M110 372 L230 405 L350 438" stroke="#065f46" stroke-width="4" fill="none"/>
+<g font-size="17"><text x="78" y="361">+1/5</text><text x="220" y="394">0</text><text x="332" y="461">−1/5</text><text x="100" y="482">L</text><text x="222" y="482">M</text><text x="345" y="482">H</text></g>
+<rect x="470" y="300" width="420" height="190" rx="14" fill="#e2e8f0"/>
+<text x="488" y="330" font-size="21" font-weight="bold">D. Brak wspólnej obserwacji</text>
+<text x="488" y="367" font-size="17">H: X 6/8 • Y ?/0</text>
+<rect x="488" y="388" width="180" height="40" fill="#fff" stroke="#334155"/><text x="502" y="414" font-size="19">D niedostępne</text>
+<text x="488" y="459" font-size="17">Nie wpisuj zera; zachowaj zakres.</text>
+</g></svg>
