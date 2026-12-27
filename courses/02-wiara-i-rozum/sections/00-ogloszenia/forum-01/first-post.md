@@ -177,6 +177,25 @@ Przeczytaj trzy fikcyjne komentarze: „przesłanka druga wymaga uzasadnienia”
 
 W niezależnym przykładzie matematycznym, niebędącym zasadami kursu, trzy kategorie mają odpowiednio maksima 4, 6 i 10. Wyniki 3, 5 i 8 dają 16/20 = 80%. Nie należy uśredniać trzech procentów, jeśli zamierza się obliczyć udział w sumie dostępnych punktów. Jeżeli system stosuje inną metodę, wagi albo skalę, potrzebna jest jego zatwierdzona konfiguracja. Uczestnik uzasadnia różnicę między rachunkiem a decyzją oceniającego. Prowadzący w pilotażu weryfikuje widoczność kryteriów i komentarzy na fikcyjnym koncie oraz zgodność wartości z zatwierdzonymi zasadami. H5P orientacyjne pozostaje bez zmian. Nie wykonano testu serwisu.
 
+## 11. Warsztat: odsyłacze, wydania i dostępna nawigacja
+
+Czytelny odsyłacz pozwala rozpoznać, czy prowadzi do tekstu źródłowego, komentarza, formularza zadania czy pomocy technicznej. [W3C WAI WCAG 2.2, kryterium 2.4.4][15] objaśnia znaczenie rozpoznawalnego celu linku na podstawie tekstu i jego kontekstu. W kursie filozoficznym ma to dodatkowy sens: nie można pomylić odsyłacza do wydania dzieła z odsyłaczem do późniejszej interpretacji. Przed publikacją prowadzący powinien sprawdzić, czy odsyłacz jest właściwy dla roli uczestnika i czy jego nazwa umożliwia wybór celu bez zgadywania. Nie ogłaszamy pełnej zgodności z WCAG bez testów.
+
+### Stacja A. Cztery fikcyjne etykiety
+
+W makiecie umieszczono cztery linki nazwane „tutaj”. Zastąp etykiety opisami, które jasno informują o przeznaczeniu: „tekst źródłowy”, „komentarz do argumentu”, „oddanie zadania” oraz „instrukcja zgłaszania problemu”. Następnie przeczytaj samą listę z etykietami, bez otaczającego akapitu. Czy można wybrać właściwe źródło? W razie potrzeby dodaj tytuł lub rodzaj pliku. Jest to projekt dostępności, nie próba serwisu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| OR31 | Dwa różne źródła mają etykietę „kliknij”. | Wskazać cel każdego odsyłacza. |
+| OR32 | Link do komentarza nazwano tekstem oryginalnym. | Skorygować status źródła. |
+| OR33 | Nie podano języka lub rodzaju dokumentu, choć ma to znaczenie. | Dodać potrzebną informację. |
+| OR34 | Odsyłacz z materiału jest niedostępny dla roli uczestnika. | Zgłosić rozbieżność właściwemu prowadzącemu, bez obchodzenia ograniczeń. |
+| OR35 | Lista linków do zadań nie rozróżnia ich nazw. | Zapewnić odrębne, zrozumiałe etykiety. |
+| OR36 | Prowadzący uznał działanie linków u administratora za dowód dostępności dla wszystkich. | Zaplanować kontrolę odpowiednich ról; nie deklarować wyniku bez testu. |
+
+W ćwiczeniu nie zbieramy danych rzeczywistych studentów i nie zmieniamy sposobu oceniania. H5P orientacyjne pozostaje powiązane z warsztatem, a tabela stanowi tekstową alternatywę.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio. 1998. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
@@ -201,5 +220,8 @@ W niezależnym przykładzie matematycznym, niebędącym zasadami kursu, trzy kat
 
 [13]: https://docs.moodle.org/503/en/Rubrics
 [14]: https://docs.moodle.org/503/en/Marking_guide
+
+15. W3C WAI. [Understanding SC 2.4.4: Link Purpose (In Context)][15], EN; odczyt 28.12.2026.
+[15]: https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html
 
 Źródła wcześniejsze sprawdzono 24.12.2026, nowe 27.12.2026. Odsyłacze bez powielania grafiki. Projekt ogłoszenia do przeglądu i konfiguracji, nie został opublikowany w Moodle.
