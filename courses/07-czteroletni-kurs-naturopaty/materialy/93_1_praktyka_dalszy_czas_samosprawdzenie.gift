@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_93_01_FORM_DALSZYCZAS_01::Ile wynosi średnia T dla 1,2,4,5? {
+=3#Tak, suma 12 przez 4.
+~4#To jeden z elementów.
+~5/3#To dalszy czas po kroku 2.
+}
+
+::NAT4_93_01_FORM_DALSZYCZAS_02::Ile kart z 1,2,4,5 jest aktywnych w kroku 2 przy przyjętej konwencji? {
+=3#Tak, T co najmniej 2.
+~2#To przy wykluczeniu T2.
+~4#T1 nie należy.
+}
+
+::NAT4_93_01_FORM_DALSZYCZAS_03::Jaki jest dalszy czas E2 dla przykładu? {
+=5/3#Tak, 0 plus 2 plus 3 przez 3.
+~1#To 3 minus 2, niewłaściwy zbiór.
+~3#To średnia początkowa.
+}
+
+::NAT4_93_01_FORM_DALSZYCZAS_04::Czy przy pustej grupie średnia wynosi zero? {
+=Nie, jest niezdefiniowana#Tak, zerowy mianownik.
+~Tak zawsze#Nie ma elementów.
+~Tak, gdy L zero#Nie dzielimy przez zero.
+}
+
+::NAT4_93_01_FORM_DALSZYCZAS_05::Czy 2,2,6,6 i 4,4,4,4 mają tę samą średnią? {
+=Tak, 4#Tak, obie sumy 16.
+~Nie#Różne rozkłady mogą mieć tę samą średnią.
+~Tak, 6#Średnia wynosi 4.
+}
+
+::NAT4_93_01_FORM_DALSZYCZAS_06::Czy oba zbiory mają ten sam L5? {
+=Nie, B1 ma 2, B2 ma 0#Tak, rozkłady są inne.
+~Tak, obie 2#B2 nie ma T5.
+~Tak, obie 0#B1 ma dwie T6.
+}
+
+::NAT4_93_01_FORM_DALSZYCZAS_07::L2 równe 5 i L5 równe 3. Jaki udział L5 w L2? {
+=3/5#Tak, warunkowy mianownik 5.
+~3/6#To wśród początku.
+~5/6#To L2 względem N.
+}
+
+::NAT4_93_01_FORM_DALSZYCZAS_08::Czy ostatni potwierdzony krok 3 oznacza T3? {
+=Nie, T może być większe#Tak, koniec jest nieznany.
+~Tak zawsze#Potwierdzono obecność, nie koniec.
+~Nie, T musi być 2#T jest co najmniej 3.
+}
+
+::NAT4_93_01_FORM_DALSZYCZAS_09::Ile wynosi średnia czterech kart 2,4,6,10? {
+=5,5#Tak, suma 22 przez 4.
+~7#To średnia dwóch grup bez wag.
+~4#To średnia E1.
+}
+
+::NAT4_93_01_FORM_DALSZYCZAS_10::Ile aktywnych kart E1 pozostaje w kroku 4? {
+=2#Tak, T4 i T6.
+~3#T2 nie należy.
+~1#T4 również jest aktywna.
+}
+
+::NAT4_93_01_FORM_DALSZYCZAS_11::Jaki jest E4 połączonego zbioru E? {
+=8/3#Tak, dalsze czasy 0,2,6.
+~2,25#To niewłaściwe wagi początkowe.
+~3#To nie wynika z sumy.
+}
+
+::NAT4_93_01_FORM_DALSZYCZAS_12::Czy wynik papierowy pozwala ustalić długość życia osoby? {
+=Nie#Tak, brak danych klinicznych.
+~Tak#To fikcyjne jednostki K.
+~Tak, gdy znamy medianę#Mediana grupy nie jest prognozą jednostkową.
+}

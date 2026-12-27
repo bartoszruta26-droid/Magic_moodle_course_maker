@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="570" viewBox="0 0 960 570" role="img" aria-labelledby="title desc">
+<title id="title">Średnia początkowa i średni dalszy czas</title><desc id="desc">Cztery karty mają T1, T2, T4 i T5. Średnia 3. W kroku 2 aktywne B C D, z pozostałymi 0, 2 i 3. Średni pozostały czas 5/3.</desc>
+<rect width="960" height="570" fill="#f3f6fa"/><rect width="960" height="78" fill="#183c62"/>
+<g font-family="sans-serif" fill="#172f47" font-size="26">
+<text x="35" y="52" fill="white" font-size="33" font-weight="bold">Fikcyjne karty: czas i dalszy czas</text>
+<text x="35" y="125" font-weight="bold">Początek: 4 karty, średnia = 3 K</text>
+<g stroke="#71839a" stroke-width="2" fill="white"><rect x="35" y="145" width="200" height="85"/><rect x="255" y="145" width="200" height="85"/><rect x="475" y="145" width="200" height="85"/><rect x="695" y="145" width="200" height="85"/></g>
+<g text-anchor="middle" font-weight="bold"><text x="135" y="198">A • T1</text><text x="355" y="198">B • T2</text><text x="575" y="198">C • T4</text><text x="795" y="198">D • T5</text></g>
+<text x="35" y="286" font-weight="bold">Koniec kroku 2: 3 aktywne karty</text>
+<g stroke="#71839a" stroke-width="2" fill="#e1f3f1"><rect x="255" y="306" width="200" height="95"/><rect x="475" y="306" width="200" height="95"/><rect x="695" y="306" width="200" height="95"/></g>
+<g text-anchor="middle" font-weight="bold"><text x="355" y="344">B • 0 K</text><text x="575" y="344">C • 2 K</text><text x="795" y="344">D • 3 K</text></g><text x="35" y="359" font-size="21">A: poza zbiorem</text>
+<rect x="150" y="435" width="660" height="76" rx="8" fill="#183c62"/><text x="480" y="483" text-anchor="middle" fill="white" font-weight="bold">E2 = (0 + 2 + 3) / 3 = 5/3 K</text>
+<text x="480" y="548" text-anchor="middle" font-size="21">Bez danych osób i bez prognozy biologicznej.</text></g></svg>
