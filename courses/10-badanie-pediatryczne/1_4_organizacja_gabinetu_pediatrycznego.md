@@ -112,6 +112,34 @@ Uczestnik przygotowuje neutralną notatkę: „Zgłoszono potrzebę dostępnej i
 [5]: https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia
 [6]: https://www.gov.pl/web/rpp/dziecko-u-lekarza-czy-maloletni-pacjent-moze-sam-pojsc-na-wizyte
 
+## Pracownia J–L — od zasobu do rzeczywistej dostępności organizacyjnej
+
+[WHO, Standards for improving the quality of care for children and young adolescents in health facilities, standard 8][7] omawia wyposażenie oraz przestrzeń dostosowaną do potrzeb rozwojowych dzieci w zakresie programu dla wieku 0–15 lat. Dostępność zasobu obejmuje jego przystosowanie do potrzeb, sprawność oraz organizację korzystania z niego. Sam wpis w inwentarzu nie jest wystarczającym dowodem gotowości. Dokument WHO stanowi międzynarodowy punkt odniesienia do organizacji jakości; nie jest polską normą techniczną ani instrukcją wyboru, instalacji lub obsługi urządzeń.
+
+Wytyczne [NICE NG204, wizualna lista kontrolna doświadczenia dziecka][8] dodatkowo ujmują perspektywę osoby korzystającej z opieki. W kursie analizujemy odsyłacz do infografiki, nie powielamy jej grafiki. Uczestnik powinien zaproponować rozwiązania na podstawie zgłaszanych potrzeb, a nie samego wieku, rozpoznania czy stereotypu na temat dziecka. Dostosowanie formy komunikacji nie oznacza obniżenia poziomu szacunku dla osoby.
+
+### Stacja J. Audyt modelowego wykazu zasobów
+
+W fikcyjnym inwentarzu znajduje się karta „materiał informacyjny dla dziecka”, ale nie podano formatu ani aktualności. Obok zapisano „planowane udostępnienie”, choć nie ma potwierdzenia, że materiał jest dostępny. Uczestnik rozdziela istnienie pozycji, potwierdzony stan, możliwość korzystania i zgłoszone potrzeby. Nie otwiera rzeczywistych urządzeń ani nie dokonuje kwalifikacji technicznej. W drugim wariancie opis zasobu jest pełny, ale brak informacji, czy osoba może odczytać przekaz; nie uznaje się przygotowania za zakończone.
+
+### Stacja K. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| GP19 | Inwentarz zawiera nazwę zasobu, ale brak potwierdzenia stanu. | Oznaczyć nierozstrzygnięty status, skierować do odpowiedzialnej roli. |
+| GP20 | Wersję materiału opracowano dla dorosłych, bez dostosowanej alternatywy. | Ustalić potrzebę odpowiedniej informacji na podstawie zgłoszenia. |
+| GP21 | Oznaczenia polegają wyłącznie na kolorze. | Przewidzieć dodatkowe czytelne etykiety, bez oceniania osoby. |
+| GP22 | W poczekalni przewidziano tylko głośną aktywność. | Uwzględnić możliwość spokojniejszej formy oczekiwania. |
+| GP23 | Informacja o dostępności nie zawiera sposobu uzyskania pomocy. | Wskazać potrzebę odpowiedniego kontaktu i potwierdzenia organizacji. |
+| GP24 | W modelu podczas oczekiwania dochodzi do nagłego zagrożenia. | W sytuacji faktycznej wezwać właściwą pomoc alarmową 112/999. |
+
+### Stacja L. Kontrola dwóch wymiarów opisu
+
+W 25 umownych kartach 20 zawiera potwierdzenie bieżącej wersji informacji, 18 potwierdzenie dostępnej formy, a 15 oba zapisy. Oba: 15/25 = 60%; co najmniej jedno: 23/25 = 92%; dwa dokumenty nie mają żadnego. To audyt fikcyjnego wykazu, nie certyfikacja gabinetu. Po dwa punkty za każdą kartę, cztery za obliczenia oraz dwa za wyjaśnienie ograniczeń. H5P pozostaje powiązany z mapą gabinetu, a nowe karty stanowią jej rozszerzenie tekstowe.
+
+[7]: https://www.who.int/publications/i/item/9789241565554
+[8]: https://www.nice.org.uk/guidance/ng204/resources/visual-summary-pdf-9204587245#page=1
+
 ## Źródła
 
 1. NICE. [NG204: Babies, children and young people's experience of healthcare](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
@@ -122,5 +150,8 @@ Uczestnik przygotowuje neutralną notatkę: „Zgłoszono potrzebę dostępnej i
 
 5. RPP. [Prawo pacjenta do informacji](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia), PL.
 6. RPP. [Dziecko u lekarza](https://www.gov.pl/web/rpp/dziecko-u-lekarza-czy-maloletni-pacjent-moze-sam-pojsc-na-wizyte), PL.
+
+7. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities](https://www.who.int/publications/i/item/9789241565554), 2018, EN, standard 8.
+8. NICE. [NG204 Visual summary: My healthcare experience checklist](https://www.nice.org.uk/guidance/ng204/resources/visual-summary-pdf-9204587245#page=1), EN, odsyłacz do infografiki wydawcy, bez reprodukcji.
 
 Odczytano 27.12.2026; odsyłacze bez reprodukcji dokumentów.
