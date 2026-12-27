@@ -54,9 +54,34 @@ Rozwiązanie przykładowe: „Widziałem przypisywaną autorowi opinię o sprzec
 
 Prowadzący przed publikacją sprawdza, czy materiały są dostępne dla roli uczestnika, linki działają, rodzaj forum jest zgodny z przeznaczeniem, a zasady oceniania rzeczywiście odpowiadają zatwierdzonej konfiguracji.
 
+## 6. Orientacja praktyczna — cztery ścieżki informacji
+
+Na początku kursu warto upewnić się, że nie mylimy dostępności zasobu z zaliczeniem zajęć albo treści ogłoszenia ze sprawdzonym ustawieniem platformy. [Dokumentacja Moodle 5.1: Announcements forum](https://docs.moodle.org/501/en/Announcements_forum) [3] potwierdza domyślne przeznaczenie tego forum dla ogłoszeń i ograniczenie prawa publikowania do właściwych ról. Administrator może zmieniać ustawienia i domyślne zasady subskrypcji. Nie zakładaj, że wiadomość dotarła na e-mail wyłącznie dlatego, że wpis jest widoczny.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| OR1 | Nie widzisz przycisku odpowiedzi pod ogłoszeniem. | Sprawdź, czy właściwe jest forum merytoryczne, nie próbuj zmieniać uprawnień. |
+| OR2 | Link do zadania zwraca błąd. | Podaj prowadzącemu tytuł, sekcję i komunikat błędu bez ujawniania danych. |
+| OR3 | W opisie kursu i w zadaniu są dwie różne daty. | Oznacz rozbieżność i poproś o potwierdzenie właściwego terminu. |
+| OR4 | Znajdujesz w źródle tłumaczenie inne od cytatu w podręczniku. | Zapisz oba odsyłacze i pytanie o kontekst; nie przypisuj autorowi własnej wersji. |
+| OR5 | Nie możesz korzystać z animacji albo materiału dźwiękowego. | Skorzystaj z odpowiednika tekstowego lub zgłoś potrzebę równoważnej formy. |
+| OR6 | Pytanie dotyczy prywatnego problemu lub danych uczestnika. | Użyj właściwego kanału indywidualnego, nigdy publicznego wątku. |
+
+**[H5P — ścieżka rozpoczęcia kursu](h5p/sciezka_startowa.h5p)**: nieoceniane ćwiczenie orientacyjne, klikalna infografika, cztery wybierane etapy pojęciowe, animacja GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela OR1–6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, dostępności i odtwarzania Moodle pozostaje otwarta. Nie zmienia zasad zaliczenia.
+
+### Notatka dla prowadzącego — kontrola przed publikacją
+
+Przed dopuszczeniem uczestników sprawdź w wydzielonej kopii pilotażowej dostęp właściwej roli do ogłoszeń, forum, książki i zadań. [MoodleDocs: Switch roles](https://docs.moodle.org/502/en/Capabilities/moodle/role%3Aswitchroles) [4] wskazuje, że zmiana widoku roli nie odtwarza wszystkich warunków rzeczywistego konta ucznia; w razie potrzeby należy przeprowadzić autoryzowany test na osobnym koncie testowym. W projekcie nie tworzymy kont, nie logujemy się jako prawdziwy uczestnik i nie uruchamiamy publikacji.
+
+Zweryfikuj też niespójność w ogólnym programie: planowo wpisano około 60 godzin nauki oraz 4 ECTS. Według [przewodnika Komisji Europejskiej ECTS Users' Guide 2015, s. 10](https://education.ec.europa.eu/sites/default/files/document-library-docs/ects-users-guide_en.pdf#page=10) [5] typowy nakład jednego punktu wynosi 25–30 godzin całkowitej pracy. Cztery punkty odpowiadałyby zwykle 100–120 godzinom. Jeśli 60 godzin ma oznaczać tylko część nakładu, wyjaśnij to i zweryfikuj pozostałe godziny; jeśli jest całym nakładem, wymaga to uzgodnienia z uprawnionym organizatorem. Nie zmieniamy liczby punktów, wag, progów ani zakresu zadań na podstawie samego obliczenia; nie potwierdzamy przyznawania ECTS.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio. 1998. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
 2. MoodleDocs 4.0.3. [Forum FAQ](https://docs.moodle.org/403/en/Forum_FAQ).
 
-Źródła sprawdzone 24.12.2026. Projekt ogłoszenia do przeglądu i konfiguracji, nie został opublikowany w Moodle.
+3. MoodleDocs 5.1. [Announcements forum](https://docs.moodle.org/501/en/Announcements_forum), EN.
+4. MoodleDocs 5.2. [Switch roles](https://docs.moodle.org/502/en/Capabilities/moodle/role%3Aswitchroles), EN.
+5. Komisja Europejska. [ECTS Users' Guide 2015, s. 10](https://education.ec.europa.eu/sites/default/files/document-library-docs/ects-users-guide_en.pdf#page=10), EN.
+
+Źródła wcześniejsze sprawdzono 24.12.2026, nowe 27.12.2026. Odsyłacze bez powielania grafiki. Projekt ogłoszenia do przeglądu i konfiguracji, nie został opublikowany w Moodle.
