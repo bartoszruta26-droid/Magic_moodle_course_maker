@@ -1,0 +1,71 @@
+::ENDO_5_3_WZORZEC_01::Która wartość jest wzorcem w parze B wynosi 8 i R wynosi 10? {
+=8#B oznacza podstawę porównania.
+~10#R jest drugim zapisem.
+~2#2 jest różnicą.
+}
+
+::ENDO_5_3_WZORZEC_02::B wynosi 5, R wynosi 8. Ile wynosi D? {
+=3#Odejmujemy B od R.
+~13#To suma.
+~-3#To odwrotny kierunek.
+}
+
+::ENDO_5_3_WZORZEC_03::B wynosi 5, R wynosi 8. Jaka jest względna zmiana? {
+=60%#3 podzielone przez 5 daje 60%.
+~3%#Różnica nie jest procentem.
+~160%#160% jest stosunkiem R do B.
+}
+
+::ENDO_5_3_WZORZEC_04::Dwa dodatnie wzorce dają tę samą różnicę. Czy Q musi być równe? {
+=Nie, mianowniki mogą się różnić#Zmiana względna zależy od podstawy.
+~Tak, zawsze#Wzorce mogą być różne.
+~Nie, bo różnica jest nieznana#Różnica jest znana.
+}
+
+::ENDO_5_3_WZORZEC_05::R/B wynosi 1,25. Jaka jest zmiana względna? {
+=25%#Od ilorazu odejmujemy jeden.
+~125%#To stosunek wartości.
+~1,25%#To błędne przeliczenie ilorazu.
+}
+
+::ENDO_5_3_WZORZEC_06::Odwrócenie B i R ma jaki wpływ na D? {
+=Zmienia znak#Kolejność odejmowania się zmienia.
+~Zachowuje znak#Różnica zmienia znak.
+~Zawsze daje zero#Tylko równe wartości dawałyby zero.
+}
+
+::ENDO_5_3_WZORZEC_07::Odwrócenie porównania musi dawać ten sam procent bez znaku? {
+=Nie, zmienia się mianownik#Wzorzec jest inny.
+~Tak, zawsze#Mianownik nie jest stały.
+~Tak, jeśli różnica jest dodatnia#Znak nie rozstrzyga o mianowniku.
+}
+
+::ENDO_5_3_WZORZEC_08::R jest stałe, B wzrosło. Czy D może się zmienić? {
+=Tak#Różnica zależy od obu wartości.
+~Nie#Wzorzec również wpływa na D.
+~Tylko przy zerowym R#Nie trzeba zerowego R.
+}
+
+::ENDO_5_3_WZORZEC_09::B wynosi 0, R wynosi 9. Co z względną zmianą D/B? {
+=Nieokreślona#Nie dzielimy przez zero.
+~Zero#Zero wzorca nie jest zerem zmiany.
+~9%#Brakuje dodatniego mianownika.
+}
+
+::ENDO_5_3_WZORZEC_10::R wynosi 9, B nieznane. Czy D ma ustalony znak? {
+=Nie wiadomo#Wzorzec może być większy lub mniejszy.
+~Dodatni#Nie znamy B.
+~Ujemny#Nie znamy B.
+}
+
+::ENDO_5_3_WZORZEC_11::B wynosi 6, R wynosi 6. Co wynika? {
+=D i Q wynoszą zero#Obie liczby znane, dodatni B.
+~D nie jest znane#Możemy obliczyć D.
+~Q jest nieokreślone#Dodatni wzorzec pozwala dzielić.
+}
+
+::ENDO_5_3_WZORZEC_12::Średnia zmian części i zmiana sumy zawsze są równe? {
+=Nie, wagi wzorców mogą być różne#To różne definicje agregacji.
+~Tak, zawsze#Równość wymaga warunków.
+~Tak, gdy są dwie karty#Liczba kart nie zapewnia równości.
+}
