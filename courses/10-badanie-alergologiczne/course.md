@@ -44,6 +44,9 @@ Proponowany wymiar: 240 godzin (120 teorii, 120 praktyki).
 
 ### 2.3. Historia choroby
 
+- [Rozdział praktyczny 2.3](2_3_historia_choroby.md) – opracowanie w rozbudowie, do recenzji.
+- [H5P do pilotażu](h5p/02_03_cztery_pola_historii.h5p)
+
 ### 2.4. Chronologia i sezonowość
 
 ### 2.5. Wywiad rodzinny
