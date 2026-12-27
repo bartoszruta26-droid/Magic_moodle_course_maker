@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_04_07_FORM_PAKIETY_01::Co liczy E w modelu? {
+=Wolne żetony i całe paczki jako obiekty#Tak, paczkę liczymy jako jeden obiekt.
+~Wszystkie składniki zawsze oddzielnie#Składniki liczymy osobnymi sumami.
+~Wynik laboratoryjny#Model nie dotyczy laboratorium.
+}
+
+::ENDO_04_07_FORM_PAKIETY_02::Trzy X według legendy jeden A i jeden B. Ile A? {
+=Trzy#Każda paczka ma jedno A.
+~Sześć#Sześć to łączna liczba obu kategorii.
+~Jeden#Jeden to skład pojedynczej paczki.
+}
+
+::ENDO_04_07_FORM_PAKIETY_03::Dwie Y według legendy dwa A i jedno B. Ile A? {
+=Cztery#Dwie paczki razy dwa A.
+~Dwa#Dwa to liczba paczek.
+~Sześć#Sześć to wszystkie żetony.
+}
+
+::ENDO_04_07_FORM_PAKIETY_04::A i B po sześć kontra A siedem i B pięć. Suma obu kart 12. Co wiadomo? {
+=Składy różne mimo tej samej sumy#Tak, zachowanie sumy nie zapewnia zgodności składników.
+~Składy są identyczne#Kategorie się różnią.
+~Potwierdzono identyczny proces#Żaden proces nie wynika z sumy.
+}
+
+::ENDO_04_07_FORM_PAKIETY_05::P i Q mają ten sam zasób A i B, lecz różne E. Czy to możliwe? {
+=Tak, inny sposób grupowania#Tak, składowe mogą być pogrupowane odmiennie.
+~Nie, E zawsze równa się sumie żetonów#Paczka jest jednym obiektem.
+~Nie, paczki nie mogą zmieniać liczebności obiektów#Zmiana grupowania zmienia liczbę obiektów.
+}
+
+::ENDO_04_07_FORM_PAKIETY_06::Co zrobić, jeśli symbol X ma dwie różne definicje? {
+=Rozróżnić legendy i oznaczenia#Tak, symbol bez definicji nie wystarcza.
+~Liczyć jak jedną definicję#Może mieć inny skład jednostki.
+~Zmienić skład aby wyrównać bilans#Nie wolno dowolnie podmieniać definicji.
+}
+
+::ENDO_04_07_FORM_PAKIETY_07::D1 ma A równe 4 plus dwa razy y, y całkowite. Czy A 9 jest zgodne? {
+=Nie, nie ma całkowitego rozwiązania#Tak, równanie daje wartość niecałkowitą.
+~Tak, y wynosi dwa#Dwa daje A równe osiem.
+~Tak, y wynosi trzy#Trzy daje A równe dziesięć.
+}
+
+::ENDO_04_07_FORM_PAKIETY_08::Pole y nieznane, czy wolno ustawić zero? {
+=Nie, trzeba odróżnić brak od wartości#Tak, brak nie oznacza zera.
+~Tak, każdy brak to zero#Zero to określona liczba.
+~Tak, gdy E jest małe#E nie rozstrzyga niestwierdzonego pola.
+}
+
+::ENDO_04_07_FORM_PAKIETY_09::Dwa A przeniesiono z E1 do E2, oba uwzględnione. Co z sumą A? {
+=Zachowana#Tak, zmienia się tylko przypisanie do pokoju.
+~Zmniejszona o dwa#To lokalna różnica E1.
+~Zwiększona o dwa#To lokalna różnica E2.
+}
+
+::ENDO_04_07_FORM_PAKIETY_10::Dwa X powstały z odpowiadających wolnych żetonów. Co z liczbą obiektów? {
+=Maleje o dwa#Tak, cztery wolne elementy stają się dwiema paczkami.
+~Rośnie o cztery#Żetony nie przybywają.
+~Zawsze bez zmian#Zmieniło się grupowanie.
+}
+
+::ENDO_04_07_FORM_PAKIETY_11::Co dowodzi równy zasób A i B w dwóch kartach? {
+=Zgodność w zakresie bilansu, nie jednej historii#Tak, wiele opisów może być zgodnych.
+~Identyczną historię grupowania#Karty nie identyfikują jednej historii.
+~Identyczne E#Liczba obiektów może się różnić.
+}
+
+::ENDO_04_07_FORM_PAKIETY_12::Czy symbole A i B są prawdziwymi parametrami klinicznymi? {
+=Nie, to umowne żetony#Tak, służą wyłącznie ćwiczeniu rachunku.
+~Tak, stanowią próg#Nie są danymi medycznymi.
+~Tak, określają leczenie#Model nie stanowi zalecenia.
+}
