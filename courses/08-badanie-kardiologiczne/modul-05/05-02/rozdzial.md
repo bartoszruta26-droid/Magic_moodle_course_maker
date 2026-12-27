@@ -52,6 +52,12 @@ W badaniach porównawczych metoda używana jako punkt odniesienia nie zawsze jes
 
 Zgodność ogólna może ukryć istotne różnice w zachowaniu metod dla odmiennych kategorii. Dlatego w analizie publikacji trzeba odczytać wszystkie cztery liczebności, opisać R i sprawdzić niepewność oszacowań. Zgodność nie rozstrzyga, która metoda jest poprawna w konkretnej rozbieżności. W syntetycznej stacji G uczymy się rachunku na fikcyjnych danych, bez kwalifikowania rzeczywistego pacjenta do diagnostyki lub leczenia.
 
+## 5. Wynik nierozstrzygający a brak wyniku
+
+Badanie może dostarczyć wyniku, którego charakter nie pozwala przypisać go do jednej z kategorii określonych w protokole. To odmienna sytuacja od braku wyniku, np. gdy dane nie zostały zapisane albo raportu nie dostarczono. W obu przypadkach nie wolno dowolnie przypisać wyniku ujemnego. W [STARD 2015, punkty 15, 16 i 19](https://equator-network.org/reporting-guidelines/stard/stard-checklist.html) [6] wymaga się od autorów jawnego wyjaśnienia postępowania z nierozstrzygniętymi wynikami, brakami informacji i przepływem uczestników. [Opracowanie objaśniające STARD](https://bmjopen.bmj.com/content/6/11/e012799) [7] pokazuje znaczenie tego opisu dla oceny niepewności i możliwych błędów selekcji.
+
+Jeżeli z analizy usunięto część kart, należy odróżnić populację wszystkich włączonych od populacji, dla której obliczono wskaźnik. W szczególności wynik z podzbioru kompletnych obserwacji nie musi opisywać całego zbioru. Braki mogą dotyczyć testu T, metody odniesienia albo obu. Nie rozstrzygamy przyczyny braku bez informacji o jego powstaniu. Zajęcia mają charakter metodologiczny, nie są instrukcją rozpoznawania choroby ani postępowania z osobą w stanie zagrożenia.
+
 ## Źródła
 
 1. European Society of Cardiology. [Initial assessment of patients with acute chest pain](https://dam-assets.escardio.org/download/97c16c6cb32311f094f36eaea97c5913), odniesienie do wytycznych ESC 2023, EN; ilustracja dostępna u wydawcy, bez reprodukcji.
@@ -60,5 +66,8 @@ Zgodność ogólna może ukryć istotne różnice w zachowaniu metod dla odmienn
 
 4. FDA. [Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda), EN.
 5. EQUATOR Network. [STARD 2015](https://equator-network.org/reporting-guidelines/stard/), EN.
+
+6. EQUATOR Network. [STARD 2015 checklist, 15, 16, 19](https://equator-network.org/reporting-guidelines/stard/stard-checklist.html), EN, 2015.
+7. Cohen i wsp. [STARD 2015: explanation and elaboration](https://bmjopen.bmj.com/content/6/11/e012799), BMJ Open, 2016, EN; odsyłacz do publikacji, bez reprodukcji.
 
 Odczytano 27.12.2026. Recenzja specjalistyczna i Moodle otwarte.

@@ -75,3 +75,48 @@ W A: PPA = 15/20 = 75%, NPA = 75/80 = 93,75%, zgodność ogólna = 90/100 = 90%.
 ## Stacja I. Jedno zdanie dla recenzenta
 
 Uczestnik podaje rodzaj miary, jej mianownik i ograniczenie. Przykład: „Warianty mają jednakową ogólną zgodność z metodą R, ale różnią się zgodnością dodatnią i ujemną; nie ustalono trafności względem stanu Q”. W [źródle FDA](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda) (EN, odczyt 27.12.2026) odszukaj część o porównaniach bez standardu odniesienia. Nie kopiujemy tabel źródła; powyżej autorski model liczbowy. Nie stosujemy wskaźników z ćwiczenia jako reguł klinicznych.
+
+## Stacja J. Przepływ danych na fikcyjnych kartach
+
+W umownym badaniu metodologicznym włączono 100 kart. Osiem nie ma wyniku T, sześć ma wynik nierozstrzygający, a dziewięć spośród pozostałych nie posiada wyniku odniesienia R. W modelu te kategorie są rozłączne. Do tablicy dwudzielnej weszło więc 77 kart, a nie 100. Wśród 77 kompletnych par 27 dotyczy kart ze stanem Q według hipotetycznego standardu odniesienia, 50 kart bez Q.
+
+| Wśród 77 kompletnych par | Q obecny | Q nieobecny | Razem |
+|---|---:|---:|---:|
+| T dodatni | 21 | 5 | 26 |
+| T ujemny | 6 | 45 | 51 |
+
+Czułość w podzbiorze = 21/27 ≈ 77,8%, swoistość 45/50 = 90%. W modelu wynik jednoznaczny T jest zapisany dla 86/100 kart, natomiast oba wymagane wyniki występują w 77/100. Uczestnik powinien wyraźnie zapisać ograniczenie: wskaźniki dokładności dotyczą wyłącznie 77 kart z kompletnymi, jednoznacznymi wynikami; nie wiadomo, jak klasyfikowałyby się pozostałe karty. Nie obliczamy parametrów dla całej setki, przypisując pominiętym obserwacjom umowne kategorie. Wszystkie dane są wymyślone i nie dotyczą parametrów kardiologicznych, testów rzeczywistych ani konkretnych grup pacjentów.
+
+~~~mermaid
+flowchart TD
+ A[100 kart włączonych] --> B[8 bez wyniku T]
+ A --> C[6 nierozstrzygających T]
+ A --> D[86 z jednoznacznym T]
+ D --> E[9 bez wyniku R]
+ D --> F[77 kompletnych par]
+~~~
+
+Alternatywa: grupa 100 kart dzieli się na osiem bez T, sześć z niejednoznacznym T i 86 z jednoznacznym T. Spośród 86 dziewięć nie zawiera R, więc do tablicy trafia 77. To diagram przepływu danych, nie schemat badania osoby.
+
+## Stacja K. Sześć przypadków kontroli wniosków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KS19 | Osiem kart bez T wpisano automatycznie jako wynik ujemny. | Zachować kategorię brak; taka zmiana fałszowałaby tablicę. |
+| KS20 | Sześć kart zawiera niejednoznaczny wynik T. | Nie utożsamiać go z niedostarczonym raportem. |
+| KS21 | Autor raportu podaje 100 kart jako mianownik czułości. | Wskaźnik modelowy dotyczy 27 kart ze stanem Q w kompletnym podzbiorze. |
+| KS22 | W raporcie brakuje wyjaśnienia przyczyn dziewięciu braków R. | Odnotować ograniczenie i nie zgadywać przyczyn. |
+| KS23 | Osoby z niepełnymi wynikami wykluczono, po czym ogłoszono pełną reprezentatywność. | Wskazać konieczność oceny selekcji i przenoszalności. |
+| KS24 | Wskaźnik modelowy 77,8% uznano za prognozę dla osoby opisującej ból. | Odrzucić taką interpretację; realne zagrożenie wymaga pomocy, nie obliczeń z kursu. |
+
+## Stacja L. Recenzja tabeli i diagramu
+
+Uczestnik otrzymuje anonimową, fikcyjną kopię powyższego zestawu bez sum. Najpierw zapisuje liczebność na wejściu, potem odtwarza rozłączne kategorie i weryfikuje sumy wierszy oraz kolumn. Jeżeli suma jest inna niż liczba kart w danym etapie, nie koryguje danych doborem przypadkowej wartości; zaznacza miejsce rozbieżności. Następnie określa, które pozycje odpowiadają miarom jakości danych, a które dokładności w podzbiorze. W szkoleniowym podsumowaniu wymienia różnicę między brakiem wyniku a wynikiem nierozstrzygającym i ograniczenie zastosowania obliczeń. Źródło ćwiczenia metodologicznego: [STARD](https://equator-network.org/reporting-guidelines/stard/stard-checklist.html), EN, odczyt 27.12.2026. Nie odtwarzamy publikowanych tabel ani rzeczywistych wyników badań.
+
+### Wariant L2. Dwie różne niepewności w jednym sprawozdaniu
+
+W nowym arkuszu przedstawiono raport zbiorczy, w którym 77 kompletnych par pochodzi ze stu kart. W osobnym polu zaznaczono, że oszacowania nie zawierają przedziałów ufności. Te dwa braki mają odmienne znaczenie. Pierwszy dotyczy zakresu analizowanego materiału, drugi niepewności oszacowania. Nawet przy pełnych danych oszacowanie z ograniczonej próby nie byłoby wartością doskonale precyzyjną. Nie wyliczamy tutaj przedziałów, bo celem zadania jest poprawne nazwanie brakującej informacji, a nie wybór metody statystycznej.
+
+Uczestnik przygotowuje recenzję w trzech wierszach: (1) populacja i mianownik, (2) dostępność informacji o niepewności, (3) zakres uogólnienia. Przykład: „Opisano 77 kompletnych par spośród 100 włączonych kart. Nie przedstawiono niepewności oszacowań ani pełnej charakterystyki braków. Wyniki nie uzasadniają uogólnienia na inne populacje”. W drugim wariancie prowadzący podaje identyczną liczbę par, ale informuje, że powody wyłączenia zostały opisane w aneksie. Uczestnik aktualizuje tylko odpowiedni wiersz recenzji, nie poprawia samych wyników i nie deklaruje, że usunięto ryzyko błędu selekcji. Porównaj odpowiedzi: czy każda informacja ma przyporządkowane źródło? Czy zdanie o ograniczeniu jest zrozumiałe bez tabeli? Czy nie pomylono niepewności statystycznej z niekompletnością?
+
+W [STARD, punkty 24 i 26](https://equator-network.org/reporting-guidelines/stard/stard-checklist.html) opis precyzji oraz ograniczeń badania stanowi odrębne zadanie. Ucz się wskazywać te ograniczenia w publikacjach, nie przenosić wartości modelowych na decyzje wobec osób.

@@ -11,3 +11,7 @@ Po dwa punkty za KS7–12, cztery za obie pary wartości predykcyjnych i cztery 
 ## Klucz stacji G–I
 
 Po dwa punkty za KS13–18, sześć za poprawne trzy miary w obu tablicach i dwa za zdanie o ograniczeniu. Jeśli kursant używa słów czułość lub swoistość dla porównania z R, należy skorygować termin i uzasadnienie. Zaliczenie ćwiczenia nie uprawnia do indywidualnej interpretacji badań. Zachowano wcześniejszy H5P; tekstowe stacje G–I uzupełniają go, bez zmian konfiguracji ocen.
+
+## Klucz stacji J–L
+
+Przyznaj po dwa punkty za sześć kart KS19–24, po jednym za liczbę 86, 77 i poprawne obliczenia dwóch miar oraz cztery za uzasadnienie ograniczenia i odtworzenie przepływu. Osoba może przedstawić obliczenia w formie tekstowej lub skorzystać z tabeli. Błędne zrównanie wyniku nierozstrzygającego z ujemnym wymaga omówienia i ponownej próby na arkuszu. Ocena nie oznacza nabycia kompetencji klinicznych. Bez wykorzystania rzeczywistych danych i urządzeń.
