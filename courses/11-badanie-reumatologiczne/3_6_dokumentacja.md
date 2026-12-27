@@ -150,6 +150,45 @@ Przygotuj zdanie: „W dwóch dokumentach zastosowano różne źródła oceny; n
 [8]: https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary
 [9]: https://www.fda.gov/media/159500/download
 
+## 9. Pracownia G. Okres odniesienia i niepełne wyniki narzędzi oceny
+
+W dokumentowaniu funkcjonowania ważna jest nie tylko nazwa narzędzia, lecz także dokładne określenie tego, jakiego okresu dotyczy odpowiedź. Pytanie o dzisiejsze odczucie i pytanie o przeciętne odczucia w dłuższym okresie mogą dostarczyć odmiennych informacji, mimo że obie odpowiedzi wykorzystują taką samą skalę liczbową. [FDA – Selecting, Developing, or Modifying Fit-for-Purpose Clinical Outcome Assessments, rozdział IV][10] omawia znaczenie okresu przypominania, właściwości pomiaru, wersji narzędzia i zasad obliczania wyniku z niepełnych odpowiedzi. Dokument dotyczy przede wszystkim oceny w badaniach nad produktami medycznymi, ale pomaga rozumieć różnice w charakterze źródeł. Nie jest polską normą prowadzenia dokumentacji ani instrukcją samodzielnego doboru skali dla rzeczywistej osoby.
+
+[COSMIN Reporting Guideline 2.0, opracowanie objaśniające][11] rozróżnia właściwości miary, takie jak trafność, rzetelność i zdolność do odzwierciedlania zmian w badanym konstrukcie. Nie przypisujemy tych właściwości automatycznie każdemu formularzowi, który zawiera liczby. Wartość uzyskana po zmianie wersji, języka lub sposobu rejestrowania może wymagać odrębnej oceny porównywalności. W ćwiczeniu nie przyjmujemy rzeczywistych informacji o stanie zdrowia i nie stosujemy formularzy chronionych prawem autorskim.
+
+### Stacja G1. Porównanie dwóch zakresów czasu
+
+Prowadzący przekazuje dwie wymyślone karty, na których podano ten sam przedmiot oceny, lecz w pierwszej pytanie dotyczy chwili obecnej, a w drugiej typowego doświadczenia w minionym tygodniu. Obie mają etykietę „4”, ale tożsamość liczby nie dowodzi identyczności doświadczenia. W trzeciej karcie zmieniono okres pytania i pozostawiono dawną nazwę. Zadanie polega na przygotowaniu poprawnego opisu każdego dokumentu. Modelowy wynik: „W dwóch dokumentach podano taką samą wartość dla odmiennych okresów odniesienia. Bez potwierdzenia porównywalności nie można określić zmiany mierzonej cechy”. Nie przeliczamy wyników między skalami i nie określamy aktywności choroby.
+
+| Pole | Pierwsza karta | Druga karta |
+|---|---|---|
+| Okres odniesienia | Chwila obecna | Miniony tydzień |
+| Umowna wartość | 4 | 4 |
+| Zakres wniosku | Opis ze wskazanego momentu | Podsumowanie wskazanego okresu |
+| Ograniczenie | Nie opisuje całego tygodnia | Nie musi opisywać chwili obecnej |
+
+### Stacja G2. Sześć kart decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| RD25 | Formularz zmieniono z okresu dobowego na tygodniowy bez aktualizacji metryki. | Zachować różne wersje i okresy; nie deklarować porównywalności. |
+| RD26 | Jednego pytania nie uzupełniono, system ręcznie wstawia zero. | Oznaczyć brak; zasady scoringu muszą wynikać z właściwej instrukcji. |
+| RD27 | W opisie skali wyższa liczba ma odwrotne znaczenie niż w innej skali. | Nie przypisywać tej samej interpretacji na podstawie zakresu liczbowego. |
+| RD28 | Wartość częściowa została zapisana jako pełny wynik bez oznaczenia. | Wyjaśnić kompletność i właściwy sposób raportowania. |
+| RD29 | W dwóch raportach użyto odmiennych wersji językowych z nieustaloną porównywalnością. | Zachować metryki, odnotować brak; nie umniejszać przekazanej relacji. |
+| RD30 | Zmianę wartości między kartami utożsamiono z pewną zmianą stanu zdrowia. | Rozdzielić rzeczywistą zmianę, warunki oceny i niepewność pomiaru. |
+
+### Stacja G3. Praktyczne obliczenie kompletności, nie scoringu
+
+Przygotuj trzy syntetyczne formularze zawierające po osiem miejsc na odpowiedzi. Karta A ma osiem odpowiedzi, B sześć i dwa puste pola, C cztery i cztery puste pola. Kompletność wynosi 100%, 75% i 50%; dla całego zbioru 18/24 = 75%. W żadnej karcie nie podano zasad obliczania jej wyniku. Nie wolno obliczać wyniku klinicznego przez dodawanie albo uśrednianie udzielonych odpowiedzi, ani uzupełniać braków zerem. Liczność odpowiedzi nie oznacza nasilenia dolegliwości. W realnej skali do obliczenia wskaźnika potrzebna jest właściwa instrukcja, a wnioski kliniczne wymagają odpowiedniej oceny.
+
+### Stacja G4. Korekta komunikatu
+
+Zapisz w notatce osobno zakres czasu, wersję, status kompletności i nieustaloną porównywalność. Druga osoba wskazuje, czy poprawiony tekst nie wprowadza wyniku, którego nie dostarczono. Po dwa punkty za RD25–30, cztery za rachunek i dwa za uzasadnienie ograniczenia. Ocena dotyczy pracy z kartami; nie kwalifikuje do przeprowadzania rzeczywistych ocen. Dotychczasowy H5P pozostaje powiązany z mapą wpisu. Powyższe stacje są jego tekstowym rozszerzeniem.
+
+[10]: https://www.fda.gov/media/159500/download#page=28
+[11]: https://www.cosmin.nl/wp-content/uploads/EE-document_final-version-website.pdf#page=6
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej), PL.
@@ -164,5 +203,8 @@ Przygotuj zdanie: „W dwóch dokumentach zastosowano różne źródła oceny; n
 
 8. FDA. [Patient-Focused Drug Development Glossary](https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary), EN.
 9. FDA. [Selecting, Developing, or Modifying Fit-for-Purpose Clinical Outcome Assessments](https://www.fda.gov/media/159500/download), EN.
+
+10. FDA. [Selecting, Developing, or Modifying Fit-for-Purpose Clinical Outcome Assessments, rozdział IV](https://www.fda.gov/media/159500/download#page=28), EN.
+11. COSMIN. [Explanation & Elaboration document of the COSMIN Reporting Guideline 2.0](https://www.cosmin.nl/wp-content/uploads/EE-document_final-version-website.pdf#page=6), EN.
 
 Odczytano 27.12.2026. Odsyłacze do źródeł, bez kopiowania obcych materiałów.
