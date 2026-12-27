@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_07_11_FORM_SPIS_01::Spis przewiduje A1 i B1. W kopercie leżą A1 i B2. Co jest prawdą? {
+=Brak B1, B2 jest dodatkowa#Wersja należy do tożsamości.
+~Obecne wszystkie wymagane#B2 nie zastępuje B1.
+~Obie karty niezgodne#A1 jest obecna.
+}
+
+::ENDO_07_11_FORM_SPIS_02::Spis zawiera dwie role, cel wymaga trzech, koperta odpowiada spisowi. {
+=Kompletna względem spisu, nie celu#Zakres i obecność różnią się.
+~Kompletna względem celu#Trzeciej roli brak.
+~Nieobecna cała koperta#Koperta zawiera dwie karty.
+}
+
+::ENDO_07_11_FORM_SPIS_03::Brakuje zapisu oczekiwanego znaku A1. {
+=Zgodność nieustalona#Brak odniesienia.
+~Zgodność potwierdzona#Nie wolno uzupełnić braku.
+~Znak niezgodny#Nie stwierdzono różnicy.
+}
+
+::ENDO_07_11_FORM_SPIS_04::Obecna karta ma zgodny znak, lecz błędne zdanie. {
+=Zgodność znaku i treści rozłączne#To różne pytania.
+~Znak dowodzi prawdziwości#Nie bada znaczenia.
+~Treść dowodzi braku karty#Karta jest obecna.
+}
+
+::ENDO_07_11_FORM_SPIS_05::P1 składa się z a, b i c. Jest tylko a. {
+=Obecny fragment, nie cały P1#Zakres obiektu ma znaczenie.
+~Cały P1 obecny#Brak b i c.
+~Nie ma żadnej części#Część a jest.
+}
+
+::ENDO_07_11_FORM_SPIS_06::Dwie kopie A1, jedna B1, jedna C1. Spis wymaga po jednej. {
+=Wymagane identyfikatory obecne, dodatkowy egzemplarz#Kopia nie jest nowym identyfikatorem.
+~Cztery różne identyfikatory#A1 powtórzona.
+~Brak B1#B1 jest.
+}
+
+::ENDO_07_11_FORM_SPIS_07::Zmieniono cel po odebraniu koperty. {
+=Może zmienić ocenę zakresu, nie dawną zawartość#Zmienia się kryterium.
+~Automatycznie zmienia zawartość#Karty nie zmieniają się od opisu.
+~Automatycznie zmienia znaki#Znaki pozostają obserwacjami.
+}
+
+::ENDO_07_11_FORM_SPIS_08::Dodatkowa karta nie ma pozycji w spisie. {
+=Nie można porównać jej względem tego spisu#Brak wartości odniesienia.
+~Zawsze jest fałszywa#Treści nie oceniono.
+~Jest wymagana#Nie jest wpisana.
+}
+
+::ENDO_07_11_FORM_SPIS_09::Dwa egzemplarze mają identyczne znaki w papierowym modelu. {
+=Nie wynika identyczność treści#Znaki to umowne symbole.
+~Treść identyczna z pewnością#Model nie weryfikuje treści.
+~Jedna karta nie istnieje#Obie obserwujemy.
+}
+
+::ENDO_07_11_FORM_SPIS_10::Znak różni się od oczekiwanego. {
+=Przyczyna nieustalona#Obserwacja nie wyjaśnia historii.
+~Winny jest nadawca#Nie przypisuj winy.
+~Winny jest odbiorca#Brak danych.
+}
+
+::ENDO_07_11_FORM_SPIS_11::Spis H2 dodaje F1. F1 była dodatkowa w H1. {
+=Nowy zakres nie zmienia historycznego H1#Zachowaj wersje.
+~H1 od początku przewidywał F1#Nie przepisuj historii.
+~F1 nigdy nie istniała#Karta była obecna.
+}
+
+::ENDO_07_11_FORM_SPIS_12::Tylko D1 porównano z niezależnym opisem. {
+=Ocena treści pozostałych nieustalona#Nie rozszerzaj wniosku.
+~Wszystkie treści zgodne#Nie badano wszystkich.
+~Wszystkie treści błędne#Brak oceny nie jest błędem.
+}
