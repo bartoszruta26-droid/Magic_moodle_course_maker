@@ -1208,7 +1208,7 @@ Poniższe publikacje stanowią podstawę merytoryczną rozdziału. Zalecenia nal
 
 3. Aliya A. Khan, Gordon Guyatt, David S. Ali, John P. Bilezikian, Michael T. Collins, Michael Mannstadt, Michael R. Rubin, H. Siggelkow, G. Tabacco, Y.-K. D. Tay, S. van Uum, T. Vokes, K. K. Winer, L. Yao, Lars Rejnmark i współautorzy. Management of Hypoparathyroidism. *Journal of Bone and Mineral Research*. 2022;37(12):2663–2677. DOI: https://doi.org/10.1002/jbmr.4716
 
-4. Jens Bollerslev, Ottilia Buch, Luís Miguel Cardoso, Neil Gittoes, Pascal Houillier, Leonie van Hulsteijn, Ozer Makay, Claudio Marcocci, J. Carl Pallais, Stefan Pilz, Lars Rejnmark, Maria Yavropoulou, Olaf M. Dekkers. Revised European Society of Endocrinology Clinical Practice Guideline: Treatment of Chronic Hypoparathyroidism in Adults. *European Journal of Endocrinology*. 2025;193(5):G49–G78. DOI: https://doi.org/10.1093/ejendo/lvaf222
+4. Jens Bollerslev, Ottilia Buch, Luís Miguel Cardoso, Neil Gittoes, Pascal Houillier, Leonie van Hulsteijn, Ozer Makay, Claudio Marcocci, J. Carl Pallais, Stefan Pilz, Lars Rejnmark, Maria Yavropoulou, Olaf M. Dekkers. Revised European Society of Endocrinology Clinical Practice Guideline: Treatment of Chronic Hypoparathyroidism in Adults. *European Journal of Endocrinology*. 2025;193(5):G83–G112. DOI: https://doi.org/10.1093/ejendo/lvaf222
 
 5. Jens Bollerslev, Lars Rejnmark, Alexandra Zahn, Ansgar Heck, Natasha M. Appelman-Dijkstra, Luis Cardoso, Fadil M. Hannan, Filomena Cetani, Tanja Sikjaer, Anna Maria Formenti, Sigridur Björnsdottir, Camilla Schalin-Jäntti, Zhanna Belaya, Fraser Wilson Gibb, Bruno Lapauw, Karin Amrein, Corinna Wicke, Corinna Grasemann, Michael Krebs, Eeva M. Ryhänen, Özer Makay, Salvatore Minisola, Sébastien Gaujoux, Jean-Philippe Bertocchio, Zaki Hassan-Smith, Agnès Linglart, Elizabeth M. Winter, Martina Kollmann, Hans-Georg Zmierczak, Elena Tsourdi, Stefan Pilz, Heide Siggelkow, Neil J. Gittoes, Claudio Marcocci, Peter Kamenicky i 2021 PARAT Working Group. European expert consensus on practical management of specific aspects of parathyroid disorders in adults and in pregnancy: recommendations of the ESE Educational Program of Parathyroid Disorders (PARAT 2021). *European Journal of Endocrinology*. 2022;186(2):R33–R63. DOI: https://doi.org/10.1530/EJE-21-1044
 
@@ -1241,6 +1241,8 @@ Poniższe publikacje stanowią podstawę merytoryczną rozdziału. Zalecenia nal
 19. Kidney Disease: Improving Global Outcomes. KDIGO CKD-MBD guideline and supporting materials. https://kdigo.org/guidelines/ckd-mbd/
 
 20. Scott M. Wilhelm, Tracy S. Wang, Daniel T. Ruan, James A. Lee, Sylvia L. Asa, Quan-Yang Duh, Gerard M. Doherty, Miguel F. Herrera, Janice L. Pasieka, Nancy D. Perrier, Shonni J. Silverberg, Carmen C. Solórzano, Cord Sturgeon, Mitchell E. Tublin, Robert Udelsman, Sally E. Carty. The American Association of Endocrine Surgeons Guidelines for Definitive Management of Primary Hyperparathyroidism. *JAMA Surgery*. 2016;151(10):959–968. DOI: https://doi.org/10.1001/jamasurg.2016.2310
+
+21. Desgagnés N, King JA, Kline GA, Seiden-Long I, Leung AA. [Use of Albumin-Adjusted Calcium Measurements in Clinical Practice](https://pmc.ncbi.nlm.nih.gov/articles/PMC11751745/). JAMA Netw Open. 2025;8(1):e2455251. DOI: 10.1001/jamanetworkopen.2024.55251. Wersja uwzględniająca korektę; odczyt 28.12.2026.
 
 ## 27. Wskazówki dla prowadzącego
 
@@ -1285,3 +1287,24 @@ Poniższe publikacje stanowią podstawę merytoryczną rozdziału. Zalecenia nal
 ---
 
 **Zastrzeżenie aktualizacyjne:** wartości referencyjne, progi decyzyjne i algorytmy mogą różnić się między laboratoriami, metodami oraz grupami pacjentów. Przed zastosowaniem klinicznym należy sprawdzić aktualne wytyczne towarzystw naukowych, lokalne procedury i zakres kompetencji zawodowych. Materiał służy nauczaniu bezpiecznego rozumowania, a nie zastępowaniu indywidualnej decyzji klinicznej.
+
+## 28. Pracownia krytycznego odczytu wapnia — pomiar i korekcja
+
+Desgagnés i wsp. porównali w badaniu przekrojowym z 2025 r. równocześnie oznaczane stężenia wapnia całkowitego i zjonizowanego w populacji dorosłych w kanadyjskiej Albercie [21]. W tej populacji zgodność klasyfikacji wapnia całkowitego bez korekcji z wynikiem zjonizowanym była większa niż zgodność przy zastosowaniu dwóch powszechnie używanych formuł Payne'a. Rozbieżności były szczególnie istotne przy obniżonym stężeniu albuminy. Nie jest to dowód, że niekorygowany wapń całkowity jest równoważny oznaczeniu zjonizowanemu ani podstawa do zmiany postępowania u konkretnego pacjenta.
+
+Zrewidowane wytyczne ESE z 2025 r. dotyczące przewlekłej niedoczynności przytarczyc u dorosłych [4] wskazują również na różnicę między rzeczywistą wartością wapnia zjonizowanego a wynikiem przeliczonym na pH 7,4, co ma znaczenie przy zaburzeniach równowagi kwasowo-zasadowej. Zawsze należy zachować rodzaj oznaczenia, jednostkę, zakres referencyjny, warunki i ograniczenia metody; nie wyliczać własnych wyników klinicznych z niepełnych danych.
+
+### 28.1. Sześć przypadków dokumentacyjnych
+
+Wyłącznie fikcyjne metryki, bez pobierania próbek, zmiany leczenia lub samodzielnej kwalifikacji badań.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| CA1 | Wapń skorygowany nazwano wynikiem zjonizowanym. | Odróżnić obliczenie od oznaczenia. |
+| CA2 | W raporcie zestawiono różne formuły bez identyfikacji. | Zachować metrykę formuły i ograniczyć porównanie. |
+| CA3 | Wynik zjonizowany przy pH 7,4 utożsamiono z wynikiem przy rzeczywistym pH. | Sprawdzić oznaczenie i warunki. |
+| CA4 | Zgodność kategorii w badaniu nazwano identycznością wyników liczbowych. | Rozróżnić miary i populację odniesienia. |
+| CA5 | Brak albuminy zastąpiono arbitralną wartością. | Zachować brak; nie tworzyć niepotwierdzonego wyniku. |
+| CA6 | Fikcyjna karta opisuje ciężkie nagłe pogorszenie i zaburzenia świadomości. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+W 25 fikcyjnych raportach 18 określa rodzaj wyniku, 16 warunki pomiaru, 13 oba pola. Oba: 52%; co najmniej jedno: 84%; cztery bez żadnego. To audyt metryki, nie ocena poziomu wapnia. Po dwa punkty za kartę i cztery za obliczenia oraz ograniczenie. [H5P: cztery pola metryki wapnia](h5p/04_07_cztery_pola_metryki_wapnia.h5p) — cztery hotspoty, cztery obrazy, autorski GIF 3,2 s bez zapętlenia, trzy pytania i objaśnienia. Alternatywa: tabela. Test Moodle i przegląd kliniczny otwarte.
