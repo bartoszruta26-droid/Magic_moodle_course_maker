@@ -1,0 +1,71 @@
+::ENDO_FORM_7_11_WIEDZA_01::Jakie zdanie sprawdzamy dla wiedzy A o P {
+=P we wszystkich wierszach grupy A#To wynika z przyjętej definicji.
+~P tylko w wyróżnionym wierszu#Fakt nie przesądza o wiedzy.
+~Liczbę kopii#Liczba nie opisuje grup.
+}
+
+::ENDO_FORM_7_11_WIEDZA_02::Co oznacza E1 {
+=A i B wiedzą P#To pierwsza warstwa wzajemna.
+~A wie E2#To inne zdanie.
+~P jest nieznane#Nie wynika.
+}
+
+::ENDO_FORM_7_11_WIEDZA_03::W r0 jaki poziom nie zachodzi {
+=E2#A dopuszcza r1 bez E1.
+~E1#Obie wiedzą P.
+~P#P jest prawdziwe.
+}
+
+::ENDO_FORM_7_11_WIEDZA_04::W k0 jaki kierunek nie zachodzi {
+=B wie że A wie P#B dopuszcza k1.
+~A wie że B wie P#A widzi tylko k0.
+~B wie P#Oba wiersze grupy mają P.
+}
+
+::ENDO_FORM_7_11_WIEDZA_05::Jaki pierwszy poziom zawodzi w s0 {
+=E3#A widzi s1 bez E2.
+~E1#E1 zachodzi.
+~E2#E2 zachodzi.
+}
+
+::ENDO_FORM_7_11_WIEDZA_06::Dlaczego S w stacji 3 wystarcza {
+=Jest domknięty dla obu grup i P zachodzi wszędzie w S#Indukcja podtrzymuje poziomy.
+~Ma trzy elementy#Sama liczność nie wystarcza.
+~Nie zawiera u0#Zawiera u0.
+}
+
+::ENDO_FORM_7_11_WIEDZA_07::Czy C wymaga identyfikacji pełnego arkusza {
+=Nie#Wiedza o P może się utrzymać w wielu wierszach.
+~Tak zawsze#P może być wspólną cechą.
+~Tylko przy parzystej liczbie arkuszy#Parzystość nie rozstrzyga.
+}
+
+::ENDO_FORM_7_11_WIEDZA_08::Co odróżnia h0 od p0 {
+=Struktura grup widoczności#Dwie tabele mają inne relacje.
+~Dwie kopie w h0#Obie wiedzą P również w p0.
+~Słowo publiczny samo wystarcza#Nazwa nie zmienia grup.
+}
+
+::ENDO_FORM_7_11_WIEDZA_09::Co zmienia dołączenie C w stacji 5 {
+=Zakres zdania o wszystkich#Nowe E1 uwzględnia C.
+~P w v0#P pozostaje prawdziwe.
+~Etykietę A#Etykiety są niezmienne.
+}
+
+::ENDO_FORM_7_11_WIEDZA_10::Czy w v0 po rozszerzeniu E1 zachodzi {
+=Tak#C widzi tylko v0 a A i B znają P.
+~Nie ponieważ v2 ma P fałszywe#v2 nie należy do grup widoczności w v0.
+~Nie bo E2 zawodzi#E1 nie implikuje E2.
+}
+
+::ENDO_FORM_7_11_WIEDZA_11::Co wynika w obu uzupełnieniach stacji 6 {
+=B wie P w z0#Grupa b obejmuje z0 i z1.
+~CW w z0#Nie w modelu II.
+~A wie P w z0#Zależy od z2.
+}
+
+::ENDO_FORM_7_11_WIEDZA_12::Jak ocenić brak P w z2 {
+=Opisać wynik warunkowo#Dwa uzupełnienia są zgodne z fragmentem.
+~Wstawić 1 bez podstawy#To dodatkowe założenie.
+~Wstawić 0 bez podstawy#To również założenie.
+}
