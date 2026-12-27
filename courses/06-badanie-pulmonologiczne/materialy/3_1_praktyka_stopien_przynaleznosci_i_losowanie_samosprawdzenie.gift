@@ -1,0 +1,71 @@
+::PULM_FORM_03_01_01_mu::Karta B ma w L stopień 3/4. Co oznacza ta liczba? {
+=Wartość funkcji dla znanego indeksu#Nie zależy od losowania.
+~Szansę wylosowania B#Potrzebna jest odrębna reguła losowania.
+~Trzy z czterech rzeczywistych prób#W modelu nie ma takich prób.
+}
+
+::PULM_FORM_03_01_02_suma::Suma trzech przynależności B wynosi 3/2. Czy to błąd? {
+=Nie#Kategorie są różnymi funkcjami i nie muszą się normalizować.
+~Tak#Nie są rozłącznymi wynikami losowania.
+~Tak bo każda funkcja przekracza 1#Każda wartość mieści się w przedziale od 0 do 1.
+}
+
+::PULM_FORM_03_01_03_min::Dla B wartości L i C to 3/4 i 1/2. Ich przecięcie według min ma {
+=1/2#To mniejszy stopień.
+~3/4#To maksimum.
+~3/2#To suma wszystkich trzech stopni.
+}
+
+::PULM_FORM_03_01_04_max::Dla B wartości L i C to 3/4 i 1/2. Unia według max ma {
+=3/4#To większy stopień.
+~1/2#To minimum.
+~1#Nie wynika z operacji max.
+}
+
+::PULM_FORM_03_01_05_dopelnienie::Przy x2 L i R mają po 1/2. Max obu wynosi {
+=1/2#W przyjętej konwencji.
+~1#Przyjęte działania różnią się od klasycznych dla wartości pośrednich.
+~0#Obie wartości dodatnie.
+}
+
+::PULM_FORM_03_01_06_p::W B1 losujemy równomiernie jedną z pięciu nazw. P(B) wynosi {
+=1/5#Jedna z pięciu możliwości.
+~3/4#To μ_L(B).
+~1/2#To μ_C(B).
+}
+
+::PULM_FORM_03_01_07_kopie::W B2 A ma trzy kopie z ośmiu. Co się zmienia względem B1? {
+=P(A)#Zmienia się rozkład losowania.
+~μ_L(A)#Funkcja zależy od indeksu a nie liczby kopii.
+~Indeks A#Kopie go nie zmieniają.
+}
+
+::PULM_FORM_03_01_08_oczekiwanie::Oczekiwana wartość funkcji L w B2 wynosi {
+=9/16#Średnia ważona stopni z wagami liczby kopii.
+~1/2#To prawdopodobieństwo zdarzenia A lub B w B2.
+~3/4#To stopień B.
+}
+
+::PULM_FORM_03_01_09_zdarzenia::W B1 S obejmuje A B a T obejmuje B C. P ich przecięcia wynosi {
+=1/5#Wspólny wynik to B.
+~2/5#To prawdopodobieństwo pojedynczego zdarzenia.
+~3/5#To prawdopodobieństwo unii.
+}
+
+::PULM_FORM_03_01_10_nieznane::Q ma indeks 1 lub 3 i nie podano szans. μ_C(Q) wynosi {
+=1/2 w obu wariantach#Ta funkcja przyjmuje tę samą wartość dla obu.
+~Nieznane od 0 do 1#Oba dopuszczalne indeksy dają jedną wartość.
+~1#Dla tych indeksów stopień wynosi połowę.
+}
+
+::PULM_FORM_03_01_11_lista::Sama lista U zawiera B C D. Czy odtwarza wszystkie stopnie C? {
+=Nie#C1 i C' mają tę samą U oraz inne wartości B D.
+~Tak#Lista podaje tylko przynależność do ostrego zbioru.
+~Tak gdy losowanie równe#Wagi losowania nie odzyskują utraconego słownika.
+}
+
+::PULM_FORM_03_01_12_zakres::D5 L ma 3/4 a C nieznane od 0 do 1. Min może wynosić {
+=od 0 do 3/4#Każda wartość z tego zakresu jest dopuszczalna.
+~wyłącznie zero#Brak stopnia nie znaczy zero.
+~od 3/4 do 1#To zakres max.
+}
