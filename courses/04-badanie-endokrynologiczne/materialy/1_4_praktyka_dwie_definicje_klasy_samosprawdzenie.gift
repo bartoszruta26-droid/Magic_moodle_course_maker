@@ -1,0 +1,71 @@
+::ENDO_FORM_1_4_KLASA_01::Klasa M wymaga A i B. Czy samo A wystarcza? {
+=Nie#Potrzebne są oba wskazane pola.
+~Tak#Brakuje B.
+~Tylko gdy C nie ma#C nie zastępuje B.
+}
+
+::ENDO_FORM_1_4_KLASA_02::Klasa P wymaga dwóch spośród A B C. Czy BC spełnia regułę? {
+=Tak#BC to dopuszczona para.
+~Nie, bo brak A#A nie jest konieczne dla P.
+~Tylko przy obecności A#Trzecia cecha nie jest wymagana.
+}
+
+::ENDO_FORM_1_4_KLASA_03::Czy wszystkie karty P muszą mieć A? {
+=Nie#BC spełnia P bez A.
+~Tak#A nie jest warunkiem koniecznym.
+~Tak, gdy nie mają C#To nie zmienia definicji P.
+}
+
+::ENDO_FORM_1_4_KLASA_04::Wszystkie znane karty P mają A. Czy z tego wynika, że definicja P wymaga A? {
+=Nie#Cecha wycinka nie jest regułą.
+~Tak zawsze#BC stanowi kontrprzykład.
+~Tak przy dowolnym rozszerzeniu#Nowa karta może spełniać P bez A.
+}
+
+::ENDO_FORM_1_4_KLASA_05::Czy każda karta M należy do P przy podanych regułach? {
+=Tak#A i B spełniają warunek dwóch cech.
+~Nie#M jest podzbiorem P.
+~Tylko gdy ma C#C nie jest wymagane.
+}
+
+::ENDO_FORM_1_4_KLASA_06::Czy dwie klasy o liczności cztery muszą być tożsame? {
+=Nie#Skład może się różnić.
+~Tak#Liczność nie określa członków.
+~Tak, o ile nazwy różne#Nazwy nie rozstrzygają.
+}
+
+::ENDO_FORM_1_4_KLASA_07::Profil B i C obecne, A nieznane. Co można powiedzieć o P? {
+=Na pewno należy#Dwie znane cechy już wystarczają.
+~Na pewno nie należy#BC jest dopuszczoną parą.
+~Nie wiadomo#Brak A nie przesądza P.
+}
+
+::ENDO_FORM_1_4_KLASA_08::Profil A obecne, C nieobecne, B nieznane. Co można powiedzieć o M? {
+=Nierozstrzygnięte#M zależy od B.
+~Na pewno należy#Samo A nie wystarcza.
+~Na pewno nie należy#B może być obecne.
+}
+
+::ENDO_FORM_1_4_KLASA_09::Zmieniono regułę z dwóch cech na trzy, nie zmieniając kart. Co się zmieniło? {
+=Definicja członkostwa#Nowy warunek zmienia etykiety.
+~Źródłowe cechy kart#Cech nie poprawiano.
+~Tożsamość każdego obiektu#Obiekty pozostały.
+}
+
+::ENDO_FORM_1_4_KLASA_10::Czy pusta klasa i brak definicji klasy są tożsame? {
+=Nie#Brak definicji nie ustala zbioru.
+~Tak#Pusty zbiór zakłada określoną regułę.
+~Tylko przy jednej karcie#Liczba kart tego nie rozstrzyga.
+}
+
+::ENDO_FORM_1_4_KLASA_11::Dwie hipotezy Q zgadzają się dla AB oraz ABC. Czy wiadomo, która jest właściwa? {
+=Nie#Zgodność nie dowodzi definicji.
+~Zawsze pierwsza#Brakuje podstawy wyboru.
+~Zawsze druga#Obie odtwarzają znany wycinek.
+}
+
+::ENDO_FORM_1_4_KLASA_12::Czy etykieta P oznacza pełny profil A B C? {
+=Nie#P dopuszcza różne kombinacje.
+~Tak, wszystkie pola obecne#ABC to tylko jedna możliwość.
+~Tak, zawsze AB#AC oraz BC także spełniają regułę.
+}
