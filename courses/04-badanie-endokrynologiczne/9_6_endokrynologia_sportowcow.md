@@ -134,6 +134,42 @@ Uczestnik opisuje ograniczenia porównania, ale nie rozpoznaje przyczyny zmiany,
 
 Ocena ćwiczenia: poprawne rozpoznanie ograniczeń wszystkich sześciu kart i sporządzenie krótkiej neutralnej notatki. Zaliczenie nie jest oceną ryzyka, rozpoznaniem REDs ani potwierdzeniem uprawnień do pracy klinicznej. Zachowany H5P służy powtórzeniu czterech wcześniejszych pól kontekstu sportowego.
 
+## 10. Pracownia E — kontrola ciągłości informacji i odrębne cele zespołu
+
+W [Olympic Movement Medical Code, wydanie marzec 2024](https://stillmed.olympics.com/media/Documents/International-Olympic-Committee/Commissions/Medical-and-Scientific-Commission/Olympic-Movement-Medical-Code.pdf#page=5) [9] omówiono prawa sportowca dotyczące informacji o zdrowiu, zgody oraz ochrony poufności. Kodeks jest dokumentem ruchu olimpijskiego, nie samodzielną podstawą interpretacji polskich przepisów o ochronie danych lub udzielaniu świadczeń zdrowotnych. [IOC REDs CAT2](https://bjsm.bmj.com/content/57/17/1109) [2] podkreśla potrzebę rozpoznania i opieki przez zespół kliniczny oraz współpracy innych osób z poszanowaniem zgody i zakresu odpowiedzialności. Nie wykonujemy klasyfikacji ryzyka, badań, kalkulacji dostępności energii ani kwalifikacji do udziału w sporcie.
+
+### Stacja E1. Zapis pierwotny a aktualna informacja
+
+Fikcyjna karta zawiera trzy dokumenty: notatkę z początku sezonu, późniejsze zgłoszenie dotyczące samopoczucia oraz informację organizacyjną o planowanym spotkaniu. Nie zawierają wartości masy ciała, danych żywieniowych, dawek leków ani rzeczywistych informacji zdrowotnych. Uczestnik ma zachować odrębne daty oraz źródła i rozpoznać, które informacje pochodzą z wcześniejszego okresu. Powtórzenie starej notatki w nowym dokumencie nie zamienia jej w aktualną ocenę.
+
+| Dokument modelowy | Informacja | Ograniczenie interpretacji |
+|---|---|---|
+| A, 3 kwietnia | Odnotowano dane organizacyjne przed rozpoczęciem programu. | Nie opisuje późniejszego stanu zdrowia. |
+| B, 17 kwietnia | Osoba zgłosiła trudność w codziennym funkcjonowaniu. | Nie ustalono przyczyny ani czasu początku. |
+| C, 24 kwietnia | Zaplanowano rozmowę z właściwym specjalistą. | Nie potwierdzono jej realizacji ani wyniku. |
+| D, 25 kwietnia | W podsumowaniu skopiowano informacje z A. | Data dokumentu nie jest datą aktualizacji każdego pola. |
+
+Opracuj nowy zapis zawierający A–D bez zacierania różnic między źródłami. Odstęp pomiędzy datami A i B wynosi 14 dni, między B i C wynosi 7 dni. Nie oznacza to znanego czasu trwania objawu ani zalecanego okresu oczekiwania na pomoc. W realnej sytuacji zgłoszone pogorszenie lub objawy zagrożenia wymagają właściwej reakcji, bez czekania na umówione spotkanie, jeżeli sytuacja jest pilna. Na kursie nie wyznaczamy terminu ani zakresu medycznej kontroli.
+
+Poproś drugą osobę o odtworzenie chronologii wyłącznie na podstawie przygotowanego zapisu. Jeżeli nie potrafi wskazać daty i źródła danej informacji, popraw tekst. Jeżeli zaplanowane działanie przedstawiłeś jako zrealizowane, przywróć właściwy status. Powtarzalność formularza nie stanowi dowodu, że stan sportowca pozostał niezmieniony. Kartę oceniamy za odtwarzalność dat, nie za zdolność do stwierdzenia rozpoznania.
+
+### Stacja E2. Informacja organizacyjna a informacja kliniczna
+
+Prowadzący przekazuje trzy modelowe cele: przygotowanie dostępnego miejsca konsultacji, potwierdzenie terminu rozmowy specjalistycznej i ocena medyczna. Każdy cel wymaga innego rodzaju informacji; nie wszystkie dane potrzebne właściwemu lekarzowi są potrzebne organizatorowi zajęć. Zaznacz, kto w modelu odpowiada za każde zadanie. Uczestnicy nie tworzą dokumentów zgód dla rzeczywistych osób, nie wydają informacji o zdolności do startu, nie przesyłają dokumentacji i nie ustalają samodzielnie podstawy prawnej ujawnienia danych.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| ES13 | Stary zapis skopiowano do nowej karty bez daty źródłowej. | Zachować datę informacji i datę dokumentu jako oddzielne pola. |
+| ES14 | Planowana konsultacja ma potwierdzać, że wszystkie dolegliwości oceniono. | Zaznaczyć status planowany do czasu potwierdzenia. |
+| ES15 | Organizator potrzebuje tylko informacji o dostępności terminu, ale żąda pełnego raportu medycznego. | Oddzielić cel organizacyjny od danych klinicznych i zweryfikować właściwy zakres dostępu. |
+| ES16 | Osoba prosi o możliwość rozmowy poufnej bez obecności zespołu sportowego. | Nie wymuszać publicznej wypowiedzi; wskazać właściwą drogę konsultacji. |
+| ES17 | Po uzyskaniu wcześniejszej informacji o zdrowiu uznano, że każda późniejsza decyzja jest rozstrzygnięta. | Odróżnić historyczny zapis od aktualnej oceny uprawnionego zespołu. |
+| ES18 | W planie wymaga się od kursanta rozpoznania REDs i modyfikacji treningu. | Wykazać przekroczenie zakresu; pozostawić ocenę i decyzję specjalistom. |
+
+W modelowym raporcie dopisz cel udostępnienia, odbiorcę, zakres oraz informację, czego jeszcze nie potwierdzono. Rozróżnij ograniczenia prawne, warunki dostępu i zgodę jako zagadnienia wymagające właściwej oceny, nie automatyczne pozwolenie. [Olympic Movement Medical Code, pkt 2.2.3](https://stillmed.olympics.com/media/Documents/International-Olympic-Committee/Commissions/Medical-and-Scientific-Commission/Olympic-Movement-Medical-Code.pdf#page=7) [10] zwraca uwagę na informowanie sportowca o odbiorcach wyników badania oraz ich możliwych konsekwencjach dla uczestnictwa. W ćwiczeniu nie przyznajemy uprawnień do takich badań.
+
+Każdy zespół przedstawia jedną poprawioną kartę i uzasadnia, dlaczego chroni zarówno ciągłość informacji, jak i prywatność. Dodatkowe punkty za wskazanie bariery dostępu do konsultacji oraz odróżnienie jej od intencji sportowca. Nie interpretujemy braku odpowiedzi jako odmowy współpracy, braku problemu ani dowodu bezpieczeństwa. H5P pozostaje powtórzeniem czterech wcześniejszych pól kontekstu sportowego.
+
 ## Bibliografia
 
 1. Mountjoy M, et al. 2023 International Olympic Committee’s consensus statement on Relative Energy Deficiency in Sport (REDs). Br J Sports Med. 2023;57(17):1073. https://bjsm.bmj.com/content/57/17/1073
@@ -145,6 +181,9 @@ Ocena ćwiczenia: poprawne rozpoznanie ograniczeń wszystkich sześciu kart i sp
 
 7. IOC REDs consensus subgroup. [Methodology for studying Relative Energy Deficiency in Sport](https://bjsm.bmj.com/content/57/17/1136). Br J Sports Med. 2023;57:1136, EN.
 8. IOC. [Mental health in elite athletes: International Olympic Committee consensus statement (2026)](https://bjsm.bmj.com/content/60/15/1083), EN. Źródła odczytano 27.12.2026; bez kopiowania grafik.
+
+9. IOC. [Olympic Movement Medical Code, rozdział 1](https://stillmed.olympics.com/media/Documents/International-Olympic-Committee/Commissions/Medical-and-Scientific-Commission/Olympic-Movement-Medical-Code.pdf#page=5), marzec 2024, EN.
+10. IOC. [Ten sam dokument, pkt 2.2.3](https://stillmed.olympics.com/media/Documents/International-Olympic-Committee/Commissions/Medical-and-Scientific-Commission/Olympic-Movement-Medical-Code.pdf#page=7), EN. Odsyłacze odczytano 27.12.2026; bez reprodukcji.
 
 Ponownie odczytano [1–2] w wersjach pełnotekstowych 27.12.2026, w szczególności opis zakresu oceny klinicznej w CAT2. Odsyłacze bez reprodukcji grafik.
 
