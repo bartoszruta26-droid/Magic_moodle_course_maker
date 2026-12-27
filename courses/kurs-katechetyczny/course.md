@@ -5028,7 +5028,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 84.10. Granice posłuszeństwa
 - Plik: [84_10_granice_posluszenstwa.md](84_10_granice_posluszenstwa.md)
-- Status: materiał praktyczny w rozbudowie (1346 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny w rozbudowie (1873 słów treści; cel 2500–3500), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
 - [H5P do pilotażu](h5p/84_10_cztery_pola_granic_posluszenstwa.h5p)
 
 ### Rozdział 85. Komunikacja i rozwiązywanie konfliktów

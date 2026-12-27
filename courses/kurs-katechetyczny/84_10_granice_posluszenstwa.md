@@ -86,6 +86,36 @@ Przygotuj trzy kartoniki z opisami fikcyjnej organizacji domu. Pierwszy dotyczy 
 
 Uzasadnij każde rozróżnienie bez wydawania orzeczeń o rzeczywistych rodzinach. W razie niewystarczających danych wskaż potrzebę pomocy właściwej osoby zamiast tworzyć własne rozstrzygnięcie. Zachowany H5P utrwala ogólne pola odpowiedzialności; nowe karty dotyczą granic obowiązku i jasności komunikatu.
 
+## 5.2. Pracownia D — prawo do pytania i rzeczywista droga pomocy
+
+W nr 2217 Katechizmu [1] obowiązek posłuszeństwa jest opisany w odniesieniu do dobra dziecka i rodziny oraz wyraźnie ograniczony moralną oceną polecenia. Nie jest podstawą do żądania milczenia w sprawie krzywdy. Istnieje różnica między uzasadnionym wymaganiem, którego sens można wyjaśnić, sytuacją niejednoznaczną wymagającą właściwego wsparcia oraz realnym zagrożeniem, w którym konieczne jest zapewnienie ochrony. Nie obciążamy dziecka obowiązkiem samodzielnego wykazywania, że polecenie było moralnie niewłaściwe. Dorosły odpowiada za bezpieczne warunki, wysłuchanie i odpowiednią reakcję. Nie ma obowiązku rozmowy z osobą wywierającą presję przed uzyskaniem pomocy.
+
+Konwencja o prawach dziecka, art. 12 i 19, [tekst UNICEF](https://www.unicef.org/child-rights-convention/convention-text) [9], opisuje prawo do wysłuchania w sprawach dotyczących dziecka, odpowiednio do wieku i dojrzałości, oraz ochronę przed krzywdą. Nie oznacza to, że każda życzeniowa propozycja musi zostać wykonana, ale odpowiedź na nią nie powinna polegać na upokarzaniu lub wykluczaniu możliwości zadawania pytań. Katecheza i normy ochrony dzieci mają odrębne podstawy; w rzeczywistych zajęciach stosujemy właściwe procedury placówki i obowiązujące przepisy, a nie samodzielne rozstrzygnięcia kursanta.
+
+### Stacja D1. Projekt dostępnej informacji o pomocy
+
+Zespół sporządza fikcyjną kartę organizacyjną zawierającą trzy elementy: do kogo można skierować pytanie o zwyczajną zasadę, gdzie uzyskać pomoc niezależnie od osoby, której dotyczy problem, oraz jak postąpić w realnym bezpośrednim zagrożeniu. Nie wpisujemy prywatnych numerów, nazwisk uczestników ani danych konkretnej szkoły. W Polsce Rzecznik Praw Dziecka prowadzi telefon 800 12 12 12 i czat na [800121212.pl](https://800121212.pl/), dostępne całodobowo dla dzieci i młodzieży, co potwierdza [informacja RPD z 9 grudnia 2026](https://brpd.gov.pl/2026/12/09/telefon-zaufania-rpd-rozmowy-z-uczniami-o-wsparciu-i-sile-rozmowy/) [10]. W nagłym bezpośrednim zagrożeniu życia lub zdrowia numerem ratunkowym jest 112. Telefon zaufania nie zastępuje działań ratunkowych ani odpowiedzialności dorosłych. W ćwiczeniu nie wykonuje się żadnych próbnych telefonów do służb lub konsultantów.
+
+| Pole | Modelowy zapis | Kryterium jakości |
+|---|---|---|
+| Pytanie o zasadę | Można zapytać o cel i sposób wykonania. | Jasny język, bez zawstydzania. |
+| Potrzeba wsparcia | Można szukać pomocy również u innej bezpiecznej osoby. | Dostęp niezależny od zgody osoby, której dotyczy problem. |
+| Nagłe zagrożenie | Natychmiastowa pomoc, 112. | Ochrona ma pierwszeństwo przed formularzem i oceną. |
+| Pamięć o ustaleniach | Informacje przekazuje się wyłącznie w potrzebnym zakresie. | Nie obiecuje się absolutnej tajemnicy przy zagrożeniu. |
+
+### Stacja D2. Sprawdzenie granic języka i odpowiedzialności
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| GD1 | Dziecko pyta o powód zmiany bezpiecznej zasady zajęć. | Wyjaśnić cel odpowiednio do wieku. |
+| GD2 | W projekcie informacji jedyna droga pomocy prowadzi przez osobę, której dotyczy zgłoszenie. | Zapewnić niezależną bezpieczną drogę wsparcia i właściwą procedurę. |
+| GD3 | Obiecano zachować każde zgłoszenie w tajemnicy, bez względu na zagrożenie. | Wyjaśnić, że ochrona może wymagać przekazania potrzebnej informacji odpowiedzialnym osobom. |
+| GD4 | Uczestnika proszono o ocenienie własnej rodziny według karty kursu. | Zaproponować neutralną fikcyjną analizę i nie wymagać ujawnienia sytuacji. |
+| GD5 | Fikcyjna osoba nie chce uczestniczyć w konfrontacji. | Nie wymuszać spotkania, pojednania ani mediacji jako warunku ochrony. |
+| GD6 | W scenariuszu istnieje bezpośrednie niebezpieczeństwo życia. | W realnym przypadku natychmiastowa pomoc; nie wymagać od dziecka samodzielnego zabezpieczenia innych. |
+
+Przyznaj po 1 pkt za rozpoznanie błędu, 1 za uzasadnienie i 1 za wskazanie odpowiedniego poziomu pomocy, maks. 18. Zaliczenie nie jest oceną sumienia ani zdolności prowadzenia postępowań ochronnych. Karty nie odgrywają krzywdziciela, osoby krzywdzonej lub rzeczywistego zgłoszenia. H5P pozostaje materiałem o podstawowych pojęciach; nie stanowi narzędzia zbierania informacji o rodzinie.
+
 ## 6. Bibliografia
 
 1. KKK. [The Duties of Family Members](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), 2214–2223, EN.
@@ -97,5 +127,8 @@ Uzasadnij każde rozróżnienie bez wydawania orzeczeń o rzeczywistych rodzinac
 6. ONZ. [Convention on the Rights of the Child, art. 31–32](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=9), EN.
 7. UNICEF. [How to communicate effectively with your young child](https://www.unicef.org/parenting/child-care/9-tips-for-better-communication), EN.
 8. UNICEF Asia Pacific. [Positive parenting](https://www.unicef.org/asia-pacific/place-for-parents/positive-parenting), EN.
+
+9. UNICEF. [Convention on the Rights of the Child](https://www.unicef.org/child-rights-convention/convention-text), EN.
+10. Rzecznik Praw Dziecka. [Telefon Zaufania RPD. Rozmowy z uczniami o wsparciu i sile rozmowy](https://brpd.gov.pl/2026/12/09/telefon-zaufania-rpd-rozmowy-z-uczniami-o-wsparciu-i-sile-rozmowy/), 09.12.2026, PL; aktualne informacje o dostępności.
 
 Źródła odczytano 27.12.2026; publiczne odsyłacze bez reprodukcji grafik. Materiał do recenzji i dalszej rozbudowy.
