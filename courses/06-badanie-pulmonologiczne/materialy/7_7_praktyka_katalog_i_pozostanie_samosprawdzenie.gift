@@ -1,0 +1,71 @@
+::PULM_FORM_7_7_KATALOG_POZOSTANIE_01::Co oznacza S w tym ćwiczeniu? {
+=Pełny początkowy katalog#Zakres wszystkich początkowych kart.
+~Tylko ostatnią półkę#Ostatnia półka jest innym zbiorem.
+~Liczbę K#K jest tylko jednym nadrukiem.
+}
+
+::PULM_FORM_7_7_KATALOG_POZOSTANIE_02::Co oznacza R2? {
+=Podzbiór pozostający po drugiej rundzie#R2 określa widoczny zakres.
+~Wszystkie karty które kiedykolwiek istniały#Nie opisuje całej historii.
+~Nowe nadruki wszystkich kart#Relacja przynależności nie zmienia nadruku.
+}
+
+::PULM_FORM_7_7_KATALOG_POZOSTANIE_03::Z czterech K i dwóch L zostają trzy K i jedno L. Co się stało? {
+=Liczba K spadła, udział wzrósł#Trzy czwarte jest większe od dwóch trzecich.
+~Liczba i udział K wzrosły#Cztery zmieniło się w trzy.
+~Udział K spadł#Udział wzrósł.
+}
+
+::PULM_FORM_7_7_KATALOG_POZOSTANIE_04::Czy zawsze malejący podzbiór zwiększa udział K? {
+=Nie, zależy od składu#Odmienne selekcje dają odmienne kierunki.
+~Tak, zawsze#Beta jest kontrprzykładem.
+~Nie, zawsze maleje#Alfa jest kontrprzykładem.
+}
+
+::PULM_FORM_7_7_KATALOG_POZOSTANIE_05::Dwie ostatnie półki identyczne. Czy określają pełną historię? {
+=Nie, możliwe są odmienne S#Gamma i Delta pokazują dwa różne S.
+~Tak, zawsze#To przeczy zadaniu C.
+~Tylko jeśli są tak samo nazwane#Nazwa nie dostarcza historii.
+}
+
+::PULM_FORM_7_7_KATALOG_POZOSTANIE_06::P i Q mają po sześć kart. Czy ich suma odtwarza dwanaście identyfikatorów? {
+=Nie bez znajomości przecięcia#Część kart może się powtarzać.
+~Tak, z definicji#Liczebności nie wystarczają.
+~Tak jeśli różnią się udziałami#Różne udziały nie wykluczają przecięcia.
+}
+
+::PULM_FORM_7_7_KATALOG_POZOSTANIE_07::Dziennik R1 i R2 nie zawiera S. Co pozostaje nieznane? {
+=Karty które nie weszły do R1#Potrzeba odrębnego zapisu wejścia.
+~Zapisane usunięcia z R1#Usunięcia są podane.
+~Znane nadruki R2#Nadruki końcowe są znane.
+}
+
+::PULM_FORM_7_7_KATALOG_POZOSTANIE_08::Czy zmiana udziału oznacza zmianę nadruku? {
+=Nie, może zmienić się skład#Obie osie są odrębne.
+~Tak w każdym modelu#Alfa jest kontrprzykładem.
+~Tylko gdy liczba kart się zmniejsza#Zmniejszenie składu nie zmienia automatycznie cech.
+}
+
+::PULM_FORM_7_7_KATALOG_POZOSTANIE_09::Wszystkie identyfikatory pozostały, F zmieniła L na K. Co zmieniono? {
+=Treść jednej karty#To zmiana cechy w fikcyjnym modelu.
+~Tylko przynależność do półki#Wszystkie karty pozostały.
+~Nie zmieniono nic#Nadruk F jest inny.
+}
+
+::PULM_FORM_7_7_KATALOG_POZOSTANIE_10::S i R1 mają ten sam udział K. Czy są identyczne? {
+=Nie, mogą różnić się identyfikatorami#Stacja A pokazuje różny skład przy tym samym udziale.
+~Tak, udział odtwarza wszystkie karty#Udział nie określa identyfikatorów.
+~Tak, jeśli udział wynosi połowę#Wartość połowy nie wystarcza.
+}
+
+::PULM_FORM_7_7_KATALOG_POZOSTANIE_11::Które zdanie opisuje pełny katalog S? {
+=W pierwotnym S są cztery K z ośmiu kart#Zachowuje wskazany zakres początkowy.
+~Na R2 zostały tylko dwie K#To opis podzbioru.
+~Wszystkie karty zmieniły nadruki#Nie wynika z danych.
+}
+
+::PULM_FORM_7_7_KATALOG_POZOSTANIE_12::Czy papierowa proporcja daje ocenę rzeczywistego narażenia? {
+=Nie, jest tylko ilustracją rozumowania#Nie ma danych medycznych ani modelu ryzyka.
+~Tak, po zmianie nazwy nadruku#Zmiana nazwy nie zmienia charakteru modelu.
+~Tak, po dodaniu większej liczby kart#Liczniejsze fikcyjne dane pozostają fikcyjne.
+}
