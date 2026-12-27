@@ -10,6 +10,8 @@
 - Ocena pilności
 - Uzgodnienie zakresu
 
+[Wykład 1.1](modul-01/01-01/rozdzial.md) · [Praktyka](modul-01/01-01/praktyka.md) · [Karta prowadzącego](modul-01/01-01/prowadzacy.md) · [Media i H5P](modul-01/01-01/media.md)
+
 ### 1.2. Anatomia czynnościowa
 
 - Jamy i zastawki
