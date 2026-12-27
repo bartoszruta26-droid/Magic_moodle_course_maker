@@ -1,0 +1,71 @@
+::NEURO_FORM_7_04_REKURENCJA_01::A; B; C. Ile wynosi G? {
+~2#Nie ma zagnieżdżenia.
+~3#To liczba jednostek, nie głębokość.
+=0#Wszystkie jednostki są główne.
+}
+
+::NEURO_FORM_7_04_REKURENCJA_02::A⟨B⟨C⟩⟩. Ile wynosi N? {
+~2#To maksymalna głębokość.
+=3#Są trzy wielkie litery.
+~1#To liczba jednostek głównych.
+}
+
+::NEURO_FORM_7_04_REKURENCJA_03::A⟨B; C⟩. Kto jest rodzicem C? {
+~B#Średnik nie tworzy poziomu.
+=A#B i C są rodzeństwem u A.
+~C#C nie jest własnym rodzicem.
+}
+
+::NEURO_FORM_7_04_REKURENCJA_04::A⟨B⟩a. Co oznacza małe a? {
+=Kontynuację A po członie B#W modelu a należy do A.
+~Nową jednostkę o poziomie dwa#Mała litera nie zwiększa N.
+~Rodzica A#Znacznik nie określa rodzica A.
+}
+
+::NEURO_FORM_7_04_REKURENCJA_05::A⟨B⟩ oraz A⟨B⟩a mają taki sam G. Co różni je? {
+~Liczba jednostek#Oba mają N dwa.
+~Liczba rodziców B#W obu B ma rodzica A.
+=Położenie osadzenia#Kontynuacja tworzy centralne położenie.
+}
+
+::NEURO_FORM_7_04_REKURENCJA_06::A⟨B⟨C⟩b⟩. Jaka jest relacja C u B? {
+=Centralna#Znacznik b następuje po C.
+~Skrajna#U B znajduje się kontynuacja.
+~Brak osadzenia#C jest wewnątrz B.
+}
+
+::NEURO_FORM_7_04_REKURENCJA_07::Zbiór zawiera tylko przykłady do G dwa. Czy dowodzi ograniczenia reguły? {
+~Tak, zawsze G dwa#Zbiór przykładów nie wyczerpuje reguły.
+=Nie, potrzebna jest definicja reguły#Brak głębszego wydruku nie ustanawia zakazu.
+~Tak, zawsze lista płaska#Występują w nim osadzenia.
+}
+
+::NEURO_FORM_7_04_REKURENCJA_08::V2 dopuszcza dowolną skończoną głębokość. Czy istnieje przez to nieskończony druk? {
+~Tak, z definicji istnieje#Definicja nie potwierdza istnienia takiego druku.
+~Tak, jeśli są trzy człony#Liczba członów nie przesądza o nieskończoności.
+=Nie#Brak zadanego maksimum to nie rzeczywisty nieskończony druk.
+}
+
+::NEURO_FORM_7_04_REKURENCJA_09::Tabela rodziców nie ma pola kontynuacji. Co utracono? {
+=Informację o końcowym znaczniku#Ta sama tabela dopuszcza osadzenie centralne i skrajne.
+~Zawsze wszystkie nazwy#Nazwy mogą być zachowane.
+~Zawsze wszystkie relacje#Relacje rodziców są jawne.
+}
+
+::NEURO_FORM_7_04_REKURENCJA_10::A⟨B⟩b. Co jest niezgodne z umową? {
+~B nie może być wewnątrz A#Osadzenie B jest dopuszczalne.
+~N musi być trzy#Mała litera nie jest osobną jednostką.
+=Końcowe b nie odpowiada A#Znacznik końcowy powinien odpowiadać rodzicowi.
+}
+
+::NEURO_FORM_7_04_REKURENCJA_11::A⟨B bez zamknięcia. Co zapisać? {
+=Widoczny fragment i brak końca#Można opisać fragment i niepełność.
+~Kompletną formę bez zastrzeżenia#Nie potwierdzono kompletności.
+~Brak jakichkolwiek informacji#Niepełność nie usuwa jawnej treści.
+}
+
+::NEURO_FORM_7_04_REKURENCJA_12::Dwie karty mają N cztery, G jeden. Czy znaczy to identyczną budowę? {
+~Tak, G ustala wszystkie relacje#G podaje tylko największy poziom.
+=Nie, mogą różnić się rodzicami i R#Te wskaźniki nie kodują całej struktury.
+~Tak, N ustala miejsca kontynuacji#N określa wyłącznie liczbę jednostek.
+}
