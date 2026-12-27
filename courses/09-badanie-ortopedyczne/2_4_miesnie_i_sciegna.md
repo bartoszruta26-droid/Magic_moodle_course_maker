@@ -55,6 +55,29 @@ W 20 fikcyjnych planszach 16 ma oznaczenie poziomu organizacji, 12 zawiera legen
 
 Po dwa punkty za sześć kart, cztery za rachunek i dwa za uzasadnienie ograniczenia modelu. H5P łączy klikaną infografikę, porównanie obrazów, krótką animację i trzy pytania decyzyjne. Alternatywa tekstowa: tabela MS1–6. Jego działanie w Moodle wymaga odrębnego pilotażu. Ocena dydaktyczna nie nadaje uprawnień klinicznych.
 
+## 2.4.4. Pracownia D — ułożenie pęczków i przyczep jako odrębne cechy
+
+Budowę mięśnia można opisywać na kilku poziomach. [OpenStax 11.1][2] przedstawia różne układy pęczków, m.in. równoległy, zbieżny, pierzasty i okrężny. Układ opisuje geometrię włókien i pęczków względem struktury, nie jest natomiast bezpośrednim pomiarem aktywności, wytrzymałości lub siły danej osoby. W mięśniach pierzastych orientacja pęczków wobec ścięgna może być skośna. Nie opisujemy wszystkich mięśni jednym schematem. [OpenStax 10.2][1] i [słownik pojęć rozdziału 10][3] wskazują odrębność ścięgna oraz rozcięgna (aponeurosis), które ma formę szerokiej blaszki łącznotkankowej. Dydaktyczny opis przyczepu nie zastępuje indywidualnej oceny tkanki.
+
+### Stacja D1. Trzy abstrakcyjne rysunki
+
+Prowadzący przygotowuje modele A, B i C: w A linie pęczków są równoległe do osi modelu, w B zbieżne do węższej części, w C skośne względem umownego elementu łącznotkankowego. Uczestnik przypisuje opis geometrii i porównuje modele z ilustracjami [OpenStax 11.1][2] dostępnymi u wydawcy. Nie klasyfikuje prawdziwych wyników badań i nie wykorzystuje rzeczywistych obciążeń. Następnie odróżnia kształt umownego przyczepu od układu pęczków. Karta przedstawiająca szeroką blaszkę łącznotkankową nie mówi sama przez się o amplitudzie ruchu ani o zdolności konkretnej osoby do wykonania zadania.
+
+### Stacja E. Sześć przypadków poznawczych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MS7 | Grupę wielu włókien nazwano pojedynczą komórką. | Skorygować poziom organizacji na pęczek. |
+| MS8 | Gruba linia przedstawiająca przyczep została nazwana kurczliwym włóknem. | Rozdzielić element łącznotkankowy i włókno mięśniowe. |
+| MS9 | Schemat z liniami skośnymi podpisano jako układ równoległy. | Porównać opis geometrii z legendą. |
+| MS10 | Szeroką blaszkę opisaną jako rozcięgno nazwano pęczkiem. | Zachować odrębne znaczenie struktury łącznotkankowej. |
+| MS11 | Większy obraz uznano za dowód większej siły. | Rozpoznać brak pomiaru, nie przypisywać cechy osobie. |
+| MS12 | Zgłoszenie bólu przedstawiono jako potwierdzenie konkretnego uszkodzenia. | Oddzielić relację, badanie i rozpoznanie; nie wykonywać prób. |
+
+### Stacja F. Kryterium weryfikacji pojęć
+
+W 16 modelowych kartach 12 poprawnie wskazuje układ pęczków, 11 odróżnia pęczek od struktury łącznotkankowej, 9 zawiera oba prawidłowe rozróżnienia. Oba: 9/16 = 56,25%; co najmniej jedno: 14/16 = 87,5%. Dwie karty nie spełniają żadnego warunku. Jest to wynik ćwiczenia klasyfikacyjnego, nie pomiar indywidualnej sprawności ani bezpieczeństwa obciążenia. Po dwa punkty za MS7–12 i cztery za obliczenia oraz ograniczenie. W istniejącym [H5P](h5p/02_04_cztery_pola_miesnia.h5p) trzy pytania zastąpiono scenariuszami z osobnymi objaśnieniami każdej opcji; zachowano losowanie odpowiedzi, hotspoty, slajdy, animację i alternatywę tekstową. Test Moodle pozostaje otwarty.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 10.2 Skeletal Muscle][1], EN.
@@ -62,5 +85,8 @@ Po dwa punkty za sześć kart, cztery za rachunek i dwa za uzasadnienie ogranicz
 
 [1]: https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle
 [2]: https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems
+
+3. OpenStax. [Anatomy and Physiology 2e, 10. Key Terms][3], EN; odsyłacz do słownika.
+[3]: https://openstax.org/books/anatomy-and-physiology-2e/pages/10-key-terms
 
 Odsyłacze do wydawcy, CC BY-NC-SA 4.0, bez reprodukcji grafik; odczyt 27.12.2026. Recenzja i pilotaż otwarte.
