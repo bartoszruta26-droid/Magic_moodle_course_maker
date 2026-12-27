@@ -251,6 +251,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Objawy opuszkowe i rzekomoopuszkowe
 
 ### 3.9. Nerw XI – dodatkowy
+
+[H5P – cztery pola opisu funkcji barku](h5p/03_09_cztery_pola_opisu_funkcji_barku.h5p)
 - Siła mięśnia mostkowo-obojczykowo-sutkowego
 - Siła mięśnia czworobocznego
 - Obracanie głowy przeciw oporowi

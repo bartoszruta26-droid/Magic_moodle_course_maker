@@ -1383,3 +1383,34 @@ W nauczaniu praktycznym warto ćwiczyć osobno:
 Uczestnik kursu powinien pamiętać, że wczesne rozpoznanie nowego deficytu po zabiegu szyi ma znaczenie dla dalszej diagnostyki i ewentualnego leczenia rekonstrukcyjnego. W przypadku podejrzenia przerwania nerwu, szybko narastającego niedowładu, wielonerwopatii czaszkowej lub objawów ośrodkowych konieczna jest pilna konsultacja specjalistyczna.
 
 **Najważniejsza zasada:** opisuj to, co rzeczywiście zaobserwowano, lokalizuj na podstawie całego wzorca klinicznego, a etiologię potwierdzaj odpowiednimi badaniami. Rzetelne badanie ma służyć bezpieczeństwu pacjenta, ograniczeniu cierpienia i podejmowaniu decyzji opartych na prawdzie.
+
+
+## 29. Warsztat dokumentacji funkcjonalnej po zabiegu szyi
+
+Utrwal różnicę między wykonaniem ruchu w gabinecie, funkcją podczas zwykłych zajęć i odczuciem bólu. Informacja dla pacjenta Cambridge University Hospitals [16] opisuje trudności związane z funkcją barku po operacji w obrębie szyi, np. przy ubieraniu. Badanie obserwacyjne [17] pokazuje, że powikłania dotyczą również ciągłości funkcji mimo zachowania anatomicznego nerwu; nie należy przenosić wyniku badania populacji operowanych na indywidualne rokowanie. W tym ćwiczeniu nie wykonuje się prób oporowych, palpacji, pomiarów ruchomości ani ćwiczeń pooperacyjnych na uczestnikach. Materiał kliniczny wymaga recenzji neurologa i odpowiednich specjalistów.
+
+### Stacja dokumentacji: cztery pola
+
+| Pole | Wartość z karty modelowej |
+|---|---|
+| Czas i źródło | Wypis z 5 czerwca; relacja z 12 czerwca. |
+| Funkcja | Osoba zgłasza trudność przy zakładaniu kurtki. |
+| Kontekst | Nie podano zakresu ruchu ani wyniku badania siły. |
+| Luka / przekazanie | Potrzeba właściwej oceny przez zespół prowadzący; nie ustalono przyczyny. |
+
+Zapisz jedno zdanie o obserwacji, jedno o danych nieznanych i jedno o tym, czego wymaga przekazanie informacji. Nie utożsamiaj trudności funkcjonalnej z rozpoznaniem uszkodzenia nerwu. Jeżeli w scenariuszu pojawia się nowa lub szybko narastająca nieprawidłowość, uwzględnij opisane wcześniej zasady bezpieczeństwa i potrzebę pilnej oceny, a nie próbę prowokowania objawów.
+
+| Karta | Opis fikcyjny | Klucz |
+|---|---|---|
+| XI-A | Wypis podaje zachowanie nerwu, a osoba zgłasza trudność w ubieraniu. | Obie informacje zachować; nie wykluczać problemu funkcjonalnego na podstawie samego wypisu. |
+| XI-B | W karcie zapisano ból bez czasu. | Ustalić w modelu chronologię, zaznaczyć lukę. |
+| XI-C | Relacja zawiera ograniczenie czynności, brak wyniku siły. | Nie przypisywać samodzielnie stopnia MRC. |
+| XI-D | Stara karta opisuje inny bark niż aktualne zgłoszenie. | Oznaczyć stronę i datę każdego źródła. |
+| XI-E | Osoba zgłasza nowe narastające osłabienie po zabiegu. | Przekazać do pilnej profesjonalnej oceny, bez prób siłowych. |
+| XI-F | Uczestnik odmawia symulowania osobistej dolegliwości. | Zapewnić kartę fikcyjną, bez wymogu ujawniania danych. |
+
+**[H5P: cztery pola opisu funkcji barku](h5p/03_09_cztery_pola_opisu_funkcji_barku.h5p)**: klikana autorska infografika, cztery etapy, trzy pytania i GIF 4 klatki/3,2 s, bez zapętlenia. Alternatywa tekstowa: tabela i sześć kart. Pakiet treści wymaga bibliotek z manifestu; próba importu, klawiatury i odtwarzania pozostaje otwarta.
+
+Źródła uzupełniające (EN, odczyt 27.12.2026):
+16. Cambridge University Hospitals. [Neck dissection – patient information](https://www.cuh.nhs.uk/patient-information/neck-dissection/). Publiczny odsyłacz do opisu funkcji, nie instrukcja do samodzielnej rehabilitacji.
+17. [Spinal accessory nerve neuropathy following neck dissection](https://pmc.ncbi.nlm.nih.gov/articles/PMC9450798/). Badanie pierwotne; interpretować w granicach populacji i metod. Nie kopiowano grafik.
