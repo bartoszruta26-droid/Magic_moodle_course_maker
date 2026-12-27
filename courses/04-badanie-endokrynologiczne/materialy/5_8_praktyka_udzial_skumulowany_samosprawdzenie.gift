@@ -1,0 +1,71 @@
+::ENDO_FORM_5_8_SKUMUL_01::Co opisuje oś pozioma po uporządkowaniu {
+=Udział liczby opraw#Każda oprawa ma równą wagę liczebną.
+~Sumę żetonów#To nie udział liczby opraw.
+~Przypisanie identyfikatorów#Porządkowanie usuwa tę informację.
+}
+
+::ENDO_FORM_5_8_SKUMUL_02::W A i B suma wynosi 12. Czy profile muszą być jednakowe {
+=Nie#Różne rozkłady mogą mieć tę samą sumę.
+~Tak#Suma nie wystarcza.
+~Tylko gdy B ma zero#Zero nie wymusza identyczności.
+}
+
+::ENDO_FORM_5_8_SKUMUL_03::Jaki udział ma najmniejsza połowa B ze stacji 1 {
+=1/6#Suma dwóch najmniejszych to 2 z 12.
+~1/2#To udział liczby opraw.
+~2/4#To nie udział sumy.
+}
+
+::ENDO_FORM_5_8_SKUMUL_04::Dlaczego zachowujemy oprawę z zerem {
+=Jest elementem katalogu#Wpływa na mianownik liczby opraw.
+~Zwiększa sumę#Nic nie wnosi do sumy.
+~Bo zero jest brakiem#Zero jest zapisaną wartością.
+}
+
+::ENDO_FORM_5_8_SKUMUL_05::Co zmienia podwojenie wszystkich liczb {
+=Sumę ale nie profil#Licznik i mianownik rosną proporcjonalnie.
+~Profil ale nie sumę#Suma rośnie dwukrotnie.
+~Identyfikatory#Mnożenie nie definiuje identyfikatorów.
+}
+
+::ENDO_FORM_5_8_SKUMUL_06::Dlaczego F i G nie są w pełnym porządku Lorenza {
+=Kierunek porównania zmienia się między punktami#Przy 1/4 G jest wyżej a przy 1/2 F.
+~Mają różne sumy#Sumy są równe.
+~Nie można ich posortować#Oba są posortowane.
+}
+
+::ENDO_FORM_5_8_SKUMUL_07::Czym jest różnica kolejnych udziałów przy znanym T {
+=Udział następnej posortowanej oprawy#Mnożenie przez T odtwarza liczbę.
+~Suma wszystkich liczb#To tylko przyrost.
+~Pierwotna etykieta#Przyrost nie zawiera identyfikatora.
+}
+
+::ENDO_FORM_5_8_SKUMUL_08::Czemu Y ze stacji 4 nie jest poprawnym profilem {
+=Przyrosty nie są niemalejące#Przyrost 1/2 poprzedza 1/8.
+~Nie kończy się jedynką#Kończy się jedynką.
+~Nie rośnie#Udziały rosną.
+}
+
+::ENDO_FORM_5_8_SKUMUL_09::Dlaczego H z samymi zerami jest nieokreślony {
+=T jest zerem#Nie można obliczyć udziałów.
+~Zera nie są liczbami#Zera są poprawnymi liczbami.
+~Liczba opraw jest nieznana#Znane są cztery oprawy.
+}
+
+::ENDO_FORM_5_8_SKUMUL_10::Jak opisać J z brakującą liczbą {
+=Warunkowo dla jawnych uzupełnień#Nie znamy wartości brakującej.
+~Uzupełnić zerem#To arbitralny wybór.
+~Usunąć oprawę#To zmieni zakres.
+}
+
+::ENDO_FORM_5_8_SKUMUL_11::Czy L z liczbą ujemną spełnia przyjętą definicję {
+=Nie#Założono nieujemność.
+~Tak bo suma dodatnia#To nie wystarczy.
+~Tak po dowolnym przesunięciu#Zmieniłoby to zadanie.
+}
+
+::ENDO_FORM_5_8_SKUMUL_12::Co oznacza równy profil grup w podziale II {
+=Równe sumy dwóch grup#Nie wynika równość liczb wewnątrz grup.
+~Wszystkie oprawy mają po trzy#Pierwotne liczby są różne.
+~Suma wzrosła#Pozostała 12.
+}
