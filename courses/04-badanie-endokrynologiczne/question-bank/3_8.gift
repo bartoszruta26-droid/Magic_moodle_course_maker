@@ -1,0 +1,71 @@
+::ENDO_OCENA_3_8_PROFIL_01::Co definiuje klasę wspólnego profilu? {
+=Identyczne wartości wszystkich wskazanych pól#Klasa zależy od ustalonych pól.
+~Wspólny numer wydruku#Numer nie należy automatycznie do profilu.
+~Ta sama suma liczb kart#Suma nie określa kombinacji cech.
+}
+
+::ENDO_OCENA_3_8_PROFIL_02::Dwa osobne widoki mają klasy liczniejsze niż jeden. Czy wspólny widok musi mieć tę własność? {
+=Nie#Połączenie cech może rozdzielić klasy.
+~Tak#Nie wynika to z marginesów.
+~Tylko gdy mają tyle samo klas#Sama liczba klas nie wystarcza.
+}
+
+::ENDO_OCENA_3_8_PROFIL_03::Pominięcie podtypu wzoru może zrobić co? {
+=Połączyć wcześniej różne klasy#Zmieniła się szczegółowość profilu.
+~Utworzyć nowe oprawy#Wiersze dotyczą tych samych kart.
+~Odtworzyć brakujący podtyp#Szczegół został pominięty.
+}
+
+::ENDO_OCENA_3_8_PROFIL_04::Co oznacza minimalna liczność klasy w modelu? {
+=Liczność najmniejszej istniejącej klasy#Minimum ma określony zakres.
+~Liczność wszystkich wierszy#Suma i minimum to odrębne liczby.
+~Gwarancję poufności#Model nie daje takiej gwarancji.
+}
+
+::ENDO_OCENA_3_8_PROFIL_05::Trzy kopie jednej karty zwiększają co? {
+=Liczbę drukowanych wierszy#Reprezentacja nie tworzy nowych obiektów.
+~Liczbę odrębnych kart#To kopie tej samej karty.
+~Liczbę rzeczywistych osób#Ćwiczenie nie dotyczy osób.
+}
+
+::ENDO_OCENA_3_8_PROFIL_06::Znak zapytania oznacza brak pola. Jak go traktować? {
+=Pozostawić brak i warunkowy wniosek#Nie dopisuj informacji.
+~Przypisać najczęstszą wartość#Byłaby to wymyślona wartość.
+~Uznać za rzeczywistą kategorię#Brak nie jest kategorią naklejki.
+}
+
+::ENDO_OCENA_3_8_PROFIL_07::Dwa widoki mają identyczne minimum. Czy są informacyjnie równoważne dla każdego pytania? {
+=Nie#Zachowują różne cechy.
+~Tak#Minimum nie wyznacza zakresu.
+~Tylko gdy zawierają liczby całkowite#Typ liczby nie rozstrzyga.
+}
+
+::ENDO_OCENA_3_8_PROFIL_08::Czy pustą kombinację bez kart uznajemy za istniejącą klasę? {
+=Nie#Minimum dotyczy istniejących klas.
+~Tak, o liczności zero#Brak kart to brak klasy w tym podziale.
+~Tak, o liczności jeden#Nie dopisuj karty.
+}
+
+::ENDO_OCENA_3_8_PROFIL_09::Włączenie odrębnego numeru każdego wiersza do profilu może zrobić co? {
+=Rozdzielić wspólne klasy#Definicja profilu się zmienia.
+~Zachować każdą klasę bez zmian#Unikatowe pole rozróżnia wiersze.
+~Potwierdzić bezpieczeństwo katalogu#Nie oceniamy rzeczywistych danych.
+}
+
+::ENDO_OCENA_3_8_PROFIL_10::Jeżeli dodatkowa cecha jest stała w obrębie klasy, to co wynika? {
+=W klasie nie ma zróżnicowania tej cechy#Własność dotyczy tej jednej cechy.
+~Wszystkie inne cechy są różne#Brak informacji o innych polach.
+~Katalog jest całkowicie poufny#Liczność nie daje gwarancji.
+}
+
+::ENDO_OCENA_3_8_PROFIL_11::Czy uogólniony widok musi pozwolić odtworzyć podtypy? {
+=Nie#Szczegół może zostać utracony.
+~Tak zawsze#Różne pełne tabele dają ten sam widok.
+~Tak, gdy minimum wzrosło#Minimum nie odzyskuje pól.
+}
+
+::ENDO_OCENA_3_8_PROFIL_12::Co powinien zawierać raport końcowy? {
+=Zakres pól, liczności i ograniczenia#To opis papierowej własności.
+~Rekomendowany próg ochrony osób#Ćwiczenie nie ustanawia progów.
+~Sposób rozpoznania tożsamości#Nie identyfikujemy nikogo.
+}
