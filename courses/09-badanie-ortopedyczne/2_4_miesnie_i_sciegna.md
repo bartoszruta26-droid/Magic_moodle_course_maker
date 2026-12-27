@@ -78,6 +78,36 @@ Prowadzący przygotowuje modele A, B i C: w A linie pęczków są równoległe d
 
 W 16 modelowych kartach 12 poprawnie wskazuje układ pęczków, 11 odróżnia pęczek od struktury łącznotkankowej, 9 zawiera oba prawidłowe rozróżnienia. Oba: 9/16 = 56,25%; co najmniej jedno: 14/16 = 87,5%. Dwie karty nie spełniają żadnego warunku. Jest to wynik ćwiczenia klasyfikacyjnego, nie pomiar indywidualnej sprawności ani bezpieczeństwa obciążenia. Po dwa punkty za MS7–12 i cztery za obliczenia oraz ograniczenie. W istniejącym [H5P](h5p/02_04_cztery_pola_miesnia.h5p) trzy pytania zastąpiono scenariuszami z osobnymi objaśnieniami każdej opcji; zachowano losowanie odpowiedzi, hotspoty, slajdy, animację i alternatywę tekstową. Test Moodle pozostaje otwarty.
 
+## 2.4.5. Pracownia G — długość mięśnia, napięcie i ruch
+
+[OpenStax 10.4][4] omawia różne sposoby działania mięśnia szkieletowego. W uproszczonym opisie działania koncentrycznego aktywny mięsień skraca się, natomiast działania ekscentrycznego wydłuża się pomimo aktywności. Działanie izometryczne odnosi się do warunków bez istotnej zmiany długości rozpatrywanej struktury. W rzeczywistym ruchu mogą jednak występować różnice między długościami włókien, całej jednostki mięśniowo-ścięgnistej oraz wyglądem ruchu stawu. Działanie izometryczne nie oznacza braku aktywności ani braku napięcia. Warunek izotoniczny opisuje idealizację stałego napięcia i nie powinien być automatycznie przypisywany każdemu ruchowi dynamicznemu. Nie rozpoznajemy rodzaju działania mięśnia wyłącznie na podstawie kierunku ruchu jednego segmentu, bez informacji o rozpatrywanej strukturze i jej aktywności.
+
+| Modelowe rozróżnienie | Co opisuje | Granica wnioskowania |
+|---|---|---|
+| Koncentryczne | Skracanie aktywnego mięśnia | Nie określa bezpiecznego obciążenia. |
+| Ekscentryczne | Wydłużanie aktywnego mięśnia | Nie jest synonimem biernego rozciągania. |
+| Izometryczne | Brak istotnej zmiany długości w przyjętym modelu | Nie oznacza braku napięcia. |
+| Ruch segmentu | Zmianę położenia części ciała | Nie identyfikuje automatycznie aktywności każdego mięśnia. |
+
+### Stacja G1. Trzy wektory w modelu
+
+Zamiast podnosić przedmioty, prowadzący przedstawia trzy umowne sekwencje graficzne A, B i C opisane jako aktywne skracanie, aktywne wydłużanie oraz niezmienna długość umownego elementu. Uczestnik przypisuje definicje i wskazuje, których informacji brakuje do oszacowania rzeczywistej siły lub obciążenia. Następna karta zawiera wyłącznie zmianę położenia symbolu stawu. Nie pozwala ona określić zachowania wszystkich struktur. Zadanie nie obejmuje prób wysiłkowych, oporowych, palpacji ani rzeczywistych ruchów terapeutycznych.
+
+### Stacja H. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| MS13 | Aktywny element w modelu skraca się. | Rozpoznać pojęciowo właściwy typ działania. |
+| MS14 | Aktywny element w modelu wydłuża się. | Odróżnić działanie ekscentryczne od biernego wydłużenia. |
+| MS15 | Długość modelowego elementu nie zmienia się, lecz oznaczono napięcie. | Nie utożsamiać braku zmiany długości z brakiem siły. |
+| MS16 | Rysunek stawu zawiera tylko strzałkę ruchu. | Wskazać brak informacji o aktywności i długości poszczególnych mięśni. |
+| MS17 | Dwa dynamiczne modele nazwano izotonicznymi bez informacji o napięciu. | Rozróżnić ruch dynamiczny i założenie o napięciu. |
+| MS18 | Na podstawie schematu zaproponowano dobór obciążenia dla osoby po urazie. | Nie realizować; wymagana kompetentna indywidualna ocena. |
+
+### Stacja I. Samoocena
+
+Po dwa punkty za każdą kartę, dodatkowe cztery za wyjaśnienie, dlaczego kąta stawu nie należy utożsamiać z długością każdego włókna. Oceniający sprawdza poprawność pojęć, nie sprawność uczestników. Wykorzystaj ilustracje [OpenStax 10.4][4] jako odsyłacz porównawczy bez kopiowania grafik. H5P pozostaje powiązany z warsztatem, bez zmian.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 10.2 Skeletal Muscle][1], EN.
@@ -88,5 +118,8 @@ W 16 modelowych kartach 12 poprawnie wskazuje układ pęczków, 11 odróżnia p�
 
 3. OpenStax. [Anatomy and Physiology 2e, 10. Key Terms][3], EN; odsyłacz do słownika.
 [3]: https://openstax.org/books/anatomy-and-physiology-2e/pages/10-key-terms
+
+4. OpenStax. [Anatomy and Physiology 2e, 10.4 Nervous System Control of Muscle Tension][4], EN.
+[4]: https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension
 
 Odsyłacze do wydawcy, CC BY-NC-SA 4.0, bez reprodukcji grafik; odczyt 27.12.2026. Recenzja i pilotaż otwarte.
