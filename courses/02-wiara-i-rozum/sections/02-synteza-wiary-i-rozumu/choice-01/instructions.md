@@ -127,6 +127,29 @@ Alternatywa tekstowa: najpierw sprawdź kompletność i mianownik, potem odsetki
 
 **Kontrola przed wdrożeniem.** [Dokumentacja Moodle 5.3, Choice activity](https://docs.moodle.org/503/en/Choice_activity) [6] wyjaśnia, że prowadzący ma dostęp do wyników, a widoczność dla studentów można regulować. Porównaj szczególnie opis widoku nauczyciela. W rzeczywistej konfiguracji należy sprawdzić role na fikcyjnych kontach i zasady retencji; nie obiecujemy anonimowości. Nie zmieniano ustawień platformy. W ramach obecnej aktywności pozostają niezmienione pięć opcji i istniejące animowane H5P, a warsztaty są materiałem niezależnym od konfiguracji.
 
+## Piąta runda: rekonstrukcja argumentu i odróżnienie wypowiedzi autora od obiekcji
+
+W [Summa theologiae I, q. 2, a. 1–2](https://www.newadvent.org/summa/1002.htm) [7] Tomasz analizuje, czy istnienie Boga jest samooczywiste i czy może być wykazane. Rozróżnia samooczywistość twierdzenia samego w sobie od jego oczywistości dla nas, a następnie omawia kierunki rozumowania od przyczyny i od skutku. Nie należy utożsamiać jego pojęcia demonstracji z każdą współczesną metodą eksperymentalną. To stanowisko filozoficzne, którego przesłanki można badać i omawiać, nie test osobistej wiary. Porównaj [łaciński tekst I, q. 2](https://www.corpusthomisticum.org/sth1002.html) [8]. W obu tekstach znajdź właściwy artykuł i odróżnij obiekcje, odpowiedź zasadniczą oraz odpowiedzi na poszczególne zarzuty. Nie przypisujemy autorowi każdego twierdzenia, które przytacza jako zarzut.
+
+### Warsztat 3. Pierwsze pytanie w zależności od rodzaju trudności
+
+Prowadzący rozdaje kartę z trzema częściami: *argument przedstawiony jako obiekcja*, *odpowiedź autora* oraz *pytanie pozostające dla czytelnika*. Wybierz jedną z oryginalnych opcji A–E i uzasadnij kolejność analizy w zależności od konkretnego braku. Gdy nie wiadomo, w jakim znaczeniu użyto słowa „dowód”, wybór A może być zasadny. Jeśli problem dotyczy przypisania autorstwa fragmentu, uzasadniony może być wybór B. Jeżeli pojęcia i źródło są już jasne, C może prowadzić do oceny związku przesłanek i wniosku. D może być pomocne w objaśnianiu odmiennych rodzajów wyjaśniania, o ile przykład nie zostanie uznany za rozstrzygający dowód. E sygnalizuje potrzebę dalszej informacji. Wybór sam w sobie nie jest błędem ani sukcesem.
+
+| Karta | Fikcyjna wypowiedź | Kierunek pierwszego pytania |
+|---|---|---|
+| S1 | Zacytowano obiekcję, ale nazwano ją ostatecznym stanowiskiem Tomasza. | Sprawdzić położenie fragmentu i typ wypowiedzi. |
+| S2 | Rozmówcy używają słowa „oczywisty” w różnych znaczeniach. | Odróżnić oczywistość samego twierdzenia i dostępność jego poznania. |
+| S3 | Własną obserwację przyrodniczą uznano bez dodatkowego uzasadnienia za pełną demonstrację metafizyczną. | Poprosić o jawne przesłanki i zakres wniosku. |
+| S4 | Dwa przekłady tego samego artykułu uznano za dwa niezależne argumenty. | Porównać tekst, numer artykułu i charakter tłumaczenia. |
+| S5 | Uczestnik nie potrafi jeszcze odtworzyć odpowiedzi autora. | Dopuścić dodatkowe objaśnienie i ponowną analizę. |
+| S6 | Wybór innego pytania uznano za podstawę oceny przekonań religijnych. | Oceniać metodę rozumowania, nie światopogląd. |
+
+### Warsztat 4. Informacja zwrotna prowadzącego
+
+Na osobnej kartce przygotuj dwa modelowe komentarze po głosowaniu. Pierwszy dotyczy braku precyzji pojęciowej; drugi błąd przypisania źródła. W obu komentarzach wskaż działanie możliwe do wykonania: odczyt właściwej odpowiedzi Tomasza, doprecyzowanie terminu lub jawne zapisanie przesłanek. Nie żądaj zmiany przekonań uczestnika ani podania szczegółów jego życia. Jeżeli pojawia się zastrzeżenie wobec rozumowania Akwinaty, należy dopuścić jego rzeczową analizę w ramach tych samych zasad.
+
+Kryterium wykonania: właściwe rozpoznanie jednostki tekstu, odróżnienie stanowiska autora od przywołanej obiekcji, uzasadnienie wyboru pytania bez oceny osoby. Ćwiczenie jest formacyjne, nie zmienia pięciu opcji Choice, ustawień, ocen lub istniejącego animowanego H5P. Nie wprowadzamy dodatkowej ankiety ani zbierania wrażliwych deklaracji.
+
 ## Uwagi wdrożeniowe
 
 Treść jest przygotowana jako jedna aktywność Choice z pięcioma opcjami. Przy rzeczywistej konfiguracji nie publikować nazw osób przy odpowiedziach, nie obiecywać pełnej anonimowości wobec prowadzących; sposób dostępu do wyników zależy od ustawień i ról Moodle [3]. Omówienie udostępnić po oddaniu odpowiedzi. Test importu i konfiguracja nie zostały wykonane.
@@ -141,5 +164,8 @@ Treść jest przygotowana jako jedna aktywność Choice z pięcioma opcjami. Prz
 5. Tomasz z Akwinu. [Summa theologiae I, qq. 44–49](https://www.corpusthomisticum.org/sth1044.html), LA, dostęp 26.12.2026.
 
 6. MoodleDocs. [Choice activity](https://docs.moodle.org/503/en/Choice_activity), EN, dokumentacja 5.3, dostęp 27.12.2026. Odsyłacz do dokumentacji, nie kopia materiału.
+
+7. Tomasz z Akwinu. [Summa theologiae I, q. 2, a. 1–2](https://www.newadvent.org/summa/1002.htm), EN.
+8. Tomasz z Akwinu. [Summa theologiae I, q. 2](https://www.corpusthomisticum.org/sth1002.html), LA. Oba odsyłacze odczytano 27.12.2026.
 
 Status: treść do recenzji i wdrożenia; bez deklaracji istniejącej konfiguracji ani importu Moodle.
