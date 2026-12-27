@@ -473,6 +473,7 @@
 - Ropień płuca i zakażenia martwicze
 - Ciężkie infekcje wirusowe, w tym COVID-19
 ### 8.8. Nagłe stany toksyczne i inhalacyjne uszkodzenia płuc
+- [Warsztat chronologii i H5P](8_8_nagle_stany_toksyczne_i_inhalacyjne_uszkodzenia_pluc.md#6-pracownia-c--chronologia-i-bezpieczny-obieg-informacji) — 6 kart, 3 stacje; do recenzji.
 - Zatrucia tlenkiem węgla i innymi gazami
 - Ekspozycja na dymy pożarowe i substancje drażniące
 - Ostre uszkodzenie płuc po inhalacji substancji chemicznych

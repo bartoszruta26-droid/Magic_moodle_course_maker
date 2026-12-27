@@ -81,6 +81,31 @@ Meldunek na kartce obejmuje adres, aktualne bezpieczeństwo miejsca, podejrzenie
 
 Ocena: po 0–4 pkt za rozpoznanie zagrożenia, poprawną kolejność działań, interpretację ograniczeń pomiaru, meldunek i poszanowanie kompetencji. Błąd krytyczny: wejście do niebezpiecznego miejsca, ignorowanie objawów z powodu prawidłowej pulsoksymetrii lub odkładanie wezwania pomocy.
 
+## 6. Pracownia C — chronologia i bezpieczny obieg informacji
+
+W zagrożeniach inhalacyjnych rozdzielenie relacji o miejscu, czasie i stanie osoby jest szczególnie ważne, lecz porządkowanie dokumentów nie może opóźniać pomocy. [PSP Węgorzewo: czujka czadu – strażnik twojego życia](https://www.gov.pl/web/kppsp-wegorzewo/czujka-czadu---straznik-twojego-zycia) [7] przypomina, że nie wolno wchodzić do pomieszczenia podejrzanego o obecność tlenku węgla i wracać przed potwierdzeniem bezpieczeństwa przez służby. W [CDC Clinical Guidance](https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html) [4] wskazano ograniczenia powiązania oznaczenia COHb z ciężkością stanu oraz znaczenie kontekstu czasowego. Dokument jest źródłem do analizy pojęć, nie podstawą decyzji o leczeniu przez kursanta.
+
+### Stacja C1. Metryka fikcyjnego meldunku
+
+W kartach U, V i W oznaczono kolejno czas zgłoszenia, czas opuszczenia zagrożonego miejsca oraz czas sporządzenia dokumentacji medycznej. Nie podano chwili początku zdarzenia. Właściwy zapis rozdziela trzy znane metryki i jedną niewiadomą. Żaden uczestnik nie podejmuje prób obliczania przyjętej dawki, stężenia w atmosferze, czasu bezpiecznego przebywania ani nie identyfikuje źródeł. W drugiej rundzie dwie karty dotyczą różnych osób z tego samego otoczenia. Każda zachowuje osobną relację, bez uogólniania wyników jednej osoby na drugą.
+
+### Stacja C2. Sześć przypadków zabezpieczenia danych
+
+| Karta | Modelowy zapis | Właściwe rozwiązanie |
+|---|---|---|
+| IN1 | Służby nie potwierdziły bezpieczeństwa miejsca. | Nie wracać, nie podejmować samodzielnych pomiarów. |
+| IN2 | Nie podano początku zdarzenia, wpisano czas kontaktu. | Rozdzielić metryki, nie uzupełniać domysłem. |
+| IN3 | Zapis SpO₂ określono jako wykluczający narażenie. | Nie traktować wyniku jako wykluczenia; pilna właściwa ocena. |
+| IN4 | Jedna osoba przekazuje relację o drugiej. | Zaznaczyć źródło; nie przypisywać tej samej osoby do obu kart. |
+| IN5 | Raport służb nie podaje jeszcze rodzaju skażenia. | Zachować nieustalony status, nie zgadywać i nie wracać do strefy. |
+| IN6 | W scenariuszu nowe ciężkie pogorszenie po wcześniejszej poprawie. | Uzyskać natychmiastową pomoc 112/999 w zagrożeniu; nie czekać na dokument. |
+
+### Stacja C3. Weryfikacja meldunku
+
+Zespół tworzy krótkie neutralne przekazanie składające się z opisu aktualnego bezpieczeństwa, stanu osoby, zgłoszonej informacji i niewiadomej. W ćwiczeniu nie wykonuje się rzeczywistych połączeń alarmowych. Przykład: „Jesteśmy poza zagrożonym miejscem, nie potwierdzono możliwości powrotu. Osoba zgłasza pogorszenie; czas początku nieustalony”. W realnej sytuacji to dyspozytor i służby ustalają dalsze działania. Dwa punkty za każdą kartę, cztery za rozróżnienie metryk i cztery za prawidłowy priorytet bezpieczeństwa. 
+
+[H5P — miejsce, czas, objaw, pomoc](h5p/08_08_miejsce_czas_objaw_pomoc.h5p): autorska abstrakcyjna infografika, hotspoty, porównanie obrazów, krótki GIF i trzy zadania. Tekstowa alternatywa w kartach i opisie stacji. Pakiet nie zawiera instrukcji odtwarzania ekspozycji, obsługi aparatury ani detali substancji. Import i renderowanie Moodle wymagają testu.
+
 ## Źródła
 
 1. MSWiA. [Pożar](https://www.gov.pl/web/mswia/pozar).
@@ -89,5 +114,7 @@ Ocena: po 0–4 pkt za rozpoznanie zagrożenia, poprawną kolejność działań,
 4. CDC. [Clinical Guidance for Carbon Monoxide Poisoning](https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html).
 5. CDC. [What to Do in a Chemical Emergency](https://www.cdc.gov/chemical-emergencies/response/index.html).
 6. MSWiA. [Zatrucie czadem](https://www.gov.pl/web/mswia/zatrucie-czadem).
+
+7. Komenda Powiatowa PSP w Węgorzewie. [Czujka czadu – strażnik twojego życia](https://www.gov.pl/web/kppsp-wegorzewo/czujka-czadu---straznik-twojego-zycia), PL; sprawdzono 27.12.2026.
 
 Źródła odszukano 24.12.2026. Diagram, karty i scenariusze autorskie. Niezależna recenzja kliniczna i test importu Moodle pozostają otwarte.
