@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_03_03_FORM_FAKTURA_01::XXYYXXYY, długość serii w H. {
+=Dwie pozycje w każdej serii#Dwa jednakowe znaki.
+~Cztery w każdej#Cztery to okres motywu.
+~Osiem w każdej#Nie jedna seria.
+}
+
+::ENDO_03_03_FORM_FAKTURA_02::XXYYXXYY, najkrótszy pełny motyw powtarzany. {
+=XXYY, cztery pola#Cały motyw obejmuje obie litery.
+~XX, dwa pola#XX nie powtarza całego wzoru.
+~XY, dwa pola#To inny układ.
+}
+
+::ENDO_03_03_FORM_FAKTURA_03::XXXXYYYY, brak dalszej informacji. {
+=Brak dowodu okresu poza odcinkiem#Nieznane przedłużenie.
+~Na pewno brak okresu w dalszej części#Nie obserwowano dalej.
+~Na pewno okres dwa#Wzór nie pasuje.
+}
+
+::ENDO_03_03_FORM_FAKTURA_04::B1 ma cztery wiersze XXYY. {
+=Dłuższe serie w V#Kolumny są jednorodne.
+~Dłuższe w H#H ma serie po dwa.
+~Wszystkie serie długości jeden#V ma cztery.
+}
+
+::ENDO_03_03_FORM_FAKTURA_05::XYXY i YXXY grupowane po dwa pola. {
+=Oba MM, kolejność pierwotna różna#M nie zachowuje kolejności pary.
+~Identyczne pierwotne odcinki#Różne znaki na pozycjach.
+~Oba XY#Każda para mieszana.
+}
+
+::ENDO_03_03_FORM_FAKTURA_06::XXYY i YYXX po grupowaniu. {
+=XY i YX#Jednorodne bloki w różnej kolejności.
+~Oba MM#Nie mieszane.
+~Oba XY#Kolejność odwrócona.
+}
+
+::ENDO_03_03_FORM_FAKTURA_07::Dwa okna na tej samej planszy mają inny początek. {
+=Opis bloków może się zmienić bez zmiany planszy#Zmieniło się okno.
+~Plansza na pewno zmieniła się w czasie#Pola pozostały.
+~Skład całej planszy przestał istnieć#Poziom opisu to nie obiekt.
+}
+
+::ENDO_03_03_FORM_FAKTURA_08::Blok ma X i pole nieznane. {
+=Nieznany blok#Nie ustalono drugiej litery.
+~Zawsze X#Może być Y.
+~Zawsze M#Może być X.
+}
+
+::ENDO_03_03_FORM_FAKTURA_09::XXX?XXYY, nieznane pole to X lub Y. {
+=Najdłuższa seria X może mieć 3 albo 6#Dwie możliwe realizacje.
+~Dokładnie 6 zawsze#Brak wartości pola.
+~Dokładnie 3 zawsze#Brak wartości pola.
+}
+
+::ENDO_03_03_FORM_FAKTURA_10::Obrót planszy o ćwierć obrotu. {
+=Zachowuje skład, może zamienić H i V#Zmienia orientację.
+~Zawsze zmienia liczbę X#Liczba pól zachowana.
+~Usuwa wszystkie serie#Serie mają inny kierunek.
+}
+
+::ENDO_03_03_FORM_FAKTURA_11::Każde pole F1 zastąpiono dwoma identycznymi polami. {
+=Długość serii w polach podwaja się#Umowna jednostka.
+~Proporcja X podwaja się#Udział pozostaje 1/2.
+~Wymiar fizyczny znany#Nie podano skali.
+}
+
+::ENDO_03_03_FORM_FAKTURA_12::Dwie plansze mają równe liczebności X i Y. {
+=Nie wynika równość rozmieszczenia#Skład pomija układ.
+~Każda seria równa#Brak danych.
+~Każdy okres równy#Brak danych.
+}
