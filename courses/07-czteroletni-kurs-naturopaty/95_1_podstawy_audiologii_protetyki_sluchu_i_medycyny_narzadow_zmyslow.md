@@ -49,6 +49,38 @@ WHO podkreśla rolę ograniczania narażenia na hałas, uwzględniania czasu i p
 
 Karta: początek | strona | dynamika | objawy towarzyszące | jakość informacji | pilność | preferowany sposób komunikacji | adresat przekazania. Punktacja 12: rozróżnienie metod 2, rachunki 3, pilna ścieżka 3, ochrona słuchu 2, dostępność 2. Krytyczny błąd: odroczenie nagłego ubytku słuchu z powodu przypuszczenia o woskowinie, lub samodzielne dopasowanie sprzętu.
 
+## 7.1. Pracownia IV — raport audiologiczny i potrzeby komunikacyjne
+
+W [NICE NG98, pkt 1.5.1–1.5.2 oraz 1.8.1](https://www.nice.org.uk/guidance/ng98/chapter/recommendations) [1] opis oceny słuchu u dorosłych obejmuje również potrzeby komunikacyjne i wpływ trudności na funkcjonowanie. Raport audiometrii tonalnej nie opisuje automatycznie rozumienia mowy w hałaśliwym środowisku. [WHO: jak tworzyć przyjazne warunki dla osób głuchych i słabosłyszących](https://www.who.int/news-room/questions-and-answers/item/how-to-be-hearing-loss-friendly) [6] przedstawia przykłady dostępności i różnych form komunikacji. Zajęcia dotyczą fikcyjnych sytuacji organizacyjnych, bez pomiarów, generowania dźwięku, doboru wyrobów albo badania innej osoby.
+
+### Stacja A. Karta czterech pól komunikacji
+
+Fikcyjna osoba mówi, że w spokojnym pokoju może swobodnie prowadzić rozmowę, ale w sali z wieloma rozmówcami prosi o tekstowe podsumowanie ustaleń. Nie jest to dowód określonej przyczyny niedosłuchu ani rozpoznania choroby. Zaproponuj arkusz: dostępna dokumentacja, własny cel osoby, sytuacja stwarzająca barierę, uzgodniony sposób komunikacji. Odróżnij potrzeby informacyjne od decyzji medycznej. Kiedy nieznany jest wynik badania, nie zastępuj go oceną opartą na zachowaniu osoby.
+
+| Sytuacja modelowa | Organizacyjne działanie |
+|---|---|
+| Kilka osób mówi jednocześnie. | Ustalić przejrzystą kolejność zabierania głosu. |
+| Materiał szkoleniowy ma wyłącznie warstwę dźwiękową. | Zaplanować odpowiednik tekstowy lub napisy. |
+| Osoba preferuje język migowy. | Ustalić akceptowaną formę wsparcia i właściwy kontakt. |
+| Nie potwierdzono poprawności napisów. | Oznaczyć konieczność sprawdzenia, nie ogłaszać dostępności. |
+
+### Stacja B. Weryfikacja rzeczywistego statusu dostosowania
+
+Uczestnik odróżnia trzy rodzaje zapisów: proponowane dostosowanie, potwierdzoną dostępność oraz informację od osoby, czy rozwiązanie spełnia jej oczekiwania. Fikcyjna karta zawiera informację „przygotowano napisy”, lecz nie ma potwierdzenia ich poprawności. Druga karta wskazuje, że osoba otrzymała pisemne podsumowanie, ale nie wiadomo, czy zawierało pełną treść. W trzeciej osoba wybrała indywidualny kontakt zamiast publicznego powtarzania wypowiedzi. Każdy zapis wymaga innego pytania organizacyjnego. Nie oceniaj zdrowia ani zdolności poznawczych na podstawie wybranej formy komunikacji.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| AU1 | Raport tonalny utożsamiono z pełną oceną komunikacji w hałasie. | Rozróżnić wyniki i potrzeby funkcjonalne. |
+| AU2 | Prośbę o tekst nazwano brakiem motywacji. | Odnotować preferencję, nie przypisywać intencji. |
+| AU3 | Przygotowanie napisów nazwano potwierdzoną dostępnością. | Sprawdzić jakość i zgodność z potrzebą. |
+| AU4 | Obecność opiekuna oznacza według autora brak potrzeby rozmowy z osobą. | Dostosować bezpośrednią komunikację i uzgodnić rolę wsparcia. |
+| AU5 | Brak informacji o badaniu potraktowano jako prawidłowy wynik. | Zaznaczyć zakres niewiedzy. |
+| AU6 | Nagłe pogorszenie słuchu uznano wyłącznie za problem komunikacyjny. | Uzyskać właściwą pilną ocenę; nie opóźniać pomocy przy alarmie. |
+
+**[H5P — cztery pola potrzeb komunikacyjnych w audiologii](h5p/95_01_cztery_pola_potrzeb_komunikacyjnych.h5p)**: klikana infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabela AU1–6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, dostępności i odtwarzania Moodle pozostaje otwarta. Bez dźwięków testowych i bez kwalifikacji do protetyki słuchu.
+
+Do dalszej nauki: [WHO, Hearing loss in adults: when to suspect and what to do](https://cdn.who.int/media/docs/default-source/ncds/sdr/deafness-and-hearing-loss/0123-hearing-loss-adults-flyer.pdf) [7] (EN; ulotka o wsparciu komunikacji, CC BY-NC-SA 3.0 IGO, ograniczenie do zastosowań niekomercyjnych; wyłącznie odsyłacz, nie reprodukcja). Przed publikacją lub wykorzystaniem grafiki należy z osobna sprawdzić warunki licencji w odniesieniu do zastosowania; nie jest to swobodna licencja komercyjna.
+
 ## 8. Źródła
 
 1. NICE. Hearing loss in adults: assessment and management. NG98. [Recommendations](https://www.nice.org.uk/guidance/ng98/chapter/recommendations).
@@ -56,5 +88,8 @@ Karta: początek | strona | dynamika | objawy towarzyszące | jakość informacj
 3. WHO. Deafness and hearing loss: safe listening. [Informacje](https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening).
 4. WHO. Primary ear and hearing care: training manual. 2023. [Podręcznik](https://www.who.int/publications/i/item/9789240069152).
 5. WHO. Ear care. [Informacje](https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-ear-care).
+
+6. WHO. [Deafness and hearing loss: how to be deaf or hard-of-hearing friendly](https://www.who.int/news-room/questions-and-answers/item/how-to-be-hearing-loss-friendly), EN.
+7. WHO. [Hearing loss in adults: when to suspect and what to do](https://cdn.who.int/media/docs/default-source/ncds/sdr/deafness-and-hearing-loss/0123-hearing-loss-adults-flyer.pdf), 2023, WHO/UCN/NCD/SDR 23.7, EN; CC BY-NC-SA 3.0 IGO, link do oryginału. Odczytano 27.12.2026 również NG98 [1].
 
 Recenzja audiologiczna i próbny import Moodle pozostają otwarte.
