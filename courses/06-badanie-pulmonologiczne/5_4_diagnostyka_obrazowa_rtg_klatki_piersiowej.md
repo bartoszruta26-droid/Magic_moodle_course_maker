@@ -119,6 +119,38 @@ Przygotuj trzyzdaniową notatkę z identyfikatorem, statusem i zakresem przekaza
 
 **[H5P — cztery pola odczytu opisu RTG](h5p/05_04_cztery_pola_opisu_rtg.h5p)**: klikana infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele i karty RT1–6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, dostępności i odtwarzania Moodle pozostaje otwarta. Żadne zdjęcie pacjenta nie zostało wykorzystane.
 
+## 9. Pracownia D — kontrola po hospitalizacji a nierozwiązane pytanie kliniczne
+
+W [NICE NG250, 1.12.1–1.12.3](https://www.nice.org.uk/guidance/ng250/resources/pneumonia-diagnosis-and-management-pdf-66144010347205#page=39) [5] rozróżniono brak rutynowego proponowania kontrolnego RTG każdej osobie wypisanej po zapaleniu płuc i rozważanie kontroli po sześciu tygodniach w określonych sytuacjach, np. przy czynnikach ryzyka innej choroby układu oddechowego, utrzymujących się lub nasilających objawach albo niewyjaśnionej utracie masy ciała. Uwzględnia się również aktualne badania, choroby współistniejące, kruchość, rokowanie, możliwe leczenie i preferencje osoby. Nie należy traktować przykładowego terminu jako automatycznego skierowania ani jako okresu, w którym można ignorować pogorszenie. W tym kursie uczymy się odczytu dokumentacji i zakresu zalecenia; decyzję o obrazowaniu podejmuje właściwy uprawniony zespół zgodnie z kontekstem i lokalnymi wymaganiami.
+
+### Stacja D1. Trzy odrębne osie czasu
+
+Rozdaj trzy fikcyjne karty: chronologię obrazowania, chronologię objawów i plan dalszego kontaktu. Nie przedstawiają rzeczywistych badań ani nie zawierają danych zdrowotnych. Karta obrazowania: identyfikator R1, 1 lutego, opis końcowy dostępny 2 lutego. Karta przebiegu: wypis 5 lutego; w dalszym zapisie 19 lutego zgłoszono zmianę objawów, bez aktualnego wyniku oceny. Karta kontaktu: wpisano termin rozmowy kontrolnej na 19 marca, bez potwierdzonego zlecenia kolejnego zdjęcia. Model przyjmuje rok nieprzestępny.
+
+Uczestnik oblicza odstęp od wypisu do planowanej rozmowy: 42 dni, czyli sześć tygodni. Odstęp od pierwszego obrazu do rozmowy to 46 dni. Nie są to te same osie czasu. Zaplanowany termin rozmowy nie dowodzi wykonania RTG i nie zastępuje odpowiedniej reakcji na informację o pogorszeniu. Zapisanie daty przypomnienia nie jest nowym rozpoznaniem, a porównanie obrazów bez zrozumienia powodu i ograniczeń nie stanowi oceny skuteczności leczenia.
+
+| Pole | Co zawiera model | Co pozostało niewiadome |
+|---|---|---|
+| Obrazowanie | R1, data badania i data raportu | Czy istnieje późniejsze badanie? |
+| Przebieg | Data wypisu i zgłoszonej zmiany | Czy zmiana została już oceniona? |
+| Plan | Data kontaktu kontrolnego | Czy właściwy zespół rozważył obrazowanie i czy uzgodniono plan? |
+
+### Stacja D2. Uzasadnienie, dostęp do poprzedniego opisu i odpowiedzialność
+
+[IAEA SSG-46, pkt 3.141–3.144](https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf#page=108) [6] omawia uzasadnienie obrazowania w odniesieniu do zamierzonego celu klinicznego i dostępności wcześniejszych informacji. W modelowym zadaniu nowy formularz zawiera jedynie słowo „kontrola”, bez wskazania wcześniejszego raportu i aktualnego pytania. Nie uzupełniaj go samodzielnie zleceniem RTG. Przygotuj krótkie zestawienie brakujących informacji, które właściwy zespół może wykorzystać w swojej ocenie. Nie dobieraj techniki, ekspozycji ani czasu powtórzenia badania.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| RD1 | Każdy wypis po zapaleniu płuc uznano za automatyczne skierowanie na RTG. | Odróżnić rozważanie kontroli od rutynowego działania i właściwej decyzji. |
+| RD2 | Termin kontaktu oznaczono jako wykonane zdjęcie. | Oddzielić plan, zlecenie i rzeczywiście wykonane badanie. |
+| RD3 | Opisano narastanie objawów, ale wyznaczono odległy termin rozmowy. | W sytuacji faktycznej nie czekać na planowy termin, zapewnić odpowiednią ocenę. |
+| RD4 | Poprzedni raport istnieje, lecz nie wiadomo, czy jest dostępny dla właściwego zespołu. | Zaznaczyć brak potwierdzenia dostępności, nie deklarować porównania. |
+| RD5 | Uczestnik uznał niejednoznaczny opis za rozpoznanie choroby. | Zachować niepewność i granicę interpretacji. |
+| RD6 | W szkoleniu proponuje się powtórzyć ekspozycję dla uzyskania ładniejszego obrazu. | Wykluczyć ekspozycję edukacyjną; korzystać z fikcyjnego opisu. |
+
+Przyznaj po jednym punkcie za rozróżnienie trzech osi czasu, wskazanie odpowiedzialnej osoby i poprawne oznaczenie braku informacji. W rzeczywistym zagrożeniu zdrowia pierwszeństwo ma odpowiednia pomoc, bez oczekiwania na termin planowy. Zachowany H5P utrwala odczyt czterech pól opisu. Nowe stacje dotyczą organizacji dalszej opieki i nie nadają uprawnień do kierowania na badanie.
+
+
 ## Bibliografia
 
 1. American College of Radiology. ACR Appropriateness Criteria: Acute Respiratory Illness in Immunocompetent Patients [Internet]. [dostęp 24.12.2026]. https://acsearch.acr.org/docs/69446/narrative/
@@ -126,5 +158,8 @@ Przygotuj trzyzdaniową notatkę z identyfikatorem, statusem i zakresem przekaza
 3. Expert Panel on Thoracic Imaging. ACR Appropriateness Criteria Hemoptysis. J Am Coll Radiol. 2020;17(5S):S148–S159. https://pubmed.ncbi.nlm.nih.gov/32370959/
 
 4. ACR. [Practice Parameter for Communication of Diagnostic Imaging Findings](https://gravitas.acr.org/PPTS/GetDocumentView?docId=74), EN, część II.C–D, dostęp 27.12.2026. Odsyłacz do źródła, bez kopiowania grafik.
+
+5. NICE. [NG250 Pneumonia: diagnosis and management, §1.12, s. 39](https://www.nice.org.uk/guidance/ng250/resources/pneumonia-diagnosis-and-management-pdf-66144010347205#page=39), 2025, EN; odczyt 27.12.2026.
+6. IAEA. [Radiation Protection and Safety in Medical Uses of Ionizing Radiation, SSG-46, pkt 3.141–3.144](https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf#page=108), 2018, EN; odczyt 27.12.2026. Odsyłacze bez powielania grafiki.
 
 **Bramka jakości:** niezależna recenzja radiologiczna/pulmonologiczna, sprawdzenie lokalnych procedur ochrony radiologicznej i próba importu Moodle pozostają otwarte. Nie oceniano faktycznych zdjęć ani pacjentów.
