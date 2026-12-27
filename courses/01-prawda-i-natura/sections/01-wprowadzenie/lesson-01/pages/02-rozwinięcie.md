@@ -16,15 +16,15 @@ W klasycznym ujęciu filozoficznym, **prawda** jest definiowana jako *zgodność
 
 **Prawda obiektywna** istnieje niezależnie od ludzkich opinii, przekonań czy uczuć. Jest ona:
 
-- **Uniwersalna** – obowiązuje wszystkich ludzi w każdym czasie i miejscu
-- **Niezmienna** – nie zmienia się wraz z upływem czasu
-- **Poznawalna** – człowiek może ją poznać za pomocą rozumu
+- **Niezależna od przekonań** – zgodność sądu z rzeczywistością nie zależy od popularności sądu.
+- **Określona przez treść sądu** – przy faktach zmiennych trzeba uwzględnić czas, miejsce i warunki; np. prawdziwość zdania o otwarciu biblioteki teraz nie musi oznaczać otwarcia jutro.
+- **Poznawalna w różnym stopniu** – rozum i uzasadnienie pomagają ustalić prawdę, lecz nie gwarantują nieomylności.
 
 ### Przykłady prawdy obiektywnej:
 
 1. **Fakty naukowe**: Ziemia krąży wokół Słońca – nawet jeśli ktoś twierdzi inaczej, to nie zmienia to faktu.
 2. **Zasady moralne**: Dobro należy czynić, a zła unikać – ta zasada jest wpisana w naturę człowieka.
-3. **Prawdy wiary**: Bóg istnieje – jest to prawda niezależna od ludzkich przekonań.
+3. **Twierdzenia metafizyczne i religijne**: kurs przedstawia istnienie Boga w perspektywie tomistycznej i katolickiej; argumenty filozoficzne oraz przesłanki wiary należy omawiać jako takie, nie jako wynik pomiaru empirycznego.
 
 ## Prawda subiektywna
 
@@ -44,21 +44,72 @@ W klasycznym ujęciu filozoficznym, **prawda** jest definiowana jako *zgodność
 
 Rozróżnienie między prawdą obiektywną a subiektywną ma fundamentalne znaczenie dla:
 
-- **Porządkowania wiedzy** – wiemy, które twierdzenia można podważyć, a które są faktami
-- **Budowania relacji** – porozumienie wymaga uznania wspólnych prawd obiektywnych
+- **Porządkowania wiedzy** – odróżniamy treść twierdzenia, dowody, stopień uzasadnienia i możliwość korekty
+- **Budowania relacji** – szukamy wspólnych ustaleń, szanując osoby także przy różnicy poglądów
 - **Podejmowania decyzji moralnych** – dobro i zło nie zależą od naszych opinii
 
-> „Prawda i wolność są albo ściśle ze sobą powiązane, albo w tragiczny sposób rozdzielone."  
-> — św. Jan Paweł II, *Veritatis Splendor*
+W encyklice [Veritatis splendor](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html) św. Jan Paweł II rozważa relację wolności z poznaniem prawdy moralnej. Jest to parafraza myśli dokumentu, nie cytat dosłowny.
 
 ## Podsumowanie
 
 | Cecha | Prawda obiektywna | Prawda subiektywna |
 |-------|-------------------|---------------------|
 | Źródło | Rzeczywistość | Osobiste odczucia |
-| Zmienność | Niezmienna | Zmienna |
-| Zakres | Uniwersalna | Indywidualna |
-| Przykład | „Bóg istnieje" | „Lubię modlić się wieczorem" |
+| Zmienność | Zależy od treści sądu, także określenia czasu i warunków | Przeżycia mogą się zmieniać |
+| Zakres | Sąd o określonym stanie rzeczy | Relacja przeżycia lub oceny |
+| Przykład | „W modelowym rejestrze zapisano 12 pozycji” | „Lubię modlić się wieczorem” |
+
+## Pracownia: od zdania do uzasadnionego sądu
+
+W tradycji tomistycznej warto przeczytać [Summa theologiae I, q. 16, a. 1–2, 8](https://www.newadvent.org/summa/1016.htm): Tomasz rozróżnia aspekt prawdy w intelekcie i rzeczach oraz omawia zmienność na gruncie zmiany sądu i stanu rzeczy. Potoczna nazwa „prawda subiektywna” nie ustanawia odrębnej prawdy dla każdej osoby: zdanie o własnej preferencji może być prawdziwym opisem czyjegoś stanu, bez roszczenia do uniwersalności. Opinię można wypowiadać szczerze, lecz sama szczerość nie wystarcza do wykazania twierdzenia o świecie. Z kolei przyznanie, że czegoś jeszcze nie wiemy, nie jest rezygnacją z prawdy.
+
+### Stacja 1. Cztery rozróżnienia
+
+Zapisz w tabeli twierdzenie, jego rodzaj, możliwy sposób uzasadnienia i granicę wniosku. Zwróć uwagę, że wypowiedź może łączyć kilka rodzajów twierdzeń. Nie analizuj prywatnej wiary innych uczestników.
+
+| Karta | Zdanie fikcyjne | Rozwiązanie modelowe |
+|---|---|---|
+| PN1 | „W bibliotece było dziś o 9:00 dwanaście osób. Jest mi tam przyjemnie.” | Pierwsze zdanie odnosi się do określonej okoliczności i można je sprawdzać; drugie wyraża indywidualne przeżycie. |
+| PN2 | „Wczoraj drzwi były zamknięte, więc budynek jest zawsze niedostępny.” | Pojedyncza obserwacja nie uzasadnia sądu ogólnego. Dopisz zakres czasu i sprawdź regułę dostępności. |
+| PN3 | „Większość ankietowanych zgodziła się ze mną, więc mam rację.” | Zgodność odpowiedzi mówi o rozkładzie opinii, a nie przesądza prawdziwości twierdzenia. |
+| PN4 | „Znalazłam dwie wersje cytatu, więc autor na pewno zmienił zdanie.” | Różnica może wynikać z przekładu, redakcji lub przypisania. Najpierw porównaj tekst, wydanie i kontekst. |
+| PN5 | „Nie potrafię wykazać twierdzenia w tej chwili, więc twierdzenie jest fałszywe.” | Brak uzasadnienia po stronie mówiącego nie dowodzi fałszu. Zaznacz, że rozstrzygnięcie pozostaje otwarte. |
+| PN6 | „W sporze o ocenę moralną rozmówca odwołuje się do innych przesłanek.” | Wyjaśnij różne przesłanki, rozróżnij filozoficzne uzasadnienie od odwołania do autorytetu i uszanuj rozmówcę. |
+
+### Stacja 2. Próba korekty publicznej wypowiedzi
+
+W fikcyjnym ogłoszeniu podano, że zajęcia odbywają się w sali 2. Późniejsze ogłoszenie zawiera salę 3. Nie znamy daty wejścia w życie drugiego komunikatu. Napisz dwa zdania: pierwsze o tym, co faktycznie zapisano w dokumentach, drugie o tym, czego nie można jeszcze potwierdzić. Model: „W dwóch komunikatach wskazano różne sale. Właściwe miejsce wymaga potwierdzenia aktualnej instrukcji”. Nie pisz, że autor świadomie kłamie. Rozróżnienie między pomyłką, uzasadnioną zmianą i celowym wprowadzeniem w błąd wymaga innych danych, których w ćwiczeniu nie ma.
+
+### Stacja 3. Rachunek zakresu twierdzenia
+
+W zbiorze 20 fikcyjnych odpowiedzi 12 osób wybrało A, 5 B, 3 nie udzieliły odpowiedzi. Zatem A wybrało 60% wszystkich zaproszonych w tym modelu, a 12/17, czyli około 70,59%, ważnych odpowiedzi A lub B. B stanowi odpowiednio 25% wszystkich i 29,41% ważnych. Brak odpowiedzi to 15%. Każdy mianownik odpowiada innemu pytaniu. Nie można z tych wyników wnioskować, czy stanowisko A jest prawdziwe ani jak odpowiadałaby większa populacja. Rachunek służy wyłącznie czytelności zdania o danych.
+
+~~~mermaid
+flowchart TD
+ A[Twierdzenie] --> B[Zakres i rodzaj]
+ B --> C[Źródło i uzasadnienie]
+ C --> D{Czy dane wystarczają?}
+ D -->|Tak| E[Wniosek z granicami]
+ D -->|Nie| F[Oznacz brak i zaplanuj weryfikację]
+~~~
+
+Alternatywa tekstowa: najpierw ustal treść i zakres twierdzenia, następnie właściwe źródło; przy dostatecznym uzasadnieniu sformułuj ograniczony wniosek, a przy braku danych oznacz niepewność. Nie używaj schematu jako automatycznego narzędzia oceny osoby.
+
+### Stacja 4. Ćwiczenie z lektury filozoficznej
+
+Przeczytaj artykuł 8 kwestii 16 w podanym wydaniu i odpowiedz, czy zmiana sądu oraz zmiana rzeczy są tym samym. Następnie napisz przykład każdego rodzaju. Model: pierwotnie błędnie sądzono, że wydarzenie trwa pięć minut, a po sprawdzeniu poprawiono opis do siedmiu minut; zdarzenie nie uległo przez to zmianie. Inny przykład: sala była zamknięta rano, a otwarto ją po południu, więc sytuacja zmieniła się rzeczywiście. Dobre rozwiązanie powinno jawnie wskazywać przedmiot i czas sądu.
+
+Ocena pracowni jest ćwiczeniowa i nie zmienia ustalonych w odrębnym trybie wymagań kursowych. Za każdą kartę PN1–6 przyznaj dwa punkty, za poprawne mianowniki i podsumowanie cztery punkty, za wyjaśnienie dwóch rodzajów zmiany dwa punkty oraz dwa za rzeczową, szanującą osoby korektę ogłoszenia. Treść pozostaje projektem do niezależnej recenzji filozoficznej oraz pilotażu Moodle.
+
+### Interaktywna mapa uzasadnienia
+
+[H5P – cztery pola uzasadnienia](../media/cztery_pola_uzasadnienia.h5p): autorska infografika z hotspotami, czteroklatkowa animacja GIF bez zapętlenia, trzy zadania z wyjaśnieniami oraz porównanie obrazów. Alternatywa tekstowa: tabela kart PN1–6 i opis schematu powyżej. Pakiet do pilotażu, wymaga bibliotek z manifestu; nie przetestowano renderowania ani importu Moodle.
+
+## Źródła
+
+- Tomasz z Akwinu, *Summa theologiae*, I q.16, a. 1–2, 8, [tekst angielski](https://www.newadvent.org/summa/1016.htm); [wydanie w Project Gutenberg](https://www.gutenberg.org/cache/epub/17611/pg17611-images.html). Odsyłacze do lektury, bez kopiowania przekładu.
+- Jan Paweł II, [Veritatis splendor](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html), 6.08.1993, EN; dokument nauczania Kościoła, nie zbiór wyników badań.
+- Weryfikacja odsyłaczy: 27.12.2026.
 
 ---
 
