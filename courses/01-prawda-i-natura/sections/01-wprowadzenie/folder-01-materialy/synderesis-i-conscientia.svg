@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" role="img" aria-labelledby="title desc">
+<title id="title">Zasada i trzy aspekty aktu w fikcyjnym przykładzie</title>
+<desc id="desc">Z oznacza ogólną rację o sprawiedliwym uznaniu wkładu; P sąd o zamierzonym podpisie A i B; F rozpoznanie wykonanego druku tylko z A; O ocenę jakości podpisu względem udokumentowanego wkładu. Schemat jest autorski, nie ocenia sumienia.</desc>
+<rect width="920" height="540" rx="18" fill="#f3f6fa"/>
+<text x="34" y="46" font-family="sans-serif" font-size="26" font-weight="bold" fill="#173047">Z · P · F · O — od zasady do określonego czynu</text>
+<g font-family="sans-serif" font-size="19" fill="#173047">
+<rect x="28" y="70" width="418" height="205" rx="14" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="48" y="103" font-weight="bold">Z · Ogólna racja</text>
+<rect x="48" y="128" width="374" height="55" rx="6" fill="white" stroke="#1d4ed8"/>
+<text x="64" y="152">Rzetelne uznanie wkładu</text><text x="64" y="174">służy sprawiedliwości.</text>
+<text x="48" y="218">Nie ustala jeszcze autorów.</text><text x="48" y="250" font-size="15">Z obrazuje poziom ogólności, nie sam habitus.</text>
+<rect x="474" y="70" width="418" height="205" rx="14" fill="#dcfce7" stroke="#15803d"/>
+<text x="494" y="103" font-weight="bold">P · Sąd o zamierzonym czynie</text>
+<rect x="494" y="128" width="374" height="55" rx="6" fill="white" stroke="#15803d"/>
+<text x="509" y="152">W tym przypadku należy</text><text x="509" y="174">uwzględnić A i B.</text>
+<text x="494" y="218">Podstawa: udokumentowany wkład.</text><text x="494" y="250" font-size="15">Nie znaczy, że już wykonano wydruk.</text>
+<rect x="28" y="291" width="418" height="205" rx="14" fill="#fef3c7" stroke="#92400e"/>
+<text x="48" y="324" font-weight="bold">F · Rozpoznanie wykonanego czynu</text>
+<rect x="48" y="349" width="374" height="55" rx="6" fill="white" stroke="#92400e"/>
+<text x="64" y="373">Wydrukowałem podpis,</text><text x="64" y="395">na którym widnieje tylko A.</text>
+<text x="48" y="441">Fakt w obrębie fikcyjnej narracji.</text><text x="48" y="472" font-size="15">Nie przesądza motywu ani winy.</text>
+<rect x="474" y="291" width="418" height="205" rx="14" fill="#ede9fe" stroke="#6b21a8"/>
+<text x="494" y="324" font-weight="bold">O · Sąd o wykonanym czynie</text>
+<rect x="494" y="349" width="374" height="55" rx="6" fill="white" stroke="#6b21a8"/>
+<text x="509" y="373">Podpis nie oddał</text><text x="509" y="395">udokumentowanego udziału B.</text>
+<text x="494" y="441">Ocena czynu względem jawnej racji.</text><text x="494" y="472" font-size="15">Nie orzekamy o czyimś wnętrzu.</text>
+</g>
+<text x="34" y="522" font-family="sans-serif" font-size="14" fill="#475569">Autorski diagram dydaktyczny, nie oficjalny schemat Kościoła, test sumienia ani porada.</text>
+</svg>
