@@ -1,0 +1,71 @@
+::PULM_FORM_7_2_MOZAIKA_01::Co oznacza r w modelu {
+=Stosunek boku kopii do boku macierzystego#To współczynnik skali.
+~Liczbę iteracji#Iteracje oznacza n.
+~Pole całej figury#To inna wielkość.
+}
+
+::PULM_FORM_7_2_MOZAIKA_02::Ile kratek ma F w etapie 2 {
+=9#Trzy razy trzy.
+~16#To reguła czterech kopii.
+~3#To etap 1.
+}
+
+::PULM_FORM_7_2_MOZAIKA_03::Jakie pole ma F w etapie 3 {
+=27/64#Każda z 27 kratek ma pole 1/64.
+~27#To liczba kratek.
+~0#Etap skończony ma dodatnie pole.
+}
+
+::PULM_FORM_7_2_MOZAIKA_04::Jaki wymiar ma graniczna F przy założonej regule {
+=log 3 podzielone przez log 2#Wynika z trzech kopii w skali połowy.
+~3#To liczba kopii.
+~0#Pole zerowe nie oznacza wymiaru 0.
+}
+
+::PULM_FORM_7_2_MOZAIKA_05::Czy skończona pełna mozaika F ma wymiar pokryciowy D równy wymiarowi granicznej F {
+=Nie#Pełne kwadraty dają wymiar 2.
+~Tak#Skończony zbiór to inny obiekt.
+~Tylko gdy n jest trzy#Liczba etapów nie zmienia tej własności.
+}
+
+::PULM_FORM_7_2_MOZAIKA_06::Czy prefiks C D E w etapie 2 rozstrzyga regułę dalszą {
+=Nie#Trzy różne kontynuacje mają ten sam prefiks.
+~Tak#Nie znamy prawa dalszych kroków.
+~Tylko przez liczbę kratek#Liczby też są identyczne.
+}
+
+::PULM_FORM_7_2_MOZAIKA_07::Co jest granicą E po dwóch wspólnych etapach {
+=Dziewięć punktów#Dalsze kroki zachowują jeden lewy górny punkt każdego kwadratu.
+~Dziewięć pełnych kwadratów#To granica D.
+~Cały kwadrat#Pierwsze dwa etapy usuwają części.
+}
+
+::PULM_FORM_7_2_MOZAIKA_08::Ile pól w siatce o boku 1/8 ma zatrzymany Z {
+=36#Każde z dziewięciu pełnych pól podzielono na cztery.
+~27#To nowy etap usuwającej reguły F.
+~9#To wcześniejsza siatka.
+}
+
+::PULM_FORM_7_2_MOZAIKA_09::Czy m równe 4 wystarcza do wyznaczenia D {
+=Nie#Potrzeba skali r i warunków rozdzielenia.
+~Tak D zawsze 4#Wymiar nie jest liczbą kopii.
+~Tak D zawsze 2#Reguła P ma inną skalę.
+}
+
+::PULM_FORM_7_2_MOZAIKA_10::Czy identyczne D reguł G H dowodzi jednakowej geometrii {
+=Nie#Kopie rozmieszczono różnie.
+~Tak#Wykładnik nie koduje miejsc.
+~Tak gdy r jest równe#Równe r nie usuwa różnicy pozycjonowania.
+}
+
+::PULM_FORM_7_2_MOZAIKA_11::Co naruszono w S dla trzech wpisów {
+=Rozdzielenie kopii#Dwa wpisy oznaczają to samo miejsce.
+~Nieujemność liczb#To nie ten problem.
+~Liczbę etapów#Problem występuje już lokalnie.
+}
+
+::PULM_FORM_7_2_MOZAIKA_12::Kiedy granica S ma wymiar 1 {
+=Przy dodatkowym założeniu dokładnego powtarzania G#Wtedy są dwie różne kopie w skali połowy.
+~Zawsze gdy wpisano trzy kopie#Sam napis nie wystarcza.
+~Zawsze gdy figura ma stykające się pola#Styk nie rozstrzyga reguły.
+}
