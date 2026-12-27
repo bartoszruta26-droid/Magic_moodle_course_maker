@@ -126,6 +126,43 @@ Uczestnik przygotowuje modelowy komunikat zawierający nazwę narzędzia, czas, 
 
 W fikcyjnym rejestrze 16 ocen 12 ma wskazaną nazwę skali, a spośród tych 12 tylko 9 ma podaną kompletność. 12/16 = 75%, 9/12 = 75% i 9/16 = 56,25%. Dwie pierwsze proporcje nie oznaczają tego samego, bo mają różne mianowniki. To model jakości informacji, nie wyniki skal klinicznych, częstość powikłań ani skuteczność opieki. W sześciu kartach oceniaj po jednym punkcie za rozpoznanie luki i uzasadnienie, a w rachunkach za każdy mianownik. Maksymalnie 15. Zachowany H5P utrwala pola opisu pogorszenia, nie kwalifikowanie do leczenia. Recenzja i pilotaż Moodle pozostają otwarte.
 
+
+## 9. Pracownia E — raport mikrobiologiczny, jego status i granice wniosku
+
+Rozpoznanie ciężkiego zakażenia nie sprowadza się do znalezienia jednego wyniku mikrobiologicznego. NICE NG250, 1.4.4–1.4.7 [13], rozróżnia konteksty zakażenia pozaszpitalnego i szpitalnego oraz znaczenie ciężkości choroby i innych wskazań dla decyzji o badaniach. Właściwe wskazanie do poszczególnego badania ustala uprawniony zespół; nie jest to zadanie słuchacza. W pracowni ćwiczymy wyłącznie czytanie już sporządzonej dokumentacji na fikcyjnych danych, bez zlecania badań, zbierania próbek, hodowli drobnoustrojów, doboru leków lub modyfikacji leczenia. Oczekiwanie na wynik nie może opóźniać właściwej pomocy przy realnym ciężkim pogorszeniu.
+
+### 9.1. Karta czterech statusów
+
+W dokumentacji należy odróżnić badanie zaplanowane, informację o przekazaniu próbki, oczekiwanie na wynik oraz otrzymanie wyniku z podanym statusem. Samo odnotowanie planu nie potwierdza wykonania czynności. Również wstępna informacja o badaniu nie jest tym samym co jego zweryfikowany wynik. Właściwa ocena znaczenia wyniku wymaga uwzględnienia źródła, rodzaju materiału, czasu, metodologii i stanu klinicznego. Brak danych, ujemny wynik konkretnego badania i brak klinicznego podejrzenia to różne informacje.
+
+| Wpis w modelu | Status | Granica wnioskowania |
+|---|---|---|
+| „Plan badania wskazany w notatce” | Zaplanowane | Nie potwierdzono wykonania |
+| „Materiał zarejestrowano w modelowym rejestrze” | Potwierdzenie rejestracji | Nie znamy wyniku |
+| „Wynik w trakcie opracowania” | Oczekiwanie | Nie oznacza wyniku ujemnego |
+| „Raport wstępny” | Informacja wstępna | Nie zastępuje zweryfikowanego opisu |
+| „Raport końcowy: nie wykryto w tym badaniu” | Wynik w zakresie wskazanej metody | Nie wyklucza wszystkich zakażeń ani aktualnego pogorszenia |
+
+Odtwórz chronologię z trzech kartek: zapis zgłoszenia o godz. 09:00, modelowy raport wstępny z dnia następnego, raport końcowy z jeszcze innej daty. Nie obliczaj klinicznego dopuszczalnego czasu oczekiwania ani nie stosuj tych fikcyjnych dat jako planu opieki. Wskaż jedynie, która informacja jest aktualna dla danego zdarzenia. Gdy pojawia się relacja o nowej ciężkiej duszności lub dezorientacji, przerwij zadanie i w modelu wskaż natychmiastową pomoc 112/999 w rzeczywistej sytuacji.
+
+### 9.2. Sześć kart przekazania wyniku
+
+| Karta | Modelowy błąd lub luka | Oczekiwane rozwiązanie |
+|---|---|---|
+| IM1 | Zapis planowanego badania uznano za wynik ujemny. | Oddziel plan, wykonanie i wynik; brak odczytu pozostaje jawny. |
+| IM2 | Raport wstępny cytowano jako końcowy. | Sprawdzić metrykę wersji, zachować właściwy status. |
+| IM3 | Wynik ujemny jednego badania uznano za dowód braku ciężkiej infekcji. | Ograniczyć wniosek do zakresu raportu; potrzebna ocena kliniczna. |
+| IM4 | Wywnioskowano przyczynę wszystkich objawów z dodatniego testu wirusowego. | Zachować odrębne informacje i nie wykluczać innych problemów bez właściwej oceny. |
+| IM5 | W dokumencie nie wskazano, kto przyjmie późniejszy wynik. | Odnotować lukę odpowiedzialności; skierować pytanie do właściwego zespołu. |
+| IM6 | Osoba gwałtownie gorzej oddycha, a ktoś czeka na wynik końcowy. | W realnym przypadku natychmiastowa pomoc, bez oczekiwania na raport. |
+
+W modelowym rejestrze 18 kart 14 ma oznaczenie statusu, a 11 spośród tych 14 ma także określone źródło i czas. 14/18 = 77,78%, 11/14 = 78,57%, 11/18 = 61,11%. Wskaźniki odnoszą się wyłącznie do kompletności fikcyjnych wpisów, nie do rozpoznania infekcji, czułości badania lub jakości leczenia. Trzy karty z oznaczonym statusem nie mają kompletu dodatkowych pól. Nie wiadomo natomiast, czy pozostałe karty mają część tych informacji.
+
+### 9.3. Krótki komunikat do modelowego zespołu
+
+Ułóż notatkę o maksymalnie czterech zdaniach: aktualna relacja o stanie, dotychczasowe dane, status i czas dostępnego wyniku, jawny brak oraz właściwa odpowiedzialność za uzupełnienie. Jeśli nie ustalono wyniku, nie wpisuj „ujemny”. Nie zlecaj nowych badań lub leczenia i nie sugeruj, że brak odczytu usprawiedliwia odroczenie pomocy. W ocenie praktycznej punkty przyznajemy za prawidłowe rozróżnienie statusów, właściwy mianownik i rozpoznanie granic odpowiedzialności. Nie przeprowadzamy rzeczywistych badań ani nie odgrywamy nagłych stanów zdrowotnych. Zachowany H5P dotyczy czterech pól opisu pogorszenia; nowe karty stanowią jego tekstowe uzupełnienie.
+
+
 ## Bibliografia
 
 1. SCCM/ESICM. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026. https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026
@@ -142,5 +179,7 @@ W fikcyjnym rejestrze 16 ocen 12 ma wskazaną nazwę skali, a spośród tych 12 
 10. NICE. [QS110, Quality statement 1: Mortality risk assessment](https://www.nice.org.uk/guidance/qs110/chapter/Quality-statement-1-Mortality-risk-assessment), aktualizacja 2025, EN.
 11. NICE. [NG253, Evaluating risk](https://www.nice.org.uk/guidance/ng253/chapter/Evaluating-risk), EN.
 12. Royal College of Physicians. [NEWS2, materiały i dodatkowe wskazówki](https://www.rcp.ac.uk/resources/national-early-warning-score-news-2/), EN. Wszystkie odsyłacze odczytano 27.12.2026, bez kopiowania formularzy.
+
+13. NICE. [NG250 – microbiological tests, 1.4.4–1.4.7](https://www.nice.org.uk/guidance/NG250/chapter/recommendations), 2025, EN; zakres wskazań do badań dla właściwego zespołu. Odczytano 27.12.2026; bez reprodukowania tabel terapeutycznych lub technik pobierania.
 
 Status: materiał praktyczny do recenzji klinicznej i próbnego importu Moodle. Nie przeprowadzono czynności medycznych.
