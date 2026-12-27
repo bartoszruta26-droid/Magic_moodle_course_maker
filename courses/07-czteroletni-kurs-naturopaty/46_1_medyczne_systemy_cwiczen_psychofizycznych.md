@@ -168,6 +168,32 @@ W modelu A przedstawiono wynik samopoczucia, bez informacji o sposobie gromadzen
 
 Zadania kontrolują umiejętność formułowania wniosku o dowodach, nie kwalifikowanie uczestników do aktywności, wykonywanie ćwiczeń lub leczenie. Zachowany H5P służy powtórzeniu pól krytycznej oceny programu.
 
+
+## 7.4. Pracownia G — identyczny iloraz a odmienne efekty bezwzględne
+
+[Cochrane Handbook, rozdział 6](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06) [10] odróżnia iloraz ryzyka (RR), różnicę ryzyka (RD) i iloraz szans (OR), a [rozdział 14](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14) [11] opisuje znaczenie wspólnego prezentowania miar względnych i bezwzględnych. Nie wolno automatycznie przenosić względnej zmiany na indywidualną prognozę. W poniższej symulacji dwa programy porównano z odpowiadającymi im warunkami odniesienia, obserwując umowne niekorzystne zdarzenie u fikcyjnych osób. Nie są to dane rzeczywistych badań ani efekty ćwiczeń.
+
+| Model | Zdarzenie w porównaniu | Zdarzenie w programie | RR | RD (program minus porównanie) |
+|---|---:|---:|---:|---:|
+| G1 | 20/100 | 10/100 | 0,50 | −10 p.p. |
+| G2 | 4/100 | 2/100 | 0,50 | −2 p.p. |
+| G3 | 0/100 | 0/100 | Nieokreślony | 0 p.p. |
+
+W G1 i G2 względna redukcja w modelu wynosi 50%, ale różnica bezwzględna odpowiednio 10 i 2 zdarzenia na 100 osób przy założeniu pełnej obserwacji i jednego zdarzenia na osobę. To ściśle zadany model, nie przewidywanie wyniku u ludzi. W G3 różnica obserwowanych odsetków jest zerowa, lecz RR = 0/0 nie jest określony. Nie wolno wstawiać zera ani jedynki dla wygody. Powyższe liczby nie zawierają oceny precyzji ani pewności dowodów. W badaniach rzeczywistych ważne są czas, populacja i metody analiz, także kompletność danych.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| PG1 | RR 0,50 opisano jako różnicę 50 punktów procentowych. | Rozdzielić miary względną i bezwzględną. |
+| PG2 | G1 i G2 utożsamiono w skutkach bezwzględnych. | Obliczyć obie różnice, zachować mianownik. |
+| PG3 | Dla G3 wpisano RR 0 jako dowód eliminacji zdarzeń. | Iloraz nieokreślony; brak zdarzeń w modelu nie dowodzi braku ryzyka. |
+| PG4 | RR nazwano OR bez przeliczenia. | Są to odrębne konstrukcje. |
+| PG5 | Wskaźnik przypisano osobie bez informacji o populacji i czasie. | Nie przenosić wyniku na indywidualną prognozę. |
+| PG6 | Poprawa w fikcyjnej tabeli uzasadnia zastąpienie leczenia programem. | Wyniki nie stanowią zalecenia ani dowodu klinicznego. |
+
+Uczestnik podaje obie miary wraz z kierunkiem zdarzenia i mianownikiem. Nie oblicza osobistego ryzyka, nie podejmuje ćwiczeń i nie zmienia terapii. Prowadzący ocenia sześć kart po dwa punkty, oddzielając poprawność rachunku od dopuszczalnej interpretacji. Zachowany H5P utrwala ogólne pola oceny programu.
+
+W komunikacie końcowym zawsze wskaż, że liczby odnoszą się do zdarzenia niekorzystnego, nie korzystnego.
+
 ## 8. Bibliografia (Vancouver)
 
 1. WHO. Physical activity. [Zalecenia populacyjne](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity).
@@ -182,5 +208,8 @@ Zadania kontrolują umiejętność formułowania wniosku o dowodach, nie kwalifi
 8. Cochrane. [Handbook, rozdział 8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08), EN. Odsyłacze odczytano 27.12.2026; bez reprodukcji materiału.
 
 9. EQUATOR Network. [CONSORT 2025 checklist](https://equator-network.org/reporting-guidelines/consort/consort-checklist.html), EN. Odczytano 27.12.2026; Cochrane rozdział 15 sprawdzono ponownie. Bez reprodukcji grafik.
+
+10. Cochrane. [Handbook, rozdział 6 – Choosing effect measures and computing estimates of effect](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06), EN.
+11. Cochrane. [Handbook, rozdział 14 – Summary of findings](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14), EN. Odsyłacze odczytano 27.12.2026, bez kopiowania grafik.
 
 Materiał programu czteroletniego do niezależnej recenzji klinicznej i próby importu Moodle.
