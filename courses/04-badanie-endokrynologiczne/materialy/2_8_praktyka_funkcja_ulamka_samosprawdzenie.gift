@@ -1,0 +1,71 @@
+::ENDO_FORM_02_08_01_format::Ułamek 0,001 oznacza ile procent? {
+=0,1 procent#Ułamek mnożymy przez sto.
+~1 procent#To odpowiada 0,01.
+~0,001 procent#Nie zmieniono formatu.
+}
+
+::ENDO_FORM_02_08_02_milion::Według przyjętej konwencji 2 na milion odpowiada jakiemu f? {
+=0,000002#Dwie części razy dziesięć do minus szóstej.
+~0,002#To dwie części na tysiąc.
+~0,02#To dwie części na sto.
+}
+
+::ENDO_FORM_02_08_03_miliard::Dwa zapisy 400 na milion i 400 na miliard. Który ma większe f? {
+=Pierwszy, tysiąc razy#Różnica mnożników to trzy potęgi dziesiątki.
+~Drugi, tysiąc razy#Drugi ma większy mianownik.
+~Są identyczne#Równa liczba przed skrótem nie wystarcza.
+}
+
+::ENDO_FORM_02_08_04_rodzaj::Zapis X 400 ppm bez nazwy wielkości. Co wiadomo? {
+=Format liczbowy według ustalonej konwencji, nie rodzaj udziału#Trzeba zachować mianownik.
+~Zawsze udział masowy#Nie podano rodzaju.
+~Zawsze udział liczbowy#Nie podano rodzaju.
+}
+
+::ENDO_FORM_02_08_05_liczba::Trzy X i dwa Y. Udział liczbowy X to? {
+=3/5#Trzy spośród pięciu żetonów.
+~3/2#To stosunek X do Y, nie do całości.
+~2/5#To udział Y.
+}
+
+::ENDO_FORM_02_08_06_masa::Trzy X po dwie jednostki m i dwa Y po pięć. Udział masowy X? {
+=6/16#M(X) to sześć, M ogółem szesnaście.
+~3/5#To udział liczbowy.
+~6/10#Mianownikiem nie jest masa Y.
+}
+
+::ENDO_FORM_02_08_07_skala::Wszystkie masy przypisane potrojono. Co z udziałem masowym? {
+=Nie zmienia się#Licznik i mianownik mnoży się jednakowo.
+~Potraja się#Zmienia się masa absolutna.
+~Maleje trzykrotnie#Oba człony ilorazu wzrosły.
+}
+
+::ENDO_FORM_02_08_08_jednostka::Iloraz papierowej M(X) do V końcowej ma jaki rodzaj? {
+=m/v#To różne rodzaje wielkości.
+~Zawsze procent#To nie ułamek masy do masy.
+~Zawsze część na milion#Nie jest bezwymiarowym ułamkiem składu.
+}
+
+::ENDO_FORM_02_08_09_objetosc::Udział objętościowy w modelu IUPAC używa jakiego mianownika? {
+=Sumy objętości części przed połączeniem#To jawnie przyjęta definicja.
+~Objętości końcowej w każdym przypadku#Może być innym polem.
+~Liczby żetonów#To odmienny rodzaj wielkości.
+}
+
+::ENDO_FORM_02_08_10_porownanie::M(X) 2, M całości 10, V końcowa 10. Udział w i iloraz M/V mają tę samą liczbę. Co wynika? {
+=Przypadkowa zgodność liczb, różne definicje#Rodzaje i jednostki nie są te same.
+~Wielkości są tożsame#Równy wynik liczbowy nie wystarcza.
+~Obie zawsze oznaczają procent#M/V ma jednostkę m/v.
+}
+
+::ENDO_FORM_02_08_11_brak::Podano M(X) i V końcową, brak całkowitego M. Co można ustalić? {
+=Iloraz M(X)/V końcowa, nie udział masowy#Brakuje mianownika udziału.
+~Udział masowy równy zero#Brak M nie oznacza zera.
+~Zawsze udział masowy równy ilorazowi M/V#Definicje są odmienne.
+}
+
+::ENDO_FORM_02_08_12_opis::W etykiecie X 10% nie ma nazwy rodzaju ułamka. Jaki opis jest rzetelny? {
+=f 0,1, rodzaj udziału nieustalony#Format znamy, znaczenie wymaga informacji.
+~Udział liczbowy X 0,1#Nie podano N.
+~Udział masowy X 0,1#Nie podano M.
+}

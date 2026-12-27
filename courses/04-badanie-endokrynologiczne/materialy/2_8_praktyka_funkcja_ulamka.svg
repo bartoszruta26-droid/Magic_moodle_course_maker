@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="t d">
+<title id="t">Ułamek i rodzaj wielkości</title>
+<desc id="d">A ten sam ułamek 0,001 w trzech formatach. B trzy X i dwa Y dają udział liczbowy 3/5, a masy 6 i 10 udział 6/16. C osobne mianowniki V przed i V końcowa. D M X znane V końcowa znane, M całość nieznana. Fikcyjne żetony, nie rzeczywiste materiały.</desc>
+<rect width="900" height="500" fill="#f3f6fa"/>
+<text x="40" y="46" font-family="sans-serif" font-size="26" fill="#172f47" font-weight="bold">Papierowe żetony: format to nie rodzaj udziału</text>
+<g font-family="sans-serif" fill="#172f47">
+<rect x="36" y="72" width="405" height="170" rx="14" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="58" y="105" font-size="22" font-weight="bold">A · Ten sam udział</text>
+<rect x="58" y="124" width="112" height="50" rx="6" fill="white"/><rect x="178" y="124" width="112" height="50" rx="6" fill="white"/><rect x="298" y="124" width="115" height="50" rx="6" fill="white"/>
+<text x="75" y="155" font-size="20">0,001</text><text x="192" y="155" font-size="19">0,1%</text><text x="311" y="155" font-size="19">1000 ppm</text>
+<text x="58" y="211" font-size="17">Zachowaj rodzaj wielkości.</text>
+<rect x="459" y="72" width="405" height="170" rx="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="481" y="105" font-size="22" font-weight="bold">B · Liczba a masa</text>
+<rect x="481" y="124" width="158" height="50" rx="6" fill="white"/><rect x="650" y="124" width="158" height="50" rx="6" fill="white"/>
+<text x="499" y="155" font-size="19">N: 3 / 5</text><text x="668" y="155" font-size="19">M: 6 / 16</text>
+<text x="481" y="211" font-size="17">Inne mianowniki, inne udziały.</text>
+<rect x="36" y="258" width="405" height="170" rx="14" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="58" y="291" font-size="22" font-weight="bold">C · Dwie objętości</text>
+<rect x="58" y="312" width="158" height="80" rx="6" fill="white"/><rect x="232" y="312" width="168" height="80" rx="6" fill="white"/>
+<text x="73" y="341" font-size="18">V przed: 12</text><text x="73" y="371" font-size="18">3/12</text>
+<text x="247" y="341" font-size="18">V końcowa: 10</text><text x="247" y="371" font-size="18">3/10</text>
+<rect x="459" y="258" width="405" height="170" rx="14" fill="#ede9fe" stroke="#5b21b6" stroke-width="2"/>
+<text x="481" y="291" font-size="22" font-weight="bold">D · Nieznany mianownik</text>
+<rect x="481" y="312" width="165" height="80" rx="6" fill="white"/><rect x="656" y="312" width="165" height="80" rx="6" fill="white"/>
+<text x="496" y="341" font-size="18">M X: 5</text><text x="496" y="371" font-size="18">M całość: ?</text>
+<text x="671" y="341" font-size="18">V końcowa: 10</text><text x="671" y="371" font-size="18">M/V ≠ w</text>
+<text x="40" y="467" font-size="17">Umowne żetony i etykiety · nie rzeczywiste substancje ani narażenie.</text>
+</g>
+</svg>
