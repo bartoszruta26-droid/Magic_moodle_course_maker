@@ -1,0 +1,23 @@
+::E57_A1::Średnia trzech pól 1,7,1? {=3#Suma dziewięć podzielona przez trzy. ~7#7 jest wpisem środkowym, nie średnią. ~9#9 jest sumą.}
+
+::E57_A2::Czym jest nieobliczony koniec? {=Brakiem w przyjętej regule#Pełne sąsiedztwo nie jest określone. ~Zerem#Zero byłoby konkretną wartością. ~Maksimum#Brak nie wskazuje maksimum.}
+
+::E57_A3::Sąsiedztwo środka 3 i 4 ma wspólne indeksy? {=3 i 4#3 i 4 należą do obu trójek. ~2 i 5#2 i 5 należą do różnych trójek. ~Nie ma wspólnych#Sąsiedztwa nakładają się.}
+
+::E57_B1::Dla 0,0,6 średnia? {=2#6 podzielone przez trzy. ~6#6 to suma. ~0#Nie wszystkie pola są zerowe.}
+
+::E57_B2::Więcej wartości pośrednich w pochodnej dowodzi większej ilości oryginalnych informacji? {=Nie#Pochodne wynikają z oryginału. ~Tak#Nowe liczby nie są nowymi odczytami. ~Tylko przy parzystej sumie#Parzystość nie rozstrzyga.}
+
+::E57_B3::Czy suma źródła i pochodnej musi być równa przy braku końców? {=Nie#Zakres i krotności pól różnią się. ~Tak#Nie ma takiej gwarancji. ~Tylko przy dodatnich liczbach#Dodatniość nie zapewnia równości.}
+
+::E57_C1::Czy dwa różne źródła mogą dać tę samą pochodną? {=Tak#0,6,0 i 2,2,2 mają tę samą lokalną średnią. ~Nie#Przykład daje kontrdowód. ~Tylko przy zerach#Średnia może być dodatnia.}
+
+::E57_C2::Czy równość sum dowodzi tego samego rozkładu? {=Nie#Suma nie zachowuje lokalizacji. ~Tak#Możliwe są różne profile. ~Tylko dla 12#Wartość 12 nic nie zmienia.}
+
+::E57_D1::Sąsiedztwo 2,?,6. Co obliczyć bez z? {=Średnia nieokreślona#Potrzeba wszystkich liczb. ~8/3#8/3 podstawiło zero. ~4#4 pominęło nieznane pole.}
+
+::E57_D2::Jeśli m\=(z+18)/3\=8 bez zaokrąglenia, z? {=6#3 razy 8 minus 18 daje 6. ~24#24 to suma. ~8#8 jest średnią.}
+
+::E57_E1::Pochodna pola 2 używa niewidocznego pola 1? {=Tak#Indeksy to 1,2,3. ~Nie#Sąsiad należy do trójki. ~Tylko gdy 1\=0#Wartość nie zmienia zakresu.}
+
+::E57_E2::Co podpisać przy pochodnej? {=Regułę, wersję, zakres i braki#Potrzebne jest powiązanie ze źródłem. ~Tylko wartość#Sama liczba nie określa znaczenia. ~Tylko liczbę pól#Liczba pól nie definiuje pochodności.}
