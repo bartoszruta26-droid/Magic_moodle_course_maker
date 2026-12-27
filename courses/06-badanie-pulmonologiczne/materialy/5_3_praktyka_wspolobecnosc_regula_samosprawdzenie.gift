@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::PULM_05_03_FORM_WSPOLOBECNOSC_01::Co dokumentuje fotografia A i B w rundzie zero? {
+=Obecność obu w odnotowanej rundzie#Fotografia jest zapisem stanu a nie regułą.
+~Trwanie obu przez każdą przyszłą rundę#Przyszłe stany zależą od regulaminu.
+~Wyłączne pole A#Nie ma informacji o pierwszeństwie.
+}
+
+::PULM_05_03_FORM_WSPOLOBECNOSC_02::Reguła dopuszcza jedno pole W z pierwszeństwem B. Co widnieje na nim po zatwierdzeniu? {
+=B#W modelu zajmuje je B.
+~A oraz B#Jedno pole przyjmuje jeden znak.
+~Brak obu#Reguła przydziela je B.
+}
+
+::PULM_05_03_FORM_WSPOLOBECNOSC_03::Czy puste pole Y na planie oznacza dostępność dla A? {
+=Nie bez jawnego przydziału#Plan nie rozstrzyga uprawnień.
+~Tak zawsze#Pusta przestrzeń może pozostać niedostępna.
+~Tak jeśli kolor jest inny#Kolor nie nadaje uprawnień.
+}
+
+::PULM_05_03_FORM_WSPOLOBECNOSC_04::R1 kończy się w rundzie osiem. Co wiemy o rundzie dziewięć? {
+=Brak rozstrzygnięcia bez kolejnej reguły#Następny okres nie został opisany.
+~Oba typy znikają#Nieznane nie oznacza zniknięcia.
+~R1 obowiązuje automatycznie#Koniec obowiązywania nie ustanawia kontynuacji.
+}
+
+::PULM_05_03_FORM_WSPOLOBECNOSC_05::A2 jest tylko projektem. Co oznacza? {
+=Możliwy scenariusz bez zatwierdzenia#Status dokumentu ogranicza wniosek.
+~Własność każdej rundy#Projekt nie obowiązuje automatycznie.
+~Fakt historyczny#Projekt nie jest zapisem stanu.
+}
+
+::PULM_05_03_FORM_WSPOLOBECNOSC_06::A w rundzie pierwszej i B w drugiej. Czy są współobecne w jednej rundzie? {
+=Nie w opisanych rundach#Czas odnotowania jest odrębny.
+~Tak ponieważ należą do katalogu#Katalog nie zapewnia jednoczesności.
+~Tak zawsze ponieważ jest jedna plansza#Jedna plansza nie oznacza jednoczesności.
+}
+
+::PULM_05_03_FORM_WSPOLOBECNOSC_07::Dwa osobne pola są zarezerwowane przez cały okres. Co uzasadnia zachowanie AB? {
+=Jawne niezmienne przydziały#Warunek dotyczy reguły.
+~Sama liczba pól#Dwa pola mogą mieć inny przydział.
+~Rozmiar napisu#Wygląd nie określa zasad.
+}
+
+::PULM_05_03_FORM_WSPOLOBECNOSC_08::W H brak następnego zatwierdzenia Y. Jak zapisać B? {
+=Nieznane od następnej rundy#Dokument nie rozstrzyga.
+~Na pewno usunięte#Brak dokumentu nie dowodzi usunięcia.
+~Na pewno obecne#Nie znamy dalszego przydziału.
+}
+
+::PULM_05_03_FORM_WSPOLOBECNOSC_09::Zmiana numeru rundy bez zmiany przydziału oznacza co? {
+=Nie zmienia stanu kart w F#F zachowuje przydziały.
+~Usuwa B#Nie ma takiej reguły.
+~Tworzy nowe pole#Numer nie tworzy przestrzeni.
+}
+
+::PULM_05_03_FORM_WSPOLOBECNOSC_10::Co rozróżnia katalog od planszy? {
+=Spis uprawnień od aktualnego ułożenia#W tym ćwiczeniu mają różny zakres.
+~Kolor od rozmiaru#Nie o wygląd chodzi.
+~Dwa dokumenty są zawsze równoważne#Oba dokumenty mogą mówić co innego.
+}
+
+::PULM_05_03_FORM_WSPOLOBECNOSC_11::Co pozwala skorygować zawsze w reklamie wystawy? {
+=Podanie zakresu czasu i warunku obowiązywania#Zakres ogranicza twierdzenie.
+~Usunięcie daty#Usunięcie daty pogarsza precyzję.
+~Dodanie kolejnych zdjęć tej samej rundy#Powtórne zdjęcie nie wyznacza reguły.
+}
+
+::PULM_05_03_FORM_WSPOLOBECNOSC_12::Czy wynik gry dowodzi procesu ekologicznego lub medycznego? {
+=Nie jest jedynie wnioskiem z fikcyjnego regulaminu#Model nie reprezentuje rzeczywistych procesów.
+~Tak bez dodatkowych założeń#To nieuzasadnione przeniesienie.
+~Tak jeśli narysowano dwa pola#Rysunek nie jest dowodem klinicznym.
+}
