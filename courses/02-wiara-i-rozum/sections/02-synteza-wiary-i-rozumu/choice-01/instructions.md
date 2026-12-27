@@ -85,6 +85,48 @@ Po przeczytaniu źródła odpowiedz ponownie na pierwotne pytanie Choice, **bez 
 
 Jeżeli w przykładowym modelu 12 odpowiedzi ma potwierdzenie odczytania całego wskazanego fragmentu, a 8 spośród nich zawiera zmianę pierwszego pytania, odsetek zmian wynosi 8/12 ≈ 66,7%. Nie wiemy, co wybrali inni uczestnicy ani czy zmieniły się poglądy. To wskaźnik odpowiedzi na zadanie metodyczne. W grupie kursowej nie ma obowiązku ujawniać prywatnych przekonań. Głosowanie pozostaje formacyjne, a trzy pytania istniejącego H5P pozostają bez zmian.
 
+## Czwarta runda: porównanie odpowiedzi bez śledzenia przekonań
+
+Cel: rozróżnić zmianę rozkładu odpowiedzi w grupie od zmiany decyzji pojedynczego uczestnika. W ramach ćwiczenia nie zbieramy danych osobowych ani rzeczywistych deklaracji wiary. Prowadzący wykorzystuje wyłącznie poniższe fikcyjne zestawienia. Rozwiązanie wymaga opisania, czego nie można wywnioskować, a nie odgadnięcia motywacji odpowiadających.
+
+### Warsztat 1. Dwie rundy z tym samym rozkładem lub innym rozkładem
+
+| Opcja | Runda 1 (n = 20) | Runda 2 (n = 20) |
+|---|---:|---:|
+| A – pojęcie | 8 | 10 |
+| B – źródło | 5 | 4 |
+| C – wniosek | 4 | 4 |
+| D – analogia | 2 | 1 |
+| E – potrzebuję doprecyzowania | 1 | 1 |
+| Suma | 20 | 20 |
+
+Krok pierwszy: sprawdź sumy i oblicz odsetek A w obu rundach (40% i 50%). Różnica wynosi 10 punktów procentowych, nie 10% względnie; względny wzrost wynosi 25% względem pierwotnego odsetka. Krok drugi: zapisz neutralny komunikat „w drugiej rundzie odnotowano więcej wskazań A”. Nie zamieniaj go na „dokładnie dwie osoby zmieniły zdanie”. Nawet przy założeniu tych samych dwudziestu fikcyjnych uczestników liczba przejść między kategoriami może przekraczać dwa. Przykładowo w odrębnym modelu z identycznym rozkładem dwie osoby mogą wymienić wybory A i B, choć sumy pozostają niezmienione. Krok trzeci: zaproponuj następne ćwiczenie o wieloznaczności, bez klasyfikowania osób według światopoglądu.
+
+### Warsztat 2. Próba redakcyjna komunikatów
+
+| Karta | Komunikat wymagający korekty | Proponowana poprawka |
+|---|---|---|
+| R1 | Wszyscy dwudziestu uczestnicy zmienili zdanie. | Znamy rozkłady odpowiedzi, nie indywidualne przejścia. |
+| R2 | Wzrost A o 10% oznacza skuteczność kursu. | Wzrost o 10 punktów procentowych opisuje wybór, nie efekt przyczynowy. |
+| R3 | Stały wynik C oznacza brak refleksji. | Liczba wskazań C nie opisuje refleksji poszczególnych osób. |
+| R4 | Wybierający E nie rozumieją Tomasza. | E sygnalizuje potrzebę dalszego objaśnienia, bez diagnozy kompetencji. |
+| R5 | Publiczne wyniki są zawsze anonimowe dla wszystkich. | Widoczność dla uczestników i dostęp prowadzących zależą od ról i ustawień. |
+| R6 | Druga runda dowodzi prawdziwości wybranej tezy o stworzeniu. | Głosowanie porządkuje pytania metodologiczne, nie zastępuje argumentacji. |
+
+**Kryterium wykonania:** poprawnie obliczone oba odsetki, różnica w punktach procentowych, jeden przykład nieidentyfikowalności indywidualnych zmian i sześć neutralnych komunikatów. Ćwiczenie można zrealizować ustnie lub na kartce, bez przekazywania osobistych odpowiedzi do systemu.
+
+```mermaid
+flowchart TD
+  A[Fikcyjne rozkłady dwóch rund] --> B[Sprawdź sumy i mianowniki]
+  B --> C[Porównaj udziały odpowiedzi]
+  C --> D[Wskaż granice wnioskowania]
+  D --> E[Zaplanuj objaśnienie pojęć]
+```
+
+Alternatywa tekstowa: najpierw sprawdź kompletność i mianownik, potem odsetki, następnie zapisz ograniczenia porównania, na końcu wybierz temat kolejnego warsztatu.
+
+**Kontrola przed wdrożeniem.** [Dokumentacja Moodle 5.3, Choice activity](https://docs.moodle.org/503/en/Choice_activity) [6] wyjaśnia, że prowadzący ma dostęp do wyników, a widoczność dla studentów można regulować. Porównaj szczególnie opis widoku nauczyciela. W rzeczywistej konfiguracji należy sprawdzić role na fikcyjnych kontach i zasady retencji; nie obiecujemy anonimowości. Nie zmieniano ustawień platformy. W ramach obecnej aktywności pozostają niezmienione pięć opcji i istniejące animowane H5P, a warsztaty są materiałem niezależnym od konfiguracji.
+
 ## Uwagi wdrożeniowe
 
 Treść jest przygotowana jako jedna aktywność Choice z pięcioma opcjami. Przy rzeczywistej konfiguracji nie publikować nazw osób przy odpowiedziach, nie obiecywać pełnej anonimowości wobec prowadzących; sposób dostępu do wyników zależy od ustawień i ról Moodle [3]. Omówienie udostępnić po oddaniu odpowiedzi. Test importu i konfiguracja nie zostały wykonane.
@@ -93,9 +135,11 @@ Treść jest przygotowana jako jedna aktywność Choice z pięcioma opcjami. Prz
 
 1. Tomasz z Akwinu. *Summa theologiae*, I, q. 1, a. 1, 8. [Tekst źródłowy w przekładzie angielskim](https://www.newadvent.org/summa/1001.htm).
 2. Jan Paweł II. Encyklika *Fides et ratio*, 1998, nr 43–44. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
-3. MoodleDocs. Choice activity, dokumentacja 5.0.3. [Opis aktywności](https://docs.moodle.org/503/en/mod/choice/view).
+3. MoodleDocs. Choice activity, dokumentacja 5.3. [Opis aktywności](https://docs.moodle.org/503/en/mod/choice/view).
 
 4. Tomasz z Akwinu. [Summa theologiae I, q. 46 a. 2](https://www.newadvent.org/summa/1046.htm), EN, dostęp 26.12.2026.
 5. Tomasz z Akwinu. [Summa theologiae I, qq. 44–49](https://www.corpusthomisticum.org/sth1044.html), LA, dostęp 26.12.2026.
+
+6. MoodleDocs. [Choice activity](https://docs.moodle.org/503/en/Choice_activity), EN, dokumentacja 5.3, dostęp 27.12.2026. Odsyłacz do dokumentacji, nie kopia materiału.
 
 Status: treść do recenzji i wdrożenia; bez deklaracji istniejącej konfiguracji ani importu Moodle.
