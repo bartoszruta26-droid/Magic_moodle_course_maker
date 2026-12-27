@@ -89,6 +89,37 @@ flowchart TD
 
 Opis: nadzór opiera się na aktualnych danych i potrzebach, a nie na samym rozpoznaniu genetycznym.
 
+## 8. Pracownia D – zakres raportu i jego aktualność
+
+Zespół dydaktyczny otrzymuje trzy przygotowane przez prowadzącego dokumenty bez rzeczywistych danych osobowych. Dokument A jest fikcyjnym opisem ujemnego wyniku panelu. Dokument B zawiera niejednoznaczny wynik w zakresie innego panelu, a dokument C przedstawia dwie wersje raportu z różnymi datami. Zadaniem jest zidentyfikowanie zakresu wniosku, a nie odgadnięcie rozpoznania. [MedlinePlus Genetics – interpretacja wyników](https://medlineplus.gov/genetics/understanding/testing/interpretingresults/) [11] wskazuje, że ujemny wynik nie zawsze wyklucza zmianę genetyczną związaną z chorobą, a przy wyniku niejednoznacznym może brakować danych dla rozstrzygnięcia.
+
+### Stacja D1. Trzy osobne pytania
+
+| Pytanie | Dane do odczytu | Czego nie wolno dopowiadać |
+|---|---|---|
+| Co sprawdzono? | Zakres metody i wskazane ograniczenia | Że przebadano cały genom |
+| Co stwierdzono? | Wniosek autorów raportu i jego wersja | Że dowolna wykryta zmiana jest przyczyną objawów |
+| Co wynik oznacza dla opieki? | Ustalenie właściwego zespołu w kontekście fenotypu | Że wynik sam nakazuje określoną terapię |
+
+Uczestnik podkreśla elementy w trzech kolorach lub trzema symbolami, tak aby rozróżnienie nie zależało wyłącznie od barwy. Jeżeli kluczowego pola nie ma, wpisuje „nie podano”. Porównuje modelowy opis z tabelą, nie korzysta z komercyjnych kalkulatorów ryzyka i nie ocenia rzeczywistych sekwencji.
+
+### Stacja D2. Sześć kart decyzji dokumentacyjnych
+
+| Karta | Dane modelowe | Wniosek i uzasadnienie |
+|---|---|---|
+| EG1 | W opisie panelu brakuje informacji o klasie badanych zmian. | Zachować opis zakresu jako niepełny; ujemny wynik nie rozstrzyga o metodach niewskazanych w raporcie. |
+| EG2 | Zapisano VUS, a osobno udokumentowano problemy hormonalne. | Zachować oba fakty; ocena funkcji hormonalnej opiera się na danych klinicznych, nie na VUS jako samodzielnym dowodzie. |
+| EG3 | W nowszym raporcie podano zmienioną klasyfikację i datę. | Odnotować źródło oraz wersję i skierować do uprawnionego zespołu w celu oceny znaczenia. Nie zmieniać planu samodzielnie. |
+| EG4 | Ujemny wynik rodzinny dotyczy jednej wymienionej zmiany. | Nie opisywać go jako wyniku wszystkich możliwych badań. |
+| EG5 | W materiale edukacyjnym pojawił się rzeczywisty numer dokumentu genetycznego. | Nie publikować; zastąpić ćwiczenie bezpieczną fikcyjną kartą. |
+| EG6 | W jednym raporcie opisano ryzyko, lecz brak aktualnej oceny narządu. | Rozdzielić informację genetyczną i funkcjonalną; nie uznać samego ryzyka za chorobę. |
+
+### Stacja D3. Audyt wersji
+
+W 24 umownych raportach 18 zawiera datę, 15 zakres metody, a 12 obie rubryki. Obie: 12/24 = 50%. Co najmniej jedna: 18 + 15 − 12 = 21/24 = 87,5%. Trzy nie mają żadnej. Wskaźniki odnoszą się do dokumentów, nie osób, nie mówią o częstości zespołów ani o trafności diagnostycznej.
+
+[H5P: mapa raportu](h5p/09_10_mapa_raportu_genetycznego.h5p) łączy klikalne pola, krótką animację i trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela D1 oraz EG1–EG6. Wynik ćwiczenia nie upoważnia do poradnictwa genetycznego. Ocena dodatkowa: dwa punkty za każdą kartę, cztery za obliczenia oraz nazwanie ograniczenia. Renderowanie i import Moodle pozostają nieprzetestowane.
+
 ## Zaliczenie
 
 Uczestnik oddaje kartę nadzoru, dwa rachunki, opis sześciu scenariuszy i plan przekazania do opieki dorosłych. Kryteria (każde 0–4): rozróżnienie genotypu i fenotypu, jakość danych, bezpieczeństwo, komunikacja i ciągłość opieki. Próg 16/20, obowiązkowo rozpoznanie alarmu E i brak samodzielnego zmieniania terapii.
@@ -105,5 +136,7 @@ Uczestnik oddaje kartę nadzoru, dwa rachunki, opis sześciu scenariuszy i plan 
 8. AACE Consensus Statement on Management of Multiple Endocrine Neoplasia Type 1. 2025. https://pubmed.ncbi.nlm.nih.gov/40232217/
 9. American Thyroid Association. Revised guidelines for management of medullary thyroid carcinoma. 2015. https://pubmed.ncbi.nlm.nih.gov/25810047/
 10. Richards S, et al. Standards and guidelines for interpretation of sequence variants: ACMG/AMP joint consensus recommendation. Genet Med. 2015. https://pubmed.ncbi.nlm.nih.gov/25741868/
+
+11. National Library of Medicine. [MedlinePlus Genetics: What do the results of genetic tests mean?](https://medlineplus.gov/genetics/understanding/testing/interpretingresults/) EN; odsyłacz, odczyt 27.12.2026.
 
 **Status:** materiał do niezależnej recenzji endokrynologicznej i genetycznej oraz testu importu Moodle.
