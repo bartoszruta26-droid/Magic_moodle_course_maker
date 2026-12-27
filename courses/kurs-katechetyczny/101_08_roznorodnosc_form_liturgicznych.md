@@ -116,6 +116,39 @@ Prowadzący daje fikcyjne metryki trzech materiałów: tekst kanonu, wypowiedź 
 
 W 16 modelowych kartach 11 wskazuje rodzaj źródła, 12 datę, 8 obydwie rubryki. Obie: 50%; co najmniej jedna: 15/16 = 93,75%; jedna nie ma żadnej. Nie jest to ocena wartości tradycji, prawowitości celebracji ani wiary uczestników. Po dwa punkty za każdą kartę, cztery za rachunek i wyjaśnienie ograniczenia. Dotychczasowy H5P pozostaje bez zmian; dodatkowe karty rozszerzają tekstową alternatywę i nie nadają kompetencji liturgicznych. Recenzja teologiczna i kanonistyczna pozostaje otwarta.
 
+## 8. Pracownia E — liturgia, nabożeństwa i zwyczaje religijne
+
+Różnorodność życia religijnego obejmuje nie tylko prawnie uznane obrządki, ale również różne formy modlitwy i pobożności. Nie należy jednak utożsamiać wszystkich przejawów pobożności z liturgią sakramentalną. [KKK 1674–1676][9] przedstawia znaczenie praktyk pobożnościowych w życiu wiernych i potrzebę właściwego rozeznania duszpasterskiego. [Sacrosanctum Concilium 13 oraz Dyrektorium o pobożności ludowej i liturgii][10] wskazują na relację tych praktyk do liturgii: powinny pozostawać z nią w harmonii, a nie zastępować ją. Różnorodność lokalnej pobożności może mieć wartość duchową i kulturową; nie oznacza samoczynnego powstania nowego obrządku, nowej normy kanonicznej ani kompetencji do zmiany ksiąg. W kursie nie organizujemy nabożeństw ani nie odgrywamy sakramentów. Analizujemy funkcję opisu i odpowiednie źródła.
+
+### Stacja E1. Różne formy uczestnictwa
+
+Prowadzący przekazuje trzy fikcyjne opisy. Pierwszy dotyczy liturgii w prawnie uznanej tradycji, drugi opisuje lokalną pielgrzymkę, trzeci przedstawia indywidualną praktykę modlitewną opisaną w prywatnym notatniku. Uczestnik ustala, do jakiej kategorii odnosi się każda karta, nie oceniając stanu sumienia ani osobistej wiary. Nie przypisuje niezweryfikowanej pielgrzymce statusu zatwierdzonego nabożeństwa, nie rozstrzyga też norm dotyczących konkretnej celebracji.
+
+| Pole | Modelowe pytanie |
+|---|---|
+| Rodzaj praktyki | Czy dokument opisuje liturgię, nabożeństwo, czy prywatną formę? |
+| Lokalny kontekst | Czy wskazano pochodzenie i właściwy zakres informacji? |
+| Relacja do liturgii | Co wynika z odpowiedniego nauczania? |
+| Status | Co można potwierdzić, a co wymaga właściwego źródła? |
+
+### Stacja E2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| RL19 | Lokalny zwyczaj określono jako odrębny obrządek. | Odróżnić praktykę pobożnościową od tradycji i statusu obrządku. |
+| RL20 | W przewodniku nazwano każde nabożeństwo sakramentem. | Skorygować kategorię według właściwego źródła. |
+| RL21 | Dwie wspólnoty różnią się zwyczajem, a autor przypisuje jednej niższą godność. | Nie utożsamiać różnic kulturowych z wartością osób. |
+| RL22 | Prywatny notatnik przedstawiono jako powszechnie obowiązującą księgę. | Rozdzielić świadectwo osobiste od oficjalnego statusu. |
+| RL23 | Uczestnik nie zna konkretnego nabożeństwa i obawia się oceny. | Zapewnić możliwość analizy źródła bez oceniania osobistej religijności. |
+| RL24 | Osoba proponuje odtworzenie sakramentu jako zadanie grupowe. | Zastąpić je analizą dokumentu i zachować granice kompetencji. |
+
+### Stacja E3. Rzetelny przewodnik
+
+Przygotuj trzy zdania o fikcyjnej praktyce: jej rodzaj, zakres źródła i ograniczenie wniosku. Uwzględnij fakt, że kulturowe bogactwo pobożności samo nie rozstrzyga formalnego statusu. Nie gwarantuj skutków duchowych ani prawnych, nie przypisuj osobom uprawnień i nie wymagaj deklaracji wiary. Po dwa punkty za każdą kartę, cztery za uzasadnienie różnic. Zachowano wcześniejszy H5P; tekstowe stacje rozszerzają ćwiczenie bez konieczności odtwarzania obrzędów.
+
+[9]: https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_four/article_1/other_liturgical_celebrations.index.html
+[10]: https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html
+
 ## Źródła
 
 1. KKK. [Liturgical Diversity and the Unity of the Mystery](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2.html), 1200–1209, EN.
@@ -128,5 +161,8 @@ W 16 modelowych kartach 11 wskazuje rodzaj źródła, 12 datę, 8 obydwie rubryk
 
 7. Jan Paweł II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), kan. 27–28, LA.
 8. Leon XIV. [Audiencja generalna: Orientalium Ecclesiarum](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), 16.12.2026, PL; katecheza, nie zmiana kodeksu.
+
+9. Katechizm Kościoła Katolickiego. [Other Liturgical Celebrations, 1674–1676](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_four/article_1/other_liturgical_celebrations.index.html), EN.
+10. Kongregacja Kultu Bożego i Dyscypliny Sakramentów. [Directory on Popular Piety and the Liturgy](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html), EN.
 
 Źródła odczytano 27.12.2026; odsyłacze bez reprodukcji materiałów źródłowych.
