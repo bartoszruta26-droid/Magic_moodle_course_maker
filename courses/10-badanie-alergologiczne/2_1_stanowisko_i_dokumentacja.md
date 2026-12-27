@@ -80,11 +80,48 @@ Opis alternatywny: jeśli występuje realne zagrożenie, zapewniamy natychmiasto
 
 Ocena: po 0–2 punkty za rozpoznanie zakresu, poprawne wskazanie źródła, chronologię, ochronę danych i właściwy priorytet bezpieczeństwa. Proponowany próg 8/10 jest dydaktyczny. Błędy dotyczące działania na prawdziwej osobie, eksperymentu ekspozycyjnego albo odroczenia pomocy wymagają ponownego omówienia niezależnie od punktacji. Zaliczenie nie nadaje uprawnień klinicznych.
 
+
+## 6. Pracownia C — rejestr reakcji i przekazanie zrozumiałej informacji
+
+[NICE CG183](https://www.nice.org.uk/guidance/CG183/documents/drug-allergy-full-guideline2#page=96) [5] rozróżnia status alergii na lek od innych działań niepożądanych i opisuje potrzebę zapisania podejrzewanej reakcji w uporządkowany sposób. Są to osobne elementy informacji; nie zmieniamy klasyfikacji reakcji w prawdziwym systemie na podstawie pojedynczego objawu albo osoby podającej niespójny opis. Właściwy personel sprawdza status w kontekście decyzji o lekach. W ćwiczeniu nie wystawiamy dokumentów recept, nie zalecamy zamienników, nie usuwamy ostrzeżeń ani nie wprowadzamy alergenu.
+
+### Stacja C1. Identyczność dokumentu i znaczenie pola
+
+W fikcyjnej karcie zapisano „preparat X, nazwa handlowa nieustalona, objaw zgłoszony następnego dnia”. W karcie drugiej inny autor napisał „działanie niepożądane” bez opisu. W karcie trzeciej znajduje się informacja o wcześniejszym ostrzeżeniu, lecz bez podanej przyczyny. Nie możemy uznać, że wszystkie trzy informacje dotyczą tego samego leku lub mechanizmu. W ćwiczeniu oznacz źródło dokumentu, opis zgłoszonej reakcji, chronologię, kontekst zastosowania, identyfikację produktu i jawne luki. Nie wpisuj nazwy substancji na podstawie podobnego brzmienia nazwy.
+
+| Pole | Modelowy zapis | Co należy zachować |
+|---|---|---|
+| Produkt | Nazwa nieustalona | Brak danych, nie zgadywać nazwy. |
+| Zgłoszenie | Opis objawu w relacji osoby | Źródło i czas. |
+| Klasyfikacja | Wpis innego autora „działanie niepożądane” | Nie zamieniać automatycznie na rozpoznaną alergię. |
+| Ostrzeżenie | Istniejący wpis, brak uzasadnienia | Nie usuwać; przekazać potrzebę właściwej weryfikacji. |
+| Dalsza informacja | Brak potwierdzonego planu | Jawna luka; nie doradzać ponownej ekspozycji. |
+
+Przygotuj trzyzdaniową notatkę, która umożliwia prześledzenie źródeł. Jeśli odbiorca nie potrafi wskazać, z której karty pochodzi dany fragment, popraw zapis. Nie ma możliwości przeprowadzenia próby z fikcyjną substancją ani rzeczywistego kontaktu z pacjentem.
+
+### Stacja C2. Komunikat dostępny i teach-back
+
+[AHRQ TeamSTEPPS: Teach-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html) [6] opisuje sprawdzanie, czy informacja została objaśniona jasno, przez poproszenie odbiorcy o własne jej streszczenie. To kontrola komunikatu, nie ocena sprawności intelektualnej osoby. Przygotuj krótką wersję modelowego komunikatu: „W zapisie pozostaje wcześniejsze ostrzeżenie. Nie ustalono dokładnej nazwy preparatu. Potrzebna jest weryfikacja przez właściwy zespół”. Druga osoba odtwarza sens, nie recytuje słów. Jeśli odbiorca sądzi, że ostrzeżenie usunięto, skoryguj objaśnienie i ponownie sprawdź zrozumienie. Nie wymagamy deklaracji własnej alergii.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| AD7 | Z relacji o niepożądanym działaniu wynika automatycznie potwierdzona alergia. | Oddzielić pola i pozostawić weryfikację właściwemu personelowi. |
+| AD8 | Nieczytelny zapis nazwy preparatu uzupełniono z domysłu. | Zachować brak. |
+| AD9 | Ostrzeżenie wycofano, ponieważ pacjent nie pamiętał reakcji. | Nie usuwać samodzielnie wpisu. |
+| AD10 | Odbiorca sądzi, że otrzymał zgodę na ponowne użycie produktu. | Skorygować komunikat; brak takiej zgody. |
+| AD11 | Informacja w formacie niedostępnym dla odbiorcy. | Uzgodnić dostępny sposób przekazu z właściwym zespołem. |
+| AD12 | W modelu pojawia się nagłe zagrożenie oddychania. | W realnym przypadku niezwłoczna pomoc, bez oczekiwania na dokument. |
+
+Przyznaj po jednym punkcie za rozpoznanie błędu i uzasadnienie granicy działania. Zachowany pakiet H5P utrwala ogólne pola dokumentacji. Nowy warsztat dotyczy przekazywania informacji; nie jest kwalifikacją do badania ani terapii.
+
 ## Źródła
 
 1. EAACI. [New Clinical Guidelines for the Diagnosis of Immediate-type Food Allergies](https://eaaci.org/news/new-clinical-guidelines-for-the-diagnosis-of-immediate-type-food-allergies-are-launched/), 2023, EN.
 2. NICE. [Drug allergy: diagnosis and management, CG183, dokumentacja reakcji](https://www.nice.org.uk/guidance/cg183/documents/drug-allergy-full-guideline2#page=34), EN.
 3. Cardona V, et al. [World Allergy Organization Anaphylaxis Guidance 2020](https://www.worldallergyorganizationjournal.org/article/S1939-4551%2820%2930375-6/fulltext). World Allergy Organ J. 2020;13:100472, EN.
 4. WAO. [Overview of allergic disease: Anaphylaxis, White Book on Allergy 2026](https://www.worldallergyorganizationjournal.org/article/S1939-4551%2826%2900171-7/fulltext), EN.
+
+5. NICE. [CG183, Documenting and sharing information with other healthcare professionals](https://www.nice.org.uk/guidance/CG183/documents/drug-allergy-full-guideline2#page=96), EN.
+6. AHRQ. [TeamSTEPPS: Teach-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html), EN.
 
 Źródła odczytano 27.12.2026. Odsyłacze bez reprodukcji grafik; autorskie ćwiczenie. Materiał w rozbudowie do 2500–3500 słów, niezależna recenzja kliniczna i test Moodle pozostają otwarte.
