@@ -1,5 +1,5 @@
 // Prawda i Natura — bank pytań otwartych, zestaw 01.
-// Dwanaście niezależnych scenariuszy do ręcznej oceny. Wszystkie osoby i sytuacje są fikcyjne.
+// Dwadzieścia niezależnych scenariuszy do ręcznej oceny. Wszystkie osoby i sytuacje są fikcyjne.
 // Każde pytanie ma pusty blok odpowiedzi zgodnie z formatem GIFT essay.
 // Rubryka i wskazówki w treści pytania są widoczne dla uczącego się. Komentarze nie są importowane.
 // Źródła odniesienia, sprawdzone 23.12.2026:
@@ -10,6 +10,11 @@
 // KKK 1929–1933: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.index.html
 // Jan Paweł II, Fides et ratio: https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 // MoodleDocs, GIFT format: https://docs.moodle.org/402/en/GIFT_format
+// Dodatkowe źródła sprawdzone 27.12.2026: KKK 2488–2492 https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html
+// KKK 1905–1909 https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html
+// KKK 1939–1942 https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html
+// KKK 2468–2469 https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.index.html
+// MoodleDocs GIFT: https://docs.moodle.org/400/en/qformat/gift
 
 ::PN-ESS-01 Sprzeczne świadectwa::[plain]W fikcyjnej bibliotece dwie osoby opisują ten sam incydent. Jedna widziała zamknięte drzwi o 17.00, druga weszła do sali o 17.15. Na podstawie tych wypowiedzi administrator chce oskarżyć pierwszą osobę o kłamstwo. Napisz 180–260 słów. Oddziel fakty od przypuszczeń, zaproponuj co najmniej dwa możliwe wyjaśnienia niemające charakteru oskarżenia, wskaż źródło pozwalające sprawdzić przebieg zdarzeń, a na koniec przygotuj krótkie neutralne sprostowanie do grupy. Kryteria (10 pkt) — rozdzielenie faktów i ocen 3, sensowne hipotezy 2, metoda weryfikacji 3, odpowiedzialna komunikacja 2. Nie zakładaj, że szczerość jednej osoby wyklucza prawdziwość obserwacji drugiej. {}
 // Dla prowadzącego — wzorzec obejmuje różne godziny, możliwe otwarcie drzwi między obserwacjami, kalendarz lub rejestr dostępu w granicach uprawnień, brak podstaw do przypisywania złej woli.
@@ -46,3 +51,27 @@
 
 ::PN-ESS-12 Projekt zasady wspólnotowej::[plain]Zespół fikcyjnego domu kultury tworzy pięć zasad organizowania spotkań dla osób o różnych poglądach. Napisz 220–320 słów projektu. Zawrzyj zasadę rzetelnego przekazywania informacji, poszanowania wolności, dostępności, ochrony prywatności i poprawiania błędów. Przy każdej dodaj jeden przykład zachowania, kryterium weryfikacji i sposób działania w przypadku naruszenia. Na końcu wyjaśnij różnicę pomiędzy projektowaną regułą organizacyjną a ogólną zasadą moralną. Kryteria (10 pkt) — pięć spójnych reguł 3, mierzalna praktyka 3, proporcjonalna reakcja 2, odróżnienie poziomów normy 2. {}
 // Wzorzec — konkretne reguły mogą być zmieniane przez właściwą organizację, podczas gdy uzasadnienie godności i prawdy nie jest jedynie dowolnym regulaminem.
+
+::PN-ESS-13 Prywatność i prawdomówność::[plain]W fikcyjnym centrum kultury prowadzący otrzymał informację o przyczynie nieobecności uczestnika, którą ten wskazał w zaufaniu. Inna osoba prosi o publiczne wyjaśnienie. W 200–280 słowach odróżnij prawdziwość odpowiedzi od zakresu uprawnionego ujawnienia informacji. Odnieś się do KKK 2488–2492. Przygotuj neutralną odpowiedź dla grupy i osobno wskaż, jak postąpić w realnym zagrożeniu bezpieczeństwa zgodnie z właściwą procedurą. Kryteria (10 pkt) — różnica prawdy i ujawnienia 3, źródło 2, neutralna odpowiedź 3, granice ochrony 2. {}
+// Wzorzec — zachować dyskrecję, nie zmyślać przyczyny, nie obiecywać bezwzględnej tajemnicy przy zagrożeniu.
+
+::PN-ESS-14 Zasada dobra wspólnego i miernik::[plain]Fikcyjna biblioteka ocenia jakość pracy wyłącznie na podstawie liczby wypożyczeń. W danym miesiącu liczba wzrosła, ale dostęp do materiałów dla osób potrzebujących większego druku się pogorszył. W 180–260 słowach odróżnij pojedynczy wskaźnik od dobra wspólnego, odwołując się do KKK 1905–1909. Zaproponuj dwa uzupełniające mierniki i wyjaśnij, jak uniknąć gromadzenia danych wrażliwych. Kryteria (10 pkt) — ograniczenie miernika 3, źródło 2, dwa mierniki 3, prywatność 2. {}
+// Wzorzec — np. liczba dostępnych formatów i anonimowa możliwość zgłoszenia bariery; wzrost jednego wskaźnika nie dowodzi poprawy wszystkich warunków.
+
+::PN-ESS-15 Wersje twierdzenia i sprostowanie::[plain]W fikcyjnej redakcji wydrukowany artykuł podał 48 uczestników zajęć, podczas gdy późniejszy zweryfikowany rejestr mówi o 42. Autor chce pozostawić dawną liczbę, bo poprawienie jej wyglądałoby jak przyznanie się do błędu. Napisz 180–260 słów. Opisz różnicę między błędem a działaniem z zamiarem wprowadzenia w błąd, podaj rachunek różnicy oraz przygotuj sprostowanie z datą i źródłem. Kryteria (10 pkt) — rozróżnienie 3, rachunek 1, sprostowanie 4, sposób ochrony godności autora 2. {}
+// Wzorzec — różnica 6, bez przesądzenia motywu dawnego zapisu; uczciwa aktualizacja ze źródłem i zachowaniem historii.
+
+::PN-ESS-16 Solidarność i sprawczość::[plain]Fikcyjny zespół planuje pomoc dla sąsiedzkiego klubu. Organizatorzy nie zapytali członków klubu o ich priorytety i zamierzają przekazać wyłącznie materiały, których sami nie potrzebują. W 200–280 słowach odnieś sytuację do KKK 1939–1942. Zaproponuj sposób uzgodnienia potrzeb oraz dwie formy współpracy, które nie odbierają odbiorcom możliwości odmowy. Wskaż jawny miernik realizacji. Kryteria (10 pkt) — źródło i znaczenie 3, uzgodnienie 3, formy współpracy 2, miernik i dobrowolność 2. {}
+// Wzorzec — pytanie o potrzeby zamiast domysłów, wybór i rezygnacja bez sankcji, uzgodniony rezultat; nie utożsamiać wartości osoby z ilością przekazanych rzeczy.
+
+::PN-ESS-17 Wniosek poza zakresem źródła::[plain]Fikcyjny artykuł opisuje wyniki ankiety w jednej grupie. W podsumowaniu autor mówi o poglądach wszystkich mieszkańców miasta, mimo że nie podał sposobu doboru osób. W 180–260 słowach wskaż, co wynika z opisu, czego nie ustalono i czym różni się założenie o reprezentatywności od danych. Przygotuj poprawione zdanie i dwa pytania do autora. Kryteria (10 pkt) — zakres źródła 3, niepewność 2, poprawiony wniosek 3, pytania 2. {}
+// Wzorzec — z ankiety jednej grupy nie wynika opinia całego miasta; pytania o dobór, liczbę, brak odpowiedzi i metodę.
+
+::PN-ESS-18 Nieprecyzyjny język i równa godność::[plain]W fikcyjnej informacji organizacyjnej kategorię potrzeb wsparcia zamieniono na ocenę charakteru osób. W 180–260 słowach porównaj opis konkretnej bariery i jej moralizującą interpretację. Odwołaj się do KKK 1700 oraz 1929–1933. Zredaguj komunikat zachowujący istotną informację i wskaż dwa sposoby jej sprawdzenia bez ujawniania prywatnych danych. Kryteria (10 pkt) — różnica opisu i oceny 3, źródło 2, nowy komunikat 3, prywatność 2. {}
+// Wzorzec — konkretna przeszkoda organizacyjna nie świadczy o wartości lub intencjach osoby; neutralny opis, dostępne pytanie o potrzeby.
+
+::PN-ESS-19 Zgodność słów i działań::[plain]W fikcyjnym regulaminie obiecano wszystkim możliwość wniesienia uwag, ale grupa nie zapewniła żadnego dostępnego kanału. W 200–280 słowach odnieś się do KKK 2468–2469, odróżnij treść deklaracji od weryfikowalnej realizacji, przygotuj plan działania z odbiorcą uwag, terminem odpowiedzi i sposobem kontroli. Kryteria (10 pkt) — źródło 2, rozpoznanie luki 3, plan 3, sprawdzenie 2. {}
+// Wzorzec — prawdomówność obejmuje czyny, a nie tylko deklarację; ustalić dostępny kontakt, odpowiedzialność i potwierdzanie odpowiedzi, bez wymogu ujawniania osobistych spraw.
+
+::PN-ESS-20 Różne poziomy argumentacji::[plain]W fikcyjnej dyskusji uczestnik przytacza fragment nauczania Kościoła, drugi powołuje się na własny projekt regulaminu, a moderator przedstawia oba twierdzenia jako identycznie obowiązujące. W 220–300 słowach zaprojektuj arkusz porównania źródeł. Rozdziel autora, rodzaj dokumentu, zakres twierdzenia, możliwą interpretację i własną propozycję. Wskaż, jak uczestnik może zgłosić zastrzeżenie bez konieczności deklarowania wiary. Kryteria (10 pkt) — pięć pól 4, odrębność statusów 3, bezpieczna dyskusja 3. {}
+// Wzorzec — źródło oficjalne oddzielić od projektu i komentarza; cytować z kontekstem, nie przypisywać prywatnym propozycjom rangi normy.
