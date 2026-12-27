@@ -126,6 +126,38 @@ Uczestnik odróżnia „appointment” (spotkanie lub umówiona wizyta) od potwi
 
 Prowadzący ocenia prawidłowość przekazu, negacji, czasu i statusu oraz poszanowanie prywatności. Po dwa punkty za każdą kartę, cztery za poprawne przeformułowanie dwóch komunikatów i dwa za przyznanie granicy umiejętności. Nie stawiamy progów uprawnień klinicznych ani kwalifikacji językowych na podstawie tego warsztatu. H5P pozostaje powiązany z czterema polami komunikacji; nowe dialogi można wykonać tekstowo, ustnie lub z czytnikiem.
 
+## 8. Pracownia F. Dostępny przekaz pisemny i ustny
+
+[Amerykańskie standardy CLAS][8] w obszarze komunikacji wymieniają kompetentną pomoc językową oraz czytelne materiały drukowane i cyfrowe. [NHS England – Accessible Information Standard, guidance][9] przedstawia przykłady rozpoznawania konkretnych potrzeb komunikacyjnych zamiast ograniczania się do ogólnej etykiety, np. „osoba niedosłysząca”. Oba źródła dotyczą własnych systemów ochrony zdrowia; w Polsce właściwe wymagania prawne i organizacyjne należy ustalić odrębnie. W ćwiczeniu uczymy się uzgodnić formę przekazu i zachować znaczenie komunikatu. Nie przypisujemy osobie narodowości, stanu zdrowia lub innych cech na podstawie jej języka.
+
+### Stacja F1. Data, miejsce i warunek
+
+Pracownia wykorzystuje neutralne karty organizacyjne bez danych pacjentów. W modelowej informacji „Friday, 8 May, at 10 a.m., if confirmed by the office” ważne są nie tylko dzień, miesiąc i godzina, ale również warunek potwierdzenia. Polski odpowiednik: „Piątek, 8 maja, o 10:00, jeśli biuro potwierdzi”. Nie wolno zastąpić warunkowej informacji stwierdzeniem, że termin jest na pewno zarezerwowany. Prowadzący dobiera rok, dla którego dzień tygodnia zgadza się z datą; w przykładzie jest to rok 2026. Przy niejasnym formacie daty, np. 05/08, nie odgadujemy dnia i miesiąca. W proszeniu o potwierdzenie podajemy pełną datę słownie, a po uzgodnieniu formę odpowiadającą potrzebom rozmówcy.
+
+| Angielski | Polski |
+|---|---|
+| Could you confirm the date in words? | Czy może Pan/Pani potwierdzić datę słownie? |
+| This time has not been confirmed. | Ta godzina nie została potwierdzona. |
+| Please tell me your preferred way to receive this information. | Proszę powiedzieć, w jaki sposób woli Pan/Pani otrzymać tę informację. |
+| We can use a written explanation if that is helpful. | Możemy skorzystać z wyjaśnienia na piśmie, jeśli będzie pomocne. |
+| The two versions do not match. I need to check. | Te dwie wersje się różnią. Muszę to sprawdzić. |
+| I will ask the responsible team to clarify. | Poproszę odpowiedzialny zespół o wyjaśnienie. |
+
+### Stacja F2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| JL19 | Data 05/08 ma nieznany format. | Ustalić dzień i miesiąc; nie zgadywać. |
+| JL20 | „If confirmed” pominięto w przekładzie. | Zachować warunek oraz status niepotwierdzony. |
+| JL21 | Formularz jest w języku preferowanym przez osobę, lecz ma nieczytelny układ. | Rozpoznać barierę formatu niezależnie od języka. |
+| JL22 | Informację dla tłumacza sformułowano bez określenia, czy dotyczy ustalonej czy planowanej czynności. | Wyjaśnić status zamiast przenosić niejednoznaczność. |
+| JL23 | Wersję pisemną wysłano na niezweryfikowany kanał. | Nie przekazywać danych; ustalić właściwy kanał zgodnie z zasadami ochrony informacji. |
+| JL24 | W modelu prośba o tłumaczenie dotyczy nagłego zagrożenia. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999; nie odraczać pomocy. |
+
+### Stacja F3. Samodzielna korekta przekładu
+
+Przygotuj dwie wersje każdej karty: krótką ustną i czytelną pisemną, z identycznym sensem. Drugi uczestnik wskazuje, czy zachowano datę, warunek i status. Następnie zamieniacie role, nadal używając tylko modelowych informacji. Po dwa punkty za sześć kart oraz cztery za zgodność znaczenia obu wersji. Nie ocenia się akcentu ani osobistych doświadczeń językowych. H5P pozostaje powiązany z warsztatem, a dialogi można wykonać z czytnikiem ekranu.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Rola świadomej zgody i informacji medycznej][1], PL.
@@ -145,5 +177,11 @@ Prowadzący ocenia prawidłowość przekazu, negacji, czasu i statusu oraz posza
 [1]: https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta
 [2]: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html
 [3]: https://www.england.nhs.uk/long-read/improvement-framework-community-language-translation-and-interpreting-services/
+
+8. U.S. HHS Office of Minority Health. [National CLAS Standards][8], EN.
+9. NHS England. [Accessible Information Standard – implementation guidance][9], EN.
+
+[8]: https://thinkculturalhealth.hhs.gov/clas/standards
+[9]: https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/
 
 Odczyt 27.12.2026. Źródła linkowane, bez reprodukcji. Docelowo 2500–3500 słów podrozdziału; dalsze pogłębienie, niezależna recenzja i pilotaż otwarte.
