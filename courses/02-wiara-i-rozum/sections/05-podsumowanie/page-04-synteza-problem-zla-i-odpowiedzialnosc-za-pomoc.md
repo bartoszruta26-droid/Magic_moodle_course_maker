@@ -224,3 +224,95 @@ Wersja bez ruchu: tekst kolejnych ekranów i tabela są dostępne powyżej; po i
 - Czechy, Vatican News, [Slova papežů — Kdo je můj bližní?](https://www.vaticannews.va/cs/papez/news/2026-10/podcast-slova-papezu-kdo-je-muj-blizni.html), CS, październik 2026; porównaj modelowe zdanie o pomocy z tematyką opisu audycji.
 
 Sprawdzono publiczne adresy i opisy 26.12.2026; nie odtwarzano materiałów ani nie potwierdzono licencji na reprodukcję. Linki są dobrowolnym uzupełnieniem tekstu, bez pobierania cudzych grafik, nagrań lub muzyki; dwie publikacje Vatican News nie są niezależnymi potwierdzeniami tezy metafizycznej. Nie wymyślamy odnośników z innych regionów. Wnioski filozoficzne i doktrynalne należy każdorazowo odnieść do rodzaju źródła, a przyszłe działania w realnych instytucjach do ich rzeczywistych kompetencji i zasad.
+
+## 10. 🔍 Pracownia filozoficzna: czy brak rozpoznanej racji uzasadnia wniosek o braku racji?
+
+Wcześniejsza część lekcji przedstawiała problem logiczny i dowodowy zła oraz różnicę między refleksją filozoficzną a odpowiedzialnością za pomoc. Rozszerzenie dotyczy węższego zagadnienia filozofii poznania, które pojawiło się w dyskusji Williama L. Rowe’a ze Stephenem Wykstrą. Zamiast ponownie rozpatrywać ważność całego argumentu, badamy jedno przejście: kiedy niewykrycie poszukiwanego elementu może przemawiać za jego nieistnieniem, a kiedy wskazuje przede wszystkim ograniczenia dostępu do informacji. Wszystkie zadania posługują się abstrakcyjnymi kartami fikcyjnego katalogu. Nie przedstawiamy przypadków rzeczywistego cierpienia, nie przypisujemy im ukrytych przyczyn, nie próbujemy nikogo pocieszać przez interpretację jego sytuacji i nie oczekujemy deklaracji religijnych.
+
+### 10.1. Dwie tezy i warunek poznawczy
+
+W artykule *The Problem of Evil and Some Varieties of Atheism* (1979) Rowe przedstawia argument dowodowy przeciwko klasycznemu teizmowi. Jednym z zadań uzasadnienia jest przejście od ludzkiej trudności w rozpoznaniu dostatecznej racji do oceny, czy taka racja rzeczywiście istnieje. Nie należy sprowadzać dyskusji do samego błędu formalnego. Rowe rozważa racjonalną moc przesłanek, a nie twierdzi, że każde niewykrycie właściwej informacji stanowi ścisły dowód jej nieistnienia.
+
+W odpowiedzi z 1984 r. Wykstra rozważa warunek racjonalnego dostępu poznawczego (CORNEA, *Condition of Reasonable Epistemic Access*). Zwraca uwagę na pytanie, czy przy odmiennym stanie rzeczy mielibyśmy uzasadnione oczekiwanie rozpoznania dostrzegalnej różnicy. Jeśli metoda lub dostęp nie pozwalają odróżnić dwóch stanów, brak dostrzeżonego elementu ma ograniczoną wartość dowodową przeciwko jego istnieniu. Powyższa charakterystyka jest autorską parafrazą argumentu, nie pełną definicją stanowiska Wykstry. Wyrażenie „teizm sceptyczny” odnosi się do rodziny stanowisk filozoficznych, które różnią się co do zakresu i uzasadnienia ograniczeń poznawczych. Nie jest nazwą dogmatu katolickiego.
+
+Przydatny jest model trzech twierdzeń, niezawierający jeszcze tezy o istnieniu Boga:
+
+- **N:** w dostępnych kartach nie znaleziono symbolu Q;
+- **W:** gdyby symbol Q istniał w zakresie rozpatrywanego katalogu, przy tej metodzie dostępu pojawiłby się rozpoznawalny ślad;
+- **B:** istnieją podstawy, aby uznać brak Q w tym zakresie;
+- **G:** pozostaje granica wniosku wynikająca z zakresu, dostępu i wiarygodności W.
+
+Sama N nie przesądza B. W może wyrażać warunek silny, gdy umowna reguła zapewnia całkowite pokrycie katalogu, albo słabsze oczekiwanie, gdy metoda pozwala jedynie zwiększyć szanse dostrzeżenia śladu. Przy silnym W i rzeczywiście potwierdzonej N można wyprowadzić właściwy wniosek w zamkniętym modelu. Przy słabszym W N może stanowić rację przemawiającą za B, lecz nie gwarantuje prawdziwości B. Gdy nie znamy W, nie mamy podstaw do automatycznego przypisania takiej mocy N.
+
+Ważna jest również symetria uczciwości: brak uzasadnienia dla B nie dowodzi istnienia Q. Krytyka przejścia od N do B nie jest automatycznie nowym dowodem na rzecz przeciwnej tezy. Dobrze sformułowana odpowiedź może pozostawić problem otwarty. To nie jest twierdzenie, że wszystkie wnioski o braku są nieracjonalne; w odpowiednim kontekście negatywna obserwacja może być bardzo istotną racją.
+
+### 10.2. Oficjalne nauczanie katolickie i granice analogii
+
+KKK 309–314 ujmuje pytanie o zło w perspektywie całego chrześcijańskiego wyznania wiary. KKK 311 rozróżnia dopuszczenie zła moralnego od jego sprawstwa, a KKK 312–314 przedstawia przekonanie o Bożej Opatrzności i granice ludzkiego poznania jej dróg. Nie stanowi to instrukcji rozpoznawania przyczyn konkretnych krzywd. W szczególności nie należy na podstawie tych tekstów deklarować, że ustalono ukryty pożytek określonego zdarzenia. W debacie filozoficznej odrębnie analizuje się przesłanki Rowe’a i odpowiedź Wykstry, a odrębnie wyjaśnia treść oficjalnego nauczania katolickiego. Te dwa rodzaje wypowiedzi mogą pozostawać w dialogu, lecz nie są wymienne.
+
+Nie przenosimy również ograniczeń poznania przypisywanych człowiekowi w odniesieniu do Opatrzności na wszystkie obszary ludzkiego rozumowania. Uznanie, że nie wiemy wszystkiego, nie uchyla potrzeby badania dostępnej dokumentacji, korygowania błędów ani odpowiedzialności za działania w granicach kompetencji. Nasze przykłady pokazują wyłącznie warunki dostrzegalności symbolu Q; nie są analogią mechanizmu dopuszczania zła. W szczególności żadna karta nie zawiera opisu rzeczywistego krzywdzącego zdarzenia.
+
+### 10.3. Rozwiązany przykład: katalog trzech szuflad
+
+Wymyślony katalog ma trzy oddzielne skrzynki A, B i C. Poszukujemy symbolu Q. W wariancie P reguła mówi, że wszystkie karty są widoczne od strony, na której symbol Q byłby zawsze wyraźnie zapisany. Odczyt wszystkich trzech skrzynek daje brak symbolu Q. W wariancie R istnieją także zakryte karty C, których oznaczeń nie udostępniono. Dostępne karty ponownie nie zawierają Q. Trzeci wariant U przewiduje, że inwentarz obejmuje jedynie wybrane karty, ale nie wiadomo, według jakiej zasady.
+
+| Wariant | N | W | Wniosek |
+|---|---|---|---|
+| P | Nie ma Q na żadnej dostępnej karcie | Jawna reguła pełnego dostępu i oznakowania | Przy danych założeniach w katalogu nie ma Q |
+| R | Nie ma Q na dostępnych kartach | Część kart nie jest dostępna | Nie wiemy, czy Q występuje w całym katalogu |
+| U | Nie znaleziono Q w inwentarzu | Nie znamy zasad pokrycia | Wniosek ograniczony do inwentarza |
+
+W P i R treść negatywnego wyniku jest podobna, ale różni się epistemiczny związek między istnieniem Q a możliwością jego dostrzeżenia. W R brak Q w odkrytej części katalogu pozostaje informacją, lecz nie jest pełną odpowiedzią o katalogu. Gdyby dodatkowy, niezależny opis potwierdzał liczbę i oznaczenia wszystkich kart C, zmieniłaby się wartość dostępnego rezultatu. Nie wiadomo jednak, czy taki opis istnieje. Nie dopisujemy go.
+
+```mermaid
+flowchart TD
+ A["N: nie znaleziono Q"] --> W["W: czy istnienie Q zwykle dawałoby dostępny ślad?"]
+ W -->|Pełna reguła| B["B: wniosek w określonym zakresie"]
+ W -->|Częściowy dostęp| C["G: ograniczona racja"]
+ W -->|Nieznany dostęp| D["G: pytanie otwarte"]
+ B --> E["Nie przenoś modelu na konkretne cierpienie"]
+ C --> E
+ D --> E
+```
+
+Alternatywa tekstowa: oddzielamy brak dostrzeżonego symbolu od pytania, czy jego istnienie musiałoby lub prawdopodobnie zostawiłoby dostrzegalny ślad. Przy pełnej regule i ustalonym zakresie wniosek jest silniejszy, przy dostępności częściowej lub nieznanej zachowujemy ograniczenia. Diagram dotyczy wyłącznie fikcyjnego katalogu.
+
+[Autorska infografika N–W–B–G (SVG)](h5p/mapa_dostepu_poznawczego.svg).
+
+### 10.4. Praca samodzielna: sześć kart argumentacyjnych
+
+Wykonaj zadania na papierze. Nie korzystaj z informacji o własnej religijności ani o życiu innych osób.
+
+**A.** W katalogu A jest pięć kart, wszystkie mają jawne pola symboli. Reguła wyklucza inne miejsca zapisu. Brak Q na pięciu kartach. W katalogu B również przeglądnięto pięć kart, ale dokumentacja wspomina o dodatkowym folderze bez dostępu. Rozdziel N i W dla obu. Dlaczego identyczny wynik nie musi mieć tej samej mocy?
+
+**B.** Karta opisuje inwentarz, który wykazuje Q tylko wtedy, gdy jest to znak nagłówka; Q mocą umownej definicji może też wystąpić jako oznaczenie przypisu. Czy brak Q w inwentarzu pozwala zaprzeczyć obecności Q w przypisie? Zmień zdanie B tak, aby dotyczyło tylko właściwego zakresu. Nie wymyślaj dodatkowej kartki.
+
+**C.** Fikcyjna recenzja twierdzi: „Nie znam sposobu, który wyklucza istnienie Q. Zatem Q istnieje”. Wskaż, czy krytyka wniosku o nieistnieniu Q ustanawia przeciwną tezę. Napisz wersję, która zachowuje niewiedzę bez poczytywania jej za argument o pełnej mocy w obie strony.
+
+**D.** Katalog C zawiera tabelę dwóch możliwych stanów. Jeżeli Q istnieje, oznaczenie S musi wystąpić na jedynej karcie. Jeżeli Q nie istnieje, S nie występuje. W U reguła jest słabsza: przy istnieniu Q znak S bywa obecny, ale nie zawsze. Odczyt pokazuje brak S w obu. Porównaj moc wniosków, rozróżniając warunkowanie ścisłe i słabsze. Nie przypisuj liczbowych prawdopodobieństw, których model nie podał.
+
+**E.** Przy dwóch wersjach katalogu znaki Q drukuje się odmiennie. W pierwszej jako literę, w drugiej jako znak graficzny. Czytając wyłącznie wersję znaków literowych, redaktor pisze, że Q nie występuje w obu wersjach. Wskaż brakujące uzasadnienie W. Przygotuj zdanie ograniczające wniosek do wersji, której zasady są znane.
+
+**F.** Zredaguj 120–180 słów fikcyjnego komentarza akademickiego, w którym odróżnisz argument Rowe’a, odpowiedź Wykstry i perspektywę KKK 309–314. Wskaż, że model katalogu pokazuje strukturę pytania o dostęp, nie wyjaśnienie Opatrzności. Uzasadnij, dlaczego krytyka przejścia inferencyjnego nie uprawnia do przypisania ukrytej racji konkretnemu zdarzeniu. Nie podawaj przykładów rzeczywistego cierpienia.
+
+### 10.5. Klucz i rubryka samokontroli
+
+**A.** W obu wariantach nie znaleziono Q, ale tylko A określa pełność zakresu. B nie wyklucza Q w dodatkowym folderze. **B.** Wniosek może dotyczyć braku Q jako nagłówka w inwentarzu, nie przypisów. **C.** Niewykazanie nieistnienia nie dowodzi istnienia. Poprawna odpowiedź: brak podstaw do pełnego rozstrzygnięcia. **D.** W C przy zadanej regule brak S wyklucza Q; w U Q może istnieć mimo braku S, a bez dalszych informacji nie można ustalić mocy negatywnej obserwacji. **E.** Brakuje reguły pozwalającej rozpoznać Q w drugiej konwencji; analiza jednej wersji nie potwierdza braku Q we wszystkich wersjach. **F.** Wniosek powinien poprawnie oddzielać historyczną argumentację, jej krytykę i oficjalne nauczanie, bez przypisywania racji cierpieniu lub oceniania rozmówcy.
+
+Po 2 pkt za poprawne rozróżnienie wraz z racją i granicą, 1 pkt za częściową odpowiedź, 0 za błąd lub nieuprawnione utożsamienie; razem 12 punktów autorskiej samokontroli. Nie ocenia się światopoglądu. Rubryka nie zmienia systemu oceny kursu.
+
+### 10.6. Wizualizacja i źródła
+
+[Interaktywna mapa dostępu poznawczego (H5P)](h5p/mapa_dostepu_poznawczego.h5p) zawiera cztery rozwijane objaśnienia, cztery nieruchome etapy, jednorazową animację czterech faz i trzy pytania z informacją zwrotną. Autorska grafika przedstawia abstrakcyjne karty, nie zdarzenia krzywdzące. Pełny odpowiednik tekstowy pozwala skorzystać z materiału bez animacji i bez rozpoznawania kolorów. Pakiet sprawdzono statycznie, nie zaimportowano do Moodle.
+
+- William L. Rowe, *The Problem of Evil and Some Varieties of Atheism*, American Philosophical Quarterly 16(4), 1979, 335–341, [źródłowy tekst udostępniony na stronie University of Colorado](https://rintintin.colorado.edu/~vancecd/phil201/Rowe.pdf) oraz [rekord JSTOR](https://www.jstor.org/stable/20009775).
+- Stephen J. Wykstra, *The Humean Obstacle to Evidential Arguments from Suffering: On Avoiding the Evils of “Appearance”*, International Journal for Philosophy of Religion 16, 1984, 73–93, [rekord DOI](https://doi.org/10.1007/BF00136567), [opis bibliograficzny PhilPapers](https://philpapers.org/versions/WYKTHO) i [rekord numeru czasopisma](https://www.jstor.org/stable/i40000646). Dostęp do pełnego artykułu przez DOI nie został potwierdzony.
+- [KKK 309–314](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_4_the_creator.html), EN, oficjalne źródło, nie tekst filozoficzny Wykstry.
+
+| Media publiczne | Autor, data, język i region | Zakres lektury |
+|---|---|---|
+| [Beyond the Impasse: Current Moral Theory and the Crisis of Skeptical Theism](https://www.youtube.com/watch?v=CgiaC7qTBts) | Stephen Wykstra, Center for Philosophy of Religion, 17.12.2013, EN, USA | Odróżnij odpowiedź epistemologiczną od moralnej |
+| [Commonsense Skeptical Theism – Part 1](https://www.youtube.com/watch?v=n_-rVTJeMIc) | Michael Bergmann, Center for Philosophy of Religion, 08.07.2010, EN, USA | Porównaj zakres stanowisk sceptycznych |
+| [Michael Rea – Skeptical Theism](https://www.youtube.com/watch?v=0_OPPvX_tIY) | Closer To Truth, 12.09.2020, opis EN, USA | Odróżnij debatę filozoficzną od orzeczenia o rzeczywistym zdarzeniu |
+
+Metadane odsyłaczy sprawdzono 27.12.2026, bez odtwarzania i bez potwierdzenia licencji na reprodukcję. Nagrania mogą omawiać trudne problemy; nie są wymagane. Nie zweryfikowano odpowiednich materiałów społecznościowych PL, CZ, SK, RU, ZH ani JA. Nie kopiowano treści. Zadania są samowystarczalne. Recenzja filozoficzna i teologiczna pozostaje wymagana.
