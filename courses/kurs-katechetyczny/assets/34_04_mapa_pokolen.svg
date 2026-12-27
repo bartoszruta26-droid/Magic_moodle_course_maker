@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-labelledby="t d">
+<title id="t">Trzy warstwy mapy pokoleń</title>
+<desc id="d">A przekazuje relację pochodzenia P, C wychowania W, D historii H, wszystkie do tej samej postaci B. Pytajnik oznacza nieustalenie.</desc>
+<rect width="880" height="460" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Jedna osoba, trzy różne relacje</text>
+<rect x="35" y="75" width="260" height="95" rx="12" fill="#dbeafe"/>
+<text x="53" y="110" font-size="23" font-weight="bold">A · P</text>
+<text x="53" y="141" font-size="19">Opis pochodzenia</text>
+<rect x="35" y="184" width="260" height="95" rx="12" fill="#fef3c7"/>
+<text x="53" y="219" font-size="23" font-weight="bold">C · W</text>
+<text x="53" y="250" font-size="19">Wychowanie</text>
+<rect x="35" y="293" width="260" height="95" rx="12" fill="#dcfce7"/>
+<text x="53" y="328" font-size="23" font-weight="bold">D · H</text>
+<text x="53" y="359" font-size="19">Historia i pamięć</text>
+<path d="M295 122 L570 225 M295 231 L570 231 M295 340 L570 237" fill="none" stroke="#455e79" stroke-width="4"/>
+<rect x="570" y="175" width="275" height="118" rx="12" fill="#172f47"/>
+<text x="590" y="216" font-size="26" fill="#ffffff" font-weight="bold">B</text>
+<text x="590" y="247" font-size="18" fill="#ffffff">Jedna postać</text>
+<text x="590" y="272" font-size="18" fill="#ffffff">Trzy znaczenia linii</text>
+<rect x="570" y="310" width="275" height="78" rx="10" fill="#ede9fe"/>
+<text x="590" y="340" font-size="21" font-weight="bold">? Nie ustalono</text>
+<text x="590" y="367" font-size="17">Nie dopisuj domysłu</text>
+<text x="35" y="430" font-size="18">Fikcyjna mapa dydaktyczna · nie rozstrzyga statusu prawnego ani wiary.</text>
+</g>
+</svg>
