@@ -18,4 +18,8 @@ Za każdą kartę przyznaj po jednym punkcie za rozpoznanie problemu i za właś
 
 ## Klucz do stacji D
 
-G–I: wskazać konkretne różnice i źródła, żadnej rekomendacji terapeutycznej. J: brak potwierdzenia pozostaje otwartą sprawą. K: wyjaśnić, że zgłoszenie pytania nie jest decyzją kliniczną. L: uzasadnić minimalny zakres danych i wyznaczyć właściwy kanał. Ocena rozszerzenia: po jednym punkcie za rozpoznanie błędu i uzasadnienie granicy wniosku (12 pkt); nie zmienia wcześniejszej punktacji stacji A–C. Krytyczny błąd to samodzielna zmiana leczenia. 
+G–I: wskazać konkretne różnice i źródła, żadnej rekomendacji terapeutycznej. J: brak potwierdzenia pozostaje otwartą sprawą. K: wyjaśnić, że zgłoszenie pytania nie jest decyzją kliniczną. L: uzasadnić minimalny zakres danych i wyznaczyć właściwy kanał. Ocena rozszerzenia: po jednym punkcie za rozpoznanie błędu i uzasadnienie granicy wniosku (12 pkt); nie zmienia wcześniejszej punktacji stacji A–C. Krytyczny błąd to samodzielna zmiana leczenia.
+
+## Klucz do stacji E
+
+M: zachować cel osoby. N: odróżnić konflikt organizacyjny od decyzji medycznej. O: rozpoznać potrzebę dostępu bez etykiety. P: pytanie nadal otwarte. Q: nie wywodzić intencji z braku realizacji. R: pilna pomoc w realnym zagrożeniu. Po 1 pkt za rozpoznanie i 1 za uzasadnienie granicy, maks. 12 dodatkowych punktów. Nie zmieniaj poprzedniej punktacji. Zaliczenie nie jest kwalifikacją do koordynacji klinicznej.

@@ -41,4 +41,23 @@ Rozdaj trzy papierowe karty z tabeli z rozdziału. Uczestnik przygotowuje zestaw
 | K | Odbiorca sądzi, że uzyskał zmianę zaleceń. | Popraw komunikat o statusie i zasadach właściwej konsultacji. |
 | L | W dokumencie znalazły się zbędne dane osobiste. | Pomiń je w modelowym przekazaniu. |
 
-Zadania są fikcyjne. Nie przyjmujemy leków, nie modyfikujemy rzeczywistych list i nie kontaktujemy się z rzeczywistymi specjalistami. 
+Zadania są fikcyjne. Nie przyjmujemy leków, nie modyfikujemy rzeczywistych list i nie kontaktujemy się z rzeczywistymi specjalistami.
+
+## Stacja E. Priorytety osoby i bariery organizacyjne
+
+Prowadzący rozdaje sześć fikcyjnych kart. Student zapisuje osobno cel osoby, trudność, pytanie do właściwego zespołu oraz stan odpowiedzi. Nie tworzy zaleceń klinicznych ani nie używa osobistych danych. Druga osoba sprawdza, czy opisana potrzeba nie została zamieniona w decyzję medyczną. Czas dodatkowy: 20 min.
+
+| Karta | Modelowa sytuacja | Zadanie |
+|---|---|---|
+| M | Osobie zależy na samodzielnym wykonaniu ważnej czynności. | Zapisać priorytet w jej słowach, nie zamiast oceny stanu zdrowia. |
+| N | Dwie konsultacje planowane są w zbliżonych terminach, brak uzgodnienia między zespołami. | Zapisać konflikt organizacyjny i pytanie o koordynację; nie odwoływać żadnej wizyty. |
+| O | Osoba zgłasza trudność z dojazdem. | Uwzględnić barierę, zapytać o dostępne formy wsparcia. |
+| P | Przekazano prośbę o wyjaśnienie, lecz nie otrzymano odpowiedzi. | Zachować otwarte pytanie, odróżnić przekazanie od uzgodnienia. |
+| Q | Prowadzący ćwiczenie ocenia brak realizacji planu jako brak motywacji. | Nie przypisywać intencji; opisać fakty i potrzeby. |
+| R | W nowej informacji pojawia się nagłe zagrożenie zdrowia. | W realnym przypadku zapewnić pilną pomoc, nie czekać na uzgodnienia organizacyjne. |
+
+Przykład komunikatu: „Osoba zgłasza trudność w dotarciu do dwóch konsultacji i chce omówić ich organizację. Nie ustalono jeszcze zmiany terminów ani planu. Pytanie wymaga odpowiedzi właściwego zespołu”. Odbiorca odtwarza sens, autor sprawdza, czy nie powstała fałszywa obietnica. Nie kontaktujemy rzeczywistej placówki.
+
+### Zadanie podsumowujące – kontrola rezultatu
+
+Zespół otrzymuje trzy etykiety: „uzgodniono wysłanie terminarza”, „wysłano terminarz”, „osoba potwierdziła jego otrzymanie i zrozumienie”. Uporządkuj je jako trzy odrębne stany procesu. Dopisz, czego każdy z nich jeszcze nie potwierdza. W modelu ostatni zapis nie oznacza, że wszystkie wizyty rzeczywiście się odbyły ani że osiągnięto cel kliniczny. Następnie zaprojektuj dodatkowy znak w arkuszu, który pozwala zaznaczyć otwarte pytanie bez konieczności podawania danych zdrowotnych. Oceń, czy druga osoba potrafi odróżnić ten znak od statusu „wyjaśniono”. Wzorcowy wynik to jasna legenda i rozdzielenie faktu wysłania, potwierdzenia odbioru oraz dalszego wykonania. Nie przypisujemy uczniowi odpowiedzialności za rzeczywistą opiekę.

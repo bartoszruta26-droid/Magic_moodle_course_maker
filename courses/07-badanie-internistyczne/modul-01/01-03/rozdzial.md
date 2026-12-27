@@ -71,9 +71,37 @@ Działania koordynacyjne nie powinny sprowadzać osoby do listy danych. [AHRQ �
 
 Przy odmowie ujawniania informacji lub potrzebie wsparcia językowego należy uszanować prywatność i zgłosić potrzebę właściwego sposobu komunikowania. Nie należy korzystać z przypadkowych nieuprawnionych osób jako tłumaczy szczegółów medycznych. W rzeczywistej opiece dobór kanału i zakresu danych podlega lokalnym zasadom oraz potrzebom osoby.
 
+## 1.3.4. Priorytety osoby i obciążenie związane z opieką
+
+Wiele problemów zdrowotnych może wiązać się z większą liczbą wizyt, badań i zaleceń. Ich wykonywanie wymaga czasu, środków, dostępu do informacji i niekiedy pomocy innych osób. W internie istotne jest zrozumienie, jak cały plan opieki wpływa na życie człowieka, a nie tylko zestawienie pojedynczych rozpoznań. [NICE NG56 – Multimorbidity: clinical assessment and management](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations) [7] uwzględnia obciążenie chorobami i leczeniem, indywidualne cele, wartości i priorytety oraz uzgodnienie planu po rozmowie z osobą. Dokument dotyczy właściwego kontekstu klinicznego i nie nadaje kursantowi uprawnień do modyfikowania planów leczenia.
+
+Obciążenie chorobą i obciążenie opieką należy opisywać osobno. Pierwsze może dotyczyć trudności wynikających z objawów i ograniczeń funkcji. Drugie może obejmować organizację wizyt, dojazdy, konieczność kontaktu z wieloma zespołami albo niejasną dokumentację. Nie oznacza to, że każdą trudność organizacyjną rozwiązuje się przez ograniczenie opieki. Właściwy klinicysta ocenia cel, bezpieczeństwo i ewentualne kompromisy. W pracy dydaktycznej przygotowujemy wyłącznie zestawienie pytań i przeszkód, nie decyzję terapeutyczną.
+
+| Pole | Modelowy przykład | Granica wniosku |
+|---|---|---|
+| Cel osoby | Możliwość udziału w ważnej codziennej czynności | Nie jest pomiarem klinicznym ani zgodą na zmianę zaleceń. |
+| Obciążenie chorobą | Zgłaszana trudność w codziennej aktywności | Sama relacja nie rozstrzyga etiologii. |
+| Obciążenie opieką | Trzy wizyty z różnych zespołów, każda w innym miejscu | Nie oznacza automatycznie zbędności którejkolwiek wizyty. |
+| Potrzeba wsparcia | Prośba o dostępny format informacji | Nie świadczy o braku zdolności decyzyjnej. |
+| Decyzja | Wspólne uzgodnienie osoby i kompetentnego zespołu | Nie wynika z samego wysłania pytań. |
+
+[AHRQ: SHARE Approach](https://www.ahrq.gov/health-literacy/professional-training/shared-decision/tools/share-poster.html) [8] opisuje rozmowę o możliwościach, ich konsekwencjach, wartościach osoby i ocenie uzgodnionego wyboru. Nie przedstawiamy autorskich opcji leczniczych, lecz ćwiczymy rozpoznanie, czy osoba otrzymała szansę przedstawienia własnych celów i czy pytanie trafiło do właściwego zespołu. WHO [Integrated people-centred care](https://www.who.int/health-topics/integrated-people-centered-care) [9] wiąże koordynację z dostępnością, jakością i uczestnictwem ludzi. Te zalecenia uzasadniają analizę organizacji opieki, a nie ranking osób według ich zdolności do wykonania zaleceń.
+
+### Przykład modelowy
+
+Osoba korzysta z dwóch poradni, a termin kolejnego spotkania pokrywa się z ważnym obowiązkiem rodzinnym. W relacji opisuje, że nie rozumie, czy oba zespoły oczekują tej samej informacji. Uczestnik zapisuje cele osoby, terminy, źródło dokumentów i pytanie o koordynację. Nie odwołuje konsultacji, nie przenosi terminu w rzeczywistej placówce i nie sugeruje rezygnacji z badań. Prowadzący sprawdza, czy uczestnik nie uznał samej prośby o ułatwienie dostępu za odmowę leczenia. W tym sensie rola internisty obejmuje współpracę i integrację informacji, a nie automatyczne zastępowanie innych kompetentnych specjalistów.
+
+### Informacja o decyzji i jej późniejsza ocena
+
+W uporządkowanym planie warto zaznaczyć różnicę między celem uzgodnionym w rozmowie a wynikiem późniejszej obserwacji. Przykładowo celem może być bardziej zrozumiała informacja o kolejnych wizytach, ale samo przygotowanie nowego terminarza nie dowodzi, że osoba otrzymała go w odpowiednim formacie i może z niego skorzystać. W chronologii odnotowuje się, kiedy przekazano informację, jaki kanał był dostępny, czy odbiorca potwierdził znaczenie komunikatu oraz czy pozostały niewyjaśnione kwestie. Właściwy zespół ustala dalszą ocenę planu klinicznego i jego ewentualne zmiany z osobą. W ćwiczeniu sprawdza się jedynie organizacyjne aspekty komunikacji.
+
+Niektóre problemy mogą wymagać różnych rodzajów wsparcia: pomocy w uzyskaniu dokumentu, wyjaśnienia informacji przez odpowiedniego członka zespołu, dostosowania formy komunikatu lub rozwiązania przeszkody transportowej. Odpowiedzialność kliniczna i pomoc organizacyjna nie są identyczne. Osoba koordynująca termin nie potwierdza w ten sposób wskazania do badania i nie może obiecywać konkretnego efektu zdrowotnego. Z drugiej strony brak odpowiedzi klinicznej nie uzasadnia ignorowania potrzeby komunikacyjnej. Właściwy obieg informacji pozwala uczynić obie sprawy widocznymi, bez przerzucania całego ciężaru koordynacji na osobę korzystającą z opieki. Wsparcie nie polega na odbieraniu jej głosu; uzgodnienie roli rodziny lub opiekuna wymaga poszanowania prywatności i preferencji.
+
+Przy sprawdzaniu kompletności planu można zastosować pytania: czy uczestnik wie, kto ma odpowiedzieć na konkretne pytanie, czy zna status informacji, czy rozumie różnicę między prośbą o konsultację i decyzją terapeutyczną, czy wiadomo, który krok wymaga potwierdzenia? Nie jest potrzebne zbieranie całej historii życia osoby. Priorytety mogą się zmieniać, a poprzednie ustalenie pozostaje informacją historyczną. Zapis z datą pozwala porównać zmiany, nie przypisując im samodzielnie znaczenia medycznego.
+
 ## Praktyka i utrwalenie
 
-Przejdź do [czterech stacji i dwunastu kart](praktyka.md), a następnie użyj [interaktywnej mapy ciągłości](koordynacja.h5p). Zadania pozwalają oceniać jakość przekazania informacji, a nie wykonywać rzeczywiste konsultacje. W razie realnego nagłego pogorszenia zdrowia nie stosuj ćwiczenia zamiast pomocy medycznej; w Polsce w sytuacji zagrożenia życia wezwij pomoc 112 lub 999.
+Przejdź do [pięciu stacji i osiemnastu kart](praktyka.md), a następnie użyj [interaktywnej mapy ciągłości](koordynacja.h5p). Zadania pozwalają oceniać jakość przekazania informacji, a nie wykonywać rzeczywiste konsultacje. W razie realnego nagłego pogorszenia zdrowia nie stosuj ćwiczenia zamiast pomocy medycznej; w Polsce w sytuacji zagrożenia życia wezwij pomoc 112 lub 999.
 
 ## Źródła
 
@@ -83,3 +111,6 @@ Przejdź do [czterech stacji i dwunastu kart](praktyka.md), a następnie użyj [
 4. WHO. [Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9), EN, 2019.
 5. AHRQ. [MATCH toolkit, Introduction](https://www.ahrq.gov/patient-safety/settings/hospital/match/intro.html), EN.
 6. AHRQ. [TeamSTEPPS Communication – Overview](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html), EN. Odczytano 27.12.2026, odsyłacze bez powielania grafik.
+7. NICE. [NG56 – Multimorbidity](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations), EN.
+8. AHRQ. [SHARE Approach](https://www.ahrq.gov/health-literacy/professional-training/shared-decision/tools/share-poster.html), EN.
+9. WHO. [Integrated people-centred care](https://www.who.int/health-topics/integrated-people-centered-care), EN. Odczyt 27.12.2026.

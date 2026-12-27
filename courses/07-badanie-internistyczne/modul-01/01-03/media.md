@@ -9,3 +9,5 @@
 Weryfikacja odsyłaczy: 27.12.2026. Zewnętrzne źródła są linkowane, nie kopiowane; nie potwierdzono swobodnej redystrybucji ich filmów i grafik. Autor własnych zasobów: opracowanie dydaktyczne kursu. Brak danych realnych osób. Recenzja kliniczna i test Moodle pozostają otwarte.
 
 - [WHO – Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9) i [AHRQ – MATCH toolkit](https://www.ahrq.gov/patient-safety/settings/hospital/match/intro.html): porównaj modelowe listy bez zmiany zaleceń. Odsyłacze EN odczytano 27.12.2026.
+
+- [NICE NG56](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations), [AHRQ SHARE](https://www.ahrq.gov/health-literacy/professional-training/shared-decision/tools/share-poster.html) i [WHO Integrated people-centred care](https://www.who.int/health-topics/integrated-people-centered-care): cele osoby, obciążenie opieką i udział w decyzji; odsyłacze EN do stacji E, bez reprodukcji grafik.
