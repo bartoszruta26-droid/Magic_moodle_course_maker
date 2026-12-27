@@ -1,0 +1,71 @@
+::ENDO_12_05_WZRK_01::Ile zgodnych A jest dostępnych w P2 najpóźniej w oknie 3 {
+=Cztery#Kolumna dostępności podaje cztery.
+~Osiem#Osiem to stan ogółem.
+~Sześć#Sześć to wymaganie.
+}
+
+::ENDO_12_05_WZRK_02::Co zmienia się między P1 a P2 przy tej samej liczbie A ogółem {
+=Dostępność w oknie#Dostępność to sześć lub cztery.
+~Znaczenie folderu#Oba opisy brzmią folder pełny.
+~Wymagany typ kart#W obu wymagane są A.
+}
+
+::ENDO_12_05_WZRK_03::Dlaczego Q2 jest niewykonalny {
+=Brakuje jednego B mimo nadwyżki A#Jeden B oraz X dają tylko dwa B.
+~Brakuje trzech A#A jest wystarczająco dużo.
+~Łącznie jest mniej niż siedem żetonów#Suma to siedem.
+}
+
+::ENDO_12_05_WZRK_04::Jak wykorzystać X w Q1 {
+=Jeden jako A i jeden jako B#Uzupełnia oba braki.
+~Oba jako A#B pozostaje niekompletne.
+~Oba jako B#A pozostaje niekompletne.
+}
+
+::ENDO_12_05_WZRK_05::Ile X potrzebuje Q4 łącznie {
+=Cztery#Potrzeba dwóch A i dwóch B.
+~Dwa#Dwa wypełniają tylko jeden rodzaj.
+~Jeden#Nie wystarcza do żadnej pełnej alokacji.
+}
+
+::ENDO_12_05_WZRK_06::Czy samo opisanie K3 dowodzi że obie zmiany są w mocy {
+=Nie potrzebne są potwierdzenia#Możliwość i wykonanie są odrębne.
+~Tak#Nie odnotowano potwierdzenia.
+~Tak jeśli brakuje zasobów#Brak nie zmienia reguł.
+}
+
+::ENDO_12_05_WZRK_07::Ile zgodnych żetonów dostępnych jest po potwierdzeniu wyłącznie przesunięcia terminu K1 {
+=Trzy#Dochodzą trzy A do okna 5.
+~Cztery#Nie wolno używać B.
+~Sześć#Sześć to zasób ogółem.
+}
+
+::ENDO_12_05_WZRK_08::Jaki wariant K może zapewnić pełne cztery kartki {
+=K3 z obydwoma potwierdzeniami#Dostępne są trzy A i jeden B.
+~K1 bez zamiany#K1 daje trzy A.
+~K2 z terminem 4#K2 daje dwa A i jeden B.
+}
+
+::ENDO_12_05_WZRK_09::Co różni T1 i T2 {
+=Znaczenie produktu#Opis podstawy i dodatku jest odmienny.
+~Wymaganie pięciu P#Wymaganie jest identyczne.
+~Liczba dostępnych P#Obie mają cztery P.
+}
+
+::ENDO_12_05_WZRK_10::Jak oznaczyć pusty opis znaczenia T4 {
+=Nieustalone#Nie zapisano treści.
+~Brak znaczenia produktu#Nie znamy wartości tego pola.
+~Potwierdzony dodatek#Nie podano opisu dodatku.
+}
+
+::ENDO_12_05_WZRK_11::Co zmieniono między Y1 i Y2 {
+=Etykietę znaczenia#Folder pełny zmienił się na dodatek.
+~Dostępność żetonów#Dostępność pozostała cztery.
+~Wymaganie sześciu B#Nadal wymaganych jest sześć B.
+}
+
+::ENDO_12_05_WZRK_12::Co zmienia potwierdzenie Y3 {
+=Dostępność z czterech do sześciu#Dwa dotychczas niedostępne B są na czas.
+~Liczbę B ogółem z ośmiu do dziesięciu#Łączna liczba pozostaje osiem.
+~Rodzaj wymaganego żetonu#Nadal wymagane są B.
+}
