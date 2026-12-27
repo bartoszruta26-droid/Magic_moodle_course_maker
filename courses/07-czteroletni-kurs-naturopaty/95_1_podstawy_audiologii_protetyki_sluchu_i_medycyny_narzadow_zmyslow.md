@@ -140,6 +140,30 @@ Na kartach rysunku częstotliwości oznaczono jako 500 Hz, 1000 Hz, 2000 Hz i 40
 
 [NIOSH – Understanding Noise Exposure](https://www.cdc.gov/niosh/noise/prevent/understand.html) [12] pokazuje, że ocena narażenia zawodowego uwzględnia poziom oraz czas. Stanowisko to pochodzi z amerykańskiego systemu ochrony pracy. W realnej placówce wymagania muszą być sprawdzone zgodnie z jej lokalizacją, zakresem pracy i właściwymi przepisami; kurs nie oblicza dopuszczalnej ekspozycji i nie potwierdza bezpieczeństwa konkretnego stanowiska. Punktacja po 1 pkt za rozpoznanie błędu i uzasadnienie w sześciu kartach, dodatkowo cztery punkty za poprawne przeliczenie częstotliwości. Nie przeprowadzamy badań. Zaliczenie nie jest kwalifikacją do protetyki. Zachowany H5P utrwala ogólne pola komunikacyjne.
 
+## 7.4. Pracownia VII — raport o rozumieniu mowy i język komunikacji
+
+[ASHA, Hearing Loss in Adults](https://www.asha.org/practice-portal/clinical-topics/hearing-loss/) [11] odróżnia pomiar wykrywania sygnału mowy od rozpoznawania słów i oceny rozumienia mowy w hałasie. Są to odrębne zadania i typy wyników. Procent prawidłowych odpowiedzi nie jest tym samym co próg zapisany w dB HL. [ASHA Multilingual Service Delivery](https://www.asha.org/practice-portal/professional-issues/multilingual-service-delivery) [13] podkreśla znaczenie językowego dopasowania materiałów i kompetencji osoby prowadzącej ocenę. W pracowni nie używamy nagrań testowych, nie odtwarzamy dźwięku ani nie prowadzimy badania. Porównujemy jedynie syntetyczne metadane. Różne warunki, języki i rodzaje materiału mogą ograniczać porównywalność; nie wolno z samej różnicy procentów orzekać o zmianie słuchu.
+
+### Stacja G. Dwie tablice i trzy pytania
+
+Model A: 16 poprawnie oznaczonych kart spośród 20. Model B: 12 spośród 15. Oba udziały wynoszą 80%, lecz liczba i wielkość zbioru są różne. Model C: 15 spośród 20, czyli 75%; różnica 5 punktów procentowych względem A nie dowodzi pogorszenia funkcjonowania. Karty są symbolami arytmetycznymi, nie słowami testowymi lub wynikami badań ludzi. Uczestnik wskazuje, jaka ma być jednostka, odniesienie, mianownik i oznaczenie warunków.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AK1 | Dwa dokumenty z różnego języka uznano za bezpośrednio porównywalne. | Zachować informację o języku i zakresie materiału; nie orzekać o słuchu. |
+| AK2 | Udział rozpoznanych elementów nazwano progiem w dB HL. | Oddzielić procent od wielkości progowej. |
+| AK3 | Model A i B dają 80%, ale różnią się liczebnością. | Wyjaśnić mianownik; ta sama proporcja nie potwierdza równoważności. |
+| AK4 | Relację o trudnościach w hałasie wpisano jako wynik badania audiologicznego. | Zachować relację i źródło; żaden test nie został wykonany. |
+| AK5 | Nie podano warunków ciszy lub hałasu. | Zaznaczyć lukę, nie zgadywać ani nie ustalać nastaw urządzenia. |
+| AK6 | W scenariuszu zgłoszono nagłe pogorszenie słuchu. | W realnej sytuacji pilna właściwa ocena medyczna, a przy zagrożeniu życia pomoc alarmowa. |
+
+### Stacja H. Komunikat o niepewności
+
+W modelu napisz: „W dwóch dokumentach podano procenty w różnych warunkach, nie potwierdzono porównywalności”. Wskaż potrzebę dostępnej formy informacji według preferencji osoby; nie oceniaj jej zdolności poznawczych na podstawie zadania słuchowego ani nie proponuj samodzielnych zmian leczenia lub aparatu. [NICE NG98](https://www.nice.org.uk/guidance/ng98/chapter/recommendations) [1] opisuje ważność właściwego przekazania nagłego lub szybko postępującego pogorszenia słuchu do odpowiedniej opieki. Nie wstrzymujemy realnej pomocy dla obliczeń kursowych. Zaliczenie ocenia sześć kart i trzy rachunki, nie umiejętność wykonywania badań audiologicznych. H5P pozostaje niezmieniony; recenzja i pilotaż otwarte.
+
+
+W arkuszu odnotuj osobno preferowaną formę odbioru informacji i warunki opisane w dokumencie. Nie utożsamiaj wyboru dostępnego formatu z wynikiem pomiaru.
+
 ## 8. Źródła
 
 1. NICE. Hearing loss in adults: assessment and management. NG98. [Recommendations](https://www.nice.org.uk/guidance/ng98/chapter/recommendations).
@@ -157,5 +181,7 @@ Na kartach rysunku częstotliwości oznaczono jako 500 Hz, 1000 Hz, 2000 Hz i 40
 10. WHO. [Safe listening, słownik pojęć](https://iris.who.int/bitstream/handle/10665/280085/9789241515276-eng.pdf#page=7), EN.
 11. ASHA. [Hearing Loss in Adults](https://www.asha.org/practice-portal/clinical-topics/hearing-loss/), EN.
 12. CDC/NIOSH. [Understand Noise Exposure](https://www.cdc.gov/niosh/noise/prevent/understand.html), EN. Odsyłacze odczytano 27.12.2026; bez kopiowania obcego materiału lub wykonywania procedur.
+
+13. ASHA. [Multilingual Service Delivery in Audiology and Speech-Language Pathology](https://www.asha.org/practice-portal/professional-issues/multilingual-service-delivery), EN; odsyłacz odczytano 27.12.2026.
 
 Recenzja audiologiczna i próbny import Moodle pozostają otwarte.
