@@ -1,0 +1,71 @@
+::ENDO_11_09_01_mcar::Jaka właściwość definiuje MCAR w modelu G,Y? {
+=Wszystkie r są takie same#Widoczność niezależna od G i Y.
+~R zależy od Y#To narusza MAR.
+~R zależy od G, nie Y#To MAR nie MCAR.
+}
+
+::ENDO_11_09_02_mar::AX i AO mają r jedna czwarta, BX i BO trzy czwarte. Jaki mechanizm? {
+=MAR, ale nie MCAR#R zależy od jawnej grupy, nie Y w grupie.
+~MCAR#Różne grupy mają różną widoczność.
+~MNAR#W obrębie grupy r jest równe.
+}
+
+::ENDO_11_09_03_mnar::W grupie A rX trzy czwarte i rO jedna czwarta. Co wynika? {
+=MNAR#Zależność od ukrywanego Y pozostaje po ustaleniu G.
+~MCAR#Nie ma równości.
+~MAR#Różnica wewnątrz grupy przeczy MAR.
+}
+
+::ENDO_11_09_04_empty::W grupie wszystkie r wynoszą zero. Jaki jest udział X wśród widocznych? {
+=Nieokreślony#Brak widocznych kart, mianownik zero.
+~Zero#Nie wolno dzielić przez zero.
+~Jeden#Brak widoczności nie oznacza X.
+}
+
+::ENDO_11_09_05_aggregate::Czy ten sam łączny odsetek braków definiuje mechanizm? {
+=Nie#Różne reguły mogą mieć ten sam agregat.
+~Tak#Agregat nie określa r warunkowych.
+~Tylko połowa braków#Nie istnieje taka reguła klasyfikacji.
+}
+
+::ENDO_11_09_06_marwithin::Przy r wspólnym i dodatnim w grupie, co z ilorazem oczekiwanych widocznych liczebników? {
+=Zachowuje pełny udział w tej grupie#Wspólny czynnik się skraca.
+~Zawsze zachowuje udział całego zbioru#Wagi grup mogą się zmienić.
+~Zawsze wynosi połowę#Zależy od pełnej proporcji.
+}
+
+::ENDO_11_09_07_observed::Jakie jest P widocznego X przy pełnym p i rX? {
+=p razy rX#Wymaga jednocześnie X i jego widoczności.
+~p plus rX#To nie suma zdarzeń.
+~rO#Dotyczy drugiego typu.
+}
+
+::ENDO_11_09_08_identification::Czy identyczny rozkład widocznych X,O i braków gwarantuje identyczny pełny p? {
+=Nie#W modelu C dopuszczalne są różne pełne p.
+~Tak#Widoczność może maskować różnice.
+~Tylko przy połowie braków#Przykład C przeczy temu.
+}
+
+::ENDO_11_09_09_bound::Przy widocznym prawdopodobieństwie X i O po jednej czwartej, jakie granice p? {
+=1/4 do 3/4#Każde r najwyżej jeden.
+~Zawsze 1/2#To jeden możliwy model.
+~0 do 1#Widoczne oba symbole ograniczają p.
+}
+
+::ENDO_11_09_10_unknown::Czy ukryte Y wolno automatycznie oznaczyć O? {
+=Nie#Brak określa status, a nie wartość.
+~Tak#Wprowadzałoby niepotwierdzoną etykietę.
+~Tylko w grupie B#Grupa nie rozstrzyga ukrytego Y.
+}
+
+::ENDO_11_09_11_expectation::Czy zgodność zrealizowanej tabeli z oczekiwaniami dowodzi prawdziwości modelu? {
+=Nie#Inne modele mogą być również zgodne z wynikiem.
+~Tak#Jedna zgodność nie identyfikuje mechanizmu.
+~Tylko dla MCAR#Także MCAR wymaga założeń.
+}
+
+::ENDO_11_09_12_scope::Czy ten papierowy model uzasadnia automatyczną imputację danych klinicznych? {
+=Nie#To ćwiczenie o zależnościach na fikcyjnych etykietach.
+~Tak#Brak informacji klinicznej.
+~Tylko dla MAR#Nie jest to instrukcja analizy realnych danych.
+}

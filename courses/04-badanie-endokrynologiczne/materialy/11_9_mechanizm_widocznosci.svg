@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="t d">
+<title id="t">Mechanizm widoczności papierowych etykiet</title>
+<desc id="d">A pełne liczebności 12,4,4,12. B MAR 9,3,1,3. C MCAR 6,2,2,6. D identyczny widoczny rozkład 1/4,1/4,1/2 przy dwóch różnych mechanizmach.</desc>
+<rect width="900" height="520" fill="#f3f6fa"/>
+<g fill="#172f47" font-family="sans-serif"><text x="30" y="34" font-size="24" font-weight="bold">Papierowe etykiety: pełne i widoczne</text>
+<rect x="22" y="55" width="424" height="200" rx="12" fill="#dbeafe"/>
+<text x="37" y="83" font-size="19" font-weight="bold">A · Pełne etykiety</text>
+<rect x="44" y="104" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="58" y="137" font-size="22" font-weight="bold">AX 12</text>
+<rect x="238" y="104" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="252" y="137" font-size="22" font-weight="bold">AO 4</text>
+<rect x="44" y="168" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="58" y="201" font-size="22" font-weight="bold">BX 4</text>
+<rect x="238" y="168" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="252" y="201" font-size="22" font-weight="bold">BO 12</text>
+<rect x="474" y="55" width="424" height="200" rx="12" fill="#fef3c7"/>
+<text x="489" y="83" font-size="19" font-weight="bold">B · MAR (grupa G)</text>
+<rect x="496" y="104" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="510" y="137" font-size="22" font-weight="bold">AX 9</text>
+<rect x="690" y="104" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="704" y="137" font-size="22" font-weight="bold">AO 3</text>
+<rect x="496" y="168" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="510" y="201" font-size="22" font-weight="bold">BX 1</text>
+<rect x="690" y="168" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="704" y="201" font-size="22" font-weight="bold">BO 3</text>
+<rect x="22" y="278" width="424" height="200" rx="12" fill="#dcfce7"/>
+<text x="37" y="306" font-size="19" font-weight="bold">C · MCAR (stałe r)</text>
+<rect x="44" y="327" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="58" y="360" font-size="22" font-weight="bold">AX 6</text>
+<rect x="238" y="327" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="252" y="360" font-size="22" font-weight="bold">AO 2</text>
+<rect x="44" y="391" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="58" y="424" font-size="22" font-weight="bold">BX 2</text>
+<rect x="238" y="391" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="252" y="424" font-size="22" font-weight="bold">BO 6</text>
+<rect x="474" y="278" width="424" height="200" rx="12" fill="#ede9fe"/>
+<text x="489" y="306" font-size="19" font-weight="bold">D · Rozkład widoczny</text>
+<rect x="496" y="327" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="510" y="360" font-size="22" font-weight="bold">X 1/4</text>
+<rect x="690" y="327" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="704" y="360" font-size="22" font-weight="bold">O 1/4</text>
+<rect x="496" y="391" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="510" y="424" font-size="22" font-weight="bold">? 1/2</text>
+<rect x="690" y="391" width="177" height="51" rx="6" fill="#fff" stroke="#64748b"/><text x="704" y="424" font-size="22" font-weight="bold">p nierozstrz.</text>
+</g></svg>
