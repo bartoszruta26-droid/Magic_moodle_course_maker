@@ -1,0 +1,71 @@
+::PULM_FORM_2_1_IMPLIKATURA_01::Karta X jest w magazynie A. Co zapisano dosłownie {
+~Brak dostępu#To możliwa sugestia
+=Lokalizację X#Lokalizacja jest treścią D
+~Przyczynę niedostępności#Nie podano przyczyny
+}
+
+::PULM_FORM_2_1_IMPLIKATURA_02::Co odwołuje sugestię niedostępności bez zaprzeczenia lokalizacji {
+~X nie znajduje się w A#Przeczy D
+~Nie ma żadnej karty X#Przeczy istnieniu opisu
+=Magazyn A należy dziś do wystawy#Wyjątek zachowuje lokalizację
+}
+
+::PULM_FORM_2_1_IMPLIKATURA_03::Czy ten sam podpis w innym kontekście może nie sugerować tego samego {
+=Tak, kontekst wyznacza dodatkowe znaczenie#Tak, kontekst może odwołać sugestię
+~Nie, sugestia zawsze należy do słów#Dosłowność i sugestia są różne
+~Nie, każdy podpis ma jedno odczytanie#Odczytanie może być niejednoznaczne
+}
+
+::PULM_FORM_2_1_IMPLIKATURA_04::D mówi o braku legendy. Co stanowi sprzeczność przy stałej wersji {
+~Plan nie wymaga legendy#Drugie może odwołać sugestię
+=Plan ma legendę#Pierwsze przeczy D
+~Plan ma tytuł#Tytuł to odrębna informacja
+}
+
+::PULM_FORM_2_1_IMPLIKATURA_05::Co z dopiskiem o późniejszej wersji planu {
+=Zmienia zakres wersji#Rozdziel wersje
+~Automatycznie przeczy D#Nie dotyczy tej samej wersji
+~Dowodzi kompletności starego planu#Nie opisuje stanu wcześniejszego
+}
+
+::PULM_FORM_2_1_IMPLIKATURA_06::Wersja drukowana istnieje. Czy dosłownie przeczy cyfrowej {
+~Tak zawsze#Formaty mogą współistnieć
+~Tak jeśli nie ma jej w podpisie#Brak wzmianki nie jest zaprzeczeniem
+=Nie#Nie wypowiedziano negacji
+}
+
+::PULM_FORM_2_1_IMPLIKATURA_07::Ścisła reguła działu mówi o braku cyfrowych wersji. Co jeszcze trzeba znać {
+~Kolor okładki#Kolor nie określa działu
+~Atrakcyjność katalogu#Atrakcyjność nie jest warunkiem
+=Potwierdzoną przynależność do działu#Reguła musi dotyczyć obiektu
+}
+
+::PULM_FORM_2_1_IMPLIKATURA_08::Podpis zawiera numer 17 bez typu. Co zachować {
+~Wyłącznie archiwizację#Nie potwierdzono go
+=Obie możliwe interpretacje i numer#Typ pozostaje nieustalony
+~Wyłącznie aktualną etykietę#Nie potwierdzono go
+}
+
+::PULM_FORM_2_1_IMPLIKATURA_09::Reguła dotyczy niebieskich etykiet, brak koloru Q. Co wynika {
+=Nie ustalono warunku zastosowania reguły#Brak danych nie rozstrzyga warunku
+~Q nie ma niebieskiej etykiety#Nie ma przeczącego wpisu
+~Q jest otwarta#Nie potwierdzono przesłanki
+}
+
+::PULM_FORM_2_1_IMPLIKATURA_10::Q ma niebieską etykietę i reguła mówi o otwartej gablocie. Co wynika {
+=Gablota Q otwarta według modelu#Wniosek ma podaną regułę
+~Dostęp do wszystkich części makiety#Nie podano takiej reguły
+~Prawo przenoszenia Q#Nie formułujemy praw dostępu
+}
+
+::PULM_FORM_2_1_IMPLIKATURA_11::Osobna kartka może być wewnątrz lub poza oprawą. Który raport zachowuje niepewność {
+~Kartka na pewno poza oprawą#To tylko jedna możliwość
+~Kartka na pewno w oprawie#To druga możliwość
+=Typ kartki nieustalony#D nie ustala lokalizacji
+}
+
+::PULM_FORM_2_1_IMPLIKATURA_12::Co odróżnia anulowanie sugestii od sprzeczności {
+~Anulowanie zawsze neguje D#To byłoby zaprzeczenie D
+=Anulowanie zachowuje dosłowne D#Usuwamy dodatkowy wniosek
+~Każda zmiana tematu jest sprzeczna#Zmiana tematu nie jest automatycznie sprzecznością
+}
