@@ -2,54 +2,98 @@
 
 *Rozdział szczegółowy (podrozdział) tematu 1.1 — Wprowadzenie do bezpieczeństwa i higieny pracy w zawodzie masażysty*
 
+> Materiał dydaktyczny do niezależnego przeglądu specjalisty BHP i osoby właściwej w zawodzie. Zakres ćwiczeń: fikcyjne grafiki, organizacja pracy, ogląd opisów stanowisk i notatki. Nie wykonujemy masażu, rzeczywistych prób obciążeniowych, transferów ani kwalifikacji pacjentów. Według [informatora MEN Technik masażysta](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14) [1] kwalifikacji MED.10 nie można uzyskać przez kwalifikacyjny kurs zawodowy ani egzamin eksternistyczny zawodowy. Ten materiał pomocniczy nie daje tytułu, certyfikatu kwalifikacji ani prawa wykonywania zawodu.
+
 ## Dlaczego to ważne
 
-Trwała służba wymaga sprawnego terapeuty: profilaktyka obciążeń statycznych i dynamicznych (kręgosłup lędźwiowy, odcinek szyjny, nadgarstki — zespoły przeciążeniowe), rozgrzewka dłoni przed serią zabiegów, limity liczby masaży głębokich w dniu, rotacja technik i klientów, ergonomia transferu pacjenta, odpoczynek między sesjami. Zmęczony masażysta traci precyzję nacisku i czujność — dlatego dbałość o siebie jest elementem etyki zawodowej, nie egoizmem.
+Trwała służba wymaga sprawnego terapeuty: profilaktyka obciążeń statycznych i dynamicznych (kręgosłup lędźwiowy, odcinek szyjny, nadgarstki — zespoły przeciążeniowe), planowanie obciążeń i przerw, różnorodność czynności, dostępność odpowiedniego wyposażenia i odpoczynek. Nie ma jednej uniwersalnej liczby zabiegów wyznaczającej bezpieczną pracę; ocena zależy od kontekstu i rzeczywistego czasu obciążenia. Zmęczony masażysta traci precyzję nacisku i czujność — dlatego dbałość o siebie jest elementem etyki zawodowej, nie egoizmem.
 
 ## Istota zagadnienia — ujęcie systematyczne
 
 Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
 
 1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
+2. **Umiejętność (jak)** — analiza grafiku i stanowiska, rozpoznanie zgłoszenia zagrożenia, dokumentowanie i przekazywanie informacji.
 3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
 4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
 
-## Metodyka postępowania — krok po kroku
+## Metodyka organizacji pracy — fikcyjny audyt
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+Zadanie dotyczy bezpieczeństwa pracownika, nie doboru techniki zabiegowej. Przed zaplanowaniem czynności sprawdza się, czy w opisie stanowiska uwzględniono warunki pracy, czy wyposażenie jest sprawne, jakie obowiązki składają się na dzień i co należy zrobić przy zgłoszeniu zagrożenia. Wszelkie rzeczywiste zabiegi wymagają właściwych kwalifikacji i nadzoru oraz indywidualnej oceny. Nie istnieje uniwersalny sposób zakończenia ani pozycja odpowiednia dla każdego pacjenta.
+
+1. Wskaż planowane czynności i ich czas, łącznie z przygotowaniem oraz dokumentacją.
+2. Odczytaj zgłoszone zastrzeżenia do warunków stanowiska, bez sprawdzania ich na człowieku.
+3. Oddziel czynność o dużym obciążeniu od pracy administracyjnej i rzeczywistego odpoczynku.
+4. Ustal, kto w fikcyjnym modelu odpowiada za weryfikację bezpieczeństwa stanowiska.
+5. Zaplanuj sposób zgłoszenia zagrożenia i właściwego przekazania informacji.
+6. Zapisz ustalenia i ich ograniczenia; nie orzekaj o zdrowiu pracownika ani pacjenta.
 
 ## Scenariusz sytuacyjny (studium przypadku)
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+W modelowym gabinecie pomiędzy zaplanowanymi rezerwacjami pojawiają się dodatkowe czynności organizacyjne. Prowadzący prosi o wyjaśnienie, dlaczego samo wyliczenie liczby rezerwacji nie opisuje dziennego obciążenia. Nie kwalifikujemy pacjentów do zabiegów, nie proponujemy modyfikacji techniki na podstawie krótkiego opisu. W rzeczywistej sytuacji niepokojącego objawu lub stanu nagłego właściwa pomoc ma pierwszeństwo; przy bezpośrednim zagrożeniu życia lub zdrowia 112/999.
 
 ## Najczęstsze błędy początkujących
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
+- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — okoliczności mogą się zmienić; istotne informacje wymagają oceny osoby właściwej.
 - Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
+- Brak dokumentacji albo odtworzenie jej wyłącznie z pamięci — możliwy błąd jakości i zgodności z właściwymi wymaganiami; nie wydajemy oceny prawnej bez danych.
 - Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
 - Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
 
 ## Pytania utrwalające
 
-1. Omów mechanizmy leżące u podstaw: Bezpieczeństwo masażysty jako warunek trwałej służby. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
+1. Jakie rodzaje zagrożeń organizacyjnych i fizycznych występują w przedstawionym modelu pracy?
+2. Jak rozróżnisz zgłoszenie przeciążenia od rozpoznania choroby zawodowej?
+3. Jak sprawdzisz grafik, stan wyposażenia i możliwość uzyskania wsparcia bez wykonywania prób na człowieku?
+4. Jak udokumentujesz fikcyjne zgłoszenie zagrożenia i odpowiedzialność za jego sprawdzenie?
 5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
 
 ## Słowniczek minimalny
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+**Zagrożenie** – źródło możliwej szkody. **Ryzyko zawodowe** – ocena możliwych konsekwencji zagrożenia i prawdopodobieństwa ich wystąpienia w określonych warunkach. **Obciążenie statyczne** – utrzymywanie pozycji lub napięcia w czasie. **Zgłoszenie** – informacja wymagająca sprawdzenia, nie gotowe rozpoznanie. Pojęcia te odnosimy do organizacji stanowiska, nie do samodzielnej oceny zdrowia.
 
 ---
 
 **Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+
+
+## Pracownia A — bilans czasu i ryzyka
+
+[EU-OSHA](https://osha.europa.eu/en/themes/musculoskeletal-disorders) [2] wskazuje, że na ryzyko dolegliwości mięśniowo-szkieletowych wpływają współwystępujące czynniki fizyczne, organizacyjne i psychospołeczne. [CIOP-PIB](https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P30001831335539182278&html_klucz=19558&html_klucz_spis=&html_tresc_id=23666&html_tresc_root_id=23201) [3] omawia projektowanie stanowiska i organizację różnorodnych czynności w celu zmniejszenia niekorzystnych obciążeń. Nie wyprowadzamy z tych materiałów uniwersalnego limitu pracy w zawodzie ani nie sprawdzamy tolerancji wysiłku drugiej osoby.
+
+W modelu A czas dostępny w grafiku wynosi 360 minut. Cztery umowne rezerwacje po 50 minut zajmują 200 minut, przygotowanie i organizacja stanowiska 40 minut, czynności administracyjne 45 minut. Pozostaje 360 − 200 − 40 − 45 = 75 minut. To nie jest automatycznie czas odpoczynku, jeżeli nie wiadomo, w jakiej części jest dostępny na przerwę. W modelu B liczba rezerwacji jest identyczna, lecz administracja zajmuje 75 minut. Pozostaje 45 minut.
+
+| Pole | Model A [min] | Model B [min] |
+|---|---:|---:|
+| Cały dostępny czas | 360 | 360 |
+| Rezerwacje | 200 | 200 |
+| Przygotowanie | 40 | 40 |
+| Administracja | 45 | 75 |
+| Czas nieprzypisany | 75 | 45 |
+
+Odczytaj różnicę 30 minut. Ustal, czy w grafiku są niezaplanowane obowiązki i czy praca jest rzeczywiście możliwa w założonym czasie. Liczby mają znaczenie wyłącznie dla harmonogramu fikcyjnego; nie są zaleceniem liczby, długości ani rodzaju zabiegów dla masażysty. Ocena stanowiska wymaga dodatkowych danych o rodzaju obciążeń i właściwej oceny BHP.
+
+## Pracownia B — zgłoszenia pracownika i warunki stanowiska
+
+W dokumentacji szkoleniowej odróżnij pięć rodzajów informacji: opis zadania, warunki stanowiska, zgłoszenie trudności, podjęte działanie organizacyjne i osobę odpowiedzialną za weryfikację. Nie stwierdzaj urazu, choroby zawodowej ani zdolności do pracy na podstawie samego arkusza. Zgłoszenie powinno być potraktowane rzetelnie, nie jako dowód słabości charakteru. Poszukuj przyczyn organizacyjnych, a nie winnego.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| BM1 | W grafiku uwzględniono wyłącznie rezerwacje. | Dopisać rzeczywiste obowiązki i odróżnić czas nieprzypisany od odpoczynku. |
+| BM2 | Zgłoszono nieprawidłowość wyposażenia. | Nie używać niesprawnego stanowiska; skierować do właściwej weryfikacji. |
+| BM3 | Liczbę rezerwacji uznano za pełną miarę obciążenia. | Uwzględnić zakres czynności i warunki organizacyjne. |
+| BM4 | Zgłoszoną trudność określono jako chorobę zawodową. | Oznaczyć zgłoszenie i skierować do właściwej oceny, bez rozpoznawania. |
+| BM5 | Pracownik ma czekać z informacją o zagrożeniu do końca dnia. | Nie zasłaniać się harmonogramem; reagować zgodnie z procedurą. |
+| BM6 | Brak wpisu o problemach uznano za dowód bezpieczeństwa. | Sprawdzić kompletność dokumentacji i warunki zgłaszania. |
+
+Przygotuj jednozdaniową notatkę o nieprawidłowości i jedno zdanie o tym, czego nie ustalono. Przy rzeczywistym zagrożeniu nie wykonuje się kolejnej usługi tylko po to, aby zakończyć grafik. W warsztacie nie uczymy się podnosić ani przenosić pacjenta, nie testujemy ruchów i nie dobieramy siły.
+
+**[H5P — mapa bezpieczeństwa masażysty](../h5p/1_1_9_mapa_bezpieczenstwa_masazysty.h5p)**: klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz 3 decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabela BM1–6. Pakiet content-only, zależności w manifeście; jeszcze bez importu, testu odtwarzania i dostępności Moodle. 
+
+## Źródła
+
+1. MEN. [Informator o zawodzie Technik masażysta 325402](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
+2. EU-OSHA. [Musculoskeletal disorders](https://osha.europa.eu/en/themes/musculoskeletal-disorders), EN.
+3. CIOP-PIB. [Zapobieganie dolegliwościom układu mięśniowo-szkieletowego](https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P30001831335539182278&html_klucz=19558&html_klucz_spis=&html_tresc_id=23666&html_tresc_root_id=23201), PL. Odsyłacze odczytano 27.12.2026. Bez reprodukcji grafik; recenzja BHP i pilotaż Moodle pozostają otwarte.
 
 <!-- subch-v2 -->
