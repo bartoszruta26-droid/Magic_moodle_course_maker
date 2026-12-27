@@ -152,6 +152,33 @@ Przelicz niezależnie równania dla A2 i B, następnie sprawdź, czy wszystkie c
 [Wynik, wywiad, grupa i wniosek](h5p/12_1_wynik_wywiad_grupa_wniosek.h5p) — autorska klikana infografika pojęciowa, cztery wybierane etapy oraz trzy pytania decyzyjne z objaśnieniami. GIF: cztery klatki/3,2 s, bez zapętlenia. Autor: opracowanie kursowe z pomocą ChatGPT, 27.12.2026; bez cudzych zdjęć, dźwięku i danych osobowych. Tekstowa alternatywa: tablice D1–D3. Pakiet content-only, zależności w manifeście; działanie i dostępność na platformie docelowej do weryfikacji. Odrębna licencja publiczna materiału własnego nie została ustalona.
 
 
+## Pracownia E — wyniki niejednoznaczne, kompletność i kontekst deklaracji
+
+[STARD 2015](https://www.equator-network.org/wp-content/uploads/2015/03/STARD-2015-checklist.pdf) [7] przewiduje opis sposobu uwzględniania wyników niejednoznacznych i brakujących danych oraz przepływu uczestników. Wyjaśnienie tych elementów pomaga zrozumieć, dlaczego prosta deklaracja jakości badania nie wystarczy do oceny publikacji. [FDA, Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda) [8] rozróżnia miary trafności względem odpowiedniego standardu odniesienia od miar zgodności z metodą porównawczą. Jest to źródło poświęcone ocenie metod, a nie zalecenie do diagnostyki alergologicznej. W tym ćwiczeniu nie wykonuje się żadnego badania, ekspozycji ani kwalifikacji pacjenta.
+
+### Stanowisko E1. Dwie różne populacje dokumentów
+
+Fikcyjny rejestr obejmuje 120 kart. Dla 100 dostępna jest klasyfikacja referencyjna oraz wynik jednoznaczny, 8 zawiera wynik niejednoznaczny i klasyfikację referencyjną, 12 nie zawiera klasyfikacji referencyjnej. Zdefiniuj kategorie jako rozłączne. Udział kart z kompletnymi jednoznacznymi parami: 100/120 = 83,33%; wyniki niejednoznaczne z klasyfikacją: 8/120 = 6,67%; brak klasyfikacji: 12/120 = 10%. Wśród 108 kart z klasyfikacją jest 8/108, czyli 7,41% wyników niejednoznacznych. To różne mianowniki. Nie wolno usunąć 20 kart z opisu przepływu danych, nawet gdy nie są uwzględnione w pewnym obliczeniu. Nie oznacza to, że każda analiza powinna automatycznie przypisać wynikom niejednoznacznym status dodatni albo ujemny. Wymaga uzasadnienia metodologicznego.
+
+### Stanowisko E2. Sześć kart krytycznej lektury
+
+| Karta | Twierdzenie w modelu | Odpowiedź i uzasadnienie |
+|---|---|---|
+| EI1 | „Analizowano wszystkie 120 kart”, lecz tablica obejmuje 100. | Odróżnić zbiór rejestrowany od analizowanego; wskazać powody pominięcia 20. |
+| EI2 | Na wykresie braki połączono z wynikiem ujemnym. | Kategorie nie są równoważne; zachować status nieustalony. |
+| EI3 | 8 niejednoznacznych nazwano 8% pełnego rejestru. | Sprawdzić mianownik: 8/120 = 6,67%; 8/100 nie opisuje całego rejestru. |
+| EI4 | Dwie metody mają zgodne wskazania na 90% kart bez niezależnej klasyfikacji. | Zgodność nie jest dowodem trafności względem rzeczywistej choroby. |
+| EI5 | Zgodność z jednym laboratorium przeniesiono na wszystkie populacje. | Opisać przeznaczenie, skład grupy i ograniczenia uogólnienia. |
+| EI6 | W jednym streszczeniu pominięto wyniki niejednoznaczne bez wyjaśnienia. | Zaznaczyć lukę, sięgnąć do metod i diagramu przepływu; nie stwierdzać oszustwa na podstawie samego braku. |
+
+### Stanowisko E3. Model neutralnej odpowiedzi
+
+Uczestnik pisze dwuzdaniowy komentarz: w modelu dostępnych jest 100 kompletnych jednoznacznych par, przy czym 20 kart ma inne statusy danych; nie da się ustalić skutków pominięcia bez poznania ich rozkładu oraz zasad analizy. Jeśli źródło reklamowe powołuje się na taki wynik, należy sprawdzić, czy opisuje właśnie tę grupę i miarę, zamiast przenosić liczbę na osobę. Ocena: po dwa punkty za sześć kart i cztery za obliczenia oraz dwa za wskazanie ograniczenia porównania. Materiał nie służy wyznaczaniu progów, zmianie diety ani poradnictwu zdrowotnemu.
+
+### Stanowisko E4. Zapis decyzji o brakujących informacjach
+
+Prowadzący przekazuje dwie fikcyjne wersje abstraktu: pierwsza opisuje 120 kart, druga 100 bez wyjaśnienia. Uczestnik sporządza kartę korekty z datą, wersją, nazwą zmienionego pola i pytaniem do autora o kryteria wyłączenia. Nie zastępuje wartości na podstawie domysłu i zachowuje obie wersje do porównania. Jeżeli autor nie podaje danych, wniosek pozostaje ograniczony. Ta praktyka chroni czytelnika przed pozorną precyzją i przed nieuzasadnionym przypisaniem intencji osobie publikującej. Oceniamy przejrzystość raportowania, nie stan zdrowia.
+
 ## Bibliografia
 
 1. ASCIA. *Allergy Testing*. [Informacja o testach](https://allergy.org.au/patients/fast-facts/allergy-testing-2/).
@@ -161,5 +188,8 @@ Przelicz niezależnie równania dla A2 i B, następnie sprawdź, czy wszystkie c
 
 5. EAACI. [Guidelines on the diagnosis of IgE-mediated food allergy](https://eaaci.org/guidelines-position-papers/eaaci-guidelines-on-the-diagnosis-of-ige-mediated-food-allergy/), EN, wytyczna i omówienie wydawcy.
 6. AAAAI. [The myth of IgG food panel testing](https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/igg-food-test), EN; informacja towarzystwa. Oba źródła odczytano 27.12.2026; publiczne odsyłacze, bez reprodukcji materiałów.
+
+7. STARD 2015. [Checklist](https://www.equator-network.org/wp-content/uploads/2015/03/STARD-2015-checklist.pdf), pozycje 15–16, 19, EN.
+8. FDA. [Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda), sekcje 5–6, EN. Odsyłacze sprawdzono 27.12.2026.
 
 Źródła 1–4 sprawdzono 24.12.2026; niezależna recenzja i próba importu Moodle pozostają do wykonania.
