@@ -1551,6 +1551,25 @@ D. Uznać, że przyczyną jest stres
 
 ---
 
+### 25.1. Pracownia dokumentacyjna — czas, kontekst objawów i dostępność rozmowy
+
+[NICE NG98, pkt 1.5.1–1.5.2 oraz 1.8.1](https://www.nice.org.uk/guidance/ng98/chapter/recommendations) zaleca uwzględnianie potrzeb komunikacyjnych i funkcjonalnych osoby oraz dostosowanie środowiska do rozmowy. [GRACE-3](https://www.saem.org/publications/grace/grace-3) dla ostrego zawrotu głowy w oddziale ratunkowym wskazuje znaczenie czasu trwania i czynników wyzwalających. Niniejsze ćwiczenie łączy te zagadnienia wyłącznie na kartach fikcyjnych. Nie wykonujemy żadnych prób, nie wywołujemy zawrotów, nie oceniamy słuchu uczestników i nie ustalamy diagnostyki ani leczenia.
+
+W notatce rozdziel cztery pola: przebieg czasowy według relacji osoby, zgłoszony kontekst lub wyzwalacz, nową zmianę słuchu w stosunku do własnego stanu wcześniejszego oraz preferowany sposób przekazania informacji. Jeżeli czasu nie ustalono, nie wpisuj zera ani nie dopasowuj brakującej informacji do oczekiwanego rozpoznania. Rozpoznanie potrzeby profesjonalnej oceny i bezpieczeństwo mają pierwszeństwo przed kompletnością arkusza. Nagłe pogorszenie słuchu może wymagać pilnej oceny specjalistycznej; nowe objawy alarmowe wymagają odpowiedniej pomocy bez zwlekania. Zob. [NICE QS185, standard jakości 2](https://www.nice.org.uk/guidance/qs185/chapter/quality-statement-2-sudden-onset-of-hearing-loss).
+
+| Karta | Fikcyjna informacja | Weryfikacja dokumentacyjna |
+|---|---|---|
+| VIII-A | Trzy oddzielne epizody z przerwami bez objawów zapisano jako nieprzerwane zawroty. | Zachować opis epizodów i przerw. |
+| VIII-B | Nieznany czas początku wpisano jako „od dziś”. | Odnotować brak ustalonego czasu. |
+| VIII-C | Osoba zgłasza nagłe pogorszenie słuchu; wcześniejszy wynik orientacyjny był prawidłowy. | Rozdzielić oba momenty; nie opóźniać pilnej oceny. |
+| VIII-D | Zgłoszenie wyzwalacza automatycznie zapisano jako rozpoznanie choroby. | Oddzielić relację osoby od ustalania etiologii. |
+| VIII-E | Osoba prosi o zapis tekstowy, co uznano za niezdolność do decyzji. | Zapewnić preferowaną formę komunikacji, nie wnioskować o kompetencjach. |
+| VIII-F | Przekazanie informacji osobie towarzyszącej nazwano potwierdzeniem zrozumienia przez osobę badaną. | Ustalić właściwą rolę wsparcia i potwierdzić dostępność informacji. |
+
+**[H5P — cztery pola opisu trudności słuchowych i zawrotów](h5p/03_07_cztery_pola_opisu_sluchu_i_zawrotow.h5p)**: klikana infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabela VIII-A–F. Pakiet content-only wymaga bibliotek z manifestu; próba importu, dostępności i odtwarzania Moodle pozostaje otwarta. Źródła NICE NG98/QS185 i SAEM GRACE-3 sprawdzono 27.12.2026. Ocena dotyczy dokumentacji fikcyjnej, nie kwalifikacji do badania.
+
+---
+
 ## 26. Podsumowanie kliniczne
 
 Badanie VIII nerwu czaszkowego obejmuje dwa obszary: słuch i funkcję przedsionkową. W ocenie słuchu podstawowe znaczenie mają wywiad, oglądanie ucha, próby orientacyjne, Weber i Rinne oraz audiometria. W ocenie przedsionkowej kluczowe jest ustalenie czasu i wyzwalaczy zawrotów, opis oczopląsu, ocena stabilizacji spojrzenia, bezpieczeństwa chodu oraz właściwy dobór prób.
