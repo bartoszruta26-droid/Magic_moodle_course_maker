@@ -1,0 +1,3 @@
+# Multimedia 5.2
+
+[Synteza kliniczna – H5P](synteza.h5p): autorska klikana infografika, cztery hotspoty, animowany GIF 4 klatki/3,2 s bez zapętlenia, suwak porównawczy i trzy pytania z wyjaśnieniami. Alternatywa tekstowa: [praktyka](praktyka.md). Pakiet content-only, zależności w manifeście, render i import nieprzetestowane. [ESC – ocena bólu w klatce piersiowej](https://dam-assets.escardio.org/download/97c16c6cb32311f094f36eaea97c5913) EN, odsyłacz do ilustracji korelacji danych, licencja reprodukcji niepotwierdzona; [MedlinePlus](https://www.medlineplus.gov/lab-tests/how-to-understand-your-lab-results/) EN, odsyłacz do informacji o zakresach referencyjnych. Sprawdzono 27.12.2026.

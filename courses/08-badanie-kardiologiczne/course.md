@@ -128,6 +128,8 @@
 
 ### 5.2. Synteza kliniczna
 
+[Wykład](modul-05/05-02/rozdzial.md) · [Praktyka](modul-05/05-02/praktyka.md) · [Prowadzący](modul-05/05-02/prowadzacy.md) · [Multimedia i H5P](modul-05/05-02/media.md)
+
 - Prawdopodobieństwo wstępne
 - Wyniki rozbieżne
 - Znaczenie trendu
