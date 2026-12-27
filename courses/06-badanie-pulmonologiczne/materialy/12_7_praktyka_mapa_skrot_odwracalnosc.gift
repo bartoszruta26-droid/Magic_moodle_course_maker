@@ -1,0 +1,71 @@
+::PULM_FORM_12_07_MAPA_01::Co oznacza odwracalność mapy z ustaloną legendą {
+=Możliwość jednoznacznego odzyskania każdego oryginału#Tak, ważna jest jednoznaczność w dziedzinie
+~Wyłącznie krótszy zapis#Długość nie przesądza o odwracalności
+~Dowolny wybór legendy#Legenda musi być ustalona
+}
+
+::PULM_FORM_12_07_MAPA_02::Dwie legendy zamieniają X i Y. Co daje ciąg X Y {
+=Dwie warunkowe rekonstrukcje#Bez wyboru legendy pozostają możliwości
+~Zawsze A B#To wynik tylko jednej legendy
+~Zawsze B A#To wynik tylko drugiej legendy
+}
+
+::PULM_FORM_12_07_MAPA_03::Co zachowują obie legendy przy X X Y {
+=Długość trzy#Obie zachowują trzy elementy
+~Pierwszą nazwę A#Nazwa zależy od legendy
+~Pierwszą nazwę B#Nazwa zależy od legendy
+}
+
+::PULM_FORM_12_07_MAPA_04::Jaki zapis G odpowiada A A B A {
+=2A 1B 1A#Kolejne grupy pozostają oddzielne
+~3A 1B#Łączy niesąsiadujące A
+~1A 1B#Gubi dwa wystąpienia
+}
+
+::PULM_FORM_12_07_MAPA_05::Jak rozwinąć 2B 1C 3A {
+=B B C A A A#Rozwijamy pary w kolejności
+~B C A#Brakuje powtórzeń
+~A A A C B B#Odwrócono kolejność
+}
+
+::PULM_FORM_12_07_MAPA_06::Co zachowuje usunięcie liter z G {
+=Liczby elementów w grupach#Liczby pozostają
+~Nazwy liter#Etykiety usunięto
+~Pełną sekwencję#Różne ciągi mogą mieć te same liczby
+}
+
+::PULM_FORM_12_07_MAPA_07::Co można odczytać z M3 o wartości dwa i cztery {
+=Dwa A i cztery elementy#To pola zdefiniowane w mapie
+~Pierwszy znak to A#Kolejność nie jest zapisana
+~Dokładnie jeden B#Nie zapisano rozkładu innych liter
+}
+
+::PULM_FORM_12_07_MAPA_08::Dlaczego M3 dla cztery i cztery daje jeden ciąg {
+=Wszystkie elementy muszą być A#To szczególny przypadek
+~Każda mapa jest odwracalna#Jeden przykład nie dowodzi ogólnej własności
+~Każdy wynik M3 ma jedną rekonstrukcję#Wynik dwa i cztery ma wiele możliwości
+}
+
+::PULM_FORM_12_07_MAPA_09::D1 A A B C i D2 A B A C mają tę samą liczebność. Co utracono {
+=Kolejność#Skład nie wyznacza ułożenia
+~Liczbę A#Obie mają dwa A
+~Liczbę wszystkich elementów#Obie mają cztery elementy
+}
+
+::PULM_FORM_12_07_MAPA_10::A i B po dwóch mapach dają koło. Co wiadomo {
+=Nie rozróżnimy A i B z samego koła#Dwa oryginały mają wspólny wynik
+~Koło zawsze oznacza A#B także daje koło
+~Zmieniono tylko długość#Utracono rozróżnienie etykiet
+}
+
+::PULM_FORM_12_07_MAPA_11::Czy zastąpienie koła etykietą P odzyskuje usunięty znak {
+=Nie, to nowa nazwa wspólnego wyniku#Czytelność nie odtwarza informacji
+~Tak, bo P jest literą#Litera nie rozróżnia A i B
+~Tak, bo forma jest czytelniejsza#Czytelniejszy skrót nadal jest skrótem
+}
+
+::PULM_FORM_12_07_MAPA_12::Co dowodzi zachowany oryginał obok skrótu {
+=Oryginał można odczytać z odrębnej kartki#Dodatkowa informacja nie zmienia mapy
+~Sam skrót stał się odwracalny#Wspólny wynik mapy może nadal mieć wiele źródeł
+~Oba zapisy są zawsze tym samym#Postaci i zakres informacji są różne
+}
