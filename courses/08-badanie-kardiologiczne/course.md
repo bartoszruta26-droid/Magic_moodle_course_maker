@@ -136,6 +136,8 @@
 
 ### 5.3. Plan postępowania
 
+[Wykład](modul-05/05-03/rozdzial.md) · [Praktyka](modul-05/05-03/praktyka.md) · [Prowadzący](modul-05/05-03/prowadzacy.md) · [Multimedia i H5P](modul-05/05-03/media.md)
+
 - Priorytety i konsultacje
 - Wspólna decyzja
 - Kontrola i objawy alarmowe
