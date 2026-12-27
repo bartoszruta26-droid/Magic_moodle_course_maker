@@ -1185,3 +1185,31 @@ Właściwa ocena neurologiczna łączy dokładność badania, krytyczną interpr
 5. W terapii przeciwdrobnoustrojowej należy uwzględnić antybiogram, lokalną oporność, funkcję nerek, alergie, ciążę i możliwe interakcje.
 6. Każda istotna zmiana wytycznych WHO, NICE, EAN/ESCMID, ESCMID, ECDC lub polskich zaleceń powinna skutkować przeglądem tego rozdziału.
 7. Rozdział jest materiałem edukacyjnym. Nie upoważnia do wykonywania procedur ani podejmowania decyzji wykraczających poza kwalifikacje i uprawnienia zawodowe.
+
+## 31. Pracownia: niepełna diagnostyka a pilne przekazanie
+
+W [NICE NG240 – uzasadnienie zaleceń](https://www.nice.org.uk/guidance/ng240/chapter/Rationale-and-impact) opisano ograniczenia pojedynczych prawidłowych markerów krwi oraz brak jednego lub kilku typowych objawów. Takie informacje nie uzasadniają samodzielnego wykluczenia ciężkiego zakażenia. [WHO – wytyczne 2025](https://www.who.int/publications/i/item/9789240108042) wskazują konieczność pilnego profesjonalnego postępowania przy podejrzeniu ostrego zapalenia opon. W ćwiczeniu nie wykonuje się badań, nie pobiera materiałów, nie dobiera leków, nie ustala etiologii. W realnej sytuacji podejrzenia neuroinfekcji należy zapewnić niezwłoczną odpowiednią pomoc medyczną; przy bezpośrednim zagrożeniu zdrowia lub życia 112/999.
+
+### 31.1. Stacja A — status wyniku i czas materiału
+
+| Karta | Fikcyjna informacja | Wniosek do przekazania |
+|---|---|---|
+| ZO1 | Odnotowano pobranie materiału, nie ma raportu. | Wynik oczekiwany, nie ujemny. |
+| ZO2 | Raport określa pojedynczy marker jako prawidłowy. | Granica wniosku dotyczy opisanego parametru; nie wyklucza ciężkiego zakażenia. |
+| ZO3 | Raport z wcześniejszego materiału, obecnie nowa relacja o pogorszeniu. | Zachować czas, źródło i aktualną zmianę; pilna ocena. |
+
+Student przygotowuje trzyzdaniowy modelowy komunikat: czego dotyczy materiał, jaki status wyniku jest dostępny oraz co należy przekazać właściwemu zespołowi. Nie zapisuje klinicznie potwierdzonego rozpoznania z karty dydaktycznej.
+
+### 31.2. Stacja B — brak charakterystycznego objawu
+
+[CDC – Meningococcal Disease Symptoms and Complications](https://www.cdc.gov/meningococcal/symptoms/index.html) (aktualizacja 6.03.2026) przypomina o możliwym szybkim pogorszeniu oraz odmienności obrazu u niemowląt. Nie przenosimy kryteriów dorosłych na dzieci ani nie czekamy na wystąpienie kompletnego obrazu. Karty opisują wyłącznie hipotetyczne dokumenty.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| ZO4 | Brak opisu sztywności karku przepisano jako brak neuroinfekcji. | Nie utożsamiać braku opisu z nieobecnością objawu ani wykluczeniem choroby. |
+| ZO5 | Raport dotyczący jednego zakresu badań nazwano wynikiem wszystkich badań. | Sprawdzić zakres i jawne luki, nie uogólniać. |
+| ZO6 | Nowe ciężkie zaburzenia świadomości, ktoś czeka na komplet dokumentów. | W realnym zagrożeniu natychmiastowa pomoc, bez zwłoki. |
+
+### 31.3. H5P i kontrola wiedzy
+
+[H5P: status wyniku w neuroinfekcji](h5p/11_06_status_wyniku_neuroinfekcja.h5p) — cztery aktywne obszary, obrazy porównawcze, autorski GIF 3,2 s i trzy pytania. Alternatywa tekstowa: tabele ZO1–6. Grafiki opracowane na potrzeby kursu 27.12.2026, bez danych pacjentów. Po 1 pkt za rozpoznanie błędu i uzasadnienie, maks. 12. Nie ocenia kwalifikacji klinicznych. Źródła WHO, NICE i CDC odczytano 27.12.2026; bez kopiowania grafik. Recenzja kliniczna i test H5P w Moodle pozostają otwarte.

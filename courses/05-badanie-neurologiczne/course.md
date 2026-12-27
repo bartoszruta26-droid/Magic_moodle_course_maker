@@ -860,6 +860,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Diagnostyka różnicowa przyczyn neurologicznych i poz neurologicznych
 
 ### 11.6. Zakażenia ośrodkowego układu nerwowego
+- [H5P: status wyniku w neuroinfekcji](h5p/11_06_status_wyniku_neuroinfekcja.h5p)
 - Zapalenie opon mózgowo-rdzeniowych
 - Zapalenie mózgu
 - Ropień mózgu
