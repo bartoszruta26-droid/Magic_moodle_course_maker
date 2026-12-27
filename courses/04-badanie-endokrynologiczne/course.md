@@ -549,6 +549,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Przeciwciała anty-TPO i anty-TG
 - Przeciwciała przeciw receptorowi TSH (TRAb/TSI)
 - Tyreoglobulina w określonych wskazaniach
+- [Warsztat granicy i metody Tg](4_5_diagnostyka_chorob_tarczycy.md#tg-granica-i-metoda) · [H5P](h5p/04_05_cztery_pola_tyreoglobuliny.h5p)
 - Kalcytonina w diagnostyce raka rdzeniastego
 - Interpretacja wzorców pierwotnej i centralnej niedoczynności
 - Interpretacja wzorców nadczynności i tyreotoksykozy

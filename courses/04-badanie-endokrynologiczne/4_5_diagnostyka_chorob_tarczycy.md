@@ -372,6 +372,23 @@ Tg nie jest zalecanym rutynowym badaniem przesiewowym u osoby z niespecyficznymi
 
 W seryjnym monitorowaniu należy, o ile to możliwe, stosować tę samą metodę i oznaczać anty-TG przy każdym pomiarze Tg. U pacjentów z dodatnimi anty-TG nie należy opierać całego monitorowania na samym Tg; istotną rolę odgrywa obrazowanie i ocena trendu przeciwciał w tym samym laboratorium.
 
+<a id="tg-granica-i-metoda"></a>
+
+#### 9.4.1. Granica raportowania, status TgAb i porównywalność serii
+
+[ATA 2025, zalecenia dotyczące kontroli DTC](https://doi.org/10.1177/10507256251363120) podkreślają znaczenie oznaczenia przeciwciał anty-Tg przy interpretacji Tg i stosowania porównywalnych metod w obserwacji podłużnej. [ATA Laboratory Services Library, Thyroglobulin Assays](https://www.thyroid.org/professionals/laboratory-services-library/thyroglobulin-tg-assays/) opisuje również różnicę między granicą ilościowego oznaczania TgAb (LoQ) a punktami odcięcia wykorzystywanymi w rozpoznawaniu autoimmunologicznej choroby tarczycy. Punkt odcięcia dla jednego zastosowania nie jest automatycznie właściwy dla oceny potencjalnej interferencji. [ETA 2026, zalecenie 29](https://pmc.ncbi.nlm.nih.gov/articles/PMC13482799/) wskazuje, że znaczna niezgodność niskiego wyniku Tg z obrazem klinicznym może wymagać specjalistycznego rozważenia efektu haka. Nie opisujemy metod ingerencji w próbkę, nie wykonujemy oznaczeń ani nie rozstrzygamy stanu choroby.
+
+| Karta | Modelowy raport | Właściwy odczyt |
+|---|---|---|
+| TG1 | Wartość Tg zapisana jako poniżej granicy L | Zachować nierówność; nie zastępować przez zero lub L. |
+| TG2 | Dwa wyniki pochodzą z różnych platform | Odnotować metody; kierunek zmiany biologicznej nieustalony. |
+| TG3 | Brak oznaczenia TgAb przy Tg | Nie dopisywać ujemnego wyniku przeciwciał. |
+| TG4 | Wynik TgAb opisano względem progu używanego w autoimmunizacji | Nie utożsamiać progu diagnostycznego z granicą potencjalnej interferencji. |
+| TG5 | Niski Tg przy wyraźnie niezgodnych innych danych | Zachować rozbieżność i przekazać do właściwej oceny; nie wykluczać choroby. |
+| TG6 | Oznaczenie wykonano po innym oficjalnie opisanym rodzaju leczenia | Zachować kontekst; nie przenosić automatycznie progów i oczekiwań. |
+
+**Ćwiczenie:** porównaj dwa fikcyjne raporty „<L” i „L”. Pierwszy zapis nie określa dokładnego stężenia poniżej granicy; drugi przedstawia wartość równą L. Nie wolno obliczać procentowej zmiany, przyjmując pierwszy wynik jako zero. Oceniane są poprawne zachowanie znaku, metody, źródła i ograniczeń, nie indywidualna klasyfikacja kliniczna. [H5P — cztery pola tyreoglobuliny](h5p/04_05_cztery_pola_tyreoglobuliny.h5p): cztery hotspoty, cztery slajdy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z osobnymi objaśnieniami. Alternatywa tekstowa: tabela i opis. Pakiet content-only, import i renderowanie Moodle oraz niezależna recenzja kliniczna pozostają otwarte.
+
 ### 9.5. Praktyczna reguła
 
 **Tg jest markerem tkanki pochodzenia pęcherzykowego, a nie uniwersalnym testem raka tarczycy.** Wynik nie może zastąpić USG, oceny cytologicznej, stratygrafii ryzyka ani konsultacji zespołu prowadzącego.
@@ -1332,6 +1349,8 @@ Uczestnik:
 26. European Society for Paediatric Endocrinology. **Clinical resources and consensus statements in paediatric endocrinology.** Dostęp: https://www.eurospe.org/
 
 27. International Council for Standardization in Haematology / laboratory medicine resources. **Quality assurance and biological variation resources.** Dostęp: https://www.eflm.eu/
+
+28. American Thyroid Association. [Thyroglobulin (Tg) Assays](https://www.thyroid.org/professionals/laboratory-services-library/thyroglobulin-tg-assays/), EN, odczyt 27.12.2026.
 
 ### Uwaga dotycząca bibliografii
 
