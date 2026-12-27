@@ -1385,3 +1385,26 @@ Rzetelna ocena neurologiczna wymaga uważności na zmiany, pokory wobec ogranicz
 Wytyczne z 2025 i 2026 r. aktualizują część wcześniejszych zaleceń, ale nie oznacza to, że każda nowa rekomendacja ma wysoki poziom pewności. W dokumencie rozróżniono rekomendacje oparte na dowodach, zalecenia warunkowe i konsensus ekspertów. W szczególności decyzje o docelowym ciśnieniu, odwracaniu antykoagulacji, osmoterapii, monitorowaniu ICP i interwencjach neurochirurgicznych wymagają odniesienia do pełnego tekstu wytycznych, aktualnej charakterystyki leków, dostępności i protokołu lokalnego.
 
 **Materiał edukacyjny.** Nie stanowi indywidualnej porady medycznej ani samodzielnej instrukcji leczenia. W każdym stanie nagłym należy uruchomić właściwy system pomocy i działać w granicach kompetencji zawodowych.
+
+
+## 28. Warsztat komunikacji alarmowej — nagły ból głowy i niepełna informacja o początku
+
+Polski portal [Pacjent.gov.pl](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar) [13] uwzględnia nagły silny ból głowy, niekiedy z wymiotami lub zmianą świadomości, wśród możliwych objawów udaru. [NICE NG228](https://www.nice.org.uk/guidance/ng228/chapter/Recommendations) [6] dotyczy rozpoznawania krwawienia podpajęczynówkowego; nagły bardzo silny ból głowy wymaga pilnej oceny, również bez stwierdzonego niedowładu. AHA/ASA [4] wskazuje na znaczenie szybkiego rozpoznania podejrzenia udaru i przekazania do odpowiedniej opieki. W rzeczywistej sytuacji podejrzenia udaru lub krwawienia śródczaszkowego natychmiast wezwij pomoc 112/999 i stosuj się do poleceń dyspozytora. Nie czekaj na pełne zebranie danych, nie wykonuj prób prowokacyjnych, nie podawaj samodzielnie leków.
+
+### Stacja dokumentacji: cztery pola przekazu
+
+Modelowy zapis: o 8:00 świadek rozmawiał z osobą bez zauważonych nieprawidłowości; o 8:20 osoba zgłosiła nagły silny ból głowy; o 8:24 świadek zauważył zmianę zachowania. Nie wiadomo, czy 8:20 jest dokładnym początkiem bólu. Rozróżnij czas ostatniego zaobserwowanego stanu wyjściowego, czas zgłoszenia i czas obserwacji zmiany. Zapisz te informacje zgodnie ze źródłem, nie opóźniając w modelu wezwania pomocy. Uczestnicy nie dzwonią na prawdziwy numer ratunkowy, nie odgrywają badania neurologicznego ani procedur intubacji czy podawania leków.
+
+| Karta | Modelowy problem | Klucz |
+|---|---|---|
+| KH1 | Brak niedowładu przy nagłym bardzo silnym bólu głowy. | Nie wykluczać stanu nagłego; natychmiastowa pomoc w realnej sytuacji. |
+| KH2 | Świadek nie zna chwili pojawienia się objawów. | Jawnie zapisać niepewność, nie opóźniać pomocy. |
+| KH3 | O 8:24 zmienione zachowanie, wcześniej ból. | Rozdzielić ujawnione zdarzenia w chronologii. |
+| KH4 | Starszy opis badania nie zawiera zmian ostrych. | Nie zastępować aktualnej pilnej oceny wcześniejszym wynikiem. |
+| KH5 | Uczestnik chce samodzielnie wybrać lek. | Nie podawać leków na podstawie karty. |
+| KH6 | Zgłoszenie obejmuje niepotwierdzoną informację o lekach. | Przekazać źródło i niepewność właściwemu personelowi bez zwłoki. |
+
+**[H5P — cztery pola komunikatu alarmowego](h5p/11_03_cztery_pola_komunikatu_alarmowego.h5p)**: autorska klikana infografika, cztery wybierane etapy pojęciowe, trzy decyzje i GIF 4 klatki/3,2 s bez zapętlenia. Alternatywa tekstowa: sześć kart. Pakiet content-only; import, odtwarzanie i dostępność pozostają otwarte. Nie zastępuje postępowania ratunkowego.
+
+13. [Pacjent.gov.pl – Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar), PL.
+14. [American Stroke Association – Hemorrhagic Stroke](https://www.stroke.org/en/about-stroke/types-of-stroke/hemorrhagic-strokes-bleeds), EN. Publiczne źródła odczytano 27.12.2026, bez powielania grafik; numer ratunkowy w Polsce 112/999, nie amerykański 911.

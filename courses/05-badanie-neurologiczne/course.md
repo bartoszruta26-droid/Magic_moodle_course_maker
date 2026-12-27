@@ -830,6 +830,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Różnicowanie z naśladowcami udaru
 
 ### 11.3. Krwotok śródczaszkowy i wzrost ciśnienia śródczaszkowego
+
+[H5P – cztery pola komunikatu alarmowego](h5p/11_03_cztery_pola_komunikatu_alarmowego.h5p)
 - Krwotok śródmózgowy
 - Krwotok podpajęczynówkowy
 - Objawy wgłobienia
