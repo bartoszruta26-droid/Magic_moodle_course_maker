@@ -81,6 +81,36 @@ W [KKK 2221–2226](https://www.vatican.va/content/catechism/en/part_three/secti
 
 Uczestnik odpowiada na sześć kart i na zakończenie przedstawia jedną poprawioną informację neutralną. W modelu cztery z sześciu odpowiedzi prawidłowo rozróżniają normę i przykład, a trzy podają także źródło. 4/6 = 66,7%; 3/6 = 50%. Odsetki opisują jakość szkoleniowych tekstów, nie postawę religijną rodziców. Animowany H5P pozostaje powtórzeniem wcześniejszych pojęć; nie zawiera procedury udzielania sakramentu.
 
+## 9. Pracownia E — rodzice, chrzestni i wspólnota jako odrębne podmioty odpowiedzialności
+
+Kan. 872 KPK opisuje funkcję chrzestnego, którego w miarę możliwości przewiduje się dla osoby mającej przyjąć chrzest. W odniesieniu do dziecka zadanie to związane jest ze współpracą z rodzicami i późniejszym wspieraniem życia chrześcijańskiego. Kan. 873 określa dopuszczalny układ liczby chrzestnych, a kan. 874 warunki dotyczące ich dopuszczenia do funkcji. Zob. [łaciński tekst księgi IV KPK](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIV_la.html) [8] i [hiszpański przekład kan. 872–874](https://www.vatican.va/archive/cod-iuris-canonici/esp/documents/cic_libro4_cann872-874_sp.html) [9]. Nie utożsamiaj funkcji chrzestnego z odpowiedzialnością rodzicielską, prawem opieki nad dzieckiem ani kompetencją do rozstrzygania warunków chrztu. Nie oceniamy rzeczywistych kandydatów i nie wydajemy żadnych potwierdzeń ich statusu.
+
+### Stacja E1. Mapa zakresu przepisów
+
+Przygotuj cztery fikcyjne kartoniki opisujące wyłącznie zagadnienie: przygotowanie rodziców, warunki godziwego chrztu, funkcja chrzestnego i dalsza formacja. Zespół dopasowuje kartoniki do odpowiednich numerów kanonów i wyjaśnia, dlaczego przedstawione zagadnienia powinny pozostać odrębne. Nie sporządzamy dokumentów chrzcielnych, nie imitujemy rozmowy kwalifikacyjnej, nie wymyślamy kryteriów odmowy. Gdy kursant nie zna lokalnych postanowień albo napotyka różnice wyznaniowe, zadanie polega na wskazaniu brakującego źródła, nie na wydaniu osądu.
+
+| Zagadnienie | Odpowiedni punkt odniesienia | Czego nie rozstrzyga samodzielnie katecheta |
+|---|---|---|
+| Przygotowanie | Kan. 851 nr 2 | Dopuszczenia lub ważności sakramentu. |
+| Warunki godziwości | Kan. 868 z aktualnymi zmianami | Indywidualnej sprawy rodziny. |
+| Funkcja chrzestnego | Kan. 872–874 | Statusu lub dopuszczalności konkretnego kandydata. |
+| Dalsza formacja | Kan. 774 §2, KKK 1255 | Przyszłych przekonań dziecka i jego sumienia. |
+
+### Stacja E2. Język wspólnej odpowiedzialności i dostępności materiału
+
+W [Kompendium Katechizmu](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html) [10] odpowiedzialność za przygotowanie i rozwijanie wiary jest omówiona również w odniesieniu do chrzestnych i wspólnoty. W ramach nauki przygotuj zwięzły materiał skierowany do fikcyjnej grupy rodziców. Opisz, że katecheza objaśnia sens i znaczenie odpowiedzialności, ale nie jest zastępstwem dla właściwej rozmowy duszpasterskiej. Zaproponuj formę tekstową dla osoby, która nie może skorzystać z materiału audio, oraz język prosty dla osoby nieznającej pojęć kanonicznych. Nie pytaj o prywatne okoliczności chrztu ani o deklaracje dotyczące rzeczywistej rodziny.
+
+| Karta | Modelowy problem | Kierunek oceny |
+|---|---|---|
+| CH13 | Od chrzestnych oczekuje się zastąpienia rodziców we wszystkich decyzjach. | Rozróżnić funkcje i odpowiedzialność; nie przesądzać cywilnych uprawnień. |
+| CH14 | Samo uczestnictwo w warsztacie przedstawiono jako potwierdzenie dopuszczenia chrzestnego. | Oddzielić naukę od właściwej decyzji kanonicznej. |
+| CH15 | Lokalny formularz uznano za pełny tekst prawa powszechnego. | Odszukać właściwy przepis i sprawdzić zakres lokalnego wymagania. |
+| CH16 | W tekście hiszpańskim znaleziono odmienne słowo i uznano je za inną normę. | Porównać tekst łaciński i numer kanonu. |
+| CH17 | Nieczytelne opracowanie nazwano dowodem braku zainteresowania rodziców. | Dostosować formę informacji, nie przypisywać motywacji. |
+| CH18 | Uczestnika prosi się o ujawnienie danych osoby rozważanej jako chrzestny. | Stosować wyłącznie modelowe role bez danych rzeczywistych osób. |
+
+Uzasadnij odpowiedź na każdą kartę, wskaż numer źródłowy, jeżeli dotyczy normy, i zaproponuj sposób przekazania informacji w granicach kompetencji. Ocenie podlega dokładność analizy, a nie zachowanie czy życie religijne rzeczywistych rodzin. W wyjątkowych sprawach, które mogą zależeć od innych norm lub okoliczności, należy zaznaczyć potrzebę konsultacji kanonistycznej. Nie przenosimy reguł KPK automatycznie na inne tradycje.
+
 ## Źródła
 
 1. KPK. [Księga IV, kan. 834–878](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann834-878_en.html), kan. 851, 868, EN; z odsyłaczem do zmiany z 2016 r.
@@ -91,5 +121,9 @@ Uczestnik odpowiada na sześć kart i na zakończenie przedstawia jedną poprawi
 5. KPK. [Liber III, cann. 747–833](https://press.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIII_la.html), kan. 774, 776, 779, LA.
 6. KPK. [Кодекс канонического права](https://press.vatican.va/archive/cod-iuris-canonici/russian/codex-iuris-canonici_ru.html), kan. 774, 776, 779, RU; ten sam dokument w przekładzie.
 7. KKK. [The Duties of Family Members](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), 2221–2226, EN.
+
+8. KPK. [Liber IV, cann. 834–1253](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIV_la.html), kan. 872–874, LA.
+9. KPK. [Libro IV, cann. 872–874](https://www.vatican.va/archive/cod-iuris-canonici/esp/documents/cic_libro4_cann872-874_sp.html), ES, ten sam kodeks w przekładzie.
+10. Stolica Apostolska. [Kompendium KKK](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html), EN. Odsyłacze bez reprodukcji.
 
 Odsyłacze odczytano 27.12.2026; bez reprodukcji. Autorskie ćwiczenia i grafika. Materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
