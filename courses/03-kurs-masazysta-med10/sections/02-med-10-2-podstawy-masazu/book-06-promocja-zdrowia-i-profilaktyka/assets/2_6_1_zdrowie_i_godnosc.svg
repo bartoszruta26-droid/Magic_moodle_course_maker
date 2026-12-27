@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="510" viewBox="0 0 920 510" role="img" aria-labelledby="title desc">
+<title id="title">Zdrowie, dobrostan, kontekst i godność</title>
+<desc id="desc">Trzy pola opisowe: Z zakres pojęcia WHO, D aspekty dobrostanu, K kontekst materiału. G godność równa i bezwarunkowa, nie wynik obliczenia. Własny schemat dydaktyczny.</desc>
+<rect width="920" height="510" fill="#f3f5f9"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="30" y="40" font-weight="bold" font-size="25">Z-D-K-G: cztery odrębne pola</text>
+<rect x="30" y="62" width="860" height="85" rx="14" fill="#dbeafe" stroke="#315f8a"/>
+<text x="48" y="93" font-size="22" font-weight="bold">Z • zakres pojęcia WHO</text>
+<text x="48" y="122" font-size="18">Nie tylko brak choroby; definicja nie jest skalą oceny.</text>
+<rect x="30" y="162" width="860" height="85" rx="14" fill="#fef3c7" stroke="#93681d"/>
+<text x="48" y="193" font-size="22" font-weight="bold">D • aspekty dobrostanu</text>
+<text x="48" y="222" font-size="18">Fizyczny, psychiczny, społeczny; nie sumujemy ich w zadaniu.</text>
+<rect x="30" y="262" width="860" height="85" rx="14" fill="#dcfce7" stroke="#376c4d"/>
+<text x="48" y="293" font-size="22" font-weight="bold">K • kontekst informacji</text>
+<text x="48" y="322" font-size="18">Opis formatu i środowiska nie jest oceną odbiorcy.</text>
+<rect x="30" y="365" width="860" height="102" rx="14" fill="#ede9fe" stroke="#67558b" stroke-width="2"/>
+<text x="48" y="400" font-size="24" font-weight="bold">G • godność bezwarunkowa</text>
+<text x="48" y="430" font-size="18">Równość w godności niezależna od opisu zdrowia.</text>
+<text x="48" y="452" font-size="16">Nie jest wynikiem trzech pozostałych pól.</text>
+<text x="30" y="493" font-size="15">Autorska karta dydaktyczna • nie klasyfikacja WHO, badanie lub ocena osoby.</text>
+</g>
+</svg>
