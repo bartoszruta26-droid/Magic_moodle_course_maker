@@ -1,0 +1,89 @@
+# 101.7. Prawo kanoniczne — źródła, zakres i odpowiedzialna interpretacja
+
+> Materiał roboczy kursu katechetycznego. Rekonstrukcja do porównania z oryginalnym programem, do niezależnej recenzji kanonistycznej i teologicznej. Nie jest indywidualną poradą prawną, podstawą do rozstrzygania spraw osób ani potwierdzeniem urzędu kościelnego.
+
+## 1. Cel formacyjny
+
+Prawo kanoniczne porządkuje życie widzialnej wspólnoty Kościoła, określa prawa i obowiązki, zasady sprawowania urzędów, odpowiedzialność i właściwe procedury. Nie wyczerpuje tajemnicy Kościoła, nie zastępuje Ewangelii ani osobistej formacji sumienia. W przemówieniu do uczestników kongresu na Papieskim Uniwersytecie Gregoriańskim z 23 października 2026 r. Leon XIV wskazał na potrzebę badania źródeł, tradycji kanonistycznej i zasad teologicznych w służbie sprawiedliwości [1]. Odpowiedzialne studiowanie prawa wymaga zarówno dokładności tekstowej, jak i uznania granic własnej kompetencji.
+
+Po zajęciach uczestnik rozpoznaje dwa główne kodeksy katolickiego prawa kanonicznego, rozróżnia ich zakres, umie przeczytać odsyłacz do kanonu, paragrafu i aktu zmieniającego prawo oraz potrafi sporządzić krótką notatkę o tym, czego jeszcze nie ustalono. Oceniana jest umiejętność pracy z dokumentami, nie przynależność do Kościoła, stan sumienia czy uprawnienia osoby.
+
+## 2. Dwa kodeksy i różnorodność tradycji
+
+Kan. 1 Kodeksu prawa kanonicznego (KPK, łac. CIC) określa jego zakres jako Kościół łaciński [2]. Kan. 1 Kodeksu kanonów Kościołów wschodnich (CCEO) dotyczy katolickich Kościołów wschodnich, z uwzględnieniem wyraźnie określonych regulacji odnoszących się do relacji z Kościołem łacińskim [3]. Nie można zatem wnioskować, że pojedynczy przepis KPK stosuje się bez różnicy do całej rzeczywistości katolickiej. Nie można też przypisywać CCEO charakteru kodeksu wszystkich Kościołów chrześcijańskich tradycji wschodniej.
+
+| Pojęcie | Pytanie kontrolne |
+|---|---|
+| KPK / CIC | Czy analizowany przepis dotyczy porządku prawnego Kościoła łacińskiego? |
+| CCEO | Czy zagadnienie jest regulowane dla katolickich Kościołów wschodnich? |
+| Kościół sui iuris | Czy odróżniamy wspólnotę, o której mówi kan. 27 CCEO, od jej tradycji? |
+| Obrządek | Czy nie utożsamiamy dziedzictwa opisanego w kan. 28 CCEO z odrębnym podmiotem prawnym? |
+| Prawo partykularne | Czy sprawdzono właściwą normę dla określonej wspólnoty, miejsca lub zakresu? |
+| Akt zmieniający prawo | Czy późniejsze przepisy nie zmodyfikowały analizowanego kanonu? |
+
+W kan. 27 CCEO znajduje się definicja Kościoła sui iuris, a w kan. 28 opis obrządku jako dziedzictwa obejmującego liturgię, teologię, duchowość i dyscyplinę. Uczestnik odróżnia te pojęcia bez samodzielnego przypisywania statusu wspólnotom albo osobom. Określenie użyte w projekcie autorskim, dokumencie wspólnoty czy nazwie pliku nie jest automatycznie oficjalną kategorią prawa katolickiego.
+
+## 3. Pracownia A — czytanie źródła w czterech krokach
+
+Przygotuj kartę z czterema rubrykami. Najpierw wpisz tytuł dokumentu i numer jednostki redakcyjnej. Następnie określ zakres, czyli czego i kogo dotyczy analizowana norma. W trzeciej rubryce zapisz datę dokumentu oraz informację, czy sprawdzono późniejsze przepisy. W ostatniej umieść zwięzłe objaśnienie i granicę wniosku. Gdy nie dysponujesz tekstem właściwym dla konkretnej sprawy, zapisz „nie ustalono” i wskaż potrzebę pomocy kompetentnego kanonisty zamiast domniemywać wynik.
+
+### Stacja A1. Zestawienie dwóch pierwszych kanonów
+
+Otwórz urzędowe źródła [CIC, kan. 1–6](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann1-6_en.html) [2] oraz [CCEO](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html) [3]. Porównaj zakres obu dokumentów. Wpisz tytuł dokumentu, numer kanonu oraz własne polskie streszczenie. Język źródła należy zachować w notatce: angielski przekład KPK pomaga w nauce, podczas gdy łaciński tekst CCEO pozwala ćwiczyć rozpoznawanie terminów prawnych. Wątpliwość językowa nie powinna zostać zamieniona w rozstrzygnięcie sprawy.
+
+| Materiał szkoleniowy | Poprawny zapis |
+|---|---|
+| Karta z samym numerem „1” | Dodać nazwę kodeksu i wskazać tekst źródłowy. |
+| Notatka „prawo katolickie” bez konkretnej normy | Uściślić dokument, zakres oraz temat. |
+| Tłumaczenie własne | Oznaczyć jako objaśnienie dydaktyczne, podać tekst źródłowy. |
+| Zdanie w podręczniku bez odsyłacza | Nie przypisywać rangi przepisu; odszukać właściwe źródło. |
+
+### Stacja A2. Aktualność przepisu
+
+W [Ab initio z 21 listopada 2020 r.](https://www.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio-20201121_ab-initio.html) [4] Franciszek zmienił kan. 435 § 1 i kan. 506 § 1 CCEO. W ćwiczeniu nie analizujemy skutków dla konkretnej wspólnoty i nie przypisujemy nikomu uprawnień. Badamy wyłącznie metodę identyfikowania nowelizacji: nazwę aktu, datę, wskazane jednostki redakcyjne, treść zmiany i postanowienia dotyczące promulgacji. Porównanie dwóch dat samo w sobie nie wystarcza do ustalenia, który przepis obowiązuje w danej sytuacji.
+
+Jeżeli uczestnik znajdzie w prywatnym poradniku brzmienie starszego kanonu, wpisuje je jako informację wymagającą weryfikacji. Nie cytuje dawnej wersji jako aktualnej tylko dlatego, że jest łatwiej dostępna. Prowadzący ocenia, czy uczestnik potrafił odszukać akt zmieniający, a nie czy potrafi samodzielnie zastosować go do stanu prawnego rzeczywistych osób.
+
+## 4. Pracownia B — interpretacja i kultura odpowiedzialności
+
+W [KPK, kan. 7–22](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html) [5] znajdują się normy dotyczące m.in. promulgacji i interpretacji ustaw kościelnych. W szczególności kan. 16 odnosi się do autentycznej interpretacji, a kan. 17 do sposobu odczytywania przepisów. Objaśnienie katechetyczne nie jest automatycznie autentyczną interpretacją. Nie należy wyprowadzać uprawnień z wyrwanego zdania albo pomijać kontekstu prawnego. W sytuacji wymagającej oficjalnej decyzji kierujemy zainteresowaną osobę do właściwej instytucji lub kompetentnego specjalisty.
+
+Na zajęciach wykonaj analizę fikcyjnego fragmentu poradnika, który twierdzi, że sama deklaracja wystarcza do ustanowienia dowolnego urzędu. Podkreśl fragment zawierający twierdzenie prawne, zaznacz brak źródła, przygotuj neutralne pytanie weryfikacyjne, a następnie zapisz, dlaczego na podstawie takiego poradnika nie można stwierdzić istnienia urzędu. Nie ustalamy prawdziwości prywatnych natchnień ani nie naśladujemy ustanawiania urzędów czy udzielania sakramentów.
+
+```mermaid
+flowchart TD
+ A[Twierdzenie o normie] --> B[Odszukaj urzędowy tekst]
+ B --> C[Sprawdź zakres i aktualność]
+ C --> D{Czy źródło wystarcza do objaśnienia?}
+ D -->|Tak| E[Zapisz ograniczony wniosek]
+ D -->|Nie| F[Zaznacz brak i potrzebę konsultacji]
+```
+
+Opis alternatywny: każde twierdzenie o normie wymaga ustalenia źródła, zakresu i aktualności. Gdy dostępne dane nie wystarczają, należy zaznaczyć niepewność i wskazać kompetentną konsultację, zamiast tworzyć własne rozstrzygnięcie.
+
+## 5. Sześć przypadków dydaktycznych
+
+| Karta | Fikcyjna sytuacja | Klucz odpowiedzi |
+|---|---|---|
+| PK1 | W materiale katechetycznym zacytowano kan. 1 bez nazwy kodeksu. | Wpisać właściwy kodeks i zakres normy; sam numer nie wystarczy. |
+| PK2 | Uczestnik używa pojęć „Kościół sui iuris” i „obrządek” zamiennie. | Porównać kan. 27 i 28 CCEO, nie utożsamiać definicji. |
+| PK3 | Artykuł sprzed 2020 r. przytacza kan. 435 § 1 CCEO. | Sprawdzić późniejszy akt Ab initio; nie wyrokować o statusie wspólnoty. |
+| PK4 | Autor prywatnego projektu nazywa swoją propozycję obowiązującym prawem. | Oddzielić projekt od urzędowego źródła i kompetentnej decyzji. |
+| PK5 | W katechezie żąda się od uczestnika ujawnienia prywatnej sprawy kanonicznej. | Zastąpić zadanie scenariuszem fikcyjnym i szanować prywatność. |
+| PK6 | Jedno tłumaczenie różni się od drugiego w ważnym terminie. | Sprawdzić oryginał, odnotować niepewność i zasięgnąć kompetentnej pomocy. |
+
+Przyznaj po jednym punkcie za rozpoznanie błędu i uzasadnienie właściwej korekty w każdej karcie, maksymalnie dwanaście punktów. Błąd polegający na przypisaniu konkretnej osobie statusu prawnego na podstawie prywatnej deklaracji wymaga ponownego omówienia niezależnie od wyniku punktowego. W ocenie nie występują pytania o prywatne poglądy, posłuszeństwo czy przekonania uczestnika.
+
+## 6. Interaktywne utrwalenie
+
+**[H5P — cztery pola pracy ze źródłem kanonicznym](h5p/101_07_cztery_pola_zrodla_kanonicznego.h5p)**: autorska klikana infografika, cztery wybierane etapy pojęciowe, krótki GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z decyzją i objaśnieniem. Tekstowym odpowiednikiem jest stacja A1 i karty PK1–6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, obsługi klawiaturą i odtwarzania animacji pozostaje otwarta. Zadanie nie wydaje orzeczeń kanonicznych.
+
+## 7. Bibliografia
+
+1. Leon XIV. [Przemówienie do uczestników Kongresu Międzynarodowego, Papieski Uniwersytet Gregoriański, 23.10.2026](https://www.vatican.va/content/leo-xiv/pl/speeches/2026/october/documents/20261023-congresso-pug.html), PL.
+2. Stolica Apostolska. [Code of Canon Law, can. 1–6](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann1-6_en.html), EN.
+3. Jan Paweł II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, kan. 1, 27–28.
+4. Franciszek. [Ab initio, 21.11.2020](https://www.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio-20201121_ab-initio.html), EN.
+5. Stolica Apostolska. [Code of Canon Law, can. 7–22](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN.
+
+Źródła odczytano 27.12.2026; linki publiczne bez kopiowania grafik i bez deklaracji licencji na redystrybucję. Materiał do recenzji i dalszej rozbudowy.

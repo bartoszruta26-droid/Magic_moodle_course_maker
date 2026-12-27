@@ -5874,8 +5874,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/101_06_mapa_sakramentow_sluzby.h5p)
 
 #### 101.7. Prawo kanoniczne
-- Plik: `101_07_prawo_kanoniczne.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Plik: [101_07_prawo_kanoniczne.md](101_07_prawo_kanoniczne.md)
+- Status: materiał praktyczny w rozbudowie (999 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [H5P do pilotażu](h5p/101_07_cztery_pola_zrodla_kanonicznego.h5p)
 
 #### 101.8. Różnorodność form liturgicznych
 - Plik: `101_08_roznorodnosc_form_liturgicznych.md`
