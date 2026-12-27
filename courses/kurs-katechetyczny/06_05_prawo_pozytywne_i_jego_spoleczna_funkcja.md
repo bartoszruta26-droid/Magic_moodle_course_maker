@@ -127,6 +127,62 @@ Ocena ćwiczenia: dwa punkty za poprawne rozróżnienie podstawy prawnej i oceny
 
 **[H5P — cztery pola sprawiedliwej normy](h5p/06_05_cztery_pola_sprawiedliwej_normy.h5p)**: autorska klikana infografika, cztery wybierane etapy pojęciowe, trzy decyzje i GIF 4 klatki/3,2 s bez zapętlenia. Alternatywa tekstowa: tabela i sześć kart. Pakiet content-only, zależności w manifeście; test dostępności, animacji i importu w Moodle pozostaje otwarty. 
 
+
+## 7. Pracownia E — przewidywalność prawa na osi czasu
+
+Wspólnota potrzebuje nie tylko słusznych celów, ale też możliwości poznania reguł przed działaniem. W nauczaniu KKK 1913–1917 [9] odpowiedzialny udział w życiu społecznym pozostaje związany z godnością człowieka i troską o wspólne dobro. Katechetycznym celem pracowni jest wyrobienie nawyku rzetelnego sprawdzania informacji oraz uczciwego korygowania pomyłek. Nie ćwiczymy wyszukiwania pretekstów do omijania powinności ani podporządkowywania ludzi nieogłoszonym nakazom.
+
+### Stacja E1. Który dzień i który przepis?
+
+Pracujemy na wymyślonych aktach oznaczonych literami, nie na sprawach uczestników. Konstytucja, art. 88 [10], wiąże możliwość wejścia w życie ustaw, rozporządzeń i prawa miejscowego z ich ogłoszeniem. W ustawie o ogłaszaniu aktów normatywnych [11] art. 4–6 rozróżniają zasadniczy okres poprzedzający wejście w życie, wyjątki i sposób jego liczenia. W zwykłym modelu szkoleniowym akt ogłoszony 1 marca, z klauzulą przewidującą upływ czternastu dni od ogłoszenia, zacznie obowiązywać 16 marca. Okres obejmuje dni od 2 do 15 marca włącznie. Nie jest to reguła dla każdego rodzaju dokumentu ani sposób wyliczania wszystkich terminów procesowych. W rzeczywistej sprawie trzeba przeczytać także ewentualne wyjątki, przepisy zmieniające i przejściowe.
+
+| Element modelu | Akt A | Akt B | Akt C |
+|---|---|---|---|
+| Data ogłoszenia | 1 marca | 10 kwietnia | 20 maja |
+| Modelowa klauzula | po 14 dniach | po 7 dniach, założono dopuszczalny wyjątek | 1 czerwca, z wyjątkiem art. 2 od 1 lipca |
+| Ostatni dzień okresu | 15 marca | 17 kwietnia | nie dotyczy |
+| Początek obowiązywania | 16 marca | 18 kwietnia | 1 czerwca; art. 2 od 1 lipca |
+| Pytanie badawcze | Kiedy ogłoszono? | Czy wyjątek ma podstawę? | Który konkretnie artykuł? |
+
+Na osobnej kartce zapisz datę zdarzenia, datę, na którą sprawdzasz stan prawny, oraz datę sporządzenia notatki. Nie zakładaj, że są identyczne. Prowadzący zmienia wyłącznie jedną z tych dat, a uczestnik wskazuje, która część rozumowania wymaga ponownego sprawdzenia. Rozwiązanie powinno pokazać, że późniejsza wiedza nie stanowi jeszcze dowodu, iż dana osoba wcześniej mogła znać nową normę.
+
+### Stacja E2. Laboratorium wersji dokumentu
+
+Rozdzielamy cztery role: autora modelowego projektu, osobę publikującą, czytelnika i kontrolera spójności. Każdy dostaje fikcyjny plik z inną etykietą: projekt, tekst ogłoszony, nowelizacja i zestawienie redakcyjne. Zadaniem grupy jest stworzenie chronologii, a nie ustalenie, kto ma rację w sporze. Przy porównywaniu wersji sprawdzamy identyfikator, publikator, datę, przepis końcowy i wskazanie przepisu zmienianego. Jeśli zestawienie redakcyjne nie podaje podstawy zmiany, oznaczamy ten brak. Nie przypisujemy prywatnemu opracowaniu mocy urzędowego aktu. Również opublikowany tekst jednolity może przedstawiać stan na określoną datę i wymagać sprawdzenia późniejszych zmian.
+
+**Przykładowy wpis do arkusza warsztatowego:**
+
+- Źródło P: komunikat z 3 kwietnia, bez danych o publikatorze.
+- Źródło O: fikcyjny dziennik urzędowy, pozycja A-01 z 10 kwietnia; w modelu założono autentyczność dokumentu.
+- Przepis końcowy: wejście w życie po upływie siedmiu dni, przy założonej dopuszczalności wyjątku.
+- Zdarzenie: 16 kwietnia.
+- Wynik szkoleniowy: na podstawie tych danych nie stosujemy jeszcze nowego przepisu; nie ustaliliśmy jednak treści wcześniejszej normy. W realnej sprawie potrzebna jest analiza przepisów przejściowych.
+- Kontrola: druga osoba odtwarza obliczenie niezależnie, a nie tylko zatwierdza wpis.
+
+Zamieniamy następnie role. Odmienna opinia jest dopuszczalna; uczestnicy mają uzasadnić ją konkretnym polem arkusza. Zamiast żądać od osoby ujawnienia wątpliwości sumienia, prowadzący podaje neutralne pytania o strukturę i źródło dokumentu.
+
+### Stacja E3. Sześć przypadków uczciwej korekty
+
+| Karta | Dane w fikcyjnym modelu | Rozwiązanie i uzasadnienie |
+|---|---|---|
+| E1 | Uchwałę opisano w gazecie tydzień przed urzędowym ogłoszeniem. | Artykuł jest informacją o uchwale, nie podstawą ustalenia wejścia w życie. Należy odszukać właściwy publikator. |
+| E2 | Tekst aktu A został ogłoszony 1 marca. Wydruk z 14 marca nazywa go już obowiązującym. | Przy przyjętej klauzuli zaczekać do 16 marca. Wskazać datę i skorygować etykietę wydruku. |
+| E3 | Akt C zasadniczo obowiązuje od 1 czerwca, ale jego art. 2 od 1 lipca. Pytanie dotyczy art. 2 i 15 czerwca. | Zastosować osobną datę dotyczącą art. 2; brak podstaw do przyjęcia, że ten przepis już obowiązuje. |
+| E4 | Przy wyszukiwaniu znaleziono tekst jednolity sprzed nowelizacji, a ktoś cytuje go jako bieżący. | Zachować identyfikator źródła, sprawdzić chronologię zmian oraz zakres aktualizacji. Nie poprawiać tekstu z pamięci. |
+| E5 | Nowa wersja szkolnego regulaminu została zapisana na dysku, lecz nie podano daty przyjęcia ani udostępnienia. | Nie utożsamiać zapisu pliku z przyjęciem reguły. Sprawdzić właściwą procedurę, uwzględnić możliwość, że regulamin nie jest źródłem prawa publicznego. |
+| E6 | Uczestnik ujawnia niepotrzebny błąd w tabeli terminów i obawia się ośmieszenia. | Podziękować za korektę, odtworzyć rachunek, poprawić wersję z datą i komunikatem do całej grupy, bez piętnowania osoby. |
+
+### Stacja E4. Zaufanie i rozliczalność
+
+Przygotuj notę dla fikcyjnej społeczności: „W poprzednim materiale pomyliliśmy datę ogłoszenia i początek obowiązywania modelowej normy A. Wersja poprawiona wskazuje 16 marca. Zmiana dotyczy wyłącznie daty. Nie rozstrzygamy indywidualnych spraw”. Następnie zaproponuj sposób przekazania korekty osobom, które używają papierowego wydruku, czytnika ekranu lub nie mają dostępu do platformy. Odpowiedzialność za dostępność leży po stronie organizatora, nie zaś uczestnika, który nie miał możliwości zapoznania się z informacją.
+
+Dyskusja końcowa dotyczy różnicy między zaufaniem do instytucji a bezkrytycznym zaufaniem do pojedynczego komunikatu. Możliwość sprawdzenia i poprawienia informacji wspiera uczestnictwo. Dobro wspólne nie wymaga ukrywania błędów; wymaga ich odpowiedzialnego wyjaśniania.
+
+Na zakończenie prowadzący prosi o krótkie streszczenie w języku zrozumiałym dla osoby bez przygotowania prawniczego. Dobra odpowiedź podaje nie tylko datę i rodzaj dokumentu, ale również warunki przyjęte w ćwiczeniu. Uczestnik może przeczytać własną notatkę, skorzystać z pisemnej listy pojęć albo poprosić o dodatkowy czas. Każda z tych form pozwala wykazać tę samą umiejętność, bez oceniania szybkości czy sprawności technicznej.
+
+**Rubryka (0–2 za każde z pięciu kryteriów):** poprawna identyfikacja dokumentu, rozdzielenie dat, odtworzenie obliczenia, odnotowanie niepewności, dostępny i szanujący osobę sposób przekazania korekty. Wysoka punktacja oznacza opanowanie ćwiczenia, nie kwalifikacje do świadczenia porad prawnych. Jeżeli nie ustalono danych wejściowych, prawidłowe stwierdzenie „nie wiemy” ma większą wartość niż pewnie sformułowana zgadywana odpowiedź.
+
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego. Prawo moralne, 1950–1953 [Internet]. [cyt. 24.12.2026]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1.index.html
@@ -138,5 +194,9 @@ Ocena ćwiczenia: dwa punkty za poprawne rozróżnienie podstawy prawnej i oceny
 
 7. Katechizm Kościoła Katolickiego. [Dobro wspólne, 1906–1909](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html), EN.
 8. Sejm RP. [Jak złożyć petycję](https://sejm.gov.pl/sejm10.nsf/page.xsp/jak_zlozyc), PL. Art. 31 i 63 Konstytucji oraz powyższe odsyłacze odczytano 27.12.2026; bez reprodukcji grafik.
+
+9. Katechizm Kościoła Katolickiego. [Odpowiedzialność i uczestnictwo, 1913–1917](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/iii_responsibility_and_participation.index.html), EN; odczyt 27.12.2026.
+10. [Konstytucja RP, Dz.U. 1997 nr 78 poz. 483](https://eli.gov.pl/eli/DU/1997/483/ogl), art. 88; ELI, PL; odczyt 27.12.2026.
+11. [Ustawa o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych](https://eli.gov.pl/eli/DU/2000/718/ogl), art. 4–6, [tekst jednolity z 2019 r.](https://eli.gov.pl/api/acts/DU/2019/1461/text.html). ELI, PL; odczyt 27.12.2026. Metryka tekstu jednolitego wskazuje późniejszą zmianę; przykłady dotyczą modelu z określonymi założeniami, nie potwierdzenia aktualnej sytuacji prawnej konkretnej osoby.
 
 **Status:** szkic praktyczny. Pełny standard redakcyjny, recenzja i test importu Moodle pozostają otwarte.
