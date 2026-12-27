@@ -1,0 +1,71 @@
+::NATU_FORM_65_01_SCHEMAT_01::Co oznacza asymilacja w uproszczonej analogii {
+=Włączenie zgodnego przykładu bez zmiany reguły#Tak, istniejąca definicja wystarcza
+~Każda zmiana kryterium#To odmienny proces
+~Wyłącznie zmiana nazwy#Nazwa nie zmienia kryterium
+}
+
+::NATU_FORM_65_01_SCHEMAT_02::Co odpowiada akomodacji schematu w katalogu {
+=Zmiana samej definicji#Tak, zmienia się struktura
+~Dopisanie zgodnego przykładu#To włączenie zgodnego przykładu
+~Obserwacja samej niezgodności#Niezgodność nie jest jeszcze modyfikacją
+}
+
+::NATU_FORM_65_01_SCHEMAT_03::Czy brak opisu koloru a5 zmienia R1 {
+=Nie, kolor nie jest jej warunkiem#Tak, sprawdzamy tylko podane kryteria
+~Tak, zawsze#Brak nieistotnego pola nie zmienia reguły
+~Tak, ponieważ każda cecha jest wymagana#Nie wszystkie cechy należą do definicji
+}
+
+::NATU_FORM_65_01_SCHEMAT_04::A3 ma trzy podpory i zamierzoną przynależność do grupy dwóch. Co odnotować {
+=Niezgodność zamierzenia z R1#Tak, reguła nadal wymaga dokładnie dwóch
+~A3 automatycznie spełnia R1#Nie spełnia warunku liczby podpór
+~A3 nie istnieje w katalogu#Kartka została podana
+}
+
+::NATU_FORM_65_01_SCHEMAT_05::Czy zmiana nazwy grupy bez definicji zmienia wyniki kart {
+=Nie, przy ustalonych kryteriach#Tak, kryterium pozostało takie samo
+~Tak, każda karta zmienia kategorię#Rozstrzygnięcia się nie zmieniły
+~Tak, ponieważ nazwa jest regułą#Nazwę oddzielono od definicji
+}
+
+::NATU_FORM_65_01_SCHEMAT_06::B4 ma nieznaną liczbę kwadratów. Co wiadomo {
+=Nie ustalono zgodności z R3#Tak, istotne pole jest nieznane
+~Na pewno spełnia R3#Brak nie potwierdza zgodności
+~Na pewno nie spełnia R3#Brak nie dowodzi niezgodności
+}
+
+::NATU_FORM_65_01_SCHEMAT_07::Co odróżnia R4 od R5 dla b5 z czterema kwadratami {
+=R4 nie obejmuje b5, R5 obejmuje#Tak, zakres dwa lub trzy różni się od co najmniej dwóch
+~Obie odrzucają b5#R5 dopuszcza cztery
+~Obie przyjmują b5#R4 nie dopuszcza czterech
+}
+
+::NATU_FORM_65_01_SCHEMAT_08::Czy dopisanie wyjątku c5 do R6 rozszerza kryterium dla c2 {
+=Nie, tylko c5 jest wyjątkiem#Tak, ogólna definicja pozostaje
+~Tak, c2 zawsze jest objęta#c2 nadal nie spełnia symetrii
+~Tak, usuwa się wymóg otworu#Warunku otworu nie zmieniono
+}
+
+::NATU_FORM_65_01_SCHEMAT_09::Dlaczego c2 zostaje przyjęta przez R7 mimo niezmienionych cech {
+=Zmieniła się reguła#Tak, usunięto wymaganie symetrii
+~Zmieniła się kartka#Cech nie zmieniono
+~Zmieniła się historia jej powstania#Nie podano dodatkowej historii
+}
+
+::NATU_FORM_65_01_SCHEMAT_10::Co różni R10 i R11 dla D4 {
+=R10 obejmuje D4, R11 nie#Tak, różnią się zakresem czterech pól
+~Obie odrzucają D4#R10 obejmuje każde ułożenie
+~Obie obejmują D4#R11 wymaga rzędu przy czterech polach
+}
+
+::NATU_FORM_65_01_SCHEMAT_11::Czy przyjęcie D1 D2 D3 rozstrzyga wersję R10 lub R11 {
+=Nie, obie akceptują te kartki#Tak, brak informacji o D4
+~Tak, zawsze R10#Obydwie spełniają potwierdzony zakres
+~Tak, zawsze R11#Obydwie spełniają potwierdzony zakres
+}
+
+::NATU_FORM_65_01_SCHEMAT_12::Czy liczba zmian schematu w kartotece pozwala ocenić rozwój osoby {
+=Nie, to wyłącznie model katalogu#Tak, nie oceniamy osób
+~Tak, im więcej zmian tym lepiej#Model nie jest miarą rozwoju
+~Tak, ale tylko przy trzech kartach#Liczba kart nie zmienia zakresu
+}
