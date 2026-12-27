@@ -1,0 +1,23 @@
+::NATU_3_1_INTERES_01::Co oznacza ujawnione wynagrodzenie od autora oferty? {=Fakt powiązania wymagający rozpatrzenia#Relacja jest jawna, ale nie rozstrzyga zamiaru. ~Automatyczny dowód oszustwa#Samo powiązanie nie dowodzi nieuczciwej decyzji. ~Automatyczne potwierdzenie niezależności#Ujawnienie nie usuwa automatycznie wpływu.}
+
+::NATU_3_1_INTERES_02::A3 punktuje L mimo wynagrodzenia od L. Co wynika z reguły gry? {=Potwierdzone naruszenie reguły punktowania#Reguła zabrania tego punktowania. ~Oferta L musi być najgorsza#Nie znamy merytorycznej jakości oferty. ~Nie ma naruszenia, bo interes można ujawnić#Deklaracja nie zastępuje zarządzania.}
+
+::NATU_3_1_INTERES_03::A4 nie ma deklaracji. Jaki status pola I jest właściwy? {=Nieustalone#Brak danych nie jest ani zerem, ani dowodem relacji. ~Brak powiązania#Nie można wykluczyć relacji bez informacji. ~Potwierdzone powiązanie finansowe#Nie ma podstawy do przypisania relacji.}
+
+::NATU_3_1_INTERES_04::B1 punktuje, B2 jedynie podpisuje. Czy wpływ B1 znika? {=Nie, punktowanie wpływa na wybór#Trzeba ocenić rzeczywistą rolę. ~Tak, podpis zmienia źródło oceny#Podpis nie zastępuje niezależnej oceny. ~Tak, jeśli podpis wygląda formalnie#Forma nie usuwa wpływu na wynik.}
+
+::NATU_3_1_INTERES_05::W B-V3 B1 usuwa L przed głosowaniem. Co to oznacza? {=Wpływa na zbiór ofert#Ogranicza możliwy wybór. ~Nie wpływa, bo nie głosuje#Brak głosu nie usuwa wpływu wcześniejszego. ~Dowodzi niższej jakości L#Nie ma niezależnej oceny jakości L.}
+
+::NATU_3_1_INTERES_06::Co zrobić w modelu, gdy brak niezależnego oceniającego? {=Wstrzymać wybór do potwierdzonego przeglądu#Zapisz niepotwierdzony status i warunek dalszej pracy. ~Uznać podpis dowolnej osoby za wystarczający#Podpis bez oceny nie jest przeglądem. ~Wybrać ofertę osoby z powiązaniem#Reguła wymaga niezależności.}
+
+::NATU_3_1_INTERES_07::Co powinna zawierać deklaracja C1? {=Rodzaj i zakres istotnego powiązania#Deklaracja dotyczy powiązania z konkretną decyzją. ~Prywatną historię osoby w publicznym arkuszu#Nie zbieramy zbędnych danych. ~Gwarancję uczciwości oferty P#Deklaracja nie gwarantuje jakości ani intencji.}
+
+::NATU_3_1_INTERES_08::C2 deklaruje brak relacji z P. Czy obejmuje to wszystkie oferty? {=Nie, zakres dotyczy tylko P#Sprawdź zakres deklaracji. ~Tak, deklaracja jest uniwersalna#Nie rozszerzaj deklaracji poza jej treść. ~Tak, jeśli C2 ma tytuł recenzenta#Nazwa roli nie przesądza niezależności.}
+
+::NATU_3_1_INTERES_09::D1 ma K 2 i 1 oraz L 1 i 2. Jaki jest wynik? {=Remis po 3#Suma obu par wynosi 3. ~K ma 4, L 3#W D1 nie ma 4 dla K. ~L ma 4, K 3#W D1 nie ma 4 dla L.}
+
+::NATU_3_1_INTERES_10::D2 zmienia T/K z 1 na 2. Co zachować? {=Obie wersje i ślad zmiany#Historia umożliwia niezależne sprawdzenie. ~Tylko nowy wynik#Utraciłoby to punkt odniesienia. ~Tylko pierwotny wynik bez informacji o zmianie#Utraciłoby to informację o zmianie.}
+
+::NATU_3_1_INTERES_11::Q jest niedostępna, R ma jedynie podpis. Co wynika? {=Brak potwierdzonego niezależnego przeglądu#Nie ma faktycznego przeglądu. ~R automatycznie zastępuje Q#Podpis nie ustanawia sam niezależnej oceny. ~P może bezpiecznie punktować#Powiązanie P nadal dotyczy wyboru.}
+
+::NATU_3_1_INTERES_12::Co jest celem ćwiczenia 3.1? {=Opis i ograniczenie wpływu w fikcyjnej decyzji#Ćwiczenie sprawdza rozumowanie organizacyjne. ~Nadanie kompetencji zawodowych#Wynik nie nadaje uprawnień. ~Ocena moralności rzeczywistych osób#Nie oceniamy charakteru osób.}
