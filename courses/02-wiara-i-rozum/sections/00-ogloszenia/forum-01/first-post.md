@@ -124,6 +124,29 @@ Napisz własnymi słowami, co należy wykonać, gdzie znaleźć źródło oraz g
 
 Prowadzący w autoryzowanym pilotażu weryfikuje linki, widok użytkownika, dostępność tekstową, powiadomienia oraz sposób zgłoszenia błędu. Materiał nie potwierdza przeprowadzenia takiego pilotażu ani zmiany ustawień Moodle.
 
+## 9. Warsztat: dostęp do aktywności a ukończenie kursu
+
+W Moodle może występować kilka odmiennych stanów: zasób jest widoczny, zasób jest dostępny do otwarcia, aktywność została oznaczona jako ukończona, a kurs spełnia określone warunki ukończenia. [MoodleDocs 5.3: Restrict access][11] opisuje możliwość ograniczenia dostępu do aktywności lub sekcji w zależności m.in. od daty, wyniku, grupy albo ukończenia innej aktywności. Nie wynika z tego, że w tym kursie zastosowano jakiekolwiek z tych blokad. [Using Course completion][12] opisuje natomiast odrębne śledzenie ukończenia kursu; jego ustawienia nie są tożsame z technicznym zablokowaniem dostępu do wszystkich kolejnych materiałów. Dopiero autoryzowany pilotaż umożliwi ustalenie, jak te informacje prezentują się w rzeczywistym kursie.
+
+### Stacja A. Trzy różne stany tego samego zasobu
+
+W fikcyjnym modelu sekcja jest widoczna, ale zamiast przycisku uruchomienia ćwiczenia widać informację o niespełnionym warunku. Na drugiej karcie zasób można otworzyć, ale nie odnotowano ukończenia. Na trzeciej znajduje się ukończona aktywność bez potwierdzenia ukończenia kursu. Uczestnik sporządza trzy krótkie opisy. Nie próbuje omijać ograniczeń dostępu ani zmieniać ustawień. W pierwszej karcie wskazuje widoczny warunek, w drugiej odróżnia możliwość pracy od zapisu postępu, w trzeciej odróżnia stan jednego elementu od stanu całej ścieżki.
+
+### Stacja B. Sześć przypadków organizacyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| OR19 | Tytuł ćwiczenia jest widoczny, ale nie można go jeszcze otworzyć. | Sprawdź dostępny opis warunku i skontaktuj się z prowadzącym. |
+| OR20 | Inny uczestnik widzi odmienny zestaw materiałów. | Nie wnioskuj o przyczynie z samej różnicy; zgłoś problem bez cudzych danych. |
+| OR21 | Oznaczenie aktywności jako ukończonej potraktowano jako zatwierdzoną ocenę. | Rozróżnij kryteria ukończenia i ocenę. |
+| OR22 | W programie wymieniono zadanie, którego nie widać na platformie. | Zachowaj informację o rozbieżności; nie ogłaszaj, że zostało anulowane. |
+| OR23 | Wersja pilotażowa nie odpowiada zatwierdzonej kolejności treści. | Oznacz błąd nawigacji; decyzję o zmianie przekazać właściwej roli. |
+| OR24 | System informuje o ukończeniu kursu, lecz brak potwierdzenia punktów ECTS. | Nie przypisywać samoczynnie państwowych lub akademickich kwalifikacji. |
+
+### Stacja C. Próba na sucho dla prowadzącego
+
+W autoryzowanej kopii pilotażowej przygotuj rejestr oczekiwanego i faktycznego stanu widoczności. Zapisz nazwę aktywności, rolę fikcyjnego konta, warunek dostępu, odczyt stanu i ewentualną rozbieżność. Nie używaj prawdziwych danych, nie odblokowuj dostępu bez uzgodnienia i nie zmieniaj wag. Na tym etapie jest to wyłącznie scenariusz do przetestowania, nie potwierdzenie działania platformy. Oceniane są rzetelność zapisu oraz umiejętność wskazania właściwego kanału pomocy. Dotychczasowe H5P pozostaje powiązane z orientacją, a karty OR19–24 są tekstowym uzupełnieniem.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio. 1998. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
@@ -139,5 +162,8 @@ Prowadzący w autoryzowanym pilotażu weryfikuje linki, widok użytkownika, dost
 8. MoodleDocs 5.3. [Forum settings](https://docs.moodle.org/503/en/Forum_settings), EN.
 9. MoodleDocs 5.3. [Notifications](https://docs.moodle.org/503/en/Notifications), EN.
 10. W3C WAI. [Understanding SC 1.2.2: Captions (Prerecorded)](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded), EN. Odczyt 27.12.2026.
+
+11. MoodleDocs 5.3. [Restrict access](https://docs.moodle.org/503/en/Restrict_access), EN.
+12. MoodleDocs 5.3. [Using Course completion](https://docs.moodle.org/503/en/Using_Course_completion), EN. Odczyt 27.12.2026.
 
 Źródła wcześniejsze sprawdzono 24.12.2026, nowe 27.12.2026. Odsyłacze bez powielania grafiki. Projekt ogłoszenia do przeglądu i konfiguracji, nie został opublikowany w Moodle.
