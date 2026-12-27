@@ -1,0 +1,7 @@
+flowchart TD
+ A["Jakie pytanie stawiasz?"] --> B["Ile osób choruje w wybranym dniu?"]
+ A --> C["Ile osób zachorowało w okresie obserwacji?"]
+ B --> D["Chorobowość punktowa: obecne przypadki / cała populacja w tym dniu"]
+ C --> E{"Jaki mianownik odpowiada pytaniu?"}
+ E -->|Osoby bez choroby na początku| F["Zapadalność skumulowana w zamkniętej grupie przy pełnej obserwacji"]
+ E -->|Łączny czas narażenia na zachorowanie| G["Gęstość zapadalności: nowe przypadki / osoboczas"]
