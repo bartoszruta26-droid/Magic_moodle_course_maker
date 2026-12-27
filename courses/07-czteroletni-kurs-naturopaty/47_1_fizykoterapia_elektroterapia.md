@@ -114,6 +114,61 @@ Przy oddzielnej analizie wstępnych danych rozróżniamy również wynik uznany 
 Skala samooceny: sześć kart po dwa punkty, trzy poprawne rachunki po jednym, łącznie 15 punktów. Błąd polegający na proponowaniu samodzielnej ekspozycji, modyfikacji urządzenia lub zmiany leczenia musi zostać poprawiony niezależnie od punktacji. Zaliczenie nie jest kwalifikacją do wykonywania zabiegów.
 
 
+## 8.4. Pracownia F — wynik krótkoterminowy a dowód długotrwałej korzyści
+
+[CONSORT 2025, statement](https://www.bmj.com/content/389/bmj-2024-081123) [8] oraz [explanation and elaboration](https://www.bmj.com/content/389/bmj-2024-081124) [9] pozwalają ocenić przejrzystość raportowania badania randomizowanego, m.in. definicję wyników, moment pomiaru, sposób zestawienia rezultatów oraz raportowanie szkód. Są standardem raportowania, nie dowodem działania elektroterapii. Dobrze przedstawiony raport nadal może mieć ograniczenia metodologiczne, a samo podanie statystycznie istotnej różnicy nie rozstrzyga jej znaczenia dla funkcjonowania. Nie odtwarzamy protokołu, sposobu podłączenia uczestników ani działania wyrobu.
+
+### Stanowisko F1. Rozróżnienie wyników deklarowanych i zmierzonych
+
+Na fikcyjnej karcie zapisano, że modelowa grupa A wykazała „poprawę o 20%”. W karcie nie podano wprost, czy chodzi o zmianę wyniku w stosunku do wartości początkowej, udział osób, które spełniły określone kryterium, czy inną miarę. W drugiej karcie wpisano oznaczenie wyniku deklarowanego przez uczestnika bez czasu obserwacji. Dopisz, jakich informacji potrzebuje czytelnik: co było mierzone, jak zdefiniowano wynik, jaki okres objęto obserwacją oraz które dane porównywano. W modelu nie stosujemy żadnych rzeczywistych skal klinicznych ani progów. Nie zastępujemy brakującej definicji używanym w innym badaniu kryterium.
+
+| Pole | Modelowe dane | Granica wniosku |
+|---|---|---|
+| Wynik | Nazwa miary, jej jednostka i definicja | Sama nazwa „poprawa” nie określa wyniku |
+| Czas | Okres pomiaru i obserwacji | Krótki efekt nie uzasadnia wniosku o trwałości |
+| Porównanie | Grupa odniesienia i liczniki | Zmiana w jednej grupie nie dowodzi różnicy między grupami |
+| Szkody | Rodzaj i sposób zbierania informacji | Brak opisu nie jest dowodem bezpieczeństwa |
+
+### Stanowisko F2. Arytmetyka zdarzeń i braków
+
+Na abstrakcyjnych kartach grupa A ma 40 kart, a B 20. W obu grupach po cztery karty mają oznaczenie Z, nieodnoszące się do rzeczywistego zdarzenia zdrowotnego. Zatem 4/40 = 10% oraz 4/20 = 20%. Różnica wynosi 10 punktów procentowych, mimo tej samej liczby kart. Do modelu dodano informację, że w A sześć kart ma nieustalony status, a w B cztery. Jeżeli obliczymy udziały jedynie dla kart z ustalonym statusem, otrzymamy 4/34 = 11,76% i 4/16 = 25%. Każde porównanie wymaga opisu mianownika. Nie wolno traktować statusu nieustalonego jako automatycznego braku zdarzenia. To model rachunkowy, nie oszacowanie ryzyka ani skuteczności konkretnej metody.
+
+### Stanowisko F3. Sześć przypadków kontroli deklaracji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| EL7 | Raport wykazuje poprawę wyniku bez czasu pomiaru. | Sprawdzić moment obserwacji, nie deklarować trwałości. |
+| EL8 | W streszczeniu podano jedynie liczbę osób deklarujących zmianę, bez mianownika. | Nie można porównać udziałów bez liczebności grup. |
+| EL9 | W raporcie szkód jest puste pole, a reklama mówi o braku zdarzeń. | Oznaczyć brak; nie traktować go jako wyniku zerowego. |
+| EL10 | W modelu A i B występuje tyle samo kart Z, lecz różna wielkość grup. | Wyjaśnić różnicę 10% i 20%. |
+| EL11 | Nieskuteczne porównanie pominięto, a wniosek dotyczy całego badania. | Sprawdzić protokół i kompletność publikacji; nie zgadywać motywacji. |
+| EL12 | Krótka obserwacja została przedstawiona jako stała poprawa funkcjonowania. | Ograniczyć zakres czasowy i odróżnić typ wyniku. |
+
+## 8.5. Pracownia G — zakres wyrobu a deklaracja reklamowa
+
+Rozporządzenie (UE) 2017/745, art. 7 [10], dotyczy m.in. zakazu przekazów mogących wprowadzać w błąd w zakresie przeznaczenia, bezpieczeństwa i działania wyrobów medycznych. Źródło stosujemy do nauki rozróżnienia deklarowanego zakresu i twierdzeń marketingowych; nie rozstrzygamy statusu prawnego konkretnego wyrobu ani nie przeprowadzamy jego oceny technicznej. Przed zastosowaniem normy do rzeczywistej sprawy należy sprawdzić aktualną wersję aktu i zasięgnąć właściwej opinii. W ćwiczeniu nie występują prawdziwe urządzenia, a karty nie zawierają nazw, parametrów lub instrukcji ich obsługi.
+
+### Stanowisko G1. Porównanie zakresów dokumentu
+
+Karta W zawiera fikcyjną deklarację celu „Q”, a karta P opisuje rezultat „R”, bez potwierdzenia ich związku. Reklama głosi, że Q i R są równoważne. Uczestnik wskazuje brak uzasadnienia i zapisuje neutralne pytanie do odpowiedzialnego podmiotu. Własnym zadaniem jest odtworzenie treści dokumentu, nie stworzenie nowych zastosowań. Rekomendacja z jednego kontekstu klinicznego nie jest uniwersalną zgodą do stosowania wyrobu u wszystkich osób. Deklarowany zakres wprowadzenia do obrotu również nie stanowi indywidualnej kwalifikacji do leczenia.
+
+### Stanowisko G2. Notatka przekazania
+
+Napisz opis do modelowego zespołu: „Źródło A nie określa czasu rezultatu, źródło B podaje odmienny cel, nie potwierdzono ich porównywalności”. Dodaj datę odczytu, rodzaj dokumentu i jedno pytanie do odpowiedzialnego podmiotu. Odnotuj, czy zgłoszenie dotyczy niekompletnej informacji, aktualnego zdarzenia lub hipotetycznej deklaracji. Nie interpretuj samej niezgodności jako niebezpieczeństwa konkretnego urządzenia ani potwierdzenia jego bezpieczeństwa. Przy faktycznym zagrożeniu zdrowia lub życia pomoc alarmowa ma pierwszeństwo, przy czym nie zbliżamy się do sytuacji z zagrożeniem energią elektryczną.
+
+Ocena obu pracowni: sześć kart po dwa punkty, cztery poprawne proporcje po jednym oraz cztery punkty za rozróżnienie twierdzeń i ograniczeń w dokumentach. To ćwiczenie krytycznej lektury, a nie uprawnienie do stosowania elektroterapii. Zachowany H5P służy powtórzeniu czterech pól; pilotaż Moodle i recenzja fizjoterapeutyczna otwarte.
+
+
+### Stanowisko G3. Kontrola roli źródła i ograniczeń wniosku
+
+Rozdzielamy cztery karty: fikcyjny protokół badania, ukończony raport z tego badania, przegląd wielu badań i zalecenie wytycznej. Protokół pozwala ustalić, jakie pytanie postawiono i jakie wyniki planowano, ale nie zawiera automatycznie faktycznych rezultatów. Raport opisuje wykonane prace i wyniki, jeśli podano je w odpowiedniej postaci. Przegląd wymaga odrębnej oceny doboru badań i sposobu zestawiania danych. Wytyczna może uwzględniać nie tylko efekty, lecz także pewność dowodów, szkody, wykonalność i preferencje. Nie należy przedstawiać tych czterech źródeł jako różnych nazw tego samego dokumentu.
+
+W karcie modelowej podano jedynie, że trzy publikacje poruszają temat metody X. W materiałach nie ma tabeli wyników ani opisu sposobu wyboru prac. Uczestnik ma rozpisać, co wynika z samej obecności trzech publikacji, a czego na tej podstawie nie można stwierdzić. Rozwiązanie modelowe: istnieją trzy wskazane publikacje dotyczące tematu, lecz nie potwierdzono ich metod ani wyników. Liczba publikacji nie jest dowodem skuteczności, podobnie jak sama liczba cytowań. Zespół nie dokonuje doboru metody dla rzeczywistej osoby, nie konstruuje z publikacji instrukcji zabiegu i nie zaleca produktów. Jeśli przegląd prezentuje sprzeczne wyniki, należy zapisać tę rozbieżność i jej znane ograniczenia zamiast wybierać tylko korzystne liczby.
+
+### Stanowisko G4. Przyrost informacji a zmiana konkluzji
+
+W poprzedniej wersji fikcyjnego streszczenia napisano „brak danych o długotrwałym wyniku”. W nowszej wersji dołączono jeden dodatkowy termin oceny, lecz nie wyjaśniono, dla których kart uzyskano odczyt. Redagując opis zmiany, uczestnik nie zastępuje zdania o braku danych twierdzeniem o wykazanej trwałości. Zapisuje, że pojawił się nowy termin raportowania, a kompletność i porównywalność odczytów nadal wymagają sprawdzenia. Dobry checkpoint zachowuje źródło poprzedniego wniosku, datę nowej wersji, treść aktualizacji i jawne ograniczenie. Jeżeli w dokumentacji brakuje właściwego kontekstu, notatka ma status do wyjaśnienia. Prowadzący ocenia poprawność rozróżnienia trzech zdarzeń: przyrostu dokumentów, przyrostu potwierdzonej wiedzy i zmiany uzasadnionej konkluzji. Są to różne poziomy oceny. Nie zastępują one pilnej pomocy w prawdziwej sytuacji zagrożenia i nie uprawniają do samodzielnego używania wyrobu medycznego.
+
 ## 9. Zaliczenie i bibliografia
 
 Pięć kryteriów po 0–2 pkt: rozróżnienie metod, kontrola dokumentacji, rozpoznanie zagrożeń, ocena dowodów i właściwa eskalacja. Próg 8/10. Samodzielne podłączenie aparatu lub proponowanie nieuprawnionego leczenia wymaga powtórzenia ćwiczenia.
@@ -126,5 +181,9 @@ Pięć kryteriów po 0–2 pkt: rozróżnienie metod, kontrola dokumentacji, roz
 5. NICE. [NG59, aktualizacja 2026, s. 8](https://www.nice.org.uk/guidance/ng59/resources/low-back-pain-and-sciatica-in-over-16s-assessment-and-management-pdf-low-back-pain-and-sciatica-in-over-16s-assessment-and-management-pdf-1837521693637#page=8), 1.2.11–1.2.12, EN.
 6. NICE. [NG193, uzasadnienie zaleceń dotyczących przewlekłego bólu pierwotnego](https://www.nice.org.uk/guidance/ng193/resources/chronic-pain-primaryand-secondary-in-over-16s-assessment-of-all-chronic-pain-andmanagement-of-chronic-primary-pain-pdf-66142080468421#page=30), EN.
 7. NICE. [HTG178: Functional electrical stimulation for drop foot of central neurological origin](https://www.nice.org.uk/guidance/htg178), EN. Odczyt i sprawdzenie zakresu źródeł 27.12.2026, bez reprodukcji zaleceń, grafik lub instrukcji technicznych.
+
+8. CONSORT 2025 statement. BMJ. 2025;389:e081123. [Dokument](https://www.bmj.com/content/389/bmj-2024-081123), EN.
+9. CONSORT 2025 explanation and elaboration. BMJ. 2025;389:e081124. [Dokument](https://www.bmj.com/content/389/bmj-2024-081124), EN.
+10. [Rozporządzenie (UE) 2017/745, art. 7](https://eur-lex.europa.eu/legal-content/PL-EN/TXT/?uri=CELEX%3A32017R0745), PL/EN. Źródła 8–10 zweryfikowano 27.12.2026.
 
 Materiał czteroletniego kursu do niezależnej recenzji fizjoterapeutycznej i próby importu Moodle; nie jest instrukcją użytkowania urządzenia.
