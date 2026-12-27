@@ -1,0 +1,71 @@
+::ENDO_FORM_01_05_BERKSON_01::Czym jest E w modelu {
+=X minus B#E jest odchyleniem zapisu względem bazy.
+~B minus X#To F.
+~Suma B i X#Suma nie jest różnicą.
+}
+
+::ENDO_FORM_01_05_BERKSON_02::Względem jakiej kolumny grupujemy klasyczny wariant {
+=B#Założenie dotyczy ustalonej bazy B.
+~X#To drugi kierunek.
+~ID bez grup#ID nie tworzy wymaganej grupy.
+}
+
+::ENDO_FORM_01_05_BERKSON_03::Względem jakiej kolumny grupujemy wariant typu Berksona {
+=X#Założenie dotyczy etykiety X.
+~B#To kierunek klasyczny.
+~Wszystkie ID razem#Pełna średnia nie jest warunkową.
+}
+
+::ENDO_FORM_01_05_BERKSON_04::Jakie odchylenia E ma grupa B równego 8 w C {
+=Minus 2 zero 2#C1 C2 C3 mają te trzy wartości.
+~Dwie dwójki i zero#Zachowujemy znak różnicy.
+~Tylko zero#Występują wartości niezerowe.
+}
+
+::ENDO_FORM_01_05_BERKSON_05::Jaka jest średnia F dla X równego 6 w C {
+=2#C1 ma B 8 i X 6.
+~0#To grupa jednoelementowa z F równym 2.
+~Minus 2#To E zamiast F.
+}
+
+::ENDO_FORM_01_05_BERKSON_06::Które grupy w D mają identyczny rozkład F {
+=X równe 8 i 12#Każda grupa X ma minus 2 zero 2.
+~B równe 6 i 14#To przeciwne skrajne grupy B.
+~Wszystkie B#Rozkłady E w grupach B różnią się.
+}
+
+::ENDO_FORM_01_05_BERKSON_07::Czy identyczne bezwzględne różnice dowodzą tego samego warunku grupowania {
+=Nie#C i D są kontrprzykładem.
+~Tak zawsze#Warunkowanie może być inne.
+~Tak przy sześciu kartach#Liczebność nie rozstrzyga.
+}
+
+::ENDO_FORM_01_05_BERKSON_08::Co jest słabsze od identyczności rozkładów warunkowych o zerowej średniej {
+=Zerowa średnia w każdej grupie#Różne rozkłady mogą mieć średnią zero.
+~Wymóg tej samej częstości każdej wartości#To wymóg identyczności rozkładów.
+~Wymóg identycznych list#To silniejszy wymóg.
+}
+
+::ENDO_FORM_01_05_BERKSON_09::Jakie odchylenia E występują przy B równym 15 w E {
+=Minus 3 i 3#Pary mają X równe 12 i 18.
+~Minus 1 i 1#To grupa B równego 5.
+~Dwa zera#Każde odchylenie jest niezerowe.
+}
+
+::ENDO_FORM_01_05_BERKSON_10::Która własność zachodzi w katalogu G {
+=Obie własności formalne#Wszystkie różnice są zerowe.
+~Tylko klasyczna#Oba kierunki mają stały rozkład.
+~Tylko typu Berksona#Oba kierunki mają zerową średnią.
+}
+
+::ENDO_FORM_01_05_BERKSON_11::Jak podajemy średnią E pustej grupy H {
+=Brak danych#Nie ma wierszy do obliczenia.
+~Zero#Zero byłoby dopisaną wartością.
+~Jeden#Nie wolno przypisać liczby.
+}
+
+::ENDO_FORM_01_05_BERKSON_12::Co zachowuje algebraiczne przekształcenie X równe B plus E {
+=Równość liczb lecz nie warunkową własność po zmianie grupy#Zmieniona grupa oznacza inny warunek.
+~Niezależność w obydwu kierunkach#J dostarcza kontrprzykładu.
+~Dowód rzeczywistego mechanizmu#To fikcyjna tabela.
+}
