@@ -33,6 +33,12 @@ flowchart TD
 
 Alternatywa: najpierw ustal informacje i braki, zachowaj zakres odpowiedzialności, zapisz uzgodnienia, status oraz potrzebę dalszego przeglądu. Schemat nie jest algorytmem decyzji klinicznych.
 
+## 4. Plan dalszego działania a oczekiwany wynik
+
+Plan może zawierać badania, których rezultat lub opis nie został jeszcze udostępniony. Po przekazaniu opieki nie wolno utożsamiać wykonania badania z odczytem wyniku, a odczytu z uzgodnieniem dalszego postępowania. [AHRQ, Re-Engineered Discharge Toolkit, Tool 3][4] opisuje podział odpowiedzialności za kontrolę oczekiwanych wyników i potrzebę jasnego wyjaśnienia, kto je oceni oraz kiedy i w jaki sposób osoba otrzyma informację. Jest to amerykański materiał organizacyjny, nie polska norma prawna i nie uniwersalny sposób działania każdej placówki. [NICE NG27][5] odnosi się do przejścia między szpitalem i opieką pozaszpitalną u dorosłych potrzebujących wsparcia społecznego, w tym określenia właściwych kontaktów oraz planu dalszej opieki. W kursie wykorzystujemy zasady komunikacji bez przenoszenia szczególnych zaleceń klinicznych lub organizacyjnych na osoby spoza zakresu dokumentu.
+
+W fikcyjnych kartach warto rozdzielić: badanie zaplanowane, wykonane, wynik oczekiwany, wynik dostępny, potwierdzony przegląd i uzgodnione kolejne działanie. Każdy status odnosi się do innego pytania. Nie przyjmujemy, że wynik dostępny w systemie oznacza jego kliniczną ocenę. Brak wyniku nie jest wynikiem prawidłowym.
+
 ## Źródła
 
 1. Pacjent.gov.pl. [Kiedy wezwać karetkę][1], PL.
@@ -42,5 +48,11 @@ Alternatywa: najpierw ustal informacje i braki, zachowaj zakres odpowiedzialnoś
 [1]: https://pacjent.gov.pl/kiedy-wezwac-karetke
 [2]: https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making-pdf-66142087186885#page=12
 [3]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html
+
+4. AHRQ. [Re-Engineered Discharge Toolkit, Tool 3: follow-up oczekiwanych wyników][4], EN.
+5. NICE. [NG27: Transition between inpatient and community settings][5], EN.
+
+[4]: https://www.ahrq.gov/patient-safety/settings/hospital/red/toolkit/redtool3a.html
+[5]: https://www.nice.org.uk/guidance/ng27/chapter/Recommendations
 
 Odczyt 27.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.
