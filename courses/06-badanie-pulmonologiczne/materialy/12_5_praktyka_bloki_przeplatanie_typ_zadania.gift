@@ -1,0 +1,71 @@
+::PULM_FORM_12_05_PRZEPLATANIE_01::Co odróżnia układ blokowy od przeplatanego {
+=Kolejność kategorii#Chodzi o rozmieszczenie typów zadań.
+~Liczba cyfr na każdej karcie#Identyfikator nie stanowi kategorii.
+~Kolor tła#Dekoracja jest odrębną cechą.
+}
+
+::PULM_FORM_12_05_PRZEPLATANIE_02::Sekwencja A A A B B B ma ile zmian kategorii między sąsiadami {
+=Jedną#Zmiana jest tylko między trzecim A i pierwszym B.
+~Trzy#Trzy to długość bloku.
+~Pięć#Pięć to liczba wszystkich par sąsiednich.
+}
+
+::PULM_FORM_12_05_PRZEPLATANIE_03::Sekwencja A B A B A B jest {
+=Naprzemienna, choć regularna#Każdy sąsiad ma inny typ, porządek jest przewidywalny.
+~Blokowa#Typy nie są zgrupowane w bloki.
+~Losowa z definicji#Przeplatanie nie wymaga losowania.
+}
+
+::PULM_FORM_12_05_PRZEPLATANIE_04::W IV zmiana dekoracji x y z oznacza {
+=Zmianę wyglądu w obrębie typu#Kategoria odczytywana jest przed ukośnikiem.
+~Zmianę kategorii na każdej pozycji#Dekoracja nie jest typem.
+~Większą skuteczność#Brak danych dotyczących skuteczności.
+}
+
+::PULM_FORM_12_05_PRZEPLATANIE_05::V3 nie drukuje typu, ale opisuje powtarzanie A B C. To {
+=Pośrednia podpowiedź rodzaju przez pozycję#Jawna reguła kolejności pozwala odczytać typ.
+~Brak wszelkich wskazówek#Przewidywalna kolejność jest wskazówką.
+~Zmiana liczby kart#Komplet kart pozostał ten sam.
+}
+
+::PULM_FORM_12_05_PRZEPLATANIE_06::Czy V4 podanie typu i reguły oznacza podanie rozwiązania {
+=Nie, typ i instrukcja są odrębne od wyniku#Nie ma gotowego wyniku dla danej pary.
+~Tak, zawsze#Nazwa reguły nie jest odpowiedzią.
+~Tylko w kartach A#Brak takiego wyjątku w danych.
+}
+
+::PULM_FORM_12_05_PRZEPLATANIE_07::W Y A występuje na pozycjach 1 3 5. Odległości indeksów to {
+=2 i 2#Odejmujemy pozycje kolejnych A.
+~1 i 1#Jeden to krok dowolnych sąsiadów.
+~3 i 3#Nie wynika z indeksów A.
+}
+
+::PULM_FORM_12_05_PRZEPLATANIE_08::Czy stały krok między dowolnymi sąsiadami gwarantuje stały odstęp w tej samej kategorii {
+=Nie, układ kategorii może być różny#Porównaj X i Y.
+~Tak#W X i Y odstępy w A się różnią.
+~Tylko w Y wszystkie A są sąsiadami#W Y A przeplata się z B.
+}
+
+::PULM_FORM_12_05_PRZEPLATANIE_09::T2 ma polecenie B i zapisany wybór A oraz A,D. Co wiadomo {
+=Typ i wynik wobec polecenia są niezgodne#Wynik pasuje do A, ale polecono B.
+~Typ zgodny i wynik zgodny#Zapis wskazuje odmienny typ.
+~Typ nieustalony#A zostało jawnie zapisane.
+}
+
+::PULM_FORM_12_05_PRZEPLATANIE_10::T4 ma prawidłowy zapis rodzaju B i nieprawidłową kolejność B,C. Co oznacza {
+=Rozpoznanie typu i wykonanie są osobnymi polami#Zgodny typ nie gwarantuje poprawnego wyniku.
+~Typ musi być niezgodny#B to właściwa kategoria polecenia.
+~Nikomu nie wolno wybrać B#Gra nie zawiera takiego wniosku.
+}
+
+::PULM_FORM_12_05_PRZEPLATANIE_11::T5 ma U w polu rodzaju i zgodny wynik E,F. Co można potwierdzić {
+=Zgodność wyniku, brak zapisu typu#U pozostaje nieustalone.
+~Zawsze prawidłowy wybór typu#Wynik nie dopisuje brakującego pola.
+~Zawsze błędny wybór typu#U nie oznacza błędu.
+}
+
+::PULM_FORM_12_05_PRZEPLATANIE_12::Co potwierdza sam opis dwóch układów kart {
+=Warunki konstrukcji porównania, nie skuteczność#Nie ma rzeczywistych wyników.
+~Lepsze uczenie się każdej osoby#Nie mierzymy uczenia ludzi.
+~Właściwe postępowanie kliniczne#Model nie dotyczy opieki.
+}
