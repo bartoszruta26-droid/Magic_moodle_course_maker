@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_102_01_FORM_POMINIECIE_DZIALANIE_01::W A element p ma jaki opis? {
+~Niezasadne wykonanie#E jest zerem
+=Pominięcie mimo zgodnej sugestii#R1 S1 E0
+~Brak danych#Wszystkie pola podano
+}
+
+::NAT4_102_01_FORM_POMINIECIE_DZIALANIE_02::W A element q oznacza {
+~Pominięcie#R nie przewiduje q
+~Poprawne wykonanie#E różni się od R
+=Niezasadne wykonanie zgodne z błędną sugestią#R0 S1 E1
+}
+
+::NAT4_102_01_FORM_POMINIECIE_DZIALANIE_03::Które elementy A są pominięciami? {
+=p i t#R1 E0 w obu
+~q i s#To niezasadne wykonania
+~r i u#Te są zgodne
+}
+
+::NAT4_102_01_FORM_POMINIECIE_DZIALANIE_04::Czy F1 i F2 mają identyczne E? {
+~Nie#Wymieniono identyczny zestaw
+~Nie wiadomo#Dane są jawne
+=Tak#Oba zawierają A B
+}
+
+::NAT4_102_01_FORM_POMINIECIE_DZIALANIE_05::Czy równość S i E w F1 dowodzi przyczyny? {
+~Tak zawsze#Zgodność to nie przyczyna
+=Nie#Nie znamy procesu
+~Tak jeśli dwa błędy#Liczba błędów nie rozstrzyga
+}
+
+::NAT4_102_01_FORM_POMINIECIE_DZIALANIE_06::W G2 informacja S jest {
+~Zerowa#Nie podano zera
+=Nieustalona#Znak zapytania to brak informacji
+~Jedynkowa#Nie podano jedynki
+}
+
+::NAT4_102_01_FORM_POMINIECIE_DZIALANIE_07::W G4 ocena E względem R jest {
+=Nieustalona#R nie podano
+~Zgodna#Możliwe różne R
+~Niezgodna#Nie przesądzamy
+}
+
+::NAT4_102_01_FORM_POMINIECIE_DZIALANIE_08::W J z D które niezgodne sugestie powtórzono? {
+~K i O#E nie powtarza tych sugestii
+~L i P#Te pola są zgodne
+=M i N#One mają E równe błędnej S
+}
+
+::NAT4_102_01_FORM_POMINIECIE_DZIALANIE_09::Ile błędnych sugestii ma J i Z? {
+=Po cztery#K M N O różnią się od R
+~Po dwa#Dwa to błędy E
+~Po sześć#Nie wszystkie są błędne
+}
+
+::NAT4_102_01_FORM_POMINIECIE_DZIALANIE_10::W E sugestia S odpowiada własnej wersji {
+=V1#S zawiera A B jak R V1
+~V2#R V2 zawiera A C
+~Żadnej#W V1 jest zgodna
+}
+
+::NAT4_102_01_FORM_POMINIECIE_DZIALANIE_11::W E względem R V2 pominięto {
+~B#B jest niezasadnie obecne
+~A#A występuje w obu
+=C#R zawiera C a E nie
+}
+
+::NAT4_102_01_FORM_POMINIECIE_DZIALANIE_12::Co można stwierdzić na podstawie wszystkich kart? {
+~Mechanizm psychologiczny#Nie mamy danych o przyczynie
+=Rozbieżności dokumentów#Porównujemy jawne fikcyjne kolumny
+~Wynik kliniczny#Nie podano danych klinicznych
+}
