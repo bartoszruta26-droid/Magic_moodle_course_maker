@@ -307,6 +307,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Ocena nawodnienia i stanu odżywienia
 
 ### 3.3. Badanie skóry i błon śluzowych
+
+[H5P – cztery pola opisu pigmentacji](h5p/03_03_cztery_pola_opisu_pigmentacji.h5p)
 - Koloryt, temperatura, wilgotność i elastyczność skóry
 - Suchość, świąd i ścieńczenie skóry
 - Przebarwienia i odbarwienia

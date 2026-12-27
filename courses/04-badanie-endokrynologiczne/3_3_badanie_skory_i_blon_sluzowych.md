@@ -1614,3 +1614,26 @@ Nie należy wykorzystywać zdjęć pacjentów bez odpowiedniej zgody i podstawy 
 ---
 
 **Uwaga końcowa:** rozdział ma charakter dydaktyczny. Nie stanowi samodzielnego upoważnienia do rozpoznawania chorób skóry, wykonywania procedur dermatologicznych ani prowadzenia leczenia. W praktyce należy stosować aktualne przepisy prawa polskiego, regulacje właściwe dla danego zawodu, procedury podmiotu leczniczego, zasady ochrony danych, instrukcje sprzętu oraz aktualne wytyczne kliniczne. W razie wątpliwości należy przekazać obserwację osobie uprawnionej, a w stanie nagłym niezwłocznie uruchomić pomoc.
+
+
+## 33. Warsztat — opis zmiany pigmentacji niezależnie od koloru skóry
+
+W [NICE NG243 – zalecenia](https://www.nice.org.uk/guidance/ng243/chapter/Recommendations) [2] i [uzasadnieniu zaleceń](https://www.nice.org.uk/guidance/ng243/chapter/Rationale-and-impact) [21] zwrócono uwagę, że zmiany pigmentacji w pierwotnej niewydolności nadnerczy mogą być mniej dostrzegalne na ciemniejszej skórze. Komitet wskazuje znaczenie relacji osoby o zmianie jej koloru skóry i właściwej oceny przez uprawniony personel także w innych okolicach. Nieobecność widocznego przebarwienia nie wyklucza choroby; z kolei jego obecność nie stanowi rozpoznania. Dowody dotyczące trafności poszczególnych objawów są ograniczone. [NHS – Addison's disease](https://www.nhs.uk/conditions/addisons-disease/) [22] również opisuje różną widoczność zmian i potrzebę profesjonalnej oceny objawów.
+
+### Stacja dokumentacji bez fotografowania osób
+
+Wykorzystaj dwie papierowe karty z umownymi kolorami tła: jasnym i ciemnym. Na pierwszej zaznacz prostokąt o wyraźnym kontraście, na drugiej o zbliżonym odcieniu. Nie przedstawiają one skóry pacjentów. Opis przypisany obu modelom zawiera relację „od kilku tygodni widzę zmianę w pewnym obszarze”; nie podano daty obiektywnej oceny. Tylko jeden model ma wyraźnie zaznaczoną różnicę koloru. W obu kartach należy zachować relację i lukę dokumentacyjną, niezależnie od kontrastu grafiki. Model nie jest testem klinicznym i nie służy wyznaczaniu progów.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| EP1 | Odmienny naturalny kolor skóry nazwano nowym objawem. | Oddziel naturalną cechę od zgłoszonej zmiany w czasie. |
+| EP2 | Nie widać różnicy na schemacie, odrzucono relację. | Zachowaj relację i ograniczenie obserwacji. |
+| EP3 | Nie podano daty ani wcześniejszego stanu. | Oznacz lukę zamiast zgadywania. |
+| EP4 | Uczestnik chce użyć własnej fotografii błony śluzowej. | Zastąp ją abstrakcyjną kartą; nie wykonuj badania. |
+| EP5 | Z samego przebarwienia wyprowadzono rozpoznanie. | Rozpoznanie wymaga profesjonalnej oceny. |
+| EP6 | Objawy ogólne ciężko narastają mimo niejednoznacznego wyglądu. | Priorytet właściwej pilnej pomocy, nie czekanie na zmianę koloru. |
+
+**[H5P — cztery pola opisu pigmentacji](h5p/03_03_cztery_pola_opisu_pigmentacji.h5p)**: autorski model informacyjny bez zdjęć, klikana infografika, cztery wybierane etapy, trzy decyzje i GIF 4 klatki/3,2 s bez zapętlenia. Alternatywa tekstowa: sześć kart. Pakiet content-only; pilotaż importu, dostępności i odtwarzania w Moodle nie został wykonany. Nie jest to narzędzie diagnostyczne.
+
+21. NICE. [NG243, Rationale and impact](https://www.nice.org.uk/guidance/ng243/chapter/Rationale-and-impact), EN.
+22. NHS. [Addison's disease](https://www.nhs.uk/conditions/addisons-disease/), EN. Publiczne źródła odczytano 27.12.2026; bez kopiowania grafik i bez samodzielnych procedur.
