@@ -39,6 +39,9 @@ Proponowany wymiar: 240 godzin (120 teorii, 120 praktyki).
 
 ### 2.2. Kontakt z pacjentem
 
+- [Rozdział praktyczny 2.2](2_2_kontakt_z_pacjentem.md) – opracowanie w rozbudowie, do recenzji.
+- [H5P do pilotażu](h5p/02_02_cztery_pola_kontaktu.h5p)
+
 ### 2.3. Historia choroby
 
 ### 2.4. Chronologia i sezonowość
