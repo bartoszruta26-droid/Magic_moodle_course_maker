@@ -1,0 +1,71 @@
+::NEURO_FORM_3_3_OBECNOSC_01::E tak a R nieustalone. Co wynika {
+=Potwierdzono obecność bez identyfikatora#E i R są różnymi polami
+~Cel nie istnieje#E jest dodatnie
+~Cel zmienił tożsamość#Nie zmieniono źródłowej tożsamości
+}
+
+::NEURO_FORM_3_3_OBECNOSC_02::E i R mają znak zapytania. Co zapisać {
+~Oba wyniki przeczące#Nie podano wyniku
+~Obecność na pewno ustalona#Nie podano E
+=Brak informacji o obu polach#Brak nie jest przeczeniem
+}
+
+::NEURO_FORM_3_3_OBECNOSC_03::W I zwrócono A a w B nieustalony. M identyczne. Co porównano {
+~Dwa rozmiary#Rozmiar pozostał stały
+=Dwa warianty otoczenia w modelu#M nie zmieniono
+~Wynik badania wzroku#To fikcyjne dane
+}
+
+::NEURO_FORM_3_3_OBECNOSC_04::M1 i M2 w B mają identyczne R nieustalone. Co wynika {
+~Rozmiar nigdy nie ma znaczenia#To nierealne uogólnienie
+=Zmiana M nie przywróciła identyfikatora w tej tabeli#Wniosek dotyczy tylko danych
+~Wszyscy ludzie mają taki wynik#Nie testowano ludzi
+}
+
+::NEURO_FORM_3_3_OBECNOSC_05::P1 różni się od P2 M oraz S. Czego brak {
+~Wyłącznie liczby elementów#Nie rozstrzyga zależności
+~Klinicznego progu#Nie ustalamy progów
+=Komórek rozdzielających zmiany M i S#Dwa pola zmieniają się razem
+}
+
+::NEURO_FORM_3_3_OBECNOSC_06::Opis grupy wymienia A i B, R nieustalone. Co wynika {
+=Skład grupy nie zastępuje indywidualnego R#U ma inny zakres
+~R zawsze A#Nie podano A jako R
+~R zawsze B#Nie podano B jako R
+}
+
+::NEURO_FORM_3_3_OBECNOSC_07::Źródłowy cel A, zwrócone R B. Co stwierdzić {
+~Zmianę rzeczywistej tożsamości A#Źródło nadal A
+~Pomyłkę człowieka#Nie ma danych osób
+=Niezgodność identyfikatorów w modelu#Porównano dwa pola
+}
+
+::NEURO_FORM_3_3_OBECNOSC_08::S1 i S2 mają taką samą liczbę sąsiadów, ale inne R. Co wynika {
+=Liczba sąsiadów nie opisuje całej różnicy#Liczba jest identyczna
+~Liczba sąsiadów na pewno inna#Dane nie wskazują różnicy w liczbie
+~Podobieństwo jest dowiedzioną przyczyną#Nie podano właściwości typów
+}
+
+::NEURO_FORM_3_3_OBECNOSC_09::W tabeli nie ma izolowanego I. Czego nie ustalono {
+~Tożsamości wszystkich ludzi#Nie badamy ludzi
+=Rozpoznania celu w izolacji#Brak odpowiedniego pola
+~Ostatecznego progu widzenia#Nie wyznaczamy progu
+}
+
+::NEURO_FORM_3_3_OBECNOSC_10::Czy wszystkie przypadki nieustalonego R mają nieustalone E {
+=Nie, E może być dodatnie#Pola mają odrębne znaczenia
+~Tak z definicji#Podano kontrprzykłady
+~Tak jeśli brak U#U nie określa E
+}
+
+::NEURO_FORM_3_3_OBECNOSC_11::Co odróżnia temat crowding od samego maskowania w modelu {
+~Fizyczne zasłonięcie wszystkich pól#To inny model
+=Niezależna identyfikacja przy obecności celu#W modelu żadne pole nie jest przykrywane
+~Nieistnienie źródłowego celu#Cel pozostaje określony
+}
+
+::NEURO_FORM_3_3_OBECNOSC_12::Co wolno wnioskować z papierowych tabel {
+~Wynik kliniczny człowieka#Nie prowadzimy badań
+~Działanie biologicznego mechanizmu#Nie dowodzimy mechanizmu
+=Różnice zadanych wpisów E i R#Opisujemy z góry podane dane
+}
