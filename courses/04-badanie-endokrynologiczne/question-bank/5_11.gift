@@ -1,0 +1,71 @@
+::ENDO_5_11_01::Co oznacza I? {
+=Liczba wspólnych pól#I dotyczy przecięcia.
+~Liczba całej planszy#To N.
+~Liczba pól tylko A#To różnica kierunkowa.
+}
+
+::ENDO_5_11_02::Co oznacza U? {
+=Pola w co najmniej jednej masce#Unia liczy wspólne pola raz.
+~Suma liczebności bez korekty#Suma liczy je dwukrotnie.
+~Pola wspólnego tła#Tło leży poza unią.
+}
+
+::ENDO_5_11_03::Ile wynosi J w rozwiązanym przykładzie? {
+=1/4#Dwa wspólne przez osiem w unii.
+~2/5#To S.
+~1/2#To C_A.
+}
+
+::ENDO_5_11_04::Ile wynosi J w pracowni 1? {
+=6/11#Przecięcie sześć, unia jedenaście.
+~6/17#Siedemnaście to suma liczebności.
+~12/17#To S.
+}
+
+::ENDO_5_11_05::Co zmienia zamiana nazw A i B? {
+=Zamienia udziały kierunkowe#C_A i C_B zamieniają miejsca.
+~Zwiększa J#J jest symetryczny.
+~Zmniejsza I#Przecięcie pozostaje.
+}
+
+::ENDO_5_11_06::Czy równe J wyznacza liczbę połączonych fragmentów? {
+=Nie#Przykłady P i Q mają różne układy.
+~Tak zawsze#J nie zachowuje położenia.
+~Tak przy równych maskach liczbowo#Równe liczebności też nie wyznaczają położenia.
+}
+
+::ENDO_5_11_07::Co zmienia dodanie tylko wspólnego pustego tła? {
+=Może zmienić zgodność ogólną#N zmienia mianownik ogólny.
+~Zmienia I#Zaznaczenia pozostają.
+~Zmienia J#Unia i przecięcie są stałe.
+}
+
+::ENDO_5_11_08::Ile wynosi C_B gdy B jest pusta? {
+=Nieokreślona według reguły gry#Mianownik jest zerowy.
+~Zawsze jeden#Nie przyjęliśmy tej konwencji.
+~Zawsze zero#Dzielenie przez zero nie daje wyniku.
+}
+
+::ENDO_5_11_09::Czy pełna zgodność A i B dowodzi zgodności z W? {
+=Nie#Potrzeba odrębnego porównania z W.
+~Tak zawsze#Pracownia czwarta daje kontrprzykład.
+~Tak jeżeli A wpisano pierwsze#Kolejność nie ustanawia wzorca.
+}
+
+::ENDO_5_11_10::Czy B1 i B2 w pracowni 5 mają równe I? {
+=Tak, trzy#Obie mają wspólne a1,a2,b2.
+~Nie, dwa i trzy#Pierwotna B ma dwa.
+~Nie, cztery i pięć#To ich liczebności, nie przecięcia.
+}
+
+::ENDO_5_11_11::Co dzieje się po zastąpieniu każdego pola blokiem czterech? {
+=Liczby rosną czterokrotnie, proporcje pozostają#Licznik oraz mianownik skalują się jednakowo.
+~J rośnie czterokrotnie#Iloraz się nie zmienia.
+~Liczby pozostają#Liczba komórek wzrasta.
+}
+
+::ENDO_5_11_12::Czy papierowa miara umożliwia kliniczną ocenę osoby? {
+=Nie#To wyłącznie model matematyczny.
+~Tak przy wysokim J#Nie istnieje tu próg kliniczny.
+~Tak przy pełnej zgodności#Zgodność nie jest diagnozą.
+}
