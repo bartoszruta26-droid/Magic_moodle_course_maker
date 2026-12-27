@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+<title id="title">Model O–K–Z–P: pokora wobec błędu</title>
+<desc id="desc">Cztery karty. Obserwacja: W1 wpisano sześć. Kryterium: liczba teczek, nie kartek. Zmiana: trzy teczki, W2 nadal sześć kartek. Ponowna próba: cztery teczki, dziesięć kartek.</desc>
+<rect width="900" height="500" fill="#f3f6fa"/>
+<text x="35" y="46" font-family="sans-serif" font-size="29" font-weight="bold" fill="#172f47">O–K–Z–P · Uczciwa korekta</text>
+<g font-family="sans-serif" fill="#172f47" font-size="20">
+<rect x="30" y="70" width="410" height="170" rx="14" fill="#dbeafe"/>
+<text x="50" y="108" font-weight="bold">O · Obserwacja</text>
+<rect x="65" y="126" width="340" height="52" rx="7" fill="#fff"/>
+<text x="82" y="159">W1: wpisano 6</text>
+<text x="50" y="214" font-size="17">Fakt o kartce, nie ocena osoby.</text>
+<rect x="460" y="70" width="410" height="170" rx="14" fill="#fef3c7"/>
+<text x="480" y="108" font-weight="bold">K · Kryterium</text>
+<rect x="495" y="126" width="340" height="52" rx="7" fill="#fff"/>
+<text x="512" y="159">A, B, C: trzy teczki</text>
+<text x="480" y="214" font-size="17">Kryterium W1: liczba teczek.</text>
+<rect x="30" y="260" width="410" height="170" rx="14" fill="#dcfce7"/>
+<text x="50" y="298" font-weight="bold">Z · Zmiana i jej granica</text>
+<text x="65" y="347">W1: 6 → 3 teczki</text>
+<text x="65" y="380">W2: 6 kartek pozostaje</text>
+<rect x="460" y="260" width="410" height="170" rx="14" fill="#ede9fe"/>
+<text x="480" y="298" font-weight="bold">P · Ponowna próba</text>
+<text x="495" y="347">P, Q, R, S: 4 teczki</text>
+<text x="495" y="380">10 kartek</text>
+<text x="35" y="476" font-size="17">Autorski model dydaktyczny · wyłącznie kartonowe ćwiczenie.</text>
+</g>
+</svg>
