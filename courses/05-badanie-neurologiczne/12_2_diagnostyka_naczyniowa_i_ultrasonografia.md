@@ -1611,6 +1611,36 @@ Badanie wybiera się do pytania klinicznego. Nie należy zlecać ultrasonografii
 
 ---
 
+## 30.1. Warsztat: cel badania, mianownik i ograniczenia opisu
+
+Praca wyłącznie na fikcyjnych raportach. Nie wykonujemy badań ani nie kwalifikujemy do leczenia. Cel dydaktyczny: oddzielić badanie przesiewowe od diagnostyki objawowej oraz rozpoznać, kiedy dwa wyniki procentowe nie są bezpośrednio porównywalne.
+
+| Pole | Co trzeba odczytać z opisu |
+|---|---|
+| Cel | Badanie bezobjawowe, diagnostyka objawów czy kontrola |
+| Segment | Strona, naczynie i odcinek |
+| Kryterium | Metoda oraz nazwany standard klasyfikacji |
+| Ograniczenie | Nieoceniony segment, niepewność, brak porównania |
+
+### Stacja A. Sześć kart decyzyjnych
+
+1. **Zaproszenie przesiewowe.** Osoba bez przebytych objawów neurologicznych otrzymuje reklamę USG szyi „dla każdego”. Zadanie: rozpoznać populację rekomendacji. Rozwiązanie: USPSTF [8] odradza rutynowy przesiew bezobjawowych dorosłych; reklama nie jest indywidualnym wskazaniem.
+2. **Objawy ustąpiły.** Fikcyjna karta zawiera przebyty nagły jednostronny niedowład. Zadanie: wskazać błąd w powoływaniu się na zalecenie przesiewowe. Rozwiązanie: podejrzenie TIA wymaga pilnej oceny specjalistycznej, nie planowego przesiewu; NICE NG128 [23].
+3. **Nieocenione okno.** W TCD jeden segment nie był dostępny. Rozwiązanie: zachować informację o ograniczeniu, nie zapisywać „przepływu brak” jako dowodu niedrożności.
+4. **Dwa procenty.** Raport A podaje 50% NASCET, raport B 70% ECST. Rozwiązanie: odnotować różne kryteria; nie twierdzić, że różnica 20 punktów oznacza progresję.
+5. **Raport skrócony.** Streszczenie „bez istotnych zmian” nie ma informacji o stronie. Rozwiązanie: wskazać brak, zachować dokument źródłowy, nie uzupełniać laterality domysłem.
+6. **Wynik skorygowany.** Druga wersja zawiera uzupełnienie ograniczenia technicznego. Rozwiązanie: oznaczyć wersję i autora korekty; poprzedni zapis pozostawić w historii.
+
+### Stacja B. Porównanie opisów
+
+Na modelowych kartach A i B zaznacz wspólne oraz nieporównywalne pola. NICE NG128, część 1.2, rozróżnia kryteria NASCET i ECST; etykieta standardu jest istotna dla interpretacji. Nie przeliczaj automatycznie pojedynczych raportów na podstawie samego procentu. Punktacja dydaktyczna: po jednym punkcie za cel, stronę i segment, standard oraz ograniczenie. Brak danych ma osobną kategorię, nie wartość zero.
+
+[Interaktywna infografika: cztery pola opisu naczyniowego](h5p/12_02_cztery_pola_opisu_naczyniowego.h5p) — hotspoty, porównanie dokumentów, animacja i trzy pytania z objaśnieniami. Alternatywa tekstowa: tabela i sześć kart powyżej. Pakiet wymaga testu w Moodle.
+
+Źródła do ćwiczenia (odsyłacze EN, sprawdzono 27.12.2026, bez kopiowania grafik): [USPSTF, przesiew bezobjawowej stenozy](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/carotid-artery-stenosis-screening); [NICE NG128, zalecenia 1.1–1.2](https://www.nice.org.uk/guidance/ng128/chapter/Recommendations). Treść do niezależnej recenzji neurologicznej.
+
+---
+
 ## 31. Bibliografia i źródła edukacyjne
 
 Poniższe pozycje dobrano z uwzględnieniem standardów technicznych, walidacji kryteriów, wytycznych i przeglądów naukowych. Linki prowadzą do publikacji lub stron instytucji. Przed zastosowaniem klinicznym należy sprawdzić aktualność lokalnych procedur i najnowszych aktualizacji.
