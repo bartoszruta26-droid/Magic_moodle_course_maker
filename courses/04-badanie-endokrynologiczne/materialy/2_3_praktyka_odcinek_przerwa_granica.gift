@@ -1,0 +1,71 @@
+::ENDO_FORM_2_03_ODCINEK_01::Ile komórek ma odcinek od 2 włącznie do 5 wyłącznie? {
+=3#Różnica granic wynosi trzy.
+~4#Nie licz obu granic jako komórek.
+~5#Koniec nie jest długością.
+}
+
+::ENDO_FORM_2_03_ODCINEK_02::Co oznacza U w modelu? {
+=Stan nieustalony#U pozostawia możliwość G lub J.
+~Stan J#J to stan potwierdzony.
+~Brak stojaka#To nie opis fizycznego obiektu.
+}
+
+::ENDO_FORM_2_03_ODCINEK_03::Ile G potwierdzono w przykładzie rozwiązanym? {
+=5#Trzy oraz dwa dają pięć.
+~6#Sześć wymaga uzupełnienia U jako G.
+~2#Dwa oznacza widoczne odcinki.
+}
+
+::ENDO_FORM_2_03_ODCINEK_04::Ile przejść występuje w pracowni 1? {
+=3#Granice 2, 6 i 9 rozdzielają etykiety.
+~4#Nie doliczaj początku okna.
+~2#Dwa to liczba odcinków G.
+}
+
+::ENDO_FORM_2_03_ODCINEK_05::Jak może zmienić się liczba wystąpień, gdy suma G pozostaje stała? {
+=Może się zmienić#Położenie może zmienić liczbę odcinków.
+~Zawsze pozostaje stała#Suma nie wyznacza przebiegu.
+~Musi wzrosnąć o jeden#Nie ma takiej reguły.
+}
+
+::ENDO_FORM_2_03_ODCINEK_06::Ile kombinacji mają dwie niezależne luki binarne? {
+=4#Każda luka ma dwie możliwości.
+~2#Dwa to możliwości jednej luki.
+~8#Osiem wymaga trzech luk binarnych.
+}
+
+::ENDO_FORM_2_03_ODCINEK_07::Które zestawienie nie występuje w pracowni 2? {
+=Siedem G i trzy wystąpienia#Siedem wymaga obu G i dwóch wystąpień.
+~Sześć G i trzy wystąpienia#To występuje przy J i G.
+~Pięć G i trzy wystąpienia#To występuje przy J i J.
+}
+
+::ENDO_FORM_2_03_ODCINEK_08::Ile potwierdzonych komórek G i O występuje wspólnie w pracowni 3? {
+=3#Są to 1, 3 i 7.
+~5#Pięć to liczba znanych G lub O.
+~4#Cztery wymaga dodatkowego uzupełnienia.
+}
+
+::ENDO_FORM_2_03_ODCINEK_09::Czy U w makiecie przy potwierdzonym J zwiększa możliwe przecięcie G i O? {
+=Nie#W tej komórce G jest wykluczone.
+~Tak zawsze#Stan J wyklucza G.
+~Tak o dwa#Jedna komórka nie daje dwóch kroków.
+}
+
+::ENDO_FORM_2_03_ODCINEK_10::Jaki jest rdzeń wszystkich odcinków w pracowni 4? {
+=Od 4 do 7#Tylko ten zakres należy do wszystkich.
+~Od 2 do 9#To unia, nie rdzeń.
+~Od 3 do 8#To jeden z przykładów.
+}
+
+::ENDO_FORM_2_03_ODCINEK_11::Co ustala warunek długości pięć w pracowni 4? {
+=Długość, nie położenie#Trzy położenia nadal są możliwe.
+~Jedynie położenie#Długość jest przecież określona.
+~Koniecznie środkową parę#Brak informacji wybierającej środek.
+}
+
+::ENDO_FORM_2_03_ODCINEK_12::Jak zmienia się suma G w wersji W2 pracowni 5? {
+=Rośnie o jeden#Komórka 5 zmienia się z J na G.
+~Rośnie o sześć#Nie sumuj poprzedniej i nowej wersji.
+~Nie zmienia się#Granica przesunięta o jeden krok.
+}
