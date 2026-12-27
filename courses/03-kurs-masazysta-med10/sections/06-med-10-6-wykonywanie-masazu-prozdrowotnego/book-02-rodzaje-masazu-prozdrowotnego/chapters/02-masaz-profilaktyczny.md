@@ -1,55 +1,35 @@
 # 6.2.1. Masaż profilaktyczny
 
-*Rozdział szczegółowy (podrozdział) tematu 6.2 — Rodzaje masażu prozdrowotnego*
+*Podrozdział 6.2 — Rodzaje masażu prozdrowotnego. Materiał dydaktyczny do recenzji; ćwiczenia wyłącznie na fikcyjnych kartach, bez wykonywania zabiegów.*
 
-## Dlaczego to ważne
+## Cel i granice
 
-Promocja zdrowia i edukacja pacjenta: przekaz 3 informacji max. na wizytę (respekt, zrozumienie, zapamiętanie), materiały piśmienne, demonstracja ćwiczeń domowych, nawyki (nawodnienie, ergonomia, aktywność 150 min/tydz. wg WHO). Masażysta jako doradca stylu życia— nie moralizator; sprawiedliwość: ta sama jakość edukacji dla każdego, niezależnie od statusu.
+Słowo „profilaktyczny” opisuje zamierzony cel działania, a nie automatycznie potwierdzony efekt zapobiegania chorobom. Masaż nie jest zastępstwem dla opieki medycznej, profilaktyki opartej na dowodach ani oceny osoby o podwyższonym ryzyku. Nie należy obiecywać zapobiegania zakrzepicy, odleżynom czy powikłaniom choroby przez sam masaż. [NICE CG179, 1.1.10](https://www.nice.org.uk/guidance/cg179/chapter/Recommendations) wyraźnie odradza masaż i pocieranie skóry dorosłych w celu zapobiegania odleżynom. Podobne zalecenie dotyczy dzieci i noworodków. W razie ryzyka odleżyn właściwy zespół dobiera indywidualny plan profilaktyki; nie zastępujemy go masażem. [NCCIH](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know) omawia ograniczenia dowodów i rzadkie, lecz poważne działania niepożądane. 
 
-## Istota zagadnienia — ujęcie systematyczne
+## Pracownia – od celu do granicy kompetencji
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+1. Ustal oczekiwanie z fikcyjnej karty, np. poprawa komfortu, a nie obietnica wyeliminowania ryzyka.
+2. Oddziel opis samopoczucia od rzeczywistej oceny medycznej. Zgoda na usługę nie stwierdza jej bezpieczeństwa.
+3. Jeżeli występują sygnały alarmowe lub nie ustalono, czy czynność jest bezpieczna, nie wykonuj zabiegu; umożliw właściwy kontakt profesjonalny. W realnym zagrożeniu zdrowia i życia wezwij 112/999.
+4. Zapisz modelowo informację przekazaną osobie, granice kompetencji i uzgodniony dalszy krok. Nie twórz skierowania w imieniu uprawnionego lekarza.
+5. Udokumentuj fakt zgody lub odmowy, bez przymusu. Pojedyncza skala komfortu nie potwierdza skuteczności klinicznej.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MP1 | Propozycja masażu osoby zagrożonej odleżynami. | Zaprzeczyć temu zastosowaniu; właściwa profilaktyka w kompetentnym zespole. |
+| MP2 | Poprawa chwilowego komfortu nazwana leczeniem choroby. | Rozróżnić subiektywne odczucie i efekt kliniczny. |
+| MP3 | Osoba zgłasza nowy ból i obrzęk kończyny. | Odstąpić od masażu, zapewnić pilną ocenę. |
+| MP4 | Osoba wyraziła zgodę, przeciwwskazania pozostają niewyjaśnione. | Zgoda nie zastępuje odpowiedniej kwalifikacji. |
+| MP5 | Reklama obiecuje zapobieganie zakrzepom. | Usunąć twierdzenie niepoparte dowodem. |
+| MP6 | Uczestnik nie chce ujawniać stanu zdrowia. | Użyć fikcyjnej karty. |
 
-## Metodyka postępowania — krok po kroku
+Zaliczenie: po punkcie za identyfikację błędu i uzasadnienie właściwej reakcji. Błędy krytyczne obejmują opóźnienie pomocy, stosowanie masażu dla zapobiegania odleżynom i nieuprawnione rozpoznanie. [H5P wspólny dla 6.2](../h5p/6_2_mapa_bezpieczenstwa_rodzajow.h5p) utrwala zasady bezpieczeństwa; test Moodle pozostaje otwarty.
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+## Źródła
 
-## Scenariusz sytuacyjny (studium przypadku)
+- NICE. [Pressure ulcers: prevention and management CG179](https://www.nice.org.uk/guidance/cg179/chapter/Recommendations), EN.
+- NCCIH. [Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know), EN. Odsyłacze zweryfikowane 27.12.2026.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
-
-## Najczęstsze błędy początkujących
-
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
-
-## Pytania utrwalające
-
-1. Omów mechanizmy leżące u podstaw: Masaż profilaktyczny. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
-
-## Słowniczek minimalny
-
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
-
----
-
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+**Pamiętaj:** prawda – opieraj się na aktualnej wiedzy i nie obiecuj efektów spoza kompetencji; piękno – szanuj godność człowieka; sprawiedliwość – zachowuj jednakowy standard bezpieczeństwa. Materiał do niezależnej recenzji klinicznej i prawnej. Nie nadaje kwalifikacji zawodowej MED.10.
 
 <!-- subch-v2 -->

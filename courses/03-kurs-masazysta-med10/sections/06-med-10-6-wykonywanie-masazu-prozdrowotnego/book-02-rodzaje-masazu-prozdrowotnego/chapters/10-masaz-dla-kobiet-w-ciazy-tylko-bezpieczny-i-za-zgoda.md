@@ -1,61 +1,39 @@
-# 6.2.9. Masaż dla kobiet w ciąży — tylko bezpieczny i za zgodą lekarza
+# 6.2.9. Masaż dla kobiet w ciąży — bezpieczeństwo, świadoma zgoda i konsultacja
 
-*Rozdział szczegółowy (podrozdział) tematu 6.2 — Rodzaje masażu prozdrowotnego*
+*Podrozdział 6.2 — Rodzaje masażu prozdrowotnego. Materiał do niezależnej recenzji położniczej. Wyłącznie fikcyjne przypadki; zakaz rzeczywistych badań, masażu i prób u osób w ciąży w ramach ćwiczenia.*
 
-## Dlaczego to ważne
+## Fizjologia i granice opieki
 
-Masaż kobiety w ciąży: po I trymestrze i za zgodą położnej/ginekologa; pozycja boczna z klinami lub półsiedząca (BEZ leżenia przodem po 16. t.g.— ucisk na żyłę główną dolną!). Unikać: intensywnego ucisku okolicy krzyżowo-lędźwiowej „punktów indukcji porodu” (m.in. SP 6, BL 60 w Tradycyjnej Medycynie Chińskiej — dowody niejednoznaczne, dlatego zachowujemy najwyższą ostrożność), głębokiego masażu brzucha, długich pozycji rozciągających. Korzyści udokumentowane: redukcja bólu lędźwiowego, obrzęków, lęku; masażysta prowadzi kartę z pomiarami obwodów i obserwacjami.
+Wraz z rozwojem ciąży zmienia się fizjologia krążenia, tolerancja różnych pozycji i indywidualne potrzeby. W późniejszej ciąży ucisk powiększonej macicy na duże naczynia może występować przy **leżeniu płasko na plecach (pozycja na wznak, nie na brzuchu)**. [NHS](https://www.nhs.uk/best-start-in-life/pregnancy/exercising-in-pregnancy/) zwraca uwagę na unikanie przedłużonego leżenia na plecach szczególnie po 16. tygodniu podczas aktywności fizycznej. Nie należy przekształcać tej wskazówki w uniwersalny protokół masażu. Nie wywodzimy z niej też, że inna pozycja jest automatycznie bezpieczna lub że pozostałe etapy ciąży nie wymagają kwalifikacji.
 
-Ciąża — fizjologia: progesteron (relaksacja więzadeł, refluks), estrogen (obrzęki, żyły), relaksyna (stawy krzyżowo-biodrowe), a po 16.–20. tygodniu macica uciska żyłę główną dolną w leżeniu przodem (zespół żyły głównej dolnej: nudności, spadek ciśnienia). Pozycje: leżenie boczne (preferowanie lewej strony) z poduszkami, półsiedząca, klękorębna lub siedząca oparta — bez leżenia przodem po 16.–20. tygodniu. Techniki: delikatny drenaż nóg (obrzęki fizjologiczne), rozluźnienie lędźwi, pośladków i grzbietu (ból kręgosłupa dotyczy 50–70% ciężarnych), oddech przeponowy, relaksacja. Przeciwwskazania: nadciśnienie indukowane ciążą/stan przedrzucawkowy (STOP!), krwawienie, pęknięte błony płodowe, łożysko przodujące, ciąża wysokiego ryzyka bez zgody lekarza; tradycyjnie unika się silnej stymulacji wybranych punktów akupresury (SP6, LI4) i technik „indukujących” — dowody są ograniczone, ostrożność etyczna pozostaje. Połóg: 6 tygodni regeneracji (involucja macicy, lochia), diastasis recti (test >2 cm nad pępkiem — program specjalistyczny), blizna po cesarskim cięciu lub kroczu (masaż po pełnym zagojeniu — adhezje), nabrzmienie piersi (DELICATNY drenaż, nigdy agresywny!), baby blues versus depresja poporodowa (skala EPDS → lekarz), anemia i zmęczenie — masaż krótki, wspierający, możliwy w domu.
+Ocena ryzyka powinna pozostawać indywidualna, w kompetencjach właściwego zespołu. Zgoda osoby ma zasadnicze znaczenie i nie zastępuje weryfikacji bezpieczeństwa. Nie istnieje ogólny nakaz rozpoczęcia masażu po pierwszym trymestrze ani gwarancja bezpiecznego stosowania określonych technik w każdym późniejszym okresie ciąży. W razie wątpliwości skonsultować się z właściwą położną lub lekarzem. Nie zalecamy samodzielnego drenażu obrzęków, technik wywołujących poród, ucisku brzucha, masażu blizn pooperacyjnych ani piersi. Nie powtarzamy niezweryfikowanych informacji o punktach akupresury. Nie kwalifikujemy do terapii na podstawie pojedynczego pomiaru obwodu lub samodzielnego testu rozejścia mięśni brzucha. W okresie połogu potrzeby i ryzyko nadal podlegają indywidualnej ocenie.
 
-## Rozwinięcie zagadnienia
+## Objawy alarmowe i dalsza pomoc
 
-Ciąża — fizjologia: progesteron (relaksacja więzadeł, refluks), estrogen (obrzęki, żyły), relaksyna (stawy krzyżowo-biodrowe), a po 16.–20. tygodniu macica uciska żyłę główną dolną w leżeniu przodem (zespół żyły głównej dolnej: nudności, spadek ciśnienia). Pozycje: leżenie boczne (preferowanie lewej strony) z poduszkami, półsiedząca, klękorębna lub siedząca oparta — bez leżenia przodem po 16.–20. tygodniu. Techniki: delikatny drenaż nóg (obrzęki fizjologiczne), rozluźnienie lędźwi, pośladków i grzbietu (ból kręgosłupa dotyczy 50–70% ciężarnych), oddech przeponowy, relaksacja. Przeciwwskazania: nadciśnienie indukowane ciążą/stan przedrzucawkowy (STOP!), krwawienie, pęknięte błony płodowe, łożysko przodujące, ciąża wysokiego ryzyka bez zgody lekarza; tradycyjnie unika się silnej stymulacji wybranych punktów akupresury (SP6, LI4) i technik „indukujących” — dowody są ograniczone, ostrożność etyczna pozostaje. Połóg: 6 tygodni regeneracji (involucja macicy, lochia), diastasis recti (test >2 cm nad pępkiem — program specjalistyczny), blizna po cesarskim cięciu lub kroczu (masaż po pełnym zagojeniu — adhezje), nabrzmienie piersi (DELICATNY drenaż, nigdy agresywny!), baby blues versus depresja poporodowa (skala EPDS → lekarz), anemia i zmęczenie — masaż krótki, wspierający, możliwy w domu.
+[CDC: Urgent Maternal Warning Signs](https://www.cdc.gov/hearher/maternal-warning-signs/) wskazuje na znaczenie szybkiej pomocy przy m.in. silnym bólu głowy, duszności, bólu w klatce piersiowej, nasilonym krwawieniu oraz jednostronnym obrzęku i bólu kończyny w ciąży lub po porodzie. W przypadku takich objawów nie rozpoczynać ani nie kontynuować masażu; zapewnić odpowiednią pilną profesjonalną ocenę, a przy bezpośrednim zagrożeniu życia lub zdrowia wezwać 112/999. [CDC: Pregnancy and blood clots](https://www.cdc.gov/blood-clots/risk-factors/pregnancy.html) opisuje zwiększone ryzyko żylnej choroby zakrzepowo-zatorowej w ciąży i po porodzie. Nie należy uznawać nowego obrzęku kończyny za fizjologiczny ani próbować go rozmasować na podstawie wyglądu.
 
-## Istota zagadnienia — ujęcie systematyczne
+## Pracownia – rozmowa bez ryzykownego działania
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+| Karta | Modelowy problem | Klucz |
+|---|---|---|
+| MC1 | W opisie pomylono pozycję na brzuchu z leżeniem na wznak. | Poprawić anatomię; nie ustalać pozycji zabiegowej. |
+| MC2 | Osoba z jednostronnym bólem i obrzękiem nogi prosi o masaż. | Nie wykonywać masażu; pilna ocena medyczna. |
+| MC3 | Osoba chce wywołać poród przez ucisk. | Nie podejmować działania, skontaktować z właściwą opieką. |
+| MC4 | Formularz zgody użyty bez wyjaśnienia ryzyka. | Rozdzielić zgodę, indywidualną ocenę i kwalifikacje. |
+| MC5 | W połogu pojawia się nagła duszność lub silny ból w klatce. | Natychmiastowa pomoc 112/999. |
+| MC6 | Osoba chce odmówić bez podania powodu. | Uszanować decyzję, nie wywierać presji. |
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+Zadanie: w każdej karcie zapisz zgłoszenie, właściwą osobę do konsultacji, informację o granicy działania i potrzebę pomocy. W niejasnej sytuacji odstąp od czynności; nie proponuj techniki zastępczej w miejsce opieki medycznej. Do nauki nie używamy osobistych danych zdrowotnych. Nie wykonujemy żadnej rzeczywistej ekspozycji ani kwalifikacji.
 
-## Metodyka postępowania — krok po kroku
+**[H5P 6.2](../h5p/6_2_mapa_bezpieczenstwa_rodzajow.h5p)**: wspólne ćwiczenie o bezpieczeństwie, nie protokół opieki przedporodowej ani poporodowej.
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+## Źródła
 
-## Scenariusz sytuacyjny (studium przypadku)
+- NHS. [Exercising in pregnancy](https://www.nhs.uk/best-start-in-life/pregnancy/exercising-in-pregnancy/), EN.
+- CDC. [Urgent Maternal Warning Signs and Symptoms](https://www.cdc.gov/hearher/maternal-warning-signs/), EN.
+- CDC. [Understanding Your Risk for Blood Clots with Pregnancy](https://www.cdc.gov/blood-clots/risk-factors/pregnancy.html), EN.
+- NCCIH. [Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know), EN. Odsyłacze zweryfikowane 27.12.2026.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
-
-## Najczęstsze błędy początkujących
-
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
-
-## Pytania utrwalające
-
-1. Omów mechanizmy leżące u podstaw: Masaż dla kobiet w ciąży — tylko bezpieczny i za zgodą lekarza. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
-
-## Słowniczek minimalny
-
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
-
----
-
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+**Pamiętaj:** prawda – opieraj się na aktualnej wiedzy i nie obiecuj efektów spoza kompetencji; piękno – szanuj godność człowieka; sprawiedliwość – zachowuj jednakowy standard bezpieczeństwa. Materiał do niezależnej recenzji klinicznej i prawnej. Nie nadaje kwalifikacji zawodowej MED.10.
 
 <!-- subch-v2 -->
