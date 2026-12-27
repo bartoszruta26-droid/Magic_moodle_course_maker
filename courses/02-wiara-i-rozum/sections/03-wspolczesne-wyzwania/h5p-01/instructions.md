@@ -90,3 +90,28 @@ Dla dziesięciu modelowych pytań po jednym punkcie wyniki 6/10, 7/10, 10/10 to 
 [WCAG 2.2, 2.2.2 Pause, Stop, Hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide) opisuje kryterium dotyczące automatycznego ruchu i aktualizacji. Krótki GIF bez zapętlenia nie jest sam w sobie dowodem pełnej dostępności. Podczas przyszłego testu sprawdź, czy animacja nie przeszkadza w lekturze, czy istnieje równoważny materiał tekstowy i czy osoba może ukończyć ćwiczenie bez konieczności oglądania ruchu. Nie deklaruj spełnienia całego standardu na podstawie pojedynczego kryterium.
 
 Uczestnik przygotowuje sześć oczekiwanych kontroli HP7–12, a przy każdej wskazuje dane niezbędne do wyniku. Wszystkie pozostają w statusie planowanym aż do uzyskania rzeczywistego dowodu. Nie zapisujemy ocen ani danych uczniów. Odsyłacze odczytano 27.12.2026.
+
+## Pracownia pilotażowa III — poprawność modelu astronomicznego i czytelność wykresu
+
+W [NASA Universe Glossary](https://science.nasa.gov/universe/glossary/) rozróżniono przesunięcie dopplerowskie, grawitacyjne i kosmologiczne. Z samej zmiany długości fali w fikcyjnej tablicy nie da się ustalić mechanizmu odpowiadającego za dane rzeczywiste. [NASA Hubble Spectroscopy](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-spectroscopy/) przedstawia spektroskopię jako metodę pozyskiwania informacji o obiektach, w której identyfikacja cech widma wymaga kontekstu. W ćwiczeniu nie przedstawiamy liczb z modelowych plansz jako pomiarów konkretnej galaktyki. Nie wyprowadzamy też wniosku filozoficznego lub teologicznego bez odrębnych przesłanek. Przed pilotażem prowadzący sprawdza naukowy sens podpisów, nie tylko otwieranie pliku.
+
+### Stacja K. Proporcja, a nie przesuwanie obrazka w dowolny sposób
+
+W dotychczasowym modelu przy z = 0,1 linie 400, 500 i 600 nm przechodzą odpowiednio w 440, 550 i 660 nm. Różnice wynoszą 40, 50 i 60 nm, a udziały wzrostu są identyczne: 10%. W nowym modelowym przykładzie porównawczym ktoś dopisuje 450, 550 i 650 nm, zakładając ten sam przyrost 50 nm. W takim przypadku ilorazy wynoszą 50/400 = 0,125, 50/500 = 0,1 oraz 50/600 ≈ 0,08333. Odpowiedź: ten zestaw nie reprezentuje wspólnego współczynnika przesunięcia w przyjętym uproszczonym modelu. Nie jest to dowód przeciw rzeczywistym obserwacjom astronomicznym; to wykrycie niespójności sztucznej planszy. Karta pozwala prześledzić wynik bez odtwarzania GIF.
+
+### Stacja L. Właściwe pytanie do wizualizacji
+
+[WCAG 2.2, Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast) i [Contrast Minimum](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum) omawiają odpowiednio kontrast istotnych elementów nietekstowych i tekstu. W testowym środowisku należy ocenić rzeczywiście renderowany obraz, rozpoznawalność stanów i czytelność oznaczeń w typowym widoku. Samo posiadanie PNG ani tytuł grafiki nie przesądzają o zgodności. Poniższe czynności opisują przyszłe testy, nie potwierdzają ich wykonania.
+
+| Karta | Modelowy problem | Kierunek kontroli |
+|---|---|---|
+| HP13 | Trzy linie przesunięto o identyczną liczbę jednostek i podpisano jako wspólny z. | Sprawdzić ilorazy oddzielnie. |
+| HP14 | Każdy stan modelu wykorzystuje inną skalę osi. | Sprawdzić legendę oraz porównywalność; nie wyciągać wniosku z liczby pikseli. |
+| HP15 | Rozróżnienie stanów zależy jedynie od koloru. | Zapewnić liczby, etykiety oraz równoważny opis tekstowy. |
+| HP16 | Uczestnik odczytuje opis alternatywny, ale nie może przejść do zadania. | Sprawdzić rzeczywiste działanie tej samej kolejności interakcji. |
+| HP17 | W podpisie wynik modelu przedstawiono jako rzeczywiste widmo galaktyki. | Przywrócić informację o fikcyjnych danych. |
+| HP18 | Wynik ćwiczenia potraktowano jako deklarację światopoglądu. | Utrzymać kryteria merytoryczne, nie oceniać przekonań. |
+
+### Stacja M. Dokumentowanie dowodów przyszłego testu
+
+Zapisz oddzielnie wersję pliku, wynik sprawdzenia arytmetycznego, wynik testu klawiaturą i status wykonania próby. Przykład fikcyjny: „modelowe liczby zgodne, renderowanie nieuruchomione”. To nie jest pełna walidacja techniczna. Dla każdej z sześciu kart przygotuj oczekiwany rezultat i warunek zaliczenia testu, ale nie wpisuj zrealizowania bez dowodu z właściwego środowiska. Wszystkie trzy pakiety pozostają w obecnej wersji, bez zmieniania progu, ocen, konfiguracji i zasad ukończenia kursu. Prowadzący ocenia wyjaśnienie rachunków i rozróżnienie poziomów uzasadnienia; nie ocenia osobistej wiary. Odsyłacze odczytano 27.12.2026.
