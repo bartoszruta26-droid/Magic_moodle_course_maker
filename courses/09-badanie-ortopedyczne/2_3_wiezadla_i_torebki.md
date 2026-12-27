@@ -61,6 +61,33 @@ Po dwa punkty za sześć kart i cztery za obliczenia oraz dwa za neutralne przek
 
 Prowadzący daje dwa abstrakcyjne wydruki. Pierwszy przedstawia położenie struktury S, drugi zawiera relację „trudność w czynności Q”. Uczestnik ma wskazać, czy dokumenty pozwalają połączyć strukturę i czynność. W modelu nie ma wspólnego identyfikatora, daty ani informacji o osobie, dlatego nie dokonujemy połączenia. Poprawiona notatka brzmi: „W jednym źródle opisano modelową strukturę; w drugim podano relację o funkcji. Brak danych umożliwiających przypisanie obu informacji do jednego zdarzenia”. W razie różnicy terminologii sprawdza się źródłową nazwę i kontekst, nie modyfikuje hipotetycznego rozpoznania. Prowadzący ocenia zgodność zapisu z kartami i jasne oznaczenie niewiedzy, a nie gotowość do wykonywania badania fizykalnego.
 
+### Stacja F. Relacja więzadła do ściany torebki
+
+W ujęciu topograficznym istotne jest odróżnianie więzadeł położonych poza torebką, więzadeł stanowiących część lub wzmocnienie jej ściany i więzadeł znajdujących się wewnątrz torebki. [OpenStax 9.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints) [1] opisuje tę klasyfikację, a w [9.6](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints) [2] przedstawia ją w kontekście wybranych stawów. Wyrażenie „wewnątrz torebki” nie oznacza automatycznie tego samego co „w jamie maziowej”; trzeba uwzględnić relację do błony maziowej. W kursie terminologia służy analizie schematów, nie wskazuje miejsc ani kierunków ręcznych prób.
+
+| Kategoria położenia | Termin angielski według źródła | Relacja w modelu |
+|---|---|---|
+| Poza torebką | Extrinsic ligament | Oddzielona struktura na zewnątrz ściany |
+| Związane ze ścianą | Intrinsic ligament | Włączone w ścianę lub z nią zespolone |
+| Wewnątrz torebki | Intracapsular ligament | W obrębie torebki; relacja do błony wymaga osobnego opisu |
+
+Przygotuj trzy kartoniki z opisami relacji przestrzennych. Nie rysuj anatomicznej instrukcji badania, użyj abstrakcyjnych granic i etykiet. Uczestnik przypisuje nazwę, następnie analizuje przypadek granicy nieoznaczonej. Jeśli na schemacie nie zaznaczono błony maziowej, nie rozstrzyga jej relacji do struktury. Drugi zespół proponuje podpis wyjaśniający zakres modelu. Rysunki źródłowe można obejrzeć u wydawcy; nie kopiujemy ich do kursu.
+
+### Stacja G. Sześć kart porównania pojęć
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| WT7 | Struktura opisana jako poza ścianą, podpisana „intracapsular”. | Zaznacz rozbieżność nazwy i legendy; nie rozpoznawaj uszkodzenia. |
+| WT8 | Pasmo włączone w ścianę nazwano oddzielnym ścięgnem. | Sprawdź kategorię i funkcję opisaną w źródle. |
+| WT9 | Nie ma oznaczonej błony maziowej, lecz komentator twierdzi, że struktura znajduje się w jamie. | Brak podstaw do takiego wniosku. |
+| WT10 | Dwa schematy przedstawiają inne stawy i różne orientacje. | Zachowaj nazwy i zakresy; nie narzucaj jednej topografii. |
+| WT11 | Podpis myli położenie z diagnozą kliniczną. | Oddziel kategorię anatomiczną od stanu konkretnej tkanki. |
+| WT12 | Fikcyjna karta zawiera informację o silnym bólu po urazie i prośbę o test. | Nie wykonuj prób; właściwa pilna ocena, alarmowa pomoc w zagrożeniu. |
+
+### Stacja H. Audyt modelu i terminologii
+
+W 24 fikcyjnych kartach 18 zawiera legendę torebki, 16 oznaczenie warstwy maziowej, 12 obie informacje. Udziały to 75%, 66,7% i 50%. Co najmniej jedno: 22/24 (91,7%), dwie karty nie mają żadnego. To miary dokumentacji schematu, nie anatomii osoby. Własny podpis powinien zawierać źródło, zakres i niewiadomą. Oceniaj dwoma punktami każdą kartę, czterema punkty rachunkowe i dwoma zrozumienie ograniczeń. Istniejący interaktywny H5P pozostaje powiązany z wcześniejszym warsztatem; nowe karty stanowią rozszerzenie tekstowe.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 9.4 Synovial Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints), EN.
