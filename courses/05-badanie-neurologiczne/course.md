@@ -1457,3 +1457,5 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Każdy temat powinien zostać rozwinięty w osobny materiał dydaktyczny z definicjami, anatomią funkcjonalną, techniką badania, interpretacją, ograniczeniami, bezpieczeństwem i przykładami klinicznymi.
 - W częściach dotyczących suplementów, ziół, biohackingu i metod eksperymentalnych należy wyraźnie rozdzielać dane przedkliniczne, obserwacyjne i wyniki badań klinicznych. Nie należy przedstawiać metod o niepotwierdzonej skuteczności jako leczenia choroby.
 - Wszelkie procedury inwazyjne, interpretacja badań specjalistycznych i decyzje terapeutyczne wymagają odpowiednich kwalifikacji oraz odniesienia do aktualnych wytycznych.
+
+- [5.1 — H5P: cztery pola opisu rozkładu czucia](h5p/05_01_cztery_pola_rozkladu_czucia.h5p) — ćwiczenie dokumentacyjne, pakiet do pilotażu.

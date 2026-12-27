@@ -1216,3 +1216,25 @@ Poniższe pozycje dobrano ze względu na dostępność, wartość dydaktyczną i
 **Data opracowania:** 27 listopada 2026 r.  
 **Zakres:** neuroanatomiczne podstawy badania czucia u osób dorosłych i pacjentów geriatrycznych.  
 **Charakter materiału:** opracowanie edukacyjne; nie zastępuje badania lekarskiego, lokalnych procedur ani aktualnych standardów postępowania klinicznego.
+
+## 27. Pracownia porównawcza — mapa dermatomów a mapa zgłaszanego bólu
+
+W pracy z dokumentami rozróżniamy schemat dermatomów, rozkład zgłaszanego bólu oraz obszar zaburzonej modalności czuciowej opisany w badaniu. Nie są to zamienne informacje. W badaniu przekrojowym dotyczącym radikulopatii z potwierdzeniem w MRI rozkłady bólu związane z L5 i S1 znacząco się nakładały, a same rysunki nie umożliwiły wiarygodnego rozróżnienia poziomu [16]. W badaniu obserwacyjnym dotyczącym radikulopatii szyjnej opisane wzorce bólu i drętwienia często odbiegały od standardowego schematu [17]. Rezultaty tych badań nie są uniwersalną miarą dokładności dowolnego badania neurologicznego. Uzasadniają ostrożność w przypisywaniu poziomu zmian na podstawie pojedynczego rysunku.
+
+### 27.1. Stacja sześciu fikcyjnych kart
+
+Używamy wyłącznie opisów papierowych. Nie wykonujemy badań uczestników, drażnienia skóry ani prowokowania objawów. Cztery pola dokumentacji to modalność, topografia, źródło i ograniczenie wniosku.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| D51-1 | Zgłoszenie bólu przypisano automatycznie do wyniku oceny dotyku. | Zachować odrębne modalności i źródła. |
+| D51-2 | Rysunek zgłaszanego bólu częściowo pokrywa się z mapą L5. | Opisać podobieństwo bez rozpoznawania poziomu. |
+| D51-3 | Obszary dwóch map nakładają się. | Nie traktować ich jako ostrych, rozłącznych granic. |
+| D51-4 | W dokumencie nie podano strony. | Oznaczyć brak; nie wnioskować o lateralizacji. |
+| D51-5 | Odsetek zgodności wzorca w wybranym badaniu nazwano czułością każdego testu. | Rozróżnić populację, miarę i właściwe pytanie badawcze. |
+| D51-6 | W fikcyjnej karcie opisano nagły ubytek czucia i zaburzenie mowy. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999; nie odraczać jej dla mapowania. |
+
+W 20 fikcyjnych opisach 14 wskazuje modalność, 12 stronę, 10 oba pola. Oba: 50%; co najmniej jedno: 80%; cztery bez żadnego. To audyt dokumentacji, nie miara dokładności rozpoznania. Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie ograniczeń. [H5P — cztery pola opisu rozkładu czucia](h5p/05_01_cztery_pola_rozkladu_czucia.h5p): cztery hotspoty, cztery obrazy etapów, autorski GIF 3,2 s bez pętli i trzy pytania z objaśnieniami. Alternatywa: tabela powyżej. Pakiet wymaga dostępności bibliotek oraz testu Moodle. Materiał do niezależnego przeglądu neurologicznego.
+
+16. [Where do patients with MRI-confirmed single-level radiculopathy experience pain, and what is the clinical interpretability of these pain patterns?](https://pubmed.ncbi.nlm.nih.gov/31608144/) 2019, badanie przekrojowe, EN.
+17. [Observed patterns of cervical radiculopathy: how often do they differ from a standard, “Netter diagram” distribution?](https://pubmed.ncbi.nlm.nih.gov/30121324/) badanie obserwacyjne, EN. Odczyt obu źródeł 28.12.2026; bez reprodukcji ilustracji.
