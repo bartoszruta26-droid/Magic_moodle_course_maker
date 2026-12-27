@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="t d">
+<title id="t">Dwa czynniki i minor papierowej tablicy</title>
+<desc id="d">A tablica W, B czynniki a2,3,5 i b1,2,3, C zmiana C3 na 16 daje 32 i 30, D nieznane C3 warunkowo 15.</desc>
+<rect width="900" height="520" fill="#f3f6fa"/>
+<g fill="#172f47" font-family="sans-serif"><text x="30" y="34" font-size="24" font-weight="bold">Papierowa tablica: iloczyn i warunek</text>
+<rect x="22" y="55" width="424" height="200" rx="12" fill="#dbeafe"/>
+<text x="37" y="83" font-size="19" font-weight="bold">A · Tablica W</text>
+<rect x="47" y="98" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="59" y="123" font-size="20" font-weight="bold">2</text>
+<rect x="147" y="98" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="159" y="123" font-size="20" font-weight="bold">4</text>
+<rect x="247" y="98" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="259" y="123" font-size="20" font-weight="bold">6</text>
+<rect x="47" y="139" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="59" y="164" font-size="20" font-weight="bold">3</text>
+<rect x="147" y="139" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="159" y="164" font-size="20" font-weight="bold">6</text>
+<rect x="247" y="139" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="259" y="164" font-size="20" font-weight="bold">9</text>
+<rect x="47" y="180" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="59" y="205" font-size="20" font-weight="bold">5</text>
+<rect x="147" y="180" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="159" y="205" font-size="20" font-weight="bold">10</text>
+<rect x="247" y="180" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="259" y="205" font-size="20" font-weight="bold">15</text>
+<rect x="474" y="55" width="424" height="200" rx="12" fill="#fef3c7"/>
+<text x="489" y="83" font-size="19" font-weight="bold">B · Czynniki</text>
+<rect x="499" y="98" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="511" y="123" font-size="20" font-weight="bold">a:2</text>
+<rect x="599" y="98" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="611" y="123" font-size="20" font-weight="bold">a:3</text>
+<rect x="699" y="98" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="711" y="123" font-size="20" font-weight="bold">a:5</text>
+<rect x="499" y="139" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="511" y="164" font-size="20" font-weight="bold">b:1</text>
+<rect x="599" y="139" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="611" y="164" font-size="20" font-weight="bold">b:2</text>
+<rect x="699" y="139" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="711" y="164" font-size="20" font-weight="bold">b:3</text>
+<rect x="22" y="278" width="424" height="200" rx="12" fill="#dcfce7"/>
+<text x="37" y="306" font-size="19" font-weight="bold">C · Konflikt minora</text>
+<rect x="47" y="321" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="59" y="346" font-size="20" font-weight="bold">2</text>
+<rect x="147" y="321" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="159" y="346" font-size="20" font-weight="bold">6</text>
+<rect x="47" y="362" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="59" y="387" font-size="20" font-weight="bold">5</text>
+<rect x="147" y="362" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="159" y="387" font-size="20" font-weight="bold">16</text>
+<text x="47" y="451" font-size="18">2 × 16 = 32; 6 × 5 = 30</text>
+<rect x="474" y="278" width="424" height="200" rx="12" fill="#ede9fe"/>
+<text x="489" y="306" font-size="19" font-weight="bold">D · Pole nieznane</text>
+<rect x="499" y="321" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="511" y="346" font-size="20" font-weight="bold">2</text>
+<rect x="599" y="321" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="611" y="346" font-size="20" font-weight="bold">6</text>
+<rect x="499" y="362" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="511" y="387" font-size="20" font-weight="bold">5</text>
+<rect x="599" y="362" width="85" height="36" rx="5" fill="#fff" stroke="#64748b"/><text x="611" y="387" font-size="20" font-weight="bold">?</text>
+<text x="499" y="451" font-size="18">Hipoteza: ? = 15, nie odczyt</text>
+</g></svg>

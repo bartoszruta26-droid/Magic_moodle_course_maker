@@ -1,0 +1,71 @@
+::ENDO_FORM_04_02_01_minor::Jaka jest różnica iloczynów krzyżowych w macierzy iloczynowej? {
+=Zero#Zawierają te same czynniki.
+~Zawsze jeden#Nie wynika z reguły.
+~Suma wszystkich pól#Minor to różnica dwóch iloczynów.
+}
+
+::ENDO_FORM_04_02_02_rank::Wszystkie minory dwa na dwa są zerowe i macierz jest niezerowa. Co wynika? {
+=Rząd jeden#Niezerowość wyklucza rząd zero.
+~Rząd zero#Istnieje niezerowe pole.
+~Rząd większy niż jeden#Warunek minorów to wyklucza.
+}
+
+::ENDO_FORM_04_02_03_anchor::Czy pole o wartości zero może być mianownikiem kotwicy? {
+=Nie#Dzielenie przez zero nie jest określone.
+~Tak#Nie wolno używać zera jako mianownika.
+~Zawsze#Należy wybrać niezerową kotwicę.
+}
+
+::ENDO_FORM_04_02_04_scale::Mnożenie wszystkich a przez t i dzielenie b przez t daje co? {
+=Tę samą tablicę#Czynniki t się skracają.
+~Większe wszystkie pola#Ich iloczyny pozostają.
+~Rząd dwa#Tablica się nie zmienia.
+}
+
+::ENDO_FORM_04_02_05_onecheck::Czy jeden zerowy minor pełnej macierzy trzy na trzy wystarcza do dowodu rank-one? {
+=Nie#Inne minory mogą być niezerowe.
+~Tak#Sprawdzono tylko fragment.
+~Tylko gdy wszystkie pola dodatnie#Dodatniość nie wystarcza.
+}
+
+::ENDO_FORM_04_02_06_missing::Co oznacza hipotetyczne odtworzenie czwartego pola z trzech przy modelu iloczynowym? {
+=Wartość warunkową#Nie jest odczytem źródłowym.
+~Potwierdzoną obserwację#Model nie jest pomiarem.
+~Dowód poprawności każdego pola#Zakładano właśnie zgodność.
+}
+
+::ENDO_FORM_04_02_07_block::Dwa rozłączne dodatnie bloki o rank-one. Czy względna skala zawsze jest znana? {
+=Nie#Brakuje wpisów łączących bloki.
+~Tak#Każdy blok można skalować oddzielnie.
+~Tylko gdy oba bloki są kwadratowe#Kwadratowość nie łączy skal.
+}
+
+::ENDO_FORM_04_02_08_zero::Jaki rząd ma macierz całkowicie zerowa? {
+=Zero#Nie posiada niezerowego pola.
+~Jeden#Rank-one wymaga niezerowości.
+~Dwa#Wszystkie minory znikają.
+}
+
+::ENDO_FORM_04_02_09_cycle::Czy brak pełnego prostokąta dwa na dwa gwarantuje zgodność kompletacji? {
+=Nie#Pętla iloczynów może być sprzeczna.
+~Tak#Warunków jeszcze nie zweryfikowano.
+~Tylko przy dodatnich liczbach#Pętla może być sprzeczna także wtedy.
+}
+
+::ENDO_FORM_04_02_10_cycleprod::W dodatnim modelu iloczynowym iloczyny pętli z trzech wierszy i kolumn co spełniają? {
+=Są równe#Zawierają te same czynniki.
+~Zawsze różnią się o jeden#Nie wynika z modelu.
+~Nie da się porównać#Można porównać znane liczby.
+}
+
+::ENDO_FORM_04_02_11_sum::Czy zerowy minor oznacza automatycznie zerową różnicę sum krzyżowych? {
+=Nie#Model iloczynowy i addytywny to różne postaci.
+~Tak#To odmienne rachunki.
+~Tylko przy dodatnich wierszach#Kontrprzykład także dodatni.
+}
+
+::ENDO_FORM_04_02_12_scope::Czy papierową rozdzielność wolno interpretować jako mechanizm fizyczny lub kliniczny? {
+=Nie#To algebraiczna właściwość fikcyjnej tablicy.
+~Tak#Nie ma danych klinicznych.
+~Tylko przy rank-one#Rząd nie zmienia zakresu modelu.
+}
