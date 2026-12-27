@@ -116,6 +116,50 @@ W modelowym raporcie uzgodniono 10 czynności organizacyjnych, dla siedmiu wskaz
 
 Uczestnik formułuje jedno pytanie, które pozwoliłoby skontrolować skutek wybranego działania. W dalszej analizie nie interpretuje braku odpowiedzi jako złej intencji drugiej osoby. W [KKK 1786–1789](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html) [10] podkreślono potrzebę formacji osądu i poszukiwania dobra. Nie zastępujemy zgromadzonymi kartami osobistego rozeznawania, porady uprawnionej osoby ani właściwych procedur. Nie trzeba dzielić się prywatną sytuacją. Zachowany H5P służy powtórzeniu wcześniejszej mapy, nowe karty przeznaczono do samodzielnej pracy.
 
+## 10. Pracownia G — granice normy stanowionej i kompetencja władzy
+
+W [Summa theologiae I-II, q. 96, a. 1–2](https://www.newadvent.org/summa/2096.htm) [11] Tomasz rozważa zakres prawa ludzkiego. W jego ujęciu dobro wspólne wymaga zasad odnoszących się do wielu sytuacji, jednak prawo ludzkie nie ma zakazywać wszystkich moralnych uchybień. To historyczny tekst filozoficzno-teologiczny, nie obowiązująca ustawa ani samodzielna instrukcja postępowania we współczesnym systemie prawnym. [KKK 1951–1952](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1.index.html) [12] wiąże pojęcie prawa z kompetentną władzą i dobrem wspólnym oraz rozróżnia odmienne formy prawa moralnego. Nie wynika z nich, że każda osoba działająca we wspólnocie posiada władzę ustawodawczą.
+
+Uczestnik otrzymuje trzy fikcyjne dokumenty: deklarację wartości grupy, instrukcję organizacyjną dotyczącą korzystania z materiałów i streszczenie normy sporządzone przez uczestnika. Żaden dokument nie jest prawdziwym aktem prawnym. Zadanie nie polega na wydaniu wyroku, lecz na ustaleniu rodzaju wypowiedzi, jej autora, zakresu i podstawy przypisywanej jej mocy. Rozumne uzasadnienie normy wymaga więcej niż podania, jaka osoba występuje jako autor. Jeżeli dokument ma znaczenie prawne, trzeba sprawdzić jego właściwe źródło i aktualny stan, a w indywidualnej sprawie skorzystać z odpowiedniej pomocy.
+
+### 10.1. Arkusz rodzaju normy
+
+| Model | Dokument | Pytanie do weryfikacji |
+|---|---|---|
+| A | Deklaracja wartości: szanowanie godności osób. | Jak rozpoznać jej treść moralną i sposób uzasadnienia? |
+| B | Instrukcja organizatora: sposób zgłoszenia do udziału. | Czy organizator ma kompetencję, a procedura jest jawna i sprawiedliwa? |
+| C | Streszczenie: rzekomy przepis dotyczący wszystkich obywateli. | Gdzie jest tekst właściwego aktu i czy ma zastosowanie? |
+| D | Prywatna opinia o cudzym zachowaniu. | Czy osoba wyraża osąd, czy przypisuje sobie nieistniejącą władzę? |
+
+Na podstawie aktualnego konspektu opracuj dwie neutralne odpowiedzi do przypadku B. Pierwsza opisuje cel instrukcji, druga przedstawia możliwość jej korekty, jeżeli ujawni się bariera dostępu. Przy każdej zapisz źródło odpowiedzialności, ale nie stwarzaj prawdziwej normy dla innych uczestników. Przypominamy, że ogólna troska o wspólne dobro nie daje automatycznie prawa do przymusu.
+
+## 11. Pracownia H — porównanie redakcji źródła i uzasadnienia
+
+Przeczytaj opis prawa ludzkiego w [łacińskim tekście *Summa theologiae*, I-II, q. 95–97](https://www.corpusthomisticum.org/sth2095.html) [13]. Porównaj szczególnie q. 96 a. 2 z przekładem angielskim [11]. Ustal, czy wypowiedź dotyczy celu prawa, zakresu normowania, czy roli wychowawczej. Oznacz własne polskie streszczenie jako parafrazę, nie cytat ani oficjalny przekład. Porównanie dwóch wersji tekstu nie jest odrębnymi dowodami prawdziwości zawartych w nim twierdzeń. Nie przepisujemy długich fragmentów.
+
+| Karta | Modelowy błąd | Kierunek korekty |
+|---|---|---|
+| PN19 | Właściwy cel uznano za źródło dowolnej władzy prywatnej osoby. | Odróżnić dobro, kompetencję i dopuszczalny środek. |
+| PN20 | Każde uchybienie etyczne uznano za naruszenie obowiązującej ustawy. | Rozróżnić obszary prawa i moralności; ustalić normę właściwego systemu. |
+| PN21 | Wypowiedź średniowiecznego autora przedstawiono jako aktualny przepis cywilny. | Oznaczyć źródło filozoficzne, sprawdzić aktualne prawo oddzielnie. |
+| PN22 | Własne streszczenie zostało podpisane jako oficjalny cytat. | Poprawić przypisanie i odsyłacz do źródła. |
+| PN23 | Prywatny regulamin uznano za niezmienny nakaz religijny. | Odróżnić treść zasady od sposobu jej organizacyjnego zastosowania. |
+| PN24 | Odrzucenie argumentu uznano za zezwolenie na poniżanie rozmówcy. | Krytykować rację, a nie człowieka; chronić wolność. |
+
+### 11.1. Warsztat trzech możliwych sformułowań
+
+Na fikcyjnej karcie zapisano propozycję: „Każda osoba musi przedstawiać swoje prywatne przekonania, aby uzyskać dostęp do materiałów”. Przekształć ją w trzy wypowiedzi: (a) wskazanie celu edukacyjnego, (b) dopuszczalny sposób weryfikacji wiedzy, (c) informację o granicy przetwarzania danych. Rozwiązanie modelowe: celem jest zrozumienie argumentów; wiedzę można sprawdzić na neutralnych kartach; prywatne przekonania nie są wymagane. Nie tworzymy prawdziwego regulaminu, nie zbieramy informacji o uczestnikach. W razie pojawienia się rzeczywistej krzywdy należy zapewnić właściwą ochronę, a nie wymagać publicznej konfrontacji.
+
+### 11.2. Karta recenzji własnej wypowiedzi
+
+W zastosowaniu praktycznym sprawdź cztery cechy: czy ustalono rodzaj normy, czy wyjaśniono podstawę i kompetencję, czy uwzględniono dobro osoby oraz czy odróżniono treść wniosku moralnego od indywidualnego rozstrzygnięcia prawnego. Zamiast automatycznie przyznać punkt za przytoczenie autorytetu, recenzent wskazuje, jak źródło uzasadnia dane twierdzenie. Fikcyjna ocena 2+1+2+1 = 6/8 (75%) służy wyłącznie określeniu dwóch miejsc do poprawy. Nie zmieniono zasad oceniania Moodle. Uczestnik może wykonać zadanie bez ujawniania osobistych poglądów; oceniane są źródła, jasność rozumowania i szacunek. Zachowany animowany H5P przypomina wcześniejszą mapę faktu, normy i działania, a nowe karty służą odrębnej pracy z dokumentami.
+
+### 11.3. Próba odróżnienia krytyki od orzeczenia
+
+Wyobraź sobie, że grupa prosi recenzentkę o ocenę fikcyjnej instrukcji, która nie przewiduje sposobu wniesienia skargi. Jej zadanie dotyczy jakości projektu, nie sądzenia osób uczestniczących w spotkaniach. Recenzentka wskazuje brak jawnej ścieżki korekty i proponuje pytanie do kompetentnego organizatora: w jaki sposób osoba, której dotyczy decyzja, może uzyskać wyjaśnienie i przedstawić istotną informację? Nie przypisuje sobie władzy uchylania prawdziwej normy. Również zaakceptowanie propozycji korekty nie oznacza jeszcze jej wdrożenia.
+
+W modelu druga recenzentka zgadza się z celem, lecz wskazuje na brak danych o dostępności proponowanego kanału. Pierwsza odpowiada, rozróżniając uzasadnienie zasady od skuteczności narzędzia. Zapisują wspólnie: dobro chronione, niewiadomą, alternatywną możliwość i osobę odpowiedzialną za weryfikację. Nie zbierają skarg autentycznych osób. W razie rzeczywistej potrzeby ochrony nie opóźnia się właściwej pomocy dla celów dyskusji. Uczestnik otrzymuje zaliczenie tej karty, jeśli wskaże konkretny przedmiot krytyki, jawne ograniczenie argumentu i drogę uzyskania wyjaśnienia, bez naruszania prywatności.
+
 ## Bibliografia
 
 1. Tomasz z Akwinu. *Summa theologiae*, I-II, q. 91, a. 2. https://www.newadvent.org/summa/2091.htm
@@ -131,4 +175,8 @@ Uczestnik formułuje jedno pytanie, które pozwoliłoby skontrolować skutek wyb
 9. KKK. [The Sources of Morality](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html), 1750–1754, EN.
 10. KKK. [To Choose in Accord With Conscience](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html), 1786–1789, EN. Nowe odsyłacze sprawdzono 27.12.2026.
 
-Status: opracowanie praktyczne do recenzji; nie spełnia jeszcze całego standardu objętości lekcji, wymaga dalszego rozwinięcia, recenzji H5P, walidacji diagramu i próbnego importu Moodle.
+11. Tomasz z Akwinu. [Summa theologiae I-II, q. 96](https://www.newadvent.org/summa/2096.htm), EN.
+12. KKK. [The Moral Law](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1.index.html), 1951–1952, EN.
+13. Tomasz z Akwinu. [Summa theologiae I-II, q. 95–97](https://www.corpusthomisticum.org/sth2095.html), LA. Nowe odsyłacze sprawdzono 27.12.2026.
+
+Status: opracowanie praktyczne do recenzji; osiągnięto minimalny cel objętości 2500 słów, wymaga recenzji H5P, walidacji diagramu i próbnego importu Moodle.
