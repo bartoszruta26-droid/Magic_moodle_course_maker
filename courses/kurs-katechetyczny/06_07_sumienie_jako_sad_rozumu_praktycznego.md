@@ -115,6 +115,35 @@ Grupa przygotowuje ogłoszenie o akcji pomocy. Wariant A przedstawia potwierdzon
 
 Po dwa punkty za wskazanie istotnego rozróżnienia i uzasadnienie każdej karty; cztery za zaproponowanie alternatywnego uczciwego środka. Nie punktujemy deklarowanej religijności ani zgodności osobistych przeżyć z oczekiwaniami grupy. [H5P — cztery pola sądu sumienia](h5p/06_07_cztery_pola_sadu_sumienia.h5p) daje dodatkowy sposób pracy: cztery hotspoty, cztery slajdy, autorski GIF (4 klatki, 3,2 s bez zapętlenia) i trzy pytania wraz z osobnymi objaśnieniami każdej opcji. Alternatywa tekstowa: tabela i opis stacji. Pakiet content-only, niezależna weryfikacja teologiczna i test renderowania Moodle pozostają otwarte.
 
+## Pracownia E. Sąd błędny, korekta i granice oceny osoby
+
+[KKK 1790–1794][10] odróżnia odpowiedzialne odnoszenie się do pewnego sądu własnego sumienia od możliwości błędu i odpowiedzialności za jego powstanie. W katolickim nauczaniu pewność subiektywna nie ustanawia prawdy moralnej, a ocena moralnego przedmiotu czynu nie jest automatycznie rozstrzygnięciem o osobistej przypisywalności winy. W szczególności nie należy wnioskować o niej jedynie na podstawie obserwacji zewnętrznej. [KKK 1783–1785][11] rozpatruje formację sumienia jako proces trwający przez życie; nie chodzi o zdobycie raz na zawsze przekonania o własnej nieomylności. W ćwiczeniu nie pytamy uczestników o historię sumienia, nie oceniamy cudzych win i nie przypisujemy prywatnych decyzji woli Bożej.
+
+### Stacja E1. Dwie wersje fikcyjnego dokumentu
+
+Grupa przygotowuje zestaw materiałów dla uczestników wydarzenia. W pierwszej wersji organizator podaje wiadomość, która sprawia wrażenie aktualnej. Następnie pojawia się potwierdzony dokument wyjaśniający, że zmieniły się warunki. Zadaniem kursanta jest odróżnienie wiedzy dostępnej w pierwszym momencie od wiedzy późniejszej i sformułowanie propozycji korekty. Nie zakładamy, że osoba świadomie wprowadzała innych w błąd. Nie zakładamy też, że późniejsza korekta automatycznie usuwa każdy możliwy skutek wcześniejszego działania. Uczestnik rozpatruje, jak rzetelnie poinformować zainteresowanych w granicach właściwej odpowiedzialności.
+
+| Pole | Modelowe pytanie |
+|---|---|
+| Ocena czynu | Co wybrano i jakie dobro lub norma są istotne? |
+| Wiedza dostępna | Co rzeczywiście można było ustalić na danym etapie? |
+| Nowa informacja | Czy zmienia wcześniejszą przesłankę? |
+| Odpowiedzialność | Czego nie mamy podstaw przypisywać konkretnej osobie? |
+| Korekta | Jak uczciwie naprawić treść informacji bez poniżania? |
+
+### Stacja E2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| SU13 | Dwie osoby z jednakową pewnością przedstawiają sprzeczne twierdzenia. | Porównać przesłanki, nie uznać samej pewności za kryterium prawdy. |
+| SU14 | Pomyłkę poprawiono po otrzymaniu wiarygodnego źródła. | Rozpoznać znaczenie odpowiedzialnej korekty. |
+| SU15 | Ocena błędu w dokumencie przechodzi w publiczne rozstrzyganie o winie autora. | Oddzielić ocenę treści od sądu o osobie. |
+| SU16 | Uczestnik uważa, że prawo do własnego sumienia czyni każdy wniosek nieomylnym. | Odróżnić godność sumienia od możliwości błędu. |
+| SU17 | Do wyjaśnienia problemu ktoś żąda ujawnienia prywatnej historii. | Zachować prywatność; analizować fikcyjne przesłanki. |
+| SU18 | Osoba chce oprzeć sprawę faktycznego zagrożenia jedynie na osobistym przeświadczeniu. | Zapewnić właściwą pomoc, nie zastępować kompetentnej oceny sądem prywatnym. |
+
+Po dwa punkty za wskazanie rozróżnienia w każdej karcie, cztery za uzasadnienie korekty i jej granic. Nie ocenia się osobistych przekonań, stopnia winy ani religijności. H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą tekstową.
+
 ## 9. Źródła
 
 1. Tomasz z Akwinu. Summa theologiae I, q. 79, a. 12–13. https://www.corpusthomisticum.org/sth1077.html
@@ -132,4 +161,9 @@ Po dwa punkty za wskazanie istotnego rozróżnienia i uzasadnienie każdej karty
 [8]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.index.html
 [9]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html
 
-Dostęp 24.12.2026, pozycje 7–9 odczytano 27.12.2026. Do niezależnej recenzji i walidacji importu Moodle.
+10. KKK. [Erroneous Judgment][10], 1790–1794, EN.
+11. KKK. [Formation of Conscience][11], 1783–1785, EN.
+[10]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iv_erroneous_judgment.html
+[11]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/ii_the_formation_of_conscience.html
+
+Pozycje 10–11 odczytano 28.12.2026. Dostęp 24.12.2026, pozycje 7–9 odczytano 27.12.2026. Do niezależnej recenzji i walidacji importu Moodle.
