@@ -139,6 +139,39 @@ Prowadzący przygotowuje modelową rozmowę: „W opisie jest zmiana, ale jej pr
 
 [9]: https://www.radiologyinfo.org/en/info/how-to-read-your-chest-ct-report
 
+## 9. Pracownia E. Wersja wstępna, opis końcowy i uzupełnienie
+
+W dokumentacji obrazowania może występować opis wstępny, który poprzedza bardziej kompletny raport końcowy. Dalsze porównanie obrazów lub ujawnienie rozbieżności może wymagać odpowiedniego uzupełnienia. [ACR Practice Parameter for Communication of Diagnostic Imaging Findings][10] omawia odrębne znaczenie takich komunikatów i potrzebę przekazania istotnych różnic w sposób pozwalający zapewnić ich terminowy odbiór. Odróżnia również rutynowy obieg dokumentów od przekazania informacji w sytuacji wymagającej szczególnej uwagi. Jest to amerykański dokument zawodowy służący edukacji; rzeczywiste działania należy prowadzić zgodnie z odpowiednimi przepisami i lokalną procedurą. Nie próbujemy samodzielnie wybierać wiążącej interpretacji przy sprzecznych opisach.
+
+### Stacja E1. Trzy dokumenty tego samego fikcyjnego badania
+
+Karta W zawiera skróconą informację wstępną, karta K pełniejszy opis oznaczony jako końcowy, karta U późniejsze uzupełnienie. Uczestnik rozpoznaje role dokumentów, weryfikuje tożsamość modelowego badania, zapisuje chronologię i zaznacza zakres różnic. W żadnym dokumencie nie zamienia niepewności na rozpoznanie. W drugiej rundzie prowadzący podaje niepotwierdzoną informację, że odbiorca „na pewno już wie”. Należy odróżnić przypuszczenie od rzeczywistego potwierdzenia przekazania.
+
+| Pole | Pytanie do metryki |
+|---|---|
+| Identyfikator badania | Czy dokumenty dotyczą tej samej fikcyjnej TK? |
+| Rodzaj raportu | Wstępny, końcowy, uzupełnienie czy inny dokument? |
+| Data i czas | Kiedy powstała dana wersja? |
+| Zakres zmiany | Czy zmieniono opis, wniosek lub rekomendację? |
+| Odbiór | Czy przekazanie właściwej osobie potwierdzono? |
+
+### Stacja E2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| TK19 | Opis wstępny przedstawiono jako pełny raport końcowy. | Zachować właściwy status; ustalić dostępność końcowego raportu. |
+| TK20 | Uzupełnienie raportu ma inną datę niż badanie. | Rozróżnić daty i zakres wersji. |
+| TK21 | W raporcie końcowym pojawia się istotna różnica względem wcześniejszej wersji. | Zachować rozbieżność i przekazać do właściwego zespołu; nie rozstrzygać jej samodzielnie. |
+| TK22 | Powiadomienie o nowym raporcie potraktowano jako odbiór przez prowadzącego. | Nie utożsamiać wysłania z potwierdzonym odebraniem. |
+| TK23 | Wersję uzupełnioną złączono z innym badaniem o podobnej nazwie. | Sprawdzić identyfikator i chronologię, zachować odrębność. |
+| TK24 | W modelu bieżące objawy wskazują na ciężkie nagłe pogorszenie, a raport nadal jest wstępny. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999, nie czekać na wersję końcową. |
+
+### Stacja E3. Rachunek kompletności
+
+W 24 modelowych kartach 17 podaje rodzaj raportu, 16 datę wersji, 12 zawiera oba elementy. Oba: 50%; co najmniej jedno: 21/24 = 87,5%. Trzy karty nie mają żadnego z tych pól. To audyt dokumentacji, nie miara dokładności rozpoznania. Po dwa punkty za TK19–24 i cztery za obliczenia oraz wskazanie ograniczenia. H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą tekstową.
+
+[10]: https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=74&ReleaseId=2#page=4
+
 ## Bibliografia
 
 1. U.S. FDA. Computed Tomography (CT). https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/computed-tomography-ct
@@ -152,5 +185,7 @@ Prowadzący przygotowuje modelową rozmowę: „W opisie jest zmiana, ale jej pr
 8. IAEA. [Roundtable D – Patient exposure monitoring](https://www.iaea.org/sites/default/files/18/02/rpop-roundtable-d.pdf#page=3), EN, odczyt 27.12.2026.
 
 9. RadiologyInfo (ACR/RSNA). [How to Read Your Chest CT Report](https://www.radiologyinfo.org/en/info/how-to-read-your-chest-ct-report), EN, sprawdzono 27.12.2026; odsyłacz bez reprodukcji.
+
+10. ACR. [Practice Parameter for Communication of Diagnostic Imaging Findings, § II.D][10], EN; odczyt 28.12.2026. Odsyłacz bez reprodukcji dokumentu.
 
 Status: opracowanie praktyczne; do niezależnej recenzji klinicznej i próbnego importu Moodle. Nie przeprowadzono rzeczywistych badań ani interpretacji obrazów pacjentów.
