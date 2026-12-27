@@ -1,0 +1,71 @@
+::NATU_FORM_20_01_DOMKNIECIE_01::Czy pełna linia C wymaga pustej S {
+=Nie, to osobne właściwości#R2 łączy C z pełną S.
+~Tak, zawsze#Nie wynika to z geometrii.
+~Tylko w R1#R1 także ma niepustą S.
+}
+
+::NATU_FORM_20_01_DOMKNIECIE_02::Które karty mają tę samą S i inny stan D {
+=R1 i R3#Obie dopuszczają A, ale stan linii się różni.
+~R1 i R2#Obie mają pełną linię, różne S.
+~R3 i R4#Obie są otwarte, lecz S różni się.
+}
+
+::NATU_FORM_20_01_DOMKNIECIE_03::Co oznacza pusty zbiór S {
+=Żaden znak nie jest deklarowany dla P#To określona pusta deklaracja.
+~Rejestr Z zaginął#Brak rejestru jest inną informacją.
+~Każdy znak przeszedł G#Nie mamy dowodu zdarzenia.
+}
+
+::NATU_FORM_20_01_DOMKNIECIE_04::W L1 C przez G jest {
+=Zgodne z opisaną alternatywną drogą#G jest osobną umowną drogą.
+~Sprzeczne z S przy P#S kontroluje P, a nie G.
+~Potwierdzeniem zmiany S#Deklaracja nie uległa zmianie.
+}
+
+::NATU_FORM_20_01_DOMKNIECIE_05::W L1 A w II bez trasy pozwala ustalić {
+=Obecność według zapisu, nie rodzaj drogi#Rejestr nie wymienia P ani G.
+~Na pewno P#Możliwość P nie jest dowodem.
+~Na pewno G#Możliwość G nie jest dowodem.
+}
+
+::NATU_FORM_20_01_DOMKNIECIE_06::Który wpis L1 jest jawnie niezgodny z S {
+=C przez P#S obejmuje tylko A i B.
+~B przez P#B należy do S.
+~C przez G#G jest oddzielne od P.
+}
+
+::NATU_FORM_20_01_DOMKNIECIE_07::W planie K oba oznaczone przejścia dopuszczają {
+=C#C należy do obu list.
+~A#A nie należy do drugiej listy.
+~B#B nie należy do pierwszej listy.
+}
+
+::NATU_FORM_20_01_DOMKNIECIE_08::W planie M B może wykorzystać {
+=G1, następnie P2#G1 jest osobną alternatywą, P2 dopuszcza B.
+~P1, następnie P2#P1 nie dopuszcza B.
+~P1 bez P2#Droga kończąca się w Y nie dociera do Z.
+}
+
+::NATU_FORM_20_01_DOMKNIECIE_09::H1 ma nieznaną S oraz zapis A przez P. Co można potwierdzić {
+=Istnieje zapis A przez P, zgodność nieustalona#Brakuje deklaracji, nie wpisu.
+~A na pewno należy do S#Zdarzenie nie stanowi deklaracji.
+~S jest pusta#Nieznane nie znaczy puste.
+}
+
+::NATU_FORM_20_01_DOMKNIECIE_10::H3 ma U i wpis B przez G. Co znaczy U {
+=Stan planu nieznany#Brak karty pozostaje brakiem.
+~Plan na pewno otwarty#Wpis nie dowodzi geometrii.
+~Plan na pewno pełny#Nie można tego stwierdzić.
+}
+
+::NATU_FORM_20_01_DOMKNIECIE_11::Co zmienia otwarcie K7 na K8 w przykładzie {
+=Stan planu i dostępność G, nie S#Reguła P pozostała identyczna.
+~Zawsze S#Obwód i lista to różne pola.
+~Każdy wcześniejszy wpis#Nowa karta nie nadpisuje starej.
+}
+
+::NATU_FORM_20_01_DOMKNIECIE_12::Jaki wniosek jest prawidłowy dla tej pracowni {
+=To umowna gra, bez rzeczywistych zastosowań medycznych#Ćwiczenie dotyczy rozumowania o papierowych symbolach.
+~To model kliniczny skóry#Brak rzeczywistych danych i oceny klinicznej.
+~To sposób badania rzeczywistych materiałów#Nie wykonujemy prób fizycznych.
+}
