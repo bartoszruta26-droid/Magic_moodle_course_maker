@@ -85,10 +85,46 @@ Karta przekazania obejmuje pytanie kliniczne, identyfikator i datę, technikę, 
 
 Sześć obszarów 0–2 pkt: pytanie kliniczne, zgodność danych, rozpoznanie projekcji, interpretacja ograniczeń, bezpieczeństwo i przekazanie informacji. Dydaktyczny próg 10/12 bez błędu krytycznego. Błędem krytycznym jest opóźnienie pomocy na podstawie prawidłowego RTG lub przypisanie opisu niewłaściwej osobie. Po omówieniu zdający wykonuje nowy przypadek. Zaliczenie nie stanowi potwierdzenia uprawnień radiologicznych.
 
+## 8. Pracownia C — wersje opisu i odpowiedzialne przekazanie informacji
+
+[ACR Practice Parameter for Communication of Diagnostic Imaging Findings](https://gravitas.acr.org/PPTS/GetDocumentView?docId=74) [4] rozróżnia ostateczny raport radiologiczny, komunikaty wstępne oraz inne formy przekazywania informacji. Wskazuje także na znaczenie dokumentowania istotnych zmian i skutecznego dotarcia komunikatu do właściwego odbiorcy. W ćwiczeniu nie wykonuje się interpretacji zdjęcia. Nie ustalamy pilności na podstawie samodzielnych wniosków z obrazów; odczytujemy jawnie oznaczone informacje z fikcyjnego dokumentu. Jeśli rzeczywisty stan osoby budzi obawę lub występują objawy alarmowe, należy niezwłocznie zapewnić odpowiednią pomoc niezależnie od statusu raportu.
+
+### Stacja C1. Porównanie wersji jednego dokumentu
+
+Fikcyjne badanie o identyfikatorze RT-A zostało wykonane o 09:00. Opis wstępny oznaczono V1, a końcowy V2. Nie przypisujemy tym znacznikom danych żadnej osoby. Drugie badanie RT-B posiada odrębny identyfikator. Uczestnik sprawdza, czy dokumenty odnoszą się do tego samego obrazu, czy do dwóch badań. W raportach oznaczono różne statusy: „wstępny”, „końcowy” i „uzupełnienie”.
+
+| Dokument fikcyjny | Identyfikator badania | Wersja | Informacja organizacyjna |
+|---|---|---|---|
+| A1 | RT-A | V1, wstępny | Wysłano do zespołu. |
+| A2 | RT-A | V2, końcowy | Dostępne późniejsze objaśnienie ograniczeń. |
+| A3 | RT-A | Uzupełnienie V2 | Zaznaczono potrzebę przekazania istotnej korekty. |
+| B1 | RT-B | V1, końcowy | Odrębne badanie porównawcze. |
+
+Nie wolno na tej podstawie wnioskować o nowym procesie chorobowym ani liczbie dodatkowych ekspozycji. Trzy dokumenty dotyczące RT-A nie oznaczają trzech wykonanych zdjęć. W raporcie organizacyjnym zapisz status, wersję, identyfikator i widoczną informację o potrzebie przekazania. Nie usuwaj informacji o poprzednich wersjach dokumentów. W rzeczywistej pracy stosuj obowiązujące zasady systemu dokumentacji i odpowiedzialności zawodowej.
+
+### Stacja C2. Potwierdzenie odbioru to odrębny etap
+
+Fikcyjna karta zawiera adnotację „komunikat wysłano”, lecz nie ma potwierdzenia odbioru. Prowadzący prosi o rozróżnienie wysłania, odebrania i dalszego działania. [ACR, część II.D](https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=74#page=5) [4] opisuje dokumentowanie komunikacji niestandardowej i potrzebę zapewnienia dotarcia istotnej informacji do odpowiedzialnego odbiorcy. W tym ćwiczeniu nie wysyłamy rzeczywistych wiadomości ani nie zapisujemy informacji medycznych prawdziwych osób.
+
+| Karta | Fikcyjna wada zapisu | Klucz |
+|---|---|---|
+| RT1 | Raport końcowy nazwano nową ekspozycją. | Sprawdzić identyfikator badania i wersję dokumentu. |
+| RT2 | W opisie wstępnym nie odnotowano późniejszej korekty. | Zachować chronologię i oznaczyć nową wersję. |
+| RT3 | Wysłanie uznano za potwierdzone odebranie. | Rozdzielić statusy, nie przypisywać dalszego działania. |
+| RT4 | Ograniczony obszar oceny opisano jako prawidłowy. | Zachować informację o ograniczeniu. |
+| RT5 | Nie ma pewności, czy dwa dokumenty dotyczą tego samego badania. | Wyjaśnić zgodność identyfikatorów przed dalszym użyciem. |
+| RT6 | Prawidłowy zapis organizacyjny nazwano potwierdzeniem rozpoznania. | Ocena dokumentacji nie jest interpretacją radiologiczną. |
+
+Przygotuj trzyzdaniową notatkę z identyfikatorem, statusem i zakresem przekazanej informacji. Zadanie uznaje się za wykonane, gdy druga osoba może odtworzyć kolejność wersji, nie domyślając się brakujących danych. Ocena nie wymaga znajomości danych osobowych ani obsługi aparatury.
+
+**[H5P — cztery pola odczytu opisu RTG](h5p/05_04_cztery_pola_opisu_rtg.h5p)**: klikana infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele i karty RT1–6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, dostępności i odtwarzania Moodle pozostaje otwarta. Żadne zdjęcie pacjenta nie zostało wykorzystane.
+
 ## Bibliografia
 
 1. American College of Radiology. ACR Appropriateness Criteria: Acute Respiratory Illness in Immunocompetent Patients [Internet]. [dostęp 24.12.2026]. https://acsearch.acr.org/docs/69446/narrative/
 2. National Institute for Health and Care Excellence. Pneumonia: diagnosis and management. NG250 [Internet]. 2025 [dostęp 24.12.2026]. https://www.nice.org.uk/guidance/NG250/chapter/recommendations
 3. Expert Panel on Thoracic Imaging. ACR Appropriateness Criteria Hemoptysis. J Am Coll Radiol. 2020;17(5S):S148–S159. https://pubmed.ncbi.nlm.nih.gov/32370959/
+
+4. ACR. [Practice Parameter for Communication of Diagnostic Imaging Findings](https://gravitas.acr.org/PPTS/GetDocumentView?docId=74), EN, część II.C–D, dostęp 27.12.2026. Odsyłacz do źródła, bez kopiowania grafik.
 
 **Bramka jakości:** niezależna recenzja radiologiczna/pulmonologiczna, sprawdzenie lokalnych procedur ochrony radiologicznej i próba importu Moodle pozostają otwarte. Nie oceniano faktycznych zdjęć ani pacjentów.
