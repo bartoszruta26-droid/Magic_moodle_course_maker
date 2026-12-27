@@ -1,0 +1,71 @@
+::PULM_5_8_20261227_A01::Jaka jest źródłowa kolejność klatek X? {
+=A2, A5, A6#Tak, rosnące indeksy X.
+~A5, A2, A6#To kolejność prezentacyjna X.
+~A2, A3, A5#To selekcja Y w porządku źródłowym.
+}
+
+::PULM_5_8_20261227_A02::G występuje w pełnym źródle A na których klatkach? {
+=A2, A3, A6#Tak, wszystkie trzy identyfikatory.
+~A2, A6#To zakres G tylko dla X.
+~A3, A5#A5 nie zawiera G.
+}
+
+::PULM_5_8_20261227_A03::Co łączy wybory X i Y? {
+=A2 oraz A5#Tak, oba mają te identyfikatory.
+~A3 oraz A6#Każda z tych kart jest tylko w jednym wyborze.
+~Wszystkie trzy klatki#Zbiory różnią się jednym elementem.
+}
+
+::PULM_5_8_20261227_B01::Która para w P2 jest bezpośrednio sąsiednia w źródle w tej samej kolejności? {
+=B1, B2#Tak, pozycje 1 i 2.
+~B2, B5#Między tymi pozycjami są B3 i B4.
+~B5, B7#Pominięto B6.
+}
+
+::PULM_5_8_20261227_B02::Co oznacza rosnąca kolejność P2? {
+=Zachowuje porządek, lecz nie pełną ciągłość#Tak, istnieją pominięte pozycje.
+~Zachowuje wszystkie klatki#Brakuje B3 B4 B6.
+~Dowodzi identyczności P1 i P2#Porządki prezentacyjne różnią się.
+}
+
+::PULM_5_8_20261227_B03::B1 i B5 mają K. Co można stwierdzić? {
+=Obie znane klatki mają K, pomiędzy nimi inne znaki#Tak, to zakres dwóch klatek.
+~K występuje we wszystkich klatkach między nimi#W B2 B3 jest G, w B4 T.
+~B1 i B5 są sąsiadami źródłowymi#Są na pozycjach 1 i 5.
+}
+
+::PULM_5_8_20261227_C01::Czy można stwierdzić brak G w wyborze Z? {
+=Tak, znane klatki Z nie mają G#Tak, tylko w określonym wyborze.
+~Nie, C2 jest częścią Z#C2 nie należy do Z.
+~Tak, tym samym brak G w pełnym źródle#Pełne źródło ma dwie nieodczytane klatki.
+}
+
+::PULM_5_8_20261227_C02::Co oznacza brak treści C2? {
+=Obecność G nieustalona#Tak, brak treści nie rozstrzyga.
+~G na pewno nie ma#Nie znamy treści C2.
+~G na pewno jest#Nie znamy treści C2.
+}
+
+::PULM_5_8_20261227_C03::Czy znajomość wszystkich pozycji C oznacza pełny odczyt? {
+=Nie, C2 i C4 są nieodczytane#Tak, lista i treść to różne zakresy.
+~Tak, jest pięć identyfikatorów#Identyfikator nie określa treści.
+~Tak, Z zachowuje kolejność#Porządek Z nie uzupełnia braków.
+}
+
+::PULM_5_8_20261227_D01::Jaki zbiór spełnia K i T jednocześnie? {
+=A5#Tak, przecięcie obu zbiorów.
+~A4, A5, A6#To zakres T, nie przecięcie.
+~A1, A2, A5#To zakres K, nie przecięcie.
+}
+
+::PULM_5_8_20261227_D02::Dlaczego D4 ma pięć unikatowych klatek, a nie sześć? {
+=A5 należy do D1 i D2#Tak, wspólny identyfikator liczy się raz.
+~A3 należy do D1 i D2#A3 ma tylko G.
+~Usunięto A6 ze źródła#Nie usunięto żadnej klatki źródła.
+}
+
+::PULM_5_8_20261227_E01::Jaki wniosek jest prawidłowy? {
+=Zakres zdania musi wskazać źródło lub wybór, bez wniosków klinicznych#Tak, zachowujemy zakres fikcyjnego modelu.
+~Wybór jest zawsze pełnym źródłem#Nie, klatki mogą być pominięte.
+~Papierowy model pozwala oceniać rzeczywiste obrazy medyczne#Nie, ćwiczenie nie dotyczy danych medycznych.
+}
