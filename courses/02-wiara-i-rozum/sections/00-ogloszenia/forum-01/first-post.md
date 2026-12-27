@@ -147,6 +147,36 @@ W fikcyjnym modelu sekcja jest widoczna, ale zamiast przycisku uruchomienia ćwi
 
 W autoryzowanej kopii pilotażowej przygotuj rejestr oczekiwanego i faktycznego stanu widoczności. Zapisz nazwę aktywności, rolę fikcyjnego konta, warunek dostępu, odczyt stanu i ewentualną rozbieżność. Nie używaj prawdziwych danych, nie odblokowuj dostępu bez uzgodnienia i nie zmieniaj wag. Na tym etapie jest to wyłącznie scenariusz do przetestowania, nie potwierdzenie działania platformy. Oceniane są rzetelność zapisu oraz umiejętność wskazania właściwego kanału pomocy. Dotychczasowe H5P pozostaje powiązane z orientacją, a karty OR19–24 są tekstowym uzupełnieniem.
 
+## 10. Warsztat: informacja zwrotna i poprawa pracy
+
+Kurs uczy rozpoznawania jakości uzasadnień, a nie odgadywania osobistych poglądów prowadzącego. [MoodleDocs: Rubrics][13] przedstawia ocenianie według odrębnych kryteriów i poziomów wykonania; [Marking guide][14] opisuje sposób przypisania punktów i komentarza do poszczególnych kryteriów. Są to możliwe mechanizmy, nie potwierdzenie ich włączenia. W tym ogłoszeniu nie określamy nowych wag ani progów. Prowadzący powinien wskazać zatwierdzoną metodę przed zadaniem, a komentarze odnosić do tekstu, argumentu i źródeł. Sama ocena liczbowa nie mówi jeszcze, co należy poprawić, podobnie jak otrzymany komentarz nie przesądza o możliwości ponownego złożenia pracy.
+
+### Stacja A. Od uwagi do pytania
+
+Przeczytaj trzy fikcyjne komentarze: „przesłanka druga wymaga uzasadnienia”, „podany przypis nie prowadzi do odpowiedniego miejsca”, „brakuje odróżnienia poglądu autora od własnej interpretacji”. Przygotuj trzy robocze odpowiedzi: wskazanie miejsca do ponownego przeczytania, źródło do sprawdzenia i konkretne pytanie do prowadzącego. Następnie zapisz wersję przed i po korekcie. Nie deklaruj ponownego oddania bez sprawdzenia zasad zadania; możesz zachować poprawioną kopię we własnych notatkach. W parach uczestnicy wymieniają wyłącznie fikcyjne fragmenty, a nie rzeczywiste oceny.
+
+| Rodzaj uwagi | Praktyczna reakcja | Czego unikać |
+|---|---|---|
+| Merytoryczna | Znajdź przesłankę i sprawdź tok rozumowania. | Domyślanie się przekonań oceniającego. |
+| Źródłowa | Sprawdź wydanie, miejsce i kontekst cytatu. | Dopisywanie nieprzeczytanych źródeł. |
+| Redakcyjna | Uczyń powiązania między zdaniami bardziej czytelnymi. | Zmiana sensu pracy dla samej stylistyki. |
+| Organizacyjna | Sprawdź, czy istnieje uzgodniony tryb korekty. | Publiczne udostępnianie ocen lub prywatnej pracy. |
+
+### Stacja B. Sześć kart decyzji
+
+| Karta | Modelowy scenariusz | Rozwiązanie |
+|---|---|---|
+| OR25 | Widzisz komentarz do jednego kryterium, ale pozostałe nie są jeszcze dostępne. | Rozróżnij częściowy komentarz od pełnej oceny. |
+| OR26 | Według własnych obliczeń suma punktów różni się od oceny końcowej. | Sprawdź zatwierdzoną metodę przeliczenia; zapytaj o rozbieżność bez samodzielnej zmiany wag. |
+| OR27 | Komentarz do argumentacji odebrano jako ocenę charakteru osoby. | Wróć do konkretnego fragmentu; zapytaj o znaczenie kryterium. |
+| OR28 | Dwie wersje własnego eseju mają ten sam tytuł, lecz różnią się przypisami. | Zachowaj datę i oznaczenie wersji; sprawdź, której dotyczy komentarz. |
+| OR29 | Pojawia się informacja o poprawie, ale nie określa sposobu oddania. | Ustal dopuszczalny kanał i termin, nie zakładaj automatycznej zmiany oceny. |
+| OR30 | Uczestnik potrzebuje informacji zwrotnej w bardziej dostępnej formie. | Uzgodnij równoważny przekaz; nie wymagaj ujawniania prywatnych okoliczności. |
+
+### Stacja C. Kryterium a obliczenie
+
+W niezależnym przykładzie matematycznym, niebędącym zasadami kursu, trzy kategorie mają odpowiednio maksima 4, 6 i 10. Wyniki 3, 5 i 8 dają 16/20 = 80%. Nie należy uśredniać trzech procentów, jeśli zamierza się obliczyć udział w sumie dostępnych punktów. Jeżeli system stosuje inną metodę, wagi albo skalę, potrzebna jest jego zatwierdzona konfiguracja. Uczestnik uzasadnia różnicę między rachunkiem a decyzją oceniającego. Prowadzący w pilotażu weryfikuje widoczność kryteriów i komentarzy na fikcyjnym koncie oraz zgodność wartości z zatwierdzonymi zasadami. H5P orientacyjne pozostaje bez zmian. Nie wykonano testu serwisu.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio. 1998. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
@@ -165,5 +195,11 @@ W autoryzowanej kopii pilotażowej przygotuj rejestr oczekiwanego i faktycznego 
 
 11. MoodleDocs 5.3. [Restrict access](https://docs.moodle.org/503/en/Restrict_access), EN.
 12. MoodleDocs 5.3. [Using Course completion](https://docs.moodle.org/503/en/Using_Course_completion), EN. Odczyt 27.12.2026.
+
+13. MoodleDocs 5.3. [Rubrics](https://docs.moodle.org/503/en/Rubrics), EN.
+14. MoodleDocs 5.3. [Marking guide](https://docs.moodle.org/503/en/Marking_guide), EN. Odczyt 27.12.2026.
+
+[13]: https://docs.moodle.org/503/en/Rubrics
+[14]: https://docs.moodle.org/503/en/Marking_guide
 
 Źródła wcześniejsze sprawdzono 24.12.2026, nowe 27.12.2026. Odsyłacze bez powielania grafiki. Projekt ogłoszenia do przeglądu i konfiguracji, nie został opublikowany w Moodle.
