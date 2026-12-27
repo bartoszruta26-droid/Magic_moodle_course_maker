@@ -1,0 +1,71 @@
+::NATU_FORM_15_01_BILANS_01::Stan X na końcu stacji 1 wynosi {
+=14#Bilans uwzględnia wszystkie ruchy
+~18#To odpływ do Y
+~8#To odpływ na zewnątrz
+}
+
+::NATU_FORM_15_01_BILANS_02::Stan całego magazynu na końcu wynosi {
+=34#20 plus 40 minus 26 daje 34
+~60#To zasób dostępny
+~26#To odpływ
+}
+
+::NATU_FORM_15_01_BILANS_03::Suma przesunięć wewnętrznych wynosi {
+=29#18 plus 7 plus 4 daje 29
+~40#To zewnętrzny dopływ
+~26#To odpływ zewnętrzny
+}
+
+::NATU_FORM_15_01_BILANS_04::Potwierdzone W w stacji 2 wynosi {
+=38#21 plus 12 plus 5
+~60#To P
+~49#To suma zamkniętych wyników
+}
+
+::NATU_FORM_15_01_BILANS_05::Udział W w rozstrzygniętych wynikach to {
+=38/49#Mianownik W plus R
+~38/60#To udział w całości P
+~49/60#To udział rozstrzygniętych
+}
+
+::NATU_FORM_15_01_BILANS_06::Górna granica W w całym P wynosi {
+=49/60#W plus wszystkie 11 otwartych daje 49
+~38/60#To dolna granica
+~60/60#11 R już rozstrzygnięto
+}
+
+::NATU_FORM_15_01_BILANS_07::Udział R w rundzie K wynosi {
+=25 procent#50 z 200
+~30 procent#To runda J
+~50 procent#50 to liczba jednostek
+}
+
+::NATU_FORM_15_01_BILANS_08::Bezwzględna zmiana R z J do K wynosi {
+=Wzrost o 20#50 minus 30
+~Spadek o 5#To zmiana udziału w punktach procentowych
+~Spadek o 20#K ma więcej R
+}
+
+::NATU_FORM_15_01_BILANS_09::Połączony zasób zewnętrznego dopływu w T1 i T2 wynosi {
+=120#80 plus 40
+~140#Podwójnie uwzględnia zapas
+~100#Nie jest sumą wejść
+}
+
+::NATU_FORM_15_01_BILANS_10::Potwierdzone W z kohorty T2 to {
+=30/40#Tylko 30 W pochodzi z T2
+~45/40#Miesza kohorty
+~45/60#To udział całego zasobu okresu
+}
+
+::NATU_FORM_15_01_BILANS_11::Różnica w bilansie V1 planszy Q wynosi {
+=4#60 minus 56
+~0#Równanie jeszcze nie jest zamknięte
+~16#To zgłoszony stan końcowy
+}
+
+::NATU_FORM_15_01_BILANS_12::Potwierdzona korekta V2 dotyczy {
+=Stanu końcowego 20#Karta potwierdza S1
+~Nieznanego R 4#Brak klasyfikacji
+~Wszystkich wyników W#Korekta bilansu nie ustala W
+}
