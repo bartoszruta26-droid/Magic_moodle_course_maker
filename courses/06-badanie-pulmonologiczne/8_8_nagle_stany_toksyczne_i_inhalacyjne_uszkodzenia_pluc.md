@@ -131,6 +131,39 @@ W modelu A świadek znajduje się już poza obszarem zagrożenia, a nie wie, czy
 
 Po modelowym wypisie dokument wskazuje potrzebę sprawdzenia, czy przekazano instrukcje dotyczące możliwych późniejszych komplikacji. [CDC Clinical Guidance](https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html) [4] wskazuje potrzebę poinformowania osób wypisywanych po zatruciu CO o możliwości opóźnionych objawów neurologicznych i dalszego kontaktu. W ćwiczeniu nie tworzymy własnych terminów konsultacji, nie podejmujemy decyzji o wypisie ani nie ustalamy terapii. Rozróżniamy jedynie fakt przekazania dokumentu, treść faktycznie wyjaśnioną oraz niewiadomą. Na 20 umownych kartach 16 ma potwierdzenie przekazu, 14 wskazany kontakt, 12 oba pola. Oba: 60%, co najmniej jedno: 18/20 = 90%, żadnego: 10%. To wyłącznie wskaźnik kompletności dokumentów. Po dwa punkty za IN7–12, cztery za rachunek i cztery za zachowanie priorytetów bezpieczeństwa. Dotychczasowy H5P pozostaje bez zmian; test Moodle otwarty.
 
+## 8. Pracownia E — profilaktyka, ostrzeganie i granice informacji o bezpieczeństwie
+
+W profilaktyce urazów inhalacyjnych ważne są zarówno właściwe urządzenia ostrzegawcze, jak i utrzymanie bezpiecznego stanu technicznego budynków. [Komenda Główna PSP – Czujka na straży Twojego bezpieczeństwa][9] przypomina, że czujka nie zastępuje odpowiednich przeglądów technicznych. [PSP – FAQ][10] odróżnia autonomiczne czujki dymu od urządzeń przeznaczonych do wykrywania tlenku węgla. Ich funkcji nie należy utożsamiać. Utrzymanie sprawności, montaż i dobór właściwego urządzenia określają wymagania i instrukcje producenta oraz kompetentnych osób. W pracowni nie uruchamiamy ani nie wyłączamy czujek, nie sprawdzamy stężeń lub mechanizmów alarmowania, nie testujemy sprzętu przez odtwarzanie zagrożenia. Informacja o braku alarmu nie uprawnia do wejścia do potencjalnie zagrożonego miejsca.
+
+### Stacja E1. Odczyt fikcyjnych kart bezpieczeństwa
+
+Prowadzący przygotowuje trzy dokumenty: opis rodzaju urządzenia ostrzegawczego, plan przeglądu i zapis komunikatu właściwych służb. Same dane dotyczące wyposażenia nie potwierdzają aktualnego bezpieczeństwa atmosfery. Uczestnik odróżnia informacje o profilaktyce, zdarzeniu i potwierdzonym działaniu. Nie oblicza ryzyka zatrucia, nie poszukuje źródła i nie podejmuje prób napraw sprzętu. 
+
+| Kategoria dokumentu | Pytanie do modelowego zapisu |
+|---|---|
+| Rodzaj ochrony | Czy opisano rzeczywisty zakres urządzenia? |
+| Przegląd | Czy dokument zawiera potwierdzony status, nie tylko plan? |
+| Komunikat | Czy informacja pochodzi od właściwych służb? |
+| Opieka po zdarzeniu | Czy potrzebne informacje przekazano właściwemu zespołowi? |
+
+### Stacja E2. Sześć przypadków bezpiecznej edukacji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| IN13 | Jedną kategorię czujki przedstawiono jako zastępstwo wszystkich urządzeń ostrzegawczych. | Odróżnić przeznaczenie zgodnie ze źródłem PSP. |
+| IN14 | Planowany przegląd potraktowano jako wykonany. | Oznaczyć status; nie deklarować bezpieczeństwa na podstawie planu. |
+| IN15 | W fikcyjnej karcie brak alarmu, ale zgłoszono niepokojące objawy i podejrzenie zagrożenia. | Nie bagatelizować; bezpieczne miejsce i właściwa pomoc, nie poszukiwanie przyczyny. |
+| IN16 | Świadek chce wrócić przed potwierdzeniem służb. | Nie wracać, stosować się do instrukcji służb. |
+| IN17 | Informacja profilaktyczna została wpisana jako gwarancja niezachorowania. | Odróżnić zmniejszenie zagrożenia od gwarantowanego wyniku zdrowotnego. |
+| IN18 | W modelu osoba chce samodzielnie odtworzyć zdarzenie dla potwierdzenia działania sprzętu. | Nie wykonywać doświadczeń ani prób; przekazać kwestie techniczne właściwej osobie. |
+
+### Stacja E3. Opracowanie neutralnego komunikatu edukacyjnego
+
+Uczestnik przygotowuje krótki komunikat o potrzebie sprawnego, właściwego wyposażenia, przeglądów oraz reagowania na podejrzenie zagrożenia. Komunikat nie zawiera instrukcji modyfikowania, samodzielnego testowania czy omijania urządzeń, danych o szkodliwych stężeniach ani indywidualnych zaleceń leczenia. Prowadzący ocenia poprawne rozróżnienie sześciu kart i niezwłoczne pierwszeństwo bezpieczeństwa. Zajęcia mają charakter publicznej edukacji i analizy dokumentów. H5P pozostaje powiązany z warsztatem meldunku; nowa tabela to dostępne rozszerzenie tekstowe.
+
+[9]: https://www.gov.pl/web/kgpsp/czujka-na-strazy-twojego-bezpieczenstwa
+[10]: https://www.gov.pl/web/kgpsp/prewencja-faq
+
 ## Źródła
 
 1. MSWiA. [Pożar](https://www.gov.pl/web/mswia/pozar).
@@ -143,5 +176,8 @@ Po modelowym wypisie dokument wskazuje potrzebę sprawdzenia, czy przekazano ins
 7. Komenda Powiatowa PSP w Węgorzewie. [Czujka czadu – strażnik twojego życia](https://www.gov.pl/web/kppsp-wegorzewo/czujka-czadu---straznik-twojego-zycia), PL; sprawdzono 27.12.2026.
 
 8. MSWiA. [Numer alarmowy 112 – Jak zgłaszać?](https://www.gov.pl/web/numer-alarmowy-112/jak-zglaszac), PL; sprawdzono 27.12.2026.
+
+9. Komenda Główna PSP. [Czujka na straży Twojego bezpieczeństwa](https://www.gov.pl/web/kgpsp/czujka-na-strazy-twojego-bezpieczenstwa), PL.
+10. Komenda Główna PSP. [FAQ profilaktyczne](https://www.gov.pl/web/kgpsp/prewencja-faq), PL. Odczyt 27.12.2026.
 
 Źródła odszukano 24.12.2026. Diagram, karty i scenariusze autorskie. Niezależna recenzja kliniczna i test importu Moodle pozostają otwarte.
