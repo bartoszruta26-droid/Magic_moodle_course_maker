@@ -1,0 +1,71 @@
+::NEURO_FORM_03_02_01_unia::Karty P ab i Q bc mają razem jaki zbiór znaków? {
+=abc#Unia zachowuje każdy znak tylko raz.
+~abbc#To lista wystąpień a nie unia.
+~b#To część wspólna.
+}
+
+::NEURO_FORM_03_02_02_kolizja::W W1 obraz abc przy wyborze do dwóch kart oznacza {
+=trzy możliwe pary#XY XZ YZ mają ten sam obraz.
+~jedną kartę#Żadna pojedyncza karta nie ma wszystkich trzech znaków.
+~jedyną parę XY#XZ i YZ także pasują.
+}
+
+::NEURO_FORM_03_02_03_swiadek::Czy prywatny znak całego katalogu jest niezbędny dla niepokrywalności do dwóch? {
+=nie#Świadek może zależeć od przeciwnego wyboru.
+~tak#Rodzina C stanowi kontrprzykład.
+~tylko gdy alfabet ma trzy znaki#Liczba znaków nie jest tym warunkiem.
+}
+
+::NEURO_FORM_03_02_04_silniejsza::B1 ma wszystkie dozwolone unie różne ale X pokrywa YZ. Co wynika? {
+=Rozdzielność do dwóch bez niepokrywalności do dwóch#To odrębne właściwości.
+~Brak rozdzielności do dwóch#Dołączenie X tworzy niedozwoloną trójkę.
+~Każda karta ma prywatny znak#X nie ma takiego znaku.
+}
+
+::NEURO_FORM_03_02_05_trzy::W B1 po dopuszczeniu trzech kart obraz abcd odpowiada {
+=YZ oraz XYZ#Dodanie X nie zmienia unii.
+~wyłącznie XYZ#YZ również daje abcd.
+~wyłącznie X#X ma tylko a i b.
+}
+
+::NEURO_FORM_03_02_06_gwiazda::W rodzinie C przeciw parze BC świadkiem A jest {
+=ad#Występuje tylko na A i D.
+~ab#Jest również na B.
+~ac#Jest również na C.
+}
+
+::NEURO_FORM_03_02_07_brak::W C unia AB nie zawiera którego atomu? {
+=cd#Łączy dwie niewybrane karty C i D.
+~ab#Ten atom jest na A i B.
+~ad#Ten atom pojawia się na A.
+}
+
+::NEURO_FORM_03_02_08_dziedzina::Który wybór należy uwzględnić przy sprawdzaniu rozdzielności do dwóch? {
+=pusty oraz pojedyncze i dwuelementowe#Własność dotyczy całej dziedziny.
+~wyłącznie pary#To inna własność.
+~dowolne trójki#Nie należą do ustalonej dziedziny.
+}
+
+::NEURO_FORM_03_02_09_wersja::Obraz abc wskazuje PQ w A2. Czy rozstrzyga też A1? {
+=nie#W A1 trzy pary dają abc.
+~tak#Wersje mają identyczne nazwy kart ale inne znaki.
+~obraz nie może wystąpić w A1#Istnieją trzy zgodne pary.
+}
+
+::NEURO_FORM_03_02_10_nieznane::Zapis pytajnika w D-C oznacza {
+=brak informacji#Nie wolno traktować go jako jawnego zera.
+~jawny brak znaku#Tak oznaczono pozycję 0.
+~jawną obecność#Tak oznaczono pozycję 1.
+}
+
+::NEURO_FORM_03_02_11_konieczna::D-C ma X XY XZ YZ. Która karta jest konieczna? {
+=żadna#Każdą pomija co najmniej jeden zgodny wybór.
+~X#YZ jej nie zawiera.
+~Y#X jej nie zawiera.
+}
+
+::NEURO_FORM_03_02_12_sprzecznosc::W D1 pełny obraz zawiera tylko a. Co wynika? {
+=brak zgodnego wyboru#Każda karta z a ma także inne znaki.
+~kilka zgodnych wyborów#Żaden nie daje wyłącznie a.
+~X jest konieczna#X wymusza b i e.
+}

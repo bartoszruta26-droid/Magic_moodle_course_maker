@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="title desc">
+<title id="title">Unia papierowych wzorów i rozłączny znacznik</title>
+<desc id="desc">W1 trzy pary dają abc. W2 znak d na X odróżnia YZ od pozostałych par, ale XZ i XY nadal mają wspólną unię. B1 rozdzielność nie wymaga prywatnego znacznika. Rejestr z pytajnikiem ma niepełną pozycję.</desc>
+<rect width="900" height="510" fill="#f3f5f9"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="32" y="40" font-weight="bold" font-size="25">Karty, unie i widoczność</text>
+<rect x="30" y="62" width="405" height="192" rx="14" fill="#dbeafe" stroke="#315f8a"/>
+<text x="48" y="94" font-size="20" font-weight="bold">A • trzy pary, jeden obraz</text>
+<text x="48" y="132" font-size="18">X ab + Y bc → abc</text>
+<text x="48" y="166" font-size="18">X ab + Z ac → abc</text>
+<text x="48" y="200" font-size="18">Y bc + Z ac → abc</text>
+<text x="48" y="232" font-size="17">Składy różne, unie równe.</text>
+<rect x="465" y="62" width="405" height="192" rx="14" fill="#fef3c7" stroke="#93681d"/>
+<text x="483" y="94" font-size="20" font-weight="bold">B • nowa wersja: X ma d</text>
+<text x="483" y="132" font-size="18">XY → abcd</text>
+<text x="483" y="166" font-size="18">XZ → abcd</text>
+<text x="483" y="200" font-size="18">YZ → abc</text>
+<text x="483" y="232" font-size="17">Jedna kolizja pozostaje.</text>
+<rect x="30" y="276" width="405" height="188" rx="14" fill="#dcfce7" stroke="#376c4d"/>
+<text x="48" y="310" font-size="20" font-weight="bold">C • świadek zależy od pary</text>
+<text x="48" y="350" font-size="17">A przeciw BC: ad</text>
+<text x="48" y="384" font-size="17">A przeciw BD: ac</text>
+<text x="48" y="418" font-size="17">A przeciw CD: ab</text>
+<text x="48" y="447" font-size="15">Nie trzeba prywatnego znaku.</text>
+<rect x="465" y="276" width="405" height="188" rx="14" fill="#ede9fe" stroke="#67558b"/>
+<text x="483" y="310" font-size="20" font-weight="bold">D • znane i nieznane</text>
+<text x="483" y="350" font-size="17">a b c d e</text>
+<text x="483" y="385" font-size="20">1 1 ? ? ?</text>
+<text x="483" y="419" font-size="17">X, XY, XZ, YZ</text>
+<text x="483" y="447" font-size="15">? nie jest zerem.</text>
+<text x="32" y="491" font-size="16">Fikcyjna gra papierowa • nie opisuje rzeczywistych zjawisk ani badań.</text>
+</g>
+</svg>
