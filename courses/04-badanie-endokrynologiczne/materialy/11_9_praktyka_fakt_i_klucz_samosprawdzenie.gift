@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_11_09_FORM_FAKT_KLUCZ_01::Co oznacza P wyznacza T w jednym katalogu {
+=Jednakowe P wymaga jednakowego T#To reguła znaczenia.
+~T zawsze identyfikuje P#Odwrotność nie wynika.
+~P poprzedza T w czasie#Strzałka nie oznacza czasu.
+}
+
+::ENDO_11_09_FORM_FAKT_KLUCZ_02::P1 i P2 mają tytuł Fala. Czy T wyznacza P {
+=Nie#Dwa identyfikatory mają jeden tytuł.
+~Tak#To kontrprzykład.
+~Tylko w drugim pokoju#Pokój nie zmienia deklaracji.
+}
+
+::ENDO_11_09_FORM_FAKT_KLUCZ_03::Kiedy para P,S jest wymagana {
+=Gdy forma zależy od planszy i miejsca#Forma jest faktem połączenia.
+~Gdy sam P określa wszystkie pola#Sam P wtedy wystarczałby.
+~Gdy znamy nazwę budynku#Nazwa budynku nie jest kluczem pokazu.
+}
+
+::ENDO_11_09_FORM_FAKT_KLUCZ_04::Zmiana powtarzanego tytułu tylko w jednej kopii powoduje {
+=Anomalię aktualizacji#Jedna właściwość ma sprzeczne zapisy.
+~Powstanie nowej planszy#To nie zmiana tożsamości.
+~Anomalię wstawiania#Nie dodajemy obiektu.
+}
+
+::ENDO_11_09_FORM_FAKT_KLUCZ_05::Nowej planszy nie można zapisać bez pokazu. To {
+=Anomalia wstawiania#Model nie pozwala zapisać samodzielnego faktu.
+~Anomalia usuwania#Nie usuwamy wpisu.
+~Dowód braku planszy#Ograniczenie modelu nie jest faktem świata.
+}
+
+::ENDO_11_09_FORM_FAKT_KLUCZ_06::Usunięto ostatni pokaz, a przy okazji utracono tytuł {
+=Anomalia usuwania#Utracono niezależny fakt.
+~Dowód likwidacji planszy#Brak pokazu nie dowodzi likwidacji.
+~Poprawna rekonstrukcja#To utrata informacji.
+}
+
+::ENDO_11_09_FORM_FAKT_KLUCZ_07::S wyznacza B, a B wyznacza O. Opis O jest własnością {
+=Budynku B#B określa opis.
+~Każdego pokazu oddzielnie#Powtarzanie opisu nie zmienia jego właściciela.
+~Formy F#Forma dotyczy innego faktu.
+}
+
+::ENDO_11_09_FORM_FAKT_KLUCZ_08::Czy spójny opis budynku gwarantuje prawdziwość {
+=Nie, może być błędny we wszystkich kopiach#Spójność nie zastępuje walidacji źródła.
+~Tak zawsze#Nie ma gwarancji.
+~Tak przy dwóch stanowiskach#Liczba stanowisk nie rozstrzyga.
+}
+
+::ENDO_11_09_FORM_FAKT_KLUCZ_09::Brak pary P2 M2 w wykazie oznacza {
+=Brak zadeklarowanego pokazu w tym wykazie#Wniosek dotyczy zakresu wykazu.
+~Pokaz nie mógł istnieć nigdzie#To nadinterpretacja.
+~Pokaz należy dodać#Nie wolno tworzyć faktu.
+}
+
+::ENDO_11_09_FORM_FAKT_KLUCZ_10::Zachowanie list P i M bez par pozwala {
+=Poznać listy, lecz nie odtworzyć pokazów#Związek nie został zachowany.
+~Odtworzyć wszystkie fakty bez błędu#Iloczyn tworzy nieudokumentowane pary.
+~Ustalić wszystkie formy#Forma wymaga przypisania.
+}
+
+::ENDO_11_09_FORM_FAKT_KLUCZ_11::P1 ma różne nazwy w V1 i V2. Klucz historii {
+=P i wersja V#Para identyfikuje fakt historyczny.
+~Sam P bez wersji#Nie rozróżnia wersji.
+~Sam tytuł#Tytuł może się powtarzać.
+}
+
+::ENDO_11_09_FORM_FAKT_KLUCZ_12::Przy dawnej plakietce nie znamy wersji. Co napisać {
+=Brak przyporządkowania do wersji#Zachowujemy niepewność.
+~Obecny tytuł na pewno obowiązuje#Bieżąca nazwa nie zastępuje historii.
+~Najczęstsza nazwa jest prawdziwa#Częstość nie ustala wersji.
+}
