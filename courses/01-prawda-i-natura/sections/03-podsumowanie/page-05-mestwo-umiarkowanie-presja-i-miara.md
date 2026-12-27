@@ -98,6 +98,71 @@ W tym przypadku męstwo pomaga nazwać rzeczywisty problem pomimo nacisku, a umi
 
 Trzy punkty: pełna odpowiedź oparta na faktach modelu z uzasadnieniem; dwa: poprawna główna myśl z drobnym brakiem; jeden: rozpoznanie problemu bez uzasadnienia; zero: brak zrozumienia. Krytyczne nieporozumienie polegające na nakazie znoszenia przemocy, podejmowania niebezpiecznego działania lub udawania zgody z nieprawdą wymaga dodatkowego omówienia niezależnie od punktów. Rubryka mierzy rozumienie materiału, nie cnotliwość człowieka, wiarę ani jego przekonania polityczne.
 
+## 6a. 🧩 Pracownia stałości: od pojedynczego czynu do rozumnej sprawności
+
+W punkcie 2 określiliśmy cnotę nie jako etykietę człowieka, lecz jako sprawność. Warto doprecyzować, czym różni się ona od samej powtarzalności zachowania. Czy można zorganizować otoczenie tak, aby ułatwiało dobre działanie, nie zastępując odpowiedzialnego wyboru automatycznym posłuszeństwem? W tej pracowni analizujemy wyłącznie papierowy model redakcji katalogu. Nie ćwiczymy wytrzymywania bólu, głodu, zagrożeń, nie oceniamy nawyków prawdziwych osób ani nie podejmujemy prób zmiany ich zachowań.
+
+Arystoteles w [Etyce nikomachejskiej, II, 1 i 4](https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html) opisuje nabywanie cnót etycznych przez działanie. Zarazem odróżnia wykonanie czynu przypominającego działanie człowieka cnotliwego od faktycznej dyspozycji: znaczenie mają wiedza, wybór czynu ze względu na niego samego i względnie stały sposób postępowania. Nie jest to teza, że wielokrotne zrobienie czegokolwiek tworzy cnotę. Katechizm, [1803–1804 i 1810–1811](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.index.html), rozważa trwałość sprawności moralnej, wychowanie, świadome czyny i ponawianie wysiłku, a w ujęciu katolickim także znaczenie łaski. Filozoficzna koncepcja Arystotelesa nie jest identyczna z teologiczną nauką Kościoła. W [audiencji z 13 marca 2024](https://press.vatican.va/content/francesco/pl/audiences/2024/documents/20240313-udienza-generale.html) Franciszek przypomina możliwość ćwiczenia dobra; nie ustanawia liczby powtórzeń potrzebnych do osiągnięcia cnoty.
+
+### Cztery odrębne warstwy
+
+| Warstwa | Przykład kartoteki | Granica wniosku |
+|---|---|---|
+| 1. Działanie | Redaktor odkłada do koperty kartę wymagającą poprawy. | Zapis opisuje czyn, nie całe życie autora. |
+| 2. Racja | W fikcyjnym uzasadnieniu wskazano uczciwość względem czytelników. | Rację znamy z opisu, nie z odczytywania myśli. |
+| 3. Warunki | Istnieją czytelne oznaczenia, dostępny czas i dodatkowy sprawdzający. | Warunki mogą współtworzyć wynik; nie są cnotą samą w sobie. |
+| 4. Przeniesienie | Podobny wybór pojawia się przy innym układzie kart. | Ograniczony zapis nie dowodzi globalnej trwałości postawy. |
+
+![Mapa czterech warstw: czyn, racja, warunki i przeniesienie](cnota-czyn-racja-warunki.svg)
+
+[GIF — kolejne cztery fazy](cnota-czyn-racja-warunki.gif). Animacja nie jest testem moralnym; wszystkie fazy są przedstawione również w powyższej tabeli.
+
+~~~mermaid
+flowchart LR
+ A["1. Czyn"] --> B["2. Racja zapisana w modelu"]
+ B --> C["3. Warunki wykonania"]
+ C --> D["4. Odmienny kontekst"]
+ D --> E["Opis ograniczony do tego, co znane"]
+~~~
+
+Alternatywa tekstowa: opisujemy czyn, poznajemy rację przedstawioną w fikcyjnym materiale, uwzględniamy warunki, a dopiero później porównujemy sposób działania w odmiennym kontekście. Model dydaktyczny nie orzeka o wartości człowieka ani jego sumieniu.
+
+### Przykład rozwiązany: trzy pudełka katalogu
+
+W fikcyjnej redakcji pudełko P ma kartę z wyraźnym oznaczeniem brakującego potwierdzenia. Redaktor wybiera odłożenie tej karty do wyjaśnienia. Pudełko Q ma taki sam problem, lecz brak wyraźnego oznaczenia; redaktor dopisuje informację i również odkłada kartę. W pudełku R znajduje się karta o podobnym kształcie, ale kompletna; redaktor nie odkłada jej tylko dlatego, że wcześniej odkładał podobne karty. Jego zapisane uzasadnienie brzmi: różny stan dokumentacji wymaga różnych czynności.
+
+Rozwiązanie: obserwujemy jeden typ wyboru w P i Q przy innych warunkach, następnie odmienny wybór w R odpowiadający odmiennemu stanowi rzeczy. Zachowanie miary nie polega na powtarzaniu gestu niezależnie od okoliczności. W P czytelny znak ułatwia działanie; w Q potrzebne jest rozpoznanie sytuacji bez gotowej wskazówki. W R właśnie rezygnacja z mechanicznego powtórzenia chroni właściwe dobro. Możemy pozytywnie ocenić uzasadnienia w tym modelu, ale trzy karty nie wystarczają do przypisania trwałej cnoty konkretnej osobie.
+
+### Zadania praktyczne: cztery różne warunki
+
+**A. Ta sama czynność, inne racje.** Karta A opisuje odłożenie niedokończonego plakatu dla ochrony rzetelnej informacji. Karta B opisuje identyczny gest, lecz tekst narracji mówi, że autor chciał jedynie przyspieszyć liczenie gotowych prac. Narysuj dwie kolumny: wybór i wskazana racja. Jakiej dodatkowej informacji potrzeba, aby ocenić, czy oba działania rzeczywiście służą dobru? Zapisz zdanie, które nie utożsamia identycznego gestu z identycznym uzasadnieniem.
+
+**B. Ułatwienie bez zastąpienia wyboru.** Plansze mają dwa typy znaczników: niebieski dla zakończonych prac i trójkąt dla braku potwierdzenia. Osoba porządkująca odruchowo przekłada wszystkie trójkąty do koperty. Na nowej karcie znak trójkąta oznacza jednak kategorię tematyczną, a nie brak informacji. Zaproponuj zmianę opisu koperty, aby ułatwienie nadal działało, ale nie zastępowało rozpoznania sensu znaku. Wyjaśnij różnicę między użytecznym przypomnieniem a niewrażliwą na kontekst rutyną.
+
+**C. Stałość mimo odmiennego otoczenia.** W sali X można spokojnie wyjaśnić niejasność przed publikacją. W sali Y osobny sprawdzający ma dostępny tylko jeden wspólny termin. Zaproponuj dwa różne sposoby zachowania rzetelności, które nie wymagają zmuszania nikogo do dodatkowej pracy. Wskaż, dlaczego męstwo i umiarkowanie mogą prowadzić do odmiennej organizacji dwóch zdarzeń przy zachowaniu tego samego dobra. Nie obiecuj, że każda karta zostanie ukończona.
+
+**D. Wyjątek i powrót.** Papierowy kalendarz ma trzy wpisy: pierwsza karta została skorygowana, druga opublikowana przed sprawdzeniem, trzecia poprawnie odłożona. Narracja nie ujawnia powodów drugiego zdarzenia. Wskaż, co trzeba skorygować w dokumentacji, a czego nie można wywnioskować o redaktorze. Przygotuj krótki plan przywrócenia rzetelności informacji przeznaczony do omówienia w fikcyjnej redakcji, bez publicznego wartościowania osoby.
+
+### Klucz modelowy
+
+A: gest odkładania jest wspólny, ale racje różne. Trzeba ustalić skutki obu wyborów dla czytelników i dla dalszych prac; przyspieszenie może być pomocne, ale nie stanowi samo w sobie uzasadnienia pozostawienia nieprawdziwego komunikatu. Odpowiedź: oba plakaty odłożono, lecz opisane motywy nie są tożsame.
+
+B: koperta powinna być opisana według znaczenia, np. „Brak potwierdzenia treści”, nie jedynie geometrycznego kształtu znaku. W nowym systemie sprawdza się aktualną legendę. Ułatwienie ogranicza koszt przypominania o ważnym warunku, ale człowiek zachowuje możliwość interpretacji i korekty. Usunięcie wszelkiej procedury nie jest potrzebne, podobnie jak ślepe jej powtarzanie.
+
+C: w X można wyjaśnić niejasność podczas zwykłego spotkania; w Y można uczciwie wydzielić część gotową i przesunąć nierozstrzygnięte karty. Obie drogi mogą zachować dobro informacji, jeżeli odbiorcy poznają zakres. Męstwo nie oznacza wymagania niemożliwego wysiłku; umiarkowanie nie wymaga zatajenia problemu dla świętego spokoju.
+
+D: skoryguj zakres opublikowanej informacji i zapisz stan wszystkich kart. Z trzech wpisów nie wynika przyczyna błędu ani ogólna wartość moralna uczestnika. Wzorcowy plan: ustalić treść wymagającą sprawdzenia, przygotować odpowiednią informację dla odbiorców, wrócić do oznaczeń w następnej partii i sprawdzić, czy zmiana usunęła problem. Nie chodzi o karę za niespójny kalendarz.
+
+Rubryka formacyjna: po 0–2 punkty za rozróżnienie czynu i racji, zależność ułatwienia od znaczenia, zachowanie dobra w różnych warunkach oraz adekwatną korektę bez etykiety osoby. Maksymalnie 8; popraw uzasadnienie na kartce, jeżeli opis wykracza poza fakty. Ćwiczenie nie mierzy cnotliwości, wiary ani charakteru.
+
+### Multimedia i interaktywność
+
+- [Virtue and Habit II](https://www.youtube.com/watch?v=C8yNxXAm7F4), Tamar Gendler, YaleCourses, USA, EN, publikacja 5.04.2012, nagranie zajęć 2011. Szczególnie istotne rozróżnienie samego czynu i sprawności oraz omówienie krytyki sytuacyjnej.
+- [Virtue and Habituation in Aristotelian Philosophy](https://www.youtube.com/watch?v=99toO6fAj98), Fiona Woollard, University of Southampton, Wielka Brytania, EN, ok. listopada 2020 według metadanych wyszukiwarki (dokładnej daty nie potwierdzono); wprowadzenie do pojęcia habituacji.
+- [Aristóteles y su ética](https://www.youtube.com/watch?v=SxZsxS-LC7Q), Educatina, obecnie kanał Flex Flix Teens en Español, Ameryka Łacińska, ES, 13.02.2012. Wprowadzenie do celu życia w etyce Arystotelesa, komentarz popularnoedukacyjny, nie źródło doktryny.
+
+Metadane odsyłaczy sprawdzono 27.12.2026. Pełnego odtworzenia ani otwartych licencji nie potwierdzono; nie kopiujemy filmów. [NIEOPERACYJNA specyfikacja bogatego H5P](cnota-czyn-racja-warunki-storyboard.md) wykorzystuje cztery odsłaniane warstwy i piąte zadanie transferu, z odpowiedziami i tekstowym odpowiednikiem. Nie jest działającym pakietem.
+
 ## 7. 🌍 Źródła i materiały uzupełniające
 
 **Nauczanie katolickie:**
