@@ -81,6 +81,38 @@ Po dwa punkty za każdą kartę, dodatkowe cztery za rozróżnienie funkcji i ko
 [4]: https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs
 [5]: https://www.who.int/docs/default-source/classification/icf/icfbeginnersguide.pdf#page=12
 
+## 6. Obrazowanie, objawy i opis anatomiczny
+
+W obrębie dłoni i nadgarstka dolegliwości mogą odnosić się do stawów, tkanek okołostawowych, ścięgien lub innych struktur. [ACR Appropriateness Criteria, Chronic Extremity Joint Pain][6] omawia ograniczenia radiografii w ocenie niektórych zmian tkanek miękkich i odrębne pytania kliniczne dotyczące podejrzenia zapalenia stawów. Wynik niejednoznaczny albo opis bez typowych zmian radiograficznych nie dowodzą, że problem nie istnieje. Jednocześnie wykrycie zmiany obrazowej nie przesądza, że jest ona przyczyną wszystkich ograniczeń funkcjonalnych. W kursie nie oceniamy rzeczywistych zdjęć, nie dobieramy metod obrazowania, nie wykonujemy badania i nie ustalamy rozpoznania.
+
+[NICE NG100][3] podkreśla potrzebę pilnej specjalistycznej oceny przy podejrzeniu utrzymującego się zapalenia błony maziowej w określonych sytuacjach, także w razie prawidłowych wskaźników ostrej fazy lub ujemnych wyników RF i anti-CCP. To zalecenie dotyczy odpowiedniego obrazu klinicznego i nie oznacza, że każdy ból ręki jest zapaleniem stawów. Nie wolno przypisywać samego podejrzenia diagnozie; nie należy też opóźniać właściwej oceny tylko dlatego, że wynik badania dodatkowego nie jest rozstrzygający.
+
+### Stacja F. Trzy warstwy informacji
+
+W modelowej karcie A zapisano zgłoszone ograniczenie funkcji, B zawiera hipotetyczny opis badania obrazowego jednej okolicy, a C wyłącznie informację o wyniku laboratoryjnym. Uczestnik przypisuje rodzaj informacji, stronę i datę. Wzorcowy zapis oddziela zgłaszaną trudność od ustalenia obrazowego i pozostawia rozpoznanie jako nieustalone. Nie zastępuje konsultacji dodatkowym testem wykonywanym na zajęciach.
+
+| Pole | Granica interpretacji |
+|---|---|
+| Relacja o funkcji | Nie wskazuje automatycznie pojedynczej struktury. |
+| Opis radiologiczny | Dotyczy zbadanej okolicy i zakresu metody. |
+| Badanie laboratoryjne | Nie zastępuje oceny klinicznej. |
+| Decyzja | Wymaga właściwego zespołu i kontekstu. |
+
+### Stacja G. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| DN13 | Prawidłowy opis RTG uznano za wykluczenie każdej choroby tkanek miękkich. | Przywrócić zakres metody i potrzebę właściwej oceny. |
+| DN14 | Ujemny RF wpisano jako definitywne wykluczenie RZS. | Nie utożsamiać pojedynczego wyniku z rozpoznaniem. |
+| DN15 | Opis dotyczy dłoni lewej, a objaw zgłoszono po prawej. | Zachować rozbieżność stron, nie łączyć automatycznie. |
+| DN16 | Wykryte ustalenie strukturalne opisano jako pełną przyczynę niesprawności. | Rozdzielić opis i interpretację kliniczną. |
+| DN17 | W karcie brak źródła opisu obrazowania. | Oznaczyć brak; nie powtarzać go jako fakt potwierdzony. |
+| DN18 | Zaproponowano odroczenie konsultacji aż do uzyskania wszystkich wyników mimo podejrzenia utrzymującego się zapalenia. | Wskazać konieczność właściwej pilnej oceny, niezależnie od kompletności wyników. |
+
+Po dwa punkty za każdą kartę, cztery za precyzyjny przekaz z zachowaniem źródeł i ograniczeń. H5P pozostaje powiązany z warsztatem, a tabela jest uzupełnieniem tekstowym.
+
+[6]: https://acsearch.acr.org/docs/3097211/Narrative/
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 8.2 Bones of the Upper Limb](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb), EN; ilustracje u wydawcy, CC BY-NC-SA 4.0 według przedmowy, odsyłacz bez reprodukcji.
@@ -89,5 +121,7 @@ Po dwa punkty za każdą kartę, dodatkowe cztery za rozróżnienie funkcji i ko
 
 4. OpenStax. [Anatomy and Physiology 2e, 11.5][4], EN, odsyłacz do ilustracji, CC BY-NC-SA 4.0 według przedmowy.
 5. WHO. [Towards a common language for functioning, disability and health][5], EN, odsyłacz bez reprodukcji.
+
+6. ACR. [Appropriateness Criteria: Chronic Extremity Joint Pain – Suspected Inflammatory Arthritis, Crystalline Arthritis, or Erosive Osteoarthritis][6], EN, odsyłacz bez reprodukcji.
 
 Odczyt 27.12.2026. Recenzja, dalsze pogłębienie i Moodle otwarte.
