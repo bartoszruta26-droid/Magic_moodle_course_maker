@@ -1,0 +1,71 @@
+::N48_bilans_bilans_1::W planszy 20 żetonów, O 5, P 10, Z 5. Czy bilans zgodny? {
+=Tak, suma 20#Suma trzech rozłącznych kategorii jest równa wejściu.
+~Nie, suma 25#Suma to 5 plus 10 plus 5.
+~Nie, P musi być równe O#Kategorie nie muszą mieć równych liczebności.
+}
+
+::N48_bilans_udzial_2::P jest 10 z 20 żetonów. Jaki udział P? {
+=50%#Dzielimy 10 przez 20.
+~10%#Dziesięć to liczebność, nie udział.
+~200%#Odwrócono mianownik i licznik.
+}
+
+::N48_bilans_skala_3::Karty P 10 z 20 oraz 20 z 40. Co jest jednakowe? {
+=Udział P, nie liczebność#Oba udziały wynoszą połowę.
+~Liczebność P, nie udział#Liczebności są różne.
+~Wszystkie liczebności#Podstawy i liczniki różnią się.
+}
+
+::N48_bilans_etap_4::Z początkowych 24 znaczników do etapu drugiego trafia 12, z nich pozostaje 6. Udział końcowy względem początku? {
+=6 z 24, czyli 25%#Właściwy mianownik to pierwotne wejście.
+~6 z 12, czyli 50%#To udział drugiej bramki.
+~12 z 24, czyli 50%#To udział pierwszej bramki.
+}
+
+::N48_bilans_etap_5::Czy należy liczyć pośrednie P osobno w bilansie całkowitym, gdy te same żetony trafiają do kolejnej bramki? {
+=Nie, byłoby to podwójne liczenie#Zliczamy rozłączne końcowe części.
+~Tak, ponieważ każda bramka tworzy nowe żetony#Umowa gry nie tworzy żetonów.
+~Tak, jeśli udział jest większy#Udział nie zmienia tożsamości żetonu.
+}
+
+::N48_bilans_brak_6::W 20 znaczników, potwierdzono 6 O, 7 P, 4 Z. Ile pozostaje nierozliczonych? {
+=3#20 minus 17 daje 3.
+~0#Suma potwierdzonych to 17, nie 20.
+~7#Siedem to potwierdzona liczba P.
+}
+
+::N48_bilans_zakres_7::Przy tych samych danych C1 minimalna i maksymalna możliwa liczba P? {
+=7 do 10#Trzy nierozliczone mogą, lecz nie muszą trafić do P.
+~0 do 20#Siedem P jest już potwierdzonych.
+~Dokładnie 10#Brak informacji nie dowodzi przydziału wszystkich trzech do P.
+}
+
+::N48_bilans_srednia_8::Połączenie dwóch rozłącznych zbiorów P 5 z 10 i P 9 z 30. Jaki udział łączny? {
+=14 z 40, czyli 35%#Sumujemy liczniki i mianowniki.
+~40%, średnia odsetków grup#Ta średnia traktuje zestawy jednakowo, nie znaczniki.
+~14 z 20, czyli 70%#Łączne wejście wynosi 40.
+}
+
+::N48_bilans_suma_9::Karta W 15, O 4, P 8, Z 5. Co stwierdzamy? {
+=Niespójność sumy, trzeba potwierdzić zapis#Suma 17 przekracza wejście; przyczyny nie znamy.
+~N  minus 2 jako kategorię#Ujemna liczba nierozliczonych nie jest kategorią żetonów.
+~P musi wynosić 6#Nie wolno arbitralnie zmieniać danych.
+}
+
+::N48_bilans_mianownik_10::Dwie zgodne karty z czterech. Po usunięciu dwóch niezgodnych 2 z 2. Co się zmieniło? {
+=Mianownik podzbioru#Wskaźnik dotyczy już tylko wybranych kart.
+~Potwierdzono poprawę wszystkich kart#Usunięcie kart nie poprawiło ich treści.
+~Dopisano dwie zgodne karty#Licznik nadal wynosi dwie.
+}
+
+::N48_bilans_minimum_11::W 16, potwierdzone minima O 5 i Z 3, P nieznane. Zakres P? {
+=Od zera do ośmiu#Pozostałe osiem może być rozdzielone do dowolnej kategorii.
+~Dokładnie osiem#O i Z to minima, nie pełne liczebności.
+~Od pięciu do szesnastu#Pięć nie jest potwierdzoną liczbą P.
+}
+
+::N48_bilans_granica_12::Czy zgodny bilans fikcyjnych żetonów potwierdza skuteczność realnej metody medycznej? {
+=Nie, to tylko spójność umownego modelu#Nie wolno przenosić wyniku gry na realne metody.
+~Tak, jeśli udział P jest wysoki#Wysoki udział jednej kategorii nie jest dowodem klinicznym.
+~Tak, gdy wszystkie liczby są całkowite#Całkowite liczby to własność modelu, nie skuteczność.
+}
