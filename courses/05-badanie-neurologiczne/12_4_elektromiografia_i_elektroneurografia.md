@@ -1395,7 +1395,29 @@ Poniższe pozycje obejmują standardy zawodowe, wytyczne towarzystw naukowych, p
 30. **Electrodiagnostic assessment and implications for treatment and outcomes in suspected cervical and lumbosacral radiculopathy.** AANEM educational monograph, Part II.  
     https://education.aanem.org/AssetListing/Monograph-Evaluation-of-persons-with-suspected-lumbosacral-and-cervical-radiculopathy-Electrodiagnostic-assessment-and-implications-for-treatment-and-outcomes-Part-II-2401/MUS27008-7972
 
+31. AANEM Small Fiber Neuropathy Task Force. [Diagnostic and Screening Laboratory Tests in the Assessment of Patients With Small Fiber Neuropathy: An Evidence-Based Review](https://www.aanem.org/docs/default-source/documents/aanem/advocacy/consensus-statement-small-fiber-neuropathy.pdf#page=1), EN, odczyt 27.12.2026.
+32. AANEM. [Managing Normal Electrodiagnostic Tests in Symptomatic Patients](https://education.aanem.org/AssetListing/Expert-Clinical-Perspectives-Managing-Normal-Electrodiagnostic-Tests-in-Symptomatic-Patients-An-Evidence-Informed-Approach/Article-32579), EN; odsyłacz do publicznego opisu opracowania, odczyt 27.12.2026.
+
 ---
+## 31. Pracownia dokumentacyjna: prawidłowe NCS a zakres wniosku
+
+W opracowaniu zespołu AANEM dotyczącym badań w ocenie neuropatii małych włókien [31] podkreślono, że prawidłowe badania przewodnictwa dużych włókien mogą współistnieć z dolegliwościami związanymi z małymi włóknami. Przegląd wskazuje też, że żaden pojedynczy test nie ma własności wystarczających, by samodzielnie stanowił uniwersalny standard rozpoznania. Nie wynika z tego, że prawidłowy NCS potwierdza neuropatię małych włókien; etiologia i właściwa ocena wymagają kompetentnego zespołu. [Stanowisko edukacyjne AANEM][32] dotyczące komunikacji prawidłowych wyników zwraca uwagę na zachowanie szacunku dla osoby zgłaszającej objawy niezależnie od wyniku badania.
+
+Prowadzący przekazuje dwa fikcyjne raporty: w jednym opisano zakres badania dużych włókien, drugi zawiera relację o dolegliwościach bez ustalonej przyczyny. Uczestnik przygotowuje neutralny zapis: „W dostępnym opisie nie stwierdzono nieprawidłowości w zakresie wykonanych oznaczeń; zgłaszane trudności nadal wymagają właściwej oceny”. Nie dobiera badań, nie przeprowadza stymulacji, nakłuć lub oceny czucia na osobach.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ED1 | Prawidłowy NCS uznano za wykluczenie każdej neuropatii. | Zachować zakres metody i ograniczenia. |
+| ED2 | Zgłaszany ból uznano za nierealny po prawidłowym wyniku. | Uszanować relację; oddzielić dolegliwość od mechanizmu. |
+| ED3 | Na podstawie prawidłowego wyniku przypisano rozpoznanie małych włókien. | Nie utożsamiać braku wykazanej nieprawidłowości z potwierdzeniem innej choroby. |
+| ED4 | Brakuje informacji o tym, które struktury objęto raportem. | Oznaczyć zakres jako nieustalony; nie dopisywać danych. |
+| ED5 | Jeden wynik specjalistyczny przedstawiono jako uniwersalny dowód etiologii. | Zachować potrzebę integracji informacji i niezależnej oceny. |
+| ED6 | Model opisuje nowe ciężkie pogorszenie przed planowym badaniem. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+[H5P: cztery pola opisu EDX](h5p/12_04_cztery_pola_opisu_edx.h5p) — autorska klikana infografika, krótka animacja i trzy pytania decyzyjne. Alternatywa tekstowa: karty ED1–6. Po dwa punkty za kartę; ocena nie nadaje uprawnień klinicznych. Niezależna recenzja neurologiczna, weryfikacja renderowania i import Moodle otwarte.
+
+[31]: https://www.aanem.org/docs/default-source/documents/aanem/advocacy/consensus-statement-small-fiber-neuropathy.pdf#page=1
+[32]: https://education.aanem.org/AssetListing/Expert-Clinical-Perspectives-Managing-Normal-Electrodiagnostic-Tests-in-Symptomatic-Patients-An-Evidence-Informed-Approach/Article-32579
 
 ## Informacja końcowa
 
