@@ -62,7 +62,7 @@ Opis alternatywny: rozpoznanie faktów i barier prowadzi do ustalenia odpowiedzi
 
 ## 7. Kryteria zaliczenia
 
-Po dwa punkty za poprawne źródło, rozróżnienie godności i jednakowej formy, rozpoznanie bariery, granice kompetencji i ochronę prywatności. Błędem krytycznym jest proponowanie wykluczenia lub przymusu na podstawie cechy, żądanie osobistego wyznania albo odraczanie pilnej ochrony. Ocenia się argument i pracę, nie osobę ani stan jej sumienia. Rozdział pozostaje w rozbudowie do minimum 2500 słów.
+Po dwa punkty za poprawne źródło, rozróżnienie godności i jednakowej formy, rozpoznanie bariery, granice kompetencji i ochronę prywatności. Błędem krytycznym jest proponowanie wykluczenia lub przymusu na podstawie cechy, żądanie osobistego wyznania albo odraczanie pilnej ochrony. Ocenia się argument i pracę, nie osobę ani stan jej sumienia. Rozdział osiągnął minimum objętości; kolejne przeglądy dotyczą jakości i recenzji.
 
 ## 8. Pracownia D — bezpośredniość, neutralna reguła i zakres prawa
 
@@ -115,6 +115,36 @@ Dostępność obejmuje także możliwość przekazania uwagi. Grupy otrzymują m
 
 W modelowym rejestrze 12 zgłoszeń dotyczy 8 zasobów, zakończono korektę 5 zasobów, a 7 zgłoszeń otrzymało potwierdzenie wpływu. Oblicz 5/8 = 62,5% poprawionych zasobów oraz 7/12 ≈ 58,3% potwierdzonych zgłoszeń. Nie wolno zamienić drugiego wskaźnika na liczbę usuniętych barier. Jedno zgłoszenie może odnosić się do tego samego materiału co inne. Nie jest to miara wartości osoby ani ocena prawna. Warunkiem zaliczenia jest wskazanie mianownika, poprawny opis statusu i zaproponowanie realnej kontroli rozwiązania. Przy zagrożeniu nie czeka się na zamknięcie kolejki zgłoszeń.
 
+## 12. Pracownia H — stereotyp, fakt i możliwość uczestnictwa
+
+W [Gaudium et spes, nr 29](https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html) [12] Sobór Watykański II odnosi się do równości ludzi w zakresie podstawowych praw oraz potrzeby przezwyciężania dyskryminacji społecznej i kulturowej. [Fratelli tutti, nr 97–98](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html) [13] podkreśla potrzebę rzeczywistego uczestnictwa osób narażonych na marginalizację. Nie jest ono równoznaczne z koniecznością przyjęcia identycznego stylu życia lub wypowiedzi przez wszystkich ludzi. Przy analizie katechetycznej nie przypisujemy nikomu osobistych intencji na podstawie pojedynczej cechy lub przynależności.
+
+Prowadzący przygotowuje trzy hipotetyczne opisy możliwości udziału we wspólnym projekcie. W każdym występuje zdanie o dokonanym wyborze i zdanie o rzekomym motywie tego wyboru, przy czym motyw nie został potwierdzony. Studenci zaznaczają granicę pomiędzy faktem, hipotezą i stereotypem. Na przykład jeśli osoba nie odpowiada w ustalonej formie, istnieją różne możliwe przyczyny. Nie wolno uznać bez podstaw, że brakuje jej zaangażowania albo nie ma kompetencji. Zasadą jest pytanie o właściwe informacje w dostępnej formie, nie wymóg publicznego tłumaczenia własnej sytuacji. Nie przeprowadzamy rzeczywistych ankiet dotyczących cech osobistych.
+
+| Karta | Modelowy opis | Kierunek rozumowania |
+|---|---|---|
+| PD19 | Wybór formy pracy przypisano z góry brakowi zdolności uczestnika. | Oddzielić obserwację od stereotypu; sprawdzić, czy forma umożliwia osiągnięcie celu. |
+| PD20 | Wspólny projekt ma być realizowany bez udziału osób, których potrzeb dotyczy. | Zaplanować dostępny sposób wyrażenia opinii i respektować prawo odmowy. |
+| PD21 | Podczas recenzji wypowiedzi oceniono przynależność rozmówcy, nie przedstawione uzasadnienie. | Przywrócić wspólne kryterium argumentacji oraz szacunek dla osoby. |
+
+W drugiej rundzie zespół proponuje poprawiony opis udziału w zajęciach i podaje przykład sprawdzalnego kryterium. Nie uznaje każdego nieporozumienia za potwierdzenie prawnej dyskryminacji. Równocześnie nie bagatelizuje zgłoszeń możliwej krzywdy. Jeśli w rzeczywistym przypadku pojawia się zagrożenie, uruchomienie właściwej pomocy nie zależy od zakończenia wspólnotowej dyskusji. Nie prowadzi się publicznego osądzania, mediacji wbrew woli zainteresowanych ani samodzielnych dochodzeń.
+
+## 13. Pracownia I — kontrola informacji niezbędnej do zapewnienia wsparcia
+
+W [RODO, art. 5 ust. 1 lit. c](https://eur-lex.europa.eu/legal-content/EN-PL/TXT/?uri=CELEX%3A32016R0679) [14] określono zasadę ograniczenia zakresu danych do tego, co potrzebne do określonego celu. Jest ona odrębna od ustalania podstaw prawnych ich przetwarzania i innych wymogów ochrony. Nie projektujemy tu rzeczywistego systemu danych osobowych. Na papierowej makiecie anonimowego formularza zastanawiamy się, które informacje są konieczne do opisania bariery, a które zostały dodane bez uzasadnienia. Nie zbieramy informacji o zdrowiu, pochodzeniu, religii ani prywatnych przeżyciach uczestników. Rzeczywiste wdrożenie takiego narzędzia wymaga kompetentnej oceny prawnej, organizacyjnej i technicznej.
+
+Prowadzący przygotowuje dwa fikcyjne warianty formularza. W pierwszym zaznaczono 12 umownych pól, w drugim 5. Różnica wynosi 7 pól, czyli około 58,33% początkowej liczby. Nie oznacza to automatycznie zgodności drugiego formularza z RODO. Liczba rubryk nie rozstrzyga potrzeby przetwarzania, ponieważ każde pole ma określone znaczenie i może zawierać różną ilość informacji. Trzeba ustalić cel i zakres poszczególnych rubryk, a nie traktować mniejszej liczby pól jako dowodu prawidłowej ochrony danych.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| PD22 | Zgłoszenie bariery wymaga upublicznienia osobistej historii. | Oddzielić opis potrzeby od zbędnego ujawniania prywatnych informacji. |
+| PD23 | Skrócono formularz, ale zachowano nieuzasadnione pole. | Sprawdzić cel każdego pola, nie tylko liczbę rubryk. |
+| PD24 | Zamknięto projekt formularza bez wysłuchania uwag użytkowników o jego dostępności. | Zaplanować dostępny, dobrowolny sposób przekazania uwag. |
+
+Wybierz informację, którą należy pozostawić poza komunikatem kierowanym do całej grupy, i wyjaśnij dlaczego. W razie wątpliwości nie rozszerzaj kręgu odbiorców; poproś właściwą osobę odpowiedzialną o ocenę zgodności z procedurami.
+
+Każdy zespół przygotowuje opis decyzji z określeniem celu, niezbędnej informacji i ograniczenia wiedzy. Weryfikuje z drugim zespołem, czy sposób działania nie wymaga prywatnego zwierzenia i czy pozwala zakwestionować nieuzasadnione założenie. Kryterium zaliczenia: rzetelne źródło, odróżnienie wartości osoby od oceny argumentu, poprawny rachunek i poszanowanie prywatności. Zachowany H5P służy powtórzeniu mapy barier, nowe karty stanowią pracę źródłową bez tworzenia prawdziwych rejestrów i bez badań na uczestnikach.
+
 ## Źródła
 
 1. KKK. [Equality and Differences Among Men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.index.html), 1934–1935, EN.
@@ -131,4 +161,8 @@ W modelowym rejestrze 12 zgłoszeń dotyczy 8 zasobów, zakończono korektę 5 z
 10. W3C WAI. [Understanding WCAG 2.2: SC 1.1.1](https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html), EN.
 11. W3C WAI. [Understanding WCAG 2.2: SC 2.1.1](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html), EN.
 
-Dostęp 26.12.2026; nowe odsyłacze sprawdzone 27.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał do rozbudowy, recenzji i pilotażu Moodle.
+12. Sobór Watykański II. [Gaudium et spes](https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html), nr 29, EN.
+13. Franciszek. [Fratelli tutti](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), nr 97–98, PL.
+14. UE. [RODO, rozporządzenie (UE) 2016/679](https://eur-lex.europa.eu/legal-content/EN-PL/TXT/?uri=CELEX%3A32016R0679), art. 5, EN/PL; dostęp 27.12.2026.
+
+Dostęp 26.12.2026; nowe odsyłacze sprawdzone 27.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: cel objętości osiągnięty; materiał do recenzji i pilotażu Moodle.
