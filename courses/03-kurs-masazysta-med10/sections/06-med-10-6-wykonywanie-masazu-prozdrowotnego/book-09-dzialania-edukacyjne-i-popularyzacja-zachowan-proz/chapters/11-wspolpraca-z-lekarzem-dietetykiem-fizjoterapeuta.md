@@ -1,55 +1,24 @@
 # 6.9.10. Współpraca z lekarzem, dietetykiem, fizjoterapeutą
 
-*Rozdział szczegółowy (podrozdział) tematu 6.9 — Działania edukacyjne i popularyzacja zachowań prozdrowotnych*
+> Materiał dydaktyczny do recenzji. Temat 6.9; ćwiczenia wyłącznie na fikcyjnych kartach, bez zabiegów, diagnozy i indywidualnego leczenia.
 
-## Dlaczego to ważne
+## Właściwa rola specjalisty
 
-Granice kompetencji masażysty: oceniasz potrzeby zabiegowe, NIE rozpoznajesz chorób; rekomendujesz konsultację, NIE zmieniasz leczenia; dbasz o autonomię klienta (informowana zgoda, prawo przerwania zabiegu w każdej chwili, obecność osoby towarzyszącej gdy chce). Piękno zawodu: dotyk jako służba— czysty intencyjnie, profesjonalny technicznie, sprawiedliwie dostępny dla każdego niezależnie od ceny usługi.
+Masażysta nie zastępuje lekarza, dietetyka ani fizjoterapeuty. Ustalenie właściwego specjalisty zależy od problemu i kompetencji, nie od marketingu. [AHRQ Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) pokazuje mechanizm potwierdzania rozumienia informacji. W modelu rozdzielamy obserwację, pytanie do odpowiedniej roli i status przekazania. Nie wystawiamy skierowań bez właściwych uprawnień, nie przekazujemy realnych danych.
 
-## Istota zagadnienia — ujęcie systematyczne
+## Pracownia – sześć kart
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Odczytaj każdą kartę, wskaż granicę odpowiedzialności i sformułuj własny bezpieczny komunikat. Porównaj z odpowiedzią modelową.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+| Karta | Sytuacja fikcyjna | Odpowiedź modelowa |
+|---|---|---|
+| E10.1 | Pytanie o zmianę leku | Do lekarza lub farmaceuty według kompetencji; nie modyfikować zaleceń. |
+| E10.2 | Potrzeba indywidualnej diety | Do właściwego specjalisty żywienia; nie narzucać jadłospisu. |
+| E10.3 | Pytanie o plan rehabilitacji | Do właściwie uprawnionego specjalisty; nie obiecywać wyniku. |
+| E10.4 | Przekaz bez potwierdzenia | Zachować status oczekujący. |
+| E10.5 | Osoba nie zgadza się na udostępnienie danych | Uszanować decyzję w granicach prawa; w ćwiczeniu żadnych realnych danych. |
+| E10.6 | Nagłe ciężkie zagrożenie | Nie czekać na konsultację zwykłym trybem; wezwać 112/999. |
 
-## Metodyka postępowania — krok po kroku
-
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
-
-## Scenariusz sytuacyjny (studium przypadku)
-
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
-
-## Najczęstsze błędy początkujących
-
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
-
-## Pytania utrwalające
-
-1. Omów mechanizmy leżące u podstaw: Współpraca z lekarzem, dietetykiem, fizjoterapeutą. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
-
-## Słowniczek minimalny
-
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
-
----
-
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+Ocena: 2 punkty za każdą kartę, jeden za właściwe rozpoznanie problemu i jeden za uzasadnienie. Prawda oznacza uczciwą informację, piękno – szacunek, sprawiedliwość – jednakową troskę bez stygmatyzacji. Nie wykonujemy zabiegów, nie gromadzimy danych innych osób. Źródła odczytano 27.12.2026, zwykłe odsyłacze bez reprodukcji.
 
 <!-- subch-v2 -->
