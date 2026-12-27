@@ -117,6 +117,40 @@ Po pracy oceń osobno jakość informacji, rozpoznanie normy i adekwatność śr
 
 **[H5P — mapa rozumu praktycznego](h5p/06_04_mapa_rozumu_praktycznego.h5p)**: interaktywna infografika z czterema polami, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s (bez zapętlenia), trzy decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabela RP1–6 oraz pytania w rozdziale 6. Pakiet content-only, zależności w manifeście; struktura sprawdzona, import i działanie w Moodle nieprzetestowane. Ćwiczenie nie zastępuje sumienia ani recenzji kompetentnej osoby.
 
+## 8. Pracownia V — cnoty w działaniu i formacja rozumu praktycznego
+
+Cnota w rozumieniu katolickim nie sprowadza się do pojedynczego trafnego wyboru ani do pozytywnego wrażenia wywołanego u innych ludzi. [KKK 1803–1811](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html) [3,8] wiąże ją z ukształtowanymi dyspozycjami człowieka i ich rozwojem w powtarzanych działaniach. W ramach katechezy badamy, jak taki sposób rozumienia cnoty przekłada się na planowanie i doskonalenie praktyki zespołu. Nie wystawiamy ocen moralności osób, nie mierzymy ich świętości i nie utożsamiamy wyniku warsztatu z dojrzałością sumienia.
+
+| Cnota kardynalna | Zadanie rozumu i woli w fikcyjnej sytuacji |
+|---|---|
+| Roztropność | Rozpoznać istotne dobro i rozważyć adekwatne, moralnie właściwe środki. |
+| Sprawiedliwość | Uwzględnić należne prawa, zobowiązania i dobro innych osób. |
+| Męstwo | Wytrwać przy uzasadnionym dobru pomimo presji lub trudności. |
+| Umiarkowanie | Zachować właściwą miarę w korzystaniu z dóbr i własnych pragnieniach. |
+
+### Stacja C. Przygotowanie wspólnego przedsięwzięcia
+
+Zespół fikcyjnych organizatorów przygotowuje cykl trzech spotkań z udziałem różnych grup wiekowych. Pierwsze spotkanie rozpoczyna się bez sprawdzenia dostępności sali. Przed drugim pojawia się informacja o barierze komunikacyjnej. Przed trzecim jeden z uczestników proponuje przyznanie pierwszeństwa znajomym. Nie rozwiązujemy rzeczywistego sporu ani nie pytamy uczestników warsztatu o ich życie rodzinne. W trzech kolejnych krokach opracuj model uczciwego postępowania: co należy sprawdzić, jaki warunek chroni sprawiedliwy dostęp, jak zareagować na presję, jakie wydatki są rzeczywiście potrzebne.
+
+Każda grupa prosi drugą o kontrargument, ale nie może wymagać od niej przyjęcia określonej opinii o osobach. Zapisuje powtarzalny nawyk organizacyjny zamiast deklaracji moralnej wyższości. Przykładowo: przed każdym spotkaniem potwierdzamy czytelne informacje o dostępie i przyjętych kryteriach; nie obiecujemy zasobu, którego dostępności nie sprawdziliśmy. Samo odhaczenie tej czynności nie dowodzi cnoty uczestnika, lecz może pomóc zaprojektować działanie zgodne z analizowaną zasadą.
+
+### Stacja D. Dobry cel i niewłaściwe rozpoznanie środka
+
+W [Kompendium Katechizmu](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html) [9] połączono formację sumienia z rozpoznawaniem dobra i prawdy. Przygotuj dwie wersje krótkiej notatki. W pierwszej osoby zamierzają urządzić pożyteczne wydarzenie, ale wybierają sposób jego promocji oparty na przesadnej obietnicy. W drugiej zachowują cel, lecz przedstawiają jedynie potwierdzone informacje oraz warunki udziału. Podaj, co należy zmienić w samym środku, a co można zachować w zamiarze. Nie przypisuj sprawcy ostatecznej odpowiedzialności moralnej ani nie oceniaj dyspozycji jego sumienia.
+
+### Sześć kart rozpoznawania cnoty i konkretnego wyboru
+
+| Karta | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| RC1 | Wysoki wynik rekrutacji uznano za dowód roztropności, bez oceny sposobu promocji. | Zbadać środki oraz prawdziwość obietnic; wynik nie rozstrzyga moralności. |
+| RC2 | Organizator przyznaje pierwszeństwo znajomym mimo publicznie przyjętych kryteriów. | Rozpoznać problem sprawiedliwości i skorygować zasady dostępu. |
+| RC3 | Zespół odkłada zgłoszenie poważnej usterki z obawy przed krytyką. | Wspierać rzetelne zgłoszenie i przestrzeganie zasad bezpieczeństwa. |
+| RC4 | Zakup dodatkowych ozdób zmniejsza pulę środków na dostępność. | Ponownie rozważyć priorytety i właściwą miarę wydatków. |
+| RC5 | Jedną udaną decyzję nazwano dowodem trwałej cnoty osoby. | Oddzielić ocenę konkretnej czynności od oceny dyspozycji człowieka. |
+| RC6 | Uczestnik rozpoznaje błąd, lecz boi się poprawić wcześniejsze zdanie. | Uzasadniona korekta pomaga służyć prawdzie; nie wymuszać publicznego wyznania. |
+
+Dla każdej karty zapisz cechę wyboru, istotną rację i konkretną możliwą korektę. Porównaj z odpowiedzią kluczową. Prowadzący daje informację zwrotną odnoszącą się do uzasadnienia, nie do osobistego charakteru czy wiary. W przypadku rzeczywistego zagrożenia priorytetem jest bezpieczeństwo i właściwa pomoc, nie kontynuowanie symulacji.
+
 ## Bibliografia
 
 1. Tomasz z Akwinu. *Summa theologiae*, I–II, q. 94. [Corpus Thomisticum](https://www.corpusthomisticum.org/sth2094.html).
@@ -127,5 +161,8 @@ Po pracy oceń osobno jakość informacji, rozpoznanie normy i adekwatność śr
 6. Jan Paweł II. *Veritatis splendor*. 1993. [Tekst encykliki](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html).
 
 7. Katechizm Kościoła Katolickiego. 1786–1789. [Wybór zgodny z sumieniem](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html), EN, dostęp 27.12.2026. Zweryfikowano również [wersję ES](https://www.vatican.va/archive/catechism_sp/p3s1c1a6_sp.html) oraz aktualny adres KKK 1806; odsyłacze bez kopiowania grafik.
+
+8. Katechizm Kościoła Katolickiego. 1803–1811. [Cnoty ludzkie, wersja ES](https://www.vatican.va/archive/catechism_sp/p3s1c1a7_sp.html), ES, dostęp 27.12.2026.
+9. Stolica Apostolska. [Kompendium KKK](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html), EN, dostęp 27.12.2026; por. 1798–1800 oraz 1833–1839. Odsyłacze bez kopiowania grafik.
 
 Źródła odszukano 24.12.2026. Scenariusze, arkusz i diagram autorskie. Pełny standard lekcji, multimedia, niezależna recenzja i test importu pozostają otwarte.
