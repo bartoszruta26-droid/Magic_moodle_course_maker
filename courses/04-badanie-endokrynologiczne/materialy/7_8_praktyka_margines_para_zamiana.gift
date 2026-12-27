@@ -1,0 +1,71 @@
+::ENDO_FORM_7_08_PARA_01::Co oznacza liczebność wspólna K/A? {
+=Kartki z obiema cechami#To przecięcie dwóch opisów.
+~Wszystkie K#To margines kształtu.
+~Wszystkie A#To margines kodu.
+}
+
+::ENDO_FORM_7_08_PARA_02::Jaki mianownik ma udział A w K? {
+=Liczba wszystkich K#Warunek ogranicza zbiór do K.
+~Liczba wszystkich A#To odwrotny warunek.
+~Liczba wszystkich kartek#To udział wspólny w całości.
+}
+
+::ENDO_FORM_7_08_PARA_03::Ile co najmniej K/A w rozwiązanym przykładzie? {
+=1#Sześć plus pięć minus dziesięć.
+~0#Brak przecięcia jest niemożliwy.
+~5#Pięć to maksimum.
+}
+
+::ENDO_FORM_7_08_PARA_04::Jaki zakres K/A w pracowni 1? {
+=Od 3 do 7#Wynika z nieujemności czterech pól.
+~Od 0 do 8#Skrajności przeczą marginesom.
+~Wyłącznie 7#Możliwych jest pięć wartości.
+}
+
+::ENDO_FORM_7_08_PARA_05::Co zmienia zamiana kodów 2 i 8 w pracowni 2? {
+=Rozkład par, nie marginesy#Jedna kartka z każdego kształtu zmienia kod.
+~Marginesy, nie rozkład par#Liczby A i B pozostają.
+~Liczbę wszystkich kartek#Liczba kart jest stała.
+}
+
+::ENDO_FORM_7_08_PARA_06::Co zmienia zamiana kodów kart 1 i 4? {
+=Listę identyfikatorów, nie tablicę#Obie mają K, więc liczba K/A zostaje.
+~Sumę wszystkich kartek#Nie dodajemy kartek.
+~Liczbę K#Nie zmieniamy kształtu.
+}
+
+::ENDO_FORM_7_08_PARA_07::Ile wynosi A w K w pierwszej tablicy pracowni 3? {
+=5/8#Mianownikiem są wszystkie K.
+~5/6#To K w A.
+~5/12#To para względem całości.
+}
+
+::ENDO_FORM_7_08_PARA_08::Czy ścisła większość K ma A i ścisła większość A nie jest K przy czterech K oraz sześciu A? {
+=Nie, brak całkowitego x między 2 a 3#Oba warunki naraz nie są spełnialne.
+~Tak, x wynosi 2#Dwa nie jest większością czterech.
+~Tak, x wynosi 3#Trzy poza K nie jest większością sześciu.
+}
+
+::ENDO_FORM_7_08_PARA_09::Ile A może być przed nową kartą w pracowni 4? {
+=Od 4 do 7#Cztery potwierdzone i trzy U.
+~Od 0 do 9#Potwierdzono już A i B.
+~Dokładnie 6#Sześć wymaga dodatkowego zapisu.
+}
+
+::ENDO_FORM_7_08_PARA_10::Co wynika z sześciu A oraz T3 jako B? {
+=K5 i K6 mają A warunkowo#Dwa pozostałe U muszą być A.
+~Obie K mają B#Brakuje wtedy dwóch A.
+~Nie można ustalić niczego#Warunki wystarczają w tej grze.
+}
+
+::ENDO_FORM_7_08_PARA_11::Co przy podwojeniu wszystkich pól P? {
+=Proporcje pozostają, liczby rosną dwa razy#Skaluje się licznik i mianownik.
+~Proporcje też rosną dwa razy#Wspólny mnożnik skraca się.
+~Liczby pozostają#Liczebności się zmieniają.
+}
+
+::ENDO_FORM_7_08_PARA_12::Czy tablica par ustala mechanizm przyczynowy? {
+=Nie#Opisuje tylko połączenia cech.
+~Tak zawsze#Brak danych o mechanizmie.
+~Tak przy równych sumach#Marginesy nie przesądzają nawet par.
+}
