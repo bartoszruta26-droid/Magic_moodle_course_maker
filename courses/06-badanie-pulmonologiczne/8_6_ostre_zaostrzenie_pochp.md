@@ -114,6 +114,38 @@ W modelu sześciu kart w pięciu ustalono datę sporządzenia, w trzech czas poc
 
 **[H5P — cztery pola opisu pogorszenia](h5p/08_06_cztery_pola_opisu_pogorszenia.h5p)**: klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela PZ1–6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze bez importu, testu odtwarzania i dostępności Moodle. Nie jest narzędziem kwalifikacji do leczenia ambulatoryjnego ani testem czynnościowym.
 
+## 9. Pracownia D — ciągłość opieki po zaostrzeniu
+
+W [NICE NG115, pkt 1.3.37–1.3.47](https://www.nice.org.uk/guidance/ng115/chapter/Recommendations) [2] monitorowanie powrotu do funkcjonowania odróżniono od planowania wypisu, w tym zapewnienia odpowiedniej informacji i uzgodnienia dalszej opieki. W [NICE QS174, standard jakości 4](https://www.nice.org.uk/guidance/qs174/chapter/Quality-statement-4-Structured-patient-handovers) [5] podkreślono potrzebę uporządkowanego przekazywania informacji podczas zmian miejsca opieki. W ćwiczeniu nie ustalamy kryteriów wypisu, programu rehabilitacji, wskazań do spirometrii ani parametrów tlenoterapii. Analizujemy wyłącznie dokumenty fikcyjne, w których decyzję o dalszym postępowaniu podejmuje właściwy zespół kliniczny. Nowy stan alarmowy ma pierwszeństwo przed realizacją planu organizacyjnego.
+
+### Stacja D1. Różnica pomiędzy planem i potwierdzonymi działaniami
+
+Fikcyjna karta ma trzy części: informacja przekazana osobie, kolejny kontakt z zespołem oraz uzgodniona możliwość wsparcia w domu. Część pierwszą oznaczono jako zrealizowaną, ale nie ma potwierdzenia, czy forma informacji była dostępna. Część druga zawiera propozycję terminu, nie potwierdzoną wizytę. Część trzecia ma adnotację „do ustalenia”. Uczestnik rozpoznaje trzy różne braki i sporządza krótką notatkę, która nie potwierdza gotowości do wypisu ani stanu zdrowia.
+
+| Pole | Co wiadomo w modelu | Czego nie należy domniemywać |
+|---|---|---|
+| Informacja | Materiał przekazano. | Nie wiadomo, czy został zrozumiany. |
+| Kontakt kontrolny | Termin zaproponowano. | Brak potwierdzenia realizacji. |
+| Wsparcie w domu | Zapisano potrzebę ustalenia. | Nie wiadomo, czy jest dostępne. |
+| Objawy | Dostępny opis wcześniejszego stanu. | Nie znamy obecnego stanu po zmianie. |
+
+Właściwe pytanie do odpowiedzialnego zespołu dotyczy brakującej informacji i potwierdzenia uzgodnionego sposobu kontaktu, a nie wyboru leków lub zmiany zaleceń. Przy zgłoszeniu nowych objawów należy przekazać je niezależnie od planowanego terminu.
+
+### Stacja D2. Odzyskiwanie funkcjonowania bez pozornego dowodu poprawy
+
+W syntetycznym rejestrze 12 dokumentów sześć zawiera potwierdzony organizacyjny następny krok, cztery status oczekujący, dwa nie zawierają statusu. 6/12 = 50% to odsetek kart z potwierdzonym krokiem, natomiast 10/12 = 83,3% to kompletność pola. Jeżeli w jednej karcie oczekującej pojawi się potwierdzenie, udział wyniesie 7/12 ≈ 58,3%, lecz kompletność pozostaje taka sama. Nie są to dane dotyczące rzeczywistych osób, odsetek wyleczonych, zmniejszenie duszności ani miara skuteczności opieki.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| PZ7 | Po wypisie nie potwierdzono zrozumienia informacji, a zapis nazwano pełnym instruktażem. | Oddzielić przekazanie od zrozumienia. |
+| PZ8 | Dwie wersje planu nie mają daty aktualizacji. | Przekazać niejasność właściwemu zespołowi, nie wybierać samodzielnie zaleceń. |
+| PZ9 | Potwierdzony termin uznano za ukończoną konsultację. | Rozróżnić oba statusy. |
+| PZ10 | Informację o funkcjonowaniu sprzed zaostrzenia nazwano stanem po wypisie. | Oznaczyć daty i zakres obserwacji. |
+| PZ11 | Odsetek kompletnych dokumentów opisano jako odsetek poprawy klinicznej. | Stosować adekwatną nazwę miernika i mianownik. |
+| PZ12 | Nową ciężką duszność uznano za problem do omówienia dopiero na planowej konsultacji. | Przy realnym alarmie natychmiastowa pomoc 112/999. |
+
+Przygotuj krótki neutralny komunikat o faktycznie zapisanych działaniach, brakach i potrzebie odpowiedniej konsultacji. Nie przeprowadzamy rzeczywistej oceny wydolności ani nie sprawdzamy skuteczności tlenoterapii. Istniejący H5P pozostaje powtórzeniem opisu pogorszenia, a karty rozwijają zagadnienie ciągłości opieki.
+
 ## Bibliografia
 
 1. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for Prevention, Diagnosis and Management of COPD. 2027 Report, version 1.1, 20.11.2026, chapter 4 [Internet]. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
@@ -121,5 +153,7 @@ W modelu sześciu kart w pięciu ustalono datę sporządzenia, w trzech czas poc
 3. Global Initiative for Chronic Obstructive Lung Disease. GOLD 2027 Pocket Guide, version 1.1, 20.11.2026 [Internet]. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf
 
 4. NICE. [Chronic obstructive pulmonary disease (acute exacerbation): antimicrobial prescribing](https://www.nice.org.uk/guidance/ng114/chapter/Recommendations), NG114, EN, dostęp 27.12.2026. Ponownie odczytano GOLD 2027 v1.1 i NG115; odsyłacze bez reprodukcji grafik.
+
+5. NICE. [Emergency and acute medical care in over 16s, QS174, Quality statement 4: Structured patient handovers](https://www.nice.org.uk/guidance/qs174/chapter/Quality-statement-4-Structured-patient-handovers), EN, dostęp 27.12.2026; ponownie sprawdzono NG115 [2]. Odsyłacze bez reprodukcji.
 
 Źródła sprawdzono 24.12.2026. **Status:** wymagana niezależna recenzja kliniczna, sprawdzenie lokalnych ścieżek ratunkowych oraz próbny import Moodle.
