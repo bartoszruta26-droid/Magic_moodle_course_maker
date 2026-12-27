@@ -31,10 +31,28 @@ flowchart TD
 
 Alternatywa tekstowa: po określeniu pytania porządkujemy źródła, sprawdzamy porównywalność, wymieniamy brakujące dane i przekazujemy do właściwego zespołu. Schemat nie jest algorytmem diagnostycznym.
 
+## 3. Prawdopodobieństwo wstępne a wartość predykcyjna
+
+W literaturze dotyczącej dokładności diagnostycznej czułość i swoistość odpowiadają na inne pytania niż dodatnia i ujemna wartość predykcyjna. [FDA – Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda) [4] podkreśla znaczenie właściwie zdefiniowanego standardu odniesienia i populacji, w której oceniono test. Wynik dodatni testu nie ma jednego stałego prawdopodobieństwa rozpoznania we wszystkich populacjach; zależy m.in. od częstości badanego stanu i parametrów testu w odpowiednim kontekście. [STARD 2015](https://equator-network.org/reporting-guidelines/stard/) [5] służy transparentnemu raportowaniu badań dokładności diagnostycznej, nie jest klinicznym algorytmem kwalifikacji.
+
+W ćwiczeniu posługujemy się całkowicie abstrakcyjnym testem T dotyczącym umownego stanu Q. Nie przypisujemy liczb do troponin, EKG, obrazowania ani konkretnych chorób. Uczestnik wskazuje właściwy mianownik oraz ograniczenia wyniku. Nie wyprowadza indywidualnego prawdopodobieństwa dla osoby z bólem w klatce piersiowej; przy nagłym ciężkim zagrożeniu właściwa pomoc ma pierwszeństwo.
+
+| Miara w modelu | Mianownik |
+|---|---|
+| Czułość | Wszystkie osoby modelowe ze stanem Q według standardu odniesienia |
+| Swoistość | Wszystkie osoby modelowe bez Q według standardu |
+| PPV | Wszystkie dodatnie wyniki T |
+| NPV | Wszystkie ujemne wyniki T |
+
+Parametry oszacowane w jednej grupie mogą nie odzwierciedlać działania testu w innej, np. z powodu różnic w spektrum badanych stanów, procedurze, doborze populacji i standardzie odniesienia. Dlatego nie wolno przenosić wartości modelowych na realne wyniki.
+
 ## Źródła
 
 1. European Society of Cardiology. [Initial assessment of patients with acute chest pain](https://dam-assets.escardio.org/download/97c16c6cb32311f094f36eaea97c5913), odniesienie do wytycznych ESC 2023, EN; ilustracja dostępna u wydawcy, bez reprodukcji.
 2. NICE. [QS68: Diagnosis of acute myocardial infarction](https://www.nice.org.uk/guidance/qs68/chapter/Quality-statement-1-Diagnosis-of-acute-myocardial-infarction), EN.
 3. National Library of Medicine. [How to Understand Your Lab Results](https://www.medlineplus.gov/lab-tests/how-to-understand-your-lab-results/), EN.
+
+4. FDA. [Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda), EN.
+5. EQUATOR Network. [STARD 2015](https://equator-network.org/reporting-guidelines/stard/), EN.
 
 Odczytano 27.12.2026. Recenzja specjalistyczna i Moodle otwarte.
