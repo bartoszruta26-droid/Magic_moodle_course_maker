@@ -103,11 +103,34 @@ Przygotuj trzyzdaniową notatkę: okres, czas danych i ograniczenie interpretacj
 
 [H5P — cztery pola odczytu CGM](h5p/09_05_cztery_pola_czasu_cgm.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i opis §§7–8. Content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności w Moodle. Źródła [2–3] odczytano ponownie 27.12.2026.
 
+## 9. Pracownia F — obciążenie codziennymi czynnościami a obciążenie leczeniem
+
+[ADA 2027, rozdział 13, zalecenia 13.1–13.2](https://diabetesjournals.org/care/article/50/Supplement_1/S311/173026/13-Older-Adults-Standards-of-Care-in-Diabetes-2027) [2] podkreśla całościową ocenę obszarów medycznych, psychologicznych, funkcjonalnych i społecznych u starszych osób z cukrzycą. [NICE NG56, zalecenia 1.6.3–1.6.5](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations) [5] rozróżnia wpływ chorób na codzienne życie i obciążenie związane z realizacją opieki. Są to zagadnienia konsultacji z właściwym zespołem medycznym, nie możliwość samodzielnej zmiany leczenia. Analiza fikcyjnego dokumentu nie służy wykrywaniu otępienia, kwalifikacji do leczenia ani ustalaniu docelowych wartości parametrów.
+
+Przygotuj trzy kartoniki: „co osoba chce robić”, „jakie trudności zgłasza” i „co należy przekazać zespołowi”. Rozdziel trudność funkcjonalną (np. dostęp do informacji) od złożoności zadań organizacyjnych (np. liczne terminy różnych konsultacji). Uwzględnij sposób, w jaki osoba chce otrzymywać informacje, oraz możliwość udziału wybranej przez nią osoby wspierającej. Nie zakładaj, że wiek uniemożliwia podejmowanie decyzji, a pomoc bliskiego nie oznacza automatycznie jego upoważnienia do uzyskania danych.
+
+| Karta | Modelowy opis | Kierunek dokumentacji |
+|---|---|---|
+| GE7 | Liczne wizyty wymagają organizacji transportu. | Zapisać barierę dostępu odrębnie od objawów choroby. |
+| GE8 | Osoba zgłasza trudność w czytaniu drobnego druku. | Uzgodnić format informacji, nie wyciągać wniosku o otępieniu. |
+| GE9 | W raporcie widnieje kilka list leków bez dat. | Oznaczyć źródła i rozbieżności; uzgodnienie przez właściwy zespół. |
+| GE10 | Osoba chce zachować samodzielność i prosi o wsparcie w jednym zadaniu. | Uwzględnić konkretny cel i zakres pomocy, bez przejmowania innych decyzji. |
+| GE11 | Opisano nagłą ciężką zmianę stanu, ale brakuje dawnego dokumentu. | W sytuacji faktycznego zagrożenia natychmiastowa pomoc, bez czekania na dokumentację. |
+| GE12 | Zgłoszenie kilku trudności uznano za wskazanie do odstawienia leków. | Przekazać informacje uprawnionemu zespołowi, nie samodzielnie zmieniać leczenia. |
+
+## 10. Pracownia G — sprawdzenie dostępności informacji
+
+[NICE NG56](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations) [5] wskazuje znaczenie celów, preferencji i wpływu leczenia na codzienność. Uczestnik konstruuje neutralne zaproszenie do rozmowy, w którym prosi o określenie priorytetu i dogodnego formatu przekazania informacji. Na drugim fikcyjnym formularzu zaznacza, czy informacja pochodzi od osoby, z dokumentu czy od bliskiego. W każdym przypadku zapisuje zakres potwierdzenia. Nie zbiera danych identyfikacyjnych, nie kontaktuje się z pacjentami i nie ocenia ich zdolności decyzyjnych.
+
+W modelu dziesięciu dokumentów sześć zawiera cel podany przez osobę, siedem opisuje barierę organizacyjną, a cztery zawierają oba elementy. 4/10 = 40% obejmuje oba pola; 6+7−4 = 9 dokumentów (90%) zawiera co najmniej jedno. Jedna karta nie zawiera żadnego. Liczby mówią o kompletności dokumentacji, nie o stanie zdrowia. Zadanie uznaje się za wykonane po poprawnym rozróżnieniu źródeł, rachunku i przygotowaniu neutralnego pytania do konsultacji. W przypadku alarmu pomoc jest ważniejsza od formularza. Zapisany H5P dotyczy metadanych CGM, nie zastępuje nowej pracowni.
+
 ## Bibliografia
 
 1. Endocrine Society. Hormones and Aging: An Endocrine Society Scientific Statement. J Clin Endocrinol Metab. 2023;108(8):1835. https://academic.oup.com/jcem/article/108/8/1835/7192004
 2. American Diabetes Association Professional Practice Committee. 13. Older Adults: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S311. https://diabetesjournals.org/care/article/50/Supplement_1/S311/173026/13-Older-Adults-Standards-of-Care-in-Diabetes-2027
 3. American Diabetes Association Professional Practice Committee. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S144. https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic
 4. National Institute for Health and Care Excellence. Thyroid disease: assessment and management. NG145 [Internet]. [dostęp 24.12.2026]. https://www.nice.org.uk/guidance/ng145/chapter/recommendations
+
+5. NICE. [Multimorbidity: clinical assessment and management](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations). NG56, EN, dostęp 27.12.2026. ADA 2027 rozdz. 13 odczytano ponownie 27.12.2026.
 
 **Bramka jakości:** materiał nie jest protokołem decyzji klinicznych. Wymaga niezależnego przeglądu endokrynologicznego i geriatrycznego oraz próbnego importu Moodle.
