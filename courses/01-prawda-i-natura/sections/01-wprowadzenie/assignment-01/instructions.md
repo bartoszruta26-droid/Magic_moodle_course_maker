@@ -7,11 +7,13 @@ Sekcja: 01-wprowadzenie
 Kurs: Prawda i Natura – Podstawy antropologii chrześcijańskiej
 -->
 
-# Zadanie 1: Esej – „Prawda w moim życiu"
+# Zadanie 1: Esej – „Prawda w moim życiu”
+
+> Projekt instrukcji do zatwierdzenia przez prowadzącego. Nie trzeba ujawniać prywatnych przeżyć, przekonań, historii rodzinnej, zdrowotnej ani innych danych osobowych. Równoważną formą pracy jest analiza przypadku całkowicie fikcyjnego. Oceniana jest jakość rozumowania, nie wyznanie wiary, rodzaj doświadczeń lub poziom osobistej otwartości.
 
 ## Cel zadania
 
-Celem tego zadania jest pogłębienie osobistej refleksji nad rolą prawdy w Twoim codziennym życiu oraz utrwalenie wiedzy zdobytej w pierwszej sekcji kursu.
+Celem tego zadania jest pogłębienie refleksji nad rolą prawdy w codziennym życiu, również na podstawie fikcyjnego zdarzenia oraz utrwalenie wiedzy zdobytej w pierwszej sekcji kursu.
 
 ## Temat eseju
 
@@ -29,14 +31,14 @@ Twój esej powinien zawierać:
 - Możesz odwołać się do definicji prawdy poznanej w tej sekcji
 
 ### 2. Rozwinięcie (ok. 400-600 słów)
-- **Osobiste doświadczenia**: Opisz konkretną sytuację z Twojego życia, w której stanąłeś/stanęłaś przed wyborem między prawdą a wygodnym kłamstwem
-- **Wyzwania**: Zidentyfikuj trudności, jakie napotykasz w byciu wiernym prawdzie (w rodzinie, pracy, relacjach społecznych)
+- **Sytuacja do analizy**: opisz bezpieczny, fikcyjny przypadek wyboru między prawdomównością i wygodnym kłamstwem; jeśli chcesz, możesz zamiast niego przedstawić własną sytuację bez danych prywatnych.
+- **Wyzwania**: wskaż trudności w zachowaniu prawdy w analizowanym przypadku (nie muszą dotyczyć Twoich doświadczeń).
 - **Odwołanie do źródeł**: Wykorzystaj co najmniej jeden fragment z nauczania Kościoła (np. *Veritatis Splendor*, Katechizm, Pismo Święte)
-- **Refleksja teologiczna**: Jak wiara pomaga Ci trwać w prawdzie?
+- **Refleksja teologiczna**: jak, według analizowanego źródła chrześcijańskiego, wiara i odpowiedzialność mogą wspierać prawdomówne działanie? Można przedstawić argumenty z perspektywy badacza, bez deklarowania własnych przekonań.
 
 ### 3. Zakończenie (ok. 100-150 słów)
 - Podsumowanie Twoich przemyśleń
-- Konkretne postanowienia na przyszłość
+- Konkretne możliwe sposoby odpowiedzialnego działania w podobnym przypadku
 - Myśl końcowa lub cytat
 
 ## Wymagania formalne
@@ -57,31 +59,31 @@ Esej będzie oceniany według następujących kryteriów:
 | Kryterium | Liczba punktów | Opis |
 |-----------|----------------|------|
 | **Zgodność z tematem** | 0-20 pkt | Czy esej odpowiada na postawione pytanie? |
-| **Głębia refleksji** | 0-30 pkt | Czy autor wykazuje się osobistym zaangażowaniem? |
+| **Głębia refleksji** | 0-30 pkt | Czy autor rozważa racje i skutki, uwzględnia niepewność oraz przedstawia uzasadniony wniosek? Bez oceniania osobistych przekonań. |
 | **Wykorzystanie źródeł** | 0-20 pkt | Czy są odwołania do nauczania Kościoła? |
 | **Struktura i logika** | 0-15 pkt | Czy praca ma logiczny układ (wstęp, rozwinięcie, zakończenie)? |
 | **Poprawność językowa** | 0-15 pkt | Ortografia, interpunkcja, styl |
 
 **Łączna liczba punktów: 100**  
-**Minimalna liczba punktów do zaliczenia: 60**
+**Minimalna liczba punktów do zaliczenia: 60 (pierwotny zapis, do zatwierdzenia)**
 
 ## Terminy
 
 - **Rozpoczęcie:** od razu po zapoznaniu się z materiałami sekcji
 - **Termin oddania:** 7 dni od rozpoczęcia sekcji (do godziny 23:59)
-- **Termin poprawkowy:** 14 dni od rozpoczęcia sekcji (maksymalnie 50% punktów)
+- **Termin poprawkowy:** 14 dni od rozpoczęcia sekcji (pierwotnie wpisano maksymalnie 50% punktów — patrz niespójność poniżej, nie traktować jej jako zatwierdzonej zasady).
 
 ## Sposób oddania pracy
 
 1. Przygotuj esej w edytorze tekstu (MS Word, LibreOffice Writer lub podobny)
 2. Zapisz plik w formacie **DOCX**, **PDF** lub **ODT**
-3. Nazwij plik zgodnie z konwencją: `nazwisko_imie_esej01.pdf` (np. `kowalski_jan_esej01.pdf`)
+3. Użyj konwencji nazwy pliku zatwierdzonej przez organizatora z zachowaniem prywatności. W pierwotnej instrukcji podano `nazwisko_imie_esej01.pdf`; do pilotażu proponujemy fikcyjny identyfikator lub przydzielony kod, np. `UCZEN01_esej01.pdf`. Nie udostępniaj plików publicznie.
 4. Prześlij plik przez system Moodle w tym zadaniu
 
 ## Ważne informacje
 
 - ✅ Praca musi być **Twoim oryginalnym dziełem**
-- ❌ **Plagiat** będzie skutkował niewyliczeniem zadania i zgłoszeniem do dziekana
+- Naruszenie rzetelności akademickiej podlega właściwym zatwierdzonym zasadom organizatora. Nie zakładamy istnienia dziekanatu ani konkretnej sankcji bez potwierdzenia.
 - ✅ Możesz cytować źródła, ale pamiętaj o **podaniu przypisów**
 - ✅ Dozwolone jest korzystanie z pomocy innych osób przy **konsultacji treści**, ale esej musisz napisać samodzielnie
 
@@ -93,6 +95,39 @@ Przed napisaniem eseju warto:
 2. Zapoznać się z fragmentem encykliki *Veritatis Splendor* (rozdział I)
 3. Zrobić krótki plan eseju przed rozpoczęciem pisania
 4. Zostawić czas na redakcję i korektę przed oddaniem
+
+
+## Warsztat planowania argumentu
+
+Wybierz fikcyjny przypadek. Najpierw przedstaw znane fakty i wyraźnie zaznacz brakujące dane. Następnie zapisz tezę, dwie racje oraz jedno istotne zastrzeżenie. Odwołanie do [Veritatis splendor, rozdział I](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html) lub [KKK 2465–2470](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.index.html) powinno wyjaśniać argument, a nie zastępować własne rozumowanie. Wystarczy parafraza z identyfikowalnym odsyłaczem; nie przypisuj autorowi sformułowań, które sam stworzyłeś. Źródła odczytano 27.12.2026.
+
+| Karta | Modelowy problem | Kierunek argumentu |
+|---|---|---|
+| EE1 | Fikcyjna gazeta podała liczbę bez mianownika. | Odróżnij fakt, twierdzenie i brakujące uzasadnienie. |
+| EE2 | Kolega chce opublikować prywatną historię osoby trzeciej. | Rozróżnij prawdziwość od uprawnienia do ujawnienia. |
+| EE3 | W opisie książki przypisano autorowi cudzą tezę. | Poproś o tekst źródłowy, datę, wersję i kontekst. |
+| EE4 | Ktoś wywiera presję na ujawnienie przekonań. | Chroń wolność i prywatność; oceniaj argumenty. |
+| EE5 | Po wykryciu błędu autor nie chce sprostować go odbiorcom. | Porównaj znaczenie rzetelnej korekty i skutków zaniechania. |
+| EE6 | Dwa uzasadnienia korzystają z różnych znaczeń tego samego słowa. | Zdefiniuj pojęcia i sprawdź, czy spór rzeczywiście dotyczy tej samej tezy. |
+
+Przykładowy plan bez ujawniania prywatnych danych: wstęp definiuje prawdomówność i prawdziwość twierdzenia, rozwinięcie przedstawia dwa możliwe działania bohatera karty i ich uzasadnienia, zakończenie wskazuje rozwiązanie wraz z ograniczeniem. Na przykład w EE2 prawdziwa informacja nie musi być właściwa do publicznego przekazania. Uczestnik uzasadnia swoją propozycję odpowiednim źródłem i opisuje, gdzie pozostaje niepewność. Nie kopiuje gotowego eseju.
+
+### Praktyczna kontrola przed oddaniem
+
+Jeśli system wymaga dodatkowego zatwierdzenia, samo zapisanie pliku nie oznacza oddania. [MoodleDocs: Using Assignment 5.3](https://docs.moodle.org/503/en/Using_Assignment) wyjaśnia różnice między formami przekazywania prac i statusem zgłoszenia. Sprawdź instrukcję organizatora i status w swoim widoku. W przypadku błędu poproś o pomoc, nie ujawniając cudzych danych ani haseł. Nie testowano jeszcze konfiguracji tego zadania.
+
+[H5P — teza, źródło, granice i oddanie](h5p/przygotowanie_eseju.h5p): nieoceniane autorskie ćwiczenie, klikana infografika, cztery etapy i trzy pytania z objaśnieniami. GIF: cztery klatki/3,2 s bez zapętlenia. Autor: opracowanie kursowe z pomocą ChatGPT, 27.12.2026; bez cudzych zdjęć i muzyki; odrębna licencja publiczna nieustalona. Alternatywa tekstowa: tabela EE1–6 oraz kontrola poniżej. Pakiet content-only, zależności w manifeście; działanie i dostępność na platformie do weryfikacji.
+
+## Uzgodnienia dla prowadzącego (przed publikacją)
+
+| Pole | Rozbieżność lub status | Wymagane uzgodnienie |
+|---|---|---|
+| Objętość | Instrukcja 500–800 słów; sugerowane części sumują się od 600 do 850. Program dodatkowo zawiera esej 1500 słów. | Ustalić, czy chodzi o dwa odrębne zadania i jaki zakres przyjąć. Nie zmieniono liczb. |
+| Poprawa | Próg zaliczenia 60/100, zapis limitu poprawy 50/100. | Przy dosłownym zastosowaniu limit uniemożliwia uzyskanie progu; wymaga wyjaśnienia, nie automatycznej zmiany. |
+| Konfiguracja | Sprawdzony plik assignment.yaml jest pusty. | Uzupełnić po zatwierdzeniu zasad, zweryfikować status oddania i naliczenie oceny w kopii pilotażowej. |
+| Prywatność | Pierwotny wymóg opisu własnego życia. | Fikcyjna sytuacja równoważna; nie oceniać osobistego wyznania. |
+
+Wagi kryteriów 20+30+20+15+15=100 punktów pozostały niezmienione. Rachunki mają charakter audytowy; nie konfigurujemy zadania, nie przyznajemy ocen ani nie potwierdzamy uruchomienia kursu. Prowadzący powinien także wyjaśnić zasady korekty pracy i dostępności: zgodność treści, nie wymaganie jednego formatu dla wszystkich przy potrzebie równoważnego dostępu. Właściwe zasady muszą zostać podane przed rozpoczęciem zadania.
 
 ---
 
