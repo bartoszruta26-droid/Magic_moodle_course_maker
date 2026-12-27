@@ -1,0 +1,71 @@
+::NATU_FORM_91_01_01_pole::Która para w planszy jest kontrolą pola wyniku? {
+~Z–Y#To kontrola znacznika.
+~P–T#To dodatnie odniesienie.
+=X–W#Porównanie W przy klasach X.
+}
+
+::NATU_FORM_91_01_02_znacznik::Która para jest kontrolą znacznika? {
+~X–W#To kontrola pola wyniku.
+=Z–Y#Z nie wchodzi do zadanej reguły Y.
+~X–Y#To główna para do opisu.
+}
+
+::NATU_FORM_91_01_03_kontrast::Gdy średnia Y w klasie 1 wynosi 6 a w klasie 0 wynosi 2, jaki jest kontrast? {
+~8#To suma, nie różnica.
+=4#Odejmujemy 2 od 6.
+~Minus 4#Odwrócono kolejność.
+}
+
+::NATU_FORM_91_01_04_wspolna::Czy brak bezpośredniej relacji X do W gwarantuje brak różnicy W między klasami X? {
+=Nie#Wspólna seria może obu polom towarzyszyć.
+~Tak#Brak bezpośredniej relacji to nie niezależność.
+~Tylko gdy W jest dodatnie#Znak wartości nie rozstrzyga.
+}
+
+::NATU_FORM_91_01_05_l::W L kontrola X–W wynosi 1 a Z–Y wynosi 0. Co można stwierdzić? {
+~Obie muszą wynosić 1#To inne pary.
+~Zerowa kontrola dowodzi poprawności#Nie identyfikuje modelu.
+=Porównują różne klasy#Nie muszą dawać tej samej różnicy.
+}
+
+::NATU_FORM_91_01_06_m::Dwa modele F i G dają te same cztery wiersze. Czy dwie zerowe kontrole wybierają F? {
+=Nie#Oba modele są zgodne z odczytem.
+~Tak#Zera nie rozróżniają modeli.
+~G musi być prawdziwy#Nie ma takiego dowodu.
+}
+
+::NATU_FORM_91_01_07_dodatni::T jest jawnie dwukrotnością P. Jaką funkcję ma ta para? {
+~Kontrola ujemna wyniku#Relacja nie jest wykluczona.
+=Osobne odniesienie dodatnie#Reguła przewiduje różnicę.
+~Główna para X–Y#To inne symbole.
+}
+
+::NATU_FORM_91_01_08_korekta::W planszy N różnica główna wynosi 6 a kontrolna 2. Czy odejmowanie dowodzi składnika 4X? {
+~Tak#Iloraz lub różnica nie identyfikują składników.
+~Tylko gdy kontrola Z jest zerowa#N-F i N-G mają tę samą zerową kontrolę.
+=Nie#N-F nie zawiera X mimo takich samych kontrastów.
+}
+
+::NATU_FORM_91_01_09_brak::W Q brak odczytów W w całej klasie X równej 1. Co z kontrastem? {
+~Wynosi zero#Brak nie jest zerem.
+~Wynosi minus 4#Taki rachunek wymagałby dopisania zer.
+=Nieokreślony#Brakuje jednej średniej.
+}
+
+::NATU_FORM_91_01_10_hipoteza::Dwie kompletacje brakującego W mają wartości 4 i 6. Co pokazują? {
+=Różne możliwe kontrasty#Żadna kompletacja nie jest odczytem Q.
+~Wszystkie W były równe 4#To tylko jeden wariant.
+~Wszystkie W były równe 6#To inny wariant.
+}
+
+::NATU_FORM_91_01_11_q::W Q' odczyt T przy P równym 1 to 0 zamiast 2. Co wiemy? {
+~Wszystkie pola są poprawne#Dodatnie odniesienie nie pasuje.
+=Niezgodność z jawną regułą dodatnią#Nie znamy jej mechanizmu.
+~Wszystkie pola są błędne#Tak szeroki wniosek nie wynika.
+}
+
+::NATU_FORM_91_01_12_granica::Czy kontrolny kontrast sam ujawnia wielkość pełnego błędu głównego? {
+=Nie#Potrzeba dodatkowych założeń o obu regułach.
+~Tak#Nie można przenosić wielkości mechanicznie.
+~Zawsze wynosi połowę głównego#Nie podano takiej relacji.
+}

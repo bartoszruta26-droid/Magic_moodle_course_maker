@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" role="img" aria-labelledby="tit desc">
+<title id="tit">Dwie kontrole ujemne i granice wnioskowania</title><desc id="desc">Plansza A ma główny kontrast X Y równy 4. Plansza B kontrola pola X W ma różnicę 1. Plansza C kontrola znacznika Z Y ma różnicę 0. Plansza D ma bezpośrednio zadaną regułę T=2P; jej zgodność nie wybiera głównego modelu.</desc>
+<rect width="900" height="490" fill="#f3f6fa"/>
+<text x="35" y="39" font-size="24" font-weight="bold" font-family="sans-serif" fill="#173047">Różnica odczytów nie identyfikuje reguły</text>
+<g fill="#173047" font-family="sans-serif" font-size="17">
+<rect x="30" y="62" width="410" height="175" rx="14" fill="#dbeafe" stroke="#173047"/>
+<text x="50" y="92" font-weight="bold">A · Główna para X–Y</text>
+<text x="52" y="129">X0</text><rect x="102" y="111" width="64" height="25" fill="#fff" stroke="#173047"/><text x="175" y="130">2</text>
+<text x="52" y="166">X1</text><rect x="102" y="148" width="192" height="25" fill="#93c5fd" stroke="#173047"/><text x="304" y="166">6</text>
+<text x="52" y="209">D = 4, opis tabeli</text>
+<rect x="460" y="62" width="410" height="175" rx="14" fill="#fef3c7" stroke="#173047"/>
+<text x="480" y="92" font-weight="bold">B · Kontrola pola X–W</text>
+<text x="482" y="129">X0</text><rect x="532" y="111" width="112" height="25" fill="#fff" stroke="#173047"/><text x="654" y="130">4</text>
+<text x="482" y="166">X1</text><rect x="532" y="148" width="140" height="25" fill="#fde68a" stroke="#173047"/><text x="682" y="166">5</text>
+<text x="482" y="209">D = 1, nie korekta automatyczna</text>
+<rect x="30" y="250" width="410" height="175" rx="14" fill="#dcfce7" stroke="#173047"/>
+<text x="50" y="280" font-weight="bold">C · Kontrola znacznika Z–Y</text>
+<text x="52" y="317">Z0</text><rect x="102" y="299" width="112" height="25" fill="#fff" stroke="#173047"/><text x="224" y="318">4</text>
+<text x="52" y="354">Z1</text><rect x="102" y="336" width="112" height="25" fill="#a7f3d0" stroke="#173047"/><text x="224" y="354">4</text>
+<text x="52" y="398">D = 0, brak gwarancji</text>
+<rect x="460" y="250" width="410" height="175" rx="14" fill="#e2e8f0" stroke="#173047"/>
+<text x="480" y="280" font-weight="bold">D · Osobne odniesienie P–T</text>
+<text x="482" y="318">P0 → T0</text><text x="482" y="354">P1 → T2</text>
+<text x="482" y="398">R: T = 2P, nie dowód innych relacji</text>
+</g>
+<text x="35" y="460" font-size="16" font-family="sans-serif" fill="#173047">Własna fikcyjna plansza. Wartości są symbolami, nie danymi medycznymi.</text>
+</svg>
