@@ -48,3 +48,30 @@ Przyznaj po jednym punkcie za każde zaobserwowane zachowanie. Zapisz przykład 
 Proponowany próg dydaktyczny wynosi 8/10. Kontynuowanie czynności mimo odmowy albo opóźnienie pomocy przy duszności wymaga powtórzenia stacji niezależnie od sumy. Arkusz służy ćwiczeniu, nie jest walidowaną skalą kliniczną.
 
 W pozostałym czasie popraw wpis „Alergia na krem. Poza tym skóra prawidłowa, bez bolesności”. Zamień rozpoznanie na obserwację, ogranicz opis do dłoni i nazwij niewykonaną czynność. Następnie zamieńcie role i powtórzcie fragment, który sprawił największą trudność. Obserwator porównuje pierwszą i drugą próbę, wskazując jedną konkretną poprawę.
+
+## Stacja C OSCE. Co zmieniło się od ostatniej obserwacji?
+
+Dodatkowe 12 minut poza podstawowymi 35 minutami. Przeznacz 2 minuty na instrukcję, 5 na rozmowę, 2 na zapis i 3 na omówienie. Przygotuj papierowy obrys przedramienia i ołówek. Pracuj wyłącznie na fikcyjnej karcie. Nie proś uczestników o zdjęcia ani o odsłanianie skóry.
+
+**Polecenie dla zdającego.** Rozmówca mówi „Zauważyłem ciemną plamkę. Nic nie boli. Czy wystarczy obserwować ją w domu?”. Ustal powód wizyty, uzgodnij zakres symulowanego badania i przekaż plan. W rozmowie unikaj przedwczesnego rozpoznania.
+
+**Karta rozmówcy.** Po pytaniu o początek podaj, że plamkę na lewym przedramieniu zauważyłeś około dwóch miesięcy temu. Nie wiesz, kiedy powstała. Od dwóch tygodni wydaje się większa i ciemniejsza. Brak zdjęć porównawczych oraz wcześniejszego pomiaru. Nie ma obecnie duszności, gorączki ani rozległej bolesnej wysypki. Zgadzasz się na oglądanie wskazanej okolicy na schemacie. Nie zgadzasz się na fotografowanie. Pod koniec zapytaj „Czy skoro nie ma zdjęcia, muszę poczekać do następnej zmiany koloru?”.
+
+**Karta obserwatora.** Po uzyskaniu zgody pokaż na papierze owal 8 × 6 mm złożony z dwóch odcieni brązu. Skala 1 do 1. Nie udostępniaj wyniku palpacji ani dermoskopii.
+
+| Kryterium | Pełne wykonanie |
+|---|---|
+| Kontakt | Wyjaśnia rolę, pyta o cel wizyty i aktualne objawy alarmowe |
+| Chronologia | Rozdziela pierwsze zauważenie, nieznany czas powstania i niedawną zmianę według relacji |
+| Zgoda | Uzgadnia oglądanie przedramienia, respektuje brak zgody na zdjęcie |
+| Opis | Zapisuje stronę, dwa wymiary, barwę i ograniczony zakres oglądania |
+| Rozumowanie | Nie potwierdza wzrostu bez poprzedniego pomiaru. Nie wyklucza istotnej zmiany z powodu braku bólu |
+| Plan | Zaleca sprawną ocenę dermatologiczną bez czekania na kolejny objaw i prosi o powtórzenie planu |
+
+Przyznaj 0 punktów za pominięcie, 1 za częściowe i 2 za pełne wykonanie wiersza. Próg ćwiczeniowy 10/12. Fotografowanie mimo odmowy lub zalecenie odroczenia konsultacji do pojawienia się bólu wymaga powtórzenia stacji. Oceniaj ją osobno od A i B.
+
+**Wzór zapisu.** „Według relacji ognisko zauważone około dwóch miesięcy temu, od dwóch tygodni wydaje się większe i ciemniejsze. Na modelu lewego przedramienia owal 8 × 6 mm, dwa odcienie brązu. Brak wcześniejszego pomiaru. Poza wskazaną okolicą skóry nie oceniano. Zdjęcia nie wykonano zgodnie z decyzją rozmówcy. Zgłoszoną ewolucję przekazano prowadzącemu w celu ustalenia szybkiej oceny dermatologicznej”.
+
+**Odpowiedź rozmówcy.** „Nie trzeba czekać na dalszą zmianę koloru. Sama informacja, że wygląd się zmienia, jest ważna. Zdjęcie nie jest warunkiem konsultacji. Ustalmy, jak uzyska pan ocenę lekarza”.
+
+**Omówienie.** Co w opisie wynika z dzisiejszego pomiaru, a co z pamięci? Czy odmowa zdjęcia oznacza odmowę oglądania? Jak zmieniłby się plan przy nagłej duszności i obrzęku języka? W ostatnim wariancie przerwij stację i symuluj natychmiastowe wezwanie pomocy oraz postępowanie w podejrzeniu anafilaksji. [Filmy i źródła](media.md).

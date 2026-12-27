@@ -60,4 +60,28 @@
       <text>Kończę dokumentację zdjęciową.</text>
     </answer>
   </question>
+  <question type="multichoice">
+    <name><text>1.1 C1 — Co oznacza data pierwszego zauważenia plamki?</text></name>
+    <questiontext format="html"><text>Co oznacza data pierwszego zauważenia plamki?</text></questiontext>
+    <generalfeedback format="html"><text>Rozdziel obserwację od początku biologicznego.</text></generalfeedback>
+    <single>true</single><shuffleanswers>true</shuffleanswers><defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html"><text>Moment zauważenia. Czas powstania może być wcześniejszy.</text></answer>
+    <answer fraction="0" format="html"><text>Dokładną datę powstania.</text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>1.1 C2 — Jak udokumentować zgodę tylko na oglądanie przedramienia?</text></name>
+    <questiontext format="html"><text>Jak udokumentować zgodę tylko na oglądanie przedramienia?</text></questiontext>
+    <generalfeedback format="html"><text>Zgoda na oglądanie nie obejmuje automatycznie fotografii.</text></generalfeedback>
+    <single>true</single><shuffleanswers>true</shuffleanswers><defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html"><text>Opisać obejrzaną okolicę i odnotować brak zgody na zdjęcie.</text></answer>
+    <answer fraction="0" format="html"><text>Zrobić zdjęcie bez twarzy.</text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>1.1 C3 — Zmiana według relacji ciemnieje i rośnie, ale nie boli. Co zalecić?</text></name>
+    <questiontext format="html"><text>Zmiana według relacji ciemnieje i rośnie, ale nie boli. Co zalecić?</text></questiontext>
+    <generalfeedback format="html"><text>Zgłaszana ewolucja wymaga oceny także bez bólu.</text></generalfeedback>
+    <single>true</single><shuffleanswers>true</shuffleanswers><defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html"><text>Sprawną ocenę dermatologiczną bez czekania na ból.</text></answer>
+    <answer fraction="0" format="html"><text>Obserwację do wystąpienia bólu.</text></answer>
+  </question>
 </quiz>
