@@ -1,0 +1,71 @@
+::NATU_FORM_103_01_ROZRZUT_01::Cztery etykiety 12,12,12,12 przy O 10 mają rozstęp {
+=Zero#Największa minus najmniejsza
+~Dwa#To różnica od O
+~Dwanaście#To średnia
+}
+
+::NATU_FORM_103_01_ROZRZUT_02::Lista 8,12,8,12 przy O 10 ma średnią {
+=Dziesięć#Suma przez cztery
+~Osiem#To minimum
+~Dwanaście#To maksimum
+}
+
+::NATU_FORM_103_01_ROZRZUT_03::Średnia równa odniesieniu oznacza {
+=Zerową różnicę średniej od O#Tylko relację średniej z O
+~Identyczne wpisy#Wpisy mogą się różnić
+~Zerowy rozstęp zawsze#Rozstęp może być dodatni
+}
+
+::NATU_FORM_103_01_ROZRZUT_04::Dopisanie zer do etykiety zmienia {
+=Wygląd zapisu#To przeformatowanie
+~Źródłową liczbę informacji#Nie zyskujemy danych
+~Oryginalną listę#Lista pozostaje ta sama
+}
+
+::NATU_FORM_103_01_ROZRZUT_05::Dwie różne listy po zaokrągleniu mogą być {
+=Identyczne#Reguła może utracić szczegóły
+~Zawsze różne#Nie jest to konieczne
+~Zawsze niemożliwe#Kontrprzykład H1 i H2
+}
+
+::NATU_FORM_103_01_ROZRZUT_06::Czy średnia i rozstęp odzyskują pełną listę {
+=Nie zawsze#W1 i W2 mają te same skróty
+~Zawsze#Przykład przeczy
+~Tylko gdy O jest dodatnie#O nie rozstrzyga
+}
+
+::NATU_FORM_103_01_ROZRZUT_07::Dodano trzy do każdej liczby. Co zachowano {
+=Rozstęp#Różnice skrajnych są takie same
+~Średnią#Średnia rośnie
+~Różnicę od niezmiennego O#Różnica rośnie
+}
+
+::NATU_FORM_103_01_ROZRZUT_08::Zmieniono tylko O. Co pozostaje niezmienne {
+=Średnia i rozstęp listy#Lista jest niezmieniona
+~Różnica średniej od O zawsze#O jest inne
+~Oryginalne O#O zmieniono
+}
+
+::NATU_FORM_103_01_ROZRZUT_09::Lista 4,6,8 i brakujący wpis 4 do 8 ma rozstęp {
+=Cztery#Jawne skrajne pozostają
+~Osiem#To maksimum
+~Wartość brakującego#To odrębne pole
+}
+
+::NATU_FORM_103_01_ROZRZUT_10::Średnia czterech wartości 4,6,8 i x wynosi 6,5. Jakie x {
+=Osiem#26 minus 18
+~Siedem#Dałoby 6,25
+~Sześć#Dałoby 6
+}
+
+::NATU_FORM_103_01_ROZRZUT_11::Czy rozstęp z czterech etykiet jest pełną niepewnością pomiaru {
+=Nie#To tylko skrót listy
+~Tak zawsze#Nie opisuje pełnego kontekstu
+~Tak przy zerowym rozstępie#Zero nie usuwa innych ograniczeń
+}
+
+::NATU_FORM_103_01_ROZRZUT_12::Czego dowodzą obliczenia warsztatu {
+=Własności fikcyjnych list#Nie prowadzimy rzeczywistej oceny
+~Zdatności aparatury#Brak rzeczywistych urządzeń
+~Wyniku klinicznego#Brak rzeczywistych danych
+}
