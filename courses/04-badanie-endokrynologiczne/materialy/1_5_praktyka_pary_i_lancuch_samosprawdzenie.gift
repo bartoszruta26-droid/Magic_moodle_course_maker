@@ -1,0 +1,71 @@
+::ENDO_FORM_1_5_PARY_LANCUCH_01::Co wynika bezpośrednio z dokładnej równości liczby A i B? {
+=Ta sama liczba#Równość dotyczy jednej cechy.
+~Ten sam przedmiot#Identyfikatory mogą być różne.
+~Ten sam napis koloru#Napis jest inną cechą.
+}
+
+::ENDO_FORM_1_5_PARY_LANCUCH_02::A ma 1, B ma 3, C ma 5. Która para nie spełnia S? {
+=AC#Różnica skrajna to cztery.
+~AB#Różnica to dwa.
+~BC#Różnica to dwa.
+}
+
+::ENDO_FORM_1_5_PARY_LANCUCH_03::Czy S z zadania jest symetryczna? {
+=Tak, bezwzględna różnica nie zależy od kolejności#Zamiana nie zmienia różnicy.
+~Nie, każdy kierunek ma inną wartość#Różnica bezwzględna jest symetryczna.
+~Tylko gdy liczby są takie same#Równość nie jest warunkiem symetrii.
+}
+
+::ENDO_FORM_1_5_PARY_LANCUCH_04::Co pokazuje kontrprzykład A–B–C? {
+=S nie musi być przechodnia#Dwa powiązania nie gwarantują trzeciego.
+~S nie jest symetryczna#Symetria pozostaje.
+~Wszystkie liczby są identyczne#Liczby są różne.
+}
+
+::ENDO_FORM_1_5_PARY_LANCUCH_05::Zestaw liczb 0, 2, 4, 6. Czy wszystkie karty są połączone przez S? {
+=Tak, ciągiem sąsiednich par#Połączenie nie wymaga bezpośredniej pary skrajnej.
+~Nie, bo skrajne nie są bliskie#Brak bezpośredniej pary nie wyklucza łańcucha.
+~Tylko gdy wszystkie pary są bliskie#To mocniejszy warunek.
+}
+
+::ENDO_FORM_1_5_PARY_LANCUCH_06::Co opisuje grupa pełnej zgodności? {
+=Każda para bezpośrednio spełnia S#Każda para musi spełniać warunek.
+~Wystarczy droga przez inne elementy#To inny opis, połączenie łańcuchowe.
+~Wszystkie identyfikatory są tym samym obiektem#Relacja nie ustanawia tożsamości.
+}
+
+::ENDO_FORM_1_5_PARY_LANCUCH_07::Gdy B ma brak liczby, co wiadomo o AB? {
+=Brak danych do sprawdzenia#Nieustalone to osobny stan wiedzy.
+~B ma zero#Puste pole nie oznacza zera.
+~AB zawsze fałsz#Brak informacji nie dowodzi fałszu.
+}
+
+::ENDO_FORM_1_5_PARY_LANCUCH_08::Czy dwa maximalne zbiory pełnej zgodności mogą się przecinać? {
+=Tak, na przykład AB i BC#B może należeć do obu.
+~Nie, są zawsze klasami E#S nie musi być równoważnością.
+~Tylko gdy mają wszystkie te same karty#Zbiory mogą się częściowo pokrywać.
+}
+
+::ENDO_FORM_1_5_PARY_LANCUCH_09::Raport alfa i beta podają różne grupy. Co najpierw sprawdzić? {
+=Znaczenie relacji grupowania#Jedna tabela może odpowiadać na różne pytania.
+~Który autor jest lepszy#Nie oceniamy osób.
+~Czy zmienić wszystkie źródłowe liczby#Nie zmieniamy danych bez podstawy.
+}
+
+::ENDO_FORM_1_5_PARY_LANCUCH_10::Dodano warunek identycznego napisu. Co zmieniono? {
+=Definicję relacji#R wymaga dodatkowej cechy.
+~Wartości liczb źródłowych#Liczby pozostały.
+~Fikcyjne identyfikatory kart#Identyfikatory są te same.
+}
+
+::ENDO_FORM_1_5_PARY_LANCUCH_11::Czy przechodniość R w czterech kartach dowodzi jej wszędzie? {
+=Nie, potrzebny jest ogólny argument#Możliwy jest inny kontrprzykład.
+~Tak, cztery karty wystarczają zawsze#Mały zbiór nie daje dowodu ogólnego.
+~Tak, ponieważ kolor jest identycznością#Drugi warunek nie uzdrawia S.
+}
+
+::ENDO_FORM_1_5_PARY_LANCUCH_12::Co pozwala ocenić pełną zgodność tej konkretnej relacji liczbowej? {
+=Sprawdzenie skrajnej różnicy#Skrajna różnica ogranicza pozostałe pary w tym modelu.
+~Tylko liczba kart#Nie znamy odległości z liczebności.
+~Tylko liczba połączonych grup#Połączenie nie daje pełnej zgodności.
+}
