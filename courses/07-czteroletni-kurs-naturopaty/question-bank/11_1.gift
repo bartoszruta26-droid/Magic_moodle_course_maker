@@ -1,0 +1,71 @@
+::NATU_11_01_01_mean::Dla n3 i p połowa jaka jest oczekiwana liczba X? {
+=1,5#Oczekiwanie to średnia rozkładu.
+~1#To jedna możliwa realizacja.
+~2#To druga możliwa realizacja.
+}
+
+::NATU_11_01_02_extreme::Dla n2 i p połowa jaka jest szansa samych X? {
+=1/4#Dwa niezależne wyniki X.
+~1/2#To prawdopodobieństwo pojedynczego X.
+~0#Skrajny wynik jest możliwy.
+}
+
+::NATU_11_01_03_variance::Co dzieje się z wariancją udziału przy dwukrotnym n i stałym p? {
+=Maleje o połowę#Wariancja jest odwrotnie proporcjonalna do n.
+~Pozostaje zawsze stała#Stałe jest oczekiwanie.
+~Maleje czterokrotnie#To nie wynika z wzoru.
+}
+
+::NATU_11_01_04_realized::Czy oczekiwany udział jest gwarantowaną proporcją jednej planszy? {
+=Nie#Realizacje mogą odbiegać od oczekiwania.
+~Tak#Oczekiwanie nie determinuje realizacji.
+~Tylko w małej planszy#Mała plansza może różnić się bardziej.
+}
+
+::NATU_11_01_05_next::Pierwsza plansza XX staje się jedynym źródłem następnej. Jaki p? {
+=1#Źródło ma wyłącznie X.
+~1/2#To wcześniejszy parametr źródłowy.
+~0#XX nie zawiera O.
+}
+
+::NATU_11_01_06_missing::Jeśli p wynosi zero i model nie dopuszcza nowych znaków, czy większe n daje X? {
+=Nie#Wszystkie pozycje mają p zero.
+~Tak#Sama liczba miejsc nie zmienia p.
+~Czasem#Przy p zero wynik X niemożliwy.
+}
+
+::NATU_11_01_07_rule::Wynik K3 z n4 przy q połowa albo trzy czwarte co rozstrzyga? {
+=Oba modele są możliwe#Prawdopodobieństwa są dodatnie.
+~Tylko model trzy czwarte#Równość oczekiwania nie dowodzi modelu.
+~Tylko połowa#Drugi model także dopuszcza ten wynik.
+}
+
+::NATU_11_01_08_dependence::Cztery kopie jednego losowego X lub O mają jaką wariancję udziału przy p połowa? {
+=1/4#Udział wynosi zero albo jeden.
+~1/16#To niezależne cztery miejsca.
+~0#Istnieją dwa możliwe udziały.
+}
+
+::NATU_11_01_09_identity::Dwie identyczne kopie jednej planszy to ile niezależnych realizacji? {
+=Jedna plansza#Kopia nie jest nową realizacją.
+~Dwie#Dokumenty są dwa, ale źródło jedno.
+~Zero#Istnieje źródłowa plansza.
+}
+
+::NATU_11_01_10_aggregate::A ma 2/2 X, B 1/4 X. Jaki wspólny udział? {
+=1/2#Trzy X na sześć miejsc.
+~5/8#To nieważona średnia udziałów.
+~3/4#Nie uwzględnia rzeczywistych liczności.
+}
+
+::NATU_11_01_11_unknown::Z czterech znanych X i jednego O oraz jednego nieznanego jaka granica udziału? {
+=4/6 do 5/6#Nieznany znak może być X albo O.
+~4/5 zawsze#To udział tylko wśród znanych.
+~4/6 zawsze#Zakłada bez dowodu O.
+}
+
+::NATU_11_01_12_scope::Czy papierowy dryf określa rzeczywiste zdarzenia medyczne? {
+=Nie#To skończony model symboli z jawnymi założeniami.
+~Tak#Nie ma danych medycznych.
+~Tylko przy dużej planszy#Rozmiar nie zmienia zakresu modelu.
+}
