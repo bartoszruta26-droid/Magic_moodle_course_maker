@@ -715,6 +715,23 @@ Wstępna ocena kończy się nie tylko wpisem, ale również skutecznym przekazan
 
 Przekazanie powinno zawierać potwierdzenie przyjęcia informacji, uzgodnienie dalszych działań i zapis czasu. Nie należy zakładać, że wysłanie dokumentacji elektronicznej oznacza, że odbiorca zapoznał się z nią.
 
+### 18.1. Pracownia dokumentacyjna — rozbieżność relacji i chronologia
+
+[WHO: SBAR handover tool, operational resources, pkt 25](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/operational-standards-and-resources.pdf#page=99) podkreśla potrzebę przekazania istotnych informacji wraz z chronologią i potwierdzenia ich przez odbiorcę. [AHA/ASA 2026](https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke) poświęca uwagę organizacji opieki w ostrym udarze, a [NICE NG128](https://www.nice.org.uk/guidance/ng128/chapter/Recommendations) dotyczy rozpoznawania i wstępnego postępowania w podejrzeniu udaru. Zadanie obejmuje wyłącznie fikcyjne karty dokumentacyjne. Nie wykonujemy badań neurologicznych ani interwencji, nie ustalamy kwalifikacji do leczenia i nie wyznaczamy czasu transportu.
+
+Cztery odrębne pola: ostatni wiarygodnie znany stan osoby bez aktualnych objawów, moment zauważenia nowej zmiany, źródło informacji z zaznaczeniem niepewności oraz potwierdzenie przekazania właściwemu odbiorcy. Fikcyjna karta: ostatni znany stan o 07:00, objawy zauważono o 08:15, dokładnego czasu początku nie ustalono. Różnica wynosi 75 minut między dwiema informacjami, nie 75 minut trwania objawów. W realnej sytuacji nagłego zaburzenia mowy lub innego alarmującego objawu należy niezwłocznie wezwać odpowiednią pomoc (112/999), nie czekać na uzupełnienie karty.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| WO1 | Ostatni znany stan utożsamiono z początkiem objawów. | Rozdziel oba pojęcia. |
+| WO2 | Moment zauważenia zapisano jako dokładny początek. | Zachowaj niepewność czasu początku. |
+| WO3 | Dwie rozbieżne relacje uśredniono. | Zapisz każdą relację i jej źródło. |
+| WO4 | Ograniczony zapis wcześniejszego stanu uznano za pełną ocenę. | Oznacz brakujące dane. |
+| WO5 | Wysłano informację; odbioru nie potwierdzono. | Rozdziel wysłanie i potwierdzenie. |
+| WO6 | Uzupełnianie karty opóźnia właściwą pomoc. | Bezpieczeństwo i niezwłoczna pomoc mają pierwszeństwo. |
+
+**[H5P — cztery pola chronologii nagłych objawów](h5p/11_01_cztery_pola_chronologii_objawow.h5p)**: klikana infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabela WO1–6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze bez próby importu, dostępności i odtwarzania Moodle. Odsyłacze sprawdzono 27.12.2026. Ocena nie nadaje uprawnień klinicznych.
+
 ## 19. Praktyczne przykłady kliniczne
 
 ### Przypadek 1. Nagły niedowład i zaburzenia mowy
