@@ -1,0 +1,71 @@
+::NATU_FORM_5_01_ODCZYT_01::Co określa grupowanie w modelu? {
+=Początek i długość jednostki#Granice wynikają z reguły odczytu.
+~Wyłącznie lista nazw#Nazwy są dalszą warstwą.
+~Kolor kartki#Kolor nie jest regułą.
+}
+
+::NATU_FORM_5_01_ODCZYT_02::Co oznacza pełna jednostka bez przypisania? {
+=Znane trzy cyfry bez nazwy w słowniku#Pełna trójka nie ma wpisu w D1.
+~Niepełny blok#Niepełny blok ma mniej cyfr.
+~Nieistniejąca taśma#Zapis istnieje.
+}
+
+::NATU_FORM_5_01_ODCZYT_03::Ile pełnych jednostek ma X od pierwszej pozycji? {
+=4#Dwanaście podzielone przez trzy.
+~3#Trzy jest długością bloku.
+~12#Dwanaście jest liczbą cyfr.
+}
+
+::NATU_FORM_5_01_ODCZYT_04::Co zmienia sama renumeracja pierwszej pozycji z 1 na 0? {
+=Etykiety pozycji#Odczyt zaczyna się przy tym samym znaku.
+~Treść cyfr#Taśma pozostaje.
+~Granice rzeczywistych bloków#Nie przesuwamy początku.
+}
+
+::NATU_FORM_5_01_ODCZYT_05::Czy podmiana 112 na 111 zmienia nazwę D1? {
+=Nie#Obie jednostki dają Słońce.
+~Tak na Liść#Liść ma inne jednostki.
+~Tak na Góra#Góra ma inne jednostki.
+}
+
+::NATU_FORM_5_01_ODCZYT_06::Co pozostaje po dołożeniu całej trójki na granicy? {
+=Późniejsze pierwotne jednostki#Grupowanie zachowuje późniejsze bloki.
+~Całkowita długość#Długość rośnie o trzy.
+~Liczba jednostek#Przybywa jedna jednostka.
+}
+
+::NATU_FORM_5_01_ODCZYT_07::Ile taśm ma cztery nazwy po dwie opcje? {
+=16#Dwa do czwartej potęgi.
+~8#Cztery wybory binarne dają więcej.
+~4#Cztery to liczba bloków.
+}
+
+::NATU_FORM_5_01_ODCZYT_08::Ile taśm pozostaje w pracowni 3 po ustaleniu dwóch bloków? {
+=4#Dwa pozostałe bloki mają po dwie opcje.
+~2#To opcje jednego bloku.
+~16#Dwa pierwsze są już ustalone.
+}
+
+::NATU_FORM_5_01_ODCZYT_09::Ile taśm daje trzy niewiadome cyfry po trzy opcje? {
+=27#Trzy razy trzy razy trzy.
+~9#To liczba przy dwóch niewiadomych.
+~8#To liczba opisanych kombinacji słownika.
+}
+
+::NATU_FORM_5_01_ODCZYT_10::Ile w pracowni 4 pozostaje po podaniu trzech nazw Słońce Góra Góra? {
+=2#Pierwszy blok ma dwie opcje, pozostałe po jednej.
+~1#Pierwszy nadal niejednoznaczny.
+~8#Nazwy ograniczyły możliwości.
+}
+
+::NATU_FORM_5_01_ODCZYT_11::Co zmieniło się przy D2 dla tej samej Z? {
+=Dwie nazwy#Zmieniły się dwa przypisania.
+~Dwie cyfry taśmy#Taśma pozostała.
+~Liczba bloków#Zachowano cztery bloki.
+}
+
+::NATU_FORM_5_01_ODCZYT_12::Czy papierowy kod pozwala ustalić skutki biologiczne? {
+=Nie#Reguła jest wyłącznie drukarska.
+~Tak przy identycznej nazwie#Nazwy nie mają znaczenia biologicznego.
+~Tak po uzupełnieniu cyfr#Uzupełnienia są fikcyjne.
+}
