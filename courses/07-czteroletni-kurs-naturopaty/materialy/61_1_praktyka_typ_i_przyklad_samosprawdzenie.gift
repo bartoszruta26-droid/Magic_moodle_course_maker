@@ -1,0 +1,71 @@
+::NATU4_FORM_61_1_TYP_01::Nazwa N związana z A a częsty wzór ma B. Co jest T {
+~B bo ma wzór częsty#Typowość nie zastępuje typu
+=A według rejestru#Powiązanie nazwy jest jawne
+~Oba automatycznie#Nie podano drugiego T
+}
+
+::NATU4_FORM_61_1_TYP_02::Zmiana liczby kart zmieniła częstość wzoru. Czy automatycznie zmienia T {
+=Nie#T pozostaje według rejestru
+~Tak zawsze#Zakres i odniesienie to różne pola
+~Tak gdy dodano co najmniej jedną kartę#Liczebność nie rozstrzyga
+}
+
+::NATU4_FORM_61_1_TYP_03::K4 jest T i należy do S po podziale. Co wynika {
+~S ma zawsze formalnie poprawną nazwę#Nie podano pełnych reguł
+~R bez nazwy nie istnieje#To odrębna grupa
+=S zawiera element odniesienia#Podano członkostwo K4
+}
+
+::NATU4_FORM_61_1_TYP_04::N1 i N2 odnoszą się do P1. Co ustalono {
+~Identyczne brzmienie nazw#Nazwy są odrębne
+=Wspólny T#Obie relacje prowadzą do P1
+~Dwa elementy odniesienia#Podano jedną kartę
+}
+
+::NATU4_FORM_61_1_TYP_05::N1 i N3 mają różne T, ale oba w G. Czy to możliwe {
+~Nie, grupa wymaga jednego T dla każdej nazwy#Nie przyjęto takiej reguły
+~Nie, odmienny T wyklucza wspólną grupę#Różny T nie rozstrzyga zakresu
+=Tak, pola są odrębne#W grze oba mają członkostwo G
+}
+
+::NATU4_FORM_61_1_TYP_06::Obraz I9 reprezentuje T9. Czy staje się automatycznie kolejnym T {
+=Nie#Kopia ma odrębną funkcję
+~Tak bo jest widoczny#Widoczność nie wyznacza typu
+~Tak bo ma lepszą jakość#Jakość obrazu nie zmienia rejestru
+}
+
+::NATU4_FORM_61_1_TYP_07::L w drugim zapisie ma T nieustalone. Co znaczy ten status {
+~L został oficjalnie pozbawiony typu#Nie podano takiego aktu
+~T8 automatycznie zastępuje T9#Nie wykonujemy zastąpienia
+=Brak informacji w drugim widoku#Brak wpisu nie jest zmianą
+}
+
+::NATU4_FORM_61_1_TYP_08::W V1 q ma 3 z 4 a w V2 p ma 5 z 8. Co się zmieniło {
+~Definicja T automatycznie#Nie zmieniono rejestru
+=Częsta cecha w zadanym zbiorze#Porównano liczebności
+~Nazwa N automatycznie#Nie podano zmiany nazwy
+}
+
+::NATU4_FORM_61_1_TYP_09::Czy T musi mieć cechę większości {
+=Nie, to odrębny status#Element odniesienia nie musi być typowy
+~Tak z definicji#Brak takiego warunku
+~Tak jeśli karta jest stara#Wiek nie rozstrzyga
+}
+
+::NATU4_FORM_61_1_TYP_10::Co może zmienić przykład prezentacyjny {
+~Związek nazwy z typem automatycznie#T pozostaje według rejestru
+~Poprawność każdej nazwy#Nie ma pełnych danych
+=Jawnie wybrany cel ilustracji#Przykład ilustruje cechę
+}
+
+::NATU4_FORM_61_1_TYP_11::Czy lista grupy wynika w całości z T {
+=Nie, zakres wymaga osobnego opisu#Typ nie wyznacza całej granicy
+~Tak, T jest definicją wszystkich cech#To odrębne pola
+~Tak gdy T ma częstą cechę#Częstość nie wyznacza pełnej grupy
+}
+
+::NATU4_FORM_61_1_TYP_12::Czego dowodzi powiązanie nazwy z T w modelu {
+~Skuteczności leczniczej#Nie ma zastosowań medycznych
+=Ustalonej relacji nomenklatorycznej gry#To tylko umowny rejestr
+~Jakości realnego surowca#Nie badano materiału
+}
