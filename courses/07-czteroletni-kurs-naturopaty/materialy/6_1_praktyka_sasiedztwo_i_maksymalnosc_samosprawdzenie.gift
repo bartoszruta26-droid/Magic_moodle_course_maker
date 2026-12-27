@@ -1,0 +1,71 @@
+::NATU_FORM_06_01_01_niezaleznosc::Co jest wymagane dla niezależnego zestawu pól? {
+=Brak krawędzi wśród wybranych#To zadana definicja.
+~Każde pole ma sąsiada#To nie wystarcza do niezależności.
+~Największa liczebność#Niezależność nie wymaga maksimum.
+}
+
+::NATU_FORM_06_01_02_maksymalny::Co wykazuje maksymalność układu niezależnego? {
+~Układ ma więcej niż jedno pole#Nie dowodzi maksymalności.
+~Każde wybrane pole ma wybranego sąsiada#To narusza niezależność.
+=Każde niewybrane pole ma wybranego sąsiada#Nie da się dołączyć żadnego pola.
+}
+
+::NATU_FORM_06_01_03_sciezka::Na linii A–B–C wybrano tylko B. Co wiadomo? {
+~Układ nie jest niezależny#Jeden węzeł nie tworzy konfliktu.
+~Największy układ ma jeden znak#A i C są niezależne.
+=Układ maksymalny, lecz nie największy#A i C są innym układem o dwóch polach.
+}
+
+::NATU_FORM_06_01_04_granica::Bloki rozłączne obejmują całą planszę, każdy blok ma wszystkie możliwe krawędzie. Co daje ich liczba? {
+~Zawsze rzeczywistą największą liczebność#Między blokami mogą być dodatkowe konflikty.
+=Górne ograniczenie liczebności#Najwyżej jeden wybór z każdego bloku.
+~Minimalną liczebność każdego zestawu#Pusty zestaw także jest niezależny.
+}
+
+::NATU_FORM_06_01_05_konstrukcja::Górne ograniczenie to 3, pokazano niezależny układ o 3 polach. Co wiadomo? {
+=Największa liczebność wynosi 3#Górne i dolne ograniczenie się spotkały.
+~Nie wiadomo nic o maksimum#Mamy obydwa potrzebne dowody.
+~Największy układ jest jedyny#Mogą istnieć inne o 3 polach.
+}
+
+::NATU_FORM_06_01_06_gwiazda::W gwieździe H ma czterech skrajnych sąsiadów bez połączeń między nimi. Jaka jest największa liczebność? {
+~1#Środek sam jest maksymalny, nie największy.
+=4#Wszystkie skrajne pola są niezależne.
+~5#H nie może być wybrany ze skrajnymi.
+}
+
+::NATU_FORM_06_01_07_kolejnosc::Czy różne kolejności przeglądania tej samej planszy mogą dać różną liczebność maksymalnych układów? {
+~Nie#Reguła dołączania nie gwarantuje maksimum.
+~Tylko gdy zmieni się krawędzie#Kolejność może zmienić wynik bez zmiany grafu.
+=Tak#Linia trzech pól jest kontrprzykładem identycznego wyniku.
+}
+
+::NATU_FORM_06_01_08_razem::Pola 3 i 4 osobno można dołożyć do 1, ale istnieje krawędź 3–4. Co z zestawem trzech? {
+=Nie jest niezależny#Nowe pola tworzą konflikt.
+~Jest niezależny#Oddzielne sprawdzanie pominęło wzajemną krawędź.
+~Ma zawsze największą liczebność#Najpierw musi być niezależny.
+}
+
+::NATU_FORM_06_01_09_puste::Przy niepustej planszy pusty zestaw jest jaki? {
+~Nie jest niezależny#Nie ma krawędzi wewnątrz pustego zbioru.
+=Niezależny, lecz nie maksymalny#Można dołączyć przynajmniej jedno pole.
+~Zawsze największy#Można wybrać jedno pole.
+}
+
+::NATU_FORM_06_01_10_nieznana::Gdy status krawędzi B–D nieodczytany, czy układ B,D jest potwierdzony niezależny? {
+~Tak zawsze#Brak odczytu nie jest brakiem krawędzi.
+=Nie w obu możliwych wersjach#Przy krawędzi wystąpi konflikt.
+~Nie jest niezależny nawet bez krawędzi#W tej wersji nie ma konfliktu.
+}
+
+::NATU_FORM_06_01_11_implikacja::Czy każdy największy niezależny zestaw jest maksymalny? {
+=Tak#Dołączenie zwiększyłoby liczebność, co przeczy maksimum.
+~Nie#Największy nie dopuszcza dołączenia.
+~Tylko gdy jedyny#Wiele układów może osiągnąć maksimum.
+}
+
+::NATU_FORM_06_01_12_stabilnosc::Po dodaniu krawędzi największa liczebność pozostała 2. Czy wszystkie stare największe układy nadal istnieją? {
+~Tak#Wartość i zbiór rozwiązań są odrębne.
+~Nie istnieje już żaden układ o 2 polach#Wartość 2 pozostała.
+=Nie#Niektóre mogą mieć nowy konflikt mimo tej samej liczebności.
+}

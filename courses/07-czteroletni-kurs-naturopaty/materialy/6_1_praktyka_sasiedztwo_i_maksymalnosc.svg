@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" role="img" aria-labelledby="tit desc">
+<title id="tit">Maksymalny przez dołączanie a największy</title><desc id="desc">Trzy pola A B C połączone w linię. Samo B jest układem maksymalnym o liczebności 1. A i C są układem maksymalnym i największym o liczebności 2. Rozłączne bloki A B oraz C dają granicę 2.</desc>
+<rect width="900" height="490" fill="#f3f6fa"/>
+<text x="35" y="39" font-size="24" font-weight="bold" font-family="sans-serif" fill="#173047">Maksymalny nie zawsze oznacza największy</text>
+<g fill="#173047" font-family="sans-serif" font-size="17">
+<rect x="30" y="62" width="410" height="175" rx="14" fill="#dbeafe" stroke="#173047"/>
+<text x="50" y="92" font-weight="bold">A · Jawna lista krawędzi</text>
+<line x1="109" y1="150" x2="351" y2="150" stroke="#173047" stroke-width="3"/>
+<circle cx="109" cy="150" r="27" fill="#fff" stroke="#173047"/><circle cx="230" cy="150" r="27" fill="#fff" stroke="#173047"/><circle cx="351" cy="150" r="27" fill="#fff" stroke="#173047"/>
+<text x="109" y="156" text-anchor="middle">A</text><text x="230" y="156" text-anchor="middle">B</text><text x="351" y="156" text-anchor="middle">C</text>
+<text x="52" y="209">A–B, B–C; brak A–C.</text>
+<rect x="460" y="62" width="410" height="175" rx="14" fill="#fef3c7" stroke="#173047"/>
+<text x="480" y="92" font-weight="bold">B · Wybrano tylko B</text>
+<line x1="539" y1="150" x2="781" y2="150" stroke="#173047" stroke-width="3"/>
+<circle cx="539" cy="150" r="27" fill="#fff" stroke="#173047"/><circle cx="660" cy="150" r="27" fill="#fde68a" stroke="#173047" stroke-width="4"/><circle cx="781" cy="150" r="27" fill="#fff" stroke="#173047"/>
+<text x="539" y="156" text-anchor="middle">A</text><text x="660" y="156" text-anchor="middle" font-weight="bold">B</text><text x="781" y="156" text-anchor="middle">C</text>
+<text x="482" y="209">Maksymalny, liczebność 1.</text>
+<rect x="30" y="250" width="410" height="175" rx="14" fill="#dcfce7" stroke="#173047"/>
+<text x="50" y="280" font-weight="bold">C · Wybrano A i C</text>
+<line x1="109" y1="338" x2="351" y2="338" stroke="#173047" stroke-width="3"/>
+<circle cx="109" cy="338" r="27" fill="#a7f3d0" stroke="#173047" stroke-width="4"/><circle cx="230" cy="338" r="27" fill="#fff" stroke="#173047"/><circle cx="351" cy="338" r="27" fill="#a7f3d0" stroke="#173047" stroke-width="4"/>
+<text x="109" y="344" text-anchor="middle" font-weight="bold">A</text><text x="230" y="344" text-anchor="middle">B</text><text x="351" y="344" text-anchor="middle" font-weight="bold">C</text>
+<text x="52" y="398">Maksymalny i największy: 2.</text>
+<rect x="460" y="250" width="410" height="175" rx="14" fill="#e2e8f0" stroke="#173047"/>
+<text x="480" y="280" font-weight="bold">D · Górna granica</text>
+<rect x="485" y="304" width="174" height="58" fill="#fff" stroke="#173047"/>
+<rect x="684" y="304" width="136" height="58" fill="#fff" stroke="#173047"/>
+<text x="506" y="328">A—B</text><text x="752" y="328" text-anchor="middle">C</text>
+<text x="506" y="350">Najwyżej 1</text><text x="700" y="350">Najwyżej 1</text>
+<text x="482" y="398">α ≤ 2 i konstrukcja o 2 polach.</text></g>
+<text x="35" y="460" font-size="16" font-family="sans-serif" fill="#173047">Wybór: gruby obrys i pogrubiona litera. Fikcyjna plansza, nie model biologiczny.</text>
+</svg>
