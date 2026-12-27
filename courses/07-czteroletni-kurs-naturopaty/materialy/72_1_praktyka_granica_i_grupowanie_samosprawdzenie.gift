@@ -1,0 +1,71 @@
+::NATU_FORM_72_01_01_warstwy::Płyta ma 2 grupy po 3 kolumny. Ile razem kolumn? {
+=6#Iloczyn dwóch grup i trzech kolumn.
+~5#Nie dodajemy tych liczb.
+~3#To liczba w jednej grupie.
+}
+
+::NATU_FORM_72_01_02_hierarchia::Płyty 2 razy 3 i 3 razy 2 mają równą liczbę kolumn. Czy mają identyczne grupy? {
+=Nie#Różni się liczba grup i wielkość każdej.
+~Tak#Równa suma nie oznacza identycznej struktury.
+~Nie wiadomo, ponieważ potrzeba dźwięku#To statyczny diagram, dane wystarczają.
+}
+
+::NATU_FORM_72_01_03_A1::Płyta C: 4 prostokąty po 3 grupy. Ile grup w całości? {
+=12#Tak, cztery razy trzy.
+~24#To liczba kolumn.
+~3#To liczba grup w jednym prostokącie.
+}
+
+::NATU_FORM_72_01_04_A4::D i E mają grupy po trzy. Co je rozróżnia? {
+=Granice nadrzędnych prostokątów#Tak, poziom wyższy jest różny.
+~Liczba wszystkich kolumn#Obie mają 24.
+~Liczba wszystkich grup#Obie mają 8.
+}
+
+::NATU_FORM_72_01_05_B1::Ile grup po sześć mieści 30 kolumn? {
+=5#Tak, 30 dzielone przez 6.
+~6#To rozmiar grupy.
+~4#To liczba granic wewnętrznych.
+}
+
+::NATU_FORM_72_01_06_B2::Czy I po sześć i II po dziesięć mają na płycie 30 wspólną wewnętrzną granicę? {
+=Nie#Jedyna dodatnia wspólna wielokrotność w zasięgu to 30, krawędź zewnętrzna.
+~Tak, po 30#To krawędź zewnętrzna.
+~Tak, po 12#Nie należy do granic II.
+}
+
+::NATU_FORM_72_01_07_B5::Pierwsza wspólna wewnętrzna granica na płycie 60 przy podziałach po sześć i dziesięć? {
+=30#Najmniejsza wspólna wielokrotność.
+~16#To suma, nie wspólna wielokrotność.
+~60#To końcowa krawędź.
+}
+
+::NATU_FORM_72_01_08_C1::Czy pieczęć na kolumnie jest tożsama z granicą po tej kolumnie? {
+=Nie#W legendzie są różnymi obiektami.
+~Tak, jeśli numer ten sam#Numer nie definiuje typu obiektu.
+~Tak, jeśli kolor podobny#Kolor nie zmienia znaczenia legendy.
+}
+
+::NATU_FORM_72_01_09_C2::J i K mają identyczne pieczęcie. Czy mają identyczny podział? {
+=Nie#J ma grupy po trzy, K po dwie.
+~Tak#Zgodność pieczęci nie dowodzi zgodności granic.
+~Nie mają żadnych granic#Oba podziały mają granice.
+}
+
+::NATU_FORM_72_01_10_D1::Sześć lokalnych kolumn z grupami po dwie daje ile widocznych grup? {
+=3#Tak, sześć dzielone przez dwa.
+~2#To wielkość grupy.
+~6#To liczba kolumn.
+}
+
+::NATU_FORM_72_01_11_D5::Czy trzy grupy widoczne na wycinku rozstrzygają wielkość całego nadrzędnego prostokąta? {
+=Nie#Możliwe są różne pełne prostokąty.
+~Tak, musi mieć sześć kolumn#Nie znamy całego oryginału.
+~Tak, musi mieć dwanaście#To tylko jedna z możliwości.
+}
+
+::NATU_FORM_72_01_12_granice::Co oznaczają kolumny w tym ćwiczeniu? {
+=Wyłącznie elementy statycznego prostokąta#Tak, nie mają skali czasu ani dźwięku.
+~Instrukcję wykonania rytmu#Nie, ćwiczenie jest nieme.
+~Zalecenie terapeutyczne#Nie, uczymy się pojęć.
+}

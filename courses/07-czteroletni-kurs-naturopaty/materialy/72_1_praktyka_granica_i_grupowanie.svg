@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Nieruchoma geometryczna płyta o dwóch podziałach</title>
+<desc id="desc">Dwanaście ponumerowanych kolumn. Płyta A ma cztery grupy po trzy, B sześć grup po dwie. Wspólna nadrzędna granica jest po kolumnie szóstej. Diagram bez skali czasu, dźwięku lub zapisu muzycznego.</desc>
+<rect width="1000" height="620" rx="20" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="52" font-weight="bold" font-size="29">Ta sama liczba kolumn, inna hierarchia</text>
+<text x="35" y="82" font-size="18">Niema płyta katalogowa, wyłącznie statyczna geometria.</text>
+<text x="38" y="130" font-size="23" font-weight="bold">A: 2 × 3 w każdej części</text>
+<rect x="50" y="145" width="74" height="95" fill="#dbeafe" stroke="#64748b"/><text x="87" y="199" text-anchor="middle" font-size="19">1</text>
+<rect x="125" y="145" width="74" height="95" fill="#dbeafe" stroke="#64748b"/><text x="162" y="199" text-anchor="middle" font-size="19">2</text>
+<rect x="200" y="145" width="74" height="95" fill="#dbeafe" stroke="#64748b"/><text x="237" y="199" text-anchor="middle" font-size="19">3</text>
+<rect x="275" y="145" width="74" height="95" fill="#dcfce7" stroke="#64748b"/><text x="312" y="199" text-anchor="middle" font-size="19">4</text>
+<rect x="350" y="145" width="74" height="95" fill="#dcfce7" stroke="#64748b"/><text x="387" y="199" text-anchor="middle" font-size="19">5</text>
+<rect x="425" y="145" width="74" height="95" fill="#dcfce7" stroke="#64748b"/><text x="462" y="199" text-anchor="middle" font-size="19">6</text>
+<rect x="500" y="145" width="74" height="95" fill="#dbeafe" stroke="#64748b"/><text x="537" y="199" text-anchor="middle" font-size="19">7</text>
+<rect x="575" y="145" width="74" height="95" fill="#dbeafe" stroke="#64748b"/><text x="612" y="199" text-anchor="middle" font-size="19">8</text>
+<rect x="650" y="145" width="74" height="95" fill="#dbeafe" stroke="#64748b"/><text x="687" y="199" text-anchor="middle" font-size="19">9</text>
+<rect x="725" y="145" width="74" height="95" fill="#dcfce7" stroke="#64748b"/><text x="762" y="199" text-anchor="middle" font-size="19">10</text>
+<rect x="800" y="145" width="74" height="95" fill="#dcfce7" stroke="#64748b"/><text x="837" y="199" text-anchor="middle" font-size="19">11</text>
+<rect x="875" y="145" width="74" height="95" fill="#dcfce7" stroke="#64748b"/><text x="912" y="199" text-anchor="middle" font-size="19">12</text>
+<line x1="275" y1="137" x2="275" y2="248" stroke="#172f47" stroke-width="4"/>
+<line x1="500" y1="137" x2="500" y2="248" stroke="#172f47" stroke-width="4"/>
+<line x1="725" y1="137" x2="725" y2="248" stroke="#172f47" stroke-width="4"/>
+<rect x="50" y="138" width="450" height="109" fill="none" stroke="#7c3aed" stroke-width="4" stroke-dasharray="10 6"/>
+<rect x="500" y="138" width="450" height="109" fill="none" stroke="#7c3aed" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="50" y="280" font-size="18">Razem 4 grup wewnętrznych; dwa prostokąty nadrzędne.</text>
+<text x="38" y="315" font-size="23" font-weight="bold">B: 3 × 2 w każdej części</text>
+<rect x="50" y="330" width="74" height="95" fill="#dbeafe" stroke="#64748b"/><text x="87" y="384" text-anchor="middle" font-size="19">1</text>
+<rect x="125" y="330" width="74" height="95" fill="#dbeafe" stroke="#64748b"/><text x="162" y="384" text-anchor="middle" font-size="19">2</text>
+<rect x="200" y="330" width="74" height="95" fill="#dcfce7" stroke="#64748b"/><text x="237" y="384" text-anchor="middle" font-size="19">3</text>
+<rect x="275" y="330" width="74" height="95" fill="#dcfce7" stroke="#64748b"/><text x="312" y="384" text-anchor="middle" font-size="19">4</text>
+<rect x="350" y="330" width="74" height="95" fill="#dbeafe" stroke="#64748b"/><text x="387" y="384" text-anchor="middle" font-size="19">5</text>
+<rect x="425" y="330" width="74" height="95" fill="#dbeafe" stroke="#64748b"/><text x="462" y="384" text-anchor="middle" font-size="19">6</text>
+<rect x="500" y="330" width="74" height="95" fill="#dcfce7" stroke="#64748b"/><text x="537" y="384" text-anchor="middle" font-size="19">7</text>
+<rect x="575" y="330" width="74" height="95" fill="#dcfce7" stroke="#64748b"/><text x="612" y="384" text-anchor="middle" font-size="19">8</text>
+<rect x="650" y="330" width="74" height="95" fill="#dbeafe" stroke="#64748b"/><text x="687" y="384" text-anchor="middle" font-size="19">9</text>
+<rect x="725" y="330" width="74" height="95" fill="#dbeafe" stroke="#64748b"/><text x="762" y="384" text-anchor="middle" font-size="19">10</text>
+<rect x="800" y="330" width="74" height="95" fill="#dcfce7" stroke="#64748b"/><text x="837" y="384" text-anchor="middle" font-size="19">11</text>
+<rect x="875" y="330" width="74" height="95" fill="#dcfce7" stroke="#64748b"/><text x="912" y="384" text-anchor="middle" font-size="19">12</text>
+<line x1="200" y1="322" x2="200" y2="433" stroke="#172f47" stroke-width="4"/>
+<line x1="350" y1="322" x2="350" y2="433" stroke="#172f47" stroke-width="4"/>
+<line x1="500" y1="322" x2="500" y2="433" stroke="#172f47" stroke-width="4"/>
+<line x1="650" y1="322" x2="650" y2="433" stroke="#172f47" stroke-width="4"/>
+<line x1="800" y1="322" x2="800" y2="433" stroke="#172f47" stroke-width="4"/>
+<rect x="50" y="323" width="450" height="109" fill="none" stroke="#7c3aed" stroke-width="4" stroke-dasharray="10 6"/>
+<rect x="500" y="323" width="450" height="109" fill="none" stroke="#7c3aed" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="50" y="465" font-size="18">Razem 6 grup wewnętrznych; dwa prostokąty nadrzędne.</text>
+<rect x="35" y="507" width="930" height="77" rx="12" fill="#fff" stroke="#455e79"/>
+<text x="55" y="539" font-size="21">Wspólna wewnętrzna granica obu podziałów: po kolumnie 6.</text>
+<text x="55" y="567" font-size="17">Kreski ciągłe: grupy. Kreski przerywane: części nadrzędne.</text>
+<text x="35" y="605" font-size="15">Numer kolumny oznacza miejsce przestrzenne. Brak rytmu i dźwięku.</text>
+</g>
+</svg>
