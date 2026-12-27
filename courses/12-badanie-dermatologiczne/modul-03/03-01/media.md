@@ -1,0 +1,7 @@
+# Media – chronologia zmian
+
+- [Chronologia zmian – H5P](chronologia.h5p): oryginalna infografika z hotspotami, porównanie, animacja czteroetapowa i trzy pytania; alternatywa tekstowa w [praktyce](praktyka.md). Plik do testu importu i renderowania.
+- [DermNet – Skin lesion history](https://dermnetnz.org/cme/teledermatology-skin-cancer/skin-lesion-history) (EN): wskazówki do porządkowania wywiadu.
+- [NICE NG12, sekcja 1.7](https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer) (EN): czytanie źródła pierwotnego dotyczącego oceny podejrzanych zmian. Nie jest polską ścieżką prawną.
+
+Linki zweryfikowano 27.12.2026; nie kopiowano fotografii ani treści. Brak potwierdzonej licencji do redystrybucji materiałów źródłowych. Grafiki i animacja w H5P są autorskimi schematami dydaktycznymi, bez danych pacjentów.

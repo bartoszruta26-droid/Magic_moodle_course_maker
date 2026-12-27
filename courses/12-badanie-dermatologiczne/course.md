@@ -60,6 +60,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 3.1.2. Ewolucja
 - 3.1.3. Nawroty
 
+[Teoria](modul-03/03-01/rozdzial.md) · [Praktyka](modul-03/03-01/praktyka.md) · [Media](modul-03/03-01/media.md) · [H5P](modul-03/03-01/chronologia.h5p)
+
 ### 3.2. Ekspozycje
 
 - 3.2.1. Leki i suplementy
