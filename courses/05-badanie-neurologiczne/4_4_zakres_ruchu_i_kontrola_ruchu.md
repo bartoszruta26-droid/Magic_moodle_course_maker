@@ -1221,3 +1221,20 @@ Rzetelne badanie nie polega na mnożeniu testów, lecz na dobraniu właściwej p
 ---
 
 **Zastrzeżenie dydaktyczne:** materiał służy kształceniu i standaryzacji obserwacji klinicznej. Nie stanowi samodzielnego algorytmu rozpoznawania ani leczenia. Zakres czynności wykonywanych przez uczestnika zależy od jego wykształcenia, uprawnień, kompetencji, stanu pacjenta i procedur placówki. W razie nagłego deficytu neurologicznego, podejrzenia urazu lub ostrego procesu zapalnego należy priorytetowo wdrożyć odpowiednią pomoc medyczną.
+
+## 27. Warsztat: wersja narzędzia i porównywalność wyniku ruchowego
+
+[Fugl-Meyer Assessment, Uniwersytet w Göteborgu](https://www.gu.se/en/neuroscience-physiology/fugl-meyer-assessment) udostępnia materiały dla poszczególnych części oceny ruchowej po udarze. Aktualnie dostępny [podręcznik FMA-UE z grudnia 2026](https://www.gu.se/sites/default/files/2026-12/FM-UE-manual-2026-dec.pdf#page=3) omawia m.in. elementy niemożliwe do oceny w określonych okolicznościach. W pracowni nie wykonujemy testów ani nie rekonstruujemy skali. Uczymy się zachować nazwę części, wersję, warunki i status wyniku; brak pomiaru nie staje się wynikiem najniższym. Ocena testowa nie jest równoznaczna z opisem uczestnictwa w życiu codziennym, co wynika także z rozróżnienia domen [WHO ICF](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| A | FMA-UE w pierwszym raporcie i FMA-LE w drugim | Nie porównuj ich przez odejmowanie punktów. |
+| B | Element oznaczony jako niemożliwy do oceny | Zachowaj status i ograniczenie; nie imputuj wyniku. |
+| C | Przeprowadzający użyli różnych wydań instrukcji | Ustal wersje, nie zakładaj automatycznej równoważności. |
+| D | W tabeli zakres ruchu biernego zapisano jako czynny | Wyjaśnij różnicę źródłową bez zmiany liczby. |
+| E | Uczestnictwo wzrosło mimo niezmiennego wyniku ruchowego | Dokumentuj odrębnie funkcję ciała i kontekst środowiskowy. |
+| F | Model relacjonuje nowy nagły deficyt | W realnym zagrożeniu natychmiast pomoc, nie wykonywanie testów. |
+
+**Stacja 1:** dla kart A–D przygotuj tabelę wersji, części i braków. **Stacja 2:** dla E–F sformułuj przekaz bez wnioskowania o przyczynie i bez przypisywania wyniku klinicznego. W 20 kartach, gdzie 15 ma wersję i 12 warunki, w tym 10 obydwa pola, komplet obu to 50%, co najmniej jednego 85%; nie jest to pomiar zdrowia.
+
+[H5P: cztery pola dokumentacji ruchowej](h5p/04_04_wersja_zakres_brak_funkcja.h5p) — hotspoty, porównanie obrazów, autorski GIF i trzy zadania. Alternatywa tekstowa: tabela i dwie stacje. Źródła odczytano 27.12.2026; bez kopiowania formularzy. Recenzja kliniczna i testy Moodle otwarte.

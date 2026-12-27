@@ -314,6 +314,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Różnicowanie przyczyn ośrodkowych i obwodowych
 
 ### 4.4. Zakres ruchu i kontrola ruchu
+- [Warsztat wersji narzędzia i H5P](4_4_zakres_ruchu_i_kontrola_ruchu.md#27-warsztat-wersja-narzędzia-i-porównywalność-wyniku-ruchowego) — 6 kart, 2 stacje; do recenzji.
 - Ruchy czynne i bierne
 - Zakres ruchu w stawach
 - Ograniczenia bólowe i mechaniczne
