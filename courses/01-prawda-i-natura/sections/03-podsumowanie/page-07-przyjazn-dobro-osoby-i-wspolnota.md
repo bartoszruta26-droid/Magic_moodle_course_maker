@@ -37,6 +37,141 @@ Ludzie mogą spotykać się dlatego, że cieszą ich rozmowy, wspólne zainteres
 
 Nie znaczy to, że relacja powinna przynosić cierpienie, aby można było uznać ją za wartościową. Wymóg ciągłego cierpienia dla drugiej osoby albo poświęcania własnej autonomii nie jest kryterium cnotliwej przyjaźni. Rozumowanie rozpoznaje raczej różnicę między cenieniem dobrego samopoczucia, które daje określona aktywność, a cenieniem konkretnej osoby. Przyjaźń może zawierać obydwa elementy. Wiele relacji ma zmienną, złożoną podstawę.
 
+### 2.2.1. 🌿 Radość wspólnego działania a przyjemność, która od niego odciąga
+
+**Dodatkowa pracownia poświęcona krótkiemu punktowi 2.2.** Plan: 145 minut, z czego 100 minut zajmuje analiza fikcyjnych scenek, argumentów i poprawianie uzasadnień. Dalsza część rozwija związek przyjemności z czynnościami w *Etyce nikomachejskiej* IX i X, nie powtarza ogólnego podziału przyjaźni ani dotychczasowego ćwiczenia zgody praktycznej. Wszystkie zadania odnoszą się do wymyślonych dokumentów i postaci, nie do prawdziwych związków, przyjaźni lub przeżyć uczestników. Nie będzie potrzeby publicznego ujawniania własnego życia ani oceny charakteru drugiej osoby.
+
+#### Teoria: przedmiot, przebieg, rezultat
+
+Jeżeli dwie osoby podejmują razem jakieś zajęcie, samo ustalenie, że obydwie znajdują w nim przyjemność, pozostawia otwartych kilka pytań. Czy cieszy je sam przebieg zajęcia, czy jedynie korzyść związana z końcowym rezultatem? Czy jest to przyjemność z czynności, którą rzeczywiście wykonują razem, czy z innego elementu sytuacji? Czy radość jednej osoby nie wymaga pozbawienia drugiej możliwości włączenia się w zajęcie? Pytania te są odrębne od pytania, czy osoby są sobie bliskie. Nie wolno na podstawie pojedynczego zachowania orzekać, jaki typ przyjaźni rzeczywiście je łączy.
+
+Arystoteles w *Etyce nikomachejskiej* IX.12 rozwija myśl, że przyjaciele dzielą życie, w tym działania, które uważają za wartościowe. Nie sprowadza tego do przebywania obok siebie. W jego ujęciu wspólne zajęcia mogą sprzyjać utrwalaniu dobrych dyspozycji albo przeciwnie, kiedy ich przedmiot jest niewłaściwy. Rozważania dotyczą także natury ludzkiego życia i wspólnego obcowania. Nie należy jednak przekładać ich na obowiązek dzielenia każdego aspektu prywatności, identycznych zainteresowań ani ciągłego kontaktu. Takie obowiązki nie wynikają po prostu z filozoficznej wartości wspólnego działania.
+
+Księga X.4–5 przedstawia przyjemność jako powiązaną z działaniem. Arystoteles wskazuje, że przyjemność właściwa pewnej czynności może ją dopełniać i podtrzymywać, podczas gdy przyjemność związana z innym zajęciem może od pierwszego odciągać. Nie jest to ogólna pochwała maksymalizacji przyjemności ani twierdzenie, że przykrość zawsze dowodzi moralnego błędu. Ważne jest, do jakiej aktywności odnosi się przyjemność i jaką wartość ma sama czynność. Dobra czynność może być wykonywana z radością, ale to, że czynność sprawia radość, nie dowodzi jeszcze jej dobra.
+
+Do zrozumienia tej myśli przydaje się odróżnienie przyjemności właściwej czynności od korzyści po jej zakończeniu. W fikcyjnym przykładzie człowiek może cieszyć się samym rozumowaniem nad zagadką, a innym razem cieszyć się nagrodą za rozwiązanie zadania, które wcale go nie interesuje. Oba rodzaje przyjemności są możliwe; nie są tym samym. Nagroda może też współistnieć z radością działania. Nie należy więc tworzyć fałszywej alternatywy, w której każde działanie przynoszące korzyść musi być pozbawione własnej wartości. 
+
+Pojęcie przyjemności dopełniającej działanie ma sens w kontekście arystotelesowskiego rozróżnienia różnych aktywności i ich własnych doskonałości. Termin „dopełnia” nie oznacza tu, że określony poziom przyjemności jest miernikiem końcowej jakości, terapeutycznym skutkiem lub warunkiem wykonania zadania. Nie mierzmy go. Analizujemy jedynie jawnie opisane relacje między czynnościami i przyjemnościami przypisanymi im w fikcyjnych tekstach.
+
+#### Cztery pola czytania przykładu
+
+| Pole | Pytanie | Czego nie rozstrzyga |
+|---|---|---|
+| A: aktywność | Co faktycznie wykonuje się w przykładzie? | Czy jest moralnie dobra wyłącznie dlatego, że sprawia radość. |
+| P: przyjemność właściwa lub obca | Z którym działaniem powiązano radość w tekście? | Jak silna jest ona u prawdziwych ludzi. |
+| R: rezultat | Jaki efekt uboczny lub końcowy podano? | Czy sam efekt jest jedynym powodem uczestnictwa. |
+| D: dobro osoby | Czy czynność uwzględnia wartość osób i ich dobrowolny udział? | Czy osoby rzeczywiście pozostają przyjaciółmi oraz jak ocenić ich charakter. |
+
+P może oznaczać przyjemność z analizy tekstu, odmienną od korzyści z drukowania gotowego materiału. Przyjemność właściwa jednemu działaniu może być obca drugiemu, nie stając się przez to sama w sobie zła. Jeśli fikcyjna grupa pracuje nad czytelnością tablic, a jedna osoba z radością wybiera dekoracje, nie znaczy to jeszcze, że dekorowanie jest naganne. Pytanie brzmi, czy została uzgodniona odpowiednia przestrzeń na tę czynność oraz czy przyjemność dekorowania nie niweczy konkretnego celu, jakim jest czytelność tablicy. W innej sytuacji tworzenie dekoracji może być właśnie wspólną wartościową czynnością.
+
+Arystotelesowska perspektywa pozostaje filozoficznym ujęciem. W oficjalnym nauczaniu katolickim KKK1804 mówi między innymi o radości związanej z prowadzeniem moralnie dobrego życia, a KKK1829 wymienia radość wśród owoców miłości. Łaska i miłość teologiczna nie są jednak po prostu odmianami arystotelesowskiej przyjemności właściwej aktywności. Nie utożsamiamy odczuwanego zadowolenia z pomiarem moralnej wartości osoby ani stanu jej relacji z Bogiem. Karta A–P–R–D jest autorską metodą edukacyjną, nie elementem doktryny lub badań psychologicznych.
+
+![Czynność, związana z nią przyjemność, rezultat i dobro uczestników](przyjazn-aktywnosc-przyjemnosc-rezultat.svg)
+
+*Oryginalny schemat statyczny. Alternatywa: najpierw ustalamy czynność; następnie określamy, której czynności przypisano przyjemność; oddzielamy jej rezultat i osobno sprawdzamy dobro osób. Żaden element nie stanowi podstawy oceniania godności.*
+
+```mermaid
+flowchart TD
+ A[Czynnosc] --> P[Przyjemnosc przypisana w opisie]
+ A --> R[Rezultat i korzysc]
+ P --> S{Czy dotyczy tej samej czynnosci}
+ S -->|Tak| W[Przyjemnosc zwiazana z dzialaniem]
+ S -->|Nie| O[Inna aktywnosc: moze wspierac lub odciagac]
+ W --> D[Sprawdz dobro i dobrowolnosc osob]
+ O --> D
+ R --> D
+ D --> N[Opis przypadku bez oceniania osoby]
+```
+
+Alternatywa: z opisu wyodrębnia się czynność i powiązaną z nią przyjemność. Następnie odróżnia się efekt końcowy i sprawdza dobro oraz dobrowolność uczestników. Przyjemność pochodząca z innego działania nie musi być zła, ale jej wpływ na pierwotne działanie należy osobno rozważyć.
+
+#### Przykład rozwiązany: warsztat katalogowania
+
+Fikcyjna pracownia przygotowuje trzy zestawy kart do wystawy o literaturze. W karcie K1 zapisano, że A i B cenią samo wspólne porównywanie opisów. Osiągnięty rezultat to gotowy katalog, który zostanie później publicznie udostępniony. W karcie K2 obie osoby wykonują dokładnie tę samą pracę, ale A deklaruje, że cieszy ją wyłącznie późniejsze otrzymanie pamiątkowej zakładki. B nie wypowiada się o własnej motywacji. W karcie K3 w trakcie przygotowywania opisów obie osoby przechodzą do osobnej gry słownej. Gra jest interesującą czynnością, lecz nie służy chwilowo uzgodnionemu katalogowaniu.
+
+| Karta | Czynność i przyjemność | Rezultat | Granica wniosku |
+|---|---|---|---|
+| K1 | Wspólne porównywanie opisów, deklarowana radość z tej czynności. | Gotowy katalog. | Nie dowodzi rodzaju przyjaźni. |
+| K2 | Katalogowanie, A lubi zakładkę jako późniejszą korzyść. | Gotowy katalog oraz zakładka. | Nie wiadomo, co ceni B i czy A ceni również osobę B. |
+| K3 | Gra słowna jest inną aktywnością niż katalogowanie. | Przerwano tworzenie opisów. | Nie należy nazwać samej gry złą bez dalszych danych. |
+
+Rozwiązanie nie polega na wydaniu oceny „K1 to prawdziwa przyjaźń, K2 to egoizm, K3 to wada”. Jest to klasyfikacja treści zapisów o działaniach. W K1 radość związana z wykonywaniem czynności może być spójna z teorią Arystotelesa X.4–5. W K2 późniejsza korzyść stanowi odrębne dobro; znajomość tego motywu nie daje kompletnej wiedzy o postawie osoby. W K3 można zauważyć zmianę przedmiotu aktywności i jej wpływ na uzgodniony cel, jednak moralne rozważenie wymaga dalszych warunków: czy np. przerwa była uzgodniona. To nie jest narzędzie osądzania realnych przyjaciół.
+
+#### ✍️ Stanowisko A. Działanie i późniejsza nagroda (25 min)
+
+Archiwum fikcyjnego klubu lektury ma cztery wydruki. W A1 dwie osoby w trakcie wspólnego czytania wyjaśniają sobie trudne pojęcia i deklarują zadowolenie z samej rozmowy. W A2 jedna osoba czeka przede wszystkim na pamiątkowy zeszyt, a pozostałe informacje nie zostały zapisane. W A3 obie deklarują radość z rozmowy i chęć otrzymania zeszytu. W A4 osoba B nie deklaruje żadnego motywu, ale przedstawiono jej własny dobrowolnie napisany komentarz do czytanej strony.
+
+Przypisz każdemu opisowi pola A, P, R i D. Rozróżnij przyjemność z przebiegu działania od późniejszej korzyści, podając, czego tekst nie potwierdza. W A3 wykaż, dlaczego występowanie obu rodzajów radości nie jest sprzecznością. W A4 nie myl jawnego wkładu do wspólnej czynności z wiedzą o motywach. Przygotuj krótkie porównanie A1 i A2 bez moralnej klasyfikacji fikcyjnych osób.
+
+Wyjaśnij następnie, dlaczego obie grupy mogą wytworzyć ten sam rezultat: np. identycznie opracowaną kartę lektury, mimo odmiennych opisów tego, co wiązało się dla nich z radością. Ten sam produkt nie pozwala przeczytać motywacji jego współautorów, a dobrze wykonane zadanie nie daje prawa żądania ich prywatnych deklaracji o relacji.
+
+#### ✍️ Stanowisko B. Zmiana aktywności (25 min)
+
+W fikcyjnej redakcji na początku zaplanowano porównanie trzech tekstów. Przypadek B1 mówi, że grupa radośnie dyskutuje ich sens i kończy opracowanie. B2 opisuje sytuację, w której dyskusję zastępuje zabawa w wymyślanie dekoracyjnych tytułów, przez co porównanie tekstów nie zostaje wykonane w zaplanowanym czasie. B3 opisuje tę samą zabawę, ale wcześniej zespół uzgodnił, że jest to osobny cel drugiej części spotkania, po ukończeniu porównania tekstów.
+
+Utwórz trzy opisy relacji czynności. W B1 radość dotyczy tej samej czynności, która jest aktualnym celem. W B2 nowa atrakcyjna czynność odciąga od wcześniej opisanego zadania. W B3 czynność odpowiada już nowemu, określonemu celowi. Uzasadnij, dlaczego podobieństwo nazwy zabawy w B2 i B3 nie wystarcza do identycznej oceny sytuacji: zmienia się czas, zakres i to, czego dotyczy wspólna decyzja.
+
+Następnie napisz krótką informację zwrotną dla redakcji B2, która nie zakazuje wszelkiej przyjemności i nie ocenia charakterów, tylko ujawnia zmianę planu. Wskaż jedną możliwą odpowiedź, zgodną z wolnością osób, zamiast wymagać od nich wspólnoty wszystkich zainteresowań. To ćwiczenie zastosowania filozoficznego rozróżnienia, nie uniwersalny przepis organizacji życia.
+
+#### ✍️ Stanowisko C. Wspólna czynność nie jest identycznością motywów (25 min)
+
+W katalogu wystawy P przygotowano trzy plakaty. P1 opisuje dwie osoby, które wspólnie wykonują kolaż: A cieszy się doborem kształtów, B układem całości. P2 opisuje wspólne dopracowywanie tekstu; A znajduje przyjemność w analizie zdań, B ceni użyteczność łatwego odczytu dla odwiedzających. P3 opisuje projekt, który bardzo cieszy A, lecz B nie zgodziła się na przypisanie jej współautorstwa. W późniejszej wersji P3-K usunięto takie przypisanie, nie zmieniając samego plakatu.
+
+Dla każdej karty zaznacz, co jest wspólną czynnością i co z niej wynika. W P1 różne elementy przyjemności mogą należeć do tej samej wspólnej aktywności i się uzupełniać. W P2 przyjemność i użyteczność nie są wykluczającymi się kategoriami oceny współpracy. W P3 radość jednej osoby nie stanowi uzasadnienia przypisania autorstwa drugiej. Porównaj P3 z P3-K, wyodrębniając zmianę opisu, a nie zmianę wartości czy godności którejkolwiek postaci.
+
+W końcowej nocie wskaż, że dzielenie cenionych czynności w sensie Arystotelesa IX.12 nie oznacza obowiązku przyjęcia dokładnie takich samych powodów, zainteresowań i decyzji. Powszechny szacunek i dobrowolność pozostają koniecznym kryterium w naszym autorskim współczesnym zastosowaniu. Nie przypisujemy starożytnemu tekstowi wszystkich sformułowań dzisiejszych norm etycznych.
+
+#### ✍️ Stanowisko D. Ocena argumentu a godność człowieka (25 min)
+
+Fikcyjna broszura o przyjaźni przedstawia cztery twierdzenia: T1 „Przyjemność właściwa pewnej czynności może ją dopełniać”; T2 „Jeśli ktoś cieszy się działaniem, to działanie jest moralnie dobre”; T3 „W KKK1829 radość jest wymieniana jako owoc miłości”; T4 „Osoba, która nie deklaruje radości ze wspólnej czynności, ma niższą wartość i nie powinna uczestniczyć w projekcie”.
+
+Rozdziel twierdzenia filozoficzne, odwołanie do oficjalnej doktryny i nieuprawnione uogólnienia. T1 odwołuje się do Arystotelesa X.4–5. T3 podaje informację z katechizmu, ale nie jest prostym tłumaczeniem starożytnej teorii przyjemności. T2 i T4 wymagają odrzucenia zawartego w nich uogólnienia. Napisz własne poprawione zdanie dla każdego z nich i oznacz status: własna interpretacja w świetle źródła lub prosta parafraza. Dodatkowo sformułuj notę 140–180 słów, w której podsumujesz związek przyjemności i działania, uwzględniając konkretny przykład ze stanowiska B albo C. Nie oceniaj konkretnych relacji.
+
+#### Dodatkowe sprawdzenie: dwa kontrprzykłady i granice analogii
+
+Przygotuj dwie pary krótkich fikcyjnych opisów, które pozwolą podważyć niewłaściwe uogólnienia bez osądzania bohaterów. W pierwszej parze zachowaj tę samą czynność i ten sam rezultat, zmieniając zadeklarowaną relację przyjemności do działania. Możesz wykorzystać katalog: w sytuacji A ktoś czerpie radość z samego zestawiania wiadomości, w sytuacji B jedynie z otrzymanej później zakładki. Obie sytuacje kończą się identycznym wydrukiem. Dopisz, że nie wiemy, czy późniejsza korzyść była jedynym motywem. Wniosek: efekt nie wyznacza rodzaju przyjemności, a brak opisu motywu nie upoważnia do jego przypisania.
+
+W drugiej parze zachowaj ten sam rodzaj radości, np. z układania papierowych kształtów, lecz zmień aktualne zadanie. W sytuacji C układanie kształtów jest uzgodnionym celem twórczej pracowni. W D zadanie polega na porównywaniu dwóch źródeł, a układanie kształtów zajmuje całe przewidziane okno pracy. Przyjemność pozostaje opisana podobnie, jednak jej odniesienie do wykonywanego w danej chwili zadania się zmienia. Dopisz jeszcze wariant E, w którym grupa jawnie postanawia przeznaczyć osobną część spotkania na układanie kształtów. Wówczas mamy inny, uzgodniony cel; nie należy przypisywać tej czynności bezwzględnie złej wartości.
+
+Wyjaśnij na koniec, dlaczego te kontrprzykłady dotyczą logicznej poprawności wniosków o fikcyjnych opisach, a nie empirycznej tezy o psychologii wszystkich ludzi. Podaj w obu parach pole, którego nie potrafisz uzupełnić bez dodatkowego zapisu. Może to być nieznane znaczenie czynności dla drugiej osoby albo nieznany status wcześniejszego uzgodnienia. Zachowanie jawnej niewiadomej jest tutaj równie cenne jak uzyskanie poprawnego rozwiązania: chroni przed przypisaniem pewności tam, gdzie źródło opisuje tylko wybrany element rzeczywistości. W tym sensie powracamy do nadrzędnego tematu całego kursu, jakim jest prawda.
+
+#### ✅ Klucz i rubryka
+
+**A.** A1 potwierdza radość z rozmowy; A2 mówi o zeszycie, lecz nie wyczerpuje możliwych motywów; A3 zawiera oba aspekty; A4 jest dowodem wkładu tekstowego, nie deklaracją radości. Ten sam rezultat można osiągnąć z różnych powodów. 
+
+**B.** W B1 przyjemność jest związana z aktualnym działaniem, w B2 czynność zmieniła przedmiot i odciągnęła od planowanego celu, w B3 staje się odrębnym uzgodnionym zajęciem. Możliwa informacja: „Rozpoczęliśmy inną czynność przed ukończeniem porównania. Zdecydujmy, czy chcemy osobno zachować na nią przestrzeń”. Nie jest to żądanie zaniechania jakiegokolwiek spędzania czasu razem.
+
+**C.** P1 ukazuje zróżnicowanie wkładów w obrębie wspólnej aktywności, P2 różne zadeklarowane aspekty tego samego projektu. W P3 należy szanować brak zgody B na przypisanie autorstwa, a P3-K poprawia opis przy niezmienionym plakacie. Żaden plakat nie stanowi pomiaru przyjaźni.
+
+**D.** T1 jest filozoficzną tezą, T3 parafrazą katechizmu, T2 błędnym wnioskowaniem od przyjemności do dobra czynu, a T4 narusza uznanie niezależnej godności i dobrowolnego udziału. Poprawki: „Przyjemność może współwystępować z różnymi czynnościami, dlatego ocena dobra wymaga uwzględnienia samej czynności”; „Brak deklaracji radości nie uzasadnia osądu wartości człowieka”. Te zdania są autorską syntezą edukacyjną.
+
+- 0–2: rozróżnienie czynności i przyjemności właściwej lub obcej.
+- 0–2: oddzielenie rezultatu od motywu i respektowanie braku informacji.
+- 0–2: rozpoznanie zmiany aktualnego przedmiotu działania w B.
+- 0–2: opis różnorodnych wkładów i odrębnej decyzji w C.
+- 0–2: rozróżnienie filozofii Arystotelesa, oficjalnej nauki katolickiej i autorskiej interpretacji.
+- 0–2: nota bez przypisywania motywów, utraty godności lub wymuszenia bliskości.
+
+Ocena odnosi się do argumentacji, nie osoby, wiary czy prywatnych doświadczeń. 
+
+#### 🌍 Źródła i materiały uzupełniające
+
+- Arystoteles, *Etyka nikomachejska*, [księga IX](https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html), rozdział 12, oraz [księga X](https://classics.mit.edu/Aristotle/nicomachaen.10.x.html), rozdziały 4–5; dostępne historyczne przekłady EN.
+- [Tekst grecki, Ingram Bywater, księga X, Perseus](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0086.tlg010.perseus-grc2%3A10/), wydanie z 1894 r.; odnośnik, nie reprodukcja.
+- [KKK1804](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html) i [1829](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.html), EN, oficjalne nauczanie katolickie, odrębne od filozoficznych analiz.
+
+| Materiał publiczny | Autor/data/język |
+|---|---|
+| [Pleasures and Activities – Nicomachean Ethics book 10](https://www.youtube.com/watch?v=JQtMqAdAt1A) | Gregory B. Sadler, 16.01.2017, EN, komentarz filozoficzny. |
+| [Aristotle, Ethics book 10: What is the happiest life?](https://www.youtube.com/watch?v=gSg6-GIQ0Bo) | PhilosophyClassics, 17.10.2026, EN, krótkie streszczenie X. |
+| [Sobre Ética a Nicómaco](https://www.youtube.com/watch?v=GeQ0KbrxYOE) | Alexis Daniel Vaneskeheian, 03.10.2025, ES, omówienie filozoficzne. |
+
+Metadane sprawdzono 27.12.2026, region kanałów niepotwierdzony, nie oglądano materiałów ani nie ustalono licencji do powielania. Są to pomocnicze komentarze, nie źródła doktryny lub samodzielna podstawa tez. Wszystkie zadania dają się rozwiązać bez filmów; nie kopiujemy tekstów, nagrań, muzyki ani grafik.
+
+#### 📱 Interaktywny projekt – NIEOPERACYJNA SPECYFIKACJA H5P
+
+[Storyboard sześciu ekranów](przyjazn-aktywnosc-przyjemnosc-storyboard.md) jest jawną specyfikacją, a nie gotowym pakietem H5P. [Autorska niema animacja GIF](przyjazn-aktywnosc-przyjemnosc-rezultat.gif) pokazuje cztery kolejne wyróżnione pola, w jednokrotnym przebiegu; można ją pominąć. Statyczny SVG i powyższy tekst zawierają równoważne informacje. Nie potwierdzono bibliotek bogatego interaktywnego typu w tym kursie, nie wykonywano importu ani renderu Moodle.
+
 ### 2.3. Cnota i dobro drugiej osoby
 
 W arystotelesowskim modelu najpełniejszą kategorią jest przyjaźń osób dobrych, które życzą sobie nawzajem dobra ze względu na siebie. Obejmuje ona czas i wzajemne poznawanie, a nie jednorazowe oświadczenie. Również w takiej więzi może pojawiać się przyjemność i użyteczność, ale nie są jej wyłącznym powodem.
