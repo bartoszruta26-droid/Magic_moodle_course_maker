@@ -107,6 +107,38 @@ W dwóch wymyślonych kartach podano symboliczny wskaźnik ekspozycji o różnyc
 [7]: https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/radiation-quantities-and-units
 [8]: https://www.iaea.org/sites/default/files/18/02/rpop-roundtable-d.pdf#page=3
 
+## 8. Pracownia D. Obserwacja, wniosek i zalecenie
+
+Materiał edukacyjny [RadiologyInfo – How to Read Your Chest CT Report][9], przygotowywany przez ACR i RSNA, pomaga zrozumieć strukturę raportu. Rozdziela m.in. pytanie kliniczne, metodę badania, porównanie, ustalenia opisowe i podsumowanie. Nie wszystkie stwierdzenia w opisie mają jednakową wagę, a informacja o kolejnej ocenie nie jest tym samym co potwierdzenie rozpoznania. Uczestnik ćwiczy przełożenie słów radiologa na zrozumiałe pytania, zachowując stopień pewności oraz kontekst.
+
+### Stacja D1. Trzy koperty
+
+W pierwszej kopercie znajduje się fikcyjna informacja kliniczna o przewlekłym kaszlu. Druga zawiera opis zmiany, której przyczyny nie ustalono. Trzecia zawiera rekomendację rozmowy z lekarzem prowadzącym. Zespół uzupełnia trzy kolumny: co zgłoszono przed badaniem, co opisano w obrazie oraz co pozostało do rozstrzygnięcia. Dopiero po uzupełnieniu wszystkich kolumn przedstawia krótką ustną relację. Osoba słuchająca wskazuje, które zdanie może błędnie sugerować, że raport ustala przyczynę objawów.
+
+| Fragment fikcyjny | Kategoria informacji | Bezpieczne podsumowanie |
+|---|---|---|
+| „Przewlekły kaszel” | Informacja kliniczna | W raporcie podano taki powód badania. |
+| „Porównanie niedostępne” | Ograniczenie danych | Nie ma podstawy do oceny zmiany w czasie z tego opisu. |
+| „Nie można jednoznacznie scharakteryzować” | Ograniczenie interpretacji | Charakter zmiany pozostał nieustalony. |
+| „Do omówienia klinicznego” | Dalszy etap | Prowadzący powinien odnieść wynik do całej sytuacji. |
+
+### Stacja D2. Sześć kart decyzji
+
+| Karta | Modelowy scenariusz | Rozwiązanie |
+|---|---|---|
+| TK13 | W wywiadzie skierowania wpisano podejrzenie choroby, a student traktuje je jako rozpoznanie radiologa. | Oddzielić pytanie od wyniku; zacytować kategorię informacji. |
+| TK14 | W części opisowej wymieniono zmianę, a podsumowanie skupia się na innym aspekcie badania. | Zachować obie informacje; nie usuwać ustalenia ani nie dopisywać hierarchii bez potwierdzenia. |
+| TK15 | Raport pochodzi z placówki, która nie miała wcześniejszych obrazów. | Oznaczyć brak porównania; nie utożsamiać go ze stabilnością. |
+| TK16 | Sformułowanie o możliwej przyczynie zmieniono na pewne rozpoznanie. | Przywrócić stopień niepewności. |
+| TK17 | Wskazano potrzebę konsultacji, ale karta obiegu nie określa osoby odpowiedzialnej. | Ustalić drogę przekazania informacji; nie deklarować, że konsultacja odbyła się. |
+| TK18 | Osoba odczytała sam wynik i równocześnie wystąpiły objawy nagłego zagrożenia. | Nie opóźniać pomocy dla omówienia dokumentu; 112/999 w zagrożeniu. |
+
+### Stacja D3. Kontrola rozumienia
+
+Prowadzący przygotowuje modelową rozmowę: „W opisie jest zmiana, ale jej przyczyna nie została jednoznacznie określona. Czy możesz powiedzieć, które informacje zostały ustalone, a które wymagają rozmowy z zespołem?”. Odpowiedź uczestnika powinna wskazać różnicę między wynikiem obrazowania a rozpoznaniem, zachować informacje o porównaniu oraz wskazać kolejne uzgodnienie bez samodzielnego doboru badań. Dwa punkty za każdą kartę, dodatkowe cztery za precyzyjny przekaz. Ćwiczenie można zrealizować pisemnie; nie wykorzystuje się realnych dokumentów pacjentów.
+
+[9]: https://www.radiologyinfo.org/en/info/how-to-read-your-chest-ct-report
+
 ## Bibliografia
 
 1. U.S. FDA. Computed Tomography (CT). https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/computed-tomography-ct
@@ -118,5 +150,7 @@ W dwóch wymyślonych kartach podano symboliczny wskaźnik ekspozycji o różnyc
 
 7. FDA. [Radiation Quantities and Units](https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/radiation-quantities-and-units), EN, odczyt 27.12.2026.
 8. IAEA. [Roundtable D – Patient exposure monitoring](https://www.iaea.org/sites/default/files/18/02/rpop-roundtable-d.pdf#page=3), EN, odczyt 27.12.2026.
+
+9. RadiologyInfo (ACR/RSNA). [How to Read Your Chest CT Report](https://www.radiologyinfo.org/en/info/how-to-read-your-chest-ct-report), EN, sprawdzono 27.12.2026; odsyłacz bez reprodukcji.
 
 Status: opracowanie praktyczne; do niezależnej recenzji klinicznej i próbnego importu Moodle. Nie przeprowadzono rzeczywistych badań ani interpretacji obrazów pacjentów.
