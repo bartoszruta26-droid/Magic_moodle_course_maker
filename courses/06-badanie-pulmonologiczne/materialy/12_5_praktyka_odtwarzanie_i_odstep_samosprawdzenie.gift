@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::PULM_12_05_FORM_ODTWARZANIE_01::Co oznacza O w modelu? {
+=Próba przed pokazaniem klucza#Tak, odpowiedź jest samodzielna przed kluczem.
+~Kopiowanie klucza#Kopiowanie nie jest odtworzeniem.
+~Przegląd gotowej odpowiedzi#To może być L lub F.
+}
+
+::PULM_12_05_FORM_ODTWARZANIE_02::Co oznacza poprawna korekta po odsłonięciu klucza? {
+=Poprawiono zapis z dostępną informacją#Tak, odnotowano korektę.
+~Zawsze potwierdzono niezależną pamięć#Niezależna próba wymaga innych warunków.
+~Zakończono transfer#Transfer wymaga nowej konfiguracji.
+}
+
+::PULM_12_05_FORM_ODTWARZANIE_03::O w t1 i t4. Jaki odstęp? {
+=Trzy jednostki#Różnica czasu to trzy.
+~Cztery jednostki#Cztery to chwila drugiego zdarzenia.
+~Jedna jednostka#Jeden to chwila pierwszego zdarzenia.
+}
+
+::PULM_12_05_FORM_ODTWARZANIE_04::B2 i B3 mają ten sam czas zdarzeń. Co je odróżnia? {
+=Rodzaj aktywności L lub O#Tak, opis aktywności jest inny.
+~Liczba zdarzeń#Liczba zdarzeń jest identyczna.
+~Czas sprawdzenia#Czas sprawdzenia jest identyczny.
+}
+
+::PULM_12_05_FORM_ODTWARZANIE_05::Co oznacza brak zapisu C4? {
+=Brak danych o próbie#Tak, nie znamy wyniku.
+~Błędną odpowiedź#Błąd wymaga zaobserwowanej odpowiedzi.
+~Poprawną odpowiedź#Poprawność też wymaga danych.
+}
+
+::PULM_12_05_FORM_ODTWARZANIE_06::D3 zawiera nowy identyfikator według tej samej reguły. Co może sprawdzać? {
+=Transfer#Tak, zastosowanie w nowym układzie.
+~Wyłącznie kolor#Kolor nie jest celem pojęciowym.
+~Kopiowanie wcześniejszego wyniku#Nowa pozycja wymaga zastosowania reguły.
+}
+
+::PULM_12_05_FORM_ODTWARZANIE_07::Zmiana wyłącznie tła A1 oznacza co? {
+=Nie tworzy nowego zadania pojęciowego#Tak, zadanie pozostaje to samo.
+~Zawsze stanowi transfer#Transfer wymaga zmiany układu znaczeń.
+~Zapewnia niezależną odpowiedź#Warunki odpowiedzi trzeba odnotować.
+}
+
+::PULM_12_05_FORM_ODTWARZANIE_08::U ma O 4/4 i T 1/2, W ma O 3/4 i T 2/2. Co jest poprawne? {
+=Dwa profile różnią się między osiami#Tak, obie osie należy pokazać.
+~U jest lepsze pod każdym względem#U ma mniej poprawnych w T.
+~W nie wykazało transferu#W ma dwa poprawne transfery.
+}
+
+::PULM_12_05_FORM_ODTWARZANIE_09::P i Q mają ostatnią próbę t7, sprawdzenie t10. Ile jednostek upływa? {
+=Trzy#Tak, różnica wynosi trzy.
+~Siedem#Siedem to czas ostatniej próby.
+~Dziesięć#Dziesięć to chwila sprawdzenia.
+}
+
+::PULM_12_05_FORM_ODTWARZANIE_10::Czym różni się rozpoznanie od odtworzenia? {
+=Rozpoznanie przedstawia opcje, odtworzenie wymaga własnej odpowiedzi#Tak, dostępność odpowiedzi jest inna.
+~Nie ma różnicy w warunkach#Warunki mogą się różnić.
+~Rozpoznanie zawsze oznacza transfer#Transfer wymaga nowej konfiguracji.
+}
+
+::PULM_12_05_FORM_ODTWARZANIE_11::Jaki feedback najlepiej opisuje zamianę roli litery i liczby? {
+=Porównaj przypisanie obu składników z regułą#Tak, wskazuje rzeczową różnicę.
+~Nie masz pamięci#To nieuzasadniona ocena osoby.
+~Nie możesz wykonać zadania#Nie wynika to z jednego błędu.
+}
+
+::PULM_12_05_FORM_ODTWARZANIE_12::Co wolno wyprowadzić z papierowego planu? {
+=Opis zaplanowanych relacji i ograniczeń#Tak, model służy analizie pojęcia.
+~Zalecenie kliniczne#Nie jest to materiał kliniczny.
+~Uniwersalny odstęp dla wszystkich#Nie ustalono uniwersalnego odstępu.
+}
