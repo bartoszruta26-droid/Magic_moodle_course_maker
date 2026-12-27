@@ -1053,3 +1053,25 @@ Rzetelna ocena napięcia jest połączeniem wiedzy neurofizjologicznej, precyzyj
 ---
 
 **Najważniejszy wniosek:** prawidłowo przeprowadzona ocena napięcia mięśniowego wymaga badania w warunkach rozluźnienia, porównania ruchu wolnego i szybszego, oceny zakresu biernego oraz korelacji z siłą, odruchami, czuciem i funkcją. Skala porządkuje obserwację, ale nie zastępuje rozumowania klinicznego.
+
+## 29. Warsztat interpretacji porównywalności dokumentacji
+
+Materiał wyłącznie do analizy przygotowanych kart, bez wykonywania prób na uczestnikach. W ćwiczeniu nie przyjmujemy, że wynik skali mierzy samą spastyczność, ani że zmniejszenie oporu bezpośrednio oznacza poprawę funkcjonowania. [NICE NG236, zalecenia dotyczące rehabilitacji poudarowej](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations) ujmuje postępowanie wobec spastyczności w odniesieniu do celu rehabilitacji. Klasyfikacja [WHO ICF](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health) pozwala odrębnie opisywać funkcje ciała, aktywności, uczestniczenie i kontekst środowiskowy. Przegląd dotyczący MTS u dorosłych z zaburzeniami neurologicznymi (BMJ Open 2021;11:e050711) wskazuje na ograniczoną bazę dowodową dotyczącą właściwości pomiarowych dla kończyny górnej; nie uzasadnia automatycznego uogólnienia na inne populacje. [Tekst publikacji](https://bmjopen.bmj.com/content/11/12/e050711), CC BY-NC 4.0, wyłącznie odsyłacz.
+
+### 29.1. Karty z rozwiązaniami
+
+| Karta | Dane fikcyjne | Wniosek do udokumentowania |
+|---|---|---|
+| A | MAS 1+ w pierwszym raporcie, MTS w drugim | Nie odejmujemy kategorii od siebie; prosimy o identyfikację wersji i warunków. |
+| B | Dwa wpisy MAS 2, lecz różne pozycje i obserwatorzy | Zgodność kategorii nie dowodzi stabilności cechy; porównywalność ograniczona. |
+| C | Wynik skali taki sam, osoba zgłasza łatwiejsze ubieranie | Zapisujemy oddzielnie samoocenę funkcji, skalę i warunki. |
+| D | W drugim raporcie brak wpisu z powodu bólu | Nie zastępujemy braku zerem; odnotowujemy przyczynę i przekazujemy informację uprawnionemu zespołowi. |
+| E | Opis prawej kończyny w tekście, lewej w tabeli | Wskazujemy rozbieżność i prosimy autora o korektę; nie wybieramy strony intuicyjnie. |
+| F | Oceniono tę samą kategorię, ale po zmianie pomocy technicznej uczestnictwo wzrosło | Osobno opisujemy środowisko i udział w aktywności; nie wnioskujemy o zmianie mechanizmu neurologicznego. |
+
+### 29.2. Dwie stacje
+
+1. **Audyt śladu danych:** uczestnicy otrzymują karty A, B i E, zaznaczają skalę, stronę, warunki oraz pola wymagające potwierdzenia. Ocena: po punkcie za każde prawidłowe rozróżnienie.
+2. **Audyt funkcji i braków:** karty C, D i F należy przepisać w trzech kolumnach: wynik pomiaru, funkcja opisana przez osobę, ograniczenia wnioskowania. Nie wolno dopisywać wyników ani rekomendacji terapii.
+
+[Interaktywna infografika H5P: porównywalność napięcia](h5p/04_03_porownywalnosc_napiecia.h5p) — cztery hotspoty, porównanie obrazów, autorski GIF oraz trzy zadania z odpowiedziami. Alternatywa tekstowa: sześć kart i dwie stacje powyżej. Pakiet wymaga testu renderowania Moodle i recenzji klinicznej.

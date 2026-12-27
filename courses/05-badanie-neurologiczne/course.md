@@ -304,6 +304,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Ograniczenia badania przy bólu i zaburzeniach rozumienia poleceń
 
 ### 4.3. Napięcie mięśniowe
+- [Warsztat porównywalności dokumentacji i H5P](4_3_napiecie_miesniowe.md#29-warsztat-interpretacji-porównywalności-dokumentacji) — 6 kart, 2 stacje; recenzja i Moodle otwarte.
 - Napięcie spoczynkowe
 - Hipotonia i atonia
 - Spastyczność
