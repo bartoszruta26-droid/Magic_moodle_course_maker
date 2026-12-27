@@ -1,0 +1,71 @@
+::ENDO_FORM_5_03_ETYKIETA_01::Jaki napis R8 ma karta X równe cztery {
+=Minus cztery#Zawinięcie o osiem
+~Trzy#To wynik S8
+~Cztery#Nie należy do listy R8
+}
+
+::ENDO_FORM_5_03_ETYKIETA_02::Jaki napis S8 ma karta X równe minus pięć {
+=Minus cztery#Obcięcie do dolnej granicy
+~Trzy#To R8
+~Minus pięć#Nie należy do listy S8
+}
+
+::ENDO_FORM_5_03_ETYKIETA_03::Które liczby z tabeli A–L mają R8 równe zero {
+=Minus osiem, zero, osiem#Różnią się wielokrotnością ośmiu
+~Minus cztery i cztery#Te dają minus cztery
+~Wyłącznie zero#Istnieją trzy kandydatury
+}
+
+::ENDO_FORM_5_03_ETYKIETA_04::Co wiadomo z R8 równego minus trzy i X od minus dziesięciu do dziesięciu {
+=X może wynosić minus trzy lub pięć#Dwie wartości spełniają warunek
+~Tylko minus trzy#Pięć również pasuje
+~Tylko pięć#Minus trzy również pasuje
+}
+
+::ENDO_FORM_5_03_ETYKIETA_05::Jaki X zostaje dla Q po warunku dodatniości {
+=Cztery#Cztery jest dodatnie
+~Minus cztery#Nie spełnia warunku
+~Oba#Minus cztery nie pasuje
+}
+
+::ENDO_FORM_5_03_ETYKIETA_06::Jak ocenić U z etykietą minus trzy i X równym zero {
+=Sprzeczność warunków#Nie wolno samodzielnie wybierać błędnego pola
+~Na pewno numer to minus trzy#Nie potwierdzono poprawnej wartości
+~Na pewno napis to zero#Nie potwierdzono poprawnego napisu
+}
+
+::ENDO_FORM_5_03_ETYKIETA_07::Które reguły pasują do serii V1 {
+=Obie#Wnętrze wspólnej listy
+~Wyłącznie R8#S8 też pasuje
+~Wyłącznie S8#R8 też pasuje
+}
+
+::ENDO_FORM_5_03_ETYKIETA_08::Która pojedyncza reguła pasuje do V4 {
+=Żadna#Dwie pary wskazują różne reguły
+~R8#Drugi wpis nie pasuje
+~S8#Pierwszy wpis nie pasuje
+}
+
+::ENDO_FORM_5_03_ETYKIETA_09::Jaki napis U8 odpowiada R8 minus trzy {
+=Pięć#Nowa legenda zachowuje klasę
+~Minus trzy#To stary napis
+~Trzy#Nie jest odpowiednikiem
+}
+
+::ENDO_FORM_5_03_ETYKIETA_10::Czy zmiana legendy R8 na U8 dowodzi zmiany X {
+=Nie#Zmieniła się etykieta
+~Tak o osiem#Numer nie został przepisany
+~Tak przez zmianę znaku#Znak etykiety jest konwencją
+}
+
+::ENDO_FORM_5_03_ETYKIETA_11::Co można stwierdzić na podstawie N3 bez zakresu {
+=Obie historie N1 i N2 są zgodne#Dają identyczne napisy
+~Tylko N1#N2 również pasuje
+~Tylko N2#N1 również pasuje
+}
+
+::ENDO_FORM_5_03_ETYKIETA_12::Jaki napis S8 odpowiada X równemu pięć {
+=Trzy#Obcięcie do górnej granicy
+~Minus trzy#To R8
+~Pięć#Poza listą S8
+}
