@@ -1,0 +1,71 @@
+::ENDO_FORM_2_3_DATA_RAMA_01::R obejmuje 10 do 14 włącznie. Karta s9 r10. Co wynika? {
+=Przesunięcie później i dodatkowe zaliczenie#Różnica dat wprowadza kartę do R.
+~Przesunięcie wcześniej i wykluczenie#Kierunek jest odwrotny.
+~Nie zmieniła się data#Daty są różne.
+}
+
+::ENDO_FORM_2_3_DATA_RAMA_02::Karta s14 r15. Co wynika przy tym samym R? {
+=Późniejsza data wyklucza kartę z R#Przekroczono prawą granicę.
+~Późniejsza data zawsze dodaje kartę#Kierunek nie przesądza skutku.
+~Data nie zmienia statusu#Źródło jest w R, opis poza.
+}
+
+::ENDO_FORM_2_3_DATA_RAMA_03::Karta s11 r12. Co wynika? {
+=Data zmieniona, przynależność zgodna#Obydwie daty są w R.
+~Data identyczna#Daty się różnią.
+~Obie daty poza R#R obejmuje oba dni.
+}
+
+::ENDO_FORM_2_3_DATA_RAMA_04::O ile zmieniła się liczba w R przy jednym dodaniu i jednym wykluczeniu? {
+=Nie zmieniła się#Skutki netto się równoważą.
+~Wzrosła o dwa#Jedną kartę wykluczono.
+~Zmalała o dwa#Jedną kartę dodano.
+}
+
+::ENDO_FORM_2_3_DATA_RAMA_05::Czy równa liczebność oznacza równe ID? {
+=Nie, może nastąpić wymiana kart#Alfa daje kontrprzykład.
+~Tak zawsze#Liczba nie opisuje tożsamości.
+~Tak przy każdej późniejszej dacie#Kierunek nie dowodzi identyczności.
+}
+
+::ENDO_FORM_2_3_DATA_RAMA_06::Daty pozostają takie same, lecz zmieniono granicę R. Co zmieniono? {
+=Definicję zakresu#To nowa konwencja okresu.
+~Wszystkie daty źródłowe#Daty zachowano.
+~Tożsamość każdego zdarzenia#ID nie zostały zmienione.
+}
+
+::ENDO_FORM_2_3_DATA_RAMA_07::Data s nieznana, r12. Co wiadomo? {
+=r w R, s nieustalone#Nie mamy źródłowej daty.
+~s musi być poza R#Nieznane nie oznacza poza.
+~s musi być w R#Nie wolno dopisywać s.
+}
+
+::ENDO_FORM_2_3_DATA_RAMA_08::W spisie jest nowe E bez potwierdzonego odpowiednika. Czy uznać je za C? {
+=Nie bez informacji o tożsamości#To nowe lub niepotwierdzone ID.
+~Tak gdy liczby spisów są równe#Równa liczba nie dowodzi identyczności.
+~Tak gdy obie daty są w R#Data nie wyznacza tożsamości.
+}
+
+::ENDO_FORM_2_3_DATA_RAMA_09::T1 F10, T2 F9, żaden nie jest wzorcem. Co można stwierdzić? {
+=T2 podaje wcześniejszą datę niż T1#Porównanie zapisów jest możliwe.
+~T2 jest na pewno błędne#Brak wzorca do tego wniosku.
+~T1 jest na pewno prawdziwe#Nie podano pierwszeństwa.
+}
+
+::ENDO_FORM_2_3_DATA_RAMA_10::W R występują tylko B i C w źródle oraz A i C w opisie. Co jest wspólne? {
+=C#C należy do obu zbiorów.
+~A#A jest tylko w opisie R.
+~B#B jest tylko w źródle R.
+}
+
+::ENDO_FORM_2_3_DATA_RAMA_11::Czy przesunięcie daty zawsze zmienia przynależność? {
+=Nie, oba dni mogą należeć do R#Stacja A zawiera C.
+~Tak zawsze#Data może się różnić bez zmiany statusu.
+~Tak jeśli data jest późniejsza#Późniejsza data może pozostać wewnątrz.
+}
+
+::ENDO_FORM_2_3_DATA_RAMA_12::Czy można użyć modelu do oceny pamięci pacjenta? {
+=Nie, to czysto fikcyjne katalogi#Materiał nie zawiera rzeczywistych danych.
+~Tak po zamianie nazw#Zmiana nazwy nie tworzy podstawy klinicznej.
+~Tak po wykonaniu wszystkich stacji#Nie jest to badanie.
+}
