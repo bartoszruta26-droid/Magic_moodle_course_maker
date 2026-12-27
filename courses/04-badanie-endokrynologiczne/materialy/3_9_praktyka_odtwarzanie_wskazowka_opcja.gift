@@ -1,0 +1,71 @@
+::ENDO_FORM_3_09_WYD_01::Karta D zawiera wskazówkę i jawne nazwy opcji. Jak opisać format {
+=R ze wskazówką#Zachowuje obie cechy dokumentu.
+~O#Lista jest widoczna.
+~W bez opcji#Wydrukowane opcje nie znikają.
+}
+
+::ENDO_FORM_3_09_WYD_02::Co oznacza brak pola nagłówka w karcie E {
+=Format nieustalony#Nie znamy treści pola.
+~Na pewno brak podpowiedzi#Puste pole nie oznacza stwierdzonego braku.
+~Pełna lista opcji#Nie wiadomo czy lista istniała.
+}
+
+::ENDO_FORM_3_09_WYD_03::Które nazwy w A są zgodne z K1 {
+=ATR i FEN#Obie znajdują się w K1 i zapisie.
+~GOR i FEN#GOR nie należy do katalogu.
+~DOL i GOR#DOL nie został zapisany.
+}
+
+::ENDO_FORM_3_09_WYD_04::W J1 WELA jest {
+=Wybraną nazwą spoza L1#Jest w opcjach i wyborze lecz poza L1.
+~Niewybraną nazwą L1#Nie należy do L1.
+~Niedostępną opcją#Była wydrukowana.
+}
+
+::ENDO_FORM_3_09_WYD_05::W J1 SORA jest {
+=Nazwą L1 poza wydrukowanymi opcjami#SORA nie była udostępniona.
+~Niewybraną wydrukowaną opcją#Nie występuje na liście opcji.
+~Wybraną opcją#Nie ma w zapisie wyboru.
+}
+
+::ENDO_FORM_3_09_WYD_06::J1 oraz J2 mają identyczną liczbę wyborów. Co z tego wynika {
+=Nie przesądza to zgodności z L1#Trzeba porównać treść każdego wyboru.
+~Obydwie mają dwie zgodne nazwy#J1 ma jedną zgodną nazwę.
+~Obydwie zawierają ten sam wybór#Nazwy różnią się.
+}
+
+::ENDO_FORM_3_09_WYD_07::Co zmienia odniesienie J3 do L2 {
+=Przynależność RENA i WELA#Zmienia się katalog a nie wydruk.
+~Sam zapis odpowiedzi#Treść pozostaje stała.
+~Liczbę wszystkich opcji#Lista nadal ma osiem opcji.
+}
+
+::ENDO_FORM_3_09_WYD_08::Ile nazw pasuje do obu cech w L {
+=Jedna#Tylko WODNY ŁUK.
+~Dwie#Drugi obiekt wodny nie jest łukiem.
+~Cztery#Obie cechy zawężają zakres.
+}
+
+::ENDO_FORM_3_09_WYD_09::Co odróżnia L od M {
+=L ujawnia dwie cechy a M pełne opcje#To różne sposoby udostępnienia informacji.
+~Inna zapisana odpowiedź#Odpowiedź jest identyczna.
+~Brak jakiejkolwiek wskazówki w L#L zawiera obie cechy.
+}
+
+::ENDO_FORM_3_09_WYD_10::Która nazwa T3 jest zgodna z X2 {
+=BRZEG#BRZEG znajduje się w X2.
+~NURT#NURT znajduje się w X1.
+~Obie#Katalogi różnią się tymi nazwami.
+}
+
+::ENDO_FORM_3_09_WYD_11::Co ujawniono w korekcie T3-K {
+=Zestawienie dwóch wydruków bez przypisania nazw#Pochodzenie poszczególnych nazw nadal jest nieznane.
+~Dokładne źródło każdej nazwy#Tego nie ustalono.
+~Wyłącznie X2#Nie ustalono jednego katalogu.
+}
+
+::ENDO_FORM_3_09_WYD_12::Czy DZWON w U V i Z dowodzi kopii {
+=Nie sama nazwa nie ustala tożsamości dokumentów#Potrzebne są dodatkowe dane o źródle i wersji.
+~Tak zawsze#Identyczna treść jednego pola nie wystarcza.
+~Tak jeśli liczba nazw jest równa#Równe liczby nie dowodzą kopii.
+}
