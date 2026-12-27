@@ -161,6 +161,37 @@ W drugiej rundzie usuwa się wszystkie kolory z makiet. Grupa sprawdza, czy stan
 
 W fikcyjnym teście makiet 15 z 18 komunikatów wskazuje stan, 13 podaje możliwy kolejny krok, a 11 spełnia oba kryteria. Wyniki: 11/18 ≈ 61,1% dla obu kryteriów; (15+13−11)/18 ≈ 94,4% dla co najmniej jednego; jeden komunikat nie spełnia żadnego. Jest to wynik ćwiczenia na wymyślonych danych, nie wynik kontroli serwisu. Prowadzący proponuje korektę brakującego komunikatu i ponawia ocenę makiety, bez zmieniania ocen uczestników. W docelowym pilotażu należy wykorzystać fikcyjne role i odrębną instancję. Nie zastępujemy ankiety punktowanym H5P.
 
+## Warsztat E. Zachowanie wersji pytań i odrębność odpowiedzi
+
+[MoodleDocs 5.3 – Feedback templates][13] opisuje możliwość ponownego użycia zestawu pytań i eksportu samych pytań do formatu XML. Dokumentacja ostrzega, że skorzystanie z opcji usunięcia dotychczasowych elementów przy zastosowaniu szablonu może skutkować także usunięciem dotychczasowych odpowiedzi. Jest to powód do szczególnej ostrożności przed jakąkolwiek zmianą aktywności, która zebrała dane. Nie wolno utożsamiać kopii pytań z kopią odpowiedzi. [Building Feedback][14] przedstawia odrębne typy pytań oraz warunki ich prezentowania. Jeśli zmiana kolejności lub warunku wpływa na to, komu pokazano pytanie, porównanie odpowiedzi wymaga rozpoznania właściwego mianownika.
+
+### Pracownia E1. Dwie wersje fikcyjnego kwestionariusza
+
+Na papierowej karcie V1 znajduje się pytanie o czytelność wykładu. Karta V2 zawiera pytanie o dostępność diagramu. Zespół przygotowuje rejestr wersji i opisuje różnicę celu obu pytań. Nie używa wcześniejszych odpowiedzi jako wyników nowej wersji. Jeżeli pytanie ma być poprawione, prowadzący dokumentuje zmianę i uzgadnia odpowiedni sposób zachowania historii. Nie wykonujemy żadnego importu szablonu ani usuwania danych z rzeczywistej platformy.
+
+| Pole | Co należy zachować |
+|---|---|
+| Identyfikator pytania | Rozróżnienie pozycji w każdej wersji. |
+| Treść i warianty | Dokładne znaczenie oraz dopuszczalne odpowiedzi. |
+| Okres obowiązywania | Zakres czasu gromadzenia danych. |
+| Warunek wyświetlenia | Informację, komu pytanie faktycznie przedstawiono. |
+| Zestawienie | Liczebność odpowiedzi i ograniczenia porównania. |
+
+### Pracownia E2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AN19 | Eksport pytań określono jako pełną kopię ankiety z odpowiedziami. | Rozróżnić oba rodzaje informacji. |
+| AN20 | Zaproponowano zastąpienie aktywności, w której znajdują się odpowiedzi. | Nie wykonywać; najpierw ustalić skutki i właściwe uprawnienia. |
+| AN21 | Zmieniło się znaczenie pytania, ale połączono wyniki. | Zachować odrębne wersje i ocenić porównywalność. |
+| AN22 | Pytanie warunkowe nie było wyświetlane części osób. | Odróżnić brak wyświetlenia od pominiętej odpowiedzi. |
+| AN23 | Wersję roboczą przedstawiono jako opublikowaną. | Nie utożsamiać projektu z uruchomieniem. |
+| AN24 | Zestawienie ankiety służy do oceniania wyznawanych poglądów. | Zachować odrębny cel ewaluacji i ochronę prywatności. |
+
+### Pracownia E3. Mianownik pytania warunkowego
+
+W 30 fikcyjnych rekordach pytanie pokazano 18 osobom, odpowiedziało 15, z czego 9 wybrało „tak”. Udział odpowiedzi „tak” wśród ważnych odpowiedzi wynosi 9/15 = 60%, a kompletność wśród osób, którym pokazano pytanie, 15/18 ≈ 83,3%. Pozostałych 12 rekordów nie oznacza odpowiedzi przeczących. To modelowy audyt, nie wynik rzeczywistej ankiety. W autoryzowanym pilotażu należy sprawdzić warunki, role i zachowanie historii na fikcyjnych danych. Nie dokonujemy zmian konfiguracji, ocen ani progów.
+
 ## Źródła techniczne
 
 1. MoodleDocs. Survey activity (Moodle 4.3) [Internet]. [cyt. 24.12.2026]. https://docs.moodle.org/403/en/Survey_activity
@@ -186,5 +217,11 @@ W fikcyjnym teście makiet 15 z 18 komunikatów wskazuje stan, 13 podaje możliw
 
 [11]: https://docs.moodle.org/503/en/Feedback_settings
 [12]: https://www.w3.org/WAI/tutorials/forms/notifications/
+
+13. MoodleDocs 5.3. [Feedback templates][13], EN.
+14. MoodleDocs 5.3. [Building Feedback][14], EN. Odczyt 28.12.2026.
+
+[13]: https://docs.moodle.org/503/en/Feedback_templates
+[14]: https://docs.moodle.org/503/en/Building_Feedback
 
 **Warunek gotowości:** konfiguracja aktywności i próba na testowej roli uczestnika w docelowej wersji Moodle pozostają do wykonania. Instrukcja nie potwierdza importu, anonimowości ani uruchomienia ankiety.
