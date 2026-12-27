@@ -127,6 +127,36 @@ Przygotuj trzyzdaniowy modelowy przekaz, który zachowuje rozpoznanie z dokument
 
 [6]: https://www.monash.edu/__data/assets/pdf_file/0003/3379521/Evidence-Based-Guidelines-2023.pdf#page=32
 
+## 7.3. Pracownia F. Obciążenie związane z cukrzycą, lęk i objawy depresyjne
+
+W [ADA Standards of Care 2027, rozdział 5, zalecenia 5.43–5.46][2] odrębnie opisano obciążenie emocjonalne związane z życiem z cukrzycą (diabetes distress), objawy lękowe, obawę przed hipoglikemią oraz objawy depresyjne. Współwystępowanie tych problemów nie oznacza, że są tożsame lub że można ich przyczynę przypisać jednemu parametrowi glikemii. Aktualizacja [Summary of Revisions 2027][7] wskazuje również potrzebę potwierdzenia dodatniego przesiewu lęku lub depresji właściwą oceną diagnostyczną. Są to amerykańskie wytyczne kliniczne dotyczące opieki diabetologicznej, nie instrukcja samodzielnego prowadzenia przesiewu ani ustalania częstotliwości kontroli u rzeczywistych osób.
+
+### Stacja F1. Cztery odrębne pola informacji
+
+W modelowej rozmowie osoba opisuje trudności związane z codziennymi wymaganiami opieki, a inny dokument zawiera tylko syntetyczny parametr laboratoryjny. Uczestnik rozdziela relację o obciążeniu, zgłoszone obawy, wpływ na funkcjonowanie i wynik badania. Nie rozpoznaje depresji na podstawie samej liczby obowiązków ani nie interpretuje parametru jako miernika dobrostanu psychicznego. W drugiej rundzie karta zawiera fikcyjny dodatni wynik przesiewu, bez oceny diagnostycznej. Należy zachować status wyniku i wskazać potrzebę właściwej pomocy. Nie pytamy uczestników o ich prywatne doświadczenia i nie wypełniamy rzeczywistych kwestionariuszy.
+
+| Pole | Granica wnioskowania |
+|---|---|
+| Obciążenie związane z chorobą | Nie jest synonimem indywidualnego rozpoznania depresji. |
+| Obawa przed hipoglikemią | Nie stanowi potwierdzenia, że doszło do hipoglikemii. |
+| Wynik przesiewu | Wymaga interpretacji i właściwej dalszej oceny. |
+| Parametr glikemii | Nie jest bezpośrednim pomiarem nastroju. |
+
+### Stacja F2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| HP19 | Obciążenie codziennymi zadaniami utożsamiono z depresją. | Rozdzielić doświadczenie i rozpoznanie. |
+| HP20 | Zgłoszenie obawy przed hipoglikemią uznano za potwierdzenie epizodu. | Zachować relację, odrębnie oznaczyć brak danych o epizodzie. |
+| HP21 | Zmianę parametru laboratoryjnego uznano za pełną ocenę poprawy nastroju. | Rozróżnić wyniki somatyczne i samopoczucie. |
+| HP22 | Dodatni wynik przesiewu lęku opisano jako rozpoznanie. | Przywrócić status przesiewu i wskazać właściwą ocenę. |
+| HP23 | Trudność w organizacji opieki przypisano brakowi chęci. | Zachować neutralną relację i zwrócić uwagę na bariery. |
+| HP24 | W fikcyjnej karcie wystąpiło bezpośrednie niebezpieczeństwo samobójcze. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999; nie odraczać do oceny endokrynologicznej. |
+
+W 25 fikcyjnych rekordach 19 zawiera relację o samopoczuciu, 16 opis funkcjonowania, 13 oba pola. Oba: 52%; co najmniej jedno: 22/25 = 88%; trzy nie zawierają żadnego. To audyt danych, nie odsetek zaburzeń psychicznych. Po dwa punkty za kartę i cztery za obliczenia oraz ograniczenia. Dotychczasowy H5P pozostaje powiązany z warsztatem, bez zmian.
+
+[7]: https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes
+
 ## 8. Bibliografia (Vancouver)
 
 1. NICE. Thyroid disease: assessment and management. NG145. https://www.nice.org.uk/guidance/ng145/chapter/recommendations
@@ -138,4 +168,6 @@ Przygotuj trzyzdaniowy modelowy przekaz, który zachowuje rozpoznanie z dokument
 
 6. Monash University et al. International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome 2023, sekcja 2.2. [EN][6], odczyt 27.12.2026; bez reprodukcji dokumentu.
 
-Źródła sprawdzono 24 i 27.12.2026. Materiał do recenzji klinicznej oraz próby importu Moodle. Nie wykonano rzeczywistych badań ani leczenia.
+7. American Diabetes Association. [Summary of Revisions: Standards of Care in Diabetes—2027][7]. Diabetes Care. 2027;50(Suppl 1), EN. Odczyt 28.12.2026.
+
+Źródła sprawdzono 24, 27 i 28.12.2026. Materiał do recenzji klinicznej oraz próby importu Moodle. Nie wykonano rzeczywistych badań ani leczenia.
