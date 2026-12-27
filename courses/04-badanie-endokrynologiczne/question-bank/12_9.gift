@@ -1,0 +1,71 @@
+::ENDO_12_09_OCENA_SKALA_STREFA_01::Zmiana wierszy na kolumny przy tej samej liczbie grup to przykład czego? {
+=Efektu strefowania#Zmieniono konfigurację jednostek.
+~Zmiany źródłowych wartości#Pola pozostały takie same.
+~Zwiększenia liczby grup#Liczba grup się nie zmieniła.
+}
+
+::ENDO_12_09_OCENA_SKALA_STREFA_02::Połączenie czterech pól w jedną grupę ilustruje co? {
+=Efekt skali#Zmniejszono liczbę jednostek.
+~Zmianę etykiet pól#Identyfikatory się nie zmieniły.
+~Odtworzenie danych#Grupowanie traci szczegóły.
+}
+
+::ENDO_12_09_OCENA_SKALA_STREFA_03::Co pozostaje przy poprawnym pełnym rozłącznym grupowaniu? {
+=Suma wszystkich pól#Każde pole policzono raz.
+~Rozstęp średnich grup#Rozstęp może się zmienić.
+~Każda średnia grupy#Skład grup może się zmienić.
+}
+
+::ENDO_12_09_OCENA_SKALA_STREFA_04::Czy równe średnie kolumn dowodzą równości wszystkich pól? {
+=Nie#Różne konfiguracje dają tę samą średnią.
+~Tak zawsze#Przykład temu przeczy.
+~Tak przy dwóch polach#Dwa pola mogą mieć odmienne wartości.
+}
+
+::ENDO_12_09_OCENA_SKALA_STREFA_05::A 4, grupa pozostałych pięciu pól po 8. Jaka jest średnia dwóch grup? {
+=6#Dwie grupy mają równe wagi.
+~7 i jedna trzecia#To średnia wszystkich pól.
+~8#To średnia drugiej grupy.
+}
+
+::ENDO_12_09_OCENA_SKALA_STREFA_06::Co daje ważenie średnich grup liczbą pól? {
+=Średnią wszystkich pól#Wagi odpowiadają liczbie jednostek źródłowych.
+~Zawsze zwykłą średnią dwóch grup#Przy nierównych grupach wyniki mogą się różnić.
+~Rozstęp grup#Rozstęp to inna miara.
+}
+
+::ENDO_12_09_OCENA_SKALA_STREFA_07::Dwa pola w grupie mają średnią 8. Co można odzyskać? {
+=Sumę 16#Mnożymy średnią przez liczbę pól.
+~Obie wartości 8#To jedna z wielu możliwości.
+~Dokładny rozstęp pól#Nie znamy wartości pól.
+}
+
+::ENDO_12_09_OCENA_SKALA_STREFA_08::Czy spis A B B D jest pełnym pokryciem A B C D? {
+=Nie, B powielono i C pominięto#Tożsamość pól ma znaczenie.
+~Tak, ma cztery pozycje#Liczba pozycji nie dowodzi pokrycia.
+~Tak, jeśli suma jest zgodna#Zgodna suma może maskować błąd.
+}
+
+::ENDO_12_09_OCENA_SKALA_STREFA_09::Czy powielone i pominięte pola o tej samej liczbie mogą dać zgodną sumę? {
+=Tak#Wartości się znoszą rachunkowo, lecz zakres jest inny.
+~Nie nigdy#Przykład z równą liczbą wykazuje możliwość.
+~Tylko w danych rzeczywistych#To możliwe na fikcyjnym papierze.
+}
+
+::ENDO_12_09_OCENA_SKALA_STREFA_10::Dwa raporty mają sumę 24 przy różnych grupach. Co wiadomo? {
+=Zgodność sumy, nie tożsamość pól#Odróżnij podsumowanie i dane źródłowe.
+~Dokładny układ pól#Wiele tablic spełnia ograniczenie.
+~Który raport jest fałszywy#Różne grupowania mogą być zgodne.
+}
+
+::ENDO_12_09_OCENA_SKALA_STREFA_11::Czy jedna hipotetyczna tablica zgodna z raportami jest odzyskanym źródłem? {
+=Nie, to możliwy kontrprzykład#Nie dowodzi rzeczywistego pochodzenia.
+~Tak zawsze#Zgodność ograniczeń nie jest tożsamością.
+~Tak gdy średnia jest znana#Średnia nie odtwarza źródła.
+}
+
+::ENDO_12_09_OCENA_SKALA_STREFA_12::Czy liczby z tej planszy opisują narażenie człowieka? {
+=Nie, to umowne znaki#Nie ma żadnych danych rzeczywistych.
+~Tak gdy znamy strefy#Strefy są fikcyjne.
+~Tak po pełnej punktacji#Punktacja to ćwiczenie.
+}
