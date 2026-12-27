@@ -1281,4 +1281,21 @@ Rzetelne badanie pourazowe nie polega na mechanicznym wypełnieniu skali. Polega
 
 ---
 
+### 23.1. Warsztat: informacja przekazana po wcześniejszej ocenie urazu
+
+[NICE NG232, sekcje 1.9–1.10](https://www.nice.org.uk/guidance/ng232/chapter/Recommendations) (EN) opisuje znaczenie pogorszenia neurologicznego i odpowiednich informacji przy wypisie po urazie głowy. [CDC: Symptoms of Mild TBI and Concussion](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/) (EN) podkreśla, że część objawów może pojawić się z opóźnieniem i że objawy alarmowe wymagają natychmiastowej pomocy. Oba źródła odczytano 27.12.2026. Nie przeprowadzamy rzeczywistych badań po urazie, nie poruszamy szyją i nie kwalifikujemy do powrotu do aktywności. W sytuacji faktycznego zagrożenia życia lub zdrowia należy zapewnić odpowiednią pilną pomoc, w Polsce 112/999.
+
+| Karta | Modelowy zapis | Weryfikacja |
+|---|---|---|
+| PU1 | Wcześniejszy opis stabilnego stanu, później zgłoszone nowe objawy. | Oznacz odrębne czasy; wcześniejszy zapis nie rozstrzyga aktualnej sytuacji. |
+| PU2 | Świadek nie zna dokładnej godziny urazu. | Zapisz przybliżony czas i jego źródło, nie zgaduj. |
+| PU3 | Po wypisie zgłoszono nasilający się ból głowy. | W sytuacji realnej pilna ocena, bez odkładania pomocy dla odczytu starego wyniku. |
+| PU4 | Dokument zawiera instrukcję, lecz brak potwierdzenia jej odbioru. | Rozdziel przygotowanie materiału i potwierdzony odbiór. |
+| PU5 | Nowa trudność mówienia lub wybudzenia. | Przy realnym alarmie natychmiastowa pomoc. |
+| PU6 | Brak stwierdzonego wyniku jednego elementu badania. | Zapisz ograniczenie; nie zastępuj braku wynikiem prawidłowym. |
+
+Przygotuj cztery pola: czas urazu, wcześniejsza informacja, aktualna zmiana, właściwe przekazanie. Nie formułuj rozpoznania z kart ani nie proponuj postępowania poza uprawnieniami.
+
+**[Interaktywny H5P do pilotażu](h5p/10_08_cztery_pola_chronologii_pourazowej.h5p)**: klikana infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela PU1–6. Content-only, zależności w manifeście; bez testu Moodle. Materiał do recenzji neurologa i lekarza medycyny ratunkowej.
+
 **Uwaga redakcyjna:** kryteria obrazowania przytoczono z NICE NG232 i NG41, standard ISNCSCI z oficjalnego arkusza ASIA–ISCoS, wydanie 9. z 2026 r., a zalecenia dotyczące ostrego urazu rdzenia z wytycznych AO Spine/Praxis. Różnice między systemami ochrony zdrowia, populacjami i lokalnymi protokołami należy uwzględnić przed zastosowaniem zaleceń w praktyce.
