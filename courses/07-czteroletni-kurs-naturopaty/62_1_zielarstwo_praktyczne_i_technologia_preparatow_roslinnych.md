@@ -114,6 +114,40 @@ W kartach kursowych wpisujemy identyfikator źródła, status informacji i pytan
 [H5P — cztery pola specyfikacji](h5p/62_01_cztery_pola_specyfikacji.h5p): autorska klikana infografika, czteroklatkowa animacja GIF bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela ZT1–6. Pakiet wymaga bibliotek z manifestu, import i renderowanie Moodle nieprzetestowane. Nie służy dopuszczaniu produktów do użycia.
 
 
+## 8. Pracownia E — monografia unijna, raport oceny i dokumentacja produktu
+
+W praktyce analizy informacji o preparatach roślinnych trzeba rozróżnić dokumenty naukowe, dokumenty jakości oraz dokumenty dotyczące określonego produktu. [EMA, European Union monographs and list entries][6] opisuje rolę monografii HMPC, które odnoszą się do określonych substancji i preparatów roślinnych. Raport oceny przedstawia podstawę naukową wniosków, natomiast monografia systematyzuje uzgodnioną ocenę. Nie jest ona dowodem rejestracji każdego produktu o podobnej nazwie botanicznej. Odpowiednia informacja o konkretnym produkcie powstaje w ramach właściwej procedury regulacyjnej.
+
+### Stanowisko E1. Dwie ścieżki i granice przenoszenia wniosków
+
+EMA odróżnia ugruntowane zastosowanie lecznicze (well-established use), dla którego wymagana jest odpowiednia podstawa skuteczności i bezpieczeństwa, od tradycyjnego zastosowania (traditional use), w którym odmienna jest podstawa oceny skuteczności. W obu przypadkach dokumentacja jakości pozostaje konieczna [7]. Nie przedstawiaj tradycyjnego stosowania jako równoznacznego z dowodem skuteczności uzyskanym z badań klinicznych o wysokiej jakości. Każdy preparat wymaga rozpatrzenia w odpowiednim zakresie; nawet wspólna roślina nie upoważnia do ekstrapolacji wyników z jednego preparatu na inny.
+
+| Dokument | Pytanie, na które odpowiada | Błąd interpretacyjny |
+|---|---|---|
+| Monografia HMPC | Jaki zakres preparatów i danych oceniono? | Uznanie całego gatunku za uniwersalnie skuteczny |
+| Raport oceny | Jaka jest podstawa i niepewność wniosków? | Pomijanie ograniczeń badań |
+| Specyfikacja | Jakie cechy jakości są określone dla danego produktu? | Uznanie kryterium jakości za dowód skuteczności |
+| Informacja produktu | Jakie informacje zatwierdzono dla danego produktu? | Kopiowanie opisu na niezweryfikowany produkt |
+
+### Stanowisko E2. Sześć kart porównania zakresu
+
+Pracujemy na nazwach umownych A, B i C, bez receptur, składów rzeczywistych produktów i danych osób.
+
+1. Monografia wymienia preparat A, materiał promocyjny wskazuje preparat B. **Rozwiązanie:** brak potwierdzenia tożsamości zakresu; nie przenosić automatycznie wniosków.
+2. Raport oceny opisuje niewielkie badanie i znaczne ograniczenia, reklama mówi o bezspornym dowodzie. **Rozwiązanie:** oddzielić wnioski od reklamy i opisać niepewność.
+3. Preparat C występuje w kartach jakości, lecz brak właściwego dokumentu dotyczącego statusu. **Rozwiązanie:** nie nadawać statusu regulacyjnego na podstawie samej specyfikacji.
+4. Projekt monografii przedstawiono jako finalną wersję. **Rozwiązanie:** odczytać status, wersję i datę na stronie wydawcy; projektu nie utożsamiać z przyjętym tekstem.
+5. Monografia HMPC została użyta do reklamy fikcyjnego suplementu jako leku. **Rozwiązanie:** rozróżnić kategorie; EMA w dokumencie Q&A [8] ogranicza zastosowanie regulacyjne monografii do produktów leczniczych.
+6. Konsument chce zamienić zalecone leczenie na preparat o podobnej nazwie. **Rozwiązanie:** nie potwierdzać zamienności, przekazać potrzebę omówienia dokładnego produktu z lekarzem lub farmaceutą.
+
+### Stanowisko E3. Kontrola jakości wniosków
+
+Uczestnik sporządza krótki rejestr: dokument, wersja, zakres, wniosek, informacja brakująca. Każda karta otrzymuje po dwa punkty za trafne odróżnienie dokumentu i wniosku. Różnicę pomiędzy ścieżkami należy wyjaśnić własnymi słowami. Oceniane są rzetelność odczytu i zachowanie granic roli, nie dopuszczenie preparatu ani udzielanie porady. Zachowujemy [istniejące ćwiczenie H5P](h5p/62_01_cztery_pola_specyfikacji.h5p) do powtórki dokumentacji jakości; alternatywą jest tabela oraz karty.
+
+[6]: https://www.ema.europa.eu/cs/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries
+[7]: https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products
+[8]: https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/questions-answers-european-union-framework-traditional-herbal-medicinal-products-including-those-non-european-tradition_en.pdf
+
 ## Bibliografia
 
 1. EMA HMPC. *Good agricultural and collection practice for starting materials of herbal origin*, revision 1. 2025. [Wytyczna](https://www.ema.europa.eu/en/scientific-guidelines/good-agricultural-collection-practice-starting-materials-herbal-origin).
@@ -122,5 +156,9 @@ W kartach kursowych wpisujemy identyfikator źródła, status informacji i pytan
 4. EMA. *Herbal medicinal products*. [Informacje regulacyjne](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products).
 
 5. EMA. [Guideline on specifications, revision 3](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-specifications-test-procedures-and-acceptance-criteria-herbal-substances-herbal-preparations-and-herbal-medicinal-productstraditional-herbal-medicinal-products-revision-3_en.pdf), sekcje 3.3–3.5, EN; odsyłacz sprawdzono 27.12.2026.
+
+6. EMA. European Union monographs and list entries. [Materiał](https://www.ema.europa.eu/cs/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries); wersja strony lokalizowana CS, dostępny opis EN.
+7. EMA. Herbal medicinal products. [Opis ścieżek regulacyjnych](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products), EN.
+8. EMA HMPC. Questions and answers on the European Union framework for traditional herbal medicinal products. Rev. 1, 2023. [Dokument](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/questions-answers-european-union-framework-traditional-herbal-medicinal-products-including-those-non-european-tradition_en.pdf), EN. Pozycje 6–8 sprawdzono 27.12.2026; tylko odsyłacze, nie redystrybucja.
 
 Źródła 1–4 sprawdzono 24.12.2026. Recenzja farmaceutyczna i kliniczna oraz import Moodle pozostają otwarte.
