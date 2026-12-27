@@ -118,6 +118,37 @@ Jeśli system wymaga dodatkowego zatwierdzenia, samo zapisanie pliku nie oznacza
 
 [H5P — teza, źródło, granice i oddanie](h5p/przygotowanie_eseju.h5p): nieoceniane autorskie ćwiczenie, klikana infografika, cztery etapy i trzy pytania z objaśnieniami. GIF: cztery klatki/3,2 s bez zapętlenia. Autor: opracowanie kursowe z pomocą ChatGPT, 27.12.2026; bez cudzych zdjęć i muzyki; odrębna licencja publiczna nieustalona. Alternatywa tekstowa: tabela EE1–6 oraz kontrola poniżej. Pakiet content-only, zależności w manifeście; działanie i dostępność na platformie do weryfikacji.
 
+## Pracownia II – od tezy do uzasadnionej korekty
+
+[OpenStax, Writing Philosophy Papers 2.6](https://openstax.org/books/introduction-philosophy/pages/2-6-writing-philosophy-papers) przedstawia znaczenie jasno sformułowanej tezy, dowodów i uwzględnienia kontrargumentów. W tym zadaniu teza ma dotyczyć określonej sytuacji oraz racji przemawiających za działaniem, zamiast sprowadzać się do deklaracji, że prawda jest ważna. Formułując argument, uczestnik nie musi ujawniać światopoglądu ani osobistych doświadczeń. Ważne jest to, czy poprawnie odczytał źródło i zdołał uzasadnić wniosek.
+
+### Stacja A. Trzy robocze zdania
+
+W fikcyjnej redakcji szkolnego biuletynu pojawił się niezweryfikowany opis zdarzenia. Bohater ma możliwość oznaczenia braku danych, sprawdzenia źródła lub pozostawienia opisu bez zmian. Najpierw uczestnik proponuje zdanie opisujące problem, potem tezę o właściwym postępowaniu i wreszcie rację, która tę tezę wspiera. Na przykład opis wskazuje brak potwierdzenia, teza dotyczy potrzeby sprostowania po ustaleniu faktów, a racja odnosi się do ochrony odbiorców przed nieuzasadnionym wnioskiem. Nie rozstrzygamy intencji redaktora. Zastrzeżenie: korekta nie powinna ujawniać zbędnych poufnych informacji. [KKK 2488–2489](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html) ujmuje prawdomówność w powiązaniu z miłością, bezpieczeństwem i prywatnością. To źródło moralne, nie indywidualna opinia prawna.
+
+| Element | Funkcja w eseju | Pytanie samooceny |
+|---|---|---|
+| Opis | Określa stan wiedzy | Czy odróżniłem fakty od relacji? |
+| Teza | Wyznacza rozważane stanowisko | Czy można się z nim rzeczowo spierać? |
+| Racja | Uzasadnia tezę | Czy rzeczywiście odnosi się do wniosku? |
+| Kontrargument | Ujawnia ważne ograniczenie | Czy wiernie przedstawiłem odmienny pogląd? |
+| Odpowiedź | Ocenia zastrzeżenie | Czy nie przypisałem rozmówcy winy? |
+
+### Stacja B. Sześć kart redakcyjnych
+
+| Karta | Modelowy problem | Kierunek korekty |
+|---|---|---|
+| EE7 | Teza powtarza temat, nie przedstawia stanowiska. | Zawęzić ją do określonego problemu i racji. |
+| EE8 | Parafraza ma cudzysłów, choć nie jest dosłownym cytatem. | Usunąć mylące oznaczenie i podać źródło. |
+| EE9 | Wniosek opiera się jedynie na większości głosów. | Dodać uzasadnienie odnoszące się do samej tezy. |
+| EE10 | Kontrargument sprowadzono do obraźliwej etykiety. | Przedstawić najsilniejszą rację przeciwną bez oceny osoby. |
+| EE11 | W uzasadnieniu pojawia się rzeczywista historia zdrowotna innej osoby. | Zastąpić ją całkowicie fikcyjną kartą; chronić prywatność. |
+| EE12 | W zakończeniu pojawia się nowa przesłanka bez wyjaśnienia. | Przenieść ją do rozwinięcia i ocenić jej znaczenie albo usunąć. |
+
+### Stacja C. Próba redakcji w modelowej punktacji
+
+Przygotuj fikcyjną kartę kontroli pięciu istniejących kryteriów; nie wpisujemy rzeczywistych ocen. Model ma 15/20 za temat, 22/30 za refleksję, 16/20 za źródła, 12/15 za strukturę i 11/15 za język. Suma wynosi 76/100. W innym modelu 20/20, 15/30, 18/20, 12/15 i 11/15 również daje 76/100. Równa suma nie przesądza, że prace mają te same mocne strony i potrzeby poprawy. W szczególności nie mierzymy religijności, osobistej otwartości ani gotowości do ujawnienia poufnych informacji. Zespół formułuje objaśnienie dla każdego kryterium, bez zmieniania istniejących wag. Rozbieżności progu poprawkowego i objętości pozostają do uzgodnienia z prowadzącym. Ani modelowa suma, ani dokonane tutaj rachunki nie są wynikami rzeczywistego Moodle. Dotychczasowy H5P pozostaje bez zmian; karty EE7–12 są uzupełnieniem tekstowym. Źródła odczytano 27.12.2026.
+
 ## Uzgodnienia dla prowadzącego (przed publikacją)
 
 | Pole | Rozbieżność lub status | Wymagane uzgodnienie |
