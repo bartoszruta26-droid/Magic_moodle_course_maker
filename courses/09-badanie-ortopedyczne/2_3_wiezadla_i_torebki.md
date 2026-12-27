@@ -116,11 +116,43 @@ Prowadzący przekazuje dwie abstrakcyjne ilustracje, jedną z równoległymi lin
 
 W fikcyjnych materiałach jeden diagram ma opis „model pojęciowy”, a drugi skalę liniową, lecz żaden nie dotyczy konkretnego żywego stawu. Zespół ma wskazać, co wynika z metryki, a co z niej nie wynika. Uczestnik nie dokonuje przeliczeń na właściwości tkanek ani nie planuje obciążeń. W 24 kartach 17 opisuje kierunek, 15 nazwę modelu, 12 oba pola. Udziały to 70,8%, 62,5%, 50%, co najmniej jedno 20/24 (83,3%). Cztery karty nie mają żadnego. To audyt ilustracji, nie miernik zdrowia. Wcześniejszy H5P pozostaje powiązany z warsztatem stabilności; nowe stacje stanowią rozszerzenie tekstowe.
 
+### Stacja L. Obrazowanie kości i tkanek miękkich – zakres informacji
+
+W badaniach obrazowych stawu poszczególne metody dostarczają odmiennych informacji o tkankach. [ACR Appropriateness Criteria, Acute Trauma to the Knee][4] omawia u klinicystów odmienne pytania dotyczące urazów kostnych i struktur wewnątrzstawowych. Źródło opisuje między innymi rolę rezonansu magnetycznego w ocenie uszkodzeń więzadeł oraz zastrzega zależność doboru obrazowania od sytuacji klinicznej. Nie wynika z tego, że każdy uraz wymaga rezonansu ani że brak stwierdzonego złamania w opisie RTG wyklucza uszkodzenie wszystkich tkanek miękkich. W ćwiczeniu nie dobieramy badań, nie odczytujemy rzeczywistego obrazu MRI i nie stawiamy rozpoznania.
+
+| Fikcyjna karta | Zakres opisu | Granica wnioskowania |
+|---|---|---|
+| A | Opis radiograficzny bez stwierdzonego złamania | Nie dowodzi prawidłowej funkcji wszystkich struktur |
+| B | Raport MR dotyczący określonej struktury | Nie jest pomiarem możliwości funkcjonalnych osoby |
+| C | Relacja o trudnościach podczas czynności | Nie jest opisem położenia więzadła |
+| D | Notatka o planowanym badaniu | Nie jest wynikiem zrealizowanego badania |
+
+W modelu A i B różnią się datą, metodą i zakresem. Uczestnik podaje w jednym zdaniu, czego dotyczy każdy opis, a następnie wskazuje brak podstaw do pełnego porównania. Nie uzupełnia informacji o stanie więzadła na podstawie samego słowa „prawidłowy”. W przypadku występowania rozbieżności opisów zachowuje oba wnioski wraz ze źródłami, zamiast usuwać jeden samodzielnie.
+
+### Stacja M. Sześć kart decyzji o zakresie opisu
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WT19 | Brak złamania w raporcie oznaczono jako brak każdego urazu. | Rozdzielić zakres obrazu od domniemanego stanu wszystkich tkanek. |
+| WT20 | Opis dotyczy innego stawu niż wskazuje nagłówek karty. | Zgłosić rozbieżność nazwy; nie poprawiać przez domysł. |
+| WT21 | Raport MR podaje cechę strukturalną, ale brak oceny funkcji. | Nie zastępować relacji funkcjonalnej samym obrazem. |
+| WT22 | W raporcie występuje określenie „ograniczona ocena”. | Zachować ograniczenie zamiast dopisywać stan prawidłowy. |
+| WT23 | Przekazano plan badania bez wyniku. | Oznaczyć brak potwierdzonego wykonania i wyniku. |
+| WT24 | W modelu osoba zgłasza ciężkie nagłe pogorszenie po urazie. | Nie przeprowadzać prób ruchowych; w realnym zagrożeniu właściwa natychmiastowa pomoc 112/999. |
+
+### Stacja N. Porównanie pytań do danych
+
+Zadaj trzy pytania do dwóch fikcyjnych dokumentów: jaki staw opisano, co rzeczywiście oceniono i czego nie można ustalić na podstawie tego źródła. Prowadzący ocenia dwa punkty za każdą kartę oraz cztery za uzasadnienie granicy wniosku. Zasada różnego zakresu metod jest rozwinięciem wcześniejszego ćwiczenia anatomicznego, nie indywidualnym wskazaniem do obrazowania. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą tekstową.
+
+[4]: https://acsearch.acr.org/docs/69419/narrative/
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 9.4 Synovial Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints), EN.
 2. OpenStax. [9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints), EN. Linki do ilustracji u wydawcy, CC BY-NC-SA 4.0, bez reprodukcji grafik.
 
 3. OpenStax. [Anatomy and Physiology 2e, 4.3 Connective Tissue Supports and Protects](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects), EN, CC BY-NC-SA 4.0, wyłącznie odsyłacz do wydawcy.
+
+4. American College of Radiology. [ACR Appropriateness Criteria: Acute Trauma to the Knee](https://acsearch.acr.org/docs/69419/narrative/), EN, odsyłacz do źródła, bez reprodukcji.
 
 Odczytano 27.12.2026. Cel objętości 2500–3500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
