@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_82_01_FORM_GLOS_WPLYW_01::Co oznacza I w tym papierowym modelu {
+=Udokumentowane rozważenie opinii#To ślad procesu odniesienia się.
+~Automatyczne przyjęcie każdej propozycji#Wpływ nie oznacza obowiązku przyjęcia każdego pomysłu.
+~Ocenę dojrzałości#Nie oceniamy osób.
+}
+
+::NAT4_82_01_FORM_GLOS_WPLYW_02::Czy A1 potwierdza wykonanie zapowiedzianej wersji {
+=Nie, brak dokumentu realizacji#Plan i wykonanie są odrębne.
+~Tak, ponieważ decyzja przyjęta#Przyjęcie nie dowodzi wykonania.
+~Tak, bo propozycja była własna#Własna wypowiedź nie jest wykonaniem.
+}
+
+::NAT4_82_01_FORM_GLOS_WPLYW_03::W A2 podobny wydruk pojawił się niezależnie. Czy dowodzi rozważenia opinii {
+=Nie#Karta stwierdza brak rozważenia i inne źródło zmiany.
+~Tak zawsze#Zgodność wyniku nie dowodzi wpływu.
+~Tak, gdy wygląd jest taki sam#Podobieństwo nie identyfikuje historii.
+}
+
+::NAT4_82_01_FORM_GLOS_WPLYW_04::B1 ma nieotwartą skrzynkę. Jaki A {
+=N#Karta jawnie stwierdza brak dotarcia.
+~T#Właściwy odbiorca nie dostał uwagi.
+~B#Brak dotarcia opisano wprost.
+}
+
+::NAT4_82_01_FORM_GLOS_WPLYW_05::B2 odczytał pracownik techniczny, dalsze przekazanie nieznane. Jaki A {
+=B#Nie potwierdzono dotarcia do właściwego odbiorcy.
+~N#Nie potwierdzono także niedotarcia.
+~T#Odczyt techniczny to nie odbiór decyzyjny.
+}
+
+::NAT4_82_01_FORM_GLOS_WPLYW_06::Czy C1 własna odmowa wypowiedzi jest potwierdzeniem preferencji plansz {
+=Nie#Potwierdza wybór niewypowiedzenia się.
+~Tak#Nie ma propozycji rzeczowej.
+~Tak, oznacza zgodę#Nie można domniemywać zgody.
+}
+
+::NAT4_82_01_FORM_GLOS_WPLYW_07::Puste pole C2 oznacza {
+=Brak informacji o stanowisku#Przyczyny braku nie podano.
+~Aprobatę#Pusty wpis nie jest zgodą.
+~Potwierdzoną odmowę#Nie opisano odmowy.
+}
+
+::NAT4_82_01_FORM_GLOS_WPLYW_08::W protokole R rozważono D1 i D2, zaplanowano kompromis. Czy potwierdzono akceptację autorów {
+=Nie#Brak informacji o ich akceptacji.
+~Tak#Plan nie oznacza akceptacji.
+~Tak, jeśli rozważono obie#Rozważenie i akceptacja są różne.
+}
+
+::NAT4_82_01_FORM_GLOS_WPLYW_09::W protokole S przyjęto D1 i wprost pominięto D2. Czy rozważono D2 {
+=Nie#Opis wprost wskazuje brak rozważenia.
+~Tak#Odbiór nie zastępuje rozważenia.
+~Tak, bo był wspólny temat#Wspólny temat nie zapewnia rozważenia.
+}
+
+::NAT4_82_01_FORM_GLOS_WPLYW_10::E2 rozważa starą wersję i pomija aktualną. Jaki I dla aktualnej opinii {
+=N#Brak rozważenia aktualnej wersji zapisano jawnie.
+~T#Rozważenie historii nie wystarcza.
+~B#Nie jest to wyłącznie brak dokumentu.
+}
+
+::NAT4_82_01_FORM_GLOS_WPLYW_11::F4 pusty rekord uzasadnia wniosek {
+=Przebieg nieustalony#Brak danych nie identyfikuje stanowiska.
+~Osoba aprobuje plan#Nie ma dowodu aprobaty.
+~Osoba odrzuca plan#Nie ma dowodu odrzucenia.
+}
+
+::NAT4_82_01_FORM_GLOS_WPLYW_12::Czy rozważenie F1 i uzasadnione nieprzyjęcie dowodzą braku wpływu tylko dlatego, że pomysł odrzucono {
+=Nie, trzeba odróżnić rozważenie od wyniku#Dokumentacja rozważenia pozostaje informacją o procesie.
+~Tak zawsze#Nieprzyjęcie nie przesądza całego procesu.
+~Tak, gdy nie zmieniono planu#Sam wynik nie wyjaśnia sposobu rozważenia.
+}
