@@ -85,7 +85,43 @@ Przygotuj jedną neutralną notatkę o fikcyjnej potrzebie konsultacji, zaznacz 
 
 **[H5P — cztery pola edukacji stomatologicznej](h5p/94_01_cztery_pola_edukacji_stomatologicznej.h5p)**: klikana infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabela UJ1–6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Nie jest narzędziem diagnostyki ani kwalifikacji do leczenia.
 
-## 10. Bibliografia (Vancouver)
+## 10. Pracownia F — dostępne wsparcie i decyzje osoby dorosłej
+
+W [NICE NG48, pkt 1.2–1.4](https://www.nice.org.uk/guidance/ng48/resources/oral-health-for-adults-in-care-homes-pdf-1837459547845) [8] opisano organizację wsparcia mieszkańców domów opieki, uwzględniając ich preferencje, zmiany potrzeb oraz konieczność kontaktu z dentystą. To źródło brytyjskie: wykorzystujemy zasadę organizacyjną, nie przenosimy brytyjskich przepisów ani kompetencji opiekuna do Polski. W tym warsztacie nie pomagamy fizycznie w higienie, nie dotykamy osoby, nie dobieramy produktów i nie ćwiczymy obchodzenia odmowy. Przedmiotem oceny jest komunikacja i projekt dostępnej informacji.
+
+### Stacja F1. Zgłoszenie potrzeby, nie etykieta człowieka
+
+Rozdaj uczestnikom trzy fikcyjne warianty tego samego zgłoszenia. W pierwszym osoba dorosła mówi, że druk jest dla niej za mały; w drugim potrzebuje chwili, by odpowiedzieć; w trzecim chce skorzystać ze wsparcia kogoś bliskiego podczas rozmowy. Zadaniem jest zaprojektowanie odpowiednio czytelniejszej karty, czasu na odpowiedź i warunków rozmowy uwzględniających jej wybór. W każdym wariancie zachowujemy tożsamy cel edukacji. Nie wnioskujemy o stanie poznawczym z tempa rozmowy, a obecność bliskiego nie oznacza automatycznie prawa do informacji medycznych. 
+
+Na podstawie brytyjskiego [opracowania o dostępności opieki stomatologicznej](https://www.gov.uk/government/publications/oral-care-and-people-with-learning-disabilities/oral-care-and-people-with-learning-disabilities) [9] rozróżnij przeszkodę po stronie usługi od trudności zgłaszanej przez osobę. Proponowane zmiany zapisz w jej własnych słowach. Jeżeli nie ma możliwości zapewnienia odpowiedniej formy komunikacji, zgłoś potrzebę właściwemu zespołowi zamiast uznawać rozmowę za ukończoną.
+
+### Stacja F2. Przekazanie planu bez domyślania się wykonania
+
+Projekt karty powinien zawierać potrzebę, zaakceptowaną formę informacji, ustalone organizacyjne wsparcie oraz osobę odpowiedzialną za potwierdzenie kolejnego kroku. Oddziel czynność zaplanowaną od faktycznie zrealizowanej. W fikcyjnym przykładzie zapis „porozmawiać z recepcją” nie jest potwierdzeniem terminu. Zapis „wysłano informację” nie dowodzi, że adresat ją zrozumiał. Jeżeli potrzeba się zmieniła, aktualizujemy uzgodnienie bez przypisywania winy.
+
+| Zgłoszenie | Przykład bezpiecznego rozwiązania organizacyjnego |
+|---|---|
+| „Nie widzę małego druku” | Duża czcionka, dobry kontrast, wersja do odsłuchu za zgodą. |
+| „Wolę odpowiedzieć samodzielnie” | Bezpośrednie pytanie do osoby, czas na odpowiedź. |
+| „Nie wiem, kto może mi pomóc umówić wizytę” | Wskazanie wiarygodnego kontaktu, pomoc organizacyjna za zgodą. |
+| „Nie chcę teraz tej rozmowy” | Uszanowanie decyzji, możliwość późniejszego kontaktu bez nacisku; nie ignorować zgłoszonego zagrożenia. |
+
+## 11. Pracownia G — kontrola dostępności bez oceniania zdrowia
+
+Sześć fikcyjnych kart przeznaczono do audytu informacji, nie stanu stomatologicznego. Uczestnik odróżnia problem komunikacyjny od potrzeby oceny przez specjalistę. W razie rzeczywistego alarmu postępuje się zgodnie z zasadami z rozdziału 5 zamiast kończyć ćwiczenie.
+
+| Karta | Błąd w zapisie | Klucz |
+|---|---|---|
+| UD1 | Brak odpowiedzi na pytanie w hałasie nazwano odmową. | Zmienić warunki komunikacji; znaczenie odpowiedzi nieustalone. |
+| UD2 | Rozmówcę pominięto, pytając wyłącznie osobę towarzyszącą. | Zwrócić się najpierw do dorosłej osoby, uzgodnić rolę wsparcia. |
+| UD3 | Wizyta „do umówienia” znalazła się w rubryce „wykonano”. | Skorygować status na planowany. |
+| UD4 | Zmianę zachowania uznano bez oceny za cechę niepełnosprawności. | Opisać zmianę i przekazać potrzebę oceny profesjonalnej; nie rozpoznawać przyczyny. |
+| UD5 | Zgodę na większy druk utożsamiono ze zgodą na zabieg. | Rozdzielić zgodę na formę informacji i decyzje zdrowotne. |
+| UD6 | Publiczna lista zawiera dane osób potrzebujących wsparcia. | Usunąć dane z materiału dydaktycznego; stosować fikcyjne identyfikatory. |
+
+W audycie sześciu kart trzy mają potwierdzony organizacyjny następny krok, dwie mają krok oczekujący, jedna nie ma informacji. Potwierdzone stanowią 3/6 = 50%; kompletność statusu wynosi 5/6 = 83,3%. Nie są to wskaźniki zdrowia ani skuteczności klinicznej. Dwie wartości mierzą różne cechy procesu. Ocena po jednym punkcie za prawidłowe rozróżnienie każdej karty i po jednym za oba rachunki; maksymalnie osiem punktów. Błąd polegający na zastąpieniu oceny specjalisty własną diagnozą wymaga omówienia niezależnie od wyniku.
+
+## 12. Bibliografia (Vancouver)
 
 1. WHO. Oral health. [Informacje](https://www.who.int/news-room/fact-sheets/detail/oral-health).
 2. WHO. Sugars and dental caries. 2025. [Informacje](https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries).
@@ -95,5 +131,8 @@ Przygotuj jedną neutralną notatkę o fikcyjnej potrzebie konsultacji, zaznacz 
 6. Pacjent.gov.pl. Zapobiegaj próchnicy u dzieci. [Materiał edukacyjny](https://pacjent.gov.pl/aktualnosc/zapobiegaj-prochnicy-u-dzieci).
 
 7. NHS. [How to find an emergency or urgent NHS dentist appointment](https://www.nhs.uk/nhs-services/dentists/how-to-find-an-nhs-dentist-in-an-emergency/), EN, dostęp 27.12.2026. WHO [1–2] odczytano ponownie 27.12.2026.
+
+8. NICE. Oral health for adults in care homes. NG48, pkt 1.2–1.4. [PDF](https://www.nice.org.uk/guidance/ng48/resources/oral-health-for-adults-in-care-homes-pdf-1837459547845), EN, dostęp 27.12.2026.
+9. Public Health England. Oral care and people with learning disabilities. [Opracowanie](https://www.gov.uk/government/publications/oral-care-and-people-with-learning-disabilities/oral-care-and-people-with-learning-disabilities), EN, dostęp 27.12.2026. Odsyłacze do źródeł, bez kopiowania grafik.
 
 Materiał czteroletniego kursu do niezależnej recenzji stomatologicznej i próby importu Moodle.
