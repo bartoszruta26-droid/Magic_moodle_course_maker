@@ -114,6 +114,27 @@ Wybierz kartę i napisz trzyzdaniową informację: zgłoszone fakty, brakujące 
 
 [Interaktywny H5P do pilotażu](h5p/08_05_cztery_pola_opisu_krwioplucia.h5p): cztery hotspoty, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela i opis §§8–9. Pakiet nie przedstawia procedur inwazyjnych ani nie jest algorytmem kwalifikacji. Content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle.
 
+## 11. Pracownia E — raport obrazowy a opis bieżącego objawu
+
+ACR w [Appropriateness Criteria: Hemoptysis](https://acsearch.acr.org/docs/69449/Narrative) [7] rozróżnia scenariusze krwioplucia, w tym nawrotowe, i omawia adekwatność metod obrazowania dla poszczególnych sytuacji. Ocena adekwatności dotyczy określonego pytania klinicznego i nie stanowi samodzielnej kwalifikacji do badania przez uczestnika kursu. Raport obrazowy odpowiada na pytania w granicach metody, czasu wykonania i jakości danych. Nie jest dokumentem potwierdzającym brak wszystkich późniejszych zagrożeń. W razie duszności, nasilonego krwawienia lub innych cech nagłego zagrożenia nie czekamy na raport.
+
+Prowadzący przygotowuje trzy wyimaginowane dokumenty, bez obrazów klinicznych: kartę zgłoszenia objawu, wcześniejszy opis badania i notatkę o kontakcie z uprawnionym zespołem. Uczestnik rozpoznaje, z jakiego dokumentu pochodzi każde stwierdzenie. Na karcie oznacza datę, rodzaj informacji i jej ograniczenia. Nie wykonuje interpretacji obrazów diagnostycznych ani doboru kontrastu, nie przewiduje źródła krwawienia, nie stawia rozpoznania. Jeśli dokument określa badanie jako zlecone, nie zapisuje wyniku jako znanego.
+
+| Karta | Fikcyjna informacja | Weryfikacja dokumentu |
+|---|---|---|
+| OK7 | Poprzednie RTG zawiera opis bez zmian ostrych, dziś wystąpił nowy objaw. | Zapisz datę i ograniczony zakres raportu; nie wykluczaj obecnego zagrożenia. |
+| OK8 | W karcie widnieje nazwa zleconego badania, bez opisu wyniku. | Oznacz zlecenie, nie jako przeprowadzone badanie ani wynik. |
+| OK9 | Dokument mówi o nieustalonym źródle krwi. | Nie zastępuj niepewności rozpoznaniem konkretnej choroby. |
+| OK10 | W raporcie omówiono określoną okolicę, której nie dotyczy nowy objaw. | Zapisz zakres, zwróć uwagę na różnicę pytania klinicznego. |
+| OK11 | W nowym zgłoszeniu pojawia się trudność oddychania i ból klatki piersiowej. | Zapewnij natychmiastową pomoc; nie uzależniaj od odczytania dokumentów. |
+| OK12 | Zgłoszenie zostało przekazane, ale brak dalszej informacji o interwencji. | Nie nazywaj sprawy rozwiązaną, zachowaj fakty i aktualny stan informacji. |
+
+## 12. Pracownia F — kontrola informacji i języka przekazania
+
+Na podstawie [NHS: shortness of breath](https://www.nhs.uk/symptoms/shortness-of-breath/) [8] omów znaczenie nowej lub ciężkiej duszności oraz alarmów bez prób odtwarzania objawów. Przeczytaj opis w języku angielskim i napisz neutralną polską notatkę, która odróżnia zgłoszenie od rozpoznania. W rzeczywistej sytuacji z krwiopluciem i trudnością oddychania należy pilnie uzyskać pomoc ratunkową; polskie numery to 112/999. Nie przeprowadzamy rzeczywistych połączeń, pomiarów, testów wysiłkowych ani procedur oddechowych.
+
+Model zawiera 12 rekordów: dziewięć z datą dokumentu, osiem z rodzajem dokumentu, siedem z obydwoma polami. Udział z oboma polami wynosi 7/12 ≈ 58,3%; z co najmniej jednym 9+8−7 = 10/12 ≈ 83,3%. Dwa rekordy nie mają żadnego z tych pól. Nie jest to wskaźnik bezpieczeństwa klinicznego. W dokumentacji nie wolno zamieniać braku pola na brak objawu. Uczestnik oddaje trzy konkretne korekty fikcyjnego zapisu, obliczenia oraz wskazanie odpowiedniego priorytetu. Zachowane ćwiczenie H5P uzupełnia warsztat, ale nie kwalifikuje do rzeczywistych świadczeń.
+
 ## Bibliografia
 
 1. Expert Panel on Thoracic Imaging. ACR Appropriateness Criteria Hemoptysis. J Am Coll Radiol. 2020;17(5S):S148–S159. https://pubmed.ncbi.nlm.nih.gov/32370959/
@@ -123,5 +144,8 @@ Wybierz kartę i napisz trzyzdaniową informację: zgłoszone fakty, brakujące 
 
 5. NHS. [Coughing up blood](https://www.nhs.uk/symptoms/coughing-up-blood/), EN.
 6. Pacjent.gov.pl. [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke), PL. Odsyłacze [5–6] odczytano 27.12.2026.
+
+7. American College of Radiology. [ACR Appropriateness Criteria: Hemoptysis](https://acsearch.acr.org/docs/69449/Narrative), EN, odczyt 27.12.2026.
+8. NHS. [Shortness of breath](https://www.nhs.uk/symptoms/shortness-of-breath/), EN, odczyt 27.12.2026.
 
 **Bramka jakości:** wymagana niezależna recenzja pulmonologa i instruktora ratownictwa, weryfikacja diagramu w docelowym środowisku oraz próbny import do Moodle. Nie przeprowadzono ćwiczeń na rzeczywistych pacjentach.
