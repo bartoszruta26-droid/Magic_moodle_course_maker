@@ -174,6 +174,27 @@ Prowadzący przygotowuje sześć anonimowych fikcyjnych komentarzy. Każdy stude
 
 Na zakończenie student poprawia jeden komentarz tak, aby rozróżniał metodę od źródła inspiracji. Wymaga się wskazania konkretnego miejsca tekstu, nie deklaracji osobistej wiary lub niewiary. Praca w parach jest możliwa na fikcyjnych przykładach także bez skonfigurowanego Workshopu.
 
+## Etap 9. Warsztat interpretacji tekstu i granic krytyki
+
+[Dei verbum, nr 12](https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) [7] zwraca uwagę na intencję autora, formy literackie i warunki historyczne oraz na lekturę Pisma w jedności jego treści i Tradycji. W [katechezie Leona XIV z 4 lutego 2026 r.](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20260204-udienza-generale.html) [8] omówiono zarówno ryzyko odrzucenia studium ludzkiego języka Pisma, jak i redukcji jego interpretacji do czysto technicznej analizy. To przedstawienie treści nauczania katolickiego, nie rozstrzygnięcie każdego sporu o historyczność poszczególnych fragmentów Biblii. Uczestnik może oceniać argumentację bez obowiązku przyjęcia osobistego stanowiska religijnego.
+
+### Stacja A. Rozróżnienie opisu i założenia interpretacyjnego
+
+Fikcyjna recenzja odrzuca każde badanie języka tekstu religijnego jako brak wiary. Druga zakłada, że wyjaśnienie kontekstu historycznego wyczerpuje wszystkie pytania teologiczne. Wskaż jawne przesłanki obu wypowiedzi, nazwij ich możliwe uproszczenia i przedstaw neutralne pytanie pozwalające doprecyzować zakres wniosku. Nie przypisujemy tych poglądów wszystkim czytelnikom Biblii ani wszystkim filozofom. Odnosimy krytykę do treści konkretnej fikcyjnej wypowiedzi.
+
+| Karta | Modelowy komentarz | Kierunek poprawy |
+|---|---|---|
+| HT1 | Gatunek literacki uznano za nieistotny dla znaczenia. | Wyjaśnić rolę formy w rozumieniu wypowiedzi. |
+| HT2 | Odczyt historyczny uznano za kompletne rozstrzygnięcie teologii. | Oddzielić zakres metod i uzasadnienie. |
+| HT3 | Opis wypowiedzi autora utożsamiono z własną parafrazą. | Wskazać rzeczywiste źródło i dokonaną interpretację. |
+| HT4 | Recenzent nazywa osobę fideistą bez analizy jej argumentu. | Ocenić konkretne przesłanki zamiast osoby. |
+| HT5 | Z różnicy dwóch interpretacji wyprowadzono pewny wniosek o nieracjonalności wszystkich. | Sprawdzić podstawę uogólnienia. |
+| HT6 | Przyjęcie komentarza recenzenta ma być obowiązkowe. | Dopuścić rzeczowo uzasadnioną odpowiedź autora. |
+
+### Stacja B. Odpowiedź na recenzję
+
+Każdy uczestnik wybiera dwa komentarze z tabeli i przygotowuje korektę: najpierw identyfikuje właściwe zdanie źródła, następnie odróżnia rację interpretacyjną od własnej oceny, na końcu wskazuje możliwą odpowiedź autora. Nie zmieniamy sześciu kryteriów recenzji ani konfiguracji Workshop. Zachowany animowany H5P służy powtórzeniu metody oceny; nie zastępuje krytycznej lektury. Oceniana jest poprawność rozróżnienia, nie podzielanie poglądów recenzenta.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio, nr 52–55. 1998. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
@@ -184,5 +205,8 @@ Na zakończenie student poprawia jeden komentarz tak, aby rozróżniał metodę 
 
 5. Jan Paweł II. [Fides et ratio](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), nr 49, 75–77, PL, 1998, dostęp 27.12.2026.
 6. John Paul II. [Fides et Ratio](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), EN, ten sam dokument, dostęp 27.12.2026.
+
+7. Sobór Watykański II. [Dei verbum](https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html), nr 12, 1965, EN.
+8. Leon XIV. [Audiencja generalna](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20260204-udienza-generale.html), 4.02.2026, EN; oba odsyłacze odczytano 27.12.2026.
 
 Źródła sprawdzono 24, 26 i 27.12.2026. Scenariusze, rubryki i przykłady są autorskie. Konieczne: niezależna recenzja filozoficzna, konfiguracja Workshop oraz import i pilotaż z fikcyjnymi kontami. Nie wykonano żadnego z tych etapów technicznych.
