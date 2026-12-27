@@ -47,6 +47,79 @@ Stanowiska niekoncyliacyjne, zwane niekiedy zachowującymi przekonanie (steadfas
 
 Warto zauważyć, że osłabienie stopnia pewności nie musi oznaczać uznania za prawdziwe stanowiska przeciwnego, a zachowanie wniosku nie musi oznaczać odmowy dialogu. Zawieszenie sądu jest jeszcze inną postawą niż uznanie zaprzeczenia. W tej lekcji student ćwiczy opisywanie tych różnic, nie przypisywanie komuś stanu duchowego.
 
+### 3.1. 🧩 Spór głęboki: gdy niezgoda dotyczy także tego, co uznajemy za rację
+
+Dotychczasowe dwa stanowiska wobec niezgody łatwo zastosować do sytuacji, w której obie strony zgadzają się co do miarodajności źródła, ale inaczej je odczytują. W ramach rozszerzenia zajmiemy się trudniejszą sytuacją: osoby nie zgadzają się także co do zasad, według których należałoby rozstrzygać problem. Robert J. Fogelin w artykule *The Logic of Deep Disagreements* (1985, późniejszy przedruk 2005) analizuje różnicę między zwyczajną argumentacją, korzystającą ze wspólnego tła przekonań i sposobów oceny, a niezgodą naruszającą same podstawy tego tła [F1]. Jego mocna teza o ograniczeniu możliwości racjonalnego rozstrzygnięcia pewnych sporów stała się przedmiotem dalszej dyskusji. Nie należy traktować jej automatycznie jako ogólnie przyjętej definicji niezgody ani jako twierdzenia, że prawda zależy od liczby stron. Inne stanowiska filozoficzne dopuszczają racjonalne rozstrzygnięcie także wtedy, gdy podmiot nie uznaje odpowiednich racji; przegląd debaty i bibliografii znajduje się w części 5.5.4 hasła *Disagreement* [F2].
+
+**Najważniejsze rozróżnienie:** spór o wniosek, spór o to, jaka informacja byłaby racją za wnioskiem, oraz spór o możliwość wspólnego działania to trzy różne problemy. Ich rozdzielenie pozwala kontynuować rozmowę bez pozorowania konsensusu. Niezgoda dotycząca sposobu rozstrzygnięcia nie jest automatycznie sporem głębokim: może dotyczyć lokalnej reguły katalogowania, którą obie strony są gotowe zmienić. W sporze głębokim pytanie o wspólną podstawę sięga dalej. Nie zakładamy z góry, że znamy granice tego, co druga osoba byłaby gotowa uznać za rację. 
+
+![Autorska infografika: teza, racja, reguła racji i możliwa współpraca](gleboka-niezgoda-teza-regula.svg)
+
+```mermaid
+flowchart TD
+A["Co jest pytaniem spornym?"] --> B["Czy strony uznają tę samą podstawę?"]
+B --> C["Tak lub częściowo: zbadaj odczyt racji"]
+B --> D["Nie lub brak danych: zbadaj regułę uznania racji"]
+C --> E["Zapisz zakres wspólnego ustalenia"]
+D --> E
+E --> F["Oddziel współpracę od zgody co do tezy"]
+```
+
+Alternatywa: najpierw ustalamy pytanie i to, które przesłanki strony rzeczywiście wspólnie przyjmują. Jeśli różnią się reguły uzasadnienia, odnotowujemy ten fakt i jego zakres, nie zgadujemy motywów osób. Ustalenie częściowe i wspólne działanie nie muszą oznaczać uznania tezy przeciwnika.
+
+#### Przykład rozwiązany: fikcyjny katalog dzieł anonimowych
+
+A uważa, że katalog ma przypisać autorstwo rysunku według podpisu na ostatniej karcie. B uważa, że podstawą jest protokół przyjęcia dzieła, a podpis na ostatniej karcie może należeć do redaktora. Oboje uznają istnienie i czytelność dwóch dokumentów. Przyjmijmy, że A odczytuje X z podpisu, B odczytuje Y z protokołu. Nie mamy innych danych. A nie przeczy, że protokół zawiera Y, a B nie przeczy, że podpis zawiera X.
+
+| Pole | Co ustalono? | Co pozostaje sporne? |
+|---|---|---|
+| Fakt o dokumentach | podpis X, protokół Y | status identyfikacji autora |
+| Racja A | podpis | czy podpis rozstrzyga autorstwo? |
+| Racja B | protokół | czy protokół rozstrzyga autorstwo? |
+| Wspólny krok organizacyjny | zachowanie obu zapisów | końcowe przypisanie autorstwa |
+
+Można ustalić wspólny opis: „W podpisie widnieje X, w protokole Y; podstawę przypisania autorstwa pozostawiono do wyjaśnienia”. Ten opis nie jest uznaniem obydwu sprzecznych tez o autorstwie. Pozwala jednak zidentyfikować, gdzie leży wątpliwość i jak nie utracić materiału. Jeżeli w dalszej części fikcji obie strony uznają opisaną w regulaminie funkcję podpisu oraz protokołu, ich spór okaże się lokalny. Jeżeli odrzucą samą możliwość odwołania do wspólnej reguły, mamy przykład głębszej rozbieżności, której nie rozstrzyga powtarzanie tych samych odczytów. W żadnym wypadku nie dowodzimy, że oponent ma gorszy charakter.
+
+#### Cztery stacje samodzielne
+
+**G1 — lokalna reguła albo spór o dane.** W katalogu M jedna osoba odczytuje czerwony znak jako wskazanie działu, druga jako numer wersji. Obie akceptują legendę, ale posiadają inne jej kopie. Zapisz pytanie sporne, rodzaj różnicy i możliwy wspólny krok. Czy trzeba uznać rozmowę za głęboki spór filozoficzny?
+
+**G2 — te same dane, odmienne kryterium.** W konkursie fikcyjnych okładek obie strony zgadzają się, że projekt A ma trzy elementy, B pięć. Pierwsza uważa, że kryterium wygranej powinno być ograniczenie liczby elementów, druga, że liczba nie jest kryterium, lecz czytelność podpisów. Ujmij odrębnie opis faktu i kryterium decyzji. Zaproponuj warunkowe rozwiązanie bez przypisywania obydwu kryteriom jednakowej wartości.
+
+**G3 — jawne ograniczenie racji.** Dwoje redaktorów otrzymuje materiały wystawy. A chce uznać wyłącznie dowody pisemne, B dopuszcza także udokumentowaną relację uczestnika. Wymyśl w granicach opowieści jedno twierdzenie, które obie strony potrafią przyjąć niezależnie od sporu o regułę. Następnie zapisz, które pytanie pozostanie otwarte. Nie orzekaj, że każde świadectwo jest wiarygodne albo niewiarygodne.
+
+**G4 — wspólna decyzja bez deklaracji zgody.** Na seminarium jedna postać uznaje argument filozoficzny P za silny, druga uważa go za niewystarczający. Obie zgadzają się, że jego przesłanki należy wiernie przedstawić. Redaktor protokołu chce zapisać „wszyscy zaakceptowali P”. Popraw protokół, zachowując możliwość wspólnej pracy. Nie wymagaj deklaracji religijnych od żadnej postaci.
+
+#### Klucz i rubryka
+
+**G1:** pytanie dotyczy znaczenia znaku w określonym katalogu. Obie strony uznają legendę jako źródło, różni się dostęp do jej wersji. Wspólnym krokiem może być ustalenie powiązania właściwej edycji z katalogiem M. Nie ma potrzeby przyjmować, że mamy spór głęboki.
+
+**G2:** fakt liczby elementów jest wspólny, lecz kryteria oceny są różne. Przy kryterium minimalnej liczby elementów A ma przewagę; przy kryterium czytelności nie wystarczają dane o liczbie. Warunkowa analiza nie rozstrzyga, które kryterium powinno mieć pierwszeństwo. Odróżnia brak danych od niezgody normatywnej.
+
+**G3:** wspólne twierdzenie może dotyczyć istnienia określonego dokumentu, jeżeli oboje go akceptują. Otwartą kwestią pozostaje, czy i pod jakimi warunkami relacja uczestnika jest racją do szerszego wniosku. Przyjęcie jednego dokumentu nie rozwiązuje automatycznie sporu o wszystkie dopuszczalne źródła.
+
+**G4:** protokół może głosić: „Uczestnicy zgodzili się co do potrzeby rzetelnej rekonstrukcji przesłanek, lecz różnią się w ocenie siły argumentu P”. To wspólne działanie ustalone w ramach seminarium, nie porozumienie o prawdziwości P. Pozwala kontynuować dyskusję bez wymuszania zgody.
+
+Rubryka dodatkowa (8 punktów samokontroli): dla każdej stacji po jednym punkcie za odróżnienie poziomu sporu i za uzasadnienie granicy wniosku. Nie ocenia się poglądów ani stopnia wiary. W przypadku niepewności należy wskazać brak zamiast dopowiadać motyw oponenta.
+
+#### Status metodologiczny, grafika i media
+
+Oficjalne nauczanie katolickie o współpracy i poszukiwaniu prawdy można czytać w *Fides et ratio*, zwłaszcza w nr 28–30 i 104 [F3]. Encyklika nie ustanawia współczesnej epistemologicznej teorii Fogelin ani nie wymaga ogólnego zawieszenia sądu przy sporze. Analiza głębokiej niezgody, fikcyjne zadania i grafika są autorskim opracowaniem filozoficznym. Nie należy przypisywać tej metodzie statusu doktryny ani obowiązującej normy prawa.
+
+[Własna animacja GIF czterech pól](gleboka-niezgoda-teza-regula.gif) przedstawia stopniowe odsłanianie czterech kart. [NIEOPERACYJNA specyfikacja interakcji H5P](gleboka-niezgoda-storyboard.md) zawiera dokładny scenariusz i dostępną wersję tekstową. Nie jest paczką H5P, zgodny bogaty typ nie został potwierdzony w kursie. Nie wykonano importu ani testu Moodle.
+
+- F1. [Robert Fogelin, The Logic of Deep Disagreements (1985)](https://ojs.uwindsor.ca/index.php/informal_logic/article/view/2696) — tekst źródłowy, EN; [hiszpańskie tłumaczenie](https://revistas.uam.es/ria/article/download/11782/11834/29374#page=1).
+- F2. [Stanford Encyclopedia of Philosophy, Disagreement, §5.5.4](https://plato.stanford.edu/entries/disagreement/) — przegląd wtórny stanowiący mapę literatury.
+- F3. [Jan Paweł II, Fides et ratio, oficjalny tekst PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
+
+| Publiczny film | Autor, data, język |
+|---|---|
+| [Deep Disagreement and the Limits of Argument](https://www.youtube.com/watch?v=UMCCiBLfrz4) | Michael Williams, CONCEPT, konferencja Kolonia 2018, publikacja 27.01.2021, EN |
+| [Hinge Epistemology](https://www.youtube.com/watch?v=x8ZH-yYqadw) | Annalisa Coliva, 04.04.2018, EN |
+| [How to Talk Around Deep Disagreement](https://www.youtube.com/watch?v=XPIPpjlhw38) | Graham Oppy i Robinson Erhardt, 28.05.2023, EN; rozmowa filozoficzna, nie dokument kościelny |
+
+Sprawdzono publiczne metadane 27.12.2026, nie pełne odtworzenie i nie licencje. Nie pobieramy ani nie kopiujemy grafik, nagrań, transkrypcji lub muzyki. Własne przykłady i zasoby wymagają recenzji filozoficznej i dydaktycznej.
+
 ## 4. ✝️ Wiara, rozum i zakres oficjalnego nauczania
 
 W *Fides et ratio* (Jan Paweł II, 14.09.1998, szczególnie nr 28–30 oraz 73) omawiana jest zdolność człowieka do poszukiwania prawdy, wielość sposobów poznania, a także relacja filozofii i teologii. Dokument nie ustanawia współczesnej epistemologicznej reguły „po każdej niezgodzie zmniejsz stopień przekonania o określony procent”. Wykorzystanie modelu racji wyższego rzędu w analizie argumentacji jest propozycją akademicką tego kursu. Nie przypisujemy jej Magisterium jako normy wiary.
