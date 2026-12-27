@@ -50,10 +50,44 @@ W 20 fikcyjnych kartach 16 ma określoną stronę, 12 podaje konkretną czynnoś
 
 [Interaktywna pracownia H5P](modul-04/04-01/dlon_nadgarstek.h5p): cztery hotspoty, cztery etapy, animowana infografika GIF 3,2 s bez zapętlenia, trzy pytania wraz z odrębnymi wyjaśnieniami. Alternatywa: tabele i opis stacji. Pakiet content-only, renderowanie i import w Moodle nieprzetestowane.
 
+## 5. Mięśnie własne ręki, mięśnie przedramienia i zadanie funkcjonalne
+
+Mięśnie o brzuścach położonych w przedramieniu mogą działać w obrębie ręki za pośrednictwem długich ścięgien. Wśród mięśni własnych ręki wyróżnia się m.in. grupę kłębu kciuka, kłębika i grupy położone pomiędzy kośćmi śródręcza. [OpenStax, 11.5][4] pokazuje ich położenie, przebieg aparatu ścięgnistego oraz znaczenie w organizacji ruchu. W praktycznym zapisie trudności manualne nie wskazują automatycznie pojedynczego mięśnia. Zadania precyzyjne wymagają współpracy różnych struktur, kontroli ruchu, czucia oraz odpowiednich warunków środowiskowych.
+
+| Termin | Znaczenie w analizie schematu |
+|---|---|
+| Mięśnie zewnętrzne ręki | Część kurczliwa położona poza ręką; działanie przekazywane m.in. przez ścięgna. |
+| Mięśnie własne ręki | Grupy położone w obrębie ręki. |
+| Ścięgno | Struktura przenosząca siłę, odrębna od brzuśca mięśniowego. |
+| Funkcja | Wykonanie konkretnego zadania, zależne również od kontekstu. |
+
+### Stacja D. Dwa środowiska tej samej czynności
+
+[WHO ICF – przewodnik][5] rozróżnia wykonanie czynności w faktycznym środowisku od zdolności rozpatrywanej w warunkach ujednoliconych. Na modelowej karcie opisano zapinanie odzieży z dużymi elementami w domu, druga karta opisuje zadanie w innym środowisku. Nie zakładamy, że zadania mają identyczne wymagania ani że różnica wynika wyłącznie ze zmian chorobowych. Uczestnik wymienia cechy zadania, rodzaj dostępnej pomocy, źródło relacji i ewentualny brak danych. Nie przeprowadza prawdziwego testu manualnego.
+
+### Stacja E. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| DN7 | Na schemacie ścięgno uznano za cały mięsień. | Rozróżnić budowę i rolę poszczególnych części. |
+| DN8 | Trudność przy małym przedmiocie uznano za pewne uszkodzenie mięśnia kłębu. | Oddzielić zadanie od hipotezy o konkretnej strukturze. |
+| DN9 | Zapis z domu uwzględnia pomoc drugiej osoby. | W dokumentacji zachować informację o kontekście i pomocy. |
+| DN10 | Dwa zadania wymagają odmiennych chwytów, ale opisano je jako identyczny pomiar. | Nie utożsamiać wyników bez ustalenia porównywalności. |
+| DN11 | W karcie zapisano możliwość wykonania ruchu bez informacji o codziennym zadaniu. | Nie przesądzać o poziomie realnego funkcjonowania. |
+| DN12 | Brak opisu warunków w jednej z kart. | Oznaczyć brak; nie ustalać własnych kwalifikatorów ICF. |
+
+Po dwa punkty za każdą kartę, dodatkowe cztery za rozróżnienie funkcji i kontekstu. Prowadzący ocenia poprawność interpretacji dokumentu, nie rzeczywisty stan ręki. H5P pozostaje powiązany z wcześniejszymi kartami. Praktyka bazuje na abstrakcyjnych przykładach.
+
+[4]: https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs
+[5]: https://www.who.int/docs/default-source/classification/icf/icfbeginnersguide.pdf#page=12
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 8.2 Bones of the Upper Limb](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb), EN; ilustracje u wydawcy, CC BY-NC-SA 4.0 według przedmowy, odsyłacz bez reprodukcji.
 2. WHO. [Międzynarodowa Klasyfikacja Funkcjonowania, Niepełnosprawności i Zdrowia, d440 i d445](https://iris.who.int/bitstream/handle/10665/42407/9241545429_pol.pdf#page=146), PL.
 3. NICE. [NG100 Rheumatoid arthritis in adults: management, 1.1.1](https://www.nice.org.uk/guidance/ng100/chapter/recommendations), EN.
+
+4. OpenStax. [Anatomy and Physiology 2e, 11.5][4], EN, odsyłacz do ilustracji, CC BY-NC-SA 4.0 według przedmowy.
+5. WHO. [Towards a common language for functioning, disability and health][5], EN, odsyłacz bez reprodukcji.
 
 Odczyt 27.12.2026. Recenzja, dalsze pogłębienie i Moodle otwarte.

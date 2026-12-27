@@ -5,3 +5,6 @@
 - [WHO, ICF](https://iris.who.int/bitstream/handle/10665/42407/9241545429_pol.pdf#page=146), PL: d440/d445. Odsyłacz bez reprodukcji.
 
 Odczyt 27.12.2026. Grafiki i animacja w H5P są autorskimi schematami bez danych osób.
+
+- [OpenStax 11.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs), EN: rysunki mięśni przedramienia i ręki; link bez reprodukcji, CC BY-NC-SA 4.0.
+- [WHO ICF, przewodnik](https://www.who.int/docs/default-source/classification/icf/icfbeginnersguide.pdf#page=12), EN: wykonanie i zdolność. Odczyt 27.12.2026; bez kopiowania dokumentu.
