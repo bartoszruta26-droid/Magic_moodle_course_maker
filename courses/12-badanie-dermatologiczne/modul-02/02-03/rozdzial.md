@@ -21,6 +21,19 @@ W [OpenStax 24.6](https://openstax.org/books/anatomy-and-physiology-2e/pages/24-
 
 Czucie skórne obejmuje różne rodzaje informacji sensorycznej. [DermNet, Pruritus](https://dermnetnz.org/topics/pruritus) [3] przedstawia świąd jako objaw mogący mieć rozmaite przyczyny, w tym skórne, ogólnoustrojowe albo neurologiczne. Samo odczucie nie jest rozpoznaniem, a brak widocznej zmiany nie oznacza, że relacja osoby jest niewiarygodna. W modelowej dokumentacji opisujemy źródło, lokalizację, czas i wpływ zgłoszonych dolegliwości na funkcjonowanie, bez przypisywania przyczyn. Nie sugerujemy samodzielnych prób, preparatów ani zmiany leczenia. W realnym nagłym zagrożeniu zdrowia lub życia pomoc alarmowa 112/999 ma pierwszeństwo.
 
+## Uzupełnienie: skóra w ogólnoustrojowym metabolizmie witaminy D
+
+Skóra bierze udział w wytwarzaniu witaminy D, lecz proces nie kończy się w jej obrębie. Synteza pod wpływem promieniowania UV jest jednym ze źródeł witaminy D, obok źródeł pokarmowych i preparatów. Kolejne przekształcenia zachodzą przede wszystkim w wątrobie i nerkach. [NIH ODS, Vitamin D: Health Professional Fact Sheet](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/) [4] rozróżnia metabolit 25(OH)D, używany jako wskaźnik ekspozycji, i aktywny metabolit 1,25(OH)₂D. Nie są to zamienne nazwy tego samego wyniku. Nie wyznaczamy progu klinicznego, dawki preparatu ani czasu ekspozycji na promieniowanie. Ochrona skóry przed nadmiernym UV pozostaje ważna; nie należy proponować opalania lub solarium jako ćwiczenia dydaktycznego.
+
+| Umowna warstwa modelu | Znaczenie |
+|---|---|
+| Skóra | Jedno ze źródeł witaminy D |
+| Pokarm | Odrębna droga dostarczania |
+| Wątroba | Przekształcenie do 25(OH)D |
+| Nerki | Główne miejsce dalszej aktywacji |
+| Tkanki docelowe | Działanie zależne od wielu procesów organizmu |
+
+
 [Praktyka](praktyka.md) · [Multimedia i H5P](media.md)
 
 ## Źródła
@@ -28,5 +41,7 @@ Czucie skórne obejmuje różne rodzaje informacji sensorycznej. [DermNet, Pruri
 1. OpenStax. [Anatomy and Physiology 2e, 5.3 Functions of the Integumentary System](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system), EN.
 2. OpenStax. [24.6 Energy and Heat Balance](https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance), EN. Odsyłacze do wydawcy, CC BY-NC-SA 4.0, bez reprodukcji grafik.
 3. DermNet. [Pruritus](https://dermnetnz.org/topics/pruritus), EN; terminologia i rozróżnienie objawu, wyłącznie odsyłacz.
+
+4. NIH Office of Dietary Supplements. [Vitamin D: Health Professional Fact Sheet](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/), EN; odsyłacz do informacji o metabolizmie, nie zalecenie dawkowania.
 
 Źródła odczytano 27.12.2026. Cel objętości 2500–3500 słów, niezależna recenzja i pilotaż otwarte.
