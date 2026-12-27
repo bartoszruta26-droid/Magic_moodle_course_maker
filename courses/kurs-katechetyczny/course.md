@@ -387,6 +387,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: minimalny cel objętości osiągnięty (2515 słów treści), do recenzji
 
 #### 6.5. Prawo pozytywne i jego społeczna funkcja
+
+[H5P – cztery pola sprawiedliwej normy](h5p/06_05_cztery_pola_sprawiedliwej_normy.h5p)
 - Plik: [06_05_prawo_pozytywne_i_jego_spoleczna_funkcja.md](06_05_prawo_pozytywne_i_jego_spoleczna_funkcja.md)
 - Status: opracowanie praktyczne do recenzji
 

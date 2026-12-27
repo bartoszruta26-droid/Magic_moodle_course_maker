@@ -88,6 +88,45 @@ Konstytucyjne zasady godności, wolności i równego traktowania (art. 30–32) 
 - Czemu służy dobro wspólne? Warunkom rozwoju osób i wspólnot z poszanowaniem praw każdego człowieka.
 - Co zrobić w rzeczywistym sporze? Korzystać z kompetentnej pomocy i właściwych, pokojowych procedur.
 
+
+## 6. Pracownia D — proporcjonalność i pokojowe wyjaśnianie zastrzeżeń
+
+W [KKK 1906–1909](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html) [7] dobro wspólne obejmuje poszanowanie fundamentalnych praw osoby, warunki jej rozwoju oraz pokój rozumiany jako bezpieczeństwo sprawiedliwego porządku. Nie oznacza ono, że władza może dowolnie ograniczać osobistą wolność w imię każdego deklarowanego celu. Przy ocenie działań należy odróżniać słuszność celu od wyboru środka. Nie każdy środek, który jest organizacyjnie wygodny, jest moralnie konieczny.
+
+Art. 31 ust. 3 [Konstytucji RP](https://www.sejm.gov.pl/prawo/konst/polski/2.htm) [4] określa warunki dopuszczalności ograniczeń korzystania z konstytucyjnych wolności i praw, w tym podstawę ustawową, konieczność w określonych celach oraz nienaruszanie istoty danego prawa. Katecheza może pomóc zrozumieć sens ograniczeń i odpowiedzialności, ale nie wydaje wiążących ocen konstytucyjności i nie zastępuje indywidualnej pomocy prawnej. Nie przenosimy automatycznie wymagań dotyczących władzy publicznej na każde prywatne uzgodnienie.
+
+### Stacja D1. Dwie reguły o tym samym celu
+
+Fikcyjna instytucja organizuje spotkanie dla osób w różnym wieku. Cel obu rozpatrywanych reguł został opisany jako bezpieczeństwo i zapobieganie przeciążeniu sali. W wariancie A przewidziano zapis dostępny przez formularz internetowy oraz równoważny zapis przy wejściu w granicach wspólnego limitu. W wariancie B dostęp jest możliwy wyłącznie po niepotrzebnym ujawnieniu prywatnych poglądów. W modelu nie znamy rzeczywistej podstawy prawnej tych zasad. 
+
+| Pytanie do projektu | Wariant A | Wariant B |
+|---|---|---|
+| Jaki jest deklarowany cel? | Bezpieczeństwo i liczba miejsc | Ten sam |
+| Jak ma działać środek? | Jawna organizacja zapisów | Zbędna deklaracja osobista |
+| Czy istnieje dostępna alternatywa? | Dwa uzgodnione sposoby zapisu | Nie wskazano |
+| Jakie pytanie pozostaje otwarte? | Sprawdzić podstawę i sposób użycia limitu | Sprawdzić potrzebę i podstawę żądania prywatnej informacji |
+
+Uczestnik przygotowuje ocenę etyczną i osobno listę kwestii do właściwego przeglądu prawnego. Nie ogłasza realnego orzeczenia o nieważności aktu. W razie konkretnego zagrożenia osoby priorytetem jest jej ochrona, a nie odgrywanie mediacji lub wystawianie jej na ponowną krzywdę.
+
+### Stacja D2. Od zastrzeżenia do pokojowego pytania
+
+Art. 63 Konstytucji [4] rozpoznaje prawo do petycji, wniosków i skarg, w tym w interesie innej osoby za jej zgodą, z ustawowo określonym trybem. Oficjalna [strona informacyjna Sejmu o petycjach](https://sejm.gov.pl/sejm10.nsf/page.xsp/jak_zlozyc) [8] pozwala prześledzić przykład instytucjonalnego kanału zgłaszania spraw. Nie jest to uniwersalny sposób dla wszystkich sporów. W ćwiczeniu nie wysyłamy rzeczywistych dokumentów, nie żądamy danych prywatnych i nie zastępujemy konsultacji prawnej.
+
+Przygotuj trzy rubryki: czego dotyczy modelowe zastrzeżenie, jakie źródło sprawdzono i co pozostaje do wyjaśnienia. Przykład: „W projekcie reguły uczestnictwa widnieje żądanie niepotrzebnej prywatnej deklaracji. Nie ustalono podstawy żądania. Proponujemy zapytać właściwy podmiot o możliwość mniej ingerującego środka”. Nie przypisujemy autorowi złych intencji ani nie wypowiadamy się w imieniu realnej osoby bez jej zgody.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| PP1 | Dobry cel uznano za wystarczające uzasadnienie każdego środka. | Oddzielić cel od adekwatności, konieczności i granic ingerencji. |
+| PP2 | Przejrzysta reguła obowiązuje tylko osoby mające dostęp do internetu. | Rozważyć równoważny dostęp, nie wykluczać. |
+| PP3 | Prywatny regulamin nazwano aktem ograniczającym wszelkie prawa konstytucyjne. | Ustalić charakter i kompetencje, nie orzekać bez podstawy. |
+| PP4 | Ktoś chce wnieść skargę w interesie drugiej osoby bez jej zgody. | Odczytać zakres art. 63 i nie udawać upoważnienia. |
+| PP5 | W sporze uznano nieprzychylną opinię za dowód wrogiej motywacji. | Opisywać fakty i źródła, nie domyślać się motywów. |
+| PP6 | Uczestnika zmuszono do ujawnienia prywatnej historii. | Zastąpić scenariuszem fikcyjnym i chronić jego godność. |
+
+Ocena ćwiczenia: dwa punkty za poprawne rozróżnienie podstawy prawnej i oceny etycznej, dwa za ograniczenie wniosku, dwa za bezpieczne, pokojowe działanie. Prowadzący nie ocenia poglądów lub stopnia posłuszeństwa.
+
+**[H5P — cztery pola sprawiedliwej normy](h5p/06_05_cztery_pola_sprawiedliwej_normy.h5p)**: autorska klikana infografika, cztery wybierane etapy pojęciowe, trzy decyzje i GIF 4 klatki/3,2 s bez zapętlenia. Alternatywa tekstowa: tabela i sześć kart. Pakiet content-only, zależności w manifeście; test dostępności, animacji i importu w Moodle pozostaje otwarty. 
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego. Prawo moralne, 1950–1953 [Internet]. [cyt. 24.12.2026]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1.index.html
@@ -96,5 +135,8 @@ Konstytucyjne zasady godności, wolności i równego traktowania (art. 30–32) 
 4. Konstytucja Rzeczypospolitej Polskiej z 2 kwietnia 1997 r., art. 7–8, 30–32, 87–88 i 93 [Internet]. [cyt. 24.12.2026]. https://www.sejm.gov.pl/prawo/konst/polski/1.htm ; https://www.sejm.gov.pl/prawo/konst/polski/2.htm ; https://sejm.gov.pl/prawo/konst/polski/3.htm
 5. Katechizm Kościoła Katolickiego. Uczestnictwo w życiu społecznym, 1902–1904 [Internet]. [cyt. 24.12.2026]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2.html
 6. Katechizm Kościoła Katolickiego. Władze w społeczeństwie, 2238–2243 [Internet]. [cyt. 24.12.2026]. https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/v_the_authorities_in_civil_society.index.html
+
+7. Katechizm Kościoła Katolickiego. [Dobro wspólne, 1906–1909](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html), EN.
+8. Sejm RP. [Jak złożyć petycję](https://sejm.gov.pl/sejm10.nsf/page.xsp/jak_zlozyc), PL. Art. 31 i 63 Konstytucji oraz powyższe odsyłacze odczytano 27.12.2026; bez reprodukcji grafik.
 
 **Status:** szkic praktyczny. Pełny standard redakcyjny, recenzja i test importu Moodle pozostają otwarte.
