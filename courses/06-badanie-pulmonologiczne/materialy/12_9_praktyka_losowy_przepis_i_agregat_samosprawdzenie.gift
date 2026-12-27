@@ -1,0 +1,71 @@
+::PULM_FORM_12_09_01_wiersz::W modelu R spód S daje X z możliwością 3/4. Możliwość Y wynosi {
+=1/4#Dopełnia wiersz do jedności.
+~3/4#To możliwość X.
+~1/2#W tabeli nie ma takiego wiersza.
+}
+
+::PULM_FORM_12_09_02_oczekiwanie::Dwanaście S i osiem O w R. Oczekiwanie liczby X wynosi {
+=11#Dziewięć z S plus dwa z O.
+~12#To liczba S, nie X.
+~20#To liczba wszystkich kart.
+}
+
+::PULM_FORM_12_09_03_udzial::Przepis R ma a 3/4 i b 1/4. Gdy p wynosi 3/5, oczekiwane q to {
+=11/20#Przepis ma postać jedna czwarta plus połowa p.
+~3/5#To p, a nie q.
+~3/4#To możliwość X z jednego stanu.
+}
+
+::PULM_FORM_12_09_04_niecal::Oczekiwanie liczby X wynosi 11/4. Co znaczy? {
+=Może być ułamkowe, choć odczyt jest całkowity#To wartość modelowa.
+~Dokładnie 2,75 żetonu ma odcisk X#Nie ma ułamkowych kart.
+~Należy zmienić model, by oczekiwanie było całkowite#Nie jest to wymagane.
+}
+
+::PULM_FORM_12_09_05_odczyt::Model B oczekuje 20 X, zapisano 18. Co należy zachować? {
+=Obie liczby z odróżnieniem oczekiwania od realizacji#Nie są tym samym.
+~Zastąpić 18 liczbą 20#To modyfikuje zapis.
+~Oczekiwanie automatycznie wynosi 18#Realizacja nie redefiniuje modelu.
+}
+
+::PULM_FORM_12_09_06_zakres::Podstawienie odczytu do wzoru daje ujemne p. Jaki wniosek jest prawidłowy? {
+=Rachunek nie daje dopuszczalnego udziału#Wzór na oczekiwanie zastosowano do realizacji.
+~Istnieje ujemna liczba kart#To nie jest możliwe.
+~Należy zmienić rzeczywiste odczyty#Nie wolno poprawiać kart w ten sposób.
+}
+
+::PULM_FORM_12_09_07_ranga::W modelu T oba wiersze mają możliwość X równą 1/2. q wynosi 1/2. Jakie p jest zgodne? {
+=Każde dopuszczalne p#Oczekiwanie nie zależy od p.
+~Wyłącznie 1/2#Brak wyróżnionego rozwiązania.
+~Brak jakiegokolwiek p#Każde p daje to oczekiwanie.
+}
+
+::PULM_FORM_12_09_08_model::Przy tej samej zmianie q w R i U większa zmiana p występuje w {
+=U#Współczynnik a minus b jest mniejszy.
+~R#R ma większe nachylenie zależności.
+~Zmiana p nigdy nie zależy od przepisu#Współczynnik ma znaczenie.
+}
+
+::PULM_FORM_12_09_09_jednostka::W R odcisk jednego żetonu to X. Co wynika o spodzie? {
+=Oba początki są możliwe#Oba wiersze dopuszczają X.
+~Na pewno S#O również może dać X.
+~Na pewno O#S również może dać X.
+}
+
+::PULM_FORM_12_09_10_mieszanka::V i Z mają inne przepisy. Czy wolno użyć odwrotności V dla połączonego oczekiwania? {
+=Nie, nie bez dodatkowego uzasadnienia#Metryka dwóch zbiorów jest odmienna.
+~Tak, każda liczba X ma ten sam przepis#Odmienne tabele temu przeczą.
+~Tak, jeśli udział X jest dodatni#Dodatniość nie wyrównuje przepisu.
+}
+
+::PULM_FORM_12_09_11_kopia::Raport kopiuje tę samą tabelę V. Jak traktować kopię? {
+=Jako dodatkowy zapis, nie nową serię kart#To samo ID i brak nowych odczytów.
+~Podwoić wagę V#To fałszuje skład dostawy.
+~Zastąpić V tabelą Z#Nie wynika to z kopii.
+}
+
+::PULM_FORM_12_09_12_granica::T nie odróżnia p na podstawie oczekiwania q. Jak brzmi bezpieczny wniosek? {
+=To ograniczenie informacji tego modelu#Nie dowodzi ochrony realnych informacji.
+~To gwarancja absolutnej prywatności#Model nie obejmuje wszystkich kanałów informacji.
+~To dowód o stanie człowieka#Nie ma rzeczywistych osób.
+}
