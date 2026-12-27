@@ -467,6 +467,8 @@
 - Różnicowanie przyczyn pogorszenia
 - Leczenie doraźne i wskazania do wentylacji nieinwazyjnej
 ### 8.7. Nagłe stany infekcyjne układu oddechowego
+
+[H5P – cztery pola opisu pogorszenia](h5p/08_07_cztery_pola_opisu_pogorszenia.h5p)
 - Ciężkie zapalenie płuc i sepsa oddechowa
 - Ropień płuca i zakażenia martwicze
 - Ciężkie infekcje wirusowe, w tym COVID-19

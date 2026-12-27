@@ -62,6 +62,39 @@ Podejmuj środki ograniczania transmisji odpowiednie do sytuacji i aktualnych za
 
 Kryteria: po 0–2 pkt za rozpoznanie zagrożenia, przekazanie, interpretację CRB65, rozróżnienie powikłań, rozumienie zakażeń wirusowych i granice kompetencji. Próg 10/12. Zignorowanie alarmu, samodzielne ordynowanie leków lub zaniechanie wezwania pomocy wymaga ponownego ćwiczenia.
 
+
+## 7. Pracownia C — zmiana stanu mimo wcześniejszego rozpoznania
+
+W [NICE NG250, 1.11](https://www.nice.org.uk/guidance/ng250/resources/pneumonia-diagnosis-and-management-pdf-66144010347205#page=38) [2] uwzględniono potrzebę ponownej oceny przy braku poprawy oraz pogorszeniu stanu. Dokument opisuje też znaczenie danych laboratoryjnych w odpowiednim kontekście szpitalnym. W kursie nie zlecamy badań ani nie podejmujemy decyzji o leczeniu zakażeń. Najważniejsze jest niezacieranie różnicy między wcześniejszym wnioskiem a aktualnym stanem. Rzeczywista nagła ciężka duszność, nowe zaburzenia świadomości lub bezpośrednie zagrożenie wymagają natychmiastowej pomocy.
+
+### Stacja C1. Trzy zdarzenia na osi czasu
+
+W fikcyjnej karcie zapisano konsultację w poniedziałek, wcześniejsze zalecenia właściwego zespołu oraz nową relację o pogorszeniu we wtorek. W kolejnej notatce wpisano wyłącznie godzinę jej sporządzenia, nie moment początku zmian. Nie znamy aktualnego wyniku badania. Zadanie polega na przygotowaniu informacji o zmianie stanu, a nie oszacowaniu skuteczności wcześniejszego leczenia. 
+
+| Pole | Modelowy zapis | Czego nie ustalono |
+|---|---|---|
+| Stan wyjściowy | Wcześniejsza konsultacja | Zakres aktualnej oceny |
+| Zmiana | Relacja o narastaniu dolegliwości | Dokładny początek |
+| Kontekst | Dokument ze wcześniejszym planem | Czy odzwierciedla aktualną decyzję? |
+| Pomoc | Potrzeba właściwej oceny | Nie potwierdzono aktualnej oceny klinicznej |
+
+Uczestnik sporządza krótki komunikat, zachowując czas, źródło i jawną lukę. Nie opóźnia się pilnej pomocy dla wypełnienia rubryk. Nie podaje się leków na podstawie modelowej karty.
+
+### Stacja C2. Różne cele źródeł i bezpieczna komunikacja
+
+[WHO: Sepsis](https://www.who.int/news-room/fact-sheets/detail/sepsis) [8] opisuje zmienność objawów i potrzebę szybkiej pomocy przy podejrzeniu sepsy. [NHS: Pneumonia](https://www.nhs.uk/conditions/pneumonia/) [9] zawiera informację dla pacjentów o objawach nagłych. Odróżnij źródła edukacyjne od specjalistycznego protokołu diagnostycznego. Nie przenoś numerów alarmowych innych państw do polskiej informacji; w realnym zagrożeniu w Polsce 112/999.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| INF1 | Poprzednią konsultację uznano za ocenę aktualnego stanu. | Oznaczyć daty i nową informację. |
+| INF2 | Brak gorączki miał wykluczyć poważne zakażenie. | Nie wykluczać ciężkiej choroby na podstawie jednego objawu. |
+| INF3 | Godzinę spisania notatki uznano za początek pogorszenia. | Rozróżnić czas zgłoszenia i zdarzenia. |
+| INF4 | Wynik dodatni testu wirusowego uznano za wyjaśnienie wszystkich objawów. | Zachować zakres wyniku i potrzebę oceny. |
+| INF5 | Osoba żąda samodzielnej zmiany leczenia. | Nie zmieniać zaleceń; odpowiednia konsultacja. |
+| INF6 | W scenariuszu nagła ciężka duszność i dezorientacja. | Bez zwłoki odpowiednia pomoc ratunkowa w realnej sytuacji. |
+
+**[H5P — cztery pola opisu pogorszenia](h5p/08_07_cztery_pola_opisu_pogorszenia.h5p)**: autorska klikana infografika, cztery wybierane etapy pojęciowe, trzy decyzje i GIF 4 klatki/3,2 s bez zapętlenia. Alternatywa tekstowa: tabela i sześć kart. Pakiet content-only, zależności w manifeście; test dostępności, odtwarzania i importu w Moodle pozostaje otwarty. Nie zawiera danych pacjentów.
+
 ## Bibliografia
 
 1. SCCM/ESICM. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026. https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026
@@ -71,5 +104,8 @@ Kryteria: po 0–2 pkt za rozpoznanie zagrożenia, przekazanie, interpretację C
 5. ERS/ESICM/ESCMID/ALAT guidelines for the management of severe community-acquired pneumonia. 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10069946/
 6. WHO. Clinical management of COVID-19: living guideline, June 2025. https://www.who.int/publications/i/item/B09467
 7. Jones BE, et al. Diagnosis and Management of Community-acquired Pneumonia: An Official ATS Clinical Practice Guideline. Am J Respir Crit Care Med. 2026;212:24–44. doi:10.1164/rccm.202507-1692ST. https://pubmed.ncbi.nlm.nih.gov/40679934/
+
+8. WHO. [Sepsis](https://www.who.int/news-room/fact-sheets/detail/sepsis), EN.
+9. NHS. [Pneumonia](https://www.nhs.uk/conditions/pneumonia/), EN. Odsyłacze odczytano 27.12.2026, bez powielania grafik.
 
 Status: materiał praktyczny do recenzji klinicznej i próbnego importu Moodle. Nie przeprowadzono czynności medycznych.
