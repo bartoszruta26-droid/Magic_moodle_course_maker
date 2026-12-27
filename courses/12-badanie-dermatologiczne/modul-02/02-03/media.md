@@ -7,3 +7,5 @@
 [NIH ODS — metabolizm witaminy D](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/), EN, odsyłacz do tekstu; 27.12.2026. Nowe stacje E–G w praktyce.
 
 [DermNet — Normal wound healing](https://dermnetnz.org/cme/wound-healing/normal-wound-healing) i [MedlinePlus — How wounds heal](https://medlineplus.gov/ency/patientinstructions/000741.htm), EN; odsyłacze bez reprodukcji fotografii. Autorski Mermaid w praktyce, stacje H–J. 27.12.2026.
+
+[NIH — rola ceramidów i mikrobioty](https://www.nih.gov/news-events/nih-research-matters/compound-produced-bacteria-protects-skin), EN; materiał wyjaśniający zakres badań przedklinicznych, bez reprodukcji. [TEWL – streszczenie](https://pubmed.ncbi.nlm.nih.gov/30348333/), EN; odsyłacz. 27.12.2026.

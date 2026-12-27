@@ -89,3 +89,30 @@ Opis alternatywny: procesy przedstawiono w umownym porządku, z zaznaczeniem ich
 W fikcyjnych materiałach A i B występuje ten sam dzień sporządzenia, ale nie wiadomo, kiedy dokonano obserwacji. W drugim dokumencie zapisano inną cechę. Zadanie: zapisz datę dokumentu bez utożsamiania jej z datą obserwacji i nie określaj etapu gojenia. Wybierz trzy pola: źródło, data odniesienia i ograniczenie. W 20 kartach 16 ma datę odniesienia, 13 określone źródło, 11 obydwa pola: 80%, 65%, 55%, co najmniej jedno 18/20 (90%). Dwie karty nie mają żadnego. To audyt kart, nie miara gojenia.
 
 Ocena: sześć kart po dwa punkty, cztery za rachunek i dwa za prawidłowy opis modelu. Nie pobieramy zdjęć lub dokumentacji pacjenta i nie prowadzimy prac na uszkodzonej skórze. Dotychczasowy H5P pozostaje powiązany z funkcjami skóry, do tego materiału dodano równoważny diagram i ćwiczenia tekstowe.
+
+## Stacja K. Od obserwacji do zakresu dowodu
+
+Prowadzący przedstawia fikcyjne streszczenia trzech publikacji: obserwacji występowania mikroorganizmu, badania mechanizmu w modelu laboratoryjnym oraz hipotetycznego badania wyniku klinicznego. Uczestnik dopasowuje pytanie do rodzaju materiału: pierwsza publikacja dotyczy obecności, druga procesu, trzecia możliwego związku z wynikiem klinicznym. Same nazwy publikacji nie potwierdzają jakości dowodu. Należy odnotować, na jakiej populacji lub modelu opiera się źródło i co rzeczywiście mierzono. Nie przygotowuje się receptur, eksperymentów na skórze, hodowli lub prób działania mikroorganizmów.
+
+## Stacja L. Sześć przypadków dotyczących bariery
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| FS19 | W streszczeniu podano obecność mikroorganizmu i nazwano ją automatycznie chorobą. | Oddziel obecność od rozpoznania zakażenia. |
+| FS20 | Wynik mechanistyczny przedstawiono jako potwierdzenie działania gotowego produktu u ludzi. | Sprawdź model i rodzaj wyniku, nie wnioskuj o skuteczności klinicznej. |
+| FS21 | Dwie wartości TEWL pochodzą z różnych, nieopisanych warunków. | Nie ogłaszaj zmiany funkcji bariery; zaznacz brak porównywalności. |
+| FS22 | Odczucie suchości zastąpiono liczbą, której nie zmierzono. | Zachowaj relację i status pomiaru. |
+| FS23 | Uczestnik chce sprawdzić mechanizm przez hodowlę drobnoustrojów. | Odmów eksperymentu, wykorzystaj tekst źródłowy. |
+| FS24 | Fikcyjna karta opisuje nagłe ciężkie pogorszenie i prośbę o dokończenie arkusza. | W sytuacji faktycznej uzyskaj właściwą natychmiastową pomoc. |
+
+## Stacja M. Porównywanie warunków i mianowników
+
+Przygotuj trzy kartoniki z etykietami X, Y, Z. Każdy przedstawia opis pomiaru bariery, lecz nie zawiera żadnych rzeczywistych wartości. Karta X wskazuje kontrolę środowiska, Y nie podaje informacji o warunkach, Z dotyczy odmiennej metody. Zadaniem jest rozróżnienie metryki od wyniku, a nie projektowanie badania. Uczestnik formułuje notatkę: „Opis Y nie pozwala potwierdzić porównywalności z X; Z wymaga odrębnego rozpatrzenia”. Nie interpretujemy wyniku, którego nie ma.
+
+W 24 modelowych opisach 18 zawiera metrykę metody, 16 warunki, a 13 oba pola. Udziały to 75%, 66,7% i 54,2%; co najmniej jedno 21/24 (87,5%), trzy karty bez żadnego. Są to miary dokumentacji, nie parametry skóry ani częstość choroby. Prowadzący ocenia dwa punkty za każdą kartę, cztery za obliczenia oraz dwa za poprawne rozróżnienie dowodu mechanistycznego od klinicznego.
+
+## Stacja N. Porównanie dwóch nagłówków publikacji
+
+Zespół otrzymuje tekst badawczy opisujący mechanizm i krótką informację popularnonaukową NIH o tym samym odkryciu. Zadaniem jest odnalezienie, gdzie kończą się potwierdzone wyniki, a zaczyna opis możliwych przyszłych badań. Poprawiona notatka powinna nazwać cel badania, organizm lub model, którego dotyczyło, oraz ograniczenie dotyczące przenoszenia wniosków na praktykę. Nie należy zamieniać słowa „potencjalny” na „potwierdzony”. W razie braku dostępu do pełnego tekstu wskazuje się, że odczytano jedynie streszczenie. Materiały dostępne u wydawców podlinkowano bez kopiowania grafik. Dotychczasowy H5P pozostaje powiązany z funkcjami skóry, karty K–N stanowią dodatkową ścieżkę tekstową.
+
+Dodatkowe zadanie polega na porównaniu nazw dwóch modelowych miar: utraty wody i zawartości wody w danym obszarze skóry. Zespół ma objaśnić różnicę między przepływem wyrażanym względem powierzchni i czasu a stanem mierzonym inną metodą. Nie podaje wartości progowych. Gdy w streszczeniu nie wskazano jednostki, zapisuje brak, nie dopowiada znaczenia liczby. Odpowiedź jest poprawna, gdy wskazuje odrębne pytania badawcze i nie przedstawia żadnej z miar jako samodzielnego rozpoznania.

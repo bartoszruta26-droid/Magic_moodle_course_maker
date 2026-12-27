@@ -47,6 +47,21 @@ Skóra nie jest niezmienną osłoną; w przypadku przerwania ciągłości barier
 
 W [MedlinePlus, How wounds heal](https://medlineplus.gov/ency/patientinstructions/000741.htm) [6] omówiono czynniki związane z różnym przebiegiem gojenia oraz potrzebę właściwej oceny przy niepokojących zmianach. Nie ustalamy rodzaju rany, jej fazy ani przyczyny z pojedynczego zdjęcia, nie zdejmujemy opatrunków, nie proponujemy preparatów i nie wykonujemy żadnych zabiegów. Niepokojące narastanie objawów wymaga odpowiedniej oceny, a przy faktycznym zagrożeniu zdrowia lub życia pomoc alarmowa ma pierwszeństwo.
 
+## Uzupełnienie: środowisko powierzchni skóry i pomiar funkcji bariery
+
+Skóra utrzymuje kontakt organizmu ze środowiskiem i stanowi siedlisko drobnoustrojów. Obecność mikroorganizmu nie jest równoznaczna z zakażeniem; działanie mikrobioty zależy od kontekstu, właściwości gospodarza i interakcji w danym miejscu. [DermNet, Microorganisms found on the skin](https://dermnetnz.org/topics/microorganisms-found-on-the-skin) [7] wskazuje, że drobnoustroje obecne na zdrowej skórze mogą mieć odmienne role zależnie od okoliczności. Nie istnieje jedna lista gatunków pozwalająca ocenić stan zdrowia każdej osoby.
+
+Badanie Zheng i współautorów z 2022 r. dotyczące [udziału Staphylococcus epidermidis w utrzymaniu bariery skórnej](https://pubmed.ncbi.nlm.nih.gov/35123653/) [8] opisuje biologiczny mechanizm związany z powstawaniem ceramidów. [Omówienie NIH](https://www.nih.gov/news-events/nih-research-matters/compound-produced-bacteria-protects-skin) [9] pozwala odróżnić wynik badań mechanistycznych od przyszłej oceny zastosowania klinicznego u ludzi. Nie ekstrapolujemy wyniku przedklinicznego na skuteczność produktu, nie proponujemy stosowania drobnoustrojów na skórze ani wykonywania hodowli.
+
+W analizie bariery spotykamy także pojęcie TEWL (transepidermal water loss), czyli wielkości opisującej utratę wody przez naskórek. [Research Techniques Made Simple: Transepidermal Water Loss Measurement as a Research Tool](https://pubmed.ncbi.nlm.nih.gov/30348333/) [10] podkreśla wrażliwość pomiaru na warunki środowiska. Zmiana odczytu może mieć więcej niż jedną podstawę. Nie utożsamiamy TEWL z samym nawilżeniem warstwy rogowej, ilością potu ani rozpoznaniem choroby. W ćwiczeniu nie wykonujemy pomiarów, nie ustawiamy aparatury i nie interpretujemy wartości osób.
+
+| Rodzaj informacji | Pytanie do źródła | Granica wnioskowania |
+|---|---|---|
+| Obecność mikroorganizmu | Co i w jakiej populacji opisano? | Nie potwierdza zakażenia |
+| Mechanizm biologiczny | Czy badano konkretny proces i model? | Nie dowodzi skuteczności terapii u ludzi |
+| TEWL | Czy dokument opisuje warunki i metodę? | Nie jest kompletną oceną zdrowia skóry |
+| Odczucie suchości | Czy to relacja osoby i jaka jest jej metryka? | Nie zastępuje pomiaru funkcji bariery |
+
 [Praktyka](praktyka.md) · [Multimedia i H5P](media.md)
 
 ## Źródła
@@ -59,5 +74,10 @@ W [MedlinePlus, How wounds heal](https://medlineplus.gov/ency/patientinstruction
 
 5. DermNet. [Normal wound healing](https://dermnetnz.org/cme/wound-healing/normal-wound-healing), EN, odsyłacz do opisu procesów.
 6. MedlinePlus. [How wounds heal](https://medlineplus.gov/ency/patientinstructions/000741.htm), EN; odsyłacz, nie reprodukcja.
+
+7. DermNet. [Microorganisms found on the skin](https://dermnetnz.org/topics/microorganisms-found-on-the-skin), EN.
+8. [Commensal Staphylococcus epidermidis contributes to skin barrier homeostasis by generating protective ceramides](https://pubmed.ncbi.nlm.nih.gov/35123653/), Cell Host Microbe, 2022. EN, odsyłacz do streszczenia.
+9. NIH. [Compound produced by bacteria protects the skin](https://www.nih.gov/news-events/nih-research-matters/compound-produced-bacteria-protects-skin), 2022, EN.
+10. [Research Techniques Made Simple: Transepidermal Water Loss Measurement as a Research Tool](https://pubmed.ncbi.nlm.nih.gov/30348333/), EN, odsyłacz do streszczenia.
 
 Źródła odczytano 27.12.2026. Cel objętości 2500–3500 słów, niezależna recenzja i pilotaż otwarte.
