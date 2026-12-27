@@ -1,0 +1,71 @@
+::PULM_FORM_12_5_DETAL_01::Cel dotyczy litery L. Czy fakt o oknach stanowi rację klasyfikacji {
+~Tak, ponieważ jest prawdziwy#Prawdziwość nie zapewnia istotności
+=Nie, nie dotyczy reguły L#Racja musi dotyczyć znaczenia litery
+~Tak, ponieważ jest ciekawy#Atrakcyjność nie zastępuje legendy
+}
+
+::PULM_FORM_12_5_DETAL_02::Obraz trzech kopert ilustruje różnicę numeru i liczby. Jaka jest jego funkcja {
+=Wyjaśniająca#Pokazuje model i różnicę
+~Zawsze zbędna#Ilustracja może być merytoryczna
+~Dowodzi reakcji odbiorcy#Nie badano odbiorców
+}
+
+::PULM_FORM_12_5_DETAL_03::Karta nie zawiera legendy. Czy krótsza wersja zachowuje cel {
+~Tak, jest krótsza#Długość nie zapewnia wykonalności
+~Tak, ma znak#Znak sam nie określa znaczenia
+=Nie da się tego stwierdzić, brak reguły#Wniosek wymaga podstawy interpretacji
+}
+
+::PULM_FORM_12_5_DETAL_04::Co odróżnia efektowny szczegół od pomocnego przykładu {
+~Kolor#Kolor nie rozstrzyga
+~Liczba słów#Długi przykład może być istotny
+=Funkcja względem celu#Przykład może wspierać rozumienie
+}
+
+::PULM_FORM_12_5_DETAL_05::W8 zmienia nazwę, numer pozostaje. Co wynika z reguły {
+~Przemalowano W8#Brak związku z historią sali
+=Nazwa nie wystarcza do ustalenia zmiany numeru#Jawne wpisy zachowują numer
+~Każdy wzór ma numer 8#Reguła dotyczy dwóch wpisów
+}
+
+::PULM_FORM_12_5_DETAL_06::Ciekawostka o sali należy do osobnego celu. Co zrobić {
+=Oddzielić od podstawy pierwszego wniosku#Funkcja zależy od celu
+~Usunąć całą historię bez sprawdzenia#Historia może być wartościowa
+~Zastąpić legendę opisem sali#Opis sali nie definiuje znaku
+}
+
+::PULM_FORM_12_5_DETAL_07::Dwie karty mają cztery zdania. Czy realizują ten sam cel {
+~Tak, liczba zdań jest równa#Treść jest rozstrzygająca
+=Dopiero po sprawdzeniu potrzebnych informacji#Równa długość nie gwarantuje zawartości
+~Nie, dłuższa karta zawsze jest lepsza#Długość nie stanowi dowodu jakości
+}
+
+::PULM_FORM_12_5_DETAL_08::Rysunek bez tekstowej alternatywy niesie konieczną informację. Co zachować {
+=Opis pozwalający odtworzyć rozróżnienie#Alternatywa przekazuje istotną informację
+~Tylko dekorację#Dekoracja nie odtwarza symbolu
+~Tylko tytuł#Tytuł może nie wystarczyć
+}
+
+::PULM_FORM_12_5_DETAL_09::Czy detale są zawsze szkodliwe {
+~Tak, każdy dodatek szkodzi#Nie ma uniwersalnej gwarancji
+~Tak, jeśli jest kolorowy#Kolor może nieść treść
+=Nie, zależy od funkcji i warunków#Ocena zależy od celu i kontekstu
+}
+
+::PULM_FORM_12_5_DETAL_10::Co można stwierdzić z porównania papierowych wersji {
+~Jak zmieniła się pamięć osób#Nie testowano ludzi
+=Czy zawierają podstawę rozwiązania#Porównanie dotyczy projektu
+~Jaki jest kliniczny efekt#Brak zastosowania klinicznego
+}
+
+::PULM_FORM_12_5_DETAL_11::Cel zmienia się z kodu na historię sali. Co z opisem sali {
+~Zawsze pozostaje zbędny#Funkcja nie jest stałą cechą tekstu
+~Automatycznie dowodzi tożsamości karty#Potrzebna jest odrębna racja identyfikacji
+=Może stać się istotny dla nowego celu#Zmieniła się relacja do zadania
+}
+
+::PULM_FORM_12_5_DETAL_12::Co sprawdzić po oddzieleniu ciekawostki {
+=Czy legenda i niezbędny kontekst nadal pozwalają rozwiązać zadanie#Zachowanie wykonalności jest konieczne
+~Tylko liczbę usuniętych słów#Liczba słów nie wystarcza
+~Tylko atrakcyjność ilustracji#Atrakcyjność nie dowodzi kompletności
+}
