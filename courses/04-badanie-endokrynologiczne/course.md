@@ -387,6 +387,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Ocena stóp u pacjenta z cukrzycą
 
 ### 3.8. Badanie układu rozrodczego
+
+[H5P — cel, zgoda, role i zapis](h5p/03_08_cel_zgoda_rola_zapis.h5p)
 - Ocena drugorzędowych cech płciowych
 - Ocena stopnia dojrzewania według skali Tannera
 - Ocena owłosienia płciowego

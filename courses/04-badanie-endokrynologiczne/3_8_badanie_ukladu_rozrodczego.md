@@ -972,6 +972,27 @@ Dokumentacja powinna być rzeczowa, chronologiczna, ograniczona do informacji po
 | „Dziewica” / „nie dziewica” | Nie stosować; nie istnieje wiarygodny test anatomiczny potwierdzający historię seksualną |
 | „Pacjent transseksualny” bez potrzeby | Stosować określenia preferowane przez pacjenta i podawać tylko informacje klinicznie istotne |
 
+
+### 18.6. Pracownia dokumentacyjna — odrębne role i stan decyzji
+
+Najnowsze dostępne materiały Rzecznika Praw Pacjenta [26–27] opisują zasady poszanowania intymności i godności oraz obecność osoby bliskiej w granicach właściwego prawa. Standard GMC [28] przedstawia odrębną rolę profesjonalnej asysty (chaperone), w tym odpowiedzialność za bezpieczeństwo i możliwość zgłoszenia zastrzeżeń; jest to źródło brytyjskie, nie polska norma prawna. Obecność bliskiej osoby, prawo do reprezentowania osoby, profesjonalna asysta i obecność obserwatora dydaktycznego nie są tym samym. Każda rola wymaga odpowiedniego ustalenia w granicach prawa i decyzji osoby. W szczególności nie traktujemy obecności osoby bliskiej jako zgody na czynność lub ujawnianie wszystkich informacji.
+
+Ćwiczenie ma wyłącznie formę analizy abstrakcyjnych kart z danymi organizacyjnymi. Nie wykorzystujemy opisów rzeczywistych badań, intymnych fotografii, nie odgrywamy badania ani nie poddajemy osób czynnościom medycznym. Nie ustalamy zdolności decyzyjnej konkretnej osoby lub ważności zgody w szczególnych okolicznościach.
+
+| Karta | Modelowy zapis | Wniosek |
+|---|---|---|
+| RZ1 | Wizyta potwierdzona, zakres czynności nieustalony. | Nie utożsamiać potwierdzenia wizyty ze zgodą na każdą czynność. |
+| RZ2 | Osoba wyraziła zgodę na rozmowę; w modelu odmówiła dalszej czynności. | Rozdzielić oba statusy, uszanować odmowę, nie zapisywać wykonania. |
+| RZ3 | Przy notatce „obecna osoba bliska” dopisano „profesjonalna asysta”, bez wyjaśnienia. | Ustalić rzeczywistą rolę i zakres obecności, nie przypisywać kwalifikacji. |
+| RZ4 | Nie wyjaśniono, czy osoba może rozmawiać na osobności. | Zgłosić problem organizacyjny i zapewnić właściwą ochronę prywatności. |
+| RZ5 | W modelu dostępna jest notatka kliniczna, ktoś chce pokazać ją na zajęciach. | Odrębny cel; w kursie używamy wyłącznie materiałów syntetycznych. |
+| RZ6 | W scenariuszu nagłe ciężkie pogorszenie i brak ukończonego formularza. | W realnym przypadku priorytet natychmiastowej pomocy, bez opóźniania jej przez dokumentację. |
+
+W modelowym zbiorze 15 kart 12 zawiera zakres decyzji, a wśród tych 12 tylko 9 ma także informację o roli osoby towarzyszącej. 12/15=80%, 9/12=75%, 9/15=60%. Są to udziały kompletności dokumentów, nie potwierdzenie ważności zgody ani jakości rzeczywistej opieki. Właściwa osoba ocenia szczególne okoliczności prawne, także dotyczące małoletnich, a uczestnik szkolenia oznacza niepewność i granicę odpowiedzialności.
+
+**[H5P — cel, zgoda, role i zapis](h5p/03_08_cel_zgoda_rola_zapis.h5p)**: autorska klikana infografika pojęciowa bez ilustracji anatomicznych, cztery wybierane etapy, trzy decyzje z objaśnieniami, GIF 4 klatki/3,2 s bez zapętlenia. Autor: opracowanie kursowe z pomocą ChatGPT, 27.12.2026; bez cudzych zdjęć, dźwięku i danych osobowych. Tekstowa alternatywa: sześć kart i rachunki. Pakiet content-only, zależności w manifeście; test dostępności, animacji i importu w Moodle pozostaje otwarty. Odrębna licencja publiczna grafiki nieustalona. Nie jest to ćwiczenie techniki badania.
+
+
 ---
 
 ## 19. Przypadki kliniczne
@@ -1525,6 +1546,10 @@ Wynik testu nie potwierdza praktycznej umiejętności wykonywania badania intymn
 
 25. American College of Obstetricians and Gynecologists. Pelvic Exams. Patient FAQ. https://www.acog.org/womens-health/faqs/pelvic-exams
 
+26. RPP. [Prawo pacjenta do godności i intymności](https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi), PL.
+27. RPP. [Prawo do poszanowania intymności i godności](https://www.gov.pl/web/rpp/prawo-do-poszanowania-intymnosci-i-godnosci), PL.
+28. General Medical Council. [Intimate examinations and chaperones](https://www.gmc-uk.org/professional-standards/the-professional-standards/intimate-examinations-and-chaperones/intimate-examinations-and-chaperones), EN, standard zawodowy Wielkiej Brytanii. Odczytano 27.12.2026, do porównania zakresów i zasad ochrony; nie stanowi polskiego prawa.
+
 **Uwaga bibliograficzna:** wytyczne i akty prawne mogą być aktualizowane. Przed zastosowaniem w praktyce należy sprawdzić najnowszą wersję dokumentu, datę obowiązywania i lokalne procedury. W szczególności należy weryfikować aktualny stan prawny w oficjalnych publikatorach.
 
 ---
@@ -1552,7 +1577,7 @@ Do nauczania techniki badania intymnego należy preferować:
 - nagrania dydaktyczne przygotowane zgodnie z prawem i zasadami ochrony danych;
 - nadzorowane szkolenie kliniczne wyłącznie w odpowiednim środowisku i z poszanowaniem zgody pacjenta.
 
-Nie należy wykorzystywać studentów jako obiektów demonstracyjnego badania intymnego bez rzeczywistego wskazania klinicznego. Nie należy wykonywać powtarzanych badań u pacjenta tylko po to, aby wielu uczestników mogło przećwiczyć tę samą technikę.
+W ramach tego kursu nie wykorzystuje się studentów ani innych uczestników jako obiektów demonstracyjnego badania intymnego. Właściwe kształcenie kliniczne w uprawnionym środowisku jest odrębnym zadaniem i wymaga wskazania, kompetencji i ważnej zgody zgodnie z prawem i procedurami. Nie należy wykonywać powtarzanych badań u pacjenta tylko po to, aby wielu uczestników mogło przećwiczyć tę samą technikę.
 
 ### 27.3. Kryteria oceny umiejętności
 
