@@ -2,7 +2,9 @@
 
 ## Opis kursu
 
-Kurs "Wiara i Rozum" explores the profound relationship between faith and reason in the Christian intellectual tradition, with particular emphasis on Thomistic philosophy. The program examines how divine revelation and human rationality complement rather than contradict each other, drawing from the heritage of Aristotle, St. Augustine, and St. Thomas Aquinas while addressing contemporary challenges in theology and philosophy.
+Kurs „Wiara i Rozum” przedstawia relacje między wiarą i rozumem w chrześcijańskiej tradycji intelektualnej, ze szczególnym uwzględnieniem filozofii tomistycznej. Uczestnicy badają, w jaki sposób tradycja ta rozumie wzajemne odniesienie Objawienia Bożego i ludzkiego poznania rozumowego, korzystając z dziedzictwa Arystotelesa, św. Augustyna i św. Tomasza z Akwinu oraz analizując współczesne pytania nauki, teologii i filozofii.
+
+> **Status programu:** projekt dydaktyczny do zatwierdzenia przez organizatora. Plan oceniania, metrykę autorstwa, licencję materiałów własnych, nakład pracy, punkty ECTS i dostępność na platformie należy potwierdzić przed publikacją. Sam opis repozytorium nie stanowi dowodu, że kurs jest prowadzony lub że przyznaje kwalifikacje.
 
 ### Cele kształcenia
 
@@ -32,7 +34,7 @@ Kurs wykorzystuje podejście mieszane (blended learning) zgodne z taksonomią Bl
 | 02 | Św. Tomasz z Akwinu: Synteza wiary i rozumu | Page, Lesson, Choice, Assignment | 2 tygodnie |
 | 03 | Współczesne wyzwania: Nauka, ewolucja, kosmologia | Page, H5P, Video, Discussion | 2 tygodnie |
 | 04 | Fideizm i racjonalizm: Krytyczne analizy | Page, Glossary, Workshop | 1 tydzień |
-| 05 | Podsumowanie: Personalna synteza | Page, Survey, Final Exam | 1 tydzień |
+| 05 | Podsumowanie: Personalna synteza | Page, ankieta ewaluacyjna (typ do ustalenia), Final Exam | 1 tydzień |
 
 ### Wymagania wstępne
 
@@ -43,7 +45,7 @@ Kurs wykorzystuje podejście mieszane (blended learning) zgodne z taksonomią Bl
 
 ### System oceniania
 
-Zgodnie z polityką ECTS (European Credit Transfer and Accumulation System):
+Proponowany schemat oceniania (odrębny od przyznawania punktów ECTS; wymaga zatwierdzenia i konfiguracji):
 
 | Element | Waga | Forma | Kryteria zaliczenia |
 |---------|------|-------|---------------------|
@@ -73,7 +75,7 @@ Kurs został opracowany zgodnie z następującymi zasadami:
 ### Materiały dodatkowe
 
 - **Teksty źródłowe**: fragmenty dzieł św. Augustyna, św. Tomasza z Akwinu, Jana Pawła II, Benedykta XVI
-- **Dokumenty kościelne**: encykliki *Fides et Ratio*, *Dei Filius*, konstytucje soborowe
+- **Dokumenty kościelne**: encyklika *Fides et ratio*, konstytucja dogmatyczna *Dei Filius* Soboru Watykańskiego I oraz inne dokumenty soborowe
 - **Nagrania audio**: wykłady monograficzne, komentarze do tekstów trudnych
 - **Materiały wideo**: wykłady gościnne, dyskusje panelowe, animacje koncepcyjne
 - **Interaktywne H5P**: ćwiczenia utrwalające wiedzę, timeline historyczny
@@ -88,14 +90,28 @@ Kurs został opracowany zgodnie z następującymi zasadami:
 
 ### Licencja i prawa autorskie
 
-Materiały kursu udostępnione na licencji Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0), o ile nie zaznaczono inaczej przy poszczególnych materiałach.
+W pierwotnym opisie podano licencję Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0), o ile nie zaznaczono inaczej. Zakres praw i możliwość zastosowania tej licencji do konkretnych materiałów własnych oraz zasobów zewnętrznych wymagają sprawdzenia przez właściciela praw. Sam odsyłacz do źródła nie jest licencją na jego kopiowanie.
 
 ---
 
-**Autorzy kursu:** Zespół Katedry Filozofii Klasycznej i Teologii Fundamentalnej  
-**Data ostatniej aktualizacji:** 2024  
-**Wersja kursu:** 1.0  
-**Szacowany czas realizacji:** 8-9 tygodni (ok. 60 godzin nauki)  
-**Punkty ECTS:** 4  
+**Autorzy kursu (zapis historyczny, do potwierdzenia):** Zespół Katedry Filozofii Klasycznej i Teologii Fundamentalnej  
+**Data pierwotnej metryki:** 2024; przegląd redakcyjny: 27.12.2026  
+**Wersja w pierwotnej metryce:** 1.0 (status wydania do potwierdzenia)  
+**Szacowany czas realizacji (pierwotny zapis):** 8–9 tygodni (ok. 60 godzin nauki; wymaga wyjaśnienia zakresu nakładu)  
+**Punkty ECTS (pierwotna propozycja):** 4; niepotwierdzone  
 **Język kursu:** polski  
 **Poziom:** studiów licencjackich/magisterskich
+
+### Uzgodnienia organizacyjne przed uruchomieniem
+
+W [ogłoszeniu startowym](sections/00-ogloszenia/forum-01/first-post.md) opisano różnicę między zakładanym czasem i rzeczywistym nakładem pracy. Typowa relacja według [ECTS Users’ Guide, 2015, s. 10](https://education.ec.europa.eu/sites/default/files/document-library-docs/ects-users-guide_en.pdf#page=10) wynosi 25–30 godzin całkowitej pracy na punkt. Cztery punkty oznaczałyby zwykle 100–120 godzin. Jeżeli 60 godzin jest tylko częścią, należy opisać pozostałe 40–60 godzin; nie należy ich dopisywać bez uzgodnienia z uprawnionym organizatorem. Nie jest to przepis automatycznie przyznający punkty ECTS. 
+
+| Element do kontroli | Stan materiału roboczego | Dalsza weryfikacja |
+|---|---|---|
+| Liczby godzin, punkty i metryka | Dane historyczne zachowane, niepotwierdzone | Zatwierdzony program, nakład wszystkich aktywności, uprawnienie do przyznania punktów |
+| Wagi ocen | 15 + 25 + 25 + 25 + 10 = 100% | Mapowanie do konkretnych czynności, jawne progi i zasady, test roli uczestnika |
+| Konfiguracja | Pliki course.yaml, grades.yaml, completion.yaml i settings.yaml mają pustą treść w sprawdzonej wersji repozytorium | Oddzielna praca konfiguracji i pilotaż po zatwierdzeniu programu; brak wniosku o ustawieniach istniejącego Moodle |
+| Ankieta końcowa | Zachowano oryginalną nazwę katalogu; Survey nie jest dostępny jako standardowa aktywność od Moodle 5.0 | Zgodna implementacja, np. Feedback, jeśli dostępna i odpowiednia; bez automatycznej migracji lub zmiany wag |
+| Źródła i multimedia | Linki i pakiety są w repozytorium, nie w zweryfikowanym kursie Moodle | Import w kopii pilotażowej, dostępność, licencje oraz właściwa rola odbiorcy |
+
+Źródła techniczne i merytoryczne: [MoodleDocs – aktualizacja i usunięcie Survey](https://docs.moodle.org/503/en/Upgrading), [MoodleDocs – Feedback settings 5.0](https://docs.moodle.org/500/en/Feedback_settings); [Dei Filius, tekst łaciński, 24.04.1870](https://www.vatican.va/content/pius-ix/la/documents/constitutio-dogmatica-dei-filius-24-aprilis-1870.html). Weryfikacja odsyłaczy i treści organizacyjnej 27.12.2026. Nie ingerowano w konfigurację, progi ani zakres oceniania.
