@@ -75,6 +75,27 @@ Przed dopuszczeniem uczestników sprawdź w wydzielonej kopii pilotażowej dost�
 
 Zweryfikuj też niespójność w ogólnym programie: planowo wpisano około 60 godzin nauki oraz 4 ECTS. Według [przewodnika Komisji Europejskiej ECTS Users' Guide 2015, s. 10](https://education.ec.europa.eu/sites/default/files/document-library-docs/ects-users-guide_en.pdf#page=10) [5] typowy nakład jednego punktu wynosi 25–30 godzin całkowitej pracy. Cztery punkty odpowiadałyby zwykle 100–120 godzinom. Jeśli 60 godzin ma oznaczać tylko część nakładu, wyjaśnij to i zweryfikuj pozostałe godziny; jeśli jest całym nakładem, wymaga to uzgodnienia z uprawnionym organizatorem. Nie zmieniamy liczby punktów, wag, progów ani zakresu zadań na podstawie samego obliczenia; nie potwierdzamy przyznawania ECTS.
 
+## 7. Jak sprawdzić, czy zadanie rzeczywiście zostało oddane?
+
+W Moodle trzeba odróżniać cztery informacje: otwarcie lub odczytanie zasobu, zapis wersji roboczej, oddanie zadania do oceny oraz wynik oceny. Nie na wszystkich platformach widoczne będą identyczne nazwy i ikony. [MoodleDocs 5.3 – Using Assignment](https://docs.moodle.org/503/en/Using_Assignment) [6] wyjaśnia, że jeśli w konfiguracji wymagane jest osobne zatwierdzenie oddania, zapisany plik lub tekst może pozostawać wersją roboczą. [Activity completion settings](https://docs.moodle.org/503/en/Activity_completion_settings) [7] pokazuje, że warunki ukończenia aktywności zależą od ustawień. Ikona ukończenia nie musi oznaczać uzyskania oceny pozytywnej. Nie zmieniamy konfiguracji kursu i nie deklarujemy działania tych funkcji przed pilotażem.
+
+Prowadzący powinien po zatwierdzeniu ustawień wskazać, gdzie uczestnik sprawdzi status zadania i jak zgłosić rozbieżność. Przy problemie warto zachować własną kopię pracy, tytuł aktywności, datę i widoczny komunikat. Nie wysyła się danych logowania czy zrzutów obejmujących oceny innych osób. Nie publikuj całego eseju na forum tylko dlatego, że trudno znaleźć właściwy formularz.
+
+| Karta | Modelowy komunikat | Co należy sprawdzić |
+|---|---|---|
+| OR7 | Plik jest widoczny jako wersja robocza. | Czy potrzebne jest potwierdzenie oddania według instrukcji zadania. |
+| OR8 | Materiał oznaczono jako ukończony, lecz brak wyniku oceny. | Warunek ukończenia i status oceny to różne informacje. |
+| OR9 | Praca została oddana, ale brak komentarza prowadzącego. | Nie utożsamiać przyjęcia pracy z zakończeniem recenzji. |
+| OR10 | Uczestnik poprawił lokalną kopię po oddaniu wersji wcześniejszej. | Sprawdzić możliwość i zasady ponownego oddania; nie zakładać nadpisania pliku. |
+| OR11 | Własna ocena procentowa różni się od wyniku w systemie. | Sprawdzić zatwierdzone kryteria i poprosić o wyjaśnienie; nie zmieniać samodzielnie wag. |
+| OR12 | Polecenie wymaga odpowiedzi z prywatną historią, lecz można użyć fikcyjnej karty. | Zgłosić potrzebę równoważnej formy bez ujawniania wrażliwych danych. |
+
+### Kontrola pilotażowa dla prowadzącego
+
+W osobnej, autoryzowanej kopii kursu należy wykonać próbę z fikcyjną pracą testową i odnotować: status przed oddaniem, status po oddaniu, status ukończenia i widoczność informacji zwrotnej. Zestawić wyniki z zatwierdzonymi zasadami kursu bez zmieniania progów i wag. Jeśli istnieje rozbieżność, opisać ją w rejestrze pilotażu i wskazać właściwą rolę do weryfikacji. Nie przeprowadza się tego testu na kontach rzeczywistych studentów ani nie zapisuje ich danych. W tym opracowaniu przygotowano jedynie scenariusz kontroli, nie uruchomiono Moodle.
+
+H5P ze stacji orientacyjnej nadal służy ćwiczeniu wyboru kanału informacji. Tabela powyżej rozszerza je o stan wykonania i oceny. Żadne z tych zadań nie stanowi dodatkowego komponentu oceny.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio. 1998. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
@@ -83,5 +104,8 @@ Zweryfikuj też niespójność w ogólnym programie: planowo wpisano około 60 g
 3. MoodleDocs 5.1. [Announcements forum](https://docs.moodle.org/501/en/Announcements_forum), EN.
 4. MoodleDocs 5.2. [Switch roles](https://docs.moodle.org/502/en/Capabilities/moodle/role%3Aswitchroles), EN.
 5. Komisja Europejska. [ECTS Users' Guide 2015, s. 10](https://education.ec.europa.eu/sites/default/files/document-library-docs/ects-users-guide_en.pdf#page=10), EN.
+
+6. MoodleDocs 5.3. [Using Assignment](https://docs.moodle.org/503/en/Using_Assignment), EN.
+7. MoodleDocs 5.3. [Activity completion settings](https://docs.moodle.org/503/en/Activity_completion_settings), EN. Odczyt 27.12.2026.
 
 Źródła wcześniejsze sprawdzono 24.12.2026, nowe 27.12.2026. Odsyłacze bez powielania grafiki. Projekt ogłoszenia do przeglądu i konfiguracji, nie został opublikowany w Moodle.
