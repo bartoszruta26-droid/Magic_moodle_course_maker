@@ -53,6 +53,38 @@ W 16 kartach 12 zawiera identyfikator, 10 potwierdzony zapis statusu, 8 oba pola
 
 [H5P](h5p/01_05_cztery_pola_wyposazenia.h5p) zawiera klikaną infografikę, porównanie grafik, krótką animację i trzy pytania decyzyjne. Alternatywa tekstowa: tabela WD1–6. Import i renderowanie w Moodle pozostają do sprawdzenia.
 
+## 1.5.4. Pracownia D — cykl życia wyposażenia i dokumentacja przeglądu
+
+[WHO, Inventory and maintenance management information systems for medical devices][3] przedstawia zarządzanie wyposażeniem jako proces obejmujący rozpoznanie potrzeb, pozyskanie, przyjęcie, inwentaryzację, szkolenie, utrzymanie i wycofanie. W pediatrii należy odróżniać obecność elementu wyposażenia, jego przeznaczenie, aktualny status i potwierdzoną gotowość. Każda z tych informacji odpowiada na inne pytanie. Sam rejestr nie może zastępować przeglądu technicznego lub indywidualnej oceny przydatności. W [podręczniku WHO dotyczącym inwentaryzacji i utrzymania][4] wskazano rolę identyfikacji przedmiotu, lokalizacji, historii utrzymania i statusu operacyjnego. To model organizacyjny, nie instrukcja uruchomienia urządzenia ani oceny osoby.
+
+### Stacja D1. Projekt karty ewidencyjnej
+
+Prowadzący przygotowuje neutralne karty A i B, reprezentujące dwa fikcyjne urządzenia podobne z wyglądu. Jedna karta zawiera kompletny identyfikator i historię zdarzeń, druga jedynie nazwę grupy wyposażenia. Zadanie polega na zaprojektowaniu formularza odróżniającego dane stabilne od zmiennych i przyjęciu statusu „nie potwierdzono”, jeżeli brakuje właściwego dokumentu. Nie wybieramy żadnego urządzenia dla rzeczywistego dziecka.
+
+| Pole | Cel informacji |
+|---|---|
+| Identyfikator i model | Łączenie zapisów dotyczących właściwego elementu. |
+| Przeznaczenie | Rozróżnienie udokumentowanego zastosowania od domysłu. |
+| Lokalizacja | Ustalenie, gdzie znajduje się wyposażenie. |
+| Wersja instrukcji | Odniesienie do właściwego dokumentu. |
+| Historia i status | Zachowanie zdarzeń, dat i potwierdzeń. |
+| Odpowiedzialność | Wskazanie właściwej osoby lub zespołu. |
+
+### Stacja E. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WD7 | Przegląd dotyczy innego egzemplarza tego samego modelu. | Rozdzielić identyfikatory i zapisy. |
+| WD8 | Rejestr wskazuje zakup aparatury, ale nie jej przyjęcie. | Nie utożsamiać zakupu z dostępnością i gotowością. |
+| WD9 | W karcie zapisano planowany przegląd jako wykonany. | Skorygować status na podstawie potwierdzonego zdarzenia. |
+| WD10 | Instrukcja akcesorium ma nieustaloną wersję. | Nie przypisywać jej zgodności; przekazać pytanie właściwemu personelowi. |
+| WD11 | Informacja o wycofaniu została zachowana tylko w prywatnej notatce. | Wskazać potrzebę właściwego udokumentowania i aktualizacji statusu przez odpowiedzialny zespół. |
+| WD12 | W modelu uznano sam rejestr za dowód bezpieczeństwa dla każdego dziecka. | Rozróżnić ewidencję, stan techniczny i kompetentną indywidualną ocenę. |
+
+### Stacja F. Rachunek kompletności
+
+W 24 fikcyjnych rekordach 19 zawiera identyfikator, 16 historię utrzymania, 13 oba pola. Oba: 13/24 ≈ 54,2%; co najmniej jedno: 22/24 ≈ 91,7%; dwa nie zawierają żadnego. To ocena jakości rejestru, nie dowód sprawności sprzętu. Po dwa punkty za WD7–12 i cztery za obliczenia oraz nazwanie ograniczenia. Dotychczasowy H5P pozostaje powiązany z warsztatem, bez zmian.
+
 ## Źródła
 
 1. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities, standard 8.3][1], EN.
@@ -61,4 +93,10 @@ W 16 kartach 12 zawiera identyfikator, 10 potwierdzony zapis statusu, 8 oba pola
 [1]: https://iris.who.int/bitstream/handle/10665/272346/9789241565554-eng.pdf#page=104
 [2]: https://www.cdc.gov/infection-control/hcp/isolation-precautions/prevention.html
 
-Odczyt 27.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
+3. WHO. [Inventory and maintenance management information systems for medical devices][3], EN.
+4. WHO. [Inventory and maintenance, s. 34][4], EN; odsyłacz do materiału wydawcy.
+
+[3]: https://www.who.int/publications/b/74278
+[4]: https://iris.who.int/bitstream/handle/10665/381579/9789240111257-eng.pdf?sequence=1#page=34
+
+Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
