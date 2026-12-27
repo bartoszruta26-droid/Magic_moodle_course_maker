@@ -3745,8 +3745,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/61_07_cztery_pola_znaczenia_oleju_chorych.h5p)
 
 #### 61.8. Modlitwa wiary
-- Plik: `61_08_modlitwa_wiary.md`
-- Status: do opracowania
+- Plik: [61_08_modlitwa_wiary.md](61_08_modlitwa_wiary.md)
+- Status: materiał praktyczny w rozbudowie (626 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [H5P do pilotażu](h5p/61_08_cztery_pola_modlitwy_wiary.h5p)
 
 #### 61.9. Włożenie rąk i namaszczenie
 - Plik: `61_09_wlozenie_rak_i_namaszczenie.md`

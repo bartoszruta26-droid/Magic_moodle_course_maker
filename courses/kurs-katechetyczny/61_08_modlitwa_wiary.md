@@ -1,0 +1,63 @@
+# 61.8. Modlitwa wiary
+
+> Robocza rekonstrukcja i pogłębienie programu katechetycznego, do porównania z oryginałem oraz niezależnej recenzji teologicznej i kanonicznej. Pracujemy na tekstach i fikcyjnych przypadkach. Nie odgrywamy sakramentu, nie oceniamy wiary chorych i nie zastępujemy opieki medycznej.
+
+## 1. Modlitwa wiary w nauczaniu Kościoła
+
+W kontekście namaszczenia chorych modlitwa wiary ma wymiar eklezjalny. List św. Jakuba 5,14–15, przywołany w [KKK 1510–1511](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html) [1], wiąże modlitwę za chorego z posługą prezbiterów Kościoła. W tym kontekście prośba o pomoc Bożą nie jest wyłącznie indywidualnym aktem woli osoby chorej, lecz pozostaje w relacji do wiary całej wspólnoty oraz miłości, którą Kościół okazuje cierpiącym.
+
+[KKK 1517–1519](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html) [2] łączy słowo Boże z celebracją sakramentalną i wskazuje na modlitwę w wierze Kościoła. Te treści omawiamy jako element nauczania katolickiego, nie jako instrukcję samodzielnego udzielania sakramentu poza właściwą posługą. Uczestnictwo wspólnoty przez modlitwę i braterską troskę nie oznacza, że każdy jej członek uzyskuje sakramentalne uprawnienia kapłańskie.
+
+## 2. Nadzieja, umocnienie i granice obietnicy
+
+W [KKK 1508](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html) [1] katechizm zwraca uwagę, że nawet intensywna modlitwa nie zawsze prowadzi do fizycznego uzdrowienia. W [KKK 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html) [3] przedstawia łaskę umocnienia, pokoju, odwagi i zjednoczenia z Chrystusem w cierpieniu. Nadzieja chrześcijańska nie jest prognozą kliniczną. Nie utożsamiamy wyniku leczenia z wartością człowieka, siłą jego wiary ani stopniem jego moralnej odpowiedzialności.
+
+Dobrze prowadzona katecheza nie obiecuje gwarantowanego wyzdrowienia, nie nakłania do przerywania leczenia i nie przypisuje chorym winy z powodu utrzymywania się dolegliwości. Właściwe pytania o leczenie i stan zdrowia kieruje się do odpowiedniego personelu medycznego. W nagłym zagrożeniu zdrowia i życia pierwszeństwo ma natychmiastowa pomoc medyczna.
+
+| Pojęcie | Znaczenie w temacie | Czego nie oznacza |
+|---|---|---|
+| Modlitwa wiary | Zawierzenie i prośba w wierze Kościoła | Gwarantowany efekt medyczny |
+| Umocnienie | Łaska, pokój i odwaga w cierpieniu | Obowiązek okazywania spokoju |
+| Braterska troska | Dobrowolne wsparcie chorego | Prawo do nacisku na sumienie |
+| Posługa sakramentalna | Odrębna rola właściwego szafarza | Uprawnienie każdego uczestnika kursu |
+
+## 3. Pracownia A – rozróżnienie treści źródeł
+
+Prowadzący przygotowuje trzy karty: fragment opisujący modlitwę wspólnoty, odsyłacz do nauczania o sakramencie oraz neutralny opis potrzeb opiekuńczych. Uczestnik wskazuje, które zdanie dotyczy teologii modlitwy, które właściwej posługi i które codziennego wsparcia. Nie łączy ich w jedną instrukcję leczenia. [KKK 1516](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html) [4] oraz kan. 1003 § 1 KPK [5] rozróżniają szafarza sakramentu i rolę wspólnoty otaczającej chorego modlitwą. Zasady te nie są podstawą do samodzielnego ustalania statusu określonej osoby czy zakresu jej uprawnień.
+
+## 4. Pracownia B – sześć fikcyjnych sytuacji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MW1 | Osoba cierpi mimo modlitwy, a rozmówca przypisuje jej brak wiary. | Odrzucić taki osąd; odróżnić nadzieję od gwarancji wyleczenia. |
+| MW2 | Chory chce rozmawiać z kapelanem, ale nie ma jego kontaktu. | Wspierać dobrowolny kontakt z właściwą posługą, chronić prywatność. |
+| MW3 | Osoba nie chce uczestniczyć w proponowanej modlitwie. | Uszanować decyzję, nie uzależniać pomocy od udziału. |
+| MW4 | Ktoś uznaje modlitwę wspólnotową za samodzielne udzielenie sakramentu. | Rozróżnić modlitwę i właściwą posługę sakramentalną. |
+| MW5 | W czasie wizyty pojawia się nagłe ciężkie zagrożenie zdrowotne. | W sytuacji faktycznej wezwać natychmiast pomoc 112/999, nie odraczać jej dla modlitwy. |
+| MW6 | Organizator chce upublicznić wiadomość o chorobie bez zgody osoby. | Chronić poufność i wspierać chorego bez ujawniania informacji. |
+
+## 5. Pracownia C – komunikat i refleksja
+
+W parach uczestnicy czytają karty, tworzą neutralne wypowiedzi o możliwości wsparcia i wskazują właściwe źródło katechetyczne. Przykład: „Jeśli chcesz, pomożemy Ci skontaktować się z kapelanem; uszanujemy również Twoją decyzję, jeśli tego nie potrzebujesz”. Nie naśladujemy celebracji sakramentalnej i nie wymagamy osobistych deklaracji. Prowadzący ocenia zgodność ze źródłami, odróżnienie roli wspólnoty od szafarza, poszanowanie wolności i brak nieuprawnionych obietnic.
+
+~~~mermaid
+flowchart TD
+ A[Potrzeba wsparcia] --> B[Poszanowanie woli osoby]
+ B --> C[Modlitwa i braterska troska]
+ B --> D[Wlasciwy kontakt duszpasterski]
+ A --> E[Wlasciwa opieka medyczna]
+~~~
+
+Alternatywa tekstowa: potrzeba wsparcia wymaga poszanowania decyzji osoby; wspólnota może towarzyszyć i pomóc skontaktować się z właściwym duszpasterzem, nie zastępując opieki medycznej.
+
+[H5P — cztery pola modlitwy wiary](h5p/61_08_cztery_pola_modlitwy_wiary.h5p) — klikana infografika, porównanie, animacja czteroetapowa i trzy pytania; alternatywa tekstowa: tabela oraz karty MW1–6. Pakiet wymaga testu importu i renderowania Moodle. Po dwa punkty za każdą kartę, cztery za uzasadnienie źródłowe i cztery za respektowanie granic roli. Ocena nie jest oceną osobistej wiary.
+
+## Źródła
+
+1. KKK. [Foundations in the economy of salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), 1508, 1510–1511, EN.
+2. KKK. [How is this sacrament celebrated?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html), 1517–1519, EN.
+3. KKK. [Effects of the celebration](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), 1520–1523, EN.
+4. KKK. [Who receives and who administers this sacrament?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html), 1514–1516, EN.
+5. Kodeks Prawa Kanonicznego. [Kan. 998–1007](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html), EN; przed użyciem sprawdzić właściwy zakres obowiązywania.
+
+Odsyłacze zweryfikowano 27.12.2026; bez kopiowania grafik i nagrań. Autorskie grafiki H5P są modelami pojęciowymi. Cel objętości tematu 2500–3500 słów; dalsza rozbudowa, niezależna recenzja i pilotaż Moodle pozostają otwarte.
