@@ -79,6 +79,34 @@ Uczestnik otrzymuje trzy fikcyjne streszczenia. Pierwsze opisuje samopoczucie po
 
 W odrębnym modelu 20 fikcyjnych rekordów zawiera 14 z kompletną obserwacją i 6 bez obserwacji końcowej. Wśród 14 kompletnych rekordów 9 opisuje zmianę umownej cechy. 9/14 ≈ 64,3% wśród kompletnych; 9/20 = 45% wśród wszystkich rekordów z potwierdzoną zmianą. Nie znamy wyniku sześciu brakujących obserwacji, a bez odpowiedniego porównania nie szacujemy skuteczności usługi. Kryterium: prawidłowe mianowniki, wskazanie jednego ograniczenia i korekta trzech twierdzeń bez obietnic zdrowotnych. Zachowany H5P służy powtórzeniu kroków oceny; nie jest narzędziem kwalifikacji ani wyrokiem prawnym.
 
+## 10. Pracownia F — różnica bezwzględna i względna nie są gwarancją
+
+[Cochrane Handbook, rozdział 6, sekcja 6.4](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06) [7] rozróżnia miary różnicowe i ilorazowe w analizie wyników dwukategorialnych. Wykonujemy rachunek na całkowicie zmyślonych liczbach, nie na wynikach badań masażu, detoksu lub odchudzania. Umowny rezultat X oznacza osiągnięcie określonego warunku zadania papierowego, nie poprawę zdrowotną. Zestawienie nie zawiera informacji o losowym doborze, porównywalności grup, przedziałach ufności, szkodach ani trwałości wyniku. Nie wolno przedstawiać go jako dowodu działania usługi.
+
+| Model | Wynik X | Brak X | Łącznie | Udział X |
+|---|---:|---:|---:|---:|
+| A | 12 | 28 | 40 | 30% |
+| B | 8 | 32 | 40 | 20% |
+
+Różnica udziałów wynosi 30% − 20% = 10 punktów procentowych. Iloraz wynosi 0,30/0,20 = 1,5, czyli udział X w A jest o 50% względnie wyższy niż w B. Różnica opisowa o 50% względnie nie oznacza poprawy o 50 punktów procentowych ani gwarancji wyniku osobie. Dla kategorii „brak X” udziały wynoszą 70% i 80%, a iloraz 0,70/0,80 = 0,875. Zmiana definicji zdarzenia zmienia miarę ilorazową. Nie jest dopuszczalne dowolne przełączanie miary między brakiem wyniku i wynikiem X po to, aby sformułować bardziej efektowne hasło.
+
+Uczestnik przygotowuje neutralny podpis tabeli: opisuje liczebność, rodzaj zdarzenia i różnicę, wskazuje ograniczenia i fikcyjność danych. Nie oblicza liczby osób, które należy poddać zabiegowi, nie używa liczb do decyzji o leczeniu i nie wyprowadza z abstrakcyjnego wyniku wniosku o usuwaniu toksyn, zmianach masy ani przebiegu nowotworu.
+
+## 11. Pracownia G — wykrywanie wybiórczego przedstawienia informacji
+
+[NCI: Complementary and Alternative Medicine](https://www.cancer.gov/about-cancer/treatment/cam) [8] kieruje odbiorców do oceny dowodów na temat określonych metod i konsultowania bezpieczeństwa z właściwym zespołem medycznym. Rozróżnienie potencjalnego wsparcia objawowego i leczenia choroby pozostaje istotne także przy porównywaniu danych. W ramach kursu nie przygotowujemy rzeczywistej reklamy i nie prowadzimy zabiegów. Prezentujemy sześć neutralnych przypadków redakcyjnych.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| DB13 | „O 50%” podano bez wyjaśnienia, do czego odnoszą się odsetki. | Oznaczyć zdarzenie, mianownik i zmianę względną. |
+| DB14 | Różnicę 10 punktów procentowych opisano jako gwarancję indywidualnego wyniku. | Usunąć gwarancję; analiza grup nie przewiduje wyniku każdej osoby. |
+| DB15 | W tabeli nie ma szkód, więc ogłoszono pełne bezpieczeństwo. | Odróżnić brak danych od dowodu braku szkód. |
+| DB16 | Wynik umownego zadania przekształcono w obietnicę spadku masy. | Zachować definicję rezultatu, usunąć nieuprawnione twierdzenie. |
+| DB17 | Zmianę komfortu potraktowano jako podstawę rezygnacji z leczenia. | Nie zastępować opieki, wskazać odpowiednią konsultację. |
+| DB18 | Fikcyjne liczby zaprezentowano jako zweryfikowane badanie. | Oznaczyć model dydaktyczny, nie używać go w ofercie. |
+
+Kryterium: prawidłowe rachunki, wskazanie ograniczeń porównania, odróżnienie źródła od fikcyjnej karty oraz rzetelne sprostowanie bez obietnic. Nie ocenia się osób i nie rozstrzyga ich sytuacji medycznej. Istniejący H5P pozostaje powtórzeniem kroków kontroli twierdzenia.
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
@@ -88,6 +116,9 @@ W odrębnym modelu 20 fikcyjnych rekordów zawiera 14 z kompletną obserwacją i
 
 5. NCCIH. [Massage Therapy for Health: What the Science Says](https://www.nccih.nih.gov/health/providers/digest/massage-therapy-for-health-science), EN.
 6. NCCIH. [6 Things To Know About Massage Therapy for Health Purposes](https://www.nccih.nih.gov/health/tips/things-to-know-about-massage-therapy-for-health-purposes), EN.
+
+7. Cochrane. [Handbook: Choosing effect measures and computing estimates of effect](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06), rozdz. 6, EN.
+8. NCI. [Complementary and Alternative Medicine](https://www.cancer.gov/about-cancer/treatment/cam), EN.
 
 Dostęp 27.12.2026. Odsyłacze bez reprodukcji, ćwiczenia i grafika autorskie. Stan: materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i test Moodle otwarte.
 
