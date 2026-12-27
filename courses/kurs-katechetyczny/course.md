@@ -2377,7 +2377,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 39.11. Przeciwdziałanie przemocy rówieśniczej
 - Plik: [39_11_przeciwdzialanie_przemocy_rowiesniczej.md](39_11_przeciwdzialanie_przemocy_rowiesniczej.md)
-- Status: materiał praktyczny w rozbudowie (1253 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny w rozbudowie (1750 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
 - [H5P do pilotażu](h5p/39_11_mapa_bezpiecznej_reakcji.h5p)
 
 #### 39.12. Ochrona zdrowia fizycznego i psychicznego

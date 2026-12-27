@@ -86,6 +86,38 @@ Prowadzący przekazuje sześć fikcyjnych kart o dostępności procedur. Nie ucz
 
 W modelowym audycie cztery z sześciu kart zawierają czytelny opis kontaktu, trzy również alternatywny sposób dotarcia do pomocy. Wyniki to 4/6 = 66,7% oraz 3/6 = 50%. Nie są miarą występowania przemocy ani skuteczności interwencji. Oceń wyłącznie projekt materiału, a nie osoby korzystające z pomocy. Zachowany H5P stanowi wcześniejsze ćwiczenie wyboru bezpiecznego kierunku reakcji; nowe karty pogłębiają temat dostępności.
 
+## 8. Pracownia E — profilaktyka w codziennym funkcjonowaniu grupy
+
+[WHO, UNESCO i UNICEF: poradnik przeciwdziałania przemocy w szkole](https://www.who.int/publications/i/item/school-based-violence-prevention-a-practical-handbook) [8] wskazuje, że działania zapobiegawcze powinny przenikać codzienną organizację uczenia się, a nie ograniczać się do pojedynczej pogadanki. Wykorzystujemy tę zasadę w projekcie fikcyjnych zajęć katechetycznych, bez przenoszenia wprost kompetencji szkoły do parafii czy innej instytucji. Celem jest przygotowanie środowiska, w którym osoba może bezpiecznie uczestniczyć, wyrazić potrzebę i uzyskać pomoc. Odpowiedzialność organizatora nie kończy się na pouczeniu dzieci, jak mają unikać krzywdzenia.
+
+### Stacja E1. Audyt planu trzech spotkań
+
+Fikcyjna grupa ma uczestniczyć w spotkaniu w sali, wspólnym zadaniu na świeżym powietrzu oraz zadaniu cyfrowym. Dla każdej sytuacji przygotuj kartę organizacyjną z jasnymi zasadami, planem dostępności, odpowiedzialną osobą dorosłą i możliwością zwrócenia się o pomoc. Nie odgrywamy konfliktu ani nie wybieramy uczestnika, który miałby pełnić rolę osoby krzywdzonej. Plan nie może uzależniać ochrony od popularności, wcześniejszej znajomości prowadzącego czy uzyskanego wyniku.
+
+| Etap | Pytanie do organizatora | Oczekiwany element projektu |
+|---|---|---|
+| Przed zajęciami | Czy zasady uczestnictwa są dostępne dla wszystkich? | Zwięzła, czytelna karta oraz możliwość wyjaśnienia jej indywidualnie. |
+| W trakcie pracy | Czy każdy może zgłosić problem bez występowania publicznego? | Ustalona bezpieczna droga kontaktu i odpowiedzialna osoba. |
+| Po zajęciach | Czy rozwiązano zauważoną barierę organizacyjną? | Zapis o dalszym kroku, bez ujawniania danych dzieci. |
+| Przy zmianie prowadzącego | Czy odpowiedzialność jest nadal określona? | Potwierdzenie, kto przejmuje właściwe zadanie zgodnie z procedurami. |
+
+### Stacja E2. Bezpieczna rola osoby postronnej
+
+W rozdziale 5, pkt 6 [poradnika opublikowanego przez UNICEF](https://www.unicef.org/media/58081/file/SCHOOL-BASED%20VIOLENCE%20PREVENTION.pdf#page=47) [9] omówiono bezpieczną pomoc świadków oraz znaczenie zaufanych dorosłych. W zajęciach przedstawiamy jedynie neutralne karty o możliwych kierunkach działania. Świadek nie jest odpowiedzialny za samodzielne powstrzymanie krzywdy i nie musi narażać się na niebezpieczeństwo. Wdrażanie szczegółowych procedur należy do odpowiednio przygotowanych osób dorosłych. Zamiast zadawać dzieciom pytanie „dlaczego nic nie zrobiłeś”, organizator analizuje, czy zapewnił dostępną pomoc oraz bezpieczne warunki zgłoszenia.
+
+Wspólne uzgodnienie zasad może obejmować niewzmacnianie poniżania, okazanie życzliwego wsparcia i możliwość uzyskania pomocy dorosłego. Nie zamieniaj takiego uzgodnienia w obowiązek ryzykownej konfrontacji. Nie wymuszaj pojednania ani nie proś o odtwarzanie krzywdzących zdarzeń. Osoba, która nie chce dyskutować o treści karty, może wykonać równoważne zadanie na temat dostępności informacji.
+
+| Karta | Fikcyjna wada planu | Korekta |
+|---|---|---|
+| PE1 | Instrukcję wzajemnego wsparcia zapisano wyłącznie jako obowiązek dzieci. | Wyraźnie wskazać odpowiedzialność dorosłych za bezpieczeństwo i działania ochronne. |
+| PE2 | Reakcja świadka ma polegać na ryzykownej konfrontacji. | Nie nakłaniać do narażania się; bezpieczna droga pomocy. |
+| PE3 | Prowadzący uznał milczenie całej grupy za dowód bezpieczeństwa. | Sprawdzić dostępność zgłoszeń; brak informacji nie wyklucza krzywdy. |
+| PE4 | Po zmianie sali nie zaktualizowano informacji organizacyjnej. | Zweryfikować czytelność i dostępność kontaktu w nowym miejscu. |
+| PE5 | W zadaniu cyfrowym uczniowie mają publicznie omawiać autentyczne krzywdzące wpisy. | Stosować wyłącznie fikcyjne karty bez danych, nie rozpowszechniać szkody. |
+| PE6 | Wysoki wynik warsztatu uznano za dowód braku przemocy. | Oceniać umiejętność analizy modelu; nie wyciągać wniosków o występowaniu krzywdy. |
+
+Na koniec oceń projekt za sześć uzasadnionych korekt i rozróżnienie odpowiedzialności dziecka oraz osoby dorosłej. W rzeczywistej sytuacji pomoc nie może być uzależniona od wyniku ćwiczenia. Materiał wymaga dostosowania przez osoby odpowiedzialne za ochronę małoletnich, aktualnej weryfikacji prawnej i pedagogicznej przed wdrożeniem.
+
 ## Źródła
 
 1. KKK. [Respect for the Human Person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), 1929–1933, EN.
@@ -96,5 +128,8 @@ W modelowym audycie cztery z sześciu kart zawierają czytelny opis kontaktu, tr
 
 6. Kancelaria Sejmu. [Tekst ujednolicony Dz.U. 2026 poz. 110](https://eli.gov.pl/api/acts/DU/2026/110/text/U/D20260110Lj.pdf), art. 22b–22c, wersja z 8.04.2026, PL; późniejsze zmiany wymagają sprawdzenia.
 7. Biuro Rzecznika Praw Dziecka. [Telefon Zaufania RPD: rozmowy z uczniami](https://brpd.gov.pl/2026/12/09/telefon-zaufania-rpd-rozmowy-z-uczniami-o-wsparciu-i-sile-rozmowy/), 9.12.2026, PL.
+
+8. WHO, UNESCO, UNICEF. [School-based violence prevention: a practical handbook](https://www.who.int/publications/i/item/school-based-violence-prevention-a-practical-handbook), 2019, EN.
+9. WHO, UNESCO, UNICEF. [School-based violence prevention, rozdział 5, pkt 6](https://www.unicef.org/media/58081/file/SCHOOL-BASED%20VIOLENCE%20PREVENTION.pdf#page=47), 2019, EN. Odsyłacz do poradnika, bez powielania grafiki.
 
 Odsyłacze odczytano 27.12.2026; bez reprodukcji. Autorska grafika i ćwiczenia. Materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
