@@ -7,6 +7,9 @@
 3. [DermNet – Structure of the dermis and subcutis](https://dermnetnz.org/cme/principles/structure-of-the-dermis-and-subcutis), EN. Porównaj funkcję strefy połączenia i części skóry właściwej.
 4. [DermNet – Structure of the epidermis](https://dermnetnz.org/cme/principles/structure-of-the-epidermis), EN. Wskaż różnicę lokalizacji struktur; nie przeprowadzaj badań.
 
+5. [WHO – Physiology of normal skin](https://www.ncbi.nlm.nih.gov/books/NBK144027/) (EN), rozdział wytycznych higieny rąk z 2009 r.; pochodzenie bariery i jej funkcja, nie metody eksperymentalne. Odsyłacz do źródła instytucjonalnego.
+6. [OpenStax 5.3 – Functions of the Integumentary System](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system) (EN), dodatkowe funkcje skóry. Wydanie CC BY-NC-SA 4.0; odsyłacz bez kopiowania grafik.
+
 Odsyłacze odczytano 27.12.2026. Grafiki zewnętrzne pozostają linkami, nie kopiami. 
 
 ## Multimedia autorskie

@@ -36,4 +36,23 @@ Schemat autorski, pojęciowy, nie histologiczny i nie przedstawiający realnej o
 
 W praktyce opisuj nazwę struktury, lokalizację, źródło danych i granicę obserwacji. Nie wolno na potrzeby nauki uciskać zmian, nacinać skóry, pobierać materiału ani odtwarzać uszkodzeń. W rzeczywistej sytuacji objawów ciężkiego zakażenia, nasilonego bólu z gwałtownym pogorszeniem lub innych oznak zagrożenia potrzebna jest profesjonalna pomoc niezależnie od modelu anatomicznego.
 
-Przejdź do [trzech stacji i sześciu kart](praktyka.md) oraz [H5P](warstwy.h5p).
+## 2.1.4. Bariera i podpora: dwa różne aspekty funkcji
+
+Bariera naskórkowa nie jest nieprzepuszczalną osłoną. Jej działanie zależy między innymi od uporządkowania komórek warstwy rogowej i otaczających je lipidów. Ogranicza przepływ wody z organizmu do środowiska oraz kontakt głębszych tkanek z czynnikami zewnętrznymi. Warstwa rogowa jest końcowym efektem dojrzewania keratynocytów, a nie odrębnym materiałem nałożonym na skórę. Strukturę tę opisują wytyczne WHO dotyczące higieny rąk, rozdział [Physiology of normal skin](https://www.ncbi.nlm.nih.gov/books/NBK144027/). Czytając źródło, skupiamy się wyłącznie na opisie fizjologii, bez powtarzania metod eksperymentalnych związanych z naruszaniem bariery skóry.
+
+Skóra właściwa zapewnia podporę mechaniczną dzięki składnikom macierzy zewnątrzkomórkowej. Włókna sprężyste i kolagenowe mają odmienne znaczenie dla właściwości tkanki. W jej obrębie znajdują się struktury związane z czuciem, naczynia i części przydatków skóry. [OpenStax 5.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system) omawia wielofunkcyjność powłoki ciała, w tym związek skóry z utrzymywaniem temperatury i odbieraniem bodźców. Nie redukuj skóry właściwej do pojedynczej funkcji ani nie przypisuj wszystkim receptorom jednej warstwy. Schemat lokalizacji jest modelem orientacyjnym.
+
+| Pojęcie | Co opisuje | Czego nie rozstrzyga |
+|---|---|---|
+| Przepuszczalność bariery | Możliwość przenikania substancji przez określoną strukturę | Rozpoznania choroby ani właściwego leczenia |
+| Podpora mechaniczna | Właściwości całej tkanki i jej składników | Głębokości procesu na podstawie powierzchownego wyglądu |
+| Unerwienie | Struktury i połączenia związane z czuciem | Przyczyny doznania zgłaszanego przez osobę |
+| Tkanka podskórna | Głębszy przedział o zróżnicowanej budowie | Indywidualnej oceny stanu zdrowia z samej grubości |
+
+### Przekład pojęcia na poprawną notatkę
+
+W zdaniu „bariera została osłabiona” nie podano jeszcze, jak to ustalono. W zdaniu „w preparacie oznaczono warstwę rogową” podano lokalizację, lecz nie zmierzono funkcji. Te dwa zdania mogą należeć do jednego rozdziału, ale nie są równoważne. Uczestnik powinien zachować metadane: czy źródłem jest schemat, opis anatomii, relacja osoby czy wynik badania opracowany przez właściwego specjalistę. W kursie nie tworzymy rzeczywistych wyników badania; wszystko służy analizie języka i pojęć.
+
+Praktyczne rozróżnienie: opis powierzchni odpowiada na pytanie o to, co odnotowano na powierzchni; działanie bariery jest funkcją; głębokość struktury jest informacją o położeniu. Ustalenie jednej z tych cech nie oznacza ustalenia pozostałych. Jeśli karta nie zawiera potrzebnej informacji, należy wpisać „nie określono w materiale”, a nie „prawidłowo” lub „nieprawidłowo”.
+
+Przejdź do [pięciu stacji i dwunastu kart](praktyka.md) oraz [H5P](warstwy.h5p).
