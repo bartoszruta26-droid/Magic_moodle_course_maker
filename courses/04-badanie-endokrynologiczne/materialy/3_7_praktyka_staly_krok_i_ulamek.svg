@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="t d">
+<title id="t">Stały krok i stały ułamek na papierze</title>
+<desc id="d">A podstawa 8, granice S4 U2; B podstawa 16, obie 4; C podstawa 32, S4 U8; D brak etykiety nie jest etykietą N.</desc>
+<rect width="900" height="520" fill="#f3f6fa"/>
+<g fill="#172f47" font-family="sans-serif"><text x="30" y="34" font-size="24" font-weight="bold">Papierowe reguły: c i kA</text>
+<rect x="22" y="55" width="424" height="200" rx="12" fill="#dbeafe"/>
+<text x="37" y="83" font-size="19" font-weight="bold">A · Podstawa 8</text>
+<text x="47" y="130" font-size="20">S4</text><rect x="112" y="107" width="128" height="28" fill="#245ac0"/>
+<text x="47" y="185" font-size="20">U2</text><rect x="112" y="161" width="64" height="28" fill="#a75406"/>
+<text x="47" y="232" font-size="18">Granice liczbowe symboli, nie pomiar.</text>
+<rect x="474" y="55" width="424" height="200" rx="12" fill="#fef3c7"/>
+<text x="489" y="83" font-size="19" font-weight="bold">B · Podstawa 16</text>
+<text x="499" y="130" font-size="20">S4</text><rect x="564" y="107" width="128" height="28" fill="#245ac0"/>
+<text x="499" y="185" font-size="20">U4</text><rect x="564" y="161" width="128" height="28" fill="#a75406"/>
+<text x="499" y="232" font-size="18">Granice liczbowe symboli, nie pomiar.</text>
+<rect x="22" y="278" width="424" height="200" rx="12" fill="#dcfce7"/>
+<text x="37" y="306" font-size="19" font-weight="bold">C · Podstawa 32</text>
+<text x="47" y="353" font-size="20">S4</text><rect x="112" y="330" width="128" height="28" fill="#245ac0"/>
+<text x="47" y="408" font-size="20">U8</text><rect x="112" y="384" width="256" height="28" fill="#a75406"/>
+<text x="47" y="455" font-size="18">Granice liczbowe symboli, nie pomiar.</text>
+<rect x="474" y="278" width="424" height="200" rx="12" fill="#ede9fe"/>
+<text x="489" y="306" font-size="19" font-weight="bold">D · Brak etykiety</text>
+<text x="499" y="363" font-size="32">?</text><text x="559" y="361" font-size="22">To nie jest N ani T.</text>
+<text x="499" y="408" font-size="18">Nie dodaj ograniczenia parametru.</text>
+</g></svg>

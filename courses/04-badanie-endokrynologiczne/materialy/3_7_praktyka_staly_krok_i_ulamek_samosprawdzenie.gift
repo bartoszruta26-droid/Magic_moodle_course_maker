@@ -1,0 +1,71 @@
+::ENDO_FORM_03_07_01_fixed::S ma c6. Przy A40 i D7 jaki symbol? {
+=T#S zależy od samego D.
+~N#Porównanie z kA dotyczy U.
+~Nieokreślony#D jest znane.
+}
+
+::ENDO_FORM_03_07_02_fraction::U ma k ćwierć. Przy A40 i D7 jaki symbol? {
+=N#Granica wynosi dziesięć.
+~T#S i U nie są równoważne dla A40.
+~Nieokreślony#Parametr i liczby są podane.
+}
+
+::ENDO_FORM_03_07_03_same::Przy c6 i k ćwierć gdzie granice są równe? {
+=A24#Jedna czwarta z 24 to sześć.
+~A6#To stały krok, nie podstawa.
+~A4#Jedna czwarta z czterech to jeden.
+}
+
+::ENDO_FORM_03_07_04_ceil::Granica 2,25 a D całkowite. Najmniejszy dopuszczalny D? {
+=3#Dwa nie spełnia nierówności.
+~2#To błędne zaokrąglenie.
+~2,25#Nie jest całkowite.
+}
+
+::ENDO_FORM_03_07_05_domain::Czy identyczny minimalny całkowity krok dowodzi równości granic ciągłych? {
+=Nie#Różne granice mogą mieć ten sam sufit.
+~Tak#Pominięto domenę.
+~Tylko przy małej podstawie#Nie jest to ogólny warunek.
+}
+
+::ENDO_FORM_03_07_06_constraints::Przy S etykieta N i D3 daje jakie ograniczenie? {
+=c większe od trzy#Równość daje T.
+~c mniejsze od trzy#Wtedy byłoby T.
+~c równe trzy#Równość jest włączona do T.
+}
+
+::ENDO_FORM_03_07_07_fractionbound::Przy U etykieta T i D/A jedna czwarta daje co? {
+=k co najwyżej jedna czwarta#Równość dozwolona.
+~k większe od jedna czwarta#Wtedy N.
+~k zawsze równe jedna czwarta#Może być mniejsze.
+}
+
+::ENDO_FORM_03_07_08_missing::Co oznacza brak etykiety T lub N? {
+=Nie wnosi nierówności#Nie ma danych do wyboru.
+~Zawsze N#Brak nie jest negacją.
+~Zawsze T#Brak nie jest potwierdzeniem.
+}
+
+::ENDO_FORM_03_07_09_scale::Po pomnożeniu A i B przez dwa, jak przeliczyć c dla zachowania S? {
+=Pomnożyć przez dwa#D również się podwaja.
+~Nie zmieniać#Może zmienić etykiety.
+~Podzielić przez dwa#Zmieniłoby warunek.
+}
+
+::ENDO_FORM_03_07_10_offset::Co dzieje się z D przy dodaniu tej samej liczby do A i B? {
+=Pozostaje takie samo#Dodatek się skraca.
+~Podwaja się#To nie mnożenie.
+~Znika#D może pozostać dodatnie.
+}
+
+::ENDO_FORM_03_07_11_reference::Czy po dodaniu do A i B dziesięciu udział D/A jest zawsze taki sam? {
+=Nie#Mianownik ulega zmianie.
+~Tak#Stałe D nie oznacza stałego ilorazu.
+~Tylko dla U#Typ reguły nie zmienia definicji ilorazu.
+}
+
+::ENDO_FORM_03_07_12_scope::Czy papierowe c i k oznaczają próg kliniczny lub percepcyjny? {
+=Nie#To umowne wartości przepisu na etykietach.
+~Tak#Nie ma danych o osobach ani bodźcach.
+~Tylko przy wartości dodatniej#Znak nie zmienia zakresu modelu.
+}
