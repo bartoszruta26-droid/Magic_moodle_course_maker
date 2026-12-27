@@ -73,6 +73,12 @@ flowchart TD
 
 Alternatywa tekstowa: najpierw identyfikujemy zdarzenie, potem czas i status raportu, porównujemy ich zakres. Informacja alarmowa zmienia priorytet; nie oczekujemy na zakończenie ćwiczenia. Ten schemat nie jest algorytmem diagnozy ani sposobem wyboru leczenia.
 
+### Metadane źródła i zakres przekazania
+
+[GMC Good medical practice, domena 3](https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-3-colleagues-culture-and-safety) [6] odróżnia istotne informacje kliniczne, decyzje i działania oraz dane o autorze i czasie wpisu. W rejestrze kursowym rozróżniamy źródło dokumentu, status opisu i przyjęcie informacji przez właściwego odbiorcę. Nie utożsamiamy wyniku automatycznego z weryfikacją przez człowieka, a potwierdzenie odebrania pliku nie jest decyzją kliniczną. W polskim kontekście [RPP, Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji) [7] omawia poufność i przewidziane prawem przypadki przekazywania informacji. Źródło GMC ma odrębną jurysdykcję, nie zastępuje polskiego prawa. Nie wykorzystujemy rzeczywistych danych medycznych ani nie udostępniamy pliku osobom trzecim. W realnej opiece odbiorca i zakres muszą odpowiadać właściwej podstawie i celowi.
+
+Jeżeli dokument zawiera adnotację „fragment do weryfikacji”, nie wolno w streszczeniu całego raportu użyć zdania „wszystkie elementy prawidłowe”. W modelu mogła zostać utracona ważna informacja przez nieuwzględnienie zakresu. Współczesny eksport plików może zmieniać wygląd, ale sama zmiana formatu nie dowodzi zmiany wyniku lub utraty informacji. Trzeba określić, czy porównywane są wersje tego samego dokumentu i czy obydwie zachowują istotny kontekst. To zagadnienie nie oznacza rekonstruowania sygnałów, naprawiania aparatu lub samodzielnego interpretowania EKG.
+
 ## Źródła
 
 1. AHA. [Electrocardiogram](https://www.heart.org/en/health-topics/heart-attack/diagnosing-a-heart-attack/electrocardiogram), EN.
@@ -80,4 +86,7 @@ Alternatywa tekstowa: najpierw identyfikujemy zdarzenie, potem czas i status rap
 3. AHA/ACCF/HRS. [Recommendations for the Standardization and Interpretation of the ECG: Part I](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.106.180200), 2007, EN.
 4. AHA/ACCF/HRS. [Recommendations for Standardization and Interpretation of the ECG: Part IV](https://www.ahajournals.org/doi/full/10.1161/CIRCULATIONAHA.108.191096), 2009, EN.
 5. ACC/AHA/ACEP/NAEMSP/SCAI. [2025 Guideline for the Management of Patients With Acute Coronary Syndromes](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309), EN. Źródło dotyczące potrzeby właściwej i szybkiej oceny klinicznej; nie reprodukujemy zaleceń terapeutycznych.
+6. GMC. [Good medical practice – domain 3](https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-3-colleagues-culture-and-safety), EN.
+7. RPP. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji), PL.
+
 Odsyłacze odczytano 27.12.2026, bez kopiowania grafik i niepotwierdzonych licencji. Materiał do recenzji.

@@ -11,3 +11,7 @@ Klucz: KG1 – elektroda i odprowadzenie to odrębne pojęcia; KG2 – powiększ
 - F: oczekujemy dostatecznej metryki, jasnego statusu, zachowania niepewności i właściwego kierunku przekazania. Nie punktujemy prób rozpoznania ani chęci wykonania prawdziwego EKG.
 
 Propozycja samooceny: sześć kart po dwa punkty, osiem rachunków po punkcie i cztery pola przekazania po punkcie, łącznie 24. Ten blok uzupełnia poprzednią kartę; nie zmienia konfiguracji Moodle. Każde proponowanie odroczenia pomocy przy alarmie wymaga korekty.
+
+## Klucz stacji G–I
+
+KG13–18: kolejno brak statusu, zachowanie ograniczenia, odrębność odbioru od oceny, poufność, weryfikacja wersji, natychmiastowa pomoc. Sześć kart po dwa punkty, cztery poprawne proporcje po jednym oraz dwa za neutralne przekazanie. Wystawiamy jedynie dydaktyczną informację zwrotną. Nie wprowadzamy zmian do konfiguracji Moodle.

@@ -58,3 +58,27 @@ Na umownej osi zaznaczono cztery znaczniki A=2, B=5, C=9 i D=12. Wartości są w
 Wybierz kartę M-01 R2 i zapisz trzy zdania: „Dokument jest drugą wersją opisu tego samego modelowego zdarzenia. Wskazany czas rejestracji pozostaje 09:00, zmieniła się wersja dokumentu. Zakres korekty dotyczy nazwy, nie potwierdzono ponownej rejestracji”. Odbiorca próbuje odtworzyć z tych zdań identyfikator, metrykę i status. W razie braku informacji prosi o wyjaśnienie, nie rozstrzyga prawidłowości zapisu.
 
 Na osobnym arkuszu wypełnij pola: co wiem, skąd wiem, czego nie wiem, co przekazuję właściwej osobie. Chronimy prywatność: w realnym kontekście dostęp i przekazywanie dokumentacji podlega odrębnym zasadom. W tym kursie nie korzystamy z prawdziwych danych i nie wysyłamy dokumentacji mediom społecznościowym ani zewnętrznym narzędziom. Nie proponujemy zmiany leków, dodatkowych badań, techniki rejestracji ani indywidualnych zaleceń.
+
+## Stacja G. Kompletność i wersja raportu
+
+Prowadzący daje dwa fikcyjne wydruki z jednakowym tytułem, ale różnymi statusami. Pierwszy zawiera adnotację „wstępny”, drugi „zweryfikowany”, przy czym nie podano identyfikatora zdarzenia. W zadaniu nie można założyć, że drugi wydruk jest zatwierdzoną wersją pierwszego; najpierw ustala się, jakie pola pozwalają połączyć dokumenty. Osoba rozwiązująca nie dopisuje nazwiska autora ani nie odczytuje śladu. 
+
+| Karta | Modelowy problem | Kierunek oceny |
+|---|---|---|
+| KG13 | W opisie wstępnym zamazano pole statusu po skopiowaniu pliku. | Oznaczyć brak aktualnego potwierdzenia. |
+| KG14 | Wydruk adnotuje nieocenialny fragment, streszczenie nazywa go prawidłowym. | Zachować ograniczenie; nie zastępować braku wynikiem. |
+| KG15 | Plik został odebrany, lecz brak zapisu weryfikacji przez właściwy zespół. | Oddzielić odbiór i potwierdzoną ocenę. |
+| KG16 | Osoba postronna prosi o pełną dokumentację do ćwiczenia. | Nie przekazywać danych; udostępnić wyłącznie fikcyjny model. |
+| KG17 | Zmieniło się formatowanie, ale brak informacji o zakresie zmian. | Sprawdzić wersję i metadane; nie wnioskować o zmianie biologicznej. |
+| KG18 | W modelu nowy ciężki objaw pojawia się przed nadejściem raportu. | W realnym zagrożeniu natychmiastowa pomoc, bez oczekiwania na plik. |
+
+## Stacja H. Audyt kompletności przekazania
+
+W zbiorze 24 fikcyjnych wpisów 18 posiada datę, 15 autora, 12 obydwa pola: 75%, 62,5%, 50%. Co najmniej jedno: 18 + 15 − 12 = 21 kart (87,5%); trzy pozostają bez żadnego. To miary dokumentów, nie bezpieczeństwa opieki, interpretacji EKG czy częstości chorób. Jeżeli w karcie istnieje wpis autora, nie oznacza jeszcze, że został zweryfikowany jego zakres kompetencji.
+
+## Stacja I. Zapis neutralnego ograniczenia
+
+Dwie wersje dokumentu zostają przedstawione jako odrębne zadania. Uczestnik przygotowuje modelową informację „Nie potwierdzono, czy obydwa dokumenty dotyczą tego samego zdarzenia. W jednym brak statusu weryfikacji”. Następnie wskazuje właściwą rolę do wyjaśnienia, bez tworzenia decyzji klinicznej. Nie kopiujemy identyfikatorów pacjentów do testów i nie dokonujemy realnego udostępnienia. Zadanie można rozwiązać w formie tekstowej. Ocenia się precyzję, wskazanie ograniczenia i odpowiedni priorytet przy zagrożeniu, nie kompetencje do wykonania badania.
+
+
+Przy przekazaniu sprawdź także, czy tekstowa alternatywa opisu pozostaje dostępna w wersji eksportowanej. Jeżeli po zmianie formatu zniknie adnotacja, nie można potwierdzić kompletności bez porównania z dokumentem źródłowym. W modelu student zapisuje, który element wymaga ponownego potwierdzenia, oraz nie wyciąga wniosku dotyczącego stanu osoby. To kontrola dokumentacji, nie interpretacja sygnału klinicznego.
