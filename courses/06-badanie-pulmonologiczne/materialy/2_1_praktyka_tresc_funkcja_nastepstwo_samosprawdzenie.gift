@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::PULM_02_01_FORM_TRESC_FUNKCJA_01::Co oznacza T w fikcyjnym katalogu? {
+=Treść stanu, którego dotyczy komunikat#T dotyczy opisywanego stanu.
+~Funkcję pytania lub prośby#F to funkcja.
+~Faktyczne późniejsze następstwo#N to udokumentowane następstwo.
+}
+
+::PULM_02_01_FORM_TRESC_FUNKCJA_02::Czy pytanie o A na X potwierdza A na X? {
+=Nie#Pytanie nie jest stwierdzeniem stanu.
+~Tak zawsze#Nie wolno zmieniać funkcji komunikatu.
+~Tak jeśli karta istnieje#Istnienie karty nie potwierdza jej pola.
+}
+
+::PULM_02_01_FORM_TRESC_FUNKCJA_03::Proszę umieścić A na X. Jaka jest jawna funkcja? {
+=Prośba#Komunikat wyraża prośbę.
+~Potwierdzenie wykonania#Prośba nie jest wykonaniem.
+~Relacja o późniejszym stanie#Nie ma dokumentu późniejszego.
+}
+
+::PULM_02_01_FORM_TRESC_FUNKCJA_04::Czy zobowiązanie do ułożenia potwierdza wykonanie? {
+=Nie bez odpowiedniego zapisu#Potrzebny oddzielny dokument.
+~Tak#Deklaracja nie jest realizacją.
+~Tak gdy treść jest krótka#Długość nie zmienia funkcji.
+}
+
+::PULM_02_01_FORM_TRESC_FUNKCJA_05::Czy parafraza prośby w postaci stwierdzenia zachowuje funkcję? {
+=Nie#Stwierdzenie i prośba są różnymi funkcjami.
+~Tak jeśli karta jest ta sama#Wspólny referent nie wystarcza.
+~Tak jeśli pole jest to samo#Wspólny stan nie wyznacza funkcji.
+}
+
+::PULM_02_01_FORM_TRESC_FUNKCJA_06::Czy zawsze wiadomo jaka jest funkcja zdania pytajnego bez kontekstu? {
+=Nie#Forma nie rozstrzyga każdego kontekstu.
+~Tak zawsze pytanie o informację#Może wystąpić prośba pośrednia.
+~Tak zawsze prośba#Może to być rzeczywiste pytanie.
+}
+
+::PULM_02_01_FORM_TRESC_FUNKCJA_07::Co potwierdza odbiór wiadomości? {
+=Odbiór dokumentu#Odbiór jest osobnym zdarzeniem.
+~Realizację każdego żądania#Realizacja wymaga dokumentu.
+~Późniejszy stan wystawy#Brak zapisu stanu.
+}
+
+::PULM_02_01_FORM_TRESC_FUNKCJA_08::Późniejszy stan zgodny z prośbą dowodzi jej przyczyny? {
+=Nie bez dodatkowego uzasadnienia#Zgodność nie identyfikuje przyczyny.
+~Tak zawsze#Następstwo nie jest dowodem przyczyny.
+~Tak jeśli nazwy pól są identyczne#Identyczność referentu nie rozstrzyga związku.
+}
+
+::PULM_02_01_FORM_TRESC_FUNKCJA_09::Komunikat zawiera prośbę i pytanie. Jak go opisać? {
+=Rozdzielić obie funkcje#Funkcje są odrębne.
+~Ująć wyłącznie jako potwierdzenie#Nie ma potwierdzenia.
+~Pominąć pytanie zawsze#Pytanie jest częścią zapisu.
+}
+
+::PULM_02_01_FORM_TRESC_FUNKCJA_10::Relacja o zawartym zobowiązaniu jest czym? {
+=Informacją o deklaracji#Relacja dotyczy dokumentu.
+~Dowodem wykonania#Nie potwierdza działania.
+~Zawsze nowym zobowiązaniem#Nie tworzy automatycznie nowego zobowiązania.
+}
+
+::PULM_02_01_FORM_TRESC_FUNKCJA_11::Nie ma późniejszego zapisu stanu. Co wpisać w N? {
+=Nieznane#Brak dokumentu pozostawia niewiadomą.
+~Zawsze stan przeciwny#Brak nie dowodzi negacji.
+~Zawsze stan żądany#Prośba nie dowodzi realizacji.
+}
+
+::PULM_02_01_FORM_TRESC_FUNKCJA_12::Czy wynik papierowego zadania pozwala ocenić realną osobę? {
+=Nie#Ćwiczenie dotyczy wyłącznie dokumentów fikcyjnych.
+~Tak jeśli rozpoznano prośby#Funkcja wiadomości nie jest oceną osoby.
+~Tak jeśli rozpoznano pytania#Nie podejmujemy ocen psychologicznych.
+}
