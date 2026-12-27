@@ -92,6 +92,35 @@ Odpowiedz, co można stwierdzić: A i C mają tę samą liczebność na końcu, 
 
 Zaliczenie: po punkcie za rozpoznanie błędu i uzasadnienie ograniczenia modelu. Zachowujemy istniejący H5P o warstwach kości; nie służy on weryfikacji stanu zdrowia lub gojenia.
 
+## 2.1.5. Geometria, położenie i rodzaj tkanki — pracownia D
+
+Podział kości według kształtu pomaga uporządkować anatomię, ale kształt nie jest tożsamy z typem tkanki. [OpenStax §6.2 Bone Classification](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-2-bone-classification) [8] wyróżnia m.in. kości długie, krótkie, płaskie, różnokształtne i trzeszczki. Kość długa nie musi być długa w sensie bezwzględnego wymiaru całego szkieletu: paliczek również należy do tej grupy ze względu na proporcje i budowę. Kości płaskie mogą chronić narządy wewnętrzne, a kształt kości różnokształtnych odzwierciedla złożone relacje przestrzenne. Trzeszczki, np. rzepka, są związane ze ścięgnami. Nie wywodzimy z tej klasyfikacji wskazania do masażu, ruchu terapeutycznego czy obciążenia.
+
+| Kategoria pojęciowa | Przykład | Czego kategoria nie ustala |
+|---|---|---|
+| Kość długa | Kość udowa, paliczek | Dozwolonego obciążenia lub wytrzymałości indywidualnej. |
+| Kość krótka | Kości nadgarstka (z wyjątkiem trzeszczki, którą jest kość grochowata) | Identycznej geometrii każdej kości ani stanu stawu. |
+| Kość płaska | Łopatka, mostek | Rzeczywistej grubości wszystkich warstw. |
+| Kość różnokształtna | Kręg | Rozpoznania uszkodzenia kręgosłupa. |
+| Trzeszczka | Rzepka | Stanu ścięgna ani mechanizmu zgłaszanych dolegliwości. |
+
+### Stacja D1. Trzon, przynasada i nasada a warstwy kości
+
+W modelu kości długiej trzon (diaphysis) stanowi część środkową; nasady (epiphyses) leżą bliżej jej końców, a przynasady (metaphyses) są odcinkami przejściowymi. W rosnącej kości chrząstka wzrostowa znajduje się na granicy odpowiednich obszarów i uczestniczy we wzroście na długość. [OpenStax §6.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure) [1] i [§6.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-4-bone-formation-and-development) [6] omawiają te różnice. Nie zakładamy z góry wieku zakończenia wzrostu konkretnej osoby ani nie interpretujemy obrazów w celu jego ustalenia. Nazwy części kości odnoszą się do położenia. Tkanka zbita, gąbczasta, okostna i szpik to odrębne pojęcia dotyczące budowy lub tkanek. Na papierowym modelu uczestnik układa etykiety położenia wzdłuż osi kości, a następnie etykiety tkanek obok modelu. Nie nakłada etykiety „okostna” na powierzchnię chrząstki stawowej.
+
+### Stacja D2. Informacja przestrzenna i granice opisów
+
+| Karta | Modelowy błąd lub pytanie | Klucz |
+|---|---|---|
+| KO13 | Paliczek nazwano kością krótką wyłącznie dlatego, że jest mały. | Kategoria wynika z budowy i proporcji; paliczek jest kością długą. |
+| KO14 | Opis nasady uznano za nazwę jednej tkanki. | Nasada to część kości; może zawierać różne tkanki. |
+| KO15 | Słowo „proksymalny” zamieniono na nazwę strony ciała. | Termin określa położenie względem przyjętego punktu odniesienia, nie stronę prawą/lewą. |
+| KO16 | Linie chrząstki wzrostowej na schemacie uznano za dowód indywidualnego wieku. | Rysunek pojęciowy nie służy wyznaczaniu wieku osoby. |
+| KO17 | Opis kości płaskiej ma dowodzić konkretnej grubości kory. | Bez wiarygodnego pomiaru grubość pozostaje nieznana. |
+| KO18 | Skrócony raport nie wskazuje, której części kości dotyczy opis. | Zachować brak lokalizacji, nie dopisywać nasady, trzonu ani przynasady. |
+
+Każda para studentów przygotowuje jedną notatkę z trzema niezależnymi polami: kategoria kości, położenie, struktura tkankowa. W modelu, w którym podano jedynie kategorię, dwa pozostałe pola mogą pozostać nieokreślone. Nie wykonujemy badań, nie przesuwamy kończyny i nie szacujemy ryzyka złamania. Punkty: po jednym za właściwe pojęcie i wskazanie ograniczenia, maks. 12. Błędy dotyczące wnioskowania o indywidualnym urazie omawiamy niezależnie od punktacji. Zaliczenie sprawdza jedynie język anatomiczny i analizę modelu.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, §6.3 Bone Structure](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure), EN; odsyłacz.
@@ -102,5 +131,7 @@ Zaliczenie: po punkcie za rozpoznanie błędu i uzasadnienie ograniczenia modelu
 5. NIAMS. [What Is Bone?](https://www.niams.nih.gov/health-topics/what-bone), EN.
 6. OpenStax. [Bone Formation and Development](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-4-bone-formation-and-development); [Fractures: Bone Repair](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-5-fractures-bone-repair), EN, odsyłacze, CC BY-NC-SA 4.0 jak wyżej.
 7. ACR; RSNA. [Bone X-ray](https://www.radiologyinfo.org/en/info/bonerad), EN.
+
+8. OpenStax. [Anatomy and Physiology 2e, §6.2 Bone Classification](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-2-bone-classification), EN, odsyłacz; CC BY-NC-SA 4.0 jak wyżej.
 
 Odsyłacze odczytano 27.12.2026. Rycina SVG i zasoby H5P są autorskie; nie zawierają skopiowanej grafiki źródłowej. Materiał w rozbudowie do 2500–3500 słów; niezależna recenzja i pilotaż Moodle pozostają otwarte.
