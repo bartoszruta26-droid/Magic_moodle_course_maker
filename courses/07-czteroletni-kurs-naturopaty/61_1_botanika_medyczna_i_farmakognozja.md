@@ -74,12 +74,59 @@ Opis: kontrola tożsamości i jakości poprzedza ocenę kliniczną. Brak sprawdz
 
 Pięć kryteriów po 0–4 punkty: odczyt etykiety, rozpoznanie ograniczeń identyfikacji, poprawność obliczeń, ocena źródeł i bezpieczeństwo. Minimum 16/20 bez błędu krytycznego: spożywania nieznanego materiału, instruowania o nieuzasadnionej ekstrakcji, samodzielnego doboru dawki lub odstawienia leków, ignorowania alarmu. Dokumentacja kursowa zawiera wyłącznie fikcyjne dane.
 
-## 8. Bibliografia (Vancouver)
 
-1. WHO. Good pharmacopoeial practices: chapter on monographs on herbal medicines. WHO Technical Report Series 1010, annex 7. 2018. https://www.who.int/docs/default-source/medicines/norms-and-standards/guidelines/quality-control/trs1010-annex6-who-good-pharmacopoeial-practices-herbal.pdf
+## 8. Warsztat D – uzgadnianie nomenklatury i wersji danych
+
+Baza taksonomiczna odpowiada na pytania o nazwy i ich powiązania, ale nie o to, co rzeczywiście znajduje się w opakowaniu. Współczesna nazwa akceptowana może różnić się od zapisu historycznego. Baza Plants of the World Online (POWO) opiera się na aktualizowanej liście taksonomicznej WCVP i umożliwia prześledzenie synonimów oraz źródeł przyjętego ujęcia [6]. W tym warsztacie wszystkie identyfikatory są modelowe: nie wskazują rzeczywistych roślin ani produktów. Uczestnik pracuje na kartach papierowych, nigdy na okazach do identyfikacji lub spożycia.
+
+### 8.1. Karta uzgodnienia zapisu
+
+W jednej kolumnie wpisujemy nazwę tak, jak widnieje w dokumencie, w drugiej status nazwy według wskazanego źródła, a w trzeciej datę i identyfikator rekordu. Nie poprawiamy archiwalnego dokumentu w sposób zacierający jego oryginalną treść. Jeśli nazwy są niejednoznaczne, zaznaczamy niepewność i przekazujemy sprawę ekspertowi. Odnotowanie synonimu nie świadczy o identyfikacji materiału laboratoryjnego, a rozbieżność nazwy nie stanowi jeszcze dowodu fałszerstwa.
+
+| Karta | Materiał do analizy | Oczekiwany wniosek |
+|---|---|---|
+| D1 | W modelowej bazie nazwa A jest synonimem nazwy B, w starym dokumencie widnieje A. | Zapisać oba oznaczenia, źródło i datę; nie utożsamiać zgodności nazw z potwierdzeniem autentyczności partii. |
+| D2 | Dwa rekordy mają tę samą nazwę zwyczajową, różne identyfikatory. | Nazwa zwyczajowa nie wystarcza do uzgodnienia tożsamości. Pozostawić oba rekordy do wyjaśnienia. |
+| D3 | Opracowanie powołuje się na nazwę, której w bazie nie udało się potwierdzić. | Opisać wynik jako nieustalony; zapisać pisownię i wyszukiwany zakres. Brak wyniku wyszukiwania nie dowodzi nieistnienia taksonu. |
+
+### 8.2. Dziennik wersji
+
+Pracę należy powtórzyć na dwóch fikcyjnych zrzutach bazy, oznaczonych wersją V1 i V2. W V1 zapisano status nazwy „nierozstrzygnięty”, w V2 wskazano synonim. Uczestnik przygotowuje aneks, zamiast usuwać pierwotny zapis. Wniosek dotyczy zmiany wiedzy w źródle, nie zmiany właściwości biologicznych rośliny.
+
+## 9. Warsztat E – wiarygodność dokumentu jakości
+
+WHO opisuje role identyfikacji, czystości i zawartości w monografii farmakopealnej [1], a EMA odróżnia monografie unijne dotyczące zastosowań od dokumentacji jakościowej [3]. Uczestnik nie prowadzi analizy laboratoryjnej, tylko czyta dokumenty o zadanych wynikach. Rozdziela cztery elementy: przedmiot dokumentu, numer partii, metodę i zakres wniosku. Raport potwierdzający jeden parametr nie dowodzi klinicznego działania ani bezpieczeństwa we wszystkich sytuacjach.
+
+| Karta | Dane modelowe | Weryfikacja dokumentu |
+|---|---|---|
+| E1 | Etykieta A17, raport A71, identyczny opis postaci. | Numery różne; nie przypisywać raportu do A17 bez uzgodnienia. |
+| E2 | Dla partii K20 raport dotyczy wyłącznie tożsamości, pole czystości niewypełnione. | Wniosek ograniczyć do zakresu raportu; brak wyniku czystości nie jest wynikiem pomyślnym. |
+| E3 | W wersji raportu R2 uzupełniono datę, lecz brak zatwierdzenia dokumentu. | Zapisać wersję i status, nie zastępować zatwierdzonego dokumentu niezatwierdzonym. |
+
+### 9.1. Ćwiczenie ilościowe – trzy różne mianowniki
+
+W zbiorze 24 fikcyjnych raportów 20 ma zgodny identyfikator, 16 zawiera wszystkie zaplanowane pola, a wśród 20 zgodnych identyfikatorów 15 posiada komplet pól. Oblicz i nazwij trzy wskaźniki:
+
+- zgodne identyfikatory w całym zbiorze: 20/24 = 83,33%;
+- komplet pól w całym zbiorze: 16/24 = 66,67%;
+- komplet pól wśród zgodnych identyfikatorów: 15/20 = 75%.
+
+Zatem jeden dokument zawiera komplet pól, ale nie ma zgodnego identyfikatora (16 − 15 = 1). Dobre wskaźniki kompletności nie zastępują fachowej oceny jakości produktu. Nie są odsetkami substancji czynnej, rozpoznania zanieczyszczenia ani skuteczności klinicznej.
+
+### 9.2. Ćwiczenie interaktywne i samoocena
+
+[H5P: cztery warstwy dokumentacji roślinnej](h5p/61_01_cztery_warstwy_dokumentacji_roslinnej.h5p). Uczestnik samodzielnie wybiera obszar infografiki, porównuje etapy i rozwiązuje trzy zadania z informacją zwrotną. Animacja przedstawia wyłącznie abstrakcyjny proces uzgadniania informacji. Tekstową alternatywą są tabele D i E. Autorskie grafiki i animacja z 27.12.2026, bez obcych fotografii i próbek; test renderowania i importu w Moodle pozostaje do wykonania.
+
+Prowadzący ocenia sześć kart po dwa punkty: jeden za poprawne rozpoznanie zakresu informacji, drugi za sformułowanie dalszego kroku dokumentacyjnego bez nieuprawnionej konkluzji. Trzy rachunki po jednym punkcie. Łącznie 15 punktów, nie jest to poświadczenie kompetencji zawodowych. Wszelkie rzeczywiste pytania dotyczące bezpieczeństwa produktu należy kierować do właściwych specjalistów.
+
+## 10. Bibliografia (Vancouver)
+
+1. WHO. Good pharmacopoeial practices: chapter on monographs on herbal medicines. WHO Technical Report Series 1010, annex 7. 2018. https://www.who.int/publications/m/item/trs1010-annex7
 2. WHO. Guidelines for selecting marker substances of herbal origin for quality control of herbal medicines. https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/quality-control/who-guidelines-for-selecting-marker-substances-of-herbal-origin-for-quality-control-of-herbal-medicines.pdf
 3. European Medicines Agency. Herbal medicinal products. https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products
 4. European Medicines Agency. European Union monographs and list entries. https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries
 5. NCCIH. St. John's wort: usefulness and safety. https://www.nccih.nih.gov/health/st-johns-wort
 
-Źródła sprawdzono 24.12.2026. Materiał do recenzji merytorycznej i próbnego importu Moodle.
+6. Royal Botanic Gardens, Kew. Plants of the World Online: About WCVP. https://powo.science.kew.org/about-wcvp (EN, odczyt 27.12.2026; publiczny odsyłacz, nie reprodukcja danych ani fotografii).
+
+Źródła podstawowe sprawdzono 24.12.2026; odsyłacze WHO, EMA i Kew ponownie sprawdzono 27.12.2026. Cel objętości tematu: 2500–3500 słów. Materiał do recenzji merytorycznej i próbnego importu Moodle.

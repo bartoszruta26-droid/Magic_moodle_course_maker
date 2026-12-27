@@ -162,7 +162,7 @@
 - **Moduł 60:** Podologia medyczna – MED.06
   - [60.1. Podologia medyczna – profilaktyka, bezpieczeństwo i przekazywanie do właściwej opieki](60_1_podologia_medyczna.md) – opracowanie praktyczne do recenzji (uwaga o kwalifikacji FRK.05 w treści).
 - **Moduł 61:** Botanika medyczna i farmakognozja
-  - [61.1. Botanika medyczna i farmakognozja – tożsamość surowca, jakość i ocena dowodów](61_1_botanika_medyczna_i_farmakognozja.md) – opracowanie praktyczne do recenzji.
+  - [61.1. Botanika medyczna i farmakognozja – tożsamość surowca, jakość i ocena dowodów](61_1_botanika_medyczna_i_farmakognozja.md) – opracowanie praktyczne do recenzji; [H5P: cztery warstwy dokumentacji](h5p/61_01_cztery_warstwy_dokumentacji_roslinnej.h5p).
 - **Moduł 62:** Zielarstwo praktyczne i technologia preparatów roślinnych
   - [62.1. Zielarstwo praktyczne i technologia preparatów roślinnych – od surowca do dokumentacji jakości](62_1_zielarstwo_praktyczne_i_technologia_preparatow_roslinnych.md) – opracowanie praktyczne do recenzji.
 - **Moduł 63:** Fitoterapia kliniczna i zielarstwo medyczne
