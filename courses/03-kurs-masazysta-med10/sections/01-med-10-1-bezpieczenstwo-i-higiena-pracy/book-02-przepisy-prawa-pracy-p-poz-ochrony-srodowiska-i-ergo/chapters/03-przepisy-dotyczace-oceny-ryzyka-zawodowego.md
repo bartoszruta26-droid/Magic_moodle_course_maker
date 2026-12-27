@@ -154,6 +154,37 @@ Prowadzący przekazuje modelowy plan dnia z trzema rodzajami zapisów: zadanie g
 
 W 30 fikcyjnych kartach 24 ujmują prace pomocnicze, 22 mają określoną rolę kontaktową, 18 obydwa pola. Kompletność obu: 60%. Co najmniej jedno: 28/30 ≈ 93,3%, dwie nie mają żadnego. Uczestnik podaje mianownik każdej wartości; nie określa rzeczywistego stresu, ryzyka ani zdolności zawodowej. Po dwa punkty za RZ19–24 i cztery za obliczenia oraz wskazanie ograniczeń. H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
 
+## 10. Przegląd oceny po zmianie warunków i po ujawnieniu błędu
+
+[Państwowa Inspekcja Pracy – Ocena ryzyka zawodowego][2] wskazuje na konieczność uwzględnienia zmian warunków pracy oraz na możliwość ponownej oceny, gdy poprzednia zawierała błędy lub pominięto istotny czynnik. [Okręgowy Inspektorat Pracy w Katowicach][6] podkreśla znaczenie rzeczywistego sposobu wykonywania pracy, częstotliwości i czasu narażenia oraz możliwości ograniczenia skutków. Nie należy sprowadzać oceny do jednej liczby lub koloru, bez wyjaśnienia przyjętych założeń. W ćwiczeniu nie zatwierdzamy oceny ryzyka ani nie kwalifikujemy prawnie rzeczywistego zdarzenia. Wskazujemy jedynie, jak odróżnić nową informację od wcześniejszych założeń i jak udokumentować potrzebę właściwego przeglądu.
+
+### Stacja M. Porównanie trzech wersji opisu
+
+Modelowa karta A opisuje poprzednią organizację stanowiska; karta B zawiera zmianę dotyczącą przechowywania materiałów; karta C odnotowuje, że w dotychczasowym opisie brakowało zadania pomocniczego. W każdym przypadku uczestnik wyodrębnia datę informacji, zakres zmiany i jej źródło. Nie oblicza realnego ryzyka. Przygotowuje pytanie do odpowiedzialnego zespołu: czy wcześniejsze założenia nadal odpowiadają warunkom? Dokumentacja powinna rozdzielać propozycję zmiany, potwierdzoną zmianę oraz wynik oceny po jej wprowadzeniu. Zgłoszenie problemu może dostarczyć danych, nawet gdy nie doszło do urazu; nie oznacza jednak automatycznie ustalenia przyczyny.
+
+| Pole | Co należy rozróżnić |
+|---|---|
+| Informacja nowa | Co odnotowano i kiedy? |
+| Stary opis | Na jakich warunkach oparto wcześniejszą ocenę? |
+| Zgłoszenie | Czy jest relacją, obserwacją lub potwierdzonym zdarzeniem? |
+| Dalszy krok | Która właściwa rola ma zbadać wpływ zmiany? |
+| Wynik | Czy przegląd jest planowany, ukończony czy niepotwierdzony? |
+
+### Stacja N. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| RZ25 | Nowa organizacja jest dopiero proponowana. | Rozdzielić propozycję i rzeczywistą zmianę. |
+| RZ26 | Zgłoszenie o przeszkodzie nie obejmuje informacji o urazie. | Zachować relację; nie nazywać zdarzenia wypadkiem bez właściwych ustaleń. |
+| RZ27 | Zmieniono wyposażenie, ale nie datę opisu stanowiska. | Zgłosić niezgodność aktualności dokumentu. |
+| RZ28 | Błąd wcześniejszej oceny został zauważony, lecz uznano samą korektę literówki za ponowną ocenę. | Odróżnić korektę tekstu od merytorycznego przeglądu. |
+| RZ29 | Po działaniu profilaktycznym nie sprawdzono jego skutków. | Nie utożsamiać wykonania z potwierdzoną skutecznością. |
+| RZ30 | W modelu istnieje bezpośrednie niebezpieczeństwo. | W sytuacji faktycznej priorytetem jest bezpieczeństwo i właściwa pomoc, nie formularz. |
+
+### Stacja O. Rachunek zakresu przeglądów
+
+W 25 fikcyjnych kartach 20 zawiera datę nowej informacji, 18 wskazuje osobę odpowiedzialną za przegląd, 15 zawiera oba pola. Oba: 60%; co najmniej jedno: 23/25 = 92%; dwie karty nie mają żadnego. To audyt rejestru, nie dowód ukończenia oceny lub usunięcia zagrożeń. Po dwa punkty za RZ25–30 i cztery za obliczenia oraz nazwanie ograniczenia. H5P pozostaje powiązany z warsztatem, bez zmian.
+
 ## Źródła
 
 1. Kodeks pracy. [Tekst jednolity ogłoszony 1.09.2026, Dz.U. 2026 poz. 1245, art. 226](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text/I/D20261245.pdf#page=82), PL.
@@ -170,4 +201,7 @@ W 30 fikcyjnych kartach 24 ujmują prace pomocnicze, 22 mają określoną rolę 
 5. EU-OSHA. [Psychosocial issues][5], EN.
 [5]: https://oshwiki.osha.europa.eu/en/themes/psychosocial-issues
 
-Sprawdzono 27.12.2026. Odsyłacze bez reprodukcji materiałów źródłowych. Usunięto szablon nieadekwatnych technik masażu z podrozdziału dotyczącego przepisów. Dalsze pogłębienie, niezależna weryfikacja prawna, BHP i Moodle pozostają otwarte.
+6. OIP Katowice. [Ocena ryzyka zawodowego podstawą do zapobiegania wypadkom przy pracy][6], PL.
+[6]: https://katowice.pip.gov.pl/aktualnosci/ocena-ryzyka-zawodowego-podstawa-do-zapobiegania-wypadkom-przy-pracy
+
+Sprawdzono 28.12.2026. Odsyłacze bez reprodukcji materiałów źródłowych. Usunięto szablon nieadekwatnych technik masażu z podrozdziału dotyczącego przepisów. Dalsze pogłębienie, niezależna weryfikacja prawna, BHP i Moodle pozostają otwarte.
