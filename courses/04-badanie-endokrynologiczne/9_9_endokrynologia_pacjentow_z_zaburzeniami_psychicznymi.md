@@ -156,6 +156,27 @@ W czterech kartach wpisano jedynie określenia „kontrola litu”, „kontrola 
 
 W zbiorze 30 fikcyjnych harmonogramów 24 ma wpisany wynik jednego monitorowanego parametru, 21 datę odniesienia, 18 obydwie informacje. Udziały to 80%, 70% i 60%; co najmniej jedno: 27/30 (90%), obydwu informacji brakuje na trzech kartach. Rachunek nie ocenia jakości leczenia ani poparcia dla kontynuowania leku. Zaliczenie obejmuje sześć kart i wskazanie ograniczeń porównywalności. Wcześniejszy H5P stanowi uzupełnienie, bez zmiany jego zawartości. Ocenę kliniczną i rzeczywiste plany monitorowania pozostawiamy uprawnionemu zespołowi.
 
+## 10. Pracownia F — wspólna decyzja, przejrzystość danych i cel osoby
+
+[NICE NG197, rozdziały 1.2 i 1.4](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=15) [7] omawia wspólne podejmowanie decyzji oraz komunikowanie korzyści i ryzyka w sposób zrozumiały. Zaburzenie psychiczne samo w sobie nie oznacza, że człowiek nie ma własnych preferencji lub nie może brać udziału w rozmowie. Nie oceniamy zdolności do podejmowania decyzji na podstawie etykiety rozpoznania. W rzeczywistej opiece odpowiednią ocenę podejmuje właściwy personel zgodnie z prawem i sytuacją. Celem ćwiczenia jest opis potrzeb i niepewności bez wywierania nacisku.
+
+### Stanowisko F1. Dwie naturalne częstości
+
+W umownej tabeli szkoleniowej zdarzenie Q pojawiło się w 8/100 kart grupy A i 12/100 kart grupy B w tym samym okresie modelowym. Różnica wynosi 4 punkty procentowe; iloraz 12/8 = 1,5. Nie są to dane żadnego realnego leku, badania lub działania niepożądanego. Uczestnik przygotowuje neutralny komunikat z tym samym mianownikiem, okresem oraz zaznaczeniem niepewności. Nie przypisuje tych proporcji konkretnej osobie, nie rozstrzyga, czy zmienić leczenie. W drugim wariancie różne są okresy obserwacji: trafny rachunek należy oddzielić od nieuprawnionego porównania.
+
+### Stanowisko F2. Sześć kart
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| EP13 | Informacja o ryzyku dotyczy innej populacji. | Nie przypisywać liczby konkretnej osobie. |
+| EP14 | Podano tylko wzrost względny, bez wartości wyjściowej. | Wskazać brak podstaw do pełnego komunikatu. |
+| EP15 | Osoba chce więcej czasu na rozważenie planowej decyzji. | Uszanować potrzebę; nie utożsamiać jej z odmową opieki. |
+| EP16 | Zespół nie określił, kto wyjaśni zmianę wyniku. | Ustalić rzeczywistą odpowiedzialność, nie dopisywać. |
+| EP17 | Relację o potrzebach opisano stygmatyzującą etykietą. | Zachować fakty neutralnym językiem i oddzielić własne przypuszczenie. |
+| EP18 | Scenariusz zawiera aktualne bezpośrednie zagrożenie zdrowia. | W realnym przypadku priorytet natychmiastowej pomocy, nie planowa rozmowa. |
+
+Zespoły porównują dwie wersje komunikatu, rozpoznają mianownik i ograniczenie oraz przygotowują pytanie do uprawnionego zespołu. Nie zbierają prywatnych historii. Ocena: 12 punktów za karty, cztery za rachunek i dwa za neutralność komunikatu. W dodatkowym sprawdzeniu prowadzący prosi o jednozdaniowe wyjaśnienie, skąd pochodzi liczba i czego nie wiadomo; jest to ocena jasności materiału, nie pamięci, zdolności decyzyjnej ani stanu psychicznego uczestnika. Zachowano dotychczasowe animowane H5P. Niezależna recenzja kliniczna i prawna oraz pilotaż Moodle pozostają konieczne.
+
 ## Piśmiennictwo
 
 1. NICE. Thyroid disease: assessment and management. NG145, recommendations [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/ng145/chapter/recommendations
@@ -164,5 +185,7 @@ W zbiorze 30 fikcyjnych harmonogramów 24 ma wpisany wynik jednego monitorowaneg
 4. American Diabetes Association Professional Practice Committee. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1) [Internet]. [cyt. 24.12.2026]. https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes
 5. NICE. Bipolar disorder: assessment and management. CG185 [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/cg185/chapter/recommendations
 6. Petersenn S, et al. Diagnosis and management of prolactin-secreting pituitary adenomas: a Pituitary Society international Consensus Statement. Nat Rev Endocrinol. 2023. doi:10.1038/s41574-023-00886-5. https://www.nature.com/articles/s41574-023-00886-5
+
+7. NICE. Shared decision making. NG197 [Internet]. [cyt. 27.12.2026]. https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=15 — EN, odsyłacz do oficjalnej wytycznej.
 
 **Status:** materiał dydaktyczny do niezależnej recenzji klinicznej oraz testu importu Moodle.
