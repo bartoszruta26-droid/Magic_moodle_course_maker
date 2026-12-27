@@ -52,11 +52,44 @@ Przygotuj trzyzdaniową fikcyjną informację: (1) czego dotyczy formacja przed 
 
 Ocena formacyjna: po 2 punkty za rozróżnienie kanonów, sprawdzenie aktu zmieniającego, właściwe oznaczenie zakresu, poszanowanie wolności i prawidłowe pytanie do kompetentnej osoby. Próg 8/10 nie nadaje żadnych uprawnień kanonicznych. Nie ocenia się osobistej wiary ani sytuacji rodzinnej.
 
+## 8. Pracownia D — przygotowanie przed chrztem i formacja w dalszym życiu
+
+W [KPK, księga III, kan. 774 §2, 776 i 779](https://press.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIII_la.html) [5] zadanie rodziców dotyczące formacji w wierze i praktyce życia chrześcijańskiego jest powiązane ze wsparciem katechetycznym wspólnoty. Kan. 774 §2 obejmuje także osoby zastępujące rodziców i chrzestnych. Kan. 776 odnosi się do odpowiedzialności proboszcza za katechezę oraz wspierania katechezy rodzinnej, a kan. 779 uwzględnia dostosowanie środków dydaktycznych do możliwości, wieku i warunków życia. Nie jest to przepis pozwalający katechecie na rozstrzygnięcie sprawy chrzcielnej. Porównaj [rosyjską wersję KPK](https://press.vatican.va/archive/cod-iuris-canonici/russian/codex-iuris-canonici_ru.html) [6] według numeracji kanonów; dwa teksty językowe jednego kodeksu nie są dwiema niezależnymi normami.
+
+### Stacja D1. Trzy poziomy odpowiedzialności
+
+Przygotuj trzy kartoniki. Na pierwszym napisz „przygotowanie”, na drugim „wychowanie”, na trzecim „kompetencja”. Dla fikcyjnego programu spotkania wskaż, które zadania odnoszą się do wyjaśniania znaczenia sakramentu rodzicom, które do późniejszego wspierania edukacji dziecka, a które wymagają decyzji właściwej osoby odpowiedzialnej. Nie rozdzielamy rzeczywistych rodzin według wyznania, nie sprawdzamy praktyk i nie tworzymy dokumentów zgody. W szczególności nie wydajemy decyzji o spełnieniu przesłanki kan. 868.
+
+| Zadanie informacyjne | Źródło pomocne do omówienia | Granica |
+|---|---|---|
+| Wyjaśnienie sensu przygotowania | Kan. 851 nr 2 | Nie ustanawiać własnych warunków prawnych. |
+| Omówienie rozwoju wiary w rodzinie | Kan. 774 §2; KKK 2221–2226 | Nie oceniać życia prywatnego ani sumienia. |
+| Dostosowanie formy informacji | Kan. 779 | Nie zmieniać samodzielnie przesłanek kan. 868. |
+
+### Stacja D2. Informacja praktyczna dla rodziców
+
+W [KKK 2221–2226](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html) [7] odpowiedzialność wychowawcza łączy się z szacunkiem dla dzieci jako osób. Fikcyjna karta edukacyjna może proponować rozmowę o tym, czego dotyczy przygotowanie, jak uzyskać dalsze materiały oraz jakie pytanie warto skierować do właściwej osoby. Nie wymaga podawania imienia dziecka, historii rodziny ani dokumentacji medycznej. Rozróżnij przekazywanie nauczania Kościoła od przymusu, a odpowiedzialność wychowawczą od gwarancji osobistych przekonań dziecka w przyszłości.
+
+| Karta | Modelowy problem | Kierunek oceny |
+|---|---|---|
+| CH7 | Spotkania przygotowawcze uznano za cały proces wychowania. | Rozróżnić czasowe przygotowanie i dalszą formację. |
+| CH8 | Z kan. 774 §2 wyprowadzono kompetencję do decyzji o chrzcie. | Oddzielić obowiązek wychowawczy od właściwej kompetencji. |
+| CH9 | Uczestnika z barierą komunikacyjną uznano za niechętnego. | Projektować dostępne formy wyjaśnienia, nie przypisywać motywacji. |
+| CH10 | Odsyłacz do przekładu nazwano niezależną normą. | Porównywać numerację i zakres tego samego tekstu. |
+| CH11 | Pytanie dziecka uznano za świadectwo braku wychowania. | Szacunek dla osoby i rzeczowa odpowiedź dostosowana do wieku. |
+| CH12 | Nie potwierdzono zasad organizacyjnych wspólnoty. | Oznaczyć brak wiedzy, wskazać właściwe źródło, nie wydawać decyzji. |
+
+Uczestnik odpowiada na sześć kart i na zakończenie przedstawia jedną poprawioną informację neutralną. W modelu cztery z sześciu odpowiedzi prawidłowo rozróżniają normę i przykład, a trzy podają także źródło. 4/6 = 66,7%; 3/6 = 50%. Odsetki opisują jakość szkoleniowych tekstów, nie postawę religijną rodziców. Animowany H5P pozostaje powtórzeniem wcześniejszych pojęć; nie zawiera procedury udzielania sakramentu.
+
 ## Źródła
 
 1. KPK. [Księga IV, kan. 834–878](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann834-878_en.html), kan. 851, 868, EN; z odsyłaczem do zmiany z 2016 r.
 2. KKK. [Who Can Receive Baptism?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/iv_who_can_receive_baptism.html), 1253–1255, EN.
 3. Franciszek. [De concordia inter Codices](https://www.vatican.va/content/francesco/la/apost_letters/documents/papa-francesco-lettera-ap_20160531_de-concordia-inter-codices.html), 31.05.2016, art. 4–5, LA.
 4. Franciszek. [De concordia inter Codices](https://www.vatican.va/content/francesco/es/apost_letters/documents/papa-francesco-lettera-ap_20160531_de-concordia-inter-codices.html), art. 4–5, ES.
+
+5. KPK. [Liber III, cann. 747–833](https://press.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIII_la.html), kan. 774, 776, 779, LA.
+6. KPK. [Кодекс канонического права](https://press.vatican.va/archive/cod-iuris-canonici/russian/codex-iuris-canonici_ru.html), kan. 774, 776, 779, RU; ten sam dokument w przekładzie.
+7. KKK. [The Duties of Family Members](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), 2221–2226, EN.
 
 Odsyłacze odczytano 27.12.2026; bez reprodukcji. Autorskie ćwiczenia i grafika. Materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
