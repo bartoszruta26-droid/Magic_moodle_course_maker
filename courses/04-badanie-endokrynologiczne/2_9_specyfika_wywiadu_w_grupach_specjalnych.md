@@ -526,6 +526,23 @@ Wywiad w grupach szczególnych wymaga jednoczesnego uwzględnienia fizjologii, r
 
 Prawidłowo przeprowadzony wywiad nie jest mechanicznym wypełnianiem formularza. Jest uporządkowaną rozmową, która pozwala zrozumieć sytuację pacjenta, ograniczyć ryzyko błędu i zaplanować dalszą ocenę w granicach kompetencji.
 
+### 19.1. Warsztat: informacja dziecka, opiekuna i dokumentu
+
+[NICE NG204, sekcja 1.2](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations) (EN) wskazuje potrzebę dostosowania komunikacji do wieku, rozwoju, preferencji i możliwości dziecka. [ADA 2027, rozdział 14](https://diabetesjournals.org/care/article/50/Supplement_1/S334/173039/14-Children-and-Adolescents-Standards-of-Care-in) (EN) zwraca uwagę na etap rozwoju, środowisko rodzinne oraz wsparcie młodych osób z cukrzycą. Oba źródła odczytano 27.12.2026. W pracowni nie zbieramy wywiadów od rzeczywistych dzieci, nie stosujemy narzędzi przesiewowych, nie ustalamy rozpoznania ani dawek. Normy prawne dotyczące zgody i poufności wymagają stosowania aktualnego prawa i właściwych procedur przez uprawnione osoby. Nie obiecujemy absolutnej poufności w sytuacji wymagającej ochrony dziecka.
+
+| Karta | Modelowy zapis | Weryfikacja |
+|---|---|---|
+| GS1 | Opiekun podaje termin zdarzenia, dziecko opisuje inne okoliczności. | Zachowaj źródła bez przypisywania kłamstwa. |
+| GS2 | Nastolatek preferuje rozmowę bez zbędnych słuchaczy. | Ustal bezpieczne warunki z uwzględnieniem zasad zgody i ochrony. |
+| GS3 | Brak odpowiedzi po niejasnym pytaniu. | Dostosuj język; nie uznawaj automatycznie braku wiedzy. |
+| GS4 | Samodzielność w jednej czynności uznano za pełną samodzielność w opiece. | Odróżnij konkretną umiejętność od całościowej oceny. |
+| GS5 | Fikcyjna dokumentacja zawiera niezrozumiałe oznaczenie wyniku. | Sprawdź jednostkę i źródło; nie zgaduj rozpoznania. |
+| GS6 | W scenariuszu nagła ciężka zmiana stanu. | W sytuacji faktycznego zagrożenia natychmiastowa pomoc, bez czekania na formularz. |
+
+Przygotuj cztery pola modelowego wywiadu: głos osoby, informacja od opiekuna lub dokumentu, preferowany sposób rozmowy i bezpieczne przekazanie do właściwego zespołu. Ocena dotyczy rozróżnienia faktów, autonomii i granic kompetencji.
+
+**[Interaktywny H5P do pilotażu](h5p/02_09_cztery_pola_wywiadu_w_grupach_specjalnych.h5p)**: klikana infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela GS1–6. Content-only, zależności w manifeście; bez testu Moodle i bez rzeczywistych danych. Do recenzji endokrynologicznej i pediatrycznej.
+
 ## 20. Bibliografia i źródła do dalszej nauki
 
 1. World Health Organization. WHO recommendations on maternal and newborn care for a positive postnatal experience. Geneva: WHO; 2022.
