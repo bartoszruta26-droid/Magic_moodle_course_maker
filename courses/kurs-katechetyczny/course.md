@@ -1736,7 +1736,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.14. Obowiązki rodziców wynikające z kan. 851 i 868 KPK
 - Plik: [28_14_obowiazki_rodzicow_wynikajace_z_kan_851_i_868_kpk.md](28_14_obowiazki_rodzicow_wynikajace_z_kan_851_i_868_kpk.md)
-- Status: materiał praktyczny w rozbudowie (1775 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny rozszerzony (2532 słów treści; cel objętości osiągnięty), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
 - [H5P do pilotażu](h5p/28_14_mapa_przygotowania_rodzicow.h5p)
 
 #### 28.15. Realna nadzieja wychowania dziecka w wierze katolickiej

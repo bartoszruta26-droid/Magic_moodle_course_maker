@@ -111,6 +111,45 @@ W [Kompendium Katechizmu](https://www.vatican.va/archive/compendium_ccc/document
 
 Uzasadnij odpowiedź na każdą kartę, wskaż numer źródłowy, jeżeli dotyczy normy, i zaproponuj sposób przekazania informacji w granicach kompetencji. Ocenie podlega dokładność analizy, a nie zachowanie czy życie religijne rzeczywistych rodzin. W wyjątkowych sprawach, które mogą zależeć od innych norm lub okoliczności, należy zaznaczyć potrzebę konsultacji kanonistycznej. Nie przenosimy reguł KPK automatycznie na inne tradycje.
 
+## 10. Pracownia F — projekt dostępnego przygotowania i odpowiedź na pytania
+
+Przygotowanie opisane w kan. 851 nie powinno być utożsamiane z testem wartości człowieka. W [KPK, kan. 217, 220 oraz 212 §2](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html) [11] pojawiają się odpowiednio prawo wiernych do wychowania chrześcijańskiego, ochrona dobrego imienia i prywatności oraz możliwość przedstawiania potrzeb i pragnień pasterzom Kościoła. W tym warsztacie zestawiamy te zasady z odpowiedzialnością za przygotowanie rodziców. Nie oznacza to, że każdy uczestnik ma identyczną sytuację prawną albo że zrealizowanie projektu stanowi spełnienie warunków kan. 868. Przygotowujemy materiały uczące rozpoznawania zakresu źródeł i zasad komunikacji, nie podejmujemy decyzji dotyczących dzieci.
+
+### Stacja F1. Plan informacji w trzech równoważnych formach
+
+Fikcyjna wspólnota przygotowuje stronę informacyjną dotyczącą znaczenia chrztu. Na stronie znajduje się film omawiający pojęcia katechetyczne, ale nie ma tekstowego odpowiednika. Formularz kontaktowy wymaga publicznego wpisania szczegółów życia rodzinnego. Dodatkowo jeden termin spotkania podano bez wyjaśnienia, gdzie uzyskać informacje w razie trudności organizacyjnej. Zadanie dla zespołu polega na zaprojektowaniu samej informacji edukacyjnej, a nie rzeczywistej procedury przyjęcia wniosku.
+
+W pierwszej kolejności uczestnik oznacza fragment dotyczący treści nauczania: co rodzice i chrzestni poznają podczas przygotowania do odpowiedzialności związanej z sakramentem. Drugi fragment ma wyjaśniać, że lokalne informacje organizacyjne trzeba potwierdzić u właściwych osób. W trzecim wskazuje, które elementy można opracować w języku prostym, bez zmieniania znaczenia normy. W szczególności nie należy przedstawiać materiału dostępnego cyfrowo jako automatycznego zwolnienia z obowiązków albo obowiązkowego egzaminu uprawniającego do chrztu.
+
+| Forma dydaktyczna | Projektowany element | Kryterium czytelności |
+|---|---|---|
+| Krótki tekst | Wyjaśnienie sensu przygotowania i roli wspólnoty | Czytelnik odróżnia nauczanie od decyzji właściwej osoby. |
+| Infografika | Odrębne pola: rodzice, chrzestni, wspólnota, właściwa kompetencja | Każdy symbol ma podpis; informacja nie zależy od samego koloru. |
+| Odpowiednik dźwiękowy lub tekstowy | Ta sama treść w dostępnej formie | Nie dodaje nowych warunków ani nie pomija ważnego zastrzeżenia. |
+
+Wykonaj próbę porównawczą na kartach papierowych: jedna osoba czyta tekst, druga opis infografiki, trzecia tekstowy odpowiednik planowanego nagrania. Każda zapisuje, jaki jest cel przygotowania i dokąd można skierować pytanie. Porównaj odpowiedzi, wskazując brakujące informacje. Nie nagrywamy głosu rodziców, nie analizujemy rzeczywistej frekwencji i nie sporządzamy dokumentacji dotyczącej indywidualnych rodzin. Wszelkie dane kontaktowe w projekcie pozostają oznaczone jako przeznaczone do uzupełnienia przez organizatora.
+
+### Stacja F2. Wychowanie a rozwój samodzielności
+
+[KPK, kan. 793–795](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann793-821_en.html) [12] uwzględnia odpowiedzialność wychowawczą i formację osoby, w tym rozwój odpowiedzialnego korzystania z wolności. [KKK 2225–2226 i 2232–2233, przekład hiszpański](https://www.vatican.va/archive/catechism_sp/p3s2c2a4_sp.html) [13] można zestawić z wcześniejszym tekstem angielskim, aby odróżnić przekazywanie wiary od przekonania, że rodzice kontrolują przyszły wybór dorosłego dziecka. W ramach kursu nie ustalamy osobistych przekonań, nie tworzymy kryteriów oceny życia duchowego i nie wychowujemy przez wymuszanie prywatnych deklaracji.
+
+Przygotuj trzy przykłady fikcyjnych materiałów wyjaśniających odpowiedzialność rodziców: scenariusz rozmowy o życzliwości w domu, propozycję odpowiedzi na pytanie o znaczenie terminu katechetycznego i zestawienie wspierających funkcji rodziny oraz wspólnoty. Każdy przykład powinien uwzględniać możliwość zadania pytania, odmowę udziału w ćwiczeniu i brak konieczności publicznej wypowiedzi o własnym życiu. Postęp dydaktyczny oznacza lepsze rozumienie przedstawionego źródła, nie wynik dotyczący przyszłej wiary dziecka. Nie należy przenosić tej oceny do decyzji kanonicznej.
+
+### Stacja F3. Audyt komunikatu informacyjnego
+
+| Karta | Modelowy błąd projektu | Właściwy kierunek korekty |
+|---|---|---|
+| CH19 | Instrukcja dostępna wyłącznie w formie filmu bez tekstu. | Zaproponować równoważną wersję tekstową. |
+| CH20 | Od rodzica wymaga się publicznego opisania spraw prywatnych. | Zastąpić ćwiczenie anonimowym modelem; ewentualną rzeczywistą sprawę pozostawić właściwej osobie. |
+| CH21 | Ukończenie quizu przedstawiono jako decyzję w sprawie dziecka. | Oddzielić wynik edukacyjny od kompetentnego rozstrzygnięcia. |
+| CH22 | Z powodu trudności w zrozumieniu tekstu przypisano rodzinie brak motywacji. | Sprawdzić dostępność materiału i język; nie oceniać intencji. |
+| CH23 | Dobrowolne pytanie o źródło opisano jako nieposłuszeństwo. | Traktować pytanie rzeczowo i z szacunkiem, bez wymuszania deklaracji. |
+| CH24 | Z projektu usunięto informację o zakresie CCEO, ponieważ wszyscy mają uczyć się tego samego. | Zachować odróżnienie kodeksów; nie rozciągać automatycznie normy KPK. |
+
+Każdy zespół przedstawia jedną poprawioną kartę w dwóch formach. Wskazuje, czego dotyczy, do jakiej normy odnosi się jej objaśnienie i jakich wniosków nie wolno z niej wyprowadzać. Na koniec wypełnia kontrolę jakości: spójność treści, dostępność, bezpieczeństwo informacji i granice kompetencji. Dla czterech kryteriów stosujemy po dwa punkty. Poprawny wynik nie potwierdza przygotowania konkretnej rodziny, lecz jakość fikcyjnej karty szkoleniowej. Jeśli pojawia się presja lub nieuzasadnione przypisanie statusu osobie, należy zmienić projekt niezależnie od punktacji. Zachowany H5P pozostaje powtórzeniem czterech pojęć związanych z przygotowaniem; jego wyniki nie są dokumentacją chrzcielną.
+
+W wariancie indywidualnym uczestnik otrzymuje tekst i opis infografiki, lecz jedno z pojęć jest celowo niejasne. Zapisuje własne pytanie o termin, następnie proponuje zastępcze zdanie, które wyjaśnia pojęcie bez zmiany normy. W kluczu odpowiedzi należy zaznaczyć różnicę między uproszczeniem języka a wprowadzeniem nowego warunku. Prowadzący sprawdza poprawioną kartę w obu formatach i odnotowuje, czy nadal zawiera informację o granicach kompetencji. Nie zapisuje danych dotyczących rodziców.
+
 ## Źródła
 
 1. KPK. [Księga IV, kan. 834–878](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann834-878_en.html), kan. 851, 868, EN; z odsyłaczem do zmiany z 2016 r.
@@ -126,4 +165,8 @@ Uzasadnij odpowiedź na każdą kartę, wskaż numer źródłowy, jeżeli dotycz
 9. KPK. [Libro IV, cann. 872–874](https://www.vatican.va/archive/cod-iuris-canonici/esp/documents/cic_libro4_cann872-874_sp.html), ES, ten sam kodeks w przekładzie.
 10. Stolica Apostolska. [Kompendium KKK](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html), EN. Odsyłacze bez reprodukcji.
 
-Odsyłacze odczytano 27.12.2026; bez reprodukcji. Autorskie ćwiczenia i grafika. Materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
+11. KPK. [Księga II, kan. 208–329](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html), kan. 212 §2, 217, 220, EN.
+12. KPK. [Księga III, kan. 793–821](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann793-821_en.html), kan. 793–795, EN.
+13. KKK. [Cuarto mandamiento](https://www.vatican.va/archive/catechism_sp/p3s2c2a4_sp.html), 2225–2226, 2232–2233, ES; przekład tego samego Katechizmu.
+
+Odsyłacze odczytano 27.12.2026; bez reprodukcji. Autorskie ćwiczenia i grafika. Cel objętości osiągnięty; materiał nadal roboczy, niezależna recenzja i pilotaż Moodle pozostają otwarte.
