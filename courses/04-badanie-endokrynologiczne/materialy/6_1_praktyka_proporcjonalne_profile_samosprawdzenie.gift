@@ -1,0 +1,71 @@
+::ENDO_FORM_06_01_PROFIL_01_skala::Czy profile 2:4:6 oraz 5:10:15 są proporcjonalne? {
+=Tak, mnożnik 5/2#Każda pozycja skaluje się tak samo.
+~Nie, sumy są różne#Wspólny dodatni mnożnik nie musi zachować sumy.
+~Tak, jedynie dlatego, że C prowadzi#Kolejność nie wystarcza.
+}
+
+::ENDO_FORM_06_01_PROFIL_02_normalizacja::Równe wagi, profil 1:2:3. Jaki udział C? {
+=1/2#Trzy z sześciu części.
+~3/4#Pominięto B.
+~3#To licznik przed normalizacją.
+}
+
+::ENDO_FORM_06_01_PROFIL_03_wspolne_zero::Profil 0:4:8 i 0:6:12. Wspólna skala? {
+=3/2#Sprawdź dwie niezerowe pozycje.
+~Nie istnieje przez pierwsze zero#Wspólne zero nie przeszkadza.
+~0#Nie jest dodatnim mnożnikiem.
+}
+
+::ENDO_FORM_06_01_PROFIL_04_ranking::Czy 1:2:3 i 1:2:4 mają ten sam profil względny? {
+=Nie#Iloraz C do B jest różny.
+~Tak, bo kolejność ta sama#Kolejność nie określa proporcji.
+~Tak, bo A i B identyczne#Trzecia pozycja również ma znaczenie.
+}
+
+::ENDO_FORM_06_01_PROFIL_05_wagi::Profil 1:2:4 przy wagach 2:1:1, jaki udział A? {
+=1/4#Produkty 2:2:4, suma 8.
+~1/7#To udział przy równych wagach.
+~1/2#Waga początkowa nie jest udziałem końcowym.
+}
+
+::ENDO_FORM_06_01_PROFIL_06_zero_wagi::Waga A jest zerowa. Czy końcowe zero dowodzi, że L(A) jest zerowe? {
+=Nie#Produkt znika przy dowolnej wartości L(A).
+~Tak#Zero wynikać może z wagi.
+~Tylko gdy C jest największe#Kolejność C nic nie rozstrzyga.
+}
+
+::ENDO_FORM_06_01_PROFIL_07_brak_normalizacji::Wszystkie produkty wag i profilu są zerowe. Co oznacza udział? {
+=Nieokreślony#Nie dzielimy przez zero.
+~Po jednej trzeciej#To byłoby nowe założenie.
+~Każdy wynosi zero#Taka trójka nie jest rozkładem udziałów.
+}
+
+::ENDO_FORM_06_01_PROFIL_08_iloczyn::Niezależne w modelu znaki o profilach 1:2:4 i 4:2:1. Przy równych wagach udziały? {
+=Po jednej trzeciej#Iloczyny wynoszą 4:4:4.
+~1/7,2/7,4/7#To udziały przy pierwszym znaku.
+~4/7,2/7,1/7#To drugi znak osobno.
+}
+
+::ENDO_FORM_06_01_PROFIL_09_kopia::Dwa wydruki tego samego znaku. Czy należy kwadratować profil? {
+=Nie#Wydruk nie tworzy drugiego zdarzenia.
+~Tak#To błędnie zakłada nową informację.
+~Zawsze zerować profil#Kopia nie zmienia informacji o znaku.
+}
+
+::ENDO_FORM_06_01_PROFIL_10_brak::Profil P to 2:4:6, Q to 3:6:?. Co wiadomo o trzeciej pozycji Q? {
+=9, jeśli przyjęto proporcjonalność#To warunkowe rozwiązanie, nie odczyt.
+~Na pewno 9#Nie podano pełnego profilu.
+~Na pewno 0#Brak nie jest zerem.
+}
+
+::ENDO_FORM_06_01_PROFIL_11_mianownik::Wspólny dla wszystkich pozycji mianownik zmienia się z 20 na 10, liczniki zachowane. Co z udziałami? {
+=Bez zmian przy tych samych wagach#Cały profil mnoży się przez dwa.
+~Udziały podwajają się#Mianownik normalizacji też się zmienia.
+~A znika#Nie ma takiej reguły.
+}
+
+::ENDO_FORM_06_01_PROFIL_12_zakres::Równe udziały na A i B w uciętym profilu dowodzą pełnej równoważności? {
+=Nie#Brakuje informacji o C.
+~Tak#Pełny zakres nie jest znany.
+~Tylko gdy suma A i B jest parzysta#Parzystość nie wystarcza.
+}
