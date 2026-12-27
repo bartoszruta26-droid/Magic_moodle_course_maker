@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NEURO_07_04_FORM_MORFOLOGIA_01::Jaka jest forma dem w A {
+=demra#Klasa a otrzymuje ra.
+~demta#Ta postać jest zgodna z A2.
+~lus#Lus jest wyjątkiem len.
+}
+
+::NEURO_07_04_FORM_MORFOLOGIA_02::Jaka jest końcowa forma len w A {
+=lus#Wyjątek zastępuje postać regularną.
+~lenra#To wyliczona postać regularna.
+~lenta#Ta postać nie wynika z zasad A.
+}
+
+::NEURO_07_04_FORM_MORFOLOGIA_03::Czy ra i ta mają w A różne funkcje gramatyczne {
+=Nie#Oba oznaczają liczbę mnogą.
+~Tak bo inaczej wyglądają#Forma nie determinuje funkcji.
+~Tak bo pochodzą z różnych klas#Klasa wpływa na postać znacznika.
+}
+
+::NEURO_07_04_FORM_MORFOLOGIA_04::Jaka jest forma sil w A2 {
+=silra#W A2 zamieniono znaczniki klas.
+~silta#To forma w A.
+~nus#Nus jest wyjątkiem nor.
+}
+
+::NEURO_07_04_FORM_MORFOLOGIA_05::Czy sama lista L ustala postać nowego bim {
+=Nie#Lista nie wyznacza wszystkich możliwych reguł.
+~Tak zawsze#Nie zawiera nowych wyrazów.
+~Tak jeśli znamy demra#Przykład nie wystarcza do ustalenia zakresu.
+}
+
+::NEURO_07_04_FORM_MORFOLOGIA_06::Co wystarcza do wyznaczenia bimra w G {
+=Jawna klasa a i reguła oraz brak wyjątku#Reguła jest zdefiniowana.
+~Podobieństwo do dem#Podobieństwo nie ustala klasy.
+~Nieznana wersja#Wersja ma znaczenie.
+}
+
+::NEURO_07_04_FORM_MORFOLOGIA_07::Jakie formy vem są możliwe w A przy nieznanej klasie {
+=vemra lub vemta#Dwie klasy dają dwie możliwości.
+~Tylko vemra#Klasy nie ustalono.
+~Tylko vemta#Klasy nie ustalono.
+}
+
+::NEURO_07_04_FORM_MORFOLOGIA_08::Które pary klasa i wersja są zgodne z newra {
+=a A albo b A2#Znaczniki zostały zamienione w A2.
+~Wyłącznie a A#Istnieje druga zgodna para.
+~Wyłącznie b A#W A klasa b daje ta.
+}
+
+::NEURO_07_04_FORM_MORFOLOGIA_09::Jak ocenić fekra w A {
+=Regularne lecz niezgodne z wyjątkiem#Wyjątek to fuv.
+~Poprawny wyjątek#Fekra to forma wyliczona.
+~Nie można ustalić wersji#Wersję podano.
+}
+
+::NEURO_07_04_FORM_MORFOLOGIA_10::Jaka jest nowa forma mnoga dem w W3 {
+=demmira#Najpierw mi potem znacznik liczby.
+~demrami#To odwrotna kolejność.
+~demmi#To nowa forma pojedyncza.
+}
+
+::NEURO_07_04_FORM_MORFOLOGIA_11::Dlaczego lenmira nie jest lus {
+=Wyjątek dotyczy pierwotnej podstawy#W3 tworzy nową podstawę.
+~Zmieniono klasę na b#Klasa pozostaje a.
+~Nie podano wersji#Wersję W3 podano.
+}
+
+::NEURO_07_04_FORM_MORFOLOGIA_12::Czy rozbieżność fikcyjnego zapisu pozwala ocenić funkcje językowe człowieka {
+=Nie#Nie ma danych o osobach i rzeczywistym użyciu.
+~Tak jeśli dotyczy wyjątku#Wyjątek jest częścią umowy modelu.
+~Tak jeśli dotyczy nowego wyrazu#Nowy wyraz nadal jest fikcyjny.
+}
