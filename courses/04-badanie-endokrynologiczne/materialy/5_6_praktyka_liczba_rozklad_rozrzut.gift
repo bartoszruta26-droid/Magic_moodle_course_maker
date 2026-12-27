@@ -1,0 +1,71 @@
+::ENDO_FORM_5_06_ROZKLAD_01::Ile ciągów ma trzy pozycje A/B? {
+=8#Dwa wybory w każdej z trzech pozycji.
+~3#Trzy to długość ciągu.
+~6#Sześć nie obejmuje wszystkich możliwości.
+}
+
+::ENDO_FORM_5_06_ROZKLAD_02::Ile ciągów czteropozycyjnych zawiera dwa A? {
+=6#Sześć różnych par położeń.
+~4#Cztery to liczba pozycji.
+~2#Dwa to liczba A.
+}
+
+::ENDO_FORM_5_06_ROZKLAD_03::Jaka jest wartość oczekiwana dla trzech pozycji z p równym 1/2? {
+=3/2#Trzy razy jedna druga.
+~1#Oczekiwanie nie musi być całkowite.
+~2#Nie zaokrąglamy wyniku.
+}
+
+::ENDO_FORM_5_06_ROZKLAD_04::Czy brak A w pojedynczym arkuszu dwumianowym z p równym 1/2 jest możliwy? {
+=Tak#Ciąg samych B ma dodatnią wagę.
+~Nie#Model na to pozwala.
+~Tylko gdy p wynosi zero#To nie dowodzi zmiany p.
+}
+
+::ENDO_FORM_5_06_ROZKLAD_05::Ile wynosi suma wag liczby A w pracowni 2? {
+=1#Rozkład obejmuje wszystkie możliwości.
+~1/4#To p pojedynczej pozycji.
+~3#Trzy to liczba pozycji.
+}
+
+::ENDO_FORM_5_06_ROZKLAD_06::Ile wynosi P konkretnego AAB przy trzech pozycjach i p 1/4? {
+=3/64#Iloczyn dwóch wag A i jednej B.
+~9/64#To wszystkie ciągi z dwoma A.
+~1/8#Równe wagi nie obowiązują.
+}
+
+::ENDO_FORM_5_06_ROZKLAD_07::Ile wynosi P dokładnie dwóch A w pracowni 2? {
+=9/64#Trzy ciągi po 3/64.
+~3/64#To pojedynczy ciąg.
+~27/64#To waga zera lub jednego A.
+}
+
+::ENDO_FORM_5_06_ROZKLAD_08::Jaka wariancja liczby dla n 16 i p 1/2? {
+=4#Szesnaście razy jedna czwarta.
+~1/64#To wariancja udziału.
+~8#Osiem to oczekiwanie.
+}
+
+::ENDO_FORM_5_06_ROZKLAD_09::Jak zmienia się wariancja udziału przy zwiększeniu n w tym modelu? {
+=Maleje#Wynosi jedna czwarta podzielona przez n.
+~Rośnie#Rosnąć może wariancja liczby.
+~Nie zmienia się#Zmienia się mianownik.
+}
+
+::ENDO_FORM_5_06_ROZKLAD_10::Ile wynosi wariancja modelu W z pracowni 4? {
+=4#Skrajne wartości X oddalone od dwóch o dwa.
+~1#To model niezależny.
+~0#To model R.
+}
+
+::ENDO_FORM_5_06_ROZKLAD_11::Czy prawdopodobieństwo A w każdej pozycji równe 1/2 dowodzi niezależności? {
+=Nie#W i R mają te same marginesy, lecz zależność.
+~Tak zawsze#Nie znamy wspólnych wag.
+~Tak przy czterech pozycjach#Liczba pozycji nie dowodzi niezależności.
+}
+
+::ENDO_FORM_5_06_ROZKLAD_12::Czy zgodność średniej pięciu fikcyjnych wyników z oczekiwaniem dowodzi reguły? {
+=Nie#Różne modele mogą dać ten sam zapis.
+~Tak zawsze#Jedna średnia nie ustala rozkładu.
+~Tak przy średniej dwa#Dwa jest średnią, nie dowodem reguły.
+}
