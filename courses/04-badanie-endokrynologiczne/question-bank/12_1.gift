@@ -1,0 +1,71 @@
+::ENDO_12_01_01_odstep::Karta zostaje udostępniona w etapie 5 a punkt oceny to 2. Jaki odstęp ma karta? {
+=3#Odejmujemy punkt oceny od indeksu.
+~7#Nie sumujemy indeksów.
+~5#Indeks udostępnienia nie jest odstępem.
+}
+
+::ENDO_12_01_02_zgodnosc::Które współczynniki E i H przy d1 są równe? {
+=4/5 w obu#Tak zdefiniowano obie funkcje.
+~16/25 w obu#To współczynnik E dla d2.
+~1/2 w obu#To współczynnik H dla d4.
+}
+
+::ENDO_12_01_03_roznica::Przy odstępie 2 reguły E i H mają współczynniki {
+=16/25 oraz 2/3#Zgodność w d1 nie oznacza zgodności w d2.
+~oba 4/5#Dotyczy d1.
+~oba 2/3#E ma inną wartość.
+}
+
+::ENDO_12_01_04_iloraz::Przy stałych nadrukach i różnicy indeksów g iloraz E {
+=nie zależy od wspólnego odstępu#Czynnik zależny od d skraca się.
+~zawsze rośnie po przesunięciu t#Obie wartości mogą się zmienić lecz iloraz zachowuje wartość.
+~zawsze wynosi jeden#Zależy od nadruków i g.
+}
+
+::ENDO_12_01_05_w0::W przykładzie W reguła H przy t0 daje {
+=Q większą od P#48/7 jest większe od 20/3.
+~P większą od Q#Iloczyny krzyżowe wskazują przeciwnie.
+~remis#Ułamki nie są równe.
+}
+
+::ENDO_12_01_06_w2::W przykładzie W reguła H przy t2 daje {
+=P większą od Q#10 jest większe od 9,6.
+~Q większą od P#Porządek przy t0 był inny.
+~remis#Nie są równe.
+}
+
+::ENDO_12_01_07_b6::W stacji B dla H przy d6 zachodzi {
+=remis#Obie wartości wynoszą 4.
+~D ma większą wartość#Dopiero d większe od 6.
+~C ma większą wartość#Dopiero d mniejsze od 6.
+}
+
+::ENDO_12_01_08_przesuniecie::Co zachowa jednoczesne dodanie dwóch jednostek do T U oraz t? {
+=Oba odstępy#Różnice się nie zmieniają.
+~Tylko odstęp późniejszej karty#Obie różnice są zachowane.
+~Zmieni oba współczynniki#Przy stałej funkcji zależą wyłącznie od odstępu.
+}
+
+::ENDO_12_01_09_zmiana::C1 i C3 różnią się inną funkcją przy tych samych kartach i t. Co zmieniono? {
+=jawną regułę#Nie zmieniono dat ani nadruku.
+~punkt oceny#Punkt t jest taki sam.
+~liczbę punktów Q#Nadruk jest taki sam.
+}
+
+::ENDO_12_01_10_d1::D1 jest zgodne z E i H. Czy rozpoznano jedyną funkcję? {
+=nie#Obie podane pasują.
+~tak E#H daje ten sam porządek.
+~tak H#E daje ten sam porządek.
+}
+
+::ENDO_12_01_11_d2::D2 przy t0 wskazuje G większą od F. Która z podanych funkcji pasuje? {
+=H#37/3 jest większe od 12.
+~E#11,84 jest mniejsze od 12.
+~obie#E daje przeciwną relację.
+}
+
+::ENDO_12_01_12_format::W D3 G zaokrąglono do liczby całkowitej 12. Czy rozróżnia E od H? {
+=nie#11,84 oraz 37/3 zaokrąglają się do 12.
+~tak E#H także zaokrągla się do 12.
+~tak H#E także zaokrągla się do 12.
+}

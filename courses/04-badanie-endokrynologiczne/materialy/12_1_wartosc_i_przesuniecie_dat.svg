@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="510" viewBox="0 0 920 510" role="img" aria-labelledby="title desc">
+<title id="title">Dwie reguły i wspólny punkt oceny</title>
+<desc id="desc">P ma 10 punktów w etapie 2, Q ma 12 w etapie 3. E przy t0 daje P 6,4 i Q 6,144, t2 P 10 i Q 9,6. H przy t0 daje P 20/3 i Q 48/7, t2 P 10 i Q 9,6. E utrzymuje P przed Q; H zmienia Q przed P na P przed Q.</desc>
+<rect width="920" height="510" fill="#f3f5f9"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="30" y="40" font-weight="bold" font-size="25">P = 10 w T2, Q = 12 w T3</text>
+<rect x="30" y="65" width="420" height="165" rx="14" fill="#dbeafe" stroke="#315f8a"/>
+<text x="48" y="97" font-size="22" font-weight="bold">E, t0</text>
+<text x="48" y="132" font-size="16">P: 6,4</text>
+<rect x="135" y="117" width="192" height="20" fill="#315f8a"/>
+<text x="48" y="165" font-size="16">Q: 6,144</text>
+<rect x="135" y="150" width="184.32" height="20" fill="#93681d"/>
+<text x="48" y="203" font-size="19">P &gt; Q</text>
+<rect x="470" y="65" width="420" height="165" rx="14" fill="#dbeafe" stroke="#315f8a"/>
+<text x="488" y="97" font-size="22" font-weight="bold">E, t2</text>
+<text x="488" y="132" font-size="16">P: 10</text>
+<rect x="575" y="117" width="300" height="20" fill="#315f8a"/>
+<text x="488" y="165" font-size="16">Q: 9,6</text>
+<rect x="575" y="150" width="288" height="20" fill="#93681d"/>
+<text x="488" y="203" font-size="19">P &gt; Q</text>
+<rect x="30" y="250" width="420" height="165" rx="14" fill="#dcfce7" stroke="#376c4d"/>
+<text x="48" y="283" font-size="22" font-weight="bold">H, t0</text>
+<text x="48" y="319" font-size="16">P: 20/3</text>
+<rect x="135" y="304" width="200" height="20" fill="#315f8a"/>
+<text x="48" y="352" font-size="16">Q: 48/7</text>
+<rect x="135" y="337" width="205.71" height="20" fill="#93681d"/>
+<text x="48" y="390" font-size="19">Q &gt; P</text>
+<rect x="470" y="250" width="420" height="165" rx="14" fill="#dcfce7" stroke="#376c4d"/>
+<text x="488" y="283" font-size="22" font-weight="bold">H, t2</text>
+<text x="488" y="319" font-size="16">P: 10</text>
+<rect x="575" y="304" width="300" height="20" fill="#315f8a"/>
+<text x="488" y="352" font-size="16">Q: 9,6</text>
+<rect x="575" y="337" width="288" height="20" fill="#93681d"/>
+<text x="488" y="390" font-size="19">P &gt; Q</text>
+<text x="30" y="466" font-size="16">Wspólna skala graficzna; punkty umowne, nie pieniądze, wyniki lub realne zachowanie.</text>
+</g>
+</svg>
