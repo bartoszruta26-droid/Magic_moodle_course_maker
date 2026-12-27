@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" role="img" aria-labelledby="t d">
+<title id="t">Cztery zdarzenia komunikacji zdalnej</title>
+<desc id="d">D to kartka w skrzynce, O potwierdzony odczyt konkretnej kartki, R powiązana odpowiedź, Z odtworzenie ustalonego znaczenia. Brak danych nie zamyka pytania.</desc>
+<rect width="880" height="450" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Rozmowa: cztery odrębne zdarzenia</text>
+<rect x="35" y="75" width="390" height="128" rx="12" fill="#dbeafe"/>
+<text x="55" y="111" font-size="24" font-weight="bold">D · Dostarczono Q1</text>
+<text x="55" y="146" font-size="20">Kartka w skrzynce</text>
+<text x="55" y="177" font-size="18">Nie dowodzi odczytu</text>
+<rect x="455" y="75" width="390" height="128" rx="12" fill="#fef3c7"/>
+<text x="475" y="111" font-size="24" font-weight="bold">O · Odczytano Q1</text>
+<text x="475" y="146" font-size="20">Odbiorca potwierdził</text>
+<text x="475" y="177" font-size="18">Nie dowodzi odpowiedzi</text>
+<rect x="35" y="221" width="390" height="128" rx="12" fill="#dcfce7"/>
+<text x="55" y="257" font-size="24" font-weight="bold">R · Odpowiedź do Q2</text>
+<text x="55" y="292" font-size="20">Wyraźne odniesienie</text>
+<text x="55" y="323" font-size="18">Nie zamyka Q1</text>
+<rect x="455" y="221" width="390" height="128" rx="12" fill="#ede9fe"/>
+<text x="475" y="257" font-size="24" font-weight="bold">Z · Odtworzono Q2</text>
+<text x="475" y="292" font-size="20">Opis B osobno</text>
+<text x="475" y="323" font-size="18">Nie rozstrzyga folderu A</text>
+<text x="35" y="392" font-size="22" font-weight="bold">? Q1 pozostaje otwarte</text>
+<text x="35" y="423" font-size="18">Fikcyjne kartki · nie instrukcja kliniczna ani systemowa</text>
+</g>
+</svg>

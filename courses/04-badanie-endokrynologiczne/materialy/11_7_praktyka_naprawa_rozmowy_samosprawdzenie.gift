@@ -1,0 +1,71 @@
+::ENDO_FORM_11_07_01_D::Co stwierdza D dla Q3? {
+=Dostarczenie#D opisuje skrzynkę
+~Odczyt przez U#O wymaga osobnego zdarzenia
+~Poprawność odpowiedzi#Nie dotyczy treści
+}
+
+::ENDO_FORM_11_07_02_kolejnosc::R4 dotarła przed R3. Do czego należy R3? {
+=Q3#Związek określa odniesienie
+~Q4#Kolejność dostarczenia nie zmienia pytania
+~Do obu#Brak takiego powiązania
+}
+
+::ENDO_FORM_11_07_03_R::Co wynika z odpowiedzi R3 o półce 3? {
+=U podał półkę 3#Nie mamy niezależnej weryfikacji
+~Półka 3 została zweryfikowana#Nie ma takiej karty
+~Q3 dotyczy planszy Y#Q3 dotyczy atlasu X
+}
+
+::ENDO_FORM_11_07_04_przerwa::Co dowodzi B4? {
+=Wznowienia połączenia#Nie dostarcza brakującej treści
+~Ustalenia niebieskich plansz#B6 dostarcza odpowiedź
+~Odczytu B6#B6 powstaje później
+}
+
+::ENDO_FORM_11_07_05_naprawa::Która karta uzupełnia brak o niebieskich planszach? {
+=B6#Zawiera doprecyzowanie
+~B4#To status techniczny
+~B1#Opisuje czerwone
+}
+
+::ENDO_FORM_11_07_06_zakres::Co pozostaje nieustalone po B7? {
+=Sposób mocowania#Nie był przedmiotem ustalenia
+~Miejsce czerwonych#B7 je podaje
+~Miejsce niebieskich#B7 je podaje
+}
+
+::ENDO_FORM_11_07_07_wersja::Do której wersji odnosi się C3? {
+=v1#C3 wskazuje właśnie tę wersję
+~v2#Zmiana treści wymaga osobnego odniesienia
+~Obu#Nie ma takiej informacji
+}
+
+::ENDO_FORM_11_07_08_historia::Jak zachować C3 po C5? {
+=Jako odpowiedź historyczną do v1#Zachowuje prawidłowy zakres
+~Jako zgodę na v2#Nie wynika z karty
+~Usunąć całkowicie#Tracimy informację o poprzednim stanie
+}
+
+::ENDO_FORM_11_07_09_napis::Które przedstawienie w D1–D3 zawiera G? {
+=D3#Automatyczny napis różni się od obu pozostałych
+~D1#Podaje C
+~D2#Podaje C
+}
+
+::ENDO_FORM_11_07_10_osoba::Kto potwierdził rozumienie D6? {
+=V#D7 identyfikuje V
+~U#Brak reakcji U
+~Oboje#Nie ma potwierdzenia od U
+}
+
+::ENDO_FORM_11_07_11_N::Co oznacza potwierdzenie C dla M w odniesieniu do N? {
+=Nie rozstrzyga N#Zakres jest ograniczony do M
+~N również w C#Nie ma takiego zdania
+~N nie istnieje#Brak informacji nie dowodzi braku obiektu
+}
+
+::ENDO_FORM_11_07_12_notatka::Które podsumowanie zachowuje zakres? {
+=V potwierdził D6, U jeszcze nie#Wyraźnie rozdziela osoby
+~Wszyscy wiedzą#Rozszerza wniosek bez podstawy
+~Nikt nie wie#Pomija potwierdzenie V
+}
