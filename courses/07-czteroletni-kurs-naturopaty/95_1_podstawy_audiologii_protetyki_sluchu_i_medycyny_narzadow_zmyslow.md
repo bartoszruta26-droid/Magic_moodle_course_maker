@@ -81,6 +81,31 @@ Uczestnik odróżnia trzy rodzaje zapisów: proponowane dostosowanie, potwierdzo
 
 Do dalszej nauki: [WHO, Hearing loss in adults: when to suspect and what to do](https://cdn.who.int/media/docs/default-source/ncds/sdr/deafness-and-hearing-loss/0123-hearing-loss-adults-flyer.pdf) [7] (EN; ulotka o wsparciu komunikacji, CC BY-NC-SA 3.0 IGO, ograniczenie do zastosowań niekomercyjnych; wyłącznie odsyłacz, nie reprodukcja). Przed publikacją lub wykorzystaniem grafiki należy z osobna sprawdzić warunki licencji w odniesieniu do zastosowania; nie jest to swobodna licencja komercyjna.
 
+## 7.2. Pracownia V — audyt matematyczny fikcyjnego raportu audiometrycznego
+
+Próg zapisuje się wraz z częstotliwością, stroną, rodzajem pomiaru, jednostką i informacją o jego jakości. Skrót PTA (pure-tone average) oznacza średnią arytmetyczną wybranych progów; w różnych zastosowaniach zestaw częstotliwości może być inny. [WHO Ear and hearing survey handbook](https://iris.who.int/bitstream/handle/10665/331630/9789240000506-eng.pdf#page=44) [8] opisuje średnią 0,5, 1, 2 i 4 kHz dla lepszego ucha w kontekście badań populacyjnych. Nie wolno przenosić automatycznie sposobu podsumowania populacji na decyzję o indywidualnym rozpoznaniu albo doborze sprzętu. Średnia nie zastępuje wartości na poszczególnych częstotliwościach. Z kolei [ASHA Audiometric Symbols](https://www.asha.org/policy/GL1990-00006/) [9] rozróżnia oznaczenia przewodnictwa powietrznego i kostnego; zakres danych oraz legenda konkretnego raportu pozostają ważne dla odczytu. Nie uczymy wykonywania pomiarów audiometrycznych ani ustawiania urządzeń.
+
+### Stacja C. Obliczenie podsumowania bez wprowadzania danych domyślnych
+
+Wszystkie liczby w poniższej tabeli są syntetyczne. Dotyczą czterech znaczników w tej samej jednostce, dB HL. Obliczamy średnią wyłącznie wtedy, gdy cztery wartości są dostępne i wiadomo, jakiego zestawu dotyczą. Wynik brakujący nie może być zastąpiony zerem. Nie obliczamy średniej z oznaczenia „brak odpowiedzi” tak, jakby oznaczało ono zmierzony próg.
+
+| Karta | Cztery pola przy 0,5 / 1 / 2 / 4 kHz | Obliczenie lub decyzja |
+|---|---|---|
+| AR1 | 10 / 20 / 30 / 40 | 100 ÷ 4 = 25 dB HL. |
+| AR2 | 25 / 25 / 25 / 25 | 100 ÷ 4 = 25 dB HL; inny rozkład mimo tej samej średniej. |
+| AR3 | 10 / 20 / 30 / brak danych | Średniej czterech wartości nie ustalono. Średnia trzech zapisów 60 ÷ 3 = 20 nie jest tym samym wskaźnikiem. |
+| AR4 | 20 / 25 / 35 / 40 | 120 ÷ 4 = 30 dB HL. |
+| AR5 | 40 / 35 / 25 / 20 | 120 ÷ 4 = 30 dB HL. Średnia równa AR4 nie oznacza identycznego kształtu rozkładu. |
+| AR6 | 20 / 30 / nie ustalono progu / 50 | Nie podstawiamy umownej wartości za pole bez ustalonego progu. |
+
+Porównanie AR1 z AR2 daje różnicę średnich równą zero, ale przy 0,5 kHz liczby różnią się o 15, a przy 4 kHz również o 15. To porównanie matematyczne dwóch kart, nie wniosek kliniczny. W AR4 i AR5 pierwsze i ostatnie pole różnią się o 20, choć średnie są równe. Uczestnik powinien zachować liczby źródłowe, a nie tylko średnią. Przy rzeczywistym raporcie interpretacja należy do właściwego specjalisty.
+
+### Stacja D. Odczyt metadanych i przekazanie ograniczenia
+
+Na modelowym wydruku zaznacz osobno: datę, ucho lewe/prawe, legendę symboli i jednostkę. Jeśli brak oznaczenia strony, nazwy metody lub opisu jakości, nie uzupełniaj ich na podstawie tradycyjnego koloru wykresu. Użyj tabeli tekstowej, gdy ilustracja jest niedostępna. Dwa zespoły porównują odpowiedzi, wskazując, które z pól można odczytać z karty. Nikt nie bada słuchu uczestników, nie przygotowuje sygnałów testowych, nie ustawia sprzętu ani nie stosuje indywidualnych progów kwalifikacyjnych. Jeśli karta zawiera informację o nagłym pogorszeniu słuchu, nie należy opóźniać właściwej oceny, by obliczyć średnią.
+
+Wzór: „Raport modelowy, cztery wartości podane dla prawego ucha, 0,5–4 kHz, dB HL. Nie podano metody ani wyniku drugiego ucha. Podsumowanie arytmetyczne jest możliwe, rozpoznanie nie wynika z karty”. Drugi zespół sprawdza, czy odróżniono brak danych od wyniku prawidłowego i czy dokumentacja odpowiada określonej metodzie. Punktacja po 1 pkt za rachunek lub poprawną odmowę obliczenia oraz po 1 pkt za ograniczenie, maks. 12. To sprawdzian analizy dokumentacji, nie ocena sprawności klinicznej.
+
 ## 8. Źródła
 
 1. NICE. Hearing loss in adults: assessment and management. NG98. [Recommendations](https://www.nice.org.uk/guidance/ng98/chapter/recommendations).
@@ -91,5 +116,8 @@ Do dalszej nauki: [WHO, Hearing loss in adults: when to suspect and what to do](
 
 6. WHO. [Deafness and hearing loss: how to be deaf or hard-of-hearing friendly](https://www.who.int/news-room/questions-and-answers/item/how-to-be-hearing-loss-friendly), EN.
 7. WHO. [Hearing loss in adults: when to suspect and what to do](https://cdn.who.int/media/docs/default-source/ncds/sdr/deafness-and-hearing-loss/0123-hearing-loss-adults-flyer.pdf), 2023, WHO/UCN/NCD/SDR 23.7, EN; CC BY-NC-SA 3.0 IGO, link do oryginału. Odczytano 27.12.2026 również NG98 [1].
+
+8. WHO. [Ear and hearing survey handbook](https://iris.who.int/bitstream/handle/10665/331630/9789240000506-eng.pdf#page=44), EN, podręcznik badań populacyjnych.
+9. ASHA. [Audiometric Symbols](https://www.asha.org/policy/GL1990-00006/), EN, odsyłacz do zasad oznaczeń, bez kopiowania grafik. Obydwa odsyłacze sprawdzone 27.12.2026.
 
 Recenzja audiologiczna i próbny import Moodle pozostają otwarte.
