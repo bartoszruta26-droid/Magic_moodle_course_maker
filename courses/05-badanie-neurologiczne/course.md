@@ -260,6 +260,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Asymetria i zanik mięśni
 
 ### 3.10. Nerw XII – podjęzykowy
+
+[H5P – cztery pola opisu komunikacji](h5p/03_10_cztery_pola_opisu_komunikacji.h5p)
 - Ułożenie języka w jamie ustnej
 - Wysuwanie języka
 - Ruchy boczne języka

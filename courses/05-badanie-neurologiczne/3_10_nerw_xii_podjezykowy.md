@@ -1161,3 +1161,27 @@ Uczestnik zalicza część praktyczną, jeżeli:
 7. Ocena języka nie jest samodzielnym testem bezpieczeństwa połykania.
 8. Dokumentacja musi wskazywać stronę, kierunek odchylenia, trofikę, siłę, artykulację, objawy towarzyszące i ograniczenia badania.
 
+
+
+## 29. Warsztat — zrozumiałość mowy a możliwość przekazania informacji
+
+[NIDCD](https://www.nidcd.nih.gov/glossary/dysarthria) [21] opisuje dysartrię jako grupę zaburzeń mowy związanych z funkcją mięśni mechanizmu mowy i ich koordynacją. [ASHA: Dysarthria in Adults](https://www.asha.org/practice-portal/clinical-topics/dysarthria-in-adults) [22] zwraca uwagę na współwystępowanie innych zaburzeń oraz potrzebę dostosowania komunikacji. Nie można z trudności artykulacyjnych rozstrzygać, że osoba nie rozumie treści, nie ma zdolności decydowania lub ma określoną lokalizację uszkodzenia. Zrozumienie treści, produkcja mowy i bezpieczeństwo połykania to odrębne przedmioty oceny przez właściwy personel. 
+
+### Stacja dokumentacji bez wykonywania prób
+
+W modelu A osoba komunikuje wybór za pomocą karty, gdy rozmówca nie rozumie wypowiedzi słownej. W modelu B osoba opisuje zmianę mowy jako nową i nagłą. W modelu C przyczyna trudności jest nieustalona, a nie odnotowano wyniku profesjonalnej oceny połykania. W żadnym modelu nie wykonujemy sprawdzenia ruchu języka, prób z jedzeniem lub piciem ani sprawdzania możliwości bezpiecznego połykania. Przy rzeczywistym nagłym wystąpieniu zaburzeń mowy, podejrzeniu udaru lub innym bezpośrednim zagrożeniu zdrowia należy natychmiast wezwać odpowiednią pomoc 112/999 [23].
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| XII-A | Trudność artykulacyjną uznano za brak rozumienia. | Odróżnić sposób przekazania od rozumienia treści. |
+| XII-B | Odbiorca nie pozwala dokończyć wypowiedzi. | Zapewnić czas i dostępny kanał, nie dopowiadać bez weryfikacji. |
+| XII-C | Odczytano kartę wyboru jako rozpoznanie kliniczne. | Zachować informację o formie komunikacji, nie diagnozować. |
+| XII-D | Zrozumiałą wypowiedź uznano za dowód bezpiecznego połykania. | Są to odrębne funkcje; nie przeprowadzać prób. |
+| XII-E | Mowa zmieniła się nagle. | W realnym przypadku niezwłoczna profesjonalna pomoc. |
+| XII-F | Nie ustalono, czy osoba chce obecności bliskiej osoby. | Szanować wolę i prywatność. |
+
+**[H5P — cztery pola opisu komunikacji](h5p/03_10_cztery_pola_opisu_komunikacji.h5p)**: autorski model informacyjny, klikana infografika, cztery wybierane etapy pojęciowe, trzy decyzje i GIF 4 klatki/3,2 s bez zapętlenia. Alternatywa tekstowa: sześć kart. Pakiet content-only; pilotaż importu, dostępności i odtwarzania pozostaje otwarty. Nie wykonano badania neurologicznego ani realnej próby połykania.
+
+21. NIDCD. [Dysarthria](https://www.nidcd.nih.gov/glossary/dysarthria), EN.
+22. ASHA. [Dysarthria in Adults](https://www.asha.org/practice-portal/clinical-topics/dysarthria-in-adults), EN.
+23. [Pacjent.gov.pl – Udar? Reaguj szybko](https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko), PL. Odsyłacze odczytano 27.12.2026; bez powielania materiałów zewnętrznych. Recenzja kliniczna otwarta.
