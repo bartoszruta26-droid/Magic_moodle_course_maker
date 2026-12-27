@@ -82,6 +82,38 @@ W fikcyjnej grupie uczestnik nie oddaje w terminie pracy plastycznej. Jeden mode
 [5]: https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=84
 [6]: https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=U4S%2BWnIP9Qcpbg%2BBJWa6lI%2FnGkOPNJnxrtOdOLdhGOOzh8J4%2FTtBg4reaHEc3P1z9dtWMNvC7YtLe7EN34Mcyw%3D%3D
 
+## 7. Pracownia E. Godność, prywatność i sposób oceniania
+
+[Dignitas infinita, nr 7–8][7] rozróżnia godność ontologiczną człowieka od innych sposobów używania pojęcia godności. W perspektywie katolickiej wartość osoby nie znika wskutek błędnego działania, niepowodzenia czy jej warunków życia. W wychowaniu pozwala to odróżniać wymaganie moralne od przypisywania człowiekowi niższej wartości. Wymaga również refleksji nad sposobem, w jaki dorosły ocenia własne działania. [Konwencja o prawach dziecka, art. 16][3] odnosi się do ochrony prywatności, życia rodzinnego i reputacji dziecka. Nie jest to źródło doktryny katolickiej, ale zasada prawna istotna dla praktyki wychowawczej. Ochrony prywatności nie wolno utożsamiać z zachowaniem tajemnicy o krzywdzie wbrew obowiązkom ochronnym. W razie potrzeb bezpieczeństwa stosujemy właściwe procedury, nie zmuszamy dziecka do publicznego powtarzania relacji.
+
+### Stacja E1. Dwie wersje informacji zwrotnej
+
+Na fikcyjnej karcie zapisano, że odpowiedź na pytanie o przypowieść była niepełna. Wersja A komentarza obraża wartość osoby; wersja B wskazuje, której części odpowiedzi zabrakło, i proponuje ponowną lekturę. Kursant rozdziela treść zadania od życia wewnętrznego uczestnika. Wzorcowy komentarz: „W odpowiedzi brakuje wyjaśnienia związku między dwiema postaciami. Możemy wrócić do tekstu i omówić go jeszcze raz”. Nie stawiamy ocen dotyczących osobistej relacji dziecka z Bogiem.
+
+| Przedmiot oceny dydaktycznej | Odpowiednia granica |
+|---|---|
+| Znajomość pojęcia | Oceniać zgodność z omawianym źródłem. |
+| Uzasadnienie odpowiedzi | Oceniać argument, nie wartość osoby. |
+| Trudność w realizacji zadania | Ustalić potrzebę wsparcia bez upokorzenia. |
+| Prywatna historia uczestnika | Nie wymuszać ujawniania w ramach oceny. |
+
+### Stacja E2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| GD13 | Na tablicy publikuje się prywatne problemy dziecka jako przykład dydaktyczny. | Zastąpić je fikcyjnym przykładem, chronić prywatność. |
+| GD14 | Brak odpowiedzi utożsamiono z brakiem godności. | Rozdzielić wartość osoby od wyniku zadania. |
+| GD15 | Ocena dotyczy domniemanej szczerości wiary zamiast znajomości treści. | Ograniczyć ocenę do osiągnięcia dydaktycznego. |
+| GD16 | Dziecko obawia się, że jego pytanie zostanie opublikowane z nazwiskiem. | Zapewnić możliwość bezpiecznego pytania i ochronę danych. |
+| GD17 | Dorosły proponuje ukrycie informacji o krzywdzie w imię prywatności. | Nie utożsamiać poufności z zaniechaniem ochrony; stosować właściwe procedury. |
+| GD18 | Uczestnik proponuje fikcyjny scenariusz zamiast własnej historii. | Przyjąć równoważne zadanie z tym samym celem poznawczym. |
+
+### Stacja E3. Samoocena prowadzącego
+
+Zapisz dwie mocne strony przedstawionej pracy i jedną konkretną rzecz do wyjaśnienia. Przeczytaj komentarz i sprawdź, czy można na jego podstawie wykonać kolejny krok bez poczucia upokorzenia. Po dwa punkty za każdą kartę, cztery za rzeczową informację zwrotną. Nie wykorzystujemy rzeczywistych dokumentów dzieci ani ich prywatnych historii. H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
+
+[7]: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego. [Godność osoby ludzkiej, nr 1700](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one.html), EN.
@@ -91,5 +123,8 @@ W fikcyjnej grupie uczestnik nie oddaje w terminie pracy plastycznej. Jeden mode
 
 5. Franciszek. [Amoris laetitia, nr 268–271](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=84), PL.
 6. Komitet Praw Dziecka ONZ. [General Comment No. 12, The right of the child to be heard](https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=U4S%2BWnIP9Qcpbg%2BBJWa6lI%2FnGkOPNJnxrtOdOLdhGOOzh8J4%2FTtBg4reaHEc3P1z9dtWMNvC7YtLe7EN34Mcyw%3D%3D), 2009, EN.
+
+7. Dykasteria Nauki Wiary. [Dignitas infinita o godności człowieka][7], nr 7–8, 2.04.2024, PL.
+[3]: https://www.ohchr.org/sites/default/files/crc.pdf
 
 Odczytano 27.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.
