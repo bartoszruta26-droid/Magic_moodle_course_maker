@@ -63,7 +63,7 @@ Student przekłada fikcyjną deklarację na czytelne zdanie o możliwości uzysk
 
 ## 6. Zaliczenie
 
-Po dwa punkty za poprawność źródła, odróżnienie wychowania od przymusu, respektowanie głosu dziecka, bezpieczeństwo oraz ochronę prywatności. Błędem krytycznym jest proponowanie przemocy, wymuszanie deklaracji wiary, obwinianie dziecka za spór dorosłych albo opóźnianie ochrony. Ocenia się pracę z materiałem, nie przekonania jednostki. Temat pozostaje w rozbudowie do minimum 2500 słów.
+Po dwa punkty za poprawność źródła, odróżnienie wychowania od przymusu, respektowanie głosu dziecka, bezpieczeństwo oraz ochronę prywatności. Błędem krytycznym jest proponowanie przemocy, wymuszanie deklaracji wiary, obwinianie dziecka za spór dorosłych albo opóźnianie ochrony. Ocenia się pracę z materiałem, nie przekonania jednostki. Temat osiągnął minimum objętości; kolejne przeglądy dotyczą jakości i recenzji.
 
 ## 7. Pracownia D — świadectwo, dostosowanie i rozwijająca się samodzielność
 
@@ -114,6 +114,32 @@ Autorzy pracują na trzech fikcyjnych fragmentach regulaminu, których nie używ
 
 W przypadku hipotetycznej lekcji dwie prace uzyskały wyniki: A = 2+2+1+2 = 7/8 (87,5%), B = 2+1+2+2 = 7/8 (87,5%). Identyczny wynik ogólny nie oznacza identycznych potrzeb dydaktycznych: A wymaga wsparcia interpretacji przykładu, B doprecyzowania zakresu źródła. Nie diagnozujemy uczniów ani ich sumienia na podstawie wyniku. Wskaż jedną przydatną uwagę dla każdej pracy. Przy rzeczywistym zagrożeniu wynik rubryki nie jest warunkiem uzyskania pomocy.
 
+## 11. Pracownia H — standard ochrony jako zrozumiała informacja dla dziecka
+
+W [tekście jednolitym ustawy dotyczącej ochrony małoletnich, Dz.U. 2026 poz. 110, art. 22b–22c](https://eli.gov.pl/api/acts/DU/2026/110/text/T/D20260110L.pdf#page=10) [11] określono podmioty zobowiązane do wprowadzenia standardów oraz zakres zagadnień, które mają zostać uregulowane. Dalsza część [art. 22c](https://eli.gov.pl/api/acts/DU/2026/110/text.pdf#page=11) [12] uwzględnia m.in. potrzeby dzieci z niepełnosprawnościami i specjalnymi potrzebami edukacyjnymi, zrozumiałość standardów i okresową ocenę ich aktualności. Przed zastosowaniem przepisów w danym podmiocie należy sprawdzić aktualny stan prawa. Nie tworzymy w kursie zastępczych procedur dla realnej instytucji i nie udajemy jej audytu.
+
+Jako materiał pomocniczy odczytaj [wersję Konwencji o prawach dziecka dostosowaną do dzieci, przygotowaną przez UNICEF](https://www.unicef.org/child-rights-convention/convention-text-childrens-version) [13]. Porównaj ją z dokumentem źródłowym [3]. Ustal, w jaki sposób prostszy język może zachowywać znaczenie trudnego pojęcia. Nie uznawaj materiału informacyjnego za akt ustanawiający nowe normy. W szczególności nie rozstrzygaj w ramach ćwiczenia odpowiedzialności prawnej osoby lub obowiązków konkretnej placówki.
+
+Na pierwszej kartce przygotuj fikcyjną listę pytań, które mogłyby pomóc dziecku zrozumieć informację o dostępnej pomocy: gdzie znajduje się opis zasad, w jakiej formie można go przeczytać, kto w realnej instytucji odpowiada za stosowanie właściwych procedur i jak uzyskać pomoc. Nie wpisuj prywatnych kontaktów ani nie organizuj testowych połączeń z usługami wsparcia. Nie żądaj wskazania rzeczywistych osób z otoczenia dziecka. Każde pytanie oceń pod kątem jasności, a odpowiedzi oprzyj na oficjalnych informacjach właściwych dla konkretnej placówki, jeśli kiedyś materiał będzie recenzowany do użycia.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PR19 | Fikcyjna instrukcja ochrony używa wyłącznie języka specjalistycznego. | Zaprojektować równoważne zrozumiałe objaśnienie; zachować sens zasad. |
+| PR20 | Organizator uważa, że sama publikacja dokumentu potwierdza jego zrozumienie. | Oddzielić dostępność dokumentu od możliwości jego przeczytania i zrozumienia. |
+| PR21 | Dziecko ma samo ustalać, który dorosły jest prawnie odpowiedzialny za postępowanie. | Zapewnić jasne informacje o właściwym kanale pomocy; nie przerzucać na dziecko odpowiedzialności instytucji. |
+
+## 12. Pracownia I — informacja o sumieniu i pomoc bez warunków
+
+[KKK 1782](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html) [14] ujmuje możliwość podejmowania decyzji moralnych w związku z wolnością sumienia. W katechezie nie oznacza to, że każdy pogląd jest automatycznie zgodny z nauczaniem Kościoła, ale też nie uzasadnia wymuszania osobistych deklaracji. Odróżniamy wyjaśnianie nauczania, formację sumienia i nieuprawniony nacisk. Pomoc w sytuacji zagrożenia nie może być uzależniana od zaliczenia lekcji, wypowiedzi religijnej ani zgody na publiczny opis doświadczenia. W realnej sytuacji obowiązują właściwe procedury ochronne, a przy bezpośrednim zagrożeniu natychmiastowa pomoc.
+
+| Karta | Modelowy problem | Kierunek odpowiedzi |
+|---|---|---|
+| PR22 | Osoba mogąca potrzebować pomocy ma najpierw osiągnąć określony wynik w zadaniu religijnym. | Nie warunkować ochrony oceną dydaktyczną. |
+| PR23 | Potrzebę prostszego wyjaśnienia uznano za niechęć do wiary. | Oddzielić potrzebę komunikacyjną od niepotwierdzonego wniosku o przekonaniach. |
+| PR24 | Nową informację w standardzie ochrony wymieniono bez sprawdzenia aktualnej wersji źródła. | Zweryfikować dokument przez właściwą rolę i zapewnić jasny przekaz. |
+
+W modelu A z 10 fikcyjnych materiałów osiem ma alternatywną wersję językową, a sześć z tych ośmiu ma potwierdzony przegląd znaczenia. Udziały to 80%, 60% wszystkich materiałów i 75% wśród posiadających alternatywę. Liczby mówią o etapie pracy nad materiałem, nie o bezpieczeństwie dzieci ani ich wierze. Zaproponuj warunek przeglądu, który pozwala skorygować niejasną instrukcję bez żądania osobistego świadectwa. Zapisz przykład różnicy pomiędzy dostarczeniem informacji a faktem, że jest zrozumiała. Jeśli nie sprawdzono drugiego elementu, odnotuj to uczciwie. W tej pracowni nie odgrywamy przemocy, nie zbieramy informacji o rodzinie i nie oceniamy rzeczywistych zgłoszeń. Przy korekcie tekstu oznacz, czy zmieniono jedynie prostotę języka, czy również zakres treści. Nie przedstawiaj uproszczonego opracowania jako pełnego dokumentu prawnego. Zachowany animowany H5P służy powtórzeniu wcześniejszej mapy, a nowe karty przeznaczamy do pracy ze źródłami.
+
 ## Źródła
 
 1. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2, 5, EN.
@@ -130,4 +156,9 @@ W przypadku hipotetycznej lekcji dwie prace uzyskały wyniki: A = 2+2+1+2 = 7/8 
 9. KPK. [Cann. 208–329](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html), kan. 217, 219–220, EN.
 10. KPK. [Liber II](https://press.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberII_la.html), kan. 217, 219–220, LA.
 
-Dostęp 26.12.2026; nowe odsyłacze sprawdzone 27.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał do rozbudowy, recenzji i pilotażu Moodle.
+11. [Dz.U. 2026 poz. 110, tekst jednolity](https://eli.gov.pl/api/acts/DU/2026/110/text/T/D20260110L.pdf#page=10), art. 22b–22c, PL.
+12. [Dz.U. 2026 poz. 110, dalsza część art. 22c](https://eli.gov.pl/api/acts/DU/2026/110/text.pdf#page=11), PL.
+13. UNICEF. [Children’s version of the Convention on the Rights of the Child](https://www.unicef.org/child-rights-convention/convention-text-childrens-version), EN; materiał wyjaśniający.
+14. KKK. [The Judgment of Conscience](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html), 1782, EN. Nowe odsyłacze odczytano 27.12.2026.
+
+Dostęp 26.12.2026; nowe odsyłacze sprawdzone 27.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: cel objętości osiągnięty; materiał do recenzji i pilotażu Moodle.
