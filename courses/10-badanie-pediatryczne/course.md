@@ -6,7 +6,7 @@
    - 1.1.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 1.1.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.1.3. Przypadek kliniczny, dokumentacja i samoocena
-1.2. Odrębności anatomiczne i fizjologiczne dzieci
+1.2. [Odrębności anatomiczne i fizjologiczne dzieci](1_2_odrebnosci_anatomiczne_i_fizjologiczne_dzieci.md) – opracowanie praktyczne, [H5P](h5p/01_02_cztery_pola_kontekstu_wiekowego.h5p), do recenzji
    - 1.2.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 1.2.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.2.3. Przypadek kliniczny, dokumentacja i samoocena
