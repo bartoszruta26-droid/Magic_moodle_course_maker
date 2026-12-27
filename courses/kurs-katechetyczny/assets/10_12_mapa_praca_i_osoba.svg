@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" role="img" aria-labelledby="t d">
+<title id="t">O–N–G–P: praca służy osobie</title>
+<desc id="d">Cztery kroki: osoba, narzędzie, głos, poprawka. Oddzielny opis rezultatu oraz podmiotowości człowieka.</desc>
+<rect width="880" height="450" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Osoba jest podmiotem pracy</text>
+<rect x="35" y="75" width="390" height="128" rx="12" fill="#dbeafe"/>
+<text x="55" y="112" font-size="25" font-weight="bold">O · Osoba</text>
+<text x="55" y="151" font-size="20">Kto działa?</text>
+<text x="55" y="179" font-size="18">Godność nie zależy od produktu</text>
+<rect x="455" y="75" width="390" height="128" rx="12" fill="#fef3c7"/>
+<text x="475" y="112" font-size="25" font-weight="bold">N · Narzędzie</text>
+<text x="475" y="151" font-size="20">Co służy zadaniu?</text>
+<text x="475" y="179" font-size="18">Środek, nie ostateczny cel</text>
+<rect x="35" y="221" width="390" height="128" rx="12" fill="#dcfce7"/>
+<text x="55" y="258" font-size="25" font-weight="bold">G · Głos</text>
+<text x="55" y="297" font-size="20">Kto może uczestniczyć?</text>
+<text x="55" y="325" font-size="18">Pytanie, wybór i granice</text>
+<rect x="455" y="221" width="390" height="128" rx="12" fill="#ede9fe"/>
+<text x="475" y="258" font-size="25" font-weight="bold">P · Poprawka</text>
+<text x="475" y="297" font-size="20">Co można ulepszyć?</text>
+<text x="475" y="325" font-size="18">Osoba i odpowiedzialny efekt</text>
+<text x="35" y="403" font-size="19">Autorski model dydaktyczny · LE 5–7, 12 · nie procedura prawna</text>
+</g>
+</svg>
