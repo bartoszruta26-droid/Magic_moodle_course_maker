@@ -1,4 +1,4 @@
-// Wiara i Rozum — sekcja 01, 22 pytania wyboru z feedbackiem; UTF-8.
+// Wiara i Rozum — sekcja 01, 28 pytań wyboru z feedbackiem; UTF-8.
 // Pytania ćwiczebne po stronie i książce historyczne modele; nie egzamin końcowy.
 // Każde pytanie ma dokładnie jedną odpowiedź prawidłową. Dobór punktów i próg 65% zgodnie z planem kursu wymagają konfiguracji Moodle.
 // Źródła: Augustyn, De doctrina christiana II, 40 — https://www.newadvent.org/fathers/12022.htm
@@ -6,6 +6,8 @@
 // Fides et ratio — https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 // Benedykt XVI, audiencja 20.09.2006 — https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html
 // Dei Verbum 12 — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html
+// Fides et ratio 43, 75–77 (wersja DE) — https://www.vatican.va/content/john-paul-ii/de/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+// MoodleDocs GIFT 5.2 — https://docs.moodle.org/502/en/GIFT_format; sprawdzenie struktury bez importu, 27.12.2026.
 // KKK 156–159 — https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
 
 ::WR01-01 Chronologia bez skrótów::W prezentacji uczestnik umieszcza encyklikę Fides et ratio przed dziełem Summa contra Gentiles. Co należy zrobić? {
@@ -126,33 +128,80 @@
 ~Odrzucić każdą logikę#To nie wynika z sytuacji.
 ~Ocenić godność autora#Nie jest to kryterium argumentu.
 }
+
 ::WR01-18 Świadectwo artystyczne::Renesansowy fresk przedstawia filozofów starożytnych. Czego dowodzi sam obraz? {
-=Stanowi świadectwo późniejszej recepcji filozofii#Nie jest zapisem rzeczywistego spotkania postaci.
 ~Dowodzi autentycznego spotkania wszystkich postaci#Obraz nie stanowi takiego dowodu.
+=Stanowi świadectwo późniejszej recepcji filozofii#Nie jest zapisem rzeczywistego spotkania postaci.
 ~Podaje dosłowne słowa filozofów#Potrzebne jest źródło tekstowe.
 ~Rozstrzyga prawdziwość wszystkich przedstawionych stanowisk#Ilustracja nie rozstrzyga argumentów.
 }
+
 ::WR01-19 Zastosowanie źródła::Autor używa dokumentu z 1870 roku do omówienia współczesnych badań. Co należy oznaczyć? {
-=Odrębnie tekst historyczny i własne współczesne zastosowanie#Zapobiega anachronizmowi.
 ~Przypisać autorom historycznym znajomość nowych danych#To nieuzasadnione.
 ~Pominąć datę#Kontekst jest istotny.
+=Odrębnie tekst historyczny i własne współczesne zastosowanie#Zapobiega anachronizmowi.
 ~Zmienić cytat, aby pasował do nowych badań#Cytaty wymagają wierności.
 }
+
 ::WR01-20 Wniosek z obrazu świata::Badanie przedstawia zmianę mierzonej wielkości. Czy rozstrzyga samo cel istnienia świata? {
-=Nie, dodatkowa teza wymaga adekwatnego uzasadnienia#Badanie ma określony zakres.
 ~Tak, każda liczba rozstrzyga metafizykę#To przekroczenie zakresu danych.
 ~Nie ma potrzeby czytać raportu#Dane należy rzetelnie ocenić.
 ~Wynik nie może mieć znaczenia dla żadnego dialogu#Autonomia metod nie wyklucza dialogu.
+=Nie, dodatkowa teza wymaga adekwatnego uzasadnienia#Badanie ma określony zakres.
 }
+
 ::WR01-21 Wolność w dialogu::Prowadzący wymaga deklaracji wiary do oceny argumentu logicznego. Co jest właściwe? {
 =Ocenić rozumowanie niezależnie od osobistej deklaracji#Godność i wolność wyznania nie zależą od oceny zadania.
 ~Wymusić deklarację#Przymus nie stanowi oceny argumentu.
 ~Odmówić oceny rozumowania#Rozumowanie można ocenić.
 ~Uznać każdą tezę za równie uzasadnioną#Wolność dialogu nie wyklucza oceny argumentów.
 }
+
 ::WR01-22 Weryfikacja argumentu::Dwa teksty używają słowa prawda. Jaki krok jest uzasadniony? {
-=Sprawdzić znaczenie pojęcia w każdym tekście#Wspólny wyraz nie przesądza identyczności definicji.
 ~Z góry uznać identyczność definicji#Możliwe są odmienne znaczenia.
+=Sprawdzić znaczenie pojęcia w każdym tekście#Wspólny wyraz nie przesądza identyczności definicji.
 ~Uznać sprzeczność bez czytania#Nie ustalono treści tez.
 ~Ocenić przekonania autorów bez odczytu źródła#Nie zastępuje analizy tekstu.
+}
+
+::WR01-23 Autonomia filozofii::Grupa czyta Fides et ratio 75 i uważa, że autonomia filozofii oznacza niemożność jakiegokolwiek dialogu z teologią. Która korekta najlepiej odpowiada źródłu? {
+~Autonomia oznacza wyłącznie dowolność myślenia#Własna metoda wymaga rygoru, nie dowolności.
+~Filozofia może być uprawiana tylko jako komentarz do jednego dokumentu#Dokument uznaje rzeczywistą autonomię rozumu.
+=Autonomia własnej metody nie wyklucza spotkania filozofii z teologią#Tak. W numerze 75 mowa jest o samodzielności filozofowania, a w 77 o metodzie filozoficznej także w teologii.
+~Każdy argument filozoficzny jest twierdzeniem objawionym#Nie można utożsamić dwóch porządków poznania.
+}
+
+::WR01-24 Tekst i jego przekład::Porównano polską i niemiecką wersję Fides et ratio 75. W prywatnym streszczeniu zniknęło zastrzeżenie o ograniczeniach rozumu. Jak poprawić materiał? {
+~Zrezygnować z obu wersji i stworzyć nowy cytat#Nie należy tworzyć słów, których nie ma w źródle.
+~Przyjąć, że różnica stylu przekładu unieważnia dokument#Różnica językowa nie przesądza o sprzeczności.
+~Oceniać przekład według narodowości tłumacza#Liczą się treść, zakres i źródło.
+=Odczytać pełny ustęp i oznaczyć streszczenie jako własne, zachowując zastrzeżenia#Tak. Zestawienie języków ma pomagać w rzetelnej lekturze, nie zastępować kontekstu.
+}
+
+::WR01-25 Różne funkcje źródła::W prezentacji cytat z Fides et ratio 43 służy wykazaniu faktu o historii konkretnego średniowiecznego rękopisu. Co jest najważniejsze? {
+=Odróżnić ocenę znaczenia Tomasza w dokumencie od dowodu historycznego dotyczącego rękopisu#Tak. Do ustalenia daty i pochodzenia rękopisu potrzebne są właściwe dane historyczne.
+~Przyjąć, że każda wypowiedź teologiczna potwierdza dane archiwalne#To przekracza zakres wypowiedzi.
+~Odrzucić dokument bez ustalenia jego celu#Dokument może mieć znaczenie dla innego pytania.
+~Uznać rękopis za nieistniejący bez badań#Brak dowodu nie uzasadnia automatycznego zaprzeczenia.
+}
+
+::WR01-26 Krytyczna rekonstrukcja::Uczestnik używa Fides et ratio 77 jako dowodu, że teolog nie potrzebuje pojęć i argumentów filozoficznych. Który krok jest właściwy? {
+~Przyjąć interpretację, jeżeli uczestnik jest ceniony#Autorytet uczestnika nie zastępuje źródła.
+=Porównać jego twierdzenie z całym numerem 77, w tym rolą uformowanego rozumu#Tak. Treść dotyczy potrzeby odpowiedniego przygotowania pojęciowego i argumentacyjnego.
+~Zastąpić tekst osobistą deklaracją wiary#Deklaracja nie jest analizą tekstu.
+~Usunąć wniosek bez wyjaśnienia#Korekta powinna mieć podstawę i uzasadnienie.
+}
+
+::WR01-27 Zakres zgody::Dwaj uczestnicy zgadzają się co do autonomii metody, lecz różnią się w materialnej tezie filozoficznej. Co odnotować w protokole dyskusji? {
+~Zgodę we wszystkich kwestiach#Wspólny punkt nie oznacza identycznych wniosków.
+~Całkowite odrzucenie wspólnej metody#Różnica tez nie dowodzi odrzucenia metody.
+=Oddzielić wspólną zasadę metodologiczną od spornego twierdzenia i jego racji#Tak. Dzięki temu wiadomo, gdzie dokładnie przebiega różnica.
+~Ocenić godność rozmówców na podstawie ich poglądów#Godność nie zależy od trafności argumentu.
+}
+
+::WR01-28 Źródło i dalsze pytanie::Student widzi atrakcyjną grafikę streszczającą trzy stanowiska filozoficzne, ale brak autora i źródeł. Jak wykorzystać ją w pracy? {
+~Przedstawić jako dosłowne słowa autorów#Nie ustalono pochodzenia.
+~Skopiować grafikę bez sprawdzenia licencji#Publiczna dostępność nie dowodzi uprawnienia do kopiowania.
+~Ocenić jej prawdziwość wyłącznie według wyglądu#Estetyka nie zastępuje kontroli źródła.
+=Odszukać źródła i rozpoznać ją jako ewentualne objaśnienie, a nie samodzielny dowód#Tak. Zachowaj granicę twierdzenia i sprawdź warunki użycia.
 }
