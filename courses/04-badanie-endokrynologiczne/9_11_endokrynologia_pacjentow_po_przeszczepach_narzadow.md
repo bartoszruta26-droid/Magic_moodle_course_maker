@@ -111,6 +111,37 @@ W 20 umownych kartach 16 ma źródło informacji, 14 datę wersji, 12 oba pola. 
 [8]: https://www.who.int/docs/default-source/patient-safety/who-uhc-sds-2019-9-eng.pdf#page=14
 [9]: https://www.nice.org.uk/guidance/ng5/chapter/Recommendations
 
+## Pracownia E. Chronologia hiperglikemii i zakres klasyfikacji po przeszczepieniu
+
+[ADA 2027, rozdział 2][10] wskazuje, że formalne rozpoznanie PTDM najlepiej ustalać po osiągnięciu stabilnego schematu immunosupresji (zwykle około trzeciego miesiąca) i bez ostrego zakażenia. Podany czas nie jest wystarczającym samodzielnym kryterium: osoba może nadal pozostawać w innym stanie klinicznym niż oczekiwany w takim okresie. [Międzynarodowy konsensus PTDM 2024][2] podkreśla, że warto znać również stan gospodarki węglowodanowej przed przeszczepieniem. Sam fakt, że informacja o cukrzycy pojawiła się dopiero po zabiegu, nie rozstrzyga czasu początku zaburzenia; wcześniej mogło ono pozostawać nierozpoznane. Odróżniamy pierwszy udokumentowany wynik od początku procesu i od momentu formalnej oceny. Nie odraczamy oceny klinicznej ciężkiej hiperglikemii w oczekiwaniu na określony termin.
+
+### Stacja E1. Trzy okresy i nieporównywalne wyniki
+
+| Fikcyjna karta | Zakres | Brakująca informacja |
+|---|---|---|
+| A | Przed przeszczepieniem, pojedynczy wynik | Warunki i pełna historia oceny |
+| B | Wczesny okres po zabiegu, odnotowane zakażenie | Czy później stan się ustabilizował? |
+| C | Późniejsza kontrola | Czy potwierdzono kontekst, aktualny schemat i metodę? |
+
+Na podstawie kart uczestnik tworzy oś czasu bez przypisywania daty początku choroby. Wzorcowy zapis: „Dostarczono wyniki z różnych okresów; pierwszy potwierdzony zapis zaburzenia nie przesądza początku. Ocenę formalnej klasyfikacji musi przeprowadzić właściwy zespół”. Nie wykonujemy OGTT, nie ustalamy terminów badań i nie dobieramy leków.
+
+### Stacja E2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| TP7 | Nie ma dokumentów sprzed przeszczepienia. | Oznaczyć brak; nie wnioskować o prawidłowej wcześniejszej glikemii. |
+| TP8 | Pierwsza adnotacja o zaburzeniu pochodzi z pobytu po zabiegu. | Nie utożsamiać pierwszego zapisu z początkiem procesu. |
+| TP9 | W raporcie późniejszym występuje nadal ostra infekcja. | Zachować kontekst; nie uznawać upływu czasu za dowód stabilności. |
+| TP10 | Zapisano prawidłową glikemię na czczo, bez innych informacji. | Nie wykluczać wszystkich zaburzeń glikemii; właściwa ocena specjalistyczna. |
+| TP11 | Plan dalszej kontroli uznano za powód do samodzielnej zmiany immunosupresji. | Nie zmieniać leków; przekazać informację zespołowi transplantacyjnemu. |
+| TP12 | W modelu następuje ciężkie nagłe pogorszenie przed planową oceną. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc alarmową. |
+
+### Stacja E3. Podsumowanie metryki
+
+W 15 umownych kartach 11 ma datę przeszczepienia, 10 informację o kontekście wyniku, 8 oba pola. Oba: 8/15 = 53,3%; co najmniej jedno: 13/15 = 86,7%; dwa dokumenty nie zawierają żadnego. To audyt kart, nie częstość PTDM ani ocena skuteczności opieki. Po dwa punkty za każdą kartę, cztery za obliczenia oraz ograniczenie. Dotychczasowy H5P pozostaje powiązany z mapą przekazania lekowego; nowe karty stanowią jego rozszerzenie tekstowe.
+
+[10]: https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes
+
 ## 9. Źródła
 
 1. ADA. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027. https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes
@@ -123,5 +154,7 @@ W 20 umownych kartach 16 ma źródło informacji, 14 datę wersji, 12 oba pola. 
 
 8. WHO. [Medication Safety in Transitions of Care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9), 2019, sekcja 1.2, EN.
 9. NICE. [Medicines optimisation: NG5](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations), EN. Pozycje 8–9 odczytano 27.12.2026; bez powielania materiałów.
+
+10. ADA Professional Practice Committee. [2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes), sekcja PTDM, EN; odczyt 27.12.2026.
 
 Dostęp do wcześniejszych źródeł 24.12.2026. Materiał wymaga recenzji klinicznej i testu importu Moodle.
