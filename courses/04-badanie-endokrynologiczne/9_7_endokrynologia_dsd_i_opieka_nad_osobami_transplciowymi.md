@@ -78,6 +78,40 @@ Leczenie hormonalne nie stanowi pewnej metody antykoncepcji. Możliwość prokre
 
 Zaliczenie: po 0–2 punkty za poprawne rozróżnienie kategorii, kontekst hormonalny, rozpoznanie pilności, zgodę, komunikację i granice kompetencji. Próg roboczy 10/12. Błędne opóźnienie ratowania, ujawnienie niepotrzebnych danych lub zmiana leczenia wymagają powtórzenia niezależnie od wyniku.
 
+
+## 6. Pracownia C — kategoria kliniczna, cel wizyty i poufność danych
+
+[WHO: Gender incongruence and transgender health in the ICD](https://www.who.int/standards/classifications/frequently-asked-questions/gender-incongruence-and-transgender-health-in-the-icd) [6] wyjaśnia, że w ICD-11 niezgodność płciowa znajduje się w obszarze zdrowia seksualnego, poza rozdziałem zaburzeń psychicznych i zachowania. Tożsamość osoby nie jest samodzielnie chorobą psychiczną ani rozpoznaniem endokrynologicznym. Klasyfikacja WHO może wspomagać dostęp do odpowiedniej opieki, ale nie jest automatycznym zleceniem interwencji. Nie zakładamy też, że ICD-11 w pełni zastąpiła ICD-10 we wszystkich systemach krajowych. Aktualny sposób dokumentowania ustala odpowiedzialny personel.
+
+### Stacja C1. Porównanie trzech celów konsultacji
+
+Prowadzący przygotowuje trzy karty dotyczące fikcyjnych osób dorosłych. W A celem jest wyjaśnienie rozbieżności w dokumentacji rozwoju płciowego. W B celem jest konsultacja dotycząca możliwej terapii hormonalnej; osoba nie podjęła decyzji. W C celem jest zwykła wizyta z powodu niezwiązanej dolegliwości, bez zgłoszenia potrzeby opieki endokrynologicznej dotyczącej płci. Nie należy dołączać tej samej historii intymnej do wszystkich trzech kart ani zakładać, że kategoryzacja osoby odpowiada pytaniu klinicznemu.
+
+| Karta | Cel | Co zachować w notatce modelowej |
+|---|---|---|
+| A | Wyjaśnienie danych dotyczących rozwoju płciowego | Pytanie do właściwego zespołu, źródło dokumentu, jawne luki |
+| B | Rozmowa o opcjach opieki | Cel osoby, pytania o korzyści i ryzyko, brak decyzji o leczeniu |
+| C | Konsultacja z innego powodu | Istotne informacje dla konkretnego problemu, bez niepotrzebnej historii |
+
+[UCLH – Differences in Sex Development](https://www.uclh.nhs.uk/our-services/find-service/womens-health-1/gynaecology/differences-sex-development) [7] przedstawia model specjalistycznej opieki wielodyscyplinarnej, także obejmującej przejście od opieki dziecięcej do dorosłej. Jest przykładem z innego systemu zdrowotnego, nie polską ścieżką skierowania. Uczestnik odróżnia ciągłość informacji od automatycznej zmiany planu leczenia. W przypadku rzeczywistej potrzeby skierowania właściwa osoba stosuje lokalne zasady i kwalifikacje.
+
+### Stacja C2. Cztery pola bezpiecznego przekazania
+
+Przygotuj modelową notatkę o dalszej opiece. Wpisz cel konsultacji, potwierdzony fakt z podanym źródłem, otwarte pytanie i sposób przekazania właściwemu odbiorcy. Uwzględnij prywatność. Nie używaj prawdziwych danych genetycznych, intymnych fotografii, informacji o tożsamości uczestników ani ich osobistych historii. W szczególności nie oznaczaj uczestnika etykietą diagnostyczną na podstawie przekonań, zachowania lub ubioru. Pytanie o preferowaną formę zwracania się nie jest kwalifikacją do leczenia ani zgodą na ujawnienie danych.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| ED1 | Raport zawiera wynik genetyczny, lecz nie wskazuje jego znaczenia klinicznego. | Zachować źródło i lukę; nie wnioskować o tożsamości. |
+| ED2 | Osoba pojawia się z innym problemem, zażądano pełnej historii intymnej. | Ograniczyć zakres do istotnych informacji; wyjaśnić cel pytań. |
+| ED3 | Konsultacja dotycząca terapii została opisana jako zgoda na leczenie. | Rozdzielić rozmowę, świadomą decyzję i faktyczne działanie. |
+| ED4 | ICD-11 uznano za dowód zaburzenia psychicznego tożsamości. | Sprawdzić rozdział i objaśnienie WHO, nie stygmatyzować. |
+| ED5 | Osoba przechodzi do nowego zespołu, brakuje potwierdzenia planu kontroli. | Ustalić pytanie i właściwego odbiorcę, nie zmieniać leczenia. |
+| ED6 | Małoletni uczestnik kursu miałby ujawnić informacje osobiste w ćwiczeniu. | Zastąpić scenariuszem całkowicie fikcyjnym; chronić prywatność. |
+
+Punktuj rozróżnienie celu, źródła, niepewności i właściwego odbiorcy. Nie oceniaj tożsamości ani przekonań uczestników. W rzeczywistej sytuacji zagrożenia zdrowia nie czeka się na komplet dokumentacji, lecz zapewnia właściwą pomoc.
+
+**[H5P — cztery pola przekazania informacji](h5p/09_07_cztery_pola_przekazania_opieki.h5p)**: autorska klikana infografika, cztery wybierane etapy pojęciowe, trzy decyzje i GIF 4 klatki/3,2 s bez zapętlenia. Alternatywa tekstowa: tabela i sześć kart. Pakiet content-only; import, odtwarzanie i test dostępności w Moodle pozostają otwarte. Nie zawiera danych osobowych.
+
 ## Bibliografia
 
 1. Endocrine Society. Congenital Adrenal Hyperplasia Guideline Resources. 2018. https://www.endocrine.org/clinical-practice-guidelines/congenital-adrenal-hyperplasia-guideline-resources
@@ -85,5 +119,8 @@ Zaliczenie: po 0–2 punkty za poprawne rozróżnienie kategorii, kontekst hormo
 3. Endocrine Society. Gender Dysphoria/Gender Incongruence Guideline Resources. Wytyczne 2017, aktualizowana strona zasobów. https://www.endocrine.org/clinical-practice-guidelines/gender-dysphoria-gender-incongruence
 4. World Professional Association for Transgender Health. Standards of Care, Version 8. 2022. https://wpath.org/publications/soc8/
 5. Pacjent.gov.pl. Poznaj swoje prawa. https://pacjent.gov.pl/poznaj-swoje-prawa ; Dziecko u lekarza: https://pacjent.gov.pl/artykul/dziecko-u-lekarza
+
+6. WHO. [Gender incongruence and transgender health in the ICD](https://www.who.int/standards/classifications/frequently-asked-questions/gender-incongruence-and-transgender-health-in-the-icd), EN.
+7. UCLH. [Differences in Sex Development](https://www.uclh.nhs.uk/our-services/find-service/womens-health-1/gynaecology/differences-sex-development), EN. Odsyłacze odczytano 27.12.2026, bez powielania materiałów zewnętrznych.
 
 Status: materiał praktyczny do niezależnej recenzji klinicznej, weryfikacji aktualnych zasad lokalnych oraz próbnego importu Moodle.

@@ -1302,6 +1302,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Diagnostyka i bezpieczny powrót do aktywności
 
 ### 9.7. Endokrynologia w zaburzeniach różnicowania płci i opiece nad osobami transpłciowymi
+
+[H5P – cztery pola przekazania informacji](h5p/09_07_cztery_pola_przekazania_opieki.h5p)
 - Podstawy rozwoju i różnicowania płciowego
 - Diagnostyka zaburzeń rozwoju płciowego (DSD)
 - Ocena hormonalna i genetyczna w DSD
