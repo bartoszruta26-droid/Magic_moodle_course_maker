@@ -1,0 +1,11 @@
+flowchart TD
+ A["Wycofanie zgody lub nowy niepokojący objaw"] --> B["Przerwij próbę i zapewnij podparcie"]
+ B --> C{"Zagrożenie życia?"}
+ C -->|Tak| D["Wezwij pomoc ratunkową 112 lub 999"]
+ C -->|Nie| E{"Podejrzenie zakażenia stawu?"}
+ E -->|Tak| F["Natychmiastowa ocena lekarska bez dalszych prób ruchowych"]
+ E -->|Nie| G{"Czy pacjent chce omówić dalszy plan?"}
+ G -->|Nie| H["Uszanuj decyzję i zakończ ćwiczenie"]
+ G -->|Tak| I["Omów możliwości bez nacisku i uzgodnij zakres"]
+ I --> J["Przekaż opiekunowi i udokumentuj"]
+ H --> J
