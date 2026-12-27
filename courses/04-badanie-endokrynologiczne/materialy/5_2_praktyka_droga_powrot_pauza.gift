@@ -1,0 +1,71 @@
+::ENDO_FORM_5_02_POWROT_01::Łączna droga R wynosi {
+=16#Dodajemy oba odcinki
+~8#To jeden odcinek
+~4#To czas jednego odcinka
+}
+
+::ENDO_FORM_5_02_POWROT_02::Połowa łącznej drogi S wynosi {
+=8#16 dzielimy przez dwa
+~10#To pierwszy odcinek
+~6#To drugi odcinek
+}
+
+::ENDO_FORM_5_02_POWROT_03::Czy równy czas kart R i S dowodzi równego d1 {
+=Nie#Suma nie określa pojedynczego odcinka
+~Tak#d1 wynosi 8 i 10
+~Tylko bez pauzy#Obie mają zero pauzy, lecz różne d1
+}
+
+::ENDO_FORM_5_02_POWROT_04::Czas ruchu w M wynosi {
+=6#2 plus 4 żetony
+~4#To czas N
+~8#To długość jednego odcinka
+}
+
+::ENDO_FORM_5_02_POWROT_05::Efektywna szybkość O wynosi {
+=16/5#Całkowita droga przez czas
+~3#To prosta średnia etykiet
+~4#To reguła drugiego odcinka
+}
+
+::ENDO_FORM_5_02_POWROT_06::Które karty stacji 3 mają ten sam cały czas {
+=A B C#Wszystkie trzy mają 7
+~A D#D ma 5
+~B C D#D ma inny czas
+}
+
+::ENDO_FORM_5_02_POWROT_07::Dla E przy pauzie 2 długość d wynosi {
+=6#8 minus 2 daje 6 żetonów ruchu
+~8#To wariant bez pauzy
+~4#To nie wynika z reguł
+}
+
+::ENDO_FORM_5_02_POWROT_08::Możliwe d1 w stacji 4 to {
+=5 6 7 8 9#d2 nie może być większe od 9
+~1 2 3 4#Suma 14 wymagałaby d2 ponad 9
+~7 wyłącznie#Nie założono symetrii
+}
+
+::ENDO_FORM_5_02_POWROT_09::Po warunku d1 co najmniej o 2 dłuższe pozostają {
+=8 i 6 oraz 9 i 5#Różnice pierwszego i drugiego to 2 oraz 4
+~5 i 9 oraz 6 i 8#To odwrotny kierunek różnicy
+~7 i 7#Tu różnica to zero
+}
+
+::ENDO_FORM_5_02_POWROT_10::Czas całkowity L w dzienniku wynosi {
+=8#13 minus 5
+~13#To znacznik odbioru
+~6#To czas ruchu
+}
+
+::ENDO_FORM_5_02_POWROT_11::Czas ruchu N po potwierdzeniu pauzy 3 wynosi {
+=5#8 minus 3
+~8#To czas całego obiegu
+~3#To pauza
+}
+
+::ENDO_FORM_5_02_POWROT_12::Przed ustaleniem symetrii i szybkości można wyznaczyć {
+=Czasy, nie konkretne długości#Dodatkowe warunki nie były znane
+~Wszystkie długości odcinków#T nie wystarcza do długości
+~Długość N jako 5#To dopiero wynik V2
+}
