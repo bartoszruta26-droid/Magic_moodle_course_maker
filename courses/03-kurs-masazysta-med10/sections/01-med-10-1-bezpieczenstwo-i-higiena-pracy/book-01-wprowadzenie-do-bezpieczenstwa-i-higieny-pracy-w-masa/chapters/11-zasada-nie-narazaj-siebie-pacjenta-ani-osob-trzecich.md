@@ -1,55 +1,83 @@
 # 1.1.10. Zasada: nie narażaj siebie, pacjenta ani osób trzecich
 
-*Rozdział szczegółowy (podrozdział) tematu 1.1 — Wprowadzenie do bezpieczeństwa i higieny pracy w zawodzie masażysty*
+*Rozdział szczegółowy tematu 1.1 — Wprowadzenie do bezpieczeństwa i higieny pracy w zawodzie masażysty. Materiał dydaktyczny do recenzji BHP i prawnej; nie nadaje kwalifikacji MED.10. Wszystkie sytuacje i zapisy poniżej są fikcyjne. Ćwiczenia wykonuje się na kartach, bez udziału rzeczywistych klientów.*
 
-## Dlaczego to ważne
+## Potrójna ochrona
 
-Zasada potrójnej ochrony (siebie, pacjenta, otoczenia) wynika z Kodeksu karnego (art. 160–162 — narażenie na bezpośrednie niebezpieczeństwo utraty życia albo ciężkiego uszczerbku na zdrowiu) i z kultury safety-first: zanim rozpoczniesz działanie, oceń najgorszy rozsądny scenariusz; jeśli ryzyko przewyższa twoje kompetencje lub warunki — przerwij, zabezpiecz, skieruj, udokumentuj. Dotyczy to także sytuacji pozamedycznych: agresji klienta, pożaru, omdlenia własnego podczas zabiegu.
+Bezpieczeństwo obejmuje osobę wykonującą usługę, osobę korzystającą z niej oraz osoby przebywające w pobliżu. Uzgodnienie wizyty nie oznacza obowiązku wykonania jej za wszelką cenę. Decyzja o niewykonaniu usługi może świadczyć o profesjonalizmie, a nie o braku zaangażowania. Należy odróżnić usunięcie zagrożenia organizacyjnego od rozstrzygania stanu zdrowia. Pierwsze jest częścią organizacji bezpiecznej pracy; drugie wymaga odpowiednich kompetencji medycznych. Sam brak informacji nie oznacza braku zagrożenia.
 
-## Istota zagadnienia — ujęcie systematyczne
+Kodeks pracy, art. 210, reguluje warunki, w których pracownik powstrzymuje się od pracy i zawiadamia przełożonego. Przy utrzymującym się bezpośrednim zagrożeniu przewiduje również oddalenie się z miejsca zagrożenia z powiadomieniem przełożonego. Szczególne przesłanki i wyjątki trzeba rozpatrywać zgodnie z aktualnym tekstem przepisów; nie należy automatycznie przenosić zasad dotyczących pracowników na wszystkie formy prowadzenia działalności. Art. 162 Kodeksu karnego określa obowiązek pomocy w sytuacji bezpośredniego niebezpieczeństwa utraty życia lub ciężkiego uszczerbku na zdrowiu i jego granice, w tym bezpieczeństwo pomagającego i innych osób. Nie jest podstawą do samodzielnego świadczenia zabiegów poza zakresem kwalifikacji.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+W razie nagłego zagrożenia życia lub zdrowia należy wezwać właściwą pomoc, dzwoniąc na 112 lub 999, zależnie od sytuacji, i stosować się do poleceń dyspozytora. Nie należy rozpoznawać przyczyny na podstawie pojedynczej obserwacji ani opóźniać wezwania pomocy w celu dokończenia usługi. Pierwszej pomocy uczy osobne szkolenie praktyczne prowadzone przez kompetentnego instruktora.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+## Uporządkowanie decyzji przed rozpoczęciem usługi
 
-## Metodyka postępowania — krok po kroku
+| Pytanie | Dane do sprawdzenia | Granica wnioskowania |
+|---|---|---|
+| Czy miejsce jest bezpieczne? | Drożne przejście, stan wyposażenia, możliwość wezwania pomocy | Wzrokowa obserwacja nie zastępuje technicznego przeglądu |
+| Czy osoba rozumie uzgodniony zakres? | Pytania, dobrowolna zgoda, możliwość odmowy | Zgoda nie usuwa zagrożenia i nie rozszerza kompetencji |
+| Czy wykonawca może bezpiecznie pracować? | Zgłaszane ograniczenia, warunki pracy, dostępność zastępstwa | Nie należy samodzielnie orzekać zdolności medycznej do pracy |
+| Czy inni mogą być narażeni? | Ruch osób, dostęp do wyjść i urządzeń, wspólna przestrzeń | Odpowiedzialność organizacyjna nie znika po zamknięciu drzwi gabinetu |
+| Czy brakuje ważnych informacji? | Źródło i czas informacji, osoba właściwa do jej uzupełnienia | Brak danych nie jest zgodą na kontynuację |
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+## Stacja A — wybór bezpiecznej reakcji organizacyjnej
 
-## Scenariusz sytuacyjny (studium przypadku)
+Prowadzący rozdaje kartę z trzema polami: obserwacja, działanie organizacyjne, warunek wznowienia. Uczestnik wpisuje wyłącznie fakty z opisu, nie diagnozy ani oceny charakteru osoby. Druga osoba odgrywa rolę odbiorcy informacji i sprawdza, czy wiadomo, który problem pozostaje otwarty. Każda odpowiedź powinna zawierać krótkie, zrozumiałe zdanie dla klienta i wskazanie odpowiedzialności za dalszą organizację.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+| Karta | Fikcyjna sytuacja | Rozwiązanie i uzasadnienie |
+|---|---|---|
+| A1 | Przed kolejną wizytą zauważono uszkodzenie przewodu urządzenia. | Nie używać urządzenia. Wyłączyć je z dostępności w sposób zgodny z instrukcją i zgłosić osobie odpowiedzialnej. Nie próbować naprawy pod napięciem ani sprawdzać go na kliencie. |
+| A2 | Korytarz prowadzący do wyjścia jest zastawiony dostawą. | Nie rozpoczynać pracy w warunkach uniemożliwiających bezpieczne opuszczenie pomieszczenia. Zgłosić przeszkodę; wznowienie wymaga potwierdzenia drożności. |
+| A3 | Pracownik sygnalizuje, że nie może bezpiecznie kontynuować pracy, choć grafik jest pełny. | Zawiadomić osobę organizującą pracę, uzgodnić zastępstwo lub przełożenie wizyt; nie wywierać nacisku. Ocena zdolności do pracy nie należy do kursanta. |
+| A4 | Klient wycofuje zgodę mimo wcześniej opłaconej wizyty. | Przerwać usługę i uszanować odmowę. Kwestie organizacyjne i rozliczenia omawiać odrębnie, bez nacisku na zmianę decyzji. |
+| A5 | W poczekalni osoba nagle zgłasza bardzo nasilone trudności z oddychaniem. | Nie kontynuować usługi ani nie próbować ustalać rozpoznania. Wezwać pomoc ratunkową i wykonywać polecenia dyspozytora, dbając o bezpieczeństwo otoczenia. |
+| A6 | Osoba zgłasza brak możliwości samodzielnego bezpiecznego przejścia przez gabinet, a potrzebna pomoc jest niedostępna. | Nie improwizować transferu. Uzgodnić bezpieczną alternatywę z osobą i właściwym personelem; ewentualnie przełożyć usługę. |
 
-## Najczęstsze błędy początkujących
+### Dyskusja po stacji
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+Najczęstszy błąd w A1 to utożsamienie braku poprzednich awarii z potwierdzeniem bezpieczeństwa. W A2 kursant może uznać, że problem dotyczy tylko dostawcy; tymczasem wpływa na wszystkie osoby. W A3 kara lub obietnica premii nie rozwiązuje problemu. W A4 nie należy wpisywać oceny moralnej klienta. W A5 kwalifikacja do masażu nie jest celem, a wezwanie pomocy nie zależy od ustalenia nazwy choroby. W A6 zachowanie godności oznacza rozmowę z osobą, a nie nad jej głową. W każdym przypadku odpowiedź powinna być możliwa do zrozumienia bez terminologii branżowej.
 
-## Pytania utrwalające
+## Stacja B — przekazanie informacji po zatrzymaniu działania
 
-1. Omów mechanizmy leżące u podstaw: Zasada: nie narażaj siebie, pacjenta ani osób trzecich. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+Na kolejnych kartach uczestnik rozróżnia zapis faktu, odpowiedzialność i otwarte pytanie. Nie wpisuje prawdziwych danych osobowych. Wzór zapisu: godzina stwierdzenia problemu; krótka obserwacja; decyzja o przerwaniu lub niewykonaniu; komu przekazano; oczekiwane potwierdzenie. W sytuacji nagłej dokumentowanie nie zastępuje natychmiastowego wezwania pomocy.
 
-## Słowniczek minimalny
+| Zapis błędny | Zapis poprawiony |
+|---|---|
+| „Stół jest chyba niesprawny, da się jeszcze pracować.” | „Zgłoszono nieprawidłowość wyposażenia; stanowisko wyłączone z użycia. Oczekuje na ocenę osoby uprawnionej.” |
+| „Klient niezdecydowany, trzeba go przekonać.” | „Osoba wycofała zgodę; czynności zakończono, bez nacisku na zmianę decyzji.” |
+| „Wszystko naprawione, bo już nie zgłaszają problemu.” | „Nie otrzymano jeszcze potwierdzenia usunięcia przyczyny; stanowisko pozostaje niedostępne.” |
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+Każdy zespół przedstawia jedną sytuację, a inny sprawdza, czy wpis pozwala odróżnić rzeczywiste zdarzenie od przypuszczenia. Warunek wznowienia powinien być konkretny: np. potwierdzenie przez osobę odpowiedzialną, usunięcie przeszkody lub nowe uzgodnienie zakresu z osobą korzystającą z usługi. Nie wolno zastępować takiego potwierdzenia samym upływem czasu. Nie należy też traktować podpisu uczestnika jako dowodu rzeczywistej kwalifikacji zawodowej.
 
----
+## Mapa decyzji
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+```mermaid
+flowchart TD
+ A[Zauważenie problemu] --> B{Nagłe zagrożenie?}
+ B -->|Tak| C[Przerwij i wezwij właściwą pomoc]
+ B -->|Nie| D{Czy warunki i zakres są bezpieczne?}
+ D -->|Nie lub brak danych| E[Wstrzymaj i zgłoś]
+ D -->|Tak| F[Sprawdź dobrowolną zgodę]
+ E --> G[Potwierdzenie usunięcia problemu]
+ G --> D
+ F --> H[Decyzja w granicach kompetencji]
+```
+
+Opis tekstowy: najpierw ustala się, czy sytuacja wymaga pomocy ratunkowej. W pozostałych przypadkach brak bezpiecznych warunków lub istotnych informacji skutkuje wstrzymaniem usługi. Wznowienie wymaga nowej oceny warunków i dobrowolnej zgody, nie tylko odnotowania zgłoszenia.
+
+## Ocena i samokontrola
+
+Rubryka: 0–2 punkty za poprawne rozróżnienie obserwacji od wniosku, 0–2 za ochronę trzech grup osób, 0–2 za decyzję adekwatną do opisu, 0–2 za wskazanie odpowiedzialnej osoby i warunku wznowienia, 0–2 za neutralny zapis. Wynik ćwiczenia mierzy wyłącznie umiejętność analizy kart. Zignorowanie nagłego zagrożenia albo wycofania zgody wymaga ponownego omówienia niezależnie od sumy punktów. Nie stanowi to oceny zdolności do samodzielnego wykonywania zawodu.
+
+[Ćwiczenie H5P: potrójna ochrona i warunek wznowienia](../h5p/1_1_10_mapa_potrojnej_ochrony.h5p) — autorska interaktywna infografika, cztery etapy, animacja i trzy pytania z objaśnieniami. Alternatywą tekstową są tabela, mapa i karty powyżej. Test importu i renderowania Moodle pozostaje otwarty.
+
+## Źródła
+
+1. [Państwowa Inspekcja Pracy — kiedy pracownik ma prawo powstrzymać się od wykonywania pracy?](https://www.pip.gov.pl/dla-pracownikow/pytania-i-odpowiedzi/kiedy-pracownik-ma-prawo-powstrzymac-sie-od-wykonywania-pracy) (PL; instytucjonalne wyjaśnienie art. 210).
+2. [Kodeks karny, tekst jednolity Dz.U. 2025 poz. 383](https://eli.gov.pl/api/acts/DU/2025/383/text/T/D20250383L.pdf) (PL; art. 160 i 162, przed zastosowaniem sprawdzić zmiany późniejsze).
+3. [MSWiA — kiedy dzwonić i nie dzwonić na numer alarmowy 112](https://www.gov.pl/web/mswia/kiedy-dzwonic-i-nie-dzwonic-na-numer-alarmowy-112) (PL; źródło publiczne, odsyłacz).
+4. [Pacjent.gov.pl — pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy) (PL; numery i przeznaczenie pomocy ratunkowej).
+
+*Weryfikacja odsyłaczy 27.12.2026. Potrzebna recenzja prawna i BHP; nie przeprowadzono zajęć z osobami ani importu Moodle.*
 
 <!-- subch-v2 -->
