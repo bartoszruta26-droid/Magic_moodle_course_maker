@@ -1198,6 +1198,8 @@ Poniższe źródła służą pogłębieniu wiedzy i weryfikacji zasad klinicznyc
 15. National Library of Medicine. The Lower Motor Neuron Syndrome. Neuroscience. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK11019/
 16. National Library of Medicine. Damage to Descending Motor Pathways: The Upper Motor Neuron Syndrome. Neuroscience. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK10898/
 
+17. NICE. [Motor neurone disease: recognition and referral, NG42, 1.1.1–1.1.5](https://www.nice.org.uk/guidance/ng42/chapter/recommendations), EN, odczyt 27.12.2026.
+
 ### Materiały do nauki i weryfikacji
 
 - NCBI Bookshelf – przebieg drogi korowo-rdzeniowej i objawy UMN: https://www.ncbi.nlm.nih.gov/books/NBK541082/
@@ -1219,3 +1221,22 @@ Podczas nauczania tego rozdziału należy podkreślać trzy poziomy kompetencji:
 Nie należy oczekiwać od uczestnika samodzielnego rozpoznawania SLA/ALS na podstawie badania przesiewowego. Oczekiwanym efektem jest umiejętność zauważenia postępującego wzorca ruchowego, właściwego udokumentowania obserwacji, wskazania diagnostyki różnicowej i skierowania pacjenta do właściwego specjalisty bez nieuzasadnionego opóźnienia.
 
 Rzetelne badanie wymaga precyzji, ostrożności i szacunku dla pacjenta. Każdy wynik powinien być przedstawiony uczciwie: bez pomijania niepokojących danych, ale także bez przypisywania pojedynczemu objawowi znaczenia, którego nie ma. Tak rozumiana praktyka łączy wiedzę neuroanatomiczną z odpowiedzialnością kliniczną i troską o bezpieczeństwo człowieka.
+
+## 25. Pracownia dokumentacyjna: postęp zaburzeń ruchowych i niepewność
+
+W opisie diagnostyki SLA według kryteriów Gold Coast [5] istotny jest udokumentowany przebieg zaburzeń ruchowych, rozpatrywany razem z oceną kliniczną i specjalistycznym wyjaśnianiem innych przyczyn. Kryteria nie stanowią formularza samodzielnego rozpoznawania choroby przez kursanta. [NICE NG42, 1.1.1–1.1.5][17] wymienia wśród możliwych pierwszych przejawów choroby neuronu ruchowego problemy mięśniowe, funkcjonalne, opuszkowe, oddechowe, a niekiedy także poznawcze. W razie podejrzenia zaleca kierowanie bez zwłoki i wsparcie podczas okresu niepewności. Nie należy odraczać właściwej oceny do chwili pojawienia się wszystkich typowych cech.
+
+W dwóch fikcyjnych notatkach zapisano kolejno trudność z jedną czynnością i w późniejszym okresie inną trudność, lecz nie podano warunków obserwacji. Uczestnik podaje chronologię, źródło oraz zakres zgłoszonych informacji. Nie stwierdza progresji na podstawie różnej treści notatek, nie przypisuje przyczyny. W realnej sytuacji o ciężkim, nagłym pogorszeniu albo zagrożeniu oddychania pierwszeństwo ma niezwłoczna pomoc alarmowa, 112/999 w Polsce. Zajęcia nie obejmują wykonywania prób, oceny EMG ani kwalifikacji do leczenia.
+
+| Karta | Dane modelowe | Właściwe rozstrzygnięcie |
+|---|---|---|
+| NR1 | Data wydruku jest późniejsza niż data obserwacji. | Nie utożsamiać czasu wydruku ze zmianą funkcji. |
+| NR2 | Dwie notatki opisują różne czynności. | Zachować odrębne opisy, nie obliczać tempa pogorszenia. |
+| NR3 | Dawna notatka pomija określony objaw. | Brak wpisu nie jest potwierdzeniem braku objawu. |
+| NR4 | Wcześniejsza ocena nie rozstrzygała przyczyny. | Oznaczyć niepewność, nie przedstawiać braku rozpoznania jako wykluczenia. |
+| NR5 | Osoba zgłasza dodatkową trudność w komunikacji. | Zachować informację oraz potrzebę dostosowania kontaktu, nie przypisywać mechanizmu. |
+| NR6 | W scenariuszu nagłe ciężkie zaburzenia oddychania. | W sytuacji faktycznej natychmiast wezwać pomoc, nie oczekiwać na uzupełnienie kart. |
+
+[Interaktywna pracownia: cztery pola historii ruchowej](h5p/04_07_cztery_pola_postepu.h5p) – autorska klikana infografika, krótka animacja i trzy pytania z objaśnieniami. Alternatywa tekstowa: karty NR1–6. Pakiet wymaga testu renderowania i dostępności w Moodle. Po dwa punkty za każdą kartę, bez rzeczywistych badań i ocen klinicznych. Niezależna recenzja neurologiczna otwarta.
+
+[17]: https://www.nice.org.uk/guidance/ng42/chapter/recommendations
