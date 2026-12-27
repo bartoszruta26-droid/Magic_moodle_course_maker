@@ -102,6 +102,38 @@ W fikcyjnym centrum katechetycznym przygotowuje się spotkanie o służbie komun
 
 Uczestnik przygotowuje krótką informację, która odróżnia nauczanie o sakramentach, formy odpowiedzialności i konkretną rolę edukacyjną. W ocenie nie uwzględniamy osobistych deklaracji. Zachowany H5P służy powtórzeniu wcześniejszej mapy sakramentów. Nowe karty wykorzystujemy w pracy ze źródłami bez wykonywania obrzędów.
 
+## 11. Pracownia H — udział w jednym kapłaństwie Chrystusa i odrębne zadania
+
+W [Lumen gentium 10–11](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) [13] Sobór Watykański II opisuje kapłaństwo wspólne wiernych i kapłaństwo hierarchiczne jako odmienne co do istoty, a nie tylko stopnia, zarazem wzajemnie odniesione do jednego kapłaństwa Chrystusa. Uczestnictwo wiernych w życiu sakramentalnym, modlitwie i dziełach miłości nie wymaga przyznania im sakramentu święceń. W [audiencji Leona XIV z 25 marca 2026 r.](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20260325-udienza-generale.html) [14] przypomniano treść soborowego nauczania, szczególnie odniesienie zadań pasterskich do służby. Audiencja jest omówieniem dokumentu soborowego, nie samodzielnym aktem zmieniającym zasady ważności święceń lub ustanawiającym konkretne urzędy.
+
+### 11.1. Plansza edukacyjna
+
+Przygotuj trzy kartoniki. Na pierwszym zapisz pochodzenie pojęcia: nauczanie o wspólnym kapłaństwie ochrzczonych. Na drugim przedstaw odrębność posługi święceń bez instrukcji liturgicznych. Na trzecim zapisz skutki dla praktyki katechetycznej: nie odbieramy osobie godności z powodu różnicy funkcji; nie nadajemy sobie urzędu na podstawie umiejętności wypowiadania się o wierze. Nie odgrywamy żadnej posługi sakramentalnej ani nie oceniamy rzeczywistych święceń.
+
+Na fikcyjnej karcie ośrodek organizuje spotkanie źródłowe. Wśród możliwych zadań są: przygotowanie dostępnych materiałów, weryfikacja odsyłaczy oraz udzielanie informacji organizacyjnych. Uczestnicy opisują je neutralnie, nie nazywając takich czynności sprawowaniem sakramentu. Jeżeli nie jest jasne, do kogo należy określone zadanie kościelne wymagające kompetencji, zapisują pytanie do odpowiedniej osoby, nie przyznają sobie uprawnień.
+
+| Karta | Fikcyjna wypowiedź | Kierunek oceny |
+|---|---|---|
+| SC16 | Wszelką pomoc we wspólnocie uznano za święcenia. | Rozróżnić służbę wiernych i sakrament święceń. |
+| SC17 | Odrębność kapłaństwa posługi przedstawiono jako mniejszą godność pozostałych osób. | Odczytać nauczanie soborowe, odróżnić funkcje od godności. |
+| SC18 | Omówienie papieskie przedstawiono jako akt nominacji uczestnika. | Rozróżnić treść katechezy i konkretny akt prawny. |
+
+## 12. Pracownia I — łaska małżeństwa a prawdziwy opis odpowiedzialności
+
+W [KKK 1641–1642](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/iv_the_effects_of_the_sacrament_of_matrimony.html) [15] nauczanie o łasce sakramentalnej wiąże się z powołaniem do wzajemnej miłości, wierności, przebaczenia i wspólnego życia. Nie jest ono obietnicą automatycznego rozwiązania wszystkich konfliktów, wyeliminowania chorób ani uniknięcia cierpienia. Katecheza nie powinna wykorzystywać słowa „łaska” do przypisywania ludziom winy za ich trudności, do wymuszania zbliżenia ani do odradzania właściwej pomocy. W sytuacji faktycznego zagrożenia nie wymaga się konfrontacji i pojednania jako warunku ochrony.
+
+### 12.1. Redakcja bez oceniania konkretnej osoby
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| SC19 | Problemy rodzinne uznano za dowód braku łaski sakramentu. | Nie orzekać o stanie duchowym na podstawie sytuacji. |
+| SC20 | Obowiązek miłości wykorzystano do wymuszenia rezygnacji z ochrony. | Odróżnić nauczanie o więzi od przymusu; w zagrożeniu właściwa pomoc. |
+| SC21 | Przebaczenie nazwano obowiązkiem natychmiastowej konfrontacji. | Nie wymuszać konfrontacji, rozróżnić pojęcia i bezpieczeństwo. |
+
+Napisz dwa zdania o łasce sakramentalnej jako nauczaniu katolickim i trzecie o granicy wnioskowania o osobie. Nie wymagamy deklaracji małżeńskich ani omawiania prywatnych przeżyć. Wymień dwa sposoby przygotowania dostępnego materiału dla osób, które potrzebują innego formatu lub wolą pracę indywidualną. W ocenie uwzględnij poprawność podstawy źródłowej i rozróżnienia, nie wyznanie osobiste. 
+
+W modelu recenzji sześć z ośmiu fikcyjnych odpowiedzi ma poprawny odsyłacz, a cztery mają również prawidłowe rozróżnienie kompetencji. Odpowiednio 75% i 50% opisują kompletność szkoleniowych tekstów. Nie są miarą duchowości. Udział czterech poprawnych wśród sześciu z prawidłowym odsyłaczem to około 66,7%; należy objaśnić pozostałe dwa błędy zakresu, nie oceniać autorów. Zachowany H5P pozostaje powtórzeniem czterech pól pojęciowych bez odgrywania sakramentów. Nie zmieniono ocen ani konfiguracji Moodle.
+
 ## Bibliografia
 
 1. KKK. [The Sacraments at the Service of Communion](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three.html), 1534–1535, EN.
@@ -118,5 +150,9 @@ Uczestnik przygotowuje krótką informację, która odróżnia nauczanie o sakra
 10. Benedykt XVI. [Omnium in mentem](https://www.vatican.va/content/benedict-xvi/en/apost_letters/documents/hf_ben-xvi_apl_20091026_codex-iuris-canonici.html), 26.10.2009, EN.
 11. KPK. [Liber IV](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIV_la.html), kan. 1008–1009, LA.
 12. KKK. [The Domestic Church](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/vi_the_domestic_church.html), 1655–1658, EN.
+
+13. Sobór Watykański II. [Lumen gentium](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html), nr 10–11, EN.
+14. Leon XIV. [Audiencja generalna](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20260325-udienza-generale.html), 25.03.2026, EN.
+15. KKK. [Effects of the Sacrament of Matrimony](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/iv_the_effects_of_the_sacrament_of_matrimony.html), 1641–1642, EN.
 
 Sprawdzenie odsyłaczy 26.12.2026; nowe odsyłacze odczytano 27.12.2026; bez reprodukcji. Autorska grafika i ćwiczenia. Materiał w rozbudowie do minimum 2500 słów; niezależna recenzja teologiczno-kanoniczna oraz pilotaż Moodle pozostają otwarte.
