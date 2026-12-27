@@ -1,0 +1,71 @@
+::ENDO_FORM_10_7_ROLE_01::Dwie role jednego stanowiska wymagają przeciwnych stanów tego samego obiektu w rundzie. Co opisano? {
+=Konflikt między rolami#Wymagania różnych ról się wykluczają.
+~Tożsamość obu ról#Nazwy ról są różne.
+~Zgodność wymagań#Stany są przeciwne.
+}
+
+::ENDO_FORM_10_7_ROLE_02::Dwa przeciwne wymagania przypisano tej samej roli i stanowisku. Co opisano? {
+=Sprzeczność oczekiwań wewnątrz roli#Sprzeczność pozostaje w jednej roli.
+~Konflikt dwóch różnych ról#Nie wskazano drugiej roli.
+~Brak różnicy treści#Stany się wykluczają.
+}
+
+::ENDO_FORM_10_7_ROLE_03::Czy dwie odrębne role zawsze pozostają w konflikcie? {
+=Nie#Potrzebne są sprzeczne wymagania.
+~Tak#Sama wielość ról nie wystarczy.
+~Tylko gdy mają różne nazwy#Nazwy nie dowodzą konfliktu.
+}
+
+::ENDO_FORM_10_7_ROLE_04::Dwa przeciwne napisy dotyczą różnych plansz. Co wynika? {
+=Nie wykazano sprzeczności stanów#Zakres obiektu jest odmienny.
+~Konflikt zawsze istnieje#Przeciwne etykiety nie wystarczą.
+~Plansze muszą być identyczne#Identyfikatory są odrębne.
+}
+
+::ENDO_FORM_10_7_ROLE_05::Stanowiska różnią się, ale wymagają przeciwnych stanów jednej planszy. Co stwierdzisz? {
+=Sprzeczność wymagań różnych stanowisk#Treść jest sprzeczna, przypisania różne.
+~Konflikt ról jednego stanowiska#Nie ma wspólnego stanowiska.
+~Zgodność#Stany się wykluczają.
+}
+
+::ENDO_FORM_10_7_ROLE_06::Trzy zgodne wpisy nie mieszczą się w dwóch polach. Co stwierdzisz? {
+=Ograniczenie formatu#Pojemność nie jest treścią wpisów.
+~Sprzeczność logiczna treści#Stany nie są przeciwne.
+~Doświadczane napięcie osoby#Nie badamy ludzi.
+}
+
+::ENDO_FORM_10_7_ROLE_07::Nieznana runda przeciwnego napisu oznacza co? {
+=Wniosek warunkowy#Brakujący zakres jest istotny.
+~Automatycznie tę samą rundę#Brak nie dowodzi równości.
+~Wszystkie rundy#Nie dopisuj uniwersalności.
+}
+
+::ENDO_FORM_10_7_ROLE_08::Wyróżniono jedno z dwóch sprzecznych wymagań bez wycofania drugiego. Co pozostaje? {
+=Sprzeczność treści#Wyróżnienie nie zmienia treści.
+~Pełna zgodność obu treści#Obie treści są przeciwne.
+~Dowód stanu faktycznego#Wymagania nie są obserwacjami.
+}
+
+::ENDO_FORM_10_7_ROLE_09::Przeniesiono przeciwne wymaganie do innej rundy. Co może się zmienić? {
+=Wspólny kontekst sprzeczności#Zakres czasowy ma znaczenie.
+~Nazwa automatycznie#Nie zmieniono nazwy.
+~Stan faktyczny automatycznie#Brak obserwacji wykonania.
+}
+
+::ENDO_FORM_10_7_ROLE_10::Zmiana adresata przy niezmienionych przeciwnych stanach oznacza co? {
+=Zmianę przypisania, nie treści#Adresat i treść to różne pola.
+~Usunięcie sprzeczności treści#Napisy dalej są przeciwne.
+~Zmianę obu plansz#Obiekt pozostał ten sam.
+}
+
+::ENDO_FORM_10_7_ROLE_11::Czy role strain w socjologii jest wyłącznie sprzecznością logiczną? {
+=Nie, pojęcie jest szersze#Może dotyczyć nadmiaru wymagań jednej roli.
+~Tak zawsze#Nie wymaga formalnej sprzeczności.
+~To nazwa konkretnej planszy#Dotyczy pojęcia socjologicznego.
+}
+
+::ENDO_FORM_10_7_ROLE_12::Dobry raport o niezgodnych oczekiwaniach zawiera co? {
+=Kontekst, przypisanie i granicę wniosku#Raport zachowuje zakres modelu.
+~Ocenę osoby#Nie oceniamy ludzi.
+~Automatyczną hierarchię ról#Nie ustanowiono hierarchii.
+}
