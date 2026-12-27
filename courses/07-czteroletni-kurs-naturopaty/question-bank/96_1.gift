@@ -1,0 +1,73 @@
+// Projekt banku oceniania 96.1, do recenzji prowadzącego; nie zaimportowano.
+
+::NAT4_96_01_OCENA_STAN_HISTORIA_01::Co zmienia stan A plus B przy potwierdzonym ruchu wewnętrznym T {
+=Nic, suma pozostaje stała#Jedna szafka traci a druga zyskuje tyle samo.
+~Zwiększa sumę o ilość#T nie jest wejściem spoza zakresu.
+~Zmniejsza sumę o ilość#T nie jest wyjściem poza zakres.
+}
+
+::NAT4_96_01_OCENA_STAN_HISTORIA_02::Jaka jest suma końcowa dla przykładu W {
+=31#Trzydzieści plus cztery minus trzy.
+~35#To wynik z błędnym doliczeniem kopii.
+~30#Ruchy zewnętrzne dają netto jeden.
+}
+
+::NAT4_96_01_OCENA_STAN_HISTORIA_03::Karta A ma jakie łączne wejście i wyjście {
+=6 i 5#Wejście sześć, wyjścia trzy plus dwa.
+~5 i 9#Dziewięć to ruchy wewnętrzne.
+~9 i 6#Nie należy doliczać przekazań wewnętrznych.
+}
+
+::NAT4_96_01_OCENA_STAN_HISTORIA_04::Czy identyczne stany B1 B2 B3 dowodzą braku ruchów {
+=Nie#B1 i B2 miały ruchy, B3 nie.
+~Tak#Stan nie odtwarza historii.
+~Tak gdy sumy równe#Równe sumy nie przesądzają przepływów.
+}
+
+::NAT4_96_01_OCENA_STAN_HISTORIA_05::W C ile zapisano wierszy i ile potwierdzono zdarzeń {
+=Pięć i cztery#Kopia nie jest nowym ruchem.
+~Pięć i pięć#M1 kopia nie wnosi zdarzenia.
+~Cztery i cztery#Wierszy jest pięć.
+}
+
+::NAT4_96_01_OCENA_STAN_HISTORIA_06::Czy M3 w C można połączyć z M1 wyłącznie dlatego że ilość taka sama {
+=Nie#M3 jest odrębnym potwierdzonym zdarzeniem.
+~Tak#Podobieństwo nie dowodzi kopii.
+~Tak jeśli kierunek taki sam#Kierunek nie zastępuje statusu zdarzenia.
+}
+
+::NAT4_96_01_OCENA_STAN_HISTORIA_07::Jaki jest końcowy stan A w raporcie D do r3 {
+=13#D2 nie był jeszcze dostępny w r3.
+~19#Dziewiętnaście to wersja r4.
+~15#Piętnaście jest stanem początkowym.
+}
+
+::NAT4_96_01_OCENA_STAN_HISTORIA_08::D2 zaszło z2 i zapisano r4. Co to oznacza {
+=Wcześniejszy ruch ujawniony później#Czas zdarzenia nie jest czasem zapisu.
+~Nowy ruch po z4#Zdarzenie ma numer z2.
+~Potwierdzoną przyczynę opóźnienia#Nie podano przyczyny.
+}
+
+::NAT4_96_01_OCENA_STAN_HISTORIA_09::Jaki jest stan A i B w poprawionej wersji v2 zadania E {
+=12 i 11#E1 przeliczono jako dwa, E2 dodaje trzy do B.
+~9 i 14#To v1.
+~14 i 6#To stan początkowy.
+}
+
+::NAT4_96_01_OCENA_STAN_HISTORIA_10::Wariant F przeciwnego ruchu i v2 mają taki sam stan. Czy mają identyczne ruchy {
+=Nie#Korekta rekordu nie jest dodatkowym ruchem.
+~Tak#Historia jest odmienna.
+~Tak gdy suma 23#Suma nie wystarcza do odtworzenia historii.
+}
+
+::NAT4_96_01_OCENA_STAN_HISTORIA_11::Jaka jest różnica sumy K minus rejestr w zadaniu F {
+=minus jeden#K ma trzydzieści, rejestr trzydzieści jeden.
+~jeden#K jest mniejsze.
+~zero#Stany sumaryczne są różne.
+}
+
+::NAT4_96_01_OCENA_STAN_HISTORIA_12::Czy rozbieżność zadania F uprawnia do dopisania konkretnego ruchu wyjścia {
+=Nie, przyczyna nierozstrzygnięta#Brakuje informacji o przyczynie.
+~Tak zawsze#Różnica nie identyfikuje zdarzenia.
+~Tak, bez dodatkowych informacji#Zachowaj status niewiedzy.
+}
