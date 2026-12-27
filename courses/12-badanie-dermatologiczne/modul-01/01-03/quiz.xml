@@ -1,0 +1,258 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>1.3 / 1</text>
+    </name>
+    <questiontext>
+      <text>Która informacja jest objawem podmiotowym?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Świąd jest doznaniem. Liczba wyraża samoocenę.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Świąd 7/10 według badanego</text>
+      <feedback>
+        <text>Trafnie. Świąd jest doznaniem. Liczba wyraża samoocenę.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Widoczny strup</text>
+      <feedback>
+        <text>Spróbuj ponownie. Świąd jest doznaniem. Liczba wyraża samoocenę.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Ognisko szerokości 8 mm</text>
+      <feedback>
+        <text>Spróbuj ponownie. Świąd jest doznaniem. Liczba wyraża samoocenę.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>1.3 / 2</text>
+    </name>
+    <questiontext>
+      <text>Bąble pojawiają się od sześciu dni. O co dopytać?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Czas pojedynczego bąbla i całej choroby trzeba ustalić osobno.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Ile utrzymuje się jedna zmiana?</text>
+      <feedback>
+        <text>Trafnie. Czas pojedynczego bąbla i całej choroby trzeba ustalić osobno.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czy wszystkie trwają sześć dni, jak zakładamy?</text>
+      <feedback>
+        <text>Spróbuj ponownie. Czas pojedynczego bąbla i całej choroby trzeba ustalić osobno.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czy można pominąć chronologię?</text>
+      <feedback>
+        <text>Spróbuj ponownie. Czas pojedynczego bąbla i całej choroby trzeba ustalić osobno.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>1.3 / 3</text>
+    </name>
+    <questiontext>
+      <text>Co można ustalić z samego zdjęcia bez skali?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Zdjęcie pozwala ocenić widoczną powierzchnię.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Rozkład łuski</text>
+      <feedback>
+        <text>Trafnie. Zdjęcie pozwala ocenić widoczną powierzchnię.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tkliwość</text>
+      <feedback>
+        <text>Spróbuj ponownie. Zdjęcie pozwala ocenić widoczną powierzchnię.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Dokładną średnicę w mm</text>
+      <feedback>
+        <text>Spróbuj ponownie. Zdjęcie pozwala ocenić widoczną powierzchnię.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>1.3 / 4</text>
+    </name>
+    <questiontext>
+      <text>Pod pokrywą wykwitu o średnicy 3 mm widać przejrzysty płyn. Jak go nazwać?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Pęcherzyk zawiera płyn w ograniczonej przestrzeni.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Pęcherzyk</text>
+      <feedback>
+        <text>Trafnie. Pęcherzyk zawiera płyn w ograniczonej przestrzeni.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Grudka</text>
+      <feedback>
+        <text>Spróbuj ponownie. Pęcherzyk zawiera płyn w ograniczonej przestrzeni.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Bąbel pokrzywkowy</text>
+      <feedback>
+        <text>Spróbuj ponownie. Pęcherzyk zawiera płyn w ograniczonej przestrzeni.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>1.3 / 5</text>
+    </name>
+    <questiontext>
+      <text>Po utracie pokrywy pozostał powierzchowny ubytek ograniczony do naskórka. Jaka nazwa pasuje?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Owrzodzenie sięga głębiej niż naskórek.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Nadżerka</text>
+      <feedback>
+        <text>Trafnie. Owrzodzenie sięga głębiej niż naskórek.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Guzek</text>
+      <feedback>
+        <text>Spróbuj ponownie. Owrzodzenie sięga głębiej niż naskórek.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Owrzodzenie</text>
+      <feedback>
+        <text>Spróbuj ponownie. Owrzodzenie sięga głębiej niż naskórek.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>1.3 / 6</text>
+    </name>
+    <questiontext>
+      <text>Co wynika z obecności strupa?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Strup ma wiele możliwych przyczyn.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Na powierzchni zaschła wydzielina lub krew</text>
+      <feedback>
+        <text>Trafnie. Strup ma wiele możliwych przyczyn.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wcześniej zawsze był pęcherzyk</text>
+      <feedback>
+        <text>Spróbuj ponownie. Strup ma wiele możliwych przyczyn.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Potwierdzono zakażenie bakteryjne</text>
+      <feedback>
+        <text>Spróbuj ponownie. Strup ma wiele możliwych przyczyn.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>1.3 / 7</text>
+    </name>
+    <questiontext>
+      <text>Które miejsce wskazać na modelu przy podejrzeniu grzybicy skóry gładkiej do oceny mikologicznej?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Aktywny brzeg zwykle dostarcza odpowiedniego materiału.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Łuszczący się brzeg</text>
+      <feedback>
+        <text>Trafnie. Aktywny brzeg zwykle dostarcza odpowiedniego materiału.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyłącznie gładkie centrum</text>
+      <feedback>
+        <text>Spróbuj ponownie. Aktywny brzeg zwykle dostarcza odpowiedniego materiału.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Odległą zdrową skórę</text>
+      <feedback>
+        <text>Spróbuj ponownie. Aktywny brzeg zwykle dostarcza odpowiedniego materiału.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>1.3 / 8</text>
+    </name>
+    <questiontext>
+      <text>Narasta obrzęk języka i duszność bez wysypki. Co zrobić?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Brak wysypki nie wyklucza anafilaksji. Nie opóźniaj pomocy.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Natychmiast uruchomić pomoc ratunkową i procedurę anafilaksji</text>
+      <feedback>
+        <text>Trafnie. Brak wysypki nie wyklucza anafilaksji. Nie opóźniaj pomocy.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Poczekać na bąble</text>
+      <feedback>
+        <text>Spróbuj ponownie. Brak wysypki nie wyklucza anafilaksji. Nie opóźniaj pomocy.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Najpierw zrobić zdjęcie</text>
+      <feedback>
+        <text>Spróbuj ponownie. Brak wysypki nie wyklucza anafilaksji. Nie opóźniaj pomocy.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
