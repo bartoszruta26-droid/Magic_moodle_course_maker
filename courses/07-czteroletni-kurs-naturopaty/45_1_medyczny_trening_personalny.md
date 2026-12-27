@@ -127,6 +127,27 @@ Alternatywa tekstowa: wybierz format, przekaż informację, sprawdź sens parafr
 
 W fikcyjnym audycie dziesięciu kart organizacyjnych osiem zawiera potwierdzenie rozumienia terminu, sześć potwierdzenie rozumienia celu spotkania, a pięć zawiera oba potwierdzenia. Udziały to odpowiednio 80%, 60% i 50%; co najmniej jedno potwierdzenie ma 8+6−5 = 9 kart (90%). Nie są to dane rzeczywistych osób, nie oznaczają zgodności klinicznej ani efektywności treningu. Oceniamy dokumentację: poprawność obliczenia, odróżnienie braków od negatywnych odpowiedzi oraz bezpieczeństwo komunikacji. Brak potwierdzenia wymaga wyjaśnienia, nie automatycznego zakwalifikowania osoby.
 
+## 12. Pracownia H — czynność, uczestnictwo i warunki otoczenia
+
+[WHO: International Classification of Functioning, Disability and Health (ICF)](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/) [9] opisuje funkcjonowanie z uwzględnieniem uwarunkowań środowiskowych. [WHO: Towards a Common Language for Functioning, Disability and Health](https://www.who.int/docs/default-source/classification/icf/icfbeginnersguide.pdf) [10] pozwala odróżnić funkcje i struktury ciała, wykonywanie czynności, uczestniczenie w życiu oraz kontekst. To nie jest narzędzie do samodzielnej kwalifikacji do treningu klinicznego. W ramach kursu nie ustalamy kodów ICF rzeczywistych osób, nie dokonujemy oceny sprawności ani nie dobieramy ćwiczeń lub obciążenia.
+
+Prowadzący przekazuje opis fikcyjnej osoby, która chce ponownie uczestniczyć w spotkaniach grupy czytelniczej. Z dokumentu nie wiadomo, w jakim stopniu stan zdrowia wpływa na uczestnictwo, ale podano kłopot z dotarciem do budynku. Uczestnik rozpisuje trzy obszary: cel ważny dla osoby, barierę organizacyjną oraz potrzebę omówienia pozostałych okoliczności z właściwym specjalistą. Nie utożsamia samej możliwości dotarcia do budynku z pełnym uczestnictwem ani nie przypisuje braku uczestnictwa jednemu czynnikowi. Nie proponuje testu ruchowego; przygotowuje neutralną informację o potrzebie wyjaśnienia.
+
+| Karta | Modelowy opis | Kierunek dokumentacji |
+|---|---|---|
+| TP13 | Cel opisano jako parametr organizatora, nie preferencję osoby. | Wydziel zgłoszony cel codzienny od wskaźnika organizacyjnego. |
+| TP14 | Uczestnictwo ograniczone z powodu niedostępnego transportu. | Uwzględnij barierę otoczenia; nie przypisuj jej automatycznie stanowi zdrowia. |
+| TP15 | Liczba wyjść wzrosła po zmianie warunków dojazdu. | Zachowaj kontekst, nie wnioskuj o przyczynowym efekcie treningu. |
+| TP16 | Fikcyjna osoba zgłasza potrzebę innego formatu informacji. | Rozpoznaj ułatwienie dostępu bez oceny wartości i sprawności osoby. |
+| TP17 | Brakuje danych o niezbędnym wsparciu. | Oznacz niewiadomą, nie dobieraj samodzielnie klinicznej pomocy. |
+| TP18 | Opis zawiera nagłe ciężkie pogorszenie i planowane zajęcia. | Przy faktycznym zagrożeniu przerwij działanie i zapewnij pilną pomoc. |
+
+## 13. Pracownia I — kontrola celu funkcjonalnego i warunków
+
+Wymyślony rejestr obejmuje dwa plany organizacyjne, każdy zawiera pięć możliwych terminów uczestnictwa w neutralnym wydarzeniu. W modelu A cztery terminy były dostępne komunikacyjnie, a trzy z nich mają potwierdzenie uczestnictwa. W B wszystkie pięć było dostępnych, lecz trzy mają potwierdzenie uczestnictwa. W obu przypadkach potwierdzono 3/5 terminów (60%); wśród dostępnych odpowiednio 3/4 = 75% i 3/5 = 60%. Wskaźniki odnoszą się do fikcyjnej organizacji wydarzenia, nie sprawności, intensywności ruchu ani efektu zdrowotnego. Nie znamy przyczyn pozostałych braków. Zmiana dostępności może zmienić warunki realizacji celu, ale nie jest automatycznie dowodem klinicznej poprawy.
+
+Uczestnik przygotowuje czteropolową notatkę: cel osoby, sytuacja otoczenia, potwierdzony udział i pytanie do właściwego zespołu. Podczas oceny sprawdzane są rozróżnienia, poprawność arytmetyki i zakres odpowiedzialności. Nie prowadzimy rzeczywistej oceny, nie wskazujemy obciążeń ani urządzeń rehabilitacyjnych. Istniejący animowany H5P jest powtórzeniem mapy celu, planu, zapisu i przeglądu.
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia. Prawo wykonywania zawodu – fizjoterapeuci. https://www.gov.pl/web/zdrowie/prawo-wykonywania-zawodu-fizjoterapeuci
@@ -139,5 +160,8 @@ W fikcyjnym audycie dziesięciu kart organizacyjnych osiem zawiera potwierdzenie
 
 7. AHRQ. [Use the Teach-Back Method: Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN, wyd. 3.
 8. AHRQ. [The Teach-Back Method Poster](https://www.ahrq.gov/health-literacy/improve/precautions/tool5a.html), EN, 2024.
+
+9. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/), EN.
+10. WHO. [Towards a Common Language for Functioning, Disability and Health](https://www.who.int/docs/default-source/classification/icf/icfbeginnersguide.pdf), EN. Odsyłacze odczytano 27.12.2026.
 
 Źródła sprawdzono 24.12.2026; nowe odsyłacze odczytano 27.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i próbnego importu Moodle.
