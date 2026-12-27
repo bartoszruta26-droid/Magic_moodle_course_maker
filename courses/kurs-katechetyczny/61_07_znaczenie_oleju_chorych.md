@@ -130,6 +130,43 @@ KPK, kan. 1001–1004 [6] zawiera normy o trosce duszpasterskiej, szafarzu i prz
 
 W ocenie przyznaj dwa punkty za rozróżnienie źródła i własnego objaśnienia, dwa za ograniczenie kompetencji, dwa za poszanowanie woli i dwa za prawidłowe rozpoznanie sytuacji zagrożenia. Zachowujemy H5P o czterech pojęciach; nie wykonujemy ani nie symulujemy obrzędu.
 
+## 6.3. Pracownia E — od źródła teologicznego do informacji o pomocy
+
+W [KKK 1499](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5.index.html) [12] troska całego Kościoła o chorych zostaje powiązana z Chrystusem cierpiącym i uwielbionym. Nauczanie nie redukuje człowieka do jego choroby, nie pozwala również traktować oleju jako produktu gwarantującego określony wynik zdrowotny. W pracowni uczestnik uczy się przygotować odpowiedź na pytania o znaczenie znaku i dostęp do informacji, nie wydaje oceny dotyczącej uprawnienia do sakramentu. Istotna jest różnica między tym, co stanowi nauczanie Kościoła, a tym, w jaki sposób konkretna osoba rozumie swoje doświadczenie. Prawdziwa relacja o cierpieniu nie jest materiałem, który grupa kursowa ma oceniać.
+
+### Stacja E1. Rozróżnienie opisów i statusu źródła
+
+Prowadzący daje trzy fikcyjne materiały: kartę z odsyłaczem do Katechizmu, ogłoszenie o kontakcie do duszpasterza oraz reklamę produktu z obietnicą określonej poprawy zdrowia. Każdy materiał ma innego adresata i status. Katechizm objaśnia znaczenie sakramentalne; ogłoszenie dotyczy organizacji kontaktu; reklama wymaga odrębnej oceny i nie może czerpać wiarygodności z samego powołania się na znak liturgiczny. W zadaniu nie zakładamy, że jakikolwiek produkt leczniczy jest tożsamy z olejem używanym w liturgii, nie przygotowujemy mieszanek, nie dotykamy osób i nie organizujemy kontaktu.
+
+| Materiał | Pytanie do źródła | Granica |
+|---|---|---|
+| Katechizm | Co wyjaśnia o znaku w perspektywie wiary? | Nie jest pomiarem klinicznym. |
+| Kodeks prawa kanonicznego | Kto według normy rozstrzyga określony zakres? | Nie upoważnia kursanta do posługi. |
+| Ogłoszenie organizacyjne | Gdzie i w jakiej formie można uzyskać informację? | Nie jest decyzją duszpasterską dotyczącą osoby. |
+| Reklama | Jak uzasadniono deklarację właściwości? | Nie utożsamiać jej z nauczeniem Kościoła. |
+
+### Stacja E2. Odróżnienie zgłoszonej potrzeby od samodzielnego rozstrzygnięcia
+
+W [KPK, kan. 1006](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html) [6] zawarto szczególną normę dotyczącą osób chorych, które przynajmniej w sposób domyślny prosiły o sakrament, kiedy pozostawały w pełni władz. Norma należy do porządku kanonicznego Kościoła łacińskiego. Nie daje osobie prowadzącej katechezę prawa do oceniania stanu świadomości lub woli konkretnej osoby, nie pozwala też traktować nieznanej woli jako prośby. Jeśli w fikcyjnej karcie zapisano różne relacje o potrzebach duchowych, uczestnik odróżnia ich źródło i wskazuje możliwość uzyskania właściwej informacji od duszpasterza, bez zastępowania profesjonalnej opieki zdrowotnej.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| OE1 | Materiał teologiczny przedstawiono jako certyfikat właściwości chemicznych oleju. | Rozdzielić rodzaje informacji i odrzucić taki wniosek. |
+| OE2 | W karcie brak wiadomości o tym, czego osoba chce. | Oznaczyć brak; nie domniemywać woli. |
+| OE3 | Katecheta powołuje się na jeden kanon, aby samodzielnie oceniać indywidualną sytuację. | Odróżnić znajomość tekstu od kompetencji do posługi i decyzji. |
+| OE4 | Ogłoszenie pomocy duchowej wymaga udostępnienia historii choroby całej wspólnocie. | Rozdzielić potrzebną informację od danych prywatnych. |
+| OE5 | Osoba pyta o pomoc duchową, lecz organizator uzależnia ją od dodatkowych deklaracji. | Nie tworzyć arbitralnego warunku; zapewnić możliwość właściwego kontaktu. |
+| OE6 | Fikcyjna karta zawiera nagły stan zagrożenia, a prowadzący chce najpierw zakończyć zajęcia. | W realnym zagrożeniu niezwłoczna odpowiednia pomoc alarmowa, 112. |
+
+### Stacja E3. Audyt dostępności informacji
+
+W fikcyjnym rejestrze 16 ogłoszeń 12 zawiera aktualną datę kontroli, 10 właściwy kontakt, a 8 oba pola. Udziały to 75%, 62,5% i 50%; co najmniej jedno pole: 12 + 10 − 8 = 14/16 (87,5%); dwa ogłoszenia nie zawierają żadnego. To ocena jakości dokumentów, nie statystyka uczestnictwa w sakramentach, wiary czy stanu zdrowia. W ćwiczeniu nie wykonuje się telefonów i nie sprawdza realnych odbiorców. Zespół ma wskazać braki wymagające potwierdzenia przez organizatora.
+
+### Stacja E4. Komunikat wolny od przymusu
+
+Przygotuj jednozdaniowy opis: „W nauczaniu Kościoła olej chorych jest znakiem sakramentalnym; jeśli chcesz uzyskać informacje o posłudze, możesz zwrócić się do właściwego duszpasterza”. Drugi komunikat dotyczy odrębnie właściwej pomocy zdrowotnej; nie obiecuj wyleczenia ani nie uzależniaj opieki od odpowiedzi na zaproszenie. [Dignitatis humanae 2](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html) [13] podkreśla godność i wolność w sprawach religijnych. Ocena dotyczy sześciu kart, arytmetyki i jasności komunikatu, nie osobistej wiary lub doświadczeń. Współczucie, wsparcie duszpasterskie i pomoc medyczna nie są zamienne.
+
+
 ## 7. Bibliografia
 
 1. KKK. [Its Foundations in the Economy of Salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), 1500–1513, EN.
@@ -144,5 +181,8 @@ W ocenie przyznaj dwa punkty za rozróżnienie źródła i własnego objaśnieni
 9. Paweł VI. [Sacram unctionem infirmorum](https://www.vatican.va/content/paul-vi/la/apost_constitutions/documents/hf_p-vi_apc_19721130_sacram-unctionem.html), LA.
 10. KKK. [Who Receives and Who Administers This Sacrament?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html), 1514–1516, EN.
 11. Leon XIV. [34th World Day of the Sick 2026](https://www.vatican.va/content/leo-xiv/en/messages/sick/documents/20260113-messaggio-giornata-malato.html), EN.
+
+12. KKK. [The Anointing of the Sick](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5.index.html), 1499, EN.
+13. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2, EN.
 
 Źródła odczytano 27.12.2026; publiczne odsyłacze bez reprodukcji grafik. Materiał do recenzji i dalszej rozbudowy.
