@@ -10,3 +10,5 @@ Linki zweryfikowano 27.12.2026; nie kopiowano fotografii ani treści. Brak potwi
 - [DermNet – Digital cameras in dermatology](https://dermnetnz.org/topics/digital-cameras) (EN): omówienie wpływu jakości obrazu na zapis. Odczyt obu źródeł 27.12.2026; bez kopiowania zdjęć, bez testowania procedur klinicznych.
 
 - [NICE CG183, zalecenia 1.2.3–1.2.5](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=16) (EN) i [QS97](https://www.nice.org.uk/guidance/qs97/resources/drug-allergy-pdf-2098974079429#page=4) (EN): źródła dotyczące struktury dokumentacji i statusu podejrzenia. Odczyt 27.12.2026; bez reprodukcji dokumentów.
+
+- [NICE CG57, sekcja 1.2](https://www.nice.org.uk/guidance/cg57/chapter/Recommendations) (EN): porównanie chronologii objawów i wpływu na codzienne funkcjonowanie w określonej populacji. Sprawdzono 27.12.2026; odsyłacz bez reprodukcji.

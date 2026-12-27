@@ -88,3 +88,30 @@ Na fikcyjnej karcie zapisano rozpoczęcie stosowania produktu X dnia 2 maja, poj
 ## Stacja L. Wersja notatki po uzyskaniu nowych danych
 
 Wersja A zapisuje daty z pierwszej rundy. Wersja B uzupełnia źródło informacji o produkcie Y, lecz daty nadal są nieustalone. Poprawną zmianą jest dodanie nowej informacji i pozostawienie niewiadomej, a nie zastąpienie całej notatki domniemaną diagnozą. Po dwa punkty za CH19–24 i cztery za chronologię z ograniczeniami. Źródłem do dyskusji pozostaje [NICE CG183](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=16); nie oceniamy rzeczywistych reakcji. H5P pozostaje powiązany z warsztatem, a karty stanowią jego tekstowe uzupełnienie.
+
+
+## Stacja M. Dwie osie przebiegu funkcjonalnego
+
+W modelu zgłoszono zmianę skórną przez trzy dni. Opis widocznych cech powstał w dniu rozmowy; informacja o trudnościach w zasypianiu obejmuje trzy poprzednie noce. Zespół nie łączy tych informacji w jeden wskaźnik. Na karcie zaznacza moment obserwacji, okres relacji i rodzaj konsekwencji dla funkcjonowania. W drugiej rundzie otrzymuje odmienną relację dwóch fikcyjnych informatorów. Każdy opis zachowuje własne źródło, bez uśredniania sprzecznych wypowiedzi. Pytanie do dyskusji: czy różnica może wynikać z różnych zakresów obserwacji, a nie z błędu jednego rozmówcy? Nie przypisujemy diagnoz ani nie prowadzimy wywiadu z prawdziwymi dziećmi.
+
+| Pole | Modelowy zapis | Wymagane rozróżnienie |
+|---|---|---|
+| Wygląd | Obserwacja dnia rozmowy | Stan w określonym momencie |
+| Świąd | Relacja z ostatnich dni | Objaw i okres, którego dotyczy |
+| Sen | Trudności w dwóch opisanych nocach | Nie całkowity czas trwania zmian |
+| Codzienność | Zgłoszenie trudności w zabawie | Wpływ na aktywność, nie rozpoznanie |
+
+## Stacja N. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| CH25 | Aktualny opis ma charakter łagodny, lecz relacja wskazuje na poprzednie noce z problemami ze snem. | Zachować odrębne informacje, nie wykluczać wpływu na funkcjonowanie. |
+| CH26 | Jedna karta opisuje ostatni dzień, druga kilka tygodni. | Zaznaczyć różne ramy czasowe, nie porównywać bezpośrednio wartości. |
+| CH27 | Nie odnotowano snu; w podsumowaniu wpisano „bez trudności”. | Oznaczyć brak danych, nie wynik ujemny. |
+| CH28 | Relacje dziecka i opiekuna dotyczą różnych pór dnia. | Oznaczyć źródło i okres każdej relacji; nie uznawać jednej za fałszywą. |
+| CH29 | Narzędzie dotyczące dzieci z określoną chorobą zastosowano do innych grup wiekowych i problemów bez sprawdzenia zakresu. | Wskazać konieczność weryfikacji przeznaczenia narzędzia. |
+| CH30 | Osoba zgłasza znaczne ograniczenia funkcjonowania pomimo mało wyraźnego wyglądu zmiany. | Przyjąć relację bez bagatelizowania i przekazać ją do właściwej oceny. |
+
+## Stacja O. Rachunek kompletności okresów
+
+Na 18 fikcyjnych kartach 14 ma oznaczony dzień obserwacji, 12 okres relacji o funkcjonowaniu, 10 oba pola. Oba: 10/18 ≈ 55,6%; przynajmniej jedno: 16/18 ≈ 88,9%, dwie nie mają żadnego. Tylko dzień ma 4, tylko okres 2; 10 + 4 + 2 + 2 = 18. Wyniki dotyczą kompletności fikcyjnych kart, nie nasilenia choroby. Po dwa punkty za każdą kartę, cztery za obliczenia oraz wskazanie ograniczenia. Źródło: [NICE CG57, sekcja 1.2](https://www.nice.org.uk/guidance/cg57/chapter/Recommendations). H5P pozostaje powiązany z warsztatem, a karty stanowią rozszerzenie tekstowe.

@@ -39,6 +39,10 @@ W wywiadzie należy odróżniać czas pojawienia się zmian skórnych i czas roz
 
 W przypadku modelowych zapisów różnica dat pomaga jedynie odtworzyć znaną część historii. Nie należy samodzielnie odstawiać, zastępować lub ponownie podawać preparatu w celu weryfikacji. Wątpliwości wymagają oceny właściwego lekarza lub farmaceuty; przy rzeczywistym ciężkim nagłym pogorszeniu należy skorzystać z natychmiastowej pomocy alarmowej. [NICE QS97][7] przedstawia znaczenie uporządkowanego przekazywania informacji specjalistycznej i odróżnia podejrzenie od nowego rozpoznania. Karty w tym kursie nie zawierają nazw rzeczywistych leków ani dawek.
 
+### 3.1.3.3. Przebieg zmian a przebieg ograniczeń codziennych
+
+Stan skóry widoczny podczas konsultacji jest informacją o konkretnym momencie, a relacja o świądzie, śnie i codziennym funkcjonowaniu może dotyczyć innego przedziału. [NICE CG57, 1.2][8] dla dzieci poniżej 12 lat z atopowym zapaleniem skóry podkreśla, że nasilenie fizyczne choroby nie musi odpowiadać stopniowi wpływu na jakość życia. W tym kontekście wytyczna omawia m.in. narzędzia odnoszące się do poprzednich trzech dni i nocy. Nie należy przenosić ich mechanicznie na wszystkie choroby i grupy wiekowe. W wywiadzie warto określić ramy czasowe relacji, źródło informacji oraz obszar funkcjonowania, na którym koncentruje się pytanie. Nie uznajemy łagodnego wyglądu skóry za dowód braku problemów, ani nie wyprowadzamy stopnia choroby z pojedynczego zgłoszenia o śnie. Słuchacz nie przeprowadza rzeczywistej oceny dziecka i nie stosuje narzędzi do diagnozy ani kwalifikacji terapii.
+
 ```mermaid
 flowchart LR
  A[Pierwsza obserwacja] --> B[Opis kolejnych zmian]
@@ -71,3 +75,7 @@ Alternatywa tekstowa: pierwsza obserwacja, kolejne zmiany, okres poprawy lub ust
 [4]: https://dermnetnz.org/topics/digital-cameras
 [1]: https://dermnetnz.org/cme/teledermatology-skin-cancer/skin-lesion-history
 [2]: https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer
+
+8. NICE. [Atopic eczema in under 12s, CG57, sekcja 1.2][8], EN, odczyt 27.12.2026.
+
+[8]: https://www.nice.org.uk/guidance/cg57/chapter/Recommendations#assessing-severity-psychological-and-psychosocial-wellbeing-and-quality-of-life
