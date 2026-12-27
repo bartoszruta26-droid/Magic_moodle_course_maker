@@ -64,6 +64,8 @@
 - Skóra i perfuzja
 - Żyły szyjne
 
+[Wykład 3.1](modul-03/03-01/rozdzial.md) · [Praktyka](modul-03/03-01/praktyka.md) · [Karta prowadzącego](modul-03/03-01/prowadzacy.md) · [Media i H5P](modul-03/03-01/media.md)
+
 ### 3.2. Tętno i ciśnienie
 
 - Porównanie kończyn
