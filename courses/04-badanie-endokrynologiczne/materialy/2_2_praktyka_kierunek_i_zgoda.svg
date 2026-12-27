@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Kierunek twierdzenia a wspólny znak druku</title>
+<desc id="desc">W modelu W t=1 i c=2. U ma t+c=3, v ma minus t+c=1. Połączenie dwóch zapisów daje połowę różnicy 1 i połowę sumy 2. Druga koperta z u=3 i v=-3 ma t=3 i c=0.</desc>
+<rect width="1000" height="620" rx="20" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="52" font-weight="bold" font-size="29">Wspólny znak nie jest wspólną treścią</text>
+<text x="35" y="84" font-size="19">Fikcyjna reguła druku, nie skala odpowiedzi osób.</text>
+<rect x="35" y="112" width="450" height="180" rx="14" fill="#dbeafe" stroke="#455e79"/>
+<text x="55" y="150" font-size="25" font-weight="bold">P: u = t + c</text>
+<rect x="55" y="174" width="110" height="42" rx="5" fill="#93c5fd"/><text x="72" y="202" font-size="22">+1</text>
+<text x="176" y="202" font-size="22">+</text>
+<rect x="210" y="174" width="150" height="42" rx="5" fill="#fcd34d"/><text x="235" y="202" font-size="22">+2</text>
+<text x="380" y="202" font-size="24" font-weight="bold">= 3</text>
+<text x="55" y="258" font-size="19">Kierunkowe t oraz wspólne c.</text>
+<rect x="515" y="112" width="450" height="180" rx="14" fill="#fef3c7" stroke="#455e79"/>
+<text x="535" y="150" font-size="25" font-weight="bold">M: v = −t + c</text>
+<rect x="535" y="174" width="110" height="42" rx="5" fill="#93c5fd"/><text x="552" y="202" font-size="22">−1</text>
+<text x="656" y="202" font-size="22">+</text>
+<rect x="690" y="174" width="150" height="42" rx="5" fill="#fcd34d"/><text x="715" y="202" font-size="22">+2</text>
+<text x="860" y="202" font-size="24" font-weight="bold">= 1</text>
+<text x="535" y="258" font-size="19">Kierunek odwrotny, wspólne c.</text>
+<rect x="35" y="315" width="930" height="145" rx="14" fill="#fff" stroke="#455e79"/>
+<text x="55" y="352" font-size="23" font-weight="bold">Odejmowanie eliminuje c; dodawanie eliminuje t.</text>
+<text x="55" y="399" font-size="23">t = (3 − 1)/2 = 1</text>
+<text x="525" y="399" font-size="23">c = (3 + 1)/2 = 2</text>
+<rect x="35" y="480" width="930" height="100" rx="14" fill="#dcfce7" stroke="#455e79"/>
+<text x="55" y="515" font-size="21">Ta sama wartość u = 3 w drugiej kopercie, lecz v = −3.</text>
+<text x="55" y="550" font-size="21">Wówczas t = 3, c = 0. Jeden surowy znak nie rozstrzyga.</text>
+<text x="35" y="607" font-size="15">Kolor jest pomocą, wszystkie liczby i kierunki podano tekstowo.</text>
+</g>
+</svg>

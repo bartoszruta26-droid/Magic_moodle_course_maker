@@ -1,0 +1,71 @@
+::ENDO_FORM_02_02_01_w::W modelu W u to 3, v to 1. Jaki jest składnik t? {
+=1#Połowa różnicy 3 i 1.
+~2#To c, połowa sumy.
+~3#To surowe u.
+}
+
+::ENDO_FORM_02_02_02_c::W modelu W u to 3, v to 1. Jaki jest c? {
+=2#Połowa sumy 3 i 1.
+~1#To t.
+~0#Oba znaki mają dodatnią sumę.
+}
+
+::ENDO_FORM_02_02_03_A::Dla u i v równych 2, jaki jest t? {
+=0#Różnica wynosi zero.
+~2#To c.
+~4#To suma bez dzielenia.
+}
+
+::ENDO_FORM_02_02_04_kierunek::Co należy zrobić z v po sprowadzeniu M do osi P w symetrycznym modelu? {
+=Zmienić znak#Tak, porównujemy u z przeciwnym v.
+~Zostawić każdą liczbę bez zmiany#To surowy zapis.
+~Automatycznie wpisać zero#Brak takiego założenia.
+}
+
+::ENDO_FORM_02_02_05_B::Trzy u równe 3 i jedno v równe minus 1. Jaka średnia po ujednoliceniu M? {
+=2,5#Suma 3+3+3+1 podzielona przez 4.
+~2#To wynik równych wag kierunków.
+~1#To jedno ujednolicone v.
+}
+
+::ENDO_FORM_02_02_06_wagi::Dlaczego równe wagi kierunków dają t w tej konstrukcji? {
+=Wspólny składnik c znosi się po zmianie znaku M#Tak, przy symetrii.
+~Kopie stają się niezależne#Nie, są odpisami.
+~Każda para zdań ma taką samą treść#Nie, trzeba ją sprawdzić.
+}
+
+::ENDO_FORM_02_02_07_C2::L na lewo od R i R poniżej L. Czy to ścisłe przeciwne kierunki jednej osi? {
+=Nie, odnoszą się do dwóch osi#Tak.
+~Tak, bo zmieniono kolejność liter#Nie, zmieniono też relację.
+~Tak, bo dotyczą tego samego rysunku#To nie wystarcza.
+}
+
+::ENDO_FORM_02_02_08_C4::L ciemniejszy od R oraz R jaśniejszy od L. Co opisują? {
+=Tę samą relację#Tak, odwrócono kolejność wraz ze słowem.
+~Przeciwną ścisłą relację#Nie, znaczenie pozostało takie samo.
+~Inne wydania#Nie podano zmian wydania.
+}
+
+::ENDO_FORM_02_02_09_C5::Czy przeciwna ścisła relacja i logiczne dopełnienie zawsze są równoważne przy możliwej równości? {
+=Nie#Dopełnienie może obejmować równość.
+~Tak#Równość może należeć tylko do dopełnienia.
+~Zależy tylko od liczby kopii#Nie, zależy od zakresu znaczenia.
+}
+
+::ENDO_FORM_02_02_10_D1::U wynosi 3, v nieznane. Czy t określony jednoznacznie? {
+=Nie#Istnieją różne zgodne pary t,c.
+~Tak, t to 3#To tylko możliwy wariant.
+~Tak, t to zero#Również tylko wariant.
+}
+
+::ENDO_FORM_02_02_11_D3::Przy niesymetrycznej regule u to t+c, v to przeciwne t plus 2c, odczyt 3,1 daje c: {
+=4/3#Suma obu równań wynosi 3c.
+~2#To wynik dawnej symetrii.
+~1#Nie spełnia obu równań.
+}
+
+::ENDO_FORM_02_02_12_granice::Co opisuje składnik c w tym zadaniu? {
+=Umowną wspólną część reguły druku#Tak, nie miarę osoby.
+~Cechę respondentów#Nie, nie było respondentów.
+~Wynik wywiadu medycznego#Nie wykonywano wywiadu.
+}
