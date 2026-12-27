@@ -65,6 +65,61 @@ C. W populacji obserwuje się zmianę częstości wariantów dziedzicznych.
 
 Zadaniem studentów jest wskazanie, dlaczego A, B, C nie są wymienne; każda grupa danych ma własne procedury i ograniczenia. Przypisz do nich sposób sprawdzenia, np. porównanie sekwencji, kontrolę datowania czy powtórzenie pomiarów populacji. Nie przedstawiaj pojedynczej analogii z kartkami jako pełnego dowodu historii życia.
 
+### 4.1. 🧬 Podobieństwo, homologia i konwergencja: czego dowodzi określona cecha?
+
+W poprzednim ćwiczeniu posługiwaliśmy się kartkami przedstawiającymi liczebności wariantów. Tutaj pytamy o odmienny rodzaj danych: podobieństwo budowy. Porównanie dwóch obiektów może dotyczyć kształtu zewnętrznego, funkcji, położenia części lub historii ich powstania. Te pytania nie są tożsame.
+
+W biologii ewolucyjnej **homologią** nazywa się odpowiedniość cechy wynikającą ze wspólnego pochodzenia ewolucyjnego. **Analogia** w tym kontekście odnosi się do podobieństwa funkcji, które nie powstało przez odziedziczenie tej samej cechy funkcjonalnej od wspólnego przodka. **Konwergencja** jest procesem, w którym podobne cechy wykształcają się niezależnie w różnych liniach. Nie chodzi o to, że organizmy mają zamiar upodobnić się do innych. Dobrym przykładem rozróżnienia poziomów są ptasie i nietoperze skrzydła: układ kości kończyn przednich obu grup wywodzi się ze wspólnego przodka, ale zdolność aktywnego lotu z wykorzystaniem tych kończyn wykształciła się odrębnie. Dlatego pytanie „czy te struktury są homologiczne?” wymaga doprecyzowania, jaki dokładnie element porównujemy. Zobacz *OpenStax Biology 2e*, rozdz. 20.2.
+
+Karol Darwin w rozdziale XIII pierwszego wydania *On the Origin of Species* (1859) przedstawia znaczenie podobieństw budowy dla rozpoznawania pokrewieństwa i odróżnia cechy analogiczne od danych dotyczących pochodzenia. Jest to źródło historyczne teorii, nie nieomylna formuła współczesnej biologii. Współczesny zakres wiedzy o ewolucji opisują między innymi National Academies w *Science, Evolution, and Creationism* (2008) oraz podręczniki biologiczne, rozwijające podstawy porównania w świetle metod filogenetycznych, danych molekularnych i paleontologicznych. Poniższe kartki są wyłącznie autorskim modelem rozróżniania typów odpowiedzi, nie dowodem historii jakiegokolwiek organizmu.
+
+| Pytanie | Potrzebny rodzaj informacji |
+|---|---|
+| Czy elementy są podobne z wyglądu? | Opis porównywalnych elementów z wyraźnie wskazaną cechą. |
+| Czy spełniają podobną funkcję? | Dane o tym, co robią w określonym kontekście. |
+| Czy dana cecha pochodzi z tej samej cechy wspólnego przodka? | Dowody historycznego pokrewieństwa analizowane na poziomie tej konkretnej cechy. |
+| Czy podobieństwo powstało niezależnie? | Rekonstrukcja historii cechy w rozpatrywanych liniach; sam widoczny efekt nie rozstrzyga. |
+
+Homologia nie jest stopniem podobieństwa. Nawet jeśli wygląd dwóch odziedziczonych elementów jest dziś odmienny, określona odpowiedniość historyczna może istnieć. Analogicznie, wyraźne podobieństwo może wymagać innego wyjaśnienia. Nie należy jednak zastępować całej współczesnej metody badawczej prostą regułą: każda różnica oznacza odrębne pochodzenie albo każde podobieństwo oznacza wspólne pochodzenie. To właśnie przedmiot badania, a nie automatyczna reguła wnioskowania.
+
+![Cztery karty: postać, funkcja, wspólne źródło, niezależna zmiana](homologia-funkcja-historia.svg)
+
+```mermaid
+flowchart TD
+ A[Określ porównywaną cechę] --> B[Podobieństwo formy]
+ A --> C[Podobieństwo funkcji]
+ B --> D[Dane o historii]
+ C --> D
+ D --> E[Hipoteza o pochodzeniu cechy]
+ E --> F[Granice wniosku]
+```
+
+Alternatywa: najpierw ustalamy cechę; odrębnie rozważamy formę i funkcję. Pytanie historyczne wymaga własnych danych. [Animacja czterech faz](homologia-funkcja-historia.gif) oraz [nieoperacyjny projekt H5P](homologia-funkcja-historia-storyboard.md) obrazują tę sekwencję; tekst i nieruchoma ilustracja pozwalają pracować bez animacji.
+
+#### 🧪 Rozwiązany przykład: fikcyjny katalog kształtów
+
+Archiwum papierowych projektów A i B zawiera wspólną kartę wyjściową S złożoną z prostokąta i koła. Według zachowanych fikcyjnych notatek obaj projektanci otrzymali jej kopię; w A koło oznaczono następnie jako symbol wejścia, w B jako symbol zakończenia. Projekt C pochodzi z niezależnej karty wyjściowej mającej trójkąt, który później zmieniono na koło oznaczające wejście. W szkicu C funkcja końcowego koła odpowiada funkcji koła w A.
+
+Czy wszystkie trzy koła są identyczne pod względem pochodzenia? Nie wynika to z ich formy. W ramach **papierowego modelu** A i B zachowały symbol z karty S, choć później nadano mu różne funkcje. A i C przypisują symbolowi podobną funkcję, ale fikcyjna dokumentacja opisuje odmienne historie jego powstania. Zatem format symbolu, obecna funkcja i historia są trzema odrębnymi polami. Gdyby wykaz źródeł zaginął, na podstawie samych końcowych kart nie można byłoby jednoznacznie odtworzyć podanej historii. W biologii porównanie wymaga rzeczywistych danych, a nie katalogu projektów wykonanych przez osoby. Nie należy przenosić ludzkich intencji projektantów na mechanizmy ewolucji.
+
+#### ✍️ Praca własna
+
+1. **Ta sama forma, inna funkcja.** Karta X i Y zawierają kwadrat. W X oznacza początek, w Y koniec. W fikcyjnym archiwum obu kart wskazano wspólny wcześniejszy kwadrat. Wypełnij pola „forma”, „funkcja”, „historia”. Wyjaśnij, dlaczego różnej funkcji nie należy automatycznie uznać za dowód przeciw wspólnemu źródłu.
+2. **Ta sama funkcja, brak historii.** Karty P i Q mają strzałkę oznaczającą wejście, bez wcześniejszego wykazu. Napisz dwa możliwe, odmienne opisy ich historii zgodne z tym stanem. Oznacz, które twierdzenie jest stwierdzeniem o końcowych kartach, które hipotezą. Nie rozstrzygaj na podstawie podobieństwa samego wyglądu.
+3. **Poziom porównania.** Dwie karty mają wspólne pochodzenie układu prostokątów, ale niezależnie dodano okrągłe oznaczenia. Zapisz dwie odpowiedzi na pytanie o wspólną historię: jedną dotyczącą układu, drugą dotyczącą oznaczenia. Wyjaśnij, dlaczego odpowiedzi nie muszą sobie przeczyć.
+4. **Przeniesienie do dialogu.** Fikcyjna notatka brzmi: „Obie karty wyglądają podobnie, zatem wykazano określone stanowisko metafizyczne o świecie”. Ułóż odpowiedź odróżniającą informację o strukturze, argument dotyczący historii oraz dodatkową rację potrzebną do wniosku metafizycznego. Nie oceniaj przekonań autora notatki.
+
+#### ✅ Klucz i rubryka
+
+1. Forma jednakowa, funkcja różna, znane wspólne źródło tej cechy w modelu. Różna funkcja może pojawić się po rozejściu historii.
+2. Wspólna wcześniejsza strzałka albo niezależne sporządzenie podobnych oznaczeń. Obie są możliwościami; zapis na kartach potwierdza podobną funkcję, nie jej pochodzenie.
+3. Układ prostokątów ma udokumentowaną wspólną historię. Okrągłe znaczniki powstały niezależnie. Wypowiedzi odnoszą się do innych elementów.
+4. Podobieństwo jest przesłanką dotyczącą określonych cech. Wniosek o historii wymaga analizy danych historycznych; wniosek metafizyczny wymaga odrębnej argumentacji. Nie wynika sam z porównania form.
+
+Samokontrola: jeden punkt za prawidłowe rozróżnienie cechy i jeden za uzasadnienie granicy wniosku w każdym zadaniu (0–8). Wynik pomocniczy, bez zmiany formalnego oceniania. W porządku teologicznym Jan Paweł II w przemówieniu do Papieskiej Akademii Nauk 22.10.1996 podjął relację teorii ewolucji do chrześcijańskiej antropologii. Rozróżnienie metod w tym źródle nie oznacza odrzucenia danych biologicznych ani uznania każdego filozoficznego komentarza do biologii za nauczanie Kościoła.
+
+**Źródła i multimedia:** [Darwin, Origin, 1859, rozdz. XIII, Darwin Online](https://darwin-online.org.uk/content/contentblock?basepage=1&itemID=F373&viewtype=text); [OpenStax Biology 2e, 20.2](https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships); [National Academies, Science, Evolution, and Creationism](https://www.nationalacademies.org/publications/11876); [Jan Paweł II, 22.10.1996, Papieska Akademia Nauk](https://www.pas.va/en/magisterium/saint-john-paul-ii/1996-22-october.html). Publiczne filmy: [Benjamin Burger, What is convergent evolution?](https://www.youtube.com/watch?v=2_qmuVv9Wqg), Utah State University, USA EN, ok. 2016; [Daniel Tyborowski, Convergent Evolution in Geological Time](https://www.youtube.com/watch?v=ofXMxUEb4wo), Uniwersytet Warszawski, Polska, wykład 29.10.2025, opis EN, języka dźwięku nie zweryfikowano; [Evolución y Cordados](https://www.youtube.com/watch?v=qgPMRrxTO-g), opis ES, ok. 2020, dokładny autor i region niepotwierdzone. Materiały służą wyłącznie objaśnieniu pojęć; nie są źródłem oficjalnego nauczania katolickiego. Odtworzenia i licencji ponownego użycia nie sprawdzono, niczego nie skopiowano.
+
 ## 5. Warsztat C. Kosmologia: co widzimy, co wnioskujemy?
 
 **Materiał źródłowy do warsztatu:** [Wywiad z Georges'em Lemaître'em (1964) – karta analizy filmu i transkrypcji](video-01/instructions.md). Nagranie pozostaje na stronie wydawcy; dostępna jest alternatywa tekstowa.
