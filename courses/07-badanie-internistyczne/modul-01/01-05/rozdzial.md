@@ -21,7 +21,7 @@ Komunikacja pozwala ustalić, jakie pytania osoba wnosi do kontaktu z zespołem,
 
 ## 3. Zastosowanie
 
-[Pracownia komunikacji](praktyka.md) zawiera dziewięć stacji, osiemnaście kart i ćwiczenia z dokumentacji.
+[Pracownia komunikacji](praktyka.md) zawiera dwanaście stacji, dwadzieścia cztery karty i ćwiczenia z dokumentacji.
 [Karta prowadzącego](prowadzacy.md) określa kryteria oceny.
 [Multimedia i H5P](media.md) zawierają interaktywną mapę, animację oraz zadania z wyjaśnieniami.
 
@@ -54,6 +54,21 @@ Rozmowa o wynikach i rokowaniu wymaga określenia źródła, rodzaju miary oraz 
 
 W zadaniach nie formułujemy indywidualnych zaleceń i nie oceniamy decyzji terapeutycznych. Zamiast układać zdania perswazyjne, porządkujemy aktualne, już potwierdzone informacje oraz pytania do uprawnionego personelu.
 
+## 6. Pytania, które pozostają otwarte
+
+W badaniu internistycznym wiele pytań może pojawić się dopiero podczas rozmowy. [AHRQ, Encourage Questions, Tool 14](https://www.ahrq.gov/health-literacy/improve/precautions/tool14.html) [9] podkreśla potrzebę tworzenia warunków sprzyjających zadawaniu pytań. Cisza może wynikać z różnych przyczyn; nie dowodzi ani pełnego zrozumienia, ani rezygnacji z dalszej informacji. Właściwa reakcja to zapewnienie dostępnego sposobu zgłoszenia pytania i rozróżnienie tego, na co można odpowiedzieć teraz, od tego, co należy przekazać uprawnionemu członkowi zespołu. Nie formułujemy odpowiedzi medycznej bez potwierdzonych danych i właściwych kompetencji.
+
+W praktyce użyteczna jest krótka karta rozmowy: pytanie osoby zapisane w jej sensie, informacja już przekazana, pytanie nadal otwarte i potwierdzony kolejny kontakt. Taka karta nie jest samodzielnym planem diagnostycznym. Jeśli rozmowa dotyczy kilku spraw, nie deklarujemy ich załatwienia na podstawie omówienia pierwszej. Zamykanie rozmowy powinno pozostawiać osobie jasną informację, czego jeszcze nie wyjaśniono i kto jest właściwy do odpowiedzi. Przy tym uprawnienia pacjenta do informacji i zasady poufności pozostają nadrzędne.
+
+| Etap | Przykład neutralnego komunikatu |
+|---|---|
+| Zaproszenie | Jakie sprawy chce Pan lub Pani jeszcze wyjaśnić? |
+| Ustalenie | Czy dobrze rozumiem, że chodzi o miejsce odbioru dokumentów? |
+| Granica | Nie mam potwierdzonej odpowiedzi na pytanie o termin. |
+| Dalszy kontakt | W modelu zapisujemy wskazaną osobę odpowiedzialną i status pytania. |
+
+Dobra rozmowa pozwala również zachować prawo odmowy udziału w dodatkowej części edukacyjnej. Nie uzależniamy możliwości skorzystania z pomocy od zadawania pytań ani nie stawiamy ocen rozumienia osobom, których potrzeby komunikacyjne nie zostały uwzględnione. W warsztacie każdą kartę można uzupełnić tekstowo, co pozwala porównać jakość przekazu, nie predyspozycje uczestników.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji), PL.
@@ -66,5 +81,7 @@ W zadaniach nie formułujemy indywidualnych zaleceń i nie oceniamy decyzji tera
 7. RPP. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji), PL.
 
 8. RPP. [Prawo pacjenta do informacji – fundament świadomego leczenia](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia), PL. [NICE NG197, 1.4](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=15), EN; do analizy komunikacji.
+
+9. AHRQ. [Encourage Questions, Tool 14](https://www.ahrq.gov/health-literacy/improve/precautions/tool14.html), Health Literacy Universal Precautions Toolkit, 3. wyd., EN; odsyłacz do materiału edukacyjnego.
 
 Odsyłacze zweryfikowane 27.12.2026; bez reprodukcji materiałów źródłowych.

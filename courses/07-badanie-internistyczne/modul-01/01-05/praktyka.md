@@ -77,3 +77,27 @@ W kolejnej rundzie zbiór C ma 10 zdarzeń na 200 kart. Przeliczenie daje 5 na 1
 ## Stacja I. Uczciwa informacja o brakach
 
 W modelu nie ma danych pozwalających odnieść wynik bezpośrednio do osoby. Zamiast mówić „twój wynik będzie taki”, uczestnik zapisuje: „Te liczby opisują przykładową grupę; nie podano danych umożliwiających ocenę indywidualną”. Następnie przygotowuje jedno zrozumiałe pytanie do właściwego zespołu, bez sugerowania konkretnego leczenia. Kolega dokonuje teach-back na podstawie neutralnych danych, a prowadzący ocenia, czy informacja jest poprawna i nie wykracza poza fakty. W tym ćwiczeniu nie ma realnych pacjentów ani danych osobowych. 
+
+
+## Stacja J. Agenda rozmowy i bezpieczne domknięcie
+
+W fikcyjnej karcie zapisano trzy pytania: gdzie odebrać dokument, jak uzyskać dostępną wersję instrukcji i kiedy pojawi się informacja od uprawnionego zespołu. Odpowiedź na pierwsze jest potwierdzona, dla drugiego znany jest kontakt, a trzecie pozostaje otwarte. Uczestnik przygotowuje podsumowanie, w którym każde pytanie ma osobny status. „Dokument jest w recepcji obiektu A; w sprawie dostępnej instrukcji potwierdzono kontakt B; termin odpowiedzi zespołu nie jest znany”. Oznaczenia A i B są fikcyjne. W rzeczywistej opiece trzeba potwierdzić miejsce i uprawniony kontakt przed przekazaniem; nie wymyślamy terminu.
+
+W drugiej rundzie prowadzący podaje pytanie sformułowane w języku potocznym, które może mieć dwa znaczenia: „Kiedy dostanę wynik?”. Uczestnik odróżnia czas udostępnienia dokumentu od czasu jego objaśnienia. Dopiero po ustaleniu sensu można skierować do odpowiedniej roli. To ćwiczenie nie dotyczy interpretacji rzeczywistego wyniku ani ustalania terminu leczenia.
+
+## Stacja K. Sześć przypadków otwartych pytań
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| KP19 | Fikcyjna karta zawiera trzy pytania, z których omówiono jedno. | Oddzielnie odnotować dwie otwarte sprawy. |
+| KP20 | Osoba chce otrzymać potwierdzoną informację w formie pisemnej. | Ustalić dostępną formę i właściwy bezpieczny kanał. |
+| KP21 | Pytanie dotyczy nieznanego jeszcze terminu. | Oznaczyć brak potwierdzenia, nie obiecywać terminu. |
+| KP22 | Osoba towarzysząca zadaje pytanie o prywatne dane bez ustalonego uprawnienia. | Nie ujawniać danych w modelu; respektować poufność i właściwy zakres dostępu. |
+| KP23 | Rozmówca wraca z tym samym pytaniem po wcześniejszym wyjaśnieniu. | Sprawdzić, która część pozostała nieczytelna, bez obwiniania. |
+| KP24 | Modelowy opis nagłego ciężkiego pogorszenia pojawia się na końcu listy. | W sytuacji rzeczywistej natychmiast wezwać właściwą pomoc, nie czekać na kolejność pytań. |
+
+## Stacja L. Audyt odpowiedzi i perspektywa odbiorcy
+
+W 30 fikcyjnych komunikatach zarejestrowano sześć, w których nie ma żadnej odpowiedzi, 15 zawiera komplet odpowiedzi na zapisane pytania, a dziewięć tylko część. Każda karta należy do jednej kategorii. Udziały: 20%, 50%, 30%. Mianownikiem jest liczba kart, a nie liczba wszystkich pytań. Jeżeli w tych dziewięciu kartach znajdowały się nierówne liczby pytań, nie mamy danych do obliczenia odsetka wszystkich odpowiedzi. Przygotuj tabelę, w której karty i pytania są odrębnymi jednostkami. Nie wnioskuj z tego o jakości opieki w rzeczywistej placówce, ponieważ zestaw jest wymyślony.
+
+W podsumowaniu uczestnik odróżnia zaproszenie do pytań od zapewnienia na nie odpowiedzi. Nie chodzi o liczbę pytań, lecz o możliwość zadawania ich w dostępnej atmosferze i udzielenie odpowiedzi w granicach właściwej odpowiedzialności. Każda karta zawiera wyłącznie informacje modelowe. 

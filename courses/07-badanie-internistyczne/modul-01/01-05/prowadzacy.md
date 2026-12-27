@@ -11,3 +11,7 @@ KP7–12: odrębność odbioru od sensu, zrozumienie od zgody, otwarta czynnoś�
 ## Klucz stacji G–I
 
 KP13–18: mianownik, punkty procentowe, czas, dostępność, brak presji, bezpieczeństwo. Po dwa punkty za każdą kartę, cztery za poprawne proporcje, dwa za ograniczenie zakresu. Nie są to oceny kliniczne. H5P pozostaje powiązany z poprzednimi stacjami, nowe karty stanowią rozszerzenie tekstowe.
+
+## Klucz stacji J–L
+
+Po dwa punkty za KP19–24, cztery za proporcje i ograniczenie mianownika oraz cztery za oddzielenie odpowiedzi od pytania pozostającego otwartym. Wymagamy zachowania poufności i braku nieuzasadnionej obietnicy. Zachowujemy poprzednie kryteria, nie zmieniamy konfiguracji Moodle. Materiały nie są oceną rzeczywistych pacjentów.
