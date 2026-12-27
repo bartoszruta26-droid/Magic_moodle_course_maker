@@ -1,0 +1,71 @@
+::ENDO_FORM_6_1_TROJKA_01::Jakie dodatkowe sprawdzenie jest potrzebne po trzech niezależnych parach {
+=Wspólny udział trzech jedynek#Porównaj z iloczynem trzech udziałów.
+~Jeszcze raz udział pierwszej pary#Pary już sprawdzono.
+~Liczba cyfr w zapisie#Nie określa rozkładu.
+}
+
+::ENDO_FORM_6_1_TROJKA_02::Jaki udział jedynki A ma P {
+=1/2#Dwie z czterech kartek.
+~1/4#To udział pojedynczej kombinacji pary.
+~0#Jedynka A występuje.
+}
+
+::ENDO_FORM_6_1_TROJKA_03::Ile udziału ma każda kombinacja każdej pary w R {
+=1/4#Dwie z ośmiu kartek.
+~1/8#To udział trójki.
+~1/2#To udział pojedynczy.
+}
+
+::ENDO_FORM_6_1_TROJKA_04::Czy P i R mają te same znormalizowane tablice par {
+=Tak#W każdej kombinacji udział to 1/4.
+~Nie#Różnice dotyczą trójki.
+~Tylko AB#Wszystkie trzy są identyczne.
+}
+
+::ENDO_FORM_6_1_TROJKA_05::Jaki jest udział 111 w P {
+=0#Nie ma takiej kartki.
+~1/8#Byłby to iloczyn trzech udziałów.
+~1/4#To udział 11 w parach.
+}
+
+::ENDO_FORM_6_1_TROJKA_06::Jaki jest udział 111 w S {
+=1/4#Jedna z czterech kartek.
+~1/8#To iloczyn pojedynczych udziałów.
+~0#111 występuje.
+}
+
+::ENDO_FORM_6_1_TROJKA_07::Czy brak łącznej niezależności musi oznaczać niższy udział 111 od iloczynu {
+=Nie#W S jest wyższy a w P niższy.
+~Tak#S jest kontrprzykładem.
+~Nie bo zawsze jest wyższy#P jest kontrprzykładem.
+}
+
+::ENDO_FORM_6_1_TROJKA_08::Jaki udział 11 ma para AB w P przy warunku zerowego C {
+=1/2#Jedna z dwóch kartek.
+~1/4#To udział bezwarunkowy.
+~0#110 spełnia warunek.
+}
+
+::ENDO_FORM_6_1_TROJKA_09::Czy w P A i B są niezależne warunkowo przy jedynce C {
+=Nie#Iloczyn warunkowy to 1/4 a udział 11 to zero.
+~Tak#Pary bezwarunkowe nie wystarczają.
+~Tak ponieważ jedynka C#Warunek zmienia rozkład.
+}
+
+::ENDO_FORM_6_1_TROJKA_10::Jaki udział 111 ma M z wagą P równą trzy czwarte {
+=1/16#Waga jednej kartki S to jedna szesnasta.
+~1/8#To tylko dla równej mieszanki.
+~3/16#To waga kartki P.
+}
+
+::ENDO_FORM_6_1_TROJKA_11::Czy W zachowuje niezależność parami {
+=Nie#1/5 różni się od 4/25.
+~Tak bo ma te same kombinacje#Wagi zmieniły udziały.
+~Tak tylko dlatego że 111 nie występuje#Brak 111 nie rozstrzyga par.
+}
+
+::ENDO_FORM_6_1_TROJKA_12::Jakie granice udziału 111 określają tablice par K {
+=Od 0 do 1/4#Nieujemność i zawieranie w parach 11.
+~Dokładnie 1/8#To dodatkowe założenie o niezależności.
+~Od 1/4 do 1/2#111 nie może przekroczyć udziału pary 11.
+}
