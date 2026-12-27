@@ -1,0 +1,3 @@
+# Multimedia 1.6
+
+[Mapa przygotowania – H5P](przygotowanie.h5p): autorska klikana infografika, cztery hotspoty, animowany GIF 4 klatki/3,2 s bez zapętlenia, suwak porównawczy i trzy zadania z wyjaśnieniami. Alternatywa tekstowa: [praktyka](praktyka.md). Pakiet content-only, zależności w manifeście, render i import nieprzetestowane. [RPP](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta), PL i [CDC](https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html), EN, odsyłacze bez kopiowania obcych materiałów. Sprawdzono 27.12.2026.

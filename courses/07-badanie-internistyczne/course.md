@@ -48,6 +48,8 @@
 
 ### 1.6. Przygotowanie do badania
 
+[Teoria 1.6](modul-01/01-06/rozdzial.md) · [Praktyka](modul-01/01-06/praktyka.md) · [Karta prowadzącego](modul-01/01-06/prowadzacy.md) · [Multimedia i H5P](modul-01/01-06/media.md)
+
 - Organizacja gabinetu
 - Wyposażenie i narzędzia
 - Przygotowanie fizyczne i psychiczne pacjenta, komfort i higiena
