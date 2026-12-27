@@ -1,5 +1,19 @@
 # Kurs: Prawda i Natura
 
+> **Uwaga do zatwierdzenia programu (27.12.2026).** Poniżej zachowano dwa wcześniejsze warianty opisu. Nie są jednocześnie obowiązującymi sylabusami. Przed udostępnieniem kursu prowadzący powinien przyjąć jeden wariant i uzgodnić go z konfiguracją Moodle. Nie potwierdzono przypisania punktów ECTS, instytucjonalnego autorstwa, recenzji ani jednolitej licencji. 
+>
+> | Pole do uzgodnienia | Wariant pierwszy | Wariant drugi |
+> |---|---|---|
+> | Nakład pracy | około 45 godzin, 5–6 tygodni | 8–10 godzin, tryb elastyczny |
+> | Oceny | forum 20%, quiz 30%, esej 30%, egzamin 20% | quiz 40%, esej 40%, forum 20% |
+> | Próg ogólny | skala od 50% | 60% |
+> | Licencja opisu | CC BY-NC-SA 4.0 | CC BY-SA 4.0 |
+>
+> W unijnym [ECTS Users' Guide 2015, s. 10](https://education.ec.europa.eu/sites/default/files/document-library-docs/ects-users-guide_en.pdf#page=10) typowy nakład to 25–30 godzin na punkt. Trzy punkty oznaczałyby zwykle 75–90 godzin, a nie 45 godzin lub 8–10 godzin. Nie zmieniono deklarowanej liczby punktów ani wag; wymagają potwierdzenia właściwej instytucji. W katalogu zachowano także instrukcję ankiety końcowej, której typ trzeba dobrać do wersji platformy: [Survey usunięto z Moodle 5.0](https://tracker.moodle.org/browse/MDL-82457). Nie należy obiecywać uczestnikom aktywności niedostępnej w używanej wersji.
+>
+> **Praktyczny test spójności dla prowadzącego:** w roboczej tabeli podaj nakład czasu na lekturę, ćwiczenia, samodzielny esej, zadania i ocenę. Zsumuj godziny, porównaj z docelowym obciążeniem, a następnie sprawdź, czy zgodne są wszystkie wagi i progi w sylabusie, instrukcjach i konfiguracji kursu. Zaznacz zakres materiałów, które pozostają na warunkach licencji ich własnych autorów. Przykład wyłącznie ilustracyjny: 20 + 15 + 20 + 15 + 10 = 80 godzin; liczba ta mieści się w typowym przedziale dla 3 ECTS, ale sama arytmetyka nie uprawnia do ich przyznania. W razie braku zatwierdzenia oznacz program jako projekt, nie jako ofertę z gwarantowanymi punktami.
+
+
 ## Opis kursu
 
 Kurs "Prawda i Natura" wprowadza studentów w fundamentalne zagadnienia filozoficzne dotyczące natury prawdy, prawa naturalnego i godności człowieka. Program został opracowany zgodnie z tradycją realizmu tomistycznego, łącząc dziedzictwo myśli Arystotelesa i św. Tomasza z Akwinu ze współczesnymi wyzwaniami etycznymi.

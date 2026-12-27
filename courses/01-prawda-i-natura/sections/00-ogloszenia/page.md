@@ -1,5 +1,7 @@
 # Sekcja 00: Ogłoszenia i Organizacja Kursu
 
+> **Wersje archiwalne, nie aktualne ogłoszenia.** Poniższe dwa zestawy dat, kontaktów i zasad zachowano do uzgodnienia. Nie korzystaj z przykładowych adresów poczty ani nie uznawaj podanych terminów za aktualne. Zobacz [uwagę o uzgodnieniu sylabusa](../../course.md) i sprawdź rzeczywiste ogłoszenia edycji. Nazwa aktywności ankietowej zależy od wersji Moodle; [instrukcja ankiety](../03-podsumowanie/survey-01/instructions.md). Materiał roboczy nie potwierdza rozpoczęcia kursu ani uruchomienia konsultacji.
+
 ## Witamy na kursie "Prawda i Natura"!
 
 ### Informacje organizacyjne
