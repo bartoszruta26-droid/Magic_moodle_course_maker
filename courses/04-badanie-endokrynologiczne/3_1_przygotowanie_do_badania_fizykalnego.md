@@ -1052,6 +1052,23 @@ Co należy zrobić, gdy brakuje odpowiedniego sprzętu?
 
 **Kryterium zaliczenia:** zapis pozwala odtworzyć, co rzeczywiście wykonano i dlaczego.
 
+### Ćwiczenie 7. Cztery pola dokumentacji przygotowania — informacja, decyzja i wykonanie
+
+[Rzecznik Praw Pacjenta: rola świadomej zgody i informacji medycznej](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta) podkreśla potrzebę zrozumiałej informacji dla uczestnictwa pacjenta w decyzjach. W [opracowaniu o prawie do zgody](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych) omówiono związek decyzji z określonym świadczeniem. [AHRQ: Teach-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html) opisuje sprawdzanie, czy informacja została jasno przekazana. W tym ćwiczeniu nie wykonuje się badania fizykalnego, nie dotyka uczestnika, nie ocenia jego zdolności do decyzji i nie tworzy indywidualnych zgód medycznych. Analizujemy dokumenty fikcyjne. Szczególne kwestie prawne i kliniczne wymagają właściwej profesjonalnej oceny, a realne zagrożenie wymaga pomocy bez zwlekania.
+
+Zapisz w czterech rubrykach: cel i zakres planowanego elementu, formę przekazanej informacji, decyzję osoby odnoszącą się do danego zakresu, oraz faktyczny status wykonania. Nie utożsamiaj potwierdzenia terminu z przeprowadzeniem badania. Nie uzupełniaj pustego pola statusem „prawidłowo” i nie uznawaj braku odpowiedzi za brak zgłoszonych dolegliwości.
+
+| Karta | Fikcyjna wada zapisu | Odpowiedź |
+|---|---|---|
+| PF1 | Osoba otrzymała termin, lecz w notatce wpisano „badanie wykonano”. | Rozdziel plan i realizację. |
+| PF2 | Prośbę o wyjaśnienie prostszym językiem nazwano odmową. | Zaznacz potrzebę dostosowania informacji, decyzja wymaga odrębnego zapisu. |
+| PF3 | Po zmianie planowanego zakresu pozostawiono wcześniejszy wpis bez wyjaśnienia. | Nie domniemuj decyzji dla zmienionego zakresu. |
+| PF4 | Nie było warunków do wykonania elementu, więc wpisano wynik prawidłowy. | Zapisz niewykonanie i jego znaną przyczynę. |
+| PF5 | Informację przekazano osobie towarzyszącej zamiast pacjentowi. | Ustal preferowany sposób i właściwą rolę wsparcia; nie przypisuj braku kompetencji. |
+| PF6 | Przeprowadzenie ćwiczenia szkoleniowego nazwano zgodą na świadczenie. | Rozdziel naukę i realną procedurę medyczną. |
+
+**[H5P — cztery pola gotowości do badania](h5p/03_01_cztery_pola_gotowosci_do_badania.h5p)**: klikana infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabela PF1–6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze bez próby importu, dostępności i odtwarzania Moodle. Źródła odczytano 27.12.2026. Ocena dotyczy dokumentacji dydaktycznej, nie uprawnień klinicznych.
+
 ## 23. Test sprawdzający
 
 W każdym pytaniu wybierz jedną najlepszą odpowiedź. Test ma charakter dydaktyczny.
