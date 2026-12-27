@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_107_01_FORM_WYGASZANIE_01::Co zostaje wycofane w prawidłowym częściowo rozwiązanym przykładzie {
+=Wybrane kroki rozwiązania#Dane pozostają pełne.
+~Dane źródłowe#Brak danych czyni zadanie niedookreślonym.
+~Opis alternatywny#Dostępność nie jest gotowym wynikiem.
+}
+
+::NAT4_107_01_FORM_WYGASZANIE_02::Które elementy pozostają samodzielne w P2 {
+=Z i K#I i C są podane.
+~I i C#To elementy rozwiązane.
+~Tylko K#Tylko K dotyczy P1.
+}
+
+::NAT4_107_01_FORM_WYGASZANIE_03::Czy karta C1 dokumentuje samodzielny wybór wszystkich kroków {
+=Nie#Wszystkie kroki pokazano.
+~Tak bo jest poprawna#Poprawność nie dowodzi niezależności.
+~Tak bo ma komplet danych#Dane wejściowe nie są decyzjami.
+}
+
+::NAT4_107_01_FORM_WYGASZANIE_04::Dlaczego D3 jest niedookreślone {
+=Nie podano cechy tyłu#To niezbędna dana źródłowa.
+~Nie podano klucza#Klucz może być odrębny.
+~Nie użyto piktogramu#Forma graficzna nie jest konieczna.
+}
+
+::NAT4_107_01_FORM_WYGASZANIE_05::Jaki krok jest pierwszy samodzielny w sekwencji od końca {
+=K#Najpierw wycofano kontrolę.
+~I#To pierwszy krok w drugiej sekwencji.
+~C#C pojawia się później.
+}
+
+::NAT4_107_01_FORM_WYGASZANIE_06::Czy obie sekwencje E wymagają od początku tej samej decyzji {
+=Nie#Rodzaje decyzji różnią się.
+~Tak bo wycofano po jednym polu#Liczba pól nie opisuje ich rodzaju.
+~Tak bo wszystkie mają źródła#Dane mogą być jednakowo kompletne.
+}
+
+::NAT4_107_01_FORM_WYGASZANIE_07::Co w F1 jest błędne {
+=C wpisana jako fale#Przód zawiera koła.
+~I wpisane jako F1#Identyfikator jest zgodny.
+~Z wpisane jako przód#Przód jest wskazany.
+}
+
+::NAT4_107_01_FORM_WYGASZANIE_08::Dlaczego w F3 cecha pasy nie ustala strony {
+=Obie strony mają pasy#Zasięg musi wynikać z polecenia.
+~Nie podano żadnej cechy#Cecha jest podana.
+~Nie pokazano identyfikatora#Identyfikator jest podany.
+}
+
+::NAT4_107_01_FORM_WYGASZANIE_09::Ile niezależnych kroków wykonał G3 {
+=Trzy#C Z K pozostawały wolne.
+~Cztery#I było podane.
+~Jeden#Trzy kroki były niezależne.
+}
+
+::NAT4_107_01_FORM_WYGASZANIE_10::Co rozstrzyga dodatkowa karta H5 {
+=Nowe wymaganie dwóch etykiet#Reguła została rozszerzona.
+~Tylko usunięcie podpowiedzi#Zmieniło się zadanie.
+~Brak danych#Dane pozostają kompletne.
+}
+
+::NAT4_107_01_FORM_WYGASZANIE_11::Co należy zachować przy wygaszaniu wsparcia {
+=Pełne dane i dostępny opis#To nie jest gotowe rozwiązanie.
+~Tylko odpowiedź#Dane są konieczne.
+~Brak możliwości powrotu#Powrót jest użyteczną opcją.
+}
+
+::NAT4_107_01_FORM_WYGASZANIE_12::Czy wynik jednej karty samodzielnej potwierdza kompetencje medyczne {
+=Nie#Zadanie dotyczy fikcyjnej wystawy.
+~Tak jeśli karta jest poprawna#Nie dotyczy rzeczywistych procedur.
+~Tak po czterech krokach#Liczba kroków tego nie zmienia.
+}
