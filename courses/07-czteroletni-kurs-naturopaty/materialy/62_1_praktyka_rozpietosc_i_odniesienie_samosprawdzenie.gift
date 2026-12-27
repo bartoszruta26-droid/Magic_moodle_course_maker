@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_62_01_FORM_ROZPIETOSC_ODNIESIENIE_01::Które katalogi w stacji pierwszej mają równą rozpiętość {
+=A i B#Oba mają zakres dwóch punktów.
+~A i C#C ma rozpiętość sześć.
+~B i C#C ma większą rozpiętość.
+}
+
+::NAT4_62_01_FORM_ROZPIETOSC_ODNIESIENIE_02::Które katalogi mają średnią równą O w stacji pierwszej {
+=A i C#Obie średnie wynoszą 30.
+~A i B#B ma średnią 34.
+~Tylko B#B różni się od O.
+}
+
+::NAT4_62_01_FORM_ROZPIETOSC_ODNIESIENIE_03::Jaka jest rozpiętość A plus B w stacji drugiej {
+=Siedem#18 minus 11.
+~Cztery#To suma oddzielnych rozpiętości.
+~Dwa#To rozpiętość pojedynczej serii.
+}
+
+::NAT4_62_01_FORM_ROZPIETOSC_ODNIESIENIE_04::Jaka jest różnica średnich B i A w stacji drugiej {
+=Pięć#17 minus 12.
+~Dwa#Obie rozpiętości wynoszą dwa.
+~Zero#Średnie są różne.
+}
+
+::NAT4_62_01_FORM_ROZPIETOSC_ODNIESIENIE_05::Jaka jest wspólna różnica B minus A dla X1 X2 X3 {
+=Cztery#Każda para różni się o cztery.
+~Dwa#To nie jest podana różnica.
+~Zero#Katalogi różnią się.
+}
+
+::NAT4_62_01_FORM_ROZPIETOSC_ODNIESIENIE_06::Co dzieje się z D gdy B i O przesuwamy jednakowo {
+=Pozostaje takie samo#Różnica dwóch jednakowo przesuniętych liczb jest stała.
+~Zawsze rośnie#Przesunięto także odniesienie.
+~Zawsze maleje#Przesunięto obie wartości.
+}
+
+::NAT4_62_01_FORM_ROZPIETOSC_ODNIESIENIE_07::Czy średnia 15 wystarcza do ustalenia rozpiętości {
+=Nie#Różne trójki mogą mieć średnią 15.
+~Tak zawsze#Średnia to nie skrajne wartości.
+~Tak przy trzech wpisach#14 15 16 i 10 15 20 mają różne rozpiętości.
+}
+
+::NAT4_62_01_FORM_ROZPIETOSC_ODNIESIENIE_08::Dlaczego cały katalog B w stacji czwartej ma wyższą średnią {
+=Zawiera inne zestawienie wzorów#Nie ma E1.
+~Wspólny wzór E2 zmienił się#E2 wynosi 20 w obu.
+~Każdy wpis E3 wzrósł#E3 wynosi 29 w obu.
+}
+
+::NAT4_62_01_FORM_ROZPIETOSC_ODNIESIENIE_09::Jak oznaczyć brak E1 w B {
+=Znak zapytania#Nie ma wpisu.
+~Zero#Nie potwierdzono zera.
+~O równe 10#O nie zastępuje wpisu.
+}
+
+::NAT4_62_01_FORM_ROZPIETOSC_ODNIESIENIE_10::Jaka jest największa możliwa rozpiętość B w stacji piątej {
+=Cztery#22 lub 28 daje rozpiętość cztery.
+~Dwa#To najmniejsza możliwość.
+~Sześć#Nie ma takiego uzupełnienia w modelu.
+}
+
+::NAT4_62_01_FORM_ROZPIETOSC_ODNIESIENIE_11::Czy można ustalić D dla C w stacji piątej {
+=Nie bo brakuje O#Brak odniesienia.
+~Tak równa się zero#Identyczne wpisy nie ustalają D.
+~Tak równa się 26#26 jest średnią.
+}
+
+::NAT4_62_01_FORM_ROZPIETOSC_ODNIESIENIE_12::Co oznacza równa rozpiętość dwóch fikcyjnych katalogów {
+=Równy odstęp między ich skrajnymi wpisami#To ścisły opis rozpiętości.
+~Identyczne średnie#Średnie mogą być różne.
+~Potwierdzoną jakość rzeczywistego preparatu#Nie analizowano preparatów.
+}
