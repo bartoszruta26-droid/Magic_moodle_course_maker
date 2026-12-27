@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-labelledby="t d">
+<title id="t">Drugi moment względem wskazanej osi</title>
+<desc id="d">A: dwa punkty symetryczne, różna odległość od osi i moment 8 albo 2. B: oś z x=0 do x=1, moment zwiększa się o dwa. C: dwa kierunki przekątnych, moment 1 albo 9. D: podzbiory z różnymi środkami trzeba przeliczyć na wspólną oś. Fikcyjne bezwymiarowe punkty.</desc>
+<rect width="920" height="520" fill="#eef2f6"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Suma ważonych kwadratów odległości</text>
+<text x="35" y="74" font-size="17">I = Σ w · d² • abstrakcyjny model papierowy</text>
+<rect x="30" y="100" width="420" height="180" rx="14" fill="#dbeafe"/>
+<text x="48" y="129" font-size="21" font-weight="bold">A. Wspólny środek, inne I</text>
+<path d="M225 149 V244" stroke="#334155" stroke-width="2"/>
+<circle cx="100" cy="174" r="8" fill="#1e40af"/><circle cx="350" cy="174" r="8" fill="#1e40af"/>
+<circle cx="163" cy="220" r="8" fill="#065f46"/><circle cx="287" cy="220" r="8" fill="#065f46"/>
+<text x="365" y="181" font-size="17">I=8</text><text x="302" y="227" font-size="17">I=2</text>
+<text x="48" y="263" font-size="17">W=2, środek 0, oś x=0</text>
+<rect x="470" y="100" width="420" height="180" rx="14" fill="#fef3c7"/>
+<text x="488" y="129" font-size="21" font-weight="bold">B. Przesunięcie osi</text>
+<path d="M675 149 V234 M737 149 V234" stroke="#a16207" stroke-width="3"/><path d="M680 158 H731" stroke="#334155" stroke-width="2"/>
+<circle cx="550" cy="193" r="8" fill="#1e40af"/><circle cx="800" cy="193" r="8" fill="#1e40af"/>
+<text x="656" y="250" font-size="16">0</text><text x="726" y="250" font-size="16">1</text>
+<text x="488" y="267" font-size="17">I(1)=8+2·1²=10</text>
+<rect x="30" y="300" width="420" height="190" rx="14" fill="#dcfce7"/>
+<text x="48" y="330" font-size="21" font-weight="bold">C. Zmiana kierunku</text>
+<path d="M60 455 L220 355 M60 355 L220 455" stroke="#065f46" stroke-width="3"/>
+<circle cx="100" cy="418" r="8" fill="#172f47"/><circle cx="180" cy="392" r="8" fill="#172f47"/>
+<text x="242" y="380" font-size="17">y=x: I=1</text><text x="242" y="415" font-size="17">y=−x: I=9</text>
+<text x="48" y="476" font-size="16">B1: osie przechodzą przez ten sam środek.</text>
+<rect x="470" y="300" width="420" height="190" rx="14" fill="#e2e8f0"/>
+<text x="488" y="330" font-size="21" font-weight="bold">D. Wspólna oś podzbiorów</text>
+<path d="M580 350 V434 M676 350 V434 M772 350 V434" stroke="#334155" stroke-width="2"/>
+<circle cx="540" cy="390" r="8" fill="#1e40af"/><circle cx="620" cy="390" r="8" fill="#1e40af"/><circle cx="732" cy="390" r="8" fill="#065f46"/><circle cx="812" cy="390" r="8" fill="#065f46"/>
+<text x="558" y="451" font-size="16">G −3</text><text x="655" y="451" font-size="16">−1/2</text><text x="753" y="451" font-size="16">H 2</text>
+<text x="488" y="477" font-size="17">Wspólny centralny I=29, nie 2+2.</text>
+</g></svg>

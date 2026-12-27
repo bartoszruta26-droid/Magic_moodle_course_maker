@@ -1,0 +1,71 @@
+::PULM_FORM_07_05_01_suma::Punkty x minus 2 i plus 2, wagi po 1. I względem x 0 wynosi {
+=8#Kwadraty 4 i 4 sumujemy.
+~0#To suma różnic ze znakiem.
+~4#Pominięto jeden punkt.
+}
+
+::PULM_FORM_07_05_02_srodek::Dla dwóch symetrycznych punktów g_x wynosi zero. Czy I musi być zerowe? {
+=Nie#Kwadraty odległości nie znoszą się.
+~Tak#Mylimy moment pierwszy i drugi.
+~Tylko gdy W jest dodatnie#Dodatnia W nie zapewnia zera I.
+}
+
+::PULM_FORM_07_05_03_rownolegle::I centrum wynosi 8, W wynosi 2, przesunięcie osi równoległej o 1. I nowej osi to {
+=10#Dodajemy 2 razy kwadrat jedności.
+~9#Pominięto W.
+~8#Oś uległa przesunięciu.
+}
+
+::PULM_FORM_07_05_04_dwa::W A1 przesunięcie z x 0 na x 2 daje I {
+=16#Osiem plus dwa razy cztery.
+~12#Błędnie dodano zmianę od niecentralnej osi.
+~8#Moment względem nowej osi jest inny.
+}
+
+::PULM_FORM_07_05_05_srednia::Do A1 dodano wagę 2 na osi centralnej. I pozostaje 8, W rośnie do 4. I/W wynosi {
+=2#Dzielimy osiem przez cztery.
+~4#To wcześniejszy średni kwadrat.
+~8#To suma, nie średnia.
+}
+
+::PULM_FORM_07_05_06_pion::B1 i B2 mają I względem x 0 równe 8 i y 0 równe 2. Czy to ustala konfigurację? {
+=Nie#Przekątne dają różne wyniki.
+~Tak#Dwie liczby nie kodują wszystkich punktów.
+~Tylko gdy środek jest zero#Oba mają środek zero, a punkty różne.
+}
+
+::PULM_FORM_07_05_07_przekatna::B1 ma punkty (2,1) i (−2,−1). I względem y równym x wynosi {
+=1#Dwa wkłady po jednej drugiej.
+~2#Pominięto dzielnik dwa.
+~9#To wynik względem przeciwnej przekątnej.
+}
+
+::PULM_FORM_07_05_08_orientacja::Zmiana osi pionowej na poziomą przez ten sam środek jest {
+=Zmianą kierunku, nie przesunięciem równoległym#Należy przeliczyć odległości.
+~Przesunięciem o zero z zachowaniem I#Osie nie są równoległe.
+~Zmianą wagi punktów#W pozostaje taka sama.
+}
+
+::PULM_FORM_07_05_09_sklad::Suma lokalnych momentów centralnych G i H, o innych środkach, może być dodana jako wspólny I? {
+=Nie bez przeliczenia względem wspólnej osi#Lokalne odniesienia są różne.
+~Tak zawsze#Addytywność wymaga tej samej osi.
+~Tylko gdy ich sumy wynoszą zero#Nie rozwiązuje to ogólnego warunku.
+}
+
+::PULM_FORM_07_05_10_nieznany::W D I(0) wynosi 10, t ma możliwości minus 2, 0, plus 2. Co jest zgodne? {
+=Minus 2 i plus 2#Kwadrat nie koduje znaku.
+~Tylko plus 2#Przeciwne znaki dają te same kwadraty.
+~Tylko zero#Dla zera I wynosi dwa.
+}
+
+::PULM_FORM_07_05_11_wspolnie::Przesunięto punkty i oś pionową razem o trzy. Co z I? {
+=Pozostaje takie samo#Odległości do przesuniętej osi są niezmienione.
+~Zawsze rośnie o 9W#Nie zmieniono relacji punktów do osi.
+~Zawsze maleje#Nie ma takiej reguły.
+}
+
+::PULM_FORM_07_05_12_zakres::Co musi zawierać metryka drugiego momentu? {
+=Zbiór wag i punktów, położenie i kierunek osi, kompletność#Sama liczba nie określa tych danych.
+~Tylko sumę wag#Nie ustala odległości od osi.
+~Tylko kolor rysunku#Nie bierze udziału w rachunku.
+}
