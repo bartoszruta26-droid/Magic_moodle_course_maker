@@ -68,6 +68,32 @@ Uczestnicy przygotowują kartę z trzema polami: zgłoszona potrzeba, dobrowolni
 
 W modelu zgłoszono osiem potrzeb organizacyjnych, dla pięciu ustalono możliwość wsparcia, a trzy z tych pięciu zostały potwierdzone jako zrealizowane. 5/8 = 62,5%, 3/8 = 37,5%, 3/5 = 60%. Wskaźniki odnoszą się wyłącznie do fikcyjnej dokumentacji, nie do jakości relacji rodzinnych. Wskaż trzy brakujące ustalenia i odróżnij wykonanie od planu. Oceniamy poprawność rozróżnień, rachunki oraz szacunek dla autonomii; nie oceniamy osobistych relacji. Zachowany H5P jest powtórzeniem wcześniejszych pojęć, nowe karty stanowią pracę źródłową.
 
+## 9. Pracownia E — współodpowiedzialność a dominacja
+
+W [Amoris laetitia 154–157](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) [8] Franciszek odrzuca interpretacje relacji małżeńskiej, które zamieniają wzajemny dar w podległość jednej osoby drugiej. Jednocześnie podkreśla, że miłość do drugiego człowieka nie wymaga zanegowania własnych uzasadnionych potrzeb. W ćwiczeniu nie wystarczy powołać się na słowo „obowiązek”. Trzeba określić konkretną relację, cel działania, jego możliwe okoliczności i granicę uzasadnionego wniosku. Zaufanie nie ustanawia przyzwolenia na nadzór, przymus ani przemoc. W przypadku rzeczywistego zagrożenia pierwszeństwo ma ochrona i odpowiednia pomoc, bez wymogu godzenia skonfliktowanych osób.
+
+Na papierze przygotuj fikcyjną kartę z trzema wierszami: wspólny cel, uzasadnione potrzeby dwóch osób oraz warunki uzgodnienia. Nie wskazuj osoby, która ma zawsze ustępować. Jeżeli w opisie występuje presja, brak bezpiecznej możliwości odmowy lub groźba, nie przedstawiaj sytuacji jako zwykłej różnicy zdań. Uczestnik rozpoznaje granicę własnej kompetencji i w sytuacji rzeczywistej wskazuje potrzebę specjalistycznego wsparcia; nie wypytuje innych o doświadczenia intymne.
+
+| Karta | Modelowy problem | Kierunek oceny |
+|---|---|---|
+| WO13 | Jedna osoba uznaje wszystkie swoje oczekiwania za obowiązki drugiej. | Rozróżnić oczekiwanie, uzgodnienie i normę; nie utożsamiać miłości z dominacją. |
+| WO14 | Fikcyjna pomoc jest oferowana pod warunkiem rezygnacji z prywatności. | Rozpoznać niedopuszczalną presję i chronić autonomię. |
+| WO15 | Prowadzący uznaje potrzebę odpoczynku za oznakę egoizmu. | Uwzględnić warunki i ograniczenia, nie oceniać intencji. |
+
+## 10. Pracownia F — społeczność wspierająca rodzinę
+
+W [Gaudium et spes 52](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html) [9] troska o rodzinę obejmuje nie tylko relacje wewnętrzne, lecz także odpowiedzialność życia społecznego. W ramach kursu odróżniamy to nauczanie od twierdzenia, że konkretna organizacja ma obowiązek wypłacenia określonej pomocy. W fikcyjnym projekcie edukacyjnym zaplanuj dostępne i dobrowolne formy wsparcia, z jasnym oznaczeniem roli organizatora. Nie twórz rzeczywistych list rodzin ani danych o sytuacji materialnej.
+
+| Karta | Modelowy problem | Rozwiązanie |
+|---|---|---|
+| WO16 | Wspólnota zakłada, że osoby opiekujące się bliskimi zawsze mogą uczestniczyć w spotkaniu. | Zaproponować formę dostępną i równoważne zadanie. |
+| WO17 | Organizator obiecuje pomoc, której zakresu nie uzgodnił. | Oznaczyć zamiar jako propozycję, nie zaciągnięte zobowiązanie. |
+| WO18 | Pomoc ma zależeć od publicznej deklaracji religijnej osoby potrzebującej. | Nie warunkować troski deklaracją, chronić wolność i prywatność. |
+
+### Karta oceny projektu
+
+Przygotuj trzy propozycje organizacyjne (np. dostępność materiału, elastyczny termin, możliwość uzyskania informacji o profesjonalnym wsparciu). Przy każdej zapisz cel, odpowiedzialność organizatora i możliwe ograniczenie. Uzasadnienie odnieś do obu źródeł; nie przypisuj konkretnej osobie obowiązku na podstawie samego modelu. Pięć kryteriów po dwa punkty: poprawność źródłowa, poszanowanie godności, rozróżnienie ról, dostępność, prawdziwy opis zakresu pomocy. Przykład 2+2+1+2+1 = 8/10 (80%); informacja zwrotna dotyczy projektu, nie moralności uczestników. Nie zmieniono ocen Moodle. 
+
 ## Źródła
 
 1. KKK. [The Family in God's Plan](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/i_the_family_in_gods_plan.index.html), 2201–2206, EN.
@@ -78,5 +104,8 @@ W modelu zgłoszono osiem potrzeb organizacyjnych, dla pięciu ustalono możliwo
 
 6. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), nr 191–193, PL.
 7. KKK. [The Family and Society](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/ii_the_family_and_society.html), 2211, EN.
+
+8. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), nr 154–157, PL.
+9. Sobór Watykański II. [Gaudium et spes](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), nr 52, EN.
 
 Dostęp 26.12.2026; nowe odsyłacze oraz KKK 2218 sprawdzono 27.12.2026. Odsyłacze bez reprodukcji. Autorskie ćwiczenia i grafika. Materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
