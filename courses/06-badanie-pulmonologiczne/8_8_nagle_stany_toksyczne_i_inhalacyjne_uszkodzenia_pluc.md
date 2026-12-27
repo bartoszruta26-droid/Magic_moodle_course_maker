@@ -106,6 +106,31 @@ Zespół tworzy krótkie neutralne przekazanie składające się z opisu aktualn
 
 [H5P — miejsce, czas, objaw, pomoc](h5p/08_08_miejsce_czas_objaw_pomoc.h5p): autorska abstrakcyjna infografika, hotspoty, porównanie obrazów, krótki GIF i trzy zadania. Tekstowa alternatywa w kartach i opisie stacji. Pakiet nie zawiera instrukcji odtwarzania ekspozycji, obsługi aparatury ani detali substancji. Import i renderowanie Moodle wymagają testu.
 
+## 7. Pracownia D — komunikat służb i przekazanie otwartego problemu
+
+Zasady bezpieczeństwa nie oznaczają, że świadek powinien samodzielnie wybierać drogę przez obszar zagrożenia. W niektórych zdarzeniach właściwe służby mogą wskazać pozostanie w bezpiecznym miejscu zamiast przemieszczania się. [CDC, What to Do in a Chemical Emergency](https://www.cdc.gov/chemical-emergencies/response/) [5] podkreśla potrzebę stosowania aktualnych komunikatów władz dotyczących ewakuacji lub schronienia. Nie ustalamy stref na podstawie własnych ocen, nie mierzymy atmosfery i nie odtwarzamy scenariuszy ekspozycji. W polskim kontekście postępujemy zgodnie z instrukcjami właściwych służb.
+
+### Stacja D1. Alarmowe zgłoszenie bez uzupełniania domysłem
+
+Oficjalny poradnik [Numer alarmowy 112 – Jak zgłaszać?](https://www.gov.pl/web/numer-alarmowy-112/jak-zglaszac) [8] wskazuje potrzebę przekazania istotnych informacji o miejscu zdarzenia, jego charakterze i osobach potrzebujących pomocy, odpowiadania na pytania operatora oraz stosowania dalszych instrukcji. Prowadzący symuluje rozmowę na kartach, nie przy użyciu prawdziwego numeru alarmowego. Uczestnik odróżnia własną obserwację od relacji świadka i opisuje brak danych wprost. Nie przekazuje instruktorowi rzeczywistego adresu domowego i nie poszukuje dodatkowego potwierdzenia zagrożenia w potencjalnie niebezpiecznym miejscu.
+
+W modelu A świadek znajduje się już poza obszarem zagrożenia, a nie wie, czy wszystkie osoby opuściły miejsce. Prawidłowy komunikat zawiera nieustaloną liczbę osób, zamiast gwarancji, że wszyscy są bezpieczni. W modelu B uczestnik otrzymuje sprzeczne relacje. Przekazuje, co wie bezpośrednio, oraz co pochodzi z relacji innej osoby. Nie weryfikuje domysłu przez powrót do strefy. W rzeczywistym zagrożeniu zgłoszenie ma pierwszeństwo, nawet gdy część informacji pozostaje nieznana.
+
+### Stacja D2. Sześć kart decyzji komunikacyjnych
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| IN7 | Fikcyjna informacja o liczbie osób jest niepełna. | Przekazać to, co wiadomo, zaznaczyć brak; nie wracać dla liczenia. |
+| IN8 | Nadeszły sprzeczne niezweryfikowane wiadomości o możliwości powrotu. | Stosować instrukcje właściwych służb, nie wpisywać potwierdzonego bezpieczeństwa. |
+| IN9 | Nieznany autor podaje przypuszczenie o przyczynie zdarzenia. | Oznaczyć źródło i niepewność, nie przedstawiać przypuszczenia jako rozpoznania. |
+| IN10 | Komunikat dla grupy dostępny jest tylko w formie utrudnionej jednej osobie. | W bezpiecznym miejscu przekazać równoważną, zrozumiałą informację bez opóźniania pomocy. |
+| IN11 | W fikcyjnej karcie zapisano, że osoba otrzymała medyczne instrukcje dalszej kontroli, ale ich treść nie jest znana. | Nie tworzyć zastępczych zaleceń i terminów; skierować pytanie do właściwego zespołu. |
+| IN12 | Zgłoszenie alarmowe jeszcze trwa. | W rzeczywistej sytuacji współpracować z operatorem i nie rozłączać się bez jego instrukcji. |
+
+### Stacja D3. Przeniesienie informacji, nie wymyślanie leczenia
+
+Po modelowym wypisie dokument wskazuje potrzebę sprawdzenia, czy przekazano instrukcje dotyczące możliwych późniejszych komplikacji. [CDC Clinical Guidance](https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html) [4] wskazuje potrzebę poinformowania osób wypisywanych po zatruciu CO o możliwości opóźnionych objawów neurologicznych i dalszego kontaktu. W ćwiczeniu nie tworzymy własnych terminów konsultacji, nie podejmujemy decyzji o wypisie ani nie ustalamy terapii. Rozróżniamy jedynie fakt przekazania dokumentu, treść faktycznie wyjaśnioną oraz niewiadomą. Na 20 umownych kartach 16 ma potwierdzenie przekazu, 14 wskazany kontakt, 12 oba pola. Oba: 60%, co najmniej jedno: 18/20 = 90%, żadnego: 10%. To wyłącznie wskaźnik kompletności dokumentów. Po dwa punkty za IN7–12, cztery za rachunek i cztery za zachowanie priorytetów bezpieczeństwa. Dotychczasowy H5P pozostaje bez zmian; test Moodle otwarty.
+
 ## Źródła
 
 1. MSWiA. [Pożar](https://www.gov.pl/web/mswia/pozar).
@@ -116,5 +141,7 @@ Zespół tworzy krótkie neutralne przekazanie składające się z opisu aktualn
 6. MSWiA. [Zatrucie czadem](https://www.gov.pl/web/mswia/zatrucie-czadem).
 
 7. Komenda Powiatowa PSP w Węgorzewie. [Czujka czadu – strażnik twojego życia](https://www.gov.pl/web/kppsp-wegorzewo/czujka-czadu---straznik-twojego-zycia), PL; sprawdzono 27.12.2026.
+
+8. MSWiA. [Numer alarmowy 112 – Jak zgłaszać?](https://www.gov.pl/web/numer-alarmowy-112/jak-zglaszac), PL; sprawdzono 27.12.2026.
 
 Źródła odszukano 24.12.2026. Diagram, karty i scenariusze autorskie. Niezależna recenzja kliniczna i test importu Moodle pozostają otwarte.
