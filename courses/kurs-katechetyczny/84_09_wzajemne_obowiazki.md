@@ -118,6 +118,45 @@ Wymyślona rodzina planuje udział dzieci w zajęciach dodatkowych. Na karcie wy
 
 Na arkuszu zapisz propozycję dwóch równoważnych form uczestnictwa: np. pracę ustną i pisaną, z dostępem do objaśnień. W modelu sześciu propozycji organizacyjnych cztery mają określoną odpowiedzialną rolę, a trzy z nich mają również wskazany sposób sprawdzenia dostępności. To 4/6 ≈ 66,7%, 3/6 = 50% i 3/4 = 75%. Nie są to dane rzeczywistych rodzin ani ocena troski rodziców. Uczestnik wskazuje, które informacje pozostają niepotwierdzone. Nie żądamy osobistych deklaracji dziecka lub dorosłego, nie przeprowadzamy interwencji. Oceniamy jasność rozróżnienia, kompetencje, rachunki i ochronę dziecka. Zachowany H5P służy powtórzeniu mapy odpowiedzialności.
 
+## 13. Pracownia I — pomoc rodzinie bez przejmowania jej właściwych decyzji
+
+W [Familiaris consortio, nr 45](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html) [12] Jan Paweł II odnosi zadania społeczeństwa wobec rodziny do zasady pomocniczości: wsparcie powinno sprzyjać odpowiedzialności rodziny, nie automatycznie odbierać jej zdolność działania. Jednocześnie [Amoris laetitia 44 i 47](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) [13] zwraca uwagę na realne trudności rodzin, w tym dostęp do usług i potrzeby związane z niepełnosprawnością. Nie można z tych dokumentów samodzielnie wyprowadzić decyzji o przyznaniu konkretnej usługi lub świadczenia. Omawiamy katolicką naukę społeczną, nie procedury administracyjne. 
+
+W tym warsztacie pomocniczość nie jest rozumiana jako przyzwolenie na pozostawienie rodziny bez pomocy, ani jako pretekst do nieinterweniowania przy krzywdzie. W sytuacji faktycznego zagrożenia bezpieczeństwa odpowiednia ochrona i pomoc mają pierwszeństwo. Przedmiotem pracy kursanta jest analiza fikcyjnego projektu organizacyjnego. Nie zbiera on danych rodzin ani nie podejmuje decyzji w imieniu osób, których dotyczą zamierzone działania.
+
+### 13.1. Stacja rozpoznania trzystronnej odpowiedzialności
+
+Fikcyjna karta opisuje rodzinę, która chce brać udział w zajęciach społecznych, ale część osób nie ma możliwości skorzystania z obecnej formy spotkań. Jedni członkowie rodziny oferują pomoc organizacyjną, inni wskazują potrzebę dostępnego materiału lub dogodnego terminu. Organizator musi ustalić własne zadania i granice działania.
+
+| Obszar | Co rozpoznajemy w modelu | Czego nie wnioskujemy |
+|---|---|---|
+| Rodzina | Zgłoszone potrzeby, uzgodnione możliwości współdziałania | Że wszyscy mają identyczne potrzeby lub możliwości |
+| Wspólnota | Dostępność informacji, możliwość pomocy organizacyjnej | Że może dowolnie przejąć decyzje rodziców albo osoby dorosłej |
+| Właściwe instytucje | Potrzeba uzyskania wiarygodnej informacji o wsparciu | Że kursant może przyznać świadczenie lub ocenić uprawnienia |
+
+Uczestnik przygotowuje neutralną informację o dwóch dostępnych formach zajęć: pracy indywidualnej i wspólnej. Obie mają ten sam cel dydaktyczny i wymagają poprawnego użycia źródła, ale nie wymagają publicznego opowiadania o życiu rodzinnym. Wybór pracy indywidualnej nie stanowi dowodu, że rodzina jest skonfliktowana albo nie chce współpracować. Jeśli nie potwierdzono warunków dostępności, organizator zaznacza ten brak zamiast obiecywać konkretną usługę. 
+
+### 13.2. Stacja rozróżnienia wsparcia i zobowiązania
+
+Nie zawsze propozycję można zrealizować natychmiast. W modelowym opisie partner społeczny oferuje informację o możliwości wsparcia, a członkowie rodziny rozważają jej wykorzystanie. W zapisie nie wolno zamienić oferty w ostateczną decyzję ani potraktować późniejszego korzystania z pomocy jako utraty samodzielności. Uczestnik ma określić, która treść dokumentu jest zasadą teologiczną, która propozycją organizacyjną, a która potwierdzonym działaniem.
+
+| Karta | Modelowy problem | Kierunek oceny |
+|---|---|---|
+| WO25 | Pomocniczość nazwano obowiązkiem radzenia sobie zawsze bez pomocy zewnętrznej. | Odczytać nr 45; odróżnić wspieranie odpowiedzialności od zaniechania pomocy. |
+| WO26 | Zgłoszenie bariery dostępności przedstawiono jako odmowę uczestnictwa. | Opisać zgłoszoną okoliczność, nie przypisywać intencji. |
+| WO27 | Na podstawie nauczania społecznego przyznano fikcyjnej rodzinie konkretne świadczenie. | Rozróżnić zasadę od decyzji właściwej instytucji. |
+| WO28 | Wspólnota chce decydować za dorosłą osobę bez poznania jej zdania. | Uwzględnić perspektywę osoby i granice własnej roli. |
+| WO29 | Potrzeby osoby z niepełnosprawnością opisano wyłącznie jako obciążenie otoczenia. | Uwzględnić godność, potrzeby i możliwość uczestnictwa osoby. |
+| WO30 | Powołano się na autonomię rodziny, aby zignorować faktyczne zagrożenie dziecka. | Nie zastępować ochrony dziecka rozważaniami o samodzielności rodziny. |
+
+## 14. Pracownia J — ocena jakości planu społecznego
+
+W modelowym zestawie dziesięciu propozycji sześć zawiera określony sposób dostępu do informacji, siedem wskazuje zakres organizatora, pięć spełnia oba warunki. Udziały to odpowiednio 60%, 70% i 50%; co najmniej jeden warunek spełnia 6+7−5 = 8 propozycji, czyli 80%. Nie są to dane rzeczywistych rodzin ani ocena skuteczności społecznej. Różne pojęcia odpowiedzialności nie mogą zostać zastąpione jednym odsetkiem. Prowadzący ocenia, czy uczestnik wskazał ograniczenia modelu, rozpoznał role, podał właściwy odsyłacz i zaproponował bezpieczną formę informacji. Nie zmieniamy konfiguracji Moodle i nie uzależniamy oceny od osobistej sytuacji rodzinnej. Zachowany H5P służy powtórzeniu wcześniej wprowadzonych pojęć.
+
+### Zadanie porównawcze
+
+Porównaj akapit 45 dokumentu Familiaris consortio w dwóch wersjach językowych. Wskaż, komu przypisano zadanie pomocy i jak odróżniono je od przejmowania właściwych funkcji rodziny. Nie przypisuj tłumaczeniom statusu nowych norm. Wyjaśnij również, dlaczego bezpieczeństwo dziecka wymaga zawsze odrębnej odpowiedzialnej oceny sytuacji.
+
 ## Źródła
 
 1. KKK. [The Family in God's Plan](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/i_the_family_in_gods_plan.index.html), 2201–2206, EN.
@@ -135,4 +174,7 @@ Na arkuszu zapisz propozycję dwóch równoważnych form uczestnictwa: np. prac�
 10. KKK. [The Family and the Kingdom](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iv_the_family_and_the_kingdom.index.html), 2232–2233, EN.
 11. ONZ. [Convention on the Rights of the Child](https://www.ohchr.org/sites/default/files/crc.pdf), art. 5, 12, 18, EN. Odsyłacze odczytano 27.12.2026.
 
-Dostęp 26.12.2026; nowe odsyłacze oraz KKK 2218 sprawdzono 27.12.2026. Odsyłacze bez reprodukcji. Autorskie ćwiczenia i grafika. Materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
+12. Jan Paweł II. [Familiaris consortio](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html), nr 45, PL; [ES](https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html).
+13. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), nr 44 i 47, PL; [LA](https://www.vatican.va/content/francesco/la/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html). Odsyłacze odczytano 27.12.2026.
+
+Dostęp 26.12.2026; nowe odsyłacze oraz KKK 2218 sprawdzono 27.12.2026. Odsyłacze bez reprodukcji. Autorskie ćwiczenia i grafika. Osiągnięto minimalny cel 2500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
