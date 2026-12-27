@@ -79,10 +79,78 @@ Każda z kart jest fikcyjna i sprawdza jedną pułapkę rozumowania. Nie należy
 
 [Rejestr multimediów 2.2](media/02_02_rejestr.md).
 
+
+## 2.2.4. Pracownia D — chrząstka szklista, włóknista i sprężysta w modelu pojęciowym
+
+Chrząstka jest rodzajem tkanki łącznej podporowej. Jej skład, organizacja włókien i środowisko komórek wiążą się z funkcją w określonym miejscu. W rozdziale 4.3 OpenStax [4] rozróżniono chrząstkę szklistą, włóknistą i sprężystą. Nie jest to podział na „lepsze” i „gorsze” tkanki, lecz opis zróżnicowanego składu i właściwości biologicznych. Nie wszystkie chrząstki znajdują się w jamie stawu, a określenie „chrząstka” nie rozstrzyga o rodzaju połączenia kości. W praktyce anatomii ważniejsze od mechanicznego powtarzania jednej etykiety jest wskazanie struktury i kontekstu.
+
+| Typ | Przykład służący orientacji anatomicznej | Pytanie do ćwiczenia |
+|---|---|---|
+| Szklista | Typowa powierzchnia stawowa wybranych stawów maziowych | Czy rozpoznano część powierzchni, nie cały staw? |
+| Włóknista | Łąkotki w obrębie stawu kolanowego | Czy odróżniono dodatkową strukturę od chrząstki pokrywającej powierzchnie? |
+| Sprężysta | Małżowina uszna | Czy rozpoznano, że chrząstka nie musi być strukturą stawową? |
+
+Tkanka chrzęstna zawiera chondrocyty otoczone macierzą zewnątrzkomórkową. W typowej chrząstce stawowej nie występuje własna sieć naczyń krwionośnych. Właściwości odżywiania i powolne procesy biologiczne różnią się od tych w innych tkankach. Nie oznacza to, że każda dolegliwość w okolicy stawu wynika z chrząstki, że chrząstka jest niemożliwa do oceny lub że z jednej cechy anatomicznej wynika uniwersalny sposób leczenia. W tym kursie nie pobieramy próbek, nie oglądamy rzeczywistych materiałów histologicznych i nie ustalamy obciążenia stawu.
+
+### Stacja D1. Klasyfikacja etykiet na modelu
+
+Zespół otrzymuje sześć kart z nazwami struktur i trzema nieoznaczonymi, kolorowymi prostokątami. Prostokąty są symbolami pojęć, nie mają geometrii tkanek ludzkich. Każdy student ma dopasować nazwę do opisu i wskazać, czy opis dotyczy typu tkanki, struktury anatomicznej czy rodzaju połączenia. W karcie A wpis „chrząstka szklista” jest nazwą typu tkanki. W karcie B „staw maziowy” określa typ połączenia. W karcie C „łąkotka” określa konkretną strukturę. Nie zamieniaj tych kategorii w tabeli terminologicznej.
+
+W drugiej rundzie prowadzący podaje modelową odpowiedź „skoro w stawie znajduje się chrząstka, to połączenie jest chrzęstne”. Uczestnik wskazuje, że podział połączeń zależy od sposobu zespolenia i cech struktury, nie samej obecności chrząstki. Różnica typów tkanek ma znaczenie tak samo jak odróżnienie powierzchni stawowej od dodatkowej struktury wewnątrz stawu. 
+
+### Stacja D2. Macierz i komórki — rachunek modelowy
+
+Na planszy X 12 pól przedstawia umowne komórki, a 48 pól umowną macierz, na planszy Y 12 pól komórek i 68 pól macierzy. Wszystko jest rysunkiem matematycznym. Liczby nie odpowiadają składowi żadnego typu chrząstki ani nie reprezentują stężenia, nawodnienia, parametrów mechanicznych czy wartości klinicznych. Uczestnik oblicza:
+
+| Wielkość na planszy | X | Y |
+|---|---:|---:|
+| Całość | 12+48=60 | 12+68=80 |
+| Liczba pól umownych komórek | 12 | 12 |
+| Udział pól komórek | 12/60=20% | 12/80=15% |
+| Udział pól macierzy | 48/60=80% | 68/80=85% |
+
+Udział pól komórek zmalał o pięć punktów procentowych, mimo tej samej liczby pól. Nie wynika z tego żadna zmiana liczby komórek rzeczywistej chrząstki ani skuteczności działania. Ćwiczenie pokazuje, że udział, liczba i właściwość tkanki to różne kategorie danych. Nie obliczamy progów, sił ani zaleceń treningowych.
+
+## 2.2.5. Pracownia E — od schematu do języka dokumentacji
+
+W uproszczonym modelu stawu maziowego można zaznaczyć obszar jamy, powierzchnię, torebkę i strukturę dodatkową [2]. Sam prosty schemat nie odwzorowuje wszystkich cech określonego stawu. Uczestnik identyfikuje etykiety, sprawdza poprawność opisu i wyraźnie wskazuje, że rysunek edukacyjny nie jest obrazem medycznym. Jeśli w modelowym opisie wyróżniono tylko jeden element, nie wnioskujemy o stanie pozostałych. Na przykład obecność chrząstki stawowej w modelu nie informuje o sprawności wszystkich innych struktur, które współtworzą połączenie kości.
+
+### Stacja E1. Zapis o chrząstce, zapis o funkcji
+
+Dwie karty dotykają różnych zagadnień. Pierwsza zawiera opis hipotetycznej struktury, lecz bez informacji o funkcjonowaniu. Druga zawiera relację o trudności w otwieraniu słoika, bez opisu struktur. Nie łączymy tych kart, jakby dotyczyły tej samej osoby, nie ustalamy przyczyny trudności i nie przypisujemy jej do konkretnego stawu. Zapisz: źródło, typ danych, czas i nieustaloną kwestię. NICE NG226 [3] odnosi rozpoznawanie i postępowanie w chorobie zwyrodnieniowej do klinicznego kontekstu, objawów i funkcji; nie jest to podstawa dla kursanta do samodzielnego rozpoznawania przyczyn bólu.
+
+| Wpis modelowy | Typ danych | Co pozostaje do wyjaśnienia |
+|---|---|---|
+| „Opis struktury A w dokumencie D1” | Informacja z dokumentu | Aktualność, metoda i kontekst |
+| „Trudno mi wykonać czynność Q” | Relacja o funkcjonowaniu | Dalszy kontekst i przyczyna |
+| „W schemacie zamalowano obszar czerwoną barwą” | Umowna etykieta graficzna | Co oznacza legenda? |
+| „Nie podano strony” | Brak metryki | Nie przyjmować strony przez domysł |
+
+Celem jest odtworzenie treści, nie weryfikowanie jej za pomocą badań. Kiedy prowadzący przedstawia fikcyjną poprawkę do dokumentu, należy zanotować jej wersję. Nie zapisujemy automatycznie, że stan struktury uległ zmianie, jeżeli zmieniła się tylko etykieta.
+
+### Stacja E2. Sześć przypadków kontroli terminologii i informacji
+
+| Karta | Modelowy błąd lub brak | Klucz |
+|---|---|---|
+| SJ7 | Nazwano łąkotkę „warstwą chrząstki pokrywającą każdą powierzchnię stawową”. | Odróżnić dodatkową strukturę od powierzchni stawowej. |
+| SJ8 | Chrząstkę sprężystą uznano za typ stawu. | Odróżnić typ tkanki od typu połączenia. |
+| SJ9 | Dwa hipotetyczne rysunki porównano według powierzchni zaznaczeń, bez legendy. | Ustalić konwencję rysunku; nie interpretować klinicznie. |
+| SJ10 | W planszy Y udział pól komórek jest niższy, chociaż ich liczba nie zmieniła się. | Wyjaśnić zmianę mianownika, bez wniosków fizjologicznych. |
+| SJ11 | Dwóm kartom o innych osobach przypisano jeden opis przyczyny trudności. | Rozdzielić źródła i nie utożsamiać obserwacji. |
+| SJ12 | Scenariusz zawiera nagły uraz, ciężkie dolegliwości i gwałtowne pogorszenie funkcji. | Nie wykonywać prób; konieczna właściwa pilna ocena, a w realnym zagrożeniu 112/999. |
+
+### Stacja E3. Różnica między terminologią a rozpoznaniem
+
+Przygotuj trzy zdania przeznaczone dla modelowego odbiorcy: „W źródle opisano konkretną strukturę”, „Nie mamy informacji o jej aktualnej funkcji ani dacie oceny”, „Ustalenie związku między opisem struktury i dolegliwościami należy do właściwego personelu”. Zaznacz, że w razie nagłego pogorszenia pilna pomoc ma pierwszeństwo. Nie twórz zaleceń ruchowych i nie obliczaj obciążenia.
+
+Oceń sześć kart po dwa punkty, cztery udziały po jednym punkcie i cztery pola metryki po jednym punkcie. Zaliczenie potwierdza jedynie opanowanie ćwiczenia. Niedopuszczalne jest proponowanie samodzielnych prób na osobach, przypisywanie rozpoznania z rysunku lub ignorowanie nagłych objawów. Pakiet H5P utrwala ogólne rozróżnienia budowy, funkcji, opisu i granic wniosku; niniejsze stacje rozszerzają tekstową alternatywę.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 9.1 Classification of Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints). EN; porównanie klasyfikacji.
 2. OpenStax. [Anatomy and Physiology 2e, 9.4 Synovial Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints). EN; rysunki typów stawów, link do wydawcy (CC BY-NC-SA 4.0, bez kopiowania grafik).
 3. NICE. [NG226: Osteoarthritis in over 16s, recommendations](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations). EN; zasady rozpoznawania i ograniczenia rutynowego obrazowania, link do źródła.
+
+4. OpenStax. [Anatomy and Physiology 2e, 4.3 Connective Tissue Supports and Protects](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects), EN; typy tkanki chrzęstnej, odsyłacz do wydawcy (CC BY-NC-SA 4.0, bez kopiowania grafik).
 
 Źródła odczytano 27.12.2026. Materiał wymaga recenzji ortopedycznej/fizjoterapeutycznej i pilotażu Moodle.
