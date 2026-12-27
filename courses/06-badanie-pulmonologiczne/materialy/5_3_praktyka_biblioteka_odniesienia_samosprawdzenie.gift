@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::PULM_05_03_FORM_BIBLIOTEKA_01::Ile kart ma Q1 w L1 {
+=3#Zgodne są A1,A2,B1.
+~1#Q1 podaje tylko R.
+~4#C1 ma inne R.
+}
+
+::PULM_05_03_FORM_BIBLIOTEKA_02::Q2 w L1 rozstrzyga {
+=Kategorię A, ale nie jeden wiersz#A1 i A2 należą do A.
+~Wyłącznie A1#A2 także jest zgodne.
+~Dwie kategorie#Obie karty mają kategorię A.
+}
+
+::PULM_05_03_FORM_BIBLIOTEKA_03::Q3 w L1 ma A1. Co jest uzasadnione {
+=Jedyny zgodny wiersz w L1#Wynik ograniczony do biblioteki.
+~Jedyny możliwy obiekt we wszystkich kolekcjach#Innych katalogów nie znamy.
+~Rozpoznanie organizmu#Model nie zawiera danych biologicznych.
+}
+
+::PULM_05_03_FORM_BIBLIOTEKA_04::Q7 nie ma dopasowania w L1. Co to znaczy {
+=Brak zgodnego wiersza w tej wersji#Zakres wniosku dotyczy L1.
+~Nieistnienie obiektu#Nie badamy całego świata.
+~Brak każdego pola#Q7 ma trzy jawne pola.
+}
+
+::PULM_05_03_FORM_BIBLIOTEKA_05::Q3 w L2 ma jakich kandydatów {
+=A1 i D1#Nowy wiersz D1 ma wszystkie trzy pola zgodne.
+~Tylko A1#D1 również jest zgodne.
+~A2 i B1#Obie inne karty mają konflikty.
+}
+
+::PULM_05_03_FORM_BIBLIOTEKA_06::Co zmieniło się między L1 i L2 dla Q3 {
+=Biblioteka odniesienia#Dodano wiersz D1.
+~Kryteria Q3#Zapytanie pozostało takie samo.
+~Wszystkie wartości R#R nie zmieniono.
+}
+
+::PULM_05_03_FORM_BIBLIOTEKA_07::E1 w L3 ma nieznane T. Jaki status w Q3 {
+=Nierozstrzygnięty#Nie znamy pola potrzebnego do sprawdzenia.
+~Potwierdzony konflikt#Nie wiemy czy jest konflikt.
+~Potwierdzona zgodność#Brak wpisu nie potwierdza MOST.
+}
+
+::PULM_05_03_FORM_BIBLIOTEKA_08::E1 w L3 dla Q2 jest {
+=Potwierdzenie zgodne z kryteriami Q2#Q2 nie wymaga T.
+~Nierozstrzygnięte zawsze#R i S są znane i zgodne.
+~Konfliktowe#Nie ma znanego konfliktu.
+}
+
+::PULM_05_03_FORM_BIBLIOTEKA_09::U jest kopią R. Czy rozdziela A1 i D1 {
+=Nie#Nie wnosi nowej odróżniającej informacji.
+~Tak zawsze#Kopia ma tę samą wartość.
+~Tak, gdy są cztery kolumny#Liczba kolumn nie przesądza rozróżnienia.
+}
+
+::PULM_05_03_FORM_BIBLIOTEKA_10::Q3 w L5 ma ile wierszy i kategorii {
+=Dwa wiersze, jedna kategoria#A1 i A3 należą do A.
+~Dwie kategorie, jeden wiersz#Dwa wiersze są zgodne.
+~Dwa wiersze, dwie kategorie#Oba należą do A.
+}
+
+::PULM_05_03_FORM_BIBLIOTEKA_11::Q5 w L5 ma ile wierszy {
+=4#A1,A3,C1,C2.
+~2#Dwie są kategorie, nie wiersze.
+~1#Więcej niż jedna karta pasuje.
+}
+
+::PULM_05_03_FORM_BIBLIOTEKA_12::Co powinien zawierać opis kandydatów {
+=Wersję biblioteki i kryteria#Zakres wniosku zależy od obu informacji.
+~Tylko pierwszą kartę#Kolejność nie rozstrzyga.
+~Tylko liczbę kart#Liczba nie podaje wersji ani składu.
+}
