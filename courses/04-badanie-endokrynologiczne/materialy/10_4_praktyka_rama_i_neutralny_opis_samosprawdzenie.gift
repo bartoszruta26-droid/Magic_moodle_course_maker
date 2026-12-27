@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_10_04_FORM_RAMA_01::8 pełnych i 2 niepełne z 10, wszystkie sprawdzono. Co jest prawdziwe? {
+=Oba opisy mogą dotyczyć tego samego zbioru#Tak, kategorie są rozłączne i kompletne.
+~To dwa niezależne zbiory#Nie, raporty mają wspólny zakres.
+~Pełnych jest dziesięć#Dwie są niepełne.
+}
+
+::ENDO_10_04_FORM_RAMA_02::8 pełnych, 2 bez zapisu. Czy odnotowano 2 niepełne? {
+=Nie, status dwóch jest nieznany#Tak, brak statusu to nie potwierdzenie przeciwnego stanu.
+~Tak, brak oznacza niepełne#Nie utożsamiamy braku z wynikiem.
+~Tak, każda karta jest pełna#Nie znamy dwóch kart.
+}
+
+::ENDO_10_04_FORM_RAMA_03::Co oznacza 12 podpisanych z 15? {
+=80 procent podpisanych#Tak, to ułamek 12 przez 15.
+~20 procent podpisanych#20 procent to trzy arkusze.
+~Trzy osoby zaniedbały obowiązki#Nie znamy osób ani przyczyn.
+}
+
+::ENDO_10_04_FORM_RAMA_04::12 pełnych, 5 niepełnych, 3 braki. Ile potwierdzonych niepełnych? {
+=Pięć#Tak, tylko pięć potwierdzono.
+~Osiem#Osiem obejmuje również braki.
+~Trzy#Trzy to brak zapisu.
+}
+
+::ENDO_10_04_FORM_RAMA_05::Czy 12 z 15 i 12 z 20 to ten sam udział? {
+=Nie#Mianowniki dają różne udziały.
+~Tak, licznik jest taki sam#Licznik nie rozstrzyga udziału.
+~Nie można obliczyć#Można obliczyć oba udziały.
+}
+
+::ENDO_10_04_FORM_RAMA_06::Co oznacza akcentowanie innego aspektu tej samej tabeli? {
+=Inną ramę opisu, niekoniecznie inną treść#Tak, trzeba porównać zakres i definicje.
+~Zawsze nowy stan kart#Dane mogą pozostać bez zmian.
+~Zawsze inną intencję autora#Motyw wymaga odrębnych danych.
+}
+
+::ENDO_10_04_FORM_RAMA_07::Dwa zdania podkreślają inne strony danych. Czy znamy emocje odbiorcy? {
+=Nie#Reakcja osoby nie wynika z samej tabeli.
+~Tak, jeśli jedno jest pozytywne#Nie należy przypisywać emocji.
+~Tak, jeśli jedno jest negatywne#Nie znamy przeżycia osoby.
+}
+
+::ENDO_10_04_FORM_RAMA_08::Co powinien zawierać neutralny opis 7 gotowych, 2 niegotowych i 1 brak? {
+=Wszystkie trzy kategorie i zakres#Tak, pokazuje również niepełność danych.
+~Tylko siedem#Pomija pozostałe kategorie.
+~Tylko trzy jako niegotowe#Brak nie jest potwierdzoną niegotowością.
+}
+
+::ENDO_10_04_FORM_RAMA_09::Odbiorca wybiera samodzielny odczyt tabeli. Jak reagować? {
+=Uszanować wybór formatu#Tak, perspektywa pozostaje jego własna.
+~Uznać to za niechęć#Nie znamy powodu wyboru.
+~Wymagać rozmowy#Forma ma pozostać dostępna i dobrowolna.
+}
+
+::ENDO_10_04_FORM_RAMA_10::R oznacza zapis, D oznacza definicję. Co sprawdzamy przed opisem F? {
+=Dane i wspólny zakres kategorii#Tak, najpierw znaczenie danych.
+~Odgadujemy uczucia#Nie przypisujemy stanów psychicznych.
+~Wybieramy bardziej perswazyjną wersję#Nie ćwiczymy nakłaniania.
+}
+
+::ENDO_10_04_FORM_RAMA_11::9 podpisanych, 5 bez podpisu, 2 braki z 16. Ile nie jest potwierdzonych jako podpisane? {
+=Siedem#Tak, obejmuje pięć i dwa braki.
+~Pięć potwierdzonych jako niepodpisane to całość#Dwa nieznane też nie są potwierdzone.
+~Dwa#Dwa to wyłącznie status nieznany.
+}
+
+::ENDO_10_04_FORM_RAMA_12::Czy obserwacja ramy dowodzi, jak zareaguje konkretna osoba? {
+=Nie, potrzebne byłyby niezależne dane#Tak, nie wolno ustalać reakcji z samej formy.
+~Tak, każda osoba reaguje jednakowo#Reakcji nie przewidujemy w modelu.
+~Tak, wystarczy procent#Procent jest cechą fikcyjnej tabeli.
+}
