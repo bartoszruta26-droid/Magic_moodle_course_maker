@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+<title id="title">Model pojęciowy przekroju kości</title><desc id="desc">Schemat bez skali: obwód okostnej, warstwa zbita, obszar beleczek oraz jama szpikowa. To uproszczone zestawienie struktur, a nie rzeczywisty przekrój diagnostyczny.</desc>
+<rect width="900" height="500" rx="18" fill="#f3f6fa"/><text x="40" y="51" font-family="sans-serif" font-size="26" font-weight="bold" fill="#102b46">Cztery struktury — model bez skali</text>
+<ellipse cx="270" cy="264" rx="178" ry="158" fill="#f9d49e" stroke="#996323" stroke-width="8"/>
+<ellipse cx="270" cy="264" rx="163" ry="143" fill="#f4e3bf" stroke="#955a20" stroke-width="2"/>
+<ellipse cx="270" cy="264" rx="112" ry="99" fill="#d58772" stroke="#9c4939" stroke-width="2"/>
+<g stroke="#fff4e5" stroke-width="4" fill="none" stroke-linecap="round"><path d="M170 231 L231 176 L291 219 L350 181 M171 281 L221 240 L299 285 L372 237 M192 324 L253 285 L316 344 M210 200 L221 240 M291 219 L299 285 M350 181 L372 237 M253 285 L240 346"/></g>
+<ellipse cx="270" cy="264" rx="55" ry="44" fill="#f4bb69" stroke="#925c15" stroke-width="2"/>
+<g fill="#183752" font-family="sans-serif" font-size="22"><text x="565" y="122">1. Okostna</text><text x="565" y="202">2. Tkanka zbita</text><text x="565" y="282">3. Obszar beleczek</text><text x="565" y="362">4. Jama szpikowa</text></g>
+<g stroke="#24435b" stroke-width="2.5" fill="none"><path d="M405 168 H535 V116 H550"/><path d="M420 211 H550"/><path d="M369 275 H550"/><path d="M301 290 L430 355 H550"/></g>
+<text x="40" y="458" font-family="sans-serif" font-size="17" fill="#183752">Schemat autorski, nie obraz pacjenta. Rozmieszczenie tkanek rzeczywistej kości jest zmienne.</text></svg>

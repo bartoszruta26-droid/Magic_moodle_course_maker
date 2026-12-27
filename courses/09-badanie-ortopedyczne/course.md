@@ -29,7 +29,7 @@
 
 ## 2. Anatomia kliniczna
 
-2.1. Kości i okostna
+2.1. Kości i okostna — [materiał praktyczny](2_1_kosci_i_okostna.md), [H5P do pilotażu](h5p/02_01_cztery_warstwy_kosci.h5p)
    - 2.1.1. Podstawy teoretyczne i anatomia kliniczna
    - 2.1.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.1.3. Przypadek kliniczny, dokumentacja i samoocena
