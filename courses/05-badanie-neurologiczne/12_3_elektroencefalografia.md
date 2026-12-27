@@ -1422,6 +1422,30 @@ Rodzina może pomóc w opisie semiologii, czasu trwania i zmian zachowania. Nale
 
 ---
 
+## 28.1. Warsztat: brak zdarzenia w rejestracji a brak choroby
+
+W ćwiczeniu posługujemy się wyłącznie fikcyjnymi streszczeniami raportów, bez oglądania rzeczywistego EEG, wykonywania aktywacji lub pozbawiania snu. [NICE NG217, 1.2.5–1.2.10](https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=14) [16] odróżnia rolę EEG wspierającego ocenę diagnostyczną od nieuprawnionego wykluczania padaczki na podstawie prawidłowego wyniku. [ACNS, Guideline 7: Guidelines for EEG Reporting](https://www.acns.org/UserFiles/file/Guideline7-GuidelinesforEEGReporting_v1.pdf) opisuje znaczenie celu badania, stanu badanego i odnotowanych ograniczeń zapisu. Brak zarejestrowania typowego zdarzenia nie jest równoważny ustaleniu jego przyczyny.
+
+| Pole | Co trzeba odczytać |
+|---|---|
+| Pytanie | Jaki cel ma raport? |
+| Zapis | Czy opisano stan i obserwowane zjawiska? |
+| Ograniczenie | Czy uchwycono zdarzenie, czy zakres był ograniczony? |
+| Wniosek | Czy autor przekracza zakres rejestracji? |
+
+### Stacja A. Sześć kart decyzji
+
+1. **EEG1:** nie zarejestrowano zdarzenia przedstawionego w wywiadzie. Zachować brak; nie deklarować, że zdarzenie nie istnieje.
+2. **EEG2:** opis rutynowego EEG jest prawidłowy. Nie wykluczać padaczki wyłącznie na tej podstawie.
+3. **EEG3:** fragment zapisu nie jest interpretowalny z powodu artefaktu. Zaznaczyć ograniczenie zamiast nazywać go prawidłowym.
+4. **EEG4:** opis z okresu czuwania i inny z okresu snu nie mają wspólnej metryki. Nie wyprowadzać zmiany klinicznej z samej różnicy opisów.
+5. **EEG5:** autor notatki uznał plan dłuższej rejestracji za wykonane badanie. Rozdzielić plan i wynik.
+6. **EEG6:** karta wskazuje nagłe ciężkie zaburzenie świadomości. W rzeczywistej sytuacji natychmiast wezwać właściwą pomoc 112/999, nie oczekiwać na EEG.
+
+### Stacja B. Granica wniosku
+
+Napisz zdanie, które zachowuje zakres raportu i pytanie do uprawnionego zespołu. Nie ustalaj typu napadu ani zmiany leczenia. [H5P — cztery pola opisu EEG](h5p/12_03_cztery_pola_opisu_EEG.h5p) zawiera klikaną infografikę, porównanie, animację i trzy pytania; alternatywa tekstowa powyżej. Źródła NICE i ACNS odczytano 27.12.2026. Recenzja neurofizjologiczna i test Moodle pozostają otwarte.
+
 ## 29. Materiały do dalszej nauki
 
 ### 29.1. Standardy i wytyczne
