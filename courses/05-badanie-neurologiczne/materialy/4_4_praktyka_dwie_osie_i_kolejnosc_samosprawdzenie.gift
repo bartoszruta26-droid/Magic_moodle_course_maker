@@ -1,0 +1,71 @@
+::NEURO_FORM_04_04_01_p::P działa według (x, minus z, y). Co daje P z eY? {
+=eZ#Druga współrzędna przechodzi do trzeciej.
+~eY#P nie ustala eY.
+~Minus eZ#Znak przy trzeciej współrzędnej nie zmienia się.
+}
+
+::NEURO_FORM_04_04_02_q::Co daje Q z eX? {
+=Minus eZ#Pierwsza współrzędna trafia do trzeciej ze znakiem minus.
+~eX#Q nie ustala eX.
+~eZ#Brak właściwego znaku.
+}
+
+::NEURO_FORM_04_04_03_compose::Jaka jest formuła Q po P? {
+=(y, minus z, minus x)#Najpierw P, potem Q.
+~(z,x,y)#To P po Q.
+~(x,y,z)#Złożenie nie jest identycznością.
+}
+
+::NEURO_FORM_04_04_04_counter::Czy jedna zgodna trójka dowodzi przemienności? {
+=Nie#Równość funkcji wymaga zgodności dla każdej trójki.
+~Tak#Jeden przypadek nie wystarcza.
+~Tylko gdy wszystkie liczby są niezerowe#A2 jest kontrprzykładem tego wniosku.
+}
+
+::NEURO_FORM_04_04_05_norm::Czy suma kwadratów odróżnia P po Q od Q po P? {
+=Nie#Obie reguły zachowują ją dla każdej trójki.
+~Tak#Zachowanie długości nie identyfikuje kolejności.
+~Tylko dla eX#Oba obrazy mają długość jeden.
+}
+
+::NEURO_FORM_04_04_06_basis::Co wystarczy do odtworzenia działania liniowego w trójkach? {
+=Pełne przypisanie obrazów trzech wektorów bazowych#Pozwala obliczyć dowolną kombinację.
+~Jeden obraz eX#Nie określa pozostałych.
+~Zbiór nazw osi bez znaków#Brak przypisania i zwrotu.
+}
+
+::NEURO_FORM_04_04_07_inverse::Który operator cofamy najpierw po P potem Q? {
+=Q odwrotne#Odwracamy ostatni krok najpierw.
+~P odwrotne#To niewłaściwa kolejność.
+~Q bez odwrócenia#Nie jest swoim odwrotnym.
+}
+
+::NEURO_FORM_04_04_08_four::Co daje P powtórzone cztery razy? {
+=I#Kolejne dwie zamiany znaków cofają się.
+~P#Nie wynika z liczby użyć.
+~Q#To odrębna reguła.
+}
+
+::NEURO_FORM_04_04_09_two::Czy P dwa razy to I dla wszystkich trójek? {
+=Nie#eY staje się minus eY.
+~Tak#Dwie reguły nie dają anulowania wszystkich znaków.
+~Tylko dla eY#Właśnie eY zmienia znak.
+}
+
+::NEURO_FORM_04_04_10_basischange::Dawny eY w bazie obrazów P ma jakie współrzędne? {
+=(0,0,minus 1)#W tej bazie odczyt przez P odwrotne.
+~(0,0,1)#To aktywne P na eY w starej bazie.
+~(0,1,0)#Pominięto zmianę bazy.
+}
+
+::NEURO_FORM_04_04_11_order::Czy zbiór P,Q bez kolejności wystarcza do wyniku? {
+=Nie#Kompozycje dają odmienne trójki.
+~Tak#Operatory nie są przemienne.
+~Tylko gdy znamy długość#Długość obu wyników jest taka sama.
+}
+
+::NEURO_FORM_04_04_12_scope::Czy papierowe operatory opisują rzeczywiste ruchy ciała? {
+=Nie#To symboliczna algebra bez zastosowań klinicznych.
+~Tak#Nie ma danych ruchu.
+~Tylko przy jednostkowej długości#Długość nie zmienia zakresu modelu.
+}
