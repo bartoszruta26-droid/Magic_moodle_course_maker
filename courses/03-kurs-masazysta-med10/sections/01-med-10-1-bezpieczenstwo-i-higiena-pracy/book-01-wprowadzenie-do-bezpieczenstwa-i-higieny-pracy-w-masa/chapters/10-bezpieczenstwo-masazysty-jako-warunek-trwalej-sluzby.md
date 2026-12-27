@@ -123,6 +123,40 @@ Przy każdej karcie odróżnij obserwację od założenia. „Nie potwierdzono s
 
 W rejestrze ośmiu fikcyjnych zgłoszeń trzy mają potwierdzoną realizację korekty, cztery pozostają w toku, jedno nie ma statusu. 3/8 = 37,5% oznacza odsetek potwierdzonych korekt, a 7/8 = 87,5% odsetek zgłoszeń z opisanym statusem. Nie jest to miara liczby wypadków ani zdrowia pracowników. Jeżeli po ponownej kontroli jedna sprawa przechodzi ze statusu „w toku” do „potwierdzono”, wynik wynosi 4/8 = 50%, natomiast kompletność statusu się nie zmienia. Punktujemy rozróżnienie informacji i wyników, nie zdolność do pracy.
 
+## Pracownia D — ponowna ocena ryzyka po zmianie warunków
+
+[Państwowa Inspekcja Pracy: Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego) [7] omawia m.in. aktualizację oceny w związku ze zmianą organizacji pracy i wyposażenia oraz konsultowanie działań BHP z pracownikami. [OiRA: Roles and responsibilities](https://oira.osha.europa.eu/en/roles-and-responsibilities) [8] wskazuje na znaczenie udziału pracowników, zasobów i właściwego przypisania odpowiedzialności. Warsztat wykorzystuje te źródła jako podstawę analizy fikcyjnego systemu pracy. Nie stanowi aktualnego dokumentu oceny ryzyka dla konkretnego zakładu, nie zastępuje konsultacji BHP ani weryfikacji obowiązujących krajowych przepisów.
+
+### Stacja D1. Zmiana wyposażenia i dokumentu organizacyjnego
+
+Modelowy gabinet ma dwie wersje planu pracy. W wersji pierwszej zadania administracyjne są wykonywane w osobnym miejscu. W drugiej przeniesiono stanowisko dokumentacyjne, lecz zachowano poprzednią kartę oceny. Na dwóch osobnych kartach przedstawiono także informację o nowym sprzęcie i zgłoszenie dotyczące braku dostępu do jego instrukcji. Nie opisujemy jego parametrów technicznych i nie wykonujemy testu. Uczestnik ustala, które informacje utraciły aktualność, które należy przekazać odpowiedzialnej osobie i jakie dane potwierdziłyby wykonanie korekty. Nie zatwierdza bezpieczeństwa stanowiska.
+
+| Zmiana modelowa | Dowód organizacyjny | Czego nadal nie wiadomo |
+|---|---|---|
+| Przeniesienie stanowiska dokumentacji | Aktualny plan i opis wymaganych obowiązków | Czy ponownie oceniono związane z tym zagrożenia? |
+| Udostępnienie nowego wyposażenia | Opis urządzenia i dostępność właściwej informacji | Czy odpowiedzialna osoba potwierdziła dopuszczenie do użycia? |
+| Zmiana zakresu obowiązków | Nowy grafik oraz opis czynności pomocniczych | Czy pracownik mógł zgłosić ograniczenia i uwagi? |
+| Zmiana instrukcji | Oznaczenie wersji oraz informacja o przekazaniu | Czy instrukcja jest aktualna i dostępna dla właściwych osób? |
+
+W zadaniu projektant przygotowuje rejestr czterech zmian i porównuje go z kartą oceny w wersji pierwszej. Nie wystarczy dopisać nowej daty do starego dokumentu. Wskaż konkretny element wymagający ponownego rozpatrzenia, nie określaj samodzielnie poziomu dopuszczalnego ryzyka. Jeżeli występuje realne zagrożenie, właściwe zabezpieczenie i procedura mają pierwszeństwo przed zakończeniem grafiku.
+
+### Stacja D2. Dowód działania nie jest dowodem rezultatu
+
+W ćwiczeniu 12 wpisów dotyczy rozłącznych fikcyjnych usprawnień organizacyjnych. Pięć ma dokument wykonania i potwierdzony wynik kontroli, trzy mają tylko dokument wykonania, dwa mają projekt zmiany, a dwa nie mają ustalonego statusu. Odsetek wpisów z dokumentem wykonania wynosi 8/12 = 66,7%; odsetek wpisów z potwierdzonym wynikiem kontroli wynosi 5/12 = 41,7%. Różnica wynosi 25 punktów procentowych. Wyniki nie opisują skuteczności zapobiegania urazom ani faktycznego bezpieczeństwa osób; określają tylko kompletność dowodów w fikcyjnym rejestrze.
+
+[HSE: Investigating accidents and incidents](https://www.hse.gov.uk/pubns/books/hsg245.htm) [9] proponuje analizę przyczyn i środków zapobiegawczych. To brytyjskie źródło edukacyjne, nie polska procedura powypadkowa. Rozróżnij zgłoszone zdarzenie bez wskazanego urazu, zgłoszenie urazu i potwierdzoną formalną kwalifikację zdarzenia. W razie rzeczywistego zdarzenia działania ochronne i odpowiednia pomoc mają pierwszeństwo; dokumentację i postępowanie prowadzą właściwe osoby zgodnie z prawem.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| BM13 | Nowy sprzęt dopisano do listy, pozostawiając poprzedni opis stanowiska. | Zgłosić potrzebę aktualizacji odpowiedzialnej osobie. |
+| BM14 | Podpis odbioru instrukcji uznano za dowód skuteczności wszystkich zabezpieczeń. | Odróżnić przekazanie informacji od oceny skuteczności. |
+| BM15 | Zgłoszenie zdarzenia bez urazu od razu nazwano formalnie wypadkiem przy pracy. | Zachować opis faktów; kwalifikację pozostawić właściwym osobom. |
+| BM16 | Pracownik zgłasza problem, lecz nie otrzymuje odpowiedzi. | Nie uznawać milczenia za rozwiązanie; stosować właściwy kanał. |
+| BM17 | Wprowadzono zmianę organizacyjną, ale nie opisano warunków jej kontroli. | Ustalić odpowiedzialność i dowód weryfikacji. |
+| BM18 | Proponuje się sprawdzić sprzęt podczas zabiegu z udziałem człowieka. | Nie podejmować nieautoryzowanej próby; skierować do kompetentnej weryfikacji. |
+
+Uzasadnij każde rozróżnienie jednym zdaniem. Prowadzący ocenia kompletność fikcyjnej dokumentacji, nie zdrowie, wydajność czy odpowiedzialność prawną pracowników. H5P pozostaje powtórzeniem czterech pól bezpieczeństwa.
+
 ## Źródła
 
 1. MEN. [Informator o zawodzie Technik masażysta 325402](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
@@ -132,5 +166,9 @@ W rejestrze ośmiu fikcyjnych zgłoszeń trzy mają potwierdzoną realizację ko
 4. EU-OSHA. [OiRA: ocena ryzyka zawodowego](https://osha.europa.eu/pl/tools-and-resources/oira), PL.
 5. OiRA. [How to carry out a risk assessment](https://oira.osha.europa.eu/en/how-carry-out-risk-assessment), EN.
 6. EU-OSHA. [Zagrożenia psychospołeczne i zdrowie psychiczne w miejscu pracy](https://osha.europa.eu/pl/themes/psychosocial-risks-and-mental-health), PL. Odsyłacze odczytano 27.12.2026; bez reprodukcji.
+
+7. PIP. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), PL.
+8. EU-OSHA OiRA. [Roles and responsibilities](https://oira.osha.europa.eu/en/roles-and-responsibilities), EN.
+9. HSE. [Investigating accidents and incidents](https://www.hse.gov.uk/pubns/books/hsg245.htm), EN; materiał brytyjski. Nowe odsyłacze odczytano 27.12.2026, bez reprodukcji.
 
 <!-- subch-v2 -->
