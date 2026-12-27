@@ -1247,3 +1247,21 @@ Poniższe źródła wykorzystano do opracowania anatomii, badania klinicznego, l
 ### Uwaga końcowa
 
 Materiał ma charakter dydaktyczny. Nie zastępuje badania lekarskiego, konsultacji okulistycznej lub neurookulistycznej, diagnostyki obrazowej ani lokalnych procedur ratunkowych. W przypadku nagłej diplopii, ostrej oftalmoplegii, bolesnej ptozy, nowej anisokorii lub objawów pniowych priorytetem jest szybka ocena przyczyny i bezpieczeństwo pacjenta.
+
+## 30. Pracownia dokumentacyjna — opis diplopii i zmiana pilności
+
+[NHS: Double vision](https://www.nhs.uk/symptoms/double-vision/) wskazuje na konieczność oceny podwójnego widzenia, także gdy jest przemijające, oraz szczególną pilność nagłych objawów. [American Academy of Ophthalmology: Diagnostic Considerations in an Acquired, Isolated Third Nerve Palsy](https://www.aao.org/eyenet/article/acquired-isolated-third-nerve-palsy) omawia potrzebę rozważania poważnych przyczyn nowego porażenia nerwu III i ograniczenia interpretacji źrenicy. W tym ćwiczeniu nie wykonujemy prób gałkoruchowych, badania źrenic ani diagnostyki różnicowej u rzeczywistych osób. Nagła diplopia wymaga pilnej oceny, a przy silnym bólu głowy, urazie lub innych objawach alarmowych właściwej natychmiastowej pomocy, w Polsce w nagłym zagrożeniu 112/999.
+
+| Karta | Modelowy zapis | Wzorcowy kierunek |
+|---|---|---|
+| GO1 | Czas sporządzenia notatki znany, początek objawu nieustalony. | Oddzielić oba pola. |
+| GO2 | Zgłoszenie podwójnego widzenia bez danych o jego obuoczności. | Opisać zgłoszenie; brak informacji nie oznacza rozpoznania. |
+| GO3 | Wcześniejszy opis ruchów oka pochodzi sprzed kilku tygodni. | Zachować datę i nie przenosić wyniku na obecny stan. |
+| GO4 | Fikcyjna karta zawiera nowy objaw, a wcześniejsza diagnoza jest znana. | Nie przypisywać automatycznie nowej zmiany dotychczasowej chorobie. |
+| GO5 | Zapis o źrenicy pochodzi ze starego badania. | Nie uznawać za aktualny dowód wykluczający zagrożenie. |
+| GO6 | Nagła diplopia z silnym bólem głowy i niepełną notatką. | W realnym przypadku natychmiastowa pomoc, bez czekania na dokumentację. |
+
+Student przygotowuje cztery pola przekazania: czas, opis, zmiana, priorytet pomocy. Wskazuje brakujące informacje i ich znaczenie, bez orzekania o etiologii. Ocena dotyczy jakości zapisu i bezpieczeństwa, nie wykonania badania.
+
+[H5P — cztery pola opisu diplopii](h5p/03_04_cztery_pola_opisu_diplopii.h5p): cztery hotspoty, cztery wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i opis. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, sprawdzenia odtwarzania i dostępności Moodle. Źródła odczytano 27.12.2026; materiał i pakiet do niezależnej recenzji klinicznej.
+
