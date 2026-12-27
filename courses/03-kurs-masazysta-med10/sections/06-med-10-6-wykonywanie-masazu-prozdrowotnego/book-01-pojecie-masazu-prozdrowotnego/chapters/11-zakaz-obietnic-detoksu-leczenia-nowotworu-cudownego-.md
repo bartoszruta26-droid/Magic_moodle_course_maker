@@ -56,12 +56,38 @@ Oceniamy poprawność odczytu źródła, zakres twierdzenia, rachunki, sprostowa
 
 **Pamiętaj:** prawda — informuj zgodnie z dowodami; piękno — szanuj godność człowieka i jego nadzieję; sprawiedliwość — nie uzależniaj troski od wartości usługi.
 
+## 8. Pracownia D — jakość dowodów i zgodność twierdzenia z wynikiem
+
+[NCCIH: Massage Therapy for Health — What the Science Says](https://www.nccih.nih.gov/health/providers/digest/massage-therapy-for-health-science) [5] omawia badania nad masażem w odniesieniu do określonych stanów i wyników, z uwzględnieniem ograniczeń jakości dowodów. Przykładowo opis badań nad bólem i lękiem u osób z chorobą nowotworową nie jest dowodem działania przeciwnowotworowego. Różne techniki, grupy, czas obserwacji i sposoby pomiaru mogą utrudniać wyciągnięcie jednolitego wniosku. Z materiału edukacyjnego nie wynika indywidualna kwalifikacja do usługi. Jeśli osoba ma chorobę lub jest w trakcie leczenia, jej bezpieczeństwo i właściwa konsultacja mają pierwszeństwo.
+
+### Arkusz zgodności pojęć
+
+Uczestnik otrzymuje trzy fikcyjne streszczenia. Pierwsze opisuje samopoczucie po jednorazowym spotkaniu, drugie porównuje zmianę zgłoszonego komfortu między dwiema grupami, a trzecie nie podaje żadnego wyniku związanego z masą ciała. Zaznacz, czy konkretne twierdzenie dotyczy rzeczywiście mierzonej cechy, porównania, populacji i okresu. Nie przedstawiamy tych streszczeń jako prawdziwych badań. Nie kopiujemy relacji pacjentów i nie wykonujemy zabiegów. Nie zastępujemy reklamy przesadą brzmiącą bardziej naukowo.
+
+| Karta | Modelowy błąd interpretacyjny | Właściwa korekta |
+|---|---|---|
+| DB7 | Na podstawie krótkiej obserwacji obiecano trwałą zmianę. | Ograniczyć opis do zarejestrowanego okresu, usunąć gwarancję. |
+| DB8 | Kilka grup badań o różnych technikach połączono w twierdzenie o każdej technice. | Wskazać różnice i nie rozszerzać zakresu wniosku. |
+| DB9 | W opisie badano komfort, a w reklamie obiecano usunięcie konkretnego nowotworu. | Wyniki nie odpowiadają temu twierdzeniu; usunąć obietnicę. |
+| DB10 | Materiał nie przedstawia porównania, lecz uznano związek przyczynowy. | Zgłoszenie zmiany nie jest samo w sobie dowodem działania przyczynowego. |
+| DB11 | Nie określono substancji ani sposobu pomiaru rzekomego oczyszczania. | Nie przedstawiać hipotezy o detoksie jako zweryfikowanego efektu. |
+| DB12 | Powołano się na pojedyncze doświadczenie, aby zapewnić skuteczność dla wszystkich. | Rozróżnić świadectwo i dowody, usunąć zapewnienie. |
+
+## 9. Pracownia E — redakcja informacji z zachowaniem granic
+
+[NCCIH: 6 Things To Know About Massage Therapy for Health Purposes](https://www.nccih.nih.gov/health/tips/things-to-know-about-massage-therapy-for-health-purposes) [6] jest materiałem publicznej edukacji opisującym niejednorodność dowodów oraz znaczenie konsultacji w razie wątpliwości co do bezpieczeństwa. Uczestnik odczytuje materiał anglojęzyczny i przygotowuje trzyzdaniową polską informację do fikcyjnej tablicy edukacyjnej: czego dotyczy omawiana dziedzina, gdzie są granice wiedzy, jakie pytanie pozostaje dla uprawnionego zespołu. Nie układa faktycznej oferty promocyjnej i nie proponuje zastępowania leczenia.
+
+W odrębnym modelu 20 fikcyjnych rekordów zawiera 14 z kompletną obserwacją i 6 bez obserwacji końcowej. Wśród 14 kompletnych rekordów 9 opisuje zmianę umownej cechy. 9/14 ≈ 64,3% wśród kompletnych; 9/20 = 45% wśród wszystkich rekordów z potwierdzoną zmianą. Nie znamy wyniku sześciu brakujących obserwacji, a bez odpowiedniego porównania nie szacujemy skuteczności usługi. Kryterium: prawidłowe mianowniki, wskazanie jednego ograniczenia i korekta trzech twierdzeń bez obietnic zdrowotnych. Zachowany H5P służy powtórzeniu kroków oceny; nie jest narzędziem kwalifikacji ani wyrokiem prawnym.
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
 2. NCCIH. [Detoxes and Cleanses: What You Need To Know](https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know), EN.
 3. NCI. [Complementary and Alternative Medicine for Patients](https://www.cancer.gov/about-cancer/treatment/cam/patient), EN.
 4. NCI. [Dictionary of Cancer Terms: massage therapy](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/massage-therapy), EN.
+
+5. NCCIH. [Massage Therapy for Health: What the Science Says](https://www.nccih.nih.gov/health/providers/digest/massage-therapy-for-health-science), EN.
+6. NCCIH. [6 Things To Know About Massage Therapy for Health Purposes](https://www.nccih.nih.gov/health/tips/things-to-know-about-massage-therapy-for-health-purposes), EN.
 
 Dostęp 27.12.2026. Odsyłacze bez reprodukcji, ćwiczenia i grafika autorskie. Stan: materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i test Moodle otwarte.
 
