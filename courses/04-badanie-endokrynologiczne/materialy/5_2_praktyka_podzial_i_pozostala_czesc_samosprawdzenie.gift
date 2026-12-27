@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_05_02_FORM_PODZIAL_01::Co oznacza W w papierowym modelu? {
+=Liczbę przygotowanych znaczników#To fikcyjna liczba kart.
+~Rzeczywistą energię fali#Nie ma parametrów fizycznych.
+~Wynik badania#To nie jest badanie.
+}
+
+::ENDO_05_02_FORM_PODZIAL_02::W 16, O 4. Jaki udział O? {
+=1/4#Cztery względem szesnastu.
+~1/2#To nie ten mianownik.
+~4#Cztery to liczba, nie udział.
+}
+
+::ENDO_05_02_FORM_PODZIAL_03::Czy identyczne O wymaga identycznego udziału? {
+=Nie, W może być inne#W jest mianownikiem.
+~Tak zawsze#Różne W zmieniają udział.
+~Tak przy dowolnym W#Zależy od W.
+}
+
+::ENDO_05_02_FORM_PODZIAL_04::W 18, O 6, P 3. Jaka jest T przy pełnym bilansie? {
+=9#Odejmij obie pozostałe części.
+~12#P wtedy pominięto.
+~15#Nie odjęto O.
+}
+
+::ENDO_05_02_FORM_PODZIAL_05::Czy niepodane P zawsze wynosi zero? {
+=Nie#Brak zapisu nie jest zerem.
+~Tak#Zapis puste nie ustala wartości.
+~Tak jeżeli W jest znane#W samo nie ujawnia podziału.
+}
+
+::ENDO_05_02_FORM_PODZIAL_06::W 20, O 5, T 12, P puste. Co wynika pod warunkiem pełnego bilansu? {
+=Reszta 3, nie odnotowana wartość#To rachunek warunkowy.
+~P jest bezpośrednio zapisane jako 3#Pole było puste.
+~P musi być 0#Nie ma potwierdzonego zera.
+}
+
+::ENDO_05_02_FORM_PODZIAL_07::W 20, O 5, T 12, P 0. Co wykazano? {
+=Niespójność z bilansem#Suma pudełek to 17.
+~Kompletny poprawny bilans#Brak trzech znaczników w sumie.
+~Dowód konkretnej przyczyny#Nie znamy przyczyny.
+}
+
+::ENDO_05_02_FORM_PODZIAL_08::W2 12, T2 6, pierwotne W 24. Jaki jest udział T2 w W2? {
+=1/2#Sześć względem dwunastu.
+~1/4#To udział względem pierwotnego W.
+~6#To licznik.
+}
+
+::ENDO_05_02_FORM_PODZIAL_09::Czy W2 pochodzące z T jest nowym niezależnym zbiorem? {
+=Nie#To te same znaczniki przekazane dalej.
+~Tak zawsze#Nie należy liczyć ich jako nowych.
+~Tak przy drugim etapie#Etap nie zmienia tożsamości.
+}
+
+::ENDO_05_02_FORM_PODZIAL_10::J ma 12 wpisów, powtórzono k i pominięto l. Czy bilans identyfikatorów jest pełny? {
+=Nie#Powielenie i pominięcie naruszają strukturę.
+~Tak, ponieważ wpisów jest 12#Liczba wpisów nie wystarcza.
+~Tak, jeśli suma jest zgodna#Suma nie potwierdza tożsamości.
+}
+
+::ENDO_05_02_FORM_PODZIAL_11::Dwie zgodne liczbowo karty bez wspólnego wykazu. Czy opisują ten sam zbiór? {
+=Nie można rozstrzygnąć#Zgodność nie jest potwierdzeniem tożsamości.
+~Tak zawsze#Brakuje informacji źródłowej.
+~Tak przy równym W#Równa liczebność to nie ten sam zbiór.
+}
+
+::ENDO_05_02_FORM_PODZIAL_12::Czy liczby z modelu można wykorzystać do realnego badania? {
+=Nie#To tylko kartonowe znaczniki.
+~Tak po pełnej punktacji#Samoocena nie daje kompetencji.
+~Tak jeśli suma się zgadza#Bilans nie jest procedurą medyczną.
+}
