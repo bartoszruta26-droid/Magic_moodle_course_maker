@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>2.2 / 1 – Co najlepiej opisuje ognisko z grubą łus</text>
+    </name>
+    <questiontext format="html">
+      <text>Co najlepiej opisuje ognisko z grubą łuską zasłaniającą ujścia?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Nie można utożsamiać przesłonięcia ujść z ich zanikiem.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Ocena ujść ograniczona</text>
+      <feedback format="html">
+        <text>Tak. Nie można utożsamiać przesłonięcia ujść z ich zanikiem.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Potwierdzone bliznowacenie</text>
+      <feedback format="html">
+        <text>Wróć do kryterium. Nie można utożsamiać przesłonięcia ujść z ich zanikiem.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Brak mieszków</text>
+      <feedback format="html">
+        <text>Wróć do kryterium. Nie można utożsamiać przesłonięcia ujść z ich zanikiem.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.2 / 2 – Pieczenie i postępujący ubytek z zanikie</text>
+    </name>
+    <questiontext format="html">
+      <text>Pieczenie i postępujący ubytek z zanikiem ujść. Co dalej?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Proces bliznowaciejący może trwale uszkodzić mieszki.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Przyspieszona ocena dermatologiczna</text>
+      <feedback format="html">
+        <text>Tak. Proces bliznowaciejący może trwale uszkodzić mieszki.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Silna próba pociągania</text>
+      <feedback format="html">
+        <text>Wróć do kryterium. Proces bliznowaciejący może trwale uszkodzić mieszki.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Kontrola za rok</text>
+      <feedback format="html">
+        <text>Wróć do kryterium. Proces bliznowaciejący może trwale uszkodzić mieszki.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.2 / 3 – Co najlepiej odróżnia podejrzenie HS od </text>
+    </name>
+    <questiontext format="html">
+      <text>Co najlepiej odróżnia podejrzenie HS od samego pocenia pach?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Wywiad powinien objąć morfologię, lokalizację i nawroty.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Nawracające bolesne guzki i blizny</text>
+      <feedback format="html">
+        <text>Tak. Wywiad powinien objąć morfologię, lokalizację i nawroty.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Mokra koszula po biegu</text>
+      <feedback format="html">
+        <text>Wróć do kryterium. Wywiad powinien objąć morfologię, lokalizację i nawroty.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Używanie antyperspirantu</text>
+      <feedback format="html">
+        <text>Wróć do kryterium. Wywiad powinien objąć morfologię, lokalizację i nawroty.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.2 / 4 – Guz pachy, gwałtownie szerzący się obrzę</text>
+    </name>
+    <questiontext format="html">
+      <text>Guz pachy, gwałtownie szerzący się obrzęk i splątanie. Co robisz poza placówką?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Zaburzenia świadomości przy gwałtownym pogorszeniu wymagają pomocy ratunkowej.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Wzywam 112 lub 999</text>
+      <feedback format="html">
+        <text>Tak. Zaburzenia świadomości przy gwałtownym pogorszeniu wymagają pomocy ratunkowej.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyciskam zmianę</text>
+      <feedback format="html">
+        <text>Wróć do kryterium. Zaburzenia świadomości przy gwałtownym pogorszeniu wymagają pomocy ratunkowej.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zlecam dziennik potliwości</text>
+      <feedback format="html">
+        <text>Wróć do kryterium. Zaburzenia świadomości przy gwałtownym pogorszeniu wymagają pomocy ratunkowej.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.2 / 5 – Jak opisać nową pręgę kciuka?</text>
+    </name>
+    <questiontext format="html">
+      <text>Jak opisać nową pręgę kciuka?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Porównywalne punkty pomiaru ułatwiają ocenę zmiany.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Strona, palec, szerokość przy nasadzie i dystalnie, barwa, dynamika</text>
+      <feedback format="html">
+        <text>Tak. Porównywalne punkty pomiaru ułatwiają ocenę zmiany.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tylko kolor</text>
+      <feedback format="html">
+        <text>Wróć do kryterium. Porównywalne punkty pomiaru ułatwiają ocenę zmiany.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tylko długość płytki</text>
+      <feedback format="html">
+        <text>Wróć do kryterium. Porównywalne punkty pomiaru ułatwiają ocenę zmiany.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.2 / 6 – Pasmo poszerza się przy nasadzie po zgła</text>
+    </name>
+    <questiontext format="html">
+      <text>Pasmo poszerza się przy nasadzie po zgłaszanym urazie. Jaka decyzja jest bezpieczna?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Uraz nie wyklucza guza. Sam opis nie rozstrzyga rozpoznania.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Pilna konsultacja dermatologiczna</text>
+      <feedback format="html">
+        <text>Tak. Uraz nie wyklucza guza. Sam opis nie rozstrzyga rozpoznania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zamalowanie zmiany</text>
+      <feedback format="html">
+        <text>Wróć do kryterium. Uraz nie wyklucza guza. Sam opis nie rozstrzyga rozpoznania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czekanie do pełnego odrostu</text>
+      <feedback format="html">
+        <text>Wróć do kryterium. Uraz nie wyklucza guza. Sam opis nie rozstrzyga rozpoznania.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
