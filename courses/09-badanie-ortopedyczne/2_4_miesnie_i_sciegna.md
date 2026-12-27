@@ -108,6 +108,37 @@ Zamiast podnosić przedmioty, prowadzący przedstawia trzy umowne sekwencje graf
 
 Po dwa punkty za każdą kartę, dodatkowe cztery za wyjaśnienie, dlaczego kąta stawu nie należy utożsamiać z długością każdego włókna. Oceniający sprawdza poprawność pojęć, nie sprawność uczestników. Wykorzystaj ilustracje [OpenStax 10.4][4] jako odsyłacz porównawczy bez kopiowania grafik. H5P pozostaje powiązany z warsztatem, bez zmian.
 
+## 2.4.6. Pracownia J — tkanka łączna, obraz i funkcja
+
+[OpenStax 4.3][5] omawia budowę tkanki łącznej zbitej o uporządkowanym układzie włókien, w której orientacja włókien wpływa na właściwości mechaniczne. W ścięgnach istotną rolę odgrywa kolagen; nie są one jednak identycznymi jednolitymi prętami ani strukturami o parametrach dających się wyznaczyć na podstawie rysunku. Z kolei [ACR Appropriateness Criteria, Chronic Ankle Pain][6] przedstawia odrębne sytuacje kliniczne uwzględniające m.in. podejrzenie patologii ścięgna. To przykład, że pytanie kliniczne, wcześniejsze dane i zakres badania wpływają na decyzję o doborze metody obrazowej przez uprawniony personel. Nie stosujemy tabel ACR do samodzielnej kwalifikacji badań ani nie wnioskujemy o stanie tkanki konkretnej osoby.
+
+### Stacja J1. Metryka ilustracji i hipotetycznego opisu
+
+W pierwszej wymyślonej planszy A zaznaczono uporządkowane linie przedstawiające włókna. Na planszy B widoczne jest tylko poprzeczne pole modelowej tkanki; nie podano kierunku przekroju ani skali. Uczestnik powinien rozpoznać, że różny wygląd modeli nie pozwala wnioskować o zmianie właściwości mechanicznych, jeśli płaszczyzna i skala są nieznane. Trzecia karta C zawiera fikcyjny opis „obszar ścięgna ujęty w obrazie”, bez informacji o badaniu czynnościowym. To opis zakresu obrazu, nie wynik dotyczący siły, sprawności lub zdolności do wysiłku. Uzupełnij tabelę bez badania uczestników.
+
+| Pole | Co można zanotować |
+|---|---|
+| Model | Schemat, przekrój, ilustracja poglądowa albo dokument źródłowy. |
+| Orientacja | Czy określono płaszczyznę i kierunek. |
+| Skala | Czy oznaczenia umożliwiają porównywanie wielkości. |
+| Zakres opisu | Która struktura i który obszar zostały opisane. |
+| Ograniczenia | Jakich danych o funkcji i kontekście brakuje. |
+
+### Stacja K. Sześć przypadków poznawczych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MS19 | Włóknista struktura łącznotkankowa została nazwana komórką mięśniową. | Rozróżnić rodzaje tkanki i poziomy organizacji. |
+| MS20 | Różnica wyglądu dwóch przekrojów oznaczonych bez osi została uznana za zmianę budowy. | Sprawdzić metrykę płaszczyzny; brak danych nie rozstrzyga. |
+| MS21 | Dwie plansze o różnych powiększeniach porównano bez skali. | Nie wyprowadzać wniosków ilościowych. |
+| MS22 | Opis obejmuje jeden obszar, a wniosek dotyczy całej jednostki mięśniowo-ścięgnistej. | Zachować właściwy zakres opisu. |
+| MS23 | Na podstawie samego hipotetycznego obrazu określono możliwość wysiłku. | Odróżnić wygląd struktury od kompetentnej oceny funkcji. |
+| MS24 | Dydaktyczna tabela metod obrazowania jest przedstawiona jako automatyczne skierowanie do badania. | Wyjaśnić znaczenie kontekstu klinicznego i uprawnień. |
+
+### Stacja L. Kompletność podpisu
+
+W 18 fikcyjnych planszach 14 ma wskazany kierunek przekroju, 12 skalę, 10 obie informacje. Oba pola: 10/18 ≈ 55,6%; przynajmniej jedno: 16/18 ≈ 88,9%. Dwóm planszom brakuje obu. Ocena dotyczy materiału dydaktycznego, a nie jakości konkretnego badania obrazowego czy wytrzymałości ścięgna. Po dwa punkty za MS19–24 i cztery za obliczenia oraz uzasadnienie ograniczeń. Ilustracje podręcznika OpenStax pozostają odsyłaczami u wydawcy; istniejący pakiet H5P nie ulega zmianie.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 10.2 Skeletal Muscle][1], EN.
@@ -121,5 +152,10 @@ Po dwa punkty za każdą kartę, dodatkowe cztery za wyjaśnienie, dlaczego kąt
 
 4. OpenStax. [Anatomy and Physiology 2e, 10.4 Nervous System Control of Muscle Tension][4], EN.
 [4]: https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension
+
+5. OpenStax. [Anatomy and Physiology 2e, 4.3 Connective Tissue Supports and Protects][5], EN.
+6. American College of Radiology. [ACR Appropriateness Criteria: Chronic Ankle Pain][6], EN; odsyłacz informacyjny bez reprodukcji tabel.
+[5]: https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects
+[6]: https://acsearch.acr.org/docs/69422/Narrative/
 
 Odsyłacze do wydawcy, CC BY-NC-SA 4.0, bez reprodukcji grafik; odczyt 27.12.2026. Recenzja i pilotaż otwarte.
