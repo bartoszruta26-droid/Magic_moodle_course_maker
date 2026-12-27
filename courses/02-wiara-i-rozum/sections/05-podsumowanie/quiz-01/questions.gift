@@ -1,13 +1,14 @@
-// Wiara i Rozum — sekcja 05, projekt egzaminu końcowego (20 pytań, UTF-8).
+// Wiara i Rozum — sekcja 05, projekt egzaminu końcowego (28 pytań, UTF-8).
 // Autorskie sytuacje, niezależne od quizu sekcji 01. Plan kursu przewiduje 10% oceny i próg 50%; wymagają konfiguracji, recenzji i testu importu.
 // Źródła: Fides et ratio — https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 // Summa contra Gentiles I, 3, 7 — https://www.corpusthomisticum.org/scg1001.html
 // Dei Verbum 12 — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html
 // Gaudium et spes 36 — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html
 // KKK 156–159 — https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
-// MoodleDocs — https://docs.moodle.org/403/en/GIFT
+// MoodleDocs — https://docs.moodle.org/403/en/GIFT_format
 // Źródła odszukane 24.12.2026. Nie oceniać osobistych przekonań.
 // Audyt 26.12.2026: 20 zachowanych identyfikatorów; 12 zmienionych scenariuszy i dystraktorów, usunięto cykliczny układ poprawnych odpowiedzi. Konfiguracja tasowania, próg i import wymagają weryfikacji.
+// Audyt 27.12.2026: 8 nowych scenariuszy WR05-21–28; analogia, jawne przesłanki, prywatność, edycje źródłowe, korekta, przekład i dialog. Nie zmieniano wag ani progu.
 // Drugi audyt: 6 scenariuszy (11–15, 19), bardziej prawdopodobne dystraktory; WR05-12 sprawdza autonomię i samowystarczalność rozumu wg Fides et ratio 75. Zachowano wszystkie identyfikatory oraz pozycje poprawnych odpowiedzi.
 
 ::WR05-01 Interpretacja historii::Referat określa średniowieczne dzieło mianem modelu dialogu, lecz nie znajduje tego terminu u autora. Jak poprawić przypis? {
@@ -148,4 +149,60 @@
 ~Wyznanie przekonań bez uzasadnienia#Nie pokazuje toku myślenia.
 =Teza, przesłanki, źródła, kontrargument, odpowiedź i granica wniosku#Umożliwia to ocenę rzetelności myślenia.
 ~Lista autorów bez odwołań#Nie pozwala sprawdzić treści.
+}
+
+::WR05-21 Granice analogii::W eseju porównano zależność prawa przyrody od modelu matematycznego z zależnością istnienia świata od Boga. Autor traktuje oba stosunki jako identyczne. Jak poprawić argument? {
+~Zastąpić model matematyczny terminem teologicznym#Zmiana terminologii nie uzasadnia tożsamości relacji.
+~Stwierdzić, że różnica dziedzin wyklucza jakąkolwiek analogię#Analogia może być użyteczna, o ile jej granice są jawne.
+=Wskazać podobieństwo, różnicę i przesłankę potrzebną do przejścia między porządkami#Analogia nie jest automatycznie dowodem identyczności.
+~Ograniczyć ocenę do poprawności wzoru matematycznego#To nie wystarcza do oceny drugiej relacji.
+}
+
+::WR05-22 Przesłanka pomostowa::Dwie osoby uznają identyczny opis historii odkrycia, ale inaczej oceniają jego znaczenie dla filozofii. Jak skonstruować tabelę argumentów? {
+=Oddzielić wspólne fakty od odmiennych przesłanek wartościujących i wynikających z nich wniosków#Pozwala to ustalić rzeczywiste miejsce sporu.
+~Porównać wyłącznie końcowe oceny bez przesłanek#Ukrywa to przyczynę rozbieżności.
+~Wybrać ocenę autora, który podaje więcej szczegółów historycznych#Bogatszy opis nie rozstrzyga dodatkowych przesłanek.
+~Zastąpić odmienny wniosek wspólnym opisem chronologii#Nie odpowiada to na pytanie o znaczenie.
+}
+
+::WR05-23 Wolność i ocena::W pracy zaliczeniowej uczestnik nie chce ujawniać prywatnych praktyk religijnych, ale przedstawia rzetelną interpretację dokumentu i argumenty. Jak ocenić zadanie? {
+~Ograniczyć ocenę, ponieważ nie ma opisu osobistej praktyki#Taki warunek nie mierzy zdolności analizy tekstu.
+~Poprosić o szczegółową deklarację innego światopoglądu#Nie jest konieczna do wykonania zadania akademickiego.
+~Zrezygnować z oceny źródeł, by nie traktować uczestnika nierówno#Wspólne kryteria powinny nadal obowiązywać.
+=Ocenić interpretację, przesłanki i kontrargument według wspólnej rubryki bez wymuszania ujawnienia praktyk#Ocena kompetencji nie wymaga prywatnego świadectwa.
+}
+
+::WR05-24 Korekta wersji::Dwie publiczne edycje dokumentu różnią się podziałem akapitów, chociaż student rozpoznaje ten sam fragment. Który przypis umożliwia kontrolę? {
+~Podać jedynie nazwę dokumentu bez miejsca#Utrudnia to odszukanie argumentu.
+=Wskazać używaną edycję i stabilny numer jednostki, zaznaczyć różnicę numeracji#Czytelnik może sprawdzić właściwy fragment i porównać wersje.
+~Podać numer strony z innej edycji niż czytana#Nie identyfikuje to pewnie miejsca użytego w pracy.
+~Zastąpić przypis odnośnikiem do wyszukiwarki#Wynik wyszukiwania nie utrwala źródła.
+}
+
+::WR05-25 Zakres korekty::Recenzent wykazuje błąd w jednym obliczeniu przyrodniczym użytym w pracy o relacji nauki do wiary. Co należy zrobić przed obroną? {
+~Poprawić obliczenie, pozostawiając wszystkie wnioski bez sprawdzenia#Korekta może zmieniać przesłankę wniosku.
+~Odrzucić całą argumentację filozoficzną na podstawie samego błędu liczbowego#Trzeba ustalić, które wnioski od niego zależą.
+=Poprawić rachunek i sprawdzić zależne od niego wnioski, osobno wskazując przesłanki niezależne#Zakres korekty wynika ze struktury argumentu.
+~Zamienić rachunek na cytat z dokumentu teologicznego#Cytat nie sprawdza poprawności obliczenia.
+}
+
+::WR05-26 Interpretacja przekładu::W dwóch przekładach terminu filozoficznego student znajduje różne polskie odpowiedniki. Buduje argument oparty na jednym z nich. Jak udokumentować wybór? {
+=Porównać kontekst i termin oryginalny, uzasadnić przyjęty odpowiednik i zastrzec granicę pewności#Właściwa atrybucja pomaga odróżnić interpretację od słów autora.
+~Zachować przekład częściej występujący w wyszukiwarce#Częstość nie przesądza sensu konkretnego fragmentu.
+~Uśrednić oba znaczenia i przypisać wynik autorowi#Nie jest to metoda ustalenia historycznego sensu.
+~Wybrać tłumaczenie zgodne z własną konkluzją bez omówienia alternatywy#Takie postępowanie ukrywa ważne założenie.
+}
+
+::WR05-27 Praktyka dialogu::W dyskusji uczestnik przyznaje, że nie potrafi ocenić jednego z technicznych argumentów, ale ma uzasadnioną uwagę metodologiczną. Jak odpowiedzieć? {
+~Uznać brak przygotowania technicznego za dowód błędności wszystkich jego uwag#Ocena kompetencji nie zastępuje odpowiedzi na argument.
+~Przyjąć uwagę bez sprawdzenia, aby utrzymać zgodę#Szacunek nie wymaga rezygnacji z oceny racji.
+~Odłożyć całą rozmowę do czasu poznania wszystkich dyscyplin#Można rozstrzygać jasno ograniczone pytania.
+=Rozdzielić pytanie techniczne od metodologicznego, zbadać uwagę i wskazać brakujące źródło#Uczciwy dialog respektuje zarówno wiedzę, jak i jej granice.
+}
+
+::WR05-28 Wersja końcowa::Po recenzji autor zmienił jedną przesłankę, zawęził tezę i zachował pierwotny kontrargument. Jak wykazać jakość poprawki? {
+~Podać wyłącznie liczbę zmienionych słów#Objętość nie pokazuje naprawy argumentu.
+=Wskazać pierwotny problem, poprawioną przesłankę, zmieniony wniosek i pozostającą trudność#Tak można ocenić, czy poprawka odpowiada recenzji.
+~Usunąć kontrargument, aby tekst był bardziej spójny#Ukrywa to trudność zamiast na nią odpowiedzieć.
+~Podkreślić nowe zdania bez wyjaśnienia ich funkcji#Formatowanie nie przedstawia zależności logicznej.
 }
