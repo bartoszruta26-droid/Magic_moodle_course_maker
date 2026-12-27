@@ -106,6 +106,65 @@ Na zajęciach uczestnicy nie zgadzają się co do podstaw moralności. Jedna oso
 
 Nie trzeba udawać zgodności wszystkich systemów moralnych. Chodzi o uczciwą dyskusję, w której nie przypisuje się rozmówcy twierdzeń, których nie wyraził. Wspólne działanie może mieć różne uzasadnienia, o ile sposób działania nie krzywdzi ludzi i jest możliwy do rzetelnego opisania. Katechizm wiąże sprawiedliwość społeczną i szacunek dla każdego człowieka, również osoby o odmiennych przekonaniach, z prawami wywodzonymi z godności (KKK 1929–1933) [3].
 
+### 6a. 🧭 Tolerowanie, przyjęcie racji i dobrowolne współdziałanie
+
+Doprecyzujmy trzy sposoby reagowania na różnicę przekonań, aby nie pomylić szacunku dla osoby z oceną zdania lub zakresem wspólnej pracy. W nauczaniu katolickim deklaracja Soboru Watykańskiego II *Dignitatis humanae* (1965), nr 2–3 i 10, wiąże wolność religijną z godnością osoby oraz podkreśla dobrowolność odpowiedzi wiary. KKK 2104–2108 rozróżnia moralne poszukiwanie prawdy od wolności od zewnętrznego przymusu w sprawach religijnych. Nie znaczy to, że wszystkie zdania religijne uznaje się za równoważne ani że ktoś może przymuszać inną osobę do swojego przekonania w imię prawdy. Dokumenty te przywołujemy jako oficjalne źródła katolickie, nie jako wykład obecnego prawa określonego państwa.
+
+W filozofii tolerancji, przykładowo w ujęciu Rainera Forsta, można rozróżnić rację sprzeciwu, rację przemawiającą za powstrzymaniem się od ingerencji oraz granice tolerowania. Nie jest to definicja doktrynalna Kościoła, lecz odrębna propozycja filozoficzna. Samo tolerowanie w tym technicznym sensie zakłada, że istnieje coś, wobec czego podmiot ma zastrzeżenie, ale istnieje także powód respektowania jego obecności. Nie należy nazywać godności człowieka przedmiotem, którego uznanie zależy od łaskawej zgody innej osoby. Zastrzeżenie może dotyczyć określonego poglądu albo działania; szacunek dla osoby pozostaje zasadą niezależną. Nie każde działanie, które ktoś nazywa tolerowaniem, jest przez to sprawiedliwe.
+
+W naszym autorskim modelu warsztatu rozróżniamy trzy konkretne pytania. Po pierwsze, czy nie utrudniamy komuś przedstawienia odmiennej racji w ramach uczciwej rozmowy? Po drugie, czy przyjmujemy przedstawione twierdzenie za własne? Po trzecie, czy dobrowolnie uzgadniamy ograniczony wspólny czyn, mimo że racje lub przekonania mogą pozostać różne? To odrębne ustalenia. Współdziałanie wymaga rzeczywistej zgody na określony zakres działania, nie zaś podpisania wszystkich twierdzeń drugiej osoby. Odmowa współpracy w jednej sprawie nie przesądza, czy dwie osoby szanują się wzajemnie. Jednocześnie brak współpracy nie daje sam przez się podstawy do utrudniania komuś wyrażenia poglądu. Omawiamy wyłącznie fikcyjne, nieszkodliwe projekty papierowe; nie rozstrzygamy konfliktów prawnych ani rzeczywistych przypadków przymusu.
+
+| Pytanie | Możliwe ustalenie | Czego nie dowodzi |
+|---|---|---|
+| Czy głos jest wysłuchany? | wolno przedstawić rację | że uczestnicy ją przyjmują |
+| Czy twierdzenie przyjęto? | zgoda na określoną treść | że osoba zobowiązała się do działania |
+| Czy wspólna praca została uzgodniona? | dobrowolne porozumienie w określonym zakresie | że uczestnicy podzielają wszystkie racje |
+| Co pozostaje nierozstrzygnięte? | wyraźnie zapisany brak zgody | że trzeba przymusić kogoś do deklaracji |
+
+![Cztery odrębne pola dialogu: wysłuchanie, twierdzenie, współdziałanie i pozostała różnica](tolerowanie-zgoda-wspoldzialanie.svg)
+
+```mermaid
+flowchart TD
+ A["Szacunek dla osoby"] --> B["Wysłuchanie odmiennej racji"]
+ B --> C["Przyjęcie albo nieprzyjęcie twierdzenia"]
+ B --> D["Dobrowolne uzgodnienie konkretnego czynu"]
+ C --> E["Zapis tego, co uzgodnione i nierozstrzygnięte"]
+ D --> E
+```
+
+Alternatywa: respektując osobę, możemy wysłuchać jej racji. Przyjęcie twierdzenia i zgoda na wspólny czyn to dwa odrębne kroki. W podsumowaniu zachowujemy zakres obu ustaleń oraz uczciwie zapisujemy różnicę. [Ćwiczenie H5P](h5p/tolerowanie-zgoda-wspoldzialanie.h5p) przedstawia cztery odkrywane pola, fazy i odpowiedzi. Animacja nie jest potrzebna do wykonania pracy tekstowej.
+
+#### 📝 Rozwiązany przykład: wystawa dwóch katalogów
+
+Fikcyjna redakcja wystawy otrzymała dwa referaty o związkach piękna i prawdy. Autor pierwszego uważa, że piękno ma istotny związek z prawdą dzieła, autor drugiego podkreśla odrębność obu kategorii. Redaktor zgadza się z pierwszym, lecz zapewnia drugiemu możliwość przedstawienia własnej racji. Obaj autorzy dobrowolnie zgadzają się wspólnie uporządkować podpisy do ilustracji, aby katalog był czytelny.
+
+Możemy zapisać trzy odrębne fakty: głos drugiego autora nie został pominięty; redaktor nie przyjął jego twierdzenia; dwaj autorzy uzgodnili konkretną pracę edytorską, a różnica merytoryczna nie została rozwiązana. Nie możemy podsumować spotkania zdaniem „wszyscy uznali, że piękno i prawda są tym samym”. Nie wynika to z żadnego działania ani z deklaracji autorów. Nie możemy też powiedzieć „nikt nikogo nie wysłuchał”, ponieważ wskazano sposób zachowania miejsca dla drugiej racji.
+
+Jeśli drugi autor odmawia wspólnego podpisania komentarza filozoficznego, nie trzeba traktować takiej odmowy jako wycofania zgody na porządkowanie podpisów. Są to dwa różne zakresy możliwego współdziałania. Jeśli natomiast nie chce kontynuować pracy edytorskiej, należy respektować jego decyzję i nie przedstawiać go jako współautora. Nie oceniamy na tej podstawie niczyjej wiary, godności ani sumienia. W fikcyjnym zadaniu nie ma zobowiązań prawnych; każda postać może zrezygnować z deklaracji i uzgodnić opublikowanie własnej wypowiedzi albo jej nieopublikowanie.
+
+#### 🧩 Cztery zadania i klucz
+
+1. **Słuchacz bez zgody.** Na kartce A zapisano „rozumiem rację drugiego autora, lecz nie przyjmuję jej jako swojej”. Czy świadczy to o braku szacunku? Określ, czego dowodzi wypowiedź, a czego nie.  
+   **Klucz:** wyraża zrozumienie i brak zgody; nie dowodzi braku szacunku. Nie wiemy, czy uczestnik chce podjąć wspólną pracę.
+2. **Przyjęta racja, niepodjęta praca.** Osoba dobrowolnie zgadza się z określonym twierdzeniem, lecz odmawia udziału w redakcji katalogu z fikcyjnego powodu organizacyjnego. Czy można dopisać jej nazwę do listy autorów katalogu? Wykaż dlaczego.  
+   **Klucz:** nie; zgoda na twierdzenie nie jest zgodą na działanie ani autorstwo. Lista zawiera wyłącznie osoby, które rzeczywiście uzgodniły taką rolę.
+3. **Praca bez wspólnej tezy.** Dwoje autorów chce wspólnie skorygować błąd w numeracji stron, ale nie mają wspólnego stanowiska filozoficznego. Ułóż dwuzdaniowy raport bez przypisywania jednomyślności.  
+   **Klucz:** oboje uzgodnili korektę numeracji; co do tezy filozoficznej różnica pozostaje. Współpraca dotyczy jednego określonego zadania.
+4. **Niechciana deklaracja.** Na fikcyjnej karcie zaproszenie do wspólnego redagowania podpisów uzależniono od podpisania nieuzgodnionego światopoglądowego oświadczenia. Zaproponuj alternatywną wersję zaproszenia bez nacisku.  
+   **Klucz:** zaprosić do konkretnej pracy, określić jej zakres i możliwość odmowy bez deklaracji światopoglądowej. Nie oceniać przekonań uczestnika ani przypisywać zgody w jego imieniu.
+
+Rubryka: w każdym zadaniu 1 punkt za rozpoznanie właściwego rodzaju ustalenia, 1 za wyjaśnienie jego granicy. Suma 8 dotyczy wyłącznie trafności rozumowania w modelu, nie osobistej wiary lub wartości człowieka.
+
+#### 🌍 Źródła i materiały uzupełniające
+
+- Sobór Watykański II, [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), 7.12.1965, nr 2–3,10; oraz [KKK 2104–2108](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_1/ii_him_only_shall_you_serve.html), źródła oficjalne.
+- [Toleration, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/toleration/), EN, odrębne opracowanie filozoficzne.
+- Rainer Forst, [The Power of Tolerance](https://www.youtube.com/watch?v=pKPp9Ke3y1Y), ICI Berlin, Niemcy, EN według tytułu/opisu, wykład 2008, publikacja 6.06.2011.
+- Rainer Forst, [Tolerance – On the Anatomy of a Controversial Concept](https://www.youtube.com/watch?v=URP1UOUJm08), DFG, Niemcy, metadane EN, język nagrania niepotwierdzony, wykład 24.01.2018, publikacja 2.02.2018.
+- Francis J. Beckwith, [Vatican II and Religious Freedom](https://www.youtube.com/watch?v=WziZl4IGl5g), Ave Maria University, USA, EN, 22.02.2023, wykład interpretacyjny, nie dokument Magisterium.
+
+Publiczne metadane odsyłaczy sprawdzono 27.12.2026; nie potwierdzono odtwarzania, regionalnej dostępności ani otwartej licencji. Nie kopiowano materiałów. Animację i infografikę wykonano autorsko; nie testowano renderu w Moodle.
+
 ## 7. Karta dokumentowania decyzji
 
 | Pole | Pytanie pomocnicze | Przykładowe wypełnienie |
