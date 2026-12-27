@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name format="html">
+      <text>Krem kupiono dwa dni po początku zmian. Co wynika z chronologii?</text>
+    </name>
+    <questiontext format="html">
+      <text>Krem kupiono dwa dni po początku zmian. Co wynika z chronologii?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Ekspozycja nastąpiła już po początku objawów.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Nie tłumaczy początku epizodu.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyklucza nasilenie po kremie.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name format="html">
+      <text>Pacjentka odmawia dotyku. Co wpiszesz?</text>
+    </name>
+    <questiontext format="html">
+      <text>Pacjentka odmawia dotyku. Co wpiszesz?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Nie można wykluczyć bolesności bez oceny.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Nie oceniono palpacyjnie.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Brak bolesności uciskowej.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name format="html">
+      <text>W czasie wywiadu pojawia się nagła duszność. Co robisz najpierw?</text>
+    </name>
+    <questiontext format="html">
+      <text>W czasie wywiadu pojawia się nagła duszność. Co robisz najpierw?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Pomoc ratunkowa ma pierwszeństwo.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Przerywam wywiad i wzywam pomoc.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Kończę dokumentację zdjęciową.</text>
+    </answer>
+  </question>
+</quiz>
