@@ -818,7 +818,7 @@ Dokumentacja powinna być rzeczowa, chronologiczna, mierzalna i możliwa do odtw
 | Działania | Wezwanie…, konsultacja…, MRI…, monitorowanie… |
 | Ponowna ocena | Godzina…, zmiana…, dalszy plan… |
 
-Wartości przykładowe w dokumentacji dydaktycznej należy zastąpić rzeczywistymi wynikami. Nie wpisuj wyniku testu, którego nie wykonano. Oznacz „nie oceniono” wraz z przyczyną.
+W ramach tego kursu wartości przykładów pozostają fikcyjne; nie zastępujemy ich danymi rzeczywistych osób. W uprawnionym środowisku klinicznym dokumentuje się jedynie faktycznie uzyskane dane. Nie wpisuj wyniku testu, którego nie wykonano. Oznacz „nie oceniono” wraz z przyczyną.
 
 ### 17.3. Przekazanie ISBAR
 
@@ -829,6 +829,27 @@ Wartości przykładowe w dokumentacji dydaktycznej należy zastąpić rzeczywist
 - **R – Recommendation:** czego potrzeba teraz – pilnego MRI, konsultacji, monitorowania OIT, oceny oddechu lub transportu.
 
 Przekazanie powinno być dwukierunkowe: odbiorca potwierdza najważniejsze informacje, a osoba przekazująca upewnia się, że plan i pilność zostały zrozumiane.
+
+
+### 17.4. Pracownia dokumentacyjna: aktualizacja pilności mimo wcześniejszego raportu
+
+[NICE NG127, 1.7.2–1.7.3](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) [21] wskazuje potrzebę natychmiastowej właściwej oceny przy określonych nowych zaburzeniach sugerujących zespół ogona końskiego lub szybko postępującym symetrycznym osłabieniu kończyn. W tej pracowni nie wykonujemy neurologicznego badania, oceny oddechu, połykania ani prób wysiłkowych i nie ustalamy przyczyny. Analizujemy wyłącznie fikcyjne opisy. Poprzedni raport i nowa relacja stanowią odrębne informacje. Nie przyjmujemy, że wcześniejsze pomiary opisują stan w chwili nowego zgłoszenia. Przy rzeczywistym bezpośrednim zagrożeniu lub ciężkim pogorszeniu należy natychmiast zapewnić pomoc, w Polsce 112/999.
+
+| Karta | Dane modelowe | Właściwy zapis i granica |
+|---|---|---|
+| RN11 | Wczorajsza nota opisuje samodzielny chód, dziś zgłoszono szybko narastające obustronne osłabienie. | Oddzielić stan wyjściowy i nową zmianę; pilna właściwa ocena. |
+| RN12 | W karcie opisano nową trudność w połykaniu, nie ma aktualnej informacji o oddychaniu. | Nie zastępować braku wynikiem prawidłowym; przekazać nowy objaw, przy zagrożeniu niezwłoczna pomoc. |
+| RN13 | Fikcyjna relacja o silnym bólu krzyża promieniującym do nogi i nowym zaburzeniu funkcji pęcherza. | Bez zwłoki właściwa ocena medyczna; nie wykonywać kolejnych prób w kursie. |
+| RN14 | Zapis „08:20, notatka świadka”; brak godziny początku objawów. | Rozdzielić czas zgłoszenia i początek; nie uzupełniać domysłem. |
+| RN15 | Stary zapis saturacji opisano jako podstawę uznania aktualnej ciężkiej duszności za bezpieczną. | Odrzucić wniosek; aktualna ciężka duszność wymaga natychmiastowej pomocy w realnym przypadku. |
+| RN16 | W formularzu pole dotyczące jednej funkcji jest puste, obok wpisano „bez zmian”. | Oznaczyć brak zakresu oceny; nie przypisywać prawidłowej funkcji. |
+
+**Rachunek jakości opisu:** w 18 fikcyjnych rekordach 15 wskazuje czas zdarzenia, a spośród tych 15 tylko 12 zawiera odrębny zapis stanu wyjściowego. 15/18 = 83,33%; 12/15 = 80%; 12/18 = 66,67%. Liczby oznaczają kompletność modelowych wpisów, nie bezpieczeństwo osoby, rokowanie, skuteczność opieki lub nasilenie choroby. Uczestnik wskazuje oba mianowniki i brak nieustalonych informacji.
+
+W komunikacie przekazania podaj tylko zakres potwierdzonych danych: wcześniejszy stan, nowa relacja, czas (lub jego brak) i potrzeba odpowiedniej pomocy. W realnej sytuacji alarmowej nie opóźniaj jej przez wypełnianie kart. Nie proponuj interwencji na podstawie samych opisów.
+
+**[H5P — zmiana, czas, funkcja, pilność](h5p/11_07_zmiana_czas_funkcja_pilnosc.h5p)**: autorska klikana infografika pojęciowa, cztery wybierane etapy, trzy decyzje z objaśnieniami oraz GIF, 4 klatki/3,2 s bez zapętlenia. Autor: opracowanie kursowe z pomocą ChatGPT, 27.12.2026; bez cudzych ilustracji, dźwięku i danych pacjentów; osobna publiczna licencja nieustalona. Alternatywa tekstowa: sześć kart i rachunki. Pakiet content-only, zależności w manifeście; test dostępności, animacji i importu w Moodle pozostaje otwarty. Nie jest testem kwalifikującym ani instrukcją badania.
+
 
 ## 18. Przykłady kliniczne
 
@@ -1094,6 +1115,8 @@ Rzetelne badanie oznacza uczciwe dokumentowanie tego, co rzeczywiście stwierdzo
 18. McKenzie ED, Kromm JA, Mobach T, Solverson K, Waite J, Rabinstein AA. Risk Stratification and Management of Acute Respiratory Failure in Patients With Neuromuscular Disease. *Critical Care Medicine*. 2024;52(11):1781–1789. DOI: https://doi.org/10.1097/CCM.0000000000006417
 19. American Spinal Injury Association. International Standards for Neurological Classification of Spinal Cord Injury (ISNCSCI). https://asia-spinalinjury.org/international-standards-neurological-classification-sci-isncsci-worksheet/
 20. National Institute for Health and Care Excellence. Low back pain and sciatica in over 16s: assessment and management. NICE guideline NG59. https://www.nice.org.uk/guidance/ng59
+
+21. NICE. [NG127, Recommendations for adults aged over 16: limb or facial weakness](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), 1.7.2–1.7.3, EN; odczyt 27.12.2026. Odsyłacz do zakresu i pilności właściwej oceny, bez reprodukowania procedur.
 
 ### Uwagi do korzystania z bibliografii
 

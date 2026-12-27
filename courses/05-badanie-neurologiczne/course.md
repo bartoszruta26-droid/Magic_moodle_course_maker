@@ -869,6 +869,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Zasady pilnego leczenia szpitalnego
 
 ### 11.7. Ostre zespoły rdzeniowe i obwodowe
+
+[H5P — zmiana, czas, funkcja, pilność](h5p/11_07_zmiana_czas_funkcja_pilnosc.h5p)
 - Ucisk rdzenia kręgowego
 - Zespół ogona końskiego
 - Ostry zespół wiotki
