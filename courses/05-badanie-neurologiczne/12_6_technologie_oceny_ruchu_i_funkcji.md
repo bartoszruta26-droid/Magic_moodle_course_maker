@@ -1495,3 +1495,30 @@ Podczas warsztatów warto rozdzielić uczestników na zespoły wykonujące pomia
 W nauczaniu należy unikać pozornej precyzji. Wykres z wieloma miejscami po przecinku nie musi być dokładniejszy niż prosta, prawidłowo wykonana próba kliniczna. Wartość pomiaru rośnie wtedy, gdy jest powtarzalny, przejrzysty, zrozumiały dla zespołu i użyteczny w decyzjach dotyczących pacjenta.
 
 **Zasada końcowa:** rzetelny pomiar opisuje to, co rzeczywiście zarejestrowano; uczciwa interpretacja oddziela obserwację od hipotezy; odpowiedzialna decyzja uwzględnia dobro i bezpieczeństwo pacjenta.
+
+
+## 27. Warsztat: od czujnika do mierzonej funkcji
+
+[FDA, Digital Health Technologies, grudzień 2023][35] rozróżnia weryfikację technicznej wielkości mierzonej przez system i walidację, czy wyprowadzona miara odpowiada zamierzonej cesze klinicznej w danej populacji. W nowszym opracowaniu FDA [Key Considerations for Digitally Derived Measures][36] przypomniano, że ważne są także kontekst użycia i znaczenie wyniku dla osoby. Są to materiały dotyczące badań klinicznych, nie polskie zasady diagnostyki ani potwierdzenie przydatności konkretnego urządzenia.
+
+### 27.1. Stacja interpretacji metryk
+
+W fikcyjnym zbiorze czujnik rejestruje przyspieszenie. Algorytm wyprowadza z niego liczbę kroków. Zespół ma odróżnić rejestrowaną wielkość fizyczną, szacowaną miarę, zamierzony aspekt funkcji oraz zakres danych potwierdzających przydatność. Nie używa się prawdziwych urządzeń, nie wywołuje upadków, nie wykonuje testów u ludzi.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| TR1 | Dokładność przyspieszenia potwierdzono w warunkach laboratoryjnych. | Nie utożsamiać jej z trafnością oszacowania kroków. |
+| TR2 | Algorytm oceniano u zdrowych osób, a raport dotyczy zaburzeń chodu. | Zachować ograniczenie populacji walidacyjnej. |
+| TR3 | Brak zapisu przez część doby oznaczono jako zero kroków. | Rozróżnić brak danych od zaobserwowanej wartości zerowej. |
+| TR4 | Nowa wersja algorytmu zmienia sposób zliczania zdarzeń. | Oznaczyć wersje i potrzebę oceny porównywalności. |
+| TR5 | Liczba zdarzeń wzrosła, ale brak danych o warunkach rejestracji. | Nie przesądzać o poprawie funkcji. |
+| TR6 | Użytkownik zgłasza trudność interpretacji wyniku. | Udokumentować problem czytelności i potrzebę wyjaśnienia. |
+
+W modelu z 20 planowanych okresów 15 ma prawidłowy zapis, 3 brak zapisu, 2 zapis odrzucony z określonej przyczyny. Udział okresów z prawidłowym zapisem: 75%. Pozostałe 25% nie jest wartością mierzonej aktywności. Nie uzupełniamy ich zerami bez zdefiniowanej podstawy. Za każdą kartę dwa punkty, za rachunek i ograniczenia cztery.
+
+[H5P: cztery poziomy pomiaru cyfrowego](h5p/12_06_cztery_poziomy_pomiaru.h5p) — klikana infografika, porównanie obrazów, autorska animacja i trzy pytania decyzyjne. Alternatywa tekstowa: tabela TR1–6. Import i renderowanie pozostają do próby w Moodle.
+
+[35]: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/digital-health-technologies-remote-data-acquisition-clinical-investigations
+[36]: https://www.fda.gov/medical-devices/digital-health-center-excellence/key-considerations-development-and-use-digitally-derived-measures-clinical-investigations-fda-paper
+
+Źródła 35–36: FDA, EN; odczyt 27.12.2026. Odsyłacze bez reprodukcji dokumentów. Wymagana niezależna recenzja neurologiczna i metodologiczna.
