@@ -1,0 +1,71 @@
+::PULM_9_04_WZORZEC_01::Co określa F w modelu {
+=Niezależna lista docelowych kart#Tak, lista jest niezależna od D
+~Reguła dopasowania#Reguła to R
+~Znak skutku#Skutek to S
+}
+
+::PULM_9_04_WZORZEC_02::Co określa D {
+=Karty spełniające R#Tak, wynik reguły
+~Wszystkie karty rodziny F niezależnie od cech#Rodzina jest odrębną listą
+~Wyłącznie karty z plusem#Skutek jest osobnym polem
+}
+
+::PULM_9_04_WZORZEC_03::a1 i a4 mają te same cechy, a różne członkostwo. Co wiadomo {
+=Same cechy nie odróżniają ich względem F#Tak, cechy są identyczne
+~Obie należą do F#Lista F zawiera tylko a1 z tej pary
+~Żadna nie spełnia R1#Obie spełniają R1
+}
+
+::PULM_9_04_WZORZEC_04::R2 zawęża R1 i usuwa a2 z D. Czy zmienia F {
+=Nie, rodzina pozostaje ustalona#Tak, reguła nie definiuje członkostwa
+~Tak, usuwa a2 z F#a2 nadal należy do rodziny
+~Tak, dodaje a4 do F#a4 nadal jest spoza F
+}
+
+::PULM_9_04_WZORZEC_05::b2 zmienia A z jeden na zero przy R3 i R4. Co się zmienia {
+=D3 traci b2, D4 zachowuje b2#R4 nie zależy od A
+~Oba zbiory tracą b2#R4 zachowuje C
+~F2 traci b2#Lista rodziny nie uległa zmianie
+}
+
+::PULM_9_04_WZORZEC_06::Co zmienia usunięcie b2 z F bez zmiany cech i reguły {
+=Interpretację dopasowania jako ubocznego#Tak, członkostwo jest odrębne
+~Samą regułę R#R jest niezmieniona
+~Cechę A obiektu#Cechy są niezmienione
+}
+
+::PULM_9_04_WZORZEC_07::W K3 F i D są równe. Jaki jest poprawny wniosek {
+=Równość dotyczy K3#Tak, ogranicz zakres
+~Równość musi zachodzić w każdym katalogu#Nie wiemy o innych katalogach
+~Żadna nowa karta nie może pasować#Nowa karta może mieć te same cechy
+}
+
+::PULM_9_04_WZORZEC_08::Dodano c5 spełniającą R spoza rodziny. Co zaszło {
+=D zawiera dodatkową kartę uboczną#Tak, karta pasuje lecz nie należy do F
+~F automatycznie zawiera c5#F jest niezależna
+~R musi się zmienić#Reguła pozostaje niezmieniona
+}
+
+::PULM_9_04_WZORZEC_09::c6 należy do F i ma nieznane B. Co wiadomo o D {
+=Dopasowanie pozostaje warunkowe#Tak, najpierw potrzebna wartość B
+~Musi być w D#Członkostwo nie dowodzi dopasowania
+~Musi być poza D#Brak B nie oznacza odrzucenia
+}
+
+::PULM_9_04_WZORZEC_10::Karta d2 jest dopasowana i ma S minus. Co to pokazuje {
+=Dopasowanie nie gwarantuje S plus#Tak, pola są odrębne
+~d2 nie jest dopasowana#d2 spełnia R6
+~d2 musi być poza F#d2 jest na liście F4
+}
+
+::PULM_9_04_WZORZEC_11::d3 nie pasuje i ma S plus. Co wynika {
+=S plus nie dowodzi dopasowania#Tak, osobne pola
+~d3 musi pasować#Cechy nie spełniają R6
+~R6 zmieniła się#Reguły nie zmieniono
+}
+
+::PULM_9_04_WZORZEC_12::D4 ma nowy wpis S plus. Czy dowodzi przyczyny {
+=Nie, potwierdza wpis wyniku#Tak, brak informacji przyczynowej
+~Tak, przyczyną jest R6#Nie podano przyczyny
+~Tak, ponieważ dołączyła do F#Członkostwo nie uległo zmianie
+}
