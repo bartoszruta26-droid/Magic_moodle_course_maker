@@ -149,6 +149,37 @@ Przygotuj trzy zdania o fikcyjnej praktyce: jej rodzaj, zakres źródła i ogran
 [9]: https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_four/article_1/other_liturgical_celebrations.index.html
 [10]: https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html
 
+## 9. Pracownia F — udział wiernych, formacja i odmienne funkcje
+
+[KKK 1140–1144][11] przedstawia liturgię jako działanie wspólnoty Kościoła, w którym istnieją odrębne funkcje. W [Sacrosanctum Concilium 14, 19, 28 i 30][12] istotnym zagadnieniem jest świadome i czynne uczestnictwo wiernych oraz formacja potrzebna do jego rozumienia. Nie oznacza to, że każdy uczestnik ma wykonywać wszystkie czynności, ani że widoczna aktywność jest miarą osobistej religijności. Również cisza we właściwych miejscach ma znaczenie w perspektywie przedstawionej przez konstytucję. Uczący się odróżnia możliwość poznawania liturgii od formalnej kompetencji do posługi, a dostępność informacji od oceny sumienia. W warsztacie nie ma celebracji, przypisywania funkcji ani sprawdzania wiary uczestników.
+
+### Stacja F1. Informacja dla osoby poznającej tradycję
+
+Fikcyjna karta opisuje osobę, która chce dowiedzieć się więcej o liturgii innej tradycji. Nie zna jej języka i prosi o krótkie wyjaśnienie pojęć. Zadanie polega na przygotowaniu materiału edukacyjnego: tytuł, wskazanie tradycji, źródło, opis dwóch pojęć i miejsce na pytania. Nie tworzy się instrukcji sprawowania sakramentu, nie orzeka o indywidualnych uprawnieniach ani dopuszczeniu do sakramentów. Jeśli źródło nie rozstrzyga szczególnego przypadku, należy odesłać do właściwej kompetentnej osoby.
+
+| Pole przewodnika | Kryterium |
+|---|---|
+| Kontekst | Odróżnia nazwę tradycji od nazwy języka. |
+| Cel | Wyjaśnia znaczenie pojęć, nie ustanawia norm. |
+| Dostępność | Przewiduje czytelną formę i możliwość zadania pytania. |
+| Funkcje | Rozróżnia udział wspólnoty od kompetencji do szczególnej posługi. |
+| Ograniczenia | Nie rozstrzyga osobistej wiary lub statusu kanonicznego. |
+
+### Stacja F2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| RL25 | Autor przewodnika utożsamił udział w liturgii z pełnieniem każdej posługi. | Rozróżnić uczestnictwo i konkretne funkcje według źródeł. |
+| RL26 | Obserwator przyjmuje ciszę za dowód braku osobistej wiary. | Nie oceniać sumienia; dostrzec znaczenie ciszy w nauczaniu liturgicznym. |
+| RL27 | Kursant otrzymuje zadanie opisania nieznanego znaku z pamięci. | Umożliwić lekturę źródła i zaznaczyć niepewność. |
+| RL28 | Na podstawie katechezy ktoś przypisuje sobie określoną kompetencję. | Odróżnić wiedzę edukacyjną od ustanowienia lub upoważnienia. |
+| RL29 | Przewodnik ma objaśniać tradycję, lecz wymaga osobistego wyznania uczestników. | Rozdzielić analizę tekstu i prywatną religijność. |
+| RL30 | Osoba potrzebuje czytelniejszej formy przewodnika. | Zaproponować dostępny odpowiednik z zachowaniem sensu informacji. |
+
+### Stacja F3. Audyt przewodników
+
+W 16 modelowych kartach 12 wskazuje tradycję, 11 rozróżnia udział i funkcję, 9 zawiera oba elementy. Oba: 9/16 = 56,25%; co najmniej jedno: 14/16 = 87,5%; dwie karty nie spełniają żadnego warunku. Jest to ocena kompletności materiału dydaktycznego, a nie pomiar uczestnictwa w liturgii. Po dwa punkty za przypadki RL25–30, cztery za obliczenia oraz nazwanie ograniczenia. Dotychczasowy H5P pozostaje powiązany z warsztatem, bez zmian manifestu lub pliku. Recenzja teologiczna i kanonistyczna pozostaje otwarta.
+
 ## Źródła
 
 1. KKK. [Liturgical Diversity and the Unity of the Mystery](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2.html), 1200–1209, EN.
@@ -164,5 +195,11 @@ Przygotuj trzy zdania o fikcyjnej praktyce: jej rodzaj, zakres źródła i ogran
 
 9. Katechizm Kościoła Katolickiego. [Other Liturgical Celebrations, 1674–1676](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_four/article_1/other_liturgical_celebrations.index.html), EN.
 10. Kongregacja Kultu Bożego i Dyscypliny Sakramentów. [Directory on Popular Piety and the Liturgy](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html), EN.
+
+11. Katechizm Kościoła Katolickiego. [Celebrating the Church's Liturgy][11], 1140–1144, EN.
+12. Sobór Watykański II. [Sacrosanctum Concilium][12], 14, 19, 28, 30, EN.
+
+[11]: https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1.html
+[12]: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html
 
 Źródła odczytano 27.12.2026; odsyłacze bez reprodukcji materiałów źródłowych.
