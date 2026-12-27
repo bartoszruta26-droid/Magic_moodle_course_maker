@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_05_01_FORM_WARIANT_STYK_01::Ile źródeł udokumentowano dla U i V {
+=Jedno#Zapisano wspólny S.
+~Sześć#To liczba egzemplarzy jednego pudełka.
+~Trzy#To liczba typów w pudełku.
+}
+
+::NAT4_05_01_FORM_WARIANT_STYK_02::Ile typów ma U {
+=Trzy#P Q R są obecne.
+~Sześć#To liczba egzemplarzy.
+~Pięć#To liczba egzemplarzy z B.
+}
+
+::NAT4_05_01_FORM_WARIANT_STYK_03::Który wariant zawiera styk BC {
+=P#Oba środkowe fragmenty występują obok siebie.
+~Q#C jest pominięte.
+~R#B jest pominięte.
+}
+
+::NAT4_05_01_FORM_WARIANT_STYK_04::Czy X i Y mają identyczne styki {
+=Nie#BC odróżnia X i Y.
+~Tak bo udziały są równe#Obecności nie określają styków.
+~Tak bo A i D są obecne#Obecność obu części nie oznacza sąsiedztwa.
+}
+
+::NAT4_05_01_FORM_WARIANT_STYK_05::Jaki jest zakres p dla K {
+=Od trzech do sześciu#Wszystkie liczebności są nieujemne.
+~Od zera do dziesięciu#Nie uwzględnia obecności B i C.
+~Tylko siedem#Q byłoby ujemne.
+}
+
+::NAT4_05_01_FORM_WARIANT_STYK_06::Ile typów ma katalog K z p równym cztery {
+=Cztery#Wszystkie liczebności są dodatnie.
+~Trzy#T występuje jeden raz.
+~Dwa#Q i R również występują.
+}
+
+::NAT4_05_01_FORM_WARIANT_STYK_07::Jak rozumieć znak zapytania dla C w L5 {
+=Stan nieustalony#Może to być P albo Q.
+~Pominięcie#Brak informacji nie jest zerem.
+~Potwierdzoną obecność#Obecność nie jest potwierdzona.
+}
+
+::NAT4_05_01_FORM_WARIANT_STYK_08::Czy maksima wszystkich liczebności w stacji czwartej mogą współwystąpić {
+=Nie#Ich suma wyniosłaby osiem zamiast sześciu.
+~Tak bo są osobno poprawne#Granice indywidualne nie są jednym katalogiem.
+~Tak bo liczba typów jest stała#Typy nie ustalają liczebności.
+}
+
+::NAT4_05_01_FORM_WARIANT_STYK_09::Jaki udział P ma W2 {
+=Jedna szósta#Dwie karty na dwanaście.
+~Jedna piąta#To udział T w W1.
+~Dwie piąte#To udział P w W1.
+}
+
+::NAT4_05_01_FORM_WARIANT_STYK_10::Dlaczego udział AD zmienił się pomimo dwóch kart T w obu kolekcjach {
+=Różna liczba wszystkich kart#Mianowniki wynoszą dziesięć i dwanaście.
+~Powstał nowy typ#Zestaw typów się nie zmienił.
+~Zniknęło źródło#S pozostaje wspólny.
+}
+
+::NAT4_05_01_FORM_WARIANT_STYK_11::Co oznacza brak B w papierowym wariancie R {
+=Pominięcie B w R#R to ACD.
+~Usunięcie B ze źródła#O źródle nie wnioskujemy z pominięcia w wariancie.
+~Istnienie dwóch źródeł#Warianty nie ustalają liczby źródeł.
+}
+
+::NAT4_05_01_FORM_WARIANT_STYK_12::Czy wszystkie papierowe kombinacje muszą rzeczywiście powstać w komórce {
+=Nie#Model nie odwzorowuje pełnego procesu biologicznego.
+~Tak jeśli mają wspólne źródło#Wspólne źródło nie gwarantuje każdej kombinacji.
+~Tak jeśli pokazano pełną tabelę#Matematyczna możliwość nie potwierdza biologicznej realizacji.
+}
