@@ -4,7 +4,7 @@
 
 ## Wprowadzenie i cele
 
-Rozdział zbiorczy obejmuje dziesięć zagadnień zgodnych z istniejącym spisem. Celem jest odróżnienie zgody, potrzeb osoby, bezpieczeństwa, zakresu kompetencji i ochrony intymności. Zastąpiono ogólnikowe instrukcje i niezweryfikowane parametry praktyką dokumentacyjną. Nie jest to procedura kliniczna ani substytut nadzoru zawodowego.
+Rozdział zbiorczy obejmuje dziesięć zagadnień zgodnych z istniejącym spisem. Celem jest odróżnienie zgody, potrzeb osoby, bezpieczeństwa, zakresu kompetencji i ochrony intymności. Wszystkie dziesięć podrozdziałów przeszło wstępny audyt bezpieczeństwa. Zastąpiono ogólnikowe instrukcje i niezweryfikowane parametry praktyką dokumentacyjną; niezależna weryfikacja pozostaje konieczna. Nie jest to procedura kliniczna ani substytut nadzoru zawodowego.
 
 ## Zagadnienia szczegółowe
 
@@ -46,7 +46,7 @@ Neutralne warunki i możliwość odmowy bodźców; nie przypisuj efektów leczni
 
 **Karta modelowa:** Osoba nie życzy sobie zapachu; nie wymuszaj ekspozycji.
 
-[Podrozdział](06-muzyka-oswietlenie-zapach-bez-manipulacji.md) — wcześniejsza treść oczekuje dalszego szczegółowego audytu; nie stosuj jej jako procedury klinicznej.
+[Podrozdział](06-muzyka-oswietlenie-zapach-bez-manipulacji.md) — wersja z audytem bezpieczeństwa.
 
 ### 6.3.6. Tempo i siła dostosowane do oczekiwań
 
@@ -54,7 +54,7 @@ Preferencje nie zastępują kompetentnej kwalifikacji i nadzoru. Nie zalecamy pa
 
 **Karta modelowa:** Osoba prosi o większą siłę pomimo zgłoszenia bólu. Nie traktuj bólu jako dowodu skuteczności.
 
-[Podrozdział](07-tempo-i-sila-dostosowane-do-oczekiwan.md) — wcześniejsza treść oczekuje dalszego szczegółowego audytu; nie stosuj jej jako procedury klinicznej.
+[Podrozdział](07-tempo-i-sila-dostosowane-do-oczekiwan.md) — wersja z audytem bezpieczeństwa.
 
 ### 6.3.7. Komunikacja: zapowiedź dotyku
 
@@ -62,7 +62,7 @@ Zapowiedź i zrozumienie są odrębne od zgody; nie przypisuj automatycznych efe
 
 **Karta modelowa:** Osoba nie potwierdziła zrozumienia planu. Wstrzymaj działanie.
 
-[Podrozdział](08-komunikacja-zapowiedz-dotyku.md) — wcześniejsza treść oczekuje dalszego szczegółowego audytu; nie stosuj jej jako procedury klinicznej.
+[Podrozdział](08-komunikacja-zapowiedz-dotyku.md) — wersja z audytem bezpieczeństwa.
 
 ### 6.3.8. Prawo do przerwania
 
@@ -70,7 +70,7 @@ Osoba może wycofać zgodę; nie uzależniaj przerwania od płatności, bólu lu
 
 **Karta modelowa:** Osoba mówi stop podczas ćwiczeniowej rozmowy. Uszanuj decyzję, bez nacisku.
 
-[Podrozdział](09-prawo-do-przerwania.md) — wcześniejsza treść oczekuje dalszego szczegółowego audytu; nie stosuj jej jako procedury klinicznej.
+[Podrozdział](09-prawo-do-przerwania.md) — wersja z audytem bezpieczeństwa.
 
 ### 6.3.9. Brak ocen moralnych ciała
 
@@ -78,7 +78,7 @@ Nie wartościuj wyglądu, nie przypisuj mu diagnoz ani cech charakteru.
 
 **Karta modelowa:** Fikcyjna notatka zawiera pogardliwy komentarz. Zastąp go istotnym neutralnym faktem.
 
-[Podrozdział](10-brak-ocen-moralnych-ciala.md) — wcześniejsza treść oczekuje dalszego szczegółowego audytu; nie stosuj jej jako procedury klinicznej.
+[Podrozdział](10-brak-ocen-moralnych-ciala.md) — wersja z audytem bezpieczeństwa.
 
 ### 6.3.10. Profesjonalny dystans i życzliwość
 
@@ -86,7 +86,7 @@ Nie wartościuj wyglądu, nie przypisuj mu diagnoz ani cech charakteru.
 
 **Karta modelowa:** Osoba pyta o gwarancję poprawy. Wyjaśnij ograniczenia, bez obietnicy.
 
-[Podrozdział](11-profesjonalny-dystans-i-zyczliwosc.md) — wcześniejsza treść oczekuje dalszego szczegółowego audytu; nie stosuj jej jako procedury klinicznej.
+[Podrozdział](11-profesjonalny-dystans-i-zyczliwosc.md) — wersja z audytem bezpieczeństwa.
 
 ## Bezpieczeństwo i etyka
 
