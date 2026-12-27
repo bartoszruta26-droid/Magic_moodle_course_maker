@@ -139,6 +139,35 @@ W pierwszej wymyślonej planszy A zaznaczono uporządkowane linie przedstawiają
 
 W 18 fikcyjnych planszach 14 ma wskazany kierunek przekroju, 12 skalę, 10 obie informacje. Oba pola: 10/18 ≈ 55,6%; przynajmniej jedno: 16/18 ≈ 88,9%. Dwóm planszom brakuje obu. Ocena dotyczy materiału dydaktycznego, a nie jakości konkretnego badania obrazowego czy wytrzymałości ścięgna. Po dwa punkty za MS19–24 i cztery za obliczenia oraz uzasadnienie ograniczeń. Ilustracje podręcznika OpenStax pozostają odsyłaczami u wydawcy; istniejący pakiet H5P nie ulega zmianie.
 
+## 2.4.7. Pracownia M — siła, moment siły i ramię momentu
+
+Ruch części ciała zależy od współdziałania wielu struktur, a nie od samej wartości jednej siły. [OpenStax 11.1][2] opisuje układy dźwigni w kontekście mięśni i kości. [OpenStax University Physics, 10.6 Torque][7] wyjaśnia zależność momentu siły od jej wartości, położenia względem osi i kierunku działania. W uproszczonym modelu płaskim wartość momentu można obliczyć jako iloczyn siły oraz prostopadłej odległości osi od linii jej działania. Siłę podajemy w niutonach (N), moment siły w niutonometrach (N·m). Nie są to zamienne wielkości. W rzeczywistej anatomii geometria oraz udział poszczególnych struktur zależą od warunków, dlatego nie przeliczamy wyników poniższych zadań na obciążenie tkanki człowieka.
+
+### Stacja M1. Trzy wirtualne dźwignie
+
+Wszystkie liczby odnoszą się do abstrakcyjnego modelu na papierze, nie do ćwiczenia fizycznego ani symulacji klinicznej.
+
+| Model | Siła i prostopadłe ramię | Obliczenie |
+|---|---|---|
+| A | 10 N, 0,20 m | 10 × 0,20 = 2 N·m |
+| B | 10 N, 0,10 m | 10 × 0,10 = 1 N·m |
+| C | 20 N, 0,10 m | 20 × 0,10 = 2 N·m |
+
+A i C mają tę samą wartość momentu, ale odmienne wartości siły i ramienia. Nie są więc identycznymi sytuacjami mechanicznymi. Przejście od A do B obrazuje zmianę ramienia przy stałej sile, nie zmianę właściwości materiału. Jeżeli w dodatkowym modelu nie znamy kierunku linii działania, nie możemy zastąpić ramienia prostopadłego dowolną długością odcinka. W rzeczywistym badaniu sprawność, zdolność tolerowania obciążenia i wynik czynnościowy wymagają właściwych metod oraz uprawnień.
+
+### Stacja N. Sześć przypadków poznawczych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MS25 | Wartość w N·m określono jako siłę w N. | Rozróżnić wielkości i jednostki. |
+| MS26 | Ramię momentu utożsamiono z dowolnym odcinkiem od osi. | Ustalić odległość prostopadłą od linii działania. |
+| MS27 | Modele A i C nazwano identycznymi pod każdym względem. | Wskazać równe wartości momentu, ale odmienne siły i ramiona. |
+| MS28 | W modelu zmieniono kierunek działania bez odnotowania go. | Rozpoznać brak istotnej metryki. |
+| MS29 | Z obliczonego momentu oszacowano dokładne obciążenie pojedynczego ścięgna człowieka. | Nie przenosić uproszczenia na rzeczywistą tkankę. |
+| MS30 | Zaproponowano dobór obciążenia terapeutycznego z tych liczb. | Nie realizować; wymagane są kompetentna ocena i odrębne ustalenia. |
+
+Po dwa punkty za kartę i cztery za trzy poprawne rachunki wraz z jednostką oraz uzasadnieniem granicy wnioskowania. Nie wykonujemy żadnych rzeczywistych prób. H5P pozostaje powiązany z warsztatem, a tabele uzupełniają tekstową alternatywę.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 10.2 Skeletal Muscle][1], EN.
@@ -158,4 +187,7 @@ W 18 fikcyjnych planszach 14 ma wskazany kierunek przekroju, 12 skalę, 10 obie 
 [5]: https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects
 [6]: https://acsearch.acr.org/docs/69422/Narrative/
 
-Odsyłacze do wydawcy, CC BY-NC-SA 4.0, bez reprodukcji grafik; odczyt 27.12.2026. Recenzja i pilotaż otwarte.
+7. OpenStax. [University Physics Volume 1, 10.6 Torque][7], EN; odsyłacz do podręcznika bez reprodukcji ilustracji.
+[7]: https://openstax.org/books/university-physics-volume-1/pages/10-6-torque
+
+Odsyłacze do wydawcy, CC BY-NC-SA 4.0, bez reprodukcji grafik; odczyt 28.12.2026. Recenzja i pilotaż otwarte.
