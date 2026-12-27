@@ -1,0 +1,71 @@
+::NATU_97_01_01::Co oznacza P w macierzy gry? {
+=Potwierdzoną umiejętność w zakresie karty#Potwierdzenie dotyczy konkretnego zakresu.
+~Wolny slot#Dostępność jest osobna.
+~Przyjęty rezultat#Przyjęcie wymaga odrębnego zapisu.
+}
+
+::NATU_97_01_02::Co oznacza U? {
+=Informację nieustaloną#Nie wiemy, czy umiejętność została wykazana.
+~Potwierdzenie#Nie dopisuj P.
+~Zakaz prawny#Gra nie ustala prawa.
+}
+
+::NATU_97_01_03::Kto może wykonać X w pierwotnej macierzy? {
+=A1#A1 ma K oraz L.
+~A3#A3 nie ma K.
+~A5#A5 ma nieustalone K.
+}
+
+::NATU_97_01_04::Kto może wykonać Z w pierwotnej macierzy? {
+=A4#A4 ma K oraz N.
+~A1#N u A1 pozostaje U.
+~A2#N u A2 nie jest potwierdzone.
+}
+
+::NATU_97_01_05::Który wykonawca Y w wariancie 1 jest konieczny? {
+=A3#A5 jest zajęta, A3 spełnia L i M.
+~A5#A5 nie jest dostępna.
+~A2#L u A2 niepotwierdzone.
+}
+
+::NATU_97_01_06::Co uniemożliwia pełny plan po utracie A4? {
+=Brak dostępnej roli dla Z#Tylko A4 może wykonać Z.
+~Brak roli dla X#A1 jest nadal dostępna.
+~Brak jakichkolwiek ról dla W#W ma kilka kandydatur.
+}
+
+::NATU_97_01_07::Co zmienia dodanie slotu 2 dla Z? {
+=Dostępność przydziału#A4 może wykonać Z w drugim oknie.
+~Formalne kwalifikacje#Slot nie nadaje kwalifikacji.
+~Definicję umiejętności N#Wymóg pozostaje.
+}
+
+::NATU_97_01_08::Który plan minimalizuje sumę punktów przed korektą? {
+=Q#Q ma sześć, P dziewięć.
+~P#P ma niższe maksimum, nie sumę.
+~Oba mają tę samą sumę#Sumy różnią się.
+}
+
+::NATU_97_01_09::Który plan minimalizuje maksimum przed korektą? {
+=P#P ma maksimum trzy.
+~Q#Q ma maksimum cztery.
+~Żaden plan nie jest wykonalny#Oba plany są wykonalne.
+}
+
+::NATU_97_01_10::Co oznacza A w przyjętej regule gry? {
+=Przyjmuje rezultat po sprawdzeniu#To odrębna rola przyjmująca.
+~Wykonuje rezultat#Wykonawca to R.
+~Otrzymuje wyłącznie powiadomienie#Informowany to I.
+}
+
+::NATU_97_01_11::Co wynika z zapisu X wysłano do A? {
+=Potwierdzono przekazanie#Brak jeszcze informacji o przyjęciu.
+~Potwierdzono przyjęcie#Wysłanie nie jest przyjęciem.
+~Zmieniono umiejętność#Status nie zmienia dowodu umiejętności.
+}
+
+::NATU_97_01_12::Czy papierowa macierz nadaje rzeczywiste uprawnienia? {
+=Nie#To fikcyjne zadanie edukacyjne.
+~Tak po zebraniu 12 punktów#Punkty nie są kwalifikacją.
+~Tak przy wpisie R#Kod R nie nadaje uprawnień.
+}
