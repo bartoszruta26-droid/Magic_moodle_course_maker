@@ -1,12 +1,14 @@
 // Prawda i Natura — bank prawda/fałsz, zestaw 01.
-// Autorskie sytuacje fikcyjne. 20 pytań z dwiema informacjami zwrotnymi: błędna, poprawna.
+// Autorskie sytuacje fikcyjne. 28 pytań z dwiema informacjami zwrotnymi: błędna, poprawna.
 // Źródła sprawdzone 24.12.2026: KKK 1954–1960, 2465–2492; PDPC art. 1, 2, 29.
 // https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html
 // https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.index.html
 // https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.index.html
 // https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html
 // https://www.un.org/en/about-us/universal-declaration-of-human-rights
-// Format: https://docs.moodle.org/500/en/GIFT
+// Źródła uzupełniające: KKK 1883–1885: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_1/i_human-vocation.index.html
+// KKK 1906–1909: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html
+// Format: https://docs.moodle.org/503/en/GIFT; 27.12.2026: pierwszy feedback błędny, drugi poprawny. Kontrola struktury; import nieprzeprowadzony.
 // Ocenia argumentację, nie wartość osoby ani jej przekonania. Próbny import pozostaje do wykonania.
 
 ::PN-TF-01 Wycinek tabeli::Redaktor widzi wyłącznie wiersze od 20 do 30 z zestawienia, które ma 200 pozycji. Może na tej podstawie uczciwie oznajmić, że cały zbiór zawiera dokładnie 11 pozycji. {FALSE#Widzimy tylko zakres wyświetlony, nie pełną zawartość zbioru.#Dobrze. Liczba widocznych wierszy nie oznacza liczebności całego zbioru; należy sprawdzić metadane lub pełną tabelę.}
@@ -48,3 +50,19 @@
 ::PN-TF-19 Pytanie egzystencjalne::Osoba przeżywająca żałobę jest zobowiązana przyjąć każdą zaproponowaną przez rozmówcę interpretację przyczyn jej cierpienia. {FALSE#Towarzyszenie wymaga szacunku i nie uprawnia do narzucania niepotwierdzonych wyjaśnień.#Dobrze. Można dzielić się nadzieją, nie przypisując innemu człowiekowi obowiązku przyjęcia własnego wyjaśnienia zdarzeń.}
 
 ::PN-TF-20 Wspólnota i jawne kryteria::Jeśli grupa rozdziela ograniczone środki według uzgodnionych sprawiedliwych kryteriów, powinna przewidzieć możliwość zgłoszenia błędu i jego rozpatrzenia. {TRUE#Odpowiedzialna organizacja potrzebuje sposobu poprawienia pomyłek i wysłuchania zainteresowanych.#Tak. Uczciwość procedury obejmuje możliwość korekty, a nie wyłącznie ogłoszenie początkowej decyzji.}
+
+::PN-TF-21 Jedna wersja dokumentu::Organizator odnalazł dwie różne wersje zasad przydziału miejsc. Dopóki nie potwierdzi, która została przyjęta, może objaśnić rozbieżność, ale nie powinien powoływać się na wybraną wersję jako bezspornie obowiązującą. {TRUE#Niepotwierdzony status aktu jest istotnym ograniczeniem, nawet gdy jedna wersja wydaje się rozsądniejsza.#Tak. Uczciwość wymaga ustalenia źródła i zakresu pewności, nie tylko preferowanej treści.}
+
+::PN-TF-22 Brak odpowiedzi::W formularzu fikcyjnej instytucji na 30 kartach zaznaczono zgodę na publikację, 12 zawiera odmowę, a 8 pozostało pustych. Można wykazać zgodę wszystkich 50 osób, ponieważ formularz im udostępniono. {FALSE#Udostępnienie formularza nie potwierdza zgody. Brak wpisu jest odrębnym stanem.#Tak. Znamy tylko 30 deklaracji zgody; nie dopisujemy stanu pozostałych.}
+
+::PN-TF-23 Pomocniczość w projekcie::Wspólnota chce wesprzeć samodzielny projekt młodzieży. Zanim przejmie wszystkie decyzje, może zapytać uczestników, które zasoby są im potrzebne i jakie decyzje mogą podejmować sami. {TRUE#Pomoc powinna wzmacniać odpowiedzialność, a nie automatycznie pozbawiać uczestników podmiotowości.#Tak. W ten sposób analizujemy praktyczne zastosowanie pomocniczości bez przypisywania osobom nieistniejących uprawnień.}
+
+::PN-TF-24 Prawda a model::Schemat przedstawia historyczny pogląd na prawo naturalne przy użyciu współczesnych kategorii. Sam fakt użycia kolorów i strzałek pozwala przypisać wszystkie sformułowania pierwotnemu autorowi jako dosłowne cytaty. {FALSE#Schemat jest objaśnieniem, nie dowodem dosłownego brzmienia tekstu.#Tak. Należy wskazać źródło, odróżnić cytat od parafrazy i oznaczyć opracowanie autorskie.}
+
+::PN-TF-25 Możliwość korekty::W modelowym głosowaniu organizator zamieścił informację o wyniku wraz z zakresem danych i możliwością zgłoszenia błędu. Może to wspierać uczciwość procesu bez ujawniania danych każdej osoby głosującej. {TRUE#Kontrola rzetelności i ochrona prywatności nie muszą się wykluczać.#Tak. Właściwy zakres jawności pozwala weryfikować wynik, zachowując konieczną ochronę osób.}
+
+::PN-TF-26 Cel godny i środek::Fikcyjna grupa zapobiega konfliktom, zakazując każdej osobie przedstawienia uzasadnionych zastrzeżeń do zasad. Sam deklarowany cel pokoju wystarcza do uznania takiej metody za zgodną z dobrem wspólnym. {FALSE#Ocena moralna obejmuje także środek i poszanowanie osób, nie tylko deklarowany cel.#Dobrze. Pokój jest związany ze sprawiedliwym porządkiem, a nie z tłumieniem każdej różnicy zdań.}
+
+::PN-TF-27 Odsetek przy zmianie kryterium::Organizator porównuje dwa raporty. W pierwszym jako wykonanie zadania liczono zapis planu, w drugim wyłącznie potwierdzony wynik. Nawet przy równych odsetkach powinien ujawnić zmianę definicji, zanim stwierdzi porównywalność. {TRUE#Różne kryteria zmieniają znaczenie miary, nawet jeśli liczby się zgadzają.#Tak. Warunki pomiaru stanowią część informacji potrzebnej do uczciwego wniosku.}
+
+::PN-TF-28 Pokój i bezpieczna pomoc::W fikcyjnym sporze osoba zgłasza zagrożenie dla siebie. Aby zachować pozory pokoju, należy w pierwszej kolejności nakazać jej wspólną rozmowę z osobą, której się obawia, niezależnie od bezpieczeństwa i zgody. {FALSE#Przymusowa konfrontacja może naruszać bezpieczeństwo i wolność.#Tak. Ochrona osoby i właściwa pomoc mają pierwszeństwo, a rozmowa musi respektować bezpieczeństwo i wolę.}
