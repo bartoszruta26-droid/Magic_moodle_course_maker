@@ -1,0 +1,71 @@
+::ENDO_FORM_3_06_POLE_KAT_01::Jak obliczamy determinantę macierzy z wierszami a,b oraz c,d? {
+~ab minus cd#To inny iloczyn.
+~a plus d#To ślad macierzy.
+=ad minus bc#To wyznacznik dwuwymiarowej macierzy.
+}
+
+::ENDO_FORM_3_06_POLE_KAT_02::Który warunek oznacza P? {
+=Moduł det równy jeden#Pole mnoży się przez moduł det.
+~Det zawsze dodatni#Odbicie też zachowuje pole.
+~Prostopadłe kolumny bez dalszych warunków#Prostopadłość kolumn nie wystarcza.
+}
+
+::ENDO_FORM_3_06_POLE_KAT_03::Reguła podwaja x i y. Które własności? {
+~P tak, K nie#Pole się zmienia.
+=K tak, P nie#Jednakowe skalowanie zachowuje kąty, pole mnoży przez 4.
+~Obie tak#Moduł det to 4.
+}
+
+::ENDO_FORM_3_06_POLE_KAT_04::Reguła podwaja x i dzieli y przez dwa. Które własności? {
+~K tak, P nie#Pole jest zachowane.
+~Obie tak#Nie zachowuje każdego kąta.
+=P tak, K nie#Det jeden, kolumny mają nierówne długości.
+}
+
+::ENDO_FORM_3_06_POLE_KAT_05::Co oznacza det minus jeden dla zwykłego pola? {
+~Ujemne pole#Pole nie jest ujemne.
+=Współczynnik jeden, orientacja odwrócona#Moduł wyznacznika to jeden.
+~Pole zero#Wyznacznik jest niezerowy.
+}
+
+::ENDO_FORM_3_06_POLE_KAT_06::Czy sprawdzenie kąta między osiami zawsze wystarcza do dowodu K? {
+=Nie, trzeba sprawdzić także równe normy kolumn#Nierówne normy mogą zmienić kąty ukośnych wektorów.
+~Tak, bez względu na normy#To sprawdza jedynie jedną parę.
+~Tak, gdy det jest dodatni#Dodatniość wyznacznika nie gwarantuje K.
+}
+
+::ENDO_FORM_3_06_POLE_KAT_07::Co dzieje się z kątem docelowym, gdy jeden z przekształconych wektorów jest zerowy? {
+~Zawsze zero stopni#Nie można obliczyć cosinusa.
+~Zawsze prosty#Brak definicji nie oznacza kąta prostego.
+=Nie jest zdefiniowany#Iloczyn norm w mianowniku wynosi zero.
+}
+
+::ENDO_FORM_3_06_POLE_KAT_08::D1 skaluje x przez 2 i y przez 1/2, D2 odwrotnie. Jakie jest D2 po D1? {
+~D1 bez zmian#D2 nie jest identycznością.
+=Identyczność#Czynniki wzajemnie się skracają.
+~Reguła zerowa#Oba czynniki są niezerowe.
+}
+
+::ENDO_FORM_3_06_POLE_KAT_09::M spełnia K, wspólna długość kolumn to trzy. Jaki moduł det? {
+=Dziewięć#Moduł det wynosi kwadrat wspólnej długości.
+~Trzy#Pole nie skaluje się jedną długością.
+~Jeden#Jedna to wartość tylko przy długości jeden.
+}
+
+::ENDO_FORM_3_06_POLE_KAT_10::M ma P oraz K. Co wynika o wspólnej długości kolumn? {
+~Dowolna dodatnia#Długość jest określona przez P.
+=Jest równa jeden#Moduł det to s kwadrat i wynosi jeden.
+~Równa zero#K wymaga dodatniej długości.
+}
+
+::ENDO_FORM_3_06_POLE_KAT_11::Obrót spełnia P i K. Czy musi zachowywać wszystkie współrzędne punktów? {
+~Tak, zawsze identyczność#Nie jest zawsze identycznością.
+~Tak, jeśli det jeden#Dodatnia orientacja nie rozstrzyga położenia.
+=Nie, może zmieniać ich położenie#Obrót zachowuje relacje, niekoniecznie położenie.
+}
+
+::ENDO_FORM_3_06_POLE_KAT_12::Znany jest jedynie moduł det równy jeden. Jaki zapis o K? {
+=Nierozstrzygnięte#Istnieją reguły z P zarówno z K jak i bez K.
+~Na pewno tak#P nie dowodzi K.
+~Na pewno nie#Identyczność jest kontrprzykładem.
+}
