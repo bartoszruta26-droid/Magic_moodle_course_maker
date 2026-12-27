@@ -113,6 +113,72 @@ W modelowym rejestrze 12 planów dziewięć ma potwierdzonego odbiorcę, a spoś
 
 [H5P: cztery pola uzgodnienia opieki](h5p/09_08_cztery_pola_uzgodnienia_opieki.h5p) — cztery aktywne obszary, obrazy porównawcze, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabele i karty EP1–6. Grafiki opracowane na potrzeby kursu 27.12.2026; bez danych pacjentów i materiału stockowego. Test działania i dostępności w Moodle pozostaje otwarty.
 
+
+## 6.2. Pracownia D — co oznacza wynik całkowity, frakcja wolna i kontekst ostrej choroby?
+
+W rozdziale 4 wprowadzono rozróżnienie między wynikiem całkowitym a frakcją wolną. Teraz rozwijamy je w praktyce odczytu dokumentacji wielochorobowości. Informacja o stężeniu hormonu nie jest identyczna z informacją o jego wytwarzaniu, transporcie, metabolizmie i działaniu w tkance. Oznaczenia całkowite uwzględniają cząsteczki związane z białkami i niezwiązane; wyniki frakcji wolnej zależą od właściwości oznaczenia oraz kontekstu. Rozdział Endotext [12] opisuje znaczenie białek wiążących w interpretacji badań tarczycy. Czytamy go jako źródło wyjaśniające pojęcia, nie jako instrukcję diagnostyczną dla każdej osoby z chorobą przewlekłą. 
+
+NICE NG145, 1.2.6 [13] podkreśla, że ostra choroba może wpływać na wyniki badań czynności tarczycy, a decyzje o ich zlecaniu mają określony kontekst. To nie jest polecenie odmowy badań czy odroczenia konsultacji w sytuacji alarmowej. W kursie nie zlecamy ani nie odraczamy badań. Celem jest zauważenie, że interpretacja raportu bez informacji o przebiegu choroby może być niewiarygodna. Właściwy zespół określa dalszą diagnostykę w granicach kompetencji i aktualnych wytycznych.
+
+### Stacja D1. Trzy nieporównywalne rubryki
+
+W trzech syntetycznych formularzach wpisano wynik całkowity hormonu T, wynik frakcji wolnej T i wynik regulatora osi R. Wartości podano w innych jednostkach; nie są rzeczywistymi wynikami laboratoryjnymi. Zanim porównasz liczby, rozpoznaj, co stanowi przedmiot pomiaru, jakie jest źródło i jaka jest jednostka. Brak zaznaczenia frakcji stanowi istotną lukę, nie dowód, że badanie dotyczyło frakcji wolnej. Nie wolno odejmować wartości dwóch różnych wielkości bez podstawy metodologicznej.
+
+| Pole | Modelowy wpis | Co możemy opisać | Czego nie rozstrzygamy |
+|---|---|---|---|
+| Rodzaj wyniku | Całkowity T | Nazwa oznaczenia i data | Aktywność osi i stan kliniczny |
+| Rodzaj wyniku | Wolny T | Odrębna kategoria oznaczenia | Równoważność metody i porównywalność z każdym innym wynikiem |
+| Regulator | R | Informacja o innym elemencie osi | Jednoznaczna lokalizacja zaburzenia |
+| Kontekst | Relacja o ostrej chorobie | Zdarzenie i czas, jeśli wiadomo | Przyczyna odchylenia |
+| Metoda | Nieustalona | Brak informacji | Wartość referencyjna i zgodność między laboratoriami |
+
+Przygotuj dla właściwego odbiorcy krótki opis braku: „Dostarczono wartość T, ale nie wiadomo, czy chodzi o oznaczenie całkowite czy wolne. Brak nazwy metody i jednostki. W notatce znajduje się informacja o ostrej chorobie. Interpretacja wymaga wyjaśnienia”. W żadnym z tych zdań nie stwierdzamy choroby ani nie określamy dawki lub sposobu działania. 
+
+### Stacja D2. Liczby, procenty i porównywalność
+
+Prowadzący przygotowuje model czysto arytmetyczny. W fikcyjnym zasobie X jest 80 umownych obiektów związanych i 20 umownych obiektów niezwiązanych. W zasobie Y 180 związanych i 20 niezwiązanych. Zbiory nie odwzorowują stężeń hormonów, nie symulują mechanizmu białek ani wartości fizjologicznych. Nie można stosować tych proporcji do interpretowania rzeczywistych badań. Ich zadaniem jest pokazanie, że całość i udział części odpowiadają na różne pytania.
+
+| Wielkość modelowa | X | Y |
+|---|---:|---:|
+| Całość | 80 + 20 = 100 | 180 + 20 = 200 |
+| Liczba obiektów niezwiązanych | 20 | 20 |
+| Udział obiektów niezwiązanych | 20/100 = 20% | 20/200 = 10% |
+
+W tym modelu całość wzrosła o 100 obiektów, liczba obiektów niezwiązanych się nie zmieniła, a ich udział spadł o 10 punktów procentowych. Uczestnik powinien wyjaśnić, że liczba obiektów, udział i stężenie to odmienne wielkości. W rzeczywistej fizjologii stanu hormonalnego nie można ustalić przez modelowe rachunki. W szczególności nie obliczamy frakcji wolnej przez arbitralne odejmowanie procentu od wartości całkowitej, nie stosujemy wzorów do indywidualnych wyników i nie dobieramy leczenia.
+
+### Stacja D3. Sześć przypadków wielochorobowości
+
+| Karta | Dane w scenariuszu | Klucz |
+|---|---|---|
+| EP7 | Raport zawiera wynik całkowity T, a kolejny wynik wolny T. Uznano różnicę za zmianę tego samego wskaźnika. | Rozdzielić anality, jednostki i metody; nie obliczać bezpośrednio różnicy. |
+| EP8 | W modelu osoba ma ostrą chorobę i niepełny raport dotyczący tarczycy. | Odnotować kontekst i brak; nie stawiać rozpoznania z jednego wyniku. |
+| EP9 | Dwa laboratoria mają odmienne metody, ustalono tylko, że nazwa analitu jest podobna. | Porównywalność wymaga wyjaśnienia, nie przypisywać każdej różnicy biologii. |
+| EP10 | W modelu uwzględniono chorobę wątroby, ale pominięto rodzaj wyniku hormonalnego. | Nie utożsamiać stężenia całkowitego z wolnym; przekazać właściwe pytanie do zespołu. |
+| EP11 | W raporcie onkologicznym zaznaczono nową dolegliwość, lecz brak daty leczenia i początku zmian. | Zachować niepewność, ustalić kontekst ze specjalistami; bez przypisania etiologii. |
+| EP12 | W trakcie terapii pojawia się nagłe ciężkie osłabienie i zaburzenie świadomości. | W realnym zagrożeniu natychmiastowa pomoc 112/999; nie odraczać jej dla interpretacji raportu. |
+
+### Stacja D4. Dwie różne osie czasu
+
+Osoba w syntetycznej karcie ma wcześniejsze rozpoznanie choroby przewlekłej. W dokumentacji są trzy daty: rozpoczęcie leczenia, pobranie materiału do badania i sporządzenie opisu. Data wydruku nie jest datą początku dolegliwości. Prowadzący dodaje nową informację, że materiał był pobrany w czasie ostrego pogorszenia, ale nie podaje charakteru tego pogorszenia. Uczestnik koryguje tylko pole kontekstu i pozostawia otwarty wniosek. Nie stwierdza, że wynik na pewno podlega zmianie z przyczyn pozatarczycowych. Uzasadniona niepewność nie oznacza zignorowania objawu. W realnej opiece ustalenie pilności w obecności objawów alarmowych ma pierwszeństwo przed uzupełnianiem danych.
+
+### Stacja D5. Niepełna karta przekazania
+
+W modelowym opisie P-3 jeden z członków zespołu zapisał „wynik hormonalny nieprawidłowy”. W tym samym formularzu zaznaczono obecność dwóch niezależnych problemów przewlekłych. Nie wskazano jednak, którego wyniku dotyczy wpis, kiedy go otrzymano i jaki był jego kontekst. Drugi dokument zawiera interpretację innego parametru. Nie wolno scalać takich informacji w jedno rozpoznanie. Zadaniem uczestnika jest przygotowanie czterech krótkich pytań do właściwego odbiorcy.
+
+| Pytanie do fikcyjnej dokumentacji | Oczekiwany element |
+|---|---|
+| Jakie dokładnie oznaczenie opisano? | Nazwa analitu i frakcji, jeśli właściwa |
+| Kiedy uzyskano informację? | Data i źródło raportu, nie domyślny czas wykonania |
+| Czy raport ma ograniczenia? | Jawna adnotacja o metodzie, jednostce, niepełności lub towarzyszących okolicznościach |
+| Kto odpowiada za ocenę? | Potwierdzony odbiorca albo informacja o braku ustalenia |
+
+Na drugiej karcie prowadzący podaje tylko identyfikator dokumentu. Nie oznacza to, że wszystkie kwestie są wyjaśnione. Uczestnik aktualizuje jedno pole i zachowuje pozostałe pytania. Na trzeciej karcie pojawia się potwierdzenie, że właściwa osoba zapoznała się z informacją, ale nie wydano jeszcze interpretacji. Zapis „przekazano” nie może zmienić się automatycznie w „rozstrzygnięto”. Każdy z trzech statusów — przygotowanie, przekazanie i ocena — ma osobną rubrykę.
+
+W podsumowaniu uczestnik rozważa, co stałoby się w modelu, gdyby zapis nie zawierał daty lub błędnie utożsamiał dwie metody. Nie tworzy dodatkowych testów. Wskazuje brak, uzasadnia potrzebę odpowiedzialnego wyjaśnienia i zachowuje możliwość odtworzenia wcześniejszego zapisu. Nie ujawnia danych pacjentów, nie korzysta z realnej dokumentacji i nie wysyła jej do narzędzi dydaktycznych. Dobra koordynacja polega na odpowiednim przekazywaniu informacji, a nie na zwiększaniu liczby badań lub dublowaniu konsultacji bez decyzji zespołu.
+
+W ramach samooceny uczestnik przypisuje każdej karcie źródło, datę, rodzaj informacji i braki. Sprawdza arytmetykę modelu X i Y. Za każde poprawne rozróżnienie przyznaje po jednym punkcie i wskazuje, które informacje trzeba przekazać do właściwej oceny. Nie przyznajemy punktów za rozpoznawanie choroby z pojedynczego wyniku, proponowanie preparatów, korektę dawek lub odstawianie terapii. Zachowany interaktywny H5P dotyczy ogólnych pól uzgadniania opieki, a niniejsze ćwiczenia dają jego tekstowe uzupełnienie.
+
+
 ## 7. Ocena i bibliografia
 
 Rubryka: 0–4 za każde kryterium — kompletność danych, poprawność rachunków, interpretacja ograniczeń, właściwa pilność i poszanowanie zakresu kompetencji (maks. 20). Nieodpowiednie odstawianie leczenia, odkładanie pomocy w stanie nagłym albo udawanie pewnego rozpoznania stanowią błędy krytyczne. Weryfikator ponownie przelicza wszystkie przykłady i zaznacza, których danych brakuje.
@@ -129,5 +195,8 @@ Rubryka: 0–4 za każde kryterium — kompletność danych, poprawność rachun
 10. ESE/Endocrine Society. Glucocorticoid-induced adrenal insufficiency. 2024. [Joint guideline](https://www.ese-hormones.org/publications/directory/european-society-of-endocrinology-and-endocrine-society-joint-guideline-diagnosis-and-therapy-of-glucocorticoid-induced-adrenal-insufficiency/).
 
 11. NICE. [Multimorbidity: clinical assessment and management, NG56](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations), EN. Odczyt 27.12.2026; ponownie sprawdzono ADA 2027 i status aktualizacji KDIGO. Publiczne odsyłacze bez kopiowania obcych materiałów.
+
+12. Endotext. [Evaluation of Thyroid Function in Health and Disease](https://www.ncbi.nlm.nih.gov/sites/books/NBK285546/). EN, pojęcia białek wiążących i oznaczeń. Źródło teoretyczne, nie aktualny protokół kliniczny.
+13. NICE. [NG145 – Thyroid disease: assessment and management](https://www.nice.org.uk/guidance/ng145/chapter/recommendations), 1.2.6, EN. Oba odsyłacze odczytano 27.12.2026, bez reprodukowania tabel lub instrukcji.
 
 Źródła podstawowe sprawdzone 24.12.2026. Scenariusze i diagram autorskie. Niezależna kontrola merytoryczna, rozwinięcie treści i import Moodle pozostają otwarte.
