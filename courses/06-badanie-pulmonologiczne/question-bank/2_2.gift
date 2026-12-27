@@ -1,0 +1,71 @@
+::PULM_2_02_KOTWICA_01::Jak zakodowano A1 {
+=K3 A#Podano rozumienie wszystkich bez legendy
+~K1 A#Nie tylko tytuł
+~Brak danych#Opis jest pełny
+}
+
+::PULM_2_02_KOTWICA_02::Jak zakodowano A3 {
+=K3 B#Rozumienie po legendzie według B
+~K3 A#A nie ma tego warunku
+~K1 B#Opis wszystkich pól
+}
+
+::PULM_2_02_KOTWICA_03::Co oznacza A5 {
+=Nieustalone C#Komentarz o grafice nie odpowiada pytaniu C
+~K3#Pozytywna opinia nie dowodzi czytelności
+~K1#Nie podano opisu pól
+}
+
+::PULM_2_02_KOTWICA_04::Co oznacza A6 {
+=Odmowę#Odpowiedź nie została udzielona z wyboru
+~K1#Odmowa nie oznacza niskiej czytelności
+~K3#Nie ma oceny czytelności
+}
+
+::PULM_2_02_KOTWICA_05::Która karta ma pełne Z oraz K1 {
+=B2#Wszystkie pola oraz tylko T zrozumiane
+~B3#Z jest niepełne
+~B6#C nie podano
+}
+
+::PULM_2_02_KOTWICA_06::Czy papier jako P przesądza czytelność C {
+=Nie#B1 i B3 mają różne C
+~Tak zawsze#Preferencja nie określa C
+~Tak przy pełnym Z#Z jest innym polem
+}
+
+::PULM_2_02_KOTWICA_07::Co zmieniło się między t1 i t2 {
+=Zapisana kotwica#Definicja objęła szczegóły
+~Wersja planszy#Obie mają v1
+~Zapisany opis głównej treści#Opis brzmiał tak samo
+}
+
+::PULM_2_02_KOTWICA_08::Czy t2 i t3 dowodzą jednej przyczyny zmiany opisu {
+=Nie#Nie kontrolowano innych wpływów
+~Tak tylko plansza#Zmiana wersji nie dowodzi przyczyny
+~Tak tylko kotwica#Kotwica zapisana tak samo
+}
+
+::PULM_2_02_KOTWICA_09::Czego dotyczy Q2 {
+=Najtrudniejszej z trzech plansz#To dokładny zakres Q2
+~Ostatniej planszy#To Q1
+~Całego katalogu#To Q3
+}
+
+::PULM_2_02_KOTWICA_10::Czy K3 w Q1 rozstrzyga Q2 {
+=Nie#Najtrudniejsza ocena może być inna
+~Tak zawsze#Inny zakres pytania
+~Tak przy D3#Q2 brak danych
+}
+
+::PULM_2_02_KOTWICA_11::Który status ma Q3 w D4 {
+=Odmowa#Zapisano odmowę
+~K1#Odmowa nie jest oceną
+~Brak danych bez wyjaśnienia#Znamy status
+}
+
+::PULM_2_02_KOTWICA_12::Czy większa liczba K3 po zmianie formularza sama dowodzi zmiany zdolności {
+=Nie#Zmiana definicji może zmieniać porównywalność
+~Tak przy każdej wersji#Wersje mają inne kotwice
+~Tak dzięki kompletnym polom#Komplet pól nie rozstrzyga
+}
