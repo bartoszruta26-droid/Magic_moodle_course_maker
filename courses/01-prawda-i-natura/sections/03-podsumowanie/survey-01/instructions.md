@@ -16,7 +16,7 @@ Pomyśl przede wszystkim o tym, czy materiały wspierały samodzielną analizę,
 
 ## Dla prowadzącego: dobór narzędzia i interpretacja
 
-Natywna aktywność Survey udostępnia gotowe instrumenty, m.in. COLLES lub ATTLS [1]. Na zakończenie kursu ankieta COLLES w wariancie dotyczącym rzeczywiście doświadczanego środowiska uczenia się (o ile ten wariant jest dostępny w wersji Moodle) jest zasadnym wyborem: pytamy o praktykę uczenia się, nie o zgodę z konkretną doktryną. Nie modyfikuj gotowych pytań tego instrumentu. Jeśli potrzebujemy własnych pytań, właściwą osobną aktywnością może być Feedback; nie przedstawiaj ich jako zwalidowanej ankiety COLLES.
+Natywna aktywność Survey w starszych wersjach Moodle (zob. zgodność wersji niżej) udostępnia gotowe instrumenty, m.in. COLLES lub ATTLS [1]. Na zakończenie kursu ankieta COLLES w wariancie dotyczącym rzeczywiście doświadczanego środowiska uczenia się (o ile ten wariant jest dostępny w wersji Moodle) jest zasadnym wyborem: pytamy o praktykę uczenia się, nie o zgodę z konkretną doktryną. Nie modyfikuj gotowych pytań tego instrumentu. Jeśli potrzebujemy własnych pytań, właściwą osobną aktywnością może być Feedback; nie przedstawiaj ich jako zwalidowanej ankiety COLLES.
 
 Przed włączeniem ankiety potwierdź:
 - wersję Moodle i dostępność modułu Survey oraz właściwego języka;
@@ -84,6 +84,19 @@ Na odrębnej instancji testowej z fikcyjnymi rolami należy sprawdzić, czy ucze
 
 Zaprojektuj dla prowadzącego rejestr: problem dydaktyczny, źródło sygnału, zaplanowana korekta, odpowiedzialność, sposób oceny w następnej edycji. Najpierw należy określić, czy potrzebne jest ulepszenie samego materiału, komunikacji, czy dostępności. Formularz ankiety pozostaje formularzem: nie zastępuj go H5P z automatycznym punktowaniem. Interaktywne ćwiczenia w sekcji podsumowania pełnią odrębny cel dydaktyczny.
 
+## Zgodność modułu z wersją Moodle — decyzja przed konfiguracją
+
+Dokumentacja [Moodle 5.0, Feature removals (MDL-82457)](https://moodledev.io/general/releases/5.0) [6] potwierdza, że Survey usunięto z rdzenia od wersji 5.0. [Oficjalne informacje o aktualizacji](https://docs.moodle.org/500/en/Upgrading_to_Moodle_5.0) [7] również wymieniają tę aktywność wśród usuniętych modułów. W oryginalnym programie kursu pozostaje nazwa Survey jako zapis historycznego projektu. Nie znamy wersji docelowej instalacji i nie zmieniamy konfiguracji ani nie migrujemy istniejących danych.
+
+| Stan platformy | Kolejny krok do uzgodnienia z prowadzącym |
+|---|---|
+| Starsza wersja z dostępnym Survey | Potwierdzić typ, język, role i sposób przekazywania informacji o prywatności. |
+| Moodle 5.x bez modułu Survey | Rozważyć odrębny autorski Feedback, nie nazywając go standaryzowaną ankietą COLLES. |
+| Nieznana wersja lub dostępność modułu | Oznaczyć brak potwierdzenia i sprawdzić instalację przed importem. |
+| Dotychczasowe odpowiedzi wymagające zachowania | Przed planowaną aktualizacją ustalić uprawniony zakres zabezpieczenia danych, bez ujawniania ich treści. |
+
+W sześciu fikcyjnych przypadkach: A1 — stara instrukcja nie gwarantuje obecności modułu; A2 — zmiana modułu nie gwarantuje zachowania właściwości instrumentu; A3 — widoczność zestawienia nie dowodzi pełnej anonimowości; A4 — powtórne wysłanie formularza może oznaczać kolejny rekord, nie kolejną osobę; A5 — brak danych nie jest wynikiem negatywnym; A6 — niedostępność ankiety nie stanowi podstawy do obniżenia oceny za wiedzę. Prowadzący zapisuje właściwą decyzję organizacyjną dla każdej karty i plan testu ze sztucznymi danymi. Nie wymagamy udziału rzeczywistych studentów ani ich deklaracji światopoglądowych. Pozostałe interaktywne materiały H5P sekcji podsumowania zachowują odrębny cel dydaktyczny.
+
 ## Źródła techniczne
 
 1. MoodleDocs. Survey activity (Moodle 4.3) [Internet]. [cyt. 24.12.2026]. https://docs.moodle.org/403/en/Survey_activity
@@ -92,5 +105,8 @@ Zaprojektuj dla prowadzącego rejestr: problem dydaktyczny, źródło sygnału, 
 3. MoodleDocs. [Using Survey (4.5)](https://docs.moodle.org/405/en/Survey_report), EN, dostęp 27.12.2026.
 4. MoodleDocs. [Feedback settings (5.1)](https://docs.moodle.org/501/en/Feedback_settings), EN, dostęp 27.12.2026.
 5. MoodleDocs. [Feedback FAQ (4.0)](https://docs.moodle.org/400/en/Feedback_FAQ), EN, dostęp 27.12.2026. Informacje wersjonowane, do porównania z docelową instalacją.
+
+6. Moodle Developer Resources. [Moodle 5.0: Feature removals](https://moodledev.io/general/releases/5.0), EN, dostęp 27.12.2026.
+7. MoodleDocs. [Upgrading to Moodle 5.0: Removed plugins](https://docs.moodle.org/500/en/Upgrading_to_Moodle_5.0), EN, dostęp 27.12.2026.
 
 **Warunek gotowości:** konfiguracja aktywności i próba na testowej roli uczestnika w docelowej wersji Moodle pozostają do wykonania. Instrukcja nie potwierdza importu, anonimowości ani uruchomienia ankiety.
