@@ -91,6 +91,31 @@ Zespołom przydzielamy trzy fikcyjne opisy: tekst przetłumaczony do pracowni dy
 
 Uczestnik porównuje nagłówki paragrafu 36 w angielskiej i hiszpańskiej wersji oficjalnej konstytucji. Przygotowuje polski opis tego, czego paragraf dotyczy, bez odtwarzania długich fragmentów. W drugim kroku odnotowuje, że tłumaczenie informacyjne dokumentu soborowego nie jest księgą do sprawowania sakramentu. Prowadzący ocenia zgodność zakresu, daty i metryki, nie proponuje żadnej zmiany obrzędu. Dotychczasowy H5P pozostaje powiązany z czterema polami tematu; nowe stacje rozbudowują alternatywę tekstową. Do recenzji teologicznej i kanonistycznej.
 
+## 7. Pracownia D — dziedzictwo obrządku i Kościół sui iuris
+
+W Kodeksie Kanonów Kościołów Wschodnich [CCEO, kan. 27–28](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html) [7] określenie Kościoła sui iuris odnosi się do wspólnoty wiernych złączonej hierarchią zgodnie z prawem i uznanej jako taka przez najwyższą władzę Kościoła. Obrządek opisany w kan. 28 obejmuje szersze dziedzictwo liturgiczne, teologiczne, duchowe i dyscyplinarne powiązane z kulturą oraz dziejami. Z tego rozróżnienia wynika, że nie wolno utożsamiać samego języka liturgii, nazwy tradycji, nazwy lokalnej wspólnoty i jej statusu prawnego. Powyższy opis jest parafrazą, nie zatwierdzonym przekładem kanonów.
+
+Podczas [audiencji generalnej 16 grudnia 2026](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html) [8] Leon XIV omówił dekret soborowy *Orientalium Ecclesiarum*, przypominając o szacunku dla bogactwa tradycji wschodnich. Audiencja stanowi współczesne źródło katechetyczne do lektury soborowego nauczania, nie zastępuje jednak tekstu kanonów, nie ustanawia samodzielnie przynależności kościelnej uczestnika i nie nadaje uprawnień do posług. W analizie porównujemy funkcję źródła, jego datę oraz zakres.
+
+### Stacja D1. Trzy typy dokumentów
+
+Prowadzący daje fikcyjne metryki trzech materiałów: tekst kanonu, wypowiedź katechetyczną oraz lokalny przewodnik o tradycji. Uczestnik przypisuje pytanie do odpowiedniego dokumentu. „Jak określono obrządek?” wymaga odczytania kan. 28 i kontekstu kodeksu. „Na który temat zwrócono uwagę w audiencji?” wymaga wypowiedzi papieskiej. „Jak opisano dostępność wydarzenia?” dotyczy przewodnika. W żadnym dokumencie nie szukamy uprawnień konkretnej osoby bez właściwego źródła. Nie odtwarzamy celebracji, nie przygotowujemy instrukcji sprawowania sakramentów.
+
+### Stacja D2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| RL13 | Dziedzictwo obrządku sprowadzono do języka celebracji. | Odczytać pełniejszy zakres kan. 28, odróżnić język od tradycji. |
+| RL14 | Ulotka nazywa tradycję jednym określonym Kościołem sui iuris. | Rozdzielić oba pojęcia; sprawdzić właściwe źródło statusu. |
+| RL15 | Współczesną audiencję nazwano nowym kodeksem prawa. | Odróżnić katechezę od tekstu normatywnego. |
+| RL16 | Przekład roboczy kanonu przedstawiono jako oficjalny tekst łaciński. | Podać wersję źródła oraz charakter tłumaczenia. |
+| RL17 | Estetyczną preferencję uczestnika uznano za osąd godności tradycji. | Rozdzielić gust od szacunku wobec prawnie uznanych obrządków. |
+| RL18 | Uczestnika proszono o ujawnienie przynależności lub historii sakramentalnej. | Zastąpić zadanie analizą fikcyjnego dokumentu; chronić prywatność. |
+
+### Stacja D3. Audyt metryki
+
+W 16 modelowych kartach 11 wskazuje rodzaj źródła, 12 datę, 8 obydwie rubryki. Obie: 50%; co najmniej jedna: 15/16 = 93,75%; jedna nie ma żadnej. Nie jest to ocena wartości tradycji, prawowitości celebracji ani wiary uczestników. Po dwa punkty za każdą kartę, cztery za rachunek i wyjaśnienie ograniczenia. Dotychczasowy H5P pozostaje bez zmian; dodatkowe karty rozszerzają tekstową alternatywę i nie nadają kompetencji liturgicznych. Recenzja teologiczna i kanonistyczna pozostaje otwarta.
+
 ## Źródła
 
 1. KKK. [Liturgical Diversity and the Unity of the Mystery](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2.html), 1200–1209, EN.
@@ -100,5 +125,8 @@ Uczestnik porównuje nagłówki paragrafu 36 w angielskiej i hiszpańskiej wersj
 
 5. Sobór Watykański II. [Sacrosanctum Concilium, nr 36](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_sp.html), ES.
 6. Kongregacja Kultu Bożego i Dyscypliny Sakramentów. [Dekret wykonujący dyspozycje kan. 838 KPK, 22.10.2021](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/10/22/211022b.html), EN.
+
+7. Jan Paweł II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), kan. 27–28, LA.
+8. Leon XIV. [Audiencja generalna: Orientalium Ecclesiarum](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), 16.12.2026, PL; katecheza, nie zmiana kodeksu.
 
 Źródła odczytano 27.12.2026; odsyłacze bez reprodukcji materiałów źródłowych.
