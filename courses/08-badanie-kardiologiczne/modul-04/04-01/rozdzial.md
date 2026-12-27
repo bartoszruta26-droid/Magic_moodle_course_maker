@@ -28,10 +28,56 @@ Przy powiększeniu cyfrowym wykresu może zmienić się wielkość widocznego ś
 
 Terminy te odnoszą się do odrębnych właściwości sygnału. Rytm dotyczy czasowej organizacji aktywności, oś opisuje kierunkowy aspekt sygnału w określonym ujęciu, a odstęp dotyczy różnicy czasu między zdefiniowanymi punktami. [AHA/ACCF/HRS – interpretacja EKG, część IV](https://www.ahajournals.org/doi/full/10.1161/CIRCULATIONAHA.108.191096) [4] omawia m.in. zagadnienia pomiaru odstępów i ograniczenia wartości referencyjnych. Uczestnik nie odczytuje rytmu ani osi rzeczywistego EKG, nie stosuje progów klinicznych i nie ustala leczenia. Analiza modelu skupia się na rozróżnieniu rodzaju informacji. W realnej sytuacji nagłego silnego bólu w klatce, ciężkiej duszności lub utraty świadomości natychmiastowa pomoc 112/999 jest ważniejsza niż kompletność raportu.
 
+
+### Dwa czasy i dwie różne wersje
+
+Porządkowanie raportów wymaga rozróżnienia czasu rejestracji, czasu sporządzenia opisu i czasu udostępnienia. W modelowym zestawie plików kolejność nazw nie przesądza, który zapis przedstawia wcześniejszy moment. Zmienione formatowanie dokumentu może być tylko zmianą wersji raportu, a nie nowym badaniem. Odróżnia się identyfikator rejestracji od identyfikatora dokumentu sprawozdawczego. Jeśli nie ma danych pozwalających je połączyć, odnotowuje się brak. W szkoleniu nie korzystamy z rzeczywistych dokumentów ani kodów pacjentów; nie kopiujemy identyfikatorów z systemów medycznych.
+
+| Pole | Modelowy zapis | Co z niego wynika |
+|---|---|---|
+| Identyfikator badania | M-01 (fikcyjny) | Pozwala odnieść wersje dokumentu do jednego modelowego zdarzenia |
+| Czas rejestracji | 09:00 | Nie musi być czasem powstania opisu |
+| Czas opisu | 09:12 | Nie dowodzi wykonania kolejnego badania |
+| Wersja | R2, po korekcie | Wskazuje wersję opisu; trzeba znać zakres korekty |
+| Status | Wstępny, do weryfikacji | Nie jest zatwierdzonym wynikiem |
+| Ograniczenia | Nieustalona jakość fragmentu | Nie można dopisać oceny prawidłowej |
+
+Odbiorca może odczytywać dokument w czasie innym niż moment jego opracowania. W materiałach kursowych powinno być jasne, do którego zdarzenia odnosi się każda informacja. Zapis „nowszy EKG” może być błędnym skrótem, jeżeli chodzi o aktualizację opisu wcześniejszego badania. Porządkujemy chronologię, lecz nie oceniamy na podstawie tych dat, czy rzeczywiste działania medyczne były prawidłowe.
+
+### Rytm, odstęp, odcinek i oś jako niezależne pojęcia
+
+W ćwiczeniu uczymy się odróżniać słowa opisujące różne cechy raportu. Odstęp czasowy między określonymi punktami nie jest tym samym co długość samego wyróżnionego odcinka diagramu. Rytm opisuje organizację aktywności, a oś jest pojęciem kierunkowym. Zawarta w historycznej publikacji AHA/ACCF/HRS [4] dyskusja o trudnościach oceny odstępów pokazuje, że sposób określenia punktów odniesienia i warunki pomiaru mają znaczenie. Nie stosujemy norm klinicznych ani poprawek związanych z rytmem do rzeczywistych danych. Nie obliczamy parametrów układu krążenia z przykładów literowych.
+
+W modelu A opisano odstęp pomiędzy znacznikami P i R na umownej osi edukacyjnej, na której znajdują się litery P, Q, R, S. Litery nie odwzorowują załamków EKG. W modelu B rozpatrujemy kierunek strzałki na kartce, bez związku z osią elektryczną serca. W modelu C mamy chronologię dwóch zdarzeń tekstowych, bez zapisu sygnału. Każdy model uczy odrębnego rodzaju rozumowania. Nie należy łączyć ich w jeden wniosek diagnostyczny.
+
+### Właściwa reakcja na nową informację
+
+Kontekst kliniczny ma znaczenie także wtedy, gdy raport nie rozstrzyga przyczyny. Wytyczna dotycząca ostrych zespołów wieńcowych ACC/AHA i współautorów z 2025 r. [5] podkreśla potrzebę szybkiej oceny klinicznej i uwzględnienia zmian stanu osoby, gdy pierwszy zapis nie rozstrzyga problemu. Nie przedstawiamy harmonogramu powtarzania badań, kryteriów diagnostycznych ani leczenia. Na potrzeby kursu ważna jest jedna zasada: wcześniejszy opis bez potwierdzonej nieprawidłowości nie unieważnia nowego zagrożenia. W sytuacji nagłego silnego bólu w klatce piersiowej, ciężkiej duszności lub utraty świadomości natychmiastowa pomoc (112/999 w Polsce) jest ważniejsza niż zakończenie dokumentacji. Decyzja o dalszej diagnostyce należy do właściwego personelu.
+
+| Fikcyjna informacja | Status w dokumentacji |
+|---|---|
+| Opis sprzed miesiąca bez istotnych nieprawidłowości według autora | Historia, nie wynik aktualnej oceny |
+| Opis aktualny wstępny | Wynik do weryfikacji, nie rozstrzygnięcie |
+| Brak opisu jednej części zapisu | Ocenialność nieustalona |
+| Nowe ciężkie objawy | Natychmiastowa pomoc w rzeczywistym zdarzeniu, nie czekanie na raport |
+
+```mermaid
+flowchart TD
+ A["Fikcyjne dokumenty"] --> B["Ustal zdarzenie i czas rejestracji"]
+ B --> C["Ustal wersję i status opisu"]
+ C --> D["Porównaj zakres i ograniczenia"]
+ D --> E{"Nowa informacja alarmowa?"}
+ E -->|Tak| F["W realnej sytuacji natychmiastowa pomoc"]
+ E -->|Nie| G["Zapisz zakres, braki i odpowiedzialność"]
+```
+
+Alternatywa tekstowa: najpierw identyfikujemy zdarzenie, potem czas i status raportu, porównujemy ich zakres. Informacja alarmowa zmienia priorytet; nie oczekujemy na zakończenie ćwiczenia. Ten schemat nie jest algorytmem diagnozy ani sposobem wyboru leczenia.
+
 ## Źródła
 
 1. AHA. [Electrocardiogram](https://www.heart.org/en/health-topics/heart-attack/diagnosing-a-heart-attack/electrocardiogram), EN.
 2. NHS. [Electrocardiogram](https://www.nhs.uk/tests-and-treatments/electrocardiogram/), EN.
 3. AHA/ACCF/HRS. [Recommendations for the Standardization and Interpretation of the ECG: Part I](https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.106.180200), 2007, EN.
 4. AHA/ACCF/HRS. [Recommendations for Standardization and Interpretation of the ECG: Part IV](https://www.ahajournals.org/doi/full/10.1161/CIRCULATIONAHA.108.191096), 2009, EN.
+5. ACC/AHA/ACEP/NAEMSP/SCAI. [2025 Guideline for the Management of Patients With Acute Coronary Syndromes](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309), EN. Źródło dotyczące potrzeby właściwej i szybkiej oceny klinicznej; nie reprodukujemy zaleceń terapeutycznych.
 Odsyłacze odczytano 27.12.2026, bez kopiowania grafik i niepotwierdzonych licencji. Materiał do recenzji.

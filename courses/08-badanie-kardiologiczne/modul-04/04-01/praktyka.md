@@ -22,3 +22,39 @@ Na modelowej siatce długość odcinka A wynosi 5 pól, a przypisany umowny czas
 | KG6 | W scenariuszu nagłe ciężkie pogorszenie i oczekiwanie na raport. | W realnym zagrożeniu natychmiastowa pomoc 112/999. |
 
 [H5P — skala i ograniczenia EKG](metadane.h5p): cztery pola i trzy zadania z wyjaśnieniami. Alternatywa tekstowa: model i karty powyżej. Nie prowadzi do oceny klinicznej człowieka.
+
+## Stacja D. Trzy dokumenty i jedno zdarzenie
+
+Prowadzący rozkłada trzy karty. M-01 R1: rejestracja 09:00, opis 09:12, stan wstępny. M-01 R2: rejestracja 09:00, opis 09:33, skorygowano nazwę dokumentu. M-02 R1: rejestracja 10:00, opis 10:15, brak potwierdzenia jakości fragmentu. Wszystkie numery i godziny są fikcyjne. Nie istnieje odpowiadający im zapis EKG.
+
+Przyporządkuj dokumenty do zdarzeń i zaznacz, gdzie pojawiła się nowa wersja opisu. Rozwiązanie: trzy dokumenty dotyczą dwóch zdarzeń, a R2 pierwszego zdarzenia nie jest dowodem nowej rejestracji. Nie można uznać, że stan organizmu zmienił się pomiędzy godzinami sporządzenia opisów. W drugim zdarzeniu pozostawiamy brak informacji o jakości.
+
+### Cztery rachunki organizacyjne
+
+| Rachunek | Rozwiązanie |
+|---|---|
+| Od 09:00 do 09:12 | 12 minut |
+| Od 09:12 do 09:33 | 21 minut (odstęp między opisami, nie badaniami) |
+| Od 09:00 do 10:00 | 60 minut pomiędzy modelowymi rejestracjami |
+| Ile dokumentów przypada na dwa zdarzenia? | 3/2 = 1,5 dokumentu na zdarzenie |
+
+To jedynie metadane papierowego modelu, a nie dopuszczalne terminy kliniczne, miary rytmu lub wskazówki do powtarzania EKG. Nie oceniamy opieki przez porównywanie tych liczb z normami lub standardami czasowymi.
+
+## Stacja E. Wersja, jednostka, miejsce odniesienia
+
+Na umownej osi zaznaczono cztery znaczniki A=2, B=5, C=9 i D=12. Wartości są wyrażone w fikcyjnych jednostkach, niezwiązanych z milisekundami, napięciem, zmianami fizjologicznymi czy zapisem EKG. Oblicz odległości po osi AB=3, BC=4, CD=3 i AD=10. Druga osoba sprawdza rachunek: 3+4+3=10. Jeśli usuniemy znacznik C, nie da się ustalić BC ani CD; wciąż można obliczyć AD z dostępnych wartości. Nie rekonstruuj brakującego znacznika przez dzielenie odcinka na połowy. Nie korzystamy z figur imitujących kliniczny zapis.
+
+| Karta | Dane w scenariuszu | Klucz |
+|---|---|---|
+| KG7 | R1 i R2 mają wspólny identyfikator zdarzenia oraz ten sam czas rejestracji. | Sprawdzić wersję, nie liczyć automatycznie dwóch badań. |
+| KG8 | Dwa dokumenty mają ten sam tytuł, ale różne identyfikatory zdarzeń. | Nie utożsamiać ich; zachować osobne wpisy. |
+| KG9 | Pozioma oś ma oznaczenia literowe, nie ma jednostki klinicznej. | Obliczać tylko modelowe różnice; nie podawać wartości medycznych. |
+| KG10 | Z usuniętego znacznika wyliczono wartość „średnią”. | Nie wypełniać braku domysłem. |
+| KG11 | Stary raport został błędnie opisany jako aktualna ocena. | Rozdzielić metrykę czasową i aktualny status. |
+| KG12 | Do wcześniejszej karty dodano nagły silny ból w klatce i duszność. | W realnym przypadku natychmiastowa pomoc 112/999, bez czekania na opis. |
+
+## Stacja F. Komunikat przekazania
+
+Wybierz kartę M-01 R2 i zapisz trzy zdania: „Dokument jest drugą wersją opisu tego samego modelowego zdarzenia. Wskazany czas rejestracji pozostaje 09:00, zmieniła się wersja dokumentu. Zakres korekty dotyczy nazwy, nie potwierdzono ponownej rejestracji”. Odbiorca próbuje odtworzyć z tych zdań identyfikator, metrykę i status. W razie braku informacji prosi o wyjaśnienie, nie rozstrzyga prawidłowości zapisu.
+
+Na osobnym arkuszu wypełnij pola: co wiem, skąd wiem, czego nie wiem, co przekazuję właściwej osobie. Chronimy prywatność: w realnym kontekście dostęp i przekazywanie dokumentacji podlega odrębnym zasadom. W tym kursie nie korzystamy z prawdziwych danych i nie wysyłamy dokumentacji mediom społecznościowym ani zewnętrznym narzędziom. Nie proponujemy zmiany leków, dodatkowych badań, techniki rejestracji ani indywidualnych zaleceń.
