@@ -51,9 +51,46 @@ Przykład: zamiast „forum nie działało” można napisać „w dyskusji o pr
 
 Nie interpretuj braku odpowiedzi jako niezadowolenia lub zadowolenia. W fikcyjnej grupie 20 osób odpowiedziało 12, czyli 12/20 × 100% = 60%. To frekwencja ankiety, nie odsetek osób zadowolonych. Przed wyciąganiem wniosków odnotuj liczebność, brakujące odpowiedzi, kontekst grupy i ograniczenia. Nie publikuj jednostkowych odpowiedzi bez odpowiedniego upoważnienia. 
 
+## Pracownia prowadzącego — od odpowiedzi do poprawy kursu
+
+Wykorzystaj opis raportowania [Survey w Moodle 4.5](https://docs.moodle.org/405/en/Survey_report) [3] oraz dokumentację [Feedback settings 5.1](https://docs.moodle.org/501/en/Feedback_settings) [4] wyłącznie jako pomoc przy weryfikacji docelowej wersji. Survey jest odrębnym instrumentem o gotowej strukturze. Feedback umożliwia tworzenie własnych pytań; wybór opcji ograniczającej widoczność nazw użytkowników nie jest sam w sobie dowodem pełnej anonimowości. Dokumentacja [Feedback FAQ](https://docs.moodle.org/400/en/Feedback_FAQ) [5] wskazuje, że w niektórych konfiguracjach z zalogowanymi użytkownikami identyfikator nadal jest przechowywany. Przed przekazaniem uczestnikom informacji o prywatności należy sprawdzić właściwości faktycznej instalacji.
+
+### Warsztat A. Różne mianowniki, różne wnioski
+
+W osobnym, fikcyjnym formularzu informacyjnym (nie COLLES) planowana grupa liczyła 24 osoby. Złożono 18 odpowiedzi, ale tylko 15 zawierało odpowiedź na konkretne opcjonalne pytanie o czytelność materiału. Dziewięć z tych piętnastu osób wskazało, że materiał był czytelny. Oblicz i podpisz każdą wartość:
+
+| Pytanie | Rachunek | Wynik |
+|---|---|---|
+| Jaki odsetek grupy złożył formularz? | 18/24 × 100% | 75% |
+| Jaki odsetek złożonych formularzy zawiera odpowiedź na wybrane pytanie? | 15/18 × 100% | 83,3% |
+| Jaki odsetek ważnych odpowiedzi na pytanie był pozytywny? | 9/15 × 100% | 60% |
+
+Żaden z wyników nie pozwala stwierdzić, że 60% całej grupy uznało materiał za czytelny. Dziewięć potwierdzonych odpowiedzi nie jest dowodem poglądów pozostałych osób. W raporcie pozostaw obok odsetków także liczebności. Jeżeli odpowiedzi było niewiele lub grupa jest mała, nie ujawniaj kombinacji cech, które mogłyby umożliwić rozpoznanie konkretnych uczestników. Pracuj wyłącznie na powyższym zestawie sztucznych liczb.
+
+### Warsztat B. Sześć kart decyzji
+
+| Karta | Błąd w projekcie ewaluacji | Korekta |
+|---|---|---|
+| AN1 | Prawidłowość wiary ma być oceniana za pomocą ankiety środowiska nauki. | Zachować odrębny cel ewaluacji dydaktycznej; nie oceniać przekonań. |
+| AN2 | Zmieniono pytania gotowego instrumentu, pozostawiając nazwę COLLES. | Nie modyfikować instrumentu; własne pytania opracować jako odrębny Feedback. |
+| AN3 | Opcja bez nazw została nazwana pełną anonimowością. | Sprawdzić dostęp do danych, ustawienia rzeczywistej wersji i widoczność identyfikatorów; nie składać niepotwierdzonych zapewnień. |
+| AN4 | Brak odpowiedzi przeliczono jako odpowiedź negatywną. | Raportować brak danych i właściwy mianownik oddzielnie. |
+| AN5 | Pojedynczą ostrą uwagę zamieniono w ocenę całej grupy. | Opisać konkretną barierę, zaplanować korektę, sprawdzić ją w kolejnej edycji. |
+| AN6 | Wynik ankiety ma podwyższać ocenę za deklarowaną zgodność z nauczycielem. | Oddzielić ocenę osiągnięć dydaktycznych od informacji zwrotnej i prywatnych poglądów. |
+
+### Plan niezrealizowanego jeszcze pilotażu
+
+Na odrębnej instancji testowej z fikcyjnymi rolami należy sprawdzić, czy uczestnik otrzymuje czytelną informację przed otwarciem ankiety, czy może korzystać z klawiatury, czy rola uczestnika nie widzi odpowiedzi innych osób oraz czy raport jest dostępny wyłącznie zgodnie z przydzielonymi uprawnieniami. Wymagania te są kryteriami do potwierdzenia, nie wynikiem zrealizowanego testu. Sprawdź również komunikat po wysłaniu, zachowanie pustych odpowiedzi tam, gdzie są dozwolone, oraz to, czy prezentowane wyniki nie zdradzają prywatnych informacji. Nie wykorzystuj prawdziwych kont uczestników.
+
+Zaprojektuj dla prowadzącego rejestr: problem dydaktyczny, źródło sygnału, zaplanowana korekta, odpowiedzialność, sposób oceny w następnej edycji. Najpierw należy określić, czy potrzebne jest ulepszenie samego materiału, komunikacji, czy dostępności. Formularz ankiety pozostaje formularzem: nie zastępuj go H5P z automatycznym punktowaniem. Interaktywne ćwiczenia w sekcji podsumowania pełnią odrębny cel dydaktyczny.
+
 ## Źródła techniczne
 
 1. MoodleDocs. Survey activity (Moodle 4.3) [Internet]. [cyt. 24.12.2026]. https://docs.moodle.org/403/en/Survey_activity
 2. MoodleDocs. Using Survey (Moodle 4.3) [Internet]. [cyt. 24.12.2026]. https://docs.moodle.org/403/en/Using_Survey
+
+3. MoodleDocs. [Using Survey (4.5)](https://docs.moodle.org/405/en/Survey_report), EN, dostęp 27.12.2026.
+4. MoodleDocs. [Feedback settings (5.1)](https://docs.moodle.org/501/en/Feedback_settings), EN, dostęp 27.12.2026.
+5. MoodleDocs. [Feedback FAQ (4.0)](https://docs.moodle.org/400/en/Feedback_FAQ), EN, dostęp 27.12.2026. Informacje wersjonowane, do porównania z docelową instalacją.
 
 **Warunek gotowości:** konfiguracja aktywności i próba na testowej roli uczestnika w docelowej wersji Moodle pozostają do wykonania. Instrukcja nie potwierdza importu, anonimowości ani uruchomienia ankiety.
