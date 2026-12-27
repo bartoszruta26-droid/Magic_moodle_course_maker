@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NEURO_14_07_FORM_ZDARZENIE_01::W1 opisuje możliwość, ale potwierdzony brak zdarzenia. Jaka klasa {
+=H#Zdarzenie nie nastąpiło.
+~P#P wymaga potwierdzonego zdarzenia.
+~D1#D1 wymaga dotarcia i następstwa.
+}
+
+::NEURO_14_07_FORM_ZDARZENIE_02::W2 potwierdza zdarzenie bez dotarcia. Jaka klasa {
+=P#Zdarzenie nastąpiło przed miejscem docelowym.
+~H#H oznacza brak zdarzenia.
+~D0#D0 wymaga dotarcia.
+}
+
+::NEURO_14_07_FORM_ZDARZENIE_03::W3 dotarło z potwierdzonym brakiem niezgodnego podpisu. Jaka klasa {
+=D0#Dotarcie i potwierdzony brak następstwa.
+~P#P oznacza brak dotarcia.
+~D?#Tu następstwo zostało rozstrzygnięte.
+}
+
+::NEURO_14_07_FORM_ZDARZENIE_04::W5 dotarło, podpis nieopisany. Jaka klasa {
+=D?#Brak informacji o następstwie.
+~D0#Nie potwierdzono braku.
+~D1#Nie potwierdzono wystąpienia.
+}
+
+::NEURO_14_07_FORM_ZDARZENIE_05::B1 ma potwierdzone zdarzenie i nieznane dotarcie. Jaka klasa {
+=U#Dotarcie jest nierozstrzygnięte.
+~P#Nie potwierdzono niedotarcia.
+~D?#Nie potwierdzono dotarcia.
+}
+
+::NEURO_14_07_FORM_ZDARZENIE_06::B3 opisuje możliwość bez informacji o faktycznym wyborze. Czy H jest potwierdzone {
+=Nie#Nie potwierdzono braku zdarzenia.
+~Tak#Brak informacji to nie potwierdzenie.
+~Tak, ponieważ nie ma podpisu#Podpis nie rozstrzyga wcześniejszego etapu.
+}
+
+::NEURO_14_07_FORM_ZDARZENIE_07::C-v1 i C-v2 są jawnie o tym samym zdarzeniu. Ile zdarzeń opisują {
+=Jedno#Wersja to osobny zapis, nie osobne zdarzenie.
+~Dwa#Identyfikator historii jest wspólny.
+~Zero#Zdarzenie zostało potwierdzone.
+}
+
+::NEURO_14_07_FORM_ZDARZENIE_08::W D ile jest kart razem {
+=10#Osiem zdarzeń plus dwie sytuacje H.
+~8#To liczba potwierdzonych zdarzeń.
+~4#To liczba potwierdzonych dotarć.
+}
+
+::NEURO_14_07_FORM_ZDARZENIE_09::W D ile jest potwierdzonych dotarć {
+=4#Dwa D0, jedno D1 i jedno D?.
+~8#To wszystkie potwierdzone zdarzenia.
+~5#U nie potwierdza dotarcia.
+}
+
+::NEURO_14_07_FORM_ZDARZENIE_10::Czy poprawiony później podpis E3 zmienia wcześniejsze zdarzenie D1 na D0 {
+=Nie#Pierwotne następstwo pozostaje opisane.
+~Tak#Późniejszy stan nie kasuje historii.
+~Tak, jeśli stan końcowy zgodny#Stan końcowy nie odtwarza przebiegu.
+}
+
+::NEURO_14_07_FORM_ZDARZENIE_11::Czy puste pole raportu dowodzi błędu pracownika {
+=Nie#Nie znamy przyczyny braku.
+~Tak zawsze#Brak nie identyfikuje przyczyny.
+~Tak, gdy brak dotyczy podpisu#Zakres pola nie przesądza motywu.
+}
+
+::NEURO_14_07_FORM_ZDARZENIE_12::Które pole odróżnia B1 od B2 {
+=Dotarcie#W B1 nieznane, w B2 potwierdzone.
+~Potwierdzony brak zdarzenia#Obie mają potwierdzone zdarzenie.
+~Potwierdzone następstwo#W obu następstwo nieznane.
+}
