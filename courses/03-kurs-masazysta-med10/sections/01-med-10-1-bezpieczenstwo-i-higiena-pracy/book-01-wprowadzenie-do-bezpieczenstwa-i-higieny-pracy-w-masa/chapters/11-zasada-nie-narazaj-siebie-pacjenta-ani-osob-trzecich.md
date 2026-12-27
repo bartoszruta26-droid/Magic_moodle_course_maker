@@ -147,6 +147,26 @@ W rejestrze 18 fikcyjnych przekazań 15 zawiera potwierdzenie odbioru. Spośród
 
 Zaliczenie stacji D i E obejmuje sześć kart po dwa punkty oraz trzy punkty za poprawne proporcje. Nie jest oceną zdolności do wykonywania zawodu ani faktycznego poziomu BHP. Przy rzeczywistym zagrożeniu pierwszeństwo ma odpowiednia natychmiastowa pomoc, nie ukończenie przekazania. Nie wykonujemy żadnych rzeczywistych napraw, pomiarów, transportu ani prób medycznych. Zachowana interaktywna mapa przypomina zasadę potrójnej ochrony.
 
+## Stacja F — kontrola zmiany organizacyjnej
+
+PIP [5] wyjaśnia znaczenie dokumentowania ryzyka zawodowego i jego ponownej oceny przy zmianie warunków pracy. [EU-OSHA OiRA](https://oira.osha.europa.eu/en/how-carry-out-risk-assessment-) [11] opisuje okresową kontrolę środków ochronnych i potrzebę aktualizacji oceny, gdy zmienia się sytuacja. W ćwiczeniu nie wykonujemy oceny prawdziwego gabinetu ani nie udzielamy zgody na pracę. Rozróżniamy: dostrzeżenie zmiany, analizę jej skutków przez właściwą osobę, wprowadzenie uzgodnionych zabezpieczeń oraz potwierdzenie ich skuteczności.
+
+| Karta | Zmiana modelowa | Co trzeba uzgodnić |
+|---|---|---|
+| F1 | Zmieniono układ pomieszczeń, a instrukcja ma poprzedni plan. | Zgłosić rozbieżność i potwierdzić właściwą wersję. |
+| F2 | Dodano nowe zadanie osoby sprzątającej bez uwzględnienia go w opisach. | Zwrócić uwagę na pominiętą pracę, także poza godzinami wizyt. |
+| F3 | Zabezpieczenie zapisano jako kupione, nie ma dowodu jego zastosowania. | Oddzielić zakup od wprowadzenia i sprawdzenia. |
+| F4 | Nowe ostrzeżenie przekazano personelowi, nie uwzględniono odwiedzających. | Sprawdzić dostępność informacji także dla potencjalnie narażonych osób trzecich. |
+| F5 | Zmiana warunków została zauważona po zakończeniu audytu. | Oznaczyć datę zdarzenia, nie uznać starszej oceny za bezwarunkowo aktualną. |
+| F6 | Wykonanie zadania potwierdził niewłaściwy odbiorca. | Ustalić odpowiedzialność i nie zamykać sprawy przed właściwą weryfikacją. |
+
+### F.1. Karta śledzenia wersji i działań
+
+Kursanci mają dwa fikcyjne formularze z tą samą nazwą, różnymi datami i odmiennym opisem obszaru pracy. Oznaczają starszy dokument jako historyczny, ale nie odrzucają informacji o poprzednich zdarzeniach. W nowej wersji wpisują zmianę, osobę odpowiedzialną określoną na poziomie funkcji, status oraz potrzebę potwierdzenia. Zapisują również, komu trzeba przekazać aktualizację. Jeżeli nie wskazano osoby właściwej, oznaczają brak zamiast samodzielnie przypisywać sobie kompetencję. Prowadzący ocenia kompletność i uzasadnienie, nie skuteczność rzeczywistej ochrony.
+
+W rejestrze 12 fikcyjnych zmian 9 ma datę kontroli, 7 ma określone działanie, a 6 posiada oba pola: 75%, 58,33% i 50% całego zbioru. Co najmniej jedno: 9 + 7 − 6 = 10/12. Dwa rekordy nie mają żadnego. To miary dokumentacji, nie ryzyka zdrowotnego.
+
+
 ## Źródła
 
 1. [Państwowa Inspekcja Pracy — kiedy pracownik ma prawo powstrzymać się od wykonywania pracy?](https://www.pip.gov.pl/dla-pracownikow/pytania-i-odpowiedzi/kiedy-pracownik-ma-prawo-powstrzymac-sie-od-wykonywania-pracy) (PL; instytucjonalne wyjaśnienie art. 210).
@@ -161,6 +181,8 @@ Zaliczenie stacji D i E obejmuje sześć kart po dwa punkty oraz trzy punkty za 
 8. HSE. [Safety critical communications](https://www.hse.gov.uk/Humanfactors/topics/communications.htm), EN.
 9. EU-OSHA. [Workers with disabilities](https://oshwiki.osha.europa.eu/pl/themes/workers-disabilities), EN, odsyłacz w serwisie z polską ścieżką językową.
 10. HSE. [Shift handover](https://www.hse.gov.uk/Humanfactors/topics/shift-handover.htm), EN. Źródła 8–10 sprawdzone 27.12.2026, bez reprodukcji materiału.
+
+11. EU-OSHA OiRA. [How to carry out a risk assessment](https://oira.osha.europa.eu/en/how-carry-out-risk-assessment-), EN; materiał instytucjonalny, sprawdzony 27.12.2026.
 
 *Weryfikacja odsyłaczy 27.12.2026. Potrzebna recenzja prawna i BHP; nie przeprowadzono zajęć z osobami ani importu Moodle.*
 
