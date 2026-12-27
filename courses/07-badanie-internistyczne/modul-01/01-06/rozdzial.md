@@ -39,6 +39,15 @@ Alternatywa tekstowa: ustal cel i zakres, sprawdź potrzebę informacji, odnotuj
 
 W przygotowaniu trzeba rozdzielić zgodność identyfikacji, zgodność planowanego świadczenia, zakres informacji i zgodę. Potwierdzenie jednego warunku nie potwierdza pozostałych. W razie niespójności nie zgadujemy, której osoby dotyczy dokument, nie zmieniamy sposobu identyfikacji bez właściwej procedury i nie rozpoczynamy rutynowej czynności na podstawie domysłu. W nagłym zagrożeniu bezpieczeństwo i właściwa pomoc mają pierwszeństwo. W materiałach kursowych używamy wyłącznie umownych kodów, bez nazwisk, dat urodzenia czy numerów dokumentów rzeczywistych osób.
 
+## 4. Potwierdzenie przekazanej informacji
+
+Przygotowanie badania może wymagać współpracy kilku osób. Odnotowanie wysłania informacji nie oznacza, że adresat ją otrzymał, prawidłowo zrozumiał lub przejął odpowiedzialność. [AHRQ TeamSTEPPS – Check-Back][6] opisuje sposób sprawdzania rozumienia wiadomości poprzez odpowiedź zwrotną i jej potwierdzenie. Stosujemy ten przykład jako źródło edukacji o komunikacji zespołowej, nie jako instrukcję organizacji polskiego świadczenia. Potwierdzenie treści komunikatu nie jest potwierdzeniem wykonania zadania.
+
+W [NHS England, Accessible Information Standard][7] istotny jest praktyczny opis potrzeb komunikacyjnych, a nie samo oznaczenie niepełnosprawności. Przykład ten pomaga odróżniać informację o potrzebie od informacji o zapewnieniu właściwego wsparcia. Szczegóły postępowania muszą wynikać z zasad konkretnej placówki i jej właściwości prawnej. Nie zapisujemy ani nie udostępniamy danych zdrowotnych w ramach warsztatów.
+
+[6]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html
+[7]: https://www.england.nhs.uk/accessible-information-standard/how-to-meet-the-standard/
+
 ## Źródła
 
 1. RPP. [Rola świadomej zgody i informacji medycznej](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta), PL.
@@ -47,5 +56,8 @@ W przygotowaniu trzeba rozdzielić zgodność identyfikacji, zgodność planowan
 
 4. WHO. [Patient Identification, Patient Safety Solutions](https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf), 2007, EN.
 5. Joint Commission. [National Performance Goals for Hospitals, 2026](https://digitalassets.jointcommission.org/api/public/content/9ca80055182b4274842a5780a94f2c82?v=149%EF%BF%BD#page=1), EN.
+
+6. AHRQ. [TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN; zawiera odsyłacze do przykładów edukacyjnych wideo, bez kopiowania i bez weryfikacji odtwarzania.
+7. NHS England. [Accessible Information Standard: How to meet the standard](https://www.england.nhs.uk/accessible-information-standard/how-to-meet-the-standard/), EN.
 
 Odczytano 27.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.

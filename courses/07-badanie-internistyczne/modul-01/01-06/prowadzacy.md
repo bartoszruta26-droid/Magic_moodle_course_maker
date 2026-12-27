@@ -7,3 +7,7 @@ Przygotuj fikcyjne karty PB1–6 oraz abstrakcyjny rysunek przestrzeni. Po dwa p
 ## Klucz stacji D–F
 
 Po dwa punkty za PB7–12, cztery za rachunki i cztery za rozróżnienie zgodności identyfikacji od zgodności świadczenia. Nie używać rzeczywistych identyfikatorów, nie łączyć dokumentów osób. Uczestnik nie otrzymuje uprawnień do pracy z dokumentacją rzeczywistą. Pilotaż Moodle pozostaje otwarty.
+
+## Klucz stacji G–I
+
+Po dwa punkty za PB13–18, trzy za rachunki i dwa za prawidłowe wyjaśnienie statusu. Szczególnie omów mylenie odbioru z wykonaniem. Karty są fikcyjne, bez danych pacjentów i bez rzeczywistego kontaktu z placówką. Formę odpowiedzi dostosuj do potrzeb uczestnika, zachowując równoważny cel.

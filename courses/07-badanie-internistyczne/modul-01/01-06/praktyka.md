@@ -39,3 +39,22 @@ Prowadzący przygotowuje trzy karty. Karta A zawiera dwa umowne identyfikatory X
 ## Stacja F. Zgodność danych a rzeczywisty zakres
 
 W 16 modelowych kartach 12 zawiera dwa zgodne umowne identyfikatory, ale tylko 9 spośród tych 12 ma także zgodny opis świadczenia. Zgodność obu pól identyfikacji: 12/16 = 75%. Potwierdzenie obu kategorii: 9/16 = 56,25%. Trzy karty z dwoma zgodnymi kodami nie mają potwierdzonej zgodności świadczenia; pozostałe cztery nie mają potwierdzonej identyfikacji. Liczby mówią o kartach fikcyjnych, nie potwierdzają gotowości do wykonania świadczenia. H5P pozostaje powiązany z poprzednim warsztatem, a stacje D–F stanowią jego tekstowe pogłębienie.
+
+## Stacja G. Potwierdzenie wiadomości związanej z przygotowaniem
+
+Trzy umowne role A, B i C opisano na papierowych kartach. Rola A zgłasza potrzebę przygotowania czytelnego materiału, B odpowiada, że zapoznała się z wiadomością, lecz nie potwierdza przygotowania materiału. Rola C posiada jedynie starszą wersję informacji. Uczestnik powinien zapisać wysłanie, odbiór i niepotwierdzoną realizację jako odrębne elementy. W modelu nie przypisuje wykonania osobie, która potwierdziła odczyt. W drugim wariancie B powtarza treść prośby z pominięciem jednego warunku, a A wyjaśnia brak. Zespół wskazuje, co zostało doprecyzowane, nie dodając informacji o wykonaniu rzeczywistej czynności.
+
+## Stacja H. Sześć kart decyzji
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| PB13 | Wiadomość wysłana, brak potwierdzenia odbioru. | Rozdziel wysłanie od potwierdzonego odbioru. |
+| PB14 | Odbiorca poprawnie powtarza prośbę, ale zadanie nie zostało wykonane. | Zapisz zrozumienie, nie deklaruj realizacji. |
+| PB15 | W formularzu widnieje etykieta niepełnosprawności bez informacji o formie kontaktu. | Oznacz potrzebę ustalenia konkretnego wsparcia; bez domysłów. |
+| PB16 | Stara karta zawiera preferencję, nowsza nie określa jej aktualności. | Zachowaj historię i oznacz potrzebę właściwej aktualizacji. |
+| PB17 | Dwóm rolom przypisano zadanie bez potwierdzenia, kto je przejął. | Rozpoznaj brak uzgodnienia odpowiedzialności. |
+| PB18 | W modelu następuje nagłe ciężkie pogorszenie przed odpowiedzią na wiadomość. | W sytuacji faktycznej wezwij natychmiast pomoc 112/999, nie czekaj na odczyt. |
+
+## Stacja I. Trzy statusy i ich mianowniki
+
+W 25 fikcyjnych komunikatach 18 ma potwierdzony odbiór, spośród nich 13 ma także potwierdzone zrozumienie, spośród tych zaś 9 zawiera osobny zapis realizacji. Odbiór: 18/25 = 72%; rozumienie: 13/25 = 52%; realizacja: 9/25 = 36%. Nie oznacza to, że pozostałe działania nie zostały wykonane, jedynie nie potwierdzono ich w dostarczonym zbiorze. Uczestnik przygotowuje podsumowanie, w którym wskazuje mianownik, odróżnia status od oceny bezpieczeństwa oraz nie tworzy domniemanego przekazania odpowiedzialności. Na stronie [AHRQ Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) odszukaj opis potwierdzenia treści. Nie odtwarzamy rzeczywistych czynności. Istniejące H5P pozostaje powiązane z tematem.
