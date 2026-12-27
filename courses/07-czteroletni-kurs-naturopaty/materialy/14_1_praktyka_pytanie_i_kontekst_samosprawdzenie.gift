@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_14_01_FORM_KONTEKST_01::Pytanie otwarte bez listy, odpowiedź most. {
+=O#Własna treść przed listą.
+~W#Nie przedstawiono opcji.
+~B#Jest odpowiedź.
+}
+
+::NAT4_14_01_FORM_KONTEKST_02::Pytanie czy jest most, odpowiedź tak. {
+=W#Potwierdzenie podanej treści.
+~O#Nazwa była w pytaniu.
+~S#Nie wybrano innej treści.
+}
+
+::NAT4_14_01_FORM_KONTEKST_03::Lista most i łódź, odpowiedź inny element latarnia. {
+=S#Własna nazwa po opcjach.
+~O bez wcześniejszej listy#Lista była udostępniona.
+~B#Rozstrzygająca treść istnieje.
+}
+
+::NAT4_14_01_FORM_KONTEKST_04::Otwarte pytanie występuje po pokazaniu listy. {
+=O z wcześniejszym kontekstem listy#Zachowaj kolejność.
+~Dowód wpływu listy#Kolejność nie ustala przyczyny.
+~Brak odpowiedzi#Forma nie mówi czy odpowiedziano.
+}
+
+::NAT4_14_01_FORM_KONTEKST_05::Pytanie o most i drzewo, odpowiedź nie. {
+=Odrzucono współwystępowanie, poszczególne nieustalone#Zaprzeczenie koniunkcji.
+~Brak obu na pewno#Może występować jedno.
+~Oba występują#Sprzeczne z deklaracją.
+}
+
+::NAT4_14_01_FORM_KONTEKST_06::Pytanie o most lub drzewo, odpowiedź tak. {
+=Potwierdzono co najmniej jedno#Nie rozstrzyga osobno.
+~Z pewnością obu brak#Odpowiedź twierdząca.
+~Z pewnością tylko most#Może chodzić o drzewo lub oba.
+}
+
+::NAT4_14_01_FORM_KONTEKST_07::Z listy most i łódź wybrano żaden. {
+=Odrzucono podane dwie nazwy#Zakres ograniczony do opcji.
+~Nie ma żadnych elementów#Innych nie wymieniono.
+~Odrzucono latarnię#Latarnia nie była opcją.
+}
+
+::NAT4_14_01_FORM_KONTEKST_08::Pole odpowiedzi puste. {
+=Brak rozstrzygnięcia#Nie ma wpisu.
+~Odpowiedź negatywna#Nie dopisuj negacji.
+~Odmowa z pewnością#Przyczyna nieznana.
+}
+
+::NAT4_14_01_FORM_KONTEKST_09::Odpowiedź nie chcę odpowiadać. {
+=Jawna odmowa, motyw nieznany#Nie przypisuj przyczyny.
+~Brak pamięci#Brak podstaw.
+~Potwierdzenie pytania#Nie wyrażono potwierdzenia.
+}
+
+::NAT4_14_01_FORM_KONTEKST_10::Trzy odpowiedzi zawierają latarnię, lecz jedna O, jedna W i jedna S. {
+=Trzy nazwy, różne formy#Zachowaj formę.
+~Trzy spontaniczne odpowiedzi#Tylko O przed listą.
+~Trzy identyczne wybory#S i O nie są wyborem z listy.
+}
+
+::NAT4_14_01_FORM_KONTEKST_11::Pytanie o latarnię, odpowiedź może wieża. {
+=Własna treść z niepewnością po podanej nazwie#Zachowaj słowo może.
+~Pewna negacja latarni#Nie rozstrzygnięto.
+~Pewna identyfikacja wieży#Niepewność podana w treści.
+}
+
+::NAT4_14_01_FORM_KONTEKST_12::Dwie kartki zawierają taką samą nazwę, nie wiadomo od kogo. {
+=Nie można ustalić liczby osób#Kartka nie identyfikuje autora.
+~Dwie różne osoby#Brak podstaw.
+~Jedna osoba#Brak podstaw.
+}
