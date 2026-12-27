@@ -156,6 +156,77 @@ Odpowiedzialny raport poda wszystkie kategorie, przyczyny znane ze źródeł i o
 
 Za każdy element poprawnej identyfikacji i uzasadnienia po jednym punkcie. Propozycja progu samokontroli 9/12 nie zmienia systemu ocen kursu. Prowadzący może zmienić liczby w kartach i ponownie sprawdzić argumentację; nie wymaga osobistego wyznania, opisania sporu rodzinnego ani ujawnienia prywatnej umowy. Dodatkowa [pracownia H5P](h5p-02/instructions.md) stanowi odrębny trening, nie nowe formalne kryterium oceniania.
 
+## 6a. 🎭 Pracownia języka: przytoczenie słowa a podjęcie zobowiązania
+
+**Cel:** uczestnik potrafi rozpoznać, kiedy formuła obietnicy stanowi przedmiot cytowania, opis wypowiedzi, przykład możliwego komunikatu albo nową deklarację w modelowej sytuacji. Potrafi skorygować fałszywe przypisanie wypowiedzi bez zacierania historii i bez sądzenia intencji rzeczywistej osoby. To pogłębienie pięciu funkcji wypowiedzi z §1.1: dotychczas rozróżnialiśmy między innymi prognozę a obietnicę; tutaj pytamy, czy obietnica w ogóle została podjęta przez mówiącego w danym kontekście.
+
+### Treść, użycie, przypisanie i kontekst
+
+W teorii aktów mowy J.L. Austin, w wykładach opublikowanych jako *How to do Things with Words*, zwraca uwagę, że wypowiedzi mogą nie tylko przedstawiać stan rzeczy, lecz także wykonywać pewne społeczne działania. Nie wystarczy jednak znaleźć wyrażenia „obiecuję” w tekście, aby ustalić, jakie działanie dokonuje osoba, która ten tekst odczytuje. Jeśli autor słownika wypisuje przykładową formułę, nie staje się przez to jej adresatem ani nie podejmuje zobowiązania opisanego w przykładzie. Tak samo czytający scenariusz aktor nie podejmuje wszystkich zobowiązań postaci w świecie rzeczywistym.
+
+W dydaktyce rozróżnimy cztery pola: treść zapisanych słów, osobę, której wypowiedź przypisujemy, funkcję obecnego komunikatu oraz kontekst czasowy. Funkcja obecnego komunikatu może być inna niż funkcja przytoczonej wypowiedzi. Redaktor, który poprawnie przytacza obietnicę innego redaktora, przekazuje informację o przyrzeczeniu, niekoniecznie sam ponownie przyrzeka to samo. Z kolei opis czyjegoś przyrzeczenia może być nieprawdziwy, jeśli przypisanie nie odpowiada dostępnemu źródłu. Nie trzeba więc rozstrzygać moralnego charakteru osób, aby wskazać konkretny błąd w rejestrze.
+
+KKK 2468–2469 wiąże prawdomówność z uczciwością czynu i słowa oraz wzajemnym zaufaniem. KKK 2477–2478 przestrzega przed przypisywaniem bliźniemu winy bez dostatecznych podstaw. Te punkty są katolickim nauczaniem moralnym; nie utożsamiamy ich z filozoficzną teorią Austina. Łącznikiem dydaktycznym jest praktyka wiernego przywoływania wypowiedzi bez wyrywania jej z kontekstu. Nie formułujemy na tej podstawie orzeczeń prawnych, kanonicznych, sakramentalnych ani ocen cudzych sumień.
+
+| Pole | Co należy rozróżnić |
+|---|---|
+| Treść | dosłowne brzmienie i zakres cytatu |
+| Przypisanie | kto wypowiada słowa, a kto je przytacza |
+| Funkcja | cytat, opis, demonstracja lub nowa deklaracja |
+| Kontekst | czas i adresat pierwotnej wypowiedzi oraz obecnego komunikatu |
+
+![Cztery odrębne pola interpretacji wypowiedzi](slowo-cytat-przypisanie.svg)
+
+**Alt:** cytat znajduje się w ramce; odrębna karta identyfikuje autora, następna rozróżnia raport i deklarację; ostatnia oddziela kontekst pierwotny od obecnego. [Animacja](slowo-cytat-przypisanie.gif) pokazuje cztery kolejne pola, bez dźwięku; tabelę można czytać bez animacji. [Storyboard H5P](slowo-cytat-przypisanie-storyboard.md) jest jawną nieoperacyjną specyfikacją, nie gotowym pakietem.
+
+```mermaid
+flowchart LR
+ A[Treść zapisana] --> B[Przypisanie]
+ B --> C[Funkcja komunikatu]
+ C --> D[Kontekst pierwotny i obecny]
+ D --> E[Raport w granicach danych]
+```
+
+Alternatywa: najpierw ustalamy zapis, potem jego autora i sposób wykorzystania, rozróżniamy konteksty i na końcu formułujemy ograniczony raport.
+
+### Rozwiązany przykład
+
+W fikcyjnym klubie redakcyjnym karta W zawiera zdanie zapisane przez rolę A w poniedziałek: „Przygotuję dla B trzy karty do środy”. Karta X zawiera wtorkowe ćwiczenie redaktora C: „Przykład obietnicy: «Przygotuję dla B trzy karty do środy»”. Karta Y, również z wtorku, to opis: „A w poniedziałek obiecał B trzy karty do środy”. W scenariuszu W jest autentyczną deklaracją postaci, ale pozostałe karty nie są dodatkowymi obietnicami. Wszystkie są oczywiście elementami fikcyjnego zadania, nie deklaracjami składanymi na żywo.
+
+W zapisie X słowa pierwszej osoby występują wewnątrz przytoczenia. C nie zobowiązuje się w ten sposób do przygotowania kart. Zapis Y opisuje wcześniejsze wydarzenie. Związek Y z W nie oznacza powstania kolejnego zestawu kart ani nowego terminu. Jeśli ktoś usunie etykietę „przykład” z X i przypisze cytowane zdanie C, popełni błąd zmieniający funkcję i przypisanie zapisu. Rzetelna korekta zachowuje obydwie karty w rejestrze, ale odnotowuje, że X jest przykładem, a nie odrębnym przyrzeczeniem. Nie przypisuje bezpodstawnie zamiaru wprowadzenia w błąd.
+
+### 📝 Cztery zadania papierowe
+
+**E1. Mowa przytoczona.** Na kartach są trzy zdania: „A: W piątek oddam B ilustrację”; „C: W scenariuszu mamy zdanie «W piątek oddam B ilustrację»”; „D: Według karty A ma oddać B ilustrację w piątek”. Zapis scenariusza określa pierwszą wypowiedź jako deklarację A. Rozpisz trzy wiersze z autorem obecnego komunikatu, autorem przypisywanej deklaracji oraz funkcją. Wyjaśnij, dlaczego wystąpienie słowa „oddam” trzy razy nie oznacza trzech zobowiązań.
+
+**E2. Projekt i wysłana wiadomość.** Fikcyjna kartka P ma nagłówek „projekt do dyskusji” i zdanie „obiecuję przygotowanie plakatu”. Kartka Q jest wysłaną w modelu wiadomością, lecz jej treść brzmi „proszę o opinię o załączonym projekcie”. W rejestrze zapisano, że samo wysłanie P jako załącznika oznacza podjęcie zawartej w nim obietnicy. Zaproponuj poprawione zdanie rejestru. Wskaż, jakiej dodatkowej informacji nie wolno dopowiadać. Nie formułuj własnego przyrzeczenia.
+
+**E3. Jutro w dwóch kontekstach.** Karta R jest oznaczona dniem poniedziałek, cytowane zdanie kończy się słowami „oddaję jutro”. Karta S zawiera ten sam cytat we wtorkowym raporcie, wyraźnie odniesionym do R. W rejestrze ktoś wpisał środę jako pierwotny termin. Wyjaśnij, która karta wyznacza odniesienie „jutro”. Rozpatrz też wariant bez daty R. Przygotuj dwie wersje raportu: z ustaloną datą i z jawną niepewnością.
+
+**E4. Wierność i dyskrecja.** Na karcie T jest fragment fikcyjnej deklaracji przygotowania trzech plansz, po którym zapisano warunek „jeżeli dotrze papier”. Na karcie U, oznaczonej jako skrót, warunek pominięto. V jest komentarzem twierdzącym, że T złożono bezwarunkowo. Zaproponuj uczciwe sprostowanie V w dwóch zdaniach, zachowując możliwość ograniczenia zbędnych danych. Wyjaśnij, dlaczego pominięcie warunku nie jest zwykłą zmianą stylu i dlaczego z błędnego skrótu nie wyprowadzamy sądu o intencji jego autora.
+
+### Klucz i informacja zwrotna
+
+**E1.** A jest autorem deklaracji i jej własnego komunikatu; C przytacza przykład, którego mówcę należy odczytać z kontekstu, i nie deklaruje własnego udziału; D raportuje deklarację A. W trzech dokumentach istnieją trzy zdarzenia komunikacyjne, ale tylko pierwsze oznaczono jako podjęcie zobowiązania. Nie rozstrzygamy skutków prawnych.
+
+**E2.** „Q jest wiadomością z prośbą o opinię o dokumencie oznaczonym jako projekt P. Nie potwierdzono w niej podjęcia deklaracji z projektu”. Nie należy twierdzić, że P nigdy nie stanie się obietnicą; materiał tylko nie pokazuje tego w obecnym zdarzeniu. Dodatkowy komunikat mógłby potwierdzić przyjęcie projektu, ale w zadaniu go nie ma.
+
+**E3.** Przytoczone „jutro” odnosi się do czasu pierwotnego zdarzenia R, czyli przy podanej dacie do wtorku. Zależnie od szerszego kontekstu funkcję zdania „oddaję jutro” trzeba jeszcze ustalić; tutaj analizujemy tylko odniesienie czasowe. Bez daty R poprawny zapis: „W pierwotnym zdaniu użyto określenia względnego; nie ustalono daty kalendarzowej”. Nie wolno używać daty raportu jako zamiennika brakującej informacji.
+
+**E4.** „Karta T zawiera deklarację warunkową dotyczącą trzech plansz, związaną z otrzymaniem papieru. Skrót U pominął tę informację; opis V należy skorygować”. Warunek wpływa na zakres tego, co zapisano. Nie oznacza to, że należy publicznie udostępnić całe tło sprawy albo zgadywać przyczynę skrótu. Moralny obowiązek prawdomówności łączymy z szacunkiem dla osób i dyskrecją.
+
+Samoocena dydaktyczna 0–2 za każde E1–E4: punkt za poprawne rozróżnienie, punkt za wskazanie granicy danych. Nie jest to ocena wiary ani formalnych zobowiązań.
+
+### Źródła pogłębienia
+
+- J.L. Austin, [*How to Do Things with Words*](https://academic.oup.com/book/5162), wyd. 1975, OUP, EN, opis wydawniczy publiczny; nie pobierano chronionej publikacji.
+- [KKK 2468–2469](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.index.html) i [2477–2478](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), oficjalne źródło katolickiego nauczania moralnego, EN.
+- [SEM141 – Speech Acts – An Overview](https://www.youtube.com/watch?v=rs6O77SkIOo), The Virtual Linguistics and Literature Campus, 16.09.2012, EN, Niemcy; różnica znaczenia i użycia.
+- [A Brief Introduction to Speech Acts](https://www.youtube.com/watch?v=hHGhp-u_J_k), Randall Eggert, University of Utah Linguistics, 30.03.2021, EN, USA; trzy aspekty aktu mowy.
+- [Actos de habla. Clases de lenguaje](https://www.youtube.com/watch?v=Hkx99TdYc90), materiał hiszpańskojęzyczny według publicznego opisu, rok ok. 2020, dokładny autor i kraj niepotwierdzone; uzupełniająca ilustracja terminologii, nie źródło doktryny.
+
+Dostępność publicznych opisów sprawdzono 27.12.2026; nagrań nie odtwarzano, prawa do kopiowania nieustalone. Nie kopiujemy żadnej ścieżki audio, filmu, ilustracji ani tekstu z nagrań. Cała praktyka dotyczy fikcyjnych papierów, nie rzeczywistych umów, obietnic religijnych, sakramentów ani danych osobowych.
+
 ## 7. 📚 Bibliografia, multimedia i ograniczenia
 
 - Arystoteles, [Etyka nikomachejska, księga IV, przekład H. Rackhama, 1926](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0086.tlg010.perseus-eng2%3A4/), IV.7, 1127a–b (EN); tekst grecki [wyd. Ingram Bywater](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0086.tlg010.perseus-grc2%3A4/).
