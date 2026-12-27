@@ -12,3 +12,5 @@ Linki zweryfikowano 27.12.2026; nie kopiowano fotografii ani treści. Brak potwi
 - [NICE CG183, zalecenia 1.2.3–1.2.5](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=16) (EN) i [QS97](https://www.nice.org.uk/guidance/qs97/resources/drug-allergy-pdf-2098974079429#page=4) (EN): źródła dotyczące struktury dokumentacji i statusu podejrzenia. Odczyt 27.12.2026; bez reprodukcji dokumentów.
 
 - [NICE CG57, sekcja 1.2](https://www.nice.org.uk/guidance/cg57/chapter/Recommendations) (EN): porównanie chronologii objawów i wpływu na codzienne funkcjonowanie w określonej populacji. Sprawdzono 27.12.2026; odsyłacz bez reprodukcji.
+
+- [HSE](https://www.hse.gov.uk/skin/professional/causes/index.htm) i [DermNet: Occupational skin disease](https://dermnetnz.org/topics/occupational-skin-disease), EN: historia pracy i objawów. Odsyłacze bez reprodukcji, odczyt 27.12.2026.

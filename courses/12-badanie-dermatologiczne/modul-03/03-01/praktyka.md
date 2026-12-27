@@ -115,3 +115,23 @@ W modelu zgłoszono zmianę skórną przez trzy dni. Opis widocznych cech powsta
 ## Stacja O. Rachunek kompletności okresów
 
 Na 18 fikcyjnych kartach 14 ma oznaczony dzień obserwacji, 12 okres relacji o funkcjonowaniu, 10 oba pola. Oba: 10/18 ≈ 55,6%; przynajmniej jedno: 16/18 ≈ 88,9%, dwie nie mają żadnego. Tylko dzień ma 4, tylko okres 2; 10 + 4 + 2 + 2 = 18. Wyniki dotyczą kompletności fikcyjnych kart, nie nasilenia choroby. Po dwa punkty za każdą kartę, cztery za obliczenia oraz wskazanie ograniczenia. Źródło: [NICE CG57, sekcja 1.2](https://www.nice.org.uk/guidance/cg57/chapter/Recommendations). H5P pozostaje powiązany z warsztatem, a karty stanowią rozszerzenie tekstowe.
+
+
+## Stacja P. Kalendarz fikcyjnych czynności
+
+Prowadzący daje dwa umowne wykazy: jedna karta obejmuje dni pracy i odpoczynku, druga opisuje dolegliwości. Nie ma informacji o aktywnościach poza pracą. Uczestnik zachowuje oba przedziały czasowe oraz brak kontekstu, zamiast uznawać każdy powrót dolegliwości za potwierdzenie zawodowej przyczyny. W drugiej rundzie pojawia się informacja o zmianie czynności w pracy, lecz data początku dolegliwości jest znana tylko w przybliżeniu. Nie przeprowadzamy rzeczywistych prób kontaktu z substancjami.
+
+## Stacja Q. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| CH31 | W dniu wolnym objawy były słabsze. | Zachować obserwację, nie potwierdzać mechanizmu. |
+| CH32 | Dwa miejsca pracy obejmują różne czynności. | Oddzielić kontekst każdej relacji. |
+| CH33 | Brak informacji o aktywnościach poza pracą. | Oznaczyć brak; nie wnioskuj o braku kontaktu. |
+| CH34 | Dolegliwość wystąpiła po zmianie organizacji pracy. | Zachować kolejność bez przesądzania przyczynowości. |
+| CH35 | Zaproponowano powtórzenie kontaktu, aby sprawdzić hipotezę. | Nie wykonywać prowokacji; kierować do właściwej oceny. |
+| CH36 | Obserwację z dziennika uznano za formalne orzeczenie o chorobie zawodowej. | Oddzielić źródło wywiadu i właściwe rozstrzygnięcie. |
+
+## Stacja R. Sprawdzenie zapisu
+
+W 16 modelowych kartach 9 zawiera datę zmiany pracy, 12 datę objawu, 8 obydwie. Oba: 50%; co najmniej jedna: 13/16 = 81,25%; trzy nie mają żadnej. To kompletność dokumentacji, nie dowód przyczyny. Po dwa punkty za każdą kartę, cztery za rachunek i ograniczenia. Źródło: [HSE](https://www.hse.gov.uk/skin/professional/causes/index.htm). H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.

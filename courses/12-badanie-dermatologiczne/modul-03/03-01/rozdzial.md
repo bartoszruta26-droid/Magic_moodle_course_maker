@@ -43,6 +43,10 @@ W przypadku modelowych zapisów różnica dat pomaga jedynie odtworzyć znaną c
 
 Stan skóry widoczny podczas konsultacji jest informacją o konkretnym momencie, a relacja o świądzie, śnie i codziennym funkcjonowaniu może dotyczyć innego przedziału. [NICE CG57, 1.2][8] dla dzieci poniżej 12 lat z atopowym zapaleniem skóry podkreśla, że nasilenie fizyczne choroby nie musi odpowiadać stopniowi wpływu na jakość życia. W tym kontekście wytyczna omawia m.in. narzędzia odnoszące się do poprzednich trzech dni i nocy. Nie należy przenosić ich mechanicznie na wszystkie choroby i grupy wiekowe. W wywiadzie warto określić ramy czasowe relacji, źródło informacji oraz obszar funkcjonowania, na którym koncentruje się pytanie. Nie uznajemy łagodnego wyglądu skóry za dowód braku problemów, ani nie wyprowadzamy stopnia choroby z pojedynczego zgłoszenia o śnie. Słuchacz nie przeprowadza rzeczywistej oceny dziecka i nie stosuje narzędzi do diagnozy ani kwalifikacji terapii.
 
+### 3.1.3.4. Czas zmian skórnych a historia czynności
+
+[HSE – Understanding the causes of skin disease][9] przedstawia znaczenie czasu początku zmian, wykonywanej pracy, aktywności pozazawodowej oraz leków w ocenie chorób skóry. Związek czasowy między zmianą organizacji pracy i dolegliwościami może być przesłanką do dalszej oceny, ale nie jest wystarczającym dowodem przyczynowym ani orzeczeniem o chorobie zawodowej. [DermNet, Occupational skin disease][10] odróżnia przyczyny zawodowych problemów skóry. W edukacji odnotowujemy, kiedy wykonywano określone zadania i jak przebiegały zgłaszane objawy, bez planowania ponownej ekspozycji czy samodzielnego doboru terapii.
+
 ```mermaid
 flowchart LR
  A[Pierwsza obserwacja] --> B[Opis kolejnych zmian]
@@ -79,3 +83,9 @@ Alternatywa tekstowa: pierwsza obserwacja, kolejne zmiany, okres poprawy lub ust
 8. NICE. [Atopic eczema in under 12s, CG57, sekcja 1.2][8], EN, odczyt 27.12.2026.
 
 [8]: https://www.nice.org.uk/guidance/cg57/chapter/Recommendations#assessing-severity-psychological-and-psychosocial-wellbeing-and-quality-of-life
+
+9. HSE. [Understanding the causes of skin disease][9], EN.
+10. DermNet. [Occupational skin disease][10], EN; odsyłacze bez reprodukcji fotografii, odczyt 27.12.2026.
+
+[9]: https://www.hse.gov.uk/skin/professional/causes/index.htm
+[10]: https://dermnetnz.org/topics/occupational-skin-disease
