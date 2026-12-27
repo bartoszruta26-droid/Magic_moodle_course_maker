@@ -1,0 +1,90 @@
+# 2.1. Stanowisko i dokumentacja — praktyczne przygotowanie do bezpiecznego wywiadu alergologicznego
+
+> Materiał dydaktyczny do niezależnego przeglądu alergologa, pielęgniarki oraz specjalisty ochrony danych i organizacji opieki. Wszystkie przykłady są fikcyjne. Nie wykonujemy badań skóry, prób prowokacji, kontaktu z alergenami ani podawania leków lub żywności. Nie rozpoznajemy alergii, nie kwalifikujemy do diagnostyki ani nie modyfikujemy leczenia. W razie rzeczywistej ciężkiej duszności, nagłego obrzęku w obrębie gardła, utraty przytomności lub innych objawów zagrożenia życia należy natychmiast wezwać pomoc 112/999 i stosować się do właściwego planu ratunkowego i poleceń dyspozytora. Nie wolno odwlekać pomocy dla wypełnienia formularza.
+
+## 1. Cel i organizacja stanowiska
+
+Badanie podmiotowe jest początkiem uporządkowanego procesu diagnostycznego, a nie samodzielnym rozstrzygnięciem opartym na pojedynczym objawie lub wyniku laboratoryjnym. [EAACI: nowe wytyczne dotyczące diagnostyki alergii pokarmowej o natychmiastowym typie](https://eaaci.org/news/new-clinical-guidelines-for-the-diagnosis-of-immediate-type-food-allergies-are-launched/) [1] opisuje specjalistyczną ocenę opartą na ukierunkowanym wywiadzie i odpowiednio dobranych testach. W szczególności nie traktujemy dodatniego testu jako wystarczającego dowodu klinicznej alergii bez kontekstu. Diagnostykę, w tym ewentualne próby wymagające specjalistycznego nadzoru, prowadzi właściwy zespół.
+
+Celem pierwszej stacji jest przygotowanie fikcyjnego stanowiska do rozmowy, w której pytania mają służyć wyjaśnianiu niepewności, a nie wymuszać potwierdzanie przypuszczeń. Uczestnik rozpoznaje potrzebę poufności, dostępności, zgody na rozmowę i odrębności informacji zdrowotnych. Nie otwiera rzeczywistych dokumentów, nie używa aparatury i nie prezentuje realnych alergenów podczas zajęć.
+
+| Pole stanowiska | Przykład organizacyjny | Kryterium w modelu |
+|---|---|---|
+| Prywatność | Rozmowa odbywa się w miejscu niedostępnym dla osób postronnych. | Informacja zdrowotna nie jest publiczna. |
+| Dostępność | Przewidziano tekst w czytelnym formacie i możliwość uzyskania właściwego wsparcia komunikacyjnego. | Nie utożsamia się bariery komunikacji z brakiem współpracy. |
+| Dokumentacja | Modelowe karty mają niepowtarzalny identyfikator i datę. | Nie można przypisać notatki innej osobie. |
+| Bezpieczeństwo | Wskazano właściwą drogę wezwania pomocy. | Nie odkłada się alarmu do czasu ukończenia rozmowy. |
+| Zakres | Nie ma materiału do prób prowokacji. | Nie wykonuje się żadnego testu na uczestniku. |
+
+## 2. Cztery pola dokumentacji
+
+W dokumentacji ważna jest różnica między treścią informacji i jej źródłem. Fikcyjna osoba mówi, że po posiłku wystąpiło swędzenie. Nie oznacza to automatycznego rozpoznania alergii pokarmowej. Jeżeli w innej dokumentacji stwierdzono rozpoznaną alergię, należy odnotować źródło, datę i zakres, a nie przedstawiać jej jako własnego rozpoznania. Brak danych nie jest negatywnym wynikiem.
+
+| Pole | Co zapisujemy | Czego nie dopisujemy |
+|---|---|---|
+| Objaw | Treść zgłoszonej dolegliwości lub dokładnie przytoczony opis. | Hipotezy nazwanej rozpoznaniem. |
+| Chronologia | Czas ekspozycji, zgłoszonego początku oraz sporządzenia notatki, jeśli są znane. | Domyślonej godziny. |
+| Źródło | Informacja od osoby, opiekuna, świadka lub właściwego raportu. | Własnej obserwacji, gdy jej nie było. |
+| Zakres i niepewność | Brak danych i pytanie do odpowiedzialnego zespołu. | Prawidłowego wyniku zamiast brakującego pola. |
+
+[CG183 NICE, dokumentacja alergii na leki](https://www.nice.org.uk/guidance/cg183/documents/drug-allergy-full-guideline2#page=34) [2] wskazuje na systematyczne zapisywanie statusu alergii na leki i konkretnych informacji o podejrzewanej reakcji. W ćwiczeniu nie zatwierdzamy statusu alergii, nie zmieniamy listy leków ani nie usuwamy wcześniejszych ostrzeżeń. Zgłoszenie przypuszczenia, wcześniejszy opis medyczny i brak rozstrzygnięcia mają różne znaczenie.
+
+## 3. Pracownia A — fikcyjny formularz do rozmowy
+
+Zespół otrzymuje trzy karty o różnych zakresach informacji. W pierwszej zapisano zgłoszenie dotyczące produktu bez określonej nazwy. Druga zawiera wcześniejszy raport z nieczytelną datą i niepełnym identyfikatorem. W trzeciej odnotowano czas rejestracji, ale nie czas wystąpienia objawów. Każdy student przygotowuje neutralną notatkę w czterech polach. Nie wprowadzamy prawdziwych danych do systemu ani nie zadajemy pytań o rzeczywistą historię choroby uczestnika.
+
+### Stacja A1. Chronologia i identyfikacja
+
+| Dokument syntetyczny | Informacja | Ograniczenie |
+|---|---|---|
+| Karta S1 | Zgłoszenie dolegliwości po nieokreślonym produkcie | Nie ustalono rodzaju produktu ani czasu. |
+| Karta S2 | Fragment starszego raportu | Nie potwierdzono kompletności i zgodności. |
+| Karta S3 | Data wpisu i zgłoszenie zmiany | Nie wiadomo, kiedy dokładnie rozpoczął się objaw. |
+
+Uczestnik formułuje pytanie o brakujący element każdej karty i wyjaśnia, dlaczego jego weryfikacja jest przydatna. Nie proponuje ponownej ekspozycji w celu sprawdzenia relacji. Jeżeli tożsamość dokumentu jest niepewna, w modelu oznaczamy go jako nieweryfikowalny do czasu wyjaśnienia. Nie usuwamy odrębnych źródeł informacji z powodu rozbieżności.
+
+### Stacja A2. Status informacji o alergii na leki
+
+W fikcyjnym formularzu przewidziano trzy statusy: „udokumentowana informacja o alergii”, „brak znanej alergii według dostępnych danych” i „nie ustalono”. Są to kategorie edukacyjne inspirowane opisem struktury dokumentacji NICE [2], nie funkcjonalny system medyczny. Karta P1 ma wcześniej odnotowane ostrzeżenie; karta P2 zawiera wyraźną informację o braku znanych alergii, a karta P3 jest pusta. Nie przepisujemy P3 jako P2. W przypadku konfliktu informacji nie rozstrzygamy go samodzielnie ani nie zmieniamy zaleceń. Wskazujemy potrzebę weryfikacji przez właściwy zespół.
+
+Zadanie: dopisz trzy neutralne zdania do każdej karty, zachowując odpowiednie źródło i niewiedzę. Prowadzący ocenia, czy uczestnik rozumie różnicę między pustym polem a negatywną informacją. Brak pewności nie daje podstawy do przeprowadzenia próby z lekiem ani do usunięcia ostrzeżenia.
+
+## 4. Pracownia B — priorytet pomocy i przekazanie informacji
+
+[World Allergy Organization Anaphylaxis Guidance 2020](https://www.worldallergyorganizationjournal.org/article/S1939-4551%2820%2930375-6/fulltext) [3] przedstawia anafilaksję jako zagrożenie wymagające szybkiego działania; obraz może obejmować poważne objawy bez typowych zmian skórnych. [WAO White Book on Allergy 2026](https://www.worldallergyorganizationjournal.org/article/S1939-4551%2826%2900171-7/fulltext) [4] omawia kliniczne rozpoznawanie tego stanu przez kompetentny zespół. W kursie nie wykorzystujemy kryteriów diagnostycznych do klasyfikacji uczestników. W realnej sytuacji alarmowej natychmiastowa pomoc jest ważniejsza niż kompletność historii.
+
+~~~mermaid
+flowchart TD
+ A[Zgłoszona informacja] --> B{Rzeczywiste zagrożenie?}
+ B -->|Tak| C[Natychmiastowa pomoc 112 lub 999]
+ B -->|Nie| D[Zapis źródła i czasu]
+ D --> E[Oznacz brakujące dane]
+ E --> F[Przekazanie właściwemu zespołowi]
+ C --> F
+~~~
+
+Opis alternatywny: jeśli występuje realne zagrożenie, zapewniamy natychmiastową pomoc; w pozostałych modelowych sytuacjach odnotowujemy źródło, datę i zakres niewiedzy, a następnie przekazujemy właściwą informację zespołowi. Schemat nie stanowi algorytmu diagnostycznego ani planu leczenia.
+
+| Karta | Modelowy błąd | Klucz odpowiedzi |
+|---|---|---|
+| AD1 | W rubryce alergii nie ma żadnego wpisu, więc uznano brak alergii. | Oznaczyć brak danych. |
+| AD2 | Zależność czasową między posiłkiem i dolegliwością nazwano rozpoznaniem. | Zachować opis i potrzebę właściwej oceny. |
+| AD3 | W dokumentacji występują różne identyfikatory. | Wyjaśnić zgodność; nie przypisywać dokumentu na podstawie domysłu. |
+| AD4 | Informację świadka przepisano jako własną obserwację. | Zachować źródło i braki. |
+| AD5 | Fikcyjna osoba odmawia omawiania historii zdrowotnej przy grupie. | Zapewnić równoważne zadanie; szanować prywatność. |
+| AD6 | Przy nagłej ciężkiej duszności ktoś chce najpierw zakończyć formularz. | W realnym zagrożeniu natychmiastowa pomoc, bez zwłoki. |
+
+## 5. H5P i kontrola jakości
+
+**[H5P — cztery pola bezpiecznej dokumentacji](h5p/02_01_cztery_pola_dokumentacji.h5p)**: autorska klikana infografika, cztery wybierane etapy pojęciowe, animacja GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z decyzją i objaśnieniem. Alternatywa tekstowa: tabela pól i karty AD1–6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, dostępności i odtwarzania Moodle pozostaje otwarta. Nie jest testem kwalifikacji do leczenia.
+
+Ocena: po 0–2 punkty za rozpoznanie zakresu, poprawne wskazanie źródła, chronologię, ochronę danych i właściwy priorytet bezpieczeństwa. Proponowany próg 8/10 jest dydaktyczny. Błędy dotyczące działania na prawdziwej osobie, eksperymentu ekspozycyjnego albo odroczenia pomocy wymagają ponownego omówienia niezależnie od punktacji. Zaliczenie nie nadaje uprawnień klinicznych.
+
+## Źródła
+
+1. EAACI. [New Clinical Guidelines for the Diagnosis of Immediate-type Food Allergies](https://eaaci.org/news/new-clinical-guidelines-for-the-diagnosis-of-immediate-type-food-allergies-are-launched/), 2023, EN.
+2. NICE. [Drug allergy: diagnosis and management, CG183, dokumentacja reakcji](https://www.nice.org.uk/guidance/cg183/documents/drug-allergy-full-guideline2#page=34), EN.
+3. Cardona V, et al. [World Allergy Organization Anaphylaxis Guidance 2020](https://www.worldallergyorganizationjournal.org/article/S1939-4551%2820%2930375-6/fulltext). World Allergy Organ J. 2020;13:100472, EN.
+4. WAO. [Overview of allergic disease: Anaphylaxis, White Book on Allergy 2026](https://www.worldallergyorganizationjournal.org/article/S1939-4551%2826%2900171-7/fulltext), EN.
+
+Źródła odczytano 27.12.2026. Odsyłacze bez reprodukcji grafik; autorskie ćwiczenie. Materiał w rozbudowie do 2500–3500 słów, niezależna recenzja kliniczna i test Moodle pozostają otwarte.

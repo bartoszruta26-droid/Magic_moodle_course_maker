@@ -34,6 +34,9 @@ Proponowany wymiar: 240 godzin (120 teorii, 120 praktyki).
 
 ### 2.1. Stanowisko i dokumentacja
 
+- [Rozdział praktyczny 2.1](2_1_stanowisko_i_dokumentacja.md) – opracowanie w rozbudowie, do recenzji.
+- [H5P do pilotażu](h5p/02_01_cztery_pola_dokumentacji.h5p)
+
 ### 2.2. Kontakt z pacjentem
 
 ### 2.3. Historia choroby
