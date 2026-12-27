@@ -75,6 +75,37 @@ Fikcyjna karta A zawiera przewidywanie dla regionu R na umowny dzień 10 maja, s
 
 W 21 modelowych kartach 15 ma określony okres ważności prognozy, 13 określony region, a 10 oba pola. Oba: 10/21 ≈ 47,6%; co najmniej jedno: 18/21 ≈ 85,7%; trzy karty nie mają żadnego. To audyt metryk dokumentów środowiskowych, a nie ocena dokładności prognoz lub częstości alergii. Po dwa punkty za CS7–12, cztery za obliczenia oraz dwa za wyjaśnienie niepewności. H5P pozostaje powiązany z wcześniejszym warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
 
+## 5. Pracownia G — okno czasowe relacji
+
+W dziennikach dotyczących nieżytu nosa można spotkać ocenę odnoszącą się do chwili zapisu oraz ocenę obejmującą wcześniejszy, zdefiniowany okres. [FDA – Allergic Rhinitis: Developing Drug Products for Treatment][6] omawia rozróżnienie ocen chwilowych i retrospektywnych w badaniach klinicznych. Nie są one automatycznie wymienne, nawet jeśli mają podobny zakres liczbowy. [EMA – Guideline on Allergic Rhino-Conjunctivitis][7] w kontekście badań produktów leczniczych opisuje również odrębne wyniki objawów i innych aspektów funkcjonowania. Są to materiały metodologiczne, nie instrukcja samodzielnego kwalifikowania terapii ani prowadzenia badań u osób.
+
+### Stacja G1. Pięć pól zapisu
+
+W fikcyjnym modelu A kartę uzupełniono o godzinie 18:00 na podstawie aktualnego samopoczucia. Karta B uzupełniona o tej samej porze dotyczy całego dnia, a karta C wypełniona następnego ranka stanowi relację o poprzednim dniu. Uczestnik przypisuje osobno moment zapisu i okres odniesienia oraz zaznacza ewentualne opóźnienie. Nie porównuje liczbowych wartości jako jednej serii bez sprawdzenia zakresu i metody.
+
+| Pole | Znaczenie |
+|---|---|
+| Czas zapisania | Kiedy utworzono notatkę. |
+| Okno odniesienia | Jakiego czasu dotyczy zgłoszenie. |
+| Rodzaj miary | Obecność, liczba zdarzeń albo nasilenie. |
+| Źródło | Własna relacja, dokument lub inne źródło. |
+| Kompletność | Czy dany okres ma rzeczywisty zapis. |
+
+### Stacja H. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| CS13 | Zapis wieczorny dotyczący chwili porównano ze zgłoszeniem całego dnia. | Oddzielić okna czasowe, nie traktować ich jako identycznej miary. |
+| CS14 | W dzienniku odnotowano jeden dzień z objawami, ale trzy różne zdarzenia. | Rozróżnić liczbę dni i zdarzeń. |
+| CS15 | Wpis retrospektywny wykonano kilka dni po zdarzeniu. | Zachować datę zapisu i okres relacji; oznaczyć ograniczenie pamięci. |
+| CS16 | Wynik objawów nosowych dodano do innej skali bez definicji. | Nie tworzyć arbitralnego wyniku łącznego. |
+| CS17 | Dwa tygodnie mają podobną liczbę dni z objawami, ale odmienne informacje o aktywności. | Zachować różne aspekty funkcjonowania, nie przesądzać o ciężkości. |
+| CS18 | W modelu przerwano wypełnianie dziennika z powodu ciężkiego nagłego pogorszenia. | W sytuacji faktycznej pomoc 112/999 w zagrożeniu; dziennik nie ma pierwszeństwa. |
+
+### Stacja I. Obliczenie dwóch mianowników
+
+W 14 zaplanowanych fikcyjnych dniach zapisano informacje w 11, spośród nich w 7 zgłoszono dolegliwości. Kompletność 11/14 ≈ 78,6%, udział dni z dolegliwościami w dniach z wpisem 7/11 ≈ 63,6%. Nie można interpretować 7/14 jako potwierdzonego udziału dni z dolegliwościami w całym okresie, gdy status trzech dni pozostaje nieznany. Nie oceniamy na tej podstawie skuteczności leków lub przyczyny reakcji. Słuchacz otrzymuje po dwa punkty za karty CS13–18, cztery za obliczenia oraz wskazanie ograniczenia. H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą tekstową.
+
 ## Źródła
 
 1. AAAAI/ACAAI. [Rhinitis 2020: A practice parameter update][1], EN.
@@ -90,5 +121,11 @@ W 21 modelowych kartach 15 ma określony okres ważności prognozy, 13 określon
 
 [4]: https://atmosphere.copernicus.eu/how-cams-pollen-information-serves-local-level
 [5]: https://atmosphere.copernicus.eu/copernicus-joins-forces-european-aeroallergen-network-help-hay-fever-sufferers
+
+6. FDA. [Allergic Rhinitis: Developing Drug Products for Treatment, sekcja V.4][6], EN.
+7. EMA. [Guideline on the clinical development of medicinal products for the treatment of allergic rhino-conjunctivitis][7], EN.
+
+[6]: https://www.fda.gov/media/71158/download#page=13
+[7]: https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-clinical-development-medicinal-products-treatment-allergic-rhino-conjunctivitis_en.pdf#page=4
 
 Odczyt 27.12.2026. Prognozy linkowane, nie pobierano map. Grafiki i animacja H5P oryginalne, bez danych osób; odrębna licencja publiczna nieustalona.
