@@ -1,0 +1,3 @@
+# Rejestr multimediów 2.3
+
+[H5P — cztery pola stabilności](../h5p/02_03_cztery_pola_stabilnosci.h5p). Autor: opracowanie kursowe z pomocą ChatGPT, 27.12.2026. Autorska abstrakcyjna infografika, cztery hotspoty, GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: [rozdział WT1–6](../2_3_wiezadla_i_torebki.md). Odrębna licencja publiczna grafiki nieustalona. Brak danych osób i reprodukcji zdjęć klinicznych. Link do [OpenStax 9.6](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints) do lektury ilustracji u wydawcy (CC BY-NC-SA 4.0). Renderowanie i import nieprzetestowane.

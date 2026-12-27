@@ -37,7 +37,7 @@
    - 2.2.1. Podstawy teoretyczne i anatomia kliniczna
    - 2.2.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.2.3. Przypadek kliniczny, dokumentacja i samoocena
-2.3. Więzadła i torebki
+2.3. Więzadła i torebki — [materiał praktyczny](2_3_wiezadla_i_torebki.md), [H5P do pilotażu](h5p/02_03_cztery_pola_stabilnosci.h5p)
    - 2.3.1. Podstawy teoretyczne i anatomia kliniczna
    - 2.3.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.3.3. Przypadek kliniczny, dokumentacja i samoocena
