@@ -150,6 +150,29 @@ Na osobnej kartce przygotuj dwa modelowe komentarze po głosowaniu. Pierwszy dot
 
 Kryterium wykonania: właściwe rozpoznanie jednostki tekstu, odróżnienie stanowiska autora od przywołanej obiekcji, uzasadnienie wyboru pytania bez oceny osoby. Ćwiczenie jest formacyjne, nie zmienia pięciu opcji Choice, ustawień, ocen lub istniejącego animowanego H5P. Nie wprowadzamy dodatkowej ankiety ani zbierania wrażliwych deklaracji.
 
+## Szósta runda: przyczyna szczegółowa a przyczyna istnienia
+
+W [Summa theologiae I, q. 44, a. 2](https://www.newadvent.org/summa/1044.htm) [9] oraz [q. 45, a. 1](https://www.newadvent.org/summa/1045.htm) [10] Tomasz odróżnia rozpatrywanie powstawania określonej rzeczy od rozważań o przyczynie bytu jako takiego. W jego ujęciu stworzenie nie jest jedną z przemian zachodzących w już istniejącej materii. Nie należy jednak bez dalszej analizy przyjmować, że wszyscy filozofowie podzielają tomistyczną teorię bytu. Zadaniem kursowym jest odtworzenie i ocena rozumowania w jego właściwym kontekście, a nie test przekonań uczestnika.
+
+### Warsztat 5. Co dokładnie wyjaśnia odpowiedź?
+
+Na pierwszej kartce znajduje się fikcyjny opis mechanizmu powstawania kryształu. Na drugiej pytanie o to, co oznacza, że dany byt istnieje. Nie przypisujemy drugiej kartce roli dodatkowego pomiaru fizycznego. Nie wyprowadzamy też z pierwszej automatycznie rozstrzygnięcia całej metafizyki. Wybierz A–E jako pierwszy krok analizy i wskaż, czego oczekujesz po jego wykonaniu. Przykładowo doprecyzowanie słowa „przyczyna” może rozjaśnić sens sporu; jeśli pojęcia są już rozróżnione, przydatne może być badanie przesłanek.
+
+W parach przygotuj jedną parafrazę fragmentu Tomasza i jeden rzeczowy zarzut wobec jego argumentacji. Druga osoba sprawdza, czy parafraza odpowiada jednostce tekstu, a zarzut rzeczywiście dotyczy przyjętej przesłanki. Nie wymagamy rozstrzygnięcia problemu w kilku zdaniach. Można wskazać potrzebę dalszych lektur bez deklarowania własnego stanowiska.
+
+### Warsztat 6. Granice analogii i dwojakie użycie słowa „powstaje”
+
+| Karta | Modelowy błąd lub trudność | Kierunek analizy |
+|---|---|---|
+| C1 | Uformowanie przedmiotu z istniejącego materiału utożsamiono ze stworzeniem w sensie Tomasza. | Odróżnić przemianę i przyczynę całego bytu. |
+| C2 | Ponieważ opisano mechanizm, uznano za rozwiązane każde pytanie o istnienie. | Wskazać dodatkową przesłankę potrzebną do takiego wniosku. |
+| C3 | Nieznany mechanizm przedstawiono jako wystarczający dowód tezy metafizycznej. | Nie zastępować racji samą niewiedzą o zjawisku. |
+| C4 | Uczeń zakłada, że Tomasz odrzuca badania przyczyn przyrodniczych. | Sprawdzić q. 44, a. 2 i rozróżnienie zakresów. |
+| C5 | Przykład kryształu uznano za eksperymentalny dowód stworzenia. | Wyjaśnić pomocniczą rolę analogii. |
+| C6 | Odmowa podania własnego światopoglądu została uznana za brak pracy. | Ocenić analizę tekstu, nie prywatną deklarację. |
+
+Na osobnej kartce sformułuj odpowiedź na wybraną obiekcję bez odwołania do cech rozmówcy. Wskaż jedną rzecz, którą obecny przykład rzeczywiście objaśnia, i jedną, której nie rozstrzyga. W [łacińskim tekście q. 44–45](https://www.corpusthomisticum.org/sth1044.html) [5] znajdź odpowiadającą część artykułu, aby uniknąć przypisywania Tomaszowi własnej analogii. Wykonanie ćwiczenia polega na poprawnym rozróżnieniu przedmiotu wyjaśnienia i ocenie jawnych racji. Nie zmieniamy oryginalnego wyboru Choice, ustawień ani wartości ocen. Zachowana mapa H5P pozostaje powtórzeniem metody analizy.
+
 ## Uwagi wdrożeniowe
 
 Treść jest przygotowana jako jedna aktywność Choice z pięcioma opcjami. Przy rzeczywistej konfiguracji nie publikować nazw osób przy odpowiedziach, nie obiecywać pełnej anonimowości wobec prowadzących; sposób dostępu do wyników zależy od ustawień i ról Moodle [3]. Omówienie udostępnić po oddaniu odpowiedzi. Test importu i konfiguracja nie zostały wykonane.
@@ -167,5 +190,8 @@ Treść jest przygotowana jako jedna aktywność Choice z pięcioma opcjami. Prz
 
 7. Tomasz z Akwinu. [Summa theologiae I, q. 2, a. 1–2](https://www.newadvent.org/summa/1002.htm), EN.
 8. Tomasz z Akwinu. [Summa theologiae I, q. 2](https://www.corpusthomisticum.org/sth1002.html), LA. Oba odsyłacze odczytano 27.12.2026.
+
+9. Tomasz z Akwinu. [Summa theologiae I, q. 44, a. 2](https://www.newadvent.org/summa/1044.htm), EN.
+10. Tomasz z Akwinu. [Summa theologiae I, q. 45, a. 1](https://www.newadvent.org/summa/1045.htm), EN; porównano LA [5], dostęp 27.12.2026.
 
 Status: treść do recenzji i wdrożenia; bez deklaracji istniejącej konfiguracji ani importu Moodle.
