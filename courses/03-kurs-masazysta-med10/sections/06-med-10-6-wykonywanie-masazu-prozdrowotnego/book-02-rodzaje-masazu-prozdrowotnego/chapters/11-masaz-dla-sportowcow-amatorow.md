@@ -1,55 +1,35 @@
 # 6.2.10. Masaż dla sportowców amatorów
 
-*Rozdział szczegółowy (podrozdział) tematu 6.2 — Rodzaje masażu prozdrowotnego*
+*Podrozdział 6.2 — Rodzaje masażu prozdrowotnego. Materiał do recenzji klinicznej i zawodowej. Pracownia obejmuje wyłącznie fikcyjne karty, bez zabiegów, badań i kwalifikacji rzeczywistych osób.*
 
-## Dlaczego to ważne
+## Cel i granice nauki
 
-Masaż sportowy dzielimy czasowo: PREDYSPOZYCYJNY (10-20 min przed startem: szybkie rozcieranie/oklepywanie, pobudzenie), POWYSIŁKOWY/regeneracyjny (do 30-60 min po: głaskanie odpływowe, delikatne rozcieranie, rozciąganie), PRZEBUDOWUJĄCY (24-72 h: głębsza praca z tkanką zmęczoną). Zakazy: masaż głęboki tuż przed startem (obniżenie compliance), masaż przy DOMS pierwszej doby u amatora, jakakolwiek praca nad mięśniem z podejrzeniem naderwania.
+Przy aktywności rekreacyjnej należy odróżnić odczucie komfortu, bolesność zgłaszaną po wysiłku, wynik sportowy i rzeczywisty uraz. [Davis i wsp., 2020, przegląd systematyczny i metaanaliza](https://pubmed.ncbi.nlm.nih.gov/32426160/) objął 29 badań i 1012 osób; nie wykazano bezpośredniej poprawy siły, skoku, sprintu, wytrzymałości ani zmęczenia, a wpływ na elastyczność i opóźnioną bolesność mięśniową był niewielki. Nie wynika z tego uniwersalny harmonogram zabiegów, zakaz przez arbitralną liczbę godzin ani potwierdzenie zapobiegania kontuzjom. Zgłoszenie świeżego urazu wymaga właściwej oceny, nie próbnego masażu, rozciągania lub testowania obciążenia.
 
-## Istota zagadnienia — ujęcie systematyczne
+## Pracownia – analiza decyzji i komunikacji
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| K1 | Reklama obiecuje szybszy sprint po masażu. | Nie potwierdza tego wskazany przegląd. |
+| K2 | Osoba czuje się lepiej, wynik biegu bez zmiany. | Zachować dwie oddzielne obserwacje. |
+| K3 | Zgłoszono nowy ostry ból po urazie. | Nie stosować próbnego masażu; właściwa ocena. |
+| K4 | Ktoś narzuca stały czas zabiegu każdej osobie. | Brak podstaw do uniwersalnego protokołu. |
+| K5 | Wynik zawodów jest gorszy mimo komfortu. | Nie utożsamiać komfortu z wydolnością. |
+| K6 | Osoba chce rozpocząć trening mimo niejasnych objawów. | Nie kwalifikować do obciążenia na podstawie karty. |
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+Zadanie: w każdej karcie oddziel cel usługi, zgłoszoną informację, brakujące dane i właściwy następny krok. Nie wybieraj parametrów zabiegowych ani nie oceniaj stanu zdrowia uczestników. Przedstaw krótkie neutralne zdanie dla osoby, bez obietnic wyników klinicznych. Przy niejasnym bezpieczeństwie odstąp od czynności; w nagłym zagrożeniu zdrowia lub życia wezwij 112/999. Dokumentowanie nie zastępuje pomocy. Nie wystawiaj skierowania w imieniu uprawnionego lekarza. Wynik ćwiczenia: 2 pkt za uzasadnienie i 2 za granicę działania w każdej karcie, maks. 24; nie jest to potwierdzenie kwalifikacji.
 
-## Metodyka postępowania — krok po kroku
+## Kontrola jakości
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+- Rozróżnij relację osoby, informację z dokumentu i własny wniosek.
+- Zgoda nie zastępuje oceny bezpieczeństwa; odmowę zawsze respektuj.
+- W modelowej dokumentacji zapisz fakty, brak danych oraz dalsze uzgodnienie bez zbędnych informacji osobowych.
+- [Wspólny H5P 6.2](../h5p/6_2_mapa_bezpieczenstwa_rodzajow.h5p) zawiera ćwiczenia o granicach usługi. Import i renderowanie pozostają do sprawdzenia.
 
-## Scenariusz sytuacyjny (studium przypadku)
+## Źródła
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+[Davis i wsp., 2020, przegląd systematyczny i metaanaliza](https://pubmed.ncbi.nlm.nih.gov/32426160/); [NCCIH – Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know) (EN, odsyłacze zweryfikowane 27.12.2026). Nie kopiowano grafik. Niezależna recenzja pozostaje otwarta.
 
-## Najczęstsze błędy początkujących
-
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
-
-## Pytania utrwalające
-
-1. Omów mechanizmy leżące u podstaw: Masaż dla sportowców amatorów. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
-
-## Słowniczek minimalny
-
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
-
----
-
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+**Pamiętaj:** prawda – opieraj się na aktualnej wiedzy; piękno – szanuj godność człowieka; sprawiedliwość – zachowuj jednakowy standard bezpieczeństwa. Materiał nie nadaje kwalifikacji MED.10.
 
 <!-- subch-v2 -->

@@ -1,55 +1,35 @@
 # 6.2.3. Masaż bez przyrządów
 
-*Rozdział szczegółowy (podrozdział) tematu 6.2 — Rodzaje masażu prozdrowotnego*
+*Podrozdział 6.2 — Rodzaje masażu prozdrowotnego. Materiał do recenzji klinicznej i zawodowej. Pracownia obejmuje wyłącznie fikcyjne karty, bez zabiegów, badań i kwalifikacji rzeczywistych osób.*
 
-## Dlaczego to ważne
+## Cel i granice nauki
 
-Masaż przyrządowy (VCP, wibratory, roller): standaryzacja bodźca, oszczędność dłoni masażysty. Zasady: nigdy na wyrostki kostne/ przystosowanie naczyń/ bieliznę metalową; czas na okolicę ≤ 3-5 min; siła i częstotliwość wg protokołu producenta i karty pacjenta. Przeciwwskazania wspólne dla masażu + lokalne (implanty, rozrusznik serca— zakaz pracy w promieniu 15 cm!).
+Temat dotyczy masażu manualnego, nie korzystania z przyrządów. Głaskanie, rozcieranie, ugniatanie czy oklepywanie są nazwami technik, ale sama znajomość nazwy nie kwalifikuje do wykonania. [NCCIH – Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know) opisuje rzadkie poważne zdarzenia niepożądane, zatem brak wyposażenia nie oznacza braku zagrożeń. Poprzedni tekst pomylił zakres z masażem przyrządowym oraz podał nieuzasadniony uniwersalny czas i odstęp od implantu. Nie traktujemy odległości od implantu jako kryterium gwarantującego bezpieczeństwo, a urządzenia wymagają odrębnej dokumentacji, zgodności z przeznaczeniem i właściwej oceny.
 
-## Istota zagadnienia — ujęcie systematyczne
+## Pracownia – analiza decyzji i komunikacji
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| K1 | Opis mówi o rollerze. | To przyrząd, nie technika bezprzyrządowa. |
+| K2 | Nazwa techniki nie zawiera informacji o ocenie osoby. | Nie wybierać parametrów ani nie wykonywać próby. |
+| K3 | Podano arbitralny odstęp od implantu. | Nie uznawać tej odległości za gwarancję bezpieczeństwa. |
+| K4 | Osoba zgłasza utratę czucia. | Nie wykonywać prób bodźcowych ani masować na tej podstawie. |
+| K5 | Instruktor pokazuje nazwy na karcie. | Rozpoznać termin, bez naśladowania na uczestniku. |
+| K6 | Ktoś utożsamia brak sprzętu z brakiem ryzyka. | Skorygować; ryzyko nie zależy wyłącznie od wyposażenia. |
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+Zadanie: w każdej karcie oddziel cel usługi, zgłoszoną informację, brakujące dane i właściwy następny krok. Nie wybieraj parametrów zabiegowych ani nie oceniaj stanu zdrowia uczestników. Przedstaw krótkie neutralne zdanie dla osoby, bez obietnic wyników klinicznych. Przy niejasnym bezpieczeństwie odstąp od czynności; w nagłym zagrożeniu zdrowia lub życia wezwij 112/999. Dokumentowanie nie zastępuje pomocy. Nie wystawiaj skierowania w imieniu uprawnionego lekarza. Wynik ćwiczenia: 2 pkt za uzasadnienie i 2 za granicę działania w każdej karcie, maks. 24; nie jest to potwierdzenie kwalifikacji.
 
-## Metodyka postępowania — krok po kroku
+## Kontrola jakości
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+- Rozróżnij relację osoby, informację z dokumentu i własny wniosek.
+- Zgoda nie zastępuje oceny bezpieczeństwa; odmowę zawsze respektuj.
+- W modelowej dokumentacji zapisz fakty, brak danych oraz dalsze uzgodnienie bez zbędnych informacji osobowych.
+- [Wspólny H5P 6.2](../h5p/6_2_mapa_bezpieczenstwa_rodzajow.h5p) zawiera ćwiczenia o granicach usługi. Import i renderowanie pozostają do sprawdzenia.
 
-## Scenariusz sytuacyjny (studium przypadku)
+## Źródła
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+[NCCIH – Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know) (EN, odsyłacze zweryfikowane 27.12.2026). Nie kopiowano grafik. Niezależna recenzja pozostaje otwarta.
 
-## Najczęstsze błędy początkujących
-
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
-
-## Pytania utrwalające
-
-1. Omów mechanizmy leżące u podstaw: Masaż bez przyrządów. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
-
-## Słowniczek minimalny
-
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
-
----
-
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+**Pamiętaj:** prawda – opieraj się na aktualnej wiedzy; piękno – szanuj godność człowieka; sprawiedliwość – zachowuj jednakowy standard bezpieczeństwa. Materiał nie nadaje kwalifikacji MED.10.
 
 <!-- subch-v2 -->

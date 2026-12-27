@@ -128,7 +128,7 @@ Temat 6.2 wiąże wiedzę teoretyczną z praktyką manualną. Analiza fikcyjnych
 
 ## Struktura rozdziału
 
-Szczegółowe opracowania znajdują się w podrozdziałach niniejszej książki. Pozostają do audytu, zwłaszcza w zakresie profilaktyki odleżyn, ciepła, ciąży i połogu. Do czasu niezależnego przeglądu nie stosować zawartych tam parametrów lub instrukcji zabiegowych na osobach. Rozdział zbiorczy służy przeglądowi programu i bezpieczeństwa.
+Szczegółowe opracowania znajdują się w podrozdziałach niniejszej książki. Wstępny audyt bezpieczeństwa objął wszystkie dziesięć podrozdziałów 6.2: 6.2.1, 6.2.4 i 6.2.9 oraz 6.2.2–3, 6.2.5–8 i 6.2.10. Zastąpiono powielone szablony i nieuzasadnione parametry ćwiczeniami dokumentacyjnymi. Nadal wymagają niezależnej recenzji klinicznej, zawodowej i prawnej; nie stosować materiału jako instrukcji zabiegowej. Rozdział zbiorczy służy przeglądowi programu i bezpieczeństwa.
 
 ## Źródła i status recenzji
 
@@ -140,6 +140,6 @@ Szczegółowe opracowania znajdują się w podrozdziałach niniejszej książki.
 6. NHS. [Pregnancy symptoms you need to get help for](https://www.nhs.uk/pregnancy/common-symptoms/pregnancy-symptoms-you-need-to-get-help-for/), EN.
 7. MEN. [Informator Technik masażysta, s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
 
-Źródła odczytano 27.12.2026. Potrzebna niezależna recenzja kliniczna, zawodowa i prawna. Przegląd bezpieczeństwa tego rozdziału nie potwierdza jeszcze poprawności wszystkich pozostałych podrozdziałów książki; należy zweryfikować je osobno przed publikacją. Odsyłacze bez reprodukcji grafik.
+Źródła odczytano 27.12.2026. Potrzebna niezależna recenzja kliniczna, zawodowa i prawna. Wstępny audyt wszystkich podrozdziałów nie zastępuje niezależnej recenzji przed publikacją. Odsyłacze bez reprodukcji grafik.
 
 <!-- subch-v1 -->
