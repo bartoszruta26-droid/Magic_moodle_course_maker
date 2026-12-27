@@ -1,0 +1,71 @@
+::PULM_FORM_4_10_KONTROLA_01::Co dowodzi niezgodność sum wiersza {
+=Istnienia niespójności#Tak, naruszono warunek
+~Dokładnej lokalizacji każdego błędu#Nie ma jeszcze dodatkowych informacji
+~Pewnej poprawnej tablicy#Brak dowodu jednoznaczności
+}
+
+::PULM_FORM_4_10_KONTROLA_02::A ma widoczną sumę W1 siedem i oczekiwaną osiem. Jaka jest różnica {
+=Plus jeden#Tak, oczekiwana minus widoczna
+~Minus jeden#Odwrócono kolejność odejmowania
+~Zero#Sumy są różne
+}
+
+::PULM_FORM_4_10_KONTROLA_03::A bez sum kolumn i przy jednym błędzie. Ile możliwych pól {
+=Trzy w pierwszym wierszu#Tak, każde z trzech może zmienić sumę
+~Jedno w pierwszym wierszu#Brak reguły rozróżnienia kolumn
+~Wszystkie sześć#Drugi wiersz nie ma rozbieżności
+}
+
+::PULM_FORM_4_10_KONTROLA_04::A z sumami kolumn wskazuje W1 i K2. Gdzie pole przy jednej pomyłce {
+=W1K2#Tak, przecięcie niezerowych różnic
+~W1K1#K1 ma zgodną sumę
+~W2K2#W2 ma zgodną sumę
+}
+
+::PULM_FORM_4_10_KONTROLA_05::Dwie niezerowe różnice wierszy w B. Czy wystarczy jedna komórka {
+=Nie, jedna komórka należy do jednego wiersza#Tak, model jednego błędu jest sprzeczny z warunkami
+~Tak, każda komórka zmienia oba wiersze#Jedna komórka nie należy do obu wierszy
+~Tak, pod warunkiem zmiany koperty bez zgody#Założono poprawne sumy odniesienia
+}
+
+::PULM_FORM_4_10_KONTROLA_06::B drugi wariant ma dwie możliwe korekty. Co to oznacza {
+=Nie odtworzono jednoznacznej tablicy#Tak, warunki spełnia więcej niż jeden wariant
+~Pierwsza korekta musi być prawdziwa#Brak dodatkowego dowodu
+~Druga korekta musi być prawdziwa#Brak dodatkowego dowodu
+}
+
+::PULM_FORM_4_10_KONTROLA_07::C1 i C2 mają równe sumy. Czy pola są identyczne {
+=Nie, w podanych tablicach różnią się wszystkie pola#Tak, sumy nie określają całej tablicy
+~Tak, ponieważ sumy są równe#To nie wynika z sum
+~Tak, bo liczba kolumn jest równa#Kształt tabeli nie dowodzi identyczności wartości
+}
+
+::PULM_FORM_4_10_KONTROLA_08::Co można odtworzyć po dodaniu W1K1 w modelu C {
+=Pozostałe trzy wartości z ustalonych sum#Tak, dodatkowy wpis w tym modelu wystarcza
+~Nigdy niczego#Warunki wystarczają do rozwiązania
+~Tylko sumę całkowitą#Można ustalić też pola
+}
+
+::PULM_FORM_4_10_KONTROLA_09::Suma wierszy koperty D wynosi dziewięć, kolumn osiem. Co wiadomo {
+=Nie istnieje tablica spełniająca obie sumy jednocześnie#Tak, oba sposoby sumowania muszą dać to samo
+~Tablica musi mieć osiem żetonów#Sprzeczność nie rozstrzyga właściwej sumy
+~Tablica musi mieć dziewięć żetonów#Sprzeczność nie rozstrzyga właściwej sumy
+}
+
+::PULM_FORM_4_10_KONTROLA_10::Czy hipotetyczna korekta sumy dowodzi że była błędna {
+=Nie, to tylko jeden wariant zgodny z założeniami#Tak, potrzeba niezależnego potwierdzenia
+~Tak, zawsze#Możliwe są inne warianty
+~Tak, jeśli jest nowsza#Data nie dowodzi poprawności
+}
+
+::PULM_FORM_4_10_KONTROLA_11::Co oznacza brak wykrytej niespójności {
+=Zgodność w zakresie sprawdzonych warunków#Tak, ograniczamy wniosek do kontroli
+~Pewność co do każdego pola#C1 i C2 mają te same sumy
+~Pewność co do historii wszystkich zmian#Kontrola sum nie odtwarza historii
+}
+
+::PULM_FORM_4_10_KONTROLA_12::Co warunkuje jednoznaczne odtworzenie w modelu {
+=Dodatkowe informacje i tylko jedno dopuszczalne rozwiązanie#Tak, trzeba wykluczyć alternatywy
+~Wskazanie pierwszej możliwej korekty#Pierwsza korekta może być jedną z wielu
+~Duża liczba dowolnych sum#Sprzeczne sumy nie dają rozstrzygnięcia
+}
