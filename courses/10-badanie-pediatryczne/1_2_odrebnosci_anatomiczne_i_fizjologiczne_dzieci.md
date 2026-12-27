@@ -141,6 +141,39 @@ Dwa pierwsze modele mają identyczny przyrost liczbowy, lecz inny odstęp. Dydak
 
 Uczestnik przygotowuje neutralny komunikat: „Dostępny zapis pokazuje dwie liczby, jednak brakuje informacji o metodzie albo odstępie czasu. Ocenę ich znaczenia przeprowadzi właściwy zespół”. Przyznaj po 1 pkt za rozpoznanie ograniczenia i 1 za uzasadnienie, maks. 12. Błędy dotyczące oceniania zdrowia z samego wykresu, wykonywania rzeczywistego pomiaru i opóźniania pomocy wymagają omówienia niezależnie od punktacji. Zaliczenie nie jest kwalifikacją do badania dzieci.
 
+
+### Stacja H. Rozwój i funkcjonowanie w codziennym kontekście
+
+W pediatrii wiek kalendarzowy pomaga uporządkować informacje, ale nie opisuje automatycznie umiejętności dziecka. W różnych okresach rozwoju istotne mogą być inne aspekty samodzielności, komunikacji, ruchu i udziału w życiu społecznym. Ocena powinna uwzględniać wcześniejsze funkcjonowanie, warunki obserwacji i zgłaszane przez dziecko lub opiekuna potrzeby. Nie należy sprowadzać rozwoju do pojedynczego pomiaru ani przenosić informacji z modelu dorosłego na dziecko.
+
+[CDC – Developmental Monitoring and Screening](https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html) [11] rozróżnia ciągłe obserwowanie zmian w rozwoju od bardziej sformalizowanego przesiewu. [Key Points about CDC's Developmental Milestone Checklists](https://www.cdc.gov/act-early/milestones/key-points.html) [12] wyjaśnia, że karty kamieni milowych wspierają rozmowę, ale nie zastępują standaryzowanego przesiewu ani diagnozy. To opis amerykańskich materiałów edukacyjnych; nie przenosimy harmonogramów wizyt lub kwalifikacji do polskiego systemu. W pracowni nie wykonujemy przesiewu, nie stosujemy skali rozwoju, nie prosimy uczestników o fotografie i nie rejestrujemy rzeczywistych danych dzieci.
+
+Prowadzący przygotowuje trzy zestawy kart z informacją dotyczących wyłącznie modelowych osób. W pierwszym odnotowano zgłoszenie opiekuna dotyczące codziennej czynności, w drugim relację samego dziecka o innej sytuacji, w trzecim istnieje wzmianka o wcześniejszej ocenie bez podania narzędzia. Zadanie nie polega na porównywaniu dziecka z listą umiejętności przewidzianych dla wieku. Kursant zapisuje źródło, kontekst oraz granicę wniosku. Następnie wskazuje, które pytanie wymaga profesjonalnej oceny, a nie samodzielnej interpretacji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PE19 | W notatce „opiekun obserwuje trudności” zastąpiono rozpoznaniem zaburzenia rozwoju. | Utrzymać źródło i treść relacji; rozpoznanie pozostawić właściwej ocenie. |
+| PE20 | Karta kamieni milowych została opisana jako wykonany test przesiewowy. | Rozdzielić materiał pomocniczy od formalnego narzędzia. |
+| PE21 | W raporcie wspomniano wcześniejszą ocenę, lecz brakuje jej daty i metody. | Nie wnioskować o aktualnym funkcjonowaniu ani o wyniku narzędzia. |
+
+### Stacja I. Zmienne potrzeby i warunki obserwacji
+
+[NICE NG204](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations) [7] podkreśla uwzględnianie indywidualnych potrzeb komunikacyjnych i zmian w nich w różnych sytuacjach, także w zależności od samopoczucia. Potrzeba wsparcia nie jest stałą etykietą, którą można automatycznie przenosić na każdą przyszłą wizytę. Na kartach porównujemy funkcję opisywaną w różnych okolicznościach: podczas spokojnej codziennej aktywności, w obcym miejscu i w okresie gorszego samopoczucia. Nie wywołujemy bólu, wysiłku, zmęczenia ani stresu dla celów badania; nie odgrywamy dziecka w sytuacji kryzysowej. Odróżniamy zgłoszoną zmianę funkcjonowania od trwałej cechy osoby.
+
+| Karta | Fikcyjna sytuacja | Kierunek rozwiązania |
+|---|---|---|
+| PE22 | Dziecko w znanym środowisku chętnie rozmawia, w obcym miejscu woli obrazek. | Zapisz oba konteksty, dostosuj formę informacji, nie wyprowadzaj rozpoznania z preferencji. |
+| PE23 | Opiekun zgłasza zmianę typowej czynności, jeden zapis z wizyty jej nie zawiera. | Zachowaj relację i jej czas; pojedyncza obserwacja nie wyklucza zmiany. |
+| PE24 | W scenariuszu ktoś chce ukończyć kartę mimo nagłego ciężkiego pogorszenia. | W realnym zagrożeniu natychmiastowa pomoc 112/999, dokumentacja nie może opóźniać działania. |
+
+### I.1. Arkusz jakości notatki
+
+Każdy zespół zapisuje po dwa pola dla każdej karty: informację źródłową i ograniczenie interpretacji. Dla kart PE22–24 dodaje trzecie pole dotyczące właściwego bezpieczeństwa lub dostępności. W modelowym audycie z 16 zapisów 12 ma jawnie podane źródło, a spośród nich 9 wskazuje warunki obserwacji. Oblicz 12/16 = 75%, 9/12 = 75% oraz 9/16 = 56,25%. Dwie pierwsze proporcje są identyczne liczbowo, ale mają różne mianowniki. To wyniki jakości abstrakcyjnych kart, nie proporcje dotyczące rozwoju, stanu zdrowia lub ryzyka. Brak informacji nie dowodzi braku umiejętności.
+
+Prowadzący przyznaje po jednym punkcie za rozpoznanie granicy danych i uzasadnienie w sześciu kartach, dodatkowo trzy za poprawne mianowniki. Łącznie 15 punktów. W ocenie nie uwzględnia się zachowania ani sprawności rzeczywistych dzieci. Zaliczenie nie jest kwalifikacją. Ścieżki pomocy, badania i interpretację kliniczną pozostawiamy właściwym osobom. Zachowany H5P utrwala ogólne pola kontekstu wiekowego; nowe ćwiczenia są jego tekstowym rozszerzeniem.
+
+Dodatkowo odróżnij datę otrzymania wcześniejszego raportu od daty opisanej obserwacji, aby zachować poprawną chronologię funkcjonowania modelowej osoby.
+
 ## Źródła
 
 1. WHO. [Child growth standards](https://www.who.int/tools/child-growth-standards), EN, materiały wraz z filmem źródłowym; wykorzystujemy wyłącznie odsyłacz.
@@ -155,5 +188,8 @@ Uczestnik przygotowuje neutralny komunikat: „Dostępny zapis pokazuje dwie lic
 8. CDC. [What Are Clinical Growth Charts?](https://www.cdc.gov/growth-chart-training/hcp/overview/what-are-clinical-growth-charts.html), EN.
 9. WHO. [Length velocity](https://www.who.int/tools/child-growth-standards/standards/length-velocity), EN, odsyłacz do opisu i tabel.
 10. NICE. [NG75 – Faltering growth: recognition and management](https://www.nice.org.uk/guidance/ng75/chapter/recommendations), EN.
+
+11. CDC. [Developmental Monitoring and Screening](https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html), EN.
+12. CDC. [Key Points about CDC's Developmental Milestone Checklists](https://www.cdc.gov/act-early/milestones/key-points.html), EN. Wyłącznie odsyłacze do opisów; nie kopiowano kart ani fotografii.
 
 Źródła odczytano 27.12.2026. Grafiki i animacja H5P autorskie; wykresy i wideo WHO pozostają odsyłaczami, bez kopiowania i bez twierdzenia o swobodnej redystrybucji. Przed wykorzystaniem kursu do szkolenia klinicznego potrzebna jest niezależna recenzja pediatryczna.
