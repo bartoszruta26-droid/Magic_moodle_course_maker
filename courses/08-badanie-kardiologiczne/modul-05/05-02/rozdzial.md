@@ -46,6 +46,12 @@ W ćwiczeniu posługujemy się całkowicie abstrakcyjnym testem T dotyczącym um
 
 Parametry oszacowane w jednej grupie mogą nie odzwierciedlać działania testu w innej, np. z powodu różnic w spektrum badanych stanów, procedurze, doborze populacji i standardzie odniesienia. Dlatego nie wolno przenosić wartości modelowych na realne wyniki.
 
+## 4. Zgodność dwóch metod nie oznacza poprawności rozpoznania
+
+W badaniach porównawczych metoda używana jako punkt odniesienia nie zawsze jest uznanym standardem ustalania stanu badanego. Właśnie dlatego [wytyczna statystyczna FDA](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda) [4] odróżnia miary zgodności od miar dokładności. Jeżeli porównujemy metodę T ze zwykłą metodą porównawczą R, wynik dodatni R nie stanowi automatycznie dowodu obecności stanu Q. PPA (positive percent agreement) oznacza odsetek dodatnich wyników T wśród dodatnich wyników R, a NPA (negative percent agreement) odsetek ujemnych wyników T wśród ujemnych R. Należy wskazać kierunek porównania. Nie nadajemy tym wartościom nazw czułości i swoistości, gdy brak właściwego standardu odniesienia.
+
+Zgodność ogólna może ukryć istotne różnice w zachowaniu metod dla odmiennych kategorii. Dlatego w analizie publikacji trzeba odczytać wszystkie cztery liczebności, opisać R i sprawdzić niepewność oszacowań. Zgodność nie rozstrzyga, która metoda jest poprawna w konkretnej rozbieżności. W syntetycznej stacji G uczymy się rachunku na fikcyjnych danych, bez kwalifikowania rzeczywistego pacjenta do diagnostyki lub leczenia.
+
 ## Źródła
 
 1. European Society of Cardiology. [Initial assessment of patients with acute chest pain](https://dam-assets.escardio.org/download/97c16c6cb32311f094f36eaea97c5913), odniesienie do wytycznych ESC 2023, EN; ilustracja dostępna u wydawcy, bez reprodukcji.

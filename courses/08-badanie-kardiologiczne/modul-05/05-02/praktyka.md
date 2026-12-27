@@ -49,3 +49,29 @@ Dla A: PPV = 80/170 ≈ 47,1%, NPV = 810/830 ≈ 97,6%. Dla B: PPV = 400/450 ≈
 ## Stacja F. Metryka porównania
 
 Na karcie badania wypisz: badana populacja, standard odniesienia, definicja wyniku dodatniego, liczba jednoznacznych wyników i brakujące dane. Następnie odróżnij prawdopodobieństwo przypisane grupie od indywidualnej oceny klinicznej. W pracy na źródłach sprawdzamy, czy opis badania odpowiada na postawione pytanie. Nie dobieramy testów klinicznych dla rzeczywistego pacjenta i nie ustalamy progów decyzyjnych.
+
+## Stacja G. Dwie tablice o jednakowej zgodności ogólnej
+
+Porównujemy dwa fikcyjne warianty testu T z metodą R, która **nie** jest standardem ustalenia stanu Q. Dla każdej tablicy jest 100 kart, R+ = 20 i R− = 80.
+
+| Wariant | T+ R+ | T− R+ | T+ R− | T− R− |
+|---|---:|---:|---:|---:|
+| A | 15 | 5 | 5 | 75 |
+| B | 10 | 10 | 0 | 80 |
+
+W A: PPA = 15/20 = 75%, NPA = 75/80 = 93,75%, zgodność ogólna = 90/100 = 90%. W B: PPA = 10/20 = 50%, NPA = 80/80 = 100%, zgodność ogólna także 90%. Ten sam wskaźnik ogólny nie uzasadnia wniosku, że rozkład zgodności jest identyczny. Ponieważ R nie rozstrzyga stanu Q, żaden z tych rachunków sam w sobie nie ujawnia trafności diagnostycznej. Nie wyliczamy z nich prawdopodobieństwa konkretnej choroby. W rzeczywistej publikacji ocena wymaga ponadto informacji o niepewności i doborze populacji.
+
+## Stacja H. Sześć kart decyzji o zgodności
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KS13 | Dwie metody zgodne w 90% kart, bez standardu odniesienia. | Nie nazywać zgodności dokładnością diagnostyczną. |
+| KS14 | Wariant B ma zgodność ujemną 100%, lecz dodatnią 50%. | Pokazać oba wyniki oraz mianowniki. |
+| KS15 | Autor zamienił kierunek porównania T z R na R z T. | Ponownie ustalić właściwy mianownik; opisać kierunek. |
+| KS16 | Wynik rozbieżny automatycznie przypisano błędowi T. | Nie rozstrzygać poprawności bez niezależnej informacji. |
+| KS17 | W karcie brak opisu metody R. | Odnotować nieznany charakter porównania; nie interpretować jako standardu. |
+| KS18 | Zgodność syntetyczna przedstawiona jako wskaźnik ryzyka zawału. | Cofnąć takie twierdzenie; dane nie dotyczą pacjentów ani chorób. |
+
+## Stacja I. Jedno zdanie dla recenzenta
+
+Uczestnik podaje rodzaj miary, jej mianownik i ograniczenie. Przykład: „Warianty mają jednakową ogólną zgodność z metodą R, ale różnią się zgodnością dodatnią i ujemną; nie ustalono trafności względem stanu Q”. W [źródle FDA](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda) (EN, odczyt 27.12.2026) odszukaj część o porównaniach bez standardu odniesienia. Nie kopiujemy tabel źródła; powyżej autorski model liczbowy. Nie stosujemy wskaźników z ćwiczenia jako reguł klinicznych.

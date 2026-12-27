@@ -7,3 +7,7 @@ Przygotuj fikcyjne karty KS1–KS6, bez danych pacjentów i bez rzeczywistych za
 ## Klucz stacji D–F
 
 Po dwa punkty za KS7–12, cztery za obie pary wartości predykcyjnych i cztery za opis granicy porównania. Dane są syntetyczne, bez wartości dla konkretnych testów klinicznych. Odróżnij analizę źródeł od indywidualnego rozpoznawania. Nie zmieniaj konfiguracji Moodle. Dotychczasowe animowane H5P pozostaje powiązane z wcześniejszą stacją, nowe karty stanowią jej rozszerzenie.
+
+## Klucz stacji G–I
+
+Po dwa punkty za KS13–18, sześć za poprawne trzy miary w obu tablicach i dwa za zdanie o ograniczeniu. Jeśli kursant używa słów czułość lub swoistość dla porównania z R, należy skorygować termin i uzasadnienie. Zaliczenie ćwiczenia nie uprawnia do indywidualnej interpretacji badań. Zachowano wcześniejszy H5P; tekstowe stacje G–I uzupełniają go, bez zmian konfiguracji ocen.
