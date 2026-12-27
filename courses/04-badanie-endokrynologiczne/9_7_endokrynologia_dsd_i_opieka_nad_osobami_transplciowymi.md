@@ -112,6 +112,34 @@ Punktuj rozróżnienie celu, źródła, niepewności i właściwego odbiorcy. Ni
 
 **[H5P — cztery pola przekazania informacji](h5p/09_07_cztery_pola_przekazania_opieki.h5p)**: autorska klikana infografika, cztery wybierane etapy pojęciowe, trzy decyzje i GIF 4 klatki/3,2 s bez zapętlenia. Alternatywa tekstowa: tabela i sześć kart. Pakiet content-only; import, odtwarzanie i test dostępności w Moodle pozostają otwarte. Nie zawiera danych osobowych.
 
+## 7. Pracownia D — status wariantu genetycznego i zakres odpowiedzi laboratorium
+
+W dokumentacji DSD mogą pojawiać się raporty badań molekularnych. Uczestnik kursu musi odróżniać informację, że laboratorium wykryło wariant, od jego klasyfikacji oraz od interpretacji znaczenia w konkretnej sytuacji klinicznej. Są to trzy różne poziomy danych. Konsensus [ACMG/AMP Richards i wsp. 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/) [8] opisuje pięć kategorii klasyfikacji wariantów sekwencyjnych przy określonym zakresie zastosowań. Wariant o niepewnym znaczeniu (VUS) nie powinien stanowić podstawy podejmowania decyzji klinicznych. Nie oznacza sam przez się, że wariant jest nieistotny, ani że potwierdzono chorobę. W szczególności nie rozstrzyga tożsamości, struktury anatomicznej czy potrzeby określonej interwencji. [NHGRI – VUS](https://www.genome.gov/genetics-glossary/Variant-of-Uncertain-Significance-VUS) [9] wyjaśnia, że w klasyfikacji mogą mieć znaczenie dodatkowe dane, a stan wiedzy może się zmieniać.
+
+### Stacja D1. Cztery pola raportu
+
+Zespół otrzymuje modelową kartę bez rzeczywistej sekwencji genetycznej, nazwisk i wyników pacjentów. Każdy zapis powinien wskazywać pytanie, na które badanie miało odpowiedzieć; zakres raportu; status interpretacji nadany przez laboratorium; oraz datę i wersję dokumentu. Następnie uczestnik wskazuje jedno pytanie do właściwego specjalisty, nie proponuje dodatkowych badań, nie klasyfikuje samodzielnie wariantu ani nie przelicza kryteriów ACMG. Przy braku informacji o wersji nie uzupełniamy jej na podstawie daty otrzymania wydruku. Nie wysyłamy raportów uczestników do zewnętrznych usług ani wyszukiwarek.
+
+| Pole | Modelowy zapis | Co można powiedzieć |
+|---|---|---|
+| Wskazanie | Ocena przyczyny określonych cech klinicznych | Badanie dotyczyło określonego pytania, nie całej historii osoby. |
+| Zakres | Opis analizowanego materiału nie jest kompletny | Nie ustalono, które możliwości badanie mogło wykluczyć. |
+| Klasyfikacja | VUS | Znaczenie wariantu pozostaje niepewne. |
+| Wersja | Raport z datą, brak późniejszej aktualizacji w aktach | Brak nowej wersji w aktach nie dowodzi braku zmiany wiedzy. |
+
+### Stacja D2. Sprawdzenie granicy wniosku
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ED7 | VUS wpisano do podsumowania jako potwierdzone rozpoznanie. | Przywrócić klasyfikację i jej niepewność; właściwa interpretacja zespołu. |
+| ED8 | Ujemny wynik nieokreślonego panelu uznano za wykluczenie każdej przyczyny genetycznej. | Odtworzyć zakres badania; nie ustalono wszystkich wykluczeń. |
+| ED9 | Nowy dokument ma inną klasyfikację tego samego modelowego wyniku. | Zachować obie daty i identyfikatory oraz ustalić właściwą interpretację aktualnej wersji. |
+| ED10 | Z klasyfikacji wariantu próbowano wywieść tożsamość osoby. | Oddzielić dane biologiczne od tożsamości; taki wniosek nie wynika z raportu. |
+| ED11 | W karcie pojawia się nagłe pogorszenie stanu, a raport jest niekompletny. | Pilna profesjonalna ocena niezależnie od kompletności dokumentu; w zagrożeniu 112/999. |
+| ED12 | Osoba prosi o wyjaśnienie znaczenia VUS prostym językiem. | Wyjaśnić niepewność, wskazać właściwe poradnictwo i nie obiecywać rozstrzygnięcia. |
+
+Wzór krótkiego przekazania: „Dokument z określonej daty podaje wykrycie modelowego wariantu o niepewnym znaczeniu. Zakres badania w dostarczonym opisie jest niepełny. Proszę o wyjaśnienie znaczenia wyniku w kontekście konkretnego pytania klinicznego”. Nie przepisujemy prywatnych danych genetycznych ani nie rozstrzygamy leczenia. W pytaniach utrwalających oceniamy wierność raportowi i adekwatność granicy wniosku, po 2 punkty za każdy element. Zaliczenie ćwiczenia nie potwierdza kompetencji do interpretacji badań genetycznych, kwalifikowania do interwencji ani podejmowania decyzji medycznych. 
+
 ## Bibliografia
 
 1. Endocrine Society. Congenital Adrenal Hyperplasia Guideline Resources. 2018. https://www.endocrine.org/clinical-practice-guidelines/congenital-adrenal-hyperplasia-guideline-resources
@@ -122,5 +150,8 @@ Punktuj rozróżnienie celu, źródła, niepewności i właściwego odbiorcy. Ni
 
 6. WHO. [Gender incongruence and transgender health in the ICD](https://www.who.int/standards/classifications/frequently-asked-questions/gender-incongruence-and-transgender-health-in-the-icd), EN.
 7. UCLH. [Differences in Sex Development](https://www.uclh.nhs.uk/our-services/find-service/womens-health-1/gynaecology/differences-sex-development), EN. Odsyłacze odczytano 27.12.2026, bez powielania materiałów zewnętrznych.
+
+8. Richards S, Aziz N, Bale S, et al. Standards and guidelines for the interpretation of sequence variants. Genet Med. 2015;17:405–424. https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/ (EN).
+9. NHGRI. [Variant of Uncertain Significance (VUS)](https://www.genome.gov/genetics-glossary/Variant-of-Uncertain-Significance-VUS), EN. Odczyt obu odsyłaczy 27.12.2026.
 
 Status: materiał praktyczny do niezależnej recenzji klinicznej, weryfikacji aktualnych zasad lokalnych oraz próbnego importu Moodle.
