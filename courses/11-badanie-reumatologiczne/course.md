@@ -56,6 +56,8 @@
 
 ### 4.1. Dłoń i nadgarstek
 
+[Temat i ćwiczenia](4_1_dlon_i_nadgarstek.md) · [Multimedia i H5P](modul-04/04-01/media.md)
+
 ### 4.2. Łokieć
 
 ### 4.3. Bark

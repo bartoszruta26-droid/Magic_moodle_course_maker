@@ -1,0 +1,7 @@
+# Multimedia 4.1 — dłoń i nadgarstek
+
+- [Dłoń i nadgarstek – H5P](dlon_nadgarstek.h5p): autorska uporządkowana infografika czterech pól, cztery etapy graficzne, niepętlona animacja, trzy pytania z objaśnieniami każdej opcji. Alternatywa tekstowa: [warsztat](../../4_1_dlon_i_nadgarstek.md). Pakiet content-only; działanie na docelowych bibliotekach Moodle do sprawdzenia.
+- [OpenStax, 8.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb), EN: rysunki kości kończyny górnej. Odsyłacz do wydawcy; CC BY-NC-SA 4.0, bez kopiowania.
+- [WHO, ICF](https://iris.who.int/bitstream/handle/10665/42407/9241545429_pol.pdf#page=146), PL: d440/d445. Odsyłacz bez reprodukcji.
+
+Odczyt 27.12.2026. Grafiki i animacja w H5P są autorskimi schematami bez danych osób.
