@@ -61,6 +61,52 @@ Nie wynika z tej nauki, że poszkodowana osoba ma natychmiast wyrazić gotowoś�
 
 Nie należy stosować wspólnego schematu do poważnych rzeczywistych sytuacji krzywdzenia bez właściwej pomocy. W takich przypadkach bezpieczeństwo i dobrowolność mają szczególne znaczenie. Nie proponujemy mediacji ani spotkania z osobą wyrządzającą krzywdę jako domyślnej metody. Rzeczywista ocena odpowiedzialności cywilnej, karnej lub kanonicznej wymaga właściwej procedury i aktualnego prawa; ta lekcja nie orzeka o żadnej z nich.
 
+
+### 2.4. ⚖️ Dwa zakresy sprawiedliwości: ogólna i szczegółowa
+
+W *Etyce nikomachejskiej* V.1–2 (1129a–1130b) Arystoteles odróżnia sprawiedliwość w szerokim rozumieniu, odnoszącą cnotliwe działanie do innych i wspólnoty, od sprawiedliwości szczegółowej, dotyczącej określonego dobra należnego w relacjach. Tomasz z Akwinu rozwija to rozróżnienie w *Summa theologiae* II–II, q.58, a.5–7. Sprawiedliwość ogólna ukierunkowuje nawet działania innych cnót ku dobru wspólnemu. Nazywa ją również legalną w kontekście swojej historycznej teorii prawa. Nie twierdzi, że jest to po prostu każda inna cnota ujęta bez różnicy jej właściwego przedmiotu. W a.7 wyjaśnia potrzebę sprawiedliwości szczegółowej, bezpośrednio skierowanej ku temu, co dotyczy drugiego w konkretnym odniesieniu.
+
+Określenie „legalna” nie ustala aktualnego stanu prawnego, nie nadaje urzędu, kompetencji ani możliwości wydawania orzeczeń. **Oficjalne nauczanie katolickie** KKK 1807 oraz 1905–1909 podkreśla powinność oddawania należnego dobra i poszanowania osoby w odniesieniu do dobra wspólnego. Filozoficzne rozróżnienie Tomasza jest tu przedmiotem lektury historycznej. Poniższe dwa pytania G/S to autorskie narzędzie dydaktyczne, a nie osobna norma doktrynalna lub prawna.
+
+| G – zakres ogólny | S – zakres szczegółowy |
+|---|---|
+| Jak czyn służy dobru wspólnemu, np. wspólnej możliwości rzetelnego korzystania z archiwum? | Jakie konkretne dobro należne drugiemu zostało uwzględnione lub pominięte? |
+| Nie wystarcza liczba zadowolonych odbiorców. | Nie wystarcza stwierdzenie, że czyn dotyczy jednej osoby. |
+
+#### Rozwiązany przykład W: podpis świadczący o dwóch dobrach
+
+Fikcyjna redakcja zamieszcza pod opracowaniem zgodny z dokumentem podpis autorki. W zakresie S uznaje określony wkład autorski, w zakresie G umożliwia wszystkim korzystającym z katalogu rozpoznawanie źródła i utrwala rzetelność wspólnego obiegu. Jedna czynność odpowiada dwóm pytaniom, ale nie są to dwa odrębne przydziały ani dwa wykonania. Jeżeli podpis zachowano, lecz katalog konsekwentnie pozostaje nieczytelny dla odbiorców, pozytywna odpowiedź S sama nie rozstrzyga o G. Analogicznie, użyteczność katalogu nie zastępuje prawdziwego przypisania opracowania.
+
+![Czyn pośrodku, dwa zakresy pytań G dobro wspólne i S określone należne dobro, obok granica pojęć historycznych](sprawiedliwosc-dwa-zakresy.svg)
+
+```mermaid
+flowchart TD
+ A["📄 fikcyjny czyn"] --> G["G: wspólne dobro"]
+ A --> S["S: należne dobro drugiemu"]
+ G --> B["Granica: nie sumujemy i nie zastępujemy"]
+ S --> B
+ B --> K["Bez wniosków o kompetencjach prawnych"]
+```
+
+Alternatywa: każdą kartę czynu czytamy pod dwoma względami. Ustalenie jednego nie zastępuje drugiego; oba mają charakter etyczno-dydaktyczny, nie są decyzją prawną.
+
+#### 📝 Cztery krótkie stacje
+
+1. **Archiwum.** Opis autorstwa znajduje się w poprawnym dokumencie, ale wspólna instrukcja odczytu kieruje do nieaktualnych oznaczeń. Nazwij dobro S, dobro G oraz wskaż, dlaczego samo zachowanie podpisu nie wystarcza do odpowiedzi na drugie pytanie.
+2. **Lista podziękowań.** Redakcja udostępnia wszystkim przejrzysty katalog, w którym konkretne fikcyjne opracowanie błędnie przypisano innej postaci. Podaj rację G, brak dotyczący S, oraz zdanie odrzucające argument „skoro większość skorzystała, wszystko jest w porządku”.
+3. **Dwie czynności.** Osoba A sporządza czytelny indeks, osoba B potwierdza zgodny podpis opracowania. Zapisz osobno możliwy aspekt G i S każdej czynności; nie wnioskuj, że ten sam cel automatycznie oznacza tę samą czynność.
+4. **Dwie interpretacje.** Kartka P mówi o historycznej sprawiedliwości legalnej, Q ogłasza, że czytelnik uzyskał uprawnienie do wydawania poleceń. Wskaż, której treści dotyczy tekst Tomasza, dlaczego Q nie wynika z P, oraz co musiałaby zawierać uczciwa adnotacja zakresu.
+
+**Klucz:** 1. S: rzeczywisty wkład uznany w dokumencie; G: rzetelny wspólny dostęp do informacji. Utrata aktualności instrukcji nie jest naprawiona samym podpisem. 2. G: przejrzystość; S: pominięcie należnego przypisania. Korzyść odbiorców nie zastępuje dobra konkretnej osoby. 3. Indeks porządkuje wspólny obieg i może ułatwiać przypisanie, podpis potwierdza określoną relację i może służyć rzetelności całości. Nie utożsamiamy działań ani nie przypisujemy intencji bez informacji. 4. P opisuje ujęcie filozoficzne; Q wprowadza dodatkowe twierdzenie o kompetencji, którego tekst historyczny nie potwierdza. Adnotacja powinna wskazać przedmiot lektury i brak rozstrzygnięcia prawnego.
+
+**Dodatkowy krok po stacjach:** Zestaw dwie karty z punktów 1 i 2 w tabeli „co potwierdzono — czego nie potwierdzono”. Pod każdym z dwóch względów napisz odrębne krótkie zdanie i zaznacz, czego tekst przypadku nie mówi. W drugiej karcie spróbuj zachować poprawną informację o przejrzystości katalogu, jednocześnie wskazując błędne przypisanie. Przykładowy zapis: „Potwierdzono czytelny katalog, ale niepoprawne autorstwo wskazanej pracy; nie ustalono, kto wprowadził podpis”. Nie zastępuj opisu czynu oceną całej postaci. Wyjaśnij, dlaczego wzmianka o braku ustaleń nie jest automatycznie rozstrzygnięciem sprawy.
+
+**Samoocena:** potrafię odróżnić dwa zakresy (1–2), wyjaśnić ich współwystępowanie bez utożsamiania (3) oraz zachować granicę między terminologią historyczną, doktryną i aktualnym prawem (4). Jeżeli któregoś uzasadnienia brakuje, wracam do W. Nie oceniamy wiary ani charakteru osób.
+
+[Interaktywna infografika H5P](sprawiedliwosc-dwa-zakresy.h5p): cztery hotspoty, cztery przełączane plansze, autorski GIF czteroklatkowy oraz trzy pytania z feedback. Dostępny odpowiednik tekstowy; sprawdzenie statyczne, bez importu i potwierdzania renderu w Moodle.
+
+**Źródła pogłębienia:** [Arystoteles, EN V.1–2, tłum. W.D. Ross](https://en.wikisource.org/wiki/Nicomachean_Ethics_%28Ross%29%2FBook_Five), 1925; [Tomasz, ST II–II q.58 a.5–7](https://www.newadvent.org/summa/3058.htm), przekład angielski 1920; [KKK 1807](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), [1905–1909](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html). Publiczne media: [Professor Thorsby, Aristotle's Nicomachean Ethics Book V – Justice](https://www.youtube.com/watch?v=8MygBaBOz1I), ok. 2017, EN; [Thomistic Institute, Justice (Aquinas 101)](https://www.youtube.com/watch?v=udblbZNrPhc), ok. 2020, EN; [UNED, Introducción a la ética nicomáquea de Aristóteles](https://canal.uned.es/video/6a58ac40148d73a6c90b0c12), 2026, ES. Metadane sprawdzono 27.12.2026, nie odtwarzano nagrań ani nie potwierdzono licencji ponownego użycia; tylko odnośniki. Grafika i animacja własne.
+
 ## 3. 🧪 Przykład rozwiązany: fikcyjna redakcja biuletynu koła czytelniczego
 
 Koło czytelnicze „Otwarte Strony” prowadzi niewielki bezpłatny projekt. Helena przygotowała własne opracowanie tekstu źródłowego i przesłała je organizatorom z prośbą o przypisanie autorstwa. W biuletynie zarząd omyłkowo wskazał jako autora Jana, który pracował wyłącznie nad układem graficznym. Po publikacji informację otrzymało 40 zapisanych osób. Organizacja nie pobiera opłat i nie wydaje świadectw kwalifikacji. Jest to całkowicie fikcyjny scenariusz do rozważania.

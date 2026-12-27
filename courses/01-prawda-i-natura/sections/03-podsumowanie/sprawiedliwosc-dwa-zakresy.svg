@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="tit desc">
+<title id="tit">Dwa zakresy sprawiedliwości</title><desc id="desc">W centrum fikcyjny czyn: poprawiony podpis archiwum. Pod względem G służy wspólnemu obiegowi informacji; pod względem S uznaje należny wkład. Pytania nie zastępują się. Historyczna terminologia nie rozstrzyga o kompetencji prawnej.</desc>
+<rect width="900" height="470" fill="#f3f6fa"/>
+<text x="35" y="39" font-size="24" font-weight="bold" font-family="sans-serif" fill="#173047">Ten sam czyn, dwa względy</text>
+<g fill="#173047" font-family="sans-serif" font-size="18">
+<rect x="285" y="65" width="330" height="62" rx="12" fill="#fff" stroke="#173047" stroke-width="2"/>
+<text x="450" y="103" text-anchor="middle" font-weight="bold">Fikcyjny podpis w archiwum</text>
+<path d="M385 127 L225 170 M515 127 L675 170" stroke="#173047" stroke-width="3" fill="none"/>
+<rect x="35" y="170" width="380" height="140" rx="12" fill="#dbeafe" stroke="#173047"/>
+<text x="225" y="203" text-anchor="middle" font-weight="bold">G · dobro wspólne</text>
+<text x="55" y="237">Rzetelny obieg informacji.</text><text x="55" y="269">Co umożliwia wspólnocie?</text>
+<rect x="485" y="170" width="380" height="140" rx="12" fill="#dcfce7" stroke="#173047"/>
+<text x="675" y="203" text-anchor="middle" font-weight="bold">S · należne dobro</text>
+<text x="505" y="237">Uznanie konkretnego wkładu.</text><text x="505" y="269">Co należy się drugiemu?</text>
+<path d="M225 310 L385 344 M675 310 L515 344" stroke="#173047" stroke-width="3" fill="none"/>
+<rect x="120" y="344" width="660" height="78" rx="12" fill="#fef3c7" stroke="#173047"/>
+<text x="450" y="373" text-anchor="middle" font-weight="bold">Granica: nie sumujemy i nie zastępujemy</text>
+<text x="450" y="402" text-anchor="middle">Historyczna nazwa nie nadaje kompetencji prawnej.</text>
+</g>
+<text x="35" y="449" font-size="15" font-family="sans-serif" fill="#173047">Autorski model dydaktyczny · historia filozofii ≠ doktryna ≠ aktualne prawo</text>
+</svg>
