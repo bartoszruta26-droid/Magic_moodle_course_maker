@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::PULM_02_10_FORM_PROFIL_WAGI_01::Co oznacza profil A i B? {
+=Dwie oddzielne składowe oferty#Tak, profil zachowuje dwie osie.
+~Jedną ocenę osoby#Nie opisujemy osoby.
+~Jedną ustaloną wagę#Wagi są odrębnymi danymi.
+}
+
+::PULM_02_10_FORM_PROFIL_WAGI_02::X ma 8 i 2, Y ma 2 i 8. Co może oznaczać suma 10? {
+=Równe sumy mimo różnych profili#Tak, sumy ukrywają rozkład.
+~Identyczne profile#Składniki są różne.
+~Obowiązkowo taki sam ranking#Ranking może zależeć od wag.
+}
+
+::PULM_02_10_FORM_PROFIL_WAGI_03::X ma 8 i 2, wagi 3 i 1. Jaki wynik? {
+=26#Trzy razy osiem plus dwa.
+~14#To wynik przy wagach odwrotnych.
+~10#To zwykła suma.
+}
+
+::PULM_02_10_FORM_PROFIL_WAGI_04::Czy zmiana wag bez zmiany profilu może zmienić ranking? {
+=Tak#Tak, reguła się zmienia.
+~Nie#Wagi wpływają na wynik.
+~Tylko przy brakach danych#Braki nie są konieczne.
+}
+
+::PULM_02_10_FORM_PROFIL_WAGI_05::Która opcja dominuje 5 i 4? {
+=5 i 7#Tak, jedna oś równa, druga większa.
+~8 i 2#Druga oś jest mniejsza.
+~3 i 3#Obie osie są mniejsze.
+}
+
+::PULM_02_10_FORM_PROFIL_WAGI_06::Waga B wynosi zero. Co oznacza zmiana B? {
+=Nie zmienia sumy w tym modelu#Tak, B ma zerowy wkład.
+~Zawsze zwiększa sumę#Nie przy zerowej wadze.
+~Zawsze zmienia A#Nie zmienia automatycznie A.
+}
+
+::PULM_02_10_FORM_PROFIL_WAGI_07::Co daje podwojenie obu dodatnich wag? {
+=Podwaja wyniki bez zmiany rankingu#Tak, wspólny mnożnik zachowuje porządek.
+~Zamienia wszystkie miejsca#Wspólny dodatni mnożnik go zachowuje.
+~Zmienia profil#Profil pozostaje ten sam.
+}
+
+::PULM_02_10_FORM_PROFIL_WAGI_08::Dane niezmienione, wagi inne. Co zapisujesz? {
+=Zmianę wersji wag#Tak, opisujemy zmianę reguły.
+~Zmianę zdrowia#Model nie opisuje zdrowia.
+~Zmianę obu składowych#Składowe się nie zmieniły.
+}
+
+::PULM_02_10_FORM_PROFIL_WAGI_09::Brakuje B, choć wpisano A. Co oznacza brak? {
+=Nieznaną wartość B#Tak, nie znamy B.
+~Zero#Zero to określona wartość.
+~Maksimum#Maksimum także jest założeniem.
+}
+
+::PULM_02_10_FORM_PROFIL_WAGI_10::E2 ma A równe 5 i B od 0 do 8, wagi 3 i 1. Zakres? {
+=15 do 23#Tak, piętnaście plus B.
+~5 do 8#To nie zakres sumy.
+~19 do 19#Brak B uniemożliwia jeden wynik.
+}
+
+::PULM_02_10_FORM_PROFIL_WAGI_11::Jak przedstawić porównanie bez ustalonych priorytetów? {
+=Zachować obie składowe i opcjonalne wagi#Tak, nie imputujemy priorytetów.
+~Przypisać każdemu wagę 3#Nie ma podstaw do takiego wyboru.
+~Wymusić jedną odpowiedź#Osoba zachowuje wybór.
+}
+
+::PULM_02_10_FORM_PROFIL_WAGI_12::Czy model S stanowi skalę jakości życia WHO? {
+=Nie, to sztuczna suma ofert#Tak, model jest tylko rachunkowy.
+~Tak, to WHOQOL#Nie odtwarzamy WHOQOL.
+~Tak, to kwalifikator ICF#Nie stosujemy kwalifikatorów ICF.
+}
