@@ -13,6 +13,8 @@
 7. [OpenStax 5.2 – Accessory Structures of the Skin](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin), EN; porównaj podpisy przy ilustracjach struktur. Wydanie CC BY-NC-SA 4.0, link bez kopiowania grafik.
 8. [DermNet – Glossary of dermatopathological terms](https://dermnetnz.org/topics/dermatopathological-terminology), EN; strefa błony podstawnej i język opisów warstw. Bez odtwarzania procedur.
 
+9. [DermNet – Terminology in dermatology](https://dermnetnz.org/topics/terminology), EN; typy komórek naskórka i język anatomii. Odsyłacz bez reprodukcji ilustracji.
+
 Odsyłacze odczytano 27.12.2026. Grafiki zewnętrzne pozostają linkami, nie kopiami. 
 
 ## Multimedia autorskie

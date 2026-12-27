@@ -70,4 +70,22 @@ W prostym schemacie naskórek, skóra właściwa i tkanka podskórna są często
 
 W [słowniku dermatopatologicznym DermNet](https://dermnetnz.org/topics/dermatopathological-terminology) opisano strefę błony podstawnej oraz znaczenie precyzyjnego wskazywania warstw w opisach. W pracy dydaktycznej odróżniamy nazwę warstwy od nazwy zmiany, a wynik wcześniejszej specjalistycznej oceny od własnej interpretacji. Jeżeli w fikcyjnym dokumencie zapisano wyraźnie „brak części przekroju”, nie można odpowiadać na pytanie o nieobecną strukturę. Nie pełnimy funkcji dermatopatologa. Żadna czynność w tej stacji nie dotyczy rzeczywistych zdjęć, biopsji, próbek ani badań fizykalnych.
 
-Przejdź do [siedmiu stacji i osiemnastu kart](praktyka.md) oraz [H5P](warstwy.h5p).
+
+## 2.1.6. Komórki naskórka i odmienne znaczenie ich funkcji
+
+Naskórek jest tkanką zorganizowaną w warstwy, nie jednolitą masą komórek wykonujących to samo zadanie. [DermNet – Terminology in dermatology](https://dermnetnz.org/topics/terminology) pozwala odróżnić cztery typy komórek często omawiane podczas nauki anatomii: keratynocyty, melanocyty, komórki Langerhansa i komórki Merkla. Keratynocyty współtworzą naszą barierę poprzez dojrzewanie i organizację struktur powierzchniowych. Melanocyty wytwarzają pigment przekazywany innym komórkom. Komórki Langerhansa uczestniczą w odpowiedzi immunologicznej jako komórki prezentujące antygen. Komórki Merkla są związane z mechanorecepcją, we współpracy z zakończeniami nerwowymi. Nie jest to pełny katalog populacji komórkowych i nie należy sprowadzać każdego typu komórki do wyłącznej roli.
+
+| Typ | Rola dydaktyczna | Granica wnioskowania |
+|---|---|---|
+| Keratynocyt | Dojrzewanie i organizacja powierzchni tkanki | Nie jest pomiarem jej klinicznej szczelności. |
+| Melanocyt | Wytwarzanie melaniny | Kolor modelu nie pozwala obliczyć liczby komórek. |
+| Komórka Langerhansa | Uczestnictwo w rozpoznawaniu antygenów | Nie dowodzi przyczyny reakcji skórnej u osoby. |
+| Komórka Merkla | Związek z odbieraniem bodźca mechanicznego | Nie stanowi miary czucia ani rozpoznania neurologicznego. |
+
+W [OpenStax §5.1](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin) i [DermNet – Structure of the epidermis](https://dermnetnz.org/cme/principles/structure-of-the-epidermis) opisano organizację warstw i proces dojrzewania naskórka. W ćwiczeniu nie przedstawiamy jednego stałego czasu dojrzewania jako wartości indywidualnej. Kierunek zmiany w modelu nie jest pomiarem przebiegu choroby ani szybkości regeneracji. Nie przeprowadzamy żadnych prób z naskórkiem człowieka i nie wykorzystujemy obrazów zmian skórnych do samodzielnych rozpoznań.
+
+### Od funkcji komórki do właściwości całej tkanki
+
+W modelu A wszystkie tkanki oznaczono czterema kolorami, w modelu B rozrysowano tylko dwa typy komórek. Nieobecność symbolu w rysunku B nie dowodzi nieobecności komórki w rzeczywistej skórze. Schemat może kłaść nacisk na inny aspekt procesu. Przypisanie symbolu do jednej roli ułatwia naukę, ale nie jest pomiarem funkcji całej bariery. Jeżeli w opisie występuje jedynie nazwa komórki, nie należy z niej wyprowadzać poziomu aktywności, nasilenia stanu zapalnego, ilości pigmentu ani stanu czucia.
+
+Przejdź do [dziewięciu stacji i dwudziestu czterech kart](praktyka.md) oraz [H5P](warstwy.h5p).

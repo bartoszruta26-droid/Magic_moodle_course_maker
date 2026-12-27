@@ -2,7 +2,7 @@
 
 [Teoria](rozdzial.md) · [Materiały](media.md)
 
-Czas modelowy 45 min. Używaj wydrukowanej autorskiej grafiki lub kartek; nie używaj skóry uczestników ani próbek biologicznych.
+Czas modelowy: trzy sesje po 45 min, z przerwami. Używaj wydrukowanej autorskiej grafiki lub kartek; nie używaj skóry uczestników ani próbek biologicznych.
 
 ## Stacja A. Kolejność i funkcja
 
@@ -64,3 +64,22 @@ Model liczbowy: A ma odcinek o długości 4 umownych pól, B przedstawia wyłąc
 | DS18 | Czytelnik chce sprawdzić głębokość zmiany przez nacisk na skórę uczestnika. | Nie wykonywać tej próby; korzystać wyłącznie z kart. |
 
 Zespół przygotowuje trzy zdania: jakie źródło opisuje strukturę, jaki obszar przedstawiono oraz czego nie można z materiału ustalić. Druga osoba potwierdza, że nie przypisano figurze znaczenia klinicznego i że użyto właściwych jednostek. Ocena po 1 pkt za rozpoznanie błędu i uzasadnienie, maks. 12. To ćwiczenie terminologii anatomicznej, a nie kwalifikowanie do badań. W realnej sytuacji zgłaszanych niepokojących zmian należy zapewnić profesjonalną ocenę bez odtwarzania ćwiczeń.
+
+## Stacja H. Cztery abstrakcyjne etykiety komórkowe
+
+Przygotuj cztery napisane na kartach nazwy typów komórek i cztery skrótowe opisy ich ról z teorii. Połącz nazwy z opisami, a potem odczytaj źródłowy podpis w DermNet. Każde dopasowanie musi być opatrzone ograniczeniem: typ komórki nie jest rozpoznaniem, a przypisana funkcja nie jest rzeczywistym wynikiem pomiaru. Nie pobieramy ilustracji i nie wykorzystujemy zdjęć uczestników. Wyjaśnij różnicę między warstwą, komórką oraz funkcją układu skóry.
+
+## Stacja I. Niekompletna ilustracja i jednostka opisu
+
+W dwóch fikcyjnych rysunkach warstw skóry liczba symboli oznaczających typ komórki wynosi odpowiednio 4 i 8. Drugi rysunek przedstawia dwukrotnie większy umowny obszar. W bezskalowym modelu liczby nie są pomiarami tkanki. Możemy jedynie policzyć 4/4 = 1 oraz 8/8 = 1 symbol na umowne pole, jeśli podano odpowiednio cztery i osiem pól. Nie wynika z tego żadna gęstość komórkowa skóry. W trzecim rysunku brakuje informacji o polu; iloraz nie jest określony.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| DS19 | Wytwarzanie pigmentu przypisano komórkom Merkla. | Rozróżnić typ komórki i rolę; sprawdzić materiał źródłowy. |
+| DS20 | Rysunek nie zawiera symbolu komórki Langerhansa, co uznano za brak odporności. | Brak symbolu nie jest wynikiem badania. |
+| DS21 | Keratynocyt utożsamiono z całą warstwą rogową. | Odróżnić komórkę, etap dojrzewania i strukturę tkankową. |
+| DS22 | Drugą ilustrację nazwano dowodem zwiększenia liczby komórek u osoby. | To różne schematy; brak rzeczywistych danych. |
+| DS23 | Z koloru figury wyprowadzono rozpoznanie choroby. | Barwa symbolu ma znaczenie dydaktyczne, nie kliniczne. |
+| DS24 | Brak mianownika zastąpiono domysłem, by wyliczyć gęstość. | Pozostawić brak; nie dopisywać jednostek. |
+
+Punktacja: po 1 pkt za rozpoznanie błędu i uzasadnienie w sześciu kartach, dodatkowo trzy za dwa ilorazy i rozpoznanie braku mianownika. Zaliczenie dotyczy pojęć, nie kompetencji do rozpoznawania zaburzeń skóry. H5P utrwala ogólne warstwy; powyższe zadania stanowią równoważne rozszerzenie tekstowe.
