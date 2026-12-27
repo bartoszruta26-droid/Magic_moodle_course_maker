@@ -1438,6 +1438,25 @@ D. Przemijające uczucie łaskotania w gardle
 
 ---
 
+## 26.1. Warsztat dokumentacyjny: cztery niezależne pola opisu funkcji IX i X
+
+Materiał wyłącznie na fikcyjnych kartach, bez badania osoby, prowokowania odruchu, prób z płynami, pokarmem ani ćwiczeń fonacyjnych. Wykorzystaj cztery pola: głos, połykanie, oddychanie i zakres wykonanej oceny. Nie zastępują one wywiadu ani badania przez uprawniony zespół. [ASHA: Adult Dysphagia](https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/) i [Swallowing Screening](https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/swallowing-screening/) podkreślają ograniczenia samej obserwacji klinicznej w ustalaniu fizjologii połykania. [NIDCD: Vocal Fold Paralysis](https://www.nidcd.nih.gov/health/vocal-fold-paralysis) opisuje związek funkcji głosu, oddychania i połykania, nie utożsamiając zgłoszonej chrypki z potwierdzonym rozpoznaniem. [NICE NG128, 1.6.1](https://www.nice.org.uk/guidance/ng128/chapter/Recommendations) wskazuje na konieczność oceny przesiewowej przez odpowiednio przeszkolony personel przed doustnym podaniem pokarmu, płynu lub leku osobie z ostrym udarem. Zadanie nie upoważnia do wykonywania przesiewu ani samodzielnych zmian leczenia.
+
+| Karta | Dane modelowe | Właściwe uzupełnienie zapisu |
+|---|---|---|
+| IX1 | Osoba zgłasza chrypkę; w dokumentacji brak badania krtani. | Rozdziel zgłoszoną zmianę głosu od niepotwierdzonej przyczyny. |
+| IX2 | Głos opisano jako niezmieniony; brak informacji o połykaniu. | Nie przenoś wyniku pola głosu na pole połykania. |
+| IX3 | W opisie wcześniejszego posiłku brak kaszlu. | Nie uznawaj tego za wykluczenie aspiracji. |
+| IX4 | Zapisano obserwację podniebienia, nie podano metody oceny połykania. | Wskaż granice obserwacji, nie dopisuj wykonania przesiewu. |
+| IX5 | Starszy opis głosu został skopiowany po pojawieniu się nowej trudności. | Zachowaj daty, źródło i różnicę między zapisami. |
+| IX6 | Fikcyjna karta zawiera nagłe ciężkie trudności w oddychaniu. | W realnym zagrożeniu natychmiast wezwij pomoc ratunkową; nie opóźniaj jej dokumentowaniem. |
+
+Zadanie: sporządź dwa krótkie zapisy, każdy z czterema polami, na podstawie kart IX1 i IX4. Tam gdzie informacji nie ma, wpisz „brak danych”, a nie „prawidłowo”. Nie uzupełniaj luk przypuszczeniem lokalizacyjnym. Za każde właściwe rozróżnienie przyznaj punkt. Błędem krytycznym jest proponowanie samodzielnej próby połykania, wnioskowanie o bezpieczeństwie na podstawie pojedynczej cechy lub odroczenie pilnej pomocy w rzeczywistym zagrożeniu.
+
+[H5P: cztery pola opisu funkcji IX i X](h5p/03_08_cztery_pola_opisu_funkcji_ix_x.h5p) — autorska klikana infografika, cztery wybierane etapy pojęciowe, czteroklatkowa animacja GIF (3,2 s, bez zapętlenia), trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: powyższa tabela. Pakiet content-only wymaga bibliotek z manifestu; import, odtwarzanie i dostępność w Moodle nie zostały jeszcze sprawdzone. Odsyłacze zweryfikowano 27.12.2026, bez kopiowania multimediów. Niezależna recenzja kliniczna pozostaje otwarta.
+
+---
+
 ## 27. Bibliografia i materiały edukacyjne
 
 Poniższe źródła dobrano ze względu na ich przydatność anatomiczną, kliniczną i praktyczną. Opracowanie rozdziału jest parafrazą i syntezą wiedzy; nie reprodukuje obszernych fragmentów materiałów źródłowych.
