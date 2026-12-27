@@ -1531,3 +1531,18 @@ Przejście od jednego poziomu do kolejnego wymaga dowodów. Nazwa zespołu nie j
 Szczególnie ważne jest, aby nie opóźniać pilnej pomocy w udarze pnia mózgu, zakrzepicy zatoki jamistej, tętniaku, zakażeniu podstawy czaszki i niewydolności opuszkowej. Właściwa praktyka wymaga nie tylko znajomości anatomii, ale także umiejętności rozpoznania granic własnych kompetencji, przekazania informacji zespołowi i ochrony pacjenta przed aspiracją, upadkiem, utratą wzroku lub pogorszeniem oddychania.
 
 Dobre badanie jest dokładne, ale nie nadmierne; szerokie, ale ukierunkowane; stanowcze w sytuacji zagrożenia i ostrożne w rozpoznaniu etiologii. Szacunek dla prawdy klinicznej oznacza opisywanie tego, co rzeczywiście stwierdzono, wskazywanie tego, czego jeszcze nie wiadomo, i podejmowanie działań proporcjonalnych do ryzyka.
+
+## 25. Pracownia integracyjna — wzorzec niepełny, dodatkowa informacja i pilność
+
+Karty zawierają wyłącznie fikcyjne opisy. Nie wykonujemy badań na uczestnikach, prób chodu lub połykania ani testów ruchów oczu. Uczestnik odróżnia zapis funkcji, postulowaną lokalizację, etiologię i pilność. Brak pełnego klasycznego zespołu nie wyklucza procesu w danej okolicy, a nowa informacja może podważyć pierwotną hipotezę. [American Stroke Association: Brain Stem Stroke](https://www.stroke.org/en/about-stroke/types-of-stroke/brain-stem-stroke) opisuje złożone objawy udaru pnia mózgu, także przy braku jednostronnego osłabienia. [NICE NG127](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) zawiera odrębne zalecenia dotyczące nagłych zaburzeń równowagi i innych objawów neurologicznych. Nie uczymy stosowania testów specjalistycznych bez kwalifikacji. W realnej sytuacji nowych nagłych objawów sugerujących udar nie czeka się na dopasowanie eponimu; wezwij 112/999.
+
+| Karta | Pierwszy zapis i dodatkowa informacja | Wzorcowy kierunek analizy |
+|---|---|---|
+| CZ1 | Zgłoszenie nagłego podwójnego widzenia, później informacja o ciężkim zaburzeniu równowagi. | Zachować oba objawy i ich czas; pilność nie zależy od pełnej triady. |
+| CZ2 | Opis zawiera klasyczny eponim, lecz nie odnotowano jednego z jego elementów. | Nie uzupełniać brakującego deficytu; zachować niepewność. |
+| CZ3 | Objawy kilku nerwów opisano w odrębnych dokumentach bez informacji o ich równoczesności. | Oddzielić daty i źródła, nie scalać ich automatycznie w jeden epizod. |
+| CZ4 | Wstępny raport z wybranego obszaru nie wyjaśnia wszystkich zgłaszanych funkcji. | Nie utożsamiać niepełnego wyjaśnienia z wykluczeniem choroby; odpowiedzialny zespół ocenia zakres. |
+| CZ5 | W nowym opisie pojawia się nagłe pogorszenie mowy i świadomości. | W sytuacji rzeczywistej natychmiast wezwać pomoc, nie badać dalej na własną rękę. |
+| CZ6 | Nie ustalono strony objawu w jednej z relacji. | Nie dopisywać strony pasującej do hipotezy lokalizacyjnej. |
+
+Prowadzący ocenia wierność danym, jawne ograniczenie i właściwy priorytet, po dwa punkty za każdy element. Odpowiedź nie wymaga wskazania konkretnej etiologii. [H5P: cztery poziomy rozumowania](h5p/03_11_wzorzec_i_niepewnosc.h5p) — klikana infografika, cztery etapy i autorska animacja, trzy pytania; alternatywa tekstowa w tabeli. Odsyłacze odczytano 27.12.2026. Recenzja kliniczna, import i odtwarzanie Moodle pozostają otwarte.
