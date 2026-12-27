@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" role="img" aria-labelledby="t d">
+<title id="t">Przesunięcie i odkształcenie papierowego odcinka</title>
+<desc id="d">Cztery odcinki: A 0,4,10; B 3,7,13; C 3,9,15; D 0,2,12. B jest translacją A, C ma dodatkową zmianę długości, D przedstawia inny rozkład lokalny.</desc>
+<rect width="880" height="450" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Położenie nie jest długością</text>
+<rect x="35" y="75" width="390" height="128" rx="12" fill="#dbeafe"/>
+<text x="55" y="108" font-size="23" font-weight="bold">A · 0, 4, 10</text>
+<path d="M66 155 H266" stroke="#32689a" stroke-width="6" fill="none"/>
+<g stroke="#172f47" stroke-width="3"><path d="M66 144 V166 M146 144 V166 M266 144 V166"/></g>
+<text x="55" y="189" font-size="18">L0 = 10 u</text>
+<rect x="455" y="75" width="390" height="128" rx="12" fill="#fef3c7"/>
+<text x="475" y="108" font-size="23" font-weight="bold">B · 3, 7, 13</text>
+<path d="M536 155 H736" stroke="#b48119" stroke-width="6" fill="none"/>
+<path d="M536 144 V166 M616 144 V166 M736 144 V166" stroke="#172f47" stroke-width="3"/>
+<text x="475" y="189" font-size="18">L = 10 u, przesunięcie +3</text>
+<rect x="35" y="221" width="390" height="128" rx="12" fill="#dcfce7"/>
+<text x="55" y="254" font-size="23" font-weight="bold">C · 3, 9, 15</text>
+<path d="M126 301 H366" stroke="#268264" stroke-width="6"/>
+<path d="M126 290 V312 M246 290 V312 M366 290 V312" stroke="#172f47" stroke-width="3"/>
+<text x="55" y="335" font-size="18">L = 12 u, e = 0,2</text>
+<rect x="455" y="221" width="390" height="128" rx="12" fill="#ede9fe"/>
+<text x="475" y="254" font-size="23" font-weight="bold">D · 0, 2, 12</text>
+<path d="M486 301 H726" stroke="#7358a1" stroke-width="6"/>
+<path d="M486 290 V312 M526 290 V312 M726 290 V312" stroke="#172f47" stroke-width="3"/>
+<text x="475" y="335" font-size="18">L = 12 u, e lokalne inne</text>
+<text x="35" y="405" font-size="19">Wartości papierowe · odniesienie A · bez interpretacji klinicznej</text>
+</g>
+</svg>

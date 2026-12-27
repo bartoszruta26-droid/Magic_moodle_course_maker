@@ -1,0 +1,71 @@
+::ENDO_03_05_01_translacja::Oba końce przesunęły się o 4 u. Co z długością? {
+=Bez zmiany#Różnica przemieszczeń jest zerowa
+~Rośnie o 4#To wspólne przesunięcie
+~Rośnie o 8#Suma nie jest zmianą długości
+}
+
+::ENDO_03_05_02_roznica::dA to 3 u, dB to 5 u. Jaka jest zmiana długości? {
+=2 u#Różnica dB i dA
+~8 u#Suma przemieszczeń nie określa długości
+~5 u#Ruch B nie wystarcza
+}
+
+::ENDO_03_05_03_podstawa::Odcinek zmienia się z 5 do 7 u. Jakie e? {
+=0,4#Dwa przez pięć
+~0,2#To wynik dla podstawy 10
+~2#To zmiana długości
+}
+
+::ENDO_03_05_04_rowne::Zmiana 2 u na odcinkach 5 i 10 u. Który ma większe e? {
+=Pierwszy#Mniejsza podstawa daje większy iloraz
+~Drugi#Podstawa jest większa
+~Oba zawsze równe#Równa zmiana nie oznacza równego ilorazu
+}
+
+::ENDO_03_05_05_koniec::Stan 20, 24, 22 u. Jakie e końcowe względem pierwszego? {
+=0,1#Dwa przez dwadzieścia
+~0,2#To pierwszy krok
+~0,1167#Suma dwóch kroków o różnych podstawach
+}
+
+::ENDO_03_05_06_wazenie::Dwie części o długościach 2 i 8 u mają e równe 1 i 0. Jakie e całości? {
+=0,2#Wagi to początkowe długości
+~0,5#To średnia nieważona
+~1#To tylko pierwsza część
+}
+
+::ENDO_03_05_07_globalne::Skrócenie jednej części o 1 u i wydłużenie drugiej o 1 u. Co z dL całości? {
+=0 u#Zmiany się znoszą
+~2 u#Suma wartości bezwzględnych nie jest zmianą netto
+~Nie można obliczyć#Zmiany obu części są znane
+}
+
+::ENDO_03_05_08_brak::Brak położenia M, końce znane. Co pozostaje nieustalone? {
+=Zmiana lokalna#Końce wystarczają tylko do całości
+~Długość całości#Końce ją wyznaczają
+~Wszystko#Nie tracimy informacji globalnej
+}
+
+::ENDO_03_05_09_mapowanie::Punkty mają nowe identyfikatory bez mapowania. Co potrzebne? {
+=Odpowiadające sobie punkty#Przemieszczenie wymaga tożsamości
+~Tylko kolejność w tabeli#Nie dowodzi tożsamości
+~Tylko suma współrzędnych#Nie wskazuje zgodności
+}
+
+::ENDO_03_05_10_jednostka::Jednostka v daje dwa razy większe liczby niż u. Co z e? {
+=Bez zmiany#Licznik i mianownik skalują się jednakowo
+~Dwa razy większe#Zmienia się też mianownik
+~Dwa razy mniejsze#Zmienia się też licznik
+}
+
+::ENDO_03_05_11_zero::L0 wynosi zero, L1 wynosi 4. Jakie e? {
+=Nieokreślone#Nie dzielimy przez zero
+~0#Nie jest to iloraz
+~4#To dL
+}
+
+::ENDO_03_05_12_granice::Co można obliczyć z samych położeń odpowiadających punktów? {
+=Zmianę długości#To geometria modelu
+~Naprężenie#Brak siły i powierzchni
+~Przyczynę ruchu#Brak danych przyczynowych
+}
