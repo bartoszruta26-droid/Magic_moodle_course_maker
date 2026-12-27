@@ -45,6 +45,33 @@ W arkuszu przygotuj krótkie zdanie przekazania: jaki dokument jest dostępny, j
 
 [H5P — cztery pola praw i obowiązków](../h5p/1_2_1_mapa_praw_i_obowiazkow.h5p): autorska klikana infografika, czteroklatkowa animacja GIF bez zapętlenia, trzy zadania z decyzją. Alternatywa tekstowa: tabela KP1–6. Pakiet wymaga bibliotek z manifestu, renderowanie i import do Moodle nieprzetestowane.
 
+## 5. Pracownia D — rozróżnienie obowiązku pracodawcy i prawa pracownika
+
+[Dz.U. 2026 poz. 1245, art. 209¹–209³ i 210–212](https://eli.gov.pl/api/acts/DU/2026/1245/text/O/D20261245.pdf#page=78) [1] opisuje odmienne role oraz warunki działania. W analizie tekstu jednolitego rozróżniamy następujące sytuacje:
+
+- Art. 209¹ dotyczy przygotowania organizacyjnego, m.in. środków niezbędnych do pierwszej pomocy, zwalczania pożarów i ewakuacji oraz możliwości kontaktu ze służbami ratunkowymi.
+- Art. 209² § 1 obejmuje informowanie i przygotowanie ochrony w razie możliwości zagrożenia. § 2 dotyczy bezpośredniego zagrożenia, kiedy pracodawca powinien wstrzymać pracę, skierować pracowników do bezpiecznego miejsca i nie polecać wznowienia przed usunięciem zagrożenia.
+- Art. 210 § 1 i 2 określają przesłanki powstrzymania się pracownika od pracy i oddalenia się w razie utrzymującego się zagrożenia oraz wymagają niezwłocznego powiadomienia przełożonego. § 2¹ i 3 odnoszą się do konsekwencji oraz wynagrodzenia właśnie w przypadkach § 1 i 2.
+- Art. 210 § 4 dotyczy innej sytuacji: pracy wymagającej szczególnej sprawności psychofizycznej, gdy jej bezpieczne wykonywanie nie jest możliwe i stwarza zagrożenie dla innych osób; zawiadomienie następuje uprzednio. Nie należy przenosić na ten przepis automatycznie reguł § 3.
+- Art. 210 § 5 wyłącza zastosowanie § 1, 2 i 4 wobec pracownika, którego obowiązkiem jest ratowanie życia ludzkiego lub mienia. Nie oznacza to zniesienia organizacyjnych obowiązków ochrony.
+
+[PIP](https://www.pip.gov.pl/dla-pracownikow/pytania-i-odpowiedzi/kiedy-pracownik-ma-prawo-powstrzymac-sie-od-wykonywania-pracy) [4] omawia te różnice. W scenariuszach nie kwalifikujemy konkretnych stanowisk do wykazu prac szczególnych, nie rozstrzygamy roszczeń ani sytuacji osób pracujących na innych podstawach. Przed zastosowaniem prawa sprawdzić aktualną wersję i właściwy zakres podmiotowy.
+
+### Stacja D1. Sześć przypadków źródłowych
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| KP7 | Obowiązek organizacyjny pracodawcy opisano jako wyłącznie prawo pracownika. | Odróżnić art. 209² od art. 210. |
+| KP8 | Ustalono bezpośrednie zagrożenie, lecz planowana praca ma termin. | W realnym przypadku priorytet ochrony; nie wznawiać w zagrożeniu. |
+| KP9 | Zagrożenie utrzymuje się mimo przerwania czynności. | Rozpoznać odrębną przesłankę § 2 i obowiązek informacji. |
+| KP10 | Zacytowano § 4 jako prawo każdej osoby do opuszczenia pracy. | Sprawdzić warunki szczególnej sprawności, zagrożenia dla innych i zakres wyjątku. |
+| KP11 | W notatce rozszerzono regułę wynagrodzenia § 3 na każdą sytuację. | Odróżnić przypadki § 1–2 od § 4. |
+| KP12 | Wyjątek § 5 uznano za zwolnienie pracodawcy z zapewnienia ochrony. | Odróżnić zakres wyjątku od organizacyjnych obowiązków BHP. |
+
+### Stacja D2. Informacja i właściwa rola
+
+Uczestnik przygotowuje neutralny meldunek o fikcyjnym zagrożeniu: miejsce, zaobserwowany problem, stan czynności, adresat i potwierdzony status. Zapis planowanej kontroli nie jest dowodem usunięcia zagrożenia. W modelu nie wykonuje się naprawy, nie rozstrzyga sporu pracowniczego, nie przeprowadza ryzykownych prób. W realnym nagłym zagrożeniu pomoc 112/999 ma pierwszeństwo. Ocena po dwa punkty za każdą kartę, cztery za poprawny zakres przepisu oraz dwa za neutralny komunikat. Uzupełnienie tekstowe do wcześniejszego H5P.
+
 ## Źródła
 
 1. [Dz.U. 2026 poz. 1245: Kodeks pracy, tekst jednolity](https://eli.gov.pl/eli/DU/2026/1245/ogl), przed zastosowaniem sprawdzić późniejsze zmiany.
