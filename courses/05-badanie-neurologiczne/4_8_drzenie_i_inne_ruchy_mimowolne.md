@@ -1386,6 +1386,9 @@ Poniższe pozycje dobrano tak, aby łączyły konsensusy międzynarodowe, przegl
 19. Frucht SJ. Evaluation of patients with tremor. Practical Neurology. 2018. https://practicalneurology.com/articles/2018-may/evaluation-of-patients-with-tremor
 20. Louis ED. Essential tremor: a nuanced approach to the clinical features. Practical Neurology. 2019;19:389–398. doi:10.1136/practneurol-2018-002183. https://doi.org/10.1136/practneurol-2018-002183
 
+21. IPMDS. [Consensus Statement on the Classification of Tremors](https://doi.org/10.1002/mds.27121), 2018, EN, odczyt 27.12.2026; uwzględniono dwie osie klasyfikacji.
+22. Albanese i wsp. [Definition and Classification of Dystonia](https://doi.org/10.1002/mds.30220), 2025, EN, odczyt 27.12.2026; rozróżnienie osi klinicznej i etiologicznej.
+
 ### Materiały do nauki
 
 - Konsensus IPMDS dotyczący klasyfikacji drżenia: https://pmc.ncbi.nlm.nih.gov/articles/PMC6530552/
@@ -1406,3 +1409,23 @@ Podczas nauczania należy konsekwentnie rozdzielać trzy poziomy kompetencji:
 Warto ćwiczyć opisywanie krótkich nagrań klinicznych, ale zawsze z poszanowaniem prywatności i bez traktowania nagrania jako samodzielnego rozpoznania. Uczestnik powinien umieć powiedzieć: „nie potrafię jeszcze rozstrzygnąć etiologii, ale potrafię precyzyjnie opisać obserwowany ruch i wskazać, co wymaga dalszej oceny”.
 
 Rzetelne badanie ruchów mimowolnych wymaga cierpliwości, uważności i szacunku. Pacjent nie jest objawem, a nieprawidłowy ruch nie jest powodem do zawstydzania. Właściwy opis, ostrożna interpretacja i szybkie rozpoznanie zagrożeń służą prawdzie klinicznej, bezpieczeństwu oraz godności człowieka.
+
+## 30. Pracownia dokumentacyjna: opis cech i przyczyna na dwóch osiach
+
+[Konsensus IPMDS dotyczący drżenia][21] porządkuje charakterystykę kliniczną i etiologię na osobnych osiach. Zespół kliniczny zdefiniowany na podstawie cech może być etapem rozumowania, a nie ostatecznym rozpoznaniem przyczyny. Klasyfikacja pierwszej osi może ulec zmianie, jeśli pojawią się dodatkowe cechy. [Konsensus definicji i klasyfikacji dystonii z 2025 r.][22] zachowuje również układ dwóch osi; opisuje cechy kliniczne i etiologiczne jako odrębne zadania. To narzędzia specjalistycznej klasyfikacji, nie sposób samodzielnego rozpoznania z pojedynczego nagrania. W ćwiczeniu nie wykonujemy prób aktywacyjnych, żadnych ruchów na zlecenie ani badań osób. Pracujemy na wymyślonych zapisach.
+
+W pierwszej fikcyjnej karcie zapisano, że ruch występuje w określonym kontekście i ma opisany rozkład. W drugiej znajduje się informacja o nowej dodatkowej obserwacji, bez formalnej oceny przyczyny. Uczestnik zachowuje pierwotny zapis, datę kolejnej obserwacji i nieustalony status etiologii. Nie zmienia wcześniejszego opisu w nieprawdziwy zapis o braku dodatkowej cechy.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| RM1 | Podano cechy ruchu, nie ustalono przyczyny. | Rozdziel opis i etiologię. |
+| RM2 | Nową obserwację wpisano pod datą starej oceny. | Zachowaj dwie daty i źródła. |
+| RM3 | Wcześniejszy dokument pomija cechę. | Brak wpisu nie przesądza, czy cecha występowała. |
+| RM4 | Etykietę zespołu uznano za dowód określonej etiologii. | Ogranicz wniosek do zakresu dokumentu. |
+| RM5 | Zmianę klasyfikacji uznano za dowód błędu poprzedniej oceny bez kontekstu. | Uwzględnij czas i nowe dane; nie przypisuj winy. |
+| RM6 | W scenariuszu nagłe ciężkie pogorszenie lub zagrożenie oddychania. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999. |
+
+[H5P: cztery pola opisu ruchu](h5p/04_08_cztery_pola_opisu_ruchu.h5p) — autorska klikana infografika, krótka animacja i trzy pytania decyzyjne. Alternatywa tekstowa: RM1–6. Po dwa punkty za kartę; ocena nie nadaje uprawnień klinicznych. Recenzja i pilotaż Moodle pozostają otwarte.
+
+[21]: https://doi.org/10.1002/mds.27121
+[22]: https://doi.org/10.1002/mds.30220
