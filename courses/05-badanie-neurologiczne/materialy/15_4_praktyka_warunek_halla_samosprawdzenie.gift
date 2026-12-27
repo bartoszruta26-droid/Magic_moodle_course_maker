@@ -1,0 +1,71 @@
+::NEURO_FORM_15_04_01_union::A i B mają listę 1,2. Jaka jest liczność ich unii? {
+=2#Wspólne elementy liczymy raz.
+~4#To liczba krawędzi.
+~0#Obie litery mają sąsiadów.
+}
+
+::NEURO_FORM_15_04_02_necessary::Co dowodzi istnienie jawnego pełnego skojarzenia? {
+=Wszystkie podzbiory spełniają warunek#Każda litera ma odmienny koniec w unii.
+~Tylko pełny L spełnia warunek#Argument działa dla każdego podzbioru.
+~Unikalność#Inne skojarzenia mogą istnieć.
+}
+
+::NEURO_FORM_15_04_03_sufficient::Kiedy warunek Halla gwarantuje istnienie skojarzenia? {
+=Gdy wszystkie podzbiory spełniają nierówność#To wystarczalność twierdzenia.
+~Gdy tylko singletony są poprawne#Większy zbiór może naruszać warunek.
+~Gdy R ma dużo elementów#Izolowane liczby nie pomagają.
+}
+
+::NEURO_FORM_15_04_04_counter::Trzy litery mają wspólną listę 1,2. Co wynika? {
+=Te trzy litery nie mogą mieć różnych partnerów#Unia ma tylko dwa elementy.
+~Każda litera nie ma sąsiada#Każda ma dwóch.
+~Potrzeba wyłącznie równego L i R#Lokalny warunek pozostaje naruszony.
+}
+
+::NEURO_FORM_15_04_05_witness::Co wystarczy do wykazania braku pełnego skojarzenia? {
+=Jeden podzbiór z mniejszą unią sąsiadów#Warunek konieczny został naruszony.
+~Jedna próba zakończona niepowodzeniem#Inna może być poprawna.
+~Wiele krawędzi#Ich liczba nie rozstrzyga.
+}
+
+::NEURO_FORM_15_04_06_isolated::Dodano liczbę bez krawędzi. Co dzieje się z N(S)? {
+=Pozostaje takie samo#Nie ma nowego sąsiada.
+~Zawsze rośnie o jeden#Rośnie wyłącznie katalog R.
+~Maleje#Żadnej krawędzi nie usunięto.
+}
+
+::NEURO_FORM_15_04_07_unique::Czy istnienie skojarzenia gwarantuje jego unikalność? {
+=Nie#Twierdzenie tego nie rozstrzyga.
+~Tak#Może istnieć kilka świadectw.
+~Tylko dla czterech liter#Liczba liter nie stanowi warunku.
+}
+
+::NEURO_FORM_15_04_08_fixed::Czy jedna narzucona para może uniemożliwić uzupełnienie skojarzenia? {
+=Tak#To nowe ograniczenie relacji.
+~Nie#Istnienie nie gwarantuje dowolnego wyboru krawędzi.
+~Tylko przy niepełnym grafie#Istotna jest konkretna struktura.
+}
+
+::NEURO_FORM_15_04_09_addition::Co gwarantuje dopisanie krawędzi do grafu z pełnym skojarzeniem? {
+=Poprzednie skojarzenie pozostaje#Nie usunięto jego krawędzi.
+~Pojawia się zawsze nowe skojarzenie#Nowa krawędź może nie być użyta.
+~Znosi wszystkie inne ograniczenia#Nie dotyczy to ogólnych ograniczeń.
+}
+
+::NEURO_FORM_15_04_10_unknown::Potwierdzony graf narusza warunek, ale brakuje statusu krawędzi. Co wiadomo? {
+=Sam graf potwierdzony nie ma pełnego skojarzenia#Kompletacje wymagają odrębnej analizy.
+~Każda kompletacja też narusza warunek#Nieznany wpis może zmienić unię.
+~Brak wpisu oznacza zawsze zero#Nieznane nie jest wykluczone.
+}
+
+::NEURO_FORM_15_04_11_copy::Co zmienia kopia wiersza B2 w unii N? {
+=Nic#Relacja zawiera tę samą krawędź.
+~Zwiększa unię o jeden#Kopia nie jest nowym prawym elementem.
+~Usuwa liczbę 2#Nie wycofano relacji.
+}
+
+::NEURO_FORM_15_04_12_scope::Czy papierowe twierdzenie rozstrzyga preferencje i realne świadczenia? {
+=Nie#Model dotyczy wyłącznie istnienia skojarzenia etykiet.
+~Tak#Nie zawiera danych, celów ani zasad realnych.
+~Tylko przy równej liczności#Warunek matematyczny nie określa takich decyzji.
+}
