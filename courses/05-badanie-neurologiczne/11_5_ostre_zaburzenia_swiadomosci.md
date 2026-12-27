@@ -1060,3 +1060,43 @@ Ostre zaburzenie świadomości należy traktować jako sygnał potencjalnie powa
 W diagnostyce trzeba aktywnie poszukiwać przyczyn strukturalnych, metabolicznych, toksycznych, infekcyjnych, napadowych i układowych. Majaczenie jest częstym, ale nie jedynym obrazem ostrej zmiany poznawczej. Narzędzia takie jak 4AT, CAM-ICU, GCS i FOUR porządkują ocenę, lecz nie zastępują rozpoznania klinicznego ani poszukiwania etiologii.
 
 Najbezpieczniejsza praktyka łączy uważne badanie, powtarzane pomiary, krytyczną interpretację wyników, jasną komunikację i szacunek dla pacjenta. Wątpliwości należy dokumentować, a pogorszenie traktować jako wskazanie do ponownej oceny i eskalacji pomocy.
+
+## 25. Warsztat: stan wyjściowy, zmienność i wiarygodność relacji
+
+**Cel:** wypełnić kartę przekazania na podstawie niepełnych, niekiedy sprzecznych zapisów, bez nadawania im większej pewności, niż wynika z ich treści. To ćwiczenie wyłącznie na fikcyjnych danych, bez wykonywania badania lub dobierania leczenia. Nowa, nagła zmiana świadomości lub splątanie wymaga pilnej pomocy medycznej; uzupełnianie dokumentacji nie może jej opóźniać. W szpitalu należy niezwłocznie powiadomić odpowiedzialny zespół zgodnie z procedurą.
+
+### 25.1. Stacja A – uzgodnienie punktu odniesienia
+
+Kursant otrzymuje trzy krótkie notatki z różnych chwil i przepisuje ich znaczenie do tabeli. Nie uśrednia relacji. Odnotowuje dokładnie, kto obserwował osobę, kiedy i w jakich warunkach. Stan wyjściowy nie jest synonimem dawnego rozpoznania ani przewidywaniem na podstawie wieku. Wartość informacji zależy od tego, czego faktycznie dotyczyła obserwacja.
+
+| Karta | Dane fikcyjne | Prawidłowy zapis do przekazania |
+|---|---|---|
+| A1 | Dokument sprzed miesiąca: samodzielna rozmowa; dziś sąsiad zauważył nagłą trudność w kontakcie. | Historyczny stan opisany w dokumencie, dzisiejsza zmiana relacjonowana przez sąsiada; aktualny punkt odniesienia wymaga uściślenia. Pilna ocena. |
+| A2 | Opiekun uważa, że osoba zawsze mówi cicho, ale dziś przestała odpowiadać na znane pytania. | Stała cecha głosu nie wyjaśnia nowej zmiany odpowiedzi. Obie informacje zachować oddzielnie. |
+| A3 | Jedna notatka mówi „kontakt dobry”, druga „mało reaktywna”; powstały w różnych porach. | Zapisać obie obserwacje z czasami; możliwa zmienność, nie rozstrzygać przyczyny. |
+
+**Sprawdzenie:** prowadzący ocenia, czy uczestnik nie zmienił relacji pośredniej w bezpośrednią obserwację. Jeżeli godzinę zgłoszenia błędnie zapisano jako czas początku, karta wymaga poprawy.
+
+### 25.2. Stacja B – naprawa skrótów dokumentacyjnych
+
+| Karta | Wadliwy skrót | Poprawa i uzasadnienie |
+|---|---|---|
+| B1 | „Nie ma zaburzeń, bo obecnie odpowiada”. | Chwilowa odpowiedź nie unieważnia wcześniejszego nagłego pogorszenia; przekazać oba fakty wraz z czasem. |
+| B2 | „Brak wywiadu = brak wcześniejszych objawów”. | Wywiad niedostępny, wcześniejszy przebieg nieustalony. Brak danych nie jest wynikiem ujemnym. |
+| B3 | „Rodzina twierdzi, że jest inaczej; pacjent zaprzecza, więc wywiad niewiarygodny”. | Zachować obie relacje, zakres ich obserwacji i niezgodność bez wartościowania osoby; pilnie przekazać nową zmianę zespołowi. |
+
+Następnie kursant tworzy notatkę w czterech polach: stan wyjściowy, nowa różnica, źródło z czasem i podjęte przekazanie. Wpis dotyczący powiadomienia zawiera tylko rzeczywiście wykonane czynności w scenariuszu, a rozpoznanie pozostaje nieustalone.
+
+### 25.3. Interaktywna infografika i kryteria
+
+[H5P: cztery pola opisu zmiany świadomości](h5p/11_05_cztery_pola_opisu_zmiany_swiadomosci.h5p) — cztery aktywne obszary, porównanie obrazów, autorska animacja czterech etapów i trzy pytania z objaśnieniami. Alternatywa tekstowa: tabela i opis powyżej. Pakiet do testu importu i dostępności w Moodle. Grafiki i animacja w pakiecie autorskie, przygotowane 27.12.2026 do tego kursu; brak zdjęć pacjentów i materiału stockowego.
+
+Rubryka (0–2 pkt za pole): poprawny punkt odniesienia, odrębny opis nowej zmiany, identyfikowalne źródło/czas oraz jednoznaczne przekazanie pilności. Maksymalnie 8 punktów. Błąd polegający na odroczeniu pilnej pomocy wymaga omówienia niezależnie od wyniku. Nie jest to ocena kwalifikacji klinicznych.
+
+### 25.4. Źródła i status
+
+- [NICE CG103 — zalecenia 1.3.1–1.3.2 i 1.6](https://www.nice.org.uk/guidance/cg103/chapter/Recommendations) (EN, odczyt 27.12.2026): zmiany względem wcześniejszego funkcjonowania, w tym mniej widoczne objawy; ocena przez kompetentnego pracownika.
+- [Australian Commission on Safety and Quality in Health Care — Delirium Clinical Care Standard](https://www.safetyandquality.gov.au/clinical-care-standards/delirium) (EN, 2021, odczyt 27.12.2026), szczególnie standard 4: informacja od osoby i jej opiekunów.
+- [NHS — Sudden confusion](https://www.nhs.uk/symptoms/confusion/) (EN, odczyt 27.12.2026): nagłe splątanie wymaga pilnej pomocy; informacje dla społeczeństwa, nie algorytm diagnostyczny.
+
+Źródła publicznie dostępne jako odsyłacze, nie stwierdzono licencji pozwalającej na ich kopiowanie. Materiał wymaga recenzji klinicznej i testu Moodle.

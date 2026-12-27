@@ -850,6 +850,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Monitorowanie po napadzie
 
 ### 11.5. Ostre zaburzenia świadomości
+- [Interaktywna infografika: cztery pola opisu zmiany świadomości](h5p/11_05_cztery_pola_opisu_zmiany_swiadomosci.h5p)
 - Śpiączka
 - Majaczenie i splątanie
 - Hipoglikemia i zaburzenia metaboliczne
