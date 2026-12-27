@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>3.1 Początek</text>
+    </name>
+    <questiontext>
+      <text>Plamę na plecach zauważono rano. Pleców wcześniej nie oglądano. Co zapisać?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Obserwacja nie wyznacza chwili powstania.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Rano zauważona, początek nieznany</text>
+      <feedback>
+        <text>Trafnie. Obserwacja nie wyznacza chwili powstania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Powstała nad ranem</text>
+      <feedback>
+        <text>Przeanalizuj ponownie. Obserwacja nie wyznacza chwili powstania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Trwa od północy</text>
+      <feedback>
+        <text>Przeanalizuj ponownie. Obserwacja nie wyznacza chwili powstania.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>3.1 Ciągłość</text>
+    </name>
+    <questiontext>
+      <text>Dwa zdjęcia w odstępie 30 godzin pokazują bąbel w podobnym miejscu. Co ustalić?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>W tej okolicy mogły pojawić się dwa różne bąble.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Czy między zdjęciami skóra wróciła do normy</text>
+      <feedback>
+        <text>Trafnie. W tej okolicy mogły pojawić się dwa różne bąble.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czy aparat miał lampę błyskową jako jedyne kryterium</text>
+      <feedback>
+        <text>Przeanalizuj ponownie. W tej okolicy mogły pojawić się dwa różne bąble.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czy liczba zdjęć wystarcza do rozpoznania zapalenia naczyń</text>
+      <feedback>
+        <text>Przeanalizuj ponownie. W tej okolicy mogły pojawić się dwa różne bąble.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>3.1 Ewolucja</text>
+    </name>
+    <questiontext>
+      <text>Piekąca wyniosłość utrzymuje się nieprzerwanie 36 godzin i zostawia zasinienie. Co dalej?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Ból, ślad i długi czas trwania wymagają różnicowania.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Ocena lekarska z rozważeniem zapalenia naczyń</text>
+      <feedback>
+        <text>Trafnie. Ból, ślad i długi czas trwania wymagają różnicowania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pewne rozpoznanie typowej pokrzywki</text>
+      <feedback>
+        <text>Przeanalizuj ponownie. Ból, ślad i długi czas trwania wymagają różnicowania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Rozpoznanie alergii na podstawie czasu</text>
+      <feedback>
+        <text>Przeanalizuj ponownie. Ból, ślad i długi czas trwania wymagają różnicowania.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>3.1 Nawrót</text>
+    </name>
+    <questiontext>
+      <text>Po kolejnych dawkach preparatu plama wraca w tym samym punkcie. Co jest bezpieczne?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Możliwy rumień trwały polekowy. Nie prowokuj reakcji.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Spisać skład i czasy dawek oraz zorganizować konsultację przed kolejną dawką</text>
+      <feedback>
+        <text>Trafnie. Możliwy rumień trwały polekowy. Nie prowokuj reakcji.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Powtórzyć dawkę w domu dla potwierdzenia</text>
+      <feedback>
+        <text>Przeanalizuj ponownie. Możliwy rumień trwały polekowy. Nie prowokuj reakcji.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zignorować lek, skoro zmiana jest miejscowa</text>
+      <feedback>
+        <text>Przeanalizuj ponownie. Możliwy rumień trwały polekowy. Nie prowokuj reakcji.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>3.1 Alarm</text>
+    </name>
+    <questiontext>
+      <text>W trakcie rozmowy narasta duszność i obrzęk języka. Jaki priorytet?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Zagrożenie dróg oddechowych wymaga natychmiastowego działania.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Natychmiast wezwać pomoc i postępować jak przy anafilaksji</text>
+      <feedback>
+        <text>Trafnie. Zagrożenie dróg oddechowych wymaga natychmiastowego działania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Najpierw dokończyć kartę wywiadu</text>
+      <feedback>
+        <text>Przeanalizuj ponownie. Zagrożenie dróg oddechowych wymaga natychmiastowego działania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Odczekać do pojawienia się wysypki</text>
+      <feedback>
+        <text>Przeanalizuj ponownie. Zagrożenie dróg oddechowych wymaga natychmiastowego działania.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>3.1 Ślad</text>
+    </name>
+    <questiontext>
+      <text>Między epizodami widać płaskie przebarwienie bez świądu. Jak opisać ten okres?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Pozapalne przebarwienie może przetrwać po ustąpieniu zapalenia.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Oddzielić utrzymywanie się barwy od objawów aktywnego zapalenia</text>
+      <feedback>
+        <text>Trafnie. Pozapalne przebarwienie może przetrwać po ustąpieniu zapalenia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Przyjąć ciągłe aktywne zapalenie</text>
+      <feedback>
+        <text>Przeanalizuj ponownie. Pozapalne przebarwienie może przetrwać po ustąpieniu zapalenia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zapisać brak jakichkolwiek zmian</text>
+      <feedback>
+        <text>Przeanalizuj ponownie. Pozapalne przebarwienie może przetrwać po ustąpieniu zapalenia.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
