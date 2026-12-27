@@ -24,7 +24,7 @@
 
 ### 2.2. Ból zapalny, mechaniczny i neuropatyczny
 
-[Temat i ćwiczenia](2_2_bol_zapalny_mechaniczny_i_neuropatyczny.md) · [Materiały](modul-02/02-02/media.md) · [H5P](modul-02/02-02/cztery_warstwy_bolu.h5p)
+[Temat i ćwiczenia](2_2_bol_zapalny_mechaniczny_i_neuropatyczny.md) · [Materiały](modul-02/02-02/media.md) · [H5P](modul-02/02-02/cztery_warstwy_bolu.h5p) · [Dodatkowy warsztat i quiz](modul-02/02-02/warsztat-wzorce-bolu.md)
 
 ### 2.3. Sztywność, obrzęki i ruchomość
 

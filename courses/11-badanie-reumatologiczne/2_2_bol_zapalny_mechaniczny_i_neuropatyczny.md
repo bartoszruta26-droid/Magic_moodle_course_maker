@@ -57,6 +57,10 @@ Alternatywa tekstowa: najpierw zachowaj relację osoby, uporządkuj jej kontekst
 
 [H5P: cztery warstwy opisu bólu](modul-02/02-02/cztery_warstwy_bolu.h5p) — cztery aktywne obszary, obrazy porównawcze, animowana sekwencja i trzy pytania z uzasadnieniem. Alternatywa tekstowa: tabele i rozwiązania. [Rejestr multimediów](modul-02/02-02/media.md). Pakiet wymaga sprawdzenia importu, renderowania oraz dostępności w Moodle.
 
+### 4.1. Dodatkowy warsztat: wzorce, pytania i pilność
+
+[Pracownia uzupełniająca — wzorce bólu i zmiana priorytetu](modul-02/02-02/warsztat-wzorce-bolu.md) zachowuje materiał przygotowany równolegle na main (6fdb899) wraz z jego diagramami i osobnym quizem. Uzupełnia wcześniejsze karty, zwłaszcza przez opis kilku niezależnych lokalizacji i zmianę pilności po nowej informacji. Nie jest drugą wersją rozdziału. Pracujemy na tekstowych relacjach fikcyjnych, nie przeprowadzamy rzeczywistych badań ani prób prowokacyjnych. [NICE NG226](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations) oraz [SANJO 2023](https://jbji.copernicus.org/articles/8/29/2023/) wspierają rozróżnienie między kontekstem określonych kryteriów a koniecznością pilnej oceny przy podejrzeniu zakażenia; odczyt 27.12.2026.
+
 ## 5. Kryteria sprawdzenia
 
 Ocenie podlegają: zgodność zapisu z relacją, rozdzielenie kontekstów, opis funkcji, wskazanie niepewności i poprawność rachunku. Każde kryterium od 0 do 2 punktów; maksymalnie 10. Uczestnik poprawia każdą kartę, jeśli przypisał rozpoznanie na podstawie pojedynczego słowa albo potraktował brak danych jako wynik ujemny. W realnej sytuacji z nagłym ciężkim pogorszeniem należy niezwłocznie wezwać odpowiednią pomoc. Nie należy przeprowadzać prowokacji, badania osób uczestniczących w kursie, ani opóźniać pomocy na rzecz ukończenia formularza.
