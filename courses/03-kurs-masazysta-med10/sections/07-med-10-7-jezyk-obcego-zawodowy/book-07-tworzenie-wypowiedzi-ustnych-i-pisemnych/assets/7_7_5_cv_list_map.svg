@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="530" viewBox="0 0 920 530" role="img" aria-labelledby="title desc">
+<title id="title">Cztery pola rzetelnej redakcji CV i listu</title>
+<desc id="desc">Rola uczestnik, działanie projekt podpisu, podstawa i granica przejrzany szkic nie zatwierdzony materiał, związek z ofertą krótkiego komunikatu. CV zawiera fakt, list wyjaśnia znaczenie.</desc>
+<rect width="920" height="530" fill="#f3f5f9"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="30" y="40" font-weight="bold" font-size="25">CV i list: od faktu do znaczenia</text>
+<rect x="30" y="65" width="420" height="138" rx="14" fill="#dbeafe" stroke="#315f8a"/>
+<text x="48" y="97" font-size="22" font-weight="bold">R • Role</text>
+<text x="48" y="136" font-size="18">Participant / uczestnik</text>
+<text x="48" y="173" font-size="16">Nie coordinator bez podstawy.</text>
+<rect x="470" y="65" width="420" height="138" rx="14" fill="#fef3c7" stroke="#93681d"/>
+<text x="488" y="97" font-size="22" font-weight="bold">D • Deed</text>
+<text x="488" y="136" font-size="18">Prepared a draft / szkic</text>
+<text x="488" y="173" font-size="16">Nie approved / zatwierdzony.</text>
+<rect x="30" y="221" width="420" height="138" rx="14" fill="#dcfce7" stroke="#376c4d"/>
+<text x="48" y="253" font-size="22" font-weight="bold">G • Ground and boundary</text>
+<text x="48" y="292" font-size="18">Reviewed by tutor</text>
+<text x="48" y="329" font-size="16">Nie formalna kwalifikacja.</text>
+<rect x="470" y="221" width="420" height="138" rx="14" fill="#ede9fe" stroke="#67558b"/>
+<text x="488" y="253" font-size="22" font-weight="bold">W • Why relevant</text>
+<text x="488" y="292" font-size="18">Short English messages</text>
+<text x="488" y="329" font-size="16">Związek z konkretną ofertą.</text>
+<path d="M240 359 V378 H460 M680 359 V378 H460 V394" stroke="#172f47" stroke-width="3" fill="none"/>
+<rect x="30" y="400" width="420" height="88" rx="13" fill="#fff" stroke="#315f8a"/>
+<text x="48" y="432" font-size="20" font-weight="bold">CV • zwięzły fakt</text>
+<text x="48" y="462" font-size="15">Prepared a draft instruction.</text>
+<rect x="470" y="400" width="420" height="88" rx="13" fill="#fff" stroke="#315f8a"/>
+<text x="488" y="432" font-size="20" font-weight="bold">List • Dlaczego to ważne?</text>
+<text x="488" y="462" font-size="15">Relevant to short written messages.</text>
+<text x="30" y="515" font-size="15">Fikcyjna karta szkolna • nie jest dokumentem ani potwierdzeniem uprawnień.</text>
+</g>
+</svg>
