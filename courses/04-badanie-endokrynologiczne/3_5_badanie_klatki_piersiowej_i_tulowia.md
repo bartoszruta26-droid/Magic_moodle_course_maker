@@ -1452,3 +1452,20 @@ Najważniejsze zasady praktyczne:
 - dokumentacja powinna przedstawiać fakty, a nie przypuszczenia.
 
 Prawidłowo wykonane badanie jest uporządkowanym procesem obserwacji, pomiaru, komunikacji i dokumentowania. Jego wartość zależy nie od liczby wykonanych czynności, lecz od ich zasadności, jakości, bezpieczeństwa i umiejętnego powiązania z całościowym obrazem pacjenta.
+
+## 33. Pracownia — opis zmiany, intymność, granice dokumentacji
+
+Wyłącznie fikcyjne karty tekstowe, bez odsłaniania ciała, zdjęć, dotyku, prowokowania wydzieliny ani badania uczestników. W endokrynologii informacja o zmianie w obrębie klatki piersiowej lub piersi może mieć znaczenie dla dalszej oceny, lecz nie należy automatycznie przypisywać jej zaburzeniu hormonalnemu. [NHS – Nipple discharge](https://www.nhs.uk/symptoms/nipple-discharge/) opisuje różne możliwe przyczyny wydzieliny i potrzebę właściwej oceny. [ACR – Evaluation of Nipple Discharge](https://acsearch.acr.org/docs/3099312/Narrative/) przedstawia zróżnicowane scenariusze diagnostyczne. Dobór obrazowania nie jest zadaniem uczestnika kursu. Nie nakłaniamy osoby do sprawdzania czy wywoływania objawu, aby uzupełnić brak w notatce.
+
+W [GMC – Intimate examinations and chaperones](https://www.gmc-uk.org/professional-standards/the-professional-standards/intimate-examinations-and-Chaperones/intimate-examinations-and-chaperones) podkreśla się wyjaśnienie zakresu i potrzebę zachowania kontroli przez osobę podczas badania intymnego. Jest to przykład standardu zawodowego z Wielkiej Brytanii, nie polska norma prawna. Obecność osoby asystującej nie zastępuje ważnej zgody. Rzeczywista ocena należy do właściwych profesjonalistów, którzy stosują odpowiednie przepisy i procedury.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| KT1 | Osoba zgłasza samoistną wydzielinę z jednej strony; nie wykonano badania. | Zachować relację, stronę i charakter zgłoszenia, właściwa ocena medyczna. |
+| KT2 | W opisie brakuje informacji, czy wydzielina pojawiła się samoistnie. | Zaznaczyć lukę, nie prowokować objawu dla jej uzupełnienia. |
+| KT3 | Zapis „zmiana wyglądu” przepisano jako potwierdzoną ginekomastię. | Oddzielić opis od rozpoznania. |
+| KT4 | Osoba wycofuje zgodę na kolejną czynność. | Uszanować decyzję, nie zastępować jej zgodą na poprzedni zakres. |
+| KT5 | Karta zawiera zdjęcie prywatne, choć wystarczył opis. | Nie żądać ani nie ujawniać prywatnego materiału w kursie. |
+| KT6 | W scenariuszu pojawia się ciężka duszność i ból w klatce piersiowej. | W realnym zagrożeniu natychmiast wezwać 112/999, nie kontynuować rutynowej oceny. |
+
+Oceniaj rozróżnienie źródła, zgody, niepewności i pilności. [H5P: cztery pola bezpiecznego opisu](h5p/03_05_cztery_pola_opisu_tulowia.h5p) — klikana infografika z animacją i trzema pytaniami. Alternatywa tekstowa: tabela. Źródła odczytano 27.12.2026. Import i recenzja kliniczna pozostają otwarte.
