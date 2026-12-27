@@ -146,6 +146,41 @@ Zadaj trzy pytania do dwóch fikcyjnych dokumentów: jaki staw opisano, co rzecz
 
 [4]: https://acsearch.acr.org/docs/69419/narrative/
 
+### Stacja O. Czucie położenia – informacja sensoryczna a stabilność mechaniczna
+
+W więzadłach i torebkach stawowych występują zakończenia nerwowe, ale propriocepcja nie jest funkcją wyłącznie tych struktur. W [OpenStax 14.1][5] opisano rozmieszczenie receptorów somatosensorycznych w różnych tkankach oraz znaczenie mechanorecepcji dla informacji o położeniu ciała. Naukowe badania dotyczące czucia położenia rozróżniają wkład sygnałów pochodzących m.in. z mięśni, skóry i struktur stawowych. Praca [A reassessment of the role of joint receptors in human position sense][6] omawia tę kwestię w określonym kontekście badawczym. Nie przenosimy wyników eksperymentu na ocenę pojedynczej osoby ani nie odtwarzamy procedur badawczych w pracowni.
+
+Warto odróżnić dwa znaczenia słowa „stabilność”. Mechaniczny aspekt dotyczy współdziałania struktur ograniczających ruch; aspekt funkcjonalny obejmuje także regulację ruchu przy udziale układu nerwowego. Zgłaszane przez osobę poczucie niepewności podczas ruchu jest informacją o doświadczeniu, a nie samodzielnym pomiarem któregokolwiek z tych aspektów. Nie wolno z samego opisu czucia położenia wyprowadzać informacji o stanie więzadła, a z ilustracji więzadła informacji o indywidualnym czuciu położenia.
+
+| Pojęcie | Przykładowy zakres modelu | Ograniczenie |
+|---|---|---|
+| Informacja z mięśnia | Sygnały związane z długością i jej zmianą | Nie oznacza samodzielnej oceny stawu |
+| Informacja ze struktur stawu | Sygnały związane z warunkami mechanicznymi | Nie stanowi wyłącznego źródła propriocepcji |
+| Informacja ze skóry | Sygnały związane z bodźcami mechanicznymi | Nie rozstrzyga stanu więzadła |
+| Integracja sensoryczna | Współudział wielu sygnałów | Nie jest testem klinicznym na podstawie rysunku |
+
+### Stacja P. Mapowanie kierunku informacji
+
+Na fikcyjnej tablicy znajdują się trzy pola oznaczone M, S i J oraz pole I. Legenda przypisuje M sygnałom mięśniowym, S skórnym, J stawowym, I integracji. Uczestnik odczytuje legendę i zestawia trzy strzałki prowadzące do pola I. Nie podaje wartości uczestnictwa poszczególnych źródeł i nie przypisuje strzałkom rzeczywistych wielkości fizjologicznych. W drugim wariancie celowo brakuje strzałki J, ale nie wiadomo, czy to uproszczenie modelu, czy błąd ilustracji. Prawidłowa odpowiedź: brak symbolu nie jest dowodem braku sygnałów w organizmie. Prowadzący ocenia umiejętność wyjaśnienia różnicy między mapą pojęć a pomiarem, nie działanie układu czuciowego studenta.
+
+### Stacja Q. Sześć kart decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WT25 | Podpis stwierdza, że wszystkie informacje o położeniu pochodzą z więzadeł. | Skorygować uproszczenie: uwzględnić wielość źródeł i ich integrację. |
+| WT26 | W relacji występuje poczucie niepewnego ruchu, bez danych o strukturze. | Zachować relację; nie rozpoznawać uszkodzenia. |
+| WT27 | Dwie plansze zawierają inne symbole i legendy. | Porównywać znaczenia według legend, nie rozmiarów strzałek. |
+| WT28 | Publikacja opisuje wyniki dotyczące określonej grupy, a student przypisuje je każdej osobie. | Sprawdzić populację i ograniczenie przenoszalności. |
+| WT29 | Na rysunku pominięto pole związane ze skórą. | Nie utożsamiać uproszczonego rysunku z kompletnym modelem fizjologii. |
+| WT30 | Kursant proponuje sprawdzenie czucia poprzez próbę na innej osobie. | Odstąpić od próby; korzystać wyłącznie z fikcyjnych materiałów. |
+
+### Stacja R. Recenzja legendy i rachunek kompletności
+
+W zestawie 30 wymyślonych plansz 18 wyraźnie oznacza struktury stawowe, 21 opisuje integrację sygnałów, a 15 zawiera oba elementy. Liczniki dotyczą opisów plansz, nie receptorów ani osób. Oba pola: 15/30 = 50%. Tylko pierwsze: 18−15 = 3; tylko drugie: 21−15 = 6. Co najmniej jedno: 24/30 = 80%; żadne: 6/30 = 20%. Nie można z tych proporcji ustalić względnej roli różnych receptorów w propriocepcji. W grupie kursantów każdy powinien przygotować podpis, który zawiera nazwę modelu, źródło i co najmniej jedną granicę interpretacji. Przykład: „Schemat przedstawia trzy kategorie informacji sensorycznej; nie przedstawia ich ilościowego udziału ani wyniku badania konkretnej osoby”. Oceniaj dwa punkty za każdą kartę, cztery za poprawne wyliczenia i dwa za opis granicy modelu. Przy ocenie prezentacji warto też zapytać, czy autor wyjaśnił, czego schemat nie pokazuje. W tym celu zaznacz wspólną kategorię sygnałów i pozostaw nieznany udział ilościowy bez przypisywania mu liczby. H5P zachowuje wcześniejszy schemat stabilności, a niniejsze stacje rozszerzają materiał tekstowy.
+
+[5]: https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception
+[6]: https://pmc.ncbi.nlm.nih.gov/articles/PMC10082099/
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 9.4 Synovial Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints), EN.
@@ -154,5 +189,8 @@ Zadaj trzy pytania do dwóch fikcyjnych dokumentów: jaki staw opisano, co rzecz
 3. OpenStax. [Anatomy and Physiology 2e, 4.3 Connective Tissue Supports and Protects](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects), EN, CC BY-NC-SA 4.0, wyłącznie odsyłacz do wydawcy.
 
 4. American College of Radiology. [ACR Appropriateness Criteria: Acute Trauma to the Knee](https://acsearch.acr.org/docs/69419/narrative/), EN, odsyłacz do źródła, bez reprodukcji.
+
+5. OpenStax. [Anatomy and Physiology 2e, 14.1 Sensory Perception](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception), EN, CC BY-NC-SA 4.0, link do wydawcy.
+6. [A reassessment of the role of joint receptors in human position sense](https://pmc.ncbi.nlm.nih.gov/articles/PMC10082099/), 2023, EN; odsyłacz do publikacji, bez reprodukcji.
 
 Odczytano 27.12.2026. Cel objętości 2500–3500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
