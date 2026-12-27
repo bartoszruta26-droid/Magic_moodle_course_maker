@@ -150,4 +150,27 @@ Końcowy krok polega na recenzji własnej wypowiedzi przed zamieszczeniem na for
 
 Dwa artykuły omawiające tę samą obserwację mogą używać identycznego zbioru danych. W modelu recenzent zapisuje, czy drugi tekst przedstawia nowe informacje, odrębną metodę, czy tylko inną interpretację tych samych rekordów. Liczba publikacji nie jest automatycznie liczbą niezależnych linii dowodów. W odpowiedzi moderatora warto wskazać konkretne powiązanie źródeł i granicę uzasadnienia. Taką korektę ocenia się według dotychczasowej rubryki, a nie liczby cytowanych tytułów.
 
+## 10. Runda dodatkowa — napięcie pomiarowe nie jest rozstrzygnięciem metafizyki
+
+W [NASA Science: Hubble Constant and Tension](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/) (EN) opisano różnicę między oszacowaniami obecnego tempa ekspansji otrzymywanymi na podstawie pomiarów odległości do galaktyk i wnioskami z obserwacji wczesnego Wszechświata w przyjętym modelu kosmologicznym. Pytanie badawcze dotyczy m.in. niepewności metod, przyjętych założeń i możliwych uzupełnień modelu. Nie jest ono równoznaczne z twierdzeniem, że obserwacje ekspansji przestały istnieć. W [Fides et ratio, nr 34](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) (PL) jedność prawdy jest tematem refleksji filozoficznej i teologicznej; nie dostarcza ona konkretnych wartości parametrów kosmologicznych i nie zastępuje badań.
+
+### 10.1. Pracownia porównania zakresów
+
+Dwa fikcyjne zespoły używają wyłącznie modelowego parametru X bez jednostek fizycznych. Zespół A przedstawia oszacowanie 12 z umownym marginesem 1, czyli przedział 11–13. Zespół B uzyskuje 15 z marginesem 2, czyli 13–17. Przedziały mają wspólny punkt 13, lecz nie wolno z tego wnioskować o statystycznej zgodności rzeczywistych badań. Nie określono poziomu ufności, zależności między oszacowaniami ani rodzaju niepewności. Nie są to dane stałej Hubble'a. Ćwiczenie ma pomóc odróżnić zwykły rachunek od oceny dowodów.
+
+| Karta | Fikcyjna wypowiedź | Kierunek odpowiedzi |
+|---|---|---|
+| N1 | Różnica oszacowań dowodzi, że żadna obserwacja nie jest prawdziwa. | Rozróżnij wynik, niepewność i interpretację. |
+| N2 | Wspólny punkt przedziałów oznacza pełną zgodność statystyczną. | Wskaż brak założeń i charakteru przedziałów. |
+| N3 | Wątpliwość dotycząca parametru stanowi dowód istnienia Boga. | Wymagaj odrębnego argumentu filozoficznego. |
+| N4 | Nowe dane zawsze muszą obalić cały model. | Zapytaj, których przewidywań i założeń dotyczy problem. |
+| N5 | Każde wyjaśnienie rozbieżności jest już potwierdzonym faktem. | Odróżnij hipotezę i jej empiryczne sprawdzenie. |
+| N6 | Wiarę rozmówcy należy ocenić na podstawie jego interpretacji wykresu. | Punktuj analizę i źródła, nie światopogląd. |
+
+### 10.2. Materiał wideo do samodzielnej lektury
+
+[NASA Scientific Visualization Studio: Why The Universe Doesn't Add Up (And How We're Going To Try To Figure It Out)](https://science.nasa.gov/svs/why-the-universe-doesnt-add-up-and-how-were-going-to-try-to-figure-it-out/) (EN) przedstawia badania nad rozbieżnościami w oszacowaniach tempa ekspansji. Odczytaj opis filmu na stronie NASA i wypisz pytania o przyszłe obserwacje. Oglądanie filmu jest opcjonalne, równoważna praca tekstowa jest dostępna na podstawie opisu strony. Sprawdzono stronę i tytuł, nie deklarujemy obejrzenia całego nagrania, znaczników czasowych ani licencji reprodukcji. Nie kopiujemy plików. 
+
+W odpowiedzi forum wybierz jedną kartę, wskaż metodę i ograniczenie wniosku. Przytocz źródło opisowe, nie sam tytuł; w razie potrzeby przedstaw swoje pytanie metafizyczne osobno. Nie zmieniono wymagań formalnych forum, a dotychczasowe animowane H5P pozostaje powtórzeniem czterech pól argumentacji. Nowe odsyłacze sprawdzono 27.12.2026.
+
 *Materiał i przypadki autorskie. Źródła z §1 sprawdzone 24.12.2026; nowe odsyłacze w §6 sprawdzone 26.12.2026. Niezależna recenzja merytoryczna i import Moodle pozostają otwarte.*
