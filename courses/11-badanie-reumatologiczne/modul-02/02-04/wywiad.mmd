@@ -1,0 +1,9 @@
+flowchart TD
+ A["Ustal przebieg objawów"] --> B["Rodzina i wiarygodność rozpoznania"]
+ A --> C["Rodzaj i czas ekspozycji"]
+ B --> D["Oddziel fakty od przypuszczeń"]
+ C --> D
+ D --> E{"Czy są dane o stanie stawów?"}
+ E -->|Nie| F["Uzupełnij wywiad i badanie"]
+ E -->|Tak| G["Oceń pilność i zaplanuj dalszy krok"]
+ F --> G
