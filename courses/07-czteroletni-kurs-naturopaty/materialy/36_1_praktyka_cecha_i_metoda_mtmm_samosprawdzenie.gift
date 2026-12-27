@@ -1,0 +1,71 @@
+::NATU_FORM_36_01_01_norma::Co oznacza jedynka na głównej przekątnej papierowej macierzy? {
+=Normę wektora jednostkowego#Tak, porównujemy krotkę z nią samą.
+~Dowód rzetelności powtórnego testu#Nie, nie wykonano testu.
+~Potwierdzenie metody medycznej#Nie, to model matematyczny.
+}
+
+::NATU_FORM_36_01_02_W::Jakie podobieństwo XA–XB w W? {
+=16/25#Wspólny składnik cechy wynosi cztery piąte.
+~9/25#To wspólna składowa metody dla XA–YA.
+~0#Oba wektory dzielą X.
+}
+
+::NATU_FORM_36_01_03_etykieta::Która para dotyczy różnych cech w tej samej metodzie? {
+=XA–YA#X i Y różne, A wspólne.
+~XA–XB#Ta sama etykieta cechy, różne metody.
+~XA–YB#Różnią się obie etykiety.
+}
+
+::NATU_FORM_36_01_04_A::W A które pola mają wartość 16/25? {
+=XA–YA i XB–YB#Dominuje wspólna składowa metody.
+~XA–XB i YA–YB#Te wynoszą 9/25.
+~Dwie różne cechy i metody#Te wynoszą zero.
+}
+
+::NATU_FORM_36_01_05_roznica::W A różnica pola XA–XB minus XA–YA to: {
+=Minus 7/25#To 9/25 minus 16/25.
+~Plus 7/25#To wynik W.
+~0#Pola nie są równe.
+}
+
+::NATU_FORM_36_01_06_kopia::Czy jedynka XA–XB w B oznacza niezależne potwierdzenie? {
+=Nie, XB jest jawną kopią#Tak, podobieństwo nie oznacza niezależności.
+~Tak, ponieważ etykiety różne#Nazwy nie zmieniają pochodzenia.
+~Tak, ponieważ wynik maksymalny#Jedynka nie dowodzi niezależności.
+}
+
+::NATU_FORM_36_01_07_B::W B jakie jest podobieństwo XA–YB? {
+=9/25#Kopie współdzielą metodę A.
+~0#To wartość W przy odrębnych metodach.
+~1#Cechy nadal mają odrębne osie.
+}
+
+::NATU_FORM_36_01_08_C::W C dwie różne etykiety cechy mają tę samą oś. Co pokazuje XA–YA? {
+=1#Są identycznymi wektorami.
+~9/25#To wartość W.
+~0#W C wspólne są obie osie.
+}
+
+::NATU_FORM_36_01_09_C2::Czy sama zgodność XA–XB w C potwierdza odrębność Y? {
+=Nie#W C Y używa tej samej osi X.
+~Tak, zawsze#Należy rozważyć inne pola.
+~Tak, gdy etykieta Y jest inna#Inna nazwa nie gwarantuje innej osi.
+}
+
+::NATU_FORM_36_01_10_D::Co dzieje się z YA–YB po odwróceniu kierunku YB? {
+=Zmienia znak na ujemny#Iloczyny zmieniają znaki.
+~Staje się zerem#Nie, moduł zachowany.
+~Pozostaje dodatnie#Odwrócenie zmienia kierunek.
+}
+
+::NATU_FORM_36_01_11_brak::Zasłonięto oba wpisy YA–YB. Jak opisać wyliczenie z recepty wektorów? {
+=Warunkowo wyliczone z modelu#Nie jest odczytem zasłoniętych pól.
+~Bezpośrednio odczytane#Nie, wpisy są zasłonięte.
+~Automatycznie zero#Brak wpisu nie oznacza zera.
+}
+
+::NATU_FORM_36_01_12_granice::Co w ćwiczeniu dowodzi macierz? {
+=Relacje umownych wektorów#Tak, wynika z ich jawnej konstrukcji.
+~Trafność kliniczna#Nie, brak realnych badań.
+~Cechy konkretnych osób#Nie, nie użyto danych osób.
+}

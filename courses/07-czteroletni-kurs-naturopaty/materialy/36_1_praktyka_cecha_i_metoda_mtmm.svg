@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Papierowa macierz cecha–metoda W</title>
+<desc id="desc">Wiersze i kolumny XA, YA, XB, YB. Przekątna wynosi jeden. XA-XB i YA-YB to 16/25, XA-YA oraz XB-YB to 9/25, XA-YB i YA-XB to zero. W modelu A wartości 16/25 i 9/25 zamieniają miejsca.</desc>
+<rect width="1000" height="620" rx="20" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="52" font-weight="bold" font-size="29">Ta sama cecha czy ta sama metoda?</text>
+<text x="35" y="83" font-size="19">W: fikcyjne iloczyny skalarne, nie wyniki badań</text>
+<text x="155" y="125" font-size="20" font-weight="bold">XA</text><text x="53" y="194" font-size="20" font-weight="bold">XA</text>
+<text x="255" y="125" font-size="20" font-weight="bold">YA</text><text x="53" y="294" font-size="20" font-weight="bold">YA</text>
+<text x="355" y="125" font-size="20" font-weight="bold">XB</text><text x="53" y="394" font-size="20" font-weight="bold">XB</text>
+<text x="455" y="125" font-size="20" font-weight="bold">YB</text><text x="53" y="494" font-size="20" font-weight="bold">YB</text>
+<rect x="120" y="137" width="98" height="98" rx="5" fill="#e2e8f0" stroke="#455e79"/><text x="169" y="191" text-anchor="middle" font-size="22">1</text>
+<rect x="220" y="137" width="98" height="98" rx="5" fill="#fef3c7" stroke="#455e79"/><text x="269" y="191" text-anchor="middle" font-size="22">9/25</text>
+<rect x="320" y="137" width="98" height="98" rx="5" fill="#dbeafe" stroke="#455e79"/><text x="369" y="191" text-anchor="middle" font-size="22">16/25</text>
+<rect x="420" y="137" width="98" height="98" rx="5" fill="#fff" stroke="#455e79"/><text x="469" y="191" text-anchor="middle" font-size="22">0</text>
+<rect x="120" y="237" width="98" height="98" rx="5" fill="#fef3c7" stroke="#455e79"/><text x="169" y="291" text-anchor="middle" font-size="22">9/25</text>
+<rect x="220" y="237" width="98" height="98" rx="5" fill="#e2e8f0" stroke="#455e79"/><text x="269" y="291" text-anchor="middle" font-size="22">1</text>
+<rect x="320" y="237" width="98" height="98" rx="5" fill="#fff" stroke="#455e79"/><text x="369" y="291" text-anchor="middle" font-size="22">0</text>
+<rect x="420" y="237" width="98" height="98" rx="5" fill="#dbeafe" stroke="#455e79"/><text x="469" y="291" text-anchor="middle" font-size="22">16/25</text>
+<rect x="120" y="337" width="98" height="98" rx="5" fill="#dbeafe" stroke="#455e79"/><text x="169" y="391" text-anchor="middle" font-size="22">16/25</text>
+<rect x="220" y="337" width="98" height="98" rx="5" fill="#fff" stroke="#455e79"/><text x="269" y="391" text-anchor="middle" font-size="22">0</text>
+<rect x="320" y="337" width="98" height="98" rx="5" fill="#e2e8f0" stroke="#455e79"/><text x="369" y="391" text-anchor="middle" font-size="22">1</text>
+<rect x="420" y="337" width="98" height="98" rx="5" fill="#fef3c7" stroke="#455e79"/><text x="469" y="391" text-anchor="middle" font-size="22">9/25</text>
+<rect x="120" y="437" width="98" height="98" rx="5" fill="#fff" stroke="#455e79"/><text x="169" y="491" text-anchor="middle" font-size="22">0</text>
+<rect x="220" y="437" width="98" height="98" rx="5" fill="#dbeafe" stroke="#455e79"/><text x="269" y="491" text-anchor="middle" font-size="22">16/25</text>
+<rect x="320" y="437" width="98" height="98" rx="5" fill="#fef3c7" stroke="#455e79"/><text x="369" y="491" text-anchor="middle" font-size="22">9/25</text>
+<rect x="420" y="437" width="98" height="98" rx="5" fill="#e2e8f0" stroke="#455e79"/><text x="469" y="491" text-anchor="middle" font-size="22">1</text>
+<rect x="565" y="137" width="400" height="398" rx="15" fill="#fff" stroke="#455e79"/>
+<text x="585" y="178" font-size="23" font-weight="bold">Czytaj rodzaj pary:</text>
+<rect x="585" y="208" width="46" height="40" fill="#dbeafe" stroke="#455e79"/><text x="650" y="235" font-size="19">Ta sama cecha, inne metody</text>
+<rect x="585" y="270" width="46" height="40" fill="#fef3c7" stroke="#455e79"/><text x="650" y="297" font-size="19">Inne cechy, ta sama metoda</text>
+<rect x="585" y="332" width="46" height="40" fill="#fff" stroke="#455e79"/><text x="650" y="359" font-size="19">Inne cechy, inne metody</text>
+<rect x="585" y="394" width="46" height="40" fill="#e2e8f0" stroke="#455e79"/><text x="650" y="420" font-size="19">Ten sam wektor</text>
+<text x="585" y="475" font-size="18">W A: 9/25 i 16/25 zamieniają role.</text>
+<text x="585" y="505" font-size="18">Kolor jest tylko pomocą w odczycie.</text>
+<text x="35" y="584" font-size="19">Jedynka przekątnej nie dowodzi rzetelności; nie istnieje tu próg klinicznej oceny.</text>
+</g>
+</svg>
