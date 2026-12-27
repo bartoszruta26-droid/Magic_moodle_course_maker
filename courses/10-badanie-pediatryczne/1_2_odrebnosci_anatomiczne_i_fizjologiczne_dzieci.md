@@ -109,6 +109,38 @@ Prowadzący podaje dwie dalsze całkowicie abstrakcyjne daty: 10 stycznia i 10 k
 
 Rozszerzenie punktuj po jednym punkcie za rozpoznanie problemu i właściwe uzasadnienie. H5P pozostaje powtórzeniem czterech pól kontekstu wiekowego. 
 
+### Stacja F. Wskaźnik względem odniesienia a zmiana w czasie
+
+Wzrost może być opisywany na dwa sposoby, które odpowiadają na różne pytania. Położenie pojedynczego pomiaru na odpowiednim wykresie wskazuje jego relację do rozkładu w grupie odniesienia. Z kolei przyrost pomiędzy dwiema datami odnosi się do zmian u konkretnej osoby. Z jednego pomiaru nie wylicza się tempa wzrastania, a z dwóch nieporównywalnych pomiarów nie uzyskuje się pewnej informacji o zmianie biologicznej. W [CDC – What Are Clinical Growth Charts?](https://www.cdc.gov/growth-chart-training/hcp/overview/what-are-clinical-growth-charts.html) [8] opisano znaczenie właściwej populacji odniesienia, dokładnego wieku i jakości pomiarów. CDC zaznacza także, że wykresy nie są samodzielnym narzędziem diagnostycznym. Są to materiały amerykańskiej instytucji; nie zastępują lokalnych standardów pediatrycznych.
+
+WHO udostępnia odrębne [Length velocity standards](https://www.who.int/tools/child-growth-standards/standards/length-velocity) [9], które przedstawiają przyrost długości w określonych odstępach od 2 do 6 miesięcy w wieku od urodzenia do 24 miesięcy. Nie są to te same tabele, które przedstawiają długość do wieku. Nie należy przeliczać dowolnego odstępu na umowną liczbę miesięcy i podstawiać do tabeli przeznaczonej na inny przedział. W ramach kursu czytamy opisy osi i zakresów, nie nanosimy rzeczywistych danych dzieci i nie obliczamy wskaźników dla pojedynczej osoby.
+
+W pracowni stosujemy fikcyjne jednostki modelu długości, celowo bez rzeczywistych wymiarów i bez skali klinicznej:
+
+| Model | Pierwszy zapis | Drugi zapis | Odstęp | Różnica arytmetyczna |
+|---|---:|---:|---|---:|
+| F1 | 12 | 16 | 2 miesiące | 4 jednostki |
+| F2 | 12 | 16 | 4 miesiące | 4 jednostki |
+| F3 | 16 | brak | 2 miesiące | Nie można ustalić |
+| F4 | 12 | 16 | Nie ustalono | 4 jednostki; odstęp nieznany |
+
+Dwa pierwsze modele mają identyczny przyrost liczbowy, lecz inny odstęp. Dydaktyczne średnie wynoszą 4/2 = 2 i 4/4 = 1 umowną jednostkę na miesiąc. Nie są to biologiczne tempo wzrastania ani normy pediatryczne. W modelu F4 brak odstępu uniemożliwia obliczenie umownej średniej w czasie. Obliczenie w modelu F3 w ogóle nie jest możliwe. Zadaniem kursanta jest podanie mianownika i brakującego pola, nie uznanie, że wzrastanie było prawidłowe albo nieprawidłowe.
+
+### Stacja G. Przekazanie niepewności bez oceniania dziecka
+
+[NICE NG75](https://www.nice.org.uk/guidance/ng75/chapter/recommendations) [10] omawia ocenę problemów wzrastania u dzieci i potrzebę właściwego przeglądu dotychczasowych danych. Nie przenosimy kryteriów tej wytycznej wprost na formularze dydaktyczne. Dziecko i opiekun mogą zgłaszać obawy, które należy traktować jako informacje do właściwej oceny. Nie nazywamy dziecka „nieprawidłowym” z powodu wykresu ani nie przypisujemy winy rodzinie na podstawie pojedynczej liczby.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| PE13 | Pozycję na wykresie nazwano miarą tempa wzrastania. | Rozróżnić porównanie z odniesieniem i przyrost w określonym czasie. |
+| PE14 | F1 i F2 uznano za identyczne pod względem czasu. | Odstępy są różne; podać oba mianowniki. |
+| PE15 | W F3 uzupełniono brak pomiaru liczbą z wcześniejszej karty. | Nie imputować wyniku w ćwiczeniu. |
+| PE16 | Jedna ilustracja ma wykluczyć wszelkie problemy zdrowotne. | Wykres nie zastępuje całościowej oceny. |
+| PE17 | Informacja o zmianie sposobu pomiaru została pominięta. | Zachować metadane; porównywalność wymaga weryfikacji. |
+| PE18 | W modelu pojawia się nagłe ciężkie pogorszenie zdrowia. | W realnym przypadku zapewnić pilną pomoc, nie czekać na wykres. |
+
+Uczestnik przygotowuje neutralny komunikat: „Dostępny zapis pokazuje dwie liczby, jednak brakuje informacji o metodzie albo odstępie czasu. Ocenę ich znaczenia przeprowadzi właściwy zespół”. Przyznaj po 1 pkt za rozpoznanie ograniczenia i 1 za uzasadnienie, maks. 12. Błędy dotyczące oceniania zdrowia z samego wykresu, wykonywania rzeczywistego pomiaru i opóźniania pomocy wymagają omówienia niezależnie od punktacji. Zaliczenie nie jest kwalifikacją do badania dzieci.
+
 ## Źródła
 
 1. WHO. [Child growth standards](https://www.who.int/tools/child-growth-standards), EN, materiały wraz z filmem źródłowym; wykorzystujemy wyłącznie odsyłacz.
@@ -119,5 +151,9 @@ Rozszerzenie punktuj po jednym punkcie za rozpoznanie problemu i właściwe uzas
 5. WHO. [Growth reference data for 5–19 years](https://www.who.int/tools/growth-reference-data-for-5to19-years), EN.
 6. WHO. [Growth reference data, indicators](https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators), EN.
 7. NICE. [Babies, children and young people's experience of healthcare, NG204](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
+
+8. CDC. [What Are Clinical Growth Charts?](https://www.cdc.gov/growth-chart-training/hcp/overview/what-are-clinical-growth-charts.html), EN.
+9. WHO. [Length velocity](https://www.who.int/tools/child-growth-standards/standards/length-velocity), EN, odsyłacz do opisu i tabel.
+10. NICE. [NG75 – Faltering growth: recognition and management](https://www.nice.org.uk/guidance/ng75/chapter/recommendations), EN.
 
 Źródła odczytano 27.12.2026. Grafiki i animacja H5P autorskie; wykresy i wideo WHO pozostają odsyłaczami, bez kopiowania i bez twierdzenia o swobodnej redystrybucji. Przed wykorzystaniem kursu do szkolenia klinicznego potrzebna jest niezależna recenzja pediatryczna.
