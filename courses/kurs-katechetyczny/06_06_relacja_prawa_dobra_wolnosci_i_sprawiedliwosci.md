@@ -116,6 +116,38 @@ W fikcyjnym rejestrze 18 decyzji 14 ma zapis podstawy, 12 informację o drodze w
 [H5P — cztery pola sprawiedliwej decyzji](h5p/06_06_cztery_pola_sprawiedliwej_decyzji.h5p): autorska klikana infografika, czteroklatkowa animacja GIF bez zapętlenia, trzy zadania z decyzją i wyjaśnieniami. Alternatywa tekstowa: tabela PS1–6. Pakiet wymaga bibliotek z manifestu, renderowanie i import do Moodle nieprzetestowane. Zaliczenie pracowni obejmuje sześć kart po dwa punkty, cztery za obliczenia oraz dwa za wskazanie ograniczenia. Ocena dotyczy rozumowania, nie osobistych przekonań. Recenzja teologiczna i prawna pozostaje otwarta.
 
 
+## 8. Pracownia E — trzy wymiary sprawiedliwości i solidarność
+
+[KKK 2410–2412](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/ii_respect_for_persons_and_their_goods.html) [9] rozróżnia sprawiedliwość wymienną, prawną i rozdzielczą. Pierwsza dotyczy uczciwych zobowiązań oraz wymiany pomiędzy osobami; druga odnosi się do tego, co jednostka winna wspólnocie; trzecia do tego, co wspólnota winna swoim członkom, przy uwzględnieniu ich wkładu oraz potrzeb. Nie należy traktować tych pojęć jako trzech konkurujących ze sobą kodeksów ani uznawać, że dowolny regulamin instytucji ustanawia dług moralny. W rozpatrywaniu konkretnej sprawy normę cywilną, wymaganie umowne i moralną ocenę działania należy odróżniać.
+
+[KKK 1939–1942](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html) [10] opisuje solidarność jako wymaganie braterstwa. Dobrowolna pomoc nie znosi sprawiedliwości: ofiarowanie komuś dodatkowego dobra nie zamienia niespełnionego, należnego mu zobowiązania w dar. Wychowawczo istotne jest, aby nie stawiać odbiorcy pomocy w sytuacji zależności wymagającej w zamian rezygnacji z praw lub ujawnienia prywatnych przekonań.
+
+### Stacja E1. Zapis relacji w fikcyjnej instytucji
+
+Prowadzący daje trzy karty. Karta A opisuje zobowiązanie do zwrotu wypożyczonego materiału. Karta B opisuje przyjęte obowiązki organizacyjne uczestnika wobec programu. Karta C dotyczy sposobu dzielenia zasobów będących w dyspozycji programu. Uczestnik wskazuje właściwy wymiar sprawiedliwości, nie rozstrzyga sporu prawnego. Jeśli nie ma danych o prawowitości zobowiązania albo kompetencjach organizatora, oznacza tę lukę wprost.
+
+| Wymiar | Pytanie do modelowego dokumentu |
+|---|---|
+| Wymienna | Czy rozpoznano rzeczywiście przyjęte, słuszne zobowiązanie? |
+| Prawna | Czy obowiązek wobec wspólnoty ma właściwą podstawę i zakres? |
+| Rozdzielcza | Czy kryteria podziału odpowiadają celowi, potrzebom i godności osób? |
+| Solidarność | Czy możliwe jest wsparcie bez nacisku i odbierania należnych praw? |
+
+### Stacja E2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PS7 | Wypożyczony materiał nie został zwrócony, a dodatkowy prezent uznano za zastępstwo bez uzgodnienia z właścicielem. | Odróżnić zobowiązanie od daru; nie orzekać o roszczeniach. |
+| PS8 | Wspólnota nakłada obowiązek bez wskazania jego podstawy. | Ustalić charakter reguły i właściwy zakres; nie uznawać jej automatycznie za prawo. |
+| PS9 | Przydzielono zasób, kierując się potrzebą dostępu, przy zachowaniu tego samego celu programu. | Wyjaśnić relację równej godności i proporcjonalnego wsparcia. |
+| PS10 | Dobrowolna pomoc uzależniona jest od publicznej deklaracji wiary. | Oddzielić pomoc od nacisku na sumienie. |
+| PS11 | Organizator powołuje się na solidarność, lecz ignoruje dotychczasowe zobowiązanie. | Rozróżnić dar od należnej sprawiedliwości. |
+| PS12 | Rozmówca krytykuje kryterium przyznania pomocy. | Wysłuchać, podać uzasadnienie oraz bezpieczną drogę wyjaśnienia. |
+
+### Stacja E3. Rachunek podziału i jego ograniczenia
+
+W fikcyjnym projekcie istnieje 30 materiałów tekstowych i 10 materiałów w równoważnej formie dostępnej. W odrębnym modelu 20 zgłoszeń dotyczy wersji tekstowej, 8 wersji dostępnej, dwa nie zawierają wyboru. Uczestnik rozpoznaje, że liczba zasobów i liczba zgłoszeń dotyczą innych kategorii; nie sumuje ich jako jednej miary potrzeby, nie przypisuje braku wyboru konkretnej preferencji. Planowanie powinno uwzględniać również możliwość odczytu, właściwy zakres i prywatność. Nie przydzielamy rzeczywistej pomocy. Po dwa punkty za PS7–12, cztery za rozróżnienie relacji i cztery za uzasadnienie bez przymusu. Ocena dotyczy sposobu argumentacji, nie wiary uczestników. Istniejący H5P pozostaje bez zmian; dodatkowe karty stanowią rozszerzenie tekstowe.
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego. Wolność i odpowiedzialność, 1731–1733 [Internet]. [cyt. 24.12.2026]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html
@@ -127,5 +159,8 @@ W fikcyjnym rejestrze 18 decyzji 14 ma zapis podstawy, 12 informację o drodze w
 
 7. KKK. [The sources of morality](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html), 1750–1754, EN.
 8. KKK. [Good acts and evil acts](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.html), 1755–1756, EN. Odczyt źródeł 27.12.2026.
+
+9. KKK. [Respect for persons and their goods](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/ii_respect_for_persons_and_their_goods.html), 2410–2412, EN.
+10. KKK. [Human solidarity](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html), 1939–1942, EN. Odczyt 27.12.2026.
 
 **Status:** praktyczny materiał do recenzji, uzupełnienia pełnego standardu i sprawdzenia importu Moodle.
