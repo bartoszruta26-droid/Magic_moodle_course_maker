@@ -45,6 +45,138 @@ To nie oznacza, że wszystkie pojęcia abstrakcyjne są fałszywe lub słabe, an
 
 Przytoczone przykłady biblioteczne stanowią autorskie zastosowanie dydaktyczne. Newman nie opisywał współczesnych procedur dostępności ani nie definiował wyżej wymienionych sytuacji. Lekcja nie przypisuje mu treści, które autor kursu sam dopowiedział.
 
+### 2.2.1. 🧩 Pracownia wyobraźni i przyświadczenia: obraz nie jest dowodem ani działaniem
+
+Czy przedstawienie konkretnej sytuacji może pomóc zrozumieć prawdę, pozostając niezależne od uzasadnienia tej prawdy? Właśnie tego problemu dotyczy krótka uwaga o wyrazistości doświadczenia w poprzednim podrozdziale. Rozwijamy ją na podstawie drugiej części rozdziału IV *Grammar of Assent*. Newman rozróżnia wpływ wyobraźni na intensywność przyświadczenia od racji, dla których przyświadczenie jest uzasadnione. Ponadto pomiędzy silną zgodą poznawczą a zachowaniem znajduje się jeszcze sfera motywacji. Można więc dojść do autentycznego uznania prawdy, lecz nie zrealizować działania, którego ta prawda dotyczy. Nie należy też zakładać, że człowiek podejmujący odpowiednie działanie musiał przejść określony proces wewnętrzny.
+
+Nie rozstrzygamy tutaj, czy konkretna osoba rzeczywiście przeżywa zgodę realną lub pojęciową. Przedmiotem analizy będzie wyłącznie jawna treść zdania i opis jego rozumienia podany w fikcyjnej karcie. Taki opis jest niezbędny: samego przeświadczenia drugiej osoby nie możemy obserwować mechanicznie. Newmanowskie rozróżnienie nie jest również testem obrazowania mentalnego ani typologią osób.
+
+**Cztery pola warsztatu – T, O, R, D:**
+
+| Pole | Pytanie do materiału | Przykład pomyłki |
+|---|---|---|
+| T — treść | Co dokładnie jest twierdzeniem? | Zamiana „może” na „musi”. |
+| O — obraz i ujęcie | Czy przykład konkretyzuje tę właśnie treść? | Obraz żywy, ale dotyczący innego zdania. |
+| R — racja | Co przemawia za uznaniem zdania? | Przekonująca szata ilustracji zamiast danych. |
+| D — działanie | Co w opisie rzeczywiście wykonano? | Deklaracja zamiaru w miejsce działania. |
+
+Litery są autorskim narzędziem dydaktycznym, nie symbolami używanymi przez Newmana. Kategorie służą do redagowania argumentacji, a nie do oceniania moralności, duchowości lub wartości konkretnego słuchacza. Ich rozdzielenie zachowuje zarówno rolę rozumu, jak i znaczenie ujęcia konkretnej rzeczywistości. W oficjalnej nauce katolickiej akt wiary pozostaje wolny (KKK 160; *Dignitatis humanae* 10); żaden poprawnie skonstruowany obraz, test ani przypadek dydaktyczny nie daje prowadzącemu podstawy do wymuszania na uczestniku wyznania, oceny stopnia jego wiary lub przyznawania statusu religijnego.
+
+#### Przykład rozwiązany: warsztat o planszy wystawowej
+
+Fikcyjna redakcja wystawy „Małe mosty” przygotowuje zdanie T1: „Most papierowy M3 w modelu rozdziela dwa pola, ale łączy dwa oznaczone punkty”. Plansza A przedstawia schemat, na którym most M3 faktycznie biegnie między punktami K i L. Na planszy B znajduje się efektowny rysunek innego, drewnianego mostu M8 z krajobrazem, nie ma jednak punktów K i L. Karta modelu C zawiera suchą instrukcję identyfikacji elementu M3 i spis jego oznaczeń. Zadaniem redaktora jest przygotowanie komentarza, a nie zbudowanie lub użycie rzeczywistej konstrukcji.
+
+Czworo fikcyjnych czytelników podaje jawne raporty:
+
+- A: „Potrafię powtórzyć definicję połączenia, rozumiem zdanie o modelu i na podstawie C uznaję jego prawdziwość; nie umiem jeszcze opisać konkretnej sceny”.
+- B: „Wyobrażam sobie bardzo plastycznie drewniany most z planszy B, ale nie znalazłem świadectwa dotyczącego M3; nie rozstrzygam T1”.
+- C: „Widzę przed sobą konkretne oznaczenia K, L i M3 na A; rozumiem opis i uznaję T1 na podstawie modelu A i jego karty C”.
+- D: „Uznaję T1 i zamierzałem dopisać podpis; mój raport roboczy stwierdza, że podpis wciąż znajduje się tylko w projekcie”.
+
+Rozstrzygnięcie ma być proporcjonalne do treści danych. A opisuje rozumienie ogólne i przyświadczenie, nie podaje jednak opisu konkretnego ujęcia. B przedstawia wyrazisty obraz, lecz wstrzymuje osąd. W tym przypadku obraz dotyczy ponadto innego przedmiotu, więc nie uzasadnia T1. C podaje zarówno ujęcie konkretne, jak i jawne racje; to przykład, który można odnieść do różnicy omawianej przez Newmana, nie przypisując rzeczywistej osobie określonego stanu wewnętrznego. D odróżnia uznanie zdania i zamiar od wykonania podpisu.
+
+Teraz administrator edukacyjny proponuje, by z kart usunąć wszystkie racje i pozostawić jedynie opisy wyobrażeń. Dzięki temu trzy komentarze wyglądają podobnie przekonująco. Czy poprawiono materiał? Nie: w recenzji zniknął właśnie element pozwalający sprawdzić, czy przykład i wniosek odnoszą się do tego samego modelu. Powrót do karty C nie wymaga usunięcia ilustracji A; zachowanie obu pełni różne funkcje. Z kolei zdjęcie M8 można umieścić jako ilustrację porównawczą, podając, że dotyczy innego przedmiotu. Nie wolno umieścić go jako opisu wyglądu M3.
+
+Wzorcowa adnotacja: „Zdanie T1 dotyczy M3, a nie ogólnej kategorii mostów. Schemat A i karta C dostarczają podstaw do jego uznania w granicach fikcyjnego modelu. B jedynie ilustruje odmienny przykład. Wykonanie podpisu wymaga odrębnego potwierdzenia”. 
+
+#### Stacja 1 – czy to nadal ta sama propozycja?
+
+Wydawnictwo otrzymuje cztery alternatywne podpisy do modelu M3:
+
+| Karta | Podpis |
+|---|---|
+| P1 | Ten element łączy punkty K i L. |
+| P2 | Każdy podobny most łączy punkty K i L. |
+| P3 | Na modelu M3 istnieje dokładnie jedno połączenie między K i L. |
+| P4 | Element M3 łączy K i L; wyobraźmy sobie drogę po papierowej linii z K do L. |
+
+Przyjmij, że wiadomo tylko o istnieniu połączenia w modelu M3, a w zadaniu nie podano liczby innych połączeń ani danych o innych mostach. Zaznacz, gdzie konkretyzacja pomaga ująć tę samą treść, gdzie pojawia się nowe twierdzenie i czego brakuje, by to nowe twierdzenie uzasadnić. Dopisz własną parafrazę, która nie rozszerza zakresu danych.
+
+#### Stacja 2 – przegląd sześciu kart ilustracji
+
+Zespół ma teksty o fikcyjnym archiwum instrumentów geometrycznych. Karty są celowo skonstruowane tak, by oddzielić znaczenie, konkretność i uzasadnienie. Nie korzystamy z rzeczywistych zdjęć ani czyichkolwiek prywatnych deklaracji.
+
+| Karta | Obraz pasuje do zdania | Uzasadnienie w podanych danych |
+|---|---|---|
+| A1 | Tak | Tak |
+| A2 | Tak | Nie zapisano |
+| A3 | Nie | Tak |
+| A4 | Nie wiadomo | Tak |
+| A5 | Tak | Nie: dane przeczą zdaniu |
+| A6 | Nie | Nie zapisano |
+
+Dla każdej karty napisz jedno zdanie wskazujące, co wolno opublikować jako przykład, a co jako wniosek z danych. Określ różnicę między brakiem uzasadnienia w podanych danych i posiadaniem danych przeciwnych. Wybierz kartę, która szczególnie dobrze pokazuje, dlaczego sugestywny obraz nie wystarcza do ustalenia prawdy. Przygotuj naprawę karty A3, która zachowuje właściwą treść argumentu bez usuwania danych.
+
+#### Stacja 3 – dwie poprawki jednej prezentacji
+
+A1 i A2 stanowią osobne części fikcyjnej prezentacji. W wersji V1 oba podpisy są zgodne z ilustracjami, ale jedynie A1 zawiera niezależne uzasadnienie w danych. W wersji V2 dodano do A2 kartę katalogową. Nie zmieniono ilustracji. W wersji V3 z kolei zamieniono ilustrację A1 na dekoracyjny krajobraz, zachowując obie karty katalogowe.
+
+Sporządź trzy krótkie recenzje. Wskaż, co się poprawiło z V1 do V2 i co uległo pogorszeniu z V2 do V3. Zaproponuj V4, w której konkretność przekazu i odpowiednie uzasadnienie współistnieją. Wyjaśnij, dlaczego nie wolno z samej zmiany obrazu w V3 wnioskować o zmianie prawdziwości zdania. Rozróżnij też zmianę bazy racji od zmiany sposobu jej przedstawienia.
+
+#### Stacja 4 – przyświadczenie i czynność nie są tym samym
+
+W fikcyjnym seminarium o historii archiwum trzy postacie rozumieją podane zdanie: „Kopia powinna mieć oznaczenie, że jest kopią”. Osoba E podaje rację, uznaje zdanie, chce dodać oznaczenie, lecz go jeszcze nie dodała. Osoba F dodaje oznaczenie, ponieważ polecono jej wykonać zadanie techniczne, ale nie wypowiada się o prawdziwości normy. Osoba G nie chce publicznie deklarować poglądu, lecz prawidłowo wyjaśnia znaczenie zdania i odróżnia oryginał od kopii.
+
+Przygotuj trzy sprawiedliwe komentarze. Nie przypisuj F poglądu, którego nie wyraziła, i nie utożsamiaj G z odmową pracy. W przypadku E rozróżnij zamiar od wykonania. Zaprojektuj możliwość zdania warsztatu dla każdej z trzech postaci na podstawie merytorycznych umiejętności interpretacji bez zmuszania do osobistych deklaracji. Napisz, jaki błąd popełniłby nauczyciel, gdyby oceniał wyłącznie entuzjazm czy emocjonalny sposób prezentacji.
+
+#### Stacja 5 – przeniesienie do lektury filozoficznej
+
+Przeczytaj w rozdziale IV, części II, tekst Newmana od rozróżnienia intensywności przyświadczenia i jego racji po uwagę o pośrednim związku wyobraźni z działaniem. Nie kopiuj fragmentów; zapisz trzy zdania własnymi słowami. Następnie przeczytaj nr 160 KKK i nr 10 *Dignitatis humanae*. Ułóż notatkę z trzema rubrykami:
+
+- Newman: opis mechanizmu odnoszenia się człowieka do przedmiotu przyświadczenia;
+- oficjalna nauka katolicka: wolna odpowiedź wiary;
+- autorska praktyka edukacyjna: nie utożsamiać zapamiętania, ilustracji, emocji i osobistej deklaracji.
+
+Pokaż na konkretnym przykładzie z mapy M3, dlaczego praktyka może odpowiadać zasadzie szacunku dla wolności, mimo że nie stanowi dowodu żadnej doktryny. Wersja pisemna lub analiza samych kart są równoważne pracy ustnej.
+
+#### ✅ Klucz i rubryka samokontroli
+
+**1.** P1 wyraża część tezy T1, dotyczącą połączenia; pomija rozdzielanie pól. P4 zachowuje właśnie tę część i dodaje instrukcję wyobrażenia, nie dodatkową informację o świecie. P2 bez podstaw przechodzi od jednego modelu do klasy mostów, P3 dodaje wyłączność połączenia. Poprawna parafraza: „W modelu M3 podany element umożliwia przejście od oznaczenia K do L; nie ustalono pozostałych połączeń”. Nie musi opisywać konstrukcji w świecie realnym.
+
+**2.** A1 spełnia oba wymagania. W A2 ilustracja daje ujęcie, lecz wniosek pozostaje w zakresie nieustalonym. A3 ma racje, lecz przykład graficzny wymaga zamiany albo właściwego podpisu. W A4 podstawy są obecne; trzeba jeszcze sprawdzić dopasowanie obrazu. A5 wymaga korekty twierdzenia, a nie mocniejszego obrazowania: dane rzeczywiście mu przeczą. A6 pozostaje materiałem niedostosowanym i bez zapisanych racji. Naprawa A3: zastąpić obraz zgodnym lub usunąć mylący podpis i zachować racje w tekście. A5 jest szczególnie wyraźnym kontrprzykładem do utożsamiania sugestywnej ilustracji z prawdziwością.
+
+**3.** W V2 uzupełniono uzasadnienie A2, nie dodano konkretności. W V3 osłabiono zgodność ilustracji A1, a nie bazę uzasadnienia; nie orzekamy na tej podstawie o zmianie prawdy. V4 łączy karty katalogowe V2 z poprawnie przypisanymi ilustracjami V1. Uczestnik dostrzega możliwość niezależnej rewizji jednego aspektu przekazu.
+
+**4.** E podała rozumienie, zgodę i zamiar, bez potwierdzenia wykonania. F wykonała czynność; nie wiemy, czy przyjęła normę za prawdziwą. G wykazała umiejętność interpretacji. Wszystkie osoby mogą zaliczyć zadanie przez prawidłowe rozdzielenie pojęć na papierze. Rejestrowanie prywatnych poglądów nie jest do tego konieczne. Ocena emocji jako miary przyświadczenia myli obserwowany sposób ekspresji z wewnętrznym sądem.
+
+**5.** Wzorcowy wynik wyjaśnia, że w koncepcji Newmana wyobraźnia może pogłębiać konkretność przyświadczenia, ale nie zastępuje jego racji; wpływ na działanie jest pośredni. KKK i deklaracja soborowa wiążą akt wiary z wolnością odpowiedzi. Ćwiczenie z M3 uczy odróżnienia twierdzenia od obrazu i osądu od zachowania bez żądania deklaracji. To inspiracja metodologiczna, nie doktrynalna definicja przyświadczenia.
+
+| Kryterium | 2 — wykonano samodzielnie | 1 — korekta potrzebna | 0 — ponowna próba |
+|---|---|---|---|
+| Treść | Zachowuje zakres modelu | Jedna niejasność | Zmienia twierdzenie |
+| Obraz | Ocenia zgodność przedmiotu | Miesza konkretność i zakres | Traktuje obraz jako dowód |
+| Racja | Rozróżnia brak i sprzeczność | Niepełne uzasadnienie | Wnioskuje z wrażenia |
+| Działanie | Oddziela zamiar od czynności | Niepełny opis | Przypisuje pogląd bez danych |
+| Status | Rozgranicza autora i Magisterium | Niejasna etykieta | Wymaga deklaracji |
+
+Maksimum 10 punktów tylko dla tej dobrowolnej samokontroli; nie zmienia ocen końcowych kursu. Jeśli nie uzyskano pełnego wyniku, wróć do odpowiedniego pola T/O/R/D i ponownie rozwiąż tylko ten fragment.
+
+#### 🎨 Infografika i scenariusz do H5P
+
+![Cztery pola: treść M3, obraz konkretnego mostu, racja w dokumentach oraz odrębna czynność.](newman-tord-mapa.svg)
+
+[Animacja autorska czterech faz (GIF, bez dźwięku)](newman-tord-etapy.gif). Odczyt tekstowy równoważny: T ustala przedmiot i zakres zdania; O porównuje przykład z jego przedmiotem; R wskazuje podstawy niezależnie od wyrazistości; D rozróżnia zamiar, czynność i brak informacji. Animacja przechodzi przez te pola raz; dostępny jest nieruchomy diagram i pełny opis.
+
+```mermaid
+flowchart LR
+  T["T: treść o M3"] --> O["O: przykład tego przedmiotu"]
+  T --> R["R: racje za zdaniem"]
+  O -. "nie zastępuje racji" .-> R
+  R --> Z["Uznanie opisane w karcie"]
+  Z -. "nie przesądza wykonania" .-> D["D: zapis czynności"]
+```
+
+**Specyfikacja nieoperacyjna H5P:** sprawdzona lokalna struktura kursu nie potwierdza bibliotek potrzebnych do bogatego interaktywnego diagramu. Nie przedstawiamy storyboardu jako paczki działającej w Moodle. Projekt przewiduje pięć akcji: wybierz T (M3, nie wszystkie mosty); odkryj O (M8 jest innym przedmiotem); wybierz R (A/C, nie sugestywny krajobraz); porównaj D (oznaczenie w projekcie to nie wykonanie); uporządkuj poprawki V2 i V3. Po każdej akcji pojawia się uzasadnienie takie jak w kluczu. Alternatywny widok tekstowy ma identyczną kolejność, pełne odpowiedzi, możliwość pominięcia animacji i nie wymaga rozpoznawania koloru. Planowane sterowanie klawiaturą i przyciskami następny/poprzedni wymaga weryfikacji po implementacji. Nie ma automatycznych ocen prywatnych przekonań.
+
+#### 🌍 Lektury i media
+
+- J. H. Newman, *Grammar of Assent* (1870), [rozdz. IV, cz. II](https://newmanreader.org/works/grammar/chapter4-2.html), EN, oraz [rozdz. V, cz. II](https://newmanreader.org/works/grammar/chapter5-2.html): historyczny tekst pierwotny; czytamy własnymi słowami, nie kopiujemy współczesnej edycji.
+- [KKK 156–160](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html) i [*Dignitatis humanae*, 2, 10](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), oficjalne źródła, EN; nie traktować autorskich kart jako wykładni prawa.
+- [WOF 523: The Grammar of Assent](https://www.wordonfire.org/videos/wordonfire-show/wof-523-the-grammar-of-assent-10-of-12/), Robert Barron i Matthew Petrusek, 05.01.2026, EN, podcast o przyświadczeniu realnym i pojęciowym; sprawdzony opis odcinka, nie odsłuchano.
+- [Audycja: Gramatyka przyświadczenia](https://newmantcn.pl/aktualnosci?page=4), Tarnowskie Centrum Newmanowskie, wpis 16.01.2026, PL; strona indeksuje audycję, sprawdzono metadane, dostęp do nagrania może zależeć od aktualnej strony.
+- [Coloquio Internacional Newman](https://circulonewman.com/category/coloquio/), materiały konferencji 2015, ES, np. Mauricio Albornoz, *Del sentimiento al dogma: la simpatía antropológica de la fe*; strona wskazuje materiał wideo, nie potwierdzono odtwarzania. Porównaj tytuł z własnym rozróżnieniem O/R.
+- Powyższe multimedia pozostają odsyłaczami; nie potwierdzono licencji pozwalających na ich kopiowanie ani redystrybucję. Własne diagramy i fikcyjne karty nie wykorzystują cudzych ilustracji. Dostęp sprawdzano przez publiczne metadane, nie oglądano nagrań. 
+
 ### 2.3. Rozumowanie w sprawach konkretnych: illative sense
 
 W rozdziale 9 Newman posługuje się pojęciem *illative sense*, czyli, w przybliżonym przekładzie, zmysłu inferencyjnego lub sprawności wnioskowania. Nie oznacza ono nadprzyrodzonego narzędzia otrzymywania informacji. Newman przedstawia je jako doskonałość ludzkiej zdolności rozumowania w sprawach konkretnych, w których ocena racji nie zawsze daje się wyczerpać w jednym formalnym sylogizmie. Zrozumienie pewnej sytuacji może wymagać uwzględnienia źródeł, doświadczenia, kontekstu i wcześniejszej wiedzy.
