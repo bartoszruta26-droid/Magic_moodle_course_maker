@@ -10,7 +10,7 @@ Wypełnij ankietę po przeczytaniu [materiału o syntezie](../page-01-personalna
 
 ## 2. Wybór narzędzia Moodle
 
-Natywna aktywność **Survey** w Moodle wykorzystuje przygotowane wcześniej narzędzia, m.in. COLLES (Constructivist On-Line Learning Environment Survey) oraz ATTLS (Attitudes to Thinking and Learning Survey). Nie służy do dowolnego dodawania własnych pytań [1,2].
+Natywna aktywność **Survey** w starszych wersjach Moodle (zob. §10: usunięta z rdzenia od 5.0) wykorzystuje przygotowane wcześniej narzędzia, m.in. COLLES (Constructivist On-Line Learning Environment Survey) oraz ATTLS (Attitudes to Thinking and Learning Survey). Nie służy do dowolnego dodawania własnych pytań [1,2].
 
 Proponowany wariant: COLLES dotyczący rzeczywistego doświadczenia uczenia się. Prowadzący powinien wybrać właściwy typ w dostępnej wersji Moodle, sprawdzić polską wersję narzędzia i zakres raportów, a następnie przetestować dostępność dla uczestnika. Nie przepisujemy ani nie modyfikujemy treści standaryzowanego kwestionariusza, aby nie naruszyć jego struktury i właściwości pomiarowych.
 
@@ -117,6 +117,34 @@ Prowadzący odnotowuje możliwy problem z dostępnością pytania i sprawdza jeg
 Zespoły analizują próbne, fikcyjne widoki raportu. Przy M6 pomocne są przykłady [W3C WAI – Validating Input](https://www.w3.org/WAI/tutorials/forms/validation/) [9], które wskazują konieczność czytelnego oznaczenia wymaganych pól i dostępnych komunikatów. Nie kopiujemy grafiki ani nie deklarujemy zgodności platformy. W szczególności nie zmieniamy konfiguracji Survey lub Feedback w działającym Moodle. Przed ewentualnym wdrożeniem ustalamy osobno właściwy moduł, wersję, zakres danych, role i sposób potwierdzenia zapisu.
 
 
+## 10. Kontrola zgodności wersji przed wdrożeniem
+
+**Istotna zmiana wersji:** oficjalne [uwagi do wydania Moodle 5.0](https://moodledev.io/general/releases/5.0) [10] potwierdzają usunięcie modułu Survey z rdzenia. Wymienienie Survey w historycznym programie kursu nie oznacza zatem, że jest dostępny na nowej instalacji. W [instrukcji aktualizacji Moodle 5.0](https://docs.moodle.org/500/en/Upgrading_to_Moodle_5.0) [11] również wskazano tę zmianę. Nie znamy wersji docelowej instalacji i nie przeprowadzamy aktualizacji ani migracji kursu. Prowadzący powinien osobno potwierdzić dostępność rzeczywistej aktywności, zgodność jej wersji i zasady postępowania z dawnymi odpowiedziami.
+
+### Macierz wyboru
+
+| Stan środowiska | Projekt dalszego kroku | Czego nie ogłaszamy |
+|---|---|---|
+| Moodle 4.x z dostępnym Survey | Sprawdzić typ, język, widoczność odpowiedzi i testowe uprawnienia. | Pełnej anonimowości. |
+| Moodle 5.x bez Survey | Rozważyć odrębny autorski Feedback zgodnie z programem i decyzją prowadzącego. | Automatycznej dostępności COLLES. |
+| Wersja i moduły nieustalone | Wstrzymać decyzję o konfiguracji do czasu potwierdzenia. | Gotowości do importu. |
+| Istniejące dane historyczne | Przed planowaną aktualizacją ustalić uprawniony sposób zachowania potrzebnej dokumentacji. | Nieprzetestowanego przeniesienia odpowiedzi. |
+
+Dokumentacja [Using Survey 4.5](https://docs.moodle.org/405/en/Survey_report) [12] wyraźnie wskazuje dostęp osoby prowadzącej do odpowiedzi jednostkowych. Dla odrębnego Feedback [ustawienia Moodle 5.1](https://docs.moodle.org/501/en/Feedback_settings) [13] rozróżniają m.in. pokazywanie nazw, możliwość wielokrotnego wysyłania i dostęp do analizy po wysłaniu. Nie są to dowody rzeczywistych ustawień naszej instalacji. Nie kopiujemy pytań standaryzowanego instrumentu i nie nazywamy autorskiej karty jego odpowiednikiem.
+
+### Próbne karty odbioru kompatybilności
+
+| Karta | Modelowy problem | Kierunek oceny |
+|---|---|---|
+| K1 | Instrukcja dla 4.3 została uznana za gwarancję działania w 5.x. | Zidentyfikować wersję i faktycznie dostępny moduł. |
+| K2 | Autorskie pytania nazwano zwalidowanym COLLES. | Oznaczyć je jako odrębną refleksję lub Feedback. |
+| K3 | Dane historyczne mają zniknąć przy zmianie wersji bez sprawdzenia. | Przed decyzją o migracji uzgodnić konieczny zakres zachowania zgodnie z uprawnieniami. |
+| K4 | Zsumowano wielokrotne odpowiedzi jak odpowiedzi różnych osób. | Rozróżnić rekordy i uczestników, sprawdzić właściwości formularza. |
+| K5 | Pokazanie zestawienia uznano za pełną anonimowość. | Zweryfikować role, raporty i ryzyko identyfikacji. |
+| K6 | Brak modułu ma skutkować uznaniem uczestnika za niezaliczającego kurs. | Oddzielić informację zwrotną od oceny dydaktycznej; zaplanować korektę techniczną. |
+
+Zachowany H5P pozostaje materiałem do ćwiczenia rachunków, nie zamiennikiem ankiety. Właściwy pilotaż musi wykorzystywać tylko fikcyjne konta; nie wykonano importu, aktualizacji ani konfiguracji serwera.
+
 ## Źródła
 
 1. MoodleDocs. [Survey activity](https://docs.moodle.org/403/en/Survey_activity).
@@ -131,5 +159,10 @@ Zespoły analizują próbne, fikcyjne widoki raportu. Przy M6 pomocne są przyk�
 8. W3C WAI. [User Notification](https://www.w3.org/WAI/tutorials/forms/notifications/), EN.
 
 9. W3C WAI. [Validating Input](https://www.w3.org/WAI/tutorials/forms/validation/), EN, dostęp 26.12.2026.
+
+10. Moodle Developer Resources. [Moodle 5.0: Feature removals (MDL-82457)](https://moodledev.io/general/releases/5.0), EN.
+11. MoodleDocs. [Upgrading to Moodle 5.0: Removed plugins](https://docs.moodle.org/500/en/Upgrading_to_Moodle_5.0), EN.
+12. MoodleDocs. [Using Survey 4.5](https://docs.moodle.org/405/en/Survey_report), EN.
+13. MoodleDocs. [Feedback settings 5.1](https://docs.moodle.org/501/en/Feedback_settings), EN. Źródła 10–13 odczytano 27.12.2026.
 
 Źródła sprawdzone 24–26.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
