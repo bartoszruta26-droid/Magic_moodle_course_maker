@@ -1,0 +1,71 @@
+::ENDO_FORM_3_10_GEOM_01::Która karta stacji 1 jest zdegenerowana {
+=E#2 plus 4 równa się 6
+~A#3 4 5 tworzy trójkąt
+~C#4 4 4 tworzy trójkąt
+}
+
+::ENDO_FORM_3_10_GEOM_02::Które karty mają odpowiednio równe trzy boki {
+=A i B#Oba zestawy mają 3 4 5
+~A i C#C ma 4 4 4
+~C i D#D ma inne boki
+}
+
+::ENDO_FORM_3_10_GEOM_03::Punkt C o współrzędnych (3,4) po przesunięciu o (2,1) ma adres {
+=(5,5)#Dodajemy współrzędne wektora
+~(3,4)#To położenie przed przesunięciem
+~(2,1)#To wektor przesunięcia
+}
+
+::ENDO_FORM_3_10_GEOM_04::Pole rombu R o przekątnych 6 i 8 wynosi {
+=24#Iloczyn przekątnych dzielimy przez dwa
+~48#Pominięto dzielenie przez dwa
+~20#To obwód
+}
+
+::ENDO_FORM_3_10_GEOM_05::R i S bez etykiet w stacji 2 są {
+=Przystające#Obrót pozwala pokryć kształty
+~Nieprzystające z powodu różnego pola#Oba mają pole 24
+~Różne pod względem obwodu#Oba mają obwód 20
+}
+
+::ENDO_FORM_3_10_GEOM_06::Czy R i S zachowują oznaczoną odległość A–C {
+=Nie#AC wynosi odpowiednio 6 i 8
+~Tak#Różne długości
+~Tylko dzięki wspólnemu obwodowi#Obwód nie ustala przekątnej
+}
+
+::ENDO_FORM_3_10_GEOM_07::Pole T z równymi przekątnymi i bokiem 5 wynosi {
+=25#Kwadrat o boku 5
+~24#To R i S
+~20#To obwód
+}
+
+::ENDO_FORM_3_10_GEOM_08::W stacji 3 punkt B ma współrzędną x {
+=0#Równe odległości od A i C dają x zero
+~3#To współrzędna C
+~4#To możliwa współrzędna y
+}
+
+::ENDO_FORM_3_10_GEOM_09::Gdy B leży nad AC, miejsce D w wypukłym rombie to {
+=(0,-4)#D jest po przeciwnej stronie
+~(0,4)#B i D pokryłyby się
+~(3,0)#To punkt C
+}
+
+::ENDO_FORM_3_10_GEOM_10::U i V w stacji 4 są przystające, ponieważ {
+=Odpowiadające boki są równe#Oba mają boki 4 3 5
+~Wszystkie współrzędne są równe#C zmienia adres
+~Mają identyczny adres C#C jest po przeciwnej stronie
+}
+
+::ENDO_FORM_3_10_GEOM_11::Karta V1 pozwala jednoznacznie ustalić {
+=Bok 5#Obwód rombu dzielimy przez 4
+~Pole 24#Bez przekątnych nie znamy pola
+~AC 6#Nie określono AC
+}
+
+::ENDO_FORM_3_10_GEOM_12::V3 w porównaniu z V2 określa dodatkowo {
+=Położenie w podanym układzie#Ustalono adresy i stronę podstawy
+~Inny obwód#Obwód nadal 20
+~Inny bok#Bok nadal 5
+}
