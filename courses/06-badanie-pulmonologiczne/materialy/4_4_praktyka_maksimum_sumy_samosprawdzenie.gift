@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::PULM_04_04_FORM_MAKSIMUM_SUMY_01::Co oznacza M? {
+=Największą sumę w dopasowanej kolumnie#Tak, pary muszą mieć wspólną etykietę.
+~Sumę osobnych maksimów#To definicja N.
+~Kliniczną wartość szczytową#Model dotyczy tylko fikcyjnych żetonów.
+}
+
+::PULM_04_04_FORM_MAKSIMUM_SUMY_02::A max 8, B max 7, różne kolumny. Co wynosi N? {
+=15#Tak, osiem plus siedem.
+~9#To możliwe M w konkretnym układzie.
+~Nie można obliczyć#N można obliczyć z obu maksimów.
+}
+
+::PULM_04_04_FORM_MAKSIMUM_SUMY_03::Kiedy w pełnym modelu M równa się N? {
+=Gdy istnieje wspólne miejsce osobnych maksimów#Tak, wtedy sumują się w tej samej kolumnie.
+~Zawsze#M może być mniejsze.
+~Tylko gdy maksimum występuje raz#Remisy nie wykluczają równości.
+}
+
+::PULM_04_04_FORM_MAKSIMUM_SUMY_04::Czy M może przekroczyć N w pełnej tabeli modelu? {
+=Nie#Tak, każda suma kolumny jest ograniczona N.
+~Tak, zawsze#Nie wynika to z definicji.
+~Tylko przy remisach#Remis nie zmienia nierówności.
+}
+
+::PULM_04_04_FORM_MAKSIMUM_SUMY_05::A maksima k1 i k3, B maksima k2 i k3. Co można stwierdzić? {
+=M i N są równe#Tak, k3 należy do obu zbiorów.
+~M jest na pewno mniejsze#Wspólne k3 zapewnia równość.
+~Brak wspólnej kolumny#Wspólna kolumna to k3.
+}
+
+::PULM_04_04_FORM_MAKSIMUM_SUMY_06::Co zachowuje przeniesienie pełnej kolumny razem z etykietą? {
+=Zbiór wspólnych sum i M#Tak, pary pozostają takie same.
+~Zawsze zmienia M#Nie zmieniły się pary.
+~Usuwa jedną wartość#Żadna pozycja nie została usunięta.
+}
+
+::PULM_04_04_FORM_MAKSIMUM_SUMY_07::Co może zrobić osobne posortowanie A i B? {
+=Zniszczyć rzeczywiste pary kolumn#Tak, sortowanie osobne może zmienić pary.
+~Zawsze zachować przyporządkowanie#Tylko przenoszenie pełnych kolumn zachowuje pary.
+~Zwiększyć każdą wartość#Same liczby pozostają stałe.
+}
+
+::PULM_04_04_FORM_MAKSIMUM_SUMY_08::Czy maksimum wspólnej sumy musi zawierać indywidualne maksimum? {
+=Nie#Poprawnie, istnieje kontrprzykład z trzema koszykami.
+~Tak, dla każdego koszyka#Wszystkie indywidualne maksima nie muszą się zbiegać.
+~Tak, przynajmniej jedno#Wspólny szczyt może wystąpić gdzie indziej.
+}
+
+::PULM_04_04_FORM_MAKSIMUM_SUMY_09::Brak informacji o dopasowaniu etykiety z3 do k3. Co zrobić? {
+=Zachować brak dopasowania#Tak, relacja pozostaje nieznana.
+~Przyjąć z3 za k3#Nie ma dowodu wspólnej chwili.
+~Wstawić zero#Brak dopasowania nie jest liczbowym zerem.
+}
+
+::PULM_04_04_FORM_MAKSIMUM_SUMY_10::K2 ma A równe 6 i B od 0 do 8. Jakie sumy są możliwe? {
+=6 do 14#Tak, sześć plus B.
+~0 do 8#To zakres samej składowej.
+~5 do 5#Pozostałe znane sumy nie określają k2.
+}
+
+::PULM_04_04_FORM_MAKSIMUM_SUMY_11::Co oznacza N minus M? {
+=Różnicę dwóch sposobów agregacji#Tak, operacje są inne.
+~Utracone żetony#Nie odejmowano żetonów z koszyków.
+~Rzeczywistą stratę zdrowotną#Nie używamy danych klinicznych.
+}
+
+::PULM_04_04_FORM_MAKSIMUM_SUMY_12::Czy liczby z ćwiczenia można zastosować jako progi badania? {
+=Nie, to wyłącznie fikcyjne żetony#Tak, model uczy matematyki.
+~Tak, M stanowi próg#M nie jest wynikiem oddechowym.
+~Tak, N stanowi próg#N nie jest kliniczną wartością.
+}
