@@ -112,6 +112,41 @@ Otwórz [łacińską księgę pierwszą KPK](https://www.vatican.va/archive/cod-
 
 Przyznaj po jednym punkcie za rozpoznanie natury błędu i za uzasadnienie granicy wniosku. Zapis „nie ustalono” może być pełnowartościową odpowiedzią, jeśli wyjaśnia brakujące informacje. W pracy katechetycznej nie żądamy ujawnienia prywatnej sprawy ani deklaracji posłuszeństwa jako warunku zaliczenia. Zachowany H5P utrwala ogólne cztery pola źródła, a powyższe zadania rozszerzają ćwiczenie o rodzaj dokumentu i kontekst.
 
+
+## 6.2. Pracownia D — data promulgacji, wejście w życie i zakres ustawy
+
+Dwie daty mogą odnosić się do tego samego aktu i mieć inne znaczenie. Kan. 7–8 KPK [5, 8] pomagają odróżnić ustanowienie prawa przez promulgację od chwili, w której zaczyna ono wiązać. W kan. 8 § 1 kodeks podaje zwykły sposób promulgowania ustaw powszechnych i typowy trzymiesięczny okres przed wejściem w życie, wraz z wyjątkami. Paragraf 2 dotyczy ustaw partykularnych i wskazuje typowy okres miesiąca liczony od promulgacji, z możliwością ustalenia innego terminu. Nie wystarczy zatem znać datę podpisania dokumentu. Uczestnik ma znaleźć informację o promulgacji, osobny zapis dotyczący rozpoczęcia obowiązywania i zakres regulacji.
+
+### Stacja D1. Kalendarium dwóch modelowych norm
+
+Prowadzący przygotowuje trzy fikcyjne karty dokumentów, bez nazw istniejących diecezji i bez imitowania urzędowych pieczęci. W karcie A zapisano datę podpisu 2 marca, publikację 15 marca i wejście w życie 1 maja. W karcie B znamy tylko datę podpisu 2 marca. Karta C zawiera informację, że przepis obowiązuje na określonym terytorium, ale nie podaje, kto go promulgował.
+
+Zaznacz w karcie A trzy odrębne zdarzenia na osi chronologicznej. Wskaż, czy można na podstawie jej treści wyprowadzić datę obowiązywania A, a następnie umieść znak zapytania przy datach B i C, których nie ustalono. Nie obliczaj domyślnego terminu dla rzeczywistego dokumentu bez sprawdzenia jego szczególnych postanowień. Sprawdź również, czy sam kanon został dobrany do właściwego kodeksu.
+
+| Pole | Karta A | Karta B | Karta C |
+|---|---|---|---|
+| Podpisanie | 2 marca | 2 marca | Brak danych |
+| Promulgacja | Opisana publikacja 15 marca, sposób do sprawdzenia | Brak danych | Brak danych |
+| Początek obowiązywania | Wskazany 1 maja, w modelu | Nieustalony | Nieustalony |
+| Zakres | Nie podano | Nie podano | Terytorium, wymaga identyfikacji |
+
+Wspólnie oceń, która kolumna pozwala sformułować ograniczone zdanie o treści karty, a która wymaga dalszej analizy. Nie jest to dowód autentyczności dokumentu.
+
+### Stacja D2. Zakres podmiotowy a terytorium
+
+Kan. 11–13 KPK [5] zawierają warunki związania prawem kościelnym, rozróżnienia ustaw powszechnych i partykularnych oraz reguły dotyczące osób podróżujących. Uczestnik porządkuje tylko kategorie informacji potrzebnych do analizy: zakres normy, jej charakter, adresat i okoliczności. Nie wyprowadza z samej obecności danej osoby na terytorium wiążącego orzeczenia. W szczególności nie utożsamia każdej normy partykularnej z obowiązkiem wszystkich odwiedzających. W razie rzeczywistego sporu należy zasięgnąć kompetentnej porady.
+
+| Karta | Problem | Odpowiedź dydaktyczna |
+|---|---|---|
+| PD1 | Podręcznik podaje tylko datę podpisania. | Poszukać promulgacji i klauzuli wejścia w życie. |
+| PD2 | Dwie wersje mają tę samą datę, różne brzmienie. | Ustalić pochodzenie, publikację oraz ewentualny akt zmieniający. |
+| PD3 | Prywatna notatka przedstawia lokalną zasadę jako powszechną. | Sprawdzić adresata i zakres. |
+| PD4 | Ktoś przywołuje regułę o trzech miesiącach bez wyjątków. | Przeczytać cały kan. 8, rozróżnić § 1 i § 2. |
+| PD5 | Materiał pomija charakter normy regulującej podróż. | Odszukać kan. 12–13, nie wyrokować o realnej osobie. |
+| PD6 | Uczestnik boi się zapytać o sprzeczność publikacji i podpisu. | Zapewnić możliwość neutralnego pytania oraz fikcyjnego przykładu bez ujawniania prywatnej sprawy. |
+
+Punktacja: po jednym punkcie za identyfikację brakującego pola i za granicę wniosku. Przy błędnym przypisaniu osobie obowiązku na podstawie niezweryfikowanej karty wróć do odpowiedniego kanonu, bez oceny sumienia uczestnika. Zachowany pakiet H5P wspomaga nawigację między czterema polami, a kalendarium jest jego rozszerzeniem tekstowym, nie nowym testem kanonicznym.
+
 ## 7. Bibliografia
 
 1. Leon XIV. [Przemówienie do uczestników Kongresu Międzynarodowego, Papieski Uniwersytet Gregoriański, 23.10.2026](https://www.vatican.va/content/leo-xiv/pl/speeches/2026/october/documents/20261023-congresso-pug.html), PL.
