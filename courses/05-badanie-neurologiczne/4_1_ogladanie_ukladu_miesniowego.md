@@ -818,6 +818,26 @@ Najważniejsze jest rzetelne oddzielenie obserwacji od hipotezy. Dokumentacja po
 - Wartości pomiarów należy interpretować w odniesieniu do populacji, metody i celu badania.
 - Materiał ma charakter edukacyjny. Zakres czynności i decyzji zależy od kwalifikacji zawodowych, uprawnień i procedur placówki.
 
+## 29. Warsztat porównywalności zapisu i granic obserwacji
+
+Wszystkie poniższe zapisy są fikcyjne. Uczestnicy porównują wyłącznie dokumenty, nie oglądają ani nie badają osób. [NICE NG127](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) odróżnia między innymi nowe nagłe osłabienie od izolowanych drobnych skurczów mięśniowych bez towarzyszących objawów. Sam widoczny kontur nie wyznacza rozpoznania ani pilności wszystkich przypadków; dynamika i objawy towarzyszące mają znaczenie. W prawdziwej sytuacji nagłego osłabienia należy niezwłocznie uzyskać odpowiednią pomoc, zamiast uzupełniać arkusz. [GMC Good medical practice, domena 3](https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-3-colleagues-culture-and-safety) podaje zasady jasnego, dokładnego i aktualnego zapisu, uwzględniającego źródło dokumentacji i odpowiedzialność.
+
+| Karta | Modelowy zapis | Wniosek modelowy |
+|---|---|---|
+| M01 | „Mniejszy obrys ramienia”, bez strony. | Oznaczyć brak strony; nie przenosić automatycznie lewostronnego wyniku z innego dokumentu. |
+| M02 | Dwa obwody różnią się, brak opisu metody i miejsca. | Porównywalność niepotwierdzona; różnica liczb nie dowodzi zaniku. |
+| M03 | Zapis „niesymetryczny” z datą sporządzenia, bez daty obserwacji. | Rozdzielić oba momenty; przy braku obserwacji zaznaczyć lukę. |
+| M04 | Relacja o osłabieniu i mniejszym obrysie została przepisana jako wynik badania. | Przywrócić informację o źródle relacji; brak potwierdzenia nie oznacza zaprzeczenia. |
+| M05 | W ostatnim zapisie nie wymieniono fascykulacji. | Nie można stwierdzić, czy były oceniane; puste pole nie jest wynikiem ujemnym. |
+| M06 | Nowe nagłe osłabienie zgłoszono obok starej notatki o asymetrii. | W realnej sytuacji właściwa pilna pomoc ma pierwszeństwo; starszy opis nie wyjaśnia nowego objawu. |
+
+### Audyt arytmetyczny
+
+W zbiorze 18 fikcyjnych notatek 12 zawiera stronę, 10 opis warunków, a 8 oba pola. Odpowiednio 66,67%, 55,56% i 44,44%. Co najmniej jedno pole: 12 + 10 − 8 = 14/18 (77,78%); cztery nie mają żadnego. To miary kompletności dokumentów, nie częstości objawów ani jakości klinicznej oceny.
+
+**[H5P — cztery pola opisu asymetrii](h5p/04_01_cztery_pola_opisu_asymetrii.h5p)**: autorska infografika z hotspotami, czteroklatkowa animacja GIF bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela M01–M06. Pakiet wymaga bibliotek z manifestu; renderowanie i import do Moodle, a także niezależna recenzja neurologiczna pozostają otwarte. Nie jest narzędziem oceny pacjenta.
+
+
 ---
 
 **Powiązanie z kolejnym rozdziałem:** rozdział 4.1 opisuje oglądanie i dokumentowanie widocznych cech układu mięśniowego. Następny rozdział 4.2 powinien rozwijać obiektywną ocenę siły mięśniowej, w tym skalę Lovetta/MRC, badanie proksymalne i dystalne, próby przeciw grawitacji, opór, męczliwość oraz ograniczenia wynikające z bólu i zaburzeń współpracy.
