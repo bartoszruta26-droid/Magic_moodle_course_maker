@@ -1,0 +1,71 @@
+::NATU_FORM_55_01_POWIERZCHNIA_01::Co opisuje S? {
+=Pole jednej rozwiniętej strony#S dotyczy arkusza.
+~Pole widoku#Widok ma osobną symbolikę.
+~Prostokąt obejmujący#Obrys oznaczono B.
+}
+
+::NATU_FORM_55_01_POWIERZCHNIA_02::Co jest jednostką pola w modelu? {
+=j kwadrat#Pole jest wielkością kwadratową.
+~j#j opisuje długość.
+~Liczba paneli#Liczba paneli nie jest polem.
+}
+
+::NATU_FORM_55_01_POWIERZCHNIA_03::Ile wynosi pole sześciu paneli pracowni 1? {
+=36#Suma szerokości osiemnaście razy dwa.
+~18#To suma szerokości.
+~12#To tylko pole dwóch paneli w niektórych zestawach.
+}
+
+::NATU_FORM_55_01_POWIERZCHNIA_04::Czy równe pola całkowite wyznaczają podział? {
+=Nie#Różne listy części dają tę samą sumę.
+~Tak zawsze#Sprawdź przykłady.
+~Tak przy dowolnej wysokości#Wysokość nie rozstrzyga wszystkich szerokości.
+}
+
+::NATU_FORM_55_01_POWIERZCHNIA_05::Ile wynosi R przed przesunięciem w pracowni 2? {
+=20#Dziesięć zajętych kolumn razy dwa.
+~26#To suma oddzielnych rzutów.
+~24#To pole obejmującego prostokąta.
+}
+
+::NATU_FORM_55_01_POWIERZCHNIA_06::Ile wynosi pole podwójnego pokrycia przed przesunięciem? {
+=6#Trzy kolumny razy dwa.
+~3#Trzy to liczba kolumn.
+~12#Dwanaście sumuje dwie warstwy.
+}
+
+::NATU_FORM_55_01_POWIERZCHNIA_07::Jak zmienia się R po przesunięciu D? {
+=Rośnie z 20 do 22#Ubywa jedno nakładanie i jedna pusta kolumna.
+~Maleje z 20 do 18#Porównaj liczby dodatnie.
+~Pozostaje 20#Zmienia się położenie rzutów.
+}
+
+::NATU_FORM_55_01_POWIERZCHNIA_08::Ile wynosi W całego arkusza w pracowni 3? {
+=12#Dwa plus cztery plus zero plus sześć.
+~6#Sześć to wyróżnione pole rzutu.
+~32#Trzydzieści dwa to całe S.
+}
+
+::NATU_FORM_55_01_POWIERZCHNIA_09::Co zmienia zakrycie panelu bez W? {
+=Mianownik widocznego udziału#Znosi część widoku bez znaku.
+~Pole W arkusza#Arkusz nie zmienia się.
+~Liczbę wszystkich paneli#Przesłona nie usuwa panelu.
+}
+
+::NATU_FORM_55_01_POWIERZCHNIA_10::Jaki jest mnożnik pola przy skali liniowej dwa? {
+=4#Podwaja się każdy z dwóch wymiarów.
+~2#Dwa dotyczy długości.
+~8#Osiem dotyczyłoby trzech wymiarów.
+}
+
+::NATU_FORM_55_01_POWIERZCHNIA_11::Która para R i U jest zgodna z katalogiem C? {
+=18 i 18#U może być równe R.
+~31 i 10#R nie przekracza B.
+~20 i 22#U nie przekracza R.
+}
+
+::NATU_FORM_55_01_POWIERZCHNIA_12::Co pozwala wywnioskować model papierowy o zdrowiu osoby? {
+=Nic indywidualnego#To tylko model geometryczny.
+~Wydolność narządu#Brak danych klinicznych.
+~Wskazanie terapii#Model nie jest podstawą leczenia.
+}
