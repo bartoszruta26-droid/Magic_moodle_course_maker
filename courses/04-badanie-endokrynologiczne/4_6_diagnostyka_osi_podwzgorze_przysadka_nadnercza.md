@@ -1307,4 +1307,31 @@ Przed wykonaniem testu należy sprawdzić:
 
 ---
 
+## 33. Warsztat: kortyzol a cel badania i rytm dobowy
+
+[NICE NG243 – rationale and impact][28] opisuje ograniczenia interpretacji porannego kortyzolu w podejrzeniu niewydolności nadnerczy u osób pracujących zmianowo. Nie znaleziono wystarczających dowodów pozwalających po prostu zastąpić standardowe okno poranne dowolnym czasem po przebudzeniu. Aktualny rytm snu, praca nocna i moment pobrania powinny być znane odpowiedniemu zespołowi. Odrębnie wspólna wytyczna ESE i Endocrine Society z 2024 r. [29] omawia użycie porannego kortyzolu do oceny odzyskiwania funkcji osi HPA po leczeniu glikokortykosteroidami, podkreślając ciągły charakter wyniku. Nie wolno przenosić automatycznie progów takiej oceny na odmienne pytania diagnostyczne. W ćwiczeniu nie wykonuje się pobrań, testów dynamicznych, nie ustala terminów ani nie zmienia leków.
+
+### 33.1. Stacja sześciu kart dokumentacyjnych
+
+W fikcyjnym modelu X raport dotyczy podejrzenia niewydolności nadnerczy, w Y oceny odzyskiwania funkcji osi, a w Z cel badania nie jest zapisany. Dwa rekordy mają podobną liczbę, lecz inną metrykę czasową. Uczestnik przypisuje stan wiedzy i wskazuje, czego trzeba się dowiedzieć od właściwego zespołu. Nie wyprowadza rozpoznania z liczby.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| HPA1 | Wartość uzyskana po nocnej zmianie została potraktowana jako bezwarunkowo porównywalna. | Zachować kontekst snu i pracy; nie przesądzać interpretacji. |
+| HPA2 | Godzina rejestracji wyniku zastąpiła godzinę pobrania. | Rozdzielić obie daty i czasy. |
+| HPA3 | Regułę oceny odzyskiwania funkcji zastosowano do całkowicie innego pytania. | Ograniczyć zakres rekomendacji. |
+| HPA4 | W opisie pominięto stosowanie glikokortykosteroidów inną drogą niż doustna. | Zachować wskazaną historię leczenia; nie zmieniać jej. |
+| HPA5 | Wynik bez informacji o metodzie uznano za porównywalny ze starszym raportem. | Zgłosić ograniczenie interpretacji. |
+| HPA6 | Model opisuje ciężkie nagłe pogorszenie w odpowiednim kontekście. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999; nie czekać na test. |
+
+[H5P: cztery pola wyniku kortyzolu](h5p/04_06_cztery_pola_kortyzolu.h5p) — hotspoty, porównanie grafik, krótka animacja i trzy pytania decyzyjne. Alternatywa: tabela HPA1–6. Po dwa punkty za kartę i cztery za uzasadnienie granicy porównania. Recenzja kliniczna i import Moodle otwarte.
+
+[28]: https://www.nice.org.uk/guidance/ng243/chapter/Rationale-and-impact
+[29]: https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency
+
+28. NICE. NG243, Rationale and impact, 2024. [EN][28].
+29. ESE, Endocrine Society. Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-Induced Adrenal Insufficiency, 2024. [EN][29].
+
+Odczyt 27.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
 **Koniec rozdziału 4.6. Diagnostyka osi podwzgórze–przysadka–nadnercza.**

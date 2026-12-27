@@ -558,6 +558,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Ćwiczenie § 14.4.1: ta sama próbka, inna metoda](4_5_diagnostyka_chorob_tarczycy.md) · [karta CSV](assets/4_5_karta_probki_i_metody_tsh.csv)
 
 ### 4.6. Diagnostyka osi podwzgórze–przysadka–nadnercza
+- [Warsztat celu i czasu wyniku kortyzolu](4_6_diagnostyka_osi_podwzgorze_przysadka_nadnercza.md) · [H5P](h5p/04_06_cztery_pola_kortyzolu.h5p)
 - Kortyzol poranny
 - ACTH w osoczu
 - Późnowieczorny kortyzol w ślinie
