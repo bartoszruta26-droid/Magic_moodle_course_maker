@@ -1488,3 +1488,22 @@ Uczestnik:
 14. Bezpieczeństwo pacjenta i granice kompetencji są nadrzędne wobec rutynowego schematu pobrania.
 
 **Przejście do kolejnego rozdziału:** 4.2. Badania hormonalne z krwi — szczegółowe omówienie oznaczeń hormonów przysadkowych, tarczycowych, nadnerczowych, płciowych i trzustkowych oraz zasad ich interpretacji w kontekście klinicznym.
+
+## 31. Warsztat dodatkowy – wynik poprawiony i status przekazania
+
+[WHO Laboratory Quality Stepwise Implementation](https://extranet.who.int/lqsi/content/write-sop-recording-reporting-and-archiving-results) opisuje znaczenie sprawdzania poprawności raportów oraz powiadamiania właściwego odbiorcy o ujawnionej po wydaniu wyniku niezgodności. Uczestnicy analizują wyłącznie fikcyjną dokumentację, nie autoryzują raportów ani nie pobierają materiału. Korekta raportu nie jest równoznaczna ze zmianą biologiczną. W opisach podejrzeń interferencji, w tym biotyny, sprawdzamy metodę i aktualne informacje producenta; [FDA, Testing for Biotin Interference in IVDs](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/testing-biotin-interference-in-vitro-diagnostic-devices) odnosi się do oceny interferencji w określonych wyrobach. Nie ustalamy samodzielnie przerw w przyjmowaniu leków lub suplementów.
+
+### Stacja A. Sześć kart wersji i statusu
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| LR1 | Raport skorygowano w związku z omyłką przepisania liczby. | Zachować wersję i przyczynę; nie podawać różnicy jako zmiany stężenia. |
+| LR2 | Wydano raport z adnotacją o możliwej interferencji. | Nie usuwać ograniczenia; przekazać właściwemu specjaliście. |
+| LR3 | Zapisano kontakt z odbiorcą, bez potwierdzonego zrozumienia. | Odróżnić przekaz od potwierdzenia sensu. |
+| LR4 | Ustalono możliwy błąd, lecz poprawiony wynik nie jest dostępny. | Oznaczyć status i brak; nie wstawiać własnej liczby. |
+| LR5 | Raporty z różnych metod mają zgodne jednostki. | Nie uznawać samych jednostek za dowód porównywalności. |
+| LR6 | Karta opisuje nagłe ciężkie pogorszenie przed wyjaśnieniem wyniku. | W realnym zagrożeniu natychmiast wezwać 112/999, nie czekać na korektę. |
+
+### Stacja B. Rachunek statusów
+
+W zbiorze 24 modelowych korekt 18 ma datę wersji, 16 potwierdzenie przekazu, 13 oba pola. Oba: 13/24 = 54,2%; co najmniej jedno: 21/24 = 87,5%. Trzy karty bez obu. Jest to kompletność dokumentów, nie częstość błędów wyników i nie ocena kliniczna. [H5P: mapa statusu raportu](h5p/04_01_mapa_statusu_raportu.h5p): klikana infografika, krótki czteroklatkowy GIF bez zapętlenia, trzy zadania i alternatywa tekstowa LR1–6. Odczyt źródeł 27.12.2026, odsyłacze bez reprodukcji. Recenzja kliniczna i laboratoryjna oraz test Moodle otwarte.
