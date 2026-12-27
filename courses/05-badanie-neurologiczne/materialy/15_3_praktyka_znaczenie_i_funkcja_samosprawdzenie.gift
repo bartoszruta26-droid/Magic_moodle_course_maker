@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NEURO_15_03_FORM_ZNACZENIE_01::Sol mir oznacza ilustrację latarni. Propozycja fizyczna latarnia. {
+=Zmiana obiektu#Ilustracja nie jest przedmiotem przedstawionym.
+~Zachowanie obiektu#Pominięto sol.
+~Zmiana wyłącznie funkcji#Zmieniło się odniesienie.
+}
+
+::NEURO_15_03_FORM_ZNACZENIE_02::Rav w katalogu A oznacza fizyczną ramkę. {
+=Interpretacja zależy od A#Kontekst jawnie podany.
+~Zawsze narysowane obramowanie#Dotyczy B.
+~Brak znaczenia#Znaczenie jest podane.
+}
+
+::NEURO_15_03_FORM_ZNACZENIE_03::Rav w katalogu B oznacza narysowane obramowanie. {
+=Fizyczna ramka jest inną treścią#Legenda B rozróżnia przedmioty.
+~Fizyczna ramka jest identyczna#Różny szczegół.
+~Rav nie odnosi się do ilustracji#Dotyczy ilustracji.
+}
+
+::NEURO_15_03_FORM_ZNACZENIE_04::Brak oznaczenia katalogu dla rav. {
+=Zachowaj dwie możliwości#Kontekst nieustalony.
+~Wybierz A bez danych#Brak podstaw.
+~Wybierz B bez danych#Brak podstaw.
+}
+
+::NEURO_15_03_FORM_ZNACZENIE_05::Ven sol tav oznacza zaproszenie do obejrzenia ilustracji mostu. {
+=Sam opis ilustracji zmienia funkcję#Opis nie jest zaproszeniem.
+~Sam opis zachowuje wszystko#Funkcja odmienna.
+~Zaproszenie dotyczy latarni#Tav oznacza most.
+}
+
+::NEURO_15_03_FORM_ZNACZENIE_06::Dwie propozycje wracają do tego samego znaku rav. {
+=Nie dowodzi to zachowania szczegółu#Dwa zakresy wspólnego znaku.
+~Znaczenia muszą być identyczne#Kontekst może rozróżniać.
+~Tłumaczenie powrotne zawsze bezużyteczne#Wniosek ograniczony do modelu.
+}
+
+::NEURO_15_03_FORM_ZNACZENIE_07::Nowa wersja zapraszająca ma inny cel od podpisu. {
+=Oznacz ją jako nową redakcję#Zmiana funkcji jawna.
+~Oznacz pełną równoważność#Funkcja różna.
+~Usuń wersję dokumentacyjną#Zachowaj historię.
+}
+
+::NEURO_15_03_FORM_ZNACZENIE_08::Wersja dodaje salę drugą bez informacji źródłowej. {
+=Dodany niepotwierdzony szczegół#Brak podstaw.
+~Wierne źródłu#Treść rozszerzono.
+~Dowód istnienia sali#Nie ustalono.
+}
+
+::NEURO_15_03_FORM_ZNACZENIE_09::Dwie propozycje różnią się interpretacją ramki. {
+=Porównaj z legendą i zapisz różnicę#Podstawa jawna.
+~Oceń charakter autora#Nie oceniaj osób.
+~Wybierz najkrótszą bez kontekstu#Długość nie rozstrzyga znaczenia.
+}
+
+::NEURO_15_03_FORM_ZNACZENIE_10::Katalog zmieniono z A na B przy identycznym napisie. {
+=Może zmienić znaczenie rav#Legenda różna.
+~Znaczenie automatycznie identyczne#Kontekst jest częścią znaczenia.
+~Napis na pewno błędny#Napis może być prawidłowy.
+}
+
+::NEURO_15_03_FORM_ZNACZENIE_11::Wersja fizyczna ramka pasowała w A, potem skopiowana do B. {
+=Zachowaj historię i oznacz niezgodność bieżącej wersji#Kontekst był różny.
+~Poprzednia wersja A zawsze błędna#A była poprawna.
+~Obie wersje identyczne#Zakres inny.
+}
+
+::NEURO_15_03_FORM_ZNACZENIE_12::Przy braku kontekstu mamy dwie propozycje. {
+=Jawnie zapisz niewiadomą#Brak podstaw wyboru.
+~Rozstrzygnij z płynności słów#Styl nie ustala odniesienia.
+~Przypisz winę autorom#Nie znamy przyczyn.
+}
