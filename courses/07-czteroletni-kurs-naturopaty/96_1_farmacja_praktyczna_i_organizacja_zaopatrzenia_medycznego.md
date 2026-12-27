@@ -122,6 +122,35 @@ W modelowym rejestrze 18 kart 14 ma wskazane źródło i 11 wersję, 9 obydwa po
 [8]: https://www.gov.pl/web/zdrowie/druki-informacyjne
 [9]: https://www.gov.pl/web/urpl/druki-informacyjne
 
+## Pracownia VI. Podejrzenie wady jakościowej a informacja o działaniu niepożądanym
+
+Zgłoszenie problemu może dotyczyć właściwości produktu, doświadczenia osoby stosującej lek albo obu tych zagadnień. [GIF – Zgłaszanie wad jakościowych produktów leczniczych][10] wskazuje ścieżkę zgłoszenia podejrzenia niespełnienia wymagań jakościowych do właściwego inspektora farmaceutycznego za pośrednictwem kierownika apteki lub punktu aptecznego, w którym pacjent nabył produkt. [Ministerstwo Zdrowia – Zasady zgłaszania działań niepożądanych][11] omawia natomiast prawo zgłoszenia podejrzewanej reakcji nawet wtedy, gdy jej związek z lekiem nie jest pewny. Ustalenie właściwego trybu w konkretnej sytuacji wymaga aktualnych informacji i kompetencji. Nie wykonujemy żadnych rzeczywistych zgłoszeń.
+
+[URPL – Leki podlegające dodatkowemu monitorowaniu][12] wyjaśnia znaczenie symbolu odwróconego czarnego trójkąta w odpowiednich drukach informacyjnych. Wskazuje on dodatkowe monitorowanie bezpieczeństwa, nie stanowi jednak samodzielnego rozpoznania wady ani dowodu, że lek jest niebezpieczny. Nie należy na podstawie symbolu samodzielnie rozpoczynać, odstawiać lub zmieniać leczenia. Decyzje kliniczne pozostają w zakresie kompetencji właściwych profesjonalistów.
+
+### Stacja VI.1. Segregacja fikcyjnych informacji bez prowadzenia obrotu
+
+Na modelowych kartach znajdują się opis niezgodności oznakowania, opis zgłoszonej dolegliwości, niepotwierdzona opinia o przyczynie i informacja o dodatkowym monitorowaniu. Uczestnik przypisuje rodzaj informacji, źródło, status i właściwą rolę do wyjaśnienia. Nie przeprowadza analizy chemicznej, nie otwiera rzeczywistych opakowań, nie zbiera danych osób. Przy pozornie powiązanych informacjach zachowuje je oddzielnie: podejrzenie wady nie przesądza o przyczynie objawu, a podejrzenie objawu nie przesądza o wadzie jakościowej.
+
+### Stacja VI.2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| FA13 | W dwóch makietach niezgodna metryka produktu. | Rozpoznać podejrzenie jakościowe; nie potwierdzać wady bez właściwej oceny. |
+| FA14 | Fikcyjna osoba zgłasza dolegliwość, nie zna jej przyczyny. | Rozpoznać potencjalne działanie niepożądane, bez rozstrzygania związku. |
+| FA15 | Raport opisuje jednocześnie możliwą wadę i objaw. | Zachować obie informacje, nie ograniczać oceny do jednej kategorii. |
+| FA16 | Czarny trójkąt opisano jako znak wycofania. | Skorygować: dodatkowe monitorowanie różni się od decyzji GIF. |
+| FA17 | Objaw występuje w materiałach informacyjnych, dlatego uznano go za niezgłaszalny. | Nie wykluczać zgłoszenia tylko z tego powodu; sprawdzić właściwą ścieżkę. |
+| FA18 | Scenariusz obejmuje ciężkie nagłe pogorszenie po leku. | Natychmiastowa pomoc 112/999 w sytuacji faktycznej, nie oczekiwanie na zgłoszenie urzędowe. |
+
+### Stacja VI.3. Rozwiązanie modelowej macierzy
+
+Na 20 fikcyjnych dokumentów 8 dotyczy podejrzenia jakościowego, 11 podejrzewanej reakcji, w tym 4 obu kategorii. Wyłącznie jakość: 4; wyłącznie objaw: 7; obie: 4; żadna z dwóch kategorii: 5. Co najmniej jedna: 15/20 = 75%. Nie jest to częstość występowania wad i działań niepożądanych ani ocena bezpieczeństwa żadnego produktu. Uczestnik sporządza zwięzłe podsumowanie bez identyfikowania rzeczywistych osób i bez sugerowania postępowania terapeutycznego. Po dwa punkty za FA13–18, cztery za obliczenia oraz dwa za właściwe rozróżnienie zgłoszeń. Istniejący H5P pozostaje powiązany z warsztatem, a karty stanowią jego rozszerzenie tekstowe.
+
+[10]: https://www.gov.pl/web/gif/zglaszanie-wad-jakosciowych-produktow-leczniczych
+[11]: https://www.gov.pl/web/zdrowie/zasady-zglaszania-dzialan-niepozadanych
+[12]: https://www.gov.pl/web/urpl/leki-podlegajace-dodatkowemu-monitorowaniu2
+
 ## 8. Źródła
 
 1. Pacjent.gov.pl. [Jak przechowywać leki](https://pacjent.gov.pl/jak-przechowywac-leki).
@@ -135,5 +164,9 @@ W modelowym rejestrze 18 kart 14 ma wskazane źródło i 11 wersję, 9 obydwa po
 
 8. Ministerstwo Zdrowia. [Druki informacyjne](https://www.gov.pl/web/zdrowie/druki-informacyjne), PL.
 9. URPL. [Druki informacyjne produktów leczniczych](https://www.gov.pl/web/urpl/druki-informacyjne), PL. Odsyłacze sprawdzono 27.12.2026.
+
+10. GIF. [Zgłaszanie wad jakościowych produktów leczniczych](https://www.gov.pl/web/gif/zglaszanie-wad-jakosciowych-produktow-leczniczych), PL.
+11. Ministerstwo Zdrowia. [Zasady zgłaszania działań niepożądanych](https://www.gov.pl/web/zdrowie/zasady-zglaszania-dzialan-niepozadanych), PL.
+12. URPL. [Leki podlegające dodatkowemu monitorowaniu](https://www.gov.pl/web/urpl/leki-podlegajace-dodatkowemu-monitorowaniu2), PL. Odsyłacze 10–12 zweryfikowano 27.12.2026.
 
 Recenzja farmaceutyczna, weryfikacja aktualnych reguł organizacyjnych i próbny import Moodle pozostają otwarte.
