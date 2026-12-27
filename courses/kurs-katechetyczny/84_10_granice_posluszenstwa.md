@@ -54,11 +54,48 @@ W grupie porównaj odpowiedzi i wskaż, w której karcie nie ma wystarczających
 
 Ocena: po 0–2 pkt za rozpoznanie celu, odróżnienie szacunku i podporządkowania, właściwe źródło, ochronę dziecka oraz jasny komunikat. Proponowany próg 8/10. Przerzucanie na dziecko odpowiedzialności za bezpieczeństwo, wymuszanie milczenia i konfrontacji wymagają ponownego omówienia niezależnie od punktacji. Ocenie podlega analiza ćwiczenia, nie prywatne poglądy czy życie rodzinne.
 
+## 5.1. Pracownia C — obowiązki domowe, dojrzewanie i proporcjonalność
+
+W [KKK 2228–2230](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html) [5] wychowanie odniesiono do troski o potrzeby dziecka oraz coraz bardziej odpowiedzialnego korzystania z rozumu i wolności. [Konwencja o prawach dziecka, art. 31–32](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=9) [6] obejmuje prawo do odpoczynku i zabawy oraz ochronę przed wykorzystywaniem ekonomicznym i szkodliwą pracą. Są to różne rodzaje źródeł. W zajęciach nie ustalamy kwalifikacji prawnej rzeczywistego wymagania domowego. Uczymy się rozpoznawać, czy fikcyjna zasada ma jasny cel, jest dostosowana do możliwości osoby i pozostawia dorosłym właściwą odpowiedzialność.
+
+### Stacja C1. Od wspólnego obowiązku do wyjaśnienia jego granic
+
+Przygotuj trzy kartoniki z opisami fikcyjnej organizacji domu. Pierwszy dotyczy wspólnego uporządkowania materiałów po grze, drugi odpowiedzialności za wybór własnej książki, trzeci sytuacji, w której dorosły potrzebuje pomocy w organizacji obowiązków. Porównaj, jaki jest cel każdej czynności, kto ponosi ostateczną odpowiedzialność i jakie warunki powinny być uwzględnione ze względu na rozwój, bezpieczeństwo i prawo do odpoczynku. Nie proś uczestników o opis ich realnego rozkładu obowiązków, nie proponuj testowania obciążenia dziecka ani nie udzielaj porad prawnych dotyczących opieki.
+
+| Modelowe zadanie | Właściwe pytanie do projektu | Granica wniosku |
+|---|---|---|
+| Uporządkowanie własnych materiałów | Czy cel i sposób są zrozumiałe i odpowiednie dla wieku? | Nie oceniamy wartości osoby przez wynik zadania. |
+| Wybór książki | Czy uwzględniono zainteresowania i możliwość rozmowy? | Różnica preferencji nie oznacza braku szacunku. |
+| Pomoc w obowiązkach | Czy odpowiedzialność organizacyjna pozostaje po stronie dorosłych? | Nie obciążamy dziecka obowiązkiem zapewnienia bezpieczeństwa innym. |
+| Zmiana dotychczasowej zasady | Czy wyjaśniono powód i możliwość zadania pytania? | Nie wymagamy bezwarunkowej akceptacji. |
+
+[UNICEF: How to communicate effectively with your young child](https://www.unicef.org/parenting/child-care/9-tips-for-better-communication) [7] zaleca jasną komunikację odpowiednią do wieku oraz uważne wysłuchanie. W fikcyjnym projekcie zastąp ogólne żądanie „masz być posłuszny” opisem konkretnego zadania, jego celu i sposobu zgłoszenia trudności. Jednocześnie nie zamieniaj możliwości rozmowy w obowiązek usprawiedliwiania się przed osobą wywierającą presję. W rzeczywistej sytuacji krzywdy ochrona i pomoc mają pierwszeństwo; nie wymaga się od dziecka samodzielnej konfrontacji.
+
+### Stacja C2. Równowaga między wymaganiem a ochroną
+
+[UNICEF Asia Pacific: Positive parenting](https://www.unicef.org/asia-pacific/place-for-parents/positive-parenting) [8] opisuje formułowanie realistycznych wymagań, szacunek i budowanie relacji bez przemocy. W ramach kursu porównaj sześć fikcyjnych komunikatów. Nie odgrywaj nacisku ani zachowań krzywdzących.
+
+| Karta | Modelowy błąd | Kierunek oceny |
+|---|---|---|
+| GC1 | Każde pytanie o sens obowiązku uznano za nieposłuszeństwo. | Dopuścić rzeczowe wyjaśnienie i wysłuchanie. |
+| GC2 | W projekcie pominięto potrzebę wypoczynku i możliwości dziecka. | Uwzględnić rozwój, odpoczynek oraz odpowiedzialność dorosłych. |
+| GC3 | Dziecku przypisano obowiązek samodzielnego rozwiązania problemu bezpieczeństwa. | Wskazać odpowiedzialną osobę dorosłą i właściwą pomoc. |
+| GC4 | Brak umiejętności utożsamiono z niechęcią. | Odróżnić trudność w wykonaniu od intencji, zapewnić wsparcie. |
+| GC5 | Dziecko ma ujawnić prywatne doświadczenia, aby zaliczyć zadanie. | Zapewnić równoważne fikcyjne ćwiczenie. |
+| GC6 | Większą liczbę obowiązków uznano za dowód lepszego wychowania. | Oceniać cel i proporcjonalność, nie prostą liczbę czynności. |
+
+Uzasadnij każde rozróżnienie bez wydawania orzeczeń o rzeczywistych rodzinach. W razie niewystarczających danych wskaż potrzebę pomocy właściwej osoby zamiast tworzyć własne rozstrzygnięcie. Zachowany H5P utrwala ogólne pola odpowiedzialności; nowe karty dotyczą granic obowiązku i jasności komunikatu.
+
 ## 6. Bibliografia
 
 1. KKK. [The Duties of Family Members](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), 2214–2223, EN.
 2. Organizacja Narodów Zjednoczonych. [Convention on the Rights of the Child](https://www.ohchr.org/sites/default/files/crc.pdf), art. 12 i 19, EN.
 3. KKK. [Cuarto mandamiento](https://www.vatican.va/archive/catechism_sp/p3s2c2a4_sp.html), 2217–2223, ES, ten sam Katechizm w przekładzie.
 4. KKK. [In Brief](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/in_brief.html), 2251–2252, EN.
+
+5. KKK. [The Duties of Family Members](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), 2228–2230, EN.
+6. ONZ. [Convention on the Rights of the Child, art. 31–32](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=9), EN.
+7. UNICEF. [How to communicate effectively with your young child](https://www.unicef.org/parenting/child-care/9-tips-for-better-communication), EN.
+8. UNICEF Asia Pacific. [Positive parenting](https://www.unicef.org/asia-pacific/place-for-parents/positive-parenting), EN.
 
 Źródła odczytano 27.12.2026; publiczne odsyłacze bez reprodukcji grafik. Materiał do recenzji i dalszej rozbudowy.
