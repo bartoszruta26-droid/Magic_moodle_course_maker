@@ -1,0 +1,71 @@
+::PULM_FORM_02_07_ANAFORA_01::Co oznacza koreferencja {
+=Dwa wyrażenia mają to samo odniesienie#Liczy się wspólne odniesienie.
+~Dwa obiekty mają ten sam kolor#Kolor nie rozstrzyga tożsamości.
+~Dwa słowa zawsze brzmią identycznie#Brzmienie może być różne.
+}
+
+::PULM_FORM_02_07_ANAFORA_02::Które wyrażenia B są jednoznacznie koreferencyjne {
+=w2 i w3#Oba odsyłają do B1.
+~w2 i w5#B1 i B3 są odrębne.
+~w4 i w6#B2 i B3 są odrębne.
+}
+
+::PULM_FORM_02_07_ANAFORA_03::Co oznacza model Most bez kontekstu w katalogu B {
+=B1 albo B3#Nazwa jest wspólna dla dwóch obiektów.
+~Zawsze B1#Nie ma takiego ograniczenia.
+~Zawsze B3#Nie ma takiego ograniczenia.
+}
+
+::PULM_FORM_02_07_ANAFORA_04::Do czego odsyła ta makieta w C2 {
+=C2#Makieta Wieża jest jawnym poprzednikiem.
+~C1#C1 to model Łuk.
+~C3#C3 nie występuje w tym fragmencie.
+}
+
+::PULM_FORM_02_07_ANAFORA_05::Co zrobić z ten model w tekście C3 {
+=Oznaczyć N z możliwością C1 lub C3#Obydwa modele są dopuszczalne.
+~Wybrać ostatnią nazwę automatycznie#Kolejność nie ustala odniesienia.
+~Usunąć notatkę#Niejednoznaczność nie unieważnia źródła.
+}
+
+::PULM_FORM_02_07_ANAFORA_06::Do czego odsyłają te modele w C4 {
+=Zbioru C1 i C3#Liczba mnoga obejmuje oba modele.
+~Wyłącznie C1#To tylko jeden element.
+~Wyłącznie C3#To tylko jeden element.
+}
+
+::PULM_FORM_02_07_ANAFORA_07::Czego dowodzi brak poprzednika w C5 {
+=Nie można ustalić O z dostępnego fragmentu#Brakuje kontekstu tekstowego.
+~Żaden obiekt nie istnieje#Brak informacji nie dowodzi nieistnienia.
+~Obiekt jest C2#Brak podstaw do takiego wyboru.
+}
+
+::PULM_FORM_02_07_ANAFORA_08::Do czego odsyła jego w pierwszym tekście D {
+=Album D1#Zaimek wiąże się z albumem.
+~Okładka D2#Całe wyrażenie jego okładka dotyczy D2.
+~Mapa D3#Mapa nie jest tutaj poprzednikiem.
+}
+
+::PULM_FORM_02_07_ANAFORA_09::Czym jest D2 wobec D1 w katalogu D {
+=Osobną częścią#Relacja części nie jest koreferencją.
+~Tym samym obiektem#Identyfikatory są odrębne.
+~Zdarzeniem#D2 to okładka.
+}
+
+::PULM_FORM_02_07_ANAFORA_10::Do czego odsyła to w pierwszym tekście E {
+=Zdarzenie eα#Odesłanie dotyczy treści poprzedniego zdania.
+~Wyłącznie obiekt E1#Nie wskazano pojedynczego obiektu.
+~Wyłącznie obiekt E2#Nie wskazano pojedynczego obiektu.
+}
+
+::PULM_FORM_02_07_ANAFORA_11::Co rozstrzyga opis L w F po dodaniu C {
+=F3 przy jawnym założeniu zgodności zakresu#C podaje związek L z F3.
+~F1#F1 ma opis Z.
+~F2 bez dodatkowej informacji#C nie przypisuje L do F2.
+}
+
+::PULM_FORM_02_07_ANAFORA_12::Kiedy Cbis pozwala wskazać F3 {
+=Gdy F2 i F3 są wyczerpującymi możliwościami#Wykluczenie F2 rozstrzyga w zamkniętym zbiorze dwóch.
+~Zawsze bez założeń#Kompletność musi być ustalona.
+~Nigdy#W zadanym zamkniętym modelu jest to możliwe.
+}
