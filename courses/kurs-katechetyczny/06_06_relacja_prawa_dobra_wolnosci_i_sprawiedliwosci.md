@@ -78,6 +78,44 @@ Opracuj procedurę przydzielania ograniczonego zasobu w fikcyjnej placówce eduk
 
 Ocena: poprawność rozróżnień, rzetelne uzasadnienie, szacunek dla wolności, sprawiedliwe kryteria i gotowość korekty (każde 0–4). Próg 16/20; przymuszanie uczestnika do praktyk religijnych lub uzasadnienie wykluczenia jedynie wygodą większości wymaga poprawy.
 
+## 6. Pracownia D — cel, środek, okoliczności i rozliczalność
+
+[KKK 1750–1756](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html) [7–8] rozróżnia przedmiot wyboru, zamiar oraz okoliczności czynu. Ocena celu nie pozwala pomijać tego, jakie działanie rzeczywiście wybrano. Okoliczności mogą wpływać na odpowiedzialność, ale nie każda zmiana warunków sprawia, że sposób działania staje się dobry. W ćwiczeniu nie rozstrzygamy odpowiedzialności moralnej określonej osoby, lecz uczymy się zadawać pytania o modelowy projekt. To ważne szczególnie tam, gdzie wspólnota deklaruje dobro, a osoby zależne mogą mieć trudność z bezpiecznym wyrażeniem sprzeciwu.
+
+### Stacja D1. Zapis dwóch alternatyw
+
+Fikcyjna placówka ma środki na 12 materiałów edukacyjnych. Organizator rozważa dwa projekty. Projekt A uzależnia przyznanie materiałów od publicznego ujawnienia prywatnej sprawy, choć nie jest to konieczne do oceny potrzeb. Projekt B umożliwia neutralne zgłoszenie potrzeby oraz weryfikację przez właściwą osobę z poszanowaniem prywatności. Cel jest podobny, lecz środki się różnią. Uczestnik ma porównać obie propozycje, zapisać przewidywalne skutki oraz wskazać wskaźniki rzetelnej kontroli. Nie przyznaje pomocy rzeczywistym osobom ani nie wprowadza regulaminu w życie.
+
+| Pole | Projekt A | Projekt B |
+|---|---|---|
+| Cel | Dystrybucja materiałów | Dystrybucja materiałów |
+| Wybrany sposób | Wymuszanie ujawnienia sprawy na forum | Dyskretna weryfikacja odpowiednich danych |
+| Ryzyko | Niepotrzebna ekspozycja informacji i presja | Potrzeba właściwej odpowiedzialności i poufności |
+| Sprawiedliwość | Kryterium niezwiązane jednoznacznie z celem | Kryteria mają być jawne i związane z celem |
+| Sprawdzenie | Brak wskazanej drogi odwołania | Projekt wymaga dostępnej informacji i korekty |
+
+Zadaniem nie jest obrona projektu B za wszelką cenę. Jeżeli nie wskazano podmiotu odpowiedzialnego lub nie określono podstawy przetwarzania danych, również w nim istnieją luki. Uczestnik nie uznaje samej intencji za dowód skutecznej ochrony.
+
+### Stacja D2. Sześć przypadków odpowiedzialnej decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PS1 | Pomoc przyznano według znajomości, a następnie opisano jako opartą na potrzebach. | Odróżnić fakt i deklarację; sprawdzić przejrzystość kryteriów. |
+| PS2 | Osoba musi ujawnić osobiste przekonanie, aby otrzymać dostęp do ogólnej informacji. | Oddzielić dostęp do informacji od deklaracji religijnej. |
+| PS3 | Prowadzący uznał szlachetny cel za usprawiedliwienie nieprawdziwego komunikatu. | Odnieść cel i sposób do odrębnej oceny; KKK 1753. |
+| PS4 | Osoba jest podporządkowana organizatorowi, ale jej milczenie uznano za zgodę. | Nie utożsamiać braku sprzeciwu z dobrowolnością; stworzyć bezpieczny sposób zgłoszenia. |
+| PS5 | Podano, że kryteria obowiązują wszystkich jednakowo, choć część nie może uzyskać dostępu do formularza. | Oceniać dostępność formy i zapewnić równoważny sposób uczestnictwa. |
+| PS6 | Ktoś krytykuje niespójny regulamin, a odpowiedzią jest publiczne zawstydzanie. | Rozdzielić korektę normy od ochrony godności; wysłuchać argumentu. |
+
+### Stacja D3. Odpowiedzialność społeczna w danych
+
+W fikcyjnym rejestrze 18 decyzji 14 ma zapis podstawy, 12 informację o drodze wyjaśnienia, a 10 obydwa pola: 77,78%, 66,67% oraz 55,56%. Co najmniej jedno pole: 14 + 12 − 10 = 16/18 (88,89%); dwa nie zawierają żadnego. Są to miary dokumentacji, nie miary świętości, sprawiedliwości lub zgodności prawnej. Forma pisemna sama nie naprawia krzywdzącej reguły. Na zakończenie uczestnik uzasadnia, dlaczego kompletność i merytoryczna słuszność kryterium wymagają odrębnej kontroli.
+
+## 7. Interaktywna pracownia
+
+[H5P — cztery pola sprawiedliwej decyzji](h5p/06_06_cztery_pola_sprawiedliwej_decyzji.h5p): autorska klikana infografika, czteroklatkowa animacja GIF bez zapętlenia, trzy zadania z decyzją i wyjaśnieniami. Alternatywa tekstowa: tabela PS1–6. Pakiet wymaga bibliotek z manifestu, renderowanie i import do Moodle nieprzetestowane. Zaliczenie pracowni obejmuje sześć kart po dwa punkty, cztery za obliczenia oraz dwa za wskazanie ograniczenia. Ocena dotyczy rozumowania, nie osobistych przekonań. Recenzja teologiczna i prawna pozostaje otwarta.
+
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego. Wolność i odpowiedzialność, 1731–1733 [Internet]. [cyt. 24.12.2026]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html
@@ -86,5 +124,8 @@ Ocena: poprawność rozróżnień, rzetelne uzasadnienie, szacunek dla wolności
 4. Sobór Watykański II. Dignitatis humanae, 2. 7.12.1965 [Internet]. [cyt. 24.12.2026]. https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html
 5. Katechizm Kościoła Katolickiego. Dobro wspólne, 1905–1912 [Internet]. [cyt. 24.12.2026]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html
 6. Franciszek. Audiencja generalna: Justice. 3.04.2024 [Internet]. [cyt. 24.12.2026]. https://www.vatican.va/content/francesco/en/audiences/2024/documents/20240403-udienza-generale.html
+
+7. KKK. [The sources of morality](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html), 1750–1754, EN.
+8. KKK. [Good acts and evil acts](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.html), 1755–1756, EN. Odczyt źródeł 27.12.2026.
 
 **Status:** praktyczny materiał do recenzji, uzupełnienia pełnego standardu i sprawdzenia importu Moodle.
