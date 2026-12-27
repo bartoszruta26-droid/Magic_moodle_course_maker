@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+<title id="title">Faza pasków – cztery pola</title>
+<desc id="desc">A: kolumny P i Q po X oraz O. B: razem XX i OO lub osobno XO i OX. C: dwa bloki z odrębnymi relacjami. D: dwa możliwe łączniki bez rozstrzygnięcia.</desc>
+<rect width="900" height="500" fill="#f3f6fa"/>
+<text x="35" y="42" font-size="27" font-family="sans-serif" font-weight="bold" fill="#172f47">Faza pasków: kolumny ≠ połączenia</text>
+<g font-family="sans-serif" font-size="21" fill="#172f47">
+<rect x="30" y="65" width="410" height="180" rx="12" fill="#dbeafe"/>
+<text x="50" y="95" font-weight="bold">A · Marginalia</text>
+<text x="118" y="134">P</text><text x="283" y="134">Q</text>
+<rect x="85" y="148" width="110" height="36" rx="5" fill="#fff"/><rect x="250" y="148" width="110" height="36" rx="5" fill="#fff"/>
+<text x="113" y="173">X / O</text><text x="278" y="173">X / O</text>
+<text x="50" y="218" font-size="18">Nie wiadomo, co leży razem.</text>
+<rect x="460" y="65" width="410" height="180" rx="12" fill="#fef3c7"/>
+<text x="480" y="95" font-weight="bold">B · Dwa możliwe układy</text>
+<rect x="490" y="117" width="160" height="36" rx="5" fill="#fff"/><rect x="675" y="117" width="160" height="36" rx="5" fill="#fff"/>
+<text x="530" y="142">X — X</text><text x="715" y="142">X — O</text>
+<rect x="490" y="160" width="160" height="36" rx="5" fill="#fff"/><rect x="675" y="160" width="160" height="36" rx="5" fill="#fff"/>
+<text x="530" y="185">O — O</text><text x="715" y="185">O — X</text>
+<text x="510" y="224" font-size="18">razem</text><text x="710" y="224" font-size="18">osobno</text>
+<rect x="30" y="260" width="410" height="180" rx="12" fill="#dcfce7"/>
+<text x="50" y="290" font-weight="bold">C · Bloki lokalne</text>
+<text x="58" y="330">a: X — X</text><text x="248" y="330">c: X — O</text>
+<text x="58" y="367">b: O — O</text><text x="248" y="367">d: O — X</text>
+<line x1="221" y1="311" x2="221" y2="383" stroke="#516578" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="50" y="410" font-size="18">Nazwy lokalne; nie ma łącznika.</text>
+<rect x="460" y="260" width="410" height="180" rx="12" fill="#ede9fe"/>
+<text x="480" y="290" font-weight="bold">D · Alternatywy łączenia</text>
+<text x="490" y="332">a — c, b — d</text>
+<text x="490" y="365">a — d, b — c</text>
+<text x="490" y="410" font-size="18">Dodatkowa relacja wybiera układ.</text>
+<text x="35" y="482" font-size="17">Wyłącznie neutralny model papierowy. Autorska grafika dydaktyczna.</text>
+</g>
+</svg>

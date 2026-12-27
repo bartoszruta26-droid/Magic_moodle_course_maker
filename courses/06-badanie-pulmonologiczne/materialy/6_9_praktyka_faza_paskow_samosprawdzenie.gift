@@ -1,0 +1,71 @@
+::PULM_FORM_06_09_01_margines::Co opisuje zapis P:X/O i Q:X/O {
+=Zawartość dwóch kolumn#Nie koduje rozdziału na paski
+~Tylko układ XX i OO#XO i OX także spełniają zapis
+~Prawdopodobieństwo#Nie zawiera częstości
+}
+
+::PULM_FORM_06_09_02_razem::Który zestaw ma oba X razem {
+=XX i OO#Jeden pasek zawiera dwa X
+~XO i OX#Znaki X są osobno
+~OO i OO#Nie zachowuje marginaliów
+}
+
+::PULM_FORM_06_09_03_zamiana::Który zapis odpowiada parze XOX i OXO bez trwałych nazw {
+=OXO i XOX#Zamieniono pełne wiersze
+~XXO i OOX#Zmieniono relacje
+~XXX i OOO#Inny układ
+}
+
+::PULM_FORM_06_09_04_liczba::Ile odrębnych par istnieje dla trzech zmiennych pozycji bez łączników i trwałych nazw {
+=Cztery#Ustal pierwszy X i wybierz dwa pozostałe pola
+~Osiem#To liczba zapisów przy nazwach
+~Trzy#Liczba pozycji nie jest liczbą konfiguracji
+}
+
+::PULM_FORM_06_09_05_stala::Co wnosi kolumna O/O do liczby faz {
+=Nie dodaje rozstrzygnięcia#Oba paski mają O
+~Podwaja liczbę#Nie ma wyboru znaku na pasku
+~Usuwa oba paski#Obiekty nadal istnieją
+}
+
+::PULM_FORM_06_09_06_brak::Co oznacza O/? w jednej kolumnie {
+=Jeden znak nieznany#Nie zastępuj go domysłem
+~Zawsze O/O#Brak nie jest O
+~Zawsze X/O#Taka możliwość nie jest dowodem
+}
+
+::PULM_FORM_06_09_07_blok::Blok PQ i blok RS są opisane osobno. Co pozostaje nieznane {
+=Powiązanie pasków między blokami#Lokalne relacje nie zastępują łącznika
+~Oba lokalne układy#Są zapisane
+~Wszystkie znaki#Znaki są znane
+}
+
+::PULM_FORM_06_09_08_lacze::Jeżeli a–d i b–c połączono jednoznacznie, co się zmieniło {
+=Wiedza o pełnym układzie#Znaki pozostają te same
+~Znak przy P#Nie zmieniono zawartości
+~Liczba pasków#Połączono dwie pary części
+}
+
+::PULM_FORM_06_09_09_konflikt::Przy jednoznacznym łączeniu c przypisano jednocześnie do różnych a i b. Jaki jest wynik {
+=Brak zgodnej konfiguracji#Ograniczenia się wykluczają
+~Dwie zgodne konfiguracje#Nie jest to brak ograniczenia
+~Jedna zgodna przez kopiowanie#Model nie pozwala dodać kopii
+}
+
+::PULM_FORM_06_09_10_zgodnosc::Czy marginalia X/O w trzech pozycjach są zgodne z XOX/OXO oraz XXO/OOX {
+=Tak z obiema parami#Nie rozstrzygają fazy
+~Tylko z pierwszą#Druga też zachowuje wszystkie kolumny
+~Nie z żadną#Obie odpowiadają marginaliom
+}
+
+::PULM_FORM_06_09_11_szuflada::Co wnosi przypisanie U do szuflady 1 i V do 2 {
+=Dodatkową informację o miejscu#Zamiana wierszy zmienia przypisanie
+~Zmienia wszystkie znaki#Zawartość pozostaje
+~Usuwa potrzebę znajomości fazy#To inne pole opisu
+}
+
+::PULM_FORM_06_09_12_czestosc::Czy z czterech dopuszczalnych par wynika jednakowa częstość {
+=Nie#Brak informacji o mechanizmie wyboru
+~Tak zawsze#Liczba możliwości nie wystarcza
+~Tak jeżeli wszystkie zapisano#Komplet listy nie nadaje wag
+}
