@@ -94,6 +94,52 @@ Zamiast liczyć, ile osób ujawniło problemy, organizator może w modelowych ć
 
 Prowadzący przyznaje po jednym punkcie za rozpoznanie bariery i jej adekwatne rozwiązanie w każdej z sześciu kart, a po jednym za każdy z trzech rachunków. Maksymalnie 15. Nie punktuje zwierzeń, korzystania z opieki, wyboru formy uczestnictwa ani wiary. Błędy dotyczące przemocy, przymusu lub odraczania pomocy omawia niezwłocznie jako kwestie ochronne. Praktyczne działanie w rzeczywistej sprawie prowadzą osoby i służby właściwe dla jej charakteru, nie grupa kursowa.
 
+## 7. Pracownia D — audyt równego dostępu i bezpieczeństwa
+
+Równa godność nie wymaga identycznych rozwiązań organizacyjnych. [KKK 1934–1938](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.index.html) [7] wiąże szacunek dla wszystkich z godnością osoby oraz odpowiedzialnością za przezwyciężanie niesprawiedliwych nierówności. W praktyce katechetycznej pytanie nie brzmi, czy osoba potrafi dostosować się do istniejącego planu za wszelką cenę, lecz czy można osiągnąć cel nauczania przy poszanowaniu jej potrzeb i bezpieczeństwa. [UNICEF, Inclusive education](https://www.unicef.org/education/inclusive-education) [8] wskazuje na znaczenie dostępnych materiałów, przygotowania nauczycieli i ograniczania stygmatyzacji. Jest to źródło edukacyjne, a nie norma kanoniczna.
+
+### Stacja D1. Przegląd materiału przed spotkaniem
+
+Zespół otrzymuje fikcyjny plik z instrukcją, którą zapisano na jednej stronie. Polecenia są na obrazku; informacja o czasie widnieje wyłącznie małym drukiem na dole grafiki; samodzielna odpowiedź wymaga przeciągnięcia elementów na ekranie. Po zakończeniu pokazuje się tabela wyników z nazwiskami. Zadaniem kursantów jest zaprojektowanie odpowiednika dostępnego uczestnikowi korzystającemu wyłącznie z klawiatury, z powiększenia lub z tekstowego odczytu. Nie bada się umiejętności sensorycznych żadnego uczestnika. Zachowuje się cel merytoryczny: wyjaśnienie, dlaczego troska o zdrowie i szacunek dla osoby nie są uzależnione od sprawności.
+
+W modelu poprawionym polecenie ma numer, odrębną treść i przykład na fikcyjnych danych. Grafika otrzymuje opis zawierający te informacje, których potrzebuje rozwiązujący; sam opis jej koloru nie wystarczy. Ćwiczenie przeciągania ma równoważne pytanie z wyborem lub uporządkowaną listą. Podsumowanie jest indywidualne, a zamiast rankingu stosujemy kryteria rzeczowe: trafnie wskazana potrzeba, adekwatna reakcja, uzasadniona granica działania. Kontrola jakości dotyczy produktu edukacyjnego, nie osoby, która z niego korzysta. Wymaga późniejszego sprawdzenia w rzeczywistym środowisku Moodle.
+
+### Stacja D2. Spis odpowiedzialności zamiast obietnic bez pokrycia
+
+Na fikcyjnej tablicy ogłoszeń widnieje informacja: „Każda trudna sprawa zostanie rozwiązana przez prowadzącego”. Nie określono osoby właściwej do przyjmowania zgłoszeń, zastępstwa ani bezpiecznego kontaktu. Zespół ma oddzielić deklarowaną intencję opieki od rzeczywiście dostępnych mechanizmów. W polskiej ustawie dotyczącej przeciwdziałania zagrożeniom przestępczością na tle seksualnym i ochrony małoletnich [9], art. 22b–22c, przewidziano standardy ochrony, między innymi w placówkach religijnych objętych ustawą. W pracy na fikcyjnym dokumencie kursanci sprawdzają, czy wskazano sposób zgłaszania obaw, właściwe osoby i zasady postępowania. Nie rozstrzygają, czy określona placówka spełnia ustawę, ani nie prowadzą postępowania wyjaśniającego. Przed wykorzystaniem w placówce osoby odpowiedzialne weryfikują aktualną podstawę prawną i lokalne standardy. Pusta rubryka w ćwiczeniu oznacza brak potwierdzenia, nie zgodę na improwizowanie.
+
+| Pole audytu | Dowód w fikcyjnym pakiecie dokumentów | Rozwiązanie modelowe, gdy go nie ma |
+|---|---|---|
+| Odbiorcy informacji | Opis, kto może uzyskać pomoc i w jakiej formie | Zlecić uzupełnienie organizatorowi. |
+| Odpowiedzialność | Funkcja i kanał kontaktu osoby właściwej | Nie wpisywać samowolnie nazwiska; potwierdzić właściwość. |
+| Zastępstwo | Informacja o dostępności kontaktu przy nieobecności | Ustalić rzeczywistą drogę zastępczą. |
+| Prywatność | Zasady dostępu do informacji i bezpiecznego przekazywania | Oddzielić informację publiczną od chronionej dokumentacji. |
+| Aktualność | Data sprawdzenia i wersja instrukcji | Oznaczyć brak; ponownie sprawdzić właściwe źródła. |
+
+### Stacja D3. Sześć przypadków do analizy dokumentów
+
+**OZ13. Równoważność formy.** Dwoje fikcyjnych uczniów otrzymuje identyczny arkusz, lecz tylko jeden ma możliwość odczytu ilustracji. Zaproponuj zmianę arkusza, nie kryterium wartości ucznia. Rozwiązanie: zachowaj cel, dostarcz tekstowy odpowiednik informacji, a odpowiedź oceń według merytorycznych kryteriów.
+
+**OZ14. Niesprawdzony opis.** Karta kursu zawiera zdanie, że ilustracje są dostępne dla wszystkich, ale nie ma opisów tekstowych. Rozwiązanie: wycofać twierdzenie o potwierdzonej dostępności, dopisać brakujące opisy i zaplanować kontrolę odczytu z użyciem właściwych technologii. Nie nazywać kontroli pliku pełnym audytem dostępności.
+
+**OZ15. Zmiana planu.** Fikcyjne spotkanie przeniesiono do innej sali, lecz instrukcja nadal wskazuje poprzednie miejsce. Rozwiązanie: zaktualizować wszystkie wersje ogłoszenia, nie obarczać uczestnika odpowiedzialnością za sprzeczną informację. Warto wskazać datę obowiązywania zmiany i sposób uzyskania aktualnej wersji bez podawania powodu.
+
+**OZ16. Nieuzasadnione porównanie.** W podsumowaniu uczestników podano, że osoba z mniejszą liczbą zadań wykonanych na czas troszczy się mniej o zdrowie. Rozwiązanie: odrzucić taki wniosek; wynik zadania edukacyjnego nie jest miarą troski, zdrowia ani życia duchowego. Można ocenić jakość konkretnej odpowiedzi, ale nie wyprowadzać z niej cech osoby.
+
+**OZ17. Niepełna ścieżka zgłoszenia.** Broszura podaje jedynie ogólny adres recepcji. Nie potwierdzono, czy recepcja przyjmuje sprawy ochronne. Rozwiązanie: oznaczyć lukę, ustalić drogę przez właściwego organizatora; w rzeczywistym nagłym zagrożeniu nie czekać na uzupełnienie broszury, lecz wezwać odpowiednią pomoc alarmową.
+
+**OZ18. Właściwe źródło.** Materiał ma trzy odsyłacze: tekst Katechizmu, stronę UNICEF i tekst ustawy. Który odpowiada na pytanie o obowiązki organizatora? Rozwiązanie: ustawę i aktualne standardy sprawdza się dla obowiązków prawnych, źródło teologiczne dla nauczania o godności, a UNICEF dla inspiracji edukacyjnej. Żadne z tych źródeł samo nie stwierdza zgodności konkretnego programu.
+
+### Stacja D4. Kontrola liczników bez oceny ludzi
+
+W modelowym zbiorze 24 kart ćwiczeń znajduje się 18 kart z opisami ilustracji, 12 z alternatywą klawiaturową, w tym 10 z obydwoma elementami. Oblicz 18/24 = 75% kart z opisem, 12/24 = 50% z alternatywą i 10/24 = 41,67% z obydwoma. Co najmniej jeden element ma 18 + 12 − 10 = 20 kart, czyli 83,33%; cztery karty nie mają żadnego. Liczby odnoszą się do dokumentów, nie do osób. Posiadanie opisów nie dowodzi ich merytorycznej jakości, a dostępność klawiaturowa wymaga rzeczywistej próby.
+
+Zaliczenie pracowni: sześć kart po dwa punkty za rozróżnienie problemu i rozwiązania, cztery punkty za poprawne zastosowanie liczników i mianowników, dwa za ograniczenia wnioskowania oraz dwa za wyjaśnienie statusu źródeł. Arkusz ma 20 punktów. Ocena nie dotyczy zdrowia ani historii osobistej uczestnika. W razie błędu ochronnego prowadzący poprawia treść, niezależnie od punktacji.
+
+### Stacja D5. Przekazanie poprawionego pakietu drugiemu prowadzącemu
+
+Uczestnik otrzymuje fikcyjny pakiet A z datowanym planem oraz pakiet B z nowszą wersją instrukcji, lecz bez daty jej wejścia w życie. Nie zna autorów zmian. Ma stworzyć krótką notatkę przekazania zawierającą nazwę materiału, oznaczenie wersji, opis różnicy oraz informację, jaki element pozostaje do potwierdzenia przez organizatora. Jeżeli w jednej wersji przewidziano odpowiedź tekstową, a w drugiej wyłącznie udział ustny, nie uznaje automatycznie drugiej wersji za właściwą. Zwraca uwagę na zachowanie równoważności celów i potrzebę uzyskania potwierdzenia. W notatce nie ma danych osób korzystających z dostosowań ani powodów medycznych. Rozwiązanie modelowe podaje odpowiedzialną funkcję, a nie fikcyjną gwarancję, że sprawę zakończono. Dzięki temu kolejny prowadzący może odróżnić gotowy materiał edukacyjny od kwestii organizacyjnej wymagającej jeszcze sprawdzenia. W tym ćwiczeniu nie zatwierdza się żadnej procedury placówki.
+
 ## Źródła
 
 1. KKK. [Respect for the Dignity of Persons](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/ii_respect_for_the_dignity_of_persons.html), 2288–2289, EN.
@@ -104,4 +150,8 @@ Prowadzący przyznaje po jednym punkcie za rozpoznanie bariery i jej adekwatne r
 5. ONZ. [Convention on the Rights of the Child](https://www.ohchr.org/sites/default/files/crc.pdf), art. 12 i 24, EN.
 6. RPD. [Telefon zaufania w listopadzie](https://brpd.gov.pl/2026/12/03/telefon-zaufania-w-listopadzie/), 3.12.2026, PL.
 
-Odsyłacze odczytano 27.12.2026, bez reprodukcji grafik. Materiał w rozbudowie do minimum 2500 słów; niezależna recenzja i pilotaż Moodle pozostają otwarte.
+7. KKK. [Equality and Differences Among Men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.index.html), 1934–1938, EN.
+8. UNICEF. [Inclusive education](https://www.unicef.org/education/inclusive-education), EN.
+9. [Dz.U. 2026 poz. 110](https://eli.gov.pl/eli/DU/2026/110), art. 22b–22c, PL.
+
+Odsyłacze odczytano 27.12.2026, bez reprodukcji grafik. Cel objętości osiągnięty; materiał nadal roboczy; niezależna recenzja i pilotaż Moodle pozostają otwarte.

@@ -2385,7 +2385,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 39.12. Ochrona zdrowia fizycznego i psychicznego
 - Plik: [39_12_ochrona_zdrowia_fizycznego_i_psychicznego.md](39_12_ochrona_zdrowia_fizycznego_i_psychicznego.md)
-- Status: materiał praktyczny w rozbudowie (910 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny rozszerzony (2533 słów treści; cel objętości osiągnięty), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
 - [H5P do pilotażu](h5p/39_12_cztery_pola_troski_o_zdrowie.h5p)
 
 #### 39.13. Znaczenie przyjaźni i wspólnoty
