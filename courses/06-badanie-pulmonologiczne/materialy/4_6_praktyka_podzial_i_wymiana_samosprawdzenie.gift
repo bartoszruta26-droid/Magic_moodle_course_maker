@@ -1,0 +1,71 @@
+::PULM_FORM_04_06_01_koncentracja::N_A to 12, V_A to 4. Jakie C_A? {
+=3#Iloraz ilości i pojemności
+~48#To iloczyn
+~8#To różnica
+}
+
+::PULM_FORM_04_06_02_podzial::C_A 3, C_B 6. Jaki iloraz C_B do C_A? {
+=2#Sześć przez trzy
+~4#Nie wynika z koncentracji
+~0,5#Odwrotny iloraz
+}
+
+::PULM_FORM_04_06_03_ilość::Czy równe C i różne V muszą dawać równe N? {
+=Nie#N zależy od pojemności
+~Tak zawsze#Pomija V
+~N musi być zero#Nie ma takiej przesłanki
+}
+
+::PULM_FORM_04_06_04_H::C_A 3, C_B 6, K 2. Jakie H? {
+=0#Trzy minus sześć przez dwa
+~−3#To zwykła różnica koncentracji
+~3#Pomija część C_B
+}
+
+::PULM_FORM_04_06_05_znak::Co oznacza H dodatnie w modelu? {
+=Umowny kierunek A do B#Tak zdefiniowano regułę
+~Dokładną ilość F#H nie wyznacza liczby wymian
+~Koniec wymiany#Nie wynika z reguły
+}
+
+::PULM_FORM_04_06_06_netto::F 6 i G 2. Jakie netto A do B? {
+=4#F minus G
+~8#To brutto
+~6#To F
+}
+
+::PULM_FORM_04_06_07_brutto::F 3 i G 3. Jakie brutto? {
+=6#Suma obu wymian
+~0#To netto
+~3#To pojedynczy kierunek
+}
+
+::PULM_FORM_04_06_08_brak::Netto zero, F i G nieznane. Co z brutto? {
+=Nieustalone#Różne pary dają zero netto
+~Zero na pewno#Brutto może być dodatnie
+~Dwa zawsze#Brak takiego warunku
+}
+
+::PULM_FORM_04_06_09_domena::Netto 0, brutto 5, F i G całkowite. Co należy zapisać? {
+=Niespójność#Równania dają po 2,5
+~F i G po 2#Suma wyniosłaby 4
+~F 3 G 2#Netto byłoby 1
+}
+
+::PULM_FORM_04_06_10_zero::C_A i C_B oba zero. Jakie K obliczone z ich ilorazu? {
+=Nieokreślone#Nie dzielimy przez zero
+~1#Nie ma określonego ilorazu
+~0#Nie ma określonego ilorazu
+}
+
+::PULM_FORM_04_06_11_tempo::Dwa modele mają ten sam K i różne zmiany w dwóch indeksach. Co wiadomo? {
+=Różne obserwowane zmiany netto#K nie jest tempem
+~Różny K#Parametr jawnie ten sam
+~Brak równowagi na zawsze#Nie ma dalszych danych
+}
+
+::PULM_FORM_04_06_12_relacja::Znane C_A i C_B, brak deklaracji równowagi. Czy ich iloraz musi być K? {
+=Nie#To iloraz stanu, niekoniecznie równowagi
+~Tak zawsze#Równowaga nie została ustalona
+~Nie da się obliczyć ilorazu#Można gdy C_A dodatnie
+}

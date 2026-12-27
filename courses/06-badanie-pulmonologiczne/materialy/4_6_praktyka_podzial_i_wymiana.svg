@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" role="img" aria-labelledby="t d">
+<title id="t">Podział i wymiana papierowych znaczników</title>
+<desc id="d">Pojemności A2 B4, ilości A6 B24, koncentracje A3 B6, K2. Przeciwne wymiany po trzy dają netto zero, brutto sześć.</desc>
+<rect width="880" height="450" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Ilość, relacja i wymiana to różne pola</text>
+<rect x="35" y="75" width="390" height="128" rx="12" fill="#dbeafe"/>
+<text x="55" y="108" font-size="23" font-weight="bold">Pojemność · 2 i 4</text>
+<rect x="95" y="128" width="70" height="45" fill="#ffffff"/><rect x="205" y="128" width="140" height="45" fill="#ffffff"/>
+<text x="110" y="158" font-size="19">A 2</text><text x="230" y="158" font-size="19">B 4</text>
+<rect x="455" y="75" width="390" height="128" rx="12" fill="#fef3c7"/>
+<text x="475" y="108" font-size="23" font-weight="bold">Ilość · 6 i 24</text>
+<rect x="515" y="128" width="70" height="45" fill="#ffffff"/><rect x="625" y="128" width="140" height="45" fill="#ffffff"/>
+<text x="530" y="158" font-size="19">A 6</text><text x="650" y="158" font-size="19">B 24</text>
+<rect x="35" y="221" width="390" height="128" rx="12" fill="#dcfce7"/>
+<text x="55" y="254" font-size="23" font-weight="bold">Koncentracja · 3 i 6</text>
+<text x="55" y="290" font-size="21">6 / 3 = K = 2</text>
+<text x="55" y="326" font-size="18">Ilości nie mają ilorazu 2</text>
+<rect x="455" y="221" width="390" height="128" rx="12" fill="#ede9fe"/>
+<text x="475" y="254" font-size="23" font-weight="bold">F = 3, G = 3</text>
+<text x="475" y="290" font-size="21">Netto 0, brutto 6</text>
+<text x="475" y="326" font-size="18">Brak zmiany nie oznacza braku wymiany</text>
+<text x="35" y="405" font-size="19">Umowne papierowe znaczniki · nie wynik medyczny</text>
+</g>
+</svg>
