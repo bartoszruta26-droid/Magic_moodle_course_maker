@@ -38,6 +38,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 2.1.2. Skóra właściwa
 - 2.1.3. Tkanka podskórna
 
+[Teoria](modul-02/02-01/rozdzial.md)
+
 ### 2.2. Przydatki
 
 - 2.2.1. Mieszek włosowy
