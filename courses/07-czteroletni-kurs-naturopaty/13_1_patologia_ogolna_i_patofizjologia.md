@@ -130,6 +130,52 @@ Kryterium: odrębnie oceniamy rachunek, poprawne użycie jednostki, ograniczenia
 [H5P: dane, czas, czynnik, wniosek](h5p/13_1_dane_czas_czynnik_wniosek.h5p) — cztery hotspoty, porównanie obrazów, autorska animacja GIF, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: stacje E1–E3. Pakiet wymaga testu renderowania Moodle oraz recenzji klinicznej i metodologicznej.
 
 
+## 9. Warsztat F. Jak różna struktura grup może zmienić obraz związku?
+
+W patologii ogólnej pytamy nie tylko o to, czy dwa zdarzenia współwystępują, lecz również o to, czy rozważany mechanizm wyjaśnia ich związek. W danych obserwacyjnych porównywane grupy mogą różnić się pod względem wieku, stanu wyjściowego, sposobu rekrutacji, środowiska lub innych czynników. Nie każdy czynnik powiązany z wynikiem jest czynnikiem zakłócającym; jego rolę należy rozważyć w świetle pytania badawczego i wiedzy o przebiegu zdarzeń. [CDC Field Epidemiology Manual][7] omawia wybór grupy porównawczej oraz możliwość zniekształcenia miary związku przez czynnik związany zarówno z analizowanym narażeniem, jak i wynikiem. Nie jest to instrukcja samodzielnego doboru interwencji ani diagnozowania.
+
+### 9.1. Stacja F1. Dwie grupy i dwa rodzaje kart
+
+Prowadzący przygotowuje całkowicie abstrakcyjny przykład. Badany czynnik nosi nazwę X, a zdarzenie Y. Nie dotyczą produktów, zabiegów, określonych chorób ani osób. W obu grupach obserwacja ma tę samą długość i tę samą definicję zdarzenia, ale uczestników umownego modelu rozdzielono według uprzednio określonego warunku Z. W jednej kategorii Z częstość zdarzenia jest wyższa, w drugiej niższa. Dane są sztuczne i umyślnie skonstruowane tak, aby w obrębie każdej kategorii odsetki były identyczne.
+
+| Kategoria Z | Grupa z X: karty ze zdarzeniem / wszystkie | Grupa bez X: karty ze zdarzeniem / wszystkie |
+|---|---:|---:|
+| Z1 | 16/80 | 4/20 |
+| Z2 | 1/20 | 4/80 |
+| Łącznie | 17/100 | 8/100 |
+
+W kategorii Z1 obie grupy mają odsetek 20%; w Z2 obie mają odsetek 5%. Łączny odsetek zdarzeń wynosi jednak 17% w grupie z X i 8% w grupie bez X. Surowa różnica to 9 punktów procentowych, a iloraz odsetków 17/8 = 2,125. W każdej warstwie różnica wynosi zero i iloraz odsetków jest równy jeden. Wyjaśnienie tej konstrukcji polega na porównaniu struktury grup: w grupie z X aż 80% kart należy do Z1, bez X zaledwie 20%. Nie można traktować surowego ilorazu jako dowodu wpływu X na Y.
+
+Uczestnik powinien wyznaczyć każdemu ilorazowi odpowiedni mianownik, a następnie sprawdzić, czy liczby w obu wierszach sumują się do liczby kart w zestawie. Nie łączy kategorii ponownie bez uzasadnienia. Ujawnia też obie liczebności warstw, aby czytelnik mógł odtworzyć wynik. W prawdziwych badaniach stratyfikacja nie rozwiązuje automatycznie każdego problemu zakłócenia; pozostaje pytanie, czy wybrane zmienne odpowiadają mechanizmowi i czy dane mają dostateczną jakość. Nie oceniamy wiarygodności rzeczywistej terapii za pomocą tej sztucznej tablicy.
+
+### 9.2. Stacja F2. Wspólne wagi jako przykład rachunku
+
+Przyjmijmy teraz czysto matematyczny sposób porównania: w każdej grupie hipotetyczna populacja ma 50% kart w Z1 i 50% w Z2. Średnia ważona odsetków wynosi w obu grupach:
+
+- 0,5 × 20% + 0,5 × 5% = 12,5%.
+- Różnica przy wspólnych wagach wynosi 0 punktów procentowych.
+- Iloraz tak obliczonych odsetków wynosi 1.
+
+Ta konstrukcja pokazuje, jak wspólny rozkład wag zmienia opis porównania. Nie jest instrukcją wyboru populacji standardowej do konkretnego badania. W analizie naukowej wybór metody korekty zależy od konstrukcji badania, rodzaju miary oraz hipotezy. Uczestnik nie powinien twierdzić, że udowodniono brak jakiegokolwiek wpływu X: w modelu opisano jedynie określony umowny zbiór, a nie rzeczywistą zależność biologiczną.
+
+### 9.3. Stacja F3. Sześć kart decyzji
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| M | Surowe odsetki różnią się o 9 p.p., w obu warstwach są identyczne. | Podać rozkład grup i wyniki warstwowe, nie przypisywać samodzielnie przyczyny. |
+| N | Kategoria Z jest związana z wynikiem, ale nie znamy jej relacji do X. | Nie nazywać automatycznie czynnikiem zakłócającym; rozważyć rolę względem pytania. |
+| O | Liczby zdarzeń podano bez liczebności warstw. | Odnotować brak mianownika; nie obliczać odsetków z domysłu. |
+| P | Podział na warstwy dokonany po zapoznaniu się z wynikami przedstawiono jako planowany. | Rozróżnić analizę zaplanowaną od eksploracyjnej i odnotować ograniczenie. |
+| Q | Obliczenia z fikcyjnego zbioru przedstawiono jako dowód skuteczności produktu. | Cofnąć takie twierdzenie; liczby nie opisują żadnej terapii. |
+| R | W fikcyjnej karcie zapisano ciężkie pogorszenie i prośbę o rozważenie statystyk. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc; nie zastępować działania analizą. |
+
+### 9.4. Stacja F4. Krytyczna recenzja informacji
+
+Zespół przygotowuje wniosek do modelowego raportu, obejmujący surowy wynik, wyniki według kategorii i ograniczenie. Przykład: „W całym zbiorze odsetki różniły się o 9 p.p., ale w każdej z dwóch kategorii były jednakowe. Różny rozkład kategorii wpływał na łączne porównanie w tym modelu. Nie przedstawiono dowodów odnoszących się do konkretnego procesu chorobowego”. Kolejna grupa sprawdza rachunek, poprawne odróżnienie punktów procentowych od ilorazu oraz zakres wniosku. Zwróć uwagę, czy autor nie przypisał zmiennym cech, których nie oznaczono w legendzie. W ocenie literatury biologiczna wiarygodność hipotezy jest istotna, lecz nie zastępuje odpowiedniej konstrukcji porównania ani oceny alternatywnych wyjaśnień. [CDC, Developing Interventions][8] wskazuje na znaczenie oceny związku i brakujących dowodów przy rozważaniu przyczynowości. Dydaktyczny klucz obejmuje po dwa punkty za sześć kart i cztery za obliczenia oraz ograniczenia; nie zmienia wcześniejszych zasad zaliczenia modułu. H5P pozostaje powiązany z warsztatem E, a powyższa tabela stanowi rozszerzenie dostępne bez animacji.
+
+[7]: https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html
+[8]: https://www.cdc.gov/field-epi-manual/php/chapters/interventions.html
+
 ## Bibliografia — Vancouver
 
 1. National Cancer Institute. Inflammation. NCI Dictionary of Cancer Terms [Internet; dostęp 2026-12-23]. https://www.cancer.gov/publications/dictionaries/cancer-terms/def/inflammation
@@ -139,6 +185,9 @@ Kryterium: odrębnie oceniamy rachunek, poprawne użycie jednostki, ograniczenia
 
 5. CDC. Field Epidemiology Manual: Analyzing and Interpreting Data. [Internet; 27.12.2026]. https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html
 6. NLM. MeSH: Risk Factors. [Internet; 27.12.2026]. https://www.ncbi.nlm.nih.gov/mesh/68012307
+
+7. CDC. Field Epidemiology Manual: Designing and Conducting Analytic Studies in the Field. [Internet; 27.12.2026]. https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html
+8. CDC. Field Epidemiology Manual: Developing Interventions. [Internet; 27.12.2026]. https://www.cdc.gov/field-epi-manual/php/chapters/interventions.html
 
 Publiczne odsyłacze EN, bez reprodukcji materiałów źródłowych. Grafiki i animacja H5P opracowane na potrzeby kursu; licencja repo do sprawdzenia przed dystrybucją.
 
