@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_04_05_FORM_KONTAKT_UTRZYMANIE_01::Ile bieżących połączeń ma K2 {
+=Jedno#A ma 1 a B 0.
+~Dwa#Dwa oznacza potencjalne pola.
+~Zero#A jest aktywne.
+}
+
+::ENDO_04_05_FORM_KONTAKT_UTRZYMANIE_02::Czy K4 ma dostępne pola {
+=Tak trzy#Trzy zera oznaczają trzy dostępne pola bez połączenia.
+~Nie żadnych#X oznaczałoby brak pola.
+~Tak jedno#Każde pole istnieje.
+}
+
+::ENDO_04_05_FORM_KONTAKT_UTRZYMANIE_03::Co oznacza X {
+=Brak dostępnego pola#To odrębne oznaczenie od znaku zapytania i zera.
+~Nieznany stan#Znak zapytania oznacza brak wiedzy.
+~Potwierdzony brak bieżącego połączenia#Zero oznacza brak połączenia dostępnego pola.
+}
+
+::ENDO_04_05_FORM_KONTAKT_UTRZYMANIE_04::Ile przejść całej karty do O ma P {
+=Jedno#Tylko t3 po t2.
+~Dwa#Dwa są rozłączenia pól.
+~Żadnego#W t3 oba pola są zerowe.
+}
+
+::ENDO_04_05_FORM_KONTAKT_UTRZYMANIE_05::Ile przejść całej karty do O ma Q {
+=Dwa#T2 i t4.
+~Jedno#Oba przejścia rozpoczynają się z U.
+~Żadnego#Dwa razy pojawia się 00.
+}
+
+::ENDO_04_05_FORM_KONTAKT_UTRZYMANIE_06::Ile utrzymanych kart jest w R {
+=Dwie#Dwie karty mają stan 11.
+~Cztery#Pozostałe są 00.
+~Jedna#Istnieją dwie karty z połączeniami.
+}
+
+::ENDO_04_05_FORM_KONTAKT_UTRZYMANIE_07::Ile utrzymanych kart jest w S {
+=Cztery#Każda ma dokładnie jedno połączenie.
+~Dwie#Nie zliczamy samych dwupunktowych kart.
+~Zero#Wszystkie mają co najmniej jedynkę.
+}
+
+::ENDO_04_05_FORM_KONTAKT_UTRZYMANIE_08::Czy identyczne stany końcowe T i V wyznaczają historię {
+=Nie#V zawiera zapis O a T nie.
+~Tak zawsze#Początek i koniec nie ustalają pośrednich stanów.
+~Tak jeśli liczba pól jest równa#Liczba pól nie opisuje historii.
+}
+
+::ENDO_04_05_FORM_KONTAKT_UTRZYMANIE_09::Czy w N1 stan całej karty jest ustalony {
+=Tak U#A ma jedynkę.
+~Nie bo B jest nieznane#Jedna jedynka wystarcza w modelu.
+~Tak O#Nie ma samych zer.
+}
+
+::ENDO_04_05_FORM_KONTAKT_UTRZYMANIE_10::Jaka jest minimalna liczba utrzymanych kart N {
+=Dwie#N1 i N6 mają potwierdzone połączenie.
+~Zero#Dwie są ustalone.
+~Pięć#Pięć jest górną granicą.
+}
+
+::ENDO_04_05_FORM_KONTAKT_UTRZYMANIE_11::Czy liczba pól ustala biologiczne powinowactwo pojedynczego kontaktu {
+=Nie#Są to odmienne właściwości i model nie zawiera parametrów.
+~Tak zawsze#Liczba miejsc nie jest siłą kontaktu.
+~Tak przy dwóch polach#Możliwość dwóch kontaktów nie wyznacza siły.
+}
+
+::ENDO_04_05_FORM_KONTAKT_UTRZYMANIE_12::Czy wyliczenia papierowe dowodzą aktywności biologicznej {
+=Nie#Model nie reprezentuje rzeczywistych cząsteczek.
+~Tak jeśli karta jest U#U jest umownym kodem.
+~Tak przy kompletnym zapisie#Kompletne kody nadal są fikcyjne.
+}
