@@ -1204,3 +1204,22 @@ Rzetelne badanie kończyny górnej powinno służyć rozpoznaniu rzeczywistych m
 ---
 
 **Zastrzeżenie dydaktyczne:** materiał służy kształceniu, standaryzacji obserwacji i dokumentowania. Nie jest samodzielnym algorytmem rozpoznawania ani leczenia. Zakres czynności wykonywanych przez uczestnika zależy od kwalifikacji, uprawnień, kompetencji, stanu pacjenta i procedur placówki. W przypadku nagłego deficytu neurologicznego, ostrego urazu, niedokrwienia lub zagrożenia oddechowego priorytetem jest pilna pomoc medyczna.
+
+## 28. Warsztat dodatkowy – porównywalność prób funkcjonalnych
+
+Materiał wyłącznie do analizy fikcyjnych raportów przez uczestników; nie wykonujemy prób na osobach. Zgodnie z ujęciem [WHO ICF, przewodnik, s. 11–12](https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf) wykonanie w rzeczywistym środowisku obejmuje wpływ dostępnego wsparcia i warunków otoczenia. Zdolność oceniana w ujednoliconym środowisku ma inny cel. Nie wpisujemy kwalifikatorów ICF na podstawie pojedynczego testu. W badaniu ARAT Yozbatiran i współautorzy [PMID 17704352](https://pubmed.ncbi.nlm.nih.gov/17704352/) podkreślają znaczenie standaryzacji dla porównywania wyników w czasie i między ośrodkami.
+
+### Stacja A. Sześć kart porównania
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie modelowe |
+|---|---|---|
+| FG1 | Ten sam przedmiot w dwóch różnych warunkach otoczenia. | Zapisać warunki, nie przypisywać różnicy wyłącznie zmianie funkcji. |
+| FG2 | W raporcie standardowym i swobodnym opisie podano tę samą liczbę. | Nie utożsamiać miar; potrzebna metryka narzędzia. |
+| FG3 | Osoba zgłasza używanie pomocy w domu. | Oddzielić relację o wykonaniu od wyniku określonej próby. |
+| FG4 | Brakuje części danych o przebiegu próby. | Nie przypisywać zera ani pełnego wyniku przez domysł; sprawdzić właściwy podręcznik. |
+| FG5 | W jednym raporcie wymieniono dostosowanie formy komunikacji. | Zachować opis dostosowania; porównywalność ustala uprawniony specjalista według protokołu. |
+| FG6 | W fikcyjnej karcie zapisano nagłe osłabienie ręki i trudność mówienia. | W realnym przypadku natychmiast wezwać 112/999, nie rozpoczynać prób zręczności. |
+
+### Stacja B. Audyt metadanych
+
+W 16 modelowych kartach 12 zawiera wersję narzędzia, 10 warunki, 8 obydwie informacje. Obie: 50%; co najmniej jedna: 14/16 = 87,5%. Dwie karty nie mają żadnej. To rachunek kompletności, nie miara sprawności ręki. [H5P: mapa porównywalności](h5p/04_05_mapa_porownywalnosci_proby.h5p), autorska klikana infografika, krótki czteroklatkowy GIF bez zapętlenia i trzy decyzje; alternatywa tekstowa: tabela FG1–FG6. Pakiet wymaga testu renderowania Moodle. Źródła odczytano 27.12.2026, odsyłacze bez kopiowania formularzy. Recenzja kliniczna otwarta.
