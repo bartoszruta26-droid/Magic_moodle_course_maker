@@ -16,7 +16,7 @@ Uczestnik odróżnia metody fizykalne, rozpoznaje różnice pomiędzy deklarowan
 
 Nie wolno przenosić skuteczności jednej technologii na każdą inną wykorzystującą światło, pole magnetyczne lub dźwięk. Specjalistyczna fototerapia dermatologiczna i diagnostyka ultrasonograficzna mają własne procedury, a domowe urządzenie wellness nie daje z definicji odpowiedniego efektu klinicznego.
 
-Wytyczne NICE NG226 nie zalecają rutynowego oferowania kilku metod elektroterapeutycznych, w tym ultradźwięków i laseroterapii, w leczeniu choroby zwyrodnieniowej stawów ze względu na niewystarczający dowód korzyści. Nie rozszerzaj tego na każde wskazanie dermatologiczne lub rehabilitacyjne. NCCIH odróżnia magnesy stałe, dla których brak przekonującego dowodu skuteczności przeciwbólowej, od technologii elektromagnetycznych o zróżnicowanych dowodach.
+Wytyczne NICE NG226 zalecają nie oferować kilku metod elektroterapeutycznych, w tym ultradźwięków i laseroterapii, w leczeniu choroby zwyrodnieniowej stawów ze względu na niewystarczający dowód korzyści. Nie rozszerzaj tego na każde wskazanie dermatologiczne lub rehabilitacyjne. NCCIH odróżnia magnesy stałe, dla których brak przekonującego dowodu skuteczności przeciwbólowej, od technologii elektromagnetycznych o zróżnicowanych dowodach.
 
 ## 3. Pracownia I: audyt kwalifikacji
 
@@ -49,10 +49,47 @@ Przejrzyj makietę instrukcji wyrobu. Zaznacz identyfikator urządzenia, deklaro
 
 Karta: cel funkcjonalny | wskazanie | źródło aktualnych dowodów | ryzyko indywidualne | brak danych | adresat konsultacji | zgoda i dokumentacja | plan ponownej oceny. Rubryka (10 punktów): klasyfikacja metod 2, PICO i poprawna różnica 2, identyfikacja braków 2, bezpieczny plan konsultacji 2, brak nieuzasadnionych obietnic 2. Krytyczny błąd: wybór parametrów zabiegu pomimo nieustalonej kwalifikacji.
 
+## Pracownia IV. Wyrób, przeznaczenie i zakres deklarowanego efektu
+
+W dokumencie wyrobu należy rozdzielić deklarowane przeznaczenie, informacje o bezpieczeństwie oraz dowody dotyczące określonej populacji i wyniku. Nie wolno utożsamiać zgodności regulacyjnej z potwierdzeniem korzyści dla każdej osoby lub choroby. Rozporządzenie (UE) 2017/745, [art. 7](https://eur-lex.europa.eu/eli/reg/2017/745/oj/eng) [4], zabrania wprowadzających w błąd twierdzeń o funkcji, przeznaczeniu, bezpieczeństwie i działaniu wyrobu. W pracy zawodowej właściwą wersję aktu i przepisy krajowe weryfikuje się dla rzeczywistej sytuacji; ćwiczenie nie stanowi oceny zgodności prawnej wyrobów.
+
+[NCCIH, Magnets for Pain](https://www.nccih.nih.gov/health/magnets-for-pain-what-you-need-to-know) [2] rozróżnia technologie magnetyczne i wskazuje zróżnicowane dowody oraz potencjalne ryzyko w obecności niektórych implantów. Nie wolno wyprowadzać bezpieczeństwa jednej technologii z opisów innej. W [NICE NG226](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations) [1] zalecenie dotyczące określonych metod elektroterapeutycznych, w tym ultradźwięków i laseroterapii, odnosi się do postępowania w chorobie zwyrodnieniowej; nie jest ogólną oceną każdego wykorzystania energii świetlnej i fal dźwiękowych.
+
+### Stacja IV.1. Audyt języka twierdzeń
+
+| Pole w modelu | Dane potrzebne do oceny |
+|---|---|
+| Technologia | Konkretna kategoria i identyfikator |
+| Przeznaczenie | Cel opisany w aktualnym dokumencie |
+| Wskazanie w badaniu | Populacja i porównanie |
+| Wynik | Co mierzono, kiedy i jak |
+| Ryzyko | Ograniczenia, zdarzenia oraz braki danych |
+
+Prowadzący przekazuje fikcyjny plakat „technologia E leczy każdy ból”. Uczestnik powinien wycofać twierdzenie o uniwersalnym działaniu, wyjaśnić brak określonego wskazania oraz wskazać potrzebę weryfikacji dokumentacji i badań. Nie przygotowuje reklamy wyrobu i nie dobiera aparatury. W drugiej rundzie karta zawiera ikonę zgodności, lecz brak właściwego identyfikatora. Sam symbol bez metryki nie potwierdza, że dokument dotyczy prezentowanego urządzenia.
+
+### Stacja IV.2. Sześć przypadków krytycznej oceny
+
+| Karta | Modelowe dane | Kierunek rozwiązania |
+|---|---|---|
+| FZ1 | Badano urządzenie z innym przeznaczeniem niż prezentowane. | Nie przenosić wyniku przez analogię nazwy technologii. |
+| FZ2 | Reklama mówi o zmianie wskaźnika laboratoryjnego, bez informacji o funkcji. | Nie uznawać wskaźnika za dowód korzyści klinicznej. |
+| FZ3 | Broszura miesza obrazowanie USG z terapią ultradźwiękową. | Rozdzielić zastosowania i standardy. |
+| FZ4 | Nie potwierdzono dokumentu dotyczącego konkretnego modelu. | Wstrzymać ocenę, nie uruchamiać urządzenia. |
+| FZ5 | W badaniu nie podano danych o szkodach. | Brak raportowania nie jest zerem zdarzeń. |
+| FZ6 | Model opisuje podejrzenie zagrożenia podczas zajęć. | Zaniechać czynności i uzyskać pomoc adekwatną do sytuacji. |
+
+### Stacja IV.3. Różne mianowniki wyników
+
+W fikcyjnej publikacji 50 osób przydzielono do grupy, 42 mają wynik po okresie obserwacji, a 30 wypełniło ankietę dotyczącą tolerancji. Kompletność wyniku to 84%, ankiety 60%. Nie oznacza to, że 60% osób odniosło korzyść. Brakujące karty tolerancji (20/50) stanowią niewiadomą, nie dowód bezpieczeństwa. Uczestnik określa mianownik każdej informacji i nie przypisuje urządzeniu właściwości, których nie oceniano.
+
+[H5P — wyrób, cel, dowód, STOP](h5p/48_01_wyrob_cel_dowod_stop.h5p): autorskie hotspoty, porównanie obrazów, krótki GIF i trzy zadania z decyzją. Tekstowa alternatywa w tabelach i kartach. Oceniane są zakres twierdzenia, poprawność danych i bezpieczeństwo. Test Moodle i niezależna recenzja pozostają otwarte.
+
 ## 8. Źródła
 
 1. NICE. Osteoarthritis in over 16s: diagnosis and management. NG226. 2022. [Zalecenia](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations).
 2. NCCIH. Magnets for Pain: What You Need To Know. [NIH](https://www.nccih.nih.gov/health/magnets-for-pain-what-you-need-to-know).
 3. NCCIH. Chronic Pain and Complementary Health Approaches: Usefulness and Safety. [NIH](https://www.nccih.nih.gov/health/chronic-pain-and-complementary-health-approaches-usefulness-and-safety).
+
+4. Parlament Europejski i Rada. [Rozporządzenie (UE) 2017/745, art. 7](https://eur-lex.europa.eu/eli/reg/2017/745/oj/eng), EN; odsyłacz do aktu, bez reprodukcji. Źródła ponownie sprawdzone 27.12.2026.
 
 Recenzja przez fizjoterapeutę z kompetencjami w fizykoterapii i próbny import Moodle pozostają otwarte.

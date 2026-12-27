@@ -133,7 +133,7 @@
 - **Moduł 47:** Fizykoterapia – elektroterapia
   - [47.1. Fizykoterapia – elektroterapia – materiał praktyczny](47_1_fizykoterapia_elektroterapia.md) · [H5P](h5p/47_01_cel_dowod_wyrob_stop.h5p) (do recenzji)
 - **Moduł 48:** Fizykoterapia – światłolecznictwo, magnetoterapia i sonoterapia
-  - [48.1. Fizykoterapia – światłolecznictwo, magnetoterapia i sonoterapia – materiał praktyczny](48_1_fizykoterapia_swiatlolecznictwo_magnetoterapia_i_sonoterapia.md) (do recenzji)
+  - [48.1. Fizykoterapia – światłolecznictwo, magnetoterapia i sonoterapia – materiał praktyczny](48_1_fizykoterapia_swiatlolecznictwo_magnetoterapia_i_sonoterapia.md) · [H5P](h5p/48_01_wyrob_cel_dowod_stop.h5p) (do recenzji)
 - **Moduł 49:** Balneologia, hydroterapia, termoterapia i klimatoterapia
   - [49.1. Kwalifikacja, organizacja i ocena bezpieczeństwa](49_1_balneologia_hydroterapia_termoterapia_i_klimatoterapia.md) — szkic do recenzji.
 - **Moduł 50:** Zaopatrzenie ortopedyczne i technologie wspomagające
