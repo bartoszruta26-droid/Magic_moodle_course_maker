@@ -97,3 +97,7 @@ Punktacja: po 1 pkt za określenie źródła, czasu, kontekstu i granicy wniosku
 3. Arthritis UK. [What is a pain diary and how do I start one?](https://versusarthritis.org/news/2023/january/what-is-a-pain-diary-and-how-do-i-start-one), EN. Odsyłacze odczytano 27.12.2026; bez kopiowania grafik.
 4. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/), EN, odczyt 27.12.2026.
 5. WHO. [ICF practical manual, kwalifikatory wykonania i zdolności, s. 41](https://www.who.int/docs/default-source/classification/icf/drafticfpracticalmanual2.pdf#page=41), EN, dokument roboczy 2013, odczyt 27.12.2026. Odsyłacze bez kopiowania grafik lub klasyfikacji.
+
+## Dodatkowy warsztat chronologii
+
+[Trzy daty i jedna decyzja](modul-02/02-01/warsztat-trzy-daty.md) utrwala odróżnienie rozpoczęcia dolegliwości, zaobserwowania obrzęku i kontaktu z opieką. [Odrębny quiz H5P](modul-02/02-01/wywiad.h5p) sprawdza jedną decyzję o zapisie chronologii. Dotychczasowe treści rozdziału i oryginalna animowana infografika pozostają zachowane. Warsztat wykorzystuje wyłącznie fikcyjne karty, nie badanie osób; import i recenzja otwarte.

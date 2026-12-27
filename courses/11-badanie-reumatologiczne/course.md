@@ -20,7 +20,7 @@
 
 ### 2.1. Historia choroby
 
-[Temat i ćwiczenia](2_1_historia_choroby.md) · [Materiały](modul-02/02-01/media.md) · [H5P](modul-02/02-01/chronologia.h5p)
+[Temat i ćwiczenia](2_1_historia_choroby.md) · [Materiały](modul-02/02-01/media.md) · [H5P – mapa historii choroby](modul-02/02-01/chronologia.h5p) · [Warsztat trzech dat](modul-02/02-01/warsztat-trzy-daty.md) · [Quiz H5P](modul-02/02-01/wywiad.h5p)
 
 ### 2.2. Ból zapalny, mechaniczny i neuropatyczny
 
