@@ -184,6 +184,32 @@ Zestaw X i Y ma równą średnią, lecz różną średnią kwadratową. Wynik RM
 
 Uczestnik przygotowuje trzy obliczenia RMS i jedno uzasadnienie różnicy fazy. Druga osoba sprawdza rachunki, oznaczenia oraz zakres wniosku. Przyczyny różnic w rzeczywistych sygnałach biologicznych nie są rozpoznawane podczas tego kursowego ćwiczenia.
 
+## 8.7. Pracownia J — zaokrąglenie a rozdzielczość i niepewność
+
+[OpenStax University Physics 1.6](https://openstax.org/books/university-physics-volume-1/pages/1-6-significant-figures) [11] rozróżnia dokładność, precyzję i zapis cyfr znaczących. [NIST: Measurement Uncertainty](https://www.nist.gov/glossary-term/39291) [12] opisuje niepewność jako pojęcie obejmujące różnorodne składowe, a nie tylko liczbę cyfr w wyniku. W tym ćwiczeniu nie wykonujemy pomiaru: liczby są dokładnymi wartościami matematycznymi, które uczniowie przedstawiają w dwóch formatach.
+
+| Wartość umowna | Do jednego miejsca po przecinku | Do dwóch miejsc po przecinku |
+|---:|---:|---:|
+| 2,41 | 2,4 | 2,41 |
+| 2,44 | 2,4 | 2,44 |
+| 2,46 | 2,5 | 2,46 |
+| 2,49 | 2,5 | 2,49 |
+
+Reguła: zaokrąglamy dodatnie liczby do najbliższej dziesiątej albo setnej, unikając przypadku dokładnie pośrodku. Pierwsze dwie wartości po zaokrągleniu do dziesiątych wyglądają identycznie, choć ich różnica przed zaokrągleniem wynosi 0,03. Dwie środkowe różnią się pierwotnie o 0,02, a w krótszym zapisie o 0,1. To rezultat formatu liczbowego, nie powiększenie fizycznego zjawiska. Zachowaj pierwotne dane i wyraźnie oznacz regułę prezentacji.
+
+Druga karta ma trzy wyniki umownego procesu: 4,21; 4,22; 4,23. Ich średnia wynosi 4,22. Fikcyjna wartość odniesienia to jednak 4,00. Różnica średniej i odniesienia wynosi 0,22, mimo że wyniki są blisko siebie. Przykład obrazuje, czemu powtarzalność nie gwarantuje zgodności z odniesieniem. Nie oszacowano całkowitej niepewności, nie określono właściwości przyrządu i nie ustawiamy rzeczywistych urządzeń.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| BF19 | Równy zapis do dziesiątych uznano za identyczność wartości. | Porównaj liczby przed zaokrągleniem. |
+| BF20 | Różnicę 0,1 uznano za różnicę źródłową. | Zapisz 0,02 dla 2,44 i 2,46. |
+| BF21 | Bliskie wyniki uznano za zgodność z odniesieniem. | Porównaj średnią 4,22 z 4,00. |
+| BF22 | Więcej cyfr nazwano poprawą jakości pomiaru. | Rozdziel format od sprawdzonej jakości pomiaru. |
+| BF23 | Zaokrąglenie nazwano pełnym oszacowaniem niepewności. | Zaznacz brak pozostałych składowych i danych. |
+| BF24 | Fikcyjny przykład ma dowodzić działania urządzenia medycznego. | Nie wykonano pomiaru ani walidacji klinicznej. |
+
+Prowadzący sprawdza rachunki, rozróżnienie formatu i pomiaru oraz uczciwy podpis danych. Wszystkie liczby są wyłącznie dydaktyczne. Wniosek nie dotyczy diagnostyki, parametrów stymulacji ani bezpieczeństwa aparatury podłączanej do człowieka.
+
 ## 9. Źródła
 
 1. OpenStax. University Physics Vol. 2. Ohm's Law. https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law
@@ -199,5 +225,8 @@ Uczestnik przygotowuje trzy obliczenia RMS i jedno uzasadnienie różnicy fazy. 
 
 9. OpenStax. [College Physics 2e, 20.5](https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current), definicja RMS, EN.
 10. OpenStax. [Fizyka dla szkół wyższych. Tom 2, 15.2](https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/15-2-proste-obwody-pradu-zmiennego), pojęcie wartości skutecznej, PL; oba źródła odczytano 27.12.2026. Wyłącznie odsyłacze, nie instrukcja obwodu.
+
+11. OpenStax. [University Physics Volume 1, 1.6 Significant Figures](https://openstax.org/books/university-physics-volume-1/pages/1-6-significant-figures), EN.
+12. NIST. [Measurement Uncertainty](https://www.nist.gov/glossary-term/39291), EN. Oba odsyłacze odczytano 27.12.2026.
 
 Dostęp 24.12.2026; nowe odsyłacze odczytano 27.12.2026. Recenzja specjalistyczna i próba importu Moodle pozostają konieczne.
