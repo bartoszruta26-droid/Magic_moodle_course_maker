@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::PULM_03_03_FORM_KONTUR_DOMKNIECIE_01::Co oznacza Z w modelu {
+=Jawnie narysowane znaki#Z opisuje źródło.
+~Wszystkie możliwe domknięcia#To hipotezy.
+~Wrażenia uczestnika#Nie oceniamy percepcji.
+}
+
+::PULM_03_03_FORM_KONTUR_DOMKNIECIE_02::Cztery narożniki bez łączników. Co można powiedzieć {
+=Mogą sugerować obrys, którego nie narysowano w całości#Dane i interpretacja są różne.
+~Obrys jest na pewno pełny#Brak łączników.
+~Nie istnieją żadne znaki#Narożniki istnieją.
+}
+
+::PULM_03_03_FORM_KONTUR_DOMKNIECIE_03::Czy na podstawie równej liczby znaków można ustalić identyczny układ {
+=Nie#Rozmieszczenie może się różnić.
+~Tak zawsze#Liczba nie opisuje relacji.
+~Tak, gdy to narożniki#Kształt lokalny nie ustala układu.
+}
+
+::PULM_03_03_FORM_KONTUR_DOMKNIECIE_04::Pole puste zgodnie z deklaracją oznacza {
+=Potwierdzony brak narysowanego elementu w polu#Stan jest jawnie określony.
+~Ukrytą kreskę na pewno#Nie ma takiej podstawy.
+~Nieznany stan pola#Nie jest niedostępne.
+}
+
+::PULM_03_03_FORM_KONTUR_DOMKNIECIE_05::Pole zasłonięte bez informacji o treści oznacza {
+=Stan niedostępny#Nie znamy treści.
+~Na pewno pusty obszar#Brak widoczności nie dowodzi pustki.
+~Na pewno narysowaną kreskę#Nie znamy treści.
+}
+
+::PULM_03_03_FORM_KONTUR_DOMKNIECIE_06::Hipoteza o prostej linii przy niewidocznym środku {
+=Jest możliwą interpretacją#Nie jest potwierdzonym faktem.
+~Jest narysowaną linią#Nie widzimy środka.
+~Jest dowodem braku kreski#Hipoteza nie rozstrzyga.
+}
+
+::PULM_03_03_FORM_KONTUR_DOMKNIECIE_07::Dwie konkurencyjne hipotezy bez danych rozstrzygających {
+=Pozostają nierozstrzygnięte#Nie ma podstawy do wyboru.
+~Prawdziwa jest prostsza#Prostota nie dowodzi prawdy.
+~Obie stają się faktami#Hipotezy nie są danymi.
+}
+
+::PULM_03_03_FORM_KONTUR_DOMKNIECIE_08::Zmiana podpisu przy identycznym rysunku zmienia {
+=Interpretację opisu, nie fizyczny zapis#Podpis jest osobnym elementem informacji.
+~Liczbę narysowanych kresek#Znaki są identyczne.
+~Stan wszystkich luk#Brak nowej informacji o lukach.
+}
+
+::PULM_03_03_FORM_KONTUR_DOMKNIECIE_09::Dodano jeden łącznik do niepełnego obrysu {
+=Potwierdzono jeden nowy element#Zmiana dotyczy konkretnego odcinka.
+~Udowodniono pełne domknięcie#Pozostałe połączenia nie są potwierdzone.
+~Nie zmieniono rysunku#Dodano kreskę.
+}
+
+::PULM_03_03_FORM_KONTUR_DOMKNIECIE_10::Dwa połączenia narysowane, jedno puste, jedno zasłonięte {
+=Nie potwierdzono całego narysowanego obrysu#Trzy statusy są odmienne.
+~Obrys jest narysowany w całości#Istnieje potwierdzona przerwa.
+~Wszystkie luki są puste#Jedno pole jest niedostępne.
+}
+
+::PULM_03_03_FORM_KONTUR_DOMKNIECIE_11::Czy wspólna nazwa ramka gwarantuje identyczny rysunek {
+=Nie#Nazwa nie wyznacza materialnego zapisu.
+~Tak zawsze#Możliwe są odmienne znaki.
+~Tak, jeśli nazwa jest krótka#Długość nazwy nie rozstrzyga.
+}
+
+::PULM_03_03_FORM_KONTUR_DOMKNIECIE_12::Co oceniamy w tej lekcji {
+=Rozróżnienie danych i hipotez na kartach#To ćwiczenie opisu informacji.
+~Sprawność wzroku uczestnika#Nie testujemy percepcji.
+~Zdolność do rozpoznania choroby#Zadanie nie jest kliniczne.
+}
