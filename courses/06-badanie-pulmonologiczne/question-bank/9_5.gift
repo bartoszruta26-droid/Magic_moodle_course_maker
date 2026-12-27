@@ -1,0 +1,71 @@
+::PULM_9_5_UCIECIE_01::E odnotowano w dniu 4 dokładnie. Co oznacza indeks 4? {
+=Moment zdarzenia#To dokładne E w modelu.
+~Koniec bez E#E wystąpiło.
+~Brak zapisu#Moment jest podany.
+}
+
+::PULM_9_5_UCIECIE_02::Brak E do dnia 4, koniec obserwacji. Co wiemy? {
+=E nie nastąpiło do dnia 4#Zachowujemy częściową informację.
+~E nastąpiło w dniu 4#Koniec obserwacji nie jest E.
+~E nigdy nie nastąpi#Dalszy czas nieznany.
+}
+
+::PULM_9_5_UCIECIE_03::Dwie karty mają ostatni indeks 4, jedna E druga ucięcie. Czy ich status jest taki sam? {
+=Nie#Znane są dwa różne statusy.
+~Tak#Równe indeksy nie oznaczają równych statusów.
+~Nie da się odczytać statusów#Statusy są jawne.
+}
+
+::PULM_9_5_UCIECIE_04::Czy średnia indeksów końcowych wszystkich kart jest średnią czasów do E? {
+=Nie, część to ucięcia#Nie znamy dokładnego czasu E uciętych kart.
+~Tak zawsze#Indeks może oznaczać koniec obserwacji.
+~Tak, jeśli wszystkie liczby dodatnie#Znak liczby nie rozstrzyga.
+}
+
+::PULM_9_5_UCIECIE_05::Brak E do 2 i obecność w 5, brak zapisów pomiędzy, stan nieodwracalny. Co wynika? {
+=E wystąpiło po 2 i do 5#Znamy przedział pierwszego E.
+~E dokładnie w 5#Nie znamy momentu dokładnego.
+~E nie wystąpiło#W 5 stan E był obecny.
+}
+
+::PULM_9_5_UCIECIE_06::Brak jakiegokolwiek zapisu oznacza ucięcie w dniu zero? {
+=Nie, zakres jest nieustalony#Brak karty nie mówi o dniu obserwacji.
+~Tak#Nie znamy początku ani końca.
+~Tak, jeśli brak E#Brak E nie został stwierdzony.
+}
+
+::PULM_9_5_UCIECIE_07::Karta ucięta w dniu 2. Jaki status w dniu 6? {
+=Nieustalony#Obserwacja nie sięga dnia 6.
+~Na pewno bez E#Brak E znano do 2.
+~Na pewno z E#Nie ma potwierdzenia E.
+}
+
+::PULM_9_5_UCIECIE_08::Dwa katalogi mają tyle samo potwierdzonych E, lecz różny czas obserwacji. Czy ich pełne historie są równe? {
+=Nie wiadomo#Dalsze statusy mogą się różnić.
+~Na pewno tak#Brak informacji.
+~Na pewno nie#Różnica nie jest ustalona.
+}
+
+::PULM_9_5_UCIECIE_09::Opis rozpoczęty i opis zakończony w tym samym dniu to identyczna definicja E? {
+=Nie#To różne zdarzenia.
+~Tak#Definicje są odmienne.
+~Tak, jeśli ten sam indeks#Indeks nie zmienia definicji.
+}
+
+::PULM_9_5_UCIECIE_10::Trzy potwierdzone E, jedna karta bez E, jedna nieustalona. Ile E znamy na pewno? {
+=Trzy#Tylko trzy są potwierdzone.
+~Cztery#Nieustalona nie jest E.
+~Pięć#Brak E nie jest E.
+}
+
+::PULM_9_5_UCIECIE_11::Czy ucięty wpis można zastąpić wymyślonym dokładnym E? {
+=Nie#Hipoteza nie jest obserwacją.
+~Tak zawsze#Brakuje ustalenia.
+~Tak, jeśli wartość większa#Warunek zgodności nie potwierdza zdarzenia.
+}
+
+::PULM_9_5_UCIECIE_12::Co należy zachować obok indeksu w raporcie? {
+=Definicję E, status i zakres obserwacji#Tak, określają znaczenie liczby.
+~Wyłącznie średnią#Suma gubi status.
+~Domysł dalszego przebiegu#Domysł nie jest ustaleniem.
+}
