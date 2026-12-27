@@ -180,6 +180,32 @@ Prowadzący ocenia sześć kart (12 punktów), obliczenia (4), rozpoznanie ogran
 [1]: https://www.nice.org.uk/guidance/ng204/chapter/Recommendations
 [9]: https://cdn.who.int/media/docs/default-source/mca-documents/child/standards-for-improving-the-quality-of-care-for-children-and-young-adolescents-in-health-facilities--policy-brief.pdf#page=6
 
+## Pracownia Q–S — przestrzeń zabawy i odpowiedzialność organizacyjna
+
+Przyjazny dzieciom gabinet może wykorzystywać materiały do zabawy, odpoczynku lub uczenia się, jeśli sposób ich udostępniania odpowiada potrzebom dzieci i zasadom bezpieczeństwa. [WHO, standard 8.3][10] wskazuje na dostosowane do wieku wyposażenie również w obszarze zabawy i uczenia się. [CDC, Isolation Precautions, IV.F.4–5][11] zwraca uwagę na potrzebę właściwych procedur dotyczących wspólnych zabawek i wyposażenia elektronicznego. Są to międzynarodowe i amerykańskie przykłady organizacji, nie polska norma sanitarna. W warsztacie nie zajmujemy się rzeczywistymi zabawkami, nie dobieramy metod czyszczenia ani środków chemicznych; kontrolujemy wyłącznie czytelność fikcyjnego podziału odpowiedzialności.
+
+### Stacja Q. Karta zasobów poczekalni
+
+Uczestnik otrzymuje umowny wykaz materiałów do zabawy oraz informację, że dla jednego elementu nie odnotowano statusu przygotowania. Wskazuje brak potwierdzenia, nie rozstrzyga stanu higienicznego. Proponuje dostępny sposób informacji o możliwości korzystania z zasobów i zasadach obowiązujących w modelu. Nie przemienia propozycji w rzeczywistą procedurę.
+
+### Stacja R. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| GP31 | Materiał zapewnia aktywność, lecz jego status przygotowania jest nieznany. | Oznaczyć brak potwierdzenia; właściwa rola ocenia gotowość. |
+| GP32 | Inwentarz nie rozróżnia materiałów współdzielonych i osobistych. | Wskazać ograniczenie klasyfikacji, nie zgadywać statusu. |
+| GP33 | Informacja o zasadach jest niedostępna dla dziecka. | Przewidzieć odpowiedni tekst lub inną zrozumiałą formę. |
+| GP34 | W modelu dziecko nie chce korzystać z zabawy. | Uszanować preferencję, nie traktować aktywności jako warunku opieki. |
+| GP35 | Dwie role przypisują sobie nawzajem odpowiedzialność za zasób. | Rozpoznać brak uzgodnienia i przekazać do wyjaśnienia. |
+| GP36 | Fikcyjna karta zawiera opis uszkodzenia wyposażenia. | Nie deklarować jego gotowości, nie podejmować naprawy. |
+
+### Stacja S. Sprawdzenie
+
+Dla każdej karty wskaż rodzaj bariery, faktyczny status i właściwe pytanie do odpowiedzialnej osoby. Przyznaj po dwa punkty za sześć kart i cztery za ograniczenia. Ocena nie zatwierdza rzeczywistej przestrzeni. Dotychczasowy H5P pozostaje powiązany z mapą gabinetu; tekstowe rozszerzenie pozwala pracować bez animacji.
+
+[10]: https://cdn.who.int/media/docs/default-source/mca-documents/child/standards-for-improving-the-quality-of-care-for-children-and-young-adolescents-in-health-facilities--policy-brief.pdf#page=8
+[11]: https://www.cdc.gov/infection-control/hcp/isolation-precautions/summary-recommendations.html
+
 ## Źródła
 
 1. NICE. [NG204: Babies, children and young people's experience of healthcare](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
@@ -195,5 +221,8 @@ Prowadzący ocenia sześć kart (12 punktów), obliczenia (4), rozpoznanie ogran
 8. NICE. [NG204 Visual summary: My healthcare experience checklist](https://www.nice.org.uk/guidance/ng204/resources/visual-summary-pdf-9204587245#page=1), EN, odsyłacz do infografiki wydawcy, bez reprodukcji.
 
 9. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities – policy brief, standard 2.3](https://cdn.who.int/media/docs/default-source/mca-documents/child/standards-for-improving-the-quality-of-care-for-children-and-young-adolescents-in-health-facilities--policy-brief.pdf#page=6), 2018, EN.
+
+10. WHO. [Policy brief, standard 8.3][10], EN.
+11. CDC. [Isolation Precautions: Summary of Recommendations, IV.F.4–5][11], EN.
 
 Odczytano 27.12.2026; odsyłacze bez reprodukcji dokumentów.
