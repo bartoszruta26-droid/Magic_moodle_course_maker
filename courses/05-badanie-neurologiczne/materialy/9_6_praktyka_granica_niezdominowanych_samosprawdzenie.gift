@@ -1,0 +1,71 @@
+::NEURO_FORM_9_6_PARETO_01::A ma profil 5 i 4, B ma 5 i 3. Co wynika? {
+=A dominuje B#Jedno pole jest równe, drugie większe.
+~B dominuje A#Porównanie odwrócono.
+~Są identyczne#Drugie pole różni się.
+}
+
+::NEURO_FORM_9_6_PARETO_02::A ma 6 i 2, B ma 2 i 6. Co wynika? {
+=Brak dominacji w obie strony#Przewagi się krzyżują.
+~A dominuje B#A traci w drugim polu.
+~Profile identyczne#Sumy równe nie są profilami.
+}
+
+::NEURO_FORM_9_6_PARETO_03::Dwie karty mają identyczne pola. Co zachować? {
+=Oba identyfikatory#Profil nie dowodzi identyczności obiektów.
+~Tylko pierwszą kartę#Nie uzasadniono usunięcia.
+~Tylko ostatnią kartę#Kolejność nie rozstrzyga tożsamości.
+}
+
+::NEURO_FORM_9_6_PARETO_04::Dodano kartę dominującą starą kartę. Co się zmieniło? {
+=Relacja w nowym katalogu#Zakres katalogu uległ zmianie.
+~Automatycznie pola starej karty#Nie skorygowano źródłowych pól.
+~Kierunek cech#Kierunki pozostają umowne.
+}
+
+::NEURO_FORM_9_6_PARETO_05::Co oznacza równa suma dwóch różnych profili? {
+=Remis jednej konwencji#Suma traci rozkład.
+~Tożsamość obu cech#Pola mogą różnić się.
+~Ścisła dominacja#Ścisła dominacja wymaga przewagi bez straty.
+}
+
+::NEURO_FORM_9_6_PARETO_06::Przy dodatnich wagach dominująca karta ma jaki wynik? {
+=Ściśle wyższy od zdominowanej#Co najmniej jedna przewaga daje dodatni wkład.
+~Zawsze równy#Ścisła przewaga wyklucza remis.
+~Zawsze niższy#Dodatnie wagi zachowują kierunek.
+}
+
+::NEURO_FORM_9_6_PARETO_07::Czy wszystkie niezdominowane profile muszą wygrywać jakąś dodatnią sumę? {
+=Nie#Stacja czwarta jest kontrprzykładem.
+~Tak zawsze#W nie maksymalizuje sumy.
+~Tylko przy równych wagach#Równe wagi też nie wystarczą.
+}
+
+::NEURO_FORM_9_6_PARETO_08::Czy profil między dwoma kartami należy do skończonego katalogu? {
+=Tylko jeśli jest zapisany#Nie zakładamy ciągłości.
+~Zawsze#Nie dopisuj wariantów.
+~Nigdy#Może być oddzielną kartą.
+}
+
+::NEURO_FORM_9_6_PARETO_09::Nieznane pole należy zapisać jako co? {
+=Brak informacji#Zachowaj niepewność.
+~Zero#Zero to wartość.
+~Średnią pozostałych#Średnia byłaby nowym założeniem.
+}
+
+::NEURO_FORM_9_6_PARETO_10::Która relacja wymaga porównania w przyjętym kierunku każdej cechy? {
+=Dominacja#Kierunek jest częścią definicji.
+~Sama kolejność nazw#Nazwy nie mówią o cechach.
+~Liczba identyfikatorów#Liczność nie określa przewag.
+}
+
+::NEURO_FORM_9_6_PARETO_11::Co może zmienić granicę bez zmiany dawnych pól? {
+=Zmiana zakresu katalogu#Nowa karta może dominować dawną.
+~Jedynie nowy kolor papieru#Kolor nie jest ustaloną cechą.
+~Zmiana kolejności wydruku#Kolejność nie zmienia relacji.
+}
+
+::NEURO_FORM_9_6_PARETO_12::Najlepszy raport o konflikcie cech zawiera co? {
+=Zakres, kierunki i odrębne przewagi#To zachowuje informację i ograniczenia.
+~Jeden automatyczny ranking#Ranking wymaga konwencji.
+~Wymyślony przelicznik#Nie dopisuj nieuzgodnionych wag.
+}
