@@ -175,6 +175,27 @@ Fikcyjny projekt zawiera zdanie: „Czy wykłady i ćwiczenia były jasne i zach
 
 [W3C WAI – Grouping Controls](https://www.w3.org/WAI/tutorials/forms/grouping/) [15] przedstawia znaczenie logicznego i semantycznego powiązania grup opcji. W przyszłym pilotażu należy sprawdzić, czy osoba korzystająca z klawiatury i czytnika ekranu może zrozumieć pełne pytanie, wybrać opcję lub ją pozostawić, a następnie odczytać status zapisu. Nie zmieniamy konfiguracji platformy, nie oceniamy rzeczywistych studentów i nie deklarujemy przeprowadzenia próby. Dotychczasowy H5P pozostaje powiązany z warsztatem mianowników, nowe karty stanowią pomoc tekstową. 
 
+## 12. Pytanie warunkowe a brak odpowiedzi
+
+W projektowanym autorskim Feedback można ograniczyć pytania do sytuacji znanych uczestnikowi. [MoodleDocs 5.3, Dependence item and Dependence value](https://docs.moodle.org/503/en/Building_Feedback#Dependence_item_and_Dependence_value) [14] opisuje zależność między odpowiedzią na wcześniejsze pytanie i wyświetleniem kolejnego pytania. Nie oznacza to, że każda wersja lub konfiguracja zachowuje identyczny stan po zmianie wcześniejszej odpowiedzi. [W3C WAI, Multi-page Forms](https://www.w3.org/WAI/tutorials/forms/multi-page/) [16] przedstawia organizację formularza wieloetapowego i informowanie o postępie, także gdy liczba etapów zależy od odpowiedzi. Zależność nie może zmuszać do ujawnienia przekonań religijnych.
+
+### Stacja D. Projekt ścieżek
+
+W syntetycznej ankiecie pytanie A brzmi: „Czy korzystałeś/aś z ćwiczenia porównywania argumentów?”. Tylko przy odpowiedzi twierdzącej projekt przewiduje dodatkowe, dobrowolne pytanie o czytelność materiału. Przy odpowiedzi przeczącej warunkowego pytania nie oceniamy. Przy pominięciu A nie przypisujemy odpowiedzi „nie”. Po zmianie odpowiedzi wstecz przyszła próba powinna wykazać, czy wcześniejsza odpowiedź zależna pozostaje w zapisanych danych. Celem jest odróżnienie stanów, nie automatyczne usuwanie historycznych zapisów.
+
+| Karta | Dane modelowe | Weryfikacja |
+|---|---|---|
+| QF7 | Wybrano „tak”, lecz pytanie zależne niewidoczne. | Sprawdzić warunek, bez uznawania tego za rezygnację. |
+| QF8 | Wybrano „nie”; pytanie zależne pominięto. | Oznaczyć brak zastosowania, nie zero na skali. |
+| QF9 | Pytanie A pozostawiono puste. | Nie utożsamiać braku odpowiedzi z przeczeniem. |
+| QF10 | Zmieniono odpowiedź z „tak” na „nie”. | Sprawdzić zachowanie wcześniejszego zapisu i raportu. |
+| QF11 | Licznik postępu nie uwzględnia zmiany ścieżki. | Zweryfikować czytelną informację o etapie. |
+| QF12 | Brak odpowiedzi warunkowej obniża ocenę. | Oddzielić dobrowolną ewaluację od zaliczenia. |
+
+### Stacja E. Rachunek zakresu
+
+W 30 fikcyjnych formularzach 18 wskazuje korzystanie z ćwiczenia, 9 niekorzystanie, a 3 nie zawierają odpowiedzi. Na pytanie warunkowe odpowiedziało 12 spośród 18 uprawnionych do jego wyświetlenia; kompletność tej ścieżki wynosi 12/18 = 66,7%, a nie 12/30 jako miara wykonania pytania warunkowego. Względem wszystkich formularzy 12/30 = 40% zawiera odpowiedź. Uczestnik opisuje oba mianowniki. To model testu, nie rzeczywista konfiguracja Moodle. Dotychczasowy H5P pozostaje materiałem o interpretacji wskaźników.
+
 ## Źródła
 
 1. MoodleDocs. [Survey activity](https://docs.moodle.org/403/en/Survey_activity).
@@ -197,5 +218,7 @@ Fikcyjny projekt zawiera zdanie: „Czy wykłady i ćwiczenia były jasne i zach
 
 14. MoodleDocs. [Building Feedback 5.3](https://docs.moodle.org/503/en/Building_Feedback), EN.
 15. W3C WAI. [Grouping Controls](https://www.w3.org/WAI/tutorials/forms/grouping/), EN. Pozycje 14–15 sprawdzono 27.12.2026.
+
+16. W3C WAI. [Multi-page Forms](https://www.w3.org/WAI/tutorials/forms/multi-page/), EN, odczyt 27.12.2026.
 
 Źródła sprawdzone 24–27.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
