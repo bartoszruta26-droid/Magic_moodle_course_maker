@@ -113,6 +113,33 @@ Zespół sporządza trzy osobne pola: liczba materiałów, liczba wersji dokumen
 
 [Interaktywny H5P do pilotażu](h5p/05_03_cztery_pola_raportu_mikrobiologicznego.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela i opis §§7–8. Content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle. Pakiet nie opisuje wykonywania hodowli, pozyskiwania materiałów ani procedury laboratoryjnej.
 
+## 10. Pracownia szósta — krytyczny odczyt wielocelowego raportu
+
+[CDC: Testing and Respiratory Viruses](https://www.cdc.gov/respiratory-viruses/prevention/testing.html) [7] omawia różnice między badaniami antygenowymi i molekularnymi oraz możliwość wyniku niewykrywającego wirusa mimo zakażenia. [CDC: Multiplex Tests](https://www.cdc.gov/flu/hcp/testing-methods/flu-covid19-detection.html) [8] opisuje badania obejmujące kilka wskazanych celów i potrzebę ostrożnej interpretacji wyników ujemnych. Nie wynika z tego, że każdy test obejmuje wszystkie możliwe czynniki chorobowe. Wprowadzone poniżej symbole są sztucznymi etykietami, nie nazwami drobnoustrojów. Nie wykonujemy żadnych procedur laboratoryjnych, nie pobieramy materiału, nie zlecamy powtórzeń i nie podejmujemy decyzji o leczeniu lub izolacji.
+
+Prowadzący przekazuje trzy fikcyjne raporty opisujące cele A, B i C. Jednostką analizy jest **pole raportu**, a nie osoba ani rozpoznanie. Oznaczenia: W = wykryto, N = nie wykryto, X = wynik nieoznaczalny, P = poza zakresem. Dwa ostatnie statusy nie są wynikami ujemnymi. Nawet status N odnosi się do określonej metody, czasu i celu badania; nie jest ogólnym potwierdzeniem braku zakażenia.
+
+| Raport | Cel A | Cel B | Cel C |
+|---|---|---|---|
+| DEMO-A | W | N | P |
+| DEMO-B | N | X | P |
+| DEMO-C | N | N | W |
+
+W dziewięciu polach znajdują się dwa W, cztery N, jedno X i dwa P. Udział pól z oznaczeniem W wśród sześciu pól z rozstrzygniętym wynikiem wynosi 2/6 = 33,3%; udział wśród wszystkich dziewięciu rubryk wynosi 2/9 ≈ 22,2%. Nie są to dane rzeczywistych badań ani wskaźnik częstości zakażeń. Pól nie można bez uzasadnienia traktować jako niezależnych osób. W razie decyzji klinicznej wątpliwości rozstrzyga właściwy zespół, nie uczestnik warsztatu.
+
+## 11. Pracownia siódma — korekta komunikatu
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| BM7 | Cel spoza zakresu nazwano ujemnym. | Oznaczyć brak badania tego celu. |
+| BM8 | Wynik nieoznaczalny uznano za niewykrycie. | Zachować dokładny status i ograniczenie. |
+| BM9 | Dwa pola W przedstawiono jako dwie osoby chore. | Wskazać jednostkę zliczania i brak danych osobowych. |
+| BM10 | Spodziewano się, że jeden wynik wykluczy wszystkie zakażenia oddechowe. | Rozróżnić zakres testu i kontekst kliniczny. |
+| BM11 | Wynik N uznano za bezwarunkową podstawę odwołania środków ochrony. | Nie decydować samodzielnie; właściwe procedury i uprawniony zespół. |
+| BM12 | Nagłe ciężkie pogorszenie w trakcie oczekiwania na opis. | W rzeczywistej sytuacji zapewnić pilną pomoc, bez zwłoki. |
+
+Student przygotowuje notatkę z trzema polami: metoda i zakres, dokładny status, ograniczenie wnioskowania. Nie przypisuje samodzielnie przyczyny objawu ani dalszego leczenia. Drugi czytelnik kontroluje sumy i mianowniki. W ocenie zalicza się poprawność opisów, rachunków i bezpieczeństwo. Zachowany animowany H5P dotyczy metadanych raportu, nie zastępuje nowej pracowni.
+
 ## Bibliografia
 
 1. Miller JM, et al. IDSA/ASM 2024 Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases. Clin Infect Dis. 2024;ciae104. [IDSA](https://www.idsociety.org/practice-guideline/laboratory-diagnosis-of-infectious-diseases).
@@ -122,5 +149,8 @@ Zespół sporządza trzy osobne pola: liczba materiałów, liczba wersji dokumen
 5. CDC. Tuberculosis Infection Control. [CDC](https://www.cdc.gov/tb-healthcare-settings/hcp/infection-control/).
 
 6. WHO. [Laboratory Quality Stepwise Implementation: Checklist Information Management](https://extranet.who.int/lqsi/checklist/14), EN; dostęp 27.12.2026. Ponownie odczytano [1].
+
+7. CDC. [Testing and Respiratory Viruses](https://www.cdc.gov/respiratory-viruses/prevention/testing.html), EN.
+8. CDC. [Multiplex Tests to Detect Influenza, SARS-CoV-2, and RSV](https://www.cdc.gov/flu/hcp/testing-methods/flu-covid19-detection.html), EN. Oba odsyłacze odczytano 27.12.2026.
 
 Źródła sprawdzone 23.12.2026. Materiały fikcyjne; niezależna recenzja kliniczna i import Moodle pozostają otwarte.
