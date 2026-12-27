@@ -26,3 +26,19 @@ Zespół tworzy przekazanie z czterech rubryk z teorii. W pierwszej próbie nie 
 | F | W karcie pojawia się niepotrzebna prywatna informacja. | Pomiń ją w modelowym przekazaniu i uzasadnij minimalizację. |
 
 Na koniec otwórz [H5P](koordynacja.h5p). Jeśli animacja lub interakcja są niedostępne, wykonaj powyższe zadania w tekście.
+
+
+## Stacja D. Rozbieżne listy bez zmiany leczenia
+
+Rozdaj trzy papierowe karty z tabeli z rozdziału. Uczestnik przygotowuje zestawienie A, B, C i D, ale nie rozstrzyga, który symbol „należy przyjmować”. Dopisz tylko źródło, datę, różnicę i odpowiedzialność za wyjaśnienie. Współuczestnik sprawdza, czy odtworzył wszystkie pozycje i czy nie dopisał własnej rekomendacji. 
+     
+| Karta | Modelowy problem | Zadanie |
+|---|---|---|
+| G | Produkt B występuje tylko na starszej liście. | Zaznacz różnicę, nie polecaj odstawienia ani użycia. |
+| H | Produkt C pojawia się na wypisie; brak uzasadnienia w dostępnym fragmencie. | Przekaż pytanie, nie kwalifikuj zmiany jako błędnej. |
+| I | Osoba zgłasza dodatkowy produkt D. | Zachowaj relację i źródło, nie wprowadzaj leczenia. |
+| J | Pytanie wysłano, brak potwierdzenia odbioru. | Rozróżnij przekazanie i wyjaśnienie. |
+| K | Odbiorca sądzi, że uzyskał zmianę zaleceń. | Popraw komunikat o statusie i zasadach właściwej konsultacji. |
+| L | W dokumencie znalazły się zbędne dane osobiste. | Pomiń je w modelowym przekazaniu. |
+
+Zadania są fikcyjne. Nie przyjmujemy leków, nie modyfikujemy rzeczywistych list i nie kontaktujemy się z rzeczywistymi specjalistami. 

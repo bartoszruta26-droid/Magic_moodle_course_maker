@@ -7,3 +7,5 @@
 - [AHRQ – Handoff](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html) oraz [Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) (EN): oficjalna pracownia z przykładami filmowymi. Odszukaj w materiale kolejność nadania, odtworzenia i potwierdzania; jeżeli film niedostępny, użyj opisu tekstowego.
 
 Weryfikacja odsyłaczy: 27.12.2026. Zewnętrzne źródła są linkowane, nie kopiowane; nie potwierdzono swobodnej redystrybucji ich filmów i grafik. Autor własnych zasobów: opracowanie dydaktyczne kursu. Brak danych realnych osób. Recenzja kliniczna i test Moodle pozostają otwarte.
+
+- [WHO – Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9) i [AHRQ – MATCH toolkit](https://www.ahrq.gov/patient-safety/settings/hospital/match/intro.html): porównaj modelowe listy bez zmiany zaleceń. Odsyłacze EN odczytano 27.12.2026.

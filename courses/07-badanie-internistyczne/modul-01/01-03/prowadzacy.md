@@ -14,3 +14,8 @@ Cele: uczestnik odróżnia informację od luki, dostarczenie od przyjęcia odpow
 | F | Ująć tylko fikcyjne dane istotne dla zadania. |
 
 Za każdą kartę przyznaj po jednym punkcie za rozpoznanie problemu i za właściwe uzasadnienie, maksymalnie 12. Błąd kompetencyjny wymaga omówienia niezależnie od punktacji. Zakończ omówieniem jawnych luk, nie oceniaj zdrowia ani doświadczeń prywatnych. Prowadzący weryfikuje materiał z lekarzem internistą przed wykorzystaniem do szkolenia związanego z praktyką kliniczną. Nie jest to egzamin państwowy.
+
+
+## Klucz do stacji D
+
+G–I: wskazać konkretne różnice i źródła, żadnej rekomendacji terapeutycznej. J: brak potwierdzenia pozostaje otwartą sprawą. K: wyjaśnić, że zgłoszenie pytania nie jest decyzją kliniczną. L: uzasadnić minimalny zakres danych i wyznaczyć właściwy kanał. Ocena rozszerzenia: po jednym punkcie za rozpoznanie błędu i uzasadnienie granicy wniosku (12 pkt); nie zmienia wcześniejszej punktacji stacji A–C. Krytyczny błąd to samodzielna zmiana leczenia. 

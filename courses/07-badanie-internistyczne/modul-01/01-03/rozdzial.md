@@ -49,12 +49,37 @@ Fikcyjna osoba ma wypis, starszą notatkę konsultacyjną oraz własną listę p
 
 Najczęstsze błędy: przepisanie nieaktualnej wersji dokumentu, nieuwzględnienie relacji osoby, pomylenie wysłania wiadomości z jej przyjęciem, udzielenie odpowiedzi w imieniu specjalisty bez upoważnienia. W pracowni ocenimy, czy student zachował granice odpowiedzialności, pisząc notatkę dla symulowanego zespołu.
 
+
+### Przekazanie planu leczenia a uzgodnienie dokumentów
+
+W internie szczególnie istotne jest zachowanie ciągłości informacji dotyczących leków. Pacjent może mieć kilka list: własną, z poprzedniej konsultacji, z wypisu, a także informację o produktach dostępnych bez recepty. Nie wszystkie źródła opisują ten sam okres. [WHO: Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9) [4] wskazuje, że przejścia między miejscami opieki zwiększają ryzyko niezamierzonych rozbieżności. [AHRQ MATCH](https://www.ahrq.gov/patient-safety/settings/hospital/match/intro.html) [5] rozróżnia gromadzenie historii aktualnie stosowanych leków, porównanie z udokumentowanymi zleceniami oraz rozstrzygnięcie rozbieżności przez właściwego klinicystę. Nie jest to zadanie, które student wykonuje na prawdziwym pacjencie, i nie uprawnia do zmieniania leczenia na podstawie listy.
+
+Rozbieżność może być zamierzona, na przykład gdy właściwy zespół kliniczny zmienił plan, albo być skutkiem niepełnego zapisu. Nie wolno samodzielnie wybierać jednej wersji wyłącznie dlatego, że jest nowsza. Należy sprawdzić, co dokument rzeczywiście oznacza, do jakiego okresu się odnosi, czy ma właściwy status oraz kto wyjaśni pytanie. Nie należy też uznawać niezmienionego wpisu za dowód aktualności. W dokumentacji dydaktycznej użyjemy wyłącznie neutralnych oznaczeń A, B i C, bez nazw rzeczywistych leków, dawek i instrukcji stosowania.
+
+| Rodzaj dokumentu | Modelowe dane | Co wymaga weryfikacji |
+|---|---|---|
+| Lista sprzed hospitalizacji | A i B | Data i aktualność źródła |
+| Wypis | A i C | Czy różnica wynika z udokumentowanej decyzji? |
+| Relacja osoby | „Mam jeszcze produkt D, którego nie ma w wypisie” | Jakie informacje osoba przekazała odpowiedniemu zespołowi? |
+| Odpowiedź zespołu | Rozbieżność przyjęta do weryfikacji | Czy wyjaśniono i przekazano właściwy plan? |
+
+Na podstawie tabeli można stwierdzić, że listy różnią się zawartością. Nie oznacza to, że B należy odstawić, C rozpocząć, a D dodać do terapii. Takich decyzji nie podejmuje kursant. W sytuacji faktycznego problemu pacjent powinien uzyskać wyjaśnienie od odpowiedniego lekarza lub farmaceuty, a jeśli wystąpi bezpośrednie zagrożenie zdrowia, właściwa pomoc nie może czekać na komplet dokumentacji.
+
+### Odpowiedzialność za zrozumiałą informację
+
+Działania koordynacyjne nie powinny sprowadzać osoby do listy danych. [AHRQ – TeamSTEPPS, Communication tools](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html) [6] odróżnia weryfikację informacji przekazywanej członkowi zespołu od sprawdzenia, czy wyjaśnienie było zrozumiałe dla pacjenta i bliskich. W ćwiczeniu nie tworzymy zaleceń klinicznych. Przygotowujemy wyłącznie prosty komunikat o tym, że pytanie zostało przekazane właściwej osobie, a nie że decyzja została podjęta. Miarą poprawności jest możliwość odtworzenia sensu komunikatu, nie posłuszeństwo czy zdolności językowe odbiorcy.
+
+Przy odmowie ujawniania informacji lub potrzebie wsparcia językowego należy uszanować prywatność i zgłosić potrzebę właściwego sposobu komunikowania. Nie należy korzystać z przypadkowych nieuprawnionych osób jako tłumaczy szczegółów medycznych. W rzeczywistej opiece dobór kanału i zakresu danych podlega lokalnym zasadom oraz potrzebom osoby.
+
 ## Praktyka i utrwalenie
 
-Przejdź do [trzech stacji i sześciu kart](praktyka.md), a następnie użyj [interaktywnej mapy ciągłości](koordynacja.h5p). Zadania pozwalają oceniać jakość przekazania informacji, a nie wykonywać rzeczywiste konsultacje. W razie realnego nagłego pogorszenia zdrowia nie stosuj ćwiczenia zamiast pomocy medycznej; w Polsce w sytuacji zagrożenia życia wezwij pomoc 112 lub 999.
+Przejdź do [czterech stacji i dwunastu kart](praktyka.md), a następnie użyj [interaktywnej mapy ciągłości](koordynacja.h5p). Zadania pozwalają oceniać jakość przekazania informacji, a nie wykonywać rzeczywiste konsultacje. W razie realnego nagłego pogorszenia zdrowia nie stosuj ćwiczenia zamiast pomocy medycznej; w Polsce w sytuacji zagrożenia życia wezwij pomoc 112 lub 999.
 
 ## Źródła
 
 1. WHO. [Transitions of care, 2016](https://www.who.int/docs/default-source/patient-safety/9789241511599-eng.pdf), EN.
 2. AHRQ. [TeamSTEPPS – Handoff](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html), EN.
-3. AHRQ. [TeamSTEPPS – Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN. 
+3. AHRQ. [TeamSTEPPS – Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN.
+4. WHO. [Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9), EN, 2019.
+5. AHRQ. [MATCH toolkit, Introduction](https://www.ahrq.gov/patient-safety/settings/hospital/match/intro.html), EN.
+6. AHRQ. [TeamSTEPPS Communication – Overview](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html), EN. Odczytano 27.12.2026, odsyłacze bez powielania grafik.
