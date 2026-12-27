@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_49_01_FORM_ODNIESIENIE_01::Ile wynosi D dla A15 i B12? {
+=3#Tak, A minus B.
+~27#To suma.
+~12#To podstawa.
+}
+
+::NAT4_49_01_FORM_ODNIESIENIE_02::A równe 15 i B równe 16. Jaki znak D? {
+=Ujemny#Tak, A jest mniejsze.
+~Dodatni#Nie.
+~Zero#Liczby nie są równe.
+}
+
+::NAT4_49_01_FORM_ODNIESIENIE_03::Czy zmiana B9 na B11 przy A12 zmienia A? {
+=Nie#Tak, zmienia się D.
+~Tak o dwa#A jest stałe.
+~Tak na jedenaście#B nie jest A.
+}
+
+::NAT4_49_01_FORM_ODNIESIENIE_04::Czy wspólna zmiana B w całym szeregu zmienia różnice między A? {
+=Nie#Tak, stałe B się redukuje.
+~Tak zawsze#Dwa wspólne odniesienia dają te same zmiany.
+~Tak, gdy D jest ujemne#Znak D nie decyduje.
+}
+
+::NAT4_49_01_FORM_ODNIESIENIE_05::A18 i B12. Jaki jest iloraz? {
+=1,5#Tak, 18 przez 12.
+~6#To różnica.
+~0,5#To względna różnica.
+}
+
+::NAT4_49_01_FORM_ODNIESIENIE_06::Co oznacza względna różnica C3? {
+=0,5#Tak, różnica przez B.
+~1,5#To iloraz A do B.
+~6#To różnica.
+}
+
+::NAT4_49_01_FORM_ODNIESIENIE_07::A4 i B0. Czy iloraz jest określony? {
+=Nie#Tak, nie dzielimy przez zero.
+~Tak, zero#Brak wartości ilorazu.
+~Tak, cztery#To różnica.
+}
+
+::NAT4_49_01_FORM_ODNIESIENIE_08::X ma A14 B10, Y ma A18 B17. Kto ma większe D? {
+=X#Tak, 4 wobec 1.
+~Y#Y ma większe A.
+~Są równe#D są różne.
+}
+
+::NAT4_49_01_FORM_ODNIESIENIE_09::Czy równe D dowodzi równych A przy różnych B? {
+=Nie#Tak, D zależy od podstawy.
+~Tak zawsze#Nie przy różnych B.
+~Tak, gdy obie D dodatnie#Znak nie wystarcza.
+}
+
+::NAT4_49_01_FORM_ODNIESIENIE_10::Z podstawy 6,8,10 widoczne tylko 6 i 8. Jaka jest ich średnia? {
+=7#Tak, 14 przez 2.
+~8#To pełna średnia trzech.
+~6#To pojedyncza wartość.
+}
+
+::NAT4_49_01_FORM_ODNIESIENIE_11::Przy znanym B i braku A co wiesz o D? {
+=Nie ustalono go#Tak, potrzebne A.
+~Wynosi zero#Brak nie jest zerem.
+~Wynosi B#Nie mamy A.
+}
+
+::NAT4_49_01_FORM_ODNIESIENIE_12::Czy znak D określa odpowiedniość warunków dla człowieka? {
+=Nie#Tak, nie ma danych indywidualnych.
+~Tak przy dodatnim#Znak jest matematyczny.
+~Tak przy zerowym#Brak podstaw klinicznych.
+}
