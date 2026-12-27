@@ -97,6 +97,39 @@ W [orędziu Leona XIV na XXXIV Światowy Dzień Chorego w 2026 r.](https://www.v
 
 Uzasadnij wybory jednym zdaniem i wskaż, w których kartach trzeba odwołać się do właściwego źródła teologicznego, a w których do zasad organizacyjnych i ochrony osoby. Oceniany jest projekt karty, nie wiara ani stan zdrowia człowieka. Zachowany H5P służy powtórzeniu czterech pojęć; nie zawiera symulacji celebracji.
 
+
+## 6.2. Pracownia D — wspólnotowy wymiar sakramentu a poszanowanie woli osoby
+
+[KKK 1517–1519](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html) [2] ujmuje namaszczenie chorych jako celebrację liturgiczną i wspólnotową, niezależnie od tego, czy odbywa się ona w domu, szpitalu czy kościele. Wspólnotowość nie oznacza publicznego ujawniania stanu zdrowia lub wymogu obecności osób, których chory nie chce przy sobie. W dydaktyce rozróżniamy znaczenie wspólnej modlitwy i troski od organizacyjnych warunków rzeczywistej posługi. Nie przygotowujemy oleju, nie uczymy wykonywania czynności sakramentalnych i nie odtwarzamy celebracji na uczestnikach.
+
+### Stacja D1. Trzy wymiary znaczenia w nauczaniu
+
+W [KKK 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html) [4] kolejno rozważane są umocnienie, zjednoczenie z męką Chrystusa, wymiar eklezjalny i przygotowanie do przejścia przez śmierć. Uczestnik rozpoznaje, że teologiczne pojęcie łaski nie jest pomiarem fizjologicznym. Szczególnie ważne jest rozumienie wymiaru eklezjalnego: chory nie staje się jedynie przedmiotem działania innych członków wspólnoty, lecz pozostaje człowiekiem o własnej godności i podmiotowości. Nie można z teologicznego sensu cierpienia wyprowadzać żądania, by osoba godziła się na zaniedbanie opieki, pozostawała bez pomocy lub znosiła krzywdę.
+
+| Wymiar | Objaśnienie do modelowej katechezy | Granica wniosku |
+|---|---|---|
+| Umocnienie | Nauczanie o wsparciu duchowym w chorobie i starości. | Nie oceniamy wiary na podstawie samopoczucia. |
+| Zjednoczenie z Chrystusem | Perspektywa sensu i nadziei chrześcijańskiej. | Nie nakłaniamy do cierpienia ani odmowy leczenia. |
+| Wspólnota Kościoła | Troska i modlitwa nie odrywają osoby od jej godności. | Nie żądamy upubliczniania choroby. |
+| Nadzieja życia wiecznego | Perspektywa paschalna nauczania Kościoła. | Nie przypisujemy konkretnej osobie rokowania medycznego. |
+
+Przygotuj trzyzdaniowe objaśnienie, które nie zawiera obietnicy wyleczenia, nie określa stanu moralnego osoby i pozostawia jej wolność. Nie wymagamy osobistego świadectwa ani prywatnych danych zdrowotnych. 
+
+### Stacja D2. Informacja o właściwej posłudze
+
+KPK, kan. 1001–1004 [6] zawiera normy o trosce duszpasterskiej, szafarzu i przyjmowaniu sakramentu w Kościele łacińskim. KKK 1515 [10] wskazuje możliwość ponownego przyjęcia namaszczenia w określonych okolicznościach choroby. Chociaż można wyjaśnić sens nauczania, nie należy z tekstu wyprowadzać oceny uprawnień, potrzeby lub częstotliwości namaszczenia konkretnego człowieka przez osobę niewłaściwą. Zamiast domniemywać decyzję, wskaż możliwość dobrowolnej rozmowy z właściwym duszpasterzem. Nie utożsamiaj publicznego charakteru liturgii z prawem do przekazywania osobistych informacji.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| OD1 | Sam fakt choroby użyto jako podstawę samodzielnej kwalifikacji przez katechetę. | Rozpoznać granicę i skierować pytanie do właściwej osoby. |
+| OD2 | Powtórzenie sakramentu uznano za zawsze niedopuszczalne. | Odszukać KKK 1515, nie oceniać konkretnej sytuacji. |
+| OD3 | Członkowie wspólnoty domagają się szczegółowej historii choroby. | Oddzielić troskę od prawa do prywatności. |
+| OD4 | Cierpienie nazwano obowiązkiem odmowy leczenia. | Wykluczyć szkodliwy wniosek; zapewnić właściwą pomoc. |
+| OD5 | Osoba chce rozmowy bez obecności innych. | Uszanować preferencję, nie organizować kontaktu bez zgody. |
+| OD6 | Ktoś uznaje brak emocjonalnego pocieszenia za brak godności osoby. | Uszanować doświadczenie człowieka; nie oceniać wiary z odczuć. |
+
+W ocenie przyznaj dwa punkty za rozróżnienie źródła i własnego objaśnienia, dwa za ograniczenie kompetencji, dwa za poszanowanie woli i dwa za prawidłowe rozpoznanie sytuacji zagrożenia. Zachowujemy H5P o czterech pojęciach; nie wykonujemy ani nie symulujemy obrzędu.
+
 ## 7. Bibliografia
 
 1. KKK. [Its Foundations in the Economy of Salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), 1500–1513, EN.
