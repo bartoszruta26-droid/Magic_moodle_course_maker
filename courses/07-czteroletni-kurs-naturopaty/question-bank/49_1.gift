@@ -1,0 +1,71 @@
+::NATU_49_01_01_udzial::Jaki jest udział Q cztery i C osiem? {
+=50%#Dzielimy Q przez C i mnożymy przez sto
+~25%#Taki wynik odpowiada C szesnaście
+~100%#Q nie wypełnia całej pojemności
+}
+
+::NATU_49_01_02_zmiana::Co się zmienia w A1 do A2? {
+=Pojemność i udział#Q pozostaje równe cztery
+~Wyłącznie Q#Q jest identyczne
+~Wyłącznie C bez zmiany udziału#Wynika inny iloraz
+}
+
+::NATU_49_01_03_rowne::Czy A1 i A4 mają taką samą bezwzględną zawartość? {
+=Nie#Obie mają 50% ale Q wynosi cztery i osiem
+~Tak#Równy udział nie oznacza równego Q
+~Nie wiadomo#Obie wartości Q podano
+}
+
+::NATU_49_01_04_rozdzial::W B1 przy stanie L i T dziesięć ile wynosi Z? {
+=Sześć#Q wynosi cztery a suma dziesięć
+~Zero#Pominięto odłożone pole
+~Dziesięć#Część cztery pozostaje aktywna
+}
+
+::NATU_49_01_05_historia::Jaki udział ma końcowe H w B2? {
+=66 i dwie trzecie procent#T wynosi osiem przy C dwanaście
+~83 i jedna trzecia procent#To wynik B1
+~100%#Q jest mniejsze od C
+}
+
+::NATU_49_01_06_suma::Czy 100% w stanie L wyznacza T? {
+=Nie#Z może być różne przy Q cztery
+~Tak T cztery#To tylko jeden zgodny wariant
+~Tak T zero#Q musi wynosić cztery
+}
+
+::NATU_49_01_07_srednia::Jaka jest zwykła średnia udziałów C1 i C2? {
+=62,5%#Średnia stu i dwudziestu pięciu procent
+~43,75%#To udział wspólnego rejestru
+~87,5%#To nowa karta M
+}
+
+::NATU_49_01_08_wspolny::Jaki jest udział wspólnego rejestru C1 i C2? {
+=43,75%#Siedem żetonów w szesnastu miejscach
+~62,5%#To średnia równoważnych kart
+~87,5%#To udział w nowej pojemności osiem
+}
+
+::NATU_49_01_09_nowy::Co zmienia przypisanie zasobu C1 i C2 do M? {
+=Pojemność odniesienia#T pozostaje siedem
+~Całkowitą zawartość na osiem#Nie dodano żetonów
+~Znaczenie stanu M#Tabela nadal określa C osiem
+}
+
+::NATU_49_01_10_d2::Jaki stan opisuje D2 według podanej tabeli? {
+=H#Sześć podzielone przez połowę daje dwanaście
+~J#C wynosiłoby szesnaście
+~L#C cztery nie pasuje do udziału połowa
+}
+
+::NATU_49_01_11_d4::Czy D4 z Q cztery pozwala wyznaczyć jeden udział? {
+=Nie#W tabeli pasują cztery pojemności
+~Tak 50%#Nie podano M
+~Tak 100%#Nie podano L
+}
+
+::NATU_49_01_12_wersja::Czy w innym rejestrze kod H na pewno oznacza C dwanaście? {
+=Nie#Trzeba potwierdzić wersję tabeli i jednostki
+~Tak#Identyczna litera nie gwarantuje wartości
+~Tylko gdy Q cztery#Q nie ustala definicji kodu
+}

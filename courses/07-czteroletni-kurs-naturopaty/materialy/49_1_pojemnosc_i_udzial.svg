@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
+<title id="title">Umowna zawartość Q, pojemność C i udział R</title>
+<desc id="desc">Cztery panele przedstawiają zmianę C przy stałym Q cztery, równy udział 50 procent przy Q dwa i osiem, rozdział T dziesięć na Q cztery i Z sześć oraz różnicę średniej kart 62,5 procent i udziału wspólnego rejestru 43,75 procent. Fikcyjne symbole, nie dane meteorologiczne.</desc>
+<rect width="900" height="460" fill="#f3f6fa"/>
+<text x="26" y="35" font-family="sans-serif" font-size="24" font-weight="bold" fill="#172f47">Zawartość, pojemność, udział i historia</text>
+<g font-family="sans-serif" fill="#172f47" font-size="18">
+<rect x="22" y="55" width="410" height="170" rx="14" fill="#dbeafe"/>
+<text x="44" y="86" font-weight="bold">A. Stałe Q = 4</text>
+<text x="44" y="130">C 8</text><rect x="110" y="110" width="128" height="26" fill="#fff" stroke="#172f47"/><rect x="110" y="110" width="64" height="26" fill="#1e40af"/><text x="256" y="130">50%</text>
+<text x="44" y="181">C 12</text><rect x="110" y="161" width="192" height="26" fill="#fff" stroke="#172f47"/><rect x="110" y="161" width="64" height="26" fill="#1e40af"/><text x="314" y="181">33⅓%</text>
+<rect x="468" y="55" width="410" height="170" rx="14" fill="#fef3c7"/>
+<text x="490" y="86" font-weight="bold">B. Równe udziały, różne Q</text>
+<text x="490" y="130">2/4</text><rect x="558" y="110" width="64" height="26" fill="#fff" stroke="#172f47"/><rect x="558" y="110" width="32" height="26" fill="#a16207"/><text x="642" y="130">50%</text>
+<text x="490" y="181">8/16</text><rect x="558" y="161" width="256" height="26" fill="#fff" stroke="#172f47"/><rect x="558" y="161" width="128" height="26" fill="#a16207"/><text x="819" y="181">50%</text>
+<rect x="22" y="254" width="410" height="170" rx="14" fill="#dcfce7"/>
+<text x="44" y="285" font-weight="bold">C. T = 10, Q i Z</text>
+<rect x="46" y="310" width="360" height="50" fill="#fff" stroke="#172f47"/>
+<rect x="46" y="310" width="144" height="50" fill="#166534"/><text x="70" y="343" fill="#fff">Q = 4</text>
+<rect x="190" y="310" width="216" height="50" fill="#94a3b8"/><text x="232" y="343">Z = 6</text>
+<text x="44" y="397">C = 4, R = 100%, T niezmienione</text>
+<rect x="468" y="254" width="410" height="170" rx="14" fill="#ede9fe"/>
+<text x="490" y="285" font-weight="bold">D. Dwie średnie</text>
+<text x="490" y="332">Średnia kart: 62,5%</text>
+<text x="490" y="370">Wspólny rejestr: 7/16 = 43,75%</text>
+<text x="490" y="401" font-size="15">Nowa karta wymaga osobnego C.</text>
+</g></svg>
