@@ -58,11 +58,49 @@ Fikcyjna karta przedstawia osobę zgłaszającą ból w okolicy goleni po upadku
 
 Kryteria oceny: po dwa punkty za poprawną terminologię, rozróżnienie modelu od obserwacji, dokumentację, źródło i bezpieczny zakres działania. Proponowany próg 8/10 jest dydaktyczny. Błędy dotyczące prowokacji urazu, opóźniania pomocy lub diagnozowania z modelu wymagają ponownego omówienia niezależnie od punktacji.
 
+
+## 2.1.4. Pracownia C — przebudowa kości, od pojęć do opisu
+
+[NIAMS – What Is Bone?](https://www.niams.nih.gov/health-topics/what-bone) [5] przedstawia przebudowę jako ciągły proces, w którym usuwanie starej tkanki i tworzenie nowej współdziałają przez całe życie. Role poszczególnych komórek są różne: osteoklasty uczestniczą w resorpcji, osteoblasty w tworzeniu macierzy kostnej, osteocyty funkcjonują w dojrzałej tkance i uczestniczą w utrzymywaniu jej organizacji oraz odpowiadaniu na sygnały mechaniczne. Nie należy utożsamiać wszystkich procesów ze wzrostem długości kości ani wnioskować, że każdy nacisk lub obciążenie „wzmocni” kość.
+
+[OpenStax §6.4 i §6.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-4-bone-formation-and-development) [6] odróżnia rozwój kości od przebiegu procesów naprawczych. Uczestnik rozpoznaje pojęcia na papierowych modelach. Nie ustalamy indywidualnego czasu gojenia, wartości dopuszczalnego obciążenia, potrzeby unieruchomienia ani programów ćwiczeń po złamaniu.
+
+### Stacja C1. Bilans elementów w modelu pojęciowym
+
+Na karcie A znajduje się 100 umownych klocków. W modelowym przebiegu usunięto 8 elementów i dodano 8, więc liczba wynosi nadal 100. W karcie B usunięto 8 i dodano 5, zostają 97. Karta C zawiera 100 elementów, ale ich układ jest inny. Liczby są wyłącznie ilustracją arytmetyczną, nie wynikiem pomiaru kości, nie tempem biologicznym i nie prognozą ryzyka złamania.
+
+| Model | Stan początkowy | Ubytek | Dodano | Stan końcowy |
+|---|---:|---:|---:|---:|
+| A | 100 | 8 | 8 | 100 |
+| B | 100 | 8 | 5 | 97 |
+| C | 100 | Nie ustalono | Nie ustalono | 100 |
+
+Odpowiedz, co można stwierdzić: A i C mają tę samą liczebność na końcu, lecz nie wynika z niej identyczna organizacja ani wytrzymałość. B zawiera o 3 elementy mniej. Z samej liczby klocków nie możemy obliczyć gęstości mineralnej ani rozpoznawać osteoporozy. Uczestnicy nie przykładają sił do ciała i nie szacują granicy złamania.
+
+### Stacja C2. Język raportu i ograniczenia
+
+[RadiologyInfo – Bone X-ray](https://www.radiologyinfo.org/en/info/bonerad) [7] opisuje znaczenie odrębnych metod obrazowych i ograniczenia obrazów RTG, m.in. w rozpoznawaniu niektórych subtelnych złamań. W modelowej karcie zapisano „w opisie RTG nie potwierdzono złamania”, w drugiej „ocena części obszaru ograniczona”; brak danych o obecnym stanie osoby. Nie należy zamieniać tych zapisów na zapewnienie, że kość jest zdrowa. W rzeczywistej sytuacji utrzymywania się niepokojących objawów albo poważnego urazu należy zapewnić profesjonalną ocenę. Nie zlecamy dodatkowego obrazowania, nie próbujemy odtworzyć bólu.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| KO7 | Osteoblast i osteoklast oznaczono jako tę samą funkcję. | Odróżnić tworzenie i resorpcję. |
+| KO8 | Model A uznano za pomiar prawidłowej gęstości. | To wyłącznie model arytmetyczny. |
+| KO9 | Równa liczba klocków A i C ma dowodzić identycznej struktury. | Liczba nie opisuje organizacji. |
+| KO10 | Niepotwierdzenie złamania w opisie uznano za gwarancję braku urazu. | Zachować niepewność i kontekst. |
+| KO11 | Uczestnik chce z grafiki ustalić datę zakończenia gojenia. | Odróżnić ilustrację od decyzji klinicznej. |
+| KO12 | Proponuje się sprawdzić wytrzymałość przez obciążenie z urazem. | Nie testować osoby; właściwa profesjonalna ocena. |
+
+Zaliczenie: po punkcie za rozpoznanie błędu i uzasadnienie ograniczenia modelu. Zachowujemy istniejący H5P o warstwach kości; nie służy on weryfikacji stanu zdrowia lub gojenia.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, §6.3 Bone Structure](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure), EN; odsyłacz.
 2. OpenStax. [Preface, informacje licencyjne wydania 2e](https://openstax.org/books/anatomy-and-physiology-2e/pages/preface), EN, CC BY-NC-SA 4.0; bez reprodukcji.
 3. NICE. [Fractures (non-complex): assessment and management, NG38](https://www.nice.org.uk/guidance/ng38/chapter/Recommendations), EN.
 4. NICE. [Fractures (complex): assessment and management, NG37](https://www.nice.org.uk/guidance/ng37/chapter/recommendations), EN.
+
+5. NIAMS. [What Is Bone?](https://www.niams.nih.gov/health-topics/what-bone), EN.
+6. OpenStax. [Bone Formation and Development](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-4-bone-formation-and-development); [Fractures: Bone Repair](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-5-fractures-bone-repair), EN, odsyłacze, CC BY-NC-SA 4.0 jak wyżej.
+7. ACR; RSNA. [Bone X-ray](https://www.radiologyinfo.org/en/info/bonerad), EN.
 
 Odsyłacze odczytano 27.12.2026. Rycina SVG i zasoby H5P są autorskie; nie zawierają skopiowanej grafiki źródłowej. Materiał w rozbudowie do 2500–3500 słów; niezależna recenzja i pilotaż Moodle pozostają otwarte.
