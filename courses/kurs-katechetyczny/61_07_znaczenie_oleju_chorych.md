@@ -65,6 +65,38 @@ W fikcyjnym poradniku znaleziono zdanie: „Każda choroba po namaszczeniu znikn
 
 Przyznaj po 0–2 punkty za pięć kryteriów: poprawne rozróżnienie znaku i zwykłego produktu; właściwe źródło; zrozumienie nadziei; respektowanie zakresu kompetencji; poszanowanie wolności i bezpieczeństwa osoby. Maksymalnie 10 punktów, proponowany próg 8. Błędy dotyczące obietnicy wyleczenia, przymusu lub zastępowania opieki wymagają ponownego omówienia niezależnie od punktacji. Zaliczenie nie jest oceną osobistej wiary i nie daje uprawnień liturgicznych ani medycznych.
 
+## 6.1. Pracownia C — historia znaku i język towarzyszenia
+
+W konstytucji apostolskiej Pawła VI [Sacram unctionem infirmorum z 30 listopada 1972 r.](https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19721130_sacram-unctionem.html) [8] przedstawiono podstawy biblijne, nauczanie soborów oraz odnowę liturgiczną w obrządku rzymskim. W katechezie wykorzystujemy część historyczno-doktrynalną dokumentu, nie odtwarzamy przepisów celebracyjnych. [Tekst łaciński](https://www.vatican.va/content/paul-vi/la/apost_constitutions/documents/hf_p-vi_apc_19721130_sacram-unctionem.html) [9] pozwala prześledzić słownictwo dotyczące umocnienia, miłosierdzia i łaski. Znak oleju ujmujemy w relacji do działania Boga i modlitwy Kościoła, nie jako obietnicę przewidywalnego skutku fizycznego. Nie oceniamy wiary chorych na podstawie przebiegu choroby ani wyników opieki.
+
+### Stacja C1. Oś czasu pojęć, nie przebiegu obrzędu
+
+Na kartach umieść odsyłacz do Mk 6,13 i Jk 5,14–15 wskazanych w konstytucji, notatkę o przywołaniu Soboru Trydenckiego przez Pawła VI oraz datę wydania konstytucji w 1972 r. Uczestnik porządkuje źródła według typu i okresu powstania. Odróżnia tekst biblijny od jego wykładni w nauczaniu Kościoła i od historycznego dokumentu liturgicznego. Nie wolno utożsamiać zmiany pewnych przepisów liturgicznych z twierdzeniem, że zmieniło się całe nauczanie o łasce sakramentalnej. Jeżeli źródło opisuje szczegół celebracji, zaznacza jego typ i pozostawia zastosowanie właściwej osobie.
+
+| Element materiału | Cel dydaktyczny | Ograniczenie |
+|---|---|---|
+| Odsyłacze biblijne przywołane w dokumencie | Rozpoznanie miejsca troski o chorych w tradycji chrześcijańskiej | Bez imitowania czynności sakramentalnych. |
+| Nauczanie historyczne | Zrozumienie, że dokument osadza znak w historii teologii | Bez wydawania orzeczeń o konkretnej wspólnocie. |
+| Konstytucja z 1972 r. | Odróżnienie dokumentu od prywatnego poradnika | Nie jest podręcznikiem wykonywania obrzędu przez kursanta. |
+| KKK 1514–1516 | Korekta nieścisłego utożsamiania namaszczenia z ostatnimi chwilami życia | Rozstrzygnięcie sprawy osoby pozostaje w kompetencji właściwego duszpasterza. |
+
+[KKK 1514–1516](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html) [10] wyjaśnia, że w nauczaniu katolickim sakrament nie jest zarezerwowany wyłącznie dla osób bezpośrednio umierających. Nie stanowi to samodzielnych kryteriów kwalifikowania rzeczywistej osoby przez katechetę. Gdy ktoś pyta o możliwość kontaktu z duszpasterzem, można poinformować, gdzie uzyskać kompetentną odpowiedź, z poszanowaniem jego woli i prywatności.
+
+### Stacja C2. Troska, która nie zastępuje odpowiedzialności zawodowej
+
+W [orędziu Leona XIV na XXXIV Światowy Dzień Chorego w 2026 r.](https://www.vatican.va/content/leo-xiv/en/messages/sick/documents/20260113-messaggio-giornata-malato.html) [11] obraz miłosiernego Samarytanina wiąże współczucie z konkretną relacją i odpowiedzialnością społeczną. W modelowym zadaniu przygotuj kartę informacyjną dotyczącą możliwości duchowego wsparcia: ma wyjaśniać, że rozmowa jest dobrowolna, gdzie uzyskać właściwą informację i że pomoc zdrowotna nie zależy od uczestnictwa w formacji. Nie kontaktujemy się z rzeczywistymi osobami, nie zbieramy danych medycznych i nie opisujemy prywatnych przeżyć uczestników.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| OC1 | Dokument historyczny nazwano reklamą właściwości leczniczych oleju. | Zidentyfikować źródło teologiczne i zakres nauczania. |
+| OC2 | Wszystkie formy posługi chorym utożsamiono z sakramentem. | Oddzielić zwykłą troskę, wsparcie duszpasterskie i właściwą posługę sakramentalną. |
+| OC3 | Prowadzący uznał każdą chorobę za podstawę własnej kwalifikacji do namaszczenia. | Nie orzekać o indywidualnym przypadku, wskazać kompetentny kontakt. |
+| OC4 | Potrzebę modlitwy uznano za powód odroczenia pomocy medycznej. | W sytuacji faktycznego zagrożenia natychmiast zapewnić właściwą pomoc. |
+| OC5 | Osoba odmawia rozmowy religijnej, więc odmówiono jej zwykłej pomocy. | Szanować wolność; wsparcie człowieka nie zależy od deklaracji religijnej. |
+| OC6 | Nagranie katechezy bez tekstu przedstawiono jako jedyną formę informacji. | Przygotować równoważny opis, bez nowych warunków udziału. |
+
+Uzasadnij wybory jednym zdaniem i wskaż, w których kartach trzeba odwołać się do właściwego źródła teologicznego, a w których do zasad organizacyjnych i ochrony osoby. Oceniany jest projekt karty, nie wiara ani stan zdrowia człowieka. Zachowany H5P służy powtórzeniu czterech pojęć; nie zawiera symulacji celebracji.
+
 ## 7. Bibliografia
 
 1. KKK. [Its Foundations in the Economy of Salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), 1500–1513, EN.
@@ -74,5 +106,10 @@ Przyznaj po 0–2 punkty za pięć kryteriów: poprawne rozróżnienie znaku i z
 5. KKK. [In Brief](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html), 1532, EN.
 6. KPK. [Księga IV, kan. 998–1165](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html), kan. 999, 1003, EN.
 7. KKK. [La Unción de los enfermos](https://www.vatican.va/archive/catechism_sp/p2s2c2a5_sp.html), 1499–1532, ES.
+
+8. Paweł VI. [Sacram unctionem infirmorum](https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19721130_sacram-unctionem.html), 30.11.1972, EN.
+9. Paweł VI. [Sacram unctionem infirmorum](https://www.vatican.va/content/paul-vi/la/apost_constitutions/documents/hf_p-vi_apc_19721130_sacram-unctionem.html), LA.
+10. KKK. [Who Receives and Who Administers This Sacrament?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html), 1514–1516, EN.
+11. Leon XIV. [34th World Day of the Sick 2026](https://www.vatican.va/content/leo-xiv/en/messages/sick/documents/20260113-messaggio-giornata-malato.html), EN.
 
 Źródła odczytano 27.12.2026; publiczne odsyłacze bez reprodukcji grafik. Materiał do recenzji i dalszej rozbudowy.

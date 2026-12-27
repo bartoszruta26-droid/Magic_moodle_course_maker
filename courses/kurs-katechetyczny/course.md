@@ -3735,7 +3735,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 61.7. Znaczenie oleju chorych
 - Plik: [61_07_znaczenie_oleju_chorych.md](61_07_znaczenie_oleju_chorych.md)
-- Status: materiał praktyczny w rozbudowie (955 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny w rozbudowie (1471 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
 - [H5P do pilotażu](h5p/61_07_cztery_pola_znaczenia_oleju_chorych.h5p)
 
 #### 61.8. Modlitwa wiary
