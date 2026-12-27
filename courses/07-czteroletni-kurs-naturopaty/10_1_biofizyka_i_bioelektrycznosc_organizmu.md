@@ -115,6 +115,35 @@ Zespoły odczytują tabelę, sprawdzają rachunki i formułują podpis wykresu w
 
 [H5P — aliasing w modelu matematycznym](h5p/10_01_aliasing_model_matematyczny.h5p): klikalna infografika, cztery wybierane stany wykresu, autorski GIF 4 klatki/3,2 s bez zapętlenia pokazujący dwie funkcje kosinus i ich próbki, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: wzory, tabela i opis. Nie jest to sygnał biologiczny ani norma urządzenia. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle.
 
+## 8.3. Pracownia F — amplituda względem poziomu odniesienia
+
+[OpenStax: University Physics, 15.1 Simple Harmonic Motion](https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion) [7] przedstawia amplitudę drgań jako maksymalne wychylenie względem położenia równowagi w modelu. Ta definicja pomaga rozróżnić przesunięcie poziomu odniesienia i zmianę amplitudy. Analizujemy abstrakcyjne funkcje matematyczne, nie sygnały fizjologiczne, nie definiujemy standardu pomiaru EKG, EEG ani EMG.
+
+Trzy umowne wykresy opisano wzorami A: y = 2cos(2πt), B: y = 5+2cos(2πt), C: y = 5+3cos(2πt). Oś pionowa jest bezwymiarowa. B różni się od A stałym przesunięciem o 5 jednostek modelowych; C ma w porównaniu z B większą amplitudę. Częstotliwość wszystkich funkcji nadal wynosi 1 Hz.
+
+| Model | Minimum | Maksimum | Środek zakresu | Amplituda | Rozstęp |
+|---|---:|---:|---:|---:|---:|
+| A | −2 | 2 | 0 | 2 | 4 |
+| B | 3 | 7 | 5 | 2 | 4 |
+| C | 2 | 8 | 5 | 3 | 6 |
+
+Krok 1: oblicz dla każdego modelu środek zakresu jako (min+max)/2 i amplitudę jako (max−min)/2. Działa to dla podanych funkcji symetrycznych przy znanych ekstremach; w dowolnym sygnale i przy niepełnym próbkowaniu te rachunki nie muszą odtwarzać rzeczywistej wartości odniesienia i amplitudy. Krok 2: opisuj różnice bez wyciągania wniosku o przyczynie biologicznej. Krok 3: zapisz tytuł wykresu mówiący, że przedstawia funkcje matematyczne. W szczególności nie utożsamiaj przesunięcia poziomu wykresu z poprawą zdrowia.
+
+## 8.4. Pracownia G — kontrola jednostek i podpisów
+
+[BIPM: SI prefixes](https://www.bipm.org/en/measurement-units/si-prefixes/) [8] zawiera symbole przedrostków układu SI i odpowiadające im mnożniki. W zadaniu porównujemy wyłącznie fikcyjne etykiety liczbowe bez projektowania urządzeń. 0,003 V = 3 mV; 0,003 mV = 3 µV. Wartości zapisane tą samą liczbą, lecz odmienną jednostką, mogą różnić się o czynnik 1000. Nie są to dopuszczalne napięcia ani normy bezpieczeństwa.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| BF7 | Przesunięcie poziomu odniesienia nazwano zwiększeniem amplitudy. | Porównaj A i B, które mają ten sam rozstęp. |
+| BF8 | Najwyższą wartość modelu B uznano za amplitudę. | Amplituda względem poziomu 5 wynosi 2, nie 7. |
+| BF9 | Model C ma większą amplitudę, więc według ucznia ma większą częstotliwość. | Oddziel rozstęp i liczbę cykli. |
+| BF10 | Zapis 0,003 mV zinterpretowano jako 3 mV. | Popraw konwersję na 3 µV. |
+| BF11 | W niepełnym zestawie próbek stwierdzono poznanie rzeczywistych ekstremów. | Oznacz granicę danych, nie utożsamiaj ich z całym przebiegiem. |
+| BF12 | Modelowe wartości opisano jako wynik badania pacjenta. | Oznacz fikcyjny charakter danych; nie formułuj rozpoznania. |
+
+Przygotuj podpis dwóch wykresów, trzy obliczenia środka zakresu, trzy rozstępy i dwa przeliczenia jednostek. Drugi czytelnik sprawdza poprawność rachunków i to, czy wyrażono ograniczenia modelu. Zachowany animowany H5P dotyczy aliasingu; niniejsze ćwiczenia są odrębne. Nie podłączamy aparatury do ludzi i nie stosujemy modelowych wielkości jako parametrów klinicznych.
+
 ## 9. Źródła
 
 1. OpenStax. University Physics Vol. 2. Ohm's Law. https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law
@@ -124,5 +153,8 @@ Zespoły odczytują tabelę, sprawdzają rachunki i formułują podpis wykresu w
 
 5. OpenStax. [Physics 13.2: Wave properties](https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period), EN.
 6. NI. [Acquiring an Analog Signal: Bandwidth, Nyquist Sampling Theorem, and Aliasing](https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/acquiring-an-analog-signal--bandwidth--nyquist-sampling-theorem-.html), EN; materiał techniczny o zjawisku matematycznym, nie o aparaturze medycznej.
+
+7. OpenStax. [University Physics Volume 1: Simple Harmonic Motion](https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion), EN.
+8. BIPM. [SI prefixes](https://www.bipm.org/en/measurement-units/si-prefixes/), EN.
 
 Dostęp 24.12.2026; nowe odsyłacze odczytano 27.12.2026. Recenzja specjalistyczna i próba importu Moodle pozostają konieczne.
