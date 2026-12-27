@@ -145,6 +145,39 @@ Prowadzący przygotowuje model: karta A01/1 zawiera wcześniejszą relację bez 
 
 W każdej sytuacji przygotuj krótką notatkę o błędzie, jego możliwym wpływie na obieg informacji oraz bezpiecznym sposobie weryfikacji. Punktacja po 1 pkt za prawidłowe rozpoznanie problemu i 1 za uzasadnienie, maks. 12. Błędy związane z pomyleniem osoby lub opóźnianiem pomocy wymagają omówienia niezależnie od punktacji. Zaliczenie nie jest kwalifikacją do pracy klinicznej.
 
+
+## 8. Pracownia E — spójność ostrzeżeń pomiędzy miejscami opieki
+
+Przekazanie dokumentu między zespołami nie jest tym samym co uzgodnienie jego treści. [WHO – Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9) [9] opisuje znaczenie uporządkowanych procesów, jakości informacji i współpracy z osobą korzystającą z opieki. W przypadku informacji o alergii na lek [NICE QS97](https://www.nice.org.uk/guidance/qs97/resources/drug-allergy-pdf-2098974079429) [10], szczególnie standard 5, zwraca uwagę na aktualność statusu przekazywanego w dokumentach kierowania i wypisu. Brytyjski standard jest przykładem praktyki, nie polskim wzorem prawnym. Nie zastępujemy profesjonalnego uzgadniania leków ani nie wpisujemy realnych danych.
+
+### Stacja E1. Różne dokumenty, jedna informacja
+
+Prowadzący przygotowuje zestaw trzech fikcyjnych dokumentów o identycznym identyfikatorze: starszą notatkę z ostrzeżeniem, późniejszą kartę wypisu z pustym polem oraz zapis wiadomości zwrotnej bez rozstrzygnięcia rozbieżności. Zobacz, że dokument może być nowszy, a jego informacja mniej kompletna. Nie każda zmiana daty jest aktualizacją statusu alergii. Nie wolno samodzielnie usuwać ostrzeżeń lub zmieniać zaleceń. W modelu student zestawia odpowiednie pola, formułuje pytanie do odpowiedzialnego pracownika i oznacza sprawę jako oczekującą na weryfikację.
+
+| Karta | Stan dokumentacji modelowej | Rozwiązanie |
+|---|---|---|
+| AD19 | Wcześniejsza notatka zawiera ostrzeżenie, a późniejszy wypis pozostawia pole puste. | Zachować rozbieżność i przekazać potrzebę weryfikacji; puste pole nie oznacza odwołania ostrzeżenia. |
+| AD20 | Dwa dokumenty zawierają różne opisy reakcji; brak autora drugiego wpisu. | Wskazać oba braki i źródła, nie wybierać mechanizmu reakcji. |
+| AD21 | Właściwy autor wydał aneks, lecz nie ustalono, czy trafił do kolejnego zespołu. | Rozdzielić powstanie dokumentu od jego potwierdzonego przekazania. |
+
+### Stacja E2. Odbiór, zrozumienie, rozstrzygnięcie
+
+W odróżnieniu od wcześniejszej stacji teach-back, w której oceniamy zrozumiałość objaśnienia dla osoby korzystającej z opieki, ta stacja dotyczy komunikacji między modelowymi członkami zespołu. [AHRQ Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) [11] opisuje potwierdzenie komunikatu przez odbiorcę, a następnie sprawdzenie jego sensu przez nadawcę. W modelu odbiorca powtarza informację o nierozstrzygniętym ostrzeżeniu. Jeśli zmienił jej sens, nadawca koryguje zapis i prosi o ponowne potwierdzenie. Nawet potwierdzenie sensu nie jest medycznym rozstrzygnięciem rozbieżności.
+
+| Karta | Modelowy stan | Rozwiązanie |
+|---|---|---|
+| AD22 | Wiadomość wysłana, brak odpowiedzi. | Status odbioru niepotwierdzony; nie kończyć sprawy wyłącznie na podstawie wysłania. |
+| AD23 | Odbiorca mówi „status ujemny”, mimo informacji „nieustalony”. | Uściślić różnicę, potwierdzić właściwy sens. |
+| AD24 | Odbiorca potwierdził znaczenie, lecz brak wyniku oceny specjalistycznej. | Odbiór potwierdzony, rozstrzygnięcie otwarte. |
+
+### 8.1. Rachunek obiegu informacji
+
+W fikcyjnym rejestrze 18 wiadomości ma 15 potwierdzeń odbioru, a 12 z tych 15 ma potwierdzoną zgodność treści. Odsetek odbiorów to 15/18 = 83,33%; odsetek zgodności wśród potwierdzonych odbiorów to 12/15 = 80%; odsetek zgodności w całym zbiorze to 12/18 = 66,67%. Trzy odebrane komunikaty nie mają potwierdzenia zgodności; trzy pozostałe nie mają nawet potwierdzenia odbioru. Nie wolno utożsamiać braku potwierdzenia z dowodem błędu ani poprawnego zrozumienia z ukończoną oceną kliniczną. Wskaźniki odnoszą się wyłącznie do syntetycznej tabeli, nie do jakości leczenia.
+
+Punktacja: po jednym punkcie za prawidłowe rozpoznanie statusu każdej z sześciu kart i po jednym za uzasadnienie oraz trzy punkty za poprawne mianowniki. Zaliczenie nie jest kwalifikacją. Przy realnym nagłym zagrożeniu zdrowia pomoc jest natychmiastowa, niezależnie od statusu dokumentacji. Nie kontaktujemy się z rzeczywistymi placówkami, nie wykonujemy prób ekspozycyjnych, nie przetwarzamy rzeczywistych dokumentów ani nie proponujemy zmiany leków.
+
+**Wariant powtórkowy.** W zestawie z czterema kartami uczestnik sprawdza również, czy potwierdzenie komunikatu dotyczy właściwej wersji dokumentu, a nie pierwszego szkicu. Jeżeli po potwierdzeniu pojawił się aneks, nie przenosi statusu automatycznie na aneks. Odbiorca wskazuje identyfikator wersji i zakres informacji, której odbiór potwierdził. Prowadzący zachowuje kolejność zdarzeń i wyróżnia nieustaloną odpowiedzialność od niewykonanej czynności. To ćwiczenie służy wykrywaniu luki organizacyjnej, nie ocenie adekwatności leków. Przyjmij nową kartę dopiero po odczytaniu informacji o statusie i ponownie porównaj ją z pierwotną notatką.
+
 ## Źródła
 
 1. EAACI. [New Clinical Guidelines for the Diagnosis of Immediate-type Food Allergies](https://eaaci.org/news/new-clinical-guidelines-for-the-diagnosis-of-immediate-type-food-allergies-are-launched/), 2023, EN.
@@ -157,5 +190,9 @@ W każdej sytuacji przygotuj krótką notatkę o błędzie, jego możliwym wpły
 
 7. WHO. [Patient Identification, Patient Safety Solutions](https://www.who.int/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf), EN, publikacja 2007.
 8. NHS England. [Accessible Information Standard – implementation guidance](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/), EN, przykład organizacyjny, odsyłacz.
+
+9. WHO. [Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9), 2019, EN.
+10. NICE. [Drug allergy, QS97](https://www.nice.org.uk/guidance/qs97/resources/drug-allergy-pdf-2098974079429), szczególnie standard 5, EN.
+11. AHRQ. [Tool: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN.
 
 Źródła odczytano 27.12.2026. Odsyłacze bez reprodukcji grafik; autorskie ćwiczenie. Materiał w rozbudowie do 2500–3500 słów, niezależna recenzja kliniczna i test Moodle pozostają otwarte.
