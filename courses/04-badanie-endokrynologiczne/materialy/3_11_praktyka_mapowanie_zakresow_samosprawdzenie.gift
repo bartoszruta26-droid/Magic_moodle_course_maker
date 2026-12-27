@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_03_11_FORM_MAPOWANIE_01::Co oznacza E w fikcyjnym modelu {
+=Jednakowe zakresy#Równoważność dotyczy zawartości.
+~Podobne napisy#Nazwy nie rozstrzygają zakresu.
+~Nieznaną definicję#Brak informacji oznacza B.
+}
+
+::ENDO_03_11_FORM_MAPOWANIE_02::A1 to a,b a B1 to a,b,c. Jaka jest relacja A1 do B1 {
+=S#Cel obejmuje cały zakres i dodaje c.
+~W#Cel nie jest węższy.
+~E#Zakresy nie są identyczne.
+}
+
+::ENDO_03_11_FORM_MAPOWANIE_03::Jaka jest relacja B1 do A1 {
+=W#Po odwróceniu kierunku cel jest węższy.
+~S#To relacja w przeciwnym kierunku.
+~N#Zakresy mają elementy wspólne.
+}
+
+::ENDO_03_11_FORM_MAPOWANIE_04::A1 to a,b i B3 to b,d. Jaka relacja {
+=P#Mają wspólne b i dodatkowe własne elementy.
+~E#Zakresy są różne.
+~N#Wspólny element wyklucza rozłączność.
+}
+
+::ENDO_03_11_FORM_MAPOWANIE_05::Definicji B5 nie podano. Jaki status {
+=B#Braku definicji nie można rozstrzygnąć.
+~N#Nie wiemy czy zakresy są rozłączne.
+~E#Nie wiemy czy są równe.
+}
+
+::ENDO_03_11_FORM_MAPOWANIE_06::C1 ma osiem kart z połączonych dwóch kategorii. Ile możliwych nieujemnych całkowitych par liczebności {
+=9#Od zera i osiem do ośmiu i zera włącznie.
+~1#Jedna para nie jest wymuszona.
+~8#Oba końce są dozwolone.
+}
+
+::ENDO_03_11_FORM_MAPOWANIE_07::K9 potwierdza a i K10 b. Dwie inne karty nieopisane. Czy D1 cztery i D2 zero jest możliwe {
+=Nie#K10 potwierdza co najmniej jedną D2.
+~Tak#Zapis K10 przeczy zeru.
+~Tak gdy obie nieopisane to a#Wtedy D1 trzy i D2 jeden.
+}
+
+::ENDO_03_11_FORM_MAPOWANIE_08::Czy sama A1 wybiera E1 z zakresem a,d,e {
+=Nie#A1 zawiera również b, spoza E1.
+~Tak#Jedna możliwość nie jest potwierdzeniem.
+~Tak przy relacji częściowej#P nie oznacza pełnego zawierania.
+}
+
+::ENDO_03_11_FORM_MAPOWANIE_09::A1 mieści się w B1 i B1 mieści się w F1 z kolejnymi dodatkowymi obiektami. Jaka relacja A1 do F1 {
+=S#F1 obejmuje A1 i dodatkowe elementy.
+~N#Zakresy nie są rozłączne.
+~W#Cel jest szerszy.
+}
+
+::ENDO_03_11_FORM_MAPOWANIE_10::Dwa częściowe dopasowania w łańcuchu oznaczają {
+=Potrzebę sprawdzenia bezpośrednich zakresów#Bezpośrednia relacja może być różna.
+~Zawsze E#Częściowe pokrycie nie gwarantuje równości.
+~Zawsze P#Dwa P mogą dać rozłączność.
+}
+
+::ENDO_03_11_FORM_MAPOWANIE_11::Raport C ma 8,1,1. Które rozkłady I mogą go dać {
+=Zarówno 5,3,1,1 jak 2,6,1,1#Obie sumy pierwszych dwóch to osiem.
+~Wyłącznie 5,3,1,1#Złączenie nie zachowuje obu liczebności.
+~Wyłącznie 2,6,1,1#Pierwszy rozkład również pasuje.
+}
+
+::ENDO_03_11_FORM_MAPOWANIE_12::Co jest potrzebne, aby po złączeniu odczytać szczegółową etykietę karty {
+=Zachowany zapis źródłowy i jego definicja#Uogólnienie samo nie zachowuje szczegółu.
+~Tylko liczebność nowej kategorii#Zbiorcza liczba nie określa pojedynczego przypisania.
+~Podobna nazwa#Podobieństwo napisu nie jest tożsamością.
+}
