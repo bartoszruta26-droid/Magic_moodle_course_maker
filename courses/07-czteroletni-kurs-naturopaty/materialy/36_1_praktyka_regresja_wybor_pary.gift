@@ -1,0 +1,71 @@
+::NATU_FORM_36_01_REGRESJA_01::Co stanowi stały składnik w katalogu B {
+=Baza 20#Baza jest ustalona w instrukcji.
+~Drugi dodatek#E2 może się zmieniać.
+~Wartość X#X składa się z bazy i dodatku.
+}
+
+::NATU_FORM_36_01_REGRESJA_02::Które karty tworzą wysoką grupę B {
+=B1 B2 B3#Wybór dotyczy najwyższych X.
+~B1 B4 B5#To nie są trzy najwyższe X.
+~B4 B5 B6#To grupa najniższych X.
+}
+
+::NATU_FORM_36_01_REGRESJA_03::Jaka jest średnia Y wysokiej grupy B {
+=22#Suma 66 podzielona przez trzy daje 22.
+~24#To średnia X.
+~27#To pojedyncze Y.
+}
+
+::NATU_FORM_36_01_REGRESJA_04::Która karta B oddala się od M mimo średniego zbliżenia grupy wysokiej {
+=B1#Odległość rośnie z 6 do 7.
+~B2#Odległość maleje do zera.
+~B3#Odległość maleje mimo zmiany znaku.
+}
+
+::NATU_FORM_36_01_REGRESJA_05::Co jest wspólne dla dwóch grup wysokich z katalogu C {
+=C2#C2 należy do obu grup.
+~C1 i C3#Te ID należą tylko do jednej z grup.
+~Wszystkie ID#Reguły wyboru wyznaczają różne zbiory.
+}
+
+::NATU_FORM_36_01_REGRESJA_06::Co daje identyczność kolumn w katalogu E {
+=Brak zbliżenia średniej wybranej grupy#Wszystkie wartości pozostają te same.
+~Konieczne zmniejszenie odległości#Istnieje kontrprzykład E.
+~Brak możliwości policzenia średniej#Dane są kompletne.
+}
+
+::NATU_FORM_36_01_REGRESJA_07::Co zmienia się w katalogu F {
+=Pełna średnia Y wzrasta o dwa#Y równa się X plus dwa.
+~Każda karta dostaje inną bazę#Nie podano zmian baz.
+~Wszystkie odległości od 10 maleją#Wysokie wartości oddalają się od 10.
+}
+
+::NATU_FORM_36_01_REGRESJA_08::Jaka jest średnia Y dla X równego 12 przy równych wagach P {
+=10#Średnia zapisów 12 i 8 wynosi 10.
+~12#To wartość jednej pary.
+~8#To wartość drugiej pary.
+}
+
+::NATU_FORM_36_01_REGRESJA_09::Jaka jest średnia ważona Y wysokiej grupy P przy wagach trzy i jeden {
+=11#Trzy razy 12 i raz 8 podzielone przez cztery daje 11.
+~10#To średnia przy równych wagach.
+~12#To nie średnia obu ważonych wartości.
+}
+
+::NATU_FORM_36_01_REGRESJA_10::Czy pojedyncza para P może przyjąć Y równe 11 {
+=Nie w tym katalogu#Możliwe wartości to tylko 8 i 12.
+~Tak zawsze#Średnia nie jest pojedynczą odpowiedzią.
+~Tak przy wadze trzy#Waga nie zmienia zapisanej liczby.
+}
+
+::NATU_FORM_36_01_REGRESJA_11::Jakie są średnie X i Y grupy zielonej G {
+=17 i 13#G1 i G2 mają właśnie takie średnie.
+~10 i 10#To średnie całego zbioru.
+~3 i 7#To średnie grupy niskich X.
+}
+
+::NATU_FORM_36_01_REGRESJA_12::Co dowodzi sama tabela G {
+=Średnia wybranej grupy jest bliższa M w drugiej kolumnie#To bezpośrednio sprawdzalna własność tabeli.
+~Kolor powoduje zmianę#Brak takiego związku przyczynowego w danych.
+~Każdy wynik musi wrócić do M#Własność grupowa nie obowiązuje każdej karty.
+}
