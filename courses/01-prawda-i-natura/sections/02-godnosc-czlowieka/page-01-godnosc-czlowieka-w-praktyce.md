@@ -120,6 +120,73 @@ Nie trzeba udawać zgodności wszystkich systemów moralnych. Chodzi o uczciwą 
 
 Zapisuj minimum danych potrzebnych do analizy. Nie wpisuj prawdziwych nazwisk ani rozpoznań zdrowotnych. Szczegółowe dane osobowe nie są warunkiem wykazania umiejętności rozumowania moralnego.
 
+## 7a. 🧭 Godność w ponownym rozpatrzeniu decyzji: wysłuchanie, uzasadnienie, korekta
+
+Karta z punktu 7 opisuje pojedynczą decyzję. Brakuje w niej jeszcze rozróżnienia między oceną pierwszego rozstrzygnięcia i ponowną oceną po otrzymaniu uwag. W tej pracowni nie zmieniamy zasad zaliczania ani nie rozstrzygamy prawdziwych sporów. Ćwiczymy na fikcyjnych kartach organizacji wystawy. Celem jest odróżnienie godnej, uzasadnionej odmowy od arbitralnego zamknięcia rozmowy, nawet jeżeli obie kończą się identycznym wynikiem.
+
+### Cztery pola ponownego rozpatrzenia
+
+W katolickiej deklaracji [Dignitas infinita, 7–8](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html) wartość człowieka nie zależy od społecznego uznania ani jakości jego czynów. Odpowiedzialność za decyzję pozostaje odrębna. Wniosek dydaktyczny: nie trzeba przyznawać każdej prośbie racji, aby potraktować jej autora jako podmiot zdolny do przedstawienia argumentu.
+
+Pomocniczą analogię organizacyjną daje [Europejski Kodeks Dobrej Praktyki Administracyjnej](https://www.ombudsman.europa.eu/en/publication/en/3510), zwłaszcza zasady bezstronności, wysłuchania, uzasadnienia i wskazania możliwości zaskarżenia. Dokument dotyczy administracji instytucji UE, nie jest regulaminem naszej fikcyjnej wystawy. Poniższe pola są autorską metodą ćwiczenia, nie wykładnią prawa ani zapewnieniem, że w rzeczywistym sporze istnieje określony środek prawny.
+
+| Pole | Co trzeba zachować | Czego nie przesądza |
+|---|---|---|
+| 1. Stan pierwotny | Wersję kryterium, rozstrzygnięcie i jego racje | Że późniejsza uwaga nic nie zmieni |
+| 2. Nowa informacja | Konkretne zastrzeżenie, zakres, możliwość odpowiedzi | Że złożenie uwagi gwarantuje wynik |
+| 3. Ponowna ocena | Ocenę pierwotnych racji z uwzględnieniem nowej informacji; rozdzielenie roli autora decyzji i sprawdzającego | Że każda odmienna ocena jest automatycznie lepsza |
+| 4. Rezultat | Wynik, wyjaśnienie i ewentualną korektę skutków | Że samo wysłanie wiadomości naprawiło problem |
+
+![Cztery odrębne pola ponownej oceny: decyzja, uwaga, sprawdzenie, rezultat](godnosc-ponowna-ocena.svg)
+
+[Animacja czterech faz (GIF, bez dźwięku)](godnosc-ponowna-ocena.gif) — po każdej fazie można wrócić do statycznej tabeli; wszystkie informacje są dostępne także tekstowo.
+
+```mermaid
+flowchart LR
+ A["1. Pierwotne racje"] --> B["2. Uwaga do konkretnego pola"]
+ B --> C["3. Ponowna ocena"]
+ C --> D["4. Wynik i wyjaśnienie"]
+ D --> E["Korekta skutku albo uzasadnienie utrzymania"]
+```
+
+Alternatywa tekstowa: zachowaj pierwotne racje, przyjmij konkretną uwagę, porównaj ją z kryteriami, wyjaśnij rezultat i sprawdź potrzebę korekty skutku. Diagram nie gwarantuje zmiany wyniku.
+
+### Rozwiązany przykład: odmowa z dwóch perspektyw
+
+Fikcyjna pracownia ma dwie gabloty papierowe. Zasada ustalona przed wyborem: pierwszeństwo planszy możliwej do umieszczenia w wolnym formacie A3. Karta P opisuje planszę złożoną z dwóch arkuszy A4 zestawionych obok siebie. Koordynator odrzuca ją, uznając, że przekracza rozmiar. Autor karty przesyła szkic pokazujący, że całość mieści się w A3. Druga osoba sprawdza jedynie narysowane wymiary, nie przeszukuje historii uczestnika i nie ocenia jego nastawienia. Odkrywa pomyłkę. Pracownia poprawia listę dopuszczonych plansz, ale nie obiecuje pierwszeństwa w razie innych prawidłowych zgłoszeń.
+
+W tabeli zachowujemy: A — pierwotne kryterium A3 i mylne zastosowanie; B — szkic z wyjaśnieniem; C — odrębny odczyt kryterium i geometrii przez inną osobę; D — przywrócenie karty do porównania, informację o zmianie i rzeczywisty stan listy. Nie wpisujemy „autor został uznany za wartościowego”; godność nie była przedmiotem głosowania. Nie twierdzimy również, że nowa lista oznacza już umieszczenie planszy. Ten detal odróżnia przywrócenie możliwości udziału od ostatecznej alokacji miejsca.
+
+### Cztery zadania samodzielne
+
+**A. Odmowa pozostaje, racje się zmieniają.** W karcie Q wpisano błędną nazwę formatu; autor ją poprawia. Dodatkowo gabloty są już w całości przydzielone według wcześniejszego, uzgodnionego porządku. Zapisz oba powody osobno. Przygotuj krótką informację, która przyznaje rację w sprawie formatu, a nie obiecuje miejsca. Wskaż, co pozostanie do wyjaśnienia, jeżeli istnieje lista rezerwowa.
+
+**B. Zmiana kryterium po decyzji.** Pierwotne karty R i S były oceniane według liczby arkuszy. Po rozstrzygnięciu organizator pisze, że liczy się ich kolor. Na kartce wykonaj dwie kolumny: co było wiadomo przed zgłoszeniem, co stało się później. Opracuj uczciwą odpowiedź, która nie udaje, że nowe kryterium było pierwotne. Rozważ, czy ponowne porównanie wymaga zmiany planu całego warsztatu.
+
+**C. Sprawdzenie tylko z nazwy.** Autor decyzji K przekazuje kartę do kolegi, który odczytuje samą końcową adnotację „odmowa”, bez pierwotnych danych. Uczestnik otrzymuje informację „skontrolowano niezależnie”. Wyjaśnij różnicę między dwiema osobami a dwoma rzeczywistymi odczytami danych. Zaproponuj kartę, którą drugi sprawdzający może wypełnić bez poznawania prywatnej historii autora.
+
+**D. Korekta bez skutku.** Plansza T po ponownym sprawdzeniu zostaje dopuszczona, jednak wcześniejszą listę wydrukowano i pozostawiono na biurku. Jeden z wolontariuszy nadal stosuje stary wykaz. Zapisz oddzielnie zmianę decyzji, potwierdzenie odbioru i zmianę widocznego stanu wystawy. Sformułuj końcowe zdanie adekwatne do sytuacji, w której potwierdzono poprawienie pliku, lecz jeszcze nie wymianę wydruku.
+
+### Klucz i rubryka formacyjna
+
+A: poprawna korekta formatu usuwa pierwszy powód; zajęte miejsca mogą pozostawać niezależną przeszkodą. Komunikat: „Przyznajemy, że plansza spełniała wymóg formatu. Obecnie wszystkie gabloty są przydzielone. Sprawdzimy status ewentualnej listy rezerwowej”. Nie utożsamiaj naprawy jednego błędu z gwarancją zasobu.
+
+B: kryterium liczby arkuszy i ich koloru należy zapisać z osobnymi datami. Można rozważyć nową metodę dla następnej edycji, a jeżeli jest powód do ponownego porównania obecnych kart, trzeba go jasno wyjaśnić wszystkim zainteresowanym. Sam kolor nie oznacza większej wartości człowieka. Uczciwa korekta uznaje różnicę między nową propozycją a pierwotnym zobowiązaniem.
+
+C: kolejny podpis bez samodzielnego oglądu nie świadczy o niezależnej weryfikacji. Wzorcowa karta zawiera wersję kryterium, identyfikator planszy, jej anonimowy szkic, osobny zapis sprawdzenia i uzasadnienie. Zainteresowanie decyzją nie uzasadnia zbierania danych o przekonaniach ani relacjach osobistych autora.
+
+D: plik jest poprawiony, status wydruku pozostaje niepotwierdzony. Wzorcowy komunikat: „Zaktualizowano wykaz elektroniczny. Wymiana kopii papierowej i potwierdzenie jej odbioru pozostają do sprawdzenia”. Nie opisuj otwartego etapu w czasie przeszłym.
+
+Samokontrola, po 0–2 punkty za cztery elementy: (1) zachowanie pierwotnej przyczyny i wersji kryterium, (2) rozpoznanie znaczenia nowej informacji, (3) rzeczywista ponowna ocena bez wartościowania osoby, (4) dokładny opis rezultatu. Maksimum 8; popraw najsłabszą odpowiedź przed kolejnym ćwiczeniem. Nie ocenia się wyznania ani osobistych doświadczeń.
+
+### Materiały multimedialne i projekt interaktywny
+
+- [Accountability, transparency, and trust](https://www.youtube.com/watch?v=LdXIBXl9fHk), European Ombudsman, UE, EN, 14.01.2025. Film przedstawia związek odpowiedzialności i zaufania w administracji UE; nie ustanawia zasad fikcyjnej wystawy.
+- [Cómo presentar una queja al Defensor del Pueblo por Internet](https://www.youtube.com/watch?v=bAz7EyAq1yU), Canal Sénior, Hiszpania, ES, 2.02.2016. Historyczna prezentacja kanału składania uwag; analizuj rolę informacji, nie używaj jako aktualnej instrukcji prawnej.
+- [What is the Ombudsman's Office of Colombia and what does it do?](https://www.youtube.com/watch?v=vypM9tRsuXc), oficjalna Defensoría del Pueblo Colombia, Kolumbia, tytuł metadanych EN, opublikowany ok. lipca 2026 według wyszukiwarki, dokładnej daty i języka ścieżki nie potwierdzono. Porównaj ideę możliwości zgłaszania problemu; kompetencje instytucji pozostają lokalne.
+
+Sprawdzono publiczne metadane odsyłaczy 27.12.2026; nie potwierdzono pełnego odtworzenia ani otwartej licencji. Tylko linki, bez kopiowania nagrań. [NIEOPERACYJNA specyfikacja bogatego H5P](godnosc-ponowna-ocena-storyboard.md) określa cztery odkrywane pola, wybory z feedbackiem oraz identyczną ścieżkę tekstową. Nie jest to pakiet gotowy do importu.
+
 ## 8. Najczęstsze błędy i autokontrola
 
 | Błąd | Dlaczego przeszkadza | Lepsza praktyka |
