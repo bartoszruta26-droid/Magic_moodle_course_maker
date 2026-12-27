@@ -1,0 +1,3 @@
+# Multimedia 3.6
+
+[Mapa wpisu reumatologicznego — H5P](mapa_wpisu.h5p): autorska klikana infografika, cztery hotspoty, suwak porównawczy, animacja GIF cztery klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniem. Alternatywa tekstowa: [stacje A–C](../../3_6_dokumentacja.md). Pakiet content-only, zależności w manifeście, render i import nieprzetestowane. [AHRQ Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN, przykłady wideo i tekst o potwierdzaniu informacji; zwykły odsyłacz bez kopiowania. [RPP](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej), PL. Sprawdzono 27.12.2026.

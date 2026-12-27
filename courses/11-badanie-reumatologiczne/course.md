@@ -50,6 +50,8 @@
 
 ### 3.6. Dokumentacja
 
+[Temat i ćwiczenia](3_6_dokumentacja.md) · [Multimedia i H5P](modul-03/03-06/media.md)
+
 ## Moduł 4. Stawy obwodowe
 
 ### 4.1. Dłoń i nadgarstek
