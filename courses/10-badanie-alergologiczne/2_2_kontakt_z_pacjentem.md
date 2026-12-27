@@ -106,6 +106,46 @@ Przygotuj dla fikcyjnej osoby informację organizacyjną dotyczącą poprawienia
 Po dwa punkty za rozpoznanie luki i poprawny kierunek przekazania informacji w sześciu kartach, dodatkowo sześć za poprawne wartości obliczeń oraz jeden za jawne określenie ograniczenia. Maksymalnie 19 punktów. Pracownia nie rozstrzyga etiologii reakcji. Zachowany H5P utrwala ogólne pola pierwszego kontaktu; nie jest narzędziem diagnostycznym ani formularzem przyjmowania rzeczywistych danych.
 
 
+## 8. Pracownia E — ochrona relacji osoby, dostępność i zakres przekazania
+
+Rozmowa o podejrzewanej reakcji może zawierać informacje o zdrowiu, przyjmowanych produktach, przeszłych doświadczeniach i sprawach osobistych. W modelowym pierwszym kontakcie nie można zakładać, że obecność osoby towarzyszącej automatycznie oznacza upoważnienie do uzyskania wszystkich informacji lub że każdy członek zespołu potrzebuje pełnych danych. [Rzecznik Praw Pacjenta, Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji) [7] omawia poufność oraz przewidziane prawem przypadki przekazywania informacji. W kursie analizujemy wyłącznie hipotetyczne dokumenty, a konkretna podstawa prawna i zakres dostępności pozostają do weryfikacji przez właściwy podmiot. Nie wydajemy decyzji dotyczącej udostępnienia prawdziwych danych.
+
+[NICE CG138, 1.5.4](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=15) [8] wskazuje potrzebę ustalenia formy komunikacji odpowiadającej potrzebom pacjenta. Dostępny przekaz nie jest jedynie uproszczonym słownictwem. Może wymagać tekstu, większej czcionki, właściwej pomocy językowej albo równoważnego sposobu zgłaszania pytań. Nie ustalamy zdolności rozumienia osoby na podstawie jej języka, wieku, niepełnosprawności albo towarzystwa innej osoby. Drugim ważnym aspektem jest ciągłość informacji: jeśli pojawia się nowa wersja dokumentu, należy zachować jego pochodzenie oraz właściwy status, bez samodzielnego uchylania ostrzeżenia.
+
+### Stacja E1. Dwie wersje rozmowy z osobą towarzyszącą
+
+Grupa otrzymuje fikcyjny scenariusz A: osoba towarzysząca odpowiada przed rozmówcą i prosi o przekazanie wszystkich wcześniejszych wyników. Scenariusz B: rozmówca sam wskazuje chęć skorzystania z pomocy tej osoby przy odczytaniu neutralnego komunikatu organizacyjnego. W zadaniu trzeba odróżnić pomoc w odczytaniu komunikatu od uprawnienia do otrzymania całej historii. Nie przypisujemy nikomu zamiaru naruszenia prywatności. Modelowe rozwiązanie wyjaśnia, że zakres i podstawa przekazania muszą zostać ustalone przez właściwy personel. Nie żądamy upoważnień od rzeczywistych uczestników zajęć; nie zawieramy danych identyfikujących.
+
+Przygotuj trzy kartoniki: informacja ogólna o sposobie umówienia wizyty, informacja o indywidualnym stanie zdrowia i informacja o fikcyjnej niezgodności dokumentacji. Wskaż, kto może potrzebować danej informacji, jaki zakres jest wystarczający do określonego celu i czego brakuje do ustalenia właściwego odbiorcy. Bez potwierdzonej podstawy nie oznaczaj przekazania chronionych informacji jako dokonanego. Przy rzeczywistym zagrożeniu zdrowia lub życia pomoc alarmowa ma pierwszeństwo, a potrzebne informacje przekazuje się właściwym osobom zgodnie z prawem.
+
+### Stacja E2. Sześć przypadków praktycznej redakcji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AK13 | Osoba towarzysząca chce uzyskać wszystkie dane, choć nie ustalono podstawy dostępu. | Odróżnić wsparcie komunikacji od udostępniania informacji; skierować pytanie do właściwej osoby. |
+| AK14 | Materiał edukacyjny ma zawierać fragment prawdziwej historii alergologicznej. | Zastąpić go fikcyjną kartą; nie ujawniać prywatnych danych. |
+| AK15 | W formularzu pole „język” użyto jako ocenę współpracy. | Rozdzielić preferencję komunikacji od niepotwierdzonej oceny osoby. |
+| AK16 | Aktualna wersja komunikatu jest wyłącznie graficzna. | Przygotować równoważny tekst zawierający te same informacje organizacyjne. |
+| AK17 | Dwa zespoły otrzymały odmienne wersje modelowej notatki bez daty. | Ustalić wersję właściwą; zachować ślad zmian i źródła. |
+| AK18 | W modelu istnieje wcześniejsze ostrzeżenie, a rozmówca prosi o jego usunięcie. | Zachować informację i skierować sprawę do właściwego personelu; nie uchylać ostrzeżenia w ćwiczeniu. |
+
+### Stacja E3. Rachunek zakresu i odpowiedzialności
+
+Zbiór 25 fikcyjnych komunikatów: 20 wskazuje adresata, 18 cel przekazania, 16 oba pola. Udziały to 80%, 72%, 64%. Co najmniej jedno pole: 20 + 18 − 16 = 22/25 (88%); trzy nie mają żadnego. Udziały odnoszą się do dokumentacji, nie do zgodności prawnej poszczególnych działań. Sama identyfikacja adresata nie stanowi upoważnienia do uzyskania informacji. Zespół ma odróżnić kompletność pól od rzeczywistej podstawy przekazania.
+
+### Stacja E4. Zapis neutralnego komunikatu
+
+Zredaguj krótkie zdanie, które nie zawiera danych prywatnych: „Dostarczone dokumenty różnią się wersją i zakresem. Sprawa wymaga sprawdzenia przez właściwy zespół przed uznaniem informacji za aktualną”. Osobno zaznacz dostępny format, nie dopisuj powodu medycznego. W scenariuszu nie występuje osoba realna, nie kontaktujemy się z placówkami i nie zmieniamy żadnych zaleceń. Ocena pracowni obejmuje sześć kart po dwa punkty, cztery punkty za rachunki i dwa za prawidłowe rozróżnienie podstawy przekazania i kompletności informacji. Nie jest to orzeczenie o zgodności prawnej.
+
+
+### Stacja E5. Korekta informacji przy zmianie źródła
+
+Prowadzący daje dwa fikcyjne wydruki z dwiema datami. W pierwszej wersji zapis wskazuje podejrzewany problem, w drugiej zmienił się jedynie opis sposobu przekazania. Uczestnik ma wskazać, czy zmieniła się treść kliniczna, czy tylko forma informacyjna. Jeżeli w dokumencie zapisano „przekazano na piśmie”, nie oznacza to automatycznie, że odbiorca upoważnił inne osoby do lektury. Jeżeli nie odnotowano reakcji na informację, nie można dopisać zrozumienia ani odmowy. Modelowe rozwiązanie wymaga trzech osobnych pól: status informacji medycznej, status jej przekazania oraz status potwierdzenia odbioru. Każde odnosi się do innego zdarzenia.
+
+Następnie przygotuj po jednej roboczej informacji dla dwóch hipotetycznych odbiorców: osoby korzystającej z opieki i członka zespołu właściwego do wyjaśnienia rozbieżności. Pierwszej należy zrozumiale wyjaśnić cel dalszego sprawdzenia bez tworzenia fałszywego poczucia pewności. Drugiej potrzebny jest zakres rozbieżności oraz źródło dokumentów, w granicach właściwych uprawnień. Nie dodawaj historii zdarzeń do wiadomości organizacyjnej, jeśli nie jest konieczna. Brak uprawnionego odbiorcy oznacza potrzebę ustalenia drogi przekazania, nie dowolne udostępnienie.
+
+W ocenie prowadzący sprawdza jeszcze, czy uczestnik potrafi wskazać różnicę między wersją wiadomości a wersją źródłowej dokumentacji. Wzorcowy wynik nie jest nowym rozpoznaniem, tylko poprawioną informacją o zakresie i statusie danych. Przy niejasności lub sprzeczności uczestnik zapisuje brak potwierdzenia, nie rozstrzyga jej przez próbę prowokacji, podawanie produktów lub samodzielną ocenę tolerancji. Przy rzeczywistym zagrożeniu zdrowia lub życia pomoc alarmowa ma pierwszeństwo.
+
 ## Źródła
 
 1. RPP. [Poradnik Dobrej Komunikacji](https://www.gov.pl/web/rpp/poradnik-dobrej-komunikacji), PL.
@@ -115,5 +155,8 @@ Po dwa punkty za rozpoznanie luki i poprawny kierunek przekazania informacji w s
 5. Cardona V, et al. [World Allergy Organization Anaphylaxis Guidance 2020](https://www.worldallergyorganizationjournal.org/article/S1939-4551%252820%252930375-6/fulltext), EN.
 
 6. NICE. [NG197 – Shared decision making, recommendations](https://www.nice.org.uk/guidance/ng197/chapter/Recommendations), EN; komunikacja i sprawdzenie zrozumienia. Odczyt źródła 27.12.2026; bez stosowania go jako polskiego przepisu.
+
+7. RPP. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji), PL.
+8. NICE. [CG138, patient experience, 1.5.4](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=15), EN.
 
 Odsyłacze odczytano 27.12.2026, bez reprodukcji materiału zewnętrznego. Recenzja kliniczna i prawna oraz pilotaż Moodle pozostają otwarte.
