@@ -1,0 +1,71 @@
+::ENDO_FORM_04_12_ODPORNE_01_srednia::W W2 karty 6,8,10,12,34. Jaka jest pełna średnia {
+=14#Suma 70 dzielona przez 5
+~10#To mediana i T1
+~34#To wartość krańcowa
+}
+
+::ENDO_FORM_04_12_ODPORNE_02_mediana::W W2 jaka jest mediana {
+=10#Trzecia pozycja uporządkowana
+~14#To średnia
+~34#To maksimum
+}
+
+::ENDO_FORM_04_12_ODPORNE_03_t1::Co opisuje T1 pięciokartowej listy {
+=Średnią trzech środkowych pozycji#Pełna lista nadal istnieje
+~Średnią pięciu kart#To inna miara
+~Prawdziwość pozostałych kart#Statystyka nie ustala prawdziwości
+}
+
+::ENDO_FORM_04_12_ODPORNE_04_mad::Czym jest MAD w tym modelu {
+=Medianą odległości od mediany#Liczymy bezwzględne różnice i pozycję centralną
+~Średnią odległości#To inny opis
+~Największą odległością#MAD nie jest rozstępem
+}
+
+::ENDO_FORM_04_12_ODPORNE_05_zero::B3 ma karty 10,10,10,10,30. Jaki MAD {
+=0#Cztery odległości od mediany są zerowe
+~20#To rozstęp
+~4#To średnia odległości
+}
+
+::ENDO_FORM_04_12_ODPORNE_06_skrajne::Czy jednakowa mediana i MAD w B1 i B2 oznaczają ten sam rozstęp {
+=Nie#Rozstępy wynoszą 4 i 16
+~Tak#Statystyki skrótowe nie odtwarzają krańców
+~Tak, jeśli średnia równa#Średnia też jest taka sama
+}
+
+::ENDO_FORM_04_12_ODPORNE_07_centralna::Gdy w A1 centralne 9 zmienia się na 10, co z medianą {
+=Wzrasta do 10#Zmieniono środkową pozycję
+~Pozostaje 9#Nie w tej zmianie
+~Zawsze jest 0#Nie istnieje taka zasada
+}
+
+::ENDO_FORM_04_12_ODPORNE_08_powtorzenia::C1 ma dwa zera; T1 pomija jedną najniższą pozycję. Ile zer pozostaje w T1 {
+=Jedno#Pominięcie dotyczy jednej pozycji
+~Żadne#Nie pomijamy wszystkich równych wartości
+~Dwa#Jedna skrajna pozycja nie uczestniczy w rachunku
+}
+
+::ENDO_FORM_04_12_ODPORNE_09_parzyste::W C2 uporządkowano osiem kart, środkowe to 6 i 8. Jaka mediana {
+=7#Średnia dwóch środkowych według konwencji
+~6#Tylko niższa pozycja nie wystarcza
+~8#Tylko wyższa pozycja nie wystarcza
+}
+
+::ENDO_FORM_04_12_ODPORNE_10_niepelne::Średnia sześciu znanych kart D3 jest 12. Czy to dokładna pełna średnia siedmiu kart {
+=Nie#Brakująca karta może zmienić wynik
+~Tak zawsze#Nie znamy wartości d
+~Tak, jeśli mediana też 12#Równość skrótów nie uzupełnia braku
+}
+
+::ENDO_FORM_04_12_ODPORNE_11_kopia::D4 ma osiem wpisów, ale siedem różnych kart. Który mianownik dotyczy kart {
+=7#Jeden wpis kopiuje kartę f
+~8#To liczba wpisów
+~6#Nie ma podstawy do odjęcia dodatkowej karty
+}
+
+::ENDO_FORM_04_12_ODPORNE_12_wniosek::Czy stabilna mediana przy zmianie krańcowej karty dowodzi, że ta karta jest nieprawdziwa {
+=Nie#Własność statystyki nie rozstrzyga prawdziwości
+~Tak#Nie wolno tego wnioskować z mediany
+~Tak jeżeli MAD niezmienny#Stabilność dwóch opisów nie wystarcza
+}
