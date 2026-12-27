@@ -208,6 +208,31 @@ W [KKK 1929–1933](https://www.vatican.va/content/catechism/en/part_three/secti
 
 **Próba syntezy:** w trzech akapitach opisz wspólny cel, ograniczenia wiedzy i sposób uzyskania rzetelnej informacji zwrotnej. Zakończ zdaniem o granicach własnej kompetencji. Recenzent sprawdza poprawność argumentacji i rachunku, nie ocenia światopoglądu. Można wykorzystać zachowany H5P jako autokontrolę. Nie zwiększamy długości eseju kursanta ani nie zmieniamy jego rubryki.
 
+## 15. Pracownia XII. Pomocniczość: wsparcie bez przejmowania decyzji
+
+[KKK 1883–1885](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_1/i_human-vocation.index.html) [15] przedstawia pomocniczość jako zasadę rozumnego uporządkowania życia społecznego. Większa wspólnota powinna wspierać mniejszą, jeżeli tego potrzebuje, zamiast bez uzasadnienia przejmować jej właściwe zadania. Nie jest to nakaz pozostawiania człowieka bez pomocy, gdy sam nie może zaspokoić potrzeb. W [Caritas in veritate 57–58](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html) [16] Benedykt XVI zestawia tę zasadę z solidarnością. Pomoc odpowiadająca godności człowieka uwzględnia jego udział w decyzjach i rzeczywiste możliwości. Nie można z niej uczynić uzasadnienia dla zależności narzuconej osobie ani warunku, że musi poradzić sobie sama.
+
+### 15.1. Pracownia decyzji organizacyjnej
+
+Fikcyjna grupa przygotowuje miejsce do pracy nad syntezą kursu. Jedna osoba potrzebuje tekstu w prostszym formacie, druga chce pracować samodzielnie, a trzecia prosi o możliwość zadawania pytań. Zadanie prowadzącego polega na przygotowaniu warunków, w których każda może zrealizować ten sam cel edukacyjny. Nie wolno z góry przypisywać innym ograniczeń ani przejmować ich zadania. Nie jest to jednak wymóg realizacji zadań bez wsparcia. Prowadzący odróżnia możliwość dostosowania formy od wykonania pracy za uczestnika. Jeśli osoba potrzebuje specjalistycznego wsparcia, odnotowuje właściwą rolę, zamiast ją sobie przyznawać.
+
+| Karta | Modelowy problem | Kierunek uzasadnienia |
+|---|---|---|
+| PN25 | Organizator bez uzgodnienia wykonuje cały projekt za osobę. | Sprawdzić potrzebę wsparcia i zakres, który osoba chce zachować. |
+| PN26 | W imię samodzielności odmówiono dostępnego formatu. | Pomocniczość nie znosi solidarności i odpowiedzialności za dostępność. |
+| PN27 | Wspólnota uznaje, że zna cel człowieka lepiej niż on sam. | Wysłuchać zgłoszonej preferencji, nie przypisywać niezdolności. |
+| PN28 | Warunek pomocy wymaga rezygnacji z prywatności. | Oddzielić potrzebną informację od nadmiarowego żądania. |
+| PN29 | Lokalna decyzja przekracza uprawnienia jej autora. | Rozpoznać właściwą kompetencję, nie zastępować jej dobrą intencją. |
+| PN30 | W modelu istnieje faktyczne zagrożenie, a osoba nie może sama uzyskać pomocy. | W rzeczywistej sytuacji zapewnić właściwą ochronę bez zwłoki. |
+
+## 16. Pracownia XIII. Udział i odpowiedzialność w osobistej syntezie
+
+W [KKK 1913–1917](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/iii_responsibility_and_participation.html) [17] udział w życiu społecznym łączy się z odpowiedzialnością i dobrowolnością zaangażowania. Nie oceniamy zaangażowania uczestnika na podstawie deklaracji religijnych. Przygotuj trzy rubryki: decyzja, którą osoba podejmuje w granicach swej roli; wsparcie, które może otrzymać; odpowiedzialność za sprawdzenie skutku. W każdej wskaż jedno ograniczenie wiedzy. W razie nowych okoliczności przewiduj możliwość korekty, nie narzucaj rozwiązania przed ustaleniem faktów.
+
+W fikcyjnym modelu 12 zgłoszeń dotyczących dostępności rozpatrzono w dwóch trybach: osiem z lokalnym uzgodnieniem, siedem ze wsparciem dodatkowym, w tym cztery z obiema formami. Z co najmniej jedną formą wiąże się 8+7−4 = 11 zgłoszeń, czyli około 91,7%; z obiema 4/12 ≈ 33,3%. Jedno nie ma żadnego z tych potwierdzeń. Nie wynika z tego, że 11 problemów rozwiązano: opisujemy odnotowaną formę reakcji, nie rezultat. Student wskazuje, jak rozróżnić przyjęcie zgłoszenia i faktyczne usunięcie bariery, bez pozyskiwania prywatnych danych.
+
+**Próba syntezy:** połącz prawdę o faktycznych okolicznościach, godność i odpowiedzialność w jednym uzasadnieniu. Wskaż granicę własnej kompetencji oraz sposób sprawdzenia skutku. Oceniany jest tekst, nie życiowa sytuacja uczestnika. Esej 1500 słów i dotychczasowe kryteria pozostają bez zmian. Zachowane ćwiczenia H5P służą osobnej autokontroli.
+
 ## Bibliografia — źródła do samodzielnego odczytu
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 1954–1960: Prawo naturalne [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html
@@ -228,6 +253,10 @@ W [KKK 1929–1933](https://www.vatican.va/content/catechism/en/part_three/secti
 12. KKK. [Human Solidarity](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html), 1939–1942, EN.
 13. Sobór Watykański II. [Gaudium et spes](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), nr 30–31, EN.
 14. KKK. [Respect for the Human Person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), 1929–1933, EN; nowe odsyłacze sprawdzono 27.12.2026.
+
+15. KKK. [The Communal Character of the Human Vocation](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_1/i_human-vocation.index.html), 1883–1885, EN.
+16. Benedykt XVI. [Caritas in veritate](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html), nr 57–58, PL.
+17. KKK. [Responsibility and Participation](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/iii_responsibility_and_participation.html), 1913–1917, EN. Nowe odsyłacze sprawdzono 27.12.2026.
 
 **Status:** treść i diagram w Markdown, pytania z kluczem tekstowym. Nie zastępuje odrębnego pakietu H5P, ankiety Moodle ani egzaminu. Niezależna recenzja i import nie zostały wykonane.
 
