@@ -145,6 +145,47 @@ Przygotuj trzy zdania przeznaczone dla modelowego odbiorcy: „W źródle opisan
 
 Oceń sześć kart po dwa punkty, cztery udziały po jednym punkcie i cztery pola metryki po jednym punkcie. Zaliczenie potwierdza jedynie opanowanie ćwiczenia. Niedopuszczalne jest proponowanie samodzielnych prób na osobach, przypisywanie rozpoznania z rysunku lub ignorowanie nagłych objawów. Pakiet H5P utrwala ogólne rozróżnienia budowy, funkcji, opisu i granic wniosku; niniejsze stacje rozszerzają tekstową alternatywę.
 
+## 2.2.6. Pracownia F — błona maziowa, płyn i chrząstka jako odrębne elementy
+
+[OpenStax 9.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints) [2] przedstawia staw maziowy jako połączenie z jamą stawową oraz strukturami umożliwiającymi ruch. Warstwa chrząstki na powierzchniach stawowych i płyn maziowy pełnią różne, uzupełniające się funkcje w zmniejszaniu tarcia. [OpenStax 4.1](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues) [5] rozróżnia błony łącznotkankowe, w tym błonę maziową, od błon nabłonkowych. W obrębie stawu błona maziowa i chrząstka stawowa nie są tą samą strukturą. W ćwiczeniu nie wykonuje się punkcji, pobrania płynu, badania ruchomości ani prób zwiększania obciążenia. Celem jest odrębne rozpoznanie lokalizacji, składu i roli.
+
+W uproszczonym modelu można przedstawiać jamę stawową jako miejsce, w którym występuje płyn, nie jako pustą szczelinę. Wzajemne położenie warstw nie przesądza o ich grubości w rzeczywistym stawie; edukacyjny przekrój jest celowo schematyczny. Brak własnej sieci naczyniowej typowej chrząstki stawowej wiąże się ze specyficznym sposobem wymiany substancji odżywczych. Jednak tak opisany mechanizm nie dowodzi, że dowolny ruch, masaż albo manipulacja zwiększy odżywianie chrząstki w określonym przypadku. Nie należy z opisu biologicznego wyprowadzać indywidualnych zaleceń wysiłkowych, dawkowania ruchu lub obciążenia.
+
+| Pojęcie | Rola w modelu | Granica modelu |
+|---|---|---|
+| Błona maziowa | Element torebki związany z płynem maziowym | Nie jest chrząstką stawową |
+| Płyn maziowy | Środowisko jamy, uczestniczy w zmniejszaniu tarcia | Ilość schematycznych pól nie określa objętości |
+| Chrząstka stawowa | Warstwa na określonych powierzchniach stawu | Nie opisuje samodzielnie funkcji całego połączenia |
+| Torebka | Ogranicza jamę stawową, wiąże się ze stabilnością | Model nie wskazuje indywidualnej sprawności |
+
+### Stacja F1. Plan odczytu przekroju
+
+Zespół otrzymuje papierowy prostokąt z trzema kolorami: A, B i C. Każdy kolor ma osobną legendę. Podpis jednej warstwy jest celowo błędny, a druga nie ma oznaczenia. Uczestnik sprawdza poprawność etykiet na podstawie rysunku i źródłowego opisu, nie zgaduje nieoznaczonej struktury. Następnie tworzy równoważny opis tekstowy, który pozwala rozwiązać zadanie bez korzystania z koloru. Nie wykorzystujemy zdjęć obrazowania klinicznego i nie uczymy interpretowania rzeczywistych badań.
+
+### Stacja F2. Sześć przypadków porównania informacji
+
+| Karta | Modelowy błąd lub luka | Klucz |
+|---|---|---|
+| SJ13 | W opisie błonę maziową nazwano warstwą chrząstki. | Odróżnić struktury i poprawić etykietę. |
+| SJ14 | Jamę schematyczną przedstawiono jako całkowicie pustą przestrzeń. | W modelu stawu maziowego uwzględnić płyn, bez wyznaczania objętości. |
+| SJ15 | Na podstawie grubości kreski wyliczono grubość chrząstki. | Brak kalibracji; schemat nie jest pomiarem. |
+| SJ16 | Dwa wpisy o odmiennym stawie zestawiono bez wskazania strony lub metody. | Brak porównywalności; zweryfikować metadane. |
+| SJ17 | Zdanie o zmniejszeniu tarcia uznano za dowód skuteczności konkretnej terapii. | Mechanizm biologiczny nie zastępuje badań klinicznych. |
+| SJ18 | W fikcyjnym opisie występuje gwałtowne pogorszenie funkcji po urazie. | Nie przeprowadzać prób; właściwa pilna ocena, w rzeczywistym zagrożeniu 112/999. |
+
+### Stacja F3. Rachunek porównywalności schematów
+
+W grupie 20 modelowych plansz 16 ma legendę, 15 ma określoną orientację, 12 oba pola. Udziały to 80%, 75%, 60%. Co najmniej jedno pole: 16 + 15 − 12 = 19/20 (95%); jedna plansza nie ma żadnego. Są to miary opisu materiału dydaktycznego, a nie cechy kliniczne. Dobra legenda nie potwierdza jeszcze poprawności merytorycznej; trzeba porównać jej treść z wiarygodnym źródłem. Dla każdej planszy ustal, jakie pytanie można zadać i jakiego pytania nie można rozstrzygnąć bez innych danych.
+
+### Stacja F4. Komunikat o granicach opisu
+
+W fikcyjnym raporcie zamieszczono zdanie „w obrazie opisano zmianę powierzchni”. Nie podano daty, metody ani wpływu na funkcjonowanie. Drugi dokument to relacja osoby o ograniczonej aktywności, nie określa jednak połączenia ze wspomnianym raportem. Kursant pisze oddzielnie, jakie informacje znajdują się w obu zapisach, jakie są luki i do kogo należy skierować pytanie. Nie tworzy zaleceń ruchowych, nie ustala rokowania lub przyczyny. Wersję dokumentu należy opisać tak, by korekta etykiety nie została mylnie przypisana zmianie biologicznej. Pracownia jest uzupełnieniem tekstowej alternatywy H5P, a jej wynik nie jest sprawdzianem umiejętności klinicznego badania. Recenzja specjalistyczna i testy Moodle pozostają otwarte.
+
+
+### Stacja F5. Weryfikacja słownika pojęć
+
+Prowadzący przedstawia fikcyjną tabelę, w której „błona”, „płyn” i „macierz” zostały opisane jako synonimy. Uczestnik przygotowuje trzy krótkie definicje, odwołując się do właściwego źródła i zaznaczając, czy dany termin opisuje strukturę tkankową, środowisko jamy czy składnik organizacji tkanki. Następnie sprawdza, czy podpis stosuje ten sam termin konsekwentnie na całej planszy. Nie przypisuje brakujących cech konkretnej osobie. Jeżeli w dokumentach spotyka się odmienny przekład pojęcia, podaje oba warianty i wskazuje kontekst zamiast arbitralnie zastępować jeden drugim. Dwa punkty przyznaje się za poprawne rozróżnienie każdej pary, jeden za źródło i jeden za uzasadnienie granicy wniosku. Ocena nie oznacza potwierdzenia zdolności wykonywania procedur medycznych. W dalszej pracy należy sprawdzić, czy opis alternatywny schematu odtwarza relacje bez uzależnienia od koloru.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 9.1 Classification of Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints). EN; porównanie klasyfikacji.
@@ -152,5 +193,7 @@ Oceń sześć kart po dwa punkty, cztery udziały po jednym punkcie i cztery pol
 3. NICE. [NG226: Osteoarthritis in over 16s, recommendations](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations). EN; zasady rozpoznawania i ograniczenia rutynowego obrazowania, link do źródła.
 
 4. OpenStax. [Anatomy and Physiology 2e, 4.3 Connective Tissue Supports and Protects](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects), EN; typy tkanki chrzęstnej, odsyłacz do wydawcy (CC BY-NC-SA 4.0, bez kopiowania grafik).
+
+5. OpenStax. [Anatomy and Physiology 2e, 4.1 Types of Tissues](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues), EN; typy błon tkankowych, odsyłacz do wydawcy, CC BY-NC-SA 4.0, bez reprodukcji grafik.
 
 Źródła odczytano 27.12.2026. Materiał wymaga recenzji ortopedycznej/fizjoterapeutycznej i pilotażu Moodle.
