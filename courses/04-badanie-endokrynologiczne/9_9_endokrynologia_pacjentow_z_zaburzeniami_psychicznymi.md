@@ -123,6 +123,39 @@ Opracuj dwa zdania do fikcyjnego przekazania: „W modelowym raporcie odnotowano
 [H5P — cztery pola ciągłości opieki](h5p/09_09_cztery_pola_monitorowania.h5p): autorska klikana infografika, czteroklatkowa animacja GIF bez zapętlenia, trzy zadania z decyzją. Alternatywa tekstowa: tabela EP1–6. Pakiet wymaga bibliotek z manifestu, renderowanie i import do Moodle nieprzetestowane. Recenzja endokrynologiczna i psychiatryczna pozostaje otwarta.
 
 
+## 9. Pracownia E — współpraca endokrynologiczna i psychiatryczna podczas monitorowania litu
+
+Uczestnicy porządkują fikcyjne opisy kontroli. Nie wykonują badań, nie wnioskują o dawce i nie ustalają harmonogramu konkretnej osoby. [NICE CG185, zalecenia 1.10.19–1.10.23](https://www.nice.org.uk/guidance/cg185/chapter/recommendations) [5] rozróżnia oznaczanie stężenia litu od monitorowania czynności narządów i parametrów metabolicznych. W wytycznej rutynowa kontrola masy lub BMI, mocznika, elektrolitów (w tym wapnia), eGFR i funkcji tarczycy jest przewidziana co sześć miesięcy, z możliwością częstszej oceny przy określonych nieprawidłowościach. Nie wolno przenosić tej częstości na wszystkie elementy monitorowania bez odczytania właściwego punktu ani stosować jej jako zamiennika indywidualnego planu uprawnionego lekarza.
+
+Równie istotny jest kontekst oznaczeń hormonalnych. [NICE NG145, zalecenia 1.2.6 i 1.2.11](https://www.nice.org.uk/guidance/ng145/chapter/recommendations) [1] zwraca uwagę na wpływ ostrej choroby oraz biotyny na wyniki oceny tarczycy. Dydaktycznie rozróżniamy informację o okolicznościach pobrania od samej liczby. Nie zalecamy samodzielnego odstawiania litu, innych leków ani suplementów.
+
+### Stanowisko E1. Mapa danych, nie lista rozpoznań
+
+| Pole | Cel identyfikacji | Granica wniosku uczestnika |
+|---|---|---|
+| Wynik opisany jako lit | Sprawdzenie nazwy, jednostki, czasu pobrania i źródła | Bez oceny dawki lub zakresu terapeutycznego |
+| eGFR | Osobne pole opisu czynności nerek | Bez rozpoznania z pojedynczej liczby |
+| TSH / FT4 | Rozdzielenie rodzaju oznaczenia | Bez kwalifikacji do leczenia |
+| Wapń | Rodzaj oznaczenia i jednostka | Bez rozpoznania przyczyny |
+| Relacja o samopoczuciu | Zmiana zgłaszana przez osobę | Bez utożsamiania z efektem leku |
+
+W czterech kartach wpisano jedynie określenia „kontrola litu”, „kontrola tarczycy”, „kontrola nerek” i „kontrola elektrolitów”. Każde określenie może opisywać szerszy zakres zadań niż jeden pomiar. Rozwiązanie polega na przygotowaniu pustych, jednoznacznych rubryk i wpisaniu tylko danych potwierdzonych. W pracowni nie próbujemy uzupełniać ich wynikami z Internetu.
+
+### Stanowisko E2. Sześć przypadków modelowych
+
+| Karta | Problem | Rozwiązanie |
+|---|---|---|
+| EP7 | Raport TSH z dnia ostrej choroby, brak opisu kontekstu. | Zachować datę i informację o chorobie; przekazać do właściwej oceny. |
+| EP8 | Z relacji wynika przyjmowanie biotyny, lecz nie podano tej informacji w raporcie. | Oznaczyć potrzebę wyjaśnienia u profesjonalisty; nie rekomendować zmiany przyjmowania. |
+| EP9 | Dwa eGFR opisano w odmiennych jednostkach lub bez jednostki. | Nie tworzyć trendu przed ustaleniem porównywalności dokumentów. |
+| EP10 | Termin oznaczenia stężenia litu wpisano również jako datę oceny tarczycy. | Rozdziel plan i potwierdzony zakres każdego elementu. |
+| EP11 | Osoba zgłasza gorszą tolerancję codziennych zajęć. | Udokumentować relację i przekazać do oceny, nie przypisywać samodzielnie przyczyny. |
+| EP12 | Model opisuje nagłe ciężkie zaburzenia świadomości. | W sytuacji faktycznej natychmiast odpowiednia pomoc alarmowa, nie oczekiwanie na kontrolę. |
+
+### Stanowisko E3. Model obliczeniowy dokumentacji
+
+W zbiorze 30 fikcyjnych harmonogramów 24 ma wpisany wynik jednego monitorowanego parametru, 21 datę odniesienia, 18 obydwie informacje. Udziały to 80%, 70% i 60%; co najmniej jedno: 27/30 (90%), obydwu informacji brakuje na trzech kartach. Rachunek nie ocenia jakości leczenia ani poparcia dla kontynuowania leku. Zaliczenie obejmuje sześć kart i wskazanie ograniczeń porównywalności. Wcześniejszy H5P stanowi uzupełnienie, bez zmiany jego zawartości. Ocenę kliniczną i rzeczywiste plany monitorowania pozostawiamy uprawnionemu zespołowi.
+
 ## Piśmiennictwo
 
 1. NICE. Thyroid disease: assessment and management. NG145, recommendations [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/ng145/chapter/recommendations
