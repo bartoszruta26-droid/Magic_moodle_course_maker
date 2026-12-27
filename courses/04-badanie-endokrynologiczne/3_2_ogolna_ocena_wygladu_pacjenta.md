@@ -1139,6 +1139,23 @@ Najważniejsze zasady:
 9. Zmiana wyglądu w czasie może być ważniejsza niż pojedynczy pomiar.
 10. Zgoda, prywatność, neutralny język i granice kompetencji są integralną częścią prawidłowego badania.
 
+## 26.1. Warsztat — porównywalność opisu i poszanowanie godności
+
+Ocenie podlegają wyłącznie fikcyjne zapisy, bez oglądania uczestników, wykonywania pomiarów, fotografowania ciała ani oceniania indywidualnych cech wyglądu. [NICE NG246: zasady opieki](https://www.nice.org.uk/guidance/ng246/chapter/General-principles-of-care) i [identyfikacja i ocena](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity) podkreślają uwzględnienie zgody na rozmowę o masie ciała, unikanie stygmatyzacji oraz niewyjaśnianie automatycznie innych objawów przez masę ciała. [CDC: About BMI](https://www.cdc.gov/bmi/about/) przypomina, że BMI nie mierzy bezpośrednio tkanki tłuszczowej. W ćwiczeniu sprawdzamy wartość i jednostkę, metodę, czas oraz kontekst.
+
+| Karta | Modelowy zapis | Właściwa korekta |
+|---|---|---|
+| OW1 | Wpis z poniedziałku podaje masę zgłoszoną, środowy — zmierzoną. | Zachować odrębne źródła; różnica nie opisuje automatycznie zmiany fizjologicznej. |
+| OW2 | Dwie wartości obwodu opisano w różnych jednostkach, bez metody. | Po przeliczeniu jednostek nadal nie znamy porównywalności metod. |
+| OW3 | „Wzrost niezmieniony” mimo braku wcześniejszego wyniku. | Zaznaczyć brak możliwości porównania. |
+| OW4 | W raporcie odmowę pomiaru oznaczono jako wynik prawidłowy. | Zapis „nie wykonano”; odmowa nie jest rozpoznaniem. |
+| OW5 | Pojedynczy wskaźnik nazwano bezpośrednim pomiarem tkanki tłuszczowej. | Oddzielić definicję wskaźnika od oceny składu ciała. |
+| OW6 | Nowe dolegliwości w modelowej karcie przypisano wyglądowi bez dalszej oceny. | Nie zastępować oceny klinicznej wnioskowaniem z wyglądu. |
+
+Zadanie: opracuj neutralne zdanie dla OW1, OW4 i OW6, w którym wskazujesz fakt, ograniczenie oraz potrzebę właściwej dalszej oceny, jeśli jest uzasadniona. Nie wyznaczaj celu masy ciała, nie zalecaj diety, leczenia ani nowych pomiarów osobie z karty. Nie ujawniaj rzeczywistych danych uczestników. W realnej sytuacji zagrożenia życia lub zdrowia pierwszeństwo ma odpowiednia pilna pomoc. Przyznaj jeden punkt za poprawne źródło, jeden za opis ograniczenia i jeden za język bez stygmatyzacji.
+
+[H5P — cztery pola opisu wyglądu](h5p/03_02_cztery_pola_opisu_wygladu.h5p): autorska klikana infografika, cztery wybierane etapy pojęciowe, animacja GIF cztery klatki/3,2 s bez zapętlenia oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela OW1–6. Pakiet content-only, wymaga bibliotek z manifestu; próba importu, obsługi klawiaturą i odtwarzania Moodle pozostaje otwarta. Źródła sprawdzono 27.12.2026, bez powielania grafiki. Niezależna recenzja kliniczna otwarta.
+
 ## 27. Bibliografia i źródła
 
 1. World Health Organization. **Obesity and overweight.** Fact sheet. Geneva: WHO; 7 October 2026. Dostęp: https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight
