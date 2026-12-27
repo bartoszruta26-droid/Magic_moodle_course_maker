@@ -1,0 +1,71 @@
+::NATU_59_01_ODCZYTY_01_L::Karta 2,4,3,5. Jaki jest L? {
+=6,8#Dodajemy pola w odpowiadających wierszach.
+~5,9#To M.
+~2,5#To N.
+}
+
+::NATU_59_01_ODCZYTY_02_M::Karta 2,4,3,5. Jaki jest M? {
+=5,9#Pierwsza i trzecia oraz druga i czwarta.
+~6,8#To L.
+~2,5#To N.
+}
+
+::NATU_59_01_ODCZYTY_03_roznica::Różnica 1,-1,-1,1. Co daje L i M? {
+=Oba dają 0,0#Obie pary odpowiednio się znoszą.
+~Oba dają 2,-2#To nie odpowiada definicjom.
+~L daje 1,1#Każda suma jest zerowa.
+}
+
+::NATU_59_01_ODCZYTY_04_jadro::Czy równość L i M dwóch kart zawsze oznacza identyczność pełnego kodu? {
+=Nie#Wspólne jądro jest niezerowe.
+~Tak#Nie wszystkie równania są niezależne.
+~Tak, bo cztery liczby odczytu#Liczba liczb nie wystarcza.
+}
+
+::NATU_59_01_ODCZYTY_05_parametr::L to 6,8, M to 5,9, a jest t. Jaka jest d? {
+=3+t#Osiem minus c, a c to pięć minus t.
+~5-t#To c.
+~6-t#To b.
+}
+
+::NATU_59_01_ODCZYTY_06_dziedzina::Przy parametrze t, kod ma pola t,6-t,5-t,3+t. Ile dopuszczalnych całkowitych t? {
+=6#Od zera do pięciu włącznie.
+~5#Pominięto zero.
+~7#Szóstka daje ujemne c.
+}
+
+::NATU_59_01_ODCZYTY_07_sprzecznosc::L to 6,8, M to 5,10. Czy istnieje karta? {
+=Nie#Sumy pól to 14 i 15.
+~Tak, dowolna#Dane są sprzeczne.
+~Tak, tylko b jest zerem#Nie rozwiązuje to sprzeczności.
+}
+
+::NATU_59_01_ODCZYTY_08_suma_roznica::L to 7,9, R to 3,-1. Pełny kod? {
+=5,2,4,5#Suma i różnica rozdzielają obie pary.
+~4,3,4,5#Pierwsza różnica wynosi jeden zamiast trzech.
+~5,2,5,4#Druga różnica wynosi jeden zamiast minus jeden.
+}
+
+::NATU_59_01_ODCZYTY_09_parzystosc::L_1 to 7, R_1 to 2. Czy istnieją pola całkowite? {
+=Nie#Po dodaniu i odjęciu powstają połówki liczb nieparzystych.
+~Tak, wystarczy zaokrąglić#Zmieniłoby to równania.
+~Tak, a wynosi siedem#Nie jest to wynik układu.
+}
+
+::NATU_59_01_ODCZYTY_10_ujemne::L_1 to 7, R_1 to 9. Jakie pola dają równania? {
+=8,-1#Rozwiązanie rzeczywiste narusza nieujemność.
+~7,0#Różnica nie wynosi dziewięć.
+~8,1#Suma nie wynosi siedem.
+}
+
+::NATU_59_01_ODCZYTY_11_brak::L to 6,8, oba R niepodane. Ile kart całkowitych nieujemnych? {
+=63#Siedem wartości a i dziewięć wartości c.
+~1#Brak R nie oznacza zera.
+~14#To łączna suma, nie liczba możliwości.
+}
+
+::NATU_59_01_ODCZYTY_12_dedukcja::L to 6,8, R_1 to 2, R_2 niepodane, N to 4,3. Jaka jest R_2? {
+=2, jako dedukcja#Karta odtworzona to 4,2,5,3.
+~2, jako odczyt źródłowy#Wartość nie była ujawniona bezpośrednio.
+~0#Brak nie jest zerem.
+}
