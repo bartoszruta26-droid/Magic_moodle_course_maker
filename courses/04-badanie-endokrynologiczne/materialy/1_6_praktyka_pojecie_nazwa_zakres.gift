@@ -1,0 +1,71 @@
+::ENDO_FORM_1_06_POJECIE_20261227_01::Co opisuje X1 w fikcyjnej kartotece? {
+=Zjawisko bez nazwy kategorii#To zapis zjawiska.
+~Nową definicję D2#Definicja jest późniejsza.
+~Znajomość późniejszej nazwy#Nie zapisano znajomości nazwy.
+}
+
+::ENDO_FORM_1_06_POJECIE_20261227_02::Czy X2 i X3 oznaczają ten sam dokument? {
+=Nie wiadomo, zapisano tylko wspólne oznaczenie F2#Data nie zastępuje identyfikacji.
+~Tak, identyczny czas zawsze oznacza dokument#Wspólny znacznik nie dowodzi tożsamości.
+~Nie, na pewno różne godziny#Godzin nie podano.
+}
+
+::ENDO_FORM_1_06_POJECIE_20261227_03::Jaki status ma X5? {
+=Późniejszy komentarz#To klasyfikacja redaktora.
+~Oryginalny cytat X1#Nie jest dosłowną wypowiedzią autora X1.
+~Dowód znajomości terminu w F1#Późniejszy termin nie dowodzi wcześniejszej wiedzy.
+}
+
+::ENDO_FORM_1_06_POJECIE_20261227_04::Czy karta E należy do D3? {
+=Nie, brak opisu przekazu#Wymagany jest opis przekazu.
+~Tak, jest okrągła#Kształt dotyczy D4.
+~Tak, każdy znak należy do D3#Definicja D3 nie obejmuje wszystkich znaków.
+}
+
+::ENDO_FORM_1_06_POJECIE_20261227_05::Jaka jest przynależność F do D2? {
+=Nieznana#Brakuje informacji o ruchu.
+~Potwierdzona#Brak potwierdzenia nie jest potwierdzeniem.
+~Wykluczona#Brak informacji nie wyklucza ruchu.
+}
+
+::ENDO_FORM_1_06_POJECIE_20261227_06::Czy D2 zawsze zawiera się w D3 z definicji pierwotnej? {
+=Nie, D2 nie wymaga opisu przekazu#Hipotetyczne G obala relację.
+~Tak, A i B wystarczą jako dowód#Dwa przykłady nie dowodzą relacji definicji.
+~Tak, nazwy są podobne#Podobieństwo słów nie jest dowodem.
+}
+
+::ENDO_FORM_1_06_POJECIE_20261227_07::Która relacja wynika z D2b? {
+=Każdy D2b należy do D3#D2b wymaga opisu przekazu.
+~Każdy D3 należy do D2b#C i D nie spełniają D2b.
+~D2b nie ma żadnych wspólnych obiektów z D3#A i B należą do obu.
+}
+
+::ENDO_FORM_1_06_POJECIE_20261227_08::Co czyni podpis P3 poprawnym? {
+=Jawna późniejsza klasyfikacja z dodatkową informacją F3#Podano przyjętą perspektywę i dane.
+~Przypisanie nowego terminu autorowi F1#Autor F1 nie użył terminu.
+~Usunięcie informacji o F3#Informacja z F3 ma znaczenie.
+}
+
+::ENDO_FORM_1_06_POJECIE_20261227_09::Którą rolę przypisuje kronika osobie S? {
+=Propozycję słowa#To odrębna rola.
+~Opis zjawiska P i Q#Nie przypisano S opisu.
+~Publiczne użycie przez R#Publiczne użycie przypisano R.
+}
+
+::ENDO_FORM_1_06_POJECIE_20261227_10::Co pozostaje nieznane w kronice? {
+=Globalne pierwszeństwo propozycji S#Archiwum nie ustala globalnego pierwszeństwa.
+~Czy R publicznie użył nazwy#Wpis wprost podaje użycie.
+~Czy P i Q podpisali opis#Wpis potwierdza podpis obu osób.
+}
+
+::ENDO_FORM_1_06_POJECIE_20261227_11::Jak oddzielić rok 1905 od pozostałych odkryć? {
+=Jako datę użycia pojęcia przez Starlinga w wykładach#To odrębne wydarzenie terminologiczne.
+~Jako datę odkrycia wszystkich hormonów#Historia obejmuje wiele innych wydarzeń.
+~Jako dowód znajomości wszystkich dzisiejszych klasyfikacji#Nie przypisujemy późniejszego języka wcześniejszemu autorowi.
+}
+
+::ENDO_FORM_1_06_POJECIE_20261227_12::Co powinien zawierać współczesny komentarz do dawnego opisu? {
+=Wyraźne oznaczenie przyjętej klasyfikacji#Czytelnik poznaje perspektywę redaktora.
+~Wymyślony dosłowny cytat#Nie rekonstruujemy brakujących treści.
+~Jedno nazwisko jako autora całej wiedzy#Odróżniamy konkretne role.
+}
