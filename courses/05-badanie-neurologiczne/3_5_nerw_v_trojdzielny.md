@@ -1263,6 +1263,23 @@ D. Rozpoznać neuralgię nerwu V
 
 ---
 
+### 26.1. Warsztat dokumentacji: napad bólu a objaw między napadami
+
+W [NHS: Trigeminal neuralgia — symptoms](https://www.nhs.uk/conditions/trigeminal-neuralgia/symptoms/) (EN) opisano charakter napadowego bólu oraz możliwość innych dolegliwości pomiędzy napadami. Nie każde odczucie bólu twarzy jest neuralgią trójdzielną. [NICE NG127, sekcja dotycząca bólu twarzy](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) (EN) wskazuje potrzebę specjalistycznej oceny przy bólu współistniejącym z utrzymującym się drętwieniem lub nieprawidłowymi objawami neurologicznymi. Oba źródła odczytano 27.12.2026. Nie przeprowadzamy rzeczywistego badania czucia, nie prowokujemy bólu, nie dotykamy oka, nie dobieramy leczenia. Przy nagłych objawach ogniskowych lub zagrożeniu życia konieczna jest natychmiastowa pomoc 112/999.
+
+| Karta | Modelowy opis zgłoszenia | Weryfikacja dokumentu |
+|---|---|---|
+| NT1 | Opisano krótkie epizody bólu, ale nie czas pierwszego epizodu. | Rozdziel czas trwania napadu i początek całych dolegliwości. |
+| NT2 | Zgłoszenie opisuje ból policzka i utrzymujące się drętwienie. | Odnotuj oba objawy niezależnie; właściwa pilna ocena specjalistyczna. |
+| NT3 | Osoba zgłasza ograniczenie jedzenia z obawy przed bólem. | Zapisz wpływ na funkcję; nie przypisuj rozpoznania z jednego objawu. |
+| NT4 | Brak informacji o dolegliwościach między epizodami. | „Nie ustalono”, nie „objawów nie ma”. |
+| NT5 | Nowa trudność mówienia i nagły ubytek czucia. | Przy rzeczywistym podejrzeniu ostrego stanu zapewnij natychmiastową pomoc. |
+| NT6 | W dokumencie zapisano „ból zębów”, bez potwierdzenia źródła. | Zaznacz charakter zgłoszenia i potrzebę właściwej oceny. |
+
+Przygotuj czteropolową notatkę: lokalizacja, chronologia, objawy między napadami i wpływ na funkcjonowanie. Oddziel obserwację od hipotezy. Nie wykorzystujemy tej mapy jako algorytmu rozpoznania. 
+
+**[Interaktywny H5P do pilotażu](h5p/03_05_cztery_pola_opisu_bolu_twarzy.h5p)**: klikane pola infografiki, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela NT1–6. Content-only, wymaga bibliotek z manifestu; jeszcze bez importu i testu Moodle. Materiał do recenzji neurologa.
+
 ## 27. Bibliografia i materiały edukacyjne
 
 Poniższe źródła wykorzystano do opracowania anatomii, badania klinicznego, diagnostyki neuralgii i neuropatii trójdzielnej. Wskazówki kliniczne należy stosować z uwzględnieniem aktualizacji wytycznych, lokalnych procedur i kompetencji zawodowych.
