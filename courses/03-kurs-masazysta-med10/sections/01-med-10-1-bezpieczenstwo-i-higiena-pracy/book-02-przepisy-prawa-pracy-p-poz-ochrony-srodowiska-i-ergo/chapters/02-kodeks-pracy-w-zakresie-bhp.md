@@ -104,6 +104,38 @@ Karta modelowa mówi o nieuzgodnionym stanie urządzenia i planowanym przeglądz
 
 W 30 umownych kartach 22 mają metrykę przeglądu, 19 status wykonania, 16 oba pola. Oba: 16/30 = 53,3%; co najmniej jedno: 25/30 = 83,3%; pięć nie ma żadnego. Liczby mówią o kartach, nie o liczbie urządzeń sprawnych, ryzyku pracy ani zgodności z prawem. W próbie ćwiczeniowej zachowujemy oddzielnie metrykę, zakres i potwierdzony wynik. Po dwa punkty za KP13–18, cztery za obliczenia oraz wskazanie ograniczenia. Dotychczasowy H5P pozostaje powiązany z poprzednimi kartami. Przed zastosowaniem prawa sprawdzić aktualną wersję przepisów, a rzeczywiste problemy przekazać uprawnionemu specjaliście.
 
+## 7. Pracownia F — ocena ryzyka, szkolenie i dopuszczenie do pracy
+
+[Art. 226 Kodeksu pracy, Dz.U. 2026 poz. 1245, s. 82](https://eli.gov.pl/api/acts/DU/2026/1245/text/O/D20261245.pdf#page=82) [1] wiąże ocenę ryzyka z dokumentowaniem, działaniami profilaktycznymi oraz poinformowaniem pracowników. To odrębne zadania: posiadanie dokumentu nie dowodzi zastosowania środka ochronnego, a zastosowanie środka nie zastępuje wymaganego przekazania informacji. PIP [5] objaśnia także potrzebę ponownej oceny przy zmianach organizacji lub wyposażenia oraz korygowania błędów w poprzedniej ocenie.
+
+[Art. 237³–237⁴, s. 86](https://eli.gov.pl/api/acts/DU/2026/1245/text/O/D20261245.pdf#page=86) [1] określa wymagania dopuszczenia, szkolenia oraz instrukcji i potwierdzenia zapoznania się z zasadami BHP. Nie utożsamiamy samego podpisu ani ukończenia kursu edukacyjnego z posiadaniem kwalifikacji, praktycznych umiejętności i znajomości zasad właściwych dla stanowiska. Przepis art. 237³ § 2 przewiduje określony wyjątek dotyczący ponownej umowy u tego samego pracodawcy na tym samym stanowisku. § 2²–2⁴ odnoszą się do określonych pracowników administracyjno-biurowych i przesłanek obowiązku szkolenia okresowego. W ćwiczeniu nie kwalifikujemy rzeczywistego stanowiska do tych wyjątków ani nie wyliczamy indywidualnych terminów bez odpowiednich informacji i aktualnej podstawy prawnej.
+
+### Stacja F1. Rozdzielenie czterech dokumentów
+
+| Dokument | Co potwierdza w granicach treści | Czego sam nie potwierdza |
+|---|---|---|
+| Ocena ryzyka | Rozpoznanie zagrożeń i opis oceny | Wdrożenie wszystkich środków |
+| Instrukcja stanowiska | Przekazaną wersję zasad | Umiejętność praktycznego zastosowania |
+| Zapis szkolenia | Udokumentowany zakres i udział | Każdą wymaganą kwalifikację zawodową |
+| Rejestr działania | Zapis wykonania określonej czynności | Aktualną zgodność całego stanowiska |
+
+Porównaj datę i zakres dokumentów oraz informację, czy od ich sporządzenia zmieniły się warunki pracy. Brak danych trzeba nazwać, nie zastępować pozytywną oceną.
+
+### Stacja F2. Sześć kart decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KP19 | Ocena dotyczy poprzedniej organizacji pracy. | Wskazać zmianę i potrzebę właściwego przeglądu ryzyka. |
+| KP20 | Dokument przewiduje środek profilaktyczny, ale nie ma zapisu wdrożenia. | Oddzielić plan od potwierdzonego wykonania. |
+| KP21 | Potwierdzenie szkolenia dotyczy innego stanowiska. | Sprawdzić wymagany zakres, nie zakładać dopuszczenia. |
+| KP22 | Osoba myli zakończenie kursu z uprawnieniami zawodowymi. | Rozróżnić edukację od kwalifikacji wynikającej z odrębnych przepisów. |
+| KP23 | Przyjęto, że każda praca biurowa zwalnia ze szkolenia okresowego. | Sprawdzić ustawowe przesłanki i ocenę ryzyka; nie stosować automatycznego wyjątku. |
+| KP24 | W jednej wersji instrukcji zapisano inny zakres pracy. | Zachować obie wersje, odnotować sprzeczność i właściwy kanał uzgodnienia. |
+
+### Stacja F3. Kontrola kompletności i komunikat
+
+W modelu kursant opisuje, gdzie brakuje dowodu, a nie oskarża pracownika lub organizacji. Zdanie końcowe: „Dokumentacja wymaga potwierdzenia aktualnej oceny ryzyka, właściwego zakresu instrukcji i szkolenia”. Uczestnik nie nadaje uprawnień, nie przeprowadza fizycznych prób urządzeń ani nie dokonuje formalnego dopuszczenia do pracy. Po dwa punkty za KP19–24 i cztery za wskazanie odrębnych dowodów. [PIP – szkolenia BHP](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/szkolenia-w-dziedzinie-bezpieczenstwa-i-higieny-pracy?tmpl=pdf) [6] jest materiałem pomocniczym, nie zastępuje aktu prawnego.
+
 ## Źródła
 
 1. [Dz.U. 2026 poz. 1245: Kodeks pracy, tekst jednolity](https://eli.gov.pl/eli/DU/2026/1245/ogl), przed zastosowaniem sprawdzić późniejsze zmiany.
@@ -112,6 +144,8 @@ W 30 umownych kartach 22 mają metrykę przeglądu, 19 status wykonania, 16 oba 
 4. [PIP, Kiedy pracownik ma prawo powstrzymać się od pracy?](https://www.pip.gov.pl/dla-pracownikow/pytania-i-odpowiedzi/kiedy-pracownik-ma-prawo-powstrzymac-sie-od-wykonywania-pracy), PL.
 5. [PIP, Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), PL.
 
-Odsyłacze sprawdzono 27.12.2026. Cel objętości 2500–3500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
+6. [PIP, Szkolenia BHP](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/szkolenia-w-dziedzinie-bezpieczenstwa-i-higieny-pracy?tmpl=pdf), PL.
+
+Odsyłacze sprawdzono 27.12.2026, w tym tekst jednolity art. 226 i 237³–237⁴. Cel objętości 2500–3500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
 
 <!-- subch-v2 -->
