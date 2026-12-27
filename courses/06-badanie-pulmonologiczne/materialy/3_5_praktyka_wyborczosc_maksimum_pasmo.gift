@@ -1,0 +1,71 @@
+::PULM_FORM_3_05_MAKSIMUM_20261227_01::Co oznacza położenie maksimum? {
+=Etykietę największego wyniku#Położenie to kolumna.
+~Największą liczbę punktów#Liczba jest wysokością.
+~Pole W#W jest odrębnym polem.
+}
+
+::PULM_FORM_3_05_MAKSIMUM_20261227_02::Ile maksimów ma karta C w stacji A? {
+=Dwa#P3 i P4 mają po dziewięć.
+~Jedno#Nie usuwamy remisu.
+~Zero#Oba miejsca osiągają maksimum.
+}
+
+::PULM_FORM_3_05_MAKSIMUM_20261227_03::Co oznacza karta E z samymi zerami? {
+=Wszystkie etykiety są maksimami bez wyróżnienia#Najwyższa wartość to zero we wszystkich kolumnach.
+~Nie ma matematycznego maksimum#Maksimum istnieje.
+~P1 jest szczególnie preferowana#Kolejność tabeli nie przyznaje preferencji.
+}
+
+::PULM_FORM_3_05_MAKSIMUM_20261227_04::Który zbiór R2 ma karta Z w B? {
+=P2 P3 P5 P6#Cztery etykiety spełniają regułę, P4 nie.
+~Wszystkie P2 do P6#P4 pozostaje poza zbiorem.
+~Tylko P2 i P6#P3 i P5 także spełniają R2.
+}
+
+::PULM_FORM_3_05_MAKSIMUM_20261227_05::Co robi reguła R4 na karcie Y? {
+=Dodaje P2 i P6 do zbioru#To zmiana reguły wyboru.
+~Zwiększa punkty karty#Punkty są niezmienione.
+~Zmienia wysokość maksimum#Maksimum nadal wynosi dziewięć.
+}
+
+::PULM_FORM_3_05_MAKSIMUM_20261227_06::Co zmienia się z U na V? {
+=Wysokość maksimum przy zachowanych różnicach#Wszystkie wartości wzrosły o trzy.
+~Położenie maksimum#P3 pozostaje maksimum.
+~Zbiór R2#R2 nadal zawiera P3.
+}
+
+::PULM_FORM_3_05_MAKSIMUM_20261227_07::Co wyróżnia T względem S? {
+=Dwa maksima w innych kolumnach#T ma P2 i P4.
+~Większa maksymalna wartość#Oba maksima mają osiem.
+~Inna różnica max i min#Obie różnice wynoszą pięć.
+}
+
+::PULM_FORM_3_05_MAKSIMUM_20261227_08::Jakie maksimum ma F przy P3 równym siedem? {
+=P3 i P4#Obie wartości są równe siedem.
+~Tylko P3#P4 również osiąga maksimum.
+~Tylko P4#P3 również osiąga maksimum.
+}
+
+::PULM_FORM_3_05_MAKSIMUM_20261227_09::Jaka jest możliwa najwyższa wartość F? {
+=Od siedmiu do dziesięciu#P4 zapewnia co najmniej siedem, P3 może osiągnąć dziesięć.
+~Tylko siedem#P3 może być większe.
+~Od zera do dziesięciu#P4 ma siedem.
+}
+
+::PULM_FORM_3_05_MAKSIMUM_20261227_10::Czy F2 automatycznie uzupełnia F1? {
+=Nie, trzeba ustalić zgodność etykiet i reguły#Późniejsza wersja może mieć inną legendę.
+~Tak, ma podobną tabelę#Podobieństwo nie wystarcza.
+~Tak, bo jest późniejsza#Data nie potwierdza zgodności.
+}
+
+::PULM_FORM_3_05_MAKSIMUM_20261227_11::Czy G i H ze stacji E mają identyczne położenie maksimum? {
+=Nie, G ma P4 a H P3#Wysokość i położenie różnią się znaczeniem.
+~Tak, obie mają osiem#Osiem to wysokość.
+~Tak, obie mają W P4#W nie jest wynikiem.
+}
+
+::PULM_FORM_3_05_MAKSIMUM_20261227_12::Co można wnioskować o rozbieżności W w H? {
+=Że deklaracja i etykieta maksimum się różnią#Przyczyna nie jest podana.
+~Że deklaracja jest z pewnością błędna#Nie rozstrzygamy błędu.
+~Że znamy przyczynę fizyczną#Nie ma żadnych danych fizycznych.
+}
