@@ -1,0 +1,71 @@
+::PULM_FORM_1_01_PROCES_01::Co oznacza R w modelu {
+=Zmianę pola tego samego obiektu#Tak, dotyczy miejsca
+~Zmianę jego typu#To T
+~Zmianę podpisu#To N
+}
+
+::PULM_FORM_1_01_PROCES_02::Karta A2 pozostaje L i zmienia A na B. Co zaszło {
+=T bez R#Tak, typ się zmienia bez zmiany pola
+~R bez T#Pole jest to samo
+~W zawsze#Nie ma drugiego obiektu
+}
+
+::PULM_FORM_1_01_PROCES_03::A3 P do L oraz B do A. Jak opisać {
+=R i T współwystępują#Oba wynikają z opisu, związek przyczynowy nie
+~R spowodował T#Brak dowodu przyczyny
+~T spowodowała R#Brak dowodu przyczyny
+}
+
+::PULM_FORM_1_01_PROCES_04::A5 podaje L do P, nie podaje typu. Co o T {
+=Nieustalona#Brak pola nie rozstrzyga zmiany
+~Na pewno zaszła#Brak dowodu zmiany
+~Na pewno nie zaszła#Brak dowodu braku zmiany
+}
+
+::PULM_FORM_1_01_PROCES_05::E1 ma dwa przeciwne ruchy w jednym zdarzeniu. Co potwierdzono {
+=W zgodnie z regułą papierową#Tak, spełniono oba warunki W
+~Samą T#Typ pozostał niezmienny
+~N bez ruchu#Podano ruchy
+}
+
+::PULM_FORM_1_01_PROCES_06::E4 ma dwa ruchy L do P. Co o W {
+=Brak potwierdzenia W#Brak przeciwności
+~W bo jest ich dwa#Liczba nie wystarcza
+~W bo typ się zmienia#Nie zmieniono typu
+}
+
+::PULM_FORM_1_01_PROCES_07::Dwa przeciwne ruchy są oznaczone E2 i E3. Co wiadomo {
+=Nie potwierdzono wspólnego zdarzenia#Potwierdzono ruchy a nie ich wspólność
+~To zawsze W#Identyfikatory są odrębne
+~Nie było żadnego ruchu#Oba ruchy są zapisane
+}
+
+::PULM_FORM_1_01_PROCES_08::C1 zmienia napis, typ pozostaje A. Co zaszło {
+=N bez T#Typ pozostał ten sam
+~T bez N#Zmiana jest w podpisie
+~R i W#Nie zmieniło się pole
+}
+
+::PULM_FORM_1_01_PROCES_09::C4 zachowuje napis i zmienia A na B. Co zaszło {
+=T bez N#Odrębne pole typu dokumentuje T
+~N bez T#Napis nie uległ zmianie
+~Nic się nie zmieniło#Typ uległ zmianie
+}
+
+::PULM_FORM_1_01_PROCES_10::D1 i D2 mają identyczne wykazy typów. Co to oznacza {
+=Wykazy nie rozstrzygają historii#Dwie historie dają ten sam wykaz
+~Na pewno W#D2 nie zawiera ruchów
+~Na pewno T#D1 nie zmienia typów
+}
+
+::PULM_FORM_1_01_PROCES_11::D3 ma taki sam końcowy wykaz typów jak początkowy. Co wiadomo {
+=Brak różnicy wykazu nie dowodzi braku zdarzenia#D3 zawiera R i T mimo tego wykazu
+~Żadna kartka nie zmieniła miejsca#W modelu oba obiekty zmieniają pole
+~Żaden typ nie mógł się zmienić#W modelu zmieniono oba typy
+}
+
+::PULM_FORM_1_01_PROCES_12::Co trzeba dodatkowo ustalić o przeciwnych ruchach aby potwierdzić W {
+=Wspólny identyfikator zdarzenia#Tak, to jawna reguła modelu
+~Kolor podpisu#Kolor nie należy do definicji
+~Własny domysł o czasie#Domysł niczego nie potwierdza
+}
