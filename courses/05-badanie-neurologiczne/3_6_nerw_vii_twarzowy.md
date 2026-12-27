@@ -927,7 +927,7 @@ Pacjent zgłasza narastające w ciągu dnia osłabienie mimiki, okresowe opadani
 
 Pacjent po przebytym porażeniu Bella odzyskał znaczną część ruchów, ale podczas uśmiechu mimowolnie zwęża się szpara powiekowa, a podczas mrugania unosi się kącik ust.
 
-**Interpretacja:** obraz odpowiada synkinezom poudarzeniowym po regeneracji nerwu. Warto zastosować standaryzowaną ocenę funkcji, rozważyć rehabilitację nerwu twarzowego prowadzoną przez doświadczonego terapeutę i konsultację specjalistyczną.
+**Interpretacja:** obraz odpowiada synkinezom po regeneracji nerwu twarzowego. Warto zastosować standaryzowaną ocenę funkcji, rozważyć rehabilitację nerwu twarzowego prowadzoną przez doświadczonego terapeutę i konsultację specjalistyczną.
 
 ---
 
@@ -1117,6 +1117,23 @@ Przed zakończeniem badania sprawdź:
 
 ---
 
+### 25.1. Pracownia dokumentacyjna — czas, strona, oko i zmiana
+
+[NICE NG127, 1.7.1 i 1.7.11–12](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) [18] rozróżnia nagłe osłabienie wymagające oceny pod kątem zdarzenia naczyniowego i już oceniony, niepowikłany przypadek porażenia Bella. Drugie wskazanie dotyczy rozpoznanego obrazu klinicznego i nie stanowi podstawy do samodzielnego wykluczenia udaru. [NHS](https://www.nhs.uk/conditions/bells-palsy/) [19] zwraca uwagę na pilną ocenę osłabienia twarzy oraz na dolegliwości związane z niedomykaniem oka. W Polsce w przypadku rzeczywistego nagłego podejrzenia udaru trzeba niezwłocznie wezwać pomoc 112/999, także gdy objawy ustąpiły. Nie wykonujemy żadnych prób, nie oceniamy zdjęć lub filmów rzeczywistych osób.
+
+| Karta | Fikcyjna informacja | Wzorcowy zapis |
+|---|---|---|
+| NT1 | Zmianę zauważono po przebudzeniu. | Czas zauważenia znany; początek nieustalony. |
+| NT2 | Strona opisu niezgodna w dwóch kartach. | Zaznaczyć sprzeczność i potrzebę uzgodnienia, nie zgadywać. |
+| NT3 | Brak wpisu o dolegliwościach oka. | Nieustalone; nie zapisywać jako nieobecne. |
+| NT4 | Później zgłoszono nową trudność w mówieniu. | Nowa informacja z czasem zgłoszenia; w rzeczywistym zagrożeniu natychmiastowa pomoc. |
+| NT5 | Osoba zgłasza znaczne pogorszenie widzenia. | Przekazać potrzebę pilnej właściwej oceny, bez prób okulistycznych. |
+| NT6 | Z samej asymetrii wyprowadzono pewną przyczynę. | Oddzielić opis i hipotezę; ocena należy do specjalisty. |
+
+Przygotuj przekaz obejmujący cztery pola i źródło informacji. W modelu cztery z sześciu kart zawierają czas zauważenia, a dwie również udokumentowany czas początku. Odpowiednio 66,7% i 33,3% mierzą kompletność dokumentacji, nie częstość choroby. Brak danych nie jest powodem do opóźnienia pomocy. W tych ćwiczeniach nie diagnozujemy, nie wykonujemy badania na osobie ani nie zalecamy leczenia.
+
+**[H5P — cztery pola opisu zmiany mimiki](h5p/03_06_cztery_pola_opisu_zmiany_mimiki.h5p)**: klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela NT1–6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze bez importu, testu odtwarzania i dostępności Moodle.
+
 ## 26. Bibliografia i źródła naukowe
 
 1. **Baugh RF, Basura GJ, Ishii LE, Schwartz SR, Drumheller CM, Burkholder R, et al.** Clinical Practice Guideline: Bell's Palsy. *Otolaryngology–Head and Neck Surgery*. 2013;149(3 Suppl):S1–S27.  
@@ -1169,6 +1186,9 @@ Przed zakończeniem badania sprawdź:
 
 17. **International Facial Nerve Symposium / Facial Nerve Study Group.** Materiały dotyczące oceny, rehabilitacji i synkinez nerwu twarzowego.  
     https://www.facialnerve.org/
+
+18. NICE. [NG127, Suspected neurological conditions, 1.7](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), EN, dostęp 27.12.2026.
+19. NHS. [Bell's palsy](https://www.nhs.uk/conditions/bells-palsy/) oraz [Symptoms of a stroke](https://www.nhs.uk/conditions/stroke/symptoms/), EN, dostęp 27.12.2026.
 
 ### Materiały edukacyjne
 
