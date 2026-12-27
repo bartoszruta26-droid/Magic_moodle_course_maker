@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" role="img" aria-labelledby="tit desc">
+<title id="tit">Dwie serie i stałe pole</title><desc id="desc">W serii C X wynosi 2, Y wynosi 4,6,8. W R Y wynosi 4, X wynosi 2,1,1. W wierszu 1 C ilorazy 3 i jedna trzecia mają iloczyn 1, lecz Q C razy K R wynosi trzy czwarte, bo pochodzą z różnych par.</desc>
+<rect width="900" height="490" fill="#f3f6fa"/>
+<text x="35" y="39" font-size="24" font-weight="bold" font-family="sans-serif" fill="#173047">Stałe pole i warunek porównania</text>
+<g fill="#173047" font-family="sans-serif" font-size="17">
+<rect x="30" y="62" width="410" height="175" rx="14" fill="#dbeafe" stroke="#173047"/>
+<text x="50" y="92" font-weight="bold">A · C: stałe X</text>
+<path d="M92 174 L214 174 L336 174" fill="none" stroke="#173047" stroke-width="3"/>
+<path d="M92 147 L214 120 L336 98" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="92" cy="147" r="4" fill="#2563eb"/><circle cx="214" cy="120" r="4" fill="#2563eb"/><circle cx="336" cy="98" r="4" fill="#2563eb"/>
+<text x="101" y="142">4</text><text x="224" y="115">6</text><text x="345" y="97">8</text>
+<text x="58" y="197">X: 2,2,2</text><text x="243" y="197">Y: 4,6,8</text>
+<text x="52" y="220">Indeksy: 0,1,2 · Q: 2,3,4</text>
+<rect x="460" y="62" width="410" height="175" rx="14" fill="#fef3c7" stroke="#173047"/>
+<text x="480" y="92" font-weight="bold">B · R: stałe Y</text>
+<path d="M522 127 L644 127 L766 127" fill="none" stroke="#173047" stroke-width="3"/>
+<path d="M522 157 L644 179 L766 179" fill="none" stroke="#b45309" stroke-width="3"/>
+<circle cx="522" cy="157" r="4" fill="#b45309"/><circle cx="644" cy="179" r="4" fill="#b45309"/><circle cx="766" cy="179" r="4" fill="#b45309"/>
+<text x="529" y="151">2</text><text x="650" y="173">1</text><text x="777" y="173">1</text>
+<text x="482" y="209">Y: 4,4,4 · K: 1/2,1/4,1/4</text>
+<rect x="30" y="250" width="410" height="175" rx="14" fill="#dcfce7" stroke="#173047"/>
+<text x="50" y="280" font-weight="bold">C · Odwrotność wiersza C1</text>
+<text x="52" y="318">X2, Y6 ⇒ Q=3, K=1/3</text>
+<rect x="54" y="339" width="332" height="43" fill="#fff" stroke="#173047"/><text x="74" y="366" font-weight="bold">3 × 1/3 = 1</text>
+<text x="52" y="402">Ta sama para 2,6.</text>
+<rect x="460" y="250" width="410" height="175" rx="14" fill="#e2e8f0" stroke="#173047"/>
+<text x="480" y="280" font-weight="bold">D · Dwa różne wiersze z indeksem 1</text>
+<text x="482" y="318">C: 2,6; R: 1,4</text>
+<rect x="484" y="339" width="330" height="43" fill="#fff" stroke="#173047"/><text x="504" y="366" font-weight="bold">3 × 1/4 = 3/4</text>
+<text x="482" y="402">Nie musi być jedności.</text></g>
+<text x="35" y="461" font-size="15" font-family="sans-serif" fill="#173047">Autorska arytmetyka, nie model rzeczywistej mechaniki ani praktyki medycznej.</text>
+</svg>
