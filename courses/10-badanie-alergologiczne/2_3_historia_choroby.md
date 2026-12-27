@@ -56,10 +56,42 @@ Prowadzący daje dwa fikcyjne arkusze. W pierwszym osoba opisuje preparat jako �
 
 W drugiej rundzie prowadzący podaje kartę z dawną informacją o czasie zdarzenia i nową informacją o dacie sporządzenia notatki. Uczestnik ma sformułować zdanie: „Nowy dokument zawiera datę zapisu, lecz nie rozstrzyga daty zdarzenia”. Nie przenosimy informacji między zdarzeniami na podstawie podobnej nazwy i nie obliczamy czasu reakcji, którego nie zapisano. W realnej opiece odpowiednią weryfikację wykonuje właściwy personel. Ocena tej stacji dotyczy precyzji oraz świadomego zachowania braku danych, nie możliwości rozpoznawania alergii.
 
+## 6. Pracownia F. Status informacji o alergii na leki i działaniach niepożądanych
+
+Właściwie prowadzona historia pozwala rozpoznać, czy informacja jest dostępna, przez kogo została zgłoszona oraz czy była oceniona przez kompetentnego specjalistę. Nie oznacza to, że uczestnik może sam nadać, usunąć albo potwierdzić ostrzeżenie o alergii. [NICE CG183, 1.2.1–1.2.6](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=15) [4] rozróżnia status znanej alergii, brak znanej alergii i sytuację, w której statusu nie udało się ustalić. Wytyczna podkreśla też odrębne dokumentowanie działań niepożądanych od statusu alergii. Jest to przykład brytyjskiego standardu organizacji dokumentacji, nie przepis polski ani instrukcja dopuszczenia leku.
+
+### Stacja F1. Rozpoznanie rodzaju dokumentu
+
+| Modelowa etykieta | Co można z niej odczytać | Czego nie wolno wnioskować |
+|---|---|---|
+| Alergia odnotowana | W dokumentacji znajduje się ostrzeżenie | Że autor ćwiczenia może zmienić jego zakres |
+| Brak znanej alergii | Taki status zapisano dla wskazanego czasu | Że każda substancja będzie tolerowana |
+| Status nieustalony | Brak wystarczającej informacji | Że nie ma alergii |
+| Działanie niepożądane | Odrębny opis zgłoszonej reakcji | Że mechanizm jest alergiczny albo na pewno niealergiczny |
+
+Uczestnik dostaje cztery karty oznaczone wyłącznie powyższymi etykietami. Dla każdej zapisuje, na jakie pytanie etykieta odpowiada, a na jakie nie odpowiada. Następnie tworzy pole źródła i daty, bez nazw rzeczywistych leków, dawkowania lub wskazówek stosowania. Prowadzący nie odtwarza reakcji, nie prezentuje realnych preparatów i nie oczekuje ujawnienia historii zdrowia.
+
+### Stacja F2. Sześć przypadków porównania statusu
+
+| Karta | Modelowy zapis | Właściwe rozwiązanie |
+|---|---|---|
+| HA7 | Pole alergii jest puste; formularz wypełnia automatycznie „brak”. | Rozdziel pustą rubrykę od jawnie odnotowanego statusu. |
+| HA8 | W karcie wymieniono działanie niepożądane bez opisu mechanizmu. | Zachowaj opis, nie przypisuj kategorii alergii samodzielnie. |
+| HA9 | Nowy dokument ma inną etykietę niż starsze ostrzeżenie. | Zachowaj obie wersje i przekaż rozbieżność do właściwego zespołu. |
+| HA10 | Nazwa i postać preparatu nie są ustalone. | Nie zastępuj nieznanego leku innym produktem. |
+| HA11 | Ocena specjalisty została wspomniana, ale nie ma jej wyniku. | Oznacz brak dokumentu; nie usuwaj ostrzeżenia. |
+| HA12 | Osoba zgłasza ciężką duszność i utratę przytomności. | W sytuacji faktycznej natychmiast wezwać 112/999, nie czekać na uzupełnienie danych. |
+
+### Stacja F3. Audyt formularzy
+
+W 30 fikcyjnych kartach 22 zawierają jawnie oznaczony status, 21 datę, 17 obydwa pola: 73,3%, 70%, 56,7%. Co najmniej jedno ma 26/30 (86,7%); cztery nie mają żadnego. To ocena kompletności formularza, nie częstość alergii ani jakość opieki. Wniosek: przy nieustalonym statusie należy zachować niepewność, a nie automatycznie nadawać etykietę ujemną. Oceniaj dwa punkty za każdą kartę, cztery za rachunek i dwa za prawidłowe rozróżnienie statusów. H5P pozostaje powiązany z warsztatem historii; nowe zadania są jego uzupełnieniem tekstowym.
+
 ## Źródła
 
 1. EAACI. [Guidelines on the diagnosis of IgE-mediated food allergy](https://eaaci.org/guidelines-position-papers/eaaci-guidelines-on-the-diagnosis-of-ige-mediated-food-allergy/), EN.
 2. NICE. [Drug allergy: full guideline CG183](https://www.nice.org.uk/guidance/cg183/documents/drug-allergy-full-guideline2#page=34), EN.
 3. Pacjent.gov.pl. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), PL.
+
+4. NICE. [Drug allergy: diagnosis and management, CG183, 1.2.1–1.2.6](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=15), EN; oficjalny odsyłacz do wersji aktualnie udostępnionej, bez reprodukcji.
 
 Odsyłacze sprawdzono 27.12.2026; bez reprodukcji materiałów źródłowych. Cel 2500–3500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
