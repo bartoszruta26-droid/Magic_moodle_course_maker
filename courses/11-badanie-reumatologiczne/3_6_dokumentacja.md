@@ -115,6 +115,41 @@ Uczestnik przygotowuje neutralną, fikcyjną kartę z identyfikatorem wniosku, z
 [6]: https://www.gov.pl/web/rpp/sprawdz-w-jaki-sposob-mozna-pozyskac-dokumentacje-medyczna
 [7]: https://www.gov.pl/web/rpp/dokumentacja-medyczna-udostepnianie-wynikow-badan-droga-elektroniczna-e-mail
 
+## 8. Pracownia F. Rodzaj miary wyniku i źródło oceny
+
+W dokumentowaniu chorób reumatologicznych mogą występować różne rodzaje danych o objawach i funkcji. [FDA – Patient-Focused Drug Development Glossary][8] rozróżnia między innymi wynik zgłaszany bezpośrednio przez pacjenta (PRO), ocenę klinicysty (ClinRO), relację obserwatora niebędącego klinicystą (ObsRO) i wynik standaryzowanego zadania (PerfO). Są to pojęcia stosowane w ocenie wyników klinicznych i badaniach, nie automatyczne kategorie każdego wpisu w polskiej dokumentacji. W szczególności nie każda swobodna wypowiedź stanowi wynik zwalidowanego narzędzia PRO. Aby poprawnie porównywać wyniki, trzeba ustalić, kto dostarczył informacji, jakiego pojęcia dotyczy ocena, jakie narzędzie i wersję wykorzystano oraz w jakim czasie. 
+
+[Wytyczna FDA dotycząca doboru miar wyników klinicznych][9] przedstawia potrzebę dopasowania celu i właściwości miary do pytania badawczego. Nie korzystamy z tych materiałów w celu samodzielnego doboru skali dla rzeczywistego pacjenta. Oceniane są wyłącznie fikcyjne opisy. Głos osoby dotyczący bólu lub trudności nie powinien zostać zastąpiony przypuszczeniem obserwatora; również ocena strukturalna i obserwacja funkcji są odrębne.
+
+### Stacja F1. Cztery karty źródeł
+
+| Karta | Modelowy zapis | Czego nie należy dopowiadać |
+|---|---|---|
+| A | Odpowiedź osoby na określone pytanie o dolegliwość | Wyniku innej skali lub rozpoznania |
+| B | Ocenę obserwowalnej cechy zapisał klinicysta | Tego, jak osoba subiektywnie odczuwa ból |
+| C | Opiekun odnotował zachowanie w domu | Samodzielnej deklaracji osoby o bólu |
+| D | Zapis wyniku ujednoliconego zadania | Funkcji we wszystkich innych warunkach |
+
+Uczestnik wskazuje źródło, rodzaj informacji i braki. Nie odtwarza zastrzeżonych formularzy i nie przeprowadza rzeczywistych prób.
+
+### Stacja F2. Sześć przypadków porównania
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| RD19 | Wypowiedź pacjenta została zastąpiona interpretacją opiekuna. | Zachować odrębne źródła i zaznaczyć różnicę. |
+| RD20 | Podano wynik narzędzia bez wskazania jego wersji. | Nie zakładać porównywalności z inną wersją. |
+| RD21 | Wynik zadania uznano za samoocenę dolegliwości. | Rozdzielić pojęcie i sposób pozyskania danych. |
+| RD22 | Dwie skale mają zakres liczbowy 0–10, ale dotyczą różnych cech. | Nie utożsamiać liczb bez potwierdzenia konstruktu. |
+| RD23 | Nie uzyskano odpowiedzi na pytanie. | Zachować brak; nie wpisywać wartości minimalnej. |
+| RD24 | Porównanie dotyczy odmiennych warunków i czasu. | Opisać metryki oraz ograniczenie, nie ustalać progresji choroby. |
+
+### Stacja F3. Neutralne przekazanie
+
+Przygotuj zdanie: „W dwóch dokumentach zastosowano różne źródła oceny; nie potwierdzono porównywalności wyników”. Uzasadnij je na kartach, nie oceniając stanu zdrowia. Dwa punkty za każdą kartę RD19–24 i cztery za uzasadnienie granicy wniosku. Zachowano wcześniejszy H5P; tabela stanowi jego tekstowe pogłębienie. Recenzja i pilotaż pozostają otwarte.
+
+[8]: https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary
+[9]: https://www.fda.gov/media/159500/download
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej), PL.
@@ -126,5 +161,8 @@ Uczestnik przygotowuje neutralną, fikcyjną kartę z identyfikatorem wniosku, z
 
 6. RPP. [Sprawdź, w jaki sposób można pozyskać dokumentację medyczną](https://www.gov.pl/web/rpp/sprawdz-w-jaki-sposob-mozna-pozyskac-dokumentacje-medyczna), PL.
 7. RPP. [Udostępnianie wyników badań drogą elektroniczną](https://www.gov.pl/web/rpp/dokumentacja-medyczna-udostepnianie-wynikow-badan-droga-elektroniczna-e-mail), PL.
+
+8. FDA. [Patient-Focused Drug Development Glossary](https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary), EN.
+9. FDA. [Selecting, Developing, or Modifying Fit-for-Purpose Clinical Outcome Assessments](https://www.fda.gov/media/159500/download), EN.
 
 Odczytano 27.12.2026. Odsyłacze do źródeł, bez kopiowania obcych materiałów.
