@@ -1,0 +1,9 @@
+flowchart TD
+ A["Dodatni wynik ANA"] --> B["Ustal wskazanie i sprawdź raport laboratorium"]
+ B --> C{"Czy dostępne są wywiad i badanie?"}
+ C -->|Nie| D["Uzupełnij dane kliniczne"]
+ D --> E["Oceń objawy i możliwe inne przyczyny"]
+ C -->|Tak| E
+ E --> F{"Czy obraz sugeruje układową chorobę autoimmunizacyjną?"}
+ F -->|Tak| G["Lekarz dobiera celowane badania i pilność konsultacji"]
+ F -->|Nie| H["Wyjaśnij ograniczenia wyniku i uzgodnij obserwację"]
