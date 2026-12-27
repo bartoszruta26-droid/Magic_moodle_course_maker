@@ -191,6 +191,23 @@ Przed rozpoczęciem zadania przygotuj trzy kolumny: „twierdzenie źródłowe�
 
 W parach wymieńcie wyłącznie fikcyjne notatki. Każdy recenzent wskazuje jeden poprawnie uzasadniony związek i jeden nierozstrzygnięty problem. Pytanie ma pomagać autorowi uzupełnić analizę, nie przymuszać do zmiany poglądów. W drugim przebiegu zastosuj tę samą procedurę do własnego tematu zaliczeniowego. Wybierz jeden fragment, którego zakres wymaga doprecyzowania, i popraw tylko ten fragment. Opisz, dlaczego poprawka nie zmienia lub zmienia sens tezy. Przed wysłaniem pracy skorzystaj z autokontroli §8. Nie dodano nowego kryterium ani wymogu długości; podstawą oceny pozostaje §6. To dydaktyczna pomoc w przygotowaniu własnej pracy, nie tekst do przepisania.
 
+## 12. Pracownia końcowa — odparcie zarzutu nie jest pełną demonstracją
+
+W [Summa contra Gentiles, I, rozdz. 9, nr 2–5](https://www.corpusthomisticum.org/scg1001.html) [1] Tomasz przedstawia metodę swojego dzieła z uwzględnieniem odmiennych sposobów argumentowania dotyczących różnych prawd. Porównaj to z [Fides et ratio, nr 45](https://www.vatican.va/content/john-paul-ii/la/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) [6], gdzie Jan Paweł II odróżnia autonomię dziedzin poznania od ich rozdarcia. Są to osobne problemy; porównanie wymaga własnego uzasadnienia, nie tylko zestawienia podobnych terminów.
+
+Zapisz w dwóch kolumnach: co przemawia przeciw zarzutowi oraz co stanowi niezależne uzasadnienie tezy. Dla neutralnego przykładu matematycznego: wykazanie, że konkretny kontrprzykład nie spełnia warunków definicji, usuwa ten zarzut, ale samo nie dowodzi twierdzenia ogólnego. Dopiero po rozpoznaniu obu zadań wróć do wybranego źródła.
+
+| Karta | Modelowy błąd recenzji | Korekta |
+|---|---|---|
+| A17 | Jeden zarzut odparto, więc tezę nazwano w pełni dowiedzioną. | Odróżnij funkcje obu argumentów. |
+| A18 | Brak demonstracji oznacza według studenta sprzeczność. | Nie utożsamiaj dwóch odmiennych twierdzeń. |
+| A19 | Autorowi przypisano metodę sformułowaną znacznie później. | Rozdziel daty, autorów i własną kategorię. |
+| A20 | Autonomię uznano za zerwanie wszelkich relacji. | Sprawdź kontekst nr 45 i zakres rozróżnienia. |
+| A21 | Recenzent domaga się przyjęcia przekonania zamiast argumentu. | Wskaż jawnie przesłankę i możliwość jej zbadania. |
+| A22 | Wątpliwość usunięto z tekstu bez rozwiązania. | Zapisz ją jako otwarte pytanie, określ jej zakres. |
+
+W końcowej autokontroli wybierz jeden akapit własnego szkicu, zaznacz jego funkcję i odszukaj właściwe miejsce w źródle. Zadanie nie dodaje osobnego kryterium ani limitu do pracy 1000 słów. Rubryka i waga kursowa pozostają bez zmian.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
@@ -200,5 +217,7 @@ W parach wymieńcie wyłącznie fikcyjne notatki. Każdy recenzent wskazuje jede
 4. Tomasz z Akwinu. [Summa theologiae, I, q. 1, a. 8, tekst łaciński](https://www.corpusthomisticum.org/sth1001.html), Corpus Thomisticum [dostęp 26.12.2026].
 
 5. Tomasz z Akwinu. [Summa theologiae I, q. 2, a. 2, ad 1](https://www.corpusthomisticum.org/sth1002.html), Corpus Thomisticum, LA; dostęp 26.12.2026. Odsyłacz do tekstu, bez reprodukcji.
+
+6. Jan Paweł II. [Fides et ratio, nr 45, tekst łaciński](https://www.vatican.va/content/john-paul-ii/la/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), LA; dostęp 27.12.2026. Tekst SCG [1] odczytano ponownie.
 
 **Status:** brak niezależnej recenzji i testu importu Moodle; diagram ma opis alternatywny.
