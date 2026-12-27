@@ -1,0 +1,23 @@
+::P104_A1::P (2,0), F (0,3). M? {=+6#2 razy 3 daje plus sześć. ~−6#Znak x i Fy jest dodatni. ~3#3 to składowa Fy.}
+
+::P104_A2::P (−2,0), F (0,3). M? {=−6#Ujemny x razy dodatni Fy. ~+6#Pominięto znak x. ~−3#To nie pełny iloczyn.}
+
+::P104_A3::P (0,4), F (0,7). r? {=0#Pionowa linia przechodzi przez O. ~4#4 jest współrzędną wzdłuż linii. ~7#7 to wartość strzałki.}
+
+::P104_B1::P (2,1) i (2,4), F pionowo 3. M? {=Równe#Wspólna linia x równe 2. ~Różne#y nie zmienia tego ramienia. ~Oba zero#M wynosi 6.}
+
+::P104_B2::P (4,2), F (3,0). M? {=−6#Pozioma strzałka daje minus y razy Fx. ~+12#Użyto niewłaściwej współrzędnej. ~0#Linia nie przechodzi przez O.}
+
+::P104_C1::Czy zerowa suma momentów gwarantuje zerową sumę F? {=Nie#Warunki są odrębne. ~Tak#Możliwe przeciwne momenty i zgodne wektory. ~Tylko dla dwóch strzałek#Dwie strzałki także mogą mieć różne sumy.}
+
+::P104_C2::Czy suma F zero wyklucza niezerowy moment? {=Nie#Przeciwne strzałki mogą mieć różne linie działania. ~Tak#Momenty mogą się dodawać. ~Tylko gdy wszystkie r są zerowe#Zerowe r nie daje niezerowego momentu.}
+
+::P104_C3::Niezerowa strzałka przy O. M? {=0#Ramię jest zero. ~Zawsze dodatni#Nie zależy tylko od wartości strzałki. ~Nieokreślony#Punkt jest kompletnie określony.}
+
+::P104_D1::M sumaryczne 6−2z, warunek zero. z? {=3#6 podzielone przez 2. ~−3#Błędny znak. ~6#Pominięto współczynnik dwa.}
+
+::P104_D2::Odtworzone z z potwierdzonej sumy jest tym samym co odczyt oryginalnego pola? {=Nie#To pochodny rachunek z warunkami. ~Tak#Różni się sposób uzyskania. ~Tylko gdy dodatnie#Znak nie rozstrzyga.}
+
+::P104_E1::Zmiana początku O przy niezmienionych osiach zmienia składowe F? {=Nie#Strzałka nie zmieniła zwrotu. ~Tak#Zmieniły się współrzędne P. ~Tylko ujemne#Znak nie zmienia reguły.}
+
+::P104_E2::Co podpisać przy sumie M? {=Punkt odniesienia i konwencję znaku#Umożliwia odtworzenie i porównanie. ~Tylko cyfrę#Cyfra bez legendy jest niepełna. ~Tylko liczbę strzałek#Liczba strzałek nie ustala odniesienia.}
