@@ -1,0 +1,71 @@
+::NAT4_65_01_OCENA_GENEROWANIE_01::F1 ma gotowy napis przed wpisem. Jaki kod? {
+=O#Pełny napis był dostępny
+~G#Reguła bez napisu nie jest opisana
+~U#Nie wskazano dodatkowego pola pomocniczego
+}
+
+::NAT4_65_01_OCENA_GENEROWANIE_02::F3 ma puste pole i gotowy napis w stopce. Jaki kod? {
+=U#Gotowe rozwiązanie jest obok
+~G#Puste pole nie wystarcza do G
+~Nieustalone#Warunek opisano wprost
+}
+
+::NAT4_65_01_OCENA_GENEROWANIE_03::F4 zawiera jedynie końcowy napis. Co wiadomo o sposobie jego powstania? {
+=Nieustalone#Brakuje pierwszego dokumentu
+~Na pewno O#Nie znamy pierwotnego wydruku
+~Na pewno G#Nie znamy dostępu do reguły
+}
+
+::NAT4_65_01_OCENA_GENEROWANIE_04::Czy J2 jest G zgodnym z S1? {
+=Nie zgodny jest tylko J3 z kart G#J2 ma DACH zamiast RAMA
+~Tak zawsze G jest zgodne#Kod nie oznacza poprawności
+~Nie J2 musi być O#Warunek G opisano
+}
+
+::NAT4_65_01_OCENA_GENEROWANIE_05::J5 ma gotowy napis lecz późniejszy błędny wpis. Jaki kod zachowuje? {
+=O#Kod pierwszego warunku pozostaje O
+~G#Błąd nie zmienia dostępności
+~U#Brak informacji o polu pomocniczym
+}
+
+::NAT4_65_01_OCENA_GENEROWANIE_06::Czy M1 w P jest zgodne z T2? {
+=Nie#T2 wymaga LAMPA
+~Tak bo napis ten sam#Identyczny napis może być niezgodny
+~Nie można sprawdzić klucza#T2 podano
+}
+
+::NAT4_65_01_OCENA_GENEROWANIE_07::M4 zmienia napis LATARNIA na LAMPA. Co jest prawdą? {
+=Oba napisy są zgodne z odpowiednią wersją#T1 i T2 mają różne reguły dla L
+~Drugi zawsze błędny#Zmiana klucza uzasadnia drugi napis
+~Pierwszy zawsze błędny#Pierwszy odpowiada T1
+}
+
+::NAT4_65_01_OCENA_GENEROWANIE_08::Brak informacji o dostępie w P oznacza {
+=Nieustalony dostęp#Brak zapisu nie rozstrzyga
+~Brak dostępu#Brak wpisu nie jest dowodem braku
+~Obowiązkowy dostęp#Nie ma takiego założenia
+}
+
+::NAT4_65_01_OCENA_GENEROWANIE_09::Czy X i Y mają identyczne warunki porównania tylko dlatego że liczby są równe? {
+=Nie#Y ma niepełny opis dostępu
+~Tak#Liczby nie dowodzą warunku
+~Tak jeśli oba mają cztery karty#Liczba kart nie zastępuje dokumentacji
+}
+
+::NAT4_65_01_OCENA_GENEROWANIE_10::Która grupa etykiet jest wspólna w Z? {
+=BUK DĄB SOSNA#Te trzy są w obu grupach
+~MOST WIEŻA PORT#Te trzy występują tylko w O
+~LATARNIA ŻAGIEL KOTWICA#Te trzy występują tylko w G
+}
+
+::NAT4_65_01_OCENA_GENEROWANIE_11::Czy po cztery zgodne wpisy oznaczają te same prawidłowe etykiety? {
+=Nie#Liczebność nie przesądza tożsamości
+~Tak#Możliwe różne zbiory
+~Tak jeśli ten sam klucz#Wspólny klucz nie rozstrzyga
+}
+
+::NAT4_65_01_OCENA_GENEROWANIE_12::Co wolno wywnioskować z fikcyjnego katalogu? {
+=Warunek i zgodność zapisów#W modelu oceniane są dokumenty
+~Stan pamięci osoby#Nie badano osób
+~Skuteczność terapii#Nie ma badań terapeutycznych
+}
