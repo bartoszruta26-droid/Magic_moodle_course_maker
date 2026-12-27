@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_05_04_FORM_SKROT_ODTWORZENIE_01::Zapis A4 B2 rozwija się w {
+=AAAABB#Seria A ma długość cztery.
+~ABABAB#To inny porządek.
+~AABBBB#Odwrócono długości.
+}
+
+::ENDO_05_04_FORM_SKROT_ODTWORZENIE_02::Czy bezstratny zapis zawsze jest krótszy {
+=Nie#Koszt zależy od wzorca.
+~Tak#Naprzemienne serie mogą być dłuższe.
+~Tylko gdy ma legendę#Legenda nie gwarantuje oszczędności.
+}
+
+::ENDO_05_04_FORM_SKROT_ODTWORZENIE_03::A i B zastąpiono przez X. Co oznacza X {
+=Jedną z możliwości A lub B#Scalono dwie etykiety.
+~Zawsze A#Brak rozróżnienia.
+~Zawsze B#Brak rozróżnienia.
+}
+
+::ENDO_05_04_FORM_SKROT_ODTWORZENIE_04::Czy X4 można odtworzyć do XXXX {
+=Tak przy znanej regule#Ostatni etap jest odwracalny względem podglądu.
+~Nie nigdy#Reguła rozwija serię.
+~Tylko jeśli było AAAA#Źródło pozostaje nieznane.
+}
+
+::ENDO_05_04_FORM_SKROT_ODTWORZENIE_05::Czy odwracalność X4 dowodzi odzyskania pierwotnych liter {
+=Nie#Wcześniejsza utrata pozostaje.
+~Tak#Podgląd to nie źródło.
+~Tak gdy zapis jest mały#Rozmiar nie przywraca informacji.
+}
+
+::ENDO_05_04_FORM_SKROT_ODTWORZENIE_06::Ciąg długości 3 2 4 bez początkowej litery wymaga {
+=Legendy#Kontekst rozróżnia odczyty.
+~Odgadnięcia najczęstszej litery#To domysł.
+~Usunięcia ostatniej serii#Zmiana nie uzupełnia informacji.
+}
+
+::ENDO_05_04_FORM_SKROT_ODTWORZENIE_07::Zapis A0 B6 przy regule dodatnich długości jest {
+=Niepoprawny w tej konwencji#Zero narusza regułę.
+~Poprawny zawsze#Inne konwencje nie zmieniają zadania.
+~Dowodem zmiany źródła#Nie wiemy, skąd pochodzi błąd.
+}
+
+::ENDO_05_04_FORM_SKROT_ODTWORZENIE_08::Zapis A2 B2 przy wymaganej długości sześć {
+=Nie jest kompletny#Suma to cztery.
+~Jest kompletny#Suma nie wynosi sześć.
+~Pozwala dopisać dwa B jako fakt#Nie znamy brakujących pól.
+}
+
+::ENDO_05_04_FORM_SKROT_ODTWORZENIE_09::Zapis A3 B3 ma poprawną długość. Czy dowodzi zgodności z nieznanym źródłem {
+=Nie#Składnia nie ustala prawdziwości.
+~Tak#Brakuje referencji.
+~Tak, jeśli jest krótki#Rozmiar nie ustala treści.
+}
+
+::ENDO_05_04_FORM_SKROT_ODTWORZENIE_10::Znana liczba dwa A i dwa B identyfikuje kolejność {
+=Nie#Wiele ciągów ma te liczby.
+~Tak#Są różne uporządkowania.
+~Tak, jeśli długość wynosi cztery#Długość nie ustala pozycji.
+}
+
+::ENDO_05_04_FORM_SKROT_ODTWORZENIE_11::Koszt legendy przy porównaniu opisów {
+=Trzeba uwzględnić według wspólnej reguły#Porównanie zależy od konwencji.
+~Zawsze jest zerowy#Nie wynika z reguły.
+~Zawsze jest równy kosztowi źródła#Nie ma takiej gwarancji.
+}
+
+::ENDO_05_04_FORM_SKROT_ODTWORZENIE_12::Czy liczba pól papierowego skrótu mówi o rzeczywistej jakości obrazu {
+=Nie#Miara opisuje fikcyjny model.
+~Tak zawsze#Brak danych o obrazie.
+~Tak po rozwinięciu skrótu#Odtworzenie liter nie waliduje obrazu.
+}
