@@ -1,0 +1,71 @@
+::NATU_FORM_29_01_LOOP_01::Dla S równego 10 różnica S minus 12 wynosi {
+=-2#Stan jest niższy o dwa
+~2#To wartość bezwzględna
+~0#Stan nie jest równy celowi
+}
+
+::NATU_FORM_29_01_LOOP_02::Które stany mają równą bezwzględną różnicę od 12 {
+=6 i 18#Oba są oddalone o 6
+~6 i 14#Różnice mają wartości 6 i 2
+~10 i 18#Różnice mają wartości 2 i 6
+}
+
+::NATU_FORM_29_01_LOOP_03::G dla S równego 14 daje zmianę {
+=-2#Karta odejmuje dwa powyżej umownego celu
+~2#H wzmacnia różnicę
+~0#Zero jest dla S równego 12
+}
+
+::NATU_FORM_29_01_LOOP_04::H dla S równego 6 daje stan kolejny {
+=4#Karta odejmuje dwa poniżej celu
+~8#To wynik G
+~12#To cel gry nie wynik tej tury
+}
+
+::NATU_FORM_29_01_LOOP_05::G i P przy starcie 10 różnią się po raz pierwszy w stanie {
+=S2#G pozostaje na 12, P przechodzi do 14
+~S0#Start jest wspólny
+~S1#Obie mają 12 w S1
+}
+
+::NATU_FORM_29_01_LOOP_06::Czy zapis 8 10 12 sam dowodzi użycia G {
+=Nie#P daje ten sam fragment sekwencji
+~Tak#Istnieje drugi model
+~Wyklucza P#P jest zgodne z tym ciągiem
+}
+
+::NATU_FORM_29_01_LOOP_07::W turze 2 GD bieżący stan wynosi 12. Kartka pokazuje {
+=10#Odczyt pochodzi z poprzedniej tury
+~12#To bieżący stan nie kartka
+~14#To stan następny
+}
+
+::NATU_FORM_29_01_LOOP_08::W turze 3 GD stan następny wynosi {
+=14#Kartka 12 daje zmianę zero
+~12#To późniejszy stan
+~16#Zmiana jest zerowa
+}
+
+::NATU_FORM_29_01_LOOP_09::W stacji 4 tura A ma zmianę całkowitą {
+=0#Dodatnie 2 i ujemne 2 znoszą się
+~2#To zmiana G
+~-2#To składnik W
+}
+
+::NATU_FORM_29_01_LOOP_10::Czy końcowy stan identyczny z początkowym dowodzi braku działania G {
+=Nie#Składniki mogą się znosić
+~Tak#Zero sumy nie oznacza zera obu składników
+~Tylko w turze A#A również ma dwa niezerowe składniki
+}
+
+::NATU_FORM_29_01_LOOP_11::W V1 stacji 5 różnice stanów wynoszą {
+=2 0 2#To różnice kolejnych danych
+~2 2 2#To zmiany P bez W
+~0 2 0#To nie różnice stanów
+}
+
+::NATU_FORM_29_01_LOOP_12::Po potwierdzeniu G składniki W w V2 to {
+=0 0 2#To bilans przy znanej regule G
+~0 -2 0#To wariant P
+~2 0 2#To suma zmian
+}
