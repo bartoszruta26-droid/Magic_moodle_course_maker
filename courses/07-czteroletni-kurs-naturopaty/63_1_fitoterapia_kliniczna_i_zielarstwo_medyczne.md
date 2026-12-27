@@ -94,6 +94,37 @@ Zespołowi rozdano cztery modelowe dokumenty z fikcyjnymi nazwami Preparat A i P
 
 [7]: https://www.ema.europa.eu/system/files/documents/scientific-guideline/reflection-paper-use-information-eu-herbal-monographs-assessment-reports_en_0.pdf#page=7
 
+## 7. Pracownia E. Czy dane o szkodach są równie kompletne jak dane o korzyściach?
+
+W ocenie badań preparatów roślinnych trzeba rozważać nie tylko spodziewane korzyści, ale także możliwe szkody, niepewność i sposób ich rejestrowania. [CONSORT Harms 2022][8] wskazuje, że raport powinien umożliwiać odczyt liczebności analizowanych osób, metod gromadzenia danych o szkodach, okresu obserwacji oraz różnicy między liczbą osób doświadczających zdarzenia a liczbą zdarzeń. W szczególności brak informacji nie oznacza zera zdarzeń. Brak wykazanej różnicy między grupami nie dowodzi identycznego bezpieczeństwa, zwłaszcza gdy próba jest mała, obserwacja krótka lub dane zbierano niesystematycznie. W kursie nie wyciągamy zaleceń o używaniu konkretnego preparatu z hipotetycznych liczb.
+
+### Stacja E1. Dwie różne tabele
+
+W wymyślonym badaniu A 40 osób losowo przypisano do jednej grupy, a informacje o określonym zdarzeniu zbierano w sposób zaplanowany. W analizie tego wyniku uwzględniono 36 osób; trzy osoby doświadczyły co najmniej jednego zdarzenia, łącznie odnotowano pięć zdarzeń. W grupie B spośród 40 osób oceniono 38, dwie osoby doświadczyły zdarzenia, łącznie odnotowano trzy. Uczestnik podaje mianownik analizy i osobno liczbę zdarzeń: A 3/36 ≈ 8,3%, B 2/38 ≈ 5,3%. Różnica wynosi około 3,1 punktu procentowego po obliczeniu z niezaokrąglonych ułamków. Nie można przedstawić 5/36 jako odsetka osób doświadczających zdarzenia. Nie szacujemy tu ryzyka rzeczywistej terapii ani nie twierdzimy, że różnica jest rozstrzygająca.
+
+| Dokument | Pytanie do danych |
+|---|---|
+| Protokół | Czy szkody określono przed analizą? |
+| Raport | Jak je rejestrowano i w jakim okresie? |
+| Tabela wyników | Czy użyto liczby osób czy zdarzeń? |
+| Przepływ uczestników | Kogo uwzględniono w analizie i czego nie ustalono? |
+| Ograniczenia | Czy braków i niepewności nie pomylono z bezpieczeństwem? |
+
+### Stacja E2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| FK13 | Tabela korzyści jest kompletna, ale nie opisano szkód. | Oznaczyć brak danych, nie wnioskować o bezpieczeństwie. |
+| FK14 | Pięć zdarzeń u trzech osób przedstawiono jako pięć osób. | Skorygować jednostkę liczenia. |
+| FK15 | W mianowniku umieszczono wszystkich losowo przydzielonych, lecz część nie ma danych. | Ustalić rzeczywistą populację analizy oraz braki. |
+| FK16 | W dwóch grupach różni się czas obserwacji. | Ocenić porównywalność zakresów; nie wyciągać prostego wniosku. |
+| FK17 | Brak zgłoszonego zdarzenia utożsamiono z dowodem braku ryzyka. | Zachować niepewność i sposób pozyskania danych. |
+| FK18 | Po produkcie osoba w modelu zgłasza nagłe ciężkie pogorszenie i zaburzenia oddychania. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999; nie odraczać pomocy dla wypełnienia karty. |
+
+Po dwa punkty za kartę, cztery za obliczenia oraz rozróżnienie jednostek obserwacji. Nie przygotowuje się receptur, nie określa dawkowania i nie zmienia terapii. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą tekstową.
+
+[8]: https://www.bmj.com/content/381/bmj-2022-073725
+
 ## Bibliografia
 
 1. EMA. European Union monographs and list entries. [Źródło](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries).
@@ -104,5 +135,7 @@ Zespołowi rozdano cztery modelowe dokumenty z fikcyjnymi nazwami Preparat A i P
 6. NCCIH. How Medications and Supplements Can Interact. [Źródło](https://www.nccih.nih.gov/health/know-science/how-medications-and-supplements-can-interact/some-supplements-may-decrease-the-effects-of-medications).
 
 7. EMA/HMPC. [Reflection paper on the use of information in European Union herbal monographs and assessment reports for borderline issues](https://www.ema.europa.eu/system/files/documents/scientific-guideline/reflection-paper-use-information-eu-herbal-monographs-assessment-reports_en_0.pdf#page=7). EN, sprawdzono 27.12.2026; odsyłacz bez reprodukcji.
+
+8. Junqueira DR i wsp. [CONSORT Harms 2022 statement, explanation, and elaboration][8]. BMJ 2023;381:e073725, EN. Odczyt 28.12.2026.
 
 Dostęp: 24.12.2026. Wymagana niezależna recenzja kliniczna i farmaceutyczna oraz próba importu Moodle.
