@@ -20,6 +20,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 1.2.2. Klasyfikacje chorób
 - 1.2.3. Rozwój obrazowania
 
+[Teoria](modul-01/01-02/rozdzial.md)
+
 ### 1.3. Język kliniczny
 
 - 1.3.1. Objaw i oznaka
