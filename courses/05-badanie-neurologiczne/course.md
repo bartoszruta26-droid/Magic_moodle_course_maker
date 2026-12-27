@@ -888,6 +888,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Monitorowanie pogorszenia
 
 ### 11.9. Ból głowy i zawroty głowy w stanach nagłych
+- [Warsztat chronologii i H5P](11_9_bol_glowy_i_zawroty_glowy_w_stanach_naglych.md#32-warsztat-czas-objawu-narastanie-do-szczytu-i-źródło-informacji) — 6 kart, 2 stacje; do recenzji.
 - Objawy alarmowe bólu głowy
 - Krwotok podpajęczynówkowy
 - Rozwarstwienie tętnic szyjnych i kręgowych

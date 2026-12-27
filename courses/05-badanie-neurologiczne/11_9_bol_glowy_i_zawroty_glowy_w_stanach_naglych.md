@@ -1261,3 +1261,20 @@ Poniższe źródła stanowią podstawę merytoryczną rozdziału. Zalecenia nale
 11. Bezpieczeństwo, seryjne badanie, dokładna dokumentacja i właściwe przekazanie pacjenta są równie ważne jak dobór testu.
 
 **Najważniejsza zasada praktyczna:** nie rozpoznawaj łagodnej przyczyny wyłącznie na podstawie podobieństwa objawów do wcześniejszego epizodu. Zawsze oceniaj aktualny początek, dynamikę, badanie neurologiczne, czynniki ryzyka i ograniczenia zastosowanych testów.
+
+## 32. Warsztat: czas objawu, narastanie do szczytu i źródło informacji
+
+Zajęcia dotyczą tylko analizy fikcyjnych zapisów, nie wykonywania prób przedsionkowych ani rozstrzygania diagnostycznego. [NICE NG228, podsumowanie oceny podejrzenia krwotoku podpajęczynówkowego](https://www.nice.org.uk/guidance/ng228/resources/visual-summary-on-the-assessment-and-diagnosis-of-aneurysmal-subarachnoid-haemorrhage-pdf-11262251629) podkreśla potrzebę ustalenia dynamiki początku bólu; czas wykonania obrazowania ocenia właściwy zespół w odniesieniu do początku objawów. Wytyczna [SAEM GRACE-3](https://www.saem.org/publications/grace/grace-3) odnosi ocenę ostrych zawrotów w oddziale ratunkowym do przebiegu czasowego i wyzwalaczy, podkreślając wymagane przeszkolenie klinicystów. Brak danych nie jest wynikiem ujemnym.
+
+| Karta | Relacja modelowa | Właściwe rozróżnienie |
+|---|---|---|
+| A | Ból zaczął się w nieznanej chwili przed rozmową | Godzina rozmowy nie zastąpi czasu początku. |
+| B | Pierwsze odczucie 08:00, największe nasilenie 08:03 | Odnotuj oba momenty i źródło, nie tylko czas zgłoszenia. |
+| C | Wersja końcowa raportu powstała po pierwotnym zapisie | Zapisz osobno czas badania i sporządzenia opisu. |
+| D | Osoba zgłasza krótkie epizody, w dokumencie zapisano ciągłe zawroty | Rozbieżność wymaga wyjaśnienia, nie wyboru wygodniejszego opisu. |
+| E | Brak odnotowania objawu w skrócie przyjęcia | Nie uznawaj za potwierdzenie nieobecności objawu. |
+| F | Nagły bardzo silny ból i zaburzenia świadomości | Natychmiast pomoc ratunkowa, nie czekanie na uzupełnienie osi czasu. |
+
+**Stacja 1:** dla kart A–C uzupełnij oddzielne rubryki: początek, największe nasilenie, czas kontaktu, źródło i nieustalony element. W B różnica wynosi 3 minuty; nie stanowi samodzielnego rozpoznania. **Stacja 2:** dla D–F zaproponuj neutralne przekazanie niepewności bez samodzielnego wykonywania testów. W realnej nagłej sytuacji 112/999 ([Pacjent.gov.pl](https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko)); nie opóźniaj pomocy dla formularza.
+
+[H5P: cztery pola chronologii](h5p/11_09_poczatek_szczyt_zapis_alarm.h5p) — abstrakcyjna infografika, hotspoty, porównanie obrazów, autorski GIF i trzy zadania. Tekstowa alternatywa w tabeli. Publiczne źródła PL/EN sprawdzone 27.12.2026; bez reprodukcji dokumentów. Recenzja kliniczna i testy Moodle otwarte.
