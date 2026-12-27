@@ -111,6 +111,38 @@ Przygotuj dwa przykłady odpowiedzi: jeden zawiera presję na natychmiastowe wyj
 
 [5]: https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=54
 
+## Warsztat 8. Słuchanie a odpowiedzialność za przekazywane słowa
+
+[KKK 2477–2479][6] omawia obowiązek szacunku dla dobrego imienia osób, różnicując pochopny osąd, bezpodstawne ujawnianie cudzych win oraz oszczerstwo. W aktywnym słuchaniu ma to znaczenie nie tylko dla odpowiedzi udzielanej rozmówcy, ale również dla tego, co później przekazujemy dalej. Sprostowanie błędnego podsumowania jest wyrazem odpowiedzialności za prawdę, nie dowodem przegranej. KKK 2487 wskazuje także na obowiązek naprawienia szkody wyrządzonej niesprawiedliwością lub naruszeniem prawdy. Nie oznacza to wymuszenia przebaczenia, pojednania ani konfrontowania osoby doznającej przemocy ze sprawcą. Ochrony dobrego imienia nie można interpretować jako zakazu zgłaszania krzywdy właściwym osobom i instytucjom.
+
+### Stacja A. Kartka z poprawką
+
+Fikcyjna osoba mówi: „Przygotowany harmonogram nie odpowiada mi ze względu na porę spotkania”. Pierwsze streszczenie brzmi: „Nie popiera wspólnoty”. Druga wersja zachowuje przedmiot wypowiedzi: „Zgłasza trudność dotyczącą pory spotkania”. Zadanie kursanta polega na wskazaniu, gdzie dopisano motyw, i przygotowaniu sprostowania. Nie wyolbrzymia się sprawy, nie przypisuje autorowi parafrazy świadomej winy. W modelu, jeśli pierwsze streszczenie przekazano innej fikcyjnej osobie, należy rozważyć, w jaki sposób przekazać korektę właściwemu odbiorcy bez dalszego rozpowszechniania prywatnych informacji.
+
+| Pole kontroli | Pytanie |
+|---|---|
+| Sens | Czy streszczenie odpowiada temu, co wypowiedziano? |
+| Motyw | Czy informacja o intencji rzeczywiście została podana? |
+| Cel | Czy przekazanie treści jest uzasadnione? |
+| Korekta | Czy odbiorca błędu otrzymał sprostowanie we właściwy sposób? |
+
+### Stacja B. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| S | Niezgodę dotyczącą terminu uznano za niechęć do osoby. | Przywrócić faktyczny przedmiot wypowiedzi. |
+| T | W relacji kogoś trzeciego podano domniemaną intencję jako fakt. | Zachować niepewność, nie rozpowszechniać osądu. |
+| U | Uczestnik zauważa swój błąd w podsumowaniu. | Uznawać możliwość korekty; przekazać poprawę właściwym odbiorcom. |
+| V | Prywatny fragment rozmowy ma zostać użyty, aby ośmieszyć autora. | Nie wykorzystywać go w tym celu, chronić prywatność. |
+| W | W modelu ktoś uzasadnia ukrycie krzywdy ochroną reputacji wspólnoty. | Nie przyjmować takiego uzasadnienia; uruchomić właściwe działania ochronne. |
+| X | Uczestnik przyjmuje sprostowanie, ale nie wraca do rozmowy. | Uszanować granicę; nie utożsamiać korekty z obowiązkiem pojednania. |
+
+### Stacja C. Próba jakości
+
+Przeformułuj trzy fikcyjne streszczenia, które zawierają dopowiedzenia motywów. Po dwa punkty za każdą kartę, dodatkowe cztery za wskazanie odpowiedniego sposobu przekazania korekty. Nie wykorzystujemy rzeczywistych konfliktów ani prywatnych historii. H5P pozostaje powiązany z warsztatem, a karty stanowią jego tekstowe uzupełnienie.
+
+[6]: https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html
+
 ## Ocena
 
 Za każdą kartę A–F przyznaj dwa punkty: jeden za poprawne rozróżnienie wypowiedzi i interpretacji, drugi za odpowiedź respektującą wolność i bezpieczeństwo. Maksymalnie 12 punktów. Błąd dotyczący bezpieczeństwa wymaga omówienia niezależnie od sumy. Ocena ta służy wyłącznie ćwiczeniu, nie ustala progu zaliczenia kursu.
@@ -128,5 +160,7 @@ Za każdą kartę A–F przyznaj dwa punkty: jeden za poprawne rozróżnienie wy
 4. Rzecznik Praw Dziecka. [Telefon Zaufania Rzecznika Praw Dziecka w nowej odsłonie, 12.10.2026](https://brpd.gov.pl/2026/10/12/telefon-zaufania-rzecznika-praw-dziecka-w-nowej-odslonie-kazda-rozmowa-ma-znaczenie/), PL; sprawdzono 27.12.2026.
 
 5. Franciszek. [Fratelli tutti, nr 200, 203–205](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=54), PL; odczyt 27.12.2026.
+
+6. Katechizm Kościoła Katolickiego. [Offenses Against Truth][6], nr 2477–2479, 2487, EN; odczyt 27.12.2026.
 
 Dokumenty źródłowe są publicznie dostępne, przywołane własnymi słowami; nie potwierdzono licencji pozwalającej na redystrybucję całości. Nie skopiowano nagrań. Infografika i animacja w pakiecie H5P stanowią autorskie materiały dydaktyczne. 
