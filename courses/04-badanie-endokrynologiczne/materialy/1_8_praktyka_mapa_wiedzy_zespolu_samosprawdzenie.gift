@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_01_08_FORM_MAPA_WIEDZY_01::A wie, że B ma T. Czy A zna treść T {
+=Nie wynika to ze wskazania#Metawiedza nie jest treścią.
+~Tak zawsze#Brak takiego faktu.
+~Tak, jeśli A zna B#Znajomość osoby nie dowodzi treści.
+}
+
+::ENDO_01_08_FORM_MAPA_WIEDZY_02::Co oznacza mapa M {
+=Wskazanie zasobu dla określonej dziedziny#Mapa pomaga znaleźć informację.
+~Formalne uprawnienie do decyzji#Nie jest delegacją uprawnień.
+~Treść każdej reguły#Wskazanie nie zawiera treści.
+}
+
+::ENDO_01_08_FORM_MAPA_WIEDZY_03::Mapa wskazuje B, który ma tylko dawną wersję T. Co zrobić w modelu {
+=Ustalić aktualne wskazanie i zachować dawną wersję jako archiwalną#Aktualizacja dotyczy zakresu.
+~Uznać dawną treść za aktualną#Wersje są różne.
+~Ocenić B jako niewiarygodnego#To nie uzasadnia oceny osoby.
+}
+
+::ENDO_01_08_FORM_MAPA_WIEDZY_04::Źródło jest wskazane, ale niedostępne. Co wiemy {
+=Gdzie szukać, nie uzyskaliśmy jednak treści#Dostępność jest osobnym warunkiem.
+~Cała treść została potwierdzona#Brak uzyskania treści.
+~Nie ma żadnej wiedzy w grupie#Brak dostępności nie dowodzi braku zasobu.
+}
+
+::ENDO_01_08_FORM_MAPA_WIEDZY_05::P wymaga R i T, dostępna tylko R. Co oznacza wynik {
+=Częściowe wydobycie#Brakuje wymaganej części.
+~Pełne rozwiązanie#Nie ma T.
+~Dowód błędu T#Nie znamy treści T.
+}
+
+::ENDO_01_08_FORM_MAPA_WIEDZY_06::B przekazuje poprawne T1 przy pytaniu T2 {
+=Trzeba zweryfikować właściwy zakres#Wersja musi odpowiadać pytaniu.
+~B na pewno nie zna niczego#To nadinterpretacja.
+~T1 automatycznie rozstrzyga T2#Wersje nie są zamienne bez podstawy.
+}
+
+::ENDO_01_08_FORM_MAPA_WIEDZY_07::Trzy osoby mają identyczne R. Co powstaje {
+=Redundancja jednej treści#Powtórzenie nie rozszerza zakresu.
+~Trzy różne treści#R pozostaje R.
+~Mapa obejmująca wszystkie dziedziny#Nie ma T i O.
+}
+
+::ENDO_01_08_FORM_MAPA_WIEDZY_08::A ma R, B ma T, C ma O. Co wymaga zadanie R T O {
+=Uzyskania i sprawdzenia wszystkich trzech#Rozproszona wiedza wymaga koordynacji.
+~Tylko poznania mapy#Mapa nie zawiera treści.
+~Tylko opinii A#R nie zastępuje T i O.
+}
+
+::ENDO_01_08_FORM_MAPA_WIEDZY_09::Dwie osoby dostępne w obu rundach. Czy zakres musi być ten sam {
+=Nie, mogą posiadać inne treści#To zależy od zasobów i zadania.
+~Tak zawsze#Liczba nie określa zakresu.
+~Tak, gdy mają mapę#Mapa nie zapewnia dostępu.
+}
+
+::ENDO_01_08_FORM_MAPA_WIEDZY_10::C ma potwierdzoną kopię T2. Co można dopisać {
+=Wskazanie C dla tego zakresu T2#Potwierdzenie dotyczy tylko T2.
+~C zna wszystkie reguły#Brak dowodu innych treści.
+~C rozstrzyga każdą decyzję#Mapa nie nadaje uprawnień.
+}
+
+::ENDO_01_08_FORM_MAPA_WIEDZY_11::Otrzymano R1 i T2, wymagana wspólna wersja {
+=Nie ma jeszcze kompletnej zgodnej pary#Potrzeba R1 z T1 albo R2 z T2.
+~Dwa dokumenty wystarczają#Liczebność nie ustala relacji.
+~Mapa C gwarantuje zgodność#Mapa nie jest weryfikacją treści.
+}
+
+::ENDO_01_08_FORM_MAPA_WIEDZY_12::Czy wynik ćwiczenia pozwala ocenić kwalifikacje realnej osoby {
+=Nie#Model dotyczy fikcyjnych kart.
+~Tak zawsze#Nie jest narzędziem zawodowym.
+~Tak, gdy wynik jest wysoki#Samoocena nie daje uprawnień.
+}
