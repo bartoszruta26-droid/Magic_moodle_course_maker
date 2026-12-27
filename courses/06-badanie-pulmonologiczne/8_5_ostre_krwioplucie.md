@@ -135,6 +135,42 @@ Na podstawie [NHS: shortness of breath](https://www.nhs.uk/symptoms/shortness-of
 
 Model zawiera 12 rekordów: dziewięć z datą dokumentu, osiem z rodzajem dokumentu, siedem z obydwoma polami. Udział z oboma polami wynosi 7/12 ≈ 58,3%; z co najmniej jednym 9+8−7 = 10/12 ≈ 83,3%. Dwa rekordy nie mają żadnego z tych pól. Nie jest to wskaźnik bezpieczeństwa klinicznego. W dokumentacji nie wolno zamieniać braku pola na brak objawu. Uczestnik oddaje trzy konkretne korekty fikcyjnego zapisu, obliczenia oraz wskazanie odpowiedniego priorytetu. Zachowane ćwiczenie H5P uzupełnia warsztat, ale nie kwalifikuje do rzeczywistych świadczeń.
 
+## 13. Pracownia G — informacje potrzebne do wezwania pomocy
+
+[Pacjent.gov.pl: Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy) [9] opisuje sposób przekazywania podstawowych informacji dyspozytorowi, w tym miejsca zdarzenia, rodzaju problemu, stanu osoby oraz danych potrzebnych do kontaktu. Przy rzeczywistym zagrożeniu zdrowia lub życia związanym z nasilonym krwawieniem, trudnością oddychania lub innymi niepokojącymi objawami nie należy czekać na ukończenie wywiadu, wykonanie badania lub odczyt dokumentacji. W Polsce właściwe numery alarmowe to 112/999; należy postępować zgodnie z instrukcjami dyspozytora. Ćwiczenie odbywa się bez połączenia z numerem alarmowym, bez odtwarzania krwawienia lub duszności. Nie przypisujemy sobie funkcji dyspozytora ani nie rozstrzygamy, jaka pomoc ma zostać zadysponowana.
+
+### 13.1. Krótki komunikat, który nie ukrywa niewiadomej
+
+W modelowym opisie osoba zgłosiła świeżą krew podczas kaszlu i aktualne trudności z oddychaniem. Świadek nie umie ustalić źródła ani objętości. Jak przedstawić to rzetelnie? Wskaż bieżący problem i stan, nie zasłaniaj go hipotezą dotyczącą pochodzenia krwi. W fikcyjnym formularzu pozostaw nieznany czas początku lub ilość jako niewiadome. Nie wpisuj nazwy choroby, która nie została potwierdzona. Nie dodawaj własnych wskazań terapeutycznych. Zapis dotyczący tego, co dyspozytor mógłby zapytać, nie jest dowodem, że rzeczywiście odebrano połączenie. Nie wykorzystujemy danych kontaktowych uczestników ani adresów ich domów.
+
+Modelowe zdanie: „Osoba zgłosiła krew podczas kaszlu i narastającą trudność oddychania; źródła krwi ani ilości nie ustalono”. Zdanie uzupełniamy informacjami potrzebnymi właściwym służbom, a w rzeczywistym zdarzeniu odpowiadamy na pytania dyspozytora. Nie obliczamy prawdopodobieństwa konkretnej przyczyny. Nie jest wymagane zakończenie zbierania danych przed wezwaniem pomocy.
+
+| Karta | Modelowy problem | Kierunek informacji |
+|---|---|---|
+| OK13 | Świadek opisuje krew, lecz nie zna jej źródła. | Zgłosić obserwację i niewiadomą, nie nadawać rozpoznania. |
+| OK14 | W modelu wcześniejsza trudność oddychania była mniejsza niż aktualna. | Zgłosić zmianę i bieżący stan, nie powoływać się jedynie na wcześniejszy opis. |
+| OK15 | Organizator chce najpierw ukończyć formularz. | W sytuacji faktycznego zagrożenia natychmiastowa pomoc, bez zwłoki. |
+
+## 14. Pracownia H — właściwe potwierdzenie komunikatu
+
+[AHRQ TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) [10] opisuje sprawdzenie zrozumienia informacji przez odbiorcę, z możliwością jej sprostowania. W pracowni używamy wyłącznie fikcyjnych danych i komunikatów organizacyjnych. Nie wykonujemy medycznych czynności ratunkowych ani nie prowadzimy rzeczywistej rozmowy z dyspozytorem. Przy realnym alarmie procedury ratunkowe i instrukcje dyspozytora mają pierwszeństwo, nie zastępujemy ich formularzem z kursu.
+
+| Karta | Modelowy problem | Właściwe rozróżnienie |
+|---|---|---|
+| OK16 | W zapisie odbiorca powtórzył nieaktualną informację zamiast nowej zmiany. | Skorygować i potwierdzić zakres aktualnego komunikatu. |
+| OK17 | Potwierdzono zrozumienie, lecz nie potwierdzono dalszej interwencji. | Nie utożsamiać odbioru z wykonaniem działania. |
+| OK18 | Prywatny opis stanu umieszczono w ogólnej grupie informacyjnej. | Ograniczyć przekaz do właściwych osób i potrzeb pomocy. |
+
+### 14.1. Karta końcowa do recenzji
+
+W syntetycznym rejestrze 12 komunikatów dziewięć ma potwierdzenie odbioru, a pięć z tych dziewięciu zawiera również sprawdzenie zgodności treści. 9/12 = 75%, 5/12 ≈ 41,7% i 5/9 ≈ 55,6%. To wskaźniki wyłącznie jakości dokumentacji. Nie mierzą szybkości reakcji służb ani bezpieczeństwa klinicznego. Uczestnik wskazuje różnicę między tymi mianownikami i proponuje sposobność poprawy fikcyjnego komunikatu, bez wyprowadzania wniosków o sprawności zespołu.
+
+Arkusz zaliczenia obejmuje pięć elementów: odróżnienie zgłoszonych objawów od rozpoznania, oznaczenie niewiadomych, rozpoznanie zasady pierwszeństwa pomocy, poprawne przekazanie niezbędnych informacji i odróżnienie potwierdzenia od działania. Odpowiedź ocenia się na podstawie treści fikcyjnej karty, nie zdolności uczestnika do prowadzenia ratownictwa. Dopuszczalna jest praca pisemna bez symulowania rozmowy alarmowej. Zachowany animowany H5P służy powtórzeniu czterech pól opisu. Materiał nie nadaje uprawnień klinicznych i nadal wymaga recenzji.
+
+### 14.2. Rozróżnienie źródła i lokalnej ścieżki pomocy
+
+Uczestnik porównuje polski materiał NFZ [9] z anglojęzycznym materiałem NHS [5]. Oba dotyczą potrzeby właściwej pomocy, ale opisy organizacji służb nie są wymienne. W polskim opracowaniu należy podać polskie numery alarmowe i nie przenosić brytyjskiego numeru konsultacyjnego. Jeżeli w fikcyjnym skrypcie zacytowano inną ścieżkę, skoryguj język i oznacz pochodzenie informacji. Nie kopiujemy telefonów ani procedur do dokumentacji innej jurysdykcji bez sprawdzenia. W razie nagłego zagrożenia nie odracza się pomocy w celu przetłumaczenia źródła. Ocena dotyczy wierności informacjom i rozpoznania właściwego kontekstu, bez rzeczywistych połączeń i bez podejmowania decyzji klinicznych.
+
 ## Bibliografia
 
 1. Expert Panel on Thoracic Imaging. ACR Appropriateness Criteria Hemoptysis. J Am Coll Radiol. 2020;17(5S):S148–S159. https://pubmed.ncbi.nlm.nih.gov/32370959/
@@ -147,5 +183,8 @@ Model zawiera 12 rekordów: dziewięć z datą dokumentu, osiem z rodzajem dokum
 
 7. American College of Radiology. [ACR Appropriateness Criteria: Hemoptysis](https://acsearch.acr.org/docs/69449/Narrative), EN, odczyt 27.12.2026.
 8. NHS. [Shortness of breath](https://www.nhs.uk/symptoms/shortness-of-breath/), EN, odczyt 27.12.2026.
+
+9. Pacjent.gov.pl. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), PL.
+10. AHRQ. [TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN. Źródła [5,6,9,10] odczytano 27.12.2026.
 
 **Bramka jakości:** wymagana niezależna recenzja pulmonologa i instruktora ratownictwa, weryfikacja diagramu w docelowym środowisku oraz próbny import do Moodle. Nie przeprowadzono ćwiczeń na rzeczywistych pacjentach.
