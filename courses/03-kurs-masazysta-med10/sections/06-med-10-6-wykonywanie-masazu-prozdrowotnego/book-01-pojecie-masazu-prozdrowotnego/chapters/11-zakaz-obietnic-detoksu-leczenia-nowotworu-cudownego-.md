@@ -137,6 +137,37 @@ W czterech rubrykach tylko jedna zawiera wartość, czyli 1/4 = 25%. Nie oznacza
 
 Student przygotowuje neutralną notatkę o dostępnym wyniku, brakujących informacjach i tym, jakiej oceny źródło nie umożliwia. Dodatkowo wskazuje jeden problem, który można wyjaśnić przez odczyt protokołu, i jeden, którego samo uzupełnienie protokołu nie rozstrzygnie. Nie wydaje decyzji dotyczącej zdrowia, nie opracowuje faktycznej oferty i nie przedstawia hipotetycznych liczb jako dowodów. Zachowany H5P służy powtórzeniu mapy kontroli twierdzeń.
 
+## 14. Pracownia J — przedział ufności i granice wniosku
+
+[Cochrane Handbook, rozdział 15](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15) [11] zaleca interpretowanie wartości oszacowania razem z jego niepewnością, zamiast sprowadzania wyniku do etykiety statystycznej istotności. [Rozdział 14](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14) [12] uwzględnia nieprecyzyjność jako jeden z obszarów oceny pewności dowodów. W fikcyjnym modelu podane przedziały nie pochodzą z rzeczywistych badań. Nie stanowią podstawy do oceny masażu, obietnic zdrowotnych lub jakiegokolwiek leczenia.
+
+### 14.1. Stacja interpretacji trzech syntetycznych wyników
+
+Wyobraź sobie trzy statystyczne zestawienia różnicy średnich w umownym zadaniu papierowym. Dodatnia różnica oznacza większy wynik liczbowy X w grupie A niż B; nie ustalono, czy większy wynik jest korzystny. Na potrzeby ćwiczenia odczytujemy granice już podanych przedziałów, nie obliczamy ich z danych pacjentów.
+
+| Model | Oszacowanie różnicy X | Umowny 95% PU | Szerokość PU |
+|---|---:|---|---:|
+| A | 2 | −4 do 8 | 12 |
+| B | 2 | 1 do 3 | 2 |
+| C | 0 | −1 do 1 | 2 |
+
+Oba modele A i B mają to samo oszacowanie, ale inny zakres niepewności. A obejmuje wartości dodatnie, ujemne i zero; nie daje podstawy do twierdzenia, że różnica na pewno istnieje albo że na pewno jej nie ma. W B przedział nie zawiera zera, jednak nie znamy znaczenia miernika X, jakości projektu ani istotnej praktycznie wielkości różnicy. C jest skupiony wokół zera, ale aby mówić o braku ważnej różnicy, należałoby określić granicę znaczenia i ocenić wiarygodność dowodów. Nie zamieniaj 95% przedziału w prawdopodobieństwo skuteczności usługi u konkretnej osoby.
+
+### 14.2. Stacja redakcji odpowiedzialnego komunikatu
+
+Zespół przygotowuje neutralny opis trzech wykresów. Zapisuje nazwę miary, jej jednostkę, zakres przedziału i to, czego nie ustalono. Nie wybiera wyłącznie modelu B jako dowodu działania dowolnej usługi zdrowotnej. Porównać można wyłącznie fikcyjne szacunki dla tego samego wyniku, a nie symulowane dane z opisami prawdziwych chorób.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| DB25 | Dwa równe oszacowania nazwano równie pewnymi. | Uwzględnić różną szerokość przedziałów. |
+| DB26 | Przedział A zawiera zero, zatem zadeklarowano dowiedziony brak efektu. | Rozpoznać niepewność, nie wyciągać kategorycznego wniosku. |
+| DB27 | Przedział B nie obejmuje zera, więc obiecano efekt każdej osobie. | Rozdzielić oszacowanie grupowe i wynik indywidualny. |
+| DB28 | Wynik liczbowy nazwano korzyścią zdrowotną bez definicji. | Nie utożsamiać większej wartości X z korzyścią. |
+| DB29 | Wąski przedział uznano za dowód braku innych błędów. | Oddzielić precyzję od jakości projektu i raportowania. |
+| DB30 | Model statystyczny wykorzystano w komunikacie o leczeniu nowotworu. | Wycofać twierdzenie i oznaczyć fikcyjny charakter danych. |
+
+Sprawdź szerokość każdego przedziału, odróżnij znaczenie praktyczne od statystycznej niepewności oraz zapisz jedno ograniczenie wynikające z brakujących danych. Ocena ucznia dotyczy metodologii i odpowiedzialnej komunikacji, nie skuteczności świadczenia. Istniejący H5P pozostaje powtórzeniem kroków kontroli twierdzeń.
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
@@ -153,6 +184,9 @@ Student przygotowuje neutralną notatkę o dostępnym wyniku, brakujących infor
 9. Cochrane. [Handbook: Assessing risk of bias in a randomized trial](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08), rozdz. 8, EN.
 10. Cochrane. [Handbook: Assessing risk of bias due to missing evidence in a meta-analysis](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13), rozdz. 13, EN.
 
-Dostęp 27.12.2026. Odsyłacze bez reprodukcji, ćwiczenia i grafika autorskie. Stan: materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i test Moodle otwarte.
+11. Cochrane. [Handbook: Interpreting results and drawing conclusions](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15), EN.
+12. Cochrane. [Handbook: Completing Summary of findings tables and grading the certainty of the evidence](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14), EN.
+
+Dostęp 27.12.2026. Odsyłacze bez reprodukcji, ćwiczenia i grafika autorskie. Stan: minimalny cel objętości osiągnięty; niezależna recenzja i test Moodle otwarte.
 
 <!-- subch-v2 -->
