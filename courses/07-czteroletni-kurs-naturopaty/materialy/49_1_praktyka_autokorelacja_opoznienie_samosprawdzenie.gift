@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_49_01_FORM_AUTOKORELACJA_01::Co oznacza autokorelacja przy k jeden {
+=Związek kolejnych wartości tej samej zmiennej#Porównujemy wartości przesunięte o krok.
+~Średnią wszystkich kart#Średnia to odrębna miara.
+~Liczbę nazw kategorii#Nie chodzi o bogactwo klas.
+}
+
+::NAT4_49_01_FORM_AUTOKORELACJA_02::Pary dla k dwa w ośmiu kolejnych pozycjach zaczynają się od {
+=1 i 3#Różnica indeksów wynosi dwa.
+~1 i 2#To opóźnienie jeden.
+~8 i 1#Nie zawijamy okna.
+}
+
+::NAT4_49_01_FORM_AUTOKORELACJA_03::Jaki mianownik przy ośmiu zrównoważonych znakach plus lub minus jeden {
+=8#Suma kwadratów całej serii wynosi osiem.
+~7#To liczba par k jeden.
+~6#To liczba par k dwa.
+}
+
+::NAT4_49_01_FORM_AUTOKORELACJA_04::Dwa identyczne rozkłady mogą mieć różną autokorelację {
+=Tak, zależnie od kolejności#Kolejność jest odrębną informacją.
+~Nie zawsze mają identyczną#Rozkład nie zachowuje sąsiedztw.
+~Tylko gdy N jest różne#N może być identyczne.
+}
+
+::NAT4_49_01_FORM_AUTOKORELACJA_05::P N P N P N P N. Jakie r jeden {
+=Minus siedem ósmych#Każda para k jeden jest przeciwna.
+~Plus siedem ósmych#Znaki są przeciwne.
+~Zero#Suma nie wynosi zero.
+}
+
+::NAT4_49_01_FORM_AUTOKORELACJA_06::Ta sama naprzemienna seria. Jakie r dwa {
+=Sześć ósmych#Każda para k dwa jest zgodna.
+~Minus sześć ósmych#To nie podobny znak do k jeden.
+~Zero#Iloczyny są dodatnie.
+}
+
+::NAT4_49_01_FORM_AUTOKORELACJA_07::r dwa równe zero dowodzi {
+=Równoważenia iloczynów w danym oknie#To opis konkretnego opóźnienia.
+~Niezależności procesu#Nie wynika niezależność.
+~Braku autokorelacji wszystkich opóźnień#Inne opóźnienia mogą się różnić.
+}
+
+::NAT4_49_01_FORM_AUTOKORELACJA_08::Pominięto t3. Jaka odległość dzieli t2 i t4 {
+=Dwa kroki#Indeksy nie zmieniają się.
+~Jeden krok#Nie usuwamy miejsca na osi.
+~Zero kroków#Pozycje są różne.
+}
+
+::NAT4_49_01_FORM_AUTOKORELACJA_09::Brak t3 w serii bez ustalonego zrównoważenia {
+=Nie pozwala obliczyć pełnej średniej#Wartość jest nieznana.
+~Dowodzi N na t3#Nie ma reguły wymuszającej N.
+~Dowodzi P na t3#Nie ma reguły wymuszającej P.
+}
+
+::NAT4_49_01_FORM_AUTOKORELACJA_10::Krótsze okno może dać inną wartość r bez zmiany znanych kart {
+=Tak#Zakres par i mianownik mogą być inne.
+~Nie#Okno wpływa na rachunek.
+~Tylko przy błędzie zapisu#Nie musi być błędu.
+}
+
+::NAT4_49_01_FORM_AUTOKORELACJA_11::Identyczne krótkie sekwencje dowodzą identycznego mechanizmu {
+=Nie#Rozmaite mechanizmy mogą dać ten sam zapis.
+~Tak zawsze#Brakuje informacji o powstaniu.
+~Tak przy r dwa ujemnym#Znak współczynnika tego nie ustala.
+}
+
+::NAT4_49_01_FORM_AUTOKORELACJA_12::Czy r pozwala bezbłędnie ustalić dziewiątą kartę {
+=Nie#Opis dotyczy istniejącego okna.
+~Tak, gdy r jest dodatnie#Nie znamy dalszej reguły.
+~Tak, gdy r jest ujemne#Ujemna wartość też nie gwarantuje wyniku.
+}
