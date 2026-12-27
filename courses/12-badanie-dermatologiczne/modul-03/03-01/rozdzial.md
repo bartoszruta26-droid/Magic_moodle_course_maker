@@ -29,6 +29,10 @@ W specjalistycznej ocenie zmiany skórnej obraz wykonany w określonym czasie mo
 
 Nawrót oznacza ponowne wystąpienie zjawiska po okresie ustąpienia. W praktycznym wywiadzie warto odróżnić pełne ustąpienie od okresowego osłabienia objawów. Okresy bez objawów według relacji nie są tym samym co udokumentowane ustąpienie wykwitu. Zapis przebiegu powinien obejmować częstotliwość, przybliżone czasy ich trwania oraz niepewność. Nie wyprowadzamy przyczynowości ze współwystępowania zdarzeń.
 
+### 3.1.3.1. Czas pojedynczego wykwitu a czas całego przebiegu
+
+[Międzynarodowe wytyczne dotyczące pokrzywki z 2026 r.][5] rozróżniają czas trwania pojedynczego bąbla od okresu występowania bąbli, obrzęku naczynioruchowego lub obu tych zjawisk. Typowy bąbel jest przemijający; nie oznacza to, że kolejne wykwity nie mogą występować przez dłuższy okres. Dokument klasyfikuje pokrzywkę jako ostrą przy przebiegu do sześciu tygodni włącznie i przewlekłą przy przebiegu przekraczającym sześć tygodni. To rozróżnienie dotyczy rozpoznanej choroby, nie każdego epizodu wykwitów skóry. Nie należy rozpoznawać pokrzywki wyłącznie na podstawie długości historii, a odmienne właściwości obrzęku naczynioruchowego wymagają osobnego opisu. W ćwiczeniu nie wykonuje się ekspozycji ani prób prowokacyjnych, nie ocenia się rzeczywistych zdjęć i nie dobiera leczenia. W nagłym rzeczywistym zagrożeniu oddychania należy niezwłocznie wezwać właściwą pomoc alarmową.
+
 ```mermaid
 flowchart LR
  A[Pierwsza obserwacja] --> B[Opis kolejnych zmian]
@@ -49,6 +53,9 @@ Alternatywa tekstowa: pierwsza obserwacja, kolejne zmiany, okres poprawy lub ust
 3. NICE. Melanoma: assessment and management. NG14, recommendation 1.3.3. [EN][3].
 4. DermNet. Digital cameras in dermatology. [EN][4].
 
+5. [The International Guideline for the Definition, Classification, Diagnosis and Management of Urticaria][5], Allergy, 2026, EN; odsyłacz do aktualizacji wytycznych z 2022 r.
+
+[5]: https://doi.org/10.1111/all.70210
 [3]: https://www.nice.org.uk/guidance/ng14/chapter/Recommendations
 [4]: https://dermnetnz.org/topics/digital-cameras
 [1]: https://dermnetnz.org/cme/teledermatology-skin-cancer/skin-lesion-history

@@ -50,3 +50,22 @@ Prowadzący przekazuje dwie kartki przedstawiające umowne kształty X. Pierwsza
 ## Stacja F. Rachunek kompletności
 
 W 16 modelowych kartach 12 zawiera datę obserwacji, 10 oznaczenie lokalizacji, 8 oba pola. Oba: 50%, co najmniej jedno: 12 + 10 − 8 = 14/16 (87,5%), dwa nie mają żadnego. Jest to audyt kart, nie pomiar progresji choroby. Po dwa punkty za CH7–12, cztery za poprawny rachunek i ograniczenie. H5P pozostaje powiązany z wcześniejszymi kartami, a nowe stacje stanowią rozszerzenie tekstowe.
+
+## Stacja G. Dwie osie czasu dla różnych pytań
+
+Na pierwszej kartce widnieje zapis o dostrzeżeniu umownego wykwitu X o 10:00 i jego ustąpieniu według relacji o 15:00. Na kolejnych kartkach opisano inne wykwity, występujące w różnych dniach. Nie wolno utożsamiać pięciu godzin od pierwszej obserwacji do zgłaszanego ustąpienia z czasem istnienia wszystkich zmian. Również odległość pomiędzy datami pierwszego i ostatniego epizodu nie dowodzi ciągłości dolegliwości przez cały okres. Zespół rozdziela czas konkretnej obserwacji od przedziału całej historii, uwzględniając nośnik i źródło. Nie zakłada rozpoznania z modelowego czasu.
+
+## Stacja H. Sześć kart decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| CH13 | Kilka krótkich epizodów opisano jako jeden nieustępujący wykwit. | Rozdziel poszczególne obserwacje i ogólny przedział. |
+| CH14 | W karcie zapisano, że wykwit zniknął, lecz świąd się utrzymuje. | Zachowaj osobne informacje o wykwicie i zgłaszanym objawie. |
+| CH15 | Data pierwszej i ostatniej relacji jest znana, przerwy nie. | Nie zakładaj ciągłości ani pełnego ustąpienia między wpisami. |
+| CH16 | Progi dotyczące klasyfikacji pokrzywki przeniesiono na każdy rodzaj zmiany skórnej. | Ogranicz zakres źródła do odpowiedniej choroby. |
+| CH17 | W relacji opisano obrzęk, lecz utożsamiono go z każdym bąblem. | Zachowaj odrębny opis i nie ustalaj mechanizmu. |
+| CH18 | W modelu występują nagłe ciężkie zaburzenia oddychania. | W sytuacji faktycznej natychmiast wezwij pomoc 112/999. |
+
+## Stacja I. Zapis chronologii
+
+Uczestnik przygotowuje notatkę z przedziałami obserwacji i oznacza informacje niepotwierdzone. Wzorcowy wynik: „Zgłoszono trzy epizody w odrębnych dniach; nie znamy pełnego przebiegu pomiędzy nimi. Czas ustąpienia poszczególnych zmian nie został określony dla wszystkich”. W [wytycznej międzynarodowej z 2026 r.](https://doi.org/10.1111/all.70210) odszukaj odrębne definicje czasu wykwitu i całej historii. Po dwa punkty za każdą kartę, bez rzeczywistych badań i rozpoznań. Poprzedni H5P pozostaje powiązany z warsztatem, a tabela stanowi jego tekstowe uzupełnienie.
