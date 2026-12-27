@@ -1392,6 +1392,9 @@ Poniższe źródła dobrano z uwzględnieniem wytycznych metodologicznych, organ
 
 ---
 
+30. Collins GS i wsp. [TRIPOD+AI statement](https://www.bmj.com/content/385/bmj-2023-078378). BMJ 2024;385:e078378, EN.
+31. Moons KGM i wsp. [PROBAST+AI](https://www.bmj.com/content/388/bmj-2024-082505). BMJ 2025;388:e082505, EN. Odczyt 28.12.2026.
+
 ## 33. Materiały uzupełniające i propozycje ćwiczeń
 
 ### 33.1. Ćwiczenie – krytyczna analiza publikacji
@@ -1438,6 +1441,24 @@ Zaprojektuj analizę skuteczności w grupach wiekowych, według płci, języka, 
 Materiały demonstracyjne powinny być pozbawione danych identyfikujących pacjenta albo wykorzystywać dane syntetyczne, których ograniczenia są jawnie opisane.
 
 ---
+
+### 33.6. Pracownia niezależności danych i krytycznej oceny
+
+[TRIPOD+AI 2024][30] rozróżnia dane wykorzystywane do opracowania modelu, doboru jego ustawień i końcowej oceny. W kontekście badań modeli predykcyjnych ważne jest, aby uczestnicy nie nakładali się pomiędzy zbiorami rozwoju i oceny. W neurologii jedna osoba może mieć wiele obrazów, sesji EEG lub okien sygnału. Podział wyłącznie według pojedynczych zapisów może pozostawić zależności między zbiorami. Nie wykonujemy żadnego treningu na rzeczywistych danych medycznych. [PROBAST+AI 2025][31] odróżnia ocenę metodologicznej jakości opracowania modelu od ryzyka błędu jego oceny oraz stosowalności. TRIPOD+AI jest wytyczną raportowania, nie certyfikatem bezpieczeństwa ani narzędziem zastępującym krytyczną ocenę.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AI1 | 200 zapisów pochodzi od 20 osób. | Odróżnić jednostkę obserwacji od liczby uczestników. |
+| AI2 | Zapisy tych samych osób są w obu zbiorach. | Zidentyfikować ryzyko przecieku; nie nazywać oceny niezależną. |
+| AI3 | Zbiór końcowej oceny wykorzystano do wielokrotnego wyboru modelu. | Rozróżnić dobór i niezależną ocenę. |
+| AI4 | Wypełnienie TRIPOD+AI uznano za dowód braku ryzyka błędu. | Rozdzielić raportowanie od oceny metodologicznej. |
+| AI5 | Model oceniono w jednym ośrodku, lecz ogłoszono skuteczność w każdej populacji. | Sprawdzić zakres dowodów i stosowalność. |
+| AI6 | W scenariuszu algorytm nie zgłosił alarmu pomimo ciężkich nagłych objawów. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999, nie czekać na model. |
+
+W ćwiczeniu 30 umownych uczestników ma po pięć zapisów: 150 zapisów, ale nadal 30 uczestników. Jeżeli 24 osoby należą do zbioru rozwoju, sześć do odrębnego zbioru oceny, a każda ma pięć zapisów, liczby zapisów wynoszą 120 i 30. Ten przykład objaśnia jednostkę podziału, nie przesądza adekwatnej wielkości prób ani skuteczności. Po dwa punkty za kartę, cztery za obliczenia oraz ograniczenie. [H5P: cztery pola krytycznej oceny modelu AI](h5p/12_08_cztery_pola_oceny_modelu_ai.h5p) — cztery hotspoty, cztery obrazy etapów, autorski GIF 3,2 s bez pętli i trzy pytania z objaśnieniami. Alternatywa: tabela. Test Moodle i przegląd kliniczny otwarte.
+
+[30]: https://www.bmj.com/content/385/bmj-2023-078378
+[31]: https://www.bmj.com/content/388/bmj-2024-082505
 
 ## 34. Uwagi końcowe dla prowadzącego zajęcia
 

@@ -1459,3 +1459,5 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Wszelkie procedury inwazyjne, interpretacja badań specjalistycznych i decyzje terapeutyczne wymagają odpowiednich kwalifikacji oraz odniesienia do aktualnych wytycznych.
 
 - [5.1 — H5P: cztery pola opisu rozkładu czucia](h5p/05_01_cztery_pola_rozkladu_czucia.h5p) — ćwiczenie dokumentacyjne, pakiet do pilotażu.
+
+- [12.8 — H5P: cztery pola krytycznej oceny modelu AI](h5p/12_08_cztery_pola_oceny_modelu_ai.h5p) — ćwiczenie syntetyczne, do pilotażu.
