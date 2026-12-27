@@ -911,6 +911,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 ## Moduł 12. Wpływ technologii na diagnostykę neurologiczną
 
 ### 12.1. Neuroobrazowanie
+- [Warsztat dokumentacji bezpieczeństwa MR i H5P](12_1_neuroobrazowanie.md#31-warsztat-pochodzenie-informacji-o-bezpieczeństwie-mr) — 6 kart, 2 stacje; do recenzji.
 - Tomografia komputerowa
 - Rezonans magnetyczny
 - Angio-TK i angio-MR

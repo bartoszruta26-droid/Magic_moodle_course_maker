@@ -1202,3 +1202,20 @@ Rzetelne neuroobrazowanie służy pacjentowi wtedy, gdy jest wykonane we właśc
 - [ESUR – bezpieczeństwo środków kontrastowych](https://www.esur.org/esur-guidelines-2025/).
 
 **Uwaga redakcyjna:** wytyczne AHA/ASA, ACR, ESUR, NICE i FDA mają różny zakres prawny i geograficzny. Dokumenty amerykańskie i brytyjskie nie są polskim prawem. Należy stosować aktualne polskie przepisy, lokalne procedury, charakterystykę konkretnego produktu i decyzje osób uprawnionych. Materiał ma charakter edukacyjny i nie zastępuje konsultacji radiologicznej ani decyzji zespołu leczącego.
+
+## 31. Warsztat: pochodzenie informacji o bezpieczeństwie MR
+
+Ćwiczenie wyłącznie na kartach z abstrakcyjnymi nazwami wyrobów; bez wchodzenia do pracowni MR, wykonywania badań, sprawdzania przedmiotów magnesem, programowania urządzeń lub ustalania ustawień skanera. [FDA – Information for Professionals](https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/information-professionals) rozróżnia statusy bezpieczeństwa i warunkowości. Brak wiadomości o statusie nie jest potwierdzeniem bezpieczeństwa. Oznaczenie MR Conditional dotyczy określonych warunków i właściwie zidentyfikowanego wyrobu. Właściwy zespół odpowiada za ocenę, również w sytuacji pilnej. [FDA – What Patients Should Know](https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/what-patients-should-know-having-mri-exam) podkreśla znaczenie zgłoszenia urządzeń oraz dokumentu identyfikacyjnego.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| A | Dwa wyroby ujęte w relacji, dokumentacja tylko jednego | Oznaczyć brak danych drugiego, nie potwierdzać możliwości badania. |
+| B | Wcześniejszy MR przebiegł bez odnotowanego problemu | Nie traktować tego jako współczesnej kwalifikacji. |
+| C | Dokument ma model X, opis dotyczy modelu Y | Nie przenosić statusu bez jednoznacznego ustalenia. |
+| D | Zapis MR Conditional bez właściwych warunków | Nie uznawać za MR Safe; przekazać do oceny zespołu. |
+| E | W karcie nie ma informacji o wersji dokumentu | Zaznaczyć brak i potrzebę weryfikacji. |
+| F | Model zawiera pilne pytanie kliniczne oraz nierozstrzygnięte bezpieczeństwo MR | Pilnie przekazać do uprawnionego zespołu, nie pomijać kontroli ani samodzielnie wybierać alternatyw. |
+
+**Stacja 1:** dla A–C uzupełnij źródło, identyfikator i status każdego opisanego wyrobu. **Stacja 2:** dla D–F zapisz niespełnione pola i adresata pytania, bez podawania parametrów. Przy pilnym zagrożeniu właściwa pomoc nie czeka na ukończenie ćwiczenia. 
+
+[H5P — model, źródło, warunki, pilność](h5p/12_01_model_zrodlo_warunki_pilnosc.h5p): cztery hotspoty, porównanie obrazów, autorski GIF oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela i opis stacji. Źródła FDA, EN, sprawdzone 27.12.2026; bez kopiowania dokumentów i oznakowań producentów. Recenzja radiologiczna i testy Moodle otwarte.
