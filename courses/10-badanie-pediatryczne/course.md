@@ -10,7 +10,7 @@
    - 1.2.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 1.2.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.2.3. Przypadek kliniczny, dokumentacja i samoocena
-1.3. Podział na okresy rozwojowe
+1.3. [Podział na okresy rozwojowe](1_3_podzial_na_okresy_rozwojowe.md) – opracowanie praktyczne, [H5P](h5p/01_03_wiek_zrodlo_potrzeba_granica.h5p), do recenzji
    - 1.3.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 1.3.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.3.3. Przypadek kliniczny, dokumentacja i samoocena
