@@ -16,6 +16,143 @@ W rozdziale XVIII, §2 [2], przeciwstawienie wiary i rozumu ma określony, roboc
 
 Locke rozważa też różnicę między objawieniem bezpośrednim, przypisywanym doświadczeniu jednostki, i przekazem otrzymanym od innych osób (IV, XVIII, §§3–5). W przypadku przekazu czytelnik spotyka się ze słowami, pamięcią i świadectwem. Nawet jeśli uznaje określoną możliwość objawienia, nie jest to równoznaczne z rozstrzygnięciem, czy dany komunikat jest autentyczny, czy zrozumiano go prawidłowo oraz czy jego zakres rozciąga się na aktualną sprawę. To ostatnie pytanie jest szczególnie ważne, ponieważ prawdziwość ogólnej zasady nie wystarcza do ustalenia każdego konkretnego zastosowania.
 
+### 1.1. 📚 Pracownia szczegółowa — nazwa nowej treści, opis relacji i granica przekazu
+
+**Cel:** po tej części potrafisz odróżnić przypisanie nazwy pewnej treści, przekazanie zdania o jej relacjach z innymi treściami, złożenie opisu z już znanych elementów i twierdzenie o bezpośrednim poznaniu samej treści. Umiesz wyjaśnić, dlaczego te cztery rzeczy nie są w każdej filozofii utożsamiane. Potrafisz odtworzyć ograniczony argument Locke'a i podać kontrprzykład dla zbyt szerokiej interpretacji. Praca ma charakter historyczno-filozoficzny; nie wymaga przyjęcia określonej teorii poznania, przekonania religijnego ani relacjonowania własnych doświadczeń duchowych lub innych osobistych przeżyć.
+
+#### 1.1.1. Lektura źródłowa
+
+W księdze II, rozdziałach I–II *An Essay Concerning Human Understanding* Locke przedstawia doświadczenie, w tym doznania i refleksję, jako podstawę pozyskania idei. Odróżnia idee proste od idei złożonych. W jego systemie umysł nie wytwarza dowolnie nowych treści prostych, natomiast może porównywać i łączyć treści, które już uzyskał. W księdze IV, rozdziale XVIII, §3, powraca do tego zagadnienia w kontekście wiary i rozumu. Rozważa problem przekazywania innym ludziom sprawozdania o treści, której sami dotąd nie znali. Jego argument opiera się na wcześniejszym ujęciu funkcji słów: znak językowy może przywołać ideę już dostępną, ale zdaniem Locke'a nie dostarcza przez samo użycie nowej idei prostej. 
+
+Źródło główne: [English Philosophical Texts Online, wydanie z oryginalną pisownią, księga IV, rozdział XVIII](https://englishphilosophy.org/locke/ehu/4/18?version=original), §§3–4. Porównaj także [historyczne wydanie tekstu w Project Gutenberg, tom II, księgi III i IV](https://www.gutenberg.org/cache/epub/10616/pg10616-images.html). Nie cytujemy w tym miejscu chronionego nowoczesnego polskiego przekładu.
+
+W §3 Locke przedstawia hipotetyczny przykład istot dysponujących inną od ludzkiej zdolnością zmysłową. Nie jest to opis potwierdzonego zjawiska ani twierdzenie astronomiczne. Ma zobrazować wniosek o granicy językowego przekazu: ktoś może uzyskać treść, której inni nie znają, a samo sprawozdanie nie będzie według autora wystarczające, by tę nową treść prostą w nich wywołać. Można natomiast przekazać informację, że podmiotowi przypisano określony rodzaj doświadczenia. Można też opisać relacje do wcześniej znanych treści. To nie jest zupełnie ta sama czynność, co przekazanie samej nowej idei.
+
+Warto zauważyć dalszy krok, który pojawia się w §4. Locke nie twierdzi, że przekaz słowny jest bezużyteczny dla poznania. Rozważa możliwość uzyskiwania za jego pośrednictwem informacji o treści sądu, który może także podlegać rozumowaniu. Przywołuje przykład twierdzenia geometrycznego, którego dowód można poznać inną drogą niż przyjęcie relacji o jego ujawnieniu. Nie należy zamieniać tego argumentu w jedną, nieograniczoną tezę o niemożności komunikacji. Jest on częścią określonej teorii idei, języka oraz różnych dróg dochodzenia do uznania zdania.
+
+Stąd wynikają dwa istotne rozróżnienia. Po pierwsze, jakaś nazwa może być znana odbiorcy jako znak, choć nie ma on jeszcze dostępu do tego, co autor nazwy określa jako nową treść prostą. Po drugie, odbiorca może zrozumieć informację o relacji między dwiema treściami, pod warunkiem że rozumie znaki i opis relacji; rozumienie tej informacji trzeba odróżnić od bezpośredniego poznania każdej opisanej rzeczy. Nie każdy opis relacyjny jest rozstrzygający: informacja „E różni się od A” może pozostawiać więcej niż jednego kandydata, nawet jeśli znamy A i samą relację różnicy.
+
+**Granice rekonstrukcji filozoficznej.** Nie rozstrzygamy tutaj, czy każda idea na pewno powstaje w sposób postulowany przez Locke'a ani czy wszystkie odmiany wiedzy możliwej do przekazania dają się sprowadzić do jego schematu. Inne stanowiska filozoficzne mogą inaczej rozumieć treść pojęcia, rolę wnioskowania oraz naturę doświadczenia. Szczególnej ostrożności wymaga wniosek o tym, czego ktoś inny doświadcza: nie należy traktować jego odmiennej wypowiedzi czy sposobu posługiwania się znakiem jako dowodu braku określonej zdolności, przeżycia lub rozumienia. Nasze przykłady to wyłącznie jawne karty modelowe, nie badanie ludzi.
+
+**Rozróżnienie względem nauczania katolickiego.** Katechizm Kościoła Katolickiego, §§153–159, ujmuje wiarę jako dar i autentycznie ludzki akt; wskazuje prawdomówność objawiającego Boga jako podstawę wiary oraz dążenie do głębszego zrozumienia. W §§51–53 przedstawia objawienie jako Bożą inicjatywę i zwraca uwagę na powiązanie czynów i słów w jego przekazie. Nie wynika z tego przyjęcie całej epistemologii Locke'a jako doktryny katolickiej. Porównując te teksty, należy zapisać osobno znaczenie historycznej teorii idei, oficjalne ujęcie wiary i objawienia oraz autorskie ćwiczenie o granicach opisu. Analogia do katalogu nie przedstawia objawienia, nie jest dowodem za lub przeciw niemu i nie daje podstaw do orzekania o wierze osoby. Uczestnik może analizować argument filozoficzny niezależnie od swojego światopoglądu.
+
+#### 1.1.2. Autorski model archiwum czterech warstw
+
+Załóżmy istnienie wyłącznie na papierze fikcyjnego archiwum czterech symbolicznych treści A, B, C, D. Żaden symbol nie nazywa rzeczywistych doznań. Przyjmujemy, że istnieją umowne karty pierwszego rodzaju, które są bezpośrednio przypisane treści, oraz karty drugiego rodzaju, które zawierają tylko opisy i relacje. Nie próbujemy pokazać rzeczywistej treści A–D na grafice. Celowo pozostawiamy literę jako umowne oznaczenie, żeby nie pomylić symbolu z przypisywanym mu znaczeniem.
+
+| Warstwa | Co zapisuje | Co z zapisu nie wynika samo przez się |
+|---|---|---|
+| N — nazwa | etykieta lub identyfikator treści | znajomość treści, do której się odnosi |
+| R — relacja | zdanie o stosunku jednej treści do drugiej | poznanie wszystkich własności obu treści |
+| Z — złożenie | jawny opis połączenia znanych elementów | że powstała nowa treść prosta w sensie Locke'a |
+| B — bezpośrednia karta | umownie przyznany w grze dostęp do oznaczonej treści | psychologiczna pewność lub znajomość doświadczenia rzeczywistej osoby |
+
+Karta B jest fikcyjną deklaracją stanu wiedzy w zadaniu. Nie odtwarza żadnego przeżycia, nie jest bodźcem ani testem. W każdym ćwiczeniu podamy, które takie karty znajdują się w katalogu. Znak U będzie oznaczał, że o tej sprawie nie ma odpowiedniego zapisu, natomiast znak T – że dana informacja została dosłownie zapisana w katalogu. Te znaki nie oznaczają ustalenia prawdziwości twierdzenia poza fikcyjnym światem.
+
+![Autorska infografika: nazwa N, relacja R, złożenie Z oraz bezpośrednia karta B są odrębnymi warstwami opisu](assets/locke_nazwa_relacja_zlozenie_bezposrednia_karta.svg)
+
+```mermaid
+flowchart TD
+    N[Nazwa] --> K[Sprawdź zakres informacji]
+    R[Relacja] --> K
+    Z[Złożenie] --> K
+    B[Bezpośrednia karta umowna] --> K
+    K --> W[Wniosek ograniczony do podanego zapisu]
+```
+
+**Tekstowy odpowiednik:** rozpoznaj, czy informacja jest nazwą, opisem relacji, złożeniem elementów, czy jawną deklaracją dostępu do treści w ramach gry. Nie dopisuj ostatniego pola na podstawie samych trzech wcześniejszych. Jeśli brakuje zapisu któregoś pola, pozostaw je nieustalone.
+
+#### 1.1.3. Rozwiązany przykład — biblioteka Fala
+
+W fikcyjnym katalogu Alfa znajduje się bezpośrednia karta B dla A i B dla C. Użyto nazwy „lum” dla treści D oraz podano relację D różne od A. Nie ma karty bezpośredniej D. Dodatkowo katalog zawiera przepis opisu Z: P to uporządkowana para A,C, nie nowa treść prosta.
+
+Co można ustalić? Nazwa lum jest zapisana; także relacja różnicy jest dostępna. W ramach katalogu bezpośrednie karty A i C są podane. Uczestnik może formalnie odtworzyć P, bo zna instrukcję uporządkowanej pary i oznaczenia obu składników. Nie wynika z tego, że posiada bezpośrednią kartę D. Nie wynika również, że P jest nową ideą prostą. W tej grze P jawnie oznacza połączenie już wyodrębnionych elementów.
+
+Recenzent biblioteki twierdzi: „Skoro D jest różne od A, a C jest dostępne, D musi być C”. Z dostępnego opisu wiemy tylko, że D nie jest A. W alfabetach o większej liczbie oznaczeń nie wolno z różnicy względem jednego elementu wyprowadzać identyczności z innym. Nawet przy znajomości samych liter nie mają one zastąpić bezpośredniej karty. Recenzent może natomiast rzetelnie zapisać „znam nazwę przypisaną D i jej relację do A; nie udostępniono karty D”. Takie zdanie zachowuje wszystko, co wiemy, zamiast sprowadzać wynik do prostego „wiem” albo „nie wiem”.
+
+#### 1.1.4. ✍️ Pracownia A — dwa katalogi, kilka rodzajów dostępu (25 min)
+
+Katalogi Aster i Bursa zawierają fikcyjne zapisy. W obu nazwą dla E jest „sor”. W obu znajdują się informacje R: E różni się od A oraz E powiązano z C przez umowną relację H, której wartości nie zdefiniowano dalej. Aster posiada bezpośrednie karty A i C, Bursa posiada bezpośrednie karty A, C i E. Żaden nie ma karty B dla D. Oba posiadają instrukcję Z opisującą P jako parę A,C.
+
+Opracuj dwie tabele z pięcioma wierszami: nazwa E, relacja E do A, relacja H, bezpośrednia karta E, możliwość odtworzenia opisu P. Dla każdej pozycji wpisz to, co rzeczywiście znajduje się w katalogu, i czego zapis nie rozstrzyga. Podaj jedno zdanie, które będzie poprawne dla obu katalogów, oraz jedno, które odróżnia Aster od Bursy. Czy można twierdzić, że skoro katalogi podają identyczne nazwy i relacje, są identyczne pod względem wszystkich czterech warstw? Który z podanych faktów przeczy temu wnioskowi?
+
+Stwórz następnie hipotetyczny katalog Ceres, który ma kartę bezpośrednią E, ale brak nazwy sor i brak obu relacji. Objaśnij różnicę między brakiem określenia językowego a brakiem umownego dostępu. To nie jest opis rzeczywistego stanu umysłu; oba pola tabeli są niezależnymi danymi wejściowymi. Zapisz krótki wniosek bez twierdzenia, że jednocześnie wszystkie informacje o E są dostępne.
+
+#### 1.1.5. 🧭 Pracownia B — złożona nowość a nieznana treść prosta (25 min)
+
+Przygotowano katalog o czterech umownych składnikach A,B,C,D. Dostępne bezpośrednie karty to A, B i C; D nie została udostępniona. Wszystkie instrukcje poniżej posiadają jawny zapis Z. Parę rozumiemy jako zapis uporządkowany. W pracowni nie postuluje się żadnej reguły tworzenia nowej treści prostej z kombinacji znaków.
+
+| Pozycja | Jawna treść instrukcji |
+|---|---|
+| Z1 | para A,B |
+| Z2 | para B,A |
+| Z3 | para C,C |
+| Z4 | para A,D |
+| Z5 | symbol D |
+| Z6 | opis relacji D różne od C |
+
+Podziel pozycje na takie, których złożenie można przedstawić w całości przy dostępnych kartach składników, zapis odsyłający do niedostępnego składnika i informację relacyjną. Z5 ma nazwę pojedynczej treści bez definicji, Z6 ma postać relacji, nie instrukcji tworzenia pary. Nie należy oceniać ich tak, jak Z1–Z4. Wskaż, czy Z1 i Z2 są różnymi opisami uporządkowanymi, mimo że zawierają ten sam zestaw elementów. Porównaj Z3 z pojedynczym C: czy para C,C staje się automatycznie nową prostą treścią? Czy sam fakt, że opis pary A,D można zapisać na papierze, oznacza, że bezpośrednia karta D jest dostępna?
+
+W kolejnym fikcyjnym wydaniu udostępniono kartę D. Nie zmieniono instrukcji Z1–Z6. Podaj, które wcześniejsze braki zostały uzupełnione, a które elementy opisu pozostały takie same. Napisz dwa zdania oddzielające możliwość zapisania wyrażenia od możliwości przedstawienia jego kombinacji na podstawie dostępnych składników. Odwołaj się następnie do Locke'a, ostrożnie dodając, że gra nie jest pełnym dowodem jego teorii psychologicznej, lecz ilustracją rozróżnienia, które pojawia się w §§3–4.
+
+#### 1.1.6. 🔍 Pracownia C — wiele opisów, ta sama nazwa (25 min)
+
+W archiwum Iris znajdują się cztery fikcyjne kandydatury A,B,C,D, ale brak bezpośredniej karty E. Zgodnie z kartą pomocniczą E może odpowiadać jednej z A–D. Na potrzeby zadania są to wyłącznie umowne kategorie, nie twierdzenia o doznaniach. Trzy zapisane adnotacje dotyczą E.
+
+| Krok | Informacja | Kandydatury spełniające adnotację |
+|---|---|---|
+| 1 | E nie odpowiada A | B,C,D |
+| 2 | E ma oznaczenie relacji J | B,C |
+| 3 | E ma oznaczenie relacji K | C,D |
+
+Wyznacz zbiór kandydatur zgodnych po każdej kolejnej adnotacji. Czy po pierwszym kroku można rozstrzygnąć E? Czy trzecia adnotacja, rozpatrywana osobno, jest wystarczająca? Co daje ich połączenie? Zwróć uwagę, że jednoznaczne przyporządkowanie symbolicznego kandydata przy przyjętych założeniach jest wynikiem rozumowania w modelu. Nie zastępuje ono jeszcze deklaracji, że bezpośrednia karta E została dostarczona. Wprowadźmy nowe informacje: do kartoteki włączono bezpośrednią kartę C, ale nie utworzono oddzielnej karty E. Czy potwierdzenie dostępności C wraz z warunkowym przyporządkowaniem E do C pozwala nam formalnie wskazać kandydata? Takie wskazanie trzeba odróżnić od dokumentacyjnej informacji „otrzymano kartę E”, której nie ma.
+
+To zadanie ma przeciwdziałać uproszczeniu, że w opisie językowym nie można uzyskać żadnej nowej informacji. W grze opis relacyjny może prowadzić do jednoznacznego ustalenia, jeśli przyjęto dostatecznie bogaty zbiór przesłanek. Nie twierdzimy, że ustalenie formalne jest tożsame z doświadczeniem rozważanym przez Locke'a.
+
+#### 1.1.7. 🧠 Pracownia D — analiza twierdzenia historycznego (25 min)
+
+Masz cztery anonimowe, fikcyjne notatki redaktorskie. Nie są to cytaty Locke'a ani dokumentów kościelnych:
+
+1. „Nieznana idea prosta nie może, według Locke'a, zostać dostarczona innym wyłącznie przez użycie słowa oznaczającego ją”.
+2. „Jeżeli słowo nie dostarcza określonej idei prostej, żadna wypowiedź językowa nie może dostarczyć żadnej informacji”.
+3. „Można zrozumieć zdanie o relacji, a zarazem nie posiadać bezpośredniego zapisu przypisywanej drugiej treści”.
+4. „Taką analogię biblioteczną należy uznać za oficjalny katolicki opis objawienia i wiarę każdej osoby oceniać według niej”.
+
+Dla każdej notatki wybierz kwalifikację: ograniczona parafraza argumentu Locke'a, nieuprawnione rozszerzenie, autorski wniosek dydaktyczny, nieuprawnione utożsamienie z doktryną. Uzasadnij wybór odniesieniem do §3, §4 albo do Katechizmu, bez przytaczania długich cytatów. W notatce drugiej wskaż, w którym miejscu dokonano rozszerzenia zakresu („określona” i „żadna” nie są równoważne). W notatce czwartej wskaż dwa oddzielne problemy: zamiana analogii w nauczanie kościelne oraz próba oceny indywidualnej wiary na podstawie modelu.
+
+Przygotuj na koniec własny dwuakapitowy komentarz. W pierwszym odtwórz problem omawiany przez historycznego autora, używając warunkowych sformułowań. W drugim podaj granicę autorskiego narzędzia oraz rzecz, którą wolno rozpatrywać w samym ćwiczeniu. Nie wypowiadaj się na temat własnych doświadczeń duchowych. Celem jest zdolność rzetelnego przedstawienia odmiennych stanowisk, nie ich przymusowe przyjęcie.
+
+#### 1.1.8. ✅ Klucz i rubryka samokontroli
+
+**A.** Nazwa sor i obie zapisane relacje występują w Aster i Bursie. Oba katalogi mogą odtworzyć P z A,C. Bezpośrednia karta E występuje tylko w Bursie, więc identyczność w warstwach N/R/Z nie oznacza identyczności w B. Ceres pozwala stwierdzić dostęp do E w modelu, ale nie ma wskazanej nazwy ani relacji. To dwa logicznie rozdzielne stany. Nie należy dopisywać treści H, której nie zdefiniowano, nawet gdy istnieje jej nazwa.
+
+**B.** Z1, Z2, Z3 mogą być przedstawione jako pary z dostępnych składników. Z1 i Z2 różnią się kolejnością, Z3 nie jest jedną treścią prostą tylko dlatego, że oba składniki są C. Z4 można zapisać, ale przed uzupełnieniem D nie dysponujemy wszystkimi kartami składników. Z5 to symbol bez brakującej karty, Z6 to dostępne zdanie relacyjne. Udostępnienie D uzupełnia składnik dla Z4 oraz kartę oznaczoną przez Z5; opis Z6 był dostępny także wcześniej. Zmienił się stan kart, nie składnia zapisów. Zmiana taka nie dowodzi powstania nowej idei prostej dzięki samej nazwie.
+
+**C.** Po pierwszej adnotacji B,C,D, po drugiej B,C, po trzeciej C. Trzecia rozpatrywana osobno daje C,D. Jest więc możliwe odtworzenie kandydata wskutek złożenia informacji. Nadal brakuje zapisu dostarczenia karty E. Gdy karta C istnieje i przyjęte założenie o odpowiadaniu jest poprawne, wolno wskazać C jako kandydata E. Nie oznacza to otrzymania oddzielnej karty E; nie można też na tej podstawie wyciągać wniosków o doświadczeniu realnej osoby. To granica między wynikiem rozumowania przy założeniach i treścią dokumentu.
+
+**D.** Notatka 1 stanowi ograniczoną parafrazę, 2 nadmierne rozszerzenie (w §4 sam Locke rozważa przekaz sądów poznawalnych przez rozum), 3 autorskie rozróżnienie dydaktyczne, 4 niedopuszczalne utożsamienie analogii z doktryną i wyjście poza zakres oceny. KKK 51–53 i 153–159 dotyczą Objawienia i wiary, a nie naszej kartoteki. Nie wolno z ćwiczenia wyprowadzać orzeczeń o religijności, wierze lub zdolnościach uczestnika. 
+
+- **3 pkt:** poprawna tabela A oraz odrębne kontrprzykłady nazwy i dostępu; brak wymyślania treści H.
+- **3 pkt:** prawidłowe rozróżnienie par i dostępności składników w B, osobna interpretacja Z5 i Z6.
+- **3 pkt:** poprawny wynik C, ograniczenie do przyjętych przesłanek i brak dopisania dostarczenia karty.
+- **3 pkt:** pełna analiza czterech notatek D i komentarz odróżniający źródła, interpretację oraz analogię.
+
+Punkty są informacją do samodzielnej pracy, nie zmieniają systemu ocen kursu. Cała pracownia zajmuje około 140 minut (100 minut czterech ćwiczeń po wprowadzeniu i przykładzie).
+
+#### 1.1.9. 🎮 Interaktywna infografika
+
+[H5P — cztery warstwy nazwy i treści](h5p/locke_nazwa_relacja_zlozenie_bezposrednia_karta.h5p) zawiera cztery punkty rozwijanej infografiki, cztery fazy objaśnienia, jednokrotny autorski niemy GIF i sześć pytań z feedback. Wszystkie fazy mają odpowiednik tekstowy: N oznacza nazwę, R relację, Z złożenie, B jawną kartę bezpośrednią. Oglądanie animacji nie jest wymagane, można pominąć grafikę i wykonać pracę z tabel. Pakiet sprawdzono statycznie w strukturze kursu; nie testowano jego renderowania w Moodle.
+
+#### 1.1.10. 🌐 Dalsze materiały i źródła
+
+- Locke, *Essay*, [IV.xviii, §§3–4, English Philosophical Texts Online](https://englishphilosophy.org/locke/ehu/4/18?version=original), historyczny tekst EN; [Project Gutenberg, tom II](https://www.gutenberg.org/cache/epub/10616/pg10616-images.html), publiczne wydanie historyczne, EN.
+- Katechizm, [Objawienie, §§51–53](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_1.index.html) i [Charakterystyka wiary, §§153–159](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html), oficjalna edycja EN; [odpowiednie wydanie IT](https://www.vatican.va/archive/ccc_it/documents/2663cat017-308.PDF).
+- 📺 [Locke's simple and complex ideas](https://www.youtube.com/watch?v=QPw4ubGkTgI), scrip, 20.01.2021, metadane automatycznie tłumaczone EN, oryginalne odsyłacze IT.
+- 📺 [Guide to J. Locke's Essay Concerning Human Understanding: 2. Ideas](https://www.youtube.com/watch?v=Dm3RVoZU3aA), Philosophy and History Lectures, 19.04.2022, EN.
+- 📺 [John Locke's philosophy MADE EASY](https://www.youtube.com/watch?v=BgDTX0o5mzo), Daniel Ramírez-Matehuala, 13.07.2021, metadane tłumaczone EN; języka nagrania nie potwierdzono.
+
+Materiały sprawdzono na poziomie publicznych metadanych 27.12.2026. Nagrania są linkami uzupełniającymi, nie zastępują tekstu źródłowego; nie odtwarzano ich, nie potwierdzono licencji na reprodukcję i niczego nie kopiowano. Oryginalny diagram i niema animacja nie wykorzystują materiałów zewnętrznych.
+
 ## 2. Trzy różne znaczenia stosunku do rozumu
 
 Analiza rozdziału XVIII, w tym §§5–10, pozwala wyróżnić trzy przypadki, użyteczne w ćwiczeniu. Są to parafrazy i rekonstrukcje dydaktyczne, a nie cytaty z polskiego przekładu.
