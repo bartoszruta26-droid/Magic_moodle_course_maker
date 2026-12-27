@@ -69,3 +69,22 @@ Na pierwszej kartce widnieje zapis o dostrzeżeniu umownego wykwitu X o 10:00 i 
 ## Stacja I. Zapis chronologii
 
 Uczestnik przygotowuje notatkę z przedziałami obserwacji i oznacza informacje niepotwierdzone. Wzorcowy wynik: „Zgłoszono trzy epizody w odrębnych dniach; nie znamy pełnego przebiegu pomiędzy nimi. Czas ustąpienia poszczególnych zmian nie został określony dla wszystkich”. W [wytycznej międzynarodowej z 2026 r.](https://doi.org/10.1111/all.70210) odszukaj odrębne definicje czasu wykwitu i całej historii. Po dwa punkty za każdą kartę, bez rzeczywistych badań i rozpoznań. Poprzedni H5P pozostaje powiązany z warsztatem, a tabela stanowi jego tekstowe uzupełnienie.
+
+## Stacja J. Mapa dwóch chronologii
+
+Na fikcyjnej karcie zapisano rozpoczęcie stosowania produktu X dnia 2 maja, pojawienie się dyskomfortu według relacji 5 maja i dostrzeżenie zmiany skórnej 7 maja. Osobna karta zawiera datę sporządzenia notatki 9 maja. Uczestnik odróżnia cztery daty, nie przypisuje przyczyny ani nie utożsamia dostrzeżenia zmiany z jej początkiem. W drugiej rundzie dodaje produkt Y z nieznanym początkiem stosowania; nie zapisuje wymyślonej daty ani dowodu reakcji na określony preparat. Nie kontaktujemy się z rzeczywistymi osobami, nie wykonujemy prób prowokacyjnych.
+
+## Stacja K. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| CH19 | Zmianę zauważono po rozpoczęciu produktu, ale jej początek nieznany. | Zachować chronologię bez potwierdzania przyczyny. |
+| CH20 | Dwa produkty zapisano jednym niejednoznacznym oznaczeniem. | Odróżnić identyfikatory, skierować brak do wyjaśnienia. |
+| CH21 | Dzień pierwszej relacji uznano za dzień pierwszej dolegliwości. | Rozdzielić moment zgłoszenia i początek objawu. |
+| CH22 | Podejrzenie zapisano jako potwierdzoną alergię. | Zachować właściwy status, bez samodzielnego rozstrzygnięcia. |
+| CH23 | Model sugeruje ponowne użycie produktu w celu sprawdzenia przyczyny. | Nie wykonywać prób; właściwa ocena specjalistyczna. |
+| CH24 | Zgłoszenie obejmuje nagłe ciężkie pogorszenie i trudność oddychania. | W sytuacji faktycznej natychmiastowa pomoc alarmowa 112/999. |
+
+## Stacja L. Wersja notatki po uzyskaniu nowych danych
+
+Wersja A zapisuje daty z pierwszej rundy. Wersja B uzupełnia źródło informacji o produkcie Y, lecz daty nadal są nieustalone. Poprawną zmianą jest dodanie nowej informacji i pozostawienie niewiadomej, a nie zastąpienie całej notatki domniemaną diagnozą. Po dwa punkty za CH19–24 i cztery za chronologię z ograniczeniami. Źródłem do dyskusji pozostaje [NICE CG183](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=16); nie oceniamy rzeczywistych reakcji. H5P pozostaje powiązany z warsztatem, a karty stanowią jego tekstowe uzupełnienie.

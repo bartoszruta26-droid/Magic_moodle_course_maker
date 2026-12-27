@@ -33,6 +33,12 @@ Nawrót oznacza ponowne wystąpienie zjawiska po okresie ustąpienia. W praktycz
 
 [Międzynarodowe wytyczne dotyczące pokrzywki z 2026 r.][5] rozróżniają czas trwania pojedynczego bąbla od okresu występowania bąbli, obrzęku naczynioruchowego lub obu tych zjawisk. Typowy bąbel jest przemijający; nie oznacza to, że kolejne wykwity nie mogą występować przez dłuższy okres. Dokument klasyfikuje pokrzywkę jako ostrą przy przebiegu do sześciu tygodni włącznie i przewlekłą przy przebiegu przekraczającym sześć tygodni. To rozróżnienie dotyczy rozpoznanej choroby, nie każdego epizodu wykwitów skóry. Nie należy rozpoznawać pokrzywki wyłącznie na podstawie długości historii, a odmienne właściwości obrzęku naczynioruchowego wymagają osobnego opisu. W ćwiczeniu nie wykonuje się ekspozycji ani prób prowokacyjnych, nie ocenia się rzeczywistych zdjęć i nie dobiera leczenia. W nagłym rzeczywistym zagrożeniu oddychania należy niezwłocznie wezwać właściwą pomoc alarmową.
 
+### 3.1.3.2. Chronologia zmiany podczas stosowania preparatu
+
+W wywiadzie należy odróżniać czas pojawienia się zmian skórnych i czas rozpoczęcia stosowania leku, preparatu miejscowego lub innego produktu. Oba zdarzenia mogą być podane jako przybliżony przedział. Sama kolejność nie jest dowodem przyczynowym: możliwe są odmienne przyczyny, a równoległe zdarzenia mogą utrudniać ocenę. [NICE CG183, 1.2.3–1.2.5][6] opisuje uporządkowanie dokumentacji podejrzewanej alergii na lek, obejmujące między innymi identyfikację produktu, chronologię reakcji i opis objawów. Wytyczne odróżniają dokumentację statusu alergii od innych działań niepożądanych. Jest to brytyjska wytyczna kliniczna, nie polski przepis ani instrukcja samodzielnej kwalifikacji. Nie rozstrzygamy na podstawie wywiadu, czy mechanizm jest alergiczny.
+
+W przypadku modelowych zapisów różnica dat pomaga jedynie odtworzyć znaną część historii. Nie należy samodzielnie odstawiać, zastępować lub ponownie podawać preparatu w celu weryfikacji. Wątpliwości wymagają oceny właściwego lekarza lub farmaceuty; przy rzeczywistym ciężkim nagłym pogorszeniu należy skorzystać z natychmiastowej pomocy alarmowej. [NICE QS97][7] przedstawia znaczenie uporządkowanego przekazywania informacji specjalistycznej i odróżnia podejrzenie od nowego rozpoznania. Karty w tym kursie nie zawierają nazw rzeczywistych leków ani dawek.
+
 ```mermaid
 flowchart LR
  A[Pierwsza obserwacja] --> B[Opis kolejnych zmian]
@@ -55,6 +61,11 @@ Alternatywa tekstowa: pierwsza obserwacja, kolejne zmiany, okres poprawy lub ust
 
 5. [The International Guideline for the Definition, Classification, Diagnosis and Management of Urticaria][5], Allergy, 2026, EN; odsyłacz do aktualizacji wytycznych z 2022 r.
 
+6. NICE. [Drug allergy: diagnosis and management, CG183, zalecenia 1.2.3–1.2.5][6], EN.
+7. NICE. [Drug allergy, Quality standard QS97][7], EN.
+
+[6]: https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=16
+[7]: https://www.nice.org.uk/guidance/qs97/resources/drug-allergy-pdf-2098974079429#page=4
 [5]: https://doi.org/10.1111/all.70210
 [3]: https://www.nice.org.uk/guidance/ng14/chapter/Recommendations
 [4]: https://dermnetnz.org/topics/digital-cameras
