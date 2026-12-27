@@ -166,3 +166,91 @@ Punktacja formatywna: po 2 punkty za kompletne rozwiązanie każdego zadania (ma
 
 Odnośniki sprawdzono 25 grudnia 2026 r. Nie zweryfikowano w tej iteracji równie dobrze dopasowanych materiałów rosyjsko- ani chińskojęzycznych; nie uzupełniamy wykazu przypadkowymi filmami. Materiały multimedialne są odsyłaczami do twórców, a nie kopiami nagrań. Rozdział wymaga recenzji dydaktycznej i sprawdzenia importu do Moodle.
 
+
+
+## 🧭 Pracownia filozoficzna: ten sam przedmiot, różne sposoby jego przedstawienia
+
+**Czas pracy: 50–70 minut.** Uzupełnienie rozdziału Czym jest prawda? rozwija temat zgodności poznania z rzeczywistością: rozróżnia przedmiot, sposób przedstawienia przedmiotu i zdanie o tym, co ktoś rozpoznaje. Wszystkie osoby, wydarzenia i dokumenty są fikcyjne. Nie oceniamy wiary ani prywatnych przeżyć uczestników, nie rozstrzygamy rzeczywistych statusów prawnych. Sześć stacji można rozwiązać wyłącznie na podstawie podanych kart, bez oglądania filmu.
+
+### 1. Od nazwy do sądu o cudzym przekonaniu
+
+Gottlob Frege w rozprawie *Über Sinn und Bedeutung* z 1892 r. przeciwstawia dwa aspekty znaczenia wyrażenia: jego sens (Sinn), czyli sposób, w jaki przedmiot jest przedstawiony, oraz odniesienie (Bedeutung), czyli wskazywany przedmiot. To pojęcia z filozofii języka, nie twierdzenia dogmatyczne. W polskich przekładach terminologia bywa odmienna; używamy konsekwentnie słów „sens” i „odniesienie”. Dwa wyrażenia mogą wskazywać ten sam przedmiot, a mimo to przedstawiać go w odmienny sposób. Odkrycie ich identycznego odniesienia może wnosić wiedzę, której nie zawiera powtórzenie jednej nazwy.
+
+Pomyśl o katalogu fikcyjnych dzieł plastycznych. Pierwszy spis nazywa przedmiot A „ilustracją przy wejściu”, drugi „pracą numer 7”. Niezależny identyfikator potwierdza, że obydwa opisy odnoszą się do jednego eksponatu w określonym czasie. Zdania „praca numer 7 jest oprawiona” oraz „ilustracja przy wejściu jest oprawiona” mogą więc orzekać o tym samym obiekcie. Ale zdanie „uczestnik rozpoznaje pracę numer 7” nie jest automatycznie wymienne ze zdaniem „uczestnik rozpoznaje ilustrację przy wejściu”. W tym drugim kontekście treść dotyczy także sposobu, w jaki dana osoba rozpoznaje rzecz. Sam katalog nie mówi nam, czy zna ona relację między nazwami.
+
+Frege analizuje mowę zależną i konteksty, w których zdania mówią o cudzym przekonaniu. W zwykłym sądzie o obiekcie zastąpienie jednej nazwy drugą, o ile obie jednoznacznie oznaczają ten sam obiekt w ustalonym kontekście, zachowuje wartość logiczną orzekania o obiekcie. W raporcie typu „X sądzi, że…” sprawa jest bardziej złożona. Nie zawsze wolno wymienić współodnoszące się wyrażenia bez zmiany prawdziwości całego raportu. Przytoczenie cudzego przekonania obejmuje bowiem treść dostępną temu komuś, a nie wszystkie identyfikacje znane autorowi raportu. Idea nie zakłada, że ten sam przedmiot ma dwie różne natury. Dotyczy różnego sposobu przedstawienia jednego przedmiotu w poznaniu i języku.
+
+| Zapis | Pytanie kontrolne |
+|---|---|
+| O, odniesienie | Czy obie nazwy wskazują ten sam obiekt? |
+| S, sens | Jak dana nazwa przedstawia ten obiekt? |
+| T, twierdzenie o przedmiocie | Czy określona własność rzeczywiście mu przysługuje? |
+| P, raport przekonania | Czy posiadamy świadectwo, że osoba uznaje treść pod tym sposobem przedstawienia? |
+
+W tradycji realistycznej Akwinata wiąże prawdę z relacją sądu intelektu i rzeczy (Suma teologiczna I, q.16, a.1–2). Zestawienie z Fregem jest autorskim porównaniem dwóch filozoficznych tradycji, nie twierdzeniem, że ich teorie są identyczne. Klasyczna koncepcja podkreśla obiektywność przedmiotu i prawdę sądu; analiza Fregego pomaga zrozumieć, dlaczego poprawna identyfikacja przedmiotu przez autora raportu nie rozwiązuje automatycznie pytania o treść cudzego przekonania. Katechizm, nn.2477–2478, przedstawia odrębną normę moralną dotyczącą unikania nieuzasadnionych osądów o bliźnim; nie jest to dowód semantycznej teorii Fregego. Praktyczne połączenie obu perspektyw polega na zachowaniu granic tego, co wiemy o rzeczy, i tego, co umiemy udokumentować o cudzych twierdzeniach. Nie zakładamy żadnej kompetencji prawnej lub religijnej na podstawie zdolności rozpoznania słów.
+
+### 2. 🧪 Rozwiązany przykład
+
+Katalog fikcyjnej wystawy Z zawiera identyfikator E12 oraz dwa podpisy: „Atlas” i „Praca z zieloną etykietą”. Oba jednoznacznie wskazują tę samą ilustrację E12 w chwili t. Karta obserwacji mówi, że E12 jest w ramce. Kartka wypowiedzi U zawiera tylko zdanie „Myślę, że Atlas jest w ramce”. Nie ma dowodu, że U zna relację między dwiema nazwami.
+
+| Zdanie | Status w modelu |
+|---|---|
+| Atlas jest pracą z zieloną etykietą | prawda według katalogu Z |
+| Atlas jest w ramce | prawda według obserwacji |
+| Praca z zieloną etykietą jest w ramce | uzasadnione przez tożsamość E12 |
+| U uważa, że Atlas jest w ramce | potwierdzona wypowiedź |
+| U uważa, że praca z zieloną etykietą jest w ramce | nierozstrzygnięte bez dowodu znajomości identyfikacji |
+
+Zauważ, że nierozstrzygnięcie ostatniego zdania nie jest dowodem jego fałszywości. Wystarczą dwa modele: w jednym U zna identyfikację nazw, w drugim nie. W obu zachowujemy fakty o E12 oraz dosłowną wypowiedź o Atlasie. Nie wolno zatem ogłosić niezgody U na drugie zdanie. Nie należy też twierdzić, że U zna wszystkie własności E12, ponieważ umie wskazać obiekt. Poprawna notatka brzmi: „Obie nazwy odnoszą się do E12; U wypowiedział sąd pod nazwą Atlas. Nie ma informacji, czy zna odpowiedniość podpisów”. Wersja ta zachowuje prawdę o przedmiocie i nie dodaje domysłu o cudzym poznaniu.
+
+```mermaid
+flowchart TD
+    A["Nazwa Atlas"] --> O["📚 E12: jeden przedmiot"]
+    B["Zielona etykieta"] --> O
+    O --> T["Twierdzenie o E12: jest w ramce"]
+    A --> P["💬 U wypowiada sąd pod nazwą Atlas"]
+    B -. "nieustalona wiedza U" .-> P
+```
+
+Alternatywa: obie nazwy wskazują E12 i wolno zachować orzeczenie o ramce; wypowiedź U jest jednak potwierdzona wyłącznie pod nazwą Atlas. [Autorski SVG](../../h5p-01/mapa-sens-odniesienie.svg) i [pakiet H5P](../../h5p-01/mapa-sens-odniesienie.h5p) — cztery hotspoty, cztery nieruchome etapy i oryginalny jednokrotny GIF, trzy pytania feedback. Pakiet treści zgodny statycznie z lokalnym formatem, bez potwierdzonego renderu w Moodle. Pełny tekst stanowi alternatywę. 
+
+### 3. ✍️ Sześć stacji samodzielnych
+
+**A. Zwykłe orzekanie i raport przekonania.** Dwa podpisy E7 „Łódź” i „Karta z półki X” jednoznacznie wskazują E7, która jest oprawiona. W kartce U zapisano „Łódź jest oprawiona”. Czy wolno przepisać zdanie o E7 z drugą nazwą? Czy wolno przepisać dosłowną wypowiedź U z drugą nazwą i nadal nazywać to cytatem? Wyjaśnij różnicę między własnym prawdziwym orzeczeniem o przedmiocie a reprezentowaniem cudzej wypowiedzi.
+
+**B. Ustalona identyczność przez jedną osobę, nie przez wszystkich.** Katalog zawiera E8 o nazwach „Lampa” i „Karta M”. W przypisie redaktorka W potwierdziła ich identyczność. U napisał tylko „Lampa jest ilustracją”. Nie znamy jego dostępu do przypisu. Zapisz, jaka wiedza jest udokumentowana dla W oraz dla U. Czy wiedza W o relacji nazw jest automatycznie wiedzą U? Rozróżnij prawdziwość twierdzenia „E8 to ilustracja” od statusu raportu „U sądzi, że Karta M to ilustracja”.
+
+**C. Identyczność zależna od czasu.** W chwili t1 podpis „ilustracja przy wejściu” wskazuje E1, w chwili t2 przesunięto ilustracje i wskazuje E2. „Atlas” cały czas wskazuje E1. W t1 Atlas i ilustracja przy wejściu były tym samym eksponatem. W t2 E1 jest w ramce, E2 nie. Ułóż dwa sądy o t2: „Atlas jest w ramce” i „ilustracja przy wejściu jest w ramce”. Dlaczego reguła zastępowania nazw nie ma tu podanej przesłanki odnoszącej się do t2? Wskaż jawnie, czy zmienił się obiekt Atlas, czy odnośnik drugiej nazwy.
+
+**D. Pozorna sprzeczność wypowiedzi.** U napisał „Sądzę, że Atlas jest oprawiony”. V napisał „Nie wiem, czy zielona etykieta oznacza oprawioną ilustrację”. Zewnętrzny katalog potwierdza, że obie nazwy wskazują E12. Czy wypowiedzi U i V są logiczną sprzecznością? Uzasadnij, czego dotyczy „nie wiem”. Przygotuj krótkie zdanie do fikcyjnego prowadzącego, które nie oskarża V o zaprzeczanie obiektywnym faktom.
+
+**E. Zgoda na identyfikację nie jest zgodą na wszystkie twierdzenia.** U zapisuje „Atlas i praca z zieloną etykietą to E12”. Inna kartka mówi „Atlas powstał w pracowni R”, ale nie podano dowodu, że U ją widział. Czy można przypisać U przekonanie o pracowni R? Czy rozpoznanie tożsamości E12 wystarcza do tego, by wiedzieć każdą własność ilustracji? Zapisz, co rzeczywiście wynika z jego wypowiedzi. Nie przypisuj autorstwa ilustracji, gdy źródła go nie rozstrzygają.
+
+**F. Korekta raportu bez zmiany cytatu.** Autor zestawienia otrzymał dosłowną kartkę „Atlas jest oprawiony” i zmienił ją na cytat „Praca z zieloną etykietą jest oprawiona”, ponieważ odnalazł identyczność nazw. Zaproponuj zapis, który zachowa oryginalne słowa i odrębnie opisze identyfikację katalogową. Wskaż, czy można na podstawie samych dwóch wersji tekstu orzec złą intencję autora zestawienia. Rozróżnij błąd w przytoczeniu od błędu w twierdzeniu o obiekcie.
+
+### 4. ✅ Klucz i rubryka
+
+**A.** Własne orzeczenie o E7 można wyrazić drugą nazwą przy zachowaniu tego samego odniesienia; zmienione słowa nie są dosłownym cytatem U. Można je opisać jako odrębne orzeczenie lub parafrazę, nie ukrywając zmiany.
+
+**B.** W potwierdziła identyczność, U wyraził sąd pod nazwą Lampa. Nie ma podstawy do przypisania mu relacji nazw ani przekonania pod drugą nazwą. Rzeczywista własność E8 i relacja do sposobu jej przedstawienia w przekonaniu to różne pytania.
+
+**C.** W t2 Atlas wskazuje E1, druga nazwa E2. Pierwszy sąd jest prawdziwy, drugi fałszywy. Tożsamość nazw z t1 nie przetrwała zmiany kontekstu. E1 nie zmienił tożsamości; zmieniło się odniesienie nazwy zależnej od miejsca.
+
+**D.** Nie. „Nie wiem, czy P” nie oznacza „nie-P”. U wyraził przekonanie; V zadeklarował niewiedzę w odniesieniu do innego sposobu przedstawienia, nie negację. „Zapiszmy osobno twierdzenie U i niewiedzę V oraz dołączmy identyfikację z katalogu”.
+
+**E.** U uznaje tożsamość nazw. Nie wynika z tego znajomość treści innych kartek, autorstwa lub pracowni R. Wiedza o przedmiocie nie jest równoznaczna z wiedzą o wszystkich jego własnościach.
+
+**F.** „U zapisał: «Atlas jest oprawiony». Według katalogu Atlas to praca z zieloną etykietą”. Zmiana cytatu była nieuprawniona nawet przy zgodności odniesienia, niekoniecznie dowodzi fałszywości własnego sądu o E12. Nie mamy danych o motywie autora, więc nie przypisujemy złej woli.
+
+Punktacja formatywna: 2 pkt za poprawne rozdzielenie obiektu, sposobu przedstawienia i raportu oraz uzasadnienie, 1 za odpowiedź częściową, 0 za utożsamienie własności rzeczy z wiedzą rozmówcy. Łącznie 12 pkt pomocniczych, bez zmiany skali kursu. Powtórz stację, w której dopisałeś niezapisane przekonanie albo zmieniłeś cytat. Oceniane jest rozumowanie, nie światopogląd.
+
+### 5. 🌍 Źródła i multimedia
+
+- Gottlob Frege, [Über Sinn und Bedeutung, 1892, oryginalne wydanie, skan](https://commons.wikimedia.org/wiki/File%3A%C3%9Cber_Sinn_und_Bedeutung.djvu), DE, domena publiczna według opisu Commons; [opis bibliograficzny Max Planck Institute](https://www.mpi.nl/publications/item2320751/ueber-sinn-und-bedeutung). Nie kopiowano skanu, autorska parafraza.
+- Tomasz z Akwinu, [Summa theologiae I, q.16](https://www.newadvent.org/summa/1016.htm), EN, tekst historyczny; zestawienie filozoficzne, nie utożsamienie teorii.
+- [Katechizm Kościoła Katolickiego 2477–2478](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), oficjalna nauka moralna, EN, oraz [wersja ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a8_sp.html).
+- [Gottlob Frege — On Sense and Reference](https://www.youtube.com/watch?v=sDlFaOn71n8), Jeffrey Kaplan, 30.08.2023, EN; wykład z filozofii języka, nie dokument Magisterium.
+- [Frege: Thought, Sense & Reference](https://www.youtube.com/watch?v=ZOoR1IUmwY0), Mark Thorsby, 4.02.2018, EN, wykład.
+- [Gottlob Frege on Sense and Reference (Philosophy of Language)](https://www.youtube.com/watch?v=o1Wd3d61qAQ), Gesellschaft für Analytische Philosophie (gap), Noémie McKenzie i Jasmin Ben Amor, 19.09.2017, EN, Niemcy.
+
+Metadane i opisy zweryfikowane, nie odtwarzano nagrań. Licencje kopiowania filmów niepotwierdzone; podano tylko odsyłacze, nie pobierano nagrań ani grafiki. W tym przebiegu nie potwierdzono trafnych materiałów wideo PL/CZ/SK/RU/ZH, nie wymyślano linków. Materiały multimedialne są uzupełniające, odpowiedzi nie zależą od nich.
