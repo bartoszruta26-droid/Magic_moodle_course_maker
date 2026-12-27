@@ -1,0 +1,71 @@
+::NAT4_21_01_OCENA_PRZYDZIAL_01::L poprzedza E i wiąże się z E oraz Y w papierowym modelu. {
+=Może zakłócać zestawienie E i Y#Wspólna wcześniejsza cecha.
+~Dowodzi działania E#Nie ustala strzałki E do Y.
+~L jest wynikiem E#L poprzedza E.
+}
+
+::NAT4_21_01_OCENA_PRZYDZIAL_02::P w A 1 na 10, w B 8 na 40. {
+=10% i 20%#Właściwe mianowniki.
+~1% i 8%#Nie podzielono poprawnie.
+~10% i 40%#B mianownik 40.
+}
+
+::NAT4_21_01_OCENA_PRZYDZIAL_03::S w A 16 na 40, B 5 na 10. {
+=40% i 50%#Zachowaj grupy i mianowniki.
+~16% i 5%#Nie są procentami.
+~50% i 40%#Kolejność odwrócona.
+}
+
+::NAT4_21_01_OCENA_PRZYDZIAL_04::A 17 na 50, B 13 na 50. {
+=34% i 26%#Właściwe proporcje.
+~17% i 13%#To liczniki.
+~50% i 50%#To mianowniki.
+}
+
+::NAT4_21_01_OCENA_PRZYDZIAL_05::A P 10%, S 40%, mieszanka po połowie. {
+=25%#Umowne przeliczenie z dwiema wagami.
+~50%#Nie dodawaj bez wag.
+~40%#To tylko S.
+}
+
+::NAT4_21_01_OCENA_PRZYDZIAL_06::B P ma zero kart i zero Y 1. {
+=Odsetek nieustalony#Mianownik zero.
+~0%#Nie ma obserwacji.
+~100%#Nie ma obserwacji.
+}
+
+::NAT4_21_01_OCENA_PRZYDZIAL_07::Dwa rozkłady mają te same sumy, inne warstwy. {
+=Agregat nie ustala rozkładu#Zachowaj ograniczenie.
+~Warstwy identyczne#Różne rozkłady.
+~Przyczyna ustalona#Brak danych przyczynowych.
+}
+
+::NAT4_21_01_OCENA_PRZYDZIAL_08::Y opisano przed E. {
+=Nie można uznać Y za skutek wcześniejszego E na tej karcie#E pojawia się później.
+~E na pewno powoduje Y#Odwrócona kolejność.
+~Kolejność nie ma znaczenia#Temporalność jest istotna.
+}
+
+::NAT4_21_01_OCENA_PRZYDZIAL_09::Moment E i Y nieznany. {
+=Kolejność nieustalona#Nie czytaj czasu z układu kolumn.
+~E na pewno wcześniej#Brak danych.
+~Y na pewno wcześniej#Brak danych.
+}
+
+::NAT4_21_01_OCENA_PRZYDZIAL_10::10 kart, dwie Y1, sześć Y0 i dwa braki. {
+=Możliwy zakres 20 do 40%#Skrajne założenia dla braków.
+~Dokładnie 20%#Nie wiadomo czy braki to zero.
+~Dokładnie 40%#Nie wiadomo czy braki to jeden.
+}
+
+::NAT4_21_01_OCENA_PRZYDZIAL_11::F A 18 na 45, B 15 na 45. {
+=A większy obserwowany odsetek, brak dowodu przyczyny#Tylko opis tabeli.
+~A na pewno gorsza przez etykietę#Nie udowodniono mechanizmu.
+~B ma większy odsetek#Liczby pokazują odwrotnie.
+}
+
+::NAT4_21_01_OCENA_PRZYDZIAL_12::Wspólne przeliczenie wykorzystuje 50% P i 50% S. {
+=Hipotetyczna jawna mieszanka#Inny opis danych.
+~Nowa obserwacja rzeczywista#Nie zebrano nowych kart.
+~Dowód przyczynowości#Brak uzasadnienia przyczyny.
+}
