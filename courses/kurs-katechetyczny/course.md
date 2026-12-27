@@ -384,7 +384,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 6.4. Prawo moralne i rozum praktyczny
 - Plik: [06_04_prawo_moralne_i_rozum_praktyczny.md](06_04_prawo_moralne_i_rozum_praktyczny.md)
-- Status: opracowanie praktyczne do recenzji
+- Status: materiał praktyczny w rozbudowie (1371 słów treści), do recenzji
 
 #### 6.5. Prawo pozytywne i jego społeczna funkcja
 - Plik: [06_05_prawo_pozytywne_i_jego_spoleczna_funkcja.md](06_05_prawo_pozytywne_i_jego_spoleczna_funkcja.md)

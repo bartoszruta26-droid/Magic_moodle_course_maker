@@ -90,13 +90,42 @@ Pytania kontrolne: czym różni się cel od środka? Dlaczego okoliczności są 
 
 Rubryka: 0–4 punkty za każdą umiejętność — fakty i zakres danych, rozróżnienie elementów czynu, odwołanie do norm, zaproponowanie godziwego środka, dokumentacja i szacunek. Łącznie 20 punktów. Po pracy uczestnik wskazuje jedną przesłankę wymagającą dodatkowej weryfikacji. Ocenie podlega argumentacja, nie deklaracja wiary.
 
+## 7. Pracownia IV — rozeznanie w warunkach niepełnej informacji
+
+W [KKK 1786–1789](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html) [7] opisano możliwość trudności lub błędu w sądzie moralnym oraz potrzebę poszukiwania dobra, korzystania z doświadczenia i kompetentnej rady. W katolickiej formacji sumienia niepewność nie oznacza obojętności dobra i zła. Jest natomiast okazją do sprawdzenia, co wiadomo, jaka racja jest istotna oraz czy osoba ma właściwe kompetencje. [KKK 1806](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html) [3] odnosi roztropność do rozpoznania dobra i doboru odpowiednich sposobów jego osiągania.
+
+### Stacja A. Niepełna karta budżetu inicjatywy
+
+Fikcyjna grupa ma przeznaczyć 100 jednostek na dostępne materiały edukacyjne. Wiadomo, że druk kosztuje 55 jednostek i że 20 jednostek przeznaczono na wsparcie dostępu. Koszt wersji audio nie jest znany. Pozostaje 100 − 55 − 20 = 25 jednostek. Nie oznacza to, że wersja audio na pewno zmieści się w budżecie, ani że musi zostać odrzucona. Uczestnicy przygotowują rzetelną informację: kwoty znane, ograniczenia i następny krok. Nie przypisujemy osobom, które proszą o dostępność, odpowiedzialności za brak kosztorysu.
+
+Dwie fikcyjne propozycje: A wprowadza ograniczenie dostępu bez wyjaśnienia, B pozostawia otwartą możliwość dostosowania po ustaleniu kosztu i rozpatruje alternatywy. Grupa porównuje przedmiot wyboru, cel i okoliczności. Nie przyznaje punktów moralnych wyłącznie za oszczędność. Prowadzący prosi o ocenę racji każdej propozycji, a nie cech osób uczestniczących w spotkaniu.
+
+### Stacja B. Rozróżnienie rady i przymusu
+
+Przeczytaj dwa komunikaty: „Zanim zdecydujesz, sprawdźmy właściwe źródła i porozmawiajmy o możliwych rozwiązaniach” oraz „Jeśli nie przyjmiesz mojej rady, nie będziesz mógł uczestniczyć w zajęciach”. Pierwszy pozostawia przestrzeń do odpowiedzialnego rozważenia racji. Drugi może zamieniać formację we wymuszanie zgody. Rada wymaga zarówno merytorycznego uzasadnienia, jak i respektowania kompetencji doradzającego. Nie oznacza to, że prowadzący jest zobowiązany zaakceptować każde zachowanie; może ustanowić jasne zasady bezpieczeństwa i ochrony uczestników.
+
+| Karta | Fikcyjna sytuacja | Klucz rozumowania |
+|---|---|---|
+| RP1 | Koszt rozwiązania nie został ustalony, lecz uznano je za niemożliwe. | Ujawnić niewiadomą i sprawdzić dane. |
+| RP2 | Doradca prosi o ujawnienie prywatnej historii przed udziałem. | Nie uzależniać nauki od ujawnienia wrażliwych informacji. |
+| RP3 | Dostępność uznano za luksus, bo nie wpisano jej do budżetu. | Oddzielić brak zaplanowanej kwoty od oceny potrzeby. |
+| RP4 | Uczestnik odróżnia własną opinię od nauczania Kościoła. | Zweryfikować dokładny dokument i zakres jego wypowiedzi. |
+| RP5 | Zmianę decyzji po sprostowaniu faktów uznano za słabość. | Rzetelna korekta może być przejawem odpowiedzialności. |
+| RP6 | Organizator nie ma kompetencji do osądzenia osobistej winy. | Ocenić opisane działania, nie wydawać sądu o człowieku. |
+
+Po pracy oceń osobno jakość informacji, rozpoznanie normy i adekwatność środka. Nie sumuj ich w rzekomą miarę osobistej dobroci.
+
+**[H5P — mapa rozumu praktycznego](h5p/06_04_mapa_rozumu_praktycznego.h5p)**: interaktywna infografika z czterema polami, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s (bez zapętlenia), trzy decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabela RP1–6 oraz pytania w rozdziale 6. Pakiet content-only, zależności w manifeście; struktura sprawdzona, import i działanie w Moodle nieprzetestowane. Ćwiczenie nie zastępuje sumienia ani recenzji kompetentnej osoby.
+
 ## Bibliografia
 
 1. Tomasz z Akwinu. *Summa theologiae*, I–II, q. 94. [Corpus Thomisticum](https://www.corpusthomisticum.org/sth2094.html).
 2. Katechizm Kościoła Katolickiego. 1950–1960. [Prawo moralne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1.index.html).
-3. Katechizm Kościoła Katolickiego. 1806. [Cnoty ludzkie](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.index.html).
+3. Katechizm Kościoła Katolickiego. 1806. [Cnoty ludzkie](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html).
 4. Katechizm Kościoła Katolickiego. 1750–1754. [Źródła moralności](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html).
-5. Katechizm Kościoła Katolickiego. 1755–1756. [Czyny dobre i złe](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.index.html).
+5. Katechizm Kościoła Katolickiego. 1755–1756. [Czyny dobre i złe](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.html).
 6. Jan Paweł II. *Veritatis splendor*. 1993. [Tekst encykliki](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html).
+
+7. Katechizm Kościoła Katolickiego. 1786–1789. [Wybór zgodny z sumieniem](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html), EN, dostęp 27.12.2026. Zweryfikowano również [wersję ES](https://www.vatican.va/archive/catechism_sp/p3s1c1a6_sp.html) oraz aktualny adres KKK 1806; odsyłacze bez kopiowania grafik.
 
 Źródła odszukano 24.12.2026. Scenariusze, arkusz i diagram autorskie. Pełny standard lekcji, multimedia, niezależna recenzja i test importu pozostają otwarte.
