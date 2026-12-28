@@ -471,6 +471,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Drżenie zamiarowe
 - Adiadochokineza
 - Rozkład objawów i lateralizacja
+- [Warsztat: osiągnięcie celu a przebieg ruchu](6_2_ogladanie_i_ocena_koordynacji.md#28-warsztat-osiągnięcie-celu-a-przebieg-ruchu) · [H5P](h5p/06_02_cztery_pola_opisu_koordynacji.h5p)
 
 ### 6.3. Próby koordynacyjne kończyn górnych
 - Próba palec–nos

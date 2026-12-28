@@ -948,9 +948,11 @@ Algorytm porządkuje tok myślenia, ale nie jest narzędziem wykluczającym udar
 
 ## 23. Stacje OSCE
 
+W ramach kursu stacje wykorzystują wyłącznie fikcyjne opisy, autorskie schematy oraz syntetyczne dane. Nie wykonuje się badania ludzi ani nie wywołuje objawów.
+
 ### Stacja 1. Opis jakości ruchu
 
-**Zadanie:** uczestnik obserwuje nagranie lub demonstrację ruchu kończyny i opisuje płynność, amplitudę, trajektorię oraz liczbę korekt.
+**Zadanie:** uczestnik analizuje syntetyczny schemat ruchu kończyny i opisuje płynność, amplitudę, trajektorię oraz liczbę korekt.
 
 **Oczekiwane elementy:**
 - opis fenomenologiczny bez przedwczesnego rozpoznania etiologii;
@@ -966,8 +968,8 @@ Algorytm porządkuje tok myślenia, ale nie jest narzędziem wykluczającym udar
 
 **Oczekiwane elementy:**
 - wskazanie kolejności aktywacji segmentów;
-- ocena bólu i zakresu ruchu;
-- ocena siły;
+- rozpoznanie ograniczeń fikcyjnej informacji o bólu i zakresie ruchu;
+- odczyt podanego opisu siły, bez wykonywania próby;
 - ostrożna interpretacja.
 
 ### Stacja 3. Drżenie zamiarowe i dysmetria
@@ -982,7 +984,7 @@ Algorytm porządkuje tok myślenia, ale nie jest narzędziem wykluczającym udar
 
 ### Stacja 4. Nagła ataksja – decyzja o eskalacji
 
-**Zadanie:** pacjent ma nagłą dysmetrię, zawroty głowy i nową dyzartrię.
+**Zadanie:** fikcyjna dokumentacja opisuje nagłą dysmetrię, zawroty głowy i nową dyzartrię.
 
 **Oczekiwane elementy:**
 - rozpoznanie czerwonych flag;
@@ -1116,6 +1118,8 @@ Poniższe pozycje obejmują konsensus kliniczny, badania walidacyjne skal, przeg
 14. National Institute for Health and Care Excellence. *Stroke and transient ischaemic attack in over 16s: diagnosis and initial management*. NICE guideline NG128. [Wytyczne](https://www.nice.org.uk/guidance/ng128).
 15. Canadian Stroke Best Practices. Stroke Awareness, Recognition, and Response. [Zalecenia dotyczące rozpoznawania i pilnej reakcji](https://www.strokebestpractices.ca/recommendations/acute-stroke-management/stroke-awareness-recognition-and-response).
 
+16. Lipponen J, Tiulpin A, Majamaa K, Rusanen H. Quantification of Upper Limb Movements in Patients with Hereditary or Idiopathic Ataxia. Cerebellum. 2023;22(6):1182–1191. DOI: [10.1007/s12311-022-01485-2](https://link.springer.com/article/10.1007/s12311-022-01485-2), EN; [PubMed](https://pubmed.ncbi.nlm.nih.gov/36269527/). Odczyt 28.12.2026; artykuł CC BY 4.0, odsyłacz bez reprodukcji grafik.
+
 ### Materiały edukacyjne i audiowizualne
 
 - University of Texas Health Science Center at Houston – [Neuroscience Online, Disorders of the Motor System](https://nba.uth.tmc.edu/neuroscience/m/s3/chapter06.html): schematy i materiały dydaktyczne dotyczące objawów uszkodzenia móżdżku.
@@ -1144,6 +1148,30 @@ Każda publikacja została wymieniona w wykazie tylko raz. Źródła internetowe
 **Najważniejsza zasada praktyczna:** najpierw opisz, co rzeczywiście widzisz, następnie ustal, które mechanizmy mogą to wyjaśniać, a dopiero na końcu formułuj hipotezę lokalizacyjną i etiologiczną. Rzetelne badanie neurologiczne wymaga cierpliwości, pokory wobec niepewności i szacunku dla osoby badanej.
 
 ---
+
+## 28. Warsztat: osiągnięcie celu a przebieg ruchu
+
+Badanie Lipponen i wsp. (2023) obejmujące 19 osób z ataksją degeneracyjną oraz 21 osób z grupy kontrolnej wykazało w zastosowanym zadaniu różnicę w szybkości i regularności ruchu, przy braku wykazanej różnicy dokładności końcowej na ekranie [16]. Nie oznacza to identycznej koordynacji obu grup, nie rozstrzyga też o każdej postaci ataksji. Wynik zależy od zastosowanego zadania, populacji i metody pomiaru. Pracujemy na syntetycznych sekwencjach liczbowych, bez powtarzania badań, nagrywania ludzi i wykonywania prób ruchowych.
+
+| Pole | Co opisuje |
+|---|---|
+| Położenie końcowe | Odległość od celu w ustalonej chwili |
+| Trajektoria | Zmianę położenia między początkiem i końcem |
+| Czas | Długość całego ruchu lub poszczególnych odcinków |
+| Regularność | Zmienność odstępów lub przebiegu, przy jawnej definicji |
+
+W modelu A punkt startuje w 0 i osiąga cel 10 w dwóch etapach: 0→5→10. Model B: 0→12→10. Oba mają błąd końcowy zero, lecz w uproszczonym jednowymiarowym zapisie drogi wynoszą odpowiednio 10 i 14 jednostek. Nie określają mechanizmu neurologicznego.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KO1 | Oba modele kończą w tym samym punkcie. | Nie utożsamiać dokładności końcowej z całym przebiegiem. |
+| KO2 | Model B przekracza cel i wraca. | Opisać zmianę kierunku oraz drogę, bez rozpoznania przyczyny. |
+| KO3 | Dwa modele mają tę samą drogę, ale różny czas. | Rozdzielić drogę i czas; nie oceniać koordynacji tylko po tempie. |
+| KO4 | Zmieniono częstość zapisu. | Sprawdzić porównywalność metody i utracone informacje. |
+| KO5 | Uśrednienie ukrywa odmienny przebieg poszczególnych sekwencji. | Zachować charakter poszczególnych trajektorii i ograniczenia średniej. |
+| KO6 | Karta opisuje nowe ciężkie objawy neurologiczne. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc 112/999. |
+
+**Ocena:** rozróżnienie czterech pól i rachunek drogi. [H5P — cztery pola opisu koordynacji](h5p/06_02_cztery_pola_opisu_koordynacji.h5p): numerowana klikalna plansza, etapy, animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela. Pakiet content-only, pilotaż i renderer Moodle otwarte.
 
 ## Uwagi redakcyjne i kliniczne
 
