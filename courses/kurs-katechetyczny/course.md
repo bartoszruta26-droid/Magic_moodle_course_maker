@@ -2397,6 +2397,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: wersja robocza, 947 słów, dwanaście kart i animowany H5P; cel 2500–3500; do recenzji. [Materiał](39_13_znaczenie_przyjazni_i_wspolnoty.md)
 
 #### 39.14. Kształtowanie charakteru w świetle Księgi XCIX
+
+[Opracowanie i pracownia](39_14_ksztaltowanie_charakteru_w_swietle_ksiegi_xcix.md) · [H5P](h5p/39_14_cztery_pola_ksztaltowania_charakteru.h5p) — rekonstrukcja robocza, do porównania z oryginałem, recenzji i dalszej rozbudowy.
 - Plik: `39_14_ksztaltowanie_charakteru_w_swietle_ksiegi_xcix.md`
 - Status: do opracowania
 
