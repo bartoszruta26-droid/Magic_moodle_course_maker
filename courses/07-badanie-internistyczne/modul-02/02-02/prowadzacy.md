@@ -11,3 +11,5 @@ Stacje H–I: po dwa punkty za PW19–PW24 i cztery za rachunek i granice. Oceni
 Stacje J–K: po dwa punkty za PW25–PW30 i cztery za rachunek oraz odróżnienie opisu mapy od oceny dostępności. Używaj wyłącznie fikcyjnego planu, bez rzeczywistych danych i wizyt.
 
 Stacje L–M: po dwa punkty za PW31–PW36 oraz cztery za obliczenia i zakres wniosku. Wyłącznie fikcyjne rekordy; bez telefonów, wiadomości i danych osób. Oceniaj odróżnienia statusów, nie decyzje kliniczne.
+
+Stacja N: po dwa punkty za PW37–PW42; cztery za rozróżnienie źródła, roli i zakresu potwierdzenia. Nie zbierać danych ani nie odgrywać rzeczywistych wywiadów.

@@ -97,3 +97,16 @@ Na 12 fikcyjnych odcinkach drogi osiem ma czytelny opis, dziewięć jednoznaczny
 ## Stacja M. Mianowniki procesu
 
 W 24 fikcyjnych rekordach 20 zawiera potwierdzenie techniczne, 12 odpowiedź człowieka, a 11 oba pola. Oba: 11/24 ≈ 45,8%; tylko potwierdzenie: 9; tylko odpowiedź: 1; żadne: 3. Wśród 20 potwierdzeń technicznych 11 ma odpowiedź (55%). Nie przekładaj 55% na wszystkie rekordy. Oba wskaźniki opisują zapis procesu, nie bezpieczeństwo lub wyniki leczenia. Zaproponuj neutralne objaśnienie statusu bez nieuprawnionej obietnicy terminu. H5P pozostaje powiązany.
+
+## Stacja N. Role w modelu
+
+| Karta | Materiał fikcyjny | Rozwiązanie |
+|---|---|---|
+| PW37 | Osoba wspierająca przygotowała pytania i dopowiada własne obserwacje. | Zachować odrębne źródła relacji. |
+| PW38 | Towarzysz zabiera głos zamiast osoby. | Zapewnić możliwość własnej wypowiedzi pacjenta. |
+| PW39 | Karta nie określa zakresu udostępniania informacji. | Oznaczyć brak; ustalenie pozostawić właściwemu personelowi. |
+| PW40 | Przygotowanie listy pytań uznano za zgodę na każde działanie. | Rozdzielić przygotowanie od zgody. |
+| PW41 | Osoba woli część rozmowy bez towarzyszących. | Rozpoznać preferencję; zachować właściwe zasady prywatności. |
+| PW42 | W modelu brak potwierdzenia aktualnej roli osoby wspierającej. | Nie przenosić automatycznie wcześniejszych ustaleń. |
+
+Uczestnik wskazuje źródło, rolę, preferencję i niewiadomą w dwóch fikcyjnych kartach. Nie ocenia realnych relacji. H5P pozostaje powiązany.

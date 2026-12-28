@@ -66,6 +66,12 @@ AHRQ w narzędziu 7 [10] trzeciego wydania zestawu dotyczącego dostępności ko
 
 W materiałach organizacyjnych odróżniamy wiadomość wysłaną od dostarczonej, dostarczoną od odczytanej, a odczytaną od odpowiedzi. Każdy etap ma inny dowód. Potwierdzenie automatyczne nie jest potwierdzeniem konsultacji. W ćwiczeniu nie wykonujemy prawdziwych telefonów ani nie korzystamy z poczty placówek. Nie przesyłamy dokumentacji ani nie tworzymy zastępczych kanałów dla informacji klinicznych. Model dotyczy rozpoznania luk, nie ustalania rzeczywistych czasów odpowiedzi czy procedur medycznych. W rzeczywistym nagłym zagrożeniu życia nie należy oczekiwać odpowiedzi z systemu asynchronicznego; konieczne jest natychmiastowe uzyskanie właściwej pomocy. [Stacje L–M](praktyka.md#stacja-l-mapa-kontaktu) uczą analizy procesu na fikcyjnym schemacie.
 
+## 9. Przygotowanie udziału osoby wspierającej
+
+AHRQ w narzędziu 22 [11] opisuje udział bliskich w przygotowaniu i przebiegu rozmowy. Pomoc w zapisaniu pytań i przypomnieniu informacji może odpowiadać potrzebom osoby, lecz pacjent powinien mieć własną przestrzeń wypowiedzi. Obecność bliskiego nie oznacza automatycznie reprezentacji prawnej, dostępu do dokumentacji ani kompetencji tłumaczeniowych. W polskich warunkach właściwy personel ustala podstawę udziału, zakres informacji i ewentualne ograniczenia; amerykański poradnik nie stanowi podstawy prawnej.
+
+[Stacja N](praktyka.md#stacja-n-role-w-modelu) pozwala odróżnić rolę wspierającą od źródła relacji i uprawnionego odbiorcy. W ćwiczeniu nie pytamy uczestników o ich rodzinę lub sprawy zdrowotne.
+
 ## Źródła
 
 1. [Ustawa o prawach pacjenta i RPP, Dz.U. 2024 poz. 581, art. 9 i 20–22](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, tekst jednolity z koniecznością sprawdzenia późniejszych zmian.
@@ -84,4 +90,6 @@ W materiałach organizacyjnych odróżniamy wiadomość wysłaną od dostarczone
 
 10. AHRQ. [Be Easy To Reach, Tool 7](https://www.ahrq.gov/health-literacy/improve/precautions/tool7.html), EN, wyd. 3, 2024; odczyt 28.12.2026. Odsyłacz do oficjalnej metodyki, bez reprodukcji dokumentu; kontekst instytucji amerykańskich.
 
-Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
+11. AHRQ. [Include Family and Friends, Tool 22](https://www.ahrq.gov/health-literacy/improve/precautions/tool22.html), EN, wyd. 3, 2024; odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
+
+Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.

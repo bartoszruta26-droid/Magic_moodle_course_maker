@@ -12,3 +12,5 @@
 - [AHRQ Tool 13](https://www.ahrq.gov/health-literacy/improve/precautions/tool13.html), EN, wyd. 3, stacje J–K: organizacja pierwszego kontaktu i oznakowanie; odczyt 28.12.2026, odsyłacz bez reprodukcji.
 
 - [AHRQ Tool 7](https://www.ahrq.gov/health-literacy/improve/precautions/tool7.html), EN, wyd. 3, stacje L–M: kanały kontaktu, rozróżnienie potwierdzenia technicznego i odpowiedzi. Odczyt 28.12.2026, odsyłacz bez reprodukcji.
+
+- [AHRQ Tool 22](https://www.ahrq.gov/health-literacy/improve/precautions/tool22.html), EN, stacja N: udział osoby wspierającej i granice ról. Odczyt 28.12.2026; odsyłacz bez reprodukcji.
