@@ -254,3 +254,79 @@ Punktacja formatywna: 2 pkt za poprawne rozdzielenie obiektu, sposobu przedstawi
 - [Gottlob Frege on Sense and Reference (Philosophy of Language)](https://www.youtube.com/watch?v=o1Wd3d61qAQ), Gesellschaft für Analytische Philosophie (gap), Noémie McKenzie i Jasmin Ben Amor, 19.09.2017, EN, Niemcy.
 
 Metadane i opisy zweryfikowane, nie odtwarzano nagrań. Licencje kopiowania filmów niepotwierdzone; podano tylko odsyłacze, nie pobierano nagrań ani grafiki. W tym przebiegu nie potwierdzono trafnych materiałów wideo PL/CZ/SK/RU/ZH, nie wymyślano linków. Materiały multimedialne są uzupełniające, odpowiedzi nie zależą od nich.
+
+
+## 🧭 Pracownia filozoficzna: trzy układy terminu średniego w sylogizmie Arystotelesa
+
+### 1. Trzy terminy, nie tylko dwa zdania
+
+Wcześniejsza pracownia poświęcona poprawności argumentu obejmowała m.in. różnicę między potwierdzeniem poprzednika a potwierdzeniem następnika. Na stronie o kwantyfikatorach rozważaliśmy też konwersję pojedynczych zdań. Teraz badamy układ dwóch zdań kategorycznych, które dzielą jeden termin, lecz w których ów termin może pełnić różne funkcje składniowe. To nowy krok: z samej liczby zdań ogólnych i szczegółowych nie wynika jeszcze, czy wskazano właściwe połączenie między trzema klasami.
+
+W *Analitykach pierwszych* I.4–6 Arystoteles systematycznie omawia trzy figury sylogizmu. W pierwszej termin średni występuje jako podmiot jednej przesłanki i orzecznik drugiej; w drugiej jako orzecznik obu; w trzeciej jako podmiot obu. Nie chodzi wyłącznie o położenie wyrazu na kartce, lecz o to, o czym i co w każdym zdaniu rzeczywiście orzeczono. Późniejsza logika posługuje się także czwartą figurą oraz nazwami trybów, których nie przypisujemy wprost Arystotelesowi. W książce źródłem historycznym będą rozdziały I.4–6, a poniższy zapis zbiorowy jest naszą współczesną rekonstrukcją kilku wybranych form.
+
+Oznaczmy przez S podmiot zamierzonego wniosku, przez P jego orzecznik, przez M termin średni, który występuje w obu przesłankach, ale nie we wniosku. Są to wyłącznie etykiety abstrakcyjnych klas fikcyjnych kart graficznych. Używamy A(X,Y) jako skrótu „każde X jest Y”, E(X,Y) jako „żadne X nie jest Y”, I(X,Y) jako „pewne X jest Y”. Litera O oznacza zdanie „pewne X nie jest Y”. Nie utożsamiamy symbolu A z konkretną osobą ani nie wyprowadzamy ocen ludzi z abstrakcyjnych klas.
+
+| Figura | Przesłanka zawierająca P | Przesłanka zawierająca S | Przykład poprawnej postaci |
+|---|---|---|---|
+| I | M–P | S–M | A(M,P), A(S,M) → A(S,P) |
+| II | P–M | S–M | E(P,M), A(S,M) → E(S,P) |
+| III | M–P | M–S | A(M,P), I(M,S) → I(S,P) |
+
+W pierwszej figurze zawieranie się klas może przechodzić przez klasę M; w drugiej M opisuje obie klasy zewnętrzne, więc na przykład wykluczenie jednej i zawieranie drugiej daje rozłączność tych dwóch; w trzeciej wspólna klasa M może dostarczyć konkretnego świadka współwystąpienia S i P. Sama figura nie gwarantuje poprawności dowolnego trybu. Wybór ilości i jakości zdań musi być zgodny z regułami, a wniosek musi zachować rzeczywisty zakres. Uczymy się kilku form, nie zapamiętujemy mechanicznie wszystkich nazw średniowiecznych.
+
+### 2. 🧪 Rozwiązany przykład W — trzy koperty w katalogu plansz
+
+W kopercie pierwszej czytamy A(M,P) i A(S,M). Hipotetyczny katalog zawiera wyłącznie plansze opisane trzema znacznikami; wszystkie karty M są P, a wszystkie S są M. Każda karta S, jeśli istnieje, otrzymuje P przez M. Wniosek ogólny A(S,P) jest poprawny nawet w nowoczesnej interpretacji dopuszczającej pustą klasę S.
+
+W kopercie drugiej pozostają te same dwa znaki A, ale przesłanki mają postać A(P,M) oraz A(S,M). Termin M jest teraz orzecznikiem obu. Katalog X ma kartę x, która ma S i M, lecz nie P, oraz kartę y, która ma P i M, lecz nie S. Obie przesłanki są spełnione, jednak A(S,P) nie zachodzi. W katalogu Y jedna karta z S, P i M wystarcza do spełnienia przesłanek i wniosku. Wniosku nie wyznaczają więc przesłanki, nie twierdzimy jednak, że żaden obiekt S nigdy nie jest P. Prawdziwy w niektórych katalogach rezultat nie uzdrawia formy argumentu.
+
+Koperta trzecia przedstawia A(M,P) oraz I(M,S). Weź kartę, o której mówi druga przesłanka: ma M i S, a pierwsza nakłada na każdą kartę M także P. Wniosek I(S,P) jest konieczny. Gdy do katalogu dodamy inną kartę S poza M i P, przesłanki pozostają prawdziwe, a A(S,P) staje się fałszywe. Można więc uzasadnić istnienie współwystępowania, nie całą relację zawierania.
+
+![Trzy figury: łańcuch M–P i S–M, wspólny orzecznik M oraz wspólny podmiot M; czwarta karta przedstawia kontrmodel](../../figury-sylogizmu-trzy-uklady.svg)
+
+```mermaid
+flowchart TD
+ A["📄 Wpisz S i P z wniosku"] --> B["Znajdź wspólny termin M"]
+ B --> C["Ustal figurę przez role podmiot/orzecznik"]
+ C --> D["Zachowaj ilość i jakość zdań"]
+ D --> E{"Czy możliwy kontrmodel?"}
+ E -->|"Tak"| F["Brak wynikania"]
+ E -->|"Nie, wykazano konieczność"| G["Wniosek tylko w uzasadnionym zakresie"]
+```
+
+Alternatywa: najpierw odczytaj zamierzony wniosek, potem ustal role trzech terminów. Sprawdź, czy podane przesłanki dopuszczają katalog, w którym wniosek nie zachodzi. Jeżeli nie ma takiego katalogu, uzasadnij konieczność, a nie sam brak pomysłu na kontrprzykład.
+
+### 3. ✍️ Pięć stacji samodzielnych
+
+**A. Zmiana figury.** W zestawie pierwszym przesłanki to E(P,M), A(S,M); w drugim A(M,P), A(S,M). W obu zamierzony wniosek dotyczy S i P. (1) Oceń figurę. (2) Zapisz poprawny wniosek. (3) Dlaczego nie można mechanicznie użyć wyniku drugiego zestawu dla pierwszego? Podaj uzasadnienie na kartach z markerami.
+
+**B. Kartonowy świadek.** Zestaw ma E(M,P) oraz I(M,S). (1) Ustal figurę, (2) zapisz wniosek z symbolem O, (3) wskaż, dlaczego nie wolno zastąpić go E(S,P). Ułóż dwie karty: jedna ma M i S bez P, druga S i P bez M. Sprawdź obie przesłanki i mocniejszy wniosek.
+
+**C. Pusta klasa.** Masz A(M,P) i A(M,S). (1) Ustal figurę. (2) Czy w nowoczesnej semantyce dopuszczającej pustą M wynika stąd I(S,P)? (3) Pokaż, jakie jawne dodatkowe założenie wystarczy do uzyskania tego wniosku. To współczesna kontrola założeń egzystencjalnych, nie przypisywanie Arystotelesowi całej nowoczesnej teorii zbiorów.
+
+**D. Przestawione kartki.** Przesłanki A(M,P), I(S,M) wydrukowano odwrotnie: pierwsza linia jest teraz I(S,M). (1) Czy zmienia się figura? (2) Znajdź wniosek. (3) Wyjaśnij różnicę między zamianą kolejności dwóch przesłanek a odwróceniem podmiotu i orzecznika którejś z nich. Nie trzeba zmieniać etykiet S/P dla zamierzonego wniosku.
+
+**E. Zgubiony druk.** Zachowała się A(S,M), a obok fragment zapisu „... P ... M ...”. Nie wiadomo, czy druga kartka głosi A(M,P), czy A(P,M). (1) Przeanalizuj oba jawne warianty. (2) Podaj dla drugiego uporządkowanie znaczników dwóch kart stanowiące kontrmodel. (3) Napisz wniosek o granicy aktualnej informacji zamiast przypisywać utraconemu tekstowi wygodną treść.
+
+### 4. ✅ Klucz i rubryka
+
+- A: II, E(S,P), ponieważ S zawiera się w M, a P z M jest rozłączne. I, A(S,P), ponieważ S zawiera się w M, a M w P. Różnią się również jakością przesłanki pierwszej.
+- B: III, O(S,P), ponieważ świadek I(M,S) nie może być P. Podany zestaw spełnia przesłanki, ale druga karta obala E(S,P).
+- C: III, nie wynika I(S,P) bez dodatkowego egzystencjalnego założenia; M puste daje kontrmodel nawet gdy S i P są rozłączne. Jeżeli jawnie podano co najmniej jedną kartę M, jest ona jednocześnie S i P. Nie przechodzimy w ten sposób do zdania A(S,P).
+- D: I, I(S,P). Kolejność wydruku nie zmienia ról; konwersja pojedynczego zdania jest osobną operacją wymagającą własnych warunków.
+- E: pierwszy wariant to I i A(S,P), drugi II, brak takiego wynikania. Karta x ma S,M bez P, y ma P,M bez S. Obie A z drugiego wariantu zachodzą, wniosek nie. Nieznana przesłanka nie pozwala wybrać figury.
+
+Samoocena: identyfikuję role S/P/M; uzasadniam jeden wniosek ogólny i jeden szczegółowy; buduję konkretny kontrmodel; nie dopisuję istnienia ani utraconego zdania. Gdy brakuje któregoś kroku, wracam do W. To kontrola rozumowania w modelu papierowym, nie ocena osoby, kompetencji prawnej lub przekonań religijnych.
+
+### 5. 🌍 Źródła i interaktywność
+
+- [Arystoteles, *Prior Analytics* I.4–6, tłum. A.J. Jenkinson](https://classics.mit.edu/Aristotle/prior.1.i.html), EN, edycja historyczna w Internet Classics Archive; czytaj kolejno trzy figury.
+- [I.5](https://www.logoslibrary.org/aristotle/prior/105.html) i [I.6](https://www.logoslibrary.org/aristotle/prior/106.html), tekst Jenkinsona, EN, bez powielania chronionych przekładów.
+- [KKK 2468–2469, nauczanie o prawdomówności](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.html). To odrębne nauczanie moralne, nie formalne reguły sylogistyki.
+- [Professor Thorsby, 5.1 Standard Form, Mood, and Figure](https://www.youtube.com/watch?v=0qvjPgLzRdg), 2012, EN, wykład o formie.
+- [Professor Castleberry, Categorical Syllogisms – Mood and Figure](https://www.youtube.com/watch?v=n8vkQW7TtMM), 2020, EN, wykład kursowy.
+- [Krzysztof A. Wieczorek, Kurs logiki, sylogistyka, odc. 08: Diagramy Venna](https://www.youtube.com/watch?v=I7wZag6hkac), kurs nagrany 2015, publikacja ok. 2021, PL; uzupełniająca metoda kontrmodelu graficznego.
+
+Linki zweryfikowano na poziomie publicznego opisu i metadanych; nie odtwarzano materiałów, prawa do kopiowania nie są potwierdzone. Schemat i animacja są autorskie.
+
+[Interaktywna pracownia H5P](../../h5p-01/figury-sylogizmu-trzy-uklady.h5p) zawiera cztery hotspoty, cztery ręcznie przełączane plansze, oryginalną niemą animację i trzy pytania z feedback. Tekst i tabele powyżej są jej dostępnym odpowiednikiem. Pakiet sprawdzono statycznie, bez importu i potwierdzania renderu w Moodle.
