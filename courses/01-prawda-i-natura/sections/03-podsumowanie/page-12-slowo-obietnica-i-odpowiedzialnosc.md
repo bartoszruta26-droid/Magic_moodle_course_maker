@@ -240,3 +240,77 @@ Dostępność publicznych opisów sprawdzono 27.12.2026; nagrań nie odtwarzano,
 | [Promising Against the Evidence #3](https://www.youtube.com/watch?v=4Wo_PcRbx_E) | Wireless Philosophy, Berislav Marušić, 2018, EN | Rozróżnij preferowane stanowisko autora od własnego argumentu. |
 
 Sprawdzono publiczne metadane 26.12.2026. Pełne nagrania, napisy, licencje i odtwarzanie na platformie Moodle nie zostały potwierdzone; filmy są materiałem filozoficznym do krytycznego porównania, nie oficjalnym źródłem nauki Kościoła. Udostępniono wyłącznie odsyłacze, nie pobierano ani nie kopiowano filmów, muzyki, transkryptów czy grafik. Diagram jest autorski. Wykonanie ćwiczeń nie wymaga odtwarzania multimediów, a równoważne teksty znajdują się w bibliografii. Nie zmieniano licencji kursu ani jego formalnych kryteriów; materiał oczekuje na recenzję.
+
+
+## 8. 🌿 Uprzejme współżycie a pochlebstwo: lektura Etyki nikomachejskiej IV.6
+
+**Cel pracowni.** Zrozumieć historyczne rozróżnienie między właściwym postępowaniem w rozmowie a zgodą na wszystko, pochlebstwem dla korzyści i sprzeciwem dla sprzeciwu. Uczymy się wskazywać różne funkcje fikcyjnych komunikatów i ich jawnie zadane racje. Nie oceniamy rzeczywistych relacji, charakteru, motywacji lub wiary ludzi. Nie określamy obowiązków prawnych, nie instruujemy, jak postępować w zagrożeniu. Ćwiczenie nie wymaga odgrywania sytuacji ani zwracania się do rzeczywistej osoby.
+
+### 8.1. 📖 Historyczny argument
+
+W [Etyce nikomachejskiej IV.6, 1126b–1127a](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0086.tlg010.perseus-eng2%3A4/) Arystoteles rozpatruje sposób odnoszenia się do innych w życiu wspólnym, w słowach i czynach. Opisuje skrajności: nadmierną gotowość zadowalania rozmówców za wszelką cenę oraz nieustępliwy, przykry sprzeciw. Omawia dyspozycję pośrednią, której nie nadaje osobnego imienia i która przypomina przyjaźń, ale nie zakłada osobistego uczucia przywiązania. W tekście wyraźnie odróżnia zwykłe przesadne zabieganie o przyjemność innych od postawy nastawionej na pozyskanie dla siebie korzyści przez pochlebstwo.
+
+W tym rozdziale odczytujemy właśnie te odrębne przedmioty oceny, a nie ogólną instrukcję życzliwości. Nie wystarczy określić, że rozmowa była miła lub nieprzyjemna. Potrzebne jest ustalenie, czy zgoda dotyczy słusznej sprawy, czy została zadeklarowana dla samego zadowolenia rozmówcy, czy dla wskazanej korzyści. Nie wystarczy również odnotować sprzeciw: w przedstawionym argumencie sprzeciw może być uzasadniony, jeśli bezwarunkowa zgoda kolidowałaby z dobrem. To historyczny argument o cnocie, nie współczesna technika rozpoznawania prawdziwych zamiarów lub klasyfikowania osób na podstawie ich zachowania. Nie przypisujemy ludziom postaw bez znajomości danych, których nasze ćwiczenie nie gromadzi.
+
+Odrębnie w oficjalnym nauczaniu katolickim [KKK 2480](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html) rozpatruje pochlebstwo, które utwierdza w niewłaściwym postępowaniu. Zakres tego twierdzenia jest moralny, a nie językowo-statystyczny. Nie wolno utożsamić każdego komplementu z pochlebstwem, każdej odmowy z nieżyczliwością ani mierzyć winy człowieka liczbą pochwał. Wzór czterech pól poniżej jest autorskim ćwiczeniem lektury, a nie nowym przepisem Magisterium.
+
+| Pole | Co ustalamy na fikcyjnej karcie? | Czego nie rozstrzyga |
+|---|---|---|
+| T — treść | Co mówi odpowiedź: akceptacja, odmowa lub pytanie | Nie mówi automatycznie, dlaczego ją sformułowano |
+| R — racja | Jaka przyczyna odpowiedzi została jawnie podana w scenariuszu | Nie pozwala odgadywać czyichś motywów |
+| D — dobro | Jak opisany cel odnosi się do prawdziwości i rzetelności wspólnego materiału | Nie wymaga osobistego uczucia |
+| G — granica | Co wynika z karty i czego nie ustalono | Nie klasyfikuje osoby jako cnotliwej lub pozbawionej cnoty |
+
+```mermaid
+flowchart TD
+ T["💬 T: treść odpowiedzi"] --> R["📖 R: jawna racja"]
+ R --> D["🤝 D: określone dobro w zadaniu"]
+ D --> G["📝 G: ograniczony wniosek"]
+```
+
+**Tekstowy odpowiednik:** odczytaj treść wypowiedzi, rozpoznaj jawnie podaną rację, zestaw ją z dobrem określonym w zadaniu, ogranicz wniosek do tych danych. Inna odpowiedź nie oznacza innej wartości osoby.
+
+![Treść, racja, dobro i granica odczytania na czterech kartach](h5p-01/mapa_uprzejmosci_i_racji.svg)
+
+### 8.2. 🧩 Rozwiązany przykład W — trzy reakcje na błędny podpis
+
+Fikcyjna wystawa zawiera rysunek A z prawidłowym tytułem zapisanym w spisie. Na makiecie pojawił się inny tytuł. Karta W1 opisuje odpowiedź „Tak, wszystko jest w porządku”; podana w scenariuszu racja brzmi „chcemy uniknąć jakiejkolwiek nieprzyjemnej reakcji, również gdy podpis jest błędny”. Karta W2 przedstawia identyczną wypowiedź, ale scenariusz wskazuje inną rację: „w naszej umownej grze zależy nam na dodatkowym znaku uznania za udzielenie pochwały”. Karta W3 zawiera odpowiedź „Opis jest czytelny, ale tytuł różni się od spisu; nie można zatwierdzić jego zgodności bez wyjaśnienia”. Podana racja to rzetelność podpisu.
+
+Tablice W1 i W2 są takie same pod względem treści, ale różnią się jawnie zadanymi racjami. W świetle omawianego tekstu pierwsza ilustruje przesadne uleganie dla zadowolenia rozmówcy, druga — pochlebne zabieganie o korzyść. W3 ilustruje, że uprzejmość nie musi polegać na akceptacji błędnego stwierdzenia. W każdym przypadku analizujemy wyłącznie opisany argument. Gdyby nie podano racji W1 i W2, sama jednakowa odpowiedź nie pozwoliłaby rozpoznać różnicy między nimi.
+
+### 8.3. ✍️ Sześć ćwiczeń na papierze
+
+**A. Identyczność wypowiedzi.** Dwie fikcyjne karty mówią „zatwierdzam”. Pierwsza opisuje rację: uzasadniona zgodność ze spisem, druga: chęć pozyskania umownego znaku uznania mimo widocznej niezgodności. Uzupełnij T/R/D/G. Wskaż podobieństwo treści i różnicę zadanych racji. Nie klasyfikuj osób, lecz opisz sposób uzasadnienia w obu scenariuszach.
+
+**B. Różne formy sprzeciwu.** Karta B1: odmowa zatwierdzenia błędnego numeru, ponieważ sprawdzano go ze źródłem. B2: odmowa każdego numeru niezależnie od treści, gdyż scenariusz zakłada sprzeciw dla niego samego. B3: odmowa bez podanego uzasadnienia. Porównaj funkcje wszystkich trzech odpowiedzi; wskaż, w której brakuje kluczowego pola. Uzupełnij dwa własne zdania ograniczone do jawnych racji.
+
+**C. Brak osobistego związku.** W fikcyjnej redakcji jedna karta opisuje poprawne przyjęcie zgłoszenia o błędzie od nieznanego uczestnika projektu; druga mówi o analogicznej poprawce na podstawie zgłoszenia znanego wcześniej. Czy poprawność pierwszej wymaga założenia przyjaźni? Rozpoznaj w tekście Arystotelesa odrębność właściwego współżycia i uczucia osobistego. Nie próbuj ustalać żadnej rzeczywistej relacji.
+
+**D. Komplement a nieprawdziwa aprobata.** Katalog zawiera czytelny układ, ale błędny numer. Zaproponowano dwa krótkie opisy: pierwszy prawdziwie chwali układ i wskazuje błąd numeru, drugi rozciąga pochwałę na wszystkie informacje. Wskaż różnicę zakresu i podaj kontrprzykład dla twierdzenia „każda pochwała jest pochlebstwem”. Nie twórz porady o zachowaniu wobec prawdziwych ludzi.
+
+**E. Niepełna karta.** Na planszy odnotowano jedynie przyjemny ton oraz zgodę na publikację umownego podpisu. Brak jego treści i racji odpowiedzi. Sporządź listę dwóch brakujących informacji. Czy mamy podstawę, aby uznać odpowiedź za właściwą lub pochlebną w sensie historycznego rozróżnienia? Wybierz neutralne sformułowanie ograniczone do zapisu.
+
+**F. Dwa źródła, dwie funkcje.** Karta F1 streszcza argument NE IV.6, F2 oficjalne nauczanie KKK 2480. Karta F3 nazywa autorskie pola T/R/D/G dosłowną regułą obu źródeł. Przypisz źródło, typ twierdzenia oraz brakujące zastrzeżenie. Popraw F3 tak, by wyraźnie rozróżnić historyczny tekst filozoficzny, treść katolickiego nauczania i ćwiczenie.
+
+### 8.4. ✅ Klucz i rubryka
+
+- A: treść jednakowa, racja inna; zgodność ze spisem różni się od uzyskania znaku za bezwarunkową pochwałę, bez wnioskowania o osobie.
+- B: B1 wskazuje rzeczową rację, B2 w scenariuszu sprzeciw niezależny od sprawy, B3 nie pozwala ustalić racji.
+- C: w argumencie IV.6 właściwy stosunek do rozmówcy nie zakłada osobistego przywiązania. W modelu sprawdzamy tylko tekst i rzetelność.
+- D: pierwszy opis odróżnia trafną pochwałę od nieuzasadnionej aprobaty; pochwała rzeczywistej zalety jest kontrprzykładem.
+- E: brakuje treści podpisu i jawnej racji; ton i sama zgoda nie rozstrzygają.
+- F: F1 filozoficzna argumentacja, F2 oficjalne nauczanie, F3 błędne przypisanie. Model T/R/D/G opracowano na potrzeby tej pracowni.
+
+Po 1 punkcie za rozpoznanie jawnej informacji i 1 za uzasadnienie granicy, razem 12 punktów informacyjnych, bez progu kwalifikacyjnego i bez jakiejkolwiek oceny człowieka. Gdy brakuje danych, zapisanie tej granicy jest częścią prawidłowej odpowiedzi.
+
+**🎞️ [Interaktywna mapa H5P](h5p-01/mapa_uprzejmosci_i_racji.h5p):** cztery punkty odkrywania, cztery slajdy, jednorazowa czterofazowa animacja i trzy pytania z feedbackiem. Pełny odpowiednik tekstowy to tabela i A–F. Pakiet zweryfikowano statycznie, bez importu do Moodle i bez potwierdzenia renderu.
+
+### 8.5. 🌍 Źródła i materiały
+
+- Arystoteles, [NE IV.6, Rackham, Perseus](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0086.tlg010.perseus-eng2%3A4/), EN, historyczny przekład; rozpoznaj różnicę między osobistą przyjaźnią i właściwym odnoszeniem się do innych.
+- [Cleveland State University, Section 6: Friendliness](https://pressbooks.ulib.csuohio.edu/nicomacheanethics/chapter/6-friendliness/), EN, cyfrowy materiał dydaktyczny, data nieustalona; zestaw znaczenie skrajności z tekstem.
+- [Gregory B. Sadler, The Virtue of Friendliness, Philosophy Core Concepts](https://www.youtube.com/watch?v=TOxIFw9cL2U), EN, 2013, publiczne metadane wykładu, omówienie pojęć.
+- [Professor Thorsby, Aristotle's Nicomachean Ethics Book IV](https://www.youtube.com/watch?v=aykP1EWzJEY), EN, 2017, publiczna metadana wykładu; kontekst księgi.
+- [Watykan, KKK 2480](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), EN, oficjalne nauczanie, odrębna perspektywa moralna.
+
+Linki i publiczne metadane zweryfikowano 28.12.2026. Nie odtwarzano materiałów ani nie kopiowano chronionych nagrań. Publiczny link nie stanowi licencji. Własne grafiki i animacja; brak trafnego potwierdzonego materiału w innych językach nie jest powodem do wstawiania przypadkowego odsyłacza.
