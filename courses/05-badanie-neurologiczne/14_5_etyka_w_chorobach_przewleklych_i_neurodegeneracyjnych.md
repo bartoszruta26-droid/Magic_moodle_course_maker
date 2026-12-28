@@ -969,6 +969,8 @@ Kobieta w wieku 44 lat, z postępującą niesprawnością, nadal pracuje zdalnie
 
 ## 22. Warsztat praktyczny i stacje OSCE
 
+W ramach kursu stacje są analizą fikcyjnych kart i wypowiedzi. Nie przeprowadza się badań, nie odgrywa rzeczywistych decyzji medycznych, nie tworzy dokumentu woli i nie kwalifikuje żadnej osoby do interwencji. Ocena dotyczy rozpoznania ról, właściwego źródła i granic wnioskowania.
+
 ### Stacja 1. Rozmowa o planowaniu opieki
 
 **Cel:** sprawdzenie umiejętności rozpoczęcia rozmowy o wartościach i celach bez narzucania decyzji.
@@ -1235,3 +1237,22 @@ Rzetelna praktyka neurologiczna łączy prawdę o rokowaniu z pokorą wobec niep
 - EAPC – europejskie materiały dotyczące opieki paliatywnej: https://www.eapcnet.eu/
 - Rzecznik Praw Pacjenta – standardy postępowania w okresie kończącego się życia: https://www.gov.pl/web/rpp/terapie-medyczne-w-okresie-konczacego-sie-zycia--standardy-opracowane-przez-ekspertow-i-rzecznika-praw-pacjenta
 
+
+## 30. Pracownia dokumentacyjna: możliwość rozmowy i ponowny przegląd planu
+
+Standard jakości NICE QS184 dotyczący osób z otępieniem (s. 17) odnosi się do zapewniania możliwości rozmowy o planowaniu przyszłej opieki na wczesnym etapie i w toku dalszych przeglądów. Wskazuje jako podstawę zalecenia NG97 1.1.12–1.1.13. W połączeniu z NG97 1.1.1–1.1.2 dotyczącymi własnej wypowiedzi osoby i dostosowania komunikacji pozwala to odróżnić możliwość udziału od uczestnictwa oraz od uzgodnienia decyzji. Nie chodzi o obowiązkowe uzyskanie określonej deklaracji. Angielskie instytucje i instrumenty prawne nie mogą być automatycznie przenoszone do polskiego porządku. W tym kursie ćwiczenie nie tworzy ani nie potwierdza skuteczności prawnej żadnego oświadczenia.
+
+Na stanowisku uczestnik analizuje wyłącznie fikcyjną dokumentację, w tym dwie metryki tego samego planu. Zaznacza, czy osobie przedstawiono możliwość rozmowy, jaki sposób komunikacji był dostępny, czy odnotowano jej własne słowa i jaki temat przekazano właściwemu zespołowi. Nie ocenia zdolności uczestników ani nie rozstrzyga o przyszłych interwencjach. Nie należy traktować niegotowości do rozmowy jako braku wartości, braku współpracy lub zgody na decyzję innej osoby.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| EP1 | Osoba odmawia udziału w rozmowie w danym dniu. | Rozróżnić ofertę od udziału; uszanować decyzję i ustalić możliwość późniejszego wsparcia. |
+| EP2 | Wcześniejszy zapis i późniejsza wypowiedź różnią się. | Zachować metrykę obu, przekazać potrzebę właściwego przeglądu. |
+| EP3 | Dokumentacja zawiera opinię opiekuna jako rzekome słowa osoby. | Sprostować pochodzenie informacji i umożliwić wypowiedź osoby. |
+| EP4 | Komunikat jest tylko ustny, choć w modelu osoba preferuje tekst. | Wskazać odpowiednie wsparcie; nie oceniać zdolności na podstawie bariery. |
+| EP5 | Zapisano ofertę rozmowy, ale nie wiadomo, czy doszło do przeglądu. | Rozdzielić oba statusy bez domniemania. |
+| EP6 | W scenariuszu podczas rozmowy występuje ciężkie nagłe pogorszenie. | W realnym zagrożeniu natychmiast wezwać właściwą pomoc 112/999, nie czekać na uzupełnienie planu. |
+
+W 20 fikcyjnych rekordach 16 dokumentuje ofertę rozmowy, a 11 z tych 16 zawiera rzeczywisty zapis jej przebiegu. Udział zarejestrowanych ofert: 80%, zapis rozmowy wśród ofert: 68,75%, w całym zbiorze: 55%. To procesowe miary dokumentacji, nie ocena woli ani skuteczności opieki. Brak zapisu nie oznacza odmowy. [H5P: cztery pola planowania opieki](h5p/14_05_cztery_pola_planowania_opieki.h5p) — numerowana klikalna plansza, cztery wybierane obrazy, autorski GIF 3,2 s i trzy pytania; abstrakcyjna infografika, alternatywa tekstowa: tabela EP1–EP6. Pakiet content-only, renderowanie i import otwarte.
+
+Źródła uzupełniające: [NICE QS184, s. 17](https://www.nice.org.uk/guidance/qs184/resources/dementia-pdf-75545721373381#page=17) oraz [NICE NG97, s. 11](https://www.nice.org.uk/guidance/ng97/resources/dementia-assessment-management-and-support-for-people-living-withdementia-and-their-carers-pdf-1837760199109#page=11), EN, odczyt 28.12.2026, zwykłe odsyłacze bez reprodukcji dokumentów. Niezależna recenzja neurologiczna, prawna i etyczna oraz Moodle otwarte.

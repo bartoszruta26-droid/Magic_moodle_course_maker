@@ -1121,6 +1121,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Obciążenie opiekuna
 
 ### 14.5. Etyka w chorobach przewlekłych i neurodegeneracyjnych
+- [Rozdział i pracownia przeglądu planu opieki](14_5_etyka_w_chorobach_przewleklych_i_neurodegeneracyjnych.md) · [H5P do pilotażu](h5p/14_05_cztery_pola_planowania_opieki.h5p)
 - Planowanie opieki z wyprzedzeniem
 - Jakość życia i cele leczenia
 - Utrata samodzielności
