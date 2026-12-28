@@ -131,3 +131,22 @@ Przygotuj makietę czterech przycisków mapy z widocznymi etykietami i hipotetyc
 | Q24 | Test przeprowadzono w makiecie, a nie odtwarzaczu. | Pozostawić rzeczywisty wynik PENDING. |
 
 W przyszłym pilotażu należy osobno zanotować widoczną etykietę, nazwę odczytaną, rolę, stan, metodę interakcji i wynik dla każdego pola. Sprawdzić powrót z opisu, ponowienie i komunikaty po odpowiedzi. Nie wymaga to zbierania danych uczestników ani zmiany ocen. Oba pakiety zachowano bez zmian, a rzeczywisty test odtwarzacza nadal ma status PENDING. Źródła EN odczytano 28.12.2026.
+
+## Warsztat: kolejność fokusu, wyjście z mapy i powrót do zadania
+
+[WCAG 2.2, 2.4.3 – Focus Order](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html) wymaga, aby kolejność przemieszczania fokusu zachowywała znaczenie i możliwość obsługi. Nie musi być ona identyczna z rozmieszczeniem ikon na płaszczyźnie. Użytkownik powinien móc zrozumieć, w jakim miejscu znajduje się w ćwiczeniu i jak przejść dalej. [WCAG 2.1, 2.1.2 – No Keyboard Trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap) dotyczy możliwości opuszczenia elementu za pomocą klawiatury. W oknie rzeczywiście modalnym utrzymanie fokusu wewnątrz może być właściwe, jeśli istnieje dostępny sposób zamknięcia; [WAI-ARIA APG, Dialog (Modal)](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) opisuje powrót fokusu do elementu otwierającego lub do logicznego kolejnego miejsca. Nie zakładamy, że każdy hotspot H5P używa właśnie dialogu modalnego; należy rozpoznać rzeczywiste zachowanie odtwarzacza.
+
+### Stacja F. Scenariusz przejścia bez wskaźnika
+
+Prowadzący przekazuje papierowy model czterech pól i przycisku „Dalej”. Uczestnik odczytuje planowaną kolejność, zaznacza otwarcie opisu i drogę powrotu. Druga osoba odgrywa fikcyjny rejestr zdarzeń: wejście, wybór, odczyt, zamknięcie, ponowienie. Nie rejestrujemy rzeczywistych danych uczestników ani nie twierdzimy, że makieta dowodzi działania H5P.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| Q25 | Fokus przechodzi kolejno przez elementy niezależnie od ich logicznej funkcji. | Sprawdzić zachowanie sensu i możliwości wykonania zadania. |
+| Q26 | W otwartym opisie nie można dotrzeć do funkcji wyjścia klawiaturą. | Zarejestrować podejrzenie pułapki klawiaturowej. |
+| Q27 | Dialog zamknięto, ale fokus zniknął. | Zweryfikować logiczne odtworzenie miejsca pracy. |
+| Q28 | Użytkownik przechodzi do następnego zadania, pomijając dostępne objaśnienie. | Sprawdzić, czy uzasadnienie było rzeczywiście dostępne do odczytu. |
+| Q29 | Kolejność różni się od układu ikon, ale pozostaje logiczna. | Nie oceniać samej różnicy układu jako błędu. |
+| Q30 | Test wykonano wyłącznie wskaźnikiem lub na kartce. | Oznaczyć brak próby klawiatury w odtwarzaczu. |
+
+W przyszłym pilotażu wykonaj odrębne przejścia dla czterech pól mapy oraz dla pytań obu pakietów. Rejestruj faktyczny punkt fokusu przed i po działaniu, sposób wyjścia, możliwość cofnięcia i zaobserwowany wynik. Jeżeli w fikcyjnym modelu z czterech pól trzy pozwalają na powrót do właściwego miejsca, odsetek to 75%, nie wynik zgodności WCAG. Pojedyncza pułapka nadal wymaga naprawy. Oba H5P pozostają bez zmian, test odtwarzacza PENDING. Źródła EN odczytano 28.12.2026.
