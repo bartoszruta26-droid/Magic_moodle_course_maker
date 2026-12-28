@@ -292,3 +292,65 @@ Pięć działań, opcjonalne punkty, powrót i jawne wyjaśnienia. Przejście wy
 - [Vatican News – Leon XIV do prawników: pamiętać o prawie naturalnym](https://www.vaticannews.va/pl/papiez/news/2026-12/leon-xiv-unidroit-przemowienie-prawo-miedzynarodowe-rozwoj.html), Polska, polski, grudzień 2026; aktualna relacja, nie sam dokument prawny. 
 
 Porównaj opis stałości zasad z wyjaśnieniem ich stosowania, a następnie wskaż, które źródło przedstawia stanowisko filozofa, które oficjalne nauczanie, które komentarz. Publiczne metadane odsyłaczy sprawdzono 26.12.2026. Filmów nie odtwarzano, nie kopiujemy obrazu, nagrań, przekładów ani muzyki. Status licencji na reprodukcję niepotwierdzony. 
+
+## Pracownia źródłowa: norma pozytywna, norma negatywna i chwila działania
+
+### 1. 📖 Dwa rodzaje sformułowania w *Veritatis splendor* 52
+
+W poprzedniej pracowni odróżnialiśmy zmianę zasady od zmiany okoliczności i od zmiany naszej wiedzy. Teraz przedmiotem jest bardziej szczegółowy problem lektury dokumentu: różnica między powszechnością zobowiązania moralnego a wymaganiem wykonania jednej określonej czynności w każdej chwili. W nr 52 encykliki Jana Pawła II *Veritatis splendor* (6 sierpnia 1993 r.) przedstawiono rozróżnienie pozytywnych i negatywnych przykazań prawa moralnego. Pozytywne przykazania wyznaczające dobro zachowują powszechność; nie oznacza to, że każda konkretna postać działania jest do wykonania w każdym momencie niezależnie od sytuacji. Negatywne normy prawa moralnego, o których mówi dokument w kontekście moralnie niedopuszczalnych przedmiotów wyboru, mają natomiast charakter bezwyjątkowy. Nr 52 zaznacza też, że nie czyni to zakazów ważniejszymi od pozytywnego zobowiązania do czynienia dobra. To parafraza konkretnego miejsca oficjalnego nauczania katolickiego, nie własna klasyfikacja rzeczywistych zachowań.
+
+W tradycji Tomasza z Akwinu znaleźć można rozważania o właściwym zastosowaniu pozytywnych przykazań w określonych warunkach, m.in. ST II–II q.33 a.2, w historycznym kontekście upomnienia braterskiego. Nie przenosimy tego tekstu na instruowanie uczestników, jak mają upominać inne osoby. Interesuje nas zakres zobowiązania w kontekście argumentacji. Nie tworzymy listy zakazów lub nakazów ani nie oceniamy sumienia, odpowiedzialności moralnej, statusu lub sytuacji życiowej osób.  
+
+Nie utożsamiaj gramatycznej postaci zdania przeczącego z zakresem absolutnych norm moralnych omawianych przez encyklikę. Wypowiedź organizacyjna „nie drukuje się materiału po godzinie przyjętej w fikcyjnym regulaminie” może mieć bardzo wąski zakres. Wyraz „nie” nie nadaje jej rangi doktrynalnej ani niezmienności. Odwrotnie, przykazanie wyrażające pozytywne dobro nie staje się dowolne tylko dlatego, że konkretne warunki jego realizacji wymagają rozpoznania. Rozróżniamy treść normy, rodzaj przedmiotu jej zastosowania i jawnie określone warunki, zamiast wnioskować o jej randze z formy jednego zdania. Nie jest to wskazówka dotycząca prawa państwowego lub kanonicznego.
+
+### 2. 🧩 Rozwiązany przykład W — papierowa wystawa czterech przedziałów
+
+Wyobraź sobie fikcyjny katalog czterech pól oznaczonych A, B, C i D. Istnieją dwa z góry zdefiniowane wymagania modelowe, które nie są przykazaniami religijnymi. Wymaganie P określa, że w polu, w którym umieszczono znak W, powinien widnieć dopisany znak K. Wymaganie N mówi, że znak X nie występuje w żadnym z czterech pól. Tylko w naszym modelu N ma taką dziedzinę. Nie jest przykładem rzeczywistej moralnej normy absolutnej.
+
+| Pole | W | K | X |
+|---|---|---|---|
+| A | tak | tak | nie |
+| B | nie | nie | nie |
+| C | tak | nie | nie |
+| D | nie | nie | tak |
+
+P należy sprawdzić w polach A i C. A zawiera wymagany K, C go nie zawiera. W B i D brak W, więc nie wyprowadzamy wymogu K z P dla tych pól. To nie znaczy, że skasowano P. N oceniamy w każdym polu; w D odnotowano X, którego N wyklucza. Wersja poprawna względem obu przyjętych reguł musi uwzględniać również N, a nie tylko uzupełnić brakujące K. Nie zastępujemy jednej reguły drugą, a status stosowania P nie wynika z tego, czy K został już wpisany.
+
+W alternatywnej edycji E2 znak W dodano również do pola B. Wtedy zakres stosowania P zmienia się zgodnie z jej niezmienioną treścią: trzeba uwzględnić B. Nie jest to samo przejście, co dopisanie wyjątku do treści N. W obu przypadkach analizujemy fikcyjne reguły, nie konkretne obowiązki moralne. Przykład obrazuje różnicę między zakresem reguły a warunkiem wykonania wpisu; nie odtwarza całej argumentacji encykliki.
+
+![Cztery pola A–D oraz dwie odrębne reguły. P dotyczy pól z W, N dotyczy całej jawnej dziedziny czterech pól.](norma-pozytywna-negatywna-zakres.svg)
+
+```mermaid
+flowchart TD
+ D["Dziedzina A B C D"] --> P["P: pola z W wymagają K"]
+ D --> N["N: X wykluczony w każdym polu"]
+ P --> C["Brak K w C"]
+ N --> X["X w D"]
+```
+
+Alternatywa: P jest regułą podaną dla całego katalogu, lecz wymaga konkretnego wpisu tylko w polach z W. N wyklucza X w całej zadanej dziedzinie. W C brakuje K, w D jest X. Są to dwa różne braki względem dwóch jawnych reguł.
+
+### 3. ✍️ Cztery stacje papierowe
+
+**A. Zmiana chwili lub warunku.** W wersji A1 znak W występuje tylko w A i C; w A2 również w B. K znajduje się wyłącznie w A. a) Podaj zakres konkretnego wymagania P w obu wersjach. b) Wskaż wszystkie pola z brakiem K względem P. c) Czy zmieniono treść P, czy tylko układ znaków? Uzasadnij.
+
+**B. Pusta dziedzina warunku.** W wersji B1 żadne z pól nie zawiera W. Żadne nie zawiera K, ale w C jest X. a) Czy z P wynika brakujący wpis K w którymś polu? b) Czy spełnienie P rozstrzyga o spełnieniu N? c) Popraw fikcyjny podpis „skoro w żadnym polu nie wymagano K, wszystkie reguły przestały obowiązywać”.
+
+**C. Gramatyka a dziedzina.** Nowa reguła R mówi „nie umieszczaj litery T w polu B”; N wyklucza X we wszystkich czterech polach. a) Czy oba zapisy mają tę samą dziedzinę, mimo przeczącej postaci? b) Dopisz w fikcyjnym katalogu literę T w A. Czy narusza to R w tej umownej dziedzinie? c) Wyjaśnij, dlaczego samo słowo „nie” nie ustanawia powszechności normy moralnej lub prawa.
+
+**D. Odczytanie rangi źródła.** Karta D1 parafrazuje *Veritatis splendor* 52: powszechność pozytywnych przykazań nie oznacza wykonania jednej konkretnej czynności w każdym czasie, a negatywne normy moralne opisane w tym miejscu mają zakres bezwyjątkowy. D2 zapisuje P w katalogu. D3 twierdzi, że P przypisano randze oficjalnej normy moralnej. a) Oznacz źródło D1 i status D2. b) Wyjaśnij błąd D3. c) Napisz dwa zdania, które zachowują różnicę między lekturą oficjalnego źródła a analizą autorskiego modelu.
+
+**Klucz:** A: P wymaga K w A,C, potem A,B,C; braki odpowiednio C i B,C. Reguła się nie zmienia. B: nie występuje warunek W, więc wykonanie K nie jest wymagane przez P; N niespełnione w C. Reguły pozostają przyjęte. C: R ma węższy zakres (B), T w A nie narusza tak sformułowanego R, gramatyka nie rozstrzyga rangi rzeczywistej normy. D: D1 to parafraza oficjalnego dokumentu, D2 fikcyjna reguła, D3 pomieszanie zakresów. Z ćwiczenia nie wynika stanowisko o konkretnej powinności osoby.
+
+**Samokontrola:** rozróżniam powszechność reguły i warunek jej konkretnego wykonania; nie utożsamiam braku warunku z uchyleniem reguły; nie przenoszę formy gramatycznej na rangę normy; odróżniam historyczną argumentację, oficjalne nauczanie i autorską ilustrację. W razie trudności wróć do W.
+
+### 4. 🌍 Źródła i interaktywność
+
+- Jan Paweł II, [*Veritatis splendor*, nr 52](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html), 6.08.1993, PL. Oficjalny tekst, własna parafraza bez kopiowania.
+- Tomasz z Akwinu, [ST II–II q.33 a.2](https://www.newadvent.org/summa/3033.htm), EN, historyczna argumentacja o czasie właściwym dla czynności, nie współczesna instrukcja postępowania.
+- [Fundamentos de la moral cristiana](https://www.youtube.com/watch?v=yArZLRsAmtc), J. I. Munilla, Diócesis de Orihuela-Alicante, ES, 2023, kontekst encykliki.
+- [Moral Conscience](https://www.youtube.com/watch?v=cSBwKv7Ukew), ten sam cykl diecezjalny, ES według opisu serii, 2024; różne zagadnienie z kontekstu nauczania.
+- [On Veritatis Splendor](https://www.catholicthinkers.org/on-veritatis-splendor), EN, Catholic Thinkers, autor i data wymagają potwierdzenia w pełnym opisie; publiczne informacje o wykładach, pełny dostęp może wymagać konta.
+
+Nagrania zweryfikowano wyłącznie na poziomie publicznych opisów; nie kopiowano materiałów ani nie potwierdzono licencji reprodukcji. [H5P: zakres i wykonanie](h5p/norma-pozytywna-negatywna-zakres.h5p) zawiera cztery hotspoty, cztery ręcznie przełączane fazy, własny niemy GIF (4 klatki po 1,8 sekundy), trzy pytania i feedback. Wersja tekstowa to W i stacje z kluczem. Weryfikacja statyczna bez importu do Moodle lub weryfikacji renderowania.
+

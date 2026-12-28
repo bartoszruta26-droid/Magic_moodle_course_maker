@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img">
+<title>Zakres reguły i warunek wykonania</title>
+<desc>P wymaga K w polach zawierających W, A i C. N wyklucza X w każdym polu. W C brakuje K, w D jest X. Dodanie W w B zmienia zakres wykonania, nie regułę P.</desc>
+<rect width="800" height="420" fill="#f3f6fa"/>
+<text x="34" y="40" font-family="sans-serif" font-size="24" font-weight="bold" fill="#172f47">Dwie umowne reguły i cztery pola</text>
+<g font-family="sans-serif" font-size="19" fill="#172f47">
+<rect x="34" y="64" width="350" height="144" rx="12" fill="#dbeafe" stroke="#1b4c85"/>
+<text x="50" y="94" font-weight="bold">P · WARUNEK W</text>
+<text x="50" y="124">A: W i K</text>
+<text x="50" y="154">C: W, brak K</text>
+<text x="50" y="184">W polu z W wymagane K</text>
+<rect x="416" y="64" width="350" height="144" rx="12" fill="#fef3c7" stroke="#915718"/>
+<text x="432" y="94" font-weight="bold">N · CAŁA DZIEDZINA</text>
+<text x="432" y="124">A · B · C · D</text>
+<text x="432" y="154">X wykluczony</text>
+<text x="432" y="184">W D wpisano X</text>
+<rect x="34" y="232" width="350" height="144" rx="12" fill="#dcfce7" stroke="#1c6543"/>
+<text x="50" y="262" font-weight="bold">C · RÓŻNE BRAKI</text>
+<text x="50" y="292">C: brak K względem P</text>
+<text x="50" y="322">D: X względem N</text>
+<text x="50" y="352">Oddzielne pola kontroli</text>
+<rect x="416" y="232" width="350" height="144" rx="12" fill="#ede9fe" stroke="#5b419b"/>
+<text x="432" y="262" font-weight="bold">E · NOWA EDYCJA</text>
+<text x="432" y="292">Dodano W w polu B</text>
+<text x="432" y="322">P: A · B · C</text>
+<text x="432" y="352">Treść P nie uległa zmianie</text>
+</g>
+<text x="34" y="405" font-family="sans-serif" font-size="17" fill="#172f47">Model znaków — nie poradnik moralny lub prawny.</text>
+</svg>
