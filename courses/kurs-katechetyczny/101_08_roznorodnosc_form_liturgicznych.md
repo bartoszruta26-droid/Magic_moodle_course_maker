@@ -180,6 +180,25 @@ Fikcyjna karta opisuje osobę, która chce dowiedzieć się więcej o liturgii i
 
 W 16 modelowych kartach 12 wskazuje tradycję, 11 rozróżnia udział i funkcję, 9 zawiera oba elementy. Oba: 9/16 = 56,25%; co najmniej jedno: 14/16 = 87,5%; dwie karty nie spełniają żadnego warunku. Jest to ocena kompletności materiału dydaktycznego, a nie pomiar uczestnictwa w liturgii. Po dwa punkty za przypadki RL25–30, cztery za obliczenia oraz nazwanie ograniczenia. Dotychczasowy H5P pozostaje powiązany z warsztatem, bez zmian manifestu lub pliku. Recenzja teologiczna i kanonistyczna pozostaje otwarta.
 
+## 10. Pracownia G — różnorodność kulturowa i granice adaptacji
+
+[KKK 1204–1206][13] odróżnia niezmienny wymiar liturgii, ustanowiony przez Boga i strzeżony przez Kościół, od elementów, które mogą podlegać właściwie rozeznanym zmianom. Uwzględnienie kultury nie oznacza dowolności ani upoważnienia pojedynczej osoby do zmiany liturgii. Różne formy wyrazu mogą służyć wspólnemu misterium bez zniesienia jedności wiary i komunii. Uczący się powinien rozumieć to rozróżnienie, ale nie rozstrzygać samodzielnie, jakie czynności wolno zmieniać w konkretnej celebracji.
+
+### Stacja G1. Analiza trzech rodzajów materiałów
+
+Przygotuj trzy kartoniki: „opis historyczny”, „propozycja dydaktyczna” oraz „oficjalna norma”. Przyporządkuj im wymyślone dokumenty. Każdy opisz za pomocą autora instytucjonalnego, daty, zakresu i podstawy oceny. Jeżeli nie wskazano normy dotyczącej danego zwyczaju, zapisz, że nie potrafisz rozstrzygnąć jego formalnego statusu. W ćwiczeniu nie wykonuje się obrzędów, nie wydaje upoważnień i nie ocenia realnych wspólnot.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| RL31 | Opis zwyczaju regionu nie zawiera normy ani daty. | Traktować jako opis; nie wnioskować o zatwierdzeniu. |
+| RL32 | Autor podręcznika proponuje zmianę tekstu księgi liturgicznej. | Odróżnić propozycję od kompetentnie przyjętej normy. |
+| RL33 | Wariant językowy uznano za odrębny obrządek tylko ze względu na język. | Sprawdzić tradycję i właściwe źródło; nazwa języka nie rozstrzyga. |
+| RL34 | Tekst przypisuje autorowi katechezy władzę ustalania form liturgii. | Skorygować przypisanie kompetencji; katecheza nie ustanawia normy. |
+| RL35 | Uczestnika oceniono według jego preferencji estetycznej. | Oceniać znajomość rozróżnień, nie osobiste upodobania. |
+| RL36 | Dwa dokumenty dotyczą różnych tradycji i zakresów. | Porównać zakresy i nie przenosić automatycznie norm. |
+
+W modelowym zestawie dziewięciu opisów cztery zawierają źródło oficjalne, trzy wyłącznie świadectwo historyczne, dwa nie wskazują źródła. Kompletność pola źródłowego: 7/9 ≈ 77,8%; udział dokumentów oficjalnych: 4/9 ≈ 44,4%. Nie oznacza to odsetka prawowitych praktyk. Po dwa punkty za karty, cztery za rachunek i wyjaśnienie ograniczeń. Dotychczasowy H5P pozostaje powiązany, a ćwiczenie ma postać alternatywy tekstowej.
+
 ## Źródła
 
 1. KKK. [Liturgical Diversity and the Unity of the Mystery](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2.html), 1200–1209, EN.
@@ -202,4 +221,8 @@ W 16 modelowych kartach 12 wskazuje tradycję, 11 rozróżnia udział i funkcję
 [11]: https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1.html
 [12]: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html
 
-Źródła odczytano 27.12.2026; odsyłacze bez reprodukcji materiałów źródłowych.
+13. Katechizm Kościoła Katolickiego. [Liturgical Diversity and the Unity of the Mystery][13], 1204–1206, EN.
+
+[13]: https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2.html
+
+Źródła odczytano 28.12.2026; odsyłacze bez reprodukcji materiałów źródłowych.
