@@ -66,7 +66,26 @@ Badanie Martina i wsp. [7] nad HOS w populacji po artroskopii biodra dostarcza i
 
 ## 6. Pracownia D. Mianowniki i brak danych
 
-W publikacji [7] odsetek odpowiedzi wynosi 116/337 ≈ 34,4%, a udział analizowanych przypadków 107/337 ≈ 31,8%. To różne mianowniki interpretacyjne wobec wszystkich adresatów, nie skuteczność interwencji. W niezależnym przykładzie fikcyjnym 30 opisów zawiera 26 obliczalnych wyników domeny A i 19 domeny B; oba wyniki istnieją dla 17. Oba: 17; tylko A: 9; tylko B: 2; brak obu: 2. Uczestnik przygotowuje notatkę z liczebnością, wersją narzędzia, przyczyną luki (jeśli znana) i granicą porównania. Nie wypełniamy formularza na osobie, nie wykonujemy badania. Oceniana jest poprawność metodologiczna notatki. Dotychczasowy H5P pozostaje powiązany.
+W publikacji [7] odsetek odpowiedzi wynosi 116/337 ≈ 34,4%, a udział analizowanych przypadków 107/337 ≈ 31,8%. Mianownik jest wspólny (337 adresatów), lecz liczniki opisują odrębne etapy przepływu. Żaden odsetek nie mierzy skuteczności interwencji. W niezależnym przykładzie fikcyjnym 30 opisów zawiera 26 obliczalnych wyników domeny A i 19 domeny B; oba wyniki istnieją dla 17. Oba: 17; tylko A: 9; tylko B: 2; brak obu: 2. Uczestnik przygotowuje notatkę z liczebnością, wersją narzędzia, przyczyną luki (jeśli znana) i granicą porównania. Nie wypełniamy formularza na osobie, nie wykonujemy badania. Oceniana jest poprawność metodologiczna notatki. Dotychczasowy H5P pozostaje powiązany.
+
+## 7. Pracownia E. Dolegliwość biodra a zmiana radiologiczna
+
+Kim i wsp. [8] w analizie dwóch kohort populacyjnych sprawdzili zgodność częstego bólu biodra z cechami choroby zwyrodnieniowej w radiogramie. W kohorcie Framingham oceniono 1850 bioder u 946 osób. Udział bioder spełniających radiologiczne kryterium wśród bioder z częstym bólem wyniósł 15,6%, zaś udział bioder z częstym bólem wśród bioder spełniających kryterium radiologiczne 20,7%. To dwa warunkowe odsetki o innych mianownikach. Nie oznaczają odpowiednio prawdopodobieństwa konkretnej etiologii u każdego pacjenta i nie można ich bezpośrednio odnosić do wszystkich populacji reumatologicznych. W szczególności nie należy bagatelizować zgłoszeń bólu ze względu na brak typowej cechy obrazowej, ani traktować zmiany radiologicznej jako automatycznego wyjaśnienia dolegliwości.
+
+### Stacja E1. Dwie relacje i dwa wyniki
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| B13 | W badaniu analizowano biodra, a odsetek opisano jako odsetek osób. | Odtworzyć jednostkę analizy i związek między dwiema stronami osoby. |
+| B14 | Udział zmian wśród bolesnych bioder zamieniono z udziałem bólu wśród bioder ze zmianami. | Zapisać warunek oraz właściwy mianownik. |
+| B15 | Brak typowej cechy w RTG uznano za dowód braku dolegliwości. | Zachować relację osoby i zakres wyniku dodatkowego. |
+| B16 | Zmianę obrazową uznano za jedyną przyczynę objawów. | Oddzielić dane i hipotezę; właściwą ocenę podejmuje specjalista. |
+| B17 | Odsetek z kohorty populacyjnej bez zastrzeżeń zastosowano do oddziału specjalistycznego. | Uwzględnić dobór próby i definicję wyniku. |
+| B18 | W modelu ocenę obrazu przedłożono nad pilną pomoc przy ciężkim pogorszeniu. | Nie opóźniać pomocy; przy bezpośrednim zagrożeniu natychmiast wezwać 112/999. |
+
+### Stacja E2. Rachunek modelowych pól
+
+W całkowicie fikcyjnej tablicy jest 100 rekordów oznaczonych kodami P i R. 40 ma kod P, 25 kod R, 10 oba. Warunkowo R wśród P: 10/40 = 25%; P wśród R: 10/25 = 40%. Oba wyniki są matematycznie poprawne, ale nie są zamienne. Nie opisują żadnej choroby. Uczestnik przygotowuje neutralną informację wyraźnie oddzielającą zgłoszenia i dokumenty. Nie wykonuje testów ani nie interpretuje zdjęć klinicznych. Dotychczasowy H5P pozostaje powiązany.
 
 ## Bibliografia
 
@@ -78,5 +97,7 @@ W publikacji [7] odsetek odpowiedzi wynosi 116/337 ≈ 34,4%, a udział analizow
 
 6. Naal FD, Impellizzeri FM, von Eisenhart-Rothe R, Mannion AF, Leunig M. Reproducibility, validity, and responsiveness of the hip outcome score in patients with end-stage hip osteoarthritis. Arthritis Care Res (Hoboken). 2012;64:1770–5. doi:10.1002/acr.21746. [PubMed](https://pubmed.ncbi.nlm.nih.gov/22674843/), EN, abstrakt.
 7. Martin RL, Philippon MJ. Evidence of validity for the hip outcome score in hip arthroscopy. Arthroscopy. 2007;23:822–6. doi:10.1016/j.arthro.2007.02.004. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17681202/), EN, abstrakt i informacja o erratum; odsyłacz, nie reprodukowano formularzy ani pełnego tekstu.
+
+8. Kim C, Nevitt MC, Niu J i wsp. Association of hip pain with radiographic evidence of hip osteoarthritis: diagnostic test study. BMJ. 2015;351:h5983. doi:10.1136/bmj.h5983. [PubMed](https://pubmed.ncbi.nlm.nih.gov/26631296/), [BMJ](https://www.bmj.com/content/351/bmj.h5983), EN, CC BY-NC; odsyłacze bez reprodukcji tabel i obrazów.
 
 Źródła odczytano 28.12.2026. Cel 2500–3500 słów; niezależna recenzja kliniczna i test Moodle pozostają otwarte.
