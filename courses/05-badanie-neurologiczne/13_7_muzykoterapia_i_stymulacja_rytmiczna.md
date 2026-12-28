@@ -1157,29 +1157,29 @@ Niedokładne opisy utrudniają porównywanie badań i odtwarzanie interwencji [9
 
 ### Stacja 1. Dobór RAS do chodu
 
-**Zadanie:** przeprowadź krótką kwalifikację do próby rytmicznej stymulacji słuchowej u pacjenta z chorobą Parkinsona.
+**Zadanie:** przeanalizuj fikcyjny raport specjalisty; bez kwalifikowania rzeczywistej osoby i wykonywania próby.
 
 **Oceniane elementy:**
 - zebranie informacji o upadkach i freezing;
 - ocena bezpieczeństwa;
-- pomiar kadencji wyjściowej;
-- wyjaśnienie relacji uderzenia do kroku;
-- dobór prostego pulsu;
-- asekuracja;
-- ocena wyniku i przerwanie przy pogorszeniu.
+- wskazanie podanej w raporcie kadencji wyjściowej;
+- wskazanie warunku pomiaru;
+- identyfikacja brakujących informacji;
+- ocena, czy raport uwzględnia bezpieczeństwo;
+- rozpoznanie opisanych sygnałów pogorszenia.
 
 **Błąd krytyczny:** zwiększanie tempa mimo pogorszenia stabilności lub ignorowanie objawów alarmowych.
 
 ### Stacja 2. Muzyka i ćwiczenie kończyny górnej
 
-**Zadanie:** zaplanuj zadanie instrumentalne dla pacjenta po udarze.
+**Zadanie:** przeanalizuj fikcyjny opis zadania instrumentalnego, bez wykonywania go z osobą po udarze.
 
 **Oceniane elementy:**
 - określenie celu ruchowego;
 - ocena bólu i zakresu ruchu;
-- dobór lekkiego instrumentu;
-- właściwe ustawienie;
-- stopniowanie zadania;
+- rozpoznanie w raporcie rodzaju zadania i sprzętu;
+- ocena kompletności opisu warunków;
+- wskazanie ograniczeń porównania;
 - ocena transferu do czynności funkcjonalnej.
 
 **Błąd krytyczny:** wymuszanie ruchu w bolesnym zakresie lub ignorowanie podwichnięcia barku.
@@ -1200,14 +1200,14 @@ Niedokładne opisy utrudniają porównywanie badań i odtwarzanie interwencji [9
 
 ### Stacja 4. Muzyka w pobudzeniu osoby z otępieniem
 
-**Zadanie:** zaplanuj bezpieczną próbę słuchania indywidualnie dobranej muzyki.
+**Zadanie:** przeanalizuj fikcyjny raport dotyczący preferencji i reakcji; bez odtwarzania muzyki i bez próby na osobie.
 
 **Oceniane elementy:**
 - poszukiwanie przyczyn pobudzenia;
 - zgoda i preferencje;
-- krótka próba;
-- bezpieczna głośność;
-- obserwacja reakcji;
+- rozpoznanie opisanego czasu i warunków;
+- wskazanie potrzeby kontroli bezpieczeństwa słuchu przez specjalistę;
+- analiza udokumentowanych reakcji;
 - kryteria przerwania;
 - dokumentacja.
 
@@ -1291,6 +1291,21 @@ flowchart TD
 
 ---
 
+## 21a. Pracownia danych: wskazówka zewnętrzna a utrzymanie efektu
+
+Wytyczna APTA dotycząca fizjoterapii w chorobie Parkinsona (2022, sekcja External Cueing) obejmuje zróżnicowane interwencje, m.in. wskazówki słuchowe i wzrokowe. Nie jest dowodem równoważności wszystkich rodzajów muzyki ani powszechnej skuteczności konkretnego utworu. Wyniki dotyczące parametrów chodu rozróżniamy od wyników funkcjonowania i bezpieczeństwa w innych warunkach. Przy interpretacji badań trzeba wskazać warunek pomiaru i moment oceny. Nie dokonujemy doboru tempa ani stymulacji u rzeczywistej osoby.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| R1 | Wynik podczas wskazówki poprawił się, brak danych po jej zakończeniu. | Nie wnioskować o utrzymaniu efektu. |
+| R2 | W badaniu porównano wskazówki słuchowe i wzrokowe. | Nie nazywać wszystkich interwencji muzykoterapią. |
+| R3 | Wynik prędkości chodu uznano za miarę liczby upadków. | Rozróżnić odrębne punkty końcowe. |
+| R4 | W opisie pominięto warunki zastosowania pomocy. | Wskazać ograniczenie porównywalności. |
+| R5 | Zmianę średniej grupy utożsamiono z wynikiem każdej osoby. | Odróżnić średnią od zmienności indywidualnej. |
+| R6 | W scenariuszu odnotowano nagłe ciężkie pogorszenie. | W realnym przypadku natychmiast wezwać właściwą pomoc 112/999. |
+
+W modelowych 20 zestawach 15 zawiera pomiar w warunku wskazówki, osiem pomiar kontrolny, sześć oba. Oba: 30%, co najmniej jedno: 85%. Są to wskaźniki kompletności danych, nie skuteczności terapii. [H5P: cztery pola oceny efektu](h5p/13_07_cztery_pola_oceny_efektu.h5p) — hotspoty, cztery obrazy, autorski bezdźwięczny GIF i trzy zadania z wyjaśnieniami. Alternatywa: tabela. Nie użyto muzyki, nagrań ani melodii; render i import otwarte.
+
 ## 22. Bibliografia i źródła edukacyjne
 
 ### 22.1. Definicje, standardy i metody
@@ -1343,6 +1358,8 @@ flowchart TD
 25. PubMed – wyszukiwanie badań nad melodic intonation therapy: https://pubmed.ncbi.nlm.nih.gov/?term=melodic+intonation+therapy+aphasia
 
 ---
+
+26. Osborne JA i wsp. Physical Therapist Management of Parkinson Disease: A Clinical Practice Guideline From the American Physical Therapy Association. Phys Ther. 2022;102(4):pzab302. [Sekcja External Cueing](https://academic.oup.com/ptj/article/102/4/pzab302/6485202), EN; odsyłacz do źródła, odczyt 28.12.2026.
 
 ## 23. Podsumowanie kliniczne
 
