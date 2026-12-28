@@ -225,3 +225,76 @@ Arystoteles, [*Etyka nikomachejska* V.10](https://pressbooks.library.torontomu.c
 4. USA, Thomistic Institute, [The Natural Law (Aquinas 101)](https://www.youtube.com/watch?v=XjlmnqcJuO8), EN, około 2020 r.; tło teorii prawa naturalnego.
 
 Adresy i publiczne opisy sprawdzono 26.12.2026 bez odtwarzania i bez potwierdzania licencji do powielania. Materiały PL/EN są tylko odnośnikami; nie kopiujemy grafiki, muzyki ani nagrań, nie wymyślamy wersji w innych językach. Autorski schemat i zadania pozostają samodzielną alternatywą. Wszystkie opisane decyzje są fikcyjne i dydaktyczne, bez wykonywania działań na rzeczywistych dokumentach i bez przypisywania sobie cudzych kompetencji.
+
+
+## 9. ⚖️ Ocena reguły i ocena jej zmiany: dwa pytania u Tomasza z Akwinu
+
+### 9.1. Kontekst historyczny
+
+W poprzedniej pracowni o *epieikeia* rozważano różnicę między ogólną regułą a przypadkiem szczególnym. Inny problem zachodzi wtedy, gdy przedmiotem namysłu jest zastąpienie całej reguły nową, nie zaś odczytanie jednego wyjątkowego przypadku. W *Summa theologiae* I–II, q.97, a.1 Tomasz z Akwinu omawia możliwość zmiany prawa ludzkiego. Wskazuje w swoim historycznym rozumowaniu dwa rodzaje racji: możliwość udoskonalenia poznania tego, co służy wspólnemu dobru, oraz zmianę warunków życia tych, do których odnosi się dana reguła. W a.2 stawia następne pytanie: czy samo dostrzeżenie lepszego rozwiązania zawsze wystarcza do uzasadnienia zmiany?
+
+Odpowiedź nie jest prostym wyborem między bezwzględnym trwaniem przy zastanych rozwiązaniach a wprowadzaniem każdej nowości. Autor uwzględnia znaczenie przyzwyczajeń dla wspólnego życia. Sama zmiana ustalonej reguły też może mieć konsekwencje dla wspólnoty, odrębne od zalet nowego brzmienia. Tomasz wskazuje m.in. na szczególną wagę wyraźnego dobra osiąganego dzięki zmianie oraz pilnej potrzeby zaniechania rozwiązania niesprawiedliwego albo szkodliwego. Nie buduje prostego wzoru liczbowego; wymaga namysłu nad dobrem wspólnym. Nie daje również uzasadnienia dla trwania w szkodliwym porządku tylko dlatego, że istnieje od dawna.
+
+Jest to analiza średniowiecznego tekstu filozoficzno-teologicznego, nie wykład aktualnego prawa państwowego ani kanonicznego. Nie ustalamy, jakie przepisy obowiązują, w jaki sposób można je zastąpić, kto ma takie kompetencje lub jakie działania wolno podjąć w prawdziwej instytucji. Oficjalne nauczanie katolickie o dobru wspólnym wyrażone w KKK 1905–1909 odczytujemy osobno. Poniżej stosujemy jedynie autorską analogię do porządkowania nieistniejącej wystawy papierowych znaków. Nie wydajemy orzeczeń moralnych o uczestnikach.
+
+### 9.2. 🧩 Dwie oceny w modelu plansz drukowanych
+
+Przyjmijmy, że fikcyjna instrukcja wystawy S0 przyporządkowuje symbolom znaczenia w katalogu. Propozycja S1 zawiera rozwiązanie czytelniejsze przy założeniu, że wszystkie plansze są wydrukowane od początku według jednej legendy. Pytanie o przejrzystość S1 w takim stanie różni się od pytania, co stałoby się w czasie, gdy część plansz nadal odpowiada S0, a część już S1. W modelu zapisujemy cztery informacje:
+
+| Pole | Co ustalamy | Czego z tego nie wyprowadzamy |
+|---|---|---|
+| G | wspólny cel już podany w zadaniu | status prawny prawdziwej normy |
+| R | cecha nowej reguły w porównywalnym stanie ustalonym | potwierdzenie, że zmiana się już dokonała |
+| T | konsekwencja przejścia między dwiema wersjami, jawnie podana na karcie | automatyczne pierwszeństwo starego rozwiązania |
+| B | właściwości podanych warunków i brakujące informacje | kompletna ocena rzeczywistej wspólnoty |
+
+Rozróżnienie nie polega na dodawaniu punktów G, R i T. Wartość każdej cechy jest określona przez treść fikcyjnej reguły, a nie przez arbitralną skalę. Jeżeli nie znamy warunków przejścia, można poprawnie opisać przewagę nowej wersji w założonym stanie i zaznaczyć, że nie opisano jeszcze całego przejścia. Nie wolno jednak przekształcać niewiadomej w twierdzenie o nieuniknionej szkodzie.
+
+**Rozwiązany przykład W.** W katalogu S0 znak P oznacza planszę „początek”, a znak K oznacza „koniec”. Projekt S1 zastępuje oba znaki pełnymi wyrazami. Papierowa legenda definiuje jako cel wspólny możliwość jednoznacznego odczytania każdego oznaczenia w każdej udostępnionej planszy. W stanie, w którym wszystkie wydruki używają S1, czytelnik nie potrzebuje dodatkowej tabeli tłumaczenia skrótów. Przyjmujemy to jako podaną właściwość modelu R, nie potwierdzony efekt rzeczywistego działania.
+
+Karta T1 przedstawia nakład w dwóch wersjach: część ma skróty, część pełne wyrazy. Obie wersje znajdują się w spisie, a obok wydrukowano jednoznaczną wspólną legendę. Karta T2 przedstawia ten sam docelowy projekt S1, ale do części kopii S0 nie dołączono objaśnienia. Jeżeli celem G jest odczyt wszystkich plansz, sytuacja T2 ma nierozwiązane ograniczenie, którego nie ma T1. Nie zmieniliśmy zalety samej S1; różni się fikcyjnie opisany stan przechodzenia pomiędzy wersjami. Wreszcie T3 podaje, że plansza S0 nosi znak K, ale słownik dla tej planszy pokazuje sprzeczne rozwinięcia. W T3 rozwiązanie stare także ma istotną wadę. Argument przyzwyczajenia nie dowodzi jego doskonałości.
+
+W uczciwym opisie każdą kartę T należy odnieść do tego samego G. Nie oznacza to automatycznej decyzji o czasie lub trybie zmiany. Nie oceniamy na podstawie modelu prawdziwych instytucji ani prawnie wiążących zasad. Zadanie kończy się rozpoznaniem różnicy pojęciowej.
+
+![Model czterech kart: S0 skróty, S1 pełne oznaczenia, przejście z legendą i przejście bez legendy](akwinta-regula-i-zmiana.svg)
+
+```mermaid
+flowchart TD
+ A["📄 Cel G podany w modelu"] --> B["R: porównaj S0 i S1 w stanie ustalonym"]
+ A --> C["T: odczytaj osobno stan przejścia"]
+ B --> D["Dwa rodzaje uzasadnienia"]
+ C --> D
+ D --> E["B: nieznane warunki pozostają nieznane"]
+ E --> F["Granica: nie decyzja prawna"]
+```
+
+Alternatywa: najpierw ustalamy wspólny cel. Rozpatrujemy obie reguły przy porównywalnych warunkach, następnie analizujemy podaną legendę przejścia. Nie utożsamiamy wyniku pierwszego porównania z wynikiem drugiego. Wniosek dotyczy jedynie fikcyjnych plansz.
+
+### 9.3. ✍️ Pięć stacji papierowych
+
+**A. Różne racje.** Karta A opisuje zmianę oznaczeń dlatego, że odnaleziono dokładniejszy opis obiektu. Karta B opisuje zmianę dlatego, że katalog zawiera teraz dwa obiekty zamiast jednego. (1) Która treść dotyczy udoskonalenia wiedzy, a która zmiany warunków? (2) Czy oba opisy dowodzą, że nową legendę już wydrukowano? (3) Nazwij potrzebną oddzielną informację. Rozpatruj jedynie fakty zadane, nie przypisuj autorowi przekonań.
+
+**B. Jedna wersja, dwie koperty.** Fikcyjna S1 zawiera pełne nazwy, S0 skróty. W kopercie X wszystkie starsze plansze mają wspólną legendę; w Y tylko część ma objaśnienie. (1) Czy zmienia się R? (2) Które pole odróżnia X od Y? (3) Zredaguj zdanie, które zachowuje zaletę S1, lecz nie zakrywa różnicy przejścia. Nie zmieniaj kryterium G podanego w W.
+
+**C. Brak danych.** Nowa reguła wydruku usuwa dwuznaczny skrót. Zadanie potwierdza jednoznaczność S1, ale nic nie mówi o uczestniczących w wystawie starszych planszach. (1) Co wiemy o R? (2) Czy z braku informacji wynika szkodliwy stan przejścia? (3) Podaj dwa hipotetyczne uzupełnienia, które mają ten sam R, ale różne T. Użyj słowa „hipotetyczne”, aby nie udawać, że znaleziono nowe karty.
+
+**D. Dawność to nie racja wystarczająca.** Fikcyjna legenda S0 w jednym miejscu przypisuje P dwóm różnym tytułom. Karta mówi, że była używana przez cały wcześniejszy cykl wystawy. (1) Czy długość używania wyklucza sprzeczność? (2) Jakie ograniczenie S0 pozostaje? (3) Wyjaśnij, dlaczego samo wskazanie trudności przejścia nie rozstrzyga porównania. Nie wyprowadzaj z tego zalecenia dla obowiązujących norm lub realnych osób.
+
+**E. Zapis komentarza źródłowego.** Trzy fikcyjne etykiety głoszą: „q.97 a.2 rozróżnia korzyść z treści i konsekwencje zmiany”, „każda dawna reguła jest z definicji najlepsza” i „czytelnik otrzymuje przez lekturę kompetencję do zmiany prawa”. (1) Wybierz parafrazę uzasadnioną tekstem. (2) Popraw drugi komentarz. (3) Wyjaśnij, dlaczego trzeci przekracza zakres historycznego argumentu. Podaj numer artykułu i wskaż, że model papierowy nie jest formułą prawną.
+
+**Klucz:** A: pierwsza opisuje zmianę poznania i druga nowych warunków; żadna nie potwierdza wydruku, potrzebny jest odrębny opis jego stanu. B: R pozostaje identyczne; pole T odróżnia dostępność legendy. Zdanie: „S1 ma tę samą właściwość, lecz w X obie wersje są objaśnione, a Y wykazuje lukę”. C: R podano; T nieustalone, np. komplet objaśnień lub brak części objaśnień zgodne z zapisem; nie ogłaszaj żadnego za fakt. D: dawność nie usuwa sprzecznej legendy; pozostaje problem jednoznaczności. Waga zmiany i wada zastanego rozwiązania to dwa różne aspekty. E: pierwsza etykieta oddaje omawiany argument q.97 a.2. Druga izoluje argument przyzwyczajenia, który w źródle nie uzasadnia trwania w każdej niesprawiedliwości lub szkodzie. Trzecia wprowadza nieuzasadnione twierdzenie o kompetencji prawnej. Nie jest ono wnioskiem z lektury filozoficznej.
+
+**Samoocena:** potrafię odróżnić rację zmiany poznania od zmiany warunków, porównać R z T, utrzymać G oraz pozostawić nieznane B. Potrafię też oddzielić analizę historyczną od obecnego prawa. Gdy któregoś uzasadnienia brakuje, wracam do W. Kryterium dotyczy odpowiedzi na kartce, nie postawy uczestnika.
+
+### 🌍 Źródła i materiały uzupełniające
+
+- [Tomasz z Akwinu, *Summa theologiae*, I–II q.97 a.1–2](https://www.newadvent.org/summa/2097.htm), EN, przekład English Dominican Fathers, 1920. Odczytaj odpowiedź zasadniczą i odpowiedź na zarzut pierwszy w artykule drugim.
+- [Alfred J. Freddoso, przekład i opracowanie q.97](https://www3.nd.edu/~afreddos/summa-translation/Part%201-2/st1-2-ques97.pdf), University of Notre Dame, EN, współczesny przekład do porównania, licencja ponownego użycia niepotwierdzona.
+- [KKK 1905–1909](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html), EN, oficjalne nauczanie Kościoła o dobru wspólnym.
+- [Zintegrowana Platforma Edukacyjna, Tomasz z Akwinu: prawo naturalne i prawo ludzkie – film](https://zpe.gov.pl/a/film/Ds3to203o), PL, publiczny materiał edukacyjny, data niepotwierdzona; kontekst historyczny.
+- [Thomistic Institute, The Law in General (Aquinas 101)](https://podcast.thomisticinstitute.org/videos/the-law-in-general-aquinas-101/), EN, materiał kontekstowy, dokładna data niepotwierdzona.
+- [Professor Eric Claeys, How Does Aquinas Define Law?](https://no86.fedsoc.org/posts/how-does-aquinas-define-law), EN, publiczne omówienie filozoficzne, data niepotwierdzona; nie jest aktualną poradą prawną.
+
+Linki i publiczne opisy sprawdzono 28.12.2026; nie odtwarzano nagrań ani nie stwierdzono otwartej licencji do ich kopiowania. Infografika jest autorska.
+
+[Interaktywna pracownia H5P](h5p/akwinta-regula-i-zmiana.h5p): cztery hotspoty, cztery ręcznie przełączane plansze, autorski niemy GIF i trzy pytania z feedback. Tekst i tabele powyżej są odpowiednikiem niezależnym od animacji. Sprawdzono integralność statyczną; nie zaimportowano pakietu ani nie potwierdzono renderu w Moodle.

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="t d">
+<title id="t">Ocena reguły i ocena przejścia</title><desc id="d">Cztery karty: S0 skróty P i K, S1 pełne nazwy, T1 mieszany katalog z legendą i T2 katalog bez części objaśnień.</desc>
+<rect width="900" height="520" fill="#f3f6fa"/>
+<text x="40" y="46" font-family="sans-serif" font-size="29" font-weight="bold" fill="#172f47">Ocena reguły i ocena przejścia</text>
+<text x="40" y="75" font-family="sans-serif" font-size="17" fill="#172f47">Fikcyjna wystawa plansz • wspólny cel G: jednoznaczny odczyt</text>
+<rect x="40" y="100" width="395" height="175" rx="14" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="60" y="132" font-family="sans-serif" font-size="19" font-weight="bold">A. Reguła S0 – skróty</text>
+<rect x="80" y="155" width="130" height="65" rx="7" fill="#fff"/><rect x="260" y="155" width="130" height="65" rx="7" fill="#fff"/>
+<text x="134" y="198" font-size="27">P</text><text x="314" y="198" font-size="27">K</text>
+<text x="60" y="250" font-family="sans-serif" font-size="17">Znaczenie w odrębnej legendzie</text>
+<rect x="465" y="100" width="395" height="175" rx="14" fill="#fef3c7" stroke="#92400e"/>
+<text x="485" y="132" font-family="sans-serif" font-size="19" font-weight="bold">B. Reguła S1 – pełne wyrazy</text>
+<rect x="505" y="155" width="145" height="65" rx="7" fill="#fff"/><rect x="685" y="155" width="145" height="65" rx="7" fill="#fff"/>
+<text x="525" y="195" font-size="18">Początek</text><text x="725" y="195" font-size="18">Koniec</text>
+<text x="485" y="250" font-family="sans-serif" font-size="17">R: czytelność samej wersji</text>
+<rect x="40" y="295" width="395" height="175" rx="14" fill="#dcfce7" stroke="#166534"/>
+<text x="60" y="327" font-family="sans-serif" font-size="19" font-weight="bold">C. T1 – wspólna legenda</text>
+<text x="85" y="375" font-size="22">P ↔ Początek</text><text x="85" y="412" font-size="22">K ↔ Koniec</text>
+<text x="60" y="450" font-family="sans-serif" font-size="17">Obie wersje objaśnione</text>
+<rect x="465" y="295" width="395" height="175" rx="14" fill="#e2e8f0" stroke="#475569"/>
+<text x="485" y="327" font-family="sans-serif" font-size="19" font-weight="bold">D. T2 – brak części legendy</text>
+<text x="520" y="375" font-size="22">P → ?</text><text x="520" y="412" font-size="22">K → Koniec</text>
+<text x="485" y="450" font-family="sans-serif" font-size="17">R bez zmiany; T inne</text>
+<text x="40" y="503" font-family="sans-serif" font-size="15" fill="#172f47">Autorski diagram lektury filozoficznej; nie opis rzeczywistej normy prawnej.</text>
+</svg>
