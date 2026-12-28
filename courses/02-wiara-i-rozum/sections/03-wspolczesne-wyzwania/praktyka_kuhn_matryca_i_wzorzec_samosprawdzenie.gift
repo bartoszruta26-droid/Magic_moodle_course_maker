@@ -1,0 +1,71 @@
+::WIARA_FORM_03_KUHN_01::Co oznacza matryca dyscyplinarna u Kuhna w posłowiu? {
+~Wyłącznie jeden przykład#To jedynie składnik.
+=Szerszy zespół podzielanych składników#Tak, wzorzec stanowi część zespołu.
+~Tylko liczby w eksperymencie#Nie wyczerpuje znaczenia.
+}
+
+::WIARA_FORM_03_KUHN_02::Czym jest exemplar w badanym znaczeniu? {
+~Samym kryterium estetycznym#Kryterium W ma odrębną funkcję.
+~Każdym podobnym obrazem#Podobny obraz nie wystarcza.
+=Konkretnym wzorcowym rozwiązaniem zagadnienia#Tak, to rozwiązanie będące wzorcem.
+}
+
+::WIARA_FORM_03_KUHN_03::Co w modelu oznacza G? {
+=Symboliczną generalizację#Tak, ogólny zapis.
+~Pojedynczy rezultat bez zakresu#Nie określa generalizacji.
+~Wartość rozumianą jako kryterium#To W.
+}
+
+::WIARA_FORM_03_KUHN_04::Co wynika z identycznego Q w B1 i B2? {
+~Na pewno ta sama matryca#Wspólny składnik to nie całość.
+=Nie rozstrzyga to identyczności zastosowania#Tak, przedmioty mogą być odmienne.
+~Na pewno inny formalizm#Formalizm w modelu jest zgodny.
+}
+
+::WIARA_FORM_03_KUHN_05::Które pole opisuje znaczenie kolumn? {
+=M#Tak, model wyjaśnia interpretację.
+~W#To kryterium.
+~E#To przykład.
+}
+
+::WIARA_FORM_03_KUHN_06::Czym różni się W od E? {
+~W oznacza tylko liczbę kart#Nie jest to liczebność.
+~E automatycznie ustala wszystkie wartości#Wzorzec nie wyczerpuje matrycy.
+=W określa wartość, E konkretne rozwiązanie#Tak, odrębne funkcje.
+}
+
+::WIARA_FORM_03_KUHN_07::Dwie nazwy bez identyfikatorów określają {
+~Na pewno dwa odrębne rysunki#Potrzeba identyfikatorów.
+~Na pewno jeden rysunek#Brak danych.
+=Niewystarczającą podstawę do ustalenia liczby rysunków#Tak, zachowujemy niewiadomą.
+}
+
+::WIARA_FORM_03_KUHN_08::Czy wspólna wartość wystarcza do ustalenia wyboru w C? {
+=Nie, może być potrzebna dalsza reguła#Tak, trzeba znać warunki wyboru.
+~Tak, zawsze jedno rozwiązanie#Nie wynika.
+~Tak, jeśli ten sam wynik#Wynik nie ustanawia kryterium.
+}
+
+::WIARA_FORM_03_KUHN_09::Katalog E3 potwierdza tylko G. Co wiadomo? {
+~Pełną zgodność matryc#Nie podano innych pól.
+=Zgodność G, pozostałe pola niepodane#Tak, wąski zakres wniosku.
+~Pełną niezgodność matryc#Nie znamy innych pól.
+}
+
+::WIARA_FORM_03_KUHN_10::Czy zmiana W zawsze zmienia istniejący E? {
+=Nie, model E4 potwierdza zachowanie E#Tak, różne pola modelu.
+~Tak, każdy przykład musi zniknąć#Nie ustanowiono takiej zasady.
+~Tak, jeśli identyczna liczba kart#Nie wynika z liczby.
+}
+
+::WIARA_FORM_03_KUHN_11::Co pozwala stosować E0 do D1? {
+~Wyłącznie wygląd dwóch kolumn#Podobieństwo układu nie wystarcza.
+~Wyłącznie podobny tytuł#Tytuł nie jest dowodem.
+=Istotna relacja odrębnych identyfikatorów#Tak, przykład dotyczy tej samej struktury.
+}
+
+::WIARA_FORM_03_KUHN_12::Jak traktujemy GS36? {
+~Jako przyjęcie wszystkich tez Kuhna#Nie zawiera takiego ustalenia.
+=Jako odrębne nauczanie katolickie, nie model Kuhna#Tak, źródła mają inny status.
+~Jako wzór realnego eksperymentu#Ćwiczenie jest papierowe.
+}
