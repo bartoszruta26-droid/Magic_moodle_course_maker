@@ -48,17 +48,31 @@ W ćwiczeniu nie wystarczy rubryka „rękawice: tak/nie”. Opisz zadanie, typ 
 | Ochrona | Użycie zgłoszone, typ nieustalony | Brak podstaw do potwierdzenia skuteczności |
 | Zmiana | Inne obowiązki od poniedziałku | Następstwo czasowe nie przesądza związku |
 
+## 3.2.5. Światło, produkty i chronologia ekspozycji
+
+[FDA – The Sun and Your Medicine][5] omawia możliwość występowania nadwrażliwości na światło związanej z niektórymi substancjami stosowanymi miejscowo lub ogólnie. Fototoksyczność i fotoalergia nie są równoznaczne; mechanizmy i przebieg mogą się różnić. W wywiadzie należy odróżniać zgłoszony kontakt z produktem, ekspozycję na światło oraz czas pojawienia się zmian. Potencjalny związek nie oznacza potwierdzenia alergii ani udowodnienia przyczyny. Informacja o użyciu produktu wymaga właściwej identyfikacji i zachowania chronologii. Nie dobieramy preparatów, nie zalecamy odstawienia leków i nie przeprowadzamy prób świetlnych lub kontaktowych. Wątpliwości dotyczące stosowanego preparatu wymagają właściwej konsultacji medycznej lub farmaceutycznej.
+
+| Pole | Modelowe dane i ograniczenie |
+|---|---|
+| Produkt | Nazwa, postać, źródło informacji; brak składnika nie jest dowodem jego nieobecności. |
+| Droga kontaktu | Zgłoszenie stosowania miejscowego lub innego; nie ustala rzeczywistej dawki. |
+| Światło | Zgłaszany rodzaj i okoliczności; nie potwierdza mechanizmu zmian. |
+| Przebieg | Czas użycia, kontaktu ze światłem, początku zmian, informacja o obszarze. |
+
 ## Źródła
 
 1. NICE. [Drug allergy: diagnosis and management, CG183, 1.2.3][1], EN.
 2. DermNet. [Allergic contact dermatitis][2], EN.
 3. CDC. [Yellow Book: Post-Travel Dermatologic Conditions][3], EN.
+4. HSE. [Managing skin exposure risks at work, HSG262][4], EN, s. 10 (odsyłacz do źródła, bez reprodukcji).
 
 [1]: https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=16
 [2]: https://dermnetnz.org/topics/allergic-contact-dermatitis
-4. HSE. [Managing skin exposure risks at work, HSG262][4], EN, s. 10 (odsyłacz do źródła, bez reprodukcji).
 
 [3]: https://www.cdc.gov/yellow-book/hcp/post-travel-evaluation/post-travel-dermatologic-conditions.html
 [4]: https://books.hse.gov.uk/gempdf/hsg262.pdf#page=10
+
+5. FDA. [The Sun and Your Medicine][5], EN, odsyłacz bez reprodukcji dokumentu.
+[5]: https://www.fda.gov/drugs/nonprescription-over-counter-drugs-consumer-information/sun-and-your-medicine
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów lub zdjęć. Niezależny przegląd i Moodle pozostają otwarte.

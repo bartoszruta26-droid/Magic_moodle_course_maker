@@ -35,3 +35,19 @@ Wypełnij tabelę dla sześciu wymyślonych kart, bez wykonywania czynności z i
 | E12 | Fikcyjna karta ochrony i relacja osoby zawierają różne godziny. | Zachowaj oba źródła i rozbieżność do wyjaśnienia. |
 
 **Rachunek:** dwa rozłączne okresy po 15 min i jeden 10-minutowy dają 40 min udokumentowanego kontaktu. Gdy ostatni okres pokrywa się z jednym z poprzednich, sumowanie zawyża czas; przed obliczeniem należy ustalić godziny początku i końca. Liczba minut jest wskaźnikiem dokumentacji, nie dawką ani kryterium klinicznym. Oceniający sprawdza poprawną arytmetykę, rozróżnienie źródła oraz brak kategorycznego przypisania przyczyny.
+
+
+## Stacja E. Dwie osie ekspozycji
+
+Na modelowej karcie A zapisano dzień użycia produktu, karta B zawiera wyłącznie zgłoszenie przebywania na zewnątrz, a C datę początku zmian. Wspólny okres nie dowodzi związku przyczynowego. Uczestnik sporządza trzy kolumny chronologii i zaznacza nieustalone pola. Nie odtwarza żadnej ekspozycji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| E13 | Każdą reakcję po kontakcie ze światłem nazwano fotoalergią. | Rozróżnić możliwe mechanizmy, nie rozpoznawać ich z samej chronologii. |
+| E14 | Brak informacji o produkcie zastąpiono domysłem o składzie. | Zachować brak; nie przypisywać konkretnej substancji. |
+| E15 | Nie odnotowano czasu początku zmian. | Zaznaczyć lukę w osi czasu. |
+| E16 | Wzorzec zmian przedstawiono jako potwierdzenie winy preparatu. | Oddzielić opis topografii od etiologii. |
+| E17 | Scenariusz proponuje celowe powtórzenie użycia i nasłonecznienia. | Nie realizować; wyłącznie analiza dokumentu, właściwa konsultacja. |
+| E18 | W modelowej karcie wystąpiło nagłe ciężkie pogorszenie. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za rozdzielenie dwóch osi ekspozycji i granicy wnioskowania. Nie ocenia się prawdziwych osób ani nie wykonuje testów. H5P pozostaje powiązany z warsztatem, bez zmian.
