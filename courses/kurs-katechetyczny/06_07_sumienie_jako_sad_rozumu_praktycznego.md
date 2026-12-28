@@ -144,6 +144,25 @@ Grupa przygotowuje zestaw materiałów dla uczestników wydarzenia. W pierwszej 
 
 Po dwa punkty za wskazanie rozróżnienia w każdej karcie, cztery za uzasadnienie korekty i jej granic. Nie ocenia się osobistych przekonań, stopnia winy ani religijności. H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą tekstową.
 
+## Pracownia F. Wolność sumienia a obowiązek poszukiwania prawdy
+
+Deklaracja Soboru Watykańskiego II [Dignitatis humanae 2–3][12] wskazuje, że wolność religijna obejmuje ochronę przed przymusem w sprawach religijnych, a jej podstawą jest godność osoby. Rozróżnia jednocześnie tę ochronę od moralnego obowiązku poznawania prawdy i kierowania się nią. Wolność od przymusu nie oznacza zatem, że każde przekonanie staje się jednakowo prawdziwe. Obowiązek poszukiwania prawdy nie daje natomiast drugiemu człowiekowi uprawnienia do wymuszania deklaracji religijnych. Dokument dotyczy wolności religijnej w wymiarze społecznym i obywatelskim; nie jest samodzielną podstawą rozstrzygania każdej konkretnej kwestii prawnej. Nie przenosimy jego treści na uznanie kompetencji osobistych prowadzącego katechezę.
+
+### Stacja F1. Dwie różne rozmowy
+
+Pierwsza fikcyjna rozmowa dotyczy wyjaśnienia zasady moralnej i możliwości zadania pytania. Druga zawiera żądanie publicznego powtórzenia poglądu pod groźbą wykluczenia z grupy. Kursant rozpoznaje różnicę między argumentem a przymusem. Przygotowuje uczciwą odpowiedź, która nie zakłada zgodności stanowisk, ale umożliwia spokojne przedstawienie racji. Nie wymaga opowiadania o realnych doświadczeniach ani wyrażania przekonań religijnych.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| SU19 | Prowadzący wskazuje źródło i dopuszcza pytania. | Odróżnić przedstawienie nauczania od wymuszenia deklaracji. |
+| SU20 | Osobie grozi się wykluczeniem, jeśli nie powtórzy poglądu. | Rozpoznać nacisk; chronić wolność i możliwość właściwego wsparcia. |
+| SU21 | Prawo do wolności religijnej uznano za dowód nieomylności wszystkich przekonań. | Rozdzielić ochronę osoby od prawdziwości sądu. |
+| SU22 | Obowiązek poszukiwania prawdy uznano za zezwolenie na przemoc. | Odróżnić wymiar moralny od prawa do przymuszania innych. |
+| SU23 | Nieznany zwyczaj grupy przedstawiono jako powszechnie obowiązującą normę. | Sprawdzić właściwe źródło i granice autorytetu. |
+| SU24 | Ktoś żąda wyjawienia prywatnej decyzji w celu zaliczenia ćwiczenia. | Zapewnić możliwość wyboru fikcyjnego przykładu i oceniać argumentację. |
+
+W modelowym zestawie 16 komunikatów 12 wskazuje podstawę źródłową, 10 dopuszcza zadanie pytania, 8 spełnia oba warunki. Oba: 50%; co najmniej jedno: 87,5%. Dwa nie spełniają żadnego. To audyt komunikatów, nie ocena sumienia ich autorów. Po dwa punkty za kartę i cztery za uzasadnienie różnicy. H5P pozostaje powiązany; dodatkowe ćwiczenie jest tekstową alternatywą.
+
 ## 9. Źródła
 
 1. Tomasz z Akwinu. Summa theologiae I, q. 79, a. 12–13. https://www.corpusthomisticum.org/sth1077.html
@@ -166,4 +185,7 @@ Po dwa punkty za wskazanie rozróżnienia w każdej karcie, cztery za uzasadnien
 [10]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iv_erroneous_judgment.html
 [11]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/ii_the_formation_of_conscience.html
 
-Pozycje 10–11 odczytano 28.12.2026. Dostęp 24.12.2026, pozycje 7–9 odczytano 27.12.2026. Do niezależnej recenzji i walidacji importu Moodle.
+12. Sobór Watykański II. [Dignitatis humanae][12], 2–3, EN; wersje m.in. CS, DE, LA na stronie wydawcy.
+[12]: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html
+
+Pozycję 12 odczytano 28.12.2026. Pozycje 10–11 odczytano 28.12.2026. Dostęp 24.12.2026, pozycje 7–9 odczytano 27.12.2026. Do niezależnej recenzji i walidacji importu Moodle.
