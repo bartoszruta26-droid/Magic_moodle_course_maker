@@ -195,6 +195,39 @@ Fikcyjna recenzja odrzuca każde badanie języka tekstu religijnego jako brak wi
 
 Każdy uczestnik wybiera dwa komentarze z tabeli i przygotowuje korektę: najpierw identyfikuje właściwe zdanie źródła, następnie odróżnia rację interpretacyjną od własnej oceny, na końcu wskazuje możliwą odpowiedź autora. Nie zmieniamy sześciu kryteriów recenzji ani konfiguracji Workshop. Zachowany animowany H5P służy powtórzeniu metody oceny; nie zastępuje krytycznej lektury. Oceniana jest poprawność rozróżnienia, nie podzielanie poglądów recenzenta.
 
+## Etap 10. Warsztat pilotażowy: przydział recenzji, kompletność i próba referencyjna
+
+Przygotowanie dobrej recenzji to inna czynność niż techniczne przypisanie pracy do recenzenta. W [MoodleDocs 5.3: Workshop activity](https://docs.moodle.org/503/en/Workshop_activity) opisano przykładowe zgłoszenia i ręczny lub losowy przydział recenzji. [Workshop settings 5.2](https://docs.moodle.org/502/en/Workshop_settings) wyjaśnia, że przykład może być ćwiczeniem przed ocenianiem innych osób, a harmonogram przydziału zależy od konfiguracji. Wykładowca powinien jawnie określić warunki przejścia między etapami. Nie wystarczy wyznaczyć daty ani policzyć zgłoszenia, by uznać, że wszyscy otrzymali informację zwrotną. W tej stacji badamy fikcyjny dziennik, bez zmieniania rzeczywistych ustawień.
+
+### Stacja A. Macierz przydziału
+
+Cztery fikcyjne prace A–D miały otrzymać po dwie recenzje. W chwili kontroli A i B mają po dwie zakończone, C jedną zakończoną i jedną przydzieloną, D żadnej zakończonej i dwie przydzielone.
+
+| Praca | Plan | Zakończono | Pozostaje |
+|---|---:|---:|---:|
+| A | 2 | 2 | 0 |
+| B | 2 | 2 | 0 |
+| C | 2 | 1 | 1 |
+| D | 2 | 0 | 2 |
+
+Uczestnik oblicza trzy wskaźniki: 5/8 = 62,5% recenzji zakończonych; 3/4 = 75% prac z co najmniej jedną recenzją; 2/4 = 50% prac z pełną liczbą recenzji. Są to różne pytania o postęp, nie trzy wersje oceny kursanta. Samo przypisanie nie oznacza odczytania pracy i przygotowania komentarza. Przed zamknięciem prowadzący sprawdza jeszcze, czy pięć zapisanych recenzji jest dostępnych odbiorcom w odpowiedniej fazie.
+
+### Stacja B. Próba na tekście referencyjnym
+
+Wykorzystaj próbkę P3 z etapu 2. Najpierw oceń ją samodzielnie według rubryki. Następnie porównaj swoje uzasadnienie ze wzorcem prowadzącego, nie tylko liczbę punktów. Dopisz jedno zdanie o tym, czego w skrócie nie można ustalić. Próbna recenzja nie jest oceną rzeczywistej osoby ani automatycznym potwierdzeniem zdolności oceniania.
+
+| Karta | Zdarzenie modelowe | Właściwa reakcja |
+|---|---|---|
+| PR1 | Przydzielono osiem recenzji, zapisano pięć. | Rozróżnij przydział i ukończenie. |
+| PR2 | Wszystkie prace mają komentarz, lecz jedna nie ma wymaganej drugiej recenzji. | Wykaż brak pokrycia pełnego planu. |
+| PR3 | Ocena próbki różni się od wzorca o punkt. | Sprawdź uzasadnienie kryterium, nie zakładaj błędu bez lektury. |
+| PR4 | Uczestnik nie widzi przydziału. | Sprawdź w pilotażu rolę, fazę i przypisanie, nie zwiększaj uprawnień w ciemno. |
+| PR5 | Autor nie otrzymał komentarza po zamknięciu. | Rozróżnij zapis recenzji od jej udostępnienia. |
+| PR6 | W przykładzie znalazła się rozpoznawalna historia prywatna. | Zastąp ją fikcyjnym opisem przed użyciem. |
+
+Prowadzący prosi o krótkie przekazanie stanu: liczba prac, liczba zakończonych recenzji, nierozstrzygnięte braki i osoba odpowiedzialna za sprawdzenie fazy. Zadanie nie zmienia wag, progów ani rubryk kursu. Zachowana mapa H5P utrwala kryteria jakości; tabelę przydziału można rozwiązać niezależnie od platformy.
+
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio, nr 52–55. 1998. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
@@ -209,4 +242,6 @@ Każdy uczestnik wybiera dwa komentarze z tabeli i przygotowuje korektę: najpie
 7. Sobór Watykański II. [Dei verbum](https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html), nr 12, 1965, EN.
 8. Leon XIV. [Audiencja generalna](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20260204-udienza-generale.html), 4.02.2026, EN; oba odsyłacze odczytano 27.12.2026.
 
-Źródła sprawdzono 24, 26 i 27.12.2026. Scenariusze, rubryki i przykłady są autorskie. Konieczne: niezależna recenzja filozoficzna, konfiguracja Workshop oraz import i pilotaż z fikcyjnymi kontami. Nie wykonano żadnego z tych etapów technicznych.
+9. MoodleDocs. [Workshop activity](https://docs.moodle.org/503/en/Workshop_activity), EN, wersja 5.3; [Workshop settings](https://docs.moodle.org/502/en/Workshop_settings), EN, wersja 5.2. Dostęp 28.12.2026; odsyłacze do dokumentacji, nie kopie zasobów.
+
+Źródła sprawdzono 24, 26, 27 i 28.12.2026. Scenariusze, rubryki i przykłady są autorskie. Konieczne: niezależna recenzja filozoficzna, konfiguracja Workshop oraz import i pilotaż z fikcyjnymi kontami. Nie wykonano żadnego z tych etapów technicznych.
