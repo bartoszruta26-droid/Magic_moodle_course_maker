@@ -196,6 +196,29 @@ W syntetycznej ankiecie pytanie A brzmi: „Czy korzystałeś/aś z ćwiczenia p
 
 W 30 fikcyjnych formularzach 18 wskazuje korzystanie z ćwiczenia, 9 niekorzystanie, a 3 nie zawierają odpowiedzi. Na pytanie warunkowe odpowiedziało 12 spośród 18 uprawnionych do jego wyświetlenia; kompletność tej ścieżki wynosi 12/18 = 66,7%, a nie 12/30 jako miara wykonania pytania warunkowego. Względem wszystkich formularzy 12/30 = 40% zawiera odpowiedź. Uczestnik opisuje oba mianowniki. To model testu, nie rzeczywista konfiguracja Moodle. Dotychczasowy H5P pozostaje materiałem o interpretacji wskaźników.
 
+## 13. Minimalizacja danych i bezpieczne raporty zbiorcze
+
+W ewaluacji kursu trzeba ograniczać zakres zbieranych informacji do tych, które rzeczywiście pomagają ocenić i poprawić proces uczenia się. RODO, art. 5 ust. 1 lit. b–c, dotyczy ograniczenia celu oraz minimalizacji danych, zaś art. 9 ujmuje przekonania religijne i filozoficzne jako szczególną kategorię danych osobowych [17]. W projekcie ankiety nie pytamy uczestników o wyznanie, przynależność do wspólnoty ani osobiste doświadczenia religijne. Rozróżnienie metody argumentacji od osobistych poglądów pozwala ocenić przydatność ćwiczenia bez tworzenia profilu światopoglądowego.
+
+EDPB odróżnia pseudonimizację od rzeczywistej anonimizacji; sam brak nazwiska nie przesądza, czy dane przestały dotyczyć osoby możliwej do identyfikacji [18]. Dlatego raporty z małych grup i komentarze opisowe wymagają odrębnej oceny ryzyka przed udostępnieniem. Nie zakładamy uniwersalnej liczebności, od której zbiór staje się anonimowy. Zasady dostępu, podstawę przetwarzania i przechowywania ustala właściwy administrator wraz z odpowiedzialnymi osobami.
+
+### Stacja F. Przegląd fikcyjnego raportu
+
+Zespół otrzymuje wyłącznie modelowe zestawienia, bez nazwisk, danych kontaktowych i prawdziwych wypowiedzi. Wybiera informację potrzebną do poprawy materiału i wskazuje ryzyko niepotrzebnego ujawnienia. Nie próbuje identyfikować uczestników.
+
+| Karta | Modelowy problem | Kierunek korekty projektu |
+|---|---|---|
+| QF13 | Pytanie o jasność argumentów uzupełniono obowiązkowym polem wyznania. | Usunąć zbędne pole i oddzielić ocenę ćwiczenia od poglądów. |
+| QF14 | Raport grupowy zawiera wyłącznie jedną osobę w podkategorii. | Wstrzymać publikację takiego podziału, ocenić potrzebę i ryzyko. |
+| QF15 | Pseudonim uznano za dowód anonimowości. | Weryfikować możliwości powiązania danych i dostęp. |
+| QF16 | Komentarz stylistycznie wyróżnia się w niewielkiej grupie. | Nie publikować verbatim; zapisać wyłącznie ogólną potrzebę poprawy. |
+| QF17 | Wyniki dobrowolnej ankiety włączono do oceny merytorycznej. | Zachować rozdzielność ewaluacji i zaliczenia. |
+| QF18 | Pełny eksport zaproponowano jako załącznik publiczny. | Ograniczyć raport do celu i uzgodnić uprawnionych odbiorców. |
+
+### Stacja G. Kryterium odbioru dokumentu
+
+Przyszła kontrola obejmuje zakres pól, opis celu, odbiorców raportu, dostępne role i retencję. Uczestnik odróżnia propozycję od zatwierdzonego rozwiązania. Nie modyfikujemy konfiguracji Moodle i nie przetwarzamy realnych danych. Dotychczasowy H5P pozostaje powiązany z warsztatem mianowników. 
+
 ## Źródła
 
 1. MoodleDocs. [Survey activity](https://docs.moodle.org/403/en/Survey_activity).
@@ -221,4 +244,7 @@ W 30 fikcyjnych formularzach 18 wskazuje korzystanie z ćwiczenia, 9 niekorzysta
 
 16. W3C WAI. [Multi-page Forms](https://www.w3.org/WAI/tutorials/forms/multi-page/), EN, odczyt 27.12.2026.
 
-Źródła sprawdzone 24–27.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
+17. [Rozporządzenie (UE) 2016/679, art. 5 i 9](https://eur-lex.europa.eu/legal-content/EN-PL/TXT/?uri=CELEX%3A32016R0679), PL–EN, odczyt 28.12.2026.
+18. EDPB. [Anonimizacja/pseudonimizacja](https://www.edpb.europa.eu/topics/ai-and-technology/anonymisation-pseudonymisation_pl), PL; [Anonymisation: How to assess the anonymity of data](https://www.edpb.europa.eu/system/files/2026-11/edpb-guidelines-at-a-glance-102026-anonymisation_en.pdf), EN, publikacja 2026. Odsyłacze bez reprodukcji dokumentów, odczyt 28.12.2026.
+
+Źródła sprawdzone 24–28.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
