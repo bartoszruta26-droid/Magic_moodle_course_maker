@@ -173,4 +173,21 @@ Dwa fikcyjne zespoły używają wyłącznie modelowego parametru X bez jednostek
 
 W odpowiedzi forum wybierz jedną kartę, wskaż metodę i ograniczenie wniosku. Przytocz źródło opisowe, nie sam tytuł; w razie potrzeby przedstaw swoje pytanie metafizyczne osobno. Nie zmieniono wymagań formalnych forum, a dotychczasowe animowane H5P pozostaje powtórzeniem czterech pól argumentacji. Nowe odsyłacze sprawdzono 27.12.2026.
 
+## 11. Runda dodatkowa — podobna funkcja i wspólne pochodzenie
+
+Biologia ewolucyjna nie utożsamia podobieństwa pojedynczej cechy z automatycznym dowodem bliskiego pokrewieństwa. W podręczniku [OpenStax Biology 2e, §20.2](https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships) rozróżniono homologię i analogię ewolucyjną. Przykładowo skrzydła nietoperza i ptaka mają homologiczną budowę kończyn przednich, ale ich funkcja lotu rozwijała się niezależnie. Uzasadnienie zależy więc od tego, jaką cechę i jaki poziom struktury porównujemy. [Smithsonian – Human Evolution Evidence](https://humanorigins.si.edu/evidence), EN, pokazuje różne rodzaje materiału badawczego: szczątki, artefakty, datowanie i dane genetyczne. Wniosek naukowy nie jest prostym zsumowaniem podobieństw bez analizy kontekstu.
+
+W dyskusji o wierze zachowujemy autonomię badań empirycznych opisaną w *Gaudium et spes* 36 (źródło w §1). Nie traktujemy biologicznego opisu pochodzenia jako pełnego rozstrzygnięcia metafizycznej wartości człowieka. Odróżniamy też pytanie filozoficzne od pytania dotyczącego relacji ewolucyjnych.
+
+| Karta | Modelowy błąd argumentu | Kierunek odpowiedzi |
+|---|---|---|
+| K1 | Identyczna funkcja oznacza według autora identyczne pochodzenie struktury. | Rozróżnij analogię od homologii i określ, jaką cechę porównuje. |
+| K2 | Jedno podobieństwo uznano za pełne drzewo ewolucyjne. | Zapytaj o dalszy materiał dowodowy i metodę. |
+| K3 | Różnica funkcji została uznana za automatyczny brak wspólnego pochodzenia. | Rozpoznaj odmienność struktury i funkcji. |
+| K4 | Z tezy o wspólnym pochodzeniu wywnioskowano różną godność osób. | Brak odpowiedniej przesłanki normatywnej. |
+| K5 | Zgodność lub różnica poglądów została użyta zamiast argumentu naukowego. | Przywołaj dane oraz ograniczenia źródła. |
+| K6 | Uczestnika oceniono za samą deklarację wyznania. | Oceniaj jakość argumentacji, nie przekonania. |
+
+Wybierz kartę K1–K6, wskaż porównywaną cechę, następnie zapisz zdanie, które stanowi wniosek biologiczny, i odrębne pytanie filozoficzne. Nie zmieniono zasad wpisu na forum ani wagi oceny. Źródła odczytano 28.12.2026; odsyłacze do wydawców, bez kopiowania grafik lub danych.
+
 *Materiał i przypadki autorskie. Źródła z §1 sprawdzone 24.12.2026; nowe odsyłacze w §6 sprawdzone 26.12.2026. Niezależna recenzja merytoryczna i import Moodle pozostają otwarte.*
