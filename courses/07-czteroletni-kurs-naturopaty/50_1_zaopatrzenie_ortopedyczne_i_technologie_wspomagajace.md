@@ -129,6 +129,21 @@ Raport WHO i UNICEF *Global report on assistive technology* (2022) przedstawia d
 
 **Rachunek:** w modelowych 20 zgłoszeniach 12 osób otrzymało informację o produkcie, 9 o serwisie, a 7 obie. To odpowiednio 60%, 45% i 35%; co najmniej jedną informację otrzymało 14 osób (70%). Nie mierzymy zaspokojenia potrzeb ani skuteczności produktu. Materiał WHO udostępnia też wersje językowe chińską, japońską, koreańską i rumuńską, które można porównać, korzystając z odsyłaczy wydawcy; nie kopiujemy tłumaczeń. Ćwiczenie korzysta wyłącznie z fikcyjnych danych i zachowanego H5P.
 
+## 10. Stacja VII. Zlecenie, realizacja i sprostowanie danych
+
+Oficjalny materiał Pacjent.gov.pl dotyczący e-zleceń [7] pozwala odróżnić wystawienie zlecenia przez uprawnioną osobę, jego status i realizację. W portalu IKP można znaleźć informację o etapie zlecenia. Nie jest to dowód, że wyrób został indywidualnie dopasowany, że użytkownik otrzymał instruktaż lub że osiągnął cel funkcjonalny. Komunikat NFZ do świadczeniodawców z 2026 r. [8] wskazuje na konieczność weryfikacji informacji przy przyjęciu zlecenia oraz skierowania osoby do wystawiającego w razie pomyłek w danych przez niego wpisanych. Nie zastępuje to indywidualnego ustalenia uprawnienia, aktualnych limitów i właściwych procedur. W warsztacie nie logujemy się do IKP, nie zbieramy identyfikatorów, nie tworzymy ani nie korygujemy prawdziwych zleceń.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ZO19 | Sam zapis wystawienia uznano za potwierdzenie odbioru. | Rozdzielić etapy i określić źródło informacji. |
+| ZO20 | W fikcyjnym modelu wykryto rozbieżność danych przy przyjęciu. | Rozpoznać konieczność właściwego wyjaśnienia przez uprawnioną rolę. |
+| ZO21 | Status częściowej realizacji nazwano pełnym zakończeniem. | Zachować faktyczny status. |
+| ZO22 | Z samej realizacji wywnioskowano poprawne dopasowanie i trening. | Rozdzielić proces administracyjny od usługi funkcjonalnej. |
+| ZO23 | Uczestnik chce użyć rzeczywistego kodu zlecenia w ćwiczeniu. | Zastąpić go abstrakcyjnym oznaczeniem; nie przesyłać danych. |
+| ZO24 | Ustalenie kosztów oparto na nieaktualnym dokumencie. | Wymagać aktualnego źródła, nie obiecywać refundacji. |
+
+**Ćwiczenie:** w dwudziestu fikcyjnych rekordach piętnaście wskazuje etap, trzynaście określa odpowiedzialną rolę, dziesięć oba. Oba: 50%; co najmniej jedno: 90%; żadnego: 10%. Wybierz dwie karty z brakami i zapisz pytania do uprawnionej osoby, oddzielając kwestie administracyjne i funkcjonalne. To audyt dokumentacji, nie decyzja o refundacji ani bezpieczeństwie wyrobu. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Wheelchair provision guidelines. Geneva: WHO; 2023. https://www.who.int/publications/i/item/9789240074521
@@ -139,5 +154,8 @@ Raport WHO i UNICEF *Global report on assistive technology* (2022) przedstawia d
 
 5. WHO, UNICEF. [Global report on assistive technology](https://www.who.int/publications/i/item/9789240049451). 2022, EN, dostępne także tłumaczenia u wydawcy. ISBN 9789240049451.
 6. WHO. [Assistive technology – fact sheet](https://www.who.int/news-room/fact-sheets/detail/assistive-technology), EN, bariery dostępu. Odczyt obu 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+7. Pacjent.gov.pl. [E-zlecenia na wyroby medyczne](https://pacjent.gov.pl/e-zlecenia-na-wyroby-medyczne), PL.
+8. NFZ. [Komunikat dla świadczeniodawców – wyroby medyczne](https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/komunikat-dla-swiadczeniodawcow-wyroby-medyczne%2C9032.html), PL, 2026. Odczyt obu 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 **Status:** praktyczne wprowadzenie do modułu. Przed wykorzystaniem konieczna niezależna weryfikacja kliniczna, techniczna i prawna, w tym aktualnych zasad zaopatrzenia, oraz pilotaż Moodle. Diagram posiada tekstową alternatywę; nie potwierdzono renderowania.
