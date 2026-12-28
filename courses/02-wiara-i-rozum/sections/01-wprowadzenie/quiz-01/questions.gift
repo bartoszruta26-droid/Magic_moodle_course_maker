@@ -12,6 +12,7 @@
 // Fides et ratio 34 (PL/EN), odczyt 28.12.2026.
 // 28.12.2026: rozwinięto informację zwrotną w WR01-17–22, bez zmiany pytań, odpowiedzi ani klucza.
 // KKK 156–159 — https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
+// Audyt 28.12.2026: 24 objaśnienia WR01-23–28, bez zmiany pytań, opcji i kluczy; Fides et ratio 43, 75, 77 (PL/DE/EN), MoodleDocs GIFT 5.2.
 
 ::WR01-01 Chronologia bez skrótów::W prezentacji uczestnik umieszcza encyklikę Fides et ratio przed dziełem Summa contra Gentiles. Co należy zrobić? {
 =Skorygować chronologię na podstawie autorstwa i dat oraz oddzielić późniejszą interpretację od wcześniejszego dzieła#Poprawnie. Porządek historyczny pozwala uniknąć przypisywania późniejszych pojęć wcześniejszym autorom.
@@ -168,45 +169,45 @@
 }
 
 ::WR01-23 Autonomia filozofii::Grupa czyta Fides et ratio 75 i uważa, że autonomia filozofii oznacza niemożność jakiegokolwiek dialogu z teologią. Która korekta najlepiej odpowiada źródłu? {
-~Autonomia oznacza wyłącznie dowolność myślenia#Własna metoda wymaga rygoru, nie dowolności.
-~Filozofia może być uprawiana tylko jako komentarz do jednego dokumentu#Dokument uznaje rzeczywistą autonomię rozumu.
-=Autonomia własnej metody nie wyklucza spotkania filozofii z teologią#Tak. W numerze 75 mowa jest o samodzielności filozofowania, a w 77 o metodzie filozoficznej także w teologii.
-~Każdy argument filozoficzny jest twierdzeniem objawionym#Nie można utożsamić dwóch porządków poznania.
+~Autonomia oznacza wyłącznie dowolność myślenia#Autonomia oznacza własne zasady i metody argumentacji, nie prawo do przyjmowania dowolnego wniosku. Zrekonstruuj odrębne stanowiska wymienione w numerze 75.
+~Filozofia może być uprawiana tylko jako komentarz do jednego dokumentu#Encyklika uznaje samodzielną pracę filozofii również poza bezpośrednim odniesieniem do nauczania chrześcijańskiego. Nie sprowadza jej do komentowania dokumentów.
+=Autonomia własnej metody nie wyklucza spotkania filozofii z teologią#Dobrze. Numer 75 odróżnia autonomię rozumu od jego rzekomej samowystarczalności, a numer 77 opisuje rolę filozofii w teologii. Rozróżnienie nie wyklucza dialogu.
+~Każdy argument filozoficzny jest twierdzeniem objawionym#Ustal źródło przesłanki i rodzaj argumentu. To, że filozofia może służyć teologii, nie czyni każdej filozoficznej wypowiedzi zdaniem objawionym.
 }
 
 ::WR01-24 Tekst i jego przekład::Porównano polską i niemiecką wersję Fides et ratio 75. W prywatnym streszczeniu zniknęło zastrzeżenie o ograniczeniach rozumu. Jak poprawić materiał? {
-~Zrezygnować z obu wersji i stworzyć nowy cytat#Nie należy tworzyć słów, których nie ma w źródle.
-~Przyjąć, że różnica stylu przekładu unieważnia dokument#Różnica językowa nie przesądza o sprzeczności.
-~Oceniać przekład według narodowości tłumacza#Liczą się treść, zakres i źródło.
-=Odczytać pełny ustęp i oznaczyć streszczenie jako własne, zachowując zastrzeżenia#Tak. Zestawienie języków ma pomagać w rzetelnej lekturze, nie zastępować kontekstu.
+~Zrezygnować z obu wersji i stworzyć nowy cytat#Własna parafraza może pomóc zrozumieć ustęp, ale nie może przedstawiać dopisanych zdań jako cytatu. Wskaż pierwotny tekst.
+~Przyjąć, że różnica stylu przekładu unieważnia dokument#Zmiana stylu nie dowodzi sprzeczności. Porównaj znaczenie kluczowego zastrzeżenia w kontekście całego numeru 75, a nie samą długość zdań.
+~Oceniać przekład według narodowości tłumacza#Pochodzenie tłumacza nie jest kryterium wierności przekładu. Ustal wersję tekstu, znaczenie i ograniczenie twierdzenia.
+=Odczytać pełny ustęp i oznaczyć streszczenie jako własne, zachowując zastrzeżenia#Dobrze. Zachowaj rozróżnienie samodzielności metody i samowystarczalności rozumu. Oznacz granicę między źródłem a własnym streszczeniem.
 }
 
 ::WR01-25 Różne funkcje źródła::W prezentacji cytat z Fides et ratio 43 służy wykazaniu faktu o historii konkretnego średniowiecznego rękopisu. Co jest najważniejsze? {
-=Odróżnić ocenę znaczenia Tomasza w dokumencie od dowodu historycznego dotyczącego rękopisu#Tak. Do ustalenia daty i pochodzenia rękopisu potrzebne są właściwe dane historyczne.
-~Przyjąć, że każda wypowiedź teologiczna potwierdza dane archiwalne#To przekracza zakres wypowiedzi.
-~Odrzucić dokument bez ustalenia jego celu#Dokument może mieć znaczenie dla innego pytania.
-~Uznać rękopis za nieistniejący bez badań#Brak dowodu nie uzasadnia automatycznego zaprzeczenia.
+=Odróżnić ocenę znaczenia Tomasza w dokumencie od dowodu historycznego dotyczącego rękopisu#Dobrze. W numerze 43 encyklika ocenia znaczenie dorobku Tomasza. Ustalenie daty i proweniencji konkretnego rękopisu wymaga odrębnych świadectw, np. opisu katalogowego.
+~Przyjąć, że każda wypowiedź teologiczna potwierdza dane archiwalne#Źródło może być miarodajne dla danego twierdzenia teologicznego, ale nie zawierać informacji o konkretnym egzemplarzu. Wskaż, czego tekst naprawdę dowodzi.
+~Odrzucić dokument bez ustalenia jego celu#Najpierw odtwórz cel wypowiedzi. Dokument może nadal stanowić ważne źródło recepcji filozofii Tomasza, nawet jeśli nie ustala pochodzenia rękopisu.
+~Uznać rękopis za nieistniejący bez badań#Brak metryki rękopisu oznacza, że zagadnienie jest nieustalone, a nie że rękopis na pewno nie istnieje. Poszukaj właściwego źródła.
 }
 
 ::WR01-26 Krytyczna rekonstrukcja::Uczestnik używa Fides et ratio 77 jako dowodu, że teolog nie potrzebuje pojęć i argumentów filozoficznych. Który krok jest właściwy? {
-~Przyjąć interpretację, jeżeli uczestnik jest ceniony#Autorytet uczestnika nie zastępuje źródła.
-=Porównać jego twierdzenie z całym numerem 77, w tym rolą uformowanego rozumu#Tak. Treść dotyczy potrzeby odpowiedniego przygotowania pojęciowego i argumentacyjnego.
-~Zastąpić tekst osobistą deklaracją wiary#Deklaracja nie jest analizą tekstu.
-~Usunąć wniosek bez wyjaśnienia#Korekta powinna mieć podstawę i uzasadnienie.
+~Przyjąć interpretację, jeżeli uczestnik jest ceniony#Rzetelna rekonstrukcja wymaga czytania ustępu bez względu na reputację uczestnika. Sprawdź jego przesłankę i wniosek w tekście.
+=Porównać jego twierdzenie z całym numerem 77, w tym rolą uformowanego rozumu#Dobrze. Numer 77 opisuje wykorzystanie namysłu filozoficznego w teologii, przy zachowaniu autonomii metod. Wskaż konkretny fragment uzasadniający korektę.
+~Zastąpić tekst osobistą deklaracją wiary#Osobista wiara nie zastępuje analizy tego, co tekst twierdzi o metodzie filozoficznej. Zachowaj odrębność obu zadań.
+~Usunąć wniosek bez wyjaśnienia#Korekta jest pełniejsza, gdy wskazuje miejsce błędnego przejścia i właściwe uzasadnienie. Samo wykreślenie nie pozwala uczniowi rozpoznać błędu.
 }
 
 ::WR01-27 Zakres zgody::Dwaj uczestnicy zgadzają się co do autonomii metody, lecz różnią się w materialnej tezie filozoficznej. Co odnotować w protokole dyskusji? {
-~Zgodę we wszystkich kwestiach#Wspólny punkt nie oznacza identycznych wniosków.
-~Całkowite odrzucenie wspólnej metody#Różnica tez nie dowodzi odrzucenia metody.
-=Oddzielić wspólną zasadę metodologiczną od spornego twierdzenia i jego racji#Tak. Dzięki temu wiadomo, gdzie dokładnie przebiega różnica.
-~Ocenić godność rozmówców na podstawie ich poglądów#Godność nie zależy od trafności argumentu.
+~Zgodę we wszystkich kwestiach#Uzgodnienie reguł prowadzenia rozmowy nie rozstrzyga jeszcze sporu o konkretne twierdzenie. Zapisz zakres wspólnego stanowiska osobno.
+~Całkowite odrzucenie wspólnej metody#Dwie osoby mogą korzystać z podobnego sposobu uzasadniania i różnić się oceną przesłanek. Nie przypisuj im odrzucenia metody bez podstawy.
+=Oddzielić wspólną zasadę metodologiczną od spornego twierdzenia i jego racji#Dobrze. Uczciwy protokół odnotowuje uzgodnioną metodę, sporne twierdzenie oraz racje obu stron, bez rozciągania zgody na inne zagadnienia.
+~Ocenić godność rozmówców na podstawie ich poglądów#Rozpatruj twierdzenie i jego uzasadnienie. Szacunek dla rozmówców nie zależy od tego, czy podzielają jeden wniosek.
 }
 
 ::WR01-28 Źródło i dalsze pytanie::Student widzi atrakcyjną grafikę streszczającą trzy stanowiska filozoficzne, ale brak autora i źródeł. Jak wykorzystać ją w pracy? {
-~Przedstawić jako dosłowne słowa autorów#Nie ustalono pochodzenia.
-~Skopiować grafikę bez sprawdzenia licencji#Publiczna dostępność nie dowodzi uprawnienia do kopiowania.
-~Ocenić jej prawdziwość wyłącznie według wyglądu#Estetyka nie zastępuje kontroli źródła.
-=Odszukać źródła i rozpoznać ją jako ewentualne objaśnienie, a nie samodzielny dowód#Tak. Zachowaj granicę twierdzenia i sprawdź warunki użycia.
+~Przedstawić jako dosłowne słowa autorów#Grafika bez metryki może być punktem wyjścia do poszukiwań, ale nie poświadcza dosłownej wypowiedzi. Odszukaj rzeczywisty fragment źródła.
+~Skopiować grafikę bez sprawdzenia licencji#Nie kopiuj obrazu na podstawie samej dostępności. Sprawdź autora, licencję i zakres dozwolonego użycia albo przygotuj własne opracowanie.
+~Ocenić jej prawdziwość wyłącznie według wyglądu#Estetyka pomaga przekazywać treść, lecz nie gwarantuje jej poprawności. Porównaj każdą tezę z odpowiednim tekstem filozoficznym.
+=Odszukać źródła i rozpoznać ją jako ewentualne objaśnienie, a nie samodzielny dowód#Dobrze. Oceń pochodzenie grafiki, zgodność z tekstami i uprawnienia do wykorzystania. Oznacz ją jako ilustrację, a wniosek oprzyj na rzetelnym źródle.
 }
 
 
