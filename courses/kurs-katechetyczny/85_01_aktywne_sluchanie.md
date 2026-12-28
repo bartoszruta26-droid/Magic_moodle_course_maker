@@ -166,6 +166,28 @@ Kursant zaznacza w modelowym komunikacie miejsce, w którym prowadzący mógłby
 
 [7]: https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20190325_christus-vivit.html
 
+## Warsztat 10. Cierpliwość i granice poznania drugiej osoby
+
+[Evangelii gaudium, nr 171–172][8] przedstawia słuchanie jako coś więcej niż odbiór słów. W towarzyszeniu liczą się roztropność, współczucie i cierpliwość. W nauczaniu Franciszka pełne poznanie sytuacji człowieka przed Bogiem nie jest dostępne zwykłej obserwacji z zewnątrz. To istotna różnica między oceną konkretnego działania, którą można uzasadniać na podstawie faktów, a nieuprawnionym sądem o osobistym stanie duchowym. [Orędzie na Światowy Dzień Środków Społecznego Przekazu z 2022 r.][9] rozwija znaczenie uważnego słuchania w komunikacji. Nie wynika z tego, że cierpliwość wymaga od osoby doznającej krzywdy pozostawania w niebezpieczeństwie albo że katecheta ma zastępować specjalistyczną pomoc.
+
+### Stacja A. Trzy granice odpowiedzi
+
+Na fikcyjnych kartach znajduje się wypowiedź o trudności w zrozumieniu tekstu, prośba o czas oraz sygnał potrzeby pomocy. Uczestnik przygotowuje trzy neutralne odpowiedzi, wskazując w każdej, co rzeczywiście wie, co pozostaje nieustalone i jaki następny krok może być stosowny. Nie interpretuje milczenia jako osobistego natchnienia ani nie kwalifikuje sytuacji psychologicznej lub duchowej. Przykład: „Nie znam jeszcze przyczyny trudności; jeśli chcesz, możesz wskazać fragment, który wymaga wyjaśnienia”. W sytuacji faktycznego zagrożenia natychmiastowe działania ochronne mają pierwszeństwo.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| Z1 | Prowadzący uznaje milczenie rozmówcy za potwierdzenie swojej interpretacji. | Zachować brak odpowiedzi, nie przypisywać zgody. |
+| Z2 | Uczestnik ma odmienne tempo uczenia się. | Dostosować przekaz i pozostawić czas bez oceniania wartości osoby. |
+| Z3 | Dorosły sądzi, że zna dokładny stan duchowy osoby na podstawie zachowania. | Rozpoznać granice wiedzy; nie przypisywać pewności. |
+| Z4 | Zgłoszenie trudności nazwano brakiem łaski. | Odróżnić fakt i nieuprawnioną interpretację. |
+| Z5 | Osoba odmawia rozmowy o życiu prywatnym. | Uszanować dobrowolność, nie wymuszać uzasadnienia. |
+| Z6 | Ktoś uzasadnia odwlekanie ochrony osoby potrzebą cierpliwego dialogu. | Zapewnić właściwą ochronę, w realnym nagłym zagrożeniu 112. |
+
+Po dwa punkty za kartę i cztery za uzasadnienie różnicy między słuchaniem a przypisywaniem intencji. Dotychczasowy H5P pozostaje powiązany; tabela to dostępne uzupełnienie tekstowe.
+
+[8]: https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+[9]: https://www.vatican.va/content/francesco/pl/messages/communications/documents/20220124-messaggio-comunicazioni-sociali.html
+
 ## Ocena
 
 Za każdą kartę A–F przyznaj dwa punkty: jeden za poprawne rozróżnienie wypowiedzi i interpretacji, drugi za odpowiedź respektującą wolność i bezpieczeństwo. Maksymalnie 12 punktów. Błąd dotyczący bezpieczeństwa wymaga omówienia niezależnie od sumy. Ocena ta służy wyłącznie ćwiczeniu, nie ustala progu zaliczenia kursu.
@@ -187,5 +209,8 @@ Za każdą kartę A–F przyznaj dwa punkty: jeden za poprawne rozróżnienie wy
 6. Katechizm Kościoła Katolickiego. [Offenses Against Truth][6], nr 2477–2479, 2487, EN; odczyt 27.12.2026.
 
 7. Franciszek. [Christus vivit][7], nr 291–296, 25.03.2019, PL; odczyt 28.12.2026.
+
+8. Franciszek. [Evangelii gaudium][8], nr 171–172, PL, odczyt 28.12.2026.
+9. Franciszek. [Słuchanie uchem serca][9], orędzie z 24.01.2022, PL, odczyt 28.12.2026.
 
 Dokumenty źródłowe są publicznie dostępne, przywołane własnymi słowami; nie potwierdzono licencji pozwalającej na redystrybucję całości. Nie skopiowano nagrań. Infografika i animacja w pakiecie H5P stanowią autorskie materiały dydaktyczne. 
