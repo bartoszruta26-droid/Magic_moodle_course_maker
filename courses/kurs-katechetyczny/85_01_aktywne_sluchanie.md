@@ -188,6 +188,21 @@ Po dwa punkty za kartę i cztery za uzasadnienie różnicy między słuchaniem a
 [8]: https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
 [9]: https://www.vatican.va/content/francesco/pl/messages/communications/documents/20220124-messaggio-comunicazioni-sociali.html
 
+## Warsztat 11. Cisza, tempo i ograniczenia rozmowy pisanej
+
+W encyklice *Fratelli tutti*, nr 48–50, Franciszek wiąże zdolność słuchania z otwarciem na drugiego człowieka i zwraca uwagę na ograniczenia porozumiewania się za pomocą szybkich wiadomości. W praktyce nie wolno utożsamiać czasu odpowiedzi z szacunkiem, milczenia ze zgodą ani krótkiego tekstu z pełnym wyjaśnieniem intencji. Można zaproponować inny kanał kontaktu, lecz nie wymagać publicznej wypowiedzi czy ujawniania prywatnych okoliczności.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| T1 | Odpowiedź nie nadejdzie w czasie przewidzianym na ćwiczenie. | Rozpoznać brak odpowiedzi, zaproponować dogodny termin, nie przypisywać odmowy. |
+| T2 | Jedno słowo zostało odczytane jako ironia. | Dopytać neutralnie o jego sens, nie przypisywać złej woli. |
+| T3 | Dyskusja na czacie przesuwa się ku osobistym oskarżeniom. | Powrócić do treści i granic rozmowy, nie wzmacniać publicznego zawstydzania. |
+| T4 | Osoba potrzebuje rozmowy w innym formacie. | Zaproponować dostępny, dobrowolny kanał i właściwe warunki prywatności. |
+| T5 | Prowadzący uznaje milczenie za zgodę na publikację. | Nie publikować; brak odpowiedzi nie jest wyraźnym pozwoleniem. |
+| T6 | W wiadomości pojawia się sygnał realnego bezpośredniego zagrożenia. | Skierować do właściwej pomocy; przy nagłym zagrożeniu 112. |
+
+**Audyt modelowy:** z dziesięciu wiadomości siedem miało potwierdzony odbiór, cztery miały odpowiedź na konkretne pytanie, trzy spełniały oba kryteria. Wyniki to 70%, 40% i 30%; co najmniej jedno kryterium: 80%. Nie jest to pomiar miłości, wiary ani jakości relacji. Uczestnicy omawiają fikcyjne wiadomości, nie udostępniają swoich rozmów. Po dwa punkty za kartę i cztery za obliczenie oraz wskazanie ograniczenia. Ocena nie zmienia formalnego progu kursu.
+
 ## Ocena
 
 Za każdą kartę A–F przyznaj dwa punkty: jeden za poprawne rozróżnienie wypowiedzi i interpretacji, drugi za odpowiedź respektującą wolność i bezpieczeństwo. Maksymalnie 12 punktów. Błąd dotyczący bezpieczeństwa wymaga omówienia niezależnie od sumy. Ocena ta służy wyłącznie ćwiczeniu, nie ustala progu zaliczenia kursu.
@@ -212,5 +227,7 @@ Za każdą kartę A–F przyznaj dwa punkty: jeden za poprawne rozróżnienie wy
 
 8. Franciszek. [Evangelii gaudium][8], nr 171–172, PL, odczyt 28.12.2026.
 9. Franciszek. [Słuchanie uchem serca][9], orędzie z 24.01.2022, PL, odczyt 28.12.2026.
+
+10. Franciszek. [Fratelli tutti, nr 48–50](https://press.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), EN, odczyt 28.12.2026.
 
 Dokumenty źródłowe są publicznie dostępne, przywołane własnymi słowami; nie potwierdzono licencji pozwalającej na redystrybucję całości. Nie skopiowano nagrań. Infografika i animacja w pakiecie H5P stanowią autorskie materiały dydaktyczne. 
