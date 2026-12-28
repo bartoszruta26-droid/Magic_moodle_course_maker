@@ -249,3 +249,86 @@ flowchart TD
 - [25 lat Fides et Ratio: Wiara pomaga rozumowi być sobą](https://www.vaticannews.va/pl/papiez/news/2023-09/25-lat-fides-et-ratio-bp-stagliano-wiara-pomaga-rozumowi-byc-s.html), Vatican News, 14.09.2023, PL, rozmowa z bp. Staglianò dostępna jako materiał prasowo-audio; komentarz do encykliki, nie jej nowe wydanie.
 
 Publiczne metadane sprawdzono 26.12.2026; nagrań nie odtwarzano ani nie kopiowano, licencji redystrybucji nie potwierdzono, odsyłacze służą wyłącznie lekturze u źródła. Nie potwierdzono dopasowanych materiałów filmowych CZ/SK/RU/ZH w tym przebiegu, nie zastępujemy ich przypadkowymi adresami. Praca z opisami i tekstami źródłowymi pozostaje możliwa bez dostępu do odtwarzacza.
+
+
+## 11. 🧭 Wincenty z Lerynu i Dei Filius: wzrost rozumienia, nowe słowa i zachowanie sensu
+
+### 11.1. Źródło i wąski cel lektury
+
+W zakończeniu rozdziału IV konstytucji [Dei Filius (24.04.1870)](https://www.vatican.va/content/pius-ix/la/documents/constitutio-dogmatica-dei-filius-24-aprilis-1870.html) znajdujemy wypowiedź o zachowaniu sensu dogmatów, a zaraz po niej wezwanie do wzrostu rozumienia, wiedzy i mądrości. Tekst przywołuje Wincentego z Lerynu (*Commonitorium*, n. 28 w numeracji cytowanej przez Sobór). W dostępnej edycji angielskiej [Commonitorium, rozdział 23, ustępy 54–57](https://www.newadvent.org/fathers/3506.htm#Chapter23) znajduje się rozróżnienie między wzrostem (*profectus*) a przemianą w coś innego (*permutatio*). Numer rozdziału i numer ustępu zależą od edycji; przy cytowaniu trzeba wskazać używaną wersję. W konstytucji zachowano właśnie formułę o rozwoju w tym samym dogmacie i sensie – *in eodem scilicet dogmate, eodem sensu, eademque sententia*.
+
+Celem pracowni jest rozpoznanie, że nie każda zmiana języka oznacza zmianę treści, ale też nie każde nowe zdanie jest automatycznie pogłębieniem wcześniejszego. Wincenty w rozdziale 23 posługuje się obrazami rozwoju organizmu i wzrostu zasianego ziarna, chcąc ukazać ciągłość przy wzroście. Odczytujemy sens tych analogii w historycznym traktacie, nie traktujemy jego obserwacji przyrodniczych jako współczesnej wiedzy biologicznej. W autorskich przykładach nie wykorzystujemy organizmów ani prawdziwych wypowiedzi dogmatycznych jako materiału do prywatnego osądzania. Zamiast tego porównujemy fikcyjne katalogi, które mają czytelne i ograniczone zakresy.
+
+[Dei Verbum 8](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) z Soboru Watykańskiego II wskazuje na wzrost rozumienia przekazywanych rzeczywistości i słów w życiu Kościoła pod działaniem Ducha Świętego. [KKK 94](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/artcile_2/iii_the_interpretation_of_the_heritage_of_faith.html) omawia ten wzrost, wskazując m.in. studium i kontemplację, głębsze rozumienie rzeczywistości duchowych i przepowiadanie tych, którzy otrzymali odpowiedni charyzmat prawdy. Nie jest to nakaz zamrożenia wszystkich sformułowań. Zarazem nauczanie katolickie nie sprowadza rozwoju do zgody na dowolną zmianę sensu. Autorski schemat poniżej pomaga odróżniać funkcje zmian w modelowych tekstach. Nie jest metodą ustanawiania dogmatu ani rozstrzygania, co stanowi autentyczny rozwój doktryny w konkretnej sprawie. Nie wyprowadzamy z niego uprawnień, urzędów, ocen przynależności lub aktualnych roszczeń prawnych.
+
+### 11.2. Trzy działania redakcyjne i jedno ograniczenie
+
+W ćwiczeniu rozróżniamy umowne reguły katalogowe mające jawnie podaną treść. Wszelkie dodatkowe ustalenia muszą mieć wskazaną podstawę.
+
+| Symbol | Rodzaj zmiany w autorskim modelu | Pytanie sprawdzające |
+|---|---|---|
+| F – formuła | Nowe słowa wyrażają tę samą relację i zakres. | Czy w podanej legendzie można wskazać zgodność sensu? |
+| R – rozumienie | Objaśnienie wydobywa istotną konsekwencję albo relację zawartą w regule. | Z czego wynika objaśnienie? |
+| Z – zmiana | Nowa wypowiedź pomija ustalone ograniczenie, zmienia przedmiot, dopuszcza sprzeczność lub zastępuje relację inną. | Co dokładnie ulega zmianie? |
+| X – nieustalone | Brakuje wspólnego kontekstu lub danych do porównania. | Jakiej przesłanki potrzebujemy? |
+
+Z nie zawsze oznacza błąd redakcyjny: w zwykłym katalogu można intencjonalnie opracować nową regułę, jasno odróżniając ją od starej. Jednak nie wolno wówczas bez podstawy nazywać tej zmiany jedynie pogłębieniem dotychczasowej. F nie wyklucza R: nowe sformułowanie może być zarazem lepszym objaśnieniem. X nie dowodzi sprzeczności. Nie uznajemy identycznego słowa za dowód zachowanego sensu, jeśli zmieniła się legenda. Odmienny zapis graficzny także nie dowodzi zmiany treści.
+
+### 11.3. Rozwiązany przykład i mapa
+
+![Cztery pola: nowe sformułowanie F, pogłębione wyjaśnienie R, zmiana sensu Z, brak podstawy X](wincenty-wzrost-i-sens.svg)
+
+```mermaid
+flowchart TD
+ D["📄 Reguła i legenda"] --> F["🔤 Nowe słowa: F"]
+ D --> R["🧩 Konsekwencja: R"]
+ D --> Z["🔎 Zmiana sensu: Z"]
+ D --> X["❔ Brak wspólnej podstawy: X"]
+```
+
+Alternatywa tekstowa: zestawiamy nową wypowiedź z określoną regułą. Jeżeli odpowiada zakresowi, może być innym sformułowaniem; jeżeli wykazuje relację wynikającą z reguły, stanowi objaśnienie; jeśli zmienia zakres, to inna reguła; jeśli brak przesłanki porównawczej, nie rozstrzygamy.
+
+Fikcyjna wystawa map używa katalogu K i legendy L. Reguła R0: „Każda mapa grupy P jest opisana jednocyfrowym symbolem, a rysunki z grupy Q nie należą do P”. W L „jednocyfrowy symbol” oznacza jedną cyfrę. Przyjmujemy, że grupa P zawiera przynajmniej jedną mapę. Cztery redakcje:
+
+| Karta | Treść | Analiza |
+|---|---|---|
+| A | „Każda mapa P jest opisana jedną cyfrą; grupa Q jest rozłączna z P”. | F. L pozwala porównać znaczenia. |
+| B | „Jeśli Z1 jest mapą P, posiada opis jedną cyfrą. Skoro Q jest rozłączna z P, R0 nie określa opisów rysunków Q”. | R. Warunkowa konsekwencja i granica zakresu wynikają z podanych założeń. |
+| C | „Każda mapa P ma opis dwiema cyframi”. | Z. Zmienia stwierdzenie R0 na przeciwne. |
+| D | „Wpisy systemu M mają oznaczenie krótkie”. | X. Brak wiadomości o relacji M do P i znaczeniu „krótkie”. |
+
+A zmienia brzmienie i zachowuje zakres. B wydobywa zastosowanie wcześniej zawartej reguły: nie rozstrzyga opisów rysunków spoza P. C może być nową regułą katalogową, ale nie jest przez to zgodna z R0. D nie pozwala ustalić ani zgodności, ani sprzeczności. W autorskim modelu możemy bezpiecznie dokonać tych rozróżnień, ponieważ znamy regułę i legendę. Nie przenosimy tego mechanizmu na proces doktrynalnego rozwoju, gdzie wymagane jest właściwe rozumienie Objawienia, źródeł i nauczania Kościoła. W tym kontekście DH, DV i inne teksty mają własne statusy, a przykład katalogu pozostaje jedynie analogią.
+
+### 11.4. Pięć nowych stacji papierowych
+
+**Stacja 1 – inne słowa, ale ten sam zakres.** Reguła R: „Każdy element zbioru M posiada etykietę”. Legenda L mówi, że „oznaczenie” i „etykieta” mają w modelu ten sam sens. Karta A zastępuje słowo etykieta przez oznaczenie i zachowuje „każdy”. Karta B mówi: „Niektóre elementy M posiadają etykietę”. Karta C mówi: „Każdy element zbioru N posiada oznaczenie”; brak danych o relacji M i N. Rozpoznaj F, R, Z albo X, wskazując zakres porównania. Czy z A wynika, że zmieniono treść tylko dlatego, że zmieniono wyraz? Czy wersja B zachowuje całą informację R? Zaproponuj równoważne nowe zdanie. Nie stosuj tych kart do klasyfikacji rzeczywistych dokumentów kościelnych.
+
+**Stacja 2 – identyczne słowo, odmienna legenda.** Reguła K0 mówi: „W katalogu A karta jest uznana za gotową, gdy ma tytuł i odsyłacz”. W katalogu B słowo „gotowa” oznacza jedynie obecność tytułu. Karta F powtarza słowo „gotowa” w obu katalogach i stwierdza pełną zgodność znaczenia. Wyjaśnij różnicę w dwóch jawnych definicjach. Zbuduj fikcyjny kontrprzykład z kartą mającą tytuł, lecz bez odsyłacza. Czy bez definicji B można byłoby rozstrzygnąć tę różnicę? Zapisz zdanie ograniczające wniosek do katalogów i ich reguł. Nie sugeruj, że dowolną różnicę terminologiczną w nauczaniu Kościoła można rozstrzygnąć w ten sposób.
+
+**Stacja 3 – objaśnienie relacji, nie nowa podstawa.** Reguła R0 głosi: „Każdy element zbioru K jest oznaczony”. Osobna legenda L1 podaje, że Z należy do K. Karta O1 wyjaśnia, że oznaczenie dotyczy Z, ponieważ R0 i L1 razem to uzasadniają. Karta O2 mówi, że oznaczenie dotyczy wszystkich elementów zbioru W, ale nie podano relacji W do K. Karta O3 przedstawia O1 jako zupełnie nową niezależną regułę podstawową, chociaż jego autor użył tylko R0 i L1. Wskaż, które objaśnienie ma podaną podstawę, które pozostaje nieustalone i co jest błędne w opisie O3. Wyjaśnij różnicę między wypisaniem konsekwencji a dodaniem nowego założenia.
+
+**Stacja 4 – fragment historyczny i nota autora.** Fikcyjna recenzja A twierdzi, że w *Commonitorium* Wincenty nie dopuszcza żadnego wzrostu rozumienia. Recenzja B twierdzi, że każde nowe zaprzeczenie wcześniej ustalonemu sensowi jest według niego rozwojem. Nota C wyjaśnia, że rozróżnia wzrost rozumienia przy zachowaniu tego samego sensu od przemiany w coś innego. Nota D opisuje autorską analogię do katalogu i przypisuje ją Soborowi Watykańskiemu I. Na podstawie rozdziału 23 oraz końca rozdziału IV *Dei Filius* rozpoznaj, co należy doprecyzować w A–D. Zapisz dwuzdaniowy podpis pod planszą wskazujący źródło historyczne, sposób jego przywołania przez Sobór i status autorskiej analogii. Nie wykorzystuj słów Wincentego do orzekania o wierze lub prawowierności innych ludzi.
+
+**Stacja 5 – wzrost rozumienia w dwóch dokumentach.** Karta U odsyła do końca rozdziału IV *Dei Filius*, karta V do *Dei Verbum* 8, X do KKK 94, a Y do fikcyjnej grafiki. Autor przypisał wszystkim kartom jedno zdanie: „Każda zmiana języka automatycznie dowodzi zmiany depozytu”. Przygotuj cztery krótkie notatki odróżniające funkcję każdego źródła. Wskaż, co U mówi o zachowaniu sensu i wzroście, co V i X podkreślają w związku z rozumieniem przekazywanych rzeczywistości i słów, a czego Y nie ustanawia. Napisz, dlaczego samo porównanie czterech tytułów nie wystarcza do rozstrzygnięcia konkretnej kontrowersji teologicznej. Nie przedstawiaj autorskiego diagramu jako orzeczenia nauczycielskiego.
+
+### 11.5. Klucz i samokontrola
+
+1. A to F: legenda ustanawia zgodność obu terminów i zachowano zakres „każdy”. B osłabia pełną informację R; samo „niektóre” może być zgodne z R, ale nie wyraża tego samego zakresu. Jeśli M byłby pusty, relacja wymagałaby dodatkowej uwagi; nasze zadanie dotyczy treści, nie ustalenia liczby elementów. C bez informacji o N to X. Równoważna wersja: „Żaden element M nie pozostaje bez oznaczenia”.
+2. W A potrzebne są oba jawne pola, w B jedno. Karta z samym tytułem spełnia B, a nie spełnia A. Identyczność wyrazu nie dowodzi identyczności definicji. Bez drugiej legendy nie ustalimy, czy oba katalogi przypisują słowu ten sam sens. Przykład nie dotyczy autorytetu kościelnego.
+3. O1 jest R: konsekwencja R0 i L1. O2 nie wynika z podanego zakresu, więc ocena pozostaje X, dopóki nie otrzymamy odpowiedniej relacji. O3 myli wniosek wyprowadzony z jawnych przesłanek z niezależnym nowym założeniem. Można jawnie wypisać wcześniej niewyrażoną konsekwencję bez zmiany przesłanek.
+4. A pomija dopuszczany wzrost, B pomija rozróżnienie wzrostu i przemiany, C zachowuje cel badanego fragmentu, D błędnie przypisuje autorstwo analogii. Podpis: „Wincenty w *Commonitorium* rozróżnia wzrost rozumienia od przemiany sensu, a *Dei Filius* przywołuje jego formułę w rozdziale IV. Plansza katalogowa jest autorskim modelem, nie częścią dokumentów”.
+5. U wskazuje zachowanie sensu i pogłębianie rozumienia; V odnosi się do rozwoju Tradycji apostolskiej w Kościele, X do wzrostu rozumienia w życiu Kościoła. Y porządkuje materiał dydaktyczny. Wymagałoby to osobnej, kompetentnej lektury konkretnego zagadnienia i właściwych źródeł. Sama nowość słów nie jest dowodem zmiany depozytu.
+
+**Samoocena bez punktów:** czy wskazałem konkretny przedmiot, zachowany lub zmieniony zakres i podstawę objaśnienia? Czy oddzieliłem brak danych od niezgodności? Czy rozróżniam ojca Kościoła, konstytucje soborowe, Katechizm i mój przykład? Nie oceniamy przekonań uczestników, nie zmieniamy poprzednich kryteriów kursu.
+
+### 11.6. 🎞️ Interakcja i odsyłacze
+
+[H5P: wzrost i zachowanie sensu](h5p/wincenty-wzrost-i-sens.h5p) przedstawia cztery punkty do odkrywania, fazy, autorski GIF bez dźwięku i sześć pytań z feedbackiem. Pełny odpowiednik tekstowy to tabela, przykład i klucz. Zweryfikowano format statycznie, nie import ani działanie w Moodle.
+
+Materiały uzupełniające (odsyłacze, niekopiowane):
+- [Vincent of Lerins: The Commonitorium](https://www.youtube.com/watch?v=YNdQgQwZGNQ), EN, edukacyjne omówienie historyczne, data i licencja niepotwierdzone.
+- [Saint Vincent of Lérins and the Development of Doctrine](https://www.youtube.com/watch?v=Y3rHyeJNHzE), Sensus Fidelium, rozmowa Bro Andre Marie i Jonathan Arrington, EN; interpretacja autorów, nie dokument kościelny; prawa niezweryfikowane.
+- [Desarrollo de la Doctrina y San Vicente de Lerins](https://es.catholic.com/audio/sp/development-of-doctrine-and-st-vincent-of-lerins), Catholic Answers, ES, strona podcastu; komentarz, nie źródło normatywne.
+- [Commonitorium – łacińskie fragmenty i polski przekład](https://cristianismohistorico.org/pl/source/b-vicente-commonitorium/), PL/LA, tekst historyczny, identyfikacja edycji 1915; warunki reprodukcji przekładu niepotwierdzone.
+
+Sprawdzono publiczne strony i metadane 28.12.2026. Pełnego odtworzenia nagrań nie potwierdzono; nie pobrano żadnych cudzych grafik, nagrań ani muzyki. Oryginalne zasoby i tekst wymagają recenzji historyczno-teologicznej.
