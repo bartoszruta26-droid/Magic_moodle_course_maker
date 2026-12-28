@@ -885,6 +885,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Guzy kory nadnerczy i przerzuty
 
 ### 6.5. Diagnostyka różnicowa zaburzeń gospodarki wapniowo-fosforanowej
+[Pracownia porównania metod](6_5_diagnostyka_roznicowa_zaburzen_gospodarki_wapniowo_fosforanowej.md#31-pracownia-porównania-metod-oznaczania-wapnia) · [H5P: cztery pola opisu wapnia](h5p/06_05_cztery_pola_opisu_wapnia.h5p)
 - Hiperkalcemia: nadczynność przytarczyc, nowotwory i inne przyczyny
 - Hipokalcemia: niedoczynność przytarczyc i niedobór witaminy D
 - Hiperkalciuria i hipokalciuria

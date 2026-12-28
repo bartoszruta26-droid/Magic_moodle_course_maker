@@ -175,6 +175,8 @@ Wapń skorygowany (mg/dl) = wapń zmierzony (mg/dl) + 0,8 × [4,0 − albumina (
 
 Nie należy mechanicznie przenosić tego wzoru na inne jednostki ani traktować obliczonego wyniku jako równoważnego pomiarowi wapnia zjonizowanego. W sytuacjach klinicznie istotnych, przy rozbieżności wyników lub zaburzeniach pH należy rozważyć bezpośrednie oznaczenie wapnia zjonizowanego zgodnie z zasadami pobierania i transportu próbki.
 
+> **Aktualizacja dowodów (2025):** wzór jest przybliżeniem historycznym, nie obowiązkowym przelicznikiem ani pomiarem wapnia zjonizowanego. Badanie Desgagnés i wsp. [11] wskazuje istotne ryzyko niezgodności klasyfikacji, zwłaszcza przy hipoalbuminemii. Zob. pracownia 31; ocena indywidualna należy do właściwego personelu.
+
 ### 4.3. Warunki przedanalityczne
 
 - Próbka do oznaczenia wapnia zjonizowanego wymaga właściwego pobrania, ograniczenia kontaktu z powietrzem i szybkiej analizy zgodnie z procedurą laboratorium.
@@ -1237,6 +1239,8 @@ D. zastępowanie badań laboratoryjnych obrazowaniem
 9. National Institute for Health and Care Excellence. Hyperparathyroidism (primary): diagnosis, assessment and initial management. NICE guideline NG132. Dostęp: https://www.nice.org.uk/guidance/ng132
 10. Endocrine Society. Vitamin D for the Prevention of Disease: Guideline Resources. 2024. Dostęp: https://www.endocrine.org/clinical-practice-guidelines/vitamin-d-for-prevention-of-disease
 
+11. Desgagnés N, King JA, Kline GA, Seiden-Long I, Leung AA. Use of Albumin-Adjusted Calcium Measurements in Clinical Practice. JAMA Netw Open. 2025. doi:10.1001/jamanetworkopen.2024.55251. [PubMed PMID 39836424](https://pubmed.ncbi.nlm.nih.gov/39836424/), EN, odczyt 28.12.2026.
+
 ## 30. Uwagi o aktualizacji treści
 
 Wytyczne mogą być aktualizowane, a zakresy referencyjne i algorytmy różnią się między laboratoriami i populacjami. Przed wykorzystaniem materiału w praktyce należy sprawdzić najnowsze dokumenty towarzystw naukowych, charakterystykę stosowanych testów, polskie zalecenia i procedury placówki. Szczególnie ważne jest odróżnienie zaleceń dotyczących profilaktyki w populacji ogólnej od diagnostyki i leczenia pacjenta z potwierdzonym zaburzeniem gospodarki wapniowo-fosforanowej.
@@ -1244,3 +1248,24 @@ Wytyczne mogą być aktualizowane, a zakresy referencyjne i algorytmy różnią 
 ---
 
 **Zastrzeżenie dydaktyczne:** Rozdział służy nauczaniu zasad rozumowania klinicznego. Nie stanowi indywidualnego zalecenia diagnostycznego ani terapeutycznego. Decyzje o badaniach, rozpoznaniu, hospitalizacji i leczeniu podejmuje uprawniony personel medyczny z uwzględnieniem stanu pacjenta, aktualnych wytycznych i lokalnych procedur.
+
+## 31. Pracownia porównania metod oznaczania wapnia
+
+Badanie przekrojowe Desgagnés i wsp. [11] z Alberty objęło 22 658 dorosłych, u których dostępne były jednoczesne oznaczenia wapnia całkowitego i zjonizowanego. W porównaniu klasyfikacji do trzech kategorii stężenia zgodność z referencyjnym oznaczeniem wapnia zjonizowanego wynosiła 74,5% dla nieskorygowanego wapnia całkowitego, 63,0% dla oryginalnego wzoru Payne'a i 58,7% dla jego uproszczonej wersji. Różnice względem nieskorygowanej wartości to odpowiednio 11,5 i 15,8 punktu procentowego. Wzory szczególnie często prowadziły do błędnej klasyfikacji w grupie z małym stężeniem albuminy. Nie są to dane o bezpieczeństwie leczenia ani indywidualne prawdopodobieństwa rozpoznania. Badanie przekrojowe obejmowało określoną populację i metody laboratoryjne; nie unieważnia automatycznie lokalnych procedur czy wytycznych dla konkretnej choroby. Nie należy jednak zastępować pomiaru biologicznie czynnej frakcji wzorem tylko dlatego, że wynik obliczenia jest łatwiej dostępny.
+
+### Stacja A. Sześć kart odczytu dowodów
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| WP1 | Obliczony wynik przedstawiono jako bezpośrednio zmierzony wapń zjonizowany. | Rozdzielić metodę obliczenia i oznaczenia laboratoryjnego. |
+| WP2 | 74,5% zgodności nazwano czułością wykrywania hiperkalcemii. | Odróżnić zgodność trzech kategorii od czułości wobec jednej kategorii. |
+| WP3 | Różnicę 15,8 p.p. nazwano 15,8% względnej poprawy. | Zachować jednostkę punktów procentowych. |
+| WP4 | Wynik uzyskano w innej populacji, bez informacji o metodach. | Oznaczyć ograniczenie porównywalności. |
+| WP5 | Nie ma wartości albuminy, przyjęto ją z domysłu. | Zachować brak; nie wytwarzać wyniku obliczonego z założenia. |
+| WP6 | Model opisuje nagłe ciężkie pogorszenie przed wyjaśnieniem rozbieżności. | Przy faktycznym zagrożeniu natychmiast wezwać 112/999, nie czekać na ćwiczenie. |
+
+### Stacja B. Granice porównania
+
+Dla dwóch fikcyjnych raportów zapisz, jaka metoda została użyta, czy wynik jest pomiarem czy obliczeniem, jaki jest zakres odniesienia i czego nadal nie wiadomo. Nie wykonujemy badań, nie pobieramy próbek ani nie rozstrzygamy leczenia. Oceniana jest poprawność rachunku i interpretacji literatury.
+
+[H5P: cztery pola opisu wapnia](h5p/06_05_cztery_pola_opisu_wapnia.h5p) — klikalna plansza, cztery etapy i animacja z tekstową alternatywą: metoda → typ wyniku → zakres → ograniczenia. Trzy zadania z feedbackiem, do pilotażu Moodle.
