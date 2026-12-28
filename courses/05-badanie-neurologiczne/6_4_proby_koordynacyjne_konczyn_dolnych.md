@@ -1138,6 +1138,25 @@ Badanie ma wartość wtedy, gdy jest bezpieczne, zrozumiałe dla pacjenta, przep
 
 ---
 
+## 24a. Pracownia: opis koordynacji a prognozowanie upadku
+
+NICE NG249 (2025) zastępuje wcześniejszą CG161. Dokument obejmuje osoby od 65. roku życia oraz grupę 50–64 lat z dodatkowymi czynnikami ryzyka upadków. W zaleceniu 1.1.1 odradza stosowanie narzędzi służących do przewidywania indywidualnego ryzyka upadku; w 1.1.2–1.2.2 omawia znaczenie historii zdarzeń i wieloaspektowej profesjonalnej oceny. Nie oznacza to rezygnacji z oceny funkcjonalnej, lecz wskazuje jej właściwy zakres. Wynik jednej próby koordynacyjnej nie jest samodzielnym oszacowaniem ryzyka przyszłego upadku. Ocena kończyny w danej pozycji i ocena współdziałania segmentów w zadaniu funkcjonalnym stanowią różne obserwacje. Zalecenie dotyczy określonej populacji i nie zastępuje pilnej oceny przy nagłych objawach.
+
+### Sześć fikcyjnych kart dokumentacyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KD1 | Opis próby kończynowej nazwano prognozą liczby przyszłych upadków. | Rozdzielić obserwację i przewidywanie ryzyka. |
+| KD2 | Wynik jednego zadania przeniesiono na każdy rodzaj aktywności. | Zachować faktyczny kontekst. |
+| KD3 | W opisie brak danych o ograniczeniu ruchu z innej przyczyny. | Zaznaczyć brak; nie wnioskować o etiologii. |
+| KD4 | Nieudokumentowany wynik uznano za prawidłowy. | Rozróżnić brak danych od wyniku. |
+| KD5 | Raport powołuje się wyłącznie na zastąpioną CG161. | Odszukać aktualne NG249 i sprawdzić właściwą populację. |
+| KD6 | Fikcyjna karta opisuje nagły nowy deficyt neurologiczny. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc 112/999, nie kontynuować próby. |
+
+W dwunastu modelowych kartach dziesięć wskazuje zakres zadania, osiem podaje ograniczenie wnioskowania, siedem oba. Oba: 58,3%; co najmniej jedno: 11/12; żadnego: 1/12. To audyt kompletności, nie skala ryzyka. Nie wykonujemy żadnych rzeczywistych prób równowagi, ruchów kończyn czy chodu. Źródło [NICE NG249, §1.1–1.2](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations), EN, odczyt 28.12.2026.
+
+[H5P: cztery pola opisu koordynacji](h5p/06_04_cztery_pola_opisu_koordynacji.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnym feedbackiem; wspólny autorski schemat graficzny. Tabela stanowi alternatywę tekstową. Pakiet content-only do pilotażu, bez potwierdzenia renderowania i importu Moodle.
+
 ## 25. Bibliografia i materiały źródłowe
 
 1. National Institutes of Health, National Database for Autism Research / NDA. **Scale for the Assessment and Rating of Ataxia (SARA), data structure and item definitions.**  
@@ -1194,8 +1213,9 @@ Badanie ma wartość wtedy, gdy jest bezpieczne, zrozumiałe dla pacjenta, przep
 18. OpenEHR Clinical Knowledge Manager. **SARA – Heel-shin slide assessment archetype.** Opis wariantu procedury i odpowiedzi punktowych.  
     https://ckm.openehr.org/ckm/archetypes/1013.1.2661
 
-19. National Institute for Health and Care Excellence (NICE). **Falls in older people: assessing risk and prevention. Guideline CG161.**  
-    https://www.nice.org.uk/guidance/cg161
+19. National Institute for Health and Care Excellence (NICE). **Falls: assessment and prevention in older people and in people 50 and over at higher risk. Guideline NG249 (2025); zastąpiła CG161.**  
+    https://www.nice.org.uk/guidance/ng249/chapter/Recommendations
+    Aktualizację potwierdzono w części Update information, s. 41: https://www.nice.org.uk/guidance/ng249/resources/falls-assess-ment-and-prevention-in-older-people-and-in-people-50-and-over-at-higher-risk-pdf-66143964997573#page=41
 
 20. World Health Organization. **International Classification of Functioning, Disability and Health (ICF).** Kontekst oceny aktywności, ograniczeń i uczestnictwa.  
     https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health

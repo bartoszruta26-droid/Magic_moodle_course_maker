@@ -485,6 +485,9 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Ocena precyzji i rytmu ruchu
 
 ### 6.4. Próby koordynacyjne kończyn dolnych
+
+- [Rozdział i pracownia zakresu opisu](6_4_proby_koordynacyjne_konczyn_dolnych.md)
+- [H5P do pilotażu](h5p/06_04_cztery_pola_opisu_koordynacji.h5p)
 - Próba pięta–kolano
 - Próba pięta–goleń
 - Naprzemienne zginanie i prostowanie stóp
