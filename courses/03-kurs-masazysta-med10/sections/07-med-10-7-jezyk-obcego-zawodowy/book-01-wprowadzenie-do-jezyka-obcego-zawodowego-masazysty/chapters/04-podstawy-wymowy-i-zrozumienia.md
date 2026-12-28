@@ -118,6 +118,30 @@ AHRQ w materiale o zrozumiałej komunikacji podkreśla potrzebę prostych, konkr
 
 Oceniaj wyłącznie zrozumiałość przekazu i prawidłowe rozpoznanie modelowego numeru. W sześciu kartach pięć prawidłowo rozpoznanych numerów oznacza 83,3%, nie ocenę kwalifikacji zawodowych. Odtwarzanie nagrań ogranicza się do dozwolonego odsłuchu u wydawcy; w repozytorium pozostają odsyłacze.
 
+## 9. Stacja F. Check-back i teach-back — dwa różne cele
+
+Rozmowa zawodowa w języku obcym wymaga sprawdzenia, czy informacja dotarła w odpowiednim znaczeniu. W TeamSTEPPS AHRQ metoda check-back polega na powtórzeniu otrzymanego komunikatu i potwierdzeniu jego zgodności przez nadawcę. Teach-back służy sprawdzeniu, czy osoba może własnymi słowami wyjaśnić przekazaną informację. Obie metody sprzyjają zrozumieniu, lecz rozpoznanie dosłownego brzmienia nie gwarantuje umiejętności zastosowania informacji. W zadaniu ćwiczymy wyłącznie fikcyjne rozmowy organizacyjne bez zaleceń klinicznych.
+
+| Angielski | Polski sens | Cel |
+|---|---|---|
+| Could you repeat the room number? | Czy możesz powtórzyć numer sali? | Rozpoznać konkretną informację. |
+| I heard room twenty. Is that correct? | Usłyszałem/am sala 20. Czy dobrze? | Potwierdzić otrzymany komunikat. |
+| Let me check that again. | Sprawdzę to ponownie. | Zasygnalizować potrzebę kontroli. |
+| Could you explain it in your own words? | Czy możesz wyjaśnić to własnymi słowami? | Sprawdzić sens, nie mechaniczne powtórzenie. |
+
+W języku polskim i angielskim pozostawienie krótkiej pauzy na odpowiedź ułatwia przekaz. Gdy rozmówca ma ograniczony dostęp do informacji, należy wybrać odpowiednią formę i w razie potrzeby właściwego tłumacza. Nie traktujemy obcego akcentu jako błędu moralnego ani nie uznajemy odpowiedzi wyłącznie na podstawie szybkości lub płynności mówienia.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| F1 | Odbiorca powtórzył inny numer sali, nadawca nie zareagował. | Pętla nie została zamknięta; potrzebne sprostowanie. |
+| F2 | Uczestnik odpowiada „yes”, nie umie wyjaśnić informacji. | Nie utożsamiać odpowiedzi ze zrozumieniem. |
+| F3 | Wiadomość tekstowa uległa automatycznej korekcie. | Potwierdzić treść z nadawcą, nie zgadywać znaczenia. |
+| F4 | Głos w nagraniu jest niewyraźny. | Poprosić o dostępny wariant tekstowy lub wsparcie. |
+| F5 | Rozmówca bez wspólnego języka prosi o wyjaśnienie. | Zorganizować właściwe wsparcie, nie wymuszać potwierdzenia. |
+| F6 | Fikcyjna karta opisuje nagłe ciężkie zagrożenie. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc. |
+
+Na stronie [AHRQ: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) dostępna jest krótka ilustracja wideo odnosząca się do ograniczonej znajomości języka angielskiego (EN, podany czas 57 s). Oglądanie jest dobrowolne; alternatywą jest powyższa tabela. Nie pobierano filmu ani nie potwierdzono licencji redystrybucji. W sześciu kartach poprawne rozróżnienie czterech metod i granic oznacza 4/6 ≈ 66,7%; nie stanowi oceny kwalifikacji. Po dwa punkty za kartę i cztery za wskazanie różnicy między potwierdzeniem odbioru a zrozumieniem.
+
 ## Źródła
 
 1. Cambridge Dictionary. [Pain — pronunciation][1], EN.
@@ -135,6 +159,8 @@ Oceniaj wyłącznie zrozumiałość przekazu i prawidłowe rozpoznanie modeloweg
 
 7. Cambridge Dictionary. [Fifteen — wymowa](https://dictionary.cambridge.org/pronunciation/english/fifteen), EN.
 8. AHRQ. [Key Strategies for Clear Communication](https://www.ahrq.gov/health-literacy/improve/precautions/tool4a.html), EN, 3. wydanie narzędzi edukacyjnych.
+
+9. AHRQ. [TeamSTEPPS: Check-Back (or Repeat-Back)](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN, odsyłacz do materiału edukacyjnego i filmu.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji nagrań. Recenzja językowa i zawodowa otwarte.
 
