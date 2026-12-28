@@ -578,6 +578,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Komunikacja alternatywna
 
 ### 7.5. Funkcje wzrokowo-przestrzenne i praksja
+- [Rozdział i pracownia](7_5_funkcje_wzrokowo_przestrzenne_i_praksja.md) · [H5P do pilotażu](h5p/07_05_cztery_pola_opisu_przestrzeni.h5p)
 - Kopiowanie figur
 - Orientacja przestrzenna
 - Konstrukcja i rysowanie

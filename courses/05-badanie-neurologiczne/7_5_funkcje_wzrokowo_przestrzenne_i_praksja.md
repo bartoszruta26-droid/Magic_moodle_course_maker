@@ -1422,3 +1422,20 @@ Cele powinny być funkcjonalne i mierzalne, na przykład:
 - [Catherine Bergego Scale i KF-NAP – przegląd](https://pmc.ncbi.nlm.nih.gov/articles/PMC3445290/).
 
 **Zasada końcowa:** rzetelne badanie funkcji wzrokowo-przestrzennych i praksji wymaga rozdzielenia widzenia, percepcji, rozpoznawania, uwagi przestrzennej, planowania i wykonania ruchu. Badający powinien łączyć standaryzowane próby z obserwacją codziennych czynności, dokumentować ograniczenia pomiaru i reagować na objawy alarmowe bez zwłoki. Celem jest nie tylko opis deficytu, ale także poprawa bezpieczeństwa, samodzielności i uczestnictwa pacjenta w życiu rodzinnym i społecznym.
+
+## 27. Pracownia interpretacji: obserwacja funkcjonalna i wynik narzędzia
+
+> Uzupełnienie do niezależnego przeglądu neurologicznego i pedagogicznego. Wyłącznie analiza danych zagregowanych oraz fikcyjnych notatek na papierze. Nie przeprowadzamy testów na osobach, nie odtwarzamy arkuszy ani nie ćwiczymy prowadzenia pojazdów lub czynności obciążających. Nie rozpoznajemy zaburzeń na podstawie kart.
+
+Nishida i wsp. (2021) [19] przeanalizowali ocenę zaniedbywania przestrzennego w japońskim oddziale rehabilitacji poudarowej. W grupie 22 osób odsetek wykrytych przypadków wynosił 63,6% przy KF-NAP-J i 22,7% przy BIT. Było to porównanie odsetków uzyskanych różnymi metodami, a nie dowód czułości względem niezależnego wzorca odniesienia. Inne warunki, etap choroby oraz sposób doboru osób ograniczają uogólnienie. [Badanie pierwotne, PMC7889335](https://pmc.ncbi.nlm.nih.gov/articles/PMC7889335/) (EN, CC BY, artykuł; nie oznacza licencji na reprodukcję narzędzi). 
+
+| Karta | Materiał dydaktyczny | Rozwiązanie |
+|---|---|---|
+| WP1 | 63,6% z 22 osób. | Około 14 osób; odsetek w tej grupie. |
+| WP2 | 22,7% z 22 osób. | Około 5 osób; nie oznacza liczby wszystkich chorych. |
+| WP3 | Różnica obu odsetków. | 40,9 punktu procentowego; bez informacji o indywidualnej zgodności. |
+| WP4 | Wynik notatki opisano jako rozpoznanie. | Rozdziel obserwację, wniosek i ocenę kompetentnego zespołu. |
+| WP5 | Nie podano daty ani warunków obserwacji. | Oznacz brak, nie wpisuj wyniku prawidłowego. |
+| WP6 | Model dotyczy nagłego początku zaburzeń neurologicznych. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999, nie czekać na test. |
+
+Samokontrola: zapisz różnicę między odsetkiem dodatnich wyników i czułością, a następnie opisz ograniczenia obu źródeł. [H5P: cztery pola opisu przestrzeni](h5p/07_05_cztery_pola_opisu_przestrzeni.h5p) zawiera klikalną planszę, cztery etapy, animację 3,2 s i trzy pytania ze specyficzną informacją zwrotną. Alternatywa tekstowa: metoda, mianownik, kontekst, granica wnioskowania. Współdzielony autorski szablon graficzny, pakiet do pilotażu Moodle, niezweryfikowane renderowanie i import. Odczyt źródła 28.12.2026.
