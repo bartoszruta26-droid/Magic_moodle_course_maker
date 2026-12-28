@@ -1,0 +1,71 @@
+::KAT_FORM_39_03_01_K::Który obraz Jk 3,3–4 ilustruje relację kierunku części i całości? {
+~Źródło i drzewo#Te obrazy dotyczą niezgodności.
+=Wędzidło i ster#Tak, oba obrazy odnoszą mały element do kierunku.
+~Tylko ogień#Ogień akcentuje rozległość następstw.
+}
+
+::KAT_FORM_39_03_02_R::Co podkreśla obraz ognia w Jk 3,5–6? {
+~Zawsze ten sam kierunek#Kierunek jest odrębnym pytaniem.
+~Dokładną liczbę skutków#Tekst nie podaje takiej liczby.
+=Kontrast małego początku i rozległych następstw#Tak, nie określa konkretnej wielkości skutku.
+}
+
+::KAT_FORM_39_03_03_N::Który zestaw ilustruje niezgodność przy tym samym zakresie? {
+=V ma tylko A, ale obraz V zawiera B#Tak, B jest kontrprzykładem.
+~V ma tylko A, osobne W zawiera B#Zakresy różnią się.
+~V ma tylko tytuł bez obrazu#Brak danych nie dowodzi sprzeczności.
+}
+
+::KAT_FORM_39_03_04_G::Czego nie można wyprowadzić z samej przenośni steru? {
+~Odniesienia do obrazu steru#To źródłowo dostępny obraz.
+~Relacji małego elementu do całości#To zamierzony aspekt porównania.
+=Instrukcji kierowania ludźmi#Tak, byłoby to nieuprawnione przeniesienie.
+}
+
+::KAT_FORM_39_03_05_kierunek::Dwie równe etykiety prowadzą do różnych działów. Co się zmienia? {
+=Kierunek przypisania#Tak, wielkość wydruku pozostaje stała.
+~Liczba symboli z konieczności#Nie podano zmiany liczby.
+~Czyjaś postawa moralna#Karty nie opisują osób.
+}
+
+::KAT_FORM_39_03_06_kopie::Sześć udokumentowanych kopii tego samego X oznacza {
+~Sześć różnych autorów#Nie podano autorstwa.
+=Sześć zapisów X#Tak, nie sześć niezależnych źródeł.
+~Sześć skutków wobec osób#Nie opisano żadnych osób.
+}
+
+::KAT_FORM_39_03_07_brak::Karta B3 bez legendy pozwala określić {
+~Kierunek z liczby kopii#Liczba nie zastępuje legendy.
+=Liczbę kopii, ale nie kierunek#Tak, oba pola są odrębne.
+~Zamiar osoby drukującej#Dane o zamiarze nie występują.
+}
+
+::KAT_FORM_39_03_08_zakres::V zawiera przynajmniej jedno A, a karta V ma A A B. Jakie są zapisy? {
+=Zgodne w podanym zakresie#Tak, wystąpienie B nie obala istnienia A.
+~Sprzeczne przez każde B#Tak byłoby przy wyłącznie A.
+~Nieczytelne z powodu B#Zapis wyraźnie zawiera A.
+}
+
+::KAT_FORM_39_03_09_wspol::Karta D4 zmienia dział i zawiera cztery kopie. Jak ją oznaczyć? {
+~Wyłącznie N#Nie podano sprzecznych twierdzeń.
+~Nie można oznaczyć dwóch cech#Pola nie są wzajemnie wykluczające.
+=K i R#Tak, cechy współwystępują, ale są różne.
+}
+
+::KAT_FORM_39_03_10_gatunek::Orędzie Franciszka 24.01.2023 jest {
+=Późniejszym dokumentem interpretacyjnym#Tak, ma odrębną datę i kontekst.
+~Kolejnym wersetem Jk 3#Nie należy do tekstu biblijnego.
+~Autorskim modelem kart wystawy#To odrębne oficjalne orędzie.
+}
+
+::KAT_FORM_39_03_11_analogia::Karty z literami A i B są {
+~Dosłownym cytatem Listu Jakuba#Litery należą do fikcyjnej planszy.
+~Dowodem o rzeczywistej osobie#Żadnych takich danych nie ma.
+=Autorską analogią dydaktyczną#Tak, nie są zdaniem biblijnym.
+}
+
+::KAT_FORM_39_03_12_ocena::Czego dotyczy rubryka pracowni? {
+~Siły przekonań uczestnika#Nie badamy przekonań.
+=Poprawności analizy źródła i granic#Tak, ocenia wyłącznie zadanie tekstowe.
+~Gotowości do obrzędu#Nie jest to kryterium sakramentalne.
+}
