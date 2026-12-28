@@ -141,6 +141,28 @@ W fikcyjnym gabinecie pracownik ma wykonywać zadania A oraz zadania B. Karta A 
 Prowadzący daje uczestnikom osiem fikcyjnych rekordów czynników. Sześć ma wskazane stanowisko, pięć ma udokumentowaną wielkość narażenia, cztery mają oba elementy. Uczestnik oblicza: kompletność obu pól 4/8 = 50%; co najmniej jedno pole 6 + 5 − 4 = 7 rekordów, czyli 87,5%; jeden rekord nie ma żadnego. Liczby mówią tylko o kompletności przyjętej próbki, nie o bezpieczeństwie miejsca pracy. Jeśli dokumentacja jest niepełna, nie wnioskujemy o niewystępowaniu zagrożenia. Sporządź krótką notatkę o niezgodności z podziałem na fakt, brak, odpowiedzialną rolę i dalszą kontrolę. Po dwa punkty za kartę oraz cztery za rachunek i interpretację. Nie sporządzamy dokumentu urzędowego. H5P pozostaje powiązany, a nowa stacja ma dostępną formę tekstową.
 
 
+## 9. Stacja H. Umowa z jednostką służby medycyny pracy i niezależność oceny
+
+[Art. 12–14 ustawy o służbie medycyny pracy][9], w tekście ujednoliconym uwzględniającym zmianę z 2026 r., opisuje organizację świadczeń realizowanych na podstawie pisemnej umowy. Zleceniodawca i podstawowa jednostka służby medycyny pracy uzgadniają między innymi zakres opieki, sposób rejestracji, organizację świadczeń i tryb przekazywania dokumentów. Ustawowy katalog obejmuje również przekazanie informacji o warunkach pracy i aktualnych wynikach pomiarów, a okres umowy co do zasady nie może być krótszy niż rok (art. 12 ust. 2 pkt 8). Art. 13 dotyczy wyboru jednostki w porozumieniu z przedstawicielami pracowników. Umowa organizuje świadczenia, ale nie pozwala pracodawcy narzucać treści orzeczenia; niezależność osób wykonujących zadania służby wynika z art. 3.
+
+Nowelizacja rozporządzenia [6] wymaga uprzedniego osobistego zbadania osoby w przypadkach wskazanych w nowym §3 ust. 1. Nie należy utożsamiać elektronicznej postaci dokumentu z zastąpieniem badania samą czynnością administracyjną. Art. 11 ust. 3 ustawy [9] dotyczy poufności dokumentacji i zasad jej udostępniania. W modelu rozdzielamy organizację świadczenia, decyzję medyczną, przekazanie wymaganego orzeczenia i dane przeznaczone dla uprawnionych odbiorców.
+
+### Stacja H1. Mapa odpowiedzialności
+
+Fikcyjny gabinet zatrudnia osoby na dwóch stanowiskach. Prowadzący daje kartę umowy bez określonej daty końcowej, kartę rejestracji bez wskazanej jednostki oraz informację, że orzeczenie jest oczekiwane. Uczestnik identyfikuje niezbędne wyjaśnienia organizacyjne. Nie przygotowuje rzeczywistej umowy, nie kontaktuje się z placówką, nie bada osób i nie ustala zdolności do pracy.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| BL31 | Umowa jest jedynie ustnym ustaleniem. | Wskazać wymóg formy pisemnej z art. 12 ust. 1. |
+| BL32 | Modelowy okres umowy wynosi sześć miesięcy. | Sprawdzić wymaganie co najmniej roku, art. 12 ust. 2 pkt 8. |
+| BL33 | Pracodawca chce samodzielnie ustalić wynik orzeczenia. | Rozdzielić organizację i niezależną ocenę lekarza. |
+| BL34 | Orzeczenie elektroniczne przedstawiono jako rezygnację z osobistego badania. | Uwzględnić wymaganie z §3 ust. 1. |
+| BL35 | Kontrolę realizacji umowy utożsamiono z prawem odczytu całej dokumentacji. | Odróżnić kontrolę organizacyjną od zasad dostępu do danych. |
+| BL36 | Zgłoszenie wizyty uznano za ukończone badanie. | Zachować odrębne statusy i właściwą rolę. |
+
+W dwunastu modelowych kartach organizacji badania dziewięć ma potwierdzony zakres świadczeń, siedem opisany kanał przekazania dokumentu, sześć oba pola. Oba: 50%; co najmniej jedno: 10/12 ≈ 83,3%; dwie karty nie mają żadnego. To audyt kompletności, nie ocena legalności poszczególnych umów. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. H5P pozostaje powiązany; decyzje prawne i medyczne wymagają odrębnej kompetencji.
+
+
 ## Źródła
 
 1. Kodeks pracy, tekst jednolity Dz.U. 2026 poz. 1245, [art. 229][1], PL.
@@ -164,6 +186,9 @@ Prowadzący daje uczestnikom osiem fikcyjnych rekordów czynników. Sześć ma w
 8. PIP. [Informacje w skierowaniu na badania profilaktyczne][8], PL; odczyt 28.12.2026.
 [7]: https://eli.gov.pl/api/acts/DU/2023/607/text.html
 [8]: https://www.pip.gov.pl/dla-pracodawcow/pytania-i-odpowiedzi/jakie-informacje-nalezy-zamiescic-w-skierowaniu-pracownika-na-badania-profilaktyczne?tmpl=pdf
+
+9. Ustawa z 27.06.1997 r. o służbie medycyny pracy, Dz.U. 2022 poz. 437 ze zm. (Dz.U. 2026 poz. 187), [art. 3, 11–14][9], PL; tekst ujednolicony z 12.03.2026, odczyt 28.12.2026.
+[9]: https://eli.gov.pl/api/acts/DU/1997/593/text/U/D19970593Lj.pdf#page=11
 
 Odczyt art. 229 §1¹–1³ oraz §4 w tekście jednolitym Dz.U. 2026 poz. 1245, s. 82–83; 28.12.2026. Przy zastosowaniu do rzeczywistej sprawy wymagane jest sprawdzenie późniejszych zmian i właściwa ocena prawna. Usunięto nieadekwatny szablon procedur masażu z rozdziału prawnego; zachowano oznaczenie rekonstrukcji. Cel 2500–3500 słów, niezależna recenzja prawna i BHP oraz pilotaż otwarte.
 
