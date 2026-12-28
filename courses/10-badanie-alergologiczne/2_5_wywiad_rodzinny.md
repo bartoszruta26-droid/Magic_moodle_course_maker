@@ -131,6 +131,31 @@ W pierwszej fikcyjnej karcie zapisano, że informacje o rodzinnej historii atopi
 
 W dziesięciu fikcyjnych rekordach sześć zawiera określony czas zdarzenia, osiem czas uzyskania wiadomości, a pięć oba. Oba pola: 5/10 = 50%; co najmniej jedno: 9/10 = 90%. Wskaźniki odnoszą się do dokumentacji, nie ryzyka choroby. Po dwa punkty za kartę i cztery za rachunek wraz z nazwaniem ograniczenia. Dotychczasowy H5P pozostaje powiązany.
 
+## 9. Stacja G. Zmiana rodzinnej informacji i ślad niepewności
+
+Wywiad rodzinny ulega zmianie nie tylko wtedy, gdy pojawia się nowe rozpoznanie. Wcześniejsza informacja może zostać doprecyzowana lub zakwestionowana. CDC zwraca uwagę na znaczenie historii rodzinnej w opiece nad dziećmi; jej wartość zależy jednak od jakości informacji oraz kontekstu klinicznego. Nie wolno zamieniać samoopisu krewnego w potwierdzone rozpoznanie ani wymagać od dziecka zdobycia dokumentów innych osób.
+
+| Pole | Modelowy wpis | Czego nie wnioskować |
+|---|---|---|
+| Relacja | Krewny pierwszego stopnia według osoby zgłaszającej | Nie potwierdza rozpoznania. |
+| Treść | Wspomnienie reakcji po posiłku | Nie identyfikuje alergenu ani mechanizmu. |
+| Dokument | Dokument nieudostępniony | Nie oznacza braku choroby. |
+| Aktualizacja | W późniejszej rozmowie doprecyzowano informację | Nie usuwa potrzeby zachowania śladu korekty. |
+
+Zadanie odbywa się na fikcyjnych kartach, bez kontaktu z krewnymi, badań i prób prowokacji. Wpis zmieniamy przez nowe udokumentowane ustalenie i wskazanie poprzedniej wersji, z zachowaniem zasad prywatności.
+
+| Karta | Sytuacja | Rozwiązanie |
+|---|---|---|
+| G1 | Pierwszy zapis „alergia na mleko”, później pojawia się wyłącznie opis bólu brzucha. | Odnotować doprecyzowanie i nie utożsamiać objawu z alergią. |
+| G2 | Rodzina zna obecny stan krewnego, lecz nie datę początku. | Zapisać nieznaną datę odrębnie od daty uzyskania wiadomości. |
+| G3 | Dwie relacje dotyczą prawdopodobnie tej samej osoby. | Zapobiec podwójnemu liczeniu, bez domyślnego łączenia tożsamości. |
+| G4 | Uczestnik nie zna historii jednej strony rodziny. | Zachować kategorię brak danych. |
+| G5 | Osoba zgłaszająca nie życzy sobie kontaktu z krewnym. | Uszanować granicę; nie uzyskiwać informacji bez podstawy. |
+| G6 | Pojawia się sprzeczne rozpoznanie w dwóch fikcyjnych zapisach. | Oznaczyć rozbieżność do wyjaśnienia przez właściwego specjalistę. |
+
+**Obliczenie.** Z 12 wpisów siedem ma znane źródło, pięć znaną datę zdarzenia, trzy oba pola. Udział z oboma to 25%; liczba z co najmniej jednym polem wynosi 7+5−3=9 (75%). Trzy nie mają żadnego z tych pól. Nie obliczono częstości alergii, a jedynie kompletność syntetycznych danych. W ocenie zadania należy podać osobno niepewność i sposób jej zachowania.
+
+
 ## Źródła
 
 1. CDC. [About Family Health History][1], 24.09.2024, EN, odsyłacz do źródła.
@@ -156,5 +181,7 @@ W dziesięciu fikcyjnych rekordach sześć zawiera określony czas zdarzenia, os
 
 9. CDC. [Family Health History and Your Child][9], EN, aktualizacja historii i adopcja.
 [9]: https://www.cdc.gov/family-health-history/family-health-history-and-you/family-health-history-and-your-child.html
+
+10. CDC. [Family Health History and Your Child](https://www.cdc.gov/family-health-history/family-health-history-and-you/family-health-history-and-your-child.html), aktualizacja 24.08.2026, EN; odsyłacz bez reprodukcji.
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów; recenzja kliniczna otwarta.
