@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-labelledby="title desc">
+<title id="title">C–F–D–T: cztery pola uczenia się</title>
+<desc id="desc">C określa zamiar: nazwa i miejsce. F pokazuje, czy program daje własną próbę. D pokazuje pierwszą kartę i korektę. T pokazuje inną kartę z tym samym kryterium. Kolejność czterech kroków nie stanowi oceny kwalifikacji.</desc>
+<rect width="920" height="520" fill="#f1f5f9"/>
+<text x="35" y="46" font-family="sans-serif" font-size="26" fill="#172554">Od programu do własnej pracy</text>
+<g font-family="sans-serif" fill="#172554">
+<rect x="35" y="72" width="410" height="176" rx="14" fill="#dbeafe"/>
+<text x="55" y="108" font-size="23" font-weight="bold">C · CEL</text>
+<text x="55" y="143" font-size="19">Rozróżniam nazwę i miejsce</text>
+<text x="55" y="175" font-size="18">na nowej karcie</text>
+<text x="55" y="210" font-size="17">Czynność + przedmiot + warunek</text>
+<rect x="475" y="72" width="410" height="176" rx="14" fill="#fef3c7"/>
+<text x="495" y="108" font-size="23" font-weight="bold">F · FORMAT</text>
+<text x="495" y="143" font-size="19">Pokaz ≠ własne wykonanie</text>
+<text x="495" y="175" font-size="18">Program: próba i omówienie?</text>
+<text x="495" y="210" font-size="17">Brak zapisu ≠ pewny brak okazji</text>
+<rect x="35" y="275" width="410" height="176" rx="14" fill="#dcfce7"/>
+<text x="55" y="312" font-size="23" font-weight="bold">D · DZIAŁANIE</text>
+<text x="55" y="348" font-size="19">Pierwsza karta → komentarz</text>
+<text x="55" y="380" font-size="18">→ poprawiona karta</text>
+<text x="55" y="415" font-size="17">Zachowaj uzasadnienie zmiany</text>
+<rect x="475" y="275" width="410" height="176" rx="14" fill="#ede9fe"/>
+<text x="495" y="312" font-size="23" font-weight="bold">T · TRANSFER</text>
+<text x="495" y="348" font-size="19">Nowe wartości i układ</text>
+<text x="495" y="380" font-size="18">Ta sama jawna reguła zadania</text>
+<text x="495" y="415" font-size="17">Nie wnioskuj ponad przykład</text>
+<text x="35" y="497" font-size="16">Model dydaktyczny · fikcyjne papierowe karty · bez oceny uprawnień</text>
+</g>
+</svg>
