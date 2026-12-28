@@ -185,6 +185,35 @@ Przygotuj trzy kartoniki opisujące ten sam fikcyjny warsztat: bieżący plan, r
 
 Po dwa punkty za kartę i cztery za poprawne zdania w trzech wersjach językowych z zachowaniem statusu. W razie pomyłki należy wskazać różnicę znaczeń oraz zaproponować poprawione sformułowanie. Dotychczasowy H5P pozostaje powiązany; tabele stanowią jego dostępne uzupełnienie tekstowe.
 
+## 10. Stacja H. Możliwość, obowiązek i potwierdzony status
+
+[Cambridge English Grammar Today][11] rozróżnia między innymi wyrażanie możliwości, konieczności, pewności i uprawnienia. W komunikacie organizacyjnym należy zachować nie tylko nazwę czynności, lecz także jej status oraz zakres obowiązku. W szczególności zakaz (must not, nicht dürfen) różni się od braku obowiązku (do not have to, nicht müssen) [12]. Odwołanie terminu (absagen) nie jest tym samym co jego przesunięcie (verschieben) [13–14]. Nie wolno zamieniać tych sformułowań na dowolny odpowiednik w celu uproszczenia komunikatu. Poniższe zdania dotyczą wyłącznie fikcyjnego warsztatu i nie ustanawiają rzeczywistych zasad organizacji opieki.
+
+| Polski | English | Deutsch |
+|---|---|---|
+| Sala może się zmienić. | The room may change. | Der Raum könnte sich ändern. |
+| Spotkanie zostało potwierdzone. | The meeting has been confirmed. | Das Treffen wurde bestätigt. |
+| Spotkanie zakończyło się. | The meeting has ended. | Das Treffen ist beendet. |
+| Spotkanie odwołano. | The meeting has been cancelled. | Das Treffen wurde abgesagt. |
+| Nie musi Pan/Pani przynosić notatek. | You do not have to bring notes. | Sie müssen keine Notizen mitbringen. |
+| Nie wolno wchodzić do zamkniętego pomieszczenia. | You must not enter the locked room. | Sie dürfen den abgeschlossenen Raum nicht betreten. |
+
+### Stacja H1. Sześć decyzji redakcyjnych
+
+Uczestnik dostaje stare i nowe ogłoszenie o fikcyjnym spotkaniu. W każdej wersji zaznacza status, czas oraz to, czy nadawca opisuje możliwość, wymóg, zakaz czy zdarzenie już dokonane. Następnie tworzy prostą kartę w językach PL, EN i DE. Nie musi ujawniać prywatnych powodów nieobecności.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| JN31 | Możliwą zmianę sali opisano jako dokonaną. | Zachować modalność i stan decyzji. |
+| JN32 | Potwierdzenie przyszłego spotkania nazwano jego zakończeniem. | Rozdzielić plan i wykonanie. |
+| JN33 | Odwołanie przetłumaczono jako przesunięcie. | Ustalić rzeczywiste zdarzenie, nie podawać nowego terminu bez podstaw. |
+| JN34 | „Do not have to” przetłumaczono jako zakaz. | Przywrócić informację o braku obowiązku. |
+| JN35 | „Nicht dürfen” opisano jako opcjonalność. | Rozpoznać zakaz i sprawdzić kontekst. |
+| JN36 | Tłumaczowi powierzono zmianę treści decyzji. | Wyjaśnić niejasność z autorem, nie zmieniać statusu samodzielnie. |
+
+Po dwa punkty za kartę i cztery za prawidłowe sformułowania oraz zachowanie zakresu. W razie niezgodności zatrzymaj wadliwy komunikat modelowy i popraw go na podstawie źródła. Dotychczasowy H5P pozostaje powiązany; tabela to jego dostępne uzupełnienie.
+
+
 ## Źródła
 
 1. HHS Office of Minority Health. [National CLAS Standards][1], EN.
@@ -207,6 +236,15 @@ Po dwa punkty za kartę i cztery za poprawne zdania w trzech wersjach językowyc
 [8]: https://dictionary.cambridge.org/pl/grammar/british-grammar/word-choice-actual-or-current
 [9]: https://dictionary.cambridge.org/dictionary/german-english/aktuell
 [10]: https://dictionary.cambridge.org/pl/grammar/british-grammar/eventually
+
+11. Cambridge Dictionary. [Modal verbs and modality][11], EN.
+12. Cambridge Dictionary. [Must][12], EN, objaśnienia obowiązku i braku obowiązku.
+13. Cambridge Dictionary. [Absagen][13], DE–EN.
+14. Cambridge Dictionary. [Verschieben][14], DE–EN.
+[11]: https://dictionary.cambridge.org/grammar/british-grammar/modal
+[12]: https://dictionary.cambridge.org/grammar/british-grammar/have-to-and-must
+[13]: https://dictionary.cambridge.org/dictionary/german-english/absagen
+[14]: https://dictionary.cambridge.org/dictionary/german-english/verschieben
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Zachowano oznaczenie rekonstrukcji; wcześniejszy szablon procedur masażu zastąpiono materiałem językowym zgodnym z tematem. Recenzja i pilotaż otwarte; cel 2500–3500 słów.
 
