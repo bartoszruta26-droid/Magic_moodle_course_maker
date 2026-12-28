@@ -1,0 +1,8 @@
+flowchart TD
+ A["Oceń kontakt, oddychanie i krążenie"] --> B{"Zagrożenie życia?"}
+ B -->|Tak| C["Przerwij badanie i wezwij pomoc"]
+ C --> D["Nadzoruj stan i przekaż dynamikę"]
+ B -->|Nie| E["Zmierz parametry i zapisz warunki"]
+ E --> F{"Pogorszenie stanu?"}
+ F -->|Tak| A
+ F -->|Nie| G["Oceń pozostałe czerwone flagi przed badaniem"]
