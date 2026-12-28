@@ -60,6 +60,27 @@ Wytnij z poniższej tabeli wyłącznie fikcyjne opisy. Uczestnik najpierw identy
 
 Przyjmijmy, że w 18 fikcyjnych odpowiedziach 12 opisuje wybrany przedmiot działania, 13 określa zamiar, a 9 zawiera oba elementy. Wyłącznie przedmiot: 3; wyłącznie zamiar: 4; oba: 9; żaden: 2. Jeśli 7 z tych 9 odpowiedzi opisuje również okoliczności, wszystkie trzy pola ma 7/18, czyli 38,9%. Obliczenie to służy wyłącznie diagnozie potrzeb edukacyjnych. Nie wolno zastępować oceny moralnej procentem wypełnienia rubryki. Uczestnik uzupełnia brakujące pole w jednej z kart i wskazuje, jaką informację nadal trzeba pozyskać. Wzorcowy wynik pracy to rozumowanie, które opisuje konkretny wybór, odróżnia cel i kontekst, pozostawia miejsce na niepewność oraz proponuje uczciwą alternatywę.
 
+## 6. Pracownia II. Dobro wspólne i przejrzystość decyzji
+
+KKK 1906–1909 rozróżnia w katolickim ujęciu dobra wspólnego poszanowanie podstawowych praw osoby, rozwój społeczności i bezpieczeństwo jej członków. Nie jest ono prostą sumą preferencji większości. Franciszek w *Fratelli tutti*, nr 115–116, wiąże solidarność zarówno z konkretną troską o człowieka, jak i z pracą nad społecznymi uwarunkowaniami nierówności. W przypadku wspólnej decyzji potrzebne są fakty o zasobach, przejrzyste uzasadnienie kryteriów i przestrzeń dla osób, których decyzja dotyczy. Te źródła mają charakter nauczania społecznego, nie zastępują norm odpowiedzialności prawnej konkretnej organizacji.
+
+### Stacja G. Dwa wyobrażone warianty przydziału
+
+Fikcyjna biblioteka ma 10 miejsc na zajęcia. W wariancie A osiem osób może uczestniczyć, dwie napotykają barierę komunikacyjną. W wariancie B dostępny format umożliwia udział dziesięciu osobom bez obniżenia bezpieczeństwa; potrzeba dodatkowo sprawdzić, czy organizator ma odpowiednie zasoby i uprawnienia. Pokrycie wynosi odpowiednio 80% i 100%. Sama liczba nie jest miarą sprawiedliwości. Uczestnik proponuje kryterium, które można uzasadnić każdej osobie, zachowuje prywatność, opisuje brakujące dane i wskazuje odpowiedzialność za ewentualne uzgodnienie.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PN11 | Wyłącznie liczba głosów ma zdecydować o dostępie do podstawowej informacji. | Rozważyć prawa osoby i realną możliwość uczestnictwa, nie tylko większość. |
+| PN12 | Organizacja pomaga jednorazowo, lecz powtarzająca się bariera pozostaje. | Odróżnić doraźne wsparcie od pracy nad przyczyną. |
+| PN13 | Każdy otrzymał identyczny materiał, ale nie każdy może z niego korzystać. | Sprawdzić dostępność równoważnego formatu. |
+| PN14 | W modelu uznano, że większa efektywność usprawiedliwia ujawnienie prywatnej historii. | Oddzielić cele organizacji od wymogu ochrony osoby. |
+| PN15 | Wskaźnik udziału poprawił się, ale nie zbadano bezpieczeństwa. | Nie utożsamiać dostępności z gotowością do wszystkich działań. |
+| PN16 | Uczestnika oceniono na podstawie odmowy opowiadania o własnej sytuacji. | Pozostawić dobrowolny wariant fikcyjny, oceniać argumentację. |
+
+### Stacja H. Ocena argumentu i alternatywy
+
+Każdy uczestnik wskazuje w jednej karcie trzy aspekty dobra wspólnego, uzasadnia propozycję i wskazuje potencjalne ryzyko. Za każde poprawne rozróżnienie przyznaje się dwa punkty, odrębne dwa za podanie granicy wiedzy. Wniosek nie stanowi orzeczenia o rzeczywistym sporze. [Interaktywny H5P – sześć decyzji prawa naturalnego](../h5p-01/szesc_decyzji_prawa_naturalnego.h5p) może służyć powtórzeniu analizy faktu, normy i działania. Zawiera planszę z hotspotami, cztery wybierane etapy, animację 3,2 s i sześć pytań; alternatywa tekstowa: tabela. Pakiet odczytany, render i Moodle otwarte; nie jest aktualizowanym PDF.
+
 ## Źródła
 
 [Katechizm Kościoła Katolickiego, 1954–1960 – prawo naturalne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html)
@@ -69,5 +90,7 @@ Przyjmijmy, że w 18 fikcyjnych odpowiedziach 12 opisuje wybrany przedmiot dzia�
 [KKK 1906–1912 – dobro wspólne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html)
 
 [KKK 1750–1756 – źródła moralności czynów i ocena moralna](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html) oraz [dalsze wyjaśnienie 1755–1756](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.html), EN; [Veritatis splendor, nr 78](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html), PL, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+[KKK 1906–1909 – dobro wspólne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html), EN; [Franciszek, Fratelli tutti 115–116](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Pierwotne źródła sprawdzono 24.12.2026. Materiał autorski, niezależna recenzja i próba importu Moodle pozostają otwarte.
