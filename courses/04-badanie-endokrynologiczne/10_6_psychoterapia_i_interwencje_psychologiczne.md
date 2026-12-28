@@ -161,6 +161,25 @@ W badaniu DiaMind van Son i współautorzy [9] przydzielili losowo 139 osób z c
 
 70/139 ≈ 50,4% oraz 69/139 ≈ 49,6% to udziały przydziału losowego, nie odsetki korzyści. Dla każdej publikacji zapisz identyfikator badania, czas, miarę i wynik. Po dwa punkty za pole, bez oceny uczestników. Nie wykonujemy żadnych technik psychologicznych ani testów na osobach, nie zmieniamy leczenia. H5P pozostaje powiązany.
 
+## 12. Pracownia I. Kontynuacja rozmowy i możliwość zmiany decyzji
+
+Wytyczna NICE NG197 [11], zalecenia 1.2.15–1.2.21, traktuje podsumowanie uzgodnień i późniejszy kontakt jako część procesu wspólnego podejmowania decyzji. Przy planowaniu wsparcia psychologicznego istotne jest zatem wskazanie tego, co uzgodniono, oraz tego, co pozostaje do rozważenia, z zachowaniem możliwości wcześniejszego ponownego omówienia decyzji. Informacja powinna odpowiadać potrzebom komunikacyjnym osoby i jasno wskazywać, gdzie można uzyskać dalsze wyjaśnienia. Nie jest to dowód efektu klinicznego ani obowiązek przyjęcia określonej formy pomocy. W kursie porządkujemy wyłącznie fikcyjną dokumentację, nie prowadzimy realnych rozmów terapeutycznych.
+
+### Stacja I1. Sześć kart ciągłości
+
+| Karta | Materiał fikcyjny | Rozwiązanie modelowe |
+|---|---|---|
+| I1 | Notatka zawiera nazwę formy wsparcia, ale bez potwierdzenia decyzji osoby. | Odróżnić ofertę od uzgodnienia. |
+| I2 | Osoba po rozmowie chce wcześniej zapytać o inne możliwości. | Zachować możliwość ponownego kontaktu, bez przymusu. |
+| I3 | Zapis pomija priorytet, który osoba wskazała w dyskusji. | Zachować zgłoszony priorytet bez wartościowania. |
+| I4 | Informacja ma formę niedostępną dla odbiorcy. | Uwzględnić preferowany dostępny format. |
+| I5 | W podsumowaniu brak odpowiedzialnej roli i terminu przeglądu. | Nazwać brak, skierować do właściwego zespołu. |
+| I6 | Obecność w rejestrze uznano za potwierdzenie przeprowadzenia psychoterapii. | Ustalić rzeczywisty status; nie domniemywać zdarzenia. |
+
+### Stacja I2. Cztery pola dokumentacji
+
+W modelu 16 kart 12 zawiera potwierdzone uzgodnienie, 10 wskazuje kontakt, osiem oba. Oba: 50%; co najmniej jedno: 14/16; żadnego: 2/16. To kompletność dokumentacji, nie efekt terapii. Uczestnik poprawia dwa fikcyjne zapisy, zachowując decyzję, priorytet, kontakt i termin. Nie przetwarzamy danych pacjentów, nie zmieniamy leczenia i nie wykonujemy technik psychologicznych. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. American Diabetes Association Professional Practice Committee. Facilitating positive health behaviors and well-being to improve health outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [ADA](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
@@ -177,5 +196,7 @@ W badaniu DiaMind van Son i współautorzy [9] przydzielili losowo 139 osób z c
 
 9. van Son J, Nyklíček I, Pop VJ i wsp. The effects of a mindfulness-based intervention on emotional distress, quality of life, and HbA1c in outpatients with diabetes (DiaMind): a randomized controlled trial. Diabetes Care. 2013;36:823–830. [PMID 23193218](https://pubmed.ncbi.nlm.nih.gov/23193218/), EN, odczyt 28.12.2026.
 10. van Son J, Nyklíček I, Pop VJ i wsp. Mindfulness-based cognitive therapy for people with diabetes and emotional problems: long-term follow-up findings from the DiaMind randomized controlled trial. J Psychosom Res. 2014;77:81–84. [PMID 24913347](https://pubmed.ncbi.nlm.nih.gov/24913347/), EN, odczyt 28.12.2026. Odsyłacze bez odtwarzania narzędzi i materiałów terapii.
+
+11. NICE. [Shared decision making, NG197, zalecenia 1.2.15–1.2.21, s. 12](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=12), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji dokumentu.
 
 Źródła pierwotnego szkicu sprawdzono 24.12.2026; nowe źródło i NG69 sprawdzono 28.12.2026; recenzja kliniczna i próba importu Moodle pozostają otwarte.
