@@ -1461,3 +1461,5 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - [5.1 — H5P: cztery pola opisu rozkładu czucia](h5p/05_01_cztery_pola_rozkladu_czucia.h5p) — ćwiczenie dokumentacyjne, pakiet do pilotażu.
 
 - [12.8 — H5P: cztery pola krytycznej oceny modelu AI](h5p/12_08_cztery_pola_oceny_modelu_ai.h5p) — ćwiczenie syntetyczne, do pilotażu.
+
+- [5.2 — H5P: cztery pola dostępności badania czucia](h5p/05_02_cztery_pola_dostepnosci_czucia.h5p) — ćwiczenie dokumentacyjne, do pilotażu.

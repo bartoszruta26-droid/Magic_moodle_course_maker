@@ -1429,3 +1429,25 @@ Poniższe źródła wykorzystano do opracowania zasad standaryzacji, oceny czuci
 ---
 
 **Zasada końcowa:** badanie czucia powinno być przeprowadzone tak, aby pacjent wiedział, czego się od niego oczekuje, badający nie podpowiadał wyniku, a każda interpretacja była proporcjonalna do jakości uzyskanych danych. Rzetelność oznacza zarówno umiejętność wykrycia deficytu, jak i gotowość do uczciwego stwierdzenia, że w danych warunkach nie można go wiarygodnie ocenić.
+
+## 30. Pracownia porównawcza — dostępność komunikacji a porównywalność wyniku
+
+[NHS England – Accessible Information Standard, implementation guidance][15] odróżnia zapis rozpoznania lub cechy sensorycznej od identyfikowania konkretnych potrzeb komunikacyjnych osoby. [NICE NG236, §1.12][16] w rehabilitacji po udarze omawia odpowiednie wsparcie komunikacji, w tym dostępne sposoby przekazywania informacji. Wnioski te pomagają odróżnić możliwość odebrania instrukcji i udzielenia odpowiedzi od rzeczywistego wyniku oceny czucia. Nie oznaczają dowolnego modyfikowania zwalidowanego protokołu. Jeżeli zmieniono sposób odpowiedzi, należy odnotować odstępstwo i jego wpływ na interpretację zgodnie z właściwą metodą. Nie traktujemy wyniku nieocenialnego jako zera lub ubytku.
+
+### 30.1. Sześć fikcyjnych kart
+
+Praca z wymyślonymi dokumentami: nie wykonujemy bodźców, prób czucia, testów komunikacji na osobach ani rozpoznania.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PC1 | Dokument podaje rozpoznanie afazji, ale nie opisuje indywidualnej formy komunikacji. | Ustalić potrzebę właściwego wsparcia, bez domysłów. |
+| PC2 | Brak odpowiedzi po przekazaniu niedostępnej instrukcji uznano za deficyt czucia. | Oznaczyć ograniczenie i brak wiarygodnej oceny. |
+| PC3 | Relację osoby uzupełnił opiekun bez wskazania źródła. | Rozdzielić oba źródła i zachować udział osoby. |
+| PC4 | Dwie wersje dokumentu różnią się sposobem odpowiedzi. | Zachować metrykę i ograniczenie porównania. |
+| PC5 | Zmianę formalnego protokołu przedstawiono jako niezmienioną metodę. | Odnotować odstępstwo; nie przypisywać walidacji. |
+| PC6 | Fikcyjna karta opisuje nagły deficyt neurologiczny z zaburzeniem mowy. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999, nie odraczać dla ćwiczenia. |
+
+W 25 fikcyjnych opisach 19 wskazuje formę przekazu, 16 warunki odpowiedzi, 12 oba pola. Oba: 48%; co najmniej jedno: 23/25 = 92%; dwa nie mają żadnego. To audyt dokumentacji, nie miara zdolności poznawczych. Po dwa punkty za kartę i cztery za obliczenia oraz ograniczenie. [H5P: cztery pola dostępności badania czucia](h5p/05_02_cztery_pola_dostepnosci_czucia.h5p) — cztery hotspoty, cztery obrazy etapów, autorski GIF 3,2 s bez pętli oraz trzy pytania i objaśnienia. Alternatywa: tabela. Test Moodle i przegląd kliniczny otwarte.
+
+15. NHS England. [Accessible Information Standard – implementation guidance](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/), EN.
+16. NICE. [Stroke rehabilitation in adults, NG236, §1.12](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations), EN. Odczyt 28.12.2026.
