@@ -114,11 +114,34 @@ Zapisz dwie mocne strony przedstawionej pracy i jedną konkretną rzecz do wyja�
 
 [7]: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html
 
+## 8. Pracownia F. Równa godność a zróżnicowane potrzeby
+
+[KKK 1934–1935][8] przedstawia równość ludzi w odniesieniu do ich wspólnego pochodzenia i godności osoby. Z perspektywy katechezy wspólna wartość nie oznacza, że wszystkie dzieci mają identyczne warunki uczenia się, identyczne możliwości wypowiedzi czy tę samą historię rodzinną. Zasada ochrony godności powinna być widoczna zarówno w języku lekcji, jak i w organizacji zajęć. W [Konwencji o prawach dziecka, art. 2 i 23][3] podkreślono brak dyskryminacji i znaczenie godnych warunków oraz aktywnego uczestnictwa dziecka z niepełnosprawnością. Te dwa źródła mają odrębny charakter: nauczanie Katechizmu i zobowiązania prawa międzynarodowego. Szczególne zagadnienia dostępności zostaną rozwinięte w zaplanowanym §29.12; tutaj uczymy się zasady równej godności bez względu na okoliczności.
+
+### Stacja F1. Jedno zadanie, różne drogi do celu
+
+Na fikcyjnej lekcji celem jest wyjaśnienie, dlaczego pomoc bliźniemu nie zależy od jego osiągnięć. Jedna osoba czyta tekst, inna potrzebuje wysłuchania go, trzecia przedstawia odpowiedź za pomocą krótkiego schematu. Prowadzący nie zmienia celu przez obniżenie wartości czyjegoś udziału. Przygotowuje jasne kryterium: uczestnik uzasadnia swoją odpowiedź, odnosząc się do źródła i przykładu. Umożliwia różne formy wyrażenia tego samego rozumowania. Nie wymaga podawania powodu potrzeby wsparcia na forum klasy.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| GD19 | Dziecko otrzymuje gorszą ocenę za inny, równoważny sposób odpowiedzi. | Sprawdzić wspólny cel i usunąć nieuzasadnione kryterium formy. |
+| GD20 | Uczestnika bez opłaconych dodatkowych materiałów uznano za mniej wartościowego. | Oddzielić zasoby rodziny od godności osoby; zapewnić możliwość udziału. |
+| GD21 | Grupa wyśmiewa odmienną wymowę. | Przerwać poniżanie i zadbać o szacunek; nie wymagać publicznego tłumaczenia pochodzenia. |
+| GD22 | Pomoc dorosłego przedstawiono jako dowód, że dziecko nie ma własnego głosu. | Zapewnić możliwość samodzielnej opinii w dostępnej formie. |
+| GD23 | Uczestnika oceniono na podstawie domniemanych przekonań jego rodziny. | Oceniać wykonaną pracę, nie sytuację ani poglądy rodzinne. |
+| GD24 | Zajęcia proponują osobiste świadectwo jako jedyny sposób uzyskania punktów. | Dopuścić równoważną argumentację na fikcyjnej karcie. |
+
+### Stacja F2. Audyt praktyki
+
+W 16 modelowych instrukcjach 12 ma wspólne kryterium merytoryczne, 11 równoważny dostępny wariant, 9 oba pola. Oba: 56,25%; co najmniej jedno: 14/16 = 87,5%. Dwie instrukcje nie zawierają żadnego. To audyt materiału, nie porównanie wartości dzieci. Po dwa punkty za kartę i cztery za obliczenia oraz wskazanie jednego sposobu poprawy. Nie wykorzystujemy rzeczywistych relacji, H5P pozostaje powiązany z warsztatem.
+
+[8]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.index.html
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego. [Godność osoby ludzkiej, nr 1700](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one.html), EN.
 2. Katechizm Kościoła Katolickiego. [Obowiązki członków rodziny, nr 2221–2223](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), EN.
-3. ONZ/OHCHR. [Convention on the Rights of the Child, art. 2, 3, 5, 12, 19](https://www.ohchr.org/sites/default/files/crc.pdf), EN.
+3. ONZ/OHCHR. [Convention on the Rights of the Child, art. 2, 3, 5, 12, 16, 19, 23](https://www.ohchr.org/sites/default/files/crc.pdf), EN.
 4. Franciszek. [Amoris laetitia, nr 260–267](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL.
 
 5. Franciszek. [Amoris laetitia, nr 268–271](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=84), PL.
@@ -127,4 +150,6 @@ Zapisz dwie mocne strony przedstawionej pracy i jedną konkretną rzecz do wyja�
 7. Dykasteria Nauki Wiary. [Dignitas infinita o godności człowieka][7], nr 7–8, 2.04.2024, PL.
 [3]: https://www.ohchr.org/sites/default/files/crc.pdf
 
-Odczytano 27.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.
+8. Katechizm Kościoła Katolickiego. [Equality and differences among men][8], nr 1934–1935, EN; odsyłacz do oficjalnego źródła.
+
+Odczytano 27–28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.
