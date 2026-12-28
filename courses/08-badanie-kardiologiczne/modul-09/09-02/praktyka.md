@@ -20,3 +20,18 @@ Z fikcyjnej karty A wynika, że osoba wykonywała zwykłe czynności w mieszkani
 ## Stacja C. Rachunek kompletności
 
 W 16 modelowych kartach 12 oddziela stan wcześniejszy i aktualny, 9 zachowuje źródło, 7 ma oba elementy. Oba: 43,75%; przynajmniej jedno: 14/16 = 87,5%; żadnego: 2/16. Wartości określają obecność pól, nie częstość kruchości. Uczestnik poprawia dwa zapisy i formułuje pytanie do właściwego zespołu. Nie wykonuje testów ani nie interpretuje rzeczywistych dokumentów.
+
+## Stacja D. Zakres czynności
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| SK7 | Osoba samodzielnie wykonuje podstawowe czynności, brak informacji o organizacji zakupów. | Nie przypisywać samodzielności we wszystkich domenach. |
+| SK8 | W domu dostępne jest wsparcie, opisano zdolność bez kontekstu. | Zachować informację o otoczeniu i rodzaju pomocy. |
+| SK9 | Brak wykonania czynności z wyboru uznano za niezdolność. | Rozróżnić preferencję i ograniczenie. |
+| SK10 | Punkty różnych narzędzi odjęto od siebie bez podstawy. | Zachować konstrukty i metryki, nie tworzyć nowej skali. |
+| SK11 | Opisano stan po chorobie, lecz nie odnotowano czasu odniesienia. | Wskazać brak chronologii. |
+| SK12 | Model wskazuje ciężkie nagłe pogorszenie przed planową oceną. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+## Stacja E. Rachunek zakresu funkcji
+
+W 18 fikcyjnych rekordach 13 opisuje dziedzinę czynności, 12 warunki otoczenia, dziewięć oba. Oba: 50%; co najmniej jedno: 16/18; żadnego: 2/18. To zakres kompletności tekstu, nie wynik ADL, IADL lub ICF. Nie oceniamy sprawności uczestników ani nie zalecamy prób ruchowych. H5P pozostaje powiązany.
