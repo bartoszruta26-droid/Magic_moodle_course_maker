@@ -1,7 +1,9 @@
 # Prawo naturalne w praktyce
 ## Prawda i Natura · Sekcja 01 · Materiał dodatkowy 1
 
-**Czas pracy:** 15–20 minut. Cel: przełożyć zasadę moralną na uzasadnione działanie w codziennych warunkach. Wszystkie sytuacje są fikcyjne. Materiał do recenzji; nie stanowi porady prawnej ani zmiany zasad zaliczania kursu.
+**Czas pracy:** pierwotnie 15–20 minut; pracownia rozszerzona wymaga dodatkowego czasu i przeglądu prowadzącego.
+
+> Wersja Markdown rozszerzona 28.12.2026; powiązany PDF pozostaje wcześniejszą wersją i wymaga osobnego odtworzenia. Cel: przełożyć zasadę moralną na uzasadnione działanie w codziennych warunkach. Wszystkie sytuacje są fikcyjne. Materiał do recenzji; nie stanowi porady prawnej ani zmiany zasad zaliczania kursu.
 
 ## 1. Od zasady do działania
 
@@ -37,6 +39,27 @@ D. Nie ujawniaj historii bez właściwej podstawy i zgody. Zaproponuj pomoc resp
 
 Dla każdej sytuacji wpisz: fakty, dobro chronione, możliwe działania, warunki odpowiedzialności, argument przeciw odrzuconej opcji i konkretne działanie. Oceń po 0–2 punkty za zgodność z faktami, rozpoznanie dobra i adekwatność środka; maksymalnie 24 punkty dla czterech przypadków. Proponowany próg samokontroli: 18/24. Popraw każdy wniosek, który uzasadnia przemoc, przymus lub fałsz.
 
+## 5. Pracownia rozszerzona: przedmiot, zamiar i okoliczności decyzji
+
+W katolickiej teologii moralnej rozróżnienie opisane w KKK 1750–1756 pozwala uniknąć dwóch uproszczeń: redukowania oceny do deklarowanego celu i redukowania jej do bilansu wszystkich oczekiwanych korzyści. Przedmiot oznacza rozpoznany i wybrany sposób działania, zamiar dotyczy celu działającego, okoliczności zaś obejmują warunki i następstwa. Wybór należy rozpatrywać w tych trzech wymiarach, pamiętając, że szlachetny zamiar sam nie usuwa moralnej wadliwości środka. *Veritatis splendor*, nr 78, zwraca uwagę na świadomy wybór człowieka i odróżnia przedmiot moralny od czysto fizycznego zdarzenia. W zajęciach nie ustalamy osobistej winy konkretnej osoby i nie rozstrzygamy spraw sądowych.
+
+### Stacja E. Zmiana jednego elementu
+
+Wytnij z poniższej tabeli wyłącznie fikcyjne opisy. Uczestnik najpierw identyfikuje czyn, jego zamierzony cel oraz istotny kontekst. Następnie tworzy alternatywną wersję scenariusza, zmieniając wyłącznie jeden z tych elementów. W parze porównuje pierwotny i zmieniony wariant. Jeżeli nie da się ustalić motywacji z tekstu, zapisuje „brak danych” zamiast dopowiadać intencję.
+
+| Karta | Dylemat | Klucz do rozróżnienia |
+|---|---|---|
+| PN5 | Biblioteka dostaje dar, ale darczyńca oczekuje sfałszowania listy zakupów. | Dobra intencja wsparcia nie uzasadnia fałszowania; szukać uczciwej umowy. |
+| PN6 | Osoba odmawia udostępnienia cudzych danych, by chronić prywatność. | Odmowa podania danych nie musi być kłamstwem; rozważyć zakres obowiązku i odpowiedni kanał. |
+| PN7 | Organizator przyznaje pierwszeństwo osobom, których potrzeby potwierdzono, ale nie publikuje ich historii. | Analizować cel, kryterium oraz ochronę danych, nie wartość uczestników. |
+| PN8 | Dwie osoby wykonują podobne zadanie; jedna chce pomóc, a druga uzyskać rozgłos. | Nie utożsamiać podobieństwa ruchu lub wyniku z identycznym zamiarem; nie zgadywać motywów realnych osób. |
+| PN9 | W raporcie umyślnie pominięto awarię, żeby uzyskać grant. | Odróżnić uzasadniony cel od zafałszowania danych; przedstawić pełny stan i plan naprawy. |
+| PN10 | Student sam poprawia błąd w tabeli i zaznacza datę korekty. | Uczciwa korekta może wspierać dobro wspólne; zachować przejrzystość i odpowiedzialność. |
+
+### Stacja F. Kryterium zamiast bilansu korzyści
+
+Przyjmijmy, że w 18 fikcyjnych odpowiedziach 12 opisuje wybrany przedmiot działania, 13 określa zamiar, a 9 zawiera oba elementy. Wyłącznie przedmiot: 3; wyłącznie zamiar: 4; oba: 9; żaden: 2. Jeśli 7 z tych 9 odpowiedzi opisuje również okoliczności, wszystkie trzy pola ma 7/18, czyli 38,9%. Obliczenie to służy wyłącznie diagnozie potrzeb edukacyjnych. Nie wolno zastępować oceny moralnej procentem wypełnienia rubryki. Uczestnik uzupełnia brakujące pole w jednej z kart i wskazuje, jaką informację nadal trzeba pozyskać. Wzorcowy wynik pracy to rozumowanie, które opisuje konkretny wybór, odróżnia cel i kontekst, pozostawia miejsce na niepewność oraz proponuje uczciwą alternatywę.
+
 ## Źródła
 
 [Katechizm Kościoła Katolickiego, 1954–1960 – prawo naturalne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html)
@@ -45,4 +68,6 @@ Dla każdej sytuacji wpisz: fakty, dobro chronione, możliwe działania, warunki
 
 [KKK 1906–1912 – dobro wspólne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html)
 
-Źródła sprawdzono 24.12.2026. Materiał autorski, niezależna recenzja i próba importu Moodle pozostają otwarte.
+[KKK 1750–1756 – źródła moralności czynów i ocena moralna](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html) oraz [dalsze wyjaśnienie 1755–1756](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.html), EN; [Veritatis splendor, nr 78](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html), PL, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+Pierwotne źródła sprawdzono 24.12.2026. Materiał autorski, niezależna recenzja i próba importu Moodle pozostają otwarte.
