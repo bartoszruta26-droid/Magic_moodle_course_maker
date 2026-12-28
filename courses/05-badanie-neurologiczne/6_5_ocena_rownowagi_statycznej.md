@@ -1,5 +1,7 @@
 # 6.5. Ocena równowagi statycznej
 
+> **Zakres e-learningu:** rozdział omawia procedury kliniczne informacyjnie. W samodzielnych zajęciach stosujemy jedynie fikcyjne opisy i dokumentację; nie wykonujemy prób równowagi na uczestnikach ani na pacjentach. Badanie rzeczywiste wymaga odpowiednich kwalifikacji, indywidualnej oceny, zgody i bezpiecznego nadzoru klinicznego.
+
 ## Wprowadzenie i zakres rozdziału
 
 Utrzymanie pozycji stojącej jest złożonym zadaniem sensomotorycznym. Wymaga ciągłego rozpoznawania położenia ciała względem grawitacji i podłoża, integrowania informacji wzrokowej, przedsionkowej oraz somatosensorycznej, a następnie dostosowywania aktywności mięśni posturalnych. Podczas spokojnego stania ciało nie pozostaje całkowicie nieruchome: występują niewielkie, fizjologiczne wychylenia i korekty. Zadaniem badającego nie jest więc poszukiwanie absolutnego bezruchu, lecz ocena, czy pacjent potrafi utrzymać bezpieczną pozycję, jakich strategii używa, w jakich warunkach traci stabilność i czy obserwowany wzorzec pozwala sformułować uzasadnioną hipotezę kliniczną.
@@ -1090,13 +1092,15 @@ Preferowane są opisy obserwowalnych faktów, czasu, warunków i ograniczeń.
 
 ---
 
-## 22. Stacje OSCE – ocena umiejętności praktycznych
+## 22. Stacje OSCE – analiza fikcyjnej dokumentacji praktycznej
+
+Poniższe listy ocenia się na podstawie syntetycznych kart i opisów. Nie wykonuje się pozycji stojących, zamykania oczu, zaburzania podparcia ani testów u ludzi. Lista jest materiałem do omówienia klinicznego, nie poleceniem przeprowadzania próby.
 
 ### Stacja 1. Stanie swobodne i ze stopami złączonymi
 
 **Cel:** Ocena przygotowania, bezpieczeństwa, obserwacji i opisu.
 
-**Zadanie:** Uczestnik ma przygotować stanowisko, wyjaśnić próbę, ocenić stanie swobodne i przejść do stania ze stopami złączonymi.
+**Zadanie:** Uczestnik analizuje fikcyjny opis stanowiska, wyjaśnienia próby i dwóch zapisów pozycji stojącej; wskazuje, które warunki zostały udokumentowane.
 
 **Lista kontrolna:**
 
@@ -1115,7 +1119,7 @@ Preferowane są opisy obserwowalnych faktów, czasu, warunków i ograniczeń.
 
 **Cel:** Prawidłowe wykonanie i interpretacja.
 
-**Zadanie:** Uczestnik przeprowadza porównanie stania z oczami otwartymi i zamkniętymi.
+**Zadanie:** Uczestnik porównuje dwa już zapisane fikcyjne wyniki, wskazując ograniczenia i warunki bezpieczeństwa.
 
 **Lista kontrolna:**
 
@@ -1133,7 +1137,7 @@ Preferowane są opisy obserwowalnych faktów, czasu, warunków i ograniczeń.
 
 **Cel:** Zastosowanie sekwencji czterech pozycji i właściwe kryterium zakończenia.
 
-**Zadanie:** Uczestnik wykonuje próbę z osobą starszą, która nie utrzymuje tandemu przez pełne 10 sekund.
+**Zadanie:** Uczestnik analizuje fikcyjną kartę osoby starszej, w której odnotowano nieukończenie etapu tandemu; sprawdza poprawność dokumentacji bez wykonywania próby.
 
 **Lista kontrolna:**
 
@@ -1162,6 +1166,23 @@ Preferowane są opisy obserwowalnych faktów, czasu, warunków i ograniczeń.
 - [ ] Formułuje bezpieczny plan dalszej oceny.
 
 ---
+
+### Stacja 5. Porównywalność ustawienia stóp i ograniczenia dowodu
+
+W badaniu Wrisley i Whitney z 2004 r. [12] porównano wersje zmodyfikowanej próby CTSIB u 30 osób z zaburzeniami przedsionkowymi. Autorzy nie odnotowali istotnej statystycznie różnicy punktacji czasowej między porównywanymi ustawieniami stóp, a w jednym ustawieniu korelacja z SOT była silniejsza. Brak wykrytej różnicy nie stanowi dowodu równoważności protokołów; korelacja nie oznacza identyczności wyników ani samodzielnej zdolności rozpoznawania przyczyn niestabilności. Zakres wniosku ogranicza badana populacja i zastosowana metoda. Nie przenosimy wyniku na każdą grupę ani inne narzędzie.
+
+Pracujemy na syntetycznej metryce raportu i dwóch już zapisanych obserwacjach. Odróżniamy protokół, ustawienie, czas, rodzaj wyniku i okoliczności przerwania. Nie wykonujemy żadnych prób, nie ustawiamy uczestników ani nie wykorzystujemy realnych danych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| RS1 | Dwa wyniki opisane tą samą nazwą, różne warunki ustawienia. | Zachować metrykę przed rozważeniem porównania. |
+| RS2 | Brak wykrytej istotnej różnicy nazwano równoważnością metod. | Rozróżnić pytania statystyczne i wymagany dowód. |
+| RS3 | Silniejszą korelację uznano za identyczność dwóch prób. | Korelacja nie dowodzi zgodności indywidualnych wyników. |
+| RS4 | Odnotowano wyłącznie czas, bez przyczyny przerwania. | Wskazać lukę; nie utożsamiać jej z wynikiem ujemnym. |
+| RS5 | Wyniki badanej grupy przeniesiono na każdego pacjenta. | Zachować zakres populacji i ograniczenia zastosowania. |
+| RS6 | Fikcyjna karta opisuje nagłe ciężkie pogorszenie przed planową oceną. | W rzeczywistym zagrożeniu natychmiast wezwać pomoc 112/999. |
+
+[H5P: cztery pola porównywalności równowagi](h5p/06_05_cztery_pola_porownywalnosci_rownowagi.h5p) — numerowana plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. [Abstrakt badania](https://pubmed.ncbi.nlm.nih.gov/14966723/) odczytano 28.12.2026. Pakiet content-only do pilotażu, recenzja kliniczna i renderer pozostają otwarte.
 
 ## 23. Pytania kontrolne z odpowiedziami
 
