@@ -143,6 +143,25 @@ W fikcyjnym modelu porównaj dostępność informacji, dostępność przestrzeni
 
 Zredaguj neutralną notatkę na podstawie trzech pól: potrzeba, zakres dokumentu, pytanie do właściwej osoby. Zamiast przypisywać osobie rozpoznanie medyczne, opisz potrzebę w odniesieniu do dostępności. W 24 syntetycznych formularzach 18 zawiera pierwsze pole, 16 drugie, a 12 oba; co najmniej jedno ma 22/24 (91,7%), oba 50%, żadnego 2/24. To wyłącznie wskaźnik kompletności modelowych kart, nie wynik kontroli bezpieczeństwa. Uczestnik otrzymuje po dwa punkty za sześć kart i cztery za rachunek wraz z ograniczeniami. Nie wykonujemy żadnej fizycznej próby, przenoszenia osób, analizy rzeczywistych planów budynków ani certyfikacji. Istniejący H5P służy powtórzeniu zagadnień dokumentacyjnych.
 
+## 10. Pracownia G. Informacja i odpowiedzialność pracodawcy
+
+Kodeks pracy, tekst jednolity Dz.U. 2026 poz. 1245, art. 207¹ oraz 209¹–209² [10], określa obowiązki pracodawcy w zakresie informowania pracowników o zagrożeniach, zapewnienia potrzebnych środków, wyznaczania odpowiednich pracowników i kontaktu ze służbami. Art. 209¹ § 2–3 uzależnia organizację tych działań i przygotowanie wyznaczonych osób od rzeczywistego rodzaju oraz poziomu zagrożeń, rodzaju działalności i obecności ludzi w zakładzie. Ustalenie osoby odpowiedzialnej i zapewnienie jej właściwego przygotowania to dwa różne wymagania. W razie bezpośredniego zagrożenia art. 209² § 2 określa obowiązek wstrzymania pracy przez pracodawcę i niezezwalania na jej wznowienie przed usunięciem niebezpieczeństwa. Wyjaśnienie Państwowej Inspekcji Pracy [11] podkreśla znaczenie dostosowania organizacji pracy do zagrożeń. Nie oceniamy na tej podstawie statusu konkretnego zakładu.
+
+### Stacja G1. Zapis roli i zakresu odpowiedzialności
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| PP31 | Wyznaczenie osoby potraktowano jako potwierdzenie jej przygotowania. | Rozdzielić powierzenie roli i właściwe szkolenie. |
+| PP32 | W zakładzie zatrudniającym różne zespoły nie ustalono zasad współdziałania. | Zidentyfikować potrzebę właściwego uzgodnienia, porównać art. 208. |
+| PP33 | Nazwę szkolenia uznano za dowód aktualności instrukcji pożarowej. | Nie zastępować jednego obowiązku drugim. |
+| PP34 | Informację o nieustalonej sytuacji uznano za pełną ocenę zagrożenia. | Zachować niewiadome i przekazać je właściwym osobom. |
+| PP35 | W modelu wznowiono pracę mimo utrzymującego się bezpośredniego zagrożenia. | Rozpoznać konieczność ochrony ludzi; nie kontynuować działania. |
+| PP36 | Przy rzeczywistym zagrożeniu ktoś oczekuje zakończenia formalności przed wezwaniem służb. | Natychmiast ostrzec zagrożonych i wezwać 112. |
+
+### Stacja G2. Kompletność zapisów
+
+W 16 syntetycznych formularzach 12 wskazuje rolę, 10 potwierdzenie przekazania informacji, siedem oba. Oba: 43,75%; co najmniej jedno: 15/16; żadnego: 1/16. To wyłącznie wskaźnik dokumentacyjny. Uczestnik odróżnia obowiązek od potwierdzenia jego wykonania. Nie wykonujemy oględzin, ćwiczeń fizycznych ani oceny rzeczywistej zgodności zakładu; dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o ochronie przeciwpożarowej, Dz.U. 2025 poz. 188, art. 3–4](https://eli.gov.pl/eli/DU/2025/188/ogl/pol), z późn. zm., w tym Dz.U. 2026 poz. 815.
@@ -157,6 +176,9 @@ Zredaguj neutralną notatkę na podstawie trzech pól: potrzeba, zakres dokument
 8. KG PSP. [Czy alejki w sklepach mogą być zastawione paletami lub towarem?](https://www.gov.pl/web/kgpsp/czy-alejki-w-sklepach-moga-byc-zastawione-paletami-lub-towarem), PL, objaśnienie ogólnej zasady z §15, nie ocena gabinetu. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 9. [ELI, Dz.U. 2024 poz. 1411, ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami, art. 2–6](https://eli.gov.pl/api/acts/DU/2024/1411/text.html), PL, tekst jednolity; [metryka aktu](https://eli.gov.pl/eli/DU/2019/1696/ogl/pol). Odczyt 28.12.2026, odsyłacz do źródła urzędowego.
+
+10. [ELI, Dz.U. 2026 poz. 1245, Kodeks pracy, art. 207¹, 208, 209¹–209², s. 77–78](https://eli.gov.pl/api/acts/DU/2026/1245/text/T/D20261245L.pdf#page=77), PL; aktualny tekst jednolity ogłoszony 23.09.2026, przed zastosowaniem sprawdzić późniejsze zmiany.
+11. PIP. [Co zrobić w przypadku otrzymania alertu RCB?](https://www.pip.gov.pl/dla-pracodawcow/pytania-i-odpowiedzi/co-zrobic-w-przypadku-otrzymania-alertu-rcb), PL, część o obowiązkach pracodawcy. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026. Cel 2500–3500 słów, niezależna weryfikacja prawna i przeciwpożarowa oraz pilotaż Moodle otwarte.
 
