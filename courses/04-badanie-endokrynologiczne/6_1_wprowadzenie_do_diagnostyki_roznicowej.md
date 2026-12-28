@@ -1259,3 +1259,37 @@ Diagnostyka różnicowa w endokrynologii jest procesem probabilistycznym, osiowy
 Najważniejszym zadaniem jest rozpoznanie, czy obserwowany problem wynika z zaburzenia pierwotnego, centralnego, oporności hormonalnej, procesu czynnościowego, działania leku, choroby ogólnoustrojowej czy ograniczeń metody pomiarowej. Każdy wynik należy oceniać w relacji do pozostałych danych, a nie w izolacji.
 
 Bezpieczeństwo pacjenta wymaga równoczesnego pamiętania o stanach nagłych, ograniczeniach kompetencji, komunikacji niepewności oraz odpowiedzialnym wykorzystaniu badań. Dobrze przeprowadzona diagnostyka różnicowa nie zawsze od razu daje ostateczną odpowiedź, ale powinna prowadzić do bezpiecznego, uzasadnionego i możliwego do zweryfikowania kolejnego kroku.
+
+---
+
+## 29. Pracownia: wyniki niejednoznaczne i mianownik badania dokładności
+
+Wynik pośredni, wynik nieważny i brak wyniku to trzy różne sytuacje. W badaniach nad testem diagnostycznym nie wolno dowolnie zmieniać statusu danych, aby uzyskać atrakcyjniejszy wskaźnik. FDA w dokumencie metodologicznym z 2007 r., część 6 pkt 2, wskazuje ryzyko obciążenia oszacowania, gdy usuwa się wyniki niejednoznaczne [11]. Dopuszczone w dokumencie analizy dotyczące włączenia ich do dwóch różnych kategorii są przykładową analizą wrażliwości badania, a nie zaleceniem kwalifikowania rzeczywistego pacjenta na podstawie takiej reguły. AHRQ [1] opisuje potrzebę powiązania interpretacji wyniku z prawdopodobieństwem przed jego uzyskaniem.
+
+W pracowni używamy wyłącznie fikcyjnych danych zbiorczych. Zakładamy, że status badanej grupy określono niezależnym, odpowiednim standardem referencyjnym. Nie są to dane rzeczywistego testu hormonalnego.
+
+| Wynik testu | Stan obecny w modelu | Stan nieobecny w modelu |
+|---|---:|---:|
+| Dodatni | 36 | 8 |
+| Ujemny | 4 | 42 |
+| Niejednoznaczny | 10 | 10 |
+| Razem | 50 | 60 |
+
+Po usunięciu wyników niejednoznacznych otrzymamy odsetki 36/40 = 90% i 42/50 = 84%, lecz dotyczą one tylko wyników rozstrzygających. Analiza hipotetyczna, w której wszystkie wyniki niejednoznaczne przypisano do dodatnich, da odpowiednio 46/50 = 92% i 42/60 = 70%. Przypisanie wszystkich do ujemnych da 36/50 = 72% i 52/60 ≈ 86,7%. To trzy odmienne definicje wyniku, nie trzy właściwości biologiczne testu. Raport powinien pokazać rozkład wszystkich kategorii i przyjętą metodę analizy. Nie wykorzystujemy tej tabeli do indywidualnych decyzji diagnostycznych.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| DR1 | Usunięto 20 niejednoznacznych wyników bez informacji w raporcie. | Ujawnić wyłączenia i ich mianownik: 20/110. |
+| DR2 | 90% opisano jako wynik dla wszystkich osób ze stanem obecnym. | W tym rachunku mianownik to 40, nie 50. |
+| DR3 | Wynik nieważny utożsamiono z wynikiem ujemnym. | Zachować odrębne kategorie i brak informacji. |
+| DR4 | Dwie analizy mają różne definicje dodatniości, lecz porównano je jako identyczne. | Opisać regułę analityczną każdej z nich. |
+| DR5 | Wskaźnik zgodności z inną metodą nazwano czułością bez standardu referencyjnego. | Nie utożsamiać zgodności z dokładnością. |
+| DR6 | Z rachunku populacyjnego wyprowadzono pewne rozpoznanie jednostkowe. | Rozróżnić parametry badania od indywidualnej oceny. |
+
+Zaliczenie: 12 punktów za karty, 6 za trzy poprawne pary rachunków, 2 za wskazanie ograniczeń. Nie prowadzi się badań uczestników ani nie rekomenduje zmian terapii. W przypadku rzeczywistego bezpośredniego zagrożenia życia należy uzyskać natychmiastową pomoc 112/999.
+
+[H5P: cztery pola wyniku niejednoznacznego](h5p/06_01_cztery_pola_wyniku_niejednoznacznego.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, autorski GIF 3,2 s i trzy zadania z merytorycznym feedbackiem; współdzielony szablon graficzny i zoptymalizowane PNG. Alternatywa: obie tabele. Pakiet content-only, renderowanie i import otwarte.
+
+Źródło 11. FDA. [Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda), 2007, EN, część 6 pkt 1–2. Odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
+
+> Rozdział pozostaje projektem do niezależnego przeglądu klinicznego i metodologicznego oraz walidacji Moodle.

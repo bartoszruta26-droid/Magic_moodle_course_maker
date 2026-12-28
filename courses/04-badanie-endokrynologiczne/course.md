@@ -835,6 +835,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 ## Moduł 6. Diagnostyka różnicowa w endokrynologii
 
 ### 6.1. Wprowadzenie do diagnostyki różnicowej
+
+- [Rozdział 6.1](6_1_wprowadzenie_do_diagnostyki_roznicowej.md) · [H5P: wyniki niejednoznaczne](h5p/06_01_cztery_pola_wyniku_niejednoznacznego.h5p)
 - Definicja i znaczenie diagnostyki różnicowej
 - Podejście objawowe i osiowe
 - Rozpoznawanie wzorców hormonalnych
