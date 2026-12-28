@@ -147,6 +147,24 @@ Na podstawie fikcyjnego zbioru danych kursant porównuje przedział ufności mia
 
 Po dwa punkty za kartę i cztery za uzasadnienie różnic między wynikiem liczbowym a pewnością dowodów. Dotychczasowy H5P pozostaje powiązany; tabela to dostępne uzupełnienie tekstowe.
 
+## 12. Pracownia VIII — źródło oceny efektu i brakujące odpowiedzi
+
+[FDA, Patient-Focused Drug Development Glossary][11] rozróżnia pomiar oparty na bezpośredniej relacji osoby (PRO), ocenę klinicysty, relację obserwatora i pomiar wykonania wystandaryzowanego zadania. Ocena odczuwanych objawów jest wartościowa, jednak nie jest automatycznie równoważna wynikowi zadania funkcjonalnego. W badaniach nad balneoterapią warto sprawdzić, jaki obszar zdrowia mierzono, w jakim momencie, przez kogo i jak postąpiono z brakującymi odpowiedziami. [CONSORT PRO][12] wymaga odpowiedniego raportowania narzędzia pomiarowego i metod uwzględniania braków w danych badawczych. Nie ustalamy kwalifikacji do zabiegu na podstawie tych definicji ani samodzielnych pomiarów.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| HT19 | Poprawa zgłaszanego samopoczucia opisana jako potwierdzona poprawa funkcji. | Rozdzielić mierzony obszar od niewykonanego pomiaru. |
+| HT20 | Odpowiedź opiekuna podpisano jako bezpośrednią relację osoby. | Wskazać rzeczywiste źródło. |
+| HT21 | Nieopisany termin oceny porównano z wynikiem z innego okresu. | Sprawdzić metryki czasowe. |
+| HT22 | Brak odpowiedzi zastąpiono wartością zero bez uzasadnienia. | Rozpoznać brak danych, nie zakładać wyniku. |
+| HT23 | Wniosek oparty na jednej skali uogólniono na wszystkie potrzeby. | Ograniczyć zakres wniosku. |
+| HT24 | W modelu ocenę wyników potraktowano jako podstawę samodzielnego zabiegu. | Nie wykonywać; właściwa kwalifikacja należy do uprawnionej osoby. |
+
+W 25 fikcyjnych rekordach 20 zawiera odpowiedź wyjściową, 18 kontrolną, 16 oba pola. Oba: 16/25 = 64%; co najmniej jedno: 22/25 = 88%; niepełne dane o obu terminach dotyczą dziewięciu rekordów. To nie jest oszacowanie efektu interwencji. Oceniamy dwoma punktami każdą kartę, czterema rachunek i wyjaśnienie ograniczeń. H5P pozostaje powiązany.
+
+[11]: https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary
+[12]: https://pubmed.ncbi.nlm.nih.gov/23443445/
+
 ## Źródła — Vancouver
 
 1. National Institute for Health and Care Excellence. Osteoarthritis in over 16s: diagnosis and management. NG226. Recommendations [Internet]. 2022 [dostęp 2026-12-23]. https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
@@ -162,5 +180,8 @@ Po dwa punkty za kartę i cztery za uzasadnienie różnic między wynikiem liczb
 
 9. Aribi I i wsp. Efficacy and safety of balneotherapy in rheumatology: a systematic review and meta-analysis. BMJ Open. 2025;15:e089597. [Tabela 2](https://bmjopen.bmj.com/content/bmjopen/15/2/e089597.full.pdf#page=10), EN; DOI 10.1136/bmjopen-2024-089597.
 10. Cochrane. [Handbook, rozdział 14: grading certainty of evidence](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14), EN; odsyłacze bez reprodukcji dokumentów, odczyt 28.12.2026.
+
+11. FDA. [Patient-Focused Drug Development Glossary][11], EN.
+12. Calvert M i wsp. Reporting of patient-reported outcomes in randomized trials: the CONSORT PRO extension. [PubMed][12], 2013, EN. Odsyłacze bez reprodukcji, odczyt 28.12.2026.
 
 **Kontrola przed publikacją:** niezależny przegląd kliniczny i sanitarny, dostosowanie do procedur polskiego obiektu, ocena programu przez osobę uprawnioną, sprawdzenie importu Moodle i renderowania diagramu. Nie potwierdzono wykonania tych etapów.
