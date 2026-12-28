@@ -1,0 +1,266 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>5.2 / 1 Czy brak centralnego przejaśnienia wyklucza rumień wędrujący?</text>
+    </name>
+    <questiontext>
+      <text>Czy brak centralnego przejaśnienia wyklucza rumień wędrujący?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Rumień wędrujący może być jednolity i powiększać się bez przejaśnienia.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Nie. Ustal dynamikę i ekspozycję, zorganizuj ocenę lekarską.</text>
+      <feedback>
+        <text>Dobrze. Rumień wędrujący może być jednolity i powiększać się bez przejaśnienia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tak, musi wystąpić obraz tarczy.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Rumień wędrujący może być jednolity i powiększać się bez przejaśnienia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tak, jeśli osoba nie pamięta kleszcza.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Rumień wędrujący może być jednolity i powiększać się bez przejaśnienia.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>5.2 / 2 Co odróżnia łuk grudek od jednolitej plamy?</text>
+    </name>
+    <questiontext>
+      <text>Co odróżnia łuk grudek od jednolitej plamy?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Najpierw opisz składowe wzoru, potem rozważ przyczynę.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Obwód tworzą oddzielne elementy.</text>
+      <feedback>
+        <text>Dobrze. Najpierw opisz składowe wzoru, potem rozważ przyczynę.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zawsze występuje świąd.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Najpierw opisz składowe wzoru, potem rozważ przyczynę.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zawsze powstaje po zakażeniu.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Najpierw opisz składowe wzoru, potem rozważ przyczynę.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>5.2 / 3 Na obu łokciach są ogniska różnej wielkości. Jak to zapisać?</text>
+    </name>
+    <questiontext>
+      <text>Na obu łokciach są ogniska różnej wielkości. Jak to zapisać?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Położenie i rozmiar oceniaj oddzielnie.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Symetryczna lokalizacja, różna rozległość.</text>
+      <feedback>
+        <text>Dobrze. Położenie i rozmiar oceniaj oddzielnie.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Identyczne zmiany.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Położenie i rozmiar oceniaj oddzielnie.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyłącznie jednostronne zajęcie.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Położenie i rozmiar oceniaj oddzielnie.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>5.2 / 4 Pod paskiem zegarka nie ma zmian, a wokół są grudki. Co sprawdzisz?</text>
+    </name>
+    <questiontext>
+      <text>Pod paskiem zegarka nie ma zmian, a wokół są grudki. Co sprawdzisz?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Oszczędzenie pod paskiem uzasadnia pytania o światło.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Czy pasek osłaniał skórę w czasie ekspozycji.</text>
+      <feedback>
+        <text>Dobrze. Oszczędzenie pod paskiem uzasadnia pytania o światło.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Który metal na pewno wywołał alergię.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Oszczędzenie pod paskiem uzasadnia pytania o światło.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czy można od razu potwierdzić fotoalergię.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Oszczędzenie pod paskiem uzasadnia pytania o światło.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>5.2 / 5 Pęcherzyki na czole i powiece, ból oka i pogorszenie widzenia. Co dalej?</text>
+    </name>
+    <questiontext>
+      <text>Pęcherzyki na czole i powiece, ból oka i pogorszenie widzenia. Co dalej?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Możliwe zajęcie oka wymaga natychmiastowej oceny.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Natychmiastowa pomoc okulistyczna.</text>
+      <feedback>
+        <text>Dobrze. Możliwe zajęcie oka wymaga natychmiastowej oceny.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Kontrola za tydzień.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Możliwe zajęcie oka wymaga natychmiastowej oceny.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czekanie na zmiany nosa.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Możliwe zajęcie oka wymaga natychmiastowej oceny.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>5.2 / 6 Co wpisać dla okolicy zakrytej przez cały czas?</text>
+    </name>
+    <questiontext>
+      <text>Co wpisać dla okolicy zakrytej przez cały czas?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Bez oglądania nie wiadomo, czy są zmiany.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Nie oceniono.</text>
+      <feedback>
+        <text>Dobrze. Bez oglądania nie wiadomo, czy są zmiany.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Skóra prawidłowa.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Bez oglądania nie wiadomo, czy są zmiany.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Okolica oszczędzona.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Bez oglądania nie wiadomo, czy są zmiany.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>5.2 / 7 Gdzie szukać łuski przy podejrzeniu grzybicy skóry gładkiej?</text>
+    </name>
+    <questiontext>
+      <text>Gdzie szukać łuski przy podejrzeniu grzybicy skóry gładkiej?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Obejrzyj pełny obwód i porównaj go ze środkiem.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Na aktywnym brzegu ogniska.</text>
+      <feedback>
+        <text>Dobrze. Obejrzyj pełny obwód i porównaj go ze środkiem.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyłącznie w środku.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Obejrzyj pełny obwód i porównaj go ze środkiem.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tylko na skórze zdrowej.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Obejrzyj pełny obwód i porównaj go ze środkiem.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>5.2 / 8 Jak zweryfikować linię po kontakcie z rośliną?</text>
+    </name>
+    <questiontext>
+      <text>Jak zweryfikować linię po kontakcie z rośliną?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Wywiad i mapa pozwalają uniknąć niebezpiecznej prowokacji.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Odtworzyć tor kontaktu i ekspozycję na światło.</text>
+      <feedback>
+        <text>Dobrze. Wywiad i mapa pozwalają uniknąć niebezpiecznej prowokacji.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Ponownie nanieść sok rośliny.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Wywiad i mapa pozwalają uniknąć niebezpiecznej prowokacji.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Sprowokować reakcję słońcem.</text>
+      <feedback>
+        <text>Sprawdź ponownie. Wywiad i mapa pozwalają uniknąć niebezpiecznej prowokacji.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
