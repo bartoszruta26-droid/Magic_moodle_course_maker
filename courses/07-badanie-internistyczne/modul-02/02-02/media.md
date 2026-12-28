@@ -8,3 +8,5 @@
 - [AHRQ Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), [Tool 4, s. 22 PDF](https://www.ahrq.gov/sites/default/files/publications2/files/health-literacy-universal-precautions-toolkit-3rd-edition.pdf#page=22), EN, wyd. 3, 28.12.2026, stacje F–G; odsyłacze bez reprodukcji materiału.
 
 - [AHRQ Tool 11](https://www.ahrq.gov/health-literacy/improve/precautions/tool11.html) i [Written Communication](https://www.ahrq.gov/health-literacy/improve/precautions/guide/written.html), EN, odczyt 28.12.2026, stacje H–I, odsyłacze bez reprodukcji.
+
+- [AHRQ Tool 13](https://www.ahrq.gov/health-literacy/improve/precautions/tool13.html), EN, wyd. 3, stacje J–K: organizacja pierwszego kontaktu i oznakowanie; odczyt 28.12.2026, odsyłacz bez reprodukcji.

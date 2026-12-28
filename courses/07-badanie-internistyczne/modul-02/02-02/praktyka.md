@@ -65,3 +65,20 @@ W 20 fikcyjnych kartach 15 określa język rozmowy, 12 format pisemny, dziewię�
 ## Stacja I. Prosty rachunek i kontrola treści
 
 W 18 modelowych formularzach 14 ma datę aktualizacji, 12 czytelne objaśnienie celu, 10 oba. Oba: 10/18 ≈ 55,6%; tylko data: 4; tylko objaśnienie: 2; brak obu: 2. Wskaźnik pozwala opisać braki w dokumentach, a nie stan zdrowia ani kompetencje odbiorców. Uczestnik przygotowuje neutralną instrukcję dotyczącą wyłącznie godziny i miejsca fikcyjnej wizyty, zaznaczając niewiadome oraz obszar do akceptacji. Nie kontaktujemy się z rzeczywistymi osobami. H5P pozostaje powiązany.
+
+## Stacja J. Fikcyjna mapa dojścia
+
+Na schemacie umownym wejście prowadzi do punktu A, a następnie do rozwidlenia między poczekalnią B i miejscem rozmowy C. Uczestnik wskazuje, jakie objaśnienie należy dodać do trzech węzłów i gdzie można zaproponować neutralną pomoc. Nie jest to plan rzeczywistej placówki ani instrukcja ewakuacji.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PW25 | Dwa wejścia oznaczono wyłącznie innym kolorem. | Dołączyć tekst lub jednoznaczne symbole; nie polegać na samym kolorze. |
+| PW26 | Tabliczka podaje jedynie niezrozumiały skrót nazwy miejsca. | Użyć nazwy opisowej i zgodnej z pozostałym oznakowaniem. |
+| PW27 | Pracownik oferuje pomoc tylko osobom, które uzna za zagubione. | Zaproponować pomoc każdej osobie w neutralny sposób. |
+| PW28 | Na tablicy w poczekalni umieszczono nieaktualną informację o miejscu rozmowy. | Rozpoznać konflikt wersji i potrzebę uzgodnienia z odpowiedzialnym zespołem. |
+| PW29 | Przed wskazaniem drogi zażądano szczegółów zdrowotnych przy osobach postronnych. | Oddzielić potrzebną informację organizacyjną od poufnego wywiadu. |
+| PW30 | Model opisuje osobę potrzebującą natychmiastowej pomocy, ale skierowano ją do uzupełnienia formularza. | W sytuacji faktycznego zagrożenia życia wezwać 112/999 bez zwłoki. |
+
+## Stacja K. Weryfikacja poprawności mapy
+
+Na 12 fikcyjnych odcinkach drogi osiem ma czytelny opis, dziewięć jednoznaczny symbol, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadne: 1/12. To audyt elementów mapy, nie miara dostępności całej placówki. Uczestnik poprawia dwa przykłady, uzasadniając wybór, i oznacza informacje wymagające potwierdzenia. H5P pozostaje powiązany.

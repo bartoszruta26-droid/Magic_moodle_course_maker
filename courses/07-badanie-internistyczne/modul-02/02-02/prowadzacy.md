@@ -7,3 +7,5 @@ Stacja D–E: po dwa punkty za PW7–PW12, cztery za rachunek i ograniczenia. Oc
 Stacje F–G: po dwa punkty za PW13–PW18 i cztery za obliczenia oraz rozróżnienie prośby od potwierdzenia. Nie wymagamy osobistych deklaracji językowych lub danych zdrowotnych; ocena obejmuje wyłącznie fikcyjne materiały.
 
 Stacje H–I: po dwa punkty za PW19–PW24 i cztery za rachunek i granice. Oceniaj czytelność, właściwą metrykę oraz rozróżnienie treści klinicznej od formy; nie wykorzystuj realnych formularzy z danymi.
+
+Stacje J–K: po dwa punkty za PW25–PW30 i cztery za rachunek oraz odróżnienie opisu mapy od oceny dostępności. Używaj wyłącznie fikcyjnego planu, bez rzeczywistych danych i wizyt.

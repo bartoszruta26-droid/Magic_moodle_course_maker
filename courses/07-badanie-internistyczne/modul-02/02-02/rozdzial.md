@@ -54,6 +54,12 @@ AHRQ w narzędziu 11 trzeciego wydania zestawu *Health Literacy Universal Precau
 
 Przed wywiadem zapewniamy możliwość otrzymania neutralnych informacji w odpowiedniej formie. Nie wymagamy użycia telefonu ani wypełnienia formularza przez osobę, która potrzebuje pomocy. W kursie ćwiczenie [H–I](praktyka.md#stacja-h-ocena-formularza) dotyczy wyłącznie dokumentów organizacyjnych bez danych osobowych i instrukcji leczenia.
 
+## 7. Dostępna ścieżka do miejsca rozmowy
+
+AHRQ w narzędziu 13 [9] zwraca uwagę na pierwsze etapy kontaktu z placówką: sposób powitania, czytelność oznakowania, organizację pomocy i dostępność informacji. To warunki umożliwiające rozmowę, a nie cechy, które należy przypisać pacjentowi. Oceniając plan fikcyjnego stanowiska, sprawdzamy, czy kolejne punkty drogi są jednoznaczne, czy symbole mają tekstowe objaśnienia i czy osoba może skorzystać z pomocy bez publicznego ujawniania powodu. Samo zastosowanie różnych kolorów nie zapewnia dostępności.
+
+Przyjęcie organizacyjne i rozmowa kliniczna to różne etapy. Informacje o godzinie, pomieszczeniu i roli personelu mogą zmniejszyć niepewność, lecz nie zastępują odpowiedniego wsparcia ani oceny klinicznej. W [stacji J–K](praktyka.md#stacja-j-fikcyjna-mapa-dojścia) audytujemy wyłącznie wymyśloną mapę i opis organizacyjny. Nie odwiedzamy placówek ani nie zbieramy danych.
+
 ## Źródła
 
 1. [Ustawa o prawach pacjenta i RPP, Dz.U. 2024 poz. 581, art. 9 i 20–22](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, tekst jednolity z koniecznością sprawdzenia późniejszych zmian.
@@ -67,5 +73,7 @@ Przed wywiadem zapewniamy możliwość otrzymania neutralnych informacji w odpow
 7. AHRQ. [Health Literacy Universal Precautions Toolkit, 3. wyd., Tool 4, s. 22 PDF](https://www.ahrq.gov/sites/default/files/publications2/files/health-literacy-universal-precautions-toolkit-3rd-edition.pdf#page=22), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 8. AHRQ. [Assess, Select, and Create Easy-to-Understand Materials, Tool 11](https://www.ahrq.gov/health-literacy/improve/precautions/tool11.html), [Written Communication](https://www.ahrq.gov/health-literacy/improve/precautions/guide/written.html), wyd. 3, EN; odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+9. AHRQ. [Welcome Patients, Tool 13](https://www.ahrq.gov/health-literacy/improve/precautions/tool13.html), EN, wyd. 3, 2024; odsyłacz do źródła, bez reprodukcji dokumentu.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
