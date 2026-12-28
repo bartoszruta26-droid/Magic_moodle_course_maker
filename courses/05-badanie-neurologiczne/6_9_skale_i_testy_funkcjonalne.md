@@ -664,7 +664,7 @@ Przed użyciem wartości progowej należy sprawdzić:
 
 ### 10.7. Aktualne stanowisko dotyczące przewidywania upadków
 
-Wytyczne NICE NG249 z 29 kwietnia 2025 r. zalecają, aby nie używać narzędzi przewidujących ryzyko upadku jako samodzielnych klasyfikatorów. Badanie chodu i równowagi pozostaje użyteczne do identyfikowania deficytów, planowania dalszej oceny i doboru interwencji. Nie jest jednak równoznaczne z dokładnym przewidywaniem, czy dana osoba upadnie.
+Wytyczne NICE NG249 z 29 kwietnia 2025 r. zalecają, aby nie używać narzędzi predykcji upadków do przewidywania ryzyka upadku konkretnej osoby (1.1.1). Badanie chodu i równowagi pozostaje użyteczne do identyfikowania deficytów, planowania dalszej oceny i doboru interwencji. Nie jest jednak równoznaczne z dokładnym przewidywaniem, czy dana osoba upadnie.
 
 World Guidelines for Falls Prevention and Management for Older Adults podkreślają znaczenie oceny chodu i równowagi jako elementów szerszej oceny ryzyka i planowania profilaktyki. Zalecenia te nie uzasadniają sprowadzania ryzyka do jednego wyniku testowego.
 
@@ -926,53 +926,16 @@ Pacjent zgłasza nagłe zaburzenie równowagi, podwójne widzenie i trudność w
 
 ---
 
-## 15. Stacje praktyczne OSCE
+## 15. Stacje praktyczne – analiza fikcyjnych dokumentów
 
-### Stacja 1. BBS – dobór i dokumentowanie
+**Granica warsztatu:** uczestnicy analizują wyłącznie fikcyjne opisy i dokumentację. Nie wykonują testów, nie ustawiają sprzętu, nie ćwiczą asekuracji ani nie oceniają osób. Procedury źródłowe są kontekstem dla uprawnionych specjalistów.
 
-**Zadanie:** przygotować pacjenta do BBS, wyjaśnić cel, sprawdzić stanowisko i omówić zasady dokumentowania.
-
-**Kryteria oceny:**
-- weryfikacja wskazania i zgody;
-- sprawdzenie bezpieczeństwa;
-- przygotowanie sprzętu;
-- znajomość zakresu punktacji 0–56;
-- rozpoznanie ograniczeń;
-- prawidłowe dokumentowanie.
-
-### Stacja 2. Mini-BESTest – interpretacja profilu
-
-**Zadanie:** na podstawie przykładowego formularza 18/28 wskazać domeny z największym ograniczeniem i zaproponować dalszą ocenę.
-
-**Kryteria oceny:**
-- rozpoznanie czterech domen;
-- znajomość zakresu 0–28;
-- prawidłowa reguła oceny obustronnych zadań;
-- unikanie lokalizacji anatomicznej na podstawie samej punktacji;
-- dobór uzupełniającego badania.
-
-### Stacja 3. TUG – standaryzacja
-
-**Zadanie:** przygotować trasę 3 m, dobrać krzesło, wyjaśnić instrukcję i wskazać moment rozpoczęcia oraz zakończenia pomiaru.
-
-**Kryteria oceny:**
-- stabilne stanowisko;
-- poprawna odległość;
-- bezpieczna asekuracja;
-- właściwa instrukcja;
-- zapis czasu w sekundach;
-- zapis użytej pomocy i jakości wykonania.
-
-### Stacja 4. DGI i FRT – dobór do pytania klinicznego
-
-**Zadanie:** wyjaśnić różnicę między oceną przedniej granicy stabilności a adaptacją chodu do zmieniających się warunków.
-
-**Kryteria oceny:**
-- prawidłowe określenie konstruktu FRT;
-- prawidłowe określenie konstruktu DGI;
-- rozpoznanie ograniczeń obu narzędzi;
-- ocena bezpieczeństwa;
-- dobór testu do problemu pacjenta.
+| Stacja | Materiał i zadanie | Kryterium dydaktyczne |
+|---|---|---|
+| 1. BBS | Porównanie dwóch opisów wersji formularza i warunków oceny. | Odróżnić znane pola od nieustalonych i nie obliczać wyniku z braków. |
+| 2. Mini-BESTest | Fikcyjna metryka z wynikiem sumarycznym, bez danych poszczególnych domen. | Rozpoznać, że nie da się ustalić profilu domen z samej sumy. |
+| 3. TUG | Dwie syntetyczne karty z różnymi metrykami czasu i warunków. | Odróżnić porównywalność od samego posiadania wyniku; bez pomiarów. |
+| 4. DGI i FRT | Zestawienie nazw konstruktów w modelowych raportach. | Wyjaśnić różne pytania pomiarowe oraz granice interpretacji. |
 
 ---
 
@@ -1267,3 +1230,31 @@ Nie ma jednego testu najlepszego dla wszystkich. Dobór zależy od pytania klini
 10. Profesjonalna dokumentacja powinna być precyzyjna, zrozumiała, odtwarzalna i uczciwie przedstawiać niepewność pomiaru.
 
 **Standard profesjonalny:** właściwie dobrane narzędzie, bezpiecznie wykonana próba, jawne warunki pomiaru, rzetelna punktacja, ostrożna interpretacja i szacunek dla godności pacjenta.
+
+---
+
+## 26. Pracownia: opis mobilności a przewidywanie upadku
+
+NICE NG249, zalecenie 1.1.1, odradza stosowanie narzędzi predykcji upadków do przewidywania indywidualnego ryzyka. W uzasadnieniu z przeglądu dowodów C (2025, s. 45) [21] odróżniono informację o deficytach chodu i równowagi dostarczaną przez testy funkcjonalne od przewidywania przyszłych zdarzeń. W przeglądzie dotyczącym właściwości TUG po udarze (2014) [22] trzy badania wartości predykcyjnej dawały niejednoznaczne rezultaty. Nie należy przenosić odsetków z przeglądu Barry'ego dotyczącego starszych osób mieszkających w środowisku domowym na populację po udarze. Parametry predykcyjne odnoszą się do określonej definicji zdarzenia, czasu obserwacji i populacji, nie są stałą charakterystyką pojedynczej osoby.
+
+### Stacja dokumentacyjna: rezultat, zakres, pytanie do oceny
+
+W modelu A istnieje opis mobilności z ustalonej daty, B obejmuje odrębne informacje o upadkach z wcześniejszego okresu, C wskazuje zmiany środowiskowe. Uczestnik zachowuje wszystkie trzy źródła i rozpoznaje, jakiego rodzaju informację wnosi każde. Nie wykonuje się żadnych prób chodu, równowagi ani sięgania. Nie usuwamy pomocy wspomagających, nie dostosowujemy obciążenia i nie przewidujemy ryzyka dla uczestników.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SF1 | Wynik testu mobilności opisano jako rozstrzygnięcie, że osoba nie upadnie. | Rozdziel funkcję i prognozę. |
+| SF2 | Parametr grupowy starszych osób przeniesiono na każdego chorego po udarze. | Zachowaj populację i ograniczenie źródła. |
+| SF3 | Zapis braku upadków w jednym okresie uznano za brak ryzyka w przyszłości. | Rozróżnij historię i przyszłe zdarzenie. |
+| SF4 | Niewykonaną próbę zapisano jako najgorszy wynik. | Oznacz brak wyniku i przyczynę, nie imputuj. |
+| SF5 | W raporcie połączono dane z różnych wersji skal. | Zachowaj instrukcję, wersje i zakresy. |
+| SF6 | Fikcyjna karta obejmuje nagłe ciężkie pogorszenie przed planową oceną. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+W 20 umownych kartach 15 określa cel pomiaru, 13 populację lub warunki odniesienia, 11 oba. Co najmniej jedno: 17/20 = 85%; oba: 55%; żadnego: 3/20. To kompletność dokumentacji, nie prawdopodobieństwo upadku. Oceniamy wyłącznie poprawne odróżnienie wielkości i interpretacji.
+
+[H5P: cztery pola opisu funkcji](h5p/06_09_cztery_pola_opisu_funkcji.h5p): klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy zadania z wyjaśnieniami. Alternatywa: tabela. Wspólny szablon graficzny, zoptymalizowane PNG; content-only, renderowanie i Moodle otwarte.
+
+21. NICE. [NG249, Evidence review C, s. 45](https://www.nice.org.uk/guidance/ng249/evidence/c-accuracy-of-screening-tools-pdf-15308399920#page=45), EN, 2025.
+22. [Clinimetric properties of the Timed Up and Go Test for patients with stroke: a systematic review](https://pubmed.ncbi.nlm.nih.gov/24985387/), 2014, EN. Odczyt obu 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+> Projekt rozdziału wymaga niezależnego przeglądu klinicznego i fizjoterapeutycznego oraz testów Moodle.

@@ -530,6 +530,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Wskazania do diagnostyki pilnej
 
 ### 6.9. Skale i testy funkcjonalne
+
+- [Rozdział 6.9](6_9_skale_i_testy_funkcjonalne.md) · [H5P: opis funkcji](h5p/06_09_cztery_pola_opisu_funkcji.h5p)
 - Berg Balance Scale
 - Mini-BESTest
 - Functional Reach Test
