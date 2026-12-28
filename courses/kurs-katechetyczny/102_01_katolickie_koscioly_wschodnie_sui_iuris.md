@@ -56,10 +56,27 @@ W modelu 12 kart dotyczących różnych opisów tradycji osiem zawiera nazwę do
 
 [Mapa czterech pól](h5p/102_01_cztery_pola_kosciola_sui_iuris.h5p) zawiera autorską numerowaną planszę z czterema hotspotami, cztery wybierane obrazy etapów, GIF 3,2 s bez zapętlenia oraz trzy pytania decyzyjne z indywidualnym objaśnieniem. Schemat graficzny pochodzi z własnego szablonu kursowego. Wariant tekstowy to powyższe tabele i opis diagramu. Pakiet content-only wymaga sprawdzenia bibliotek, interakcji, animacji i dostępności w pilotażu Moodle. Nie potwierdzono importu.
 
+## 6. Pracownia D. Zachowanie i znajomość własnej tradycji
+
+Kanony 39–41 CCEO rozwijają zagadnienie dziedzictwa obrządków wschodnich. Kanon 39 łączy ich zachowywanie i rozwijanie z dobrem całego Kościoła. Kanon 40 rozróżnia odpowiedzialność hierarchów, pozostałych duchownych i osób życia konsekrowanego oraz pozostałych wiernych. Kanon 41 wskazuje potrzebę odpowiedniego poznawania tradycji innych Kościołów sui iuris przez osoby, które często kontaktują się z ich wiernymi z racji urzędu, posługi lub zadania. Odpowiedzialność jest tu związana z pełnioną funkcją; nie jest to podstawa do przypisania komuś funkcji lub władzy kościelnej na podstawie samego zainteresowania tradycją. Znajomość obrządku nie zmienia automatycznie przynależności, a dostęp do duszpasterstwa nie zwalnia z szacunku dla odmiennych tradycji.
+
+W katechezie można przygotować opis porównawczy dwóch tradycji w zakresie historii, liturgii, duchowości i dyscypliny. Podajemy źródła odpowiedniego Kościoła, nie próbujemy odtwarzać wschodnich czynności sakramentalnych ani narzucać uczestnikom wybranej formy kultu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WS7 | Organizator uznaje jeden obrządek za lepszy ze względu na język. | Odróżnić preferencję od równej godności Kościołów. |
+| WS8 | Znajomość obcej tradycji nazwano prawem do pełnienia urzędu. | Rozdzielić formację i kompetencje kanoniczne. |
+| WS9 | Zmianę liturgiczną uzasadniono wyłącznie wygodą organizatora. | Rozpoznać odrębną odpowiedzialność za zachowanie obrządku z kan. 40. |
+| WS10 | Osoba regularnie współpracuje z wiernymi innego Kościoła sui iuris. | Zidentyfikować potrzebę odpowiedniego przygotowania opisaną w kan. 41 bez domniemywania zmiany przynależności. |
+| WS11 | Uczestnik nie chce opisywać własnej rodzinnej tradycji. | Uszanować prywatność; pozostać przy źródłach i modelach. |
+| WS12 | Zasady autorskiego projektu przedstawiono jako treść CCEO. | Sprawdzić oryginalny akt, oddzielić oba porządki. |
+
+W dziewięciu modelowych kartach siedem wskazuje rolę, sześć właściwe źródło, pięć oba pola. Oba: 55,6%; co najmniej jedno: 8/9 ≈ 88,9%. Jedna karta nie zawiera żadnego. To audyt dokumentacji, nie ocena wiary lub przynależności. Po dwa punkty za kartę i cztery za uzasadnienie ograniczeń. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Sobór Watykański II. [Orientalium Ecclesiarum][1], 21.11.1964, nr 2–3, EN.
-2. Jan Paweł II. [Codex Canonum Ecclesiarum Orientalium][2], kan. 27–28, 31 i 38, LA, 1990. Przed zastosowaniem sprawdzić aktualne zmiany i normy szczególne.
+2. Jan Paweł II. [Codex Canonum Ecclesiarum Orientalium][2], kan. 27–28, 31, 38–41, LA, 1990. Przed zastosowaniem sprawdzić aktualne zmiany i normy szczególne.
 3. Leon XIV. [Audiencja generalna: Orientalium Ecclesiarum][3], 16.12.2026, EN.
 [1]: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html
 [2]: https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html
