@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="t d">
+<title id="t">Rdzeń, otoczka i heurystyki w fikcyjnych kartach</title>
+<desc id="d">W1 i W2 mają a w rdzeniu i zmieniają b na c w otoczce. W3 przenosi a do otoczki, b do rdzenia. W4 ma a, lecz brak N. Nie jest to ocena sukcesu programu.</desc>
+<rect width="1000" height="580" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#173047" font-size="21">
+<text x="35" y="46" font-weight="bold" font-size="28">R–O–N–P: treść, przypisanie i reguły</text>
+<rect x="35" y="72" width="450" height="198" rx="12" fill="#dbeafe"/>
+<text x="55" y="108" font-weight="bold">W1: program A</text>
+<rect x="55" y="132" width="140" height="57" rx="7" fill="#bfdbfe"/><text x="70" y="166">R: a</text>
+<rect x="220" y="132" width="225" height="57" rx="7" fill="#fff"/><text x="235" y="166">O: b</text>
+<text x="55" y="226">N: utrzymanie a</text>
+<rect x="515" y="72" width="450" height="198" rx="12" fill="#fef3c7"/>
+<text x="535" y="108" font-weight="bold">W2: program A</text>
+<rect x="535" y="132" width="140" height="57" rx="7" fill="#bfdbfe"/><text x="550" y="166">R: a</text>
+<rect x="700" y="132" width="225" height="57" rx="7" fill="#fff"/><text x="715" y="166">O: c</text>
+<text x="535" y="226">N: utrzymanie a — zmiana O</text>
+<rect x="35" y="288" width="450" height="209" rx="12" fill="#dcfce7"/>
+<text x="55" y="324" font-weight="bold">W3: program B</text>
+<rect x="55" y="348" width="140" height="57" rx="7" fill="#bfdbfe"/><text x="70" y="382">R: b</text>
+<rect x="220" y="348" width="225" height="57" rx="7" fill="#fff"/><text x="235" y="382">O: a, c</text>
+<text x="55" y="450">N: utrzymanie b — inne role</text>
+<rect x="515" y="288" width="450" height="209" rx="12" fill="#ede9fe"/>
+<text x="535" y="324" font-weight="bold">W4: program nieustalony</text>
+<rect x="535" y="348" width="140" height="57" rx="7" fill="#bfdbfe"/><text x="550" y="382">R: a</text>
+<rect x="700" y="348" width="225" height="57" rx="7" fill="#fff"/><text x="715" y="382">O: d</text>
+<text x="535" y="450">N: ? — ciągłość nierozstrzygnięta</text>
+<text x="35" y="547" font-size="18">Autorski papierowy model historycznego pojęcia. Nie ocenia programów rzeczywistych.</text>
+</g>
+</svg>

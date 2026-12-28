@@ -1,0 +1,71 @@
+::WIARA_FORM_03_LAKATOS_01_rola::W1 i W2 mają w R a, zmieniają w O b na c. Co opisuje różnica? {
+~Zmiana R#Treść centralna a nie zmieniła się.
+~Dowód sukcesu#Brak danych do takiej oceny.
+=Zmiana pomocnicza w zadanym szeregu#R i N pozostają te same.
+}
+
+::WIARA_FORM_03_LAKATOS_02_rdzen::A2 i A3 różnią się a oraz a prim w R, które legenda uznaje za różne treści. Co wynika? {
+=Zmiana treści rdzenia#To nie tylko wymiana O.
+~Zmiana kolejności druku#Legenda wskazuje inną treść.
+~R jest zawsze prawdziwe#Rola nie dowodzi prawdziwości.
+}
+
+::WIARA_FORM_03_LAKATOS_03_kolejnosc::A2 oraz A4 mają w O b prim,c i c,b prim. Co wiadomo? {
+~Zmiana treści R#R pozostaje a.
+=Ten sam zbiór O w konwencji zadania#Kolejność nie należy do zbioru.
+~Inne hipotezy pomocnicze#Oba zbiory mają te same elementy.
+}
+
+::WIARA_FORM_03_LAKATOS_04_unia::B1 i B2 mają łącznie a,b,c. Czy ich struktury są identyczne? {
+~Tak, bo unia jest identyczna#Identyczność unii nie jest identycznością podziału.
+=Nie, b ma odmienną rolę#Łączenie R i O gubi przypisanie.
+~Tak, bo b jest prawdziwe#Prawdziwość nie została ustalona.
+}
+
+::WIARA_FORM_03_LAKATOS_05_N::Co opisuje C2, zapis o utrzymywaniu a wewnątrz A? {
+=N, ograniczenie heurystyczne#To metapoziomowy zapis, nie kolejna treść a.
+~O jako stan#C2 nie podaje bieżącej hipotezy pomocniczej.
+~Dowód prawdziwości a#Nie wynika z reguły.
+}
+
+::WIARA_FORM_03_LAKATOS_06_P::P przewiduje warianty c,d. Czy oba muszą wystąpić? {
+~Tak#Nie podano obu stanów O.
+~Tylko d#Nie ma takiego ograniczenia.
+=Nie#Kierunek nie jest wykazem wykonanych stanów.
+}
+
+::WIARA_FORM_03_LAKATOS_07_nieznane::D2 i D3 mają wspólne R,P, ale w D3 brak N. Co zapisujemy? {
+~N zmieniło się na pewno#Brak informacji nie dowodzi zmiany.
+=N pozostaje nieustalone#Podobieństwo pozostałych pól nie uzupełnia braku.
+~N pozostało na pewno#Nie ustalono tego pola.
+}
+
+::WIARA_FORM_03_LAKATOS_08_kierunek::D1 i D5 mają identyczne R,O,N, lecz P różne. Co oznacza? {
+~Zmianę treści a#R jest identyczne.
+~Pełną identyczność opisu#P pozostaje różne.
+=Różnicę kierunku przy tych samych treściach#P nie jest listą bieżących hipotez.
+}
+
+::WIARA_FORM_03_LAKATOS_09_prym::W A6 legenda jawnie utożsamia a oraz a prim. Czy sam napis dowodzi zmiany treści? {
+=Nie#Porównanie treści wymaga uwzględnienia legendy.
+~Tak zawsze#W osobnym wariancie zadano równoważność.
+~Nie istnieje R#To nie wynika z równoważności.
+}
+
+::WIARA_FORM_03_LAKATOS_10_ocena::Zmieniono jedną hipotezę O. Czy to dowód przewagi programu? {
+~Tak#Brak danych potwierdzających.
+~Nie, bo każda zmiana pogarsza#Taka teza też nie wynika.
+=Nie#Opis zmiany nie zawiera oceny postępu.
+}
+
+::WIARA_FORM_03_LAKATOS_11_funkcja::Czy b może mieć rolę R w jednym opisie i O w innym? {
+=Tak#To pokazuje B1 i B2.
+~Nie, symbol ma stałą rolę w każdym programie#Rola zależy od podanego opisu.
+~Tylko gdy b jest fałszywe#Prawdziwości nie ustalono.
+}
+
+::WIARA_FORM_03_LAKATOS_12_porzadki::Czy model R,O,N,P rozstrzyga prawdziwość doktryny religijnej? {
+~Tak, gdy R niezmienne#Niezmienność nie jest dowodem doktrynalnym.
+=Nie#To fikcyjna analogia do historycznego pojęcia.
+~Tak, gdy P podano kompletne#Pełność tabeli nie ustanawia doktryny.
+}
