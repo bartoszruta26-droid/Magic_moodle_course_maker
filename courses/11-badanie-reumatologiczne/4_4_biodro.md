@@ -49,6 +49,25 @@ W modelowych 20 odrębnych kartach 15 wskazuje stronę, 13 zgłaszaną funkcję,
 
 [H5P: cztery pola opisu biodra](modul-04/04-04/biodro.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z merytoryczną informacją zwrotną. Alternatywa: obie tabele. Pakiet content-only, renderowanie i import otwarte.
 
+## 5. Pracownia C. Trafność miary i brakujące odpowiedzi
+
+HOOS i HOS mają podobne skróty, lecz są innymi narzędziami. W publikacji Naala i wsp. [6] badano HOS w grupie 157 osób z zaawansowaną chorobą zwyrodnieniową biodra poddanych endoprotezoplastyce. Oceniano dwie domeny funkcji: życie codzienne i sport. Obie uzyskały ICC 0,92 w analizie powtarzalności, lecz w granicach 5–6% wyników domeny codziennej i 20–32% domeny sportowej nie dało się obliczyć. Analiza struktury czynnikowej nie potwierdziła zakładanej budowy narzędzia. Autorzy nie zalecili rutynowego stosowania go w tej właśnie grupie. Dobry współczynnik powtarzalności nie wystarcza do potwierdzenia adekwatności miary dla konkretnej populacji, zwłaszcza gdy odpowiedzi na pytania nie dotyczą jej rzeczywistej aktywności.
+
+Badanie Martina i wsp. [7] nad HOS w populacji po artroskopii biodra dostarcza innego kontekstu walidacji. Spośród 337 adresatów odpowiedziało 116 osób, a po dodatkowym wykluczeniu dziewięciu analizowano 107. Nie jest to ta sama populacja co w pracy Naala. Zwróć uwagę na selekcję osób odpowiadających i inną sytuację kliniczną. Nie przenosimy wyników psychometrycznych między grupami bez uzasadnienia ani nie ustalamy progów decyzji klinicznych.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| B7 | Skróty HOOS i HOS potraktowano zamiennie. | Ustalić nazwę, wersję, domenę i populację źródłową. |
+| B8 | ICC 0,92 uznano za 92% osób bez dolegliwości. | ICC to statystyka powtarzalności, nie odsetek osób zdrowych. |
+| B9 | Brak wyniku domeny sportowej wpisano jako zero. | Zachować brak; nie imputować bez uzasadnionej metody. |
+| B10 | Badanie po artroskopii zastosowano bez zastrzeżeń do zaawansowanej choroby zwyrodnieniowej. | Sprawdzić populację i kontekst obu badań. |
+| B11 | Pozytywną powtarzalność przedstawiono jako wystarczający dowód trafności. | Uwzględnić zakres treści, model pomiarowy i brakujące dane. |
+| B12 | Wynik kwestionariusza opisano jako obiektywny pomiar siły. | Rozróżnić samoopis funkcji od badania klinicznego. |
+
+## 6. Pracownia D. Mianowniki i brak danych
+
+W publikacji [7] odsetek odpowiedzi wynosi 116/337 ≈ 34,4%, a udział analizowanych przypadków 107/337 ≈ 31,8%. To różne mianowniki interpretacyjne wobec wszystkich adresatów, nie skuteczność interwencji. W niezależnym przykładzie fikcyjnym 30 opisów zawiera 26 obliczalnych wyników domeny A i 19 domeny B; oba wyniki istnieją dla 17. Oba: 17; tylko A: 9; tylko B: 2; brak obu: 2. Uczestnik przygotowuje notatkę z liczebnością, wersją narzędzia, przyczyną luki (jeśli znana) i granicą porównania. Nie wypełniamy formularza na osobie, nie wykonujemy badania. Oceniana jest poprawność metodologiczna notatki. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. OpenStax. [Anatomy and Physiology 2e, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints), EN; CC BY-NC-SA, odsyłacz bez reprodukcji ilustracji.
@@ -56,5 +75,8 @@ W modelowych 20 odrębnych kartach 15 wskazuje stronę, 13 zgłaszaną funkcję,
 3. NHS. [Hip pain in adults](https://www.nhs.uk/symptoms/hip-pain/), EN, część dotyczącą pilnej pomocy.
 4. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN.
 5. Nilsdotter AK, Lohmander LS, Klässbo M, Roos EM. Hip disability and osteoarthritis outcome score (HOOS) – validity and responsiveness in total hip replacement. BMC Musculoskelet Disord. 2003;4:10. doi:10.1186/1471-2474-4-10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/12777182/), EN. Nie reprodukowano formularza.
+
+6. Naal FD, Impellizzeri FM, von Eisenhart-Rothe R, Mannion AF, Leunig M. Reproducibility, validity, and responsiveness of the hip outcome score in patients with end-stage hip osteoarthritis. Arthritis Care Res (Hoboken). 2012;64:1770–5. doi:10.1002/acr.21746. [PubMed](https://pubmed.ncbi.nlm.nih.gov/22674843/), EN, abstrakt.
+7. Martin RL, Philippon MJ. Evidence of validity for the hip outcome score in hip arthroscopy. Arthroscopy. 2007;23:822–6. doi:10.1016/j.arthro.2007.02.004. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17681202/), EN, abstrakt i informacja o erratum; odsyłacz, nie reprodukowano formularzy ani pełnego tekstu.
 
 Źródła odczytano 28.12.2026. Cel 2500–3500 słów; niezależna recenzja kliniczna i test Moodle pozostają otwarte.

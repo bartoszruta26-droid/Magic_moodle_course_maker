@@ -7,3 +7,5 @@
 - [WHO ICF](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), [HOOS 2003](https://pubmed.ncbi.nlm.nih.gov/12777182/), EN; funkcjonowanie, zakres konstruktu i populacja walidacji, odsyłacze bez kopiowania formularzy.
 
 Odczyt 28.12.2026.
+
+- [Naal i wsp. 2012](https://pubmed.ncbi.nlm.nih.gov/22674843/) oraz [Martin i Philippon 2007](https://pubmed.ncbi.nlm.nih.gov/17681202/), EN, abstrakty badań pierwotnych. Pracownie C–D: różnice populacji, brakujące odpowiedzi i granice trafności. Odsyłacze, nie pobierano formularzy ani ilustracji; licencje reprodukcji niepotwierdzone. Odczyt 28.12.2026.
