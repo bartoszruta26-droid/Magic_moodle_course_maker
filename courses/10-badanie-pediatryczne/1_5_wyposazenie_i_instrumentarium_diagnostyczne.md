@@ -153,6 +153,34 @@ Przygotuj trzy kartoniki z abstrakcyjnymi identyfikatorami, które nie są prawd
 
 W 25 kartach 19 zawiera model, 17 partię, 15 oba pola. Oba: 60%; co najmniej jedno: 21/25 = 84%; cztery bez żadnego. To audyt kompletności, nie szacowanie odsetka wadliwych urządzeń. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczenia. H5P pozostaje powiązany z warsztatem, bez zmian.
 
+## 1.5.8. Pracownia K — kontrola funkcjonalna, bezpieczeństwo i utrzymanie
+
+[WHO, Medical equipment maintenance programme overview][11] rozróżnia kontrolę funkcjonalności, kontrolę bezpieczeństwa oraz utrzymanie zapobiegawcze i naprawcze. Kontrola odpowiada na określone pytanie w określonym czasie; jej wynik nie przesądza o przyszłej bezawaryjności. Utrzymanie planowe ma ograniczać ryzyko uszkodzeń, natomiast naprawa dotyczy stwierdzonego problemu. [WHO 2025, s. 55 PDF][12] włącza te działania do szerszego zarządzania technologią medyczną. Zakres kontroli i wymagania dla konkretnego modelu określa właściwa dokumentacja i kompetentny zespół. W kursie analizujemy wyłącznie abstrakcyjne rekordy; nie wykonujemy kontroli urządzeń, kalibracji, napraw ani pomiarów dzieci.
+
+### Stacja K1. Odczyt historii zdarzeń
+
+Na fikcyjnej karcie D-A widnieje potwierdzony przegląd z dnia 1, zgłoszenie problemu z dnia 8 i planowany serwis z dnia 12. Karta D-B zawiera wyłącznie informację o zakończonej kontroli funkcji, bez zapisu kontroli bezpieczeństwa. Uczestnik układa chronologię, oddziela wykonane zdarzenia od oczekiwanych i wskazuje brakujące potwierdzenia. Wniosek nie może stać się decyzją o dopuszczeniu rzeczywistego sprzętu do pracy. Szczególne znaczenie ma zachowanie najnowszego zgłoszenia zamiast opierania się na starszym pozytywnym zapisie.
+
+| Rodzaj zapisu | Odpowiedź na pytanie |
+|---|---|
+| Kontrola funkcji | Co sprawdzono w określonym zakresie? |
+| Kontrola bezpieczeństwa | Czy potwierdzono wymagany zakres bezpieczeństwa? |
+| Utrzymanie planowe | Czy zdarzenie zaplanowano, czy wykonano? |
+| Naprawa | Czy istnieje potwierdzenie działań i właściwego statusu po naprawie? |
+
+### Stacja K2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WD31 | W raporcie funkcjonalnym brak informacji o bezpieczeństwie. | Nie utożsamiać zakresów kontroli. |
+| WD32 | Po pozytywnym przeglądzie odnotowano nowe zgłoszenie usterki. | Zachować najnowsze zdarzenie, przekazać właściwej roli. |
+| WD33 | Zlecenie naprawy opisano jako zakończone wyłącznie dlatego, że nadano numer. | Oddzielić przyjęcie zgłoszenia od potwierdzenia wykonania. |
+| WD34 | Planowana data kontroli została zamieniona na datę wykonania. | Przywrócić odrębne pola i źródło potwierdzenia. |
+| WD35 | W dokumentacji po naprawie nie określono aktualnego statusu. | Wskazać niepewność, nie zatwierdzać gotowości. |
+| WD36 | W modelu uznano, że starszy pozytywny wynik gwarantuje brak przyszłych usterek. | Wskazać ograniczenie czasowe i zakresowe kontroli. |
+
+W audycie 30 kart 21 ma zapis wykonanej kontroli funkcji, 18 kontroli bezpieczeństwa, 15 obie informacje. Oba pola: 50%; co najmniej jedno: 24/30 = 80%; sześć bez żadnego. To kompletność dokumentacji, nie odsetek urządzeń bezpiecznych. Po dwa punkty za kartę, cztery za obliczenia oraz nazwanie ograniczenia. H5P pozostaje powiązany z warsztatem, bez zmian.
+
 ## Źródła
 
 1. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities, standard 8.3][1], EN.
@@ -181,5 +209,10 @@ W 25 kartach 19 zawiera model, 17 partię, 15 oba pola. Oba: 60%; co najmniej je
 10. URPL, archiwum. [Przykładowy formularz odpowiedzi użytkownika FSN, s. 6][10], PL, wyłącznie ilustracja historyczna formy.
 [9]: https://health.ec.europa.eu/medical-devices-topics-interest/unique-device-identifier-udi_en
 [10]: https://archiwum.urpl.gov.pl/sites/default/files/Notatka_FSN-110324.pdf#page=6
+
+11. WHO. [Medical equipment maintenance programme overview][11], 2011, EN.
+12. WHO. [Inventory and maintenance management information systems][12], 2025, s. 55 PDF, EN; CC BY-NC-SA 3.0 IGO, tylko odsyłacz.
+[11]: https://www.who.int/publications/i/item/9789241501538
+[12]: https://iris.who.int/bitstream/handle/10665/381579/9789240111257-eng.pdf?sequence=1#page=55
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
