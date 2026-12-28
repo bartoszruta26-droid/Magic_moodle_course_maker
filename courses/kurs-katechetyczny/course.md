@@ -1760,8 +1760,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/29_01_mapa_godnosci_dziecka.h5p)
 
 #### 29.2. Ochrona życia od jego początku
-- Plik: `29_02_ochrona_zycia_od_jego_poczatku.md`
-- Status: do opracowania
+- Plik: [29_02_ochrona_zycia_od_jego_poczatku.md](29_02_ochrona_zycia_od_jego_poczatku.md)
+- Status: materiał praktyczny w rozbudowie, do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [H5P do pilotażu](h5p/29_02_cztery_pola_ochrony_zycia.h5p)
 
 #### 29.3. Prawo dziecka do opieki i miłości
 - Plik: `29_03_prawo_dziecka_do_opieki_i_milosci.md`

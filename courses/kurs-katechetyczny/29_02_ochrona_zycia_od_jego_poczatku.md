@@ -1,0 +1,56 @@
+# 29.2. Ochrona życia od jego początku
+
+[Spis treści](course.md) · [H5P: cztery pola ochrony życia](h5p/29_02_cztery_pola_ochrony_zycia.h5p)
+
+> Rekonstrukcja robocza do porównania z oryginałem i niezależnej recenzji teologicznej, pedagogicznej oraz ewentualnie prawnej. Nie jest poradą medyczną, orzeczeniem kanonicznym ani oceną indywidualnej osoby. Zajęcia wykorzystują wyłącznie fikcyjne przypadki; uczestnicy nie ujawniają prywatnych historii.
+
+## 1. Godność jako podstawa ochrony
+
+W nauczaniu katolickim szacunek dla życia ludzkiego obejmuje także jego najwcześniejsze etapy. Katechizm Kościoła Katolickiego (KKK 2270–2275) wyraża obowiązek poszanowania i ochrony życia od poczęcia, sprzeciw wobec bezpośrednio zamierzonego przerwania ciąży oraz potrzebę respektowania integralności rozwijającego się człowieka. Deklaracja *Dignitas infinita* (2024), nr 47, omawia ochronę życia przed narodzeniem w kontekście niezbywalnej godności człowieka.
+
+Zasada moralna nie oznacza, że katecheta otrzymuje kompetencje medyczne czy prawne. Nie ocenia stanu ciąży, nie rozstrzyga wskazań leczniczych, nie przypisuje indywidualnej winy ani nie zastępuje konsultacji. Pytanie o dokument, nauczanie moralne, sytuację medyczną i obowiązujące przepisy to odrębne pytania. Na zajęciach odczytujemy to, czego dany tekst rzeczywiście naucza, a nie domyślną decyzję w sprawie konkretnej osoby.
+
+## 2. Praktyczne znaczenie troski
+
+Ochrona życia nie może sprowadzać się do wymagań stawianych osobie w trudnej sytuacji. W encyklice *Evangelium vitae* Jan Paweł II podejmuje zarówno odpowiedzialność rodziny i otoczenia, jak i potrzebę miłosierdzia oraz wsparcia (szczególnie nr 58–59 i 99). W pracy katechetycznej trzeba unikać nacisku, publicznego stygmatyzowania, zawstydzania i obiecywania pomocy, której nie można zapewnić. Szacunek dla kobiety, dziecka oraz innych osób dotkniętych trudnym doświadczeniem nie zależy od ich sytuacji ani zgodności przekonań.
+
+| Obszar | Bezpieczny przykład działania |
+|---|---|
+| Informacja | Wyjaśnić zakres nauczania katolickiego i wskazać tekst źródłowy. |
+| Słuchanie | Przyjąć dobrowolnie przekazaną informację bez wymuszania szczegółów. |
+| Wsparcie | Pomóc odnaleźć właściwą opiekę zdrowotną, pomoc społeczną albo dobrowolne wsparcie duszpasterskie. |
+| Granice | Nie wydawać orzeczeń medycznych, prawnych ani dotyczących sumienia konkretnej osoby. |
+
+~~~mermaid
+flowchart TD
+ A[Godność i życie] --> B[Rozpoznanie potrzeby]
+ B --> C[Wsparcie bez nacisku]
+ C --> D[Właściwa pomoc i prywatność]
+~~~
+
+Opis alternatywny: zasada ochrony godności prowadzi do rozpoznania potrzeby, wsparcia i poszanowania granic, zawsze bez przymusu.
+
+## 3. Pracownia A. Sześć przypadków bez ujawniania historii uczestników
+
+| Karta | Modelowy scenariusz | Kierunek rozwiązania |
+|---|---|---|
+| Ż1 | Uczeń pyta, gdzie Kościół omawia początek ochrony życia. | Wskazać KKK 2270–2275 i wyjaśnić charakter normy moralnej. |
+| Ż2 | Osoba przychodzi po rozmowę, ale nie chce podawać intymnych szczegółów. | Uszanować granicę, umożliwić dobrowolne wsparcie. |
+| Ż3 | W modelu istnieje trudna sytuacja materialna. | Zapytać, jaka pomoc jest potrzebna, wskazać odpowiednie wsparcie bez stawiania warunków światopoglądowych. |
+| Ż4 | Uczestnik próbuje rozstrzygnąć decyzję medyczną na podstawie katechizmu. | Odróżnić nauczanie moralne od profesjonalnej oceny sytuacji zdrowotnej. |
+| Ż5 | W dyskusji występuje publiczne zawstydzanie osoby. | Przerwać stygmatyzację, rozmawiać o treści bez oceniania wartości osoby. |
+| Ż6 | W scenariuszu pojawia się realne nagłe zagrożenie zdrowia. | W rzeczywistej sytuacji wezwać właściwą pomoc 112/999, nie odraczać jej dla rozmowy katechetycznej. |
+
+## 4. Pracownia B. Karta wsparcia
+
+Uczestnik przygotowuje modelową kartę zawierającą potrzebę, możliwą formę pomocy, właściwego specjalistę i ograniczenie kompetencji. Nie zapisuje nazwisk ani historii medycznych. Dwa punkty za każdą kartę, cztery za precyzyjne wskazanie zakresu i dostępnej drogi wsparcia. Oceniamy rozumienie dokumentów, nie osobiste przekonania ucznia albo jego wybory życiowe.
+
+H5P obejmuje cztery hotspoty, wybierane etapy, krótką animację i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela. Pakiet content-only do pilotażu i kontroli dostępności w Moodle.
+
+## Źródła
+
+1. [Katechizm Kościoła Katolickiego, 2270–2275](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.html), EN.
+2. Dykasteria Nauki Wiary. [Dignitas infinita, nr 47](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), 2024, PL.
+3. Jan Paweł II. [Evangelium vitae, 58–59 i 99](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html), 1995, PL.
+
+Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów. Recenzja i Moodle otwarte.
