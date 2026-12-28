@@ -106,6 +106,27 @@ Prowadzący daje grupie trzy anonimowe karty z oznaczeniami K, R i Z. Pierwsza o
 
 W 20 fikcyjnych rekordach 16 ma podstawę prawną, 12 potwierdzony status, 10 oba pola. Oba: 50%; co najmniej jedno: 90%; dwa bez żadnego. Jest to audyt informacji, nie odsetek osób uprawnionych do wykonywania zawodu. Po dwa punkty za kartę i cztery za rachunek i ograniczenie. [H5P: cztery pola kompetencji](h5p/97_01_cztery_pola_kompetencji.h5p) — hotspoty, cztery obrazy etapów, autorski GIF 3,2 s i trzy pytania; tekstowa alternatywa w tabeli. Import i renderowanie wymagają pilotażu.
 
+## 8. Stacja VI. Ustawiczny rozwój zawodowy — punkty i potwierdzanie
+
+Ustawa o niektórych zawodach medycznych [10] odróżnia rozwój zawodowy osoby już uprawnionej od pierwotnego uzyskania kwalifikacji. Art. 20 i 31 opisują obowiązek aktualizacji wiedzy oraz formy doskonalenia. Art. 39 określa pięcioletni okres edukacyjny, który co do zasady zaczyna się 1 stycznia roku następującego po roku uzyskania wpisu do rejestru. Szczególna sytuacja przerwy w wykonywaniu zawodu i powrotu pod nadzorem jest uregulowana odrębnie w ust. 6. Nie należy utożsamiać daty ukończenia kursu z początkiem okresu.
+
+W [rozporządzeniu Dz.U. 2024 poz. 674, §3][11] określono wymóg co najmniej 200 punktów w okresie, w tym 120 za przewidziany ustawą kurs doskonalący. W załączniku nr 1 określono punkty i dokumenty dla poszczególnych form. Nie każda aktywność edukacyjna spełnia te warunki. [Informacja wojewody][12] opisuje kartę i dokumentowanie realizacji, z odrębnymi zasadami dla określonych form. Kurs czteroletni nie przyznaje automatycznie tych punktów ani uprawnienia zawodowego. Przed zastosowaniem przepisu do konkretnej osoby trzeba sprawdzić aktualną podstawę, status organizatora i właściwy okres.
+
+### Stacja VI.1. Rachunek modelowy
+
+Fikcyjna karta X zawiera 120 punktów z właściwego kursu doskonalącego i 70 z innych potwierdzonych działań, czyli łącznie 190. W modelu brakuje 10 do 200, mimo spełnienia warunku 120. Karta Y wykazuje razem 220 punktów, lecz brak potwierdzenia wymaganego kursu. Nadwyżka 20 punktów nie dowodzi spełnienia szczególnego warunku. Oba przykłady służą rozróżnieniu wymogów; nie są rzeczywistą kartą rozwoju.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KZ7 | Ukończenie nieformalnego kursu opisano jako uzyskanie zawodu. | Rozdzielić doskonalenie od pierwotnej kwalifikacji. |
+| KZ8 | Ogólna suma punktów wynosi 220, brak potwierdzenia kursu. | Sprawdzić warunek składowy osobno. |
+| KZ9 | Wpis do rejestru nastąpił w 2026 r., bez szczególnych okoliczności. | Modelowy okres to 2027–2031. |
+| KZ10 | Zapisano uczestnictwo bez wymaganego dowodu. | Zachować brak potwierdzenia; nie doliczać automatycznie. |
+| KZ11 | Pracownik powraca po ustawowo określonej przerwie. | Sprawdzić odrębną regułę art. 39 ust. 6. |
+| KZ12 | Kartę przygotowano, lecz organ jej nie potwierdził. | Rozróżnić dokumentację, przekazanie i końcową weryfikację. |
+
+W modelu obliczamy punkty jedynie na danych syntetycznych. Art. 39 ust. 5 przewiduje przekazanie karty do właściwego organu w terminie do 30 dni od końca okresu; w realnej sprawie trzeba zweryfikować właściwość, datę i wymogi. Po dwa punkty za kartę i cztery za obliczenia oraz wskazanie ograniczenia. Dotychczasowy H5P służy powtórzeniu rozróżnień; nie jest urzędową kartą.
+
 ## Bibliografia
 
 1. Obwieszczenie Marszałka Sejmu RP z 7 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o niektórych zawodach medycznych. Dz.U. 2025 poz. 1730. https://eli.gov.pl/eli/DU/2025/1730/ogl
@@ -120,5 +141,9 @@ W 20 fikcyjnych rekordach 16 ma podstawę prawną, 12 potwierdzony status, 10 ob
 9. Ustawa o niektórych zawodach medycznych, tekst jednolity Dz.U. 2025 poz. 1730, [art. 2][9], PL, odczyt 28.12.2026.
 
 [9]: https://eli.gov.pl/api/acts/DU/2025/1730/text/I/D20251730.pdf#page=11
+
+10. Ustawa o niektórych zawodach medycznych, tekst jednolity Dz.U. 2025 poz. 1730, art. 20, 31, 39. https://eli.gov.pl/api/acts/DU/2025/1730/text.pdf#page=25
+11. Rozporządzenie MZ z 19.04.2024 r., Dz.U. 2024 poz. 674, §3 i załącznik nr 1. https://eli.gov.pl/api/acts/DU/2024/674/text/O/D20240674.pdf — status ELI obowiązujący, odczyt 28.12.2026.
+12. Lubuski Urząd Wojewódzki. Komunikat o obowiązku ustawicznego rozwoju zawodowego. https://www.gov.pl/web/uw-lubuski/komunikat-w-sprawie-obowiazku-ustawicznego-rozwoju-zawodowego-przez-osoby-wykonujace-zawod-medyczny-wpisane-do-centralnego-rejestru-osob-uprawnionych-do-wykonywania-zawodu-medycznego — PL; odczyt 28.12.2026.
 
 **Przed publikacją:** niezależna recenzja prawna i kliniczna, weryfikacja aktualnych aktów i warunków szczególnych, recenzja dydaktyczna i import Moodle. Diagram ma alternatywę tekstową; nie potwierdzono renderowania.
