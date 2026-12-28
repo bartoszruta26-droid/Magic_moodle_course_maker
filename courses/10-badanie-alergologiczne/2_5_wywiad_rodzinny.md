@@ -69,6 +69,27 @@ Fikcyjna karta A zawiera wzmiankę o potwierdzonej chorobie krewnego, karta B zg
 
 Po dwa punkty za kartę i cztery za uzasadnienie granicy wniosku. Dotychczasowy H5P pozostaje powiązany, bez zmian.
 
+## 6. Stacja D. Rodzinne występowanie, odziedziczalność i ryzyko jednostki
+
+[MedlinePlus Genetics – What is heritability?][5] definiuje odziedziczalność jako miarę statystyczną dotyczącą zmienności cechy w określonej populacji i środowisku. Nie oznacza ona procentu, w jakim cecha konkretnej osoby została wywołana przez geny, ani prawdopodobieństwa jej odziedziczenia. [MedlinePlus Genetics – Genetic predisposition][6] odróżnia zwiększoną podatność od pewności wystąpienia choroby. W alergologii należy zachować odrębność rodzinnego występowania określonych stanów, ekspozycji środowiskowych i indywidualnie potwierdzonych danych. Nie przenosimy uproszczonego modelu dziedziczenia jednogenowego na niescharakteryzowaną dolegliwość opisaną potocznie jako alergia.
+
+### Stacja D1. Trzy modelowe opisy
+
+W pierwszym fikcyjnym dokumencie zapisano występowanie podobnego objawu u kilku osób wspólnie mieszkających. Drugi pochodzi z hipotetycznego badania populacji i opisuje statystykę dotyczącą zmienności cechy. Trzeci dotyczy niezależnego raportu konkretnej osoby. Uczestnik dopasowuje do dokumentów trzy pytania: czy występuje skupienie objawów w rodzinie, co opisuje miara populacyjna, jakie informacje dotyczą bezpośrednio osoby. Nie analizujemy rzeczywistych genomów, rodzin kursantów ani nie wyznaczamy indywidualnego ryzyka.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| WR13 | Rodzinne skupienie dolegliwości uznano za dowód jednego wariantu genetycznego. | Odróżnić obserwację od wyjaśnienia przyczyn. |
+| WR14 | Miara odziedziczalności 0,7 została opisana jako 70% ryzyka choroby dziecka. | Nie utożsamiać miary zmienności populacyjnej z indywidualnym prawdopodobieństwem. |
+| WR15 | Wskaźnik z jednej populacji przeniesiono bez kontekstu na inną. | Zachować informację o populacji i środowisku. |
+| WR16 | Podatność rodzinną nazwano pewnym rozpoznaniem u osoby bez indywidualnych danych. | Rozdzielić ryzyko od rozpoznania. |
+| WR17 | Brak danych rodzinnych potraktowano jako wykluczenie choroby. | Odróżnić nieznaną historię od wniosku klinicznego. |
+| WR18 | Objawy wspólnie mieszkających osób przypisano automatycznie dziedziczeniu. | Uwzględnić możliwość wspólnej ekspozycji i niepewność. |
+
+### Stacja D2. Dwa odmienne mianowniki
+
+W 30 fikcyjnych rekordach 18 dotyczy krewnych biologicznych, 12 innych domowników, a wspólne zamieszkanie potwierdzono w 8 rekordach krewnych biologicznych. Osiem na osiemnaście to około 44,4%, ale osiem na trzydzieści to około 26,7%. Obie wartości opisują dokumentację modelową, nie odziedziczalność ani ryzyko alergii. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. H5P pozostaje powiązany z warsztatem, bez zmian.
+
 ## Źródła
 
 1. CDC. [About Family Health History][1], 24.09.2024, EN, odsyłacz do źródła.
@@ -81,5 +102,10 @@ Po dwa punkty za kartę i cztery za uzasadnienie granicy wniosku. Dotychczasowy 
 4. Greenhawt M i wsp. [Peanut allergy diagnosis: 2020 practice parameter update][4], ramka 2, EN.
 [3]: https://eaaci.org/guidelines-position-papers/eaaci-guidelines-on-the-diagnosis-of-ige-mediated-food-allergy/
 [4]: https://www.aaaai.org/Aaaai/media/MediaLibrary/PDF%20Documents/Practice%20and%20Parameters/PIIS0091674920311374.pdf#page=8
+
+5. MedlinePlus Genetics. [What is heritability?][5], EN.
+6. MedlinePlus Genetics. [Genetic predisposition][6], EN.
+[5]: https://medlineplus.gov/genetics/understanding/inheritance/heritability/
+[6]: https://medlineplus.gov/genetics/understanding/mutationsanddisorders/predisposition/
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów; recenzja kliniczna otwarta.
