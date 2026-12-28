@@ -92,3 +92,22 @@ Zespół otrzymuje makietę bez danych użytkownika. Przy szerokości 320 piksel
 Zapisz środowisko, wersję pakietu, rozmiar okna w pikselach CSS, rodzaj wejścia, oczekiwanie i zaobserwowany wynik. Dla każdego nieudanego kroku oddziel charakterystykę odtwarzacza od projektu treści. Po poprawce powtórz dokładnie tę samą próbę, następnie sprawdź pozostałe punkty mapy. Ćwiczenie nie wymaga zmiany skali ocen ani publikowania danych studentów. Oba H5P pozostają bez zmian, a rzeczywisty pilotaż ma status PENDING.
 
 Źródła W3C w języku EN, odczyt 28.12.2026, odsyłacze bez kopiowania dokumentacji. 
+
+## Warsztat: kontrast i znaczenie informacji w infografice
+
+[W3C WCAG 2.2, 1.4.11](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) dotyczy kontrastu istotnych elementów graficznych oraz informacji potrzebnych do rozpoznania aktywnego elementu interfejsu i jego stanu. W rozpatrywanym zakresie poziomu AA wymagany jest stosunek 3:1 względem sąsiadującej barwy, z wyjątkami wskazanymi w kryterium. [WCAG 2.2, 1.4.3](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) odrębnie opisuje kontrast tekstu, w tym 4,5:1 dla zwykłego tekstu i 3:1 dla dużego tekstu zgodnie z definicjami standardu. Nie wolno przenosić wyniku badania kontrastu tła na wszystkie stany fokusu i odpowiedzi. Samo rozpoznawanie barw nie powinno być warunkiem wykonania ćwiczenia.
+
+### Stacja D. Obliczenie na kartach kolorów
+
+Wymyślone karty mają podane wartości luminancji względnej. W pierwszej L1=0,80, L2=0,10, w drugiej L1=0,40, L2=0,10, w trzeciej L1=0,40, L2=0,11. Dla każdej obliczamy (L1+0,05)/(L2+0,05), gdzie L1 to większa luminancja. Wyniki to odpowiednio 5,67:1, 3:1 oraz 2,8125:1. Przy standardowym tekście, przy braku mających zastosowanie wyjątków, tylko pierwszy stosunek spełnia próg 4,5:1. Dla istotnego elementu nietekstowego pierwszy i drugi spełniają próg 3:1. Nie zaokrąglamy wyniku w górę, aby uznać test za zaliczony. To liczby modelowe, nie pomiar rzeczywistej mapy H5P.
+
+| Karta | Modelowy problem | Właściwe rozwiązanie |
+|---|---|---|
+| Q13 | Kolor napisu i kolor aktywnego pola mają tylko jeden wspólny zapis testu. | Rozdziel wymagania tekstowe i nietekstowe. |
+| Q14 | Wynik 2,999:1 zaokrąglono do 3:1 dla potwierdzenia kryterium. | Nie zaokrąglaj progu w górę. |
+| Q15 | Mapa oznacza decyzję wyłącznie zielenią lub czerwienią. | Zapewnij równoważny tekst lub symbol o jasnym znaczeniu. |
+| Q16 | Kontrast kontrolowano tylko przed wyborem odpowiedzi. | Sprawdź również istotne stany i informację zwrotną. |
+| Q17 | Nieaktywna dekoracja została oceniona jak przycisk. | Ustal funkcję elementu i zakres kryterium. |
+| Q18 | Na podstawie jednego obliczenia ogłoszono pełną zgodność WCAG. | Oddziel wynik pojedynczej próby od całej oceny. |
+
+Przygotuj pusty rejestr pilotażu z kolumnami: element, stan, barwy sąsiadujące, stosunek, kryterium, źródło pomiaru i wynik. Nie wpisuj fikcyjnych obliczeń jako wyników odtwarzacza. Oba H5P pozostają bez zmian, a rzeczywisty pilotaż nadal PENDING. Odsyłacze EN zweryfikowano 28.12.2026.
