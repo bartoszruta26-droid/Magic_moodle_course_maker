@@ -116,6 +116,23 @@ W praktyce opis produktu żywnościowego nie jest równoważny dokumentacji spec
 
 **Ćwiczenie z punktów końcowych:** w modelowych dwóch grupach po 20 osób uzyskano 12 i 10 wygojeń do określonego dnia. Różnica opisowa wynosi 60%−50% = 10 punktów procentowych. Nie wyznacza średniej liczby dni do wygojenia ani różnicy ryzyka powikłań. Bez informacji o projekcie, utraconych obserwacjach i rozrzucie nie oceniamy wiarygodności wyniku. Każdy student powinien wskazać dwa brakujące pola w fikcyjnym raporcie i poprawić jego tytuł tak, by nie obiecywał leczenia. Zachowany H5P stanowi materiał uzupełniający do krytycznej oceny dowodów.
 
+## 5c. Pracownia F. Tradycyjne stosowanie a wiarygodność dowodów klinicznych
+
+W publicznym podsumowaniu EMA dotyczącym olejku lawendowego [10] rozróżniono podstawę tradycyjnego stosowania określonych produktów leczniczych od dostatecznego potwierdzenia skuteczności w badaniach klinicznych. Ocena odnosi się do określonej substancji i zastosowań, nie obejmuje automatycznie każdego zapachowego kosmetyku, suplementu czy mieszaniny sprzedawanej jako lawenda. NCCIH [2] wskazuje, że dane o jednej z badanych postaci doustnych sugerują możliwą korzyść w zakresie lęku, ale ograniczeniami badań są m.in. małe próby, niedostateczna niezależność finansowania i ograniczona różnorodność uczestników. Co do wielu zastosowań aromaterapii wnioski pozostają niepewne. Nie można z tych informacji wyprowadzić zalecenia przyjmowania olejku, zamiany terapii ani samodzielnego doboru preparatu.
+
+### Sześć kart krytycznej lektury
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AM19 | Tradycyjne stosowanie opisano jako wynik dużego badania klinicznego. | Rozdzielić podstawy dowodu i status dokumentu. |
+| AM20 | Reklama przenosi wynik jednej postaci preparatu na dowolny olejek zapachowy. | Sprawdzić zgodność badanej postaci i celu. |
+| AM21 | Małą próbę przedstawiono jako odzwierciedlenie każdej populacji. | Zaznaczyć ograniczenie uogólniania. |
+| AM22 | Nie odnotowano finansowania projektu, więc uznano go za niezależny. | Zachować brak danych i odszukać deklarację autorów. |
+| AM23 | Badano objawy lęku, a reklama obiecuje wyeliminowanie przyczyny choroby. | Rozróżnić punkt końcowy i twierdzenie o mechanizmie. |
+| AM24 | Z informacji o tradycji wyprowadzono gwarancję braku działań niepożądanych. | Rozpoznać ograniczenia oceny bezpieczeństwa; skierować pytanie do właściwego specjalisty. |
+
+W dwudziestu fikcyjnych artykułach 13 opisuje badaną postać, 12 zawiera informację o finansowaniu, osiem oba: 40%; co najmniej jedno: 85%; trzy nie zawierają żadnego. To audyt kompletności, nie skala pewności efektu. Wybierz dwie karty i napisz ostrożne podsumowanie odpowiadające zakresowi źródła. Nie wykonujemy ekspozycji zapachowej ani prób stosowania; H5P pozostaje powiązany.
+
 ## 6. Bibliografia
 
 1. European Medicines Agency. European Union monographs and list entries. [Monografie i ich zakres](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries).
@@ -129,5 +146,7 @@ W praktyce opis produktu żywnościowego nie jest równoważny dokumentacji spec
 
 8. Jull AB, Cullum N, Dumville JC, Westby MJ, Deshpande S, Walker N. Honey as a topical treatment for wounds. Cochrane Database Syst Rev. 2015;3:CD005083. [Opis przeglądu (PL)](https://www.cochrane.org/pl/evidence/CD005083_honey-topical-treatment-acute-and-chronic-wounds), [EN](https://www.cochrane.org/evidence/CD005083_honey-topical-treatment-acute-and-chronic-wounds). DOI: 10.1002/14651858.CD005083.pub4.
 9. Oxford Health NHS Foundation Trust. [Oxfordshire Wound Management Advice and Prescribing Guidance, wersja 3.0, sierpień 2024](https://www.oxfordhealth.nhs.uk/wp-content/uploads/sites/51/2024/08/Oxfordshire-Wound-Management-Advice-and-Prescribing-Guidance-2023-Version-3.0-07Aug2024.pdf#page=26). EN, zakres jakości produktu; odsyłacz dla analizy źródła, nie do samodzielnych zastosowań. Oba źródła sprawdzono 28.12.2026; bez reprodukcji dokumentów.
+
+10. EMA/HMPC. [Lavandulae aetheroleum — overview](https://www.ema.europa.eu/en/medicines/herbal/lavandulae-aetheroleum), EN, podstawa tradycyjnego stosowania; odczyt 28.12.2026. NCCIH [2] ponownie zweryfikowano tego dnia. Odsyłacze bez reprodukcji dokumentów.
 
 Źródła sprawdzono 24 i 28.12.2026. Przed publikacją wymagane niezależna recenzja kliniczna i próba importu Moodle. Następny moduł: 65. Psychologia ogólna, rozwojowa i kliniczna.
