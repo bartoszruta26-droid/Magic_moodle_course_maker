@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 428" role="img" aria-labelledby="t d">
+<title id="t">Przygotowanie ogólne i swoiste: O S W P</title>
+<desc id="d">K i L dzielą a,b; c tylko K i d tylko L. Zmiana listy L nie zmienia stanu teczki P.</desc>
+<rect width="760" height="428" rx="18" fill="#eef2f6"/>
+<g font-family="sans-serif" fill="#18324a">
+<text x="30" y="40" font-weight="bold" font-size="24">Wspólne wymagania a stan teczki</text>
+<rect x="28" y="65" width="342" height="145" rx="12" fill="#dbeafe"/>
+<text x="45" y="97" font-weight="bold" font-size="21">O · wspólne: a, b</text>
+<text x="45" y="124" font-size="17">K</text><text x="45" y="159" font-size="17">L</text>
+<rect x="85" y="107" width="115" height="63" rx="8" fill="#86efac"/>
+<text x="110" y="144" font-size="20">a  b</text>
+<text x="222" y="124" font-size="19">c</text><text x="222" y="159" font-size="19">d</text>
+<rect x="390" y="65" width="342" height="145" rx="12" fill="#fef3c7"/>
+<text x="407" y="97" font-weight="bold" font-size="21">S · swoiste</text>
+<text x="407" y="135" font-size="18">K: c</text><text x="407" y="170" font-size="18">L: d</text>
+<rect x="482" y="112" width="80" height="30" rx="5" fill="#93c5fd"/>
+<rect x="482" y="147" width="80" height="30" rx="5" fill="#fbbf24"/>
+<rect x="28" y="226" width="342" height="145" rx="12" fill="#dcfce7"/>
+<text x="45" y="258" font-weight="bold" font-size="21">W · nowa wersja</text>
+<text x="45" y="288" font-size="18">L: a, b, d → a, b, c, d</text>
+<text x="45" y="318" font-size="17">O: a, b, c</text>
+<rect x="390" y="226" width="342" height="145" rx="12" fill="#ede9fe"/>
+<text x="407" y="258" font-weight="bold" font-size="21">P · ten sam stan</text>
+<text x="407" y="288" font-size="18">Teczka: a, b, d</text>
+<text x="407" y="318" font-size="17">c nadal nie odnotowano</text>
+<text x="30" y="404" font-weight="bold" font-size="16">Zmiana opisu wymagania nie jest dodaniem kartki.</text>
+</g></svg>
