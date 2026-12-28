@@ -110,6 +110,25 @@ Praktyczna ocena postępu może obejmować realizację uzgodnionych działań, n
 
 Ocena: komunikacja 4 pkt, rozpoznanie granic kompetencji 4 pkt, identyfikacja barier i zasobów 4 pkt, dokumentacja 4 pkt, bezpieczne przekazanie do zespołu 4 pkt. Wynik 16/20 i brak błędu krytycznego stanowią zaliczenie edukacyjnej symulacji. Błędem krytycznym jest zignorowanie zagrożenia życia, samodzielne zmienianie leczenia lub wywieranie presji na ujawnienie wrażliwych danych. W razie błędu prowadzący omawia sytuację i umożliwia powtórzenie ćwiczenia.
 
+## 6a. Pracownia D: zakres przesiewu i rozmowy o zdrowiu psychicznym w PCOS
+
+Międzynarodowe wytyczne PCOS z 2023 r., zalecenia 2.2.1–2.2.4, odróżniają populacje objęte zaleceniami przesiewu depresji i lęku oraz wskazują, że optymalny odstęp między kolejnymi przesiewami nie jest znany. Właściwe narzędzia powinny być zwalidowane dla odpowiedniego kontekstu. Zalecenie 2.2.3 przewiduje dalszą ocenę lub właściwe skierowanie, gdy stwierdzono istotne objawy; wynik przesiewowy nie jest jeszcze rozpoznaniem klinicznym. W części 2.3 zwrócono uwagę na uzyskanie zgody na rozmowę o funkcjonowaniu psychoseksualnym. W ćwiczeniu nie wykonujemy przesiewu, nie odgrywamy intymnych konsultacji i nie interpretujemy prywatnych odpowiedzi uczestników.
+
+### Sześć fikcyjnych kart
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PS1 | Wynik kwestionariusza opisano jako rozpoznanie depresji. | Oddzielić przesiew od dalszej oceny. |
+| PS2 | Nie podano wersji językowej narzędzia. | Wskazać brak metryki, nie domyślać się walidacji. |
+| PS3 | Zalecenie dla dorosłych automatycznie przeniesiono na młodzież. | Sprawdzić populację i zakres konkretnego zalecenia. |
+| PS4 | Prowadzący narzuca stały odstęp przesiewu we wszystkich sytuacjach. | Zachować niepewność i potrzebę właściwej oceny. |
+| PS5 | Osoba nie chce rozmawiać o intymnej sferze. | Uszanować decyzję, nie interpretować jej jako objawu. |
+| PS6 | W fikcyjnej karcie zapisano istotne obawy i trudność w uzyskaniu wsparcia. | Przekazać pytanie właściwemu specjaliście, nie rozpoznawać zaburzenia. |
+
+W dwudziestu modelowych kartach piętnaście wskazuje rodzaj źródła, trzynaście określa plan dalszego kontaktu, dziesięć oba. Oba: 50%; co najmniej jedno: 90%. Dwie karty nie mają żadnego. To audyt kompletności, nie skala zdrowia psychicznego. Źródło: [ASRM, zalecenia 2.2–2.4](https://integration.asrm.org/practice-guidance/practice-committee-documents/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-and-management-of-polycystic-ovary-syndrome), EN, odczyt 28.12.2026.
+
+[H5P: cztery pola wsparcia po diagnozie](h5p/10_04_cztery_pola_wsparcia_po_diagnozie.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, GIF 3,2 s bez zapętlenia i trzy decyzje z indywidualnym feedbackiem; wspólny autorski schemat graficzny. Alternatywa tekstowa: tabela. Pakiet content-only do pilotażu, bez potwierdzenia renderowania i importu Moodle.
+
 ## 7. Bibliografia
 
 1. National Institute for Health and Care Excellence. Shared decision making. NICE guideline NG197. 2021. [Wytyczne](https://www.nice.org.uk/guidance/ng197).

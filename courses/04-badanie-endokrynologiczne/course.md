@@ -1411,6 +1411,9 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Metody redukcji stresu i ich ograniczenia
 
 ### 10.4. Psychologiczne skutki diagnozy endokrynologicznej
+
+- [Rozdział i pracownia zakresu przesiewu](10_4_psychologiczne_skutki_diagnozy_endokrynologicznej.md)
+- [H5P do pilotażu](h5p/10_04_cztery_pola_wsparcia_po_diagnozie.h5p)
 - Reakcje emocjonalne na rozpoznanie choroby
 - Adaptacja do choroby przewlekłej
 - Żałoba po utracie zdrowia i poczucia sprawczości
