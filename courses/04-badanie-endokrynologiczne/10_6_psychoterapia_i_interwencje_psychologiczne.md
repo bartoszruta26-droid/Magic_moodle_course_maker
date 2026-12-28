@@ -121,6 +121,27 @@ Badanie EMBARK z 2024 r. [7] porównywało trzy zdalne programy grupowe prowadzo
 
 Wybierz kartę i wypełnij cztery pola: populacja, porównanie, wynik, ograniczenie. Z 30 fikcyjnych raportów 20 określa porównanie, 18 nazwę wyniku, 14 oba. Oba: 14/30 ≈ 46,7%; tylko porównanie: 6; tylko wynik: 4; brak obu: 6. To kompletność opisu, nie efekt terapii. Ocena (8 pkt): cztery pola po dwa punkty. Nie realizujemy programu psychoterapii, nie interpretujemy osobistych skal i nie zmieniamy leczenia; H5P pozostaje powiązany.
 
+## 10. Pracownia G. Wsparcie cyfrowe: wynik średni, zmiana wiarygodna i niepełna obserwacja
+
+W badaniu Mohr i współautorów z grudnia 2026 r. [8] 624 dorosłych z cukrzycą typu 1 i podwyższonym obciążeniem emocjonalnym przydzielono losowo do dostępu do narzędzia MyDiaMate albo grupy oczekującej (412 i 212 uczestników). Badanie było niezaślepione, a główny wynik oceniono po trzech miesiącach. Modelowana różnica zmian obciążenia między grupami wyniosła −4,14 punktu (95% CI −6,23 do −2,04). Autorzy odrębnie analizowali statystycznie wiarygodne zmiany indywidualne i opisali 81 osób, które przerwały udział. Wynik średni, udział osiągających określony poziom zmiany oraz utrata obserwacji to różne miary. W abstrakcie nie odnotowano zdarzeń niepożądanych, co nie stanowi dowodu, że ryzyko nie istnieje w żadnych warunkach.
+
+Nie rekomendujemy instalowania aplikacji ani zastępowania profesjonalnego wsparcia narzędziem cyfrowym. W kursie analizujemy wyłącznie wyniki publikacji, bez wykorzystywania skal na uczestnikach i bez dostępu do danych zdrowotnych.
+
+### Stacja G1. Rozpoznawanie zakresu wniosków
+
+| Karta | Materiał fikcyjny | Rozwiązanie modelowe |
+|---|---|---|
+| G1 | Średnią różnicę −4,14 punktu przedstawiono jako identyczny wynik każdej osoby. | Rozróżnić efekt grupowy i indywidualną zmianę. |
+| G2 | Porównanie z grupą oczekującą nazwano dowodem przewagi nad każdą psychoterapią. | Zachować faktyczny komparator. |
+| G3 | Brakujące obserwacje potraktowano jako brak trudności. | Nie zastępować niewiadomego wyniku zerem. |
+| G4 | Wynik po trzech miesiącach uogólniono na wszystkie późniejsze okresy. | Ograniczyć wniosek do zbadanego czasu. |
+| G5 | Brak odnotowanych szkód uznano za bezwarunkową gwarancję bezpieczeństwa. | Uwzględnić zakres raportowania i niepewność. |
+| G6 | Dostęp do aplikacji nazwano otrzymaniem profesjonalnej psychoterapii. | Odróżnić rodzaj wsparcia od indywidualnego leczenia. |
+
+### Stacja G2. Rachunek zakresu
+
+81/624 ≈ 13,0% to prosty udział osób, które przerwały udział, nie wskaźnik niepowodzenia klinicznego. Nie należy obliczać udziału wiarygodnej zmiany bez właściwego mianownika tej analizy. Uczestnik wskazuje miarę, komparator, czas i ograniczenie. Nie wykonujemy żadnych technik psychologicznych ani nie modyfikujemy leczenia; H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. American Diabetes Association Professional Practice Committee. Facilitating positive health behaviors and well-being to improve health outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [ADA](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
@@ -132,5 +153,7 @@ Wybierz kartę i wypełnij cztery pola: populacja, porównanie, wynik, ogranicze
 6. National Institute for Health and Care Excellence. Shared decision making. NG197. 2021, zalecenia 1.2.9–1.2.14. [NICE](https://www.nice.org.uk/guidance/ng197/chapter/recommendations) (EN, odsyłacz do źródła, sprawdzono 28.12.2026).
 
 7. Hessler DM, Fisher L, Guzman S, et al. EMBARK: A Randomized, Controlled Trial Comparing Three Approaches to Reducing Diabetes Distress and Improving HbA1c in Adults With Type 1 Diabetes. Diabetes Care. 2024;47:1370–1378. doi:10.2337/dc23-2452. [PubMed PMID 38809903](https://pubmed.ncbi.nlm.nih.gov/38809903/), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji narzędzi i materiałów terapii.
+
+8. Mohr TC, de Wit M, Ehrmann D, et al. Effectiveness of MyDiaMate, an unguided, web-based support tool for adults with type 1 diabetes and elevated diabetes distress: an international, unblinded randomised-controlled trial. EClinicalMedicine. 2026;102:104381. doi:10.1016/j.eclinm.2026.104381. [PMID 43217436](https://pubmed.ncbi.nlm.nih.gov/43217436/), EN, abstrakt odczytany 28.12.2026, odsyłacz bez reprodukcji narzędzi i materiałów terapii.
 
 Źródła pierwotnego szkicu sprawdzono 24.12.2026; nowe źródło i NG69 sprawdzono 28.12.2026; recenzja kliniczna i próba importu Moodle pozostają otwarte.
