@@ -60,6 +60,8 @@
 
 ### 4.2. Łokieć
 
+[Temat i ćwiczenia](4_2_lokiec.md) · [Multimedia i H5P](modul-04/04-02/media.md)
+
 ### 4.3. Bark
 
 ### 4.4. Biodro
