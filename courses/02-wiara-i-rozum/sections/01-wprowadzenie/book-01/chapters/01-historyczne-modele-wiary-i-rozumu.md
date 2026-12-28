@@ -271,6 +271,25 @@ Oba źródła ponownie sprawdzono 26.12.2026. Ocena dotyczy wierności interpret
 
 **Dostępność pracy:** wszystkie zadania wykonuje się także bez grafiki i odtwarzacza. Uczestnik może zamiast prezentacji ustnej złożyć pisemną rekonstrukcję argumentu, ocenianą według tych samych kryteriów.
 
+## 17. Pracownia porównawcza — dwa porządki poznania w nauczaniu soborowym
+
+W [Dei Filius, rozdział IV, tekst łaciński][12] Soboru Watykańskiego I z 24 kwietnia 1870 roku rozróżnienie dwóch porządków poznania dotyczy zarówno ich podstawy, jak i przedmiotu. W nauczaniu katolickim oznacza to, że poznanie rozumowe oraz poznanie przyjmowane na podstawie wiary nie są identycznymi metodami; autorzy dokumentu nie przedstawiają ich jednak jako koniecznie sprzecznych. [Fides et ratio, nr 9][13] odwołuje się do tego rozróżnienia, rozwijając jego znaczenie dla dialogu z filozofią. Uczestnik odróżnia wypowiedź soborową z XIX wieku, jej wykorzystanie w encyklice z 1998 roku i własną interpretację współczesnego zastosowania. Nie zamieniamy nauczania teologicznego w twierdzenie o określonym wyniku eksperymentu.
+
+### Stacja I. Matryca pojęciowa
+
+W parach wybierzcie dwa zdania z właściwych miejsc źródeł i sporządźcie polską parafrazę, zaznaczając, z jakiego języka korzystacie. Pomocniczo można porównać [włoską wersję Dei Filius][14]. Własne streszczenie nie jest oficjalnym przekładem. Wskażcie osobno podstawę poznania i jego przedmiot, a następnie zapiszcie jedno pytanie, które należy rozpatrywać metodą filozoficzną, jedno dotyczące sensu dokumentu i jedno wymagające niezależnych badań empirycznych.
+
+| Karta | Modelowa wypowiedź | Zadanie i rozwiązanie |
+|---|---|---|
+| PR1 | W dokumencie z 1870 r. rozróżniono podstawę i przedmiot, lecz notatka pomija drugi element. | Przywrócić oba aspekty na podstawie rozdziału IV. |
+| PR2 | Wypowiedź Jana Pawła II przypisano bezpośrednio soborowi. | Oddzielić cytat i późniejszy komentarz. |
+| PR3 | Odrębność metod utożsamiono z koniecznym konfliktem. | Wskazać, że to dodatkowy wniosek, nie samo rozróżnienie. |
+| PR4 | Teologiczny tekst przedstawiono jako pomiar zjawiska fizycznego. | Ustalić gatunek źródła i potrzebę niezależnej informacji empirycznej. |
+| PR5 | Parafrazę włoskiego tekstu podpisano jako oficjalny przekład polski. | Poprawić metrykę i oznaczenie parafrazy. |
+| PR6 | Dyskutant nie podziela stanowiska autorów, ale odtwarza je wiernie. | Oceniać rzetelność interpretacji, nie zgodność światopoglądu. |
+
+Zespoły porównują rozwiązania i wskazują jedną zmianę, którą uzasadnia źródło. Dwa punkty za każdą kartę, cztery za właściwy kontekst historyczny i cztery za rozróżnienie poziomów argumentacji; to rubryka warsztatowa, bez zmiany systemu ocen kursu. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
+
 ## Bibliografia
 
 1. Augustyn z Hippony. De doctrina christiana. Lib. II, cap. 40. Przekład angielski [Internet; dostęp 2026-12-23]. https://www.newadvent.org/fathers/12022.htm
@@ -286,5 +305,15 @@ Oba źródła ponownie sprawdzono 26.12.2026. Ocena dotyczy wierności interpret
 9. Sobór Watykański II. [Gaudium et spes, nr 36](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html). 1965. EN, dostęp 26.12.2026.
 10. Jan Paweł II. Przemówienie do Papieskiej Akademii Nauk, 31.10.1992. [FR](https://www.vatican.va/content/john-paul-ii/fr/speeches/1992/october/documents/hf_jp-ii_spe_19921031_accademia-scienze.html), [IT](https://www.vatican.va/content/john-paul-ii/it/speeches/1992/october/documents/hf_jp-ii_spe_19921031_accademia-scienze.html), dostęp 26.12.2026.
 11. Vatican News. [25 lat Fides et Ratio](https://www.vaticannews.va/pl/papiez/news/2023-09/25-lat-fides-et-ratio-bp-stagliano-wiara-pomaga-rozumowi-byc-s.html). PL, 2023, dostęp 26.12.2026.
+
+12. Sobór Watykański I. [Dei Filius, rozdział IV][12], 1870, LA.
+13. Jan Paweł II. [Fides et ratio, nr 9][13], 1998, EN.
+14. Sobór Watykański I. [Dei Filius, wersja włoska][14], IT.
+
+[12]: https://www.vatican.va/archive/hist_councils/i-vatican-council/documents/vat-i_const_18700424_dei-filius_la.html
+[13]: https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+[14]: https://www.vatican.va/content/pius-ix/it/documents/constitutio-dogmatica-dei-filius-24-aprilis-1870.html
+
+Źródła 12–14 odczytano 28.12.2026.
 
 **Status:** rozbudowany rozdział planowanej książki, treść ćwiczeń i źródła; bez twierdzenia o imporcie Moodle, renderowaniu diagramu czy ukończeniu całej książki. Recenzja merytoryczna oraz powiązanie z manifestami kursu pozostają do wykonania.
