@@ -124,6 +124,34 @@ Wszystkie liczby odnoszą się do abstrakcyjnych zmiennych, nie do człowieka, s
 
 Dla każdego wiersza tabeli uczestnik zapisuje, jaka wielkość została dana, co obliczono i jaką konwencję przyjęto. Porównuje zmianę położenia z samym momentem, nie przypisuje wyniku stawowi. Ocena: dwa punkty za kartę, cztery za jednostki oraz obliczenia, cztery za granice modelu. Żadna czynność nie wymaga obciążania osoby lub opracowania urządzenia. Dotychczasowy H5P pozostaje powiązany.
 
+## 3.3.6. Pracownia E. Moment bezwładności a moment siły
+
+Moment bezwładności I opisuje rozkład masy względem określonej osi. W idealnym modelu punktów materialnych obliczamy sumę iloczynów mas poszczególnych punktów i kwadratów ich prostopadłych odległości od osi. Ma jednostkę kg·m², a nie N·m. W modelu sztywnego ciała o ustalonej osi energia kinetyczna obrotu wynosi Iω²/2. Obie zależności omawia OpenStax [7]. Masa całkowita nie wystarcza do ustalenia momentu bezwładności, ponieważ nie opisuje rozmieszczenia masy. Nie należy też traktować momentu bezwładności jako siły ani utożsamiać go z aktualną energią ruchu.
+
+### Stacja E1 — arkusz matematyczny bez pomiarów człowieka
+
+| Model abstrakcyjny | Rachunek | Wynik |
+|---|---|---:|
+| Punkt A: 1 kg, odległość 0,1 m | 1 × 0,1² | 0,01 kg·m² |
+| Punkt B: 1 kg, odległość 0,2 m | 1 × 0,2² | 0,04 kg·m² |
+| Suma dla dwóch punktów względem tej samej osi | 0,01 + 0,04 | 0,05 kg·m² |
+| Energia idealnego modelu o I = 0,05 kg·m² i ω = 2 rad/s | 0,5 × 0,05 × 2² | 0,10 J |
+
+W pierwszych dwóch wierszach porównano równą masę przy różnych odległościach. Nie pochodzą one z danych anatomicznych. Jeśli nie określono osi albo rozkładu masy, nie można wnioskować o indywidualnym momencie bezwładności. W ostatnim wierszu znamy prędkość kątową modelu; przy innym ruchu wynik byłby odmienny. Żaden wynik nie oznacza bezpiecznego zakresu ruchu lub energii oddziałującej na tkanki.
+
+### Stacja E2 — sześć kart interpretacji
+
+| Karta | Materiał fikcyjny | Rozwiązanie modelowe |
+|---|---|---|
+| DS19 | W tabeli moment I zapisano w N·m. | Poprawić jednostkę na kg·m² i nazwać wielkość. |
+| DS20 | Dwukrotny wzrost odległości punktu nazwano dwukrotnym wzrostem I. | Przy stałej masie sprawdzić kwadrat odległości: czterokrotny wzrost w modelu. |
+| DS21 | Dwie wartości I porównano bez określenia osi. | Oznaczyć brak wspólnego odniesienia. |
+| DS22 | Model ma niezerowy I, ale ω = 0. | Energia kinetyczna obrotu wynosi zero; I pozostaje opisem rozkładu masy. |
+| DS23 | Z tabeli zniknęła masa jednego punktu. | Nie zastępować nieznanej wartości zerem. |
+| DS24 | Wynik matematyczny nazwano wskaźnikiem uszkodzenia chrząstki. | Odrzucić nieuprawnioną interpretację kliniczną. |
+
+Ocena obejmuje poprawność jednostek i rachunku, oznaczenie osi oraz jedno zdanie o ograniczeniach zastosowania do narządu ruchu. Nie budujemy urządzeń, nie wyznaczamy obciążeń ani nie prowadzimy prób na osobach. Dotychczasowy H5P i rycina pozostają bez zmian.
+
 ## Źródła
 
 1. OpenStax. [University Physics Volume 1, 10.6 Torque](https://openstax.org/books/university-physics-volume-1/pages/10-6-torque), EN.
@@ -134,5 +162,7 @@ Dla każdego wiersza tabeli uczestnik zapisuje, jaka wielkość została dana, c
 5. NIST. [The International System of Units, SP 330, Section 2](https://www.nist.gov/pml/special-publication-330/sp-330-section-2), EN, jednostka momentu i energii. Odczyt 28.12.2026.
 
 6. OpenStax. [University Physics Volume 1, 10.8 Work and Power for Rotational Motion](https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji rycin lub ćwiczeń.
+
+7. OpenStax. [University Physics Volume 1, 10.4 Moment of Inertia and Rotational Kinetic Energy](https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji rycin i ćwiczeń.
 
 Odczyt 28.12.2026. Źródła jako odsyłacze, rycina i przykłady własne. Cel 2500–3500 słów, niezależna recenzja i renderowanie Moodle otwarte.
