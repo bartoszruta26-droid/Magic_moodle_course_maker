@@ -85,6 +85,25 @@ W modelu A zgłoszono ból barku od kilku miesięcy, w modelu B nową zmianę po
 
 **Rachunek dokumentacyjny:** z 14 kart 11 zawiera datę, 9 opis epizodu, a 7 oba pola. Oba: 50%; co najmniej jedno: 13/14; żadnego: 1/14. To zakres kompletności kart, nie dokładność rozpoznania. Zaliczenie stacji wymaga poprawnego wskazania kontekstu i wyjaśnienia, dlaczego nie wolno przenosić wyniku na inny epizod. H5P pozostaje powiązany.
 
+## 8. Stacja E. Bark i podejrzenie przewlekłego zapalenia błony maziowej
+
+W przekazie reumatologicznym ważna jest różnica między zgłoszeniem bólu a podejrzeniem utrzymującego się zapalenia stawu udokumentowanym przez uprawnionego klinicystę. NICE NG100, zalecenie 1.1.1, opisuje kierowanie dorosłych z podejrzeniem niewyjaśnionego, przetrwałego zapalenia błony maziowej do specjalisty. Uwzględnia pilność między innymi przy zajęciu wielu stawów, małych stawów rąk lub stóp czy znacznej zwłoce w zgłoszeniu do opieki, również przy niektórych ujemnych wynikach laboratoryjnych [6]. Nie jest to kryterium rozpoznania RZS z samego bólu barku. Dokument nie upoważnia uczestnika do stwierdzania zapalenia podczas ćwiczeń ani do interpretowania rzeczywistych badań. 
+
+### Warsztat: zachowanie kolejności informacji
+
+Fikcyjny opis z pierwszego kontaktu zawiera przewlekły ból barku, notatka specjalisty z późniejszego dnia wskazuje podejrzenie zapalenia kilku stawów, a dokument laboratoryjny opisuje wynik ujemny. Rozdziel trzy informacje. Przygotuj zdanie przekazu, które nie usuwa uzasadnionego pytania klinicznego i nie nadaje wynikom znaczenia wykluczającego, którego dokument nie potwierdza. W modelowym raporcie należy zachować również datę zgłoszenia i datę sporządzenia dokumentu; nie są one równoznaczne z początkiem dolegliwości.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| BK19 | Samo określenie „ból barku” przekształcono w rozpoznanie zapalenia błony maziowej. | Zachować charakter pierwotnego zgłoszenia. |
+| BK20 | Ujemny wynik laboratoryjny uznano za podstawę automatycznego wykreślenia pytania specjalisty. | Zachować wynik i niezależnie od niego potrzebę oceny. |
+| BK21 | Z dokumentacji kilku stawów przepisano wyłącznie bark. | Zachować pełny rozkład opisanych informacji. |
+| BK22 | W raporcie nie podano daty początku dolegliwości. | Odróżnić początek, pierwsze zgłoszenie i datę dokumentu. |
+| BK23 | Wystawienie fikcyjnego skierowania opisano jako przeprowadzoną konsultację. | Rozdzielić skierowanie od potwierdzonego kontaktu. |
+| BK24 | W modelu istnieje pytanie kliniczne, lecz nie potwierdzono terminu lub odbiorcy przekazu. | Oznaczyć otwarty etap organizacyjny, nie obiecywać wykonania konsultacji. |
+
+**Rachunek kontroli:** z 18 syntetycznych dokumentów 13 zawiera datę zgłoszenia, 12 posiada informację o źródle podejrzenia, a 9 zawiera oba pola. Oba: 50%; co najmniej jedno: 16/18; żadnego: 2/18. Wskaźnik nie mierzy występowania RZS. Oceniający sprawdza poprawność rozdzielenia wyników, dat i źródeł. Praca nie obejmuje oceny realnych stawów, kierowania osób ani zalecania terapii. 
+
 ## Źródła
 
 1. ACR. [Appropriateness Criteria: Chronic Shoulder Pain](https://acsearch.acr.org/docs/3101482/narrative/), EN.
@@ -94,5 +113,7 @@ W modelu A zgłoszono ból barku od kilku miesięcy, w modelu B nową zmianę po
 4. ACR. [Chronic Extremity Joint Pain—Suspected Inflammatory Arthritis, Crystalline Arthritis, or Erosive Osteoarthritis, część Discussion](https://acsearch.acr.org/list/TopicNarrativePdf?topicId=225#page=3), EN; odsyłacz do źródła, odczyt 28.12.2026.
 
 5. ACR. [Acute Shoulder Pain, Revised 2024, warianty 1–2](https://acsearch.acr.org/docs/69433/narrative/), EN, odczyt 28.12.2026. Odsyłacz do źródła, bez reprodukcji tabel.
+
+6. NICE. [Rheumatoid arthritis in adults: management, NG100, §1.1.1](https://www.nice.org.uk/guidance/ng100/chapter/recommendations), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu, brytyjski kontekst organizacyjny.
 
 Odczyt 28.12.2026; bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i Moodle otwarte.

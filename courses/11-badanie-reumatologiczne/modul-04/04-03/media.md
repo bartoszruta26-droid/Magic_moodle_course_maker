@@ -7,3 +7,5 @@
 - [ACR Chronic Extremity Joint Pain, część Discussion](https://acsearch.acr.org/list/TopicNarrativePdf?topicId=225#page=3), EN, odczyt 28.12.2026. Znaczenie rozkładu objawów i korelacji klinicznej. Odsyłacz bez reprodukcji dokumentu.
 
 - [ACR Acute Shoulder Pain, Revised 2024](https://acsearch.acr.org/docs/69433/narrative/), EN, odczyt 28.12.2026. Różne kliniczne pytania i wcześniejsza radiografia; odsyłacz bez reprodukcji dokumentu.
+
+- [NICE NG100, §1.1.1](https://www.nice.org.uk/guidance/ng100/chapter/recommendations), EN; zakres profesjonalnego skierowania przy podejrzeniu utrzymującego się zapalenia; odczyt 28.12.2026, odsyłacz bez reprodukcji.
