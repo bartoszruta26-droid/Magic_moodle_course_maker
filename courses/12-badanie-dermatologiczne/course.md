@@ -106,6 +106,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 4.3.2. Osoba asystująca
 - 4.3.3. Bariery komunikacyjne
 
+[Teoria](modul-04/04-03/rozdzial.md)
+
 ## Moduł 5. Inspekcja skóry
 
 ### 5.1. Przegląd systematyczny
