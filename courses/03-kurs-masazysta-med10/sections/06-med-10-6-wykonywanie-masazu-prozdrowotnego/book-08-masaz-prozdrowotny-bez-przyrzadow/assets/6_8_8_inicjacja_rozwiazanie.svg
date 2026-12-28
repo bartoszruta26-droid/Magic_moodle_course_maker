@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-labelledby="tit desc">
+<title id="tit">Dwie osie naprawy komunikacyjnej</title><desc id="desc">Wiersz I=A i I=B oraz kolumny R=A i R=B tworzą cztery kombinacje AA, AB, BA i BB. Stan zamknięcia K lub U jest niezależnym polem.</desc>
+<rect width="760" height="470" rx="18" fill="#f3f6fa"/><text x="34" y="46" font-family="sans-serif" font-size="26" font-weight="bold" fill="#183653">Inicjacja i rozwiązanie — dwa oddzielne pola</text>
+<g font-family="sans-serif" fill="#183653" text-anchor="middle" font-size="18"><text x="299" y="97" font-weight="bold">R = A</text><text x="581" y="97" font-weight="bold">R = B</text><text x="77" y="175" font-weight="bold">I = A</text><text x="77" y="308" font-weight="bold">I = B</text>
+<g><rect x="163" y="111" width="270" height="112" rx="13" fill="#dbeaf8" stroke="#24608a" stroke-width="2"/><text x="298" y="155" font-size="32" font-weight="bold">AA</text><text x="298" y="190">I: A  •  R: A</text></g>
+<g><rect x="445" y="111" width="270" height="112" rx="13" fill="#d8eee4" stroke="#26776c" stroke-width="2"/><text x="580" y="155" font-size="32" font-weight="bold">AB</text><text x="580" y="190">I: A  •  R: B</text></g>
+<g><rect x="163" y="245" width="270" height="112" rx="13" fill="#f4e8cc" stroke="#926b28" stroke-width="2"/><text x="298" y="289" font-size="32" font-weight="bold">BA</text><text x="298" y="324">I: B  •  R: A</text></g>
+<g><rect x="445" y="245" width="270" height="112" rx="13" fill="#e9e4f6" stroke="#736e91" stroke-width="2"/><text x="580" y="289" font-size="32" font-weight="bold">BB</text><text x="580" y="324">I: B  •  R: B</text></g>
+<rect x="163" y="376" width="552" height="47" rx="10" fill="#ffffff" stroke="#183653"/><text x="439" y="405">Osobno: K zamknięcie lub U brak rozstrzygnięcia</text><text x="380" y="451" font-size="15">Fikcyjne karty; nie ocena ludzi ani twierdzenie o prawdziwości</text></g></svg>
