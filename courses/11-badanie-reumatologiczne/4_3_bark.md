@@ -104,6 +104,25 @@ Fikcyjny opis z pierwszego kontaktu zawiera przewlekły ból barku, notatka spec
 
 **Rachunek kontroli:** z 18 syntetycznych dokumentów 13 zawiera datę zgłoszenia, 12 posiada informację o źródle podejrzenia, a 9 zawiera oba pola. Oba: 50%; co najmniej jedno: 16/18; żadnego: 2/18. Wskaźnik nie mierzy występowania RZS. Oceniający sprawdza poprawność rozdzielenia wyników, dat i źródeł. Praca nie obejmuje oceny realnych stawów, kierowania osób ani zalecania terapii. 
 
+## 9. Stacja F. Ból barku i funkcjonowanie kończyny: dwa różne konstrukty pomiarowe
+
+W badaniu rozwojowym *Shoulder Pain and Disability Index* (SPADI) z 1991 r. opisano samoopisowy kwestionariusz obejmujący dwa obszary: ból i ograniczenie funkcji barku. W pierwotnej ocenie uczestniczyło 37 mężczyzn z bólem barku [7]. W odrębnym badaniu przeprowadzonym w szwedzkiej grupie osób z reumatoidalnym zapaleniem stawów oceniano właściwości kwestionariusza DASH opisującego szersze funkcjonowanie kończyny górnej. W analizie 67 osób wykazano związki wyniku z innymi miarami funkcji, bólu i aktywności choroby [8]. Związek statystyczny nie oznacza, że narzędzia są wymienne ani że wynik jednego pozwala ustalić wynik drugiego. Samoopis funkcji nie jest tym samym co pomiar ruchomości przez specjalistę, obraz stawu ani rozpoznanie etiologii.
+
+### Warsztat: zachowanie konstruktu pomiarowego
+
+W modelowym raporcie A znajduje się subiektywna informacja o trudności wykonywania czynności związanej z barkiem. Raport B dotyczy ogólnej funkcji kończyny górnej, a w C odnotowano odrębną miarę aktywności choroby. Uczestnik przygotowuje zestawienie: czego dotyczy każde narzędzie, kto udzielił odpowiedzi i jaki jest okres odniesienia. Nie kopiujemy oryginalnych pozycji kwestionariuszy, nie tworzymy ich zamienników i nie modyfikujemy zasad punktowania. Indywidualna ocena wymaga właściwej wersji narzędzia oraz kompetentnej interpretacji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| BK25 | Modelowa trudność ruchu barku przedstawiona jako wynik oceny całej kończyny. | Rozdziel zakres anatomiczny i funkcjonalny. |
+| BK26 | Dwa kwestionariusze o różnych celach zsumowano w jeden wynik. | Nie tworzyć niezwalidowanego wskaźnika. |
+| BK27 | Dane małej grupy mężczyzn uogólniono na wszystkie osoby. | Wskaż pierwotną populację badania i potrzebę właściwej walidacji. |
+| BK28 | Korelację DASH z inną miarą nazwano pełną wymiennością. | Odróżnij związek statystyczny od tożsamości pomiarów. |
+| BK29 | W drugim raporcie zmieniła się wersja formularza. | Zweryfikuj możliwość porównania, zachowaj wersje. |
+| BK30 | W modelowej karcie samoopis uznano za rozpoznanie konkretnej choroby. | Oddziel opis funkcji od ustalenia klinicznego. |
+
+**Rachunek kontroli:** w 15 fikcyjnych rekordach 12 określa nazwę narzędzia, 10 okres odniesienia, 8 oba pola. Oba: 8/15; co najmniej jedno: 14/15; żadnego: 1/15. To miara kompletności kart, nie wynik SPADI, DASH lub miara aktywności RZS. Oceniający sprawdza poprawne rozróżnienie konstruktów i metryk. Nie badamy osób, nie stosujemy formularzy klinicznych i nie ustalamy rozpoznania. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ACR. [Appropriateness Criteria: Chronic Shoulder Pain](https://acsearch.acr.org/docs/3101482/narrative/), EN.
@@ -115,5 +134,8 @@ Fikcyjny opis z pierwszego kontaktu zawiera przewlekły ból barku, notatka spec
 5. ACR. [Acute Shoulder Pain, Revised 2024, warianty 1–2](https://acsearch.acr.org/docs/69433/narrative/), EN, odczyt 28.12.2026. Odsyłacz do źródła, bez reprodukcji tabel.
 
 6. NICE. [Rheumatoid arthritis in adults: management, NG100, §1.1.1](https://www.nice.org.uk/guidance/ng100/chapter/recommendations), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu, brytyjski kontekst organizacyjny.
+
+7. [Development of a shoulder pain and disability index](https://pubmed.ncbi.nlm.nih.gov/11188601/), Arthritis Care Res. 1991;4(4):143–149, EN, PMID 11188601.
+8. [Disability of the Arm, Shoulder and Hand questionnaire in Swedish patients with rheumatoid arthritis: A validity study](https://pubmed.ncbi.nlm.nih.gov/22124512/), EN, PMID 22124512. Odczyt obu 28.12.2026; odsyłacze bez reprodukcji kwestionariuszy.
 
 Odczyt 28.12.2026; bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i Moodle otwarte.

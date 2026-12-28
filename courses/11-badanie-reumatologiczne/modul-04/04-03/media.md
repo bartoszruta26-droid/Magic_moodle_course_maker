@@ -9,3 +9,5 @@
 - [ACR Acute Shoulder Pain, Revised 2024](https://acsearch.acr.org/docs/69433/narrative/), EN, odczyt 28.12.2026. Różne kliniczne pytania i wcześniejsza radiografia; odsyłacz bez reprodukcji dokumentu.
 
 - [NICE NG100, §1.1.1](https://www.nice.org.uk/guidance/ng100/chapter/recommendations), EN; zakres profesjonalnego skierowania przy podejrzeniu utrzymującego się zapalenia; odczyt 28.12.2026, odsyłacz bez reprodukcji.
+
+- [SPADI – pierwotne badanie rozwojowe](https://pubmed.ncbi.nlm.nih.gov/11188601/) i [DASH – walidacja w szwedzkiej grupie RZS](https://pubmed.ncbi.nlm.nih.gov/22124512/), EN, do stacji F o zakresie miar funkcjonalnych; odczyt 28.12.2026, odsyłacze bez reprodukcji formularzy.
