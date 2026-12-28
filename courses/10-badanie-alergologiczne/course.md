@@ -647,3 +647,5 @@ Proponowany wymiar: 240 godzin (120 teorii, 120 praktyki).
 ### 24.11. Egzamin teoretyczny
 
 ### 24.12. Portfolio
+
+- [Ćwiczenie edukacyjne niekliniczne: zbiór, cel, kryterium i komentarz](24_12_portfolio.md) · [H5P](h5p/24_12_cwkr.h5p), do recenzji
