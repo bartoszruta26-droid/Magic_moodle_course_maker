@@ -133,6 +133,37 @@ W zawodowym języku angielskim czasowniki modalne wyrażają między innymi moż
 
 Jedna osoba otrzymuje zdanie, druga wybiera jedną z czterech kart: możliwość, prośba, obowiązek, zakaz. Przy zdaniu niejednoznacznym zapisuje warunek interpretacji, nie zgaduje. Obserwator sprawdza poprawność tłumaczenia oraz zachowanie negacji. W 15 modelowych zdaniach 12 zachowuje funkcję modalną, 11 negację lub jej brak, a dziewięć oba pola. Oba: 60%; co najmniej jedno: 14/15; żadnego: 1/15. To miara jakości zadania językowego, nie kompetencji do świadczeń zdrowotnych. Nie wykorzystujemy prawdziwych zgód ani dokumentacji. Dotychczasowy H5P pozostaje powiązany.
 
+## 8. Stacja J. Czas wypowiedzi a status ustalenia
+
+W dokumentacji i rozmowie zawodowej ważne jest rozróżnienie między zdarzeniem zakończonym w określonym czasie a informacją odnoszącą się do okresu do chwili obecnej. Cambridge Grammar [10] omawia zastosowania *past simple* i *present perfect* w tych kontekstach. Mowa zależna pozwala natomiast przekazać treść czyjejś wypowiedzi, często ze zmianą zaimków i odniesienia czasowego [11]. Nie zmieniamy relacji osoby w własne, potwierdzone ustalenie. Zwroty takie jak *reported*, *confirmed*, *scheduled* i *pending* w fikcyjnym dokumencie pozwalają rozróżnić źródło, stan potwierdzenia lub etap organizacyjny. W tłumaczeniu nie wolno nadać planowi statusu wykonanego działania.
+
+| Zwrot | Autorski przykład po angielsku | Polski sens |
+|---|---|---|
+| reported | The person reported discomfort yesterday. | Osoba zgłosiła dyskomfort wczoraj. |
+| confirmed | The office confirmed the appointment time. | Sekretariat potwierdził godzinę wizyty. |
+| scheduled | The meeting is scheduled for Friday. | Spotkanie zaplanowano na piątek. |
+| pending | The reply is still pending. | Odpowiedź nadal jest oczekiwana. |
+| completed | The written exercise was completed on Monday. | Ćwiczenie pisemne zakończono w poniedziałek. |
+| has received | The team has received the message. | Zespół otrzymał wiadomość; jest to istotne obecnie. |
+| has not received yet | The person has not received an answer yet. | Osoba nie otrzymała jeszcze odpowiedzi. |
+| said that | She said that the date was uncertain. | Powiedziała, że data była niepewna. |
+| asked whether | He asked whether the document was available. | Zapytał, czy dokument był dostępny. |
+
+### Stacja K. Sześć kart: relacja i potwierdzenie
+
+| Karta | Modelowe zdanie | Klucz i wyjaśnienie |
+|---|---|---|
+| SL19 | The office will call on Tuesday. | Sekretariat zadzwoni we wtorek. To zapowiedź, nie wykonany kontakt. |
+| SL20 | The office called on Tuesday. | Sekretariat zadzwonił we wtorek. Zachowaj czas przeszły. |
+| SL21 | She says her shoulder feels uncomfortable. | Mówi, że odczuwa dyskomfort w barku. To relacja, nie diagnoza. |
+| SL22 | The date has not been confirmed yet. | Data nie została jeszcze potwierdzona. Nie przekazuj jej jako ustalonej. |
+| SL23 | He asked whether an interpreter was available. | Zapytał, czy tłumacz był dostępny. Pytanie nie oznacza potwierdzenia. |
+| SL24 | The message was sent, but no reply has arrived. | Wiadomość wysłano, lecz odpowiedź jeszcze nie nadeszła. Oddziel oba zdarzenia. |
+
+### Stacja L. Dwa znaczenia daty
+
+W modelowych 20 notatkach 15 zachowało czas zdarzenia, 14 źródło przekazywanej informacji, 11 oba. Oba: 55%; co najmniej jedno: 18/20 = 90%; żadnego: 2/20. Popraw dwie fikcyjne notatki. Oceniane są wyłącznie precyzja języka, zachowanie odniesienia czasowego i źródła, nie jakość realnej opieki. Nie wprowadzamy danych pacjentów do translatora ani nie wykonujemy czynności medycznych. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Cambridge Dictionary. [Tingling](https://dictionary.cambridge.org/pl/dictionary/english/tingling), EN; znaczenie i nagrania wymowy w serwisie wydawcy, odsyłacz bez kopiowania audio.
@@ -145,6 +176,9 @@ Jedna osoba otrzymuje zdanie, druga wybiera jedną z czterech kart: możliwość
 
 8. Cambridge Dictionary, English Grammar Today. [Can, could or may?](https://dictionary.cambridge.org/grammar/british-grammar/can-could-or-may), EN.
 9. Cambridge Dictionary, English Grammar Today. [Must](https://dictionary.cambridge.org/grammar/british-grammar/have-to-and-must), EN; oba odczytano 28.12.2026, odsyłacze bez reprodukcji dokumentów, własne przykłady.
+
+10. Cambridge Dictionary, English Grammar Today. [Past simple or present perfect?](https://dictionary.cambridge.org/pl/grammar/british-grammar/past-simple-present-perfect), EN.
+11. Cambridge Dictionary, English Grammar Today. [Reported speech: indirect speech](https://dictionary.cambridge.org/pl/grammar/british-grammar/reported-speech-indirect-speech), EN. Odczyt obu 28.12.2026; przykłady własne, odsyłacze bez reprodukcji dokumentów.
 
 Nie przeprowadzano testu Moodle. Cel 2500–3500 słów, dalsza rozbudowa i niezależna recenzja otwarte.
 
