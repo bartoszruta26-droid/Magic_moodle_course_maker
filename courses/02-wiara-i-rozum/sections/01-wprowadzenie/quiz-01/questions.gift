@@ -13,6 +13,7 @@
 // 28.12.2026: rozwinięto informację zwrotną w WR01-17–22, bez zmiany pytań, odpowiedzi ani klucza.
 // KKK 156–159 — https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
 // Audyt 28.12.2026: 24 objaśnienia WR01-23–28, bez zmiany pytań, opcji i kluczy; Fides et ratio 43, 75, 77 (PL/DE/EN), MoodleDocs GIFT 5.2.
+// Audyt 28.12.2026: 16 objaśnień WR01-29–32, Gaudium et spes 36 (EN), Fides et ratio 34 (PL), GIFT 5.2. Pytania, opcje i klucze bez zmian.
 
 ::WR01-01 Chronologia bez skrótów::W prezentacji uczestnik umieszcza encyklikę Fides et ratio przed dziełem Summa contra Gentiles. Co należy zrobić? {
 =Skorygować chronologię na podstawie autorstwa i dat oraz oddzielić późniejszą interpretację od wcześniejszego dzieła#Poprawnie. Porządek historyczny pozwala uniknąć przypisywania późniejszych pojęć wcześniejszym autorom.
@@ -212,29 +213,29 @@
 
 
 ::WR01-29 Dwa znaczenia autonomii::Seminarium analizuje Gaudium et spes 36. Jedna osoba opisuje niezależne metody badań przyrodniczych, druga wyprowadza z tego twierdzenie o całkowitej niezależności stworzenia od Boga. Jak rozróżnić te wnioski? {
-=Pierwszy opis dotyczy metodologii, drugi jest dodatkowym twierdzeniem metafizycznym; dokument odróżnia ich zakres#Tak. Sobór uznaje prawomocną autonomię dziedzin ziemskich, ale nie utożsamia jej z niezależnością stworzenia od Stwórcy.
-~Oba wnioski są równoważne, gdy badanie jest poprawnie zaprojektowane#Poprawność metody nie uzasadnia automatycznie dodatkowej tezy metafizycznej.
-~Drugi wniosek jest warunkiem prawomocności pierwszego#Dokument nie uzależnia rygoru metodologicznego od przyjęcia tej tezy.
-~Pierwszy wniosek jest wyłącznie postulatem moralnym, nie dotyczy metod#Numer 36 odnosi się także do właściwych praw i metod badania rzeczywistości.
+=Pierwszy opis dotyczy metodologii, drugi jest dodatkowym twierdzeniem metafizycznym; dokument odróżnia ich zakres#Dobrze. Numer 36 rozróżnia własne prawa i metody rzeczywistości stworzonej od twierdzenia, że pozostaje ona całkowicie niezależna od Stwórcy. Zaznacz, że druga teza wymaga odrębnego uzasadnienia.
+~Oba wnioski są równoważne, gdy badanie jest poprawnie zaprojektowane#Dobre zaprojektowanie badań wspiera wiarygodność odpowiedzi na pytanie empiryczne. Nie rozstrzyga dodatkowego pytania metafizycznego o podstawę istnienia.
+~Drugi wniosek jest warunkiem prawomocności pierwszego#Rzetelność badań nie zależy od przyjęcia tezy o całkowitej niezależności stworzenia. Numer 36 rozpatruje samodzielność metod naukowych bez tego założenia.
+~Pierwszy wniosek jest wyłącznie postulatem moralnym, nie dotyczy metod#Zasada ma również wymiar metodologiczny, ponieważ Sobór uznaje właściwe prawa i porządek poszczególnych dziedzin. Nie redukuj opisu do nakazu moralnego.
 }
 
 ::WR01-30 Rzetelność i dopuszczalność::Badacz omówił poprawny matematycznie model, lecz zaproponował wykorzystanie jego wyników bez poszanowania prywatności osób. W świetle Gaudium et spes 36, jak ocenić dwie warstwy argumentu? {
-~Jeżeli model jest poprawny matematycznie, nie ma odrębnego pytania etycznego#Prawidłowość obliczenia nie rozstrzyga warunków jego wykorzystania.
-=Oddzielić poprawność metody od norm moralnych dotyczących wykorzystania wyników#Tak. Dokument odnosi autonomię badań do rzeczywistej rzetelności i poszanowania norm moralnych.
-~Jeżeli wykorzystanie wyników jest nieodpowiedzialne, sam wzór musi być matematycznie błędny#Błąd działania i błąd formalny wymagają odrębnej oceny.
-~Wystarczy sprawdzić, czy autor popiera cele grupy#Motywacja autora nie zastępuje niezależnej kontroli metody i skutków.
+~Jeżeli model jest poprawny matematycznie, nie ma odrębnego pytania etycznego#Sprawdź oddzielnie, czy obliczenie jest poprawne, oraz czy sposób wykorzystania danych szanuje prawa osób. Jedna pozytywna ocena nie zastępuje drugiej.
+=Oddzielić poprawność metody od norm moralnych dotyczących wykorzystania wyników#Dobrze. Sobór łączy uznanie właściwych metod nauki z wymogiem rzetelności i normami moralnymi. Poszanowanie prywatności wymaga własnego uzasadnienia i właściwej procedury.
+~Jeżeli wykorzystanie wyników jest nieodpowiedzialne, sam wzór musi być matematycznie błędny#Z niewłaściwego użycia modelu nie wynika logicznie błąd jego matematyki. Możemy zachować prawidłowy wynik i odrzucić sposób wykorzystania danych.
+~Wystarczy sprawdzić, czy autor popiera cele grupy#Sympatia do autora lub wspólny cel nie wykazują ani matematycznej poprawności, ani dopuszczalności działania. Oceniaj dwie kwestie na podstawie właściwych kryteriów.
 }
 
 ::WR01-31 Jedność prawdy a niepewność interpretacji::Po lekturze Fides et ratio 34 uczestnik twierdzi, że skoro encyklika wskazuje na jedność prawdy, każda jego interpretacja tekstu religijnego musi być zgodna z każdym nowym raportem badawczym. Jak odpowiedzieć? {
-~Wystarczy zmienić znaczenie danych tak, aby powstała zgodność słów#Taki zabieg niszczy możliwość sprawdzenia interpretacji.
-~Każdy raport naukowy należy traktować jako ostateczny i niezmienny#Raporty mają ograniczenia i podlegają rewizji, podobnie jak interpretacje.
-=Jedność prawdy nie gwarantuje prawidłowości dowolnej ludzkiej interpretacji; trzeba zbadać oba uzasadnienia i ich zakres#Tak. Odróżniamy teologiczną zasadę jedności od pewności naszych poszczególnych wniosków.
-~Jedność prawdy oznacza, że w badaniach wystarczy przyjąć jeden wspólny sposób argumentowania#Różne pytania wymagają metod odpowiednich do ich przedmiotu.
+~Wystarczy zmienić znaczenie danych tak, aby powstała zgodność słów#Nie dostosowuj wyników przez zmianę ich znaczenia. Najpierw porównaj rzeczywiste pytania, przesłanki i ograniczenia obu wypowiedzi; uczciwie zaznacz pozostałe rozbieżności.
+~Każdy raport naukowy należy traktować jako ostateczny i niezmienny#Wynik badania ma określone warunki, metodę i niepewność. Nie przekształca to każdego pojedynczego raportu w ostateczną odpowiedź na każde pytanie.
+=Jedność prawdy nie gwarantuje prawidłowości dowolnej ludzkiej interpretacji; trzeba zbadać oba uzasadnienia i ich zakres#Dobrze. Numer 34 wiąże jedność prawdy z niesprzecznością poznania naturalnego i Objawienia. Nie oznacza automatycznej niezawodności ludzkiego streszczenia lub konkretnej analizy danych.
+~Jedność prawdy oznacza, że w badaniach wystarczy przyjąć jeden wspólny sposób argumentowania#Jedność prawdy nie znosi odrębności sposobów uzasadniania. Ustal, czy konkretna wypowiedź dotyczy danych empirycznych, przesłanki filozoficznej czy interpretacji teologicznej.
 }
 
 ::WR01-32 Dwa przekłady i zastrzeżenie::Student porównuje angielską i łacińską wersję Gaudium et spes 36. W swoim streszczeniu uwzględnia tylko prawomocną autonomię, pomijając odrębny sens, którego dokument nie przyjmuje. Jak naprawić opis? {
-~Wybrać krótszą wersję i uznać ją za pełny wykład stanowiska#Skrót pozbawiony ważnego rozróżnienia może zniekształcać sens.
-~Dopisać zastrzeżenie według własnego poglądu, bez odczytu dokumentu#Korekta powinna wynikać z treści porównywanych źródeł.
-~Odrzucić oba teksty, ponieważ stosują różne języki#Różnica języka nie jest dowodem sprzeczności.
-=Odczytać oba znaczenia w pełnym ustępie i wskazać, że streszczenie jest własnym, sprawdzonym opracowaniem#Tak. Porównanie wersji językowych ma zachowywać również ograniczenia i zakres wypowiedzi.
+~Wybrać krótszą wersję i uznać ją za pełny wykład stanowiska#Krótki tekst może służyć jako wprowadzenie, ale nie jako pełny opis, jeśli pomija istotne zastrzeżenie. Sprawdź oba sensy autonomii w numerze 36.
+~Dopisać zastrzeżenie według własnego poglądu, bez odczytu dokumentu#Własna korekta nie zastąpi odczytu dokumentu. Odtwórz rozróżnienie na podstawie wiarygodnych wersji i wyraźnie oddziel parafrazę od cytatu.
+~Odrzucić oba teksty, ponieważ stosują różne języki#Różne języki mogą ujawniać niuanse, lecz nie dowodzą sprzeczności stanowiska. Porównaj znaczenie całych zdań, kontekst oraz wskazany numer.
+=Odczytać oba znaczenia w pełnym ustępie i wskazać, że streszczenie jest własnym, sprawdzonym opracowaniem#Dobrze. W metryce odnotuj obie wersje, numer 36 i zakres streszczenia. Zachowaj zarówno prawomocną autonomię metod, jak i zastrzeżenie wobec tezy niezależności stworzenia.
 }
