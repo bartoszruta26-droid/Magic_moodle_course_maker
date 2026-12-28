@@ -78,6 +78,28 @@ flowchart TD
 
 Pięć kryteriów po 0–4 punkty: odróżnienie objawów i rozpoznań; poprawność obliczeń; uwzględnienie kontekstu somatycznego i psychicznego; rozpoznanie priorytetów bezpieczeństwa; empatyczna komunikacja i granice roli. Próg 16/20, po poprawieniu błędów alarmowych. Zapisuj wyłącznie dane fikcyjne; nie przekazuj osobistych informacji uczestników grupie.
 
+## 8. Pracownia D. Glikokortykosteroidy — chronologia ekspozycji i nakładające się objawy
+
+[MHRA, Corticosteroids: early psychiatric side-effects][7] omawia zgłaszane zaburzenia nastroju, snu, zachowania i funkcji poznawczych związane ze stosowaniem glikokortykosteroidów. Nie wszystkie osoby mają takie objawy; ich pojawienie się po rozpoczęciu albo zmianie terapii nie przesądza samodzielnie o przyczynie. W [wspólnej wytycznej European Society of Endocrinology i Endocrine Society z 2024 r.][8] wskazano nakładanie się objawów zespołu odstawiennego glikokortykosteroidów i niewydolności nadnerczy. Rozstrzygnięcie zależy od kontekstu klinicznego i właściwej oceny. W kursie nie ustalamy dawkowania, nie proponujemy przerwy w terapii, nie wykonujemy prób hormonalnych i nie rozpoznajemy zaburzeń psychicznych. Uczymy się zachowywania źródeł informacji i pierwszeństwa pomocy w nagłym zagrożeniu.
+
+### Stacja D1. Trzy daty
+
+Karta A zawiera datę zgłoszonej zmiany terapii, karta B datę wystąpienia trudności ze snem, karta C datę sporządzenia notatki. Uczestnik odróżnia czas zdarzenia od czasu odnotowania i zachowuje status niepotwierdzonego związku. W modelu nieznana jest pełna historia preparatów i dróg ich podawania. Nie uzupełniamy jej domysłem, nie rozstrzygamy czy objawy są następstwem leczenia, choroby podstawowej czy innego procesu.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| ZP1 | Zmianę nastroju po zmianie leczenia nazwano potwierdzonym działaniem niepożądanym. | Rozdzielić chronologię, podejrzenie i profesjonalną ocenę. |
+| ZP2 | Zmęczenie po zmianie terapii przedstawiono jako pewne rozpoznanie niedoboru hormonu. | Uwzględnić nakładanie się objawów i potrzebę właściwej oceny. |
+| ZP3 | W wykazie nie ustalono drogi podawania preparatu. | Zachować brak; nie wnioskować o wielkości ekspozycji. |
+| ZP4 | Trudność psychiczna została zbagatelizowana, bo powiązano ją z lekiem. | Traktować zgłoszenie poważnie niezależnie od podejrzewanej przyczyny. |
+| ZP5 | Z fikcyjnej relacji wyprowadzono samodzielny plan odstawienia leku. | Nie realizować; ustalenia należą do właściwego prowadzącego. |
+| ZP6 | W scenariuszu pojawiło się ciężkie nagłe pogorszenie lub bezpośrednie zagrożenie samobójcze. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za precyzyjny przekaz z zachowaniem niepewności. Nie zbieramy informacji o rzeczywistych osobach. [H5P: cztery pola chronologii glikokortykosteroidów](h5p/10_02_cztery_pola_glikokortykosteroidow.h5p) — numerowana plansza z czterema hotspotami, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia i trzy pytania; tabela to alternatywa tekstowa. Pakiet content-only, zależności oraz renderowanie Moodle do pilotażu, recenzja kliniczna otwarta.
+
+[7]: https://www.gov.uk/drug-safety-update/corticosteroids-early-psychiatric-side-effects
+[8]: https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency
+
 ## Bibliografia
 
 1. NICE. *Thyroid disease: assessment and management*, NG145. [Zalecenia](https://www.nice.org.uk/guidance/ng145/chapter/recommendations).
@@ -87,4 +109,7 @@ Pięć kryteriów po 0–4 punkty: odróżnienie objawów i rozpoznań; poprawno
 5. Endocrine Society. *Cushing’s Syndrome and Cushing Disease*. [Informacja kliniczna](https://www.endocrine.org/patient-engagement/endocrine-library/cushings-syndrome-and-cushing-disease).
 6. Endocrine Society. *Hypopituitarism*. [Informacja kliniczna](https://www.endocrine.org/patient-engagement/endocrine-library/hypopituitarism).
 
-Źródła sprawdzono 24.12.2026. Niezależna recenzja endokrynologiczna i psychiatryczna oraz import Moodle pozostają do wykonania.
+7. MHRA. [Corticosteroids: early psychiatric side-effects][7], EN.
+8. ESE, Endocrine Society. [Glucocorticoid-induced adrenal insufficiency][8], 2024, EN. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+Źródła sprawdzono 24–28.12.2026. Niezależna recenzja endokrynologiczna i psychiatryczna oraz import Moodle pozostają do wykonania.
