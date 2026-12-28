@@ -43,6 +43,13 @@ W fikcyjnych scenariuszach odróżniamy propozycję pomocy, przyjęcie odpowiedz
 
 W komunikacji elektronicznej status dostarczenia może oznaczać tylko techniczne zdarzenie, niezależne od rozumienia wiadomości. Właściwy przekaz wymaga możliwości zadania pytania, odnotowania wątpliwości i potwierdzenia dalszych działań. Nie uzależniamy jednak pomocy w nagłym zagrożeniu od uzyskania cyfrowego potwierdzenia.
 
+## 5. Zmiana planu i przegląd doświadczenia zespołu
+
+W modelu AHRQ TeamSTEPPS rozróżnia się trzy krótkie formy pracy zespołu: przygotowanie i uzgodnienie planu (brief), robocze spotkanie związane z bieżącą zmianą sytuacji ([huddle][7]) oraz analizę przebiegu po zdarzeniu ([debrief][8]). Ostatnia nie jest kolejnym rozdzieleniem zadań klinicznych ani dochodzeniem odpowiedzialności prawnej. Jej celem jest utrwalenie działań, które się sprawdziły, i rozpoznanie konkretnych możliwości poprawy. W huddle należy przede wszystkim uwzględnić aktualnie dostępne informacje, niewykonane zadania, zmiany członków zespołu oraz niepewność. Sama aktualizacja planu nie potwierdza jeszcze jego realizacji. Jeśli zmiana stanu osoby oznacza nagłe zagrożenie, właściwe działanie ratunkowe ma pierwszeństwo, a zebranie zespołu nie może go opóźniać.
+
+W kursie wykorzystujemy te pojęcia do analizy przebiegu fikcyjnych zadań organizacyjnych. Nie przyjmujemy, że sposoby pracy AHRQ są bezpośrednio wymagane przez polskie prawo; właściwa placówka i odpowiedzialny personel określają szczegółowe zasady.
+
+
 ## Źródła
 
 1. AHRQ. [TeamSTEPPS: Team Leadership, Defining a Team][1], EN.
@@ -59,5 +66,10 @@ W komunikacji elektronicznej status dostarczenia może oznaczać tylko techniczn
 6. AHRQ. [Handoff][6], EN.
 [5]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html
 [6]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html
+
+7. AHRQ. [Monitoring and Modifying the Plan: Huddle][7], EN.
+8. AHRQ. [Reviewing the Team’s Performance: Debrief][8], EN.
+[7]: https://www.ahrq.gov/teamstepps-program/curriculum/team/tools/huddle.html
+[8]: https://www.ahrq.gov/teamstepps-program/curriculum/team/tools/debrief.html
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; recenzja i Moodle otwarte.

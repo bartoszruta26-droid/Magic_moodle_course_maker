@@ -53,3 +53,20 @@ Modelowy członek zespołu wysyła informację o brakującej metryce fikcyjnego 
 | ZK18 | W modelu pojawia się nagłe ciężkie zagrożenie. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc. |
 
 W dwudziestu fikcyjnych komunikatach dostarczono 18, treść potwierdzono w 15, a za zgodą właściwego odbiorcy przyjęto 12 zadań. Odsetek potwierdzonych treści wśród dostarczonych wynosi 15/18 ≈ 83,3%; przyjętych wśród wszystkich wysłanych 12/20 = 60%. Nie oznacza to wykonania zadań. W modelu nie oceniamy jakości leczenia i nie wykorzystujemy realnych komunikatów.
+
+## Stacja G. Przed, w trakcie, po
+
+Fikcyjny plan organizacyjny obejmuje uzyskanie brakującej metryki, ustalenie dostępności właściwego członka zespołu i przekazanie pytania osoby korzystającej z opieki. W trakcie zmienia się dostępność odbiorcy; po zakończeniu zespół zauważa, że przy dwóch zadaniach nie zachowano daty. Uczestnik przypisuje do każdego etapu właściwy cel krótkiej rozmowy. Nie ustala leczenia ani rzeczywistych zleceń. Przy zmianie planu zachowuje poprzednią wersję i potwierdzony zakres odpowiedzialności.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ZK19 | Nowy członek zespołu nie zna wcześniejszych ustaleń. | Sprawdzić aktualną wersję planu i jego rolę. |
+| ZK20 | Zmieniła się dostępność odbiorcy zadania. | Uzgodnić modyfikację z odpowiedzialnym zespołem. |
+| ZK21 | Błąd metryki omówiono dopiero po zakończeniu. | Udokumentować wnioski; nie zastępować bieżącej korekty samą analizą. |
+| ZK22 | Zmianę planu opisano jako wykonanie nowego działania. | Zachować odrębne statusy. |
+| ZK23 | Przegląd ma na celu publiczne zawstydzenie osoby. | Skupić rozmowę na zdarzeniach i poprawie procesu. |
+| ZK24 | W modelu pojawiło się ciężkie nagłe zagrożenie. | Natychmiast wezwać właściwą pomoc; nie czekać na spotkanie. |
+
+## Stacja H. Miary zmiany planu
+
+W 10 fikcyjnych zadaniach trzy wymagały zmiany odpowiedzialnej roli, dwie zmiany czasu i jedno obu zmian. Łącznie 4/10 = 40% zadań wymagało co najmniej jednej zmiany; 1/10 = 10% obu. Nie jest to miara błędów ani jakości klinicznej. Wskaż jedną przydatną informację do podsumowania i jedną, którą należy zachować jako brak. Zaproponuj, w jaki sposób prowadzący może sprawdzić poprawę na nowych fikcyjnych kartach, bez zbierania danych osób korzystających z opieki.

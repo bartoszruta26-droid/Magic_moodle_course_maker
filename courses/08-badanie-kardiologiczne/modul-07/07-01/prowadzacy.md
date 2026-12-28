@@ -5,3 +5,5 @@ Po dwa punkty za ZK1–6, cztery za obliczenia oraz cztery za wskazanie odpowied
 Stacja D–E: po dwa punkty za ZK7–12 i cztery za obliczenia oraz uzasadnienie odrębności propozycji, przyjęcia i wykonania. Eskalacja nie zastępuje natychmiastowej pomocy przy realnym zagrożeniu.
 
 Stacja F: po dwa punkty za ZK13–18 i cztery za obliczenia oraz rozróżnienie metryki przekazu i odpowiedzialności. Nie oceniać rzeczywistych osób.
+
+Stacja G–H: po dwa punkty za ZK19–24 i cztery za obliczenia oraz odróżnienie bieżącej korekty planu od analizy po zdarzeniu. Zachować pierwszeństwo pomocy w nagłym zagrożeniu. Nie zmieniać formalnego oceniania kursu.
