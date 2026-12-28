@@ -70,3 +70,21 @@ Fikcyjny plan organizacyjny obejmuje uzyskanie brakującej metryki, ustalenie do
 ## Stacja H. Miary zmiany planu
 
 W 10 fikcyjnych zadaniach trzy wymagały zmiany odpowiedzialnej roli, dwie zmiany czasu i jedno obu zmian. Łącznie 4/10 = 40% zadań wymagało co najmniej jednej zmiany; 1/10 = 10% obu. Nie jest to miara błędów ani jakości klinicznej. Wskaż jedną przydatną informację do podsumowania i jedną, którą należy zachować jako brak. Zaproponuj, w jaki sposób prowadzący może sprawdzić poprawę na nowych fikcyjnych kartach, bez zbierania danych osób korzystających z opieki.
+
+
+## Stacja I. Cztery pola STEP i czas pochodzenia informacji
+
+Grupa analizuje wyłącznie modelowe karty z oznaczeniami S, T, E i P oraz godzinami. Na początku istnieje wspólne podsumowanie, później pojawia się nowa informacja o niedostępności odbiorcy i niezrealizowanym zadaniu. Uczestnik tworzy aktualną wersję krótkiego przekazu i wskazuje, które pola wymagają potwierdzenia. Nie monitoruje rzeczywistych pacjentów, nie ocenia kompetencji współpracowników ani nie zbiera danych prywatnych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ZK25 | Najnowsze zgłoszenie nie zostało uwzględnione w podsumowaniu. | Wskazać datę i źródło, przekazać aktualizację właściwej osobie. |
+| ZK26 | W planie wskazano osobę, która jest już niedostępna. | Aktualizować stan zespołu; nie deklarować przejęcia zadania. |
+| ZK27 | Sprzęt widnieje w wykazie, brak potwierdzonego statusu. | Rozdzielić dostępność i potwierdzoną gotowość. |
+| ZK28 | Wszystkie pola STEP opisano rano, a sytuacja się zmieniła. | Zweryfikować aktualność informacji zamiast kopiować poprzedni zapis. |
+| ZK29 | Cel osiągnięto w dokumentacji, brak potwierdzenia wykonania. | Oddzielić deklarację od zweryfikowanego wyniku. |
+| ZK30 | W modelu nastąpiło ciężkie nagłe pogorszenie. | W rzeczywistej sytuacji natychmiast wezwać właściwą pomoc 112/999. |
+
+## Stacja J. Kompletność i aktualność
+
+Z czterech pól modelowego podsumowania trzy mają potwierdzone źródło, dwa aktualną datę, a jedno ma oba. Oznacza to 75% pól ze źródłem, 50% z aktualną datą, 25% z oboma warunkami i 100% z przynajmniej jednym. Nie oznacza to kompletnej wiedzy zespołu ani potwierdzenia bezpieczeństwa. Uczestnik ma wskazać różnice i stworzyć jedno konkretne pytanie do odpowiedzialnej osoby. Do ćwiczenia nie potrzebuje danych klinicznych.

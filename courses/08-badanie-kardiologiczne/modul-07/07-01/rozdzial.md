@@ -50,6 +50,12 @@ W modelu AHRQ TeamSTEPPS rozróżnia się trzy krótkie formy pracy zespołu: pr
 W kursie wykorzystujemy te pojęcia do analizy przebiegu fikcyjnych zadań organizacyjnych. Nie przyjmujemy, że sposoby pracy AHRQ są bezpośrednio wymagane przez polskie prawo; właściwa placówka i odpowiedzialny personel określają szczegółowe zasady.
 
 
+## 6. Monitorowanie sytuacji i wspólny obraz zadania
+
+Model [STEP][9] w TeamSTEPPS obejmuje cztery odrębne pola obserwacji: aktualną sytuację osoby korzystającej z opieki, stan i obciążenie członków zespołu, otoczenie oraz postęp ku celowi. Nie jest listą czynności klinicznych dla każdej roli. Przykładowo dostępność urządzenia nie stanowi dowodu, że zostało sprawdzone przez właściwy personel. Podobnie dostępność specjalisty nie zastępuje potwierdzenia, że przyjął określone zadanie. [AHRQ – Situation Monitoring][10] odróżnia indywidualne śledzenie sytuacji od indywidualnego jej rozumienia i od wspólnego obrazu uzgodnionego dzięki komunikacji.
+
+Ważna jest różnica czasu: zespół może dzielić poprawny obraz sytuacji sprzed godziny, ale obecnie nieaktualny. W modelu każdy ważny element ma czas i źródło, a nieustalony status pozostaje jawny. Aktualizowanie wspólnego obrazu nie oznacza, że każdy członek zespołu otrzymuje dostęp do całej dokumentacji. W rzeczywistej opiece przekazywane są potrzebne informacje osobom właściwym i uprawnionym. Przy nagłym zagrożeniu zdrowia natychmiastowa pomoc ma pierwszeństwo, niezależnie od kompletności tabeli.
+
 ## Źródła
 
 1. AHRQ. [TeamSTEPPS: Team Leadership, Defining a Team][1], EN.
@@ -71,5 +77,10 @@ W kursie wykorzystujemy te pojęcia do analizy przebiegu fikcyjnych zadań organ
 8. AHRQ. [Reviewing the Team’s Performance: Debrief][8], EN.
 [7]: https://www.ahrq.gov/teamstepps-program/curriculum/team/tools/huddle.html
 [8]: https://www.ahrq.gov/teamstepps-program/curriculum/team/tools/debrief.html
+
+9. AHRQ. [Tool: STEP][9], EN.
+10. AHRQ. [Situation Monitoring: Overview][10], EN.
+[9]: https://www.ahrq.gov/teamstepps-program/curriculum/situation/tools/step.html
+[10]: https://www.ahrq.gov/teamstepps-program/curriculum/situation/overview/index.html
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; recenzja i Moodle otwarte.
