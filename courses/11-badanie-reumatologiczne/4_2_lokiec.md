@@ -175,6 +175,23 @@ W modelu A i B różnią się wyniki o 15 punktów. Nie wiemy, czy obserwacje po
 
 Po dwa punkty za kartę oraz cztery za obliczenia i wyjaśnienie ograniczeń. W 12 modelowych rekordach osiem ma pełną identyfikację wersji, siedem określa liczbę odpowiedzi, pięć oba: 41,7% z oboma i 83,3% z co najmniej jednym polem. Nie ocenia to skuteczności klinicznej ani indywidualnej sprawności. Dotychczasowy H5P pozostaje powiązany; tabela pozwala przeprowadzić ćwiczenie bez kwestionariusza.
 
+## 11. Stacja J. Zmiana wyniku, błąd pomiaru i znaczenie dla osoby
+
+Institute for Work & Health w materiale o interpretacji DASH/QuickDASH rozróżnia zmianę istotną dla funkcjonowania (MCID) i zmianę możliwą do odróżnienia od błędu pomiaru (MDC). Wartości zależą m.in. od populacji, metody oszacowania i odstępu między ocenami [10]. Uczestnik nie ustala na ich podstawie uprawnień, rokowania ani skuteczności leczenia.
+
+Do rachunków używamy wyłącznie wymyślonej wartości MDC = 18 punktów i MCID = 10 punktów, nie przyjętych progów klinicznych. Model A: 50 → 35 daje spadek o 15, poniżej modelowego MDC, lecz powyżej MCID. Model B: 50 → 25 daje spadek o 25, przekraczający obie założone wielkości. Wynik B nie dowodzi jednak przyczyny zmiany, a wynik A nie wyklucza subiektywnej poprawy.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| Ł43 | 50 → 55 | Wzrost o 5 oznacza większe zgłaszane ograniczenia w tej skali, nie poprawę. |
+| Ł44 | 50 → 35 | Obliczyć −15 i rozróżnić oba fikcyjne progi. |
+| Ł45 | 50 → 25 | Obliczyć −25, nie przypisywać zmiany automatycznie terapii. |
+| Ł46 | Osoba zgłasza odzyskanie ważnej czynności mimo niewielkiej zmiany punktów. | Zachować informację funkcjonalną jako osobny wynik. |
+| Ł47 | Wartość MDC z jednej populacji przeniesiono na wszystkie osoby. | Sprawdzić populację i warunki walidacji. |
+| Ł48 | Z wyniku punktowego wyprowadzono automatyczny wniosek o zdolności zawodowej. | Nie określać zdolności do pracy takim skrótem; potrzebna ocena właściwa dla sytuacji. |
+
+**Ocena:** kierunek zmiany, obliczenie różnicy, odróżnienie niepewności pomiaru od znaczenia dla osoby. Nie reprodukujemy kwestionariusza, nie badamy uczestników, zachowujemy dotychczasowe ćwiczenie H5P.
+
 ## Źródła
 
 1. OpenStax. [Anatomy of Selected Synovial Joints, §9.6][1], EN, odsyłacz do ilustracji wydawcy.
@@ -200,5 +217,7 @@ Po dwa punkty za kartę oraz cztery za obliczenia i wyjaśnienie ograniczeń. W 
 8. NICE. [Rheumatoid arthritis in adults: management NG100, §1.1.1](https://www.nice.org.uk/guidance/ng100/chapter/recommendations), EN; odsyłacz do źródła, sprawdzony 28.12.2026.
 
 9. Institute for Work & Health. [The QuickDASH](https://www.dash.iwh.on.ca/quickdash) oraz [QuickDASH Outcome Measure: Information for Users, instrukcja punktacji](https://dash.iwh.on.ca/sites/dash/files/downloads/QuickDASH_scoring_2010.pdf#page=4), EN, odczyt 28.12.2026; odsyłacze, bez reprodukcji kwestionariusza.
+
+10. Institute for Work & Health. [What is considered to be a clinically important change for the DASH/QuickDASH?](https://dash.iwh.on.ca/frequently-asked-questions/what-considered-be-clinically-important-change-dashquickdash), EN, odczyt 28.12.2026. Odsyłacz do materiału twórców; warunki wykorzystania narzędzia pozostają odrębne.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna otwarta.
