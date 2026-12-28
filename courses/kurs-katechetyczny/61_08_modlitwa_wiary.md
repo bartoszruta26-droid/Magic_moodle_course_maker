@@ -152,6 +152,23 @@ Fikcyjna osoba potrzebująca opieki prosi o spokojną obecność, lecz nie chce 
 
 Po dwa punkty za kartę i cztery za wskazanie odpowiednich ról oraz uzasadnienie na podstawie tekstu kościelnego. Nie przyznaje się punktów za deklaracje wiary, stan duchowy ani osobiste doświadczenia. Dotychczasowy H5P pozostaje powiązany.
 
+## 10. Pracownia H — modlitwa, wysłuchanie i niewymuszona nadzieja
+
+W katechezie podczas audiencji z 26 maja 2021 r. Franciszek podejmuje doświadczenie modlitwy, w której prośba nie spełnia się zgodnie z oczekiwaniem osoby proszącej. Podkreśla relacyjny charakter modlitwy, odróżniając ją od mechanicznego środka uzyskania określonego rezultatu. KKK 2738–2741 przedstawia ufność modlitwy w relacji do działania Boga i modlitwy Jezusa. W pracy duszpasterskiej nie stosujemy tych wypowiedzi jako miary czyjejś wiary ani jako argumentu do obwiniania chorego za brak poprawy stanu zdrowia. Nie przypisujemy człowiekowi winy lub osobistego powołania na podstawie przebiegu choroby.
+
+W modelowej rozmowie można wysłuchać osoby, uznać jej cierpienie, zapytać o oczekiwane wsparcie i uszanować odmowę wspólnej modlitwy. Nie obiecujemy wyniku zdrowotnego i nie sugerujemy zastąpienia leczenia modlitwą. W razie rzeczywistego zagrożenia życia konieczna jest natychmiastowa właściwa pomoc. Pracownia nie polega na odgrywaniu modlitwy sakramentalnej ani ujawnianiu własnych doświadczeń religijnych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MW31 | Niespełnioną prośbę nazwano dowodem złej wiary osoby. | Odróżnić doświadczenie niepewności od nieuprawnionej oceny sumienia. |
+| MW32 | Modlitwę przedstawiono jako mechanizm wywołujący określony wynik kliniczny. | Rozpoznać relacyjny charakter modlitwy i granicę obietnic. |
+| MW33 | Osoba chce porozmawiać, ale nie chce modlić się publicznie. | Uszanować wolność i prywatność. |
+| MW34 | Uczestnik przypisuje komuś szczególny stan duchowy z relacji o chorobie. | Zaniechać nieuzasadnionych interpretacji i wysłuchać osoby. |
+| MW35 | Ktoś sugeruje przerwanie leczenia ze względu na modlitwę. | Nie popierać; wskazać właściwe wsparcie medyczne. |
+| MW36 | W modelu wystąpiło nagłe ciężkie zagrożenie. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za uzasadnienie różnicy między wsparciem a nieuprawnioną obietnicą. Oceniamy argumentację, nie stan duchowy uczestnika. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK. [Foundations in the economy of salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), 1508, 1510–1511, EN.
@@ -180,5 +197,8 @@ Po dwa punkty za kartę i cztery za wskazanie odpowiednich ról oraz uzasadnieni
 13. KKK. [Foundations in the economy of salvation][13], 1509, EN.
 [12]: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200714_samaritanus-bonus_pl.html
 [13]: https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html
+
+14. Franciszek. [Audiencja generalna, 26.05.2021: pewność bycia wysłuchanym](https://press.vatican.va/content/francesco/en/audiences/2021/documents/papa-francesco_20210526_udienza-generale.html), EN.
+15. KKK. [Filial Trust, 2738–2741](https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_three/article_2/iii_filial_trust.html), EN.
 
 Odsyłacze zweryfikowano 28.12.2026; bez kopiowania grafik i nagrań. Autorskie grafiki H5P są modelami pojęciowymi. Cel objętości tematu 2500–3500 słów; dalsza rozbudowa, niezależna recenzja i pilotaż Moodle pozostają otwarte.
