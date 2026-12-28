@@ -186,6 +186,8 @@
 
 ### 7.2. Rehabilitacja
 
+[Wykład i pracownia](modul-07/07-02/rozdzial.md) · [Multimedia i H5P](modul-07/07-02/media.md) — opracowanie w rozbudowie, do recenzji.
+
 - Ocena funkcjonalna
 - Rola fizjoterapeuty
 - Monitorowanie objawów
