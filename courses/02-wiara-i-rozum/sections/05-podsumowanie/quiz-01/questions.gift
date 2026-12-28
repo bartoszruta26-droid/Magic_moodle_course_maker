@@ -9,48 +9,49 @@
 // Źródła odszukane 24.12.2026. Nie oceniać osobistych przekonań.
 // Audyt 26.12.2026: 20 zachowanych identyfikatorów; 12 zmienionych scenariuszy i dystraktorów, usunięto cykliczny układ poprawnych odpowiedzi. Konfiguracja tasowania, próg i import wymagają weryfikacji.
 // Audyt 27.12.2026: 8 nowych scenariuszy WR05-21–28; analogia, jawne przesłanki, prywatność, edycje źródłowe, korekta, przekład i dialog. Nie zmieniano wag ani progu.
-// Drugi audyt: 6 scenariuszy (11–15, 19), bardziej prawdopodobne dystraktory; WR05-12 sprawdza autonomię i samowystarczalność rozumu wg Fides et ratio 75. Zachowano wszystkie identyfikatory oraz pozycje poprawnych odpowiedzi.
+// Drugi audyt: 6 scenariuszy (11–15, 19), bardziej prawdopodobne dystraktory; WR05-12 sprawdza autonomię i samowystarczalność rozumu wg Fides et ratio 75. Zachowano wszystkie identyfikatory oraz pozycje poprawnych odpowiedzi. 
+// Audyt 28.12.2026: 24 objaśnienia odpowiedzi WR05-01–06; zachowane pytania, opcje i klucze. MoodleDocs GIFT 5.2: https://docs.moodle.org/502/en/GIFT_format
 
 ::WR05-01 Interpretacja historii::Referat określa średniowieczne dzieło mianem modelu dialogu, lecz nie znajduje tego terminu u autora. Jak poprawić przypis? {
-~Zostawić nazwę modelu jako parafrazę autora bez wskazania miejsca#Parafraza wymaga podstawy w określonym fragmencie.
-~Podać źródło współczesnej typologii zamiast dzieła średniowiecznego#To wyjaśnia kategorię, ale nie odtwarza stanowiska autora.
-=Wskazać fragment dzieła i uzasadnić własną kategorię jako późniejsze narzędzie analizy#Pozwala to stosować kategorię bez anachronicznego przypisania słów.
-~Przypisać autorowi model na podstawie epoki, w której żył#Chronologia nie wystarcza do ustalenia jego argumentu.
+~Zostawić nazwę modelu jako parafrazę autora bez wskazania miejsca#Kategoria dialogu może być użytecznym narzędziem współczesnej interpretacji, ale należy najpierw wskazać fragment, który uzasadnia jej zastosowanie. Nie wkładaj późniejszej nazwy w usta autora.
+~Podać źródło współczesnej typologii zamiast dzieła średniowiecznego#Podaj oba źródła oddzielnie. Współczesna typologia objaśnia metodę klasyfikacji, natomiast tekst średniowieczny jest podstawą rekonstrukcji stanowiska autora.
+=Wskazać fragment dzieła i uzasadnić własną kategorię jako późniejsze narzędzie analizy#Dobrze. W przypisie rozdziel lokalizację tekstu od własnego wniosku interpretacyjnego. Dzięki temu czytelnik może sprawdzić, czy model rzeczywiście odpowiada argumentowi autora.
+~Przypisać autorowi model na podstawie epoki, w której żył#Data i epoka są kontekstem, nie dowodem stanowiska. Poszukaj rzeczywistej przesłanki i wniosku w tekście.
 }
 
 ::WR05-02 Porządki poznania::Raport opisuje pomiar temperatury, a komentarz stwierdza, że istnienie świata ma cel. Jak przygotować porównanie? {
-=Rozdzielić metodę pomiaru od argumentu o celu i wskazać uzasadnione punkty styczne#Twierdzenia wymagają adekwatnych metod uzasadnienia.
-~Uznać twierdzenie o celu za ukryty parametr pomiaru#Raport nie mierzy tego parametru metafizycznego.
-~Rozważyć twierdzenie o celu wyłącznie jako ocenę rzetelności termometru#To nie odpowiada jego zakresowi.
-~Z wartości temperatury wyprowadzić cel świata, jeżeli pomiar powtórzono#Powtarzalność pomiaru nie dostarcza brakującej przesłanki metafizycznej.
+=Rozdzielić metodę pomiaru od argumentu o celu i wskazać uzasadnione punkty styczne#Dobrze. Opisz osobno wynik obserwacji, metodę jego uzyskania i filozoficzną tezę o celu. Następnie sprawdź, czy istnieje jawna przesłanka łącząca te dwa porządki.
+~Uznać twierdzenie o celu za ukryty parametr pomiaru#Parametr musi mieć określoną definicję operacyjną oraz sposób pomiaru. Raport nie ustanawia w ten sposób metafizycznego celu.
+~Rozważyć twierdzenie o celu wyłącznie jako ocenę rzetelności termometru#Ocena kalibracji termometru jest pytaniem o jakość danych, nie o cel istnienia. Każde pytanie zachowuje własny zakres.
+~Z wartości temperatury wyprowadzić cel świata, jeżeli pomiar powtórzono#Powtórzenie pomiaru może zwiększać wiarygodność danych o temperaturze. Nie dostarcza jednak argumentu o celu świata.
 }
 
 ::WR05-03 Popularność a prawda::W ankiecie 72 ze 100 osób zgadza się z tezą metafizyczną. Który opis jest uzasadniony? {
-~Teza jest prawdziwa w 72%#Odsetek opinii nie jest stopniem prawdziwości.
-~Teza obowiązuje całą populację, ponieważ większość badanych ją przyjęła#Nie wykazano reprezentatywności, a popularność nie dowodzi prawdy.
-~Teza jest mniej wiarygodna, ponieważ część uczestników jej nie podziela#Rozbieżność opinii nie zastępuje analizy przesłanek.
-=72% badanych zadeklarowało zgodę; ocena prawdziwości tezy wymaga własnego uzasadnienia#Mianownik dotyczy badanych, nie prawdziwości sądu.
+~Teza jest prawdziwa w 72%#Przeliczenie 72 ze 100 opisuje zgodę badanych. Nie można stosować tego procentu do prawdziwości sądu, która pozostaje odrębnym pytaniem.
+~Teza obowiązuje całą populację, ponieważ większość badanych ją przyjęła#Do ekstrapolacji opinii potrzebna jest odpowiednio dobrana próba. Nawet poprawne uogólnienie na populację nie jest dowodem tezy filozoficznej.
+~Teza jest mniej wiarygodna, ponieważ część uczestników jej nie podziela#Nie utożsamiaj niezgody jednej grupy z obaleniem twierdzenia. Trzeba sprawdzić, jakie konkretne przesłanki kwestionuje ta grupa.
+=72% badanych zadeklarowało zgodę; ocena prawdziwości tezy wymaga własnego uzasadnienia#Dobrze. Zapisz mianownik i ograniczenie wnioskowania: 72 ze 100 odpowiedziało twierdząco. Argument o prawdzie oceń oddzielnie.
 }
 
 ::WR05-04 Tomasz a demonstracja::W streszczeniu Summa contra Gentiles I, 3 napisano, że każda prawda wiary jest dostępna demonstracji. Jaką korektę uzasadnia źródło? {
-~Wszystkie tajemnice można dowieść, o ile opracowano dostatecznie długie rozumowanie#Nie zachowuje rozróżnienia autora.
-=Rozum naturalny może według Tomasza poznawać pewne prawdy o Bogu; inne przekraczają jego naturalne możliwości#Autor rozróżnia zakresy poznania.
-~Każdą prawdę o Bogu trzeba przyjąć bez jakiegokolwiek rozumowania#Rozdział wyraźnie wskazuje zakres poznania naturalnego.
-~Prawdy wiary i rozumu są dla Tomasza z definicji sprzeczne#Nie odpowiada to rozdziałom I, 3 i 7.
+~Wszystkie tajemnice można dowieść, o ile opracowano dostatecznie długie rozumowanie#Długość rozumowania nie zmienia rodzaju jego przesłanek. W SCG I, 3 Tomasz przyznaje naturalnemu rozumowi określony zakres, nie wszystkie prawdy objawione.
+=Rozum naturalny może według Tomasza poznawać pewne prawdy o Bogu; inne przekraczają jego naturalne możliwości#Dobrze. W notatce rozróżnij tezy poznawalne naturalnie oraz tajemnice przekraczające naturalne możliwości rozumu, nie odrzucając racjonalnego namysłu nad nimi.
+~Każdą prawdę o Bogu trzeba przyjąć bez jakiegokolwiek rozumowania#Takie uogólnienie pomija pierwszą klasę prawd wyróżnioną przez autora. Zidentyfikuj, o której klasie wypowiada się dany fragment.
+~Prawdy wiary i rozumu są dla Tomasza z definicji sprzeczne#SCG I, 7 argumentuje na rzecz niesprzeczności prawdy rozumu i prawdy wiary. Nie jest to teza o automatycznej prawdziwości każdej interpretacji.
 }
 
 ::WR05-05 Wiara i pytanie::Ktoś uznaje zadawanie pytań o treść nauczania za automatyczny brak wiary. Jak odpowiedzieć zgodnie z KKK 158? {
-~Zakazać pytań#Utrudnia to rozumienie.
-=Wyjaśnić, że pragnienie rozumienia należy do dynamiki wiary#Namysł może pogłębiać wiarę.
-~Sprowadzić wiarę do definicji#Akt wiary nie jest samą wiedzą.
-~Ocenić sumienie według liczby pytań#Nie jest to miara duchowości.
+~Zakazać pytań#Zakaz pytań nie wynika z KKK 158. W warsztacie trzeba umożliwić sformułowanie pytania o treść bez przypisywania rozmówcy braku wiary.
+=Wyjaśnić, że pragnienie rozumienia należy do dynamiki wiary#Dobrze. KKK 158 opisuje pragnienie pogłębienia rozumienia Objawienia. Odpowiedź dydaktyczna może pomóc odróżnić pytanie, źródło i argument.
+~Sprowadzić wiarę do definicji#KKK 156 odróżnia rację wiary od samej naturalnej zrozumiałości twierdzenia. Znajomość definicji nie wyczerpuje aktu wiary.
+~Ocenić sumienie według liczby pytań#Liczba pytań nie jest oceną sumienia. W kursie ocenia się rozumowanie, uzasadnienie i pracę ze źródłem, a nie osobistą duchowość.
 }
 
 ::WR05-06 Hermeneutyka::Prowadzący wybiera obraz poetycki z Biblii do lekcji kosmologii. Który sposób interpretacji najlepiej odpowiada Dei Verbum 12? {
-~Odczytać sens zgodnie z pierwszym skojarzeniem współczesnego czytelnika#Subiektywne skojarzenie nie wystarcza do ustalenia sensu.
-~Rozpoznać gatunek, ale wyprowadzić z metafory parametry fizyczne bez dodatkowych podstaw#Samo rozpoznanie gatunku nie usuwa błędu zakresu.
-~Ustalić kontekst, lecz pominąć powiązanie z całością Pisma#Dokument uwzględnia również szerszy kontekst interpretacji.
-=Rozpoznać gatunek, kontekst i sens tekstu w całości Pisma, nie traktując obrazu automatycznie jako danych pomiarowych#Metoda uwzględnia charakter wypowiedzi i kontekst teologiczny.
+~Odczytać sens zgodnie z pierwszym skojarzeniem współczesnego czytelnika#Pierwsze skojarzenie może zainicjować dyskusję. W Dei Verbum 12 interpretacja wymaga też ustalenia zamierzonego znaczenia, okoliczności i formy literackiej.
+~Rozpoznać gatunek, ale wyprowadzić z metafory parametry fizyczne bez dodatkowych podstaw#Rozpoznanie metafory pomaga czytać tekst, ale nie czyni z niej pomiaru kosmologicznego. Do twierdzenia fizycznego potrzebne są właściwe dane i metoda.
+~Ustalić kontekst, lecz pominąć powiązanie z całością Pisma#Kontekst historyczny i gatunek są konieczne, lecz dokument wskazuje także na jedność Pisma, żywą Tradycję oraz analogię wiary.
+=Rozpoznać gatunek, kontekst i sens tekstu w całości Pisma, nie traktując obrazu automatycznie jako danych pomiarowych#Dobrze. Uzasadnij odczytanie przez kontekst, formę literacką, całość Pisma i właściwe kryteria teologiczne, a osobno określ zakres twierdzeń naukowych.
 }
 
 ::WR05-07 Kosmologia::Podpis wystawy o kosmologii łączy obserwację przesunięć ku czerwieni i tezę o stworzeniu. Jak przywrócić rzetelność? {
