@@ -68,6 +68,32 @@ Zapisz położenie końca umownego wektora względem początku układu w trzech 
 
 Po dwa punkty za kartę i cztery za obliczenia oraz wskazanie ograniczenia. Dotychczasowy H5P pozostaje powiązany; tabela stanowi dostępne uzupełnienie.
 
+## 3.1.5. Pracownia E — kolejność obrotów wokół osi
+
+[Wu i Cavanagh, zalecenie ISB z 1995 r.][5] oraz [ISB, część II, s. 982][4] wskazują znaczenie jednoznacznego definiowania układów odniesienia i konwencji obrotu dla konkretnego stawu. Kolejność obrotów w trójwymiarowej przestrzeni może zmienić końcową orientację. Obrót względem stałego układu globalnego nie jest tym samym co obrót względem osi związanej z poruszającym się segmentem. Z tego względu dwa zestawy kątów nie zawsze są bezpośrednio porównywalne. W pracowni nie stosuje się modeli kątowych do określania norm klinicznych.
+
+### Stacja E1. Model abstrakcyjny
+
+Przyjmij prawoskrętny układ osi X, Y, Z i wektor początkowy (0, 1, 0). Wykonujemy wyłącznie rachunki na papierze. Obrót +90° wokół stałej osi X przekształca wektor w (0, 0, 1), następny +90° wokół stałej osi Z pozostawia go bez zmiany. Jeżeli odwrócimy kolejność, obrót wokół Z przekształca wektor w (−1, 0, 0), a obrót wokół X pozostawia go w tym położeniu. Otrzymujemy zatem odmienny wynik mimo identycznych wartości liczbowych kątów. W obydwu ścieżkach długość wektora wynosi 1. Nie odwzorowuje to ruchomości rzeczywistego stawu i nie uzasadnia wykonania prób na osobie.
+
+| Kolejność | Po pierwszym obrocie | Po drugim obrocie |
+|---|---|---|
+| X, następnie Z | (0, 0, 1) | (0, 0, 1) |
+| Z, następnie X | (−1, 0, 0) | (−1, 0, 0) |
+
+### Stacja E2. Sześć kart decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PO13 | Porównano dwa raporty bez kolejności obrotów. | Zachować brak konwencji i ograniczenie porównania. |
+| PO14 | W modelu zmieniono kolejność, a liczby pozostały takie same. | Sprawdzić orientację końcową; liczby nie wystarczają. |
+| PO15 | Obrót względem osi lokalnej uznano za obrót względem stałej globalnej. | Odróżnić układy odniesienia. |
+| PO16 | Jednakowa długość wektorów została utożsamiona z jednakowym kierunkiem. | Rozdzielić długość i orientację. |
+| PO17 | Konwencję jednego stawu zastosowano bez sprawdzenia do drugiego. | Sprawdzić specyficzną definicję układu. |
+| PO18 | Liczby z modelu przedstawiono jako kliniczny wynik. | Nie przenosić wartości syntetycznych na ocenę osoby. |
+
+Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie ograniczeń. H5P pozostaje powiązany; tabela to dostępne uzupełnienie tekstowe.
+
 ## Źródła
 
 1. OpenStax. [Anatomical Terminology, Anatomy and Physiology 2e, §1.6][1], EN, odsyłacz do podręcznika, bez kopiowania ilustracji.
@@ -80,5 +106,8 @@ Po dwa punkty za kartę i cztery za obliczenia oraz wskazanie ograniczenia. Doty
 4. Wu G i wsp. [ISB recommendation, part II: shoulder, elbow, wrist and hand][4]. J Biomech. 2005;38:981–992, EN.
 [3]: https://openstax.org/books/university-physics-volume-1/pages/2-2-coordinate-systems-and-components-of-a-vector
 [4]: https://media.isbweb.org/images/documents/standards/Wu%20et%20al%20J%20Biomech%2038%20%282005%29%20981%E2%80%93992.pdf#page=2
+
+5. Wu G, Cavanagh PR. [ISB recommendations for standardization in the reporting of kinematic data][5]. J Biomech. 1995;28:1257–1261, EN.
+[5]: https://media.isbweb.org/images/documents/standards/Wu%20and%20Cavanagh%20J%20Biomech%2028%20%281995%29%201258-1261.pdf#page=4
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów; recenzja kliniczna otwarta.
