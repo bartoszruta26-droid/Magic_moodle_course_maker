@@ -1,0 +1,5 @@
+# Media 4.3 — Bark
+
+[H5P: cztery pola opisu barku](bark.h5p) — numerowana mapa, cztery wybierane obrazy etapów, autorski GIF 3,2 s bez zapętlenia i trzy decyzje z merytoryczną informacją zwrotną. Alternatywa tekstowa: [rozdział 4.3](../../4_3_bark.md). Pakiet content-only; render i import Moodle otwarte.
+
+[ACR Chronic Shoulder Pain](https://acsearch.acr.org/docs/3101482/narrative/) oraz [NHS PMR – objawy](https://www.nhs.uk/conditions/polymyalgia-rheumatica/symptoms/), EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji.
