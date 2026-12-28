@@ -1603,3 +1603,25 @@ Nie należy wybierać między pacjentem a rodziną, jeżeli można zorganizować
 Wiedza o stanie pacjenta, relacjach rodzinnych i możliwościach opiekuna powinna służyć poprawie bezpieczeństwa, funkcjonowania i jakości życia. Współpraca jest wartościowa wtedy, gdy wzmacnia podmiotowość chorego, szanuje granice bliskich i prowadzi do planu, który można rzeczywiście wykonać.
 
 **Zasada końcowa:** pacjent pozostaje osobą, a nie zadaniem opiekuńczym; rodzina pozostaje siecią wsparcia, a nie automatycznym zastępcą pacjenta; opiekun pozostaje człowiekiem z własnymi potrzebami, a nie niewyczerpanym zasobem. Profesjonalna komunikacja uznaje wszystkie te prawdy jednocześnie.
+
+## 31. Pracownia informacji o wsparciu: edycja programu, adresat i rzeczywista dostępność
+
+Na przełomie lat szczególnie łatwo pomylić starą edycję programu wsparcia z aktualnym naborem. Ministerstwo Rodziny, Pracy i Polityki Społecznej ogłosiło konkurs ofert „Opieka Wytchnieniowa” dla organizacji pozarządowych, edycja 2027. W ogłoszeniu przewidziano termin składania ofert przez właściwe organizacje od 9 do 30 listopada 2026 r. Nie jest to termin indywidualnego zgłoszenia rodziny lub opiekuna. Odmienny charakter ma komunikat GOPS Jasło o rozeznaniu potrzeb na potrzeby planowanego udziału w edycji 2027 dla jednostek samorządu terytorialnego. Samo rozeznanie nie potwierdza przyznania finansowania, realizacji usługi ani wolnego miejsca. Przykład lokalny nie rozstrzyga dostępności w innych gminach.
+
+NICE NG150, §1.3.14, proponuje omawianie podczas właściwej oceny potrzeb opiekunów również możliwości zastępstwa w sytuacji nagłej. Jest to wytyczna z brytyjskiego kontekstu i nie stanowi polskiego uprawnienia do świadczenia. W polskich realiach należy zweryfikować właściwy program, aktualne zasady, rzeczywistą lokalną realizację i preferencje osób. Nie obiecujemy natychmiastowej dostępności opieki, a przy realnym ciężkim zagrożeniu życia lub zdrowia nie czekamy na rozstrzygnięcie spraw organizacyjnych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| OW1 | Konkurs ofert dla organizacji nazwano wnioskiem indywidualnego opiekuna. | Rozróżnić adresatów i cel ogłoszenia. |
+| OW2 | Rozeznanie potrzeb gminy opisano jako zarezerwowaną usługę. | Zachować etap planowania. |
+| OW3 | Warunki edycji 2026 przepisano jako potwierdzone w 2027. | Sprawdzić aktualną edycję i właściwy dokument. |
+| OW4 | Z miejscowego komunikatu wywnioskowano dostępność programu w całym kraju. | Wskazać rzeczywisty zakres lokalny. |
+| OW5 | Fikcyjna osoba potrzebująca opieki i opiekun zgłaszają różne preferencje. | Zachować obie perspektywy, zakres prywatności i potrzebę uzgodnienia. |
+| OW6 | W scenariuszu opiekun nie może kontynuować obowiązków, a osoba doświadcza ciężkiego nagłego zagrożenia. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999; nie odraczać dla sprawdzania programu. |
+
+W modelowym rejestrze 12 komunikatów 9 wskazuje rok i adresata, 8 etap naboru, a 6 oba pola. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To miernik kompletności danych, nie odsetek przyznanej pomocy. Nie kontaktujemy się z rzeczywistymi rodzinami, nie zbieramy dokumentów i nie składamy wniosków.
+
+[H5P: cztery pola informacji o opiece wytchnieniowej](h5p/14_04_cztery_pola_opieki_wytchnieniowej.h5p): klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia z alternatywą tekstową, trzy decyzje z indywidualnymi objaśnieniami. Wspólny autorski schemat graficzny, pakiet content-only, renderowanie i import do sprawdzenia.
+
+**Dodatkowe źródła, odczyt 28.12.2026:** [MRPiPS, konkurs NGO 2027](https://www.gov.pl/web/rodzina/otwarty-konkurs-ofert-w-ramach-programu-resortowego-ministra-rodziny-pracy-i-polityki-spolecznej-opieka-wytchnieniowa-dla-organizacji-pozarzadowych--edycja-2027), PL; [GOPS Jasło, rozeznanie potrzeb](https://samorzad.gov.pl/web/gops-jaslo/opieka-wytchnieniowa--edycja-2027), PL; [NICE NG150, §1.3.14](https://www.nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869#page=16), EN. Odsyłacze bez reprodukcji dokumentów; niezależna recenzja kliniczna, społeczna i prawna otwarta.
+

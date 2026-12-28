@@ -1111,6 +1111,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Sprawdzanie zrozumienia zaleceń
 
 ### 14.4. Komunikacja z rodziną i opiekunami
+- [Rozdział i pracownia](14_4_komunikacja_z_rodzina_i_opiekunami.md) · [H5P](h5p/14_04_cztery_pola_opieki_wytchnieniowej.h5p) — do recenzji i pilotażu.
 - Ustalanie zakresu informacji
 - Rola opiekuna w wywiadzie
 - Konflikty i rozbieżności oczekiwań
