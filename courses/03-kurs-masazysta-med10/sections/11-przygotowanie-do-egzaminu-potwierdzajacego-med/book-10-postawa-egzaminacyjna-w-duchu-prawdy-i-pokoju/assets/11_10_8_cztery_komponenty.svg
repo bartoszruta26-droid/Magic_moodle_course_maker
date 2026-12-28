@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="t d">
+<title id="t">Cztery odrębne pola opisu</title><desc id="d">Cztery karty: Z rozpoznana rozbieżność K3 i K8, S racja zgodności, P deklarowana korekta, W zachowany wynik K8 pomimo deklaracji.</desc>
+<rect width="900" height="520" fill="#f3f6fa"/>
+<text x="40" y="46" font-family="sans-serif" font-size="29" font-weight="bold" fill="#172f47">Z–S–P–W: cztery odrębne pola</text>
+<text x="40" y="75" font-family="sans-serif" font-size="17" fill="#172f47">Papierowa makieta • nie oceniamy ludzi, nie zgadujemy motywów</text>
+<rect x="40" y="100" width="395" height="175" rx="14" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="60" y="132" font-family="sans-serif" font-size="19" font-weight="bold">Z. Rozpoznana rozbieżność</text>
+<rect x="75" y="151" width="128" height="59" rx="7" fill="#fff"/><rect x="245" y="151" width="128" height="59" rx="7" fill="#fff"/>
+<text x="100" y="188" font-size="24">K3</text><text x="275" y="188" font-size="24">K8</text>
+<text x="60" y="250" font-family="sans-serif" font-size="17">Karta źródłowa i plakat są różne</text>
+<rect x="465" y="100" width="395" height="175" rx="14" fill="#fef3c7" stroke="#92400e"/>
+<text x="485" y="132" font-family="sans-serif" font-size="19" font-weight="bold">S. Uzasadniona racja</text>
+<rect x="500" y="150" width="300" height="75" rx="12" fill="#fff"/>
+<text x="520" y="183" font-family="sans-serif" font-size="20">Zgodność opisu z K3</text><text x="520" y="208" font-size="17">ważniejsza niż ozdobny skład</text>
+<text x="485" y="250" font-family="sans-serif" font-size="17">Racja nie jest jeszcze decyzją</text>
+<rect x="40" y="295" width="395" height="175" rx="14" fill="#dcfce7" stroke="#166534"/>
+<text x="60" y="327" font-family="sans-serif" font-size="19" font-weight="bold">P. Jawny wybór</text>
+<text x="100" y="385" font-family="sans-serif" font-size="32">K8 → K3</text>
+<text x="60" y="445" font-family="sans-serif" font-size="17">Zadeklarowano przyszłą korektę</text>
+<rect x="465" y="295" width="395" height="175" rx="14" fill="#e2e8f0" stroke="#475569"/>
+<text x="485" y="327" font-family="sans-serif" font-size="19" font-weight="bold">W. Zachowany produkt</text>
+<rect x="500" y="351" width="310" height="73" rx="10" fill="#fff"/><text x="520" y="394" font-family="sans-serif" font-size="23">Wydruk nadal: K8</text>
+<text x="485" y="445" font-family="sans-serif" font-size="17">Wykonanie wymaga własnego dowodu</text>
+<text x="40" y="503" font-family="sans-serif" font-size="15" fill="#172f47">Autorski diagram dydaktyczny, nie test psychometryczny ani ocena zawodowa.</text>
+</svg>
