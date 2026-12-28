@@ -1235,6 +1235,34 @@ Przepisy dotyczące e-zdrowia, dokumentacji, identyfikacji, przechowywania i dos
 | Wykaz udostępnień | Rejestr informacji o udostępnianej dokumentacji |
 | Zdarzenie naruszenia danych | Naruszenie bezpieczeństwa prowadzące do przypadkowego lub niezgodnego z prawem zniszczenia, utraty, zmiany, ujawnienia lub dostępu do danych |
 
+### 29.1. Warsztat: prawo do dokumentacji a etapy cyfrowej wymiany w UE
+
+Stan odniesień tego uzupełnienia: 28.12.2026. Rozporządzenie (UE) 2025/327 [12] chronologicznie rozróżnia wejście w życie i terminy stosowania. Art. 105 przewiduje etapowe zastosowanie, a art. 14 ust. 1 rozdziela priorytetowe kategorie danych. [Komisja Europejska — harmonogram EPDZ][28a] opisuje wymianę pierwszej grupy od marca 2029, drugiej od marca 2031. Rozporządzenie wykonawcze 2026/2083 [34] dotyczy infrastruktury MojeZdrowie@UE i wyraźnie wskazuje te terminy. Nie są one równoznaczne z gwarancją, że dowolny dokument będzie dostępny w każdej aplikacji.
+
+| Data | Znaczenie |
+|---|---|
+| 26.03.2025 | Wejście w życie rozporządzenia EPDZ, nie pełne wdrożenie. |
+| 26.03.2027 | Zasadniczy termin stosowania z wyjątkami z art. 105. |
+| 26.03.2029 | Pierwsza grupa: skrócone karty zdrowia, e-recepty i ich realizacja. |
+| 26.03.2031 | Druga grupa: obrazowanie i opisy, wyniki badań i opisy oraz wypisy. |
+
+W Polsce dotychczasowe prawo pacjenta do dokumentacji na podstawie ustawy i właściwe uprawnienia wynikające z RODO nie są zawieszone do tych dat. Należy odróżniać sytuację krajową, dostępność usługi transgranicznej i faktyczne istnienie dokumentu. Uczestnicy nie logują się na żadne konto rzeczywiste. W stacji tabelarycznej pracują na fikcyjnych komunikatach z oznaczeniem daty, rodzaju dokumentu, celu i źródłowego przepisu.
+
+| Karta | Scenariusz fikcyjny | Odpowiedź |
+|---|---|---|
+| E1 | W 2026 r. obiecano pełną wymianę wszystkich obrazów MRI w UE. | Skorygować twierdzenie: druga grupa ma termin 2031; sprawdzić faktycznie dostępne obecnie kanały. |
+| E2 | Brak widoczności wypisu uznano za dowód jego nieistnienia. | Oddzielić status dokumentu od statusu kanału dostępu. |
+| E3 | E-recepta i raport MRI zostały przypisane do jednej grupy. | Odtworzyć właściwe kategorie art. 14 ust. 1. |
+| E4 | Pacjent w 2026 r. wnioskuje o dokumentację krajową. | Nie odsyłać automatycznie do przyszłej infrastruktury; sprawdzić obowiązujące uprawnienia i kanał. |
+| E5 | W komunikacie pominięto opis badania obrazowego. | Zachować odrębne informacje o obrazie i powiązanym opisie; nie interpretować samodzielnie obrazu. |
+| E6 | Poproszono o hasło do konta innej osoby, aby uprościć wymianę. | Nie przekazywać hasła; zweryfikować właściwe uprawnienia oraz procedurę. |
+
+Druga stacja: w 12 modelowych komunikatach osiem podaje datę, dziewięć kategorię, a sześć oba pola. Oba: 6/12, tylko data: 2, tylko kategoria: 3, żadne: 1. To miara kompletności komunikatów, nie dostępności danych ani zgodności podmiotu z prawem. Oceniane są prawidłowe rozróżnienie terminów, zakresu i kanałów oraz bezpieczna komunikacja. Nie jest to porada prawna w indywidualnej sprawie.
+
+[H5P: cztery pola harmonogramu EHDS](h5p/14_08_trzy_daty_ehds.h5p) — autorski pakiet content-only, cztery klikalne pola, cztery etapy, animacja GIF 3,2 s bez zapętlenia, trzy zadania z odrębnymi objaśnieniami. Wspólny ponumerowany schemat graficzny z opisami dostosowanymi do tematu; alternatywa tekstowa: tabela dat i stacje E1–E6. Nie zawiera danych pacjentów. Renderowanie i import do sprawdzenia.
+
+[28a]: https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_pl
+
 ## 30. Bibliografia i źródła
 
 Poniższe źródła stanowią punkt wyjścia do dalszej nauki. W przypadku przepisów prawnych pierwszeństwo ma tekst urzędowy opublikowany w Dzienniku Ustaw lub Dzienniku Urzędowym Unii Europejskiej. Stan prawny należy każdorazowo sprawdzać na dzień podejmowania czynności.
@@ -1345,6 +1373,8 @@ Poniższe źródła stanowią punkt wyjścia do dalszej nauki. W przypadku przep
 
 33. World Health Organization. Global strategy on digital health 2020–2025.  
     https://www.who.int/publications/i/item/9789240020924
+
+34. Komisja Europejska. Rozporządzenie wykonawcze (UE) 2026/2083 z 18 września 2026 r., infrastruktura MojeZdrowie@UE, tekst PL. [Dz.U. UE](https://eur-lex.europa.eu/legal-content/PL/TXT/PDF/?uri=OJ%3AL_202602083), harmonogram i zakres. Weryfikacja 28.12.2026, odsyłacz bez reprodukcji dokumentu ani multimediów.
 
 ## 31. Podsumowanie rozdziału
 
