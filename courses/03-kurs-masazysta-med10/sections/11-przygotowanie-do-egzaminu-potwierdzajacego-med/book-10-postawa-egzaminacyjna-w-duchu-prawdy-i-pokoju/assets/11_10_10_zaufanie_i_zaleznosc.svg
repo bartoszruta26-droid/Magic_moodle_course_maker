@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 425" role="img" aria-labelledby="t d">
+<title id="t">Zaufanie i zależność: W G D O</title>
+<desc id="d">Cztery odrębne pola informacji: ślad produktu, deklaracja, działanie i okoliczności. Działanie nie dowodzi deklaracji.</desc>
+<rect width="760" height="425" rx="18" fill="#eff3f7"/>
+<g font-family="sans-serif" fill="#18324a">
+<text x="30" y="40" font-weight="bold" font-size="24">Cztery pola, nie ocena osoby</text>
+<rect x="28" y="65" width="342" height="145" rx="12" fill="#dbeafe"/>
+<text x="46" y="100" font-weight="bold" font-size="22">W · ślad i zakres</text>
+<text x="46" y="130" font-size="17">Spis v1 zgodny ze wzorcem.</text>
+<text x="46" y="156" font-size="17">Inne zadanie? Nie ustalono.</text>
+<path d="M48 177H180M48 190H280" stroke="#1d4ed8" stroke-width="4"/>
+<rect x="390" y="65" width="342" height="145" rx="12" fill="#fef3c7"/>
+<text x="408" y="100" font-weight="bold" font-size="22">G · deklaracja</text>
+<text x="408" y="130" font-size="17">„Użyję spisu” – przyszłość.</text>
+<text x="408" y="156" font-size="17">Nie jest zapisem użycia.</text>
+<rect x="28" y="224" width="342" height="145" rx="12" fill="#dcfce7"/>
+<text x="46" y="258" font-weight="bold" font-size="22">D · działanie</text>
+<text x="46" y="288" font-size="17">Spis wykorzystano.</text>
+<text x="46" y="314" font-size="17">G może pozostawać nieznane.</text>
+<rect x="390" y="224" width="342" height="145" rx="12" fill="#ede9fe"/>
+<text x="408" y="258" font-weight="bold" font-size="22">O · okoliczności</text>
+<text x="408" y="288" font-size="17">Wybór albo reguła gry.</text>
+<text x="408" y="314" font-size="17">Identyczny wynik.</text>
+<text x="30" y="402" font-size="18" font-weight="bold">D ≠ G • W ma zakres • O zmienia interpretację</text>
+</g></svg>
