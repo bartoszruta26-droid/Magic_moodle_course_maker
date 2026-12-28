@@ -88,10 +88,27 @@ Przy nowym silnym bólu, nagłych zaburzeniach neurologicznych, poważnym urazie
 
 Ocena: 20 pkt (4 potrzeba, 4 etapy świadczenia, 4 kontrola, 4 edukacja, 4 dokumentacja i bezpieczeństwo). Minimum 16/20 oraz brak krytycznego błędu: dopuszczenia uszkodzonego produktu, samodzielnej zmiany ograniczeń klinicznych, wykonania ryzykownego transferu bez kompetencji lub ignorowania zagrożenia.
 
+## 8. Stacja V. Kontynuacja świadczenia po przekazaniu produktu
+
+Wytyczne WHO dotyczące zaopatrzenia w wózki z 2023 r., część 3.1, opisują kontrolę jako etap oferowany użytkownikom tak długo, jak potrzebują wózka, z częstotliwością dostosowaną do ich potrzeb. Nie jest to jednorazowe potwierdzenie odbioru produktu ani jeden uniwersalny harmonogram. Kontrola ma odróżniać potrzeby funkcjonalne od stanu wyrobu oraz od problemów środowiskowych. Sam fakt używania produktu nie dowodzi osiągnięcia celu, a zmiana potrzeb nie oznacza, że użytkownik popełnił błąd. W ćwiczeniu sprawdzamy tylko wpisy organizacyjne, nie stan techniczny rzeczywistego wózka i nie kwalifikujemy do jego zastosowania.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ZO7 | W karcie zapisano odbiór produktu, brak ustaleń dotyczących kontroli. | Wskazać niepotwierdzony etap. |
+| ZO8 | W modelu zmienił się cel użytkownika. | Przekazać potrzebę ponownej właściwej oceny. |
+| ZO9 | Zgłoszenie usterki zapisano jako potwierdzenie naprawy. | Odróżnić zgłoszenie, przyjęcie i wynik serwisu. |
+| ZO10 | Rodzina nie może odczytać instrukcji elektronicznej. | Ustalić dostępny wariant, bez oceniania użytkownika. |
+| ZO11 | Ktoś uznał kontrolę za zbędną po pierwszym dopasowaniu. | Zweryfikować potrzeby zgodnie z zasadą ciągłości. |
+| ZO12 | W modelowej historii pojawia się nagłe ciężkie zagrożenie. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112; nie wykonywać prób. |
+
+W 16 modelowych kartach 12 wskazuje termin lub warunek ponownej kontroli, 10 odpowiedzialną rolę, osiem oba. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt planu dokumentacyjnego, nie ocena bezpieczeństwa urządzenia. Nie przeprowadzamy rzeczywistych transferów, napraw ani regulacji. [H5P: cztery etapy zaopatrzenia](h5p/50_01_cztery_etapy_zaopatrzenia.h5p) — hotspoty, cztery obrazy etapów, autorski GIF 3,2 s i trzy zadania z merytoryczną informacją zwrotną. Alternatywa: tabela. Pakiet content-only, render i Moodle otwarte.
+
 ## Bibliografia
 
 1. World Health Organization. Wheelchair provision guidelines. Geneva: WHO; 2023. https://www.who.int/publications/i/item/9789240074521
 2. World Health Organization. Learning on TAP [Internet; dostęp 2026-12-23]. https://www.who.int/teams/health-product-policy-and-standards/assistive-and-medical-technology/assistive-technology/learning-on-tap
 3. Narodowy Fundusz Zdrowia. Zaopatrzenie w wyroby medyczne [Internet; dostęp 2026-12-23]. https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/zaopatrzenie-w-wyroby-medyczne/
+
+4. WHO. [Wheelchair provision guidelines, §3.1, Figure 4](https://iris.who.int/bitstream/handle/10665/368493/9789240074521-eng.pdf?sequence=1#page=48), EN, odczyt 28.12.2026. Odsyłacz do źródła, bez reprodukcji jego ilustracji.
 
 **Status:** praktyczne wprowadzenie do modułu. Przed wykorzystaniem konieczna niezależna weryfikacja kliniczna, techniczna i prawna, w tym aktualnych zasad zaopatrzenia, oraz pilotaż Moodle. Diagram posiada tekstową alternatywę; nie potwierdzono renderowania.
