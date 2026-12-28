@@ -156,6 +156,23 @@ CDC/NIOSH wskazuje, że monitorowanie CO₂ może pomóc zrozumieć wentylację 
 
 **Obliczenia:** modelowe wartości 600 i 900 ppm różnią się o 300 ppm; względem pierwszej to wzrost o 50%. Nie oznacza wzrostu ryzyka zakażenia o 50%. W dziesięciu kartach osiem ma godzinę, sześć zajętość, pięć oba: 50% kompletnych według obu pól, 90% według co najmniej jednego. Uczestnik wskazuje brak i proponuje sposób uzupełnienia w syntetycznych danych. Nie dokonujemy eksperymentów z wentylacją ani celowego narażania ludzi; ocena rzeczywistych instalacji należy do właściwych specjalistów.
 
+## Pracownia. Pył zawieszony i czas ekspozycji — pomiar środowiska nie jest diagnozą
+
+EPA w informacji o źródłach pyłu w pomieszczeniach wskazuje między innymi gotowanie, spalanie i przenikanie cząstek z zewnątrz. Stężenie cząstek PM zależy od źródła, warunków wentylacji, filtracji, czasu i miejsca obserwacji. Pomiar stężenia CO₂ nie zastępuje pomiaru pyłu; dwa wskaźniki dotyczą różnych właściwości powietrza. Nie można też przypisać konkretnej choroby pojedynczemu wynikowi z domowego miernika. Dla analizy środowiska ważne jest rozróżnienie stężenia w danym miejscu i czasie, osobistej ekspozycji oraz późniejszego efektu zdrowotnego.
+
+W fikcyjnym modelu w pomieszczeniu przez 2 godziny zapisano średnio 20 µg/m³, przez 1 godzinę 50 µg/m³, a przez kolejne 3 godziny 10 µg/m³. Średnia ważona czasem dla sześciu obserwowanych godzin wynosi (2×20+1×50+3×10)/6 = 120/6 = 20 µg/m³. Zwykła średnia trzech liczb to 26,7 µg/m³ i nie uwzględnia odmiennych długości okresów. Nie wolno przedstawiać wyniku sześciogodzinnego jako średniej dobowej. Bez informacji o obecności osoby w tym pomieszczeniu nie jest to także osobisty pomiar ekspozycji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PY1 | Przez trzy godziny czujnik był wyłączony. | Zaznaczyć brak danych, nie wstawiać zero. |
+| PY2 | Modelowy pomiar odbywa się w dwóch pomieszczeniach. | Zachować lokalizację i czas, nie łączyć automatycznie. |
+| PY3 | Zapis CO₂ uznano za pomiar cząstek PM. | Rozróżnić wielkości i jednostki. |
+| PY4 | Z sześciogodzinnego wyniku wyprowadzono średnią dobową. | Wskazać brak pozostałych danych. |
+| PY5 | Zmianę stężenia przypisano konkretnemu źródłu bez informacji o warunkach. | Zachować hipotezę jako hipotezę, wskazać potrzebę właściwej weryfikacji. |
+| PY6 | W scenariuszu występuje ciężkie nagłe zagrożenie dla oddychania. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Nie wytwarzamy pyłu, nie przeprowadzamy ekspozycji, nie dokonujemy prób spalania i nie zmieniamy instalacji. W rzeczywistym środowisku analizę urządzeń oraz warunków bezpieczeństwa wykonują właściwi specjaliści. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Household air pollution and health [Internet]. https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health
@@ -173,5 +190,7 @@ CDC/NIOSH wskazuje, że monitorowanie CO₂ może pomóc zrozumieć wentylację 
 11. CDC/NIOSH. [About Occupational Hearing Loss](https://www.cdc.gov/niosh/noise/about/), EN, skala logarytmiczna. Odczyt 28.12.2026.
 
 12. CDC/NIOSH. [Ventilation FAQs, pytanie 3: CO₂ monitoring](https://www.cdc.gov/niosh/ventilation/faq/), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji.
+
+13. US EPA. [Sources of Indoor Particulate Matter (PM)](https://www.epa.gov/indoor-air-quality-iaq/sources-indoor-particulate-matter-pm), EN; odsyłacz do źródła, odczyt 28.12.2026.
 
 Dostęp do źródeł 23.12.2026 i 28.12.2026. Przed publikacją recenzja specjalisty zdrowia środowiskowego, kliniczna i dydaktyczna oraz próbny import Moodle. Jest to pierwszy podrozdział praktyczny, nie wyczerpuje całego modułu 15.
