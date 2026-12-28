@@ -1,0 +1,71 @@
+::WIARA_FORM_03_HESSE_01::S ma dwie warstwy a T ma dwie w tej samej definicji. {
+~N dla warstw#Nie podano roznicy.
+=P dla liczby warstw#Porownanie jest rozstrzygniete.
+~U dla warstw#Nie brakuje informacji.
+}
+
+::WIARA_FORM_03_HESSE_02::W S wystepuje T3 a o T nic nie podano. {
+~N bo brak potwierdzenia#Brak potwierdzenia nie jest roznica.
+~P bo S ma T3#Nie wolno przenosic automatycznie.
+=U dla wskazanego aspektu#Znana jest wlasnosc zrodla lecz nie celu.
+}
+
+::WIARA_FORM_03_HESSE_03::Co moze zmienic U na P? {
+=Rozstrzygajacy zapis o celu w tej samej definicji#Potrzeba odpowiedniej racji.
+~Dodatkowy opis S bez danych T#S byl juz opisany.
+~Trzecia karta nie zwiazana z celem#Nie kazda informacja rozstrzyga.
+}
+
+::WIARA_FORM_03_HESSE_04::Co oznacza N w jednym aspekcie? {
+~Calkowita nieprzydatnosc modelu#Nie rozstrzyga innych zastosowan.
+=Znana roznice w wybranym zakresie#Tak tylko ustalony zakres.
+~Ustalone prawdopodobienstwo#To nie szansa liczbowa.
+}
+
+::WIARA_FORM_03_HESSE_05::Dwie karty maja te same etykiety, lecz nie znamy ich regul. {
+=Zgodnosc nazw nie dowodzi zgodnosci regul#Rozdzielamy aspekty.
+~Reguly na pewno identyczne#Nie ma takiej podstawy.
+~Reguly na pewno rozne#Brak podstawy nie dowodzi roznicy.
+}
+
+::WIARA_FORM_03_HESSE_06::Jaki jest cel neutralnej analogii? {
+~Automatyczne potwierdzenie hipotezy#P wymaga racji.
+~Liczenie sredniej znaczen#To nie arytmetyka.
+=Wskazanie pytania o odpowiednia wlasnosc celu#U okresla otwarte porownanie.
+}
+
+::WIARA_FORM_03_HESSE_07::W obu obiektach nie podano wymiaru oprawy. {
+~P dla dwoch niewiadomych#Niewiedza nie jest zgodnoscia.
+~N dla dwoch niewiadomych#Niewiedza nie jest roznica.
+=Brak podstawy do sformulowania konkretnej analogii wymiaru#Nie znamy konkretnej wlasnosci zrodla.
+}
+
+::WIARA_FORM_03_HESSE_08::Nowa karta podaje symbol, ale nie wspolna definicje. {
+=U moze pozostac#Podana informacja nie musi rozstrzygac aspektu.
+~Zawsze P#Nie ma wspolnej podstawy.
+~Zawsze N#Nie wykazano roznicy.
+}
+
+::WIARA_FORM_03_HESSE_09::Kolory rozne, kierunki przesuniecia identyczne. {
+~N dla calego modelu#Różnica nie obejmuje kazdego aspektu.
+=N dla koloru oraz P dla kierunku#Dwa aspekty maja rozne statusy.
+~P dla calego modelu#Zgodnosc kierunku nie ustala koloru.
+}
+
+::WIARA_FORM_03_HESSE_10::Czy liczenie P i N daje automatycznie sile analogii? {
+=Nie, potrzebna jest odpowiednia racja#Znaczenie zalezy od celu i relacji.
+~Tak, zawsze#Nie ma takiej ogolnej reguly.
+~Tak, jesli pola maja jeden kolor#Kolor zapisu nie jest waga.
+}
+
+::WIARA_FORM_03_HESSE_11::Co zmienilo sie po udokumentowaniu cechy T? {
+~Zawsze fizyczny obiekt#Nie podano zmiany obiektu.
+~Zawsze cel zadania#Nie podano zmiany celu.
+=Stan podstaw porownania#Zapis moze ustalic nowy status.
+}
+
+::WIARA_FORM_03_HESSE_12::Jak stosowac Fides et ratio 34 w tej lekcji? {
+~Uznac kazde U za prawde doktrynalna#Dokument nie rozstrzyga dowolnego modelu.
+=Oddzielic nauczanie katolickie od metody Hesse#Rozne funkcje źrodel pozostaja jawne.
+~Zmierzyc wiare wynikiem zadania#Nie oceniamy wiary.
+}
