@@ -1481,3 +1481,5 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - [5.7 — H5P: cztery pola bezpiecznego odczytu mapy czucia](h5p/05_07_cztery_pola_opisu_czucia.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
 
 - [13.5 — H5P: cztery pola realizacji](h5p/13_05_cztery_pola_realizacji.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
+
+- [5.8 — H5P: cztery pola wzorca czucia](h5p/05_08_cztery_pola_wzorca_czucia.h5p) — ćwiczenie syntetyczne, bez testu Moodle.

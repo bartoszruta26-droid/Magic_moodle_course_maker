@@ -586,13 +586,13 @@ Należy unikać określeń „urojone”, „wymyślone”, „udawane” i „p
 
 ## 14. Algorytm wnioskowania lokalizacyjnego
 
-Poniższy schemat ma charakter dydaktyczny. Nie zastępuje oceny stanu nagłego ani pełnego badania neurologicznego.
+Poniższy schemat ma charakter dydaktyczny. Nazwy przy gałęziach oznaczają hipotezy do oceny przez kompetentny zespół, nie rozpoznania. Nie zastępuje oceny stanu nagłego ani pełnego badania neurologicznego.
 
 ```mermaid
 flowchart TD
     A["Pacjent zgłasza zaburzenia czucia"] --> B{"Nagły początek lub szybka progresja?"}
     B -->|Tak| C["Pilna ocena: udar, rdzeń, uraz, GBS, ucisk"]
-    B -->|Nie| D["Mapa objawów i badanie modalności"]
+    B -->|Nie| D["Mapa objawów i dane z oceny"]
     C --> E["Uruchom właściwą ścieżkę pilną"]
     D --> F{"Wzorzec anatomiczny"}
     F -->|Jeden nerw| G["Mononeuropatia"]
@@ -610,8 +610,10 @@ flowchart TD
     K --> S["Pilnie rozważ zapalenie naczyń, nowotwór, immunologię"]
     L --> T["Pilne MRI rdzenia według wskazań"]
     M --> U["Pilne obrazowanie mózgu przy ostrym początku"]
-    N --> V["Wyjaśnij rozpoznanie na podstawie dodatnich cech"]
+    N --> V["Specjalistyczna ocena dodatnich cech i granic"]
 ```
+
+Opis alternatywny: najpierw ustala się pilność, następnie analizuje wzorzec anatomii i dokumentacji; rozbieżności wymagają specjalistycznej weryfikacji. Nie przechodzi się do ćwiczeń w stanie nagłym.
 
 ### 14.1. Reguła trzech zgodności
 
@@ -908,7 +910,7 @@ Używaj określeń: „stwierdzono”, „pacjent zgłasza”, „wynik powtarza
 
 ### Stacja 1. Różnicowanie mononeuropatii i radikulopatii
 
-**Zadanie:** przeprowadź ukierunkowany wywiad i badanie pacjenta z parestezjami ręki.
+**Zadanie:** przeanalizuj fikcyjny wywiad i dokumentację dotyczącą parestezji ręki; nie wykonuj badania na osobie.
 
 **Oceniane elementy:**
 - określenie dokładnych palców i powierzchni dłoni;
@@ -921,7 +923,7 @@ Używaj określeń: „stwierdzono”, „pacjent zgłasza”, „wynik powtarza
 
 ### Stacja 2. Wzorzec polineuropatii
 
-**Zadanie:** zbadaj czucie u pacjenta z obustronnym drętwieniem stóp.
+**Zadanie:** przeanalizuj fikcyjny zapis czucia i funkcji; wskaż brakujące dane, nie wykonuj badania ani nie planuj indywidualnej diagnostyki.
 
 **Oceniane elementy:**
 - porównanie dystalnych i proksymalnych obszarów;
@@ -935,7 +937,7 @@ Używaj określeń: „stwierdzono”, „pacjent zgłasza”, „wynik powtarza
 
 ### Stacja 3. Podejrzenie mielopatii
 
-**Zadanie:** oceń pacjenta z zaburzeniami czucia tułowia, osłabieniem kończyn dolnych i zmianą chodu.
+**Zadanie:** wskaż w fikcyjnej karcie sygnały alarmowe i potrzebę właściwej pilnej oceny; nie wykonuj prób funkcjonalnych.
 
 **Oceniane elementy:**
 - poszukiwanie poziomu czuciowego;
@@ -948,7 +950,7 @@ Używaj określeń: „stwierdzono”, „pacjent zgłasza”, „wynik powtarza
 
 ### Stacja 4. Nagłe zaburzenie czucia połowy ciała
 
-**Zadanie:** przeprowadź krótką ocenę pacjenta z nagłym jednostronnym ubytkiem czucia.
+**Zadanie:** na podstawie fikcyjnego dokumentu rozpoznaj potrzebę natychmiastowej pomocy, nie opóźniaj jej dla badania.
 
 **Oceniane elementy:**
 - ustalenie czasu ostatniego stanu bez objawów;
@@ -1148,3 +1150,26 @@ Przed zakończeniem oceny wzorca czuciowego sprawdź:
 ---
 
 **Zasada końcowa:** rzetelne badanie czucia nie polega na dopasowaniu pacjenta do gotowego schematu, lecz na uczciwym zestawieniu obserwacji, anatomii, fizjologii, dynamiki objawów i ograniczeń pomiaru. Dobra dokumentacja powinna pokazywać zarówno to, co stwierdzono, jak i to, czego na podstawie badania nie można jeszcze rozstrzygnąć.
+
+## 26. Pracownia dokumentacyjna: znak czuciowy, grupa porównawcza i zakres wniosku
+
+Nielsen i współautorzy (2026, [13], tabela 4 oraz część dotycząca implikacji klinicznych) porównali grupę z ruchowym FND i osoby po niedawnym udarze. W jednej z analiz asymetrii zgłaszanego odczuwania wibracji badacze uwzględnili 55/101 osób z pierwszej grupy (54,5%) i 13/67 z grupy udarowej (19,4%). W tej analizie pominięto osiem osób z udarem, u których wystąpił dodatni znak Hoovera, ze względu na możliwość współwystępowania FND. Wynik zależy od definicji znaku, doboru próby i przyjętego progu. Pokazuje, dlaczego występowanie cechy w jednej grupie nie jest równoznaczne z jej wyłącznością ani z rozpoznaniem u konkretnego pacjenta. Ostre odgraniczenie lekkiego dotyku w linii pośrodkowej było w badaniu klinicznym rzadkie. Nie odtwarzamy protokołu, nie stosujemy progów badawczych do indywidualnych decyzji.
+
+### Stacja dokumentacyjna
+
+Zespół otrzymuje zbiór fikcyjnych kart, nie fotografie lub zapisy rzeczywistych osób. Na każdej oddziela zgłaszaną modalność, rozkład, chronologię, źródło dokumentu i nieustalone elementy. W szczególności nie uznaje wcześniejszego rozpoznania FND za wyjaśnienie każdego nowego objawu. NICE NG127 zaleca odpowiednią ocenę nowo występujących objawów także u osób z wcześniej rozpoznanym FND; przemijające, nagłe jednostronne drętwienie wymaga oceny w ścieżce udaru/TIA. Przy rzeczywistym nagłym zagrożeniu należy natychmiast wezwać właściwą pomoc 112/999, nie czekać na uzupełnienie tabeli.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WC1 | Zmienność rozkładu czucia uznano za świadome udawanie. | Rozdzielić obserwację i nieuprawniony wniosek o intencji. |
+| WC2 | Cecha częstsza w jednej grupie została uznana za jej wyłączną cechę. | Sprawdzić dane grupy porównawczej. |
+| WC3 | Wcześniejszy stosunek 55/101 utożsamiono z ryzykiem FND przy objawie. | Nie przenosić wyniku warunkowego bez odpowiednich danych. |
+| WC4 | W analizie zmienił się mianownik grupy, bez odnotowania wyłączeń. | Zachować kryteria i liczbę osób uwzględnionych. |
+| WC5 | Nowy nagły objaw przypisano wcześniejszemu FND. | Nie odraczać właściwej pilnej oceny. |
+| WC6 | Normalny wcześniejszy wynik uznano za potwierdzenie rozpoznania czynnościowego. | Zachować zakres i datę; nie rozpoznawać na podstawie wykluczenia. |
+
+Dwa punkty za kartę i cztery za uzasadnienie różnicy mianowników i ograniczeń. Oceniamy dokumentację, nie badamy osób.
+
+[H5P — cztery pola wzorca czucia](h5p/05_08_cztery_pola_wzorca_czucia.h5p): klikalna plansza, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Tekstowa alternatywa: tabela. Pakiet content-only; pilotaż i renderowanie w Moodle pozostają otwarte.
+
+Źródła dodatkowe, EN, odczyt 28.12.2026: Nielsen G i wsp. [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC12909258/), 2026; NICE [NG127, recommendations for adults](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16). Odsyłacze bez reprodukcji dokumentów.
