@@ -1001,7 +1001,7 @@ Skróty nie są uniwersalnym standardem międzynarodowym. Warto stosować pełny
 
 ### Stacja 1. Badanie wibracji kamertonem 128 Hz
 
-**Zadanie:** wykonaj badanie wibracji na paluchach i kostkach przyśrodkowych.
+**Zadanie:** przeanalizuj fikcyjny zapis badania wibracji na paluchach i kostkach przyśrodkowych; nie wykonuj prób na osobach.
 
 **Oceniane elementy:**
 
@@ -1018,7 +1018,7 @@ Skróty nie są uniwersalnym standardem międzynarodowym. Warto stosować pełny
 
 ### Stacja 2. Badanie czucia pozycji palucha
 
-**Zadanie:** zbadaj kierunek ruchu biernego palucha.
+**Zadanie:** oceń kompletność fikcyjnego zapisu czucia kierunku ruchu biernego palucha.
 
 **Oceniane elementy:**
 
@@ -1033,7 +1033,7 @@ Skróty nie są uniwersalnym standardem międzynarodowym. Warto stosować pełny
 
 ### Stacja 3. Ocena ataksji czuciowej i próba Romberga
 
-**Zadanie:** oceń bezpieczeństwo, przeprowadź próbę Romberga i opisz jej ograniczenia.
+**Zadanie:** oceń bezpieczeństwo i interpretację na podstawie fikcyjnego opisu próby Romberga; nie wykonuj prób stojących.
 
 **Oceniane elementy:**
 
@@ -1064,7 +1064,9 @@ Skróty nie są uniwersalnym standardem międzynarodowym. Warto stosować pełny
 
 ```mermaid
 flowchart TD
-    A["Osłabiona wibracja lub nieprawidłowe czucie pozycji"] --> B["Powtórz próbę i sprawdź technikę, zrozumienie oraz warunki"]
+    A["Osłabiona wibracja lub nieprawidłowe czucie pozycji"] --> S{"Objawy alarmowe lub ryzyko urazu?"}
+    S -->|Tak| T["Nie powtarzaj próby; właściwa pilna pomoc"]
+    S -->|Nie| B["Sprawdź metrykę, zrozumienie i warunki; ocenę wykonuje właściwy personel"]
     B --> C{"Wynik wiarygodny?"}
     C -->|Nie| D["Zapisz ograniczenia; zmień pozycję lub punkt; nie klasyfikuj jako ubytku"]
     C -->|Tak| E["Porównaj stronę przeciwną i poziom proksymalny"]
@@ -1075,7 +1077,9 @@ flowchart TD
     I -->|Tak| J["Rozważ mielopatię lub uszkodzenie ośrodkowe; oceń pilność"]
     I -->|Nie| K["Rozważ neuronopatię, korzeń, pień, wzgórze, korę lub przyczynę mieszaną"]
     H --> L["Zaplanuj badania dodatkowe zgodnie z hipotezą"]
-    J --> L
+    J --> S2{"Czy potrzebna jest pilna pomoc?"}
+    S2 -->|Tak| T
+    S2 -->|Nie| L
     K --> L
     D --> M["Udokumentuj wynik jako nieocenialny lub ograniczony"]
 ```
@@ -1312,3 +1316,23 @@ W formalnym badaniu urazu rdzenia kręgowego należy stosować aktualne wydanie 
 W opiece nad osobą z cukrzycą procedurę IWGDF należy stosować w jej określonym zakresie. Nie należy mieszać kryteriów badania ochronnego czucia stóp z oceną propriocepcji w pełnym badaniu neurologicznym.
 
 Najważniejszym celem badania jest uzyskanie wiarygodnej informacji, która pomaga chronić pacjenta, rozpoznać możliwe miejsce uszkodzenia i skierować go do właściwej diagnostyki. Rzetelność, ostrożność i uczciwe opisanie ograniczeń są ważniejsze niż pozorna precyzja pojedynczej próby.
+
+
+## 26. Warsztat interpretacji — porównywalność danych wibracji
+
+Badania [Martina i wsp. 1998](https://pubmed.ncbi.nlm.nih.gov/9810949/) i [Wolf i wsp. 2022](https://pubmed.ncbi.nlm.nih.gov/35926295/) analizowały wartości odniesienia kamertonu stopniowanego w zależności m.in. od wieku i lokalizacji; druga praca wskazuje także na różnice między grupami badanych osób starszych. Wyniki określonej populacji nie są uniwersalną normą dla każdej osoby ani dowodem etiologii. [Alanazy i wsp. 2018](https://pubmed.ncbi.nlm.nih.gov/28466970/) porównali wyniki konwencjonalnego i stopniowanego kamertonu: współczynniki korelacji dla palca ręki i palucha wynosiły odpowiednio 0,59 oraz 0,64. Korelacja nie oznacza identycznej skali ani wymienności indywidualnych wyników. Odczyt w sekundach, skala 0–8 oraz próg aparatu ilościowego nie są tą samą wielkością.
+
+### Stacja dokumentacyjna
+
+Uczestnik otrzymuje sześć fikcyjnych rekordów, bez wykonywania prób i bez ustalania rozpoznania. Ocenia metrykę, wskazuje granice porównania i zachowuje rozbieżności zamiast przeliczać wyniki niezweryfikowanym wzorem.
+
+| Karta | Modelowy zapis | Właściwe rozwiązanie |
+|---|---|---|
+| WP1 | Odczyt w sekundach zestawiono bezpośrednio z oceną 0–8. | Rozdzielić skale i metody. |
+| WP2 | Dwa miejsca pomiaru mają różne wartości. | Zachować lokalizację, nie uznawać różnicy za konkretną etiologię. |
+| WP3 | Dla każdej grupy wieku zastosowano jedną wartość odniesienia. | Sprawdzić populację i protokół źródła. |
+| WP4 | Wartość uznano za przeliczalną na podstawie korelacji dwóch metod. | Korelacja nie dowodzi zgodności indywidualnej. |
+| WP5 | Próbę przerwano z przyczyn bezpieczeństwa, w tabeli wpisano zero. | Zapisać nieocenialność i przyczynę, nie fikcyjny wynik. |
+| WP6 | W scenariuszu pojawia się nagły deficyt i podejrzenie urazu. | Nie opóźniać właściwej pomocy; w faktycznym zagrożeniu 112/999. |
+
+Po dwa punkty za kartę i cztery za uzasadnienie porównywalności. Alternatywa tekstowa dla schematu: najpierw sprawdza się zagrożenia, następnie metrykę oraz wiarygodność; przy alarmie nie wykonuje się kolejnych prób. [H5P — cztery pola porównywalności](h5p/05_05_cztery_pola_porownywalnosci.h5p) łączy klikaną infografikę, slajdy, animację i trzy pytania. Grafiki autorskie, wspólny schemat kart; import, renderowanie i niezależna recenzja neurologiczna otwarte.
