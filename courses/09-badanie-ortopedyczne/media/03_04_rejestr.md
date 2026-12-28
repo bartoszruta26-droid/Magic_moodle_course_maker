@@ -6,3 +6,5 @@
 - Autorski Mermaid w rozdziale, z opisem alternatywnym; nie wykonywano renderowania.
 
 Odczyt 28.12.2026. Bez zdjęć osób, materiałów chronionych i procedur na ludziach.
+
+- [Taylor i wsp., 1998](https://pubmed.ncbi.nlm.nih.gov/9699157/), EN, stacje D1–D2: zakres mierzonej cechy, warunki uwagi i niepewność porównania. Odczyt 29.12.2026; odsyłacz bez reprodukcji procedury lub ilustracji.

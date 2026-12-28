@@ -67,10 +67,33 @@ Oceniaj po dwa punkty za każdą kartę, cztery za obliczenia oraz cztery za met
 
 H5P zawiera abstrakcyjną numerowaną infografikę z czterema hotspotami, cztery wybierane etapy, animację 3,2 s i trzy decyzje z indywidualnym feedbackiem; wspólny autorski szablon. Alternatywa tekstowa: tabela czterech pól i karty LK1–LK6. Pakiet content-only, rzeczywiste testy renderowania, klawiatury i import Moodle pozostają otwarte.
 
+## 3.4.4. Pracownia D. Warunki poznawcze a zakres pomiaru
+
+Taylor i współautorzy [4] badali rozpoznawanie błędu położenia stawu kolanowego w zadaniach opisywanych jako otwarty i zamknięty łańcuch kinematyczny, z rozproszeniem uwagi oraz bez tego dodatkowego warunku. W zastosowanym modelu gorsze wyniki odnotowano przy rozproszeniu uwagi. Autorzy nie wykazali istotnych różnic pomiędzy typami łańcucha w tym zadaniu. Nie oznacza to, że każdy pomiar dotyczący obu typów łańcucha jest równoważny ani że można je stosować zamiennie w dowolnej rehabilitacji. Porównanie pojedynczej cechy wykonania zadania nie jest porównaniem zdrowia, bezpieczeństwa czy funkcjonowania w codziennym życiu.
+
+W pracowni zwracamy uwagę na wpływ metryki zadania: to, czy obie sytuacje miały podobny zakres, źródło danych oraz sposób przekazania instrukcji. Oceniając raport, nie zakładamy, że wynik odzwierciedla wyłącznie funkcjonowanie jednej struktury. Nie reprodukujemy procedury badania, nie mierzymy położenia stawów, nie stosujemy rozpraszania uwagi podczas wykonywania czynności ani nie projektujemy sprzętu.
+
+### Stacja D1. Sześć kart porównania
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| LK7 | Opisy zadań różnią się również warunkiem uwagi. | Zachować ten warunek; nie przypisywać różnicy wyłącznie etykiecie łańcucha. |
+| LK8 | Brak wykazanej różnicy uznano za dowód równoważności. | Rozróżnić wynik porównania i projekt badania równoważności. |
+| LK9 | Wynik błędu położenia uznano za bezpośrednią miarę siły. | Odróżnić przedmiot pomiaru i jednostki. |
+| LK10 | Raport jednego zadania przekształcono w ocenę bezpieczeństwa wszystkich ćwiczeń. | Nie wykraczać poza zbadany zakres. |
+| LK11 | Dwa wyniki powstały z odmiennych modeli; brak metryki. | Oznaczyć nieporównywalność do czasu uzyskania danych. |
+| LK12 | Różnicę w wykonaniu uznano za dowód deficytu jednej osoby. | Dane grupowe nie rozstrzygają indywidualnego stanu. |
+
+### Stacja D2. Abstrakcyjne liczby
+
+Dla symbolicznych danych A = 2, −2, 1, −1 średnia algebraiczna wynosi zero, średnia wartości bezwzględnych 1,5. Dla B = 1, 1, 1, 1 odpowiednio 1 i 1. Nie są to kąty rzeczywistych stawów ani wyniki badania [4]. Ćwiczenie pokazuje, że sposób podsumowania odchyleń zmienia znaczenie wyniku, a przeciwne odchylenia mogą znieść się w średniej. Oceniane są obliczenia oraz nazwanie jednostki, warunku i zakresu; żadnych testów na osobach. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, Classification of Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints), EN.
 2. OpenStax. [Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements), EN. [Licencja wydania](https://openstax.org/books/anatomy-and-physiology-2e/pages/preface) CC BY-NC-SA; odsyłacze bez reprodukcji ilustracji i treści.
 3. [Biomechanics of the knee during closed kinetic chain and open kinetic chain exercises](https://pubmed.ncbi.nlm.nih.gov/9565938/). Med Sci Sports Exerc. 1998. doi:10.1097/00005768-199804000-00014. EN, abstrakt badania pierwotnego; odsyłacz bez reprodukcji protokołu.
 
-Odczyt 28.12.2026. Recenzja kliniczna i dydaktyczna oraz test Moodle otwarte.
+4. Taylor RA, Marshall PH, Dunlap RD, Gable CD, Sizer PS. Knee position error detection in closed and open kinetic chain tasks during concurrent cognitive distraction. J Orthop Sports Phys Ther. 1998;28(2):81–87. doi:10.2519/jospt.1998.28.2.81. [PMID 9699157](https://pubmed.ncbi.nlm.nih.gov/9699157/), EN, abstrakt, odczyt 29.12.2026; bez reprodukcji procedury i narzędzi.
+
+Odczyt 29.12.2026. Recenzja kliniczna i dydaktyczna oraz test Moodle otwarte.
