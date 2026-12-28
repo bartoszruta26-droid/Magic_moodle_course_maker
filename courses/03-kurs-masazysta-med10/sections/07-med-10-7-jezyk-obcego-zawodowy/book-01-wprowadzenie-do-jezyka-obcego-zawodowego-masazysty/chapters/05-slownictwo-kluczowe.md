@@ -101,6 +101,38 @@ AHRQ w trzecim wydaniu podręcznika *Health Literacy Universal Precautions Toolk
 
 Na modelowej karcie zajęć jest zapis *The appointment started at 10:15 and ended at 10:45*. Trwała 30 minut. Drugi zapis to *The discomfort began two hours earlier*. Nie wynika z niego, że dyskomfort trwał dokładnie dwie godziny; nie znamy także bez wyjaśnienia punktu odniesienia słowa *earlier*. Uczestnik sporządza dwa oddzielne polskie wpisy: czas umówionej wizyty i relację o początku dyskomfortu. Po dwa punkty za kartę, cztery za obliczenie i uzasadnienie niepewności. Oceniane są wyłącznie kompetencje językowe na syntetycznych przykładach. Nie proponujemy żadnych technik masażu, ułożenia pacjenta ani zmian leczenia. H5P pozostaje powiązany.
 
+## 7. Stacja G. Słowa, które zmieniają znaczenie decyzji
+
+W zawodowym języku angielskim czasowniki modalne wyrażają między innymi możliwość, zdolność, pozwolenie, prośbę lub obowiązek. Gramatyka Cambridge [8,9] rozróżnia ich funkcje zależnie od kontekstu, zwracając uwagę, że brak obowiązku nie jest zakazem. W komunikacji z pacjentem różnica ma znaczenie praktyczne: prośba o wyjaśnienie nie jest zgodą na świadczenie, a możliwość wyboru nie jest poleceniem. Tłumaczymy sens całego zdania, nie pojedynczy wyraz. W razie niejasności należy upewnić się co do znaczenia lub zapewnić właściwe wsparcie językowe. Ćwiczenie nie ustala rzeczywistej zdolności do decyzji.
+
+| Konstrukcja | Autorski przykład po angielsku | Polski sens |
+|---|---|---|
+| can | I can read this form. | Potrafię przeczytać ten formularz. |
+| can (permission) | You can ask a question. | Możesz zadać pytanie. |
+| could (request) | Could you repeat the last sentence? | Czy możesz powtórzyć ostatnie zdanie? |
+| may (permission) | May I read the note first? | Czy mogę najpierw przeczytać notatkę? |
+| may (possibility) | The time may change. | Godzina może się zmienić. |
+| must (rule) | The model exercise must use fictional data. | Ćwiczenie modelowe musi wykorzystywać fikcyjne dane. |
+| must not | You must not include real names in the exercise. | Nie wolno wpisywać prawdziwych nazwisk do ćwiczenia. |
+| do not have to | You do not have to answer this optional question. | Nie musisz odpowiadać na to dobrowolne pytanie. |
+| would prefer | I would prefer an explanation in Polish. | Wolałbym/wolałabym wyjaśnienie po polsku. |
+| not yet | The date has not been confirmed yet. | Data nie została jeszcze potwierdzona. |
+
+### Stacja H. Sześć kart decyzji językowych
+
+| Karta | Modelowe zdanie | Klucz i wyjaśnienie |
+|---|---|---|
+| SL13 | I can listen, but I have not decided yet. | Mogę wysłuchać, ale jeszcze nie zdecydowałem/am. Zdolność słuchania nie jest zgodą. |
+| SL14 | May I see the information first? | Czy mogę najpierw zapoznać się z informacją? To prośba, nie zatwierdzenie czynności. |
+| SL15 | You do not have to answer. | Nie musisz odpowiadać. Nie oznacza zakazu odpowiedzi. |
+| SL16 | You must not use real names here. | Nie wolno tutaj używać prawdziwych nazwisk. W odróżnieniu od braku obowiązku. |
+| SL17 | The appointment may be on Thursday. | Wizyta może odbyć się w czwartek. Nie jest to potwierdzenie daty. |
+| SL18 | Could you explain the difference again? | Czy możesz jeszcze raz wyjaśnić różnicę? To prośba o wyjaśnienie, nie deklaracja niezdolności do zrozumienia. |
+
+### Stacja I. Weryfikacja tłumaczenia
+
+Jedna osoba otrzymuje zdanie, druga wybiera jedną z czterech kart: możliwość, prośba, obowiązek, zakaz. Przy zdaniu niejednoznacznym zapisuje warunek interpretacji, nie zgaduje. Obserwator sprawdza poprawność tłumaczenia oraz zachowanie negacji. W 15 modelowych zdaniach 12 zachowuje funkcję modalną, 11 negację lub jej brak, a dziewięć oba pola. Oba: 60%; co najmniej jedno: 14/15; żadnego: 1/15. To miara jakości zadania językowego, nie kompetencji do świadczeń zdrowotnych. Nie wykorzystujemy prawdziwych zgód ani dokumentacji. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Cambridge Dictionary. [Tingling](https://dictionary.cambridge.org/pl/dictionary/english/tingling), EN; znaczenie i nagrania wymowy w serwisie wydawcy, odsyłacz bez kopiowania audio.
@@ -110,6 +142,9 @@ Na modelowej karcie zajęć jest zapis *The appointment started at 10:15 and end
 5. Cambridge Dictionary. [Upright](https://dictionary.cambridge.org/dictionary/english/upright?topic=up-and-upward), EN.
 6. Cambridge Dictionary. [Supine](https://dictionary.cambridge.org/dictionary/english/supine), EN. Pozycje 4–6 odczytano 28.12.2026; odsyłacze do wydawcy, bez kopiowania nagrań lub definicji.
 7. AHRQ. [Health Literacy Universal Precautions Toolkit, wyd. 3](https://www.ahrq.gov/health-literacy/improve/precautions/index.html), EN, przegląd 01.2025, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
+
+8. Cambridge Dictionary, English Grammar Today. [Can, could or may?](https://dictionary.cambridge.org/grammar/british-grammar/can-could-or-may), EN.
+9. Cambridge Dictionary, English Grammar Today. [Must](https://dictionary.cambridge.org/grammar/british-grammar/have-to-and-must), EN; oba odczytano 28.12.2026, odsyłacze bez reprodukcji dokumentów, własne przykłady.
 
 Nie przeprowadzano testu Moodle. Cel 2500–3500 słów, dalsza rozbudowa i niezależna recenzja otwarte.
 
