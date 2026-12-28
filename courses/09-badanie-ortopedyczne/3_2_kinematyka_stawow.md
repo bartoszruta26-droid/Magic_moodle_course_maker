@@ -104,6 +104,29 @@ Dla przedziałów kolejno: 20/0,5 = 40°/s, 30/1,5 = 20°/s, −20/1 = −20°/s
 
 Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Źródło [OpenStax, §10.1](https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji. Nie rejestrujemy rzeczywistych ruchów; H5P pozostaje powiązany.
 
+## 6. Pracownia E. Przyspieszenie kątowe a warunki modelu
+
+Przyspieszenie kątowe opisuje zmianę prędkości kątowej w czasie. W modelu obrotu wokół stałej osi przy stałym przyspieszeniu obowiązuje uproszczona zależność między prędkością początkową, końcową i czasem. [OpenStax University Physics, §10.2][5] wyprowadza te zależności z założenia stałego przyspieszenia. Nie wolno zastosować uproszczenia do każdego przebiegu ruchu stawu, zwłaszcza gdy brak danych o osi, przebiegu i czasie.
+
+### Stacja E1. Rachunek modelowego obrotu
+
+Na papierowym schemacie początkowa orientacja wynosi 5°, prędkość początkowa 10°/s, a stałe przyspieszenie 6°/s². Obserwacja trwa 3 s. Prędkość końcowa = 10 + 6 × 3 = 28°/s. Przemieszczenie = 10 × 3 + 0,5 × 6 × 9 = 57°. Orientacja końcowa = 62°. Średnia prędkość 57/3 = 19°/s, zgodna ze średnią skrajnych prędkości właśnie dzięki przyjętemu założeniu.
+
+W modelu porównawczym prędkość utrzymywała się przez pierwsze dwie sekundy na 10°/s, a w trzeciej sekundzie wzrosła liniowo do 28°/s. Przemieszczenie wynosi wtedy 20 + 19 = 39°, nie 57°. Identyczne wartości początkowe, końcowe i czas nie zapewniają identycznej drogi, jeżeli zmienia się przebieg prędkości.
+
+### Stacja E2. Sześć kart decyzyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| K19 | Jednostkę °/s² zamieniono na °/s. | Oddziel przyspieszenie i prędkość. |
+| K20 | Przemieszczenie 57° nazwano orientacją końcową. | Uwzględnij początkowe 5°. |
+| K21 | Identyczna prędkość końcowa miała dowodzić identycznego ruchu. | Porównaj przebieg i założenia modelu. |
+| K22 | Z dodatniego przyspieszenia wywnioskowano dodatnią prędkość w każdej chwili. | Sprawdź również wartość początkową i konwencję. |
+| K23 | Brak danych o zmienności przyspieszenia uznano za stałość. | Nie zastępuj nieznanego przebiegu założeniem bez oznaczenia. |
+| K24 | Rachunek zastosowano do oceny obciążenia tkanki. | Odróżnij analizę kinematyczną od modelu sił i danych klinicznych. |
+
+Po dwa punkty za kartę i cztery za niezależne sprawdzenie obu obliczeń oraz założenia. Wszystkie wartości dotyczą abstrakcyjnego odcinka; nie wykonujemy pomiarów ani ruchów na osobach. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. OpenStax. Anatomy and Physiology 2e. [9.5 Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements), EN, odsyłacz do ilustracji wydawcy.
@@ -111,5 +134,8 @@ Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Źród
 
 3. OpenStax. [Fizyka dla szkół wyższych, tom 1, §2.2 Układy współrzędnych i składowe wektora](https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/2-2-uklady-wspolrzednych-i-skladowe-wektora), PL, oraz [Calculus Volume 3, §2.3 The Dot Product](https://openstax.org/books/calculus-volume-3/pages/2-3-the-dot-product), EN. Odsyłacze do matematycznych podstaw, przykłady własne.
 4. International Society of Biomechanics. [ISB recommendation on definitions of joint coordinate systems, Part II](https://media.isbweb.org/images/documents/standards/isb_jcs_part_ii.pdf), EN. Odczyt 28.12.2026, odsyłacz do standardu bez reprodukcji dokumentu.
+
+5. OpenStax. [University Physics Volume 1, §10.2 Rotation with Constant Angular Acceleration](https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration), EN, odczyt 28.12.2026; odsyłacz do źródła, przykłady własne.
+[5]: https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration
 
 Odczyt 28.12.2026. Nie reprodukowano grafik źródłowych. Cel rozbudowy 2500–3500 słów, niezależna recenzja i test Moodle otwarte.
