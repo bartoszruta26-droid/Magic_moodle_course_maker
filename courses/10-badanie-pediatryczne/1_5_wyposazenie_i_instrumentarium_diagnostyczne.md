@@ -113,6 +113,25 @@ Karta A przedstawia wynik z urządzenia o ustalonym przeznaczeniu, karta B wynik
 
 Po dwa punkty za kartę i cztery za wskazanie ograniczeń oraz zachowanie metryki. H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą tekstową.
 
+## 1.5.6. Pracownia I — antropometria, rodzaj pomiaru i metryka urządzenia
+
+W wyposażeniu pediatrycznym istotny jest sposób, w jaki mierzona wielkość została zdefiniowana. [WHO – Child Growth Monitoring: A Technical Guide][7] odróżnia wyposażenie do pomiaru długości ciała w pozycji leżącej od przyrządu do pomiaru wysokości w pozycji stojącej. [WHO Anthro Manual, wersja 3.2.2][8] wskazuje potrzebę zachowania informacji o rzeczywiście zastosowanej metodzie i kalibracji sprzętu. W standardach WHO rozróżnienie długości i wysokości uwzględnia m.in. wiek 24 miesięcy i sposób wykonania pomiaru. Nie przypisujemy automatycznej zmiany metody na podstawie wyniku liczbowego, nie wykonujemy pomiarów dzieci i nie obliczamy rozpoznania z hipotetycznych liczb. Różne programy mogą stosować odrębne zasady przeliczeń. Dane źródłowe należy zachować razem z metryką, a ewentualne przeliczenie wprowadza właściwy zespół zgodnie z odpowiednią metodą.
+
+### Stacja I1. Metryka fikcyjnego rekordu
+
+Uczestnik otrzymuje modelową kartę A z wartością 82,0 cm i potwierdzonym rodzajem pomiaru, kartę B z wartością 820 mm bez informacji o sposobie pomiaru oraz kartę C zawierającą jedynie identyfikator przyrządu. Przeliczenie jednostki wskazuje, że 820 mm = 82 cm. Nie dowodzi jednak, że karty A i B są porównywalnymi pomiarami. Nie obliczamy różnicy wzrastania, gdy nie ustalono czasu, rodzaju pomiaru i właściwych danych. Nie uruchamiamy ani nie kalibrujemy aparatury.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WD19 | Długość leżąc utożsamiono z wysokością stojąc. | Zachować faktyczny rodzaj pomiaru; nie zakładać równoważności. |
+| WD20 | Wartość w milimetrach opisana została jako centymetry. | Sprawdzić jednostkę i poprawić zapis z zachowaniem źródła. |
+| WD21 | Dwie wartości równe liczbowo mają różne lub nieznane metody. | Wskazać brak porównywalności bez innych danych. |
+| WD22 | W ewidencji jest przyrząd, ale brak aktualnego potwierdzenia jego stanu. | Odróżnić dostępność od właściwego statusu. |
+| WD23 | Nieustalony wiek zastąpiono domysłem na podstawie wysokości. | Zachować informację o niepewności wieku; nie przypisywać samodzielnie siatki odniesienia. |
+| WD24 | W modelu dziecko nie chce uczestniczyć w zadaniu. | Nie przeprowadzać próby, uszanować bezpieczeństwo i granice. |
+
+W 20 fikcyjnych wpisach 16 ma jednostkę, 13 rodzaj pomiaru, 11 obydwa pola: 55% obu, 90% przynajmniej jednego, dwa bez żadnego. To audyt dokumentacji, nie ocena wzrostu. Po dwa punkty za kartę i cztery za obliczenia oraz ograniczenia. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
+
 ## Źródła
 
 1. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities, standard 8.3][1], EN.
@@ -131,5 +150,10 @@ Po dwa punkty za kartę i cztery za wskazanie ograniczeń oraz zachowanie metryk
 6. NICE. [NG9: Bronchiolitis in children, recommendations][6], EN.
 [5]: https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics
 [6]: https://www.nice.org.uk/guidance/ng9/chapter/Recommendations
+
+7. WHO EMRO. [Child Growth Monitoring: A Technical Guide][7], EN, ryc. 10–11 i 15 u wydawcy.
+8. WHO. [WHO Anthro Manual, v3.2.2][8], EN, s. 11 PDF.
+[7]: https://www.emro.who.int/images/stories/nutrition/Child-growth-monitoring-a-technical-guide.pdf#page=20
+[8]: https://www.who.int/docs/default-source/child-growth/child-growth-standards/software/anthro-pc-manual-v322.pdf#page=11
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
