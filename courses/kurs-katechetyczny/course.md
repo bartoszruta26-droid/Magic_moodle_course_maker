@@ -3757,8 +3757,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/61_08_cztery_pola_modlitwy_wiary.h5p)
 
 #### 61.9. Włożenie rąk i namaszczenie
-- Plik: `61_09_wlozenie_rak_i_namaszczenie.md`
-- Status: do opracowania
+- Plik: [61_09_wlozenie_rak_i_namaszczenie.md](61_09_wlozenie_rak_i_namaszczenie.md)
+- Status: szkic praktyczny, 6 kart, 2 pracownie, Mermaid, źródła; rozbudowa i recenzja otwarte.
+- [H5P do pilotażu](h5p/61_09_cztery_pola_znaku_i_troski.h5p)
 
 #### 61.10. Namaszczenie a nadzieja uzdrowienia
 - Plik: `61_10_namaszczenie_a_nadzieja_uzdrowienia.md`
