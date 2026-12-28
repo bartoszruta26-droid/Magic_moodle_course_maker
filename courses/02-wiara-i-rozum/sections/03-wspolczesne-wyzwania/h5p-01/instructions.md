@@ -148,3 +148,24 @@ W dodatkowym modelu ktoś sprawdza poprawność tylko pierwszego pytania i oznac
 Przykładowy wpis w macierzy: identyfikator pytania, oczekiwana odpowiedź, oczekiwana treść feedbacku, używana metoda nawigacji, status wykonania, wynik i identyfikator dowodu. To propozycja struktury testu, nie gotowy raport z jego wykonania. Nie trzeba rejestrować danych osobowych studentów; przewidziane są jedynie konta i dane syntetyczne w odrębnym środowisku testowym, jeśli jego użycie zostanie zatwierdzone.
 
 Ocena pracowni: po dwa punkty za każdą kartę, cztery za prawidłową arytmetykę karty N oraz cztery za odróżnienie planu od wykonania. Wszystkie trzy pakiety H5P pozostają bez zmian, a te nowe karty służą przygotowaniu późniejszego pilotażu i niezależnej recenzji. Źródła odczytano 27.12.2026.
+
+## Pracownia pilotażowa V — czytelność treści po powiększeniu
+
+W pracowni przygotowujemy przyszły test H5P na wąskim ekranie. W [WCAG 2.2, 1.4.10 Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) i [1.4.4 Resize Text](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html) opisano dwa różne wymagania: dopasowanie treści do dostępnego obszaru i możliwość powiększenia tekstu bez utracenia informacji lub funkcji. Dla tekstu czytanego poziomo istotna jest szerokość odpowiadająca 320 pikselom CSS; elementy wymagające układu dwuwymiarowego mogą stanowić wyjątek. Nie rozciągamy tego wyjątku na wszystkie pytania lub instrukcje. Drugie kryterium odnosi się do powiększenia tekstu do 200%, z określonymi wyjątkami. Nie wyciągamy wniosku o pełnej dostępności z jednego testu.
+
+### Stacja Q. Karta odbioru widoku telefonu i komputera
+
+Przygotuj trzy modelowe widoki: domyślny, tekst powiększony do 200%, szerokość równoważna 320 CSS px. W każdym zanotuj, czy da się przeczytać pytanie, wybrać odpowiedź i znaleźć uzasadnienie. Oddziel przypadek czytelnej planszy astronomicznej, która wymaga osobnego obszaru przewijania, od sytuacji, w której cała strona wymaga przewijania w dwóch osiach. Zachowaj tekstową alternatywę z wartościami i jednostkami. Nie wprowadzaj rzeczywistych zmian do serwera.
+
+| Karta | Modelowy problem | Warunek odbioru |
+|---|---|---|
+| HP25 | Po powiększeniu objaśnienie wychodzi poza okno. | Sprawdzić zawijanie i możliwość przeczytania całości. |
+| HP26 | Wąski widok ukrywa przycisk sprawdzenia. | Zachować funkcję i dostępną nawigację. |
+| HP27 | Wykres wymaga dwóch osi przewijania. | Ocenić jego rzeczywistą konieczność oraz równoważną tabelę; osobno sprawdzić resztę strony. |
+| HP28 | Zmieniła się kolejność kolumn na telefonie. | Sprawdzić sens i kolejność odczytu, nie sam identyczny wygląd. |
+| HP29 | Etykieta widoczna tylko częściowo. | Sprawdzić, czy pełna treść oraz sposób jej odczytu są dostępne. |
+| HP30 | Wykonano próbę w jednym widoku, zaliczono wszystkie. | Zapisać wykonany wariant, pozostałe oznaczyć jako oczekujące. |
+
+### Stacja R. Matryca zakresu testu
+
+Trzy fikcyjne warianty widoku i cztery funkcje dają 12 odrębnych komórek kontrolnych. Jeśli wykonano 7, a 6 z nich spełnia warunek, zasięg testu wynosi 7/12, wynik wśród wykonanych 6/7. Pozostałe pięć pozostaje niezweryfikowane. Nie przedstawiamy tych liczb jako wyników prawdziwego renderera. Właściwy pilotaż pozostaje otwarty, wszystkie pakiety i istniejące warunki ocen niezmienione. Źródła W3C WAI odczytano 28.12.2026.
