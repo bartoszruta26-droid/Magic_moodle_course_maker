@@ -127,6 +127,36 @@ W modelu porównawczym prędkość utrzymywała się przez pierwsze dwie sekundy
 
 Po dwa punkty za kartę i cztery za niezależne sprawdzenie obu obliczeń oraz założenia. Wszystkie wartości dotyczą abstrakcyjnego odcinka; nie wykonujemy pomiarów ani ruchów na osobach. H5P pozostaje powiązany.
 
+## 7. Pracownia F. Zawijanie kąta i niejednoznaczność przebiegu
+
+W płaskim modelu z określoną osią kąt 350° i kąt −10° opisują ten sam kierunek, jeśli konwencja dopuszcza pełny obrót 360°. Kąty o wspólnym ramieniu końcowym różnią się całkowitą wielokrotnością pełnego obrotu [6]. W cyfrowym zapisie orientacji przeskok na granicy przedziału (np. 0°–360°) może wyglądać na wielką zmianę, chociaż abstrakcyjny odcinek przemieścił się o mały kąt. Odtworzenie ciągłości zapisu wymaga założeń o możliwych zmianach między próbkami; nie pozwala odzyskać dowolnego nieobserwowanego przebiegu. Przykładową wielkością techniczną jest operacja *unwrap*, opisana w dokumentacji NumPy [7]. Nie jest to metoda klinicznej oceny stawu ani instrukcja modyfikacji danych medycznych.
+
+### Stacja F1. Cztery próbki, dwie reprezentacje
+
+| Czas [s] | Zapis w przedziale od 0° do poniżej 360° | Jedna możliwa ciągła reprezentacja [°] |
+|---:|---:|---:|
+| 0 | 340 | 340 |
+| 1 | 355 | 355 |
+| 2 | 10 | 370 |
+| 3 | 25 | 385 |
+
+Jeśli model zakłada, że pomiędzy zapisami bezwzględna zmiana kąta jest mniejsza niż 180°, przyrosty wynoszą +15°, +15°, +15°. Przemieszczenie całkowite to 45°, średnia 15°/s, a nie (25−340)/3 = −105°/s. Założenie dotyczy modelu obracającego się odcinka; nie stanowi dowodu, że jego rzeczywisty nieobserwowany tor był jednostajny. Przy innej możliwości ruchu między próbkami także −345° może łączyć 355° i 10°. Brak gęstych danych nie pozwala odróżnić takich trajektorii automatycznie.
+
+Porównaj również model z dwiema próbkami 10° i 190°. Najkrótsze podpisane zmiany +180° oraz −180° są równoważne co do długości; bez dodatkowej informacji nie wybieramy kierunku. W ćwiczeniu nie wykonuje się pełnych obrotów na osobach, ruchów stawów ani nagrań.
+
+### Stacja F2. Sześć kart decyzyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| K25 | 350° i −10° uznano za różne kierunki. | Sprawdzić modulo 360° i konwencję. |
+| K26 | Przejście 355° → 10° zapisano jako −345° bez podania założenia. | Zachować pomiar; rozważyć możliwe +15° przy określonym modelu. |
+| K27 | Automatyczną korektę nazwano odzyskanym rzeczywistym torem. | Oddzielić reprezentację od nieobserwowanego przebiegu. |
+| K28 | Odcinek zorientowany 10° → 190° przypisano jednoznacznie zwrotowi dodatniemu. | Rozpoznać niejednoznaczność przy 180°. |
+| K29 | Dane w stopniach przeliczono algorytmem z okresem 2π bez konwersji. | Zachować spójność jednostek i okresu. |
+| K30 | Przykład geometryczny opisano jako zmierzony zakres ruchu pacjenta. | Sprostować pochodzenie; to wyłącznie model. |
+
+Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie niejednoznaczności. Prowadzący sprawdza poprawność przyrostów oraz wyraźne oznaczenie warunków, a nie tylko zgodność wyniku liczbowego. Wszystkie dane są syntetyczne. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. OpenStax. Anatomy and Physiology 2e. [9.5 Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements), EN, odsyłacz do ilustracji wydawcy.
@@ -137,5 +167,8 @@ Po dwa punkty za kartę i cztery za niezależne sprawdzenie obu obliczeń oraz z
 
 5. OpenStax. [University Physics Volume 1, §10.2 Rotation with Constant Angular Acceleration](https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration), EN, odczyt 28.12.2026; odsyłacz do źródła, przykłady własne.
 [5]: https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration
+
+6. OpenStax. [Algebra and Trigonometry 2e, §7.1 Angles](https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-1-angles), EN; matematyczne znaczenie pełnego obrotu i kątów współkońcowych.
+7. NumPy. [Dokumentacja funkcji unwrap](https://numpy.org/doc/stable/reference/generated/numpy.unwrap.html?highlight=integer), EN; przykład opisu okresu i założeń przekształcenia. Oba źródła odczytano 28.12.2026; odsyłacze bez reprodukcji dokumentów, własne rachunki.
 
 Odczyt 28.12.2026. Nie reprodukowano grafik źródłowych. Cel rozbudowy 2500–3500 słów, niezależna recenzja i test Moodle otwarte.
