@@ -69,3 +69,26 @@ Dla fikcyjnego konta T1 zapisano trzy próby z rezultatami 4/10, 7/10, 10/10; dl
 [W3C WCAG 2.1, 4.1.3 – Status Messages](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html) omawia dostępność komunikatów o wyniku działania, które nie przejmują fokusu. W przyszłym pilotażu sprawdzamy, czy po wyborze odpowiedzi użytkownik klawiatury i czytnika ekranu może odczytać uzasadnienie bez zbędnych zmian kontekstu. Zapisujemy dokładny tekst, stan fokusu i zaobserwowany wynik; nie zakładamy, że wszystkie komunikaty w H5P działają tak samo. Dodatkowo sprawdzamy odrębne wyniki obu pakietów, przegląd podsumowania i możliwość powrotu do tekstowej alternatywy. Każdy punkt pozostaje PENDING, dopóki rzeczywiście nie zostanie wykonany w autoryzowanym środowisku testowym.
 
 Odsyłacze EN odczytano 28.12.2026. Arkusz nie zmienia konfiguracji, biblioteki ani treści obu H5P. Recenzja dydaktyczna i pilotaż otwarte.
+
+## Warsztat: dotyk, fokus i czytelność interaktywnej mapy
+
+W mapie cztery aktywne punkty mają ułatwiać wybór zagadnienia, ale sam wygląd infografiki nie przesądza o dostępności obszaru aktywnego. Obszar reagujący na dotyk może być większy albo mniejszy niż narysowana ikona. [W3C WCAG 2.2, 2.5.8](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html) ustanawia dla rozpatrywanych celów wskaźnikowych minimum 24 × 24 piksele CSS, z określonymi wyjątkami, między innymi dla odpowiednio rozmieszczonych mniejszych celów. Dla tej mapy przyjmujemy dodatkowy, praktyczny cel projektowy 44 × 44 piksele CSS, nie przedstawiając go jako bezwyjątkowego minimum poziomu AA. [W3C WCAG 2.2, 2.4.11](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html) dotyczy sytuacji, w której element z fokusem klawiatury nie może zostać całkowicie ukryty przez treść autora; nawet częściowe zasłonięcie warto poprawić.
+
+### Stacja C. Model pomiaru interakcji
+
+Zespół otrzymuje makietę bez danych użytkownika. Przy szerokości 320 pikseli CSS przewiduje cztery punkty o rozmiarach 20 × 20, 24 × 24, 32 × 30 i 44 × 44. Trzy mają oba wymiary co najmniej 24. Dla pierwszego trzeba odrębnie sprawdzić, czy zachodzi dopuszczalny wyjątek; na podstawie samych wymiarów nie rozstrzygamy zgodności całego interfejsu. Jeden spełnia dodatkowy cel 44 × 44. Zapis 3/4 i 1/4 dotyczy wymiarów fikcyjnej makiety, a nie rzeczywiście zmierzonych elementów H5P.
+
+| Karta | Modelowy problem | Oczekiwane rozwiązanie |
+|---|---|---|
+| Q7 | Ikona 16 × 16, klikalne pole 44 × 44 | Sprawdź faktyczny obszar interakcji, nie tylko grafikę. |
+| Q8 | Dwa obszary 20 × 20 o środkach 18 pikseli od siebie | Okręgi o średnicy 24 nakładają się. Nie uzasadniaj wyjątku wystarczającym odstępem. |
+| Q9 | Po powiększeniu belka nawigacji całkowicie zakrywa przycisk z fokusem | Zarejestruj problem i zaplanuj korektę; nie uznawaj testu za zaliczony. |
+| Q10 | Ten sam element jest częściowo zasłonięty | Oceń rzeczywistą widoczność, uwzględnij poziom kryterium i popraw ergonomię. |
+| Q11 | Dotknięcie pola otwiera nieoczekiwane sąsiednie pole | Przygotuj powtarzalny scenariusz na małym ekranie, sprawdź obszary i odstępy. |
+| Q12 | Opisy dostępne wyłącznie w animacji | Zapewnij równoważny tekst, a następnie sprawdź dostępność odtwarzacza. |
+
+### Rejestr przyszłego pilotażu
+
+Zapisz środowisko, wersję pakietu, rozmiar okna w pikselach CSS, rodzaj wejścia, oczekiwanie i zaobserwowany wynik. Dla każdego nieudanego kroku oddziel charakterystykę odtwarzacza od projektu treści. Po poprawce powtórz dokładnie tę samą próbę, następnie sprawdź pozostałe punkty mapy. Ćwiczenie nie wymaga zmiany skali ocen ani publikowania danych studentów. Oba H5P pozostają bez zmian, a rzeczywisty pilotaż ma status PENDING.
+
+Źródła W3C w języku EN, odczyt 28.12.2026, odsyłacze bez kopiowania dokumentacji. 
