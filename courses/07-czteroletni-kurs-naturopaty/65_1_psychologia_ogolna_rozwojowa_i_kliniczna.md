@@ -90,6 +90,27 @@ Zaproponuj dwa pytania formacyjne dotyczące neutralnych pojęć, z odpowiedzią
 
 [H5P: cztery pola uczenia się](h5p/65_01_cztery_pola_uczenia_sie.h5p) — numerowana klikalna plansza, cztery wybierane etapy, GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: obie tabele. Ilustracje abstrakcyjne, bez danych osób. Pakiet content-only, renderowanie oraz import wymagają pilotażu.
 
+## 6b. Pracownia V – odstęp między powtórkami i termin późniejszej oceny
+
+W badaniu Cepedy i wsp. [7] ponad 1350 osób uczyło się zestawu informacji, a powtórka i późniejsza ocena odbywały się po różnych odstępach czasu. Związek odstępu pomiędzy sesjami z późniejszym odtworzeniem nie był prostą linią: dłuższy odstęp pomagał do pewnego zakresu, potem wyniki słabły. Najkorzystniejszy odstęp zależał od terminu końcowej oceny. Nie istnieje zatem podstawa do jednego sztywnego harmonogramu powtórek dla każdej osoby i każdego materiału. W badaniach nad uczeniem języka Karpicke i Roediger [8] wskazali, że pojedyncza poprawna odpowiedź może nie zapewnić trwałego zachowania wiadomości. W planowaniu dydaktyki można przewidzieć powtarzalne, dobrowolne zadania z wyjaśnieniami. Nie jest to terapia pamięci, test poznawczy ani ocena zdolności uczestników.
+
+### Stacja Va. Dwie osie czasu
+
+Rozpatrz modelową jednostkę nauki na syntetycznej osi dni. W wariancie A powtórkę zaplanowano na drugi dzień po pierwszej sesji, a ocenę po kolejnych siedmiu dniach: łącznie dziewięć dni. W wariancie B powtórka przypada po pięciu dniach, a ocena po kolejnych 14 dniach: łącznie 19 dni. Nie porównujemy automatycznie tych wariantów jako eksperymentu, ponieważ różnią się dwoma odstępami. Żadna liczba nie stanowi zalecenia klinicznego.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PS13 | Dłuższy odstęp uznano za zawsze korzystniejszy. | Rozpoznać ograniczenia wyniku i zależność od terminu oceny. |
+| PS14 | Czas między powtórkami pomylono z czasem od powtórki do oceny. | Narysować odrębne przedziały. |
+| PS15 | Jedną poprawną odpowiedź nazwano dowodem trwałego uczenia się. | Odróżnić wynik bieżący od późniejszego. |
+| PS16 | W dwóch wariantach równocześnie zmieniono materiał i odstęp. | Nie przypisywać różnicy wyłącznie jednemu czynnikowi. |
+| PS17 | Wynik edukacyjny uznano za rozpoznanie zaburzenia pamięci. | Zachować zakres dydaktyczny. |
+| PS18 | Osobie narzucono identyczny harmonogram pomimo zgłoszonej bariery. | Uwzględnić dostępność i dobrowolność. |
+
+### Stacja Vb. Projekt materiału
+
+Uczestnik przygotowuje neutralną instrukcję powtórki z krótką odpowiedzią i objaśnieniem, wskazuje osobno miejsce oraz termin przywołania wiedzy. Nie przeprowadza badania ludzi i nie ocenia ich pamięci. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Mental health: strengthening our response. [WHO](https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response).
@@ -99,5 +120,8 @@ Zaproponuj dwa pytania formacyjne dotyczące neutralnych pojęć, z odpowiedzią
 
 5. OpenStax. [Psychology 2e, 8.1 How Memory Functions](https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions), EN; licencja książki CC BY-NC-SA zgodnie z [przedmową](https://openstax.org/books/psychology-2e/pages/preface), odsyłacz bez reprodukcji.
 6. Roediger HL, Karpicke JD. Test-enhanced learning: taking memory tests improves long-term retention. Psychol Sci. 2006;17(3):249–255. doi:10.1111/j.1467-9280.2006.01693.x. [PubMed](https://pubmed.ncbi.nlm.nih.gov/16507066/), EN, abstrakt badania. Odczyt 28.12.2026; odsyłacz bez reprodukcji publikacji.
+
+7. Cepeda NJ, Vul E, Rohrer D, Wixted JT, Pashler H. Spacing effects in learning: a temporal ridgeline of optimal retention. Psychol Sci. 2008;19(11):1095–1102. doi:10.1111/j.1467-9280.2008.02209.x. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19076480/), EN, abstrakt.
+8. Karpicke JD, Roediger HL. The critical importance of retrieval for learning. Science. 2008;319:966–968. doi:10.1126/science.1152408. [PubMed](https://pubmed.ncbi.nlm.nih.gov/18276894/), EN, abstrakt. Odczyt 28.12.2026, odsyłacze bez reprodukcji zadań i pełnych publikacji.
 
 Źródła sprawdzono 24 i 28.12.2026. Recenzja i próba importu Moodle pozostają otwarte.
