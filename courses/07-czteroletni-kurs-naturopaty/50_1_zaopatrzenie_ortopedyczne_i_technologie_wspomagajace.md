@@ -103,6 +103,32 @@ Wytyczne WHO dotyczące zaopatrzenia w wózki z 2023 r., część 3.1, opisują 
 
 W 16 modelowych kartach 12 wskazuje termin lub warunek ponownej kontroli, 10 odpowiedzialną rolę, osiem oba. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt planu dokumentacyjnego, nie ocena bezpieczeństwa urządzenia. Nie przeprowadzamy rzeczywistych transferów, napraw ani regulacji. [H5P: cztery etapy zaopatrzenia](h5p/50_01_cztery_etapy_zaopatrzenia.h5p) — hotspoty, cztery obrazy etapów, autorski GIF 3,2 s i trzy zadania z merytoryczną informacją zwrotną. Alternatywa: tabela. Pakiet content-only, render i Moodle otwarte.
 
+## 9. Stacja VI. Dostęp do technologii a rzeczywiste uczestnictwo
+
+Raport WHO i UNICEF *Global report on assistive technology* (2022) przedstawia dostęp do technologii wspomagających jako zagadnienie złożone, obejmujące dostępność produktów, ich koszt, odpowiednie usługi oraz kompetentny personel [5]. Informacja, że dany wyrób istnieje na rynku albo jest dostępny w katalogu, nie mówi jeszcze, czy konkretna osoba może go uzyskać i bezpiecznie używać. W materiale WHO dotyczącym technologii wspomagających wskazano także bariery dostępu fizycznego, ograniczony asortyment, trudności organizacyjne i nierówności społeczne [6]. Nie przenosimy danych globalnych bezpośrednio na konkretnego użytkownika albo polski wykaz refundacyjny.
+
+### Stacja VI A. Rejestr barier, bez obietnicy zaopatrzenia
+
+| Bariera | Właściwe pytanie do modelowego dokumentu |
+|---|---|
+| Informacyjna | Czy osoba wie, gdzie uzyskać aktualną informację? |
+| Organizacyjna | Czy może dotrzeć do właściwego specjalisty i na kontrolę? |
+| Ekonomiczna | Czy uzyskała potwierdzoną informację o kosztach i możliwym wsparciu? |
+| Techniczna | Czy ma dostęp do dopasowania, szkolenia i serwisu? |
+
+### Stacja VI B. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ZO13 | Wybrany produkt jest w katalogu, ale brak odpowiedniego serwisu w regionie. | Rozdzielić dostępność produktu i dostęp do usługi. |
+| ZO14 | Osoba odmawia zakupu z powodu kosztu, wpisano brak motywacji. | Odnotować konkretną barierę, nie oceniać osoby. |
+| ZO15 | Funkcjonalny cel jest możliwy tylko przy dostępnym transporcie. | Ująć środowisko w planie, nie wybierać sprzętu bez oceny. |
+| ZO16 | Opis refundacji pochodzi ze starego wydruku. | Sprawdzić aktualną oficjalną informację, nie obiecywać kwoty. |
+| ZO17 | Użytkownik zgłasza inną potrzebę niż osoba towarzysząca. | Zachować jego własny cel i ustalić właściwe wsparcie. |
+| ZO18 | Fikcyjna karta opisuje sytuację nagłego zagrożenia. | W sytuacji faktycznej natychmiast wezwać pomoc 112; nie wykonywać prób z urządzeniem. |
+
+**Rachunek:** w modelowych 20 zgłoszeniach 12 osób otrzymało informację o produkcie, 9 o serwisie, a 7 obie. To odpowiednio 60%, 45% i 35%; co najmniej jedną informację otrzymało 14 osób (70%). Nie mierzymy zaspokojenia potrzeb ani skuteczności produktu. Materiał WHO udostępnia też wersje językowe chińską, japońską, koreańską i rumuńską, które można porównać, korzystając z odsyłaczy wydawcy; nie kopiujemy tłumaczeń. Ćwiczenie korzysta wyłącznie z fikcyjnych danych i zachowanego H5P.
+
 ## Bibliografia
 
 1. World Health Organization. Wheelchair provision guidelines. Geneva: WHO; 2023. https://www.who.int/publications/i/item/9789240074521
@@ -110,5 +136,8 @@ W 16 modelowych kartach 12 wskazuje termin lub warunek ponownej kontroli, 10 odp
 3. Narodowy Fundusz Zdrowia. Zaopatrzenie w wyroby medyczne [Internet; dostęp 2026-12-23]. https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/zaopatrzenie-w-wyroby-medyczne/
 
 4. WHO. [Wheelchair provision guidelines, §3.1, Figure 4](https://iris.who.int/bitstream/handle/10665/368493/9789240074521-eng.pdf?sequence=1#page=48), EN, odczyt 28.12.2026. Odsyłacz do źródła, bez reprodukcji jego ilustracji.
+
+5. WHO, UNICEF. [Global report on assistive technology](https://www.who.int/publications/i/item/9789240049451). 2022, EN, dostępne także tłumaczenia u wydawcy. ISBN 9789240049451.
+6. WHO. [Assistive technology – fact sheet](https://www.who.int/news-room/fact-sheets/detail/assistive-technology), EN, bariery dostępu. Odczyt obu 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 **Status:** praktyczne wprowadzenie do modułu. Przed wykorzystaniem konieczna niezależna weryfikacja kliniczna, techniczna i prawna, w tym aktualnych zasad zaopatrzenia, oraz pilotaż Moodle. Diagram posiada tekstową alternatywę; nie potwierdzono renderowania.
