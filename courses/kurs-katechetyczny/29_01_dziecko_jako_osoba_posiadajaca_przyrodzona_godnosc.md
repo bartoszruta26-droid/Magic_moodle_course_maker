@@ -137,6 +137,34 @@ W 16 modelowych instrukcjach 12 ma wspólne kryterium merytoryczne, 11 równowa�
 
 [8]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.index.html
 
+## 9. Pracownia G. Godność dziecka, odpoczynek i uczestnictwo
+
+W [Konwencji o prawach dziecka, art. 31][9] uznano znaczenie odpoczynku, czasu wolnego, zabawy odpowiedniej do wieku oraz udziału w życiu kulturalnym. Jest to perspektywa praw dziecka, odrębna od nauczania doktrynalnego. [Amoris laetitia, nr 275–278][10] omawia wychowanie w rodzinie w powiązaniu z rozwojem cierpliwości, relacji społecznych oraz umiejętnym korzystaniem z nowych technologii. Nie jest to nakaz wypełnienia całego czasu dziecka obowiązkami. Z perspektywy katechetycznej nie należy traktować odpoczynku jako nagrody za deklaracje religijne ani uzależniać możliwości udziału we wspólnocie od publicznego świadectwa.
+
+### Stacja G1. Projekt dostępnego spotkania
+
+Fikcyjna grupa ma 50 minut na zajęcia po długim dniu. Prowadzący planuje trzy części: wspólną lekturę, możliwość indywidualnej refleksji i pracę twórczą; przewiduje także możliwość przerwy i alternatywnej formy odpowiedzi. Uczestnik proponuje plan, który zachowuje cel merytoryczny, nie wymaga ciągłego siedzenia lub aktywności przed ekranem ani nie przypisuje zmęczeniu duchowej winy. W modelu 12 minut przeznaczono na pierwszy element, 10 na drugi, 18 na trzeci oraz 10 na przerwę i przejścia: łącznie 50 minut. To przykład organizacyjny, nie uniwersalny wymóg dotyczący długości zajęć dzieci.
+
+| Pole | Pytanie do organizatora |
+|---|---|
+| Cel | Czy zadanie pozwala rzeczywiście zrozumieć omawianą treść? |
+| Czas | Czy istnieje możliwość odpoczynku lub zmiany formy? |
+| Warunki | Czy udział nie zależy od publicznego ujawnienia sytuacji rodzinnej? |
+| Wysłuchanie | Czy uczestnik może zgłosić trudność bez upokorzenia? |
+
+### Stacja G2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| GD25 | Prowadzący odbiera przerwę każdemu, kto nie udzieli oczekiwanej odpowiedzi religijnej. | Nie uzależniać odpoczynku od deklaracji wiary; zmienić organizację zajęć. |
+| GD26 | Uczestnik zgłasza zmęczenie, które zinterpretowano jako złą wolę. | Uznać zgłoszenie potrzeby; nie oceniać życia duchowego. |
+| GD27 | Jedyną formą udziału jest szybka odpowiedź w aplikacji. | Zapewnić równoważny sposób bez presji czasu. |
+| GD28 | Dziecko proponuje twórczą prezentację zamiast głośnej wypowiedzi. | Ocenić zgodność z celem, a nie jednolitość formy. |
+| GD29 | Nie zapewniono przerwy mimo zmiany warunków spotkania. | Dostosować plan z uwzględnieniem bezpieczeństwa i potrzeb. |
+| GD30 | Osoba odmawia udziału w osobistym świadectwie. | Uszanować decyzję i umożliwić fikcyjny przykład. |
+
+Po dwa punkty za kartę i cztery za uzasadnienie planu. Oceniamy sposób organizacji przez dorosłego, nie wartość dziecka. Dotychczasowy H5P pozostaje powiązany; tabela stanowi dostępne uzupełnienie tekstowe.
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego. [Godność osoby ludzkiej, nr 1700](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one.html), EN.
@@ -151,5 +179,10 @@ W 16 modelowych instrukcjach 12 ma wspólne kryterium merytoryczne, 11 równowa�
 [3]: https://www.ohchr.org/sites/default/files/crc.pdf
 
 8. Katechizm Kościoła Katolickiego. [Equality and differences among men][8], nr 1934–1935, EN; odsyłacz do oficjalnego źródła.
+
+9. ONZ/OHCHR. [Convention on the Rights of the Child, art. 31][9], EN.
+10. Franciszek. [Amoris laetitia, nr 275–278][10], PL.
+[9]: https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=9
+[10]: https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
 
 Odczytano 27–28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.
