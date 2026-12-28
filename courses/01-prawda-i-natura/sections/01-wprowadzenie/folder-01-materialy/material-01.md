@@ -81,6 +81,27 @@ Fikcyjna biblioteka ma 10 miejsc na zajęcia. W wariancie A osiem osób może uc
 
 Każdy uczestnik wskazuje w jednej karcie trzy aspekty dobra wspólnego, uzasadnia propozycję i wskazuje potencjalne ryzyko. Za każde poprawne rozróżnienie przyznaje się dwa punkty, odrębne dwa za podanie granicy wiedzy. Wniosek nie stanowi orzeczenia o rzeczywistym sporze. [Interaktywny H5P – sześć decyzji prawa naturalnego](../h5p-01/szesc_decyzji_prawa_naturalnego.h5p) może służyć powtórzeniu analizy faktu, normy i działania. Zawiera planszę z hotspotami, cztery wybierane etapy, animację 3,2 s i sześć pytań; alternatywa tekstowa: tabela. Pakiet odczytany, render i Moodle otwarte; nie jest aktualizowanym PDF.
 
+## 7. Pracownia III. Roztropność i sprawiedliwość w wyborze konkretnego środka
+
+W KKK 1806–1807 roztropność i sprawiedliwość opisano jako cnoty kardynalne o odrębnych, współdziałających funkcjach. Roztropność pomaga rozpoznać dobro w danej sytuacji i dobrać właściwy środek. Nie jest przebiegłością nastawioną na własną korzyść. Sprawiedliwość kieruje wolę ku temu, co należne Bogu i bliźniemu, w tym ku respektowaniu praw osoby. Franciszek w audiencji z 3 kwietnia 2024 r. przedstawia sprawiedliwość również jako cnotę społeczną związaną z godnością wszystkich ludzi. W warsztacie stosujemy te zasady do fikcyjnych decyzji, nie ustalamy osobistej winy, nie przypisujemy sobie władzy nad uczestnikiem i nie zastępujemy obowiązującego prawa własną oceną.
+
+### Stacja I. Decyzja pod presją czasu
+
+Fikcyjna organizacja ma do dyspozycji budżet 120 jednostek i dwa udokumentowane zobowiązania: 70 oraz 30. Pozostaje 20 jednostek. Pojawia się dodatkowa, niepotwierdzona prośba o środki. Zadanie nie polega na przydzieleniu pieniędzy najszybciej, ale na rozróżnieniu już potwierdzonych zobowiązań, potrzeb wymagających wyjaśnienia i zakresu odpowiedzialności. Nie podejmujemy żadnych rzeczywistych transakcji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PN17 | Pospieszna decyzja ma zastąpić sprawdzenie źródła. | Zatrzymać nieuzasadnione rozstrzygnięcie i uzyskać potrzebne dane. |
+| PN18 | Korzyść organizatora uznano za jedyne kryterium dobra. | Rozważyć konsekwencje i to, co należne zainteresowanym. |
+| PN19 | Wątpliwość co do uprawnień ma zostać ukryta. | Zachować przejrzystość odpowiedzialności. |
+| PN20 | Dobrze udokumentowana potrzeba wymaga dostosowania formy pomocy. | Rozważyć uczciwy i wykonalny sposób, bez poniżania osoby. |
+| PN21 | Rozbieżne relacje uznano za dowód nieuczciwości jednej osoby. | Nie orzekać bez podstaw; pozostawić możliwość wyjaśnienia. |
+| PN22 | W budżecie pominięto istniejące zobowiązanie. | Uzupełnić fakty przed decyzją, a nie usprawiedliwiać jej później. |
+
+### Stacja J. Sprawdzanie jakości uzasadnienia
+
+Uczestnik wskazuje dobrą alternatywę i ograniczenie wiedzy dla dwóch kart. Odróżnia sprawność organizacyjną od sprawiedliwości oraz ostrożność od unikania odpowiedzialności. Punkty dydaktyczne oceniają argumentację, nie cnotę konkretnego człowieka. Nie zmieniamy konfiguracji ocen ani wcześniejszego PDF. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 [Katechizm Kościoła Katolickiego, 1954–1960 – prawo naturalne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html)
@@ -93,4 +114,6 @@ Każdy uczestnik wskazuje w jednej karcie trzy aspekty dobra wspólnego, uzasadn
 
 [KKK 1906–1909 – dobro wspólne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html), EN; [Franciszek, Fratelli tutti 115–116](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
-Pierwotne źródła sprawdzono 24.12.2026. Materiał autorski, niezależna recenzja i próba importu Moodle pozostają otwarte.
+[KKK 1806–1807 – cnoty ludzkie](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN; [Franciszek, katecheza o sprawiedliwości, 3.04.2024](https://www.vatican.va/content/francesco/en/audiences/2024/documents/20240403-udienza-generale.html), EN. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+Pierwotne źródła sprawdzono 24 i 28.12.2026. Materiał autorski, niezależna recenzja i próba importu Moodle pozostają otwarte.
