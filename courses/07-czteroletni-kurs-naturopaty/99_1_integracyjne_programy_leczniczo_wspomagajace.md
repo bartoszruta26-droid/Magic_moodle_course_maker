@@ -166,6 +166,27 @@ W fikcyjnych materiałach rozróżniamy cel osoby, miarę używaną w badaniu, r
 
 W neutralnym modelu organizacyjnym 12/20 osób potwierdziło wykonanie celu, a 18/20 wypełniło ankietę. Są to odpowiednio 60% i 90%, opisujące odrębne wyniki. Nie wolno przedstawiać 90% jako odsetka osiągnięcia celu. Uczestnik zapisuje miarę, mianownik, okres oraz ograniczenie. Ocena (8 pkt): po dwa punkty za te cztery pola. Nie wykonujemy badań ani nie wprowadzamy metod lub produktów. H5P pozostaje powiązany.
 
+## 11. Pracownia ósma: pośredniość dowodów i obciążenie uczestnika
+
+Cochrane w rozdz. 14 [12] wyróżnia źródła pośredniości dotyczące populacji, interwencji, porównania i punktów końcowych. Dobre badanie może nie odpowiadać bezpośrednio na konkretne pytanie: warunki specjalistycznego ośrodka nie muszą odpowiadać środowisku innej usługi, a porównanie z nieadekwatną alternatywą może zmieniać znaczenie wyniku. Nie ocenia się pewności dowodów na podstawie samej liczby publikacji. Ocena GRADE dotyczy całego zasobu dowodów dla określonego wyniku, wymaga uzasadnienia i nie jest prostym sumowaniem rozbieżności.
+
+Cochrane w rozdz. 19 [13] rozróżnia niekorzystne zdarzenie od możliwego skutku przyczynowego działania. W analizie należy uwzględniać sposób zbierania informacji o szkodach. Brak danych, zerowa liczba zgłoszeń i potwierdzony brak zdarzeń to odmienne statusy. W ćwiczeniu nie wykonujemy działań zdrowotnych, nie kupujemy produktów i nie dokonujemy oceny indywidualnej. Pracujemy na neutralnych opisach usług organizacyjnych.
+
+### Stacja H1. Porównanie pytania z dostępnym dowodem
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| IP19 | Raport obejmuje wyłącznie uczestników jednego specjalistycznego ośrodka. | Oznaczyć ograniczenie przenoszenia wyniku do innego środowiska. |
+| IP20 | Program w badaniu i proponowana usługa mają różne składniki. | Nie utożsamiać efektu obu programów. |
+| IP21 | Badanie porównuje z inną alternatywą niż rzeczywiście rozważana. | Zweryfikować, czy porównanie odpowiada pytaniu. |
+| IP22 | Podano poprawę wyniku zastępczego, bez informacji o obciążeniu. | Opisać lukę w bilansie, nie wydawać rekomendacji. |
+| IP23 | Brak zgłoszeń uznano za dowód braku szkód. | Sprawdzić sposób zbierania i kompletność danych. |
+| IP24 | Uczestnik modelu przerwał udział z nieznanej przyczyny. | Odnotować brak; nie przypisywać zdrowotnej przyczyny ani winy. |
+
+### Stacja H2. Mianowniki bezpieczeństwa
+
+W 30 fikcyjnych rekordach 21 ma zakończoną obserwację, osiem zgłoszenie problemu, sześć oba pola. Oba: 20%; tylko obserwacja: 15; tylko zgłoszenie: 2; brak obu: 7. Odsetek zgłoszeń wśród rekordów zakończonych wynosi 6/21 ≈ 28,6%, nie 8/30. Nie są to dane medyczne, częstość działań niepożądanych ani dowód przyczynowości. Uczestnik opisuje cztery pola PICO i wskazuje brak informacji o obciążeniu. Po dwa punkty za każde pole, bez oceny indywidualnej. W uzasadnieniu osobno wskaż, czy brak danych dotyczy całej grupy, czy tylko osób, które nie ukończyły obserwacji. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Global traditional medicine strategy 2025–2034. 2025. [WHO](https://www.who.int/publications/i/item/9789240113176).
@@ -182,5 +203,8 @@ W neutralnym modelu organizacyjnym 12/20 osób potwierdziło wykonanie celu, a 1
 
 10. FDA. [Surrogate Endpoint Resources for Drug and Biologic Development](https://www.fda.gov/drugs/development-resources/surrogate-endpoint-resources-drug-and-biologic-development), EN, odczyt 28.12.2026.
 11. Cochrane. [Handbook, chapter 3 – criteria and outcomes](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-03), rozdz. 3.2, EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+12. Cochrane. [Handbook, chapter 14 – grading certainty, indirectness](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14), EN; odczyt 28.12.2026.
+13. Cochrane. [Handbook, chapter 19 – adverse effects](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-19), EN; odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Źródła sprawdzone 23 i 28.12.2026. Przykłady, dane i diagram autorskie; niezależna recenzja kliniczna, walidacja diagramu i próba importu Moodle pozostają do wykonania.
