@@ -157,6 +157,39 @@ W 25 fikcyjnych rekordach 19 zawiera relację o samopoczuciu, 16 opis funkcjonow
 
 [7]: https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes
 
+## 7.4. Pracownia G. Objawy psychiczne, czynność tarczycy i wiarygodność wyniku
+
+[NICE NG145, zalecenia 1.2.1, 1.2.3–1.2.6 i 1.2.11][8] przedstawia kontekst, w którym właściwy personel może rozważyć ocenę czynności tarczycy. Obejmuje on m.in. depresję lub lęk o niewyjaśnionej przyczynie, ale pojedynczy objaw nie przesądza o chorobie tarczycy. W okresie menopauzalnym część zgłaszanych dolegliwości może nakładać się na objawy zaburzeń tarczycy. Ostra choroba niezwiązana z tarczycą może ponadto zmieniać wyniki pomiarów. Wytyczna podkreśla znaczenie informacji o spożyciu biotyny z uwagi na możliwość interferencji w oznaczeniach laboratoryjnych. Przyczynę konkretnego niezgodnego wyniku ustala właściwy zespół; nie można jej potwierdzić na podstawie samego podejrzenia.
+
+[Uzasadnienie NICE dotyczące wskazań do oceny tarczycy][9] przedstawia ograniczone dowody dotyczące związków depresji z zaburzeniami tarczycy. Wnioski kliniczne zależą od całego obrazu, w tym przebiegu, współistniejących problemów i wiarygodności danych. Nie jest to dowód, że niepokój wynika zawsze z zaburzenia hormonalnego. Nie ustalamy indywidualnych badań, nie interpretujemy wyników jako rozpoznania i nie zmieniamy leczenia ani suplementów.
+
+### Stacja G1. Dwie osie czasu
+
+Prowadzący przekazuje trzy fikcyjne karty: pierwsza opisuje zgłoszone samopoczucie i wpływ na funkcję, druga datę oraz kontekst pomiaru, trzecia niepełną informację o przyjmowanych produktach. Zespół tworzy dwie osie: przebieg dolegliwości oraz chronologię dokumentów i wyników. Oś pierwsza nie jest identyczna z datą rozpoznania, oś druga nie jest samodzielnym dowodem przyczynowego związku. W jednej z kart wynik pochodzi z okresu ostrego zachorowania. Należy zachować ten kontekst i wskazać potrzebę właściwego przeglądu, nie przypisując odchylenia konkretnej chorobie. Druga karta wspomina o produkcie, którego skład nie został opisany. Brak identyfikacji nie pozwala potwierdzić spożycia biotyny.
+
+| Pole | Modelowy zapis | Granica wnioskowania |
+|---|---|---|
+| Samopoczucie | Relacja o trudnościach od określonej daty | Nie ustala mechanizmu |
+| Funkcja | Wpływ na codzienne aktywności | Nie jest pomiarem hormonu |
+| Wynik | Data, metoda, zakres i kontekst | Nie zawsze odzwierciedla utrwalony stan |
+| Produkty | Źródło zgłoszenia i nieustalony skład | Nie przesądza o interferencji |
+
+### Stacja G2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| HP25 | Zgłoszenie lęku opisano jako rozpoznanie choroby tarczycy. | Zachować relację; oddzielić możliwość dalszej oceny od rozpoznania. |
+| HP26 | W okresie menopauzalnym wszystkie dolegliwości przypisano jednemu mechanizmowi. | Uwzględnić nakładanie się objawów i potrzebę całościowej oceny. |
+| HP27 | Odchylenie w czasie ostrej choroby potraktowano jako definitywne rozpoznanie. | Zachować kontekst i ograniczenia interpretacji. |
+| HP28 | W dokumentacji wymieniono suplement bez potwierdzonego składu. | Oznaczyć brak; nie wprowadzać domniemanej interferencji jako faktu. |
+| HP29 | Zmianę samopoczucia przypisano wyłącznie różnicy w jednym parametrze. | Rozdzielić wyniki, funkcjonowanie i inne możliwe czynniki. |
+| HP30 | Fikcyjna karta przedstawia bezpośrednie zagrożenie dla życia. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999, nie oczekiwać na badania. |
+
+W modelowym audycie 32 karty: w 24 ustalono datę, w 20 kontekst pomiaru, w 17 oba pola. Oba: 53,125%; co najmniej jedno: 27/32 = 84,375%; pięć nie ma żadnego. Uczestnik zapisuje też, których źródeł nie da się zastąpić relacją. To audyt kompletności, nie szacowanie występowania chorób. Po dwa punkty za kartę i cztery za obliczenia oraz ograniczenia; nie testujemy samopoczucia osób. H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem.
+
+[8]: https://www.nice.org.uk/guidance/ng145/chapter/recommendations
+[9]: https://www.nice.org.uk/guidance/ng145/chapter/Rationale-and-impact
+
 ## 8. Bibliografia (Vancouver)
 
 1. NICE. Thyroid disease: assessment and management. NG145. https://www.nice.org.uk/guidance/ng145/chapter/recommendations
@@ -169,5 +202,8 @@ W 25 fikcyjnych rekordach 19 zawiera relację o samopoczuciu, 16 opis funkcjonow
 6. Monash University et al. International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome 2023, sekcja 2.2. [EN][6], odczyt 27.12.2026; bez reprodukcji dokumentu.
 
 7. American Diabetes Association. [Summary of Revisions: Standards of Care in Diabetes—2027][7]. Diabetes Care. 2027;50(Suppl 1), EN. Odczyt 28.12.2026.
+
+8. NICE. [NG145 Recommendations][8], EN, 1.2.1–1.2.11.
+9. NICE. [NG145 Rationale and impact][9], EN. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Źródła sprawdzono 24, 27 i 28.12.2026. Materiał do recenzji klinicznej oraz próby importu Moodle. Nie wykonano rzeczywistych badań ani leczenia.
