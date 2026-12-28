@@ -102,6 +102,27 @@ Fikcyjna organizacja ma do dyspozycji budżet 120 jednostek i dwa udokumentowane
 
 Uczestnik wskazuje dobrą alternatywę i ograniczenie wiedzy dla dwóch kart. Odróżnia sprawność organizacyjną od sprawiedliwości oraz ostrożność od unikania odpowiedzialności. Punkty dydaktyczne oceniają argumentację, nie cnotę konkretnego człowieka. Nie zmieniamy konfiguracji ocen ani wcześniejszego PDF. Dotychczasowy H5P pozostaje powiązany.
 
+## 8. Pracownia IV. Sumienie, wiedza i porada kompetentnej osoby
+
+W ujęciu katolickim sumienie oznacza rozpoznanie moralnego znaczenia konkretnego działania, nie sam nastrój albo przekonanie o własnej słuszności (KKK 1778). KKK 1786–1789 uwzględnia możliwość błędnego osądu i trudność podjęcia decyzji w niektórych okolicznościach. Zaleca poszukiwanie dobra, korzystanie z rozumu, doświadczenia i rady odpowiednio kompetentnych osób oraz, w perspektywie wiary, pomoc Ducha Świętego. Nie polega to na przypisywaniu każdej spontanicznej myśli nadprzyrodzonej pewności, ani na poddawaniu cudzego sumienia kontroli grupy. Porada może pomóc zrozumieć okoliczności i obowiązki, ale nie staje się automatycznie rozstrzygnięciem prawnym albo dowodem uprawnień doradzającego. Miłość bliźniego obejmuje szacunek dla jego sumienia i nie uzasadnia wyboru krzywdzącego środka dla korzystnego rezultatu.
+
+### Stacja K. Trzy rodzaje pytań
+
+Fikcyjna organizacja otrzymuje niejednoznaczną informację o prawie do korzystania z materiału edukacyjnego. Uczestnik zapisuje pytania o fakty (co rzeczywiście zawiera dokument), normę (jakiego zakresu dotyczy), oraz kompetencje (kto może udzielić wiążącej informacji). Następnie proponuje uczciwą alternatywę w granicach wiedzy. Nie kontaktujemy się z rzeczywistymi podmiotami ani nie dokonujemy oceny prawnej.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PN23 | Osoba odczuwa pewność, ale nie sprawdziła faktów. | Odróżnić przekonanie od sprawdzalnej podstawy decyzji. |
+| PN24 | Prowadzący uznaje własną radę za wiążący nakaz dla każdego uczestnika. | Rozpoznać granice roli, zachować wolność i prywatność. |
+| PN25 | Uznano, że dobre intencje wystarczają do kopiowania materiału bez podstawy. | Sprawdzić prawa i wybrać uczciwą możliwość. |
+| PN26 | Poproszono eksperta z innej dziedziny o ostateczną interpretację prawa. | Wskazać właściwe kompetencje, nie opierać się wyłącznie na autorytecie. |
+| PN27 | Wątpliwość rozmówcy uznano za moralną wadę. | Dopuścić pytanie i analizę bez oceniania osoby. |
+| PN28 | Pojawia się sygnał krzywdy, grupę zachęcono do zachowania milczenia dla reputacji. | Priorytetowo chronić osobę, uzyskać właściwą pomoc, nie wymuszać pojednania. |
+
+### Stacja L. Uzasadnienie i korekta
+
+Zapisz jedno sprawdzalne pytanie do każdej wskazanej dziedziny. Uzupełnij wybraną kartę o źródło i warunek dalszej decyzji. Nie odgrywamy sakramentów ani nie wymagamy osobistych deklaracji. Oceniamy spójność argumentacji i poszanowanie osoby, nie cudze sumienie. Dotychczasowy H5P pozostaje powiązany, PDF i konfiguracja ocen bez zmian.
+
 ## Źródła
 
 [Katechizm Kościoła Katolickiego, 1954–1960 – prawo naturalne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html)
@@ -115,5 +136,7 @@ Uczestnik wskazuje dobrą alternatywę i ograniczenie wiedzy dla dwóch kart. Od
 [KKK 1906–1909 – dobro wspólne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html), EN; [Franciszek, Fratelli tutti 115–116](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 [KKK 1806–1807 – cnoty ludzkie](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN; [Franciszek, katecheza o sprawiedliwości, 3.04.2024](https://www.vatican.va/content/francesco/en/audiences/2024/documents/20240403-udienza-generale.html), EN. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+[KKK 1778 – sąd sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html) i [KKK 1786–1789 – wybór zgodny z sumieniem](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html), EN; [wersja włoska](https://www.vatican.va/archive/catechism_it/p3s1c1a6_it.htm), IT, odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Pierwotne źródła sprawdzono 24 i 28.12.2026. Materiał autorski, niezależna recenzja i próba importu Moodle pozostają otwarte.
