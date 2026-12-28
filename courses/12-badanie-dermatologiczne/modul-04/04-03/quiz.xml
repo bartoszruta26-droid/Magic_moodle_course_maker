@@ -1,0 +1,200 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>4.3 Osłona</text>
+    </name>
+    <questiontext format="html">
+      <text>Brzeg wykwitu jest zakryty. Co robisz?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Brak widoczności nie daje wyniku ujemnego.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Wyjaśniam cel i pytam o przesunięcie osłony.</text>
+      <feedback format="html">
+        <text>Tak. Brak widoczności nie daje wyniku ujemnego.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Odsłaniam całą okolicę bez zapowiedzi.</text>
+      <feedback format="html">
+        <text>Wróć do zasady. Brak widoczności nie daje wyniku ujemnego.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zapisuję brak zmian obwodowych.</text>
+      <feedback format="html">
+        <text>Wróć do zasady. Brak widoczności nie daje wyniku ujemnego.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>4.3 Sygnał</text>
+    </name>
+    <questiontext format="html">
+      <text>Osoba unosi rękę zgodnie z umówionym sygnałem. Jaki jest pierwszy krok?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Sygnał działa bez dodatkowego uzasadnienia.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Przerywam dotyk, osłaniam i sprawdzam potrzeby.</text>
+      <feedback format="html">
+        <text>Tak. Sygnał działa bez dodatkowego uzasadnienia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Kończę palpację przed rozmową.</text>
+      <feedback format="html">
+        <text>Wróć do zasady. Sygnał działa bez dodatkowego uzasadnienia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Proszę o słowne uzasadnienie przed przerwaniem.</text>
+      <feedback format="html">
+        <text>Wróć do zasady. Sygnał działa bez dodatkowego uzasadnienia.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>4.3 Asysta</text>
+    </name>
+    <questiontext format="html">
+      <text>Pacjent chce obecności siostry. Jak ustalisz jej rolę?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Wsparcie bliskiego i przeszkolona asysta mają inne zadania.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Pytam pacjenta o zakres wsparcia i osobno omawiam asystę.</text>
+      <feedback format="html">
+        <text>Tak. Wsparcie bliskiego i przeszkolona asysta mają inne zadania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Automatycznie powierzam siostrze rolę zawodowej asysty.</text>
+      <feedback format="html">
+        <text>Wróć do zasady. Wsparcie bliskiego i przeszkolona asysta mają inne zadania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pytam siostrę o zgodę zamiast dorosłego pacjenta zdolnego do decyzji.</text>
+      <feedback format="html">
+        <text>Wróć do zasady. Wsparcie bliskiego i przeszkolona asysta mają inne zadania.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>4.3 Kontakt</text>
+    </name>
+    <questiontext format="html">
+      <text>Utracono jedyne połączenie z tłumaczem podczas planowej wizyty. Jak postąpisz?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Decyzję trzeba móc skutecznie przekazać.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Osłaniam pole i przywracam komunikację przed kontynuacją.</text>
+      <feedback format="html">
+        <text>Tak. Decyzję trzeba móc skutecznie przekazać.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Traktuję milczenie jako zgodę.</text>
+      <feedback format="html">
+        <text>Wróć do zasady. Decyzję trzeba móc skutecznie przekazać.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Rozszerzam badanie, by zaoszczędzić czas.</text>
+      <feedback format="html">
+        <text>Wróć do zasady. Decyzję trzeba móc skutecznie przekazać.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>4.3 Pilność</text>
+    </name>
+    <questiontext format="html">
+      <text>Szybko narastający silny ból nieproporcjonalny do zmian i pogorszenie ogólne. Co ma pierwszeństwo?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Możliwe ciężkie zakażenie wymaga natychmiastowej oceny.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Pilna pomoc medyczna z ochroną prywatności.</text>
+      <feedback format="html">
+        <text>Tak. Możliwe ciężkie zakażenie wymaga natychmiastowej oceny.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Oczekiwanie na pęcherze.</text>
+      <feedback format="html">
+        <text>Wróć do zasady. Możliwe ciężkie zakażenie wymaga natychmiastowej oceny.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Fotografia do zajęć.</text>
+      <feedback format="html">
+        <text>Wróć do zasady. Możliwe ciężkie zakażenie wymaga natychmiastowej oceny.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>4.3 Zapis</text>
+    </name>
+    <questiontext format="html">
+      <text>Obejrzano wyłącznie lewą pachwinę. Który wpis oddaje zakres?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Zapis dotyczy tylko zbadanych okolic.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Opis lewej strony, prawa nieoceniona.</text>
+      <feedback format="html">
+        <text>Tak. Zapis dotyczy tylko zbadanych okolic.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Obie pachwiny bez zmian.</text>
+      <feedback format="html">
+        <text>Wróć do zasady. Zapis dotyczy tylko zbadanych okolic.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Prawa strona prawidłowa na podstawie symetrii.</text>
+      <feedback format="html">
+        <text>Wróć do zasady. Zapis dotyczy tylko zbadanych okolic.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

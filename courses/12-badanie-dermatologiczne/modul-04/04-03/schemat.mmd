@@ -1,0 +1,13 @@
+flowchart TD
+ A["Wyjaśnij cel i oceń stan"] --> B{"Nagłe zagrożenie?"}
+ B -->|Tak| C["Wezwij pomoc i zapewnij osłonę"]
+ B -->|Nie| D["Ustal role, zakres i sygnał"]
+ D --> E{"Kontakt i zgoda na etap?"}
+ E -->|Nie| F["Odłóż etap i ustal dalszy plan"]
+ E -->|Tak| G["Odsłoń uzgodniony fragment"]
+ G --> H{"Sygnał przerwy lub utrata kontaktu?"}
+ H -->|Tak| I["Przerwij i osłoń"]
+ I --> J{"Pacjent chce ponownie omówić badanie?"}
+ J -->|Tak| D
+ J -->|Nie| F
+ H -->|Nie| K["Zakończ, osłoń i opisz zakres"]
