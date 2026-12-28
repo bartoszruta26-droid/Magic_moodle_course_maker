@@ -223,6 +223,27 @@ W [Fides et ratio, nr 83](https://www.vatican.va/content/john-paul-ii/pl/encycli
 
 Wybierz dwa zdania ze szkicu własnego eseju i zaznacz ich rodzaj: opis, zasada, interpretacja lub wniosek. Własnymi słowami podaj, czego źródło nie rozstrzyga. Nie żąda się od uczestnika ujawniania osobistych przekonań. Warsztat służy autokontroli argumentacji; dotychczasowe 1000 słów, rubryka i waga pozostają bez zmian.
 
+## 14. Pracownia: konieczność warunkowa i bezwarunkowa
+
+Jako dodatkowy przykład lektury artykułu o argumentacji porównaj tekst łaciński i angielski [Summa theologiae I, q. 19, a. 8, ad 1–3](https://www.corpusthomisticum.org/sth1015.html) [8, 9]. W odpowiedziach na zarzuty Tomasz odróżnia konieczność zależną od założenia od konieczności bezwzględnej i nie utożsamia wszystkich skutków z koniecznością bezwzględną. To stanowisko autora, a nie samodzielny dowód dotyczący konkretnego zdarzenia. W rekonstrukcji najpierw ustal, do którego rodzaju konieczności odnosi się rozpatrywane zdanie. Nie interpretuj tekstu jako potwierdzenia, że dana osoba zna wolę Bożą.
+
+### Stacja A. Próba na modelu neutralnym
+
+W geometrii euklidesowej, jeśli figura jest kwadratem, ma cztery boki. Nie wynika stąd, że każda figura ma cztery boki ani że każda figura czteroboczna jest kwadratem. Przykład ilustruje kontrolę zakresu i kierunku zależności, nie jest utożsamieniem geometrii z rozważaniem teologicznym.
+
+| Karta | Modelowy zapis w eseju | Korekta |
+|---|---|---|
+| A29 | Warunkowe twierdzenie przedstawiono bez warunku. | Przywrócić poprzednik i wyjaśnić jego status. |
+| A30 | Z faktu, że czworokąt ma cztery boki, wyprowadzono, że jest kwadratem. | Wskazać kontrprzykład, np. prostokąt o nierównych bokach. |
+| A31 | Pierwszy zarzut artykułu przedstawiono jako konkluzję Tomasza. | Odszukać odpowiedź autora ad 1. |
+| A32 | Przekład angielski uznano za własny tekst łaciński. | Oznaczyć wersję źródła i przekład. |
+| A33 | Tezę ogólną uznano za potwierdzenie czyjejś konkretnej decyzji. | Nie wyprowadzać osobistego uprawnienia z abstrakcyjnej argumentacji. |
+| A34 | Uczestnika oceniono za brak zgody z twierdzeniem. | Oceniać rekonstrukcję i uzasadnienie, nie deklarację. |
+
+### Stacja B. Zapis recenzji
+
+Wypełnij cztery pola: warunek, wniosek w jego zakresie, typ racji, niewiadoma. Następnie zapisz odrębnie kontrargument i odpowiedź autora. W autokontroli wskaż po jednej mocnej stronie oraz jednym ograniczeniu rekonstrukcji. Nie zmieniamy tematu obowiązkowego, limitu eseju, rubryki ani wagi; przykład jest pomocą do §8 i nie wymaga dodatkowego oddania pracy.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
@@ -236,5 +257,8 @@ Wybierz dwa zdania ze szkicu własnego eseju i zaznacz ich rodzaj: opis, zasada,
 6. Jan Paweł II. [Fides et ratio, nr 45, tekst łaciński](https://www.vatican.va/content/john-paul-ii/la/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), LA; dostęp 27.12.2026. Tekst SCG [1] odczytano ponownie.
 
 7. Jan Paweł II. [Fides et ratio, nr 83](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 28.12.2026. Odsyłacz bez reprodukcji.
+
+8. Tomasz z Akwinu. [Summa theologiae I, q. 19, a. 8, ad 1–3](https://www.corpusthomisticum.org/sth1015.html), LA, Corpus Thomisticum, odczyt 29.12.2026.
+9. Tomasz z Akwinu. [Summa theologiae I, q. 19, a. 8](https://www.newadvent.org/summa/1019.htm), EN, przekład, odczyt 29.12.2026. Odsyłacze bez reprodukcji.
 
 **Status:** brak niezależnej recenzji i testu importu Moodle; diagram ma opis alternatywny.
