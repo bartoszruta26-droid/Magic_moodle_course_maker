@@ -164,6 +164,38 @@ Grupa redaguje fikcyjne ogłoszenie o zadaniu wykonanym wspólnie. W pierwszej w
 
 W fikcyjnym zestawie 18 zdań 10 opisuje sprawdzony fakt, 5 hipotezę oznaczoną jako hipotezę, 3 bezpodstawne twierdzenie przedstawione jako pewność. Trzy zdania wymagają sprostowania, czyli 3/18 = 16,7% po zaokrągleniu. Nie oznacza to, że 16,7% osób jest nieuczciwych. Za każdą kartę przyznaj dwa punkty, cztery za poprawne sprostowanie i określenie ograniczenia. H5P pozostaje powiązany z rozdziałem; karty nie zmieniają jego konfiguracji.
 
+## Warsztat H. Przyjaźń mimo różnicy zdań — dialog i wspólne działanie
+
+W [Gaudium et spes, nr 28][11] Sobór Watykański II rozróżnia człowieka i ocenę poglądu. Szacunek dla osoby nie wymaga przyjęcia każdego jej twierdzenia, a ocena twierdzenia nie uprawnia do odebrania człowiekowi godności. W [Fratelli tutti, nr 198–203][12] Franciszek ukazuje dialog jako drogę spotkania oraz uczciwego słuchania odmiennych racji. Nie chodzi jedynie o wymianę deklaracji ani o osiągnięcie dominacji nad innymi. Oba dokumenty opisują katolicką perspektywę wspólnoty i miłości społecznej. W praktyce katechetycznej nie wymagamy jednak zadeklarowania wspólnych poglądów w każdym zagadnieniu jako warunku udziału w bezpiecznej inicjatywie.
+
+### Stacja H1. Porównanie trzech rodzajów zgody
+
+Wymyślona grupa przygotowuje ogłoszenie o akcji porządkowania wspólnej przestrzeni. Dwie osoby chcą wspólnie przygotować jasną informację, lecz różnią się w ocenie uzasadnienia projektu. Trzecia osoba nie chce podpisywać oświadczenia poglądowego. Prowadzący rozróżnia porozumienie dotyczące konkretnej czynności, zgodność argumentów i podpis pod deklaracją. Nie należy przenosić pierwszego na pozostałe bez odrębnego, dobrowolnego ustalenia. Uczestnicy mogą zrezygnować z fikcyjnego zadania lub wybrać neutralną rolę. 
+
+| Rodzaj ustalenia | Przykład modelowy | Granice |
+|---|---|---|
+| Wspólny cel | Przygotowanie czytelnej informacji o wydarzeniu | Nie wymaga identycznych przekonań. |
+| Zgodność faktów | Ustalenie daty i miejsca | Wymaga sprawdzenia źródła, nie głosowania o prawdziwości. |
+| Podpis pod stanowiskiem | Dobrowolne poparcie określonej argumentacji | Nie wynika z udziału w pracach organizacyjnych. |
+
+### Stacja H2. Sześć przypadków i rozwiązania
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PW31 | Osoba przyjęła zadanie, lecz nie podpisała wspólnej deklaracji. | Nie przedstawiać jej udziału jako poparcia deklaracji. |
+| PW32 | Nieporozumienie dotyczące terminu rozstrzygnięto przez ocenę poglądów osoby. | Wrócić do weryfikowalnej informacji, nie oceniać człowieka. |
+| PW33 | Uczestnik rzeczowo kwestionuje argument przyjaciela. | Rozważyć rację bez przypisywania braku miłości. |
+| PW34 | Organizator oczekuje ujawnienia prywatnej motywacji jako warunku udziału. | Zapewnić możliwość decyzji bez zwierzeń. |
+| PW35 | Głosowanie nad formą plakatu przedstawiono jako jednomyślność światopoglądową. | Zachować faktyczny przedmiot głosowania. |
+| PW36 | W modelu osoba zgłasza groźby za odmowę poparcia. | Nie wymagać negocjowania z osobą grożącą; zapewnić bezpieczną drogę pomocy. |
+
+### Stacja H3. Współpraca i odrębne preferencje
+
+W modelowej grupie 15 osób, 10 dobrowolnie przyjmuje zadanie organizacyjne, osiem popiera proponowane uzasadnienie, a sześć przyjęło zadanie i popiera uzasadnienie jednocześnie. Cztery osoby przyjęły zadanie bez zadeklarowanego poparcia, dwie poparły uzasadnienie bez przyjęcia zadania, trzy nie są odnotowane w żadnej z kategorii. Zatem 12/15 = 80% należy do co najmniej jednej kategorii, 6/15 = 40% do obu. Te liczby opisują odpowiedzi, nie skalę moralności, przyjaźni lub wiary. Nie ustalamy przyczyn decyzji bez ich dobrowolnego wyjaśnienia. 
+
+Prowadzący prosi o krótkie neutralne sprostowanie fikcyjnego komunikatu, który błędnie nazywa wszystkich współautorów zwolennikami deklaracji. Za każdą kartę przyznaje dwa punkty, cztery za obliczenia oraz określenie granicy uogólnienia. Nie ocenia osobistych przekonań, nie organizuje przymusowego pojednania ani rzeczywistej dyskusji o prywatnym życiu. H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą.
+
+
 ## Źródła
 
 1. Franciszek. *Christus vivit*, 25.03.2019, 151–157, PL, odsyłacz powyżej.
@@ -186,5 +218,10 @@ W fikcyjnym zestawie 18 zdań 10 opisuje sprawdzony fakt, 5 hipotezę oznaczoną
 
 [9]: https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html
 [10]: https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html
+
+11. Sobór Watykański II. [Gaudium et spes][11], nr 28, 1965, EN; [wersja łacińska](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_lt.html), ten sam dokument.
+12. Franciszek. [Fratelli tutti][12], nr 198–203, PL.
+[11]: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html
+[12]: https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
 
 Odczytano 28.12.2026. Odsyłacze publiczne, bez reprodukcji dokumentów, licencje redystrybucyjne niepotwierdzone. Autorskie grafiki H5P; cel 2500–3500 słów, recenzja teologiczna i pedagogiczna oraz Moodle otwarte.
