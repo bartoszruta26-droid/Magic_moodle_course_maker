@@ -128,6 +128,27 @@ NICE NG204, 1.2.25–1.2.28 [6], uwzględnia emocjonalne następstwa komunikató
 
 Spośród 20 wymyślonych kart 14 ma wskazaną instytucję odpowiedzialną, 12 datę aktualizacji, dziewięć oba pola. Oba: 45%; tylko instytucja: 5; tylko data: 3; żadnego: 3. Są to wskaźniki metryki źródeł, nie dowód prawdziwości treści. Przygotuj jedno zdanie uznające niepewność i wskazujące możliwość właściwego wyjaśnienia. Po dwa punkty za identyfikację źródła, ograniczenia, przejrzystość oraz poszanowanie prywatności. Dotychczasowy H5P pozostaje powiązany; pracujemy bez realnych historii, kontaktów i badań.
 
+## 1.8.7. Pracownia G. Prywatność w komunikacji zdalnej
+
+NICE NG204, 1.4.8–1.4.10 [7], rozpatruje prywatność nie tylko w pomieszczeniu klinicznym, ale również przy kontakcie cyfrowym. Możliwość nawiązania połączenia nie oznacza, że istnieją właściwe warunki poufnej rozmowy. Preferowany kanał może się zmieniać zależnie od okoliczności. W zaleceniach 1.4.12–1.4.14 uwzględniono możliwość odpowiedniego wsparcia komunikacyjnego i wyjaśnianie ograniczeń poufności, zwłaszcza gdy potrzebne jest działanie ochronne. To kontekst brytyjskiego systemu opieki, a zastosowanie konkretnych zasad w Polsce wymaga właściwych kompetencji i aktualnej podstawy prawnej.
+
+W ćwiczeniu nie inicjujemy kontaktu z małoletnimi i nie prosimy o zachowanie kontaktu w tajemnicy. Analizujemy wyłącznie anonimowe, fikcyjne opisy warunków komunikacji. Odmienny kanał nie zastępuje konsultacji, gdy kompetentny zespół uznaje ją za konieczną.
+
+### Stacja G1. Metryka fikcyjnego kontaktu
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| KD25 | Sama obecność połączenia wideo została uznana za warunki poufne. | Rozróżnić stan techniczny i warunki prywatności. |
+| KD26 | Nie sprawdzono, czy preferowany format nadal odpowiada potrzebie osoby. | Zasygnalizować konieczność aktualnego uzgodnienia przez właściwy zespół. |
+| KD27 | W modelu jedna forma kontaktu nie jest dostępna. | Rozpoznać barierę i potrzebę równoważnej alternatywy. |
+| KD28 | Dziecku obiecano bezwarunkową tajemnicę. | Odróżnić ochronę prywatności od koniecznych działań ochronnych. |
+| KD29 | Informacje z różnych kontaktów połączono bez daty i źródła. | Zachować odrębne metryki. |
+| KD30 | Fikcyjna karta dotyczy nagłego zagrożenia życia. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999. |
+
+### Stacja G2. Kompletność zapisu
+
+W 16 modelowych kartach 11 określa warunek prywatności, 12 uzgodniony format, dziewięć oba. Oba: 56,25%; tylko prywatność: 2; tylko format: 3; brak obu: 2. To opis dokumentacji, nie ocena bezpieczeństwa konkretnego dziecka. Nie prowadzimy realnych rozmów ani nie zapisujemy danych osobowych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ONZ. [Convention on the Rights of the Child](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=4), EN, art. 12–13, 16.
@@ -139,5 +160,7 @@ Spośród 20 wymyślonych kart 14 ma wskazaną instytucję odpowiedzialną, 12 d
 5. NICE. [NG204, 1.2.21–1.2.24](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations#providing-information), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
 
 6. NICE. NG204, 1.2.25–1.2.28, [PDF s. 18–19](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=19), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu; brytyjski kontekst organizacji opieki.
+
+7. NICE. NG204, [1.4.8–1.4.10, PDF s. 24](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=24) i [1.4.12–1.4.14, s. 25](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=25), EN, odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Źródła odczytano 28.12.2026. Cel 2500–3500 słów, niezależna recenzja kliniczna i pedagogiczna oraz test Moodle pozostają otwarte.
