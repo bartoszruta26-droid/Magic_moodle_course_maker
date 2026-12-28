@@ -173,6 +173,36 @@ W parach przygotuj jedną parafrazę fragmentu Tomasza i jeden rzeczowy zarzut w
 
 Na osobnej kartce sformułuj odpowiedź na wybraną obiekcję bez odwołania do cech rozmówcy. Wskaż jedną rzecz, którą obecny przykład rzeczywiście objaśnia, i jedną, której nie rozstrzyga. W [łacińskim tekście q. 44–45](https://www.corpusthomisticum.org/sth1044.html) [5] znajdź odpowiadającą część artykułu, aby uniknąć przypisywania Tomaszowi własnej analogii. Wykonanie ćwiczenia polega na poprawnym rozróżnieniu przedmiotu wyjaśnienia i ocenie jawnych racji. Nie zmieniamy oryginalnego wyboru Choice, ustawień ani wartości ocen. Zachowana mapa H5P pozostaje powtórzeniem metody analizy.
 
+## Siódma runda: granice wnioskowania z dwóch rozkładów
+
+W czwartej rundzie porównano sumy wskazań A–E. Teraz sprawdzimy, że rozkłady brzegowe nie wystarczają do jednoznacznego ustalenia przejść między kategoriami. [OpenStax Introductory Statistics 2e, §3.4](https://openstax.org/books/introductory-statistics-2e/pages/3-4-contingency-tables) [11] wprowadza tabele kontyngencji. Nasze przykłady są samodzielnie skonstruowane; nie łączymy faktycznych danych uczestników ani odpowiedzi z danymi osobowymi.
+
+**Założenie modelu:** dokładnie te same 20 umownych osób wybiera po jednej opcji w obu rundach. Pierwsze sumy to 8, 5, 4, 2, 1, kolejne 10, 4, 4, 1, 1. Minimalnie dwa wybory muszą się zmienić, gdyż A zwiększa liczebność o dwa. Ten wariant jest możliwy: po jednej odpowiedzi z B i D przechodzi do A, pozostałe 18 pozostaje bez zmian. Nie oznacza to, że tylko dwie osoby rzeczywiście zmieniły decyzję.
+
+Możliwa jest również poniższa fikcyjna macierz o identycznych sumach, ale bez żadnego niezmienionego wyboru.
+
+| Pierwszy wybór / drugi | A | B | C | D | E | Suma |
+|---|---:|---:|---:|---:|---:|---:|
+| A | 0 | 4 | 4 | 0 | 0 | 8 |
+| B | 5 | 0 | 0 | 0 | 0 | 5 |
+| C | 4 | 0 | 0 | 0 | 0 | 4 |
+| D | 1 | 0 | 0 | 0 | 1 | 2 |
+| E | 0 | 0 | 0 | 1 | 0 | 1 |
+| Suma | 10 | 4 | 4 | 1 | 1 | 20 |
+
+### Sześć kontroli wniosku
+
+| Karta | Modelowy wniosek | Jak go sprawdzić |
+|---|---|---|
+| M1 | Musiały zmienić się dokładnie dwie odpowiedzi. | Dwie to dolna granica przy przyjętym założeniu. |
+| M2 | Nikt nie mógł zmienić opcji przy stałej liczbie odpowiedzi C. | Sprawdź przepływy wiersza i kolumny C. |
+| M3 | Macierz opisuje rzeczywiste zachowanie grupy. | To wyłącznie dowód możliwości modelowej. |
+| M4 | Osiągnięcie zgodności sum jest dowodem poprawnej interpretacji. | Sprawdź również wartości diagonalne i założenie o tych samych osobach. |
+| M5 | Zmianę wyboru utożsamiono ze zmianą przekonań religijnych. | Wybór dotyczy kolejności analizy, nie światopoglądu. |
+| M6 | Prowadzący chce zdobyć identyfikatory, aby rozstrzygnąć rzeczywiste przejścia. | Nie jest to konieczne do celu dydaktycznego; pozostaw dane syntetyczne. |
+
+Rozwiązanie: od 2 do 20 zmian jest zakresem skrajnych możliwości przy podanym założeniu, nie estymacją wyniku. Nie zmieniamy konfiguracji Choice, zasad ocen ani istniejącego H5P.
+
 ## Uwagi wdrożeniowe
 
 Treść jest przygotowana jako jedna aktywność Choice z pięcioma opcjami. Przy rzeczywistej konfiguracji nie publikować nazw osób przy odpowiedziach, nie obiecywać pełnej anonimowości wobec prowadzących; sposób dostępu do wyników zależy od ustawień i ról Moodle [3]. Omówienie udostępnić po oddaniu odpowiedzi. Test importu i konfiguracja nie zostały wykonane.
@@ -193,5 +223,7 @@ Treść jest przygotowana jako jedna aktywność Choice z pięcioma opcjami. Prz
 
 9. Tomasz z Akwinu. [Summa theologiae I, q. 44, a. 2](https://www.newadvent.org/summa/1044.htm), EN.
 10. Tomasz z Akwinu. [Summa theologiae I, q. 45, a. 1](https://www.newadvent.org/summa/1045.htm), EN; porównano LA [5], dostęp 27.12.2026.
+
+11. OpenStax. [Introductory Statistics 2e, §3.4 Contingency Tables](https://openstax.org/books/introductory-statistics-2e/pages/3-4-contingency-tables), EN, odczyt 28.12.2026; odsyłacz do podstaw matematycznych, macierze własne.
 
 Status: treść do recenzji i wdrożenia; bez deklaracji istniejącej konfiguracji ani importu Moodle.
