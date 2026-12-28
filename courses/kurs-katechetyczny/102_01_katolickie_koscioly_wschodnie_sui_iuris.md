@@ -164,6 +164,25 @@ W CCEO 177 §1 eparchia jest opisana jako określona część ludu Bożego powie
 
 Dla dwóch fikcyjnych kart uzupełnij rubryki: pojęcie, źródło prawne, zakres normy, niewiadoma. Sprawdź aktualność łacińskiego dokumentu oraz zakres przywołanego przepisu. Nie ustalamy statusu istniejącej wspólnoty, nie przypisujemy urzędu osobie i nie sporządzamy aktów ustanowienia. Ocena (8 punktów): po dwa za pojęcie, trafne źródło, ograniczenie i rozróżnienie metryki. Dotychczasowy H5P pozostaje powiązany.
 
+## 11. Pracownia I. Parafia w strukturze eparchii
+
+CCEO 279 opisuje parafię jako określoną i trwale zorganizowaną wspólnotę wiernych w eparchii, której opiekę duszpasterską powierzono proboszczowi. Kanon 280 §1 rozróżnia zasadniczą formę terytorialną i możliwość ustanawiania parafii personalnych na podstawie określonych kryteriów, m.in. języka lub przynależności do Kościoła sui iuris. Parafia erygowana zgodnie z prawem ma osobowość prawną na mocy samego prawa kanonicznego (§3); nie rozstrzyga to jej cywilnoprawnego statusu w konkretnym państwie. Kan. 281 odróżnia urząd proboszcza od urzędu biskupa eparchialnego [8]. Właściwe normy i dokumenty nie mogą być zastąpione samodzielną deklaracją grupy lub organizatora.
+
+### Stacja I1. Sześć kart porównania pojęć
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| WS37 | Parafię utożsamiono z całym Kościołem sui iuris. | Odróżnić poziomy organizacji według kan. 27 i 279. |
+| WS38 | Każdą parafię uznano za terytorialną. | Wskazać również kategorię personalną z kan. 280 §1. |
+| WS39 | Uczestnictwo na spotkaniu nazwano dowodem formalnej przynależności. | Odróżnić aktywność od statusu prawnego. |
+| WS40 | Sama nazwa parafii ma dowodzić osobowości prawnej. | Odczytać warunek z kan. 280 §3; nie rozstrzygać indywidualnie. |
+| WS41 | Proboszcza utożsamiono z biskupem eparchialnym. | Odróżnić urzędy i ich zakres. |
+| WS42 | Z normy CCEO wyprowadzono automatyczny status cywilnoprawny. | Rozdzielić porządek kanoniczny, cywilny i właściwą dokumentację. |
+
+### Stacja I2. Kontrola metryki
+
+Zapisz pojęcie, źródło, zakres i niewiadomą w dwóch kartach. Ocena (8 pkt): po dwa punkty za cztery pola. Nie rekonstruujemy dokumentów urzędowych, nie przypisujemy pełnomocnictw, nie wydajemy orzeczeń kościelnych. W rzeczywistej sprawie wymagana jest weryfikacja aktualnego prawa i właściwego aktu. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Sobór Watykański II. [Orientalium Ecclesiarum][1], 21.11.1964, nr 2–5, EN.
@@ -173,6 +192,7 @@ Dla dwóch fikcyjnych kart uzupełnij rubryki: pojęcie, źródło prawne, zakre
 5. Jan Paweł II. [Indeks CCEO, tytuły IV–VII](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_index-codex-can-eccl-orient.html), LA; [tekst CCEO, kan. 151, 155, 174 i 177][2]. Odczyt 28.12.2026; porównanie wymaga aktualizacji i niezależnej recenzji kanonistycznej, odsyłacze bez reprodukcji dokumentów.
 6. Leon XIV. [Mutua Concordia, 29.08.2026 – tekst łaciński](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html) i [wersja włoska](https://press.vatican.va/content/leo-xiv/it/apost_letters/documents/20260829-mutua-concordia.html), art. 1–2 oraz końcowa klauzula promulgacyjna. Zestawienie z CCEO [2], wersje nowe i wcześniejsze, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 7. Jan Paweł II. [CCEO, kan. 177–178, 311–313](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, aktualny tekst elektroniczny, odczyt 28.12.2026; porównanie wymaga niezależnej recenzji kanonistycznej. Odsyłacz bez reprodukcji dokumentu.
+8. Jan Paweł II. [CCEO, kan. 279–281](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, aktualny tekst elektroniczny, odczyt 28.12.2026. Odsyłacz bez reprodukcji dokumentu, konieczna niezależna recenzja kanonistyczna.
 [4]: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html
 [1]: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html
 [2]: https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html
