@@ -74,6 +74,28 @@ Karta A opisuje nagły początek po fikcyjnym zdarzeniu, karta B zgłaszaną tru
 
 Po dwa punkty za kartę i cztery za wskazanie ograniczenia zakresu wytycznych. Dotychczasowy H5P pozostaje powiązany, bez zmian.
 
+## 6. Stacja E. Obrzęk okołostawowy, kaletka i jama stawu
+
+Kaletka wyrostka łokciowego jest odrębną strukturą położoną powierzchownie w tylnej okolicy łokcia. W [materiałach klinicznych Dorset NHS][4] opisano obrzęk związany z tą kaletką i wskazano znaczenie narastającego zaczerwienienia, ocieplenia, tkliwości lub złego samopoczucia jako sygnałów wymagających właściwej pilnej oceny. Obrzęk w okolicy łokcia nie jest automatycznie wysiękiem wewnątrzstawowym ani potwierdzonym zapaleniem kaletki. Nie wyklucza też współwystąpienia kilku procesów. W [ACR, podejrzenie zakażenia kości, stawu lub tkanek miękkich][5] warianty zależą od podejrzewanej lokalizacji i zakresu pytania oraz od wcześniejszych wyników. Prawidłowy opis wcześniejszego obrazowania nie zastępuje nowej oceny, gdy obecne są objawy alarmowe.
+
+### Stacja E1. Lokalizacja a źródło danych
+
+Na fikcyjnej planszy A zaznaczono obszar za łokciem, na B umieszczono opis „wysięk w jamie stawu” z modelowego raportu, a na C napis „obrzęk”, bez lokalizacji. Uczestnik nie wykonuje palpacji, nie uciska obrzęku i nie porównuje reakcji bólowej. Analizuje wyłącznie czytelność opisu, czas i źródło: zgłoszenie osoby, obserwacja z odnotowanym zakresem lub opis badania specjalistycznego. Nie przenosi wniosków z jednego źródła na inne bez podstaw. Wszelkie rzeczywiste oceny, wybór badań i zabiegów należą do uprawnionego zespołu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| Ł13 | Zapis „obrzęk z tyłu łokcia” zamieniono na „wysięk wewnątrzstawowy”. | Zachować odrębność lokalizacji i potwierdzonego wyniku. |
+| Ł14 | Raport opisuje wysięk, a zgłoszenie dotyczy powierzchownej okolicy. | Zachować oba dane i przekazać je do interpretacji. |
+| Ł15 | Nie uzyskano wiadomości o gorączce, wpisano „bez gorączki”. | Rozróżnić brak danych od ujemnego wyniku. |
+| Ł16 | Zgłoszenie narastającego obrzęku i złego samopoczucia odroczono na planowe zajęcia. | W sytuacji faktycznej potrzebna jest pilna ocena medyczna. |
+| Ł17 | Uczestnik zamierza opróżnić modelowy obrzęk u kolegi. | Nie wykonywać; ćwiczenie wyłącznie na kartach. |
+| Ł18 | W modelu ciężkie pogorszenie i zaburzenia świadomości. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+### Stacja E2. Dwa różne mianowniki
+
+W 12 fikcyjnych zapisach obrzęku dziewięć ma określoną okolicę, siedem określone źródło, sześć oba pola. Oba: 6/12 = 50%; co najmniej jedno: 10/12 ≈ 83,3%. Tylko dwa rekordy nie mają żadnego z tych pól. Nie obliczamy prawdopodobieństwa zakażenia z tej tabeli. Wyniki opisują kompletność dokumentacji. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem, kto odpowiada za profesjonalną interpretację. Zachowana interaktywna mapa H5P ma również dostępny wariant tekstowy.
+
+
 ## Źródła
 
 1. OpenStax. [Anatomy of Selected Synovial Joints, §9.6][1], EN, odsyłacz do ilustracji wydawcy.
@@ -84,5 +106,10 @@ Po dwa punkty za kartę i cztery za wskazanie ograniczenia zakresu wytycznych. D
 
 3. ACR. [Acute Elbow and Forearm Pain][3], 2024, EN.
 [3]: https://acsearch.acr.org/docs/3195154/Narrative/
+
+4. Dorset NHS. [Elbow pain — Olecranon bursitis][4], EN, odsyłacz do materiału klinicznego.
+5. ACR. [Suspected Osteomyelitis, Septic Arthritis, or Soft Tissue Infection][5], EN.
+[4]: https://mskdorset.nhs.uk/elbow-pain/elbow-pain-olecranon-bursitis/
+[5]: https://acsearch.acr.org/docs/3094201/Narrative/
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna otwarta.
