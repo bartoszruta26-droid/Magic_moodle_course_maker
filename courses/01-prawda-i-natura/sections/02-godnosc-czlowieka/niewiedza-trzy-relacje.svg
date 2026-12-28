@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 428" role="img" aria-labelledby="t d">
+<title id="t">Trzy relacje niewiedzy i karta niepełna</title>
+<desc id="d">Poprzedzająca: niechciany brak, Z A H B. Towarzysząca: niechciany brak, Z A H A. Następcza: wcześniejsza decyzja o braku, Z A H B. Brak danych: H i W nieznane.</desc>
+<rect width="760" height="428" rx="18" fill="#eef2f6"/>
+<g font-family="sans-serif" fill="#18324a">
+<text x="30" y="40" font-weight="bold" font-size="24">Relacja do wyboru, nie ocena osoby</text>
+<rect x="28" y="65" width="342" height="145" rx="12" fill="#dbeafe"/>
+<text x="45" y="96" font-size="20" font-weight="bold">A · poprzedzająca</text>
+<text x="45" y="128" font-size="17">W: brak niechciany</text>
+<rect x="45" y="145" width="104" height="35" rx="6" fill="#fff"/>
+<text x="62" y="169" font-size="18">Z: A</text>
+<rect x="183" y="145" width="104" height="35" rx="6" fill="#fff"/><text x="200" y="169" font-size="18">H: B</text>
+<rect x="390" y="65" width="342" height="145" rx="12" fill="#fef3c7"/>
+<text x="407" y="96" font-size="20" font-weight="bold">B · towarzysząca</text>
+<text x="407" y="128" font-size="17">W: brak niechciany</text>
+<text x="407" y="168" font-size="20">Z: A</text><text x="545" y="168" font-size="20">H: A</text>
+<rect x="28" y="226" width="342" height="145" rx="12" fill="#dcfce7"/>
+<text x="45" y="258" font-size="20" font-weight="bold">C · następcza</text>
+<text x="45" y="288" font-size="17">W: jawna wcześniejsza decyzja</text>
+<text x="45" y="330" font-size="20">Z: A</text><text x="183" y="330" font-size="20">H: B</text>
+<rect x="390" y="226" width="342" height="145" rx="12" fill="#ede9fe"/>
+<text x="407" y="258" font-size="20" font-weight="bold">D · nieustalone</text>
+<text x="407" y="288" font-size="17">W: brak danych</text>
+<text x="407" y="330" font-size="20">Z: A</text><text x="545" y="330" font-size="20">H: ?</text>
+<text x="30" y="405" font-size="16" font-weight="bold">H = jawna wersja z informacją, nie przewidywanie zachowania.</text>
+</g></svg>

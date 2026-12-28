@@ -48,6 +48,66 @@ W artykule 8 analizowana jest niewiedza. Istotna jest zarówno wiedza dostępna 
 
 Wspólnym mianownikiem tych rozróżnień jest dokładność opisu, a nie próba dopasowania wszystkich ludzi do dwóch etykiet. Pytanie o dobrowolność nie zastępuje pytania o moralną jakość czynu. Można postąpić niewłaściwie, mając znaczną możliwość wyboru; można także zostać wciągniętym w niepożądane zdarzenie przez czynniki, które ograniczają własną sprawczość. Ocena zdarzenia, warunków odpowiedzialności i koniecznych zmian w organizacji to trzy odrębne zadania.
 
+
+
+### 3.1. 🧭 Trzy relacje niewiedzy do woli: antecedens, concomitans, consequens
+
+Wcześniejszy opis niewiedzy zwraca uwagę na dostępność informacji. W tym miejscu czytamy dokładniej *Summa Theologiae*, I–II, q. 6, a. 8. Tomasz analizuje trzy odmienne relacje niewiedzy do woli i czynu. Niewiedza poprzedzająca (*antecedens*) nie jest chciana, a brak danej informacji sprawia, że podmiot wybiera coś, czego nie wybrałby przy jej posiadaniu. Niewiedza towarzysząca (*concomitans*) występuje wraz z czynem, ale według przesłanek opisu nie powoduje tego wyboru: nawet przy pełniejszej informacji wybór byłby taki sam. Tomasz odróżnia w tym wypadku brak aktualnego chcenia nieznanego szczegółu od niedobrowolności wynikającej z niewiedzy. Trzecia relacja, niewiedza następcza (*consequens*), dotyczy niewiedzy związanej z wcześniejszym aktem woli: autor uwzględnia między innymi celowe pozostawanie w niewiedzy i niewzięcie pod uwagę tego, co należało i można było poznać.
+
+Te nazwy nie opisują jedynie kolejności trzech momentów. „Towarzysząca” nie oznacza po prostu każdej informacji brakującej w chwili zdarzenia. W każdym z trzech przypadków pewien brak może istnieć przed zewnętrznym czynem. Istotna jest relacja do wyboru i do wcześniejszego działania dotyczącego informacji. Własny model dydaktyczny nie odtwarza całej tomistycznej teorii przypisywalności.
+
+KKK 1734–1735 podaje oficjalne katolickie nauczanie o związku odpowiedzialności z dobrowolnością oraz o możliwości ograniczenia przypisywalności przez niewiedzę i inne warunki. Nie podaje jednak naszej poniższej tabeli. Artykuł Tomasza jest historycznym argumentem filozoficzno-teologicznym; ćwiczenia porównują jawnie wydrukowane reguły fikcyjnych kart, nie sumienie osób, winę, prawo, psychologię lub stan duchowy. Nigdy nie odtwarzamy czyjejś hipotetycznej decyzji bez podanej przesłanki. W szczególności nie wykorzystujemy przykładów krzywdzących działań występujących w historycznym źródle.
+
+| Pole | Co opisuje w modelu fikcyjnych kart? |
+|---|---|
+| K | Czy przed zakończeniem rundy podano informację? |
+| Z | Jaki wybór zapisano w danej opowieści? |
+| H | Jaki wybór jawnie zapisano w drugim wariancie, z informacją? |
+| W | Czy wcześniejsza decyzja o odkryciu informacji została podana w opowieści? |
+
+W modelu H nie jest przewidywaniem osoby, lecz drukowaną drugą wersją tej samej historii. Porównanie Z i H może wskazać różnicę w zakresie fikcyjnych warunków. Nie wiemy, czy wykryty wzorzec występuje w rzeczywistości. W realnej rozmowie z faktu podobnego działania nie można wnioskować o nieznanym H.
+
+![Trzy karty relacji niewiedzy oraz czwarta karta niepełna. Z i H mogą być różne lub takie same, decyzja W jest odrębną informacją.](niewiedza-trzy-relacje.svg)
+
+```mermaid
+flowchart TD
+ K["📄 Brak informacji w opowieści"] --> H["Porównaj jawne Z oraz H"]
+ H --> R["Różne wybory"]
+ H --> T["Ten sam wybór"]
+ H --> X["H nie podano"]
+ K --> W["Odnotuj wcześniejszą decyzję W"]
+ R --> N["📝 Opis relacji i granica"]
+ T --> N
+ X --> N
+ W --> N
+```
+
+Alternatywa: najpierw sprawdź kompletność Z i H, następnie odnotuj wcześniejszą decyzję o informacji. Brak danych nie jest ani dowodem różnicy, ani tożsamości.
+
+#### 🧩 Przykład rozwiązany W0
+
+W papierowym katalogu można umieścić symbol A lub B. Wariant W1 jawnie podaje, że na karcie zabrakło legendy z przyczyn niezależnych od fikcyjnej redakcji. Zapisano wybór A, ale druga wersja opowieści wyraźnie wskazuje wybór B przy pełnej legendzie. Wariant W2 również nie ma legendy, lecz Z i H mają wartość A. Wariant W3 przedstawia inny warunek: karta opowieści mówi, że redakcja dobrowolnie pozostawiła dostępną legendę zamkniętą, po czym zapisano A, a wariant z legendą podaje B.
+
+Rozwiązanie: W1 ilustruje relację poprzedzającą, ponieważ jawnie ustalono zarówno brak dobrowolnego pozostawania w niewiedzy, jak i różnicę Z/H. W2 przy tym samym niechcianym braku ilustruje relację towarzyszącą, a nie przyczynę zmiany wyboru. W3 ilustruje relację następczą wobec wcześniejszej decyzji W, mimo że czasowo legenda nadal pozostaje nieznana przed wyborem A. Jest to porównanie konstruowanych opisów, nie ocena moralna jakiegokolwiek bohatera. Sam symbol A występuje we wszystkich trzech wariantach, zatem nie rozstrzyga rodzaju relacji.
+
+#### ✍️ Cztery stacje papierowe
+
+**A. Ten sam brak, inna relacja.** Dwie karty A1 i A2 mają niechciany brak legendy, Z = B. W A1 druga wersja daje H = A; w A2 H = B. (1) Porównaj Z/H. (2) Wskaż, która karta obrazuje odmienność wyboru, a która towarzyszenie braku. (3) Dlaczego sam brak legendy nie rozstrzyga?
+
+**B. Rola wcześniejszej decyzji.** B1 opisuje niedostarczoną legendę niezależnie od redakcji. B2 opisuje dostępną legendę pozostawioną zamkniętą na skutek jawnej wcześniejszej decyzji bohatera opowieści. W obu przypadkach Z = A, H = B. (1) Określ różnicę w W. (2) Jakie dwie relacje historyczne ilustrują karty? (3) Dlaczego wynik Z/H nie zastępuje W?
+
+**C. Niepełny wariant.** C1 podaje brak legendy i Z = A, ale H i W nie zapisano. C2 dopisuje tylko H = B. (1) Oznacz braki w C1 i C2. (2) Czy C2 pozwala rozstrzygnąć między relacją poprzedzającą i następczą? (3) Podaj dwie jawnie fikcyjne wersje W, zgodne z C2, które prowadzą do różnych opisów. Nie przypisuj decyzji rzeczywistym ludziom.
+
+**D. Recenzja źródeł.** D1 to parafraza argumentu Tomasza o trzech relacjach. D2 to autorska tabela K/Z/H/W. D3: „Kiedy H = Z, według KKK 1735 znamy winę każdej osoby”. (1) Oznacz rodzaje źródeł. (2) Wyjaśnij niepoprawne przeniesienie D3. (3) Zastąp je dwoma zdaniami o historycznym tekście i granicach naszej metody.
+
+#### 🔑 Klucz i samokontrola
+
+A1: różne Z/H przy niechcianym braku, analogia poprzedzającej; A2: takie same, analogia towarzyszącej. B1: brak niechciany, B2: wcześniejsza decyzja w opowieści, analogia następczej. C1: H/W nieustalone, C2: H ustalone, W nadal nie. Wersje W mogą powtórzyć jawne warunki B1/B2, ale nie są faktami z C2. D: D1 historyczne źródło, D2 metoda autorska, D3 nieuzasadnione twierdzenie o osobach i o KKK. W KKK mowa o warunkach przypisywalności, nie algorytmie wyprowadzania winy z dwóch liter. Samokontrola sprawdza poprawność odróżniania przesłanek, nie ocenia charakteru czy wiary. W razie trudności wróć do W2/W3.
+
+**Dalsza lektura:** [ST I–II q.6 a.8](https://www.newadvent.org/summa/2006.htm), historyczny przekład EN, edycja dominikańska 1920; [KKK 1734–35](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html), oficjalna publikacja EN, [wersja ES](https://www.vatican.va/archive/catechism_sp/p3s1c1a3_sp.html). Media: [James Brent, Human Action](https://www.youtube.com/watch?v=g0DCNxtvWNw), Thomistic Institute, 24.02.2020 EN; [John Zak, Aristotle Nicomachean Ethics Book 3 Ch 1, On Ignorance](https://www.youtube.com/watch?v=xpNDu9FgrUw), 4.04.2020 EN, historyczny kontekst; [Thomistic Institute, Intro to Primary and Secondary Causality](https://www.youtube.com/watch?v=WNZGxWctjzk), około 2019 EN, pomocnicze tło pojęcia przyczyny, nie bezpośrednia interpretacja art.8. Odsyłacze i publiczne metadane sprawdzone, licencje i pełne odtworzenie niepotwierdzone. Nie skopiowano nagrań.
+
+[Interaktywna mapa H5P](h5p/niewiedza-trzy-relacje.h5p): cztery punkty odkrywania, cztery ręcznie przełączane plansze, oryginalny niemy GIF czterech faz, trzy pytania i feedback. Alternatywa tekstowa: tabela, przykład i klucz. Pakiet sprawdzony statycznie, bez importu i potwierdzenia renderu.
+
 ## 4. Nauczanie katolickie: wolność nie jest dowolnością
 
 Katechizm Kościoła Katolickiego 1730–1738 wiąże wolność z rozumną naturą człowieka i możliwością odpowiedzialnego działania. W punkcie 1735 wyraźnie wskazuje na czynniki, które mogą ograniczać lub nawet znosić przypisywalność odpowiedzialności, między innymi niewiedzę, przymus i obawę. Punkty 1739–1742 omawiają wolność w świetle grzechu i łaski. Wykorzystanie w zajęciach tych pojęć nie pozwala jednak ustalać stanu łaski, indywidualnej winy albo sumienia innej osoby. To nie jest narzędzie do osądzania uczestników.
