@@ -46,3 +46,18 @@ Fikcyjna karta obejmuje trzy wizyty: dojazdy zajmują łącznie 150 minut, oczek
 ## Stacja F. Różnice wymagające uzgodnienia
 
 Fikcyjny dokument A zawiera siedem pozycji, dokument B sześć; pięć oznaczeń występuje w obu. Łącznie wykazy zawierają osiem różnych oznaczeń, ale trzy występują w tylko jednym z nich. Nie wiadomo, czy to różne preparaty, zapis nieaktualny czy pomyłka w dokumentacji. Rachunek nie rozstrzyga aktualnej listy. Uczestnik wymienia datę, źródło i właściwą rolę do wyjaśnienia zamiast zalecać zmianę leczenia.
+
+## Stacja G. Historia upadków i źródła
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WG19 | W karcie pojawia się „dwa upadki”, brak okresu odniesienia. | Zachować liczbę i oznaczyć brak zakresu czasowego. |
+| WG20 | Fikcyjna osoba zgłasza trudność samodzielnego wstania po zdarzeniu. | Odnotować konkretną relację i przekazać do właściwej oceny. |
+| WG21 | Poprzedni raport o przemijającej utracie przytomności uznano za opis każdego nowego zdarzenia. | Oddzielić epizody oraz ich źródła. |
+| WG22 | Ogólny wynik skali przedstawiono jako pewność, że nie wystąpi upadek. | Rozpoznać ograniczenie prognozy i zakres rekomendacji NICE. |
+| WG23 | Obawy o upadek nazwano dowodem choroby kardiologicznej. | Oddzielić zgłaszane doświadczenie i pytanie o przyczynę. |
+| WG24 | W modelu występuje ciężkie nagłe pogorszenie w trakcie rozmowy. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc 112/999. |
+
+## Stacja H. Zdarzenia, a nie osoby
+
+W fikcyjnym rejestrze 12 osób opisano 16 zdarzeń; cztery osoby zgłosiły po dwa, osiem po jednym. Średnia 16/12 ≈ 1,33 zdarzenia na osobę; 4/12 = 33,3% osób zgłosiło dwa zdarzenia. To nie jest roczna częstość upadków w populacji, gdy nie ustalono okresu i sposobu zbierania danych. Uczestnik poprawia dwa rekordy, oddzielając źródło, datę, liczbę zdarzeń i zgłoszone następstwa. Nie łączy duplikatów bez podstaw.

@@ -9,3 +9,7 @@ Dwa punkty za każdą kartę WG7–12, cztery za poprawny rachunek i wyjaśnieni
 ## Ocena stacji E–F
 
 Po dwa punkty za WG13–18 i cztery za obliczenie wraz z wyjaśnieniem, dlaczego zbiór oznaczeń nie jest uzgodnioną listą leków. Oceniać tylko fikcyjne dane, nie leki ani dawkowanie. Dotychczasowy H5P pozostaje powiązany.
+
+## Ocena stacji G–H
+
+Po dwa punkty za WG19–24 i cztery za obliczenia oraz nazwanie ograniczeń. Nie prowadzić badań chodu, równowagi ani prób wysiłkowych; stacje dotyczą wyłącznie dokumentacji.

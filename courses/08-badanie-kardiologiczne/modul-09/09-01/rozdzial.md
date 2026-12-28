@@ -54,6 +54,12 @@ W wywiadzie wieloproblemowym lista leków wydanych na recepcie, lista z wcześni
 
 W geriatrii ważny jest również sposób uzyskania informacji, np. dostępny format, możliwość własnej wypowiedzi i uzgodniony udział bliskich. Relacja o trudnościach w przyjmowaniu preparatu nie jest automatycznie rozpoznaniem, celowym niestosowaniem zaleceń czy wskazaniem do odstawienia. W stacjach E–F nie stosujemy faktycznych nazw leków ani dawek i nie nawiązujemy kontaktu z rzeczywistymi podmiotami.
 
+## 5. Historia upadków i kontekst wieloproblemowy
+
+NICE NG249 z 2025 r. dotyczy osób w wieku co najmniej 65 lat oraz osób w wieku 50–64 lat mających dodatkowe czynniki ryzyka upadków. W zaleceniach 1.1.1–1.1.3 podkreślono potrzebę odnotowania wcześniejszych upadków i wskazano ograniczenia narzędzi mających przewidywać indywidualne ryzyko. Zalecenie 1.2.2 opisuje wieloaspektową profesjonalną ocenę, obejmującą w odpowiednich sytuacjach układ sercowo-naczyniowy, funkcjonowanie, zawroty głowy, leki, nastrój i inne obszary. Nie jest to lista czynności, które uczestnik ma przeprowadzić samodzielnie. Historia zdarzenia jest odrębnym źródłem od wyniku badania i nie wyjaśnia automatycznie jego przyczyn. Brytyjska wytyczna ma określoną populację i kontekst, nie zastępuje indywidualnej oceny ani polskich norm.
+
+W [stacji G–H](praktyka.md#stacja-g-historia-upadków-i-źródła) rozróżniamy epizod, okres objęty wywiadem, zgłoszone konsekwencje i wcześniejsze informacje. Nie wykonujemy prób równowagi, pomiarów ciśnienia, prowokacji, prób wysiłkowych ani oceniania realnego ryzyka. Przy ciężkim nagłym zagrożeniu właściwa pomoc ma pierwszeństwo przed kompletowaniem historii.
+
 ## Źródła
 
 1. AHA. [Management of Acute Coronary Syndrome in the Older Adult Population](https://professional.heart.org/en/science-news/management-of-acute-coronary-syndrome-in-the-older-adult-population), 2022, EN.
@@ -62,5 +68,7 @@ W geriatrii ważny jest również sposób uzyskania informacji, np. dostępny fo
 3. NICE. [Multimorbidity: clinical assessment and management NG56, §1.6.3–7, 1.6.17](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations), EN. Wytyczna brytyjska, nie przepis prawa polskiego; odsyłacz bez reprodukcji dokumentu.
 
 4. NICE. [Medicines optimisation: the safe and effective use of medicines, NG5, §1.3](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations), EN, odczyt 28.12.2026. Wytyczna brytyjska, nie przepis prawa polskiego; odsyłacz bez reprodukcji dokumentu.
+
+5. NICE. [Falls: assessment and prevention, NG249, §§1.1.1–1.1.3 i 1.2.2](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations), 2025, EN; odsyłacz do źródła, odczyt 28.12.2026.
 
 Odczyt 28.12.2026. Cel 2500–3500 słów, recenzja i Moodle otwarte.
