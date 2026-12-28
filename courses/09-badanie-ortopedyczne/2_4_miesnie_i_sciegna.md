@@ -168,6 +168,39 @@ A i C mają tę samą wartość momentu, ale odmienne wartości siły i ramienia
 
 Po dwa punkty za kartę i cztery za trzy poprawne rachunki wraz z jednostką oraz uzasadnieniem granicy wnioskowania. Nie wykonujemy żadnych rzeczywistych prób. H5P pozostaje powiązany z warsztatem, a tabele uzupełniają tekstową alternatywę.
 
+## 2.4.8. Pracownia O — siła, naprężenie i odkształcenie względne
+
+[OpenStax University Physics, 12.3–12.4][8] rozróżnia wielkości opisujące geometrię i odkształcenie od właściwości materiału. W uproszczonym modelu jednoosiowym średnie naprężenie normalne jest ilorazem siły prostopadłej do pola przekroju i tego pola. Odkształcenie względne jest ilorazem zmiany długości i długości początkowej. Naprężenie wyraża się w paskalach, odkształcenie nie ma jednostki i może być wyrażone procentowo. To model fizyczny. Tkanka biologiczna ma złożoną budowę, zależność od kierunku, czasu i wcześniejszych warunków; nie przyjmujemy uniwersalnej liniowej charakterystyki dla mięśnia lub ścięgna.
+
+### Stacja O1. Abstrakcyjne paski materiału
+
+Poniższe wielkości dotyczą fikcyjnych elementów geometrycznych, nie anatomii człowieka. Nie wykonujemy żadnych prób rozciągania, nie przypisujemy liczb do urazu lub obciążenia leczniczego.
+
+| Model | Dane | Rozwiązanie |
+|---|---|---|
+| A | 12 N, pole 6 mm² | 2 N/mm² = 2 MPa |
+| B | 12 N, pole 12 mm² | 1 N/mm² = 1 MPa |
+| C | Długość 80 mm, zmiana 4 mm | 4/80 = 0,05, czyli 5% |
+| D | Długość 40 mm, zmiana 4 mm | 4/40 = 0,10, czyli 10% |
+
+A i B wyrażają tę samą siłę przy różnych polach. C i D mają równą absolutną zmianę długości, lecz inne odkształcenie względne. Z żadnego zadania nie wynika granica bezpieczeństwa tkanki ani parametr terapeutyczny. Bez metody, orientacji, warunków i właściwych danych nie można przenosić wyniku na rzeczywistą strukturę.
+
+### Stacja O2. Sześć przypadków poznawczych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MS31 | Siłę 12 N opisano w paskalach. | Rozróżnić siłę od naprężenia, uwzględnić pole. |
+| MS32 | Tę samą siłę w A i B utożsamiono z tym samym naprężeniem. | Porównać pola przekroju. |
+| MS33 | Taką samą zmianę długości w C i D uznano za identyczne odkształcenie. | Obliczyć iloraz odpowiedniej długości początkowej. |
+| MS34 | Nie podano jednostki pola. | Zachować brak; nie przeliczać dowolnie. |
+| MS35 | W modelu liniowym oszacowano dokładną odporność żywego ścięgna. | Rozróżnić założenie modelu i właściwości rzeczywistej tkanki. |
+| MS36 | Liczby użyto do zaprojektowania próby na osobie po urazie. | Nie realizować; konieczna właściwa ocena kliniczna. |
+
+Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie ograniczeń. H5P pozostaje powiązany z warsztatem, a tabele uzupełniają tekstową alternatywę.
+
+
+**Porównanie pojęć.** Uczestnik otrzymuje jeszcze wykresy dwóch fikcyjnych materiałów. Pierwszy zawiera zależność naprężenia od odkształcenia względnego, drugi zależność siły od bezwzględnej zmiany długości. W obu przypadkach osie mają różne znaczenie. Nie wolno utożsamiać nachylenia wykresu siła–wydłużenie z modułem sprężystości bez odniesienia do geometrii oraz założeń modelu. Jeśli wykres jest nieliniowy, pojedynczy iloraz nie opisuje całej zależności. Podaj nazwy osi, jednostki i warunki odniesienia. Nie szacuj właściwości biologicznych z ilustracji i nie wykorzystuj jej do ustalania zakresu ruchu czy tolerowanego wysiłku.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 10.2 Skeletal Muscle][1], EN.
@@ -189,5 +222,8 @@ Po dwa punkty za kartę i cztery za trzy poprawne rachunki wraz z jednostką ora
 
 7. OpenStax. [University Physics Volume 1, 10.6 Torque][7], EN; odsyłacz do podręcznika bez reprodukcji ilustracji.
 [7]: https://openstax.org/books/university-physics-volume-1/pages/10-6-torque
+
+8. OpenStax. [University Physics Volume 1, 12.3 Stress, Strain, and Elastic Modulus][8] oraz [12.4 Elasticity and Plasticity](https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity), EN, odsyłacze do materiałów wydawcy.
+[8]: https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus
 
 Odsyłacze do wydawcy, CC BY-NC-SA 4.0, bez reprodukcji grafik; odczyt 28.12.2026. Recenzja i pilotaż otwarte.
