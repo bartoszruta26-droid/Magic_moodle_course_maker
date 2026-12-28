@@ -47,9 +47,28 @@ Na fikcyjnej karcie zapisano, że trzy osoby potrzebują spokojnego miejsca do n
 
 Ocena: po dwa punkty za każdą kartę, cztery za konkretną prośbę i realistyczną alternatywę. Ocenia się argumentację i poszanowanie wolności, nie prywatne poglądy lub zdolność do pojednania. Wersja H5P obejmuje interaktywną planszę, cztery wybierane etapy, krótką animację i trzy decyzje z merytoryczną informacją zwrotną. Alternatywa tekstowa: tabela; test renderowania i import Moodle pozostają otwarte.
 
+## 5. Pracownia C. Wysłuchanie, rada i granica rozmowy
+
+W *Amoris laetitia* 137–139 Franciszek rozróżnia cierpliwe wysłuchanie drugiej osoby od natychmiastowego udzielania rad, a także opisuje szacunek dla odmiennego punktu widzenia. W nr 241 wskazuje sytuacje poważnej niesprawiedliwości lub przemocy, w których potrzeba ochrony godności i dzieci wymaga stanowczych granic. Nie można zatem wzywać do dialogu za wszelką cenę ani przedstawiać odmowy rozmowy jako braku miłości. Nauczanie dokumentu dotyczy życia rodzinnego i duszpasterstwa; poniższe ćwiczenie nie rozstrzyga indywidualnych relacji.
+
+W pierwszej rundzie osoba odczytuje fikcyjne zdanie o trudności organizacyjnej. Rozmówca parafrazuje sens, nie dopowiada przyczyny. W drugiej rundzie pyta, czy osoba chce rozważyć rozwiązanie, przyjąć informację, czy na razie tylko zostać wysłuchana. Trzecia runda polega na uznaniu odmowy bez ponawiania nacisku. Nie odgrywamy sytuacji przemocy ani nie analizujemy prywatnych historii.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KP7 | Osoba chce opowiedzieć o trudnościach, otrzymuje nieproszone rady. | Najpierw wysłuchaj i zapytaj, czego oczekuje. |
+| KP8 | Parafraza zawiera ocenę zamiaru, której rozmówca nie wyraził. | Przywróć znaczenie faktycznej wypowiedzi i poproś o potwierdzenie. |
+| KP9 | Osoba prosi o zmianę formy rozmowy na pisemną. | Rozważ dostępną formę bez wymuszania rozmowy bezpośredniej. |
+| KP10 | Odmowę przyjęcia rady nazwano brakiem szacunku. | Odróżnij swobodę wyboru od stosunku do rozmówcy. |
+| KP11 | W fikcyjnym przykładzie ktoś wymaga kontaktu mimo obaw o bezpieczeństwo. | Nie nakłaniaj do tego kontaktu; wskaż właściwe wsparcie. |
+| KP12 | Modelowa karta zawiera bezpośrednie zagrożenie. | W sytuacji faktycznej natychmiastowa pomoc 112 ma pierwszeństwo. |
+
+**Samokontrola:** przygotuj dwie neutralne odpowiedzi: jedną potwierdzającą sens wypowiedzi i drugą przyjmującą odmowę. Ocenie podlega dokładność, dobrowolność i respektowanie granic, nie zdolność do pojednania. Istniejący H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–141](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
 2. Franciszek. [Fratelli tutti, 198–203](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), 2020, PL.
+
+3. Franciszek. [Amoris laetitia, 137–139, 241–242](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja otwarta.
