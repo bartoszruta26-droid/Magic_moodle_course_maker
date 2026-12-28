@@ -136,6 +136,36 @@ Wiadomość formalna ma wskazać przedmiot kontaktu, konkretne pytanie i oczekiw
 
 Przygotuj fikcyjny e-mail zawierający niejasny termin oraz jedno pytanie o potwierdzenie. Zaznacz różnicę między *requested* (poproszono) a *confirmed* (potwierdzono). Nie wysyłaj wiadomości, nie wpisuj prawdziwego adresu, informacji zdrowotnych ani danych osoby. Ocena (8 punktów): temat, prośba, stan potwierdzenia i poprawne zakończenie po dwa. H5P pozostaje powiązany.
 
+## 10. Uprzejmość w rozmowie telefonicznej: potwierdzenie i sprostowanie
+
+Podczas rozmowy telefonicznej nie widzimy gestów ani dokumentów rozmówcy, dlatego jedna nieusłyszana litera lub liczba może zmienić znaczenie wiadomości. W zawodowej rozmowie o organizacji wizyty warto określić własną rolę i cel kontaktu, a następnie potwierdzić dokładnie ustaloną informację. Cambridge English Grammar Today [12] omawia prośby o chwilę oczekiwania, kontakt z konkretną osobą oraz przekazanie wiadomości. W ćwiczeniu nie wykonujemy prawdziwych połączeń, nie posługujemy się danymi uczestników i nie przekazujemy spraw zdrowotnych osobie o nieustalonych uprawnieniach.
+
+| Cel | Oryginalny przykład EN | Sens PL |
+|---|---|---|
+| Powód rozmowy | I'm calling about the appointment arrangements. | Dzwonię w sprawie organizacji wizyty. |
+| Doprecyzowanie | Was that Thursday or Tuesday? | Czy chodziło o czwartek, czy wtorek? |
+| Literowanie | Could you spell the room code, please? | Czy może Pan/Pani przeliterować kod sali? |
+| Potwierdzenie własnego odczytu | Let me check: room B, not room D. Is that correct? | Sprawdzę: sala B, nie D. Czy to poprawnie? |
+| Brak potwierdzenia | I haven't received confirmation yet. | Nie otrzymałem/am jeszcze potwierdzenia. |
+| Zakończenie | Thank you for clarifying the details. Goodbye. | Dziękuję za wyjaśnienie szczegółów. Do widzenia. |
+
+Brytyjskie *phone* i *call* jako czasowniki oznaczające dzwonienie zwykle łączą się z bezpośrednim dopełnieniem (*I'll phone the office*, nie *phone to the office*). Przy *speak* można użyć *to* lub *with* zależnie od kontekstu. Własne przykłady służą wyłącznie nauce języka.
+
+### Pracownia I. Sześć kart telefonicznych
+
+| Karta | Materiał fikcyjny | Odpowiedź modelowa |
+|---|---|---|
+| ZG25 | Nie wiadomo, czy chodzi o 13:15 czy 13:50. | Could we check the exact time again? |
+| ZG26 | Pracownik chce zaczekać na potwierdzenie sali. | Would you mind waiting while I check the room? |
+| ZG27 | *I will call to the office.* | I will call the office. — bez przyimka to w tym znaczeniu. |
+| ZG28 | Informację przekazano na papierze, ale nie potwierdzono jej przyjęcia. | I have written down the details. I still need confirmation. |
+| ZG29 | Rozmówca podaje dwie różne litery kodu. | Did you say B or D? — doprecyzować, nie zgadywać. |
+| ZG30 | Osoba nie chce rozmawiać przez telefon. | Would you prefer the details in writing? — zaproponować alternatywę bez nacisku. |
+
+### Pracownia J. Odsłuch i równoważny zapis
+
+Na stronie [British Council, Leaving a message, A2][13] dostępne są nagranie dialogu i transkrypcja. Uczestnik może samodzielnie wskazać funkcję prośby, korekty i potwierdzenia; nie wykorzystuje podanych w materiale danych kontaktowych. Następnie tworzy własny neutralny dialog na podstawie umownego kodu ABC. Wariant tekstowy ma identyczny cel i nie wymaga odsłuchu. Oceniamy treść, poprawność językową i jawność niepewności, nie wymowę jako cechę osoby. Nie dzwonimy ani nie wysyłamy wiadomości. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Cambridge Dictionary. [Requests](https://dictionary.cambridge.org/grammar/british-grammar/requests), EN.
@@ -153,6 +183,10 @@ Przygotuj fikcyjny e-mail zawierający niejasny termin oraz jedno pytanie o potw
 10. British Council. [An email request](https://learnenglish.britishcouncil.org/free-resources/writing/c1/email-request), EN, C1, odczyt 28.12.2026.
 11. British Council. [An email to ask a colleague to do something](https://learnenglish.britishcouncil.org/free-resources/writing/a2/email-ask-colleague-do-something?page=1), EN, A2, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów, własne przykłady.
 
+12. Cambridge Dictionary. [Telephoning](https://dictionary.cambridge.org/grammar/british-grammar/telephoning) oraz [Word patterns: phone](https://dictionary.cambridge.org/grammar/british-grammar/word-patterns-phone), EN, odczyt 28.12.2026.
+13. British Council. [Leaving a message, Listening A2](https://learnenglish.britishcouncil.org/free-resources/listening/a2/leaving-message), EN, materiał do odsłuchu u wydawcy i transkrypcja, odczyt 28.12.2026. Odsyłacz bez reprodukcji audio i tekstu.
+
+[13]: https://learnenglish.britishcouncil.org/free-resources/listening/a2/leaving-message
 [1,2]: https://dictionary.cambridge.org/grammar/british-grammar/requests
 [3,4]: https://www.gov.pl/web/rpp/szacunek-w-komunikacji-poradnik-dobrej-komunikacji
 [5]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html
