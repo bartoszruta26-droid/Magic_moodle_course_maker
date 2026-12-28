@@ -1,0 +1,71 @@
+::med10_1_1_3_fpo_01::A1 opisuje dwa pola figur. Który kod zapisano? {
+~P#Nie podano legendy.
+~O#Nie podano reguły.
+=F#Tak, położenie to F.
+}
+
+::med10_1_1_3_fpo_02::A4 zawiera położenie i legendę. Co odnotować? {
+=F i P#Tak, aspekty współwystępują.
+~Tylko F#Pominięto legendę.
+~Tylko O#Nie podano reguły.
+}
+
+::med10_1_1_3_fpo_03::Karta A6 podaje tylko nagłówek Projekt Z. Co wiadomo? {
+~Na pewno F.#Nagłówek nie określa położenia.
+=Nie podano żadnego z trzech aspektów.#Tak, brak treści szczegółowej.
+~Na pewno O.#Nagłówek nie określa reguły.
+}
+
+::med10_1_1_3_fpo_04::W B1 i B2 pozycje są te same, ale legenda została zamieniona. Różnica? {
+~F#Pozycje zostały zachowane.
+=P#Tak, zmiana objaśnień.
+~O#Reguła została zachowana.
+}
+
+::med10_1_1_3_fpo_05::B1 i B3 mają ten sam tekst legendy i regułę, lecz odmienne pozycje. Które pole zmieniono? {
+~P#Legenda jest taka sama.
+~O#Reguła jest taka sama.
+=F#Tak, pozycje należą do F.
+}
+
+::med10_1_1_3_fpo_06::B1 i B4 mają te same pozycje i legendę, ale Z1 vs Z2. Co zmieniono? {
+=O#Tak, odmienna umowna reguła.
+~F#Położenie zachowano.
+~P#Legenda zachowana.
+}
+
+::med10_1_1_3_fpo_07::C4 nosi nagłówek Kompletna metryka, zawiera tylko legendę. Co podano? {
+~F P O.#Podano tylko legendę.
+~Na pewno nie ma żadnego położenia.#Brak wpisu nie jest negacją.
+=P; F i O nie podano.#Tak, nagłówek nie zastępuje treści.
+}
+
+::med10_1_1_3_fpo_08::C5 ma trzy aspekty i brak wyniku. Jaki wniosek jest poprawny? {
+=Podano trzy opisy, bez wyniku.#Tak, wynik odrębny od metryki.
+~Skuteczność jest dowiedziona.#Nie podano wyniku.
+~Nieskuteczność jest dowiedziona.#Nie podano wyniku.
+}
+
+::med10_1_1_3_fpo_09::D1 zawiera położenie i legendę. Jak odczytać wycinek? {
+~F P O na podstawie pełnej karty.#Nie przenoś ukrytej sekcji.
+=F i P; O nie podano.#Tak, odczyt wycinka.
+~Tylko O.#Podano F i P.
+}
+
+::med10_1_1_3_fpo_10::Jedno zdanie E podaje położenie i objaśnienie liter. Co z liczbą aspektów? {
+=Jedno zdanie może zawierać F i P.#Tak, liczba zdań nie wyznacza liczby aspektów.
+~Jedno zdanie musi mieć jeden aspekt.#Treść obejmuje dwie kwestie.
+~Obie informacje to O.#Nie podano reguły.
+}
+
+::med10_1_1_3_fpo_11::D1 i D2 mają wspólną legendę. Czy są identyczne? {
+~Wszystkie pola identyczne.#D1 i D2 różnią się F/O.
+~Brak wspólnych aspektów.#Oba zawierają P.
+=Wspólny aspekt P, lecz zakres jest inny.#Tak, pozostałe wpisy się różnią.
+}
+
+::med10_1_1_3_fpo_12::Które zdanie oddaje charakter ćwiczenia? {
+~To test poznawczy człowieka.#Nie badamy żadnej osoby.
+=Umowne kody dotyczą tylko tekstów, nie oceny ludzi.#Tak, model papierowy ma ograniczony zakres.
+~To projekt rzeczywistego stanowiska.#Nie projektujemy stanowiska.
+}
