@@ -3,3 +3,5 @@
 [H5P: cztery pola zdarzenia](wywiad.h5p) — numerowana mapa, cztery wybierane obrazy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: [pracownia](praktyka.md). Bezstratnie skompresowane PNG; pakiet content-only, render i Moodle otwarte.
 
 Odsyłacze AHA i NICE w [rozdziale](rozdzial.md), EN, odczyt 28.12.2026; bez reprodukcji dokumentów.
+
+[NICE NG56](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations) — EN, §1.6.3–7 i 1.6.17; do pracy ze stacją C–D o obciążeniu opieką i celach osoby. Odsyłacz bez reprodukcji dokumentu, odczyt 28.12.2026.

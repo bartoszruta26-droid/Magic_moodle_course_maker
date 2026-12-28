@@ -28,9 +28,24 @@ flowchart TD
 
 Opis alternatywny: zebrane fikcyjne relacje oznaczamy źródłem i czasem, rozróżniamy funkcję wyjściową i nową zmianę oraz wskazujemy brakujące dane. Nie jest to algorytm diagnostyczny.
 
+## 3. Obciążenie chorobami i obciążenie opieką
+
+W wieloproblemowym wywiadzie geriatrycznym istotny jest nie tylko spis chorób, lecz także codzienny koszt organizacji opieki. NICE NG56, §1.6.3–7 i §1.6.17, rozróżnia wpływ chorób na jakość życia od obciążenia wizytami, preparatami, innymi zaleceniami i organizacją codziennych czynności. Równie ważne są cele oraz preferencje osoby. Z perspektywy kardiologicznej dotychczasowe ograniczenie aktywności może mieć różne przyczyny. Nie zakładamy, że każdy zgłaszany problem wynika z choroby serca, ani że przeciętny wynik pomiaru wyjaśnia trudności w organizacji życia.
+
+| Obszar | Pytanie do fikcyjnej rozmowy |
+|---|---|
+| Funkcja | Co dziś jest trudniejsze niż wcześniej? |
+| Organizacja opieki | Które terminy lub obowiązki najbardziej obciążają osobę? |
+| Priorytet | Jaki cel ma dla niej największe znaczenie? |
+| Koordynacja | Kto uzgodni dalsze kroki i przekaz informacji? |
+
+Warto odróżnić potrzebę wsparcia od wyboru terapii. W przypadku rozbieżnych zaleceń nie wybieramy samodzielnie jednej instrukcji. Oznaczamy wersję i źródło dokumentów, a nieustaloną kwestię przekazujemy uprawnionemu zespołowi. Modelowa karta ma umożliwić rozmowę o wyborach, nie kwalifikowanie do leczenia ani zmianę leków. [Stacja C i D](praktyka.md#stacja-c-obciążenie-opieką-i-priorytety) stosują wyłącznie fikcyjne dane.
+
 ## Źródła
 
 1. AHA. [Management of Acute Coronary Syndrome in the Older Adult Population](https://professional.heart.org/en/science-news/management-of-acute-coronary-syndrome-in-the-older-adult-population), 2022, EN.
 2. NICE. [Transient loss of consciousness in over 16s, QS71, statement 1](https://www.nice.org.uk/guidance/qs71/chapter/quality-statement-1-initial-assessment-recording-the-event-clinical-history-and-physical-examination), EN.
+
+3. NICE. [Multimorbidity: clinical assessment and management NG56, §1.6.3–7, 1.6.17](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations), EN. Wytyczna brytyjska, nie przepis prawa polskiego; odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 28.12.2026. Cel 2500–3500 słów, recenzja i Moodle otwarte.
