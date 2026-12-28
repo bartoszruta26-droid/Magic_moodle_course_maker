@@ -1071,6 +1071,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Dokumentowanie stosowanych metod
 - Zasady zgłaszania działań niepożądanych
 
+- [Warsztat: przypadek, zgłoszenie, sygnał i ryzyko](13_10_bezpieczenstwo_terapii_komplementarnych.md#29-warsztat-przypadek-zgłoszenie-sygnał-i-ryzyko) · [H5P](h5p/13_10_cztery_pola_zgloszenia.h5p)
+
 ---
 
 ## Moduł 14. Etyka i komunikacja w neurologii

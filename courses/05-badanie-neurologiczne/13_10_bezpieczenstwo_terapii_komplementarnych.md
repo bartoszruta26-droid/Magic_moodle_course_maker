@@ -1219,6 +1219,9 @@ Poniższe źródła dobrano z uwzględnieniem regulatorów, instytucji państwow
 28. **European Medicines Agency.** Implementation of the pharmacovigilance legislation.  
     https://www.ema.europa.eu/en/human-regulatory-overview/pharmacovigilance-overview/legal-framework-pharmacovigilance/implementation-pharmacovigilance-legislation
 
+29. EMA. [Reporting suspected side effects](https://www.ema.europa.eu/en/about-us/what-we-do/safety-medicines/reporting-suspected-side-effects), EN, odczyt 28.12.2026.
+30. EMA. [EudraVigilance web report user guide, EMA/198270/2026](https://www.ema.europa.eu/system/files/documents/regulatory-procedural-guideline/adr_web-report-user-guide-en_2026_v22-en.pdf#page=4), EN; [polski poradnik interpretacji zgłoszeń](https://www.adrreports.eu/docs/Guide_Interpretation%20of%20spontaneous%20ICSRs_PL.pdf). Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
 ---
 
 ## 27. Materiały edukacyjne i narzędzia praktyczne
@@ -1239,3 +1242,27 @@ Przed zastosowaniem konkretnego produktu należy sprawdzić aktualną dokumentac
 Bezpieczna opieka nad pacjentem neurologicznym wymaga rzetelności, szacunku i odpowiedzialności. Należy wysłuchać pacjenta bez uprzedzeń, ustalić fakty, odróżnić wiedzę potwierdzoną od hipotez i jasno powiedzieć, czego jeszcze nie wiadomo. Współczesna medycyna nie wymaga odrzucania kultury, tradycji ani duchowości pacjenta; wymaga natomiast, aby żadna praktyka nie narażała go na możliwą do uniknięcia szkodę i nie odbierała mu dostępu do właściwego leczenia.
 
 Najwyższym priorytetem pozostaje życie, zdrowie, godność i świadoma decyzja pacjenta. Prawdziwa troska łączy wiedzę z pokorą wobec niepewności, a szacunek dla przekonań z odwagą jasnego nazywania zagrożeń.
+
+## 29. Warsztat: przypadek, zgłoszenie, sygnał i ryzyko
+
+Europejska Agencja Leków opisuje EudraVigilance jako system monitorowania zgłoszeń podejrzewanych działań niepożądanych produktów leczniczych. Zgłoszenie jest istotną informacją dla nadzoru, lecz nie potwierdza samo przyczyny wystąpienia objawu. EMA analizuje dane wraz z innymi źródłami, uwzględniając m.in. duplikaty oraz współistniejące czynniki [29]. Podręcznik portalu z 2026 r. przestrzega przed ustalaniem prawdopodobieństwa reakcji na podstawie liczby spontanicznych zgłoszeń [30]. Nie należy rozszerzać tych zasad na wszystkie suplementy jak na produkty lecznicze; właściwa ścieżka zależy od kategorii produktu, a pomoc medyczna ma pierwszeństwo.
+
+| Pole | Znaczenie |
+|---|---|
+| Przypadek | Rekord określonej sytuacji, potencjalnie z kilkoma reakcjami |
+| Reakcja | Jedno opisane zdarzenie podejrzewane |
+| Mianownik | Potrzebna liczba osób objętych określoną obserwacją; nieznana w prostym zestawieniu spontanicznych zgłoszeń |
+| Sygnał | Wymaga dalszej oceny, nie jest automatycznym dowodem przyczynowości |
+
+W modelu A trzy fikcyjne przypadki obejmują odpowiednio dwa, jeden i trzy rodzaje reakcji. Suma reakcji wynosi sześć, liczba przypadków trzy. Nie obliczamy prawdopodobieństwa reakcji, ponieważ nie ma danych o osobach narażonych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| BT1 | Sześć opisanych reakcji nazwano sześcioma osobami. | Rozdzielić oba liczniki. |
+| BT2 | Dziesięć zgłoszeń uznano za 10% ryzyka. | Brak właściwego mianownika; nie szacować częstości. |
+| BT3 | Zgłoszenie nazwano dowodem przyczynowości. | Zachować niepewność i potrzebę profesjonalnej oceny. |
+| BT4 | Dwie wersje jednego fikcyjnego rekordu zsumowano bez sprawdzenia. | Rozpoznać ryzyko podwójnego liczenia. |
+| BT5 | Z rejestru leków wyprowadzono wniosek o bezpieczeństwie wszystkich suplementów. | Rozróżnić kategorie produktowe i źródła. |
+| BT6 | Karta opisuje nagłe ciężkie pogorszenie przed zgłoszeniem. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+[H5P: cztery pola zgłoszenia](h5p/13_10_cztery_pola_zgloszenia.h5p) — klikalna plansza, etapy, animacja i trzy pytania decyzyjne z indywidualnymi objaśnieniami. Alternatywa: tabela. Nie wprowadzamy prawdziwych danych, nie wysyłamy zgłoszeń i nie zmieniamy leczenia. Pakiet content-only, renderowanie i recenzja otwarte.
