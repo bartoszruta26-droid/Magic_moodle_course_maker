@@ -67,3 +67,18 @@ Uczestnik otrzymuje dwa umowne sześciopolowe schematy. Pierwszy zawiera obszary
 ## Stacja I. Nakładanie zbiorów
 
 Na abstrakcyjnej mapie 8 pól cztery opisują zgłoszony kontakt, pięć zawiera opis zmian, trzy należą do obu zbiorów. Tylko kontakt: 1; tylko zmiany: 2; oba: 3; żadne: 2. Wspólne pola stanowią 3/8 = 37,5% wszystkich pól albo 3/5 = 60% pól z opisem zmian. Mianowniki nie są wymienne; żaden wynik nie jest estymatorem prawdopodobieństwa konkretnej choroby. Uczestnik wskazuje źródło, datę i pytanie do odpowiedzialnego zespołu. H5P pozostaje powiązany.
+
+## Stacja J. Dwie skale rozmieszczenia
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| R25 | Okolica owłosiona, brak informacji o relacji zmian do mieszków. | Nie przypisywać wzorca mieszkowego. |
+| R26 | Opis wymienia elementy położone wokół mieszków, lecz nie podaje ich okolicy. | Zachować relację lokalną i oznaczyć brak lokalizacji. |
+| R27 | Jeden element opisano jako grudkę, więc uznano wszystkie za okołomieszkowe. | Rozdzielić morfologię od topografii, nie uogólniać. |
+| R28 | Opis zawiera dwie odmienne relacje przestrzenne w tej samej okolicy. | Zachować obie bez przypisywania jednego wzorca wszystkim elementom. |
+| R29 | Dwa przekłady terminu różnią się zakresem. | Wrócić do definicji ILDS i oznaczyć niepewność tłumaczenia. |
+| R30 | Fikcyjna karta obejmuje ciężkie nagłe pogorszenie i duszność. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+## Stacja K. Zakres informacji
+
+W 15 syntetycznych opisach 12 wskazuje okolicę, 10 relację wobec mieszków, osiem oba pola. Oba: 8/15; co najmniej jedno: 14/15; żadnego: 1/15. To kompletność zapisów, nie częstość zmian mieszkowych ani diagnoza. Uczestnik odróżnia pojęcia: morfologia, okolica i relacja miejscowa. Nie oglądamy ani nie dotykamy skóry, nie wykorzystujemy realnych zdjęć. H5P pozostaje powiązany.

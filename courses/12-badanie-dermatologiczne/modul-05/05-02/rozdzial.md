@@ -62,6 +62,12 @@ Zakres rozmieszczenia nie jest tym samym co jego konfiguracja. Zmiana pojedyncza
 
 DermNet w materiale CME o kontaktowym zapaleniu skóry [9] wskazuje, że lokalizacja może być informacją pomocną w poszukiwaniu przyczyny, ale rozprzestrzenienie poza obszar kontaktu może występować między innymi w mechanizmie alergicznym. Zbieżność geometryczna z fikcyjną mapą ekspozycji nie potwierdza określonego mechanizmu; nie zaś każda zmiana poza tym obszarem wyklucza związek. W analizie zachowujemy oddzielne metryki zgłoszonego kontaktu, obserwowanego rozmieszczenia i dat. Nie prowokujemy kontaktu z substancjami, nie wykonujemy testów i nie proponujemy odstawienia leków. [Stacja H–I](praktyka.md#stacja-h-dwie-mapy-i-chronologia) dotyczy rozpoznania ograniczeń danych, a nie diagnostyki.
 
+## 5.2.7. Rozmieszczenie mieszkowe i skala opisu
+
+Słownik ILDS z 2016 r. rozróżnia podstawowe określenia morfologii od dodatkowych określeń rozmieszczenia, kształtu i topografii [10]. Określenie mieszkowe lub okołomieszkowe odnosi się do relacji zmiany wobec struktur mieszków włosowych. Nie jest ono kategorią kształtu ani równoznaczne z określoną przyczyną. Rozmieszczenie na większej skali, np. na plecach, opisuje inne pole niż relacja pojedynczego elementu do mieszka. Mogą zostać odnotowane równocześnie, ale żadne nie zastępuje drugiego. W fikcyjnym opisie nie przypisuje się związku z mieszkiem wyłącznie dlatego, że zmiana znajduje się w okolicy owłosionej.
+
+ILDS udostępnia także przekłady słownictwa m.in. na rosyjski, chiński i japoński [11]. Celem ćwiczenia jest porównanie znaczenia pojęć, nie automatyczne utożsamianie wszystkich odpowiedników. W razie niejasnego tłumaczenia zachowujemy termin oryginalny i prosimy właściwego specjalistę o sprawdzenie znaczenia. Artykuł źródłowy dostępny jest na licencji z ograniczeniem użycia komercyjnego; korzystamy z odsyłacza, nie reprodukujemy tabel ani zdjęć. W [stacji J–K](praktyka.md#stacja-j-dwie-skale-rozmieszczenia) analizujemy wyłącznie abstrakcyjne karty.
+
 ## Źródła
 
 1. DermNet. [Terminology in dermatology](https://dermnetnz.org/topics/terminology), EN.
@@ -73,4 +79,6 @@ DermNet w materiale CME o kontaktowym zapaleniu skóry [9] wskazuje, że lokaliz
 7. DermNet. [Intertrigo](https://dermnetnz.org/topics/intertrigo), EN; przykłady zróżnicowania przyczyn zmian w fałdach.
 8. DermNet. [Flexural psoriasis](https://dermnetnz.org/topics/flexural-psoriasis), EN; przykład opisu rozmieszczenia. Nie kopiowano zdjęć, zwłaszcza wrażliwych.
 9. DermNet. [Contact dermatitis – CME](https://dermnetnz.org/cme/dermatitis/contact-dermatitis-cme), EN; fragment o rozmieszczeniu i jego ograniczeniach, odczyt 28.12.2026. Odsyłacz bez reprodukcji dokumentu, zdjęć lub procedur.
+10. Nast A, Griffiths CEM, Hay R, Sterry W, Bolognia JL. [The 2016 ILDS revised glossary for the description of cutaneous lesions](https://ilds.contentfiles.net/media/documents/ILDS-Glossary-Cutaneous-Lesions.pdf#page=4). Br J Dermatol. 2016;174:1351–1358. doi:10.1111/bjd.14419, EN, tabela 2; CC BY-NC, odsyłacz bez reprodukcji.
+11. ILDS. [Glossary for Dermatology Terms](https://www.ilds.org/what-we-do/project-and-programme/glossary-for-dermatology-terms/), EN, lista przekładów m.in. RU, ZH, JA; odczyt 28.12.2026.
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów lub zdjęć.
