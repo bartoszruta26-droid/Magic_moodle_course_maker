@@ -24,6 +24,7 @@
    - 1.5.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.5.3. Przypadek kliniczny, dokumentacja i samoocena
 1.6. Bezpieczeństwo i higiena badania
+   - [Materiał praktyczny](1_6_bezpieczenstwo_i_higiena_badania.md) · [H5P](h5p/01_06_cztery_pola_bezpieczenstwa.h5p)
    - 1.6.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 1.6.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.6.3. Przypadek kliniczny, dokumentacja i samoocena

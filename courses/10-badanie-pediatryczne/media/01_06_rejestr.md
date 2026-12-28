@@ -1,0 +1,4 @@
+# Rejestr multimediów — 1.6 Bezpieczeństwo i higiena badania
+
+- [H5P: cztery pola bezpieczeństwa](../h5p/01_06_cztery_pola_bezpieczenstwa.h5p) — autorski szablon kursowy: 4 hotspoty, 4 wybierane obrazy etapów, GIF 4 klatki/3,2 s bez zapętlenia, 3 decyzje z objaśnieniami. Alternatywa: [rozdział 1.6](../1_6_bezpieczenstwo_i_higiena_badania.md). Opracowanie kursowe 28.12.2026, odrębnej licencji publicznej nie potwierdzono; odtwarzanie i import pozostają PENDING. Opis alternatywny w pakiecie oraz w rozdziale.
+- [WHO standard 8](https://www.who.int/publications/i/item/9789241565554), EN; [CDC Standard Precautions](https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html), EN; [CDC Core Practices](https://www.cdc.gov/infection-control/hcp/core-practices/), EN. Odsyłacze do oficjalnych dokumentów, bez kopiowania grafik; sprawdzenie 28.12.2026.
