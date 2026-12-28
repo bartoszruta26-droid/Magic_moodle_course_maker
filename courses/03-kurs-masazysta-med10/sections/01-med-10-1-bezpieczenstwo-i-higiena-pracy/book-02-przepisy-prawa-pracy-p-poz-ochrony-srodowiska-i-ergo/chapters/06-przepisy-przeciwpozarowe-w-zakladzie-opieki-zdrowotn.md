@@ -1,55 +1,70 @@
 # 1.2.5. Przepisy przeciwpożarowe w zakładzie opieki zdrowotnej i gabinecie masażu
 
-*Rozdział szczegółowy (podrozdział) tematu 1.2 — Przepisy prawa pracy, p.poż., ochrony środowiska i ergonomii*
+*Rozdział szczegółowy tematu 1.2 — prawo pracy, ochrona przeciwpożarowa, środowisko i ergonomia.*
 
-## Dlaczego to ważne
+> Szkic do niezależnego przeglądu specjalisty ochrony przeciwpożarowej i BHP. Zastępuje wcześniejszy nietematyczny szablon masażu oraz nieprecyzyjne uogólnienie o szkoleniu co dwa lata. Ćwiczenia na dokumentach i planach fikcyjnych, bez używania ognia, gaśnic, urządzeń elektrycznych lub przenoszenia uczestników. Nie jest instrukcją przeciwpożarową konkretnego obiektu ani potwierdzeniem uprawnień MED.10.
 
-Ochrona przeciwpożarowa opiera się na zasadzie wzajemności: technika (drogi ewakuacyjne, oznakowanie, podręczny sprzęt gaśniczy — kontrola gaśnic co 12 miesięcy, hydrantów wewnętrznych raz w roku; przeglądy instalacji z protokołem) i organizacja (instrukcja bezpieczeństwa pożarowego, wyznaczenie osób do zwalczania pożaru i ewakuacji, szkolenie pracowników w dniu zatrudnienia i następnie co 2 lata). Plan ewakuacji gabinetu musi uwzględniać osoby leżące na stole masażnym: priorytetem jest ewakuacja ludzi, potem mienia; punkt zbiórki weryfikowany listą obecności.
+## 1. Kto odpowiada za ochronę przeciwpożarową?
 
-## Istota zagadnienia — ujęcie systematyczne
+Ustawa o ochronie przeciwpożarowej, art. 3–4 [1], określa obowiązki związane z zabezpieczeniem obiektów oraz odpowiedzialność właściciela, zarządcy lub użytkownika. Do zadań należy między innymi zapewnienie warunków bezpiecznej ewakuacji, wymaganych urządzeń, ich przeglądów, zapoznanie pracowników z przepisami i ustalenie postępowania w razie zagrożenia. Podział odpowiedzialności zależy od podstawy prawnej i umów odnoszących się do konkretnego obiektu. Nie jest identyczny dla każdego pracownika wynajmującego gabinet.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+W gabinecie w podmiocie leczniczym mogą przebywać osoby, które potrzebują pomocy w poruszaniu się. Plan powinien uwzględniać rzeczywiste funkcje budynku, strefy, dostępne środki i organizację pomocy. Uczestnik nie projektuje samodzielnie dróg ewakuacji, nie przenosi osoby leżącej na stole i nie podejmuje ćwiczenia w obiekcie bez właściwego nadzoru.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+## 2. Przeglądy i instrukcja: odrębne obowiązki
 
-## Metodyka postępowania — krok po kroku
+Rozporządzenie MSWiA o ochronie przeciwpożarowej budynków (tekst jednolity Dz.U. 2023 poz. 822, ze zm.) w §3 ust. 2–3 przewiduje przeglądy i konserwację urządzeń przeciwpożarowych oraz gaśnic według właściwych wymagań i okresów ustalonych przez producenta, co najmniej raz w roku. Szczególne wymaganie §3 ust. 4 dotyczy prób ciśnieniowych węży hydrantów wewnętrznych raz na pięć lat. Przegląd techniczny i próba określonego elementu nie są tożsame.
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+Instrukcja bezpieczeństwa pożarowego, jeżeli jest wymagana dla danego obiektu, podlega aktualizacji co najmniej raz na dwa lata, a także po istotnej zmianie użytkowania lub technologii wpływającej na ochronę przeciwpożarową (§6 ust. 7). §6 ust. 8 przewiduje ściśle określone wyjątki od obowiązku posiadania instrukcji. Nie zakładamy zwolnienia na podstawie samej nazwy „mały gabinet”. Odstęp aktualizacji instrukcji nie jest automatycznie uniwersalnym okresem szkolenia pracowników. Należy odrębnie sprawdzić właściwe wymagania BHP i przeciwpożarowe.
 
-## Scenariusz sytuacyjny (studium przypadku)
+| Pole | Co analizujemy na fikcyjnej karcie |
+|---|---|
+| Odpowiedzialność | Kto odpowiada za dany zakres obiektu i na jakiej podstawie? |
+| Przegląd | Którego elementu dotyczy potwierdzenie i zgodnie z jaką instrukcją? |
+| Instrukcja | Czy jest wymagana, jaki ma zakres i wersję? |
+| Ewakuacja | Czy organizacja uwzględnia osoby wymagające pomocy? |
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+Zmiany z 2024 r. (poz. 1716) wprowadziły m.in. wymagania dotyczące czujek w określonych pomieszczeniach i budynkach, z przepisami przejściowymi. Zmiana z 2026 r. (poz. 1276) dotyczy oznaczania ustawowo określonych punktów schronienia. Nie oznacza automatycznie, że każdy gabinet jest takim punktem. Przed zastosowaniem szczegółowych obowiązków właściwa osoba powinna zweryfikować aktualny tekst i przeznaczenie obiektu.
 
-## Najczęstsze błędy początkujących
+## 3. Zasady zgłoszenia i ewakuacji
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+Materiały Komendy Głównej PSP wskazują konieczność niezwłocznego ostrzeżenia osób zagrożonych i powiadomienia służb pod numerem 112 [5]. W razie rzeczywistego zagrożenia pierwszeństwo ma bezpieczeństwo ludzi. Należy postępować zgodnie z lokalną organizacją ewakuacji i poleceniami służb, bez opóźniania wezwania pomocy dla ochrony wyposażenia. Nie wchodzimy w strefę zagrożenia i nie podejmujemy działań narażających własne życie. Jeżeli osoba wymaga specjalnej pomocy, przekazujemy ratownikom jej położenie i potrzebę pomocy, nie improwizując niebezpiecznego transportu.
 
-## Pytania utrwalające
+~~~mermaid
+flowchart TD
+ A[Zauwazone zagrozenie] --> B[Ostrzezenie i wezwanie 112]
+ B --> C[Wlasciwy plan ewakuacji i bezpieczenstwo ludzi]
+ C --> D[Informacja dla sluzb]
+~~~
 
-1. Omów mechanizmy leżące u podstaw: Przepisy przeciwpożarowe w zakładzie opieki zdrowotnej i gabinecie masażu. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+Opis alternatywny: ostrzeżenie, wezwanie pomocy, bezpieczna ewakuacja według lokalnych zasad i informacja służbom. Schemat nie zastępuje instrukcji obiektu.
 
-## Słowniczek minimalny
+## 4. Pracownia A. Sześć kart dokumentacyjnych
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PP1 | W wykazie znajduje się gaśnica, brak potwierdzenia przeglądu. | Rozdziel obecność od sprawności; zgłoś do odpowiedzialnej osoby. |
+| PP2 | Aktualizację instrukcji co dwa lata przedstawiono jako identyczny cykl wszystkich szkoleń. | Sprawdź odrębne podstawy prawne. |
+| PP3 | Gabinet jest mały, ale brak danych o strefie pożarowej. | Nie orzekaj zwolnienia z instrukcji. |
+| PP4 | Zmieniono organizację gabinetu, nie oceniono wpływu na warunki ewakuacji. | Przekaż potrzebę przeglądu właściwej osobie. |
+| PP5 | W fikcyjnym planie pominięto osobę wymagającą pomocy w poruszaniu się. | Zidentyfikuj lukę w planie, nie improwizuj sposobu przenoszenia. |
+| PP6 | W scenariuszu pojawia się dym i realne zagrożenie. | Natychmiast ostrzeż osoby zagrożone i wezwij 112; stosuj właściwe zasady bezpieczeństwa. |
 
----
+## 5. Pracownia B. Kalendarz i dokumentacja
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+Modelowy przegląd przeprowadzono 10 lutego, z instrukcji producenta wynika okres sześciomiesięczny. Nie czekamy automatycznie roku: zadaniem jest wskazanie w modelu terminu 10 sierpnia, z uwzględnieniem odpowiedzialnego personelu. W odrębnym przykładzie instrukcja ma aktualizację co dwa lata, lecz wcześniej nastąpiła zmiana użytkowania mogąca wpływać na ochronę. Wskaż potrzebę aktualizacji według §6 ust. 7, nie utożsamiaj jej z przeglądem gaśnicy.
+
+**Rachunek kontroli:** z 12 umownych kart osiem wskazuje właściwy element wyposażenia, siedem datę, pięć oba. Oba: 41,7%; co najmniej jedno: 10/12; żadnego: 2/12. To kompletność dokumentacji, nie dowód sprawności urządzeń. Po dwa punkty za kartę i po cztery za obliczenia oraz nazwanie ograniczeń.
+
+[H5P — cztery pola ochrony przeciwpożarowej](01_02_05_cztery_pola_ochrony_ppoz.h5p): klikalna plansza, cztery etapy, GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabele. Pakiet content-only, renderowanie i import otwarte.
+
+## Źródła
+
+1. [Ustawa o ochronie przeciwpożarowej, Dz.U. 2025 poz. 188, art. 3–4](https://eli.gov.pl/eli/DU/2025/188/ogl/pol), z późn. zm., w tym Dz.U. 2026 poz. 815.
+2. [Rozporządzenie, Dz.U. 2023 poz. 822, §3 i §6](https://eli.gov.pl/api/acts/DU/2023/822/text.html), tekst jednolity z późniejszymi zmianami.
+3. [Dz.U. 2024 poz. 1716](https://eli.gov.pl/eli/DU/2024/1716/ogl/pol).
+4. [Dz.U. 2026 poz. 1276](https://eli.gov.pl/eli/DU/2026/1276/ogl/pol), zmiana obowiązuje od 30.09.2026.
+5. KG PSP. [Pożary](https://www.gov.pl/web/kgpsp/pozary), PL, oraz [Bezpieczna ewakuacja](https://www.gov.pl/web/kgpsp/bezpieczna-ewakuacja), PL; materiały i filmy wyłącznie jako odsyłacze.
+
+Odczyt 28.12.2026. Cel 2500–3500 słów, niezależna weryfikacja prawna i przeciwpożarowa oraz pilotaż Moodle otwarte.
 
 <!-- subch-v2 -->
