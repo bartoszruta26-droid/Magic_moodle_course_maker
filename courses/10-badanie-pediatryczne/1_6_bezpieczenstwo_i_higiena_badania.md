@@ -52,6 +52,25 @@ Opis alternatywny: w pierwszej kolejności uwzględnia się nagłe zagrożenie, 
 
 W 16 modelowych kartach stanowiska 12 zawiera odnotowany status wyposażenia, 10 wskazaną rolę, osiem oba pola. Oba: 50%; co najmniej jedno: 14/16 = 87,5%. Dwie karty nie mają żadnego. To audyt dokumentacji, nie miara częstości zakażeń ani dowód bezpieczeństwa placówki. Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie ograniczeń. H5P zawiera klikaną mapę, cztery obrazy etapów, GIF 3,2 s bez zapętlenia oraz trzy pytania decyzyjne. Szablon graficzny pochodzi z materiałów własnych kursów; tabele stanowią alternatywę tekstową. Import, działanie i dostępność pozostają do pilotażu.
 
+## Pracownia D. Higiena oddechowa od pierwszego kontaktu
+
+W placówce pediatrycznej rodziny mogą zgłaszać się zarówno z objawami zakażenia, jak i z innych powodów. [CDC Core Practices, §5e][3] podkreśla potrzebę wczesnego rozpoznawania sytuacji potencjalnie zakaźnych już w pierwszym miejscu kontaktu, dostępu do materiałów higienicznych i informacji, a tam, gdzie jest to możliwe, odpowiedniej organizacji przestrzeni. [CDC – Preventing Transmission of Viral Respiratory Pathogens][4] uwzględnia dostępność komunikatów oraz ograniczenia dotyczące stosowania masek w zależności od wieku i przeciwwskazań. Zalecenie amerykańskie nie jest uniwersalną instrukcją nakładania maski każdemu dziecku. Dobór środków ochronnych i organizacja postępowania należą do właściwego personelu. Wczesne rozpoznanie potrzeby pomocy nie oznacza rozpoznania konkretnego drobnoustroju. Nigdy nie odraczamy pilnej profesjonalnej pomocy dla wypełnienia karty lub realizacji planowej procedury organizacyjnej.
+
+### Stacja D1. Dostępność informacji na wejściu
+
+Prowadzący przekazuje fikcyjny plan poczekalni. Na planszy znajdują się wejście, miejsce uzyskiwania informacji, przestrzeń oczekiwania i symbol właściwej roli medycznej. Uczestnik wskazuje, które informacje powinny być dostępne przed rejestracją i w jaki sposób opisać braki w dokumentacji. Nie kontaktuje się z faktycznymi dziećmi, nie dobiera środków ochronnych i nie symuluje kaszlu ani kryzysu oddechowego. W razie ograniczeń językowych lub sensorycznych wskazuje potrzebę dostępnej formy informacji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| BH7 | Informacja o kaszlu jest dostępna dopiero za strefą oczekiwania. | Wskazać lukę w organizacji pierwszego kontaktu. |
+| BH8 | Nie ustalono drobnoustroju, więc zignorowano zgłoszone objawy. | Zachować potrzebę właściwej oceny bez przesądzania etiologii. |
+| BH9 | Jedno zalecenie dotyczące maski zastosowano bez uwzględnienia wieku i ograniczeń. | Przekazać do właściwej oceny, nie narzucać rozwiązania. |
+| BH10 | Informację opublikowano wyłącznie małym drukiem. | Zaplanować dostępny wariant dla rodziny i dziecka. |
+| BH11 | Zmianę miejsca oczekiwania zapisano jako potwierdzenie bezpieczeństwa. | Oddzielić działanie organizacyjne od jego rezultatu. |
+| BH12 | W modelowej karcie występuje ciężkie nagłe pogorszenie oddychania. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za wskazanie odpowiedzialności, ograniczeń i pierwszeństwa pomocy. W zestawie 10 modelowych plansz 8 zawiera informację na wejściu, 6 potwierdzony dostępny format, 5 oba pola. Oba: 50%, co najmniej jedno: 90%. Wskaźniki odnoszą się wyłącznie do dokumentacji, nie skuteczności zapobiegania zakażeniom. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities][1], standard 8, 2018, EN.
@@ -60,5 +79,8 @@ W 16 modelowych kartach stanowiska 12 zawiera odnotowany status wyposażenia, 10
 [1]: https://www.who.int/publications/i/item/9789241565554
 [2]: https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html
 [3]: https://www.cdc.gov/infection-control/hcp/core-practices/
+
+4. CDC. [Preventing Transmission of Viral Respiratory Pathogens in Healthcare Settings][4], §3 i dostępność informacji, EN.
+[4]: https://www.cdc.gov/infection-control/hcp/viral-respiratory-prevention/
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna i pedagogiczna oraz Moodle otwarte.
