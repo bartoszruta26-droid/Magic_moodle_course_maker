@@ -88,6 +88,39 @@ W trzyosobowej grupie jedna osoba odczytuje kartę, druga wyjaśnia jej modelow�
 [3]: https://www.ahrq.gov/health-literacy/improve/precautions/guide/spoken.html
 [4]: https://www.england.nhs.uk/wp-content/uploads/2016/11/nhse-access-info-comms-policy.pdf#page=26
 
+## 7. Stacja E. Wersja pisemna w języku wybranym przez osobę
+
+Tłumaczenie pisemne dokumentu, ustny przekład rozmowy i odczyt dokumentu w innym języku to odrębne zadania. [AHRQ, narzędzie 9][5] wskazuje na konieczność rozpoznania preferencji zarówno ustnej, jak i pisemnej oraz wyboru odpowiednio przygotowanego specjalisty. [AHRQ, komunikacja pisemna][6] zaleca ocenę zrozumiałości dokumentów i rejestrowanie dat ich przeglądu. W ćwiczeniu zastosujemy te zasady do neutralnych informacji o organizacji zajęć, bez danych osobowych i bez uzyskiwania zgód medycznych. Dokument po poprawnym przekładzie językowym nadal wymaga sprawdzenia aktualności treści.
+
+### Karta redakcyjna PL–EN–DE
+
+| Polski | English | Deutsch |
+|---|---|---|
+| Termin jest proponowany, niepotwierdzony. | The time is proposed, not confirmed. | Der Termin ist vorgeschlagen, aber noch nicht bestätigt. |
+| Zmiana obowiązuje od poniedziałku. | The change takes effect on Monday. | Die Änderung gilt ab Montag. |
+| Proszę korzystać z aktualnej wersji informacji. | Please use the current version of the information. | Bitte verwenden Sie die aktuelle Fassung der Information. |
+| Czy otrzymał/a Pan/Pani nową wersję? | Have you received the new version? | Haben Sie die neue Fassung erhalten? |
+| Proszę sprawdzić datę i godzinę. | Please check the date and time. | Bitte prüfen Sie das Datum und die Uhrzeit. |
+| Nie trzeba podawać przyczyny odmowy. | You do not need to give a reason for declining. | Sie müssen keinen Grund für die Ablehnung nennen. |
+
+Przygotuj trzy kartki z fikcyjnym rozkładem warsztatu: wersja 1 z godziną 10:00, wersja 2 z godziną 11:00, wersja 3 z informacją, że termin pozostaje niepotwierdzony. Oznacz datę wydania i osobę odpowiedzialną za przegląd symbolem roli, np. R1. Nie używaj prawdziwych danych. Porównaj znaczenie, liczby i status zapisane w każdym języku. Następnie poproś drugą grupę, by na podstawie wybranej wersji wskazała, czy wiadomo, kiedy odbędą się ćwiczenia. Jeśli odpowiedzi różnią się między językami, zanotuj rozbieżność i zatrzymaj dystrybucję wadliwego modelowego komunikatu.
+
+### Sześć nowych kart kontrolnych
+
+| Karta | Problem | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| JN13 | Polska wersja podaje 11:00, angielska nadal 10:00. | Oznaczyć rozbieżność wersji, sprawdzić źródłowy termin; płynność przekładu nie rozwiązuje błędu rzeczowego. |
+| JN14 | Niemiecki tekst używa słowa „bestätigt”, choć termin jest proponowany. | Przywrócić informację o braku potwierdzenia; zmiana statusu może zmienić decyzję odbiorcy. |
+| JN15 | Broszura jest poprawna językowo, lecz ma niewielkie litery i gęste akapity. | Zmienić układ, sprawdzić czytelność; trafność słów i dostępność to dwie cechy. |
+| JN16 | Przekład daty 04/05 nie rozstrzyga miesiąca. | Użyć nazwy miesiąca i pełnego roku po sprawdzeniu oryginału. |
+| JN17 | Nowsza kartka nie ma numeru wersji ani daty. | Ustalić rzeczywistą wersję; nie zakładać aktualności z wyglądu. |
+| JN18 | Osoba wybrała rozmowę po angielsku, tekst po polsku. | Uszanować obie preferencje, zamiast automatycznie ustawiać jeden język. |
+
+Ocena obejmuje 12 punktów za przypadki oraz 4 za poprawność liczb, dat, rozróżnienie statusów i odnotowanie wersji. Przykład audytu: spośród 20 fikcyjnych dokumentów 15 ma aktualną datę, a 13 aktualną treść w obu językach; wspólnych 11. Oba kryteria spełnia 55%, przynajmniej jedno 17/20 = 85%. Trzy dokumenty wymagają kontroli obu pól. Nie jest to pomiar jakości wszystkich tłumaczeń, lecz wskazanie kolejki do sprawdzenia.
+
+[5]: https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html
+[6]: https://www.ahrq.gov/health-literacy/improve/precautions/guide/written.html
+
 ## Źródła
 
 1. HHS Office of Minority Health. [National CLAS Standards][1], EN.
@@ -98,6 +131,9 @@ W trzyosobowej grupie jedna osoba odczytuje kartę, druga wyjaśnia jej modelow�
 
 3. AHRQ. [Spoken Communication][3], EN.
 4. NHS England. [Accessible Information and Communication Policy, s. 26][4], EN, odsyłacz bez reprodukcji dokumentu.
+
+5. AHRQ. [Address Language Differences: Tool 9][5], wyd. 3, EN.
+6. AHRQ. [Written Communication][6], EN.
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Zachowano oznaczenie rekonstrukcji; wcześniejszy szablon procedur masażu zastąpiono materiałem językowym zgodnym z tematem. Recenzja i pilotaż otwarte; cel 2500–3500 słów.
 
