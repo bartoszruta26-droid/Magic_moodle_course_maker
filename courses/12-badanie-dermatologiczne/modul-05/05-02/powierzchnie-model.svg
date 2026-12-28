@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" role="img" aria-labelledby="title desc">
+<title id="title">Model geometryczny powierzchni zgięciowej i wyprostnej</title>
+<desc id="desc">Schemat dwóch prostych segmentów połączonych pod kątem. Wewnętrzny narożnik oznacza stronę zgięciową, zewnętrzny stronę wyprostną. Osobny symbol dwóch okręgów dotykających się ilustruje fałd skóry. To abstrakcyjny schemat, nie obraz anatomiczny.</desc>
+<rect width="640" height="340" rx="18" fill="#f3f7fc"/>
+<text x="32" y="40" font-family="sans-serif" font-size="24" font-weight="bold" fill="#16293a">Powierzchnia a lokalizacja</text>
+<path d="M92 235 L197 126 L302 235" fill="none" stroke="#7999ba" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M153 193 L197 147 L241 193" fill="none" stroke="#176b58" stroke-width="11" stroke-linecap="round"/>
+<path d="M166 128 Q197 87 228 128" fill="none" stroke="#a95716" stroke-width="11" stroke-linecap="round"/>
+<circle cx="197" cy="147" r="6" fill="#176b58"/>
+<path d="M197 147 L197 244" stroke="#176b58" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="52" y="280" font-family="sans-serif" font-size="18" fill="#176b58">1. Strona zgięciowa</text>
+<text x="52" y="307" font-family="sans-serif" font-size="18" fill="#8c4716">2. Strona wyprostna</text>
+<circle cx="438" cy="169" r="41" fill="#c6dcf3" stroke="#365d83" stroke-width="3"/>
+<circle cx="520" cy="169" r="41" fill="#c6dcf3" stroke="#365d83" stroke-width="3"/>
+<circle cx="479" cy="169" r="7" fill="#176b58"/>
+<path d="M479 178 L479 244" stroke="#176b58" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="368" y="280" font-family="sans-serif" font-size="18" fill="#16293a">3. Styk powierzchni</text>
+<text x="368" y="307" font-family="sans-serif" font-size="14" fill="#40596c">Fałd — schemat pojęciowy</text>
+</svg>

@@ -48,6 +48,14 @@ Określenie liniowy opisuje geometrię. Nie oznacza z konieczności przebiegu w�
 
 W [DermNet, Herpes zoster][6] opisano często jednostronny układ dermatomalny w przebiegu półpaśca. Jest to przykład charakterystycznego rozmieszczenia, nie reguła wystarczająca do rozpoznania. W praktycznym zapisie najpierw ustalamy okolicę oraz stronę, potem charakter i zasięg układu, odrębnie zachowujemy zgłoszone objawy oraz czas. Jeżeli raport nie opisuje określonej cechy, nie przypisujemy jej z typowej nazwy choroby. W [stacji D–E](praktyka.md#stacja-d-wzorzec-a-interpretacja) wszystkie informacje są modelowe.
 
+## 5.2.5. Powierzchnie zgięciowe, wyprostne i fałdy skóry
+
+DermNet [1] opisuje rozmieszczenie zgięciowe, wyprostne i akralne jako odrębne pojęcia lokalizacyjne. Powierzchnia zgięciowa w kontekście kończyny dotyczy strony związanej ze zgięciem stawu, a określenie wyprostna wskazuje odmienną powierzchnię. Fałd skóry nie musi znajdować się przy stawie; znaczenie posiada również wzajemny kontakt powierzchni skóry. Określenie akralny odnosi się do okolic dystalnych, np. palców, ale nie jest automatycznie tożsame z zajęciem całej kończyny. W źródłowych materiałach o zapaleniu fałdów skóry i łuszczycy zgięciowej [7,8] opisano zróżnicowane możliwe przyczyny oraz nakładanie się cech. Samo określenie okolicy nie pozwala potwierdzić żadnej z nich.
+
+![Abstrakcyjny schemat powierzchni zgięciowej (wewnętrzny narożnik), wyprostnej (zewnętrzny narożnik) i styku powierzchni w fałdzie](powierzchnie-model.svg)
+
+Rycina autorska: model pojęciowy, nie obraz anatomiczny ani kliniczny. W odrębnych kartach zachowujemy okolicę, stronę i zakres, a w razie braku informacji nie przypisujemy symetrii, etiologii lub rozpoznania. [Stacja F–G](praktyka.md#stacja-f-powierzchnia-i-zasięg) wykorzystuje wyłącznie abstrakcyjne mapy, bez oglądania, fotografowania lub dotykania skóry.
+
 ## Źródła
 
 1. DermNet. [Terminology in dermatology](https://dermnetnz.org/topics/terminology), EN.
@@ -56,4 +64,6 @@ W [DermNet, Herpes zoster][6] opisano często jednostronny układ dermatomalny w
 4. DermNet. [Blaschko lines](https://dermnetnz.org/topics/blaschko-lines), EN.
 5. DermNet. [Dermatomes](https://dermnetnz.org/topics/dermatomes), EN.
 6. DermNet. [Herpes zoster](https://dermnetnz.org/topics/herpes-zoster), EN, drobna aktualizacja 2025.
+7. DermNet. [Intertrigo](https://dermnetnz.org/topics/intertrigo), EN; przykłady zróżnicowania przyczyn zmian w fałdach.
+8. DermNet. [Flexural psoriasis](https://dermnetnz.org/topics/flexural-psoriasis), EN; przykład opisu rozmieszczenia. Nie kopiowano zdjęć, zwłaszcza wrażliwych.
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów lub zdjęć.

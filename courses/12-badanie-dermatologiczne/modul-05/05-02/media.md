@@ -8,3 +8,6 @@
 Odczyt 28.12.2026. Nie przechowujemy obrazów pacjentów.
 
 - [DermNet, Blaschko lines](https://dermnetnz.org/topics/blaschko-lines), [Dermatomes](https://dermnetnz.org/topics/dermatomes) i [Herpes zoster](https://dermnetnz.org/topics/herpes-zoster), EN, odczyt 28.12.2026. Przy stacji D–E porównaj słownictwo i źródłowe ilustracje wyłącznie na stronach wydawcy; nie pobierano ani nie reprodukowano zdjęć.
+
+- [Schemat powierzchni](powierzchnie-model.svg), autor: opracowanie własne kursowe, 28.12.2026; abstrakcyjna infografika wektorowa z title/desc, etykiety i kontrast; nie przedstawia skóry człowieka. Zakres licencji zgodnie z uzgodnieniem właściciela kursu; bez zewnętrznych zasobów.
+- [DermNet, Intertrigo](https://dermnetnz.org/topics/intertrigo) i [Flexural psoriasis](https://dermnetnz.org/topics/flexural-psoriasis), EN, odczyt 28.12.2026; wyłącznie odsyłacze merytoryczne, nie reprodukowano zdjęć.

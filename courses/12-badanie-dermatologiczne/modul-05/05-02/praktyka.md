@@ -35,3 +35,18 @@ Na modelowej mapie są trzy pary pól. Dwie pary mają odnotowane informacje po 
 ## Stacja E. Zakres dokumentacji
 
 W modelu 12 opisów dziewięć ma oznaczoną stronę, osiem podaje układ, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. Wynik nie opisuje występowania chorób. Ułóż dwa zdania różniące się tym, że jedno informuje o samym kształcie, drugie o rozmieszczeniu. Nie wykonuj badania na osobie; dotychczasowe H5P pozostaje powiązane.
+
+## Stacja F. Powierzchnia i zasięg
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| R13 | Dwa miejsca opisano jako łokcie, nie podano powierzchni. | Zachowaj okolicę, oznacz powierzchnię jako nieznaną. |
+| R14 | Kod zmiany dotyczy palca, zapis obejmuje całą kończynę. | Ogranicz przestrzenny zakres opisu do udokumentowanego pola. |
+| R15 | Każdy fałd został nazwany okolicą stawową. | Rozróżnij pojęcia, wykorzystując abstrakcyjny schemat. |
+| R16 | Fikcyjna karta zawiera ten sam wzorzec zgięciowy u dwóch osób; wywnioskowano identyczną przyczynę. | Zachowaj opis lokalizacji bez przypisywania etiologii. |
+| R17 | Obie strony opisano w różnym czasie, przedstawiono jako równoczesną symetrię. | Zachowaj daty i zakres porównania. |
+| R18 | Fikcyjny opis zawiera szybko narastające ciężkie pogorszenie. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+## Stacja G. Fikcyjny arkusz powierzchni
+
+W modelowych 14 kartach 10 wskazuje stronę, 9 powierzchnię, 7 oba pola. Oba: 50%; co najmniej jedno: 12/14; żadnego: 2/14. To zakres dokumentacji, nie częstość występowania zmian. Uczestnik porównuje schemat pojęciowy z dwiema fikcyjnymi kartami i zachowuje poprawną metrykę. Nie przeprowadza badania ani nie ocenia rzeczywistych zdjęć. H5P pozostaje powiązany.
