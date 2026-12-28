@@ -121,6 +121,29 @@ W ćwiczeniu nie tworzymy rzeczywistych formularzy ani nie kontaktujemy się z o
 
 W fikcyjnym rejestrze 20 kart wymagało uzupełnienia. W dziewięciu nadeszła odpowiedź, w sześciu termin jeszcze nie upłynął, w pięciu nie potwierdzono rezultatu. Udział otrzymanych odpowiedzi wynosi 9/20 = 45%. Nie oznacza to 45% potwierdzonych działań niepożądanych. Uczestnik opisuje dwie różne wersje karty oraz wskazuje brakujące informacje. Ocena (8 punktów): źródło, daty, status i granice wnioskowania po dwa punkty. H5P pozostaje powiązany; żadnych danych rzeczywistych ani prób ekspozycji.
 
+## 2.7.8. Pracownia F. Czy liczba zgłoszeń jest miarą ryzyka?
+
+Instrukcja EMA dla publicznego portalu EudraVigilance, EMA/198270/2026 [9], wyjaśnia zakres zestawień spontanicznych zgłoszeń. Jeden przypadek może obejmować kilka podejrzewanych reakcji i być uzupełniany kolejnymi zgłoszeniami. Publiczne zestawienie nie obejmuje wszystkich rodzajów danych, na przykład danych z badań klinicznych [10]. Nie dostarcza także odpowiedniego mianownika wszystkich osób narażonych. Wielkość zestawienia nie pozwala obliczyć prawdopodobieństwa reakcji po zastosowaniu produktu ani porównać w ten sposób bezpieczeństwa dwóch produktów.
+
+### Stacja F1 — odczyt jednostki i zakresu
+
+Uczestnik otrzymuje wyłącznie wymyśloną tabelę. Nie otwiera indywidualnych zgłoszeń ani nie identyfikuje osób. Przed interpretacją opisuje jednostkę liczbową, przedział czasu i poziom agregacji. Zestawienia odczytane w różnych dniach mogą mieć różny zakres aktualizacji; data opublikowania danych to nie data zdarzenia. Wniosek przedstawiamy jako opis zgłoszeń, nie indywidualną poradę.
+
+| Karta | Materiał fikcyjny | Rozwiązanie i uzasadnienie |
+|---|---|---|
+| WF25 | Jeden przypadek przypisano do trzech grup reakcji. | Nie liczyć trzech pacjentów; kategorie mogą się nakładać. |
+| WF26 | W zestawieniu 100 przypadków, w drugim 200. | Brak danych o ekspozycji i porównywalności; nie wnioskować o dwukrotnym ryzyku. |
+| WF27 | Informacja uzupełniająca opisuje reakcję już obecną w pierwotnej karcie. | Nie dodawać jej automatycznie jako odrębnego przypadku. |
+| WF28 | Zmieniono filtr okresu, zachowując tytuł tabeli. | Ujawnić różne zakresy; zestawienia nie są bezpośrednio porównywalne. |
+| WF29 | W publicznym zestawieniu brak danej reakcji. | Nie dowodzi to niemożliwości reakcji ani bezpieczeństwa produktu. |
+| WF30 | Nagłówek medialny nazywa zgłoszenia udowodnionymi alergiami. | Poprawić opis na podejrzenia; do oceny związku potrzebne są inne dane. |
+
+### Stacja F2 — obliczenie kontrolne
+
+W czysto fikcyjnym modelu 40 różnych przypadków, grupa A obejmuje 22, grupa B 17, a osiem przypadków należy do obu. Liczba przypadków z co najmniej jedną grupą wynosi 22 + 17 − 8 = 31, zatem 9 nie należy do żadnej z tych dwóch grup. Suma przynależności 39 nie oznacza 39 różnych osób ani wykrytych alergii. Udział 31/40 = 77,5% dotyczy tylko zdefiniowanego zestawienia, nie całej populacji stosującej lek.
+
+Ocenianie: za każdą kartę jeden punkt za poprawne nazwanie jednostki i jeden za ograniczenie interpretacji; cztery punkty za rachunek i wyjaśnienie mianownika. Nie używamy przekazu jako podstawy do rozpoczęcia, zmiany lub przerwania leczenia. W rzeczywistym bezpośrednim zagrożeniu życia należy wezwać 112/999.
+
 ## Źródła
 
 1. NICE. [Drug allergy: diagnosis and management, CG183, 1.2, s. 15–16](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=15), EN.
@@ -134,5 +157,8 @@ W fikcyjnym rejestrze 20 kart wymagało uzupełnienia. W dziewięciu nadeszła o
 
 7. EMA. [GVP Module VI, Rev 2, VI.B.3, s. 16](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/guideline-good-pharmacovigilance-practices-gvp-module-vi-collection-management-submission-reports-suspected-adverse-reactions-medicinal-products-rev-2_en.pdf#page=16), EN, odczyt 28.12.2026.
 8. EMA. [Reporting suspected side effects](https://www.ema.europa.eu/en/about-us/what-we-do/safety-medicines/reporting-suspected-side-effects), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+9. EMA. [EudraVigilance public web report user guide, EMA/198270/2026, s. 4](https://www.ema.europa.eu/system/files/documents/regulatory-procedural-guideline/adr_web-report-user-guide-en_2026_v22-en.pdf#page=4), EN, zakres i ograniczenia danych.
+10. EMA. [Data source](https://www.adrreports.eu/en/data_source.html) oraz [Viewing a report](https://www.adrreports.eu/en/viewing_reports.html), EN, przypadki, uzupełnienia i grupy reakcji; odczyt 28.12.2026, wyłącznie odsyłacze.
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. H5P content-only wymaga walidacji renderowania i importu, rozdział do dalszej rozbudowy 2500–3500 słów i niezależnej recenzji.
