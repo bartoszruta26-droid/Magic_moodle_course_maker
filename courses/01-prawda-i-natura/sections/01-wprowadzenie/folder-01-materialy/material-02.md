@@ -65,6 +65,35 @@ W ćwiczeniu oceniaj osobno rozpoznanie błędu, zachowanie dostępnych faktów 
 
 [Otwórz H5P: cztery pola odpowiedzialnego rozeznania](../h5p-01/sumienie_cztery_pola.h5p). Autorska numerowana infografika z czterema hotspotami, cztery obrazy porównawcze, animowana sekwencja i trzy decyzje z indywidualną informacją zwrotną. Alternatywa tekstowa: fakty → norma → niepewność → naprawa (kolejność można zmieniać, wracając do poprzedniego pola). Pakiet wykorzystuje wspólny szablon graficzny kursów; sprawdzenie działania w Moodle i dostępności klawiaturowej pozostaje otwarte.
 
+## 6. Pracownia trzech źródeł moralności czynu
+
+KKK 1750–1756 rozpatruje moralność działania w odniesieniu do wybranego przedmiotu, intencji oraz okoliczności. Nie chodzi wyłącznie o fizyczny opis zdarzenia, lecz o to, jakie działanie człowiek wybiera i ku czemu je kieruje. Dobra intencja nie czyni automatycznie każdego środka moralnie dobrym. Okoliczności i następstwa mają znaczenie, lecz nie wolno oceniać człowieka na podstawie pojedynczego skutku albo domniemanej intencji. Te rozróżnienia uzupełniają poprzednią kartę osądu sumienia. W ćwiczeniu nie badamy niczyjego realnego sumienia.
+
+| Pole | Pytanie do fikcyjnej karty |
+|---|---|
+| Przedmiot | Co faktycznie jest wybierane jako sposób działania? |
+| Intencja | Jaki cel został wprost podany w scenariuszu? |
+| Okoliczności | Jakie wiarygodne informacje dotyczą warunków oraz następstw? |
+| Niepewność | Czego nie wiemy i w jakim zakresie potrzebna jest korekta lub właściwa pomoc? |
+
+### Stacja III. Wybór środka i celu
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| S7 | Zespół chce zwiększyć uczestnictwo, rozważa podanie nieprawdziwej informacji o terminie. | Rozdziel dobry cel od niewłaściwego środka; wybierz prawdziwy komunikat. |
+| S8 | Uczestnik przekazuje pomoc, domagając się ujawnienia prywatnej historii. | Odróżnij dobro pomocy od warunku naruszającego prywatność. |
+| S9 | Osoba sprzeciwia się błędnemu zdaniu i zostaje nazwana wrogą. | Nie zastępuj oceny konkretnej tezy oceną osoby. |
+
+### Stacja IV. Kontekst i odpowiedzialność
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| S10 | Wspólne uzgodnienie zmieniono bez poinformowania uczestników. | Rozpoznaj okoliczność i potrzebę sprostowania. |
+| S11 | W fikcyjnej karcie nie podano intencji. | Nie dopisuj cudzych motywów; zachowaj niewiadomą. |
+| S12 | Poprawny wynik uzyskano przy nieuczciwym pominięciu cudzej pracy. | Oceniaj również wybrany sposób działania, nie sam wynik; rozważ naprawę. |
+
+Oceniaj po jednym punkcie za każde z czterech pól; maksimum 24. Przykład 18/24 = 75% kompletności analizy, a nie stopień moralnej wartości osoby. Uczestnik wskazuje źródło i uzasadnia dwie poprawki na fikcyjnych kartach, bez osobistych deklaracji. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 [KKK 1777–1782 – sąd sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html)
@@ -75,4 +104,6 @@ W ćwiczeniu oceniaj osobno rozpoznanie błędu, zachowanie dostępnych faktów 
 
 [KKK 1735 – wolność i odpowiedzialność](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html)
 
-Źródła sprawdzono 24.12.2026. Opracowanie autorskie; niezależna recenzja i próba importu Moodle pozostają otwarte.
+[KKK 1750–1754 – źródła moralności EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.index.html), [1755–1756 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.html), [cały artykuł ES](https://press.vatican.va/archive/catechism_sp/p3s1c1a4_sp.html). Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+Źródła sprawdzono 24 i 28.12.2026. Opracowanie autorskie; niezależna recenzja i próba importu Moodle pozostają otwarte.
