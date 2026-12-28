@@ -1,0 +1,71 @@
+::WIARA_FORM_02_ARISTOTELES_MOZNOSC_01::Arystoteles w De anima II.5 wyróżnia {
+~Wyłącznie dwa stopnie szybkości mówienia#Nie, nie mierzy tempa.
+=Dwa sensy możności poznania i aktualne użycie#Tak, chodzi o nabycie i korzystanie z posiadanej wiedzy.
+~Trzy rodzaje osób według wartości#Nie, to typologia opisów.
+}
+
+::WIARA_FORM_02_ARISTOTELES_MOZNOSC_02::R przyjęta, ale nie jest stosowana. Co wynika? {
+~Brak reguły#R została przyjęta.
+~Aktualne użycie#Brak potwierdzenia aktualnego użycia.
+=Akt względem przyjęcia i możność względem użycia#Tak, aspekt rozstrzyga.
+}
+
+::WIARA_FORM_02_ARISTOTELES_MOZNOSC_03::Które przejście oznacza przyjęcie R? {
+=P do A1#Tak, tworzy się stan przyjętej R.
+~A1 do A2#To użycie.
+~A2 do A1 przy zachowanej R#To koniec użycia.
+}
+
+::WIARA_FORM_02_ARISTOTELES_MOZNOSC_04::Koniec użycia i zachowana R oznacza {
+~Automatyczne wycofanie R#Nie, wycofanie to odrębna zmiana.
+=Powrót do stanu A1#Tak, zachowujemy przyjęcie.
+~Nową regułę S#Nie ma takiej przesłanki.
+}
+
+::WIARA_FORM_02_ARISTOTELES_MOZNOSC_05::Sam wynik 7 bez źródła reguły oznacza {
+=Nieustalony sposób uzyskania wyniku#Tak, wynik nie wystarcza.
+~Koniecznie R przyjęta#Nie, źródło może być inne.
+~Koniecznie R wycofana#Nie, brak podstawy.
+}
+
+::WIARA_FORM_02_ARISTOTELES_MOZNOSC_06::R przyjęta, brak K. Co jest opisanym ograniczeniem? {
+~Brak przyjętej R#R została przyjęta.
+~Brak jakiejkolwiek możności#Nie wynika.
+=Dostęp do K#Tak, to odrębny aspekt.
+}
+
+::WIARA_FORM_02_ARISTOTELES_MOZNOSC_07::R i S przyjęte, stosowanie S aktualne. Co wiemy o użyciu R? {
+~R na pewno stosowana#Nie, S nie dowodzi R.
+~R na pewno wycofana#Nie, nie wynika.
+=Nic, jeśli nie podano odpowiedniej informacji#Tak, identyfikatory są odrębne.
+}
+
+::WIARA_FORM_02_ARISTOTELES_MOZNOSC_08::Co oznacza X? {
+=Brak danych o danym polu#Tak, nie rozstrzygamy stanu.
+~Reguła na pewno nie istnieje#Brak wiadomości nie jest negacją.
+~Najniższy stopień wiedzy osoby#To model dokumentacji.
+}
+
+::WIARA_FORM_02_ARISTOTELES_MOZNOSC_09::Która wypowiedź myli stan i przejście? {
+~R pozostaje po zakończeniu użycia, jeśli tak podano#To poprawny opis.
+=Każde użycie R oznacza jej ponowne przyjęcie#Tak, użycie nie musi być nabyciem.
+~R przyjęta i stosowana to dwa aspekty#To odrębność aspektów.
+}
+
+::WIARA_FORM_02_ARISTOTELES_MOZNOSC_10::Jak traktujemy analogię katalogu? {
+=Jako ilustrację odrębnych sensów i przejść#Tak, ograniczony cel.
+~Jako test umysłów#Nie badamy osób.
+~Jako definicję wiary katolickiej#Model nie jest doktryną.
+}
+
+::WIARA_FORM_02_ARISTOTELES_MOZNOSC_11::Co wynika z identycznego końcowego wyniku B i C? {
+~Historie muszą być jednakowe#Nie, dane mogą różnić się.
+~Przyjęcie R zawsze było zbędne#Nie ma podstawy.
+=Nie rozstrzyga, czy wcześniej przyjęto nową R#Tak, wynik nie ustala historii.
+}
+
+::WIARA_FORM_02_ARISTOTELES_MOZNOSC_12::Jak rozumiemy związek komentarza Tomasza z Fides et ratio? {
+~Encyklika ustanawia model katalogu#To autorska analogia.
+=Rozróżniamy historyczną analizę i oficjalne nauczanie#Tak, źródła pełnią odmienne funkcje.
+~Komentarz zastępuje ocenę doktrynalną#Nie przypisujemy takiego statusu.
+}
