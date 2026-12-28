@@ -171,6 +171,41 @@ W drugiej rundzie prowadzący podaje krótki wypis zawierający dwa różne czas
 
 W 30 fikcyjnych kartach 23 zawierają potwierdzenie odbioru, 19 zawiera udokumentowane sprawdzenie wybranych pól, 17 oba elementy. Oba: 17/30 ≈ 56,7%; co najmniej jedno: 25/30 ≈ 83,3%; pięć nie ma żadnego z tych zapisów. Brak zapisu nie dowodzi, że rozmowa się nie odbyła. Nie mierzymy skuteczności leczenia ani zdolności rozpoznawania choroby. Po dwa punkty za karty SEM7–12, cztery za obliczenia oraz nazwanie ograniczenia. Dotychczasowy H5P pozostaje powiązany z warsztatem, bez zmiany jego pliku.
 
+## 10. Stacja VII. Zrozumienie informacji i granice przekazu
+
+[AHRQ, Health Literacy Universal Precautions Toolkit, wyd. 3, narzędzie 5][8] przedstawia metodę teach-back jako sprawdzenie, czy wyjaśnienie było zrozumiałe poprzez poproszenie odbiorcy o przedstawienie sensu własnymi słowami. Różni się ona od prostego pytania, czy osoba zrozumiała. Nie jest egzaminem dla osoby korzystającej z opieki, a jej wynik nie przesądza o zdolności do podjęcia decyzji ani o ważności zgody. [AHRQ TeamSTEPPS – Teach-Back][9] przedstawia ją także jako sposób wspierania komunikacji z wykorzystaniem właściwej pomocy językowej. To materiały szkoleniowe, nie rozszerzenie uprawnień uczestnika kursu naturopatycznego. Uczymy się sprawdzania jakości zwykłego przekazu organizacyjnego; decyzje diagnostyczne i terapeutyczne należą do kompetentnego zespołu.
+
+### Stacja VII.1. Dwie wersje rozmowy
+
+Model A zawiera zdanie „Wszystko załatwione, proszę czekać”, chociaż w fikcyjnej karcie zapisano jedynie przekazanie pytania do właściwej osoby. Model B brzmi: „Pytanie przekazano właściwemu zespołowi. Nie otrzymano jeszcze odpowiedzi. Chcę sprawdzić, czy jasno wyjaśniłem różnicę między przekazaniem a potwierdzoną decyzją”. Uczestnik wskazuje informacje możliwe do potwierdzenia, poprawia nieuzasadnione zapewnienie i proponuje krótsze zdanie. Nie prosi osoby o powtarzanie danych zdrowotnych, nie kontaktuje się z pacjentami i nie określa indywidualnych terminów konsultacji.
+
+W następnej rundzie odbiorca odpowiada, że decyzja została już podjęta. Prowadzący nie ocenia go negatywnie, ale wskazuje potrzebę poprawy wyjaśnienia. Jeżeli w rzeczywistej sytuacji występuje pilne zagrożenie, wezwanie pomocy nie zależy od ukończenia rozmowy.
+
+| Pole | Kontrola w modelu |
+|---|---|
+| Treść | Czy podano rzeczywisty stan, bez obietnicy wyniku? |
+| Forma | Czy użyto zrozumiałych słów i dostępnego kanału? |
+| Odpowiedź | Czy odbiorca może opowiedzieć sens bez presji? |
+| Korekta | Czy poprawiono niejasność, nie obwiniając rozmówcy? |
+
+### Stacja VII.2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SEM13 | Przytaknięcie nazwano pełnym potwierdzeniem zrozumienia. | Odróżnić potwierdzenie odbioru od rzeczywistego sensu. |
+| SEM14 | Odbiorca inaczej przedstawia status odpowiedzi. | Poprawić wyjaśnienie, nie przypisywać mu winy. |
+| SEM15 | Zrozumienie utożsamiono z zgodą na czynność. | Rozdzielić oba zagadnienia. |
+| SEM16 | Osoba potrzebuje innego języka lub formy informacji. | Zapewnić możliwość właściwego dostępnego przekazu. |
+| SEM17 | Notatka zawiera niepotwierdzoną obietnicę decyzji. | Zachować nieustalony status i granice kompetencji. |
+| SEM18 | W modelu opisano nagłe zagrożenie przy nieukończonym wyjaśnieniu. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Do notatki modelowej dołącz krótką informację, jaki element przekazu skorygowano i czego wciąż nie ustalono. Nie uznawaj braku odpowiedzi za potwierdzenie zrozumienia.
+
+Po dwa punkty za kartę, cztery za poprawiony komunikat i dwa za odróżnienie sprawdzenia zrozumienia od klinicznej oceny. Nie odgrywamy rzeczywistego udzielania świadczenia. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
+
+[8]: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html
+[9]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html
+
 ## Bibliografia
 
 1. World Health Organization, International Committee of the Red Cross. Basic Emergency Care: approach to the acutely ill and injured. Geneva: WHO; 2018; materiały szkoleniowe ABCDE i SAMPLE aktualizowane w 2025 r. https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured
@@ -185,6 +220,9 @@ W 30 fikcyjnych kartach 23 zawierają potwierdzenie odbioru, 19 zawiera udokumen
 
 [6]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html
 [7]: https://cdn-auth-cms.who.int/media-aut/docs/default-source/integrated-health-services-%28ihs%29/csy/ect/ect-pocket-guide-%28a5%29.pdf#page=14
+
+8. AHRQ. [Health Literacy Universal Precautions Toolkit, Tool 5][8], EN.
+9. AHRQ. [TeamSTEPPS: Teach-Back][9], EN; odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026.
 
