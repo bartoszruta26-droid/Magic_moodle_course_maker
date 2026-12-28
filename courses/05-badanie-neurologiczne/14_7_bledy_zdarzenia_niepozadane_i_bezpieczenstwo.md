@@ -1173,6 +1173,25 @@ Działanie poprawiające jeden wskaźnik może pogorszyć inny. Przykładowo zwi
 
 Wskaźniki powinny służyć uczeniu się i poprawie, a nie automatycznemu rankingowi pracowników lub oddziałów bez analizy kontekstu.
 
+### 17.6. Pracownia kontroli danych zagregowanych
+
+W [raporcie RPP, II edycja, 2026, s. 8–10][26] ankieta była dobrowolna: odpowiedzi uzyskano od 327 podmiotów względem 967 wskazanych w przypisie dotyczącym liczby szpitali. Proporcja 327/967 ≈ 33,8% jest informacją o udziale odpowiedzi względem tej liczby, a nie dowodem reprezentatywności. Nie znamy wyników wszystkich placówek. W przypisie 9 opisano szacowanie średniej na podstawie przedziałowych odpowiedzi. Szacunek nie jest sumą indywidualnie potwierdzonych zdarzeń. W raporcie zestawiono około 44 tys. zgłoszeń za 2023 r. z około 58 tys. za 2024 r., podając jednocześnie wzrost o około 14 tys. i 20%. Na podanych zaokrąglonych liczbach uzyskujemy 14/44 ≈ 31,8%. To niezgodność, którą trzeba oznaczyć, a nie poprawiać dokument wydawcy ani przyjmować, że znamy dokładny mianownik jego obliczenia. Wniosek o skuteczności systemu wymaga innych danych, w tym informacji o wykrywaniu i sposobie zgłaszania [3].
+
+| Karta | Materiał do recenzji | Rozwiązanie |
+|---|---|---|
+| BR1 | Wskaźnik udziału ankietowych odpowiedzi nazwano częstością zdarzeń neurologicznych. | Ustalić licznik, mianownik i jednostkę analizy. |
+| BR2 | Z przedziału 51–100 wyprowadzono dokładnie 75 zdarzeń dla każdej placówki. | Oznaczyć wartość przybliżoną wykorzystaną w agregacji, nie obserwację. |
+| BR3 | Porównanie około 44 i 58 tys. nazwano bez dalszej kontroli wzrostem o 20%. | Przeliczyć zmianę względem wartości początkowej, zaznaczyć różnicę i ograniczenie danych. |
+| BR4 | Szacunek krajowy uznano za pełny rejestr indywidualnych zgłoszeń. | Odróżnić ekstrapolację od rejestru i prawdziwej częstości. |
+| BR5 | Po zmianie formularza nastąpił wzrost zgłoszeń i ogłoszono pogorszenie bezpieczeństwa. | Sprawdzić zmianę wykrywania, definicji, mianowników i niezależnych wskaźników. |
+| BR6 | W scenariuszu ktoś chce wypełnić dokument przed wezwaniem pomocy przy ciężkim nagłym pogorszeniu. | W sytuacji faktycznej pierwszeństwo ma natychmiastowa pomoc medyczna. |
+
+W drugiej stacji uczestnik otrzymuje modelowe liczby: 10 spośród 1000 osobodni i 12 spośród 2000 osobodni oznaczają odpowiednio 10 i 6 zarejestrowanych zdarzeń na 1000 osobodni. Liczba zdarzeń wzrosła, ale wskaźnik zmalał. Nie dowodzi to poprawy bezpieczeństwa bez oceny porównywalności kontekstu i rejestrowania. Wypisz trzy brakujące informacje. Rubryka: 2 punkty za każdą kartę, 4 za rachunek i ograniczenia. Wszystkie ćwiczenia są dokumentacyjne; nie zawierają danych osób ani działań klinicznych.
+
+[H5P: cztery pola raportowania](h5p/14_07_cztery_pola_raportowania.h5p) — klikalna plansza, cztery etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela i opis. Pakiet content-only, import i renderowanie wymagają pilotażu.
+
+[26]: https://www.gov.pl/attachment/5c0fe00f-7683-4aba-ab97-8c6fad76ab9c#page=9 "RPP, Gromadzenie i analiza zdarzeń niepożądanych w szpitalach w Polsce, II edycja, 2026, s. 8–10, przyp. 9–10; dostęp 28.12.2026, PL; odsyłacz bez reprodukcji."
+
 ---
 
 ## 18. Przypadki kliniczne do analizy
@@ -1263,20 +1282,22 @@ Pacjent z bólem kręgosłupa i osłabieniem kończyn dolnych zgłasza trudnoś�
 
 ---
 
-## 19. Stacje OSCE
+## 19. Stacje OSCE – koncepcje do ćwiczeń dokumentacyjnych
+
+> W tym materiale wszystkie stacje mają formę pracy na fikcyjnych dokumentach i opisach. Nie wykonujemy badań, przenoszenia, podawania leków, procedur ani prób na uczestnikach. Ocenę praktyki klinicznej może prowadzić wyłącznie uprawniony zespół w odrębnym, odpowiednio przygotowanym środowisku.
 
 ### Stacja 1. Rozpoznanie zagrożenia i eskalacja
 
 **Sytuacja:** pacjent po przyjęciu na oddział zgłasza nagłą diplopię, zaburzenia równowagi i dyzartrię.
 
-**Zadanie:** rozpoznać pilność, ocenić stan w zakresie kompetencji, powiadomić właściwy zespół i przekazać najważniejsze dane.
+**Zadanie:** z fikcyjnego opisu wskazać pilność i treść komunikatu do właściwego zespołu. Nie przeprowadzać oceny osoby ani nie wysyłać rzeczywistych powiadomień.
 
 **Kryteria oceny:**
 
 - rozpoznanie objawów alarmowych;
 - niezwłoczna eskalacja;
-- bezpieczne postępowanie z pacjentem;
-- prawidłowe ustalenie czasu początku;
+- rozpoznanie granic kompetencji;
+- zachowanie podanego czasu początku i niepewności;
 - jasne określenie, kto przejmuje dalsze zadanie;
 - dokumentacja faktów.
 

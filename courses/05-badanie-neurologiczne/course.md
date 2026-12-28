@@ -1143,6 +1143,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Rzetelność naukowa
 
 ### 14.7. Błędy, zdarzenia niepożądane i bezpieczeństwo
+- [Rozdział 14.7](14_7_bledy_zdarzenia_niepozadane_i_bezpieczenstwo.md) · [H5P: cztery pola raportowania](h5p/14_07_cztery_pola_raportowania.h5p)
 - Rozpoznawanie błędów diagnostycznych
 - Zgłaszanie zdarzeń niepożądanych
 - Otwarte informowanie pacjenta zgodnie z procedurami
