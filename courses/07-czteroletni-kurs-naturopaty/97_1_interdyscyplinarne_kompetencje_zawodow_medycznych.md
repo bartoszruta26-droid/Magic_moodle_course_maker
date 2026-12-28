@@ -127,6 +127,28 @@ Fikcyjna karta X zawiera 120 punktów z właściwego kursu doskonalącego i 70 z
 
 W modelu obliczamy punkty jedynie na danych syntetycznych. Art. 39 ust. 5 przewiduje przekazanie karty do właściwego organu w terminie do 30 dni od końca okresu; w realnej sprawie trzeba zweryfikować właściwość, datę i wymogi. Po dwa punkty za kartę i cztery za obliczenia oraz wskazanie ograniczenia. Dotychczasowy H5P służy powtórzeniu rozróżnień; nie jest urzędową kartą.
 
+## 9. Stacja VII. Powrót do wykonywania zawodu po długiej przerwie
+
+[Art. 19 ustawy o niektórych zawodach medycznych][13] dotyczy osób, które nie wykonywały zawodu przez okres dłuższy niż pięć lat w ostatnich sześciu latach i zamierzają go ponownie wykonywać. Co do zasady przez sześć miesięcy od dnia podjęcia pracy wykonują zawód pod nadzorem. Przepis odrębnie wskazuje krótszy okres trzech miesięcy w czasie ogłoszonego stanu zagrożenia epidemicznego lub stanu epidemii; nie przesądzamy, czy szczególne warunki mają zastosowanie do konkretnej daty. Ust. 2–4 określają kategorie zawodowe, wymagane doświadczenie (co najmniej pięć lat), wiedzę i umiejętności osoby sprawującej nadzór, sposób jej wyznaczenia przez kierującego podmiotem oraz umowne określanie szczegółowych warunków. Nie wystarczy nazwać dowolnego opiekuna „nadzorującym”.
+
+[Art. 39 ust. 6][14] ustanawia również odrębną regułę rozpoczęcia okresu edukacyjnego przy powrocie po takiej przerwie. Zaliczenie ćwiczeń w niniejszym kursie nie zastępuje wymaganego wykonywania zawodu pod nadzorem, wpisu do rejestru ani warunków ustawowych. Rejestr i rzeczywiste daty należy sprawdzić w indywidualnej sprawie za pośrednictwem właściwego organu.
+
+### Stacja VII.1. Model chronologii
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| KZ13 | Przerwa trwa dokładnie pięć lat w modelowym oknie sześciu lat. | Rozróżnić pięć lat od okresu dłuższego niż pięć lat. |
+| KZ14 | W modelu przerwa wynosi pięć lat i dwa miesiące w ostatnich sześciu latach. | Rozpoznać konieczność weryfikacji warunku art. 19. |
+| KZ15 | Proponowany nadzorujący ma trzyletnie doświadczenie. | Rozpoznać niespełnienie wskazanego progu doświadczenia. |
+| KZ16 | Osoba ma staż, lecz nie potwierdzono kompetencji właściwych dla czynności. | Odrębnie ocenić oba warunki z ust. 2. |
+| KZ17 | Wprowadzono nazwisko opiekuna, brak wyznaczenia i uzgodnienia warunków. | Nie zastępować formalnych podstaw samym wpisem. |
+| KZ18 | Prywatny kurs przypisuje sobie prawo skrócenia nadzoru. | Nie utożsamiać szkolenia z regulacją ustawową. |
+
+W ćwiczeniu osoba wykonująca zawód pod nadzorem zakończyła pełny wymagany okres w modelowym roku 2027, a organ potwierdził zastosowanie reguły z art. 39 ust. 6. Nowy okres edukacyjny zaczyna się 1 stycznia 2028 r. W realnej sprawie, szczególnie przy okresie nadzoru przebiegającym przez granicę roku, należy zweryfikować obowiązujące przepisy i właściwe daty z organem. Po dwa punkty za kartę i cztery za uzasadnienie granic. H5P pozostaje powiązany.
+
+[13]: https://eli.gov.pl/api/acts/DU/2025/1730/text/I/D20251730.pdf#page=16
+[14]: https://eli.gov.pl/api/acts/DU/2025/1730/text/I/D20251730.pdf#page=25
+
 ## Bibliografia
 
 1. Obwieszczenie Marszałka Sejmu RP z 7 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o niektórych zawodach medycznych. Dz.U. 2025 poz. 1730. https://eli.gov.pl/eli/DU/2025/1730/ogl
@@ -145,5 +167,8 @@ W modelu obliczamy punkty jedynie na danych syntetycznych. Art. 39 ust. 5 przewi
 10. Ustawa o niektórych zawodach medycznych, tekst jednolity Dz.U. 2025 poz. 1730, art. 20, 31, 39. https://eli.gov.pl/api/acts/DU/2025/1730/text.pdf#page=25
 11. Rozporządzenie MZ z 19.04.2024 r., Dz.U. 2024 poz. 674, §3 i załącznik nr 1. https://eli.gov.pl/api/acts/DU/2024/674/text/O/D20240674.pdf — status ELI obowiązujący, odczyt 28.12.2026.
 12. Lubuski Urząd Wojewódzki. Komunikat o obowiązku ustawicznego rozwoju zawodowego. https://www.gov.pl/web/uw-lubuski/komunikat-w-sprawie-obowiazku-ustawicznego-rozwoju-zawodowego-przez-osoby-wykonujace-zawod-medyczny-wpisane-do-centralnego-rejestru-osob-uprawnionych-do-wykonywania-zawodu-medycznego — PL; odczyt 28.12.2026.
+
+13. Ustawa o niektórych zawodach medycznych, [art. 19][13], Dz.U. 2025 poz. 1730, s. 16–17.
+14. Ustawa o niektórych zawodach medycznych, [art. 39 ust. 6][14], s. 25. PL, odczyt 28.12.2026.
 
 **Przed publikacją:** niezależna recenzja prawna i kliniczna, weryfikacja aktualnych aktów i warunków szczególnych, recenzja dydaktyczna i import Moodle. Diagram ma alternatywę tekstową; nie potwierdzono renderowania.
