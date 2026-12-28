@@ -191,6 +191,35 @@ Przygotuj trzyminutowe wystąpienie z jednym slajdem lub równoważnym opisem te
 
 Porównaj wynik z wcześniejszym [sprawdzianem H5P](h5p-01/instructions.md). Ustal, które rozróżnienia są jeszcze niepewne i powtórz odpowiednią stację, a nie wszystkie zadania naraz. Istniejący pakiet H5P nie został w tej rozbudowie zmieniony; nie przypisujemy mu dodatkowych pytań. Nowe stacje można wykonać także bez internetu, korzystając z zapisanych tu fikcyjnych danych i opisu grafiki.
 
+## 13. Warsztat H. Drzewo ewolucyjne a pozorna hierarchia
+
+[Smithsonian Human Origins Program](https://humanorigins.si.edu/evidence/human-fossils) przedstawia historię ewolucji człowieka jako rozgałęzioną, a nie prostą sekwencję kolejnych gatunków prowadzącą w nieunikniony sposób do człowieka współczesnego. Szczegóły powiązań linii mogą być przedmiotem badań, mimo zasadniczego rozpoznania wspólnego pochodzenia. [OpenStax, Biology 2e, §20.1](https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth) objaśnia, że obracanie gałęzi wokół węzła nie zmienia informacji o ich pokrewieństwie. Układ graficzny liści nie jest rankingiem jakości organizmów. Długość gałęzi trzeba interpretować zgodnie z legendą danego modelu: nie zawsze przedstawia czas lub liczbę zmian.
+
+Poniższy diagram jest autorskim abstrakcyjnym modelem, nie drzewem rzeczywistych gatunków.
+
+~~~mermaid
+flowchart TD
+ R[Korzen] --> K[Wspolny wezel X]
+ R --> C[Linia C]
+ K --> A[Linia A]
+ K --> B[Linia B]
+~~~
+
+Opis alternatywny: linie A i B łączy bliższy wspólny węzeł X, a linia C oddziela się na starszym węźle. Zmiana kolejności A i B w ilustracji nie zmienia ich relacji. Brak skali czasu.
+
+### Stacja H1. Sześć przypadków interpretacyjnych
+
+| Karta | Modelowy argument | Korekta |
+|---|---|---|
+| ER1 | Linia po lewej ma być starsza od linii po prawej. | Położenie na stronie nie jest datą. |
+| ER2 | Zamiana miejsc A i B ma dowodzić nowej hipotezy. | Topologia pozostała niezmieniona. |
+| ER3 | Długość narysowanej gałęzi nazwano liczbą pokoleń. | Sprawdzić legendę i jednostki. |
+| ER4 | Wspólny przodek został utożsamiony z jedną żyjącą dziś linią. | Rozróżnić węzeł przodka i linie potomne. |
+| ER5 | Rewizję jednego rozgałęzienia nazwano obaleniem całego modelu ewolucji. | Określić zakres zmiany i podstawy nowej hipotezy. |
+| ER6 | Umiejscowienie człowieka w drzewie przedstawiono jako miarę godności. | Oddzielić opis pokrewieństwa i przesłankę filozoficzno-normatywną. |
+
+Uczestnik sporządza drugą wersję diagramu z odwróconą kolejnością liści A i B, następnie wyjaśnia zachowaną informację i dwa ograniczenia ilustracji. Prowadzący ocenia poprawność rozumowania oraz źródła, nie światopogląd. Odsyłacze EN zweryfikowano 28.12.2026; bez reprodukcji grafik. Istniejące ćwiczenia H5P nie uległy zmianie.
+
 ## Bibliografia
 
 1. Jan Paweł II. Fides et ratio. Encyklika; 14 IX 1998, nr 34 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
@@ -202,5 +231,8 @@ Porównaj wynik z wcześniejszym [sprawdzianem H5P](h5p-01/instructions.md). Ust
 6. NASA / WMAP Science Team. WMAP 2012 [grafika, domena publiczna USA; dostęp 2026-12-25]. https://commons.wikimedia.org/wiki/File:WMAP_2012.png
 7. NASA Scientific Visualization Studio. WMAP Hard at Work; 2007 [wizualizacja; dostęp 2026-12-25]. https://science.nasa.gov/svs/wmap-hard-at-work/
 8. NASA Scientific Visualization Studio. FAQ [zasady ponownego użycia; dostęp 2026-12-25]. https://science.nasa.gov/svs/svs-faq/
+
+9. Smithsonian Institution. [Human Fossils](https://humanorigins.si.edu/evidence/human-fossils), EN, odczyt 28.12.2026.
+10. OpenStax. [Organizing Life on Earth, Biology 2e §20.1](https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth), EN, odczyt 28.12.2026.
 
 **Kontrola redakcyjna:** diagram zapisano jako kod z równoważną treścią tekstową, quiz tekstowy z kluczem oraz odsyłacz do istniejącego pakietu H5P. Nie potwierdzono renderowania, importu Moodle ani niezależnej recenzji. Odsyłacze graficzne i filmowe zweryfikowano na stronach źródłowych; odtwarzanie i import pozostają do sprawdzenia.
