@@ -69,6 +69,31 @@ Opis alternatywny: znaczenie ustalamy w kontekście i w razie niepewności ponaw
 
 [H5P — cztery pola zrozumiałości](07_01_03_cztery_pola_wymowy.h5p): klikalna plansza, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i ćwiczenia. Pakiet content-only; render i import Moodle wymagają testu.
 
+## 7. Stacja D. Rozróżnienie głosek a rozpoznanie znaczenia
+
+W języku angielskim przeciwstawienie rzeczownika *breath* (oddech, /breθ/) i czasownika *breathe* (oddychać, /briːð/) dotyczy zarówno samogłoski, jak i dźwięczności ostatniej głoski. Nie należy rozstrzygać intencji rozmówcy wyłącznie na podstawie akcentu. Odsyłacze Cambridge do nagrań wymowy służą samodzielnemu porównaniu brzmień; nie kopiujemy nagrań. Ćwiczenie polega na odczytaniu tekstowej, fikcyjnej rozmowy i wskazaniu różnicy znaczenia.
+
+| Słowo lub zwrot | Znaczenie PL | Cel językowy |
+|---|---|---|
+| breath | oddech | Rozpoznać rzeczownik. |
+| breathe | oddychać | Rozpoznać czasownik. |
+| shortness of breath | duszność | Rozpoznać opis zgłaszanego objawu. |
+| breathing | oddychanie | Nie przypisywać samodzielnie przyczyny. |
+
+Nie ćwiczymy wywoływania duszności ani wstrzymywania oddechu. W realnej sytuacji nagłej stosujemy odpowiednią ścieżkę pomocy, a nie test wymowy. Przy ograniczonej znajomości języka korzystamy z właściwego wsparcia tłumacza i zachowujemy poufność.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź i uzasadnienie |
+|---|---|---|
+| D1 | Uczeń odczytuje breath jako czasownik. | Odszukać część mowy i poprawić tłumaczenie. |
+| D2 | W raporcie widnieje shortness of breath. | Zapisać zgłoszony objaw, nie przyczynę medyczną. |
+| D3 | Opis wyraźnie odnosi się do trudności w oddychaniu. | Nie zastępować znaczenia ogólnym określeniem „zmęczenie”. |
+| D4 | Uczeń rozpoznaje słowo, lecz nie całe zdanie. | Ustalić kontekst i powtórzyć sens, nie zgadywać. |
+| D5 | W dialogu modelowym odpowiedź jest niejednoznaczna. | Zastosować krótkie neutralne przeformułowanie i sprawdzić zrozumienie. |
+| D6 | Rozmówca fikcyjnie zgłasza nagłe ciężkie trudności w oddychaniu. | W sytuacji rzeczywistej natychmiast wezwać właściwą pomoc, nie prowadzić ćwiczenia. |
+
+**Ocena dydaktyczna:** sześć kart po dwa punkty, osobno trafność rozróżnienia części mowy i zachowanie granic kompetencji. Jeśli pięć z sześciu znaczeń rozpoznano poprawnie, wynik wynosi 83,3%; nie jest to potwierdzenie kompetencji zawodowych ani znajomości całego języka. Zapisz błędnie rozpoznany zwrot, podaj jego znaczenie i zdanie bez instrukcji wykonywania czynności.
+
+
 ## Źródła
 
 1. Cambridge Dictionary. [Pain — pronunciation][1], EN.
@@ -80,6 +105,9 @@ Opis alternatywny: znaczenie ustalamy w kontekście i w razie niepewności ponaw
 [2]: https://dictionary.cambridge.org/pronunciation/english/pressure
 [3]: https://dictionary.cambridge.org/pronunciation/english/numbness
 [4]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html
+
+5. Cambridge Dictionary. [Breath — znaczenie](https://dictionary.cambridge.org/dictionary/english/breath), EN.
+6. Cambridge Dictionary. [Breathe — wymowa](https://dictionary.cambridge.org/pronunciation/english/breathe), EN.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji nagrań. Recenzja językowa i zawodowa otwarte.
 
