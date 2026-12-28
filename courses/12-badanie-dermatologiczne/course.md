@@ -82,6 +82,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 4.1.2. Przyrządy
 - 4.1.3. Warunki porównania
 
+[Teoria](modul-04/04-01/rozdzial.md) · [Praktyka](modul-04/04-01/praktyka.md) · [Media](modul-04/04-01/media.md) · [H5P](modul-04/04-01/stanowisko.h5p)
+
 ### 4.2. Higiena
 
 - 4.2.1. Higiena rąk

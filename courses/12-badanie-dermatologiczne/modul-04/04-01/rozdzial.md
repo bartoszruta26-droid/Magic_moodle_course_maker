@@ -1,0 +1,45 @@
+# 4.1. Stanowisko do badania dermatologicznego
+
+[Spis treści](../../course.md) · [Praktyka](praktyka.md) · [Media i H5P](media.md)
+
+> Materiał dydaktyczny do niezależnego przeglądu dermatologa. Zajęcia obejmują fikcyjne opisy i geometryczne plansze. Nie badamy ludzi, nie fotografujemy skóry, nie operujemy lampami diagnostycznymi ani nie wykonujemy zabiegów. Nie wykorzystujemy danych pacjentów. Cel 2500–3500 słów.
+
+## 4.1.1. Oświetlenie
+
+Oświetlenie wpływa na widoczne szczegóły, barwę i interpretację obrazu skóry. W [DermNet, Image acquisition in dermatology][1] omówiono znaczenie jakości oświetlenia, balansu bieli, ostrości i neutralnego tła przy pozyskiwaniu obrazów. [American Academy of Dermatology][2] opisuje również znaczenie ograniczenia cieni, odblasków i filtrów. Źródła dotyczą rejestracji obrazu; nie dają podstawy do samodzielnego rozpoznania choroby ani do ustalania ustawień lamp diagnostycznych. Zdjęcie i bezpośrednia obserwacja to odmienne źródła informacji. Nie traktujemy jednej barwy zdjęcia jako obiektywnego potwierdzenia określonej choroby.
+
+## 4.1.2. Przyrządy
+
+Wyposażenie stanowiska powinno być odpowiednie do zadania i mieć aktualne potwierdzenie stanu. Należy odróżniać wyposażenie służące obserwacji, dokumentacji, zapewnieniu prywatności i ochronie. Poznanie nazwy przyrządu nie nadaje kompetencji do jego stosowania. Wyroby diagnostyczne wymagają właściwych kwalifikacji, instrukcji i zasad bezpieczeństwa. W ćwiczeniu nie wystawia się skóry na promieniowanie, nie wykonuje dermatoskopii, nie używa środków chemicznych i nie ustala rzeczywistych parametrów aparatury.
+
+| Pole stanowiska | Przykładowa metryka |
+|---|---|
+| Oświetlenie | Rodzaj warunków, informacja o cieniu i odblaskach |
+| Przyrząd | Identyfikator, przeznaczenie, potwierdzony status |
+| Tło i skala | Czy istnieje porównywalny kontekst i jednostka |
+| Prywatność | Zgoda, właściwe przechowywanie i ograniczenie danych |
+
+## 4.1.3. Warunki porównania
+
+Dwie rejestracje mogą wyglądać inaczej z powodu różnic oświetlenia, ekspozycji, przetwarzania lub ustawienia aparatu. Zachowujemy opis warunków i daty. Nie obiecujemy korekty różnic przez prosty filtr. Nie interpretujemy koloru skóry jako wskaźnika tożsamości osoby ani nie zakładamy, że każdy objaw ma identyczny wygląd. Porównanie ilościowe bez metryki może być nieuprawnione. Własne obserwacje, zgłoszone objawy i uzyskane dane pozostają osobnymi kategoriami.
+
+~~~mermaid
+flowchart TD
+ A[Cel i zakres zapisu] --> B[Warunki oswietlenia]
+ B --> C[Przyrzad i metryka]
+ C --> D{Czy warunki porownywalne?}
+ D -->|Nie lub brak danych| E[Zapisz ograniczenia]
+ D -->|Tak| F[Przekaz do wlasciwej oceny]
+~~~
+
+Opis alternatywny: cel poprzedza kontrolę warunków i wyposażenia. Brak porównywalności wymaga zaznaczenia ograniczenia, a interpretacja należy do właściwej osoby. To schemat analizy dokumentów, nie instrukcja badania.
+
+## Źródła
+
+1. DermNet. [Image acquisition in dermatology][1], EN.
+2. American Academy of Dermatology. [How to take pictures of your skin for your dermatologist][2], EN.
+
+[1]: https://dermnetnz.org/topics/image-acquisition-in-dermatology
+[2]: https://www.aad.org/public/fad/digital-health/taking-pictures-skin
+
+Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów i fotografii.
