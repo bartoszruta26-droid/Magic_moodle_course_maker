@@ -1,4 +1,4 @@
-// Wiara i Rozum — sekcja 01, 28 pytań wyboru z feedbackiem; UTF-8.
+// Wiara i Rozum — sekcja 01, 32 pytania wyboru z feedbackiem; UTF-8.
 // Pytania ćwiczebne po stronie i książce historyczne modele; nie egzamin końcowy.
 // Każde pytanie ma dokładnie jedną odpowiedź prawidłową. Dobór punktów i próg 65% zgodnie z planem kursu wymagają konfiguracji Moodle.
 // Źródła: Augustyn, De doctrina christiana II, 40 — https://www.newadvent.org/fathers/12022.htm
@@ -8,6 +8,8 @@
 // Dei Verbum 12 — https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html
 // Fides et ratio 43, 75–77 (wersja DE) — https://www.vatican.va/content/john-paul-ii/de/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 // MoodleDocs GIFT 5.2 — https://docs.moodle.org/502/en/GIFT_format; sprawdzenie struktury bez importu, 27.12.2026.
+// Gaudium et spes 36 (EN, LT), https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html i https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_lt.html
+// Fides et ratio 34 (PL/EN), odczyt 28.12.2026.
 // KKK 156–159 — https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
 
 ::WR01-01 Chronologia bez skrótów::W prezentacji uczestnik umieszcza encyklikę Fides et ratio przed dziełem Summa contra Gentiles. Co należy zrobić? {
@@ -204,4 +206,33 @@
 ~Skopiować grafikę bez sprawdzenia licencji#Publiczna dostępność nie dowodzi uprawnienia do kopiowania.
 ~Ocenić jej prawdziwość wyłącznie według wyglądu#Estetyka nie zastępuje kontroli źródła.
 =Odszukać źródła i rozpoznać ją jako ewentualne objaśnienie, a nie samodzielny dowód#Tak. Zachowaj granicę twierdzenia i sprawdź warunki użycia.
+}
+
+
+::WR01-29 Dwa znaczenia autonomii::Seminarium analizuje Gaudium et spes 36. Jedna osoba opisuje niezależne metody badań przyrodniczych, druga wyprowadza z tego twierdzenie o całkowitej niezależności stworzenia od Boga. Jak rozróżnić te wnioski? {
+=Pierwszy opis dotyczy metodologii, drugi jest dodatkowym twierdzeniem metafizycznym; dokument odróżnia ich zakres#Tak. Sobór uznaje prawomocną autonomię dziedzin ziemskich, ale nie utożsamia jej z niezależnością stworzenia od Stwórcy.
+~Oba wnioski są równoważne, gdy badanie jest poprawnie zaprojektowane#Poprawność metody nie uzasadnia automatycznie dodatkowej tezy metafizycznej.
+~Drugi wniosek jest warunkiem prawomocności pierwszego#Dokument nie uzależnia rygoru metodologicznego od przyjęcia tej tezy.
+~Pierwszy wniosek jest wyłącznie postulatem moralnym, nie dotyczy metod#Numer 36 odnosi się także do właściwych praw i metod badania rzeczywistości.
+}
+
+::WR01-30 Rzetelność i dopuszczalność::Badacz omówił poprawny matematycznie model, lecz zaproponował wykorzystanie jego wyników bez poszanowania prywatności osób. W świetle Gaudium et spes 36, jak ocenić dwie warstwy argumentu? {
+~Jeżeli model jest poprawny matematycznie, nie ma odrębnego pytania etycznego#Prawidłowość obliczenia nie rozstrzyga warunków jego wykorzystania.
+=Oddzielić poprawność metody od norm moralnych dotyczących wykorzystania wyników#Tak. Dokument odnosi autonomię badań do rzeczywistej rzetelności i poszanowania norm moralnych.
+~Jeżeli wykorzystanie wyników jest nieodpowiedzialne, sam wzór musi być matematycznie błędny#Błąd działania i błąd formalny wymagają odrębnej oceny.
+~Wystarczy sprawdzić, czy autor popiera cele grupy#Motywacja autora nie zastępuje niezależnej kontroli metody i skutków.
+}
+
+::WR01-31 Jedność prawdy a niepewność interpretacji::Po lekturze Fides et ratio 34 uczestnik twierdzi, że skoro encyklika wskazuje na jedność prawdy, każda jego interpretacja tekstu religijnego musi być zgodna z każdym nowym raportem badawczym. Jak odpowiedzieć? {
+~Wystarczy zmienić znaczenie danych tak, aby powstała zgodność słów#Taki zabieg niszczy możliwość sprawdzenia interpretacji.
+~Każdy raport naukowy należy traktować jako ostateczny i niezmienny#Raporty mają ograniczenia i podlegają rewizji, podobnie jak interpretacje.
+=Jedność prawdy nie gwarantuje prawidłowości dowolnej ludzkiej interpretacji; trzeba zbadać oba uzasadnienia i ich zakres#Tak. Odróżniamy teologiczną zasadę jedności od pewności naszych poszczególnych wniosków.
+~Jedność prawdy oznacza, że w badaniach wystarczy przyjąć jeden wspólny sposób argumentowania#Różne pytania wymagają metod odpowiednich do ich przedmiotu.
+}
+
+::WR01-32 Dwa przekłady i zastrzeżenie::Student porównuje angielską i łacińską wersję Gaudium et spes 36. W swoim streszczeniu uwzględnia tylko prawomocną autonomię, pomijając odrębny sens, którego dokument nie przyjmuje. Jak naprawić opis? {
+~Wybrać krótszą wersję i uznać ją za pełny wykład stanowiska#Skrót pozbawiony ważnego rozróżnienia może zniekształcać sens.
+~Dopisać zastrzeżenie według własnego poglądu, bez odczytu dokumentu#Korekta powinna wynikać z treści porównywanych źródeł.
+~Odrzucić oba teksty, ponieważ stosują różne języki#Różnica języka nie jest dowodem sprzeczności.
+=Odczytać oba znaczenia w pełnym ustępie i wskazać, że streszczenie jest własnym, sprawdzonym opracowaniem#Tak. Porównanie wersji językowych ma zachowywać również ograniczenia i zakres wypowiedzi.
 }
