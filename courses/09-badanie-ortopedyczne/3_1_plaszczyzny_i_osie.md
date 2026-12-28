@@ -49,6 +49,25 @@ Na kartce pierwszy zapis: 18° do 42° w tej samej konwencji znaków. Różnica 
 
 Ocena: 12 punktów za sześć kart i 4 za rachunki oraz wskazanie ograniczenia. Krytyczny błąd to wpisanie fikcyjnego wyniku jako klinicznego lub pominięcie orientacji przy komunikacji strony. H5P obejmuje wybór pola na infografice, cztery obrazy etapów, autorską animację GIF 3,2 s i trzy pytania; powyższe tabele stanowią alternatywę tekstową. Import, dostępność i renderowanie wymagają pilotażu Moodle.
 
+## 3.1.4. Pracownia D — rzut, długość i układy odniesienia
+
+[OpenStax University Physics, §2.2][3] wyjaśnia, że współrzędne zależą od wyboru układu odniesienia i jego orientacji. Wektor przestrzenny może zostać opisany przez trzy składowe, a jego rzut na płaszczyznę nie zawiera informacji o składowej prostopadłej do niej. [ISB, zalecenie dotyczące układów współrzędnych stawów, część II][4] omawia ustalone konwencje dla barku, łokcia, ręki i nadgarstka. W opisie kątów przestrzennych znaczenie ma kolejność obrotów i definicja lokalnych osi. Różne konwencje mogą prowadzić do różnych wartości liczbowych opisujących to samo położenie. Nie wolno traktować zwykłego odejmowania każdej z trzech składowych kątów jako uniwersalnej metody określania ruchu względnego.
+
+### Stacja D1. Trzy liczby w modelu przestrzennym
+
+Zapisz położenie końca umownego wektora względem początku układu w trzech jednostkach: (3, 4, 12). Długość rzutu na płaszczyznę XY to √(3² + 4²) = 5, pełna długość wektora to √(3² + 4² + 12²) = 13. Drugi wektor (3, 4, 0) ma ten sam rzut XY, lecz długość 5. Z trzeciego zapisu (−3, 4, 12) wynika inna składowa X, choć długość 13 się nie zmienia. Obliczenia dotyczą wyłącznie geometrii, nie wyniku klinicznego. Nie modelują norm anatomii lub dopuszczalnych kątów. Nie wykonuje się pomiarów na uczestnikach ani nie rejestruje ich ruchu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PO7 | Rzut XY uznano za pełną długość wektora 3D. | Sprawdzić brakującą składową i obliczyć długość osobno. |
+| PO8 | Dwa wektory mają jednakowy rzut. | Nie wnioskować o jednakowym położeniu przestrzennym. |
+| PO9 | Zmieniono zwrot osi X bez zmiany opisów. | Zachować konwencję odniesienia i skorygować metrykę. |
+| PO10 | Dwa raporty kątów używają innych kolejności obrotów. | Nie porównywać liczb bez zgodności konwencji. |
+| PO11 | Zmianę znaku współrzędnej uznano zawsze za zmianę długości wektora. | Oddzielić znak składowej od długości. |
+| PO12 | Na podstawie geometrii papierowego modelu zaproponowano rozpoznanie choroby osoby. | Odróżnić ćwiczenie obliczeniowe od rzeczywistej oceny. |
+
+Po dwa punkty za kartę i cztery za obliczenia oraz wskazanie ograniczenia. Dotychczasowy H5P pozostaje powiązany; tabela stanowi dostępne uzupełnienie.
+
 ## Źródła
 
 1. OpenStax. [Anatomical Terminology, Anatomy and Physiology 2e, §1.6][1], EN, odsyłacz do podręcznika, bez kopiowania ilustracji.
@@ -56,5 +75,10 @@ Ocena: 12 punktów za sześć kart i 4 za rachunki oraz wskazanie ograniczenia. 
 
 [1]: https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology
 [2]: https://media.isbweb.org/images/documents/standards/Wu%20et%20al%20J%20Biomech%2035%20%282002%29%20543%E2%80%93548.pdf#page=1
+
+3. OpenStax. [Coordinate Systems and Components of a Vector, University Physics 1, §2.2][3], EN.
+4. Wu G i wsp. [ISB recommendation, part II: shoulder, elbow, wrist and hand][4]. J Biomech. 2005;38:981–992, EN.
+[3]: https://openstax.org/books/university-physics-volume-1/pages/2-2-coordinate-systems-and-components-of-a-vector
+[4]: https://media.isbweb.org/images/documents/standards/Wu%20et%20al%20J%20Biomech%2038%20%282005%29%20981%E2%80%93992.pdf#page=2
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów; recenzja kliniczna otwarta.
