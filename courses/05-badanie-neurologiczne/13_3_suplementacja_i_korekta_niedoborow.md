@@ -540,7 +540,7 @@ Poniższa tabela przedstawia wybrane górne poziomy tolerowanego spożycia dla d
 | Składnik | Wartość referencyjna EFSA dla dorosłych | Zakres i zastrzeżenie |
 |---|---:|---|
 | Witamina D | 100 µg/dobę (4000 IU) | Łączne spożycie ze wszystkich źródeł; nie jest dawką terapeutyczną |
-| Witamina B6 | 12,5 mg/dobę | EFSA obniżyła UL w 2023 r.; nadmiar może powodować neuropatię |
+| Witamina B6 | 12 mg/dobę | EFSA obniżyła UL w 2023 r.; nadmiar może powodować neuropatię |
 | Kwas foliowy | 1000 µg/dobę | Dotyczy określonych form folianów dodawanych do żywności i suplementów; nie jest limitem naturalnych folianów w zwykłej żywności |
 | Magnez | 250 mg/dobę (SCF 2001) | Dotyczy łatwo dysocjujących soli z suplementów i źródeł dodanych, nie magnezu naturalnie obecnego w żywności |
 | Żelazo | 40 mg/dobę – bezpieczny poziom spożycia | EFSA określa go jako safe level, a nie klasyczny UL; nie jest to dawka leczenia niedokrwistości |
@@ -601,7 +601,7 @@ Tabela jest przeglądem sygnałów do weryfikacji, a nie kompletnym katalogiem i
 
 Witamina B6 występuje w wielu preparatach wieloskładnikowych, kompleksach „na nerwy”, produktach energetycznych i suplementach magnezowych. Przewlekła nadmierna podaż może powodować neuropatię czuciową, zaburzenia czucia wibracji, ataksję czuciową i parestezje. Objawy mogą przypominać neuropatię niedoborową lub idiopatyczną.
 
-EFSA w opinii naukowej z 2023 r. ustaliła UL dla dorosłych na 12,5 mg/dobę, uwzględniając ryzyko neuropatii obwodowej. Przypadki działań niepożądanych opisywano również przy ekspozycji niższej niż wcześniejsze progi. Nie należy zatem traktować wysokiej zawartości B6 jako zalety preparatu. Przy neuropatii trzeba sprawdzić wszystkie etykiety, zsumować dawkę i ustalić czas stosowania.
+EFSA w opinii naukowej z 2023 r. ustaliła UL dla dorosłych na 12 mg/dobę, uwzględniając ryzyko neuropatii obwodowej. Przypadki działań niepożądanych opisywano również przy ekspozycji niższej niż wcześniejsze progi. Nie należy zatem traktować wysokiej zawartości B6 jako zalety preparatu. Przy neuropatii trzeba sprawdzić wszystkie etykiety, zsumować dawkę i ustalić czas stosowania.
 
 ### 12.4. Procedura sprawdzania interakcji
 
@@ -1242,3 +1242,23 @@ W kolejnych aktualizacjach rozdziału należy zweryfikować:
 - zmiany prawa żywnościowego i zasad powiadamiania GIS.
 
 Każda korekta powinna zachowywać rozróżnienie między fizjologiczną rolą składnika, rozpoznanym niedoborem, skutecznością interwencji w konkretnym wskazaniu i bezpieczeństwem jej stosowania.
+
+
+## 26. Warsztat bezpieczeństwa — łączne źródła ekspozycji i granice UL
+
+Pełna [opinia EFSA z 2023 r., §3.6.2.1](https://doi.org/10.2903/j.efsa.2023.8006) oraz [tabela zbiorcza EFSA](https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf#page=4) określają ostateczną wartość UL witaminy B6 dla dorosłych jako 12 mg/dobę ze wszystkich źródeł. Wartość 12,5 mg/dobę była wynikiem pośrednim wyprowadzonym z danych dotyczących ludzi, nie ostatecznym zaokrąglonym poziomem. Skorygowano ją w tabeli i opisie rozdziału. UL dotyczy oceny ryzyka populacyjnego, nie jest wskazaną dawką suplementacji, granicą diagnostyczną ani gwarancją bezpieczeństwa jednostki. [TGA, aktualizacja 25.02.2026](https://www.tga.gov.au/news/safety-updates/peripheral-neuropathy-supplementary-vitamin-b6-pyridoxine) omawia zgłoszenia neuropatii przy różnych ekspozycjach, także wieloproduktowych; nie ustalono progu ani minimalnego czasu umożliwiającego wykluczenie ryzyka u każdego. Australijskie przepisy nie stanowią prawa polskiego.
+
+### Stacja dokumentacji
+
+W modelowych kartach wykorzystujemy jedynie abstrakcyjne opisy etykiet. Nie ustalamy dawki, nie zalecamy suplementów ani nie zmieniamy leczenia. Uczestnik spisuje wszystkie źródła, jednostki, daty deklarowanego użycia i zgłoszenia objawów. Przekazuje niepewność kompetentnemu zespołowi.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SN1 | Ten sam składnik występuje w kilku produktach. | Zachować wszystkie źródła, także preparaty wieloskładnikowe. |
+| SN2 | Zapis ilości na porcję utożsamiono z faktyczną ekspozycją. | Rozdzielić deklarację etykiety i historię zgłaszanego użycia. |
+| SN3 | Wartość UL uznano za dawkę leczniczą. | Odróżnić zalecenie populacyjne od indywidualnego postępowania. |
+| SN4 | Dolegliwości przypisano jednoznacznie suplementowi bez właściwej oceny. | Zachować chronologię i hipotezę, nie rozstrzygać etiologii. |
+| SN5 | W raporcie nie podano daty rozpoczęcia produktu. | Oznaczyć brak zamiast rekonstruować datę domysłem. |
+| SN6 | Oznaczenie poniżej UL uznano za dowód braku ryzyka. | Nie wykluczać indywidualnego działania niepożądanego na tej podstawie. |
+
+Po dwa punkty za kartę i cztery za uzasadnienie ograniczeń. [H5P — cztery pola ekspozycji](h5p/13_03_cztery_pola_ekspozycji.h5p): klikana infografika, slajdy, krótka animacja i trzy pytania; alternatywa tekstowa: SN1–6. Grafiki autorskie, wspólny schemat kart; recenzja neurologiczna, farmaceutyczna i pilotaż Moodle pozostają otwarte. Źródła odczytano 28.12.2026.

@@ -1471,3 +1471,5 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - [13.1 — H5P: cztery pola krytycznego odczytu bezpieczeństwa](h5p/13_01_cztery_pola_bezpieczenstwa.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
 
 - [5.5 — H5P: cztery pola porównywalności](h5p/05_05_cztery_pola_porownywalnosci.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
+
+- [13.3 — H5P: cztery pola ekspozycji](h5p/13_03_cztery_pola_ekspozycji.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
