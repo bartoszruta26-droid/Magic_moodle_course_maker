@@ -47,10 +47,29 @@ Uczestnik przygotowuje modelową kartę zawierającą potrzebę, możliwą form�
 
 H5P obejmuje cztery hotspoty, wybierane etapy, krótką animację i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela. Pakiet content-only do pilotażu i kontroli dostępności w Moodle.
 
+## 5. Pracownia C. Od służby życiu do konkretnego, dobrowolnego wsparcia
+
+W *Evangelium vitae*, nr 87–88, Jan Paweł II wiąże ochronę życia z praktyczną służbą drugiemu człowiekowi, zaangażowaniem społecznym i trwałymi inicjatywami pomocy. W katechezie można z tego wyprowadzić zadanie edukacyjne: odróżnienie deklarowanej wartości od realnie dostępnej pomocy. Nie oznacza to obowiązku ujawniania prywatnej sytuacji czy przyjmowania określonej formy wsparcia. Szczególną wagę ma dobrowolność, dyskrecja i respektowanie kompetencji osób pomagających.
+
+Polski informator Ministerstwa Zdrowia „Za Życiem” [4] jest źródłem informacji o formach wsparcia i określonych uprawnieniach. Warunki zależą od konkretnej sytuacji i obowiązujących przepisów. Katecheta nie rozstrzyga prawa do świadczeń ani nie wystawia dokumentów; może wskazać oficjalne źródło lub właściwy podmiot, jeśli rozmówca tego chce. Pomoc medyczna, społeczna i duszpasterska to odrębne ścieżki, których nie wolno uzależniać od deklaracji religijnej.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| Ż7 | Wspólnota obiecała pomoc materialną, nie ustaliła możliwości jej zapewnienia. | Rozdziel zamiar od potwierdzonej oferty. |
+| Ż8 | Osoba chce informacji o wsparciu, lecz nie życzy sobie rozmowy duszpasterskiej. | Uszanuj wybór i wskaż właściwe źródło publiczne. |
+| Ż9 | Ktoś ogłasza, że każdemu przysługują identyczne świadczenia. | Sprawdź aktualne warunki, nie orzekaj indywidualnie. |
+| Ż10 | Wolontariusz zamierza opublikować prywatną historię osoby wspieranej. | Nie publikuj; chronienie godności obejmuje prywatność. |
+| Ż11 | Osoba nie chce ujawniać kolejnych szczegółów. | Nie wymuszaj ich, zapytaj jedynie o pożądaną formę pomocy. |
+| Ż12 | Fikcyjna rozmowa dotyczy nagłego zagrożenia zdrowia. | W sytuacji faktycznego zagrożenia natychmiast wezwij pomoc 112/999. |
+
+**Zadanie:** ułóż trzyzdaniową odpowiedź zawierającą przyjęcie potrzeby, faktycznie znane źródło i jedno ograniczenie. Nie umawiamy rzeczywistych wizyt ani nie zbieramy danych. Oceniamy dostępność i prawdziwość informacji, nie wybory osobiste. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Katechizm Kościoła Katolickiego, 2270–2275](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.html), EN.
 2. Dykasteria Nauki Wiary. [Dignitas infinita, nr 47](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), 2024, PL.
 3. Jan Paweł II. [Evangelium vitae, 58–59 i 99](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html), 1995, PL.
+
+4. Ministerstwo Zdrowia. [Informator „Za Życiem”](https://www.gov.pl/web/zdrowie/informator-za-zyciem-), PL, odczyt 28.12.2026. Jan Paweł II, [Evangelium vitae, 87–88](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html), PL; odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów. Recenzja i Moodle otwarte.
