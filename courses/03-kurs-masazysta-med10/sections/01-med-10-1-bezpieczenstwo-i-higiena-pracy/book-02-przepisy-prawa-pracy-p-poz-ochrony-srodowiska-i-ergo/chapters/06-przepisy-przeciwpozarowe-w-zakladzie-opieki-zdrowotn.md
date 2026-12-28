@@ -120,6 +120,29 @@ Na papierze porównujemy fikcyjne opisy dwóch gabinetów o tej samej powierzchn
 
 W 20 syntetycznych kartach 15 wskazuje funkcję obiektu, 13 potrzeby użytkowników, 10 oba. Co najmniej jedno: 18/20 = 90%; oba: 50%; żadnego: 2/20. Ocena (2 punkty za kartę i 4 za rachunek wraz z ograniczeniami) dotyczy wyłącznie rozumienia dokumentów. Nie wykonujemy oględzin, pomiarów, prób alarmów ani przenoszenia uczestników i nie ustalamy rzeczywistej zgodności budynku. Dotychczasowy H5P pozostaje powiązany.
 
+## 9. Pracownia F. Dostępność jako element ochrony ludzi
+
+Ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami [9], art. 6 pkt 1 lit. e, obejmuje w minimalnych wymaganiach możliwość bezpiecznego opuszczenia zagrożonego miejsca przez te osoby albo zapewnienie im ratunku w inny sposób. Jest to element dostępności architektonicznej, odrębny od dostępności cyfrowej oraz informacyjno-komunikacyjnej. Nie jest wyłącznie postulatem odnoszącym się do osób korzystających z wózka. W art. 2 pkt 3 pojęcie szczególnych potrzeb obejmuje także sytuacje, w których dodatkowe działanie jest konieczne ze względu na okoliczności.
+
+Ustawa rozróżnia podmioty publiczne określone w art. 3, obowiązki przy zleceniu zadań publicznych w art. 4 ust. 3–4 i art. 5 ust. 2 oraz powinność dążenia do dostępności przez przedsiębiorców i organizacje pozarządowe w art. 5 ust. 1. Nie wolno na tej podstawie przypisać każdemu prywatnemu gabinetowi identycznego zestawu obowiązków ustawowych. Ochrona przeciwpożarowa ma także własne, odrębne podstawy prawne.
+
+### Stacja F1. Rozpoznanie rodzaju potrzeby, nie diagnoza osoby
+
+W fikcyjnym modelu porównaj dostępność informacji, dostępność przestrzeni i organizację pomocy. Wskaż, której kwestii dotyczy opis, a następnie sformułuj pytanie do odpowiedzialnego personelu. W rzeczywistej sytuacji zagrożenia nie prowadzi się ankiety ani wywiadu na potrzeby ćwiczenia. Liczy się natychmiastowe zapewnienie pomocy zgodnie z zasadami bezpieczeństwa.
+
+| Karta | Dane modelowe | Wniosek do dokumentacji |
+|---|---|---|
+| PP25 | Podmiot publiczny opisuje wyłącznie dostępność strony internetowej. | Nie zastępować nią dostępności architektonicznej i ochrony ludzi. |
+| PP26 | Osoba potrzebuje czasowego wsparcia po urazie. | Rozpoznawać potrzebę bez uzależniania pomocy od orzeczenia o niepełnosprawności. |
+| PP27 | W opisie założono, że wszyscy odbierają komunikat w ten sam sposób. | Uwzględnić zróżnicowane potrzeby komunikacyjne i zgłosić pytanie właściwemu personelowi. |
+| PP28 | W modelowej umowie z podmiotem publicznym brak informacji o zakresie dostępności. | Rozróżnić obowiązki stron i przekazać dokument do właściwej analizy. |
+| PP29 | Kartę zawierającą dane medyczne udostępniono wszystkim uczestnikom kursu. | W ćwiczeniu używać wyłącznie fikcyjnych danych; realne informacje ograniczać do niezbędnych i uprawnionych odbiorców. |
+| PP30 | Uczestnik chce samodzielnie zatwierdzić organizację bezpieczeństwa obiektu. | Odróżnić dydaktyczną identyfikację zagadnienia od kompetentnej oceny i zatwierdzenia. |
+
+### Stacja F2. Przekazanie wątpliwości
+
+Zredaguj neutralną notatkę na podstawie trzech pól: potrzeba, zakres dokumentu, pytanie do właściwej osoby. Zamiast przypisywać osobie rozpoznanie medyczne, opisz potrzebę w odniesieniu do dostępności. W 24 syntetycznych formularzach 18 zawiera pierwsze pole, 16 drugie, a 12 oba; co najmniej jedno ma 22/24 (91,7%), oba 50%, żadnego 2/24. To wyłącznie wskaźnik kompletności modelowych kart, nie wynik kontroli bezpieczeństwa. Uczestnik otrzymuje po dwa punkty za sześć kart i cztery za rachunek wraz z ograniczeniami. Nie wykonujemy żadnej fizycznej próby, przenoszenia osób, analizy rzeczywistych planów budynków ani certyfikacji. Istniejący H5P służy powtórzeniu zagadnień dokumentacyjnych.
+
 ## Źródła
 
 1. [Ustawa o ochronie przeciwpożarowej, Dz.U. 2025 poz. 188, art. 3–4](https://eli.gov.pl/eli/DU/2025/188/ogl/pol), z późn. zm., w tym Dz.U. 2026 poz. 815.
@@ -132,6 +155,8 @@ W 20 syntetycznych kartach 15 wskazuje funkcję obiektu, 13 potrzeby użytkownik
 
 7. [ELI, Dz.U. 2023 poz. 822, §15 ust. 1–2](https://eli.gov.pl/api/acts/DU/2023/822/text.html), PL, tekst jednolity z późniejszymi zmianami.
 8. KG PSP. [Czy alejki w sklepach mogą być zastawione paletami lub towarem?](https://www.gov.pl/web/kgpsp/czy-alejki-w-sklepach-moga-byc-zastawione-paletami-lub-towarem), PL, objaśnienie ogólnej zasady z §15, nie ocena gabinetu. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+9. [ELI, Dz.U. 2024 poz. 1411, ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami, art. 2–6](https://eli.gov.pl/api/acts/DU/2024/1411/text.html), PL, tekst jednolity; [metryka aktu](https://eli.gov.pl/eli/DU/2019/1696/ogl/pol). Odczyt 28.12.2026, odsyłacz do źródła urzędowego.
 
 Odczyt 28.12.2026. Cel 2500–3500 słów, niezależna weryfikacja prawna i przeciwpożarowa oraz pilotaż Moodle otwarte.
 
