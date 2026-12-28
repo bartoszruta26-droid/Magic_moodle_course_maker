@@ -127,6 +127,25 @@ Pracujemy na kartach fikcyjnych epizodów, a nie danych uczestników. Wyróżnia
 
 **Rachunek kontroli:** w 15 fikcyjnych kartach dziesięć zawiera chronologię, dziewięć kontekst, sześć oba pola. Oba: 40%; co najmniej jedno: 13/15 = 86,7%. Dwie karty nie mają żadnego. To audyt dokumentacji, nie ryzyko alergii. Dotychczasowy H5P pozostaje powiązany.
 
+## 8. Stacja G. Alergia, nietolerancja i źródło nazwy w wywiadzie
+
+Termin „alergia” w codziennej rozmowie może oznaczać wiele doświadczeń związanych z jedzeniem. Edukacyjne opracowanie NHS rozróżnia reakcję immunologiczną na pokarm od nietolerancji nieimmunologicznej [7,8]. Problemy trawienne mogą pojawiać się w różnych jednostkach chorobowych. Ani lokalizacja objawów, ani samo opóźnienie czasowe nie stanowią wystarczającego rozpoznania mechanizmu. W szczególności nie należy utożsamiać wszystkich reakcji immunologicznych z typem IgE-zależnym, a odrębne jednostki, takie jak celiakia, nie powinny być nazywane po prostu alergią lub nietolerancją bez uzasadnienia. Uczestnik kursu nie ustala przyczyny dolegliwości ani indywidualnych ograniczeń żywienia.
+
+### Warsztat: od etykiety do pytania o źródło
+
+W fikcyjnym formularzu A osoba określa dolegliwości po posiłku jako uczulenie. Formularz B zawiera wynik wcześniejszej konsultacji opisanej jako podejrzenie nietolerancji; dokument C podaje jedynie objawy bez ustalonego mechanizmu. Nie łączymy tych trzech wpisów w jedno rozpoznanie. Oznaczamy, kto użył określonej nazwy, kiedy i w jakim dokumencie. Przygotowujemy krótkie neutralne podsumowanie, w którym odróżniamy zgłoszoną reakcję, udokumentowany stan i pytanie do właściwego specjalisty.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WŻ31 | Osoba mówi „mam alergię”, lecz nie ma dokumentu rozpoznania. | Zachować własną relację osoby i nieznany status potwierdzenia. |
+| WŻ32 | Objawy z przewodu pokarmowego nazwano z góry nietolerancją. | Nie rozstrzygać mechanizmu na podstawie lokalizacji objawów. |
+| WŻ33 | Opóźniony początek reakcji potraktowano jako wykluczenie mechanizmu immunologicznego. | Zachować czas jako jedną informację, bez takiego wniosku. |
+| WŻ34 | Wpis z wcześniejszego dokumentu „podejrzenie” zamieniono na „potwierdzone”. | Zachować kwalifikator i pochodzenie zapisu. |
+| WŻ35 | Niewiarygodny komercyjny test zasugerował obszerne ograniczenia żywienia. | Oznaczyć brak potwierdzonej wartości diagnostycznej, przekazać pytanie właściwemu specjaliście; nie zmieniać diety. |
+| WŻ36 | W modelu występuje ciężkie nagłe pogorszenie po posiłku, a osoba wcześniej używała określenia „nietolerancja”. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999, niezależnie od wcześniejszej etykiety. |
+
+W 17 fikcyjnych rekordach 12 wskazuje autora określenia, 10 jego status (relacja, podejrzenie lub potwierdzenie), 7 oba pola. Oba: 7/17; co najmniej jedno: 15/17; żadnego: 2/17. To wyłącznie wskaźnik jakości dokumentacji. Nie przeprowadzamy rzeczywistych badań, degustacji, prób ponownej ekspozycji ani zmian jadłospisu. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Food allergy in under 19s: assessment and diagnosis, CG116, §1.1.3](https://www.nice.org.uk/guidance/cg116/chapter/Recommendations), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji.
@@ -139,5 +158,8 @@ Pracujemy na kartach fikcyjnych epizodów, a nie danych uczestników. Wyróżnia
 
 5. EAACI. [Guidelines on the diagnosis of IgE-mediated food allergy](https://jlb.onlinelibrary.wiley.com/doi/full/10.1111/all.15902), zalecenie 1, EN, 2023.
 6. WAO. [Overview of allergic disease: Anaphylaxis – WAO White Book on Allergy 2026 – 2.11](https://pmc.ncbi.nlm.nih.gov/articles/PMC12996770/), EN. Oba odczytano 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+7. NHS. [Food intolerance](https://www.nhs.uk/conditions/food-intolerance/), EN, edukacyjny materiał dla pacjentów; odczyt 28.12.2026.
+8. NHS. [Food allergy](https://www.nhs.uk/conditions/food-allergy/), EN, odczyt 28.12.2026; oba odsyłacze bez reprodukcji dokumentów, bez przenoszenia instrukcji opieki brytyjskiej do polskiej praktyki.
 
 Cel rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna i pedagogiczna oraz import Moodle otwarte.
