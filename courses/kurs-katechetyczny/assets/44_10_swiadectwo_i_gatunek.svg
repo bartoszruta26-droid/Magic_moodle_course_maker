@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="t d">
+<title id="t">Cztery odrębne świadectwa i gatunki</title><desc id="d">D Didache, P Pliniusz, J Justyn, K Katechizm, każde w odrębnej karcie ze znaczeniem i ograniczeniem.</desc>
+<rect width="900" height="520" fill="#f3f6fa"/>
+<text x="40" y="46" font-family="sans-serif" font-size="29" font-weight="bold" fill="#172f47">Cztery karty źródeł</text>
+<text x="40" y="75" font-family="sans-serif" font-size="17" fill="#172f47">Gatunek • autor i odbiorca • treść • granica wnioskowania</text>
+<rect x="40" y="100" width="395" height="175" rx="14" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="60" y="132" font-family="sans-serif" font-size="19" font-weight="bold">D. Didache 9–10</text>
+<text x="60" y="172" font-size="19">Dokument formacyjny</text>
+<text x="60" y="205" font-size="18">Motyw dziękczynienia i jedności</text>
+<text x="60" y="250" font-family="sans-serif" font-size="17">Datowanie dyskutowane</text>
+<rect x="465" y="100" width="395" height="175" rx="14" fill="#fef3c7" stroke="#92400e"/>
+<text x="485" y="132" font-family="sans-serif" font-size="19" font-weight="bold">P. Pliniusz 10.96</text>
+<text x="485" y="172" font-size="19">Korespondencja zewnętrzna</text>
+<text x="485" y="205" font-size="18">Relacja o spotkaniach</text>
+<text x="485" y="250" font-family="sans-serif" font-size="17">Nie wykład teologiczny</text>
+<rect x="40" y="295" width="395" height="175" rx="14" fill="#dcfce7" stroke="#166534"/>
+<text x="60" y="327" font-family="sans-serif" font-size="19" font-weight="bold">J. Justyn, Apologia I</text>
+<text x="60" y="367" font-size="18">66: wyjaśnienie teologiczne</text><text x="60" y="402" font-size="18">67: świadectwo wspólnoty</text>
+<text x="60" y="450" font-family="sans-serif" font-size="17">Obrona i objaśnianie wiary</text>
+<rect x="465" y="295" width="395" height="175" rx="14" fill="#e2e8f0" stroke="#475569"/>
+<text x="485" y="327" font-family="sans-serif" font-size="19" font-weight="bold">K. KKK 1345 i 1374</text>
+<text x="485" y="367" font-size="18">1345: przywołanie świadectwa</text><text x="485" y="402" font-size="18">1374: oficjalna nauka</text>
+<text x="485" y="450" font-family="sans-serif" font-size="17">Odrębne od źródła starożytnego</text>
+<text x="40" y="503" font-family="sans-serif" font-size="15" fill="#172f47">Autorski diagram lektury tekstów; nie instrukcja celebracji ani rozstrzygnięcie prawne.</text>
+</svg>
