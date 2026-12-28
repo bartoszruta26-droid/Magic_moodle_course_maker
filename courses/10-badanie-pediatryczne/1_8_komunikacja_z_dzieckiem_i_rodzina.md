@@ -88,6 +88,27 @@ Zapisz na karcie odrębnie: zgłoszoną preferencję, warunki kontaktu, obserwac
 
 W 18 fikcyjnych materiałach 13 opisuje warunki kontaktu, 12 aktualną preferencję, dziewięć oba pola. Oba: 50%; tylko warunki: 4; tylko preferencja: 3; brak obu: 2. Jest to wskaźnik dokumentacji, nie ocena dziecka. Uczestnik poprawia dwa zapisy i proponuje alternatywę komunikacyjną w granicach roli. Ocena (8 pkt): jawna preferencja, kontekst, granice interpretacji i bezpieczeństwo po dwa punkty. H5P pozostaje powiązany; żadnych rzeczywistych wywiadów ani badań.
 
+## 1.8.5. Pracownia E. Informacja w odpowiednim czasie i dostępnej formie
+
+NICE NG204, 1.2.21–1.2.24 [5], wskazuje znaczenie jakości źródła, jasnego języka, dostępnych formatów oraz czasu potrzebnego na przyjęcie i ponowne omówienie informacji. Dostosowanie formy obejmuje nie tylko skracanie tekstu. Powinno zachować jego istotny sens, umożliwić zadanie późniejszego pytania i pozostawić miejsce na zmianę preferencji. Informacja atrakcyjna graficznie, ale nieczytelna albo niekompletna, nie spełnia tego celu. Wskazówki NICE pochodzą z systemu brytyjskiego i nie stanowią samodzielnej podstawy prawnej w Polsce.
+
+### Stacja E1. Dwie wersje neutralnego komunikatu
+
+Na podstawie wymyślonej karty o miejscu i czasie wizyty przygotuj dwie równoważne wersje: krótką tekstową i opisową dla osoby, która woli informację przekazywaną słownie. Wyróżnij informację potwierdzoną i wymagającą aktualizacji; nie dodawaj porad dotyczących leczenia. Oceniający sprawdza czy oba komunikaty zachowują ten sam sens.
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| KD13 | W atrakcyjnej graficznie informacji brak daty wizyty. | Zachować istotną treść w każdym formacie. |
+| KD14 | Dziecku przekazano wiele informacji jednocześnie, bez możliwości późniejszego pytania. | Zaplanować etapowy przekaz i możliwość powrotu do informacji. |
+| KD15 | Wersję uproszczoną pozbawiono ważnego ograniczenia. | Uprościć język, nie usuwać znaczących warunków. |
+| KD16 | Rodzina i dziecko otrzymują sprzeczne komunikaty organizacyjne. | Rozpoznać rozbieżność i potrzebę potwierdzenia aktualnej wersji przez właściwy zespół. |
+| KD17 | Animacji nie towarzyszy żadna alternatywa tekstowa. | Zaproponować równoważny opis, nie wymagać oglądania animacji. |
+| KD18 | Kursant chce pozyskać osobiste historie dzieci do testu ulotki. | Używać fikcyjnych danych i zachować odrębne zasady ochrony dzieci. |
+
+### Stacja E2. Kontrola równoważności
+
+W 16 modelowych materiałach 12 zawiera miejsce, 11 termin, dziewięć oba. Oba: 56,25%; co najmniej jedno: 14/16; brak obu: 2/16. To kontrola zawartości kart, nie ocena zdrowia ani zrozumienia konkretnego dziecka. Uczestnik sprawdza dwa warianty i formułuje jedno neutralne zaproszenie do późniejszego pytania. Po dwa punkty za kompletność, zgodność sensu, dostępność i granicę odpowiedzialności. H5P pozostaje powiązany; żadnych rzeczywistych badań ani wywiadów.
+
 ## Źródła
 
 1. ONZ. [Convention on the Rights of the Child](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=4), EN, art. 12–13, 16.
@@ -95,5 +116,7 @@ W 18 fikcyjnych materiałach 13 opisuje warunki kontaktu, 12 aktualną preferenc
 3. NICE. [Babies, children and young people's experience of healthcare, NG204](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN, część 1.2, w tym 1.2.6–1.2.10; [wizualne podsumowanie wydawcy](https://www.nice.org.uk/guidance/ng204/resources/visual-summary-pdf-9204587245), EN, odsyłacz, nie reprodukowano grafiki.
 
 4. NICE. [NG204, 1.2.11–1.2.15, s. 15](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=15), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
+
+5. NICE. [NG204, 1.2.21–1.2.24](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations#providing-information), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
 
 Źródła odczytano 28.12.2026. Cel 2500–3500 słów, niezależna recenzja kliniczna i pedagogiczna oraz test Moodle pozostają otwarte.
