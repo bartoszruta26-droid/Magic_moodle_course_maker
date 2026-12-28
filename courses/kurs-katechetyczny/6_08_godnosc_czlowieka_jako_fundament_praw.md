@@ -102,6 +102,25 @@ Fikcyjna grupa przygotowuje zasady przydzielania materiałów edukacyjnych i dos
 
 W 18 fikcyjnych propozycjach 14 opisuje potrzebę i 11 uzasadnienie sposobu pomocy, dziewięć oba. Oba: 50%; co najmniej jedno: 16/18; żadnego: 2/18. Wynik dotyczy kompletności kart, nie sprawiedliwości decyzji. Uczestnik przedstawia jedną bezpieczną poprawę i wskazuje niezbędną dalszą informację; nie ocenia osób ani ich sumienia. Dotychczasowy H5P pozostaje powiązany.
 
+## 7. Pracownia F. Różnorodność darów a równość godności
+
+KKK 1934–1938 opisuje równą godność osób oraz różnice rzeczywistych zdolności, sytuacji i możliwości. Różnorodność może stanowić okazję do wzajemnego wsparcia, jednak nie pozwala usprawiedliwiać niesprawiedliwych nierówności i dyskryminacji. Nie można z różnicy talentu wyprowadzać różnicy wartości człowieka. W katechezie warto odróżnić równe uznanie osoby, różne potrzeby oraz konkretny obowiązek wynikający z pełnionej roli. Nie każda osoba ma odpowiadać za identyczne zadania, a pomoc nie jest formą podporządkowania. Tekst Katechizmu jest źródłem katolickiego nauczania społecznego, nie indywidualnym rozstrzygnięciem prawnym o przydziale świadczeń.
+
+### Stacja F1. Sześć kart wzajemnego wsparcia
+
+| Karta | Modelowy materiał | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| GD25 | W fikcyjnej grupie jedna osoba świetnie czyta, inna umie organizować materiały. | Uznawać oba wkłady, nie stosować hierarchii godności. |
+| GD26 | Osoba potrzebująca dodatkowego czasu została uznana za mniej wartościową. | Dostosować warunki; tempo jest cechą wykonania zadania, nie wartością osoby. |
+| GD27 | Pomagający oczekuje wyłącznego prawa do decyzji za drugą osobę. | Odróżnić wsparcie od zastępowania decyzji i ustalić granice roli. |
+| GD28 | Różnicą możliwości uzasadniono pozbawienie dostępu do podstawowej informacji. | Rozpoznać barierę i właściwy sposób jej usunięcia. |
+| GD29 | Osoba chce odrzucić propozycję dodatkowej pomocy, ale zachować udział w zajęciach. | Uszanować dobrowolność, nie przekształcać pomocy w warunek przynależności. |
+| GD30 | Większy budżet jednej grupy uznano za dowód większej godności jej członków. | Rozdzielić warunki materialne i równą godność, zbadać rzeczywiste potrzeby. |
+
+### Stacja F2. Audyt modelowego projektu
+
+W fikcyjnym projekcie 18 uczestników otrzymało neutralną informację. Dla 12 potwierdzono możliwość jej odczytania, dla czterech zaproponowano inny format, w dwóch brak potwierdzenia. Udział potwierdzonych przypadków to 12/18 = 66,7%. Nie mierzy wartości ludzi czy sprawiedliwości całego projektu. Uczestnik wskazuje konkretną barierę, możliwy sposób jej usunięcia oraz potrzebę potwierdzenia z zainteresowaną osobą. Ocena (8 pkt): fakt, źródło, bezpieczna propozycja i granica wniosku po dwa. H5P pozostaje powiązany; żadnych rzeczywistych deklaracji ani prywatnych danych.
+
 ## Źródła
 
 1. Dykasteria Nauki Wiary. [Dignitas infinita 7–8](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), 2024, PL.
@@ -114,5 +133,7 @@ W 18 fikcyjnych propozycjach 14 opisuje potrzebę i 11 uzasadnienie sposobu pomo
 
 6. [KKK 1928–1933, sprawiedliwość społeczna i szacunek dla osoby](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), EN; [pełny artykuł w wersji ES](https://press.vatican.va/archive/catechism_sp/p3s1c2a3_sp.html).
 7. [Konstytucja RP, art. 32](https://www.sejm.gov.pl/prawo/konst/Polski/2.htm), PL, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów, w tym odrębne porządki nauczania i prawa państwowego.
+
+8. [KKK 1934–1938 – równość i różnice](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html), EN; [wersja ES](https://www.vatican.va/archive/catechism_sp/p3s1c2a3_sp.html), odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów. Niezależna recenzja i test/import Moodle otwarte.
