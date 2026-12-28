@@ -121,6 +121,36 @@ Ocena obejmuje 12 punktów za przypadki oraz 4 za poprawność liczb, dat, rozr�
 [5]: https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html
 [6]: https://www.ahrq.gov/health-literacy/improve/precautions/guide/written.html
 
+## 8. Stacja F. Sprawdzanie zrozumienia w wybranym języku
+
+[AHRQ, Teach-Back: A Guide for Staff][7] opisuje sprawdzanie skuteczności własnego wyjaśnienia przez poproszenie rozmówcy o przedstawienie najważniejszej informacji własnymi słowami. Nie jest to egzamin pacjenta ani wymóg powtarzania zdania identycznie. W rozmowie wielojęzycznej trzeba uwzględnić, że trudność może wynikać z nieporozumienia językowego, niedostępnej formy informacji albo złożonego przekazu. Nie jest to podstawa oceny zdolności decyzyjnej czy osobowości. W ćwiczeniu sprawdzamy wyłącznie logistyczne informacje o fikcyjnym warsztacie; nie uzyskujemy rzeczywistej zgody na badanie lub zabieg. Przy braku odpowiedniej kompetencji językowej należy korzystać z właściwego wsparcia zamiast zgadywać treść odpowiedzi.
+
+### Zwroty PL–EN–DE do rozmowy
+
+| Polski | English | Deutsch |
+|---|---|---|
+| Chcę sprawdzić, czy dobrze to wyjaśniłem/am. | I'd like to check whether I explained that clearly. | Ich möchte prüfen, ob ich das verständlich erklärt habe. |
+| Co zostanie ustalone w następnej kolejności? | What will be agreed next? | Was wird als Nächstes vereinbart? |
+| Jak rozumie Pan/Pani tę informację? | How do you understand this information? | Wie verstehen Sie diese Information? |
+| Wyjaśnię to jeszcze raz, w inny sposób. | Let me explain it again in a different way. | Ich erkläre es noch einmal auf eine andere Weise. |
+| Czy któraś część wymaga wyjaśnienia? | Is there anything that needs clarification? | Gibt es etwas, das geklärt werden muss? |
+| Nie musimy podejmować ustalenia w tej chwili. | We do not have to reach an agreement right now. | Wir müssen uns jetzt noch nicht einigen. |
+
+W małej grupie przygotuj neutralne ogłoszenie o trzech rzeczach: miejscu spotkania, proponowanej godzinie i sposobie potwierdzenia terminu. Druga osoba odpowiada własnymi słowami w wybranym języku lub poprzez przygotowaną kartę tekstową. Obserwator wskazuje, które informacje zachowano, a gdzie trzeba poprawić wyjaśnienie. Gdy niejasna jest godzina, powróć tylko do tego punktu, nie wymagaj kolejnej recytacji całego tekstu. Nie przypisuj braku odpowiedzi do odmowy ani zgody.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| JN19 | Pracownik pyta wyłącznie „Czy Pan rozumie?” i uznaje „yes” za pełne zrozumienie. | Poprosić o dobrowolne przedstawienie informacji własnymi słowami. |
+| JN20 | Odpowiedź różni się stylistycznie, lecz zachowuje wszystkie ustalenia. | Oceniać znaczenie, nie dosłowną identyczność. |
+| JN21 | Odpowiedź pomija, że termin jest proponowany. | Wyjaśnić znaczenie statusu i ponownie sprawdzić ten punkt. |
+| JN22 | Osoba wybrała formę pisemną zamiast mówienia. | Zapewnić równoważną, dostępną formę. |
+| JN23 | Przekład odpowiedzi jest dla pracownika niezrozumiały. | Ustalić odpowiednie wsparcie; nie deklarować zrozumienia. |
+| JN24 | Osoba zrozumiała informację, lecz nie chce przyjąć propozycji. | Rozdzielić zrozumienie od dobrowolnej decyzji. |
+
+Po dwa punkty za kartę i cztery za dobór sformułowania, zachowanie sensu, dostępność oraz poszanowanie decyzji. Przykład audytu: w 12 fikcyjnych odpowiedziach 9 zachowało miejsce, 8 status terminu, 7 oba pola. Oba: 7/12 ≈ 58,3%; co najmniej jedno: 10/12 ≈ 83,3%. Dwie wymagają wyjaśnienia obu pól. Nie jest to ocena biegłości językowej ani zgody. H5P pozostaje powiązany, bez zmian.
+
+[7]: https://www.ahrq.gov/sites/default/files/wysiwyg/professionals/quality-patient-safety/patient-family-engagement/pfeprimarycare/teach-back-guideforstaff.pdf#page=1
+
 ## Źródła
 
 1. HHS Office of Minority Health. [National CLAS Standards][1], EN.
@@ -134,6 +164,8 @@ Ocena obejmuje 12 punktów za przypadki oraz 4 za poprawność liczb, dat, rozr�
 
 5. AHRQ. [Address Language Differences: Tool 9][5], wyd. 3, EN.
 6. AHRQ. [Written Communication][6], EN.
+
+7. AHRQ. [Teach-Back: A Guide for Staff][7], EN.
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Zachowano oznaczenie rekonstrukcji; wcześniejszy szablon procedur masażu zastąpiono materiałem językowym zgodnym z tematem. Recenzja i pilotaż otwarte; cel 2500–3500 słów.
 
