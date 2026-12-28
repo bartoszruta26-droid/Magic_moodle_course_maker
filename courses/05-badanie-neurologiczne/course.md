@@ -1191,6 +1191,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Weryfikacja zrozumienia zaleceń
 
 ### 15.4. Neurologia w warunkach ograniczonych zasobów
+- [Rozdział i pracownia](15_4_neurologia_w_warunkach_ograniczonych_zasobow.md) · [H5P do pilotażu](h5p/15_04_cztery_pola_wskaznika_zasobow.h5p)
 - Ograniczony dostęp do specjalistów
 - Ograniczenia diagnostyki obrazowej i neurofizjologicznej
 - Priorytetyzacja badań

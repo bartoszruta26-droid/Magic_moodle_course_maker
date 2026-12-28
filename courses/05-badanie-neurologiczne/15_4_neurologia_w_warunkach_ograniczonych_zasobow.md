@@ -1095,3 +1095,20 @@ Algorytm porządkuje tok myślenia. Nie zastępuje lokalnych protokołów dla ud
 Neurologia w warunkach ograniczonych zasobów wymaga szczególnie dobrego rozumowania klinicznego, dyscypliny w ocenie pilności i odpowiedzialnej organizacji opieki. Brak specjalisty lub urządzenia nie może prowadzić do fałszywego uspokojenia, opóźnienia pomocy ani przerzucenia odpowiedzialności na pacjenta i jego rodzinę. Największą wartość tworzy połączenie kompetentnego badania przyłóżkowego, sprawnej sieci skierowań, przeszkolonego zespołu, dostępności podstawowych interwencji, rehabilitacji, telekonsultacji stosowanej z rozwagą oraz rzetelnej dokumentacji.
 
 Dobra opieka w warunkach niedoboru nie polega na wykonywaniu wszystkiego w każdej placówce. Polega na tym, że zespół rozpoznaje, co musi zrobić natychmiast, co może bezpiecznie wykonać lokalnie, czego nie wolno mu wykonywać bez odpowiednich kompetencji i gdzie pacjent musi otrzymać dalszą pomoc. Współczucie, prawda w dokumentacji, sprawiedliwe kryteria i szacunek dla autonomii pacjenta są równie istotne jak sprawność techniczna.
+
+## 28. Pracownia danych systemowych: liczba państw a udział ludności
+
+> Projekt do niezależnego przeglądu neurologicznego i dydaktycznego. Analiza publicznych danych zagregowanych oraz fikcyjnych rejestrów; bez rzeczywistych badań, wyznaczania priorytetów klinicznych lub wykonywania procedur na osobach.
+
+WHO w raporcie z 2025 r. [1–2] opisała udział 102 ze 194 państw członkowskich, reprezentujących 71% ludności świata. Dane posłużyły do ustalenia wartości bazowych celów IGAP dla 2022 r. Komunikat WHO z 14.10.2025 podaje 63 państwa z krajową polityką dotyczącą chorób neurologicznych i 34 raportujące przeznaczone na ten obszar finansowanie. Wskaźniki odnoszą się do wszystkich państw członkowskich, nie do liczby mieszkańców, pacjentów lub placówek. Nieobecności w badaniu nie można zastąpić arbitralnie wartością zero dla konkretnej usługi.
+
+| Karta | Materiał źródłowy lub modelowy | Klucz |
+|---|---|---|
+| NZ1 | 102/194 państw uczestniczących. | Około 52,6%; nie 71%. |
+| NZ2 | 71% ludności reprezentowanej w raporcie. | Mianownik populacyjny, odrębny od liczby państw. |
+| NZ3 | 63 państwa z polityką, 194 członków WHO. | Około 32,5%; zakres systemowy. |
+| NZ4 | 34 państwa raportujące finansowanie. | 34/194 ≈ 17,5%; nie odsetek wydatków. |
+| NZ5 | 92 państwa bez udziału w raporcie. | Nie orzekać o braku usług w tych państwach. |
+| NZ6 | Raport krajowy uznano za dowód skutecznej opieki jednostki. | Odróżnić poziom polityki od rzeczywistej dostępności i wyniku. |
+
+Samokontrola: wyjaśnij różnicę między populacją reprezentowaną, liczbą państw i grupą raportującą określony wskaźnik. [WHO – raport](https://www.who.int/publications/i/item/9789240116139), [komunikat ES](https://www.who.int/es/news-room/14-10-2025-11-million-lives-lost-each-year-urgent-action-needed-on-neurological-care), [podsumowanie 2026](https://www.who.int/publications/i/item/B09657). Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. [H5P: cztery pola wskaźnika zasobów](h5p/15_04_cztery_pola_wskaznika_zasobow.h5p), klikalna plansza, cztery wybierane etapy, animacja 3,2 s i trzy decyzje z indywidualnym feedbackiem; wspólny autorski szablon. Alternatywa tekstowa: jednostka, mianownik, brak danych, zakres. Test renderowania i import Moodle otwarte.
