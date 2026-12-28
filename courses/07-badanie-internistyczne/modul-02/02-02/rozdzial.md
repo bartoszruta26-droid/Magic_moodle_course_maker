@@ -48,6 +48,12 @@ AHRQ w trzecim wydaniu zestawu *Health Literacy Universal Precautions Toolkit*, 
 
 Podczas przygotowania do wywiadu bliski może być osobą wspierającą, lecz jego obecność nie zapewnia automatycznie kompetentnego tłumaczenia ani prawa dostępu do informacji. AHRQ w narzędziu 4 [7] przestrzega przed poleganiem na niewystarczającej znajomości języka lub nieprzygotowanych tłumaczach. Na fikcyjnych kartach zachowujemy oddzielnie preferowany język, sposób przekazania informacji, potrzebę kwalifikowanego wsparcia oraz status jego uzgodnienia. Nie oceniamy zdolności poznawczych, nie tłumaczymy rzeczywistych dokumentów ani nie obiecujemy dostępności usługi bez potwierdzenia. [Stacja F–G](praktyka.md#stacja-f-język-format-i-uprawnienia) dotyczy wyłącznie warunków przygotowania.
 
+## 6. Przygotowanie czytelnych materiałów i formularzy
+
+AHRQ w narzędziu 11 trzeciego wydania zestawu *Health Literacy Universal Precautions Toolkit* [8] opisuje ocenę, wybór i tworzenie łatwych do zrozumienia materiałów. Formularz może mieć estetyczny wygląd, a mimo to zawierać trudne skróty, zbyt mało miejsca na odpowiedź lub pytania zbędne dla jego celu. Należy odróżniać czytelny układ od trafności merytorycznej. Wersję materiału organizacyjnego warto oznaczyć datą oraz odpowiedzialnym zespołem; instrukcja nieaktualna lub sprzeczna z inną wymaga wyjaśnienia. Przegląd materiałów można oprzeć na informacjach zwrotnych od odbiorców, ale wynik fikcyjnej oceny formularza nie stanowi dowodu, że jego treść jest klinicznie poprawna.
+
+Przed wywiadem zapewniamy możliwość otrzymania neutralnych informacji w odpowiedniej formie. Nie wymagamy użycia telefonu ani wypełnienia formularza przez osobę, która potrzebuje pomocy. W kursie ćwiczenie [H–I](praktyka.md#stacja-h-ocena-formularza) dotyczy wyłącznie dokumentów organizacyjnych bez danych osobowych i instrukcji leczenia.
+
 ## Źródła
 
 1. [Ustawa o prawach pacjenta i RPP, Dz.U. 2024 poz. 581, art. 9 i 20–22](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, tekst jednolity z koniecznością sprawdzenia późniejszych zmian.
@@ -59,5 +65,7 @@ Podczas przygotowania do wywiadu bliski może być osobą wspierającą, lecz je
 
 6. AHRQ. [Address Language Differences, Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), 3. wyd., EN, odczyt 28.12.2026.
 7. AHRQ. [Health Literacy Universal Precautions Toolkit, 3. wyd., Tool 4, s. 22 PDF](https://www.ahrq.gov/sites/default/files/publications2/files/health-literacy-universal-precautions-toolkit-3rd-edition.pdf#page=22), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
+
+8. AHRQ. [Assess, Select, and Create Easy-to-Understand Materials, Tool 11](https://www.ahrq.gov/health-literacy/improve/precautions/tool11.html), [Written Communication](https://www.ahrq.gov/health-literacy/improve/precautions/guide/written.html), wyd. 3, EN; odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.

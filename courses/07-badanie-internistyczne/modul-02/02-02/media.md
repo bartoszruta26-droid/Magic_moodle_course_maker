@@ -6,3 +6,5 @@
 - [AHRQ Tool 8: Conduct Brown Bag Medicine Reviews](https://www.ahrq.gov/health-literacy/improve/precautions/tool8.html), [NICE NG5, 1.3, s. 19–20](https://www.nice.org.uk/guidance/ng5/resources/medicines-optimization-the-safe-and-effective-use-of-medicines-to-enable-the-best-possible-outcomes-pdf-51041805253#page=20), EN; stacje D–E, metryki źródeł i zakres właściwego uzgadniania. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 - [AHRQ Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), [Tool 4, s. 22 PDF](https://www.ahrq.gov/sites/default/files/publications2/files/health-literacy-universal-precautions-toolkit-3rd-edition.pdf#page=22), EN, wyd. 3, 28.12.2026, stacje F–G; odsyłacze bez reprodukcji materiału.
+
+- [AHRQ Tool 11](https://www.ahrq.gov/health-literacy/improve/precautions/tool11.html) i [Written Communication](https://www.ahrq.gov/health-literacy/improve/precautions/guide/written.html), EN, odczyt 28.12.2026, stacje H–I, odsyłacze bez reprodukcji.

@@ -50,3 +50,18 @@ W 18 modelowych zapisach 13 określa datę informacji, 11 źródło, osiem oba. 
 ## Stacja G. Kompletność i potwierdzenia
 
 W 20 fikcyjnych kartach 15 określa język rozmowy, 12 format pisemny, dziewięć oba. Oba: 45%; tylko język: 6; tylko format: 3; brak obu: 2. To miara kompletności informacji organizacyjnych, nie kompetencji ani zdrowia osoby. Uczestnik formułuje dwa pytania o preferowany sposób przekazu i jedno pytanie do właściwego zespołu o dostępność wsparcia. Nie tłumaczy rzeczywistych dokumentów, nie ocenia ludzi. H5P pozostaje powiązany.
+
+## Stacja H. Ocena formularza
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PW19 | Przypomnienie o wizycie używa niewyjaśnionych skrótów. | Doprecyzować język i cel, nie zmieniając treści uzgodnienia. |
+| PW20 | Dwa formularze mają różne daty aktualizacji. | Oznaczyć wersje i uzyskać potwierdzenie właściwego dokumentu. |
+| PW21 | Formularz wymaga wielu danych niezwiązanych z celem rozmowy. | Zasygnalizować zbędne pola odpowiedzialnemu zespołowi, nie gromadzić danych w kursie. |
+| PW22 | Instrukcję udostępniono tylko w mało czytelnym pliku graficznym. | Zaproponować równoważny tekst dostępny i właściwy format. |
+| PW23 | Estetyczną ulotkę uznano za potwierdzenie poprawności klinicznej. | Oddzielić audyt formy od niezależnej kontroli merytorycznej. |
+| PW24 | Osobie bez smartfona odmówiono neutralnej informacji organizacyjnej. | Wskazać potrzebę alternatywnej formy komunikacji. |
+
+## Stacja I. Prosty rachunek i kontrola treści
+
+W 18 modelowych formularzach 14 ma datę aktualizacji, 12 czytelne objaśnienie celu, 10 oba. Oba: 10/18 ≈ 55,6%; tylko data: 4; tylko objaśnienie: 2; brak obu: 2. Wskaźnik pozwala opisać braki w dokumentach, a nie stan zdrowia ani kompetencje odbiorców. Uczestnik przygotowuje neutralną instrukcję dotyczącą wyłącznie godziny i miejsca fikcyjnej wizyty, zaznaczając niewiadome oraz obszar do akceptacji. Nie kontaktujemy się z rzeczywistymi osobami. H5P pozostaje powiązany.
