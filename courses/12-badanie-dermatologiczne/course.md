@@ -98,6 +98,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 4.2.2. Środki ochrony
 - 4.2.3. Dezynfekcja sprzętu
 
+[Teoria](modul-04/04-02/rozdzial.md)
+
 ### 4.3. Intymność
 
 - 4.3.1. Osłony
