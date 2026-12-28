@@ -130,6 +130,29 @@ W pracowni wykorzystujemy wyłącznie papierowe karty z oznaczeniem DEMO. Nie ot
 
 **Rachunek kontroli:** z 12 umownych kart dziewięć ma numer partii, osiem podaje status opakowania, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To miernik kompletności kart, nie dowód sterylności. [H5P: cztery pola kontroli pakietu](h5p/16_01_cztery_pola_kontroli_pakietu.h5p) — numerowana plansza, cztery obrazy etapów, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Pakiet content-only, renderowanie i import otwarte.
 
+## 9. Pracownia szósta. Ślad kontroli jakości i rozliczalność
+
+W sekcji 19d–i zaleceń CDC dotyczących kontroli jakości opisano znaczenie serwisowania urządzeń, udokumentowanego monitorowania i identyfikowalności zawartości wsadu [7]. Rejestr procesu i zapis przyjęcia lub wydania wyrobu są różnymi dokumentami. Sam identyfikator wsadu pozwala powiązać informacje, ale nie świadczy samodzielnie o poprawności procesu. Nie należy przenosić podanych w źródle amerykańskich reguł przechowywania dokumentacji na grunt polski bez ustalenia aktualnych, właściwych wymagań. W Polsce zakres działalności i wymagany system kontroli ustala się odrębnie.
+
+### Stacja A. Łączenie zapisów bez domniemywania
+
+Instruktor rozdaje fikcyjne wydruki z identyfikatorami DEMO. Jeden wykaz zawiera informacje o procesie, drugi zapis przekazania materiału. Zadanie nie polega na sprawdzaniu parametrów technicznych ani na wydaniu partii. Uczestnik przypisuje dokumenty do właściwego identyfikatora, wykazuje brakujące pola i zaznacza niezgodność, jeżeli numery nie są zgodne. Wszystkie wartości dotyczą wyłącznie dokumentów szkoleniowych.
+
+| Karta | Stan dokumentacji | Oczekiwane rozpoznanie |
+|---|---|---|
+| AS7 | Wpis serwisowy dotyczy urządzenia DEMO-U2, rejestr procesu urządzenia DEMO-U1. | Nie przenosić dowodu serwisu między urządzeniami; wskazać lukę. |
+| AS8 | Zapis wyniku monitorowania jest przypisany do innego wsadu niż dokument przekazania. | Oznaczyć brak powiązania, skierować do kompetentnego personelu. |
+| AS9 | Karta ma numer wsadu, ale nie zawiera wykazu jego zawartości. | Identyfikator nie potwierdza, że konkretny przedmiot należał do wsadu. |
+| AS10 | W dokumencie poprawiono datę bez zachowania pierwotnego wpisu. | Wskazać konieczność wyjaśnienia historii korekty; nie odtwarzać jej z pamięci. |
+| AS11 | Wyrób jednorazowy opisano jako „do ponownego użycia” na podstawie wyglądu. | Rozróżnić przeznaczenie producenta od oceny wizualnej; nie dopuścić do ćwiczeniowego użycia. |
+| AS12 | Zagraniczny przykład okresu retencji wpisano jako obowiązujący w Polsce. | Rozpoznać różnicę jurysdykcji i przekazać do właściwej weryfikacji. |
+
+### Stacja B. Granica prawna i miernik dokumentacji
+
+Rozporządzenie (UE) 2017/745, art. 17 ust. 1–2, uzależnia regenerację i dalsze użycie wyrobów jednorazowych od dopuszczenia w prawie krajowym oraz spełnienia warunków rozporządzenia; podmiot regenerujący co do zasady przejmuje obowiązki producenta [8]. Artykuł przewiduje również szczególne rozwiązania dla instytucji zdrowia. Nie jest to zezwolenie na samodzielne ponowne używanie w gabinecie. W kursie nie prowadzimy regeneracji, oceny zwolnienia ani eksperymentu na wyrobach.
+
+W 20 fikcyjnych rekordach 16 ma zgodny identyfikator, 15 zawiera wskazany dokument towarzyszący, 12 oba. Tylko identyfikator: 4; tylko dokument: 3; żadnego: 1. Oba pola: 12/20 = 60%. Wskaźnik mówi o kompletności tych dwóch pól, nie o bezpieczeństwie materiału. W odpowiedzi uczestnik wyznacza osobę uprawnioną do wyjaśnienia braku i rozróżnia status „niezweryfikowane” od „zatwierdzone”. Dotychczasowy H5P służy powtórzeniu analizy statusu pakietu.
+
 ## Bibliografia
 
 1. CDC. Recommendations for Disinfection and Sterilization in Healthcare Facilities. [Zalecenia](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/summary-recommendations.html).
@@ -139,5 +162,8 @@ W pracowni wykorzystujemy wyłącznie papierowe karty z oznaczeniem DEMO. Nie ot
 5. PSSE Warszawa. Procedury do celów sanitarnych. [Gov.pl](https://www.gov.pl/web/psse-warszawa/procedury-do-celow-sanitarnych).
 
 6. CDC. [Recommendations for Disinfection and Sterilization, część 18: Storage of Sterile Items](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/summary-recommendations.html), EN, odczyt 28.12.2026; przegląd strony 8.12.2026. Odsyłacz bez reprodukcji dokumentu.
+
+7. CDC. [Guideline for Disinfection and Sterilization, sekcja 19 d–i, s. 95](https://www.cdc.gov/infection-control/media/pdfs/guideline-disinfection-h.pdf#page=95), EN, aktualizacja czerwiec 2024; odczyt 28.12.2026.
+8. UE. [Rozporządzenie 2017/745, art. 17, tekst skonsolidowany 19.07.2026](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02017R0745-20260719), EN; odsyłacz do tekstu, odczyt 28.12.2026.
 
 Źródła sprawdzone 23.12.2026 i 28.12.2026. Symulacje, dane, diagram i kryteria są autorskie. Niezależna recenzja specjalisty kontroli zakażeń, walidacja diagramu i import Moodle pozostają do wykonania.
