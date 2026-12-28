@@ -156,6 +156,29 @@ Po dwa punkty za kartę i cztery za wskazanie ograniczeń oraz zachowanie właś
 [9]: https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions
 [10]: https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-investigation-drug-interactions-revision-1_en.pdf#page=36
 
+## 9. Pracownia G. Zgłoszenie podejrzenia działania niepożądanego i sygnał bezpieczeństwa
+
+[EMA, Reporting suspected side effects][11] opisuje ocenę informacji o podejrzewanych działaniach niepożądanych produktów leczniczych. Zdarzenie po zastosowaniu produktu nie dowodzi samo przez się związku przyczynowego; zgłoszenie może stać się źródłem sygnału wymagającego dalszej oceny. [Podręcznik EudraVigilance, s. 4][12] wyjaśnia ograniczenia danych publikowanych w europejskiej bazie. Jeden przypadek może obejmować kilka reakcji, a informacje mogą być aktualizowane po uzyskaniu nowych danych lub po wykryciu powtórzeń. Nie należy dzielić liczby zgłoszeń przez liczbę sprzedanych opakowań i nazywać wynik odsetkiem osób doświadczających działania niepożądanego. Dokumenty te dotyczą produktów leczniczych; nie przyjmujemy automatycznej tożsamości systemów dla suplementów będących żywnością.
+
+### Stacja G1. Modelowa chronologia i dokumentacja
+
+Prowadzący przekazuje cztery fikcyjne kartoniki: informacja o produkcie, zgłoszenie objawu, dodatkowy opis przebiegu oraz niezależna ocena właściwego zespołu. Uczestnik odróżnia czas zdarzenia od czasu zgłoszenia i pierwotną informację od późniejszego uzupełnienia. Nie prowadzi eksperymentu, nie próbuje ponownie wywołać objawu, nie zmienia terapii i nie ustala związku przyczynowego. Zamiast tworzyć realistyczny formularz z danymi osobowymi, opisuje tylko pola potrzebne do rozumienia dokumentów: identyfikacja produktu, źródło wiadomości, chronologia, status weryfikacji, brakujące informacje i właściwa rola.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| FK25 | Zdarzenie odnotowano po rozpoczęciu produktu, brak innych danych. | Zachować następstwo czasowe, nie potwierdzać przyczynowości. |
+| FK26 | Dwa zgłoszenia okazują się dotyczyć tego samego przypadku. | Nie liczyć automatycznie jako dwóch osób; wyjaśnić duplikat. |
+| FK27 | Jeden opis obejmuje trzy zgłoszone reakcje. | Rozdzielić liczbę przypadków i reakcji. |
+| FK28 | Zgłoszenia z dwóch okresów zebrano różnymi metodami. | Nie wyciągać prostego wniosku o zmianie częstości. |
+| FK29 | Zdarzenie zgłoszono dla produktu o nieustalonym statusie prawnym. | Ustalić rzeczywistą kategorię i właściwą ścieżkę informacji. |
+| FK30 | W scenariuszu zdarzenie ma cechy ciężkiego nagłego zagrożenia. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999; nie odraczać jej dla zgłoszenia. |
+
+### Stacja G2. Rachunek bez fałszywych mianowników
+
+W modelowym zestawie są 22 rekordy zgłoszeń, w tym dwa potwierdzone duplikaty; pozostaje 20 odrębnych przypadków, w których zapisano 31 reakcji. Średnia liczba reakcji na przypadek wynosi 31/20 = 1,55. To opis zbioru zgłoszeń, nie ryzyko w populacji używającej produktu. Jeżeli nie znamy liczby narażonych osób i sposobu zbierania danych, nie wyznaczamy częstości działania niepożądanego. Nie porównujemy produktów jedynie według liczby zgłoszeń.
+
+Po dwa punkty za kartę, cztery za obliczenia oraz nazwanie ograniczeń. H5P pozostaje powiązany z warsztatem, bez zmian.
+
 ## Bibliografia
 
 1. EMA. European Union monographs and list entries. [Źródło](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries).
@@ -171,5 +194,10 @@ Po dwa punkty za kartę i cztery za wskazanie ograniczeń oraz zachowanie właś
 
 9. NCCIH. [Herb-Drug Interactions][9], grudzień 2024, EN.
 10. EMA. [Guideline on the investigation of drug interactions][10], EN, s. 36. Odsyłacze bez reprodukcji dokumentów, odczyt 28.12.2026.
+
+11. EMA. [Reporting suspected side effects][11], EN.
+12. EMA. [EudraVigilance user manual, s. 4][12], EN; odsyłacz bez reprodukcji dokumentu.
+[11]: https://www.ema.europa.eu/en/about-us/what-we-do/safety-medicines/reporting-suspected-side-effects
+[12]: https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/eudravigilance-european-database-suspected-adverse-reactions-related-medicines-user-manual-online-access-adrreportseu-portal_en.pdf#page=4
 
 Dostęp: 24–28.12.2026. Wymagana niezależna recenzja kliniczna i farmaceutyczna oraz próba importu Moodle.
