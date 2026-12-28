@@ -167,6 +167,23 @@ Przygotuj trzy fikcyjne metryki raportów oznaczone R, T, P, odpowiadające RTG,
 
 W dwunastu modelowych kartach dziesięć wskazuje metodę wyjściową, osiem rzeczywiste pytanie, siedem oba. Oba: 58,3%; co najmniej jedno: 11/12; żadnego: 1/12. To audyt kompletności, nie szacowanie trafności klinicznej. Popraw jedną kartę, uzasadniając wybór wariantu dokumentu oraz granice wnioskowania. Nie kwalifikujemy do MRI, nie podajemy kontrastu ani radiofarmaceutyku; dotychczasowe H5P pozostaje powiązane.
 
+## 6d. Pracownia. Wywiad o wcześniejszej reakcji na środek kontrastowy
+
+W *ACR Manual on Contrast Media* [14] rozróżnia się historię wcześniejszej reakcji na środek kontrastowy, klasę preparatu oraz okoliczności i typ reakcji. Historia reakcji na kontrast jodowy nie jest tym samym co historia reakcji na preparat gadolinowy, a opis reakcji na środek jednej klasy nie potwierdza automatycznie alergii na środki drugiej klasy. Nie stanowi to zarazem gwarancji bezpieczeństwa nowego badania. Zamiast nieprecyzyjnego wpisu „uczulenie na kontrast” należy zachować dostępne informacje o konkretnym zdarzeniu, jego czasie, źródle i objawach. Jeśli części danych nie można potwierdzić, nie uzupełniamy ich domysłem. Ocenę ryzyka prowadzi właściwy zespół zgodnie z aktualnym podręcznikiem i procedurami.
+
+W ćwiczeniu posługujemy się wyłącznie fikcyjnymi zapisami, nie podajemy kontrastu, nie ustalamy premedykacji, nie kwalifikujemy do MR, TK ani medycyny nuklearnej. Nie zmieniamy leczenia ani nie zalecamy samodzielnych prób.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MN31 | W raporcie widnieje wyłącznie „reakcja na kontrast”. | Zaznaczyć brak klasy preparatu, daty i opisu zdarzenia. |
+| MN32 | Reakcję po TK przepisano jako potwierdzoną reakcję na preparat gadolinowy. | Rozdzielić źródła i klasy środków, nie dopisywać rozpoznania. |
+| MN33 | Historia bez powikłań została uznana za gwarancję przyszłego bezpieczeństwa. | Nie tworzyć gwarancji; zachować zakres wcześniejszego zdarzenia. |
+| MN34 | Wspomnienie osoby różni się od wcześniejszej dokumentacji. | Zachować obie relacje i przekazać je właściwemu zespołowi. |
+| MN35 | Brak opisu objawów nazwano potwierdzonym brakiem reakcji. | Oznaczyć nieustalony typ i zakres danych. |
+| MN36 | W modelu występuje ciężkie nagłe pogorszenie przed planową konsultacją. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+**Rachunek kontroli:** z 12 fikcyjnych zapisów dziewięć identyfikuje klasę środka, osiem podaje opis zdarzenia, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To kompletność dokumentacji, nie ryzyko odczynu. Dotychczasowy H5P pozostaje powiązany.
+
 ## 7. Ocena i źródła
 
 Rubryka (0–4 punkty za każde): opis właściwego pytania, rozróżnienie metod, dostrzeżenie ograniczeń, bezpieczeństwo i przekazanie do pełnej oceny. Błąd krytyczny: wejście do strefy MR bez weryfikacji, utożsamienie niediagnostycznego badania z wynikiem ujemnym, opóźnianie pomocy nagłej lub samodzielne rozpoznanie choroby z pojedynczej wartości obrazowej.
@@ -190,5 +207,7 @@ Rubryka (0–4 punkty za każde): opis właściwego pytania, rozróżnienie meto
 12. SNMMI/EANM/ACNM/ANZSNM. [Procedure Standard/Procedure Guideline for Ventilation–Perfusion Pulmonary Scintigraphy](https://pmc.ncbi.nlm.nih.gov/articles/PMC13834498/). J Nucl Med Technol. 2026;54:348–369, §VII, EN. Odsyłacz do tekstu, odczyt 28.12.2026; bez reprodukcji.
 
 13. EANM/SNMMI. [Guideline/procedure standard for FDG PET in infection and inflammation, część dotycząca kontekstu klinicznego](https://pmc.ncbi.nlm.nih.gov/articles/PMC11732780/pdf/#page=21), EN, odczyt 28.12.2026. Odsyłacz, bez reprodukcji procedury.
+
+14. ACR. [Manual on Contrast Media](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual), EN, strona aktualnego podręcznika i [część history of reaction](https://cs.acr.org/-/media/ACR/Files/Clinical-Resources/Contrast_Media.pdf#page=8) starszego wydania PDF. Odczyt 28.12.2026. Przy klinicznym stosowaniu sprawdzić aktualną wersję; bez reprodukcji dokumentów.
 
 Źródła sprawdzone 24 i 28.12.2026. Diagram i opisy autorskie. Niezależna recenzja oraz próbny import Moodle pozostają otwarte.
