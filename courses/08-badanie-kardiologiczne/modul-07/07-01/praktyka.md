@@ -88,3 +88,16 @@ Grupa analizuje wyłącznie modelowe karty z oznaczeniami S, T, E i P oraz godzi
 ## Stacja J. Kompletność i aktualność
 
 Z czterech pól modelowego podsumowania trzy mają potwierdzone źródło, dwa aktualną datę, a jedno ma oba. Oznacza to 75% pól ze źródłem, 50% z aktualną datą, 25% z oboma warunkami i 100% z przynajmniej jednym. Nie oznacza to kompletnej wiedzy zespołu ani potwierdzenia bezpieczeństwa. Uczestnik ma wskazać różnice i stworzyć jedno konkretne pytanie do odpowiedzialnej osoby. Do ćwiczenia nie potrzebuje danych klinicznych.
+
+## Stacja K–L. Obawa dotycząca bezpieczeństwa a konflikt organizacyjny
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie i uzasadnienie |
+|---|---|---|
+| ZK31 | W raporcie dyżurnym są dwie różne daty dokumentu. | Nazwać rozbieżność i poprosić uprawnioną osobę o ustalenie aktualnej wersji; nie zgadywać. |
+| ZK32 | Osoba zgłaszająca otrzymuje odpowiedź „nie martw się”. | Ustalić, czy odbiorca właściwie zrozumiał konkretną obawę; ogólne uspokojenie nie potwierdza weryfikacji. |
+| ZK33 | W modelu członkowie zespołu stale przerywają sobie podczas przekazu. | Zastosować DESC do uzgodnienia kolejności wypowiedzi; nie przypisywać współpracownikom intencji. |
+| ZK34 | Odpowiedzialny potwierdza, że zajmie się wątpliwością. | Odróżnić przyjęcie zgłoszenia od potwierdzenia rozwiązania. |
+| ZK35 | W ćwiczeniu jedna osoba zauważa ograniczenie językowe. | Zgłosić potrzebę odpowiedniego wsparcia komunikacji; brak zrozumienia nie jest odmową współpracy. |
+| ZK36 | Fikcyjny przebieg opisuje nagłe poważne zagrożenie. | Natychmiast wezwać właściwą pomoc w rzeczywistej sytuacji; nie uzależniać jej od przejścia przez wszystkie litery modelu. |
+
+**Obliczenie i wniosek.** Na osiem zgłoszeń sześć potwierdzono, pięć przekazano właściwej osobie, trzy zakończono z potwierdzeniem rozwiązania. Wskaźniki wynoszą odpowiednio 75%, 62,5% i 37,5%. Nie sumujemy ich, ponieważ kategorie mogą się pokrywać. Nie nazywamy ostatniego wskaźnika skutecznością leczenia. Wymień dodatkowe dane potrzebne do ustalenia, ile spraw pozostaje bez przyjęcia lub bez odpowiedzialnego odbiorcy.

@@ -56,6 +56,24 @@ Model [STEP][9] w TeamSTEPPS obejmuje cztery odrębne pola obserwacji: aktualną
 
 Ważna jest różnica czasu: zespół może dzielić poprawny obraz sytuacji sprzed godziny, ale obecnie nieaktualny. W modelu każdy ważny element ma czas i źródło, a nieustalony status pozostaje jawny. Aktualizowanie wspólnego obrazu nie oznacza, że każdy członek zespołu otrzymuje dostęp do całej dokumentacji. W rzeczywistej opiece przekazywane są potrzebne informacje osobom właściwym i uprawnionym. Przy nagłym zagrożeniu zdrowia natychmiastowa pomoc ma pierwszeństwo, niezależnie od kompletności tabeli.
 
+## K. Wyrażanie obaw i rozwiązywanie nieporozumień
+
+W wielozawodowym zespole samo zauważenie rozbieżności nie wystarcza. Model TeamSTEPPS AHRQ proponuje dwie odrębne techniki: CUS do wyraźnego sygnalizowania obawy dotyczącej bezpieczeństwa oraz DESC do konstruktywnej rozmowy o konflikcie. Pierwsza służy temu, aby problem nie pozostał niewypowiedziany; druga ułatwia omówienie zachowania i znalezienie rozwiązania. Nie są to testy kliniczne ani źródła uprawnień zawodowych. W nagłym realnym zagrożeniu trzeba niezwłocznie wezwać właściwą pomoc, nie czekać na zakończenie rozmowy.
+
+| Element | Przedmiot komunikatu | Przykład fikcyjny |
+|---|---|---|
+| CUS: obawa | Konkretna rozbieżność | W dwóch raportach zapisano różną godzinę zdarzenia. |
+| CUS: niepokój | Dlaczego rozbieżność ma znaczenie | Nie mogę ustalić, który wpis jest aktualny. |
+| CUS: bezpieczeństwo | Możliwe następstwo | Niewłaściwa chronologia może wprowadzić kolejnego członka zespołu w błąd. |
+| DESC: opis | Obserwowalne zachowanie | Dwa ostatnie przekazy nie wskazują osoby odpowiedzialnej. |
+| DESC: obawa | Znaczenie dla zadania | Obawiam się utraty ciągłości informacji. |
+| DESC: propozycja | Rozwiązanie do uzgodnienia | Ustalmy jedno pole na osobę odpowiedzialną i potwierdzenie. |
+| DESC: następstwo | Wspólny cel | Zmniejszymy ryzyko niejasności przy zmianie zespołu. |
+
+W CUS nie ocenia się charakteru współpracownika. W DESC nie grozi się konsekwencjami osobistymi. Oba komunikaty określają obserwację, znaczenie i potrzebę odpowiedzi; hierarchia zawodowa nie usprawiedliwia ignorowania obawy. W sytuacji ćwiczebnej potwierdzamy odbiór i zapisujemy osobę, która oceni problem. Brak odpowiedzi pozostaje otwartą sprawą, nie dowodem rozwiązania. Przy realnym zagrożeniu eskalacja przebiega zgodnie z procedurą placówki oraz zakresem kompetencji.
+
+Materiał do analizy: [AHRQ – CUS][11] i [Mutual Support][12] (EN; publiczny materiał szkoleniowy, odsyłacz, nie kopia), a także [film AHRQ o komunikacji CUS][13] (EN, obserwuj pracę zespołu; nie traktuj sytuacji położniczej jako instrukcji kardiologicznej). Uczestnik wskazuje moment wyrażenia obawy, reakcję odbiorcy i różnicę między sygnałem a potwierdzonym rozwiązaniem.
+
 ## Źródła
 
 1. AHRQ. [TeamSTEPPS: Team Leadership, Defining a Team][1], EN.
@@ -82,5 +100,12 @@ Ważna jest różnica czasu: zespół może dzielić poprawny obraz sytuacji spr
 10. AHRQ. [Situation Monitoring: Overview][10], EN.
 [9]: https://www.ahrq.gov/teamstepps-program/curriculum/situation/tools/step.html
 [10]: https://www.ahrq.gov/teamstepps-program/curriculum/situation/overview/index.html
+
+11. AHRQ. CUS, EN.
+12. AHRQ. Mutual Support Key Concepts and Tools, EN.
+13. AHRQ. TeamSTEPPS Video: CUS in Labor and Delivery, EN.
+[11]: https://www.ahrq.gov/teamstepps-program/curriculum/mutual/tools/cus.html
+[12]: https://www.ahrq.gov/teamstepps-program/curriculum/mutual/overview/index.html
+[13]: https://www.ahrq.gov/teamstepps-program/resources/additional/cus.html
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; recenzja i Moodle otwarte.

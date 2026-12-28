@@ -9,3 +9,5 @@ Stacja F: po dwa punkty za ZK13–18 i cztery za obliczenia oraz rozróżnienie 
 Stacja G–H: po dwa punkty za ZK19–24 i cztery za obliczenia oraz odróżnienie bieżącej korekty planu od analizy po zdarzeniu. Zachować pierwszeństwo pomocy w nagłym zagrożeniu. Nie zmieniać formalnego oceniania kursu.
 
 Stacja I–J: po dwa punkty za ZK25–30 oraz cztery za obliczenia i wyjaśnienie odrębności aktualności, źródła i kompletności. Pytania mają dotyczyć wyłącznie fikcyjnych danych. Nie zmieniamy formalnego oceniania kursu.
+
+Stacja K–L: po dwa punkty za ZK31–36 i cztery za obliczenia oraz wskazanie różnicy między potwierdzeniem, przyjęciem i rozwiązaniem. Oceniać tylko fikcyjne komunikaty, nie zachowania rzeczywistych osób; nagłe zagrożenie wymaga pomocy niezależnie od punktacji.
