@@ -60,7 +60,7 @@
    - 3.1.1. Podstawy teoretyczne i anatomia kliniczna
    - 3.1.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 3.1.3. Przypadek kliniczny, dokumentacja i samoocena
-3.2. Kinematyka stawów
+3.2. Kinematyka stawów — [materiał praktyczny](3_2_kinematyka_stawow.md), [H5P do pilotażu](h5p/03_02_cztery_pola_kinematyki.h5p)
    - 3.2.1. Podstawy teoretyczne i anatomia kliniczna
    - 3.2.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 3.2.3. Przypadek kliniczny, dokumentacja i samoocena
