@@ -1377,6 +1377,25 @@ Celem jest zwiększenie samodzielności i bezpieczeństwa, a nie wyłącznie pop
 
 ---
 
+### 23.1. Pracownia krytycznego czytania: podobieństwo zadania i trafność ekologiczna
+
+W przeglądzie Suchy i wsp. [17] opisano 32 publikacje, które deklarowały trafność ekologiczną nowych narzędzi funkcji wykonawczych przypominających zadania codzienne. Jedynie 19 prac uzasadniało swoje twierdzenia możliwościami przewidywania wyników funkcjonalnych; w pozostałych korzystano z innych rodzajów dowodu. Nawet w tej pierwszej grupie autorzy wskazywali ograniczenia metodologiczne, m.in. niewielkie próby i problemy ze statystyką. Oznacza to, że podobieństwo zadania do życia codziennego nie potwierdza samo w sobie zdolności przewidywania rzeczywistego funkcjonowania.
+
+W odrębnym badaniu Suchy i wsp. [26] porównano MSET i D-KEFS u 93 dorosłych w wieku 60–85 lat, oceniając funkcjonowanie instrumentalne w trzech ujęciach. MSET wykazał związek prognostyczny wyłącznie z wynikami uzyskiwanymi w domu, natomiast D-KEFS w każdym z trzech sposobów oceny. To konkretne wyniki analiz, nie uniwersalna hierarchia narzędzi dla wszystkich pacjentów. Nie zastępujemy profesjonalnej diagnostyki samym wrażeniem realizmu zadania. Nie reprodukujemy testów ani skal i nie wykonujemy prób na uczestnikach.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TF1 | Zadanie przypominało codzienną czynność, ogłoszono pełną trafność. | Wymagać dowodu związku z właściwie ocenionym wynikiem. |
+| TF2 | Opinia informatora i wynik testu są różne. | Zachować źródła, warunki i ograniczenia; nie uznawać któregoś wyniku za automatycznie błędny. |
+| TF3 | Porównanie dwóch wyników nie podaje sposobu oceny funkcji codziennej. | Zidentyfikować brak kluczowej metryki. |
+| TF4 | Wynik badania starszych dorosłych przeniesiono na młodzież. | Ograniczyć wniosek do badanej populacji. |
+| TF5 | Brak danych z domu wpisano jako prawidłowe funkcjonowanie. | Oznaczyć brak; nie wnioskować o nieocenionym zakresie. |
+| TF6 | Model dotyczy nagłej ciężkiej zmiany stanu, przedłożono ocenę testową. | W razie faktycznego zagrożenia natychmiast wezwać 112/999, nie wykonywać prób. |
+
+W stacji rachunkowej uczestnik oblicza 19/32 ≈ 59,4%, 13/32 ≈ 40,6%. Są to udziały artykułów stosujących odmienne rodzaje dowodu, nie odsetki prawidłowych rozpoznań. Formułuje jedno pytanie o populację, drugie o metodę pomiaru i trzecie o zakres przewidywanego wyniku. Przygotowuje neutralny opis dwóch fikcyjnych rekordów bez orzekania o zdrowiu osoby.
+
+[H5P: cztery pola trafności](h5p/07_02_cztery_pola_trafnosci.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Wspólny abstrakcyjny schemat graficzny, opisy dla tematu; alternatywa tekstowa: tabela TF1–TF6. Pakiet content-only, renderowanie i import otwarte. Uzupełnienie do niezależnego przeglądu neurologicznego i neuropsychologicznego.
+
 ## 24. Bibliografia i materiały źródłowe
 
 ### 24.1. Neuroanatomia i modele uwagi
@@ -1438,6 +1457,8 @@ Celem jest zwiększenie samodzielności i bezpieczeństwa, a nie wyłącznie pop
 24. Biundo R, Bezdicek O, Cammisuli DM, Cholerton B, Dalrymple-Alford JC, Edelstyn N, et al; MDS Clinical Outcome Assessment Scientific Evaluation Committee. Attention/Working Memory and Executive Function in Parkinson's Disease: Review, Critique, and Recommendations. *Mov Disord.* 2025;40(9):1791–1804. DOI: [10.1002/mds.30293](https://doi.org/10.1002/mds.30293).
 
 25. Neuropsychological Assessment. StatPearls [Internet]. NCBI Bookshelf. [Rozdział przeglądowy](https://www.ncbi.nlm.nih.gov/books/NBK513310/).
+
+26. Suchy Y, Gereau Mora M, Lipio Brothers S, DesRuisseaux LA. Six elements test vs D-KEFS: what does “Ecological Validity” tell us? J Int Neuropsychol Soc. 2024;30(4):350–359. doi:10.1017/S1355617723000723. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38465734/), EN, abstrakt; [przegląd 17](https://pubmed.ncbi.nlm.nih.gov/38421761/), EN, ponowny odczyt 28.12.2026. Odsyłacze bez reprodukcji testów, tabel lub pełnych tekstów.
 
 ### 24.6. Uwagi do korzystania ze źródeł
 
