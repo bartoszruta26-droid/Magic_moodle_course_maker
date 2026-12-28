@@ -276,13 +276,14 @@ flowchart TD
  D -->|Ujemny, duże podejrzenie| F[Sprawdzenie leków, potasu i warunków pobrania; ewentualne powtórzenie]
  D -->|Dodatni| G[Ocena specjalistyczna]
  G --> H{Czy test supresyjny zmieni postępowanie?}
- H -->|Tak, prawdopodobieństwo pośrednie| I[Test potwierdzający w bezpiecznych warunkach]
- H -->|Nie, bardzo wysokie prawdopodobieństwo lub wybór leczenia zachowawczego| J[Indywidualna ścieżka bez testu supresyjnego]
- I --> K[TK nadnerczy i ocena lateralizacji]
- J --> K
- K --> L{Czy rozważa się leczenie operacyjne?}
- L -->|Tak| M[AVS, jeśli wskazane, i decyzja zespołu]
- L -->|Nie| N[Leczenie swoiste i monitorowanie przez lekarza]
+ H -->|Tak, pośrednie prawdopodobieństwo i uzgodniony cel| I[Test potwierdzający w bezpiecznych warunkach]
+ H -->|Nie| J[Indywidualna ścieżka bez testu supresyjnego]
+ I --> Q[Interpretacja wyniku przez specjalistę]
+ J --> L{Czy rozważa się leczenie operacyjne i potrzebna jest lateralizacja?}
+ Q --> L
+ L -->|Tak| K[TK nadnerczy i ocena możliwości lateralizacji]
+ K --> M[AVS, jeśli wskazane, i decyzja zespołu]
+ L -->|Nie| N[Indywidualna ścieżka przez lekarza]
  M --> O[Wybór leczenia na podstawie lateralizacji]
 ~~~
 
@@ -1047,6 +1048,31 @@ D. Wykonywać obrazowanie przed badaniami biochemicznymi w każdej sytuacji
 14. Wynik laboratoryjny musi być oceniony w kontekście metody, warunków pobrania i prawdopodobieństwa przedtestowego.
 15. Diagnostyka i leczenie wymagają współpracy lekarza, laboratorium, radiologa i innych członków zespołu zgodnie z ich kompetencjami.
 
+
+## 22. Warsztat interpretacji — cel dalszej diagnostyki pierwotnego aldosteronizmu
+
+[Endocrine Society 2025, zalecenie 4][12] wiąże rolę testu supresyjnego z pośrednim prawdopodobieństwem jednostronnego źródła wydzielania oraz uzgodnionym zamiarem rozważenia leczenia operacyjnego. [Rycina 2 wytycznych][13] odróżnia przypadki, w których dalsze ustalanie lateralizacji może zmienić postępowanie, od ścieżek, w których nie jest to konieczne. Bardzo wysokie prawdopodobieństwo może przemawiać przeciw wykonywaniu dodatkowego testu supresyjnego ze względu na możliwość fałszywie ujemnego wyniku. Nie oznacza to automatycznej pewności jednostronnego wydzielania ani obowiązku wykonania TK i AVS każdej osobie niepoddanej testowi supresyjnemu. Zmienna decyzja dotycząca operacji i interpretacja danych należą do właściwego specjalisty w ramach indywidualnej oceny. Nie ustalamy kwalifikacji do leczenia ani nie zalecamy zmian leków.
+
+### Stacja dokumentacji celu
+
+Uczestnik otrzymuje trzy fikcyjne opisy: dodatni przesiew bez ustalonego celu dalszej oceny, raport obrazowy bez danych czynnościowych oraz kartę decyzji specjalisty o niewykonywaniu testu supresyjnego. Zadaniem jest zachowanie odrębności przesiewu, uzasadnienia kolejnego kroku, informacji anatomicznej i wniosku czynnościowego. Nie używa się prawdziwych wyników ani nie przeprowadza badań.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PA1 | Dodatni ARR nazwano dowodem jednostronności. | Odróżnić przesiew od lateralizacji. |
+| PA2 | Pominięcie testu supresyjnego przedstawiono jako potwierdzony guzek czynny. | Nie utożsamiać decyzji o teście z dowodem czynności. |
+| PA3 | W dokumentacji jest TK, bez informacji o wydzielaniu. | Opisać wynik anatomiczny i jego ograniczenia. |
+| PA4 | Każdy dodatni przesiew automatycznie skierowano do testu supresyjnego. | Uwzględnić zróżnicowanie ścieżek i cel specjalistycznej oceny. |
+| PA5 | Nie rozważa się leczenia operacyjnego; model wymaga AVS w każdym przypadku. | Nie narzucać uniwersalnej sekwencji badań; odnotować cel. |
+| PA6 | Nagłe zaburzenia świadomości i ból w klatce piersiowej. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999, nie czekać na diagnostykę hormonalną. |
+
+Weryfikacja dokumentu: cztery pola i sześć kart, bez wykonywania prób, podawania leków lub stosowania obciążeń. [H5P: cztery pola opisu aldosteronizmu](h5p/04_10_cztery_pola_opisu_aldosteronizmu.h5p) — hotspoty, cztery plansze, autorski GIF 3,2 s i trzy pytania; alternatywa tekstowa powyżej. Niezależna recenzja kliniczna oraz test Moodle pozostają otwarte.
+
+[12]: https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2
+[13]: https://www.endocrine.org/-/media/endocrine/files/cpg/primary-aldosteronism-guideline-documents/cpg_primary_aldosteronism_algorithms_figures-2.pdf#page=1
+
+Odczyt 28.12.2026, EN, odsyłacze bez reprodukcji ryciny.
+
 ## Piśmiennictwo
 
 1. Adler GK, Stowasser M, Correa RR, Khan N, Kline G, McGowan MJ, Mulatero P, Murad MH, Touyz RM, Vaidya A, Williams TA, Yang J, Young WF, Zennaro MC, Brito JP. Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline. *Journal of Clinical Endocrinology & Metabolism*. 2025;110(9):2453–2495. doi: [10.1210/clinem/dgaf284](https://doi.org/10.1210/clinem/dgaf284). Opublikowano 14 lipca 2025 r.; korekta: *JCEM*. 2025;110(11):e3933–e3934. doi: [10.1210/clinem/dgaf472](https://doi.org/10.1210/clinem/dgaf472). [Pełny tekst wytycznych](https://academic.oup.com/jcem/article/110/9/2453/8196671).
@@ -1060,5 +1086,8 @@ D. Wykonywać obrazowanie przed badaniami biochemicznymi w każdej sytuacji
 9. Stowasser M, Ahmed AH, Cowley D, Wolley M, Guo Z, McWhinney BC, Ungerer JPJ, Gordon RD. Comparison of seated with recumbent saline suppression testing for the diagnosis of primary aldosteronism. *Journal of Clinical Endocrinology & Metabolism*. 2018;103(11):4113–4124. doi: [10.1210/jc.2018-01394](https://doi.org/10.1210/jc.2018-01394).
 10. Eisenhofer G, Pamporaki C, Lenders JWM. Biochemical Assessment of Pheochromocytoma and Paraganglioma. *Endocrine Reviews*. 2023;44(5):862–909. doi: [10.1210/endrev/bnad011](https://doi.org/10.1210/endrev/bnad011).
 11. American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults. *Hypertension*. 2025. doi: [10.1161/HYP.0000000000000249](https://doi.org/10.1161/HYP.0000000000000249). [Dokument wytycznych](https://www.ahajournals.org/doi/10.1161/HYP.0000000000000249).
+
+12. Endocrine Society. [Primary Aldosteronism, zalecenie 4][12], 2025, EN.
+13. Endocrine Society. [Figure 2, algorithm for management][13], EN.
 
 **Uwaga dotycząca piśmiennictwa:** wytyczne mogą być aktualizowane, a część progów diagnostycznych zależy od metody analitycznej i populacji. Przed zastosowaniem klinicznym należy sprawdzić pełny tekst rekomendacji, erraty, jednostki, instrukcję laboratorium i lokalny algorytm. W razie rozbieżności decyzję podejmuje lekarz odpowiedniej specjalności, uwzględniając bezpieczeństwo pacjenta.
