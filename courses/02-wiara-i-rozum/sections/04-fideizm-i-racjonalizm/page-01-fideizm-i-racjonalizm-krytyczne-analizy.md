@@ -243,6 +243,68 @@ Instrukcja otwierająca: „Wybierz po jednej odpowiedzi. Każda informacja zwro
 
 Cztery odsyłacze multimedialne sprawdzono na poziomie opisów 26.12.2026. Nagrania nie były odtwarzane, nie ustalono licencji pozwalającej na kopiowanie. Nie kopiowano materiałów graficznych ani dźwiękowych. Nie potwierdzono odpowiednich filmów CZ/SK/RU/ZH/JA; zamiast zastępować je przypadkowymi materiałami, pozostawiono do kolejnej kwerendy. Niezależna recenzja filozoficzna i teologiczna pozostaje wymagana.
 
+
+### 7.8. 🧩 *Okruchy filozoficzne*: okazja a warunek poznania
+
+Wcześniejszy paragraf dotyczy przede wszystkim problemu omawianego w *Nienaukowym zamykającym postscriptum*. Teraz sięgamy do wcześniejszego utworu z 1844 r., *Philosophiske Smuler* (*Okruchy filozoficzne*), również przypisanego Johannesowi Climacusowi. Rozdział I jest projektem myślowym, a nie podręcznikiem nauczania ani autobiografią. Punktem wyjścia jest pytanie o możliwość nauczenia się prawdy i o znaczenie chwili w czasie. Rozróżnienie między okazją do poznania i jego warunkiem jest tu inne niż rozróżnienie treści, racji oraz osobistego odniesienia z paragrafu 7.2.
+
+W pierwszym, sokratejskim wariancie projektu (rekonstrukcja Sokratesa w tekście Climacusa) poznający nie otrzymuje prawdy jako zupełnie nowego wyposażenia od nauczyciela. Przy założeniu przypominania warunek ujęcia prawdy jest już dostępny; spotkanie może stać się okazją do jego aktualizacji. Nie stwierdzamy przez to, że historyczny Sokrates wyłożył dokładnie taką całą teorię; opisujemy funkcję modelu w dziele z 1844 r.
+
+W drugim wariancie Climacus zmienia założenie w sposób radykalny: poznający nie dysponuje warunkiem poznania prawdy. Nie wystarczy już to samo przypomnienie. W ramach tego projektu nauczyciel, który przynosi prawdę, musi dać również warunek umożliwiający jej poznanie. Chwila nabywa znaczenie inne niż w rekonstrukcji sokratejskiej. Autor rozwija następnie religijną konsekwencję tego kontrastu. Nie przekształcamy tych rozważań w kryterium oceniania realnego człowieka, jego niewiedzy, wiary lub zdolności intelektualnej. Nie wyprowadzamy z projektu żadnego uprawnienia nauczyciela do narzucania przekonań. 
+   
+Stanowisko katolickie pozostaje odrębne. KKK 153–155 mówi o darze wiary i ludzkim akcie wiary, nr 158–159 o dążeniu do zrozumienia i jedności prawdy, nr 160 o dobrowolności aktu wiary. Nie utożsamiamy doktryny z pseudonimowym projektem Climacusa. Na zajęciach odczytujemy argumentację; nie ustalamy, czy jakaś osoba ma religijny warunek poznania. Nie stosujemy tekstu jako instrukcji katechetycznej, wezwania do poddania się określonemu przewodnikowi lub sprawdzianu duchowego.
+
+#### Rozwiązany przykład W — dwa fikcyjne archiwa
+
+Na papierze katalog **A** zawiera regułę odczytu: napis X odpowiada znakowi M, napis Y odpowiada N. Obok katalogu znajduje się zamknięta karta E z napisem X. W modelu A wszystkie informacje umożliwiające rozpoznanie M są zatem obecne jeszcze przed dostarczeniem notatki „spójrz do tabeli”. Notatka wskazuje miejsce już dostępnej reguły; nie ustanawia jej. W modelu B katalog zawiera wyłącznie X i Y bez odpowiedniości. W jawnej dziedzinie są co najmniej dwie możliwe reguły: X→M, Y→N oraz X→N, Y→M. Ta sama notatka nie pozwala wybrać między nimi. Dostarczenie pierwszej reguły jako przyjętej w katalogu zmienia dostępne dane, nie jest tylko zwróceniem uwagi na dane już obecne.
+
+| Pole | Model A | Model B |
+|---|---|---|
+| K – dostępna odpowiedniość | X→M, Y→N | żadna jawna odpowiedniość |
+| O – okazja | wskaż tabelę | wskaż katalog |
+| Z – nowy warunek modelowy | niepotrzebny do rozróżnienia M/N | jawne dostarczenie przyjętej reguły |
+| W – odczyt | M wynika z reguły i X | przed Z nieustalony; po Z wynika M |
+
+To autorska **analogia relacji danych**, nie odtworzenie filozoficznego pojęcia prawdy, łaski, pamięci ani ludzkiego poznania. Katalog A nie jest twierdzeniem o ideach wrodzonych; B nie oznacza stanu moralnego człowieka. Oba systemy są kompletnie zdefiniowanymi sytuacjami papierowymi. Ich zadaniem jest ukazać różnicę między wskazaniem na przyjęty warunek i zmianą założeń o dostępnej regule. Nie wystarczy stwierdzić, że w obu archiwach ktoś przyniósł kartkę.
+
+![Dwa katalogi. Lewy zawiera regułę X→M przed notatką, prawy jej nie zawiera. W prawym dopiero odrębne jawne założenie rozstrzyga odczyt X.](climacus-okazja-i-warunek.svg)
+
+```mermaid
+flowchart TD
+ K["Czy jawna reguła jest dostępna?"] -->|tak| A["A: wskazanie miejsca reguły"]
+ K -->|nie| B["B: dwie możliwe odpowiedniości"]
+ A --> M["X odczytane jako M"]
+ B --> Z["Nowe jawne założenie Z"]
+ Z --> M
+```
+
+Alternatywa: model A już ma właściwą tabelę. W modelu B przypomnienie nie rozstrzyga między dwiema tabelami; potrzebna jest dodatkowa reguła. Identyczny końcowy zapis M ma inną historię danych. Nie jest to opis czyjejś wiary.
+
+#### ✍️ Cztery stacje porównawcze
+
+**A. Zmiana miejsca, nie zmiana warunku.** W katalogu A1 klucz X→M umieszczono w dziale 2. W A2 przesunięto go do działu 3 bez zmiany treści. Kartka O nadal odsyła do działu 2. a) Wskaż, co pozostało takie samo, a co wymaga zmiany. b) Czy błędna wskazówka usuwa regułę z katalogu? c) Popraw O i opisz, dlaczego jest to przykład zmiany okazji, a nie nowej reguły.
+
+**B. Dwie zgodne interpretacje przed uzupełnieniem.** Karta B1 zawiera symbol Y, lecz katalog wymienia tylko alfabet. Dopuszczono dwa przypisania X→M, Y→N i X→N, Y→M. Kartka O ma napis „odczytaj Y według reguły”. a) Wypisz oba możliwe wyniki. b) Dodaj jawny warunek „X odpowiada N”, przy założeniu, że przypisania dostępne są dokładnie dwa. Jaki wynik otrzymasz dla Y? c) Czy sam napis Y rozstrzygał wcześniej między tymi przypisaniami?
+
+**C. Pomieszanie wydarzenia i jego funkcji.** Dwie koperty zawierają ten sam tekst X→M. W A3 dokładnie ten napis jest już na otwartej karcie katalogowej; w B3 nie ma go nigdzie, a koperta dostarcza jedyne rozstrzygające założenie. a) Zestaw treść obu kopert. b) Zapisz odmienną funkcję tekstu w dwu układach. c) Redaktor mówi, że jednakowa treść koperty dowodzi jednakowej funkcji. Napisz kontrprzykład, używając wyłącznie podanych katalogów, bez wniosków o osobach.
+
+**D. Dwie tezy i dwie różne rangi.** Na wystawie zapisano D1: „W rozdziale I Climacus rozpatruje wariant, w którym nauczyciel ma dostarczyć warunek poznania”. D2: „Kościół uczy, że akt wiary ma być wolny” (KKK160). Obok widnieje D3: „Zatem każda kartka dostarczająca nową regułę jest darowaniem łaski”. a) Podpisz D1 i D2 odpowiednimi źródłami. b) Wskaż nieuprawnione utożsamienie pojęć w D3. c) Zapisz bezpieczny opis porównania, w którym oba twierdzenia zachowują własny status, a kartka nie oznacza rzeczywistej wiary lub łaski.
+
+**Klucz:** A: klucz pozostaje, zmienia się jego lokalizacja; poprawny odsyłacz do działu 3; zła wskazówka nie usuwa zapisu. B: Y może odpowiadać N albo M; po podaniu X→N pozostaje Y→M w zadanym dwuelementowym zbiorze reguł; przed uzupełnieniem nie ustalono wyniku. C: identyczna treść koperty ma w A funkcję powtórzenia istniejącej informacji, w B wnosi nową przesłankę; zachowaj rozdzielne wersje katalogów. D: D1 to parafraza pseudonimowego projektu, D2 nauczanie katechizmowe; D3 mylnie przypisuje prostemu modelowi symbolicznemu znaczenie teologiczne. Można porównać strukturę rozumowania o warunku, nie utożsamiając jego przedmiotów.
+
+**Rubryka samokontroli:** potrafię wskazać wcześniej dostępną regułę; odróżniam nową lokalizację od nowej treści; podaję obie zgodne możliwości przed rozstrzygnięciem; rozróżniam tekst filozoficzny, oficjalne źródło katolickie i własną analogię. W przypadku trudności wracam do W, nie oceniam własnych lub cudzych przekonań.
+
+#### 🎞️ Źródła i interaktywność
+
+- Johannes Climacus, [*Philosophical Fragments*, Chapter I: A Project of Thought](https://www.religion-online.org/book-chapter/chapter-1-a-project-of-thought/), oryg. 1844, publiczna wersja EN; licencja przekładu niepotwierdzona. Parafraza autorska, bez przedruku.
+- [*Climacus's Thought-Project*, Cambridge University Press](https://www.cambridge.org/core/books/abs/kierkegaard-and-socrates/climacuss-thoughtproject/220924734DED152B605CE4C943E2F45C), publiczny opis rozdziału, pełny tekst może wymagać dostępu.
+- [KKK 153–160](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html), źródło oficjalnego nauczania.
+- [Kierkegaard: Migajas filosóficas](https://www.youtube.com/watch?v=w-_ZM_DCe-s), Leonardo Rodríguez Duplá, Universidad CEU San Pablo, ES, ok. 2026 według metadanych.
+- [Kierkegaard som eksistenstænker](https://video.ku.dk/video/77983297/kierkegaard-i-rundetaarn-arne-gron-1), Arne Grøn, Københavns Universitet, DA, ok. 2022 według metadanych, kontekst historyczny.
+- [Existentialism: Soren Kierkegaard, Philosophical Fragments, part 1](https://world-lecture-project.org/videos/B06F723E-81DE-11EB-BBE1-00D861A8BA28/), World Lecture Project, EN według tytułu, autor i data niepotwierdzeni. Kontekst tekstu.
+
+Nagrania sprawdzono na poziomie publicznych opisów; nie kopiowano ich, nie potwierdzono licencji pozwalającej na reprodukcję. Nie są wymagane. [H5P: okazja i warunek](h5p/climacus-okazja-i-warunek.h5p) zawiera cztery hotspoty, cztery ręcznie przełączane fazy, oryginalną niemą animację GIF (4 klatki po 1,8 sekundy, jednokrotnie) i sześć pytań z feedbackiem. Pełny odpowiednik tekstowy: W i cztery stacje. Pakiet sprawdzono statycznie, bez importu do Moodle lub weryfikacji renderowania.
+
 ## Dalsza pracownia krytyczna
 
 - [Niezgoda epistemiczna: kiedy odmienne przekonanie jest racją do ponownego namysłu?](page-08-niezgoda-epistemiczna-i-ponowny-namysl.md) — cztery pracownie o porównywalności, racjach wyższego rzędu i uczciwej korekcie.

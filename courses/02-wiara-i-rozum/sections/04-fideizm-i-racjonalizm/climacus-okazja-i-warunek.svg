@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img">
+<title>Climacus: okazja i warunek — analogia katalogów</title>
+<desc>W A klucz X do M jest podany, w B nie. Wskazówka lokalizacji działa w A, nie rozstrzyga B. Dopiero jawna nowa odpowiedniość rozstrzyga B. Oba końcowo M.</desc>
+<rect width="800" height="420" fill="#f3f6fa"/>
+<text x="34" y="40" font-family="sans-serif" font-size="24" font-weight="bold" fill="#172f47">Okazja i warunek: dwa katalogi</text>
+<g font-family="sans-serif" font-size="19" fill="#172f47">
+<rect x="34" y="64" width="350" height="144" rx="12" fill="#dbeafe" stroke="#1b4c85"/>
+<text x="50" y="94" font-weight="bold">K · PRZYJĘTA REGUŁA</text>
+<text x="50" y="124">A: X → M, Y → N</text>
+<text x="50" y="154">B: X, Y, reguły brak</text>
+<text x="50" y="184">Inne dostępne dane</text>
+<rect x="416" y="64" width="350" height="144" rx="12" fill="#fef3c7" stroke="#915718"/>
+<text x="432" y="94" font-weight="bold">O · OKAZJA</text>
+<text x="432" y="124">Spójrz do tabeli</text>
+<text x="432" y="154">A: M z podanego klucza</text>
+<text x="432" y="184">B: M lub N</text>
+<rect x="34" y="232" width="350" height="144" rx="12" fill="#dcfce7" stroke="#1c6543"/>
+<text x="50" y="262" font-weight="bold">Z · NOWY WARUNEK</text>
+<text x="50" y="292">B otrzymuje regułę</text>
+<text x="50" y="322">X → M, Y → N</text>
+<text x="50" y="352">Zmiana danych B</text>
+<rect x="416" y="232" width="350" height="144" rx="12" fill="#ede9fe" stroke="#5b419b"/>
+<text x="432" y="262" font-weight="bold">W · ODCZYT KOŃCOWY</text>
+<text x="432" y="292">A: M</text>
+<text x="432" y="322">B: M</text>
+<text x="432" y="352">Ta sama litera, inne warunki</text>
+</g>
+<text x="34" y="405" font-family="sans-serif" font-size="17" fill="#172f47">Analogia papierowa — nie model wiary lub łaski.</text>
+</svg>
