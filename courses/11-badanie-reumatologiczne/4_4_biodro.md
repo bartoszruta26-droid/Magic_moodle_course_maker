@@ -125,6 +125,25 @@ W odrębnej analizie CHECK van Berkel i współautorzy [10] uwzględnili 495 ucz
 
 Dwa fikcyjne szeregi liczb A = 4, 4, 4, 4 oraz B = 2, 6, 2, 6 mają średnią 4, ale różnią się rozstępem (0 i 4). Jest to przykład matematyczny, nie rekonstrukcja metody CHECK, skala kliniczna lub test człowieka. Uczestnik zapisuje miarę, termin, obserwowane zróżnicowanie i ograniczenie. Nie wykonujemy badań ruchowych ani nie oceniamy bólu rzeczywistych osób. H5P pozostaje powiązany.
 
+## 10. Pracownia H. Iloraz szans a odsetki w badaniu przekrojowym
+
+Rondas i wsp. [11] w przekrojowej analizie CHECK badali 1982 biodra u uczestników zgłaszających wcześniej dolegliwości biodra lub kolana. Radiologiczne cechy określone w publikacji jako jednoznaczna choroba zwyrodnieniowa stwierdzono w 105/789 bioder bolesnych (13,3%) i 113/1193 bioder bez bólu (9,5%). Oszacowany iloraz szans wyniósł 1,51 (95% CI 1,16–1,98) w analizie uwzględniającej uogólnione równania estymacyjne. Nie jest to stwierdzenie, że ryzyko rozwoju choroby u osoby wzrasta o 51%. Projekt opisuje współwystępowanie dwóch cech w badanym przekroju, nie przyszłą zapadalność ani przyczynowość.
+
+### Stacja H1. Sześć kart z zakresu miar
+
+| Karta | Materiał źródłowy | Rozwiązanie |
+|---|---|---|
+| B31 | 105/789 bioder bolesnych. | 13,3%; uwzględnić warunek i jednostkę analizy. |
+| B32 | 113/1193 bioder bez bólu. | 9,5%; nie oznacza braku choroby w każdej osobie. |
+| B33 | Różnica raportowanych odsetków. | 3,8 punktu procentowego po zaokrągleniu. |
+| B34 | OR 1,51 nazwano ryzykiem względnym. | Odróżnić szanse od prawdopodobieństwa i projektu badania. |
+| B35 | Przedział ufności nie obejmuje 1. | Jest to argument statystyczny dotyczący modelu, nie rozpoznanie indywidualne. |
+| B36 | Oba biodra osoby opisano jako niezależne osoby. | Zachować jednostkę analizy i możliwość zależności obserwacji. |
+
+### Stacja H2. Model arytmetyczny
+
+Na osobnej, fikcyjnej tablicy z kodami X i Y odsetki dwóch grup wynoszą 12/60 i 6/60. Odsetki: 20% i 10%; ich iloraz wynosi 2, natomiast iloraz szans to (12/48)/(6/54) = 2,25. Nie są to dane medyczne ani odtworzenie modelu CHECK. Uczestnik definiuje obie miary i wyjaśnia, dlaczego wynik modelu badawczego wymaga metryki metody. Nie wykonujemy badań, nie oceniamy bólu rzeczywistych osób, nie ustalamy decyzji o obrazowaniu. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. OpenStax. [Anatomy and Physiology 2e, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints), EN; CC BY-NC-SA, odsyłacz bez reprodukcji ilustracji.
@@ -141,5 +160,7 @@ Dwa fikcyjne szeregi liczb A = 4, 4, 4, 4 oraz B = 2, 6, 2, 6 mają średnią 4,
 9. 10-Year natural course of early hip osteoarthritis in middle-aged persons with hip pain: a CHECK study. [PubMed PMID 33451999](https://pubmed.ncbi.nlm.nih.gov/33451999/), EN, abstrakt badania podłużnego, odczyt 28.12.2026. Odsyłacz bez reprodukcji formularzy i tabel.
 
 10. van Berkel AC, Schiphof D, Waarsing JH, et al. Course of pain and fluctuations in pain related to suspected early hip osteoarthritis: the CHECK study. Fam Pract. 2022;39(6):1041–1048. [PMID 35365995](https://pubmed.ncbi.nlm.nih.gov/35365995/), EN, abstrakt, odczyt 28.12.2026; odsyłacz bez reprodukcji formularzy.
+
+11. Rondas GAM, Macri EM, Oei EHG i wsp. Association between hip pain and radiographic hip osteoarthritis in primary care: the CHECK cohort. Br J Gen Pract. 2022. doi:10.3399/BJGP.2021.0547. [PMID 36127152](https://pubmed.ncbi.nlm.nih.gov/36127152/), EN, odczyt 28.12.2026; odsyłacz do badania pierwotnego bez reprodukcji tabel i obrazów.
 
 Źródła odczytano 28.12.2026. Cel 2500–3500 słów; niezależna recenzja kliniczna i test Moodle pozostają otwarte.
