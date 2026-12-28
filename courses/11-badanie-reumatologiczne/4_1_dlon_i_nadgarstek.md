@@ -144,6 +144,30 @@ Po dwa punkty za każdą kartę, cztery za neutralny zapis celów funkcjonalnych
 [7]: https://ard.bmj.com/content/78/1/16
 [8]: https://www.nice.org.uk/guidance/ng226/resources/osteoarthritis-in-over-16s-diagnosis-and-management%20pdf-66143839026373#page=6
 
+## 8. Pomiar siły chwytu a funkcjonowanie ręki
+
+Dokumentacja wyników liczbowych wymaga odróżnienia strony, jednostki, użytej metody, warunków oraz zasad podsumowania prób. [CDC/NCHS, podręcznik Muscle Strength 2013][9] przedstawia ustrukturyzowany model pomiaru siły chwytu w badaniu populacyjnym NHANES; dokument jest przykładem identyfikowania dominującej ręki i metadanych. Nie jest instrukcją wykonywania badania reumatologicznego na uczestnikach kursu. Nie pobieramy rzeczywistych pomiarów, nie oceniamy sprawności ani tolerancji obciążenia.
+
+[FDA, Patient-Focused Drug Development Glossary][10] odróżnia pomiar na podstawie samodzielnej relacji osoby (PRO), oceny profesjonalisty (ClinRO), informacji obserwatora (ObsRO) oraz wykonania ujednoliconego zadania (PerfO). W kontekście ręki rozdzielenie relacji o trudnościach w konkretnej czynności od pomiaru laboratoryjnego lub wyniku zadania wspiera poprawną interpretację. Liczba wyrażająca siłę nie określa samodzielnie odczuwanego bólu, celu funkcjonalnego ani jego przyczyny. Nie wszystkie miary mechaniczne są automatycznie zwalidowanymi PerfO w dowolnej populacji.
+
+### Stacja J. Dwa różne podsumowania
+
+Fikcyjna karta A zawiera trzy umowne wartości 18, 20, 22 jednostki, a karta B jedną wartość 21 bez informacji, czy jest średnią, maksimum czy pojedynczym odczytem. Średnia A wynosi 20, maksimum 22, rozstęp 4. Nie można zinterpretować różnicy B względem A bez ustalenia metody i reguły podsumowania. Podane liczby nie są wartościami referencyjnymi, normą, progiem choroby ani zaleceniem obciążenia.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| DN25 | Maksimum z trzech prób porównano ze średnią. | Nie utożsamiać różnych statystyk; zachować surowe informacje i opis agregacji. |
+| DN26 | Zapis nie wskazuje dominującej ręki ani strony badanego wyniku. | Oznaczyć brak; nie wnioskować o asymetrii. |
+| DN27 | Wynik zapisano w nieznanej jednostce. | Wstrzymać porównanie liczb, wyjaśnić metadane. |
+| DN28 | Jedna karta zawiera relację o bólu, druga wynik zadania. | Odróżnić rodzaj danych; nie tworzyć wspólnej skali bez uzasadnienia. |
+| DN29 | Osoba zgłasza utrzymującą się trudność mimo wzrostu wartości liczbowej. | Zachować oba wyniki oraz cel; nie kwestionować relacji. |
+| DN30 | W karcie brak wyniku, gdyż zadanie nie zostało wykonane. | Zachować status niewykonania, nie wpisywać zera. |
+
+W modelowym raporcie uczestnik podaje rodzaj miary, jej metrykę, wynik źródłowy, priorytet funkcjonalny oraz brak danych. Po dwa punkty za każdą kartę, cztery za obliczenia oraz rozróżnienie relacji i pomiaru. Istniejący H5P pozostaje powiązany z warsztatem; nie wykonujemy faktycznych pomiarów ręki.
+
+[9]: https://wwwn.cdc.gov/nchs/data/nhanes/public/2013/manuals/Muscle_Strength_2013.pdf#page=23
+[10]: https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 8.2 Bones of the Upper Limb](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb), EN; ilustracje u wydawcy, CC BY-NC-SA 4.0 według przedmowy, odsyłacz bez reprodukcji.
@@ -157,5 +181,8 @@ Po dwa punkty za każdą kartę, cztery za neutralny zapis celów funkcjonalnych
 
 7. Kloppenburg M i wsp. [2018 update of the EULAR recommendations for the management of hand osteoarthritis][7]. Ann Rheum Dis. 2019;78:16–24, EN.
 8. NICE. [NG226: Osteoarthritis in over 16s, diagnosis and management, §1.1][8], EN.
+
+9. CDC/NCHS. [NHANES Muscle Strength Procedures Manual, 2013][9], EN; przykład metadanych badania populacyjnego, nie instrukcja ćwiczeń.
+10. FDA. [Patient-Focused Drug Development Glossary][10], EN: COA, PRO, ClinRO, ObsRO, PerfO.
 
 Odczyt 28.12.2026. Recenzja, dalsze pogłębienie i Moodle otwarte.

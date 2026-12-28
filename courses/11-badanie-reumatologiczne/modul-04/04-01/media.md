@@ -10,3 +10,5 @@ Odczyt 27.12.2026. Grafiki i animacja w H5P są autorskimi schematami bez danych
 - [WHO ICF, przewodnik](https://www.who.int/docs/default-source/classification/icf/icfbeginnersguide.pdf#page=12), EN: wykonanie i zdolność. Odczyt 27.12.2026; bez kopiowania dokumentu.
 
 - [ACR Chronic Extremity Joint Pain](https://acsearch.acr.org/docs/3097211/Narrative/), EN: zakres obrazowania w specjalistycznej ocenie; odczyt 27.12.2026, odsyłacz bez reprodukcji.
+
+- [CDC/NCHS Muscle Strength 2013](https://wwwn.cdc.gov/nchs/data/nhanes/public/2013/manuals/Muscle_Strength_2013.pdf#page=23), EN: dokumentacja metadanych; [FDA PFDD Glossary](https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary), EN: rodzaje miar. Odczyt 28.12.2026, odsyłacze bez reprodukcji.
