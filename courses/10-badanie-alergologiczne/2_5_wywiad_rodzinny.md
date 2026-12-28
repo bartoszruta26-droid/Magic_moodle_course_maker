@@ -110,6 +110,27 @@ Uczestnik otrzymuje trzy liczby z abstraktu [7] i zapisuje właściwy mianownik.
 Po dwa punkty za kartę i cztery za kontrolę rachunku oraz zakres wniosku. Zajęcia obejmują tylko odczyt danych zagregowanych. H5P pozostaje powiązany; tekst i tabela stanowią dostępne uzupełnienie.
 
 
+## 8. Stacja F. Historia częściowa, zmienna i różne źródła wiedzy o rodzinie
+
+Wywiad rodzinny jest obrazem informacji dostępnych w określonym czasie. [CDC, Family Health History and Your Child][9] podkreśla przydatność także niepełnej historii oraz potrzebę aktualizowania jej po uzyskaniu nowych danych. Rozróżnia ponadto sytuacje, w których wiedza o biologicznych krewnych jest niedostępna lub ograniczona, np. przy adopcji. W opiece alergologicznej nie uznaje się takiej luki za ujemny wywiad ani za powód obwiniania opiekunów. Wspólne środowisko i relacje opiekuńcze nadal mogą wnieść wartościowe informacje dotyczące osoby. Nie należy jednak utożsamiać ich z pokrewieństwem biologicznym. Amerykański materiał CDC nie określa polskich zasad dostępu do danych rodzinnych.
+
+### Stacja F1. Dwie wersje modelowej historii
+
+W pierwszej fikcyjnej karcie zapisano, że informacje o rodzinnej historii atopii są częściowe. W drugiej pojawia się nowa wiadomość o rozpoznaniu u krewnego. Uczestnik oznacza datę uzyskania wiadomości, przybliżony czas zdarzenia i jego źródło, zachowuje wcześniejszy stan informacji oraz przygotowuje neutralne uzupełnienie. Nie kontaktuje się z faktycznymi krewnymi, nie pozyskuje cudzych dokumentów i nie uzupełnia niewiedzy na podstawie założeń o rodzinie. Zajęcia nie są badaniem genetycznym ani alergologicznym.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| WR25 | Brak wiedzy o biologicznych krewnych określono jako „bez rodzinnej atopii”. | Zmienić status na nieznany zakres informacji. |
+| WR26 | W nowszej relacji pojawia się rozpoznanie sprzed kilku lat. | Rozdzielić datę uzyskania wiadomości od czasu rozpoznania. |
+| WR27 | Dwie relacje dotyczą tej samej osoby, ale wskazują różne choroby. | Zachować źródła i rozbieżność, nie rozstrzygać jej przez domysł. |
+| WR28 | Osoba nie chce ujawniać szczegółów opieki rodzinnej. | Uszanować decyzję i ograniczyć zapis do potrzebnego zakresu. |
+| WR29 | W historii odnotowano warunki wspólnego zamieszkania. | Traktować je jako kontekst środowiskowy, nie dowód dziedziczenia. |
+| WR30 | Nowa informacja rodzinna ma być powodem samodzielnej eliminacji pokarmu. | Nie zalecać zmiany; przekazać pytanie właściwemu specjaliście. |
+
+### Stacja F2. Audyt wersji
+
+W dziesięciu fikcyjnych rekordach sześć zawiera określony czas zdarzenia, osiem czas uzyskania wiadomości, a pięć oba. Oba pola: 5/10 = 50%; co najmniej jedno: 9/10 = 90%. Wskaźniki odnoszą się do dokumentacji, nie ryzyka choroby. Po dwa punkty za kartę i cztery za rachunek wraz z nazwaniem ograniczenia. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC. [About Family Health History][1], 24.09.2024, EN, odsyłacz do źródła.
@@ -132,5 +153,8 @@ Po dwa punkty za kartę i cztery za kontrolę rachunku oraz zakres wniosku. Zaj�
 8. Familial aggregation of food allergy and sensitization to food allergens: a family-based study. [PubMed][8], EN, 2008 (publikacja online).
 [7]: https://pubmed.ncbi.nlm.nih.gov/27421900/
 [8]: https://pubmed.ncbi.nlm.nih.gov/19016802/
+
+9. CDC. [Family Health History and Your Child][9], EN, aktualizacja historii i adopcja.
+[9]: https://www.cdc.gov/family-health-history/family-health-history-and-you/family-health-history-and-your-child.html
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów; recenzja kliniczna otwarta.
