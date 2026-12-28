@@ -1081,6 +1081,9 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 ## Moduł 14. Etyka i komunikacja w neurologii
 
 ### 14.1. Podstawy etyczne badania neurologicznego
+
+- [Rozdział i pracownia dostępnego udziału](14_1_podstawy_etyczne_badania_neurologicznego.md)
+- [H5P do pilotażu](h5p/14_01_cztery_pola_dostepnego_udzialu.h5p)
 - Godność i podmiotowość pacjenta
 - Autonomia i poszanowanie decyzji
 - Dobroczynienie i nieszkodzenie

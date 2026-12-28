@@ -1097,6 +1097,27 @@ Etyka nie osłabia skuteczności badania neurologicznego. Przeciwnie – poprawi
 
 ---
 
+## 21a. Pracownia etyczna: dostęp do współudziału niezależnie od sposobu komunikacji
+
+Artykuły 2 i 21 Konwencji ONZ o prawach osób niepełnosprawnych opisują szerokie rozumienie komunikacji i dostęp do informacji, w tym alternatywne oraz wspomagające sposoby porozumiewania się. W zaleceniu NICE NG252 1.8.20, dotyczącym całościowej oceny potrzeb rehabilitacyjnych osób z przewlekłymi zaburzeniami neurologicznymi, wskazano niedopuszczalność wykluczania z części oceny wyłącznie ze względu na trudności komunikacyjne, pamięciowe, uczenia się czy inne trudności poznawcze. Nie jest to polska reguła ustalania zdolności do wyrażenia zgody ani uniwersalny algorytm każdej ostrej konsultacji. Sens dydaktyczny polega na zobaczeniu różnicy między utrudnionym przekazem a brakiem prawa do uczestnictwa.
+
+### Stacja dokumentacji: sześć fikcyjnych przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ET1 | Zapis „brak odpowiedzi ustnej” zastąpiono stwierdzeniem „brak preferencji”. | Odróżnić kanał odpowiedzi od treści wyboru. |
+| ET2 | Osoba wyraża wybór przy pomocy tablicy komunikacyjnej. | Zachować sposób przekazu i źródło wiadomości, nie pomijać jej perspektywy. |
+| ET3 | W dokumentacji figuruje wyłącznie relacja opiekuna. | Rozróżnić ją od relacji osoby, wskazać potrzebę właściwego wsparcia. |
+| ET4 | Trudność w korzystaniu z formularza nazwano odmową udziału. | Rozpoznać barierę dostępności, nie przypisywać intencji. |
+| ET5 | Uczestnika proszono o ujawnienie stanu zdrowia na forum kursu. | Zastąpić zadanie fikcyjną kartą, chronić prywatność. |
+| ET6 | Model opisuje nagły deficyt neurologiczny. | W sytuacji faktycznej natychmiast uzyskać pilną pomoc 112/999, nie opóźniać jej dla dokumentacji. |
+
+W dwunastu modelowych kartach dziesięć wskazuje kanał komunikacji, osiem źródło wypowiedzi, siedem oba. Oba: 58,3%; co najmniej jedno: 11/12; żadnego: 1/12. To audyt dokumentacji, nie ocena zdolności decyzyjnej. Prowadzący ocenia poprawne rozróżnienia, nie przeprowadza badania uczestników.
+
+Źródła: [Konwencja ONZ art. 2](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-2-definitions.html), [art. 21](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-21-freedom-of-expression-and-opinion-and-access-to-information.html) i [NICE NG252, 1.8.20](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=26), EN, odczyt 28.12.2026.
+
+[H5P: cztery pola dostępnego udziału](h5p/14_01_cztery_pola_dostepnego_udzialu.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, GIF 3,2 s bez zapętlenia i trzy decyzje z indywidualnym feedbackiem; wspólny autorski schemat graficzny. Tabela stanowi alternatywę tekstową. Pakiet content-only do pilotażu w Moodle, bez potwierdzenia renderowania i importu.
+
 ## 22. Bibliografia i źródła
 
 ### 22.1. Akty prawne i dokumenty normatywne
