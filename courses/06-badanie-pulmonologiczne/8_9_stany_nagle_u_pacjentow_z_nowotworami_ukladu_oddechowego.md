@@ -129,6 +129,28 @@ Po dwa punkty za kartę i cztery za uzasadnienie odrębności chronologii od prz
 [9]: https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/side-effects
 [10]: https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors
 
+## 9. Pracownia F. Cele opieki i przekazanie informacji w nagłym pogorszeniu
+
+[National Cancer Institute – Palliative Care in Cancer][11] opisuje opiekę paliatywną jako opiekę ukierunkowaną na jakość życia, możliwą również równolegle z terapią przeciwnowotworową. Nie jest ona równoznaczna z rezygnacją z pomocy w nowym zagrożeniu. W brytyjskim materiale [Resuscitation Council UK, FAQ dotyczące planów leczenia w nagłym pogorszeniu][12] rozróżnia się zalecenia odnoszące się do resuscytacji w zatrzymaniu krążenia od szerszego planu leczenia. Jest to przykład organizacji informacji w innym systemie prawnym i klinicznym, a nie instrukcja stosowania brytyjskich formularzy w Polsce. Kursant nie podejmuje decyzji o ograniczeniu leczenia, nie rozstrzyga ważności prawnej dokumentu i nie wnioskuje o woli osoby ze stadium choroby. W sytuacji faktycznego nagłego zagrożenia uruchamia właściwą ścieżkę pomocy i przekazuje dostępne ustalenia uprawnionemu zespołowi.
+
+### Stacja F1. Rozdzielenie dokumentu, preferencji i aktualnego stanu
+
+Fikcyjna karta A zawiera wzmiankę o opiece paliatywnej, karta B fragment nieustalonego czasowo planu opieki, a karta C opis nagłej ciężkiej duszności. Uczestnik odróżnia status dokumentów od nowego zdarzenia. W notatce wskazuje, które informacje pochodzą z planu, które z relacji osoby, oraz czego nie udało się potwierdzić. Nie opóźnia pomocy dla odszukania dokumentu, nie przypisuje bliskim automatycznej kompetencji do zmiany ustaleń. Nie rozstrzyga samodzielnie leczenia ani resuscytacji.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| ON19 | Opiekę paliatywną uznano za brak dalszego leczenia. | Rozróżnić cel opieki od aktualnego planu. |
+| ON20 | Informacja o decyzji dotyczącej CPR została rozszerzona na wszelką pomoc. | Nie rozszerzać znaczenia dokumentu; właściwa interpretacja należy do kompetentnego zespołu. |
+| ON21 | W starszym planie nie zapisano aktualnej zmiany stanu. | Odróżnić historyczny dokument od bieżącego zdarzenia. |
+| ON22 | Ustną relację o preferencjach przedstawiono jako odczytany dokument. | Zachować faktyczne źródło i granice pewności. |
+| ON23 | Nazwę świadczenia wykorzystano jako podstawę do odmowy przekazania pytania. | Zapewnić właściwy kanał komunikacji i szacunek. |
+| ON24 | Nowa ciężka duszność i utrata przytomności, plan nieustalony. | Niezwłoczna pomoc w realnym zagrożeniu, przekazanie dostępnych informacji; nie odraczać działania dla dokumentacji. |
+
+Po dwa punkty za kartę i cztery za wskazanie ograniczeń. Oceniamy komunikację w fikcyjnych przypadkach, nie wybory osób chorych. H5P pozostaje powiązany, bez zmian.
+
+[11]: https://www.cancer.gov/about-cancer/advanced-cancer/care-choices/palliative-care-fact-sheet
+[12]: https://www.resus.org.uk/professional-library/faqs/faqs-decision-making-cpr
+
 ## Zaliczenie
 
 Pięć obszarów oceny (0–4): identyfikacja alarmu, różnicowanie hipotez, komunikacja, dokumentacja i granice kompetencji. Próg 16/20 z obowiązkowym rozpoznaniem przypadków B, C, D i F jako nagłych zagrożeń. Opóźnianie pomocy lub proponowanie interwencji bez kompetencji wymaga powtórzenia symulacji.
@@ -147,5 +169,8 @@ Pięć obszarów oceny (0–4): identyfikacja alarmu, różnicowanie hipotez, ko
 
 9. NCI. [Immunotherapy Side Effects][9], EN.
 10. NCI. [Immune Checkpoint Inhibitors][10], EN. Odczyt 28.12.2026.
+
+11. NCI. [Palliative Care in Cancer][11], EN.
+12. Resuscitation Council UK. [Emergency treatment plans and recommendations about CPR][12], EN, przykład brytyjski. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 **Status:** materiał dydaktyczny do niezależnej recenzji i sprawdzenia importu Moodle.
