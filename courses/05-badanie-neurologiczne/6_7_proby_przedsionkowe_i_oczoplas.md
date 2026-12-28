@@ -1,6 +1,6 @@
 # 6.7. Próby przedsionkowe i oczopląs
 
-> **Zakres rozdziału i relacja z materiałem 3.7.** Rozdział 3.7 omawia anatomię i fizjologię VIII nerwu czaszkowego oraz podstawową technikę prób: obserwacji oczopląsu, HIT, vHIT, dynamicznej ostrości wzroku, Dix–Hallpike’a, testu obrotowego w leżeniu i HINTS/HINTS+. Niniejszy rozdział nie powiela pełnych instrukcji tych procedur. Rozwija ich **zastosowanie w ocenie koordynacji i równowagi**, dobór badania do wzorca czasowego objawów, interpretację złożonych odpowiedzi oczopląsowych, korelację z chodem i ataksją oraz decyzje dotyczące bezpieczeństwa i pilnego przekazania pacjenta. Jeżeli potrzebna jest szczegółowa instrukcja wykonania konkretnej próby, należy korzystać równolegle z rozdziału 3.7 i szkolenia praktycznego.
+> **Zakres rozdziału i relacja z materiałem 3.7.** Rozdział 3.7 omawia anatomię i fizjologię VIII nerwu czaszkowego oraz podstawową technikę prób: obserwacji oczopląsu, HIT, vHIT, dynamicznej ostrości wzroku, Dix–Hallpike’a, testu obrotowego w leżeniu i HINTS/HINTS+. Niniejszy rozdział nie powiela pełnych instrukcji tych procedur. Rozwija ich **zastosowanie w ocenie koordynacji i równowagi**, dobór badania do wzorca czasowego objawów, interpretację złożonych odpowiedzi oczopląsowych, korelację z chodem i ataksją oraz decyzje dotyczące bezpieczeństwa i pilnego przekazania pacjenta. W kursie analizujemy wyłącznie wyniki z dokumentacji fikcyjnej; wykonywanie prób pozostaje domeną odrębnego specjalistycznego szkolenia klinicznego.
 
 **Zastrzeżenie kliniczne:** materiał ma charakter dydaktyczny. Nie zastępuje badania lekarskiego, specjalistycznego szkolenia przedsionkowego, aktualnych wytycznych ani lokalnych procedur. HINTS/HINTS+ jest narzędziem dla odpowiednio przeszkolonych klinicystów, stosowanym wyłącznie u właściwie dobranych pacjentów. Podejrzenie udaru krążenia tylnego wymaga pilnej diagnostyki; nie wolno opóźniać jej przez powtarzanie prób przyłóżkowych.
 
@@ -538,11 +538,13 @@ Pacjent opisuje mroczki, osłabienie i uczucie zbliżającego się omdlenia podc
 
 ---
 
-## 15. Stacje OSCE
+## 15. Stacje OSCE — analiza fikcyjnej dokumentacji
+
+W tej wersji kursu wszystkie cztery stacje realizuje się na syntetycznych opisach lub abstrakcyjnych ilustracjach, bez badania uczestników, wyzwalania zawrotów, testów ruchowych i prób równowagi.
 
 ### Stacja 1. Opis oczopląsu
 
-Uczestnik otrzymuje nagranie ruchów gałek ocznych. Ma opisać płaszczyznę, kierunek fazy szybkiej, zależność od spojrzenia, warunki występowania i ograniczenia obserwacji.
+Uczestnik otrzymuje fikcyjny opis ruchów gałek ocznych z podanym źródłem obserwacji. Ma opisać płaszczyznę, kierunek fazy szybkiej, zależność od spojrzenia, warunki występowania i ograniczenia obserwacji.
 
 **Kryteria:** poprawny język fenomenologiczny, unikanie nadmiernego wnioskowania, rozpoznanie cech niepokojących.
 
@@ -560,7 +562,7 @@ Uczestnik analizuje przypadek AVS z nieprawidłowym HIT, nowym niedosłuchem i z
 
 ### Stacja 4. Bezpieczeństwo i przekazanie
 
-Pacjent podczas badania zgłasza nową diplopię i nie może samodzielnie stać. Uczestnik ma przerwać próbę, zabezpieczyć pacjenta i przekazać informacje.
+Fikcyjna karta opisuje nową diplopię i niemożność samodzielnego stania. Uczestnik zapisuje decyzję o przerwaniu próby, pilnym przekazaniu i ochronie przed upadkiem, bez odtwarzania zdarzenia.
 
 **Kryteria:** natychmiastowe przerwanie, asekuracja, właściwa ścieżka pomocy, dokumentacja czasu początku.
 
@@ -793,8 +795,8 @@ D. Tak, jeśli pacjent ma nudności.
 
 ## 21. Uwagi dydaktyczne dla prowadzącego
 
-1. Przed ćwiczeniami praktycznymi należy przeprowadzić demonstrację bezpiecznego pozycjonowania i asekuracji.
-2. Uczestnicy powinni ćwiczyć opis oczopląsu na nagraniach z oznaczoną stroną, pozycją i kierunkiem fazy szybkiej.
+1. Przed ćwiczeniem należy wyjaśnić zakres odpowiedzialności i zasady analizy fikcyjnej dokumentacji, bez demonstracji prób na uczestnikach.
+2. Uczestnicy ćwiczą opis oczopląsu na fikcyjnych kartach z oznaczoną stroną, pozycją i kierunkiem fazy szybkiej.
 3. Należy wyraźnie rozdzielić AVS, krótkie napady pozycyjne i samoistne napady epizodyczne.
 4. HINTS powinien być nauczany wyłącznie w ramach praktycznego szkolenia z nadzorem osoby kompetentnej.
 5. W OSCE należy oceniać również umiejętność odstąpienia od niebezpiecznej próby.
@@ -802,3 +804,24 @@ D. Tak, jeśli pacjent ma nudności.
 7. W nauczaniu należy łączyć obserwację oczopląsu z wynikami prób koordynacyjnych, równowagi statycznej i dynamicznej.
 8. Materiał należy aktualizować wraz ze zmianami wytycznych i lokalnych ścieżek udarowych.
 9. Rzetelne opisanie ograniczeń testu jest częścią prawidłowego badania i przejawem odpowiedzialności zawodowej.
+
+## 22. Pracownia dokumentacyjna: populacja, wynik i pilność
+
+W uzasadnieniu NICE NG127, rozdział 5.2.2.4 (2019), czułość zestawu HINTS dla rozpoznania udaru lub zmian ośrodkowych w czterech badaniach (517 osób) oszacowano na 96% z 95% przedziałem ufności 83–100%, a swoistość na 83% (40–98%). Autorzy określili jakość tych danych jako bardzo niską. To dane z określonych badań, nie aktualna uniwersalna skuteczność każdej osoby badającej. Czułość nie oznacza prawdopodobieństwa choroby przy wyniku dodatnim ani pewności rozpoznania; szeroki przedział swoistości obrazuje ograniczoną precyzję. Zalecenia NICE 1.2.2–1.2.4 uwzględniają kompetencje osoby badającej, a wytyczne GRACE-3 dotyczą szczególnego kontekstu oddziału ratunkowego. Nie przenosimy oszacowań na osoby bez szkolenia, na inne populacje ani do domowego testowania.
+
+Uczestnik otrzymuje fikcyjny wyciąg z dokumentacji, nie wykonuje ruchów głowy, prowokacji objawów ani oceny chodu na uczestnikach. Każdy zapis oznacza jako obserwację własną (w scenariuszu), relację chorego, wynik kompetentnego klinicysty lub brak danych. Przy nagłych objawach alarmowych modelowe przekazanie nie oczekuje na ukończenie tabeli; w realnym zagrożeniu 112/999.
+
+| Karta | Fikcyjny zapis | Rozwiązanie |
+|---|---|---|
+| VP1 | W wykazie brak wyniku zestawu HINTS. | Zapis „nieudokumentowane”, nie „ujemne”. |
+| VP2 | Relacja o początku o 9:00, obserwacja przez zespół o 10:15. | Zachować obie godziny i ich źródła, nie zastępować początku godziną badania. |
+| VP3 | Odczytane 96% uznano za pewność indywidualnego rozpoznania. | Rozróżnić czułość i indywidualne prawdopodobieństwo; uwzględnić przedział. |
+| VP4 | Zapis z innego epizodu dołączono jako wynik aktualnego. | Zweryfikować epizod i datę; nie utożsamiać wyników. |
+| VP5 | W gabinecie brak kompetentnej osoby, a opis zawiera nagłe objawy alarmowe. | Pilna właściwa pomoc, bez powtarzania prób. |
+| VP6 | Opisano zawroty, ale bez czasu trwania i kontekstu. | Oznaczyć brak; nie wnioskować o kategorii na podstawie samego słowa. |
+
+W modelowej tabeli badań 8 z 10 osób z daną chorobą ma wynik dodatni, a 18 z 20 bez choroby wynik ujemny. Czułość: 80%, swoistość: 90%; dodatni wynik występuje u 8+2=10 osób, z których 8 ma chorobę (80%). W innym zbiorze przy innym udziale choroby ta ostatnia proporcja może być odmienna. Dane są sztuczne, nie służą ocenie klinicznej.
+
+[H5P: cztery pola opisu przedsionkowego](h5p/06_07_cztery_pola_opisu_przedsionkowego.h5p) — numerowana klikalna plansza, cztery wybierane ilustracje, autorski GIF 3,2 s i trzy pytania z objaśnieniami. Ilustracje abstrakcyjne, bez prezentowania ruchów pacjenta; alternatywa tekstowa: tabela VP1–VP6. Pakiet content-only, renderowanie i Moodle otwarte.
+
+Źródło uzupełniające: [NICE NG127, pełna wytyczna, s. 62](https://www.nice.org.uk/guidance/ng127/evidence/full-guideline-pdf-6775582573#page=62), EN; [aktualne zalecenia dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), EN; [SAEM GRACE-3](https://www.saem.org/publications/grace/grace-3), EN. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Niezależna recenzja neurologiczna i test Moodle pozostają otwarte.

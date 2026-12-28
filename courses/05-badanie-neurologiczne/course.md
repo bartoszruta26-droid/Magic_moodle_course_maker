@@ -512,6 +512,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Ocena bezpieczeństwa podczas prób
 
 ### 6.7. Próby przedsionkowe i oczopląs
+- [Rozdział i pracownia dokumentacyjna](6_7_proby_przedsionkowe_i_oczoplas.md) · [H5P do pilotażu](h5p/06_07_cztery_pola_opisu_przedsionkowego.h5p)
 - Charakterystyka oczopląsu
 - Testy położeniowe – wskazania i ograniczenia
 - Próba impulsu głowy
