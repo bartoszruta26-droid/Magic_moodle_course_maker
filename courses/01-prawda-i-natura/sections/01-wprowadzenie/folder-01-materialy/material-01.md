@@ -142,6 +142,25 @@ KKK 2409–2412 omawia moralne znaczenie uczciwego gospodarowania, respektowania
 
 Fikcyjna karta przedstawia uzgodnioną kwotę 160 jednostek i udokumentowane rozliczenie 125; różnica wynosi 35. Drugi zapis przedstawia dodatkowy koszt bez potwierdzenia, dlatego nie doliczamy go pod pozorem pewności. Uczestnik wskazuje fakt, nieustaloną informację, możliwy sposób jej wyjaśnienia i właściwego odbiorcę decyzji. Oceniana jest poprawność rachunku, uzasadnienie oraz szacunek dla osoby, a nie osobista moralność. H5P pozostaje powiązany; wcześniejszy PDF nie jest aktualizowany.
 
+## 10. Pracownia VI. Umiarkowanie w korzystaniu ze wspólnych zasobów
+
+W KKK 1809 umiarkowanie odnosi się do właściwej miary w korzystaniu z dóbr i porządkowania pragnień. W katechezie z 17 kwietnia 2024 r. Franciszek omawia umiarkowanie jako zdolność kierowania własnymi reakcjami i zachowania równowagi. Nie utożsamiamy tej cnoty z narzucaniem innym ograniczeń, z ocenianiem ich potrzeb ani z automatycznym uznawaniem każdego korzystania z dostępnych zasobów za moralnie złe. Współdziałanie umiarkowania i sprawiedliwości można rozważać przy gospodarowaniu wspólnym czasem, miejscem czy materiałami edukacyjnymi.
+
+### Stacja O. Miara i potrzeba w decyzjach organizacyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PN35 | Osoba zajęła wszystkie dostępne terminy wspólnej sali, chociaż wykorzysta tylko część. | Rozważyć zwolnienie niewykorzystanych terminów i potrzeby innych. |
+| PN36 | Grupa odmawia dostosowania formatu materiałów, powołując się na oszczędność. | Odróżnić racjonalną miarę wydatków od wykluczenia potrzebującego. |
+| PN37 | Uczestnika oceniono ze względu na odmowę dodatkowej pracy. | Nie utożsamiać granic czasu z brakiem cnoty; sprawdzić uzgodnione obowiązki. |
+| PN38 | Organizator proponuje publiczne ujawnienie prywatnego budżetu w ramach ćwiczenia. | Posłużyć się wyłącznie fikcyjnymi rachunkami, szanować prywatność. |
+| PN39 | Impulsywny zakup materiałów przedstawiono jako niezbędny bez sprawdzenia zapasu. | Zbadać rzeczywistą potrzebę i uzgodniony zakres decyzji. |
+| PN40 | Umiarkowanie uznano za rezygnację z wszelkiej radości. | Rozróżnić korzystanie z dóbr i brak właściwej miary. |
+
+### Stacja P. Rachunek modelowego czasu
+
+W fikcyjnej bibliotece dostępnych jest 12 godzin sali tygodniowo. Zarezerwowano 9 godzin; trzy z rezerwacji są już potwierdzone jako zbędne. Po odpowiednim uzgodnieniu zwolnienia pozostałoby 6 zarezerwowanych godzin, czyli 50% całkowitego czasu. Nie oznacza to, że każdy projekt ma otrzymać identyczną liczbę godzin. Trzeba uwzględnić potrzeby, obowiązki, dostępność oraz uzasadnione kryteria. Uczestnik wskazuje fakt, możliwą uczciwą decyzję i jej ograniczenie. Nie przypisujemy punktów za deklaracje cnoty. PDF, konfiguracja ocen i H5P pozostają bez zmian.
+
 ## Źródła
 
 [Katechizm Kościoła Katolickiego, 1954–1960 – prawo naturalne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html)
@@ -159,5 +178,7 @@ Fikcyjna karta przedstawia uzgodnioną kwotę 160 jednostek i udokumentowane roz
 [KKK 1778 – sąd sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html) i [KKK 1786–1789 – wybór zgodny z sumieniem](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html), EN; [wersja włoska](https://www.vatican.va/archive/catechism_it/p3s1c1a6_it.htm), IT, odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 [KKK 2409–2412 – poszanowanie osób i ich dóbr](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/ii_respect_for_persons_and_their_goods.html), EN; [wersja hiszpańska](https://press.vatican.va/archive/catechism_sp/p3s2c2a7_sp.html), ES, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+[KKK 1809 – umiarkowanie](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN; [Franciszek, katecheza o umiarkowaniu z 17.04.2024](https://www.vatican.va/content/francesco/en/audiences/2024/documents/20240417-udienza-generale.html), EN. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Pierwotne źródła sprawdzono 24 i 28.12.2026. Materiał autorski, niezależna recenzja i próba importu Moodle pozostają otwarte.
