@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img">
+<title>Dedukcja a osobno podana historia</title>
+<desc>Reguła Y to dwa razy X plus jeden. Z X równego 4 wywodzimy Y równe 9, a wstecz z Y równego 9 wywodzimy 4. Historia R podaje X przed Y, historia S odwrotnie, pomimo identycznego równania.</desc>
+<rect width="800" height="420" fill="#f3f6fa"/>
+<text x="34" y="40" font-family="sans-serif" font-size="24" font-weight="bold" fill="#172f47">Dedukcja i historia to różne pytania</text>
+<g font-family="sans-serif" font-size="19" fill="#172f47">
+<rect x="34" y="64" width="350" height="144" rx="12" fill="#dbeafe" stroke="#1b4c85"/>
+<text x="50" y="94" font-weight="bold">L · JAWNA REGUŁA</text>
+<text x="50" y="124">Y = 2X + 1</text>
+<text x="50" y="154">X całkowite, Y nieparzyste</text>
+<text x="50" y="184">Umowne znaki, nie prawo natury</text>
+<rect x="416" y="64" width="350" height="144" rx="12" fill="#fef3c7" stroke="#915718"/>
+<text x="432" y="94" font-weight="bold">C · PRZESŁANKA D1</text>
+<text x="432" y="124">X = 4</text>
+<text x="432" y="154">2 × 4 + 1</text>
+<text x="432" y="184">E: Y = 9</text>
+<rect x="34" y="232" width="350" height="144" rx="12" fill="#dcfce7" stroke="#1c6543"/>
+<text x="50" y="262" font-weight="bold">E · WSTECZNA DEDUKCJA</text>
+<text x="50" y="292">C: Y = 9</text>
+<text x="50" y="322">(9 − 1) / 2</text>
+<text x="50" y="352">E: X = 4</text>
+<rect x="416" y="232" width="350" height="144" rx="12" fill="#ede9fe" stroke="#5b419b"/>
+<text x="432" y="262" font-weight="bold">H · OSOBNA HISTORIA</text>
+<text x="432" y="292">R: X przed Y</text>
+<text x="432" y="322">S: Y przed X</text>
+<text x="432" y="352">Równość rachunków nie wybiera H</text>
+</g>
+<text x="34" y="405" font-family="sans-serif" font-size="17" fill="#172f47">Autorski papierowy model problemu asymetrii.</text>
+</svg>

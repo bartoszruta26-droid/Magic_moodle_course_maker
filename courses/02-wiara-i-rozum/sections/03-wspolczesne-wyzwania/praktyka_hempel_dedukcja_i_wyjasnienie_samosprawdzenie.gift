@@ -1,0 +1,71 @@
+::WIARA_FORM_HEMPEL_01_dn::Które zdanie jest explanandum w modelu D-N? {
+~Każda przesłanka szczegółowa#To element explanans.
+=Zdanie mające być wyjaśnione#To ono jest wnioskiem schematu.
+~Wyłącznie ogólne prawo#Prawo należy do explanans.
+}
+
+::WIARA_FORM_HEMPEL_02_hist::W A1 z Y równego 13 poprawnie obliczono X. Co określa historię druku? {
+~Większa liczba#Wielkość nie określa kolejności.
+~Kierunek ostatniego rachunku#Rachunek nie zmienia historii.
+=Odrębnie podane H1#Historia nie wynika z samego równania.
+}
+
+::WIARA_FORM_HEMPEL_03_invert::W A2 zamieniono zapis H, nie U ani parę. Co ulega zmianie? {
+=Opis kolejności, nie wynik obliczeń#L i dane pozostały.
+~Ważność obu dedukcji#Pozostają poprawne.
+~Wszystkie wartości X i Y#Zachowano tę samą parę.
+}
+
+::WIARA_FORM_HEMPEL_04_h_missing::W A3 brakuje H. Co można rozstrzygnąć? {
+~Y zawsze wydrukowano później#Nie podano kolejności.
+~Nie można nic obliczyć#U i para są dostępne.
+=Obie dedukcje są możliwe, historia nieustalona#Dwa przebiegi zgodne z parą.
+}
+
+::WIARA_FORM_HEMPEL_05_conflict::W A4 X to 5, ale Y to 14. Reguła U podaje trzy razy X minus dwa. Co zapisać? {
+=Oczekiwane Y to 13, wpis 14 jest niezgodny#Zachowujemy obie informacje.
+~Uzupełnij 14 jako zgodne#Rachunek daje 13.
+~Ustal osobę odpowiedzialną#Dane nie wskazują przyczyny.
+}
+
+::WIARA_FORM_HEMPEL_06_law::W B1 trzy pary spełniają R i S. Jak opisać R? {
+~Jedyna możliwa reguła#S zachowuje wszystkie wpisy.
+=Zgodna z trzema wpisami, nie podana jako reguła#S jest kontrmożliwością.
+~Rzeczywiste prawo przyrody#To wyłącznie papierowy model.
+}
+
+::WIARA_FORM_HEMPEL_07_four::B2 przyjmuje R. Dla X równego 4 R daje jaką wartość? {
+~Modelowe Y to 20#To wynik S.
+=Modelowe Y to 9#Nie oznacza rzeczywistego odczytu.
+~Nie można obliczyć#R jawnie podano.
+}
+
+::WIARA_FORM_HEMPEL_08_extra::C1 ma L oraz X równe 8, V równe 2, format T. Co wystarcza do wyprowadzenia 14? {
+=L oraz X#V i T nie występują w regule C1.
+~T i V#Nie wyznaczają wyniku.
+~Samo T#Nie zawiera reguły.
+}
+
+::WIARA_FORM_HEMPEL_09_context::W C2 nowa L2 zależy od V. Czy V jest potrzebne? {
+~Nigdy#Teraz występuje w L2.
+~Tylko dlatego, że V jest prawdziwe#Potrzeba zależy od reguły.
+=Tak, w tej dedukcji#Zmiana reguły zmienia funkcję V.
+}
+
+::WIARA_FORM_HEMPEL_10_range::W C3 V jest nieznane, dopuszczono 2 albo 4. Jakie E są zgodne? {
+=16 lub 18#Dwie możliwe wartości.
+~Tylko 16#Nie wykluczono 4.
+~14#Nie wolno zastąpić V zerem.
+}
+
+::WIARA_FORM_HEMPEL_11_source::Czy zarzut asymetrii jest tożsamy z twierdzeniem Hempla i Oppenheima? {
+~Tak#Zarzut kwestionuje wystarczalność modelu.
+~To oficjalna doktryna#Jest sporem filozoficznym.
+=Nie, odróżniamy model i późniejszą krytykę#Oba mają odrębne źródła.
+}
+
+::WIARA_FORM_HEMPEL_12_limit::Co wynika z papierowego kontrprzykładu dla wszystkich argumentów metafizycznych? {
+~Wszystkie są niemożliwe#Brakuje uzasadnionego przejścia.
+=Nie rozstrzyga ich ogólnej możliwości#Model dotyczy ograniczonego pytania.
+~Wszystkie są dowiedzione#Przykład niczego takiego nie dowodzi.
+}
