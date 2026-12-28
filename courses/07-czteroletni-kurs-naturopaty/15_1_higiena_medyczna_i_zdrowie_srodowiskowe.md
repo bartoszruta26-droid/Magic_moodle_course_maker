@@ -119,6 +119,28 @@ W dwudziestu modelowych kartach 16 ma datę obserwacji, 12 opis przyczyny, a 10 
 
 [H5P — cztery pola audytu ekspozycji](h5p/15_01_cztery_pola_ekspozycji.h5p) — klikana infografika, porównanie grafik, krótkie objaśnienie animowane i trzy pytania decyzyjne. Autorski schemat kart; alternatywa tekstowa: HS1–6 oraz wcześniejsze tabele. Moodle, dostępność interakcji i recenzja pozostają do sprawdzenia.
 
+## 8. Pracownia E — hałas środowiskowy i znaczenie czasu pomiaru
+
+[WHO, Environmental noise guidelines for the European Region][9] przedstawia zalecenia zdrowia publicznego w odniesieniu do różnych źródeł hałasu, między innymi transportu i rekreacji. Nie można stosować jednej liczby jako uniwersalnego kryterium każdego środowiska. W [CDC/NIOSH, Understand Noise Exposure][10] odróżniono chwilowo zarejestrowany poziom dźwięku od oceny ekspozycji uwzględniającej czas oraz od pomiaru osobistego. Amerykańskie zalecenia dotyczące warunków pracy nie są polskimi wartościami prawnymi ani normami dla mieszkań. W Polsce rzeczywistą ocenę prawną i techniczną należy oprzeć na właściwych aktualnych przepisach i metodykach. W zajęciach nie generujemy hałasu, nie badamy słuchu, nie wchodzimy w strefy przemysłowe i nie wykonujemy pomiarów osobistych.
+
+### Stacja E1. Dwie wartości i jeden odmienny sposób uśredniania
+
+W modelowym raporcie dwa równe okresy mają odpowiednio poziom 50 i 60 dB; przyjmujemy tę samą charakterystykę częstotliwościową i odniesienie, bez dodatkowych poprawek. Średnia arytmetyczna liczb wynosi 55 dB, ale nie jest równoważnym poziomem energetycznym. Decybel jest miarą logarytmiczną, co ilustruje [CDC/NIOSH][11]. W tym modelu stosunek wartości energetycznych wynosi 10:1, zatem poziom równoważny wynosi 10 log10((10^5 + 10^6)/2) ≈ 57,4 dB. Nie jest to obliczenie rzeczywistej dawki hałasu. Jeżeli okresy nie są równe, należy uwzględnić ich czas, a brak jednej wartości oznacza niekompletny zapis. Parametry i metody prawnie wymaganych pomiarów ustala właściwy specjalista.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| HS7 | Chwilowy odczyt nazwano pełną ekspozycją dobową. | Zachować odrębne okresy oceny. |
+| HS8 | Pomiar wykonany w innym pomieszczeniu przypisano osobie. | Sprawdzić miejsce i rodzaj pomiaru. |
+| HS9 | Średnią arytmetyczną wartości dB nazwano poziomem równoważnym. | Sprawdzić logarytmiczną reprezentację i czas. |
+| HS10 | Amerykański limit pracy przeniesiono na otoczenie domu w Polsce. | Rozróżnić źródło, populację i podstawę prawną. |
+| HS11 | Brak zgłoszonego dyskomfortu uznano za dowód bezpieczeństwa. | Oddzielić relację osoby od oceny środowiska. |
+| HS12 | Uczestnik chce odtworzyć głośny bodziec w ramach ćwiczenia. | Nie wykonywać; korzystać wyłącznie z danych syntetycznych. |
+
+### Stacja E2. Rejestr weryfikacji
+
+Zapisz w modelowej karcie źródło dźwięku, miejsce, czas, rodzaj przyrządu podany w dokumencie, jednostkę, okres uśredniania, brakujące dane i odpowiedzialną rolę. Wskazanie liczby nie jest rozpoznaniem zaburzenia słuchu. Po dwa punkty za kartę i cztery za obliczenie oraz nazwanie ograniczeń. Dotychczasowy H5P pozostaje powiązany; tabela stanowi alternatywę tekstową.
+
+
 ## Bibliografia
 
 1. World Health Organization. Household air pollution and health [Internet]. https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health
@@ -130,5 +152,9 @@ W dwudziestu modelowych kartach 16 ma datę obserwacji, 12 opis przyczyny, a 10 
 
 7. WHO. [Housing and health guidelines, s. 111–112 PDF](https://iris.who.int/bitstream/handle/10665/276001/9789241550376-eng.pdf#page=111), EN; tylko odsyłacz.
 8. CDC/NIOSH. [Mold, Testing, and Remediation](https://www.cdc.gov/niosh/mold/testing-remediation/index.html), EN; tylko odsyłacz.
+
+9. WHO. [Environmental noise guidelines for the European Region](https://www.who.int/publications/i/item/9789289053563), 2018, EN, CC BY-NC-SA 3.0 IGO, tylko odsyłacz.
+10. CDC/NIOSH. [Understand Noise Exposure](https://www.cdc.gov/niosh/noise/prevent/understand.html), EN.
+11. CDC/NIOSH. [About Occupational Hearing Loss](https://www.cdc.gov/niosh/noise/about/), EN, skala logarytmiczna. Odczyt 28.12.2026.
 
 Dostęp do źródeł 23.12.2026 i 28.12.2026. Przed publikacją recenzja specjalisty zdrowia środowiskowego, kliniczna i dydaktyczna oraz próbny import Moodle. Jest to pierwszy podrozdział praktyczny, nie wyczerpuje całego modułu 15.
