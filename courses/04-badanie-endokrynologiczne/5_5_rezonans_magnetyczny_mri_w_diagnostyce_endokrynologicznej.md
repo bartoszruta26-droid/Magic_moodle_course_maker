@@ -1381,6 +1381,21 @@ Bezpieczeństwo MR wymaga bezwzględnego przestrzegania procedur dotyczących im
 
 Wynik MRI jest elementem procesu diagnostycznego, a nie samodzielnym rozpoznaniem endokrynologicznym. Ostateczna interpretacja wymaga korelacji z biochemią, obrazem klinicznym i – w razie potrzeby – oceną zespołu wielodyscyplinarnego.
 
+## 27a. Pracownia dokumentacyjna: stabilny obraz przysadki a zmiana funkcji
+
+Konsensus Pituitary Society z 2025 r. wskazuje na konieczność rozpatrywania obserwacji hormonalnej i klinicznej w uzupełnieniu do oceny obrazowej przysadki. Autorzy zwracają uwagę, że nowa niedoczynność hormonalna może występować bez równoczesnego wzrostu zmiany; w konsekwencji sam opis stabilnego rozmiaru nie wystarcza do rozstrzygnięcia stanu funkcjonalnego. Nie ustalamy w tym ćwiczeniu indywidualnych terminów kontroli, zakresu badań hormonalnych ani decyzji dotyczących leczenia.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MR1 | Dwa fikcyjne opisy MRI podają identyczny rozmiar. | Rozpoznać stabilność raportowanej cechy, nie całego stanu klinicznego. |
+| MR2 | Zmianę funkcji uznano za niemożliwą bez wzrostu zmiany. | Oddzielić trzy obszary: obraz, funkcję i objawy. |
+| MR3 | Nowe dolegliwości opisano po wcześniejszym MRI. | Zachować chronologię i przekazać informację właściwemu lekarzowi. |
+| MR4 | W jednym raporcie brakuje informacji o metodzie pomiaru średnicy. | Zaznaczyć ograniczenie porównania. |
+| MR5 | W raporcie brak oceny funkcjonalnej, wpisano „hormony prawidłowe”. | Nie imputować wyniku spoza zakresu badania. |
+| MR6 | W scenariuszu odnotowano ciężkie nagłe pogorszenie. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+W 16 modelowych raportach 12 wskazuje datę obrazowania, 10 określa odrębny status oceny funkcji, osiem oba pola. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. Jest to audyt kompletności, nie określenie częstości niedoczynności przysadki ani skuteczności obrazowania. [H5P: cztery pola kontroli MRI](h5p/05_05_cztery_pola_kontroli_mri.h5p): hotspoty, cztery wybierane obrazy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Pięć PNG skompresowano bezstratnie; pakiet content-only, render i Moodle otwarte.
+
 ## 28. Bibliografia i wiarygodne źródła
 
 1. Fleseriu Maria, Gurnell Mark, McCormack Ann, Fukuoka Hidenori, Glezer Andrea, Langlois Fabienne, Schwartz Theodore H., Greenman Yona, Agrawal Nidhi, Akirov Amit, Bancos Irina, Capatina Cristina, Castinetti Frederic, Catalino Michael, Christ-Crain Mirjam, Das Liza, Drincic Andjela, Freda Pamela U., Gadelha Monica, Giustina Andrea, Hanzu Felicia, Ho Ken K.Y., Isand Kristina, Mallea-Gil Susana, Mamelak Adam N., Marcus Hani J., Uygur Meliha Melin, Molitch Mark, Nachtigall Lisa B., Nowak Elisabeth, Pereira Alberto M., Pineyro Maria M., Shafiq Ismat, Syro Luis, Takahashi Yutaka, Varlamov Elena V., Vila Greisa, Zada Gabriel, Karavitaki Niki, Melmed Shlomo. Pituitary incidentaloma: a Pituitary Society international consensus guideline statement. *Nature Reviews Endocrinology*. 2025;21:638–655. DOI: 10.1038/s41574-025-01134-8. Dostęp: https://doi.org/10.1038/s41574-025-01134-8
@@ -1420,5 +1435,7 @@ Wynik MRI jest elementem procesu diagnostycznego, a nie samodzielnym rozpoznanie
 18. Zarei Fariba, Nematollahi Farideh, Jalil Asadolah, Zeinali-Rafsanjani Banafsheh, Saeedi-Moghadam Mahdi. Rethinking MRI Protocols for Pituitary Microadenomas: Prioritizing Non-Contrast Imaging for Safe Follow-Up. *Tomography*. 2025;11(9):105. DOI: 10.3390/tomography11090105. Dostęp: https://doi.org/10.3390/tomography11090105
 
 ---
+
+- Pituitary Society. [Pituitary incidentaloma: international consensus guideline statement](https://www.nature.com/articles/s41574-025-01134-8). Nat Rev Endocrinol. 2025;21:638–655. EN, ponowny odczyt 28.12.2026 – obserwacja funkcji hormonalnej i klinicznej obok obrazu.
 
 **Uwaga o aktualizacji wiedzy:** przed wykorzystaniem protokołu w praktyce należy sprawdzić najnowsze wydanie ACR Manual on MR Safety, ACR Manual on Contrast Media, zalecenia ESUR, dokumentację producenta aparatu i implantów oraz lokalne procedury pracowni. Wartości techniczne, progi i zalecenia mogą różnić się między aparatami i ośrodkami.
