@@ -128,6 +128,25 @@ Fikcyjna prognoza zawiera temperaturę powietrza z lokalnej stacji oraz wilgotno
 
 W 20 fikcyjnych rekordach 16 ma znacznik czasu, 14 lokalizację, 12 oba pola. Oba: 60%, co najmniej jedno: 90%, dwa bez żadnego. To audyt dokumentacji prognozy, nie pomiar bezpieczeństwa poszczególnych osób. Po dwa punkty za kartę i cztery za obliczenia oraz wskazanie ograniczenia. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą.
 
+## 11. Pracownia VII — ocena pewności wyników badań balneoterapii
+
+W [przeglądzie systematycznym Aribi i wsp. z 2025 r.][9] porównywano europejskie programy balneoterapii u dorosłych z chorobami reumatologicznymi z grupami kontrolnymi. Autorzy ocenili pewność dowodów dla natężenia bólu, jakości życia, rezygnacji z uczestnictwa oraz odnotowanych zdarzeń niepożądanych jako bardzo niską (tabela 2). Wyniki sugerujące zmianę bólu nie stanowią wiarygodnego potwierdzenia korzyści każdej procedury balneologicznej; dane o bezpieczeństwie nie były rozstrzygające. [Cochrane Handbook, rozdział 14][10] wskazuje, że w ocenie pewności dowodów trzeba uwzględniać m.in. obciążenie błędem systematycznym, niejednorodność wyników, nieprecyzyjność oszacowań, pośredniość oraz możliwą stronniczość publikacji. Liczba badań nie zastępuje tej oceny. Nie wykorzystujemy średnich efektów do kwalifikowania osób ani ustalania rodzaju zabiegu.
+
+### Stacja VII.1. Dwie różne miary
+
+Na podstawie fikcyjnego zbioru danych kursant porównuje przedział ufności miary różnicy średnich oraz przedział ilorazu ryzyka. Przy różnicy średnich wartością zerową jest 0, przy ilorazie ryzyka 1. Przykład: modelowa różnica −0,4 z przedziałem od −0,8 do −0,1 nie obejmuje zera, natomiast iloraz ryzyka 0,8 z przedziałem od 0,4 do 1,6 obejmuje 1. Niepewność kliniczna może być znaczna także wtedy, gdy przedział nie obejmuje wartości zerowego efektu. W drugiej sytuacji przedział obejmuje możliwe zmniejszenie i zwiększenie ryzyka. Nie stwierdzamy na tej podstawie równoważności ani bezpieczeństwa.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| HT13 | Wynik różnicy średnich przedstawiono jako wystarczający dowód dużej korzyści. | Sprawdzić miarę, skalę, pewność i znaczenie wyniku. |
+| HT14 | Przedział ilorazu ryzyka obejmuje 1, więc uznano ryzyko za identyczne. | Zachować nieprecyzyjność i brak rozstrzygnięcia. |
+| HT15 | Wniosek oparty na badaniach obciążonych błędem nazwano pewnym. | Odczytać ocenę pewności dowodów. |
+| HT16 | Zestaw programów wieloskładnikowych wykorzystano do przypisania efektu jednemu minerałowi. | Oddzielić interwencję złożoną od jej składników. |
+| HT17 | Informacja o korzyści pomija nieustalone bezpieczeństwo. | Zachować ocenę szkodliwości i ograniczenia danych. |
+| HT18 | W modelu rekomendacja oparta na reklamie pomija aktualne ciężkie objawy. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc. |
+
+Po dwa punkty za kartę i cztery za uzasadnienie różnic między wynikiem liczbowym a pewnością dowodów. Dotychczasowy H5P pozostaje powiązany; tabela to dostępne uzupełnienie tekstowe.
+
 ## Źródła — Vancouver
 
 1. National Institute for Health and Care Excellence. Osteoarthritis in over 16s: diagnosis and management. NG226. Recommendations [Internet]. 2022 [dostęp 2026-12-23]. https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
@@ -140,5 +159,8 @@ W 20 fikcyjnych rekordach 16 ma znacznik czasu, 14 lokalizację, 12 oba pola. Ob
 
 7. WHO. [Heat and health](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health). 31.07.2026, EN; wersje językowe m.in. RU i ZH na stronie wydawcy.
 8. CDC/NIOSH. [Heat Safety Tool App](https://www.cdc.gov/niosh/heat-stress/communication-resources/app.html). EN. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+9. Aribi I i wsp. Efficacy and safety of balneotherapy in rheumatology: a systematic review and meta-analysis. BMJ Open. 2025;15:e089597. [Tabela 2](https://bmjopen.bmj.com/content/bmjopen/15/2/e089597.full.pdf#page=10), EN; DOI 10.1136/bmjopen-2024-089597.
+10. Cochrane. [Handbook, rozdział 14: grading certainty of evidence](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14), EN; odsyłacze bez reprodukcji dokumentów, odczyt 28.12.2026.
 
 **Kontrola przed publikacją:** niezależny przegląd kliniczny i sanitarny, dostosowanie do procedur polskiego obiektu, ocena programu przez osobę uprawnioną, sprawdzenie importu Moodle i renderowania diagramu. Nie potwierdzono wykonania tych etapów.
