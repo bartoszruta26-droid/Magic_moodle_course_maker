@@ -54,6 +54,21 @@ W 12 modelowych kartach 9 wskazuje stanowisko, 8 zakres szkolenia, 7 oba pola. O
 
 [H5P — cztery pola szkolenia BHP](01_02_04_cztery_pola_szkolenia_bhp.h5p): klikalna plansza, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia, trzy zadania i indywidualne objaśnienia. Alternatywa: tabela powyżej. Pakiet content-only; render i import Moodle otwarte.
 
+## 5. Stacja B. Dokumentowanie szkolenia wstępnego po zmianie §12
+
+Rozporządzenie zmieniające z 24 listopada 2025 r. (Dz.U. poz. 1640) ogłoszono 27 listopada, a weszło w życie 12 grudnia 2025 r. Zmiana dotyczy potwierdzeń odbycia instruktażu i jego przeprowadzenia wraz z dopuszczeniem pracownika do określonej pracy; strony mogą potwierdzić je papierowo lub elektronicznie. W pierwszej postaci potwierdzenie znajduje się w karcie szkolenia wstępnego. W drugiej pracodawca dokonuje odpowiedniej adnotacji w miejscu podpisu na karcie i dołącza dokumenty z rzeczywistym potwierdzeniem albo ich odwzorowania. Karta i załączone dokumenty są przechowywane w aktach osobowych. Nie wystarczy sam plik kursu, automatyczny status ukończenia Moodle lub deklaracja, że pracownik zna przepisy. Nie tworzymy wzoru rzeczywistego zaświadczenia.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| SZ7 | W karcie jest adnotacja elektroniczna, lecz brak dołączonego potwierdzenia. | Wskazać lukę w zakresie §12 ust. 1c. |
+| SZ8 | Dołączono plik, ale karta nie ma wymaganej adnotacji. | Sprawdzić wymaganie §12 ust. 1b. |
+| SZ9 | Potwierdzenie papierowe znajduje się na karcie. | Rozpoznać właściwą postać, bez automatycznego stwierdzania zgodności całości szkolenia. |
+| SZ10 | Pracownik ma sam wynik testu, brak informacji o dopuszczeniu. | Rozdzielić wynik sprawdzianu od właściwego potwierdzenia. |
+| SZ11 | Karta jest w ogólnodostępnym folderze. | Zgłosić problem właściwej osobie; przestrzegać zasad przechowywania i poufności. |
+| SZ12 | Przedstawiono wyłącznie kurs edukacyjny w Moodle. | Nie uznawać go za potwierdzenie ustawowego szkolenia. |
+
+W 15 modelowych kartach elektronicznych 12 ma adnotację, 10 odpowiedni załącznik, osiem oba. Oba: 53,3%; co najmniej jedno: 14/15 ≈ 93,3%. Jedna karta nie zawiera żadnego. Audyt nie stwierdza zgodności całego procesu z prawem. W ćwiczeniu nie podpisuje się faktycznych dokumentów ani nie zapisuje danych pracowników. Sprawdzaj aktualny akt prawny oraz zakres obowiązków pracodawcy.
+
 ## Źródła
 
 1. Kodeks pracy. [Dz.U. 2026 poz. 1245, art. 237³, s. 86][1], PL.
@@ -65,6 +80,8 @@ W 12 modelowych kartach 9 wskazuje stanowisko, 8 zakres szkolenia, 7 oba pola. O
 [2]: https://eli.gov.pl/api/acts/DU/2024/1327/text.html
 [3]: https://eli.gov.pl/eli/DU/2025/1640/ogl/pol
 [4]: https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/szkolenia-w-dziedzinie-bezpieczenstwa-i-higieny-pracy
+
+5. [Dz.U. 2025 poz. 1640, §1–2 – tekst ogłoszony](https://eli.gov.pl/api/acts/DU/2025/1640/text/O/D20251640.pdf), PL; odczyt 28.12.2026.
 
 Odczyt 28.12.2026. Przed zastosowaniem praktycznym sprawdzić aktualność aktów i uzyskać niezależny przegląd. Nie potwierdzono wykonania ustawowego szkolenia ani importu Moodle.
 
