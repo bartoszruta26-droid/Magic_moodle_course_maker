@@ -1,0 +1,71 @@
+::NATU_FORM_65_01_01_zgodnosc::Która para modeli pasuje do W na trzech kompletnych wierszach? {
+~Q i S#W2 wyklucza Q, W1 wyklucza S.
+=P i R#W obu przypadkach przewidywania to 1,1,0.
+~Tylko P#R daje identyczne przewidywania w tym zakresie.
+}
+
+::NATU_FORM_65_01_02_kopie::Dodano sześć kopii A1. Ile różnych par A,X jest wśród kompletnych kart? {
+~Dziesięć#To liczba kompletnych kart.
+~Cztery#Karta 01 wciąż ma nieznane Y.
+=Trzy#Nie dodano pary 01.
+}
+
+::NATU_FORM_65_01_03_kontrast::Jaki kontrast D przy A równym zero ma model R? {
+=Jeden#R daje jeden przy X równym jeden i zero przy X równym zero.
+~Zero#To kontrast R przy A równym jeden.
+~Dwa#Wartość dwa nie występuje w R.
+}
+
+::NATU_FORM_65_01_04_kontrast_staly::Który model ma kontrast D jeden w obu rzędach? {
+~P#P nie zależy od X.
+~S#Przy A równym zero kontrast S wynosi zero.
+=Q#Znacznik X zwiększa przewidywany wynik o jeden.
+}
+
+::NATU_FORM_65_01_05_nieznane::A5 zawiera nieznane Y. Co zapisujemy? {
+~Zero#Nieczytelne nie znaczy zero.
+=Pytajnik i osobno przewidywania#Nie uzupełniamy odczytu hipotezą.
+~Jeden#R przewiduje jeden, lecz nie jest to obserwacja.
+}
+
+::NATU_FORM_65_01_06_roznica::B1 ma kontrasty 1,0. Ile wynosi D(1) minus D(0)? {
+=Minus jeden#Różnica drugiego i pierwszego kontrastu wynosi minus jeden.
+~Jeden#Odwrócono kolejność.
+~Zero#Kontrasty są różne.
+}
+
+::NATU_FORM_65_01_07_symetria::B4 opisuje P. Co się dzieje po zamianie roli A z X przy obliczaniu kontrastu? {
+=E to 1,1 zamiast 0,0#P zależy od A, nie od X.
+~E to 0,0#Zmieniono argument różnicowany.
+~E to 0,1#P daje jeden niezależnie od X przy A równym jeden.
+}
+
+::NATU_FORM_65_01_08_edycja::Który model pasuje jako jedyny z listy do edycji K? {
+~R#R daje tylko jeden przy 11.
+~P#P daje zero przy 01.
+=Q#Wiersz 11 daje dwa, a pozostałe dwa wiersze po jednym.
+}
+
+::NATU_FORM_65_01_09_wydania::C1 i C6 mają identyczne A,X ale różne Y. Co wynika? {
+~Należy uśrednić Y jako wspólny odczyt#Utracono odrębne wyniki.
+=Jedna deterministyczna funkcja samych A,X nie opisuje obu#Potrzeba odróżnić edycje lub przyjąć inny model.
+~C6 musi być błędne#Tabela nie daje podstaw do tego wniosku.
+}
+
+::NATU_FORM_65_01_10_T::Jaki wynik T przewiduje dla pary 01? {
+=Dwa#Tak zdefiniowano drugi element tablicy T.
+~Zero#To przewidywanie P.
+~Jeden#To przewidywanie R.
+}
+
+::NATU_FORM_65_01_11_dziedzina::Czy opis R przez A plus X minus iloczyn jest równoważny R na dziedzinie binarnej? {
+~Nie, bo zapis jest inny#Składnia i tablica wyników to różne własności.
+=Tak#Wszystkie cztery pary dają identyczne wyniki.
+~Tak dla wszystkich liczb#Zgodność ustalono tylko dla 0 i 1.
+}
+
+::NATU_FORM_65_01_12_granica::Czy zgodność wydrukowanej tablicy dowodzi mechanizmu uczenia człowieka? {
+~Tak jeśli wszystkie cztery wiersze pasują#Pełna tablica wyznacza funkcję w modelu, nie zjawisko psychologiczne.
+~Tak jeśli kontrast jest zerowy#Zero ma znaczenie wyłącznie w zadanym modelu.
+=Nie#Arkusz jest autorskim rachunkiem na symbolach.
+}
