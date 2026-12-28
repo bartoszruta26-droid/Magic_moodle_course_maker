@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img" aria-labelledby="t d">
+<title id="t">Odkrycie łącznika i uzasadnienie</title>
+<desc id="d">Cztery karty P zadanie, L kandydat F, Z dwa potwierdzone przejścia A do F do B, C oddzielny zapis wyniku B. Kandydat to nie dowód.</desc>
+<rect width="840" height="420" fill="#edf2f7"/>
+<text x="32" y="40" font-family="sans-serif" font-size="24" font-weight="bold" fill="#152b41">Solertia i namysł: cztery informacje</text>
+<g font-family="sans-serif" fill="#152b41" font-size="20">
+<rect x="32" y="66" width="360" height="135" rx="12" fill="#dbeafe" stroke="#355f8b" stroke-width="2"/>
+<text x="52" y="99" font-weight="bold">P · Podane zadanie</text>
+<text x="52" y="138">A → B przez łącznik?</text>
+<text x="52" y="168">Pytanie to jeszcze nie racja</text>
+<rect x="448" y="66" width="360" height="135" rx="12" fill="#fff1d1" stroke="#8c6127" stroke-width="2"/>
+<text x="468" y="99" font-weight="bold">L · Kandydat F</text>
+<text x="468" y="138">F wskazane w katalogu</text>
+<text x="468" y="168">Czy spełnia oba warunki?</text>
+<rect x="32" y="222" width="360" height="135" rx="12" fill="#dff4e3" stroke="#386245" stroke-width="2"/>
+<text x="52" y="255" font-weight="bold">Z · Uzasadnienie</text>
+<text x="52" y="294">A → F → B</text>
+<text x="52" y="324">Dwie osobne reguły</text>
+<rect x="448" y="222" width="360" height="135" rx="12" fill="#eae4fa" stroke="#685585" stroke-width="2"/>
+<text x="468" y="255" font-weight="bold">C · Oddzielny rejestr</text>
+<text x="468" y="294">Znak B potwierdzony</text>
+<text x="468" y="324">Nie potwierdza każdej drogi</text>
+</g>
+<text x="32" y="393" font-family="sans-serif" font-size="18" fill="#152b41">Autorski papierowy model argumentu · bez pomiaru czasu i oceny osób</text>
+</svg>

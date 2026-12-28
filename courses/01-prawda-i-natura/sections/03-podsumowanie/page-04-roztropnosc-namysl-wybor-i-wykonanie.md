@@ -276,3 +276,71 @@ Rubryka nie zmienia ocen w Moodle i nie służy do mierzenia osobistej święto�
 Adresy i publiczne opisy sprawdzono 25.12.2026. Nie poświadczamy odsłuchania filmów lub podcastów. Rosyjskie, czeskie i słowackie materiały wymagają osobnej weryfikacji. Nie należy przenosić zasad starożytnej organizacji państwa bezpośrednio na współczesne prawo. Wszystkie ćwiczenia można wykonać bez korzystania z nagrań.
 
 **Podsumowanie:** poznanie prawdy jest konieczne dla odpowiedzialnego namysłu, a roztropność pomaga przejść od rozpoznania dobra do jego rzeczywistej realizacji. Nie jest obietnicą nieomylności, lecz sprawnością wymagającą ćwiczenia, uczciwości, korekty i uwzględniania innych osób.
+
+
+## 9. 🧭 Pracownia filozoficzna: odnalezienie łącznika a dobry namysł
+
+W §4.1 rozważaliśmy *docilitas*, czyli dyspozycję do uczenia się od innych. Tomasz z Akwinu w następnym artykule tej samej kwestii (*Summa theologiae* II–II, q. 49, a. 4) wskazuje drugi sposób zdobywania właściwego osądu: własne odkrycie. Rozróżnienie nie jest podziałem ludzi na dwa typy. Autor opisuje składniki praktycznej rozumności mogące współdziałać ze sobą. Przywołuje greckie terminy *eustochia*, dotyczący trafnego domysłu w szerszym znaczeniu, oraz *solertia*, w węższym ujęciu odnoszoną do sprawnego odkrycia członu pośredniego rozumowania. W artykule zaznacza, że w klasycznej liście składników roztropności nazwa ta bywa używana szerzej. Termin łaciński nie jest testem inteligencji ani nazwą współczesnej umiejętności zawodowej.
+
+W odpowiedzi na drugi zarzut Akwinata zestawia trafny domysł z *euboulia*, czyli dobrym namysłem. Odwołuje się do Arystotelesa (*Etyka nikomachejska* VI.9). Namysł może być powolny i nadal właściwy; szybkość trafnego spostrzeżenia nie jest warunkiem dobrego namysłu. Trafny domysł może pomagać w poszukiwaniu rozwiązania, lecz nie należy utożsamiać go z całym procesem rozważania tego, co należy uczynić. Arystoteles podaje również przykład dochodzenia do trafnego końca przez fałszywy człon pośredni. W takim przypadku trafność rezultatu nie świadczy o właściwej drodze. To ważne szczegółowe pytanie źródłowe, odmienne od ogólnej tezy o skuteczności i cnocie, którą rozważaliśmy wcześniej: czy znaleziony człon rzeczywiście łączy przesłanki i czy jest dostępny niezależnie od oczekiwanej konkluzji?
+
+KKK 1806 opisuje roztropność jako cnotę kierującą rozum praktyczny ku rozpoznaniu dobra i wyborowi odpowiednich środków. To oficjalne nauczanie katolickie; szczegółową historyczną typologię Akwinaty czytamy osobno. Nasza pracownia ogranicza się do neutralnych związków na wymyślonych kartkach. Nie ustalamy, jakie decyzje miałby podejmować człowiek w rzeczywistej sytuacji, nie mierzymy szybkości czy inteligencji i nie wyprowadzamy z wykonania zadania sądu o cnocie.
+
+### 🗂️ Cztery odrębne informacje
+
+W katalogu ćwiczebnym szukamy łącznika L pomiędzy zapisanym warunkiem A a końcową treścią B. Dwie drukowane reguły mogą mieć postać „A należy do L” i „każdy L należy do B”. Nie zakładamy, że wszystkie reguły są prawdziwe: ich status będzie jawnie podany na osobnych kartach. Nie wprowadzamy tu nowych terminów sylogistyki, lecz badamy pochodzenie kandydata na człon pośredni i różnicę między wskazaniem go a uzasadnieniem połączenia. Czas otrzymania pomysłu nie jest czasem weryfikacji. Należy odnotować, czy końcowy zapis został poznany z innego źródła, zanim powstało jego uzasadnienie. W przeciwnym razie można pomylić fakt zastany z dowodem przedstawionym po fakcie.
+
+| Znak | Pole ćwiczenia | Przykład |
+|---|---|---|
+| P | Podane zadanie | Powiąż A z B według reguł katalogu |
+| L | Wskazany łącznik | Nazwa działu D |
+| Z | Uzasadnienie obu przejść | A w D, każdy D w B |
+| C | Stan konkluzji z odrębnej kartki | B potwierdzone lub nieustalone |
+
+![Cztery karty: P pytanie; L kandydat na łącznik; Z dwa odrębne przejścia; C zapis końcowy.](solertia-lacznik-i-namysl.svg)
+
+```mermaid
+flowchart LR
+ P["❓ P: zadanie"] --> L["💡 L: kandydat"]
+ L --> Z["📖 Z: oba przejścia"]
+ C["📄 C: osobna kartka wyniku"] -. porównanie .-> Z
+ Z --> R["🔍 Czy łącznik uzasadnia wniosek?"]
+```
+
+Alternatywa tekstowa: wskazanie pośredniej nazwy L rozpoczyna analizę dwóch przejść. Osobny zapis końcowy C nie zastępuje potwierdzenia tych przejść. Nie ocenia się czasu ani cech autora.
+
+### ✅ Rozwiązany przykład W: dwie drogi w fikcyjnym katalogu
+
+Zadanie wymaga ustalenia, dlaczego na karcie A wydrukowano znak B. Dla tej fikcji plansza instrukcji podaje: każdy obiekt działu D ma znak B; karta A należy do D. Drugą możliwą drogą jest twierdzenie, że karta A należy do działu E, a każde E ma B. Osobny rejestr stwierdza jednoznacznie, że A nie należy do E; nie kwestionuje znaku B na A. D jest poprawnym łącznikiem, ponieważ oba przejścia są potwierdzone. E jest nieprawidłowym łącznikiem, mimo że także prowadzi do potwierdzonej skądinąd konkluzji B. W odpowiedzi nie wystarczy wskazać prawdziwego B. Należy zachować treść rozbieżności dla E. Jeśli karta A przestanie zawierać informację o D, droga przez D stanie się nierozstrzygnięta, a nie automatycznie fałszywa. Nadal możemy odczytać B z osobnego rejestru. Własne odkrycie nazwy D lub otrzymanie jej od kogoś nie zmienia tych zależności.
+
+### ✍️ Cztery stanowiska
+
+**1. Dwie równe konkluzje.** W zestawie S1 podano A w F i każdy F w B. W S2 podano A w G, każdy G w B, lecz oddzielny spis przeczy członkostwu A w G. Oba zestawy zawierają kartę końcową B. a) Porównaj stan konkluzji i stan obu dróg. b) Wskaż dokładnie, którego przejścia dotyczy rozbieżność. c) Napisz dwa podpisy nieprzenoszące prawdziwości B na cały tok rozumowania.
+
+**2. Odkrycie i przekaz.** Na kartce X nazwa łącznika F pochodzi z własnego przeglądu wydrukowanych reguł. Na kartce Y tę samą nazwę podano w notatce pomocniczej. Obie kartki mają tę samą tabelę potwierdzającą obydwa przejścia. a) Co odróżnia ich zapis? b) Co w uzasadnieniu pozostaje niezmienne? c) Wyjaśnij historyczne odniesienie do q.49 a.3 i a.4. Nie oceniaj, które źródło hipotezy świadczy o większej wartości człowieka.
+
+**3. Dwa indeksy czasowe.** Na pierwszej kartce L wskazano w fazie 1, uzasadnienie obu przejść dopisano w fazie 4. Na drugiej L podano w fazie 3, uzasadnienie w fazie 4. Fazy są wymyślonymi numerami dokumentów, nie czasem pracy ani pomiarem osoby. a) Który zapis zawiera wcześniejszego kandydata? b) Czy można z tego ustalić poprawność przejść? c) Co należy porównać, aby ocenić same wydrukowane argumenty? Podaj wariant, w którym wcześniejszy kandydat okazuje się błędny, a późniejszy ma poprawne uzasadnienie.
+
+**4. Niepełny rejestr.** Karta M mówi A w F; wiadomo, że A ma B, ale nie wydrukowano żadnej reguły o F i B. a) Jakiego zapisu potrzeba do uzasadnienia drogi przez F? b) Podaj dwa możliwe uzupełnienia: jedno potwierdza ten łącznik, drugie czyni argument niewystarczającym. c) Wyjaśnij, dlaczego trafny domysł w rozumieniu historycznym nie jest tożsamy z dowolnym przypuszczeniem, które przypadkiem zgadza się z wynikiem.
+
+### 🔑 Klucz i samokontrola
+
+1. B jest podane osobno w obu zestawach. S1 uzasadnia je przez F, natomiast S2 zawiera błędne przejście A do G. Podpisy mogą brzmieć: „B z uzasadnieniem F” oraz „B znane niezależnie; droga przez G zawiera sprzeczność”.
+2. Różni się sposób otrzymania propozycji F. Nie zmienia się treść uzasadnienia. Akwinata rozpatruje w a.3 zdobywanie właściwego osądu od innych, w a.4 własne odkrywanie; te sposoby mogą współdziałać. Kartki nie mierzą ich jako dyspozycji osób.
+3. Pierwszy zapis ma wcześniejszą propozycję. Bez treści obu przejść nie można orzec o ich poprawności. Wariant kontrprzykładu: L1 oparte na zaprzeczonym członkostwie, L3 oparte na dwóch potwierdzonych regułach. Chronologia nie stanowi dowodu jakości.
+4. Brakuje przejścia F do B. Jedno uzupełnienie może stwierdzać, że wszystkie F mają B; inne, że tylko niektóre F mają B, bez informacji dotyczącej A. Drugie nie wystarcza do konkluzji o A. Trafność członu pośredniego to nie sama zgodność z konkluzją.
+
+Zaznacz samodzielnie trzy umiejętności: odróżniam kandydata od potwierdzonej racji; zachowuję status odrębnej konkluzji; umiem wskazać różnicę między historycznym pojęciem a papierową analogią. Jeżeli nie potrafisz uzasadnić jednego przejścia, wróć do tabeli, nie do oceny siebie lub innej osoby.
+
+### 🎨 Interaktywna pracownia i źródła
+
+[Pakiet H5P](h5p/solertia-lacznik-i-namysl.h5p): cztery punkty odkrywania, cztery ręcznie przełączane plansze P–L–Z–C, trzy pytania i sprzężenie zwrotne oraz autorska niema animacja GIF, cztery klatki po 1,8 s bez zapętlenia. Tabela i stanowiska są wersją statyczną; pakiet sprawdzono statycznie, nie importowano do Moodle.
+
+- [Tomasz z Akwinu, *Summa theologiae* II–II q.49 a.3–4](https://www.newadvent.org/summa/3049.htm), tekst historyczny, EN, podstawa rozróżnienia.
+- [Arystoteles, *Etyka nikomachejska* VI.9](https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html), W. D. Ross, EN, przekład 1925; dobry namysł, trafność i człon pośredni.
+- [KKK 1806](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), tekst oficjalny, EN i inne języki.
+- [Prudence, Aquinas 101](https://www.youtube.com/watch?v=exO3YH45UZU), Thomistic Institute, EN, 2020, film o klasycznym ujęciu roztropności.
+- [Excellence in Deliberation, Nicomachean Ethics book 6](https://www.youtube.com/watch?v=YbNgpiPV5Ts), Gregory B. Sadler, EN, data dzienna niepotwierdzona, lektura VI.9.
+- [Aristotle’s Nicomachean Ethics, nagrania](https://katjavogt.github.io/aristotle-nicomachean-ethics/), Katja Maria Vogt, EN, data dzienna niepotwierdzona; wykład 09 o namyśle i rozumie praktycznym.
+
+Zweryfikowano publiczne metadane tych trzech zasobów multimedialnych, nie potwierdzono swobodnej licencji, odtworzenia ani napisów. Diagram jest autorski, odczyt historycznych terminów pozostaje odrębny od oficjalnego nauczania i nie stanowi oceny cnoty ludzi.
