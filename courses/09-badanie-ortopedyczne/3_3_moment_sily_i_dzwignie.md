@@ -66,10 +66,43 @@ Fikcyjna karta ortopedyczna wskazuje, że osoba zgłasza trudność w codziennej
 
 Ocena obejmuje 12 punktów za karty, cztery za poprawny rachunek, cztery za uzasadnienie granic modelu. Żaden wynik nie stanowi potwierdzenia kwalifikacji do badania. Nie wyznaczamy zaleceń treningowych ani obciążeń dla ludzi.
 
+## 3.3.4. Pracownia C. Para sił i dwa warunki równowagi
+
+W płaskim modelu sztywnego ciała dwie równoległe siły o tej samej wartości i przeciwnych zwrotach mogą tworzyć parę sił, jeśli ich linie działania są różne. Wypadkowa siła wynosi wtedy zero, ale wypadkowy moment nie musi wynosić zera. Wartość momentu takiej pary to iloczyn wartości jednej siły i prostopadłej odległości między ich liniami działania. Dla pary idealnej wypadkowy moment nie zależy od wybranego punktu odniesienia; dla pojedynczej siły zwykle zależy [4]. Nie należy przypisywać tej właściwości układowi dowolnych dwóch sił. NIST [5] rozróżnia zapis jednostek momentu i energii: oba mają te same wymiary, ale dla momentu właściwym zapisem jest N·m, a nie J.
+
+### Stacja C1. Rachunek na osiach
+
+Użyj abstrakcyjnego płaskiego układu współrzędnych. Siła A ma składową pionową +4 N i położenie x = +0,3 m, siła B ma pionową składową −4 N i x = −0,2 m. Nie ma innych składowych. Przy dodatnim momencie przeciwnym do ruchu wskazówek zegara:
+
+| Wielkość | Rachunek | Wynik |
+|---|---|---:|
+| Suma sił pionowych | 4 − 4 | 0 N |
+| Moment A względem O | 0,3 × 4 | +1,2 N·m |
+| Moment B względem O | (−0,2) × (−4) | +0,8 N·m |
+| Suma momentów | 1,2 + 0,8 | +2,0 N·m |
+
+Względem punktu o współrzędnej x = 0,1 m ramiona ze znakiem wynoszą odpowiednio +0,2 m i −0,3 m; suma momentów nadal wynosi 0,8 + 1,2 = 2,0 N·m. To przykład wyłącznie matematyczny bez modelowania narządu ruchu konkretnego człowieka.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| DS7 | Przy zerowej sumie sił wpisano zerowy moment bez sprawdzenia. | Obliczyć oba warunki oddzielnie. |
+| DS8 | Przeciwne siły tworzą parę, ale odjęto ich momenty bez przyjęcia znaku. | Ustalić znak z geometrii każdej siły. |
+| DS9 | Zmieniono punkt odniesienia dla jednej siły i zachowano poprzedni moment. | Przeliczyć zgodnie z nowym odniesieniem. |
+| DS10 | Moment 2 N·m zapisano jako zużycie 2 J energii. | Rozróżnić wielkości mimo zgodności wymiarów jednostek. |
+| DS11 | Model idealny uznano za pomiar rzeczywistej stawowej reakcji podporowej. | Nie przenosić wyniku na ciało ani decyzję kliniczną. |
+| DS12 | Nieznaną drugą siłę w raporcie uznano za zerową. | Jawnie odnotować brak danych. |
+
+### Stacja C2. Samoocena ograniczeń
+
+Zapisz w dwóch zdaniach, dlaczego oba warunki równowagi trzeba sprawdzić, oraz wskaż odmienny skutek zmiany osi dla pojedynczej siły i idealnej pary. Oceń wyłącznie poprawność rachunku, oznaczenie jednostek i granice modelu. Nie budujemy układu fizycznego ani nie wykonujemy prób. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. OpenStax. [University Physics Volume 1, 10.6 Torque](https://openstax.org/books/university-physics-volume-1/pages/10-6-torque), EN.
 2. OpenStax. [Anatomy and Physiology 2e, 11.1 Lever systems](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems), EN, podręcznik CC BY-NC-SA 4.0, odsyłacz bez reprodukcji.
 3. OpenStax. [University Physics Volume 1, 12.1 Conditions for Static Equilibrium](https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium), EN.
+
+4. [Engineering Statics, Couples](https://engineeringstatics.org/Chapter_04-couples.html), EN, wyjaśnienie idealnej pary sił; odsyłacz bez reprodukcji.
+5. NIST. [The International System of Units, SP 330, Section 2](https://www.nist.gov/pml/special-publication-330/sp-330-section-2), EN, jednostka momentu i energii. Odczyt 28.12.2026.
 
 Odczyt 28.12.2026. Źródła jako odsyłacze, rycina i przykłady własne. Cel 2500–3500 słów, niezależna recenzja i renderowanie Moodle otwarte.
