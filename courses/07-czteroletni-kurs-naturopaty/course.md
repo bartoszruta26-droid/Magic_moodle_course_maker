@@ -67,6 +67,7 @@
   - [16.1. Aseptyka, antyseptyka i sterylizacja – praktyczna kontrola bezpieczeństwa](16_1_aseptyka_antyseptyka_i_sterylizacja.md) – opracowanie praktyczne do recenzji.
 - **Moduł 17:** Pierwsza pomoc i podstawy ratownictwa medycznego
   - [17.1. Pierwsza pomoc i podstawy ratownictwa medycznego – przygotowanie do działania i symulacja](17_1_pierwsza_pomoc_i_podstawy_ratownictwa_medycznego.md) – opracowanie praktyczne do recenzji.
+  - [H5P — cztery pola omówienia symulacji](h5p/17_01_cztery_pola_omowienia.h5p) — do pilotażu Moodle.
 - **Moduł 18:** Medyczna pielęgnacja człowieka
   - [18.1. Medyczna pielęgnacja człowieka – warsztat bezpiecznej pomocy w codziennej higienie](18_1_medyczna_pielegnacja_czlowieka.md) – opracowanie praktyczne do recenzji.
 - **Moduł 19:** Opieka medyczna i czynności opiekuńczo-medyczne

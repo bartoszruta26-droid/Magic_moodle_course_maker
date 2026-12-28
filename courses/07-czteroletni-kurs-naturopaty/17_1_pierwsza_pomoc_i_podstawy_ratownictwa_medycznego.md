@@ -95,6 +95,27 @@ Każdy z sześciu obszarów otrzymuje od 0 do 2 punktów: bezpieczeństwo miejsc
 
 Błąd krytyczny oznacza m.in. świadome wejście w niebezpieczną strefę, opóźnianie alarmu w sytuacji zagrożenia życia, uznanie oddechu agonalnego za prawidłowy i zaniechanie resuscytacji w scenariuszu zatrzymania krążenia lub kontakt z fantomem podczas symulowanego wyładowania AED. Po błędzie uczestnik otrzymuje instruktaż i ponownie wykonuje odmienny przypadek, nie tylko recytuje wyuczoną odpowiedź. Ankieta po zajęciach sprawdza, czy potrafi również wskazać działania poza własnym zakresem kompetencji. Zgodnie z ERC nauczanie obejmuje ćwiczenie, informację zwrotną i omówienie, a nie jedynie samodzielną lekturę [4].
 
+## 8. Pracownia C. Konstruktywne omówienie po symulacji
+
+W [zasadach prowadzenia kursów ERC](https://www.erc.edu/education/for-professionals/course-rules/) podkreślono znaczenie przygotowania instruktorskiego, informacji zwrotnej i wzajemnego szacunku [7]. W kursie naturopatii samo przeczytanie algorytmu lub uzyskanie wyniku w aplikacji nie dowodzi umiejętności ratowniczej. Po symulacji prowadzący rozdziela to, co zostało zaobserwowane, od interpretacji zachowania, a następnie omawia kolejny cel nauki. W tej stacji używamy wyłącznie fikcyjnych zapisów omówienia; bez telefonowania na numery alarmowe, ćwiczeń na ludziach i obsługi prawdziwego sprzętu.
+
+### Stacja C1. Karty obserwacji i informacji zwrotnej
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PR17-1 | Obserwator wpisał „nieodpowiedzialny uczestnik” zamiast opisu działania. | Opisać konkretne obserwowane zdarzenie i możliwy cel szkoleniowy. |
+| PR17-2 | Zegar ćwiczenia nie był uruchomiony, wpisano dokładny czas. | Oznaczyć brak wiarygodnego pomiaru; nie zgadywać. |
+| PR17-3 | Dwie relacje dotyczące tej samej chwili są niezgodne. | Zachować obie z metryką i wyjaśnić zakres różnicy. |
+| PR17-4 | Wynik quizu nazwano potwierdzeniem praktycznej sprawności. | Odróżnić wiedzę od umiejętności sprawdzanej podczas szkolenia. |
+| PR17-5 | Uczestnika skrytykowano publicznie za potrzebę kolejnej instrukcji. | Zapewnić rzeczową informację zwrotną bez poniżania; uzgodnić cel powtórki. |
+| PR17-6 | Zespół zapisał pomysł usprawnienia, ale uznał go za wdrożony. | Rozdzielić propozycję, odpowiedzialność i potwierdzoną realizację. |
+
+### Stacja C2. Rachunek i granice oceny
+
+W fikcyjnym modelu 12 kart omówienia, dziewięć opisuje konkretną obserwację, osiem podaje kolejny cel nauki, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To kompletność materiału dydaktycznego, a nie szansa przeżycia człowieka ani wskaźnik skuteczności resuscytacji.
+
+[Pracownia H5P](h5p/17_01_cztery_pola_omowienia.h5p) łączy klikalne cztery pola, wybór etapów i trzy pytania wraz z rzeczową informacją zwrotną. Alternatywa tekstowa: tabela C1. [Rejestr multimediów](media/17_01_rejestr.md). Pakiet nie zastępuje zajęć z instruktorem ani nie nadaje uprawnień; renderowanie i pilotaż Moodle pozostają otwarte. W realnym zagrożeniu życia należy niezwłocznie wezwać 112/999.
+
 ## Bibliografia
 
 1. European Resuscitation Council. Guidelines 2025 [Internet]. 2025 [dostęp 24.12.2026]. https://www.erc.edu/science-research/guidelines/guidelines-2025
@@ -103,5 +124,7 @@ Błąd krytyczny oznacza m.in. świadome wejście w niebezpieczną strefę, opó
 4. European Resuscitation Council. European Resuscitation Council Guidelines 2025 Education for Resuscitation. Resuscitation [Internet]. 2025 [dostęp 24.12.2026]. https://www.sciencedirect.com/science/article/pii/S0300957225002515
 5. Ministerstwo Zdrowia. Sposób postępowania na miejscu zdarzenia [Internet]. [dostęp 24.12.2026]. https://www.gov.pl/web/zdrowie/sposob-postepowania-na-miejscu-zdarzenia
 6. Ministerstwo Zdrowia. Pierwsza pomoc [Internet]. [dostęp 24.12.2026]. https://www.gov.pl/web/zdrowie/pierwsza-pomoc
+
+7. European Resuscitation Council. [Course Rules](https://www.erc.edu/education/for-professionals/course-rules/), EN, oraz [Guidelines 2025 – Education for resuscitation](https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-English/), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 **Bramka jakości:** sprawdzenie przez instruktora zgodności z aktualnym algorytmem ERC/Polskiej Rady Resuscytacji, przygotowanie scenariuszy i fantomów, niezależna recenzja oraz próba importu do Moodle pozostają do wykonania. Nie przeprowadzono zajęć z rzeczywistymi pacjentami.
