@@ -887,6 +887,21 @@ Najważniejsze zasady:
 9. Wynik niediagnostyczny nie jest wynikiem prawidłowym.
 10. Nie opóźniać pilnego postępowania w udarze ani ostrym niedokrwieniu kończyny.
 
+## 22a. Pracownia dokumentacyjna: wersja kryteriów a porównanie wyniku
+
+IAC w aktualizacji z listopada 2023 r. dla akredytowanych laboratoriów naczyniowych przypomina o zmienności kryteriów oceny zwężenia tętnicy szyjnej wewnętrznej (ICA). W zaleceniu uwzględnia się również stosunek prędkości skurczowych ICA/CCA oraz obraz blaszki i inne cechy zwężenia. Nie należy stosować wybranego pojedynczego progu jako automatycznego rozpoznania. Dwie klasyfikacje mogą używać różnych standardów, dlatego różnica w opisie nie dowodzi sama w sobie progresji. Wymaga porównania jakości obrazu, segmentu, danych i stosowanej wersji kryteriów.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| D1 | ICA 180 cm/s, CCA 90 cm/s. | Iloraz 2,0. Wymaga kontekstu obrazu i standardu. |
+| D2 | ICA 180 cm/s, CCA 60 cm/s. | Iloraz 3,0; identyczny licznik nie oznacza identycznego ilorazu. |
+| D3 | Brak prędkości CCA. | Iloraz nieobliczalny; nie zastępować wartości zerem. |
+| D4 | W dwóch raportach różnią się kryteria klasyfikacji. | Ustalić ich wersje i porównywalność danych. |
+| D5 | Raport zawiera jedynie iloraz bez opisania segmentu. | Wskazać lukę w dokumentacji, nie przenosić kryteriów do innych naczyń. |
+| D6 | W scenariuszu pojawia się nagły deficyt neurologiczny. | W realnym przypadku natychmiast wezwać właściwą pomoc 112/999; nie odraczać pomocy dla obliczeń. |
+
+Z 12 modelowych raportów osiem ma pełną identyfikację segmentu, sześć podaje wersję kryteriów, cztery oba warunki. Oba: 33,3%; co najmniej jedno: 83,3%. To kompletność dokumentacji, nie dokładność rozpoznania. Analiza dotyczy wyłącznie fikcyjnych danych, bez wykonywania badania lub kwalifikowania rzeczywistej osoby. [H5P: cztery pola raportu Dopplera](h5p/05_03_cztery_pola_opisu_doppler.h5p): hotspoty, cztery wybierane obrazy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Pakiet content-only; render i import Moodle otwarte.
+
 ## 23. Bibliografia i źródła do dalszej nauki
 
 1. American Institute of Ultrasound in Medicine. AIUM Practice Parameter for the Performance of Peripheral Arterial Ultrasound Using Color and Spectral Doppler, 2025 Revision. Journal of Ultrasound in Medicine. 2026. [https://doi.org/10.1002/jum.70248](https://doi.org/10.1002/jum.70248)
@@ -905,6 +920,8 @@ Najważniejsze zasady:
 14. European Federation of Societies for Ultrasound in Medicine and Biology. EFSUMB Course Book: Doppler ultrasound principles and knobology. [https://efsumb.org/](https://efsumb.org/)
 15. Society for Vascular Ultrasound. Practice guidelines and resources for vascular ultrasound. [https://www.svu.org/](https://www.svu.org/)
 16. American Institute of Ultrasound in Medicine. Medical Ultrasound Safety and ALARA resources. [https://www.aium.org/resources/official-statements](https://www.aium.org/resources/official-statements)
+
+17. IAC Vascular Testing. [Updated Recommendations for Carotid Stenosis Interpretation Criteria](https://intersocietal.org/document/carotid-stenosis-interpretation-criteria/), 01.11.2023, EN; odsyłacz do źródła, sprawdzony 28.12.2026.
 
 **Uwaga bibliograficzna:** kryteria prędkości i klasyfikacji zwężeń należy sprawdzać w aktualnej wersji standardu stosowanego w konkretnej pracowni. Publikacje dotyczące tętnic szyjnych, nerkowych i obwodowych nie są wzajemnie zamienne. Progi walidowane dla jednego segmentu, populacji lub aparatu nie powinny być bezrefleksyjnie przenoszone do innego badania.
 
