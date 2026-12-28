@@ -745,8 +745,8 @@ flowchart TD
     A["Pacjent zgłasza zaburzenie czucia twarzy lub tułowia"] --> B["Ocena początku, dynamiki i objawów towarzyszących"]
     B --> C{"Czy występują czerwone flagi?"}
     C -->|Tak| D["Przerwij planowe badanie"]
-    D --> E["Ocena bezpieczeństwa i podstawowych parametrów"]
-    E --> F["Pilne skierowanie / wezwanie zespołu ratunkowego"]
+    D --> F["Pilne skierowanie / wezwanie zespołu ratunkowego"]
+    F --> E["Ocena przez zespol w ramach pomocy, bez opozniania wezwania"]
     F --> G["Dokumentacja czasu, objawów i przekazania"]
     C -->|Nie| H["Badanie ukierunkowane i porównawcze"]
     H --> I["Mapowanie modalności i stron"]
@@ -948,11 +948,13 @@ Nie należy wpisywać wyniku badania okolicy siodłowej, jeżeli badanie nie zos
 
 ## 16. Stacje OSCE – ocena umiejętności praktycznych
 
+Wszystkie stacje w tym kursie są analizą fikcyjnej dokumentacji, nie badaniem ludzi. Listy kontrolne opisują elementy oceny wymagającej właściwych kwalifikacji; w pracowni uczestnik tylko weryfikuje je na kartach.
+
 ### Stacja 1. Badanie czucia w obszarach V1, V2 i V3
 
 **Czas:** 7 minut.
 
-**Zadanie:** Przeprowadź porównawcze badanie dotyku lekkiego na twarzy i opisz ewentualną asymetrię.
+**Zadanie:** Na fikcyjnych zapisach porównaj opis dotyku lekkiego na twarzy i możliwej asymetrii; nie wykonuj badania na osobie.
 
 **Lista kontrolna:**
 - przedstawia się i wyjaśnia cel;
@@ -971,7 +973,7 @@ Nie należy wpisywać wyniku badania okolicy siodłowej, jeżeli badanie nie zos
 
 **Czas:** 8 minut.
 
-**Zadanie:** Oceń czucie dotyku i bólu na przedniej oraz bocznej powierzchni tułowia, określając orientacyjną granicę zaburzenia.
+**Zadanie:** Na fikcyjnych mapach opisz zakres danych dotyczących czucia dotyku i bólu na powierzchni tułowia oraz ograniczenia oznaczonej granicy. Nie stosuj bodźców na osobach.
 
 **Lista kontrolna:**
 - ustala pytanie kliniczne;
@@ -1024,8 +1026,25 @@ Nie należy wpisywać wyniku badania okolicy siodłowej, jeżeli badanie nie zos
 
 ---
 
+### Stacja 5. Granice zapisu: pilność i klasyfikacja
+
+[NICE NG127, zalecenia dla dorosłych][18] nakazuje uwzględnić pilną ocenę nagłych jednostronnych przemijających zaburzeń czucia w kontekście udaru lub TIA, a w określonym obrazie ostrego bólu lędźwiowego i nowych zaburzeń zwieraczowych albo czucia krocza natychmiastową ocenę w kierunku zespołu ogona końskiego. Ustąpienie objawu nie stanowi dowodu, że nie ma zagrożenia. Formalny arkusz [ASIA ISNCSCI 2026][19] służy klasyfikacji neurologicznej urazu rdzenia; nie jest to prosta mapa każdego zaburzenia czucia twarzy czy tułowia. Arkusz ma licencję CC BY-NC-ND 4.0, dlatego umieszczamy wyłącznie odsyłacz. Nie kopiujemy jego pól, nie klasyfikujemy rzeczywistych urazów i nie wykonujemy prób intymnych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| CT1 | Nagłe jednostronne drętwienie ustąpiło. | Nie bagatelizować; właściwa pilna ocena. |
+| CT2 | Brak danych z jednej okolicy zapisano jako prawidłowe czucie. | Zachować status nieoceniony. |
+| CT3 | Granicę na jednej mapie nazwano formalnym poziomem neurologicznym urazu. | Rozdzielić opis i klasyfikację. |
+| CT4 | W opisie pomylono stronę twarzy i tułowia. | Oznaczyć rozbieżność, jej źródło. |
+| CT5 | Odmowę badania intymnego uznano za brak objawów. | Uszanować granicę, nie opóźniać właściwej pomocy. |
+| CT6 | W scenariuszu nowe objawy alarmowe pojawiają się w trakcie mapowania. | Natychmiast przerwać planowe zajęcia i uruchomić pomoc 112/999 w rzeczywistym zagrożeniu. |
+
+[H5P — cztery pola bezpiecznego odczytu](h5p/05_07_cztery_pola_opisu_czucia.h5p) zawiera autorską numerowaną mapę, cztery wybierane etapy, GIF 3,2 s bez zapętlenia i trzy decyzje z indywidualnym objaśnieniem. Szablon kursowy; tabela stanowi alternatywę tekstową. Nie jest to arkusz ISNCSCI. Weryfikacja odtwarzacza, dostępności i recenzja kliniczna pozostają otwarte.
+
+
 ## 17. Algorytm interpretacji klinicznej
 
+0. Najpierw ustal pilność i dynamikę. W razie nagłego zagrożenia nie wykonuj planowego badania; niezwłocznie uruchom właściwą pomoc. Dalsza lista dotyczy sytuacji bez alarmu i pracy właściwego zespołu.
 1. Ustal, czy zaburzenie obejmuje twarz, tułów, kończyny, okolicę siodłową czy kilka obszarów.
 2. Określ, czy rozkład jest jednostronny, obustronny, skrzyżowany, dermatomalny, nerwowy, połowiczy czy poziomowy.
 3. Rozdziel modalności: dotyk, ból, temperatura, wibracja i propriocepcja.
@@ -1246,6 +1265,9 @@ D. Zastąpić badanie ostrym bodźcem bez zgody
 
 17. National Library of Medicine. International Standards for Neurological Classification of Spinal Cord Injury – opis narzędzia i zasoby danych.  
     https://www.nih.gov/node/20236
+
+18. NICE. [NG127, Recommendations for adults aged over 16](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), EN, odczyt 28.12.2026.
+19. ASIA/ISCoS. [ISNCSCI Worksheet, 9th edition 2026](https://asia-spinalinjury.org/wp-content/uploads/2026/07/ASIA-ISCOS-Worksheet-Both-Sides_11_2026.pdf), EN, CC BY-NC-ND 4.0; odsyłacz do oficjalnego arkusza, bez reprodukcji; odczyt 28.12.2026.
 
 ### Materiały do nauki obrazowej i praktycznej
 
