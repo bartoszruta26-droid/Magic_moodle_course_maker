@@ -144,6 +144,27 @@ Rondas i wsp. [11] w przekrojowej analizie CHECK badali 1982 biodra u uczestnik�
 
 Na osobnej, fikcyjnej tablicy z kodami X i Y odsetki dwóch grup wynoszą 12/60 i 6/60. Odsetki: 20% i 10%; ich iloraz wynosi 2, natomiast iloraz szans to (12/48)/(6/54) = 2,25. Nie są to dane medyczne ani odtworzenie modelu CHECK. Uczestnik definiuje obie miary i wyjaśnia, dlaczego wynik modelu badawczego wymaga metryki metody. Nie wykonujemy badań, nie oceniamy bólu rzeczywistych osób, nie ustalamy decyzji o obrazowaniu. H5P pozostaje powiązany.
 
+## 11. Pracownia I. Model prognostyczny, rozróżnianie i kalibracja
+
+Runhaar i współpracownicy [12] wykorzystali dane CHECK dla 543 uczestników i 735 objawowych bioder. W kolejnym opracowaniu tej kohorty [13] analizowano zmiany obserwowane w pierwszych dwóch latach i ich związek z oceną klinicznie istotnej choroby zwyrodnieniowej po 5–10 latach. Model dotyczący zmian z pierwszych dwóch lat uzyskał AUC 0,70 przy wyniku opartym na ocenie danych klinicznych oraz 0,66 przy wyniku opartym na ocenie danych klinicznych i radiologicznych. Nie są to dwa niezależne badania na odrębnych populacjach; należy uwzględnić wspólny zbiór uczestników i odmienny sposób określenia wyniku. Nie przeliczamy AUC na procent prawidłowych rozpoznań u konkretnych osób.
+
+AUC opisuje zdolność uporządkowania przypadków według wartości modelu: przy typowej interpretacji ROC, jak często losowo wybrany przypadek z wynikiem dodatnim zostanie oceniony wyżej niż losowo wybrany przypadek z wynikiem ujemnym, z odpowiednią regułą remisów. Nie opisuje bezpośrednio kalibracji, czyli zgodności przewidywanych prawdopodobieństw z obserwowanymi częstościami. Nie wyznacza wskazania do obrazowania ani leczenia. Model wymaga odpowiedniej walidacji przed wykorzystaniem poza populacją źródłową.
+
+### Stacja I1. Sześć kart krytycznej lektury
+
+| Karta | Materiał źródłowy lub modelowy | Rozwiązanie |
+|---|---|---|
+| B37 | W analizie jest 735 bioder u 543 osób. | Odróżnić jednostkę obserwacji od liczby ludzi i uwzględnić zależność stron. |
+| B38 | AUC 0,70 nazwano 70-procentową szansą choroby. | To miara rozróżniania wyników, nie prawdopodobieństwo indywidualne. |
+| B39 | Wartość 0,66 pochodzi z innej definicji wyniku. | Nie przedstawiać różnicy 0,04 jako dowodu wyższości bez właściwej analizy porównawczej. |
+| B40 | Dwa artykuły opisano jako dwie niezależne kohorty. | Uwzględnić wspólne dane CHECK i nakładanie próby. |
+| B41 | Dobra dyskryminacja modelu uznana za dobrą kalibrację. | Oddzielnie oceniać zgodność prawdopodobieństw z obserwacjami. |
+| B42 | Wniosek modelu bez sprawdzenia zastosowano w innej placówce. | Wymagać oceny zewnętrznej trafności i zakresu; nie orzekać indywidualnie. |
+
+### Stacja I2. Abstrakcyjna ilustracja kalibracji
+
+W dwóch wymyślonych zbiorach 20 rekordów przypisano średnią przewidywaną wartość 0,4; zdarzenie zanotowano odpowiednio 8 i 12 razy. Częstości wynoszą 40% i 60%; różnica względem średniej predykcji to 0 i +20 punktów procentowych. Nie wystarcza to do globalnej oceny kalibracji, nie pozwala obliczyć AUC bez indywidualnych wyników i nie opisuje rzeczywistej choroby. Kursant zapisuje populację, jednostkę, definicję wyniku, rodzaj walidacji i niewiadome. Punktacja po dwa za pięć pól (10 pkt). Bez obliczania ryzyka osób, wykonywania badań, prowokacji dolegliwości lub decyzji klinicznych. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. OpenStax. [Anatomy and Physiology 2e, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints), EN; CC BY-NC-SA, odsyłacz bez reprodukcji ilustracji.
@@ -163,4 +184,7 @@ Na osobnej, fikcyjnej tablicy z kodami X i Y odsetki dwóch grup wynoszą 12/60 
 
 11. Rondas GAM, Macri EM, Oei EHG i wsp. Association between hip pain and radiographic hip osteoarthritis in primary care: the CHECK cohort. Br J Gen Pract. 2022. doi:10.3399/BJGP.2021.0547. [PMID 36127152](https://pubmed.ncbi.nlm.nih.gov/36127152/), EN, odczyt 28.12.2026; odsyłacz do badania pierwotnego bez reprodukcji tabel i obrazów.
 
-Źródła odczytano 28.12.2026. Cel 2500–3500 słów; niezależna recenzja kliniczna i test Moodle pozostają otwarte.
+12. Runhaar J, Özbulut Ö, Kloppenburg M i wsp. Diagnostic criteria for early hip osteoarthritis: first steps, based on the CHECK study. Rheumatology (Oxford). 2021;60:5158–5164. doi:10.1093/rheumatology/keab111. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC8566292/), EN.
+13. [Two-year clinical follow-up enhances the diagnosis of early-stage hip osteoarthritis: data from CHECK cohort](https://rmdopen.bmj.com/content/10/2/e004208). RMD Open. 2024;10:e004208. EN, wyniki dwóch definicji oceny, odczyt 29.12.2026; odsyłacze bez reprodukcji tabel i formularzy.
+
+Źródła odczytano 29.12.2026. Cel 2500–3500 słów; niezależna recenzja kliniczna i test Moodle pozostają otwarte.

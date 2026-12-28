@@ -17,3 +17,5 @@ Odczyt 28.12.2026.
 - [van Berkel i wsp., 2022, CHECK](https://pubmed.ncbi.nlm.nih.gov/35365995/), EN; stacje G1–G2: trend i wahania, odrębne miary oraz ograniczenia obserwacji. Odczyt 28.12.2026, odsyłacz bez reprodukcji formularzy.
 
 - [Rondas i wsp., 2022](https://pubmed.ncbi.nlm.nih.gov/36127152/), EN, stacje H1–H2: miary przekrojowe, odsetek i iloraz szans. Odczyt 28.12.2026; odsyłacz bez reprodukcji materiału klinicznego.
+
+- [Runhaar i wsp., 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8566292/) oraz [CHECK, obserwacja dwuletnia, RMD Open 2024](https://rmdopen.bmj.com/content/10/2/e004208), EN; stacje I1–I2: zakres AUC, odrębność kalibracji, współdzielona kohorta. Odczyt 29.12.2026, odsyłacze bez reprodukcji tabel i formularzy.
