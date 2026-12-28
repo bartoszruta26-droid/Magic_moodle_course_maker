@@ -77,6 +77,8 @@
 - Rola anamnezy w diagnostyce
 - Wpływ dokładności wywiadu na trafność rozpoznania
 
+[Teoria 2.1](modul-02/02-01/rozdzial.md) · [Praktyka](modul-02/02-01/praktyka.md) · [Karta prowadzącego](modul-02/02-01/prowadzacy.md) · [Multimedia i H5P](modul-02/02-01/media.md)
+
 ### 2.2. Przygotowanie do wywiadu
 
 - Organizacja przestrzeni do rozmowy
