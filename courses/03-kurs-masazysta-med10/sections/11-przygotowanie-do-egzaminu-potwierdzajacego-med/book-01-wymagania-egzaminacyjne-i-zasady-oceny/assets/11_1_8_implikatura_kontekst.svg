@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img" aria-labelledby="t d">
+<title id="t">Pytanie, treść, sugestia i dopowiedzenie</title>
+<desc id="d">P oznacza pytanie o komplet, T treść A ma znak K, I możliwą sugestię o B, U dopowiedzenie o B lub sprzeczne o A. Kontekst nie jest treścią twierdzenia.</desc>
+<rect width="840" height="420" fill="#edf2f7"/>
+<text x="32" y="40" font-family="sans-serif" font-size="24" font-weight="bold" fill="#152b41">Cztery pola rzetelnej odpowiedzi</text>
+<g font-family="sans-serif" fill="#152b41" font-size="20">
+<rect x="32" y="66" width="360" height="135" rx="12" fill="#dbeafe" stroke="#355f8b" stroke-width="2"/>
+<text x="52" y="99" font-weight="bold">P · Podane pytanie</text>
+<text x="52" y="138">Czy A i B mają znak K?</text>
+<text x="52" y="168">Ustal zakres</text>
+<rect x="448" y="66" width="360" height="135" rx="12" fill="#fff1d1" stroke="#8c6127" stroke-width="2"/>
+<text x="468" y="99" font-weight="bold">T · Treść twierdzenia</text>
+<text x="468" y="138">A ma znak K</text>
+<text x="468" y="168">Nie opisuje B</text>
+<rect x="32" y="222" width="360" height="135" rx="12" fill="#dff4e3" stroke="#386245" stroke-width="2"/>
+<text x="52" y="255" font-weight="bold">I · Możliwy wniosek</text>
+<text x="52" y="294">Czy B nie ma znaku K?</text>
+<text x="52" y="324">Sugestia, nie przesądzony fakt</text>
+<rect x="448" y="222" width="360" height="135" rx="12" fill="#eae4fa" stroke="#685585" stroke-width="2"/>
+<text x="468" y="255" font-weight="bold">U · Dopowiedzenie</text>
+<text x="468" y="294">B też ma K — zgodne z T</text>
+<text x="468" y="324">A nie ma K — przeczy T</text>
+</g>
+<text x="32" y="393" font-family="sans-serif" font-size="18" fill="#152b41">Autorski papierowy model języka · nie ocena osoby ani egzamin</text>
+</svg>
