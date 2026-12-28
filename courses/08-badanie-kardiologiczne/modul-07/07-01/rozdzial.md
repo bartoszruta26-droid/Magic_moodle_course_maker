@@ -31,11 +31,22 @@ flowchart TD
 
 Alternatywa: potrzeba osoby, wspólny cel, określona rola, przekaz i potwierdzenie; odrębnie zachowujemy informacje nieustalone.
  
+## 3. Wzajemne wsparcie bez przekraczania zakresu kompetencji
+
+[AHRQ TeamSTEPPS – Task Assistance][3] przedstawia pomoc między członkami zespołu jako odpowiedź na rozpoznaną potrzebę i wspólne uzgodnienie, kto wykona konkretną pracę. Pomoc organizacyjna nie jest automatycznie zgodą na przejęcie zadania klinicznego. W przypadku przeciążenia zespołu właściwy koordynator powinien uwzględnić rzeczywiste kwalifikacje, bezpieczeństwo oraz aktualny stan osoby. [AHRQ – Two-Challenge Rule][4] opisuje sposób ponowienia uzasadnionej obawy o bezpieczeństwo i jej eskalacji, jeśli problem pozostaje nierozwiązany. Model ten nie jest podstawą polskich uprawnień, nie zastępuje odpowiedniej procedury placówki i nie ustanawia obowiązkowego czekania na dwie odpowiedzi w rzeczywistym stanie nagłym.
+
+W fikcyjnych scenariuszach odróżniamy propozycję pomocy, przyjęcie odpowiedzialności, rzeczywiste wykonanie i potwierdzony rezultat. Zespół nie uznaje samego zapisu adresata za potwierdzenie podjęcia pracy, a zgłoszenie problemu nie powinno być utożsamiane z brakiem lojalności. Przy zagrożeniu życia konieczna jest niezwłoczna pomoc, bez czekania na rozstrzygnięcie rutynowych ról.
+
 ## Źródła
 
 1. AHRQ. [TeamSTEPPS: Team Leadership, Defining a Team][1], EN.
 2. AHRQ. [Sharing the Care Plan: Brief][2], EN.
 [1]: https://www.ahrq.gov/teamstepps-program/curriculum/team/tools/index.html
 [2]: https://www.ahrq.gov/teamstepps-program/curriculum/team/tools/briefs.html
+
+3. AHRQ. [Task Assistance][3], EN.
+4. AHRQ. [Two-Challenge Rule][4], EN.
+[3]: https://www.ahrq.gov/teamstepps-program/curriculum/mutual/tools/task.html
+[4]: https://www.ahrq.gov/teamstepps-program/curriculum/mutual/tools/rule.html
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; recenzja i Moodle otwarte.

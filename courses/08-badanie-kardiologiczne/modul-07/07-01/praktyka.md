@@ -20,3 +20,20 @@ Fikcyjny zespół dostał trzy karty: wynik badania bez interpretacji, prośbę 
 ## Stacja C. Rachunek dokumentacji
 
 W 16 kartach 12 określa rolę, 10 status, 8 oba pola. Oba: 50%; co najmniej jedno: 87,5%; dwie bez żadnego. To audyt dokumentów, nie ocena kompetencji rzeczywistych osób lub skuteczności opieki.
+
+## Stacja D. Pomoc w zespole i potwierdzenie odpowiedzialności
+
+Fikcyjny zespół ma oczekujące zadanie organizacyjne, niepotwierdzoną decyzję kliniczną i trudność w uzyskaniu odpowiedzi od właściwego członka zespołu. Uczestnik proponuje komunikat dotyczący tylko tego, co należy do jego modelowej roli. Przykład: „Mogę uzupełnić brakujące metryki zgłoszenia. Decyzję kliniczną pozostawiam osobie uprawnionej. Czy potwierdzasz przejęcie odpowiedzialności za jej ocenę?”. Nie przydzielamy rzeczywistych zadań, nie kontaktujemy się z placówką.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ZK7 | Pomoc przy organizacji dokumentów uznano za przejęcie interpretacji klinicznej. | Rozdzielić oba zadania i ich odpowiedzialność. |
+| ZK8 | Propozycję pomocy wpisano jako wykonanie zadania. | Zachować odrębne statusy. |
+| ZK9 | Osoba zgłasza ryzyko, lecz jej informację ignoruje się z powodu pozycji w zespole. | Wskazać właściwą eskalację i potrzebę odpowiedzi. |
+| ZK10 | Brak kadry uznano za podstawę przekroczenia kwalifikacji. | Nie realizować; przekazać odpowiedzialnemu zespołowi. |
+| ZK11 | W modelu właściciel zadania nie potwierdził przyjęcia. | Nie deklarować przejęcia; uzgodnić bezpieczny dalszy krok. |
+| ZK12 | Karta opisuje faktyczne ciężkie nagłe pogorszenie. | Natychmiastowa właściwa pomoc; nie czekać na dwóch odbiorców komunikatu. |
+
+## Stacja E. Statusy zadań
+
+W fikcyjnym planie zaproponowano 15 zadań, przyjęto 11, zweryfikowano wykonanie 8. Osiem na jedenaście to około 72,7% przyjętych zadań; osiem na piętnaście to około 53,3% propozycji. Trzy przyjęte pozostają niepotwierdzone. Są to dane o modelowych statusach, nie ocena jakości klinicznej zespołu.
