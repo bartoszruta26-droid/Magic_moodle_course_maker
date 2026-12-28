@@ -123,6 +123,27 @@ W fikcyjnym modelu zespół endokrynologiczny, poradnia specjalizująca się w z
 
 W 16 syntetycznych kartach 12 określa odpowiedzialny zespół, 11 odnotowuje uzgodniony kontakt, osiem oba pola. Co najmniej jedno: 15/16; oba: 50%; żadnego: 1/16. To miernik kompletności zapisów, nie efekt zdrowotny. Oceniający sprawdza poprawne rozdzielenie roli, przekazu i odpowiedzialności. Nie uzależniamy oceny dydaktycznej od ujawnienia osobistej historii. Dotychczasowy H5P pozostaje powiązany.
 
+## 6c. Pracownia F. Rozmowa uwzględniająca doświadczenie i potrzeby osoby
+
+NICE NG69 [2] (1.1.1–1.1.5) przypomina o stygmatyzacji i poczuciu wstydu, które mogą utrudniać rozmowę o zaburzeniu odżywiania. W pracy właściwego zespołu ważna jest również wrażliwość na krzywdzenie, prześladowanie lub zaniedbanie oraz na to, że bliscy mogą odczuwać nieuzasadnione poczucie odpowiedzialności. Nie przypisuje się winy rodzinie na podstawie samego rozpoznania. Zgłoszenie krzywdy wymaga odpowiedniej ochrony i postępowania przez kompetentne osoby, nie publicznej dyskusji w grupie. W NICE NG197 [8], 1.2.5–1.2.6 i 1.2.9–1.2.14, wspólne podejmowanie decyzji obejmuje dostosowanie formy informacji, wsparcie osoby w wyrażeniu potrzeb oraz uzgodnienie kolejnego kontaktu. Nie zastępuje ono profesjonalnej oceny sytuacji zagrożenia.
+
+### Stacja F1. Zaproszenie do rozmowy
+
+Uczestnik wybiera spośród neutralnych sformułowań, np. „Co ułatwiłoby Ci rozmowę z zespołem?” albo „Czy wolisz otrzymać te informacje na piśmie?”. W fikcyjnym modelu osoba może poprosić o czas, dostępny format informacji lub towarzystwo zaufanej osoby, zgodnie z jej wyborem i właściwymi zasadami opieki. Zamiast domagać się osobistego wyznania, analizujemy jedynie karty.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| ZO19 | Bliski obwinia siebie za problem zdrowotny fikcyjnej osoby. | Nie przypisywać winy; wskazać możliwość wsparcia dla bliskich i dla osoby chorującej. |
+| ZO20 | Osoba woli czytać informacje spokojnie przed rozmową. | Zaproponować właściwy dostępny format; nie wymagać natychmiastowej odpowiedzi. |
+| ZO21 | Fikcyjna osoba zgłasza krzywdzące komentarze. | Uznawać doświadczenie, nie powtarzać obraźliwych treści; w razie zagrożenia zapewnić właściwą ochronę. |
+| ZO22 | Uczestnika przymuszono do ujawnienia osobistej historii. | Zapewnić możliwość równoważnego zadania na fikcyjnym materiale. |
+| ZO23 | W karcie odmowę rozmowy w grupie uznano za odmowę profesjonalnej pomocy. | Odróżnić preferencję formy kontaktu od decyzji dotyczącej opieki. |
+| ZO24 | W modelu uzgodniono termin, lecz nie odnotowano wybranego formatu informacji. | Rozpoznać lukę w organizacji komunikacji, nie wnioskować o jej skuteczności. |
+
+### Stacja F2. Wspierający komunikat
+
+W 20 fikcyjnych kartach 15 określa preferowany format informacji, 12 uzgodniony kontakt, dziewięć oba. Oba: 45%, co najmniej jedno: 18/20 = 90%, żadnego: 2/20. Nie jest to wskaźnik poprawy zdrowia ani skuteczności leczenia. Wybierz dwie karty i sformułuj krótką empatyczną odpowiedź oraz pytanie organizacyjne. Nie ustalamy planu leczenia, nie testujemy ludzi ani nie zbieramy danych; H5P pozostaje powiązany.
+
 ## 7. Bibliografia
 
 1. Endocrine Society. Functional hypothalamic amenorrhea clinical practice guideline. 2017. [Zalecenia](https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea).
@@ -134,5 +155,7 @@ W 16 syntetycznych kartach 12 określa odpowiedzialny zespół, 11 odnotowuje uz
 6. NIMH. [Eating Disorders: What You Need to Know](https://www.nimh.nih.gov/health/publications/eating-disorders), EN. NICE NG69 [2] ponownie odczytano 28.12.2026, w szczególności 1.2.1, 1.2.5 i 1.2.8–1.2.10. Odsyłacze bez reprodukcji dokumentów.
 
 7. NICE. [Eating disorders: quality statement 5, Coordinated care across services, QS175](https://www.nice.org.uk/guidance/QS175/chapter/quality-statement-5-coordinated-care-across-services), EN, odczyt 28.12.2026; brytyjski kontekst organizacyjny. NIMH [6] ponownie odczytano 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+8. NICE. [Shared decision making, NG197, 1.2.5–1.2.6, 1.2.9–1.2.14](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=10), EN; [NICE NG69, 1.1.1–1.1.5](https://www.nice.org.uk/guidance/ng69/resources/eating-disorders-re-cognition-and-treatment-pdf-1837582159813#page=6), EN. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów, w brytyjskim kontekście organizacyjnym.
 
 Źródła sprawdzono 24 i 28.12.2026. Przed publikacją wymagana recenzja endokrynologiczna i specjalisty zaburzeń odżywiania oraz próba importu Moodle. Następny temat: 10.6. Psychoterapia i interwencje psychologiczne.
