@@ -544,6 +544,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 ## Moduł 7. Ocena funkcji poznawczych i psychicznych
 
 ### 7.1. Świadomość i przytomność
+- [Rozdział 7.1](7_1_swiadomosc_i_przytomnosc.md) · [H5P: reakcja i świadomość](h5p/07_01_cztery_pola_reakcji_i_swiadomosci.h5p)
 - Czuwanie i reaktywność
 - Ilościowe i jakościowe zaburzenia świadomości
 - Senność, stupor i śpiączka

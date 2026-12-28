@@ -1292,7 +1292,9 @@ Należy opisać oczy, reakcję na bodźce, odpowiedzi ruchowe, cykl czuwania i o
 
 ---
 
-## 20. Scenariusze OSCE
+## 20. Scenariusze OSCE – analiza wyłącznie dokumentacyjna
+
+> W tym kursie stacje są pisemną analizą fikcyjnych opisów odpowiedzi i zapisów wykonanych przez kompetentny zespół. Nie badamy uczestników, nie wykonujemy bodźców, dotyku, prób ruchowych ani procedur; działania kliniczne wymienione w koncepcjach stacji nie są zadaniami do fizycznego wykonania. Nie przyznajemy kwalifikacji do badania.
 
 ### 20.1. Stacja 1 – ocena przytomności u pacjenta sennego
 
@@ -1339,7 +1341,7 @@ Należy opisać oczy, reakcję na bodźce, odpowiedzi ruchowe, cykl czuwania i o
 2. Ocena komponentu E.
 3. Oznaczenie komponentu V jako NT z podaniem przyczyny.
 4. Ocena komponentu M.
-5. Rezygnacja z sumowania, jeśli formularz nie pozwala na wiarygodną ocenę wszystkich komponentów.
+5. Nie podawać sumy, gdy choć jeden komponent jest NT; zachować ocenialne komponenty i przyczynę ograniczenia (zob. [Glasgow Coma Scale FAQ](https://www.glasgowcomascale.org/faq/)).
 6. Opisanie ograniczeń i przekazanie wyniku.
 
 **Błędy krytyczne:** wpisanie V1 z powodu intubacji; podanie sumy bez wyjaśnienia.
@@ -1474,6 +1476,8 @@ Wynik badania wskazuje kierunek diagnostyki, ale nie stanowi samodzielnego rozpo
 
 ## 24. Wskazówki dydaktyczne i organizacja ćwiczeń
 
+Wszystkie poniższe zadania ograniczamy do analizy przygotowanych fikcyjnych zapisów, bez jakiejkolwiek stymulacji lub oceny osób.
+
 ### 24.1. Ćwiczenie obserwacji
 
 Uczestnicy powinni nauczyć się opisywać zachowanie bez natychmiastowego nadawania mu etykiety. Zamiast „pacjent nieprzytomny” należy zapisać: „oczy zamknięte, brak reakcji na głos, po delikatnym bodźcu dotykowym otwiera oczy na kilka sekund, nie wykonuje poleceń”.
@@ -1484,11 +1488,35 @@ Warto ćwiczyć osobno każdy komponent, a następnie sumowanie tylko wtedy, gdy
 
 ### 24.3. Ćwiczenie komunikacji alternatywnej
 
-Należy przećwiczyć ustalanie sygnału „tak/nie”, komunikację przez mruganie i ruchy gałek ocznych. Trzeba sprawdzić, czy odpowiedzi są powtarzalne i czy pacjent nie odpowiada automatycznie na każde pytanie.
+Na fikcyjnych zapisach analizujemy, czy opisane odpowiedzi były powtarzalne, a także czy odnotowano warunki komunikacji. Nie przeprowadzamy rzeczywistych prób kontaktu.
 
 ### 24.4. Ćwiczenie rozpoznawania czerwonych flag
 
 W scenariuszach symulacyjnych należy oceniać nie tylko poprawność badania, ale również moment, w którym uczestnik przerywa rutynową procedurę i wzywa pomoc.
+
+## 24.5. Pracownia interpretacji danych – obserwowalna reakcja i wynik metody dodatkowej
+
+Bodien i współautorzy [19] przeprowadzili wieloośrodkowe badanie prospektywne 353 dorosłych z zaburzeniami świadomości, dobranych z dostępnych grup klinicznych. Porównano odnotowane odpowiedzi behawioralne na polecenia z wynikiem zadań ocenianych przy użyciu fMRI lub EEG. Wśród 241 osób bez obserwowalnej odpowiedzi na polecenia u 60 wykryto odpowiedź w jednej z metod dodatkowych lub obu. Wśród 112 osób z odnotowaną odpowiedzią behawioralną taki wynik uzyskano u 43. Są to dane określonej próby, nie częstość populacyjna, a metody nie były jednolicie dostępne dla wszystkich uczestników. Brak wyniku dodatniego metody dodatkowej nie dowodzi braku świadomości. Nie jest to również dowód, że można na podstawie pojedynczego wyniku ustalić życzenia, kompetencje lub rokowanie danej osoby.
+
+| Grupa w publikacji | Z odpowiedzią w fMRI/EEG | Bez takiej odpowiedzi | Udział z odpowiedzią |
+|---|---:|---:|---:|
+| Bez obserwowalnej odpowiedzi na polecenia | 60 | 181 | 60/241 ≈ 24,9% |
+| Z obserwowalną odpowiedzią na polecenia | 43 | 69 | 43/112 ≈ 38,4% |
+
+Grupy rozróżnia status odpowiedzi behawioralnej, nie potwierdzony niezależny stan świadomości. Nie obliczamy tu czułości i swoistości wobec rzekomego doskonałego wzorca. Zapis „brak odpowiedzi” powinien zachować metodę i okoliczności.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| SW1 | 60/241 przedstawiono jako odsetek ze wszystkich 353 badanych. | Zachować mianownik konkretnej grupy. |
+| SW2 | Brak odpowiedzi behawioralnej nazwano bezspornym brakiem świadomości. | Rozdzielić obserwację i interpretację kliniczną. |
+| SW3 | Brak wykrycia odpowiedzi w badaniu dodatkowym uznano za dowód braku świadomości. | Uwzględnić ograniczenia metody i kontekst. |
+| SW4 | Wynik grupy opisano jako rokowanie konkretnej osoby. | Nie przenosić automatycznie rozkładów grupowych na jednostkę. |
+| SW5 | W raporcie połączono dane różnymi metodami i nie określono źródła. | Zaznaczyć metodę, czas i zakres dostępności. |
+| SW6 | W scenariuszu nagle zanika kontakt i ktoś chce zakończyć tabelę przed wezwaniem pomocy. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Druga stacja: oblicz brak wykrytej odpowiedzi w grupie z odpowiedzią behawioralną (69/112 ≈ 61,6%) i wyjaśnij, dlaczego nie jest to dowód nieświadomości. Oceniane są rachunek, zapis metody i niepewność. Nie używamy urządzeń, nie wywołujemy bodźców i nie badamy uczestników.
+
+[H5P: cztery pola reakcji i świadomości](h5p/07_01_cztery_pola_reakcji_i_swiadomosci.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: obie tabele. Pakiet content-only, renderowanie i Moodle wymagają pilotażu.
 
 ---
 
@@ -1555,6 +1583,8 @@ W scenariuszach symulacyjnych należy oceniać nie tylko poprawność badania, a
 17. Consensus Statement on Continuous EEG in Critically Ill Adults and Children, Part I: Indications. *J Clin Neurophysiol.* 2015;32(2):87–95. DOI: [10.1097/WNP.0000000000000166](https://doi.org/10.1097/WNP.0000000000000166).
 
 18. Locked-In Syndrome – StatPearls. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK559026/).
+
+19. Bodien YG, Allanson J, Cardone P, Bonhomme A, Carmona J, Chatelle C i wsp. Cognitive motor dissociation in disorders of consciousness. N Engl J Med. 2024;391:598–608. doi:10.1056/NEJMoa2400645. [PubMed](https://pubmed.ncbi.nlm.nih.gov/39141852/) i [pełny tekst](https://www.nejm.org/doi/full/10.1056/NEJMoa2400645), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji tabel wydawcy.
 
 ### 26.4. Uwagi do korzystania ze źródeł
 
