@@ -117,6 +117,25 @@ W aktualnym tekście jednolitym ustawy o odpadach art. 71 [9] wskazuje między i
 
 Na każdej fikcyjnej karcie zapisz jednostkę, kategorię ustaloną w zadaniu, okres i podstawę prawną. Oceń po jednym punkcie za każde z czterech pól; maksimum 24. Wynik nie dowodzi zgodności prawnej. Nie wykonujemy żadnych operacji BDO ani pracy z rzeczywistymi odpadami. H5P pozostaje powiązany.
 
+## 9. Pracownia F. Odczyt wykazu zwolnień obowiązującego od 2025 r.
+
+Rozporządzenie z 5 listopada 2024 r. [11] obowiązuje od 1 stycznia 2025 r.; zastąpiło wykaz z 2019 r. W załączniku próg wyrażony jest w megagramach na rok (1 Mg = 1000 kg). Wyjątek związany z wykazem dotyczy określonej kategorii i jej ilości, a nie całej działalności podmiotu. W komunikacie BDO [12] wyjaśniono, że z nowego wykazu usunięto wcześniejsze zwolnienia ilościowe dla odpadów niebezpiecznych. Nie oznacza to zniesienia wszystkich odrębnych wyjątków ustawowych. Oddzielnie rozważa się zakres ewidencji uproszczonej, wyjątki ustawowe i obowiązek wpisu. W ćwiczeniach kody są danymi fikcyjnego dokumentu, nie wynikiem samodzielnej klasyfikacji materiału.
+
+### Stacja F1. Sześć kart kontroli wykazu
+
+| Karta | Dane modelowe | Rozwiązanie |
+|---|---|---|
+| OD25 | Papierowe opakowania 15 01 01: 320 + 180 kg. | 500 kg = 0,5 Mg; równość z granicą wykazu, przy założeniu poprawności danych. |
+| OD26 | Dla tego samego kodu zapisano 0,501 Mg. | 501 kg; próg przekroczony o 1 kg. |
+| OD27 | Opakowania z tworzyw, kod 15 01 02: 0,4 Mg; papier 0,4 Mg. | Dwie odrębne pozycje wykazu; nie sumować ich jako jednego kodu. |
+| OD28 | Dla pustego wiersza w rejestrze przyjęto ilość zerową. | Nie można ocenić sumy rocznej bez wyjaśnienia braku. |
+| OD29 | Kopię wykazu z 2019 r. opisano jako aktualną w 2026 r. | Sprawdzić datę wejścia w życie i akt zastępujący. |
+| OD30 | Próg dla kodu 15 01 01 przeniesiono na każdy materiał opakowaniowy. | Sprawdzić osobno kod, warunek i podstawę prawną. |
+
+### Stacja F2. Audyt wersji
+
+Przygotuj trzykolumnową kartę: dane ustalone w zadaniu, źródło z datą obowiązywania, wniosek ograniczony do sprawdzonej normy. Wskaż także, czego nie da się rozstrzygnąć ze zbioru danych. Przyznaj po jednym punkcie za jednostkę, zakres kodu, aktualność wykazu oraz opis niepewności (maksimum 24 pkt dla sześciu kart). Nie dokonujemy rzeczywistej klasyfikacji, przekazania ani rejestracji odpadów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o odpadach, tekst jednolity Dz.U. 2026 poz. 1328](https://eli.gov.pl/eli/DU/2026/1328/ogl/pol), PL, art. 3, 17, 27, 50 i 66–72; sprawdzić późniejsze zmiany.
@@ -133,6 +152,9 @@ Na każdej fikcyjnej karcie zapisz jednostkę, kategorię ustaloną w zadaniu, o
 9. [Ustawa o odpadach, Dz.U. 2026 poz. 1328, art. 71, s. 66](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf#page=66), PL; sprawdzić późniejsze zmiany.
 10. BDO. [Przypadek szczególny – zbieg zwolnień, s. 4](https://bdo.mos.gov.pl/wp-content/uploads/2019/11/Informacje-dot.-wpisu-do-Rejestru-BDO.pdf#page=4), PL. Materiał objaśniający, nie zastępuje aktualnego tekstu ustawy. Odczyt 28.12.2026.
 
-Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; niezależna weryfikacja prawna, BHP i test Moodle pozostają otwarte.
+11. [Rozporządzenie Dz.U. 2024 poz. 1644, załącznik, pozycje 10–11](https://eli.gov.pl/api/acts/DU/2024/1644/text.pdf#page=2), PL; [status aktu](https://eli.gov.pl/eli/DU/2024/1644/ogl/pol), obowiązujący, wejście w życie 01.01.2025.
+12. BDO. [Nowe rozporządzenie o zwolnieniach z ewidencji](https://bdo.mos.gov.pl/aktualnosci/nowe-rozporzadzenie-ministra-klimatu-i-srodowiska-w-sprawie-rodzajow-i-ilosci-odpadow-dla-ktorych-nie-ma-obowiazku-prowadzenia-ewidencji-odpadow/), PL; omówienie zmiany od 2025 r.; odsyłacz, nie reprodukcja.
+
+Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; niezależna weryfikacja prawna, BHP i test Moodle pozostają otwarte.
 
 <!-- subch-v2 -->
