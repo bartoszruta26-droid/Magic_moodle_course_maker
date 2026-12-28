@@ -135,6 +135,26 @@ W katolickim nauczaniu KKK 1782–1785 łączy wolność osobistego osądu moral
 
 Uczestnik przypisuje każde z sześciu rozwiązań do odpowiedniego fragmentu projektu XCIX i odrębnego punktu katolickiego źródła, jeśli istnieje bezpośrednia zależność. Nie dopisuje ekwiwalentnych kanonów na podstawie podobieństwa numeracji. Oceniane są: poprawne oznaczenie źródła, rozróżnienie faktu i oceny oraz zaproponowanie bezpiecznego rozwiązania w modelu. Żadna odpowiedź nie wymaga ujawnienia sumienia, doświadczenia przemocy czy deklaracji przebaczenia. H5P pozostaje powiązany.
 
+## 8. Pracownia G. Rozróżnienie dobra, wady i konkretnego czynu
+
+Tytuł XII Księgi XCIX (postanowienia 865–867) zawiera tablicę odróżniającą siedem wad od dóbr, z którymi bywają mylone. Jej autor wyraźnie ogranicza użycie tabeli do pomocy dydaktycznej: nie jest automatycznym testem winy, a wskazane dobra zasługują na ochronę i rozwój. W katolickim nauczaniu KKK 1865–1866 rozpatruje wady w odniesieniu do powtarzanych czynów i cnót, którym się przeciwstawiają. KKK 1803–1804 przedstawia cnotę jako trwałą dyspozycję do dobrego działania. Numeracja projektu XCIX nie stanowi numeracji oficjalnej normy KPK. Porównanie ma służyć precyzji języka, nie orzekaniu o konkretnych ludziach.
+
+### Stacja G1. Pomocnicza mapa rozeznania
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| CH32 | Uznanie własnego dobrze wykonanego zadania nazwano zawsze pychą. | Odróżnić uznanie od poniżania innych. |
+| CH33 | Stanowczą odmowę potraktowano jako przemoc. | Rozróżnić granicę i krzywdzące działanie. |
+| CH34 | Potrzebę zwykłego odpoczynku utożsamiono z acedią. | Nie moralizować fizjologicznych potrzeb. |
+| CH35 | Każde gospodarowanie zasobami uznano za chciwość. | Oddzielić troskę o dobra od instrumentalnego traktowania osób. |
+| CH36 | Radość zwykłego posiłku oceniono na podstawie wyglądu człowieka. | Nie oceniać osoby, ciała ani potrzeb żywieniowych. |
+| CH37 | Prywatność i pielęgnację ciała potraktowano jako dowód winy. | Zachować godność i granicę intymności. |
+| CH38 | Podziw dla osiągnięcia drugiej osoby nazwano zazdrością. | Odróżnić uznanie dobra od wyrządzania krzywdy. |
+
+### Stacja G2. Porównanie źródeł
+
+Przy każdej karcie wskaż dobro, konkretne działanie, niewiadomą i możliwy sposób poszanowania człowieka. Po jednym punkcie za każde pole, razem 28; wynik 21/28 to 75% kompletności zadania, nie ocena moralna. Wyjaśnij różnicę między projektem autora, treścią Katechizmu i własną interpretacją. Nie wymagamy zwierzeń, praktyk pokutnych, ograniczania odpoczynku, jedzenia ani ujawniania prywatnych danych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Objawienie. [Księga XCIX, preambuła i postanowienia 975–978](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorski, odczyt 28.12.2026.
@@ -152,5 +172,8 @@ Uczestnik przypisuje każde z sześciu rozwiązań do odpowiedniego fragmentu pr
 
 10. Objawienie. [Księga XCIX, Tytuł XI, postanowienia 858–864](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autora, odczyt 28.12.2026.
 11. KKK. [1782 – osąd sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html), [1783–1785 – formacja sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/ii_the_formation_of_conscience.html), EN; [KPK, kan. 220](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html), EN. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+12. Objawienie. [Księga XCIX, Tytuł XII, postanowienia 865–867](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorstwa właściciela, odczyt 28.12.2026.
+13. KKK. [1865–1866 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_8/v_the_proliferation_of_sin.index.html), [ES](https://www.vatican.va/archive/catechism_sp/p3s1c1a8_sp.html); [1803–1804 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7.index.html), odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Cel rozbudowy 2500–3500 słów. Teksty źródłowe odczytano 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
