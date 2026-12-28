@@ -174,6 +174,25 @@ W modelowym raporcie pierwszy zapis opisuje zidentyfikowaną lukę, drugi propoz
 
 W 16 modelowych zapisach 12 określa lukę, 10 odpowiedzialną rolę, osiem oba. Oba: 50%; co najmniej jedno: 14/16; żadnego: 2/16. To wyłącznie wskaźnik kompletności zapisów, nie częstość zakażeń. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Nie używamy urządzeń, materiału biologicznego ani środków chemicznych; H5P pozostaje powiązany.
 
+## 11. Pracownia ósma. Wskaźnik procesu a wynik nadzoru nad zakażeniami
+
+Podręcznik WHO z 2024 r. [11] przedstawia nadzór nad zakażeniami związanymi z opieką zdrowotną jako systematyczne zadanie specjalistycznego programu IPC, wymagające zdefiniowania przypadków i spójnych danych. Nowszy protokół WHO z 18 września 2026 r. [12] dotyczy badań punktowej chorobowości w placówkach ostrej opieki, przy ograniczonych zasobach. Odmienny cel metody oznacza odmienny zakres wnioskowania: liczba zidentyfikowanych przypadków w określonym momencie i liczba nowych zdarzeń w okresie nie są wymienne. Nie rozpoznajemy zakażeń, nie projektujemy rzeczywistych badań ani nie używamy materiału biologicznego. Wskaźniki kontroli procesu, np. kompletność dokumentacji, nie zastępują danych o zakażeniach.
+
+### Stacja E. Czytanie raportu bez rozszerzania zakresu
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| AS19 | Liczbę zgłoszeń o niezgodności opakowań przedstawiono jako liczbę zakażeń. | Rozdzielić rodzaj zdarzenia i definicję wyniku. |
+| AS20 | Porównano raport punktowy z raportem całorocznym. | Zachować okres i mianownik; nie nazywać różnicy zmianą ryzyka. |
+| AS21 | Brak opisu jednej osoby uznano za brak zakażenia. | Zachować nieznany stan danych. |
+| AS22 | Nowa definicja raportowania zmieniła liczbę zapisów. | Sprawdzić wersję definicji przed porównaniem. |
+| AS23 | Wynik programu szpitalnego uznano za certyfikat wyposażenia gabinetu. | Rozpoznać odrębne przeznaczenie źródła i granice kompetencji. |
+| AS24 | Fikcyjna niezgodność wymaga uwagi, ale raport zbiorczy jeszcze nie jest gotowy. | Nie czekać na raport; przekazać problem właściwej osobie, przy faktycznym zagrożeniu uzyskać pomoc. |
+
+### Stacja F. Rachunek modelowego raportu
+
+W abstrakcyjnym modelu 100 rekordów spełnia warunki ujęcia; 80 ma wypełnione pole X, a sześć z tych 80 zawiera kod X1. 6/80 = 7,5% wśród opisanych i 6/100 = 6% wszystkich rekordów jako udział zarejestrowanych X1. Brakujących wartości nie zaliczamy do negatywnych. Kod X nie reprezentuje choroby. Uczestnik podaje mianownik, datę, znaczenie pola i ograniczenie. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. CDC. Recommendations for Disinfection and Sterilization in Healthcare Facilities. [Zalecenia](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/summary-recommendations.html).
@@ -189,5 +208,8 @@ W 16 modelowych zapisach 12 określa lukę, 10 odpowiedzialną rolę, osiem oba.
 
 9. WHO. [Global report on infection prevention and control 2024, rozdział 4.5](https://iris.who.int/bitstream/handle/10665/379632/9789240103986-eng.pdf?sequence=1#page=104), EN, publikacja 29.11.2024.
 10. WHO. [Assessment tool on IPC minimum requirements for primary health care facilities](https://www.who.int/publications/i/item/WHO-UHL-IHS-IPC-2023.2), EN, 4.05.2023, odrębne przeznaczenie samooceny. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+11. WHO. [Surveillance of health care-associated infections at national and facility levels](https://www.who.int/publications/i/item/9789240101456). 16.10.2024, EN; [metryka licencji](https://www.who.int/publications/b/76130), CC BY-NC-SA 3.0 IGO, odsyłacz bez reprodukcji dokumentu.
+12. WHO. [Health care-associated infection point prevalence survey protocol: implementation manual for limited-resource settings](https://www.who.int/publications/i/item/9789240123335). 18.09.2026, EN; metodyka nadzoru w opiece ostrej, odsyłacz, nie reprodukowano procedur ani formularzy. Odczyt 28.12.2026.
 
 Źródła sprawdzone 23.12.2026 i 28.12.2026. Symulacje, dane, diagram i kryteria są autorskie. Niezależna recenzja specjalisty kontroli zakażeń, walidacja diagramu i import Moodle pozostają do wykonania.
