@@ -55,6 +55,39 @@ Alternatywa: najpierw ustal język i formę. Wyjaśniaj tylko to, co możesz rze
 
 W 16 modelowych kartach 12 wskazuje preferowany język, 10 formę komunikacji, 8 oba pola. Oba: 50%; co najmniej jedno: 14/16 = 87,5%. Dwie karty nie zawierają żadnego. Jest to audyt informacji, nie pomiar biegłości językowej. Po dwa punkty za kartę i cztery za obliczenia oraz wskazanie ograniczenia. H5P zawiera klikaną infografikę, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia i trzy pytania z objaśnieniami. Alternatywa: tabela i opis. Import i renderowanie Moodle wymagają niezależnej próby.
 
+## 6. Stacja D. Rozmowa z odpowiednim wsparciem językowym
+
+Umiejętność rozmowy po angielsku lub niemiecku nie jest równoznaczna z kompetencją zapewnienia fachowego tłumaczenia. Gdy pojawia się trudność, odpowiednie wsparcie powinno umożliwić osobie rzeczywisty udział w rozmowie. [AHRQ – Spoken Communication][3] podkreśla rozmawianie bezpośrednio z osobą, a nie tylko z tłumaczem, i pozostawianie czasu na przekład kolejnych myśli. [NHS England, zasady komunikacji dostępnej][4] omawia używanie pierwszej osoby, zrozumiałego języka i krótkich zdań. Te materiały służą ćwiczeniu organizacji rozmowy, a nie wskazywaniu obowiązków prawnych w Polsce. Nie symulujemy faktycznego uzyskiwania zgody na zabieg ani przekazywania danych pacjenta.
+
+### Zwroty do ćwiczenia
+
+| Polski | English | Deutsch |
+|---|---|---|
+| Proszę powiedzieć to bezpośrednio do mnie. | Please speak to me directly. | Bitte sprechen Sie direkt mit mir. |
+| Zatrzymajmy się na chwilę, aby wyjaśnić znaczenie. | Let's pause to clarify the meaning. | Lassen Sie uns kurz innehalten, um die Bedeutung zu klären. |
+| Czy to jest pytanie, czy potwierdzenie? | Is that a question or a confirmation? | Ist das eine Frage oder eine Bestätigung? |
+| Czy mogę przedstawić to jednym krótkim zdaniem? | May I put this in one short sentence? | Darf ich das in einem kurzen Satz sagen? |
+| Nie ustaliliśmy jeszcze terminu. | We have not agreed on a time yet. | Wir haben noch keinen Termin vereinbart. |
+| Możemy wrócić do tego pytania. | We can return to that question. | Wir können auf diese Frage zurückkommen. |
+
+W trzyosobowej grupie jedna osoba odczytuje kartę, druga wyjaśnia jej modelową treść, trzecia sprawdza poprawność znaczenia. Role nie oznaczają kwalifikacji do tłumaczenia medycznego. Zmieniaj role, przećwicz krótką wypowiedź i wyjaśnienie jednej niejasności. Nie przenoś osobistych informacji do ćwiczenia.
+
+### Sześć przypadków organizacyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| JN7 | Rozmówca posługuje się niemieckim ustnie, nie czyta swobodnie tekstów. | Rozróżnij język i formę; nie utożsamiaj przekazania dokumentu ze zrozumieniem. |
+| JN8 | Pracownik mówi wyłącznie do tłumacza o osobie obecnej przy rozmowie. | Zwróć komunikat bezpośrednio do rozmówcy. |
+| JN9 | Długa wypowiedź ma kilka niezależnych ustaleń. | Rozdziel je na pełne krótkie myśli, pozostaw czas na przekład. |
+| JN10 | Tłumacz ma rozstrzygnąć decyzję organizacyjną zamiast ją przekazać. | Rozdziel rolę przekładu od odpowiedzialności za decyzję. |
+| JN11 | Automatyczny przekład nie zachował „not yet”. | Porównaj oryginał, wstrzymaj niepewną wersję i zachowaj status. |
+| JN12 | Karta wymaga wpisania prywatnych danych w nieautoryzowaną usługę. | Nie wykonuj; korzystaj wyłącznie z materiału fikcyjnego i właściwego kanału. |
+
+**Ocena:** po dwa punkty za kartę i po jednym za zachowanie czasu, negacji, roli mówiącego oraz poufności. W poprawionej wersji dialogu obie strony powinny móc zadać pytanie; nie traktuj powtórzenia dosłownego jako dowodu prawidłowej decyzji. H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
+
+[3]: https://www.ahrq.gov/health-literacy/improve/precautions/guide/spoken.html
+[4]: https://www.england.nhs.uk/wp-content/uploads/2016/11/nhse-access-info-comms-policy.pdf#page=26
+
 ## Źródła
 
 1. HHS Office of Minority Health. [National CLAS Standards][1], EN.
@@ -62,6 +95,9 @@ W 16 modelowych kartach 12 wskazuje preferowany język, 10 formę komunikacji, 8
 
 [1]: https://thinkculturalhealth.hhs.gov/clas/standards
 [2]: https://www.england.nhs.uk/long-read/improvement-framework-community-language-translation-and-interpreting-services/
+
+3. AHRQ. [Spoken Communication][3], EN.
+4. NHS England. [Accessible Information and Communication Policy, s. 26][4], EN, odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Zachowano oznaczenie rekonstrukcji; wcześniejszy szablon procedur masażu zastąpiono materiałem językowym zgodnym z tematem. Recenzja i pilotaż otwarte; cel 2500–3500 słów.
 
