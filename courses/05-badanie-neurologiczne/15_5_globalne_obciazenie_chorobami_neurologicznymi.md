@@ -1215,7 +1215,24 @@ Ministerstwo dysponuje danymi o dużej liczbie DALY, ale brakuje mu danych o cza
 11. Dane populacyjne powinny służyć planowaniu profilaktyki, leczenia, rehabilitacji i wsparcia społecznego, a nie stygmatyzacji.
 12. Każda osoba z chorobą neurologiczną zachowuje godność, autonomię i prawo do możliwie dostępnej, bezpiecznej oraz ciągłej opieki.
 
-## 30. Bibliografia
+## 30. Warsztat: liczba, współczynnik i niepewność w tabeli GBD
+
+W [tabeli 2 analizy GBD 2021](https://www.thelancet.com/article/S1474442224000383/pdf#page=8) [1] estymatę globalnej zmiany liczby YLL między 1990 i 2021 r. określono na −3,1% (95% UI od −11,8 do +7,7%). Przedział obejmuje zero, a więc nie rozstrzyga jednoznacznie kierunku zmiany. W tym samym badaniu standaryzowany wiekowo współczynnik YLL zmniejszył się o 39,0%, z przedziałem od −44,3 do −33,2%. Nie ma sprzeczności: liczby całkowite oraz wskaźniki przy wspólnej strukturze wieku odpowiadają na inne pytania. Nie interpretujemy tych zestawień jako prognozy indywidualnej ani dowodu skuteczności pojedynczej interwencji.
+
+| Karta | Zadanie na tabeli i fikcyjnej notatce | Klucz |
+|---|---|---|
+| GB1 | Liczbę DALY określono jako liczbę osób. | To jednostka lat zdrowego życia utraconych, nie osób. |
+| GB2 | Spadek standaryzowanego YLL nazwano spadkiem liczby YLL o 39%. | Nie zamieniać współczynnika na liczbę. |
+| GB3 | Przedział zmiany liczebnej obejmujący zero nazwano dowodem braku zmiany. | Niepewność pozostawia oba kierunki możliwe. |
+| GB4 | Zsumowano górne granice przedziałów YLL i YLD jako 95% UI DALY. | Do łącznego przedziału potrzebna jest wspólna estymacja, nie suma krańców. |
+| GB5 | Porównano estymaty z różnych lat bez sprawdzenia zakresu chorób. | Ustalić definicję, wersję danych i rok. |
+| GB6 | Wniosek populacyjny zamieniono w rokowanie jednej osoby. | Dane nie pozwalają ustalić indywidualnego rokowania. |
+
+W drugim zadaniu dodaj zaokrąglone oszacowania 275 + 168 = 443 mln lat. Wyjaśnij różnicę między rachunkiem estymat a obliczeniem przedziału niepewności. Oceń cztery pola: jednostka, standaryzacja, zakres i niepewność. Nie korzystamy z danych pacjentów.
+
+[H5P — cztery pola obciążenia](h5p/15_05_cztery_pola_obciazenia.h5p): klikalna numerowana infografika, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z merytoryczną informacją zwrotną. Wspólny autorski schemat graficzny, opisy tematyczne i alternatywa w tabeli GB1–GB6; pakiet content-only, renderowanie i import otwarte. Źródło EN, odczyt 29.12.2026, odsyłacz do tabeli bez reprodukcji dokumentu.
+
+## 31. Bibliografia
 
 1. GBD 2021 Nervous System Disorders Collaborators. Global, regional, and national burden of disorders affecting the nervous system, 1990–2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet Neurol*. 2024;23(4):344–381. DOI: [10.1016/S1474-4422(24)00038-3](https://doi.org/10.1016/S1474-4422(24)00038-3). Pełny tekst: [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC10949203/).
 2. World Health Organization. *Global status report on neurology*. Geneva: WHO; 2025. ISBN 978-92-4-011613-9. [Publikacja WHO](https://www.who.int/publications/i/item/9789240116139).
