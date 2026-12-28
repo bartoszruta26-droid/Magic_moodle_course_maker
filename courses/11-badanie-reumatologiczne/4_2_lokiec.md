@@ -134,6 +134,21 @@ Prowadzący daje uczestnikowi fikcyjny opis przebytego epizodu stawowego, nowy o
 
 Po dwa punkty za kartę i cztery za wskazanie ograniczeń, czasu i źródła. Dotychczasowy H5P pozostaje powiązany. Nie oceniamy rzeczywistych osób.
 
+## 9. Stacja H. Łokieć w kontekście utrzymujących się objawów wielostawowych
+
+Opis łokcia powinien pozostawać częścią szerszej historii objawów, gdy równocześnie występują dolegliwości innych stawów. Wytyczna NICE NG100, zalecenie 1.1.1, dotyczy osób dorosłych, u których podejrzewa się utrzymujące się zapalenie błony maziowej o nieustalonej przyczynie. Wskazuje na potrzebę profesjonalnej konsultacji, a w określonych sytuacjach, w tym przy zajęciu więcej niż jednego stawu, pilnego skierowania nawet przy niepodwyższonych wskaźnikach ostrej fazy lub ujemnych przeciwciałach. Nie oznacza to, że każdy ból wielu stawów potwierdza zapalenie lub reumatoidalne zapalenie stawów. Dokument służy systemowi brytyjskiemu, nie zastępuje polskiej ścieżki opieki.
+
+| Karta | Modelowy scenariusz | Kierunek rozwiązania |
+|---|---|---|
+| Ł31 | W raporcie specjalista zgłasza podejrzenie utrzymującego się zapalenia błony maziowej w łokciu i nadgarstku. | Zachować zakres i wskazanie do właściwej pilnej oceny; nie rozpoznawać choroby. |
+| Ł32 | W tym raporcie czynnik reumatoidalny jest ujemny. | Nie utożsamiać ujemnego wyniku z wykluczeniem zapalenia. |
+| Ł33 | Opis dotyczy wyłącznie bólu łokcia i barku, bez informacji o błonie maziowej. | Nie zamieniać zgłoszonych dolegliwości na liczbę stawów z zapaleniem. |
+| Ł34 | Wpis z dawnej wizyty nazwano aktualnym stanem. | Zachować datę i odrębny status. |
+| Ł35 | Modelowa konsultacja jest opóźniona z powodu oczekiwania na wynik laboratoryjny. | Rozpoznać ryzyko nieuzasadnionej zwłoki; decyzję przekazać właściwej osobie. |
+| Ł36 | W modelu występuje ciężkie nagłe pogorszenie i zaburzenia świadomości. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc 112/999. |
+
+**Rachunek dokumentacyjny:** z 14 fikcyjnych rekordów 10 określa liczbę opisanych okolic, 9 zawiera datę, 6 oba pola. Oba: 42,9%; co najmniej jedno: 13/14 ≈ 92,9%. Jeden rekord nie ma żadnego. Liczby odnoszą się do opisanych danych, nie do rozpoznania ani prawdopodobieństwa choroby. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem ograniczenia. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. OpenStax. [Anatomy of Selected Synovial Joints, §9.6][1], EN, odsyłacz do ilustracji wydawcy.
@@ -155,5 +170,7 @@ Po dwa punkty za kartę i cztery za wskazanie ograniczeń, czasu i źródła. Do
 
 7. Mandl P i wsp. [2023 EULAR recommendations on imaging in diagnosis and management of crystal-induced arthropathies in clinical practice][7]. Ann Rheum Dis. 2024;83:752–759. EN, zasada C, zalecenie 3 i uzasadnienie.
 [7]: https://pmc.ncbi.nlm.nih.gov/articles/PMC11103298/
+
+8. NICE. [Rheumatoid arthritis in adults: management NG100, §1.1.1](https://www.nice.org.uk/guidance/ng100/chapter/recommendations), EN; odsyłacz do źródła, sprawdzony 28.12.2026.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna otwarta.
