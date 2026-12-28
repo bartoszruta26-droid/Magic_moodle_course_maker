@@ -261,3 +261,70 @@ flowchart TD
 Publiczne adresy i opisy zweryfikowano 25.12.2026 bez odtwarzania podcastu. Różne wersje audiencji są przekazami tego samego wydarzenia, nie niezależnymi badaniami. Nie wyprowadzamy z dokumentów żadnych szczegółowych norm prawnych, diagnoz ani gwarancji rzeczywistych rezultatów.
 
 **Podsumowanie:** można dbać o przyszłe dobro bez udawania pewności wyniku. Nadzieja w refleksji filozoficznej i chrześcijańskiej domaga się rozróżnienia jej przedmiotu, natomiast w odpowiedzialnej komunikacji szacunek dla prawdy i godności człowieka pozwala zachować zarówno sens działania, jak i uczciwy opis przeszkód.
+
+
+## 9. 🌱 Pracownia źródłowa: nadzieja dla siebie, nadzieja dla drugiego i granica zastępowania
+
+Pytanie Tomasza z Akwinu w *Summa theologiae* II–II, q. 17, a. 3 nie jest pytaniem o skuteczność prognozy. Rozpatruje on, czy cnota nadziei może obejmować szczęście innego człowieka. W odpowiedzi autor wychodzi od związku nadziei z dobrem tego, kto ma nadzieję, lecz wprowadza relację miłości: zjednoczenie z drugim przez miłość pozwala mieć nadzieję na jego dobro, podobnie jak na własne. Dlatego w obrębie jego teorii nadzieja dla siebie i dla bliźniego nie wymaga przyjęcia dwóch osobnych cnót. Jest to teologiczna argumentacja Akwinaty, a nie współczesna teoria emocji, komunikacji albo praw reprezentowania innych osób.
+
+W §4.1 rozróżnialiśmy przedmiot doczesny od przedmiotu teologicznego. Tutaj pytamy o coś innego: kto jest podmiotem aktu i dla kogo oczekuje dobra. Katechizm (KKK 1817–1821) przedstawia nadzieję jako cnotę teologalną, a w nr 1821 wskazuje również modlitwę Kościoła o zbawienie wszystkich. Ten tekst nie daje czytelnikowi wiedzy o wewnętrznych aktach innych osób. Nie utożsamiamy też życzenia dotyczącego zamknięcia wystawy z cnotą teologalną. W ćwiczeniu formalizujemy jedynie odrębność ról w zdaniu; nie formalizujemy łaski ani więzi miłości.
+
+### 🗂️ Trzy relacje w fikcyjnym archiwum
+
+Wszystkie dalsze karty są papierowymi zapisami wymyślonej redakcji. Oznaczenia A i B identyfikują tekstowe role, nie rzeczywiste osoby. Karta H przypisuje nadzieję wyłącznie temu, kto wypowiada zdanie. Karta G określa, komu ma służyć wymieniony rezultat. Karta W rejestruje cudzy wybór wyłącznie wówczas, gdy istnieje oddzielny, dosłownie podany zapis tego wyboru. Przykładowym błędem jest odczytanie zdania H(A,B) jako W(B), chociaż te notacje mają inną liczbę i rodzaj argumentów: pierwsza opisuje oczekiwanie A dotyczące dobra B, druga deklarację pochodzącą od B. Ani sama treść życzenia, ani życzliwość autora nie dostarczają brakującej deklaracji. Zapis „nie podano” nie znaczy „odmówił”. Dopiero wyraźnie wydrukowana odmowa jest osobnym faktem tekstowym. Nie uczymy przewidywania stanów psychicznych ani pozyskiwania deklaracji od ludzi.
+
+| Znak | Pytanie do kartki | Granica wniosku |
+|---|---|---|
+| H | Kto wypowiada oczekiwanie? | Autor oczekiwania nie musi być adresatem dobra |
+| G | Dla kogo wskazano dobro? | Adresat nie przejmuje przez to autorstwa |
+| W | Czy zachowała się odrębna deklaracja? | Brak zapisu nie tworzy ani zgody, ani odmowy |
+| R | Co rzeczywiście potwierdza tekst? | Nie gwarantuje spełnienia oczekiwania |
+
+![Cztery karty: H wskazuje autora, G adresata, W osobny zapis, R zakres wniosku.](nadzieja-dla-drugiego-trzy-relacje.svg)
+
+```mermaid
+flowchart LR
+ H["🗣️ H: oczekiwanie A"] --> G["🎁 G: dobro B"]
+ G --> R["📖 R: A oczekuje dobra B"]
+ W["📄 W: wypowiedź B"] -. niezależna karta .-> R
+ R --> X["🚧 Nie orzekaj o stanie B bez W"]
+```
+
+Alternatywa: H prowadzi do G, czyli od mówiącego do adresata dobra. W osobno informuje o treści wypowiedzi B, o ile istnieje. R przechowuje tylko potwierdzony zakres i nie przesądza wyniku.
+
+### ✅ Przykład W: dwie kartki wspólnej wystawy
+
+Na planszy A napisano: „Mam nadzieję, że dział B otrzyma pełny komplet reprodukcji”. Na planszy B widnieje: „Nie wybrano formatu reprodukcji”. Zapis końcowy brzmi: „B ma nadzieję i wybrał format”. Wyznacz H, G, W i R przed przeczytaniem rozwiązania.
+
+H pochodzi od A, G dotyczy B, W nie zawiera deklaracji wyboru ani oczekiwania B. Zdanie końcowe jest bezpodstawne w obu częściach. Poprawiona redakcja może informować o oczekiwaniu A oraz o braku wyboru formatu. Nie musi usuwać pierwszego zdania, aby uszanować drugie. Jeśli oddzielna kartka B następnie podaje wybór formatu, można zaktualizować W, ale nie przepisywać H jako deklaracji B. Różne funkcje przekazu pozostają różne po zmianie stanu dokumentacji. W nawiązaniu do q. 17, a. 3 można dostrzec w tej fikcji, że odrębność adresata dobra nie wyklucza skierowania ku niemu oczekiwania. Nie wynika z niej jednak dowód tezy teologicznej ani jakikolwiek sąd o rzeczywistym stanie duchowym.
+
+### ✍️ Cztery stanowiska samodzielne
+
+**1. Dwie relacje, jeden adresat.** Na kartach X: A oczekuje pełnego indeksu dla B; C oczekuje osobnego spisu dla B. B nie wypowiada się na żadnej kartce. a) Zanotuj obie relacje H–G. b) Czy można scalić je w zdanie „B oczekuje dwóch spisów”? c) Przygotuj dwuzdaniowy podpis zachowujący to, co wspólne, oraz odrębność treści. Nie zastępuj nieznanego wyboru B własnym założeniem.
+
+**2. Odwrócenie strzałki.** Rysunek Y zawiera strzałkę od A do B, podpisaną „oczekiwanie dobra dla”. Na drugiej kartce B oczekuje dla siebie uzupełnienia innego katalogu. a) Zapisz H(A,B) i H(B,B) z odpowiednimi opisami dobra. b) Czy wynika z pierwszej karty H(B,A)? c) Zmień tylko adresata pierwszego zdania na A, pozostawiając autora i przedmiot. Porównaj znaczenia, wskaż niezmienne elementy i zmianę.
+
+**3. Deklaracja dopisana później.** W wersji 1 wydrukowano H(A,B) o dostarczeniu ilustracji. W wersji 2 dodano W(B): „Wybieram tekstową alternatywę”. a) Czy druga kartka usuwa pierwsze oczekiwanie? b) Czy W dowodzi spełnienia oczekiwania? c) Ułóż dwa opisy rozróżniające starszą treść, aktualną deklarację, otwarte pytanie o wynik. Nie przypisuj wyborowi B wartości moralnej ani żadnej ukrytej przyczyny.
+
+**4. Dwa źródła i granica analogii.** Karta S zawiera parafrazę q. 17, a. 3; karta K parafrazę KKK 1821, w której Kościół modli się o zbawienie wszystkich; karta P pokazuje fikcyjne H(A,B). a) Który tekst rozważa relację miłości w ramach argumentu? b) Który pochodzi z oficjalnego nauczania? c) Oceń podpis „Strzałka H(A,B) potwierdza stan cnoty u B”. Zastąp go podpisem wyjaśniającym zakres analogii i dokładny rodzaj brakującej podstawy, bez dokonywania oceny osób.
+
+### 🔑 Klucz i samokontrola
+
+1. a) H(A,B) dotyczy indeksu, H(C,B) osobnego spisu. b) Nie; wspólny adresat nie przenosi autorstwa wypowiedzi ani nie scala dwóch przedmiotów. c) „A oczekuje indeksu dla działu B. C oczekuje osobnego spisu dla tego działu; nie zapisano oczekiwania B”. 
+2. a) Pierwszy zapis oznacza dobro B oczekiwane przez A, drugi dobro B oczekiwane przez B. b) Nie; odwrócenie relacji wymaga niezależnego zdania. c) H(A,A) zachowuje mówiącego A i treść dobra; zmienia tylko adresata. Nie dowodzi, że dawne zdanie było fałszywe. To porównanie dwóch zadanych modeli.
+3. a) Wersja 2 dodaje informację o wyborze formatu, nie odwołanie H. b) Nie, ani wybór, ani oczekiwanie nie stanowią jeszcze potwierdzenia rezultatu. c) „W pierwszym zapisie A wyraził oczekiwanie dotyczące ilustracji. W drugim B wybrał alternatywę tekstową; wynik pozostaje niepotwierdzony”. Oba zapisy można zachować.
+4. a) S, czyli tekst Akwinaty. b) K, czyli KKK. c) P jest przykładem rozróżnienia autora i adresata wypowiedzi, nie świadectwem cnoty. Nawet dodanie W nie daje podstawy do oceny życia duchowego: dokumentuje wyłącznie treść wypowiedzi. Rzetelny podpis nie miesza tych poziomów.
+
+Samokontrola: potrafię odczytać strzałkę bez jej odwrócenia; zachowuję różnych autorów i różne dobra; odróżniam nową deklarację od realizacji; wskazuję źródło historyczne i oficjalny tekst bez utożsamiania ich z autorskim schematem. W każdym polu oznacz „samodzielnie” albo „wracam do przykładu”. Sprawdzamy analizę kart, nie przekonania uczestnika.
+
+### 🎨 Interaktywna pracownia
+
+[Pakiet H5P](h5p/nadzieja-dla-drugiego-trzy-relacje.h5p) zawiera mapę z czterema punktami odkrywania, cztery ręcznie przełączane plansze H–G–W–R, trzy pytania z uzasadnieniem i własną cichą animację GIF. Każda z czterech klatek trwa 1,8 s; animacja bez zapętlenia. Równoważną wersją statyczną są tabela i cztery stanowiska. Pakiet zweryfikowano statycznie; import i render w Moodle nie były wykonywane.
+
+### 📚 Źródła i multimedia
+
+- [Tomasz z Akwinu, *Summa theologiae* II–II q.17 a.3](https://www.newadvent.org/summa/3017.htm), tekst historyczny, angielski przekład; artykuł i odpowiedzi na zarzuty.
+- [KKK 1817–1821, Stolica Apostolska](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.html), oficjalne nauczanie, EN i przełączniki językowe.
+- [Hope: The Virtue of Spiritual Desire Made Possible in Christ](https://www.youtube.com/watch?v=PrM5j6Eics0), Michael Sherwin OP, EN, data dzienna niepotwierdzona, wykład kontekstowy.
+- [Hope: The Pilgrim's Virtue](https://podcast.thomisticinstitute.org/hope-the-pilgrims-virtue-prof-michael-wahl/), Michael Wahl, Thomistic Institute, EN, data dzienna niepotwierdzona, podcast o przedmiocie nadziei.
+- [The world needs Christian hope](https://www.vaticannews.va/en/pope/news/2024-05/pope-at-audience-the-world-needs-christian-hope.html), Vatican News, EN, maj 2024, relacja multimedialna audiencji. Trzy pozycje mają publicznie dostępne strony i zweryfikowane metadane; nie potwierdzono swobodnej licencji, odtworzenia ani napisów. Linki kontekstowe nie zastępują odczytu artykułu 3.

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img" aria-labelledby="t d">
+<title id="t">Nadzieja dla siebie i dla drugiego</title>
+<desc id="d">Karta H przypisuje wypowiedź A. Strzałka do G wskazuje dobro dla B. Odrębna karta W oznacza deklarację B lub jej brak. R potwierdza zakres zapisu, nie stan cnoty ani wynik.</desc>
+<rect width="840" height="420" fill="#edf2f7"/>
+<text x="32" y="40" font-family="sans-serif" font-size="24" font-weight="bold" fill="#152b41">Nadzieja dla drugiego: odrębne role</text>
+<g font-family="sans-serif" fill="#152b41" font-size="20">
+<rect x="32" y="66" width="360" height="135" rx="12" fill="#dbeafe" stroke="#355f8b" stroke-width="2"/>
+<text x="52" y="99" font-weight="bold">H · Autor A</text>
+<text x="52" y="138">Oczekiwanie A</text>
+<text x="52" y="168">nie deklaracja B</text>
+<rect x="448" y="66" width="360" height="135" rx="12" fill="#fff1d1" stroke="#8c6127" stroke-width="2"/>
+<text x="468" y="99" font-weight="bold">G · Dobro dla B</text>
+<text x="468" y="138">Adresat nie zmienia autora</text>
+<text x="468" y="168">H(A,B)</text>
+<path d="M398 133H440 M430 124L440 133 430 142" stroke="#152b41" stroke-width="3" fill="none"/>
+<rect x="32" y="222" width="360" height="135" rx="12" fill="#dff4e3" stroke="#386245" stroke-width="2"/>
+<text x="52" y="255" font-weight="bold">W · Oddzielna karta B</text>
+<text x="52" y="294">Wybór lub brak zapisu</text>
+<text x="52" y="324">nie wynika z H(A,B)</text>
+<rect x="448" y="222" width="360" height="135" rx="12" fill="#eae4fa" stroke="#685585" stroke-width="2"/>
+<text x="468" y="255" font-weight="bold">R · Zakres</text>
+<text x="468" y="294">Wniosek tylko z kart</text>
+<text x="468" y="324">nie gwarancja wyniku</text>
+</g>
+<text x="32" y="393" font-family="sans-serif" font-size="18" fill="#152b41">Autorski papierowy model wypowiedzi · nie ocena cnoty, stanu ani osoby</text>
+</svg>
