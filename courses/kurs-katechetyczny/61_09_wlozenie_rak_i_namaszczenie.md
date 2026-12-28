@@ -56,6 +56,29 @@ W zbiorze 12 hipotetycznych kart dziewięć prawidłowo wskazuje źródło, osie
 
 [H5P: cztery pola znaku i troski](h5p/61_09_cztery_pola_znaku_i_troski.h5p) łączy klikalną planszę, cztery wybierane obrazy, autorską sekwencję GIF 3,2 s i trzy zadania z wyjaśnieniami. Ilustracje są współdzielonym abstrakcyjnym schematem czterech pól, nie przedstawiają liturgii; treść i opisy są przypisane do tego tematu. Alternatywa tekstowa: tabela w sekcji 2 oraz karty NR1–NR6. Pakiet content-only, zależności i renderowanie w Moodle do sprawdzenia; nie udostępniono w działającym kursie.
 
+## 6. Pracownia C. Skutki sakramentu a doświadczenie osoby chorej
+
+KKK 1520–1523 [6] przedstawia skutki namaszczenia chorych w kilku powiązanych wymiarach: dar Ducha Świętego, zjednoczenie z cierpiącym Chrystusem, udział w dobru Kościoła oraz przygotowanie do kresu ziemskiego życia. W nr 1520 ewentualny powrót zdrowia ciała pozostaje związany z wolą Bożą. Nie należy przedstawiać go jako gwarantowanego wyniku ani stawiać znaku równości między emocjonalnym samopoczuciem a działaniem łaski. Nr 1532 wskazuje również na odpuszczenie grzechów w określonym kontekście, gdy chory nie mógł uzyskać go w sakramencie pokuty. Są to twierdzenia katolickiego nauczania, nie przewidywania kliniczne ani metoda sprawdzania wiary człowieka.
+
+Dobrowolne zjednoczenie z Chrystusem w cierpieniu, o którym mowa w nr 1499 i 1522, nie uzasadnia zadawania cierpienia, bagatelizowania bólu ani zaniechania opieki. Wspólnota może towarzyszyć osobie cierpiącej i okazywać troskę, niezależnie od tego, czy w danej chwili chce ona rozmawiać o wierze. Nie przypisujemy jej moralnej winy za przebieg choroby. W rzeczywistej potrzebie zdrowotnej właściwa pomoc medyczna ma odrębną rolę i nie powinna zostać odroczona dla ćwiczenia lub rozmowy.
+
+### Stacja C1. Rozróżnienie wypowiedzi
+
+W fikcyjnej karcie zapisano pytanie rodziny o duchowy sens sakramentu oraz oddzielne pytanie o rokowanie. Uczestnik wskazuje odpowiednie źródło teologiczne i właściwą rolę zawodową osoby odpowiadającej na pytanie o zdrowie. Nie odgrywa sakramentu i nie ocenia życia duchowego chorego.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| NR7 | Pocieszenie duchowe nazwano mierzalnym gwarantowanym efektem klinicznym. | Oddzielić nauczanie o łasce od medycznej oceny stanu zdrowia. |
+| NR8 | Brak odczuwanej ulgi potraktowano jako brak wiary. | Nie orzekać o wierze na podstawie samopoczucia. |
+| NR9 | Rodzina pyta, czy osoba musi cierpieć bez pomocy. | Nie przeciwstawiać duchowego towarzyszenia profesjonalnej opiece. |
+| NR10 | Wspólnota chce podać publicznie szczegóły choroby bez zgody. | Chronić prywatność, uzgadniać formę wsparcia. |
+| NR11 | Uczestnik utożsamia przygotowanie do kresu życia z nakazem odsuwania pomocy medycznej. | Odróżnić sens teologiczny od działań klinicznych. |
+| NR12 | Osoba odmawia rozmowy duchowej w danym momencie. | Uszanować decyzję i zachować życzliwość bez nacisku. |
+
+### Stacja C2. Odpowiedzialne towarzyszenie
+
+W 16 modelowych kartach 12 określa właściwe źródło, 11 granicę odpowiedzialności, osiem oba pola. Oba: 50%; co najmniej jedno: 15/16; żadnego: 1/16. To wyłącznie wskaźnik kompletności zapisów, nie ocena skutków sakramentu. Uczestnik redaguje krótką odpowiedź wspierającą i oznacza pytanie, które należy przekazać uprawnionej osobie. Modlitwy ani celebracji nie symulujemy, dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [KKK 1517–1519, celebracja sakramentu](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html), EN.
@@ -63,5 +86,7 @@ W zbiorze 12 hipotetycznych kart dziewięć prawidłowo wskazuje źródło, osie
 3. [KPK 998–1007](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html), EN.
 4. [Franciszek, audiencja 26.02.2014](https://press.vatican.va/content/francesco/en/audiences/2014/documents/papa-francesco_20140226_udienza-generale.html), EN.
 5. [KKK 1528–1532: podsumowanie](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html), EN.
+
+6. [KKK 1520–1523, skutki celebracji sakramentu](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN; [KKK 1499–1532 w wersji ES](https://press.vatican.va/archive/catechism_sp/p2s2c2a5_sp.html), odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026; odsyłacze bez kopiowania tekstu źródłowego. Cel 2500–3500 słów. Niezależna recenzja i pilotaż/import Moodle otwarte.
