@@ -43,10 +43,39 @@ Przy każdym przypadku zapisz jeden fakt, jedną niewiadomą i jedno możliwe dz
 
 [H5P — cztery pola kształtowania charakteru](h5p/39_14_cztery_pola_ksztaltowania_charakteru.h5p): klikalna autorska plansza, cztery wybierane obrazy, GIF 3,2 s i trzy zadania z merytoryczną informacją zwrotną. Alternatywa: tabela. Pakiet content-only, render i Moodle otwarte.
 
+## 4. Pracownia C. Przedmiot czynu, odpowiedzialność i naprawienie szkody
+
+W autorskiej Księdze XCIX, Tytuł I, postanowienia 780–784 przedstawiają godność osoby, odróżnienie emocji i potrzeb od konkretnych czynów oraz potrzebę rozdzielenia oceny działania, osobistej odpowiedzialności i skutków wymagających naprawy. W szczególności postanowienie 782 rozróżnia osiem pojęć, m.in. potrzebę, cnotę, temperament, emocję, wadę i szkodę. Nie jest to katalog pozwalający oceniać rzeczywistą winę uczestników kursu. Odróżniamy też numerację autorskiego tekstu od numerów Katechizmu i kanonów prawa kościelnego.
+
+W oficjalnym nauczaniu katolickim KKK 1750–1754 rozpatruje przedmiot wybranego czynu, intencję i okoliczności. Dobra intencja sama nie czyni dobrym każdego sposobu działania. KKK 1735 uwzględnia ograniczenia odpowiedzialności osobistej, np. nacisk, strach lub niewiedzę. KKK 1767–1768 odróżnia uczucia i ich siłę od oceny moralności osoby. Oba rodzaje tekstów można porównać, ale nie wolno utożsamiać ich statusu ani wydawać orzeczeń o cudzym sumieniu. Szczególnie ważne jest, by możliwe ograniczenie osobistej odpowiedzialności nie stawało się pretekstem do pozostawienia kogoś bez ochrony.
+
+| Pytanie | Modelowa odpowiedź |
+|---|---|
+| Jaki czyn opisano? | Konkretne działanie, odrębne od oceny człowieka. |
+| Co wiadomo o intencji i okolicznościach? | Tylko informacje dostępne w fikcyjnej karcie. |
+| Czy powstała szkoda? | Wskazać skutek i potrzebę właściwej pomocy. |
+| Co można bezpiecznie poprawić? | Jeden możliwy krok, bez naruszania granic i bez wymuszania przebaczenia. |
+
+### Stacja C1. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| CH7 | Ktoś odczuwa gniew, lecz nie krzywdzi drugiej osoby. | Odróżnić uczucie od wybranego działania. |
+| CH8 | Ktoś usprawiedliwia oszczerstwo rzekomym dobrem grupy. | Dobra intencja nie usprawiedliwia krzywdzącego środka. |
+| CH9 | Osoba działała pod naciskiem, szczegóły pozostają nieznane. | Zachować niepewność odpowiedzialności, zapewnić ochronę. |
+| CH10 | Błąd w pracy doprowadził do szkody innej osoby. | Ustalić skutek i sposób naprawy z właściwą rolą, nie etykietować osoby. |
+| CH11 | Uczestnika oceniono ze względu na ekspresję emocji. | Nie utożsamiać temperamentu z wartością człowieka. |
+| CH12 | Pokrzywdzoną osobę nakłania się do pojednania mimo utrzymywania się zagrożenia. | Pierwszeństwo ochrony i odpowiedniej pomocy, bez wymuszonej mediacji. |
+
+**Ocena dydaktyczna:** za każdą kartę wskaż fakt oraz jedno ograniczenie wiedzy. Nie przeprowadzamy publicznego rachunku sumienia, nie oceniamy wiary ani osobistej odpowiedzialności uczestników. Powiązany H5P pozostaje materiałem do powtórki.
+
 ## Źródła
 
 1. Objawienie. [Księga XCIX, preambuła i postanowienia 975–978](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorski, odczyt 28.12.2026.
 2. Katechizm Kościoła Katolickiego. [Cnoty ludzkie, 1804–1810](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN.
 3. Franciszek. [Amoris laetitia 266–267](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=83), PL.
+
+4. Objawienie. [Księga XCIX, Tytuł I, postanowienia 780–784](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorski, odczyt 28.12.2026.
+5. KKK. [1750–1754](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html), [1735](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html), [1767–1768](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_5/ii_passions_and_moral_life.index.html), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Cel rozbudowy 2500–3500 słów. Teksty źródłowe odczytano 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
