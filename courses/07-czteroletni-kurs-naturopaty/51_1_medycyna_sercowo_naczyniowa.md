@@ -136,6 +136,27 @@ W 16 modelowych kartach 12 określa odpowiedzialny zespół, 11 termin kontaktu,
 
 [H5P: cztery pola ciągłości opieki](h5p/51_01_cztery_pola_ciaglosci_opieki.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Pakiet content-only, renderowanie i Moodle otwarte.
 
+## 8. Pracownia E. Cel życiowy i udział w specjalistycznej rehabilitacji
+
+Wytyczne ESC 2026 dotyczące rehabilitacji kardiologicznej [8] ujmują ją jako wieloskładnikowy program nadzorowany medycznie, uwzględniający także edukację, wsparcie emocjonalne i możliwości udziału. Materiał ESC dla pacjentów [9] dotyczy osób dorosłych, którym zalecono rehabilitację w trybie ambulatoryjnym. Nie jest samodzielnym narzędziem kwalifikacji. Cele życiowe osoby mogą obejmować powrót do zainteresowań, pracy czy kontaktów społecznych, ale ich zapis nie przesądza, czy dana aktywność jest obecnie bezpieczna. Uzgodnienie zakresu rehabilitacji i sposobu jej prowadzenia należy do odpowiedniego zespołu. Wsparcie niemedyczne nie zastępuje konsultacji kardiologicznej, rehabilitacji lub psychoterapii.
+
+Na fikcyjnej karcie zapisujemy osobno cel zgłoszony przez osobę, przeszkodę w dostępie, pytanie do właściwego specjalisty i status uzgodnienia. Jeżeli dana osoba potrzebuje innego formatu materiałów, nie interpretujemy tego jako braku motywacji. Możliwość zdalnego kontaktu nie jest dowodem bezpieczeństwa samodzielnego wykonywania programu.
+
+### Stacja E1. Cel i bariera
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| CK7 | Osoba chce wrócić do pracy, lecz nie otrzymała informacji od zespołu. | Zapisać priorytet i pytanie do właściwego specjalisty; bez samodzielnej kwalifikacji. |
+| CK8 | Termin spotkania pokrywa się z opieką nad bliskim. | Oznaczyć przeszkodę i potrzebę uzgodnienia możliwego terminu. |
+| CK9 | Materiał edukacyjny dostępny jest wyłącznie w trudnym do odczytania pliku. | Zasygnalizować potrzebę równoważnego formatu. |
+| CK10 | Osoba chce uzyskać pomoc w sprawach emocjonalnych. | Uznawać potrzeby, przekazać pytanie właściwemu zespołowi; nie prowadzić terapii. |
+| CK11 | Wysłano prośbę o kontakt, ale termin nie został potwierdzony. | Nie opisywać prośby jako rozpoczętej rehabilitacji. |
+| CK12 | Grupę po różnego rodzaju chorobach uznano za jednorodną i zaplanowano wspólny wysiłek. | Nie wyznaczać obciążeń; kwalifikacja i indywidualny plan należą do zespołu. |
+
+### Stacja E2. Odróżnienie dostępności od wyniku klinicznego
+
+Spośród 20 umownych skierowań 15 ma potwierdzony termin pierwszego kontaktu, trzy pozostają w toku, w dwóch brak potwierdzenia. Udział potwierdzonych terminów to 75%. Nie mierzy skuteczności rehabilitacji ani jej ukończenia. Uczestnik podaje jedno pytanie do zespołu oraz jedno ograniczenie wiedzy dla dwóch kart. Ocena (8 pkt): cel, przeszkoda, właściwy adresat i status po dwa punkty. H5P pozostaje powiązany. Nie korzystamy z rzeczywistych danych, nie wykonujemy prób wysiłkowych i nie opracowujemy planu leczenia.
+
 ## Bibliografia
 
 1. World Health Organization. Cardiovascular diseases (CVDs) [Internet]. 2025 [dostęp 23.12.2026]. https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-%28cvds%29
@@ -146,5 +167,8 @@ W 16 modelowych kartach 12 określa odpowiedzialny zespół, 11 termin kontaktu,
 
 6. World Health Organization. [Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9). Geneva: WHO; 2019. EN; odsyłacz bez reprodukcji dokumentu, dostęp 28.12.2026.
 7. NICE. [Transition between inpatient hospital settings and community or care home settings for adults with social care needs, NG27, 1.5](https://www.nice.org.uk/guidance/ng27/resources/transition-between-inpatient-hospital-settings-and-community-or-care-home-settings-for-adults-with-social-care-needs-pdf-1837336935877#page=13), EN. Odczyt 28.12.2026, odsyłacz bez reprodukcji.
+
+8. European Society of Cardiology. [2026 ESC Guidelines on cardiac rehabilitation](https://www.escardio.org/guidelines/clinical-practice-guidelines/pocket-guidelines/cardiac-rehabilitation/). Eur Heart J. 2026. doi:10.1093/eurheartj/ehag099. EN, dostęp 28.12.2026.
+9. ESC. [2026 Patient Guidelines – Cardiac Rehabilitation](https://www.escardio.org/guidelines/clinical-practice-guidelines/guidelines-for-patients/2026-patient-guidelines/), EN, dostęp 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Przed publikacją wymagana recenzja kardiologiczna i dydaktyczna oraz próbny import do Moodle. Rozdział stanowi wprowadzenie praktyczne do modułu 51, nie cały program medycyny sercowo-naczyniowej.
