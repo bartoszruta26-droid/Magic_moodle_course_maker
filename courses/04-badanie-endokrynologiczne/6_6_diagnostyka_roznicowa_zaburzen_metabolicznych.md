@@ -1153,6 +1153,8 @@ D. Wykonać wyłącznie badanie lipidów.
 13. European Association for the Study of the Liver. **Clinical practice guidelines and educational resources.** [EASL](https://easl.eu/).
 14. American Diabetes Association. **Standards of Care in Diabetes.** [ADA Professional Practice Committee](https://professional.diabetes.org/standards-of-care).
 
+15. McPherson S, Hardy T, Dufour JF, et al. Age as a Confounding Factor for the Accurate Non-Invasive Diagnosis of Advanced NAFLD Fibrosis. Am J Gastroenterol. 2017;112(5):740–751. doi:10.1038/ajg.2016.453. [PMID 27725647](https://pubmed.ncbi.nlm.nih.gov/27725647/), EN, odczyt 28.12.2026.
+
 Wytyczne i kryteria należy sprawdzać w najnowszej wersji przed wykorzystaniem w praktyce. Starsze publikacje, w szczególności wytyczna dotycząca hipoglikemii z 2009 r., zachowują znaczenie dla zasad diagnostycznych, ale nie zastępują nowszych standardów leczenia cukrzycy i lokalnych procedur.
 
 ---
@@ -1164,3 +1166,21 @@ Diagnostyka zaburzeń metabolicznych wymaga połączenia fenotypu, historii chor
 Prawidłowe rozumowanie rozpoczyna się od potwierdzenia problemu, następnie określenia jego mechanizmu, a dopiero potem poszukiwania etiologii. W każdym etapie należy uwzględnić bezpieczeństwo pacjenta, ograniczenia badań i możliwość współistnienia kilku przyczyn.
 
 Najważniejszą kompetencją nie jest zapamiętanie jak największej liczby badań, lecz umiejętność zadania właściwego pytania klinicznego, wybrania testu, który może na nie odpowiedzieć, i właściwej reakcji na wynik nieprawidłowy lub alarmowy.
+
+
+## 26. Pracownia interpretacji: wiek, populacja i ograniczenia wskaźników włóknienia
+
+McPherson i współautorzy [15] zbadali 634 osoby z NAFLD w europejskich ośrodkach hepatologicznych, porównując wskaźniki pośrednie z wynikiem histologii. W grupie w wieku do 35 lat włącznie (74 osoby) AUROC dla FIB-4 wynosiło 0,60. U osób w wieku co najmniej 65 lat (76 osób) swoistość tego wskaźnika przy badanym progu wyniosła 35%. Autorzy omawiają dostosowanie progu do wieku, nie oznacza to jednak, że wynik samodzielnie ustala rozpoznanie. Współczesne zalecenia EASL–EASD–EASO [4] wskazują różnice między wskaźnikami laboratoryjnymi, pomiarem sztywności i obrazem mikroskopowym oraz zależność wartości predykcyjnych od rozpowszechnienia stanu w populacji. Historyczna kategoria NAFLD i aktualna MASLD nie są bezwarunkowo zamienne w każdym zbiorze danych.
+
+W warsztacie analizujemy wyłącznie wyniki opublikowanych badań i fikcyjne tabele. Nie obliczamy wskaźników dla rzeczywistych osób, nie dobieramy progów klinicznych, nie zlecamy badań ani nie podejmujemy decyzji dotyczących leczenia.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| MW1 | AUROC 0,60 nazwano odsetkiem prawidłowych rozpoznań u każdej osoby. | AUROC opisuje rozróżnianie grup w badanym zbiorze, nie indywidualne prawdopodobieństwo. |
+| MW2 | Swoistość 35% uznano za częstość włóknienia w populacji. | To udział prawidłowo ujemnych wyników wśród osób bez badanego stanu. |
+| MW3 | Wyniki z poradni specjalistycznej przeniesiono bez zastrzeżeń do całej populacji. | Uwzględnić dobór uczestników i rozpowszechnienie stanu. |
+| MW4 | Dwa zestawienia różnią się definicją grupy i wiekiem uczestników. | Zachować kryteria i ograniczenie porównania. |
+| MW5 | Wskaźnik pośredni przedstawiono jako bezpośredni obraz tkanki. | Odróżnić mierzone właściwości od wyniku histologii. |
+| MW6 | Brak danych o metodzie odniesienia pominięto w ocenie publikacji. | Oznaczyć brak; nie wnioskować o trafności bez właściwej podstawy. |
+
+Gdy w abstrakcyjnym modelu 100 rekordów należy do grupy bez badanego stanu, swoistość 35% oznacza 35 poprawnie ujemnych i 65 fałszywie dodatnich przy założonej mierze. Nie określa wartości predykcyjnej dodatniej bez dalszych danych. To rachunek dydaktyczny, nie rzeczywista prognoza kliniczna. [H5P: cztery pola opisu włóknienia](h5p/06_06_cztery_pola_opisu_wloknienia.h5p) · [rejestr](media/06_06_rejestr.md). Recenzja specjalisty i renderowanie Moodle otwarte.

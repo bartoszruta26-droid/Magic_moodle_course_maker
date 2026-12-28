@@ -897,6 +897,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Zaburzenia metabolizmu witaminy D
 
 ### 6.6. Diagnostyka różnicowa zaburzeń metabolicznych
+- [Pracownia interpretacji](6_6_diagnostyka_roznicowa_zaburzen_metabolicznych.md#26-pracownia-interpretacji-wiek-populacja-i-ograniczenia-wskaźników-włóknienia) · [H5P: cztery pola opisu włóknienia](h5p/06_06_cztery_pola_opisu_wloknienia.h5p)
 - Otyłość pierwotna i wtórna
 - Otyłość endokrynna, genetyczna i polekowa
 - Insulinooporność i cukrzyca
