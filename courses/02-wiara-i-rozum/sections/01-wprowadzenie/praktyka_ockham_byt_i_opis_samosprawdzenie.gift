@@ -1,0 +1,71 @@
+::WIARA_FORM_01_OCKHAM_01::T2 ma wszystkie rodzaje T1 i jeden dodatkowy, ale jest krótsze. Co można powiedzieć? {
+~T2 ma mniej rodzajów#Dodatkowy rodzaj nie znika przez skrót.
+=T2 jest krótszym zapisem, a T1 uboższą ontologią#Dobrze, są to różne kryteria.
+~T1 jest z konieczności prawdziwe#Porównanie nie jest dowodem prawdy.
+}
+
+::WIARA_FORM_01_OCKHAM_02::Symbol skraca trzy zdania bez zmiany deklarowanych rodzajów. Co się zmienia? {
+~Ontologia#Nie dodano bytu.
+~Zakres wszystkich twierdzeń#Nie usunięto twierdzeń.
+=Zapis#Dobrze, zachowano rozwinięcie.
+}
+
+::WIARA_FORM_01_OCKHAM_03::Dwie listy mają tyle samo pozycji, lecz różnią się jednym rodzajem. Jaki wniosek? {
+=Równa liczebność nie przesądza o tożsamości zobowiązań#Dobrze, sprawdź ich treść.
+~Listy są identyczne#Różny rodzaj oznacza inną treść.
+~Pierwsza na pewno jest podzbiorem drugiej#Nie wynika z liczebności.
+}
+
+::WIARA_FORM_01_OCKHAM_04::Dodatkowy byt otrzymał własną historię w zadaniu. Co trzeba sprawdzić? {
+~Ile liter ma nazwa bytu#Długość nazwy nie rozstrzyga.
+=Czy wcześniejszy opis zachowuje nowe twierdzenia#Tak, zakres się rozszerzył.
+~Czy da się usunąć trudne zdania z zadania#Nie zmieniaj zakresu w trakcie porównania.
+}
+
+::WIARA_FORM_01_OCKHAM_05::Popularna maksyma jest późniejszą formą. Jak ją przedstawiać? {
+=Jako tradycyjny slogan, nie pewny cytat dosłowny#Tak, odróżniaj tekst historyczny.
+~Jako dokładny cytat bez źródła#Brak podstawy do takiej atrybucji.
+~Jako doktrynę katolicką#To zasada filozoficzna.
+}
+
+::WIARA_FORM_01_OCKHAM_06::Czy rzeczownik podobieństwo zawsze zakłada odrębny byt? {
+~Tak, gramatyka rozstrzyga ontologię#Forma nie wystarcza do ustalenia zobowiązania.
+~Nie, rzeczowniki nigdy nie nazywają rzeczy#To przeciwne nieuzasadnione uogólnienie.
+=Nie, trzeba ustalić znaczenie w danym opisie#Dobrze, oba użycia są możliwe.
+}
+
+::WIARA_FORM_01_OCKHAM_07::T1 jest preferowane przy ustalonym wspólnym zakresie. Co dalej? {
+~T2 jest automatycznie fałszywe#Preferencja nie dowodzi fałszu.
+~Wszystkie inne teorie są zbędne#Zakres jest ograniczony.
+=Wniosek pozostaje warunkowy#Dobrze, zachowaj założenia porównania.
+}
+
+::WIARA_FORM_01_OCKHAM_08::Czym jest próba redukcji bez pokazanej parafrazy? {
+=Propozycją do dalszego uzasadnienia#Dobrze, potrzebna jest racja.
+~Gotowym dowodem równoważności#Obietnica nie zastępuje wykazania.
+~Dowodem niemożliwości nowego opisu#Brak dowodu nie dowodzi niemożliwości.
+}
+
+::WIARA_FORM_01_OCKHAM_09::T3 zawiera ramę, T4 napis, T5 oba. Które porównanie jest trafne? {
+~T3 i T4 są identyczne#Różnią się pozycją.
+=T5 zawiera wszystkie rodzaje każdej z pozostałych list#Dobrze, porównuj treść list.
+~T5 jest podzbiorem T3#Kierunek zawierania jest odwrotny.
+}
+
+::WIARA_FORM_01_OCKHAM_10::Co przedstawia Summa logicae II 11 w tym ćwiczeniu? {
+=Historyczny przykład analizy zdania o podobieństwie#Dobrze, to argument filozoficzny.
+~Współczesny algorytm liczenia słów#Takiego algorytmu nie przypisujemy autorowi.
+~Prawną zasadę oceny przekonań#To nie reguła prawna.
+}
+
+::WIARA_FORM_01_OCKHAM_11::Co wynika z Fides et ratio 49 i 75 dla naszej lektury? {
+~Nakaz przyjęcia każdego poglądu Ockhama#Dokument tego nie ogłasza.
+~Ocenianie wyznań przez liczenie pojęć#To poza zakresem modelu.
+=Znaczenie własnych racji filozofii ukierunkowanej ku prawdzie#Dobrze, oddziel nauczanie od historycznej teorii.
+}
+
+::WIARA_FORM_01_OCKHAM_12::Co jest dobrą odpowiedzią na argument Ockhama? {
+~Ocenić charakter autora#Nie oceniamy osób.
+=Odtworzyć rację i jawnie przedstawić krytykę jej założenia#Dobrze, analizujemy rację.
+~Uznawać prostotę za dowód bez wyjątku#Zasada nie jest bezwarunkowym dowodem.
+}
