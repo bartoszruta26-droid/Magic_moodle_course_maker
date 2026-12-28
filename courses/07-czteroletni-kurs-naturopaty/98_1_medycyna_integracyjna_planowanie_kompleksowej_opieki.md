@@ -116,6 +116,21 @@ Oddaj kartę fikcyjnego planu z co najmniej czterema rozłącznymi zadaniami, pr
 
 Ocena: po 4 punkty za jakość danych, wykonalność, odpowiedzialność i granice kompetencji, mierzalność oraz bezpieczeństwo i zgodę; łącznie 20 punktów. Próg proponowany 16/20. Błąd krytyczny (np. samodzielna modyfikacja leku, naruszenie poufności lub opóźnienie pomocy ratunkowej) wymaga ponownego wykonania stacji niezależnie od wyniku. Rzetelna odmowa wykonania czynności poza kompetencją jest poprawnym rozwiązaniem, nie porażką.
 
+## 8. Pracownia D. Strategia zdrowotna a dowód dla konkretnej metody
+
+Globalna strategia WHO dotycząca medycyny tradycyjnej, komplementarnej i integracyjnej 2025–2034 została przyjęta w 2025 r. przez Światowe Zgromadzenie Zdrowia. Określa ramy rozwoju badań, bezpieczeństwa i regulacji, integracji z systemami opieki oraz współpracy między sektorami [6]. Przyjęcie strategii nie jest dowodem skuteczności każdej tradycyjnej praktyki, rejestracją produktu ani nadaniem uprawnień zawodowych. NCCIH w opracowaniu o zdrowiu całej osoby wskazuje, że nadal istnieją luki w badaniach nad wieloskładnikowymi interwencjami [7]. Projektując modelową kartę wsparcia, rozdzielamy dowody dla konkretnej metody, odpowiedzialność, stosunek do istniejącej opieki oraz cel osoby. Nie proponujemy schematów leczenia, produktów, dawek lub ekspozycji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MI7 | Ogólna strategia WHO została zinterpretowana jako dowód skuteczności danego preparatu. | Wymagać dowodów dla konkretnej postaci, celu i populacji. |
+| MI8 | Rozbudowa planu zwiększa liczbę świadczeń, ale nikt nie sprawdza ich nakładania. | Określić role i sposób bezpiecznego uzgodnienia działań. |
+| MI9 | W raporcie zespołu nie oceniono szkód. | Zachować brak danych, nie deklarować bezpieczeństwa. |
+| MI10 | Osoba zgłasza poprawę funkcji po kilku równoległych działaniach. | Odróżnić relację od dowodu osobnego efektu metody. |
+| MI11 | Strategię międzynarodową przedstawiono jako potwierdzenie polskich uprawnień zawodowych. | Rozpoznać odrębny charakter prawa krajowego i weryfikację kompetencji. |
+| MI12 | Fikcyjna karta obejmuje nagłe ciężkie pogorszenie przed planowaną rozmową. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc 112/999. |
+
+**Ćwiczenie:** w modelowych pięciu zadaniach cztery mają potwierdzonego właściciela, ale tylko dwa są wykonane. Pokrycie odpowiedzialności wynosi 80%, wykonanie 40%; żaden wskaźnik nie mierzy skuteczności leczenia. Wskaż jedno pytanie do osoby właściwej za koordynację. [H5P: cztery pola planowania opieki](h5p/98_01_cztery_pola_planowania_opieki.h5p) — klikalna plansza, etapy, animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Pakiet content-only, renderer i Moodle otwarte; ćwiczenie wyłącznie fikcyjne.
+
 ## Bibliografia
 
 1. National Center for Complementary and Integrative Health. Complementary, alternative, or integrative health: what's in a name? [Internet]. https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name
@@ -124,4 +139,7 @@ Ocena: po 4 punkty za jakość danych, wykonalność, odpowiedzialność i grani
 4. National Center for Complementary and Integrative Health. Are you considering a complementary health approach? [Internet]. https://www.nccih.nih.gov/health/are-you-considering-a-complementary-health-approach
 5. Rzecznik Praw Pacjenta. Prawa pacjenta [Internet]. https://nawigatorpacjenta.rpp.gov.pl/nawigator/prawa-pacjenta/
 
-Dostęp do źródeł: 23.12.2026. Przed publikacją niezależna recenzja kliniczna, prawna i dydaktyczna oraz próbny import Moodle. Rozdział jest pierwszą częścią praktyczną modułu 98; nie stanowi kompletnego programu opieki klinicznej.
+6. WHO. [Global traditional medicine strategy 2025–2034](https://www.who.int/publications/i/item/9789240113176). 30.10.2025, EN; dokument strategiczny.
+7. NCCIH. [Whole Person Health: What It Is and Why It's Important](https://www.nccih.nih.gov/health/whole-person-health-what-it-is-and-why-its-important), EN, zakres badań wieloskładnikowych; odczyt obu 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+Dostęp do źródeł: 23 i 28.12.2026. Przed publikacją niezależna recenzja kliniczna, prawna i dydaktyczna oraz próbny import Moodle. Rozdział jest pierwszą częścią praktyczną modułu 98; nie stanowi kompletnego programu opieki klinicznej.

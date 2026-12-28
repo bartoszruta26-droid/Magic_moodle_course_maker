@@ -246,7 +246,7 @@
 - **Moduł 97:** Interdyscyplinarne kompetencje zawodów medycznych – integracja kwalifikacji MED
   - [97.1. Integracja kwalifikacji MED w praktyce współpracy](97_1_interdyscyplinarne_kompetencje_zawodow_medycznych.md) — szkic do recenzji; zawiera urzędową weryfikację oznaczeń MED.06 i FRK.05.
 - **Moduł 98:** Medycyna integracyjna – planowanie kompleksowej opieki
-  - [98.1. Planowanie kompleksowej opieki](98_1_medycyna_integracyjna_planowanie_kompleksowej_opieki.md) — szkic do recenzji.
+  - [98.1. Planowanie kompleksowej opieki](98_1_medycyna_integracyjna_planowanie_kompleksowej_opieki.md) — szkic do recenzji; [H5P do pilotażu](h5p/98_01_cztery_pola_planowania_opieki.h5p).
 - **Moduł 99:** Integracyjne programy leczniczo-wspomagające
   - [99.1. Integracyjne programy leczniczo-wspomagające – projektowanie, bezpieczeństwo i ocena efektu](99_1_integracyjne_programy_leczniczo_wspomagajace.md) – opracowanie praktyczne do recenzji.
 - **Moduł 100:** Integracyjne programy pielęgnacyjne i higieniczne
