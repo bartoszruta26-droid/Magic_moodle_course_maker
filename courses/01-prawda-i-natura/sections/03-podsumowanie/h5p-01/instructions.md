@@ -34,7 +34,7 @@ Klucz trzech decyzji z mapy: wyjaśnić kryterium bez ujawniania danych; usuną�
 
 ## Pracownia jakości — przyszły pilotaż, nie wykonany test
 
-[Dokumentacja Moodle 5.3 dotycząca banku treści](https://docs.moodle.org/503/en/contenbank) i [opis aktywności H5P](https://docs.moodle.org/501/en/H5P_activity) rozróżniają zasób w banku od konkretnej aktywności w kursie. Nie zakładamy, że instancja używana przez prowadzącego ma te same wersje bibliotek i konfigurację. W oddzielnym środowisku testowym, jeśli zostanie udostępnione, zapisz następujące wyniki.
+[Dokumentacja Moodle 5.3 dotycząca banku treści](https://docs.moodle.org/503/en/Content_bank) i [opis aktywności H5P](https://docs.moodle.org/503/en/mod/h5pactivity/view) rozróżniają zasób w banku od konkretnej aktywności w kursie. Nie zakładamy, że instancja używana przez prowadzącego ma te same wersje bibliotek i konfigurację. W oddzielnym środowisku testowym, jeśli zostanie udostępnione, zapisz następujące wyniki.
 
 | Próba | Kryterium akceptacji |
 |---|---|
@@ -46,3 +46,26 @@ Klucz trzech decyzji z mapy: wyjaśnić kryterium bez ujawniania danych; usuną�
 | T6: ponowienie | Sprawdzić nową próbę i odczyt informacji w roli fikcyjnego uczestnika. |
 
 Wskazówki źródłowe: W3C [Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html), [Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow) i [Pause, Stop, Hide](https://www.w3.org/WAI/WCAG20/Understanding/pause-stop-hide.html). Język EN. Odsyłacze zweryfikowano 27.12.2026. Krótki GIF bez zapętlenia nie jest sam w sobie dowodem zgodności z wymaganiami dostępności. Weryfikacja struktury archiwum mapy, plików i trzech kluczy została wykonana na pliku odczytanym z GitHub; wszystkie powyższe próby odtwarzacza pozostają PENDING. Nie modyfikowano oryginalnego quizu, ustawień ocen ani środowiska Moodle.
+
+## Warsztat: informacja zwrotna a wynik próby
+
+[MoodleDocs 5.3 – H5P activity](https://docs.moodle.org/503/en/mod/h5pactivity/view) rozróżnia raport prób, ustawienia ocen i warunki ukończenia aktywności. W opisanym raporcie pole sukcesu oznacza uzyskanie pełnego wyniku w aktywności, natomiast próg zaliczenia i ukończenie są odrębnymi ustawieniami. Raport dotyczy prób, nie tylko liczby osób. Dlatego nie wolno przenosić jego interpretacji bez sprawdzenia używanej wersji i konfiguracji ani przedstawiać samokontroli jako formalnego zaliczenia kursu. Dwa pakiety należy testować osobno, zachowując ich wersję i rolę użytkownika. Nie uruchomiono Moodle ani nie zmieniono ocen.
+
+### Stacja A. Przykładowy arkusz testowy
+
+Dla fikcyjnego konta T1 zapisano trzy próby z rezultatami 4/10, 7/10, 10/10; dla T2 jedną próbę 6/10. Próg 60% jest tu wyłącznie proponowanym progiem samokontroli z instrukcji. Trzy z czterech prób osiągają co najmniej 6/10, czyli 75%. Oba fikcyjne konta mają przynajmniej jedną taką próbę, czyli 2/2. Tylko jedna próba ma pełny wynik. Nie można obliczyć formalnego zaliczenia kursu bez rzeczywistych zasad, nie wolno utożsamiać wszystkich trzech odsetków. Nie zbieramy danych studentów.
+
+| Karta | Modelowy problem | Właściwe rozwiązanie |
+|---|---|---|
+| Q1 | Trzy próby jednej osoby opisano jako trzy osoby. | Określ jednostkę zliczania; rozdziel próby i uczestników. |
+| Q2 | 7/10 uznano za pełny sukces w raporcie H5P. | Odróżnij pełny wynik od proponowanego progu samokontroli. |
+| Q3 | Mapę uzupełniającą potraktowano jako kolejną próbę dziesięciopytaniowego quizu. | W dokumentacji zachowaj oddzielne aktywności. |
+| Q4 | Błędna odpowiedź otrzymuje tylko czerwony kolor. | W pilotażu wymagaj zrozumiałego objaśnienia tekstowego dostępnego również bez koloru. |
+| Q5 | Po wyborze odpowiedzi status pojawia się poza fokusem. | Sprawdź przy użyciu technologii asystującej, czy komunikat jest dostępny; nie deklaruj zgodności na podstawie samego ekranu. |
+| Q6 | Wynik H5P przedstawiono jako ocenę sumienia osoby. | Oceniaj wyłącznie odpowiedź na fikcyjne zadanie i jej uzasadnienie. |
+
+### Stacja B. Plan weryfikacji informacji zwrotnej
+
+[W3C WCAG 2.1, 4.1.3 – Status Messages](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html) omawia dostępność komunikatów o wyniku działania, które nie przejmują fokusu. W przyszłym pilotażu sprawdzamy, czy po wyborze odpowiedzi użytkownik klawiatury i czytnika ekranu może odczytać uzasadnienie bez zbędnych zmian kontekstu. Zapisujemy dokładny tekst, stan fokusu i zaobserwowany wynik; nie zakładamy, że wszystkie komunikaty w H5P działają tak samo. Dodatkowo sprawdzamy odrębne wyniki obu pakietów, przegląd podsumowania i możliwość powrotu do tekstowej alternatywy. Każdy punkt pozostaje PENDING, dopóki rzeczywiście nie zostanie wykonany w autoryzowanym środowisku testowym.
+
+Odsyłacze EN odczytano 28.12.2026. Arkusz nie zmienia konfiguracji, biblioteki ani treści obu H5P. Recenzja dydaktyczna i pilotaż otwarte.
