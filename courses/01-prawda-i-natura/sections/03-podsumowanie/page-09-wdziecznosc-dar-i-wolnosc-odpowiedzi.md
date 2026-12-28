@@ -209,6 +209,67 @@ Publiczne multimedia, wyłącznie odsyłacze: metadane sprawdzono 26.12.2026, na
 Materiał pozostaje do recenzji filozoficzno-teologicznej. Wdzięczność może być konkretną, uczciwą odpowiedzią na dobro bez roszczenia do cudzej wolności i bez przymusu publiczności.
 
 
+
+
+### 4.2. 🕰️ Dwa czasy odpowiedzi na dobro: uznanie a zewnętrzna czynność
+
+**Nowa pracownia źródłowa.** W *Summa Theologiae*, II–II, q. 106, a. 4 Tomasz stawia pytanie, czy odwzajemnienie dobrodziejstwa powinno nastąpić od razu. Rozdziela wewnętrzną odpowiedź woli od zewnętrznego świadczenia, które ma sens w stosownych okolicznościach. Zbyt pośpieszne oddanie dobra w sposób nieodpowiedni dla odbiorcy może przypominać chęć zamknięcia rachunku zamiast dobrowolnej odpowiedzi. Jest to jego historyczna argumentacja o cnocie, nie zalecenie odraczania współczesnych zobowiązań. W odpowiedzi na pierwszy zarzut Tomasz sam odróżnia moralną wdzięczność od należności prawnej w swoim historycznym rozumieniu.
+
+Odrębne pytanie artykułu piątego dotyczy intencji dobroczyńcy; nie zastępuje ono pytania artykułu czwartego o czas. Czynność odpowiednia pod względem treści może być jeszcze niewykonalna albo nieprzydatna w konkretnym momencie. Z drugiej strony brak zewnętrznej czynności teraz nie uprawnia do rozpoznawania cudzego stanu wewnętrznego. W zadaniach nie próbujemy odtwarzać tego stanu: badamy wyłącznie jawne karty opowieści, dokumentację zdarzenia i warunki jego możliwości.
+
+Oficjalne nauczanie katolickie KKK 1803–1804 ujmuje cnotę jako trwałą dyspozycję ukierunkowaną na dobro, nie prostą liczbę czynności. *Caritas in veritate* 34–36 podkreśla, że bezinteresowność nie usuwa sprawiedliwości. Nie utożsamiamy tezy Tomasza z uniwersalną regułą terminów, przepisem prawa ani oceną czyjejś wiary. Nie wymagamy odpowiedzi, wdzięczności, kontaktu, zwrotu przedmiotów lub publicznych obietnic od uczestników. Karty nie dotyczą rzeczywistych osób.
+
+| Kod autorski | Co zapisano | Granica wniosku |
+|---|---|---|
+| U | Jawne uznanie otrzymanego dobra na fikcyjnej karcie wypowiedzi | Nie mierzy woli ani nie stanowi obietnicy |
+| O | Okoliczność określająca, kiedy proponowana czynność ma sens w opowieści | Nie oznacza nakazu jej wykonania |
+| D | Odnotowana czynność na karcie zdarzenia | Nie dowodzi intencji |
+| N | Odrębna, już przyjęta reguła zadania w fikcyjnej grze | Nie jest darem ani prawem cywilnym |
+
+![Cztery pola: uznanie U, stosowna okoliczność O, dokonana czynność D i odrębna należność N. Ich osie czasu mogą się różnić.](wdziecznosc-dwa-czasy.svg)
+
+```mermaid
+flowchart TD
+ F["📄 Karta opowieści"] --> U["U: uznanie"]
+ F --> O["O: stosowna okoliczność"]
+ F --> D["D: zapis czynności"]
+ F --> N["N: osobna reguła"]
+ U --> K["📝 Rozdziel cztery pola"]
+ O --> K
+ D --> K
+ N --> K
+```
+
+Alternatywa: każda informacja zajmuje osobne pole. Obecność lub brak zdarzenia nie przesądza o treści wypowiedzi, a okoliczność nie ustanawia nakazu.
+
+#### 🧩 Rozwiązany przykład W
+
+Karta W1: do fikcyjnej wystawy przekazano autorski wzór ramki, a redakcja jawnie uznała jego przydatność na karcie U. Karta W2: zaproponowano przygotowanie dodatkowej ilustracji, lecz jej miejsce w katalogu będzie określone dopiero po dokonaniu planowanego przeglądu. Karta W3: po przeglądzie odnotowano, że ilustrację przygotowano. Odrębna karta W4 dotyczy zwrotu numerowanych kart do pudełka zgodnie z regułą gry, niezwiązaną z uznaniem wzoru ramki.
+
+Rozwiązanie: U następuje w pierwszej rundzie, O wyznacza warunek w drugiej, D jest zapisane w trzeciej. W4 należy do N. Nie wpisujemy w W2 „ilustracja wykonana” ani „redakcja jest zobowiązana odwdzięczyć się” tylko dlatego, że przyjęła pomoc. Rozróżnienie czasu uznania i wykonania nie rozstrzyga osobnej reguły gry. Nie jest też dowodem relacji emocjonalnej między autorami.
+
+#### ✍️ Cztery stacje papierowe
+
+**A. Zmiana okoliczności.** Karta A1 podaje uznanie wkładu przy pierwszym wydruku. A2 mówi, że proponowana dodatkowa karta ma sens po otrzymaniu legendy. A3: legendę zastąpiono innym formatem; nie odnotowano wykonania. (1) Rozpisz U/O/D. (2) Wskaż, które pole właśnie się zmieniło. (3) Zastąp zdanie „brak ilustracji dowodzi braku uznania” opisem zgodnym z kartami.
+
+**B. Zdarzenie i nieznany motyw.** Karta B1: ilustrację przygotowano jeszcze przed przeglądem, ale nie ma informacji o jej użyteczności w katalogu. B2: ten sam produkt powstał po przeglądzie; ustalono zgodność z legendą. B3: podano jedynie późniejszą datę. (1) Odróżnij D od odpowiedniej okoliczności. (2) Co można powiedzieć o zgodności produktu w B1 i B2? (3) Dlaczego z samej daty B3 nie wynika ani wdzięczność, ani jej brak?
+
+**C. Dwie osie.** W fikcyjnej grze karta N przewiduje umieszczenie wypożyczonych arkuszy w pudełku w rundzie drugiej. Karta U dotycząca dodatkowego wzoru pojawia się w rundzie pierwszej, a O dopiero w trzeciej. (1) Narysuj osobne osie N i O. (2) Wyjaśnij, dlaczego przesunięcie O nie zmienia automatycznie zapisanej reguły N. (3) Uzupełnij notatkę o ograniczenie: analizujemy drukowaną regułę, nie obowiązek prawny.
+
+**D. Dwa teksty i jeden schemat.** D1 to parafraza argumentu Tomasza z art. 4: odpowiedź wewnętrzna i zewnętrzny czyn nie mają tego samego warunku czasu. D2 to autorska tabela U/O/D/N. D3 to stwierdzenie, że KKK 1804 ustanawia dokładny termin dokonania dodatkowego świadczenia. (1) Oznacz rodzaj źródła każdego zdania. (2) Które twierdzenie wymaga korekty i dlaczego? (3) Ułóż dwa zdania wspólnej notatki bez przypisywania Tomaszowi naszej tabeli i bez żądania praktyki religijnej.
+
+#### 🔑 Klucz i samokontrola
+
+A: uznanie zostało odnotowane, zmieniła się okoliczność dotycząca projektu, wykonania nie ustalono. B: obie karty opisują czynność, lecz tylko B2 zawiera potwierdzenie zgodności z aktualną legendą; B3 nie podaje motywów ani warunku stosowności. C: N ma własny zapis w rundzie drugiej, O w trzeciej nie zmienia N. D: D1 to historyczny argument, D2 metoda autorska, D3 nieuzasadnione przypisanie konkretnego terminu oficjalnemu dokumentowi. W KKK chodzi o dyspozycję do dobrego postępowania, nie o harmonogram tej fikcyjnej wystawy.
+
+Dodatkowa próba odwrócona: na karcie E podano identyczne U w dwóch fikcyjnych wersjach opowieści. W pierwszej O zostało spełnione i D odnotowano, w drugiej O nie zaszło. Uczestnik powinien zachować ten sam zapis U, rozróżnić warunki i nie wyprowadzać z różnicy D oceny bohatera. To pokazuje, że dwa zegary są narzędziem czytania, nie skalą dobroci moralnej.
+
+Samoocena: potrafię wskazać osobno cztery pola i sprawdzić, czy notatka nie zastępuje informacji o czynności oceną osoby; w razie trudności wracam do W. Kryterium dotyczy argumentacji, nie charakteru i nie duchowości.
+
+[Interaktywna mapa H5P](h5p/wdziecznosc-dwa-czasy.h5p): cztery punkty odkrywania, cztery ręcznie przełączane plansze, autorski niemy GIF czterech faz, trzy pytania i feedback. Wersja równoważna: tabela i klucz powyżej. Pakiet sprawdzony statycznie, bez importu i potwierdzenia renderu Moodle.
+
+**Źródła i multimedia.** [ST II–II q.106 a.4–5](https://www.newadvent.org/summa/3106.htm), angielska edycja dominikańska 1920; [KKK 1803–1804](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), oficjalny EN; [Caritas in veritate 34–36](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html), Benedykt XVI, 2009, PL. Publiczne materiały: [Andrew Hofer, Deo Gratias](https://podcast.thomisticinstitute.org/deo-gratias-a-theology-of-gratitude-fr-andrew-hofer-op/), Thomistic Institute, wykład 11.11.2025 EN; [Aquinas on Thanksgiving & Gratitude](https://www.youtube.com/watch?v=QFsNVduSuLs), EN, około 2017, autor kanału niepotwierdzony, omówienie pomocnicze; [Virtue (Aquinas 101)](https://www.youtube.com/watch?v=_u3EwK4sy-E), Thomistic Institute, EN, około 2020. Metadane publiczne sprawdzone; licencje i pełne odtwarzanie niepotwierdzone. Nie skopiowano żadnego nagrania.
+
 ## 5. Oficjalne nauczanie katolickie i bezinteresowność
 
 W encyklice *Caritas in veritate*, zwłaszcza w nr 34–36, Benedykt XVI omawia miejsce daru, bezinteresowności i braterstwa w życiu gospodarczym i społecznym. Zaznacza, że logika daru nie znosi sprawiedliwości [3]. Dotyczy to ważnego napięcia praktycznego: bezinteresowność przekracza ścisłą wymianę, lecz nie usprawiedliwia uchylania się od obowiązków wobec innych osób. Można być hojnym bez przyznawania przywilejów naruszających sprawiedliwe zasady wspólnoty.

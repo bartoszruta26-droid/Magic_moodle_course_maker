@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 428" role="img" aria-labelledby="t d">
+<title id="t">Uznanie i wykonanie: osobne osie czasu</title>
+<desc id="d">U w pierwszej rundzie, O w drugiej, D w trzeciej. N ma osobną oś w drugiej rundzie. Nie wnioskujemy o stanie woli.</desc>
+<rect width="760" height="428" rx="18" fill="#eef2f6"/>
+<g font-family="sans-serif" fill="#18324a">
+<text x="30" y="40" font-weight="bold" font-size="24">Dwa czasy i osobna reguła</text>
+<text x="220" y="80" font-size="17">runda 1</text>
+<text x="400" y="80" font-size="17">runda 2</text>
+<text x="580" y="80" font-size="17">runda 3</text>
+<path d="M253 90V337M433 90V337M613 90V337" stroke="#a1adbb" stroke-dasharray="5 6" stroke-width="2"/>
+<rect x="30" y="113" width="700" height="53" rx="8" fill="#dbeafe"/>
+<text x="45" y="145" font-size="20" font-weight="bold">U · uznanie</text>
+<circle cx="253" cy="139" r="13" fill="#1d4ed8"/>
+<rect x="30" y="175" width="700" height="53" rx="8" fill="#fef3c7"/>
+<text x="45" y="207" font-size="20" font-weight="bold">O · okoliczność</text>
+<circle cx="433" cy="201" r="13" fill="#b45309"/>
+<rect x="30" y="237" width="700" height="53" rx="8" fill="#dcfce7"/>
+<text x="45" y="269" font-size="20" font-weight="bold">D · czynność</text>
+<circle cx="613" cy="263" r="13" fill="#15803d"/>
+<rect x="30" y="299" width="700" height="53" rx="8" fill="#ede9fe"/>
+<text x="45" y="331" font-size="20" font-weight="bold">N · reguła gry</text>
+<rect x="420" y="312" width="26" height="26" fill="#6d28d9"/>
+<text x="30" y="392" font-weight="bold" font-size="16">U nie jest D, przesunięcie O nie zmienia automatycznie N.</text>
+</g></svg>
