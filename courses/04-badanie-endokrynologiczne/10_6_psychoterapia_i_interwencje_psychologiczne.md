@@ -102,6 +102,25 @@ Wybierz kartę. Wypełnij cztery rubryki: czego potrzebuje osoba; jaka informacj
 
 [H5P: cztery pola wspólnej decyzji](h5p/10_06_cztery_pola_wspolnej_decyzji.h5p). Cztery klikane pola, porównanie czterech ekranów, krótka animacja uwagi oraz trzy decyzje z informacją zwrotną. Alternatywa tekstowa: cele → dostępne informacje → pytania do specjalisty → ponowny kontakt. Pakiet przygotowany do sprawdzenia w środowisku testowym Moodle; nie zastępuje konsultacji.
 
+## 9. Pracownia F. Rozróżnienie wyników psychospołecznych i metabolicznych
+
+Badanie EMBARK z 2024 r. [7] porównywało trzy zdalne programy grupowe prowadzone przez odpowiednio przygotowanych specjalistów, wśród 276 dorosłych z cukrzycą typu 1 oraz podwyższonym obciążeniem emocjonalnym i HbA1c. Programy obejmowały podejście edukacyjne, emocjonalne i ich połączenie. Autorzy oceniali odrębnie obciążenie związane z cukrzycą i HbA1c, w kilku momentach obserwacji do 12 miesięcy. Wszystkie trzy grupy uzyskały poprawę obu wyników, lecz porównania między grupami różniły się zależnie od analizowanego punktu końcowego. Grupa łącząca podejścia nie uzyskała największej poprawy we wszystkich miarach. To przykład, dlaczego samo dodawanie elementów programu nie gwarantuje przewagi. Nie było w tym porównaniu grupy bez aktywnego programu; nie należy przypisywać całego przyrostu pojedynczej technice ani przekładać wyników zbiorczych na gwarancję indywidualną.
+
+### Stacja F1. Sześć przypadków interpretacji
+
+| Karta | Materiał fikcyjny | Rozwiązanie modelowe |
+|---|---|---|
+| F1 | Zmianę obciążenia emocjonalnego przedstawiono jako potwierdzoną poprawę wszystkich hormonów. | Zachować odrębne wyniki i ich miary. |
+| F2 | Uzyskano poprawę w trzech aktywnych grupach, uznano ją za porównanie z brakiem leczenia. | Sprawdzić rzeczywiste grupy kontrolne i zakres wniosku. |
+| F3 | Program złożony nazwano z założenia lepszym w każdym wyniku. | Odczytać rezultaty oddzielnie, nie opierać się na liczbie składników. |
+| F4 | Wynik w populacji dorosłych z cukrzycą typu 1 zastosowano bez objaśnienia do każdego zaburzenia endokrynologicznego. | Nazwać badaną populację i ograniczenie uogólnienia. |
+| F5 | Potwierdzony kontakt z poradnią nazwano klinicznie istotnym zmniejszeniem obciążenia emocjonalnego. | Rozróżnić realizację kontaktu i niezależną ocenę wyniku. |
+| F6 | W scenariuszu obawa przed rozmową ma usprawiedliwić opóźnienie natychmiastowej pomocy. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+### Stacja F2. Metryka wniosku
+
+Wybierz kartę i wypełnij cztery pola: populacja, porównanie, wynik, ograniczenie. Z 30 fikcyjnych raportów 20 określa porównanie, 18 nazwę wyniku, 14 oba. Oba: 14/30 ≈ 46,7%; tylko porównanie: 6; tylko wynik: 4; brak obu: 6. To kompletność opisu, nie efekt terapii. Ocena (8 pkt): cztery pola po dwa punkty. Nie realizujemy programu psychoterapii, nie interpretujemy osobistych skal i nie zmieniamy leczenia; H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. American Diabetes Association Professional Practice Committee. Facilitating positive health behaviors and well-being to improve health outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [ADA](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
@@ -111,5 +130,7 @@ Wybierz kartę. Wypełnij cztery rubryki: czego potrzebuje osoba; jaka informacj
 5. National Institute for Health and Care Excellence. Eating disorders: recognition and treatment. NG69. [NICE](https://www.nice.org.uk/guidance/ng69/chapter/recommendations).
 
 6. National Institute for Health and Care Excellence. Shared decision making. NG197. 2021, zalecenia 1.2.9–1.2.14. [NICE](https://www.nice.org.uk/guidance/ng197/chapter/recommendations) (EN, odsyłacz do źródła, sprawdzono 28.12.2026).
+
+7. Hessler DM, Fisher L, Guzman S, et al. EMBARK: A Randomized, Controlled Trial Comparing Three Approaches to Reducing Diabetes Distress and Improving HbA1c in Adults With Type 1 Diabetes. Diabetes Care. 2024;47:1370–1378. doi:10.2337/dc23-2452. [PubMed PMID 38809903](https://pubmed.ncbi.nlm.nih.gov/38809903/), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji narzędzi i materiałów terapii.
 
 Źródła pierwotnego szkicu sprawdzono 24.12.2026; nowe źródło i NG69 sprawdzono 28.12.2026; recenzja kliniczna i próba importu Moodle pozostają otwarte.
