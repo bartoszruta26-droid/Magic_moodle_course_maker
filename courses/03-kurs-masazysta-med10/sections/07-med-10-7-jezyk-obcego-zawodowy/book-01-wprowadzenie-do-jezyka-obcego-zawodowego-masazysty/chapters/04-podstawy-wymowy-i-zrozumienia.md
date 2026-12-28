@@ -1,55 +1,86 @@
 # 7.1.3. Podstawy wymowy i zrozumienia
 
-*Rozdział szczegółowy (podrozdział) tematu 7.1 — Wprowadzenie do języka obcego zawodowego masażysty*
+*Podrozdział 7.1 — Wprowadzenie do języka obcego zawodowego masażysty*
 
-## Dlaczego to ważne
+> Materiał dydaktyczny do przeglądu nauczyciela języka i osoby odpowiedzialnej za bezpieczeństwo zawodowe. Zastępuje wcześniejszy nietematyczny szablon o technikach masażu. Ćwiczenia dotyczą fikcyjnych krótkich komunikatów, nie badania osób. Kurs nie nadaje państwowych kwalifikacji MED.10. Cel 2500–3500 słów.
 
-Masaż stawowy (arthrum massage): pracy torebki, więzadeł i mięśni okołostawowych; techniki: głaskanie kierunkowe, rozcieranie okrężne wokół szpary, delikatne trakcje TYLKO po szkoleniu i przy braku przeciwwskazań. Ostry wysięk, gorąca opuchnięty staw = przeciwwskazanie miejscowe. Stawy endoprotezowane: żadnych manipulacji rotacyjnych ponad fizjologiczny zakres, informacja o typie protezy w karcie.
+## 1. Zrozumiałość, nie perfekcyjny akcent
 
-## Istota zagadnienia — ujęcie systematyczne
+W pracy zawodowej celem ćwiczeń fonetycznych nie jest naśladowanie konkretnego akcentu regionalnego. Najważniejsza jest możliwość zrozumienia informacji, zgłoszenia problemu i przerwania działania. Osoba mówiąca z obcym akcentem może przekazywać informacje bardzo precyzyjnie, natomiast płynna wymowa nie gwarantuje prawidłowego znaczenia. Tempo, akcent wyrazowy, długość pauz, tło akustyczne i dobór prostych słów wpływają na odbiór. W razie braku wspólnego języka należy zapewnić odpowiednie wsparcie językowe, a nie pozorować zrozumienia.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+## 2. Słuchanie i znaczenie w kontekście
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+W ćwiczeniu posługujemy się zapisem słowa, nagraniem dostępnym bezpośrednio u wydawcy oraz polskim objaśnieniem. Nagranie słownikowe nie jest gotowym materiałem do kopiowania i nie jest podstawą do rozpoznania objawu.
 
-## Metodyka postępowania — krok po kroku
+| Wyrażenie EN | Znaczenie PL | Uwaga do wymowy |
+|---|---|---|
+| pain | ból | /peɪn/ — jedna sylaba, dyftong; [odsłuchaj][1] |
+| pressure | nacisk, ucisk w zależności od kontekstu | /ˈpreʃ.ər/ — akcent na pierwszej sylabie, wariant wymowy zależny od regionu; [odsłuchaj][2] |
+| numbness | drętwienie, zdrętwienie | /ˈnʌm.nəs/ — litera b nie jest wymawiana; [odsłuchaj][3] |
+| stop | zatrzymać, przerwać | Słowo ma być rozpoznawalne i wyrażone jednoznacznie. |
+| repeat | powtórzyć | Nie oznacza samodzielnego powtarzania zabiegu, lecz w zdaniu może dotyczyć wypowiedzi. |
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+Weryfikowane odsyłacze Cambridge zawierają różne warianty angielskiej wymowy. Nie kopiujemy dźwięku. W rozmowie „pressure” może oznaczać nacisk związany z czynnością albo opisywane przez osobę odczucie ucisku. W razie niejasności nie interpretujemy tego automatycznie jako akceptacji nacisku lub określonej choroby.
 
-## Scenariusz sytuacyjny (studium przypadku)
+## 3. Krótkie komunikaty i pauzy
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+| Polski | Angielski | Niemiecki |
+|---|---|---|
+| Proszę powiedzieć to jeszcze raz. | Please say that again. | Bitte sagen Sie das noch einmal. |
+| Czy może Pan/Pani mówić wolniej? | Could you speak more slowly? | Könnten Sie bitte langsamer sprechen? |
+| Nie jestem pewna, czy rozumiem. | I'm not sure I understand. | Ich bin nicht sicher, ob ich Sie richtig verstehe. |
+| Możemy zrobić przerwę. | We can pause. | Wir können eine Pause machen. |
+| Możemy przerwać w dowolnym momencie. | We can stop at any time. | Wir können jederzeit aufhören. |
+| Potrzebuję odpowiedniej pomocy językowej. | I need appropriate language support. | Ich brauche geeignete Sprachunterstützung. |
 
-## Najczęstsze błędy początkujących
+To autorskie przykłady językowe, nie oświadczenia o zgodzie na świadczenie. Rozmowa przez tłumacza nie znosi obowiązku rzetelnej komunikacji i ochrony prywatności.
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+## 4. Stacja A. Od słowa do zdania
 
-## Pytania utrwalające
+Prowadzący wybiera trzy spośród powyższych haseł i odtwarza nagrania na stronie słownika, o ile strona jest dostępna. Następnie uczestnik czyta fikcyjne zdania, np. „Please repeat the word” i „I am not sure what you mean by pressure”. Zadaniem jest wskazanie znaczenia i możliwej niejednoznaczności. Ćwiczenie można wykonać bez dźwięku, dopasowując tekst i tłumaczenie. Uczestnicy nie podają własnych objawów. Każdy może odmówić odczytywania na głos.
 
-1. Omów mechanizmy leżące u podstaw: Podstawy wymowy i zrozumienia. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+## 5. Stacja B. Rozpoznanie nieporozumienia
 
-## Słowniczek minimalny
+[AHRQ, Teach-Back][4] opisuje sprawdzanie jasności przekazu przez możliwość przedstawienia jego sensu własnymi słowami. To nie jest egzamin językowy osoby korzystającej z opieki. W fikcyjnym modelu, jeśli wyjaśnienie było niejasne, mówimy prościej, stosujemy dopuszczone dodatkowe wsparcie i ponownie sprawdzamy sens. Nie traktujemy milczenia jako zgody.
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| W1 | Uczestnik poprawnie powtarza słowo, lecz nie zna znaczenia. | Powiązać słowo z prostym kontekstem i tłumaczeniem. |
+| W2 | „Pressure” usłyszano, ale nie wiadomo, w jakim znaczeniu. | Zadać neutralne pytanie o sens, nie zgadywać. |
+| W3 | Wypowiedź ma nietypowy akcent. | Skupić się na treści, nie oceniać pochodzenia osoby. |
+| W4 | W odpowiedzi na pytanie o zrozumienie osoba milczy. | Nie odczytywać milczenia jako zgody. |
+| W5 | Słowo „stop” zignorowano jako ćwiczenie wymowy. | Respektować przerwanie; nie wykonywać działań na osobie. |
+| W6 | Model opisuje realne nagłe zagrożenie. | Wezwać właściwą pomoc 112/999, nie odraczać jej dla tłumaczenia ćwiczenia. |
 
----
+## 6. Stacja C. Sprawdzenie zrozumiałości
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+W grupie modelowych 12 kart 9 zawiera poprawne tłumaczenie, 8 wyjaśnienie kontekstu, 6 oba pola. Oba: 50%; co najmniej jedno: 11/12 ≈ 91,7%. Jedna karta nie zawiera żadnego pola. To rachunek kompletności materiału dydaktycznego, nie miara zdolności językowej osoby. Po dwa punkty za kartę i cztery za wskazanie ograniczenia oraz jasny komunikat. Nie zmieniamy formalnego oceniania kursu.
+
+~~~mermaid
+flowchart TD
+ A[Uslyszany lub przeczytany komunikat] --> B[Znaczenie w kontekscie]
+ B --> C{Czy zrozumiano?}
+ C -->|Niepewnosc| D[Wyjasnienie i wsparcie]
+ D --> B
+ C -->|Tak| E[Potwierdzenie sensu]
+~~~
+
+Opis alternatywny: znaczenie ustalamy w kontekście i w razie niepewności ponawiamy wyjaśnienie. Właściwa pomoc w sytuacji alarmowej ma pierwszeństwo.
+
+[H5P — cztery pola zrozumiałości](07_01_03_cztery_pola_wymowy.h5p): klikalna plansza, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i ćwiczenia. Pakiet content-only; render i import Moodle wymagają testu.
+
+## Źródła
+
+1. Cambridge Dictionary. [Pain — pronunciation][1], EN.
+2. Cambridge Dictionary. [Pressure — pronunciation][2], EN.
+3. Cambridge Dictionary. [Numbness — pronunciation][3], EN.
+4. AHRQ. [TeamSTEPPS: Teach-Back][4], EN, materiał edukacyjny.
+
+[1]: https://dictionary.cambridge.org/pronunciation/english/pain
+[2]: https://dictionary.cambridge.org/pronunciation/english/pressure
+[3]: https://dictionary.cambridge.org/pronunciation/english/numbness
+[4]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html
+
+Odczyt 28.12.2026, odsyłacze bez reprodukcji nagrań. Recenzja językowa i zawodowa otwarte.
 
 <!-- subch-v2 -->
