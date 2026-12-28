@@ -108,6 +108,34 @@ W materiale wideo British Council [9] można wysłuchać przykładowych reakcji 
 
 Napisz krótką wiadomość do fikcyjnego odbiorcy: przeprosiny za niejasność, potwierdzony fakt oraz pytanie doprecyzowujące. Oddziel informację sprawdzoną od tej, która jeszcze wymaga weryfikacji. W parach można porównać wersję pisemną i ustną; osoba, która woli nie mówić, wykonuje całość pisemnie. Ocena (8 punktów): funkcja językowa 2, jasne sprostowanie 2, brak wymuszenia 2, zgodność z kartą 2. Błędne potwierdzenie nieznanej daty wymaga poprawy niezależnie od wyniku.
 
+## 9. Uprzejma korespondencja organizacyjna
+
+Wiadomość formalna ma wskazać przedmiot kontaktu, konkretne pytanie i oczekiwany następny krok. Nie wymaga długich formuł ani prywatnych wyjaśnień. British Council [10,11] omawia prośby pisemne, odpowiedni poziom formalności i zakończenie wiadomości. W tradycyjnym stylu brytyjskim *Yours faithfully* stosuje się często po zwrocie do nieznanego z nazwiska odbiorcy, a *Yours sincerely* po imiennym powitaniu. W zawodowej poczcie elektronicznej *Best regards* lub *Kind regards* również są powszechnie używane. Dobór zależy od kontekstu, nie od automatycznej hierarchii rozmówców.
+
+| Część | Własny przykład EN | Cel |
+|---|---|---|
+| Temat | Appointment time confirmation | Szybka orientacja, bez ujawniania danych zdrowotnych. |
+| Powitanie | Dear Reception Team, | Uznanie roli odbiorcy bez zgadywania nazwiska. |
+| Prośba | Could you confirm which time is correct? | Pytanie o jedną informację. |
+| Ograniczenie | I have received two different time slots. | Jawne wskazanie sprzeczności. |
+| Następny krok | Please let me know when the details have been checked. | Oczekiwanie potwierdzenia, nie założenie decyzji. |
+| Zakończenie | Kind regards, Alex | Neutralne zakończenie ćwiczeniowej wiadomości. |
+
+### Pracownia G. Sześć kart redakcji
+
+| Karta | Modelowy materiał | Odpowiedź modelowa |
+|---|---|---|
+| ZG19 | Send me the time now. | Could you confirm the time, please? — konkretna prośba bez rozkazu. |
+| ZG20 | Where the reception is? | Could you tell me where the reception is? — poprawny szyk pytania pośredniego. |
+| ZG21 | I am write to confirm the room. | I am writing to confirm the room. — właściwa konstrukcja czasownika. |
+| ZG22 | Wiadomość podaje poufny szczegół, zbędny do zapytania o salę. | Subject: Room details. — neutralny temat i tylko niezbędne informacje. |
+| ZG23 | Prośbę o nową godzinę nazwano potwierdzoną rezerwacją. | I have requested a new time. I am waiting for confirmation. — rozróżnienie statusów. |
+| ZG24 | Zakończenie wiadomości ma wymuszać zgodę odbiorcy. | Thank you for checking. — uprzejmość bez nacisku. |
+
+### Pracownia H. Wiadomość przed i po korekcie
+
+Przygotuj fikcyjny e-mail zawierający niejasny termin oraz jedno pytanie o potwierdzenie. Zaznacz różnicę między *requested* (poproszono) a *confirmed* (potwierdzono). Nie wysyłaj wiadomości, nie wpisuj prawdziwego adresu, informacji zdrowotnych ani danych osoby. Ocena (8 punktów): temat, prośba, stan potwierdzenia i poprawne zakończenie po dwa. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Cambridge Dictionary. [Requests](https://dictionary.cambridge.org/grammar/british-grammar/requests), EN.
@@ -121,6 +149,9 @@ Napisz krótką wiadomość do fikcyjnego odbiorcy: przeprosiny za niejasność,
 
 8. Cambridge Dictionary. [Please and thank you](https://dictionary.cambridge.org/us/grammar/british-grammar/thank-you), EN, odczyt 28.12.2026.
 9. British Council. [Apologising, Speaking A2](https://learnenglish.britishcouncil.org/free-resources/speaking/a2/apologising), EN, wideo i tekst, odczyt 28.12.2026; odsyłacz bez licencji na reprodukcję.
+
+10. British Council. [An email request](https://learnenglish.britishcouncil.org/free-resources/writing/c1/email-request), EN, C1, odczyt 28.12.2026.
+11. British Council. [An email to ask a colleague to do something](https://learnenglish.britishcouncil.org/free-resources/writing/a2/email-ask-colleague-do-something?page=1), EN, A2, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów, własne przykłady.
 
 [1,2]: https://dictionary.cambridge.org/grammar/british-grammar/requests
 [3,4]: https://www.gov.pl/web/rpp/szacunek-w-komunikacji-poradnik-dobrej-komunikacji
