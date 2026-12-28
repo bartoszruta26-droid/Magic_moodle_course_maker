@@ -1,0 +1,8 @@
+# Multimedia 3.4
+
+- [H5P: cztery pola łańcucha](../h5p/03_04_cztery_pola_lancucha.h5p) — autorska numerowana abstrakcyjna infografika, cztery hotspoty, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Wspólny szablon graficzny, opisy dla tematu; alternatywa tekstowa [rozdział](../3_4_lancuchy_kinematyczne.md). Pakiet content-only, renderer i import nieprzetestowane.
+- [OpenStax 9.1](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints) i [9.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements), EN, CC BY-NC-SA, tylko odsyłacze do ilustracji w źródle.
+- [Badanie pierwotne PMID 9565938](https://pubmed.ncbi.nlm.nih.gov/9565938/), EN, odsyłacz bez reprodukcji.
+- Autorski Mermaid w rozdziale, z opisem alternatywnym; nie wykonywano renderowania.
+
+Odczyt 28.12.2026. Bez zdjęć osób, materiałów chronionych i procedur na ludziach.

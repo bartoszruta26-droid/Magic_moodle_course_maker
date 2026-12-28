@@ -68,7 +68,7 @@
    - 3.3.1. Podstawy teoretyczne i anatomia kliniczna
    - 3.3.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 3.3.3. Przypadek kliniczny, dokumentacja i samoocena
-3.4. Łańcuchy kinematyczne
+3.4. Łańcuchy kinematyczne — [materiał praktyczny](3_4_lancuchy_kinematyczne.md), [H5P do pilotażu](h5p/03_04_cztery_pola_lancucha.h5p)
    - 3.4.1. Podstawy teoretyczne i anatomia kliniczna
    - 3.4.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 3.4.3. Przypadek kliniczny, dokumentacja i samoocena

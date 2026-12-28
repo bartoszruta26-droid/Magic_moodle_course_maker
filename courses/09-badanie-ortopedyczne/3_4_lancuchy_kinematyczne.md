@@ -1,0 +1,76 @@
+# 3.4. Łańcuchy kinematyczne
+
+[Spis treści](course.md) · [H5P: cztery pola łańcucha](h5p/03_04_cztery_pola_lancucha.h5p) · [Rejestr multimediów](media/03_04_rejestr.md)
+
+> Projekt do niezależnego przeglądu ortopedy, fizjoterapeuty i pedagoga medycznego. Wszystkie modele, liczby i opisy są fikcyjne. Nie wykonujemy badań ruchowych, prób obciążeniowych, prowokacji dolegliwości ani demonstracji na osobach. Schemat nie służy obliczaniu rzeczywistych sił ani kwalifikowaniu do ćwiczeń lub leczenia. Cel docelowy 2500–3500 słów.
+
+## 3.4.1. Podstawy teoretyczne i anatomia kliniczna
+
+Łańcuch kinematyczny to sposób opisu połączonych segmentów z uwzględnieniem relacji pomiędzy nimi. W modelu układu ruchu segmenty symbolizują części ciała, a połączenia odpowiadają uproszczonym relacjom między strukturami. Kinematyka opisuje zmiany położenia bez konieczności określania sił odpowiedzialnych za te zmiany. Kinetyka uwzględnia siły i momenty. Dwa podobne opisy ruchu nie dowodzą, że w rzeczywistych warunkach wystąpiły identyczne obciążenia tkanek.
+
+OpenStax, rozdziały 9.1 i 9.5 [1,2], omawia różnorodność połączeń stawowych oraz język służący opisowi ruchów. Model uproszczony nie odwzorowuje automatycznie całej złożoności stawu. Odróżniać należy ruch segmentu względem otoczenia i ruch względem sąsiedniego segmentu. W pracowni nie potrzebujemy dokładnego modelu anatomicznego: celem jest rozumienie relacji oraz warunków opisu, a nie odtwarzanie mechaniki klinicznej człowieka.
+
+W typowym języku biomechaniki rozróżnia się sytuacje, w których końcowy segment jest swobodny, oraz sytuacje, w których jego ruch ogranicza relacja z otoczeniem. W dokumentacji termin „otwarty” lub „zamknięty” powinien mieć określony kontekst. Podparcie nie oznacza bezruchu wszystkich struktur i nie przesądza o bezpieczeństwie. Warunki mogą się zmieniać w trakcie tej samej czynności. Z tego powodu klasyfikacja jest opisem modelu, a nie niezależnym stopniem trudności lub kategorią ryzyka.
+
+W historycznym badaniu Escamilli i wsp. [3] zestawiono dane kinematyczne, kinetyczne i elektromiograficzne dziesięciu uczestników w wybranych zadaniach. Nie były to badania skuteczności leczenia. Dobór warunków, niewielka grupa i modelowanie sił wewnętrznych ograniczają wnioski. Nie wyprowadzamy uniwersalnej przewagi jednego rodzaju łańcucha ani zaleceń treningowych. Jedna klasyfikacja zadania nie zastępuje odpowiedniej oceny osoby, jej możliwości i celów.
+
+### Cztery pola dokumentacji
+
+| Pole | Modelowy zapis | Czego nie rozstrzyga |
+|---|---|---|
+| Segment | Abstrakcyjny odcinek A i segment B. | Budowy tkanek lub ich stanu. |
+| Połączenie | Relacja pomiędzy A i B jest oznaczona. | Sił i momentów w rzeczywistym stawie. |
+| Warunki | Końcowy element ma określone ograniczenie. | Bezpieczeństwa lub poprawności wykonania ruchu. |
+| Źródło i zakres | Rysunek jest dwuwymiarowym modelem. | Pełnej trójwymiarowej geometrii i wyniku klinicznego. |
+
+## 3.4.2. Procedura praktyczna, bezpieczeństwo i interpretacja
+
+### Stacja A. Czytanie abstrakcyjnego schematu
+
+Pracujemy na papierowych modelach z trzema oznaczeniami A, B i C. Nie tworzymy urządzenia ani fizycznego układu do obciążania. W pierwszej karcie zapisano relacje A–B i B–C. W drugiej dodano relację C–otoczenie. Uczestnik wskazuje, które informacje zostały zmienione, a które w obu modelach są nieznane. Rysunki nie podają wymiarów, sił ani parametrów sprzętu.
+
+~~~mermaid
+flowchart TD
+ A[Abstrakcyjny segment A] --> B[Segment B]
+ B --> C[Segment C]
+ C --> D{Czy zapisano ograniczenie?}
+ D -->|Tak| E[Opis warunku modelu]
+ D -->|Nie| F[Oznacz brak danych]
+ E --> G[Zakres wniosku]
+ F --> G
+~~~
+
+Opis alternatywny: trzy umowne segmenty oraz odrębne pole informujące, czy końcowy warunek został zapisany. Strzałki przedstawiają kolejność analizy, nie kierunek siły.
+
+### Stacja B. Relacja i jej granice
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| LK1 | Oba segmenty opisano względem innych punktów odniesienia. | Zachować odrębne układy; nie porównywać bez ujednolicenia metryki. |
+| LK2 | Na rysunku podano wyłącznie położenie. | Nie wnioskować o sile; wskazać brak informacji. |
+| LK3 | Nie odnotowano warunku końcowego. | Zachować niewiadomą zamiast narzucania klasyfikacji. |
+| LK4 | Oba schematy mają tę samą etykietę, lecz inną liczbę połączeń. | Odczytać strukturę obu modeli i definicję etykiety. |
+| LK5 | Z klasyfikacji modelu wyprowadzono pewność bezpieczeństwa ruchu. | Rozpoznać przekroczenie zakresu modelu. |
+| LK6 | W fikcyjnym scenariuszu pojawia się ciężkie nagłe pogorszenie po urazie. | Uzyskać właściwą natychmiastową pomoc przy realnym zagrożeniu; nie wykonywać prób. |
+
+### Stacja C. Rachunek kompletności
+
+W 18 fikcyjnych rekordach 14 opisuje segmenty, 12 warunek końcowy, dziewięć oba pola. Oblicz udział rekordów z obu polami i rozdziel kategorie. Rozwiązanie: 9/18 = 50%; tylko segmenty: 5; tylko warunek: 3; brak obu: 1. Suma wynosi 18. Wynik dotyczy kompletności schematów, nie ruchomości, sprawności lub jakości zdrowia ludzi.
+
+## 3.4.3. Przypadek kliniczny, dokumentacja i samoocena
+
+Fikcyjny opis od specjalisty zawiera wzmiankę o zmianie położenia i ograniczeniach zadania, lecz nie podaje, w jakiej płaszczyźnie prowadzono analizę. Właściwe zadanie kursanta to zachowanie treści, nazwanie brakującego pola i sformułowanie pytania o metrykę. Nie należy samodzielnie wnioskować o osłabieniu określonej struktury, przyczynie dolegliwości czy potrzebie konkretnego ćwiczenia. Dokumentacja zgłoszonej funkcji i interpretacja kliniczna są odrębnymi obszarami.
+
+Przykładowa notatka: „Model zawiera opis dwóch segmentów i zmianę relacji końcowej. Nie podano układu odniesienia ani miary obciążenia. Przed porównaniem potrzebne jest potwierdzenie zakresu danych przez odpowiedzialny zespół.” Ten tekst nie stanowi protokołu badania.
+
+Oceniaj po dwa punkty za każdą kartę, cztery za obliczenia oraz cztery za metrykę i granice wniosku; razem 20. Nie ma zaliczenia na podstawie obserwacji rzeczywistych osób. Błędne utożsamienie modelu z rozpoznaniem wymaga poprawy niezależnie od punktacji.
+
+H5P zawiera abstrakcyjną numerowaną infografikę z czterema hotspotami, cztery wybierane etapy, animację 3,2 s i trzy decyzje z indywidualnym feedbackiem; wspólny autorski szablon. Alternatywa tekstowa: tabela czterech pól i karty LK1–LK6. Pakiet content-only, rzeczywiste testy renderowania, klawiatury i import Moodle pozostają otwarte.
+
+## Źródła
+
+1. OpenStax. [Anatomy and Physiology 2e, Classification of Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints), EN.
+2. OpenStax. [Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements), EN. [Licencja wydania](https://openstax.org/books/anatomy-and-physiology-2e/pages/preface) CC BY-NC-SA; odsyłacze bez reprodukcji ilustracji i treści.
+3. [Biomechanics of the knee during closed kinetic chain and open kinetic chain exercises](https://pubmed.ncbi.nlm.nih.gov/9565938/). Med Sci Sports Exerc. 1998. doi:10.1097/00005768-199804000-00014. EN, abstrakt badania pierwotnego; odsyłacz bez reprodukcji protokołu.
+
+Odczyt 28.12.2026. Recenzja kliniczna i dydaktyczna oraz test Moodle otwarte.
