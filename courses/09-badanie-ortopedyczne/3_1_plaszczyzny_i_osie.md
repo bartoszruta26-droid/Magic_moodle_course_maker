@@ -177,6 +177,21 @@ W pierwszych trzech przykładach długość wektora wynosi 5 zarówno przed, jak
 
 **Ocena jakości.** W 16 modelowych raportach 12 określa orientację układu, dziewięć podaje stronę, siedem oba. Oba: 43,75%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. Jest to kompletność metadanych, nie stwierdzenie prawidłowej anatomii. Po dwa punkty za kartę i cztery za uzasadnienie różnicy obrotu od odbicia. Nie wykonujemy badań osób ani nie modyfikujemy rzeczywistych obrazów klinicznych.
 
+## 3.1.10. Pracownia J — powtarzalność, odtwarzalność i porównanie kąta
+
+Międzynarodowy słownik metrologii JCGM 200:2012 odróżnia warunki powtarzalności i odtwarzalności pomiaru. W pierwszym przypadku porównywane pomiary odbywają się w określonym zestawie tych samych warunków, w tym z identyczną procedurą, systemem i operatorem, w krótkim odstępie. Odtwarzalność wiąże się z porównaniem pomiarów w określonych odmiennych warunkach, które należy jawnie opisać. W ortopedycznej dokumentacji kąta sama zgodność liczb nie dowodzi prawidłowej osi ani pełnej trafności klinicznej. W ćwiczeniu nie wykonujemy rzeczywistych pomiarów ludzi.
+
+| Karta | Fikcyjny model | Rozwiązanie |
+|---|---|---|
+| J1 | Oś i procedura pozostają te same, wartości 30°, 31°, 29°. | Średnia 30°, rozstęp 2°; opis modelowej zmienności. |
+| J2 | Zmieniono układ odniesienia między zapisami. | Wskazać ograniczenie bezpośredniego porównania. |
+| J3 | Wyniki dwóch operatorów mają tę samą wartość. | Nie wnioskować z jednego przypadku o odtwarzalności całej metody. |
+| J4 | Trzy wyniki są identyczne, ale źle zdefiniowano oś. | Powtarzalność nie gwarantuje prawidłowej reprezentacji. |
+| J5 | Stan modelowy nie ma ważnej współrzędnej. | Nie imputować wyniku kąta. |
+| J6 | Zaokrąglenie zmieniono z pełnych stopni na dziesiąte części stopnia. | Rozdzielić precyzję zapisu i rzeczywistą niepewność pomiaru. |
+
+W modelu 12 kart dziewięć identyfikuje oś i osiem procedurę, sześć oba pola. Wynik oba: 50%, co najmniej jedno: 91,7%. Jedna karta nie zawiera żadnego. To audyt metadanych, a nie wyznaczanie klinicznego błędu pomiaru. Wskaż warunki porównania i ich ograniczenia; po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. OpenStax. [Anatomical Terminology, Anatomy and Physiology 2e, §1.6][1], EN, odsyłacz do podręcznika, bez kopiowania ilustracji.
@@ -204,5 +219,7 @@ W pierwszych trzech przykładach długość wektora wynosi 5 zarówno przed, jak
 9. OpenStax. [University Physics 1: Chapter 2 Summary](https://openstax.org/books/university-physics-volume-1/pages/2-summary), EN; matematyczny materiał pomocniczy, odsyłacz bez reprodukcji.
 
 10. MIT OpenCourseWare. [RES.18-011 Algebra I Student Notes, wykład 12: Orthonormal Matrices](https://ocw.mit.edu/courses/res-18-011-algebra-i-student-notes-fall-2021/mit18_701f21_full_lec_new.pdf#page=57), EN; matematyczny materiał pomocniczy, odsyłacz bez reprodukcji.
+
+11. JCGM. [International Vocabulary of Metrology, JCGM 200:2012, §2.20–2.25](https://www.bipm.org/documents/20126/2071204/JCGM_200_2012.pdf/f0e1ad45-d337-bbeb-53a6-15fe649d0ff1?download=true&version=1.8#page=39), EN; materiał metrologiczny, nie kliniczny protokół pomiaru, odsyłacz.
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów; recenzja kliniczna otwarta.
