@@ -16,6 +16,20 @@ Od opinii większości nie zależy stan rzeczy, którego dotyczy twierdzenie. Mo
 
 **Klucz:** A1 wymaga sprawdzenia zakresu katalogu. A2 mówi o doświadczeniu konkretnej osoby, które ma znaczenie, lecz nie rozstrzyga liczebności zbioru. A3 mówi o opiniach, nie stanowi samodzielnego potwierdzenia ich prawdziwości. Zapisz własnymi słowami jeden warunek, który pozwoliłby rozstrzygnąć różnicę między A1 i A3, np. sprawdzenie pełnego wykazu. Nie potrzebujesz osobistych danych ani deklaracji przekonań.
 
+## Dodatkowy wybór A: prawdziwy wniosek, poprawne uzasadnienie
+
+[OpenStax, 5.3](https://openstax.org/books/introduction-philosophy/pages/5-3-arguments) proponuje osobną kontrolę treści przesłanek i sposobu przejścia do wniosku. Z kolei św. Tomasz z Akwinu w *Summa theologiae*, I, q. 16, a. 1, ujmuje prawdę poznania przez odniesienie intelektu do poznawanej rzeczywistości. W tym ćwiczeniu nie utożsamiamy poprawnej formy argumentu z prawdziwością jego przesłanek.
+
+| Karta | Modelowe rozumowanie | Odpowiedź |
+|---|---|---|
+| A4 | Każdy przedmiot w pudełku ma kod A. Kartonik jest w pudełku. Zatem ma kod A. | Wniosek wynika z przesłanek; ich zgodność ze stanem pudełka pozostaje do sprawdzenia. |
+| A5 | Biblioteka ma 10 półek. W modelu 2 + 2 = 4. Więc 2 + 2 = 4, ponieważ jest 10 półek. | Wynik rachunku jest prawdziwy, lecz liczba półek go nie uzasadnia. |
+| A6 | Wszystkie fikcyjne zgłoszenia z listy X otrzymały odpowiedź; kod P jest na X. | W modelu P otrzymał odpowiedź, jeśli obie przesłanki są prawdziwe. |
+
+Zapisz wniosek każdego argumentu oraz oddzielnie metrykę potwierdzającą przesłanki. Wybierz jeden argument i wskaż, co trzeba sprawdzić, zanim użyje się go jako uzasadnienia decyzji. Nie wymagamy deklaracji światopoglądowej. [Powtórka H5P](../media/cztery_pola_uzasadnienia.h5p) pozostaje materiałem uzupełniającym do pilotażu.
+
 Poprawna odpowiedź jest początkiem uzasadnienia, nie końcem refleksji. Przejdź do podsumowania przyciskiem przygotowanym w lekcji. Na podstawie plików źródłowych nie można jeszcze potwierdzić, że przycisk działa po imporcie.
 
-Źródła odczytano 27.12.2026, EN; odsyłacze bez reprodukcji tekstów.
+Dodatkowe źródło: [Tomasz z Akwinu, Summa theologiae, I, q. 16, a. 1](https://www.newadvent.org/summa/1016.htm), EN, odczyt 28.12.2026.
+
+Źródła odczytano 27.12.2026 i 28.12.2026, EN; odsyłacze bez reprodukcji tekstów.
