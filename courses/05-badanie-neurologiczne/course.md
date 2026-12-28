@@ -1131,6 +1131,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Decyzje dotyczące terapii podtrzymujących życie
 
 ### 14.6. Etyka badań naukowych i nowych technologii
+
+- [Rozdział 14.6](14_6_etyka_badan_naukowych_i_nowych_technologii.md) · [H5P: wersja i etyka](h5p/14_06_cztery_pola_wersji_i_etyki.h5p)
 - Świadoma zgoda na udział w badaniu
 - Ochrona danych i materiału biologicznego
 - Konflikt interesów

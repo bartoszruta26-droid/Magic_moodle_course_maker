@@ -1320,13 +1320,15 @@ W tym rozdziale „diagnostyka różnicowa” oznacza rozróżnianie typów prze
 
 ---
 
-## 20. Warsztaty praktyczne i stacje OSCE
+## 20. Warsztaty praktyczne – analiza fikcyjnych dokumentów
 
-### 20.1. Stacja OSCE 1 – uzyskiwanie zgody od osoby z afazją
+Stacje są wyłącznie ćwiczeniami stolikowymi. Nie przeprowadza się badań, nie uzyskuje zgód od rzeczywistych osób, nie wykorzystuje danych genetycznych ani urządzeń EEG/BCI. W zadaniach uczestnik analizuje hipotetyczny opis projektu i zapisuje propozycje do oceny przez uprawniony zespół; nie realizuje wskazanych działań na osobach lub systemach.
+
+### 20.1. Stacja 1 – ocena fikcyjnego opisu informacji i zgody przy afazji
 
 **Cel:** sprawdzenie, czy uczestnik potrafi dostosować proces informacji i zgody.
 
-**Scenariusz:** pacjent po udarze rozumie proste polecenia, ale ma ograniczoną ekspresję mowy. Zaproszono go do badania EEG.
+**Scenariusz fikcyjny:** w opisie pacjent po udarze rozumie proste polecenia, ale ma ograniczoną ekspresję mowy. Zaproszono go do badania EEG.
 
 **Zadania:**
 1. przedstawić cel badania;
@@ -1338,11 +1340,11 @@ W tym rozdziale „diagnostyka różnicowa” oznacza rozróżnianie typów prze
 
 **Kryteria oceny:** prosty język, brak nacisku, poszanowanie tempa pacjenta, prawidłowe rozpoznanie ograniczeń komunikacyjnych i odróżnienie afazji od braku zdolności do decyzji.
 
-### 20.2. Stacja OSCE 2 – ocena projektu z BCI
+### 20.2. Stacja 2 – ocena projektu z BCI
 
 **Cel:** identyfikacja ryzyk i wymaganych zabezpieczeń.
 
-**Scenariusz:** zespół planuje badanie wszczepialnego interfejsu mózg–komputer u osób z ciężkim porażeniem.
+**Scenariusz fikcyjny:** zespół planuje badanie wszczepialnego interfejsu mózg–komputer u osób z ciężkim porażeniem.
 
 **Zadania:**
 1. wskazać główne ryzyka zabiegu i urządzenia;
@@ -1354,11 +1356,11 @@ W tym rozdziale „diagnostyka różnicowa” oznacza rozróżnianie typów prze
 
 **Kryteria oceny:** kompleksowość, proporcjonalność, uwzględnienie autonomii i prywatności mentalnej oraz plan awaryjny.
 
-### 20.3. Stacja OSCE 3 – incydent dotyczący danych genetycznych
+### 20.3. Stacja 3 – incydent dotyczący danych genetycznych
 
 **Cel:** prawidłowa reakcja na naruszenie poufności.
 
-**Scenariusz:** plik z wynikami genetycznymi został wysłany do niewłaściwego odbiorcy.
+**Scenariusz fikcyjny:** plik z wynikami genetycznymi został wysłany do niewłaściwego odbiorcy.
 
 **Zadania:**
 1. zabezpieczyć dalszy dostęp;
@@ -1370,11 +1372,11 @@ W tym rozdziale „diagnostyka różnicowa” oznacza rozróżnianie typów prze
 
 **Kryteria oceny:** szybkość, brak ukrywania zdarzenia, zachowanie dowodów i prawidłowa eskalacja.
 
-### 20.4. Stacja OSCE 4 – konflikt interesów
+### 20.4. Stacja 4 – konflikt interesów
 
 **Cel:** rozpoznanie i zarządzanie konfliktem.
 
-**Scenariusz:** badacz otrzymuje wynagrodzenie od producenta urządzenia, którego skuteczność ocenia.
+**Scenariusz fikcyjny:** badacz otrzymuje wynagrodzenie od producenta urządzenia, którego skuteczność ocenia.
 
 **Zadania:**
 1. wskazać konflikt;
@@ -1591,3 +1593,32 @@ Wspólnym mianownikiem prawa, etyki i dobrej nauki jest zasada, że postęp powi
 
 **Najważniejsza reguła praktyczna:** zanim zostanie zebrany pierwszy sygnał, próbka lub zapis, trzeba wiedzieć, po co jest zbierany, na jakiej podstawie, kto będzie miał do niego dostęp, jak zostanie zabezpieczony, jakie ryzyko ponosi uczestnik i kto odpowiada za reakcję, jeżeli coś pójdzie niezgodnie z planem.
 
+
+---
+
+## 27. Pracownia wersji standardu i przejrzystości badań
+
+W informacji EMA o ICH E6(R3) [18] należy odróżnić datę przyjęcia dokumentu, publikacji oraz rozpoczęcia jego stosowania. Zasady ogólne i załącznik 1 obowiązują w rozumieniu daty wskazanej przez EMA od 23 lipca 2025 r. Załącznik 2, dotyczący m.in. projektów pragmatycznych, zdecentralizowanych i wykorzystujących dane z rzeczywistej praktyki, został przyjęty przez ICH 3 czerwca i CHMP 25 czerwca 2026 r.; data rozpoczęcia stosowania wskazana przez EMA to 15 stycznia 2027 r. Na dzień przeglądu rozdziału, 28 grudnia 2026 r., jest to data przyszła. Samo opublikowanie wersji skonsolidowanej nie oznacza bieżącego stosowania wszystkich jej części. Standard GCP nie zastępuje wymagań prawnych właściwych dla konkretnego rodzaju projektu neurologicznego.
+
+Deklaracja Helsińska WMA z 2024 r. w pkt 35–36 wiąże etykę badań z wcześniejszą rejestracją oraz rzetelnym udostępnianiem wyników także wtedy, gdy są negatywne albo niejednoznaczne [1]. Właściwa rejestracja i publiczna informacja nie zastępują odrębnych zgód, oceny etycznej i ochrony danych uczestników. Dostępna jest również [czeska wersja deklaracji](https://www.wma.net/what-we-do/medical-ethics/declaration-of-helsinki/doh-2024-in-czech/) udostępniona przez WMA; na stanowisku można porównać zakres punktów 35–36 z aktualnym tekstem angielskim, bez kopiowania dokumentu.
+
+### Stacja dokumentacyjna: trzy daty, trzy zakresy
+
+Uczestnik otrzymuje fikcyjne metryki protokołu, standardu i streszczenia wyników. Ocenia spójność oznaczeń, nie podejmuje decyzji o dopuszczeniu badań. Nie rekrutujemy osób, nie wykonujemy EEG, nie używamy urządzeń BCI i nie przetwarzamy danych osobowych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ET1 | Publikację Annex 2 w lipcu 2026 r. utożsamiono z datą jego stosowania. | Rozdziel metryki dokumentu; zweryfikuj datę 15.01.2027 w EMA. |
+| ET2 | Wszystkie eksperymenty neurologiczne uznano za badania leków. | Rozpoznać konieczność ustalenia właściwego reżimu. |
+| ET3 | Wpis do rejestru potraktowano jako zatwierdzenie etyczne. | Zachować odrębność rejestracji, oceny i decyzji. |
+| ET4 | Fikcyjna publikacja pomija wynik niejednoznaczny. | Wskazać potrzebę kompletnego raportu bez obietnicy skuteczności. |
+| ET5 | Streszczenie korzysta z nieoznaczonej wersji deklaracji. | Ustalić wydanie i sprawdzić aktualną wersję wraz z przekładem. |
+| ET6 | Publiczne udostępnienie wyników utożsamiono z udostępnieniem danych jednostkowych. | Rozróżnić przejrzystość badań od podstaw i zabezpieczeń dostępu do danych. |
+
+W fikcyjnym rejestrze 12 dokumentów dziewięć ma oznaczoną wersję, osiem datę rozpoczęcia stosowania, sześć oba pola. Co najmniej jedno: 11/12; oba: 50%; żadnego: 1/12. To kompletność zapisów, nie potwierdzenie zgodności projektu badawczego. Ocena: po dwa punkty za kartę i cztery za rachunek wraz z ograniczeniami.
+
+[H5P: cztery pola wersji i etyki](h5p/14_06_cztery_pola_wersji_i_etyki.h5p): klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy zadania z wyjaśnieniami. Wspólny szablon graficzny, zoptymalizowane PNG; alternatywa tekstowa: tabela. Pakiet content-only; renderowanie i import otwarte.
+
+Dodatkowe źródła: [EMA, ICH E6(R3) – skonsolidowana wersja, metryka dokumentu](https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e6r3-guideline-good-clinical-practice-step-5_en.pdf#page=1), EN, publikacja 15.07.2026; [WMA, aktualna Deklaracja Helsińska](https://www.wma.net/policies-post/wma-declaration-of-helsinki/), EN, 2024. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+> Projekt do niezależnego przeglądu klinicznego, bioetycznego, metodologicznego i prawnego oraz pilotażu Moodle.
