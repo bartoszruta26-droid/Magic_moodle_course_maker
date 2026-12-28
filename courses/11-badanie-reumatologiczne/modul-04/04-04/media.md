@@ -11,3 +11,5 @@ Odczyt 28.12.2026.
 - [Naal i wsp. 2012](https://pubmed.ncbi.nlm.nih.gov/22674843/) oraz [Martin i Philippon 2007](https://pubmed.ncbi.nlm.nih.gov/17681202/), EN, abstrakty badań pierwotnych. Pracownie C–D: różnice populacji, brakujące odpowiedzi i granice trafności. Odsyłacze, nie pobierano formularzy ani ilustracji; licencje reprodukcji niepotwierdzone. Odczyt 28.12.2026.
 
 - [Kim i wsp. 2015, BMJ](https://www.bmj.com/content/351/bmj.h5983), EN, CC BY-NC, stacje E1–E2: rozbieżność opisów radiologicznych i relacji o bólu; 28.12.2026, odsyłacz bez reprodukcji tabel lub obrazów.
+
+- [CHECK, 10-letnia obserwacja wczesnych dolegliwości biodra](https://pubmed.ncbi.nlm.nih.gov/33451999/), EN, abstrakt badania pierwotnego, stacja F1–F2: różne wyniki w czasie, kompletność i podgrupy. Odczyt 28.12.2026; odsyłacz bez reprodukcji materiału.

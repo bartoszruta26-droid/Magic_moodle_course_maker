@@ -87,6 +87,25 @@ Kim i wsp. [8] w analizie dwóch kohort populacyjnych sprawdzili zgodność czę
 
 W całkowicie fikcyjnej tablicy jest 100 rekordów oznaczonych kodami P i R. 40 ma kod P, 25 kod R, 10 oba. Warunkowo R wśród P: 10/40 = 25%; P wśród R: 10/25 = 40%. Oba wyniki są matematycznie poprawne, ale nie są zamienne. Nie opisują żadnej choroby. Uczestnik przygotowuje neutralną informację wyraźnie oddzielającą zgłoszenia i dokumenty. Nie wykonuje testów ani nie interpretuje zdjęć klinicznych. Dotychczasowy H5P pozostaje powiązany.
 
+## 8. Pracownia F. Zmiana w czasie a przebieg dolegliwości
+
+W prospektywnym badaniu CHECK [9] 588 uczestników z początkowymi dolegliwościami biodra obserwowano przez 10 lat, a 86% ukończyło obserwację. Autorzy odnotowali wzrost częstości radiologicznych cech choroby zwyrodnieniowej z 19% do 49%, co daje różnicę 30 punktów procentowych między raportowanymi odsetkami. Nie jest to automatycznie odsetek nowych rozpoznań u tych samych uczestników. W tym okresie 69 osób poddano endoprotezoplastyce (około 12% początkowej próby). Średnie wyniki podskal WOMAC i aktywności pozostawały zasadniczo stałe wśród tych, którzy nie przeszli tego zabiegu. Ostatnie ustalenie dotyczy określonej podgrupy, nie wszystkich osób. Nie wolno z niego wyprowadzać gwarancji stabilnego przebiegu choroby ani przewidywania wyniku pojedynczej osoby.
+
+### Stacja F1. Sześć kart interpretacji obserwacji
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| B19 | Wzrost 19% → 49% nazwano 30% nowych przypadków. | Rozróżnić odsetki w dwóch momentach i zapadalność; sprawdzić przepływ uczestników. |
+| B20 | 86% ukończenia obserwacji uznano za skuteczność leczenia. | To kompletność obserwacji, nie efekt interwencji. |
+| B21 | Średnią w grupie bez zabiegu przypisano również osobom po zabiegu. | Zachować właściwą podgrupę. |
+| B22 | Stabilna średnia została opisana jako brak pogorszenia u każdego człowieka. | Odróżnić średnią grupową od indywidualnych zmian. |
+| B23 | Wzrost zmian obrazowych utożsamiono z identycznym wzrostem bólu. | Rozdzielić wyniki różniące się przedmiotem pomiaru. |
+| B24 | Na podstawie kohorty z pierwszymi dolegliwościami przewidziano wynik w dowolnej chorobie biodra. | Zachować zakres populacji i niepewność. |
+
+### Stacja F2. Jednostki i mianowniki
+
+69/588 ≈ 11,7%, zgodnie z zaokrąglonym odsetkiem 12% w abstrakcie. Nie przypisujemy go grupie, która ukończyła obserwację, bez potwierdzenia mianownika. Zapisz nazwę populacji, mierzoną wielkość, okres i ograniczenie dla obu raportowanych wyników. Oceniane są wyłącznie obliczenia oraz analiza publikacji. Nie wykonujemy badań, nie obciążamy ludzi, nie zalecamy leczenia. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. OpenStax. [Anatomy and Physiology 2e, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints), EN; CC BY-NC-SA, odsyłacz bez reprodukcji ilustracji.
@@ -99,5 +118,7 @@ W całkowicie fikcyjnej tablicy jest 100 rekordów oznaczonych kodami P i R. 40 
 7. Martin RL, Philippon MJ. Evidence of validity for the hip outcome score in hip arthroscopy. Arthroscopy. 2007;23:822–6. doi:10.1016/j.arthro.2007.02.004. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17681202/), EN, abstrakt i informacja o erratum; odsyłacz, nie reprodukowano formularzy ani pełnego tekstu.
 
 8. Kim C, Nevitt MC, Niu J i wsp. Association of hip pain with radiographic evidence of hip osteoarthritis: diagnostic test study. BMJ. 2015;351:h5983. doi:10.1136/bmj.h5983. [PubMed](https://pubmed.ncbi.nlm.nih.gov/26631296/), [BMJ](https://www.bmj.com/content/351/bmj.h5983), EN, CC BY-NC; odsyłacze bez reprodukcji tabel i obrazów.
+
+9. 10-Year natural course of early hip osteoarthritis in middle-aged persons with hip pain: a CHECK study. [PubMed PMID 33451999](https://pubmed.ncbi.nlm.nih.gov/33451999/), EN, abstrakt badania podłużnego, odczyt 28.12.2026. Odsyłacz bez reprodukcji formularzy i tabel.
 
 Źródła odczytano 28.12.2026. Cel 2500–3500 słów; niezależna recenzja kliniczna i test Moodle pozostają otwarte.
