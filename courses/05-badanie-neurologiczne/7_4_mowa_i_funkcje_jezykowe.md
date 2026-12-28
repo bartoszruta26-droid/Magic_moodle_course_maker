@@ -1355,6 +1355,9 @@ Poniższe źródła obejmują publikacje naukowe, wytyczne organizacji medycznyc
 22. European Stroke Organisation. **ESO guideline on aphasia rehabilitation – materiały edukacyjne i sesja ekspercka.**  
     https://www.youtube.com/watch?v=_Z0XwUJ_Sw8
 
+23. Finch E, Cameron A, Fleming J, Lethlean J, Hudson K, McPhail S. Does communication partner training improve the conversation skills of speech-language pathology students when interacting with people with aphasia? J Commun Disord. 2017. doi:10.1016/j.jcomdis.2017.05.004. [PMID 28618297](https://pubmed.ncbi.nlm.nih.gov/28618297/), EN, abstrakt.
+24. NICE. [NG236, 1.12, s. 25–26](https://www.nice.org.uk/guidance/ng236/resources/stroke-rehabilitation-in-adults-pdf-66143899492549#page=25), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
+
 ### Uwagi do korzystania z bibliografii
 
 - Wytyczne dotyczące udaru i rehabilitacji należy interpretować zgodnie z aktualnymi lokalnymi procedurami.
@@ -1377,3 +1380,21 @@ Najważniejszą czerwoną flagą jest nagły początek zaburzeń mowy lub język
 Komunikacja alternatywna i wspomagająca jest integralnym elementem bezpieczeństwa oraz poszanowania autonomii. Nawet przy znacznie ograniczonej mowie pacjent może zachować zdolność rozumienia, wyrażania potrzeb i uczestniczenia w decyzjach. Zadaniem zespołu jest rozpoznać dostępny kanał komunikacji, potwierdzić jego wiarygodność i zapewnić pacjentowi warunki do wyrażania własnej woli.
 
 Celem badania jest prawdziwy, precyzyjny opis funkcjonowania, ochrona zdrowia i godności pacjenta oraz dobranie dalszego postępowania do jego rzeczywistych potrzeb.
+
+
+## 24. Pracownia interpretacji: zachowanie rozmówcy a uczestnictwo osoby z afazją
+
+W badaniu Finch i współautorów z 2017 r. [23] losowo przydzielono 38 studentów logopedii do grupy, która otrzymała wykład przed rozmową z osobą z afazją, albo do grupy odbywającej rozmowę bez wykładu. Analiza dotyczyła drugorzędowych wyników tego badania. W grupie szkolonej stwierdzono wyższy wynik jednej podskali MSC (ujawnianie kompetencji partnera), częstsze korzystanie z pomocy komunikacyjnych i wprowadzanie nowych tematów. Nie wykazano istotnych różnic w mierzonych skalą MPC interakcji i wymianie informacji ani w liczbie niektórych zakłóceń rozmowy. Nie można zatem wnioskować, że sama poprawa zachowania rozmówcy oznacza automatycznie poprawę wszystkich aspektów uczestnictwa osoby z afazją.
+
+NICE NG236, 1.12.4–1.12.5 i 1.12.13–1.12.16 [24], rozróżnia rolę przygotowania zespołu, dostępności informacji i specjalistycznej oceny. W warsztacie nie przeprowadzamy rzeczywistych rozmów klinicznych, testów językowych ani terapii. Opracowujemy wyłącznie fikcyjne opisy i porównujemy ich zakres.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| J24-1 | Częstsze korzystanie z pomocy przez rozmówcę uznano za potwierdzenie poprawy funkcji językowych osoby. | Wskazać jednostkę pomiaru i odrębne wyniki. |
+| J24-2 | Brak istotności statystycznej uznano za dowód identyczności obu grup. | Odróżnić brak wykazanej różnicy od formalnego badania równoważności. |
+| J24-3 | Dwa opisy dotyczą rozmów w innych warunkach hałasu. | Zachować kontekst i ograniczenie porównania. |
+| J24-4 | Wynik studentów uogólniono na wszystkie zespoły kliniczne. | Wskazać małą, określoną populację i granice przenoszenia wniosków. |
+| J24-5 | Płynność wypowiedzi uznano za jedyny miernik udziału w decyzji. | Nie utożsamiać płynności, uczestnictwa i zdolności do decyzji. |
+| J24-6 | Zapis pomija wybraną przez osobę formę informacji. | Zachować preferencję, nie zastępować jej założeniem. |
+
+W fikcyjnych 16 kartach 12 wskazuje osobę ocenianą, 11 warunki, osiem oba. Oba: 50%; co najmniej jedno: 15/16; żadnego: 1/16. To kompletność opisu, nie skuteczność terapii. Uczestnik wskazuje granice dwóch kart i opisuje potrzebę dalszych informacji. [H5P: cztery pola opisu komunikacji](h5p/07_04_cztery_pola_opisu_komunikacji.h5p) · [rejestr](media/07_04_rejestr.md). Pakiet nie zastępuje niezależnej oceny; renderowanie i Moodle otwarte. W przypadku rzeczywistych nagłych zaburzeń mowy należy niezwłocznie wezwać 112/999.

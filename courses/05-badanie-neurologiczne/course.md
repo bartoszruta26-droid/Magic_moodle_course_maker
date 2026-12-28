@@ -569,6 +569,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Różnicowanie zaburzeń pamięci
 
 ### 7.4. Mowa i funkcje językowe
+- [Pracownia interpretacji](7_4_mowa_i_funkcje_jezykowe.md#24-pracownia-interpretacji-zachowanie-rozmówcy-a-uczestnictwo-osoby-z-afazją) · [H5P: cztery pola opisu komunikacji](h5p/07_04_cztery_pola_opisu_komunikacji.h5p)
 - Płynność i rozumienie mowy
 - Nazywanie i powtarzanie
 - Czytanie i pisanie
