@@ -1,7 +1,7 @@
 # Sumienie i odpowiedzialny wybór
 ## Prawda i Natura · Sekcja 01 · Materiał dodatkowy 2
 
-**Czas pracy:** 15–20 minut. Cel: odróżnić sąd sumienia od emocji, rozpoznawać granice własnego rozeznania oraz formułować odpowiedzialne decyzje. Scenariusze są fikcyjne; materiał do recenzji.
+**Czas pracy:** 15–20 minut lektury i 30–40 minut pracowni. Wersja Markdown jest rozszerzona; PDF to wcześniejsza wersja, do odtworzenia po zatwierdzeniu. Cel: odróżnić sąd sumienia od emocji, rozpoznawać granice własnego rozeznania oraz formułować odpowiedzialne decyzje. Scenariusze są fikcyjne; materiał do recenzji.
 
 ## 1. Czytanie źródeł
 
@@ -38,6 +38,32 @@ D. Uznanie błędu, sprostowanie i przywrócenie możliwości uczestnictwa są p
 Dla każdej sytuacji zapisz: problem, ustalone fakty, brakujące informacje, możliwe działania, przewidywane następstwa, wskazanie granic kompetencji. Zaznacz, jakie pytanie pozostaje otwarte. 
 
 Oceń po 0–2 punkty za rozpoznanie faktów, odróżnienie emocji od sądu moralnego, zgodność rekomendacji z szacunkiem dla osoby i gotowość do korekty. Cztery przypadki dają maksymalnie 32 punkty. Proponowany próg samokontroli: 24/32 po poprawieniu błędów dotyczących przymusu. To nie jest ocena wiary ani stanu sumienia.
+
+## 5. Błąd sądu a odpowiedzialność – pracownia dwóch perspektyw
+
+W [KKK 1790–1794 (EN)](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iv_erroneous_judgment.html) nauczanie katolickie rozróżnia błędny osąd i możliwość przypisania odpowiedzialności za ten błąd. Niewiedza, której osoba nie mogła przezwyciężyć, nie oznacza, że szkodliwy skutek staje się dobrem. Jednocześnie sam skutek nie wystarcza do orzeczenia o winie osoby. Porównaj [wersję hiszpańską, §§ 1790–1794](https://press.vatican.va/archive/catechism_sp/p3s1c1a6_sp.html). To oficjalne teksty do lektury, nie materiały o potwierdzonej otwartej licencji.
+
+### Stacja I. Zrekonstruuj dostępne informacje
+
+| Przypadek fikcyjny | Zadanie | Klucz |
+|---|---|---|
+| S1. W regulaminie przekazanym wolontariuszowi brakowało jednej strony. | Oddziel treść dostępną wtedy od aktualnej. | Ustal wersję i datę; nie orzekaj o winie. |
+| S2. Wydawca powtórzył pogłoskę mimo dostępnego sprostowania. | Wskaż możliwość sprawdzenia. | Porównaj oba komunikaty; zaproponuj korektę. |
+| S3. Dwa identyczne błędy powstały przy różnej dostępności źródła. | Zapisz dwa opisy bez ocen osób. | Skutki mogą być analogiczne, okoliczności odmienne. |
+
+### Stacja II. Napraw skutek, zachowując godność
+
+| Przypadek fikcyjny | Zadanie | Klucz |
+|---|---|---|
+| S4. Niewłaściwy termin wykluczył uczestnika. | Opracuj sprostowanie bez danych osobowych. | Podaj nowy termin i równoważną możliwość udziału. |
+| S5. Kolega proponuje publicznie ocenić sumienie autora. | Wybierz inny sposób omówienia. | Oceniaj przytoczone twierdzenia, nie wnętrze człowieka. |
+| S6. Dwie wersje wykładu różnią się źródłami. | Zaplanuj sprawdzalną poprawkę. | Wskaż wersję, źródło, zmianę i otwarte pytanie. |
+
+W ćwiczeniu oceniaj osobno rozpoznanie błędu, zachowanie dostępnych faktów oraz propozycję naprawy. Po jednym punkcie za każde kryterium w każdym przypadku; maksimum 18. Wynik 15 oznacza 83⅓% punktów, nie ocenę sumienia ani formalną ocenę kursu. Omów pomyłki, zanim powtórzysz zadanie.
+
+### Interaktywna mapa
+
+[Otwórz H5P: cztery pola odpowiedzialnego rozeznania](../h5p-01/sumienie_cztery_pola.h5p). Autorska numerowana infografika z czterema hotspotami, cztery obrazy porównawcze, animowana sekwencja i trzy decyzje z indywidualną informacją zwrotną. Alternatywa tekstowa: fakty → norma → niepewność → naprawa (kolejność można zmieniać, wracając do poprzedniego pola). Pakiet wykorzystuje wspólny szablon graficzny kursów; sprawdzenie działania w Moodle i dostępności klawiaturowej pozostaje otwarte.
 
 ## Źródła
 
