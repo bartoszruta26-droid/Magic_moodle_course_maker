@@ -110,6 +110,23 @@ W pracowni analizujemy już opisane, syntetyczne informacje dotyczące dostępu 
 
 W dwudziestu modelowych kartach piętnaście opisuje barierę, dwanaście źródło wcześniejszego zalecenia, dziewięć oba. Oba: 45%; co najmniej jedno: 90%; żadnego: 10%. To miernik kompletności, nie skala ryzyka niedoborów czy reakcji. Wykonaj dwa poprawione zapisy z rozróżnieniem potwierdzonych faktów i pytań. H5P pozostaje powiązany.
 
+## 7. Stacja F. Okoliczności współwystępujące a przyczyna reakcji
+
+W wytycznych EAACI z 2023 r. dotyczących diagnostyki alergii pokarmowej IgE-zależnej zalecenie 1 i uzasadnienie wywiadu zwracają uwagę na współistniejące okoliczności zdarzenia. W opracowaniu WAO *White Book on Allergy 2026* dotyczącym anafilaksji opisano, że różne czynniki związane ze stanem zdrowia i kontekstem potencjalnie wpływają na wystąpienie lub ciężkość reakcji [5,6]. Współwystępowanie nie jest jednak dowodem, że dany czynnik spowodował reakcję. Nie rekonstruujemy sytuacji przez ponowne spożywanie produktu, wysiłek, zmianę leków ani inne działania. Chronologię z już opisanych zdarzeń można przekazać odpowiedniemu specjaliście.
+
+Pracujemy na kartach fikcyjnych epizodów, a nie danych uczestników. Wyróżniamy produkt, objawy, kontekst oraz informację nieznaną. Odróżniamy zapis relacji o wcześniejszych zdarzeniach od potwierdzonego ustalenia klinicznego. Jeżeli nie odnotowano określonej okoliczności, nie oznacza to, że jej nie było.
+
+| Karta | Modelowy zapis | Kierunek rozwiązania |
+|---|---|---|
+| WŻ25 | W raporcie dwa zdarzenia opisano jako równoczesne, brak dokładniejszej chronologii. | Zachować nieustalony porządek, bez przypisywania przyczynowości. |
+| WŻ26 | Okoliczność wymieniono tylko w jednym z dwóch epizodów. | Porównać zakres zapisów, nie interpretować braku wzmianki jako wykluczenia. |
+| WŻ27 | Osoba zgłasza związek wszystkich objawów z jednym składnikiem, lista składników jest nieznana. | Zachować hipotezę jako relację, nie rozpoznanie. |
+| WŻ28 | W modelowej karcie wymieniono lek bez daty i związku z epizodem. | Nie modyfikować leczenia; odnotować lukę dla zespołu. |
+| WŻ29 | Zaproponowano odtworzenie warunków zdarzenia w domu. | Nie przeprowadzać prowokacji, skierować pytanie do alergologa. |
+| WŻ30 | W scenariuszu narastają objawy ciężkiego nagłego zagrożenia. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+**Rachunek kontroli:** w 15 fikcyjnych kartach dziesięć zawiera chronologię, dziewięć kontekst, sześć oba pola. Oba: 40%; co najmniej jedno: 13/15 = 86,7%. Dwie karty nie mają żadnego. To audyt dokumentacji, nie ryzyko alergii. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Food allergy in under 19s: assessment and diagnosis, CG116, §1.1.3](https://www.nice.org.uk/guidance/cg116/chapter/Recommendations), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji.
@@ -119,5 +136,8 @@ W dwudziestu modelowych kartach piętnaście opisuje barierę, dwanaście źród
 3. EAACI. [New clinical guidelines for the diagnosis of immediate-type food allergies](https://eaaci.org/news/new-clinical-guidelines-for-the-diagnosis-of-immediate-type-food-allergies-are-launched/), 2023, EN; wytyczne doi:10.1111/all.15902. Odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 4. EAACI. [Guidelines on the Management of IgE-Mediated Food Allergy, zalecenie 3](https://eaaci.org/guidelines-position-papers/eaaci-guidelines-on-the-management-of-ige-mediated-food-allergy/), EN, doi:10.1111/all.16345; [tabela 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC11724237/pdf/#page=4), odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+5. EAACI. [Guidelines on the diagnosis of IgE-mediated food allergy](https://jlb.onlinelibrary.wiley.com/doi/full/10.1111/all.15902), zalecenie 1, EN, 2023.
+6. WAO. [Overview of allergic disease: Anaphylaxis – WAO White Book on Allergy 2026 – 2.11](https://pmc.ncbi.nlm.nih.gov/articles/PMC12996770/), EN. Oba odczytano 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Cel rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna i pedagogiczna oraz import Moodle otwarte.
