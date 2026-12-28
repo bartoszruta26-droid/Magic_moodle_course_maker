@@ -1,0 +1,71 @@
+::WIARA_FORM_01_AB_01_K::Co oznacza K(a,P) w modelu? {
+~a nazywa się P#Nazwa całości nie musi orzekać o części.
+=a jest składnikiem P#Tak, to relacja konstrukcyjna.
+~a jest egzemplarzem X#To inna relacja.
+}
+
+::WIARA_FORM_01_AB_02_E::Co oznacza E(a,X)? {
+~a i X tworzą planszę#Orzekanie nie jest montażem.
+~a należy do każdej planszy#Brak takiego wniosku.
+=O a prawdziwie orzekamy termin X#Tak, zgodnie z regułą kategorii.
+}
+
+::WIARA_FORM_01_AB_03_calosc::P składa się z A i B, jest dwupolowe. Co wynika? {
+=A i B są składnikami P#Tak, podano skład.
+~A osobno jest dwupolowe#Całość nie orzeka automatycznie o części.
+~Każda karta świata należy do P#To nie wynika.
+}
+
+::WIARA_FORM_01_AB_04_klasa::A i C spełniają X, ale należą do P i Q. Co wiadomo? {
+~A i C muszą tworzyć P#Podano różne konstrukcje.
+~X nie dotyczy A#Podano, że A spełnia X.
+=Wspólny termin nie wymaga wspólnej całości#Tak, E i K są odrębne.
+}
+
+::WIARA_FORM_01_AB_05_zamiana::Zamiana B i C między planszami bez zmiany nadruku zmienia co? {
+=Relacje K, bez koniecznej zmiany E kart#Tak, zmienia się skład, nie nadruk.
+~Wszystkie E kart#Reguła nadruku jest niezmieniona.
+~Nie zmienia K#Zamieniono składniki.
+}
+
+::WIARA_FORM_01_AB_06_suma::F ma łącznie trzy znaki na kartach 2,1,0. Czy każda karta ma trzy? {
+~Tak, każda ma trzy#Wtedy suma wynosiłaby dziewięć.
+=Nie, suma dotyczy całości#Tak, każda karta ma podaną własną liczbę.
+~Nie wiadomo, ile ma każda#Liczby podano.
+}
+
+::WIARA_FORM_01_AB_07_bezposrednia::a należy do L, L należy do G. Co podano bezpośrednio? {
+~a jest bezpośrednim składnikiem G#To składnik pośredni.
+=a jest bezpośrednim składnikiem L#Tak, to jawna relacja.
+~G jest kartą a#Nie wynika.
+}
+
+::WIARA_FORM_01_AB_08_dwa_moduly::G ma dwa moduły po dwie karty. M oznacza moduł z dwóch kart. Czy G spełnia M? {
+=Nie, jego bezpośrednie składniki to moduły#Tak, warunek M określa skład z kart.
+~Tak, każdy złożony przedmiot spełnia M#To nie podana reguła.
+~Tak, bo G zawiera cztery karty#Liczba cztery nie spełnia warunku dwóch.
+}
+
+::WIARA_FORM_01_AB_09_brak::Nadruk c jest nieznany. Co wiadomo o E(c,X)? {
+~Fałsz#Brak danych nie jest negacją.
+~Prawda#Nie ustalono nadruku.
+=Nierozstrzygnięte#Tak, nie podano cechy.
+}
+
+::WIARA_FORM_01_AB_10_kontrmodel::W wariancie c z X należy do H, w drugim nie. Co pokazuje wariant pierwszy? {
+=Wpis o najwyżej jednym X w H nie wynika z danych#Tak, dopuszczalny kontrmodel.
+~Wpis musi być zawsze fałszywy#Inny wariant jest możliwy.
+~Nadruk c został zaobserwowany#To hipotetyczne uzupełnienie.
+}
+
+::WIARA_FORM_01_AB_11_zakres::Co znaczy wszystkie części F mają O? {
+~Łącznie dokładnie jeden O#To nie ten warunek.
+~Nikt nie posiada F#To obca teza.
+=O każdej wskazanej części orzekamy obecność O#Tak, dystrybutywny zakres.
+}
+
+::WIARA_FORM_01_AB_12_historia::Jaki jest status K i E w tym ćwiczeniu? {
+~Oficjalna doktryna katolicka#To model logiczny.
+=Autorska notacja pomocnicza do historycznego rozróżnienia#Tak, nie przypisujemy jej dosłownie Abelardowi.
+~Historyczne symbole użyte w Dialectica#To współczesna notacja dydaktyczna.
+}
