@@ -173,6 +173,27 @@ W fikcyjnym modelu A zgłoszono problem z wyrobem, B potwierdza przyjęcie przez
 
 W modelowym zestawie 18 rekordów 13 ma potwierdzonego odbiorcę, 10 określa zakres kontroli, 8 zawiera oba pola. Oba: 8/18 ≈ 44,4%, co najmniej jedno: 15/18 ≈ 83,3%, żadnego: 3/18. Wskaźnik nie mierzy jakości napraw, stanu wyrobu ani skuteczności jego użytkowania. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń; wyłącznie ćwiczenie dokumentacyjne. Dotychczasowy H5P pozostaje powiązany.
 
+## 12. Stacja IX. Mobilność w czasie i sposobie wybranym przez osobę
+
+Artykuł 20 Konwencji o prawach osób niepełnosprawnych (Dz.U. 2012 poz. 1169) wskazuje m.in. znaczenie swobody wyboru czasu i sposobu przemieszczania się, przystępnych kosztów, dostępu do dobrej jakości technologii oraz wsparcia i edukacji [11]. Jest to norma dotycząca obowiązków państw-stron i ochrony praw osoby, nie automatyczne przyznanie konkretnego wyrobu lub poziomu refundacji. Szacunek dla wyrażanej preferencji wymaga uwzględnienia środowiska życia i potrzebnej pomocy, nie jedynie odnotowania numeru modelu. Indywidualna ocena dopasowania, jakości i bezpieczeństwa należy do kompetentnego zespołu. Wybór sposobu komunikacji i ochronę prywatności uwzględniamy także wtedy, gdy osoba potrzebuje pomocy w organizowaniu kontaktu.
+
+### Stacja IX A. Dwie różne metryki sukcesu
+
+W fikcyjnej karcie zapisano, że przekazano wyrób oraz że osoba chce mieć możliwość korzystania z określonej aktywności w wybranym przez siebie terminie. Nie jest wiadomo, czy usługa lub otoczenie pozwalają na realizację tego celu. Uczestnik odróżnia status przekazania od doświadczenia użytkownika i proponuje pytanie o preferowany sposób dalszego kontaktu. Nie wybiera urządzenia, nie nakazuje korzystania, nie ocenia sprawności i nie prowadzi treningu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ZO31 | Dostępność wyrobu opisano jako pełną niezależność osoby. | Rozdzielić dostęp i możliwości uczestnictwa. |
+| ZO32 | Użytkownik zgłasza inną preferowaną godzinę wsparcia. | Zachować preferencję; nie zastępować jej wygodą organizatora. |
+| ZO33 | Podano cenę bez informacji o warunkach dostępu do usługi. | Rozpoznać brak; nie obiecywać refundacji ani kosztu. |
+| ZO34 | Samo przekazanie sprzętu nazwano potwierdzeniem instruktażu. | Wskazać odrębne etapy. |
+| ZO35 | W modelu osoba potrzebuje dostępnej formy informacji. | Rozpoznać preferencję i możliwość wsparcia bez zbierania wrażliwych danych. |
+| ZO36 | Rozwiązanie proponuje się wszystkim bez pytania o indywidualny cel. | Zachować osobiste priorytety i potrzebę właściwej profesjonalnej oceny. |
+
+### Stacja IX B. Rachunek zakresu
+
+W 16 modelowych zapisach 12 zawiera cel użytkownika, 10 wskazuje możliwość wsparcia, osiem oba. Oba: 50%; co najmniej jedno: 14/16; żadnego: 2/16. To miernik kompletności danych, nie stopnia samodzielności ani zgodności z Konwencją. Uczestnik proponuje jedno otwarte, niewymuszające pytanie, które pozwala zachować wybór osoby. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Wheelchair provision guidelines. Geneva: WHO; 2023. https://www.who.int/publications/i/item/9789240074521
@@ -189,5 +210,7 @@ W modelowym zestawie 18 rekordów 13 ma potwierdzonego odbiorcę, 10 określa za
 
 9. WHO Regional Office for Europe. [Repair, recycle and refurbishment of assistive products: for self-care and mobility products](https://www.who.int/europe/publications/i/item/WHO-EURO-2026-13398-53172-83114?trk=public_post_comment-text), 22.06.2026, EN; zakres dokumentacji i kontroli jakości.
 10. WHO. [Standards for prosthetics and orthotics](https://www.who.int/publications/i/item/9789241512480), 2017, EN; zakres systemowy. Odczyt obu 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+11. [Konwencja o prawach osób niepełnosprawnych, art. 20](https://eli.gov.pl/api/acts/DU/2012/1169/text.html), PL, także [ONZ/OHCHR, art. 20](https://www.ohchr.org/Documents/HRBodies/CRPD/CRPD_ENG.pdf#page=12), EN; odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 **Status:** praktyczne wprowadzenie do modułu. Przed wykorzystaniem konieczna niezależna weryfikacja kliniczna, techniczna i prawna, w tym aktualnych zasad zaopatrzenia, oraz pilotaż Moodle. Diagram posiada tekstową alternatywę; nie potwierdzono renderowania.
