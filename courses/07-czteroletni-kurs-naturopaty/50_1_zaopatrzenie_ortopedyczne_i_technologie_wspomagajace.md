@@ -55,7 +55,7 @@ Zadanie: uporządkuj fikcyjne dokumenty od skierowania po kontrolę. Brakuje kar
 
 ## 5. Stacja III. Wstępny przegląd produktu i instrukcji
 
-Na nieobciążonym przykładowym produkcie wskaż miejsca, których stan należałoby sprawdzić zgodnie z instrukcją producenta: kompletność części, widoczne uszkodzenia, elementy regulowane, stan powierzchni kontaktu z ciałem, zabezpieczenia i etykietę identyfikującą. Nie rozkręcaj napędu elektrycznego, nie przerabiaj blokad, nie wykonuj samodzielnie napraw konstrukcyjnych i nie zmieniaj ustawień ortezy. Zgłoszenie usterki do odpowiedniej osoby ma pierwszeństwo przed improwizowanym naprawianiem.
+Na fikcyjnej karcie produktu z rysunkiem wskaż pola, które w rzeczywistej ocenie wymagałyby sprawdzenia przez kompetentną osobę zgodnie z instrukcją producenta: kompletność części, widoczne uszkodzenia, elementy regulowane, stan powierzchni kontaktu z ciałem, zabezpieczenia i etykietę identyfikującą. Nie rozkręcaj napędu elektrycznego, nie przerabiaj blokad, nie wykonuj samodzielnie napraw konstrukcyjnych i nie zmieniaj ustawień ortezy. Zgłoszenie usterki do odpowiedniej osoby ma pierwszeństwo przed improwizowanym naprawianiem.
 
 | Element wymagający kontroli | Sygnał problemu | Postępowanie organizacyjne |
 |---|---|---|
@@ -144,6 +144,35 @@ Oficjalny materiał Pacjent.gov.pl dotyczący e-zleceń [7] pozwala odróżnić 
 
 **Ćwiczenie:** w dwudziestu fikcyjnych rekordach piętnaście wskazuje etap, trzynaście określa odpowiedzialną rolę, dziesięć oba. Oba: 50%; co najmniej jedno: 90%; żadnego: 10%. Wybierz dwie karty z brakami i zapisz pytania do uprawnionej osoby, oddzielając kwestie administracyjne i funkcjonalne. To audyt dokumentacji, nie decyzja o refundacji ani bezpieczeństwie wyrobu. H5P pozostaje powiązany.
 
+## 11. Stacja VIII. Naprawa, odnowienie i kontrola jakości jako różne etapy
+
+WHO Europa w publikacji z 22 czerwca 2026 r. *Repair, recycle and refurbishment of assistive products: for self-care and mobility products* [9] rozpatruje cykl życia produktów wspomagających, z uwzględnieniem dokumentacji, kontroli jakości, części zamiennych i właściwych ścieżek przekazania do wyspecjalizowanej obsługi. Zrównoważone gospodarowanie zasobami ma znaczenie, lecz nie usprawiedliwia powrotu do użytkowania produktu o niepotwierdzonym stanie. Naprawa konkretnej usterki nie dowodzi automatycznie przywrócenia kompletnej funkcjonalności, a ponowne wykorzystanie produktu przez inną osobę nie eliminuje potrzeby indywidualnej oceny i dopasowania. Standardy WHO w zakresie protez i ortez (2017) [10] podkreślają odrębne znaczenie produktów, wykwalifikowanego personelu, organizacji oraz jakości usług.
+
+### Stacja VIII A. Rejestr cyklu życia
+
+W fikcyjnym modelu A zgłoszono problem z wyrobem, B potwierdza przyjęcie przez serwis, a C zawiera raport zakończenia konkretnej naprawy. Uczestnik porządkuje dokumenty, zaznacza niepotwierdzony stan kontroli jakości i wskazuje potrzebę ustalenia odpowiedzialności za dalszą decyzję. Osobno odnotowuje, czy dostępna jest informacja o właściwym wsparciu w czasie wyłączenia produktu. Nie uruchamiamy ani nie sprawdzamy fizycznie sprzętu, nie ustalamy parametrów naprawy, nie rozbieramy urządzeń i nie kwalifikujemy do ponownego użytkowania.
+
+| Status | Co mówi przykładowy dokument | Czego sam nie potwierdza |
+|---|---|---|
+| Zgłoszenie | Opis problemu, czas, źródło | Przyczyny usterki ani wyniku oceny |
+| Przyjęcie | Potwierdzony odbiorca i zakres zgłoszenia | Wykonania naprawy |
+| Naprawa | Raport o wykonaniu określonej czynności | Ogólnej gotowości lub dopasowania |
+| Kontrola | Dokument uprawnionej jednostki z ustalonym zakresem | Oceny wszelkich potrzeb użytkownika |
+| Ponowne przekazanie | Potwierdzony etap organizacyjny | Osiągnięcia celu funkcjonalnego |
+
+### Stacja VIII B. Sześć kart decyzyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ZO25 | Przyjęcie produktu do serwisu opisano jako zakończenie naprawy. | Zachować odrębny status. |
+| ZO26 | Dwa raporty posługują się różnymi oznaczeniami modelu. | Wskazać niezgodność, nie łączyć ich bez podstaw. |
+| ZO27 | Dokument obejmuje wymianę jednej części; nazwano go potwierdzeniem pełnej sprawności produktu. | Zachować zakres raportu i zgłosić potrzebę właściwej oceny. |
+| ZO28 | W modelu wyrób przeznaczono dla innej osoby. | Wskazać konieczność indywidualnej oceny przez właściwy zespół; nie przyznawać zgody na użytkowanie. |
+| ZO29 | Użytkownik nie ma wsparcia na czas naprawy. | Odnotować barierę do uzgodnienia z kompetentnym zespołem, nie proponować niebezpiecznego zastępstwa. |
+| ZO30 | Zatwierdzenie ponownego przekazania uzasadniono wyłącznie oszczędnością materiałów. | Oddzielić cel środowiskowy od wymogów jakości i bezpieczeństwa. |
+
+W modelowym zestawie 18 rekordów 13 ma potwierdzonego odbiorcę, 10 określa zakres kontroli, 8 zawiera oba pola. Oba: 8/18 ≈ 44,4%, co najmniej jedno: 15/18 ≈ 83,3%, żadnego: 3/18. Wskaźnik nie mierzy jakości napraw, stanu wyrobu ani skuteczności jego użytkowania. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń; wyłącznie ćwiczenie dokumentacyjne. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Wheelchair provision guidelines. Geneva: WHO; 2023. https://www.who.int/publications/i/item/9789240074521
@@ -157,5 +186,8 @@ Oficjalny materiał Pacjent.gov.pl dotyczący e-zleceń [7] pozwala odróżnić 
 
 7. Pacjent.gov.pl. [E-zlecenia na wyroby medyczne](https://pacjent.gov.pl/e-zlecenia-na-wyroby-medyczne), PL.
 8. NFZ. [Komunikat dla świadczeniodawców – wyroby medyczne](https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/komunikat-dla-swiadczeniodawcow-wyroby-medyczne%2C9032.html), PL, 2026. Odczyt obu 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+9. WHO Regional Office for Europe. [Repair, recycle and refurbishment of assistive products: for self-care and mobility products](https://www.who.int/europe/publications/i/item/WHO-EURO-2026-13398-53172-83114?trk=public_post_comment-text), 22.06.2026, EN; zakres dokumentacji i kontroli jakości.
+10. WHO. [Standards for prosthetics and orthotics](https://www.who.int/publications/i/item/9789241512480), 2017, EN; zakres systemowy. Odczyt obu 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 **Status:** praktyczne wprowadzenie do modułu. Przed wykorzystaniem konieczna niezależna weryfikacja kliniczna, techniczna i prawna, w tym aktualnych zasad zaopatrzenia, oraz pilotaż Moodle. Diagram posiada tekstową alternatywę; nie potwierdzono renderowania.
