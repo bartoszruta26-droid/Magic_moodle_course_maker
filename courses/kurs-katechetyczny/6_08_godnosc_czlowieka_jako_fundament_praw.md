@@ -81,6 +81,27 @@ Grupa ma opracować zasady fikcyjnego spotkania edukacyjnego. Przy każdej regul
 
 W modelowym zbiorze 15 reguł 11 odnosi się do określonej sytuacji, 10 zawiera wyjaśnienie celu, a 8 ma oba elementy. Dokładnie trzy mają tylko opis sytuacji, dwie tylko cel, dwie nie mają żadnego; 13/15 (86,7%) ma przynajmniej jeden element. Wniosek dotyczy jakości zapisów, a nie tego, czy wszystkie reguły są sprawiedliwe lub prawnie dopuszczalne. Uczestnik poprawia dwa niekompletne zapisy, wskazując czego jeszcze nie wiadomo. Ocena: po dwa punkty za rozróżnienie faktu i uzasadnienia, identyfikację właściwego źródła oraz proporcjonalną propozycję zmiany; dodatkowo dwa za wyraźne wskazanie granicy wniosku. Przy pracy samodzielnej porównuje odpowiedź z tabelą; nauczyciel nie żąda przykładów z życia prywatnego.
 
+## 6. Pracownia E. Sprawiedliwość społeczna, odpowiedzialność i ochrona
+
+Katechizm Kościoła Katolickiego (KKK 1928–1933) rozpatruje sprawiedliwość społeczną w odniesieniu do dobra wspólnego i warunków umożliwiających poszczególnym osobom oraz wspólnotom korzystanie z należnych im praw. Szacunek dla człowieka rozciąga się również na ludzi różniących się od nas przekonaniami i postępowaniem. W praktyce katechetycznej nie wystarczy abstrakcyjnie przyznać wszystkim równą wartość; warto zapytać, czy organizacja wspólnego działania rzeczywiście chroni człowieka przed krzywdą. Chrześcijańskie wezwanie do przebaczenia nie czyni krzywdy dopuszczalną i nie uprawnia do wymuszania kontaktu, rezygnacji z ochrony lub zatajenia zdarzenia. W polskim prawie art. 32 Konstytucji dotyczy równości wobec prawa, równego traktowania przez władze publiczne oraz zakazu dyskryminacji. To samodzielna norma prawna, nie wniosek z przynależności wyznaniowej. KKK i Konstytucja mają odmienne funkcje, choć oba źródła mogą być przedmiotem porównawczej refleksji dydaktycznej [6,7].
+
+### Stacja E1. Cel pomocy a uprawnienie do decyzji
+
+Fikcyjna grupa przygotowuje zasady przydzielania materiałów edukacyjnych i dostępnego wsparcia. Uczestnik rozdziela konkretne potrzeby, właściwe źródła i rolę osoby decydującej. W miarę możliwości uwzględnia preferencje zainteresowanego człowieka. Nie żąda ujawnienia jego prywatnych okoliczności i nie rozstrzyga rzeczywistego sporu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| GD19 | Pomoc uzależniono od deklaracji osobistej wdzięczności. | Oddzielić potrzebę i prawo do ochrony od demonstracji emocji. |
+| GD20 | Uczestnik myśli inaczej; odmówiono mu wysłuchania. | Zastosować zasadę szacunku także w różnicy stanowisk. |
+| GD21 | W fikcyjnej karcie nazwano przebaczeniem przymus kontaktu z osobą krzywdzącą. | Chronić bezpieczeństwo i wolność, nie wymuszać pojednania. |
+| GD22 | Wypowiedź o moralnym obowiązku pomocy przedstawiono jako decyzję prawną organu. | Rozpoznać różne statusy źródeł i właściwe kompetencje. |
+| GD23 | Głosowanie grupy ma rzekomo rozstrzygać, komu przysługują prawa. | Oddzielić zbiorową preferencję od podstaw praw osoby. |
+| GD24 | Zgodę na pomoc utożsamiono z zgodą na publiczne podanie danych. | Rozdzielić oba zakresy i zachować prywatność. |
+
+### Stacja E2. Dane pomocnicze
+
+W 18 fikcyjnych propozycjach 14 opisuje potrzebę i 11 uzasadnienie sposobu pomocy, dziewięć oba. Oba: 50%; co najmniej jedno: 16/18; żadnego: 2/18. Wynik dotyczy kompletności kart, nie sprawiedliwości decyzji. Uczestnik przedstawia jedną bezpieczną poprawę i wskazuje niezbędną dalszą informację; nie ocenia osób ani ich sumienia. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Dykasteria Nauki Wiary. [Dignitas infinita 7–8](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), 2024, PL.
@@ -90,5 +111,8 @@ W modelowym zbiorze 15 reguł 11 odnosi się do określonej sytuacji, 10 zawiera
 4. [Dignitas infinita, nr 31](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL; oraz [Konwencja o prawach osób niepełnosprawnych, art. 4 ust. 3 i art. 9](https://eli.gov.pl/api/acts/DU/2012/1169/text.html), PL, odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 5. ONZ. [Powszechna Deklaracja Praw Człowieka, art. 2 i 7](https://www.un.org/en/about-us/universal-declaration-of-human-rights), EN, odczyt 28.12.2026; link do dokumentu, bez reprodukcji.
+
+6. [KKK 1928–1933, sprawiedliwość społeczna i szacunek dla osoby](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), EN; [pełny artykuł w wersji ES](https://press.vatican.va/archive/catechism_sp/p3s1c2a3_sp.html).
+7. [Konstytucja RP, art. 32](https://www.sejm.gov.pl/prawo/konst/Polski/2.htm), PL, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów, w tym odrębne porządki nauczania i prawa państwowego.
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów. Niezależna recenzja i test/import Moodle otwarte.
