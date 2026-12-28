@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>3.2 Osutka</text>
+    </name>
+    <questiontext>
+      <text>Osutka zaczęła się dwa dni po zakończeniu antybiotyku. Co z tym lekiem zrobić w wywiadzie?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Osutka może ujawnić się po zakończeniu kuracji. Infekcja pozostaje alternatywną przyczyną.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Uwzględnić daty kuracji i objawy infekcji</text>
+      <feedback>
+        <text>Trafnie. Osutka może ujawnić się po zakończeniu kuracji. Infekcja pozostaje alternatywną przyczyną.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wykluczyć lek ze względu na zakończenie kuracji</text>
+      <feedback>
+        <text>Sprawdź ponownie. Osutka może ujawnić się po zakończeniu kuracji. Infekcja pozostaje alternatywną przyczyną.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wpisać potwierdzoną alergię na całą grupę</text>
+      <feedback>
+        <text>Sprawdź ponownie. Osutka może ujawnić się po zakończeniu kuracji. Infekcja pozostaje alternatywną przyczyną.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>3.2 Alarm</text>
+    </name>
+    <questiontext>
+      <text>Po leku występują gorączka, ból skóry i nadżerki ust. Co ma pierwszeństwo?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Możliwa jest ciężka reakcja polekowa. Nie czekaj na pęcherze.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Odtworzenie składu wszystkich kosmetyków przed konsultacją</text>
+      <feedback>
+        <text>Sprawdź ponownie. Możliwa jest ciężka reakcja polekowa. Nie czekaj na pęcherze.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Kontrola po tygodniu</text>
+      <feedback>
+        <text>Sprawdź ponownie. Możliwa jest ciężka reakcja polekowa. Nie czekaj na pęcherze.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Natychmiastowa ocena szpitalna</text>
+      <feedback>
+        <text>Trafnie. Możliwa jest ciężka reakcja polekowa. Nie czekaj na pęcherze.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>3.2 Powieki</text>
+    </name>
+    <questiontext>
+      <text>Swędzą powieki, a makijaż oczu jest ten sam. O co jeszcze zapytać?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Palce mogą przenieść składnik kosmetyku na powieki.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Tylko o dietę</text>
+      <feedback>
+        <text>Sprawdź ponownie. Palce mogą przenieść składnik kosmetyku na powieki.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Stylizację paznokci i dotykanie twarzy</text>
+      <feedback>
+        <text>Trafnie. Palce mogą przenieść składnik kosmetyku na powieki.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyłącznie o zmianę tuszu</text>
+      <feedback>
+        <text>Sprawdź ponownie. Palce mogą przenieść składnik kosmetyku na powieki.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>3.2 Testy</text>
+    </name>
+    <questiontext>
+      <text>Dodatni test płatkowy. Co należy sprawdzić?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Uczulenie może być niezwiązane z bieżącym problemem.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Czy kontakt z alergenem pasuje do zmian w czasie i przestrzeni</text>
+      <feedback>
+        <text>Trafnie. Uczulenie może być niezwiązane z bieżącym problemem.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czy wynik dowodzi każdej postaci podrażnienia</text>
+      <feedback>
+        <text>Sprawdź ponownie. Uczulenie może być niezwiązane z bieżącym problemem.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czy można pominąć wywiad zawodowy</text>
+      <feedback>
+        <text>Sprawdź ponownie. Uczulenie może być niezwiązane z bieżącym problemem.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>3.2 Wyjazd</text>
+    </name>
+    <questiontext>
+      <text>Świąd zaczął się pierwszej nocy w hotelu. Jak ocenić możliwość pierwszego zarażenia świerzbem?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Po pierwszym zarażeniu objawy mogą wystąpić po kilku tygodniach.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Przypisać zarażenie tej kwaterze</text>
+      <feedback>
+        <text>Sprawdź ponownie. Po pierwszym zarażeniu objawy mogą wystąpić po kilku tygodniach.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wykluczyć świerzb przy braku objawów u partnera</text>
+      <feedback>
+        <text>Sprawdź ponownie. Po pierwszym zarażeniu objawy mogą wystąpić po kilku tygodniach.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Sprawdzić kontakty z wcześniejszych tygodni</text>
+      <feedback>
+        <text>Trafnie. Po pierwszym zarażeniu objawy mogą wystąpić po kilku tygodniach.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>3.2 Gorączka</text>
+    </name>
+    <questiontext>
+      <text>Gorączka po pobycie w rejonie malarii mimo profilaktyki. Co zrobić?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Profilaktyka nie eliminuje ryzyka. Wygląd ukłuć nie rozstrzyga przyczyny gorączki.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="html">
+      <text>Uznać profilaktykę za wystarczające wykluczenie</text>
+      <feedback>
+        <text>Sprawdź ponownie. Profilaktyka nie eliminuje ryzyka. Wygląd ukłuć nie rozstrzyga przyczyny gorączki.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text>Pilnie zapewnić diagnostykę w kierunku malarii</text>
+      <feedback>
+        <text>Trafnie. Profilaktyka nie eliminuje ryzyka. Wygląd ukłuć nie rozstrzyga przyczyny gorączki.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Poczekać na zmianę wyglądu grudek</text>
+      <feedback>
+        <text>Sprawdź ponownie. Profilaktyka nie eliminuje ryzyka. Wygląd ukłuć nie rozstrzyga przyczyny gorączki.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
