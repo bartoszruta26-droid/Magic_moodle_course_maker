@@ -1182,6 +1182,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Rozmowa o przekonaniach pacjenta bez oceniania
 
 ### 15.3. Komunikacja międzyjęzykowa
+- [Pracownia interpretacji](15_3_komunikacja_miedzyjezykowa.md#27-pracownia-interpretacji-dostęp-do-rozmowy-a-porównywalność-wyniku) · [H5P: cztery pola opisu tłumaczenia](h5p/15_03_cztery_pola_opisu_tlumaczenia.h5p)
 - Bariery językowe
 - Profesjonalny tłumacz medyczny
 - Komunikacja niewerbalna

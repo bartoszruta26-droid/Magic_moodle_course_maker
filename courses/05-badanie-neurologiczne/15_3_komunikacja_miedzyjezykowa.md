@@ -1124,6 +1124,9 @@ Poniższe źródła obejmują wytyczne organizacji publicznych, publikacje recen
 29. World Health Organization. Health literacy development for the prevention and control of noncommunicable diseases. [https://www.who.int/teams/health-promotion/enhanced-wellbeing/health-literacy](https://www.who.int/teams/health-promotion/enhanced-wellbeing/health-literacy).
 30. General Medical Council. Guidance on decision making and consent. [https://www.gmc-uk.org/professional-standards/professional-standards-for-doctors/decision-making-and-consent](https://www.gmc-uk.org/professional-standards/professional-standards-for-doctors/decision-making-and-consent).
 
+31. Flores G, Abreu M, Barone CP, Bachur R, Lin H. Errors of medical interpretation and their potential clinical consequences. Ann Emerg Med. 2012;60(5):545–553. [PMID 22424655](https://pubmed.ncbi.nlm.nih.gov/22424655/), EN, abstrakt.
+32. Casas R, Guzmán-Vélez E, Cardona-Rodriguez J, et al. Interpreter-mediated neuropsychological testing of monolingual Spanish speakers. Clin Neuropsychol. 2012;26(1):88–101. [PMID 22185676](https://pubmed.ncbi.nlm.nih.gov/22185676/), EN, abstrakt. Odczyt obu źródeł 28.12.2026.
+
 **Zasada korzystania z bibliografii:** źródła zagraniczne służą do porównania standardów i dobrych praktyk. Przy podejmowaniu decyzji prawnych w Polsce należy sprawdzić aktualne brzmienie polskich przepisów, a przy stosowaniu testów – instrukcję, wersję językową, normy i warunki walidacji konkretnego narzędzia.
 
 ---
@@ -1135,3 +1138,21 @@ Komunikacja międzyjęzykowa w neurologii jest elementem bezpieczeństwa diagnos
 Najważniejszą umiejętnością kliniczną jest oddzielenie trudności wynikającej z bariery językowej od zaburzeń neurologicznych. Nie wolno rozpoznawać afazji wyłącznie na podstawie słabej znajomości języka personelu, ale nie wolno też tłumaczyć nagłej utraty mowy barierą językową. Wątpliwości rozstrzyga się przez ocenę stanu klinicznego, historię językową, dostępny kanał komunikacji i – gdy to potrzebne – specjalistyczne badanie.
 
 Dobra praktyka łączy dokładność naukową z szacunkiem dla autonomii i godności człowieka. Pacjent powinien mieć możliwość przedstawienia własnego doświadczenia, zadania pytań i sprawdzenia informacji. Personel powinien uczciwie wskazywać ograniczenia badania, nie przypisywać znaczenia pojedynczym gestom lub akcentowi i nie wykorzystywać technologii jako niezweryfikowanego substytutu profesjonalnej komunikacji. Celem jest takie porozumienie, które pozwala podejmować decyzje w sposób świadomy, bezpieczny i sprawiedliwy.
+
+
+## 27. Pracownia interpretacji: dostęp do rozmowy a porównywalność wyniku
+
+Dwa pytania badawcze mogą wymagać odmiennych miar. Flores i współautorzy [31] przeanalizowali 57 spotkań w dwóch amerykańskich pediatrycznych oddziałach ratunkowych. Wśród 1884 zidentyfikowanych błędów tłumaczenia 18% uznano za mogące mieć następstwa kliniczne. Udział takich błędów w odpowiednich grupach wynosił 12% przy profesjonalnym tłumaczu, 22% przy tłumaczeniu doraźnym i 20% bez tłumacza. To odsetki błędów, nie poszkodowanych pacjentów i nie dowód wystąpienia szkody. Badanie przekrojowe miało określony kontekst językowy i organizacyjny; nie ustala uniwersalnej normy dla wszystkich tłumaczy.
+
+Casas i współautorzy [32] porównali wyniki 40 dorosłych osób hiszpańskojęzycznych bez rozpoznanych zaburzeń neurologicznych w dwóch warunkach badania neuropsychologicznego, z tłumaczem i bez niego. Wystąpiły różnice w dwóch podtestach słownych, których nie stwierdzono w dwóch pozostałych podtestach. Nie oznacza to zmiany funkcji poznawczych spowodowanej tłumaczeniem. W połączeniu z zaleceniami ECCroN [20] wskazuje to na potrzebę właściwej organizacji komunikacji i odrębnego rozpatrzenia ograniczeń standaryzowanego pomiaru. Nie wykluczamy osoby z kontaktu ze względu na język.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| KT1 | 12% błędów o potencjalnych następstwach nazwano 12% szkód wśród pacjentów. | Rozróżnić jednostkę analizy i rzeczywisty punkt końcowy. |
+| KT2 | W badaniu przekrojowym stwierdzono zależność, przedstawiono ją jako pewną przyczynę. | Zachować charakter badania i granice wnioskowania. |
+| KT3 | Po zmianie warunków tłumaczenia każdy wzrost wyniku uznano za poprawę zdrowia. | Rozróżnić warunki pomiaru od zmiany funkcji. |
+| KT4 | Brak różnicy w dwóch podtestach uznano za walidację wszystkich testów. | Nie uogólniać wyniku poza badane narzędzia. |
+| KT5 | Dla każdej osoby przeliczono wynik z użyciem jednej korekty językowej. | Nie tworzyć norm na podstawie małej próby. |
+| KT6 | Potrzebę tłumaczenia potraktowano jako podstawę odmowy informacji. | Zapewnić właściwy dostęp, osobno opisywać ograniczenie wyniku. |
+
+W fikcyjnym modelu 20 kart, 14 określa język i warunki, 12 rodzaj miary, dziewięć oba. Oba: 45%; tylko warunki: 5; tylko miara: 3; brak obu: 2. To kompletność materiału, nie wynik pacjenta. Nie wykonujemy testów, nie korzystamy z arkuszy chronionych ani rzeczywistych nagrań. [H5P: cztery pola opisu tłumaczenia](h5p/15_03_cztery_pola_opisu_tlumaczenia.h5p) · [rejestr](media/15_03_rejestr.md). Recenzja specjalistyczna i Moodle otwarte; przy nagłym zagrożeniu życia pomoc nie może czekać na ćwiczenie lub tłumaczenie.
