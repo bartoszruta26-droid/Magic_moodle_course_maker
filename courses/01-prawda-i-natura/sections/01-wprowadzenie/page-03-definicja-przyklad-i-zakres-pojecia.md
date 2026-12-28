@@ -271,3 +271,81 @@ Alternatywa: najpierw opisujemy pokazane obiekty, potem ich wspólne cechy; proj
 Rubryka: 0–2 za każde zadanie, jeden punkt za trafny przykład różnicujący lub rozpoznanie jego zakresu, drugi za uzasadnienie. Nie ocenia charakteru ani przekonań uczestników.
 
 **Źródła i multimedia:** [Wittgenstein, *Philosophical Investigations*](https://www.blackwellpublishing.com/content/BPL_Images/Content_store/Sample_Chapter/9780631231271/Wittgenstein.pdf), próbka wydawcy Wiley/Blackwell, §§28–35, EN; [*Philosophische Untersuchungen*](https://www.wittgensteinnachlass.com/en/w-pi/), tekst i materiały archiwalne DE/EN. Materiały komentujące: [The Philosophical Investigations I](https://www.youtube.com/watch?v=7TjOBstC83U), Mark Thorsby, 20.02.2018 EN; [Wittgenstein II](https://www.youtube.com/watch?v=Npnf5eX3TjU), ten sam autor, 27.02.2018 EN; [Full Course on Language, Rules and Meaning](https://www.youtube.com/watch?v=atRIbnw6wII), 2025 według metadanych, EN, autor i region niepotwierdzone, jawnie autorskie stanowisko, nie oficjalne źródło. Zweryfikowano publiczne opisy 27.12.2026, nie nagrania ani licencje. Nie kopiowano materiałów. Ćwiczenie nie dotyczy klasyfikacji osób.
+
+
+## 12. 🧩 Pracownia filozoficzna: być orzekanym o podmiocie a być obecnym w podmiocie
+
+**Cel pracowni.** Przeczytać historyczny układ dwóch różnych relacji w *Kategoriach* Arystotelesa i nie utożsamiać go z dowolnym klasyfikowaniem wyrazów, liczeniem przedmiotów ani dzisiejszą teorią prawną. Ćwiczymy na papierowych kartach przedstawiających przykłady źródłowe i ich umowne analogie. Nie budujemy ontologii osób, nie oceniamy godności człowieka, jego kompetencji, przekonań, religii ani praw. Nie przeprowadzamy rzeczywistych badań; rozumiemy strukturę argumentu filozoficznego.
+
+### 12.1. 📖 Dwie odrębne osie
+
+W [Kategoriach 2, 1a20–1b9](https://classics.mit.edu/Aristotle/categories.1.1.html) Arystoteles wprowadza dwie różne relacje: bycia orzekanym o podmiocie oraz bycia obecnym w podmiocie. Wyjaśnia drugą przez odróżnienie jej od obecności części w całości i przez zależność istnienia od podmiotu, w którym dana rzecz jest obecna. Nie daje równie wyraźnej odrębnej definicji pierwszej relacji. Współczesna literatura dyskutuje ich szczegółową interpretację; nie przedstawiamy jednej propozycji filozoficznej jako rozstrzygniętego opisu wszystkich bytów.
+
+Autor zestawia cztery możliwości. Pewne rzeczy orzeka się o podmiocie, ale nie są w nim obecne w tym znaczeniu; przykładem w tekście jest ogólne określenie gatunkowe. Inne są obecne w podmiocie, lecz nie są orzekane o innym podmiocie; przykładem jest jednostkowa biel. Jeszcze inne są zarówno obecne w podmiocie, jak i orzekane o podmiocie: autor podaje wiedzę obecną w duszy i orzekaną o szczególnym rodzaju wiedzy. Wreszcie wymienia rzeczy, które nie są ani orzekane o podmiocie, ani w podmiocie obecne: przykładem jest jednostkowy koń. Przywołujemy historyczne przykłady źródła, nie stosujemy klasyfikacji do realnych ludzi lub zwierząt.
+
+Układ można zapisać jako dwa odrębne pytania. Nie wynika z odpowiedzi na pierwsze automatyczna odpowiedź na drugie. W [Kategoriach 5, 2a11–19](https://classics.mit.edu/Aristotle/categories.1.1.html) autor powraca do tego rozróżnienia, omawiając substancje pierwsze i drugie. Nie utożsamiamy jego pojęć z dzisiejszym dowolnym podziałem katalogu, etykietą prawną ani religijną doktryną. W szczególności nie twierdzimy, że każda rzecz sztucznie skonstruowana jest u Arystotelesa substancją pierwszą. Poniżej papierowe symbole są wyłącznie ilustracją dwóch logicznie różnych pytań, a nie twierdzeniem o metafizycznym statusie kart.
+
+| O — orzekane o podmiocie | I — obecne w podmiocie | Przykład źródłowy omawiany historycznie |
+|---|---|---|
+| tak | nie | ogólne określenie gatunkowe |
+| nie | tak | konkretna jednostkowa biel |
+| tak | tak | ogólne pojęcie wiedzy |
+| nie | nie | jednostkowy koń |
+
+Ważna uwaga językowa: fakt, że powiemy „ten arkusz jest biały”, nie czyni jednostkowej bieli orzekaną o podmiocie w technicznym sensie Arystotelesa. W ramach omawianej tradycji samo gramatyczne użycie przymiotnika i relacja metafizyczna nie są identyczne. Podobnie fizyczne położenie arkusza w pudełku nie ilustruje relacji I: przedmiot znajduje się wewnątrz pojemnika, ale ten opis dotyczy przestrzeni, nie historycznego pojęcia obecności w podmiocie. Oznaczenia O i I są autorskimi skrótami, nie nową teorią zawartą w źródle.
+
+```mermaid
+flowchart TD
+ Q["🔎 Dwie odrębne relacje"] --> O["📖 O: orzekane o podmiocie?"]
+ Q --> I["📦 I: obecne w podmiocie?"]
+ O --> S["🧩 Cztery pary odpowiedzi"]
+ I --> S
+ S --> G["📝 Granica historycznego modelu"]
+```
+
+**Tekstowy odpowiednik:** rozpatruj osobno O oraz I i zapisz parę odpowiedzi. Każda kombinacja występuje w historycznym układzie. Nie myl I z fizycznym wnętrzem ani O z dowolnym zdaniem gramatycznym.
+
+![Cztery pola układu O i I, wyłącznie historyczno-dydaktyczne](h5p-01/mapa_dwoch_relacji_kategorii.svg)
+
+### 12.2. 🧪 Rozwiązany przykład W — cztery tablice tekstu
+
+Fikcyjna wystawa przygotowała cztery tablice z oznaczeniami R1–R4, zawierające parafrazy przykładów. R1 przywołuje ogólny gatunek w odniesieniu do jednostki; na podstawie omawianego fragmentu zapisujemy O tak, I nie. R2 wskazuje tę jedną biel, która nie jest częścią fizyczną przedmiotu, lecz cechą obecnego w nim stanu; zapis O nie, I tak. R3 nawiązuje do rozpatrywanego przez autora ogólnego pojęcia wiedzy, O tak, I tak. R4 przywołuje jego przykład jednostkowego konia, O nie, I nie.
+
+Nowa karta zawiera zdanie „tablica R2 leży w pudełku”. Nie zmienia ono przypisania przykładu źródłowego: dotyczy nośnika planszy, a nie relacji omawianej przez autora. Zmiana miejsca mogłaby zmienić prawdziwość zdania o położeniu, nie przesądzałaby klasyfikacji przykładu filozoficznego. Tak uczymy się odróżniać relacje pomiędzy zapisami i ich referentami, nie nadając kartom ani ludziom metafizycznych kategorii na podstawie wyglądu.
+
+### 12.3. ✍️ Sześć ćwiczeń na papierze
+
+**A. Rozdziel osie.** Przygotowano karty A1 O tak, I nie oraz A2 O tak, I tak. Podaj przykłady źródłowe z tabeli, które odpowiadają obu parom. Wyjaśnij, dlaczego samo „orzekane” nie określa drugiej odpowiedzi. Następnie zapisz brak I na karcie A3, która ma O tak. Czy można uzupełnić ją bez ponownego odczytania fragmentu?
+
+**B. Fizyczne wnętrze.** Fikcyjna karta katalogu opisuje trzy plansze w pudełku. Rozróżnij zdanie o przestrzennej obecności przedmiotu i techniczne znaczenie relacji I. Wskaż, dlaczego Arystoteles wprost odróżnia część całości od omawianego określenia. Napisz rozsądny komentarz do podpisu „wszystko, co mieści się w pudełku, należy do pola I”.
+
+**C. Gramatyka a relacja.** Tablica C1 mówi o konkretnym odcieniu bieli w źródłowym przykładzie, C2 zawiera zdanie „plansza jest biała”. Zaznacz różnicę między przedmiotem pierwszej karty i gramatyczną formą drugiej. Dlaczego samo wystąpienie orzecznika „biała” nie dowodzi O w technicznym sensie przedstawionego argumentu? Nie rozstrzygaj, czym jest substancja planszy.
+
+**D. Wybierz poprawny podpis.** Na tablicy opisującej jednostkowy przykład z Kategorii 2 umieszczono O nie; z tego w ogólnym podpisie wyprowadzono I nie. Podaj przeciwny przykład z tekstu: konkretna jednostkowa biel. Pokaż, że dopiero znajomość obu pól pozwala przypisać tablicę do jednego z czterech wierszy.
+
+**E. Informacja o źródle.** Dwie fikcyjne notatki odsyłają do Kategorii: E1 poprawnie przedstawia cztery pary, E2 twierdzi, że autor przedstawia nowoczesny sposób ustalania statusu ludzi przez klasyfikację dokumentów. Wskaż właściwy rodzaj argumentu historycznego i skoryguj E2. Zachowaj granicę pomiędzy ontologią filozoficzną i rzeczywistymi prawami.
+
+**F. Dwa różne modele.** Porównaj tablice Peirce'a z poprzedniej pracowni (typ, wystąpienie, jakość) i cztery pary O/I z tego rozdziału. Co jest przedmiotem pierwszego rozróżnienia, a co drugiego? Podaj dwa pytania, których nie wolno utożsamiać. Wyjaśnij, dlaczego podobny wyraz „jakość” nie pozwala zastąpić jednej teorii drugą.
+
+### 12.4. ✅ Klucz i rubryka
+
+- A: A1 odpowiada historycznemu określeniu gatunkowemu, A2 ogólnemu pojęciu wiedzy. O tak nie rozstrzyga I; A3 pozostaje niepełna.
+- B: fizyczne wnętrze nie jest technicznym I; tekst dodatkowo wyklucza zwykłą relację części i całości.
+- C: jednostkowa cecha w źródłowym modelu jest odrębnym przedmiotem analizy, a przymiotnik w zdaniu gramatyczną formą. Nie wnioskujemy o statusie planszy.
+- D: jednostkowa biel ma O nie i I tak. O nie nie implikuje I nie.
+- E: E1 dotyczy historycznego układu. E2 przypisuje tekstowi obcy zakres; nie można z niego ustalać statusu ludzi.
+- F: Peirce rozpatruje sposób bycia znaku, Arystoteles w przywołanym tekście dwie odmienne relacje ontologiczne. Samo podobieństwo określeń nie przesądza ich równoważności.
+
+Rubryka: 1 punkt za rozpoznanie właściwej pary lub relacji, 1 za uzasadnienie granicy, po 2 na zadanie (12 informacyjnych punktów, bez zmian oceniania). Jeśli odpowiedź wymaga uzupełnienia, wróć do odpowiedniego miejsca źródłowego zamiast zgadywać znaczenie technicznego wyrażenia.
+
+**🎞️ [Interaktywna mapa H5P](h5p-01/mapa_dwoch_relacji_kategorii.h5p):** cztery punkty odkrywania, cztery slajdy, jednorazowa czterofazowa animacja, trzy pytania z feedbackiem. Pełny odpowiednik tekstowy to tabela, W i A–F. Pakiet sprawdzono statycznie, bez importowania do Moodle i bez potwierdzenia renderu.
+
+### 12.5. 🌍 Źródła i materiały uzupełniające
+
+- Arystoteles, [Categories, przekład E. M. Edghill, Internet Classics Archive MIT](https://classics.mit.edu/Aristotle/categories.1.1.html), EN, historyczny tekst, rozdziały 2 i 5.
+- [Stanford Encyclopedia of Philosophy, Aristotle's Categories](https://plato.stanford.edu/entries/aristotle-categories/), EN, akademickie omówienie czterokrotnej klasyfikacji, również trudności interpretacyjne.
+- [University of Vermont, categories1A20–1B9](https://www.uvm.edu/~jbailly/courses/Aristotle/categoriesNotes.html), EN, publiczne cyfrowe materiały akademickie, data nieustalona; porównaj odczytanie obu osi.
+- [Gregory B. Sadler, Aristotle, The Categories | In a Subject vs. Predicated of a Subject](https://www.youtube.com/watch?v=lgkjuoM3Jt4), EN, około 2017, zweryfikowane publiczne metadane wykładu.
+- [Classical Liberal Arts Academy, Aristotle, Categories – Chapter 2](https://www.youtube.com/watch?v=c6fwOAGbLs0), EN, około 2021, publiczna metadana materiału dydaktycznego; porównaj przykłady z tekstem źródłowym.
+
+Linki i publiczne metadane zweryfikowano 28.12.2026. Nie odtwarzano materiałów ani nie kopiowano chronionych nagrań. Publiczna dostępność nie stanowi licencji na ponowne wykorzystanie. Własne grafiki i animacja. Nie uzupełniamy brakujących materiałów wielojęzycznych niesprawdzonymi odsyłaczami.
