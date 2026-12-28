@@ -40,6 +40,12 @@ Historyczne badanie Katza i współautorów z 1963 r. [4] opisywało Index of AD
 
 WHO w ramach ICF [6] rozróżnia wykonanie czynności w zwykłym otoczeniu od zdolności rozpatrywanej w ujednoliconych warunkach. Osoba może czuć się niezależna w znanym mieszkaniu dzięki dostosowanemu środowisku, a jednocześnie wymagać pomocy przy organizacji wyjazdu na konsultację. Taka informacja nie określa samodzielnie przyczyny trudności ani wskazania do wysiłku. W [stacji D–E](praktyka.md#stacja-d-zakres-czynności) ćwiczymy rozpoznanie zakresu i metryki relacji, nie używamy instrumentów klinicznych ani nie punktujemy rzeczywistych osób.
 
+## 5. Zmiana funkcji po hospitalizacji a zakres obserwacji
+
+W prospektywnym badaniu SILVER-AMI [7] rekrutowano 3041 osób w wieku co najmniej 75 lat, hospitalizowanych z powodu ostrego zawału w 94 ośrodkach USA. Definicja pogorszenia funkcjonowania obejmowała pogorszenie w przynajmniej jednej z czterech wybranych podstawowych czynności w czasie sześciu miesięcy po wypisie w porównaniu ze stanem miesiąc przed zawałem. Wynik około 12,8% odnosił się do analizowanej próby według tej definicji, nie do wszystkich możliwych ograniczeń funkcjonalnych. W części Results opisano wyłączenie 301 osób zmarłych, 150 utraconych z obserwacji z innej przyczyny oraz 35 z ograniczeniem wszystkich czterech czynności na początku; pozostało 2555 osób. Nie utożsamiamy wyniku osób dostępnych do oceny z ryzykiem w całej zrekrutowanej grupie. Śmierć jest zdarzeniem konkurującym dla późniejszej oceny. Autorzy wykonali dodatkowe analizy wrażliwości w związku z tym problemem.
+
+Badanie obserwacyjne pozwala analizować związki czynników z przebiegiem funkcji w określonej populacji. Nie dowodzi, że zmiana pojedynczego czynnika sama wywoła określoną poprawę u każdej osoby. Nie stosujemy opublikowanego modelu do klasyfikowania uczestników kursu. [Stacja F–G](praktyka.md#stacja-f-wynik-i-zakres-obserwacji) dotyczy mianowników i ograniczeń interpretacji, a nie przeprowadzania prób fizycznych.
+
 ## Źródła
 
 1. [NICE NG56, 1.4.1–1.4.3, s. 7](https://www.nice.org.uk/guidance/ng56/resources/multimorbidity-clinical-assessment-and-management-1837516654789#page=7), EN.
@@ -49,5 +55,7 @@ WHO w ramach ICF [6] rozróżnia wykonanie czynności w zwykłym otoczeniu od zd
 4. Katz S i wsp. [Studies of illness in the aged. The index of ADL](https://pubmed.ncbi.nlm.nih.gov/14044222/). JAMA. 1963;185:914–919. doi:10.1001/jama.1963.03060120024016, EN.
 5. Lawton MP, Brody EM. [Assessment of older people: self-maintaining and instrumental activities of daily living](https://pubmed.ncbi.nlm.nih.gov/5349366/). Gerontologist. 1969;9:179–186. doi:10.1093/geront/9.3_Part_1.179, EN; metryka publikacji, bez reprodukcji formularza.
 6. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN, oraz [definicje Activities and Participation](https://iris.who.int/bitstream/handle/10665/43737/1/9789241547321_eng.pdf#page=158). Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+7. Hajduk AM, Dodson JA, Murphy TE, Tsang S, Geda M, Ouellet GM i wsp. [Risk Model for Decline in Activities of Daily Living Among Older Adults Hospitalized With Acute Myocardial Infarction: The SILVER-AMI Study](https://pubmed.ncbi.nlm.nih.gov/33000681/). J Am Heart Assoc. 2020;9:e015555. doi:10.1161/JAHA.119.015555; [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC7792390/), EN, CC BY-NC, Results i analiza wrażliwości. Odczyt 28.12.2026.
 
 Odczyt 28.12.2026; linki do źródeł, bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja otwarta.

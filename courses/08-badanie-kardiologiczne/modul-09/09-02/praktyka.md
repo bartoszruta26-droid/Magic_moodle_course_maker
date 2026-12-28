@@ -35,3 +35,18 @@ W 16 modelowych kartach 12 oddziela stan wcześniejszy i aktualny, 9 zachowuje �
 ## Stacja E. Rachunek zakresu funkcji
 
 W 18 fikcyjnych rekordach 13 opisuje dziedzinę czynności, 12 warunki otoczenia, dziewięć oba. Oba: 50%; co najmniej jedno: 16/18; żadnego: 2/18. To zakres kompletności tekstu, nie wynik ADL, IADL lub ICF. Nie oceniamy sprawności uczestników ani nie zalecamy prób ruchowych. H5P pozostaje powiązany.
+
+## Stacja F. Wynik i zakres obserwacji
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| SK13 | Pogorszenie którejkolwiek z czterech czynności uznano za utratę zdolności we wszystkich. | Zachować definicję punktu końcowego. |
+| SK14 | Liczbę zrekrutowanych wpisano jako mianownik pełnej analizy. | Sprawdzić przepływ uczestników w Results. |
+| SK15 | Nieuzyskaną ocenę po wypisie opisano jako brak pogorszenia. | Oddzielić brak wyniku od wyniku ujemnego. |
+| SK16 | Zależność obserwacyjną nazwano dowodem skuteczności konkretnego działania. | Nie utożsamiać związku z efektem przyczynowym. |
+| SK17 | Wynik grupy osób ≥75 lat zastosowano bez sprawdzenia do wszystkich populacji. | Oznaczyć granice uogólnienia. |
+| SK18 | Fikcyjna karta opisuje ciężkie nagłe pogorszenie przed planową oceną. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+## Stacja G. Przepływ w badaniu i liczby modelowe
+
+Z liczby 3041 odejmij 301, 150 i 35: 2555; to 84,0% początkowej próby (zaokrąglenie). W odrębnym, całkowicie fikcyjnym modelu 100 osób zgodziło się na udział, 80 ma późniejszą ocenę, 12 z tych 80 zgłasza pogorszenie. 12/80 = 15% wśród ocenionych; 12/100 = 12% wśród wszystkich zrekrutowanych to udział zarejestrowanych przypadków, nie oszacowana pełna częstość. Nie zamieniaj brakujących wartości na brak pogorszenia. Uczestnik podaje mianownik, okres i definicję punktu końcowego. Dotychczasowy H5P pozostaje powiązany; żadnych badań osób.

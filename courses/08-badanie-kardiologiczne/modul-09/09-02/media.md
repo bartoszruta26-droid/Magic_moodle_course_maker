@@ -6,3 +6,5 @@
 - [NICE NG56, s. 7](https://www.nice.org.uk/guidance/ng56/resources/multimorbidity-clinical-assessment-and-management-1837516654789#page=7), EN, zakres zaleceń i ostre pogorszenie; odsyłacz. Odczyt 28.12.2026.
 
 - [Katz 1963](https://pubmed.ncbi.nlm.nih.gov/14044222/), [Lawton i Brody 1969](https://pubmed.ncbi.nlm.nih.gov/5349366/) i [WHO ICF](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN, stacja D–E; zakres narzędzi funkcjonalnych, odczyt 28.12.2026, odsyłacze bez reprodukcji formularzy.
+
+- [SILVER-AMI: Risk Model for Decline in Activities of Daily Living, 2020, pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC7792390/), EN, Results i Statistical Analysis; stacja F–G, zakres analizy i ryzyko konkurujące. Odczyt 28.12.2026; odsyłacz bez reprodukcji tabel i formularzy.
