@@ -54,6 +54,12 @@ Przegląd systematyczny nie powinien sprowadzać oceny zapisu do jednego określ
 
 W pracowni korzystamy z opisów słownych i neutralnych diagramów. Nie wykonujemy oglądania uczestników, nie porównujemy ich karnacji, nie używamy zdjęć osób. Zadanie polega na wskazaniu braków danych i ich właściwym przekazaniu specjalistom.
 
+## J. Rozmieszczenie, morfologia i układ zmian w przeglądzie
+
+Materiały szkoleniowe DermNet rozróżniają obszar występowania zmian, ich morfologię oraz wzorzec rozmieszczenia. Rozpoznanie tych pól w raporcie pozwala zobaczyć, czy przegląd obejmował tylko jedno miejsce, czy szerszą okolicę oraz które struktury zostały opisane. Przykładowo „pojedyncza” jest informacją o liczbie; „na lewym przedramieniu” jest informacją o lokalizacji; „linijna” odnosi się do układu lub kształtu w określonym kontekście. Żadna z tych cech osobno nie stanowi rozpoznania przyczyny. Jeżeli kliniczny opis wykorzystuje termin, którego znaczenia nie znamy, należy zachować go z oznaczeniem źródła i zapytać odpowiednią osobę, zamiast zastępować domniemanym rozpoznaniem.
+
+W pracowni stosujemy jedynie geometryczne, syntetyczne oznaczenia obszarów. Porównujemy opis miejsca, liczby i układu. Nie wykonujemy oglądania uczestników, badania skóry ani zdjęć. W rzeczywistej opiece znaczenie poszczególnych cech ustala właściwy personel.
+
 ## Źródła
 
 1. DermNet. Examination of the skin, EN, materiał szkoleniowy. [1]
@@ -74,5 +80,7 @@ W pracowni korzystamy z opisów słownych i neutralnych diagramów. Nie wykonuje
 
 7. DermNet. [Bacterial skin infections][7], EN, część o odmiennościach widoczności rumienia; odsyłacz do źródła, bez reprodukcji.
 [7]: https://dermnetnz.org/topics/bacterial-skin-infections
+
+8. DermNet. [Examination of the skin](https://dermnetnz.org/cme/principles/examination-of-the-skin) i [Terminology in dermatology, Distribution and Configuration](https://dermnetnz.org/topics/terminology), EN; ponowny odczyt 28.12.2026.
 
 Odczyt 28.12.2026. Odsyłacze do wydawców, bez kopiowania grafik i dokumentów.

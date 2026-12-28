@@ -10,3 +10,5 @@ Odczyt: 28.12.2026. Nie przechowujemy obrazów pacjentów.
 - [GMC – Making and using visual and audio recordings: Principles](https://www.gmc-uk.org/professional-standards/the-professional-standards/making-and-using-visual-and-audio-recordings-of-patients/principles), EN, odczyt 28.12.2026. Odsyłacz do źródła, bez kopiowania zdjęć ani dokumentów.
 
 - [DermNet, Bacterial skin infections](https://dermnetnz.org/topics/bacterial-skin-infections), EN, 28.12.2026. Odsyłacz do części o ograniczeniach widoczności cech; nie pobierano i nie reprodukowano zdjęć klinicznych.
+
+- [DermNet, Terminology in dermatology](https://dermnetnz.org/topics/terminology), EN, 28.12.2026. Odsyłacz do części o rozmieszczeniu i wzorcu; bez reprodukcji obrazów, bez kopiowania fotografii osób.

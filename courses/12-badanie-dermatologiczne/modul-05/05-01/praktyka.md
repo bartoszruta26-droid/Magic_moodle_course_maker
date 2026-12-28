@@ -66,3 +66,16 @@ W 12 modelowych rekordach 9 określa strukturę, 8 datę, a 7 oba pola. Oba: 7/1
 | P24 | Fikcyjna karta opisuje nagłe ciężkie pogorszenie i zaburzenia świadomości. | W realnym przypadku natychmiast wezwać właściwą pomoc 112/999. |
 
 **Rachunek kontroli:** z 16 fikcyjnych rekordów 12 ma opis zakresu cechy wzrokowej, 10 dodatkowy kontekst, osiem oba. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt dostępności danych, nie czułość rozpoznawania zmian ani ocena stanu zdrowia. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem ograniczenia. Nie zbiera się rzeczywistych zdjęć.
+
+## Stacja J–K. Miejsce, liczba i wzorzec
+
+| Karta | Modelowy zapis | Właściwe rozwiązanie |
+|---|---|---|
+| P25 | „Pojedyncza” została uznana za pełny opis lokalizacji. | Oddzielić liczbę od miejsca. |
+| P26 | W karcie wpisano „linijna” i dopisano przyczynę bez źródła. | Zatrzymać się na udokumentowanej cesze. |
+| P27 | Modelowy szkic dotyczy obu dłoni, tekst opisuje tylko jedną. | Zaznaczyć rozbieżność i jej zakres. |
+| P28 | W raporcie brak informacji o obszarze poza zmianą. | Nie wnioskować o ocenie całej skóry. |
+| P29 | Dwie syntetyczne karty posługują się różnymi określeniami układu. | Sprawdzić znaczenie terminów i źródła, nie wybierać domyślnie jednego. |
+| P30 | Karta opisuje ciężkie nagłe pogorszenie przed planową oceną. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+**Rachunek kontroli:** w 18 fikcyjnych rekordach 14 ma opisaną lokalizację, 12 wzorzec, 10 oba pola. Oba: 55,6%; co najmniej jedno: 88,9%. Dwa wpisy nie mają żadnego. Jest to audyt kompletności, nie określenie częstości zmian. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie granicy wniosku.
