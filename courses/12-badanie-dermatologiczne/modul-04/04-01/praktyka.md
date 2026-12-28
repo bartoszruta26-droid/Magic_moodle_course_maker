@@ -42,3 +42,20 @@ Uczestnik otrzymuje opisy planszy A obejmującej całe pole, B pokazującej sąs
 - Jeżeli wzorzec nie leży w tej samej płaszczyźnie lub nie znamy geometrii, nie można wnioskować o wymiarze na podstawie takiego prostego przeliczenia.
 
 To zadanie z geometrii obrazu, nie pomiar zmiany skórnej. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Dotychczasowy H5P pozostaje powiązany; tekst jest dostępnym uzupełnieniem.
+
+## Stacja F. Karta odpowiedzialności za wyposażenie
+
+Prowadzący rozkłada trzy abstrakcyjne karty: A – element otoczenia, B – przyrząd o zadeklarowanym kontakcie tylko z nieuszkodzoną skórą, C – przyrząd o nieustalonym przeznaczeniu. Każda zawiera osobną informację o instrukcji wytwórcy i o statusie przygotowania do użycia. Uczestnik przypisuje pytanie kontrolne do właściwej roli, nie rozstrzyga procedury. W [źródle CDC](https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html) wskazano potrzebę jawnego przypisania odpowiedzialności. Nie używamy przyrządów ani substancji chemicznych.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| ST13 | Instrukcja opisuje kontakt z nieuszkodzoną skórą, planowany zakres jest inny. | Przekazać niezgodność, nie rozszerzać zastosowania samodzielnie. |
+| ST14 | Dwie osoby są przekonane, że druga odpowiada za przygotowanie. | Oznaczyć brak jasno przydzielonej odpowiedzialności. |
+| ST15 | Przyrząd wygląda na czysty, brak potwierdzenia statusu. | Rozróżnić ogląd i udokumentowany proces. |
+| ST16 | Instrukcja dotyczy modelu B, karta wyposażenia modelu A. | Nie przenosić wymagań między egzemplarzami bez sprawdzenia. |
+| ST17 | Oznaczenie planowanej czynności potraktowano jako potwierdzenie wykonania. | Oddzielić plan i wynik. |
+| ST18 | Na stanowisku odłożono wyposażenie o nieustalonym stanie obok gotowego. | Zgłosić niejednoznaczność odpowiedzialnej osobie; nie przyjmować gotowości. |
+
+## Stacja G. Kompletność rejestru
+
+Z ośmiu fikcyjnych pozycji sześć ma wskazaną odpowiedzialną rolę, pięć ma udokumentowaną instrukcję, cztery oba pola. Oba: 50%; co najmniej jedno: 7/8 = 87,5%. Jedna pozycja nie zawiera żadnego pola. Audyt nie stwierdza bezpieczeństwa wyrobów ani skuteczności czyszczenia. Oceniane są poprawność obliczeń, spokojne wskazanie braków i skierowanie pytania do właściwej osoby. Po dwa punkty za kartę i cztery za rachunek z interpretacją.

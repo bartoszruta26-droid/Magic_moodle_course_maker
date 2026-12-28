@@ -40,6 +40,13 @@ Opis alternatywny: cel poprzedza kontrolę warunków i wyposażenia. Brak porów
 
 W praktyce dokumentacyjnej należy zachować odrębne informacje o orientacji, lokalizacji, przyrządzie, przetworzeniu i dacie. W przypadku rzeczywistych materiałów medycznych właściwa osoba ustala zasady zgody, przechowywania i bezpiecznego przekazywania; nie umieszczamy fotografii osób w materiałach szkoleniowych. W poniższej pracowni używamy wyłącznie abstrakcyjnych kształtów i fikcyjnych danych liczbowych.
 
+## 4.1.5. Przeznaczenie przyrządu i odpowiedzialność za przygotowanie stanowiska
+
+W dermatologii wyposażenie może mieć różny zakres kontaktu: samo otoczenie stanowiska, kontakt wyłącznie z nieuszkodzoną skórą albo kontakt ze śluzówką lub skórą o naruszonej ciągłości. [CDC, Rational Approach][4] odróżnia kategorie wyrobów na podstawie ich zamierzonego zastosowania, a nie tylko nazwy handlowej. Zmiana przewidywanego kontaktu może zmienić wymagania bezpieczeństwa. Odpowiedzialny personel musi ustalić przeznaczenie, instrukcje wytwórcy i właściwą procedurę; osoba ucząca się nie może wyznaczać samodzielnie sposobu przygotowania ani uznać urządzenia za bezpieczne tylko dlatego, że jest czyste w oglądzie.
+
+[CDC, Environmental Cleaning Procedures, §4.7][5] podkreśla potrzebę rozdzielenia odpowiedzialności za wyposażenie współdzielone między osobami oraz dostępność instrukcji wytwórcy. To amerykańskie źródło organizacji bezpieczeństwa, nie polski przepis ani gotowa procedura dekontaminacji. W modelowym audycie rozróżniamy status przyrządu, zapis wykonania wymaganych czynności i odpowiedzialną rolę. W razie braku potwierdzenia nie przypisujemy gotowości na podstawie domysłu; przekazujemy sprawę właściwemu personelowi. Nie opisujemy parametrów procesów chemicznych ani obsługi sprzętu.
+
+
 ## Źródła
 
 1. DermNet. [Image acquisition in dermatology][1], EN.
@@ -50,5 +57,10 @@ W praktyce dokumentacyjnej należy zachować odrębne informacje o orientacji, l
 
 3. DermNet. [Digital cameras in dermatology][3], EN.
 [3]: https://dermnetnz.org/topics/digital-cameras
+
+4. CDC. [A Rational Approach to Disinfection and Sterilization][4], EN, klasyfikacja wyrobów.
+5. CDC. [Environmental Cleaning Procedures, 4.7][5], EN, odpowiedzialność za wyposażenie.
+[4]: https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/rational-approach.html
+[5]: https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów i fotografii.
