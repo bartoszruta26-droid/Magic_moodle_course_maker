@@ -160,6 +160,28 @@ W fikcyjnej karcie zapisano „podwyższony kortyzol”, ale nie podano daty, ro
 Po dwa punkty za kartę i cztery za rzeczowy przekaz ze wskazaniem granic. Nie badamy osób, nie wykonujemy prób dynamicznych i nie modyfikujemy leczenia. Zachowana mapa H5P pozostaje powiązana z rozdziałem.
 
 
+## 12. Pracownia H. Zmiany nastroju w okresie menopauzalnym — objaw, rozpoznanie i współwystępowanie
+
+Wytyczna [NICE NG23][14] w części dotyczącej objawów depresyjnych (zalecenia 1.5.21–1.5.23) odróżnia trudności nastroju, które nie spełniają kryteriów rozpoznania depresji, od sytuacji wymagających właściwej oceny depresji. Związek czasowy z objawami menopauzalnymi jest informacją o kontekście, a nie dowodem, że wszystkie trudności mają wyłącznie jedną przyczynę. [NICE NG145][15], pkt 1.2.3–1.2.6, wskazuje na możliwość rozważenia oceny tarczycy przy depresji lub niewyjaśnionym lęku oraz ryzyko pomylenia objawów zaburzenia tarczycy z objawami menopauzy. U osób w stanie ostrej choroby wyniki oznaczeń mogą być zaburzone przez samą chorobę. O doborze i czasie badań decyduje uprawniony klinicysta.
+
+### Stacja H1. Dwie równoległe osie czasu
+
+Uczestnik otrzymuje fikcyjny dziennik z czterema datami. Na jednej osi umieszcza zgłoszenia dotyczące snu i nastroju, na drugiej zgłoszenia dotyczące objawów somatycznych oraz daty udokumentowanych konsultacji. Następnie tworzy krótki neutralny przekaz o wpływie trudności na życie codzienne. Karta powinna zawierać pytanie o wcześniejsze rozpoznania, źródło wiadomości i niepewność. Nie wyznacza się leczenia hormonalnego, psychiatrycznego ani czasu kontrolnych oznaczeń. Nie należy bagatelizować cierpienia ani przypisywać mu cech charakteru osoby.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| ZP25 | Zaburzenia snu poprzedziły inne objawy o kilka miesięcy. | Zachować kolejność; nie przesądzać etiologii. |
+| ZP26 | Zgłoszenie obniżonego nastroju przepisano jako rozpoznanie depresji. | Oddzielić objaw od potwierdzonego rozpoznania. |
+| ZP27 | Wszystkie trudności przypisano menopauzie mimo niewyjaśnionych objawów somatycznych. | Zachować potrzebę wielokierunkowej oceny klinicznej. |
+| ZP28 | Wynik tarczycowy pochodzi z okresu ostrej choroby. | Udokumentować okoliczność i przekazać wynik właściwej osobie. |
+| ZP29 | Osoba zgłasza pogorszenie funkcjonowania mimo poprawy pojedynczego parametru. | Nie zastępować relacji pacjenta wynikiem laboratoryjnym. |
+| ZP30 | Fikcyjna karta opisuje bezpośrednie zagrożenie życia lub zdrowia. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+Dwa punkty za kartę i cztery za neutralny przekaz, rozpoznanie ograniczeń oraz zachowanie autonomii osoby. Dotychczasowy H5P pozostaje powiązany. Wymagana niezależna ocena merytoryczna rozdziału; ćwiczenie nie jest narzędziem kwalifikacji do leczenia.
+
+[14]: https://www.nice.org.uk/guidance/ng23
+[15]: https://www.nice.org.uk/guidance/ng145/chapter/recommendations
+
 ## Bibliografia
 
 1. NICE. *Thyroid disease: assessment and management*, NG145. [Zalecenia](https://www.nice.org.uk/guidance/ng145/chapter/recommendations).
@@ -183,5 +205,8 @@ Po dwa punkty za kartę i cztery za rzeczowy przekaz ze wskazaniem granic. Nie b
 13. Fleseriu M i wsp. [Consensus on Diagnosis and Management of Cushing’s Disease: A Guideline Update][13]. Lancet Diabetes Endocrinol. 2021;9:847–875, EN; sekcja dotycząca hiperkortyzolemii nienowotworowej.
 [12]: https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome
 [13]: https://pmc.ncbi.nlm.nih.gov/articles/PMC8743006/
+
+14. NICE. [Menopause: identification and management][14], NG23, część Depressive symptoms, EN.
+15. NICE. [Thyroid disease: assessment and management][15], NG145, 1.2.3–1.2.6, EN; odsyłacze bez reprodukcji dokumentów.
 
 Źródła sprawdzono 24–28.12.2026. Niezależna recenzja endokrynologiczna i psychiatryczna oraz import Moodle pozostają do wykonania.
