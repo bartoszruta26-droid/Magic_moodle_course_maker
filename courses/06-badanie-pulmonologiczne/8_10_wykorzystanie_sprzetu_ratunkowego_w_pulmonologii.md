@@ -79,6 +79,21 @@ flowchart TD
 
 Karta fikcyjnego zdarzenia: identyfikator scenariusza; godzina zauważenia pogorszenia; obserwowane objawy; sprzęt i stan danych; zgłoszenie do zespołu; godzina potwierdzenia; odpowiedzialna osoba; brakujące informacje; wynik symulacji. Ocena 0–2 pkt za pięć elementów: rozpoznanie alarmu, identyfikacja sprzętu, rozróżnienie wentylacji i utlenowania, komunikacja, zachowanie granic kompetencji. Zaliczenie 8/10 bez błędu krytycznego. Błędem krytycznym jest opóźnienie wezwania pomocy lub próba samodzielnego wykonania procedury specjalistycznej.
 
+## 8a. Pracownia G. Gotowość systemu a obecność urządzenia
+
+W publikacji WHO *Technical specifications for health facility based medical oxygen systems* z 31 grudnia 2024 r. ujęto odrębne minimalne wymagania jakości, bezpieczeństwa i funkcjonowania źródeł, przechowywania oraz dystrybucji tlenu w placówkach. Sam fakt obecności sprzętu nie potwierdza sprawności systemu, a potwierdzenie gotowości jednego elementu nie zastępuje udokumentowanej kontroli pozostałych. Ćwiczenie dotyczy organizacyjnego rozróżnienia odpowiedzialności. Nie otwieramy źródeł gazu, nie ustawiamy parametrów urządzeń, nie podejmujemy samodzielnych prób ich działania na osobach.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SR7 | W wykazie odnotowano obecność urządzenia, brak statusu kontroli. | Rozdzielić obecność od potwierdzonej gotowości. |
+| SR8 | Zapis dotyczący źródła tlenu uznano za kontrolę całego systemu. | Rozróżnić zakresy odpowiedzialności i kontroli. |
+| SR9 | Usterkę zgłoszono, brak potwierdzenia rozwiązania. | Oznaczyć otwarty status. |
+| SR10 | Wpis odnosi się do innego modelu wyrobu. | Nie przenosić automatycznie jego statusu. |
+| SR11 | Aktualność zapisu jest nieustalona. | Wskazać datę i właściwą osobę do weryfikacji. |
+| SR12 | W modelu wystąpiło ciężkie nagłe pogorszenie oddechowe. | W rzeczywistej sytuacji natychmiast wezwać właściwą pomoc 112/999. |
+
+W 14 modelowych kontrolach 10 identyfikuje element, dziewięć zawiera status, sześć oba. Oba: 42,9%; co najmniej jedno: 13/14 ≈ 92,9%. Jedna karta nie zawiera żadnego. To audyt dokumentacji, nie potwierdzenie sprawności technicznej. [H5P: cztery pola gotowości](h5p/08_10_cztery_pola_gotowosci.h5p) — hotspoty, cztery obrazy, autorski GIF 3,2 s i trzy zadania z wyjaśnieniami. Zoptymalizowane bezstratnie PNG. Alternatywa: tabela. Pakiet content-only, render i Moodle otwarte.
+
 ## 9. Piśmiennictwo
 
 1. European Resuscitation Council. Guidelines 2025, w tym Adult Advanced Life Support i First Aid. https://www.erc.edu/science-research/guidelines/guidelines-2025
@@ -87,4 +102,6 @@ Karta fikcyjnego zdarzenia: identyfikator scenariusza; godzina zauważenia pogor
 4. British Thoracic Society. Recommendations on oxygen toxicity and patient safety. 2026. https://www.brit-thoracic.org.uk/about-us/news/2026/bts-recommends-a-suite-of-patient-safety-measures-in-light-of-oxygen-toxicity-review/
 5. Rochwerg B i wsp. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50:1602426. https://www.thoracic.org/statements/resources/cc/niv-guidelines.pdf
 
-Dostęp do źródeł: 24.12.2026. Nie przeprowadzono rzeczywistych ćwiczeń z urządzeniami ani walidacji klinicznej.
+6. WHO. [Technical specifications for health facility based medical oxygen systems](https://www.who.int/publications/i/item/9789240101616), 31.12.2024, EN, odsyłacz do źródła; odczyt 28.12.2026.
+
+Dostęp do źródeł: 24 i 28.12.2026. Nie przeprowadzono rzeczywistych ćwiczeń z urządzeniami ani walidacji klinicznej.
