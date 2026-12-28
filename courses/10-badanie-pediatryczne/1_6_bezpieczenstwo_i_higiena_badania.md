@@ -139,6 +139,39 @@ W warsztacie każda karta reprezentuje fikcyjny rekord bez nazwiska, adresu, PES
 
 **Rachunek kontroli:** w 18 fikcyjnych rekordach 14 zawiera dwa umowne identyfikatory, 11 posiada potwierdzenie zgodności z dokumentem, 9 oba. Oba: 50%; co najmniej jedno: 16/18 ≈ 88,9%. Dwa wpisy nie mają żadnego. To audyt kart dydaktycznych, nie wskaźnik poprawności identyfikacji w placówce. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem, dlaczego kompletność zapisu nie gwarantuje prawidłowej tożsamości. Dotychczasowy H5P pozostaje powiązany.
 
+## 9. Stacja I. Bezpieczne przekazanie informacji o dziecku
+
+W materiale WHO dotyczącym przekazania opieki (2007) opisano zagrożenia związane z utratą informacji przy zmianie personelu lub miejsca opieki. Wskazano potrzebę standaryzowanego przekazu, możliwości zadawania pytań, potwierdzenia najważniejszych wiadomości i ograniczenia wymiany do informacji potrzebnych dla bezpieczeństwa. Narzędzie [I-PASS AHRQ][10] obejmuje informację o ciężkości stanu, zwięzłe podsumowanie, listę zadań, informacje o możliwych zmianach oraz syntezę przez odbiorcę. Jest to metoda komunikacji między zespołami, a nie samodzielny algorytm oceny stanu dziecka. W praktyce stosuje się procedury właściwe dla danej placówki i kompetencji.
+
+### I1. Dwie wersje zapisu przekazania
+
+W fikcyjnej karcie K19 zapisano, że dziecko zostało skierowane do innej jednostki, ale nie odnotowano czy odbiorca otrzymał informację oraz który wynik pozostaje oczekiwany. Nie wolno modelowego braku zamieniać w stwierdzenie, że nikt nie przejął opieki. Należy odróżnić potwierdzone zdarzenie, wysłaną wiadomość, potwierdzenie odbioru oraz dalszą odpowiedzialność.
+
+| Pole | Modelowy zapis | Co wymaga sprawdzenia |
+|---|---|---|
+| Aktualność | Fikcyjna notatka z godziną 10:00 | Czy przedstawia aktualną sytuację? |
+| Zmiana | Relacja o nowej informacji po sporządzeniu notatki | Kto ją potwierdził? |
+| Zadanie otwarte | Raport jeszcze niedostępny w karcie | Kto jest odpowiedzialny za jego sprawdzenie? |
+| Odbiór | Wysłano wiadomość, brak potwierdzenia | Czy właściwy odbiorca potwierdził przejęcie informacji? |
+
+### I2. Sześć kart decyzyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| BH37 | Wiadomość wysłana, lecz odbiorca niepotwierdzony. | Zaznaczyć różnicę między wysłaniem i skutecznym przekazaniem. |
+| BH38 | Oczekujący wynik opisano jako prawidłowy. | Zachować status oczekiwania, nie dopisywać wyniku. |
+| BH39 | Rodzina otrzymała nieaktualny plan. | Rozpoznać potrzebę aktualizacji przez właściwy zespół. |
+| BH40 | Uzgodniono zadanie, nie określono odpowiedzialnej roli. | Wskazać lukę w ustaleniach. |
+| BH41 | Fikcyjny opiekun nie rozumie terminologii. | Zaproponować zrozumiały opis i sprawdzenie rozumienia, bez obwiniania. |
+| BH42 | Nagłe ciężkie pogorszenie w trakcie przekazywania dokumentu. | W realnym przypadku priorytet właściwej pilnej pomocy 112/999, nie kompletowania karty. |
+
+### I3. Kontrola jakości i prywatności
+
+W dwudziestu modelowych kartach piętnaście zawiera odpowiedzialną rolę, czternaście potwierdzenie odbioru, jedenaście oba pola. Oba: 55%, co najmniej jedno: 90%, żadnego: 10%. To ćwiczenie rachunkowe, a nie pomiar bezpieczeństwa rzeczywistych przekazań. Dla każdej niepełnej karty określ, jaką informację można zweryfikować bez ujawniania danych. Nie przekazujemy rzeczywistych dokumentów ani nie odgrywamy leczenia. Prowadzący ocenia kompletność i język komunikacji: po dwa punkty za kartę oraz cztery za obliczenie i wskazanie ograniczenia. Dotychczasowy H5P pozostaje powiązany.
+
+
+**Porównanie dwóch perspektyw:** przygotuj osobno krótkie podsumowanie przeznaczone dla członka zespołu i komunikat dla fikcyjnego opiekuna. W pierwszym zaznacz aktualność zapisu oraz otwarte zadanie; w drugim użyj prostych słów, podaj sposób uzyskania wyjaśnienia od właściwej osoby i unikaj obietnic wyniku. Nie podawaj danych identyfikacyjnych, rozpoznania ani instrukcji leczenia. Partner warsztatowy sprawdza, czy oba opisy mówią o tej samej sytuacji i czy nie zniknęła informacja o niepewności. Jeżeli nie rozumie treści, osoba przygotowująca komunikat poprawia jego język.
+
 ## Źródła
 
 1. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities][1], standard 8, 2018, EN.
@@ -159,5 +192,9 @@ W warsztacie każda karta reprezentuje fikcyjny rekord bez nazwiska, adresu, PES
 
 8. WHO Collaborating Centre for Patient Safety Solutions. [Patient Identification, Patient Safety Solutions, vol. 1, solution 2](https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf), 2007, EN.
 9. Joint Commission. [Two Patient Identifiers – Distinct Newborn Identification Requirement](https://www.jointcommission.org/en/knowledge-library/support-center/standards-interpretation/standards-faqs/000001460), aktualizacja 18.02.2026, EN; odsyłacz do objaśnienia, bez reprodukcji dokumentów.
+
+10. AHRQ. [I-PASS][10], EN; materiał dotyczący komunikacji w zespole.
+11. WHO. [Communication During Patient Hand-Overs](https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution3-communication-during-patient-handovers.pdf), 2007, EN; odsyłacz do źródła.
+[10]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/ipass.html
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna i pedagogiczna oraz Moodle otwarte.
