@@ -550,6 +550,24 @@ Wyjaśnij pacjentowi, dlaczego wykrycie małej zmiany przysadki nie oznacza auto
 
 **Oczekiwany element:** spokojna informacja o częstości znalezisk przypadkowych, potrzebie korelacji hormonalnej i indywidualnym planie kontroli.
 
+### Ćwiczenie 9. Poziomy referencyjne a indywidualne bezpieczeństwo
+
+[ICRP, Publikacja 135][16], pkt 358, 362 i 419, rozróżnia diagnostyczne poziomy referencyjne (DRL) od limitów odnoszonych do pojedynczej osoby. DRL pomaga porównywać typowe wartości w reprezentatywnej grupie dla określonego zadania obrazowego. Nie jest progiem alarmowym ani indywidualnym limitem ekspozycji. [IAEA SSG-46, pkt 2.18–2.19][17] wskazuje, że zarówno nietypowo wysokie, jak i niskie typowe wartości mogą wymagać lokalnego przeglądu optymalizacji. Wartość poniżej DRL nie potwierdza sama w sobie odpowiedniej jakości obrazu. Nie porównujemy różnych wielkości dozymetrycznych, procedur lub grup bez właściwej metryki.
+
+W scenariuszu przyjmujemy fikcyjne liczby 4, 5, 6, 8, 12 w arbitralnej jednostce modelowej. Mediana wynosi 6, średnia 7. Umowna wartość odniesienia modelu wynosi 5; mediana jest wyższa o 20%. Nie są to dane rzeczywistych ekspozycji ani polska wartość DRL. Nie wyprowadzamy z tego ryzyka dla osoby, nie dobieramy ustawień urządzenia i nie odwołujemy badania. Zadaniem kursanta jest odróżnienie rachunku od oceny kompetentnego zespołu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| OB1 | Pojedynczy wynik ponad DRL nazwano naruszeniem limitu pacjenta. | Rozróżnić narzędzie optymalizacji i indywidualne uzasadnienie. |
+| OB2 | Wynik poniżej DRL uznano za dowód jakości całej procedury. | Uwzględnić użyteczność obrazu i cel. |
+| OB3 | Porównano liczby z różnych procedur bez metryki. | Sprawdzić przedmiot porównania i jednostkę. |
+| OB4 | Średnią nazwano medianą. | Zachować poprawną nazwę statystyki. |
+| OB5 | Wartość fikcyjnej karty uznano za próg kliniczny. | Nie przenosić modelu dydaktycznego na realną ekspozycję. |
+| OB6 | Przy ciężkim nagłym zagrożeniu oczekuje się ukończenia tabeli. | Natychmiast uzyskać właściwą pomoc 112/999 w sytuacji faktycznego zagrożenia. |
+
+[H5P — cztery pola optymalizacji](h5p/05_01_cztery_pola_optymalizacji.h5p): numerowana mapa z czterema hotspotami, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia i trzy pytania decyzyjne. Szablon kursowy; tabela jest alternatywą tekstową. Nie jest to narzędzie dozymetrii. Renderowanie, dostępność i recenzja kliniczna otwarte.
+
+
 ## 20. Pytania kontrolne
 
 1. Jaka jest różnica między obrazowaniem anatomicznym a czynnościowym?
@@ -845,6 +863,9 @@ Wynik testu nie potwierdza uprawnień do wykonywania ani interpretowania badań 
 13. **European Society of Endocrinology / European Network for the Study of Adrenal Tumors.** Materiały edukacyjne i wytyczne dotyczące zmian nadnerczy. [ESE](https://www.ese-hormones.org/).
 14. **RadiologyInfo.org.** Patient and professional information on radiologic procedures, CT, MRI, ultrasound and nuclear medicine. [RadiologyInfo](https://www.radiologyinfo.org/). Dostęp: 27.11.2026.
 15. **International Commission on Radiological Protection.** The 2007 Recommendations of the International Commission on Radiological Protection. *ICRP Publication 103*. *Annals of the ICRP*. 2007;37(2–4). DOI: [10.1016/j.icrp.2007.10.003](https://doi.org/10.1016/j.icrp.2007.10.003).
+
+16. ICRP. [Diagnostic Reference Levels in Medical Imaging, Publication 135](https://www.icrp.org/publication.asp?id=ICRP+Publication+135), 2017, EN, pkt 358, 362, 419.
+17. IAEA. [Radiation Protection and Safety in Medical Uses of Ionizing Radiation, SSG-46](https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf#page=28), 2018, EN, pkt 2.18–2.19. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 **Uwaga bibliograficzna:** przed wykorzystaniem zaleceń w praktyce należy sprawdzić najnowszą wersję dokumentu, lokalne procedury, aktualną rejestrację preparatów i przepisy krajowe. Daty aktualizacji strony internetowej nie muszą być datą wydania wszystkich rozdziałów danego podręcznika.
 
