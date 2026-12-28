@@ -53,9 +53,35 @@ Model obraca się od 20° do 80° w 2 s. Przemieszczenie = 60°, średnia prędk
 
 Karta prowadzącego: po dwa punkty za poprawną odpowiedź i cztery za obliczenia oraz wskazanie ograniczenia. Kryterium praktyczne to rzetelne rozróżnienie układu odniesienia, ruchu i wielkości mechanicznych, a nie odgadnięcie rozpoznania. Interakcja H5P zawiera mapę czterech pól, cztery wybierane etapy, animację i trzy decyzje z objaśnieniami. Alternatywą jest tabela; pakiet content-only do pilotażu i kontroli dostępności w Moodle.
 
+## 4. Pracownia C. Rzut płaski a rzeczywisty ruch przestrzenny
+
+Rzut odcinka na płaszczyznę pokazuje tylko część informacji o jego położeniu. W modelu rzutu prostokątnego na płaszczyznę xy wektor (x, y, z) przechodzi w (x, y, 0). Długość rzutu wynosi √(x²+y²), a długość przestrzenna √(x²+y²+z²). Równość zachodzi, jeśli z = 0. Nie jest to opis każdej kamery perspektywicznej; przy rzeczywistych materiałach obrazowych trzeba uwzględnić geometrię rejestracji, kalibrację i sposób wyznaczania punktów. Zalecenia International Society of Biomechanics dotyczące raportowania kinematyki stawów podkreślają znaczenie określenia układów odniesienia segmentów. Obliczenia tutaj są wyłącznie modelowe, nie stanowią implementacji standardu analizy konkretnego stawu.
+
+### Stacja C1. Rachunki na kartach wektorowych
+
+1. Wektor A = (3, 4, 12) ma długość 13 jednostek, a jego rzut na xy ma długość 5. Różnica długości wynosi osiem jednostek; nie jest to długość składowej z, która w tym przykładzie wynosi 12.
+2. Wektory B = (1, 0, 1) i C = (1, 0, −1) mają iloczyn skalarny 0, zatem tworzą w przestrzeni kąt 90°. Oba rzutują się na identyczny wektor (1, 0, 0). Kąt między rzutami wynosi 0°. Rzut utracił informację o wzajemnym kierunku odcinków.
+3. Dwa modelowe wektory różnią się znakiem składowej z, ale mają ten sam rzut. Nie można odzyskać znaku tej składowej z pojedynczego rzutu na xy.
+
+### Stacja C2. Sześć przypadków i rozwiązania
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| K7 | Wektor (3,4,12) opisano jako odcinek długości 5. | 5 to długość rzutu; długość 3D wynosi 13. |
+| K8 | Kąt 0° między rzutami B i C nazwano przestrzennym kątem stawu. | Rozróżnić rzut i 90° w modelu przestrzennym. |
+| K9 | Brak składowej z w danych zastąpiono zerem. | Brak pomiaru nie potwierdza zerowej wartości. |
+| K10 | Zapis z osi innego układu porównano bez przekształcenia. | Sprawdzić orientację, jednostki i odniesienie. |
+| K11 | Jedno płaskie ujęcie uznano za pełną rejestrację przestrzenną. | Wskazać ograniczenie geometrii i zakresu danych. |
+| K12 | Model geometryczny nazwano rzeczywistym klinicznym pomiarem. | Sprostować pochodzenie danych, nie oceniać zdrowia osoby. |
+
+Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń rzutu. Uczestnicy korzystają z kart liczbowych i schematów, nie nagrywają osób i nie wykonują pomiarów stawów. Powiązany H5P pozostaje materiałem do powtórki.
+
 ## Źródła
 
 1. OpenStax. Anatomy and Physiology 2e. [9.5 Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements), EN, odsyłacz do ilustracji wydawcy.
 2. OpenStax. University Physics Volume 1. [10.1 Rotational Variables](https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables), EN, odsyłacz do opisu kinematyki.
+
+3. OpenStax. [Fizyka dla szkół wyższych, tom 1, §2.2 Układy współrzędnych i składowe wektora](https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/2-2-uklady-wspolrzednych-i-skladowe-wektora), PL, oraz [Calculus Volume 3, §2.3 The Dot Product](https://openstax.org/books/calculus-volume-3/pages/2-3-the-dot-product), EN. Odsyłacze do matematycznych podstaw, przykłady własne.
+4. International Society of Biomechanics. [ISB recommendation on definitions of joint coordinate systems, Part II](https://media.isbweb.org/images/documents/standards/isb_jcs_part_ii.pdf), EN. Odczyt 28.12.2026, odsyłacz do standardu bez reprodukcji dokumentu.
 
 Odczyt 28.12.2026. Nie reprodukowano grafik źródłowych. Cel rozbudowy 2500–3500 słów, niezależna recenzja i test Moodle otwarte.
