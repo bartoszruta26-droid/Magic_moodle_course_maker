@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
+<title id="title">Pokój: trzy miejsca Ewangelii Jana</title>
+<desc id="desc">D: dar w J14, W: pokój i trudności w J16, S: powtórzone pozdrowienie w J20, G: granice wnioskowania.</desc>
+<rect width="900" height="460" fill="#f3f6fa"/>
+<text x="35" y="46" font-size="26" font-family="sans-serif" fill="#182f47">Pokój Boży: trzy konteksty i granica</text>
+<g transform="translate(35,80)">
+<rect width="385" height="150" rx="14" fill="#dbeafe" stroke="#435970" stroke-width="2"/>
+<text x="20" y="38" font-family="sans-serif" font-weight="bold" font-size="25" fill="#182f47">D · J 14,25–28</text>
+<text x="20" y="85" font-family="sans-serif" font-size="18" fill="#182f47">Dar w mowie pożegnalnej</text>
+<path d="M288 91h72m-20-15 20 15-20 15" fill="none" stroke="#435970" stroke-width="3"/>
+</g>
+<g transform="translate(480,80)">
+<rect width="385" height="150" rx="14" fill="#fef3c7" stroke="#435970" stroke-width="2"/>
+<text x="20" y="38" font-family="sans-serif" font-weight="bold" font-size="25" fill="#182f47">W · J 16,32–33</text>
+<text x="20" y="85" font-family="sans-serif" font-size="18" fill="#182f47">Pokój i trudności w tekście</text>
+<rect x="282" y="71" width="79" height="18" fill="white" stroke="#435970"/><rect x="282" y="96" width="79" height="18" fill="white" stroke="#435970"/>
+</g>
+<g transform="translate(35,260)">
+<rect width="385" height="150" rx="14" fill="#dcfce7" stroke="#435970" stroke-width="2"/>
+<text x="20" y="38" font-family="sans-serif" font-weight="bold" font-size="25" fill="#182f47">S · J 20,19–23.26</text>
+<text x="20" y="85" font-family="sans-serif" font-size="18" fill="#182f47">Pozdrowienie w spotkaniu</text>
+<circle cx="288" cy="93" r="11" fill="white" stroke="#435970"/><circle cx="318" cy="93" r="11" fill="white" stroke="#435970"/><circle cx="356" cy="93" r="11" fill="white" stroke="#435970"/><path d="M277 113h52m12 0h27" stroke="#435970" stroke-width="2"/>
+</g>
+<g transform="translate(480,260)">
+<rect width="385" height="150" rx="14" fill="#ede9fe" stroke="#435970" stroke-width="2"/>
+<text x="20" y="38" font-family="sans-serif" font-weight="bold" font-size="25" fill="#182f47">G · Granica</text>
+<text x="20" y="85" font-family="sans-serif" font-size="18" fill="#182f47">Nie pomiar i nie gwarancja</text>
+<rect x="293" y="69" width="67" height="45" fill="white" stroke="#435970"/><path d="M299 75l55 33m0-33-55 33" stroke="#435970" stroke-width="3"/>
+</g>
+<text x="35" y="443" font-family="sans-serif" font-size="16" fill="#182f47">Autorski diagram lektury · nie odtwarza obrzędu i nie ocenia osoby</text>
+</svg>
