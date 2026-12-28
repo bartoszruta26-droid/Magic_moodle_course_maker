@@ -106,6 +106,30 @@ KKK 2488–2489 opisuje moralne znaczenie oceny, komu i w jakim zakresie należy
 
 Na fikcyjnej karcie zapisano trzy pola: cel rozmowy, konieczna informacja i odpowiedni odbiorca. Uczestnik poprawia dwa nadmiernie szczegółowe komunikaty, a następnie wskazuje przykład, w którym konieczne jest przekazanie informacji właściwej osobie dla ochrony bezpieczeństwa. Nie dokonuje indywidualnych rozstrzygnięć prawnych i nie opisuje własnych doświadczeń. Ocena dotyczy przejrzystości, odpowiedzialności i szacunku dla wolności odpowiedzi. Dotychczasowy H5P pozostaje powiązany.
 
+## 8. Pracownia F. Dostępne sposoby wyrażania potrzeb
+
+Komunikacja nie musi przybierać formy płynnej wypowiedzi ustnej. Konwencja ONZ o prawach osób z niepełnosprawnościami, art. 2 i 21 [6], uwzględnia między innymi języki migowe, pismo, formaty dostępne cyfrowo oraz komunikację wspomagającą i alternatywną. Jest to odrębne od nauczania Kościoła źródło praw człowieka, kierujące zobowiązania przede wszystkim do państw stron. W pracy katechetycznej stanowi punkt odniesienia do projektowania dostępnego uczestnictwa, nie indywidualne orzeczenie o obowiązkach prawnych danej wspólnoty.
+
+Przyjęcie innej formy wypowiedzi nie oznacza obniżenia poziomu wymagań merytorycznych. Osoba może przedstawić prośbę pisemnie, wskazać odpowiedź za pomocą dostępnego narzędzia lub poprosić o więcej czasu. Nie należy utożsamiać szybkości odpowiedzi, sposobu komunikowania i zgody na proponowane działanie.
+
+### Stacja F1. Równoważne formaty kontaktu
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KP25 | Zaplanowano tylko ustne wypowiedzi podczas zajęć. | Dopuścić równoważny zapis i czas na odpowiedź. |
+| KP26 | Osoba korzysta z komunikacji wspomagającej, lecz rozmówca sam kończy jej zdania. | Pozostawić przestrzeń na samodzielny komunikat. |
+| KP27 | Uczestnik wybrał pismo, a grupa uznaje je za dowód braku zainteresowania. | Oceniać treść, nie wybraną formę. |
+
+### Stacja F2. Audyt dostępności zadania
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KP28 | Przycisk potwierdzenia nie ma tekstowej etykiety. | W projekcie opisać cel i zapewnić równoważną odpowiedź. |
+| KP29 | Hipotetyczny pośrednik wypowiada się zamiast osoby. | Zaproponować wsparcie komunikacji, nie zastępowanie woli. |
+| KP30 | Czas na odpowiedź jest zbyt krótki w jednym z formatów. | Dostosować warunki bez przypisywania braku kompetencji. |
+
+W arkuszu zapisz formę, wybór osoby, alternatywę i sposób sprawdzenia. Ocena po jednym punkcie za każde pole, łącznie 24 punkty dla sześciu kart. Przykład: 20/24 to 83⅓% kompletności projektu, nie miara zdolności uczestników. Pracujemy na fikcyjnych materiałach, bez symulowania niepełnosprawności i pozyskiwania danych o zdrowiu. Alternatywa tekstowa dla istniejącego H5P pozostaje dostępna w rozdziale; jego rzeczywiste testy dostępności nadal są potrzebne.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–141](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
@@ -116,5 +140,7 @@ Na fikcyjnej karcie zapisano trzy pola: cel rozmowy, konieczna informacja i odpo
 4. [Amoris laetitia 139–141, PL](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=43) oraz [KKK 1767–1768, EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_5/ii_passions_and_moral_life.html), odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 5. [KKK 2488–2489 – poszanowanie prawdy](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), EN; [Fratelli tutti 203](https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), IT. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+6. ONZ. Konwencja o prawach osób z niepełnosprawnościami, [art. 2 – definicje](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-2-definitions.html) i [art. 21 – swoboda wypowiedzi i dostęp do informacji](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-21-freedom-of-expression-and-opinion-and-access-to-information.html), EN. Oficjalne teksty do lektury, odczyt 28.12.2026; bez reprodukcji dokumentów i bez indywidualnej interpretacji prawnej.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja otwarta.
