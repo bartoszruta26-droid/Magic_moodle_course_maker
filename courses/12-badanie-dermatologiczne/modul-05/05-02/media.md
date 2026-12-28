@@ -15,3 +15,5 @@ Odczyt 28.12.2026. Nie przechowujemy obrazów pacjentów.
 - [DermNet, Contact dermatitis – CME](https://dermnetnz.org/cme/dermatitis/contact-dermatitis-cme), EN; stacje H–I, opis wzorca i granic wnioskowania, odczyt 28.12.2026. Nie reprodukowano zdjęć ani procedur; wyłącznie odsyłacz.
 
 - [ILDS 2016, tabela 2](https://ilds.contentfiles.net/media/documents/ILDS-Glossary-Cutaneous-Lesions.pdf#page=4), EN, CC BY-NC; [strona z przekładami ILDS](https://www.ilds.org/what-we-do/project-and-programme/glossary-for-dermatology-terms/), RU/ZH/JA i inne. Stacja J–K; odczyt 28.12.2026. Wyłącznie odsyłacze, nie pobierano ani nie reprodukowano zdjęć i tabel.
+
+- [DermNet, Terminology in dermatology – Distribution, Configuration, Morphology](https://dermnetnz.org/topics/terminology) oraz [ILDS 2016, tabela 2, s. 4–5 PDF](https://ilds.contentfiles.net/media/documents/ILDS-Glossary-Cutaneous-Lesions.pdf#page=4), EN; porównanie terminologii skupisk i kształtu w stacjach L–M. Odczyt 28.12.2026, odsyłacze bez reprodukcji jakichkolwiek zdjęć lub tabel.

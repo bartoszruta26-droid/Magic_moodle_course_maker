@@ -82,3 +82,18 @@ Na abstrakcyjnej mapie 8 pól cztery opisują zgłoszony kontakt, pięć zawiera
 ## Stacja K. Zakres informacji
 
 W 15 syntetycznych opisach 12 wskazuje okolicę, 10 relację wobec mieszków, osiem oba pola. Oba: 8/15; co najmniej jedno: 14/15; żadnego: 1/15. To kompletność zapisów, nie częstość zmian mieszkowych ani diagnoza. Uczestnik odróżnia pojęcia: morfologia, okolica i relacja miejscowa. Nie oglądamy ani nie dotykamy skóry, nie wykorzystujemy realnych zdjęć. H5P pozostaje powiązany.
+
+## Stacja L. Skupisko czy zlanie?
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| R31 | Na modelu trzy koła są blisko siebie, granice rozdzielone. | Zapisz skupienie, nie przypisuj zlania. |
+| R32 | Kontury na drugiej kartce łączą się w jedno pole. | Opisz połączenie, nie odtwarzaj jego czasu bez danych. |
+| R33 | Słowo herpetiform pojawia się w dwóch źródłach w odmiennym znaczeniu. | Zachowaj źródłowe definicje i opisz udokumentowaną morfologię. |
+| R34 | Brak danych, czy małe elementy naprawdę otaczają większy. | Nie przypisuj wzorca satelitarnego bez podstawy. |
+| R35 | W odrębnym raporcie nazwano układ wielopierścieniowym, lecz nie opisano jego budowy. | Zaznacz brak dodatkowego opisu, nie rekonstruuj obrazu. |
+| R36 | W modelu termin kształtu uznano za jednoznaczny dowód konkretnego zakażenia. | Rozdziel nazewnictwo od rozpoznania i skieruj pytanie do właściwego specjalisty. |
+
+## Stacja M. Dwie wersje słownika
+
+Na 18 fikcyjnych kartach 13 zawiera opis granic, 11 informację o wzajemnym ułożeniu, a osiem oba pola. Oba: 8/18 ≈ 44,4%; co najmniej jedno: 16/18; żadnego: 2/18. Wynik dotyczy zakresu informacji. Wybierz dwie karty i napisz dla każdej neutralny opis oraz osobne pole z terminem źródłowym. Zachowaj niepewność, jeśli definicje nie zgadzają się między autorami. Porównaj ILDS tabelę 2 i DermNet części Distribution oraz Morphology. Nie proponuj diagnostyki na podstawie samych kodów. Dotychczasowy H5P pozostaje powiązany.

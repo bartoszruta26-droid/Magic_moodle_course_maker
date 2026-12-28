@@ -68,6 +68,12 @@ Słownik ILDS z 2016 r. rozróżnia podstawowe określenia morfologii od dodatko
 
 ILDS udostępnia także przekłady słownictwa m.in. na rosyjski, chiński i japoński [11]. Celem ćwiczenia jest porównanie znaczenia pojęć, nie automatyczne utożsamianie wszystkich odpowiedników. W razie niejasnego tłumaczenia zachowujemy termin oryginalny i prosimy właściwego specjalistę o sprawdzenie znaczenia. Artykuł źródłowy dostępny jest na licencji z ograniczeniem użycia komercyjnego; korzystamy z odsyłacza, nie reprodukujemy tabel ani zdjęć. W [stacji J–K](praktyka.md#stacja-j-dwie-skale-rozmieszczenia) analizujemy wyłącznie abstrakcyjne karty.
 
+## 5.2.8. Skupiska, zlewanie się i niejednoznaczność terminologii
+
+Skupisko opisuje sąsiedztwo elementów; zlanie oznacza, że ich granice łączą się w większe pole. Staranny opis powinien informować, które cechy rzeczywiście udokumentowano, nie odtwarzać hipotetycznej sekwencji zdarzeń. W słowniku ILDS [10] terminologia skupisk obejmuje m.in. grupy zmian grudkowo-pęcherzykowych (herpetiform) oraz skupienia litych grudek (agminated). Drobne elementy otaczające większą zmianę są odrębnym wzorcem. Słownik DermNet [1] używa jednak określenia herpetiform w innym, węższym opisie skupiska litych grudek. Porównanie wskazuje różnicę w sformułowaniu obu źródeł; nie należy kopiować pojedynczego terminu bez jego definicji, zwłaszcza gdy tłumaczenia nie są jednoznaczne. W dokumentacji dydaktycznej bezpieczniej zachować opis cech i źródłową terminologię z adnotacją o różnicy. Określenie herpetiform samo w sobie nie jest rozpoznaniem zakażenia.
+
+ILDS [10] odróżnia ponadto formę wielopierścieniową powstałą z połączenia kilku układów pierścieniowych od podstawowego kształtu obrączkowatego. W stacjach L–M korzystamy wyłącznie z umownych kół i konturów na papierze, by rozróżnić liczbę elementów, ich kształt i wzajemne ułożenie. Nie odtwarzamy klinicznych przypadków, nie wykorzystujemy obrazów pacjentów i nie wyprowadzamy etiologii z samej geometrii. [Pracownia L–M](praktyka.md#stacja-l-skupisko-czy-zlanie) pozwala również odnotować różnicę słownikową bez utraty oryginalnego zapisu.
+
 ## Źródła
 
 1. DermNet. [Terminology in dermatology](https://dermnetnz.org/topics/terminology), EN.
