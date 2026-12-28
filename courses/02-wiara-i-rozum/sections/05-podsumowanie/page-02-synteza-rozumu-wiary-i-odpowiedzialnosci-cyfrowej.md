@@ -220,3 +220,85 @@ Proponowany tryb: prezentacja z przewijanymi kartami i punktami odkrywania, bez 
 15. [AI Hallucinations – Fact-Check AI Before You Hit Submit](https://www.youtube.com/watch?v=4S5rnN3meFw), EN, projekt edukacyjny dla studentów Texas State University według opisu nagrania, 2026, materiał wideo; data dokładna i licencja niepotwierdzone.
 
 Zweryfikowane publiczne opisy i adresy 26.12.2026. Nie odtwarzano nagrań, nie kopiowano treści ani nie potwierdzono indywidualnych licencji; źródła medialne nie zastępują dokumentów oficjalnych. Wykorzystano własną grafikę.
+
+## 9. 🧠 Czy pomoc poznawcza jest częścią procesu? Clark i Chalmers o rozszerzonym umyśle
+
+W refleksji nad narzędziem cyfrowym pojawia się pytanie wcześniejsze od oceny jego trafności czy użyteczności: co zaliczamy do procesu poznawczego, a co jedynie opisujemy jako warunek sprzyjający temu procesowi? W 1998 roku Andy Clark i David Chalmers przedstawili w artykule *The Extended Mind* stanowisko, które stało się ważnym punktem odniesienia w filozofii umysłu. Nie chodzi wyłącznie o banalne spostrzeżenie, że książki i notatki wpływają na myślenie. Autorzy proponują aktywną odmianę eksternalizmu: w pewnych sytuacjach czynności wykonywane we współdziałaniu z elementem środowiska mogą należeć do procesu poznawczego, a nie tylko powodować jego późniejsze rozpoczęcie.
+
+🎯 **Cel tej pracowni:** odróżnić wpływ przyczynowy, funkcjonalne sprzężenie i sporną tezę o konstytutywnym udziale elementu zewnętrznego w procesie poznania. Nie badamy umysłów osób ani systemów AI. Wykorzystujemy wyłącznie fikcyjne opisy papierowych stanowisk w archiwum, aby przećwiczyć rekonstrukcję argumentu i jego ograniczeń.
+
+### Trzy poziomy tezy i pytanie o parytet
+
+| Symbol | Poziom | Przykład autorski |
+|---|---|---|
+| P | Pomoc przyczynowa | Widok zamkniętej skrzynki przypomina, że należy poszukać karty. |
+| S | Sprzężenie w zadaniu | Porządkowanie kart ze znakami zmienia dostępne kroki, a kolejne odczytanie zmienia ich układ. |
+| K | Konstytutywny udział | Interpretacja filozoficzna uznaje odpowiednio zintegrowane operacje na kartach za część procesu, a nie jedynie jego zewnętrzną przyczynę. |
+| G | Granica wniosku | Opis współdziałania nie rozstrzyga osobowości narzędzia, świadomości ani odpowiedzialności moralnej. |
+
+P, S i K nie są prostymi, wzajemnie rozłącznymi klasami zdarzeń. Możliwe jest, że pewna pomoc przyczynowa jest elementem szerszego sprzężenia, a zwolennik rozszerzonego poznania uzna ten sprzężony układ za część procesu. Właśnie ostatnie przejście wymaga filozoficznego uzasadnienia. Nie wystarczy narysować więcej strzałek w schemacie, aby otrzymać wniosek ontologiczny.
+
+W źródłowym artykule zasadę parytetu można przedstawić następująco: jeżeli element środowiska wykonuje w zadaniu taką funkcję, której nie kwestionowalibyśmy jako poznawczej, gdyby była wykonywana wewnętrznie, samo jego położenie poza głową nie powinno być wystarczającą racją wykluczenia go z procesu. Jest to proponowane kryterium argumentacyjne, a nie wynik pomiaru czasu reakcji ani dowód, że każde narzędzie jest umysłem. Autorzy omawiają m.in. czynne wykorzystywanie elementów otoczenia do wykonywania zadania oraz przypadek notatnika pełniącego rolę stałego zasobu informacji. W odniesieniu do tego drugiego przykładu istotne są m.in. zwyczajowe posługiwanie się zapisem, jego dostępność i sposób uznawania wcześniej przyjętej treści. Nie przedstawiamy tych uwag jako zestawu skal diagnostycznych ani listy uniwersalnych warunków wystarczających.
+
+Dwa pytania należy rozdzielić: czy dany zapis lub obiekt ma określoną funkcję w zadaniu oraz czy filozof uzna tę funkcję za część procesu poznawczego. Krytyk może przyjąć cały opis działania, a kwestionować tylko K. Zwolennik ma wtedy obowiązek powiedzieć, dlaczego samo rozróżnienie czynnika przyczynowego i konstytutywnego nie daje wystarczającej racji wykluczenia tej operacji. To autentyczny spór o granice procesu, nie konflikt między miłośnikami i przeciwnikami technologii. Nie rozstrzygamy go na podstawie tego, jak atrakcyjna jest infografika.
+
+### Rozwiązany przykład: dwie kopie mapy katalogowej
+
+W całkowicie fikcyjnej wystawie zapisano następujące dane. W pracowni A gotowy układ trzech kart jest zapamiętany w instrukcji przedstawionej na papierze jako wewnętrzny stan modelowy. W pracowni B ten sam układ znajduje się stale w teczce, a kolejne kroki zadania polegają na odczytaniu i przestawieniu kart. W pracowni C identyczna ilustracja wisi za szybą jako dekoracja i nie bierze udziału w wykonaniu zadania.
+
+Rozwiązanie: nie utożsamiamy wyglądu mapy z jej rolą. B daje przykład sprzężenia S; kolejne operacje są zależne od poprzedniego zapisu, a zapis zmienia się w toku zadania. Zwolennik parytetu może zapytać, czy funkcjonalnie analogiczna operacja modelowa A zostałaby potraktowana jako poznawcza. Jeżeli tak, żąda dodatkowej racji za wykluczeniem B, nie tylko powtórzenia różnicy położenia. C nie staje się częścią tego procesu tylko dlatego, że zawiera te same znaki co mapa B. Jeżeli w późniejszym zadaniu C zostanie użyta do wyszukania informacji, jej funkcja może ulec zmianie.
+
+W modelu A, B i C nie reprezentują rzeczywistych osób, mózgów, urządzeń ani pomiarów. Nie wiemy również, czy wszystkie operacje A i B są faktycznie funkcjonalnie równoważne poza wybranym fragmentem. Z tego względu uczciwy wniosek ma postać warunkową: parytet dotyczy odpowiedniej funkcji przy ustalonych warunkach, nie każdej właściwości obiektu. Nie można z podobieństwa w jednym zadaniu wyprowadzić tezy, że identyczna jest cała natura podmiotów. 
+
+![Cztery pola rozróżnienia: pomoc, sprzężenie, sporna interpretacja konstytutywna, granica wnioskowania](h5p/rozszerzony_umysl_parytet.svg)
+
+~~~mermaid
+flowchart LR
+ P["📄 P: pomoc przyczynowa"] --> S["🔄 S: udział w operacji"]
+ S --> Q{"❓ Argument parytetu?"}
+ Q --> K["🧠 K: sporna teza konstytutywna"]
+ Q --> G["📝 G: alternatywna interpretacja"]
+ K --> L["Granica: nie wnioskuj o całej osobie"]
+ G --> L
+~~~
+
+Alternatywa: najpierw opisujemy faktyczną rolę zasobu w fikcyjnym zadaniu. Następnie pytamy o funkcjonalną analogię. Uznanie elementu zewnętrznego za część procesu jest sporną interpretacją; niezależnie od niej nie rozstrzygamy natury osoby lub narzędzia.
+
+### Pięć stacji praktycznych
+
+**A — to samo wyposażenie, różna funkcja.** Na kartach A1–A3 przedstawiono tę samą tabelę symboli. A1: dekoracja towarzyszy pracy; wszystkie operacje następują bez odwołania do niej. A2: kolejna karta jest wybierana po odczytaniu tabeli, a wybór nadaje tabeli nowy układ. A3: tabela służy wyłącznie do sprawdzenia gotowego wyniku po zakończeniu opisywanego zadania. Zaznacz, gdzie mamy wyraźnie opisane sprzężenie operacyjne podczas zadania. Dopisz, jakie dodatkowe założenie potrzeba, aby uznać sporną tezę K. Wskaż, jak zmieniłaby się odpowiedź o A3, gdyby zadanie obejmowało również etap autokorekty. Nie klasyfikuj żadnej osoby.
+
+**B — identyczny rezultat nie jest parytetem funkcji.** Dwa fikcyjne opisy prowadzą do napisu R. W B1 kolejność czterech operacji jest jawnie określona: odczyt, porównanie, wybór, aktualizacja. W B2 napis R jest dostarczony na gotowej kartce bez opisu wcześniejszych kroków. Redaktor uznaje rezultaty za dowód identyczności procesów. Napisz, czego faktycznie dowodzą karty i czego nie ustalają. Zaproponuj dodatkową informację, która pomogłaby w porównaniu funkcji. Nie proponuj przeprowadzania testu człowieka lub narzędzia; w zadaniu chodzi wyłącznie o zakres wniosku z otrzymanej dokumentacji.
+
+**C — stały zapis a przypadkowa informacja.** Przyjmij fikcyjne karty C1: wcześniej przyjęty zapis jest zwyczajowo dostępny i używany bez ponownego poszukiwania; C2: ten sam napis znaleziono po raz pierwszy na nieznanej ulotce; C3: dostęp do stałego zapisu chwilowo przerwano. Przy każdej zapisz, czy treść jest stałym zasobem opisanego procesu, nową informacją czy zasobem nieosiągalnym w danym momencie. Wyjaśnij różnicę między poprzednią akceptacją treści a samym faktem znalezienia napisu. Zastanów się, jak zwolennik i krytyk teorii mogliby opisać C1 bez sporu o fakty z kartki.
+
+**D — granica argumentu.** Fikcyjna recenzja twierdzi: „Skoro w pewnym zadaniu karta uczestniczy w procesie, karta ma tę samą osobową godność i ponosi odpowiedzialność”. Rozdziel opis przyczynowy, interpretację konstytutywną i dodatkowy wniosek antropologiczny. Wskaż brakującą przesłankę i napisz, dlaczego rozstrzygnięcie granic jednego procesu nie jest samo w sobie rozstrzygnięciem natury osoby. Odczytaj także *Antiqua et nova* 77–83 jako odrębne źródło katolickiej refleksji o edukacji. Nie próbuj rozstrzygać, czy jakikolwiek współczesny system posiada świadomość; nie jest to konieczne do oceny błędu w recenzji.
+
+**E — odpowiedzialna synteza.** Redakcja otrzymuje fikcyjny plakat z trzema zdaniami: E1 „Porządkowanie znaków jest składnikiem modelowanego zadania”; E2 „Zgodnie z parytetem nie należy wykluczać pewnej operacji tylko ze względu na jej lokalizację”; E3 „Według katolickiej refleksji o edukacji narzędzie powinno służyć integralnemu rozwojowi człowieka”. Podpisz każde zdanie jako opis, argument filozoficzny lub stanowisko normatywne. Dopisz granicę wniosku i zbuduj alternatywę tekstową dla planszy. Nie przedstawiaj E3 jako dowodu empirycznego przeciwko E2 ani E2 jako kościelnej definicji ludzkiego umysłu. 
+
+### Klucz i samoocena
+
+**A.** A2 opisuje iteracyjne sprzężenie. W A1 nie wykazano udziału podczas zadania, A3 dotyczy operacji późniejszej względem zdefiniowanego celu. Jeśli granica zadania zostanie rozszerzona na autokorektę, rola A3 może okazać się poznawczo istotna dla rozszerzonego opisu. K wymaga obrony argumentu za uznaniem operacji za składnik, nie dowolnej decyzji o nazewnictwie.
+
+**B.** Wspólny napis R dowodzi jedynie zgodności wskazanego rezultatu w modelu. Nie mówi, czy B2 ma porównywalną strukturę operacji. Właściwe uzupełnienie to opis roli kolejnych zapisów, zależności i sposobu aktualizacji. Nie wystarczy znajomość wyniku ani miejsc, w których zapis był przechowywany.
+
+**C.** C1 ma najbardziej rozbudowany opis integracji z ustaloną praktyką, C2 jest nową treścią bez założenia wcześniejszej akceptacji, C3 przypomina, że okoliczności dostępności mogą się zmienić. Nie wyprowadzamy stąd automatycznego wyniku o statusie przekonań. Zwolennik K i krytyk mogą uznać ten sam opis C1, ale inaczej pojmować różnicę między przyczyną a składnikiem procesu.
+
+**D.** Wniosek o osobowości nie wynika z opisu funkcjonalnego ani z K bez dodatkowych przesłanek filozoficznych. Zdanie recenzji pomija różnicę między granicą czynności a naturą i odpowiedzialnością podmiotu. W świetle *Antiqua et nova* zadanie edukacyjne należy rozpatrywać w odniesieniu do integralnej formacji człowieka. To odrębny kontekst katolickiej antropologii i etyki, nie sposób przekształcenia parytetu w doktrynę. 
+
+**E.** E1 jest opisem modelu, E2 parafrazą argumentu filozoficznego, E3 streszczeniem normatywnej refleksji dokumentu kościelnego. Można je zestawić w jednym opracowaniu, pod warunkiem zachowania podpisów i zakresów. Nie dowodzą sobie wzajemnie prawdziwości. Sensowna alternatywa tekstowa zawiera wszystkie trzy typy racji, nie tylko końcową decyzję.
+
+Samoocena: osobno sprawdź, czy umiesz opisać P, S, wyjaśnić spór o K, zachować granicę G i podpisać odrębne źródła. Do każdego niepewnego elementu wróć przez właściwą stację. Nie jest to pomiar zdolności poznawczych uczestnika, jego przekonań ani wartości religijnej. Pierwotna rubryka kursu pozostaje nietknięta.
+
+### Materiał H5P i źródła
+
+[H5P: pomoc, sprzężenie i granice parytetu](h5p/rozszerzony_umysl_parytet.h5p) — cztery pola odkrywane, porównanie etapów, oryginalny niemy GIF i sześć pytań z feedbackiem. Dostępna równoważność tekstowa: tabela, przykład i klucze powyżej. Pakiet sprawdzony statycznie, nie zaimportowano do Moodle.
+
+- Clark, A., Chalmers, D. (1998). [The Extended Mind](https://www.consc.net/papers/extended.html), *Analysis* 58(1), źródłowy tekst autorów, EN, szczególnie części 2 i 3. Parytet oraz rolę notatnika omawiamy w autorskiej parafrazie.
+- Dykasterie Nauki Wiary oraz Kultury i Edukacji, [Antiqua et nova](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html), 28.01.2025, EN, nr 77–83. Oficjalna nota katolicka, nie ocena empiryczna tezy Clarka i Chalmersa.
+- 🎬 [Andy Clark — Being and Computing](https://www.extended-knowledge.ppls.ed.ac.uk/?page_id=175), University of Edinburgh, archiwum wykładu 21.11.2014, EN.
+- 🎬 [Andy Clark](https://www.cccb.org/en/w/videos/andy-clark), Centre de Cultura Contemporània de Barcelona, publiczna karta wideo ok. 2022 według indeksu, tytuł EN, język ścieżki niepotwierdzony.
+- 🎬 [Extended You](https://www.youtube.com/watch?v=hanv8y_wYEQ), TEDxLambeth, Andy Clark, wykład 2019, EN.
+- 🎧 [Andy Clark on the Extended and Predictive Mind](https://preposterousuniverse.com/podcast/2023/04/27/235-andy-clark-on-the-extended-and-predictive-mind/), Sean Carroll, podcast 27.04.2023, EN.
+
+Publiczne metadane odsyłaczy sprawdzone 28.12.2026. Pełne odtwarzanie i licencje na dalsze wykorzystanie niepotwierdzone. Nie kopiujemy żadnych nagrań, muzyki ani grafik. Diagram i animacja są wyłącznie autorskimi pomocami dydaktycznymi.
