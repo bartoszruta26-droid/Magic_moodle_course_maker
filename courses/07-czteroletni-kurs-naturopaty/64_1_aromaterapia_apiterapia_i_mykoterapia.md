@@ -84,6 +84,21 @@ Pytania z kluczem:
 
 Rubryka: identyfikacja 4 pkt, ocena dowodów 4 pkt, obliczenia 4 pkt, bezpieczeństwo 4 pkt, komunikacja 4 pkt. Zaliczenie 16/20 bez błędu krytycznego (np. ekspozycja uczulonej osoby, podanie miodu niemowlęciu, zastępowanie zaleconego leczenia). Ocena nie nadaje uprawnień zawodowych.
 
+## 5a. Pracownia D. Produkt badany, wynik i status prawny
+
+National Cancer Institute w opracowaniu PDQ dotyczącym grzybów leczniczych opisuje między innymi wybrane preparaty stosowane jako uzupełnienie standardowego leczenia w Japonii i Chinach oraz badania nad odpowiedzią immunologiczną. Zakres tych informacji trzeba zachować: zastosowanie uzupełniające nie oznacza zastępowania terapii, a historia użycia nie zastępuje oceny skuteczności u konkretnej populacji. Informacja z opracowania amerykańskiego nie stanowi rejestracji produktu w Polsce. Właściwe dopuszczenie i wskazania należy oceniać dla konkretnego preparatu i jurysdykcji. Nie proponujemy preparatów, dawek ani sposobów przygotowania.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AM7 | Badano standaryzowany ekstrakt, reklama odnosi wynik do całej grupy produktów. | Ograniczyć wniosek do badanej postaci. |
+| AM8 | Wynik markerów immunologicznych nazwano wyleczeniem nowotworu. | Rozdzielić wskaźnik pośredni od wyniku klinicznego. |
+| AM9 | Informację o leczeniu uzupełniającym zamieniono na terapię zastępczą. | Nie przenosić tej interpretacji; skierować pytanie do właściwego specjalisty. |
+| AM10 | Status produktu w kraju A uznano za dopuszczenie w Polsce. | Zweryfikować właściwe przepisy i konkretny produkt, bez domysłu. |
+| AM11 | W raporcie nie podano danych o działaniach niepożądanych. | Zachować brak danych, nie uznać produktu za bezpieczny. |
+| AM12 | W modelowej historii pojawia się ciężka reakcja alergiczna. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+W syntetycznym zbiorze 20 artykułów 14 identyfikuje dokładną postać preparatu, 10 określa kliniczny punkt końcowy, osiem oba pola. Oba: 40%, co najmniej jedno: 80%, cztery nie mają żadnego. To audyt kompletności, nie określenie skuteczności preparatów. Nie wykonujemy żadnych ekspozycji, prób spożycia ani badań na osobach. [H5P: cztery pola oceny dowodów](h5p/64_01_cztery_pola_oceny_dowodow.h5p): klikalna plansza, cztery wybierane obrazy, autorski GIF 3,2 s i trzy zadania z wyjaśnieniami. Alternatywa: tabela. Pakiet content-only, render i Moodle otwarte.
+
 ## 6. Bibliografia
 
 1. European Medicines Agency. European Union monographs and list entries. [Monografie i ich zakres](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries).
@@ -93,4 +108,6 @@ Rubryka: identyfikacja 4 pkt, ocena dowodów 4 pkt, obliczenia 4 pkt, bezpiecze�
 5. Powiatowa Stacja Sanitarno-Epidemiologiczna w Kamieniu Pomorskim. Pierwsza pomoc przy ukąszeniach i użądleniach. [Objawy alarmowe](https://www.gov.pl/web/psse-kamien-pomorski/pierwsza-pomoc-przy-ukaszeniach-i-uzadleniach).
 6. National Center for Complementary and Integrative Health. Seasonal allergies and complementary health approaches. [Ograniczenia dowodów](https://www.nccih.nih.gov/health/seasonal-allergies-and-complementary-health-approaches).
 
-Źródła sprawdzono 24.12.2026. Przed publikacją wymagane niezależna recenzja kliniczna i próba importu Moodle. Następny moduł: 65. Psychologia ogólna, rozwojowa i kliniczna.
+7. National Cancer Institute. [Medicinal Mushrooms (PDQ), wersja dla pacjentów](https://www.cancer.gov/about-cancer/treatment/cam/patient/mushrooms-pdq) i wersja profesjonalna [4], EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+Źródła sprawdzono 24 i 28.12.2026. Przed publikacją wymagane niezależna recenzja kliniczna i próba importu Moodle. Następny moduł: 65. Psychologia ogólna, rozwojowa i kliniczna.
