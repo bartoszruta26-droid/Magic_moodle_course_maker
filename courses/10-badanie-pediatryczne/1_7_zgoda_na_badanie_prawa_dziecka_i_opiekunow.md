@@ -96,6 +96,29 @@ Na stanowisku warsztatowym uczestnik otrzymuje fikcyjne streszczenia formularzy 
 
 W 20 syntetycznych formularzach 15 zawiera metrykę zakresu, 13 sposób zapisu, 11 oba. Co najmniej jedno: 17/20 = 85%; oba: 55%; żadnego: 3/20. To miernik kompletności pól, nie ocena legalności decyzji. Po dwa punkty za każdą kartę i cztery za obliczenia oraz wskazanie ograniczeń. Nie tworzymy dokumentu zgody ani nie przetwarzamy realnych danych dziecka. H5P pozostaje powiązany.
 
+## 1.7.7. Pracownia V. Obecność osoby bliskiej a intymność i poufność
+
+W ochronie podmiotowości dziecka trzeba odróżnić cztery kwestie: zgodę na świadczenie, udział osoby bliskiej na życzenie pacjenta, udział innych osób w świadczeniu oraz dostęp do informacji. Art. 20–22 ustawy [10] stanowią odrębną podstawę ochrony intymności. Art. 21 ust. 2 przewiduje możliwość odmowy obecności osoby bliskiej z powodów bezpieczeństwa zdrowotnego lub prawdopodobnego zagrożenia epidemicznego; odmowę dokumentuje się. W przypadku obecności innych osób art. 22 ust. 2 rozróżnia niezbędny udział personelu od udziału wymagającego odpowiedniej zgody przedstawiciela ustawowego małoletniego i osoby udzielającej świadczenia. Przepisów szczególnych dotyczących kształcenia zawodowego nie rozstrzygamy na podstawie pojedynczej karty.
+
+Rzecznik Praw Pacjenta w objaśnieniu z 16 listopada 2026 r. [11] podkreśla, że prywatność zależy również od organizacji pomieszczeń i komunikacji: nawet bez obserwowania czynności osoby postronne mogą usłyszeć informacje o zdrowiu. Osłonięcie przestrzeni nie rozwiązuje automatycznie problemu poufności dźwiękowej. W pediatrii głos dziecka należy traktować poważnie również w rozmowie o warunkach obecności innych osób.
+
+### Stacja A. Analiza warunków na papierze
+
+Uczestnik otrzymuje anonimowy schemat fikcyjnej poradni: gabinet, poczekalnię i przestrzeń rozmowy. Nie wykonuje oględzin rzeczywistej placówki. Przy każdej karcie wskazuje, czego dotyczy decyzja oraz jaką niewiadomą musi wyjaśnić uprawniony zespół. Nie rozstrzyga ustawowego statusu konkretnej osoby.
+
+| Karta | Modelowy zapis | Wzorzec odpowiedzi |
+|---|---|---|
+| ZD25 | Przedstawiciel zgodził się na świadczenie, a w karcie przyjęto zgodę na dowolnych obserwatorów. | Nie przenosić automatycznie decyzji między różnymi zakresami. |
+| ZD26 | Dziecko prosi o rozmowę w spokojniejszym miejscu. | Zachować informację o potrzebie prywatności; przekazać ją właściwemu personelowi. |
+| ZD27 | Fikcyjna odmowa obecności osoby bliskiej, bez odnotowanego powodu. | Rozpoznać brak udokumentowania; nie przesądzać legalności. |
+| ZD28 | Parawan ogranicza widoczność, jednak rozmowę słyszy poczekalnia. | Oddzielić prywatność wzrokową od poufności rozmowy. |
+| ZD29 | W modelu student jest osobą obserwującą, lecz brak ustalonej podstawy obecności. | Oznaczyć konieczność weryfikacji zakresu i przepisów szczególnych. |
+| ZD30 | Kartę zgody na czynność uznano za zezwolenie na ujawnienie całej dokumentacji. | Rozróżnić zgodę, obecność i uprawnienie do informacji. |
+
+### Stacja B. Audyt kompletności, nie zgodności prawnej
+
+W 16 syntetycznych zapisach znajdź 12 z polem określającym rolę obecnej osoby i 10 z odnotowanym zakresem decyzji; siedem ma oba. Liczba z przynajmniej jednym polem wynosi 15, z żadnym jedno. Udział obu to 43,75%. Nie jest to odsetek prawidłowych zgód. Wskaźnik opisuje wyłącznie zestaw ćwiczebny, nie jakość realnej opieki. Ocena: 2 punkty za każdą kartę, 4 za obliczenia oraz nazwanie ograniczeń. Nie przeprowadzamy rzeczywistych badań, nie gromadzimy informacji o dzieciach i nie przygotowujemy dokumentów do podpisu. W realnej sytuacji zagrożenia życia należy natychmiast uzyskać pomoc 112/999.
+
 ## Źródła
 
 1. [Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html), art. 9, 16–18, PL. Przed zastosowaniem sprawdzić aktualne zmiany.
@@ -110,5 +133,8 @@ W 20 syntetycznych formularzach 15 zawiera metrykę zakresu, 13 sposób zapisu, 
 
 8. [ELI, Dz.U. 2024 poz. 581, art. 17 ust. 4 i art. 18 ust. 1–3](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, odczyt 28.12.2026; tekst jednolity wymaga uwzględnienia późniejszych zmian.
 9. RPP. [Rola świadomej zgody i informacji medycznej](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta), PL, 2026; odczyt 28.12.2026, odsyłacz bez reprodukcji.
+
+10. [ELI, Dz.U. 2024 poz. 581, art. 20–22](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, tekst jednolity z uwzględnieniem potrzeby sprawdzenia późniejszych zmian.
+11. RPP. [Prawo pacjenta do intymności i godności podczas udzielania świadczeń zdrowotnych](https://www.gov.pl/web/rpp/prawo-pacjenta-do-intymnosci-i-godnosci-podczas-udzielania-swiadczen-zdrowotnych), PL, 16.11.2026, odczyt 28.12.2026. Odsyłacz, bez reprodukcji.
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i pilotaż otwarte.
