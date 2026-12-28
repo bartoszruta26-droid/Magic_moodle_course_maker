@@ -64,7 +64,7 @@
    - 3.2.1. Podstawy teoretyczne i anatomia kliniczna
    - 3.2.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 3.2.3. Przypadek kliniczny, dokumentacja i samoocena
-3.3. Moment siły i dźwignie
+3.3. Moment siły i dźwignie — [materiał praktyczny](3_3_moment_sily_i_dzwignie.md), [H5P do pilotażu](h5p/03_03_cztery_pola_momentu_sily.h5p)
    - 3.3.1. Podstawy teoretyczne i anatomia kliniczna
    - 3.3.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 3.3.3. Przypadek kliniczny, dokumentacja i samoocena
