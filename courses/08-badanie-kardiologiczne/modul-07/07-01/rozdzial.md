@@ -37,6 +37,12 @@ Alternatywa: potrzeba osoby, wspólny cel, określona rola, przekaz i potwierdze
 
 W fikcyjnych scenariuszach odróżniamy propozycję pomocy, przyjęcie odpowiedzialności, rzeczywiste wykonanie i potwierdzony rezultat. Zespół nie uznaje samego zapisu adresata za potwierdzenie podjęcia pracy, a zgłoszenie problemu nie powinno być utożsamiane z brakiem lojalności. Przy zagrożeniu życia konieczna jest niezwłoczna pomoc, bez czekania na rozstrzygnięcie rutynowych ról.
 
+## 4. Przekaz informacji a rzeczywiste przejęcie odpowiedzialności
+
+[AHRQ TeamSTEPPS – Check-Back][5] opisuje potwierdzanie zrozumienia przekazu przez odbiorcę, z możliwością skorygowania rozbieżności przez nadawcę. [AHRQ – Handoff][6] odnosi się natomiast do przekazywania informacji i odpowiedzialności przy zmianie opieki. Są to powiązane, ale nie identyczne elementy organizacyjne. Potwierdzenie prawidłowej treści komunikatu nie dowodzi samo przez się przyjęcia zadania, a przyjęcie nie oznacza jeszcze jego wykonania. Brak odpowiedzi nie jest dowodem, że odbiorca nie dostał wiadomości; nie daje też podstawy do deklarowania przejęcia odpowiedzialności. Zasady rzeczywistej opieki wynikają z kwalifikacji, uprawnień i procedury właściwej placówki, nie ze szkoleniowego modelu amerykańskiego.
+
+W komunikacji elektronicznej status dostarczenia może oznaczać tylko techniczne zdarzenie, niezależne od rozumienia wiadomości. Właściwy przekaz wymaga możliwości zadania pytania, odnotowania wątpliwości i potwierdzenia dalszych działań. Nie uzależniamy jednak pomocy w nagłym zagrożeniu od uzyskania cyfrowego potwierdzenia.
+
 ## Źródła
 
 1. AHRQ. [TeamSTEPPS: Team Leadership, Defining a Team][1], EN.
@@ -48,5 +54,10 @@ W fikcyjnych scenariuszach odróżniamy propozycję pomocy, przyjęcie odpowiedz
 4. AHRQ. [Two-Challenge Rule][4], EN.
 [3]: https://www.ahrq.gov/teamstepps-program/curriculum/mutual/tools/task.html
 [4]: https://www.ahrq.gov/teamstepps-program/curriculum/mutual/tools/rule.html
+
+5. AHRQ. [Check-Back][5], EN.
+6. AHRQ. [Handoff][6], EN.
+[5]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html
+[6]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; recenzja i Moodle otwarte.

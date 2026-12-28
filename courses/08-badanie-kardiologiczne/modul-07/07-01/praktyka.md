@@ -37,3 +37,19 @@ Fikcyjny zespół ma oczekujące zadanie organizacyjne, niepotwierdzoną decyzj�
 ## Stacja E. Statusy zadań
 
 W fikcyjnym planie zaproponowano 15 zadań, przyjęto 11, zweryfikowano wykonanie 8. Osiem na jedenaście to około 72,7% przyjętych zadań; osiem na piętnaście to około 53,3% propozycji. Trzy przyjęte pozostają niepotwierdzone. Są to dane o modelowych statusach, nie ocena jakości klinicznej zespołu.
+
+
+## Stacja F. Zamknięcie pętli przekazu
+
+Modelowy członek zespołu wysyła informację o brakującej metryce fikcyjnego dokumentu. Odbiorca odpowiada inną datą niż wskazana w wiadomości, więc nadawca koryguje rozbieżność. Dopiero kolejna karta określa, kto przyjął odpowiedzialność za organizacyjne uzupełnienie danych. Zadanie nie obejmuje przekazywania rzeczywistych zleceń medycznych. Uczestnik odróżnia pięć statusów: wysłano, dostarczono, zrozumiano, przyjęto i wykonano z potwierdzeniem.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ZK13 | System pokazuje dostarczenie, brak odpowiedzi odbiorcy. | Nie utożsamiać dostarczenia ze zrozumieniem. |
+| ZK14 | Odbiorca potwierdził niewłaściwą datę. | Skorygować treść i potwierdzić właściwą metrykę. |
+| ZK15 | Potwierdzono treść, lecz nie właściciela zadania. | Odrębnie uzgodnić odpowiedzialność. |
+| ZK16 | Przekaz pomija aktualnie zgłaszane pogorszenie w modelu. | Uwzględnić najnowszy kontekst i właściwą pilność. |
+| ZK17 | Zmianę członka zespołu wpisano jako wykonanie zadania. | Zachować odrębne zdarzenia. |
+| ZK18 | W modelu pojawia się nagłe ciężkie zagrożenie. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc. |
+
+W dwudziestu fikcyjnych komunikatach dostarczono 18, treść potwierdzono w 15, a za zgodą właściwego odbiorcy przyjęto 12 zadań. Odsetek potwierdzonych treści wśród dostarczonych wynosi 15/18 ≈ 83,3%; przyjętych wśród wszystkich wysłanych 12/20 = 60%. Nie oznacza to wykonania zadań. W modelu nie oceniamy jakości leczenia i nie wykorzystujemy realnych komunikatów.
