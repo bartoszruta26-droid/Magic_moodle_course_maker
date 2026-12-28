@@ -1,0 +1,7 @@
+# Multimedia 1.8
+
+- [H5P: cztery pola komunikacji](../h5p/01_08_cztery_pola_komunikacji.h5p): autorska numerowana abstrakcyjna infografika z hotspotami, cztery wybierane etapy, GIF 3,2 s bez zapętlenia i trzy pytania decyzyjne z indywidualnymi objaśnieniami. Wspólny schemat graficzny z opisami tematycznymi. Alternatywa: [rozdział](../1_8_komunikacja_z_dzieckiem_i_rodzina.md). Pakiet content-only, renderowanie i import otwarte. Bez wizerunków dzieci i danych osobowych.
+- [NICE NG204 – wizualne podsumowanie](https://www.nice.org.uk/guidance/ng204/resources/visual-summary-pdf-9204587245), EN, grafika instytucjonalna do lektury na stronie źródła, bez reprodukcji, prawa do kopiowania niepotwierdzone.
+- [WHO 2018](https://www.who.int/publications/i/item/9789241565554), [Konwencja o prawach dziecka](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=4), EN; odsyłacze, nie pobierano i nie reprodukowano dokumentów ani obrazów.
+
+Odczyt 28.12.2026.

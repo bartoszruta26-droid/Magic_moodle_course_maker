@@ -1,0 +1,76 @@
+# 1.8. Komunikacja z dzieckiem i rodziną
+
+[Spis treści](course.md) · [Pracownia interaktywna H5P](h5p/01_08_cztery_pola_komunikacji.h5p) · [Rejestr multimediów](media/01_08_rejestr.md)
+
+> Pierwsza wersja dydaktyczna do niezależnego przeglądu pediatry i pedagoga medycznego. Wszystkie sytuacje są fikcyjne. Nie prowadzimy wywiadów z dziećmi ani nie pozyskujemy ich zdjęć, głosu, danych zdrowotnych lub osobistych historii. Nie wykonujemy badań, nie oceniamy zdolności dziecka do podejmowania decyzji i nie symulujemy krzywdzenia. W sytuacji faktycznego bezpośredniego zagrożenia życia należy natychmiast wezwać pomoc 112/999.
+
+## 1.8.1. Podstawy teoretyczne i odrębności wieku rozwojowego
+
+Komunikacja pediatryczna jest relacją z dzieckiem jako osobą, a nie wyłącznie wymianą informacji pomiędzy dorosłymi. Wraz z rozwojem zmieniają się możliwości korzystania z języka, rozumienia czasu, wskazywania potrzeb i uczestniczenia w rozmowie. Nie można jednak wyprowadzać indywidualnych zdolności mechanicznie z wieku kalendarzowego. Przygotowanie odpowiedniej formy kontaktu zależy również od stanu zdrowia, zmęczenia, wcześniejszych doświadczeń, sposobu komunikowania i preferencji dziecka.
+
+Konwencja o prawach dziecka, art. 12–13 i 16 [1], wskazuje prawa związane z wyrażaniem stanowiska, uzyskiwaniem informacji i ochroną prywatności. Odpowiednie wysłuchanie dziecka nie jest tym samym co uzyskanie prawnie wymaganej zgody na świadczenie. Zagadnienie to omawia [rozdział 1.7](1_7_zgoda_na_badanie_prawa_dziecka_i_opiekunow.md). W sytuacji konkretnej decyzji właściwy personel ustala obowiązujące przepisy i uprawnienia. WHO w standardach jakości opieki pediatrycznej z 2018 r. [2] łączy komunikację i udział dziecka z uwzględnianiem potrzeb rodziny, nie przeciwstawiając tych celów.
+
+NICE NG204 [3] odnosi formę informacji do rozwoju i możliwości rozumienia. Preferencje mogą zmieniać się w czasie, nawet między wizytami tej samej osoby. Sposób komunikowania rodzica lub opiekuna może być odmienny od sposobu dziecka. W błędzie jest organizator, który zakłada, że wyjaśnienie przekazane jednemu z rozmówców automatycznie rozwiązuje wszystkie potrzeby informacyjne pozostałych.
+
+| Sytuacja modelowa | Co rozpoznajemy | Czego nie wnioskujemy |
+|---|---|---|
+| Dziecko używa głównie komunikacji niewerbalnej. | Potrzebę dostępnego kanału i ostrożnej interpretacji sygnałów. | Braku zdania, zdolności rozumienia lub automatycznej zgody. |
+| Dziecko potrafi przeczytać tekst, prosi jednak o prostszą formę. | Indywidualną preferencję, nie jej przyczynę. | Określonej diagnozy lub poziomu inteligencji. |
+| Nastolatek pyta o możliwość prywatnej rozmowy. | Potrzebę wyjaśnienia zasad poufności i właściwych uprawnień. | Bezwarunkowej tajemnicy albo obowiązku ujawnienia wszystkiego rodzinie. |
+| Opiekun podaje informację różną od relacji dziecka. | Dwa źródła i potrzebę właściwego wyjaśnienia. | Że jedno z nich jest z definicji nieprawdziwe. |
+
+## 1.8.2. Procedura praktyczna, bezpieczeństwo i interpretacja
+
+W pracowni wykorzystujemy fikcyjne karty krótkich komunikatów i nie odgrywamy rzeczywistych badań. Celem jest przygotowanie zrozumiałej informacji organizacyjnej. Oceniający sprawdza jasność, możliwość zadawania pytań i dobrowolność odpowiedzi. Nie wymusza na kursantach odgrywania niepełnosprawności lub osobistych przeżyć.
+
+### Stacja A. Cztery pola przyjaznej rozmowy
+
+Najpierw odczytaj treść fikcyjnej karty, potem ustal, co trzeba wyjaśnić dziecku i opiekunowi, zachowując ich odrębne preferencje. Wybierz dostępny format, przygotuj neutralne zdanie i zaplanuj sprawdzenie zrozumienia. NICE NG204, zalecenia 1.2.6–1.2.10 [3], podkreśla ustalenie preferowanego sposobu kontaktu i możliwość wyjaśnienia informacji własnymi słowami. Metoda sprawdzania zrozumienia służy ocenie czy przekaz został właściwie dostosowany; nie jest testem inteligencji dziecka. W razie niejasności należy zmienić sposób objaśnienia, a nie obwiniać rozmówcy.
+
+| Pole | Modelowy zwrot | Cel |
+|---|---|---|
+| Zaproszenie | „Możesz powiedzieć, jak wolisz otrzymać informację.” | Uznanie głosu dziecka. |
+| Format | „Możemy użyć krótkiej notatki albo wyjaśnienia słowami.” | Dostosowanie formy. |
+| Sprawdzenie | „Chcę sprawdzić, czy dobrze to wyjaśniłem. Co teraz ma się wydarzyć?” | Weryfikacja jakości przekazu. |
+| Granice | „Jeśli czegoś nie wiesz lub nie rozumiesz, możesz zapytać.” | Wolność komunikowania trudności. |
+
+~~~mermaid
+flowchart TD
+ A[Preferencje dziecka i opiekuna] --> B[Właściwa forma informacji]
+ B --> C[Możliwość pytania i sprawdzenie zrozumienia]
+ C --> D{Czy informacja zrozumiała?}
+ D -->|Nie| E[Inna forma i właściwe wsparcie]
+ D -->|Tak| F[Zachowaj zakres ustaleń]
+ E --> F
+~~~
+
+Opis alternatywny: rozpoznaj odrębne preferencje, dostosuj formę, umożliw pytania i w razie niezrozumienia zmień sposób przekazu. Schemat nie ustala zgody ani nie kwalifikuje do badania.
+
+## 1.8.3. Przypadek kliniczny, dokumentacja i samoocena
+
+Fikcyjna karta dotyczy dziecka, które ma otrzymać informację o organizacji wizyty. Dorosły odpowiada na wszystkie pytania, choć dziecko chce uczestniczyć w rozmowie. Właściwą reakcją dydaktyczną jest zaplanowanie komunikacji z obojgiem w dostosowanej formie, nie rozstrzyganie kto ma formalne uprawnienia do zgody. Jeśli w modelu pojawia się informacja o obawach o bezpieczeństwo dziecka, wskazujemy właściwą ochronę i kompetentną pomoc. Nie organizujemy mediacji i nie zachęcamy do samodzielnego prowadzenia dochodzenia.
+
+### Stacja B. Sześć przypadków i rozwiązania
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KD1 | Dziecku przedstawiono skomplikowany termin bez wyjaśnienia. | Użyć dostosowanego języka i sprawdzić zrozumienie. |
+| KD2 | Opiekun woli informację pisaną, dziecko krótką rozmowę. | Zaplanować odrębne, zgodne z potrzebami formy. |
+| KD3 | Odpowiedź niewerbalną uznano za pełną zgodę. | Odróżnić sposób komunikowania od formalnego zakresu zgody. |
+| KD4 | Nastolatek sygnalizuje potrzebę prywatności. | Uznawać potrzebę i wyjaśnić zasady poufności przez właściwy personel. |
+| KD5 | Poprzednią preferencję uznano za aktualną w każdej sytuacji. | Sprawdzić, czy nadal odpowiada potrzebom osoby. |
+| KD6 | Fikcyjna karta opisuje nagłe ciężkie pogorszenie przed rozmową. | Przy faktycznym zagrożeniu natychmiast wezwać pomoc; nie czekać na ćwiczenie. |
+
+### Stacja C. Rachunek kompletności i dokumentowanie
+
+W 16 modelowych kartach 12 wskazuje preferencję dziecka, 10 preferencję opiekuna, osiem oba pola. Oba: 50%; co najmniej jedno: 14/16; żadnego: 2/16. To miara kompletności przygotowania, nie ocena relacji rodzinnych lub zdrowia. Wybierz dwie karty. Napisz trzyzdaniową notatkę z rozróżnieniem źródła, preferencji i nieustalonego zakresu. Po dwa punkty za kartę, cztery za rachunek i ograniczenia, cztery za własne komunikaty. Nie ocenia się osobistych doświadczeń ani nie nadaje uprawnień klinicznych.
+
+[H5P: cztery pola komunikacji](h5p/01_08_cztery_pola_komunikacji.h5p) — autorska klikalna plansza, cztery etapy, GIF 3,2 s bez zapętlenia i trzy decyzje z merytoryczną informacją zwrotną. Wspólny ponumerowany schemat graficzny, opisy właściwe dla tematu; alternatywa tekstowa: tabela. Pakiet content-only, renderowanie i import otwarte.
+
+## Źródła
+
+1. ONZ. [Convention on the Rights of the Child](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=4), EN, art. 12–13, 16.
+2. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities](https://www.who.int/publications/i/item/9789241565554), EN, 11.04.2018.
+3. NICE. [Babies, children and young people's experience of healthcare, NG204](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN, część 1.2, w tym 1.2.6–1.2.10; [wizualne podsumowanie wydawcy](https://www.nice.org.uk/guidance/ng204/resources/visual-summary-pdf-9204587245), EN, odsyłacz, nie reprodukowano grafiki.
+
+Źródła odczytano 28.12.2026. Cel 2500–3500 słów, niezależna recenzja kliniczna i pedagogiczna oraz test Moodle pozostają otwarte.

@@ -34,6 +34,7 @@
    - 1.7.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.7.3. Przypadek kliniczny, dokumentacja i samoocena
 1.8. Komunikacja z dzieckiem i rodziną
+   - [Materiał praktyczny](1_8_komunikacja_z_dzieckiem_i_rodzina.md) · [H5P](h5p/01_08_cztery_pola_komunikacji.h5p)
    - 1.8.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 1.8.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.8.3. Przypadek kliniczny, dokumentacja i samoocena
