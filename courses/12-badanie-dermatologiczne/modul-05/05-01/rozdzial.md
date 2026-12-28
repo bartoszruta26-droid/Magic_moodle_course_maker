@@ -60,6 +60,12 @@ Materiały szkoleniowe DermNet rozróżniają obszar występowania zmian, ich mo
 
 W pracowni stosujemy jedynie geometryczne, syntetyczne oznaczenia obszarów. Porównujemy opis miejsca, liczby i układu. Nie wykonujemy oglądania uczestników, badania skóry ani zdjęć. W rzeczywistej opiece znaczenie poszczególnych cech ustala właściwy personel.
 
+## L. Błony śluzowe — zakres oceny i czas trwania zgłoszonej zmiany
+
+DermNet w materiale o badaniu skóry uwzględnia m.in. błonę śluzową jamy ustnej, wargi oraz spojówki. Udokumentowanie skóry twarzy nie jest automatycznie potwierdzeniem oceny tych struktur. W fikcyjnym raporcie rozróżniamy obszar zewnętrzny, powierzchnię śluzówkową, miejsce i opis zgłaszanych dolegliwości. Nie wnioskujemy o stanie niewidocznej okolicy na podstawie zdjęcia lub notatki z innego obszaru.
+
+NICE NG12, §1.8.2, w kontekście rozpoznawania podejrzenia nowotworu jamy ustnej przywołuje niewyjaśnione owrzodzenie utrzymujące się ponad trzy tygodnie jako przesłankę rozważenia odpowiedniej ścieżki skierowania. Nie oznacza to rozpoznania nowotworu, nie jest też zaleceniem oczekiwania na upływ trzech tygodni przy innych niepokojących objawach. W ćwiczeniu nie oglądamy jamy ustnej uczestników, nie dotykamy zmian i nie wykonujemy zdjęć. Właściwe decyzje kliniczne i zakres oceny pozostają po stronie kompetentnych specjalistów.
+
 ## Źródła
 
 1. DermNet. Examination of the skin, EN, materiał szkoleniowy. [1]
@@ -82,5 +88,7 @@ W pracowni stosujemy jedynie geometryczne, syntetyczne oznaczenia obszarów. Por
 [7]: https://dermnetnz.org/topics/bacterial-skin-infections
 
 8. DermNet. [Examination of the skin](https://dermnetnz.org/cme/principles/examination-of-the-skin) i [Terminology in dermatology, Distribution and Configuration](https://dermnetnz.org/topics/terminology), EN; ponowny odczyt 28.12.2026.
+
+9. NICE. [Suspected cancer: recognition and referral NG12, §1.8.2](https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer), EN, odczyt 28.12.2026. Wytyczna brytyjska, nie polska procedura; odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 28.12.2026. Odsyłacze do wydawców, bez kopiowania grafik i dokumentów.

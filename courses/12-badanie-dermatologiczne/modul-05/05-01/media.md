@@ -12,3 +12,5 @@ Odczyt: 28.12.2026. Nie przechowujemy obrazów pacjentów.
 - [DermNet, Bacterial skin infections](https://dermnetnz.org/topics/bacterial-skin-infections), EN, 28.12.2026. Odsyłacz do części o ograniczeniach widoczności cech; nie pobierano i nie reprodukowano zdjęć klinicznych.
 
 - [DermNet, Terminology in dermatology](https://dermnetnz.org/topics/terminology), EN, 28.12.2026. Odsyłacz do części o rozmieszczeniu i wzorcu; bez reprodukcji obrazów, bez kopiowania fotografii osób.
+
+- [NICE NG12, §1.8.2](https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer), EN, do krytycznej lektury zakresu skierowania i chronologii w stacji L–M. Odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.

@@ -79,3 +79,16 @@ W 12 modelowych rekordach 9 określa strukturę, 8 datę, a 7 oba pola. Oba: 7/1
 | P30 | Karta opisuje ciężkie nagłe pogorszenie przed planową oceną. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
 
 **Rachunek kontroli:** w 18 fikcyjnych rekordach 14 ma opisaną lokalizację, 12 wzorzec, 10 oba pola. Oba: 55,6%; co najmniej jedno: 88,9%. Dwa wpisy nie mają żadnego. Jest to audyt kompletności, nie określenie częstości zmian. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie granicy wniosku.
+
+## Stacja L–M. Zakres błon śluzowych i chronologia
+
+| Karta | Modelowy zapis | Właściwe rozwiązanie |
+|---|---|---|
+| P31 | Raport skóry warg nazwano opisem całej jamy ustnej. | Zachować odrębne lokalizacje i zakres. |
+| P32 | Zapis języka nie zawiera informacji o innych powierzchniach śluzówkowych. | Oznaczyć brak zakresu bez domysłu o stanie pozostałych okolic. |
+| P33 | Osoba zgłasza owrzodzenie, nie podano daty początku. | Ustalić chronologię w dokumentacji, nie zgadywać czasu trwania. |
+| P34 | Model opisuje niewyjaśnione owrzodzenie utrzymujące się cztery tygodnie. | Rozpoznać wskazanie do właściwej profesjonalnej oceny, bez rozpoznawania choroby. |
+| P35 | W modelu osoba nie wyraża zgody na rozszerzenie zakresu oglądania. | Poszanować decyzję i zapisać ograniczenie bez stygmatyzacji. |
+| P36 | Karta opisuje ciężkie nagłe pogorszenie i zaburzenia oddychania. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+**Rachunek chronologii:** w fikcyjnej karcie początek 1 marca, kontrola 29 marca. Różnica wynosi 28 dni. To rachunek czasu, nie rozpoznanie ani informacja o tym, że należy czekać na kolejny termin. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem zakresu wniosku. Praca wyłącznie na tekstowych schematach, bez prawdziwych zdjęć i badań.
