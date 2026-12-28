@@ -58,6 +58,27 @@ W syntetycznym zestawie 18 rekordów 14 zawiera określony strumień, 11 status 
 
 [H5P: cztery pola odpadów](01_02_06_cztery_pola_odpadow.h5p) — abstrakcyjna numerowana plansza z hotspotami, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia i trzy zadania z wyjaśnieniami. Wspólny schemat graficzny, opisy dla tego tematu; alternatywa tabela OD1–OD6. Pakiet content-only, renderowanie i import otwarte.
 
+## 6. Pracownia C. Metryka przekazania i przechowywania dokumentów
+
+Art. 69 ustawy o odpadach [6] rozróżnia przygotowanie karty przekazania, potwierdzenie przejęcia przez odbiorcę oraz potwierdzenie wykonania transportu przez transportującego. Ust. 4 przewiduje odrębny wyjątek dotyczący obowiązku sporządzania karty; nie można ocenić jego zastosowania bez ustalenia sytuacji obu podmiotów. Sama obecność zapisu w systemie nie dowodzi fizycznego wykonania czynności, zgodności klasyfikacji lub dopełnienia wszystkich obowiązków. Przy rozbieżności zachowujemy źródła i kierujemy pytanie do odpowiedzialnego personelu.
+
+Art. 72 ust. 1 określa zasadniczy pięcioletni okres zachowania podstawowych dokumentów i danych wykorzystywanych do ewidencji, liczony od końca roku sporządzenia dokumentu ewidencji, z zastrzeżeniem art. 116. Art. 78 ust. 1 przyjmuje odmienny punkt odniesienia dla dokumentów stanowiących podstawę sprawozdań: koniec roku, którego dotyczą. Nie są to uniwersalne instrukcje usuwania danych. W rzeczywistej sprawie należy sprawdzić rodzaj dokumentu, szczególne regulacje, aktualne zmiany i obowiązki wobec organów kontroli.
+
+### Stacja C1. Sześć kart dokumentacji
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| OD7 | Przygotowanie dokumentu nazwano dokonanym odbiorem. | Rozdzielić przygotowanie od potwierdzonego zdarzenia. |
+| OD8 | Potwierdzenie przejęcia zastąpiono przewidywaną datą. | Zachować plan i stan faktyczny odrębnie. |
+| OD9 | Okres dla jednego rodzaju dokumentu przeniesiono na każdy zapis firmy. | Sprawdzić przedmiot normy i szczególne obowiązki. |
+| OD10 | Wartości z dwóch zapisów różnią się, jedną usunięto bez wyjaśnienia. | Zachować podstawę i skierować rozbieżność do wyjaśnienia. |
+| OD11 | W modelu wyjątek dotyczący karty utożsamiono z dowolnością gospodarowania. | Oddzielić obowiązek dokumentu od odpowiedzialności za odpady. |
+| OD12 | Zbliża się koniec modelowego okresu, zaplanowano automatyczne usunięcie wszystkiego. | Sprawdzić zakres, wyjątki i obowiązki przed podjęciem rzeczywistej decyzji. |
+
+### Stacja C2. Rachunek kalendarzowy
+
+Dla fikcyjnego dokumentu ewidencji sporządzonego w 2026 r. punkt odniesienia z art. 72 ust. 1 to 31.12.2026, a pięć lat kończy się z końcem 2031 r. Jeśli karta sprawozdawcza dotyczy 2025 r., ale została sporządzona w 2026 r., w modelu porównaj odmienny punkt odniesienia art. 78 ust. 1. Nie usuwaj żadnych rzeczywistych dokumentów. Ocena (8 pkt): rodzaj dokumentu, właściwe źródło, rachunek i wyjątki po dwa punkty. H5P pozostaje powiązany; żadnych rzeczywistych operacji BDO ani postępowania z odpadami.
+
 ## Źródła
 
 1. [Ustawa o odpadach, tekst jednolity Dz.U. 2026 poz. 1328](https://eli.gov.pl/eli/DU/2026/1328/ogl/pol), PL, art. 3, 17, 27, 50 i 66–72; sprawdzić późniejsze zmiany.
@@ -65,6 +86,8 @@ W syntetycznym zestawie 18 rekordów 14 zawiera określony strumień, 11 status 
 3. [Rozporządzenie w sprawie szczegółowego sposobu postępowania z odpadami medycznymi, Dz.U. 2017 poz. 1975](https://eli.gov.pl/api/acts/DU/2017/1975/text.html), PL.
 4. BDO. [Czy branża beauty podlega pod obowiązek wpisu do BDO?](https://bdo.mos.gov.pl/aktualnosci/czy-branza-beauty-podlega-pod-obowiazek-wpisu-do-bdo/), PL; kontekst drobnej działalności usługowej, nie indywidualna decyzja.
 5. [Rozporządzenie w sprawie rodzajów i ilości odpadów, dla których nie ma obowiązku prowadzenia ewidencji, Dz.U. 2024 poz. 1644](https://eli.gov.pl/eli/DU/2024/1644/ogl/pol), PL.
+
+6. [Ustawa o odpadach, Dz.U. 2026 poz. 1328, art. 69–72, s. 65–66](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf#page=65), oraz [art. 78, s. 76](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf#page=76), PL; [BDO – potwierdzenie przejęcia](https://bdo.mos.gov.pl/pytania-i-odpowiedzi/czy-konieczne-jest-potwierdzanie-kazdej-kpo-kpok-w-systemie-przez-podmiot-przejmujacy/), PL. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów, w sprawie indywidualnej sprawdzić późniejsze zmiany.
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; niezależna weryfikacja prawna, BHP i test Moodle pozostają otwarte.
 
