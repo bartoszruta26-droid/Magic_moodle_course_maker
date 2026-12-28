@@ -150,6 +150,29 @@ W pracowni analizujemy modelowe karty, które nie zawierają rzeczywistego produ
 
 **Rachunek kontroli:** w 14 modelowych kartach dziesięć identyfikuje kategorię, dziewięć opisuje zdarzenie, siedem oba. Oba: 50%; co najmniej jedno: 12/14 = 85,7%; dwie karty nie mają żadnego. To audyt kompletności, nie częstość szkód. Dotychczasowy H5P pozostaje powiązany.
 
+## 5e. Pracownia H. Jak odczytać brak szkód w publikacji naukowej
+
+Rozszerzenie CONSORT Harms 2022 (opublikowane w 2023 r.) i aktualny główny standard CONSORT 2025, pozycja 27, wskazują potrzebę rozróżnienia szkód stwierdzanych w sposób systematyczny od informacji uzyskiwanych w sposób niesystematyczny [14,15]. Pierwsza metoda zakłada określony sposób zbierania danych, np. jednakowe pytania w ustalonych momentach, druga może obejmować spontaniczne zgłoszenia. Obie mogą nieść użyteczną informację, ale brak spontanicznych zgłoszeń nie oznacza braku szkód. W badaniach produktów zapachowych, pszczelich lub grzybowych szczególnie istotne jest odczytanie, które niepożądane zdarzenia były z góry zdefiniowane, jak długo trwała obserwacja oraz ile osób faktycznie pozostawało w badaniu. Nie oznacza to, że każdy związek czasowy potwierdza przyczynę.
+
+### Stacja H1. Mianowniki, sposób zbierania danych i różne raporty
+
+Uczestnik otrzymuje fikcyjny wyciąg dwóch publikacji. Pierwsza ma rubrykę regularnie zbieranej informacji o zdarzeniach, druga opisuje jedynie spontaniczne zgłoszenia. Nie porównujemy ich odsetków bez wskazania różnic sposobu zbierania. W każdym fragmencie identyfikujemy liczbę osób, liczbę obserwowanych osób, liczbę osób z przynajmniej jednym zdarzeniem, liczbę wszystkich zdarzeń i rozróżnienie między wynikami bez zdarzeń a brakującymi danymi. Nie odtwarzamy procedury badania i nie stosujemy produktów.
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| AM31 | W raporcie zero spontanicznych zgłoszeń nazwano „udowodnionym bezpieczeństwem”. | Rozdzielić brak zgłoszeń od systematycznego wykluczenia szkód. |
+| AM32 | Pięć osób zgłosiło 12 zdarzeń, zapisano 12 poszkodowanych. | Oddzielić liczbę osób od liczby zdarzeń powtarzalnych. |
+| AM33 | W badaniu wykazano korzyść w komforcie, brak dość danych o szkodach. | Odrębnie ocenić zakres wyników korzystnych i niepożądanych. |
+| AM34 | Część uczestników zrezygnowała, nie opisano przyczyn. | Nie zastępować braków wynikiem „bez zdarzeń”; wskazać lukę. |
+| AM35 | Raport z krótkiej obserwacji reklamowano jako potwierdzenie bezpieczeństwa wieloletniego. | Ustalić rzeczywisty okres obserwacji i granicę uogólniania. |
+| AM36 | W modelowej karcie wystąpiło ciężkie nagłe pogorszenie po kontakcie z produktem. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+### Stacja H2. Liczba zdarzeń nie jest odsetkiem osób
+
+W syntetycznym zbiorze A z 40 osób 8 zgłosiło przynajmniej jedno zdarzenie, łącznie 13 zdarzeń. W zbiorze B z 40 osób 4 zgłosiły co najmniej jedno, łącznie 5 zdarzeń. Odsetki osób to 20% i 10%, opisowa różnica 10 punktów procentowych. Liczby wszystkich zdarzeń nie wystarczają do porównania częstości na jednostkę czasu; potrzebne są informacje o okresie narażenia i obserwacji. Rachunek nie dowodzi przyczynowości ani realnej szkodliwości określonych produktów. W dodatkowym wariancie po 40 osobach rozpoczęło obie obserwacje, ale w A na ostatnim etapie dostępne są informacje dla 32, w B dla 40. Uczestnik oblicza oddzielnie kompletność końcowego zapisu: 80% wobec 100%. Proste dzielenie późniejszych zdarzeń przez liczbę osób na początku może ukryć brak informacji o tych, którzy nie ukończyli obserwacji. Nie zakładamy, że ośmiu brakujących uczestników nie doświadczyło szkód ani że doświadczyli ich wszyscy. 
+
+Każdy student ma przygotować dwuzdaniowy wniosek: najpierw to, co odczytał, następnie czego nie można ustalić. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. H5P pozostaje powiązany; nie przeprowadza się ekspozycji ani kwalifikacji do leczenia.
+
 ## 6. Bibliografia
 
 1. European Medicines Agency. European Union monographs and list entries. [Monografie i ich zakres](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries).
@@ -169,5 +192,8 @@ W pracowni analizujemy modelowe karty, które nie zawierają rzeczywistego produ
 11. GIS. [Suplementy diety vs. produkty lecznicze](https://www.gov.pl/web/gis/suplementy-diety-vs-produkty-lecznicze2), PL, oraz [Pytania i odpowiedzi](https://www.gov.pl/web/gis/pytania-i-odpowiedzi2), PL.
 12. URPL. [Jakich produktów dotyczą zgłoszenia reakcji niepożądanych](https://www.gov.pl/web/urpl/jakich-produktow-leczniczych-powinny-dotyczyc-zgloszenia-reakcji-niepozadanych2), PL.
 13. GIS. [Zgłoś interwencję online](https://www.gov.pl/web/gis/zglos-interwencje-online), PL. Odczyt wszystkich 28.12.2026; odsyłacze bez reprodukcji dokumentów, w ramach ćwiczenia nie wysyłano zgłoszeń.
+
+14. [CONSORT Harms 2022: explanation and elaboration](https://www.bmj.com/content/381/bmj-2022-073725), BMJ. 2023;381:e073725. EN.
+15. [CONSORT 2025, item 27: Harms](https://www.consort-spirit.org/item27-harms), EN, oraz [CONSORT 2025, objaśnienia, s. 45](https://www.bmj.com/content/bmj/389/bmj-2024-081124.full.pdf#page=45). Odczyt obu 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Źródła sprawdzono 24 i 28.12.2026. Przed publikacją wymagane niezależna recenzja kliniczna i próba importu Moodle. Następny moduł: 65. Psychologia ogólna, rozwojowa i kliniczna.
