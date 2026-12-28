@@ -97,6 +97,38 @@ W 16 modelowych kartach 12 zawiera datę ostatniej terapii, 10 czas początku po
 [7]: https://www.nice.org.uk/guidance/cg151/resources/neutropenic-sepsis-prevention-and-management-in-people-with-cancer-pdf-35109626262469#page=13
 [8]: https://www.cancer.gov/about-cancer/treatment/side-effects/infection
 
+## 8. Pracownia E. Historia immunoterapii a aktualne pogorszenie
+
+[National Cancer Institute – Immunotherapy Side Effects][9] przedstawia możliwość wystąpienia działań niepożądanych zarówno podczas leczenia, jak i po jego zakończeniu. W materiale dotyczącym [inhibitorów immunologicznych punktów kontrolnych][10] wskazano między innymi objawy zapalenia płuc, lecz taki objaw jak kaszel nie jest swoisty dla jednego powikłania. W praktycznym przekazie dobrze jest zachować oddzielnie znaną terapię, datę jej ostatniego zastosowania, objawy i ich dynamikę. Nie można uznać, że przebyta terapia na pewno nie ma znaczenia tylko dlatego, że aktualnie nie trwa. Nie wolno też automatycznie przypisywać każdej dolegliwości działaniu niepożądanemu. Odpowiednia ocena pulmonologiczna i onkologiczna należy do właściwych zespołów; nie zmieniamy leczenia i nie proponujemy preparatów.
+
+### Stacja E1. Trzy warstwy czasu
+
+W fikcyjnej karcie A znajduje się wzmianka o wcześniejszej immunoterapii bez potwierdzonej daty zakończenia. Karta B opisuje poprzednią ocenę kliniczną. Karta C zawiera nową relację o pogorszeniu. Uczestnik sporządza modelową notatkę, która odróżnia status terapii, czas oceny i czas wystąpienia nowych objawów. W drugim wariancie osoba nie ma przy sobie aktualnego wykazu leczenia. Zachowujemy informację o braku dokumentacji i przekazujemy dostępny kontekst właściwemu personelowi bez odraczania niezbędnej pomocy.
+
+| Pole | Modelowe pytanie |
+|---|---|
+| Rodzaj leczenia | Co wynika z dokumentacji lub relacji? |
+| Czas | Czy ustalono datę ostatniej terapii? |
+| Aktualny stan | Które objawy są nowe lub narastają? |
+| Niewiadome | Czego nie potwierdzono i kto ma to ocenić? |
+| Przekaz | Czy właściwa pomoc została wezwana, czy kontakt nadal trwa? |
+
+### Stacja E2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| ON13 | Dolegliwość po zakończeniu immunoterapii odrzucono jako nieistotną. | Zachować historię terapii i nową relację; zapewnić właściwą ocenę. |
+| ON14 | Kaszel nazwano potwierdzonym zapaleniem płuc po immunoterapii. | Rozdzielić objaw i hipotezę. |
+| ON15 | W starszym raporcie nie opisano problemów z oddychaniem. | Nie zastępować nim aktualnej oceny ciężkiego pogorszenia. |
+| ON16 | Rodzaj terapii nie został ustalony, lecz wpisano domyślną nazwę. | Zachować brak; nie wprowadzać domysłu. |
+| ON17 | Brakuje daty ostatniego kontaktu i potwierdzenia odbioru wiadomości. | Oznaczyć status i ustalić przekaz z właściwym zespołem. |
+| ON18 | W modelu występują ciężka nagła duszność i omdlenie. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999; nie odraczać pomocy dla wywiadu. |
+
+Po dwa punkty za kartę i cztery za uzasadnienie odrębności chronologii od przyczynowości. Nie prowadzimy rzeczywistej oceny, nie określamy dawkowania. Dotychczasowy H5P pozostaje powiązany z warsztatem, bez zmian.
+
+[9]: https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/side-effects
+[10]: https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors
+
 ## Zaliczenie
 
 Pięć obszarów oceny (0–4): identyfikacja alarmu, różnicowanie hipotez, komunikacja, dokumentacja i granice kompetencji. Próg 16/20 z obowiązkowym rozpoznaniem przypadków B, C, D i F jako nagłych zagrożeń. Opóźnianie pomocy lub proponowanie interwencji bez kompetencji wymaga powtórzenia symulacji.
@@ -112,5 +144,8 @@ Pięć obszarów oceny (0–4): identyfikacja alarmu, różnicowanie hipotez, ko
 
 7. NICE. [Neutropenic sepsis: prevention and management in people with cancer, CG151][7], EN.
 8. National Cancer Institute. [Infection and Neutropenia during Cancer Treatment][8], EN. Odczyt 27.12.2026, odsyłacze bez reprodukcji.
+
+9. NCI. [Immunotherapy Side Effects][9], EN.
+10. NCI. [Immune Checkpoint Inhibitors][10], EN. Odczyt 28.12.2026.
 
 **Status:** materiał dydaktyczny do niezależnej recenzji i sprawdzenia importu Moodle.
