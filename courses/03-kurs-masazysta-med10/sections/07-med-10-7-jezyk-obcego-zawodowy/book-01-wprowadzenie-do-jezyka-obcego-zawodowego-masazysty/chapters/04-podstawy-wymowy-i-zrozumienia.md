@@ -170,6 +170,31 @@ W rozmowie organizacyjnej niemieckie liczebniki powyżej dwudziestu mogą prowad
 
 W umownym harmonogramie zajęć pierwsze spotkanie rozpoczyna się o 08:15, drugie o 09:40. Odstęp wynosi 85 minut. Nie jest to zalecana długość masażu ani przerwy zawodowej. Uczestnik odczytuje godziny po niemiecku, zapisuje cyfry oraz pyta, czy termin jest aktualny. Ćwiczenie można wykonać w całości tekstowo. [Goethe-Institut: Sprachspiele](https://www.goethe.de/ins/pl/de/m/spr/ueb/spi.html) udostępnia gry dydaktyczne, w tym temat godzin (DE, poziom A1–A2); odsyłacz bez pobierania lub kopiowania gier i dźwięku. Po dwa punkty za kartę i cztery za obliczenie oraz jasne potwierdzenie. Wynik nie nadaje kwalifikacji MED.10. Dotychczasowy H5P pozostaje powiązany.
 
+## 11. Stacja H. Angielskie daty, skróty i potwierdzanie terminu
+
+W zapisie anglojęzycznym sam ciąg cyfr może być niejednoznaczny. Cambridge English Grammar Today wskazuje na częsty porządek dzień–miesiąc–rok w angielszczyźnie brytyjskiej oraz miesiąc–dzień–rok w amerykańskiej. Nie rozpoznajemy automatycznie formatu na podstawie akcentu rozmówcy. W praktycznym komunikacie organizacyjnym można użyć nazwy miesiąca i pełnego roku, a przy wątpliwości poprosić o potwierdzenie. Także oficjalne brytyjskie wytyczne redakcyjne GOV.UK stosują zapis z nazwą miesiąca, bez końcówki liczebnika porządkowego przy dniu. W mowie forma liczebnika porządkowego jest naturalna.
+
+| Zapis modelowy | Sens | Potwierdzenie |
+|---|---|---|
+| 04/07/2027 | Może oznaczać czwartego lipca lub siódmego kwietnia. | Do you mean 4 July or 7 April? |
+| 4 July 2027 | Czwartego lipca 2027. | The fourth of July, correct? |
+| April 7, 2027 | Siódmego kwietnia 2027. | The seventh of April, correct? |
+| 12 noon | Południe, 12:00. | Twelve noon, not midnight. |
+| 12 midnight | Północ; należy wskazać datę. | Which calendar date? |
+
+### Stacja H1. Sześć kart decyzji językowych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| H1 | Otrzymano 04/07 bez informacji o formacie. | Poprosić o nazwę miesiąca i rok. |
+| H2 | Zapis April 7 odczytano jako 4 lipca. | Rozpoznać nazwę miesiąca i kolejność. |
+| H3 | Wiadomość zawiera 12 noon, zapisano 00:00. | Rozpoznać południe i potwierdzić godzinę. |
+| H4 | Ustalono spotkanie „next Friday”, wiadomość jest sprzed kilku dni. | Ustalić kalendarzową datę. |
+| H5 | Rozmówca powtarza datę, lecz pomija rok. | Uzupełnić rok przez potwierdzenie, nie domysł. |
+| H6 | W scenariuszu realnego zagrożenia trwa wyjaśnianie terminu. | Natychmiast wezwać właściwą pomoc 112/999. |
+
+Ćwiczymy modelowe terminy zajęć, bez danych osobowych, medycznych i parametrów terapii. Po dwa punkty za kartę i cztery za jednoznaczne potwierdzenie terminu w dwóch wariantach języka. Ocenia się komunikację, nie akcent ani pochodzenie rozmówcy. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Cambridge Dictionary. [Pain — pronunciation][1], EN.
@@ -191,6 +216,8 @@ W umownym harmonogramie zajęć pierwsze spotkanie rozpoczyna się o 08:15, drug
 9. AHRQ. [TeamSTEPPS: Check-Back (or Repeat-Back)](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN, odsyłacz do materiału edukacyjnego i filmu.
 
 10. Goethe-Institut. [Goethe-Zertifikat A1: Wortliste — Zahlen, Datum, Uhrzeit](https://www.goethe.de/pro/relaunch/prf/sl/A1_SD1_Wortliste_02.pdf#page=7), DE, odsyłacz do materiału wydawcy, oraz interaktywne gry Goethe-Institut Polen. Odczyt 28.12.2026, bez redystrybucji materiałów.
+
+11. Cambridge Dictionary. [Dates – English Grammar Today](https://dictionary.cambridge.org/grammar/british-grammar/dates), EN, oraz GOV.UK. [A to Z style guide, sekcja Dates](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/), EN. Odczyt 28.12.2026; autorskie przykłady, bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji nagrań. Recenzja językowa i zawodowa otwarte.
 
