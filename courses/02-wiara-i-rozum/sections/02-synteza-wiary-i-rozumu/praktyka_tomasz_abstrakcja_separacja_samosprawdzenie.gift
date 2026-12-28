@@ -1,0 +1,71 @@
+::WIARA_FORM_02_SEPARATIO_01::Co oznacza pominięcie numeru w opisie typu? {
+~Egzemplarz traci numer#Opis nie usuwa cechy.
+=Nie rozpatrujemy cechy jednostkowej#Ujęcie nie zmienia egzemplarza.
+~Numer nie istnieje w żadnym katalogu#Wniosek wykracza poza opis.
+}
+
+::WIARA_FORM_02_SEPARATIO_02::Karta jest czerwona, a zdanie przeczy tej cesze. {
+~Ujęcie samego kształtu#To nie samo rozpatrywanie.
+~Brak informacji o barwie#Barwa została podana.
+=Fałszywy sąd w świetle modelu#Sąd można sprawdzić wobec danych.
+}
+
+::WIARA_FORM_02_SEPARATIO_03::Co ilustruje M? {
+=Rozpatrywanie formy bez materiału zmysłowego#Opis geometryczny ma własny zakres.
+~Dowód samodzielności formy#Taki wniosek wymaga osobnej racji.
+~Zmianę rzeczywistego materiału#Nie wykonujemy zmiany.
+}
+
+::WIARA_FORM_02_SEPARATIO_04::Czy pominięcie jest przeczeniem? {
+~Tak zawsze#Nie ustala jej braku.
+=Nie, to różne operacje#Rozpatrywanie nie przeczy cesze.
+~Tak przy jednej właściwości#Liczba cech nie zmienia tego.
+}
+
+::WIARA_FORM_02_SEPARATIO_05::Znak można rozważyć bez nazwy zestawu. {
+=Treść znaku nie wymaga tego zestawu#To określona zależność ujęcia.
+~Wszelkie zależności są symetryczne#Nie wynika odwrotność.
+~Znak istnieje zawsze samodzielnie#Nie rozstrzyga ontologii.
+}
+
+::WIARA_FORM_02_SEPARATIO_06::Opis pełnego składu dwuznaku wymaga liter. {
+~Wystarczy wspólny kolor#Kolor nie określa składu.
+~Nie trzeba żadnego składu#Polecenie dotyczy składu.
+=Tak w zdefiniowanym katalogu#Cel określa potrzebne treści.
+}
+
+::WIARA_FORM_02_SEPARATIO_07::Nie ustalono matowości karty. {
+~Karta nie jest matowa#Brakuje podstawy przeczenia.
+~Karta jest matowa#Brakuje podstawy twierdzenia.
+=Pozostaje otwarty status#Brak danych nie przesądza właściwości.
+}
+
+::WIARA_FORM_02_SEPARATIO_08::Co jest związane z separatio w q.5 a.3? {
+=Operacja sądu w rozważaniu metafizycznym#Odróżniamy sąd i przedmiot metafizyki.
+~Każde zignorowanie numeru#To tylko ujęcie szczegółu.
+~Każda negacja bez uzasadnienia#Dowolny sąd nie jest metafizyką.
+}
+
+::WIARA_FORM_02_SEPARATIO_09::Ktoś rozpatruje trójkąt bez koloru. {
+~Udowodnił odrębne istnienie trójkąta#Potrzebna osobna racja.
+=Nie orzeka przez to braku koloru#Rozważanie aspektu ma granicę.
+~Zmienił kolor karty#Opis nie zmienia rzeczy.
+}
+
+::WIARA_FORM_02_SEPARATIO_10::Czy pytanie o byt bez materii jest jego dowodem? {
+=Nie, potrzeba argumentu#Pytanie i odpowiedź to różne czynności.
+~Tak, zawsze#Nie wynika konkluzja.
+~Tak, jeśli pytanie zapisano#Zapis nie stanowi dowodu.
+}
+
+::WIARA_FORM_02_SEPARATIO_11::Jak opisać autorską kartę z przykładami? {
+~Jako cytat Tomasza#Nie jest pełnym tekstem źródła.
+~Jako dokument kościelny#Nie ma takiego statusu.
+=Jako ilustrację dydaktyczną#Jawnie wskazujemy autora modelu.
+}
+
+::WIARA_FORM_02_SEPARATIO_12::Co przypomina Fides et ratio 83? {
+~Że kartka dowodzi istnienia form#To autorska analogia.
+=Znaczenie metafizycznego zakresu filozofii#Odrębne oficjalne nauczanie.
+~Że wynik mierzy religijność#Nie oceniamy wiary.
+}
