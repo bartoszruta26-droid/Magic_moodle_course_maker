@@ -1325,6 +1325,21 @@ D. prawidłowy obraz wyklucza chorobę endokrynną
 11. Nie należy automatycznie odmawiać niezbędnej TK pacjentowi z obniżonym eGFR; decyzja wymaga indywidualizacji.
 12. Każdy wynik powinien być skorelowany z obrazem klinicznym i badaniami hormonalnymi.
 
+## 26a. Pracownia dokumentacyjna: wynaczynienie środka kontrastowego
+
+W podręczniku ACR dotyczącym kontrastu rozdziela się ocenę objawów i ich narastania od samej szacowanej objętości wynaczynienia. Ciężkość problemu wymaga profesjonalnej oceny, a pojedyncza informacja o objętości nie jest podstawą do wykluczenia znacznego uszkodzenia. W dokumentacji należy zachować rzeczywiste dolegliwości, ich czas i dynamikę, zgłoszone ograniczenia oraz właściwą rolę odpowiedzialną za ocenę. ACR wskazuje też znaczenie jasnej informacji dotyczącej ponownego kontaktu przy pogorszeniu. Nie wykonujemy żadnych iniekcji, nie planujemy postępowania zabiegowego ani nie podejmujemy decyzji o zakończeniu opieki.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| TK1 | Raport zawiera szacowaną objętość, brak opisu objawów. | Oznaczyć brak zakresu, nie wykluczać ciężkości. |
+| TK2 | Nowy opis wskazuje narastający ból, wcześniejszy był spokojny. | Zachować chronologię i potrzebę właściwej pilnej oceny. |
+| TK3 | W fikcyjnej karcie pominięto zmianę czucia zgłoszoną później. | Uwzględnić zgłoszony objaw i moment jego wystąpienia. |
+| TK4 | Potwierdzono przekaz informacji, brak jego treści. | Odróżnić fakt przekazu od jego kompletności. |
+| TK5 | Uczestnik interpretuje brak zapisu jako wykluczenie objawu. | Zachować brak danych bez domysłu. |
+| TK6 | W scenariuszu odnotowano ciężkie nagłe zagrożenie. | Natychmiastowa właściwa pomoc 112/999 w sytuacji faktycznej. |
+
+W 16 modelowych kartach 12 określa chronologię, 10 odpowiedzialną rolę, osiem oba pola. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt dokumentacji, nie ocena ryzyka wynaczynienia. [H5P: cztery pola opisu zdarzenia po kontraście](h5p/05_04_cztery_pola_opisu_kontrastu.h5p) — hotspoty, cztery wybierane obrazy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Zoptymalizowano bezstratnie pięć PNG, bez zmiany pikseli i pozostałych zasobów. Pakiet content-only; render i import Moodle otwarte.
+
 ## 27. Bibliografia i źródła
 
 1. Fassnacht M, Tsagarakis S, Terzolo M, Tabarin A, Sahdev A, Newell-Price J, et al. European Society of Endocrinology clinical practice guidelines on the management of adrenal incidentalomas, in collaboration with the European Network for the Study of Adrenal Tumors. *Eur J Endocrinol*. 2023;189(1):G1–G42. DOI: [10.1093/ejendo/lvad066](https://doi.org/10.1093/ejendo/lvad066).
@@ -1344,6 +1359,8 @@ D. prawidłowy obraz wyklucza chorobę endokrynną
 15. European Society of Endocrinology / European Network for the Study of Adrenal Tumors. Materiały edukacyjne i zalecenia dotyczące diagnostyki guzów nadnerczy. [https://www.ensat.org](https://www.ensat.org).
 
 **Uwaga bibliograficzna:** zalecenia i progi mogą ulegać aktualizacji. Przed zastosowaniem w praktyce należy sprawdzić aktualną wersję wytycznych, charakterystykę produktu kontrastowego, lokalne procedury radiologiczne i zakres kompetencji zawodowych.
+
+- ACR. [Manual on Contrast Media](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual) i [rozdział Extravasation of Contrast Media, wydanie PDF](https://cs.acr.org/-/media/ACR/Files/Clinical-Resources/Contrast_Media.pdf#page=25), EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 ## 28. Podsumowanie dydaktyczne
 
