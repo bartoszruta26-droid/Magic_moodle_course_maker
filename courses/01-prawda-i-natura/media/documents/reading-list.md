@@ -48,6 +48,23 @@ Przygotuj jednozdaniowy wniosek z każdego źródła, następnie zapisz wspólny
 
 W 12 umownych notatkach 9 zawiera wskazanie autora i fragmentu, 8 odróżnia własną parafrazę od wypowiedzi źródła, 6 spełnia oba warunki. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To audyt kart, nie pomiar prawdziwości tez. Po dwa punkty za każdą kartę LR1–6 oraz cztery za syntezę i wskazanie ograniczenia. Ocena warsztatowa nie zmienia zatwierdzanych osobno zasad zaliczenia.
 
+## 4a. Pracownia D: kontekst i gatunek tekstu
+
+Źródło pomocnicze: Sobór Watykański II, [Dei verbum, nr 12](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html), EN, odczyt 28.12.2026. W konstytucji katolickiej dotyczącej Objawienia rozpoznanie gatunku literackiego i uwarunkowań wypowiedzi służy rozumieniu tekstów biblijnych; w tym szczególnym kontekście należy też uwzględnić jedność Pisma i tradycję Kościoła. Nie jest to uniwersalny algorytm oceny dowolnego dowodu empirycznego ani norma prawa państwowego. Porównanie różnych sposobów odczytu ma pokazać, dlaczego nie wolno wyjmować zdań z ich kontekstu.
+
+Pierwszy etap: zapisz rodzaj tekstu. Drugi: wskaż pytanie, na które tekst rzeczywiście odpowiada. Trzeci: rozróżnij jego twierdzenie i własne zastosowanie. Czwarty: sprawdź, czy przejście od twierdzenia do wniosku wymaga dodatkowej przesłanki. Wybierz jeden z dokumentów z tabeli i porównaj jego funkcję z konstytucją soborową.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| LR7 | Wypowiedź poetycką potraktowano jak tabelę wyników laboratoryjnych. | Rozpoznać gatunek; nie przypisywać liczb, których tekst nie podaje. |
+| LR8 | Definicję z podręcznika utożsamiono z całym historycznym wywodem autora. | Wskazać rzeczywiste pytanie i miejsce definicji w wywodzie. |
+| LR9 | Autor argumentu filozoficznego został przedstawiony jako organ administracji. | Rozdzielić autorytet argumentu od kompetencji prawnej. |
+| LR10 | Zaczęto objaśniać tekst bez znajomości przekładu. | Wskazać używane tłumaczenie i zakres niepewności. |
+| LR11 | Jedno zdanie pominięto, ponieważ utrudnia interpretację. | Przeczytać sąsiednie fragmenty i uwzględnić warunek ograniczający. |
+| LR12 | Uczestnik podaje własną interpretację jako jedyne oficjalne stanowisko. | Rozpoznać status wypowiedzi, oddzielić wniosek od źródła i uzasadnić interpretację. |
+
+W sześciu umownych kartach cztery wskazują gatunek, pięć kontekst, trzy oba. Odpowiednio 66,7%, 83,3% i 50%; co najmniej jedno kryterium spełnia 6 kart. Nie jest to miara prawdziwości interpretacji. Dla każdej karty podaj jedno konkretne pytanie do sprawdzenia w źródle. Zadanie nie wymaga ujawnienia prywatnych poglądów; oceniaj zrozumiałość uzasadnienia i rzetelność odsyłaczy, nie zgodność światopoglądu uczestnika. Ocena warsztatowa nie zmienia konfiguracji Moodle.
+
 ## 5. Odsyłacze do materiałów kursu
 
 - [Czym jest prawda?](../../sections/01-wprowadzenie/page-01-czym-jest-prawda.md)
