@@ -58,6 +58,12 @@ W podejściu holistycznym rodzina i opiekunowie mogą stanowić ważne źródło
 
 W pracowni rozpoznajemy rolę rozmówcy, preferencje osoby, zakres potrzebnej informacji i odpowiedzialność za decyzję. Norma NICE dotyczy systemu brytyjskiego i nie zastępuje polskiego prawa; nie dokonujemy oceny zdolności decyzyjnej rzeczywistych osób.
 
+## N. Przygotowanie do przejścia między miejscami opieki
+
+AHRQ w poradniku IDEAL Discharge Planning przedstawia planowanie wypisu jako proces, nie jednorazowe wręczenie dokumentów. W jego ramach uwzględnia się organizację życia po powrocie do domu, leki, sytuacje wymagające pomocy, wyniki badań i dalsze spotkania. Osoba i uzgodnieni przez nią bliscy powinni móc przekazać własne cele oraz obawy. W modelu holistycznego wywiadu interesuje nas, czy potrzebne informacje faktycznie są dostępne, czy pozostają nieustalone i kto odpowiada za ich wyjaśnienie. Zapis o oczekiwanym wyniku nie może być zastąpiony domniemanym wynikiem ujemnym.
+
+Metoda teach-back może pomóc ustalić, czy przekaz został zrozumiany; nie służy egzaminowaniu osoby. Gdy wyjaśnienie jest niejasne, potrzebne jest ponowne przekazanie w dostępnej formie. Nie wydajemy instrukcji dawkowania i nie kwalifikujemy do wypisu. Modelowa stacja N–O dotyczy komunikacji i udokumentowania odpowiedzialności, nie prowadzenia faktycznego leczenia.
+
 ## Źródła
 
 1. WHO. [Integrated people-centred care][1], EN.
@@ -79,5 +85,7 @@ W pracowni rozpoznajemy rolę rozmówcy, preferencje osoby, zakres potrzebnej in
 7. NICE. [NG56, Multimorbidity: clinical assessment and management](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations), zalecenie 1.5.2 dotyczące indywidualnego planu, EN.
 
 8. NICE. [Patient experience in adult NHS services, CG138, §1.3.7–1.3.11](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=13), EN.
+
+9. AHRQ. [Care Transitions From Hospital to Home: IDEAL Discharge Planning](https://www.ahrq.gov/patient-safety/patients-families/engagingfamilies/strategy4/index.html), EN, odczyt 28.12.2026, odsyłacz do materiału organizacyjnego z USA. Nie jest polską procedurą prawną ani medyczną.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna otwarta.

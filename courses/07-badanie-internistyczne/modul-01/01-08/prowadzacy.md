@@ -11,3 +11,5 @@ Stacja H–I: po dwa punkty za HP19–24 i cztery za obliczenia oraz rozróżnie
 Stacja J–K: po dwa punkty za HP25–30, cztery za obliczenia oraz rozróżnienie uzgodnionego planu od wykonania. Nie podejmować realnych decyzji terapeutycznych; oceniaj fikcyjne karty, nie zmieniaj kryteriów kursu.
 
 Stacja L–M: po dwa punkty za HP31–36 i cztery za obliczenia oraz rozróżnienie wsparcia, preferencji i zakresu poufności. Oceniać fikcyjne karty, nie zdolność decyzyjną rzeczywistych osób.
+
+Stacja N–O: po dwa punkty za HP37–42 i cztery za opis daty, statusu i odpowiedzialnej roli. Omówić odrębność wyniku oczekującego od ujemnego i sprawdzenia zrozumienia od oceny osoby. Nie zmieniamy formalnych kryteriów kursu.

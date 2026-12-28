@@ -94,3 +94,16 @@ W modelowych 14 kartach 10 wskazuje konkretną potrzebę, 8 zawiera potwierdzon�
 | HP36 | W scenariuszu nagłe ciężkie pogorszenie przed dalszą rozmową. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
 
 **Rachunek kontroli:** w 16 modelowych kartach 12 określa preferencję osoby, 10 zakres informacji, osiem oba. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt metadanych, nie stwierdzenie prawidłowej podstawy udostępnienia. Uczestnik wskazuje, jakie pytanie pozostaje do wyjaśnienia przez odpowiedzialną osobę, bez pozyskiwania rzeczywistych informacji rodzinnych.
+
+## Stacja N–O. Przejście do domu i wynik oczekiwany
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| HP37 | Wypisano dokument, ale osoba nie ma dostępu do wskazanego portalu. | Ustalić dostępną formę informacji, nie utożsamiać wysłania z odbiorem. |
+| HP38 | Raport zawiera wynik, który będzie dostępny później, bez odpowiedzialnej roli. | Zaznaczyć oczekiwanie oraz konieczność ustalenia odpowiedzialności. |
+| HP39 | W modelu wpis „wynik w trakcie” zmieniono na „wynik prawidłowy”. | Zachować faktyczny status, nie zgadywać wyniku. |
+| HP40 | Osoba wyjaśnia własnymi słowami inny termin kontaktu niż zapisany. | Poprosić właściwy zespół o ponowne, dostępne wyjaśnienie. |
+| HP41 | Bliski jest obecny przy wypisie, ale nie będzie pomagał w domu. | Nie utożsamiać obecności z przyszłą dostępnością wsparcia. |
+| HP42 | W fikcyjnej karcie opisano ciężkie nagłe pogorszenie przed planową kontrolą. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+**Ćwiczenie:** modelowy dokument A przewiduje odpowiedź na wynik do środy, dokument B opisuje konsultację w piątek, ale bez ustalenia, kto ma przekazać wynik. Wpisz dwie daty i jawnie brakującą rolę. Wzorcowy przekaz: „Wynik oczekiwany, termin informacji zapisany na środę; odpowiedzialna rola nieustalona. Wymaga wyjaśnienia przez zespół”. Nie określaj samodzielnie pilności ani dalszych badań na podstawie tych dat. Zajęcia bez prawdziwych wypisów i danych osobowych.

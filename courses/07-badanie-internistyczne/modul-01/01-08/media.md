@@ -9,3 +9,5 @@
 [NICE NG56, zalecenie 1.5.2](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations), EN, odczyt 28.12.2026. Odsyłacz do źródła, bez reprodukcji dokumentu.
 
 [NICE CG138 – doświadczenie osoby w systemie opieki, §1.3.7–1.3.11](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=13), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji.
+
+[AHRQ IDEAL Discharge Planning](https://www.ahrq.gov/patient-safety/patients-families/engagingfamilies/strategy4/index.html), EN, materiał do analizy procesu i odpowiedzialności w stacji N–O; odsyłacz bez reprodukcji dokumentu, odczyt 28.12.2026.
