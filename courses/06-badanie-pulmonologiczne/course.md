@@ -488,6 +488,7 @@
 - Respiratory, CPAP i wentylacja nieinwazyjna
 - Intubacja dotchawicza i dostęp ratunkowy do dróg oddechowych
 ### 8.11. Zasady transportu pacjenta w stanie zagrożenia życia
+- [Rozdział 8.11](8_11_zasady_transportu_pacjenta_w_stanie_zagrozenia_zycia.md) · [H5P: przekazanie transportowe](h5p/08_11_cztery_pola_przekazania_transportowego.h5p)
 - Ocena gotowości do transportu
 - Monitorowanie i zabezpieczenie pacjenta
 - Transport międzyoddziałowy i międzyszpitalny

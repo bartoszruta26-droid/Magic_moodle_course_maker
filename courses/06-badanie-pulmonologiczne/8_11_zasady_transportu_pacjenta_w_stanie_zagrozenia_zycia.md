@@ -84,11 +84,37 @@ Odbiorca powtarza ustalenia, a zespół zapisuje czas i potwierdzenie przekazani
 
 Pięć kryteriów po 0–2 pkt: uporządkowanie celu i pilności, kompletność karty gotowości, poprawność obliczeń czasu, rozpoznanie braku pomiaru i eskalacja, potwierdzenie przejęcia opieki. Próg 8/10. Pomijanie nagłego pogorszenia, wykonywanie nieuprawnionych czynności, fałszowanie pomiaru lub brak przekazania krytycznej informacji wymagają ponownego ćwiczenia niezależnie od punktów.
 
+## 7.1. Pracownia D. Jedno przekazanie, kilka odrębnych potwierdzeń
+
+W piątym wydaniu wytycznych ICS/FICM z 2026 r., rozdz. 21 [2], omówiono dokumentowanie transportu i przekazania. Zwrócono uwagę na wspólny, wielozawodowy przekaz zamiast osobnych rozmów, w których ważna informacja mogłaby zostać pominięta. Uwzględnia on przyczynę transferu, istotne zdarzenia, uzgodniony dalszy plan i kwestie bezpieczeństwa. AHRQ w narzędziu *Handoff* [5] rozróżnia przekaz informacji od faktycznego przejęcia odpowiedzialności. Sama obecność wiadomości w systemie nie potwierdza, że właściwa osoba zapoznała się z jej treścią i przejęła zadanie. WHO [6] ujmuje ustrukturyzowane przekazanie w szerszych ramach organizacji opieki przedszpitalnej. Nie odtwarzamy procedur technicznych, nie kwalifikujemy do transportu i nie stosujemy zagranicznego standardu jako przepisu polskiego prawa.
+
+### Stacja D1. Trzy zdarzenia w rejestrze
+
+W modelowych dokumentach odrębnie opisano wysłanie informacji, potwierdzenie otrzymania oraz przejęcie odpowiedzialności. Uczestnik zapisuje trzy odrębne pola i wskazuje lukę w zapisie. W przypadku rzeczywistego pogorszenia uzyskanie natychmiastowej pomocy ma pierwszeństwo przed kompletowaniem dokumentów.
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| TR7 | Dwa zespoły odnotowały różne wersje ostatniego stanu. | Zachować daty oraz źródła, przekazać rozbieżność właściwemu personelowi. |
+| TR8 | Wysłano dokument, ale brak potwierdzonego odbiorcy. | Nie utożsamiać wysłania z przejęciem opieki. |
+| TR9 | Zapisano przybycie, a nie odnotowano rozpoczęcia opieki przez odbiorcę. | Rozróżnić oba momenty. |
+| TR10 | Jedna karta zawiera ustaloną alergię, druga ma pole puste. | Zachować potwierdzoną informację i zgłosić rozbieżność. |
+| TR11 | Przy zmianie zespołu nie odnotowano właściciela oczekującej informacji. | Rozpoznać konieczność ustalenia odpowiedzialności. |
+| TR12 | Fikcyjna karta obejmuje ciężkie nagłe pogorszenie przed zakończeniem przekazania. | Natychmiastowa pomoc w sytuacji faktycznego zagrożenia, bez oczekiwania na tabelę. |
+
+### Stacja D2. Sprawdzalny ślad przekazania
+
+W 16 modelowych kartach 12 określa odbiorcę, 10 status przejęcia, siedem oba. Oba: 43,75%; co najmniej jedno: 15/16; żadnego: 1/16. To kompletność zapisów, nie odsetek bezpiecznych transportów. Po dwa punkty za kartę i cztery za rachunek wraz z ograniczeniami. Nie transportujemy osób, nie obsługujemy aparatury i nie wykonujemy działań klinicznych.
+
+[H5P: cztery pola przekazania transportowego](h5p/08_11_cztery_pola_przekazania_transportowego.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Pakiet content-only, renderowanie i import otwarte.
+
 ## 8. Bibliografia (Vancouver)
 
 1. Intensive Care Society. Guidance on the Transfer of the Critically Ill Adult. Wyd. 5. 2026. [Aktualizacja i publikacja](https://ics.ac.uk/resource/new-edition-of-the-guidance-on-the-transfer-of-the-critically-ill-adult-is-now-published.html).
 2. Faculty of Intensive Care Medicine. The Transfer of the Critically Ill Adult. 2026. [Pełne wytyczne](https://www.ficm.ac.uk/sites/ficm/files/documents/2026-04/The%20Transfer%20Of%20The%20Critically%20Ill%20Adult_edition5_2026_FINALs.pdf).
 3. WHO. Acute Transfer Checklist. [Lista kontrolna](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/ect/acute-transfer-checklist.pdf).
 4. WHO. Prehospital Toolkit. [Narzędzia przekazania i transportu](https://www.who.int/teams/integrated-health-services/clinical-services-and-systems/emergency-and-critical-care/prehospital-toolkit).
+
+5. AHRQ. [TeamSTEPPS: Handoff](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html), EN.
+6. WHO. [Prehospital emergency care – operational guidance for ambulance systems](https://www.who.int/publications/i/item/9789240114067), 2025, EN; [sekcja 2.6.25](https://iris.who.int/bitstream/handle/10665/382772/9789240114067-eng.pdf?sequence=1#page=122). Ponownie odczytano [ICS/FICM 2026, rozdz. 21](https://www.ficm.ac.uk/sites/ficm/files/documents/2026-04/The%20Transfer%20Of%20The%20Critically%20Ill%20Adult_edition5_2026_FINALs.pdf#page=52), 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Materiał dydaktyczny do niezależnej recenzji klinicznej, dostosowania do procedur lokalnych i próby importu Moodle.
