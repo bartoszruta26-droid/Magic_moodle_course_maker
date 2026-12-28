@@ -129,6 +129,23 @@ W dwudziestu modelowych kartach piętnaście wskazuje rodzaj źródła, trzynaś
 
 [H5P: cztery pola wsparcia po diagnozie](h5p/10_04_cztery_pola_wsparcia_po_diagnozie.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, GIF 3,2 s bez zapętlenia i trzy decyzje z indywidualnym feedbackiem; wspólny autorski schemat graficzny. Alternatywa tekstowa: tabela. Pakiet content-only do pilotażu, bez potwierdzenia renderowania i importu Moodle.
 
+## 6b. Pracownia E: obciążenie związane z cukrzycą a inne trudności emocjonalne
+
+Standard ADA 2027, zalecenie 5.43, dotyczy rozpoznawania obciążenia emocjonalnego związanego z cukrzycą (*diabetes distress*), z uwzględnieniem okresowego przesiewu i ponownej oceny przy zmianach sytuacji, problemach z osiąganiem celów opieki lub powikłaniach [7]. To pojęcie odnosi się do uciążliwości życia z chorobą i jej leczeniem; nie jest synonimem depresji ani zaburzeń lękowych. Mogą jednak współwystępować. Zalecenie dotyczy określonej populacji i nie uzasadnia automatycznego stosowania kryteriów cukrzycowych w każdej chorobie hormonalnej.
+
+W symulacji uczestnik otrzymuje opisy obaw, ograniczeń funkcjonowania i kontaktów z zespołem. Nie używa kwestionariuszy na rzeczywistych osobach, nie przyznaje rozpoznania i nie ocenia indywidualnych celów metabolicznych. Wskazuje, czego dotyczy zgłaszana trudność oraz jakie informacje należy przekazać uprawnionemu zespołowi. Nie przypisuje winy za niezrealizowanie zaleceń.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PS7 | Obawa przed codzienną obsługą urządzeń nazwana automatycznie depresją. | Rozdziel opis obciążenia od rozpoznania zdrowia psychicznego. |
+| PS8 | W karcie odnotowano dobry parametr metaboliczny, lecz duże obciążenie codziennymi zadaniami. | Nie utożsamiaj wskaźnika laboratoryjnego z dobrostanem. |
+| PS9 | Zmieniło się miejsce opieki i zestaw obowiązków. | Rozpoznaj etap przejściowy jako istotny kontekst dalszej oceny. |
+| PS10 | Wprowadzono narzędzie opracowane dla innych grup bez sprawdzenia zakresu. | Wskaż nieustaloną adekwatność narzędzia. |
+| PS11 | Zgłoszenie frustracji potraktowano jako brak chęci współpracy. | Zapisz konkretną barierę bez stygmatyzacji. |
+| PS12 | W karcie odnotowano brak potwierdzenia dalszego kontaktu. | Oznacz otwarty plan, nie zakładaj udzielonego wsparcia. |
+
+**Rachunek kontroli:** w 16 syntetycznych zapisach 11 obejmuje opis obciążenia, 10 informację o dalszym kontakcie, a 8 oba pola. Oba: 50%; co najmniej jedno: 13/16 = 81,25%. Trzy karty nie zawierają żadnego. To wyłącznie wskaźnik kompletności dokumentacji, nie częstość zaburzeń. Dotychczasowy H5P pozostaje powiązany; niezależna recenzja kliniczna otwarta.
+
 ## 7. Bibliografia
 
 1. National Institute for Health and Care Excellence. Shared decision making. NICE guideline NG197. 2021. [Wytyczne](https://www.nice.org.uk/guidance/ng197).
@@ -137,5 +154,7 @@ W dwudziestu modelowych kartach piętnaście wskazuje rodzaj źródła, trzynaś
 4. Monash University i partnerzy. International evidence-based guideline for the assessment and management of polycystic ovary syndrome 2023. [Wytyczne, część psychospołeczna](https://www.monash.edu/__data/assets/pdf_file/0003/3379521/Evidence-Based-Guidelines-2023.pdf).
 5. World Health Organization, War Trauma Foundation, World Vision International. Psychological first aid: guide for field workers. Geneva: WHO; 2011. [Podręcznik](https://www.who.int/publications/i/item/9789241548205). Zasady wsparcia kryzysowego, nie protokół terapii chorób hormonalnych.
 6. Ministerstwo Zdrowia. Pogotowie i numer alarmowy. [Pacjent.gov.pl](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
+
+7. ADA Professional Practice Committee. [Standards of Care in Diabetes—2027, rozdział 5, Diabetes Distress, zalecenie 5.43](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well), EN, odczyt 28.12.2026. Odsyłacz do źródła, bez reprodukcji tabel.
 
 Źródła sprawdzono 24.12.2026. Następny temat programu: 10.5. Zaburzenia odżywiania i ich związek z hormonami. Przed publikacją wymagane są niezależna recenzja kliniczna i kontrola importu Moodle.
