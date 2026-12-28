@@ -101,6 +101,25 @@ W 16 modelowych raportach 12 zawiera ocenę adekwatności do oceny morfologiczne
 
 [H5P: cztery pola opisu materiału](h5p/05_08_cztery_pola_opisu_materialu.h5p) — numerowana plansza z hotspotami, cztery wybierane obrazy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Ilustracje abstrakcyjne, bez prezentowania procedur; alternatywa tekstowa: tabela BE1–BE6. Pakiet content-only, zależności, render i Moodle otwarte.
 
+## 9. Stacja F – identyfikowalność próbki i powiązanie raportu
+
+W poradniku CAP i National Society for Histotechnology, wersja 12.0 z marca 2025 r. [8], odróżniono identyfikację osoby od oznaczenia materiału. W przewodniku CAP o jednolitym etykietowaniu preparatów i bloczków [9] istotne jest zachowanie jednoznacznego powiązania między materiałem, jego pochodzeniem i opisem dostępnym również w razie konsultacji między ośrodkami. Czytelny identyfikator pozostaje ważny także wtedy, gdy stosuje się odczyt kodu kreskowego. Kod nie dowodzi samoczynnie prawidłowej interpretacji lub przypisania próbki do właściwego miejsca. Są to opracowania amerykańskich organizacji zawodowych, nie polskie przepisy ani instrukcja wykonania procedury.
+
+W pracowni wykorzystujemy wyłącznie papierowe etykiety z fikcyjnymi symbolami DEMO. Nie przygotowujemy rzeczywistych pojemników, preparatów ani próbek i nie korzystamy z danych pacjentów. Zadanie polega na porównaniu opisów, rozpoznaniu niezgodności oraz zachowaniu statusu źródeł przed przekazaniem do kompetentnego zespołu.
+
+| Karta | Modelowy materiał | Wzorzec odpowiedzi |
+|---|---|---|
+| BE7 | W dwóch raportach zapisano identyczny kod, ale inną lokalizację materiału. | Rozpoznać rozbieżność; nie wybierać źródła na podstawie domysłu. |
+| BE8 | Raport dodatkowy zawiera odczyt kodu, bez powiązania z opisem materiału. | Oznaczyć brak śladu identyfikacji i przekazać pytanie właściwemu personelowi. |
+| BE9 | Dwa fragmenty dokumentu dotyczą odmiennego materiału z jednego epizodu. | Zachować odrębne identyfikatory i zakresy wyników. |
+| BE10 | Fikcyjną kopię raportu można odczytać wyłącznie w jednym systemie. | Rozpoznać problem z czytelnością metryki w uprawnionym przekazie. |
+| BE11 | Niezgodność oznaczeń uznano za rozwiązanie po samym wysłaniu wiadomości. | Oddzielić zgłoszenie, odbiór i potwierdzoną korektę. |
+| BE12 | Fikcyjna karta obejmuje ciężkie nagłe pogorszenie po badaniu. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+## 10. Stacja G – miernik śladu
+
+W 18 syntetycznych raportach 14 ma zgodny identyfikator, 12 odnotowaną lokalizację, 10 oba pola. Oba: 55,6%; co najmniej jedno: 16/18; żadnego: 2/18. To zakres kompletności kart, nie dowód prawidłowego pobrania ani trafności wyniku. Nie przetwarzamy realnych danych, nie podejmujemy prób zabiegowych i nie ustalamy kwalifikacji. Dotychczasowy H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. NICE. Lung cancer: diagnosis and management. NG122, Diagnosis and staging [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/ng122/chapter/Diagnosis-and-staging
@@ -111,5 +130,8 @@ W 16 modelowych raportach 12 zawiera ocenę adekwatności do oceny morfologiczne
 6. ATS/JRS/ALAT. Diagnosis of Hypersensitivity Pneumonitis in Adults: An Official Clinical Practice Guideline. 2020. https://pubmed.ncbi.nlm.nih.gov/32706311/
 
 7. CAP. [Collection and Handling of Thoracic Small Biopsy and Cytology Specimens for Ancillary Studies](https://www.cap.org/cap-guidelines/collection-and-handling-of-thoracic-small-biopsy-and-cytology-specimens-for-ancillary-studies/), 2020, ponowne potwierdzenie luty 2026; [zestawienie zaleceń, nr 12](https://documents.cap.org/documents/thoracic-summary-recommendations-1.pdf#page=2), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+8. CAP/NSH. [Practical Guide to Specimen Handling in Surgical Pathology, wersja 12.0, s. 4](https://www.cap.org/wp-content/uploads/documents/Practical_Guide_to_Specimen_Handling_in_Surgical_Pathology_2025.pdf?download=true#page=5), EN, marzec 2025.
+9. CAP. [Uniform Labeling of Blocks and Slides in Surgical Pathology](https://www.cap.org/cap-guidelines/uniform-labeling-of-blocks-and-slides-in-surgical-pathology/), EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów, bez kopiowania formularzy.
 
 **Status:** materiał do recenzji klinicznej i próby importu Moodle, nie stanowi protokołu zabiegowego.
