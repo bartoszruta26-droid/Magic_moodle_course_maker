@@ -121,6 +121,25 @@ Po dwa punkty za kartę i cztery za uzasadnienie różnicy między przesiewem, r
 
 [9]: https://integration.asrm.org/practice-guidance/practice-committee-documents/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-and-management-of-polycystic-ovary-syndrome
 
+## 10. Pracownia F. Obciążenie związane z cukrzycą a odrębna ocena zdrowia psychicznego
+
+[Wspólny raport ADA/EASD z 2026 r. dotyczący dorosłych z cukrzycą typu 1][10] wskazuje potrzebę uwzględniania dobrostanu, obciążenia związanego z codziennym zarządzaniem cukrzycą, lęku przed hipoglikemią, objawów depresyjnych i stresu społecznego. Nie ustala jednego zestawu narzędzi przesiewowych odpowiedniego dla wszystkich krajów. [Podsumowanie zmian ADA Standards of Care 2027][11] opisuje odrębne zalecenia dotyczące przesiewu lęku i depresji, z potrzebą dalszej oceny diagnostycznej po dodatnim wyniku. Nie utożsamiamy obciążenia życiem z chorobą przewlekłą z rozpoznaniem depresji, choć te trudności mogą współwystępować. Wynik glikemii nie jest samodzielnym pomiarem dobrostanu ani moralną oceną osoby.
+
+### Stacja F1. Rozróżnienie czterech źródeł informacji
+
+W modelowych kartach rozdzielamy zgłaszaną trudność w codziennej organizacji leczenia, zgłaszane obawy, udokumentowany wynik przesiewu i informację o dalszej profesjonalnej ocenie. Każdy zapis ma odrębną datę i źródło. Zadanie nie obejmuje wykonywania kwestionariuszy na kursantach, analizy rzeczywistych danych o glikemii, udzielania porad terapeutycznych ani zmiany leków. Przykładowy neutralny przekaz: „W modelowym opisie osoba odczuwa obciążenie codziennymi zadaniami; nie znamy wyniku dalszej oceny. Potrzebne jest wysłuchanie i ustalenie możliwości wsparcia przez właściwy zespół”.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| ZP13 | Obciążenie codziennymi zadaniami nazwano rozpoznaną depresją. | Rozdzielić zgłaszaną trudność i rozpoznanie. |
+| ZP14 | Dodatni przesiew lęku zapisano jako wynik pełnej oceny. | Ustalić zakres badania i potrzebę właściwej konsultacji. |
+| ZP15 | Wynik glikemii utożsamiono z oceną motywacji. | Nie oceniać wartości człowieka na podstawie parametru. |
+| ZP16 | Trudność w uzyskaniu wsparcia pominięto, skupiając się na laboratorium. | Zachować kontekst społeczny i potrzeby osoby. |
+| ZP17 | W modelu osoba obawia się zdarzeń hipoglikemicznych. | Odnotować konkretną obawę, nie ustalać leczenia. |
+| ZP18 | Fikcyjna karta zawiera bezpośrednie zagrożenie zdrowia lub życia. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za wskazanie granic wnioskowania oraz właściwej roli. H5P pozostaje powiązany z warsztatem, bez zmian.
+
 ## Bibliografia
 
 1. NICE. *Thyroid disease: assessment and management*, NG145. [Zalecenia](https://www.nice.org.uk/guidance/ng145/chapter/recommendations).
@@ -134,5 +153,10 @@ Po dwa punkty za kartę i cztery za uzasadnienie różnicy między przesiewem, r
 8. ESE, Endocrine Society. [Glucocorticoid-induced adrenal insufficiency][8], 2024, EN. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 9. ASRM. [Recommendations from the 2023 International Evidence-based Guideline for PCOS][9], pkt 2.2 i 2.5, EN, odczyt 28.12.2026.
+
+10. ADA/EASD. [The Management of Type 1 Diabetes in Adults, updated consensus 2026][10], EN.
+11. ADA. [Summary of Revisions: Standards of Care in Diabetes—2027][11], EN.
+[10]: https://doi.org/10.2337/dci26-0122
+[11]: https://diabetesjournals.org/care/article-split/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes
 
 Źródła sprawdzono 24–28.12.2026. Niezależna recenzja endokrynologiczna i psychiatryczna oraz import Moodle pozostają do wykonania.
