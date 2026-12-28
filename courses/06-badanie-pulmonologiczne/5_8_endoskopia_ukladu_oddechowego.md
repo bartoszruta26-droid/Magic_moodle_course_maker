@@ -120,6 +120,25 @@ W pracowni wykorzystujemy wyłącznie papierowe etykiety z fikcyjnymi symbolami 
 
 W 18 syntetycznych raportach 14 ma zgodny identyfikator, 12 odnotowaną lokalizację, 10 oba pola. Oba: 55,6%; co najmniej jedno: 16/18; żadnego: 2/18. To zakres kompletności kart, nie dowód prawidłowego pobrania ani trafności wyniku. Nie przetwarzamy realnych danych, nie podejmujemy prób zabiegowych i nie ustalamy kwalifikacji. Dotychczasowy H5P pozostaje powiązany.
 
+## 11. Stacja H – ujemny opis próbki a wynik całej oceny
+
+NICE NG122 [1,10] opisuje ocenę węzłów chłonnych w określonym kontekście podejrzenia raka płuca. Wytyczna uwzględnia możliwość dalszej specjalistycznej oceny przy ujemnym EBUS-TBNA lub EUS-FNA i utrzymującym się wysokim podejrzeniu, gdy stan węzłów ma znaczenie dla postępowania. Nie jest to wskazanie do samodzielnego zlecenia kolejnej procedury. W ćwiczeniu odróżniamy wynik konkretnej próbki od wniosku dotyczącego całej anatomii i całego procesu diagnostycznego.
+
+Szablon CAP dotyczący raportowania biomarkerów w niedrobnokomórkowym raku płuca [11] rozpatruje m.in. adekwatność materiału, jego opis oraz informację o wyniku w powiązaniu z badaniem. Odczytujemy go jako przykład dokumentacji, nie listę badań obowiązujących w Polsce. Jeśli analiza dodatkowa odbywa się w innym laboratorium, jej raport nadal wymaga prawidłowego powiązania z materiałem. Odmienny status dwóch badań nie powinien być zastępowany jednym zbiorczym stwierdzeniem.
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| BE13 | Ujemny opis jednej próbki przedstawiono jako wykluczenie zajęcia wszystkich węzłów. | Ograniczyć opis do zakresu raportu; przekazać pytanie właściwemu zespołowi. |
+| BE14 | W modelu istnieje utrzymujące się podejrzenie mimo wyniku ujemnego. | Zachować rozbieżność; nie rozstrzygać dalszej procedury. |
+| BE15 | Raport biomarkera określono jako ujemny, chociaż analiza nie została wykonana. | Rozróżnić brak wyniku od wyniku ujemnego. |
+| BE16 | Dodatkowy raport pochodzi z laboratorium referencyjnego, brak jednoznacznego powiązania. | Oznaczyć brak identyfikacji i skierować do kompetentnego zespołu. |
+| BE17 | Dwa wyniki opisano wspólnym statusem mimo odmiennej adekwatności materiału. | Zachować status każdego badania. |
+| BE18 | Fikcyjna karta dotyczy nagłego ciężkiego pogorszenia po badaniu. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+## 12. Stacja I – zakres wyniku i rachunek
+
+W 20 syntetycznych raportach 15 odnotowuje dokładny zakres próbki, 12 odrębny status badania dodatkowego, dziewięć oba. Oba: 45%; tylko zakres: 6; tylko status: 3; brak obu: 2. To miara kompletności opisu, nie czułości diagnostyki. Uczestnik formułuje pytanie o brakujący wynik oraz odróżnia status próbki od decyzji zespołu. Nie wykonuje badań, nie pobiera materiału i nie kwalifikuje do leczenia. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. NICE. Lung cancer: diagnosis and management. NG122, Diagnosis and staging [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/ng122/chapter/Diagnosis-and-staging
@@ -133,5 +152,8 @@ W 18 syntetycznych raportach 14 ma zgodny identyfikator, 12 odnotowaną lokaliza
 
 8. CAP/NSH. [Practical Guide to Specimen Handling in Surgical Pathology, wersja 12.0, s. 4](https://www.cap.org/wp-content/uploads/documents/Practical_Guide_to_Specimen_Handling_in_Surgical_Pathology_2025.pdf?download=true#page=5), EN, marzec 2025.
 9. CAP. [Uniform Labeling of Blocks and Slides in Surgical Pathology](https://www.cap.org/cap-guidelines/uniform-labeling-of-blocks-and-slides-in-surgical-pathology/), EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów, bez kopiowania formularzy.
+
+10. NICE. [NG122, Diagnosis and staging, s. 12 PDF](https://www.nice.org.uk/guidance/ng122/resources/lung-cancer-diagnosis-and-management-pdf-66141655526869#page=12), EN, odczyt 28.12.2026, zakres interpretacji ujemnego wyniku.
+11. CAP. [Lung Biomarker Reporting Template 2.0.1.0, s. 2](https://documents.cap.org/protocols/Lung.Bmk_2.0.1.0.REL_CAPCP_R.pdf#page=2), EN; przykład struktury opisu, nie zalecenie doboru badań. Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentu, formularza lub procedury.
 
 **Status:** materiał do recenzji klinicznej i próby importu Moodle, nie stanowi protokołu zabiegowego.
