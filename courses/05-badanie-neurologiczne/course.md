@@ -521,6 +521,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Objawy alarmowe w ostrym zespole przedsionkowym
 
 ### 6.8. Różnicowanie ataksji
+- [Rozdział i pracownia chronologii](6_8_roznicowanie_ataksji.md) · [H5P do pilotażu](h5p/06_08_cztery_pola_chronologii_ataksji.h5p)
 - Ataksja móżdżkowa
 - Ataksja czuciowa
 - Ataksja przedsionkowa

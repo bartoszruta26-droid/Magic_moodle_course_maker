@@ -959,18 +959,20 @@ Osoba badająca / kwalifikacje:
 
 ---
 
-## 21. Stacje OSCE
+## 21. Stacje OSCE — analiza fikcyjnej dokumentacji
+
+W ramach kursu stacje dotyczą syntetycznych zapisów i opisów wyników kompetentnego klinicysty. Nie wykonujemy żadnej próby klinicznej, nie prowokujemy objawów, nie oceniamy chodu, czucia lub ruchu uczestników i nie ustalamy rozpoznania.
 
 ### Stacja 1. Różnicowanie ataksji czuciowej i móżdżkowej
 
 **Cel:** rozpoznanie dominującego mechanizmu na podstawie badania.
 
-**Zadanie:** zbadaj czucie wibracji i ułożenia, wykonaj próbę palec–nos, obserwuj chód oraz zależność stabilności od kontroli wzrokowej.
+**Zadanie:** odczytaj fikcyjny raport zawierający wyniki opisane przez specjalistę; oddziel metrykę, źródło, zakres i ograniczenia.
 
 **Oceniane elementy:**
-- prawidłowa instrukcja;
-- bezpieczna asekuracja;
-- poprawne wykonanie prób;
+- rozpoznanie zakresu fikcyjnego raportu;
+- odróżnienie wyników od braków informacji;
+- wskazanie ograniczeń porównywania zapisów;
 - rozpoznanie deficytu propriocepcji;
 - opis wpływu wzroku;
 - ostrożna interpretacja i uwzględnienie mechanizmu mieszanego.
@@ -979,7 +981,7 @@ Osoba badająca / kwalifikacje:
 
 **Cel:** rozpoznanie fenotypu przedsionkowego i wskazanie ograniczeń badania przyłóżkowego.
 
-**Zadanie:** przeprowadź ukierunkowany wywiad, oceń objawy podczas ruchów głowy i dobierz dalszą ocenę.
+**Zadanie:** przeanalizuj fikcyjny wyciąg z wywiadu i opis specjalisty, bez wykonywania prób i bez doboru badań na osobie.
 
 **Oceniane elementy:**
 - pytania o oscylopsję i ciemność;
@@ -992,7 +994,7 @@ Osoba badająca / kwalifikacje:
 
 **Cel:** rozpoznanie czerwonych flag i przerwanie badania planowego.
 
-**Zadanie:** pacjent ma nagły początek niestabilności, dyzartrię i diplopię. Określ dalsze postępowanie.
+**Zadanie:** fikcyjna karta opisuje nagły początek niestabilności, dyzartrię i diplopię. Wskaż potrzebę pilnej pomocy bez opóźniania jej próbami.
 
 **Oceniane elementy:**
 - natychmiastowe rozpoznanie podejrzenia udaru tylnego krążenia;
@@ -1005,7 +1007,7 @@ Osoba badająca / kwalifikacje:
 
 **Cel:** sformułowanie hipotezy wieloukładowej i planu diagnostycznego.
 
-**Zadanie:** pacjent ma dysmetrię, zaburzenie czucia ułożenia, arefleksję i oscylopsję.
+**Zadanie:** fikcyjny raport specjalisty zawiera wzmianki o dysmetrii, zaburzeniu czucia ułożenia, arefleksji i oscylopsji. Zachowaj źródło i ograniczenia.
 
 **Oceniane elementy:**
 - rozpoznanie co najmniej dwóch mechanizmów;
@@ -1184,3 +1186,22 @@ Poniższe źródła obejmują wytyczne, konsensusy, przeglądy kliniczne, publik
 7. W przypadku niepewności diagnostycznej należy jasno zapisać, czego nie udało się ocenić i jakie badanie może rozstrzygnąć wątpliwość.
 
 **Standard profesjonalnego badania:** precyzyjny opis objawów, ostrożna lokalizacja, właściwa ocena pilności, poszanowanie godności pacjenta i gotowość do aktualizacji hipotezy po uzyskaniu nowych danych.
+
+## 28. Pracownia dokumentacyjna: dynamika niestabilności i zakres pilnego przekazania
+
+W aktualnych zaleceniach NICE NG127, sekcja 1.4 [19], odrębnie potraktowano nagły początek niestabilności chodu, szybkie pogarszanie się w ciągu dni lub tygodni i stopniową progresję. W zaleceniu 1.4.2 szybka progresja uzasadnia skierowanie do oceny neurologicznej w brytyjskiej ścieżce podejrzenia nowotworu. Nazwa ścieżki nie jest rozpoznaniem nowotworu ani stwierdzeniem określonej etiologii. Zalecenie 1.4.1 odsyła przy nagłym początku do wytycznych udarowych. W stopniowej progresji również potrzebna jest właściwa ocena neurologiczna; nie należy uznawać jej automatycznie za fizjologiczne starzenie. Jest to wytyczna dla dorosłych z brytyjskiego systemu opieki, a przebieg organizacyjny w Polsce ustala właściwy zespół zgodnie z lokalnymi zasadami.
+
+Uczestnik otrzymuje gotowe dokumenty fikcyjne. W każdej karcie odróżnia czas, gdy osoba ostatnio funkcjonowała według wcześniejszego stanu, czas zauważenia zmiany i okres progresji, jeżeli są znane. Nie wyprowadza czasu początku z daty konsultacji i nie tworzy brakującego wyniku. Nie wykonuje prób chodu, równowagi, czucia ani ruchu gałek ocznych. W realnym nagłym zagrożeniu natychmiast uzyskuje pomoc 112/999, nie oczekuje na ukończenie tabeli.
+
+| Karta | Modelowy zapis | Kierunek rozwiązania |
+|---|---|---|
+| AT1 | Osoba zgłasza nową nagłą niestabilność na tle przewlekłego problemu. | Rozdzielić epizody; pilna pomoc bez przypisywania do starego rozpoznania. |
+| AT2 | W opisie szybka progresja na przestrzeni kilku dni. | Zachować dynamikę i konieczność pilnego przekazania do właściwej oceny. |
+| AT3 | Ścieżkę podejrzenia nowotworu uznano za potwierdzone rozpoznanie. | Rozdzielić organizację diagnostyki od jej wyniku. |
+| AT4 | Wcześniejszy stan jest nieznany, wpisano więc brak zmiany. | Pozostawić nieustalone pole. |
+| AT5 | Zgłoszenie ma datę dzisiejszą, osoba opisuje dłuższą historię. | Oddzielić czas zgłoszenia i relację o przebiegu. |
+| AT6 | Fikcyjna karta opisuje stopniową zmianę funkcji, ale brak dalszej oceny. | Nie sprowadzać do wieku, wskazać potrzebę profesjonalnej oceny. |
+
+W 15 umownych kartach 12 określa chronologię, 10 źródło, osiem oba: 8/15 = 53,3%; co najmniej jedno 14/15; żadnego 1/15. To miara kompletności zapisu, nie ryzyka nowotworu, udaru ani trafności lokalizacji. [H5P: cztery pola chronologii ataksji](h5p/06_08_cztery_pola_chronologii_ataksji.h5p) — numerowana plansza z hotspotami, cztery wybierane obrazy, autorski GIF 3,2 s i trzy pytania; abstrakcyjna infografika, alternatywa tekstowa: tabela AT1–AT6. Pakiet content-only, renderowanie i import otwarte.
+
+19. NICE. [NG127, §1.4, s. 15](https://www.nice.org.uk/guidance/ng127/resources/suspected-neurological-conditions-recognition-and-referral-pdf-66141663923653#page=15), EN; [pełne zalecenia dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Niezależna recenzja neurologiczna i test Moodle otwarte.
