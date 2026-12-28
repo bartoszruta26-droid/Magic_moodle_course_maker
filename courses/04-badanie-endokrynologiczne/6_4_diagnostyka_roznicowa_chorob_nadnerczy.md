@@ -1228,6 +1228,23 @@ Najważniejszą kompetencją jest nie tylko znajomość testów, lecz także umi
 
 ---
 
+### 24.1. Pracownia porównawcza: metoda, jednostka i corrigendum
+
+W zaleceniu 3 wytycznej Endocrine Society z 2025 r. [1] zwrócono uwagę na sposób oznaczenia aldosteronu, rodzaj pomiaru reniny i znaczenie lokalnych wartości interpretacyjnych. Próg nie ma takiej samej charakterystyki dla wszystkich metod, a wpływ czynników zakłócających i prawdopodobieństwo przed badaniem wymagają oceny specjalisty. W opublikowanym sprostowaniu z 29.08.2025 [11] skorygowano rycinę 1: jednostką stężenia reniny (DRC) ma być mU/L, a nie mU/mL. Poprawiono też zapis litery L w jednostce aktywności reniny. W jednej z odrębnych wersji PDF na stronie towarzystwa można nadal spotkać wcześniejszy zapis; w przypadku rozbieżności należy wrócić do poprawionego artykułu i sprostowania. W warsztacie nie obliczamy progów klinicznych. Różnica między mU/L i mU/mL to czynnik 1000 w zapisie tego samego stężenia, nie powód do samodzielnego przeklasyfikowania wyniku.
+
+Brown i wsp. [12] porównali aldosteron uzyskiwany metodą immunologiczną i LC-MS/MS w określonych warunkach badania osób bez nadciśnienia. Mediany wynosiły odpowiednio 19,6 i 10,5 ng/dL; autorzy raportowali średnią różnicę 37,2%. Różnica median wynosi 9,1 ng/dL, co odpowiada około 46,4% pierwszej mediany. Nie jest to ta sama statystyka co średnia różnica podana przez autorów. Nie stanowi uniwersalnego przelicznika metod ani progu interpretacji indywidualnego wyniku.
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| MN1 | Wydruk ryciny 1 używa mU/mL, opis poprawionego artykułu mU/L. | Sprawdzić corrigendum, oznaczyć wersję źródła. |
+| MN2 | Dwie metryki oznaczenia reniny opisano jako zamienne. | Rozróżnić aktywność i stężenie; nie przenosić wartości. |
+| MN3 | Raport aldosteronu nie określa metody. | Oznaczyć brak i zwrócić się do właściwego laboratorium. |
+| MN4 | Różnicę median nazwano średnią różnicą par. | Rozdzielić statystyki; nie tworzyć przelicznika klinicznego. |
+| MN5 | Dane badania osób bez nadciśnienia uogólniono na wszystkie przypadki PA. | Zachować kontekst populacji. |
+| MN6 | W scenariuszu nagłe ciężkie pogorszenie przed weryfikacją raportu. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+Druga stacja: uczestnik opisuje dwa fikcyjne raporty, zachowując metrykę, datę, wersję i nieustalone pola. Nie wykonuje pobrań, testów dynamicznych, korekty leków ani kwalifikacji do leczenia. Oceniana jest zgodność rachunku i rozumienie granic. [H5P: cztery pola metryki reniny](h5p/06_04_cztery_pola_metryki_reniny.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, autorski GIF 3,2 s i trzy zadania z wyjaśnieniami. Wspólny abstrakcyjny schemat graficzny, opisy dla tematu; alternatywa tabela MN1–MN6, pakiet content-only, renderowanie i import otwarte. Uzupełnienie do niezależnego przeglądu klinicznego.
+
 ## 25. Bibliografia i wiarygodne źródła
 
 Poniższe źródła stanowią podstawę dydaktyczną. Przed zastosowaniem zaleceń w praktyce należy sprawdzić aktualizacje, lokalne procedury, zakres rejestracji testów i metody laboratorium.
@@ -1243,9 +1260,12 @@ Poniższe źródła stanowią podstawę dydaktyczną. Przed zastosowaniem zalece
 9. Society for Endocrinology. **Adrenal crisis – emergency guidance.** https://www.endocrinology.org/clinical-practice/clinical-guidance/adrenal-crisis/
 10. Lee J. i wsp. **Consensus on the diagnosis of Cushing’s disease: a collaborative statement from the Korean Endocrine Society and Japan Endocrine Society.** Endocrine Journal, 2026;73(2):355–366. DOI: https://doi.org/10.1507/endocrj.EJ25-0492
 
+11. Correction to: Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline. JCEM. 2025;110(11):e3933–e3934. [doi:10.1210/clinem/dgaf472](https://doi.org/10.1210/clinem/dgaf472), EN, publikacja 29.08.2025. Odsyłacz bez reprodukcji ryciny.
+12. Brown JM, Auchus RJ, Honzel B, Luther JM, Yozamp N, Vaidya A. Recalibrating Interpretations of Aldosterone Assays Across the Physiologic Range. J Endocr Soc. 2022;6(6):bvac049. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35475027/), EN, abstrakt. Odczyt 28.12.2026.
+
 ### Materiały źródłowe online
 
-- Endocrine Society – Primary Aldosteronism guideline: https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism
+- Endocrine Society – Primary Aldosteronism guideline (2025): https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2 (starsza strona z zaleceniami 2016 nie zastępuje nowej wersji).
 - Endocrine Society – Primary Adrenal Insufficiency guideline: https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency
 - Endocrine Society – Congenital Adrenal Hyperplasia guideline: https://www.endocrine.org/clinical-practice-guidelines/congenital-adrenal-hyperplasia-guideline-resources
 - European Society of Endocrinology – adrenal incidentaloma guideline: https://academic.oup.com/ejendo/article/189/1/G1/7198474
