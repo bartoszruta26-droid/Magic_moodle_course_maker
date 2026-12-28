@@ -1165,6 +1165,30 @@ D. Rozpoczynać leczenie hormonalne bez potwierdzenia rozpoznania.
 13. Bezpieczeństwo wymaga unikania nieuzasadnionego leczenia hormonalnego i samodzielnego odstawiania leków.
 14. Język komunikacji powinien być neutralny, empatyczny i wolny od stygmatyzacji.
 
+## 23. Pracownia: BMI, cechy metaboliczne i klasyfikacja cukrzycy
+
+W aktualizacji [ADA Standards of Care 2027, rozdział 2][10] wskazano nakładanie się cech klinicznych różnych typów cukrzycy. Nadwaga lub otyłość nie wykluczają cukrzycy typu 1, podobnie jak brak rodzinnej historii choroby. Nowe wydanie (opublikowane w grudniu 2026) uzupełnia również klasyfikację o zagadnienie cukrzycy związanej z niedożywieniem. Aktualizacja [Summary of Revisions][11] omawia to rozróżnienie i zmiany w grafice dotyczącej klasyfikacji typu 1. Nie stosujemy schematów do rozpoznawania rzeczywistych osób; chodzi o ograniczenie wniosków z pojedynczego wskaźnika. W dokumentacji należy odróżniać opis BMI, udokumentowaną historię glikemii i rozpoznanie etiologiczne ustalone przez właściwy zespół.
+
+| Pole | Modelowy zakres zapisu |
+|---|---|
+| Metryka | Data, jednostka, kontekst i właściwy rodzaj wskaźnika |
+| Historia | Źródło relacji, chronologia i nieustalone elementy |
+| Rozpoznanie | Potwierdzony dokument, nie domysł na podstawie wyglądu |
+| Granice | Brak danych, różnice metod i potrzeba właściwej oceny |
+
+### Sześć kart z rozwiązaniami
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| OT1 | Podwyższone BMI uznano za dowód określonego typu cukrzycy. | Rozdzielić wskaźnik antropometryczny i klasyfikację etiologiczną. |
+| OT2 | Brak rodzinnej historii choroby potraktowano jako wykluczenie typu 1. | Zachować ograniczenie informacji; nie wykluczać choroby na tej podstawie. |
+| OT3 | Dwa przypadki z podobną masą ciała opisano jako identyczny mechanizm metaboliczny. | Zachować odrębne historie, brak pewności i kompetentną ocenę. |
+| OT4 | W raporcie nie podano warunków pomiaru glikemii. | Oznaczyć brak; nie dokonywać automatycznej klasyfikacji. |
+| OT5 | Jedno odchylenie hormonalne uznano za przyczynę wszystkich problemów. | Rozróżnić wynik, możliwy mechanizm i ustalenie kliniczne. |
+| OT6 | Fikcyjna karta przedstawia nagłe ciężkie pogorszenie przed planową konsultacją. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za wskazanie ograniczeń oraz zachowanie neutralnego języka. Nie dobieramy terapii, badań i dawek, nie wykonujemy pomiarów. [H5P: cztery pola oceny otyłości i glikemii](h5p/04_09_cztery_pola_otylosci.h5p) — cztery hotspoty, cztery obrazy do samodzielnego przewijania, autorski GIF 3,2 s bez zapętlenia i trzy pytania decyzyjne. Tabela stanowi alternatywę tekstową. Pakiet content-only, zależności w manifeście, recenzja kliniczna i odtwarzanie Moodle otwarte.
+
 ## Piśmiennictwo
 
 1. Pasquali R, Casanueva FF, Haluzik M, van Hulsteijn LT, Ledoux S, Monteiro MP, Salvador J, Santini F, Toplak H, Dekkers OM. European Society of Endocrinology Clinical Practice Guideline: Endocrine work-up in obesity. *European Journal of Endocrinology*. 2020;182(1):G1–G32. doi: [10.1530/EJE-19-0893](https://doi.org/10.1530/EJE-19-0893). Pełny tekst: [Oxford Academic](https://academic.oup.com/ejendo/article/182/1/G1/6653910).
@@ -1176,5 +1200,11 @@ D. Rozpoczynać leczenie hormonalne bez potwierdzenia rozpoznania.
 7. Wilding JPH. Endocrine testing in obesity. *European Journal of Endocrinology*. 2020;182(4):C13–C15. doi: [10.1530/EJE-20-0099](https://doi.org/10.1530/EJE-20-0099).
 8. Welling MS, Mohseni M, Meeusen REH, de Groot CJ, Boon MR, Kleinendorst L, Visser JA, van Haelst MM, van den Akker ELT, van Rossum EFC. Clinical phenotypes of adults with monogenic and syndromic genetic obesity. *Obesity*. 2024;32(7):1257–1267. doi: [10.1002/oby.24047](https://doi.org/10.1002/oby.24047).
 9. Bąk-Sosnowska M, Białkowska M, Bogdański P, Chomiuk T, Dobrowolski P, Gałązka-Sobotka M, Holecki M, Jankowska-Zduńczyk A, Jarosińska A, Jezierska M, Kamiński P, Kłoda K, Kręgielska-Narożna M, Kuryłowicz A, Lech M, Major P, Mamcarz A, Mastalerz-Migas A, Matyjaszek-Matuszek B, Ostrowska L, Piwońska-Solska B, Płaczkiewicz-Jankowska E, Prejbisz A, Stachowska E, Stelmach-Mardas M, Szeliga J, Szulińska M, Tarnowski W, Tomasiewicz K, Tomasik T, Tomiak E, Walczak M, Wyleżoł M, Żak-Gołąb A. Zalecenia kliniczne dotyczące postępowania u chorych na otyłość 2024. Stanowisko Polskiego Towarzystwa Leczenia Otyłości. *Medycyna Praktyczna*. 2024;wydanie specjalne 1:1–116. Dostęp: [repozytorium Uniwersytetu Jagiellońskiego](https://ruj.uj.edu.pl/handle/item/454537) oraz [PDF zaleceń PTLO](https://certyfikacja.ptlo.org.pl/resources/data/forms/aktualnosci/258/ws_ptlo_otylosc_2024_final.pdf).
+
+10. American Diabetes Association Professional Practice Committee for Diabetes. [2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027][10]. Diabetes Care. 2027;50(Suppl 1):S27–S52. DOI: 10.2337/dc27-S002. Wydanie aktualizuje poz. 4.
+11. ADA. [Summary of Revisions: Standards of Care in Diabetes—2027][11], EN.
+[10]: https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes
+[11]: https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes
+Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 **Uwaga redakcyjna:** progi diagnostyczne i zakresy referencyjne należy każdorazowo weryfikować w aktualnych wytycznych, dokumentacji metody laboratoryjnej i lokalnych procedurach. W razie rozbieżności pierwszeństwo ma aktualna, właściwa dla danej populacji rekomendacja kliniczna oraz indywidualna ocena specjalisty.
