@@ -46,6 +46,12 @@ Zapewnienie informacji w formie dostępnej nie jest tym samym co sprawdzenie jej
 
 WHO rozróżnia ciągłość informacyjną, relacyjną i zarządzania opieką. Pierwsza oznacza dostęp właściwych osób do potrzebnych, aktualnych danych, druga trwałą relację sprzyjającą zaufaniu, trzecia spójność kolejnych działań. Wymiary nie są równoważne: wspólny dokument nie gwarantuje spójnego planu; ta sama osoba prowadząca nie gwarantuje aktualności danych. [WHO: Continuity and coordination of care][6] to ramy organizacyjne, nie indywidualny protokół diagnostyczny. W modelu sprawdzamy odpowiedzialną rolę, przekaz informacji i potwierdzenie kolejnego kroku. Nie oznacza to nieograniczonego udostępniania historii zdrowia. W nagłym realnym zagrożeniu pomoc ma pierwszeństwo przed uzupełnianiem kart.
 
+## J. Uzgodniony plan a odpowiedzialność i dostęp do pomocy
+
+NICE NG56, zalecenie 1.5.2, wskazuje na potrzebę uzgodnienia z osobą indywidualnego planu uwzględniającego cele, odpowiedzialność za koordynację, sposób przekazania informacji między zaangażowanymi usługami oraz termin kontroli i dostęp do pilnej pomocy. W podejściu holistycznym dokumentacja powinna odpowiadać na pytanie o to, **kto, co i kiedy** ma sprawdzić, nie tylko wymieniać oddzielne obszary chorób. Uzgodniony plan nie jest tożsamy z listą zleceń, a zapis odpowiedzialnej roli nie dowodzi wykonania zadania. Preferencja osoby nie jest samodzielną decyzją medyczną, lecz istotną częścią wspólnego procesu. Przy rozbieżności w planie należy wskazać właściwą rolę do wyjaśnienia, nie zmieniać zaleceń we własnym zakresie.
+
+Zalecenia NICE opisują system opieki w Wielkiej Brytanii; nie zastępują polskich norm ani indywidualnych kompetencji. W pracowni analizujemy fikcyjne modele planów, bez udostępniania historii zdrowia uczestników i bez rozwiązywania rzeczywistych problemów terapeutycznych.
+
 ## Źródła
 
 1. WHO. [Integrated people-centred care][1], EN.
@@ -63,5 +69,7 @@ WHO rozróżnia ciągłość informacyjną, relacyjną i zarządzania opieką. P
 
 6. WHO. [Continuity and coordination of care: practice brief][6], EN, s. 11 i 20.
 [6]: https://iris.who.int/bitstream/handle/10665/274628/9789241514033-eng.pdf?sequence=1
+
+7. NICE. [NG56, Multimorbidity: clinical assessment and management](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations), zalecenie 1.5.2 dotyczące indywidualnego planu, EN.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna otwarta.

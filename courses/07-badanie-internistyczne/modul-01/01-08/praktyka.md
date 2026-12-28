@@ -68,3 +68,16 @@ W modelowych 14 kartach 10 wskazuje konkretną potrzebę, 8 zawiera potwierdzon�
 | HP24 | W modelu stwierdzono nagłe poważne zagrożenie. | W sytuacji rzeczywistej natychmiast wezwać właściwą pomoc 112/999. |
 
 **Obliczenie.** W 16 modelowych przejściach między placówkami 12 ma aktualną informację, dziewięć potwierdzoną odpowiedzialność, siedem oba warunki. Oba: 43,75%; co najmniej jedno: 14/16=87,5%. Dwa nie spełniają żadnego. To audyt dokumentacji, nie miara wyników leczenia; brak pola nie oznacza, że działanie rzeczywiście nie nastąpiło. Wskaż, jak zweryfikować status przy zachowaniu prywatności.
+
+## Stacja J–K. Uzgodnienie zakresu dalszej opieki
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| HP25 | Plan zawiera trzy osobne cele, nie wiadomo kto koordynuje. | Ustalić odpowiedzialną rolę u właściwego zespołu. |
+| HP26 | Zapis „kontrola później” nie wskazuje warunku ani terminu. | Oznaczyć brak ustalenia, nie tworzyć terminu samodzielnie. |
+| HP27 | Osoba zgłasza dodatkowe obciążenie dojazdami, którego nie uwzględniono. | Przekazać jej preferencje właściwemu zespołowi. |
+| HP28 | W modelu dwa dokumenty zawierają sprzeczne informacje. | Zachować wersje i poprosić odpowiedzialną osobę o wyjaśnienie. |
+| HP29 | Plan wysłano, brak potwierdzenia odbioru. | Rozdzielić wysłanie i odbiór oraz zrozumienie. |
+| HP30 | W scenariuszu nagłe ciężkie pogorszenie przed planową kontrolą. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+**Rachunek kontroli:** w 18 fikcyjnych planach 14 wskazuje odpowiedzialną rolę, 12 warunek kontroli, 10 oba pola. Oba: 55,6%; co najmniej jedno: 16/18 ≈ 88,9%. Dwa nie mają żadnego. To audyt planu, nie wskaźnik skuteczności opieki. Podaj dodatkowe informacje potrzebne do potwierdzenia, że uzgodniony krok faktycznie zrealizowano.

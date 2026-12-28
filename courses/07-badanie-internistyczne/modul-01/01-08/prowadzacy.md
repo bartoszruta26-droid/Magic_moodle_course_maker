@@ -7,3 +7,5 @@ Stacja D–E: po dwa punkty za HP7–12 i cztery za obliczenia oraz rozróżnien
 Stacja F–G: po dwa punkty za HP13–18 i cztery za obliczenia oraz rozróżnienie potrzeby, realizacji i zrozumienia. Nie wnioskować o zdolności decyzyjnej z dostępności formatu; nie zmieniać formalnych kryteriów kursu.
 
 Stacja H–I: po dwa punkty za HP19–24 i cztery za obliczenia oraz rozróżnienie ciągłości informacji, relacji i zarządzania. Modelowe karty nie zawierają realnych danych. Nie zmieniamy formalnego oceniania.
+
+Stacja J–K: po dwa punkty za HP25–30, cztery za obliczenia oraz rozróżnienie uzgodnionego planu od wykonania. Nie podejmować realnych decyzji terapeutycznych; oceniaj fikcyjne karty, nie zmieniaj kryteriów kursu.
