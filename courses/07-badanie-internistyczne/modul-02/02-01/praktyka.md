@@ -20,3 +20,20 @@ Na podstawie fikcyjnej wypowiedzi „Od kilku dni czuję się inaczej, trudniej 
 ## Stacja C. Kontrola jakości zapisu
 
 W 16 modelowych kartach 12 oddziela źródła, dziewięć opisuje chronologię, siedem oba. Oba kryteria spełnia 43,75%; co najmniej jedno 14/16 = 87,5%; dwie karty nie mają żadnego. To miara kompletności kart, nie skuteczności diagnozowania. Popraw jedną kartę na podstawie fikcyjnej informacji, zaznaczając niezweryfikowane twierdzenia.
+
+## Stacja D. Pierwsza i następna notatka
+
+Fikcyjna karta A opisuje zgłoszenie „trudna codzienna aktywność od kilku dni”. Karta B jest zapisem z kolejnej rozmowy: osoba opisuje zmianę od poprzedniego kontaktu i przytacza dodatkowy dokument. Zapisz osobno informację dostępną wcześniej oraz nową. Nie wykorzystuj późniejszego dokumentu do przypisywania wiedzy osobie prowadzącej pierwszą rozmowę.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| W7 | Wynik późniejszego dokumentu przepisano do pierwszego wywiadu bez daty. | Zachować chronologię i wersje. |
+| W8 | Brak odnotowanej odpowiedzi nazwano negatywnym wynikiem. | Oddzielić brak danych od ustalenia. |
+| W9 | Końcowy wynik nazwano dowodem bezbłędnego procesu. | Odrębnie ocenić dostępność informacji w kolejnych chwilach. |
+| W10 | Z różnicy relacji wyprowadzono osąd o osobie. | Rozpoznać różne źródła i zachować szacunek. |
+| W11 | W karcie brak osoby odpowiedzialnej za dalszy kontakt. | Wskazać nieuzgodnione pole. |
+| W12 | Fikcyjna historia opisuje ciężkie nagłe pogorszenie w trakcie rozmowy. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc 112/999. |
+
+## Stacja E. Rachunek kompletności i pytanie do zespołu
+
+W 12 modelowych parach notatek dziesięć odróżnia czas kontaktu, osiem podaje źródło, siedem oba pola. Oba: 58,3%; co najmniej jedno: 11/12; żadnego: 1/12. To miara kompletności zapisów, nie trafności rozpoznania. Uczestnik poprawia jedną parę zgodnie z jej fikcyjną metryką i formułuje pytanie do odpowiedzialnego zespołu, bez powoływania się na rzeczywiste dokumenty medyczne.

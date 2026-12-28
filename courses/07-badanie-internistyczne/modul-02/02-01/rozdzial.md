@@ -27,6 +27,18 @@ flowchart TD
 
 Opis alternatywny: historia pacjenta, uporządkowanie, sprawdzenie rozumienia, opis braków i przekazanie do właściwej oceny. Nie jest to algorytm rozpoznania.
 
+## Wywiad jako część przebiegu diagnostycznego
+
+AHRQ w przewodniku *Calibrate Dx* [3] proponuje ocenę procesu diagnostycznego z uwzględnieniem informacji dostępnych w danym momencie i późniejszego rozwoju sytuacji. Odróżnia pytania o proces (np. wywiad, dostępność informacji, dalszy kontakt) od pytań o wyniki. Późniejsze ustalenie rozpoznania nie oznacza automatycznie, że można je było ustalić podczas pierwszego spotkania; równocześnie poprawny wynik końcowy sam w sobie nie dowodzi rzetelnego zebrania historii. W dydaktyce taki model pomaga uniknąć oceny z perspektywy wiedzy uzyskanej później. Nie przeprowadzamy rzeczywistych audytów medycznych ani oceny pracy konkretnych klinicystów.
+
+| Pole | Pierwsza notatka | Następna notatka |
+|---|---|---|
+| Dostępne informacje | Relacja i jej źródło w chwili pierwszego kontaktu | Nowe źródło lub udokumentowane ustalenia |
+| Pytanie otwarte | Co pozostało niejasne? | Czy odpowiedź została już potwierdzona? |
+| Odpowiedzialność | Komu przekazano pytanie? | Czy ustalono dalszy kontakt? |
+
+W modelu nie zastępujemy pierwszej wersji późniejszym zapisem, lecz zachowujemy ślad zmiany. Dzięki temu osoba dokonująca przeglądu może odtworzyć stan wiedzy w obu chwilach. [Stacja D–E](praktyka.md#stacja-d-pierwsza-i-następna-notatka) służy ćwiczeniu tej różnicy, bez samodzielnego rozpoznawania przyczyn dolegliwości.
+
 ## Źródła
 
 1. AHRQ. [Toolkit for Engaging Patients To Improve Diagnostic Safety][1], EN; część dotycząca historii pacjenta.
@@ -34,5 +46,7 @@ Opis alternatywny: historia pacjenta, uporządkowanie, sprawdzenie rozumienia, o
 
 [1]: https://www.ahrq.gov/diagnostic-safety/tools/engaging-patients-improve.html
 [2]: https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429
+
+3. AHRQ. [Calibrate Dx, przewodnik, część przeglądu procesu diagnostycznego](https://www.ahrq.gov/sites/default/files/publications2/files/calibrate-dx-guide.pdf#page=23), EN, odczyt 28.12.2026. Odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 28.12.2026. Odsyłacze, nie reprodukcja materiałów. Dalsza rozbudowa do 2500–3500 słów.
