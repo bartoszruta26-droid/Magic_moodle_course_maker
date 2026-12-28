@@ -69,10 +69,36 @@ Przy zgłaszaniu reakcji istotne jest zachowanie właściwej wersji informacji. 
 
 W 16 modelowych kartach dziesięć zawiera datę i numer partii, osiem identyfikuje źródło składu, pięć ma obie informacje. Oba pola: 31,25%; co najmniej jedno: 13/16 = 81,25%. Trzy rekordy nie mają żadnego. Wynik opisuje kompletność dokumentacji, nie ryzyko uczulenia. Ocena: po dwa punkty za kartę i cztery za obliczenia oraz wskazanie ograniczenia. Pracujemy na syntetycznych tekstach etykiet, bez rzeczywistych produktów, degustacji, prób pokarmowych i zaleceń dietetycznych. Dotychczasowy H5P pozostaje powiązany.
 
+## 5. Stacja D. Dawne epizody, unikanie pokarmów i kontekst życia
+
+Ukierunkowany wywiad żywieniowy nie sprowadza się do listy jedzonych lub wykluczonych produktów. NICE CG116, §1.1.3, wskazuje potrzebę ustalenia u dzieci i młodzieży m.in. czasu pojawienia się i trwania objawów, okoliczności, wcześniejszych epizodów, historii żywienia oraz przyczyn unikania określonych pokarmów. Wytyczne EAACI dotyczące diagnostyki alergii pokarmowej IgE-zależnej podkreślają natomiast interpretowanie informacji o uczuleniu w powiązaniu z wywiadem klinicznym [3]. Nie utożsamiamy wyniku laboratoryjnego, podejrzenia osoby ani samej historii unikania produktu z rozpoznaniem alergii.
+
+| Modelowe pole | Dlaczego ma znaczenie |
+|---|---|
+| Chronologia epizodu | Rozróżnia czas kontaktu, początku i ustąpienia objawów. |
+| Historia dotychczasowego żywienia | Pozwala odróżnić zwyczaj żywieniowy od ograniczenia wynikającego z konkretnej informacji medycznej. |
+| Źródło ustaleń | Relacja dziecka, opiekuna i odrębny raport mogą obejmować różne okresy. |
+| Powód unikania | Preferencja, kultura, religia, obawa i udokumentowane zalecenie mają odmienne znaczenie. |
+
+Rozpatrujemy wyłącznie już opisane, fikcyjne zdarzenia. W żadnym przypadku nie inicjujemy ponownego kontaktu z pokarmem dla sprawdzenia powtarzalności, nie określamy dawki i nie proponujemy ograniczenia diety.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WŻ13 | Od początku do ustąpienia modelowych objawów minęły dwie godziny, zapisano tylko datę. | Zachować odrębne punkty czasowe. |
+| WŻ14 | Unikanie produktu z powodów religijnych nazwano alergią. | Ustalić rzeczywisty powód, bez wartościowania. |
+| WŻ15 | Wcześniejszy epizod był zgłoszony przez opiekuna, obecny przez dziecko. | Oznaczyć źródła i okresy. |
+| WŻ16 | Raport o uczuleniu utożsamiono z pewną reakcją kliniczną. | Zanotować ograniczenie i właściwą potrzebę specjalistycznej interpretacji. |
+| WŻ17 | Brak wcześniejszych epizodów nazwano dowodem bezpiecznego spożycia. | Brak danych nie jest podstawą do ekspozycji. |
+| WŻ18 | Karta opisuje ciężkie nagłe pogorszenie w trakcie rozmowy. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+**Ćwiczenie:** sporządź dwa odrębne wiersze z datą, źródłem i czasem trwania fikcyjnych epizodów oraz wskaż pytanie do alergologa. Nie przeprowadzamy rzeczywistych badań ani nie wprowadzamy zmian żywienia. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Food allergy in under 19s: assessment and diagnosis, CG116, §1.1.3](https://www.nice.org.uk/guidance/cg116/chapter/Recommendations), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji.
 
 2. Parlament Europejski i Rada. [Rozporządzenie (UE) 1169/2011, tekst skonsolidowany z 1.04.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A02011R1169-20250401), art. 9, 21, 44 i załącznik II, PL. Odczyt 28.12.2026; przed wykorzystaniem prawnym należy sprawdzić aktualną wersję. Odsyłacz do aktu bez reprodukcji dokumentu.
+
+3. EAACI. [New clinical guidelines for the diagnosis of immediate-type food allergies](https://eaaci.org/news/new-clinical-guidelines-for-the-diagnosis-of-immediate-type-food-allergies-are-launched/), 2023, EN; wytyczne doi:10.1111/all.15902. Odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 Cel rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna i pedagogiczna oraz import Moodle otwarte.
