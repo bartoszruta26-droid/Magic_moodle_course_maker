@@ -195,6 +195,23 @@ Rozdaj uczestnikom [Summa Theologiae I, q. 46, a. 2](https://www.newadvent.org/s
 
 Wybierz kartę T4 z H5P i po rozwiązaniu zapisz konkretną lokalizację w źródle. Następnie przeczytaj [Fides et ratio, nr 43–44](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) [3] i porównaj zadanie filozoficzne z motywem dialogu opisywanym przez Jana Pawła II. Nie wymagamy deklaracji wiary. Ocenie podlega wierność tekstowi i argumentacji. Oba źródła ponownie sprawdzono 26.12.2026.
 
+## 13. Warsztat IX: poznanie przyczyny a poznanie jej istoty
+
+W *Summa Theologiae*, I, q. 2, a. 2 [7], Tomasz odróżnia rozumowanie wychodzące od przyczyny (demonstratio propter quid) od argumentacji wychodzącej od skutków bardziej dostępnych poznaniu człowieka (demonstratio quia). Według jego własnego stanowiska możliwe jest filozoficzne argumentowanie za istnieniem Boga na podstawie skutków, bez pełnego poznania Bożej istoty. W rekonstrukcji należy rozdzielić pytanie o istnienie, pytanie o naturę oraz uzasadnienie przejścia od określonego skutku do jego przyczyny. Nie wolno przedstawiać tego rozróżnienia jako współczesnej reguły eksperymentalnej, która pozwala bez dodatkowych przesłanek wskazać każdą przyczynę na podstawie następstwa zdarzeń.
+
+Pracuj z [łacińskim tekstem Corpus Thomisticum](https://www.corpusthomisticum.org/sth1002.html) i [angielskim przekładem New Advent](https://www.newadvent.org/summa/1002.htm). Zlokalizuj odpowiedź na pytanie o możliwość dowodzenia istnienia Boga oraz odpowiedź na trzeci zarzut. Następnie zapisz osobno, co twierdzi autor o możliwości poznania istnienia i jakie ograniczenie wskazuje w odniesieniu do poznania istoty. Zamiast rozstrzygać prawdziwość całego systemu w kilku zdaniach, wskaż przesłankę wymagającą dalszej obrony.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| A1 | Z faktu, że nie znamy pełnej natury przyczyny, wyprowadzono brak jakiejkolwiek racji do jej rozważania. | Rozdziel pytanie o istnienie i o pełne poznanie natury. |
+| A2 | Przytoczono jeden zarzut jako stanowisko autora. | Wróć do właściwej odpowiedzi i rozróżnij części artykułu. |
+| A3 | Każde następstwo czasowe uznano za dowód określonej przyczyny. | Wskaż potrzebę odpowiedniej przesłanki wiążącej zjawiska. |
+| A4 | Argument filozoficzny przedstawiono jako pomiar laboratoryjny. | Odróżnij metodę uzasadnienia od danych empirycznych. |
+| A5 | Z ograniczonego wniosku wyprowadzono pełny opis istoty. | Zachowaj granicę rozumowania. |
+| A6 | Recenzent domaga się przyjęcia stanowiska autora jako warunku zaliczenia ćwiczenia. | Oceniaj poprawność rekonstrukcji, nie osobiste przekonanie. |
+
+W parach sformułuj jedną tezę zgodną z tekstem i jedno możliwe zastrzeżenie filozoficzne. Następnie wskaż zdanie, które stanowi twoją interpretację, a nie twierdzenie Tomasza. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabela stanowi dostępne uzupełnienie. Nie zmieniamy oceny ani wymagań kursowych.
+
 ## Bibliografia
 
 1. Thomas de Aquino. *Summa contra Gentiles*. Liber I, cap. 3–9. [Corpus Thomisticum, tekst łaciński](https://www.corpusthomisticum.org/scg1001.html).
@@ -205,4 +222,6 @@ Wybierz kartę T4 z H5P i po rozwiązaniu zapisz konkretną lokalizację w źró
 5. Thomas de Aquino. *Summa Theologiae*, I, q. 46, a. 2. [Corpus Thomisticum, LA](https://www.corpusthomisticum.org/sth1044.html); [New Advent, EN](https://www.newadvent.org/summa/1046.htm).
 6. Italian 15th Century. [Saint Thomas Aquinas](https://www.nga.gov/artworks/47241-saint-thomas-aquinas). NGA, media domeny publicznej.
 
-Źródła pierwotne sprawdzono 23 i 26 grudnia 2026 r. Warsztaty, dialog, karta i diagram stanowią autorskie materiały dydaktyczne. Tekst wymaga niezależnego przeglądu merytorycznego i kontroli wyświetlania w Moodle przed publikacją.
+7. Thomas de Aquino. *Summa Theologiae*, I, q. 2, a. 2, [Corpus Thomisticum, LA](https://www.corpusthomisticum.org/sth1002.html) oraz [New Advent, EN](https://www.newadvent.org/summa/1002.htm). Odczyt 28.12.2026, odsyłacze bez kopiowania tekstu.
+
+Źródła pierwotne sprawdzono 23, 26 i 28 grudnia 2026 r. Warsztaty, dialog, karta i diagram stanowią autorskie materiały dydaktyczne. Tekst wymaga niezależnego przeglądu merytorycznego i kontroli wyświetlania w Moodle przed publikacją.
