@@ -1119,6 +1119,23 @@ Pacjent nie porusza kończynami i nie mówi, ale zachowuje kontakt wzrokowy. Per
 
 ---
 
+### 18.6. Pracownia F. Zgoda na informowanie innej osoby a zgoda na świadczenie
+
+Zgodnie z art. 9 ust. 3–4 ustawy o prawach pacjenta pacjent może wskazać, komu przekazywać informacje, oraz żądać nieudzielania mu informacji wskazanych w przepisie. Artykuł 12 ust. 2 dotyczy dostępności informacji dla osób ze szczególnymi potrzebami, a art. 16 odrębnie dotyczy zgody lub odmowy świadczenia. Rzecznik Praw Pacjenta w materiale o prawie do informacji wyjaśnia znaczenie przystępnego przekazu i dokumentowania wskazania osoby uprawnionej do otrzymania informacji [27]. Nie utożsamiamy obecności osoby bliskiej, zgody na przekazanie informacji i uprawnień do reprezentacji przy decyzji medycznej. Wątpliwość dotycząca odmowy informacji lub szczególnej sytuacji prawnej wymaga oceny przez odpowiedzialny zespół.
+
+W ćwiczeniu analizujemy sześć całkowicie fikcyjnych zapisów. Nie prowadzimy rzeczywistej oceny zdolności decyzyjnej ani nie gromadzimy danych pacjentów.
+
+| Karta | Modelowy zapis | Właściwe rozróżnienie |
+|---|---|---|
+| ZF1 | Pacjent wskazał osobę, która może otrzymać informację. | Nie przypisuj jej automatycznie prawa do zgody na badanie. |
+| ZF2 | Osoba wspierająca tłumaczy wypowiedź pacjenta. | Rozdziel pomoc komunikacyjną od reprezentacji ustawowej. |
+| ZF3 | Pacjent poprosił o nieprzekazywanie określonych informacji. | Udokumentuj zakres żądania; nie interpretuj go automatycznie jako zgody lub odmowy świadczenia. |
+| ZF4 | W dokumentacji wpisano „nie rozumie” bez informacji o dostępności komunikatu. | Wskaż lukę; trudność przekazu nie potwierdza niezdolności. |
+| ZF5 | Dwa wpisy o zgodzie odnoszą się do różnych świadczeń. | Zachowaj odrębny zakres, czas i źródło każdego wpisu. |
+| ZF6 | Osoba zgłasza nagłe ciężkie pogorszenie w trakcie rozmowy. | W rzeczywistym zagrożeniu natychmiast wezwij odpowiednią pomoc 112/999. |
+
+**Ocena dydaktyczna:** za każdą kartę przyznaj dwa punkty za poprawne rozróżnienie i wskazanie ograniczenia. Nie stanowi to oceny zdolności konkretnej osoby. [H5P — cztery pola informacji i zgody](h5p/14_02_cztery_pola_informacji_i_zgody.h5p): cztery hotspoty, cztery obrazy etapów, autorski GIF 3,2 s i trzy zadania ze specyficznymi objaśnieniami. Alternatywa tekstowa: tabela; struktura pakietu zweryfikowana, renderowanie i import otwarte.
+
 ## 19. Najczęstsze błędy i sposoby ich unikania
 
 | Błąd | Dlaczego jest nieprawidłowy | Prawidłowe postępowanie |
@@ -1339,6 +1356,8 @@ Dobra praktyka łączy ochronę pacjenta przed szkodą z poszanowaniem jego auto
 24. Thomas Grisso, Paul S. Appelbaum. Using the MacArthur Competence Assessment Tool–Treatment. In: Assessing Competence to Consent to Treatment: A Guide for Physicians and Other Health Professionals. Oxford University Press; 1998. p. 101–126. DOI: https://doi.org/10.1093/oso/9780195103724.003.0006
 25. 4AT. Rapid clinical test for delirium. https://www.the4at.com/
 26. Confusion Assessment Method (CAM). Informacje o narzędziu i szkoleniach: https://www.hospitalelderlifeprogram.org/
+
+27. Rzecznik Praw Pacjenta. [Prawo pacjenta do informacji](https://www.gov.pl/web/rpp/prawo-do-informacji), PL, oraz [Prawo pacjenta do informacji – fundament świadomego leczenia](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia), PL. [Ustawa o prawach pacjenta, art. 9, 12 i 16](https://eli.gov.pl/api/acts/DU/2024/581/text.html). Odczyt 28.12.2026, odsyłacze do źródeł; niezależna weryfikacja prawna pozostaje wymagana.
 
 ### 25.6. Uwagi do korzystania z bibliografii
 
