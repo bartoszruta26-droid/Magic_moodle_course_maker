@@ -146,6 +146,38 @@ W fikcyjnym formularzu A osoba określa dolegliwości po posiłku jako uczulenie
 
 W 17 fikcyjnych rekordach 12 wskazuje autora określenia, 10 jego status (relacja, podejrzenie lub potwierdzenie), 7 oba pola. Oba: 7/17; co najmniej jedno: 15/17; żadnego: 2/17. To wyłącznie wskaźnik jakości dokumentacji. Nie przeprowadzamy rzeczywistych badań, degustacji, prób ponownej ekspozycji ani zmian jadłospisu. Dotychczasowy H5P pozostaje powiązany.
 
+## 9. Stacja H. Wynik komercyjnego panelu a kliniczne pytanie wywiadu
+
+Nie każdy, nawet liczbowy, laboratoryjny wynik pozwala potwierdzić alergię pokarmową. Wytyczna NICE CG116, zalecenie 1.1.19 w zakresie diagnostyki dzieci i młodzieży, odradza stosowanie swoistych przeciwciał IgG w surowicy do rozpoznawania alergii pokarmowej [9]. American Academy of Allergy, Asthma & Immunology w materiale edukacyjnym dotyczącym paneli IgG wyjaśnia, że obecność takich przeciwciał może odzwierciedlać kontakt z pokarmem i nie stanowi zwalidowanego rozpoznania alergii, nietolerancji lub innych dolegliwości [10]. Dodatkowe stanowisko komitetu AAAAI dotyczące raportu EAACI o przeciwciałach IgG4 podkreśla odrębność wykrycia przeciwciała i rozpoznania klinicznego [11]. Nie należy także utożsamiać wszystkich informacji o swoistych przeciwciałach z identycznym znaczeniem diagnostycznym. Każdy rodzaj badania odpowiada na określone pytanie i wymaga właściwego kontekstu.
+
+Dla wywiadu najważniejsze jest zachowanie zarówno doświadczenia osoby, jak i niepewności co do interpretacji otrzymanego dokumentu. Nie ignorujemy zgłaszanych dolegliwości tylko dlatego, że pokazała niezalecany panel. Nie potwierdzamy również rozpoznania na podstawie reklamy, dużej liczby pozycji lub atrakcyjnej graficznie prezentacji. Właściwe pytanie do alergologa dotyczy znaczenia dotychczasowych informacji i dalszej profesjonalnej oceny, a nie samodzielnego doboru kolejnych prób. Nie wydajemy decyzji dotyczących spożywania produktów na podstawie żadnej syntetycznej karty.
+
+### Stacja H1. Porównanie trzech dokumentów
+
+Fikcyjna karta A obejmuje opis objawów i ich datę. Karta B zawiera niezweryfikowane od strony klinicznej twierdzenie z komercyjnego panelu. Karta C opisuje wcześniej uzgodniony plan specjalistyczny, bez potwierdzenia jego aktualności. Uczestnik identyfikuje źródło, rodzaj informacji, pytanie, na które miał odpowiadać dokument, i ograniczenie wniosku. Zapisuje każde źródło oddzielnie. Prowadzący nie wymaga nazw rzeczywistych produktów, liczbowych wyników badań ani omawiania indywidualnych dolegliwości.
+
+| Pole | Modelowy zapis | Właściwe ograniczenie |
+|---|---|---|
+| Relacja | Osoba opisuje dolegliwość w określonym dniu. | Nie dowodzi mechanizmu immunologicznego. |
+| Wynik panelu | Wydano raport o wykryciu przeciwciał określonej klasy. | Nie jest jednoznaczny z rozpoznaniem alergii. |
+| Twierdzenie reklamowe | Materiał obiecuje rozstrzygnięcie wielu dolegliwości. | Wymaga zweryfikowanej podstawy, nie jest wytyczną kliniczną. |
+| Dokument specjalistyczny | Poprzedni raport opatrzono datą i rodzajem zalecenia. | Zakres i aktualność powinny zostać wyjaśnione przez właściwy zespół. |
+
+### Stacja H2. Sześć kart decyzyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WŻ37 | Każdy wykryty rodzaj przeciwciał nazwano rozpoznaniem alergii. | Oddziel rodzaj wyniku i jego uzasadniony zakres. |
+| WŻ38 | Panel IgG sugeruje obszerne ograniczenia żywienia. | Nie zmieniaj jadłospisu; zachowaj dokument jako źródło pytania do alergologa. |
+| WŻ39 | Raport bez daty przedstawiono jako aktualne zalecenie. | Oznacz brak daty i status kliniczny. |
+| WŻ40 | Wytyczną odnoszącą się do dzieci przedstawiono jako identyczny przepis dotyczący każdej osoby. | Zachowaj określoną populację i kontekst dokumentu. |
+| WŻ41 | Brak wartości diagnostycznej panelu nazwano dowodem, że zgłoszone dolegliwości nie istnieją. | Uszanuj relację; pytanie o przyczynę pozostaje otwarte. |
+| WŻ42 | W modelu zaproponowano ponowne spożycie produktu jako samodzielny test. | Nie wykonuj prowokacji, skieruj pytanie do odpowiedniego specjalisty. |
+
+### Stacja H3. Różne statusy wyniku
+
+W 20 syntetycznych raportach 14 wskazuje typ dokumentu, 13 określa jego źródło, 10 oba pola. Oba: 50%; co najmniej jedno: 17/20 = 85%; żadnego: 3/20. To audyt dokumentacji, nie trafność rozpoznawania alergii. Uczestnik wskazuje dwie luki i formułuje jedno pytanie do odpowiedzialnego zespołu. Ocena dotyczy rzetelnej metryki, właściwego zakresu i nieprzekraczania kompetencji. Nie wykonujemy badań, nie pobieramy materiału, nie stosujemy diet eliminacyjnych ani prób pokarmowych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Food allergy in under 19s: assessment and diagnosis, CG116, §1.1.3](https://www.nice.org.uk/guidance/cg116/chapter/Recommendations), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji.
@@ -161,5 +193,9 @@ W 17 fikcyjnych rekordach 12 wskazuje autora określenia, 10 jego status (relacj
 
 7. NHS. [Food intolerance](https://www.nhs.uk/conditions/food-intolerance/), EN, edukacyjny materiał dla pacjentów; odczyt 28.12.2026.
 8. NHS. [Food allergy](https://www.nhs.uk/conditions/food-allergy/), EN, odczyt 28.12.2026; oba odsyłacze bez reprodukcji dokumentów, bez przenoszenia instrukcji opieki brytyjskiej do polskiej praktyki.
+
+9. NICE. [CG116, §1.1.19](https://www.nice.org.uk/guidance/cg116/chapter/Recommendations), EN, zakres pediatryczny.
+10. AAAAI. [The myth of IgG food panel testing](https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/igg-food-test), EN; materiał edukacyjny instytucji specjalistycznej.
+11. AAAAI Adverse Reactions to Foods Committee. [Support of the EAACI position paper on IgG4](https://www.aaaai.org/aaaai/media/medialibrary/pdf%20documents/practice%20and%20parameters/eacci-igg4-2010.pdf#page=1), 2010, EN. Odczyt wszystkich 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Cel rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna i pedagogiczna oraz import Moodle otwarte.
