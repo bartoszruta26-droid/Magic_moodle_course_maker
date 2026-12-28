@@ -37,3 +37,18 @@ W 16 modelowych kartach 12 wskazuje stan odniesienia, 10 warunki porównania, os
 ## Stacja E. Rachunek kompletności
 
 W 18 fikcyjnych rekordach 13 opisuje wcześniejszy stan, 11 datę późniejszego opisu, osiem oba. Oba: 8/18 ≈ 44,4%; tylko stan: 5; tylko data: 3; brak obu: 2. To pomiar kompletności zapisu, nie częstość zmian pozapalnych. Uczestnik poprawia dwa rekordy, zachowując pochodzenie relacji, czas i nieznaną przyczynę. Ocena (8 pkt): po dwa za źródło, metrykę, rachunek i granice. H5P pozostaje powiązany; nie oglądamy skóry i nie rekomendujemy leczenia.
+
+## Stacja F. Metryka obrazu
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PI13 | Dwa pliki zawierają ten sam umowny wzorzec, lecz odmienną tonację. | Uwzględnić warunki obrazowania, nie zmieniać opisu biologicznego. |
+| PI14 | Zbliżenie nie pozwala ustalić okolicy ciała. | Zachować brak lokalizacji, nie dopowiadać kontekstu. |
+| PI15 | Przetworzoną kopię uznano za niezmieniony oryginał. | Rozdzielić metryki i zachować ślad zmian. |
+| PI16 | Użyto wspólnego urządzenia, ale nie wiadomo, w jakich warunkach powstały oba pliki. | Nie utożsamiać zgodności modelu urządzenia z porównywalnością obrazu. |
+| PI17 | Samą zmianę nasycenia uznano za miarę aktywności choroby. | Oddzielić cechę obrazu od specjalistycznej oceny klinicznej. |
+| PI18 | Kursant chce użyć rzeczywistej fotografii bez ustalenia uprawnienia. | Nie pobierać i nie udostępniać obrazu; posłużyć się fikcyjną metryką. |
+
+## Stacja G. Kompletność metryk
+
+W 20 fikcyjnych opisach 15 wskazuje źródło światła, 12 rodzaj obrazu, dziewięć oba. Oba: 45%; tylko światło: 6; tylko rodzaj: 3; brak obu: 2. To kontrola dokumentacji, nie miara jakości klinicznej zdjęć. Dla dwóch kart uczestnik zapisuje znane i nieznane warunki porównania oraz pytanie do odpowiedzialnego zespołu. Ocena (8 pkt): metryka, źródło, rachunek i ograniczenia po dwa. H5P pozostaje powiązany; żadnych rzeczywistych zdjęć, ocen skóry ani zabiegów.

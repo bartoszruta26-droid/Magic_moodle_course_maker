@@ -43,6 +43,12 @@ DermNet [5,6] omawia zmiany pigmentacji pojawiające się po zapaleniu lub uszko
 
 W modelu A istnieje opis dawnego procesu zapalnego i późniejszego pola o innym odcieniu. W modelu B znamy tylko aktualny opis. Te karty mają różną wartość dla uporządkowania chronologii. Żadna nie pozwala kursantowi na wydanie rozpoznania. Rozróżniamy datę ostatniej udokumentowanej oceny, datę pojawienia się zmiany według relacji oraz datę bieżącego dokumentu. [Pracownia D–E](praktyka.md#stacja-d-chronologia-pigmentacji) służy analizie opisów, bez oglądania ludzi i bez prób z preparatami.
 
+## 5.3.5. Porównywalność metryki obrazu i źródła światła
+
+W pracy Hanlon i współautorów z 2022 r. [7] porównano widmo światła czterech modeli dermatoskopów i trzech innych źródeł. Analizowano także barwy wzorca referencyjnego. Autorzy odnotowali różnice oddawania kolorów przy różnych źródłach oświetlenia. Pokazuje to, dlaczego różnica wyglądu w dwóch dokumentach nie jest sama w sobie dowodem zmiany biologicznej. Wniosek nie mówi, że każdy obraz z danego urządzenia jest niepoprawny, ani że da się odtworzyć rzeczywistą barwę przez dowolną korektę graficzną.
+
+DermNet [8] opisuje odmienne funkcje obrazów kontekstowych i zbliżeń oraz znaczenie prywatności i warunków rejestracji. W pracowni [F–G](praktyka.md#stacja-f-metryka-obrazu) rozpatrujemy tekstowe metryki fikcyjnych plików, bez fotografowania skóry, pobierania danych osób lub prób oświetlania. Nie przypisujemy diagnoz na podstawie obrazu ani nie korygujemy barw materiału klinicznego.
+
 ## Źródła
 
 1. DermNet. [Skin pigmentation problems](https://dermnetnz.org/topics/skin-pigmentation-problems), EN, wprowadzenie.
@@ -52,5 +58,8 @@ W modelu A istnieje opis dawnego procesu zapalnego i późniejszego pola o innym
 
 5. DermNet. [Postinflammatory hyperpigmentation](https://dermnetnz.org/topics/postinflammatory-hyperpigmentation), EN, odczyt 28.12.2026.
 6. DermNet. [Pigmentation disorders](https://dermnetnz.org/topics/pigmentation-disorders), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji zdjęć klinicznych i procedur.
+
+7. Hanlon KL, Wei G, Correa-Selm L, Grichnik JM. Dermoscopy and skin imaging light sources: a comparison and review of spectral power distribution and color consistency. J Biomed Opt. 2022;27(8):080902. [PMID 36452032](https://pubmed.ncbi.nlm.nih.gov/36452032/), EN, abstrakt.
+8. DermNet. [Image acquisition in dermatology](https://dermnetnz.org/topics/image-acquisition-in-dermatology), EN, 2017, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów i fotografii.
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji zdjęć klinicznych. Cel 2500–3500 słów, niezależna recenzja i test Moodle otwarte.
