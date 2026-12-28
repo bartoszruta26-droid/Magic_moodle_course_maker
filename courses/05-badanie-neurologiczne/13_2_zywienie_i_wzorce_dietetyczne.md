@@ -1049,3 +1049,26 @@ Ocena żywienia musi uwzględniać wszystkie równoległe mechanizmy.
 ---
 
 **Uwaga dydaktyczna:** wartości progowe i zalecenia przytoczone w rozdziale pochodzą z wymienionych narzędzi i wytycznych. Przed zastosowaniem w praktyce należy sprawdzić aktualną wersję dokumentu, lokalne procedury, charakterystykę produktu leczniczego i indywidualne przeciwwskazania. Materiał ma charakter edukacyjny i nie zastępuje indywidualnej konsultacji klinicznej.
+
+## 23. Warsztat oceny żywieniowej — kryteria i ograniczenia danych
+
+[Aktualizacja konsensusu GLIM z 2025 r.][29] potwierdza rozróżnienie między przesiewem a oceną diagnostyczną. U osób z wykrytym ryzykiem należy dążyć do oceny wszystkich pięciu kryteriów; rozpoznanie wymaga spełnienia przynajmniej jednego kryterium fenotypowego i jednego etiologicznego. Niska siła mięśniowa nie jest zamiennikiem kryterium małej masy mięśni w GLIM. Jest ważną odrębną informacją funkcjonalną, szczególnie gdy stan układu nerwowego wpływa na sprawność. Przewodnik zwraca uwagę również na trudności interpretacji masy ciała i BMI przy przeciążeniu płynami. Nie należy traktować zmiany masy jako samodzielnego dowodu zmiany tkanki mięśniowej. Celem zajęć jest zachowanie znaczenia i źródła danych, nie stawianie rozpoznania ani wyznaczanie jadłospisu.
+
+### Stacja dokumentacyjna
+
+Przygotuj trzy modelowe opisy: wynik przesiewu, informację o funkcji mięśni oraz zapis masy ciała w dwóch punktach czasowych. W rekordzie przykładowym 72 kg i późniejsze 70 kg oznacza różnicę −2 kg, czyli −2/72 = około −2,8% masy wyjściowej. W karcie zaznaczono jednocześnie zmianę obciążenia płynami, zatem nie można utożsamiać tej różnicy z ubytkiem tkanki. Nie obliczamy docelowej masy ani zaleceń podaży składników.
+
+| Karta | Modelowy zapis | Właściwa interpretacja |
+|---|---|---|
+| ŻN1 | Dodatni wynik przesiewu opisano jako rozpoznanie niedożywienia według GLIM. | Rozdzielić przesiew od potwierdzenia kryteriów. |
+| ŻN2 | Niska siła u osoby z niedowładem zapisana jako mała masa mięśni. | Odróżnić właściwość funkcjonalną od kryterium masy. |
+| ŻN3 | Wzrost masy ciała współwystępuje ze zmianą obciążenia płynami. | Zachować ograniczenie; nie wnioskować o automatycznym przyroście tkanki. |
+| ŻN4 | Brakuje danych o jednym z kryteriów. | Oznaczyć brak; nie wpisywać automatycznie wyniku prawidłowego. |
+| ŻN5 | Samo nasilenie stanu zapalnego potraktowano jako wystarczające do rozpoznania. | Uwzględnić obydwa rodzaje kryteriów. |
+| ŻN6 | Nowe ciężkie zaburzenia oddychania podczas posiłku. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999, nie wykonywać prób połykania. |
+
+Po dwa punkty za kartę i cztery za rachunek i interpretację. Wyłącznie fikcyjne materiały, bez badań, posiłków testowych lub interwencji. [H5P: cztery pola oceny żywienia](h5p/13_02_cztery_pola_oceny_zywienia.h5p) — hotspoty, cztery plansze, autorski GIF 3,2 s i trzy pytania; tabela to alternatywa tekstowa. Niezależna recenzja kliniczna i test Moodle otwarte.
+
+[29]: https://aspenjournals.onlinelibrary.wiley.com/doi/full/10.1002/jpen.2756
+
+Odczyt 28.12.2026, EN, odsyłacz do źródła bez reprodukcji tabel.
