@@ -66,6 +66,12 @@ DermNet w materiale o badaniu skóry uwzględnia m.in. błonę śluzową jamy us
 
 NICE NG12, §1.8.2, w kontekście rozpoznawania podejrzenia nowotworu jamy ustnej przywołuje niewyjaśnione owrzodzenie utrzymujące się ponad trzy tygodnie jako przesłankę rozważenia odpowiedniej ścieżki skierowania. Nie oznacza to rozpoznania nowotworu, nie jest też zaleceniem oczekiwania na upływ trzech tygodni przy innych niepokojących objawach. W ćwiczeniu nie oglądamy jamy ustnej uczestników, nie dotykamy zmian i nie wykonujemy zdjęć. Właściwe decyzje kliniczne i zakres oceny pozostają po stronie kompetentnych specjalistów.
 
+## N. Teledermatologia i przegląd systematyczny: zakres dostępnych danych
+
+Brytyjskie [Service Guidance and Standards for Teledermatology 2024][10] zwracają uwagę na jakość obrazu, zgodność fotografii z historią kliniczną i prywatność. [AAD Teledermatology Standards][11] wskazują konieczność dostępności osobistej konsultacji, gdy jest potrzebna lub preferowana. Te dokumenty opisują organizację opieki w odmiennych systemach, nie ustanawiają polskich wymagań prawnych. Ocena zdalna może dostarczyć użytecznych informacji o określonej okolicy; nie jest automatycznie pełnym systematycznym przeglądem wszystkich okolic skóry. Podobnie opis telefoniczny pozostaje relacją, nie dokumentacją obejrzanego obrazu.
+
+W praktyce dokumentacyjnej oddziel informacje o kanale kontaktu, zakresie dostępnego materiału, jakości danych i granicach wyniku. Nie wolno przypisywać prawidłowej cechy okolicy, której nie uwzględniono. W dokumentacji dydaktycznej nie przechowujemy nawet zanonimizowanych zdjęć klinicznych: wyłącznie schematy tekstowe i geometryczne. Właściwy specjalista rozstrzyga, czy istnieje potrzeba oceny osobistej i jaki dalszy zakres jest odpowiedni.
+
 ## Źródła
 
 1. DermNet. Examination of the skin, EN, materiał szkoleniowy. [1]
@@ -90,5 +96,10 @@ NICE NG12, §1.8.2, w kontekście rozpoznawania podejrzenia nowotworu jamy ustne
 8. DermNet. [Examination of the skin](https://dermnetnz.org/cme/principles/examination-of-the-skin) i [Terminology in dermatology, Distribution and Configuration](https://dermnetnz.org/topics/terminology), EN; ponowny odczyt 28.12.2026.
 
 9. NICE. [Suspected cancer: recognition and referral NG12, §1.8.2](https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer), EN, odczyt 28.12.2026. Wytyczna brytyjska, nie polska procedura; odsyłacz bez reprodukcji dokumentu.
+
+10. British Association of Dermatologists. [Service Guidance and Standards for Teledermatology 2024, standard 5][10], EN.
+11. American Academy of Dermatology. [AAD Teledermatology Standards][11], EN.
+[10]: https://cdn.bad.org.uk/uploads/2024/12/16150109/Service-Guidance-and-Standards-for-Teledermatology-2024.pdf#page=21
+[11]: https://www.aad.org/member/practice/telederm/standards
 
 Odczyt 28.12.2026. Odsyłacze do wydawców, bez kopiowania grafik i dokumentów.

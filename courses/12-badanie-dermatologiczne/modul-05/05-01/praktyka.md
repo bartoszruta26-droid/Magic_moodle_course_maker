@@ -92,3 +92,20 @@ W 12 modelowych rekordach 9 określa strukturę, 8 datę, a 7 oba pola. Oba: 7/1
 | P36 | Karta opisuje ciężkie nagłe pogorszenie i zaburzenia oddychania. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
 
 **Rachunek chronologii:** w fikcyjnej karcie początek 1 marca, kontrola 29 marca. Różnica wynosi 28 dni. To rachunek czasu, nie rozpoznanie ani informacja o tym, że należy czekać na kolejny termin. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem zakresu wniosku. Praca wyłącznie na tekstowych schematach, bez prawdziwych zdjęć i badań.
+
+## Stacja N–O. Dane dostępne zdalnie i zakres przeglądu
+
+W fikcyjnej karcie zapisano, że dokumentacja telekonsultacji obejmowała dwie okolice, lecz nie obejmowała podeszew ani skóry głowy. Wskaż, co pochodzi z relacji, co z modelowej dokumentacji graficznej i co jest poza zakresem. Nie oceniamy zdjęć lub skóry uczestników. Pracujemy na tekstowych metrykach i nie projektujemy świadczenia medycznego.
+
+| Karta | Modelowy zapis | Właściwe rozwiązanie |
+|---|---|---|
+| P37 | Rozmowa telefoniczna została opisana jako oględziny. | Zachować faktyczny kanał kontaktu. |
+| P38 | Jedna okolica na schemacie uzasadniła wpis „całe ciało bez zmian”. | Ograniczyć opis do dostępnych pól. |
+| P39 | Informacja o słabej jakości materiału graficznego zniknęła z podsumowania. | Zachować ograniczenie jakości. |
+| P40 | Materiał nie został powiązany z właściwą fikcyjną kartą. | Nie przypisywać go automatycznie, wskazać potrzebę weryfikacji. |
+| P41 | Osoba preferuje bezpośrednią konsultację, lecz organizator uznaje ją za niepotrzebną. | Rozpoznać znaczenie dostępu i indywidualnej oceny przez specjalistę. |
+| P42 | W modelu dochodzi do ciężkiego nagłego pogorszenia. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+**Rachunek kontroli:** z 20 fikcyjnych rekordów 15 określa kanał, 14 zakres dostępnych danych, 11 oba pola. Oba: 55%; co najmniej jedno: 90%; żadnego: 10%. To audyt dokumentacji, nie miara czułości teledermatologii. Uczestnik poprawia dwa niekompletne opisy; dwa punkty za każdą kartę, cztery za obliczenie i wniosek. W razie wątpliwości nie należy pogłębiać pozornej pewności przez tworzenie fikcyjnych danych. Wskazujemy odpowiedzialną rolę i pytanie do wyjaśnienia. H5P pozostaje powiązany.
+
+**Porównanie dwóch metryk:** karta A zawiera opis okolicy przedniej i jedną relację o czasie trwania; karta B zawiera wyłącznie opis okolicy tylnej z innego dnia. Przygotuj podsumowanie, w którym każde zdanie ma przypisane źródło. Nie łącz obu opisów jako jednego badania całej powierzchni. Jeżeli w pierwszej karcie brakuje informacji o jakości dokumentacji graficznej, zaznacz to osobno. Partner ocenia, czy z podsumowania można odtworzyć daty, zakresy i rozróżnienie relacji od obserwacji.
