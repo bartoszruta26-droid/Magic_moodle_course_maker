@@ -2,3 +2,5 @@
 
 - [H5P: cztery pola doświadczenia choroby](doswiadczenie.h5p) — numerowana abstrakcyjna infografika z hotspotami, cztery wybierane etapy, GIF 3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Wspólny ponumerowany schemat graficzny, opisy dla tematu; alternatywa [pracownia](praktyka.md). Pakiet content-only, renderer i import do sprawdzenia.
 - [ESC 2025](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/mental-health-and-cvd/), [AHA 2021](https://professional.heart.org/en/science-news/psychological-health-well-being-and-the-mind-heart-body-connection), [NICE NG185](https://www.nice.org.uk/guidance/ng185/chapter/Recommendations), EN, odczyt 28.12.2026. Odsyłacze do wydawców, bez reprodukcji obrazów, procedur lub materiałów.
+
+- [ESC 2026 Guidelines on cardiac rehabilitation](https://doi.org/10.1093/eurheartj/ehag099), EN, tabela 1 i część 7.8: PRO, PROM, doświadczenie opieki i potrzeby osoby. Odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu i skal.

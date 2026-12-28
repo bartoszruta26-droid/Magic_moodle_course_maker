@@ -22,3 +22,18 @@ Zespół otrzymuje fikcyjną kartę z trzema wypowiedziami dotyczącymi obaw, co
 W 16 modelowych kartach 12 zawiera opisaną potrzebę, 10 potwierdzony kontakt, osiem oba. Oba: 50%; co najmniej jedno: 14/16; żadnego: 2/16. To miernik kompletności fikcyjnych danych, nie wynik leczenia ani skala lęku. Uczestnik sporządza krótką notatkę z właściwym źródłem i wsparciem, bez udzielania porad terapeutycznych.
 
 H5P z klikalną planszą, czterema etapami, GIF 3,2 s i trzema zadaniami z informacją zwrotną. Alternatywa: obie tabele; pakiet content-only, renderowanie i import otwarte.
+
+## Stacja D. Pytanie o wynik i doświadczenie
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| DC7 | Osoba opisuje poczucie bezpieczeństwa po rozmowie, lecz nie oceniono parametrów krążenia. | Zachować relację; nie wnioskować o zmianie parametrów medycznych. |
+| DC8 | Krótszy czas oczekiwania na kontakt uznano za poprawę zdrowia psychicznego. | Rozróżnić doświadczenie opieki od wyniku zdrowotnego. |
+| DC9 | Nazwę kwestionariusza pominięto, a dwie liczby porównano ze sobą. | Ustalić miarę, wersję, warunki i ograniczenia. |
+| DC10 | Pozytywną opinię o wsparciu bliskich uznano za zgodę na ujawnienie danych. | Oddzielić preferencję wsparcia i podstawę udostępnienia informacji. |
+| DC11 | Cel określony przez zespół przedstawiono jako osobisty priorytet chorego. | Zachować odrębne źródła i potrzebę uzgodnienia. |
+| DC12 | W modelu występuje ciężkie nagłe pogorszenie przed planową rozmową. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+## Stacja E. Rachunek zakresu dokumentów
+
+W 18 modelowych opisach 13 zawiera potrzebę osoby, 12 informację o doświadczeniu opieki, dziewięć oba. Oba: 50%; tylko potrzeba: 4; tylko doświadczenie: 3; brak obu: 2. To kontrola zapisu, nie ocena samopoczucia ani wydolności. Uczestnik poprawia dwa zapisy i formułuje pytanie o dostępność odpowiedniego wsparcia dla fikcyjnej osoby. H5P pozostaje powiązany; żadnych testów i ćwiczeń terapeutycznych.

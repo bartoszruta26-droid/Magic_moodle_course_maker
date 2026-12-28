@@ -36,10 +36,18 @@ flowchart TD
 
 Opis alternatywny: rozdzielamy doświadczenie, funkcjonowanie, możliwości wsparcia i potwierdzony kontakt. Diagram nie kwalifikuje do leczenia. [Pracownia](praktyka.md) utrwala formułowanie neutralnego przekazu.
 
+## 4. Perspektywa osoby a doświadczenie organizacji opieki
+
+W wytycznych ESC dotyczących rehabilitacji kardiologicznej z 2026 r. [4], tabela zaleceń 1, rozróżniane są wyniki zgłaszane przez pacjentów (PRO), narzędzia służące ich pomiarowi (PROM) oraz opisy doświadczenia opieki (PRE). Mogą uzupełniać dane kliniczne, lecz nie są z nimi zamienne. Opinia o czytelności informacji organizacyjnej nie jest miarą wydolności krążenia czy wynikiem leczenia. Wybór miary zależy od celu, populacji i warunków jej walidacji.
+
+W części 7.8 ESC odnosi wsparcie psychospołeczne do indywidualnych potrzeb i preferencji w kompleksowej rehabilitacji. W ćwiczeniu nie dobieramy interwencji psychologicznej, nie podajemy kwestionariuszy klinicznych i nie ustalamy kwalifikacji do rehabilitacji. Uporządkowanie relacji osoby, jej priorytetów i doświadczeń z dostępem do opieki ma pomóc w rozpoznaniu zakresu informacji. [Stacja D–E](praktyka.md#stacja-d-pytanie-o-wynik-i-doświadczenie) dotyczy wyłącznie fikcyjnych opisów.
+
 ## Źródła
 
 1. ESC. [2025 Clinical Consensus Statement on mental health and cardiovascular disease](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/mental-health-and-cvd/), EN, 29.08.2025, doi:10.1093/eurheartj/ehaf191.
 2. AHA. [Psychological Health, Well-Being, and the Mind-Heart-Body Connection](https://professional.heart.org/en/science-news/psychological-health-well-being-and-the-mind-heart-body-connection), EN, 25.01.2021.
 3. NICE. [Acute coronary syndromes, NG185](https://www.nice.org.uk/guidance/ng185/chapter/Recommendations), EN, zakres rehabilitacji po zawale.
+
+4. ESC. [2026 ESC Guidelines on cardiac rehabilitation](https://doi.org/10.1093/eurheartj/ehag099). Eur Heart J. 2026;47(39):5631–5729, tabela zaleceń 1 i część 7.8, EN, odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i Moodle otwarte.
