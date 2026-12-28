@@ -5,3 +5,5 @@ Praca wyłącznie na fikcyjnych kartach, bez oceny zdrowia psychicznego uczestni
 Stacje D–E: po dwa punkty za DC7–DC12, cztery za rachunek i ograniczenia. Oceniaj rozróżnienie wyników, doświadczenia opieki i preferencji oraz bezpieczny zakres komunikacji; nie oceniaj rzeczywistych osób.
 
 Stacje F–G: po dwa punkty za DC13–DC18 oraz cztery za miary i ograniczenia. Ocena dotyczy lektury publikacji, nie skuteczności konkretnej terapii lub stanu uczestnika.
+
+Stacje H–I: po dwa punkty za DC19–DC24, cztery za obliczenia oraz ograniczenia. Ocena dotyczy odróżniania wymiarów wsparcia, nie sytuacji rodzinnej czy emocjonalnej uczestnika.

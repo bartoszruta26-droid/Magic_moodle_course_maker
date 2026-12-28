@@ -48,6 +48,12 @@ W badaniu ENRICHD z 2003 r. [5] przydzielono losowo 2481 osób po zawale, z depr
 
 W odrębnej publikacji z tego badania [6] oceniono jakość życia po sześciu miesiącach u pierwszych 1296 pacjentów objętych tą analizą. Wyniki określonych miar dobrostanu psychicznego i fizycznego różniły się: nie przenosimy wyniku jednej domeny na wszystkie aspekty zdrowia. W [pracowni F–G](praktyka.md#stacja-f-wyniki-w-odrębnych-domenach) analizujemy wyłącznie wyniki publikacji, bez realizacji interwencji, oceny psychicznej osób i stosowania skal klinicznych.
 
+## 6. Dostępność pomocy a postrzegane wsparcie społeczne
+
+W analizie Lett i współautorów [7] uczestników ENRICHD oceniano pod kątem różnych aspektów wsparcia społecznego. Nie wszystkie miary były dostępne dla całej grupy 2481 osób: dane z jednego narzędzia obejmowały 2466 uczestników, z narzędzia dotyczącego sieci społecznej 1296, a dla podskali pomocy materialnej jedynie 707. Wyniki dotyczące postrzeganego wsparcia i rokowania zależały od uwzględnienia stanu emocjonalnego oraz innych cech w modelu. Jest to analiza zależności w kohorcie, a nie odrębne losowanie rodzaju sieci społecznej. Nie dowodzi, że konkretny rodzaj pomocy spowoduje poprawę rokowania.
+
+W komunikacji zawodowej odróżniamy dostępność osób gotowych pomóc, faktycznie uzyskiwaną pomoc i ocenę jej adekwatności przez osobę chorą. Osoba może mieć wiele kontaktów, ale nie otrzymywać wsparcia zgodnego z potrzebami. [Stacje H–I](praktyka.md#stacja-h-trzy-pola-wsparcia) służą wyłącznie lekturze fikcyjnych zapisów oraz opublikowanych wyników, bez podawania kwestionariuszy klinicznych.
+
 ## Źródła
 
 1. ESC. [2025 Clinical Consensus Statement on mental health and cardiovascular disease](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/mental-health-and-cvd/), EN, 29.08.2025, doi:10.1093/eurheartj/ehaf191.
@@ -59,4 +65,6 @@ W odrębnej publikacji z tego badania [6] oceniono jakość życia po sześciu m
 5. Berkman LF, Blumenthal J, Burg M i wsp. ENRICHD randomized trial. JAMA. 2003;289:3106–3116. doi:10.1001/jama.289.23.3106. [PMID 12813116](https://pubmed.ncbi.nlm.nih.gov/12813116/), EN, odczyt 28.12.2026.
 6. [ENRICHD: analiza jakości życia](https://pubmed.ncbi.nlm.nih.gov/16617220/), PMID 16617220, EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji skal lub materiałów interwencji.
 
-Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i Moodle otwarte.
+7. Lett HS, Blumenthal JA, Babyak MA i wsp. Social support and prognosis in patients at increased psychosocial risk recovering from myocardial infarction. Health Psychol. 2007;26:418–427. doi:10.1037/0278-6133.26.4.418. [Abstrakt](https://pubmed.ncbi.nlm.nih.gov/17605561/), [metryka uczelni](https://scholarship.miami.edu/esploro/outputs/journalArticle/Social-Support-and-Prognosis-in-Patients/991031560531802976), EN, odczyt 29.12.2026.
+
+Odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i Moodle otwarte.

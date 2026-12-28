@@ -6,3 +6,5 @@
 - [ESC 2026 Guidelines on cardiac rehabilitation](https://doi.org/10.1093/eurheartj/ehag099), EN, tabela 1 i część 7.8: PRO, PROM, doświadczenie opieki i potrzeby osoby. Odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu i skal.
 
 - [ENRICHD 2003](https://pubmed.ncbi.nlm.nih.gov/12813116/) i [analiza jakości życia](https://pubmed.ncbi.nlm.nih.gov/16617220/), EN, stacje F–G, odczyt 28.12.2026; odsyłacze do badań pierwotnych bez reprodukcji formularzy.
+
+- [Lett i wsp., 2007](https://pubmed.ncbi.nlm.nih.gov/17605561/), [metryka uczelni](https://scholarship.miami.edu/esploro/outputs/journalArticle/Social-Support-and-Prognosis-in-Patients/991031560531802976), EN, stacje H–I: zakres miar wsparcia w analizie ENRICHD; odczyt 29.12.2026; odsyłacze bez reprodukcji skal.

@@ -52,3 +52,18 @@ W 18 modelowych opisach 13 zawiera potrzebę osoby, 12 informację o doświadcze
 ## Stacja G. Zakres wniosku
 
 Różnica raportowanych odsetków bez zdarzenia wynosi −0,1 punktu procentowego dla interwencji względem zwykłej opieki. W analizie jakości życia 1296/2481 ≈ 52,2% wielkości pierwotnej próby to stosunek liczebności, nie odsetek poprawy. W notatce zapisz populację, miarę, okres i ograniczenie. H5P pozostaje powiązany; żadnych testów na osobach ani ćwiczeń terapeutycznych.
+
+## Stacja H. Trzy pola wsparcia
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| DC19 | Liczbę znajomych przedstawiono jako ocenę adekwatności pomocy. | Odróżnić sieć kontaktów od postrzeganej jakości wsparcia. |
+| DC20 | Osoba zgłasza potrzebę praktycznej pomocy, ale karta dotyczy informacji. | Zachować odrębne aspekty pomocy. |
+| DC21 | Wszystkim narzędziom przypisano mianownik 2481. | Sprawdzić dostępność wyników każdej miary. |
+| DC22 | Analizę zależności nazwano losowym przydziałem sieci społecznej. | Odróżnić projekt badania i zakres analizy wtórnej. |
+| DC23 | Wynik grupowy uznano za gwarancję indywidualnego rokowania. | Nie orzekać o jednostce; zachować niepewność. |
+| DC24 | Z braku danych wyprowadzono brak potrzeb. | Nie utożsamiać braku obserwacji z wynikiem. |
+
+## Stacja I. Mianowniki i zakres
+
+1296/2481 ≈ 52,2%, zaś 707/2481 ≈ 28,5%. Są to udziały dostępności danych poszczególnych miar względem całej kohorty, nie miary efektu. Nie znamy przecięcia podgrup tylko z tych dwóch liczb. Uczestnik sporządza notatkę określającą rodzaj wsparcia, źródło, populację i ograniczenie. H5P pozostaje powiązany; żadnych testów i ćwiczeń terapeutycznych.
