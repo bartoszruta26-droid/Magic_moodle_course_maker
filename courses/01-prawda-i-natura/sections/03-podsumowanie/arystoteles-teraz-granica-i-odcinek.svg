@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="t d">
+<title id="t">Granica i rozpiętość</title><desc id="d">Cztery karty. Taśma A 0 3 5, V dwie funkcje, taśma B 0 1 5 oraz nieznana skala.</desc>
+<rect width="900" height="520" fill="#f3f6fa"/>
+<text x="40" y="46" font-family="sans-serif" font-size="29" font-weight="bold" fill="#172f47">Granica i rozpiętość</text>
+<text x="40" y="75" font-family="sans-serif" font-size="17" fill="#172f47">Fikcyjne papierowe taśmy • kreska nie jest dodatkowym odcinkiem</text>
+<rect x="40" y="100" width="395" height="175" rx="14" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="60" y="132" font-family="sans-serif" font-size="19" font-weight="bold">A. Taśma 0–3–5</text>
+<path d="M75 186H375M75 164V208M255 164V208M375 164V208" stroke="#172f47" stroke-width="4" fill="none"/>
+<text x="67" y="230" font-size="20">0</text><text x="245" y="230" font-size="20">3</text><text x="365" y="230" font-size="20">5</text>
+<text x="145" y="172" font-size="19">3</text><text x="305" y="172" font-size="19">2</text>
+<rect x="465" y="100" width="395" height="175" rx="14" fill="#fef3c7" stroke="#92400e"/>
+<text x="485" y="132" font-family="sans-serif" font-size="19" font-weight="bold">B. Wspólna granica V</text>
+<path d="M515 188H810M662 151V225" stroke="#172f47" stroke-width="4"/>
+<text x="530" y="176" font-size="17">koniec UV</text><text x="680" y="176" font-size="17">początek VW</text><text x="655" y="249" font-size="20">V</text>
+<rect x="40" y="295" width="395" height="175" rx="14" fill="#dcfce7" stroke="#166534"/>
+<text x="60" y="327" font-family="sans-serif" font-size="19" font-weight="bold">C. Taśma 0–1–5</text>
+<path d="M75 380H375M75 358V402M135 358V402M375 358V402" stroke="#172f47" stroke-width="4" fill="none"/>
+<text x="67" y="425" font-size="20">0</text><text x="127" y="425" font-size="20">1</text><text x="365" y="425" font-size="20">5</text>
+<text x="100" y="365" font-size="16">1</text><text x="250" y="365" font-size="19">4</text>
+<text x="60" y="450" font-size="17">Ta sama całość, inne części</text>
+<rect x="465" y="295" width="395" height="175" rx="14" fill="#e2e8f0" stroke="#475569"/>
+<text x="485" y="327" font-family="sans-serif" font-size="19" font-weight="bold">D. Brak skali</text>
+<text x="530" y="390" font-family="sans-serif" font-size="30">U … V … W</text>
+<text x="485" y="445" font-family="sans-serif" font-size="17">Porządek znany, długości nieznane</text>
+<text x="40" y="503" font-family="sans-serif" font-size="15" fill="#172f47">Autorski diagram dydaktyczny; nie jest współczesnym modelem czasu fizycznego.</text>
+</svg>

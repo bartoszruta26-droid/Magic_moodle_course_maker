@@ -248,3 +248,62 @@ Planowane przyciski dalej/wstecz, pola z etykietą tekstową, kolejność klawia
 | [Orální historie – soudobé dějiny FHS UK](https://www.youtube.com/channel/UCWTm9p4W8S4YMoEn8MhMx6A) | program Wydziału Studiów Humanistycznych Uniwersytetu Karola, Czechy, CZ i EN, kanał wykładów; daty poszczególnych publikacji w wykazie | Czym różni się metoda historii mówionej od wspomnień pojedynczego narratora? |
 
 Sprawdzono publicznie dostępne opisy 26.12.2026; nie odtwarzano materiałów ani nie potwierdzono licencji do kopiowania. Linki są odsyłaczami, nie materiałami przeznaczonymi do ponownej publikacji. Nie kontaktujemy się z bohaterami ani nie zbieramy informacji osobowych. Wymagana recenzja filozoficzna i dydaktyczna przed zastosowaniem w kursie.
+
+
+## 9. ⏳ Arystoteles o „teraz”: granica dwóch odcinków nie jest kolejnym odcinkiem
+
+### 9.1. Od tekstu filozoficznego do pojęciowego modelu
+
+W *Fizyce* IV.11 (219a–220a) Arystoteles rozważa czas jako liczbę ruchu ze względu na wcześniejsze i późniejsze. Odróżnia ruch od czasu, liczbę rzeczy liczonych od liczby służącej do liczenia oraz granicę od rozciągłego odcinka. W IV.13 wraca do pojęcia „teraz”, które rozważa jako kres tego, co minione, i początek tego, co następuje. Jedno „teraz” nie jest z tego powodu dwoma odrębnymi momentami. Nie jest ono też częścią czasu na tej samej zasadzie, na jakiej odcinek jest częścią dłuższego odcinka.
+
+To historyczne rozważanie odróżniamy od wcześniejszej lektury Augustyna o pamięci, uwadze i oczekiwaniu. Nie chodzi o odczuwaną długość wydarzenia, wydajność czy wartościowanie okresów ludzkiego życia. Chodzi o odróżnienie granicy i rozpiętości oraz dwóch sposobów użycia liczby. Ważne jest również odróżnienie tego, co zmienia się, od tego, jak ujmujemy jego wcześniejsze i późniejsze położenie. Dwa opisy mogą wskazywać wspólną granicę, nie będąc tym samym opisem odcinka. Współczesny diagram nie rozwiązuje wszystkich pytań metafizycznych autora, na przykład dotyczących liczenia. Nie twierdzimy, że starożytny wykład jest współczesną teorią fizyczną. KKK 302, mówiący w innym porządku o stworzeniu zmierzającym do spełnienia, ma znaczenie teologiczne; z poniższych kart nie wyprowadzamy nauki o Bogu ani o wartości poszczególnych osób.
+
+### 9.2. 🧪 Przykład W: dwie taśmy, trzy kreski
+
+Papierowa taśma A ma zaznaczone granice U, V, W na umownej skali 0, 3, 5. Granica V zamyka pierwszy odcinek i otwiera następny. Trzy kreski wyznaczają dwa odcinki sąsiednie; pierwszy ma długość 3, drugi 2. Całość ma długość 5. Nie dodajemy kolejnej jednostki za samą obecność wspólnej kreski V. Jej dwie funkcje pozostają rozróżnialne, mimo że umieszczono ją w jednym miejscu.
+
+Na taśmie B granice znajdują się w miejscach 0, 1 i 5. Obie taśmy mają trzy kreski i tę samą długość całości, lecz inne długości części. Równa liczba granic nie jest miarą długości. Przykład nie służy obliczaniu realnego czasu: liczby są jedynie nadrukami na fikcyjnych planszach.
+
+| Taśma | Granice | Rozpiętości | Granica pośrednia |
+|---|---|---|---|
+| A | 0, 3, 5 | 3 i 2 | V |
+| B | 0, 1, 5 | 1 i 4 | punkt 1 |
+
+![Taśma A z granicami 0, 3, 5 i taśma B z granicami 0, 1, 5, pokazujące wspólną funkcję granic, różne rozpiętości i jeden punkt pośredni](arystoteles-teraz-granica-i-odcinek.svg)
+
+```mermaid
+flowchart TD
+ A["📄 granice U, V, W"] --> B["V kończy UV"]
+ A --> C["V zaczyna VW"]
+ B --> D["Jedna kreska, dwie funkcje"]
+ C --> D
+ D --> E["Rozpiętość UV + VW, bez dodatkowego odcinka"]
+```
+
+Alternatywa: środkowa kreska ma dwa odniesienia do sąsiednich odcinków. Nie stanowi trzeciego odcinka o dodatniej długości. Rozróżnienie funkcji i liczby oznaczeń pomaga czytać argument Arystotelesa.
+
+### 9.3. ✍️ Cztery stacje papierowe
+
+**A. Zmiana podpisu.** Na kartonowej taśmie wpisano 0, 4, 7. Nad środkową kreską widnieją dwie etykiety: „koniec A” oraz „początek B”. (1) Ile jest różnych granic? (2) Ile odcinków sąsiednich i jakie mają długości? (3) Wyjaśnij, dlaczego dopisanie drugiej etykiety nie tworzy dodatkowej części taśmy. W udzielonej odpowiedzi wymień obie funkcje, nie skreślaj żadnej z nich.
+
+**B. Zmiana podziału, nie całości.** Taśmę 0–6 podzielono w miejscu 2, a potem wykorzystano inną kopię z kreską w miejscu 5. (1) Zapisz dwa zestawy długości. (2) Porównaj liczbę granic oraz długość całości. (3) Wskaż konkretny błąd w zdaniu „obie części są jednakowe, bo całości są jednakowe”. Nie twórz dodatkowej hipotezy o przesunięciu taśmy w rzeczywistym świecie.
+
+**C. Dwie granice na papierze.** Plansza zawiera oznaczenia U i W, lecz brak skali i kreski V. Wiadomo jedynie, że V ma leżeć pomiędzy nimi. (1) Czy możemy opisać porządek U–V–W? (2) Czy znamy długości odcinków? (3) Podaj dwa hipotetyczne nadruki zgodne z tym samym porządkiem, ale różnymi długościami. Zachowaj słowo „hipotetyczne”, aby nie udawać odnalezienia brakującej informacji.
+
+**D. Lektura źródła.** Kartka P przypisuje Arystotelesowi tezę, że „teraz” wyznacza granicę. Kartka Q stwierdza, że „teraz” jest dodatkowym odcinkiem, który trzeba doliczyć. R mówi, że z tego argumentu można ustalić wartość okresu życia człowieka. (1) Która kartka odpowiada omawianej różnicy? (2) Wskaż konkretną pomyłkę Q. (3) Wyjaśnij, dlaczego R wykracza poza ten argument. Porównaj z IV.11, a nie z własnym odczuciem czasu.
+
+**Klucz:** A: trzy granice, dwa odcinki 4 i 3; środkowa kreska jest jedna i należy do opisu obu jako granica, nie jako dodatkowy odcinek. B: 2+4 oraz 5+1, obie całości 6 i trzy kreski; równość całości nie rozstrzyga o częściach. C: porządek został podany, długości nie; przykładowo 0,1,3 oraz 0,2,7 spełniają warunek kolejności. Nie uznajemy żadnego zestawu za rzeczywisty zapis. D: P; Q myli granicę z rozpiętością; R wprowadza nieuzasadnione twierdzenie o wartości człowieka. Należy odróżnić wyjaśnienie pojęcia czasu od oceny dobra.
+
+**Samoocena:** potrafię rozróżnić liczbę kresek, funkcje granicy, rozpiętość i brak skali; potrafię wskazać historyczne źródło oraz ograniczenie analogii. Jeśli potrzebuję pomocy, wracam do W. Nie są to kryteria oceny osoby.
+
+### 🌍 Źródła i interaktywność
+
+- [Arystoteles, *Physics* IV.11–13, Hardie i Gaye](https://classics.mit.edu/Aristotle/physics.4.iv.html), przekład historyczny, EN. Porównaj argument o granicy ze zdaniem o liczeniu.
+- [KKK 302, Watykan](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_4_the_creator.html), EN, odrębne nauczanie teologiczne.
+- [Enrico Berti, Aristotle's Physics, festivalfilosofia 2015](https://www.youtube.com/watch?v=2EahUfK474U), IT, nagranie wykładu z 2015 r., publikacja ok. 2019; część o księdze IV.
+- [Lit2Go, Physics Book 4](https://etc.usf.edu/lit2go/98/physics/1666/book-4/), University of South Florida, EN, nagranie lektury oraz tekst, data publikacji niepotwierdzona.
+- [Aristotle's Theory of Time, A Not-So-Brief History of Space](https://www.youtube.com/watch?v=lObxRkmtFGc), ok. 2020, EN, omówienie filozoficzne; autor indywidualny niepotwierdzony.
+
+Sprawdzono publiczne opisy i adresy, nie odtwarzano nagrań ani nie potwierdzono licencji na ich kopiowanie.
+
+[Interaktywna pracownia H5P](h5p/arystoteles-teraz-granica-i-odcinek.h5p): cztery hotspoty, cztery ręcznie przełączane etapy, własny niemy GIF, trzy pytania z feedback. Tekst i tabele są odpowiednikiem statycznym. Pakiet sprawdzono statycznie, nie zaimportowano do Moodle.
