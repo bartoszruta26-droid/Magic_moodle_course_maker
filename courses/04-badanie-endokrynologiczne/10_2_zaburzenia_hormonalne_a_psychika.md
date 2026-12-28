@@ -140,6 +140,26 @@ W modelowych kartach rozdzielamy zgłaszaną trudność w codziennej organizacji
 
 Po dwa punkty za kartę i cztery za wskazanie granic wnioskowania oraz właściwej roli. H5P pozostaje powiązany z warsztatem, bez zmian.
 
+## 11. Pracownia G. Objawy psychiczne i hiperkortyzolemia — rozróżnienie kontekstu od rozpoznania
+
+Wytyczna [Endocrine Society dotycząca diagnostyki zespołu Cushinga][12], pkt 3.1–3.8, podkreśla potrzebę uwzględnienia ekspozycji na glikokortykosteroidy oraz odróżnienia częstych, nieswoistych objawów od obrazu wymagającego ukierunkowanej oceny. Nie zaleca powszechnego badania osób wyłącznie dlatego, że występuje u nich częsta cecha, np. depresja. Przypadkowe oznaczenie kortyzolu w surowicy lub ACTH nie jest zalecaną metodą rozpoznawania zespołu Cushinga. [Konsensus Pituitary Society z 2021 r.][13] opisuje hiperkortyzolemię nienowotworową, która może współwystępować między innymi z zaburzeniami psychicznymi; wyniki wybranych badań mogą wówczas być nieprawidłowe. To nie oznacza, że zaburzenia psychiczne wykluczają zespół Cushinga lub że objawy osoby mają mniejsze znaczenie. W razie złożonego obrazu potrzebna jest właściwa ocena endokrynologiczna i odrębne wsparcie zdrowia psychicznego.
+
+### Stacja G1. Metryka wyniku i pytanie kliniczne
+
+W fikcyjnej karcie zapisano „podwyższony kortyzol”, ale nie podano daty, rodzaju próbki ani metody. Inna karta zawiera kilka narastających objawów i niekompletną historię preparatów. Grupa nie ustala diagnozy, nie zleca badania ani nie proponuje zmiany terapii. Sporządza metrykę: co zmierzono, jaki był cel, chronologia zgłoszeń, co pozostaje nieznane i jaka rola zawodowa może zweryfikować dane. Uczestnik oddziela opis zaburzeń snu i nastroju od etykiety rozpoznania. Brak pełnego zestawu danych nie jest podstawą do odrzucenia zgłoszenia.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| ZP19 | Pojedynczy przypadkowy kortyzol nazwano rozpoznaniem zespołu Cushinga. | Rozróżnić wynik od właściwej oceny diagnostycznej. |
+| ZP20 | Chorobę endokrynologiczną wykluczono tylko dlatego, że osoba ma depresję. | Nie wykluczać współwystępowania. |
+| ZP21 | W opisie pominięto historię preparatów glikokortykosteroidowych. | Zachować brak i przekazać go zespołowi. |
+| ZP22 | Wyniki niezgodne zinterpretowano jako celowe wprowadzanie w błąd. | Nie przypisywać intencji; opisać rozbieżność. |
+| ZP23 | Wszystkie trudności zawodowe przypisano jednemu hormonowi. | Oddzielić funkcjonowanie, kontekst i nieustaloną etiologię. |
+| ZP24 | W modelu wystąpiło ciężkie zagrożenie zdrowia. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za rzeczowy przekaz ze wskazaniem granic. Nie badamy osób, nie wykonujemy prób dynamicznych i nie modyfikujemy leczenia. Zachowana mapa H5P pozostaje powiązana z rozdziałem.
+
+
 ## Bibliografia
 
 1. NICE. *Thyroid disease: assessment and management*, NG145. [Zalecenia](https://www.nice.org.uk/guidance/ng145/chapter/recommendations).
@@ -158,5 +178,10 @@ Po dwa punkty za kartę i cztery za wskazanie granic wnioskowania oraz właściw
 11. ADA. [Summary of Revisions: Standards of Care in Diabetes—2027][11], EN.
 [10]: https://doi.org/10.2337/dci26-0122
 [11]: https://diabetesjournals.org/care/article-split/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes
+
+12. Endocrine Society. [Diagnosis of Cushing’s Syndrome][12], zalecenia 3.1–3.8, 2008, EN.
+13. Fleseriu M i wsp. [Consensus on Diagnosis and Management of Cushing’s Disease: A Guideline Update][13]. Lancet Diabetes Endocrinol. 2021;9:847–875, EN; sekcja dotycząca hiperkortyzolemii nienowotworowej.
+[12]: https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome
+[13]: https://pmc.ncbi.nlm.nih.gov/articles/PMC8743006/
 
 Źródła sprawdzono 24–28.12.2026. Niezależna recenzja endokrynologiczna i psychiatryczna oraz import Moodle pozostają do wykonania.
