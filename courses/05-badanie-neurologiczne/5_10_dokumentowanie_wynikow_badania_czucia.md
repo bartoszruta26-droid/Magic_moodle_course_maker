@@ -804,11 +804,11 @@ Poniższy wzór jest propozycją dydaktyczną. Powinien zostać dostosowany do d
 
 ### Stacja 1. Mapa i opis modalności
 
-**Zadanie:** pacjent symulowany zgłasza drętwienie lewej dłoni. Uczestnik wykonuje ukierunkowane badanie dotyku lekkiego i bodźca ostrego, sporządza mapę i zapis.
+**Zadanie:** z fikcyjnego raportu o drętwieniu lewej dłoni uczestnik sporządza mapę i zapis. Nie wykonuje badania dotyku ani prób z bodźcami na osobach.
 
 **Oceniane elementy:**
-- wyjaśnienie badania i uzyskanie zgody;
-- poprawne porównanie stron;
+- rozpoznanie informacji o zakresie i zgodzie w fikcyjnym raporcie;
+- poprawne rozróżnienie opisanych stron;
 - oddzielny zapis modalności;
 - rozdzielenie objawów zgłaszanych i wykazanych;
 - czytelna legenda mapy;
@@ -1061,6 +1061,21 @@ Dobrze sporządzona dokumentacja nie jest najdłuższa, lecz taka, która wierni
 
 ---
 
+## 23a. Pracownia dokumentacyjna: trzy daty i identyfikowalność korekty
+
+Rozporządzenie dotyczące dokumentacji medycznej (tekst jednolity Dz.U. 2026 poz. 1391, §4) wymaga niezwłocznego dokonania wpisu po świadczeniu oraz zachowania integralności danych. Wpisy i ich zmiany powinny identyfikować osobę dokonującą zapisu. W przypadku błędu w dokumentacji papierowej pierwotny zapis zostaje zachowany, a korekta wymaga odnotowania przyczyny, daty i osoby. Nie należy mechanicznie przenosić sposobu korekty papieru na rozwiązania cyfrowe; system elektroniczny musi zachowywać właściwy ślad zmian. Standard GMC, punkty 69–71, podobnie akcentuje rzetelność, aktualność i odpowiedzialność, ale dotyczy innego systemu zawodowego niż polski.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| CZ1 | Zdarzenie opisano o 09:00, wpis utworzono 09:15, korektę 10:30. | Zachować trzy czasy, różnica zdarzenie–wpis 15 min i wpis–korekta 75 min. |
+| CZ2 | W fikcyjnym papierowym zapisie pomylono stronę. | Rozpoznać konieczność zachowania śladu korekty, jej przyczyny, daty i autora. |
+| CZ3 | Przy kopii starego raportu zmieniono datę na aktualną. | Odróżnić źródło historyczne od nowej oceny. |
+| CZ4 | W dokumentacji cyfrowej brak tożsamości osoby zmieniającej wpis. | Zgłosić lukę w identyfikowalności właściwej osobie. |
+| CZ5 | Jednej modalności nie oceniono, wpisano „prawidłowo”. | Zachować status nieoceniona, nie wytwarzać wyniku. |
+| CZ6 | W scenariuszu odnotowano ciężkie nagłe pogorszenie przed ukończeniem formularza. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+W 16 modelowych kartach 12 zawiera czas zdarzenia, 10 identyfikator autora, 8 oba pola. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt metadanych, nie ocena prawidłowości badania. Nie tworzymy prawdziwych dokumentów medycznych. [H5P: cztery pola korekty zapisu](h5p/05_10_cztery_pola_korekty_zapisu.h5p) — hotspoty, cztery wybierane obrazy, autorski GIF 3,2 s i trzy pytania z objaśnieniami. Alternatywa: tabela. Pakiet content-only; render i Moodle otwarte.
+
 ## 24. Bibliografia i źródła
 
 Poniższe źródła dobrano z uwzględnieniem standardów międzynarodowych, organizacji medycznych, instytucji państwowych i literatury naukowej. Linki prowadzą do źródeł pierwotnych lub oficjalnych stron organizacji. Przed wykorzystaniem formularza, skali lub przepisu w praktyce należy sprawdzić aktualne wydanie i warunki licencyjne.
@@ -1084,6 +1099,9 @@ Poniższe źródła dobrano z uwzględnieniem standardów międzynarodowych, org
 17. Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta, w szczególności art. 20–25 i 26–29. [Elektroniczny Dziennik Ustaw – tekst jednolity Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html). Przy stosowaniu należy uwzględnić późniejsze nowelizacje.
 18. Rozporządzenie Ministra Zdrowia z dnia 6 kwietnia 2020 r. w sprawie rodzajów, zakresu i wzorów dokumentacji medycznej oraz sposobu jej przetwarzania, tekst jednolity ogłoszony obwieszczeniem z 4 września 2026 r., Dz.U. 2026 poz. 1391. [Oficjalny tekst PDF w systemie ELI / Sejm](https://api.sejm.gov.pl/eli/acts/DU/2026/1391/text.pdf).
 19. Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO). [EUR-Lex – tekst rozporządzenia](https://eur-lex.europa.eu/eli/reg/2016/679/oj).
+
+20. Minister Zdrowia. [Dz.U. 2026 poz. 1391, §4, str. 6](https://eli.gov.pl/api/acts/DU/2026/1391/text/O/D20261391.pdf#page=6), PL; odczyt 28.12.2026.
+21. GMC. [Good medical practice, Domain 3, nr 69–71](https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-3-colleagues-culture-and-safety), EN; odsyłacz do standardu brytyjskiego.
 
 ### Materiały edukacyjne uzupełniające
 
