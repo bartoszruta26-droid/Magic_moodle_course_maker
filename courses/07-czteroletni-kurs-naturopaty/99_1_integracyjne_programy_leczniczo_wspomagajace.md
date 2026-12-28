@@ -126,6 +126,25 @@ Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Wszyst
 
 [H5P: cztery pola porównania opcji](h5p/99_01_cztery_pola_porownania_opcji.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: obie tabele. Wspólny szablon graficzny, zoptymalizowane PNG; pakiet content-only, renderowanie i import otwarte.
 
+## 9. Pracownia piąta: obserwacja, porównanie i hipoteza przyczynowa
+
+Ocena programu wspomagającego ma dwa różne cele: sprawdzenie, czy osoba zgłasza osiągnięcie uzgodnionego celu, oraz ustalenie, czy określony składnik rzeczywiście odpowiada za zmianę. Pierwsze pytanie może być przedmiotem indywidualnej rozmowy, drugie wymaga odpowiedniego projektu badania. NCCIH w przewodniku po publikacjach [8] rozróżnia m.in. badania laboratoryjne, obserwacyjne, kliniczne i przeglądy. Sam typ badania nie gwarantuje jakości; trzeba sprawdzić dobór uczestników, metodę oceny i potencjalne błędy. Lista kontrolna NCCIH [9] zachęca też do sprawdzenia znaczenia wyniku dla zdrowia i jakości życia, podobieństwa badanej grupy oraz finansowania.
+
+Rozważ trzy modelowe raporty, dotyczące wyłącznie wymyślonych usług organizacyjnych, bez interwencji medycznej. W pierwszym odsetek osób, które wykonały swój cel, wzrósł z 30% do 50%. Drugi ma jednocześnie grupę porównawczą, w której odsetek wzrósł z 32% do 50%. Trzeci obejmuje tylko uczestników odpowiadających na ankietę końcową. Żaden raport nie zawiera informacji potrzebnych do samodzielnego wykazania działania przyczynowego.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| IP7 | Pierwszy wzrost przypisano jednemu składnikowi wieloelementowego programu. | Wskaż inne możliwe wyjaśnienia, w tym równoczesne działania i upływ czasu. |
+| IP8 | W grupie porównawczej także nastąpiła poprawa. | Opisz obie zmiany osobno; sprawdź porównywalność grup i projekt badania. |
+| IP9 | Ankietę końcową wypełniły tylko osoby zadowolone z usługi. | Zbadaj selekcję odpowiedzi; nie uogólniaj wyniku na wszystkich. |
+| IP10 | Dodatni wynik z modelu laboratoryjnego uznano za potwierdzenie skuteczności klinicznej. | Odróżnij hipotezę mechanizmu od dowodu korzyści u ludzi. |
+| IP11 | Raport podał różnicę statystyczną, nie opisano jej znaczenia funkcjonalnego. | Sprawdź wielkość efektu, niepewność oraz cel ważny dla osoby. |
+| IP12 | Dostawca finansował badanie i nie podano danych o szkodach. | Oznacz konflikt interesów i brak danych; nie przesądzaj ani bezpieczeństwa, ani fałszu. |
+
+### Pracownia szósta: dwa przyrosty
+
+Model A: +20 punktów procentowych, model B: +18 punktów. Prosta różnica przyrostów to 2 punkty procentowe. Jest to arytmetyczny opis danych, nie ustalenie przyczynowości ani skuteczności metody. W fikcyjnym modelu 40 zaproszonych osób 25 wypełniło ankietę (62,5%), 15 nie odpowiedziało (37,5%). Nie dopisujemy odpowiedzi brakujących osób. Uczestnik przygotowuje neutralną informację, wskazując źródło, ograniczenie, alternatywne wyjaśnienie i pytanie do właściwego zespołu. Nie modyfikuje leczenia i nie proponuje dodatkowych produktów. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Global traditional medicine strategy 2025–2034. 2025. [WHO](https://www.who.int/publications/i/item/9789240113176).
@@ -136,5 +155,8 @@ Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Wszyst
 
 6. NICE. [Shared decision making NG197, §1.2.10–1.2.14, 1.4.5–1.4.11](https://www.nice.org.uk/guidance/ng197/chapter/Recommendations), EN, odczyt 28.12.2026.
 7. NCCIH. [Be an Informed Consumer](https://www.nccih.nih.gov/health/be-an-informed-consumer), EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+8. NCCIH. [How To Make Sense of a Scientific Journal Article – Types of Research](https://www.nccih.nih.gov/health/know-science/how-to-make-sense-of-a-scientific-journal-article/methods/types-of-research), EN, odczyt 28.12.2026.
+9. NCCIH. [Checklist for Understanding Health News Stories](https://www.nccih.nih.gov/health/know-science/facts-health-news-stories/checklist-for-understanding-health-news-stories), EN, odczyt 28.12.2026. Odsyłacze do materiałów edukacyjnych instytucji; bez reprodukcji ich treści lub grafiki.
 
 Źródła sprawdzone 23 i 28.12.2026. Przykłady, dane i diagram autorskie; niezależna recenzja kliniczna, walidacja diagramu i próba importu Moodle pozostają do wykonania.
