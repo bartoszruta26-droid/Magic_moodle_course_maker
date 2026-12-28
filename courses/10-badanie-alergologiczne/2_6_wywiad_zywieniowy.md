@@ -93,6 +93,23 @@ Rozpatrujemy wyłącznie już opisane, fikcyjne zdarzenia. W żadnym przypadku n
 
 **Ćwiczenie:** sporządź dwa odrębne wiersze z datą, źródłem i czasem trwania fikcyjnych epizodów oraz wskaż pytanie do alergologa. Nie przeprowadzamy rzeczywistych badań ani nie wprowadzamy zmian żywienia. Dotychczasowy H5P pozostaje powiązany.
 
+## 6. Stacja E. Wywiad o trudnościach żywieniowych i wsparciu specjalistycznym
+
+W wytycznych EAACI dotyczących postępowania w potwierdzonej alergii pokarmowej IgE-zależnej [4] zalecenie 3 dotyczy zindywidualizowanego, dostosowanego do wieku wsparcia żywieniowego, z udziałem dietetyka w złożonych przypadkach, jeżeli jest dostępny. Tabela 1 klasyfikuje to zalecenie jako warunkowe, przy bardzo niskiej pewności dowodów. Uzasadnienie wskazuje m.in. na ryzyko niedostatecznej podaży składników odżywczych, ograniczenia wynikające z sytuacji społecznej, różnorodność zwyczajów żywieniowych i wpływ na samopoczucie. Nie jest to zalecenie automatycznego rozpoznawania alergii z wywiadu, eliminowania produktów, wprowadzania zamienników czy sprawdzania tolerancji w domu. Zakres badania i postępowania indywidualnego pozostaje w gestii właściwego zespołu.
+
+W pracowni analizujemy już opisane, syntetyczne informacje dotyczące dostępu do posiłków, trudności związanych z organizacją żywienia i wcześniej udokumentowanego wsparcia. Nie liczymy indywidualnego zapotrzebowania ani nie tworzymy jadłospisu. Wskazujemy odrębne pytania do alergologa i dietetyka oraz zaznaczamy niepewność.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WŻ19 | Brak informacji o rozpoznaniu, ale źródło dotyczy potwierdzonej alergii. | Zachować różnicę między zakresem populacji i fikcyjnym opisem. |
+| WŻ20 | W modelu rodzina zgłasza trudność dostępu do odpowiednich posiłków. | Uwzględnić barierę organizacyjną w przekazie do zespołu. |
+| WŻ21 | Sam opis ograniczonego jadłospisu nazwano rozpoznaniem niedoboru. | Rozdzielić informację o żywieniu od oceny klinicznej. |
+| WŻ22 | Zalecenie warunkowe przedstawiono jako bezwzględny nakaz. | Zachować kategorię GRADE i kontekst. |
+| WŻ23 | Brak danych o poradnictwie nazwano dowodem braku wsparcia. | Zaznaczyć niekompletną dokumentację. |
+| WŻ24 | Fikcyjna karta dotyczy niepokoju związanego z jedzeniem. | Uszanować relację; pytanie o właściwe wsparcie przekazać specjaliście. |
+
+W dwudziestu modelowych kartach piętnaście opisuje barierę, dwanaście źródło wcześniejszego zalecenia, dziewięć oba. Oba: 45%; co najmniej jedno: 90%; żadnego: 10%. To miernik kompletności, nie skala ryzyka niedoborów czy reakcji. Wykonaj dwa poprawione zapisy z rozróżnieniem potwierdzonych faktów i pytań. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Food allergy in under 19s: assessment and diagnosis, CG116, §1.1.3](https://www.nice.org.uk/guidance/cg116/chapter/Recommendations), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji.
@@ -100,5 +117,7 @@ Rozpatrujemy wyłącznie już opisane, fikcyjne zdarzenia. W żadnym przypadku n
 2. Parlament Europejski i Rada. [Rozporządzenie (UE) 1169/2011, tekst skonsolidowany z 1.04.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A02011R1169-20250401), art. 9, 21, 44 i załącznik II, PL. Odczyt 28.12.2026; przed wykorzystaniem prawnym należy sprawdzić aktualną wersję. Odsyłacz do aktu bez reprodukcji dokumentu.
 
 3. EAACI. [New clinical guidelines for the diagnosis of immediate-type food allergies](https://eaaci.org/news/new-clinical-guidelines-for-the-diagnosis-of-immediate-type-food-allergies-are-launched/), 2023, EN; wytyczne doi:10.1111/all.15902. Odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
+
+4. EAACI. [Guidelines on the Management of IgE-Mediated Food Allergy, zalecenie 3](https://eaaci.org/guidelines-position-papers/eaaci-guidelines-on-the-management-of-ige-mediated-food-allergy/), EN, doi:10.1111/all.16345; [tabela 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC11724237/pdf/#page=4), odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Cel rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna i pedagogiczna oraz import Moodle otwarte.
