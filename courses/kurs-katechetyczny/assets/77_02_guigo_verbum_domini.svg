@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
+<title id="title">Guigo II i Verbum Domini 87</title>
+<desc id="desc">G: cztery pojęcia Guigona. V: cztery pojęcia i actio w VD87. R: odrębne źródła. B: granica, nie pomiar osoby i nie praktyka.</desc>
+<rect width="900" height="460" fill="#f3f6fa"/>
+<text x="35" y="46" font-size="26" font-family="sans-serif" fill="#182f47">Dwa źródła: porównanie słownika i zakresu</text>
+<g transform="translate(35,80)">
+<rect width="385" height="150" rx="14" fill="#dbeafe" stroke="#435970" stroke-width="2"/>
+<text x="20" y="38" font-family="sans-serif" font-weight="bold" font-size="25" fill="#182f47">G · Guigo II</text>
+<text x="20" y="77" font-family="sans-serif" font-size="18" fill="#182f47">Cztery pojęcia</text>
+<g stroke="#435970" fill="#fff"><rect x="230" y="90" width="25" height="25"/><rect x="264" y="90" width="25" height="25"/><rect x="298" y="90" width="25" height="25"/><rect x="332" y="90" width="25" height="25"/></g>
+</g>
+<g transform="translate(480,80)">
+<rect width="385" height="150" rx="14" fill="#fef3c7" stroke="#435970" stroke-width="2"/>
+<text x="20" y="38" font-family="sans-serif" font-weight="bold" font-size="25" fill="#182f47">V · Verbum Domini 87</text>
+<text x="20" y="77" font-family="sans-serif" font-size="18" fill="#182f47">Cztery pojęcia i actio</text>
+<g stroke="#435970" fill="#fff"><rect x="230" y="90" width="19" height="25"/><rect x="255" y="90" width="19" height="25"/><rect x="280" y="90" width="19" height="25"/><rect x="305" y="90" width="19" height="25"/><rect x="340" y="90" width="25" height="25" fill="#dbeafe"/></g>
+</g>
+<g transform="translate(35,260)">
+<rect width="385" height="150" rx="14" fill="#dcfce7" stroke="#435970" stroke-width="2"/>
+<text x="20" y="38" font-family="sans-serif" font-weight="bold" font-size="25" fill="#182f47">R · Relacja</text>
+<text x="20" y="77" font-family="sans-serif" font-size="18" fill="#182f47">Zachowaj dwa odsyłacze</text>
+<rect x="253" y="88" width="48" height="34" fill="white" stroke="#435970"/><rect x="318" y="88" width="48" height="34" fill="white" stroke="#435970"/><path d="M301 105h17" stroke="#435970" stroke-width="2"/>
+</g>
+<g transform="translate(480,260)">
+<rect width="385" height="150" rx="14" fill="#ede9fe" stroke="#435970" stroke-width="2"/>
+<text x="20" y="38" font-family="sans-serif" font-weight="bold" font-size="25" fill="#182f47">B · Granica</text>
+<text x="20" y="77" font-family="sans-serif" font-size="18" fill="#182f47">Nie pomiar i nie praktyka</text>
+<rect x="293" y="82" width="67" height="45" fill="white" stroke="#435970"/><path d="M299 88l55 33m0-33-55 33" stroke="#435970" stroke-width="3"/>
+</g>
+<text x="35" y="443" font-family="sans-serif" font-size="16" fill="#182f47">Autorski diagram lektury dokumentów · nie praktyka modlitewna ani ocena osoby</text>
+</svg>
