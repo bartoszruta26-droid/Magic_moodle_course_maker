@@ -60,6 +60,36 @@ Karta fikcyjnego kontaktu: informacja od osoby, sprawdzalna obserwacja, potrzeba
 
 Ocena (20 pkt): rozróżnienie dziedzin 4, trzy przykłady obserwacja–interpretacja 3, sześć kart 6, komunikacja i bezpieczeństwo 4, rachunek i ograniczenia 3. Nierespektowanie odmowy, rozpoznawanie zaburzenia bez kompetencji lub ignorowanie zagrożenia wymaga korekty niezależnie od wyniku.
 
+## 6a. Pracownia IV – uczenie się a wynik uzyskany bezpośrednio po nauce
+
+Psychologia ogólna rozróżnia między innymi przygotowanie informacji do zapamiętania, jej utrzymanie oraz późniejsze wydobywanie [5]. Odtworzenie treści w jednej sytuacji nie mierzy wszystkich tych procesów osobno. W dwóch eksperymentach Roedigera i Karpickego [6] studenci uczyli się tekstów i porównywano ponowne czytanie z przypominaniem treści. Przy ocenie po pięciu minutach korzystniej wypadło ponowne studiowanie, natomiast przy późniejszych terminach (dwa dni lub tydzień) przewagę miały warunki z wcześniejszym przypominaniem. To wynik określonego badania edukacyjnego, nie dowód rozpoznania zaburzenia pamięci ani skuteczności terapii. Nie pozwala ustalić jednego optymalnego schematu uczenia dla wszystkich osób.
+
+### Stacja IVa. Czytanie przykładowego wyniku
+
+Poniższa tabela zawiera wyłącznie liczby wymyślone na potrzeby rachunku. Nie przedstawia danych z artykułu. Nie wykonujemy testów pamięci uczestników kursu ani nie zbieramy ich wyników. Oceniana jest umiejętność interpretacji opublikowanego badania i modelowych danych.
+
+| Fikcyjna grupa | Poprawne odpowiedzi na 100 pytań-modeli od razu | Poprawne odpowiedzi po tygodniu |
+|---|---:|---:|
+| A | 82 | 51 |
+| B | 75 | 63 |
+
+Różnica A minus B na początku wynosi 7 punktów procentowych, po tygodniu minus 12. Nie oznacza to, że dokładnie 12 osób z grupy B ma lepszą pamięć; jednostką są odpowiedzi. Dwa pomiary na pytaniach nie są automatycznie niezależne. Nie znamy zmienności, braków ani przyczyn różnicy w modelu. Wynik należy ograniczyć do fikcyjnego zadania, nie przenosić na pacjentów lub ich zdolności.
+
+| Karta | Modelowy błąd lub trudność | Kierunek rozwiązania |
+|---|---|---|
+| PS7 | Wynik bezpośredni przedstawiono jako dowód efektu po tygodniu. | Rozróżnij momenty oceny. |
+| PS8 | Początkowa przewaga A nie występuje później. | Przelicz różnice z tym samym mianownikiem. |
+| PS9 | Liczbę odpowiedzi zamieniono na liczbę osób. | Oznacz jednostkę analizy. |
+| PS10 | Fikcyjną tabelę nazwano danymi publikacji. | Zachowaj oznaczenie modelu, sprawdź źródło. |
+| PS11 | Wyższy wynik grupy uznano za rozpoznanie kliniczne dla uczestnika. | Nie dokonuj diagnozy na podstawie zadania dydaktycznego. |
+| PS12 | Osoba wybrała inną dostępną formę pracy i uznano ją za mniej zdolną. | Oceniaj znajomość treści, nie preferencje formy ani osoby. |
+
+### Stacja IVb. Wnioski dla organizacji kursu
+
+Zaproponuj dwa pytania formacyjne dotyczące neutralnych pojęć, z odpowiedzią i objaśnieniem, które można wykorzystać podczas nauki na różnych etapach. To ćwiczenie projektowania materiałów, bez eksperymentu na ludziach, oceny psychologicznej lub wymuszenia udziału. Uwzględnij tekstowy odpowiednik aktywności, możliwość samodzielnego przejścia i język zrozumiały dla odbiorcy.
+
+[H5P: cztery pola uczenia się](h5p/65_01_cztery_pola_uczenia_sie.h5p) — numerowana klikalna plansza, cztery wybierane etapy, GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: obie tabele. Ilustracje abstrakcyjne, bez danych osób. Pakiet content-only, renderowanie oraz import wymagają pilotażu.
+
 ## Bibliografia
 
 1. World Health Organization. Mental health: strengthening our response. [WHO](https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response).
@@ -67,4 +97,7 @@ Ocena (20 pkt): rozróżnienie dziedzin 4, trzy przykłady obserwacja–interpre
 3. Ministerstwo Zdrowia. Gdzie uzyskać pomoc psychologiczną i psychiatryczną? [Gov.pl](https://www.gov.pl/web/zdrowie/gdzie-uzyskac-pomoc-psychologiczna-i-psychiatryczna).
 4. World Health Organization, War Trauma Foundation, World Vision International. Psychological first aid: guide for field workers. Geneva: WHO; 2011. [WHO IRIS](https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf).
 
-Źródła sprawdzono 24.12.2026. Recenzja i próba importu Moodle pozostają otwarte.
+5. OpenStax. [Psychology 2e, 8.1 How Memory Functions](https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions), EN; licencja książki CC BY-NC-SA zgodnie z [przedmową](https://openstax.org/books/psychology-2e/pages/preface), odsyłacz bez reprodukcji.
+6. Roediger HL, Karpicke JD. Test-enhanced learning: taking memory tests improves long-term retention. Psychol Sci. 2006;17(3):249–255. doi:10.1111/j.1467-9280.2006.01693.x. [PubMed](https://pubmed.ncbi.nlm.nih.gov/16507066/), EN, abstrakt badania. Odczyt 28.12.2026; odsyłacz bez reprodukcji publikacji.
+
+Źródła sprawdzono 24 i 28.12.2026. Recenzja i próba importu Moodle pozostają otwarte.
