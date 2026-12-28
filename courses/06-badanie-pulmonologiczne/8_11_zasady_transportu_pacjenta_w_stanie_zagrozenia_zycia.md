@@ -126,6 +126,25 @@ Lista WHO Acute Transfer Checklist [3] zawiera w części końcowej pytanie o po
 
 W wymyślonym zestawieniu 20 rekordów 16 ma potwierdzony czas przybycia, 13 odrębny opis stanu po przybyciu, 11 oba. Oba: 55%; tylko czas: 5; tylko opis: 2; brak obu: 2. To kompletność zapisów, a nie odsetek bezpiecznych transferów. Uczestnik poprawia dwa rekordy, wskazując źródło, czas, brak oraz odpowiedzialny zespół. Po dwa punkty za kartę i cztery za rachunek z ograniczeniami. Nie wykonujemy transportu ani działań na osobach, nie obsługujemy aparatury. H5P pozostaje powiązany.
 
+## 7.3. Pracownia F. Informacja dla pacjenta i uprawnionej osoby wspierającej
+
+ICS/FICM 2026, rozdział 14 i pkt 21.9 [8], zwraca uwagę na komunikację z chorym i bliskimi podczas transferu, informację pisemną oraz przekaz wiadomości po zakończeniu przekazania. Rekomendacje mają kontekst brytyjski. W polskiej praktyce zakres udzielania informacji i ustalenie uprawnionego odbiorcy należą do właściwego personelu zgodnie z prawem i procedurami placówki. Samo pokrewieństwo, obecność lub znajomość numeru telefonu nie jest dowodem prawa do wszelkiej dokumentacji. W warsztacie rozróżniamy informację dla klinicznego odbiorcy, neutralną wiadomość organizacyjną oraz status jej uzgodnienia. Nie kontaktujemy się z rzeczywistymi osobami, nie rozstrzygamy o transporcie ani nie obsługujemy aparatury.
+
+### Stacja F1. Zakres informacji
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| TR19 | Wysłano wiadomość, nie potwierdzono uprawnienia odbiorcy. | Oznaczyć brak; ustalenie pozostawić właściwemu personelowi. |
+| TR20 | Osoba potrzebuje innego formatu neutralnej informacji. | Rozpoznać preferencję i możliwość dostosowania. |
+| TR21 | Przypuszczalny termin przybycia podano jako pewny. | Wyraźnie oddzielić przewidywanie od potwierdzenia. |
+| TR22 | W modelu skopiowano pełny przekaz kliniczny do wiadomości organizacyjnej. | Rozpoznawać odmienny cel i zakres, chronić prywatność. |
+| TR23 | Potwierdzono przybycie, lecz nie ma informacji o powiadomieniu uprawnionej osoby. | Zachować odrębne statusy bez domysłów. |
+| TR24 | Fikcyjna karta zawiera bezpośrednie zagrożenie przy uzupełnianiu rejestru. | W sytuacji faktycznej natychmiast uzyskać pomoc, nie czekać na wpis. |
+
+### Stacja F2. Audyt formularza
+
+W 16 modelowych kartach 12 wskazuje właściwego adresata, dziewięć status przekazania informacji, siedem oba. Oba: 43,75%; tylko adresat: 5; tylko status: 2; brak obu: 2. Wynik dotyczy dokumentacji, nie bezpieczeństwa transferu. Uczestnik poprawia dwa zapisy, odróżniając informację potwierdzoną, niewiadomą i rolę odpowiedzialnego zespołu. Po dwa punkty za kartę oraz cztery za rachunek i ograniczenia. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. Intensive Care Society. Guidance on the Transfer of the Critically Ill Adult. Wyd. 5. 2026. [Aktualizacja i publikacja](https://ics.ac.uk/resource/new-edition-of-the-guidance-on-the-transfer-of-the-critically-ill-adult-is-now-published.html).
@@ -137,5 +156,7 @@ W wymyślonym zestawieniu 20 rekordów 16 ma potwierdzony czas przybycia, 13 odr
 6. WHO. [Prehospital emergency care – operational guidance for ambulance systems](https://www.who.int/publications/i/item/9789240114067), 2025, EN; [sekcja 2.6.25](https://iris.who.int/bitstream/handle/10665/382772/9789240114067-eng.pdf?sequence=1#page=122). Ponownie odczytano [ICS/FICM 2026, rozdz. 21](https://www.ficm.ac.uk/sites/ficm/files/documents/2026-04/The%20Transfer%20Of%20The%20Critically%20Ill%20Adult_edition5_2026_FINALs.pdf#page=52), 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 7. WHO. [Acute Transfer Checklist, część końcowa – potwierdzenie przybycia](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/ect/acute-transfer-checklist.pdf#page=1), EN, ponowny odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
+
+8. ICS/FICM. The Transfer of the Critically Ill Adult, wyd. 5, 2026. [Rozdz. 14](https://www.ficm.ac.uk/sites/ficm/files/documents/2026-04/The%20Transfer%20Of%20The%20Critically%20Ill%20Adult_edition5_2026_FINALs.pdf#page=39), [pkt 21.9](https://www.ficm.ac.uk/sites/ficm/files/documents/2026-04/The%20Transfer%20Of%20The%20Critically%20Ill%20Adult_edition5_2026_FINALs.pdf#page=52), EN. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentu.
 
 Materiał dydaktyczny do niezależnej recenzji klinicznej, dostosowania do procedur lokalnych i próby importu Moodle.
