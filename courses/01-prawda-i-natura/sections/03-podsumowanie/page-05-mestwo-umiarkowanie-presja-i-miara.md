@@ -244,3 +244,68 @@ Dostępność adresów i opisy zweryfikowano w wynikach 25.12.2026. Nie odtworzo
 **Męstwo**: w kontekście omawianej tradycji stałość dążenia do dobra w przeciwnościach. **Brawura**: nieuzasadniona śmiałość, która nie bierze odpowiednio pod uwagę zagrożeń albo środków. **Umiarkowanie**: cnota właściwej miary korzystania z dóbr i kierowania pragnieniami. **Kompromis**: uzgodnienie możliwe w sprawach podlegających negocjowaniu, a nie metoda ustalania faktu bez źródeł. **Proporcjonalność środka**: w modelu zgodność sposobu działania z uzasadnionym celem, sytuacją i szacunkiem do człowieka. **Wsparcie**: pomoc umożliwiająca działanie bez niepotrzebnego narażania siebie i innych.
 
 Wspólna lekcja czterech cnót pokazuje, że troska o prawdę wymaga nie tylko poprawnego wnioskowania. Wymaga także wytrwania, szacunku dla osoby, właściwej miary i gotowości do korekty. Uczestnik potrafiący wyjaśnić błąd bez upokarzania rozmówcy, odmówić poświadczenia nieznanej informacji i zwrócić się o pomoc wykazał konkretną kompetencję argumentacyjną. Nie oznacza to wydawania orzeczenia o jego wartości moralnej. To właśnie rozróżnienie pozwala prowadzić zajęcia profesjonalnie i z poszanowaniem godności.
+
+
+## 9. 📖 Pracownia lektury: pięć zjawisk podobnych do męstwa w Etyce nikomachejskiej III.8
+
+Wcześniejsza pracownia stałości dotyczyła relacji między pojedynczym czynem a trwałą sprawnością. Tu pytamy o odrębną rzecz: dlaczego Arystoteles w księdze III, rozdziale 8 (1116a–1117a), odróżnia pięć postaci tego, co bywa nazywane męstwem, od cnoty w ścisłym sensie? Uczymy się czytać jego własną argumentację. Nie klasyfikujemy osób, nie budujemy testów charakteru i nie przewidujemy ich reakcji. Zadania nie odtwarzają historycznych sytuacji walki, przemocy ani zagrożeń. Każda karta dotyczy wyłącznie wymyślonego zdania na papierze o redakcji katalogu wystawy.
+
+### 9.1. Pięć racji w tekście filozoficznym
+
+W rozdziale III.8 Arystoteles opisuje różne podstawy zachowań, które mogą być podobnie nazywane. W kontekście starożytnej wspólnoty politycznej omawia postępowanie wynikające z uznania i wstydu, szczególnie związanego z honorem. Nie stawia wszystkich postaci na jednym poziomie; pierwsza może być pod pewnym względem bliższa męstwu w sensie cnoty. Rozpatruje również działanie wynikające z przymusu, które uważa za mniej analogiczne. To opis jego historycznego stanowiska, nie uzasadnienie wywierania nacisku.
+
+Kolejne przypadki to doświadczenie i rozeznanie sytuacji, pobudzenie związane z emocjami, nadmierne zaufanie do przewagi wynikające z wcześniejszych powodzeń oraz niewiedza o tym, czego sytuacja dotyczy. Filozof wskazuje, że podobny przebieg czynności może mieć różne racje i może zmienić się po zmianie informacji. W jego koncepcji cnota wymaga odpowiedniej dyspozycji i właściwej racji związanej ze szlachetnym celem. Samo działanie z podanych wyżej przyczyn nie jest wystarczającym uzasadnieniem przypisania męstwa w ścisłym sensie. Rozdział nie głosi, że doświadczenie, emocje czy pewność nigdy nie mogą towarzyszyć cnocie.
+
+| Skrót autorski | Wątek źródłowy III.8 | Co należy rozróżnić w kartach |
+|---|---|---|
+| H | Honor i społeczne uznanie | Czy podano rację zewnętrznego uznania? |
+| D | Doświadczenie | Czy racja dotyczy znajomości okoliczności? |
+| E | Pobudzenie emocjonalne | Czy w opisie występuje jedynie pobudzenie? |
+| P | Przekonanie o powodzeniu | Czy uzasadnienie opiera się na przewadze lub wcześniejszym powodzeniu? |
+| N | Niewiedza | Czy brakowało informacji o istotnej okoliczności? |
+| G | Granica modelu | Czy zapis pozwala ocenić tylko rację, nie człowieka? |
+
+Dwa ostatnie wątki wymagają szczególnej uwagi. P dotyczy podanej pewności co do powodzenia, N zaś niedostępności informacji o relewantnym stanie rzeczy. To różne zdania, nawet gdy zewnętrzny wynik opisu jest taki sam. W analizie abstrakcyjnej nie dopisujemy motywów, których karta nie zawiera.
+
+W nauczaniu katolickim KKK 1808 przedstawia męstwo jako stałość i wytrwałość w dążeniu do dobra w obliczu trudności. Własny model H/D/E/P/N/G nie jest klasyfikacją doktrynalną Katechizmu. Nie ocenia wiary, świętości, zdrowia, cnót lub stanu osoby. KKK 1806 dotyczący roztropności dodatkowo pomaga pamiętać, że działanie według rozumu praktycznego ma określony cel, nie polega na maksymalizowaniu ryzyka. Ani tekst filozoficzny, ani ten warsztat nie są poleceniem podejmowania zagrożeń.
+
+### 9.2. Diagram i przykład rozwiązany
+
+![Mapa pięciu racji i granicy wniosku](h5p-01/mapa_pieciu_racji_mestwa.svg)
+
+```mermaid
+flowchart TD
+ A["Jawna racja karty fikcyjnej"] --> B["H / D / E / P / N"]
+ B --> C["Powiązanie z argumentem NE III.8"]
+ C --> D["G: wniosek tylko o racji zapisu"]
+```
+
+Alternatywa: najpierw identyfikujemy rację jawnie wpisaną w fikcyjną kartę, potem porównujemy ją z pięcioma wątkami tekstu filozoficznego, zachowujemy ograniczenia analogii.
+
+Na kartach X i Y widnieje ten sam wynik: dopisano sprostowanie do fikcyjnego katalogu. X zawiera uzasadnienie „wcześniejsze dopiski były zawsze przyjmowane, więc ten również zostanie przyjęty”. Y zawiera uzasadnienie „z reguły katalogowej wynika wymaganie wskazania rzeczywistego źródła; poprzednia karta go nie zawiera”. W modelu pierwsza karta zawiera wyraźną przesłankę P. Druga podaje rację zgodności opisu z regułą. Nie zakładamy, że X nie ma innych racji. Nie opisujemy Y jako dowodu cnoty: to tylko zapis uzasadnienia. Podobieństwo wyniku obu kart nie pozwala zastąpić jednej racji drugą.
+
+### 9.3. Cztery ćwiczenia i dwa kontrprzykłady
+
+**A.** Karta A wyjaśnia korektę katalogu wyłącznie możliwością otrzymania tytułu honorowego w fikcyjnym projekcie; karta B wyłącznie znajomością kolejności technicznego formatowania strony. Zapisz dwa właściwe skróty. Wskaż, której dodatkowej informacji brakuje, aby rozpoznać rację związaną z dobrem samego opisu. Nie analizuj osób ani nie przypisuj im intencji.
+
+**B.** W karcie C dopisano „po wcześniejszych powodzeniach spodziewam się akceptacji”, w karcie D „nie otrzymałem informacji o wymaganym załączniku”. Obie zawierają ten sam tekst korekty. Rozróżnij P i N. Stwórz wariant, w którym do D dostarczono brakującą informację, lecz nie zmieniono dotychczasowej karty C. Zapisz, które uzasadnienie wymaga ponownego odczytu. Nie przewiduj zachowania; rozpatruj tylko logiczną ważność podanej racji.
+
+**C.** Wymyślona karta E zawiera wyłącznie opis silnego pobudzenia przy odczytaniu błędnej etykiety, karta F opisuje pobudzenie i odrębne uzasadnienie korekty w oparciu o źródło. Wyjaśnij różnicę w zakresie dwóch zapisów. Czy obecność E w obu przypadkach upoważnia do stwierdzenia, że nie istnieje inna racja? Podaj odpowiedź dotyczącą informacji, nie stanu psychicznego.
+
+**D.** Karta G ma przypis „D, ponieważ autor zna podobną sytuację”. Redaktor dopisuje „to jedyna możliwa racja” mimo braku pełnego tekstu. Wskaż, które twierdzenie można zachować po porównaniu ze źródłem, a które trzeba ograniczyć. Czy doświadczenie mogłoby współwystępować z racją związaną z dobrem opisu? Przygotuj krótką notę G.
+
+**E. Kontrprzykład pierwszy.** Dwie karty mają identyczne uzasadnienie P, ale w pierwszej sprostowanie przyjęto, a w drugiej nie. Wymyśl pytanie o różnicę wyników, które nie zmieni etykiety podanej racji. Wyjaśnij, dlaczego sam wynik nie przesądza motywu.
+
+**F. Kontrprzykład drugi.** Jedna karta zawiera równocześnie H i D, a druga nie zawiera żadnej racji. Czy trzeba przypisać pierwszej tylko jeden skrót, a drugiej N? Wyjaśnij różnicę między brakiem danych na karcie a opisanym w niej brakiem wiedzy o sytuacji.
+
+### 9.4. Klucz
+
+A: H i D. Potrzeba uzasadnienia związanego z właściwym celem; brak zapisu nie oznacza braku racji. B: C reprezentuje P, D reprezentuje N; dopisanie informacji do D zmienia opis jej przesłanki, nie musi zmieniać wyniku. C: E jest podane w obu, F zawiera dodatkową rację; nie można jej usunąć ani domyślać się innych. D: D opisuje doświadczenie, nie wyłączność racji. E: identyczne uzasadnienie nie gwarantuje identycznego rezultatu, pytanie o odrębny stan katalogu nie zmienia wpisanej racji. F: H i D mogą współwystępować; pusta karta oznacza brak podstaw do przypisania skrótu, natomiast N wymaga wskazania braku wiedzy w samym opisie. 
+
+Rubryka po 0–2 pkt: trafny adres NE III.8, rozróżnienie H/D/E/P/N, zachowanie wielu racji, nieutożsamienie braku karty z N, wyraźna granica G, odrębność KKK. Maksimum 12, wyłącznie za rozumienie tekstu.
+
+[Interaktywna mapa H5P](h5p-01/mapa_pieciu_racji_mestwa.h5p) zawiera cztery grupy odkrywania (H/D, E, P/N, G), cztery slajdy, animację czterech faz bez dźwięku oraz dwa lub więcej pytań z feedbackiem. Pełny odpowiednik tekstowy powyżej nie wymaga animacji. Wzorzec i dane sprawdzono statycznie, bez importu i testu renderowania Moodle.
+
+Źródła odczytane 28.12.2026: Arystoteles, [Nicomachean Ethics III](https://classics.mit.edu/Aristotle/nicomachaen.3.iii.html) III.8, EN, oraz [Section 8 – Other things often called courage](https://pressbooks.ulib.csuohio.edu/nicomacheanethics/chapter/8-other-things-often-called-courage/), Cleveland State University Pressbooks, EN. [KKK 1806–1808](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.index.html), EN, oficjalne nauczanie katolickie.
+
+Materiały multimedialne pomocnicze: Gregory B. Sadler, [The Virtue of Courage, Philosophy Core Concepts](https://www.youtube.com/watch?v=KSHqHQzIZ3g), EN, ok. 2013 według indeksu; porównanie III.8. [Khan Academy: The Good Life – Aristotle](https://en.khanacademy.org/partner-content/wi-phi/wiphi-value-theory/wiphi-good-life/v/the-good-life-aristotle), Wi-Phi, EN, materiał o dobrostanie i etyce cnót; data nieustalona. Richard Brown, [Aristotle’s Virtue Ethics](https://onemorebrown.com/courses/ethics/aristotles-virtue-ethics/), EN, 2026 według indeksu, wykład kontekstowy dotyczący różnicy między cnotą, nadmiarem i niedomiarem. Linki i metadane odczytano, bez potwierdzenia odtwarzania lub licencji. Nie kopiowano przekładów, ilustracji ani nagrań.
