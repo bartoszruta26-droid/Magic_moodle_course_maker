@@ -861,6 +861,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Zmiany poporodowe i popromienne przysadki
 
 ### 6.3. Diagnostyka różnicowa chorób tarczycy
+- [Rozdział 6.3](6_3_diagnostyka_roznicowa_chorob_tarczycy.md) · [H5P: zakres tarczycowy](h5p/06_03_cztery_pola_zakresu_tarczycowego.h5p)
 - Nadczynność tarczycy: choroba Gravesa-Basedowa, wole guzkowe toksyczne i gruczolak toksyczny
 - Tyreotoksykoza bez zwiększonej syntezy hormonów
 - Podostre, bezbolesne i poporodowe zapalenie tarczycy

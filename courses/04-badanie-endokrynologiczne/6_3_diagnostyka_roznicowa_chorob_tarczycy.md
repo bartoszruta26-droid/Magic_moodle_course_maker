@@ -694,6 +694,8 @@ flowchart TD
 
 ## 21. Ćwiczenia praktyczne
 
+> Ćwiczenia wyłącznie na fikcyjnych danych i opisach. Nie wykonujemy badań, nie pobieramy materiału, nie podejmujemy decyzji o leczeniu lub kwalifikacji do procedur dotyczących osób.
+
 ### Ćwiczenie 1. Analiza wzorca hormonalnego
 
 Dane: TSH <0,01 mIU/l, FT4 31 pmol/l, FT3 9,5 pmol/l. Pacjent ma kołatanie serca i drżenie.
@@ -748,6 +750,25 @@ Zadanie:
 - zaproponuj różnicowanie poporodowego zapalenia z chorobą Gravesa-Basedowa;
 - wskaż znaczenie TRAb i przebiegu czasowego;
 - omów ograniczenia badań radioizotopowych w okresie karmienia piersią.
+
+### 21.7. Pracownia dokumentacyjna: zakresy referencyjne i kontekst ciąży
+
+Aktualizacja ATA z 2026 r. obejmuje osobno okres przed ciążą, ciążę i okres poporodowy [11]. Tabela 1 wskazuje preferencję dla zakresów TSH i FT4 właściwych danemu laboratorium i trymestrowi. W razie ich braku dokument omawia alternatywne podejścia wraz z ograniczeniami. W śledzeniu zmian u tej samej osoby zaleca zachowanie porównywalnej metody oznaczenia. Nie oznacza to, że każdy zakres jest równoważny ani że granica referencyjna jest samodzielnym progiem rozpoczęcia leczenia. Wybór metody i interpretacja wymagają kompetentnego klinicysty.
+
+W uzasadnieniu dokumentu [11] przytoczono analizę porównawczą klasyfikacji jawnej niedoczynności w pierwszym trymestrze według zakresu swoistego dla laboratorium i trymestru oraz podejścia z jedną stałą granicą TSH. Drugie podejście przypisywało tę samą kategorię w 46,1% analizowanej grupy, a inne kategorie w 11,9%, 36,8% i 5,2% przypadków. Suma czterech wartości wynosi 100%, pozostałe kategorie łącznie 53,9%. To porównanie klasyfikacji dla specyficznej grupy, nie oszacowanie zapadalności, skuteczności terapii ani uniwersalnej czułości klinicznej. Nie wyprowadzamy z tych liczb reguły kwalifikacji do leczenia.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TT1 | Dwa wyniki FT4 mają identyczne jednostki, ale różne metody i zakresy. | Zachować metryki; nie zakładać wymienności. |
+| TT2 | Metrykę ciąży pominięto, a zakres referencyjny jest nieznany. | Wskazać lukę właściwemu zespołowi. |
+| TT3 | 46,1% przypisań tej samej kategorii nazwano częstością choroby u wszystkich ciężarnych. | Odtworzyć mianownik analizowanej podgrupy. |
+| TT4 | 53,9% rozbieżnych kategorii uznano za dowód szkody spowodowanej leczeniem. | Odróżnić klasyfikację od efektu zdrowotnego. |
+| TT5 | Zmianę platformy oznaczeń potraktowano jako potwierdzoną zmianę biologiczną. | Rozpoznać ograniczenie porównywalności; nie wnioskować samodzielnie o leczeniu. |
+| TT6 | W scenariuszu przy ciężkim nagłym pogorszeniu ktoś chce powtórzyć badanie przed wezwaniem pomocy. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+Druga stacja: z czterech wartości z analizy ATA sporządź kontrolę sumy i opisz, do jakiej grupy odnoszą się odsetki. W osobnym fikcyjnym raporcie rozróżnij datę badania, metodę oraz przypisany zakres referencyjny. Nie testujemy osób, nie pobieramy próbek, nie zalecamy suplementów ani zmian leczenia. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń.
+
+[H5P: cztery pola zakresu tarczycowego](h5p/06_03_cztery_pola_zakresu_tarczycowego.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela. Pakiet content-only, renderowanie i import otwarte.
 
 ## 22. Test sprawdzający
 
@@ -985,9 +1006,11 @@ Najważniejsze reguły:
 9. American Thyroid Association. Thyroid Function Tests. Dostęp: https://www.thyroid.org/thyroid-function-tests/
 10. Spencer CA, LoPresti JS, Patel A, Guttler RB, Eigen A, Shen D, et al. Applications of a new chemiluminometric thyrotropin assay to subnormal measurement. J Clin Endocrinol Metab. 1990;70(2):453-460. doi:10.1210/jcem-70-2-453.
 
+11. Korevaar TIM, Leung AM i wsp. American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum. Thyroid. 2026;36(5):481–544. doi:10.1177/10507256261445624. [Wytyczne, tabela 1](https://journals.sagepub.com/doi/pdf/10.1177/10507256261445624#page=8) oraz [pełny tekst](https://journals.sagepub.com/doi/full/10.1177/10507256261445624), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentu.
+
 ## 26. Uwagi o aktualizacji materiału
 
-Zalecenia dotyczące chorób tarczycy są aktualizowane, a szczegółowe progi i algorytmy mogą różnić się między towarzystwami naukowymi, laboratoriami i systemami opieki. Przed zastosowaniem materiału w praktyce należy sprawdzić aktualną wersję wytycznych, lokalne zakresy referencyjne, instrukcje laboratorium oraz procedury dotyczące ciąży, badań radioizotopowych i biopsji. W szczególności wytyczne ATA dotyczące tyreotoksykozy z 2016 r. należy czytać z uwzględnieniem późniejszych errat i nowszych zaleceń dotyczących poszczególnych obszarów, w tym guzków tarczycy i opieki w ciąży.
+Zalecenia dotyczące chorób tarczycy są aktualizowane, a szczegółowe progi i algorytmy mogą różnić się między towarzystwami naukowymi, laboratoriami i systemami opieki. Przed zastosowaniem materiału w praktyce należy sprawdzić aktualną wersję wytycznych, lokalne zakresy referencyjne, instrukcje laboratorium oraz procedury dotyczące ciąży, badań radioizotopowych i biopsji. W szczególności wytyczne ATA dotyczące tyreotoksykozy z 2016 r. należy czytać z uwzględnieniem późniejszych errat i nowszych zaleceń dotyczących poszczególnych obszarów, w tym guzków tarczycy i opieki w ciąży. W 2026 r. opublikowano nową wytyczną ATA dotyczącą okresu przed ciążą, ciąży i okresu poporodowego [11]; przed zastosowaniem klinicznym należy sprawdzić właściwe zagadnienie z tego dokumentu i lokalne standardy.
 
 ## 27. Zadanie końcowe — zintegrowana analiza przypadku
 
