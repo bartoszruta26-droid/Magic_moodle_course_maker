@@ -98,6 +98,27 @@ KKK 1514–1515 [7] odróżnia namaszczenie chorych od wyobrażenia, że jest on
 
 Uczestnik wybiera dwa przykłady i opisuje trzy pola: pytanie osoby, zweryfikowany punkt nauczania oraz granicę odpowiedzialności. Przyznajemy po dwa punkty za każde poprawne rozróżnienie. W razie rzeczywistego zagrożenia życia wezwanie pomocy medycznej nie może czekać na kontakt duszpasterski. Nie wykonujemy żadnego obrzędu i nie pytamy uczestników o ich zdrowie lub osobiste praktyki. Dotychczasowy H5P pozostaje powiązany.
 
+## 8. Pracownia E. Wspólnotowy charakter a prywatność chorego
+
+KKK 1517–1518 [1,8] ujmuje namaszczenie jako celebrację liturgiczną z wymiarem wspólnotowym, również w domu i szpitalu oraz w odniesieniu do pojedynczej osoby chorej. Podkreśla związek słowa Bożego i sakramentu. Wspólnotowy charakter nie oznacza obowiązku publicznego ujawnienia sytuacji zdrowotnej, automatycznego udziału każdej osoby z rodziny ani uprawnienia pomocnika do wykonania czynności zastrzeżonej właściwemu szafarzowi. W analizie katechetycznej nie odtwarzamy słów i czynności liturgicznych; uczymy się odróżniać znaczenie teologiczne, okoliczności organizacyjne i prawa człowieka.
+
+Osoba, która może wyrazić swoje życzenia, powinna mieć możliwość wskazania, jakiej obecności lub pomocy potrzebuje. W fikcyjnym modelu ustalamy tylko informację potrzebną do zorganizowania odpowiedniego kontaktu, nie wypytujemy o szczegóły choroby, spowiedzi ani relacji rodzinnych. Wątpliwości liturgiczne i kanoniczne rozstrzyga właściwy duszpasterz; potrzeby zdrowotne pozostają w zakresie opieki medycznej.
+
+### Stacja E1. Sześć kart
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| NR19 | Celebrację domową uznano za pozbawioną wymiaru wspólnotowego. | Sprawdzić zakres KKK 1517 i odróżnić miejsce od sensu teologicznego. |
+| NR20 | Wspólnotowość uznano za konieczność publicznego udostępnienia danych zdrowotnych. | Rozdzielić oba zagadnienia i chronić prywatność. |
+| NR21 | Obecność bliskich przedstawiono jako niepodważalny obowiązek osoby chorej. | Nie narzucać towarzystwa; respektować potrzeby i właściwe zasady. |
+| NR22 | Przygotowanie dokumentów nazwano sprawowaniem sakramentu. | Oddzielić pomoc organizacyjną od posługi szafarza. |
+| NR23 | Z sensu liturgicznego wyprowadzono prognozę kliniczną. | Zachować odrębne dziedziny i zakresy źródeł. |
+| NR24 | W razie pilnego zagrożenia pomoc medyczna ma czekać na uzgodnienia wspólnotowe. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+### Stacja E2. Odpowiedź bez przymusu
+
+Napisz dwie krótkie wersje odpowiedzi: dla osoby proszącej o zorganizowanie kontaktu oraz dla osoby, która woli prywatność. Oceniane są źródło, właściwa rola, wolność wyboru i granice wniosku (po dwa punkty). Nie wykonujemy żadnej celebracji, nie kontaktujemy się z rzeczywistymi osobami. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [KKK 1517–1519, celebracja sakramentu](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html), EN.
@@ -110,4 +131,6 @@ Uczestnik wybiera dwa przykłady i opisuje trzy pola: pytanie osoby, zweryfikowa
 
 7. [KKK 1514–1516 – przyjmujący i szafarz](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html), EN; [wersja ES](https://www.vatican.va/archive/catechism_sp/p2s2c2a5_sp.html), odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
-Odczyt 28.12.2026; odsyłacze bez kopiowania tekstu źródłowego. Cel 2500–3500 słów. Niezależna recenzja i pilotaż/import Moodle otwarte.
+8. [KKK 1517–1518, wersja hiszpańska](https://press.vatican.va/archive/catechism_sp/p2s2c2a5_sp.html), ES, oraz [wersja angielska](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html), EN; odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+Odczyt 29.12.2026; odsyłacze bez kopiowania tekstu źródłowego. Cel 2500–3500 słów. Niezależna recenzja i pilotaż/import Moodle otwarte.
