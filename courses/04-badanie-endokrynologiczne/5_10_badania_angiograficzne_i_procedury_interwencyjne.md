@@ -1,5 +1,7 @@
 # 5.10. Badania angiograficzne i procedury interwencyjne
 
+> Opracowanie dydaktyczne do niezależnego przeglądu specjalistycznego. Wszystkie ćwiczenia dotyczą wyłącznie fikcyjnych danych i opisów. Nie wykonujemy żadnych procedur, nie kwalifikujemy do nich osób, nie sugerujemy zmian leczenia i nie interpretujemy rzeczywistych wyników.
+
 ## Wprowadzenie
 
 Badania angiograficzne i procedury wewnątrznaczyniowe zajmują szczególne miejsce w diagnostyce endokrynologicznej. Nie są wykonywane rutynowo u każdego pacjenta z chorobą gruczołu dokrewnego. Ich znaczenie polega przede wszystkim na rozwiązywaniu określonych problemów klinicznych, których nie można wiarygodnie rozstrzygnąć wyłącznie za pomocą badań hormonalnych, ultrasonografii, tomografii komputerowej, rezonansu magnetycznego, badań izotopowych lub endosonografii.
@@ -1111,6 +1113,8 @@ Uczestnik kursu nie powinien samodzielnie modyfikować leków, kwalifikować pac
 
 ## 19. Ćwiczenia praktyczne
 
+> Ćwiczenia poniżej są analizą fikcyjnej dokumentacji, nie protokołem klinicznym. Odtworzenie wyniku liczbowego nie uprawnia do przypisania rozpoznania, kwalifikowania do procedury lub zmiany leczenia.
+
 ### Ćwiczenie 1. Ocena wskazania do AVS
 
 Otrzymujesz opis pacjenta z potwierdzonym pierwotnym aldosteronizmem i jednostronnym guzkiem nadnercza. Przygotuj krótką listę danych, które należy sprawdzić przed skierowaniem na AVS.
@@ -1530,3 +1534,25 @@ Przed wykorzystaniem rozdziału w zajęciach praktycznych prowadzący powinien:
 - podkreślić, że wartości progowe i wskazania mogą ulegać zmianom wraz z aktualizacją wytycznych.
 
 Rozdział powinien być nauczany jako element zintegrowanej diagnostyki endokrynologicznej. Najważniejszą kompetencją nie jest zapamiętanie techniki cewnikowania, lecz umiejętność rozpoznania, kiedy procedura jest uzasadniona, jakie pytanie ma rozstrzygnąć, jakie są jej ograniczenia i jak bezpiecznie wykorzystać wynik w dalszej opiece nad pacjentem.
+
+## 26. Pracownia dokumentacyjna: zakres zalecenia a rozbieżność obrazowania i informacji czynnościowej
+
+Wytyczna Endocrine Society z 2025 r., pytanie i zalecenie 6, rozpatruje wykorzystanie zarówno tomografii, jak i AVS przy ocenie lateralizacji w określonej populacji osób z pierwotnym aldosteronizmem rozważających leczenie operacyjne. Jest to zalecenie warunkowe z ograniczoną pewnością dowodów, a nie nakaz wykonywania procedury u wszystkich osób z nieprawidłowym wynikiem przesiewowym. W dokumencie wyodrębniono również szczególne sytuacje kliniczne. Nie służą one do samodzielnego kwalifikowania pacjenta na podstawie jednej cechy, a prawidłowe rozpoznanie i dobór dalszego postępowania pozostają w gestii właściwego zespołu.
+
+W badaniu *Discordance Between Imaging and Adrenal Vein Sampling in Primary Aldosteronism* opisano rozbieżności między klasyfikacją w obrazowaniu i AVS, zależne również od analizowanych kryteriów. Zakres wskaźników w badaniu nie oznacza uniwersalnej częstości błędu każdego raportu TK ani pewności rozpoznania w każdej osobie. W pracowni nie przetwarzamy realnych wyników hormonalnych, nie obliczamy progów kwalifikacyjnych, nie odtwarzamy procedur inwazyjnych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AP1 | Samą obecność guzka przedstawiono jako potwierdzone źródło wydzielania. | Rozdzielić informację anatomiczną od czynnościowej. |
+| AP2 | Zalecenie dla osób rozważających leczenie operacyjne przeniesiono na każdy wynik przesiewowy. | Sprawdzić populację i kliniczne pytanie zalecenia 6. |
+| AP3 | Warunkowy charakter zalecenia przepisano jako bezwzględny nakaz. | Zachować właściwą siłę zalecenia i jego ograniczenia. |
+| AP4 | Rozbieżność dwóch raportów usunięto z podsumowania bez wyjaśnienia. | Zachować oba źródła, daty i pytanie do właściwego zespołu. |
+| AP5 | Wskaźnik rozbieżności z określonego badania opisano jako uniwersalną miarę nieprawidłowej diagnozy. | Odróżnić porównanie klasyfikacji od niezależnego rozstrzygnięcia i zakresu populacji. |
+| AP6 | Fikcyjna karta opisuje ciężkie nagłe pogorszenie przed planową konsultacją. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999, nie odraczać dla kompletowania danych. |
+
+W modelowym zbiorze 20 kart obie informacje są porównywalne w 16 przypadkach; 5 z tych 16 zawiera rozbieżność. Odsetek wśród porównywalnych wynosi 5/16 = 31,25%, a cztery pozostałe karty nie pozwalają na ocenę. Nie oznacza to 31,25% błędnych rozpoznań. Uczestnik wskazuje znany mianownik, brakujące dane i właściwy zakres wniosku. Nie interpretujemy rzeczywistych wyników badań i nie wybieramy leczenia.
+
+[H5P: cztery pola opisu procedury](h5p/05_10_cztery_pola_opisu_procedury.h5p) — numerowana mapa, cztery hotspoty, cztery wybierane obrazy, autorski GIF 3,2 s bez zapętlenia i trzy decyzje z indywidualnymi informacjami zwrotnymi; wspólny własny schemat graficzny. Tabela stanowi alternatywę tekstową. Pakiet content-only do pilotażu, bez potwierdzenia renderowania i importu.
+
+**Dodatkowe źródła:** Endocrine Society. [Primary Aldosteronism 2025, zalecenie 6](https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2) i [publikacja pełnej wytycznej](https://academic.oup.com/jcem/article/110/9/2453/8196671?login=false), EN; [Discordance Between Imaging and Adrenal Vein Sampling in Primary Aldosteronism](https://academic.oup.com/jcem/article/104/6/1900/5257817), EN. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Niezależna recenzja kliniczna i pedagogiczna pozostaje otwarta.
+

@@ -807,6 +807,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Ograniczenia klasycznego badania rentgenowskiego
 
 ### 5.10. Badania angiograficzne i procedury interwencyjne
+- [Rozdział i pracownia](5_10_badania_angiograficzne_i_procedury_interwencyjne.md) · [H5P](h5p/05_10_cztery_pola_opisu_procedury.h5p) — do recenzji i pilotażu.
 - Angio-TK i angio-MR
 - Cewnikowanie żył nadnerczowych w diagnostyce hiperaldosteronizmu
 - Pobieranie próbek krwi z żył nadnerczowych
