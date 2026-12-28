@@ -94,6 +94,30 @@ KKK 1750–1756 rozpatruje moralność działania w odniesieniu do wybranego prz
 
 Oceniaj po jednym punkcie za każde z czterech pól; maksimum 24. Przykład 18/24 = 75% kompletności analizy, a nie stopień moralnej wartości osoby. Uczestnik wskazuje źródło i uzasadnia dwie poprawki na fikcyjnych kartach, bez osobistych deklaracji. Dotychczasowy H5P pozostaje powiązany.
 
+## 7. Pracownia dobrowolności i przewidywalnych następstw
+
+KKK 1734–1737 rozróżnia dobrowolność wybranego działania, czynniki ograniczające przypisywalność oraz sytuację, w której następstwo nie jest zamierzonym celem ani środkiem, choć może wymagać odrębnej oceny. Nr 1736 omawia także pośrednią dobrowolność w kontekście zaniedbania tego, co należało wiedzieć lub wykonać. Nie wystarczy zatem powiedzieć, że nie chciało się skutku, ani przeciwnie, że każdy skutek dowodzi intencji. Istotne są dostępne informacje, możliwość jego przewidzenia i uniknięcia oraz rzeczywisty zakres odpowiedzialności.
+
+W pracowni nie próbujemy oceniać prawdziwej winy, sumienia ani stanu psychicznego uczestników. Pracujemy na fikcyjnych komunikatach z określonym zakresem przekazanych faktów.
+
+### Stacja V. Wybór, zaniechanie i następstwo
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| S13 | Fikcyjny organizator świadomie usunął istotne ostrzeżenie z instrukcji. | Odróżnij wybrany środek od późniejszego skutku. |
+| S14 | Informację przekazano po czasie i osoba nie mogła jej znać. | Nie zastępuj nieznanych okoliczności przypisaniem intencji. |
+| S15 | Dwie wersje regulaminu różnią się, chociaż obie oznaczono jako aktualne. | Sprawdź możliwość rozpoznania właściwej wersji i napraw niezgodność. |
+
+### Stacja VI. Odpowiedzialność bez przymusu
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| S16 | Uczestnika zmuszono do ujawnienia prywatnej informacji pod groźbą wykluczenia. | Rozpoznaj presję, zaproponuj bezpieczną alternatywę i ochronę prywatności. |
+| S17 | Skutek był możliwy do przewidzenia i istniała dostępna alternatywa. | W analizie uwzględnij oba warunki, nie orzekając o osobie. |
+| S18 | Brak zamiaru przedstawiono jako wystarczający dowód pełnego braku odpowiedzialności. | Rozróżnij zamiar i możliwe zaniedbanie. |
+
+Oceniaj po jednym punkcie za odróżnienie czynu, następstwa, warunków oraz brakującego faktu (maksimum 24). Opracuj propozycję naprawy dwóch modelowych skutków. Nie wymagamy osobistych deklaracji ani ujawniania przeżyć. H5P pozostaje powiązany; wersja PDF nadal wcześniejsza.
+
 ## Źródła
 
 [KKK 1777–1782 – sąd sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html)
@@ -106,4 +130,6 @@ Oceniaj po jednym punkcie za każde z czterech pól; maksimum 24. Przykład 18/2
 
 [KKK 1750–1754 – źródła moralności EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.index.html), [1755–1756 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.html), [cały artykuł ES](https://press.vatican.va/archive/catechism_sp/p3s1c1a4_sp.html). Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
-Źródła sprawdzono 24 i 28.12.2026. Opracowanie autorskie; niezależna recenzja i próba importu Moodle pozostają otwarte.
+[KKK 1734–1737 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.index.html), [wersja ES](https://press.vatican.va/archive/catechism_sp/p3s1c1a3_sp.html). Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+Źródła sprawdzono 24, 28 i 29.12.2026. Opracowanie autorskie; niezależna recenzja i próba importu Moodle pozostają otwarte.
