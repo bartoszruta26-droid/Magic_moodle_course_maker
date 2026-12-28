@@ -118,6 +118,25 @@ Rozdzielamy funkcję, wymagane przygotowanie i faktyczne potwierdzenie wykonania
 
 **Ocena:** po dwa punkty za kartę i cztery za wskazanie odpowiednich paragrafów i ograniczeń wniosku. W ćwiczeniu nie wystawia się dokumentów, nie dopuszcza do faktycznej pracy i nie nadaje kwalifikacji MED.10. Dotychczasowy H5P pozostaje powiązany.
 
+## 9. Stacja F. Egzamin, komisja i zaświadczenie
+
+Rozporządzenie dotyczące szkolenia BHP (Dz.U. 2024 poz. 1327, §16 ust. 1–4) wprowadza odrębne wymagania dotyczące zakończenia szkolenia wskazanego w §13 ust. 1 oraz szkolenia okresowego. Egzamin służy sprawdzeniu wiedzy objętej programem i umiejętności bezpiecznego wykonywania lub organizowania pracy. Przeprowadza go komisja ustanowiona przez organizatora. Dopiero pozytywne ukończenie szkolenia stanowi podstawę wydania przez organizatora odpowiedniego zaświadczenia; jego odpis przechowuje się w aktach osobowych, a wzór określa załącznik nr 3. Nie jest to ta sama dokumentacja co karta szkolenia wstępnego z §12, zmienionego w 2025 r. Ocena uczestnika kursu w Moodle stanowi element dydaktyczny, nie jest automatycznie takim egzaminem. Nie ustanawia się komisji, nie tworzy zaświadczeń ani nie przypisuje uprawnień w ramach tego warsztatu.
+
+### Analiza fikcyjnego audytu
+
+Przygotuj trzy kartoniki oznaczone WY (wynik egzaminu), OR (organizator) i RE (rejestr dokumentacji). Każdy ma jedynie losowy kod i pola do oceny kompletności. Uczestnik wskazuje, który element potwierdza udział, który potwierdza wynik, a który określa odpowiedzialność. Przy brakującym elemencie nie wolno wypełniać go fikcyjnym podpisem.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SZ31 | Zapis obecności uznano za pozytywny wynik egzaminu okresowego. | Oddzielić uczestnictwo od sprawdzenia wiedzy i umiejętności. |
+| SZ32 | W dokumentacji brak informacji o komisji. | Wskazać konieczność weryfikacji warunku §16 ust. 2 przez organizatora. |
+| SZ33 | Sam wynik quizu internetowego nazwano zaświadczeniem. | Odróżnić ocenę dydaktyczną od dokumentu wydanego przez organizatora. |
+| SZ34 | Wzór karty szkolenia wstępnego zastosowano zamiast dokumentu egzaminu okresowego. | Sprawdzić wymagany rodzaj i funkcję dokumentacji. |
+| SZ35 | Zaliczenie przypisano innej fikcyjnej karcie niż ta, której dotyczył wynik. | Zaznaczyć rozbieżność i potrzebę właściwego wyjaśnienia. |
+| SZ36 | Uczestnik chce użyć ćwiczenia jako podstawy dopuszczenia do pracy. | Odmówić takiego zastosowania materiału dydaktycznego. |
+
+W dwunastu modelowych kartach dziewięć ma oznaczenie wyniku, osiem właściwego rodzaju dokumentu, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To miernik kompletności danych, nie formalne potwierdzenie szkolenia. Po dwa punkty za kartę i cztery za uzasadnienie różnic. Zachowujemy dotychczasowe H5P; niezależna weryfikacja prawna jest wymagana.
+
 ## Źródła
 
 1. Kodeks pracy. [Dz.U. 2026 poz. 1245, art. 237³, s. 86][1], PL.
@@ -137,6 +156,8 @@ Rozdzielamy funkcję, wymagane przygotowanie i faktyczne potwierdzenie wykonania
 7. [Dz.U. 2024 poz. 1327, §5–7 i załącznik nr 1](https://eli.gov.pl/api/acts/DU/2024/1327/text.html), PL, odczyt 28.12.2026.
 
 8. [Dz.U. 2024 poz. 1327, §10–11](https://eli.gov.pl/api/acts/DU/2024/1327/text.html), PL, odczyt 28.12.2026; wraz z nowelizacją §12 (Dz.U. 2025 poz. 1640). Źródło aktu bez reprodukcji dokumentów.
+
+9. [Dz.U. 2024 poz. 1327, §16 ust. 1–4, s. 6 PDF](https://eli.gov.pl/api/acts/DU/2024/1327/text/O/D20241327.pdf#page=6), PL, odczyt 28.12.2026; wraz z nowelizacją §12 z 2025 r.
 
 Odczyt 28.12.2026. Przed zastosowaniem praktycznym sprawdzić aktualność aktów i uzyskać niezależny przegląd. Nie potwierdzono wykonania ustawowego szkolenia ani importu Moodle.
 
