@@ -111,3 +111,23 @@ Wymyślone karty mają podane wartości luminancji względnej. W pierwszej L1=0,
 | Q18 | Na podstawie jednego obliczenia ogłoszono pełną zgodność WCAG. | Oddziel wynik pojedynczej próby od całej oceny. |
 
 Przygotuj pusty rejestr pilotażu z kolumnami: element, stan, barwy sąsiadujące, stosunek, kryterium, źródło pomiaru i wynik. Nie wpisuj fikcyjnych obliczeń jako wyników odtwarzacza. Oba H5P pozostają bez zmian, a rzeczywisty pilotaż nadal PENDING. Odsyłacze EN zweryfikowano 28.12.2026.
+
+
+## Warsztat: nazwa dostępna, etykieta widoczna i stan interakcji
+
+[WCAG 2.2, 2.5.3 – Label in Name](https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html) dotyczy zgodności etykiety tekstowej widocznej w interfejsie z nazwą dostępną dla technologii asystujących. Jeżeli przycisk ma widoczny tekst, nazwa dostępna powinna go zawierać; ułatwia to posługiwanie się rozpoznawaniem mowy oraz czytnikami ekranu. Nie wszystkie znaczące elementy graficzne mają jednak widoczne etykiety tekstowe. [W3C – Name, Role, Value](https://www.w3.org/WAI/WCAG22/quickref/#name-role-value) opisuje odrębne wymagania dotyczące programowo rozpoznawalnych nazw, ról i wartości oraz informacji o zmianie stanu. Sam wpis w manifeście H5P nie jest dowodem, że odtwarzacz ujawnia je prawidłowo.
+
+### Stacja E. Fikcyjne etykiety
+
+Przygotuj makietę czterech przycisków mapy z widocznymi etykietami i hipotetycznymi nazwami dostępnymi. Karta A ma widoczny napis „Prawda” i nazwę „Prawda — otwórz opis”, B napis „Godność” i nazwę „Pokaż opis”, C symbol bez tekstowej etykiety, D napis „Odpowiedzialność” i nieustaloną nazwę. Uczestnik odróżnia przypadek poprawnego zawarcia etykiety od niespełnienia lub potrzeby dodatkowej weryfikacji. Nie uznaje symbolu bez tekstu za zwolniony z wymagań dotyczących nazwy dostępnej.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| Q19 | Nazwa dostępna zawiera widoczną etykietę i dodatkowy kontekst. | Sprawdzić również rolę i działanie, nie odrzucać samego kontekstu. |
+| Q20 | Nazwa dostępna nie zawiera widocznej etykiety. | Zarejestrować rozbieżność i zaplanować korektę. |
+| Q21 | Graficzny symbol bez etykiety nie ma nazwy dostępnej. | Zweryfikować wymóg nazwy i funkcji; nie zakładać wyjątku. |
+| Q22 | Przy otwarciu pola zmienia się wygląd, ale status jest nieustalony. | Sprawdzić, czy odpowiedni stan i zmiana są dostępne technologiom asystującym. |
+| Q23 | Dwa przyciski noszą identyczne nazwy, ale otwierają różne treści. | Sprawdzić jednoznaczność i kontekst. |
+| Q24 | Test przeprowadzono w makiecie, a nie odtwarzaczu. | Pozostawić rzeczywisty wynik PENDING. |
+
+W przyszłym pilotażu należy osobno zanotować widoczną etykietę, nazwę odczytaną, rolę, stan, metodę interakcji i wynik dla każdego pola. Sprawdzić powrót z opisu, ponowienie i komunikaty po odpowiedzi. Nie wymaga to zbierania danych uczestników ani zmiany ocen. Oba pakiety zachowano bez zmian, a rzeczywisty test odtwarzacza nadal ma status PENDING. Źródła EN odczytano 28.12.2026.
