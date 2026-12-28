@@ -226,3 +226,81 @@ Pięć działań użytkownika, 5 pkt maksimum, cel samokontroli 4/5. Każdy ekra
 - [Kurs logiki: Krótka historia logiki](https://zpe.gov.pl/a/film-edukacyjny/D1HtyGBjl), prof. Wojciech Sady, ZPE, PL, data publikacji nieustalona; kontekst rozwoju logiki.
 
 Publiczne strony i dostępne metadane zweryfikowano 26.12.2026. Nie odtworzono treści, nie potwierdzono napisów, języka mówionego ani licencji do kopiowania. Nie dołączamy cudzych grafik, filmów, muzyki ani dźwięku. Brak trafnych zweryfikowanych nagrań CZ/SK/RU/ZH nie został zastąpiony fikcją; dodatkowe źródła uczelniane w tych językach znajdują się w sekcji 9. Diagram, infografika i ćwiczenia są autorskie.
+
+
+## 11. 🔁 Pracownia filozoficzna: konwersja zdań kategorycznych nie jest dowolną zamianą nazw
+
+### 11.1. Dwie operacje, różne warunki
+
+W *Analitykach pierwszych*, I.2 (25a), Arystoteles bada, które zdania zachowują prawdziwość po zamianie dwóch terminów. Rozdział ten poprzedza systematyczny wykład figur sylogizmu. Nie chodzi tu o zaprzeczenie zdania, o zmianę kolejności dwóch zależnych kwantyfikatorów ani o ustalanie znaczenia wyrazu. Chodzi o konkretne przekształcenie twierdzenia kategorycznego: czy z wypowiedzi o klasie S względem klasy P wynika odpowiednia wypowiedź o P względem S?
+
+W historycznej teorii Arystotelesa zdanie ogólne przeczące dopuszcza zamianę terminów w tej samej formie, podobnie zdanie szczegółowe twierdzące. Zdanie ogólne twierdzące można w rozważanym tradycyjnym ujęciu przekształcić w szczegółowe twierdzące z zamienionymi terminami. Szczegółowe przeczące nie ma takiej ogólnej reguły. Rozdział obejmuje także różnice związane z modalnością; tu ograniczamy się do zwykłych wypowiedzi o tym, co zachodzi, bez przypisywania im konieczności lub możliwości.
+
+Zaznaczamy przy tym istotną różnicę między dawną logiką terminów a współczesnym modelem zbiorowym. Jeżeli dopuszczamy pustą klasę S, współczesne zdanie ogólne „Każde S jest P” może być prawdziwe nawet wtedy, gdy żadnego S nie ma. Aby z niego wyprowadzić „Niektóre P są S”, trzeba jawnie ustalić istnienie co najmniej jednego S. Odpowiednie rozważania o założeniach egzystencjalnych w historycznej sylogistyce omawia Stanford Encyclopedia of Philosophy. Przyjęta niżej semantyka skończonych katalogów jest autorskim modelem, nie analizą wszystkich problemów historycznego tekstu.
+
+| Symbol tradycyjny | Pierwotne zdanie o S i P | Próba zamiany |
+|---|---|---|
+| A | Każde S jest P. | Niektóre P są S — jeśli istnieje S; nie każde P musi być S. |
+| E | Żadne S nie jest P. | Żadne P nie jest S — zachowuje prawdziwość. |
+| I | Niektóre S są P. | Niektóre P są S — zachowuje prawdziwość. |
+| O | Niektóre S nie są P. | Niektóre P nie są S — nie wynika ogólnie. |
+
+Nie będziemy podstawiać do tej tabeli przekonań, grup ludzi, ich godności, praw lub ocen moralnych. KKK 1803–1804 o cnocie odnosi się do innego porządku, a nauczanie Kościoła o osobowej wartości człowieka nie jest wnioskiem z powyższych czterech form. Wszystkie przykłady to zamknięte katalogi symbolicznych papierowych kart.
+
+![Cztery miniaturowe diagramy: A obejmowanie klasy S przez P, E rozłączność, I część wspólna, O element tylko w S; symetria E i I, asymetria A i O.](konwersja-zdan-kategorycznych.svg)
+
+```mermaid
+flowchart TD
+ Z["📝 Zdanie o S i P"] --> E["E: brak części wspólnej"]
+ Z --> I["I: istnieje wspólna karta"]
+ Z --> A["A: S zawarte w P"]
+ Z --> O["O: istnieje karta tylko w S"]
+ E --> R["🔁 Zamiana zachowuje formę"]
+ I --> R
+ A --> N["Sprawdź istnienie S, wniosek I"]
+ O --> K["❌ Brak ogólnej konwersji"]
+```
+
+Alternatywa: E i I zachowują formę po zamianie. Przy A jawnie potrzebny jest warunek istnienia S do wniosku szczegółowego; przy O potrzebna byłaby nowa informacja o P poza S.
+
+### 11.2. 🧪 Rozwiązany przykład W — dwie koperty
+
+Zamknięty katalog zawiera cztery karty a, b, c, d. W wersji W1 S = {a}, P = {a,b}; obie pozostałe karty nie należą do żadnej klasy. A jest prawdziwe, ponieważ jedyna karta S należy do P. Zamienione A jest fałszywe, bo b należy wyłącznie do P. Zamienione I jest prawdziwe dzięki wspólnej karcie a. Ten sam katalog dostarcza świadectwa istnienia S, bez którego nie moglibyśmy użyć tej słabszej konwersji A.
+
+W wersji W2 S = {a,b}, P = {a}. O jest prawdziwe dzięki b. Zamienione O jest fałszywe: nie istnieje karta P poza S. To wystarcza do obalenia ogólnej reguły konwersji O. Nie dowodzi jednak, że obydwa zdania O w przeciwnych kierunkach zawsze muszą mieć odmienne wartości. Mogą być oba prawdziwe, jeżeli istnieje osobna karta tylko w każdej klasie. Kontrprzykład wykazuje brak wynikania, a nie powszechną fałszywość wniosku.
+
+Warto zauważyć trzy różne pytania. Czy dany katalog potwierdza twierdzenie? Czy inny katalog z tą samą przesłanką mógłby mu przeczyć? Czy dodatkowa informacja pozwala ograniczyć katalogi do tych, w których wniosek zachodzi? Odpowiedzi wymagają odrębnych racji. Trafienie prawdziwego zdania w konkretnym katalogu nie zmienia jeszcze nieważnej reguły w regułę logiczną.
+
+### 11.3. ✍️ Sześć stacji papierowych
+
+Stosuj zawsze ten sam zamknięty zbiór kart a,b,c,d, chyba że podano inną dziedzinę. Symbol „∅” oznacza jawnie pustą klasę, nie brak danych.
+
+**A. Rozłączność.** S = {a,c}, P = {b}. (1) Ustal E w obu kierunkach. (2) Dodaj d do S; czy zmienia się wniosek? (3) Dodaj a do P; wyjaśnij zmianę wartości pierwotnego i zamienionego E. Nie trzeba liczyć kart poza obiema klasami.
+
+**B. Świadek wspólnej części.** S = {a,b}, P = {b,c}. (1) Podaj jedną kartę będącą świadkiem I. (2) Czy do zamiany terminu trzeba znaleźć drugą kartę? (3) Usuń b z P i sprawdź oba I. Zapisz różnicę między zamianą nazw i zmianą katalogu.
+
+**C. Dwa przypadki A.** S = {a}, P = {a,c}; w innym modelu S = {a}, P = {a}. (1) Sprawdź pierwotne A w obu. (2) Ustal zamienione A i I w obu. (3) Wyjaśnij, dlaczego prawdziwość zamienionego A w drugim modelu nie stanowi dowodu, że konwersja A na A jest ogólnie ważna.
+
+**D. Pusta klasa.** S = ∅, P = {a,b}. (1) Ustal A według współczesnego modelu zbiorowego. (2) Sprawdź zamienione I. (3) Wypisz dodatkową przesłankę potrzebną, aby wnioskowanie A na I było poprawne. Nie traktuj jej jako ukrytego faktu o każdym katalogu.
+
+**E. Brak konwersji O.** S = {a,b}, P = {b}. (1) Wskaż kartę potwierdzającą O. (2) Sprawdź zamienione O. (3) Zmień tylko P tak, by pierwotne i zamienione O były oba prawdziwe; uzasadnij wynik wskazaniem dwóch kart.
+
+**F. Nieznana kolumna.** Redakcja otrzymała pełny katalog S = {a}, lecz zapis P jest niekompletny. Opublikowano zdanie, że a należy do P. (1) Czy to wystarczy do I po zamianie? (2) Czy można z tego ustalić zamienione A? Podaj dwie zgodne kompletne wersje P, o odmiennym wyniku. (3) Co trzeba byłoby jeszcze sprawdzić, aby ocenić zamienione A? Nie dopisuj nazwy brakującej karty do źródła.
+
+### 11.4. ✅ Klucz i samokontrola
+
+A: E/E jest prawdziwe, dodanie d do S niczego nie zmienia, dodanie a do P powoduje fałsz w obu kierunkach. B: wspólna b, ten sam świadek obu I, po usunięciu b z P oba są fałszywe. C: pierwotne A prawdziwe w obu; zamienione A fałszywe w pierwszym i prawdziwe w drugim; I prawdziwe w obu przez a. D: A prawdziwe w przyjętej współczesnej semantyce, I fałszywe; potrzeba niepustości S. E: a świadczy o O, brak karty wyłącznie w P, więc zamienione O fałszywe; P = {b,c} daje w obu kierunkach świadków a i c. F: a jest świadkiem I w obu kierunkach; P = {a} oraz P = {a,b} są zgodne z podaną informacją, ale tylko pierwsze spełnia zamienione A. Potrzeba ustalenia, czy wszystkie karty P należą do S.
+
+Kryterium formacyjne: rozpoznaję formę i kierunek, odróżniam świadka od kontrmodelu, jawnie oznaczam niepustość i nie mylę braku danych z pustą klasą. Przy niepełnym rozwiązaniu wracam do W2 albo stacji D. Nie oceniamy ludzi, ich godności, przekonań ani właściwości psychologicznych.
+
+### 11.5. 🌍 Źródła i interaktywność
+
+- [Arystoteles, Prior Analytics I, rozdz. 2](https://classics.mit.edu/Aristotle/prior.1.i.html), tłum. A.J. Jenkinson, wydanie historyczne, EN, publiczny odczyt. Wersja [SUNY Create, rozdz. 1–7](https://philosophy.pressbooks.sunycreate.cloud/chapter/prior-analytics-book-1-chapters-1-7/). Czytamy reguły konwersji zwykłych zdań.
+- [Stanford Encyclopedia of Philosophy: Aristotle's Logic](https://plato.stanford.edu/entries/aristotle-logic/), EN, opracowanie akademickie; kontekst sylogistyki, historyczne założenia i współczesna interpretacja.
+- [KKK 1803–1804](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), oficjalna publikacja, odrębny kontekst moralny.
+- [Elliot Polsky, Syllogisms, Premises, and Conversion Rules](https://www.youtube.com/watch?v=0mRL-pa7WUU), Thomistic Philosophy Lectures, EN, około 2020, komentarz do I.1–3.
+- [Brad Musil, Logic and Critical Thinking — Lecture 4: Categorical Logic](https://www.youtube.com/watch?v=wOiVFSIXMWI), EN, około 2021, odcinek o konwersji.
+- [PHILO-notes, Eduction (Conversion of Propositions)](https://www.youtube.com/watch?v=2U7X_A_VaxU), EN, 22.01.2019, ilustracja tematu.
+
+Publiczne metadane odsyłaczy sprawdzone; licencje, pełne odtwarzanie i prawo do kopii niepotwierdzone. Nie skopiowano żadnego nagrania. [Interaktywna mapa H5P](h5p-01/konwersja-zdan-kategorycznych.h5p) zawiera cztery punkty odkrywania, cztery ręcznie przełączane plansze, autorską niemą animację czterech faz i trzy pytania z feedbackiem. Alternatywa: tabela i rozwiązania. Pakiet sprawdzony statycznie, bez importu do Moodle lub potwierdzenia renderu.
+

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 428" role="img" aria-labelledby="t d">
+<title id="t">Konwersja zdań A E I O</title>
+<desc id="d">A zawieranie, E rozłączność, I część wspólna, O element tylko w S. Zamiana S i P zachowuje E i I, A daje I przy istnieniu S, O bez ogólnej konwersji.</desc>
+<rect width="760" height="428" rx="18" fill="#eef2f6"/>
+<g font-family="sans-serif" fill="#18324a">
+<text x="30" y="40" font-weight="bold" font-size="24">Cztery formy, dwa kierunki</text>
+<rect x="28" y="58" width="342" height="152" rx="12" fill="#fff"/>
+<text x="45" y="86" font-size="20" font-weight="bold">A · S zawarte w P</text>
+<rect x="55" y="100" width="175" height="72" rx="12" fill="#fef3c7" stroke="#b45309"/>
+<rect x="70" y="113" width="78" height="43" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+<text x="96" y="141" font-size="19">a</text><text x="175" y="141" font-size="19">b</text>
+<text x="45" y="193" font-size="16">A → I przy niepustym S</text>
+<rect x="390" y="58" width="342" height="152" rx="12" fill="#fff"/>
+<text x="407" y="86" font-size="20" font-weight="bold">E · brak części wspólnej</text>
+<rect x="415" y="103" width="93" height="64" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+<rect x="548" y="103" width="93" height="64" rx="12" fill="#fef3c7" stroke="#b45309"/>
+<text x="451" y="143" font-size="19">a</text><text x="584" y="143" font-size="19">b</text>
+<text x="407" y="193" font-size="16">E ↔ E</text>
+<rect x="28" y="220" width="342" height="152" rx="12" fill="#fff"/>
+<text x="45" y="248" font-size="20" font-weight="bold">I · wspólna karta</text>
+<rect x="55" y="264" width="145" height="64" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+<rect x="150" y="264" width="145" height="64" rx="12" fill="#fef3c7" fill-opacity="0.7" stroke="#b45309"/>
+<text x="81" y="305" font-size="19">a</text><text x="165" y="305" font-size="19">b</text><text x="246" y="305" font-size="19">c</text>
+<text x="45" y="355" font-size="16">I ↔ I, świadek b</text>
+<rect x="390" y="220" width="342" height="152" rx="12" fill="#fff"/>
+<text x="407" y="248" font-size="20" font-weight="bold">O · a tylko w S</text>
+<rect x="415" y="264" width="200" height="64" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+<rect x="520" y="276" width="78" height="42" rx="9" fill="#fef3c7" stroke="#b45309"/>
+<text x="452" y="304" font-size="19">a</text><text x="547" y="304" font-size="19">b</text>
+<text x="407" y="355" font-size="16">O → O nie wynika ogólnie.</text>
+<text x="30" y="405" font-size="15">S = niebieska ramka; P = bursztynowa ramka. Wyłącznie karty a,b,c.</text>
+</g></svg>
