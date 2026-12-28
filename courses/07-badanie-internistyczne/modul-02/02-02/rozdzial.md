@@ -36,10 +36,19 @@ flowchart TD
 
 Opis alternatywny: cel, źródła, warunki prywatności i dostępności oraz pytania są odrębnymi polami przygotowania. Brak danych pozostaje jawny. Diagram nie kwalifikuje do badania.
 
+## 4. Przygotowanie dokumentów o stosowanych lekach
+
+AHRQ w narzędziu 8 trzeciego wydania *Health Literacy Universal Precautions Toolkit* [4] omawia przygotowanie informacji o stosowanych lekach i suplementach do wspólnego przeglądu przez właściwego pracownika medycznego. Sama dokumentacja wcześniejszych recept nie musi odzwierciedlać rzeczywistego stosowania produktów. W przygotowaniu do wywiadu warto odróżnić informacje o wcześniejszych decyzjach klinicznych, aktualną relację osoby, dokumenty przyniesione przez nią i nieznany stan. Nie należy zakładać, że brak opakowania albo brak dokumentu oznacza niestosowanie produktu.
+
+NICE NG5 [5] rozróżnia uzgadnianie aktualnego wykazu od szerszego przeglądu leczenia; uzgodnienie wymaga kompetentnego personelu, identyfikacji rozbieżności i właściwego udokumentowania zmian. Przygotowanie źródeł nie oznacza samodzielnego uzgodnienia, wydania recepty ani korekty leczenia. W fikcyjnym modelu kartę oznaczamy datą, źródłem i zakresem potwierdzonych informacji, a rozbieżność przekazujemy odpowiedzialnemu zespołowi. Nie korzystamy z produktów rzeczywistych, nie wykonujemy prób ich stosowania, nie oceniamy dawkowania ani nie kopiujemy danych medycznych uczestników. [Stacja D–E](praktyka.md#stacja-d-zestawienia-o-różnym-statusie) dotyczy dokumentów i neutralnego zaproszenia do pytań.
+
 ## Źródła
 
 1. [Ustawa o prawach pacjenta i RPP, Dz.U. 2024 poz. 581, art. 9 i 20–22](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, tekst jednolity z koniecznością sprawdzenia późniejszych zmian.
 2. RPP. [Prawo pacjenta do intymności i godności podczas udzielania świadczeń zdrowotnych](https://www.gov.pl/web/rpp/prawo-pacjenta-do-intymnosci-i-godnosci-podczas-udzielania-swiadczen-zdrowotnych), PL, 16.11.2026.
 3. AHRQ. [Encourage Questions, Tool 14](https://www.ahrq.gov/health-literacy/improve/precautions/tool14.html), EN, wyd. 3.
+
+4. AHRQ. [Conduct Brown Bag Medicine Reviews, Tool 8](https://www.ahrq.gov/health-literacy/improve/precautions/tool8.html), EN, wyd. 3.
+5. NICE. [Medicines optimisation, NG5, 1.3](https://www.nice.org.uk/guidance/ng5/resources/medicines-optimization-the-safe-and-effective-use-of-medicines-to-enable-the-best-possible-outcomes-pdf-51041805253#page=20), EN.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
