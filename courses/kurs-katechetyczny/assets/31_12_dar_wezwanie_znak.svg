@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
+<title id="title">Dar, wezwanie, znak, granica</title>
+<desc id="desc">Ga 3 opisuje dar i jedność, Kol 3 wezwanie do postaw, KKK 1243 znaczenie znaku. Wygląd nie dowodzi odpowiedzi osoby.</desc>
+<rect width="900" height="460" fill="#f3f6fa"/>
+<text x="35" y="46" font-size="26" font-family="sans-serif" fill="#182f47">Biała szata: cztery pola interpretacji</text>
+<g transform="translate(35,80)">
+<rect width="385" height="150" rx="14" fill="#dbeafe" stroke="#435970" stroke-width="2"/>
+<text x="20" y="38" font-family="sans-serif" font-weight="bold" font-size="25" fill="#182f47">D · Ga 3,26–29</text>
+<text x="20" y="85" font-family="sans-serif" font-size="21" fill="#182f47">Dar i jedność</text>
+<path d="M20 110H365" stroke="#435970" stroke-width="2"/>
+</g>
+<g transform="translate(480,80)">
+<rect width="385" height="150" rx="14" fill="#fef3c7" stroke="#435970" stroke-width="2"/>
+<text x="20" y="38" font-family="sans-serif" font-weight="bold" font-size="25" fill="#182f47">W · Kol 3,9–17</text>
+<text x="20" y="85" font-family="sans-serif" font-size="21" fill="#182f47">Wezwanie do postaw</text>
+<path d="M20 110H365" stroke="#435970" stroke-width="2"/>
+</g>
+<g transform="translate(35,260)">
+<rect width="385" height="150" rx="14" fill="#dcfce7" stroke="#435970" stroke-width="2"/>
+<text x="20" y="38" font-family="sans-serif" font-weight="bold" font-size="25" fill="#182f47">Z · KKK 1243</text>
+<text x="20" y="85" font-family="sans-serif" font-size="21" fill="#182f47">Znaczenie znaku</text>
+<path d="M20 110H365" stroke="#435970" stroke-width="2"/>
+</g>
+<g transform="translate(480,260)">
+<rect width="385" height="150" rx="14" fill="#ede9fe" stroke="#435970" stroke-width="2"/>
+<text x="20" y="38" font-family="sans-serif" font-weight="bold" font-size="25" fill="#182f47">G · Granica</text>
+<text x="20" y="85" font-family="sans-serif" font-size="21" fill="#182f47">Wygląd nie dowodzi odpowiedzi</text>
+<path d="M20 110H365" stroke="#435970" stroke-width="2"/>
+</g>
+<text x="35" y="443" font-family="sans-serif" font-size="16" fill="#182f47">Autorski schemat dydaktyczny · nie jest opisem obrzędu ani oceną osoby</text>
+</svg>
