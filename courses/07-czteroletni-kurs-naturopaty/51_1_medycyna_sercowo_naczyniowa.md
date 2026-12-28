@@ -157,6 +157,25 @@ Na fikcyjnej karcie zapisujemy osobno cel zgłoszony przez osobę, przeszkodę w
 
 Spośród 20 umownych skierowań 15 ma potwierdzony termin pierwszego kontaktu, trzy pozostają w toku, w dwóch brak potwierdzenia. Udział potwierdzonych terminów to 75%. Nie mierzy skuteczności rehabilitacji ani jej ukończenia. Uczestnik podaje jedno pytanie do zespołu oraz jedno ograniczenie wiedzy dla dwóch kart. Ocena (8 pkt): cel, przeszkoda, właściwy adresat i status po dwa punkty. H5P pozostaje powiązany. Nie korzystamy z rzeczywistych danych, nie wykonujemy prób wysiłkowych i nie opracowujemy planu leczenia.
 
+## 9. Pracownia F. Zrozumienie informacji i dostępność cyfrowa
+
+W wytycznych ESC 2026, pkt 7.2.4–7.2.5 [10], uwzględnienie kompetencji zdrowotnych, w tym cyfrowych, otrzymało klasę I, poziom B2; zastosowanie metody teach-back w edukacji sercowo-naczyniowej wskazano jako możliwość (IIb, C). Klasa i poziom dotyczą konkretnych zaleceń, nie stanowią procentu skuteczności ani obietnicy efektu. W AHRQ Tool 5 [11] metoda służy sprawdzeniu, czy przekaz został zrozumiale przedstawiony. Powtórzenie informacji własnymi słowami nie jest egzaminem pacjenta i nie potwierdza samodzielności klinicznej. W kursie ćwiczymy tylko neutralne informacje organizacyjne, bez zalecania leków, ćwiczeń lub żywienia.
+
+### Stacja F1. Wersje przekazu
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| CK13 | Informacja o planowym spotkaniu zawiera nierozwinięty skrót. | Rozwinąć nazwę, zachować treść zatwierdzonego planu. |
+| CK14 | Osoba odczytuje zdanie, ale nie zna dalszej drogi kontaktu. | Rozdzielić odczyt od zrozumienia; objaśnić organizacyjny następny krok. |
+| CK15 | Brak urządzenia cyfrowego uznano za odmowę udziału. | Zaproponować równoważny format, nie przypisywać intencji. |
+| CK16 | W dwóch wersjach materiału występują różne daty. | Zachować rozbieżność i poprosić odpowiedzialny zespół o potwierdzenie. |
+| CK17 | Poprawną parafrazę uznano za kwalifikację do wysiłku. | Odróżnić jakość przekazu i decyzję specjalistyczną. |
+| CK18 | Fikcyjna sytuacja nagłego zagrożenia wymaga oczekiwania na odpowiedź aplikacji. | Nie czekać; w rzeczywistym zagrożeniu natychmiast wezwać 112/999. |
+
+### Stacja F2. Wskaźnik edukacyjny
+
+W 24 modelowych komunikatach 18 zawiera czytelne informacje o terminie, 16 wskazuje potwierdzony kanał kontaktu, 13 oba pola. Oba: 13/24 ≈ 54,2%; tylko termin: 5; tylko kanał: 3; żadnego: 3. Wskaźnik dokumentuje kompletność, nie skuteczność leczenia ani zdolności pacjentów. Uczestnik poprawia dwa zdania i wskazuje element wymagający potwierdzenia. Po dwa punkty za każdą kartę oraz cztery za obliczenia i ich ograniczenia. Dotychczasowy H5P pozostaje powiązany; nie wykorzystujemy realnych dokumentów ani danych. Brak możliwości powtórzenia komunikatu może wskazywać na potrzebę zmiany formy przekazu; nie dowodzi niezdolności do podejmowania decyzji.
+
 ## Bibliografia
 
 1. World Health Organization. Cardiovascular diseases (CVDs) [Internet]. 2025 [dostęp 23.12.2026]. https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-%28cvds%29
@@ -170,5 +189,8 @@ Spośród 20 umownych skierowań 15 ma potwierdzony termin pierwszego kontaktu, 
 
 8. European Society of Cardiology. [2026 ESC Guidelines on cardiac rehabilitation](https://www.escardio.org/guidelines/clinical-practice-guidelines/pocket-guidelines/cardiac-rehabilitation/). Eur Heart J. 2026. doi:10.1093/eurheartj/ehag099. EN, dostęp 28.12.2026.
 9. ESC. [2026 Patient Guidelines – Cardiac Rehabilitation](https://www.escardio.org/guidelines/clinical-practice-guidelines/guidelines-for-patients/2026-patient-guidelines/), EN, dostęp 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+10. ESC. [2026 Guidelines on cardiac rehabilitation, 7.2.4–7.2.5](https://doi.org/10.1093/eurheartj/ehag099), EN, odczyt 28.12.2026. Odsyłacz do oficjalnych zaleceń; bez reprodukcji dokumentu.
+11. AHRQ. [Use the Teach-Back Method, Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), wyd. 3, EN; odczyt 28.12.2026. Odsyłacz bez reprodukcji dokumentu; kontekst opieki USA.
 
 Przed publikacją wymagana recenzja kardiologiczna i dydaktyczna oraz próbny import do Moodle. Rozdział stanowi wprowadzenie praktyczne do modułu 51, nie cały program medycyny sercowo-naczyniowej.
