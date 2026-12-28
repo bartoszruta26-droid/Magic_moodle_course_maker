@@ -1194,75 +1194,36 @@ Pacjent z przewlekłą chorobą neurologiczną mówi, że modlitwa jest dla nieg
 
 ## 23. Warsztaty praktyczne i stacje OSCE
 
-### 23.1. Stacja 1 – instruktaż spokojnego oddychania
+Wszystkie stacje są analizą fikcyjnej dokumentacji i tekstu. Nie odgrywamy objawów ani nie prowadzimy ćwiczeń oddechowych, relaksacji lub innych interwencji na osobach.
 
-**Cel:** sprawdzenie, czy uczestnik potrafi przekazać prostą instrukcję bez wymuszania hiperwentylacji.
+### 23.1. Stacja 1 – opis spokojnego oddychania
 
-**Zadania:**
-- wyjaśnić cel ćwiczenia;
-- uzyskać zgodę;
-- zapewnić stabilną pozycję;
-- zaproponować niewymuszony oddech;
-- rozpoznać objawy niepożądane;
-- zakończyć ćwiczenie i udokumentować reakcję.
+**Zadanie:** przeanalizować modelowy tekst instrukcji przygotowany przez właściwy zespół: wskazać, czy opisuje dobrowolność, możliwość przerwania i potrzebę właściwej pomocy. Nie prowadzić ćwiczenia i nie dobierać parametrów.
 
-**Kryteria oceny:** bezpieczeństwo, komunikacja, brak wymuszania głębokiego oddechu, właściwa reakcja na zawroty lub duszność.
+### 23.2. Stacja 2 – opis relaksacji mięśni
 
-### 23.2. Stacja 2 – progresywna relaksacja mięśni
+**Zadanie:** rozpoznać w fikcyjnej karcie zapis ograniczeń, reakcji niepożądanej i potrzebę profesjonalnej oceny. Nie wywoływać napięcia ani nie dobierać grup mięśni i obciążeń.
 
-**Cel:** dostosowanie techniki do pacjenta z ograniczoną kontrolą ruchu.
+### 23.3. Stacja 3 – opis praktyki uważności
 
-**Zadania:**
-- ocenić ból i zakres ruchu;
-- wybrać bezpieczną grupę mięśni;
-- zaproponować łagodne napięcie;
-- umożliwić rozluźnienie;
-- zmodyfikować ćwiczenie, jeśli skurcz nasila spastyczność;
-- udokumentować reakcję.
+**Zadanie:** w fikcyjnej rozmowie pisemnej wskazać dobrowolność, możliwość rezygnacji, granice kompetencji i potrzebę odpowiedniego wsparcia. Nie wykonywać praktyki ani nie wymagać osobistych zwierzeń.
 
-**Kryteria oceny:** dobór grupy, dawkowanie, brak forsowania, rozpoznanie przeciwwskazań.
+### 23.4. Stacja 4 – reakcja niepożądana
 
-### 23.3. Stacja 3 – krótka praktyka uważności
-
-**Cel:** przeprowadzenie ćwiczenia z możliwością wyboru bodźca zewnętrznego.
-
-**Zadania:**
-- zaproponować wybór między oddechem a bodźcem zewnętrznym;
-- nie wymagać zamknięcia oczu;
-- użyć krótkiej instrukcji;
-- sprawdzić tolerancję;
-- przerwać przy nasileniu lęku lub dysocjacji.
-
-**Kryteria oceny:** dobrowolność, adaptacja, komunikacja i bezpieczeństwo psychiczne.
-
-### 23.4. Stacja 4 – reakcja niepożądana podczas praktyki
-
-**Cel:** ocena zdolności do przerwania interwencji i rozpoznania zagrożenia.
-
-**Zadania:**
-- zareagować na zgłoszenie bólu w klatce piersiowej i duszności;
-- przerwać ćwiczenie;
-- ocenić stan pacjenta w granicach kompetencji;
-- uruchomić właściwą pomoc;
-- nie przypisywać objawów automatycznie panice;
-- udokumentować zdarzenie.
-
-**Kryteria oceny:** priorytet bezpieczeństwa, brak opóźniania pomocy, właściwe przekazanie informacji.
+**Zadanie:** odczytać modelową kartę bólu w klatce piersiowej i duszności. Wskazać pierwszeństwo pilnej pomocy, właściwe przekazanie informacji i brak podstaw do automatycznego przypisania objawów panice. W rzeczywistym stanie zagrożenia natychmiast wezwać 112/999.
 
 ### 23.5. Lista kontrolna oceny
 
-| Kryterium | Tak/Nie |
+| Kryterium dokumentacyjne | Tak/Nie/Nieustalone |
 |---|---|
-| Wyjaśniono cel i uzyskano zgodę | |
-| Oceniono objawy alarmowe | |
-| Uwzględniono ograniczenia neurologiczne | |
-| Dobrano bezpieczną pozycję | |
-| Przekazano krótką, zrozumiałą instrukcję | |
-| Umożliwiono przerwanie ćwiczenia | |
-| Monitorowano reakcję pacjenta | |
-| Rozpoznano objawy niepożądane | |
-| Nie przekroczono kompetencji | |
-| Udokumentowano wynik i plan | |
+| Jasny cel i dobrowolność | |
+| Zachowanie informacji o alarmie | |
+| Udokumentowane ograniczenia | |
+| Zakres właściwej roli | |
+| Możliwość przerwania | |
+| Źródło i czas informacji | |
+| Zapis zgłoszonych trudności i reakcji | |
+| Potrzeba właściwej pomocy | |
 
 ---
 
@@ -1452,3 +1413,24 @@ Poniższe źródła obejmują wytyczne, materiały instytucji publicznych, badan
 - NICE – leczenie depresji u dorosłych: https://www.nice.org.uk/guidance/ng222
 
 **Uwaga bibliograficzna:** przeglądy i metaanalizy obejmujące różne populacje nie powinny być traktowane jako bezpośredni dowód skuteczności w każdej chorobie neurologicznej. W szczególności wyniki badań osób bez chorób neurologicznych nie mogą być automatycznie przenoszone na pacjentów z dysautonomią, niewydolnością oddechową, padaczką, urazem rdzenia lub znacznym uszkodzeniem mózgu.
+
+## 27. Pracownia dokumentacyjna: zgłoszone zdarzenia niepożądane a niepewność oszacowania
+
+W przeglądzie Farias i wsp. (2020, [8]) autorzy uwzględnili 83 publikacje, a 55 z nich zawierało zgłoszenia przynajmniej jednego rodzaju zdarzenia niepożądanego związanego z praktykami medytacyjnymi. Jest to około 66% publikacji, nie odsetek uczestników. Łączne oszacowanie częstości zdarzeń w metaanalizie wynosiło 8,3% (95% CI 5–12%), przy czym odrębne wyniki badań eksperymentalnych (3,7%) i obserwacyjnych (33,2%) wyraźnie się różniły. Autorzy wskazali znaczne zróżnicowanie metod i brak jednolitej oceny zdarzeń. Nie należy traktować tych liczb jako uniwersalnej częstości szkód w neurologii ani dowodu, że sam typ badania powoduje różnicę bezpieczeństwa. [NCCIH](https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety/) zaznacza ograniczenia badań bezpieczeństwa. Wnioski badawcze nie stanowią instrukcji indywidualnej praktyki.
+
+### Stacja dokumentacyjna
+
+Uczestnik otrzymuje fikcyjne wiersze z odrębnymi polami: zgłoszenie trudności, czas obserwacji, źródło wiadomości, sposób monitorowania i status dalszego kontaktu. Nie ćwiczy technik oddechowych, medytacji ani relaksacji na sobie lub innych. Zachowuje dobrowolność i możliwość rezygnacji, nie próbuje powtórzyć niepożądanego doświadczenia w celu weryfikacji. Przy rzeczywistym nagłym zagrożeniu zdrowia lub życia należy natychmiast wezwać właściwą pomoc 112/999.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| UC1 | Odsetek publikacji nazwano odsetkiem osób z objawami. | Rozróżnić mianowniki. |
+| UC2 | Zbiorcze 8,3% uznano za prognozę indywidualną. | Zachować istniejące ograniczenia i różnorodność populacji. |
+| UC3 | Różnicę między typami badań nazwano efektem przyczynowym. | Uwzględnić rozbieżności metod zbierania danych. |
+| UC4 | Brak zapisu zdarzeń utożsamiono z zerową częstością. | Ustalić, czy zdarzenia monitorowano. |
+| UC5 | Osoba zgłasza pogorszenie i chce przerwać, prowadzący je bagatelizuje. | Respektować przerwanie i potrzebę właściwej pomocy. |
+| UC6 | Nowy ciężki objaw somatyczny przypisano automatycznie stresowi. | Nie odraczać właściwej oceny klinicznej. |
+
+Po dwa punkty za kartę i cztery za wskazanie ograniczeń mianownika i interpretacji. [H5P — cztery pola tolerancji](h5p/13_06_cztery_pola_oceny_tolerancji.h5p): klikalna plansza, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia, trzy zadania i indywidualne objaśnienia. Alternatywa: tabela. Pakiet content-only, render i import Moodle otwarte.
+
+Źródła dodatkowe, EN, odczyt 28.12.2026: Farias M i wsp. [pełny abstrakt](https://pubmed.ncbi.nlm.nih.gov/32820538/), 2020; [publikacja](https://doi.org/10.1111/acps.13225), CC BY-NC-ND, tylko odsyłacz; NCCIH [Meditation and Mindfulness: Effectiveness and Safety](https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety/). Bez reprodukcji dokumentów.
