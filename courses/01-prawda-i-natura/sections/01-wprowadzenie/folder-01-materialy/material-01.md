@@ -161,6 +161,25 @@ W KKK 1809 umiarkowanie odnosi się do właściwej miary w korzystaniu z dóbr i
 
 W fikcyjnej bibliotece dostępnych jest 12 godzin sali tygodniowo. Zarezerwowano 9 godzin; trzy z rezerwacji są już potwierdzone jako zbędne. Po odpowiednim uzgodnieniu zwolnienia pozostałoby 6 zarezerwowanych godzin, czyli 50% całkowitego czasu. Nie oznacza to, że każdy projekt ma otrzymać identyczną liczbę godzin. Trzeba uwzględnić potrzeby, obowiązki, dostępność oraz uzasadnione kryteria. Uczestnik wskazuje fakt, możliwą uczciwą decyzję i jej ograniczenie. Nie przypisujemy punktów za deklaracje cnoty. PDF, konfiguracja ocen i H5P pozostają bez zmian.
 
+## 11. Pracownia VII. Wolność i odpowiedzialność w relacjach
+
+KKK 1734–1735 wiąże odpowiedzialność za czyn ze stopniem jego dobrowolności, uwzględniając okoliczności ograniczające swobodę decyzji. KKK 1738 przypomina o godności osoby i obowiązku poszanowania jej wolności, także w sprawach moralnych i religijnych. Nie znaczy to, że każdy możliwy wybór jest moralnie dobry albo że człowiek nie ma żadnych zobowiązań. W modelu analizujemy samą sytuację, a nie stopień osobistej winy. Nie wymuszamy wyznania przekonań, prywatnych informacji ani kontaktu z osobą, która mogła wyrządzić krzywdę.
+
+### Stacja Q. Dobrowolna decyzja a presja
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PN41 | Dobrowolne ćwiczenie przedstawiono jako warunek przynależności do grupy. | Ujawnić rzeczywiste warunki i przywrócić możliwość odmowy bez nacisku. |
+| PN42 | Dwie osoby podpisały taki sam fikcyjny dokument, jedna pod groźbą. | Nie utożsamiać zgodności podpisów z dobrowolnością; zachować rozróżnienie bez orzekania winy. |
+| PN43 | Wspólnota podaje trudny argument, ale pozwala na pytania i spokojną odpowiedź. | Odróżnić przedstawienie racji od wymuszania zgody. |
+| PN44 | Każdy student ma wygłosić osobiste wyznanie wiary do kamery. | Zaproponować analizę źródeł i fikcyjnego przykładu bez ujawniania przekonań. |
+| PN45 | Organizator powołuje się na wolność, aby nie respektować praw innych osób. | Rozważyć odpowiedzialność i dobro wspólne, nie tylko własny interes. |
+| PN46 | Osoba zmieniła decyzję po otrzymaniu brakującej informacji. | Uszanować możliwość korekty, odróżnić nową wiedzę od wymuszonej zgody. |
+
+### Stacja R. Kryterium wolnego udziału
+
+Zaprojektuj dwie wersje modelowej instrukcji: jedną oferującą wybór sposobu wykonania pracy, drugą przedstawiającą wyłącznie wymagania merytoryczne, które obowiązują w obu wariantach. Wskaż, jak ocenić argumentację bez oceniania wyznania, jak zachować prywatność i jak bezpiecznie zgłosić niepokojącą presję. Ocenie podlegają trzy rozróżnienia, po dwa punkty za każde. Nie ustalamy osobistych intencji rzeczywistych osób i nie zmieniamy zatwierdzonych zasad kursu. H5P pozostaje powiązany, PDF wymaga odrębnego odtworzenia.
+
 ## Źródła
 
 [Katechizm Kościoła Katolickiego, 1954–1960 – prawo naturalne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html)
@@ -180,5 +199,7 @@ W fikcyjnej bibliotece dostępnych jest 12 godzin sali tygodniowo. Zarezerwowano
 [KKK 2409–2412 – poszanowanie osób i ich dóbr](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/ii_respect_for_persons_and_their_goods.html), EN; [wersja hiszpańska](https://press.vatican.va/archive/catechism_sp/p3s2c2a7_sp.html), ES, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 [KKK 1809 – umiarkowanie](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN; [Franciszek, katecheza o umiarkowaniu z 17.04.2024](https://www.vatican.va/content/francesco/en/audiences/2024/documents/20240417-udienza-generale.html), EN. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+[KKK 1734–1738 – wolność i odpowiedzialność](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html), EN; [wersja hiszpańska 1730–1748](https://www.vatican.va/archive/catechism_sp/p3s1c1a3_sp.html), ES, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Pierwotne źródła sprawdzono 24 i 28.12.2026. Materiał autorski, niezależna recenzja i próba importu Moodle pozostają otwarte.
