@@ -42,9 +42,18 @@ Alternatywa tekstowa: najpierw identyfikujemy okolicę oraz stronę, następnie 
 
 Informacje o szybko postępujących zmianach, gorączce, bolesnych pęcherzach lub zajęciu błon śluzowych wymagają właściwej oceny medycznej. Przy nagłym ciężkim zagrożeniu, np. trudnościach w oddychaniu, wzywamy pomoc 112/999 [3]. Nie opóźniamy pomocy w celu uzupełniania mapy.
 
+## 5.2.4. Model układu segmentalnego a linie rozwojowe
+
+Określenie liniowy opisuje geometrię. Nie oznacza z konieczności przebiegu właściwego dla unerwienia skóry. DermNet [4,5] odróżnia dermatomy, których granice i nakładanie się zależą od indywidualnych uwarunkowań, od linii Blaschki związanych przypuszczalnie z rozwojową migracją i namnażaniem komórek naskórka. Linie Blaschki nie odpowiadają prostemu przebiegowi nerwów lub naczyń. Sama podobna forma rysunku nie potwierdza przypisania do jednego z tych wzorców.
+
+W [DermNet, Herpes zoster][6] opisano często jednostronny układ dermatomalny w przebiegu półpaśca. Jest to przykład charakterystycznego rozmieszczenia, nie reguła wystarczająca do rozpoznania. W praktycznym zapisie najpierw ustalamy okolicę oraz stronę, potem charakter i zasięg układu, odrębnie zachowujemy zgłoszone objawy oraz czas. Jeżeli raport nie opisuje określonej cechy, nie przypisujemy jej z typowej nazwy choroby. W [stacji D–E](praktyka.md#stacja-d-wzorzec-a-interpretacja) wszystkie informacje są modelowe.
+
 ## Źródła
 
 1. DermNet. [Terminology in dermatology](https://dermnetnz.org/topics/terminology), EN.
 2. DermNet. [Photosensitivity](https://dermnetnz.org/topics/photosensitivity), EN.
 3. American Academy of Dermatology. [Rash 101 in adults: When to seek medical treatment](https://www.aad.org/public/everyday-care/itchy-skin/rash/rash-101), EN.
+4. DermNet. [Blaschko lines](https://dermnetnz.org/topics/blaschko-lines), EN.
+5. DermNet. [Dermatomes](https://dermnetnz.org/topics/dermatomes), EN.
+6. DermNet. [Herpes zoster](https://dermnetnz.org/topics/herpes-zoster), EN, drobna aktualizacja 2025.
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów lub zdjęć.

@@ -6,3 +6,5 @@
 - [AAD, Rash 101 in adults](https://www.aad.org/public/everyday-care/itchy-skin/rash/rash-101), EN, film i tekst wydawcy o wskazaniach do oceny medycznej; odsyłacz, nie pobierano filmu ani muzyki, nie twierdzimy, że jest na otwartej licencji.
 
 Odczyt 28.12.2026. Nie przechowujemy obrazów pacjentów.
+
+- [DermNet, Blaschko lines](https://dermnetnz.org/topics/blaschko-lines), [Dermatomes](https://dermnetnz.org/topics/dermatomes) i [Herpes zoster](https://dermnetnz.org/topics/herpes-zoster), EN, odczyt 28.12.2026. Przy stacji D–E porównaj słownictwo i źródłowe ilustracje wyłącznie na stronach wydawcy; nie pobierano ani nie reprodukowano zdjęć.

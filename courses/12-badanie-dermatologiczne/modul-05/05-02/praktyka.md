@@ -20,3 +20,18 @@ Prowadzący przygotowuje papierowy prostokąt z dwoma kolumnami L/P i sześcioma
 ## Stacja C. Rachunek zakresu
 
 Na modelowej mapie są trzy pary pól. Dwie pary mają odnotowane informacje po obu stronach; trzecia ma opis jedynie po lewej. Pokrycie kompletne dla par wynosi 2/3, a liczba udokumentowanych pojedynczych pól to 5/6. Wskaźniki odnoszą się do zakresu dokumentacji, nie do symetrii choroby. W zadaniu końcowym uczestnik tworzy trzyzdaniowy neutralny opis: lokalizacja, cecha układu, ograniczenie. Po dwa punkty za każdą kartę, cztery za właściwy rachunek, dwa za rozróżnienie opisu i rozpoznania. Ocena nie jest kwalifikacją do badania.
+
+## Stacja D. Wzorzec a interpretacja
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| R7 | Każdy układ liniowy nazwano dermatomalnym. | Odróżnij geometrię od określonego wzorca. |
+| R8 | Linie Blaschki opisano jako przebieg naczyń. | Sprawdź odrębne znaczenie pojęcia. |
+| R9 | Brak opisu granic rozmieszczenia uzupełniono założoną mapą. | Zachowaj brak danych, nie rekonstruuj bez podstaw. |
+| R10 | Wspólny kształt dwóch fikcyjnych zapisów uznano za identyczną przyczynę. | Rozdziel opis i etiologię. |
+| R11 | Informacja o nowych dolegliwościach pochodzi z innego dnia niż opis rozmieszczenia. | Zachowaj chronologię obu źródeł. |
+| R12 | W modelowej karcie wystąpiło ciężkie nagłe pogorszenie. | W sytuacji faktycznego zagrożenia natychmiast wezwij pomoc 112/999. |
+
+## Stacja E. Zakres dokumentacji
+
+W modelu 12 opisów dziewięć ma oznaczoną stronę, osiem podaje układ, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. Wynik nie opisuje występowania chorób. Ułóż dwa zdania różniące się tym, że jedno informuje o samym kształcie, drugie o rozmieszczeniu. Nie wykonuj badania na osobie; dotychczasowe H5P pozostaje powiązane.
