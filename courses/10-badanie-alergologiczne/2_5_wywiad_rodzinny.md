@@ -48,6 +48,27 @@ W fikcyjnym zestawie 12 kart dotyczących bliskich krewnych 5 zawiera zgłoszeni
 
 **Ocena warsztatu:** 12 punktów za sześć kart (relacja, właściwe ograniczenie), 4 za rachunki i interpretację. Błąd krytyczny: rozpoznanie choroby na podstawie samego pokrewieństwa lub ujawnienie cudzych danych. Przy faktycznym nagłym zagrożeniu zdrowia i życia nie opóźnia się wezwania pomocy 112/999 w celu zebrania historii. H5P obejmuje klikaną infografikę, cztery etapy, animację 3,2 s i trzy pytania; powyższa tabela stanowi alternatywę tekstową. Import, dostępność i renderowanie wymagają pilotażu Moodle.
 
+## 5. Stacja C. Różne pojęcia: rodzinna historia, uczulenie i alergia kliniczna
+
+[EAACI, wytyczne dotyczące diagnostyki alergii pokarmowej IgE-zależnej][3] podkreślają znaczenie wywiadu ukierunkowanego na konkretną osobę przed interpretacją wyników badań uczulenia. W [parametrze praktyki AAAAI dotyczącym rozpoznawania alergii na orzeszki ziemne z 2020 r., ramka 2][4] odróżniono dodatni wynik badania uczulenia od klinicznego rozpoznania alergii. Zakres drugiego źródła dotyczy określonej alergii; nie przenosimy jego progów ani wyjątków na wszystkie pokarmy lub wszystkie grupy wieku. Informacja o dodatnim badaniu krewnego nie jest wynikiem osoby badanej. Nie uzasadnia automatycznego zakazu spożycia, samodzielnego testowania pokarmu ani rozpoznania tej samej choroby.
+
+W dokumentacji rozróżnijmy przynajmniej trzy poziomy danych: rodzinna relacja o wystąpieniu choroby, zgłoszone objawy osoby badanej i wynik badania tej osoby, jeżeli został właściwie wykonany i opisany. Brak danych na trzecim poziomie nie oznacza wyniku ujemnego. Jeżeli rodzina określa każde niepożądane zdarzenie po posiłku słowem „alergia”, zapisujemy przytoczony opis i jego niepewność, nie wykreślamy jednak zgłoszonych dolegliwości.
+
+### Karta porównawcza
+
+Fikcyjna karta A zawiera wzmiankę o potwierdzonej chorobie krewnego, karta B zgłoszenie objawów u osoby badanej, karta C brak indywidualnego wyniku. Uczestnik odpowiednio oznacza źródło, osobę, datę, rodzaj informacji i granice wnioskowania. Nie zbiera historii od własnej rodziny, nie zleca ani nie wykonuje testów. W modelu wiek rozpoznania krewnego może być przybliżony; pozostawienie tego pola nieustalonego jest poprawnym zapisem.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WR7 | Dodatni wynik badania krewnego zapisano jako dodatni wynik osoby badanej. | Rozdzielić osoby, źródła i status wyników. |
+| WR8 | Rodzina używa słowa alergia bez opisu zdarzenia. | Zachować relację i niepewność; nie zastępować jej rozpoznaniem. |
+| WR9 | Dodatni wynik dotyczący uczulenia nazwano automatycznie rozpoznaniem klinicznym. | Odróżnić uczulenie od alergii klinicznej w odpowiednim kontekście. |
+| WR10 | Brak badania opisano jako wynik ujemny. | Pozostawić brak danych. |
+| WR11 | Osoba bez ustalonego rozpoznania otrzymała zalecenie samodzielnej eliminacji na podstawie wywiadu rodzinnego. | Nie realizować; właściwe dalsze decyzje należą do kompetentnego zespołu. |
+| WR12 | Fikcyjna karta przedstawia nagłe ciężkie zaburzenia oddychania. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999, nie czekać na wywiad rodzinny. |
+
+Po dwa punkty za kartę i cztery za uzasadnienie granicy wniosku. Dotychczasowy H5P pozostaje powiązany, bez zmian.
+
 ## Źródła
 
 1. CDC. [About Family Health History][1], 24.09.2024, EN, odsyłacz do źródła.
@@ -55,5 +76,10 @@ W fikcyjnym zestawie 12 kart dotyczących bliskich krewnych 5 zawiera zgłoszeni
 
 [1]: https://www.cdc.gov/family-health-history/about/
 [2]: https://www.nice.org.uk/guidance/cg116/resources/food-allergy-in-under-19s-assessment-and-diagnosis-35109392795845#page=8
+
+3. EAACI. [Guidelines on the diagnosis of IgE-mediated food allergy][3], 2023, EN.
+4. Greenhawt M i wsp. [Peanut allergy diagnosis: 2020 practice parameter update][4], ramka 2, EN.
+[3]: https://eaaci.org/guidelines-position-papers/eaaci-guidelines-on-the-diagnosis-of-ige-mediated-food-allergy/
+[4]: https://www.aaaai.org/Aaaai/media/MediaLibrary/PDF%20Documents/Practice%20and%20Parameters/PIIS0091674920311374.pdf#page=8
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów; recenzja kliniczna otwarta.
