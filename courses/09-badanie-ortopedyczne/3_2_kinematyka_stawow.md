@@ -201,6 +201,31 @@ Opis alternatywny: z tej samej orientacji początkowej przy pierwszej kolejnośc
 
 Wykonaj niezależnie oba iloczyny dla e. Sprawdź, czy długość wektora wynosi w obu przypadkach 1 oraz czy iloczyn skalarny wektorów końcowych jest równy zero. Tak: (0, 0, 1)·(0, 1, 0) = 0, zatem kierunki są prostopadłe. Nie wynika z tego porównanie zakresów ruchu stawu ani tolerancja ruchu przez osobę. Oceniający przyznaje dwa punkty za kartę i cztery za sprawdzenie wyników oraz określenie konwencji. Nie wykonujemy ruchów na uczestnikach, pomiarów, rejestracji obrazu ani prób klinicznych. Dotychczasowy H5P pozostaje powiązany.
 
+## 9. Pracownia H. Rozdzielczość przyrządu i niepewność różnicy kątów
+
+NIST TN 1297, sekcje 2 i 4 [9], odróżnia niepewność pomiarową od błędu oraz statystyczną ocenę niepewności na podstawie serii obserwacji od innych uzasadnionych źródeł informacji. Międzynarodowy słownik metrologii JCGM [10] wiąże powtarzalność z określonymi warunkami, m.in. tą samą procedurą i systemem pomiarowym. Odczyt wielu cyfr z urządzenia nie dowodzi równie dużej dokładności. W danych kinematycznych znaczenie mogą mieć też wybrany układ odniesienia, niepewność położenia osi i zmiana sposobu pomiaru. W tej pracowni analizujemy tylko abstrakcyjne liczby, bez pomiarów stawów lub testów osób.
+
+### Stacja H1. Granica wynikająca z samego zaokrąglenia
+
+Załóżmy idealny model zapisujący kąt do pełnego stopnia przez zaokrąglenie do najbliższej liczby całkowitej, bez innych błędów. Odczyt 30° odpowiada przedziałowi od 29,5° do 30,5° (dokładne włączenie końców zależy od reguły rozstrzygania połówek). Odczyt 32° analogicznie odpowiada granicom 31,5° i 32,5°. Różnica zapisów wynosi 2°, ale z samych granic zaokrąglania wynika zakres od 1° do 3°. To deterministyczne granice w sztucznym modelu, nie przedział ufności.
+
+Jeśli dodatkowo uzasadnimy w modelu rozkład jednostajny błędu zaokrąglenia o półszerokości 0,5°, standardowa niepewność jednego odczytu wynosi 0,5/√3 ≈ 0,289°. Przy założeniu niezależności dwóch składowych standardowa niepewność różnicy jest równa √(2·0,5²/3) ≈ 0,408°. Niezależność nie jest automatyczna: przy wspólnym błędzie odniesienia trzeba uwzględnić korelację lub inny model. Ani granice, ani odchylenie standardowe nie określają klinicznie ważnej zmiany.
+
+### Stacja H2. Sześć kart decyzyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| K37 | Dwa odczyty 30 i 32° opisano jako dokładną prawdziwą różnicę. | Rozróżnij zapis i model niepewności. |
+| K38 | Zaokrąglenie do 1° uznano za pełną charakterystykę urządzenia. | Jest to jedynie element metryki, możliwe są inne składowe. |
+| K39 | Przedział 1–3° nazwano 95% przedziałem ufności. | To granice z założonego modelu zaokrąglenia, nie oszacowana ufność. |
+| K40 | Dwa odczyty z jednego układu odniesienia potraktowano jako niezależne bez dowodu. | Rozpoznać możliwość korelacji i zachować założenie jawne. |
+| K41 | Zmianę kąta użyto jako dowodu poprawy funkcji osoby. | Rozdzielić formalny model, wynik kliniczny i znaczenie dla osoby. |
+| K42 | Brak daty i opisu metody uznano za identyczność warunków. | Wskazać nieznane pole; nie przesądzać powtarzalności. |
+
+### Stacja H3. Weryfikacja rachunkowa
+
+Wykonaj niezależnie cztery działania: 31,5−30,5 = 1; 32,5−29,5 = 3; 0,5/√3 ≈ 0,289; √(2·0,5²/3) ≈ 0,408. Oceniający sprawdza poprawność obliczeń oraz wyjaśnienie ich warunków. To wyłącznie model matematyczny bez danych klinicznych. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. OpenStax. Anatomy and Physiology 2e. [9.5 Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements), EN, odsyłacz do ilustracji wydawcy.
@@ -216,5 +241,8 @@ Wykonaj niezależnie oba iloczyny dla e. Sprawdź, czy długość wektora wynosi
 7. NumPy. [Dokumentacja funkcji unwrap](https://numpy.org/doc/stable/reference/generated/numpy.unwrap.html?highlight=integer), EN; przykład opisu okresu i założeń przekształcenia. Oba źródła odczytano 28.12.2026; odsyłacze bez reprodukcji dokumentów, własne rachunki.
 
 8. OpenStax. [Algebra and Trigonometry 2e, §11.5 Matrices and Matrix Operations](https://openstax.org/books/algebra-and-trigonometry-2e/pages/11-5-matrices-and-matrix-operations), EN; matematyczne podstawy mnożenia macierzy, odczyt 28.12.2026. Autorski przykład i diagram, bez reprodukcji dokumentu.
+
+9. NIST. [TN 1297, §2 Classification of Components of Uncertainty](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-2-classification-components-uncertainty), [§4 Type B Evaluation](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-4-type-b-evaluation-standard-uncertainty), [Appendix A](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty), EN.
+10. JCGM. [VIM3 2.20, warunki powtarzalności](https://jcgm.bipm.org/vim/en/2.20.html), EN. Odczyt 28.12.2026; odsyłacze i własne obliczenia bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026. Nie reprodukowano grafik źródłowych. Cel rozbudowy 2500–3500 słów, niezależna recenzja i test Moodle otwarte.
