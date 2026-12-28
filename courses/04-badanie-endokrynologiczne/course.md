@@ -1429,6 +1429,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Strategie radzenia sobie i zasoby pacjenta
 
 ### 10.5. Zaburzenia odżywiania i ich związek z hormonami
+- [Rozdział i pracownia wspierającego kontaktu](10_5_zaburzenia_odzywiania_i_ich_zwiazek_z_hormonami.md) · [H5P do pilotażu](h5p/10_05_cztery_pola_wspierajacej_rozmowy.h5p)
 - Anoreksja i następstwa endokrynne
 - Bulimia i zaburzenia metaboliczne
 - Napadowe objadanie się

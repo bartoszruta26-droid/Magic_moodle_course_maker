@@ -85,6 +85,25 @@ Pytania z kluczem: Czy same hormony wystarczają do diagnozy zaburzenia odżywia
 
 Rubryka: rozumienie mechanizmów 4 pkt, ograniczenia wnioskowania 4, komunikacja 4, granice kompetencji 4, bezpieczeństwo 4. Minimum 16/20 bez błędu krytycznego polegającego na odraczaniu pilnej pomocy, zachęcaniu do restrykcji żywieniowych lub samodzielnej zmiany leczenia.
 
+## 6a. Pracownia D. Dostęp do wsparcia bez stygmatyzacji
+
+NICE NG69, zalecenia 1.2.1, 1.2.5 i 1.2.8–1.2.10, podkreślają wczesny dostęp do oceny i leczenia oraz zakaz sprowadzania decyzji do pojedynczego narzędzia przesiewowego lub miary. W materiale NIMH dla pacjentów [6] wyjaśniono, że zaburzenia odżywiania mogą dotyczyć osób o różnych cechach i że profesjonalne leczenie daje możliwość powrotu do zdrowia. To ważne w edukacji endokrynologicznej, ponieważ wyniki hormonalne i dokumenty o cukrzycy mogą zajmować dużo miejsca w rozmowie, lecz nie zastępują wysłuchania problemów psychicznych oraz oceny fizycznego bezpieczeństwa. Nie ustalamy kryteriów kwalifikujących w domu; zgłaszane cierpienie zasługuje na odpowiednią pomoc.
+
+Na stanowisku warsztatowym uczestnik otrzymuje fikcyjne opisy sytuacji i dwie blankietowe karty informacji organizacyjnej. Odtwarza zakres zgłaszanego problemu, wybiera nieoceniające sformułowanie oraz odnotowuje, czy kontakt z właściwym specjalistą jest dopiero planowany, czy potwierdzony. Nie zadaje pytań o rzeczywiste zachowania związane z jedzeniem, nie ocenia ciała i nie wymaga udziału od osoby, dla której temat jest trudny. W razie nagłego zagrożenia medycznego lub bezpieczeństwa należy uzyskać natychmiastową pomoc 112/999.
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| ZO7 | Osoba wyraża obawę, że nie zasługuje na konsultację ze względu na wygląd. | Uznaj zgłaszaną trudność, zapewnij informację o możliwości profesjonalnego wsparcia. |
+| ZO8 | W modelowej karcie jeden wynik przesiewowy przedstawiono jako rozpoznanie. | Rozdziel narzędzie od oceny specjalisty i nie uzależniaj wsparcia od wyniku. |
+| ZO9 | Osoba zgłasza trudność organizacyjną w dotarciu do konsultacji. | Rozpoznaj barierę i możliwość uzgodnienia dostępnego kontaktu, bez osądzania. |
+| ZO10 | Pytanie o samopoczucie zastąpiono komentarzem dotyczącym sylwetki. | Popraw komunikat, skupiając się na doświadczeniu i potrzebach osoby. |
+| ZO11 | W raporcie propozycję wizyty nazwano potwierdzonym rozpoczęciem opieki. | Zachowaj różnicę między propozycją a potwierdzonym kontaktem. |
+| ZO12 | W fikcyjnym opisie następuje ciężkie nagłe pogorszenie przed planową wizytą. | W sytuacji faktycznego zagrożenia natychmiast wezwij pomoc 112/999, nie czekaj na termin. |
+
+W 12 umownych kartach 9 dokumentuje propozycję wsparcia, a 7 z tych 9 ma informację o potwierdzonym kontakcie. Propozycja: 75%, potwierdzony kontakt: 7/12 = 58,3% wszystkich kart, 7/9 = 77,8% kart z propozycją. To miary procesu organizacyjnego, nie skuteczności leczenia ani ciężkości choroby. W zadaniu końcowym uczestnik formułuje jedno wspierające zdanie i wskazuje, że profesjonalna pomoc jest dostępna niezależnie od potrzeby ujawnienia własnej historii w grupie.
+
+[H5P: cztery pola wspierającej rozmowy](h5p/10_05_cztery_pola_wspierajacej_rozmowy.h5p) — numerowana plansza z hotspotami, cztery wybierane obrazy, autorski GIF 3,2 s i trzy zadania z wyjaśnieniami. Ilustracje abstrakcyjne, bez przedstawiania ciała, pożywienia, pomiarów i zachowań. Alternatywa tekstowa: tabela ZO7–ZO12. Pakiet content-only, renderowanie i import otwarte.
+
 ## 7. Bibliografia
 
 1. Endocrine Society. Functional hypothalamic amenorrhea clinical practice guideline. 2017. [Zalecenia](https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea).
@@ -93,4 +112,6 @@ Rubryka: rozumienie mechanizmów 4 pkt, ograniczenia wnioskowania 4, komunikacja
 4. American Diabetes Association Professional Practice Committee. Facilitating positive health behaviors and well-being to improve health outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [Rozdział 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
 5. NICE. Overweight and obesity management. NG246. [Ocena i komunikacja](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity).
 
-Źródła sprawdzono 24.12.2026. Przed publikacją wymagana recenzja endokrynologiczna i specjalisty zaburzeń odżywiania oraz próba importu Moodle. Następny temat: 10.6. Psychoterapia i interwencje psychologiczne.
+6. NIMH. [Eating Disorders: What You Need to Know](https://www.nimh.nih.gov/health/publications/eating-disorders), EN. NICE NG69 [2] ponownie odczytano 28.12.2026, w szczególności 1.2.1, 1.2.5 i 1.2.8–1.2.10. Odsyłacze bez reprodukcji dokumentów.
+
+Źródła sprawdzono 24 i 28.12.2026. Przed publikacją wymagana recenzja endokrynologiczna i specjalisty zaburzeń odżywiania oraz próba importu Moodle. Następny temat: 10.6. Psychoterapia i interwencje psychologiczne.
