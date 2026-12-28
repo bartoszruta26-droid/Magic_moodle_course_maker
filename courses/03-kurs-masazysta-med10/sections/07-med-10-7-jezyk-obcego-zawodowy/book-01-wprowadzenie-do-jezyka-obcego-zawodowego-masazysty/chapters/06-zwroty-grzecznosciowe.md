@@ -166,6 +166,21 @@ Brytyjskie *phone* i *call* jako czasowniki oznaczające dzwonienie zwykle łąc
 
 Na stronie [British Council, Leaving a message, A2][13] dostępne są nagranie dialogu i transkrypcja. Uczestnik może samodzielnie wskazać funkcję prośby, korekty i potwierdzenia; nie wykorzystuje podanych w materiale danych kontaktowych. Następnie tworzy własny neutralny dialog na podstawie umownego kodu ABC. Wariant tekstowy ma identyczny cel i nie wymaga odsłuchu. Oceniamy treść, poprawność językową i jawność niepewności, nie wymowę jako cechę osoby. Nie dzwonimy ani nie wysyłamy wiadomości. H5P pozostaje powiązany.
 
+## 11. Pracownia K. Uprzejme potwierdzanie godziny
+
+Cambridge Grammar [14] omawia zegar 12- i 24-godzinny. Od 00:00 do 11:59 używa się oznaczenia *a.m.*, a od 12:00 do 23:59 *p.m.*. W przypadku południa i północy dla przejrzystości warto dopowiedzieć *noon* lub *midnight* wraz z datą. British Council [15] objaśnia przyimki czasu: *at* przed godziną, *on* przed dniem. Własne przykłady:
+
+| Zapis | Potwierdzenie EN |
+|---|---|
+| 08:15 | Could you confirm eight fifteen a.m.? |
+| 13:15 | Did you mean one fifteen p.m.? |
+| 18:30 | Is that six thirty in the evening? |
+| 12:00 | Just to confirm, at noon? |
+| 00:00 | Do you mean midnight at the start of Tuesday? |
+| wtorek 09:00 | Could you confirm Tuesday at nine a.m.? |
+
+Uczestnik zapisuje odpowiedniki 24-godzinne, zaznacza datę, jeśli jest istotna dla rozumienia, i odróżnia pytanie od potwierdzenia. Ocena (6 pkt): po jednym za zgodność znaczenia. Nie wykonujemy prawdziwych połączeń ani rezerwacji. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Cambridge Dictionary. [Requests](https://dictionary.cambridge.org/grammar/british-grammar/requests), EN.
@@ -185,6 +200,9 @@ Na stronie [British Council, Leaving a message, A2][13] dostępne są nagranie d
 
 12. Cambridge Dictionary. [Telephoning](https://dictionary.cambridge.org/grammar/british-grammar/telephoning) oraz [Word patterns: phone](https://dictionary.cambridge.org/grammar/british-grammar/word-patterns-phone), EN, odczyt 28.12.2026.
 13. British Council. [Leaving a message, Listening A2](https://learnenglish.britishcouncil.org/free-resources/listening/a2/leaving-message), EN, materiał do odsłuchu u wydawcy i transkrypcja, odczyt 28.12.2026. Odsyłacz bez reprodukcji audio i tekstu.
+
+14. Cambridge Dictionary. [Time](https://dictionary.cambridge.org/grammar/british-grammar/telling-the-time), EN, odczyt 28.12.2026.
+15. British Council. [Prepositions of time: at, in, on](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów, własne przykłady.
 
 [13]: https://learnenglish.britishcouncil.org/free-resources/listening/a2/leaving-message
 [1,2]: https://dictionary.cambridge.org/grammar/british-grammar/requests
