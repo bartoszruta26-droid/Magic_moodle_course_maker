@@ -169,6 +169,25 @@ W modelowej rozmowie można wysłuchać osoby, uznać jej cierpienie, zapytać o
 
 Po dwa punkty za kartę i cztery za uzasadnienie różnicy między wsparciem a nieuprawnioną obietnicą. Oceniamy argumentację, nie stan duchowy uczestnika. Dotychczasowy H5P pozostaje powiązany.
 
+## 11. Pracownia I — nadzieja i konkretne ograniczanie cierpienia
+
+Benedykt XVI w encyklice *Spe salvi* 35–39 rozważa relację nadziei chrześcijańskiej, działania i doświadczenia cierpienia. W nr 36 wskazuje na odpowiedzialność za zmniejszanie cierpienia, natomiast nr 38–39 łączą solidarność z osobą cierpiącą i nadzieję z miłością Boga. Nie chodzi o pochwałę zaniedbania pomocy ani o żądanie, by człowiek znosił krzywdę dla spełnienia oczekiwań otoczenia. W modlitwie za osobę chorą można równocześnie respektować jej wolność, potrzebę odpoczynku i indywidualną opiekę. Nadzieja religijna nie pozwala obliczyć rokowania, ocenić sumienia lub określić przyczyny choroby.
+
+### Stacja I1. Plan pomocy uzgodniony z osobą
+
+W fikcyjnym modelu grupa otrzymuje informację o potrzebie rozmowy i pomocy w organizacji codzienności. Sporządź trzy odrębne notatki: co osoba wybrała, co wspólnota może rzeczywiście zaoferować i gdzie potrzebne są właściwe kwalifikacje. Nie obiecuj pracy, której nie możesz wykonać, i nie uzależniaj pomocy od udziału w modlitwie. Uszanuj możliwość odmowy.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MW37 | Nie wykonano uzgodnionej pomocy, ale uznano modlitwę za wystarczające zastępstwo. | Rozdzielić obie formy troski i przyjąć odpowiedzialność za ustalenia. |
+| MW38 | Osoba chce odpocząć zamiast uczestniczyć w spotkaniu. | Uszanować wybór, nie przypisywać mu znaczenia duchowego. |
+| MW39 | Wspólnota żąda publicznego świadectwa jako warunku pomocy. | Odrzucić nacisk; chronić wolność i prywatność. |
+| MW40 | Przebieg choroby przedstawiono jako ocenę charakteru. | Rozdzielić doświadczenie zdrowotne i godność osoby. |
+| MW41 | Uczestnik proponuje wyłącznie wsparcie, które może zapewnić osobiście. | Ustalić rzeczywiste możliwości i zgodę osoby. |
+| MW42 | W modelu występuje ciężkie nagłe zagrożenie. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+Po dwa punkty za kartę oraz cztery za wyjaśnienie, jak nadzieja może współistnieć z konkretnym działaniem. Ocena dotyczy argumentacji, nie wiary. Nie odgrywamy sakramentów ani nie organizujemy kontaktu z rzeczywistymi osobami. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK. [Foundations in the economy of salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), 1508, 1510–1511, EN.
@@ -200,5 +219,7 @@ Po dwa punkty za kartę i cztery za uzasadnienie różnicy między wsparciem a n
 
 14. Franciszek. [Audiencja generalna, 26.05.2021: pewność bycia wysłuchanym](https://press.vatican.va/content/francesco/en/audiences/2021/documents/papa-francesco_20210526_udienza-generale.html), EN.
 15. KKK. [Filial Trust, 2738–2741](https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_three/article_2/iii_filial_trust.html), EN.
+
+16. Benedykt XVI. [Spe salvi, 35–39](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html), 30.11.2007, PL; odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 Odsyłacze zweryfikowano 28.12.2026; bez kopiowania grafik i nagrań. Autorskie grafiki H5P są modelami pojęciowymi. Cel objętości tematu 2500–3500 słów; dalsza rozbudowa, niezależna recenzja i pilotaż Moodle pozostają otwarte.
