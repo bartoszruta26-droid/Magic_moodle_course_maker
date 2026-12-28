@@ -84,6 +84,23 @@ Rozporządzenie dotyczące szkolenia BHP (Dz.U. 2024 poz. 1327, §14–16) róż
 
 **Rachunek kontroli:** z 12 umownych kart dziewięć określa grupę stanowisk, osiem podaje datę rozpoczęcia, sześć oba. Oba: 50%; co najmniej jedno: 11/12 ≈ 91,7%. Jedna nie ma żadnego. To audyt dokumentacji, nie ocena legalności rzeczywistego zatrudnienia. Nie wystawiamy dokumentów szkoleniowych i nie ustalamy kwalifikacji pracowników. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem ograniczenia.
 
+## 7. Stacja D. Program, organizator i ślad dokumentacyjny
+
+Rozporządzenie dotyczące szkoleń BHP (Dz.U. 2024 poz. 1327, §5–7) odróżnia zapewnienie właściwego programu, kadry i wyposażenia dydaktycznego od dokumentowania przebiegu szkolenia. Program szczegółowy powinien odpowiadać rodzajowi i warunkom pracy uczestników oraz opierać się na ramowym programie stanowiącym załącznik nr 1. Pracodawca opracowuje program albo współpracuje w tym zakresie z właściwą jednostką prowadzącą działalność szkoleniową. §7 ust. 3 dotyczy przechowywania programów, według których przeprowadzono aktualne szkolenia pracowników. §5 pkt 6 wskazuje m.in. dokumentację programów, zajęć, egzaminów i wydanych zaświadczeń. Odpowiedzialność organizatora i pracodawcy nie jest tożsama z samym posiadaniem materiału cyfrowego.
+
+W pracowni analizujemy wyłącznie modelowe metryki programu, bez tworzenia fałszywych dokumentów szkoleniowych, podpisów lub rejestrów pracowników. Nie tworzymy indywidualnych programów ustawowych dla rzeczywistych stanowisk. Zadanie polega na wskazaniu braków i odpowiedzialnej osoby do właściwej weryfikacji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SZ19 | Program ramowy nazwano gotowym programem dla każdego stanowiska. | Rozpoznać konieczność dostosowania zakresu do warunków pracy. |
+| SZ20 | Nowe stanowisko ma inny zakres pracy, program pozostał niezmieniony. | Wskazać potrzebę przeglądu przez odpowiedzialną osobę. |
+| SZ21 | Dokument obecności uznano za protokół egzaminu. | Rozdzielić rodzaje dokumentacji i ich funkcję. |
+| SZ22 | Zachowano program najnowszy, nie ten wykorzystany w aktualnym szkoleniu. | Zwrócić uwagę na identyfikowalność właściwej wersji programu. |
+| SZ23 | Dostępność platformy cyfrowej nazwano potwierdzeniem umiejętności instruktora. | Odróżnić wyposażenie od kwalifikacji i przebiegu szkolenia. |
+| SZ24 | Uczestnik chce użyć modelowej karty jako faktycznego zaświadczenia. | Nie tworzyć ani nie wystawiać dokumentów ustawowych w ramach ćwiczenia. |
+
+**Rachunek kontroli:** z 16 fikcyjnych rekordów 12 ma numer wersji programu, 10 wskazuje grupę stanowisk, osiem oba. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt kompletności, nie ocena legalności szkolenia. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń wynikających z §5–7.
+
 ## Źródła
 
 1. Kodeks pracy. [Dz.U. 2026 poz. 1245, art. 237³, s. 86][1], PL.
@@ -99,6 +116,8 @@ Rozporządzenie dotyczące szkolenia BHP (Dz.U. 2024 poz. 1327, §14–16) róż
 5. [Dz.U. 2025 poz. 1640, §1–2 – tekst ogłoszony](https://eli.gov.pl/api/acts/DU/2025/1640/text/O/D20251640.pdf), PL; odczyt 28.12.2026.
 
 6. [Dz.U. 2024 poz. 1327, §14–16](https://eli.gov.pl/api/acts/DU/2024/1327/text.html), PL; sprawdzenie 28.12.2026, łącznie z nowelizacją §12 z 2025 r.
+
+7. [Dz.U. 2024 poz. 1327, §5–7 i załącznik nr 1](https://eli.gov.pl/api/acts/DU/2024/1327/text.html), PL, odczyt 28.12.2026.
 
 Odczyt 28.12.2026. Przed zastosowaniem praktycznym sprawdzić aktualność aktów i uzyskać niezależny przegląd. Nie potwierdzono wykonania ustawowego szkolenia ani importu Moodle.
 
