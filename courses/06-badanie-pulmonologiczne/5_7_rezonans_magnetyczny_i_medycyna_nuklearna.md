@@ -118,6 +118,21 @@ W dwóch fikcyjnych kartach raportów podano różne wartości SUV, lecz w jedne
 Po dwa punkty za kartę i cztery za wskazanie ograniczeń porównania. Zachowany H5P pozostaje powiązany; dodatkowe zadanie ma wariant tekstowy. Nie wydajemy orzeczenia o skuteczności leczenia.
 
 
+## 6a. Pracownia. Zakres badania V/Q i interpretacja wyniku
+
+Wspólny standard SNMMI/EANM/ACNM/ANZSNM z 2026 r., część VII, rozróżnia opis techniki, ustalenia obrazowe oraz ocenę końcową. W diagnostyce zatorowości płucnej preferuje raport z rozstrzygnięciem dodatnim, ujemnym albo niejednoznacznym według przyjętych kryteriów; niejednoznaczność nie jest wynikiem ujemnym. Raport powinien uwzględnić datę i rodzaj porównywanego badania, a jeżeli nie jest ono dostępne, zaznaczyć ten fakt. Ograniczony CT do korekcji osłabienia sygnału nie jest odpowiednikiem pełnego CT diagnostycznego.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MN13 | Badanie perfuzyjne opisano jako pełne badanie wentylacji i perfuzji. | Zachować faktyczny zakres techniki. |
+| MN14 | Wynik niejednoznaczny nazwano ujemnym. | Zachować kategorię wyniku. |
+| MN15 | Nie odnaleziono wcześniejszego badania. | Zaznaczyć jego niedostępność, nie twierdzić, że stan się nie zmienił. |
+| MN16 | W raporcie wskazano ograniczony CT. | Nie przypisywać mu charakteru pełnego badania diagnostycznego. |
+| MN17 | Sam opis techniki uznano za rozpoznanie. | Rozdzielić metodę, ustalenia i ocenę specjalisty. |
+| MN18 | W modelu osoba ma nowe ciężkie objawy. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999; nie odraczać pomocy dla odczytu. |
+
+**Obliczenie i wniosek.** W 16 modelowych raportach 12 wskazuje technikę, 10 jasno określa zakres porównania, osiem oba warunki. Oba: 50%; co najmniej jedno: 14/16=87,5%. Dwa nie mają żadnego. To kompletność informacji, nie czułość badania. Zadania wykonujemy na fikcyjnych danych, bez kwalifikacji do obrazowania. Dotychczasowy H5P pozostaje powiązany. Punktacja warsztatowa: po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem ograniczenia.
+
 ## 7. Ocena i źródła
 
 Rubryka (0–4 punkty za każde): opis właściwego pytania, rozróżnienie metod, dostrzeżenie ograniczeń, bezpieczeństwo i przekazanie do pełnej oceny. Błąd krytyczny: wejście do strefy MR bez weryfikacji, utożsamienie niediagnostycznego badania z wynikiem ujemnym, opóźnianie pomocy nagłej lub samodzielne rozpoznanie choroby z pojedynczej wartości obrazowej.
@@ -137,5 +152,7 @@ Rubryka (0–4 punkty za każde): opis właściwego pytania, rozróżnienie meto
 11. EANM/SNMMI/ESTRO. [Practice Recommendations for the Use of FDG PET/CT External Beam Radiation Treatment Planning in Lung Cancer][11], 2022, EN; odsyłacz bez reprodukcji dokumentu.
 [10]: https://doi.org/10.1016/j.eanmj.2025.100006
 [11]: https://doi.org/10.1007/s00259-021-05624-5
+
+12. SNMMI/EANM/ACNM/ANZSNM. [Procedure Standard/Procedure Guideline for Ventilation–Perfusion Pulmonary Scintigraphy](https://pmc.ncbi.nlm.nih.gov/articles/PMC13834498/). J Nucl Med Technol. 2026;54:348–369, §VII, EN. Odsyłacz do tekstu, odczyt 28.12.2026; bez reprodukcji.
 
 Źródła sprawdzone 24 i 28.12.2026. Diagram i opisy autorskie. Niezależna recenzja oraz próbny import Moodle pozostają otwarte.
