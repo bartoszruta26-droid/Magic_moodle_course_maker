@@ -5049,8 +5049,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: wersja robocza, 1039 słów; dwanaście kart, sześć warsztatów, animowany H5P. Cel 2500–3500; recenzja i Moodle otwarte; rekonstrukcja do porównania z oryginałem. [Materiał](85_01_aktywne_sluchanie.md)
 
 #### 85.2. Komunikacja potrzeb
-- Plik: `85_02_komunikacja_potrzeb.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Plik: [85_02_komunikacja_potrzeb.md](85_02_komunikacja_potrzeb.md)
+- Status: materiał praktyczny w rozbudowie, do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [H5P do pilotażu](h5p/85_02_cztery_pola_komunikacji_potrzeb.h5p)
 
 #### 85.3. Komunikacja bez przemocy
 - Plik: `85_03_komunikacja_bez_przemocy.md`
