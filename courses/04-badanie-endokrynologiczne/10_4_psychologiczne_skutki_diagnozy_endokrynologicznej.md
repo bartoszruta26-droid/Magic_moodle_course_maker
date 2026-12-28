@@ -165,6 +165,38 @@ W fikcyjnym modelu A osoba zgłosiła, że chce wrócić do pracy, lecz nie rozu
 
 **Ocena dokumentacji:** w 15 fikcyjnych zapisach 12 zawiera priorytet, 9 termin przeglądu, 8 oba pola. Oba: 8/15; przynajmniej jedno: 13/15; żadnego: 2/15. Nie jest to miernik skuteczności psychoterapii. Za każdą kartę przyznaj dwa punkty, za poprawne obliczenia oraz nazwanie ograniczenia cztery. Nie wymagamy ujawniania osobistych doświadczeń uczestników. [NICE NG197, str. 11](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=11), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
 
+## 6d. Pracownia G: obawa przed hipoglikemią, zakres zaleceń i adaptacja do życia codziennego
+
+W standardzie ADA 2027 odróżniono ogólne objawy lękowe od obawy związanej konkretnie z możliwością wystąpienia hipoglikemii. Zalecenie 5.44 odnosi się do przesiewu objawów lękowych u osób z cukrzycą i dalszej oceny przy wyniku dodatnim. Zalecenie 5.45 dotyczy przesiewu obawy przed hipoglikemią w określonej grupie osób zagrożonych hipoglikemią, z uwzględnieniem odpowiedniej historii klinicznej; wskazuje także rolę przeszkolonych profesjonalistów [8]. W opisie zmian edycji 2027 zwrócono uwagę na modyfikację zakresu zalecenia 5.45 w porównaniu z wcześniejszym tekstem [9]. Nie należy przypisywać lęku, jego braku ani konkretnego ryzyka na podstawie pojedynczej wypowiedzi, liczby odczytów lub ogólnego rozpoznania choroby hormonalnej. Nie stosujemy rzeczywistych narzędzi przesiewowych i nie przepisujemy ich pytań.
+
+Sama ostrożność związana z chorobą nie oznacza zaburzenia psychicznego. Obawa może być zrozumiała w świetle wcześniejszych doświadczeń i aktualnej sytuacji. Rzetelny zapis odróżnia jej przedmiot, zgłoszony wpływ na codzienne życie, dostępność odpowiedniego wsparcia i faktyczne ustalenia kliniczne. Nie uznajemy osoby za niemotywowaną, gdy prosi ona o dokładniejsze informacje lub kolejną rozmowę. W przypadku rzeczywistej potrzeby decyzji o bezpieczeństwie medycznym odpowiedzialność spoczywa na właściwym zespole, nie uczestniku warsztatu.
+
+### Stacja G1. Matryca zakresu informacji
+
+| Pole | Modelowy zapis | Czego z niego nie wynika |
+|---|---|---|
+| Obawa | Osoba opisuje niepokój przed nocnym zdarzeniem. | Nie rozstrzyga rzeczywistego ryzyka ani rozpoznania lęku. |
+| Funkcja | Osoba zgłasza gorszy odpoczynek lub trudność organizacji dnia. | Nie wskazuje automatycznie przyczyny. |
+| Źródło kliniczne | Dokument właściwego zespołu zawiera określony opis historii. | Nie wolno zastępować tej informacji wynikiem przesiewu. |
+| Dalszy kontakt | Zaproponowano omówienie potrzeb edukacyjnych i psychospołecznych. | Propozycja nie potwierdza rozpoczęcia wsparcia. |
+
+W symulacji uczestnik otrzymuje trzy opisy jednej fikcyjnej rozmowy: relację osoby, notatkę o wcześniejszej konsultacji i status zaproponowanej pomocy. Formułuje podsumowanie odpowiadające wszystkim źródłom. Przykład: „Osoba zgłasza obawę przed nocnym zdarzeniem i trudność w odpoczynku. Nie potwierdzono jeszcze, jakie informacje omówiono w dalszej konsultacji. Pytanie o aktualne potrzeby należy przekazać odpowiedniemu zespołowi”. Nie wyznaczamy wartości glikemii, nie modyfikujemy dawek ani sposobu korzystania z urządzeń.
+
+### Stacja G2. Sześć kart decyzyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PS19 | Obawę uznano za dowód przebytych epizodów hipoglikemii. | Oddziel relację o obawie od potwierdzonej historii zdarzeń. |
+| PS20 | Brak odnotowania obawy uznano za wynik ujemny przesiewu. | Rozpoznaj brak danych, nie dopisuj wyniku. |
+| PS21 | Ogólne zalecenie dotyczące lęku zastąpiono identycznym kryterium specyficznej obawy. | Odróżnij zalecenia 5.44 i 5.45 oraz ich zakresy. |
+| PS22 | Osoba opisuje trudności z odpoczynkiem, zapis zawiera wyłącznie wskaźnik laboratoryjny. | Zachowaj zgłoszoną konsekwencję funkcjonalną jako odrębną informację. |
+| PS23 | Osobie obawiającej się hipoglikemii zaoferowano poradę o zmianie terapii przez osobę bez kwalifikacji. | Nie modyfikuj leczenia; przekaż pytanie kompetentnemu zespołowi. |
+| PS24 | W modelowej karcie podczas rozmowy pojawiają się nagłe zaburzenia świadomości. | W sytuacji faktycznego zagrożenia natychmiast wezwij pomoc 112/999. |
+
+### Stacja G3. Ocena zakresu, nie nasilenia lęku
+
+W 18 fikcyjnych rekordach 14 opisuje przedmiot obawy, 12 jej zgłaszane konsekwencje, a 9 zawiera oba pola. Oba: 50%; co najmniej jedno: 17/18 ≈ 94,4%; jedno zgłoszenie nie zawiera żadnego pola. Nie jest to częstość obawy przed hipoglikemią, wynik przesiewu ani przewidywanie ryzyka medycznego. Za każdą kartę po dwa punkty, cztery za poprawny rachunek i wyjaśnienie zakresu. Własne doświadczenia uczestników nie są przedmiotem oceny. Dotychczasowy H5P pozostaje powiązany.
+
 ## 7. Bibliografia
 
 1. National Institute for Health and Care Excellence. Shared decision making. NICE guideline NG197. 2021. [Wytyczne](https://www.nice.org.uk/guidance/ng197).
@@ -176,4 +208,7 @@ W fikcyjnym modelu A osoba zgłosiła, że chce wrócić do pracy, lecz nie rozu
 
 7. ADA Professional Practice Committee. [Standards of Care in Diabetes—2027, rozdział 5, Diabetes Distress, zalecenie 5.43](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well), EN, odczyt 28.12.2026. Odsyłacz do źródła, bez reprodukcji tabel.
 
-Źródła sprawdzono 24.12.2026. Następny temat programu: 10.5. Zaburzenia odżywiania i ich związek z hormonami. Przed publikacją wymagane są niezależna recenzja kliniczna i kontrola importu Moodle.
+8. ADA Professional Practice Committee. [Standards of Care in Diabetes—2027, rozdział 5, Anxiety, zalecenia 5.44–5.45](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well), EN.
+9. ADA Professional Practice Committee. [Summary of Revisions: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes), EN; odczyt obu 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+Źródła sprawdzono 24–28.12.2026. Następny temat programu: 10.5. Zaburzenia odżywiania i ich związek z hormonami. Przed publikacją wymagane są niezależna recenzja kliniczna i kontrola importu Moodle.
