@@ -148,6 +148,25 @@ W wytycznych EANM/SNMMI dotyczących FDG-PET w zakażeniach i zapaleniach (2025)
 
 **Rachunek kontroli:** w 16 syntetycznych raportach 12 wskazuje datę potencjalnie istotnego zdarzenia, 10 lokalizację, osiem oba. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt historii zdarzeń, nie rozpoznanie onkologiczne. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Dotychczasowy H5P pozostaje powiązany.
 
+## 6c. Pracownia. Zakres pytania w kryteriach adekwatności obrazowania
+
+W dokumencie ACR *Imaging of Mediastinal Masses* [1] poszczególne warianty zależą między innymi od tego, na jakiej podstawie stwierdzono niejednoznaczną zmianę. Wariant 2 dotyczy niejednoznacznej zmiany śródpiersia opisanej w RTG, wariant 3 — w TK. W obu MR z kontrastem i bez niego oraz MR bez kontrastu wymieniono jako możliwe odpowiednie metody dalszej oceny. Nie oznacza to obowiązku wykonania zarówno MR, jak i TK, ani jednakowej przydatności każdej metody w każdym przypadku. Wariant 4 odnosi się do innego punktu wyjścia — niejednoznacznego obrazu FDG-PET/CT. Kategoria adekwatności należy zawsze do konkretnego scenariusza. Nie jest samodzielnym zleceniem badania, gwarancją rozpoznania ani normą polskiego prawa. [Tabela wariantów ACR](https://acsearch.acr.org/list/TopicNarrativePdf?topicId=285#page=1) jest materiałem źródłowym do lektury, nie instrukcją wykonywania obrazowania.
+
+### Stacja dokumentacyjna
+
+Przygotuj trzy fikcyjne metryki raportów oznaczone R, T, P, odpowiadające RTG, TK i PET/CT. Różnią się źródłem wcześniejszej informacji, lecz wszystkie mają podsumowanie „zmiana niejednoznaczna”. Zadanie polega na wskazaniu odpowiedniego wariantu dokumentu, a nie wyborze badania dla osoby. Zapisz lokalizację, zakres poprzedniego badania, niewyjaśnione pytanie i to, czego nie wiadomo. Nie wprowadzaj danych o faktycznych pacjentach.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MN25 | Wszystkie trzy opisy przypisano do wariantu 2. | Rozróżnić metodę wyjściową i odszukać odpowiedni wariant. |
+| MN26 | Samo określenie „odpowiednie” uznano za polecenie wykonania badania. | Rozpoznać, że zalecenie dotyczy określonej sytuacji i wymaga decyzji klinicznej. |
+| MN27 | MR bez kontrastu utożsamiono z MR obejmującym akwizycję przed i po kontraście. | Zachować faktyczny zakres obrazowania. |
+| MN28 | Brak informacji o wcześniejszej metodzie zastąpiono domysłem, że była to TK. | Oznaczyć brak danych. |
+| MN29 | Z niejednoznacznego wyniku wyprowadzono pewne rozpoznanie. | Zachować kategorię wyniku i przekazać pytanie właściwemu zespołowi. |
+| MN30 | Kategorię ACR przedstawiono jako polską normę prawną. | Oddzielić wytyczną kliniczną od odpowiednich lokalnych regulacji. |
+
+W dwunastu modelowych kartach dziesięć wskazuje metodę wyjściową, osiem rzeczywiste pytanie, siedem oba. Oba: 58,3%; co najmniej jedno: 11/12; żadnego: 1/12. To audyt kompletności, nie szacowanie trafności klinicznej. Popraw jedną kartę, uzasadniając wybór wariantu dokumentu oraz granice wnioskowania. Nie kwalifikujemy do MRI, nie podajemy kontrastu ani radiofarmaceutyku; dotychczasowe H5P pozostaje powiązane.
+
 ## 7. Ocena i źródła
 
 Rubryka (0–4 punkty za każde): opis właściwego pytania, rozróżnienie metod, dostrzeżenie ograniczeń, bezpieczeństwo i przekazanie do pełnej oceny. Błąd krytyczny: wejście do strefy MR bez weryfikacji, utożsamienie niediagnostycznego badania z wynikiem ujemnym, opóźnianie pomocy nagłej lub samodzielne rozpoznanie choroby z pojedynczej wartości obrazowej.
