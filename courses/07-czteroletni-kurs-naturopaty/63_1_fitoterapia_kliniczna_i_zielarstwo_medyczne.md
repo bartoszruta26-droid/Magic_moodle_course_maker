@@ -125,6 +125,37 @@ Po dwa punkty za kartę, cztery za obliczenia oraz rozróżnienie jednostek obse
 
 [8]: https://www.bmj.com/content/381/bmj-2022-073725
 
+## 8. Pracownia F. Interakcja hipotetyczna, obserwowana i potwierdzona
+
+[NCCIH – Herb-Drug Interactions, grudzień 2024][9] przedstawia ograniczenia wiedzy o interakcjach preparatów roślinnych z lekami. Część sygnałów wynika z badań modelowych lub pośrednich, a dobrze zaprojektowane badania u ludzi są ograniczone. Nie można zatem opisywać każdej teoretycznej interakcji jako dowiedzionego zdarzenia klinicznego, ale także nie wolno uznać braku mocnego dowodu za zapewnienie bezpieczeństwa. Szczególnej uwagi właściwego personelu wymagają okoliczności, w których zmiana działania leku może mieć poważne następstwa. [EMA – Guideline on the investigation of drug interactions, s. 36][10] omawia trudności w przenoszeniu wielkości interakcji pomiędzy różnymi preparatami pochodzącymi z tego samego surowca. Dokument dotyczy oceny regulacyjnej; nie jest instrukcją samodzielnych badań ani stosowania preparatu.
+
+### Stacja F1. Rozróżnienie poziomów dowodowych
+
+| Źródło hipotetycznej informacji | Co pozwala zapisać | Czego samodzielnie nie wykazuje |
+|---|---|---|
+| Model komórkowy | Możliwy mechanizm wymagający weryfikacji | Wystąpienia i wielkości skutku u osoby |
+| Opis przypadku | Zdarzenie i jego zgłoszony kontekst | Pewnej przyczynowości i częstości w populacji |
+| Badanie u ludzi | Wynik w określonych warunkach | Identycznego wyniku dla dowolnego produktu |
+| Dokument konkretnego produktu | Zaktualizowane informacje dla właściwego preparatu | Bezpieczeństwa każdego połączenia i indywidualnej decyzji |
+
+Uczestnik zapisuje w trzech zdaniach, jaki jest rodzaj źródła, którego produktu dotyczy i czego nie ustalono. Jeżeli źródła dotyczą innych preparatów lub populacji, zachowuje tę różnicę. Nie prowadzi eksperymentu, nie ustala okresu przerwy, dawek ani samodzielnego odstawienia leków. Wątpliwości dotyczące konkretnego połączenia wymagają właściwej konsultacji.
+
+### Stacja F2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| FK19 | Wynik modelu komórkowego nazwano potwierdzoną interakcją kliniczną. | Określić rodzaj dowodu i ograniczenie. |
+| FK20 | Pojedynczy opis przypadku wykorzystano jako odsetek występowania interakcji. | Nie szacować częstości bez odpowiedniego mianownika. |
+| FK21 | Dwie postacie preparatu mają odmienne charakterystyki. | Nie przenosić wielkości efektu wyłącznie na podstawie nazwy rośliny. |
+| FK22 | Brak publikacji o połączeniu uznano za zapewnienie bezpieczeństwa. | Zachować niepewność i potrzebę właściwej konsultacji. |
+| FK23 | Raport o interakcji ma posłużyć samodzielnej zmianie terapii. | Nie zalecać zmiany; przekazać pytanie właściwemu lekarzowi lub farmaceucie. |
+| FK24 | W modelu wystąpiło ciężkie nagłe pogorszenie po zastosowaniu produktu. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za wskazanie ograniczeń oraz zachowanie właściwej ścieżki informacji. Dotychczasowy H5P pozostaje powiązany z warsztatem, bez zmian.
+
+[9]: https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions
+[10]: https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-investigation-drug-interactions-revision-1_en.pdf#page=36
+
 ## Bibliografia
 
 1. EMA. European Union monographs and list entries. [Źródło](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries).
@@ -138,4 +169,7 @@ Po dwa punkty za kartę, cztery za obliczenia oraz rozróżnienie jednostek obse
 
 8. Junqueira DR i wsp. [CONSORT Harms 2022 statement, explanation, and elaboration][8]. BMJ 2023;381:e073725, EN. Odczyt 28.12.2026.
 
-Dostęp: 24.12.2026. Wymagana niezależna recenzja kliniczna i farmaceutyczna oraz próba importu Moodle.
+9. NCCIH. [Herb-Drug Interactions][9], grudzień 2024, EN.
+10. EMA. [Guideline on the investigation of drug interactions][10], EN, s. 36. Odsyłacze bez reprodukcji dokumentów, odczyt 28.12.2026.
+
+Dostęp: 24–28.12.2026. Wymagana niezależna recenzja kliniczna i farmaceutyczna oraz próba importu Moodle.
