@@ -322,6 +322,7 @@
 - PET-CT w diagnostyce onkologicznej
 - Ograniczenia i dobór metody
 ### 5.8. Endoskopia układu oddechowego
+- [Rozdział i pracownia adekwatności materiału](5_8_endoskopia_ukladu_oddechowego.md) · [H5P do pilotażu](h5p/05_08_cztery_pola_opisu_materialu.h5p)
 - Bronchoskopia giętka i sztywna
 - BAL, szczotkowanie i biopsja
 - Przygotowanie i monitorowanie pacjenta

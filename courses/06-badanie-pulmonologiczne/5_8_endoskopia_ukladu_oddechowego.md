@@ -22,7 +22,7 @@ NICE NG122 omawia potrzebę połączenia diagnostyki i odpowiedniej oceny zaawan
 
 ## 2. Stacja A – karta przygotowania i przekazanie informacji
 
-Uczestnicy otrzymują syntetyczne skierowanie, historię chorób, listę leków i instrukcję pracowni z celowo pozostawionymi brakami. Jedna osoba pełni rolę pacjenta, druga osoby przekazującej informacje, trzecia obserwuje. 
+Uczestnicy otrzymują syntetyczne skierowanie, historię chorób, listę leków i instrukcję pracowni z celowo pozostawionymi brakami. Uczestnicy wspólnie analizują fikcyjne wypowiedzi i dokumenty na papierze, bez realnych danych i odgrywania procedur. 
 
 1. Zweryfikuj tożsamość na fikcyjnej karcie, cel badania i planowaną metodę. Jeśli skierowanie mówi o diagnostyce zmiany, ale nie wskazuje strony lub nie ma aktualnej dokumentacji obrazowej, odnotuj brak i przekaż pytanie lekarzowi.
 2. Odczytaj informacje o wydolności oddechowej, chorobach współistniejących, alergiach, przebytych powikłaniach znieczulenia, aktualnych infekcjach i zdolności współpracy. Wyjaśnij, że ostateczną ocenę ryzyka wykonuje zespół specjalistyczny.
@@ -82,6 +82,25 @@ Opis diagramu: specjalistyczna ocena poprzedza badanie; wyniki trafiają do zint
 
 Karta ćwiczenia zawiera cel badania, lokalizację, rodzaj materiału, ograniczenia, braki przygotowania, stan przed/po, odpowiedzialność za omówienie wyniku i pojawiające się alarmy. Oceniaj pięć obszarów (0–4): przygotowanie, rozróżnienie metod, jakość raportu, rozpoznanie powikłań, komunikacja. Próg 16/20; nierozpoznanie ciężkiego alarmu lub próba samodzielnej ingerencji inwazyjnej wymaga powtórzenia zajęć. 
 
+## 7. Stacja D – adekwatność materiału do konkretnego pytania
+
+Wytyczne CAP z 2020 r. o małych biopsjach i materiale cytologicznym z klatki piersiowej pozostają aktywne według wydawcy (potwierdzenie w lutym 2026 r., następny przegląd planowany w 2028 r. [7]). Zalecenie nr 12 odnosi wykorzystanie preparatów cytologicznych do badań dodatkowych do odpowiedniej walidacji. W objaśnieniach CAP rozróżnia przydatność materiału do rozpoznania morfologicznego i ilość lub jakość potrzebną do dodatkowych analiz. To dwa różne pytania. Nie zakłada się również, że wynik wstępny został potwierdzony ostatecznym raportem. W kursie analizujemy wyłącznie fikcyjne opisy; nie pobieramy, nie przetwarzamy i nie kwalifikujemy materiału.
+
+| Karta | Modelowy zapis | Wzorcowy kierunek analizy |
+|---|---|---|
+| BE1 | Opis morfologiczny dostępny, brak oceny dla badania dodatkowego. | Zachować odrębny status obu kwestii. |
+| BE2 | Materiał opisano jako niediagnostyczny, a w podsumowaniu jako ujemny. | Nie utożsamiać braku wiarygodnego wyniku z wynikiem ujemnym. |
+| BE3 | Dwa dokumenty podają odmienne miejsce pochodzenia próbki. | Zgłosić rozbieżność, nie łączyć automatycznie. |
+| BE4 | Zakończono opis cytologiczny, dodatkowe badanie oczekuje. | Nie przypisywać końcowego statusu wcześniej niż rzeczywiste ustalenie. |
+| BE5 | Wynik dodatkowy z innego materiału dopisano do tego raportu bez identyfikatora. | Zachować ślad źródła i metrykę próbki. |
+| BE6 | W scenariuszu po badaniu wystąpiło ciężkie nagłe pogorszenie. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999, nie czekać na raport. |
+
+## 8. Stacja E – dwa odrębne mianowniki
+
+W 16 modelowych raportach 12 zawiera ocenę adekwatności do oceny morfologicznej, 10 odnotowuje zakres badań dodatkowych, a osiem oba. Oba: 50%; co najmniej jedno: 14/16; żadnego: 2/16. Wartości mówią o obecności pól dokumentacji, nie o rzeczywistej przydatności próbek ani trafności diagnozy. Uczestnik formułuje pytanie do odpowiedzialnego zespołu o brakujące pole, bez proponowania ponownego pobrania. Po dwa punkty za kartę i cztery za rachunek i wyjaśnienie ograniczeń.
+
+[H5P: cztery pola opisu materiału](h5p/05_08_cztery_pola_opisu_materialu.h5p) — numerowana plansza z hotspotami, cztery wybierane obrazy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Ilustracje abstrakcyjne, bez prezentowania procedur; alternatywa tekstowa: tabela BE1–BE6. Pakiet content-only, zależności, render i Moodle otwarte.
+
 ## Piśmiennictwo
 
 1. NICE. Lung cancer: diagnosis and management. NG122, Diagnosis and staging [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/ng122/chapter/Diagnosis-and-staging
@@ -90,5 +109,7 @@ Karta ćwiczenia zawiera cel badania, lokalizację, rodzaj materiału, ogranicze
 4. American Thoracic Society. Flexible Bronchoscopy (Airway Endoscopy). Patient education. Aktualizacja 2020. https://www.thoracic.org/patients/patient-resources/resources/flexible-bronchoscopy.pdf
 5. American Thoracic Society. Clinical practice guideline: the clinical utility of bronchoalveolar lavage cellular analysis in interstitial lung disease. 2012. https://pubmed.ncbi.nlm.nih.gov/22550210/
 6. ATS/JRS/ALAT. Diagnosis of Hypersensitivity Pneumonitis in Adults: An Official Clinical Practice Guideline. 2020. https://pubmed.ncbi.nlm.nih.gov/32706311/
+
+7. CAP. [Collection and Handling of Thoracic Small Biopsy and Cytology Specimens for Ancillary Studies](https://www.cap.org/cap-guidelines/collection-and-handling-of-thoracic-small-biopsy-and-cytology-specimens-for-ancillary-studies/), 2020, ponowne potwierdzenie luty 2026; [zestawienie zaleceń, nr 12](https://documents.cap.org/documents/thoracic-summary-recommendations-1.pdf#page=2), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 **Status:** materiał do recenzji klinicznej i próby importu Moodle, nie stanowi protokołu zabiegowego.
