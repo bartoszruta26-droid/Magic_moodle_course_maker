@@ -33,11 +33,19 @@ flowchart TD
 
 Opis alternatywny: rozpoznaj zagrożenie w pierwszej kolejności; w modelu bez alarmu uporządkuj źródła, funkcjonowanie, kontekst i priorytety. Nie jest to algorytm rozpoznania.
 
+## 3. Priorytety osoby a obciążenie związane z organizacją opieki
+
+[NICE NG56, §1.6.4 i 1.6.17][2] rozróżnia ciężar życia z chorobami i obciążenie związane z wykonywaniem czynności przewidzianych w planie opieki. W wywiadzie mogą się pojawić informacje o czasie dojazdu, kolidujących terminach, sprawowaniu opieki nad bliskim, trudnościach w odczytaniu zaleceń i zmęczeniu. Nie oznaczają one automatycznie niewłaściwego stosowania się do zaleceń. Ich zapis dostarcza zespołowi kontekstu potrzebnego do uzgodnień; nie jest uprawnieniem do samodzielnego zmieniania planu medycznego. [NICE NG197, §1.2.9–1.2.14][3] podkreśla wspólne rozpatrywanie możliwości z uwzględnieniem tego, co ważne dla osoby, oraz ustalenie przeglądu decyzji. Zgłoszenie preferencji nie oznacza jeszcze podjęcia konkretnej decyzji ani jej realizacji. W sytuacji nagłego zagrożenia profesjonalna pomoc ma pierwszeństwo. Oba źródła dotyczą brytyjskiego systemu opieki, a ich wykorzystanie w ćwiczeniu nie przesądza o polskich kompetencjach zawodowych.
+
+
 ## Źródła
 
 1. WHO. [Integrated people-centred care][1], EN.
 2. NICE. [Multimorbidity: clinical assessment and management NG56][2], §1.6.3–1.6.7, EN.
 [1]: https://www.who.int/health-topics/integrated-people-centered-care
 [2]: https://www.nice.org.uk/guidance/ng56/chapter/Recommendations
+
+3. NICE. [Shared decision making NG197][3], §1.2.9–1.2.14, EN.
+[3]: https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=11
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna otwarta.
