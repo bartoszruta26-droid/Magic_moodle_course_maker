@@ -349,3 +349,5 @@
 ### Aktualizacja audytu 1.11 — 2026-12-02
 
 Rozdział [Medycyna rodzinna i środowiskowa](1_11_medycyna_rodzinna_i_srodowiskowa.md): 80793 znaków, 50 lekcji, 12 diagramów Mermaid, 6 unikalnych linków do filmów YouTube. Norma objętości osiągnięta; recenzja kliniczna, test renderowania Moodle i multimedia z innych platform pozostają otwarte.
+
+- [49.1 — H5P: cztery pola oceny hydroterapii](h5p/49_01_cztery_pola_oceny_hydroterapii.h5p) — ćwiczenie oceny dowodów, do pilotażu.

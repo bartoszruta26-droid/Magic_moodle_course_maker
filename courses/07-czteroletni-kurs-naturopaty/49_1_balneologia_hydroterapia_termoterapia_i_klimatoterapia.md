@@ -90,11 +90,33 @@ W karcie zapisz: datę, typ i cel procedury, potwierdzoną kwalifikację, parame
 
 Ocena (20 pkt): kompletność kontroli stanowiska 4, rozmowa i granice kompetencji 4, zapis celu i wyniku 4, rozpoznanie zagrożeń 4, ocena źródeł i języka komunikacji 4. Wymagane minimum 16 pkt oraz brak krytycznego błędu bezpieczeństwa. Krytyczne błędy to rozpoczęcie mimo alarmu, brak wezwania pomocy w symulacji, ignorowanie odmowy, zmiana leków, dopuszczenie niesprawnego stanowiska. W takim przypadku powtórz zadanie z omówieniem, niezależnie od sumy punktów.
 
+## 9. Pracownia V — porównanie ćwiczeń w wodzie i na lądzie
+
+W badaniu randomizowanym dotyczącym choroby zwyrodnieniowej kolana porównano ćwiczenia w wodzie z ćwiczeniami na lądzie, a wynik główny zdefiniowano za pomocą zmiany określonej miary bólu WOMAC [5]. Nie jest to badanie każdej formy hydroterapii ani dowód na leczniczy efekt składu mineralnego wody. Nowszy przegląd badań porównujących obie formy ruchu wskazuje na niejednorodność wyników i nie potwierdza jednoznacznej klinicznie istotnej przewagi ćwiczeń wodnych [6]. Właściwe rozważenie interwencji uwzględnia indywidualne cele, warunki i ograniczenia; ćwiczenie nie jest kwalifikacją do terapii ani podstawą do doboru parametrów.
+
+### Stacja V.1. Dwie różne interwencje i dwa wyniki
+
+Pierwsza fikcyjna karta dotyczy programu czynnego ruchu w wodzie, druga biernego pobytu w wodzie. Uczestnik opisuje różnicę w składnikach interwencji, następnie analizuje dwa syntetyczne wyniki: zmianę zgłaszanego bólu oraz zmianę postrzeganej możliwości codziennego działania. Nie utożsamiamy wyniku bólu ze zmianą budowy stawu. Brak pomiaru struktury nie oznacza potwierdzenia jej odbudowy. W modelu z wynikiem pomiarowym należy zachować jego skalę, kierunek, punkt czasowy i źródło.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| HT1 | Badanie ćwiczeń wodnych użyto jako dowodu działania biernej kąpieli. | Rozróżnić interwencje. |
+| HT2 | Jedno porównanie z programem lądowym nazwano porównaniem z każdym leczeniem. | Zachować właściwą grupę porównawczą. |
+| HT3 | Zmianę bólu utożsamiono z regeneracją tkanki. | Odróżnić wynik objawowy od strukturalnego. |
+| HT4 | Dwa badania używają różnych skal, a wyniki zestawiono bez metryki. | Nie porównywać bez ustalenia znaczenia miar. |
+| HT5 | Mały efekt w badaniu przedstawiono jako gwarancję indywidualnego wyniku. | Ograniczyć wniosek do zakresu dowodów. |
+| HT6 | W fikcyjnej karcie opisano nagłą ciężką duszność. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za wskazanie ograniczeń porównania. [H5P: cztery pola oceny hydroterapii](h5p/49_01_cztery_pola_oceny_hydroterapii.h5p) — cztery hotspoty, cztery obrazy, autorski GIF 3,2 s bez pętli i trzy pytania wraz z objaśnieniami. Alternatywa: tabela. Wyłącznie karty modelowe; niezależna recenzja i test Moodle są otwarte.
+
 ## Źródła — Vancouver
 
 1. National Institute for Health and Care Excellence. Osteoarthritis in over 16s: diagnosis and management. NG226. Recommendations [Internet]. 2022 [dostęp 2026-12-23]. https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
 2. Centers for Disease Control and Prevention. What You Can Do to Stay Healthy in Hot Tubs [Internet; dostęp 2026-12-23]. https://www.cdc.gov/healthy-swimming/safety/what-you-can-do-to-stay-healthy-in-hot-tubs.html
 3. Centers for Disease Control and Prevention. Controlling Legionella in Hot Tubs [Internet; dostęp 2026-12-23]. https://www.cdc.gov/control-legionella/php/toolkit/hot-tub-module.html
 4. Centers for Disease Control and Prevention. Heat and Medications – Guidance for Clinicians [Internet]. 2025 [dostęp 2026-12-23]. https://www.cdc.gov/heat-health/hcp/clinical-guidance/heat-and-medications-guidance-for-clinicians.html
+
+5. [Aquatic versus land-based exercise for knee osteoarthritis: a randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/39169515/). 2024, EN.
+6. [Comparative Effectiveness of Aquatic Versus Land-Based Exercise on Pain, Physical Function, and Quality of Life in People with Knee Osteoarthritis: An Updated Systematic Review of Randomised Controlled Trials](https://pubmed.ncbi.nlm.nih.gov/42940433/). 2026, EN. Odczyt 28.12.2026.
 
 **Kontrola przed publikacją:** niezależny przegląd kliniczny i sanitarny, dostosowanie do procedur polskiego obiektu, ocena programu przez osobę uprawnioną, sprawdzenie importu Moodle i renderowania diagramu. Nie potwierdzono wykonania tych etapów.
