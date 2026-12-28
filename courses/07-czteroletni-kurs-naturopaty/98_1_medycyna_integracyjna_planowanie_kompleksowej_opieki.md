@@ -148,6 +148,38 @@ Prowadzący rozdziela role: osoba zgłaszająca lukę, odbiorca uprawniony do je
 
 **Rachunek:** z 12 umownych przekazów 10 ma potwierdzenie odbioru, 7 ma potwierdzenie przyjęcia właściwego zadania; wszystkie 7 należy do tych 10. Udział odebranych wynosi 83,3%, przyjętych 58,3%, a 3 odebrane pozostają bez potwierdzonego właściciela. Nie jest to miara wyniku leczenia. Ocena dotyczy poprawnego statusu i granic kompetencji. Istniejący H5P pozostaje powiązany.
 
+## 10. Pracownia F. Doświadczenie opieki, wynik zgłaszany przez osobę i wskaźnik realizacji
+
+W planowaniu kompleksowej opieki należy rozróżnić co najmniej trzy typy informacji. W programie PaRIS OECD mierniki doświadczeń pacjentów (PREM) dotyczą sposobu, w jaki osoba doświadcza opieki, m.in. dostępności, komunikacji i koordynacji. Mierniki wyników zgłaszanych przez pacjentów (PROM) obejmują natomiast opis własnego stanu, funkcjonowania i dobrostanu [10]. WHO przedstawia zestaw odniesienia do oceny doświadczeń w podstawowej opiece zdrowotnej, wskazując znaczenie definicji, metod zbierania danych, populacji i zasad etycznych [11]. Informacje te uzupełniają ocenę kliniczną i nie zastępują jej. Uznanie, że konkretny program skutecznie zmniejsza objawy, wymaga dodatkowego uzasadnienia, odpowiedniego do pytania badawczego.
+
+| Rodzaj informacji w fikcyjnej karcie | Przykład | Ograniczenie wniosku |
+|---|---|---|
+| Proces | Uzgodniony termin konsultacji został potwierdzony. | Nie dowodzi wykonania wizyty ani jej efektu. |
+| Doświadczenie opieki | Osoba zgłasza zrozumiałe wyjaśnienie zasad dalszych kontaktów. | Nie jest pomiarem stanu biologicznego lub skuteczności konkretnej terapii. |
+| Wynik zgłaszany przez osobę | Osoba opisuje mniejszą trudność przy zwykłej czynności. | Nie jest samodzielnym dowodem przyczynowego efektu jednej metody. |
+| Ustalenie kliniczne | Raport właściwego zespołu zawiera określony wynik badania. | Interpretacja wymaga kompetencji i kontekstu. |
+
+### Stacja F1. Cztery niezależne znaczniki
+
+Prowadzący przekazuje model fikcyjnych danych po trzech różnych spotkaniach. W pierwszym odnotowano zmianę godziny konsultacji. W drugim osoba wyraziła zadowolenie z możliwości kontaktu. W trzecim zapisano jej relację o funkcjonowaniu. Uczestnik przypisuje typ każdej informacji i proponuje sposób zachowania odrębnych metryk. Własne pytanie dydaktyczne nie staje się zwalidowanym PROM lub PREM jedynie przez użycie nazwy. Nie podmieniamy autorskimi pytaniami standaryzowanego kwestionariusza ani nie obliczamy klinicznego wyniku na podstawie pojedynczego zdania.
+
+### Stacja F2. Sześć przypadków i rozwiązania
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MI19 | Z potwierdzonego terminu wywnioskowano poprawę funkcji. | Oddziel proces organizacyjny i wynik zgłaszany przez osobę. |
+| MI20 | Zadowolenie z rozmowy przedstawiono jako potwierdzenie skuteczności suplementu. | Rozdziel doświadczenie opieki, kliniczną hipotezę i kwestię przyczynowości. |
+| MI21 | Osoba zgłasza trudność mimo sprawnie zorganizowanych wizyt. | Zachowaj oba wyniki, bez oceniania osoby; zgłoś potrzebę profesjonalnej oceny. |
+| MI22 | Autorskie pytanie o ból opublikowano jako zwalidowaną skalę. | Sprostuj metrykę, wskaż niepotwierdzone właściwości pomiarowe. |
+| MI23 | Różnica wyników dwóch ankiet obejmuje inne grupy i okresy. | Zachowaj odrębne mianowniki i nie uogólniaj zmiany. |
+| MI24 | Prowadzący domaga się odpowiedzi dotyczącej zdrowia jako warunku zaliczenia ćwiczenia. | Pozostań przy fikcyjnych kartach, nie zbieraj wrażliwych danych. |
+
+### Stacja F3. Dwa różne mianowniki
+
+W zbiorze 24 modelowych formularzy 18 zawiera odpowiedź o doświadczeniu opieki, z czego 15 opisuje je pozytywnie. Osobną informację o funkcjonowaniu uzyskano w 16 formularzach, a siedem opisuje korzystną zmianę. Dla doświadczenia odsetek odpowiedzi pozytywnych wynosi 15/18 ≈ 83,3%; dla korzystnej zmiany funkcji 7/16 = 43,75%. Nie są to dwa pomiary tej samej wielkości. Nie można obliczyć współwystępowania obu pozytywnych odpowiedzi bez danych powiązanych dla tych samych fikcyjnych rekordów.
+
+Wpisz do planu przeglądu jedno pole procesu, jedno pole doświadczenia i jedno odrębne pytanie funkcjonalne do uzgodnienia z właściwym zespołem. Zachowaj okres obserwacji, źródło, brak danych oraz zakres zgody. Za każdą kartę można przyznać dwa punkty, a za rachunek i nazwanie jego ograniczeń cztery. Nie tworzymy planu leczenia, nie zalecamy produktów ani metod komplementarnych, nie interpretujemy rzeczywistych danych zdrowotnych. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. National Center for Complementary and Integrative Health. Complementary, alternative, or integrative health: what's in a name? [Internet]. https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name
@@ -161,5 +193,8 @@ Prowadzący rozdziela role: osoba zgłaszająca lukę, odbiorca uprawniony do je
 
 8. AHRQ. [TeamSTEPPS: Handoff](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html), EN.
 9. AHRQ. [TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN. Oba odczytano 28.12.2026; materiał i filmy u wydawcy jako odsyłacze, bez reprodukcji.
+
+10. OECD. [Patient-Reported Indicator Surveys (PaRIS)](https://www.oecd.org/en/about/programmes/patient-reported-indicator-surveys-paris.html), EN; definicje PROM i PREM oraz kontekst podstawowej opieki.
+11. WHO. [Patient-reported experiences in primary care: metrics and assessment tool, reference version](https://www.who.int/publications/i/item/9789240112674), EN; zakres metryk i metod zbierania danych. Odczyt obu 28.12.2026, odsyłacze bez reprodukcji kwestionariuszy i dokumentów.
 
 Dostęp do źródeł: 23 i 28.12.2026. Przed publikacją niezależna recenzja kliniczna, prawna i dydaktyczna oraz próbny import Moodle. Rozdział jest pierwszą częścią praktyczną modułu 98; nie stanowi kompletnego programu opieki klinicznej.
