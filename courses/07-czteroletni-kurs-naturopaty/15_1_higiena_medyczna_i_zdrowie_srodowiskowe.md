@@ -98,6 +98,27 @@ Wypełnij kartę fikcyjnej ekspozycji: miejsce i czas, źródło informacji, mo�
 
 Ocena 20 pkt: poprawność identyfikacji ekspozycji (4), czytanie danych i rachunek (4), aktualność źródła (4), bezpieczeństwo reakcji (4), dokumentacja i zakres kompetencji (4). Proponowany próg 16/20. Wejście do niebezpiecznej przestrzeni lub zignorowanie alarmu, zastąpienie urzędowego zakazu własną poradą albo opóźnienie pomocy przy nagłym zagrożeniu oznaczają konieczność powtórzenia stacji.
 
+## 7. Pracownia D — wilgoć, pleśń i ocena przyczyny
+
+[WHO, Housing and health guidelines, s. 111–112 PDF][7] omawia zależności między warunkami budynku, wilgocią i rozwojem mikroorganizmów. [CDC/NIOSH, Mold, Testing, and Remediation][8] wskazuje, że wygląd i kolor pleśni nie są wiarygodnym wyznacznikiem zagrożenia, a krótkie pobranie próbki powietrza nie wystarcza do wyznaczenia skutków zdrowotnych. Nie istnieje uniwersalny zdrowotny próg liczbowy dla wszystkich pleśni w powietrzu wewnętrznym. Rozpoznanie zawilgocenia i odpowiedzialność za usunięcie źródła należy oddzielić od rozpoznania choroby konkretnej osoby.
+
+### Stacja dokumentacji środowiskowej
+
+Na fikcyjnych rysunkach pomieszczeń odnotowano plamę po przecieku, kondensację na oknie i zmianę wyglądu ściany po remoncie. Uczestnik tworzy oś czasu zdarzeń i wskazuje, czego nie potwierdzono. Nie wchodzi do rzeczywistych zawilgoconych budynków, nie pobiera próbek, nie stosuje środków biobójczych ani nie wykonuje napraw. Właściwa osoba techniczna ocenia źródło wilgoci i potwierdza skuteczność działań. Problemy zdrowotne wymagają odrębnej kompetentnej oceny.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| HS1 | Zmieniono farbę, ale przyczyna przecieku nie jest ustalona. | Nie utożsamiać poprawy wyglądu z usunięciem źródła. |
+| HS2 | Na podstawie koloru plamy przypisano konkretny gatunek. | Zachować opis obserwacji bez rozpoznawania gatunku. |
+| HS3 | Jednorazowy odczyt uznano za miarę wielomiesięcznego narażenia. | Uwzględnić zakres czasowy i miejsce. |
+| HS4 | Brak skarg mieszkańców uznano za dowód bezpieczeństwa. | Oddzielić relację o objawach od oceny środowiska. |
+| HS5 | Po remoncie brak potwierdzenia usunięcia przecieku. | Zachować nieustalony status i wskazać odpowiedzialną rolę. |
+| HS6 | Źródło problemu uznano za ustalone na podstawie prywatnej teorii o chorobie. | Rozdzielić hipotezę środowiskową, dokumentację techniczną i ocenę zdrowia. |
+
+W dwudziestu modelowych kartach 16 ma datę obserwacji, 12 opis przyczyny, a 10 obydwa pola: 50% obu, 90% przynajmniej jednego, dwie bez żadnego. To audyt kompletności, nie szacowanie ryzyka choroby.
+
+[H5P — cztery pola audytu ekspozycji](h5p/15_01_cztery_pola_ekspozycji.h5p) — klikana infografika, porównanie grafik, krótkie objaśnienie animowane i trzy pytania decyzyjne. Autorski schemat kart; alternatywa tekstowa: HS1–6 oraz wcześniejsze tabele. Moodle, dostępność interakcji i recenzja pozostają do sprawdzenia.
+
 ## Bibliografia
 
 1. World Health Organization. Household air pollution and health [Internet]. https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health
@@ -107,4 +128,7 @@ Ocena 20 pkt: poprawność identyfikacji ekspozycji (4), czytanie danych i rachu
 5. Główny Inspektorat Sanitarny. Woda użytkowa i kranówka [Internet]. https://www.gov.pl/web/gis/woda-uzytkowa-i-kranowka
 6. World Health Organization. Heat and health [Internet]. https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health
 
-Dostęp do źródeł 23.12.2026. Przed publikacją recenzja specjalisty zdrowia środowiskowego, kliniczna i dydaktyczna oraz próbny import Moodle. Jest to pierwszy podrozdział praktyczny, nie wyczerpuje całego modułu 15.
+7. WHO. [Housing and health guidelines, s. 111–112 PDF](https://iris.who.int/bitstream/handle/10665/276001/9789241550376-eng.pdf#page=111), EN; tylko odsyłacz.
+8. CDC/NIOSH. [Mold, Testing, and Remediation](https://www.cdc.gov/niosh/mold/testing-remediation/index.html), EN; tylko odsyłacz.
+
+Dostęp do źródeł 23.12.2026 i 28.12.2026. Przed publikacją recenzja specjalisty zdrowia środowiskowego, kliniczna i dydaktyczna oraz próbny import Moodle. Jest to pierwszy podrozdział praktyczny, nie wyczerpuje całego modułu 15.

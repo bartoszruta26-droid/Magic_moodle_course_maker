@@ -62,6 +62,7 @@
   - [14.1. Wywiad, precyzyjny opis objawów i przekazywanie informacji](14_1_semiologia_medyczna.md) · [H5P](h5p/14_01_cztery_zrodla_semiologii.h5p) — szkic do recenzji.
 - **Moduł 15:** Higiena medyczna i zdrowie środowiskowe
   - [15.1. Praktyczny audyt ekspozycji](15_1_higiena_medyczna_i_zdrowie_srodowiskowe.md) — szkic do recenzji.
+  - [H5P — cztery pola audytu ekspozycji](h5p/15_01_cztery_pola_ekspozycji.h5p) — do pilotażu Moodle.
 - **Moduł 16:** Aseptyka, antyseptyka i sterylizacja
   - [16.1. Aseptyka, antyseptyka i sterylizacja – praktyczna kontrola bezpieczeństwa](16_1_aseptyka_antyseptyka_i_sterylizacja.md) – opracowanie praktyczne do recenzji.
 - **Moduł 17:** Pierwsza pomoc i podstawy ratownictwa medycznego
