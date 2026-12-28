@@ -29,6 +29,7 @@
    - 1.6.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.6.3. Przypadek kliniczny, dokumentacja i samoocena
 1.7. Zgoda na badanie, prawa dziecka i opiekunów
+   - [Materiał praktyczny](1_7_zgoda_na_badanie_prawa_dziecka_i_opiekunow.md) · [H5P](h5p/01_07_cztery_pola_zgody.h5p)
    - 1.7.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 1.7.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.7.3. Przypadek kliniczny, dokumentacja i samoocena
