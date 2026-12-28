@@ -54,6 +54,9 @@ Proponowany wymiar: 240 godzin (120 teorii, 120 praktyki).
 
 ### 2.5. Wywiad rodzinny
 
+- [Rozdział praktyczny 2.5](2_5_wywiad_rodzinny.md) – opracowanie w rozbudowie, do recenzji.
+- [H5P do pilotażu](h5p/02_05_cztery_pola_wywiadu_rodzinnego.h5p)
+
 ### 2.6. Wywiad żywieniowy
 
 ### 2.7. Wywiad farmakologiczny

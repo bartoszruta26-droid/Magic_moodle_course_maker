@@ -1,0 +1,59 @@
+# 2.5. Wywiad rodzinny w badaniu alergologicznym
+
+[Spis treści](course.md) · [2.4. Chronologia i sezonowość](2_4_chronologia_i_sezonowosc.md) · [H5P: cztery pola wywiadu rodzinnego](h5p/02_05_cztery_pola_wywiadu_rodzinnego.h5p)
+
+> Roboczy materiał dydaktyczny do niezależnego przeglądu alergologa. Wszystkie osoby i liczby w zadaniach są fikcyjne. Nie zbieramy danych uczących się ani ich rodzin, nie wykonujemy testów, prowokacji, eliminacji pokarmów ani doświadczeń na ludziach.
+
+## 1. Znaczenie i ograniczenia
+
+Wywiad rodzinny dostarcza kontekstu dla oceny zgłaszanych objawów. Powtarzanie się choroby w rodzinie może wiązać się zarówno z czynnikami genetycznymi, jak i wspólnym środowiskiem. Nie pozwala samo w sobie rozstrzygnąć, jaka jest przyczyna objawów konkretnej osoby. [CDC, About Family Health History][1] zwraca uwagę na współdzielenie dziedzicznych predyspozycji, warunków życia oraz zachowań. Dlatego w dokumentacji warto rozgraniczyć pokrewieństwo biologiczne od wspólnego zamieszkania oraz od relacji opiekuńczych. Żadna z tych relacji nie powinna służyć wartościowaniu rodziny.
+
+W [NICE CG116, zaleceniu 1.1.3][2] wywiad ukierunkowany na podejrzenie alergii pokarmowej u dzieci i młodzieży obejmuje historię atopii w rodzinie i alergii pokarmowej u najbliższych krewnych; stanowi część szerszej oceny. Wytyczna ma określoną populację i nie jest ogólnym algorytmem rozpoznawania wszelkich alergii u dorosłych. Dane o bliskich nie są automatycznym wskazaniem do panelu badań ani do unikania pokarmów u osoby bez rozpoznania. Rozpoznanie oraz decyzje kliniczne pozostają w zakresie kompetencji odpowiedniego specjalisty.
+
+## 2. Cztery pola dokumentacji
+
+| Pole | Co ma zawierać karta modelowa | Czego unikać |
+|---|---|---|
+| Relacja | Rodzic biologiczny, rodzeństwo, krewny dalszy, osoba wspólnie mieszkająca | Zaliczenia niespokrewnionego opiekuna do krewnych biologicznych |
+| Zdarzenie | Wskazany stan zdrowia lub zgłaszane objawy; wiek z przybliżeniem, jeśli znany | Zamiany opisu potocznego w potwierdzoną chorobę |
+| Źródło | Informacja przekazana przez osobę, dokument dostępny zgodnie z uprawnieniami lub brak wiedzy | Przypisywania pewności bez źródła |
+| Granica | Brak danych, ograniczenie, ewentualna potrzeba wyjaśnienia | Wprowadzania cudzych danych identyfikacyjnych bez potrzeby |
+
+~~~mermaid
+flowchart TD
+ A[Relacja rodzinna] --> B[Zglaszane zdarzenie]
+ B --> C[Zrodlo i pewnosc]
+ C --> D[Braki i ograniczenia]
+ D --> E[Przekazanie do interpretacji specjaliscie]
+~~~
+
+Opis alternatywny: zapis prowadzi od rodzaju relacji, przez stan zgłaszany w rodzinie i źródło wiadomości, do ograniczeń. Nie prowadzi do samodzielnego rozpoznania. Informacja nieznana pozostaje nieznana.
+
+## 3. Stacja A. Praca na kartach fikcyjnych
+
+Na oddzielnych kartkach umieść role F1–F6, nie imiona ani daty urodzenia. Dla każdej karty zaznacz, czy wiadomo, jaka jest relacja, jaki stan został opisany, w jakim wieku oraz z jakiego źródła pochodzi informacja. Uczestnik, który nie zna odpowiedzi, wskazuje brak zamiast dopowiadać szczegóły. W przypadku rozmowy faktycznej należy respektować prawo osoby do odmowy i poufność danych rodziny.
+
+| Karta | Opis | Rozwiązanie |
+|---|---|---|
+| WR1 | Osoba mówi, że jej biologiczny brat ma „alergię”, nie podaje rodzaju. | Relacja znana, typ i potwierdzenie nieznane. |
+| WR2 | Niespokrewniony współlokator zgłasza sezonowy katar. | Wspólne otoczenie; nie wpisywać obciążenia rodzinnego biologicznego. |
+| WR3 | Rodzic wspomina astmę rozpoznaną w dzieciństwie, bez dokumentu. | Zanotować relację i źródło ustne, przybliżony okres; nie weryfikować dokumentów bez uprawnienia. |
+| WR4 | Osoba adoptowana nie zna historii rodziny biologicznej. | Zapisać nieznaną historię, nie ujemny wywiad. Nie naciskać na ujawnienie. |
+| WR5 | Dwóch krewnych opisuje różnie to samo zdarzenie. | Zachować rozbieżność i jej źródło. Nie liczyć zdarzenia dwukrotnie. |
+| WR6 | Uczestnik chce rozpoznać alergię wyłącznie dlatego, że występuje ona u rodzica. | Oddzielić wywiad rodzinny od stanu konkretnej osoby; ocena kliniczna wymaga szerszych danych. |
+
+## 4. Stacja B. Mianownik i niepewność
+
+W fikcyjnym zestawie 12 kart dotyczących bliskich krewnych 5 zawiera zgłoszenie atopii, 4 zaprzeczenie znanym przypadkom i 3 brak informacji. Pięć na dziewięć kart z odpowiedzią to około 55,6%; pięć na dwanaście wszystkich kart to około 41,7%. Obie wartości opisują zestaw kart, nie ryzyko alergii u osoby badanej. Nie zaokrąglaj niewiadomych do zera. Wskaźnik kompletności wynosi 9/12 = 75%. Wypisz osobno, co jest znane, czego nie wiadomo i czego nie można wywnioskować.
+
+**Ocena warsztatu:** 12 punktów za sześć kart (relacja, właściwe ograniczenie), 4 za rachunki i interpretację. Błąd krytyczny: rozpoznanie choroby na podstawie samego pokrewieństwa lub ujawnienie cudzych danych. Przy faktycznym nagłym zagrożeniu zdrowia i życia nie opóźnia się wezwania pomocy 112/999 w celu zebrania historii. H5P obejmuje klikaną infografikę, cztery etapy, animację 3,2 s i trzy pytania; powyższa tabela stanowi alternatywę tekstową. Import, dostępność i renderowanie wymagają pilotażu Moodle.
+
+## Źródła
+
+1. CDC. [About Family Health History][1], 24.09.2024, EN, odsyłacz do źródła.
+2. NICE. [Food allergy in under 19s: assessment and diagnosis, CG116][2], §1.1.3, str. 8, EN, odsyłacz bez reprodukcji dokumentu.
+
+[1]: https://www.cdc.gov/family-health-history/about/
+[2]: https://www.nice.org.uk/guidance/cg116/resources/food-allergy-in-under-19s-assessment-and-diagnosis-35109392795845#page=8
+
+Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów; recenzja kliniczna otwarta.
