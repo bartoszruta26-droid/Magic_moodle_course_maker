@@ -78,6 +78,27 @@ W pracowni otrzymujemy trzy opisy: korytarz z nieustalonym przeznaczeniem, plan 
 
 Zgodnie z §6 ust. 1 pkt 5–9 instrukcja, gdy jest wymagana, obejmuje m.in. organizację ewakuacji, sposób zapoznania użytkowników, ich zadania, odpowiednie plany i wskazanie opracowujących dokument. Uczestnik porównuje fikcyjne metryki dwóch wersji. W 16 modelowych kartach 12 wskazuje wersję planu, dziewięć określa odpowiedzialność, siedem oba pola. Oba: 43,75%; co najmniej jedno: 14/16; żadnego: 2/16. To kontrola dokumentacji, nie stwierdzenie zgodności budynku. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Nie opracowujemy planu ewakuacji rzeczywistego obiektu. Dotychczasowy H5P pozostaje powiązany.
 
+## 7. Pracownia D. Sprawdzenie organizacji ewakuacji a cykl aktualizacji instrukcji
+
+Rozporządzenie MSWiA, §17 ust. 1–4 [6], określa odrębne wymagania dotyczące praktycznego sprawdzania organizacji i warunków ewakuacji. W ust. 1 warunek dotyczy obiektu dla ponad 50 stałych użytkowników, z wyłączeniem kategorii ZL IV; częstotliwość to co najmniej raz na dwa lata. W ust. 2 opisano obiekty z cykliczną jednoczesną zmianą grupy ponad 50 użytkowników: sprawdzenie odbywa się przynajmniej corocznie, w ciągu maksymalnie trzech miesięcy od rozpoczęcia korzystania przez nową grupę. Ust. 3 dotyczy uzgodnienia z właściwym komendantem PSP zakresu i obszaru sprawdzenia w obiektach zawierających strefę ZL II oraz wskazanych w przepisie budynkach zakwaterowania osadzonych. Ust. 4 odnosi się do obowiązku powiadomienia właściwego komendanta o terminie działań z ust. 1 z co najmniej tygodniowym wyprzedzeniem. Nie określamy samodzielnie kategorii pożarowej ani nie przenosimy warunku liczbowego na liczbę klientów gabinetu w miesiącu.
+
+### Stacja D1. Różne przedmioty obowiązków
+
+W dokumentacji fikcyjnego obiektu pracownik odnotował trzy daty: przegląd wyposażenia, zmianę instrukcji bezpieczeństwa pożarowego oraz praktyczne sprawdzenie organizacji ewakuacji. Przy każdej dacie przypisujemy podstawę prawną i podmiot odpowiedzialny. Zapisy dotyczą różnych zakresów i nie zastępują się wzajemnie. W ćwiczeniu nie planujemy organizacji rzeczywistej ewakuacji, nie wysyłamy zawiadomień i nie przeprowadzamy prób w budynku.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PP13 | W fikcyjnej karcie zapisano 50 stałych użytkowników i powołano próg „ponad 50”. | Rozpoznać różnicę liczbową. Nie wyprowadzać z niej wniosku o zwolnieniu z innych obowiązków. |
+| PP14 | Liczbę wszystkich klientów roku utożsamiono z liczbą stałych użytkowników. | Ustalić, jakie pojęcie i zakres zastosowano w dokumencie. |
+| PP15 | Jednoczesna cykliczna zmiana grupy została potraktowana jako zwykła aktualizacja instrukcji. | Rozpoznać odrębność §17 ust. 2 i §6 ust. 7. |
+| PP16 | Karta strefy ZL II nie zawiera informacji o wymaganym uzgodnieniu. | Wskazać lukę właściwej osobie, nie określać samodzielnie zakresu próby. |
+| PP17 | Potwierdzono aktualizację instrukcji, lecz brak zapisu sprawdzenia ewakuacji. | Nie zastępować jednego potwierdzenia drugim. |
+| PP18 | Fikcyjna karta dotyczy realnego bezpośredniego zagrożenia. | W sytuacji faktycznej natychmiast ostrzec osoby zagrożone i wezwać 112, bez oczekiwania na sprawdzenie kalendarza. |
+
+### Stacja D2. Daty w modelu dokumentacyjnym
+
+W 18 hipotetycznych kartach 13 wskazuje rodzaj obowiązku, 12 datę potwierdzonego zdarzenia, dziewięć oba. Oba: 50%; co najmniej jedno: 16/18 = 88,9%; żadnego: 2/18. Uczestnik poprawia dwa zapisy i opisuje brakujące dane. Nie ustala terminu dla rzeczywistego obiektu. Kryterium dotyczy kompletności kart, a nie spełnienia wymagań ochrony przeciwpożarowej. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o ochronie przeciwpożarowej, Dz.U. 2025 poz. 188, art. 3–4](https://eli.gov.pl/eli/DU/2025/188/ogl/pol), z późn. zm., w tym Dz.U. 2026 poz. 815.
@@ -85,6 +106,8 @@ Zgodnie z §6 ust. 1 pkt 5–9 instrukcja, gdy jest wymagana, obejmuje m.in. org
 3. [Dz.U. 2024 poz. 1716](https://eli.gov.pl/eli/DU/2024/1716/ogl/pol).
 4. [Dz.U. 2026 poz. 1276](https://eli.gov.pl/eli/DU/2026/1276/ogl/pol), zmiana obowiązuje od 30.09.2026.
 5. KG PSP. [Pożary](https://www.gov.pl/web/kgpsp/pozary), PL, oraz [Bezpieczna ewakuacja](https://www.gov.pl/web/kgpsp/bezpieczna-ewakuacja), PL; materiały i filmy wyłącznie jako odsyłacze.
+
+6. [ELI, Dz.U. 2023 poz. 822, §17 ust. 1–4](https://eli.gov.pl/api/acts/DU/2023/822/text.html), PL, tekst jednolity z późniejszymi zmianami; [KG PSP, praktyczne sprawdzenie organizacji oraz warunków ewakuacji](https://www.gov.pl/web/kgpsp/praktyczne-sprawdzenie-organizacji-oraz-warunkow-ewakuacji), PL; odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026. Cel 2500–3500 słów, niezależna weryfikacja prawna i przeciwpożarowa oraz pilotaż Moodle otwarte.
 
