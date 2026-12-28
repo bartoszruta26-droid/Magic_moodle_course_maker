@@ -187,6 +187,24 @@ W 30 fikcyjnych rekordach 23 ma określoną serię, 20 jednoznaczny identyfikato
 [13]: https://ezdrowie.gov.pl/portal/home/rejestry-medyczne/rejestr-decyzji-gif/rdgif
 [14]: https://www.gov.pl/web/gif/informacja-gif-o-doreczaniu-i-udostepnianiu-decyzji-dotyczacych-jakosci-produktow-leczniczych-i-substancji-czynnych
 
+## Pracownia VIII. Podejrzenie sfałszowania a niezamierzona wada jakościowa
+
+Europejska Agencja Leków opisuje w [Falsified medicines: reporting obligations][15] trzy obszary mogące podlegać fałszywemu przedstawieniu: tożsamość produktu, jego pochodzenie oraz historię dystrybucji. [Materiał EMA dotyczący bezpieczeństwa][16] wyraźnie oddziela sfałszowanie od naruszenia własności intelektualnej. Nie każda niezgodność oznacza celowy fałsz. Z jednego niepełnego dokumentu nie można wyprowadzić rozstrzygnięcia o autentyczności ani o intencjach osób. Podejrzenia wymagają właściwego wyjaśnienia; nie dokonujemy samodzielnej oceny rzeczywistych leków, zakupów, wydań ani zgłoszeń.
+
+| Karta | Fikcyjna informacja | Właściwy zapis |
+|---|---|---|
+| FA25 | Nie zgadza się identyfikacja w dwóch makietach dokumentów. | Opisać rozbieżność, zachować oba źródła, nie orzekać sfałszowania. |
+| FA26 | Brakuje informacji o pochodzeniu. | Oznaczyć brak; brak metryki nie dowodzi fałszywego pochodzenia. |
+| FA27 | Historyczny zapis drogi dystrybucji ma lukę. | Wskazać nieciągłość dokumentacji do właściwego wyjaśnienia. |
+| FA28 | Podejrzenie niezamierzonej wady nazwano potwierdzonym oszustwem. | Rozdzielić podejrzenie wady od podejrzenia sfałszowania. |
+| FA29 | Spór o znak towarowy opisano jako dowód składu produktu. | Rozróżnić przedmiot sporu od danych jakościowych. |
+| FA30 | Karta z niepotwierdzoną informacją dotyczy bezpieczeństwa osoby. | Wskazać kontakt z właściwym lekarzem lub farmaceutą; zagrożenie życia wymaga natychmiastowej pomocy 112/999. |
+
+W modelowym raporcie uczestnik zapisuje identyfikator karty, rodzaj niezgodności, źródło, datę, status niepewności i rolę właściwą do dalszej oceny. Nie tworzy prawdziwego oznakowania, nie bada zabezpieczeń i nie poświadcza autentyczności, nie ocenia też indywidualnie bezpieczeństwa terapii. Dwa źródła o zgodnej metryce mogą nadal zawierać odmienną treść. W przypadku takiej rozbieżności pozostaw obie wersje i opisz, czego nie udało się potwierdzić. Prowadzący ocenia sześć kart za poprawne rozróżnienie pojęć i granic kompetencji, nie za rozpoznawanie autentyczności rzeczywistych opakowań. Materiał EMA zawiera również infografikę z alternatywą tekstową, dostępne przez odsyłacz; nie kopiujemy grafiki. Dotychczasowy H5P pozostaje powiązany z warsztatem.
+
+[15]: https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/compliance-post-authorisation/falsified-medicines-reporting-obligations
+[16]: https://www.ema.europa.eu/en/human-regulatory-overview/public-health-threats/falsified-medicines-overview
+
 ## 8. Źródła
 
 1. Pacjent.gov.pl. [Jak przechowywać leki](https://pacjent.gov.pl/jak-przechowywac-leki).
@@ -207,5 +225,8 @@ W 30 fikcyjnych rekordach 23 ma określoną serię, 20 jednoznaczny identyfikato
 
 13. Centrum e-Zdrowia. [Rejestr Decyzji GIF][13], PL.
 14. GIF. [Informacja o doręczaniu i udostępnianiu decyzji dotyczących jakości produktów leczniczych i substancji czynnych][14], PL. Odczyt 27.12.2026; bez reprodukcji dokumentów.
+
+15. EMA. [Falsified medicines: reporting obligations][15], EN.
+16. EMA. [Falsified medicines: overview][16], EN; odsyłacze zweryfikowano 28.12.2026.
 
 Recenzja farmaceutyczna, weryfikacja aktualnych reguł organizacyjnych i próbny import Moodle pozostają otwarte.
