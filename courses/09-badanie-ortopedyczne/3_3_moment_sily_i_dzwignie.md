@@ -96,6 +96,34 @@ Względem punktu o współrzędnej x = 0,1 m ramiona ze znakiem wynoszą odpowie
 
 Zapisz w dwóch zdaniach, dlaczego oba warunki równowagi trzeba sprawdzić, oraz wskaż odmienny skutek zmiany osi dla pojedynczej siły i idealnej pary. Oceń wyłącznie poprawność rachunku, oznaczenie jednostek i granice modelu. Nie budujemy układu fizycznego ani nie wykonujemy prób. Dotychczasowy H5P pozostaje powiązany.
 
+## 3.3.5. Pracownia D. Moment, praca i moc
+
+Moment i energia mają zgodne wymiary, ale różnią się znaczeniem. W obrocie sztywnego ciała wokół ustalonej osi praca wykonana przez stały moment jest iloczynem tego momentu i przemieszczenia kątowego w radianach. Dla momentu zmiennego zależnego od kąta konieczne jest uwzględnienie całej zależności, nie pojedynczej wartości. W ujęciu jednowymiarowym moc chwilowa odpowiada iloczynowi momentu i prędkości kątowej; moc średnia to praca podzielona przez czas [6]. W obu iloczynach przyjmujemy spójne zwroty, a wynik ujemny opisuje przekaz energii w przeciwnym kierunku względem przyjętej konwencji. NIST [5] zaleca jednostki N·m dla momentu, J dla pracy oraz W dla mocy. Praca mechaniczna wybranego momentu nie jest tożsama z wydatkiem metabolicznym organizmu.
+
+### Stacja D1. Rachunek na abstrakcyjnych danych
+
+| Model matematyczny | Rachunek | Wynik |
+|---|---|---:|
+| Stały moment 2 N·m, obrót o 0,5 rad w zgodnym zwrocie | 2 × 0,5 | 1 J |
+| Ten sam moment, brak przemieszczenia kątowego | 2 × 0 | 0 J |
+| Praca 1 J w ciągu 2 s | 1 / 2 | 0,5 W (średnia) |
+| Stały moment −2 N·m, przemieszczenie +0,5 rad | −2 × 0,5 | −1 J |
+
+Wszystkie liczby odnoszą się do abstrakcyjnych zmiennych, nie do człowieka, sprzętu medycznego ani dopuszczalnych obciążeń. Gdy w modelu pozycja nie zmienia się, praca tego momentu wynosi zero, lecz nie należy z tego wnioskować o braku aktywności mięśni, wydatku metabolicznego czy ryzyka.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| DS13 | Wartość momentu przepisano jako pracę, choć nie podano przemieszczenia. | Oznaczyć brak danych, rozdzielić wielkości. |
+| DS14 | Kąt w stopniach użyto bez przeliczenia w rachunku pracy. | Sprawdzić jednostkę kąta; dla 90° jest π/2 rad. |
+| DS15 | Ujemną pracę uznano za błąd zapisu. | Sprawdzić przyjętą konwencję i kierunki. |
+| DS16 | Średnią moc nazwano mocą chwilową w całym przedziale. | Rozróżnić czasowy zakres wielkości. |
+| DS17 | Wypadkowy moment użyto jako moment wybranej struktury. | Zachować rozróżnienie pojedynczego i wypadkowego momentu. |
+| DS18 | Zerową pracę modelu nazwano dowodem braku kosztu fizjologicznego. | Nie utożsamiać mechaniki modelu z metabolizmem ani stanem klinicznym. |
+
+### Stacja D2. Metryka rachunku
+
+Dla każdego wiersza tabeli uczestnik zapisuje, jaka wielkość została dana, co obliczono i jaką konwencję przyjęto. Porównuje zmianę położenia z samym momentem, nie przypisuje wyniku stawowi. Ocena: dwa punkty za kartę, cztery za jednostki oraz obliczenia, cztery za granice modelu. Żadna czynność nie wymaga obciążania osoby lub opracowania urządzenia. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. OpenStax. [University Physics Volume 1, 10.6 Torque](https://openstax.org/books/university-physics-volume-1/pages/10-6-torque), EN.
@@ -104,5 +132,7 @@ Zapisz w dwóch zdaniach, dlaczego oba warunki równowagi trzeba sprawdzić, ora
 
 4. [Engineering Statics, Couples](https://engineeringstatics.org/Chapter_04-couples.html), EN, wyjaśnienie idealnej pary sił; odsyłacz bez reprodukcji.
 5. NIST. [The International System of Units, SP 330, Section 2](https://www.nist.gov/pml/special-publication-330/sp-330-section-2), EN, jednostka momentu i energii. Odczyt 28.12.2026.
+
+6. OpenStax. [University Physics Volume 1, 10.8 Work and Power for Rotational Motion](https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji rycin lub ćwiczeń.
 
 Odczyt 28.12.2026. Źródła jako odsyłacze, rycina i przykłady własne. Cel 2500–3500 słów, niezależna recenzja i renderowanie Moodle otwarte.
