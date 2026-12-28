@@ -120,6 +120,70 @@ Oficjalne nauczanie katolickie o współpracy i poszukiwaniu prawdy można czyta
 
 Sprawdzono publiczne metadane 27.12.2026, nie pełne odtworzenie i nie licencje. Nie pobieramy ani nie kopiujemy grafik, nagrań, transkrypcji lub muzyki. Własne przykłady i zasoby wymagają recenzji filozoficznej i dydaktycznej.
 
+### 3.2. 🧩 Akrazja epistemiczna: sąd i sąd o jego uzasadnieniu
+
+Z poprzednich części wiemy już, że racja dotycząca przedmiotu różni się od informacji o jakości procesu rozumowania. Pozostaje odrębne pytanie: czy można racjonalnie jednocześnie uznawać pewne zdanie za prawdziwe oraz uważać, że własne racje nie wystarczają do jego uznania? W dyskusji współczesnej epistemologii ten szczególny układ bywa określany jako akrazja epistemiczna. Nie jest to diagnoza, opis charakteru ani klasyfikacja osoby. Chodzi o relację treści dwóch przypisanych w modelu sądów.
+
+Sophie Horowitz w artykule *Epistemic Akrasia* (2014, opublikowanym online w 2013) analizuje zasadę, według której pewne kombinacje mocnego przekonania o P oraz mocnego przekonania o niedostatecznym uzasadnieniu P nie mogą być racjonalne. Rozważa też stanowiska dopuszczające rozdzielenie poziomów. Jej nowsze rozważania i dalsza literatura różnicują ocenę takich kombinacji m.in. zależnie od rodzaju informacji wyższego rzędu. Konkurencyjne propozycje dopuszczają racjonalność niektórych przypadków akrazji, zwłaszcza gdy informacja o własnych racjach jest myląca. Nie jest to zatem proste, powszechnie akceptowane twierdzenie, że każda rozbieżność między sądem i metasądem jest błędem.
+
+Wprowadzamy umowną notację do fikcyjnej redakcji: P oznacza „karta M należy do działu Atlas”, a J(P) — „dostępne mi racje uzasadniają uznanie P”. Możliwe są np. następujące zapisy:
+
+| Karta | Sąd przedmiotowy | Metasąd | Co zachodzi w zapisanej parze? |
+|---|---|---|---|
+| A | P | J(P) | Uznanie P i uznanie jego uzasadnienia |
+| B | P | nie-J(P) | Układ akrastyczny w przyjętym uproszczeniu |
+| C | P | nie ustalono | Nie wiadomo, jak oceniono racje |
+| D | zawieszenie sądu o P | nie-J(P) | Brak uznania P przy ocenie niedostateczności racji |
+| E | P | J(P), lecz druga karta przedstawia nie-P | Sama niezgoda między zapisami, nie akrazja pierwszego zapisu |
+
+W szczególności nie-J(P) nie jest zaprzeczeniem P. Zdanie P może być prawdziwe, nawet jeśli dostępny materiał nie uzasadnia jego uznania. P i nie-J(P) nie są sprzecznością formalną taką jak P i nie-P. Pytanie dotyczy norm racjonalności wobec takiej konfiguracji. Praktyczna akrazja odnosi się natomiast do napięcia między oceną działania a działaniem; nie utożsamiamy jej z powyższą relacją sądów.
+
+#### Przykład rozwiązany W: dwa pola katalogu
+
+W papierowej wystawie fikcyjny arkusz W zawiera P oraz zapis „Sąd P uzasadnia tabela z opisem działów”. Osobny dokument V twierdzi, że arkusz W był sporządzony według nieaktualnych oznaczeń. Nie wiemy, czy dokument V jest trafny. Redaktor wpisuje w nowe pole: „J(P) nie zachodzi”, a w polu rozstrzygnięcia pozostawia P. W modelu właśnie te dwie treści muszą wystąpić równocześnie, żeby mówić o analizowanym układzie. Samo otrzymanie V nie determinuje metasądu redaktora. Wariant W2 różni się tym, że pole rozstrzygnięcia pozostaje otwarte. Wariant W3 zawiera P i uwagę „nie wiadomo, czy tabela uzasadnia P”. Nie są to już identyczne konfiguracje. Ocena racjonalności każdego wariantu wymaga stanowiska filozoficznego i dodatkowej informacji. Nie rozstrzygamy jej na podstawie samego wyglądu arkusza.
+
+![Dwa poziomy: P oraz J(P), cztery fikcyjne warianty, metaocena nie jest zaprzeczeniem P.](akrazja-epistemiczna-dwa-poziomy.svg)
+
+~~~mermaid
+flowchart TD
+ A["📄 Zapis o przedmiocie: P"] --> B["🧭 Osobny zapis o racjach J(P)"]
+ B --> C["Oba sądy przyjęte?"]
+ C --> D["P oraz nie-J(P): układ badany"]
+ C --> E["Inny układ lub brak informacji"]
+ D --> F["Odrębne pytanie: czy konfiguracja jest racjonalna?"]
+ E --> F
+~~~
+
+Alternatywa: najpierw identyfikujemy treść obu pól, potem ich relację, a dopiero na końcu pytamy, według jakiej filozoficznej normy można ją oceniać.
+
+#### Cztery stacje papierowe
+
+**A. Zmiana jednego pola.** Karta A1 zawiera P i J(P). A2 zawiera P i nie-J(P). A3 zawiera nie-P i nie-J(P). A4 zawiera nie-P oraz nie-J(nie-P). (1) Wskaż karty odpowiadające schematowi akrazji dla własnego sądu. (2) Wyjaśnij różnicę między przedmiotem metasądu w A3 i A4. (3) Zastąp pole metasądu w A2 słowem „nieznane” i opisz, dlaczego nie wolno uznać tego za to samo.
+
+**B. Raport nie jest przyjęciem raportu.** Karta B1 zawiera P. Dołączono opinię Q: „Twoje racje nie uzasadniają P”. Pole własnej oceny nadal brzmi J(P). Karta B2 zawiera P oraz wpis „przyjmuję Q jako swoją ocenę”. (1) Rozpoznaj różnicę. (2) Zapisz dwa pola B2 bez cudzysłowu. (3) Wyjaśnij, dlaczego nie wynika z nich prawdziwość ani fałszywość P w rzeczywistości.
+
+**C. Prawda a uzasadnienie.** Przyjmij fikcyjne, niezależnie określone rozstrzygnięcie katalogu: P rzeczywiście zachodzi, ale tablica R zawiera niepełny materiał i nie uzasadnia w nim P. Karta C1 uznaje P i twierdzi, że R uzasadnia P. C2 uznaje P i twierdzi, że R go nie uzasadnia. (1) Czy obie karty mają ten sam sąd przedmiotowy? (2) Która ocena tablicy jest zgodna z przyjętym opisem modelu? (3) Wyjaśnij, dlaczego zgodność jednego poziomu z modelem nie przesądza racjonalności całej konfiguracji.
+
+**D. Inne normy.** Reguła R1 w tej fikcji zakazuje uznania P razem z nie-J(P). Reguła R2 pozostawia możliwość takiej konfiguracji przy dodatkowym warunku wiarygodności i zakresu informacji. Rozpatrz dwie karty: D1 zawiera tylko układ P i nie-J(P), a D2 dodatkowo jawne dane o tym, że metasąd został sformułowany na podstawie błędnego opisu edycji. (1) Co stwierdzi R1 o obu układach? (2) Dlaczego sam opis D2 nie ustanawia automatycznie rozstrzygnięcia R2? (3) Wskaż różnicę między zakresem reguły a twierdzeniem o prawdzie P.
+
+#### Klucz i rubryka formacyjna
+
+**A:** A2 i A4 mają wskazany układ (dla P, odpowiednio dla nie-P). A3 dotyczy uzasadnienia sądu przeciwnego do tego, który przyjęto. A2 z nieznanym metasądem nie jest rozstrzygniętym przykładem. **B:** Q z zewnątrz nie jest automatycznie własnym metasądem. B2 zawiera P i nie-J(P). Żadne z tych dwóch pól samo nie rozstrzyga obiektywnej prawdy. **C:** Obie uznają P. C2 opisuje tablicę zgodnie z przyjętą fikcją. To nie rozstrzyga, czy podtrzymanie P w takim układzie jest racjonalne. **D:** R1 odrzuca tę kombinację obu sądów. R2 pozostawia przestrzeń do argumentacji, ale jej warunek nie został w pełni rozpisany: trzeba doprecyzować, co i jak uzasadnia metaprzekonanie. Kryterium racjonalności nie jest automatycznym testem prawdziwości P.
+
+Samoocena po każdej stacji: potrafię wskazać oba poziomy i przedmiot metasądu; potrafię oddzielić przyjęcie raportu od otrzymania raportu; potrafię wskazać granicę wniosku filozoficznego. Jeżeli nie umiem rozróżnić nie-J(P) i nie-P, wracam do przykładu W. Nie ocenia się osób ani treści ich przekonań religijnych.
+
+#### Źródła i multimedium
+
+- Sophie Horowitz, [*Epistemic Akrasia*, Noûs (2014), DOI](https://doi.org/10.1111/nous.12026) oraz [autorski PDF](https://people.umass.edu/shorowitz/Epistemic%20Akrasia.pdf). Tekst pierwotny EN; przedstawione tu karty są autorskim modelem, a nie reprodukcją przypadków autorki.
+- [Higher-Order Evidence, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/higher-order-evidence/) — źródło przeglądowe pokazujące różnicę stanowisk, nie dokument doktrynalny.
+- [Fides et ratio, nr 28–30, PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html). Oficjalne nauczanie katolickie o poszukiwaniu prawdy nie ustanawia powyższych symbolicznych reguł; nie stosujemy ich jako testu wiary.
+- Sandy Goldberg, [On the Epistemic Significance of Knowledge You Should Have Had](https://www.youtube.com/watch?v=qvxOk7St8O0), University of Edinburgh, warsztat 24.06.2015, publikacja 01.07.2015, EN.
+- Kevin Dorst, [Epistemology, Justified Beliefs, and Epistemic Modesty](https://www.youtube.com/watch?v=yG4MGzq5zzc), The Dissenter, 18.05.2023, EN; fragment od 19:28 dotyczy informacji wyższego rzędu według publicznego opisu.
+
+- Santiago Echeverri, [Escepticismo humeano y epistemología bisagra](https://www.youtube.com/watch?v=VIwLKzWYmzc), Ciclo de conferencias / Filosofía y cognición, 31.10.2023, ES; kontekst sporu o relację racjonalności i uzasadnienia, nie analiza identycznego przypadku.
+
+Sprawdzono publiczne metadane 28.12.2026; nagrań nie kopiowano ani nie potwierdzono licencji reprodukcji. [Rzeczywisty pakiet H5P](h5p/akrazja-epistemiczna-dwa-poziomy.h5p) zawiera autorską animację czterech faz, mapę z punktami odkrywania, sześć pytań z feedbackiem oraz tekstowy odpowiednik. Weryfikacja statyczna pakietu nie zastępuje testu działania w Moodle. Wszystkie zadania powyżej można wykonać bez jego uruchamiania.
+
 ## 4. ✝️ Wiara, rozum i zakres oficjalnego nauczania
 
 W *Fides et ratio* (Jan Paweł II, 14.09.1998, szczególnie nr 28–30 oraz 73) omawiana jest zdolność człowieka do poszukiwania prawdy, wielość sposobów poznania, a także relacja filozofii i teologii. Dokument nie ustanawia współczesnej epistemologicznej reguły „po każdej niezgodzie zmniejsz stopień przekonania o określony procent”. Wykorzystanie modelu racji wyższego rzędu w analizie argumentacji jest propozycją akademicką tego kursu. Nie przypisujemy jej Magisterium jako normy wiary.

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="tit desc">
+<title id="tit">Dwa pola: P i J(P)</title>
+<desc id="desc">W czterech kartach rozdzielamy sąd od metasądu. A uznaje P i J(P), B uznaje P i nie-J(P), C uznaje P i ma nieznany metasąd, D zawiesza P i uznaje nie-J(P). Tylko B reprezentuje analizowany schemat. Nie-J(P) nie jest nie-P.</desc>
+<rect width="900" height="510" fill="#f1f5f9"/>
+<g fill="#172554" font-family="sans-serif">
+<text x="35" y="46" font-size="26" font-weight="bold">Sąd przedmiotowy i metasąd</text>
+<rect x="35" y="72" width="400" height="170" rx="14" fill="#dbeafe"/>
+<text x="55" y="108" font-size="23" font-weight="bold">A · Dwa uznania</text>
+<text x="55" y="149" font-size="22">P   |   J(P)</text>
+<text x="55" y="188" font-size="17">Sąd i jego uzasadnienie uznane</text>
+<rect x="465" y="72" width="400" height="170" rx="14" fill="#fef3c7"/>
+<text x="485" y="108" font-size="23" font-weight="bold">B · Schemat badany</text>
+<text x="485" y="149" font-size="22">P   |   nie-J(P)</text>
+<text x="485" y="188" font-size="17">Racjonalność pozostaje sporna</text>
+<rect x="35" y="265" width="400" height="170" rx="14" fill="#dcfce7"/>
+<text x="55" y="301" font-size="23" font-weight="bold">C · Niewiadoma</text>
+<text x="55" y="342" font-size="22">P   |   ?</text>
+<text x="55" y="381" font-size="17">Brak informacji o metasądzie</text>
+<rect x="465" y="265" width="400" height="170" rx="14" fill="#ede9fe"/>
+<text x="485" y="301" font-size="23" font-weight="bold">D · Zawieszenie</text>
+<text x="485" y="342" font-size="22">? P   |   nie-J(P)</text>
+<text x="485" y="381" font-size="17">P nie został uznany</text>
+<text x="35" y="479" font-size="20" font-weight="bold">nie-J(P) ≠ nie-P · nie jest to ocena osoby</text>
+</g>
+</svg>
