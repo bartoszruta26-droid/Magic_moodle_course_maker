@@ -82,6 +82,23 @@ W ćwiczeniu najpierw określ, który fragment dokumentu dotyczy rozpatrywanej s
 
 **Ćwiczenie liczbowe:** w 12 umownych kartach dziewięć opisuje cel, siedem opisuje skutek dla osoby, sześć oba. Oba: 50%; co najmniej jedno: 10/12 ≈ 83,3%. Dwie karty nie spełniają żadnego. Jest to audyt kompletności argumentacji, nie miara moralności. Dalsza praca: [interaktywna mapa syntezy dobra wspólnego](../../sections/03-podsumowanie/h5p-01/mapa_syntezy_dobro_wspolne.h5p), istniejący pakiet H5P; tekstowe karty są wariantem dostępnym bez renderera. Nie zmieniamy zasad oceniania ani sylabusa.
 
+## 4c. Pracownia F: prawda przekazu, prywatność i właściwy odbiorca
+
+W katolickim nauczaniu KKK 2488–2492 prawo do przekazania informacji nie jest ujmowane jako bezwarunkowe zobowiązanie do ujawniania każdej informacji każdemu. Właściwa odpowiedź uwzględnia między innymi bezpieczeństwo, dobro osób, prywatność i dobro wspólne. Rozróżnienie to nie jest zezwoleniem na fałszowanie dokumentacji lub chronienie krzywdzącego działania. W praktyce dydaktycznej odróżniamy weryfikację prawdziwości wypowiedzi od oceny, czy jej rozpowszechnienie jest właściwe. Dwa te zagadnienia wymagają osobnego uzasadnienia. Artykuły 12 i 19 Powszechnej Deklaracji Praw Człowieka dotyczą odpowiednio ochrony życia prywatnego oraz wolności opinii i wypowiedzi. Status źródeł i konkretne przepisy prawne należy zweryfikować odrębnie; ćwiczenie nie jest poradą prawną.
+
+| Karta | Modelowy błąd | Kierunek rozwiązania |
+|---|---|---|
+| LR19 | Prawdziwy prywatny szczegół uznano za automatycznie dozwolony do publikacji. | Rozdzielić prawdziwość, uprawnienie i cel udostępnienia. |
+| LR20 | Brak odpowiedzi przedstawiono jako potwierdzenie prawdziwości pogłoski. | Nie utożsamiać milczenia z dowodem. |
+| LR21 | W obawie przed ujawnieniem błędu sfałszowano opis zdarzenia. | Odróżnić ochronę prywatności od zniekształcenia faktów. |
+| LR22 | W modelu osoba zgłasza zagrożenie i prosi o całkowitą tajemnicę. | Zapewnić właściwą ochronę bez obiecywania tajemnicy uniemożliwiającej pomoc. |
+| LR23 | Dokument o prawach człowieka przedstawiono jako pełny opis zasad konkretnej platformy. | Ustalić rzeczywiste przepisy i zasady, które mają zastosowanie. |
+| LR24 | Uczestnika oceniono za odmowę ujawnienia prywatnej historii. | Uszanować dobrowolność, użyć fikcyjnego przykładu. |
+
+W 16 modelowych kartach 12 wskazuje źródło twierdzenia, 10 określa cel przekazu, osiem oba: 50%; co najmniej jedno: 87,5%. Dwie karty nie mają żadnego. To audyt kompletności rozumowania, nie ocena moralności osoby ani stwierdzenie zgodności prawnej. Uzupełnij po jednej karcie o odbiorcę, cel i zakres informacji, które są potrzebne. Nie zapisuj danych rzeczywistych osób.
+
+Źródła do pracowni: [KKK 2488–2492](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), EN, oraz [PDPC art. 12 i 19](https://www.un.org/about-us/universal-declaration-of-human-rights), EN. Odczytano 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
 ## 5. Odsyłacze do materiałów kursu
 
 - [Czym jest prawda?](../../sections/01-wprowadzenie/page-01-czym-jest-prawda.md)
