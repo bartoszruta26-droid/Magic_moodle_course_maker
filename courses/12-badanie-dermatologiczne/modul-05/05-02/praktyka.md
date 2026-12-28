@@ -50,3 +50,20 @@ W modelu 12 opisów dziewięć ma oznaczoną stronę, osiem podaje układ, sześ
 ## Stacja G. Fikcyjny arkusz powierzchni
 
 W modelowych 14 kartach 10 wskazuje stronę, 9 powierzchnię, 7 oba pola. Oba: 50%; co najmniej jedno: 12/14; żadnego: 2/14. To zakres dokumentacji, nie częstość występowania zmian. Uczestnik porównuje schemat pojęciowy z dwiema fikcyjnymi kartami i zachowuje poprawną metrykę. Nie przeprowadza badania ani nie ocenia rzeczywistych zdjęć. H5P pozostaje powiązany.
+
+## Stacja H. Dwie mapy i chronologia
+
+Uczestnik otrzymuje dwa umowne sześciopolowe schematy. Pierwszy zawiera obszary opisane w fikcyjnym wywiadzie jako możliwe miejsca kontaktu, drugi położenie zgłoszonych zmian. Każdy ma odrębną datę i źródło. Zadanie polega na wskazaniu wspólnego pola, niezgodności oraz nieznanego zakresu. Nie przedstawiamy prawdziwych zdjęć, nie testujemy żadnej substancji ani nie ustalamy przyczyny.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| R19 | Opis dotyczy jednej kończyny, zapis nazwano uogólnionym bez podania zakresu. | Wymienić rzeczywiście opisane okolice; nie dopisywać pozostałych. |
+| R20 | W jednym polu odnotowano kilka oddzielnych elementów. | Rozróżnić liczbę, konfigurację i zasięg. |
+| R21 | Dwie mapy częściowo pokrywają się, ktoś uznał kontakt za potwierdzoną przyczynę. | Rozpoznać zbieżność opisu, nie rozstrzygać mechanizmu. |
+| R22 | Wzorzec przekracza umowną granicę kontaktu. | Zachować informację i nie wnioskować automatycznie o braku związku. |
+| R23 | Kontakt zgłoszono innego dnia niż opis zmian. | Zachować chronologię oraz poziom pewności obu źródeł. |
+| R24 | Fikcyjna karta obejmuje ciężkie nagłe pogorszenie i trudności w oddychaniu. | W realnym przypadku natychmiast wezwać pomoc 112/999, bez czekania na mapę. |
+
+## Stacja I. Nakładanie zbiorów
+
+Na abstrakcyjnej mapie 8 pól cztery opisują zgłoszony kontakt, pięć zawiera opis zmian, trzy należą do obu zbiorów. Tylko kontakt: 1; tylko zmiany: 2; oba: 3; żadne: 2. Wspólne pola stanowią 3/8 = 37,5% wszystkich pól albo 3/5 = 60% pól z opisem zmian. Mianowniki nie są wymienne; żaden wynik nie jest estymatorem prawdopodobieństwa konkretnej choroby. Uczestnik wskazuje źródło, datę i pytanie do odpowiedzialnego zespołu. H5P pozostaje powiązany.

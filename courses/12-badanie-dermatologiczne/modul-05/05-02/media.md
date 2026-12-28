@@ -11,3 +11,5 @@ Odczyt 28.12.2026. Nie przechowujemy obrazów pacjentów.
 
 - [Schemat powierzchni](powierzchnie-model.svg), autor: opracowanie własne kursowe, 28.12.2026; abstrakcyjna infografika wektorowa z title/desc, etykiety i kontrast; nie przedstawia skóry człowieka. Zakres licencji zgodnie z uzgodnieniem właściciela kursu; bez zewnętrznych zasobów.
 - [DermNet, Intertrigo](https://dermnetnz.org/topics/intertrigo) i [Flexural psoriasis](https://dermnetnz.org/topics/flexural-psoriasis), EN, odczyt 28.12.2026; wyłącznie odsyłacze merytoryczne, nie reprodukowano zdjęć.
+
+- [DermNet, Contact dermatitis – CME](https://dermnetnz.org/cme/dermatitis/contact-dermatitis-cme), EN; stacje H–I, opis wzorca i granic wnioskowania, odczyt 28.12.2026. Nie reprodukowano zdjęć ani procedur; wyłącznie odsyłacz.

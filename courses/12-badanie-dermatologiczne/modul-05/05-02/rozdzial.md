@@ -56,6 +56,12 @@ DermNet [1] opisuje rozmieszczenie zgięciowe, wyprostne i akralne jako odrębne
 
 Rycina autorska: model pojęciowy, nie obraz anatomiczny ani kliniczny. W odrębnych kartach zachowujemy okolicę, stronę i zakres, a w razie braku informacji nie przypisujemy symetrii, etiologii lub rozpoznania. [Stacja F–G](praktyka.md#stacja-f-powierzchnia-i-zasięg) wykorzystuje wyłącznie abstrakcyjne mapy, bez oglądania, fotografowania lub dotykania skóry.
 
+## 5.2.6. Zmiana miejscowa, rozsiana i relacja z możliwą ekspozycją
+
+Zakres rozmieszczenia nie jest tym samym co jego konfiguracja. Zmiana pojedyncza opisuje liczbę elementów, miejscowa ograniczenie do określonej okolicy, a rozsiana wiele rozdzielonych elementów. Określenie uogólniona powinno odnosić się do jasno wskazanego zakresu, ponieważ w słowniku DermNet [1] pojęcie to bywa stosowane w odniesieniu do dużej powierzchni ciała lub określonego obszaru anatomicznego. W dokumentacji bardziej przydatne jest wymienienie rzeczywiście opisanych obszarów niż niepoparte danymi słowo „wszędzie”.
+
+DermNet w materiale CME o kontaktowym zapaleniu skóry [9] wskazuje, że lokalizacja może być informacją pomocną w poszukiwaniu przyczyny, ale rozprzestrzenienie poza obszar kontaktu może występować między innymi w mechanizmie alergicznym. Zbieżność geometryczna z fikcyjną mapą ekspozycji nie potwierdza określonego mechanizmu; nie zaś każda zmiana poza tym obszarem wyklucza związek. W analizie zachowujemy oddzielne metryki zgłoszonego kontaktu, obserwowanego rozmieszczenia i dat. Nie prowokujemy kontaktu z substancjami, nie wykonujemy testów i nie proponujemy odstawienia leków. [Stacja H–I](praktyka.md#stacja-h-dwie-mapy-i-chronologia) dotyczy rozpoznania ograniczeń danych, a nie diagnostyki.
+
 ## Źródła
 
 1. DermNet. [Terminology in dermatology](https://dermnetnz.org/topics/terminology), EN.
@@ -66,4 +72,5 @@ Rycina autorska: model pojęciowy, nie obraz anatomiczny ani kliniczny. W odręb
 6. DermNet. [Herpes zoster](https://dermnetnz.org/topics/herpes-zoster), EN, drobna aktualizacja 2025.
 7. DermNet. [Intertrigo](https://dermnetnz.org/topics/intertrigo), EN; przykłady zróżnicowania przyczyn zmian w fałdach.
 8. DermNet. [Flexural psoriasis](https://dermnetnz.org/topics/flexural-psoriasis), EN; przykład opisu rozmieszczenia. Nie kopiowano zdjęć, zwłaszcza wrażliwych.
+9. DermNet. [Contact dermatitis – CME](https://dermnetnz.org/cme/dermatitis/contact-dermatitis-cme), EN; fragment o rozmieszczeniu i jego ograniczeniach, odczyt 28.12.2026. Odsyłacz bez reprodukcji dokumentu, zdjęć lub procedur.
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów lub zdjęć.
