@@ -1,0 +1,200 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>5.1.1 Nie można odsłonić potylicy. Jak zakończyć ocenę?</text>
+    </name>
+    <questiontext>
+      <text>Nie można odsłonić potylicy. Jak zakończyć ocenę?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Skronie nie reprezentują potylicy. Zakres zależy od zgody.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Zapisz ograniczenie i zaproponuj uzupełnienie za zgodą.</text>
+      <feedback>
+        <text>Dobrze. Skronie nie reprezentują potylicy. Zakres zależy od zgody.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zapisz wynik prawidłowy na podstawie wyglądu skroni.</text>
+      <feedback>
+        <text>Wróć do kryterium. Skronie nie reprezentują potylicy. Zakres zależy od zgody.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Rozpuść upięcie mimo sprzeciwu.</text>
+      <feedback>
+        <text>Wróć do kryterium. Skronie nie reprezentują potylicy. Zakres zależy od zgody.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>5.1.2 Jak opisać białawe pęknięcie między palcem małym i jego sąsiadem po lewej stronie stopy?</text>
+    </name>
+    <questiontext>
+      <text>Jak opisać białawe pęknięcie między palcem małym i jego sąsiadem po lewej stronie stopy?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Opis wymaga strony, pary palców i cech widocznych. Sama maceracja nie przesądza o zakażeniu.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Lewa stopa, przestrzeń IV–V, zbielenie i szczelina.</text>
+      <feedback>
+        <text>Dobrze. Opis wymaga strony, pary palców i cech widocznych. Sama maceracja nie przesądza o zakażeniu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Obustronna grzybica stóp.</text>
+      <feedback>
+        <text>Wróć do kryterium. Opis wymaga strony, pary palców i cech widocznych. Sama maceracja nie przesądza o zakażeniu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Prawa stopa, przestrzeń III–IV.</text>
+      <feedback>
+        <text>Wróć do kryterium. Opis wymaga strony, pary palców i cech widocznych. Sama maceracja nie przesądza o zakażeniu.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>5.1.3 Co sprawdzisz w fałdzie po uzyskaniu zgody?</text>
+    </name>
+    <questiontext>
+      <text>Co sprawdzisz w fałdzie po uzyskaniu zgody?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Brzeg może ujawnić dodatkowe wykwity.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Obie powierzchnie, dno i skórę poza obszarem kontaktu.</text>
+      <feedback>
+        <text>Dobrze. Brzeg może ujawnić dodatkowe wykwity.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tylko najbardziej wilgotny punkt.</text>
+      <feedback>
+        <text>Wróć do kryterium. Brzeg może ujawnić dodatkowe wykwity.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tylko stronę bez objawów.</text>
+      <feedback>
+        <text>Wróć do kryterium. Brzeg może ujawnić dodatkowe wykwity.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>5.1.4 Bolesny obrzęk szybko narasta, pojawia się splątanie. Co robisz?</text>
+    </name>
+    <questiontext>
+      <text>Bolesny obrzęk szybko narasta, pojawia się splątanie. Co robisz?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Splątanie z objawami zakażenia może oznaczać zagrożenie życia.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Przerywam badanie i wzywam 112 lub 999.</text>
+      <feedback>
+        <text>Dobrze. Splątanie z objawami zakażenia może oznaczać zagrożenie życia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Najpierw kończę dokumentację zdjęciową.</text>
+      <feedback>
+        <text>Wróć do kryterium. Splątanie z objawami zakażenia może oznaczać zagrożenie życia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zalecam kontrolę za tydzień.</text>
+      <feedback>
+        <text>Wróć do kryterium. Splątanie z objawami zakażenia może oznaczać zagrożenie życia.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>5.1.5 Jak bezpiecznie obejrzeć podeszwy u osoby z zaburzeniami równowagi?</text>
+    </name>
+    <questiontext>
+      <text>Jak bezpiecznie obejrzeć podeszwy u osoby z zaburzeniami równowagi?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Pozycja ma ograniczać ryzyko upadku i ból.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Zapewnić stabilny siad i podparcie kończyny.</text>
+      <feedback>
+        <text>Dobrze. Pozycja ma ograniczać ryzyko upadku i ból.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Polecić stanie na jednej nodze.</text>
+      <feedback>
+        <text>Wróć do kryterium. Pozycja ma ograniczać ryzyko upadku i ból.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wymusić rotację biodra.</text>
+      <feedback>
+        <text>Wróć do kryterium. Pozycja ma ograniczać ryzyko upadku i ból.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>5.1.6 Co oznacza łuska z ogniskowym łamaniem włosów?</text>
+    </name>
+    <questiontext>
+      <text>Co oznacza łuska z ogniskowym łamaniem włosów?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Zmiana włosów poszerza różnicowanie. Nie usuwaj strupów.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Wymaga uwzględnienia grzybicy i oceny lekarskiej.</text>
+      <feedback>
+        <text>Dobrze. Zmiana włosów poszerza różnicowanie. Nie usuwaj strupów.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zawsze jest to zwykły łupież.</text>
+      <feedback>
+        <text>Wróć do kryterium. Zmiana włosów poszerza różnicowanie. Nie usuwaj strupów.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>To wskazanie do zeskrobania strupów w trakcie inspekcji.</text>
+      <feedback>
+        <text>Wróć do kryterium. Zmiana włosów poszerza różnicowanie. Nie usuwaj strupów.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

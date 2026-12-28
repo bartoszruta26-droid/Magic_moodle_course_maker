@@ -1,0 +1,11 @@
+flowchart TD
+ A["Wyjaśnij zakres"] --> B{"Zgoda i bezpieczna pozycja?"}
+ B -->|Nie| C["Osłoń i zapisz ograniczenie"]
+ B -->|Tak| D["Porównaj strony i sprawdź miejsca ukryte"]
+ D --> E{"Zagrożenie życia?"}
+ E -->|Tak| F["Przerwij i wezwij pomoc"]
+ E -->|Nie| G{"Widać całe pole?"}
+ G -->|Nie| C
+ G -->|Tak| H["Opisz stronę, lokalizację i wygląd"]
+ C --> I["Uzgodnij dalszy plan"]
+ H --> I
