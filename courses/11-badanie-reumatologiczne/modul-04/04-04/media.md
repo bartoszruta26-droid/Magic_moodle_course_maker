@@ -1,0 +1,9 @@
+# Media 4.4 — Biodro
+
+[H5P: cztery pola opisu biodra](biodro.h5p) — autorski pakiet content-only, numerowana mapa (wspólny schemat), cztery wybierane obrazy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: [rozdział 4.4](../../4_4_biodro.md). Renderowanie i import Moodle otwarte; bez rzeczywistych zdjęć osób.
+
+- [OpenStax 9.6](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints), EN, rysunek stawu w źródle; CC BY-NC-SA, tylko odsyłacz.
+- [NICE NG226](https://www.nice.org.uk/guidance/ng226/resources/osteoarthritis-in-over-16s-diagnosis-andmanagement-pdf-66143839026373#page=7), [NHS Hip pain](https://www.nhs.uk/symptoms/hip-pain/), EN; informacje o kontekście i pilności, linki bez reprodukcji.
+- [WHO ICF](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), [HOOS 2003](https://pubmed.ncbi.nlm.nih.gov/12777182/), EN; funkcjonowanie, zakres konstruktu i populacja walidacji, odsyłacze bez kopiowania formularzy.
+
+Odczyt 28.12.2026.

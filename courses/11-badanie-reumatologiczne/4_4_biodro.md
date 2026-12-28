@@ -1,0 +1,60 @@
+# 4.4. Biodro — struktura, objawy i funkcjonowanie
+
+[Spis treści](course.md) · [Multimedia i H5P](modul-04/04-04/media.md)
+
+> Szkic do niezależnego przeglądu reumatologa i fizjoterapeuty. Pracujemy na fikcyjnych opisach i abstrakcyjnych danych, bez wykonywania badania, palpacji, pomiarów ruchomości, prowokacji bólu, prób obciążeniowych lub manipulacji. Nie ustalamy rozpoznania ani leczenia.
+
+## 1. Anatomia funkcjonalna i język opisu
+
+Staw biodrowy łączy głowę kości udowej z panewką miednicy. Jest stawem kulistym wieloosiowym; jego stabilność zależy m.in. od ukształtowania powierzchni stawowych, torebki, więzadeł oraz współdziałania mięśni [1]. W zwykłym funkcjonowaniu miednica, tułów i kończyny dolne współpracują w ramach złożonych zadań ruchowych. Zakres określenia „biodro” w relacji człowieka nie musi być tożsamy z położeniem stawu na schemacie anatomicznym. Dolegliwości mogą być związane z okolicami sąsiednimi i różnorodnymi procesami chorobowymi. Nie wnioskujemy o konkretnej strukturze na podstawie samego wskazania miejsca.
+
+W reumatologii ważny jest również kontekst wielostawowy, zgłaszana sztywność, przebieg dolegliwości i wpływ na uczestnictwo w życiu codziennym. W dokumentacji należy odróżniać informację od osoby, zapis właściwego badania klinicznego i opis dodatkowego badania. Nie interpretujemy braku zapisu jako wyniku prawidłowego. NICE NG226 [2] wskazuje, że w chorobie zwyrodnieniowej decyzje o postępowaniu powinny uwzględniać dolegliwości oraz sprawność funkcjonalną; obrazowanie nie jest rutynowym warunkiem potwierdzenia rozpoznania przez właściwy zespół. Zakres tej wytycznej jest określony i nie obejmuje wszystkich możliwych przyczyn bólu biodra.
+
+## 2. Cztery niezależne pola opisu
+
+| Pole | Przykładowa treść w modelu | Czego nie rozstrzyga |
+|---|---|---|
+| Okolica i strona | Osoba opisuje prawą okolicę biodra, nie precyzuje powierzchni. | Źródła objawu, rodzaju uszkodzenia. |
+| Czas i zmiana | Trudność zaczęła się wcześniej niż konsultacja. | Przyczyny ani skuteczności leczenia. |
+| Funkcjonowanie | Osoba zgłasza trudność przy zwykłej czynności. | Samodzielnej oceny rzeczywistej zdolności wykonania. |
+| Kontekst i źródło | Informacja pochodzi z relacji lub wcześniejszego raportu. | Aktualności wyniku, gdy brak daty i zakresu. |
+
+~~~mermaid
+flowchart TD
+ A[Relacja o okolicy i czasie] --> B[Opis funkcjonowania]
+ B --> C[Inne objawy i dane ze zrodel]
+ C --> D[Wlasciwy zespol i granice wnioskowania]
+~~~
+
+Alternatywa tekstowa: zachowaj miejsce i chronologię, następnie wpływ na funkcję oraz źródła, zakończ nazwaniem braków i właściwego odbiorcy. Nie jest to algorytm diagnostyczny.
+
+W razie ciężkiej dolegliwości po urazie lub utraty możliwości obciążania kończyny należy uzyskać natychmiastową pomoc medyczną. Nagłe ciężkie dolegliwości bez urazu, gorączka i oznaki zapalenia okolicy wymagają pilnego profesjonalnego kontaktu [3]. W sytuacji faktycznego bezpośredniego zagrożenia wzywamy 112/999. Nie wykonujemy prób ruchowych dla potwierdzenia podejrzenia ani nie opóźniamy pomocy.
+
+## 3. Pracownia A. Kontekst funkcji
+
+WHO ICF [4] pozwala odróżnić funkcje i struktury ciała, aktywność, uczestnictwo oraz kontekst środowiskowy. Samo rozpoznanie choroby nie wyznacza całego zakresu sprawności. W badaniu rozwojowym HOOS Nilsdotter i in. [5] zastosowano 40-elementową miarę wyniku opisywanego przez pacjentów w pięciu odrębnych domenach, obejmujących dolegliwości, funkcję i jakość życia. Kwestionariusz przekazano 90 osobom z pierwotną chorobą zwyrodnieniową biodra kwalifikowanym do endoprotezoplastyki. Badano wynik przed zabiegiem i po sześciu miesiącach. Nie oznacza to walidacji takiej samej interpretacji dla wszystkich rozpoznań reumatologicznych. Nie kopiujemy formularza ani nie podajemy go uczestnikom; analizujemy zakres miary i ograniczenia dowodu.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| B1 | Zgłoszenie bólu okolicy biodra uznano za pewne rozpoznanie choroby stawu. | Rozdziel lokalizację od etiologii. |
+| B2 | Osoba ma trudność w codziennej czynności, raport zawiera wyłącznie opis obrazowy. | Zachowaj osobne informacje o funkcji i wynikach dodatkowych. |
+| B3 | Opis dotyczy obu bioder, ale badanie wykonano po jednej stronie. | Rozróżnij zakresy i nie uzupełniaj drugiej strony domysłem. |
+| B4 | Wartość jednej domeny HOOS nazwano pełnym obrazem jakości życia. | Zachowaj nazwę domeny i granice wyniku. |
+| B5 | W badaniu na osobach zakwalifikowanych do zabiegu wykazano czułość na zmianę; uogólniono na wszystkie populacje. | Wskaż przedmiot walidacji, charakter próby i potrzebę innych dowodów. |
+| B6 | Fikcyjna karta opisuje ciężkie nagłe pogorszenie po urazie. | W sytuacji faktycznej uzyskać natychmiastową pomoc, bez prób obciążania. |
+
+## 4. Pracownia B. Kompletność i odpowiedzialność
+
+W modelowych 20 odrębnych kartach 15 wskazuje stronę, 13 zgłaszaną funkcję, dziewięć oba pola. Oba: 9/20 = 45%; co najmniej jedno: 19/20 = 95%; żadne: 1/20. To kompletność materiału, nie odsetek osób z zaburzeniem funkcji. Uczestnik przygotowuje neutralną trzyzdaniową notatkę, oznacza datę i niepewność, a także pytanie do odpowiedzialnego zespołu. Po dwa punkty za każdą kartę, cztery za obliczenia oraz nazwanie ograniczeń. Nie przechodzimy do badania pacjenta na podstawie zadania.
+
+[H5P: cztery pola opisu biodra](modul-04/04-04/biodro.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z merytoryczną informacją zwrotną. Alternatywa: obie tabele. Pakiet content-only, renderowanie i import otwarte.
+
+## Bibliografia
+
+1. OpenStax. [Anatomy and Physiology 2e, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints), EN; CC BY-NC-SA, odsyłacz bez reprodukcji ilustracji.
+2. NICE. [Osteoarthritis in over 16s: diagnosis and management, NG226](https://www.nice.org.uk/guidance/ng226/resources/osteoarthritis-in-over-16s-diagnosis-andmanagement-pdf-66143839026373#page=7), EN.
+3. NHS. [Hip pain in adults](https://www.nhs.uk/symptoms/hip-pain/), EN, część dotyczącą pilnej pomocy.
+4. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN.
+5. Nilsdotter AK, Lohmander LS, Klässbo M, Roos EM. Hip disability and osteoarthritis outcome score (HOOS) – validity and responsiveness in total hip replacement. BMC Musculoskelet Disord. 2003;4:10. doi:10.1186/1471-2474-4-10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/12777182/), EN. Nie reprodukowano formularza.
+
+Źródła odczytano 28.12.2026. Cel 2500–3500 słów; niezależna recenzja kliniczna i test Moodle pozostają otwarte.
