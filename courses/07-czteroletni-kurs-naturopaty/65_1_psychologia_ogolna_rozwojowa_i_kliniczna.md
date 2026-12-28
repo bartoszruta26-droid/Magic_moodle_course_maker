@@ -130,6 +130,27 @@ WHO [9] wskazuje, że wspieranie rozwoju we wczesnym dzieciństwie wymaga wspó�
 
 W modelu czterech grup po 20 klastrów łącznie przydzielono 80 klastrów, nie 80 dzieci. Uczestnik wskazuje sposób przydziału, populację, miarę, czas i granicę wniosku. Nie stosujemy testów rozwojowych, nie tworzymy zaleceń klinicznych, nie prowadzimy badań dzieci i nie zbieramy historii rodzin. Oceniamy wyłącznie lekturę źródła i fikcyjne materiały. Dotychczasowy H5P pozostaje powiązany.
 
+## 6d. Pracownia VII – późniejsza ocena i przepływ uczestników
+
+W dalszej obserwacji tego samego badania w Pakistanie Yousafzai i wsp. [11] oceniali rozwój, wzrastanie i opiekę w wieku czterech lat. Ponownie włączono 1335 par matka–dziecko, a w ocenie uczestniczyło 1302 spośród 1489 pierwotnie włączonych par. Jest to dalszy pomiar tej samej populacji badawczej, nie niezależne powtórzenie eksperymentu. Utrata części uczestników wymaga rozważenia, czy osoby, których nie oceniono, różniły się od uczestniczących. W badaniu liczebności dla poszczególnych wyników również nie były identyczne.
+
+W porównaniu grupy łączącej responsywną stymulację i wsparcie żywieniowe z grupą kontrolną raportowana różnica średnich w jednym pomiarze zdolności poznawczych wynosiła 1,2 (95% CI od −0,3 do 2,7). W miarze umiejętności przedakademickich różnica wyniosła 7,53 (95% CI od 5,14 do 9,92). Nie porównujemy bezpośrednio wartości liczbowych z różnych skal i nie wnioskujemy o wyniku konkretnego dziecka. Pierwszy przedział obejmuje zero, drugi nie; to odrębne wyniki z określonych porównań.
+
+### Stacja VIIa. Sześć kart lektury
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PS25 | Dalszy pomiar w wieku 4 lat uznano za nową niezależną kohortę. | Sprawdzić pochodzenie uczestników i poprzednie badanie. |
+| PS26 | 1335 ponownie włączonych utożsamiono z liczbą ocenionych. | Odróżnić etapy przepływu. |
+| PS27 | 1302/1489 uznano za skuteczność programu. | To udział ocenionych, nie efekt. |
+| PS28 | Przedział obejmujący zero opisano jako dowód dokładnego braku zmiany. | Ująć niepewność oszacowania. |
+| PS29 | Wartości różnych skal porównano bez jednostek. | Zachować odrębne konstrukty i zakresy. |
+| PS30 | Z wyniku grupowego wyciągnięto ocenę konkretnego dziecka. | Nie orzekać o indywidualnym rozwoju lub kompetencjach rodziny. |
+
+### Stacja VIIb. Udział i brakujące dane
+
+1302/1489 ≈ 87,4%; w stosunku do pierwotnej liczby 187 par nie uczestniczyło w tym etapie oceny. Różnica pomiędzy ponownym włączeniem a oceną wynosi 33 pary. Nie opisuje to przyczyny każdej nieobecności. Uczestnik zapisuje trzy etapy, mianownik i ograniczenie, następnie proponuje dostępny sposób prezentacji wyników bez danych osobowych. Nie wykonujemy testów rozwojowych, ćwiczeń terapeutycznych ani badań rodzin. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Mental health: strengthening our response. [WHO](https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response).
@@ -146,4 +167,6 @@ W modelu czterech grup po 20 klastrów łącznie przydzielono 80 klastrów, nie 
 9. WHO. [Improving early childhood development: WHO guideline](https://www.who.int/publications/i/item/97892400020986), EN, 2020, pełna metryka.
 10. Yousafzai AK, Rasheed MA, Rizvi A, Armstrong R, Bhutta ZA. Effect of integrated responsive stimulation and nutrition interventions in the Lady Health Worker programme in Pakistan on child development, growth, and health outcomes. Lancet. 2014;384(9950):1282–1293. [PMID 24947106](https://pubmed.ncbi.nlm.nih.gov/24947106/), EN, abstrakt, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów i narzędzi testowych.
 
-Źródła sprawdzono 24 i 28.12.2026. Recenzja i próba importu Moodle pozostają otwarte.
+11. Yousafzai AK, Obradović J, Rasheed MA i wsp. Effects of responsive stimulation and nutrition interventions on children's development and growth at age 4 years in a disadvantaged population in Pakistan: a longitudinal follow-up of a cluster-randomised factorial effectiveness trial. Lancet Glob Health. 2016;4:e548–e558. doi:10.1016/S2214-109X(16)30100-0. [PMID 27342433](https://pubmed.ncbi.nlm.nih.gov/27342433/), [tekst w repozytorium uczelni, s. 8](https://scholars.aku.edu/ws/portalfiles/portal/69802801/Effects%20of%20responsive%20stimulation%20and%20nutrition%20interventions%20on.pdf#page=8), EN, odczyt 29.12.2026, odsyłacze bez reprodukcji narzędzi.
+
+Źródła sprawdzono 24, 28 i 29.12.2026. Recenzja i próba importu Moodle pozostają otwarte.
