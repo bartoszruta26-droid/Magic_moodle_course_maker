@@ -42,6 +42,12 @@ AHRQ w narzędziu 8 trzeciego wydania *Health Literacy Universal Precautions Too
 
 NICE NG5 [5] rozróżnia uzgadnianie aktualnego wykazu od szerszego przeglądu leczenia; uzgodnienie wymaga kompetentnego personelu, identyfikacji rozbieżności i właściwego udokumentowania zmian. Przygotowanie źródeł nie oznacza samodzielnego uzgodnienia, wydania recepty ani korekty leczenia. W fikcyjnym modelu kartę oznaczamy datą, źródłem i zakresem potwierdzonych informacji, a rozbieżność przekazujemy odpowiedzialnemu zespołowi. Nie korzystamy z produktów rzeczywistych, nie wykonujemy prób ich stosowania, nie oceniamy dawkowania ani nie kopiujemy danych medycznych uczestników. [Stacja D–E](praktyka.md#stacja-d-zestawienia-o-różnym-statusie) dotyczy dokumentów i neutralnego zaproszenia do pytań.
 
+## 5. Przygotowanie dostępności językowej
+
+AHRQ w trzecim wydaniu zestawu *Health Literacy Universal Precautions Toolkit*, narzędzie 9 [6], rozpatruje dostępność językową jako element całej ścieżki opieki, a nie tylko rozmowy z lekarzem. Preferencja języka mówionego może różnić się od preferencji materiału pisanego. Właściwa forma wsparcia zależy od potrzeb osoby i dostępności odpowiednio przygotowanego personelu. W przypadku trudności w komunikacji należy rozpoznać, czy potrzebne jest tłumaczenie, napisy, inny format lub inne właściwe wsparcie. Wytyczny kontekst amerykański nie stanowi podstawy prawnej w Polsce.
+
+Podczas przygotowania do wywiadu bliski może być osobą wspierającą, lecz jego obecność nie zapewnia automatycznie kompetentnego tłumaczenia ani prawa dostępu do informacji. AHRQ w narzędziu 4 [7] przestrzega przed poleganiem na niewystarczającej znajomości języka lub nieprzygotowanych tłumaczach. Na fikcyjnych kartach zachowujemy oddzielnie preferowany język, sposób przekazania informacji, potrzebę kwalifikowanego wsparcia oraz status jego uzgodnienia. Nie oceniamy zdolności poznawczych, nie tłumaczymy rzeczywistych dokumentów ani nie obiecujemy dostępności usługi bez potwierdzenia. [Stacja F–G](praktyka.md#stacja-f-język-format-i-uprawnienia) dotyczy wyłącznie warunków przygotowania.
+
 ## Źródła
 
 1. [Ustawa o prawach pacjenta i RPP, Dz.U. 2024 poz. 581, art. 9 i 20–22](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, tekst jednolity z koniecznością sprawdzenia późniejszych zmian.
@@ -50,5 +56,8 @@ NICE NG5 [5] rozróżnia uzgadnianie aktualnego wykazu od szerszego przeglądu l
 
 4. AHRQ. [Conduct Brown Bag Medicine Reviews, Tool 8](https://www.ahrq.gov/health-literacy/improve/precautions/tool8.html), EN, wyd. 3.
 5. NICE. [Medicines optimisation, NG5, 1.3](https://www.nice.org.uk/guidance/ng5/resources/medicines-optimization-the-safe-and-effective-use-of-medicines-to-enable-the-best-possible-outcomes-pdf-51041805253#page=20), EN.
+
+6. AHRQ. [Address Language Differences, Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), 3. wyd., EN, odczyt 28.12.2026.
+7. AHRQ. [Health Literacy Universal Precautions Toolkit, 3. wyd., Tool 4, s. 22 PDF](https://www.ahrq.gov/sites/default/files/publications2/files/health-literacy-universal-precautions-toolkit-3rd-edition.pdf#page=22), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.

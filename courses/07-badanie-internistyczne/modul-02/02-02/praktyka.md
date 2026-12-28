@@ -35,3 +35,18 @@ W 16 modelowych kartach 12 określa cel rozmowy, 10 warunki komunikacji, osiem o
 ## Stacja E. Rachunek źródeł
 
 W 18 modelowych zapisach 13 określa datę informacji, 11 źródło, osiem oba. Oba: 8/18 ≈ 44,4%; co najmniej jedno: 16/18; żadnego: 2/18. Wynik dotyczy kompletności kart, nie bezpieczeństwa farmakoterapii. Uczestnik formułuje pytanie organizacyjne i oddziela dane znane od brakujących; nie rekomenduje leczenia. H5P pozostaje powiązany.
+
+## Stacja F. Język, format i uprawnienia
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PW13 | Osoba korzysta z jednego języka w rozmowie, lecz innego w lekturze. | Zanotować obie preferencje, nie utożsamiać ich. |
+| PW14 | Pracownik zna kilka zwrotów i uznał je za wystarczające do rozmowy klinicznej. | Rozpoznać potrzebę kwalifikowanego wsparcia, nie udawać biegłości. |
+| PW15 | Bliski jest obecny, przyjęto więc że może tłumaczyć i uzyskiwać informacje. | Oddzielić rolę wsparcia, odpowiednie kompetencje i uprawnienie. |
+| PW16 | Potrzebę napisów potraktowano jako brak rozumienia treści. | Dostosować formę komunikacji, nie wyciągać wniosku poznawczego. |
+| PW17 | Wniosku o tłumacza nie potwierdzono, ale oznaczono go jako zrealizowany. | Rozdzielić zgłoszoną potrzebę i potwierdzoną dostępność. |
+| PW18 | Model zawiera ciężkie nagłe pogorszenie przed dostosowaniem formatu. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999, nie czekać na dokumenty. |
+
+## Stacja G. Kompletność i potwierdzenia
+
+W 20 fikcyjnych kartach 15 określa język rozmowy, 12 format pisemny, dziewięć oba. Oba: 45%; tylko język: 6; tylko format: 3; brak obu: 2. To miara kompletności informacji organizacyjnych, nie kompetencji ani zdrowia osoby. Uczestnik formułuje dwa pytania o preferowany sposób przekazu i jedno pytanie do właściwego zespołu o dostępność wsparcia. Nie tłumaczy rzeczywistych dokumentów, nie ocenia ludzi. H5P pozostaje powiązany.
