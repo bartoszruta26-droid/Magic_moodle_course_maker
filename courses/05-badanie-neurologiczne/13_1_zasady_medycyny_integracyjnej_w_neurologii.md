@@ -1325,3 +1325,32 @@ Niniejszy rozdział definiuje zasady i ramy podejmowania decyzji. Nie zastępuje
 - 13.10 – pogłębiona ocena bezpieczeństwa, interakcji i zgłaszania działań niepożądanych.
 
 Każda z tych części powinna ponownie odnieść się do konkretnego wskazania, ale nie powinna powtarzać ogólnej definicji medycyny integracyjnej, zasad PICO, GRADE i wspólnego podejmowania decyzji w całości.
+
+## 27. Pracownia: bezpieczeństwo — brak zdarzeń a brak informacji
+
+[CONSORT Harms 2022][31] wskazuje potrzebę odrębnego opisywania zdarzeń zbieranych systematycznie i niesystematycznie, jawnego raportowania wyniku zerowego oraz uwzględnienia różnic czasu obserwacji. [Cochrane Handbook, rozdział 19][32] rozróżnia niekorzystne zdarzenie występujące w związku czasowym ze stosowaniem interwencji od szkody, dla której możliwy jest związek przyczynowy. W medycynie integracyjnej sama poprawa samopoczucia albo brak wzmianki o zdarzeniach nie zastępują odpowiedniej oceny bezpieczeństwa. To metodologia interpretacji publikacji, nie instrukcja doboru interwencji ani stosowania preparatów.
+
+| Pole | Pytanie do fikcyjnego raportu |
+|---|---|
+| Metoda | Czy zdarzenia były aktywnie zbierane, czy pozostawiono zgłoszenia spontaniczne? |
+| Okres | Jak długo obserwowano grupy i kto pozostawał w analizie? |
+| Wynik | Czy jawnie zapisano zero, czy nie podano danych? |
+| Wniosek | Czy opis uwzględnia niepewność i odróżnia zdarzenie od przypisanej przyczyny? |
+
+### Sześć kart decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| IN1 | Publikacja omawia wyłącznie korzyści, bez metody badania szkód. | Nie przedstawiać braku wzmianki jako dowodu bezpieczeństwa. |
+| IN2 | W badaniu aktywnie zbierano zdarzenia i zapisano zero. | Zachować kontekst, liczebność i czas; nie rozciągać wniosku na każdą populację. |
+| IN3 | Grupy miały inny czas obserwacji. | Nie porównywać bez zastrzeżeń surowych liczebności. |
+| IN4 | Jedna osoba zgłosiła kilka zdarzeń; podano tylko liczbę zdarzeń. | Odróżnić liczbę osób i zdarzeń. |
+| IN5 | Zdarzenie po interwencji przedstawiono jako potwierdzony skutek. | Rozdzielić kolejność czasową i ocenę przyczynowości. |
+| IN6 | W scenariuszu nagła ciężka zmiana stanu została zlekceważona w imię kontynuacji metody. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999; nie odraczać diagnostyki. |
+
+W modelowym raporcie osiem zdarzeń wystąpiło u pięciu spośród 20 osób: 25% osób miało co najmniej jedno zdarzenie, natomiast osiem jest liczbą zdarzeń, nie procentem. Bez dalszych danych nie ustalamy częstości klinicznej ani przyczyn. [H5P: cztery pola krytycznego odczytu bezpieczeństwa](h5p/13_01_cztery_pola_bezpieczenstwa.h5p) — cztery hotspoty, cztery obrazy, autorski GIF 3,2 s bez zapętlenia, trzy pytania; tabela to alternatywa tekstowa. Pakiet content-only, recenzja neurologiczna i odtwarzanie Moodle otwarte.
+
+[31]: https://www.bmj.com/content/381/bmj-2022-073725
+[32]: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-19
+
+Źródła EN, odczyt 28.12.2026; bez reprodukcji dokumentów.
