@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="t d">
+<title id="t">Cztery pola lektury Kpł 25 i Pwt 15</title>
+<desc id="d">Czas, zakres, przedmiot i uzasadnienie to osobne pytania. Nie utożsamiamy cykli ani norm z wykonaniem.</desc>
+<rect width="760" height="430" rx="18" fill="#eef2f6"/>
+<text x="30" y="40" font-size="24" font-family="sans-serif" font-weight="bold" fill="#18324a">CZPU • cztery pola źródła</text>
+<g font-family="sans-serif" fill="#18324a">
+<rect x="28" y="65" width="342" height="146" rx="13" fill="#dbeafe"/>
+<text x="46" y="98" font-size="22" font-weight="bold">C • czas</text>
+<text x="46" y="127" font-size="17">cykl ziemi / jubileusz</text>
+<text x="46" y="154" font-size="17">cykl roszczenia / okres służby</text>
+<path d="M48 177H340M48 191H255" stroke="#1d4ed8" stroke-width="4"/>
+<rect x="390" y="65" width="342" height="146" rx="13" fill="#fef3c7"/>
+<text x="408" y="98" font-size="22" font-weight="bold">Z • zakres</text>
+<text x="408" y="127" font-size="17">Kpł 25,23–28</text>
+<text x="408" y="154" font-size="17">Kpł 25,29–31</text>
+<rect x="407" y="169" width="90" height="20" fill="#b45309"/>
+<rect x="515" y="169" width="170" height="20" fill="#fbbf24"/>
+<rect x="28" y="225" width="342" height="146" rx="13" fill="#dcfce7"/>
+<text x="46" y="258" font-size="22" font-weight="bold">P • przedmiot</text>
+<text x="46" y="287" font-size="17">ziemia / roszczenie</text>
+<text x="46" y="314" font-size="17">uwolnienie / wsparcie</text>
+<text x="46" y="343" font-size="16">Nie są wymienne.</text>
+<rect x="390" y="225" width="342" height="146" rx="13" fill="#ede9fe"/>
+<text x="408" y="258" font-size="22" font-weight="bold">U • uzasadnienie</text>
+<text x="408" y="287" font-size="17">Boże zwierzchnictwo nad ziemią</text>
+<text x="408" y="314" font-size="17">Pamięć wyzwolenia</text>
+<text x="408" y="343" font-size="16">Motyw nie jest terminem.</text>
+<text x="30" y="405" font-size="17" font-weight="bold">Źródło ≠ historia wykonania ≠ współczesne prawo</text>
+</g>
+</svg>
