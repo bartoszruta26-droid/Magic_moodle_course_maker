@@ -100,6 +100,27 @@ Po dwa punkty za kartę i cztery za precyzyjny przekaz z zachowaniem niepewnośc
 [7]: https://www.gov.uk/drug-safety-update/corticosteroids-early-psychiatric-side-effects
 [8]: https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency
 
+## 9. Pracownia E. Zdrowie psychiczne w PCOS — zakres przesiewu i granice wyniku
+
+W [międzynarodowych zaleceniach PCOS z 2023 r., pkt 2.2.1–2.2.4][9] przedstawiono różne zakresy przesiewu: w kierunku depresji u dorosłych i młodzieży z PCOS, natomiast w kierunku lęku u dorosłych. W obu przypadkach istotne jest używanie narzędzi zwalidowanych dla danego kontekstu. Wytyczna nie ustala jednego optymalnego odstępu ponawiania przesiewu; uwzględnia ryzyko, współistniejące problemy i ważne zdarzenia życiowe. Wynik wskazujący na umiarkowane lub ciężkie objawy wymaga odpowiedniej dalszej oceny. Nie jest samodzielnym rozpoznaniem, nie rozstrzyga też, czy przyczyną jest zaburzenie hormonalne. W pkt 2.5.1–2.5.2 zwrócono uwagę na zaburzenia odżywiania niezależnie od masy ciała i potrzebę właściwej oceny. Zapis kursowy dotyczy konkretnego wydania wytycznej z 2023 r.; przed zastosowaniem klinicznym należy sprawdzić aktualizacje.
+
+### Stacja E1. Wynik, kontekst i preferencje
+
+Przygotuj trzy neutralne karty: „odnotowano przesiew”, „brak danych o późniejszej ocenie” oraz „osoba zgłasza trudności w codziennym funkcjonowaniu”. Uczestnik układa oś czasu bez wypełniania rzeczywistych testów psychologicznych. Nie prosi innych o ujawnienie historii leczenia, masy ciała, płodności ani myśli samobójczych. W fikcyjnym modelu wskazuje, które informacje powinny zostać przekazane właściwemu specjaliście i które wymagają odrębnej kompetencji. W przypadku rzeczywistego zgłoszenia zagrożenia życia nie czeka się na przesiew.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| ZP7 | Wszystkich oceniono tą samą skalą bez sprawdzenia wieku i walidacji. | Sprawdzić właściwość narzędzia i populację zalecenia. |
+| ZP8 | Dodatni przesiew opisano jako rozpoznanie depresji. | Rozdzielić przesiew od dalszej profesjonalnej oceny. |
+| ZP9 | Przesiew zaliczono jako dowód hormonalnej przyczyny objawów. | Nie wnioskować o etiologii z samego wyniku. |
+| ZP10 | Przypisano sztywny odstęp powtórzenia jako obowiązujący we wszystkich przypadkach. | Odróżnić brak ustalonego optymalnego odstępu od indywidualnego planu. |
+| ZP11 | Problem odżywiania wykluczono tylko na podstawie masy ciała. | Nie ograniczać właściwej oceny do wyglądu lub BMI. |
+| ZP12 | Fikcyjna karta zawiera bezpośrednie zagrożenie samobójcze. | W sytuacji faktycznego zagrożenia życia natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za uzasadnienie różnicy między przesiewem, rozpoznaniem i interpretacją przyczyn. Zachowujemy wcześniej zapisany H5P; karty nie stanowią narzędzia klinicznego i nie wymagają udziału realnych pacjentów.
+
+[9]: https://integration.asrm.org/practice-guidance/practice-committee-documents/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-and-management-of-polycystic-ovary-syndrome
+
 ## Bibliografia
 
 1. NICE. *Thyroid disease: assessment and management*, NG145. [Zalecenia](https://www.nice.org.uk/guidance/ng145/chapter/recommendations).
@@ -111,5 +132,7 @@ Po dwa punkty za kartę i cztery za precyzyjny przekaz z zachowaniem niepewnośc
 
 7. MHRA. [Corticosteroids: early psychiatric side-effects][7], EN.
 8. ESE, Endocrine Society. [Glucocorticoid-induced adrenal insufficiency][8], 2024, EN. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+9. ASRM. [Recommendations from the 2023 International Evidence-based Guideline for PCOS][9], pkt 2.2 i 2.5, EN, odczyt 28.12.2026.
 
 Źródła sprawdzono 24–28.12.2026. Niezależna recenzja endokrynologiczna i psychiatryczna oraz import Moodle pozostają do wykonania.
