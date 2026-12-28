@@ -137,6 +137,23 @@ Przygotuj trzy kartoniki oznaczone WY (wynik egzaminu), OR (organizator) i RE (r
 
 W dwunastu modelowych kartach dziewięć ma oznaczenie wyniku, osiem właściwego rodzaju dokumentu, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To miernik kompletności danych, nie formalne potwierdzenie szkolenia. Po dwa punkty za kartę i cztery za uzasadnienie różnic. Zachowujemy dotychczasowe H5P; niezależna weryfikacja prawna jest wymagana.
 
+## 10. Stacja G. Uznanie wcześniejszego szkolenia: porównanie zakresów i terminów
+
+W §15 ust. 5 rozporządzenia przewidziano dwie przesłanki umożliwiające zwolnienie z pierwszego szkolenia okresowego, o którym mowa w ust. 4. Pierwsza dotyczy aktualnego zaświadczenia potwierdzającego wymagane szkolenie odbyte w odpowiednim okresie u innego pracodawcy. Druga odnosi się do szkolenia okresowego dla innej grupy stanowisk, ukończonego w tym okresie, jeżeli jego program obejmuje tematykę wymaganą na nowym stanowisku. Sam tytuł dokumentu, nazwa kursu lub staż pracy nie rozstrzygają spełnienia przesłanek. Odrębnie §17 reguluje równoważność szkolenia, dokształcania lub doskonalenia zawodowego, gdy spełniono określone warunki okresu i zakresu programu. Nie należy traktować tego przepisu jako uznania każdego kursu zawodowego za szkolenie BHP ani jako zwolnienia z instruktażu wstępnego.
+
+W fikcyjnej ocenie trzema niezależnymi polami są: podstawa prawna, przedział czasowy, program właściwy dla stanowiska. Czwartym polem jest dowód ukończenia. Prowadzący przekazuje wyłącznie opisy, nie kopie certyfikatów. Uczestnik ustala, które informacje zostały potwierdzone, a które należy przekazać do weryfikacji pracodawcy lub specjaliście BHP.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SZ37 | Jest aktualne zaświadczenie, nie wiadomo, w jakim okresie odbyło się szkolenie. | Sprawdzić również datę, wymagany zakres i przesłankę §15 ust. 5 pkt 1. |
+| SZ38 | Kurs dla innej grupy stanowisk ma podobną nazwę. | Porównać rzeczywiste programy według §15 ust. 5 pkt 2. |
+| SZ39 | Program pokrywa zakres, lecz ukończenie nie zostało potwierdzone. | Zachować nieustalony status; nie wystawiać zastępczego dokumentu. |
+| SZ40 | Doskonalenie zawodowe uznano za równoważne bez uwzględnienia programu BHP. | Sprawdzić zakres §17, wraz z właściwym okresem. |
+| SZ41 | Wyjątek dotyczący okresowego szkolenia zastosowano do instruktażu wstępnego. | Rozdzielić oba rodzaje obowiązków. |
+| SZ42 | Osoba kierująca i pracownik z innej grupy mają identyczne daty oceny. | Ustalić odrębną kategorię oraz właściwy okres, nie wydawać decyzji kadrowej. |
+
+W sześciu kartach dokumentacyjnych cztery mają potwierdzony okres, pięć zakres i trzy oba pola. Oba: 50%; co najmniej jedno: 6/6. Mimo że każda karta ma przynajmniej jedno pole, tylko połowa ma oba. Wynik nie dowodzi spełnienia przesłanek prawnych; do oceny potrzebne są pozostałe dane. Nie wpisujemy za uczestników faktycznych danych. Zaliczenie ćwiczenia: poprawna interpretacja sześciu przypadków oraz wskazanie różnicy między zwolnieniem, równoważnością i instruktażem wstępnym. Dotychczasowy H5P zachowany.
+
 ## Źródła
 
 1. Kodeks pracy. [Dz.U. 2026 poz. 1245, art. 237³, s. 86][1], PL.
@@ -158,6 +175,8 @@ W dwunastu modelowych kartach dziewięć ma oznaczenie wyniku, osiem właściweg
 8. [Dz.U. 2024 poz. 1327, §10–11](https://eli.gov.pl/api/acts/DU/2024/1327/text.html), PL, odczyt 28.12.2026; wraz z nowelizacją §12 (Dz.U. 2025 poz. 1640). Źródło aktu bez reprodukcji dokumentów.
 
 9. [Dz.U. 2024 poz. 1327, §16 ust. 1–4, s. 6 PDF](https://eli.gov.pl/api/acts/DU/2024/1327/text/O/D20241327.pdf#page=6), PL, odczyt 28.12.2026; wraz z nowelizacją §12 z 2025 r.
+
+10. [Dz.U. 2024 poz. 1327, §15 ust. 5 i §17](https://eli.gov.pl/api/acts/DU/2024/1327/text.html), PL, odczyt 28.12.2026; wraz z nowelizacją §12 (Dz.U. 2025 poz. 1640). Odsyłacz do aktu.
 
 Odczyt 28.12.2026. Przed zastosowaniem praktycznym sprawdzić aktualność aktów i uzyskać niezależny przegląd. Nie potwierdzono wykonania ustawowego szkolenia ani importu Moodle.
 
