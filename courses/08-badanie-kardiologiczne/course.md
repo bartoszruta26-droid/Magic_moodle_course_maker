@@ -234,6 +234,8 @@
 
 ### 9.1. Wywiad wieloproblemowy
 
+[Wykład i pracownia](modul-09/09-01/rozdzial.md) · [Multimedia i H5P](modul-09/09-01/media.md) — opracowanie w rozbudowie, do recenzji.
+
 - Nietypowe objawy
 - Upadki i zasłabnięcia
 - Informacje od opiekuna
