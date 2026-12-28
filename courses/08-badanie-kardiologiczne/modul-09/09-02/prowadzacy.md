@@ -7,3 +7,5 @@ Dodatkowa stacja D–E: po dwa punkty za SK7–SK12, cztery za obliczenia oraz n
 Stacja F–G: po dwa punkty za SK13–SK18 i cztery za przepływ próby, obliczenia oraz ograniczenia. Ocena dotyczy czytania publikacji, nie ryzyka zdrowotnego osoby. Nie udostępniaj rzeczywistych dokumentów i nie przeprowadzaj prób ruchowych. Zachowaj odrębność danych rzeczywistych publikacji i modelowego rachunku.
 
 Stacja H–I: po dwa punkty za SK19–SK24 i cztery za poprawny mianownik, część wspólną i odróżnienie imputacji od obserwacji. Oceniana jest analiza danych publikacji, nie stan zdrowia uczestników.
+
+Stacje J–L: [warsztat uzupełniający](warsztat-trzy-okresy.md), 12 punktów za SK25–SK30 i cztery za notatkę. Wszystkie przypadki fikcyjne; nie wykonuj badań, używaj wyłącznie gotowych opisów. Oceniaj status informacji, źródło i właściwą rolę, nie stan osoby.

@@ -65,3 +65,7 @@ Z liczby 3041 odejmij 301, 150 i 35: 2555; to 84,0% początkowej próby (zaokrą
 ## Stacja I. Trzy odsetki, dwa mianowniki
 
 Z abstraktu publikacji: 332/2587 ≈ 12,8%; 431/2587 ≈ 16,7%; 418/2587 ≈ 16,2% dotyczy brakującego pomiaru mobilności uwzględnionego przez imputację. W oddzielnej, fikcyjnej grupie 20 osób dwa wyniki zgłasza odpowiednio sześć i osiem osób, obydwa trzy. Co najmniej jeden wynik: 6 + 8 − 3 = 11 osób; żadnego: 9, przy założeniu kompletnych danych. Ćwiczenie uczy właściwego mianownika i części wspólnej. Nie odtwarza żadnego instrumentu klinicznego; H5P pozostaje powiązany.
+
+## Stacje J–L. Trzy okresy i plan domowy
+
+[Przejdź do pracowni uzupełniającej](warsztat-trzy-okresy.md): stan wcześniejszy, aktualny i przewidywane warunki, sześć kart SK25–SK30 i zintegrowane przekazanie. Stacje A–I i H5P pozostają bez zmian.

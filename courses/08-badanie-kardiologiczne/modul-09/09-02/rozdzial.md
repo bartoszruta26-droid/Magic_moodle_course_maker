@@ -1,6 +1,6 @@
 # 9.2. Ocena sprawności w kontekście kardiologicznym
 
-[Spis treści](../../course.md) · [Praktyka](praktyka.md) · [Karta prowadzącego](prowadzacy.md) · [Multimedia](media.md)
+[Spis treści](../../course.md) · [Praktyka](praktyka.md) · [Karta prowadzącego](prowadzacy.md) · [Multimedia](media.md) · [Pracownia J–L: trzy okresy i plan domowy](warsztat-trzy-okresy.md)
 
 > Szkic do niezależnego przeglądu kardiologicznego, geriatrycznego i fizjoterapeutycznego. Uczymy się na fikcyjnych zapisach. Nie wykonujemy testów ruchowych, prób wysiłkowych, oceny poznawczej uczestników, pomiarów życiowych ani kwalifikacji do leczenia. 
 
@@ -51,6 +51,10 @@ Badanie obserwacyjne pozwala analizować związki czynników z przebiegiem funkc
 Inna analiza SILVER-AMI [8], opublikowana w 2019 r., objęła 2587 osób. Autorzy ocenili dwa różne wyniki w okresie sześciu miesięcy po wypisie: pogorszenie w przynajmniej jednej spośród wybranych czynności podstawowych (332 osoby) oraz utratę wcześniej zgłaszanej możliwości pokonania określonej odległości poza domem (431 osób). Są to dwie definicje wyniku, a nie dwie rozłączne grupy. Z sumy ich liczebności nie wynika liczba osób z dowolnym pogorszeniem, ponieważ nie znamy ich części wspólnej. Drugi punkt końcowy należy interpretować jako wynik samoopisu w badaniu, a nie pomiar rzeczywistej odległości.
 
 W publikacji [8] opisano także wielokrotną imputację brakujących pomiarów mobilności w czasie hospitalizacji u 418 osób z analizowanej próby, które według informacji źródłowych mogły przystąpić do oceny, lecz jej nie wykonały. Imputowany wynik analityczny nie staje się pomiarem wykonanym przy łóżku pacjenta ani nie powinien być przepisany jako taki do dokumentacji. Właściwa interpretacja wymaga czytania metod badania i określenia rodzaju zmiennej. Związek obserwacyjny z pogorszeniem funkcji nie przesądza, czy pojedyncze działanie zmieni ten wynik. W [stacji H–I](praktyka.md#stacja-h-dwa-punkty-końcowe) nie przeprowadzamy ani nie punktujemy prób ruchowych.
+
+## 7. Powiązanie ze źródłową wersją równoległą
+
+[Pracownia J–L](warsztat-trzy-okresy.md) uzupełnia stacje A–I o trzy okresy sprawności, trzy scenariusze domowe i przykładowe przekazanie. Obie niezależne wersje rozdziału zachowano, źródłowe SHA i zakres uzupełnienia opisano w pracowni. Nie przeprowadzamy rzeczywistych prób ani kwalifikacji do leczenia.
 
 ## Źródła
 
