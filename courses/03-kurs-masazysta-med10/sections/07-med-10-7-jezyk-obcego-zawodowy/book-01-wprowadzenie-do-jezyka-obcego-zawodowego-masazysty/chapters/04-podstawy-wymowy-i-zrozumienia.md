@@ -94,6 +94,30 @@ Nie ćwiczymy wywoływania duszności ani wstrzymywania oddechu. W realnej sytua
 **Ocena dydaktyczna:** sześć kart po dwa punkty, osobno trafność rozróżnienia części mowy i zachowanie granic kompetencji. Jeśli pięć z sześciu znaczeń rozpoznano poprawnie, wynik wynosi 83,3%; nie jest to potwierdzenie kompetencji zawodowych ani znajomości całego języka. Zapisz błędnie rozpoznany zwrot, podaj jego znaczenie i zdanie bez instrukcji wykonywania czynności.
 
 
+## 8. Stacja E. Liczby, akcent i potwierdzanie informacji
+
+Podobnie brzmiące liczby mogą powodować nieporozumienia w rejestracji wizyt, przekazywaniu adresu lub ustalaniu terminu. Angielskie *fifteen* (15), z akcentem na drugiej sylabie, i *fifty* (50), zwykle z akcentem na pierwszej, nie są wymienne. W naturalnej wypowiedzi akcent może zależeć od kontekstu zdania, dlatego nie wystarczy uczyć się wyłącznie akcentowania. W razie wątpliwości warto powtórzyć liczbę, podać cyfry osobno albo potwierdzić ją w zapisie. W pracowni używamy wyłącznie umownych numerów sal, stron i godzin, bez danych osobowych oraz bez dawkowania leków czy parametrów zabiegów.
+
+| Wyrażenie | Znaczenie PL | Potwierdzenie |
+|---|---|---|
+| Room fifteen | Sala 15 | Room one-five, correct? |
+| Room fifty | Sala 50 | Room five-zero, correct? |
+| Page fifteen | Strona 15 | Do you mean page 15? |
+| Fifteen minutes later | Piętnaście minut później | Potwierdzić moment odniesienia; nie jest to instrukcja długości zabiegu. |
+
+AHRQ w materiale o zrozumiałej komunikacji podkreśla potrzebę prostych, konkretnych wypowiedzi, odpowiedniego wsparcia językowego i sprawdzenia zrozumienia. Nie oznacza to, że każdy rozmówca potrzebuje tej samej formy informacji. W przypadku utrzymującej się bariery językowej należy zorganizować odpowiednie wsparcie, nie oczekiwać od uczestnika udawania zrozumienia.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| E1 | W modelowej rejestracji pomylono salę 15 z 50. | Powtórzyć cyfry, potwierdzić zapis. |
+| E2 | Uczestnik rozumie liczbę, ale nie wie, czy dotyczy strony czy sali. | Ustalić jednostkę odniesienia. |
+| E3 | W dialogu użyto „later” bez wskazania punktu czasowego. | Dopytać o konkretną godzinę. |
+| E4 | Przy dużym hałasie nie słychać ostatniej sylaby. | Poprosić o powtórzenie i odpowiedni zapis. |
+| E5 | Rozmówca automatycznie powtarza „yes”, ale wskazuje inny numer. | Nie utożsamiać odpowiedzi ze zrozumieniem. |
+| E6 | Kontakt dotyczy realnego nagłego zagrożenia. | Natychmiast wezwać właściwą pomoc, nie kontynuować ćwiczenia. |
+
+Oceniaj wyłącznie zrozumiałość przekazu i prawidłowe rozpoznanie modelowego numeru. W sześciu kartach pięć prawidłowo rozpoznanych numerów oznacza 83,3%, nie ocenę kwalifikacji zawodowych. Odtwarzanie nagrań ogranicza się do dozwolonego odsłuchu u wydawcy; w repozytorium pozostają odsyłacze.
+
 ## Źródła
 
 1. Cambridge Dictionary. [Pain — pronunciation][1], EN.
@@ -108,6 +132,9 @@ Nie ćwiczymy wywoływania duszności ani wstrzymywania oddechu. W realnej sytua
 
 5. Cambridge Dictionary. [Breath — znaczenie](https://dictionary.cambridge.org/dictionary/english/breath), EN.
 6. Cambridge Dictionary. [Breathe — wymowa](https://dictionary.cambridge.org/pronunciation/english/breathe), EN.
+
+7. Cambridge Dictionary. [Fifteen — wymowa](https://dictionary.cambridge.org/pronunciation/english/fifteen), EN.
+8. AHRQ. [Key Strategies for Clear Communication](https://www.ahrq.gov/health-literacy/improve/precautions/tool4a.html), EN, 3. wydanie narzędzi edukacyjnych.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji nagrań. Recenzja językowa i zawodowa otwarte.
 
