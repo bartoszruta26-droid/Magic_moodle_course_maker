@@ -140,6 +140,27 @@ W fikcyjnych danych ćwiczeniowych nie ma rzeczywistych wyników pacjentów. Ucz
 
 **Rachunek kontroli:** 237/356 = 66,57% (66,6%); 119/356 = 33,43% (33,4%). W hipotetycznej skali niezwiązanej z instrumentem klinicznym wynik 50→35 oznacza różnicę −15 pkt i względną −30% w stosunku do wartości początkowej. To dwie metryki tego samego obliczenia, nie potwierdzenie poprawy zdrowia. Po dwa punkty za kartę i cztery za obliczenia wraz z ograniczeniami. Dotychczasowy H5P pozostaje powiązany.
 
+## 11. Stacja H. Priorytety funkcjonalne osoby a zakres narzędzia
+
+W badaniu przekrojowym z 2021 r. opisującym problemy funkcjonalne osób z bólem barku przy użyciu PSFS zrekrutowano 177 osób: 84 z podstawowej i 93 ze specjalistycznej opieki ambulatoryjnej [11]. Uczestnicy zgłaszali trudności dotyczące różnych dziedzin funkcjonowania, w tym samoobsługi, życia domowego, pracy i wypoczynku. Wyniki przekrojowe pokazują różnorodność zgłaszanych problemów; nie dowodzą, że rodzaj opieki spowodował określoną trudność. Nie wyznaczają także priorytetów pojedynczej osoby ani konieczności określonej terapii.
+
+WHO w klasyfikacji ICF [12] rozróżnia wykonanie czynności w faktycznym otoczeniu od zdolności rozpatrywanej w ujednoliconych warunkach. Na wyniki funkcjonalne mogą wpływać czynniki środowiskowe, wsparcie i istotność danej aktywności dla osoby. Zgłoszenie o trudności wykonywania zajęcia w domu nie daje automatycznie informacji o zakresie ruchu barku, a utrzymująca się trudność podczas pracy nie musi odpowiadać wynikowi w innym środowisku. Nie stosujemy rzeczywistego formularza PSFS, nie nadajemy kodów ani kwalifikatorów ICF rzeczywistym osobom i nie próbujemy odtwarzać ich czynności.
+
+### Warsztat: zachowanie głosu osoby w fikcyjnym przekazie
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| BK37 | Priorytet opisany przez fikcyjną osobę zastąpiono celami z obcej karty. | Zachować własną perspektywę i oddzielić ją od planu specjalisty. |
+| BK38 | Opis funkcjonowania przy pomocy przedstawiono jako zdolność bez pomocy. | Rozdzielić kontekst i zakres obserwacji. |
+| BK39 | Wynik ze środowiska pracy przeniesiono na wszystkie czynności domowe. | Zachować odrębne warunki. |
+| BK40 | Różnicę między grupami badania przekrojowego nazwano efektem opieki. | Nie wnioskować o przyczynie z samej różnicy. |
+| BK41 | W opisie brakuje informacji o znaczeniu czynności dla osoby. | Wskazać lukę, nie domniemywać hierarchii potrzeb. |
+| BK42 | Dwa narzędzia obejmują różne konstrukty, zestawiono ich punkty jako równoważne. | Zachować metryki i właściwe granice porównania. |
+
+W kolejnych fikcyjnych wersjach opisu priorytet może się zmienić wraz z sytuacją życiową. Zachowanie daty i przyczyny zmiany pozwala porównać zakres celów bez uznawania nowej potrzeby za pogorszenie wcześniejszego wyniku. Nie przeliczamy różnych celów na jeden wspólny wskaźnik bez uzasadnienia metodologicznego.
+
+**Rachunek kontroli:** w źródłowym badaniu 84/177 ≈ 47,5% i 93/177 ≈ 52,5% to rozkład rekrutacji, nie częstość bólu barku w populacji. W odrębnym fikcyjnym zestawie 18 kart 14 opisuje czynność, 12 otoczenie, 10 oba; oba: 55,6%, co najmniej jedno: 16/18, żadnego: 2/18. To zakres dokumentacji. Oceniamy wyłącznie analizę tekstowych kart, bez wykonywania prób i rekomendacji terapii. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ACR. [Appropriateness Criteria: Chronic Shoulder Pain](https://acsearch.acr.org/docs/3101482/narrative/), EN.
@@ -157,5 +178,8 @@ W fikcyjnych danych ćwiczeniowych nie ma rzeczywistych wyników pacjentów. Ucz
 
 9. [The Responsiveness and Interpretability of the Shoulder Pain and Disability Index](https://pubmed.ncbi.nlm.nih.gov/28158958/). J Orthop Sports Phys Ther. 2017;47(4):278–286. doi:10.2519/jospt.2017.7079, EN.
 10. [COSMIN manual for systematic reviews of PROMs, wersja 1.0, s. 57](https://www.cosmin.nl/wp-content/uploads/COSMIN-syst-review-for-PROMs-manual_version-1_feb-2018.pdf#page=57), EN; odczyt 28.12.2026, odsyłacze bez reprodukcji formularzy.
+
+11. [What Are the Most Important Problems in Functioning Among Patients With Shoulder Pain? An Analysis of the Patient-Specific Functional Scale](https://pubmed.ncbi.nlm.nih.gov/34089324/), 2021, EN, pierwotne badanie przekrojowe.
+12. WHO. [International Classification of Functioning, Disability and Health: Activities and Participation](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=19), EN; odczyt 28.12.2026. Odsyłacze bez reprodukcji formularzy.
 
 Odczyt 28.12.2026; bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i Moodle otwarte.
