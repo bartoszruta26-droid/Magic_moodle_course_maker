@@ -60,6 +60,27 @@ Fikcyjna grupa przygotowuje materiały katechetyczne w formie skanu bez tekstowe
 
 W dwunastu modelowych propozycjach dziewięć określa barierę, osiem podaje dostępny wariant, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To audyt kompletności projektu, nie ocena godności albo orzeczenie o zgodności prawnej. Dotychczasowy H5P pozostaje powiązany.
 
+## 5. Pracownia D. Równa ochrona nie oznacza identycznych sytuacji
+
+Artykuł 2 Powszechnej Deklaracji Praw Człowieka określa powszechność wymienionych w niej praw także przy różnicach przekonań, języka, pochodzenia i sytuacji społecznej. Artykuł 7 odnosi zasadę równości do ochrony prawnej i ochrony przed dyskryminacją. Z punktu widzenia katechezy warto oddzielić od tej normatywnej płaszczyzny przyczynę, dla której chrześcijanin dostrzega wartość osoby. Uznanie wartości nie jest nagrodą za przynależność do grupy, a odpowiedzialność za krzywdzące działanie nie wymaga pozbawienia kogokolwiek ochrony. Nie wynika stąd, że każda różnica w organizacji zajęć jest niedopuszczalna; jej cel, przesłanki i zastosowanie wymagają odrębnego rozpatrzenia.
+
+### Stacja D1. Warunek uczestnictwa a warunek szacunku
+
+Grupa ma opracować zasady fikcyjnego spotkania edukacyjnego. Przy każdej regule zapisuje zamierzony cel, wymaganie i sposób jego uzasadnienia. Wyznacza przykłady, w których można osiągnąć cel bez zbierania wrażliwych wiadomości albo bez wyłączania osób ze względu na stan zdrowia czy poglądy. Następnie odróżnia zasadę organizacyjną dotyczącą konkretnej aktywności (np. dostępność miejsca) od twierdzenia o wartości człowieka. Trzecia osoba sprawdza, czy argument opiera się na fakcie, czy jedynie na przypuszczeniu. Nikt nie ma obowiązku ujawniać własnego wyznania, historii choroby lub doświadczenia krzywdy.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| GD13 | Na warsztacie ocenę merytoryczną uzależniono od deklaracji osobistej wiary. | Oceniać znajomość treści i argumentację, nie prywatne przekonanie; art. 2 pomaga rozpoznać problem. |
+| GD14 | Dwie osoby otrzymują ten sam tekst, ale jedna nie może go odczytać. | Sprawdzić dostępność równoważnego formatu; identyczny materiał nie gwarantuje jednakowej możliwości udziału. |
+| GD15 | Osoba zgłaszająca krzywdę ma najpierw publicznie udowodnić swoją wartość. | Oddzielić ochronę osoby od rozpoznania faktów, nie wymuszać publicznych wyznań. |
+| GD16 | Uczestnika ukarano za czyn, a ktoś uważa, że stracił wszelkie prawa. | Oddzielić odpowiedzialność od niezbywalnej godności oraz ochrony prawnej. |
+| GD17 | Autor regulaminu powołuje się na art. 7, ale nie opisuje żadnej konkretnej różnicy traktowania. | Ustalić fakty, zakres źródła i właściwe przepisy; sam cytat nie rozstrzyga sporu. |
+| GD18 | Organizator przypisuje wszystkim osobom danej narodowości jedną motywację. | Zastąpić stereotyp konkretnymi informacjami i dopuścić indywidualne stanowiska. |
+
+### Stacja D2. Sprawdzalny ślad argumentacji
+
+W modelowym zbiorze 15 reguł 11 odnosi się do określonej sytuacji, 10 zawiera wyjaśnienie celu, a 8 ma oba elementy. Dokładnie trzy mają tylko opis sytuacji, dwie tylko cel, dwie nie mają żadnego; 13/15 (86,7%) ma przynajmniej jeden element. Wniosek dotyczy jakości zapisów, a nie tego, czy wszystkie reguły są sprawiedliwe lub prawnie dopuszczalne. Uczestnik poprawia dwa niekompletne zapisy, wskazując czego jeszcze nie wiadomo. Ocena: po dwa punkty za rozróżnienie faktu i uzasadnienia, identyfikację właściwego źródła oraz proporcjonalną propozycję zmiany; dodatkowo dwa za wyraźne wskazanie granicy wniosku. Przy pracy samodzielnej porównuje odpowiedź z tabelą; nauczyciel nie żąda przykładów z życia prywatnego.
+
 ## Źródła
 
 1. Dykasteria Nauki Wiary. [Dignitas infinita 7–8](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), 2024, PL.
@@ -67,5 +88,7 @@ W dwunastu modelowych propozycjach dziewięć określa barierę, osiem podaje do
 3. [Konstytucja RP, rozdział II, art. 30](https://www.sejm.gov.pl/prawo/konst/Polski/2.htm), PL.
 
 4. [Dignitas infinita, nr 31](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL; oraz [Konwencja o prawach osób niepełnosprawnych, art. 4 ust. 3 i art. 9](https://eli.gov.pl/api/acts/DU/2012/1169/text.html), PL, odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+5. ONZ. [Powszechna Deklaracja Praw Człowieka, art. 2 i 7](https://www.un.org/en/about-us/universal-declaration-of-human-rights), EN, odczyt 28.12.2026; link do dokumentu, bez reprodukcji.
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów. Niezależna recenzja i test/import Moodle otwarte.
