@@ -42,6 +42,10 @@ Opis alternatywny: rozpoznaj zagrożenie w pierwszej kolejności; w modelu bez a
 
 Zapewnienie informacji w formie dostępnej nie jest tym samym co sprawdzenie jej zrozumienia. [NHS England, Accessible Information Standard][4] opisuje systemowe działania dotyczące osób z niepełnosprawnościami, ograniczeniami i utratą sprawności sensorycznej: rozpoznanie potrzeb, ich zapisanie, oznaczenie, właściwe przekazanie, realizację i przegląd. Zgodnie z [wytycznymi wdrożeniowymi][5] sama nazwa niepełnosprawności nie określa specyficznego rodzaju potrzebnego wsparcia. Osoba może preferować różne formy komunikacji zależnie od sytuacji; właściwa informacja o tym powinna być aktualna. Dokumenty obowiązują w określonym systemie opieki w Anglii. Nie są polskimi przepisami ani podstawą do nieograniczonego udostępniania danych. W ćwiczeniu analizujemy jedynie modelowe potrzeby komunikacyjne i odróżniamy je od diagnozy, zdolności decyzyjnej i deklarowanej zgody.
 
+## H. Ciągłość opieki w podejściu holistycznym
+
+WHO rozróżnia ciągłość informacyjną, relacyjną i zarządzania opieką. Pierwsza oznacza dostęp właściwych osób do potrzebnych, aktualnych danych, druga trwałą relację sprzyjającą zaufaniu, trzecia spójność kolejnych działań. Wymiary nie są równoważne: wspólny dokument nie gwarantuje spójnego planu; ta sama osoba prowadząca nie gwarantuje aktualności danych. [WHO: Continuity and coordination of care][6] to ramy organizacyjne, nie indywidualny protokół diagnostyczny. W modelu sprawdzamy odpowiedzialną rolę, przekaz informacji i potwierdzenie kolejnego kroku. Nie oznacza to nieograniczonego udostępniania historii zdrowia. W nagłym realnym zagrożeniu pomoc ma pierwszeństwo przed uzupełnianiem kart.
+
 ## Źródła
 
 1. WHO. [Integrated people-centred care][1], EN.
@@ -56,5 +60,8 @@ Zapewnienie informacji w formie dostępnej nie jest tym samym co sprawdzenie jej
 5. NHS England. [Implementation guidance, DAPB1605][5], EN.
 [4]: https://www.england.nhs.uk/accessible-information-standard/how-to-meet-the-standard/
 [5]: https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/
+
+6. WHO. [Continuity and coordination of care: practice brief][6], EN, s. 11 i 20.
+[6]: https://iris.who.int/bitstream/handle/10665/274628/9789241514033-eng.pdf?sequence=1
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna otwarta.

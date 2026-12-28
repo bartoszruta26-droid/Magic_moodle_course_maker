@@ -55,3 +55,16 @@ Uczestnik otrzymuje fikcyjne karty: prośba o informację tekstową, informacja 
 ## Stacja G. Kompletność i realizacja
 
 W modelowych 14 kartach 10 wskazuje konkretną potrzebę, 8 zawiera potwierdzoną realizację, 6 oba pola. Oba: 6/14 ≈ 42,9%; co najmniej jedno: 12/14 ≈ 85,7%. Dwie karty nie mają żadnego pola. Rachunek nie ocenia dostępności rzeczywistej placówki ani skuteczności opieki. Wskaż jedną sytuację, w której zapis wymaga uaktualnienia, i jedną, w której konieczne jest potwierdzenie dostarczenia informacji.
+
+## Stacja H–I. Trzy wymiary ciągłości
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| HP19 | Kolejna osoba prowadząca otrzymuje nieaktualny plan. | Zidentyfikować lukę informacyjną, datę i źródło dokumentu. |
+| HP20 | Ta sama osoba prowadzi wizyty, ale plany są sprzeczne. | Dostrzec ciągłość relacji przy braku spójności zarządzania; przekazać rozbieżność właściwej osobie. |
+| HP21 | Zmieniła się osoba odpowiedzialna, przekaz został potwierdzony. | Nie utożsamiać zmiany prowadzącego z utratą całej ciągłości. |
+| HP22 | Plan zawiera dalszy termin, ale brak odpowiedzialnej roli. | Oznaczyć lukę organizacyjną. |
+| HP23 | Osoba wyraża trudność w zrozumieniu dwóch odmiennych informacji. | Zgłosić potrzebę wyjaśnienia właściwym specjalistom, nie wybierać samodzielnie zaleceń. |
+| HP24 | W modelu stwierdzono nagłe poważne zagrożenie. | W sytuacji rzeczywistej natychmiast wezwać właściwą pomoc 112/999. |
+
+**Obliczenie.** W 16 modelowych przejściach między placówkami 12 ma aktualną informację, dziewięć potwierdzoną odpowiedzialność, siedem oba warunki. Oba: 43,75%; co najmniej jedno: 14/16=87,5%. Dwa nie spełniają żadnego. To audyt dokumentacji, nie miara wyników leczenia; brak pola nie oznacza, że działanie rzeczywiście nie nastąpiło. Wskaż, jak zweryfikować status przy zachowaniu prywatności.
