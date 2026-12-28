@@ -79,6 +79,25 @@ W fikcyjnej karcie zapisano pytanie rodziny o duchowy sens sakramentu oraz oddzi
 
 W 16 modelowych kartach 12 określa właściwe źródło, 11 granicę odpowiedzialności, osiem oba pola. Oba: 50%; co najmniej jedno: 15/16; żadnego: 1/16. To wyłącznie wskaźnik kompletności zapisów, nie ocena skutków sakramentu. Uczestnik redaguje krótką odpowiedź wspierającą i oznacza pytanie, które należy przekazać uprawnionej osobie. Modlitwy ani celebracji nie symulujemy, dotychczasowy H5P pozostaje powiązany.
 
+## 7. Pracownia D. Odpowiedni czas i rola wspólnoty
+
+KKK 1514–1515 [7] odróżnia namaszczenie chorych od wyobrażenia, że jest ono przeznaczone wyłącznie na ostatnie chwile życia. Wskazuje poważną chorobę lub starość związaną z niebezpieczeństwem śmierci, dopuszcza powtórzenie przy kolejnej ciężkiej chorobie albo pogorszeniu stanu podczas tej samej choroby i wskazuje odpowiednie okoliczności przed poważną operacją. W nr 1516 wspólnota wspiera chorego, natomiast szafarzem pozostaje kapłan. W zajęciach nie ustalamy indywidualnie, czy spełniono warunki przyjęcia sakramentu; wątpliwość wyjaśnia właściwy duszpasterz, uwzględniając sytuację i decyzję osoby. Nie dokonujemy też oceny klinicznej ciężkości choroby.
+
+### Stacja D1. Różne okoliczności, różny zakres odpowiedzi
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| NR13 | Chory chce porozmawiać z duszpasterzem przed poważną operacją. | Uszanować prośbę, oddzielić kontakt duszpasterski od decyzji medycznej. |
+| NR14 | Rodzina uważa, że namaszczenie jest możliwe tylko w ostatnich minutach życia. | Wyjaśnić zakres KKK 1514 bez określania rokowania. |
+| NR15 | Uczestnik uznaje wcześniejsze przyjęcie za nieprzekraczalną przeszkodę kolejnego sakramentu. | Wskazać rozróżnienia KKK 1515 i potrzebę właściwej konsultacji. |
+| NR16 | Osoba starsza prosi o spokojne wyjaśnienie znaczenia znaku. | Przedstawić sens bez wywoływania lęku ani deklarowania indywidualnej kwalifikacji. |
+| NR17 | Pomocnik ma zamiar samodzielnie sprawować sakrament zamiast zapewnić kontakt. | Rozdzielić posługę właściwego szafarza i pomoc organizacyjną. |
+| NR18 | Bliski oczekuje ujawnienia prywatnej rozmowy chorego z duszpasterzem. | Szanując prywatność, nie obiecywać dostępu do poufnych informacji. |
+
+### Stacja D2. Informacja i dobrowolny kontakt
+
+Uczestnik wybiera dwa przykłady i opisuje trzy pola: pytanie osoby, zweryfikowany punkt nauczania oraz granicę odpowiedzialności. Przyznajemy po dwa punkty za każde poprawne rozróżnienie. W razie rzeczywistego zagrożenia życia wezwanie pomocy medycznej nie może czekać na kontakt duszpasterski. Nie wykonujemy żadnego obrzędu i nie pytamy uczestników o ich zdrowie lub osobiste praktyki. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [KKK 1517–1519, celebracja sakramentu](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html), EN.
@@ -88,5 +107,7 @@ W 16 modelowych kartach 12 określa właściwe źródło, 11 granicę odpowiedzi
 5. [KKK 1528–1532: podsumowanie](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html), EN.
 
 6. [KKK 1520–1523, skutki celebracji sakramentu](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN; [KKK 1499–1532 w wersji ES](https://press.vatican.va/archive/catechism_sp/p2s2c2a5_sp.html), odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+7. [KKK 1514–1516 – przyjmujący i szafarz](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html), EN; [wersja ES](https://www.vatican.va/archive/catechism_sp/p2s2c2a5_sp.html), odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026; odsyłacze bez kopiowania tekstu źródłowego. Cel 2500–3500 słów. Niezależna recenzja i pilotaż/import Moodle otwarte.
