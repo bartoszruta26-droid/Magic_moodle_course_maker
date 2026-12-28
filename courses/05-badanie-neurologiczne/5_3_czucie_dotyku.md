@@ -865,21 +865,23 @@ Pacjent zgłasza zaburzenie czucia dolnej wargi po ekstrakcji zęba. Dotyk lekki
 
 ~~~mermaid
 flowchart TD
-    A["Zgłoszenie zaburzenia dotyku lub nieprawidłowy screening"] --> B["Sprawdź bezpieczeństwo, skórę, ból i komunikację"]
+    A["Zgłoszenie zaburzenia dotyku lub nieprawidłowy screening"] --> Z{"Czerwone flagi lub nagłe zagrożenie?"}
+    Z -->|Tak| K["Niezwłoczna właściwa pomoc / pilna ocena"]
+    Z -->|Nie| B["Sprawdź bezpieczeństwo, skórę, ból i komunikację"]
     B --> C["Wyjaśnij próbę i wykonaj demonstrację"]
     C --> D["Zbadaj detekcję dotyku lekkiego"]
     D --> E["Porównaj strony i obszary sąsiednie"]
     E --> F{"Czy wynik jest powtarzalny?"}
     F -->|Nie| G["Odpoczynek, korekta instrukcji i warunków"]
-    G --> D
+    G --> Z
     F -->|Tak| H["Zmapuj obszar i opisz lokalizację"]
     H --> I["Uzupełnij inne modalności, siłę i odruchy"]
     I --> J{"Czy występują czerwone flagi?"}
-    J -->|Tak| K["Pilna ocena lekarska / procedura ratunkowa"]
+    J -->|Tak| K
     J -->|Nie| L["Interpretacja lokalizacyjna i plan dalszej diagnostyki"]
 ~~~
 
-Algorytm ma charakter edukacyjny. Nie może opóźniać pilnej pomocy, jeżeli obraz kliniczny wskazuje na stan nagły.
+Algorytm ma charakter edukacyjny; rutynowe kroki mogą wykonywać wyłącznie odpowiednio przygotowane osoby w zakresie kompetencji. Czerwone flagi sprawdza się na początku i przez cały przebieg: pojawienie się zagrożenia na dowolnym etapie oznacza przerwanie rutynowej oceny i niezwłoczną właściwą pomoc. Nie wykonujemy tych prób na zajęciach z kartami modelowymi.
 
 ---
 
@@ -1012,5 +1014,28 @@ Najważniejsze zasady:
 - Materiały dydaktyczne stanowią uzupełnienie, a nie substytut aktualnych wytycznych, pełnych publikacji i lokalnych procedur.
 
 ---
+
+
+## 26. Pracownia: zgodność wyników, zakres metody i pierwszeństwo bezpieczeństwa
+
+W [NICE NG127, zalecenia dotyczące zaburzeń czucia][13] podkreślono potrzebę oceny nagłego, nawet przemijającego jednostronnego drętwienia zgodnie ze ścieżką udaru/TIA oraz niezwłocznej oceny przy szybko postępujących symetrycznych zaburzeniach czucia połączonych z osłabieniem lub zaburzeniem równowagi. Dlatego w §20 sprawdzenie sygnałów alarmowych przeniesiono przed opis rutynowych prób. W realnym nagłym zagrożeniu właściwa pomoc ma pierwszeństwo, niezależnie od kompletności mapy czucia. Nie wykonujemy badań na uczestnikach ani nie symulujemy klinicznej kwalifikacji.
+
+W badaniu Suda i wsp. [Frontiers in Neurology, 2021, tabela 3][14] oceniano konkretne narzędzia u osób z przewlekłym niedowładem po udarze. Dla kategorii wyniku SWMT kappa ważona między oceniającymi wyniosła m.in. 0,75 dla kciuka (95% CI 0,60–0,91). Nie oznacza to 75% czułości diagnostycznej ani dokładności próby wacikiem. Wynik dotyczy określonej metody, badanej populacji i warunków, a nie wszystkich możliwych prób czuciowych. 
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| TD1 | Nagły jednostronny objaw miał być badany do czasu uzyskania pełnej zgodności. | Nie opóźniać właściwej pomocy; w faktycznym zagrożeniu 112/999. |
+| TD2 | Kappa 0,75 została opisana jako czułość 75%. | Rozdzielić miary zgodności i trafności diagnostycznej. |
+| TD3 | Dane dla monofilamentu przeniesiono bez dowodu na próbę watą. | Zachować różnice narzędzia i protokołu. |
+| TD4 | Przedział ufności zastąpiono jedną liczbą bez zastrzeżeń. | Zachować informację o niepewności oszacowania. |
+| TD5 | Brak odpowiedzi osoby uznano za potwierdzony brak czucia. | Rozróżnić status odpowiedzi, komunikację i wynik właściwego badania. |
+| TD6 | Dwa opisy dotyczą innych okolic, ale zsumowano je jako powtórzenie jednej próby. | Sprawdzić metryki, nie tworzyć pozornej powtarzalności. |
+
+Po dwa punkty za kartę i cztery za rozróżnienie zgodności, trafności i granic wnioskowania. [H5P: cztery pola interpretacji czucia dotyku](h5p/05_03_cztery_pola_czucia_dotyku.h5p) zawiera klikaną infografikę, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania; tabela to alternatywa tekstowa. Pakiet content-only, recenzja neurologiczna i odtwarzanie Moodle otwarte.
+
+[13]: https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16
+[14]: https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2020.625917/full
+
+Źródła EN, odczyt 28.12.2026; odsyłacze bez reprodukcji tabel i grafik.
 
 **Koniec rozdziału 5.3. Czucie dotyku.**

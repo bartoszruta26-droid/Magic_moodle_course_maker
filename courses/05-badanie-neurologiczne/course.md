@@ -1465,3 +1465,5 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - [5.2 — H5P: cztery pola dostępności badania czucia](h5p/05_02_cztery_pola_dostepnosci_czucia.h5p) — ćwiczenie dokumentacyjne, do pilotażu.
 
 - [12.9 — H5P: cztery pola oceny nowego biomarkera](h5p/12_09_cztery_pola_biomarkera.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
+
+- [5.3 — H5P: cztery pola interpretacji czucia dotyku](h5p/05_03_cztery_pola_czucia_dotyku.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
