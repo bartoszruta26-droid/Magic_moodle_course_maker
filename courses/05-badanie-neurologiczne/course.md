@@ -1173,6 +1173,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Unikanie stereotypizacji
 
 ### 15.2. Kulturowe postrzeganie objawów neurologicznych
+[Pracownia oceny przekazu](15_2_kulturowe_postrzeganie_objawow_neurologicznych.md#29-pracownia-oceny-przekazu-deklarowane-postawy-a-zachowanie-w-czasie) · [H5P: cztery pola oceny przekazu](h5p/15_02_cztery_pola_stygmatyzacji.h5p)
 - Kulturowe modele wyjaśniania choroby
 - Przekonania dotyczące bólu i niepełnosprawności
 - Stygmatyzacja padaczki i zaburzeń psychicznych

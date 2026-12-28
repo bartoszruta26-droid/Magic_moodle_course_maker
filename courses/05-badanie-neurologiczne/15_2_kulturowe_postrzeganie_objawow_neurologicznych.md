@@ -1342,6 +1342,9 @@ Pozycje zestawiono w układzie zbliżonym do stylu Vancouver. Odnośniki prowadz
 
 ---
 
+37. Reducing public stigma toward people with epilepsy using a brief video-based intervention: Randomized controlled trial. [PubMed PMID 43106151](https://pubmed.ncbi.nlm.nih.gov/43106151/), EN, abstrakt badania pierwotnego, odczyt 28.12.2026.
+38. WHO. [IGAP implementation toolkit](https://iris.who.int/bitstream/handle/10665/377957/9789240096356-eng.pdf?sequence=1#page=130), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu, filmu lub kwestionariusza.
+
 ## 28. Materiały edukacyjne i źródła pomocnicze
 
 - WHO – padaczka, informacje dla pacjentów i personelu: https://www.who.int/news-room/fact-sheets/detail/epilepsy
@@ -1360,3 +1363,24 @@ Pozycje zestawiono w układzie zbliżonym do stylu Vancouver. Odnośniki prowadz
 Rzetelna neurologia międzykulturowa nie polega na tworzeniu katalogu „objawów typowych dla narodowości”. Polega na uważnym słuchaniu konkretnej osoby, precyzyjnym badaniu, rozpoznawaniu ryzyka i rozumieniu, jak choroba wpływa na jej życie. Szacunek dla przekonań pacjenta nie wymaga przyjmowania ich jako faktów medycznych; wymaga natomiast uczciwego dialogu, wyjaśniania dowodów i ochrony przed krzywdą.
 
 Najważniejszą praktyczną zasadą jest zachowanie równowagi: **ani redukowanie człowieka do wyniku badania, ani zastępowanie diagnostyki opowieścią o kulturze**. Dobra opieka łączy dokładność kliniczną z poszanowaniem godności, autonomii, prawdy i sprawiedliwości.
+
+## 29. Pracownia oceny przekazu: deklarowane postawy a zachowanie w czasie
+
+W badaniu randomizowanym nad publicznym piętnowaniem osób z padaczką (PMID 43106151) rekrutowano młodych dorosłych w USA w wieku 18–30 lat, a 1191 z 1260 zrekrutowanych objęto randomizacją. Porównano krótki materiał narracyjny wideo z tekstem edukacyjnym o podobnej tematyce. Bezpośrednio po edukacji autorzy odnotowali większą redukcję wyniku skali postaw w grupie wideo niż w grupie tekstu; różnicy między grupami nie utrzymano po 30 dniach [37]. Nie jest to badanie skuteczności leczenia napadów ani pomiar faktycznych zachowań społecznych w każdym otoczeniu. Nie kopiujemy użytego filmu ani skali. Rozpoznajemy, że sposób przedstawiania doświadczenia może wpływać na postawy odbiorców, ale trwałość efektu wymaga odrębnego sprawdzenia. WHO w planie IGAP i zestawie wdrożeniowym [38] wiąże przeciwdziałanie stygmatyzacji z prawami, dostępem do opieki i uczestnictwem społecznym.
+
+### Stacja A. Sześć kart bez oceniania uczestników
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| KN1 | Natychmiastową zmianę wyniku skali nazwano trwałą zmianą postaw. | Oddzielić moment po edukacji od późniejszego pomiaru. |
+| KN2 | Liczbę zrekrutowanych nazwano liczebnością randomizowaną. | Zachować odrębne etapy badania: 1260 i 1191. |
+| KN3 | Wynik skali postaw utożsamiono z obserwacją wszystkich zachowań dyskryminacyjnych. | Rozróżnić konstrukt pomiaru i rzeczywiste działania. |
+| KN4 | Wynik dotyczący młodych dorosłych w USA przedstawiono jako uniwersalny w każdej kulturze. | Uwzględnić populację i kontekst, nie klasyfikować jednostek według kraju. |
+| KN5 | Osoba odmawia publicznego opowiadania o własnej historii zdrowia. | Uszanować decyzję; wykorzystać neutralny scenariusz. |
+| KN6 | W modelu rozważania o przekonaniach opóźniają pilną pomoc przy bezpośrednim zagrożeniu. | Przy faktycznym zagrożeniu natychmiast wezwać 112/999. |
+
+### Stacja B. Metryka dowodu
+
+1191/1260 ≈ 94,5% zrekrutowanych objęto randomizacją. Nie jest to odsetek osób, których postawa się poprawiła. Uczestnik wskazuje populację, miarę, czas i granicę wniosku. Nie ocenia realnych osób, nie zbiera danych ani nie prowadzi interwencji.
+
+[H5P cztery pola oceny przekazu](h5p/15_02_cztery_pola_stygmatyzacji.h5p): klikalne pola, cztery wybierane etapy, krótka animacja i trzy pytania. Alternatywa: populacja → rodzaj miary → czas → ograniczenie. Renderowanie i import otwarte.
