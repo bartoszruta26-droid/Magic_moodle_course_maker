@@ -142,7 +142,7 @@ W pierwszej wymyślonej karcie osoba opisuje trudność otwarcia pojemnika, lecz
 Po dwa punkty za każdą kartę, cztery za neutralny zapis celów funkcjonalnych bez rozpoznawania przyczyny. Zachowano dotychczasowe H5P; tekstowe stacje są dostępnym uzupełnieniem.
 
 [7]: https://ard.bmj.com/content/78/1/16
-[8]: https://www.nice.org.uk/guidance/ng226/resources/osteoarthritis-in-over-16s-diagnosis-and-management%20pdf-66143839026373#page=6
+[8]: https://www.nice.org.uk/guidance/ng226/resources/visual-summary-on-the-management-of-osteoarthritis-pdf-11251842157#page=1
 
 ## 8. Pomiar siły chwytu a funkcjonowanie ręki
 
@@ -168,6 +168,38 @@ W modelowym raporcie uczestnik podaje rodzaj miary, jej metrykę, wynik źródł
 [9]: https://wwwn.cdc.gov/nchs/data/nhanes/public/2013/manuals/Muscle_Strength_2013.pdf#page=23
 [10]: https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary
 
+## 9. Lokalizacja stawu a kryteria klasyfikacyjne RZS
+
+Wspólne kryteria klasyfikacyjne ACR/EULAR 2010 [11] mają określony cel i warunki zastosowania. Obejmują osoby, u których odpowiedni klinicysta potwierdził zapalenie błony maziowej co najmniej jednego stawu, a inna choroba nie wyjaśnia tego lepiej. Dokument operuje grupami stawów określonymi dla tej klasyfikacji: np. odróżnia stawy śródręczno-paliczkowe, międzypaliczkowe bliższe i nadgarstki od stawów międzypaliczkowych dalszych i CMC-1, których nie uwzględnia w zwykłej ocenie zajęcia stawów według tych kryteriów. Nie jest to ogólna definicja anatomiczna małego stawu ani twierdzenie, że pominięte stawy nie mogą chorować. Dla praktycznego wywiadu i opisu liczy się pełna lokalizacja zgłaszanych zmian, a nie tylko elementy wybranej klasyfikacji.
+
+[NICE NG100][3] podkreśla potrzebę właściwej pilnej oceny przy podejrzeniu utrzymującego się zapalenia błony maziowej m.in. małych stawów dłoni lub stóp, nawet przy prawidłowych parametrach ostrej fazy lub ujemnej serologii. Nie należy czekać na uzupełnienie modelowej punktacji, jeśli rzeczywisty przypadek wymaga pilnej oceny. Na zajęciach nie wykonujemy badania stawów, nie obliczamy punktów klasyfikacji dla osób ani nie przypisujemy rozpoznań. Dokumentacja klasyfikacyjna i diagnoza kliniczna nie są równoważne.
+
+### Stacja K. Trzy warstwy opisu lokalizacji
+
+Pierwsza fikcyjna karta wymienia nadgarstek, druga staw bliższy palca wskazującego, trzecia podstawę kciuka. Uczestnik odróżnia region anatomiczny, stronę i nazwę stawu. W drugiej rundzie odczytuje kartę z informacją o zastosowanym systemie klasyfikacji. Nie pomija żadnego opisu tylko dlatego, że dana struktura nie jest elementem określonego systemu. W trzeciej rundzie w raporcie brakuje potwierdzonego ustalenia klinicznego. Należy zaznaczyć, że sama relacja o bólu i jego lokalizacji nie potwierdza zapalenia błony maziowej. Nie próbujemy uzupełniać braków badaniem uczestników.
+
+| Pole | Modelowy zakres zapisu |
+|---|---|
+| Anatomia | Staw, okolica, strona, bez domyślania się nieustalonego miejsca |
+| Relacja | Zgłaszana dolegliwość i wpływ na funkcję |
+| Ocena profesjonalna | Źródło ustalenia klinicznego, jeśli jest dostępne |
+| Klasyfikacja | Nazwa, wersja, zakres i warunki zastosowania |
+
+### Stacja L. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| DN31 | Wszystkie małe stawy anatomiczne włączono do jednego systemu klasyfikacji. | Sprawdzić definicję dla konkretnego narzędzia, nie uogólniać jej. |
+| DN32 | CMC-1 i staw międzypaliczkowy kciuka potraktowano zamiennie. | Zachować odrębne oznaczenia anatomiczne. |
+| DN33 | Zgłoszony ból opisano jako potwierdzone zapalenie błony maziowej. | Oddzielić relację od profesjonalnego ustalenia. |
+| DN34 | Pominięto dolegliwość stawu nieujętego w klasyfikacji. | Przywrócić pełny opis, nie traktować klasyfikacji jako wykazu wszystkich potrzeb. |
+| DN35 | Niepełne kryteria uznano za dowód braku RZS. | Wskazać ograniczenie, potrzebę właściwej oceny. |
+| DN36 | W modelu odroczono wymagany pilny kontakt, oczekując na komplet danych. | Wskazać pierwszeństwo właściwej oceny; nie opóźniać pomocy. |
+
+Na koniec sporządź dwa krótkie zapisy: jeden o anatomicznym obszarze zgłoszenia i drugi o przydatności oraz ograniczeniu dokumentu klasyfikacyjnego. Po dwa punkty za kartę i cztery za precyzję danych oraz rozróżnienie klasyfikacji od rozpoznania. Uczestnik nie nadaje kategorii rzeczywistym osobom. Istniejący H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
+
+[11]: https://rheumatology.org/api/asset/blt88256f51d5771046#page=1
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 8.2 Bones of the Upper Limb](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb), EN; ilustracje u wydawcy, CC BY-NC-SA 4.0 według przedmowy, odsyłacz bez reprodukcji.
@@ -184,5 +216,7 @@ W modelowym raporcie uczestnik podaje rodzaj miary, jej metrykę, wynik źródł
 
 9. CDC/NCHS. [NHANES Muscle Strength Procedures Manual, 2013][9], EN; przykład metadanych badania populacyjnego, nie instrukcja ćwiczeń.
 10. FDA. [Patient-Focused Drug Development Glossary][10], EN: COA, PRO, ClinRO, ObsRO, PerfO.
+
+11. Aletaha D i wsp. [2010 ACR/EULAR classification criteria for rheumatoid arthritis][11], EN, odsyłacz do dokumentu ACR, bez reprodukcji tabeli punktowej.
 
 Odczyt 28.12.2026. Recenzja, dalsze pogłębienie i Moodle otwarte.
