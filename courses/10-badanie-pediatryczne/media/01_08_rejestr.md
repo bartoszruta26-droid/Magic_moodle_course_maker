@@ -5,3 +5,5 @@
 - [WHO 2018](https://www.who.int/publications/i/item/9789241565554), [Konwencja o prawach dziecka](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=4), EN; odsyłacze, nie pobierano i nie reprodukowano dokumentów ani obrazów.
 
 Odczyt 28.12.2026.
+
+- [NICE NG204, 1.2.11–1.2.15](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=15), EN, odczyt 28.12.2026, alternatywy komunikacyjne i zmienna gotowość do rozmowy (stacje D1–D2); odsyłacz bez reprodukcji.

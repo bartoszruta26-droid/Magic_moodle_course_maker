@@ -67,10 +67,33 @@ W 16 modelowych kartach 12 wskazuje preferencję dziecka, 10 preferencję opieku
 
 [H5P: cztery pola komunikacji](h5p/01_08_cztery_pola_komunikacji.h5p) — autorska klikalna plansza, cztery etapy, GIF 3,2 s bez zapętlenia i trzy decyzje z merytoryczną informacją zwrotną. Wspólny ponumerowany schemat graficzny, opisy właściwe dla tematu; alternatywa tekstowa: tabela. Pakiet content-only, renderowanie i import otwarte.
 
+## 1.8.4. Pracownia D. Zmienna gotowość do rozmowy
+
+NICE NG204, 1.2.11–1.2.15 [4], zwraca uwagę na potrzebę poszukiwania innego sposobu porozumiewania się, gdy zwykły kontakt jest trudny. W modelu może pomóc spokojniejsze miejsce, inny moment lub odpowiednia osoba wspierająca, przy zachowaniu zasad bezpieczeństwa i poufności. Dziecko może mieć różną gotowość do rozmowy w różnych chwilach. Niewerbalne zachowanie jest źródłem informacji, lecz nie wolno interpretować go bez uwzględnienia kontekstu i wiedzy o typowym sposobie funkcjonowania dziecka. W sytuacji nagłej nie odkładamy właściwej pomocy dla celów edukacyjnych; kompetentny zespół uwzględnia potrzebę komunikacji, gdy tylko jest to możliwe.
+
+### Stacja D1. Warunki rozmowy i granice wiedzy
+
+Zapisz na karcie odrębnie: zgłoszoną preferencję, warunki kontaktu, obserwację opisaną w fikcyjnym materiale oraz niewiadomą wymagającą właściwej oceny. Nie próbujemy ustalać znaczenia rzeczywistych zachowań dziecka i nie wymuszamy odpowiedzi.
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| KD7 | W hałaśliwym miejscu dziecko nie odpowiada na pytania organizacyjne. | Rozpoznać możliwą barierę; nie utożsamiać milczenia z odmową opieki. |
+| KD8 | Dziecko wybrało krótką notatkę, ale w kolejnym modelowym spotkaniu woli inny format. | Zachować aktualną preferencję zamiast sztywnego przywiązania do pierwszej karty. |
+| KD9 | Opiekun podaje typowe zachowanie dziecka, a opis dzisiejszy jest odmienny. | Oddzielić oba opisy i skierować potrzebę wyjaśnienia do właściwego personelu. |
+| KD10 | Dziecko nie chce ujawniać prywatnych spraw grupie. | Zachować prywatność; w zadaniu posłużyć się neutralną kartą. |
+| KD11 | Jedno zachowanie niewerbalne nazwano pewnym dowodem konkretnej diagnozy. | Nie zastępować oceny klinicznej interpretacją pojedynczego sygnału. |
+| KD12 | W modelu występuje bezpośrednie zagrożenie życia, a preferowany format nie został ustalony. | Natychmiast wezwać właściwą pomoc przy faktycznym zagrożeniu; nie czekać na formularz. |
+
+### Stacja D2. Sprawdzenie zapisu
+
+W 18 fikcyjnych materiałach 13 opisuje warunki kontaktu, 12 aktualną preferencję, dziewięć oba pola. Oba: 50%; tylko warunki: 4; tylko preferencja: 3; brak obu: 2. Jest to wskaźnik dokumentacji, nie ocena dziecka. Uczestnik poprawia dwa zapisy i proponuje alternatywę komunikacyjną w granicach roli. Ocena (8 pkt): jawna preferencja, kontekst, granice interpretacji i bezpieczeństwo po dwa punkty. H5P pozostaje powiązany; żadnych rzeczywistych wywiadów ani badań.
+
 ## Źródła
 
 1. ONZ. [Convention on the Rights of the Child](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=4), EN, art. 12–13, 16.
 2. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities](https://www.who.int/publications/i/item/9789241565554), EN, 11.04.2018.
 3. NICE. [Babies, children and young people's experience of healthcare, NG204](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN, część 1.2, w tym 1.2.6–1.2.10; [wizualne podsumowanie wydawcy](https://www.nice.org.uk/guidance/ng204/resources/visual-summary-pdf-9204587245), EN, odsyłacz, nie reprodukowano grafiki.
+
+4. NICE. [NG204, 1.2.11–1.2.15, s. 15](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=15), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 Źródła odczytano 28.12.2026. Cel 2500–3500 słów, niezależna recenzja kliniczna i pedagogiczna oraz test Moodle pozostają otwarte.
