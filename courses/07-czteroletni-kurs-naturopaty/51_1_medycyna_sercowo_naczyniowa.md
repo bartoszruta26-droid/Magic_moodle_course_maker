@@ -113,6 +113,29 @@ Słuchacz losuje jeden z sześciu scenariuszy, przygotowuje krótką kartę kont
 
 Próg dydaktyczny 16/20. Zaniechanie wezwania pomocy przy ewidentnym zagrożeniu, samodzielna zmiana leków lub wymuszenie wysiłku oznaczają konieczność powtórzenia stacji niezależnie od oceny. Zaliczanie odbywa się na scenariuszu, nie na osobie chorej.
 
+## 7. Pracownia D. Przejście między miejscami opieki, a odpowiedzialność za informację
+
+WHO w raporcie *Medication safety in transitions of care* [6] opisuje zagrożenia związane z rozbieżnościami wykazów leków w momentach zmiany miejsca albo zespołu opieki. Współpraca z osobą leczoną oraz odpowiedzialnym personelem pomaga ujawnić problemy komunikacyjne. Zbieranie dostępnych informacji, fachowe uzgadnianie aktualnej listy leków i przekazanie uzgodnionego planu to odrębne zadania. Nie należy utożsamiać stanu wiedzy pacjenta z poprawnością wcześniejszej dokumentacji, a aktualizacji wpisu z faktycznym wdrożeniem leczenia. W NICE NG27 [7], szczególnie w części 1.5, opisano organizację wypisu osób dorosłych potrzebujących wsparcia społecznego, w tym znaczenie kontaktu po wypisie oraz współpracy zespołów. To źródło odnoszące się do określonej populacji i brytyjskiego kontekstu opieki, nie uniwersalny standard prawny dla wszystkich gabinetów w Polsce.
+
+### Stacja D1. Trzy daty
+
+Fikcyjna karta zawiera datę uzgodnienia planu przez właściwy zespół, datę przekazania dokumentu i datę potwierdzonego kontaktu po wypisie. Oddziel te daty. Nie opisuj planowanej wizyty jako odbytej ani otrzymania dokumentu przez jedną osobę jako potwierdzenia jego zrozumienia przez wszystkich odbiorców. Nie przetwarzamy realnych danych, nie kontaktujemy się z placówkami, nie modyfikujemy leczenia i nie wyznaczamy dawki lub aktywności.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| CK1 | Wykaz z poprzedniego pobytu nazwano aktualnym planem wypisowym. | Zachować odrębne daty i zakres dokumentów. |
+| CK2 | W modelu istnieje pytanie o zalecenie, nie wiadomo kto odpowiada. | Wskazać potrzebę ustalenia odpowiedzialnego zespołu. |
+| CK3 | Propozycję terminu uznano za potwierdzenie wizyty. | Zachować odrębny status. |
+| CK4 | Przekaz informacji bliskiemu uznano za automatyczne uprawnienie do wszystkich danych. | Rozróżnić zakres wsparcia i prywatności. |
+| CK5 | Brak odpowiedzi osoby zapisano jako odmowę kontynuacji opieki. | Nie przypisywać zamiaru, oznaczyć brak potwierdzenia. |
+| CK6 | W scenariuszu następuje ciężkie nagłe pogorszenie przed planowym kontaktem. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+### Stacja D2. Sprawdzalny plan
+
+W 16 modelowych kartach 12 określa odpowiedzialny zespół, 11 termin kontaktu, osiem oba. Oba: 50%; co najmniej jedno: 15/16; żadnego: 1/16. To kompletność materiału, nie efekt zdrowotny. Zapisz w dwóch kartach brakujące informacje i neutralne pytanie organizacyjne. Po dwa punkty za kartę i cztery za rachunek z ograniczeniami. Nie stosujemy rzeczywistych dokumentów ani pacjentów.
+
+[H5P: cztery pola ciągłości opieki](h5p/51_01_cztery_pola_ciaglosci_opieki.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Pakiet content-only, renderowanie i Moodle otwarte.
+
 ## Bibliografia
 
 1. World Health Organization. Cardiovascular diseases (CVDs) [Internet]. 2025 [dostęp 23.12.2026]. https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-%28cvds%29
@@ -120,5 +143,8 @@ Próg dydaktyczny 16/20. Zaniechanie wezwania pomocy przy ewidentnym zagrożeniu
 3. Pacjent.gov.pl. Kiedy wezwać karetkę [Internet]. [dostęp 23.12.2026]. https://pacjent.gov.pl/kiedy-wezwac-karetke
 4. Pacjent.gov.pl. Udar? Reaguj szybko [Internet]. [dostęp 23.12.2026]. https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko
 5. Pacjent.gov.pl. Choroba niedokrwienna serca (choroba wieńcowa) [Internet]. [dostęp 23.12.2026]. https://pacjent.gov.pl/aktualnosc/choroba-niedokrwienna-serca-choroba-wiencowa
+
+6. World Health Organization. [Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9). Geneva: WHO; 2019. EN; odsyłacz bez reprodukcji dokumentu, dostęp 28.12.2026.
+7. NICE. [Transition between inpatient hospital settings and community or care home settings for adults with social care needs, NG27, 1.5](https://www.nice.org.uk/guidance/ng27/resources/transition-between-inpatient-hospital-settings-and-community-or-care-home-settings-for-adults-with-social-care-needs-pdf-1837336935877#page=13), EN. Odczyt 28.12.2026, odsyłacz bez reprodukcji.
 
 Przed publikacją wymagana recenzja kardiologiczna i dydaktyczna oraz próbny import do Moodle. Rozdział stanowi wprowadzenie praktyczne do modułu 51, nie cały program medycyny sercowo-naczyniowej.
