@@ -1134,3 +1134,21 @@ W części dotyczącej niepłodności warto podkreślić, że pacjent nie powini
 W części dotyczącej androgenów egzogennych należy zapewnić bezpieczną, nieoceniającą atmosferę. Pacjent może obawiać się ujawnienia stosowania substancji anabolicznych. Celem wywiadu jest ustalenie ekspozycji i ograniczenie szkód, a nie moralna ocena.
 
 Wszystkie przykłady są dydaktyczne i nie stanowią zaleceń terapeutycznych dla konkretnego pacjenta. W razie rozbieżności pomiędzy materiałem a aktualnymi wytycznymi należy stosować aktualne, właściwe dla danej populacji zalecenia oraz lokalne procedury.
+
+
+## 27. Pracownia metryki oznaczenia: harmonizacja a przedział referencyjny
+
+> Materiał do niezależnego przeglądu endokrynologicznego i laboratoryjnego. Wyłącznie lektura danych zagregowanych oraz fikcyjne opisy. Nie wykonujemy badań, nie pobieramy próbek, nie interpretujemy osobistych wyników, nie proponujemy suplementacji lub leczenia androgenami.
+
+Travison i współautorzy (2017) porównali cztery kohorty z USA i Europy, obejmujące 9054 mężczyzn. W każdej kohorcie zastosowano metodę odniesienia CDC na podzbiorze 100 uczestników, co pozwoliło opracować harmonizację wyników. Autorzy wskazali, że część różnic między kohortami wiązała się z metodami analitycznymi. Opublikowane granice referencyjne określono dla wybranej populacji w wieku 19–39 lat z uwzględnieniem kryteriów zdrowotnych. Wynik badania nie stanowi uniwersalnej granicy decyzji terapeutycznej i nie uzasadnia przeniesienia zakresu do każdej metody lub populacji. [Publikacja pierwotna](https://pubmed.ncbi.nlm.nih.gov/28324103/), J Clin Endocrinol Metab. 2017;102:1161–1173, doi:10.1210/jc.2016-2935, EN. Stanowisko Society for Endocrinology i ACB 2023 [PMID 37393195](https://pubmed.ncbi.nlm.nih.gov/37393195/) podkreśla różnice pomiędzy metodami i zakresami laboratoriów.
+
+| Karta | Materiał źródłowy lub modelowy | Klucz |
+|---|---|---|
+| TT1 | Cztery grupy po 100 osób. | 400 w podzbiorze; nie wszystkie 9054. |
+| TT2 | 400/9054. | Około 4,4%, udział liczebności podzbioru, nie odsetek zaburzeń. |
+| TT3 | Dwa raporty mają inne metody. | Oznaczyć ograniczenie porównania. |
+| TT4 | Przedział jednej populacji uznano za powszechny próg leczenia. | Rozdzielić opis referencyjny i decyzję specjalistyczną. |
+| TT5 | Brak informacji o kalibracji nazwano jej potwierdzeniem. | Zachować niewiadomą. |
+| TT6 | Wartość grupową uznano za osobistą prognozę. | Ograniczyć zakres wniosku do danych publikacji. |
+
+[H5P: cztery pola metryki testosteronu](h5p/06_08_cztery_pola_opisu_testosteronu.h5p) — numerowana klikalna plansza, cztery wybierane etapy, animacja 3,2 s i trzy decyzje z indywidualnym feedbackiem; współdzielony autorski szablon. Alternatywa tekstowa: metoda, kalibracja, populacja, granica wnioskowania. Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów. Renderowanie i import Moodle otwarte.

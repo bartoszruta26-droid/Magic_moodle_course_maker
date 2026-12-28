@@ -922,6 +922,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Niepłodność o podłożu endokrynologicznym
 
 ### 6.8. Diagnostyka różnicowa zaburzeń hormonalnych u mężczyzn
+- [Rozdział i pracownia](6_8_diagnostyka_roznicowa_zaburzen_hormonalnych_u_mezczyzn.md) · [H5P do pilotażu](h5p/06_08_cztery_pola_opisu_testosteronu.h5p)
 - Hipogonadyzm pierwotny i wtórny
 - Obniżony testosteron: przyczyny organiczne, czynnościowe i polekowe
 - Ginekomastia fizjologiczna, patologiczna i polekowa
