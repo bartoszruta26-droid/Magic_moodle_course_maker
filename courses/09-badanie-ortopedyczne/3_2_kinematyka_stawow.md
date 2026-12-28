@@ -157,6 +157,50 @@ Porównaj również model z dwiema próbkami 10° i 190°. Najkrótsze podpisane
 
 Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie niejednoznaczności. Prowadzący sprawdza poprawność przyrostów oraz wyraźne oznaczenie warunków, a nie tylko zgodność wyniku liczbowego. Wszystkie dane są syntetyczne. Dotychczasowy H5P pozostaje powiązany.
 
+## 8. Pracownia G. Kolejność obrotów i układ odniesienia w przestrzeni
+
+Obrót w przestrzeni trójwymiarowej nie jest zwykłym dodawaniem liczb niezależnych od kolejności. Składanie dwóch obrotów wokół różnych osi może prowadzić do różnych orientacji końcowych w zależności od kolejności. Wynika to z własności mnożenia macierzy, które ogólnie nie jest przemienne [8]. W opisie kinematyki stawu trzeba ustalić konwencję układu odniesienia, rodzaj osi (stała albo związana z obracającym się segmentem) oraz kolejność przekształceń. Zalecenia ISB [4] pokazują znaczenie precyzyjnego definiowania układów odniesienia dla konkretnych stawów. Poniższe obliczenia są jednak wyłącznie ilustracją matematyczną, nie implementacją standardu klinicznego.
+
+### Stacja G1. Dwie operacje na formalnym wektorze
+
+Przyjmij prawoskrętny układ kartezjański i wektor kolumnowy e = (1, 0, 0). Dwie operacje oznaczają aktywne obroty o dodatnie 90° wokół *stałych* osi z oraz x. W zapisie macierzowym:
+
+```text
+Rz = [ 0 -1  0 ]     Rx = [ 1  0  0 ]
+     [ 1  0  0 ]          [ 0  0 -1 ]
+     [ 0  0  1 ]          [ 0  1  0 ]
+```
+
+W kolejności A najpierw stosujemy Rz, więc otrzymujemy (0, 1, 0), następnie Rx daje (0, 0, 1). W kolejności B najpierw Rx pozostawia (1, 0, 0) bez zmiany, następnie Rz daje (0, 1, 0). Dwie operacje o tej samej wartości kąta, lecz innej kolejności doprowadzają do różnych kierunków końcowych. W zapisie iloczynu macierzy działającego na wektor kolumnowy najpierw działa przekształcenie położone bezpośrednio przy wektorze: dla A zapis to Rx·Rz·e, dla B Rz·Rx·e.
+
+~~~mermaid
+flowchart TD
+ E["e = (1, 0, 0)"]
+ E --> A["A: najpierw Rz"]
+ E --> B["B: najpierw Rx"]
+ A --> A1["(0, 1, 0)"]
+ B --> B1["(1, 0, 0)"]
+ A1 --> A2["Rx: (0, 0, 1)"]
+ B1 --> B2["Rz: (0, 1, 0)"]
+~~~
+
+Opis alternatywny: z tej samej orientacji początkowej przy pierwszej kolejności model uzyskuje kierunek osi z, przy drugiej kierunek osi y. Oba wektory pozostają jednostkowe; macierze nie opisują przyczyny ruchu, siły ani obciążenia stawu.
+
+### Stacja G2. Sześć kart decyzyjnych z rozwiązaniami
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| K31 | Dwa obroty wokół różnych osi zamieniono miejscami, zakładając ten sam wynik. | Sprawdź iloczyny macierzy i kolejność operacji. |
+| K32 | W przykładzie A końcowa orientacja została opisana jako (0, 1, 0). | Zastosuj jeszcze Rx: wynik to (0, 0, 1). |
+| K33 | Oś stała została bez oznaczenia zastąpiona osią obracającego się segmentu. | Rozpoznaj zmianę modelu, nie porównuj bezpośrednio. |
+| K34 | Raport A używa wektorów kolumnowych, raport B innej konwencji, brak metryki. | Ustal sposób zapisu przed przekształceniem i porównaniem. |
+| K35 | Jednostkowy wektor nazwano dowodem stałego klinicznego zakresu ruchu. | Długość formalnego wektora nie jest pomiarem klinicznym. |
+| K36 | Brak kolejności obrotów uzupełniono domysłem. | Zapisz brak i zachowaj ograniczenie porównania. |
+
+### Stacja G3. Kontrola rozwiązania
+
+Wykonaj niezależnie oba iloczyny dla e. Sprawdź, czy długość wektora wynosi w obu przypadkach 1 oraz czy iloczyn skalarny wektorów końcowych jest równy zero. Tak: (0, 0, 1)·(0, 1, 0) = 0, zatem kierunki są prostopadłe. Nie wynika z tego porównanie zakresów ruchu stawu ani tolerancja ruchu przez osobę. Oceniający przyznaje dwa punkty za kartę i cztery za sprawdzenie wyników oraz określenie konwencji. Nie wykonujemy ruchów na uczestnikach, pomiarów, rejestracji obrazu ani prób klinicznych. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. OpenStax. Anatomy and Physiology 2e. [9.5 Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements), EN, odsyłacz do ilustracji wydawcy.
@@ -170,5 +214,7 @@ Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie niejednoznaczno
 
 6. OpenStax. [Algebra and Trigonometry 2e, §7.1 Angles](https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-1-angles), EN; matematyczne znaczenie pełnego obrotu i kątów współkońcowych.
 7. NumPy. [Dokumentacja funkcji unwrap](https://numpy.org/doc/stable/reference/generated/numpy.unwrap.html?highlight=integer), EN; przykład opisu okresu i założeń przekształcenia. Oba źródła odczytano 28.12.2026; odsyłacze bez reprodukcji dokumentów, własne rachunki.
+
+8. OpenStax. [Algebra and Trigonometry 2e, §11.5 Matrices and Matrix Operations](https://openstax.org/books/algebra-and-trigonometry-2e/pages/11-5-matrices-and-matrix-operations), EN; matematyczne podstawy mnożenia macierzy, odczyt 28.12.2026. Autorski przykład i diagram, bez reprodukcji dokumentu.
 
 Odczyt 28.12.2026. Nie reprodukowano grafik źródłowych. Cel rozbudowy 2500–3500 słów, niezależna recenzja i test Moodle otwarte.
