@@ -170,6 +170,28 @@ Trzy fikcyjne karty obejmują historię choroby nowotworowej, starszy opis ukła
 
 Po dwa punkty za kartę i cztery za uzasadnienie granicy między czynnikiem ryzyka a rozpoznaniem. Dotychczasowy H5P pozostaje powiązany; tabela to dostępne uzupełnienie tekstowe.
 
+## 11. Pracownia H. Płyn w jamie opłucnej a przyczyna narastającej duszności
+
+[NCI PDQ][15] odróżnia dolegliwość duszności od jej możliwych przyczyn, w tym płynu w jamie opłucnej lub osierdziu. U osoby z chorobą nowotworową mogą jednocześnie występować przyczyny nienowotworowe. [British Thoracic Society, wytyczna 2023][16] wskazuje, że obraz jednostronnego wysięku należy interpretować wraz z dostępnymi danymi klinicznymi i właściwą charakterystyką płynu; ujemny wynik TK nie wyklucza złośliwej choroby opłucnej. W fikcyjnym modelu rozróżniamy stwierdzenie płynu, ustaloną przyczynę i aktualny stan osoby. Nie wykorzystujemy obrazu jako gwarancji stabilności, nie określamy sposobu pobrania płynu ani nie planujemy zabiegów. Ciężkie nagłe pogorszenie wymaga natychmiastowej pomocy.
+
+### Stacja H1. Trzy daty
+
+Kursant otrzymuje modelowe opisy: starszego obrazowania, wcześniejszej konsultacji i dzisiejszego zgłoszenia. Zapisuje trzy daty, źródła i ograniczenia. Zachowuje możliwość współistnienia odmiennych przyczyn. Nie interpretuje rzeczywistych zdjęć ani nie wykonuje badania na osobie.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ON31 | W raporcie stwierdzono płyn opłucnowy bez podania etiologii. | Nie zastępować opisu potwierdzeniem choroby nowotworowej opłucnej. |
+| ON32 | Obecność płynu osierdziowego przepisano jako płyn w jamie opłucnej. | Odróżnić struktury i zweryfikować źródło. |
+| ON33 | Ujemny opis TK uznano za wykluczenie każdej choroby opłucnej. | Uwzględnić zakres badania i ograniczenia wytycznej. |
+| ON34 | Najnowsze pogorszenie opisano przywołując wyłącznie stary wynik. | Zachować chronologię, przekazać aktualne objawy. |
+| ON35 | Obserwacja objawu ma posłużyć podjęciu samodzielnego zabiegu. | Nie wykonywać; decyzję pozostawić uprawnionemu zespołowi. |
+| ON36 | Karta zawiera ciężką nagłą duszność i utratę przytomności. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za wskazanie ograniczeń. Dotychczasowy H5P pozostaje powiązany.
+
+[15]: https://www.cancer.gov/about-cancer/treatment/side-effects/cardiopulmonary-pdq
+[16]: https://thorax.bmj.com/content/78/Suppl_3/s1
+
 ## Zaliczenie
 
 Pięć obszarów oceny (0–4): identyfikacja alarmu, różnicowanie hipotez, komunikacja, dokumentacja i granice kompetencji. Próg 16/20 z obowiązkowym rozpoznaniem przypadków B, C, D i F jako nagłych zagrożeń. Opóźnianie pomocy lub proponowanie interwencji bez kompetencji wymaga powtórzenia symulacji.
@@ -196,6 +218,9 @@ Pięć obszarów oceny (0–4): identyfikacja alarmu, różnicowanie hipotez, ko
 14. NICE. [NG158 Venous thromboembolic diseases, §1.1.15–1.1.17][14], EN.
 [13]: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/pulmonary-embolism
 [14]: https://www.nice.org.uk/guidance/ng158/chapter/Recommendations
+
+15. NCI. [Cardiopulmonary Syndromes (PDQ), patient version][15], EN.
+16. BTS. [Guideline for pleural disease][16]. Thorax 2023;78(Suppl 3):s1–s42, EN. Odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026.
 
