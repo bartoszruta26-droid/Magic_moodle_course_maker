@@ -96,6 +96,25 @@ Na fikcyjnej planszy A zaznaczono obszar za łokciem, na B umieszczono opis „w
 W 12 fikcyjnych zapisach obrzęku dziewięć ma określoną okolicę, siedem określone źródło, sześć oba pola. Oba: 6/12 = 50%; co najmniej jedno: 10/12 ≈ 83,3%. Tylko dwa rekordy nie mają żadnego z tych pól. Nie obliczamy prawdopodobieństwa zakażenia z tej tabeli. Wyniki opisują kompletność dokumentacji. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem, kto odpowiada za profesjonalną interpretację. Zachowana interaktywna mapa H5P ma również dostępny wariant tekstowy.
 
 
+## 7. Stacja F. Objawy w dłoni i lokalizacja zaburzenia nerwowego
+
+Okolica łokcia stanowi również miejsce przebiegu nerwów obwodowych. Zgłaszane czucie zmienione w dłoni nie określa samoistnie miejsca ani przyczyny zaburzenia. Ból stawu, dolegliwość tkanek okołostawowych i trudność wynikająca z zaburzeń nerwowych to odrębne kategorie opisu; mogą się na siebie nakładać. [Wytyczna AANEM dotycząca ultrasonografii w neuropatii nerwu łokciowego][6] wskazuje, że specjalistyczna ocena USG może wnosić informacje o lokalizacji i budowie nerwu w uzupełnieniu oceny klinicznej i elektrodiagnostycznej. Autorzy nie uznają dostępnych dowodów za wystarczające do zastąpienia obu tych źródeł samym USG. Nie wyznaczamy progu pomiaru ani nie rozstrzygamy rozpoznania na podstawie pojedynczej cechy.
+
+### Stacja F1. Lokalizacja zgłoszenia i lokalizacja wniosku
+
+Rozdaj trzy karty syntetyczne: zapis osoby o dolegliwości dłoni, odrębny opis bólu łokcia oraz fikcyjny raport badania specjalistycznego dotyczący nerwu. Uczestnik podkreśla innym kolorem (lub osobnym symbolem tekstowym) miejsce objawu, anatomiczny zakres badania i wniosek autora raportu. Przy każdym podaje datę oraz stronę. Nie stosuje prób prowokacyjnych, ucisku nerwu, pomiarów czucia, testów siły ani urządzeń. Brak danych o obszarze nie uprawnia do nadania etykiety neuropatii lub zapalenia stawu.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| Ł19 | Zgłoszenie mrowienia dłoni zapisano jako dowód ucisku w łokciu. | Rozdzielić miejsce objawu od nieustalonego miejsca zaburzenia. |
+| Ł20 | Zapis bólu łokcia i zapis zmienionego czucia mają różne daty. | Zachować chronologię; nie utożsamiać epizodów. |
+| Ł21 | Raport USG wskazuje cechę anatomiczną, brak innych danych. | Nie zastępować całej oceny pojedynczym raportem. |
+| Ł22 | W raporcie funkcji nerwu opisano inny zakres niż w badaniu obrazowym. | Zachować różnice zakresu i potrzebę profesjonalnej interpretacji. |
+| Ł23 | Osoba zgłasza narastającą trudność w codziennej czynności. | Odnotować dynamikę i wpływ na funkcję; przekazać do właściwej oceny. |
+| Ł24 | Model przedstawia nagłe ciężkie pogorszenie i zaburzenia świadomości. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za właściwy opis zakresu, źródła oraz jego ograniczenia. Trafna odpowiedź nie wymaga wskazania choroby, lecz rzetelnego przekazania informacji zespołowi. Dotychczasowy H5P zachowano.
+
 ## Źródła
 
 1. OpenStax. [Anatomy of Selected Synovial Joints, §9.6][1], EN, odsyłacz do ilustracji wydawcy.
@@ -111,5 +130,8 @@ W 12 fikcyjnych zapisach obrzęku dziewięć ma określoną okolicę, siedem okr
 5. ACR. [Suspected Osteomyelitis, Septic Arthritis, or Soft Tissue Infection][5], EN.
 [4]: https://mskdorset.nhs.uk/elbow-pain/elbow-pain-olecranon-bursitis/
 [5]: https://acsearch.acr.org/docs/3094201/Narrative/
+
+6. AANEM. [Evidence-based guideline: Neuromuscular ultrasound for the diagnosis of ulnar neuropathy at the elbow][6], wnioski, EN.
+[6]: https://www.aanem.org/docs/default-source/documents/practice/evidence-based-guideline-nm-us-diagnosis-ulnar-neuropathy-elbow.pdf#page=5
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna otwarta.
