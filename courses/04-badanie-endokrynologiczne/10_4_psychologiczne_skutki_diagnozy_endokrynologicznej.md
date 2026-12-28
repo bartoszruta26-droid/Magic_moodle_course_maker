@@ -146,6 +146,25 @@ W symulacji uczestnik otrzymuje opisy obaw, ograniczeń funkcjonowania i kontakt
 
 **Rachunek kontroli:** w 16 syntetycznych zapisach 11 obejmuje opis obciążenia, 10 informację o dalszym kontakcie, a 8 oba pola. Oba: 50%; co najmniej jedno: 13/16 = 81,25%. Trzy karty nie zawierają żadnego. To wyłącznie wskaźnik kompletności dokumentacji, nie częstość zaburzeń. Dotychczasowy H5P pozostaje powiązany; niezależna recenzja kliniczna otwarta.
 
+## 6c. Pracownia F: decyzja odroczona i prawo do własnych priorytetów
+
+W procesie adaptacji po rozpoznaniu choroby ważna jest możliwość podjęcia świadomej decyzji bez presji. NICE NG197 (§1.2.9–14) zaleca wiązanie omawianych opcji z celami osoby, wyjaśnianie następstw i dostępnych możliwości, również pozostawienia obecnego postępowania, oraz zapewnienie czasu i możliwości ponownej rozmowy. Wspólny plan powinien uwzględniać uzgodniony przegląd. Są to zasady komunikacji w profesjonalnej opiece, a nie nakaz odraczania każdej decyzji klinicznej ani uprawnienie do dokonywania zmian leczenia. Dla sytuacji zagrożenia życia postępowanie ratunkowe ma pierwszeństwo.
+
+### Symulacja dokumentu: trzy różne zakończenia rozmowy
+
+W fikcyjnym modelu A osoba zgłosiła, że chce wrócić do pracy, lecz nie rozumie otrzymanej instrukcji. W modelu B chciałaby otrzymać wyjaśnienie w innym formacie przed decyzją. W modelu C zanotowano uzgodnione skierowanie do specjalisty, ale bez terminu przeglądu sprawy. Uczestnik odróżnia własny cel osoby od decyzji medycznej i od statusu jej realizacji. Sporządza krótką notatkę z trzema polami: priorytet, uzgodniony krok, niewyjaśnione pytanie z odpowiedzialnością za dalszy kontakt. Dalsza rozmowa jest możliwością, nie sankcją za odmowę odpowiedzi.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PS13 | Osoba wyraziła obawę dotyczącą pracy, wpisano zgodę na konkretną terapię. | Rozdziel priorytet i rzeczywiście uzgodnioną decyzję. |
+| PS14 | Prośbę o dodatkowe informacje nazwano odmową współpracy. | Zachowaj neutralną relację oraz możliwość kolejnej rozmowy. |
+| PS15 | W karcie zapisano, że wszystkie pytania wyjaśniono, chociaż jedno pozostało otwarte. | Zapisz stan faktyczny i odpowiedzialność za wyjaśnienie. |
+| PS16 | Raz przekazana informacja zostaje uznana za dowód zrozumienia. | Odróżnij przekaz od uzyskanego potwierdzenia zrozumienia. |
+| PS17 | Termin następnej wizyty został zaproponowany, ale nie potwierdzony. | Zapisz propozycję jako nieuzgodnioną. |
+| PS18 | Osoba zmienia zdanie po otrzymaniu dodatkowych informacji. | Uszanuj zmianę i przekaż pytanie do właściwego zespołu. |
+
+**Ocena dokumentacji:** w 15 fikcyjnych zapisach 12 zawiera priorytet, 9 termin przeglądu, 8 oba pola. Oba: 8/15; przynajmniej jedno: 13/15; żadnego: 2/15. Nie jest to miernik skuteczności psychoterapii. Za każdą kartę przyznaj dwa punkty, za poprawne obliczenia oraz nazwanie ograniczenia cztery. Nie wymagamy ujawniania osobistych doświadczeń uczestników. [NICE NG197, str. 11](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=11), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
+
 ## 7. Bibliografia
 
 1. National Institute for Health and Care Excellence. Shared decision making. NICE guideline NG197. 2021. [Wytyczne](https://www.nice.org.uk/guidance/ng197).
