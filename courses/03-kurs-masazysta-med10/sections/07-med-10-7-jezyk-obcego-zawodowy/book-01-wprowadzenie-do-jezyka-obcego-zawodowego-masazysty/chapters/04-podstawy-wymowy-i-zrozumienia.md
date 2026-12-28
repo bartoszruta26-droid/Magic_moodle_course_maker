@@ -142,6 +142,34 @@ W języku polskim i angielskim pozostawienie krótkiej pauzy na odpowiedź ułat
 
 Na stronie [AHRQ: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) dostępna jest krótka ilustracja wideo odnosząca się do ograniczonej znajomości języka angielskiego (EN, podany czas 57 s). Oglądanie jest dobrowolne; alternatywą jest powyższa tabela. Nie pobierano filmu ani nie potwierdzono licencji redystrybucji. W sześciu kartach poprawne rozróżnienie czterech metod i granic oznacza 4/6 ≈ 66,7%; nie stanowi oceny kwalifikacji. Po dwa punkty za kartę i cztery za wskazanie różnicy między potwierdzeniem odbioru a zrozumieniem.
 
+## 10. Stacja G. Niemieckie daty i godziny — odczyt, potwierdzenie, zapis
+
+W rozmowie organizacyjnej niemieckie liczebniki powyżej dwudziestu mogą prowadzić do odwrócenia cyfr przez osobę uczącą się języka. Na przykład *vierundzwanzig* to 24, a *zweiundvierzig* to 42. Równie ważna jest różnica między potocznym wyrażeniem godziny i zapisem cyfrowym. *Halb acht* oznacza 7:30, a nie 8:30. W razie niepewności co do pory dnia należy ustalić pełną godzinę i zapisać ją w formacie 24-godzinnym. Materiały Goethe-Institut dla poziomu A1 obejmują słownictwo czasu i dat; poniższe zdania są autorskimi przykładami organizacyjnymi, nie kopią ćwiczeń wydawcy.
+
+| Niemiecki | Polski sens | Zapis modelowy |
+|---|---|---|
+| Um dreizehn Uhr fünfzehn. | O godzinie trzynastej piętnaście. | 13:15 |
+| Heute um halb acht morgens. | Dziś o wpół do ósmej rano. | 07:30 |
+| Am sechsten Februar. | Szóstego lutego. | 06.02; rok trzeba ustalić. |
+| Raum zweiundvierzig. | Sala czterdzieści dwa. | 42 |
+| Meinen Sie heute oder morgen? | Czy chodzi o dziś, czy o jutro? | Ustalić konkretną datę. |
+| Können Sie mir die Uhrzeit aufschreiben? | Czy może Pan/Pani zapisać godzinę? | Zapis wspierający rozumienie. |
+
+### Stacja G1. Korekta fikcyjnych komunikatów
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| G1 | Halb acht zapisano jako 08:30, choć mowa o poranku. | Poprawić na 07:30 i potwierdzić z nadawcą. |
+| G2 | Vierundzwanzig pomylono z zweiundvierzig. | Rozpoznać 24 i 42, potwierdzić cyfry. |
+| G3 | „Am sechsten Februar” zapisano bez ustalenia roku. | Ustalić rok, nie uzupełniać domyślnie. |
+| G4 | „Morgen” odczytano z wiadomości sprzed tygodnia. | Sprawdzić datę wysłania i rzeczywistą datę spotkania. |
+| G5 | Odbiorca słyszy tylko fragment godziny. | Poprosić o powtórzenie i zapis pełnego terminu. |
+| G6 | Fikcyjna karta opisuje nagłe ciężkie zagrożenie. | W sytuacji faktycznej wezwać właściwą pomoc 112/999, nie czekać na test językowy. |
+
+### Stacja G2. Model kalendarza
+
+W umownym harmonogramie zajęć pierwsze spotkanie rozpoczyna się o 08:15, drugie o 09:40. Odstęp wynosi 85 minut. Nie jest to zalecana długość masażu ani przerwy zawodowej. Uczestnik odczytuje godziny po niemiecku, zapisuje cyfry oraz pyta, czy termin jest aktualny. Ćwiczenie można wykonać w całości tekstowo. [Goethe-Institut: Sprachspiele](https://www.goethe.de/ins/pl/de/m/spr/ueb/spi.html) udostępnia gry dydaktyczne, w tym temat godzin (DE, poziom A1–A2); odsyłacz bez pobierania lub kopiowania gier i dźwięku. Po dwa punkty za kartę i cztery za obliczenie oraz jasne potwierdzenie. Wynik nie nadaje kwalifikacji MED.10. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Cambridge Dictionary. [Pain — pronunciation][1], EN.
@@ -161,6 +189,8 @@ Na stronie [AHRQ: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum
 8. AHRQ. [Key Strategies for Clear Communication](https://www.ahrq.gov/health-literacy/improve/precautions/tool4a.html), EN, 3. wydanie narzędzi edukacyjnych.
 
 9. AHRQ. [TeamSTEPPS: Check-Back (or Repeat-Back)](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN, odsyłacz do materiału edukacyjnego i filmu.
+
+10. Goethe-Institut. [Goethe-Zertifikat A1: Wortliste — Zahlen, Datum, Uhrzeit](https://www.goethe.de/pro/relaunch/prf/sl/A1_SD1_Wortliste_02.pdf#page=7), DE, odsyłacz do materiału wydawcy, oraz interaktywne gry Goethe-Institut Polen. Odczyt 28.12.2026, bez redystrybucji materiałów.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji nagrań. Recenzja językowa i zawodowa otwarte.
 
