@@ -65,6 +65,23 @@ Pierwszy etap: zapisz rodzaj tekstu. Drugi: wskaż pytanie, na które tekst rzec
 
 W sześciu umownych kartach cztery wskazują gatunek, pięć kontekst, trzy oba. Odpowiednio 66,7%, 83,3% i 50%; co najmniej jedno kryterium spełnia 6 kart. Nie jest to miara prawdziwości interpretacji. Dla każdej karty podaj jedno konkretne pytanie do sprawdzenia w źródle. Zadanie nie wymaga ujawnienia prywatnych poglądów; oceniaj zrozumiałość uzasadnienia i rzetelność odsyłaczy, nie zgodność światopoglądu uczestnika. Ocena warsztatowa nie zmienia konfiguracji Moodle.
 
+## 4b. Pracownia E: dobro wspólne, prawa osoby i status dokumentu
+
+Dwa teksty do porównania: [KKK 1905–1912](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html), EN, oraz [Powszechna Deklaracja Praw Człowieka, art. 29](https://www.un.org/about-us/universal-declaration-of-human-rights), EN. W pierwszym dokumencie dobro wspólne ujmowane jest w związku z godnością i prawami człowieka oraz warunkami umożliwiającymi rozwój osób i wspólnot. Drugi wskazuje także obowiązki jednostki wobec wspólnoty i warunki ograniczeń praw. Nie oznacza to, że każdy interes większości automatycznie jest dobrem wspólnym ani że dowolny regulamin może ograniczać prawa osoby.
+
+W ćwiczeniu najpierw określ, który fragment dokumentu dotyczy rozpatrywanej sprawy. Następnie zapisz odrębnie cel, proponowany środek, możliwy skutek dla osób i podstawę uzasadnienia. Uczestnik nie wydaje wiążących ocen prawnych i nie ma obowiązku ujawniania swoich przekonań. Dokument ONZ, katechizm oraz przepisy krajowe mają odrębny status. Porównanie ich wymaga ustalenia zakresu, nie traktowania podobnych słów jako dowodu tożsamości norm.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| LR13 | Głos większości uznano za wystarczające uzasadnienie wykluczenia osoby. | Sprawdzić konsekwencje dla godności i praw, nie utożsamiać popularności z dobrem. |
+| LR14 | Dokument ONZ przedstawiono jako konkretną ustawę krajową. | Wskazać rzeczywisty charakter dokumentu i potrzebę osobnej weryfikacji prawa. |
+| LR15 | Deklaracja celu społecznego została uznana za zezwolenie na każdy środek. | Rozdzielić cel i środek; wskazać ograniczenia. |
+| LR16 | Brak źródła zastąpiono ogólnym powołaniem na „wartości”. | Ustalić konkretny fragment oraz zakres twierdzenia. |
+| LR17 | Uczestnik przytacza odmienne uzasadnienie, lecz chroni to samo dobro. | Porównać argumentację bez oceniania wartości osoby. |
+| LR18 | Uzasadnienie pomija osoby z ograniczeniami dostępu. | Wskazać konkretne bariery i możliwy dostępny wariant. |
+
+**Ćwiczenie liczbowe:** w 12 umownych kartach dziewięć opisuje cel, siedem opisuje skutek dla osoby, sześć oba. Oba: 50%; co najmniej jedno: 10/12 ≈ 83,3%. Dwie karty nie spełniają żadnego. Jest to audyt kompletności argumentacji, nie miara moralności. Dalsza praca: [interaktywna mapa syntezy dobra wspólnego](../../sections/03-podsumowanie/h5p-01/mapa_syntezy_dobro_wspolne.h5p), istniejący pakiet H5P; tekstowe karty są wariantem dostępnym bez renderera. Nie zmieniamy zasad oceniania ani sylabusa.
+
 ## 5. Odsyłacze do materiałów kursu
 
 - [Czym jest prawda?](../../sections/01-wprowadzenie/page-01-czym-jest-prawda.md)
@@ -72,4 +89,4 @@ W sześciu umownych kartach cztery wskazują gatunek, pięć kontekst, trzy oba.
 - [Godność człowieka w praktyce](../../sections/02-godnosc-czlowieka/page-01-godnosc-czlowieka-w-praktyce.md)
 - [Synteza i pytania egzystencjalne](../../sections/03-podsumowanie/page-01-synteza-i-pytania-egzystencjalne.md)
 
-Źródła odczytano 27.12.2026. Recenzja filozoficzna i teologiczna pozostaje otwarta.
+Źródła odczytano 27 i 28.12.2026; nowe odsyłacze w pracowni E pochodzą z oficjalnych stron Watykanu i ONZ. Publiczny dostęp nie oznacza prawa redystrybucji. Recenzja filozoficzna i teologiczna pozostaje otwarta.
