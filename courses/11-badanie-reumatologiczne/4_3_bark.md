@@ -49,10 +49,31 @@ W fikcyjnej karcie A zapisano „ból prawego barku od tygodnia”, w karcie B z
 
 W 16 modelowych kartach 11 ma odnotowaną stronę, 10 wskazuje czas, a siedem oba pola. Oba: 7/16 = 43,75%; co najmniej jedno: 14/16 = 87,5%. Dwie karty nie mają żadnego. Jest to audyt dokumentacji, nie częstość choroby. Po dwa punkty za kartę i cztery za obliczenia oraz wskazanie ograniczenia. H5P ma tekstową alternatywę w tabeli. Nie przeprowadzamy rzeczywistych badań ani nie przyznajemy kwalifikacji zawodowych.
 
+## 6. Stacja C. Obrazowanie barku w kontekście wielostawowym
+
+W odrębnym opracowaniu ACR dotyczącym przewlekłego bólu stawów kończyn przy podejrzeniu zapalenia, choroby związanej z kryształami lub nadżerkowej choroby zwyrodnieniowej [4] podkreślono potrzebę oceny rozkładu zmian i korelacji wyników obrazowania z informacjami klinicznymi oraz serologicznymi. Dokument obejmuje również bark. Nie jest jednak tym samym co wytyczna dotycząca wyłącznie przewlekłego bólu barku [1]. Różnica dotyczy wyjściowego pytania: czy analizujemy zgłoszenie dotyczące określonej okolicy, czy obraz stanowiący część szerszej oceny stawów. Samo występowanie podobnych zmian obrazowych nie rozstrzyga etiologii. Prawidłowy opis jednego badania nie stanowi dowodu, że inne struktury lub procesy nie wymagają oceny.
+
+### Porównanie metryk
+
+W karcie A znajduje się fikcyjny raport jednego barku; w karcie B odrębna relacja o dolegliwościach dłoni i biodra, bez wyników obrazowania tych okolic. W karcie C wymieniono badania laboratoryjne, ale brakuje ich dat i jednostek. Przygotuj podsumowanie, w którym każda informacja ma określone źródło, miejsce i zakres. Wskaż, czego jeszcze nie wiadomo. Nie wykonujemy badania barku, nie odczytujemy rzeczywistych zdjęć i nie zlecamy diagnostyki.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| BK7 | Raport jednego stawu nazwano wynikiem oceny wszystkich stawów. | Zachować faktyczny zakres. |
+| BK8 | Podobny obraz u dwóch osób uznano za dowód tej samej choroby. | Rozpoznać konieczność korelacji klinicznej. |
+| BK9 | Brak danych z jednej okolicy zastąpiono wpisem „prawidłowo”. | Oznaczyć brak, nie wpisywać domniemania. |
+| BK10 | Parametr laboratoryjny bez jednostki porównano z innym wynikiem. | Ustalić metrykę przed porównaniem. |
+| BK11 | Dokument dla miejscowego bólu zastosowano bez sprawdzenia do wielostawowego obrazu. | Odróżnić pytania kliniczne i zakres źródeł. |
+| BK12 | Fikcyjna karta opisuje ciężkie nagłe pogorszenie przed planową konsultacją. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc 112/999. |
+
+W dwunastu modelowych kartach dziesięć podaje źródło, osiem określa zakres anatomiczny, siedem oba. Oba: 58,3%; co najmniej jedno: 11/12; żadnego: 1/12. To audyt dokumentacji, nie rozpoznanie ani szacowanie ryzyka choroby. Wybierz dwie karty i ułóż neutralne pytania do przekazania właściwemu specjaliście. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ACR. [Appropriateness Criteria: Chronic Shoulder Pain](https://acsearch.acr.org/docs/3101482/narrative/), EN.
 2. NHS. [Polymyalgia rheumatica – symptoms](https://www.nhs.uk/conditions/polymyalgia-rheumatica/symptoms/), EN.
 3. NHS. [Temporal arteritis](https://www.nhs.uk/conditions/temporal-arteritis/), EN, odsyłacz do źródła informacji o pilności.
+
+4. ACR. [Chronic Extremity Joint Pain—Suspected Inflammatory Arthritis, Crystalline Arthritis, or Erosive Osteoarthritis, część Discussion](https://acsearch.acr.org/list/TopicNarrativePdf?topicId=225#page=3), EN; odsyłacz do źródła, odczyt 28.12.2026.
 
 Odczyt 28.12.2026; bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i Moodle otwarte.
