@@ -52,6 +52,12 @@ NICE NG56, zalecenie 1.5.2, wskazuje na potrzebę uzgodnienia z osobą indywidua
 
 Zalecenia NICE opisują system opieki w Wielkiej Brytanii; nie zastępują polskich norm ani indywidualnych kompetencji. W pracowni analizujemy fikcyjne modele planów, bez udostępniania historii zdrowia uczestników i bez rozwiązywania rzeczywistych problemów terapeutycznych.
 
+## L. Współudział bliskich i poszanowanie preferencji
+
+W podejściu holistycznym rodzina i opiekunowie mogą stanowić ważne źródło wsparcia i obserwacji. Nie oznacza to automatycznie, że zastępują osobę korzystającą z opieki w podejmowaniu decyzji ani że otrzymują nieograniczony dostęp do jej dokumentacji. NICE CG138, §1.3.7–1.3.11, wskazuje na respektowanie decyzji osoby i odpowiednie włączanie bliskich z uwzględnieniem poufności. Włączenie bliskich i podstawa przekazania konkretnej informacji to odrębne kwestie. W sytuacji, w której osoba nie może wyrazić swojego stanowiska, właściwy zespół ocenia stan i podstawy działania zgodnie z prawem i procedurami. Nie wnioskujemy o tym automatycznie z wieku, trudności językowej lub niesprawności sensorycznej.
+
+W pracowni rozpoznajemy rolę rozmówcy, preferencje osoby, zakres potrzebnej informacji i odpowiedzialność za decyzję. Norma NICE dotyczy systemu brytyjskiego i nie zastępuje polskiego prawa; nie dokonujemy oceny zdolności decyzyjnej rzeczywistych osób.
+
 ## Źródła
 
 1. WHO. [Integrated people-centred care][1], EN.
@@ -71,5 +77,7 @@ Zalecenia NICE opisują system opieki w Wielkiej Brytanii; nie zastępują polsk
 [6]: https://iris.who.int/bitstream/handle/10665/274628/9789241514033-eng.pdf?sequence=1
 
 7. NICE. [NG56, Multimorbidity: clinical assessment and management](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations), zalecenie 1.5.2 dotyczące indywidualnego planu, EN.
+
+8. NICE. [Patient experience in adult NHS services, CG138, §1.3.7–1.3.11](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=13), EN.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna otwarta.

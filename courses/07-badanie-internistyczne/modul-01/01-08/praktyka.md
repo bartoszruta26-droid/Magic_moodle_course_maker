@@ -81,3 +81,16 @@ W modelowych 14 kartach 10 wskazuje konkretną potrzebę, 8 zawiera potwierdzon�
 | HP30 | W scenariuszu nagłe ciężkie pogorszenie przed planową kontrolą. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
 
 **Rachunek kontroli:** w 18 fikcyjnych planach 14 wskazuje odpowiedzialną rolę, 12 warunek kontroli, 10 oba pola. Oba: 55,6%; co najmniej jedno: 16/18 ≈ 88,9%. Dwa nie mają żadnego. To audyt planu, nie wskaźnik skuteczności opieki. Podaj dodatkowe informacje potrzebne do potwierdzenia, że uzgodniony krok faktycznie zrealizowano.
+
+## Stacja L–M. Pomoc bliskich, autonomia i zakres informacji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| HP31 | Osoba chce, by bliski pomógł odczytać termin wizyty. | Zachować konkretny cel i preferencję; nie zakładać zgody na całą dokumentację. |
+| HP32 | Opiekun podaje inną relację niż osoba korzystająca z opieki. | Oznaczyć oba źródła, nie wybierać automatycznie jednego. |
+| HP33 | Ktoś uznaje ograniczenie słuchu za brak zdolności decyzyjnej. | Odróżnić potrzebę wsparcia komunikacji od oceny zdolności. |
+| HP34 | W modelu osoba nie chce omawiać jednego tematu przy bliskim. | Uszanować preferencję i wskazać odpowiednie warunki rozmowy. |
+| HP35 | W dokumentacji nie określono zakresu przekazanej informacji. | Zaznaczyć brak i potrzebę właściwej weryfikacji. |
+| HP36 | W scenariuszu nagłe ciężkie pogorszenie przed dalszą rozmową. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+**Rachunek kontroli:** w 16 modelowych kartach 12 określa preferencję osoby, 10 zakres informacji, osiem oba. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt metadanych, nie stwierdzenie prawidłowej podstawy udostępnienia. Uczestnik wskazuje, jakie pytanie pozostaje do wyjaśnienia przez odpowiedzialną osobę, bez pozyskiwania rzeczywistych informacji rodzinnych.

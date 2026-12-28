@@ -7,3 +7,5 @@
 [WHO – Continuity and coordination of care](https://iris.who.int/bitstream/handle/10665/274628/9789241514033-eng.pdf?sequence=1), EN, s. 11 i 20, odczyt 28.12.2026. Odsyłacz do źródła, nie reprodukcja.
 
 [NICE NG56, zalecenie 1.5.2](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations), EN, odczyt 28.12.2026. Odsyłacz do źródła, bez reprodukcji dokumentu.
+
+[NICE CG138 – doświadczenie osoby w systemie opieki, §1.3.7–1.3.11](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=13), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji.
