@@ -132,6 +132,27 @@ Uczestnik otrzymuje modelową kartę A z wartością 82,0 cm i potwierdzonym rod
 
 W 20 fikcyjnych wpisach 16 ma jednostkę, 13 rodzaj pomiaru, 11 obydwa pola: 55% obu, 90% przynajmniej jednego, dwa bez żadnego. To audyt dokumentacji, nie ocena wzrostu. Po dwa punkty za kartę i cztery za obliczenia oraz ograniczenia. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
 
+## 1.5.7. Pracownia J — identyfikowalność i komunikaty bezpieczeństwa
+
+[Komisja Europejska — Unique Device Identifier][9] przedstawia system UDI jako sposób ułatwiający jednoznaczną identyfikację i śledzenie wyrobów. Obejmuje on identyfikator wyrobu UDI-DI oraz identyfikator produkcji UDI-PI. Nie należy utożsamiać kodu identyfikacyjnego z potwierdzeniem aktualnej gotowości urządzenia ani przydatności dla konkretnej grupy pediatrycznej. Zgodność modelu nie zawsze oznacza zgodność numeru partii lub egzemplarza. Wymogi zależą od kategorii wyrobu i właściwych przepisów; nie zastępujemy ich uproszczonym schematem.
+
+W [przykładowej notatce bezpieczeństwa opublikowanej w archiwum URPL][10] odrębne pola dotyczą potwierdzenia otrzymania informacji oraz potwierdzenia wymaganych czynności. To historyczny przykład formy dokumentu, a nie aktualny komunikat dotyczący wyposażenia użytkownika. Nie wykonujemy żadnego działania dotyczącego wskazanego w nim rzeczywistego wyrobu. Właściwy zespół placówki weryfikuje aktualny zakres komunikatu, identyfikatory oraz wymagania zgodnie z odpowiednią procedurą.
+
+### Stacja J1. Fikcyjna macierz komunikatu
+
+Przygotuj trzy kartoniki z abstrakcyjnymi identyfikatorami, które nie są prawdziwymi UDI: MODEL-A / PARTIA-1, MODEL-A / PARTIA-2, MODEL-B / PARTIA-1. Modelowa notatka dotyczy pierwszego połączenia. Uczestnik wskazuje zgodność zapisu, zachowuje niepewność przy brakujących danych i przekazuje sprawę do właściwej roli. Nie dokonuje wycofania, naprawy ani dopuszczenia rzeczywistego sprzętu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WD25 | Dwa wyroby mają tę samą nazwę modelu, lecz różne partie. | Sprawdzić cały zakres identyfikacji wskazany w modelowej notatce. |
+| WD26 | W karcie brakuje identyfikatora produkcji, a komunikat dotyczy określonej partii. | Zachować nieustalony status; nie uznawać automatycznie zgodności lub jej braku. |
+| WD27 | Potwierdzenie odebrania informacji wpisano jako wykonanie działań. | Rozdzielić oba statusy. |
+| WD28 | Historyczną notatkę znalezioną w archiwum opisano jako nową. | Sprawdzić datę i aktualność; nie wzbudzać nieuzasadnionego alarmu. |
+| WD29 | Kod UDI przedstawiono jako wystarczający dowód gotowości urządzenia. | Odróżnić identyfikowalność od statusu technicznego i przeznaczenia. |
+| WD30 | Fikcyjny komunikat skierowano do osoby bez właściwego zakresu odpowiedzialności. | Ustalić odpowiedzialną rolę zgodnie z procedurą. |
+
+W 25 kartach 19 zawiera model, 17 partię, 15 oba pola. Oba: 60%; co najmniej jedno: 21/25 = 84%; cztery bez żadnego. To audyt kompletności, nie szacowanie odsetka wadliwych urządzeń. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczenia. H5P pozostaje powiązany z warsztatem, bez zmian.
+
 ## Źródła
 
 1. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities, standard 8.3][1], EN.
@@ -155,5 +176,10 @@ W 20 fikcyjnych wpisach 16 ma jednostkę, 13 rodzaj pomiaru, 11 obydwa pola: 55%
 8. WHO. [WHO Anthro Manual, v3.2.2][8], EN, s. 11 PDF.
 [7]: https://www.emro.who.int/images/stories/nutrition/Child-growth-monitoring-a-technical-guide.pdf#page=20
 [8]: https://www.who.int/docs/default-source/child-growth/child-growth-standards/software/anthro-pc-manual-v322.pdf#page=11
+
+9. Komisja Europejska. [Unique Device Identifier – UDI][9], EN.
+10. URPL, archiwum. [Przykładowy formularz odpowiedzi użytkownika FSN, s. 6][10], PL, wyłącznie ilustracja historyczna formy.
+[9]: https://health.ec.europa.eu/medical-devices-topics-interest/unique-device-identifier-udi_en
+[10]: https://archiwum.urpl.gov.pl/sites/default/files/Notatka_FSN-110324.pdf#page=6
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.

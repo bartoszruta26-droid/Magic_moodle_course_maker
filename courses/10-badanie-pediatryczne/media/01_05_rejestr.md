@@ -5,3 +5,5 @@
 - [CDC](https://www.cdc.gov/infection-control/hcp/isolation-precautions/prevention.html), EN, informacja o wyposażeniu i jego przygotowaniu. Odczyt 27.12.2026.
 
 - [WHO EMRO, Child Growth Monitoring: A Technical Guide](https://www.emro.who.int/images/stories/nutrition/Child-growth-monitoring-a-technical-guide.pdf#page=20), EN: rysunki infantometru i przyrządów do pomiaru długości; [WHO Anthro Manual](https://www.who.int/docs/default-source/child-growth/child-growth-standards/software/anthro-pc-manual-v322.pdf#page=11), EN: metryka rodzaju pomiaru. Odsyłacze bez reprodukcji, odczyt 28.12.2026.
+
+- [Komisja Europejska – Unique Device Identifier](https://health.ec.europa.eu/medical-devices-topics-interest/unique-device-identifier-udi_en), EN, oraz [historyczny formularz FSN z archiwum URPL](https://archiwum.urpl.gov.pl/sites/default/files/Notatka_FSN-110324.pdf#page=6), PL: odsyłacze do ćwiczenia identyfikacji i dokumentacji, nie aktualny alarm ani instrukcja działania. Odczyt 28.12.2026.
