@@ -64,6 +64,8 @@
 
 ### 1.8. Holistyczne podejście do pacjenta
 
+[Opracowanie](modul-01/01-08/rozdzial.md) · [Praktyka](modul-01/01-08/praktyka.md) · [H5P](modul-01/01-08/holistyczne.h5p)
+
 - Fizyczne, psychiczne i społeczne aspekty zdrowia
 - Łączenie danych z różnych źródeł
 - Dostosowanie badania do potrzeb pacjenta
