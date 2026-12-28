@@ -76,6 +76,34 @@ Rzut odcinka na płaszczyznę pokazuje tylko część informacji o jego położe
 
 Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń rzutu. Uczestnicy korzystają z kart liczbowych i schematów, nie nagrywają osób i nie wykonują pomiarów stawów. Powiązany H5P pozostaje materiałem do powtórki.
 
+## 5. Pracownia D. Prędkość średnia, czas rejestracji i brakujące próbki
+
+Prędkość kątowa średnia opisuje zmianę orientacji w określonym przedziale czasu. Prędkość chwilowa jest odmiennym pojęciem, zdefiniowanym za pomocą pochodnej położenia kątowego w czasie (OpenStax University Physics, §10.1). Rzadkie dane dyskretne nie pozwalają bez dodatkowych założeń określić chwilowego maksimum. Średnia z kilku prędkości przedziałowych wymaga uwzględnienia różnej długości przedziałów.
+
+### Stacja D1. Dane syntetyczne
+
+| Czas [s] | Orientacja względem stałej osi [°] | Zmiana od poprzedniego zapisu [°] |
+|---:|---:|---:|
+| 0,0 | 10 | — |
+| 0,5 | 30 | +20 |
+| 2,0 | 60 | +30 |
+| 3,0 | 40 | −20 |
+
+Dla przedziałów kolejno: 20/0,5 = 40°/s, 30/1,5 = 20°/s, −20/1 = −20°/s. Całkowite przemieszczenie wynosi 30°, a średnia prędkość kątowa w trzech sekundach 10°/s. Zwykła średnia trzech prędkości to około 13,33°/s i nie opisuje prawidłowo całego przedziału. Średnia ważona czasem daje (40×0,5 + 20×1,5 − 20×1)/3 = 10°/s. Suma bezwzględnych obserwowanych zmian wynosi 70°, ale bez dodatkowego założenia o przebiegu ruchu pomiędzy próbkami nie określa dokładnej drogi kątowej ciągłego ruchu.
+
+### Stacja D2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| K13 | Przyjęto identyczny krok czasowy, choć odstępy wynoszą 0,5; 1,5; 1 s. | Obliczać z rzeczywistych różnic czasu. |
+| K14 | Największą średnią prędkość przedziału nazwano maksimum chwilowym. | Zachować odrębne wielkości. |
+| K15 | Zapis −20°/s opisano jako błąd bez sprawdzenia konwencji znaków. | Ustalić kierunek dodatni. |
+| K16 | Pominięto próbkę, wstawiając wartość równą zero. | Oznaczyć brak; nie dopisywać pomiaru. |
+| K17 | Średnia arytmetyczna prędkości z różnych przedziałów została uznana za średnią całego ruchu. | Uwzględnić czasy lub podzielić całkowite przemieszczenie przez całkowity czas. |
+| K18 | Dane ze schematu nazwano kliniczną oceną ruchu kończyny. | Sprostować pochodzenie i zakres; nie wyciągać wniosków o zdrowiu. |
+
+Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Źródło [OpenStax, §10.1](https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji. Nie rejestrujemy rzeczywistych ruchów; H5P pozostaje powiązany.
+
 ## Źródła
 
 1. OpenStax. Anatomy and Physiology 2e. [9.5 Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements), EN, odsyłacz do ilustracji wydawcy.
