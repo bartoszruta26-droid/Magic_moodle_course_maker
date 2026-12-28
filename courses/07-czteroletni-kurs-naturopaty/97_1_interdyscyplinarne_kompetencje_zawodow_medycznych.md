@@ -149,6 +149,23 @@ W ćwiczeniu osoba wykonująca zawód pod nadzorem zakończyła pełny wymagany 
 [13]: https://eli.gov.pl/api/acts/DU/2025/1730/text/I/D20251730.pdf#page=16
 [14]: https://eli.gov.pl/api/acts/DU/2025/1730/text/I/D20251730.pdf#page=25
 
+## Pracownia. Wątpliwość dotycząca zlecenia i dostęp do dokumentacji
+
+Ustawa o niektórych zawodach medycznych (tekst jednolity Dz.U. 2025 poz. 1730, art. 15–18) łączy wykonywanie zawodu z aktualną wiedzą, odpowiednimi umiejętnościami, prawami i bezpieczeństwem pacjenta. Artykuł 17 dotyczy uzasadnionych wątpliwości odnoszących się do wykonania zleconego świadczenia. Osoba wykonująca zawód medyczny ma możliwość żądania uzasadnienia od zlecającego i prawo odmowy wykonania określonego świadczenia; odmowę uzasadnia w dokumentacji i informuje o niej zlecającego. To nie jest ogólne zezwolenie na ignorowanie odpowiedzialności zawodowej ani na dowolną ocenę zleceniodawcy. Artykuł 18 ogranicza wgląd do dokumentacji do zakresu niezbędnego dla udzielanych przez daną osobę świadczeń. Ukończenie omawianego kursu nie przyznaje tytułu ani tych uprawnień samodzielnie.
+
+W fikcyjnej karcie zapisujemy treść zlecenia, przedmiot uzasadnionej wątpliwości, właściwą rolę i status przekazania. Nie tworzymy rzeczywistej odmowy w dokumentacji medycznej, nie uzyskujemy dostępu do danych i nie podejmujemy indywidualnych decyzji klinicznych. W realnym nagłym zagrożeniu zdrowia lub życia udzielenie właściwej pomocy ma pierwszeństwo, zgodnie z kompetencjami i miejscowymi procedurami.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KZ1 | W zleceniu brak informacji koniecznej do bezpiecznego wykonania świadczenia. | Oznaczyć uzasadnioną wątpliwość i potrzebę wyjaśnienia u zlecającego. |
+| KZ2 | W modelu odmowę zapisano bez przyczyny. | Rozpoznać wymaganie uzasadnienia wynikające z art. 17. |
+| KZ3 | Odmowę odnotowano, nie poinformowano zlecającego. | Wskazać niepotwierdzony element procesu. |
+| KZ4 | Dostęp do całej kartoteki uzasadniono wyłącznie ciekawością. | Odróżnić niezbędność dla świadczenia od dowolnego wglądu. |
+| KZ5 | Osoba ukończyła prywatny kurs i uważa, że nabyła tytuł zawodu medycznego. | Zweryfikować właściwą ustawę; nie utożsamiać kursu z uprawnieniami. |
+| KZ6 | W scenariuszu pojawia się nagłe ciężkie zagrożenie. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+**Rachunek kontroli:** w 15 fikcyjnych rekordach 12 wskazuje przyczynę wątpliwości, 10 właściwą rolę, osiem oba pola. Oba: 53,3%; co najmniej jedno: 14/15 ≈ 93,3%. Jedna karta nie zawiera żadnego. To audyt dokumentacji, nie orzeczenie o zgodności rzeczywistego postępowania z prawem. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Obwieszczenie Marszałka Sejmu RP z 7 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o niektórych zawodach medycznych. Dz.U. 2025 poz. 1730. https://eli.gov.pl/eli/DU/2025/1730/ogl
@@ -170,5 +187,7 @@ W ćwiczeniu osoba wykonująca zawód pod nadzorem zakończyła pełny wymagany 
 
 13. Ustawa o niektórych zawodach medycznych, [art. 19][13], Dz.U. 2025 poz. 1730, s. 16–17.
 14. Ustawa o niektórych zawodach medycznych, [art. 39 ust. 6][14], s. 25. PL, odczyt 28.12.2026.
+
+15. [Ustawa o niektórych zawodach medycznych, art. 15–18, Dz.U. 2025 poz. 1730, s. 16](https://eli.gov.pl/api/acts/DU/2025/1730/text.pdf#page=16), PL, odczyt 28.12.2026.
 
 **Przed publikacją:** niezależna recenzja prawna i kliniczna, weryfikacja aktualnych aktów i warunków szczególnych, recenzja dydaktyczna i import Moodle. Diagram ma alternatywę tekstową; nie potwierdzono renderowania.
