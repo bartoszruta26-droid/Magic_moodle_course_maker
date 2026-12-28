@@ -1,0 +1,11 @@
+flowchart TD
+ A["Wyjaśnij cel i uzyskaj zgodę"] --> B{"Próba bezpieczna?"}
+ B -->|Nie| C["Pomiń i zapisz powód"]
+ B -->|Tak| D{"Odchylenie w badaniu?"}
+ D -->|Tak| E["Określ stronę i zaplanuj badanie regionalne"]
+ D -->|Nie| F["Zapisz zakres wykonanych prób"]
+ C --> G["Oceń pilność i ustal dalszy plan"]
+ E --> G
+ F --> H{"Objawy utrzymują się?"}
+ H -->|Tak| G
+ H -->|Nie| I["Podsumuj wynik i ograniczenia"]
