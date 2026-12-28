@@ -85,6 +85,34 @@ Prowadzący przygotowuje neutralne karty A i B, reprezentujące dwa fikcyjne urz
 
 W 24 fikcyjnych rekordach 19 zawiera identyfikator, 16 historię utrzymania, 13 oba pola. Oba: 13/24 ≈ 54,2%; co najmniej jedno: 22/24 ≈ 91,7%; dwa nie zawierają żadnego. To ocena jakości rejestru, nie dowód sprawności sprzętu. Po dwa punkty za WD7–12 i cztery za obliczenia oraz nazwanie ograniczenia. Dotychczasowy H5P pozostaje powiązany z warsztatem, bez zmian.
 
+## 1.5.5. Pracownia G — przeznaczenie aparatury i ograniczenia pulsoksymetrii
+
+Pulsoksymetr to przykład urządzenia dostarczającego oszacowania nasycenia krwi tlenem, a nie pełnego rozpoznania stanu układu oddechowego. [FDA – Pulse Oximeter Basics][5] omawia ograniczenia odczytu, w tym wpływ warunków perfuzji oraz cech skóry, i rozróżnia produkty przeznaczone do zastosowań medycznych od urządzeń oferowanych w celach ogólnego dobrostanu. Amerykańskie kategorie dopuszczeń nie są automatycznie równoważne statusowi prawnemu wyrobu w Polsce. W odniesieniu do dzieci z podejrzeniem zapalenia oskrzelików [NICE NG9][6] wskazuje również możliwość niedoszacowania lub przeszacowania saturacji, szczególnie w zakresie wartości granicznych, oraz potrzebę właściwego przeszkolenia i użycia sprzętu. Nie ustalamy progów decyzji klinicznych ani nie dobieramy czujników do rzeczywistych dzieci.
+
+### Stacja G1. Metryka fikcyjnego dokumentu
+
+Karta A przedstawia wynik z urządzenia o ustalonym przeznaczeniu, karta B wynik bez identyfikacji modelu, a karta C wyłącznie opis zgłaszanych objawów. Uczestnik odróżnia metrykę pomiaru od informacji o stanie osoby. Nie porównuje dwóch liczb bez wiedzy o rodzaju wyniku i warunkach, nie uznaje samego odczytu za potwierdzenie bezpieczeństwa. Możliwość problemów z dokładnością nie jest podstawą do stosowania arbitralnego współczynnika korekcji związanego z kolorem skóry. Nie oceniamy rzeczywistych dzieci ani nie uruchamiamy wyposażenia.
+
+| Pole | Modelowe pytanie |
+|---|---|
+| Przeznaczenie | Czy jest potwierdzone dla właściwego kontekstu? |
+| Metryka | Czy zapisano model, czas, rodzaj wyniku i warunki? |
+| Ograniczenia | Czy znane są istotne ograniczenia metody? |
+| Kontekst | Czy odczyt i relacja o objawach pozostały odrębnymi informacjami? |
+
+### Stacja H. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WD13 | SpO₂ nazwano bezpośrednim pomiarem każdej funkcji oddechowej. | Zachować zakres oszacowania. |
+| WD14 | Nieznany produkt rekreacyjny uznano za równoważne wyposażenie diagnostyczne. | Sprawdzić przeznaczenie i status przez odpowiedzialny zespół. |
+| WD15 | Z samego wyglądu skóry wyprowadzono poprawkę arytmetyczną do odczytu. | Nie stosować arbitralnej korekcji; wskazać ograniczenia metody. |
+| WD16 | Porównano dwa wyniki bez informacji o urządzeniach i czasie. | Zaznaczyć brak podstawy porównania. |
+| WD17 | Jeden wynik uznano za wystarczający do rozstrzygnięcia stanu dziecka. | Nie zastępować właściwej oceny klinicznej. |
+| WD18 | W modelu występują ciężkie zaburzenia oddychania mimo pozornie uspokajającego odczytu. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za wskazanie ograniczeń oraz zachowanie metryki. H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą tekstową.
+
 ## Źródła
 
 1. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities, standard 8.3][1], EN.
@@ -98,5 +126,10 @@ W 24 fikcyjnych rekordach 19 zawiera identyfikator, 16 historię utrzymania, 13 
 
 [3]: https://www.who.int/publications/b/74278
 [4]: https://iris.who.int/bitstream/handle/10665/381579/9789240111257-eng.pdf?sequence=1#page=34
+
+5. FDA. [Pulse Oximeter Basics][5], EN.
+6. NICE. [NG9: Bronchiolitis in children, recommendations][6], EN.
+[5]: https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics
+[6]: https://www.nice.org.uk/guidance/ng9/chapter/Recommendations
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
