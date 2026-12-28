@@ -1,0 +1,41 @@
+# 7.1. Podział kompetencji w zespole interdyscyplinarnym
+
+[Spis treści](../../course.md) · [Praktyka](praktyka.md) · [Multimedia](media.md)
+
+> Materiał dydaktyczny do niezależnego przeglądu kardiologicznego i prawnego. Wyłącznie scenariusze fikcyjne. Nie przydzielamy rzeczywistych zadań klinicznych ani nie rozstrzygamy uprawnień; nie wykonujemy badań i nie ustalamy leczenia.
+
+## 1. Cel zespołu i odpowiedzialność
+
+W opiece kardiologicznej mogą uczestniczyć różne osoby i jednostki organizacyjne. [AHRQ TeamSTEPPS – Team Leadership][1] opisuje znaczenie wspólnych celów, jasnych ról, współpracy i przepływu informacji. W ramach kursu odróżniamy udział w zespole od uprawnienia do podejmowania konkretnej decyzji. Odpowiedzialność jest związana z zakresem zawodu, kwalifikacjami, sytuacją kliniczną i lokalną organizacją. Model AHRQ jest materiałem edukacyjnym z systemu amerykańskiego, nie polskim wykazem uprawnień. Dalsza analiza polskich regulacji wymaga niezależnego przeglądu.
+
+Osoba korzystająca z opieki jest podmiotem procesu. Jej doświadczenie, zgłaszane trudności i preferencje pomagają określić cele, ale udział w decyzji nie przenosi na nią odpowiedzialności zawodowej za prawidłowość świadczenia. Osoby wspierające uczestniczą tylko w odpowiednim i dopuszczonym zakresie. Nie zakładamy automatycznego dostępu bliskich do prywatnych danych.
+
+## 2. Mapa przykładowych obszarów odpowiedzialności
+
+| Obszar | Modelowy zakres | Granica wnioskowania |
+|---|---|---|
+| Ocena kliniczna | Właściwa profesjonalna ocena i dokumentacja | Nie wynika z samej obecności wyniku w systemie |
+| Informacja organizacyjna | Uzgodnienie kontaktu, przekazanie dokumentu właściwej osobie | Nie zastępuje decyzji medycznej |
+| Funkcjonowanie | Relacja osoby i właściwie udokumentowana ocena | Nie dowodzi samodzielnie przyczyny dolegliwości |
+| Koordynacja | Identyfikacja odpowiedzialności, statusów i rozbieżności | Nie oznacza automatycznie wykonania działania |
+
+[AHRQ – Sharing the Care Plan: Brief][2] opisuje potrzebę jasnego uzgadniania celu i odpowiedzialności. W fikcyjnym modelu każdy zapis powinien wskazywać przedmiot zadania, właściwą rolę, status oraz sposób potwierdzenia. Faktyczna pomoc w nagłym zagrożeniu ma pierwszeństwo przed uzupełnianiem dokumentów.
+
+~~~mermaid
+flowchart TD
+ A[Potrzeba osoby] --> B[Wspolny cel]
+ B --> C[Wlasciwy zespol i zakres roli]
+ C --> D[Przekaz informacji]
+ D --> E[Potwierdzenie lub wskazanie luki]
+~~~
+
+Alternatywa: potrzeba osoby, wspólny cel, określona rola, przekaz i potwierdzenie; odrębnie zachowujemy informacje nieustalone.
+ 
+## Źródła
+
+1. AHRQ. [TeamSTEPPS: Team Leadership, Defining a Team][1], EN.
+2. AHRQ. [Sharing the Care Plan: Brief][2], EN.
+[1]: https://www.ahrq.gov/teamstepps-program/curriculum/team/tools/index.html
+[2]: https://www.ahrq.gov/teamstepps-program/curriculum/team/tools/briefs.html
+
+Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; recenzja i Moodle otwarte.

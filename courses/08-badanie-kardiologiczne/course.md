@@ -178,6 +178,8 @@
 
 ### 7.1. Podział kompetencji
 
+[Wykład i pracownia](modul-07/07-01/rozdzial.md) · [Multimedia i H5P](modul-07/07-01/media.md) — opracowanie w rozbudowie, do recenzji.
+
 - POZ i kardiologia
 - Pielęgniarstwo i ratownictwo
 - Farmacja kliniczna
