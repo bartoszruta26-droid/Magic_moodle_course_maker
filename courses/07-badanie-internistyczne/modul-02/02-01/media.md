@@ -5,3 +5,5 @@
 - [Wywiad – cztery pola](wywiad.h5p): autorska numerowana plansza z hotspotami, cztery wybierane etapy, krótki GIF 3,2 s bez zapętlenia i trzy decyzje z indywidualnym feedbackiem; wspólny szablon graficzny. Alternatywa tekstowa: [stacje](praktyka.md). Pakiet content-only, biblioteki i działanie w Moodle wymagają pilotażu.
 
 - [AHRQ Calibrate Dx](https://www.ahrq.gov/sites/default/files/publications2/files/calibrate-dx-guide.pdf#page=23), EN, rozwój procesu i metryka dokumentów, odczyt 28.12.2026. Odsyłacz bez reprodukcji materiału.
+
+- [AHRQ: Tools To Help Patients Communicate Their Needs](https://www.ahrq.gov/cahps/quality-improvement/improvement-guide/6-strategies-for-improving/communication/strategy6htools.html), EN, stacja F–G, lista własnych pytań i plan rozmowy. Odczyt 28.12.2026, odsyłacz bez reprodukcji formularzy.

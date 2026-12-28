@@ -37,3 +37,18 @@ Fikcyjna karta A opisuje zgłoszenie „trudna codzienna aktywność od kilku dn
 ## Stacja E. Rachunek kompletności i pytanie do zespołu
 
 W 12 modelowych parach notatek dziesięć odróżnia czas kontaktu, osiem podaje źródło, siedem oba pola. Oba: 58,3%; co najmniej jedno: 11/12; żadnego: 1/12. To miara kompletności zapisów, nie trafności rozpoznania. Uczestnik poprawia jedną parę zgodnie z jej fikcyjną metryką i formułuje pytanie do odpowiedzialnego zespołu, bez powoływania się na rzeczywiste dokumenty medyczne.
+
+## Stacja F. Lista pytań i jej granice
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| W13 | Osoba zapisała trzy tematy, czwarty pojawia się w trakcie rozmowy. | Zachować nowy temat, nie traktować listy jako ograniczenia. |
+| W14 | W karcie zaznaczono pytanie jako omówione bez odpowiedzi. | Rozdzielić poruszenie tematu i stan wyjaśnienia. |
+| W15 | Osoba przychodzi po wyjaśnienie dokumentu, wpisano jej cel jako uzyskanie konkretnej terapii. | Zachować rzeczywiste oczekiwanie. |
+| W16 | Prowadzący uznał brak pisemnej listy za brak pytań. | Zapewnić możliwość własnej wypowiedzi i dostępny format. |
+| W17 | Na pytanie organizacyjne odpowiedź wymaga odrębnej osoby. | Zapisać nieustalone pole i odpowiedzialność do wyjaśnienia. |
+| W18 | W modelu podczas ustalania planu pojawia się ciężkie nagłe pogorszenie. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+## Stacja G. Tematy poruszone i wyjaśnione
+
+W fikcyjnej rozmowie zapisano osiem tematów, poruszono sześć, cztery mają potwierdzoną odpowiedź. Pokrycie rozmowy wynosi 6/8 = 75%, udział potwierdzonych odpowiedzi 4/8 = 50%. Dwa tematy nie zostały poruszone, dwa dalsze pozostają otwarte po omówieniu. To audyt planu, nie miara jakości opieki lub poprawności diagnozy. Uczestnik odróżnia statusy, a na końcu formułuje jedno pytanie do właściwego zespołu.

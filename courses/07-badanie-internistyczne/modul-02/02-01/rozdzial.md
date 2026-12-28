@@ -39,6 +39,12 @@ AHRQ w przewodniku *Calibrate Dx* [3] proponuje ocenę procesu diagnostycznego z
 
 W modelu nie zastępujemy pierwszej wersji późniejszym zapisem, lecz zachowujemy ślad zmiany. Dzięki temu osoba dokonująca przeglądu może odtworzyć stan wiedzy w obu chwilach. [Stacja D–E](praktyka.md#stacja-d-pierwsza-i-następna-notatka) służy ćwiczeniu tej różnicy, bez samodzielnego rozpoznawania przyczyn dolegliwości.
 
+## Plan rozmowy a informacja, która nie została jeszcze wyjaśniona
+
+Narzędzia AHRQ wspierające komunikowanie potrzeb pacjentów obejmują przygotowanie przed wizytą listy własnych pytań i ważnych tematów [4]. Plan wizyty powinien jednak pozostawiać miejsce na nowe wątpliwości; nie jest zamkniętym katalogiem objawów ani sposobem na wymuszenie określonej odpowiedzi. Przy wielu zgłaszanych sprawach zachowujemy rozróżnienie między tematem ważnym dla osoby, ustaleniem wymagającym profesjonalnej oceny i organizacyjnym pytaniem pozostającym otwartym. Nagłe ciężkie zagrożenie wymaga pilnej pomocy, niezależnie od wcześniej przyjętego planu.
+
+W fikcyjnej karcie zapisujemy temat, własne słowa osoby, uzgodniony dalszy krok i stan odpowiedzi. Odróżniamy zaznaczenie tematu od jego faktycznego omówienia, a omówienie od rozstrzygnięcia klinicznego. Nie oceniamy zdrowia ani przekonań uczestników. [Stacja F–G](praktyka.md#stacja-f-lista-pytań-i-jej-granice) ćwiczy zachowanie tematów bez automatycznych wniosków.
+
 ## Źródła
 
 1. AHRQ. [Toolkit for Engaging Patients To Improve Diagnostic Safety][1], EN; część dotycząca historii pacjenta.
@@ -48,5 +54,7 @@ W modelu nie zastępujemy pierwszej wersji późniejszym zapisem, lecz zachowuje
 [2]: https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429
 
 3. AHRQ. [Calibrate Dx, przewodnik, część przeglądu procesu diagnostycznego](https://www.ahrq.gov/sites/default/files/publications2/files/calibrate-dx-guide.pdf#page=23), EN, odczyt 28.12.2026. Odsyłacz bez reprodukcji dokumentu.
+
+4. AHRQ. [Strategy 6H: Tools To Help Patients Communicate Their Needs](https://www.ahrq.gov/cahps/quality-improvement/improvement-guide/6-strategies-for-improving/communication/strategy6htools.html), EN, odczyt 28.12.2026. Odsyłacz do źródła, bez reprodukcji formularzy.
 
 Odczyt 28.12.2026. Odsyłacze, nie reprodukcja materiałów. Dalsza rozbudowa do 2500–3500 słów.

@@ -5,3 +5,7 @@ Przygotuj trzy stacje wyłącznie z fikcyjnymi zapisami. Prowadzący sprawdza po
 ## Ocena stacji D–E
 
 Po dwa punkty za karty W7–12 i cztery za obliczenia oraz nazwanie ograniczeń. Oceniaj odróżnienie wiedzy dostępnej w danej chwili od ustaleń późniejszych, nie rozpoznanie kliniczne. H5P pozostaje powiązany.
+
+## Ocena stacji F–G
+
+Dwa punkty za każdą kartę W13–18, cztery za obliczenia oraz nazwanie ograniczeń. Oceniaj odróżnienie zapisania, omówienia i wyjaśnienia tematu. Nie przypisuj rozpoznania ani intencji pacjentowi.
