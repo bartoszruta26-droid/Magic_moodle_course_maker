@@ -142,6 +142,25 @@ Nie rekomendujemy instalowania aplikacji ani zastępowania profesjonalnego wspar
 
 81/624 ≈ 13,0% to prosty udział osób, które przerwały udział, nie wskaźnik niepowodzenia klinicznego. Nie należy obliczać udziału wiarygodnej zmiany bez właściwego mianownika tej analizy. Uczestnik wskazuje miarę, komparator, czas i ograniczenie. Nie wykonujemy żadnych technik psychologicznych ani nie modyfikujemy leczenia; H5P pozostaje powiązany.
 
+## 11. Pracownia H. Wyniki po zakończeniu programu i w odleglejszej obserwacji
+
+W badaniu DiaMind van Son i współautorzy [9] przydzielili losowo 139 osób z cukrzycą typu 1 lub 2 i obniżonym dobrostanem emocjonalnym do grupowej terapii poznawczej opartej na uważności lub grupy oczekującej ze zwykłą opieką (70 i 69 osób). Po zakończeniu aktywnej fazy badania różnice dotyczyły wybranych wyników emocjonalnych oraz jakości życia, lecz nie wykazano istotnego efektu dla HbA1c ani obciążenia specyficznego dla cukrzycy. W odrębnej publikacji z obserwacji sześciomiesięcznej [10] odnotowano utrzymywanie się części różnic w wynikach emocjonalnych. Wynik depresji ocenianej w jednym z narzędzi nie zachował istotności po korekcie wielokrotnych porównań. Odczytując publikację, zachowujemy oddzielnie miarę, czas i metodę analizy. Nie jest to dowód, że dany program zastępuje leczenie endokrynologiczne albo że każda osoba powinna z niego skorzystać.
+
+### Stacja H1. Sześć scenariuszy analizy raportu
+
+| Karta | Materiał fikcyjny | Rozwiązanie modelowe |
+|---|---|---|
+| H1 | Wielkość efektu Cohen d = 0,70 przedstawiono jako 70% wyleczeń. | Rozróżnić standaryzowaną różnicę i odsetek zdarzeń. |
+| H2 | Wynik emocjonalny nazwano potwierdzoną poprawą HbA1c. | Zachować odrębne punkty końcowe i brak istotnego efektu dla HbA1c. |
+| H3 | Publikację po sześciu miesiącach policzono jako nowe badanie 139 osób. | Rozpoznać obserwację tej samej kohorty. |
+| H4 | Wszystkie wyniki jednego narzędzia przeniesiono na inne. | Zachować nazwę miary i sposób analizy. |
+| H5 | Brak istotności po korekcie uznano za dowód braku jakiegokolwiek efektu. | Rozpoznać niepewność, nie wyprowadzać twierdzenia o równoważności. |
+| H6 | Dane grupowe potraktowano jako zalecenie samodzielnej terapii. | Ograniczyć wniosek do badania i kompetentnej opieki. |
+
+### Stacja H2. Metryka porównania
+
+70/139 ≈ 50,4% oraz 69/139 ≈ 49,6% to udziały przydziału losowego, nie odsetki korzyści. Dla każdej publikacji zapisz identyfikator badania, czas, miarę i wynik. Po dwa punkty za pole, bez oceny uczestników. Nie wykonujemy żadnych technik psychologicznych ani testów na osobach, nie zmieniamy leczenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. American Diabetes Association Professional Practice Committee. Facilitating positive health behaviors and well-being to improve health outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [ADA](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
@@ -155,5 +174,8 @@ Nie rekomendujemy instalowania aplikacji ani zastępowania profesjonalnego wspar
 7. Hessler DM, Fisher L, Guzman S, et al. EMBARK: A Randomized, Controlled Trial Comparing Three Approaches to Reducing Diabetes Distress and Improving HbA1c in Adults With Type 1 Diabetes. Diabetes Care. 2024;47:1370–1378. doi:10.2337/dc23-2452. [PubMed PMID 38809903](https://pubmed.ncbi.nlm.nih.gov/38809903/), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji narzędzi i materiałów terapii.
 
 8. Mohr TC, de Wit M, Ehrmann D, et al. Effectiveness of MyDiaMate, an unguided, web-based support tool for adults with type 1 diabetes and elevated diabetes distress: an international, unblinded randomised-controlled trial. EClinicalMedicine. 2026;102:104381. doi:10.1016/j.eclinm.2026.104381. [PMID 43217436](https://pubmed.ncbi.nlm.nih.gov/43217436/), EN, abstrakt odczytany 28.12.2026, odsyłacz bez reprodukcji narzędzi i materiałów terapii.
+
+9. van Son J, Nyklíček I, Pop VJ i wsp. The effects of a mindfulness-based intervention on emotional distress, quality of life, and HbA1c in outpatients with diabetes (DiaMind): a randomized controlled trial. Diabetes Care. 2013;36:823–830. [PMID 23193218](https://pubmed.ncbi.nlm.nih.gov/23193218/), EN, odczyt 28.12.2026.
+10. van Son J, Nyklíček I, Pop VJ i wsp. Mindfulness-based cognitive therapy for people with diabetes and emotional problems: long-term follow-up findings from the DiaMind randomized controlled trial. J Psychosom Res. 2014;77:81–84. [PMID 24913347](https://pubmed.ncbi.nlm.nih.gov/24913347/), EN, odczyt 28.12.2026. Odsyłacze bez odtwarzania narzędzi i materiałów terapii.
 
 Źródła pierwotnego szkicu sprawdzono 24.12.2026; nowe źródło i NG69 sprawdzono 28.12.2026; recenzja kliniczna i próba importu Moodle pozostają otwarte.
