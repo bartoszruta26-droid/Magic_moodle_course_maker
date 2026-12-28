@@ -173,6 +173,21 @@ W fikcyjnym modelu w pomieszczeniu przez 2 godziny zapisano średnio 20 µg/m³,
 
 Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Nie wytwarzamy pyłu, nie przeprowadzamy ekspozycji, nie dokonujemy prób spalania i nie zmieniamy instalacji. W rzeczywistym środowisku analizę urządzeń oraz warunków bezpieczeństwa wykonują właściwi specjaliści. Dotychczasowy H5P pozostaje powiązany.
 
+## Pracownia. Radon: jednostka, miejsce i długość obserwacji
+
+Państwowa Agencja Atomistyki w kampanii [Poznaj Radon][14] opisuje naturalny gaz promieniotwórczy, którego obecności nie można rozpoznać węchem ani wzrokiem. Długotrwałe narażenie na podwyższone stężenie radonu zwiększa ryzyko raka płuca. Stężenie aktywności w powietrzu wyrażane w Bq/m³ nie jest tym samym co indywidualna dawka pochłonięta ani rozpoznanie choroby. W materiałach GIS [15] omówiono trudności interpretowania wyników średniorocznych. Do oceny faktycznego budynku potrzebne są właściwe dane, warunki i metodyka pomiaru; ocenę techniczną powierzamy kompetentnym specjalistom.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| R1 | Brak zapachu nazwano dowodem braku radonu. | Rozróżnić obserwację zmysłową i pomiar instrumentalny. |
+| R2 | Wynik krótkiego pomiaru nazwano średniorocznym. | Zachować faktyczny czas i ograniczenia. |
+| R3 | Wynik z piwnicy przypisano automatycznie pokojowi na piętrze. | Rozróżnić lokalizacje i warunki. |
+| R4 | Wartość Bq/m³ potraktowano jako dawkę dla konkretnej osoby. | Wskazać odrębne wielkości oraz konieczność specjalistycznej oceny. |
+| R5 | Z samej liczby wyprowadzono rozpoznanie choroby. | Oddzielić czynnik ryzyka od diagnozy. |
+| R6 | Uczestnik proponuje wejście do nieznanego pomieszczenia w celu pomiaru. | Nie prowadzić eksperymentu; użyć wyłącznie fikcyjnego raportu. |
+
+W sześciu modelowych kartach pięć zawiera jednostkę, cztery okres obserwacji, trzy oba pola. Oba: 50%; co najmniej jedno: 6/6. Wybierz kartę z brakiem i popraw jej metrykę. Oceniamy dokumentację, nie poziom zagrożenia ani zgodność prawną instalacji; nie dokonujemy rzeczywistych pomiarów. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Household air pollution and health [Internet]. https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health
@@ -192,5 +207,9 @@ Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Nie wy
 12. CDC/NIOSH. [Ventilation FAQs, pytanie 3: CO₂ monitoring](https://www.cdc.gov/niosh/ventilation/faq/), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji.
 
 13. US EPA. [Sources of Indoor Particulate Matter (PM)](https://www.epa.gov/indoor-air-quality-iaq/sources-indoor-particulate-matter-pm), EN; odsyłacz do źródła, odczyt 28.12.2026.
+
+14. PAA. [Poznaj Radon: pomiary radonu][14], PL; odsyłacz do źródła.
+15. GIS. [Informacje dotyczące pomiarów średniorocznego stężenia radonu](https://www.gov.pl/web/gis/informacje-dotyczace-pomiarow-sredniorocznego-stezenia-radonu), PL; odczyt 28.12.2026.
+[14]: https://www.gov.pl/web/poznajradon/pomiaryradonu
 
 Dostęp do źródeł 23.12.2026 i 28.12.2026. Przed publikacją recenzja specjalisty zdrowia środowiskowego, kliniczna i dydaktyczna oraz próbny import Moodle. Jest to pierwszy podrozdział praktyczny, nie wyczerpuje całego modułu 15.
