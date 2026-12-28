@@ -10,3 +10,5 @@
 - [EMA GVP Module VI, VI.B.3](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/guideline-good-pharmacovigilance-practices-gvp-module-vi-collection-management-submission-reports-suspected-adverse-reactions-medicinal-products-rev-2_en.pdf#page=16) i [EMA: Reporting suspected side effects](https://www.ema.europa.eu/en/about-us/what-we-do/safety-medicines/reporting-suspected-side-effects), EN, stacje E1–E2, uzupełnienia i granice wnioskowania. Odczyt 28.12.2026; odsyłacze bez reprodukcji.
 
 - [EMA/198270/2026, podręcznik portalu](https://www.ema.europa.eu/system/files/documents/regulatory-procedural-guideline/adr_web-report-user-guide-en_2026_v22-en.pdf#page=4) i [Viewing a report](https://www.adrreports.eu/en/viewing_reports.html), EN; stacje F1–F2: przypadek, grupa reakcji, zakres aktualizacji i brak mianownika ekspozycji. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+- [Blumenthal i wsp., 2018, BMJ](https://www.bmj.com/content/361/bmj.k2400), EN, CC BY-NC; stacje G1–G2: znaczenie metryki wpisu oraz różnica między miarą względną i bezwzględną. Odczyt 28.12.2026, odsyłacz bez reprodukcji tabel.

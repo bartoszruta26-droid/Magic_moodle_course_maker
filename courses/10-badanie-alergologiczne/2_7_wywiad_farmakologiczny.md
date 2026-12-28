@@ -144,6 +144,31 @@ W czysto fikcyjnym modelu 40 różnych przypadków, grupa A obejmuje 22, grupa B
 
 Ocenianie: za każdą kartę jeden punkt za poprawne nazwanie jednostki i jeden za ograniczenie interpretacji; cztery punkty za rachunek i wyjaśnienie mianownika. Nie używamy przekazu jako podstawy do rozpoczęcia, zmiany lub przerwania leczenia. W rzeczywistym bezpośrednim zagrożeniu życia należy wezwać 112/999.
 
+## 2.7.9. Pracownia G. Znaczenie metryki dawnego wpisu dla opieki
+
+Dawny wpis o alergii na lek ma znaczenie dla zespołu także wówczas, gdy nie zachował się pełny opis pierwotnego zdarzenia. W tym przypadku konieczne jest rozróżnienie treści wpisu, stanu wiedzy o reakcji i późniejszej specjalistycznej oceny. Nie należy ani ignorować ostrzeżenia, ani nadawać niezweryfikowanej informacji statusu rozpoznania o znanym mechanizmie. Właściwe pytanie do zespołu dotyczy źródła, rodzaju dokumentu, zakresu oceny i możliwości wyjaśnienia rozbieżności, a nie samodzielnej zgody na zmianę leku.
+
+W dopasowanym badaniu kohortowym Blumenthal i współautorów z 2018 r. [11] analizowano 301 399 dorosłych w brytyjskiej podstawowej opiece zdrowotnej w latach 1995–2015. U 64 141 odnotowano wpis o alergii na penicylinę, a 237 258 stanowiło grupę porównawczą. Badana cecha była wpisem w dokumentacji; autorzy uwzględnili również wpisy dotyczące nietolerancji i innych działań niepożądanych. Nie była to kohorta wyłącznie osób z potwierdzoną alergią immunologiczną.
+
+Po uwzględnieniu współzmiennych oszacowany iloraz hazardów dla nowych zdarzeń związanych z MRSA wynosił 1,69 (95% CI 1,51–1,90), a dla C. difficile 1,26 (95% CI 1,12–1,40). Autorzy podali odpowiadające skorygowane różnice częstości 49 i 27 na 100 000 osobolat. Miara względna i bezwzględna odpowiadają na różne pytania. Nie można z ilorazu hazardów odczytać prawdopodobieństwa konkretnej osoby ani ustalić skutku samodzielnego usunięcia wpisu. Badanie obserwacyjne wskazuje na znaczenie dokumentacji i dalszej oceny przez kompetentny zespół, nie na konieczność zastosowania konkretnych antybiotyków.
+
+### Stacja G1 — zakres danych populacyjnych
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| WF31 | Wszystkie wpisy w badaniu nazwano alergiami potwierdzonymi przez specjalistę. | Odtworzyć definicję badanej cechy, oddzielić zapis od rozpoznania. |
+| WF32 | HR 1,69 odczytano jako 69 nowych zdarzeń u 100 osób. | Rozróżnić iloraz hazardów i bezwzględne prawdopodobieństwo. |
+| WF33 | Różnicę 49 na 100 000 osobolat opisano jako 49% osób. | Zachować jednostkę osoboczasu i właściwy mianownik. |
+| WF34 | Dopasowane porównanie kohort nazwano randomizacją. | Rozpoznać typ badania i możliwość pozostałych czynników zakłócających. |
+| WF35 | Na podstawie populacyjnego związku zaproponowano samodzielne usunięcie ostrzeżenia. | Zachować informację i skierować potrzebę wyjaśnienia do specjalisty. |
+| WF36 | Osoba zgłasza nowe ciężkie pogorszenie przed wyjaśnieniem wpisu. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+### Stacja G2 — jednostka, źródło i bezpieczny przekaz
+
+W całkowicie fikcyjnej tablicy badawczej dwie grupy mają po 10 000 osobolat obserwacji. Odnotowano odpowiednio 15 i 10 zdarzeń. Różnica częstości wynosi 5/10 000 osobolat, czyli 50/100 000 osobolat. Iloraz częstości wynosi 1,5. Nie jest to HR z badania Blumenthal ani odsetek osób z alergią. Nie możemy utożsamić osobolat z liczbą osób, nie znamy także indywidualnych okresów obserwacji.
+
+Zaprojektuj dla dwóch kart zwięzły przekaz organizacyjny: co rzeczywiście znajduje się w dokumentacji, co pozostaje nieznane, czy istnieje późniejszy wynik oceny oraz kto może wyjaśnić rozbieżność. Następnie odróżnij informację źródłową od wniosku badawczego i wskaż, dlaczego proponowany krok nie wymaga samodzielnego rozstrzygania alergii. Ocena (8 pkt): poprawne rozróżnienie czterech pól po dwa. Brak uprawnień do zmiany ostrzeżeń lub leczenia obowiązuje niezależnie od punktacji. W warsztacie nie korzystamy z produktów rzeczywistych, nie wykonujemy prób ekspozycji i nie oceniamy danych pacjentów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Drug allergy: diagnosis and management, CG183, 1.2, s. 15–16](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=15), EN.
@@ -160,5 +185,7 @@ Ocenianie: za każdą kartę jeden punkt za poprawne nazwanie jednostki i jeden 
 
 9. EMA. [EudraVigilance public web report user guide, EMA/198270/2026, s. 4](https://www.ema.europa.eu/system/files/documents/regulatory-procedural-guideline/adr_web-report-user-guide-en_2026_v22-en.pdf#page=4), EN, zakres i ograniczenia danych.
 10. EMA. [Data source](https://www.adrreports.eu/en/data_source.html) oraz [Viewing a report](https://www.adrreports.eu/en/viewing_reports.html), EN, przypadki, uzupełnienia i grupy reakcji; odczyt 28.12.2026, wyłącznie odsyłacze.
+
+11. Blumenthal KG, Lu N, Zhang Y, Li Y, Walensky RP, Choi HK. Risk of meticillin resistant Staphylococcus aureus and Clostridium difficile in patients with a documented penicillin allergy: population based matched cohort study. BMJ. 2018;361:k2400. [doi:10.1136/bmj.k2400](https://www.bmj.com/content/361/bmj.k2400), EN, CC BY-NC; odczyt 28.12.2026, odsyłacz bez reprodukcji tabel i tekstu publikacji.
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. H5P content-only wymaga walidacji renderowania i importu, rozdział do dalszej rozbudowy 2500–3500 słów i niezależnej recenzji.
