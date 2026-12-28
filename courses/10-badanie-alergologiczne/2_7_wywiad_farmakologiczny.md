@@ -79,6 +79,27 @@ Zespół otrzymuje fikcyjne zestawienia oznaczone A (dawny wykaz), B (relacja os
 
 W 16 modelowych kartach 12 wskazuje datę dokumentu, 11 źródło, osiem oba pola. Oba: 50%; co najmniej jedno: 15/16; żadnego: 1/16. To kontrola dokumentacji, nie miernik występowania alergii lub działań niepożądanych. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Nie wysyłamy zgłoszeń, nie korzystamy z rzeczywistych danych i nie wykonujemy żadnych prób farmakologicznych. Dotychczasowy H5P pozostaje powiązany.
 
+## 2.7.6. Pracownia D. Identyfikacja produktu, kontekst i identyfikowalność zapisu
+
+W wytycznej NICE CG183, 1.2.3 [5], opis podejrzewanej alergii ma wiązać informacje o produkcie, okolicznościach jego stosowania i zgłaszanym zdarzeniu. Nazwa handlowa i nazwa substancji stanowią odmienne informacje; aktualizując wykaz, nie wolno zakładać, że podobna nazwa oznacza ten sam produkt. Potrzebny jest również kontekst pierwotnego wskazania oraz chronologia zdarzenia. W warsztacie nie próbujemy odtwarzać pogłębionego wywiadu klinicznego na osobie, nie określamy dawki i nie rozstrzygamy, czy produkt jest bezpieczny.
+
+URPL [2,6] podkreśla, że zgłoszenie dotyczące podejrzewanego działania niepożądanego nie wymaga od osoby zgłaszającej uprzedniego udowodnienia przyczyny. Informacje dodatkowe pomagają w późniejszej ocenie. W szczególności nie należy tworzyć brakujących danych w celu zwiększenia kompletności formularza. Zgłoszenie nadzoru farmakologicznego i zapis kliniczny pełnią różne funkcje, dlatego nie traktujemy wysłanego zgłoszenia jako potwierdzenia rozpoznania alergii.
+
+### Stacja D1. Trzy niezgodne pola
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| WF13 | Relacja zawiera nazwę handlową, dokument wskazuje wyłącznie substancję. | Nie łączyć automatycznie zapisów; właściwa identyfikacja i źródło. |
+| WF14 | Brakuje informacji o pierwotnym celu zastosowania. | Oznaczyć brak; nie wnioskować o rozpoznaniu z samej nazwy. |
+| WF15 | Formularz ma datę zgłoszenia, brak daty reakcji. | Nie zamieniać dat, zachować rzeczywisty zakres informacji. |
+| WF16 | Przy dwóch produktach pozostaje niejasne, którego dotyczy opis. | Zachować odrębne pozycje i skierować pytanie do odpowiedzialnego zespołu. |
+| WF17 | Wewnętrzny rejestr ma status „zgłoszono”, uznano alergię za potwierdzoną. | Odróżnić nadzór nad bezpieczeństwem i ocenę specjalisty. |
+| WF18 | W modelu brak informacji o sposobie stosowania, dopisano ją z założenia. | Usunąć założenie z roboczej notatki i oznaczyć brak danych. |
+
+### Stacja D2. Dokumentacja bez dopisywania danych
+
+W 18 fikcyjnych rekordach 14 zawiera metrykę produktu, 12 opis okoliczności i dziewięć oba pola. Oba: 9/18 = 50%; tylko produkt: 5; tylko okoliczności: 3; żadne: 2. Nie jest to miara potwierdzenia alergii ani częstości działań niepożądanych. Uczestnik wybiera dwa rekordy, wyjaśnia różnice między formularzem zgłoszeniowym i notatką kliniczną oraz formułuje pytanie do właściwego specjalisty. Nie wysyła formularzy i nie odtwarza rzeczywistej historii leczenia. Przy faktycznym bezpośrednim zagrożeniu życia należy natychmiast wezwać 112/999. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Drug allergy: diagnosis and management, CG183, 1.2, s. 15–16](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=15), EN.
@@ -86,5 +107,8 @@ W 16 modelowych kartach 12 wskazuje datę dokumentu, 11 źródło, osiem oba pol
 
 3. NICE. [Medicines optimisation, NG5, 1.3, s. 19](https://www.nice.org.uk/guidance/ng5/resources/medicines-optimisation-the-safe-and-effective-use-of-medicines-to-enable-the-best-possible-outcomes-pdf-51041805253#page=19), EN.
 4. NICE. [Drug allergy, CG183, 1.3.5–1.3.6, s. 18](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=18), EN, odsyłacze bez reprodukcji dokumentów.
+
+5. NICE. [Drug allergy, CG183, 1.2.3, s. 16](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=16), EN, zakres dokumentacji; odsyłacz bez reprodukcji dokumentu.
+6. URPL. [Jak zgłosić działanie niepożądane](https://www.gov.pl/web/urpl/jak-zglosic-dzialanie-niepozadane2), PL, oraz [Minimum informacji](https://www.gov.pl/web/urpl/minimum-informacji3), PL, ponowny odczyt 28.12.2026; wyłącznie odsyłacze.
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. H5P content-only wymaga walidacji renderowania i importu, rozdział do dalszej rozbudowy 2500–3500 słów i niezależnej recenzji.

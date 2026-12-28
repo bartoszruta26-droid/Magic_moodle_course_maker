@@ -4,3 +4,5 @@
 - [NICE CG183, 1.2](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=15), EN; [URPL, minimum informacji](https://www.gov.pl/web/urpl/minimum-informacji3), PL; odczyt 28.12.2026, odsyłacze bez reprodukcji.
 
 - [NICE NG5, s. 19](https://www.nice.org.uk/guidance/ng5/resources/medicines-optimisation-the-safe-and-effective-use-of-medicines-to-enable-the-best-possible-outcomes-pdf-51041805253#page=19) i [CG183, s. 18](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=18), EN; stacje C1–C2, zakres uzgadniania wykazu i aktualizacji po ocenie specjalisty, odczyt 28.12.2026, odsyłacze bez reprodukcji.
+
+- [NICE CG183, 1.2.3](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=16), EN; [URPL](https://www.gov.pl/web/urpl/minimum-informacji3), PL, stacje D1–D2. Odczyt 28.12.2026; metryka produktu i odróżnienie zgłoszenia od oceny, odsyłacze bez reprodukcji formularzy.
