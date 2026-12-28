@@ -133,6 +133,21 @@ Wspólny standard SNMMI/EANM/ACNM/ANZSNM z 2026 r., część VII, rozróżnia op
 
 **Obliczenie i wniosek.** W 16 modelowych raportach 12 wskazuje technikę, 10 jasno określa zakres porównania, osiem oba warunki. Oba: 50%; co najmniej jedno: 14/16=87,5%. Dwa nie mają żadnego. To kompletność informacji, nie czułość badania. Zadania wykonujemy na fikcyjnych danych, bez kwalifikacji do obrazowania. Dotychczasowy H5P pozostaje powiązany. Punktacja warsztatowa: po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem ograniczenia.
 
+## 6b. Pracownia. Wywiad przed interpretacją FDG-PET/CT — zdarzenia współistniejące
+
+W wytycznych EANM/SNMMI dotyczących FDG-PET w zakażeniach i zapaleniach (2025) podkreśla się znaczenie dokumentowania stanu klinicznego i wcześniejszych interwencji, m.in. zabiegów, szczepień, leczenia, chorób współistniejących oraz znanych procesów zapalnych. Wykorzystujemy ten przykład do rozumienia wpływu kontekstu na interpretację sygnału, nie jako protokół obrazowania onkologicznego. Zdarzenie poprzedzające badanie może stanowić ważną informację dla specjalisty, ale zbieżność czasowa nie jest dowodem etiologii wykazanego wychwytu. Lokalizacja i data zdarzenia oraz typ badania powinny być zapisane odrębnie. Nie podejmujemy indywidualnych decyzji o powtarzaniu obrazu, podawaniu znacznika lub zmianie leczenia.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MN19 | W raporcie odnotowano niedawny zabieg, ale brak jego lokalizacji. | Zachować brak; nie przypisywać sygnału jednej przyczynie. |
+| MN20 | Zapis o szczepieniu nie zawiera daty ani strony. | Wskazać ograniczenie kontekstu. |
+| MN21 | Każdy nowy wychwyt uznano za potwierdzenie przerzutu. | Oddzielić wynik obrazowy od właściwej oceny etiologicznej. |
+| MN22 | W raporcie opisano zmienione leczenie, brak czasu zmiany. | Zachować chronologię i przekazać brak odpowiedzialnej osobie. |
+| MN23 | Nie wpisano informacji o zapaleniu, więc uznano je za wykluczone. | Rozróżnić brak danych od ujemnego wyniku. |
+| MN24 | W scenariuszu pojawia się nowe ciężkie zagrożenie oddechowe. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+**Rachunek kontroli:** w 16 syntetycznych raportach 12 wskazuje datę potencjalnie istotnego zdarzenia, 10 lokalizację, osiem oba. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt historii zdarzeń, nie rozpoznanie onkologiczne. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Dotychczasowy H5P pozostaje powiązany.
+
 ## 7. Ocena i źródła
 
 Rubryka (0–4 punkty za każde): opis właściwego pytania, rozróżnienie metod, dostrzeżenie ograniczeń, bezpieczeństwo i przekazanie do pełnej oceny. Błąd krytyczny: wejście do strefy MR bez weryfikacji, utożsamienie niediagnostycznego badania z wynikiem ujemnym, opóźnianie pomocy nagłej lub samodzielne rozpoznanie choroby z pojedynczej wartości obrazowej.
@@ -154,5 +169,7 @@ Rubryka (0–4 punkty za każde): opis właściwego pytania, rozróżnienie meto
 [11]: https://doi.org/10.1007/s00259-021-05624-5
 
 12. SNMMI/EANM/ACNM/ANZSNM. [Procedure Standard/Procedure Guideline for Ventilation–Perfusion Pulmonary Scintigraphy](https://pmc.ncbi.nlm.nih.gov/articles/PMC13834498/). J Nucl Med Technol. 2026;54:348–369, §VII, EN. Odsyłacz do tekstu, odczyt 28.12.2026; bez reprodukcji.
+
+13. EANM/SNMMI. [Guideline/procedure standard for FDG PET in infection and inflammation, część dotycząca kontekstu klinicznego](https://pmc.ncbi.nlm.nih.gov/articles/PMC11732780/pdf/#page=21), EN, odczyt 28.12.2026. Odsyłacz, bez reprodukcji procedury.
 
 Źródła sprawdzone 24 i 28.12.2026. Diagram i opisy autorskie. Niezależna recenzja oraz próbny import Moodle pozostają otwarte.
