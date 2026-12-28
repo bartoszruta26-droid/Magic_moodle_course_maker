@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 428" role="img" aria-labelledby="t d">
+<title id="t">Funkcje tekstu: R M P Z</title>
+<desc id="d">R opis przedmiotu, M wyjaśnienie kodu, P organizacja formy, Z jawny cel. Funkcje współistnieją, Z nie jest funkcją modelu Jakobsona.</desc>
+<rect width="760" height="428" rx="18" fill="#eef2f6"/>
+<g font-family="sans-serif" fill="#18324a">
+<text x="30" y="40" font-weight="bold" font-size="24">Trzy funkcje i jawny cel</text>
+<rect x="28" y="65" width="342" height="145" rx="12" fill="#dbeafe"/>
+<text x="45" y="97" font-weight="bold" font-size="21">R · stan przedmiotu</text>
+<rect x="45" y="115" width="90" height="60" rx="8" fill="#fff" stroke="#2563eb"/>
+<text x="73" y="152" font-size="22">Q</text>
+<text x="156" y="139" font-size="18">Teczka 2</text><text x="156" y="164" font-size="16">jedna Q</text>
+<rect x="390" y="65" width="342" height="145" rx="12" fill="#fef3c7"/>
+<text x="407" y="97" font-weight="bold" font-size="21">M · znaczenie kodu</text>
+<text x="407" y="136" font-size="19">Q = koperta</text>
+<text x="407" y="163" font-size="16">z dodatkami</text>
+<rect x="28" y="226" width="342" height="145" rx="12" fill="#dcfce7"/>
+<text x="45" y="258" font-weight="bold" font-size="21">P · forma napisu</text>
+<text x="45" y="293" font-size="19">Karta przy karcie</text>
+<text x="45" y="330" font-size="19">Opis przy opisie</text>
+<rect x="390" y="226" width="342" height="145" rx="12" fill="#ede9fe"/>
+<text x="407" y="258" font-weight="bold" font-size="21">Z · cel zadania</text>
+<text x="407" y="291" font-size="18">Legenda? M</text>
+<text x="407" y="325" font-size="18">Spis? R</text>
+<text x="30" y="405" font-weight="bold" font-size="16">Funkcja dominująca nie musi być jedyna, forma nie stanowi dowodu.</text>
+</g></svg>
