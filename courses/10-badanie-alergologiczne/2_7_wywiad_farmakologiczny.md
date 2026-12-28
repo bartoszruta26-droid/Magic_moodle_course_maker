@@ -1,0 +1,64 @@
+# 2.7. Wywiad farmakologiczny
+
+[Spis treści](course.md) · [Pracownia interaktywna H5P](h5p/02_07_cztery_pola_wywiadu_farmakologicznego.h5p) · [Rejestr multimediów](media/02_07_rejestr.md)
+
+> Projekt do niezależnego przeglądu alergologa i farmaceuty. Wszystkie karty są fikcyjne. Nie przyjmujemy, nie podajemy ani nie odstawiamy leków, nie przeprowadzamy prób ponownej ekspozycji czy testów, nie zbieramy wywiadów na rzeczywistych osobach. Materiał nie jest narzędziem samodiagnozy.
+
+## 2.7.1. Cele i znaczenie informacji o lekach
+
+Wywiad farmakologiczny służy uporządkowaniu historii stosowania produktów leczniczych, zgłaszanych reakcji i informacji o wcześniejszej ocenie. W alergologii zależność czasowa między stosowaniem produktu i reakcją jest pytaniem do dalszej oceny, a nie automatycznym potwierdzeniem mechanizmu immunologicznego. Działania niepożądane mogą mieć rozmaite przyczyny. Osoba może również zgłaszać reakcję na produkt, którego nazwy nie pamięta, albo dysponować starym wpisem bez dokumentacji rozstrzygającej. Nie wnioskujemy o bezpieczeństwie ponownego użycia na podstawie braku dokładnej nazwy lub samodzielnego odczytu karty.
+
+Po ukończeniu modułu uczestnik rozróżnia status informacji o reakcji, porządkuje fikcyjne źródła, odnajduje nieznane pola i przedstawia neutralny przekaz właściwemu zespołowi. Rozumie różnicę między zgłoszeniem podejrzenia a specjalistyczną oceną. Potrafi wskazać, że stan nagły nie może czekać na uzupełnienie historii.
+
+## 2.7.2. Metryka i status wiedzy
+
+NICE CG183 w części 1.2 [1] opisuje sposób dokumentowania informacji o alergii na leki. Oddziela odnotowaną alergię od sytuacji, w której nie jest ona znana, oraz od sytuacji, kiedy danych nie da się ustalić. Informację o alergii należy zachować odrębnie od opisu innych działań niepożądanych (1.2.5). Gdy istnieje podejrzenie reakcji, szczegółowy zapis ma opisać produkt, okoliczności i przebieg, a nie nadawać hipotezie status pewnego rozpoznania. Plan wynikający z oceny specjalistycznej pozostaje w dokumentacji z właściwą datą i źródłem.
+
+| Pole | Co analizujemy na fikcyjnej karcie | Ograniczenie |
+|---|---|---|
+| Produkt | Nazwa podana w relacji lub źródle, postać, identyfikacja | Nie ustalamy produktu z koloru opakowania. |
+| Opis reakcji | Relacja o objawach oraz ich kontekst | Nie zamieniamy relacji w rozpoznanie. |
+| Chronologia | Daty stosowania, początku reakcji i dokumentu | Zgodność czasowa nie dowodzi przyczyny. |
+| Status | Podejrzenie, ocena udokumentowana lub brak danych | Brak informacji nie oznacza braku alergii. |
+| Źródło | Własna relacja, dokument specjalisty, inny zapis | Rozbieżności nie usuwamy przez zgadywanie. |
+
+Nie przepisujemy w kursie zaleceń dotyczących konkretnych produktów lub grup leków, nie dokonujemy oceny współstosowania leków ani nie sugerujemy na podstawie tabeli, że dowolny zamiennik będzie bezpieczny.
+
+~~~mermaid
+flowchart TD
+ A[Modelowa relacja] --> B[Identyfikacja produktu i zrodla]
+ B --> C[Chronologia i opis]
+ C --> D{Czy status jest ustalony?}
+ D -->|Nie| E[Jawne oznaczenie niepewnosci]
+ D -->|Tak| F[Zachowaj metryke rozpoznania]
+ E --> G[Przekaz do wlasciwego zespolu]
+ F --> G
+~~~
+
+Alternatywa tekstowa: od relacji przechodzimy do identyfikacji i chronologii. Rozpoznanie odnotowane przez kompetentnego klinicystę ma źródło; przy braku danych zachowujemy niepewność. Schemat nie stanowi algorytmu rozpoznania. W realnej sytuacji gwałtownych trudności w oddychaniu, utraty świadomości lub bezpośredniego zagrożenia życia należy natychmiast wezwać 112/999.
+
+## 2.7.3. Pracownia A: trzy dokumenty
+
+W modelu A pacjent opisuje nieokreśloną reakcję sprzed lat. W B podano handlową nazwę produktu, ale bez daty. W C odnotowano późniejszą ocenę specjalistyczną, jednak nie wiadomo, czy dotyczyła tego samego produktu. Uczestnik sporządza trzy krótkie zapisy, zachowując pochodzenie i datę informacji. Nie łączy relacji z różnymi nazwami produktu bez weryfikacji. Nie kontaktujemy się z rzeczywistymi osobami.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WF1 | Zapis „brak danych” zmieniono na „brak alergii”. | Zachować nieznany status, przekazać potrzebę wyjaśnienia. |
+| WF2 | Zgłoszenie reakcji uznano za potwierdzenie alergii immunologicznej. | Rozdzielić relację i rozpoznanie specjalistyczne. |
+| WF3 | Dwie nazwy handlowe uznano za identyczny produkt bez sprawdzenia. | Zachować oba źródła; właściwa identyfikacja przez zespół. |
+| WF4 | Data wpisu różni się od daty zdarzenia. | Nie utożsamiać chronologii dokumentu z początkiem reakcji. |
+| WF5 | Późniejsze ustalenie specjalisty dotyczyło innej substancji. | Nie przenosić statusu na wszystkie produkty. |
+| WF6 | Model opisuje ciężkie nagłe pogorszenie i zaburzenia oddychania. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+## 2.7.4. Pracownia B: zgłoszenie i ocena
+
+URPL w objaśnieniu minimalnego zakresu informacji [2] rozróżnia formalną kompletność zgłoszenia od wystarczających danych do późniejszej oceny. Osoba zgłaszająca nie ma obowiązku rozstrzygnięcia związku przyczynowego. Zgłoszenie może być ważne dla nadzoru nad bezpieczeństwem, ale nie zastępuje konsultacji medycznej. W kursie nie wysyłamy zgłoszeń i nie wykorzystujemy realnych danych. Uczestnik opisuje hipotetyczny problem i właściwie nazywa niewiadome, nie rekomenduje działań farmakologicznych.
+
+W 12 umownych kartach dziewięć określa produkt, osiem podaje chronologię, sześć oba pola. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To kompletność dokumentacji, nie odsetek alergii. Zaliczenie: po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Ocena dotyczy wyłącznie analizy fikcyjnych materiałów.
+
+## Źródła
+
+1. NICE. [Drug allergy: diagnosis and management, CG183, 1.2, s. 15–16](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=15), EN.
+2. URPL. [Minimum informacji w zgłoszeniu](https://www.gov.pl/web/urpl/minimum-informacji3), PL, oraz [Jak zgłosić działanie niepożądane](https://www.gov.pl/web/urpl/jak-zglosic-dzialanie-niepozadane2), PL.
+
+Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. H5P content-only wymaga walidacji renderowania i importu, rozdział do dalszej rozbudowy 2500–3500 słów i niezależnej recenzji.
