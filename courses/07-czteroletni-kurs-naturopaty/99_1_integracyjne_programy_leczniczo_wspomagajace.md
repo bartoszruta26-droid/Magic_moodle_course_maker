@@ -100,6 +100,32 @@ Notatka dla zespołu zawiera fakty: co uzgodniono, co faktycznie wykonano, jak o
 
 Uczestnik przedkłada jedną kartę programu: cel osoby, istniejący plan, określone role, ryzyko, uzasadnienie proponowanych działań, kryteria kontroli i przerwania. Ocenia się po 0–4 pkt za cel i zakres, dowody, bezpieczeństwo, rachunki i komunikację. Próg 16/20 oraz brak błędu krytycznego: zastąpienie dotychczasowego leczenia nieuzasadnioną metodą, zwłoka w pilnej pomocy lub naruszenie zgody osoby. Po błędzie konieczne jest powtórzenie ćwiczenia z innymi danymi.
 
+## 8. Pracownia czwarta: porównanie opcji na jednakowej skali
+
+NICE NG197, zalecenia 1.2.10–1.2.14 oraz 1.4.5–1.4.11 [6], rozpatruje wybór wraz z osobą, w tym możliwość pozostawienia obecnego planu bez dodatkowej metody, odpowiedni czas na pytania oraz komunikowanie korzyści i ryzyka przy porównywalnych mianownikach i okresach. To zasady komunikacji w profesjonalnej opiece, nie potwierdzenie skuteczności naturopatii. NCCIH [7] odróżnia wiarygodność badań naukowych od przekazów reklamowych i zaleca sprawdzenie danych o bezpieczeństwie konkretnej praktyki. Brak danych nie jest dowodem bezpieczeństwa.
+
+### Fikcyjne ćwiczenie rachunkowe, niezwiązane z rzeczywistą metodą
+
+| Model | Zdarzenie X w okresie 30 dni | Brak zarejestrowanego zdarzenia X |
+|---|---:|---:|
+| A | 8/100 | 92/100 |
+| B | 12/100 | 88/100 |
+
+Różnica wynosi cztery punkty procentowe. Względem A odsetek w B jest o 50% większy; obie wartości opisują matematycznie tę samą różnicę, ale jej znaczenie zależy od bezwzględnego poziomu. Nie wiadomo, czy zdarzenie X jest korzystne, szkodliwe, jak je mierzono ani czy grupy są porównywalne. Dlatego nie wolno na tej podstawie rekomendować metody. W szczególności nie traktujemy „braku zarejestrowanego zdarzenia” jako zapewnienia, że nie wystąpiło, jeżeli kompletność obserwacji jest nieustalona.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| IP1 | Reklama podaje wyłącznie wzrost względny. | Wymagać obu liczników i mianowników oraz okresu. |
+| IP2 | Dwa wyniki po 30 i 90 dniach zestawiono bez wyjaśnienia. | Zachować odrębne przedziały czasowe. |
+| IP3 | Brak informacji o działaniach niepożądanych nazwano całkowitym bezpieczeństwem. | Oznaczyć brak danych. |
+| IP4 | Osoba chce zachować obecny plan bez dodatkowych produktów. | Uszanować wybór; nie wywierać nacisku. |
+| IP5 | Korzyść z fikcyjnego badania grupowego przedstawiono jako gwarancję indywidualną. | Rozróżnić dane zbiorcze i niepewność. |
+| IP6 | W scenariuszu dodatkowa metoda opóźnia pilną pomoc. | Nie zastępować opieki, a w realnym zagrożeniu natychmiast wezwać 112/999. |
+
+Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Wszystkie dane są wymyślone, nie określają parametrów dowolnego produktu i nie są planem leczenia. 
+
+[H5P: cztery pola porównania opcji](h5p/99_01_cztery_pola_porownania_opcji.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: obie tabele. Wspólny szablon graficzny, zoptymalizowane PNG; pakiet content-only, renderowanie i import otwarte.
+
 ## Bibliografia
 
 1. WHO. Global traditional medicine strategy 2025–2034. 2025. [WHO](https://www.who.int/publications/i/item/9789240113176).
@@ -108,4 +134,7 @@ Uczestnik przedkłada jedną kartę programu: cel osoby, istniejący plan, okre�
 4. NICE. Shared decision making. NG197. [Wytyczne](https://www.nice.org.uk/guidance/ng197).
 5. NCCIH. Safe Use of Complementary Health Products and Practices. [NCCIH](https://www.nccih.nih.gov/health/safety).
 
-Źródła sprawdzone 23.12.2026. Przykłady, dane i diagram autorskie; niezależna recenzja kliniczna, walidacja diagramu i próba importu Moodle pozostają do wykonania.
+6. NICE. [Shared decision making NG197, §1.2.10–1.2.14, 1.4.5–1.4.11](https://www.nice.org.uk/guidance/ng197/chapter/Recommendations), EN, odczyt 28.12.2026.
+7. NCCIH. [Be an Informed Consumer](https://www.nccih.nih.gov/health/be-an-informed-consumer), EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+Źródła sprawdzone 23 i 28.12.2026. Przykłady, dane i diagram autorskie; niezależna recenzja kliniczna, walidacja diagramu i próba importu Moodle pozostają do wykonania.
