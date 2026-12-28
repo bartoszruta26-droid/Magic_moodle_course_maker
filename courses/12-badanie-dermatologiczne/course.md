@@ -80,6 +80,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 3.3.2. Wywiad rodzinny
 - 3.3.3. Sen i jakość życia
 
+[Teoria](modul-03/03-03/rozdzial.md)
+
 ## Moduł 4. Przygotowanie badania
 
 ### 4.1. Stanowisko
