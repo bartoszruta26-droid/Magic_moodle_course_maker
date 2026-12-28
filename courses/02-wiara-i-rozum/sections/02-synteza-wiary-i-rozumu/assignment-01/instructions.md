@@ -208,6 +208,21 @@ Zapisz w dwóch kolumnach: co przemawia przeciw zarzutowi oraz co stanowi niezal
 
 W końcowej autokontroli wybierz jeden akapit własnego szkicu, zaznacz jego funkcję i odszukaj właściwe miejsce w źródle. Zadanie nie dodaje osobnego kryterium ani limitu do pracy 1000 słów. Rubryka i waga kursowa pozostają bez zmian.
 
+## 13. Pracownia: zakres poznania empirycznego i twierdzenia metafizyczne
+
+W [Fides et ratio, nr 83](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) Jan Paweł II opowiada się za filozofią zdolną do badania wymiaru metafizycznego rzeczywistości. W pracy akademickiej należy odróżnić tę tezę encykliki od wyników badań doświadczalnych i od własnego argumentu za konkretną tezą metafizyczną. Samo określenie czegoś jako empiryczne lub nieempiryczne nie przesądza prawdziwości wypowiedzi. Różne pytania wymagają adekwatnej metody uzasadnienia; nie wolno dowolnie zamieniać kryteriów.
+
+| Karta | Fikcyjny błąd w eseju | Kierunek recenzji |
+|---|---|---|
+| A23 | Wynik pomiaru uznano bez dodatkowego uzasadnienia za rozstrzygnięcie każdego pytania o sens. | Wskazać brak przesłanki łączącej oba porządki. |
+| A24 | Tezę metafizyczną przedstawiono jako odczyt z aparatury. | Odróżnić rodzaj twierdzenia od metody. |
+| A25 | Brak danych empirycznych uznano za kompletny argument za dowolną tezą. | Wymagać pozytywnego uzasadnienia, nie argumentu z niewiedzy. |
+| A26 | Uczestnik przypisuje encyklice dokładny wniosek, którego nie wskazał w tekście. | Sprawdzić fragment, zapisać osobno interpretację. |
+| A27 | W recenzji skrytykowano osobę zamiast rozumowania. | Wskazać konkretną przesłankę i jej ograniczenie. |
+| A28 | Wniosek opiera się na słowie używanym w dwóch znaczeniach. | Wyjaśnić oba znaczenia i sprawdzić, czy przejście jest uzasadnione. |
+
+Wybierz dwa zdania ze szkicu własnego eseju i zaznacz ich rodzaj: opis, zasada, interpretacja lub wniosek. Własnymi słowami podaj, czego źródło nie rozstrzyga. Nie żąda się od uczestnika ujawniania osobistych przekonań. Warsztat służy autokontroli argumentacji; dotychczasowe 1000 słów, rubryka i waga pozostają bez zmian.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
@@ -219,5 +234,7 @@ W końcowej autokontroli wybierz jeden akapit własnego szkicu, zaznacz jego fun
 5. Tomasz z Akwinu. [Summa theologiae I, q. 2, a. 2, ad 1](https://www.corpusthomisticum.org/sth1002.html), Corpus Thomisticum, LA; dostęp 26.12.2026. Odsyłacz do tekstu, bez reprodukcji.
 
 6. Jan Paweł II. [Fides et ratio, nr 45, tekst łaciński](https://www.vatican.va/content/john-paul-ii/la/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), LA; dostęp 27.12.2026. Tekst SCG [1] odczytano ponownie.
+
+7. Jan Paweł II. [Fides et ratio, nr 83](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 28.12.2026. Odsyłacz bez reprodukcji.
 
 **Status:** brak niezależnej recenzji i testu importu Moodle; diagram ma opis alternatywny.
