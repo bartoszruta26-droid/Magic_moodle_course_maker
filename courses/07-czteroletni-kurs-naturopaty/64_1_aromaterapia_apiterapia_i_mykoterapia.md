@@ -99,6 +99,23 @@ National Cancer Institute w opracowaniu PDQ dotyczącym grzybów leczniczych opi
 
 W syntetycznym zbiorze 20 artykułów 14 identyfikuje dokładną postać preparatu, 10 określa kliniczny punkt końcowy, osiem oba pola. Oba: 40%, co najmniej jedno: 80%, cztery nie mają żadnego. To audyt kompletności, nie określenie skuteczności preparatów. Nie wykonujemy żadnych ekspozycji, prób spożycia ani badań na osobach. [H5P: cztery pola oceny dowodów](h5p/64_01_cztery_pola_oceny_dowodow.h5p): klikalna plansza, cztery wybierane obrazy, autorski GIF 3,2 s i trzy zadania z wyjaśnieniami. Alternatywa: tabela. Pakiet content-only, render i Moodle otwarte.
 
+## 5b. Pracownia E. Miód spożywczy, specjalistyczny opatrunek i zakres dowodów
+
+W przeglądzie Cochrane z 2015 r. dotyczącym miejscowego stosowania miodu w ranach uwzględniono 26 badań z 3011 uczestnikami [8]. Populacje, rodzaje ran i metody porównawcze były zróżnicowane. Dla niektórych porównań wyniki sprzyjały badanym produktom, ale dla większości dowody cechowała ograniczona wiarygodność. Wniosku dla konkretnej grupy nie przenosimy na wszystkie rany. To historyczny przegląd dowodów, a nie aktualny protokół leczenia.
+
+W praktyce opis produktu żywnościowego nie jest równoważny dokumentacji specjalistycznego opatrunku. Materiał Oxford Health NHS z 2024 r. ostrzega przed wykorzystywaniem miodu spożywczego na ranach z uwagi na możliwość wprowadzenia zanieczyszczeń [9]. Wybór opieki nad raną należy do uprawnionego personelu. W pracowni nie przykładamy produktów do skóry, nie wykonujemy opatrunków ani nie kupujemy preparatów.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AM13 | Reklama powołuje się na przegląd ran i obiecuje leczenie wszystkich ran. | Wskazać niejednorodność ran, porównań i pewności dowodów. |
+| AM14 | Badano opatrunek specjalistyczny; reklamowany produkt to żywność. | Nie utożsamiać kategorii ani warunków jakości. |
+| AM15 | Wynik czasu gojenia przepisano jako dowód braku infekcji. | Rozdzielić punkty końcowe i oceny bezpieczeństwa. |
+| AM16 | W prezentacji pominięto rok przeglądu. | Uzupełnić datę i sprawdzić aktualniejsze zalecenia przed użyciem klinicznym. |
+| AM17 | W fikcyjnej karcie zapisano alergię na produkty pszczele. | Nie organizować ekspozycji; pytanie o bezpieczeństwo przekazać specjaliście. |
+| AM18 | Osoba zgłasza ciężkie nagłe pogorszenie w kontekście rany. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+**Ćwiczenie z punktów końcowych:** w modelowych dwóch grupach po 20 osób uzyskano 12 i 10 wygojeń do określonego dnia. Różnica opisowa wynosi 60%−50% = 10 punktów procentowych. Nie wyznacza średniej liczby dni do wygojenia ani różnicy ryzyka powikłań. Bez informacji o projekcie, utraconych obserwacjach i rozrzucie nie oceniamy wiarygodności wyniku. Każdy student powinien wskazać dwa brakujące pola w fikcyjnym raporcie i poprawić jego tytuł tak, by nie obiecywał leczenia. Zachowany H5P stanowi materiał uzupełniający do krytycznej oceny dowodów.
+
 ## 6. Bibliografia
 
 1. European Medicines Agency. European Union monographs and list entries. [Monografie i ich zakres](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries).
@@ -109,5 +126,8 @@ W syntetycznym zbiorze 20 artykułów 14 identyfikuje dokładną postać prepara
 6. National Center for Complementary and Integrative Health. Seasonal allergies and complementary health approaches. [Ograniczenia dowodów](https://www.nccih.nih.gov/health/seasonal-allergies-and-complementary-health-approaches).
 
 7. National Cancer Institute. [Medicinal Mushrooms (PDQ), wersja dla pacjentów](https://www.cancer.gov/about-cancer/treatment/cam/patient/mushrooms-pdq) i wersja profesjonalna [4], EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+8. Jull AB, Cullum N, Dumville JC, Westby MJ, Deshpande S, Walker N. Honey as a topical treatment for wounds. Cochrane Database Syst Rev. 2015;3:CD005083. [Opis przeglądu (PL)](https://www.cochrane.org/pl/evidence/CD005083_honey-topical-treatment-acute-and-chronic-wounds), [EN](https://www.cochrane.org/evidence/CD005083_honey-topical-treatment-acute-and-chronic-wounds). DOI: 10.1002/14651858.CD005083.pub4.
+9. Oxford Health NHS Foundation Trust. [Oxfordshire Wound Management Advice and Prescribing Guidance, wersja 3.0, sierpień 2024](https://www.oxfordhealth.nhs.uk/wp-content/uploads/sites/51/2024/08/Oxfordshire-Wound-Management-Advice-and-Prescribing-Guidance-2023-Version-3.0-07Aug2024.pdf#page=26). EN, zakres jakości produktu; odsyłacz dla analizy źródła, nie do samodzielnych zastosowań. Oba źródła sprawdzono 28.12.2026; bez reprodukcji dokumentów.
 
 Źródła sprawdzono 24 i 28.12.2026. Przed publikacją wymagane niezależna recenzja kliniczna i próba importu Moodle. Następny moduł: 65. Psychologia ogólna, rozwojowa i kliniczna.
