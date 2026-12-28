@@ -10,6 +10,7 @@
 // MoodleDocs GIFT 5.2 — https://docs.moodle.org/502/en/GIFT_format; sprawdzenie struktury bez importu, 27.12.2026.
 // Gaudium et spes 36 (EN, LT), https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html i https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_lt.html
 // Fides et ratio 34 (PL/EN), odczyt 28.12.2026.
+// 28.12.2026: rozwinięto informację zwrotną w WR01-17–22, bez zmiany pytań, odpowiedzi ani klucza.
 // KKK 156–159 — https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
 
 ::WR01-01 Chronologia bez skrótów::W prezentacji uczestnik umieszcza encyklikę Fides et ratio przed dziełem Summa contra Gentiles. Co należy zrobić? {
@@ -125,45 +126,45 @@
 }
 
 ::WR01-17 Przesłanka i wniosek::Argument ma prawidłowy schemat, lecz pierwsza przesłanka jest niezweryfikowana. Co należy uczynić? {
-=Sprawdzić przesłankę oddzielnie od formalnej poprawności#Poprawność wnioskowania nie rozstrzyga prawdziwości przesłanek.
-~Uznać wniosek za potwierdzony#Brak uzasadnienia przesłanki pozostaje problemem.
-~Odrzucić każdą logikę#To nie wynika z sytuacji.
-~Ocenić godność autora#Nie jest to kryterium argumentu.
+=Sprawdzić przesłankę oddzielnie od formalnej poprawności#Poprawnie. Nawet przy ważnym schemacie potrzebujemy osobnego uzasadnienia każdej przesłanki. Jeśli jedna upada, ten argument traci moc, ale sam wniosek nie staje się automatycznie fałszywy.
+~Uznać wniosek za potwierdzony#Ważność schematu gwarantuje wniosek jedynie przy prawdziwych przesłankach. Wróć do pierwszej przesłanki i wskaż, jakie świadectwo pozwoliłoby ją zweryfikować.
+~Odrzucić każdą logikę#Brak potwierdzenia jednej przesłanki wymaga korekty materiału, nie odrzucenia zasad wnioskowania. Zachowaj schemat i zbadaj podstawę.
+~Ocenić godność autora#Godność człowieka nie zależy od trafności jego argumentu. Oceń twierdzenie i podstawę, nie wartość osoby.
 }
 
 ::WR01-18 Świadectwo artystyczne::Renesansowy fresk przedstawia filozofów starożytnych. Czego dowodzi sam obraz? {
-~Dowodzi autentycznego spotkania wszystkich postaci#Obraz nie stanowi takiego dowodu.
-=Stanowi świadectwo późniejszej recepcji filozofii#Nie jest zapisem rzeczywistego spotkania postaci.
-~Podaje dosłowne słowa filozofów#Potrzebne jest źródło tekstowe.
-~Rozstrzyga prawdziwość wszystkich przedstawionych stanowisk#Ilustracja nie rozstrzyga argumentów.
+~Dowodzi autentycznego spotkania wszystkich postaci#Fresk jest późniejszym dziełem; nie dokumentuje naocznie spotkania osób z różnych epok. Potrzebujesz odrębnych świadectw historycznych.
+=Stanowi świadectwo późniejszej recepcji filozofii#Dobrze. Obraz może ilustrować sposób, w jaki późniejsza kultura przedstawiała filozofów. Ustal metrykę dzieła, a o spotkaniach wnioskuj z innych źródeł.
+~Podaje dosłowne słowa filozofów#Nie odtwarzaj brzmienia wypowiedzi wyłącznie na podstawie obrazu. Poszukaj wydania właściwego tekstu i ustal jego autorstwo.
+~Rozstrzyga prawdziwość wszystkich przedstawionych stanowisk#Wartość artystyczna przedstawienia nie potwierdza wszystkich ukazanych tez. Porównaj ich rzeczywiste argumenty.
 }
 
 ::WR01-19 Zastosowanie źródła::Autor używa dokumentu z 1870 roku do omówienia współczesnych badań. Co należy oznaczyć? {
-~Przypisać autorom historycznym znajomość nowych danych#To nieuzasadnione.
-~Pominąć datę#Kontekst jest istotny.
-=Odrębnie tekst historyczny i własne współczesne zastosowanie#Zapobiega anachronizmowi.
-~Zmienić cytat, aby pasował do nowych badań#Cytaty wymagają wierności.
+~Przypisać autorom historycznym znajomość nowych danych#Współczesny kontekst badawczy nie dowodzi, że dawne osoby znały późniejsze wyniki. Zaznacz różnicę między stanowiskiem historycznym i nowym zastosowaniem.
+~Pominąć datę#Data pomaga ustalić, jakie pytania i informacje były dostępne autorowi. Bez niej łatwo przypisać mu pojęcia z innej epoki.
+=Odrębnie tekst historyczny i własne współczesne zastosowanie#Poprawnie. Podaj metrykę i właściwy ustęp dokumentu, a późniejszą ilustrację oznacz jako własne opracowanie. Nie zmieniaj znaczenia źródła.
+~Zmienić cytat, aby pasował do nowych badań#Jeśli potrzebujesz omówienia współczesnego zastosowania, przygotuj własną parafrazę i wyraźnie ją oznacz. Nie poprawiaj tekstu źródła dla wygody argumentu.
 }
 
 ::WR01-20 Wniosek z obrazu świata::Badanie przedstawia zmianę mierzonej wielkości. Czy rozstrzyga samo cel istnienia świata? {
-~Tak, każda liczba rozstrzyga metafizykę#To przekroczenie zakresu danych.
-~Nie ma potrzeby czytać raportu#Dane należy rzetelnie ocenić.
-~Wynik nie może mieć znaczenia dla żadnego dialogu#Autonomia metod nie wyklucza dialogu.
-=Nie, dodatkowa teza wymaga adekwatnego uzasadnienia#Badanie ma określony zakres.
+~Tak, każda liczba rozstrzyga metafizykę#Liczba charakteryzuje mierzoną wielkość i ma określone ograniczenia. Aby wnioskować o celu istnienia, potrzebujesz jawnego przejścia do argumentu filozoficznego.
+~Nie ma potrzeby czytać raportu#Ocena zakresu danych wymaga lektury raportu. Sprawdź najpierw metodę oraz rzeczywisty wynik, zanim rozważysz szersze znaczenie.
+~Wynik nie może mieć znaczenia dla żadnego dialogu#Rozróżnienie metod pozwala prowadzić rozmowę o tym samym świecie bez utożsamiania pytań. Wskazanie granic nie oznacza zakazu dialogu.
+=Nie, dodatkowa teza wymaga adekwatnego uzasadnienia#Tak. Wynik może być punktem wyjścia do dalszego namysłu, lecz sam nie uzasadnia wniosku o ostatecznym celu. Wskaż dodatkowe przesłanki i ich podstawę.
 }
 
 ::WR01-21 Wolność w dialogu::Prowadzący wymaga deklaracji wiary do oceny argumentu logicznego. Co jest właściwe? {
-=Ocenić rozumowanie niezależnie od osobistej deklaracji#Godność i wolność wyznania nie zależą od oceny zadania.
-~Wymusić deklarację#Przymus nie stanowi oceny argumentu.
-~Odmówić oceny rozumowania#Rozumowanie można ocenić.
-~Uznać każdą tezę za równie uzasadnioną#Wolność dialogu nie wyklucza oceny argumentów.
+=Ocenić rozumowanie niezależnie od osobistej deklaracji#Tak. Uczestnika oceniaj według jasności przesłanek, wniosku i odpowiedzi na zarzut. Nie wymagaj deklaracji religijnej jako warunku uzyskania punktów.
+~Wymusić deklarację#Deklaracja pod naciskiem nie mierzy zdolności rozumowania. Zaproponuj neutralne zadanie z argumentem fikcyjnej osoby.
+~Odmówić oceny rozumowania#Nie trzeba rezygnować z oceny. Można sprawdzić rekonstrukcję argumentu, odniesienie do źródła i poprawność wniosku bez poznawania wyznania.
+~Uznać każdą tezę za równie uzasadnioną#Szacunek dla osób pozwala oceniać argumenty według wspólnych kryteriów. Nie oznacza, że wszystkie tezy mają jednakowe uzasadnienie.
 }
 
 ::WR01-22 Weryfikacja argumentu::Dwa teksty używają słowa prawda. Jaki krok jest uzasadniony? {
-~Z góry uznać identyczność definicji#Możliwe są odmienne znaczenia.
-=Sprawdzić znaczenie pojęcia w każdym tekście#Wspólny wyraz nie przesądza identyczności definicji.
-~Uznać sprzeczność bez czytania#Nie ustalono treści tez.
-~Ocenić przekonania autorów bez odczytu źródła#Nie zastępuje analizy tekstu.
+~Z góry uznać identyczność definicji#Jednakowy wyraz może pełnić różne funkcje w dwóch tekstach. Ustal jego znaczenie w każdym kontekście przed porównaniem.
+=Sprawdzić znaczenie pojęcia w każdym tekście#Dobrze. Odtwórz sens pojęcia na podstawie zdania i otaczającego fragmentu, a potem sprawdź, czy oba twierdzenia rzeczywiście mają wspólny przedmiot.
+~Uznać sprzeczność bez czytania#Nie stwierdzaj niezgodności bez identyfikacji tez. Sprzeczność wymaga uwzględnienia znaczenia oraz zakresu obu wypowiedzi.
+~Ocenić przekonania autorów bez odczytu źródła#Ocena osoby nie zastępuje czytania jej argumentu. Wskaż odtwarzalny fragment każdego tekstu i porównaj jego treść.
 }
 
 ::WR01-23 Autonomia filozofii::Grupa czyta Fides et ratio 75 i uważa, że autonomia filozofii oznacza niemożność jakiegokolwiek dialogu z teologią. Która korekta najlepiej odpowiada źródłu? {
