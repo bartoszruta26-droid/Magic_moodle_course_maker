@@ -64,11 +64,34 @@ W pierwszej rundzie osoba odczytuje fikcyjne zdanie o trudności organizacyjnej.
 
 **Samokontrola:** przygotuj dwie neutralne odpowiedzi: jedną potwierdzającą sens wypowiedzi i drugą przyjmującą odmowę. Ocenie podlega dokładność, dobrowolność i respektowanie granic, nie zdolność do pojednania. Istniejący H5P pozostaje powiązany.
 
+## 6. Pracownia D. Uczucie, intencja i możliwość przerwania rozmowy
+
+*Amoris laetitia* 139–141 wskazuje znaczenie sposobu wypowiedzi, rezygnacji z odwetu słownego i unikania sprowadzania dialogu do wygranej. KKK 1767–1768 rozróżnia doświadczenie uczuć od moralnej oceny sposobu działania. Uczucie nie jest samo w sobie rozpoznaniem intencji ani miarą wartości osoby; można je nazwać bez przypisywania winy drugiemu. W konkretnym konflikcie nie każdy problem rozwiązuje się przez zmianę słownictwa. Odpowiedzialność za krzywdzące zachowanie pozostaje po stronie osoby podejmującej takie działanie; nie nakłaniamy osoby do znoszenia przemocy, kontynuowania rozmowy lub pojednania mimo zagrożenia. Źródła te stanowią katolicką perspektywę etyczną i nie zastępują pomocy psychologicznej lub ochronnej.
+
+### Stacja D1. Rozdzielenie czterech zdań
+
+W bezpiecznym fikcyjnym zadaniu organizacyjnym uczestnik otrzymuje zapis: „Druga osoba zmieniła termin. Jestem zaniepokojony. Potrzebuję jasnej informacji. Czy możemy wrócić do ustalenia jutro?”. Zaznacza, które zdanie opisuje zdarzenie, które uczucie, które potrzebę, a które zaproszenie do rozmowy. Nie przypisuje drugiej osobie intencji. Następnie tworzy wariant, w którym rozmówca odmawia i proponuje inny sposób wyjaśnienia. Przerwa ma być realną możliwością wyboru, nie karą ani sposobem wymuszenia uległości. Nie analizujemy prawdziwych konfliktów uczestników.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KP13 | Osoba zgłasza złość, druga uznaje ją za dowód złej intencji. | Rozdziel uczucie, wypowiedź i konkretne zachowanie. |
+| KP14 | W modelu ktoś chce wygrać spór zamiast ustalić potrzebę. | Zaproponuj zmianę celu rozmowy na zrozumienie i jasność. |
+| KP15 | Prośbę o przerwę nazwano brakiem miłości. | Rozpoznaj prawo do zakończenia lub odłożenia kontaktu. |
+| KP16 | Wczorajsze zdarzenie opisano jako stałą cechę rozmówcy. | Zachowaj konkretną obserwację, bez uogólnienia o osobie. |
+| KP17 | Osoba przeprasza za wypowiedź i oczekuje natychmiastowego przebaczenia. | Oddziel przeprosiny od wolności odpowiedzi; nie wymuszaj pojednania. |
+| KP18 | Fikcyjna karta dotyczy nagłego zagrożenia przemocą. | Bez odgrywania i bez mediacji; w realnym zagrożeniu natychmiast uzyskaj pomoc 112. |
+
+### Stacja D2. Sprawdzalny ślad refleksji
+
+W 16 modelowych odpowiedziach 12 oddziela uczucie od przypisywanego zamiaru, 10 dopuszcza wolną odpowiedź, osiem oba. Oba: 50%; co najmniej jedno: 14/16; żadnego: 2/16. Oceniana jest wyłącznie kompletność zadania. Uczestnik poprawia dwa zdania i wskazuje warunek, w którym bezpieczniejszą odpowiedzią będzie przerwanie rozmowy. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–141](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
 2. Franciszek. [Fratelli tutti, 198–203](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), 2020, PL.
 
 3. Franciszek. [Amoris laetitia, 137–139, 241–242](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
+
+4. [Amoris laetitia 139–141, PL](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=43) oraz [KKK 1767–1768, EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_5/ii_passions_and_moral_life.html), odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja otwarta.
