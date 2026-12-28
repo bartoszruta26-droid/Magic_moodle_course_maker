@@ -62,6 +62,12 @@ W modelowej rozmowie zachowujemy oddzielnie: co uzgodniono, kto odpowiada za dal
 
 Jeśli wcześniej uzgodniony sposób komunikacji okazał się niedostępny, nie przypisujemy osobie automatycznie rezygnacji z dalszej opieki. W modelowym zapisie pozostawiamy status próby, jej wynik i właściwą rolę odpowiedzialną za dalsze działanie. Informacja o planowym kontakcie nie zastępuje postępowania w rzeczywistym nagłym zagrożeniu. Nie wymagamy przekazywania osobistych informacji w niesprawdzonym kanale.
 
+## 8. Skierowanie na rehabilitację a potwierdzony udział
+
+W ujęciu organizacyjnym [ACC, materiał edukacyjny o dokumentowaniu skierowania do rehabilitacji kardiologicznej][10] opisuje odrębne elementy przekazania informacji osobie oraz formalnej komunikacji ze świadczeniodawcą. [AHA, Cardiac Rehab FAQ][11] zwraca uwagę na bariery dostępności, w tym odległość od ośrodka i transport. W fikcyjnym planie odróżniamy propozycję omówienia rehabilitacji, decyzję właściwego zespołu, przekazanie skierowania, przyjęcie przez ośrodek i rzeczywisty udział. Różnice tych stanów nie są podstawą do samodzielnego kwalifikowania, określania wysiłku ani narzucania programu. Amerykański materiał dokumentacyjny nie jest obowiązującą procedurą polskiego systemu świadczeń.
+
+W zapisie organizacyjnym wskazujemy również, czy osoba zgłosiła barierę dojazdu, komunikacji albo dostępności i jakie informacje są potrzebne do jej wyjaśnienia. Brak udziału nie dowodzi odmowy, a potwierdzenie skierowania nie oznacza zrealizowania rehabilitacji. Uszanuj decyzję osoby, nie utożsamiaj jej automatycznie z oceną motywacji ani rokowania. Zachowuj tylko niezbędne informacje.
+
 ## Źródła
 
 1. Pacjent.gov.pl. [Kiedy wezwać karetkę][1], PL.
@@ -89,5 +95,10 @@ Jeśli wcześniej uzgodniony sposób komunikacji okazał się niedostępny, nie 
 
 9. AHRQ. [Re-Engineered Discharge Toolkit, Tool 5: Postdischarge Followup Phone Call][9], EN.
 [9]: https://www.ahrq.gov/patient-safety/settings/hospital/red/toolkit/redtool5.html
+
+10. ACC. [STS/ACC TVT: Cardiac Rehabilitation Referral, materiał edukacyjny i transkrypcja][10], EN.
+11. AHA. [Cardiac Rehab: Frequently Asked Questions][11], EN.
+[10]: https://qiilearningcenter.acc.org/AssetListing/STS-ACC-TVT-v3-Education-6670/Sequence-10116-Cardiac-Rehabilitation-Referral-Video-1-15-14325
+[11]: https://www.heart.org/en/health-topics/cardiac-rehab/cardiac-rehab-faq
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.

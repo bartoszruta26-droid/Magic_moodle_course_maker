@@ -98,3 +98,21 @@ Prowadzący przygotowuje fikcyjne karty: A oznacza próbę kontaktu bez odpowied
 ## Stacja O. Rachunek kompletności
 
 W 25 fikcyjnych rekordach 19 zawiera status kontaktu, 17 osobę odpowiedzialną, 14 oba pola. Oba: 56%; co najmniej jedno: 22/25 = 88%; trzy nie zawierają żadnego. To audyt dokumentacji, nie skuteczność leczenia ani ocena zaangażowania osoby. Nie interpretujemy braku zapisu jako braku rzeczywistego kontaktu.
+
+
+## Stacja P. Od zamiaru do potwierdzenia uczestnictwa
+
+Karty modelowe opisują trzy etapy: omówiono propozycję, przekazano właściwe skierowanie, odnotowano udział. Posortuj wpisy według ich znaczenia, nie według kolejności otrzymania wydruku. Wskaż, czy dowód jednego etapu pozwala potwierdzić następny. 
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KP31 | W notatce zapisano propozycję rehabilitacji, brak decyzji właściwego zespołu. | Zachować status propozycji, nie potwierdzać skierowania. |
+| KP32 | Skierowanie przekazano, brak informacji o jego odbiorze. | Odróżnić wysłanie od potwierdzenia odbioru. |
+| KP33 | Potwierdzono kontakt z ośrodkiem, brak danych o uczestnictwie. | Nie liczyć kontaktu jako zrealizowanego udziału. |
+| KP34 | Osoba zgłasza brak transportu. | Zapisać konkretną barierę, nie utożsamiać jej z odmową. |
+| KP35 | W dokumentacji wpisano „nie chce”, choć brak wypowiedzi osoby. | Wskazać niepotwierdzoną interpretację i potrzebę wyjaśnienia. |
+| KP36 | W fikcyjnej karcie wystąpiło nagłe ciężkie pogorszenie przed planowanym udziałem. | W rzeczywistym zagrożeniu natychmiast wezwać pomoc 112/999, nie czekać na program. |
+
+## Stacja Q. Dwa mianowniki
+
+W 20 fikcyjnych rekordach 12 osób ma potwierdzone przekazanie skierowania, 8 z tych 12 ma udokumentowany udział. Skierowanie: 60% wszystkich rekordów; udział wśród skierowanych: 8/12 ≈ 66,7%; udział względem wszystkich 40%. Są to wyłącznie wskaźniki przykładowego zbioru, nie wyniki jakości świadczeń ani ocena klinicznej kwalifikacji. Brak zapisu nie oznacza nieodbycia rehabilitacji. Nie kontaktujemy się z rzeczywistymi osobami i nie określamy parametrów treningu.

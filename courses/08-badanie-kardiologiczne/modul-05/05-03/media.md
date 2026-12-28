@@ -9,3 +9,5 @@
 - [AHRQ Teach-Back, Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN: odsyłacz do metody sprawdzania zrozumienia, odczyt 27.12.2026; bez reprodukcji.
 
 - [AHRQ RED, Tool 5](https://www.ahrq.gov/patient-safety/settings/hospital/red/toolkit/redtool5.html), EN: modelowe omówienie kontynuacji kontaktu, odsyłacz bez reprodukcji, odczyt 28.12.2026.
+
+- [ACC – Cardiac Rehabilitation Referral](https://qiilearningcenter.acc.org/AssetListing/STS-ACC-TVT-v3-Education-6670/Sequence-10116-Cardiac-Rehabilitation-Referral-Video-1-15-14325), EN, edukacyjny materiał z transkrypcją; odsyłacz bez reprodukcji, odtwarzanie filmu niezweryfikowane. [AHA FAQ](https://www.heart.org/en/health-topics/cardiac-rehab/cardiac-rehab-faq), EN, bariery organizacyjne, 28.12.2026.
