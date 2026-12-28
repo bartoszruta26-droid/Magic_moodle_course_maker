@@ -59,6 +59,8 @@ Proponowany wymiar: 240 godzin (120 teorii, 120 praktyki).
 
 ### 2.6. Wywiad żywieniowy
 
+[Opracowanie i pracownia](2_6_wywiad_zywieniowy.md) · [H5P](h5p/02_06_cztery_pola_wywiadu_zywieniowego.h5p) — w rozbudowie i do recenzji.
+
 ### 2.7. Wywiad farmakologiczny
 
 ### 2.8. Wywiad zawodowy
