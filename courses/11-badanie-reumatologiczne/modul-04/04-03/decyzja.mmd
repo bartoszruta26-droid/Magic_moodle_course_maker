@@ -1,0 +1,10 @@
+flowchart TD
+ A["Wywiad i oglądanie"] --> B{"Świeży uraz z deformacją lub inne objawy alarmowe?"}
+ B -->|Tak| C["Przerwij próby i zapewnij pilną pomoc"]
+ B -->|Nie| D{"Zgoda na ruch czynny?"}
+ D -->|Nie| H["Zapisz zakres i ograniczenia badania"]
+ D -->|Tak| E["Obserwuj ruch ramienia, łopatki i tułowia"]
+ E --> F{"Ruch bierny potrzebny, bezpieczny i uzgodniony?"}
+ F -->|Nie| H
+ F -->|Tak| G["Porównaj oba ruchy w tej samej pozycji"]
+ G --> H
