@@ -45,6 +45,12 @@ Narzędzia AHRQ wspierające komunikowanie potrzeb pacjentów obejmują przygoto
 
 W fikcyjnej karcie zapisujemy temat, własne słowa osoby, uzgodniony dalszy krok i stan odpowiedzi. Odróżniamy zaznaczenie tematu od jego faktycznego omówienia, a omówienie od rozstrzygnięcia klinicznego. Nie oceniamy zdrowia ani przekonań uczestników. [Stacja F–G](praktyka.md#stacja-f-lista-pytań-i-jej-granice) ćwiczy zachowanie tematów bez automatycznych wniosków.
 
+## Wywiad z udziałem tłumacza a samodzielna wypowiedź osoby
+
+NHS England w dokumencie z 2025 r. dotyczącym poprawy dostępności tłumaczeń w ochronie zdrowia [5] opisuje ryzyka wynikające z zastępowania profesjonalnego tłumacza osobą bliską lub automatycznym narzędziem. Dotyczą one m.in. kompletności przekazu oraz możliwości przedstawienia wrażliwych informacji w warunkach poufności. W wywiadzie należy odróżniać wypowiedź własną osoby, jej przekład i odrębną relację osoby towarzyszącej. Sama obecność bliskiego nie oznacza uprawnienia do udostępniania mu informacji ani zdolności do profesjonalnego tłumaczenia. Właściwe wsparcie powinno odpowiadać potrzebom komunikacyjnym i preferencjom, z zachowaniem obowiązujących norm lokalnych.
+
+W [stacji H–I](praktyka.md#stacja-h-trzy-głosy-w-jednym-zapisie) ćwiczymy odnotowanie języka i źródła, a także tego, czy udało się potwierdzić znaczenie przekazanej informacji. Wywiad nie jest wiarygodniejszy tylko dlatego, że brzmi płynnie. Nie tłumaczymy realnych dokumentów klinicznych aplikacją, nie utrwalamy wypowiedzi uczestników i nie ujawniamy prywatnych danych.
+
 ## Źródła
 
 1. AHRQ. [Toolkit for Engaging Patients To Improve Diagnostic Safety][1], EN; część dotycząca historii pacjenta.
@@ -56,5 +62,7 @@ W fikcyjnej karcie zapisujemy temat, własne słowa osoby, uzgodniony dalszy kro
 3. AHRQ. [Calibrate Dx, przewodnik, część przeglądu procesu diagnostycznego](https://www.ahrq.gov/sites/default/files/publications2/files/calibrate-dx-guide.pdf#page=23), EN, odczyt 28.12.2026. Odsyłacz bez reprodukcji dokumentu.
 
 4. AHRQ. [Strategy 6H: Tools To Help Patients Communicate Their Needs](https://www.ahrq.gov/cahps/quality-improvement/improvement-guide/6-strategies-for-improving/communication/strategy6htools.html), EN, odczyt 28.12.2026. Odsyłacz do źródła, bez reprodukcji formularzy.
+
+5. NHS England. [Improvement framework: community language translation and interpreting services](https://www.england.nhs.uk/long-read/improvement-framework-community-language-translation-and-interpreting-services/), 27.05.2025, aktualizacja 16.06.2025, EN; odsyłacz do źródła, brytyjski kontekst organizacyjny, odczyt 28.12.2026.
 
 Odczyt 28.12.2026. Odsyłacze, nie reprodukcja materiałów. Dalsza rozbudowa do 2500–3500 słów.

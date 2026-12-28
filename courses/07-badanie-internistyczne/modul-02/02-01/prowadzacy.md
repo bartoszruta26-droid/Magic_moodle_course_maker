@@ -9,3 +9,7 @@ Po dwa punkty za karty W7–12 i cztery za obliczenia oraz nazwanie ograniczeń.
 ## Ocena stacji F–G
 
 Dwa punkty za każdą kartę W13–18, cztery za obliczenia oraz nazwanie ograniczeń. Oceniaj odróżnienie zapisania, omówienia i wyjaśnienia tematu. Nie przypisuj rozpoznania ani intencji pacjentowi.
+
+## Ocena stacji H–I
+
+Po dwa punkty za W19–24 i cztery za obliczenia oraz nazwanie różnicy między źródłem wypowiedzi i przekładem. Bez rzeczywistych danych osobowych i ocen klinicznych.

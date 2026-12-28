@@ -52,3 +52,20 @@ W 12 modelowych parach notatek dziesięć odróżnia czas kontaktu, osiem podaje
 ## Stacja G. Tematy poruszone i wyjaśnione
 
 W fikcyjnej rozmowie zapisano osiem tematów, poruszono sześć, cztery mają potwierdzoną odpowiedź. Pokrycie rozmowy wynosi 6/8 = 75%, udział potwierdzonych odpowiedzi 4/8 = 50%. Dwa tematy nie zostały poruszone, dwa dalsze pozostają otwarte po omówieniu. To audyt planu, nie miara jakości opieki lub poprawności diagnozy. Uczestnik odróżnia statusy, a na końcu formułuje jedno pytanie do właściwego zespołu.
+
+## Stacja H. Trzy głosy w jednym zapisie
+
+W fikcyjnej karcie zapisano, że osoba użyła sformułowania w swoim języku, tłumacz przekazał je w języku konsultacji, a bliski dodał osobną obserwację. Uczestnik rozdziela wypowiedź przekładaną od własnej relacji bliskiego i zaznacza niejasne pole. Nie odgrywamy rzeczywistej konsultacji tłumaczonej; wszystkie wypowiedzi są przygotowanymi tekstami.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| W19 | Bliski odpowiada za osobę bez ustalenia jej preferencji. | Umożliwić bezpośrednią wypowiedź i rozpoznać potrzebę właściwego wsparcia. |
+| W20 | Automatyczny przekład w modelu pomija zaprzeczenie. | Oznaczyć niepotwierdzone znaczenie, nie wyprowadzać wniosku klinicznego. |
+| W21 | W karcie zapisano słowa bliskiego jako wypowiedź osoby. | Sprostować pochodzenie informacji. |
+| W22 | Uczestnik chciałby omawiać wrażliwą sprawę bez obecności bliskiego. | Zapewnić możliwość poufnej komunikacji i właściwego tłumaczenia. |
+| W23 | Rozmowa odbyła się z tłumaczem, lecz nie zapisano potrzeby językowej w kolejnym przekazie. | Zachować niezbędną informację zgodnie z właściwą rolą i ochroną danych. |
+| W24 | W modelu ciężkie nagłe pogorszenie wystąpiło przed zapewnieniem tłumacza. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc 112/999, nie opóźniać jej dla kompletowania notatki. |
+
+## Stacja I. Dokumentowanie wsparcia
+
+W 16 syntetycznych zapisach 11 wskazuje źródło wypowiedzi, 10 potrzebę językową, osiem oba pola. Oba: 50%; co najmniej jedno: 13/16; żadnego: 3/16. To miernik kompletności danych niezbędnych do organizacji rozmowy, a nie ocena jakości tłumaczenia. Wskaż dwie poprawki i jedno pytanie do odpowiedzialnego zespołu. Nie zbieramy informacji o rzeczywistym pochodzeniu, języku ani stanie zdrowia uczestników.
