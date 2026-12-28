@@ -135,6 +135,24 @@ Ustal układ prawoskrętny X, Y, Z. Wektor A = (1, 0, 0). Dla B = (0, 1, 0) iloc
 
 Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie granicy interpretacji. Ćwiczenie nie obejmuje pomiarów na osobie. H5P pozostaje powiązany.
 
+## 3.1.8. Pracownia H — normalizacja i przypadek niezdefiniowany
+
+Kąt między dwoma niezerowymi wektorami wyznacza cosinus ilorazu ich iloczynu skalarnego i iloczynu długości. Wielkość ta ma zakres od 0 do 180 stopni i sama nie opisuje zwrotu obrotu. Dodatnie przeskalowanie wektora nie zmienia jego kierunku, ale mnożenie przez liczbę ujemną odwraca kierunek. Wektor zerowy nie wyznacza kierunku. W praktyce obliczeniowej należy również uwzględnić tolerancję numeryczną i nie interpretować wyniku w oderwaniu od układu odniesienia.
+
+| Karta | Wektory modelowe | Rozwiązanie |
+|---|---|---|
+| H1 | A=(2,0), B=(3,3) | Iloczyn 6, długości 2 i √18, cos=1/√2, kąt 45°. |
+| H2 | A=(2,0), B=(−3,−3) | cos=−1/√2, kąt 135°. |
+| H3 | A=(0,0), B=(3,3) | Kąt niezdefiniowany, nie 0°. |
+| H4 | A=(1,1), B=(2,2) | Wektory zgodne, kąt 0°. Długości są różne. |
+| H5 | A=(1,1), B=(−2,−2) | Wektory przeciwne, kąt 180°. |
+| H6 | A=(1,0,0), B=(0,0,1) | Iloczyn skalarny 0, kąt 90°; zwrot wymaga uzgodnionego układu. |
+
+W ćwiczeniu stosujemy jedynie sztuczne współrzędne, bez pomiarów człowieka. Gdy wartości po obliczeniach zmiennoprzecinkowych minimalnie wykraczają poza [−1,1] z powodu zaokrąglenia, procedura powinna udokumentować korektę do dziedziny funkcji arccos, uprzednio wykluczając błąd danych lub dzielenie przez zero. Przykład: cos=1,0000000000000002 może pochodzić z zaokrąglenia, natomiast 1,2 wymaga kontroli danych. Nie ustalamy uniwersalnej tolerancji klinicznej; zależy ona od metody, precyzji i reprezentacji.
+
+**Próba porównawcza.** A=(3,4), B=(4,3): iloczyn 24, obie długości 5, cos=24/25=0,96, kąt około 16,26°. Jeżeli dwa raporty różnią się znakiem kąta, najpierw sprawdź ich definicję osi, kolejność wektorów i orientację. Jeżeli różnią się wartością bezwzględną, sprawdź dodatkowo płaszczyznę rzutu i zaokrąglenie. Nie uznawaj takiej różnicy samodzielnie za zmianę kliniczną. W modelu zaliczenie wymaga wskazania przypadków niezdefiniowanych i podania używanego układu, nie tylko uzyskania liczby.
+
+
 ## Źródła
 
 1. OpenStax. [Anatomical Terminology, Anatomy and Physiology 2e, §1.6][1], EN, odsyłacz do podręcznika, bez kopiowania ilustracji.
@@ -158,5 +176,7 @@ Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie granicy interpr
 
 8. OpenStax. [Products of Vectors, University Physics 1, §2.4][8], EN, odsyłacz do podręcznika.
 [8]: https://openstax.org/books/university-physics-volume-1/pages/2-4-products-of-vectors
+
+9. OpenStax. [University Physics 1: Chapter 2 Summary](https://openstax.org/books/university-physics-volume-1/pages/2-summary), EN; matematyczny materiał pomocniczy, odsyłacz bez reprodukcji.
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów; recenzja kliniczna otwarta.
