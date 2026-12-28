@@ -1,0 +1,4 @@
+# Multimedia 2.2
+
+- [H5P: cztery pola przygotowania](przygotowanie.h5p): klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z merytorycznym feedbackiem; współdzielony szablon graficzny, zoptymalizowane PNG; alternatywa [pracownia](praktyka.md). Content-only, renderowanie i import otwarte.
+- [AHRQ Tool 14](https://www.ahrq.gov/health-literacy/improve/precautions/tool14.html), EN; [RPP, intymność i godność](https://www.gov.pl/web/rpp/prawo-pacjenta-do-intymnosci-i-godnosci-podczas-udzielania-swiadczen-zdrowotnych), PL, odczyt 28.12.2026; odsyłacze bez reprodukcji.

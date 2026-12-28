@@ -81,6 +81,8 @@
 
 ### 2.2. Przygotowanie do wywiadu
 
+[Teoria 2.2](modul-02/02-02/rozdzial.md) · [Praktyka](modul-02/02-02/praktyka.md) · [Karta prowadzącego](modul-02/02-02/prowadzacy.md) · [Multimedia i H5P](modul-02/02-02/media.md)
+
 - Organizacja przestrzeni do rozmowy
 - Przygotowanie pacjenta
 
