@@ -5,3 +5,5 @@ Wykorzystuj fikcyjne papierowe karty. Nie przeprowadzaj testów fizycznych lub p
 Dodatkowa stacja D–E: po dwa punkty za SK7–SK12, cztery za obliczenia oraz nazwanie ograniczeń. Uczestnik odróżnia konstrukty i nie tworzy własnych skal. Nie wymaga się odgrywania niepełnosprawności ani ujawniania prywatnych informacji.
 
 Stacja F–G: po dwa punkty za SK13–SK18 i cztery za przepływ próby, obliczenia oraz ograniczenia. Ocena dotyczy czytania publikacji, nie ryzyka zdrowotnego osoby. Nie udostępniaj rzeczywistych dokumentów i nie przeprowadzaj prób ruchowych. Zachowaj odrębność danych rzeczywistych publikacji i modelowego rachunku.
+
+Stacja H–I: po dwa punkty za SK19–SK24 i cztery za poprawny mianownik, część wspólną i odróżnienie imputacji od obserwacji. Oceniana jest analiza danych publikacji, nie stan zdrowia uczestników.

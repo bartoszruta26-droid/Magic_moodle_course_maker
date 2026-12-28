@@ -50,3 +50,18 @@ W 18 fikcyjnych rekordach 13 opisuje dziedzinę czynności, 12 warunki otoczenia
 ## Stacja G. Przepływ w badaniu i liczby modelowe
 
 Z liczby 3041 odejmij 301, 150 i 35: 2555; to 84,0% początkowej próby (zaokrąglenie). W odrębnym, całkowicie fikcyjnym modelu 100 osób zgodziło się na udział, 80 ma późniejszą ocenę, 12 z tych 80 zgłasza pogorszenie. 12/80 = 15% wśród ocenionych; 12/100 = 12% wśród wszystkich zrekrutowanych to udział zarejestrowanych przypadków, nie oszacowana pełna częstość. Nie zamieniaj brakujących wartości na brak pogorszenia. Uczestnik podaje mianownik, okres i definicję punktu końcowego. Dotychczasowy H5P pozostaje powiązany; żadnych badań osób.
+
+## Stacja H. Dwa punkty końcowe
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| SK19 | Wyniki dwóch publikacji SILVER-AMI połączono przy wspólnym mianowniku 3041. | Oddzielić populacje analityczne i definicje punktów końcowych. |
+| SK20 | Liczby 332 i 431 zsumowano jako liczbę różnych osób. | Brak danych o nakładaniu się grup, więc suma nie jest liczbą osób. |
+| SK21 | Samoopis możliwości przemieszczania się nazwano wynikiem pomiaru odległości. | Wskazać rzeczywiste źródło oceny. |
+| SK22 | Wielokrotną imputację przedstawiono jako rzeczywiście przeprowadzony test. | Rozróżnić brak pomiaru i oszacowanie do badania statystycznego. |
+| SK23 | Wynik zależności obserwacyjnej uznano za nakaz działania klinicznego dla każdej osoby. | Nie wnioskować o skuteczności interwencji ani nie kwalifikować uczestników. |
+| SK24 | Brak wyniku interpretowano jako normalną sprawność. | Zachować nieustalony status. |
+
+## Stacja I. Trzy odsetki, dwa mianowniki
+
+Z abstraktu publikacji: 332/2587 ≈ 12,8%; 431/2587 ≈ 16,7%; 418/2587 ≈ 16,2% dotyczy brakującego pomiaru mobilności uwzględnionego przez imputację. W oddzielnej, fikcyjnej grupie 20 osób dwa wyniki zgłasza odpowiednio sześć i osiem osób, obydwa trzy. Co najmniej jeden wynik: 6 + 8 − 3 = 11 osób; żadnego: 9, przy założeniu kompletnych danych. Ćwiczenie uczy właściwego mianownika i części wspólnej. Nie odtwarza żadnego instrumentu klinicznego; H5P pozostaje powiązany.

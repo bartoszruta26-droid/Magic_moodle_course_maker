@@ -8,3 +8,5 @@
 - [Katz 1963](https://pubmed.ncbi.nlm.nih.gov/14044222/), [Lawton i Brody 1969](https://pubmed.ncbi.nlm.nih.gov/5349366/) i [WHO ICF](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN, stacja D–E; zakres narzędzi funkcjonalnych, odczyt 28.12.2026, odsyłacze bez reprodukcji formularzy.
 
 - [SILVER-AMI: Risk Model for Decline in Activities of Daily Living, 2020, pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC7792390/), EN, Results i Statistical Analysis; stacja F–G, zakres analizy i ryzyko konkurujące. Odczyt 28.12.2026; odsyłacz bez reprodukcji tabel i formularzy.
+
+- [SILVER-AMI 2019 – mobilność i funkcjonowanie](https://pubmed.ncbi.nlm.nih.gov/31589285/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC6784755/), EN, stacje H–I: dwa punkty końcowe, zakres samoopisu i brak pomiaru. Odczyt 28.12.2026, odsyłacze bez reprodukcji materiału klinicznego lub procedur.

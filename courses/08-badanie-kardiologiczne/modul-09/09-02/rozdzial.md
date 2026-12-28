@@ -46,6 +46,12 @@ W prospektywnym badaniu SILVER-AMI [7] rekrutowano 3041 osób w wieku co najmnie
 
 Badanie obserwacyjne pozwala analizować związki czynników z przebiegiem funkcji w określonej populacji. Nie dowodzi, że zmiana pojedynczego czynnika sama wywoła określoną poprawę u każdej osoby. Nie stosujemy opublikowanego modelu do klasyfikowania uczestników kursu. [Stacja F–G](praktyka.md#stacja-f-wynik-i-zakres-obserwacji) dotyczy mianowników i ograniczeń interpretacji, a nie przeprowadzania prób fizycznych.
 
+## 6. Dwa punkty końcowe i brak pomiaru
+
+Inna analiza SILVER-AMI [8], opublikowana w 2019 r., objęła 2587 osób. Autorzy ocenili dwa różne wyniki w okresie sześciu miesięcy po wypisie: pogorszenie w przynajmniej jednej spośród wybranych czynności podstawowych (332 osoby) oraz utratę wcześniej zgłaszanej możliwości pokonania określonej odległości poza domem (431 osób). Są to dwie definicje wyniku, a nie dwie rozłączne grupy. Z sumy ich liczebności nie wynika liczba osób z dowolnym pogorszeniem, ponieważ nie znamy ich części wspólnej. Drugi punkt końcowy należy interpretować jako wynik samoopisu w badaniu, a nie pomiar rzeczywistej odległości.
+
+W publikacji [8] opisano także wielokrotną imputację brakujących pomiarów mobilności w czasie hospitalizacji u 418 osób z analizowanej próby, które według informacji źródłowych mogły przystąpić do oceny, lecz jej nie wykonały. Imputowany wynik analityczny nie staje się pomiarem wykonanym przy łóżku pacjenta ani nie powinien być przepisany jako taki do dokumentacji. Właściwa interpretacja wymaga czytania metod badania i określenia rodzaju zmiennej. Związek obserwacyjny z pogorszeniem funkcji nie przesądza, czy pojedyncze działanie zmieni ten wynik. W [stacji H–I](praktyka.md#stacja-h-dwa-punkty-końcowe) nie przeprowadzamy ani nie punktujemy prób ruchowych.
+
 ## Źródła
 
 1. [NICE NG56, 1.4.1–1.4.3, s. 7](https://www.nice.org.uk/guidance/ng56/resources/multimorbidity-clinical-assessment-and-management-1837516654789#page=7), EN.
@@ -57,5 +63,7 @@ Badanie obserwacyjne pozwala analizować związki czynników z przebiegiem funkc
 6. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN, oraz [definicje Activities and Participation](https://iris.who.int/bitstream/handle/10665/43737/1/9789241547321_eng.pdf#page=158). Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 7. Hajduk AM, Dodson JA, Murphy TE, Tsang S, Geda M, Ouellet GM i wsp. [Risk Model for Decline in Activities of Daily Living Among Older Adults Hospitalized With Acute Myocardial Infarction: The SILVER-AMI Study](https://pubmed.ncbi.nlm.nih.gov/33000681/). J Am Heart Assoc. 2020;9:e015555. doi:10.1161/JAHA.119.015555; [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC7792390/), EN, CC BY-NC, Results i analiza wrażliwości. Odczyt 28.12.2026.
+
+8. [Association Between Mobility Measured During Hospitalization and Functional Outcomes in Older Adults With Acute Myocardial Infarction in the SILVER-AMI Study](https://pubmed.ncbi.nlm.nih.gov/31589285/). 2019, PMID 31589285; [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC6784755/), EN, Methods i Results. Odczyt 28.12.2026, odsyłacz bez reprodukcji procedury, formularzy i zdjęć.
 
 Odczyt 28.12.2026; linki do źródeł, bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja otwarta.
