@@ -133,6 +133,23 @@ W publicznym podsumowaniu EMA dotyczącym olejku lawendowego [10] rozróżniono 
 
 W dwudziestu fikcyjnych artykułach 13 opisuje badaną postać, 12 zawiera informację o finansowaniu, osiem oba: 40%; co najmniej jedno: 85%; trzy nie zawierają żadnego. To audyt kompletności, nie skala pewności efektu. Wybierz dwie karty i napisz ostrożne podsumowanie odpowiadające zakresowi źródła. Nie wykonujemy ekspozycji zapachowej ani prób stosowania; H5P pozostaje powiązany.
 
+## 5d. Pracownia G. Zdarzenie po produkcie i właściwa droga informacji
+
+Polski Główny Inspektorat Sanitarny odróżnia suplementy diety, będące środkami spożywczymi, od produktów leczniczych [11]. Powiadomienie o wprowadzeniu suplementu do obrotu nie jest zatwierdzeniem skuteczności klinicznej ani gwarancją, że produkt będzie odpowiedni dla konkretnej osoby. URPL wyjaśnia, że zbieranie i ocena niepożądanych działań po suplementach nie mieści się w jego zadaniach dotyczących farmakowigilancji leków [12]. GIS udostępnia natomiast kanał zgłaszania nieprawidłowości związanych między innymi z produktami żywnościowymi, suplementami i kosmetykami [13]. Kanały te nie zastępują profesjonalnej opieki w przypadku wystąpienia objawów.
+
+W pracowni analizujemy modelowe karty, które nie zawierają rzeczywistego produktu ani danych osoby. Odróżniamy kategorię produktu, zdarzenie zgłoszone, informacje o jego chronologii i ewentualny problem z oznakowaniem. Zbieżność czasowa nie rozstrzyga związku przyczynowego. Nie ustalamy dawkowania, nie testujemy ponownego użycia i nie wysyłamy zgłoszeń.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AM25 | Powiadomienie GIS nazwano pozwoleniem na leczenie choroby. | Rozróżnić kategorię żywności i produkt leczniczy. |
+| AM26 | W karcie nie wskazano, czy produkt grzybowy jest suplementem czy lekiem. | Zachować nieustalony status, nie zgadywać właściwego kanału. |
+| AM27 | Objaw wystąpił po kilku równoczesnych zmianach. | Oddzielić chronologię od dowodu przyczynowości. |
+| AM28 | Zgłoszenie nieprawidłowego oznakowania uznano za rozpoznanie kliniczne. | Rozdzielić nadzór nad produktem od oceny zdrowia. |
+| AM29 | Brak zgłoszeń utożsamiono z dowodem bezpieczeństwa. | Wskazać ograniczenie niepełnych danych. |
+| AM30 | W scenariuszu narastają objawy ciężkiego nagłego zagrożenia. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999, nie czekać na zgłoszenie administracyjne. |
+
+**Rachunek kontroli:** w 14 modelowych kartach dziesięć identyfikuje kategorię, dziewięć opisuje zdarzenie, siedem oba. Oba: 50%; co najmniej jedno: 12/14 = 85,7%; dwie karty nie mają żadnego. To audyt kompletności, nie częstość szkód. Dotychczasowy H5P pozostaje powiązany.
+
 ## 6. Bibliografia
 
 1. European Medicines Agency. European Union monographs and list entries. [Monografie i ich zakres](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries).
@@ -148,5 +165,9 @@ W dwudziestu fikcyjnych artykułach 13 opisuje badaną postać, 12 zawiera infor
 9. Oxford Health NHS Foundation Trust. [Oxfordshire Wound Management Advice and Prescribing Guidance, wersja 3.0, sierpień 2024](https://www.oxfordhealth.nhs.uk/wp-content/uploads/sites/51/2024/08/Oxfordshire-Wound-Management-Advice-and-Prescribing-Guidance-2023-Version-3.0-07Aug2024.pdf#page=26). EN, zakres jakości produktu; odsyłacz dla analizy źródła, nie do samodzielnych zastosowań. Oba źródła sprawdzono 28.12.2026; bez reprodukcji dokumentów.
 
 10. EMA/HMPC. [Lavandulae aetheroleum — overview](https://www.ema.europa.eu/en/medicines/herbal/lavandulae-aetheroleum), EN, podstawa tradycyjnego stosowania; odczyt 28.12.2026. NCCIH [2] ponownie zweryfikowano tego dnia. Odsyłacze bez reprodukcji dokumentów.
+
+11. GIS. [Suplementy diety vs. produkty lecznicze](https://www.gov.pl/web/gis/suplementy-diety-vs-produkty-lecznicze2), PL, oraz [Pytania i odpowiedzi](https://www.gov.pl/web/gis/pytania-i-odpowiedzi2), PL.
+12. URPL. [Jakich produktów dotyczą zgłoszenia reakcji niepożądanych](https://www.gov.pl/web/urpl/jakich-produktow-leczniczych-powinny-dotyczyc-zgloszenia-reakcji-niepozadanych2), PL.
+13. GIS. [Zgłoś interwencję online](https://www.gov.pl/web/gis/zglos-interwencje-online), PL. Odczyt wszystkich 28.12.2026; odsyłacze bez reprodukcji dokumentów, w ramach ćwiczenia nie wysyłano zgłoszeń.
 
 Źródła sprawdzono 24 i 28.12.2026. Przed publikacją wymagane niezależna recenzja kliniczna i próba importu Moodle. Następny moduł: 65. Psychologia ogólna, rozwojowa i kliniczna.
