@@ -10,3 +10,5 @@
 - [ELI, art. 17 ust. 4 i art. 18](https://eli.gov.pl/api/acts/DU/2024/581/text.html) i [RPP, świadoma zgoda i informacja](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta), PL; 1.7.6, forma i zakres dokumentacji. Odczyt 28.12.2026. Odsyłacze bez reprodukcji.
 
 - [ELI, art. 20–22](https://eli.gov.pl/api/acts/DU/2024/581/text.html) i [RPP, intymność i godność](https://www.gov.pl/web/rpp/prawo-pacjenta-do-intymnosci-i-godnosci-podczas-udzielania-swiadczen-zdrowotnych), PL, 16.11.2026; pracownia 1.7.7, obecność i poufność. Odczyt 28.12.2026, linki bez reprodukcji.
+
+- [ELI, art. 13–14, 23 i 26](https://eli.gov.pl/api/acts/DU/2024/581/text.html) i [RPP, pytania o dokumentację dziecka](https://www.gov.pl/web/rpp/najczesciej-zadawane-pytania-i-odpowiedzi), PL, pracownia 1.7.8; odczyt 28.12.2026, odsyłacze bez reprodukcji.

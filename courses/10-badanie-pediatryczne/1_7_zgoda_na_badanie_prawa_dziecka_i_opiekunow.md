@@ -119,6 +119,29 @@ Uczestnik otrzymuje anonimowy schemat fikcyjnej poradni: gabinet, poczekalnię i
 
 W 16 syntetycznych zapisach znajdź 12 z polem określającym rolę obecnej osoby i 10 z odnotowanym zakresem decyzji; siedem ma oba. Liczba z przynajmniej jednym polem wynosi 15, z żadnym jedno. Udział obu to 43,75%. Nie jest to odsetek prawidłowych zgód. Wskaźnik opisuje wyłącznie zestaw ćwiczebny, nie jakość realnej opieki. Ocena: 2 punkty za każdą kartę, 4 za obliczenia oraz nazwanie ograniczeń. Nie przeprowadzamy rzeczywistych badań, nie gromadzimy informacji o dzieciach i nie przygotowujemy dokumentów do podpisu. W realnej sytuacji zagrożenia życia należy natychmiast uzyskać pomoc 112/999.
 
+## 1.7.8. Pracownia VI. Tajemnica informacji i dostęp do dokumentacji dziecka
+
+Artykuły 13–14 ustawy o prawach pacjenta [12] dotyczą ochrony informacji związanych z osobą, uzyskanych w związku z wykonywaniem zawodu medycznego. Artykuł 14 ust. 2 określa wyjątki od tajemnicy, a ust. 2b ogranicza ujawnienie do niezbędnego zakresu. Nie oznacza to, że każdy członek rodziny może uzyskać wszystkie informacje lub że poufność zastępuje obowiązek działania w sytuacji zagrożenia. Podstawę i zakres przekazania ustala uprawniony personel zgodnie z prawem.
+
+Odrębną regulację stanowią art. 23 i 26 ust. 1 dotyczące dostępu do dokumentacji medycznej. W objaśnieniach RPP [13] podkreślono m.in. znaczenie zakresu władzy rodzicielskiej w ustalaniu uprawnień rodzica. Sama obecność podczas wizyty nie przesądza o takim zakresie. Uczestnik nie dokonuje indywidualnej oceny sytuacji rodzinnej. Prawo do informacji, prawo do dokumentacji oraz zgoda na świadczenie są różnymi pojęciami. W sytuacji faktycznej należy zweryfikować aktualne brzmienie aktów, okoliczności i ewentualne przepisy szczególne.
+
+### Stacja C. Model przekazu do właściwej osoby
+
+Fikcyjna karta zawiera wyłącznie określenie roli odbiorcy, zakres żądania i status weryfikacji. Nie przygotowuje się skanów, dokumentów do wydania ani wniosków dotyczących prawdziwych osób. Uczestnik rozpoznaje brak podstawy lub nieustalony zakres i wskazuje potrzebę kompetentnej weryfikacji.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| ZD31 | Osoba obecna w poczekalni chce otrzymać fikcyjną kopię dokumentacji dziecka. | Nie utożsamiać obecności z uprawnieniem. |
+| ZD32 | W karcie oznaczono rodzica bez określenia właściwego zakresu przedstawicielstwa. | Wskazać lukę do profesjonalnego wyjaśnienia. |
+| ZD33 | Zgoda na ujawnienie wybranej informacji jest przedstawiona jako dostęp do wszystkich danych. | Zachować udokumentowany zakres decyzji. |
+| ZD34 | Osoba z zespołu potrzebuje wyłącznie informacji związanej z aktualną opieką. | Odróżnić potrzebny zakres od dowolnego dostępu. |
+| ZD35 | W modelu ochrona tajemnicy ma odroczyć pomoc przy bezpośrednim zagrożeniu. | Rozpoznać konieczność pilnego działania przez właściwy zespół. |
+| ZD36 | Przekaz dokumentu opisano jako potwierdzenie jego odczytania przez właściwego odbiorcę. | Rozdzielić oba momenty. |
+
+### Stacja D. Kompletność zapisów
+
+W 18 syntetycznych kartach 13 opisuje rolę odbiorcy, 12 zakres, dziewięć oba. Oba: 50%; co najmniej jedno: 16/18; żadnego: 2/18. To zakres kompletności tekstu, nie ocena legalności udostępnienia. Oceniamy wyłącznie analizę fikcyjnych informacji; nie wydajemy decyzji, nie zbieramy danych dziecka. W realnej sytuacji zagrożenia życia należy natychmiast wezwać pomoc 112/999. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html), art. 9, 16–18, PL. Przed zastosowaniem sprawdzić aktualne zmiany.
@@ -136,5 +159,8 @@ W 16 syntetycznych zapisach znajdź 12 z polem określającym rolę obecnej osob
 
 10. [ELI, Dz.U. 2024 poz. 581, art. 20–22](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, tekst jednolity z uwzględnieniem potrzeby sprawdzenia późniejszych zmian.
 11. RPP. [Prawo pacjenta do intymności i godności podczas udzielania świadczeń zdrowotnych](https://www.gov.pl/web/rpp/prawo-pacjenta-do-intymnosci-i-godnosci-podczas-udzielania-swiadczen-zdrowotnych), PL, 16.11.2026, odczyt 28.12.2026. Odsyłacz, bez reprodukcji.
+
+12. [ELI, Dz.U. 2024 poz. 581, art. 13–14, 23 i 26](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, tekst jednolity, przed zastosowaniem sprawdzić późniejsze zmiany.
+13. RPP. [Pytania i odpowiedzi, dostęp rodziców do dokumentacji dziecka](https://www.gov.pl/web/rpp/najczesciej-zadawane-pytania-i-odpowiedzi), PL, oraz [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej), PL. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i pilotaż otwarte.
