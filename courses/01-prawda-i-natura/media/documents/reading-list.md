@@ -99,6 +99,30 @@ W 16 modelowych kartach 12 wskazuje źródło twierdzenia, 10 określa cel przek
 
 Źródła do pracowni: [KKK 2488–2492](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), EN, oraz [PDPC art. 12 i 19](https://www.un.org/about-us/universal-declaration-of-human-rights), EN. Odczytano 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
+## 4d. Pracownia G: zarzut, odpowiedź i rozstrzygnięcie w tekście scholastycznym
+
+W [Summa theologiae I, q. 16, a. 1–2](https://www.corpusthomisticum.org/sth1015.html) Tomasz z Akwinu rozważa relację prawdy do rzeczy oraz intelektu. W artykule pierwszym przedstawia najpierw trzy zarzuty, następnie argument przeciwny, własną odpowiedź i odpowiedzi na poszczególne zarzuty. Odpowiedź główna rozróżnia pierwszorzędne odniesienie prawdy do intelektu i wtórne odniesienie do rzeczy, ujmowanych w relacji do intelektu. Nie należy utożsamiać przedstawienia stanowiska w zarzucie z końcowym poglądem autora. Artykuł drugi rozwija kwestię sądu intelektualnego.
+
+| Część tekstu | Funkcja w lekturze |
+|---|---|
+| arg. | Wstępny zarzut, który trzeba zrozumieć w możliwie mocnej postaci. |
+| s. c. | Argument wskazujący przeciwny kierunek rozważań. |
+| co. | Rozstrzygnięcie i uzasadnienie autora. |
+| ad 1, ad 2… | Odpowiedź na konkretne wcześniejsze zarzuty. |
+
+### Sześć kart do krytycznego czytania
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| LR25 | Zdanie z oznaczenia arg. 1 przedstawiono jako finalną definicję autora. | Przeczytać odpowiedź główną i odpowiedź na ten zarzut. |
+| LR26 | Argument przeciwny uznano za cały dowód. | Odszukać uzasadnienie w części co. |
+| LR27 | Wniosek o relacji intelektu i rzeczy nazwano dowodem każdej pogłoski. | Wymagać odrębnej przesłanki faktycznej. |
+| LR28 | Zarzut pominięto, ponieważ jest niewygodny. | Odtworzyć jego sens i rozpoznać, czy odpowiedź rzeczywiście go dotyczy. |
+| LR29 | Autorowi przypisano polskie tłumaczenie stworzone przez ucznia. | Oznaczyć własną parafrazę, a nie fikcyjny cytat. |
+| LR30 | Krytykę argumentu uznano za krytykę godności rozmówcy. | Odróżnić ocenę twierdzenia od szacunku dla osoby. |
+
+**Zadanie końcowe:** przygotuj cztery krótkie notatki odpowiadające powyższym częściom tekstu i zaznacz jedno pytanie, które pozostaje otwarte. Oceniana jest wierność strukturze argumentu, nie deklaracja wiary. Wersja łacińska Corpus Thomisticum oparta jest na wydaniu leonińskim z 1888 r.; odsyłacz do współczesnej edycji elektronicznej, bez odtwarzania jej tekstu lub tłumaczenia. Odczyt 28.12.2026. Dotychczasowy [H5P syntezy](../../sections/03-podsumowanie/h5p-01/mapa_syntezy_dobro_wspolne.h5p) może służyć do ćwiczenia odrębności przesłanek i wniosków; nie zmieniamy konfiguracji ocen.
+
 ## 5. Odsyłacze do materiałów kursu
 
 - [Czym jest prawda?](../../sections/01-wprowadzenie/page-01-czym-jest-prawda.md)
