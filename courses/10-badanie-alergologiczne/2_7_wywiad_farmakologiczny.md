@@ -56,9 +56,35 @@ URPL w objaśnieniu minimalnego zakresu informacji [2] rozróżnia formalną kom
 
 W 12 umownych kartach dziewięć określa produkt, osiem podaje chronologię, sześć oba pola. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To kompletność dokumentacji, nie odsetek alergii. Zaliczenie: po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Ocena dotyczy wyłącznie analizy fikcyjnych materiałów.
 
+## 2.7.5. Pracownia C. Uzgadnianie wykazu leków a aktualizacja informacji o reakcji
+
+NICE NG5 [3], część 1.3, przedstawia uzgadnianie wykazu leków jako porównanie informacji o aktualnie stosowanych produktach z istniejącą listą, identyfikowanie i wyjaśnianie rozbieżności oraz dokumentowanie uzgodnionych zmian. Dotyczy również produktów dostępnych bez recepty i preparatów komplementarnych. W przejściach między miejscami opieki wykaz może wymagać ponownego uzgodnienia przez odpowiednio przygotowany personel. Nie uznajemy ostatniego wydruku za automatycznie aktualny wykaz stosowania.
+
+Odrębnym przedmiotem jest informacja o reakcji na lek. NICE CG183 [4], zalecenia 1.3.5–1.3.6, przypisuje specjaliście zadanie przekazania pisemnego wyniku oceny wraz z zakresem ustaleń oraz aktualizacji dokumentacji po wykluczeniu alergii przez właściwą ocenę. Uczestnik nie dokonuje takiej oceny ani nie usuwa ostrzeżenia na podstawie własnej interpretacji. Jeżeli dawny wpis i nowe dokumenty różnią się, zachowujemy źródła, daty i zakres rozbieżności. Nie traktujemy wyniku dotyczącego jednego produktu jako zgody na samodzielne stosowanie innych.
+
+### Stacja C1. Oddzielne kartoteki w modelu
+
+Zespół otrzymuje fikcyjne zestawienia oznaczone A (dawny wykaz), B (relacja osoby) i C (opis specjalisty). Uczestnik uwzględnia informację o tym, kiedy sporządzono każdy zapis i czego dotyczy. Nie ustala rzeczywistych produktów, dawek i zamienników ani nie sugeruje samodzielnego odstawienia lub ponownego przyjęcia leku. Przekazuje modelową rozbieżność właściwemu lekarzowi lub farmaceucie.
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| WF7 | Wykaz z poprzedniej wizyty uznano za potwierdzenie obecnego stosowania. | Rozróżnić metrykę wykazu i aktualne dane. |
+| WF8 | Nie uwzględniono zgłoszonego produktu dostępnego bez recepty. | Zachować informację do profesjonalnego uzgodnienia. |
+| WF9 | Nowy raport dotyczy jednej reakcji, usunięto wszystkie dawniejsze ostrzeżenia. | Nie rozszerzać samodzielnie zakresu specjalistycznego wyniku. |
+| WF10 | Zapis poprawiono bez daty i podstawy zmiany. | Zachować ślad korekty i przypisanie do źródła. |
+| WF11 | Wysłanie prośby o wyjaśnienie nazwano zakończonym uzgodnieniem. | Oddzielić przekazanie od potwierdzonego rozwiązania. |
+| WF12 | Fikcyjna karta opisuje bezpośrednie zagrożenie życia. | W sytuacji faktycznej wezwać 112/999, nie czekać na uzgodnienie wykazu. |
+
+### Stacja C2. Kompletność i granice
+
+W 16 modelowych kartach 12 wskazuje datę dokumentu, 11 źródło, osiem oba pola. Oba: 50%; co najmniej jedno: 15/16; żadnego: 1/16. To kontrola dokumentacji, nie miernik występowania alergii lub działań niepożądanych. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Nie wysyłamy zgłoszeń, nie korzystamy z rzeczywistych danych i nie wykonujemy żadnych prób farmakologicznych. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Drug allergy: diagnosis and management, CG183, 1.2, s. 15–16](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=15), EN.
 2. URPL. [Minimum informacji w zgłoszeniu](https://www.gov.pl/web/urpl/minimum-informacji3), PL, oraz [Jak zgłosić działanie niepożądane](https://www.gov.pl/web/urpl/jak-zglosic-dzialanie-niepozadane2), PL.
+
+3. NICE. [Medicines optimisation, NG5, 1.3, s. 19](https://www.nice.org.uk/guidance/ng5/resources/medicines-optimisation-the-safe-and-effective-use-of-medicines-to-enable-the-best-possible-outcomes-pdf-51041805253#page=19), EN.
+4. NICE. [Drug allergy, CG183, 1.3.5–1.3.6, s. 18](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=18), EN, odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. H5P content-only wymaga walidacji renderowania i importu, rozdział do dalszej rozbudowy 2500–3500 słów i niezależnej recenzji.
