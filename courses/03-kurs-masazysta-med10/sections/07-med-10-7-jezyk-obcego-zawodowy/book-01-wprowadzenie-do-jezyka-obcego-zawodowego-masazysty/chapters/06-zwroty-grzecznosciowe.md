@@ -78,6 +78,36 @@ Uprzejme pytanie może zaczynać się od *Could you tell me…?* albo *Do you kn
 
 Przygotuj trzy kartoniki z nagłówkami *request*, *permission*, *offer*. Przyporządkuj do nich trzy własne wypowiedzi z tabeli, a potem zmień kontekst na telefoniczne umawianie wizyty. Jedna osoba może przeczytać tekst, inna zapisać znaczenie po polsku, ale zadanie nie wymaga odgrywania pacjenta. Oceniający sprawdza poprawny szyk, uprzejmość, zachowanie sensu i czy wypowiedź pozwala na rzeczywistą odpowiedź. W 15 modelowych zdaniach 11 ma poprawny szyk i 10 zachowuje właściwą funkcję, osiem spełnia oba warunki. Oba: 8/15; tylko szyk: 3; tylko funkcja: 2; brak obu: 2. To wynik zadania językowego, nie ocena jakości klinicznej. Na zakończenie uczestnik uzasadnia zmianę dwóch zdań, bez wymogu ujawniania prywatnych danych. Dotychczasowy H5P pozostaje powiązany.
 
+## 8. Podziękowanie, przeprosiny i sprostowanie
+
+Polskie „proszę” może pełnić różne funkcje, dlatego tłumaczenie słowo w słowo prowadzi do nieporozumień. W odpowiedzi na podziękowanie dobieramy angielską reakcję do sytuacji. Cambridge Grammar [8] rozróżnia podziękowanie, przyjęcie propozycji i reakcję na podziękowanie. Niezależnie od formuły, nie utożsamiamy uprzejmości z akceptacją innych działań.
+
+| Funkcja | Własny przykład EN | Sens PL |
+|---|---|---|
+| Podziękowanie za konkretną informację | Thank you for confirming the time. | Dziękuję za potwierdzenie godziny. |
+| Odpowiedź na podziękowanie | You're welcome. | Nie ma za co. |
+| Przyjęcie propozycji | Yes, please. A written note would help. | Tak, poproszę. Notatka byłaby pomocna. |
+| Uprzejma odmowa | No, thank you. I have the details already. | Nie, dziękuję. Mam już informacje. |
+| Przeprosiny za błąd | I'm sorry for giving you the wrong date. | Przepraszam za podanie błędnej daty. |
+| Sprostowanie | Let me check the correct date before I confirm it. | Sprawdzę właściwą datę przed jej potwierdzeniem. |
+
+W materiale wideo British Council [9] można wysłuchać przykładowych reakcji na przeprosiny i porównać je z tekstem objaśniającym. Oglądanie jest dobrowolne; alternatywą jest powyższa tabela. Materiał stanowi zwykły odsyłacz do wydawcy, nie plik do ponownej publikacji. Przeprosiny nie zastępują sprostowania błędu ani właściwego postępowania w razie zdarzenia wymagającego zgłoszenia.
+
+### Pracownia E — zakończ rozmowę bez niedopowiedzeń
+
+| Karta | Sytuacja fikcyjna | Rozwiązanie modelowe |
+|---|---|---|
+| ZG13 | Osoba dziękuje za wskazanie sali. | You're welcome. — odpowiedź na podziękowanie, nie nowa propozycja. |
+| ZG14 | Pracownik podał wcześniej błędną godzinę; nowej jeszcze nie sprawdzono. | I'm sorry about the mistake. I'll check the time. — przyznanie błędu bez wymyślania danych. |
+| ZG15 | Osoba odmawia dodatkowej kopii informacji. | Of course. — potwierdzenie odmowy bez ponawiania nacisku. |
+| ZG16 | Osoba prosi o zapis adresu. | Certainly. Let me write it down. — odpowiedź na konkretną prośbę. |
+| ZG17 | Rozmówca przeprasza za wolniejsze tempo czytania. | Take your time. We can go through the information slowly. — bez oceniania tempa. |
+| ZG18 | Przekazano dwa różne numery pokoju. | I need to check which room is correct. — jawna niepewność, nie wybór losowy. |
+
+### Pracownia F — kontrola końcowa
+
+Napisz krótką wiadomość do fikcyjnego odbiorcy: przeprosiny za niejasność, potwierdzony fakt oraz pytanie doprecyzowujące. Oddziel informację sprawdzoną od tej, która jeszcze wymaga weryfikacji. W parach można porównać wersję pisemną i ustną; osoba, która woli nie mówić, wykonuje całość pisemnie. Ocena (8 punktów): funkcja językowa 2, jasne sprostowanie 2, brak wymuszenia 2, zgodność z kartą 2. Błędne potwierdzenie nieznanej daty wymaga poprawy niezależnie od wyniku.
+
 ## Źródła
 
 1. Cambridge Dictionary. [Requests](https://dictionary.cambridge.org/grammar/british-grammar/requests), EN.
@@ -88,6 +118,9 @@ Przygotuj trzy kartoniki z nagłówkami *request*, *permission*, *offer*. Przypo
 
 6. British Council. [Questions and negatives](https://learnenglish.britishcouncil.org/comment/139559), EN, część Other ways of asking questions, odczyt 28.12.2026.
 7. British Council. [Requests, offers and invitations](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/requests-offers-invitations), EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji materiału; przykłady własne.
+
+8. Cambridge Dictionary. [Please and thank you](https://dictionary.cambridge.org/us/grammar/british-grammar/thank-you), EN, odczyt 28.12.2026.
+9. British Council. [Apologising, Speaking A2](https://learnenglish.britishcouncil.org/free-resources/speaking/a2/apologising), EN, wideo i tekst, odczyt 28.12.2026; odsyłacz bez licencji na reprodukcję.
 
 [1,2]: https://dictionary.cambridge.org/grammar/british-grammar/requests
 [3,4]: https://www.gov.pl/web/rpp/szacunek-w-komunikacji-poradnik-dobrej-komunikacji
