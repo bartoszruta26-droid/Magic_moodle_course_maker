@@ -1147,4 +1147,23 @@ D. Jako wynik bez znaczenia klinicznego
 
 ---
 
+## 26. Warsztat — przesiew zaniedbywania i obserwacja funkcjonalna
+
+[Moore i wsp., rekomendacje EAN z 2022 r.](https://pubmed.ncbi.nlm.nih.gov/35510782/) rozpatrują różne metody przesiewowego wykrywania zaniedbywania po udarze. Autorzy wskazują, że pojedyncza próba nie wystarcza do wykluczenia zaniedbywania. Wskazują też odrębne miejsce oceny funkcjonalnej, prowadzonej przez odpowiednio przygotowaną osobę. Zadania papierowe i obserwacja w codziennym funkcjonowaniu dostarczają odmiennych informacji. W ocenie należy brać pod uwagę warunki odpowiedzi, w tym ograniczenia językowe, ruchowe i uwagowe. Nie utożsamiamy wyniku ujemnego z rozpoznaniem braku problemu, nie odtwarzamy zastrzeżonych formularzy ani nie przeprowadzamy rzeczywistych prób.
+
+### Stacja dokumentacji
+
+Uczestnik otrzymuje trzy fikcyjne opisy: wynik pojedynczej próby bez odnotowanych trudności, inną obserwację z brakującą metryką i informację o funkcjonowaniu w odmiennych warunkach. Porównuje czasy, zakres i źródło każdej informacji. Nie stawia rozpoznania z rozbieżności, lecz zapisuje pytania dla właściwej oceny. Nie dokonuje badań na osobach, nie wyznacza progów, nie dopasowuje formalnej skali ani nie ocenia rzeczywistych uczestników.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| CK1 | Jedną prawidłową próbę uznano za wykluczenie zaniedbywania. | Wskazać ograniczenie pojedynczego przesiewu. |
+| CK2 | Opis codziennego funkcjonowania pominięto z powodu rozbieżności. | Zachować oba źródła z ich kontekstem. |
+| CK3 | Brak możliwości wykonania zadania opisano jako deficyt badanej funkcji. | Zachować nieocenialność i przyczynę. |
+| CK4 | Trudność językową utożsamiono z zaburzeniem rozpoznawania sensorycznego. | Oddzielić warunki odpowiedzi od badanej funkcji. |
+| CK5 | Dwa wyniki pochodzą z innych warunków uwagi i czasu. | Nie przypisywać różnicy jednej przyczynie. |
+| CK6 | W scenariuszu występuje nagły nowy deficyt ogniskowy. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za uzasadnienie granicy wniosku. [H5P — cztery pola opisu czucia korowego](h5p/05_06_cztery_pola_opisu_czucia_korowego.h5p) zawiera klikaną infografikę, slajdy, animację i trzy pytania; alternatywa tekstowa: CK1–6. Grafiki autorskie, wspólny schemat kart; recenzja neurologiczna i test Moodle pozostają otwarte. Źródło odczytano 28.12.2026.
+
 **Koniec rozdziału 5.6. Czucie korowe i dyskryminacyjne.**
