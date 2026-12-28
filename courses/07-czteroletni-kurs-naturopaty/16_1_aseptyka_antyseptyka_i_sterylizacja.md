@@ -153,6 +153,27 @@ Rozporządzenie (UE) 2017/745, art. 17 ust. 1–2, uzależnia regenerację i dal
 
 W 20 fikcyjnych rekordach 16 ma zgodny identyfikator, 15 zawiera wskazany dokument towarzyszący, 12 oba. Tylko identyfikator: 4; tylko dokument: 3; żadnego: 1. Oba pola: 12/20 = 60%. Wskaźnik mówi o kompletności tych dwóch pól, nie o bezpieczeństwie materiału. W odpowiedzi uczestnik wyznacza osobę uprawnioną do wyjaśnienia braku i rozróżnia status „niezweryfikowane” od „zatwierdzone”. Dotychczasowy H5P służy powtórzeniu analizy statusu pakietu.
 
+## 10. Pracownia siódma. Samoocena programu bezpieczeństwa a kontrola zgodności
+
+WHO w *Global report on infection prevention and control 2024*, rozdział 4.5 [9], rozpatruje monitorowanie praktyk, audyt i informację zwrotną oraz nadzór nad zakażeniami związanymi z opieką zdrowotną jako odrębne zadania programu IPC. Zakres wymagań zależy od poziomu i rodzaju placówki. Narzędzie WHO z 2023 r. dla podstawowej opieki zdrowotnej [10] służy samoocenie i planowaniu poprawy, a wydawca wyraźnie odróżnia je od narzędzia audytowego. Wynik samooceny nie jest certyfikatem bezpieczeństwa ani potwierdzeniem skuteczności konkretnego procesu sterylizacji. W kursie nie stosujemy formularza WHO w rzeczywistej placówce, nie przeprowadzamy audytu, nie zbieramy danych o zakażeniach i nie ustalamy zaleceń technicznych.
+
+### Stacja C. Trzy statusy poprawy
+
+W modelowym raporcie pierwszy zapis opisuje zidentyfikowaną lukę, drugi propozycję działania naprawczego, trzeci jej potwierdzony odbiór przez odpowiedzialną osobę. Żaden z nich samodzielnie nie potwierdza, że osiągnięto efekt. Uczestnik wskazuje źródło, datę, odpowiedzialność i potrzebę właściwego przeglądu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AS13 | Samoocenę programu przedstawiono jako certyfikat zgodności. | Oddzielić cel narzędzia od formalnej oceny. |
+| AS14 | Zapis planu naprawy potraktowano jako potwierdzenie wdrożenia. | Zachować odrębne statusy planowania, realizacji i weryfikacji. |
+| AS15 | Liczbę szkoleń uznano za dowód skuteczności wszystkich procesów. | Rozróżnić wskaźnik działań i efekt. |
+| AS16 | Na podstawie rubryki programu zatwierdzono pojedynczą partię. | Nie zastępować kontroli konkretnego procesu oceną programu. |
+| AS17 | Porównano wyniki narzędzi dla różnych poziomów placówek. | Zachować zakres, wersję i przeznaczenie źródła. |
+| AS18 | Fikcyjna karta dotyczy możliwego narażenia osoby, a formularz pozostaje niepełny. | W sytuacji faktycznej uzyskać właściwą ocenę i pomoc, nie opóźniać przy zagrożeniu. |
+
+### Stacja D. Wskaźnik procesu
+
+W 16 modelowych zapisach 12 określa lukę, 10 odpowiedzialną rolę, osiem oba. Oba: 50%; co najmniej jedno: 14/16; żadnego: 2/16. To wyłącznie wskaźnik kompletności zapisów, nie częstość zakażeń. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Nie używamy urządzeń, materiału biologicznego ani środków chemicznych; H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. CDC. Recommendations for Disinfection and Sterilization in Healthcare Facilities. [Zalecenia](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/summary-recommendations.html).
@@ -165,5 +186,8 @@ W 20 fikcyjnych rekordach 16 ma zgodny identyfikator, 15 zawiera wskazany dokume
 
 7. CDC. [Guideline for Disinfection and Sterilization, sekcja 19 d–i, s. 95](https://www.cdc.gov/infection-control/media/pdfs/guideline-disinfection-h.pdf#page=95), EN, aktualizacja czerwiec 2024; odczyt 28.12.2026.
 8. UE. [Rozporządzenie 2017/745, art. 17, tekst skonsolidowany 19.07.2026](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02017R0745-20260719), EN; odsyłacz do tekstu, odczyt 28.12.2026.
+
+9. WHO. [Global report on infection prevention and control 2024, rozdział 4.5](https://iris.who.int/bitstream/handle/10665/379632/9789240103986-eng.pdf?sequence=1#page=104), EN, publikacja 29.11.2024.
+10. WHO. [Assessment tool on IPC minimum requirements for primary health care facilities](https://www.who.int/publications/i/item/WHO-UHL-IHS-IPC-2023.2), EN, 4.05.2023, odrębne przeznaczenie samooceny. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Źródła sprawdzone 23.12.2026 i 28.12.2026. Symulacje, dane, diagram i kryteria są autorskie. Niezależna recenzja specjalisty kontroli zakażeń, walidacja diagramu i import Moodle pozostają do wykonania.
