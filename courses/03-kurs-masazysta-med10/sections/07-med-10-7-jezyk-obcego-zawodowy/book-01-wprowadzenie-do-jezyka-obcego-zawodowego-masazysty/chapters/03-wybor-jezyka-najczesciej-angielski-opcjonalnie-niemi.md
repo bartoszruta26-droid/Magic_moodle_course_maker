@@ -151,6 +151,40 @@ Po dwa punkty za kartę i cztery za dobór sformułowania, zachowanie sensu, dos
 
 [7]: https://www.ahrq.gov/sites/default/files/wysiwyg/professionals/quality-patient-safety/patient-family-engagement/pfeprimarycare/teach-back-guideforstaff.pdf#page=1
 
+## 9. Stacja G. Fałszywi przyjaciele i wybór precyzyjnego odpowiednika
+
+Podobieństwo brzmienia słów nie gwarantuje identycznego znaczenia. W polszczyźnie oraz języku niemieckim określenie aktualności może kojarzyć się z angielskim actual. [Cambridge English Grammar Today][8] rozróżnia actual, odnoszące się do tego, co rzeczywiste, od current, dotyczącego obecnego stanu. [Hasło aktuell][9] przedstawia odpowiedniki niemieckiego terminu zależnie od kontekstu. Podobnie [eventually][10] wskazuje w angielszczyźnie wynik osiągany ostatecznie lub po pewnym czasie, a nie polską ewentualność. W komunikacji organizacyjnej takie pomyłki mogą zmienić status ustalenia, czas albo zakres odpowiedzialności.
+
+Kursant powinien w razie wątpliwości sprawdzić kontekst i znaczenie w wiarygodnym słowniku, następnie zapisać własny prosty przykład. Nie należy podstawiać pierwszego znaczenia mechanicznie. Gdy problem dotyczy pojęcia specjalistycznego lub decyzji wymagającej kwalifikacji, samo sprawdzenie słownika nie zastępuje odpowiedniej pomocy językowej. Poniższe zdania są autorskimi przykładami organizacyjnymi, nie przekładem dokumentu klinicznego.
+
+### Matryca PL–EN–DE
+
+| Polski | English | Deutsch |
+|---|---|---|
+| Aktualna wersja harmonogramu | The current version of the schedule | Die aktuelle Fassung des Zeitplans |
+| Rzeczywista godzina rozpoczęcia | The actual start time | Die tatsächliche Startzeit |
+| Być może termin ulegnie zmianie. | The appointment time may change. | Der Termin könnte sich ändern. |
+| Ostatecznie uzgodniono termin. | An appointment time was eventually agreed. | Schließlich wurde ein Termin vereinbart. |
+| Proponowany termin nie jest ostateczny. | The proposed time is not final. | Der vorgeschlagene Termin steht noch nicht endgültig fest. |
+| Nie ustalono jeszcze rzeczywistej daty. | The actual date has not yet been established. | Das tatsächliche Datum wurde noch nicht festgestellt. |
+
+### Stacja G1. Własna korekta dialogu
+
+Przygotuj trzy kartoniki opisujące ten sam fikcyjny warsztat: bieżący plan, rzeczywisty zapis godziny rozpoczęcia i przewidywaną możliwość zmiany. Przeczytaj wersję w każdym języku, następnie dopasuj do niej polski opis. Wskaż, czy nadawca informuje o faktach, bieżącej wersji czy możliwości. W kolejnym kroku grupa tworzy własne trzy krótkie zdania, bez danych osobowych. Osoba kontrolująca weryfikuje zachowanie sensu, nie wymaga tłumaczenia słowo w słowo.
+
+### Stacja G2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| JN25 | „Actual version” wykorzystano dla aktualnego dokumentu. | Sprawdzić, czy chodzi o bieżącą wersję, czy o rzeczywisty egzemplarz. |
+| JN26 | Zwrot „actual start time” odczytano jako przyszły plan. | Rozróżnić zapis rzeczywistego zdarzenia od propozycji. |
+| JN27 | Słowo eventually potraktowano jako wyrażenie jedynie możliwości. | Sprawdzić, czy tekst mówi o końcowym wyniku. |
+| JN28 | W zapisie niemieckim aktuell oznaczono jako odpowiednik „actually” w każdym kontekście. | Ustalić funkcję wyrazu, nie przenosić automatycznie znaczenia. |
+| JN29 | Dopuszczalną możliwość zmiany zapisano jako potwierdzoną zmianę. | Zachować modalność i rzeczywisty status. |
+| JN30 | Wątpliwość terminologiczną rozstrzygnięto przez zgadywanie. | Odnotować brak, zweryfikować znaczenie i w razie potrzeby uzyskać pomoc. |
+
+Po dwa punkty za kartę i cztery za poprawne zdania w trzech wersjach językowych z zachowaniem statusu. W razie pomyłki należy wskazać różnicę znaczeń oraz zaproponować poprawione sformułowanie. Dotychczasowy H5P pozostaje powiązany; tabele stanowią jego dostępne uzupełnienie tekstowe.
+
 ## Źródła
 
 1. HHS Office of Minority Health. [National CLAS Standards][1], EN.
@@ -166,6 +200,13 @@ Po dwa punkty za kartę i cztery za dobór sformułowania, zachowanie sensu, dos
 6. AHRQ. [Written Communication][6], EN.
 
 7. AHRQ. [Teach-Back: A Guide for Staff][7], EN.
+
+8. Cambridge Dictionary. [Word choice: actual or current?][8], EN.
+9. Cambridge Dictionary. [Aktuell][9], DE–EN.
+10. Cambridge Dictionary. [Eventually][10], EN.
+[8]: https://dictionary.cambridge.org/pl/grammar/british-grammar/word-choice-actual-or-current
+[9]: https://dictionary.cambridge.org/dictionary/german-english/aktuell
+[10]: https://dictionary.cambridge.org/pl/grammar/british-grammar/eventually
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Zachowano oznaczenie rekonstrukcji; wcześniejszy szablon procedur masażu zastąpiono materiałem językowym zgodnym z tematem. Recenzja i pilotaż otwarte; cel 2500–3500 słów.
 
