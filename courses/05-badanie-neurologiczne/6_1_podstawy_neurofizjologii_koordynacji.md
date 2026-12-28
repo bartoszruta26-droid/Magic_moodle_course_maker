@@ -1309,6 +1309,23 @@ Uczestnik powinien potrafić:
 
 ---
 
+## 23a. Pracownia danych: zmienne znaczenie informacji czuciowej
+
+Peterka (2002) badał integrację czuciowo-ruchową kontroli postawy i wykorzystał pojęcie dostosowania względnego udziału informacji z różnych źródeł (*sensory reweighting*) do interpretacji odpowiedzi w badanych warunkach. Nie oznacza to, że każdy człowiek dysponuje jednym stałym zestawem udziałów wzroku, propriocepcji i układu przedsionkowego. Jest to mechanistyczny model zależny od warunków oraz charakteru badania. Nie przenosimy parametrów eksperymentu do samodzielnych prób równowagi i nie wyciągamy wniosku o lokalizacji uszkodzenia z obserwacji jednego objawu.
+
+W syntetycznym modelu umowne wagi A=0,5, B=0,3, C=0,2 sumują się do 1. W zmienionym warunku A=0,3, B=0,3, C=0,4; udział A zmniejsza się o 0,2 (20 punktów procentowych), C rośnie o 0,2. Liczby nie są pomiarami człowieka i nie wskazują norm klinicznych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KO1 | W modelu zmieniono warunki dostępności informacji. | Rozpoznać, że udziały mogą zależeć od warunku. |
+| KO2 | Spadek umownej wagi jednego źródła uznano za uszkodzenie nerwu. | Oddzielić parametr modelu od diagnozy. |
+| KO3 | Dwie wartości porównano bez określenia warunków. | Wskazać ograniczenie porównania. |
+| KO4 | Brak odpowiedzi przypisano wartości zero. | Rozdzielić brak danych od zaobserwowanego wyniku. |
+| KO5 | Wynik jednego badania eksperymentalnego nazwano normą dla każdej osoby. | Zawęzić wniosek do populacji i warunków badania. |
+| KO6 | W scenariuszu odnotowano nagłą utratę koordynacji i ciężkie objawy. | W realnym przypadku natychmiast wezwać właściwą pomoc 112/999. |
+
+[H5P: cztery pola integracji czuciowej](h5p/06_01_cztery_pola_integracji_czuciowej.h5p) łączy hotspoty, cztery obrazy, autorski GIF 3,2 s i trzy zadania z wyjaśnieniami. Alternatywa: model liczbowy i tabela. Bezstratnie skompresowano pięć PNG. Pakiet content-only, render i Moodle otwarte; ćwiczenia wyłącznie na danych, bez prób równowagi osób.
+
 ## 24. Bibliografia i źródła uzupełniające
 
 Poniższe pozycje obejmują przeglądy naukowe, opracowania neuroanatomiczne i zalecenia kliniczne. Materiał syntetyzuje ich treść własnymi słowami. Przed wykorzystaniem w praktyce należy sprawdzić aktualność zaleceń i odnieść je do lokalnych procedur.
@@ -1358,6 +1375,8 @@ Poniższe pozycje obejmują przeglądy naukowe, opracowania neuroanatomiczne i z
 - MacKinnon – Sensorimotor anatomy of gait, balance, and falls: https://pmc.ncbi.nlm.nih.gov/articles/PMC7069605/
 - Cullen – The vestibular system: multimodal integration and encoding of self-motion for motor control: https://pmc.ncbi.nlm.nih.gov/articles/PMC4000483/
 - SAEM – GRACE-3: https://www.saem.org/publications/grace/grace-3
+
+- Peterka RJ. [Sensorimotor integration in human postural control](https://pubmed.ncbi.nlm.nih.gov/12205132/). J Neurophysiol. 2002;88:1097–1118, EN, ponowny odczyt 28.12.2026; odsyłacz do publikacji, bez reprodukcji procedury eksperymentalnej.
 
 ### 24.2. Uwagi do bibliografii
 
