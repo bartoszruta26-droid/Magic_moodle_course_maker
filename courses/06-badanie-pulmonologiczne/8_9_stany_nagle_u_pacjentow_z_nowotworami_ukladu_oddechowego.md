@@ -151,6 +151,25 @@ Po dwa punkty za kartę i cztery za wskazanie ograniczeń. Oceniamy komunikację
 [11]: https://www.cancer.gov/about-cancer/advanced-cancer/care-choices/palliative-care-fact-sheet
 [12]: https://www.resus.org.uk/professional-library/faqs/faqs-decision-making-cpr
 
+## 10. Pracownia G. Podejrzenie zatorowości płucnej a inne przyczyny pogorszenia
+
+[National Cancer Institute, hasło pulmonary embolism][13] wskazuje, że nowotwór może współwystępować ze zwiększonym ryzykiem zatorowości, a objawy mogą obejmować duszność, ból w klatce piersiowej lub krwioplucie. Nie są one swoiste dla jednej przyczyny. [NICE NG158, §1.1.15–1.1.17][14] opisuje ocenę kliniczną podejrzenia zatorowości i znaczenie właściwie określonego prawdopodobieństwa klinicznego przed interpretacją kolejnych badań. Narzędzia oceny mają określone warunki stosowania; nie służą samodzielnemu klasyfikowaniu przez kursanta ani wykluczaniu zagrożenia na podstawie pojedynczego objawu. U osób onkologicznych należy zachować odrębne informacje o chorobie, leczeniu, wcześniejszych zdarzeniach i bieżących objawach. Nie ustalamy dawkowania, nie zmieniamy leczenia przeciwkrzepliwego i nie proponujemy samodzielnej diagnostyki.
+
+### Stacja G1. Chronologia i przekaz
+
+Trzy fikcyjne karty obejmują historię choroby nowotworowej, starszy opis układu oddechowego oraz nową relację o nagłej zmianie. Uczestnik przypisuje źródło i czas każdej informacji, rozpoznaje brak danych oraz przedstawia neutralny przekaz właściwemu zespołowi. Przy ciężkiej nagłej duszności, omdleniu lub innych cechach zagrożenia priorytetem jest natychmiastowa pomoc, bez czekania na dokumentację lub obliczenie skali. 
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| ON25 | Nagłe pogorszenie przypisano automatycznie znanej chorobie nowotworowej. | Zachować możliwość innej przyczyny; nie opóźniać właściwej oceny. |
+| ON26 | Brak pojedynczego typowego objawu uznano za wykluczenie zatorowości. | Nie rozstrzygać na tej podstawie. |
+| ON27 | Starszy opis obrazowania wykorzystano jako aktualny. | Rozdzielić czas wcześniejszego badania i nowego zdarzenia. |
+| ON28 | Niepełny wywiad zastąpiono oszacowaniem ryzyka bez źródła. | Zaznaczyć brak; nie wypełniać skali domysłem. |
+| ON29 | Informację o leczeniu przeciwkrzepliwym uznano za podstawę samodzielnej zmiany terapii. | Zachować dokumentację, decyzję pozostawić właściwemu zespołowi. |
+| ON30 | W modelu występują nagła ciężka duszność i utrata przytomności. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za uzasadnienie granicy między czynnikiem ryzyka a rozpoznaniem. Dotychczasowy H5P pozostaje powiązany; tabela to dostępne uzupełnienie tekstowe.
+
 ## Zaliczenie
 
 Pięć obszarów oceny (0–4): identyfikacja alarmu, różnicowanie hipotez, komunikacja, dokumentacja i granice kompetencji. Próg 16/20 z obowiązkowym rozpoznaniem przypadków B, C, D i F jako nagłych zagrożeń. Opóźnianie pomocy lub proponowanie interwencji bez kompetencji wymaga powtórzenia symulacji.
@@ -172,5 +191,12 @@ Pięć obszarów oceny (0–4): identyfikacja alarmu, różnicowanie hipotez, ko
 
 11. NCI. [Palliative Care in Cancer][11], EN.
 12. Resuscitation Council UK. [Emergency treatment plans and recommendations about CPR][12], EN, przykład brytyjski. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+13. NCI. [Definition of pulmonary embolism][13], EN.
+14. NICE. [NG158 Venous thromboembolic diseases, §1.1.15–1.1.17][14], EN.
+[13]: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/pulmonary-embolism
+[14]: https://www.nice.org.uk/guidance/ng158/chapter/Recommendations
+
+Odczyt 28.12.2026.
 
 **Status:** materiał dydaktyczny do niezależnej recenzji i sprawdzenia importu Moodle.
