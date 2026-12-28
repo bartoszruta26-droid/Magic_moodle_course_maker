@@ -73,11 +73,32 @@ W katechezie można przygotować opis porównawczy dwóch tradycji w zakresie hi
 
 W dziewięciu modelowych kartach siedem wskazuje rolę, sześć właściwe źródło, pięć oba pola. Oba: 55,6%; co najmniej jedno: 8/9 ≈ 88,9%. Jedna karta nie zawiera żadnego. To audyt dokumentacji, nie ocena wiary lub przynależności. Po dwa punkty za kartę i cztery za uzasadnienie ograniczeń. Dotychczasowy H5P pozostaje powiązany.
 
+## 7. Pracownia E. Spotkanie kilku tradycji w jednym miejscu
+
+Dekret Orientalium Ecclesiarum 4–5 [1] łączy zachowanie właściwego obrządku z troską o duszpasterstwo na obszarach, gdzie spotykają się różne tradycje. Wskazuje również wartość właściwych organów i współpracy hierarchów dla dobra wiernych. Nie wynika z tego, że organizator lokalnej katechezy może dowolnie zmieniać normy liturgiczne, zastępować właściwą władzę lub rozstrzygać przynależność osoby. W polskiej [katechezie Leona XIV z 16 grudnia 2026 r.][4] można przeczytać objaśnienie tych zasad; jest ono pomocą w rozumieniu dekretu, nie odrębnym aktem erygującym Kościół.
+
+### Zadanie: zaprojektuj informację dla uczestników
+
+Fikcyjna grupa ma przygotować otwarte spotkanie edukacyjne dotyczące chrześcijańskiego Wschodu. Zamiast organizować symulację nabożeństwa, zaplanuj zestaw tekstów i objaśnień: wskazanie tradycji, autor i data dokumentu, opis celu spotkania oraz kontakt do właściwej wspólnoty, o ile sama udostępnia publiczny kontakt. Uczestnictwo ma być dobrowolne. Pytania o indywidualną sytuację pozostaw właściwemu duszpasterstwu. Nie zbieraj danych o wyznaniu ani przynależności.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WS13 | W materiałach ogłoszono niekatolicki Kościół wschodni jako jeden z katolickich sui iuris. | Sprawdzić status w oficjalnych źródłach; zachować precyzyjne, szanujące nazewnictwo. |
+| WS14 | Wspólny lokal uznano za dowód jednego obrządku. | Odróżnić miejsce spotkania od dziedzictwa wspólnot. |
+| WS15 | Organizator przywołuje dekret jako upoważnienie do zmiany ksiąg liturgicznych. | Ustalić rzeczywisty zakres dokumentu i właściwą kompetencję. |
+| WS16 | Uczestnik woli przystępny opis w języku polskim. | Zapewnić tłumaczenie informacyjne bez zmiany treści normy. |
+| WS17 | Publiczna katecheza papieska została nazwana dekretem erekcyjnym. | Poprawić metrykę i rodzaj dokumentu. |
+| WS18 | Grupa domaga się deklaracji przynależności od każdego gościa. | Wycofać wymóg; oceniać wiedzę na podstawie fikcyjnych kart. |
+
+W dwunastu modelowych opisach dziesięć rozpoznaje tradycję, dziewięć wskazuje właściwego autora dokumentu, osiem oba pola. Oba: 66,7%; co najmniej jedno: 11/12; żadnego: 1/12. Uczestnik poprawia jeden opis, uzasadniając co mówią źródła, a czego nie rozstrzygają. To kontrola informacji dydaktycznej, nie orzeczenie o statusie kościelnym. Istniejące ćwiczenie H5P pozostaje powiązane.
+
 ## Źródła
 
-1. Sobór Watykański II. [Orientalium Ecclesiarum][1], 21.11.1964, nr 2–3, EN.
+1. Sobór Watykański II. [Orientalium Ecclesiarum][1], 21.11.1964, nr 2–5, EN.
 2. Jan Paweł II. [Codex Canonum Ecclesiarum Orientalium][2], kan. 27–28, 31, 38–41, LA, 1990. Przed zastosowaniem sprawdzić aktualne zmiany i normy szczególne.
 3. Leon XIV. [Audiencja generalna: Orientalium Ecclesiarum][3], 16.12.2026, EN.
+4. Leon XIV. [Audiencja generalna: Orientalium Ecclesiarum, wersja polska][4], 16.12.2026, PL.
+[4]: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html
 [1]: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html
 [2]: https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html
 [3]: https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html
