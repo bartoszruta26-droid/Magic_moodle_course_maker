@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="t d">
+<title id="t">Życzenie, namysł, wybór i dobrowolność</title>
+<desc id="d">Cztery odrębne pola. Życzenie przyjęcia katalogu przez cudzą radę, namysł nad dwiema własnymi czynnościami, wybór pozostawienia projektu i dobrowolna czynność bez opisanego namysłu. Nie są punktacją cnoty.</desc>
+<rect width="1000" height="580" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#173047" font-size="21">
+<text x="35" y="46" font-weight="bold" font-size="28">Czy opis zawiera rozważony wybór?</text>
+<rect x="35" y="72" width="450" height="188" rx="12" fill="#dbeafe"/>
+<text x="55" y="110" font-weight="bold">Ż. Życzenie</text>
+<text x="55" y="150">Katalog przyjęty przez inną radę.</text>
+<text x="55" y="190">Wynik nie zależy od Oli.</text>
+<text x="55" y="229" font-size="18">Sam cel nie opisuje wyboru Oli.</text>
+<rect x="515" y="72" width="450" height="188" rx="12" fill="#fef3c7"/>
+<text x="535" y="110" font-weight="bold">N. Namysł</text>
+<text x="535" y="150">A: wysłać projekt</text>
+<text x="535" y="190">B: pozostawić do jutra</text>
+<text x="535" y="229" font-size="18">Obie możliwości podane w fikcji.</text>
+<rect x="35" y="278" width="450" height="222" rx="12" fill="#dcfce7"/>
+<text x="55" y="316" font-weight="bold">W. Rozważony wybór</text>
+<text x="55" y="355">B: pozostawić projekt</text>
+<text x="55" y="396">To własna czynność,</text>
+<text x="55" y="426">nie rozstrzygnięcie cudzej rady.</text>
+<text x="55" y="472" font-size="18">Wybór nie przesądza wyniku.</text>
+<rect x="515" y="278" width="450" height="222" rx="12" fill="#ede9fe"/>
+<text x="535" y="316" font-weight="bold">D. Dobrowolność</text>
+<text x="535" y="355">Spontaniczne przesunięcie kartki</text>
+<text x="535" y="396">bez uprzedniego namysłu.</text>
+<text x="535" y="436">D nie zawsze oznacza N i W.</text>
+<text x="535" y="472" font-size="18">To opis fikcji, nie ocena osoby.</text>
+<text x="35" y="548" font-size="17">Arystoteles EN III.2–3 — interpretacja historyczna; cztery pola są autorskie.</text>
+</g>
+</svg>

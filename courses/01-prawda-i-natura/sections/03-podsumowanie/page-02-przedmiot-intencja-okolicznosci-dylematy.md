@@ -47,6 +47,62 @@ W rozważaniach nad prawem naturalnym kurs korzysta z tradycji realizmu tomistyc
 
 Gdyby ktoś chciał zastosować analizę do rzeczywistego sporu, potrzebowałby właściwych aktualnych przepisów oraz kompetentnej porady, jeśli wymaga tego sytuacja. Nasz warsztat kończy się uzasadnioną oceną przypadku dydaktycznego. Nie tworzymy dokumentów mających dowodzić kwalifikacji, uprawnień czy zgodności postępowania z prawem.
 
+
+### 2.4. 🧩 Życzenie, dobrowolność i wybór rozważony — *boulēsis* oraz *prohairesis*
+
+W [III księdze Etyki nikomachejskiej, rozdziały 2–3](https://classics.mit.edu/Aristotle/nicomachaen.3.iii.html) Arystoteles rozróżnia życzenie lub wolę celu (*boulēsis*) od wyboru poprzedzonego namysłem (*prohairesis*). Wybór rozważony należy do szerszego zakresu działań dobrowolnych, ale nie każda dobrowolna czynność wynika z uprzedniego rozpatrzenia alternatyw. Życzenie może dotyczyć również tego, czego realizacja nie zależy od działającego, bądź czego nie można urzeczywistnić. Natomiast wybór w tym ujęciu odnosi się do tego, co uznano za możliwe do zrobienia i pozostające w zakresie własnego działania. Nie chodzi wyłącznie o odmienność przedmiotu intencji i wybranego środka, którą omawia poprzednia część, lecz o **różnicę rodzaju aktu**: życzyć, działać dobrowolnie i wybierać po namyśle to nie identyczne pojęcia.
+
+W *Sumie teologii* I–II q.13 a.3 Tomasz z Akwinu rozwija problem celu i wyboru. Cel pośredni może być rozpatrywany jako środek do dalszego celu; określenie „cel” nie oznacza zatem, że nigdy nie podlega wyborowi. KKK 1731 i 1734–1735 omawia wolność i odpowiedzialność w szerszym, oficjalnym porządku nauczania katolickiego. Nie utożsamiamy jego terminów z każdym szczegółem rekonstrukcji filozofii Arystotelesa ani z autorską klasyfikacją kart. Czyn rozważony nie jest przez to sam w sobie moralnie dobry; wcześniejsza analiza przedmiotu, intencji i okoliczności pozostaje potrzebna. Nie oceniamy sumienia, odpowiedzialności prawnej ani wiary realnych osób.
+
+Autorskie pola opisu: **Ż** — wyrażona wprost w opowiadaniu wola celu; **N** — udokumentowany w fikcji namysł nad dwiema możliwościami; **W** — wybór konkretnej czynności; **D** — dobrowolna czynność, o której mówi opis. Pytajnik oznacza, że fragment narracji nie dostarcza odpowiedniej informacji. Te pola nie wyznaczają punktów cnoty.
+
+#### Rozwiązany przykład W: wymyślona czytelnia
+
+| Karta | Treść narracji | Rozpoznanie |
+|---|---|---|
+|W1|Rada innego klubu ma podjąć decyzję. Ola życzy sobie, by katalog został przyjęty.|Ż tak; wynik decyzji innej rady nie jest jej czynnością. N i W nieustalone.|
+|W2|Ola może wysłać papierowy projekt opisu albo pozostawić go do jutra. Porównuje możliwości i wybiera pozostawienie.|N i W są jawne; decyzja o przyjęciu nadal należy do rady.|
+|W3|Ola dobrowolnie, bez wcześniejszego rozpatrywania alternatyw, przesuwa pustą kartkę na własnym biurku.|D jawne; nie ma w tym opisie podstaw do przypisywania uprzedniego namysłu.|
+
+W1 nie jest jeszcze opisem jej wyboru tylko dlatego, że zawiera cel. W2 wskazuje wybór działania. W3 ilustruje szerszy zakres dobrowolności; nie wnioskujemy o moralnej jakości postaci. Wszystkie okoliczności są podane z góry i fikcyjne. Nie stosujemy klasyfikacji wobec siebie lub innych ludzi.
+
+![Cztery pola: życzenie celu, dostępne alternatywy, wybór czynności oraz granica — nie każda dobrowolna czynność jest rozważonym wyborem.](wybor-i-zyczenie.svg)
+
+```mermaid
+flowchart TD
+  Z["Ż: cel w opisie"] --> P{"Czy opowiadanie podaje własne dostępne czynności?"}
+  P -->|Nie| U["Nie utożsamiaj życzenia z wyborem"]
+  P -->|Tak| N["N: porównanie możliwości"]
+  N --> W["W: wskazana czynność"]
+  D["D: dobrowolna czynność bez opisanego namysłu"] --> G["Szerszy zakres dobrowolności"]
+  W --> G
+```
+
+Alternatywa: najpierw ustal, czy opowiadanie opisuje życzenie, własne możliwości, ich porównanie oraz wybraną czynność. Dobrowolna czynność może być opisana bez uprzedniego namysłu. Brak danych nie jest podstawą do przypisania decyzji.
+
+#### ✍️ Cztery krótkie stacje i klucz
+
+**A. Życzenie wyniku i działanie.** W fikcyjnej redakcji A1 narrator życzy sobie słonecznej pogody w dniu wystawy. A2 opowiada o rozpatrzeniu dwóch dostępnych miejsc na katalog i wyborze zadaszonego. A3 mówi tylko o pomyślnej pogodzie w dniu wydarzenia. (1) Wskaż kartę, która zawiera Ż. (2) Wskaż N i W. (3) Czy A3 potwierdza, że pogoda została wybrana przez narratora? **Klucz:** A1 zawiera życzenie; A2 rozważony wybór miejsca; A3 przedstawia wynik niebędący własną czynnością. Zgodność wydarzenia z życzeniem nie ustanawia relacji sprawstwa. Nie oceniamy przewidywań pogodowych.
+
+**B. Cel pośredni.** Karta B1: celem fikcyjnej pracowni jest udostępnienie czytelnych opisów. B2: spośród dwóch formatów wybrano większy druk, aby przygotować czytelną planszę. B3: planszę przygotowano, aby odbiorcy mogli poznać historię. (1) Wskaż cel bliższy w B2. (2) Jaką rolę pełni gotowa plansza względem celu B3? (3) Dlaczego twierdzenie „każdy cel jest poza wyborem” jest w tym przykładzie nieprecyzyjne? **Klucz:** przygotowanie czytelnej planszy jest bliższym celem, a zarazem środkiem do dalszego poznawczego celu. Jest elementem rozważanego działania, odróżnionym od wyniku zależnego od odbiorcy. To analogia do ST I–II q.13 a.3, nie nowe nauczanie kościelne.
+
+**C. Dobrowolność i powód.** Dwie fikcyjne karty opisują ten sam ruch papierowej kartki. C1 wprost stwierdza spontaniczność bez uprzedniego porównania możliwości. C2 podaje rozważenie dwóch miejsc i wybór jednego. C3 podaje wyłącznie położenie kartki po zdarzeniu. (1) Który opis zawiera N? (2) Czy identyczny rezultat dowodzi tożsamości aktu? (3) Jak oznaczyć N w C3? **Klucz:** C2; nie; pytajnikiem. C1 może opisywać dobrowolność bez *prohairesis* w wąskim historycznym sensie; C3 nie wyklucza namysłu, lecz go nie dokumentuje. Nie rekonstruujemy wewnętrznych motywów fikcyjnej postaci poza tekstem.
+
+**D. Wybór i ocena moralna.** Fikcyjna karta D1 zawiera wybór prawdziwego podpisu po namyśle, D2 zawiera wybór podpisu jawnie sprzecznego z podanym źródłem, również po namyśle. (1) Czy oba opisy wskazują N i W? (2) Czy samo N wystarcza do uznania czynu za moralnie dobry? (3) Jak rozdzielić rozpoznanie historycznego pojęcia wyboru od katolickiej nauki o źródłach oceny czynu? **Klucz:** oba wskazują N i W; sam namysł nie daje takiej podstawy. Kategoria *prohairesis* opisuje typ aktu; KKK 1750–1756 wymaga odrębnej analizy rodzaju świadomie wybranego czynu, intencji i okoliczności. Nie wydajemy wyroku osobie ani rozstrzygnięcia prawnego.
+
+**Samoocena:** potrafię wskazać w tekście życzenie niebędące własnym wyborem; rozróżniam cel pośredni i dalszy; nie uznaję dobrowolności za tożsamą z rozważonym wyborem; zachowuję pytajnik przy braku danych; odróżniam klasyfikację historyczną od oceny moralności opisanej czynności. Przy wątpliwości wracam do W2/C3 i ST I–II q.13 a.3, nie do introspekcji osobistej.
+
+#### 🎞️ Odkrywanie pojęć i źródła
+
+[H5P — Życzenie i wybór](wybor-i-zyczenie.h5p): cztery pola odkrywania, cztery ręcznie przełączane plansze, autorski czteroklatkowy GIF, trzy pytania z feedbackiem oraz tekstowy odpowiednik. Zadanie końcowe: rozwiąż C3, podając, czego nie wiadomo. Pakiet walidowany statycznie; import i render Moodle nie zostały sprawdzone. Nie używamy osobistych danych i nie wymagamy deklaracji religijnych.
+
+Źródła: Arystoteles, [*Nicomachean Ethics* III.2–3, przekład W.D. Rossa (wyd. 1925)](https://classics.mit.edu/Aristotle/nicomachaen.3.iii.html), historia filozofii; św. Tomasz, [*Summa Theologiae*, I–II q.13, a.3](https://www.newadvent.org/summa/2013.htm), argumentacja teologiczno-filozoficzna; [KKK 1731–1735](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html), oficjalna nauka katolicka. Wszystkie omówienia są parafrazami.
+
+Publiczne multimedia (metadane 28.12.2026, odtwarzanie/licencja ponownego użycia niepotwierdzone, tylko linki):
+- [Aristotle's Nicomachean Ethics, book 3 — Choice, Habit, and Responsibility](https://www.youtube.com/watch?v=3sWvGGlZkOE), Gregory B. Sadler, wykład Marist College, 5.10.2011, EN; publiczna wersja wykładu, pozostałe oferty mogą być płatne.
+- [Aristotle — Nicomachean Ethics, book III](https://www.youtube.com/watch?v=DXVdMFTD78w), Adam Rosenfeld, PHI251 University of North Carolina Greensboro, 10.11.2016, EN; kontekst księgi III.
+- [Introducción a la ética nicomáquea de Aristóteles](https://canal.uned.es/video/6a58ac40148d73a6c90b0c12), Canal UNED, Lourdes Toranzo Fernández, program Acceso UNED, ES, metadane 1.09.1973, licencja własnościowa; ogólne wprowadzenie do dzieła, nie dowód dla autorskich kart.
+
 ## 3. 🧪 Przykład rozwiązany: fikcyjny dokument ukończenia warsztatów
 
 Fikcyjna instytucja „Otwarta Pracownia” prowadzi bezpłatne zajęcia kulturalne dla dorosłych. Jej wewnętrzny regulamin gry edukacyjnej stanowi, że stwierdzenie ukończenia całej ścieżki wymaga wykonania czterech zadań. Nie jest to rzeczywisty przepis państwowy ani reguła Moodle.
