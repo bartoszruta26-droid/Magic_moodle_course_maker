@@ -164,6 +164,38 @@ W dokumentacji i rozmowie zawodowej ważne jest rozróżnienie między zdarzenie
 
 W modelowych 20 notatkach 15 zachowało czas zdarzenia, 14 źródło przekazywanej informacji, 11 oba. Oba: 55%; co najmniej jedno: 18/20 = 90%; żadnego: 2/20. Popraw dwie fikcyjne notatki. Oceniane są wyłącznie precyzja języka, zachowanie odniesienia czasowego i źródła, nie jakość realnej opieki. Nie wprowadzamy danych pacjentów do translatora ani nie wykonujemy czynności medycznych. Dotychczasowy H5P pozostaje powiązany.
 
+## 9. Stacja M. Rzeczowniki policzalne, niepoliczalne i dokładność przekazu
+
+W języku angielskim rzeczowniki *information*, *advice* i *equipment* są zwykle niepoliczalne w omawianych znaczeniach. Cambridge English Grammar Today [12,13] wskazuje, że można posłużyć się wyrażeniem określającym pojedynczą jednostkę, np. *a piece of information* lub *an item of equipment*. Polski odpowiednik może mieć liczbę mnogą, nawet gdy angielski termin zachowuje formę niepoliczalną. W komunikacji zawodowej ważne jest nie tylko poprawne użycie gramatyczne, lecz również jasność, czy wypowiedź dotyczy jednego dokumentu, wielu informacji lub określonej części wyposażenia. Nie zakładamy liczby elementów, gdy nie podano jej w źródle.
+
+| Wyrażenie | Autorski przykład po angielsku | Polski sens |
+|---|---|---|
+| some information | I need some information about the appointment. | Potrzebuję informacji o wizycie. |
+| a piece of information | One piece of information is missing. | Brakuje jednej informacji. |
+| some advice | Could I ask the team for some advice? | Czy mogę poprosić zespół o poradę? |
+| an item of equipment | The note mentions one item of equipment. | Notatka dotyczy jednego elementu wyposażenia. |
+| two documents | We received two documents. | Otrzymaliśmy dwa dokumenty. |
+| several questions | There are several questions about the form. | Jest kilka pytań dotyczących formularza. |
+
+### Stacja N. Potwierdzenie komunikatu
+
+AHRQ TeamSTEPPS opisuje *check-back* jako sposób weryfikacji przekazu, obejmujący odpowiedź odbiorcy i potwierdzenie przez nadawcę [14]. W autorskiej scence dotyczącej wyłącznie fikcyjnego terminu: A: *The meeting is on Thursday at nine.* B: *Thursday at nine, is that correct?* A: *Yes, that's correct.* Nie utożsamiamy poprawnego powtórzenia godziny z wykonaniem spotkania. W razie pomyłki nadawca koryguje informację; nie wykorzystujemy realnych komunikatów o lekach ani zleceniach.
+
+| Karta | Modelowy materiał | Klucz |
+|---|---|---|
+| SL25 | I need informations. | I need information. Rzeczownik niepoliczalny. |
+| SL26 | Two equipments are mentioned. | Two items of equipment are mentioned. Dwie jednostki. |
+| SL27 | She asked for an advice. | She asked for some advice. |
+| SL28 | The team has received two documents. | Zespół otrzymał dwa dokumenty; nie oznacza przeczytania. |
+| SL29 | A: Monday at ten. B: Tuesday at ten? | Rozpoznać rozbieżność dnia, potrzebne potwierdzenie. |
+| SL30 | The message was sent; the recipient has not replied. | Wysłano, brak odpowiedzi. Nie deklaruj potwierdzenia. |
+
+Dodatkowe zadanie: odróżnij *information about the report* od *the report itself*. Pierwsze to informacja o raporcie, drugie sam raport. W modelu A napisano *We have information about the report, but we have not received it yet*. Tłumaczenie: mamy informację o raporcie, lecz jeszcze go nie otrzymaliśmy. Nie należy zapisywać statusu pobrania jako zakończonego. W modelu B *We received the report* potwierdza otrzymanie dokumentu, ale nie świadczy o jego przeczytaniu ani weryfikacji.
+
+### Stacja O. Ocena językowa
+
+W 16 modelowych kartach 12 zachowuje poprawną liczbę, 10 właściwy status komunikatu, osiem oba. Oba: 50%; co najmniej jedno: 14/16; żadnego: 2/16. Po dwa punkty za kartę i cztery za liczby oraz ograniczenia. Ocena wyłącznie językowa, bez rzeczywistych dokumentów lub świadczeń. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Cambridge Dictionary. [Tingling](https://dictionary.cambridge.org/pl/dictionary/english/tingling), EN; znaczenie i nagrania wymowy w serwisie wydawcy, odsyłacz bez kopiowania audio.
@@ -179,6 +211,10 @@ W modelowych 20 notatkach 15 zachowało czas zdarzenia, 14 źródło przekazywan
 
 10. Cambridge Dictionary, English Grammar Today. [Past simple or present perfect?](https://dictionary.cambridge.org/pl/grammar/british-grammar/past-simple-present-perfect), EN.
 11. Cambridge Dictionary, English Grammar Today. [Reported speech: indirect speech](https://dictionary.cambridge.org/pl/grammar/british-grammar/reported-speech-indirect-speech), EN. Odczyt obu 28.12.2026; przykłady własne, odsyłacze bez reprodukcji dokumentów.
+
+12. Cambridge Dictionary, English Grammar Today. [Nouns: countable and uncountable](https://dictionary.cambridge.org/us/grammar/british-grammar/nouns-countable-and-uncountable), EN.
+13. Cambridge Dictionary. [Piece words and group words](https://dictionary.cambridge.org/grammar/british-grammar/piece-words-and-group-words), EN.
+14. AHRQ. [Tool: Check-Back (or Repeat-Back)](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN, opis i przykłady multimedialne w serwisie wydawcy; odsyłacz bez reprodukcji. Odczyt wszystkich 28.12.2026.
 
 Nie przeprowadzano testu Moodle. Cel 2500–3500 słów, dalsza rozbudowa i niezależna recenzja otwarte.
 
