@@ -60,6 +60,12 @@ NICE NG249 z 2025 r. dotyczy osób w wieku co najmniej 65 lat oraz osób w wieku
 
 W [stacji G–H](praktyka.md#stacja-g-historia-upadków-i-źródła) rozróżniamy epizod, okres objęty wywiadem, zgłoszone konsekwencje i wcześniejsze informacje. Nie wykonujemy prób równowagi, pomiarów ciśnienia, prowokacji, prób wysiłkowych ani oceniania realnego ryzyka. Przy ciężkim nagłym zagrożeniu właściwa pomoc ma pierwszeństwo przed kompletowaniem historii.
 
+## 6. Dostępność wywiadu a ocena funkcjonowania
+
+Podręcznik WHO ICOPE, drugie wydanie z 2025 r., rozróżnia wstępne rozpoznanie potrzeb, bardziej pogłębioną ocenę, ustalanie zindywidualizowanego planu i późniejsze monitorowanie [6]. W ramach opieki osób starszych rozpatruje m.in. narząd wzroku i słuchu, funkcje poznawcze, mobilność, stan psychiczny i dostępne wsparcie. Zakres poszczególnych domen nie jest zamiennikiem wywiadu kardiologicznego ani narzędziem samodzielnego rozpoznawania przyczyn objawów.
+
+Utrudniony odbiór pytania nie oznacza, że osoba nie potrafi na nie odpowiedzieć. W fikcyjnym opisie rozmowy odnotuj formę komunikatu, zgłoszoną barierę oraz to, czy udało się potwierdzić jego zrozumienie. Nie przypisuj rozpoznania zaburzenia poznawczego na podstawie trudności słyszenia, czytania lub obsługi urządzenia. Przy nowej zmianie funkcjonowania zachowaj czas i zgłoszone okoliczności. [Stacja I–J](praktyka.md#stacja-i-dostępność-wywiadu) pozwala rozróżnić dostępność przekazu, potrzebę dalszej profesjonalnej oceny i brak danych. Nie przeprowadzamy rzeczywistych badań słuchu, wzroku ani funkcji poznawczych.
+
 ## Źródła
 
 1. AHA. [Management of Acute Coronary Syndrome in the Older Adult Population](https://professional.heart.org/en/science-news/management-of-acute-coronary-syndrome-in-the-older-adult-population), 2022, EN.
@@ -70,5 +76,7 @@ W [stacji G–H](praktyka.md#stacja-g-historia-upadków-i-źródła) rozróżnia
 4. NICE. [Medicines optimisation: the safe and effective use of medicines, NG5, §1.3](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations), EN, odczyt 28.12.2026. Wytyczna brytyjska, nie przepis prawa polskiego; odsyłacz bez reprodukcji dokumentu.
 
 5. NICE. [Falls: assessment and prevention, NG249, §§1.1.1–1.1.3 i 1.2.2](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations), 2025, EN; odsyłacz do źródła, odczyt 28.12.2026.
+
+6. WHO. [Integrated care for older people (ICOPE), guidance for person-centred assessment and pathways in primary care, 2nd edition](https://www.who.int/publications/i/item/9789240103726), 22.09.2025, EN; [warunki licencji](https://www.who.int/publications/b/71300) CC BY-NC-SA 3.0 IGO, odczyt 28.12.2026. Odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 28.12.2026. Cel 2500–3500 słów, recenzja i Moodle otwarte.

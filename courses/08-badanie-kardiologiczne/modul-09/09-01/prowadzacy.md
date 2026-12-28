@@ -13,3 +13,7 @@ Po dwa punkty za WG13–18 i cztery za obliczenie wraz z wyjaśnieniem, dlaczego
 ## Ocena stacji G–H
 
 Po dwa punkty za WG19–24 i cztery za obliczenia oraz nazwanie ograniczeń. Nie prowadzić badań chodu, równowagi ani prób wysiłkowych; stacje dotyczą wyłącznie dokumentacji.
+
+## Ocena stacji I–J
+
+Po dwa punkty za WG25–30 i cztery za obliczenia oraz rozróżnienie dostępności od wyniku oceny. Nie przyznawać punktów za domniemane rozpoznania lub ujawnianie danych rzeczywistych osób.

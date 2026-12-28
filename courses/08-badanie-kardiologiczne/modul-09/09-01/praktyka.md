@@ -61,3 +61,18 @@ Fikcyjny dokument A zawiera siedem pozycji, dokument B sześć; pięć oznaczeń
 ## Stacja H. Zdarzenia, a nie osoby
 
 W fikcyjnym rejestrze 12 osób opisano 16 zdarzeń; cztery osoby zgłosiły po dwa, osiem po jednym. Średnia 16/12 ≈ 1,33 zdarzenia na osobę; 4/12 = 33,3% osób zgłosiło dwa zdarzenia. To nie jest roczna częstość upadków w populacji, gdy nie ustalono okresu i sposobu zbierania danych. Uczestnik poprawia dwa rekordy, oddzielając źródło, datę, liczbę zdarzeń i zgłoszone następstwa. Nie łączy duplikatów bez podstaw.
+
+## Stacja I. Dostępność wywiadu
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WG25 | Informację o objawie wypowiedziano szybko, osoba prosi o powtórzenie. | Dostosować przekaz; nie uznawać tej prośby za objaw poznawczy. |
+| WG26 | Osoba zgłasza trudność odczytania planu wizyt. | Oddzielić barierę formatu od oceny motywacji. |
+| WG27 | Bliski odpowiada za osobę bez ustalenia jej preferencji. | Umożliwić własną wypowiedź i uzgodnić właściwy udział bliskiego. |
+| WG28 | W starszej karcie opisano samodzielność, obecnie zgłoszono zmianę. | Zachować różne okresy i przekazać nową informację właściwemu zespołowi. |
+| WG29 | Brak danych o słuchu nazwano prawidłowym wynikiem. | Oznaczyć brak; nie tworzyć wyniku badania. |
+| WG30 | W modelowej rozmowie pojawiło się ciężkie nagłe pogorszenie. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+## Stacja J. Kompletność i granice danych
+
+W 16 modelowych kartach 12 wskazuje formę przekazu, 9 zgłoszoną barierę, 7 oba pola. Oba: 43,75%; co najmniej jedno: 14/16 = 87,5%. Dwie karty nie mają żadnego. Jest to zakres dokumentacji, nie częstość zaburzeń poznawczych. Uczestnik poprawia dwa zapisy, zachowując neutralną relację i nieznany stan kliniczny. Nie bada nikogo ani nie ocenia kompetencji do podejmowania decyzji.
