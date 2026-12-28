@@ -67,11 +67,50 @@ W sześciu kartach uczestnik zapisuje znaczenie po polsku, odróżnia wypowiedź
 
 [H5P — cztery pola słownictwa](07_01_04_cztery_pola_slownictwa.h5p): klikalna plansza, cztery obrazy etapów, autorski GIF 3,2 s i trzy pytania z objaśnieniami. Alternatywa: tabele i dialogi. Pakiet content-only, renderowanie i import otwarte.
 
+## 6. Stacja D. Pozycja, odcinek czasu i prośba o wyjaśnienie
+
+W dokumentacji i rozmowie zawodowej opis pozycji nie stanowi instrukcji jej przyjęcia. Angielskie określenia *seated* i *upright* nie są synonimami: pierwsze opisuje pozostawanie w pozycji siedzącej, drugie orientację pionową lub wyprostowaną, także wtedy, gdy osoba siedzi. Słowo *supine* w znaczeniu anatomicznym oznacza leżenie na plecach; w innym kontekście może mieć znaczenie przenośne. Przykłady znaczeń i nagrania wymowy znajdują się w słowniku Cambridge [4–6]. Uczestnicy tłumaczą wyłącznie fikcyjne zdania, nie przyjmują żadnych pozycji na polecenie prowadzącego i nie ustalają wskazań do masażu.
+
+| Termin | Znaczenie w opisie | Autorski przykład po angielsku |
+|---|---|---|
+| seated | w pozycji siedzącej | The note says that the person was seated. |
+| upright | pionowo, w pozycji wyprostowanej | The drawing shows an upright chair back. |
+| supine | w pozycji leżącej na plecach | The report describes a supine position. |
+| lying on one side | leżąc na jednym boku | Which side does the report mention? |
+| supported | podparty, podtrzymywany | The diagram labels the supported arm. |
+| duration | czas trwania | What duration is recorded on the card? |
+| since | od określonej chwili | Since when has the change been present? |
+| for | przez określony okres | The note mentions a period of two hours. |
+| comfortable | wygodny, odczuwający wygodę | What does comfortable mean to you here? |
+| too much | zbyt dużo | The phrase means more than the speaker wants. |
+
+### Stacja E. Prosty język i potwierdzanie znaczenia
+
+AHRQ w trzecim wydaniu podręcznika *Health Literacy Universal Precautions Toolkit* podkreśla, że warto upraszczać komunikację i potwierdzać jej zrozumienie, niezależnie od zakładanych kompetencji odbiorcy [7]. W ćwiczeniu jedna osoba odczytuje zdanie modelowe, tłumacz proponuje polski odpowiednik, obserwator sprawdza jego zgodność z oryginałem. Zamiana terminu fachowego na zwykły opis nie powinna usuwać informacji o stronie, czasie, źródle lub niepewności. Nie ocenia się zdolności uczestników do udzielenia rzeczywistej zgody na świadczenie.
+
+| Karta | Wypowiedź modelowa | Autorski klucz |
+|---|---|---|
+| SL7 | The person was seated, not standing. | Osoba siedziała, nie stała. Nie zamieniaj opisu na polecenie. |
+| SL8 | The report says supine. | Raport opisuje leżenie na plecach. Nie wnioskuj o wskazaniu. |
+| SL9 | Since Monday, not for one day. | Od poniedziałku, nie przez jeden dzień. Zachowaj różnicę między punktem a okresem. |
+| SL10 | I need more time before I decide. | Potrzebuję więcej czasu, zanim zdecyduję. Brak decyzji nie oznacza zgody. |
+| SL11 | I'm not sure which side you mean. | Nie wiem, którą stronę masz na myśli. Wyjaśnij zakres, nie zgaduj. |
+| SL12 | Could you explain that in simpler words? | Czy możesz wyjaśnić to prostszymi słowami? Dostosuj język, nie oceniaj osoby. |
+
+### Stacja F. Dwa zegary
+
+Na modelowej karcie zajęć jest zapis *The appointment started at 10:15 and ended at 10:45*. Trwała 30 minut. Drugi zapis to *The discomfort began two hours earlier*. Nie wynika z niego, że dyskomfort trwał dokładnie dwie godziny; nie znamy także bez wyjaśnienia punktu odniesienia słowa *earlier*. Uczestnik sporządza dwa oddzielne polskie wpisy: czas umówionej wizyty i relację o początku dyskomfortu. Po dwa punkty za kartę, cztery za obliczenie i uzasadnienie niepewności. Oceniane są wyłącznie kompetencje językowe na syntetycznych przykładach. Nie proponujemy żadnych technik masażu, ułożenia pacjenta ani zmian leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Cambridge Dictionary. [Tingling](https://dictionary.cambridge.org/pl/dictionary/english/tingling), EN; znaczenie i nagrania wymowy w serwisie wydawcy, odsyłacz bez kopiowania audio.
 2. MedlinePlus. [Numbness and tingling](https://medlineplus.gov/ency/article/003206.htm), EN; granice interpretacji objawów i sygnały alarmowe.
 3. [Ustawa o prawach pacjenta, Dz.U. 2024 poz. 581, art. 9 i 16](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL. Odczyt 28.12.2026.
+4. Cambridge Dictionary. [Seated](https://dictionary.cambridge.org/dictionary/english/seated), EN.
+5. Cambridge Dictionary. [Upright](https://dictionary.cambridge.org/dictionary/english/upright?topic=up-and-upward), EN.
+6. Cambridge Dictionary. [Supine](https://dictionary.cambridge.org/dictionary/english/supine), EN. Pozycje 4–6 odczytano 28.12.2026; odsyłacze do wydawcy, bez kopiowania nagrań lub definicji.
+7. AHRQ. [Health Literacy Universal Precautions Toolkit, wyd. 3](https://www.ahrq.gov/health-literacy/improve/precautions/index.html), EN, przegląd 01.2025, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
+
 Nie przeprowadzano testu Moodle. Cel 2500–3500 słów, dalsza rozbudowa i niezależna recenzja otwarte.
 
 <!-- subch-v2 -->
