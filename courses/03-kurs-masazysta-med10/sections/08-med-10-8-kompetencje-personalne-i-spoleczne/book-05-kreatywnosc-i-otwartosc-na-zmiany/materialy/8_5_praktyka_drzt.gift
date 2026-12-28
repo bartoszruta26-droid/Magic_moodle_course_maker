@@ -1,0 +1,71 @@
+::med10_8_5_drzt_01::Zamknięty katalog A zawiera pięć kart, tylko A4 spełnia R. Ile jest rozwiązań według identyfikatora? {
+~Pięć#To liczba wszystkich kart.
+=Jedno#Tylko A4 jest zgodna.
+~Zero#A4 jest zgodna.
+}
+
+::med10_8_5_drzt_02::Regułę spełniają F1 i F2, oba o wzorze AB. Ile jest wzorów przy tożsamości według ciągu? {
+~Dwa#Dwa są identyfikatory.
+~Zero#AB istnieje.
+=Jeden#Oba wydruki mają AB.
+}
+
+::med10_8_5_drzt_03::Znak pierwszy ma być A, w zamkniętym E są tylko BA i BB. Co wynika? {
+=Brak rozwiązania w E#Żadna karta nie spełnia R.
+~Reguła jest niemożliwa w każdej dziedzinie#Inne dziedziny mogą zawierać A.
+~E ma dwa rozwiązania#Obie karty nie spełniają R.
+}
+
+::med10_8_5_drzt_04::Na wydruku wycinka znaleziono jedną zgodną kartę. Co można ustalić? {
+~Dokładnie jedno w całej dziedzinie#Nie znamy wszystkich kart.
+~Brak rozwiązania#Jedno istnieje.
+=Jedno widoczne rozwiązanie, bez gwarancji jedyności całej dziedziny#Zakres jest ograniczony.
+}
+
+::med10_8_5_drzt_05::Ta sama dziedzina, różne reguły. Co może się zmienić? {
+=Zbiór zgodnych odpowiedzi#Reguła może wskazać inny podzbiór.
+~Identyfikatory wszystkich kart#Dziedzina jest ta sama.
+~Rzeczywista kreatywność ludzi#Brak danych o ludziach.
+}
+
+::med10_8_5_drzt_06::Katalog B ma AB, BA i BB. Reguła pierwszy znak A. Który wzór jest zgodny? {
+~BA#Pierwszy znak to B.
+=AB#Na pierwszym miejscu jest A.
+~BB#Pierwszy znak to B.
+}
+
+::med10_8_5_drzt_07::Dwie karty mają identyczne wzory. Przy tożsamości według identyfikatora ile odpowiedzi reprezentują? {
+~Jedną#To wynik według wzoru.
+=Dwie#Odróżniamy identyfikatory.
+~Zero#Oba wydruki istnieją.
+}
+
+::med10_8_5_drzt_08::Zamknięta dziedzina nie zawiera czerwonego koła. Reguła wymaga czerwonego koła. Co należy zapisać? {
+=Brak rozwiązania w podanej dziedzinie#To wynik jawnej reguły.
+~Dowolny inny kształt jest zgodny#Nie spełnia R.
+~Jedno rozwiązanie poza dziedziną#Nie znamy kart spoza D.
+}
+
+::med10_8_5_drzt_09::Pole T w ćwiczeniu określa co? {
+~Wynik testu kreatywności#Nie mierzymy osób.
+~Koszt wyboru#Brak takich danych.
+=Regułę rozróżniania odpowiedzi#To umowna tożsamość.
+}
+
+::med10_8_5_drzt_10::Katalog K zawiera dwa koła z A i kwadrat z A. Ile różnych par kształtu i symbolu? {
+~Trzy#Trzy są karty.
+~Jedna#Kształty się różnią.
+=Dwie#Koło A oraz kwadrat A.
+}
+
+::med10_8_5_drzt_11::Dwie reguły mają odpowiednio jedno i wiele rozwiązań. Czy na tej podstawie można ocenić kreatywność osoby? {
+~Tak, jeden wynik oznacza niską kreatywność#Nie jest to test.
+=Nie, to właściwość papierowych modeli#Nie podano danych osób.
+~Tak, wiele oznacza wysoką kreatywność#Nie jest to test.
+}
+
+::med10_8_5_drzt_12::Jaki warunek pozwala twierdzić, że znalezione rozwiązanie jest jedyne w modelu? {
+=Jawnie zamknięta dziedzina i dokładnie jeden zgodny element według T#Zakres i reguły są niezbędne.
+~Jedna karta pokazana w wycinku#W wycinku mogą brakować kart.
+~Brak określonej reguły#Nie można ustalić zgodności.
+}
