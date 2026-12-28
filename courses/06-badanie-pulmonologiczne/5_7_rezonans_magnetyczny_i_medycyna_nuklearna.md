@@ -98,6 +98,26 @@ Przygotuj trzy fikcyjne karty: A zawiera potwierdzone oznaczenie warunkowe, lecz
 
 Po dwa punkty za każdą kartę, cztery za wskazanie odpowiedzialnych ról i cztery za zachowanie bezpiecznych granic. [H5P — cztery pola opisu obrazowania](h5p/05_07_cztery_pola_opisu_obrazowania.h5p) zawiera klikaną infografikę, slajdy, animację i trzy pytania decyzyjne. Alternatywa tekstowa: tabele i karty MN1–6. Grafiki autorskie, wspólny schemat kart; test Moodle pozostaje otwarty.
 
+## Pracownia D — porównywalność PET/CT a interpretacja zmiany SUV
+
+[Wytyczna EANM dla FDG-PET/CT w onkologii, wersja 3.0 z 2025 r.][10] odróżnia powtarzalność pomiaru u tej samej osoby w tym samym systemie od odtwarzalności między systemami i ośrodkami. Wymaga zwrócenia uwagi na kontrolę jakości i harmonizację pomiarów. Porównanie dwóch wartości SUV nie jest samodzielną oceną odpowiedzi na leczenie. W [wspólnych zaleceniach EANM/SNMMI/ESTRO dotyczących planowania radioterapii raka płuca][11] rozróżniono przeznaczenie części CT z uwzględnieniem korekcji osłabienia sygnału, lokalizacji i zakresu anatomicznego. Ten dokument ma specyficzne zastosowanie i nie ustala uniwersalnego protokołu wszystkich badań PET/CT. W raporcie należy zachować faktyczny zakres CT, a nie dopisywać, że wykonano pełne badanie diagnostyczne z kontrastem, gdy nie jest to potwierdzone.
+
+### Stacja dokumentacyjna: trzy porównywane metryki
+
+W dwóch fikcyjnych kartach raportów podano różne wartości SUV, lecz w jednej brak informacji o rodzaju mierzonego SUV oraz o warunkach badania. Trzeci opis dotyczy innego ośrodka i innego zakresu CT. Rozdziel: co zostało zmierzone, jaką metodę opisano, co pochodzi z wniosku specjalisty, jakich informacji nie podano. Nie obliczamy progów odpowiedzi, nie interpretujemy obrazów pacjentów i nie dobieramy protokołu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MN7 | Dwie wartości opisano bez rodzaju SUV. | Wskazać brak metryki i ograniczyć porównanie. |
+| MN8 | Wynik z innego ośrodka uznano za bezpośrednio porównywalny. | Sprawdzić warunki i harmonizację z właściwym specjalistą. |
+| MN9 | CT do korekcji sygnału nazwano pełnym badaniem diagnostycznym z kontrastem. | Zachować faktyczny cel i zakres. |
+| MN10 | Zmianę wartości utożsamiono z odpowiedzią na leczenie. | Rozróżnić pomiar i kliniczny wniosek. |
+| MN11 | Ujemny opis wychwytu potraktowano jako wykluczenie każdej choroby. | Uwzględnić zakres i ograniczenia metody. |
+| MN12 | Nową ciężką duszność pominięto podczas porównywania historycznych raportów. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za wskazanie ograniczeń porównania. Zachowany H5P pozostaje powiązany; dodatkowe zadanie ma wariant tekstowy. Nie wydajemy orzeczenia o skuteczności leczenia.
+
+
 ## 7. Ocena i źródła
 
 Rubryka (0–4 punkty za każde): opis właściwego pytania, rozróżnienie metod, dostrzeżenie ograniczeń, bezpieczeństwo i przekazanie do pełnej oceny. Błąd krytyczny: wejście do strefy MR bez weryfikacji, utożsamienie niediagnostycznego badania z wynikiem ujemnym, opóźnianie pomocy nagłej lub samodzielne rozpoznanie choroby z pojedynczej wartości obrazowej.
@@ -112,5 +132,10 @@ Rubryka (0–4 punkty za każde): opis właściwego pytania, rozróżnienie meto
 
 8. FDA. [Benefits and Risks](https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks), EN.
 9. FDA. [Understanding MRI Safety Labeling](https://www.fda.gov/media/101221/download#page=1), EN; tylko odsyłacz.
+
+10. EANM. [18F-FDG PET/CT: EANM procedure guidelines for tumour imaging, version 3.0][10]. EANM J. 2025;1:100006, EN; odsyłacz do publikacji.
+11. EANM/SNMMI/ESTRO. [Practice Recommendations for the Use of FDG PET/CT External Beam Radiation Treatment Planning in Lung Cancer][11], 2022, EN; odsyłacz bez reprodukcji dokumentu.
+[10]: https://doi.org/10.1016/j.eanmj.2025.100006
+[11]: https://doi.org/10.1007/s00259-021-05624-5
 
 Źródła sprawdzone 24 i 28.12.2026. Diagram i opisy autorskie. Niezależna recenzja oraz próbny import Moodle pozostają otwarte.
