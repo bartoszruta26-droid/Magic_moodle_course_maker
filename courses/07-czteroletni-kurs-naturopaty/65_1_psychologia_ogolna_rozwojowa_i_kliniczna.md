@@ -111,6 +111,25 @@ Rozpatrz modelową jednostkę nauki na syntetycznej osi dni. W wariancie A powt�
 
 Uczestnik przygotowuje neutralną instrukcję powtórki z krótką odpowiedzią i objaśnieniem, wskazuje osobno miejsce oraz termin przywołania wiedzy. Nie przeprowadza badania ludzi i nie ocenia ich pamięci. H5P pozostaje powiązany.
 
+## 6c. Pracownia VI – wczesny rozwój: działanie programu a wynik dziecka
+
+WHO [9] wskazuje, że wspieranie rozwoju we wczesnym dzieciństwie wymaga współpracy opiekunów, systemu zdrowia i innych sektorów. Oceniając program pomocy, należy odróżniać warunki realizacji od wyników rozwojowych. W randomizowanym badaniu klastrowym Yousafzai i wsp. [10] z Pakistanu przydzielono 80 obszarów działania pracowników zdrowia do czterech wariantów programu. Włączono 1489 par matka–dziecko. Autorzy oceniali poszczególne dziedziny rozwoju w 12. i 24. miesiącu życia. Dla interwencji obejmującej responsywną stymulację odnotowano w 24. miesiącu standaryzowane różnice wyników poznawczych, językowych i ruchowych (odpowiednio d Cohena 0,6; 0,7; 0,5). Miary te nie są procentami dzieci, które uzyskały określoną korzyść. Nie wykazano dodatkowych korzyści rozwojowych wynikających z prostego połączenia obu analizowanych interwencji. Nie oznacza to, że potrzeby opieki, uczenia się czy odżywiania można zastępować sobą.
+
+### Stacja VIa. Odczyt badania programu
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PS19 | Randomizowano obszary, opisano losowanie każdego dziecka niezależnie. | Zachować jednostkę przydziału i strukturę klastrową. |
+| PS20 | d = 0,7 przedstawiono jako poprawę u 70% dzieci. | Odróżnić standaryzowaną różnicę średnich od odsetka osób. |
+| PS21 | Wynik językowy i ruchowy opisano jako jeden dowód poprawy wszystkich funkcji. | Zachować odrębne punkty końcowe i terminy. |
+| PS22 | Program zastosowany w konkretnym środowisku uznano za zawsze identycznie skuteczny. | Uwzględnić kontekst i możliwość przenoszenia wniosków. |
+| PS23 | Brak wykazanej addytywności uznano za szkodliwość wsparcia opiekunów. | Nie utożsamiać braku dodatkowej korzyści z dowodem szkody. |
+| PS24 | Wynik grupy użyto do oceniania konkretnej rodziny. | Nie rozpoznawać zaburzeń ani winy na podstawie zbiorczych danych. |
+
+### Stacja VIb. Przejrzysta metryka
+
+W modelu czterech grup po 20 klastrów łącznie przydzielono 80 klastrów, nie 80 dzieci. Uczestnik wskazuje sposób przydziału, populację, miarę, czas i granicę wniosku. Nie stosujemy testów rozwojowych, nie tworzymy zaleceń klinicznych, nie prowadzimy badań dzieci i nie zbieramy historii rodzin. Oceniamy wyłącznie lekturę źródła i fikcyjne materiały. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Mental health: strengthening our response. [WHO](https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response).
@@ -123,5 +142,8 @@ Uczestnik przygotowuje neutralną instrukcję powtórki z krótką odpowiedzią 
 
 7. Cepeda NJ, Vul E, Rohrer D, Wixted JT, Pashler H. Spacing effects in learning: a temporal ridgeline of optimal retention. Psychol Sci. 2008;19(11):1095–1102. doi:10.1111/j.1467-9280.2008.02209.x. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19076480/), EN, abstrakt.
 8. Karpicke JD, Roediger HL. The critical importance of retrieval for learning. Science. 2008;319:966–968. doi:10.1126/science.1152408. [PubMed](https://pubmed.ncbi.nlm.nih.gov/18276894/), EN, abstrakt. Odczyt 28.12.2026, odsyłacze bez reprodukcji zadań i pełnych publikacji.
+
+9. WHO. [Improving early childhood development: WHO guideline](https://www.who.int/publications/i/item/97892400020986), EN, 2020, pełna metryka.
+10. Yousafzai AK, Rasheed MA, Rizvi A, Armstrong R, Bhutta ZA. Effect of integrated responsive stimulation and nutrition interventions in the Lady Health Worker programme in Pakistan on child development, growth, and health outcomes. Lancet. 2014;384(9950):1282–1293. [PMID 24947106](https://pubmed.ncbi.nlm.nih.gov/24947106/), EN, abstrakt, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów i narzędzi testowych.
 
 Źródła sprawdzono 24 i 28.12.2026. Recenzja i próba importu Moodle pozostają otwarte.
