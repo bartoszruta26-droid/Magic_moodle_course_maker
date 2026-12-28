@@ -133,6 +133,25 @@ Fikcyjna wspólnota przygotowuje plan tygodnia, w którym trzy osoby deklarują 
 
 Prowadzący sprawdza, czy uczestnik potrafi odnieść plan do KKK i odróżnić normy nauczania od lokalnych decyzji organizacyjnych. Uczestnik uzasadnia dwie zmiany planu i wskazuje, jak uszanować odmienną decyzję osoby potrzebującej. Oceniamy rozwiązania, nie osobiste praktyki duchowe. 
 
+## 9. Pracownia G — modlitwa i towarzyszenie w ciężkiej chorobie
+
+List Kongregacji Nauki Wiary [Samaritanus bonus][12] z 2020 r., część V.10, rozpatruje duchowe towarzyszenie osobom w krytycznych i końcowych fazach życia. Podkreśla wartość obecności, słuchania, współczucia i dyskrecji, a także właściwej posługi duszpasterskiej. W kontekście katolickim modlitwa oraz sakramenty są ważnymi elementami troski duchowej, lecz nie należy sprowadzać całej opieki nad osobą do jednego wydarzenia religijnego. [KKK 1509][13] wiąże troskę Kościoła o chorych zarówno z opieką, jak i modlitwą wstawienniczą. W ćwiczeniu nie przyjmujemy, że wolontariusz może zastąpić uprawnionego szafarza, lekarza czy psychologa. Nie interpretujemy też reakcji emocjonalnych lub braku możliwości rozmowy jako oceny życia duchowego chorego.
+
+### Stacja G1. Model słuchania i uzgodnienia wsparcia
+
+Fikcyjna osoba potrzebująca opieki prosi o spokojną obecność, lecz nie chce dłuższego spotkania. Inny uczestnik wspólnoty pyta o możliwość kontaktu z kapelanem. Grupa tworzy trzy odrębne pola planu: uzgodniona prośba osoby, dostępne wsparcie organizacyjne i sprawy wymagające właściwej posługi. Wskazuje, czego nie wolno obiecywać ani rozpowszechniać. Nie wykonuje obrzędów, nie wchodzi w role pacjentów i nie kontaktuje się w imieniu faktycznych osób.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| MW25 | Osoba prosi jedynie o spokojną obecność. | Uszanować zakres i nie narzucać dodatkowych form. |
+| MW26 | Wolontariusz chce samodzielnie udzielić sakramentu. | Rozróżnić role, pozostawić posługę właściwemu szafarzowi. |
+| MW27 | Brak odpowiedzi osoby uznano za zgodę na publiczne świadectwo. | Chronić poufność i nie domniemywać zgody. |
+| MW28 | Rodzina potrzebuje odpoczynku i wsparcia. | Uwzględnić potrzeby opiekunów bez obwiniania ich. |
+| MW29 | Ktoś zapewnia, że określona praktyka zagwarantuje uzdrowienie. | Odróżnić nadzieję religijną od nieuprawnionej obietnicy klinicznej. |
+| MW30 | W modelu pojawia się rzeczywisty stan zagrożenia życia. | Niezwłocznie wezwać właściwą pomoc 112/999; nie odraczać dla modlitwy. |
+
+Po dwa punkty za kartę i cztery za wskazanie odpowiednich ról oraz uzasadnienie na podstawie tekstu kościelnego. Nie przyznaje się punktów za deklaracje wiary, stan duchowy ani osobiste doświadczenia. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK. [Foundations in the economy of salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), 1508, 1510–1511, EN.
@@ -156,5 +175,10 @@ Prowadzący sprawdza, czy uczestnik potrafi odnieść plan do KKK i odróżnić 
 11. Franciszek. [Audiencja generalna, 9.06.2021][11], EN.
 [10]: https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_three/article_2/iv_perservering_in_love.html
 [11]: https://www.vatican.va/content/francesco/en/audiences/2021/documents/papa-francesco_20210609_udienza-generale.html
+
+12. Kongregacja Nauki Wiary. [Samaritanus bonus][12], 14.07.2020, V.10, PL; także DE, EN, IT i inne wersje na stronie wydawcy.
+13. KKK. [Foundations in the economy of salvation][13], 1509, EN.
+[12]: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200714_samaritanus-bonus_pl.html
+[13]: https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html
 
 Odsyłacze zweryfikowano 28.12.2026; bez kopiowania grafik i nagrań. Autorskie grafiki H5P są modelami pojęciowymi. Cel objętości tematu 2500–3500 słów; dalsza rozbudowa, niezależna recenzja i pilotaż Moodle pozostają otwarte.
