@@ -139,6 +139,25 @@ Szablon CAP dotyczący raportowania biomarkerów w niedrobnokomórkowym raku pł
 
 W 20 syntetycznych raportach 15 odnotowuje dokładny zakres próbki, 12 odrębny status badania dodatkowego, dziewięć oba. Oba: 45%; tylko zakres: 6; tylko status: 3; brak obu: 2. To miara kompletności opisu, nie czułości diagnostyki. Uczestnik formułuje pytanie o brakujący wynik oraz odróżnia status próbki od decyzji zespołu. Nie wykonuje badań, nie pobiera materiału i nie kwalifikuje do leczenia. H5P pozostaje powiązany.
 
+## 13. Stacja J – trafność potwierdzona w obserwacji a wynik wstępny
+
+Randomizowane badanie VERITAS, opublikowane w 2025 r. przez Lentz i współautorów [12], porównywało dwie metody diagnostyki obwodowych guzków płuca w wybranej populacji z siedmiu ośrodków w USA. Główny punkt końcowy dotyczył konkretnego rozpoznania, którego trafność potwierdzono w 12-miesięcznej obserwacji. W analizie podano 94/119 (79,0%) wobec 81/110 (73,6%). Zastosowano ustalony wcześniej margines niegorszości 10 punktów procentowych. Różnica 5,4 punktu procentowego (95% CI od −6,5 do 17,2) spełniła warunek niegorszości, lecz nie wykazano wyższości (p = 0,17). Nie jest to dowód, że metody są zawsze identyczne.
+
+Odczytujemy wyłącznie opublikowane dane zbiorcze. Nie kwalifikujemy do biopsji ani nie dobieramy metody dla rzeczywistej osoby. Pięć osób utracono z obserwacji; nie należy przypisywać im wyniku bez podstawy. Raport odróżniał także powikłania od głównej miary trafności. Finansowanie obejmowało przedsiębiorstwo Medtronic i inne źródła; należy uwzględniać deklaracje finansowania i ograniczenia badań podczas krytycznej lektury.
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| BE19 | Wstępny wynik uznano za potwierdzone rozpoznanie w obserwacji. | Sprawdzić definicję punktu końcowego, nie utożsamiać etapów. |
+| BE20 | Niegorszość przedstawiono jako wykazaną wyższość. | Oddzielić hipotezy i odczytać przedział ufności. |
+| BE21 | Pięciu brakującym wynikom nadano status ujemny. | Zachować brak danych i właściwy mianownik. |
+| BE22 | Powikłania i trafność połączono w jeden odsetek. | Przedstawić odrębne wyniki z ich mianownikami. |
+| BE23 | Dane z siedmiu ośrodków przypisano każdej pracowni. | Ujawnić ograniczenia populacji, warunków i implementacji. |
+| BE24 | Publikacja badawcza ma zdaniem kursanta automatycznie rozstrzygać wybór procedury. | Odróżnić wynik populacyjny od decyzji kompetentnego zespołu. |
+
+## 14. Stacja K – mianownik analizy
+
+94/119 ≈ 79,0%; 81/110 ≈ 73,6%. Proste odjęcie tych wartości daje około 5,4 punktu procentowego, nie 5,4% względnej poprawy. W mianownikach wyniku potwierdzonego uwzględniono 229 osób; nie przedstawiamy ich wyniku jako 175/234 bez objaśnienia różnicy. Uczestnik wskazuje dwie ograniczające informacje i rozróżnia pytanie statystyczne od klinicznego. H5P pozostaje powiązany. Bez wykonywania badań; przy rzeczywistym zagrożeniu życia należy niezwłocznie wezwać 112/999.
+
 ## Piśmiennictwo
 
 1. NICE. Lung cancer: diagnosis and management. NG122, Diagnosis and staging [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/ng122/chapter/Diagnosis-and-staging
@@ -155,5 +174,7 @@ W 20 syntetycznych raportach 15 odnotowuje dokładny zakres próbki, 12 odrębny
 
 10. NICE. [NG122, Diagnosis and staging, s. 12 PDF](https://www.nice.org.uk/guidance/ng122/resources/lung-cancer-diagnosis-and-management-pdf-66141655526869#page=12), EN, odczyt 28.12.2026, zakres interpretacji ujemnego wyniku.
 11. CAP. [Lung Biomarker Reporting Template 2.0.1.0, s. 2](https://documents.cap.org/protocols/Lung.Bmk_2.0.1.0.REL_CAPCP_R.pdf#page=2), EN; przykład struktury opisu, nie zalecenie doboru badań. Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentu, formularza lub procedury.
+
+12. Lentz RJ, Frederick-Dyer K, Planz VB, et al. Navigational Bronchoscopy or Transthoracic Needle Biopsy for Lung Nodules. N Engl J Med. 2025;392:2100–2112. [doi:10.1056/NEJMoa2414059](https://www.nejm.org/doi/10.1056/NEJMoa2414059), EN, abstrakt i deklaracje finansowania odczytane 28.12.2026; odsyłacz bez reprodukcji dokumentu.
 
 **Status:** materiał do recenzji klinicznej i próby importu Moodle, nie stanowi protokołu zabiegowego.
