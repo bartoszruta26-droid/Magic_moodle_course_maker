@@ -1307,6 +1307,23 @@ Zapisz istotne informacje, preferencje, uzgodnienia i dalsze kroki.
 - sprawdzenie odpowiedzi;
 - jasny plan końcowy.
 
+### Stacja 5. Potrzeba komunikacyjna, jej zapis i aktualizacja
+
+NHS England w standardzie Accessible Information Standard (DAPB1605) opisuje sześć powiązanych obszarów organizacyjnych: ustalenie potrzeb, zapis, oznaczenie, właściwe przekazanie, zapewnienie wsparcia i ponowną ocenę [26]. Samo rozpoznanie medyczne nie przesądza o preferowanym kanale komunikacji. Przykładowo informacja o niedosłuchu nie określa jeszcze, czy osoba preferuje zapis, tłumacza języka migowego albo inną formę wsparcia. W polskim kontekście art. 12 ust. 2 ustawy o prawach pacjenta dotyczy przekazywania wskazanych informacji w zrozumiały sposób osobom ze szczególnymi potrzebami [27]. Standard angielski stanowi pomoc dydaktyczną, nie obowiązujący polski przepis.
+
+W stacji wykorzystujemy tylko fikcyjne karty. Uczestnik odróżnia zgłoszoną potrzebę, ustalony kanał, potwierdzony zakres wsparcia oraz datę przeglądu. Współdzielenie informacji w zespole wymaga właściwej podstawy i odpowiedniego zakresu; flaga w dokumentacji nie uprawnia do ujawniania danych każdej osobie.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KO1 | Rozpoznanie afazji wpisano zamiast ustalenia preferencji. | Nie utożsamiać diagnozy z konkretnym sposobem komunikacji. |
+| KO2 | Odnotowano potrzebę dostępnego tekstu, lecz wysłano zwykły nieczytelny dokument. | Rozdziel zapis od faktycznego zapewnienia wsparcia. |
+| KO3 | W modelu potrzeby zmieniły się po poprzednim kontakcie. | Zachować datę i uzgodnić aktualizację zapisu. |
+| KO4 | Oznaczenie potrzeby wykorzystano jako zezwolenie na szerokie udostępnienie danych. | Respektować właściwy zakres i poufność. |
+| KO5 | Pacjent prosi o inną formę informacji niż przewidziana na podstawie diagnozy. | Uwzględnić rzeczywistą wypowiedź i uzgodnić właściwą alternatywę. |
+| KO6 | W scenariuszu podczas rozmowy pojawia się nagłe ciężkie pogorszenie. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+[H5P: cztery pola dostępnej komunikacji](h5p/14_03_cztery_pola_dostepnej_komunikacji.h5p) — numerowana plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Ćwiczenie nie dotyczy oceniania rzeczywistych pacjentów; renderowanie i import w Moodle otwarte.
+
 ## 22. Najczęstsze błędy i sposoby ich unikania
 
 | Błąd | Możliwy skutek | Sposób zapobiegania |
@@ -1498,6 +1515,9 @@ Komunikacja nie jest jedynie techniką osiągania zgodności pacjenta z zaleceni
 23. National Institute for Health and Care Excellence. **Shared decision making – recommendations**. NICE NG197. [https://www.nice.org.uk/guidance/NG197/chapter/recommendations](https://www.nice.org.uk/guidance/NG197/chapter/recommendations).
 24. National Institute for Health and Care Excellence. **Patient experience in adult NHS services – recommendations**. NICE CG138. [https://www.nice.org.uk/guidance/cg138/chapter/Recommendations](https://www.nice.org.uk/guidance/cg138/chapter/Recommendations).
 25. Rzecznik Praw Pacjenta. **Poradnik Dobrej Komunikacji – materiały dla pracowników placówek medycznych**. Portal publikacji i materiałów edukacyjnych. [https://www.gov.pl/web/rpp/poradnik-dobrej-komunikacji](https://www.gov.pl/web/rpp/poradnik-dobrej-komunikacji).
+
+26. NHS England. [Accessible Information Standard – implementation guidance](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/), DAPB1605, EN, odczyt 28.12.2026.
+27. [Ustawa o prawach pacjenta, Dz.U. 2024 poz. 581, art. 12 ust. 2](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, odczyt 28.12.2026; sprawdzić aktualny tekst. Odsyłacze bez reprodukcji dokumentów.
 
 ## 29. Materiały edukacyjne i narzędzia do dalszej nauki
 
