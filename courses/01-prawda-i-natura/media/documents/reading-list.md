@@ -123,6 +123,25 @@ W [Summa theologiae I, q. 16, a. 1–2](https://www.corpusthomisticum.org/sth101
 
 **Zadanie końcowe:** przygotuj cztery krótkie notatki odpowiadające powyższym częściom tekstu i zaznacz jedno pytanie, które pozostaje otwarte. Oceniana jest wierność strukturze argumentu, nie deklaracja wiary. Wersja łacińska Corpus Thomisticum oparta jest na wydaniu leonińskim z 1888 r.; odsyłacz do współczesnej edycji elektronicznej, bez odtwarzania jej tekstu lub tłumaczenia. Odczyt 28.12.2026. Dotychczasowy [H5P syntezy](../../sections/03-podsumowanie/h5p-01/mapa_syntezy_dobro_wspolne.h5p) może służyć do ćwiczenia odrębności przesłanek i wniosków; nie zmieniamy konfiguracji ocen.
 
+## 4e. Pracownia H: równa godność, różnorodność i dostęp do uczestnictwa
+
+Porównaj [KKK 1934–1938](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.index.html) z [PDPC, art. 2 i 7](https://www.un.org/about-us/universal-declaration-of-human-rights). Katechizm rozróżnia równą godność osób, różnorodność uzdolnień i potrzeb oraz niesprawiedliwe nierówności. Deklaracja ONZ stwierdza powszechność wymienionych praw bez dyskryminacji i równość wobec prawa. Podobieństwo wniosku nie usuwa różnicy między teologicznym uzasadnieniem a dokumentem międzynarodowym. Ustalenie skutków prawnych wymaga osobnego sprawdzenia właściwych regulacji.
+
+### Warsztat: od deklaracji do projektu dostępnego zadania
+
+Fikcyjna grupa przygotowuje wspólne spotkanie. Zaplanowano tylko materiały dźwiękowe, a jedna osoba proponuje transkrypcję. Oceń kolejno cel (zrozumienie treści), wymóg (dostęp do tej samej informacji), barierę (wyłącznie dźwiękowy kanał) i możliwy sposób jej usunięcia. Porównaj propozycję pod kątem obu dokumentów. Nie wymaga to przypisywania uczestnikom choroby, wyznania ani prywatnych cech.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| LR31 | Odmienny sposób wykonania zadania uznano za niższą wartość osoby. | Oddzielić sposób uczestnictwa od godności. |
+| LR32 | Równość utożsamiono z identycznym kanałem przekazu. | Dopuścić równoważny sposób odczytu materiału. |
+| LR33 | Zdolniejszy uczestnik twierdzi, że nie ma żadnych zobowiązań wobec wspólnoty. | Porównać KKK 1937 z zakresem uzasadnienia zadania. |
+| LR34 | Organizator przytacza art. 7 jako kompletną podstawę rozstrzygnięcia sporu krajowego. | Określić zakres deklaracji i potrzebę ustalenia przepisów. |
+| LR35 | Różnicę potrzeb uznano automatycznie za dowód dyskryminacji. | Sprawdzić konkretną barierę, jej skutek i kontekst. |
+| LR36 | Prowadzący żąda ujawnienia prywatnej sytuacji jako dowodu znajomości tematu. | Zastąpić wymóg fikcyjnym opisem i oceniać argumentację. |
+
+W dwunastu modelowych propozycjach dziewięć opisuje barierę, osiem podaje dostępny wariant, sześć zawiera oba elementy. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. Popraw ostatnią kartę, wskazując barierę i konkretny wariant. Taki wskaźnik mierzy kompletność projektu, nie godność ani zgodność prawną. Źródła EN odczytano 28.12.2026; stosujemy odsyłacze bez reprodukcji. Ocena warsztatowa nie zmienia wag kursu.
+
 ## 5. Odsyłacze do materiałów kursu
 
 - [Czym jest prawda?](../../sections/01-wprowadzenie/page-01-czym-jest-prawda.md)
