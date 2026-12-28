@@ -101,6 +101,23 @@ W pracowni analizujemy wyłącznie modelowe metryki programu, bez tworzenia fał
 
 **Rachunek kontroli:** z 16 fikcyjnych rekordów 12 ma numer wersji programu, 10 wskazuje grupę stanowisk, osiem oba. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt kompletności, nie ocena legalności szkolenia. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń wynikających z §5–7.
 
+## 8. Stacja E. Kto może prowadzić instruktaż ogólny, a kto stanowiskowy?
+
+W §10 ust. 2 rozporządzenia o szkoleniu BHP określono osoby, które mogą prowadzić instruktaż ogólny: pracownika służby BHP, osobę wykonującą jej zadania u pracodawcy, pracodawcę wykonującego te zadania samodzielnie lub wyznaczonego pracownika spełniającego wymagania dotyczące wiedzy, umiejętności i aktualnego zaświadczenia. Nie wynika z tego, że każda osoba prowadząca szkolenia zawodowe może realizować ustawowy instruktaż ogólny. §11 ust. 5 określa odmienny krąg osób dla instruktażu stanowiskowego: odpowiednio przygotowanego pracodawcę lub wyznaczoną osobę kierującą pracownikami. Istotne są odpowiednie kwalifikacje, doświadczenie zawodowe oraz przeszkolenie w metodach prowadzenia tego instruktażu. W §11 ust. 4–6 wskazano ponadto uzależnienie czasu od przygotowania i zagrożeń oraz konieczność sprawdzianu.
+
+Rozdzielamy funkcję, wymagane przygotowanie i faktyczne potwierdzenie wykonania szkolenia. W modelowej placówce właściwa osoba powinna zweryfikować spełnienie warunków; uczestnik nie wydaje orzeczeń o uprawnieniach rzeczywistych instruktorów i nie tworzy zaświadczeń.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SZ25 | Osoba wyznaczona do instruktażu ogólnego ma materiał, ale nie ustalono aktualnego zaświadczenia. | Wskazać konieczność weryfikacji warunku z §10 ust. 2. |
+| SZ26 | Instruktor ogólny automatycznie został uznany za osobę właściwą do instruktażu stanowiskowego. | Sprawdzić odrębne wymagania §11 ust. 5. |
+| SZ27 | Osoba kierująca pracownikami nie ma potwierdzenia przeszkolenia w metodach instruktażu. | Zaznaczyć lukę, nie deklarować spełnienia warunków. |
+| SZ28 | Długi staż uznano za zastępstwo wszystkich wymagań dla prowadzącego. | Rozróżnić doświadczenie i pozostałe przesłanki. |
+| SZ29 | Student na praktyce nie został uwzględniony w modelowym rejestrze instruktażu. | Sprawdzić zakres §10 ust. 1 i §11 ust. 1 pkt 3. |
+| SZ30 | Obecność na szkoleniu nazwano automatycznie zaliczeniem sprawdzianu. | Rozdzielić udział i wynik §11 ust. 6. |
+
+**Ocena:** po dwa punkty za kartę i cztery za wskazanie odpowiednich paragrafów i ograniczeń wniosku. W ćwiczeniu nie wystawia się dokumentów, nie dopuszcza do faktycznej pracy i nie nadaje kwalifikacji MED.10. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Kodeks pracy. [Dz.U. 2026 poz. 1245, art. 237³, s. 86][1], PL.
@@ -118,6 +135,8 @@ W pracowni analizujemy wyłącznie modelowe metryki programu, bez tworzenia fał
 6. [Dz.U. 2024 poz. 1327, §14–16](https://eli.gov.pl/api/acts/DU/2024/1327/text.html), PL; sprawdzenie 28.12.2026, łącznie z nowelizacją §12 z 2025 r.
 
 7. [Dz.U. 2024 poz. 1327, §5–7 i załącznik nr 1](https://eli.gov.pl/api/acts/DU/2024/1327/text.html), PL, odczyt 28.12.2026.
+
+8. [Dz.U. 2024 poz. 1327, §10–11](https://eli.gov.pl/api/acts/DU/2024/1327/text.html), PL, odczyt 28.12.2026; wraz z nowelizacją §12 (Dz.U. 2025 poz. 1640). Źródło aktu bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026. Przed zastosowaniem praktycznym sprawdzić aktualność aktów i uzyskać niezależny przegląd. Nie potwierdzono wykonania ustawowego szkolenia ani importu Moodle.
 
