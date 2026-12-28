@@ -149,6 +149,29 @@ Karta A zawiera nazwę ogólną urządzenia, karta B fragment nieustalonej wersj
 
 W 17 syntetycznych kartach 12 określa model, 11 wersję dokumentu, 8 oba pola. Oba: 8/17; co najmniej jedno: 15/17; żadnego: 2/17. To wyłącznie wskaźnik kompletności dokumentacji, nie potwierdzenie sprawności, zgodności lub bezpieczeństwa klinicznego. Oceniający sprawdza poprawność statusu informacji i właściwą rolę do wyjaśnienia. Dotychczasowy H5P pozostaje powiązany.
 
+## 8e. Pracownia K. Rozpoznawalność alarmu, odpowiedzialność i zamknięcie komunikacji
+
+Amerykańska Joint Commission od stycznia 2026 r. stosuje w programie akredytacji szpitali rozdział National Performance Goals. W celu NPG.01.05.01 rozróżnia dobór sygnałów istotnych dla bezpieczeństwa od określenia zasad postępowania i zakresów uprawnień organizacyjnych [13]. Nie jest to polska norma prawna ani instrukcja regulacji alarmów. FDA w omówieniu czynników ludzkich [14] wskazuje, że hałas, oświetlenie, rozproszenie uwagi oraz zróżnicowanie urządzeń wpływają na dostępność ich komunikatów. Problem nie sprowadza się do pojedynczego błędu pracownika: organizacja może utrudniać dostrzeżenie ważnej informacji.
+
+W fikcyjnej karcie zapisujemy osobno czas wygenerowania sygnału, czas jego zauważenia, odbiorcę informacji i wynik oceny przez właściwy zespół. Potwierdzenie odbioru nie oznacza jeszcze potwierdzenia rozwiązania problemu. Uczestnik nie zmienia ustawień, nie wyłącza alarmów i nie podejmuje prób technicznych. W realnej sytuacji zagrożenia natychmiast uzyskuje właściwą pomoc.
+
+### Dwie stacje analizy dokumentów
+
+A. Porównaj trzy tekstowe osie czasu tego samego fikcyjnego zdarzenia. Wskaż, które daty pochodzą z systemu, a które z relacji. Zapisz niepewność, jeśli zegary nie są porównywalne.
+
+B. Model odpowiedzialności: przyporządkuj zgłoszenie dotyczące stanu pacjenta do zespołu klinicznego, a pytanie o identyfikację i stan techniczny do właściwego personelu. Współwystępowanie jednego i drugiego nie pozwala zastąpić pilnej oceny klinicznej zgłoszeniem technicznym.
+
+| Karta | Modelowy problem | Rozwiązanie |
+|---|---|---|
+| SR31 | W raporcie czas pojawienia się sygnału utożsamiono z czasem zauważenia. | Zachować odrębne pola i źródła. |
+| SR32 | W symulowanym środowisku hałas utrudnił rozpoznanie komunikatu. | Opisać warunek środowiskowy i skierować do kompetentnego zespołu. |
+| SR33 | Zgłoszenie ma potwierdzenie odbioru, ale brak wyniku oceny. | Nie oznaczać problemu jako rozwiązany. |
+| SR34 | Każdy sygnał z tego samego urządzenia potraktowano jako to samo zdarzenie. | Rozpoznać potrzebę identyfikacji zdarzeń i źródła danych. |
+| SR35 | W modelowej karcie amerykański standard akredytacji zastąpił instrukcję wyrobu. | Odróżnić poziomy dokumentacji i zakres obowiązywania. |
+| SR36 | Model wskazuje nagłe ciężkie pogorszenie i brak pewnego odczytu. | W sytuacji faktycznego zagrożenia nie czekać na potwierdzenie urządzenia; wezwać pomoc 112/999. |
+
+W zestawie 18 fikcyjnych zgłoszeń 14 ma potwierdzenie odbioru, dziewięć udokumentowany wynik właściwej oceny, osiem oba. Co najmniej jedno pole: 15/18; oba: 8/18 ≈ 44,4%; trzy nie zawierają żadnego. Jest to wyłącznie wskaźnik dokumentacyjny, nie ocena skuteczności alarmu ani zalecany czas reakcji. Dwa punkty za kartę i cztery za rachunek z poprawnym opisem mianownika. Nie używamy urządzeń ani danych rzeczywistych osób.
+
 ## 9. Piśmiennictwo
 
 1. European Resuscitation Council. Guidelines 2025, w tym Adult Advanced Life Support i First Aid. https://www.erc.edu/science-research/guidelines/guidelines-2025
@@ -167,5 +190,8 @@ W 17 syntetycznych kartach 12 określa model, 11 wersję dokumentu, 8 oba pola. 
 
 11. Parlament Europejski i Rada. [Rozporządzenie (UE) 2017/745, art. 2 pkt 12 i 14, tekst PL–EN](https://eur-lex.europa.eu/legal-content/PL-EN/TXT/?uri=CELEX%3A32017R0745); [tekst skonsolidowany z 19.07.2026, załącznik I pkt 23.1](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02017R0745-20260719#page=141), EN. Przed zastosowaniem sprawdzić aktualną wersję prawną.
 12. Komisja Europejska. [Rozporządzenie wykonawcze (UE) 2021/2226, tekst skonsolidowany z 16.07.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX%3A02021R2226-20250716), PL; odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+13. Joint Commission. [National Performance Goals for Hospitals, effective January 2026, NPG.01.05.01](https://digitalassets.jointcommission.org/api/public/content/9ca80055182b4274842a5780a94f2c82#page=3), EN; [opis programu](https://www.jointcommission.org/en-us/standards/national-performance-goals).
+14. FDA. [Human Factors Considerations](https://www.fda.gov/medical-devices/human-factors-and-medical-devices/human-factors-considerations), EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Dostęp do źródeł: 24 i 28.12.2026. Nie przeprowadzono rzeczywistych ćwiczeń z urządzeniami ani walidacji klinicznej.
