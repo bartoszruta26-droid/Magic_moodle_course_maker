@@ -119,6 +119,25 @@ Uczestnik otrzymuje anonimowe karty z nazwą typu dokumentu i numerami kanonów.
 
 Po dwa punkty za poprawne odniesienie do źródła, cztery za wskazanie ograniczeń porównania. Nie przyznajemy punktów za deklaracje przynależności, nie wydajemy orzeczeń kanonicznych, nie rekonstruujemy dokumentów urzędowych. Istniejący H5P pozostaje powiązany.
 
+## 9. Pracownia G. Metryka prawa i jego aktualizacja
+
+CCEO promulgowano w 1990 r., ale sama data kodeksu nie oznacza, że wszystkie artykuły dostępne w elektronicznym tekście mają nadal pierwotne brzmienie. W liście apostolskim w formie motu proprio *Mutua Concordia* z 29 sierpnia 2026 r. Leon XIV zmienił kanony 106 i 126 [6]. Oficjalna łacińska wersja kodeksu [2] wskazuje nowelizację oraz zachowuje informacyjnie wcześniejszą wersję obu kanonów. Art. 1 aktu dodaje §3 do kan. 106, art. 2 zmienia kan. 126. Sam akt przewiduje promulgację w „L’Osservatore Romano” z natychmiastowym wejściem w życie; przy ustalaniu daty dla konkretnej sprawy trzeba sprawdzić publikację, nie utożsamiać jej automatycznie z datą podpisu.
+
+Preambuła i nowe przepisy odnoszą się do odpowiedzialności synodu biskupów Kościoła patriarchalnego w określonych sytuacjach, zachowując odpowiednie prerogatywy Stolicy Apostolskiej. W kan. 126 §4 przewidziano ochronę prawa do obrony i udział Biskupa Rzymu w wyrażeniu zgody na decyzję o usunięciu z urzędu. Jest to przykład regulacji konkretnego zakresu kompetencji, nie ogólne upoważnienie każdej wspólnoty do wydawania orzeczeń. Odczytujemy typ dokumentu, numer jednostki redakcyjnej i oznaczenie wersji; zastosowanie do rzeczywistej sprawy pozostaje kwestią kompetentnej władzy i kanonisty.
+
+### Stacja G1. Porównanie dwóch metryk
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WS25 | Tekst umieszczono w kodeksie z datą 1990, zatem uznano każdą normę za niezmienioną. | Sprawdzić oznaczenia późniejszych zmian. |
+| WS26 | Wersję wcześniejszą przepisano jako obowiązującą, pomijając adnotację. | Rozdziel metryki obu wersji. |
+| WS27 | Datę sygnatury utożsamiono z datą promulgacji. | Sprawdź sposób publikacji wskazany w akcie. |
+| WS28 | Uprawnienie dla synodu patriarchalnego przypisano dowolnemu zebranemu gronu. | Zachowaj określony zakres i podmiot kompetencji. |
+| WS29 | W fikcyjnym komentarzu pominięto prawo osoby do obrony. | Ukaż znaczenie gwarancji zapisanej w przepisie. |
+| WS30 | Tłumaczenie informacyjne przedstawiono jako nowy akt prawny. | Oddziel wersję językową i źródłową metrykę. |
+
+W 15 fikcyjnych kartach 12 wskazuje właściwy akt, 10 datę wersji, osiem oba. Oba: 8/15; co najmniej jedno: 14/15; żadnego: 1/15. To audyt kart, nie ocena legalności działań, statusu urzędu ani przynależności osoby. Nie symulujemy procedury prawnej. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Sobór Watykański II. [Orientalium Ecclesiarum][1], 21.11.1964, nr 2–5, EN.
@@ -126,6 +145,7 @@ Po dwa punkty za poprawne odniesienie do źródła, cztery za wskazanie ogranicz
 3. Leon XIV. [Audiencja generalna: Orientalium Ecclesiarum][3], 16.12.2026, EN.
 4. Leon XIV. [Audiencja generalna: Orientalium Ecclesiarum, wersja polska][4], 16.12.2026, PL.
 5. Jan Paweł II. [Indeks CCEO, tytuły IV–VII](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_index-codex-can-eccl-orient.html), LA; [tekst CCEO, kan. 151, 155, 174 i 177][2]. Odczyt 28.12.2026; porównanie wymaga aktualizacji i niezależnej recenzji kanonistycznej, odsyłacze bez reprodukcji dokumentów.
+6. Leon XIV. [Mutua Concordia, 29.08.2026 – tekst łaciński](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html) i [wersja włoska](https://press.vatican.va/content/leo-xiv/it/apost_letters/documents/20260829-mutua-concordia.html), art. 1–2 oraz końcowa klauzula promulgacyjna. Zestawienie z CCEO [2], wersje nowe i wcześniejsze, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 [4]: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html
 [1]: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html
 [2]: https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html
