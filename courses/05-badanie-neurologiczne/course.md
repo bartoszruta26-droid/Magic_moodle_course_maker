@@ -560,6 +560,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Abstrakcja i rozwiązywanie problemów
 
 ### 7.3. Pamięć
+[Pracownia interpretacji i H5P](7_3_pamiec.md#23-pracownia-interpretacji-osobista-relacja-a-zmiana-stwierdzona-w-badaniu) · [H5P: cztery pola opisu pamięci](h5p/07_03_cztery_pola_opisu_pamieci.h5p)
 - Pamięć bezpośrednia
 - Pamięć krótkotrwała i świeża
 - Pamięć odległa

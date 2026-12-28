@@ -1435,6 +1435,8 @@ Poniższe pozycje stanowią podstawę do dalszej nauki. W razie rozbieżności n
 24. Rey André. L'examen clinique en psychologie. Paris: Presses Universitaires de France; 1964.  
     Informacje bibliograficzne i opis narzędzia RAVLT należy weryfikować w podręczniku konkretnej adaptacji.
 
+25. How Well Does Subjective Cognitive Decline Correspond to Objectively Measured Cognitive Decline? Assessment of 10–12 Year Change. [PubMed PMID 34308902](https://pubmed.ncbi.nlm.nih.gov/34308902/), EN, abstrakt badania podłużnego, odczyt 28.12.2026; odsyłacz bez reprodukcji.
+
 ### Uwagi dotyczące bibliografii
 
 - Wytyczne NICE i Alzheimer's Association opisują proces diagnostyczny, a nie pojedynczy test rozstrzygający o rozpoznaniu.
@@ -1454,3 +1456,24 @@ Najbardziej użyteczna ocena łączy wywiad, informację od osoby bliskiej, obse
 Szczególnej czujności wymagają nagła amnezja, szybko postępujące zaburzenia pamięci, objawy ogniskowe, zaburzenia świadomości, gorączka, napady, uraz głowy i podejrzenie niedoboru tiaminy. W takich sytuacjach bezpieczeństwo i pilna diagnostyka mają pierwszeństwo przed rutynowym testowaniem.
 
 Celem badania jest rzetelne rozpoznanie potrzeb pacjenta, ochrona jego samodzielności i godności oraz dobranie dalszego postępowania do rzeczywistego obrazu klinicznego.
+
+## 23. Pracownia interpretacji: osobista relacja a zmiana stwierdzona w badaniu
+
+Badanie podłużne dotyczące 1170 mężczyzn (PMID 34308902) porównywało samoopis zmian poznawczych z wynikami uzyskanymi w dwóch okresach oddalonych o około 10–12 lat. Średni wiek przy wypełnianiu kwestionariusza ECog wynosił 68 lat. W analizie zależność samoopisu ze zmianą pamięci epizodycznej wynosiła β = −0,23 (95% CI od −0,37 do −0,10), a z funkcjami wykonawczymi β = −0,19 (95% CI od −0,33 do −0,05). Wyniki dotyczą zależności w danej populacji, nie prawdopodobieństwa otępienia dla konkretnej osoby. Kwestionariusz opisujący własne doświadczenie i obiektywna ocena mierzą odmienne konstrukty. Autorzy wskazali również związek samoopisu z aktualnymi objawami depresji i lęku [25]. Nie należy z tego wywodzić, że objawy psychiczne tłumaczą każdą skargę pamięciową. NICE NG97, 1.2.4 [11], przestrzega przed wykluczeniem otępienia jedynie w oparciu o prawidłowy pojedynczy wynik poznawczy.
+
+### Stacja 23A. Sześć opisów bez testowania uczestników
+
+| Karta | Materiał fikcyjny | Kierunek rozwiązania |
+|---|---|---|
+| PA1 | Osoba zgłasza zmianę pamięci, a ostatni raport ma wynik w zakresie referencyjnym. | Zachować relację i wynik; nie wykluczać problemu na jednej podstawie. |
+| PA2 | Bliski i osoba przedstawiają odmienne opisy funkcjonowania. | Zapisać źródła i zakres relacji bez wybierania jednej jako automatycznie prawdziwej. |
+| PA3 | W raporcie β = −0,23 nazwano 23% ryzykiem otępienia. | Odróżnić współczynnik regresji od prawdopodobieństwa. |
+| PA4 | Badanie obejmowało mężczyzn, a wynik przedstawiono jako uniwersalny dla wszystkich populacji. | Oznaczyć ograniczenia uogólnienia. |
+| PA5 | W raporcie wspomniano o obniżonym nastroju, uznano go za dowód przyczyny pogorszenia. | Nie zastępować oceny klinicznej wnioskowaniem przyczynowym. |
+| PA6 | Zgłoszenie dotyczy nagłej ciężkiej zmiany z bezpośrednim zagrożeniem. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+### Stacja 23B. Metryka zmiany
+
+Zaznacz, co pochodzi z relacji osoby, co z dokumentu, czego dotyczy okres obserwacji i jakie pytanie pozostaje dla kompetentnego zespołu. Oceniaj jedynie interpretację fikcyjnych danych i literatury. Nie wykonujemy testów pamięci, nie odtwarzamy zastrzeżonych pozycji testowych i nie zbieramy danych uczestników.
+
+[H5P: cztery pola opisu pamięci](h5p/07_03_cztery_pola_opisu_pamieci.h5p). Klikalne pola, cztery wybierane ekrany i animacja z tekstową alternatywą: relacja → dokument → okres → niewiadoma. Trzy zadania z merytorycznym feedbackiem; renderowanie i import otwarte.
