@@ -151,6 +151,21 @@ Wzorcowy przekaz w modelu SE19: „Osoba zgłasza duże obciążenie codziennymi
 
 **Ocena:** sześć kart po dwa punkty, cztery punkty za wskazanie obu źródeł informacji, różnicy okien oraz ograniczenia wniosku. Zajęcia wykorzystują wyłącznie fikcyjne materiały; nie przeprowadzamy rzeczywistego przesiewu, nie odtwarzamy zastrzeżonych kwestionariuszy i nie oceniamy zdrowia uczestników. Powiązany H5P z pracowni D nadal służy do powtórki rozróżnienia kontekstów.
 
+## 11. Pracownia H. Stresor organizacyjny a indywidualne wsparcie
+
+W wytycznych WHO dotyczących zdrowia psychicznego w pracy (2022) odróżniono interwencje organizacyjne, edukację osób zarządzających i pracowników, wsparcie indywidualne oraz powrót do pracy [12]. Czynniki organizacyjne mogą obciążać funkcjonowanie i zdrowie niezależnie od indywidualnych umiejętności radzenia sobie. W rozdziale endokrynologicznym rozpoznanie tych różnic pomaga uniknąć wyciągania wniosku o przyczynie hormonalnej wyłącznie na podstawie warunków pracy. Nie oceniamy rzeczywistych pracowników, nie wywołujemy stresu i nie mierzymy hormonów. Nie zastępujemy profesjonalnej diagnostyki rozmową o organizacji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SE25 | Duże obciążenie dyżurami uznano za dowód zaburzenia osi HPA. | Rozdzielić stresor od rozpoznania medycznego. |
+| SE26 | Całą odpowiedzialność za trudności przypisano pracownikowi. | Uwzględnić obciążenie i warunki organizacyjne. |
+| SE27 | Fikcyjna osoba zgłasza poprawę samopoczucia po zmianie grafiku. | Zapisać własną relację bez deklarowania zmiany stężenia hormonów. |
+| SE28 | Dwie metody wsparcia mają różne punkty końcowe. | Porównywać tylko rzeczywiście wspólne miary. |
+| SE29 | Z diagnozy stresu wywnioskowano możliwość odstawienia leków. | Nie modyfikować leczenia; właściwa ocena specjalistyczna. |
+| SE30 | Karta opisuje ciężkie nagłe pogorszenie i zaburzenia świadomości. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+**Ocena:** uczestnik formułuje jedno pytanie o warunki organizacyjne i drugie o brakujące dane kliniczne. Nie uznaje samej organizacji pracy za rozpoznanie. Wydawca udostępnia także przekłady japoński i ukraiński, a streszczenie m.in. rosyjskie oraz chińskie. Korzystamy z odsyłaczy, nie kopiujemy tłumaczeń. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Endotext. Stress: Endocrine Physiology and Pathophysiology. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/sites/books/NBK278995/).
@@ -168,5 +183,7 @@ Wzorcowy przekaz w modelu SE19: „Osoba zgłasza duże obciążenie codziennymi
 10. ESE/Endocrine Society. [Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-Induced Adrenal Insufficiency](https://www.endocrine.org/journals/jcem/glucocorticoid-induced-adrenal-insufficiency), 2024, EN, streszczenie wytycznych; odczyt 28.12.2026.
 
 11. FDA. [Patient-Focused Drug Development Glossary](https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary). EN; hasło Patient-reported outcome; odczyt 28.12.2026. Publiczny odsyłacz, bez reprodukcji dokumentu ani skal.
+
+12. WHO. [Guidelines on mental health at work](https://www.who.int/publications/i/item/9789240053052). 2022, EN, dostępne przekłady i streszczenia; CC BY-NC-SA 3.0 IGO, odsyłacz bez reprodukcji dokumentu, odczyt 28.12.2026.
 
 Dostęp: 24–28.12.2026. Wymagane niezależna recenzja kliniczna i sprawdzenie importu do Moodle.
