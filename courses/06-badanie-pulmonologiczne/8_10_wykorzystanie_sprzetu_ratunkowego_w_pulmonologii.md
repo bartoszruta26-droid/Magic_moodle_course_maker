@@ -128,6 +128,27 @@ Na stanowisku wykorzystujemy wyłącznie fikcyjne etykiety, karty i osie czasu. 
 
 **Rachunek dokumentacyjny:** 12 kart obserwacji dotyczy 8 odrębnych modelowych zdarzeń. Trzy zdarzenia opisano dwukrotnie, jedno dodatkowe zgłoszenie powtarza wcześniejszą relację. Wskaźnik kompletności czterech pól obliczamy dla 8 zdarzeń, nie dla 12 kart. Jeżeli 5 zdarzeń ma pełną dokumentację, otrzymujemy 62,5%. Nie jest to częstość awarii ani miara bezpieczeństwa urządzeń. Ocenę zaliczamy, gdy uczestnik wskazuje właściwy mianownik i rozdziela obserwację, zgłoszenie i wynik postępowania.
 
+## 8d. Pracownia J. Przewidziane zastosowanie i wersja instrukcji używania
+
+Rozporządzenie (UE) 2017/745 dotyczące wyrobów medycznych odrębnie definiuje przewidziane zastosowanie (art. 2 pkt 12) oraz instrukcję używania (art. 2 pkt 14). W załączniku I, rozdziale III pkt 23.1, określono wymagania dotyczące informacji producenta, identyfikacji wyrobu oraz dostosowania treści do przewidzianego użytkownika [11]. Nie należy przenosić informacji o jednym modelu na inny tylko dlatego, że oba mają zbliżone nazwy, wygląd lub funkcję. Instrukcja jest związana z konkretnym wyrobem, jego przeznaczeniem i ograniczeniami. Nie oznacza samodzielnych uprawnień klinicznych każdego odbiorcy.
+
+W przypadku wyrobów objętych rozporządzeniem wykonawczym (UE) 2021/2226 należy odróżniać warunki udostępniania instrukcji elektronicznej, z uwzględnieniem zmian w 2025 r. [12], od potwierdzenia, że właściwa instrukcja jest dostępna i zrozumiała w konkretnym środowisku użytkowania. W dydaktyce nie wykonujemy oceny zgodności, nie wydajemy orzeczeń o dopuszczeniu wyrobu i nie kopiujemy instrukcji do innych zastosowań.
+
+### Warsztat: metryki dwóch fikcyjnych dokumentów
+
+Karta A zawiera nazwę ogólną urządzenia, karta B fragment nieustalonej wersji instrukcji dotyczącej innego modelu. Uczestnik sporządza rejestr: model i typ, przewidziane zastosowanie, data lub wersja instrukcji, przewidziany odbiorca, źródło potwierdzenia. Rozbieżności pozostają oznaczone do kompetentnego wyjaśnienia. Nie podłączamy części, nie uruchamiamy urządzeń, nie ustawiamy parametrów i nie testujemy sprzętu na osobach.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SR25 | Dwa różne modele mają podobną nazwę handlową. | Nie przenosić automatycznie instrukcji; zachować dokładną identyfikację. |
+| SR26 | Ulotkę sprzedażową przedstawiono jako potwierdzenie bieżącej obsługi wyrobu w dowolnym środowisku. | Sprawdzić metrykę, przewidziane zastosowanie i ograniczenia producenta. |
+| SR27 | Z instrukcji zniknęła informacja o przewidzianym użytkowniku. | Oznaczyć brak; nie utożsamiać dostępności instrukcji z kwalifikacją. |
+| SR28 | W modelowej dokumentacji istnieje starszy plik, ale nie wiadomo, której wersji urządzenia dotyczy. | Zachować niepewność i wskazać właściwe źródło do weryfikacji. |
+| SR29 | Elektroniczne udostępnienie instrukcji utożsamiono z faktyczną dostępnością dla odbiorcy. | Rozdzielić formę, dostęp i potwierdzony zakres. |
+| SR30 | W modelu osoba doświadcza ciężkiego nagłego pogorszenia, a dokumentacja sprzętu pozostaje niekompletna. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999, nie odraczać jej dla przeglądu dokumentów. |
+
+W 17 syntetycznych kartach 12 określa model, 11 wersję dokumentu, 8 oba pola. Oba: 8/17; co najmniej jedno: 15/17; żadnego: 2/17. To wyłącznie wskaźnik kompletności dokumentacji, nie potwierdzenie sprawności, zgodności lub bezpieczeństwa klinicznego. Oceniający sprawdza poprawność statusu informacji i właściwą rolę do wyjaśnienia. Dotychczasowy H5P pozostaje powiązany.
+
 ## 9. Piśmiennictwo
 
 1. European Resuscitation Council. Guidelines 2025, w tym Adult Advanced Life Support i First Aid. https://www.erc.edu/science-research/guidelines/guidelines-2025
@@ -143,5 +164,8 @@ Na stanowisku wykorzystujemy wyłącznie fikcyjne etykiety, karty i osie czasu. 
 
 9. URPL. [Zgłoś incydent medyczny](https://www.gov.pl/web/urpl/zgloszenie-incydentu-medycznego), PL, odczyt 28.12.2026.
 10. WHO. [Guidance for post-market surveillance and market surveillance of medical devices, including in vitro diagnostics](https://iris.who.int/bitstream/handle/10665/337551/9789240015319-eng.pdf), EN, część I, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+11. Parlament Europejski i Rada. [Rozporządzenie (UE) 2017/745, art. 2 pkt 12 i 14, tekst PL–EN](https://eur-lex.europa.eu/legal-content/PL-EN/TXT/?uri=CELEX%3A32017R0745); [tekst skonsolidowany z 19.07.2026, załącznik I pkt 23.1](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02017R0745-20260719#page=141), EN. Przed zastosowaniem sprawdzić aktualną wersję prawną.
+12. Komisja Europejska. [Rozporządzenie wykonawcze (UE) 2021/2226, tekst skonsolidowany z 16.07.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX%3A02021R2226-20250716), PL; odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Dostęp do źródeł: 24 i 28.12.2026. Nie przeprowadzono rzeczywistych ćwiczeń z urządzeniami ani walidacji klinicznej.
