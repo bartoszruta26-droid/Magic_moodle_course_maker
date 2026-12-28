@@ -165,6 +165,24 @@ Fikcyjna grupa ma 50 minut na zajęcia po długim dniu. Prowadzący planuje trzy
 
 Po dwa punkty za kartę i cztery za uzasadnienie planu. Oceniamy sposób organizacji przez dorosłego, nie wartość dziecka. Dotychczasowy H5P pozostaje powiązany; tabela stanowi dostępne uzupełnienie tekstowe.
 
+## 10. Pracownia H. Informacja i ochrona dziecka w środowisku cyfrowym
+
+Godność dziecka dotyczy także sposobu, w jaki udostępnia się wiedzę, kształtuje umiejętność krytycznego czytania i chroni prywatność. Konwencja o prawach dziecka, art. 13 i 17, ujmuje dostęp do informacji i możliwość wyrażania myśli w powiązaniu z właściwą ochroną. Wychowawca powinien odróżniać uczenie odpowiedzialności od żądania ujawniania prywatnych danych. W chrześcijańskiej perspektywie troska o osobę nie znika w kontakcie cyfrowym i nie zależy od umiejętności technicznych dziecka.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź i uzasadnienie |
+|---|---|---|
+| H1 | Ćwiczenie wymaga zdjęcia prywatnego pokoju ucznia. | Zaproponować neutralny przykład, bez publikacji zdjęcia. |
+| H2 | Uczeń nie ma stałego dostępu do internetu. | Zapewnić równoważny materiał offline, bez stygmatyzacji. |
+| H3 | Dziecko znajduje dwie sprzeczne informacje. | Pokazać sposób weryfikacji autora, daty i celu wypowiedzi. |
+| H4 | Grupa chce opublikować zrzut cudzej prywatnej rozmowy. | Zatrzymać rozpowszechnianie; uczyć poszanowania prywatności. |
+| H5 | Uczeń zadaje pytanie o treść, której nie rozumie. | Udzielić odpowiedzi odpowiedniej do wieku bez wyśmiewania. |
+| H6 | Dziecko zgłasza, że otrzymało niepokojącą wiadomość. | Zapewnić spokojne wsparcie i właściwą ścieżkę ochrony; nie obiecywać tajemnicy uniemożliwiającej pomoc. |
+
+### Audyt fikcyjnej lekcji
+
+Z pięciu kart edukacyjnych trzy można wykonać bez ujawniania danych, cztery mają odpowiednik tekstowy, a dwie spełniają oba warunki. Oznacza to 40% spełniających oba kryteria. Liczba kart spełniających przynajmniej jedno wynosi 3+4−2=5. Nie jest to dowód, że cała lekcja jest bezpieczna. Uczestnik powinien zaproponować konkretne zmiany w dwóch kartach niespełniających warunku prywatności, a następnie wskazać rozwiązanie dla osób niemogących korzystać z obrazu. Nie zbiera się rzeczywistych danych ani nie odgrywa sytuacji krzywdzenia dziecka. Ocenia się jakość projektu, nie wiarę lub wartość osoby.
+
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego. [Godność osoby ludzkiej, nr 1700](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one.html), EN.
@@ -184,5 +202,7 @@ Po dwa punkty za kartę i cztery za uzasadnienie planu. Oceniamy sposób organiz
 10. Franciszek. [Amoris laetitia, nr 275–278][10], PL.
 [9]: https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=9
 [10]: https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html
+
+11. ONZ/OHCHR. [Convention on the Rights of the Child, art. 13](https://www.ohchr.org/sites/default/files/crc.pdf#page=4) i [art. 17](https://www.ohchr.org/sites/default/files/crc.pdf#page=5), EN. Odsyłacze do oficjalnych źródeł, odczyt 28.12.2026.
 
 Odczytano 27–28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.
