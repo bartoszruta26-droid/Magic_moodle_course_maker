@@ -85,6 +85,27 @@ W fikcyjnym scenariuszu osoba szuka informacji o konsultacji medycznej i chce mi
 
 W 16 modelowych kartach 12 wskazuje preferowany sposób kontaktu, 10 właściwy podmiot, a osiem oba. Oba: 50%; co najmniej jedno: 14/16; żadnego: 2/16. Wskaźnik dotyczy kompletności kart, nie godności osób, prawnej poprawności świadczeń ani ich skuteczności. Uczestnik proponuje jedno przejrzyste zdanie wsparcia oraz wskazuje granicę odpowiedzialności. Dotychczasowy H5P pozostaje powiązany.
 
+## 7. Pracownia E. Ciągłość wsparcia rodziny po narodzeniu dziecka
+
+Jan Paweł II w *Evangelium vitae* 92–94 wiąże troskę o życie z codziennymi zadaniami rodziny i solidarnością społeczną. W perspektywie katolickiej przyjęcie dziecka nie kończy odpowiedzialności wspólnoty: rodzice i inni opiekunowie potrzebują rzeczywistego wsparcia także później. Ochrony życia nie ocenia się według liczby publicznych deklaracji, lecz uwzględniając godność człowieka i konkretne potrzeby. Odpowiedzialność rodziców nie wyklucza odpowiedzialności instytucji i innych osób za dostępne formy pomocy. Nie oznacza to przymusu korzystania z opieki duszpasterskiej.
+
+W odrębnym, publicznym ujęciu UNICEF [8] wskazuje, że dobro małego dziecka zależy także od warunków, w których opiekun może wypełniać swoją rolę. Wsparcie obejmuje zakres zdrowia, bezpieczeństwa, rozwoju i relacji. Katecheta nie udziela instrukcji opieki medycznej, lecz może pomóc odróżnić potrzebę informacji, bariery organizacyjne i dobrowolny kontakt ze specjalistą. Praca na kartach dotyczy dostępności pomocy, bez gromadzenia danych o rzeczywistych rodzinach.
+
+### Stacja E1. Oferta i potrzeba
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| Ż19 | W modelu dostępna pomoc kończy się tuż po narodzeniu. | Rozpoznać potrzebę ciągłości i sprawdzić, jakie działania rzeczywiście są dostępne. |
+| Ż20 | Opiekun zgłasza trudność organizacyjną w znalezieniu właściwego kontaktu. | Zaproponować informację i możliwość konsultacji, bez orzekania o zdrowiu. |
+| Ż21 | Wolontariusz obiecuje wizytę specjalisty bez potwierdzenia. | Oddzielić ofertę pomocy od potwierdzonego kontaktu. |
+| Ż22 | Rodzina wybiera pomoc społeczną, nie chce rozmowy religijnej. | Uszanować wybór, nie uzależniać pomocy od deklaracji. |
+| Ż23 | Wspólnota chwali jednorazową akcję, lecz nie analizuje późniejszych potrzeb. | Rozróżnić wsparcie doraźne i długofalowe. |
+| Ż24 | Uczestnika zachęca się do opisania osobistych przeżyć zamiast pracy na fikcyjnym materiale. | Zapewnić prawo do prywatności i równoważne zadanie. |
+
+### Stacja E2. Odpowiedzialność za możliwość pomocy
+
+W modelowych 20 kartach 14 opisuje potrzebę i 11 potwierdzoną dostępną pomoc; osiem zawiera oba pola. Oba: 40%; tylko potrzeba: 6; tylko pomoc: 3; żadne: 3. Procent nie mierzy godności, wartości rodziny ani zdrowia dziecka. Uczestnik przygotowuje neutralną informację wskazującą zatwierdzony kanał kontaktu, zakres własnych kompetencji i dobrowolność. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Katechizm Kościoła Katolickiego, 2270–2275](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.html), EN.
@@ -96,5 +117,7 @@ W 16 modelowych kartach 12 wskazuje preferowany sposób kontaktu, 10 właściwy 
 5. [ELI, ustawa o prawach pacjenta i RPP, Dz.U. 2024 poz. 581, art. 20–21](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, tekst jednolity z uwzględnieniem konieczności sprawdzenia późniejszych zmian.
 6. RPP. [Prawo pacjenta do godności i intymności](https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi), PL, 2026.
 7. RPP. [Pacjentki mają prawo do poszanowania intymności i godności](https://www.gov.pl/web/rpp/pacjentki-maja-prawo-do-poszanowania-intymnosci-i-godnosci), PL, 2026. Odczyt wszystkich 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+8. Jan Paweł II. [Evangelium vitae 92–94](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html), PL; UNICEF. [Support for parenting](https://www.unicef.org/support-parenting), EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów, bez przenoszenia zaleceń klinicznych.
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów. Recenzja i Moodle otwarte.
