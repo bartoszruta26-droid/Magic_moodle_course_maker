@@ -1081,6 +1081,23 @@ Dobra praktyka łączy rzetelność naukową z szacunkiem dla człowieka. Różn
 
 ---
 
+### 27.1. Pracownia: wsparcie językowe i krytyczna interpretacja badań
+
+ECCroN [16] wskazuje odpowiedzialność neuropsychologów i zatrudniających ich instytucji za organizację komunikacji dostosowanej do osoby. Dobrze przygotowany profesjonalny tłumacz odpowiedniego języka lub odmiany językowej może ograniczać bariery, lecz sam udział tłumacza nie gwarantuje porównywalności wszystkich wyników klinicznych. Należy zachować informację o warunkach oceny, zastosowanej wersji narzędzia i ograniczeniach, zamiast przepisywać wynik jako równoważny innemu badaniu.
+
+W australijskim badaniu randomizowanym MINDSET [37] uczestniczyło 126 tłumaczy. Głównym wynikiem była ogólna jakość komunikacji w zadaniach odnoszących się do oceny poznawczej w otępieniu. W analizie zgodnej z przydziałem grup średnia różnica wyniosła 2,10 punktu (95% CI od −0,43 do 4,62), czyli nie wykazano istotnej różnicy głównego wyniku. Analiza dodatkowa per-protocol, uwzględniająca w grupie interwencji osoby, które zrealizowały przynajmniej 70% szkolenia, wykazała różnicę 2,73 punktu (95% CI od 0,14 do 5,31). Wniosek drugiej analizy nie zastępuje wyniku pierwszej; selekcja po randomizacji może wpływać na porównanie. Praca dotyczyła jakości komunikacji tłumaczy, nie bezpośrednio potwierdzonej trafności rozpoznań pacjentów.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| MK1 | Zacytowano wyłącznie istotny statystycznie wynik dodatkowy. | Zachować wynik główny i obie metryki. |
+| MK2 | Przedział ufności obejmuje zero, a raport głosi pewną poprawę. | Odróżnić wartość punktową od niepewności. |
+| MK3 | Szkolenie uznano za dowód trafności każdej oceny poznawczej. | Zachować rzeczywisty konstrukt badania. |
+| MK4 | Nieudokumentowaną odmianę językową obu stron uznano za identyczną. | Oznaczyć brak wiedzy i zapewnić właściwą weryfikację. |
+| MK5 | Rekomendacje ECCroN potraktowano jako uprawnienie do samodzielnego przeprowadzenia testu. | Rozpoznać granice kompetencji i praw narzędzia. |
+| MK6 | W scenariuszu wystąpiły nagłe ciężkie objawy, brak tłumacza. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc 112/999; nie odraczać z powodu pełnej dokumentacji. |
+
+Na stacji rachunkowej uczestnik wskazuje, który przedział obejmuje zero i dlaczego analiz nie można utożsamiać. Nie ocenia poznawczo uczestników, nie zbiera danych o pochodzeniu, nie odtwarza testów ani procesów diagnostycznych. [H5P: cztery pola dowodu międzykulturowego](h5p/15_01_cztery_pola_dowodu_miedzykulturowego.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z merytorycznymi objaśnieniami. Wspólny abstrakcyjny schemat graficzny, opisy dla tematu; alternatywa tabela MK1–MK6. Pakiet content-only, renderowanie i import otwarte. Uzupełnienie do niezależnego przeglądu neurologicznego i neuropsychologicznego.
+
 ## 28. Bibliografia i źródła
 
 Poniższe źródła obejmują dokumenty Światowej Organizacji Zdrowia, publikacje naukowe, materiały organizacji zawodowych i akty prawne. Wykorzystano je do opracowania ram pojęciowych, komunikacji, oceny językowej, sprawiedliwości zdrowotnej i ograniczeń diagnostyki. Dostępność źródeł internetowych może się zmieniać.
@@ -1121,6 +1138,8 @@ Poniższe źródła obejmują dokumenty Światowej Organizacji Zdrowia, publikac
 34. World Health Organization. *Neurological disorders: public health challenges*. Geneva: WHO; 2006. Dostęp: [https://www.who.int/publications/i/item/9789241563369](https://www.who.int/publications/i/item/9789241563369).
 35. World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. Dostęp: [https://icd.who.int/](https://icd.who.int/).
 36. U.S. Department of Health and Human Services. *National CLAS Standards – Communication and Language Assistance*. Materiały informacyjne. Dostęp: [https://thinkculturalhealth.hhs.gov/clas/standards](https://thinkculturalhealth.hhs.gov/clas/standards).
+
+37. Brijnath B i wsp. Interpreter Communication Quality in Cognitive Assessments for Dementia: The MINDSET Randomized Clinical Trial. JAMA Netw Open. 2025;8(2):e2458069. doi:10.1001/jamanetworkopen.2024.58069. [PubMed](https://pubmed.ncbi.nlm.nih.gov/39937478/), EN, abstrakt; [ECCroN](https://pubmed.ncbi.nlm.nih.gov/38588670/), EN, ponowny odczyt 28.12.2026. Odsyłacze bez reprodukcji formularzy lub testów.
 
 ### Materiały edukacyjne uzupełniające
 
