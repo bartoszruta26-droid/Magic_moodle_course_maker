@@ -123,6 +123,25 @@ Fikcyjna organizacja otrzymuje niejednoznaczną informację o prawie do korzysta
 
 Zapisz jedno sprawdzalne pytanie do każdej wskazanej dziedziny. Uzupełnij wybraną kartę o źródło i warunek dalszej decyzji. Nie odgrywamy sakramentów ani nie wymagamy osobistych deklaracji. Oceniamy spójność argumentacji i poszanowanie osoby, nie cudze sumienie. Dotychczasowy H5P pozostaje powiązany, PDF i konfiguracja ocen bez zmian.
 
+## 9. Pracownia V. Sprawiedliwość wymienna, obietnica i naprawienie szkody
+
+KKK 2409–2412 omawia moralne znaczenie uczciwego gospodarowania, respektowania słusznych zobowiązań oraz naprawy niesprawiedliwości. W perspektywie katolickiej sprawiedliwość w wymianie dotyczy wzajemnych praw osób i instytucji. Nie można jej zastąpić dobrowolną dobroczynnością na rzecz kogoś innego, jeżeli pozostaje niezaspokojone zobowiązanie wobec poszkodowanego. Normę moralną odróżniamy od prawnego ustalenia wysokości szkody, podstawy odpowiedzialności oraz sposobu dochodzenia roszczenia. Te ostatnie wymagają właściwych procedur i kompetencji. W ćwiczeniu nie wykonujemy przelewów, nie kontaktujemy się z rzeczywistymi podmiotami i nie określamy cudzej winy.
+
+### Stacja M. Uczciwa naprawa w modelu
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PN29 | Dwie pożyczone książki omyłkowo uznano za darowiznę. | Sprawdzić warunki przekazania i uzgodnić zwrot, nie przypisywać sobie własności. |
+| PN30 | Wykonawca obiecał usługę, ale warunki się zmieniły. | Wyjaśnić sytuację i uczciwie uzgodnić możliwe rozwiązanie, bez fałszywych deklaracji. |
+| PN31 | Organizacja przekazała dar na inny cel, choć istnieje nieuregulowane zobowiązanie. | Rozdzielić dobroczynność od tego, co należne konkretnej osobie. |
+| PN32 | Ujawnienie błędu w rozliczeniu zastąpiono przeprosinami bez korekty. | Rozpoznać potrzebę rzetelnej naprawy zapisu i uzgodnienia dalszego działania. |
+| PN33 | Wykryto różnicę w dwóch dokumentach, ale nie wiadomo, która wersja obowiązuje. | Zachować źródła, sprawdzić podstawę; nie orzekać o nieuczciwości. |
+| PN34 | Prowadzący proponuje wyrównanie szkody przez publiczne poniżenie osoby. | Odrzucić przymus i zachować godność; szukać odpowiedniej, uczciwej procedury. |
+
+### Stacja N. Rachunek modelowego rozliczenia
+
+Fikcyjna karta przedstawia uzgodnioną kwotę 160 jednostek i udokumentowane rozliczenie 125; różnica wynosi 35. Drugi zapis przedstawia dodatkowy koszt bez potwierdzenia, dlatego nie doliczamy go pod pozorem pewności. Uczestnik wskazuje fakt, nieustaloną informację, możliwy sposób jej wyjaśnienia i właściwego odbiorcę decyzji. Oceniana jest poprawność rachunku, uzasadnienie oraz szacunek dla osoby, a nie osobista moralność. H5P pozostaje powiązany; wcześniejszy PDF nie jest aktualizowany.
+
 ## Źródła
 
 [Katechizm Kościoła Katolickiego, 1954–1960 – prawo naturalne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html)
@@ -138,5 +157,7 @@ Zapisz jedno sprawdzalne pytanie do każdej wskazanej dziedziny. Uzupełnij wybr
 [KKK 1806–1807 – cnoty ludzkie](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN; [Franciszek, katecheza o sprawiedliwości, 3.04.2024](https://www.vatican.va/content/francesco/en/audiences/2024/documents/20240403-udienza-generale.html), EN. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 [KKK 1778 – sąd sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html) i [KKK 1786–1789 – wybór zgodny z sumieniem](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html), EN; [wersja włoska](https://www.vatican.va/archive/catechism_it/p3s1c1a6_it.htm), IT, odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+[KKK 2409–2412 – poszanowanie osób i ich dóbr](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/ii_respect_for_persons_and_their_goods.html), EN; [wersja hiszpańska](https://press.vatican.va/archive/catechism_sp/p3s2c2a7_sp.html), ES, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Pierwotne źródła sprawdzono 24 i 28.12.2026. Materiał autorski, niezależna recenzja i próba importu Moodle pozostają otwarte.
