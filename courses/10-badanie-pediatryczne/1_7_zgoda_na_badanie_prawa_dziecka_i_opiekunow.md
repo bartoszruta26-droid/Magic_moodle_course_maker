@@ -79,6 +79,23 @@ W fikcyjnym formularzu rozróżnij osobę towarzyszącą, oznaczenie potwierdzon
 
 W 15 syntetycznych formularzach 12 wskazuje rolę, 10 zakres czynności, osiem oba pola. Oba: 8/15; co najmniej jedno: 14/15; żadnego: 1/15. To audyt kart edukacyjnych, nie ocena legalności świadczeń. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Nie tworzymy prawdziwych zgód, nie kontaktujemy się z dziećmi, rodzicami ani placówkami. Dotychczasowy H5P pozostaje powiązany.
 
+## 1.7.6. Pracownia IV. Forma zgody, zakres informacji i zapis decyzji
+
+W ustawie o prawach pacjenta i Rzeczniku Praw Pacjenta, w tekście jednolitym Dz.U. 2024 poz. 581, art. 17 ust. 4 odnosi się do zgody i sprzeciwu wyrażanych ustnie lub zachowaniem, które jednoznacznie ujawnia wolę. Art. 18 ust. 1 dotyczy pisemnej formy zgody w przypadku operacji i metod leczenia albo diagnostyki o podwyższonym ryzyku. W ust. 1a ustawodawca określił formę dokumentową dla zgody wyrażanej poprzez Internetowe Konto Pacjenta lub z użyciem podpisu osobistego w tym szczególnym kontekście. Ust. 2 dotyczy prawa do informacji poprzedzającej decyzję, ust. 3 odnosi się do odpowiedniego stosowania art. 17 ust. 2–4 [8]. Nie oznacza to, że każdy elektroniczny plik czy zaznaczenie pola dowodzą skuteczności prawnej zgody. RPP w objaśnieniu z 2026 r. [9] rozróżnia formę pisemną od innych sposobów wyrażania zgody i podkreśla warunek zrozumiałej informacji. Przed zastosowaniem prawa w realnych okolicznościach należy potwierdzić aktualne zmiany i przepisy szczególne.
+
+Na stanowisku warsztatowym uczestnik otrzymuje fikcyjne streszczenia formularzy bez danych osobowych, pól podpisu ani możliwości podpisania. Ustala trzy odrębne pola: jaka czynność została opisana, w jaki sposób odnotowano decyzję, czy zapis zawiera informację o jej poprzedzającym wyjaśnieniu. Jeżeli w materiale brakuje jednego z pól, nie wnioskuje o legalności świadczenia. Formę wymaganą w konkretnej sytuacji i kompetencje osób określa właściwy personel po sprawdzeniu podstawy prawnej.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ZD19 | Podpisany dokument dotyczy innej planowanej czynności. | Oddzielić formę od zakresu; zgłosić rozbieżność. |
+| ZD20 | W fikcyjnym modelu podwyższone ryzyko, jest jedynie wpis „zgoda ustna”. | Rozpoznać konieczność weryfikacji wymaganej formy przez właściwy zespół. |
+| ZD21 | Karta wspomina o IKP, ale nie odnotowano zakresu decyzji. | Nie utożsamiać kanału elektronicznego z kompletnym zapisem. |
+| ZD22 | Opis zawiera podpis dorosłego, brak ustalonej roli prawnej. | Oznaczyć brak; nie wnioskować o reprezentacji. |
+| ZD23 | Zapis „formularz przekazany” potraktowano jako potwierdzone udzielenie wyjaśnienia. | Rozróżnić przekazanie dokumentu, informację i decyzję. |
+| ZD24 | Fikcyjna karta opisuje nagłe zagrożenie życia przy niepełnych zapisach. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999, nie odraczać dla kompletowania danych. |
+
+W 20 syntetycznych formularzach 15 zawiera metrykę zakresu, 13 sposób zapisu, 11 oba. Co najmniej jedno: 17/20 = 85%; oba: 55%; żadnego: 3/20. To miernik kompletności pól, nie ocena legalności decyzji. Po dwa punkty za każdą kartę i cztery za obliczenia oraz wskazanie ograniczeń. Nie tworzymy dokumentu zgody ani nie przetwarzamy realnych danych dziecka. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html), art. 9, 16–18, PL. Przed zastosowaniem sprawdzić aktualne zmiany.
@@ -90,5 +107,8 @@ W 15 syntetycznych formularzach 12 wskazuje rolę, 10 zakres czynności, osiem o
 
 6. [Tekst ujednolicony ustawy o prawach pacjenta, art. 17 ust. 2–3](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240000581/U/D20240581Lj.pdf#page=9), ISAP Sejm, PL. Przed zastosowaniem sprawdzić aktualny stan prawny.
 7. RPP. [Dziecko u lekarza. Kim jest opiekun faktyczny?](https://www.gov.pl/web/rpp/dziecko-u-lekarza-kim-jest-opiekun-faktyczny), PL, odczyt 28.12.2026, odsyłacz do objaśnienia, nie zastępuje indywidualnej oceny prawnej.
+
+8. [ELI, Dz.U. 2024 poz. 581, art. 17 ust. 4 i art. 18 ust. 1–3](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, odczyt 28.12.2026; tekst jednolity wymaga uwzględnienia późniejszych zmian.
+9. RPP. [Rola świadomej zgody i informacji medycznej](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta), PL, 2026; odczyt 28.12.2026, odsyłacz bez reprodukcji.
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i pilotaż otwarte.

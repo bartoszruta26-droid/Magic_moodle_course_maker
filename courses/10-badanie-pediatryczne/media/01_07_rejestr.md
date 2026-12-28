@@ -6,3 +6,5 @@
 - [ONZ, Konwencja o prawach dziecka art. 12](https://www.ohchr.org/sites/default/files/crc.pdf#page=4) i [Rada Europy, poradnik 2024](https://www.coe.int/en/web/human-rights-and-biomedicine/-/new-council-of-europe-guide-to-children-s-participation-in-decisions-about-their-health-released-1), EN, stacja 1.7.4, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 - [ISAP, art. 17 ust. 2–3](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240000581/U/D20240581Lj.pdf#page=9) i [RPP, opiekun faktyczny](https://www.gov.pl/web/rpp/dziecko-u-lekarza-kim-jest-opiekun-faktyczny), PL; pracownia 1.7.5, zakres roli i czynności, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+- [ELI, art. 17 ust. 4 i art. 18](https://eli.gov.pl/api/acts/DU/2024/581/text.html) i [RPP, świadoma zgoda i informacja](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta), PL; 1.7.6, forma i zakres dokumentacji. Odczyt 28.12.2026. Odsyłacze bez reprodukcji.
