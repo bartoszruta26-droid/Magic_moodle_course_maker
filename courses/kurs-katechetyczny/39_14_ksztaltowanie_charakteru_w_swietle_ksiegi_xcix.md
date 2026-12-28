@@ -69,6 +69,30 @@ W oficjalnym nauczaniu katolickim KKK 1750–1754 rozpatruje przedmiot wybranego
 
 **Ocena dydaktyczna:** za każdą kartę wskaż fakt oraz jedno ograniczenie wiedzy. Nie przeprowadzamy publicznego rachunku sumienia, nie oceniamy wiary ani osobistej odpowiedzialności uczestników. Powiązany H5P pozostaje materiałem do powtórki.
 
+## 5. Pracownia D. Dobrowolny nawyk, nie test lojalności
+
+W Tytule XIII autorskiej Księgi XCIX postanowienia 868–870 wskazują konkretne możliwości rozwijania dobra: wdzięczność, życzliwość, odpowiedzialne gospodarowanie, roztropną miarę wysiłku i odpoczynku oraz szacunek dla granic. Postanowienia 871–873 przenoszą tę perspektywę na wychowanie i formację wspólnoty, odrzucając zawstydzanie i kontrolowanie naturalnych potrzeb pod pozorem oceny moralnej. To propozycje dydaktyczne zawarte w projekcie autora, a nie obowiązujące przepisy prawa kanonicznego Kościoła katolickiego.
+
+Katechizm Kościoła Katolickiego, nr 1810, opisuje rozwój cnót przez wychowanie i świadome, wytrwałe działanie, odnosząc ten proces również do łaski Bożej. Papież Franciszek w *Amoris laetitia* 264–267 omawia wychowanie moralne jako rozwijanie rozumienia dobra, nawyków oraz wolności. Wspólny motyw pozwala zaprojektować ćwiczenie, które nie polega na ocenianiu osób według liczby wykonanych zadań. Nie wywodzimy z podobieństwa treści jakiejkolwiek równoważności obu dokumentów.
+
+### Stacja D1. Projekt karty dobrowolnej praktyki
+
+Uczestnik wybiera jeden z fikcyjnych scenariuszy, nie opisuje własnego życia prywatnego. Wypełnia cztery pola: dobro, konkretny możliwy czyn, granica wolności drugiej osoby, warunek przeglądu. Wspólnota edukacyjna może proponować działania, ale nie może wymagać publicznego dokumentowania intymności, prywatnego budżetu, jedzenia, praktyk religijnych ani rezygnacji z odpoczynku. W modelu, w którym zmieniły się okoliczności, dopuszczamy odpowiednią zmianę planu. Jeśli pojawia się rzeczywista krzywda, ochronę i właściwą pomoc stawia się przed ćwiczeniem lub rozmową formacyjną.
+
+| Karta | Modelowy scenariusz | Możliwy krok i jego granica |
+|---|---|---|
+| CH13 | Dwie osoby ukończyły wspólną fikcyjną pracę, jedna zapomniała wspomnieć o wkładzie drugiej. | Uzupełnić przypisanie zasług; nie uzależniać godności od wyniku pracy. |
+| CH14 | Uczestnika zachęca się, by dla dobra grupy oddał czas przeznaczony wcześniej na ważny odpoczynek. | Uzgodnić realną możliwość udziału i prawo do odmowy. |
+| CH15 | Fikcyjna grupa planuje niewielki wspólny wydatek. | Rozważyć przejrzyste uzgodnienie wydatku, bez żądania prywatnych danych finansowych. |
+| CH16 | Dziecku publicznie wypomina się zwykłe preferencje dotyczące jedzenia. | Zrezygnować z zawstydzania i odróżnić potrzebę od konkretnego zachowania. |
+| CH17 | Współpracownik osiągnął sukces, druga osoba czuje rozczarowanie. | Nazwać uznanie dla pracy bez wymuszania emocji lub porównywania wartości ludzi. |
+| CH18 | Prowadzący uzależnia ocenę od publicznego opisania osobistych praktyk. | Zastąpić wymóg analizą neutralnego przykładu; respektować prywatność. |
+| CH19 | Fikcyjny plan zakłada wspólne zadanie mimo niezgody jednej osoby na kontakt. | Uszanować granicę; nie uznawać udziału w ćwiczeniu za dowód pojednania. |
+
+### Stacja D2. Przegląd planu
+
+W modelowym harmonogramie zaplanowano cztery dobrowolne czynności, trzy wykonano, jedną odłożono po zmianie okoliczności. Uczestnik odróżnia status organizacyjny od osądu sumienia. Zapis 3/4 = 75% opisuje liczbę zakończonych czynności, nie poziom cnoty, wartość osoby ani jej relację z Bogiem. Prowadzący ocenia jedynie rozumienie źródła, proporcjonalność i jasny opis granic. Nie przyznajemy punktów za deklaracje wiary, nie odgrywamy sakramentów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Objawienie. [Księga XCIX, preambuła i postanowienia 975–978](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorski, odczyt 28.12.2026.
@@ -77,5 +101,8 @@ W oficjalnym nauczaniu katolickim KKK 1750–1754 rozpatruje przedmiot wybranego
 
 4. Objawienie. [Księga XCIX, Tytuł I, postanowienia 780–784](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorski, odczyt 28.12.2026.
 5. KKK. [1750–1754](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html), [1735](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html), [1767–1768](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_5/ii_passions_and_moral_life.index.html), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+6. Objawienie. [Księga XCIX, Tytuł XIII, postanowienia 868–873](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorski, odczyt 28.12.2026.
+7. Franciszek. [Amoris laetitia 264–267](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 19.03.2016; KKK 1810, źródło [2]. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Cel rozbudowy 2500–3500 słów. Teksty źródłowe odczytano 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
