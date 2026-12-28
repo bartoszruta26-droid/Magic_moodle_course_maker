@@ -57,10 +57,31 @@ Modelowy przegląd przeprowadzono 10 lutego, z instrukcji producenta wynika okre
 
 [H5P — cztery pola ochrony przeciwpożarowej](01_02_05_cztery_pola_ochrony_ppoz.h5p): klikalna plansza, cztery etapy, GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabele. Pakiet content-only, renderowanie i import otwarte.
 
+## 6. Pracownia C. Dostępność dróg ewakuacyjnych i wyposażenia
+
+Rozporządzenie MSWiA [2] w §4 ust. 1 pkt 11 i 16 zakazuje m.in. składowania materiałów palnych w przestrzeni komunikacyjnej pełniącej funkcję drogi ewakuacji lub ograniczania wymaganych wymiarów tej drogi. Pkt 14 odnosi się do zabezpieczania drzwi ewakuacyjnych w sposób uniemożliwiający ich natychmiastowe użycie, pkt 15 do nieprawidłowego blokowania samoczynnego zamykania drzwi przeciwpożarowych. W pkt 18 lit. a wymieniono również zakaz ograniczania dostępu do gaśnic i urządzeń przeciwpożarowych. Każdy z tych obowiązków dotyczy odrębnego aspektu bezpieczeństwa. Sam widoczny znak wyjścia nie potwierdza dostępności całej drogi ani gotowości wyposażenia.
+
+### Stacja C1. Odczyt fikcyjnej karty pomieszczenia
+
+W pracowni otrzymujemy trzy opisy: korytarz z nieustalonym przeznaczeniem, plan z zaznaczoną drogą ewakuacyjną oraz wykaz wyposażenia przeciwpożarowego. Karta powinna umożliwić wskazanie miejsca, informacji o potencjalnej przeszkodzie, źródła i odpowiedzialnej osoby. Nie dokonujemy rzeczywistych pomiarów, nie sprawdzamy fizycznie drzwi, nie dotykamy urządzeń i nie zmieniamy organizacji obiektu. Nie obliczamy prawnie wymaganej szerokości dróg bez danych i kwalifikacji. Jeśli plan gabinetu różni się od planu całego budynku, należy odróżnić ich zakres, a wątpliwość przekazać właściwej osobie.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PP7 | W fikcyjnym opisie drogi ewakuacyjnej wymieniono przechowywanie kartonowych opakowań. | Rozpoznać zakres §4 ust. 1 pkt 11 i przekazać do właściwej oceny. |
+| PP8 | W modelu wyposażenie utrudnia dostęp do wyjścia. | Oznaczyć przeszkodę; nie deklarować zgodności bez weryfikacji. |
+| PP9 | W raporcie drzwi ewakuacyjne nazwano dostępnymi wyłącznie dlatego, że są oznaczone. | Zachować odrębność oznaczenia i możliwości użycia. |
+| PP10 | Model opisuje unieruchomienie drzwi przeciwpożarowych. | Rozpoznać odrębny zakaz §4 ust. 1 pkt 15, przekazać informację odpowiedzialnym osobom. |
+| PP11 | W karcie położenia gaśnicy pominięto możliwość dostępu. | Wskazać potrzebę właściwej weryfikacji, nie podejmować prób działania. |
+| PP12 | W fikcyjnym scenariuszu następuje rzeczywiste zagrożenie ludzi. | Natychmiast ostrzec osoby zagrożone i wezwać 112, nie opóźniać pomocy dla sporządzania dokumentu. |
+
+### Stacja C2. Plan i odpowiedzialność
+
+Zgodnie z §6 ust. 1 pkt 5–9 instrukcja, gdy jest wymagana, obejmuje m.in. organizację ewakuacji, sposób zapoznania użytkowników, ich zadania, odpowiednie plany i wskazanie opracowujących dokument. Uczestnik porównuje fikcyjne metryki dwóch wersji. W 16 modelowych kartach 12 wskazuje wersję planu, dziewięć określa odpowiedzialność, siedem oba pola. Oba: 43,75%; co najmniej jedno: 14/16; żadnego: 2/16. To kontrola dokumentacji, nie stwierdzenie zgodności budynku. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Nie opracowujemy planu ewakuacji rzeczywistego obiektu. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o ochronie przeciwpożarowej, Dz.U. 2025 poz. 188, art. 3–4](https://eli.gov.pl/eli/DU/2025/188/ogl/pol), z późn. zm., w tym Dz.U. 2026 poz. 815.
-2. [Rozporządzenie, Dz.U. 2023 poz. 822, §3 i §6](https://eli.gov.pl/api/acts/DU/2023/822/text.html), tekst jednolity z późniejszymi zmianami.
+2. [Rozporządzenie, Dz.U. 2023 poz. 822, §3, §4 ust. 1 i §6](https://eli.gov.pl/api/acts/DU/2023/822/text.html), tekst jednolity z późniejszymi zmianami.
 3. [Dz.U. 2024 poz. 1716](https://eli.gov.pl/eli/DU/2024/1716/ogl/pol).
 4. [Dz.U. 2026 poz. 1276](https://eli.gov.pl/eli/DU/2026/1276/ogl/pol), zmiana obowiązuje od 30.09.2026.
 5. KG PSP. [Pożary](https://www.gov.pl/web/kgpsp/pozary), PL, oraz [Bezpieczna ewakuacja](https://www.gov.pl/web/kgpsp/bezpieczna-ewakuacja), PL; materiały i filmy wyłącznie jako odsyłacze.
