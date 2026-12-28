@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="t d">
+<title id="t">Pamięć więzi, szacunek dla każdej osoby</title>
+<desc id="d">Dwie karty Iga i Lila mają odmienne zapisy o wkładzie i pamięci, ale wspólne D oznacza równą godność. Cztery pola D W P G pozwalają opisać fakty i granice bez przypisywania statusu.</desc>
+<rect width="1000" height="580" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#173047" font-size="21">
+<text x="35" y="46" font-weight="bold" font-size="28">Pamięć i godność — cztery pola opisu</text>
+<rect x="35" y="72" width="930" height="92" rx="12" fill="#dbeafe"/>
+<text x="55" y="105" font-weight="bold">D. Równa godność każdej osoby</text>
+<text x="55" y="138">Iga i Lila — niezależnie od historii, nazwiska i wkładu.</text>
+<rect x="35" y="181" width="450" height="165" rx="12" fill="#fef3c7"/>
+<text x="55" y="215" font-weight="bold">W. Wkład</text>
+<text x="55" y="254">Iga: pomoc w katalogu.</text>
+<text x="55" y="290">Lila: wkład nieustalony.</text>
+<text x="55" y="324" font-size="17">Uznanie działania, nie ranking człowieka.</text>
+<rect x="515" y="181" width="450" height="165" rx="12" fill="#dcfce7"/>
+<text x="535" y="215" font-weight="bold">P. Pamięć</text>
+<text x="535" y="254">Iga: istnieje wpis.</text>
+<text x="535" y="290">Lila: brak historii w karcie.</text>
+<text x="535" y="324" font-size="17">Brak wpisu nie jest brakiem godności.</text>
+<rect x="35" y="363" width="930" height="137" rx="12" fill="#ede9fe"/>
+<text x="55" y="400" font-weight="bold">G. Granica wnioskowania</text>
+<text x="55" y="435">Nie wnioskuj o statusie, zasługach duchowych czy prawach.</text>
+<text x="55" y="470">Zachowaj różnice opisu i dobrowolność udziału.</text>
+<text x="35" y="545" font-size="18">KKK 1700 i 2203: fundament; D–W–P–G: autorski model dydaktyczny.</text>
+</g>
+</svg>
