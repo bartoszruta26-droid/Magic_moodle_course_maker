@@ -1,5 +1,7 @@
 # 6.8. Godność człowieka jako fundament praw
 
+[Pracownia uzupełniająca 6.8 i H5P](6_08_godnosc_czlowieka_jako_fundament_praw.md)
+
 Kurs katechetyczny. Materiał praktyczny do recenzji teologa, specjalisty katolickiej nauki społecznej i prawnika. Ćwiczenia dotyczą fikcyjnych sytuacji i analizy źródeł, nie rozstrzygania rzeczywistych sporów prawnych. Nie zastępują indywidualnej porady prawnej.
 
 ## 1. Cele kształcenia

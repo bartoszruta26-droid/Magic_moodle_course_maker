@@ -1,8 +1,8 @@
 # 6.8. Godność człowieka jako fundament praw
 
-[Spis treści](course.md) · [H5P: cztery pola godności i praw](h5p/06_08_cztery_pola_godnosci_i_praw.h5p)
+[Spis treści](course.md) · [Podstawowe opracowanie 6.8](06_08_godnosc_czlowieka_jako_fundament_praw.md) · [H5P: cztery pola godności i praw](h5p/06_08_cztery_pola_godnosci_i_praw.h5p)
 
-> Materiał edukacyjny do niezależnego przeglądu teologicznego, pedagogicznego i prawnego. Rozpatrujemy fikcyjne sytuacje, bez oceniania sumienia, deklarowania przekonań i wydawania orzeczeń prawnych.
+> Pracownia uzupełniająca do zachowanego podstawowego opracowania 6.8. Materiał edukacyjny do niezależnego przeglądu teologicznego, pedagogicznego i prawnego. Rozpatrujemy fikcyjne sytuacje, bez oceniania sumienia, deklarowania przekonań i wydawania orzeczeń prawnych.
 
 ## 1. Osoba i jej niezbywalna wartość
 
@@ -43,10 +43,29 @@ W 12 umownych kartach dziewięć ma wskazane źródło, osiem określa zakres no
 
 [H5P: cztery pola godności i praw](h5p/06_08_cztery_pola_godnosci_i_praw.h5p): klikalna plansza, cztery wybierane obrazy, autorski GIF 3,2 s i trzy zadania z wyjaśnieniami. Alternatywa: tabela. Bezstratnie skompresowane PNG; pakiet content-only, render i Moodle otwarte.
 
+## 4. Pracownia C. Dostępność jako konkretny wymiar szacunku
+
+*Dignitas infinita* nr 31 omawia społeczne uwarunkowania rzeczywistego korzystania z wolności, a w szczególności niebezpieczeństwo podporządkowania wartości człowieka kryteriom skuteczności i możliwości ekonomicznych. W odrębnym porządku prawnym art. 9 Konwencji o prawach osób niepełnosprawnych (Dz.U. 2012 poz. 1169) dotyczy dostępności, między innymi przestrzeni, transportu, informacji i komunikacji, jako warunku uczestnictwa na zasadzie równości. Artykuł 4 ust. 3 zwraca uwagę na aktywne włączanie osób z niepełnosprawnościami w sprawy ich dotyczące. Zestawienie ma charakter katechetyczno-edukacyjny; nie zastępuje ustalenia aktualnych obowiązków konkretnej instytucji.
+
+Fikcyjna grupa przygotowuje materiały katechetyczne w formie skanu bez tekstowej alternatywy. Uczestnik wskazuje barierę, proponuje równoważny sposób odczytu i określa, jak zapytać osobę o preferencje bez żądania ujawnienia prywatnej historii. Nie zakłada się, że wszyscy potrzebują tego samego rozwiązania.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| GD7 | Jedyny materiał ma postać obrazu bez tekstu. | Zaproponować czytelną alternatywę i sprawdzić jej dostępność. |
+| GD8 | Organizator ustala formę pomocy bez pytania zainteresowanej osoby. | Uwzględnić jej preferencje i prawo do współudziału. |
+| GD9 | Trudność dostępu nazwana została brakiem chęci uczestnictwa. | Odróżnić barierę od decyzji osoby. |
+| GD10 | Ułatwienie dostępu uznano za nadanie osobie większej wartości. | Rozróżnić równą godność i faktyczne warunki uczestniczenia. |
+| GD11 | Dokument kościelny nazwano pełnym wykazem ustawowych wymogów technicznych. | Sprawdzić status źródła i właściwe regulacje. |
+| GD12 | Uczestnik nie chce ujawniać prywatnych okoliczności. | Uszanować decyzję, pracować na fikcyjnej karcie. |
+
+W dwunastu modelowych propozycjach dziewięć określa barierę, osiem podaje dostępny wariant, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To audyt kompletności projektu, nie ocena godności albo orzeczenie o zgodności prawnej. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Dykasteria Nauki Wiary. [Dignitas infinita 7–8](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), 2024, PL.
 2. ONZ. [Powszechna Deklaracja Praw Człowieka, art. 1](https://www.un.org/about-us/universal-declaration-of-human-rights), EN.
 3. [Konstytucja RP, rozdział II, art. 30](https://www.sejm.gov.pl/prawo/konst/Polski/2.htm), PL.
+
+4. [Dignitas infinita, nr 31](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL; oraz [Konwencja o prawach osób niepełnosprawnych, art. 4 ust. 3 i art. 9](https://eli.gov.pl/api/acts/DU/2012/1169/text.html), PL, odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów. Niezależna recenzja i test/import Moodle otwarte.
