@@ -123,6 +123,23 @@ W modelowym raporcie A znajduje się subiektywna informacja o trudności wykonyw
 
 **Rachunek kontroli:** w 15 fikcyjnych rekordach 12 określa nazwę narzędzia, 10 okres odniesienia, 8 oba pola. Oba: 8/15; co najmniej jedno: 14/15; żadnego: 1/15. To miara kompletności kart, nie wynik SPADI, DASH lub miara aktywności RZS. Oceniający sprawdza poprawne rozróżnienie konstruktów i metryk. Nie badamy osób, nie stosujemy formularzy klinicznych i nie ustalamy rozpoznania. Dotychczasowy H5P pozostaje powiązany.
 
+## 10. Stacja G. Zmiana wyniku, błąd pomiaru i znaczenie dla osoby
+
+Badanie *The Responsiveness and Interpretability of the Shoulder Pain and Disability Index* (2017) obejmowało 356 osób w punkcie początkowym; po 26 tygodniach kwestionariusz zwróciło 237 (67% po zaokrągleniu). Autorzy oszacowali najmniejszą wykrywalną zmianę SDC na 19,7 punktu, a najmniejszą ważną zmianę MIC na 20 punktów w badanym kontekście [9]. Nie należy przenosić tych liczb bezpośrednio na inną populację, inną wersję narzędzia lub czas pomiaru. Podręcznik metodologii COSMIN [10] odróżnia błąd pomiarowy od znaczenia klinicznego: możliwość odróżnienia różnicy od niepewności pomiaru nie przesądza, czy jest ona istotna dla osoby. Z kolei osiągnięcie progu ważności ustalonego w jednym badaniu nie usuwa automatycznie niepewności. Nie tworzymy własnej wersji SPADI ani nie wykorzystujemy oryginalnych pozycji w kursie.
+
+W fikcyjnych danych ćwiczeniowych nie ma rzeczywistych wyników pacjentów. Uczestnik odróżnia zmianę punktową od zmiany względnej, ocenia poprawność arytmetyczną i oznacza brak podstaw do klinicznego wniosku. Zwraca uwagę, że brak odpowiedzi po pewnym czasie może wpływać na reprezentatywność wyników grupowych, ale bez dalszych informacji nie znamy przyczyn braków.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| BK31 | W raporcie różnica 10 punktów nazwana 10-procentową zmianą względem początku 40. | Różnica 10 pkt; zmiana względna 10/40 = 25%, nie są równoważne. |
+| BK32 | Autor uznał SDC za dowód znaczenia dla osoby. | Odróżnić wykrywalność od ważności zmiany. |
+| BK33 | Próg oszacowany po 26 tygodniach przeniesiono na krótką obserwację bez weryfikacji. | Zachować kontekst badania i metrykę pomiaru. |
+| BK34 | Brak odpowiedzi 119 uczestników uznano za potwierdzone niepowodzenie terapii. | Rozróżnić brak danych od wyniku ujemnego. |
+| BK35 | Dwie wersje kwestionariusza porównano bez informacji o ich zgodności. | Wskazać ograniczenie i potrzebę właściwej walidacji. |
+| BK36 | Średnią zmianę całej grupy uznano za spodziewaną zmianę każdej osoby. | Rozdzielić miarę grupową od indywidualnej. |
+
+**Rachunek kontroli:** 237/356 = 66,57% (66,6%); 119/356 = 33,43% (33,4%). W hipotetycznej skali niezwiązanej z instrumentem klinicznym wynik 50→35 oznacza różnicę −15 pkt i względną −30% w stosunku do wartości początkowej. To dwie metryki tego samego obliczenia, nie potwierdzenie poprawy zdrowia. Po dwa punkty za kartę i cztery za obliczenia wraz z ograniczeniami. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ACR. [Appropriateness Criteria: Chronic Shoulder Pain](https://acsearch.acr.org/docs/3101482/narrative/), EN.
@@ -137,5 +154,8 @@ W modelowym raporcie A znajduje się subiektywna informacja o trudności wykonyw
 
 7. [Development of a shoulder pain and disability index](https://pubmed.ncbi.nlm.nih.gov/11188601/), Arthritis Care Res. 1991;4(4):143–149, EN, PMID 11188601.
 8. [Disability of the Arm, Shoulder and Hand questionnaire in Swedish patients with rheumatoid arthritis: A validity study](https://pubmed.ncbi.nlm.nih.gov/22124512/), EN, PMID 22124512. Odczyt obu 28.12.2026; odsyłacze bez reprodukcji kwestionariuszy.
+
+9. [The Responsiveness and Interpretability of the Shoulder Pain and Disability Index](https://pubmed.ncbi.nlm.nih.gov/28158958/). J Orthop Sports Phys Ther. 2017;47(4):278–286. doi:10.2519/jospt.2017.7079, EN.
+10. [COSMIN manual for systematic reviews of PROMs, wersja 1.0, s. 57](https://www.cosmin.nl/wp-content/uploads/COSMIN-syst-review-for-PROMs-manual_version-1_feb-2018.pdf#page=57), EN; odczyt 28.12.2026, odsyłacze bez reprodukcji formularzy.
 
 Odczyt 28.12.2026; bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i Moodle otwarte.

@@ -11,3 +11,5 @@
 - [NICE NG100, §1.1.1](https://www.nice.org.uk/guidance/ng100/chapter/recommendations), EN; zakres profesjonalnego skierowania przy podejrzeniu utrzymującego się zapalenia; odczyt 28.12.2026, odsyłacz bez reprodukcji.
 
 - [SPADI – pierwotne badanie rozwojowe](https://pubmed.ncbi.nlm.nih.gov/11188601/) i [DASH – walidacja w szwedzkiej grupie RZS](https://pubmed.ncbi.nlm.nih.gov/22124512/), EN, do stacji F o zakresie miar funkcjonalnych; odczyt 28.12.2026, odsyłacze bez reprodukcji formularzy.
+
+- [SPADI – responsywność i interpretowalność, badanie 2017](https://pubmed.ncbi.nlm.nih.gov/28158958/) oraz [COSMIN, podręcznik PROMs, s. 57](https://www.cosmin.nl/wp-content/uploads/COSMIN-syst-review-for-PROMs-manual_version-1_feb-2018.pdf#page=57), EN, stacja G; błąd pomiaru, ważność zmiany i kompletność obserwacji, odczyt 28.12.2026. Odsyłacze bez reprodukcji.
