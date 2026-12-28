@@ -2,3 +2,5 @@
 
 - [H5P: cztery pola zgody](../h5p/01_07_cztery_pola_zgody.h5p): numerowana plansza, cztery hotspoty, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy pytania decyzyjne z indywidualnym feedbackiem; wspólny szablon graficzny. Alternatywa tekstowa: [rozdział](../1_7_zgoda_na_badanie_prawa_dziecka_i_opiekunow.md). Pakiet content-only, renderowanie i import do sprawdzenia.
 - Odsyłacze do ELI i RPP w rozdziale, PL, odczyt 28.12.2026, bez reprodukcji.
+
+- [ONZ, Konwencja o prawach dziecka art. 12](https://www.ohchr.org/sites/default/files/crc.pdf#page=4) i [Rada Europy, poradnik 2024](https://www.coe.int/en/web/human-rights-and-biomedicine/-/new-council-of-europe-guide-to-children-s-participation-in-decisions-about-their-health-released-1), EN, stacja 1.7.4, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
