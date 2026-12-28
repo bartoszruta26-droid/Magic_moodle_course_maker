@@ -773,7 +773,7 @@ flowchart TD
     E --> F["Porównanie stron i obszarów"]
     F --> G{"Wynik powtarzalny?"}
     G -->|Nie| H["Sprawdź instrukcję, uwagę, narzędzie i warunki"]
-    H --> E
+    H --> B
     G -->|Tak| I["Określ modalność i topografię"]
     I --> J["Połącz z dotykiem, wibracją, propriocepcją, siłą i odruchami"]
     J --> K["Sformułuj hipotezę lokalizacyjną"]
@@ -789,7 +789,7 @@ Algorytm wspiera rozumowanie, ale nie zastępuje oceny klinicznej ani lokalnych 
 
 ### Stacja 1. Próba ostre–tępe
 
-**Zadanie:** przeprowadź badanie w wybranych punktach kończyny górnej, porównaj strony i udokumentuj wynik.
+**Zadanie dydaktyczne:** przeanalizuj fikcyjny arkusz badania z wybranymi punktami kończyny górnej, porównaj zapisy stron i udokumentuj ograniczenia. Nie wykonuj próby na osobie.
 
 **Oceniane elementy:**
 - prawidłowa instrukcja;
@@ -805,7 +805,7 @@ Algorytm wspiera rozumowanie, ale nie zastępuje oceny klinicznej ani lokalnych 
 
 ### Stacja 2. Badanie zimna i ciepła
 
-**Zadanie:** sprawdź rozpoznawanie chłodu i ciepła w kończynach dolnych.
+**Zadanie dydaktyczne:** przeanalizuj fikcyjne zapisy rozpoznawania chłodu i ciepła. Nie stosuj bodźców termicznych na uczestnikach.
 
 **Oceniane elementy:**
 - dobór bezpiecznych aplikatorów;
@@ -962,7 +962,7 @@ Co należy zrobić przy nagłej połowiczej niedoczulicy z zaburzeniami mowy?
 - **Aδ:** cienko mielinizowane włókna aferentne przewodzące między innymi szybkie sygnały nocyceptywne i część informacji termicznych.
 - **C:** niemielinizowane włókna aferentne przewodzące między innymi wolniejsze sygnały nocyceptywne i termiczne.
 - **Dysestezja:** nieprawidłowe, zwykle nieprzyjemne odczucie.
-- **Hiperalgezja:** zwiększona odpowiedź bólową na bodziec normalnie bolesny.
+- **Hiperalgezja:** zwiększona odpowiedź bólowa na bodziec normalnie bolesny.
 - **Hipalgezja:** osłabione odczuwanie bodźca bólowego.
 - **Nocycepcja:** neuronalne kodowanie bodźców szkodliwych lub potencjalnie szkodliwych.
 - **Nocyceptor:** receptor czuciowy zdolny do kodowania bodźców zagrażających tkankom.
@@ -1042,3 +1042,20 @@ Poniższe pozycje dobrano z uwzględnieniem źródeł organizacji międzynarodow
 5. Rozpoznanie bólu neuropatycznego wymaga zgodności wywiadu, lokalizacji, badania i – zależnie od przypadku – dowodów diagnostycznych. Same deskryptory bólu nie są wystarczające.
 6. W razie rozbieżności między objawami a badaniem należy opisać niepewność, ponowić próbę w odpowiednich warunkach lub skierować pacjenta do dalszej oceny, zamiast przypisywać mu intencję.
 7. Zakres samodzielnego postępowania zależy od kwalifikacji zawodowych i lokalnych regulacji. Objawy alarmowe wymagają pilnej ścieżki pomocy.
+
+## 24. Warsztat interpretacji — objaw dodatni, ujemny i niepewność
+
+W aktualnym materiale [IASP, 6 kwietnia 2026](https://www.iasp-pain.org/resources/fact-sheets/identifying-neuropathic-pain-in-the-clinic-a-guide-for-clinicians/) opis bólu neuropatycznego uwzględnia zgodność wywiadu, prawdopodobnego rozmieszczenia neuroanatomicznego oraz wyników oceny klinicznej. Dodatnie zjawiska czuciowe mogą obejmować nieprawidłowe odczucia i ból wywoływany bodźcem zwykle niebolesnym; ujemne dotyczą m.in. zgłaszanych ubytków czucia. Sam opis pieczenia nie potwierdza mechanizmu neuropatycznego. W zgłaszanym bólu zjawiska dodatnie i ujemne mogą współistnieć. Nie są przeciwieństwami, które wzajemnie się wykluczają.
+
+W warsztacie kursant otrzymuje wyłącznie fikcyjne opisy zapisów. Nie stosuje bodźców bolesnych, termicznych ani dotykowych na innych osobach i nie próbuje wywoływać objawów. Każdy zapis opracowuje w czterech polach: doświadczenie zgłoszone przez osobę, odnotowane zjawisko, granice danych i przekazanie do właściwej oceny. W realnym przypadku nowego alarmowego deficytu neurologicznego priorytetem jest natychmiastowa pomoc, bez czekania na klasyfikację.
+
+| Karta | Modelowy zapis | Właściwa interpretacja |
+|---|---|---|
+| BT1 | Pieczenie i jednoczesne zdrętwienie stopy. | Zjawiska mogą współistnieć; zachować oddzielne opisy. |
+| BT2 | Osoba zgłasza ból, ale w dostępnym dokumencie nie zapisano uchwytnego ubytku czucia. | Nie podważać doświadczenia; zakres i ograniczenia danych wymagają uwzględnienia. |
+| BT3 | W opisie figuruje ból wywołany zwykle niebolesnym bodźcem. | Jest to opis zjawiska, nie samodzielny dowód etiologii. |
+| BT4 | Ból elektryzujący zapisano jako potwierdzoną chorobę nerwu. | Oddzielić deskryptor od rozpoznania i brakujących dowodów. |
+| BT5 | Nie ma informacji o modalności temperatury. | Brak zapisu nie oznacza prawidłowej modalności. |
+| BT6 | Nagła niedoczulica z zaburzeniami mowy. | W sytuacji faktycznej natychmiast uruchomić pomoc 112/999; nie wykonywać rutynowych prób. |
+
+W modelowym zestawie dziesięciu opisów cztery zawierają zjawiska dodatnie, pięć ujemne, dwa oba. Co najmniej jedno zjawisko zapisano w 7/10 dokumentów, w trzech nie zapisano żadnego. To audyt opisu dokumentów, nie estymacja częstości neuropatii. Po dwa punkty za kartę i cztery za rachunek oraz wskazanie ograniczenia. [H5P: cztery pola opisu czucia](h5p/05_04_cztery_pola_opisu_czucia.h5p) zawiera mapę z punktami, cztery plansze, autorską animację 3,2 s i trzy pytania; alternatywa tekstowa powyżej. Pakiet wymaga niezależnego pilotażu i oceny klinicznej. Źródło IASP, EN, ma również wersje m.in. japońską i niemiecką, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
