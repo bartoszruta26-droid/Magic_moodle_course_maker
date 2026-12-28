@@ -474,6 +474,9 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - [Warsztat: osiągnięcie celu a przebieg ruchu](6_2_ogladanie_i_ocena_koordynacji.md#28-warsztat-osiągnięcie-celu-a-przebieg-ruchu) · [H5P](h5p/06_02_cztery_pola_opisu_koordynacji.h5p)
 
 ### 6.3. Próby koordynacyjne kończyn górnych
+
+- [Rozszerzenie praktyczne i dokumentacja FEP](6_3_proby_koordynacyjne_konczyn_gornych.md)
+- [H5P do pilotażu](h5p/06_03_cztery_pola_porownywalnosci_fep.h5p)
 - Próba palec–nos
 - Próba palec–palec badającego
 - Próba pięść–krawędź–dłoń

@@ -1203,6 +1203,27 @@ Rzetelne badanie koordynacji łączy precyzję techniczną z pokorą diagnostycz
 
 ---
 
+## 28. Pracownia porównywalności dokumentacji próby sekwencjonowania
+
+Badanie Beschin i wsp. (2023) [7] porównało dwie wersje FEP różniące się orientacją pięści. Wariant historyczny był trudniejszy zarówno dla zdrowych dorosłych, jak i dla uczestników z uszkodzeniem mózgu. Wyniki obu wariantów wykazywały związki z miarami funkcji wykonawczych oraz innymi zmiennymi poznawczymi. Nie jest to dowód swoistości próby dla jednej funkcji czy lokalizacji. Znaczenie ma wersja zadania, a nie tylko jego nazwa. Wartość badania dla praktyki dydaktycznej polega na zwróceniu uwagi na porównywalność zapisanych warunków.
+
+### Stacja dokumentacyjna: sześć fikcyjnych kart
+
+Nie wykonujemy prób na uczestnikach; analizujemy już przygotowane, syntetyczne opisy. Zapisz nazwę i wersję narzędzia, stronę, warunki obserwacji oraz rodzaj błędu opisany w karcie. Oddziel obserwację od hipotezy. Nie przenoś punktacji SARA na FEP; nie obliczaj wyników klinicznych na podstawie poniższych kart.
+
+| Karta | Problem | Rozwiązanie |
+|---|---|---|
+| FEP1 | Dwa zapisy o tej samej nazwie odnoszą się do innych wersji zadania. | Zachować metryki obu; nie porównywać bez zastrzeżenia. |
+| FEP2 | Raport nie określa strony ocenianej. | Wskazać brak, nie domyślać się. |
+| FEP3 | W jednym opisie zmienił się rodzaj instrukcji. | Odnotować różnicę i ograniczyć wniosek o zmianie wyniku. |
+| FEP4 | Błąd sekwencji nazwano automatycznie rozpoznaniem uszkodzenia móżdżku. | Zachować opis zjawiska, wymagać szerszej oceny. |
+| FEP5 | W zapisie brak informacji o wcześniejszym zapoznaniu z zadaniem. | Rozpoznać możliwą różnicę warunków. |
+| FEP6 | Pojawił się nagły, nowy deficyt neurologiczny. | Priorytet pilnej pomocy, nie kontynuować próby dla uzyskania punktacji. |
+
+W dwunastu modelowych kartach dziesięć podaje wersję, osiem stronę, siedem oba. Oba: 58,3%; co najmniej jedno: 11/12. Jedna karta nie zawiera żadnego. To audyt kompletności, nie określanie czułości diagnostycznej. Źródło [oryginalnego badania](https://pubmed.ncbi.nlm.nih.gov/37944207/) (EN), zweryfikowane 28.12.2026, odsyłacz bez reprodukcji.
+
+[H5P: cztery pola porównywalności](h5p/06_03_cztery_pola_porownywalnosci_fep.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z opisowym feedbackiem. Wspólny autorski szablon graficzny, tekstowa alternatywa w tabeli. Pakiet content-only do pilotażu w Moodle; nie potwierdzono renderowania ani importu.
+
 ## Uwagi redakcyjne i kliniczne
 
 - Rozdział 6.3 rozwija próby koordynacyjne kończyn górnych. Ogólna obserwacja płynności, dysmetrii, dekompozycji i drżenia została omówiona w rozdziale 6.2.
