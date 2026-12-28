@@ -1255,6 +1255,7 @@
    - 29.9.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 29.9.3. Przypadek kliniczny, dokumentacja i samoocena
 29.10. Edukacja zdrowotna rodziców
+   - [Ćwiczenie edukacyjne niekliniczne: pojęcie organizujące a spis treści](29_10_edukacja_zdrowotna_rodzicow.md) · [H5P](h5p/29_10_mopw.h5p), do recenzji
    - 29.10.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 29.10.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 29.10.3. Przypadek kliniczny, dokumentacja i samoocena
