@@ -93,6 +93,27 @@ Uczestnik wybiera jeden z fikcyjnych scenariuszy, nie opisuje własnego życia p
 
 W modelowym harmonogramie zaplanowano cztery dobrowolne czynności, trzy wykonano, jedną odłożono po zmianie okoliczności. Uczestnik odróżnia status organizacyjny od osądu sumienia. Zapis 3/4 = 75% opisuje liczbę zakończonych czynności, nie poziom cnoty, wartość osoby ani jej relację z Bogiem. Prowadzący ocenia jedynie rozumienie źródła, proporcjonalność i jasny opis granic. Nie przyznajemy punktów za deklaracje wiary, nie odgrywamy sakramentów. H5P pozostaje powiązany.
 
+## 6. Pracownia E. Rozeznanie bez oskarżeń i naprawa bez przymusu
+
+Tytuł X autorskiej Księgi XCIX (postanowienia 850–857) przechodzi od analizy zachowania do zasad odpowiedzialnego rozeznania i naprawy. W szczególności 851 przypomina o niebezpieczeństwie stanowczego oskarżania przy niepełnej wiedzy; 852 wyklucza poniżające praktyki i wymuszanie deklaracji; 853 stawia ochronę osoby przed próbą pojednania. Postanowienia 854–857 ujmują przemianę jako zwrócenie się ku dobru i działanie naprawcze bez żądania publicznego wstydu. To treść projektu autora, nie normy KPK.
+
+W odrębnym, katolickim nauczaniu KKK 2477–2478 przestrzega przed przypisywaniem bliźniemu moralnej winy bez uzasadnienia i przed naruszaniem jego dobrego imienia. KKK 2487 wskazuje na obowiązek naprawy szkody także po otrzymaniu przebaczenia. W kontekście sakramentu pokuty KKK 1459–1460 wyjaśnia znaczenie zadośćuczynienia. Nie oznacza to, że katecheta ma zastępować spowiednika, właściwe organy lub specjalistyczną pomoc. Działania ochronne nie wymagają od osoby pokrzywdzonej deklaracji pojednania.
+
+### Stacja E1. Rozpoznanie zakresu decyzji
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| CH20 | Ktoś w fikcyjnym sporze przypisuje drugiej osobie intencję na podstawie pogłoski. | Rozdziel relację, potwierdzony fakt i interpretację. |
+| CH21 | Prowadzący żąda publicznej deklaracji winy. | Odrzucić przymus i zaproponować neutralne zadanie. |
+| CH22 | W modelu istnieje nadal zagrożenie dla pokrzywdzonej osoby. | Zapewnić ochronę i właściwą pomoc, nie wymuszać kontaktu. |
+| CH23 | Błąd w ogłoszeniu zaszkodził reputacji człowieka. | Rozważyć odpowiednie sprostowanie bez dalszego rozpowszechniania krzywdy. |
+| CH24 | Złożoną obietnicę naprawy opisano jako wykonaną naprawę. | Rozróżnić zamiar, działanie i potwierdzony wynik. |
+| CH25 | Oskarżonemu nakazano przyznanie się dla dobra grupy. | Uszanować prawdę i właściwą procedurę, nie wymuszać przyznania. |
+
+### Stacja E2. Odpowiedzialny język
+
+Uczestnik poprawia dwa fikcyjne zdania, zastępując etykietę osoby opisem konkretnego zdarzenia i jawnym wskazaniem niewiadomej. Jeżeli występuje krzywda, nie sprowadza rozwiązania do dobrego tonu rozmowy. Wskazuje rolę właściwej pomocy. Za każdą kartę można zdobyć dwa punkty za rozróżnienia, kolejne cztery za uzasadnienie granic działania. Oceniamy wyłącznie rozumienie materiału; nie odgrywamy sakramentów ani nie organizujemy realnej mediacji. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Objawienie. [Księga XCIX, preambuła i postanowienia 975–978](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorski, odczyt 28.12.2026.
@@ -104,5 +125,8 @@ W modelowym harmonogramie zaplanowano cztery dobrowolne czynności, trzy wykonan
 
 6. Objawienie. [Księga XCIX, Tytuł XIII, postanowienia 868–873](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorski, odczyt 28.12.2026.
 7. Franciszek. [Amoris laetitia 264–267](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 19.03.2016; KKK 1810, źródło [2]. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+8. Objawienie. [Księga XCIX, Tytuł X, postanowienia 850–857](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorski, odczyt 28.12.2026.
+9. KKK. [2477–2478 i 2487 – wykroczenia przeciw prawdzie](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), [1459–1460 – zadośćuczynienie](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/vii_the_acts_of_the_penitent.html), EN; odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Cel rozbudowy 2500–3500 słów. Teksty źródłowe odczytano 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
