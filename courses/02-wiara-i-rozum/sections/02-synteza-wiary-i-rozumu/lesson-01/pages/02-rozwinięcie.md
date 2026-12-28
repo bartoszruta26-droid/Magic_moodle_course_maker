@@ -185,6 +185,23 @@ W [Analitykach pierwszych, księga II](https://classics.mit.edu/Aristotle/prior.
 
 **Próba odbioru:** wybierz jedną kartę, wskaż poprawkę, następnie zapisz zdanie, które nie rozstrzyga niczego ponad to, co wynika z analizy. Przykładowo stwierdzenie „ta przesłanka jest sporna” nie oznacza „ten rozmówca nie potrafi myśleć”. Zaliczenie dotyczy rozumowania i pozostaje niezależne od deklaracji religijnych. Porównaj swoje rozumienie analogii z tekstem łacińskim Tomasza [4] i polskim przekładem *Fides et ratio* [3]; nie przedstawiaj autorskich przykładów jako cytatów.
 
+## Krok 12. Pracownia: czy odpowiedź rzeczywiście wnosi rację?
+
+W [OpenStax, Introduction to Philosophy, 5.5](https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies) [7] omówiono między innymi błędy nieuzasadnionego ograniczenia możliwych stanowisk i przyjmowania spornego twierdzenia w przesłance. W naszym warsztacie odpowiadanie na zarzut wymaga zatem dwóch kontroli: czy istnieją inne sensowne możliwości i czy nowa racja nie jest po prostu powtórzeniem tezy. Nie każda alternatywa dwóch możliwości jest błędem; może być logicznie wyczerpująca (np. A albo nie A). Błąd powstaje, gdy bez uzasadnienia traktujemy listę utożsamionych lub niepełnych możliwości jako wyczerpującą. Przykład: „albo przyjmujesz każde twierdzenie, albo odrzucasz możliwość poznania prawdy”. Istnieje co najmniej trzecia możliwość: oceniać twierdzenia odrębnie.
+
+### Sześć kart do samodzielnej pracy
+
+| Karta | Modelowy argument | Korekta |
+|---|---|---|
+| R1 | „Teza jest uzasadniona, bo jest słuszna; jest słuszna, bo uzasadniona”. | Wskazać powtórzenie i zażądać niezależnej racji. |
+| R2 | „Albo zgadzasz się ze mną, albo w ogóle nie szukasz prawdy”. | Odróżnić poszukiwanie prawdy od zgody z rozmówcą. |
+| R3 | „Nie potrafię rozstrzygnąć tego zarzutu, więc jest fałszywy”. | Nie utożsamiać braku odpowiedzi z obaleniem. |
+| R4 | „W modelu A lub nie A” przy stałym znaczeniu i klasycznej logice zdań. | Rozpoznać wyczerpującą alternatywę formalną. |
+| R5 | Zmianę znaczenia słowa „poznanie” pominięto w odpowiedzi. | Zdefiniować oba użycia, sprawdzić przejście. |
+| R6 | Wniosek oparty na przesłance przyjętej wyłącznie warunkowo przedstawiono jako bezwarunkowy. | Zachować warunek i osobno ocenić przesłankę. |
+
+Zadanie końcowe: napisz poprawioną odpowiedź na kartę R2, następnie zapisz inne możliwe stanowisko i jego rację; nie przypisuj stanowiska koledze ani koleżance. Porównaj z własnym zapisem przed ćwiczeniem. Prowadzący ocenia trafność rozróżnienia, nie deklarację religijną. Dotychczasowe trzy pakiety H5P pozostają bez zmian. Źródło EN, odczyt 28.12.2026, odsyłacz do wydawcy bez reprodukcji.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa Theologiae I, q. 1, a. 8. https://www.newadvent.org/summa/1001.htm
@@ -198,3 +215,5 @@ W [Analitykach pierwszych, księga II](https://classics.mit.edu/Aristotle/prior.
 5. Arystoteles. [Analityki pierwsze, księga I](https://classics.mit.edu/Aristotle/prior.1.i.html), EN, MIT Internet Classics Archive, dostęp 26.12.2026.
 
 6. Arystoteles. [Analityki pierwsze, księga II](https://classics.mit.edu/Aristotle/prior.2.ii.html), EN, MIT Internet Classics Archive, dostęp 26.12.2026. Źródła [3–5] ponownie zweryfikowano 26.12.2026.
+
+7. OpenStax. [Introduction to Philosophy, 5.5 Informal Fallacies](https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies), EN, odczyt 28.12.2026.
