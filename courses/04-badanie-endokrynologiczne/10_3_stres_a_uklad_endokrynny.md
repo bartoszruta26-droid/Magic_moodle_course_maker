@@ -111,6 +111,21 @@ W fikcyjnych materiałach porównujemy wyłącznie skład wskaźnika i dostępno
 
 **Obliczenie.** W 16 modelowych raportach dwanaście podaje skład wskaźnika, dziewięć regułę brakujących danych, siedem oba. Oba: 43,75%; co najmniej jedno: 87,5%. Dwa nie mają żadnego. To audyt kompletności opisu, nie diagnoza stresu. Nie pobieramy próbek ani nie liczymy wskaźnika dla uczestników. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczenia. Dotychczasowy H5P pozostaje powiązany.
 
+## 9. Pracownia F. Objawy po zmianie leczenia a złożoność osi HPA
+
+Wspólna wytyczna European Society of Endocrinology i Endocrine Society z 2024 r. dotycząca niedoczynności nadnerczy wywołanej glikokortykosteroidami wskazuje, że ryzyko zależy m.in. od całkowitej ekspozycji, drogi podania i indywidualnej podatności. Objawy zespołu odstawiennego mogą nakładać się na objawy niedoczynności nadnerczy, a czas powrotu funkcji osi HPA jest zmienny. Nie wolno więc nazywać zmęczenia po zmianach leczenia zwykłym stresem lub samodzielnie przesądzać o rozpoznaniu. Dokumentacja powinna oddzielać zgłoszony objaw, chronologię przyjmowania leków, źródło ustaleń oraz profesjonalną ocenę. W ćwiczeniu nie dobieramy dawek, nie przerywamy leczenia i nie formułujemy planu odstawienia.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SE13 | W dwóch raportach zapisano jedynie nazwę leku, bez czasu i drogi podania. | Zaznaczyć brak zakresu ekspozycji. |
+| SE14 | Objawy pojawiły się po zmianie leczenia i nazwano je automatycznie stresem. | Zachować chronologię, nie przyjmować jednej przyczyny. |
+| SE15 | W publikacji średni czas powrotu funkcji przeniesiono na każdą osobę. | Rozróżnić wynik populacyjny i zmienność indywidualną. |
+| SE16 | Zespół odstawienny uznano za termin identyczny z niedoczynnością nadnerczy. | Rozpoznać nakładanie się objawów, nie utożsamiać rozpoznań. |
+| SE17 | Osoba zgłasza chęć samodzielnej zmiany leczenia. | Przekazać pytanie właściwemu lekarzowi, nie doradzać zmiany na podstawie karty. |
+| SE18 | Fikcyjna karta opisuje ciężkie nagłe pogorszenie i zaburzenia świadomości. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+**Obliczenie i wniosek.** W 18 syntetycznych rekordach 14 opisuje czas ekspozycji, 11 drogę podania, 9 oba pola. Oba: 50%; co najmniej jedno: 16/18 ≈ 88,9%. Dwa nie posiadają żadnego z tych pól. To audyt kompletności, nie szacowanie ryzyka niedoczynności ani podstawy zmiany leczenia. Po dwa punkty za kartę i cztery za obliczenie wraz ze wskazaniem granicy wniosku. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Endotext. Stress: Endocrine Physiology and Pathophysiology. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/sites/books/NBK278995/).
@@ -124,5 +139,7 @@ W fikcyjnych materiałach porównujemy wyłącznie skład wskaźnika i dostępno
 8. Stalder T i wsp. Evaluation and update of the expert consensus guidelines for the assessment of the cortisol awakening response. [PubMed](https://pubmed.ncbi.nlm.nih.gov/36252387/), 2022, EN. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 9. [Towards a consensus definition of allostatic load: a multi-cohort, multi-system, multi-biomarker individual participant data (IPD) meta-analysis](https://pubmed.ncbi.nlm.nih.gov/37100008/). 2023, EN; odsyłacz do publikacji, odczyt 28.12.2026.
+
+10. ESE/Endocrine Society. [Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-Induced Adrenal Insufficiency](https://www.endocrine.org/journals/jcem/glucocorticoid-induced-adrenal-insufficiency), 2024, EN, streszczenie wytycznych; odczyt 28.12.2026.
 
 Dostęp: 24–28.12.2026. Wymagane niezależna recenzja kliniczna i sprawdzenie importu do Moodle.
