@@ -587,6 +587,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Pomijanie stronne
 
 ### 7.6. Ocena stanu psychicznego
+- [Rozdział i pracownia](7_6_ocena_stanu_psychicznego.md) · [H5P do pilotażu](h5p/07_06_cztery_pola_opisu_stanu.h5p)
 - Nastrój i afekt
 - Lęk i objawy depresyjne
 - Apatia i anhedonia

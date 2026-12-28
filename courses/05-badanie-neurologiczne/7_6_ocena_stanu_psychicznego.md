@@ -1436,3 +1436,21 @@ Poniższe źródła dobrano z uwzględnieniem wytycznych klinicznych, publikacji
 ---
 
 **Informacja redakcyjna:** rozdział rozwija wyłącznie pozycję 7.6 konspektu. Nie zastępuje rozdziałów 7.1–7.5 ani kolejnego rozdziału 7.7 dotyczącego majaczenia, otępienia i łagodnych zaburzeń poznawczych. W części o bezpieczeństwie samobójczym przyjęto podejście skoncentrowane na potrzebach i indywidualnym planie bezpieczeństwa, zgodne z NICE NG225; skale nie są przedstawiane jako narzędzia przewidywania samobójstwa.
+
+
+## 24. Pracownia: opis zmiany zachowania a zakres uzgodnionego konstruktu
+
+> Uzupełnienie do niezależnego przeglądu neurologicznego, psychiatrycznego i pedagogicznego. Wyłącznie lektura publikacji i modelowych dokumentów. Bez stosowania kwestionariuszy, diagnozowania osób, odgrywania kryzysu, wymuszania zwierzeń czy prowadzenia psychoterapii.
+
+Miller i współautorzy (2021) opracowali konsensus dotyczący apatii w populacji z zaburzeniami neuropoznawczymi, wykorzystując zmodyfikowaną metodę Delphi. Autorzy zgłosili ponad 80% zgodności w każdej części ostatecznych kryteriów. To miara uzgodnienia ekspertów, nie czułość testu, częstość apatii ani odsetek prawidłowych rozpoznań. Publikacja podkreśla odrębność opisu zmiany zachowania i funkcjonowania od samej obserwacji pojedynczego zachowania. Nie należy przenosić tej konstrukcji automatycznie na osoby spoza opisanej populacji ani utożsamiać jej z depresją lub indywidualnymi motywami. [Publikacja pierwotna](https://pubmed.ncbi.nlm.nih.gov/33949763/), Alzheimers Dement. 2021;17:1892–1904, doi:10.1002/alz.12358, EN.
+
+| Karta | Materiał fikcyjny | Rozwiązanie |
+|---|---|---|
+| SP1 | Konsensus ponad 80% przedstawiono jako czułość narzędzia. | Rozróżnić zgodność ekspertów i walidację diagnostyczną. |
+| SP2 | Opis zachowania utożsamiono z oceną motywów. | Zachować opis, nie przypisywać intencji. |
+| SP3 | Brak wcześniejszej informacji zastąpiono założeniem normalnego stanu. | Oznaczyć brak punktu odniesienia. |
+| SP4 | Relację osoby i relację opiekuna połączono bez metryki. | Zachować odrębność źródeł. |
+| SP5 | Konsensus dla zaburzeń neuropoznawczych uznano za uniwersalny. | Ograniczyć zakres populacji. |
+| SP6 | Materiał modelowy opisuje ciężkie nagłe pogorszenie i opóźnienie pomocy. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+[H5P: cztery pola opisu stanu](h5p/07_06_cztery_pola_opisu_stanu.h5p) — numerowana klikalna plansza, cztery wybierane etapy, animacja 3,2 s i trzy decyzje z indywidualnym feedbackiem; współdzielony autorski szablon. Alternatywa tekstowa: źródło, zmiana, funkcja, granica. Pakiet content-only, renderowanie i import otwarte. Odczyt źródła 28.12.2026.
