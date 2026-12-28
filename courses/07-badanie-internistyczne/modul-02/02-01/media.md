@@ -9,3 +9,5 @@
 - [AHRQ: Tools To Help Patients Communicate Their Needs](https://www.ahrq.gov/cahps/quality-improvement/improvement-guide/6-strategies-for-improving/communication/strategy6htools.html), EN, stacja F–G, lista własnych pytań i plan rozmowy. Odczyt 28.12.2026, odsyłacz bez reprodukcji formularzy.
 
 - [NHS England, ramy tłumaczenia i interpretacji językowej](https://www.england.nhs.uk/long-read/improvement-framework-community-language-translation-and-interpreting-services/), EN, 2025; do stacji H–I o źródłach wypowiedzi i poufności. Odczyt 28.12.2026, odsyłacz bez reprodukcji.
+
+- [AHRQ, Teach-Back, narzędzie 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN, do stacji J–K. Odczyt 28.12.2026; odsyłacz bez reprodukcji materiału.

@@ -13,3 +13,7 @@ Dwa punkty za każdą kartę W13–18, cztery za obliczenia oraz nazwanie ograni
 ## Ocena stacji H–I
 
 Po dwa punkty za W19–24 i cztery za obliczenia oraz nazwanie różnicy między źródłem wypowiedzi i przekładem. Bez rzeczywistych danych osobowych i ocen klinicznych.
+
+## Ocena stacji J–K
+
+Po dwa punkty za W25–30, cztery za rachunek i wyjaśnienie różnicy między kompletnością, treścią i zrozumieniem. Bez testowania osoby, diagnozy ani realnych poufnych danych.

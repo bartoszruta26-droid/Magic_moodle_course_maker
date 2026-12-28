@@ -69,3 +69,20 @@ W fikcyjnej karcie zapisano, że osoba użyła sformułowania w swoim języku, t
 ## Stacja I. Dokumentowanie wsparcia
 
 W 16 syntetycznych zapisach 11 wskazuje źródło wypowiedzi, 10 potrzebę językową, osiem oba pola. Oba: 50%; co najmniej jedno: 13/16; żadnego: 3/16. To miernik kompletności danych niezbędnych do organizacji rozmowy, a nie ocena jakości tłumaczenia. Wskaż dwie poprawki i jedno pytanie do odpowiedzialnego zespołu. Nie zbieramy informacji o rzeczywistym pochodzeniu, języku ani stanie zdrowia uczestników.
+
+## Stacja J. Dwa kierunki weryfikacji
+
+Fikcyjna rozmowa dotyczy przekazania dokumentu do sekretariatu i uzgodnienia terminu dalszego kontaktu. Prowadzący podsumowuje zgłoszony cel, a osoba opisuje własnymi słowami, co zrozumiała z podanej informacji. Uczestnik na papierowej karcie rozróżnia pomyłkę w podsumowaniu historii od niejasności komunikatu i formułuje jedno nienaciskające pytanie. Nie odgrywamy konsultacji medycznej ani nie oceniamy rzeczywistych zdolności uczestników.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| W25 | Prowadzący poprawnie powtarza relację osoby, ale sam podał niejasną informację o dalszym kontakcie. | Rozdzielić oba kierunki sprawdzenia; wyjaśnić niejasność. |
+| W26 | Osoba mówi „tak”, nie opisując zrozumianego terminu. | Nie utożsamiać potwierdzenia słuchania z rozumieniem treści. |
+| W27 | Uczestnik powtarza komunikat dosłownie, ale nie potrafi odnieść go do fikcyjnej sytuacji. | Zmienić sposób wyjaśnienia, poprosić o opis własnymi słowami. |
+| W28 | W modelu osoba wcześniej otrzymała różniącą się informację. | Zachować obie wersje i skierować niejasność do odpowiedzialnego zespołu. |
+| W29 | Brak odpowiedzi w dostępnym formacie uznano za brak współpracy. | Rozpoznać barierę komunikacyjną; nie przypisywać intencji. |
+| W30 | Fikcyjna osoba zgłasza nagłe ciężkie pogorszenie w trakcie rozmowy. | W realnym zagrożeniu natychmiast wezwać pomoc 112/999, nie czekać na teach-back. |
+
+## Stacja K. Dwie kompletności
+
+W 18 hipotetycznych notatkach 13 dokumentuje podsumowanie relacji, 12 zawiera odrębne sprawdzenie zrozumienia komunikatu, dziewięć oba. Oba: 50%; tylko podsumowanie: 4; tylko sprawdzenie komunikatu: 3; żadnego: 2. Co najmniej jedno: 16/18 = 88,9%. To miara obecności pól, nie jakość tłumaczenia ani skuteczność opieki. Wskaż jedną sytuację, w której zapis był pełny, ale nadal istnieje niejasność; wyjaśnij, dlaczego kompletność nie dowodzi poprawności.

@@ -51,6 +51,12 @@ NHS England w dokumencie z 2025 r. dotyczącym poprawy dostępności tłumaczeń
 
 W [stacji H–I](praktyka.md#stacja-h-trzy-głosy-w-jednym-zapisie) ćwiczymy odnotowanie języka i źródła, a także tego, czy udało się potwierdzić znaczenie przekazanej informacji. Wywiad nie jest wiarygodniejszy tylko dlatego, że brzmi płynnie. Nie tłumaczymy realnych dokumentów klinicznych aplikacją, nie utrwalamy wypowiedzi uczestników i nie ujawniamy prywatnych danych.
 
+## Sprawdzenie zrozumienia a sprawdzenie relacji
+
+AHRQ w trzecim wydaniu *Health Literacy Universal Precautions Toolkit*, narzędzie 5 [6], opisuje teach-back jako sprawdzenie, czy informacja została przekazana w zrozumiały sposób. W wywiadzie rozróżniamy dwa kierunki: podsumowanie przez prowadzącego tego, co usłyszał od osoby, oraz wypowiedź osoby własnymi słowami o otrzymanej informacji. Pierwsze pomaga wykryć błędne odczytanie historii; drugie pozwala ujawnić rozbieżności w rozumieniu komunikatu. Nie są to testy inteligencji, pamięci ani zgody na leczenie. Jeżeli odpowiedź wskazuje nieporozumienie, zmienia się wyjaśnienie i ponownie pyta o jego rozumienie, zamiast wymagać mechanicznego powtórzenia.
+
+W [stacjach J–K](praktyka.md#stacja-j-dwa-kierunki-weryfikacji) używamy wyłącznie fikcyjnych ustaleń organizacyjnych, bez przepisywania zaleceń klinicznych. Zapis zachowuje treść wyjaśnienia, odpowiedź osoby, ewentualne nieporozumienie oraz zakres pozostający do wyjaśnienia. Brak możliwości uzyskania odpowiedzi nie oznacza odmowy współpracy. W realnym nagłym zagrożeniu nie opóźnia się pomocy w celu przeprowadzenia takiej kontroli.
+
 ## Źródła
 
 1. AHRQ. [Toolkit for Engaging Patients To Improve Diagnostic Safety][1], EN; część dotycząca historii pacjenta.
@@ -64,5 +70,7 @@ W [stacji H–I](praktyka.md#stacja-h-trzy-głosy-w-jednym-zapisie) ćwiczymy od
 4. AHRQ. [Strategy 6H: Tools To Help Patients Communicate Their Needs](https://www.ahrq.gov/cahps/quality-improvement/improvement-guide/6-strategies-for-improving/communication/strategy6htools.html), EN, odczyt 28.12.2026. Odsyłacz do źródła, bez reprodukcji formularzy.
 
 5. NHS England. [Improvement framework: community language translation and interpreting services](https://www.england.nhs.uk/long-read/improvement-framework-community-language-translation-and-interpreting-services/), 27.05.2025, aktualizacja 16.06.2025, EN; odsyłacz do źródła, brytyjski kontekst organizacyjny, odczyt 28.12.2026.
+
+6. AHRQ. [Health Literacy Universal Precautions Toolkit, 3rd ed., narzędzie 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 28.12.2026. Odsyłacze, nie reprodukcja materiałów. Dalsza rozbudowa do 2500–3500 słów.
