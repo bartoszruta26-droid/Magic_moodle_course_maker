@@ -48,6 +48,12 @@ Zdjęcie wybranego obszaru nie świadczy automatycznie o przeprowadzeniu pełneg
 
 W pracowni używamy wyłącznie autorskich schematów i fikcyjnych rekordów bez zdjęć ludzi. Uczestnik nie prosi koleżanki lub kolegi o odsłonięcie skóry, nie przesyła zdjęć do zewnętrznych usług i nie próbuje samodzielnie stwierdzić anonimowości rzeczywistego obrazu. Brak zdjęcia oznacza brak dokumentacji graficznej, nie brak zmian klinicznych.
 
+## H. Opis barwy a ograniczenia widoczności cechy
+
+Przegląd systematyczny nie powinien sprowadzać oceny zapisu do jednego określenia barwy. DermNet w omówieniu zakażeń bakteryjnych skóry zwraca uwagę, że rumień może być mniej wyraźny w ciemniejszych odcieniach skóry; w tym zakresie dodatkowe informacje o dolegliwościach i obserwacjach mają znaczenie dla właściwej oceny. Nie jest to wskazówka do samodzielnego rozpoznawania zakażenia ani uniwersalny algorytm interpretacji każdego odcienia skóry. W opisie należy rozdzielić naturalne zabarwienie, zmianę opisaną przez osobę i konkretną cechę udokumentowaną przez specjalistę. Brak wyraźnej cechy wzrokowej nie uzasadnia automatycznego wykluczenia problemu. Nie przypisujemy etniczności ani stanu zdrowia na podstawie koloru skóry.
+
+W pracowni korzystamy z opisów słownych i neutralnych diagramów. Nie wykonujemy oglądania uczestników, nie porównujemy ich karnacji, nie używamy zdjęć osób. Zadanie polega na wskazaniu braków danych i ich właściwym przekazaniu specjalistom.
+
 ## Źródła
 
 1. DermNet. Examination of the skin, EN, materiał szkoleniowy. [1]
@@ -65,5 +71,8 @@ W pracowni używamy wyłącznie autorskich schematów i fikcyjnych rekordów bez
 
 6. GMC. [Making and using visual and audio recordings of patients – Principles][6], EN; odsyłacz do standardu zawodowego Wielkiej Brytanii.
 [6]: https://www.gmc-uk.org/professional-standards/the-professional-standards/making-and-using-visual-and-audio-recordings-of-patients/principles
+
+7. DermNet. [Bacterial skin infections][7], EN, część o odmiennościach widoczności rumienia; odsyłacz do źródła, bez reprodukcji.
+[7]: https://dermnetnz.org/topics/bacterial-skin-infections
 
 Odczyt 28.12.2026. Odsyłacze do wydawców, bez kopiowania grafik i dokumentów.

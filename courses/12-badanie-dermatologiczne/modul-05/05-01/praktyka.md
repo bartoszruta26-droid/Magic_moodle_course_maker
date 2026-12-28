@@ -53,3 +53,16 @@ W 12 modelowych rekordach 9 określa strukturę, 8 datę, a 7 oba pola. Oba: 7/1
 | P18 | W ramach ćwiczenia ktoś proponuje zdjęcie skóry uczestnika. | Zastąpić je schematem, bez udostępnienia prywatnych danych. |
 
 **Rachunek kontroli:** z 14 modelowych rekordów 11 ma wskazany zakres, 9 udokumentowany cel, 7 oba pola. Oba: 50%; co najmniej jedno: 13/14 ≈ 92,9%. Jeden rekord nie ma żadnego. To audyt metryki, a nie potwierdzenie prawidłowej podstawy użycia obrazu lub jakości badania. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem ograniczenia.
+
+## Stacja H–I. Cecha wzrokowa i pozostałe dane
+
+| Karta | Modelowy zapis | Właściwe rozwiązanie |
+|---|---|---|
+| P19 | W raporcie nie widać wyraźnego rumienia, jednak zgłoszono ból. | Zachować obie informacje, nie wykluczać problemu na tej podstawie. |
+| P20 | Naturalną ciemniejszą barwę określono jako nową zmianę bez wywiadu. | Oddzielić opis aktualny od zgłoszonej zmiany w czasie. |
+| P21 | W dwóch raportach zapisano barwę w odmiennych warunkach oświetlenia. | Wskazać ograniczenie porównania. |
+| P22 | Z opisu samego odcienia wywnioskowano pochodzenie osoby. | Nie przypisywać tożsamości na podstawie wyglądu. |
+| P23 | Raport nie zawiera informacji o innych dolegliwościach. | Oznaczyć brak; nie wnioskować o ich nieobecności. |
+| P24 | Fikcyjna karta opisuje nagłe ciężkie pogorszenie i zaburzenia świadomości. | W realnym przypadku natychmiast wezwać właściwą pomoc 112/999. |
+
+**Rachunek kontroli:** z 16 fikcyjnych rekordów 12 ma opis zakresu cechy wzrokowej, 10 dodatkowy kontekst, osiem oba. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt dostępności danych, nie czułość rozpoznawania zmian ani ocena stanu zdrowia. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem ograniczenia. Nie zbiera się rzeczywistych zdjęć.
