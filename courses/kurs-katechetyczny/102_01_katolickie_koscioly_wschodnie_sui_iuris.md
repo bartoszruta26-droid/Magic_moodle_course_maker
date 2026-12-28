@@ -1,0 +1,68 @@
+# 102.1. Katolickie Kościoły wschodnie sui iuris
+
+[Spis treści](course.md) · [H5P: cztery pola rozróżnienia](h5p/102_01_cztery_pola_kosciola_sui_iuris.h5p)
+
+> Rekonstrukcja robocza do porównania z oryginalnym programem oraz niezależnej recenzji teologicznej i kanonistycznej. Wszystkie osoby i sytuacje są fikcyjne. Nie rozstrzygamy przynależności uczestników, nie wydajemy orzeczeń i nie symulujemy sakramentów. Cel 2500–3500 słów.
+
+## 1. Cel i podstawowe pojęcia
+
+Katolickie Kościoły wschodnie zachowują własne dziedzictwo duchowe, liturgiczne, teologiczne i dyscyplinarne w pełnej komunii z Kościołem katolickim. Sobór Watykański II w dekrecie [Orientalium Ecclesiarum, nr 2–3][1] opisuje jedność, której nie przeczy różnorodność tradycji. Równa godność Kościołów nie oznacza identyczności wszystkich norm dyscyplinarnych i form liturgicznych. Uczestnik powinien umieć rozróżnić Kościół sui iuris, obrządek, jednostkę duszpasterską, przynależność kanoniczną osoby i wspólnotę, w której otrzymuje ona opiekę.
+
+W [kanonie 27 CCEO][2] określono Kościół sui iuris przez wspólnotę wiernych połączoną hierarchią zgodnie z prawem i uznaną w tym charakterze przez najwyższą władzę Kościoła. Kanon 28 §1 przedstawia obrządek jako wielowymiarowe dziedzictwo ukształtowane przez historię i kulturę, widoczne w sposobie przeżywania wiary. W §2 wymieniono tradycje aleksandryjską, antiocheńską, ormiańską, chaldejską i konstantynopolitańską (bizantyjską). Nie każda nazwa obrządku jest nazwą jednego Kościoła. W tym rozdziale omawiamy terminologię oficjalnego nauczania i prawa katolickiego; propozycje autorskie zawarte w innych częściach programu należy analizować jako odrębne ujęcia.
+
+| Termin | Znaczenie w źródle | Czego nie rozstrzyga sam termin |
+|---|---|---|
+| Kościół sui iuris | Wspólnota, hierarchia i uznanie w rozumieniu CCEO 27 | Status odrębnej wspólnoty używającej podobnej nazwy |
+| Obrządek | Dziedzictwo opisywane w CCEO 28 | Automatyczna identyfikacja konkretnego Kościoła |
+| Opieka duszpasterska | Faktyczne powierzenie wiernego właściwej opiece | Zmiana przynależności kanonicznej |
+| Przynależność | Odrębna kategoria prawna regulowana kanonami 29–38 | Osobista świętość, przekonania lub wartość osoby |
+
+## 2. Stacja A. Dokument i cztery pola odczytu
+
+W [katechezie Leona XIV z 16 grudnia 2026 r.][3] przedstawiono znaczenie dekretu soborowego o Kościołach wschodnich, zachowaniu ich tradycji oraz dążeniu do jedności wszystkich chrześcijan. Nie należy jednak utożsamiać wszystkich wschodnich wspólnot chrześcijańskich z katolickimi Kościołami wschodnimi. Uczestnik czyta metrykę trzech dokumentów: kodeksu, dekretu i katechezy. Każdy ma określony rodzaj, datę, autora oraz zakres. Zwróć uwagę, że wypowiedź objaśniająca dokument nie jest automatycznie nowelizacją kanonu. W ćwiczeniu nie sporządzamy prawdziwych dokumentów kościelnych.
+
+~~~mermaid
+flowchart TD
+ A[Pytanie o wspolnote] --> B[Oficjalne zrodlo i metryka]
+ B --> C{Rodzaj pojecia}
+ C --> D[Kosciol sui iuris]
+ C --> E[Obrzadek]
+ C --> F[Przynaleznosc lub opieka]
+ D --> G[Sprawdz zakres i zachowaj braki]
+ E --> G
+ F --> G
+~~~
+
+Opis alternatywny: rozpoznaj źródło i rodzaj pojęcia, odróżnij Kościół, obrządek oraz przynależność i opiekę, a następnie zapisz ograniczenia. Diagram nie służy do wydawania orzeczeń kanonicznych.
+
+## 3. Stacja B. Przynależność i opieka nie są pojęciami wymiennymi
+
+CCEO 38 [2] wskazuje, że wierni Kościołów wschodnich zachowują przynależność do własnego Kościoła sui iuris także wtedy, gdy zostali powierzeni opiece hierarchy lub proboszcza innego Kościoła sui iuris. Nie rozstrzygamy szczególnych przypadków na podstawie samego miejsca zamieszkania, języka modlitwy lub faktu uczestnictwa w liturgii. Kanon 31 zakazuje nakłaniania wiernych do przejścia do innego Kościoła sui iuris. W konkretnej sprawie należy sprawdzić właściwe aktualne przepisy, szczególne okoliczności i kompetentną władzę. Uczestnik nie ma obowiązku ujawniania danych z ksiąg metrykalnych lub własnej historii.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WS1 | Dwie wspólnoty używają tradycji bizantyjskiej; uznano je automatycznie za ten sam Kościół sui iuris. | Rozdzielić dziedzictwo od statusu prawnego. |
+| WS2 | Osoba uczestniczy w nabożeństwie w innej tradycji. | Nie wnioskować automatycznie o zmianie przynależności. |
+| WS3 | Obrządek nazwano wyłącznie językiem liturgii. | Uwzględnić wielowymiarowość dziedzictwa z kan. 28. |
+| WS4 | Samodzielną deklarację organizatora uznano za uznanie wspólnoty jako sui iuris. | Sprawdzić wymagane uznanie opisane w kan. 27. |
+| WS5 | Z różnorodności dyscypliny wywnioskowano mniejszą godność jednego Kościoła. | Zweryfikować treść dekretu soborowego nr 3. |
+| WS6 | Uczestnik odmawia ujawnienia przynależności swojej rodziny. | Uszanować prywatność; użyć scenariusza fikcyjnego. |
+
+## 4. Stacja C. Rachunek kompletności kart źródłowych
+
+W modelu 12 kart dotyczących różnych opisów tradycji osiem zawiera nazwę dokumentu urzędowego, siedem określony zakres jego zastosowania, pięć oba pola. Pięć na dwanaście to około 41,7% kart z oboma polami; 10/12 ≈ 83,3% ma co najmniej jedno. Dwie karty nie mają żadnego. Obliczenie opisuje kompletność dokumentacji, nie liczbę Kościołów wschodnich i nie ich status. Po dwa punkty za kartę i cztery za obliczenia oraz wskazanie ograniczenia. Prowadzący ocenia użycie źródeł, nie przekonania religijne.
+
+## 5. H5P i dostępność
+
+[Mapa czterech pól](h5p/102_01_cztery_pola_kosciola_sui_iuris.h5p) zawiera autorską numerowaną planszę z czterema hotspotami, cztery wybierane obrazy etapów, GIF 3,2 s bez zapętlenia oraz trzy pytania decyzyjne z indywidualnym objaśnieniem. Schemat graficzny pochodzi z własnego szablonu kursowego. Wariant tekstowy to powyższe tabele i opis diagramu. Pakiet content-only wymaga sprawdzenia bibliotek, interakcji, animacji i dostępności w pilotażu Moodle. Nie potwierdzono importu.
+
+## Źródła
+
+1. Sobór Watykański II. [Orientalium Ecclesiarum][1], 21.11.1964, nr 2–3, EN.
+2. Jan Paweł II. [Codex Canonum Ecclesiarum Orientalium][2], kan. 27–28, 31 i 38, LA, 1990. Przed zastosowaniem sprawdzić aktualne zmiany i normy szczególne.
+3. Leon XIV. [Audiencja generalna: Orientalium Ecclesiarum][3], 16.12.2026, EN.
+[1]: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html
+[2]: https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html
+[3]: https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html
+
+Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja teologiczna i prawna, dalsza rozbudowa oraz pilotaż otwarte.

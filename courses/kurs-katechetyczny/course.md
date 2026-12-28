@@ -5898,8 +5898,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `102_00_tradycje_katolickich_kosciolow_wschodnich.md`
 
 #### 102.1. Katolickie Kościoły wschodnie sui iuris
-- Plik: `102_01_katolickie_koscioly_wschodnie_sui_iuris.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Plik: [102_01_katolickie_koscioly_wschodnie_sui_iuris.md](102_01_katolickie_koscioly_wschodnie_sui_iuris.md)
+- Status: materiał praktyczny w rozbudowie (690 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [H5P do pilotażu](h5p/102_01_cztery_pola_kosciola_sui_iuris.h5p)
 
 #### 102.2. Tradycja bizantyjska
 - Plik: `102_02_tradycja_bizantyjska.md`
