@@ -54,3 +54,21 @@ W modelowej karcie A zapisano standardowe wymagania, w B dodatkowe ustalenie zes
 ## Stacja G. Kompletność zapisów
 
 W 18 fikcyjnych rekordach 14 wskazuje aktualny status, 12 właściwą rolę, 10 oba pola. Oba: 55,6%; co najmniej jedno: 88,9%; dwa nie zawierają żadnego. To audyt dokumentacji, nie ocena zakaźności lub skuteczności ochrony.
+
+
+## Stacja H. Zdarzenie, zgłoszenie, właściwa ocena
+
+Prowadzący przekazuje trzy papierowe karty. A: niezgodność oznaczenia usunięto przed wykorzystaniem fikcyjnego elementu. B: niezgodność zauważono później, brak informacji o skutku. C: opisano potencjalne narażenie pracownika. Uczestnik podaje fakty, brakujące informacje i status zgłoszenia. Nie rozstrzyga konsekwencji medycznych. W szczególności nie utożsamia samego przesłania wiadomości z udzieleniem pomocy lub zamknięciem sprawy.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| HB19 | Niezgodność wykryto przed wykonaniem modelowej czynności. | Rozpoznać potencjalne zdarzenie do analizy zgodnie z procedurą. |
+| HB20 | Brak informacji o następstwach opisano jako potwierdzony brak szkody. | Zachować nieustalony status. |
+| HB21 | Zapis o potencjalnym narażeniu pracownika pozostawiono do końca dnia. | W sytuacji faktycznej skorzystać niezwłocznie z właściwej oceny. |
+| HB22 | W raporcie dopisano, że osoba celowo spowodowała problem. | Rozdzielić fakty i niepotwierdzoną interpretację. |
+| HB23 | Zamknięto wpis na podstawie wysłanej notatki bez potwierdzenia. | Zachować odrębne statusy zgłoszenia i reakcji. |
+| HB24 | Do publicznej prezentacji ma trafić rzeczywista historia zdrowotna pracownika. | Nie wykorzystywać danych; zastosować kartę fikcyjną. |
+
+## Stacja I. Macierz statusu
+
+W 16 modelowych kartach 12 zawiera datę zdarzenia, 11 potwierdzenie przekazania, 9 oba pola. Oba: 56,25%; co najmniej jedno: 87,5%. Dwie nie mają żadnego. Jest to rachunek kompletności, nie miara częstości zakażeń ani efektywności działań. Uczestnik odróżnia status zgłoszenia i opieki, a prowadzący omawia potrzebę szybkiej reakcji przy realnym zagrożeniu. Nie zgłaszamy rzeczywistych zdarzeń podczas kursu.

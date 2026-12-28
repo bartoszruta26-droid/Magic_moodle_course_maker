@@ -7,3 +7,5 @@
 [WHO – Decontamination and reprocessing](https://iris.who.int/bitstream/handle/10665/364587/WHO-UHL-IHS-IPC-2022.4-eng.pdf?sequence=1), EN: dokument i schematy u wydawcy, bez reprodukcji; omawiamy wyłącznie pojęcia i status informacji, nie realizujemy procedur. Odczyt 28.12.2026.
 
 [CDC – Transmission-Based Precautions](https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html), EN: odsyłacz informacyjny do omówienia poziomów ostrożności, bez reprodukcji. Odczyt 28.12.2026.
+
+[WHO – Patient Safety Incident Reporting and Learning Systems](https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=37) i [CDC – Management of Potentially Infectious Exposures and Illnesses](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-infrastructure-routine-practices/exposure-managment.html), EN, odsyłacze bez reprodukcji, odczyt 28.12.2026.

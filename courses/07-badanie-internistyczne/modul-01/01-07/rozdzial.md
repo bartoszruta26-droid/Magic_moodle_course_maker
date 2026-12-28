@@ -60,6 +60,12 @@ W dokumentacji edukacyjnej warto rozpoznać, czy zapis dotyczy standardowych wym
 | Status | Podejrzenie, potwierdzona informacja i zakończenie działania to różne dane. |
 | Godność | Należy chronić prywatność i możliwość właściwego kontaktu z personelem. |
 
+## 6. Zdarzenie potencjalnie niebezpieczne i odpowiedzialność za przekazanie
+
+[WHO – Patient Safety Incident Reporting and Learning Systems][9] przedstawia zgłaszanie zdarzeń jako źródło wiedzy o zagrożeniach i możliwościach poprawy systemu. Warto rozróżnić zdarzenie, które nie dotarło do osoby objętej opieką, zdarzenie bez stwierdzonej szkody oraz zdarzenie ze szkodą. Brak odnotowanej szkody nie jest podstawą do samodzielnego uznania problemu za nieistotny. W modelach kursowych informacje o zdarzeniach mają służyć poprawie systemu, a nie pochopnemu przypisaniu winy.
+
+[CDC – Management of Potentially Infectious Exposures and Illnesses][10] wskazuje potrzebę szybkiej oceny potencjalnych narażeń zawodowych i dostępnego, poufnego sposobu zgłoszenia. Organizacja takiej pomocy zależy od właściwych procedur i kompetencji w miejscu pracy. W rzeczywistej sytuacji potencjalnego narażenia nie należy czekać na zamknięcie raportu przed skorzystaniem z właściwej pomocy. W kursie ćwiczymy wyłącznie dokumentowanie zmyślonych zdarzeń oraz identyfikację odpowiedzialnej roli. Nie wykonujemy ekspozycji, nie oceniamy zakaźności, nie określamy badań ani leczenia poekspozycyjnego.
+
 ## Źródła
 
 1. CDC. [Standard Precautions for All Patient Care][1], EN.
@@ -82,5 +88,10 @@ W dokumentacji edukacyjnej warto rozpoznać, czy zapis dotyczy standardowych wym
 8. CDC. [Precautions to Prevent Transmission, III.B][8], EN.
 [7]: https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html
 [8]: https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html
+
+9. WHO. [Patient Safety Incident Reporting and Learning Systems, s. 37][9], EN.
+10. CDC. [Management of Potentially Infectious Exposures and Illnesses][10], EN.
+[9]: https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=37
+[10]: https://www.cdc.gov/infection-control/hcp/healthcare-personnel-infrastructure-routine-practices/exposure-managment.html
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.

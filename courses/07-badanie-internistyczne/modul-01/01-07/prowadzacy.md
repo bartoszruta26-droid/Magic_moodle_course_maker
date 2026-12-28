@@ -5,3 +5,5 @@ Po dwa punkty za HB1–6, cztery za obliczenia oraz cztery za rozróżnienie sta
 Stacja D–E: po dwa punkty za HB7–12 oraz cztery za obliczenia i ograniczenie ich interpretacji. Prowadzący sprawdza poprawne rozróżnienie czyszczenia, dezynfekcji i sterylizacji oraz niepotwierdzonego i potwierdzonego statusu. Wyłącznie karty modelowe.
 
 Stacja F–G: po dwa punkty za HB13–18 i cztery za obliczenia oraz ograniczenia; oceniać rozróżnienie poziomów ostrożności i poszanowanie godności. Bez rzeczywistych procedur.
+
+Stacja H–I: po dwa punkty za HB19–24 i cztery za obliczenia oraz ograniczenia; zachować rozróżnienie potencjalnego zdarzenia i szkody, nie zastępować właściwej pomocy dokumentowaniem.
