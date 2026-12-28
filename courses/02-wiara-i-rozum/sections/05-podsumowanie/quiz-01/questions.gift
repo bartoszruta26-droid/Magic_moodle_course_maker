@@ -11,7 +11,8 @@
 // Audyt 27.12.2026: 8 nowych scenariuszy WR05-21–28; analogia, jawne przesłanki, prywatność, edycje źródłowe, korekta, przekład i dialog. Nie zmieniano wag ani progu.
 // Drugi audyt: 6 scenariuszy (11–15, 19), bardziej prawdopodobne dystraktory; WR05-12 sprawdza autonomię i samowystarczalność rozumu wg Fides et ratio 75. Zachowano wszystkie identyfikatory oraz pozycje poprawnych odpowiedzi. 
 // Audyt 28.12.2026: 24 objaśnienia odpowiedzi WR05-01–06; zachowane pytania, opcje i klucze. MoodleDocs GIFT 5.2: https://docs.moodle.org/502/en/GIFT_format
-// Audyt 28.12.2026: 24 rozwinięte objaśnienia WR05-07–10, 16–17; Fides et ratio 34, 88 (PL/EN), Gaudium et spes 36 (EN/LA). Nie zmieniano pytań, odpowiedzi ani kluczy.
+// Audyt 28.12.2026: 24 rozwinięte objaśnienia WR05-07–10, 16–17; Fides et ratio 34, 88 (PL/EN), Gaudium et spes 36 (EN/LA). Nie zmieniano pytań, odpowiedzi ani kluczy. 
+// Audyt 28.12.2026: 24 objaśnienia WR05-18, 20–24, Fides et ratio 83–84 (PL/EN), Dignitatis humanae 2: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html; bez zmiany pytań, opcji, kluczy i ustawień.
 
 ::WR05-01 Interpretacja historii::Referat określa średniowieczne dzieło mianem modelu dialogu, lecz nie znajduje tego terminu u autora. Jak poprawić przypis? {
 ~Zostawić nazwę modelu jako parafrazę autora bez wskazania miejsca#Kategoria dialogu może być użytecznym narzędziem współczesnej interpretacji, ale należy najpierw wskazać fragment, który uzasadnia jej zastosowanie. Nie wkładaj późniejszej nazwy w usta autora.
@@ -133,10 +134,10 @@
 }
 
 ::WR05-18 Granica wniosku::W pracy wykazano zgodność dwóch poglądów w opisie jednego zjawiska. Co autor może zasadnie napisać? {
-~Wszystkie twierdzenia obu tradycji są zgodne, ponieważ znaleziono wspólny przykład#Pojedynczy przypadek nie uzasadnia ogólnej tezy.
-~Zgodność nie ma żadnego znaczenia, dopóki nie przeanalizowano wszystkich sporów#Uzasadniony wniosek lokalny pozostaje wartościowy.
-~Można przypisać obu autorom identyczne pojęcia bez dalszej lektury#Zbieżność jednego wniosku nie dowodzi tożsamości metod.
-=W tym przypadku wykazano zgodność; inne przypadki wymagają odrębnego sprawdzenia#Wniosek odpowiada zakresowi przesłanek.
+~Wszystkie twierdzenia obu tradycji są zgodne, ponieważ znaleziono wspólny przykład#Wspólny przykład dowodzi zbieżności w danym zakresie. Nie sprawdza jeszcze wszystkich twierdzeń ani sposobów uzasadniania obu tradycji.
+~Zgodność nie ma żadnego znaczenia, dopóki nie przeanalizowano wszystkich sporów#Nie trzeba rozwiązać wszystkich sporów, aby uznać lokalny wynik. Zapisz warunki i ogranicz wniosek do sprawdzonego przypadku.
+~Można przypisać obu autorom identyczne pojęcia bez dalszej lektury#Podobny rezultat może wynikać z różnych założeń i metod. Przed przypisaniem identycznych pojęć odczytaj każde źródło w jego własnym kontekście.
+=W tym przypadku wykazano zgodność; inne przypadki wymagają odrębnego sprawdzenia#Dobrze. Zachowaj lokalny zakres potwierdzonej tezy i jawnie wskaż, których przypadków nie analizowano.
 }
 
 ::WR05-19 Etyka oceny::Dwie osoby przedstawiają różne stanowiska filozoficzne. Pierwsza rzetelnie dokumentuje źródła i ograniczenia, druga zgadza się z prowadzącym, ale nie przedstawia uzasadnienia. Co powinno przesądzać o ocenie pracy? {
@@ -147,38 +148,38 @@
 }
 
 ::WR05-20 Synteza końcowa::Który zestaw elementów najlepiej odróżnia samodzielną syntezę od kompilacji? {
-~Zbiór cytatów bez omówienia#Cytaty nie zastępują argumentacji.
-~Wyznanie przekonań bez uzasadnienia#Nie pokazuje toku myślenia.
-=Teza, przesłanki, źródła, kontrargument, odpowiedź i granica wniosku#Umożliwia to ocenę rzetelności myślenia.
-~Lista autorów bez odwołań#Nie pozwala sprawdzić treści.
+~Zbiór cytatów bez omówienia#Zestaw cytatów wskazuje materiał do analizy, nie przedstawia związku między przesłankami i wnioskiem. Dodaj własne uzasadnienie i odpowiedź na możliwy zarzut.
+~Wyznanie przekonań bez uzasadnienia#Ocena akademicka dotyczy argumentacji, nie deklaracji wiary. Uzasadnij tezę na podstawie sprawdzalnych źródeł i nie ujawniaj prywatnych praktyk.
+=Teza, przesłanki, źródła, kontrargument, odpowiedź i granica wniosku#Dobrze. Ta struktura pozwala prześledzić racje, rozpoznać ograniczenia i sprawdzić, czy odpowiedź rzeczywiście odnosi się do kontrargumentu.
+~Lista autorów bez odwołań#Spis autorów jest narzędziem orientacyjnym. Oznacz konkretne miejsca tekstu, odróżnij treść źródła od własnego wniosku.
 }
 
 ::WR05-21 Granice analogii::W eseju porównano zależność prawa przyrody od modelu matematycznego z zależnością istnienia świata od Boga. Autor traktuje oba stosunki jako identyczne. Jak poprawić argument? {
-~Zastąpić model matematyczny terminem teologicznym#Zmiana terminologii nie uzasadnia tożsamości relacji.
-~Stwierdzić, że różnica dziedzin wyklucza jakąkolwiek analogię#Analogia może być użyteczna, o ile jej granice są jawne.
-=Wskazać podobieństwo, różnicę i przesłankę potrzebną do przejścia między porządkami#Analogia nie jest automatycznie dowodem identyczności.
-~Ograniczyć ocenę do poprawności wzoru matematycznego#To nie wystarcza do oceny drugiej relacji.
+~Zastąpić model matematyczny terminem teologicznym#Przemianowanie modelu nie uzasadnia przeniesienia relacji na porządek metafizyczny. Zapisz, co rzeczywiście wynika z porównania.
+~Stwierdzić, że różnica dziedzin wyklucza jakąkolwiek analogię#Odmienne dziedziny nie wykluczają przydatnego porównania. Trzeba jednak wskazać podobieństwo oraz różnicę w przedmiocie i metodzie.
+=Wskazać podobieństwo, różnicę i przesłankę potrzebną do przejścia między porządkami#Dobrze. Fides et ratio 83–84 ukazuje znaczenie pytań metafizycznych i analizy języka. Odróżnij funkcję analogii od dowodu tożsamości.
+~Ograniczyć ocenę do poprawności wzoru matematycznego#Obliczenie pozwala ocenić model matematyczny, ale nie rozstrzyga dodatkowego twierdzenia o zależności istnienia.
 }
 
 ::WR05-22 Przesłanka pomostowa::Dwie osoby uznają identyczny opis historii odkrycia, ale inaczej oceniają jego znaczenie dla filozofii. Jak skonstruować tabelę argumentów? {
-=Oddzielić wspólne fakty od odmiennych przesłanek wartościujących i wynikających z nich wniosków#Pozwala to ustalić rzeczywiste miejsce sporu.
-~Porównać wyłącznie końcowe oceny bez przesłanek#Ukrywa to przyczynę rozbieżności.
-~Wybrać ocenę autora, który podaje więcej szczegółów historycznych#Bogatszy opis nie rozstrzyga dodatkowych przesłanek.
-~Zastąpić odmienny wniosek wspólnym opisem chronologii#Nie odpowiada to na pytanie o znaczenie.
+=Oddzielić wspólne fakty od odmiennych przesłanek wartościujących i wynikających z nich wniosków#Dobrze. W tabeli osobne kolumny powinny obejmować wspólne obserwacje, przyjęte przesłanki i wnioski. Dopiero wtedy można badać miejsce rozbieżności.
+~Porównać wyłącznie końcowe oceny bez przesłanek#Zestawienie samych ocen nie pozwala ustalić, czy różnica wynika z faktów, definicji, wartości czy reguły wnioskowania.
+~Wybrać ocenę autora, który podaje więcej szczegółów historycznych#Liczba szczegółów może poprawić dokumentację historyczną, ale nie rozstrzyga wartościujących przesłanek. Oceń ich związek z tezą.
+~Zastąpić odmienny wniosek wspólnym opisem chronologii#Chronologia pozostaje wspólnym materiałem, jednak nie zastępuje odpowiedzi na pytanie o znaczenie. Zapisz odrębne uzasadnienia.
 }
 
 ::WR05-23 Wolność i ocena::W pracy zaliczeniowej uczestnik nie chce ujawniać prywatnych praktyk religijnych, ale przedstawia rzetelną interpretację dokumentu i argumenty. Jak ocenić zadanie? {
-~Ograniczyć ocenę, ponieważ nie ma opisu osobistej praktyki#Taki warunek nie mierzy zdolności analizy tekstu.
-~Poprosić o szczegółową deklarację innego światopoglądu#Nie jest konieczna do wykonania zadania akademickiego.
-~Zrezygnować z oceny źródeł, by nie traktować uczestnika nierówno#Wspólne kryteria powinny nadal obowiązywać.
-=Ocenić interpretację, przesłanki i kontrargument według wspólnej rubryki bez wymuszania ujawnienia praktyk#Ocena kompetencji nie wymaga prywatnego świadectwa.
+~Ograniczyć ocenę, ponieważ nie ma opisu osobistej praktyki#Nieobecność prywatnego świadectwa nie dowodzi braku wiedzy. W świetle Dignitatis humanae 2 respektuj wolność osoby i stosuj kryteria analizy.
+~Poprosić o szczegółową deklarację innego światopoglądu#Deklaracja światopoglądu nie jest konieczna do interpretacji tekstu. Nie nakładaj dodatkowego wymogu na uczestnika ze względu na odmowę ujawnienia praktyk.
+~Zrezygnować z oceny źródeł, by nie traktować uczestnika nierówno#Równe traktowanie nie oznacza rezygnacji z rygoru merytorycznego. Oceń źródła i rozumowanie według tej samej rubryki.
+=Ocenić interpretację, przesłanki i kontrargument według wspólnej rubryki bez wymuszania ujawnienia praktyk#Dobrze. Wspólne kryteria oceny umożliwiają rozpoznanie kompetencji bez przymusu religijnego lub ujawniania prywatnych przekonań.
 }
 
 ::WR05-24 Korekta wersji::Dwie publiczne edycje dokumentu różnią się podziałem akapitów, chociaż student rozpoznaje ten sam fragment. Który przypis umożliwia kontrolę? {
-~Podać jedynie nazwę dokumentu bez miejsca#Utrudnia to odszukanie argumentu.
-=Wskazać używaną edycję i stabilny numer jednostki, zaznaczyć różnicę numeracji#Czytelnik może sprawdzić właściwy fragment i porównać wersje.
-~Podać numer strony z innej edycji niż czytana#Nie identyfikuje to pewnie miejsca użytego w pracy.
-~Zastąpić przypis odnośnikiem do wyszukiwarki#Wynik wyszukiwania nie utrwala źródła.
+~Podać jedynie nazwę dokumentu bez miejsca#Sam tytuł może prowadzić do wielu wydań. Wskaż konkretny fragment oraz źródło, z którego korzystano.
+=Wskazać używaną edycję i stabilny numer jednostki, zaznaczyć różnicę numeracji#Dobrze. Metryka wersji i jednostki redakcyjnej umożliwia kontrolę tego, czy wniosek opiera się na tej samej treści mimo różnic w układzie.
+~Podać numer strony z innej edycji niż czytana#Numer strony bez identyfikacji używanej edycji może wskazać inny tekst. Zachowaj metrykę wersji faktycznie czytanej.
+~Zastąpić przypis odnośnikiem do wyszukiwarki#Wyszukiwarka pomaga odnaleźć dokument, lecz jej wynik może się zmieniać. Odsyłaj do konkretnej edycji i miejsca w dokumencie.
 }
 
 ::WR05-25 Zakres korekty::Recenzent wykazuje błąd w jednym obliczeniu przyrodniczym użytym w pracy o relacji nauki do wiary. Co należy zrobić przed obroną? {
