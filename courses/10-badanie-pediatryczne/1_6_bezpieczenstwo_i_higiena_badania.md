@@ -88,6 +88,23 @@ W ćwiczeniu nie wykonuje się dezynfekcji, nie dobiera środków chemicznych an
 
 W dwunastu modelowych kartach dziewięć ma identyfikator, osiem potwierdzenie gotowości, sześć oba pola. Oba: 50%; co najmniej jedno: 11/12 ≈ 91,7%. Jedna karta nie zawiera żadnego. Jest to wskaźnik kompletności zapisu, nie skuteczności dezynfekcji ani bezpieczeństwa klinicznego. Po dwa punkty za kartę i cztery za obliczenie i wskazanie odpowiedzialnej osoby. Ocena dotyczy tylko fikcyjnej dokumentacji, nie uprawnień klinicznych.
 
+## 6. Stacja F. Dostępność i bezpieczeństwo przestrzeni dla dziecka i rodziny
+
+W standardach WHO poprawy jakości opieki nad dziećmi i młodymi nastolatkami, standard 8, warunki infrastrukturalne obejmują możliwość bezpiecznego i dostępnego korzystania z budynków, przestrzeń odpowiednią dla wieku oraz wsparcie opiekunów. Przestrzeń przyjazna rodzinie nie oznacza wyłącznie dekoracji lub wydzielenia miejsca zabaw. Dostępność toalety, możliwość uzyskania zrozumiałej informacji, ochrona prywatności i odpowiedni sposób zwrócenia się o pomoc mają praktyczne znaczenie dla korzystania z opieki. Wymogi należy odnosić do potrzeb konkretnej osoby i właściwych procedur organizacyjnych, bez arbitralnego wyznaczania uniwersalnych parametrów przestrzeni.
+
+Na autorskim schemacie fikcyjnego stanowiska zaznacz wejście, miejsce uzyskiwania informacji, przestrzeń oczekiwania, toaletę i stanowisko personelu. Ustal, czy z opisu wynika dostępność tych miejsc i kto jest odpowiedzialny za wyjaśnienie braków. Nie przeprowadzamy rzeczywistych testów dostępności z dziećmi ani nie fotografujemy ludzi.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| BH19 | Na planszy wskazano wejście, brak informacji o dostępnej drodze. | Oznaczyć brak; nie wnioskować o dostępności całej placówki. |
+| BH20 | Komunikat dla rodziny jest niezrozumiały dla dziecka. | Zaplanować odpowiedni do wieku wariant wyjaśnienia. |
+| BH21 | Miejsce do rozmowy znajduje się w publicznej strefie oczekiwania. | Wskazać potrzebę ochrony prywatności i ustalenia odpowiedniej przestrzeni. |
+| BH22 | Zgłoszenie bariery potraktowano jako brak współpracy dziecka. | Oddzielić barierę od zachowania; przekazać potrzebę wsparcia. |
+| BH23 | Na planie jest oznaczenie toalety, brak informacji o jej dostępności. | Rozdzielić istnienie i dostępność. |
+| BH24 | W modelu dziecko ma nagłe ciężkie objawy. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999; nie odraczać pomocy dla planu organizacyjnego. |
+
+**Rachunek kontroli:** z czternastu modelowych stanowisk 10 ma opis drogi, 9 dostępny komunikat, 6 oba pola. Oba: 42,9%; co najmniej jedno: 13/14 ≈ 92,9%. Jedno nie ma żadnego. Jest to kompletność opisu, nie formalny audyt dostępności placówki. Po dwa punkty za kartę i cztery za obliczenie wraz ze wskazaniem właściwej odpowiedzialności.
+
 ## Źródła
 
 1. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities][1], standard 8, 2018, EN.
@@ -101,5 +118,7 @@ W dwunastu modelowych kartach dziewięć ma identyfikator, osiem potwierdzenie g
 [4]: https://www.cdc.gov/infection-control/hcp/viral-respiratory-prevention/
 
 5. CDC. [Core Infection Prevention and Control Practices](https://www.cdc.gov/infection-control/hcp/core-practices/index.html), sekcje 4 i 5, EN; przygotowanie sprzętu i monitorowanie jakości, odsyłacz do źródła.
+
+6. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities, standard 8, PDF](https://iris.who.int/bitstream/handle/10665/272346/9789241565554-eng.pdf#page=103), EN, odsyłacz do źródła, sprawdzony 28.12.2026.
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna i pedagogiczna oraz Moodle otwarte.
