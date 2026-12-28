@@ -69,6 +69,21 @@ Rozporządzenie zmieniające z 24 listopada 2025 r. (Dz.U. poz. 1640) ogłoszono
 
 W 15 modelowych kartach elektronicznych 12 ma adnotację, 10 odpowiedni załącznik, osiem oba. Oba: 53,3%; co najmniej jedno: 14/15 ≈ 93,3%. Jedna karta nie zawiera żadnego. Audyt nie stwierdza zgodności całego procesu z prawem. W ćwiczeniu nie podpisuje się faktycznych dokumentów ani nie zapisuje danych pracowników. Sprawdzaj aktualny akt prawny oraz zakres obowiązków pracodawcy.
 
+## 6. Stacja C. Pierwsze i kolejne szkolenia okresowe — różne terminy
+
+Rozporządzenie dotyczące szkolenia BHP (Dz.U. 2024 poz. 1327, §14–16) różnicuje grupy pracowników i terminy. Pierwsze szkolenie okresowe osób kierujących pracownikami oraz pracodawców objętych §14 ust. 2 pkt 1 ma nastąpić w okresie do sześciu miesięcy od rozpoczęcia pracy na takim stanowisku. Dla kategorii wskazanych w pkt 2–6 termin wynosi do dwunastu miesięcy. Dalsza częstotliwość zależy od charakteru stanowiska; §15 przewiduje dla stanowisk robotniczych co najmniej raz na trzy lata, dla szczególnie niebezpiecznych prac co najmniej raz w roku, dla pozostałych grup objętych §15 ust. 2 zasadniczo raz na pięć lat, a dla administracyjno-biurowych sześć lat. Pracodawca określa częstotliwość po konsultacji z pracownikami lub przedstawicielami, biorąc pod uwagę warunki pracy. Należy sprawdzić także ustawowe wyjątki, w tym dotyczące zwolnienia określonych pracowników administracyjno-biurowych; nie stosujemy prostego automatu na podstawie nazwy stanowiska.
+
+| Karta | Modelowa sytuacja | Kierunek rozwiązania |
+|---|---|---|
+| SZ13 | Osoba kierująca rozpoczyna fikcyjnie pracę 10 stycznia. | W modelu sześciomiesięcznym granica 10 lipca; rzeczywisty termin weryfikuje odpowiedzialna osoba. |
+| SZ14 | Dla osoby z grupy objętej okresem 12 miesięcy wpisano automatycznie sześć miesięcy. | Rozpoznać różne terminy i możliwość ustalenia wcześniejszego szkolenia. |
+| SZ15 | Stanowisko nazwano robotniczym, nie ustalono charakteru pracy. | Sprawdzić faktyczny zakres i czy wykonywane są prace szczególnie niebezpieczne. |
+| SZ16 | Wszystkie grupy mają w fikcyjnym planie jednolity odstęp sześciu lat. | Wskazać potrzebę odrębnej kontroli odpowiednich przepisów. |
+| SZ17 | Osoba przedłożyła wcześniejsze zaświadczenie z innego zakładu. | Zweryfikować warunki §15 ust. 5, nie uznawać automatycznie wyjątku. |
+| SZ18 | Wynik quizu Moodle nazwano egzaminem ustawowym. | §16 reguluje egzamin i potwierdzenie ukończenia; quiz edukacyjny nie jest zaświadczeniem. |
+
+**Rachunek kontroli:** z 12 umownych kart dziewięć określa grupę stanowisk, osiem podaje datę rozpoczęcia, sześć oba. Oba: 50%; co najmniej jedno: 11/12 ≈ 91,7%. Jedna nie ma żadnego. To audyt dokumentacji, nie ocena legalności rzeczywistego zatrudnienia. Nie wystawiamy dokumentów szkoleniowych i nie ustalamy kwalifikacji pracowników. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem ograniczenia.
+
 ## Źródła
 
 1. Kodeks pracy. [Dz.U. 2026 poz. 1245, art. 237³, s. 86][1], PL.
@@ -82,6 +97,8 @@ W 15 modelowych kartach elektronicznych 12 ma adnotację, 10 odpowiedni załącz
 [4]: https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/szkolenia-w-dziedzinie-bezpieczenstwa-i-higieny-pracy
 
 5. [Dz.U. 2025 poz. 1640, §1–2 – tekst ogłoszony](https://eli.gov.pl/api/acts/DU/2025/1640/text/O/D20251640.pdf), PL; odczyt 28.12.2026.
+
+6. [Dz.U. 2024 poz. 1327, §14–16](https://eli.gov.pl/api/acts/DU/2024/1327/text.html), PL; sprawdzenie 28.12.2026, łącznie z nowelizacją §12 z 2025 r.
 
 Odczyt 28.12.2026. Przed zastosowaniem praktycznym sprawdzić aktualność aktów i uzyskać niezależny przegląd. Nie potwierdzono wykonania ustawowego szkolenia ani importu Moodle.
 
