@@ -94,6 +94,23 @@ Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie granicy wniosku
 
 [H5P — cztery pola kontekstu stresu](h5p/10_03_cztery_pola_kontekstu_stresu.h5p): klikalna plansza, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia, trzy zadania i indywidualne objaśnienia. Tekstowa alternatywa: tabela. Pakiet content-only; pilotaż i renderowanie w Moodle pozostają otwarte.
 
+## 8. Pracownia E. Obciążenie allostatyczne jako pojęcie badawcze
+
+Allostaza opisuje dostosowywanie funkcjonowania organizmu w zmiennych warunkach, a badania nad obciążeniem allostatycznym próbują opisać skumulowane oddziaływanie związane z wieloma układami fizjologicznymi. Nie jest ono równoważne subiektywnemu stresowi, pojedynczemu wynikowi kortyzolu ani rozpoznaniu choroby nadnerczy. Metaanaliza indywidualnych danych uczestników z 2023 r. obejmowała 67 126 osób z 13 kohort i 40 biomarkerów dotyczących 12 układów. Autorzy zwracają uwagę na brak jednolitej definicji używanej w dotychczasowych badaniach. Nie należy traktować uzyskanego w konkretnym zbiorze wskaźnika jako uniwersalnego narzędzia diagnostycznego.
+
+W fikcyjnych materiałach porównujemy wyłącznie skład wskaźnika i dostępność metryk, bez wyznaczania progów klinicznych. Jeżeli badanie A obejmuje osiem pól i badanie B pięć, suma zaznaczonych pól nie jest bezpośrednio porównywalna. Nawet proste przeliczenie proporcji nie rozwiązuje problemu odmiennych definicji, progów, populacji i brakujących danych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SE7 | W dwóch publikacjach użyto odmiennego zestawu biomarkerów. | Porównać definicje i sposób liczenia, nie tylko nazwę wskaźnika. |
+| SE8 | Brak wartości wpisano jako prawidłowy wynik. | Zachować brak danych i jego znaczenie. |
+| SE9 | Wynik populacyjny zamieniono na indywidualną diagnozę. | Rozdzielić cel badania od klinicznego rozpoznania. |
+| SE10 | Subiektywny stres i biomarker potraktowano jako to samo. | Opisać odrębne konstrukty i metody pomiaru. |
+| SE11 | Związek statystyczny przedstawiono jako dowód przyczyny. | Wskazać ograniczenia badania obserwacyjnego i współzmienne. |
+| SE12 | W modelu wystąpiło nagłe ciężkie pogorszenie. | W realnym przypadku natychmiast wezwać właściwą pomoc 112/999. |
+
+**Obliczenie.** W 16 modelowych raportach dwanaście podaje skład wskaźnika, dziewięć regułę brakujących danych, siedem oba. Oba: 43,75%; co najmniej jedno: 87,5%. Dwa nie mają żadnego. To audyt kompletności opisu, nie diagnoza stresu. Nie pobieramy próbek ani nie liczymy wskaźnika dla uczestników. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczenia. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Endotext. Stress: Endocrine Physiology and Pathophysiology. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/sites/books/NBK278995/).
@@ -105,5 +122,7 @@ Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie granicy wniosku
 
 7. Stalder T i wsp. Assessment of the cortisol awakening response: Expert consensus guidelines. Psychoneuroendocrinology. 2016;63:414–432. [PubMed](https://pubmed.ncbi.nlm.nih.gov/26563991/), EN.
 8. Stalder T i wsp. Evaluation and update of the expert consensus guidelines for the assessment of the cortisol awakening response. [PubMed](https://pubmed.ncbi.nlm.nih.gov/36252387/), 2022, EN. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+9. [Towards a consensus definition of allostatic load: a multi-cohort, multi-system, multi-biomarker individual participant data (IPD) meta-analysis](https://pubmed.ncbi.nlm.nih.gov/37100008/). 2023, EN; odsyłacz do publikacji, odczyt 28.12.2026.
 
 Dostęp: 24–28.12.2026. Wymagane niezależna recenzja kliniczna i sprawdzenie importu do Moodle.
