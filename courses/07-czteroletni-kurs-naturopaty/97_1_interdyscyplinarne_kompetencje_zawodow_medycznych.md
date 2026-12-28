@@ -87,6 +87,25 @@ Jeżeli osoba odmawia określonej czynności lub potrzebuje pomocy komunikacyjne
 
 Plan rozwoju indywidualnego: wskaż, w jakim zakresie chcesz rozwijać kompetencje, jakie kwalifikacje rzeczywiście posiadasz, które działania wymagają dalszej formalnej edukacji i jakie źródło potwierdza wymagania. Weryfikuj aktualność przepisów przed zastosowaniem, a nie tylko przy pierwszym czytaniu rozdziału. W razie wątpliwości co do uprawnień skorzystaj z kompetentnej porady prawnej lub właściwej instytucji.
 
+## 7. Stacja V. Dokument kwalifikacji, wpis do rejestru i czynność zawodowa
+
+W [ustawie o niektórych zawodach medycznych, art. 2][9], w brzmieniu ogłoszonego tekstu jednolitego, rozróżnia się warunki dotyczące osoby wykonującej zawód oraz wpis do Centralnego Rejestru Osób Uprawnionych do Wykonywania Zawodu Medycznego. [Informacja Ministerstwa Zdrowia o rejestrze][3] wyjaśnia znaczenie spełnienia wymagań i uzyskania wpisu przed rozpoczęciem pracy w regulowanym zawodzie, z uwzględnieniem przepisów szczególnych. W ELI sprawdzono 28.12.2026 status tekstu jednolitego Dz.U. 2025 poz. 1730 i rozporządzenia Dz.U. 2025 poz. 626. Status obu aktów oznaczono jako obowiązujący; przy realnej sprawie należy sprawdzić także przepisy zmieniające i datę, na którą dotyczy ocena. Zakres szczegółowych czynności pozostaje odrębnym pytaniem od istnienia wpisu. Nie sprawdzamy konkretnych osób i nie składamy wniosków.
+
+### Matryca czterech pól
+
+Prowadzący daje grupie trzy anonimowe karty z oznaczeniami K, R i Z. Pierwsza opisuje fikcyjny rodzaj dokumentu, druga nieustalony status rejestracyjny, trzecia zadanie do uzgodnienia z zespołem. Uczestnik wpisuje cztery pola: podstawa i data, kwalifikacja, status wymagany prawem oraz właściwy zakres czynności. Nie wypełnia autentycznych formularzy rejestrowych ani nie tworzy dokumentu udającego urzędowy dyplom. Przy braku potwierdzenia nie przypisuje uprawnień, a przy aktualnym nagłym zagrożeniu w realnej sytuacji pierwszeństwo ma odpowiednia pomoc.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KZ1 | Wysłano wniosek o wpis, brak potwierdzenia wpisu. | Rozróżnić wniosek i wymagany status. |
+| KZ2 | Wpis dotyczący określonego zawodu przedstawiono jako uprawnienie do wszystkich czynności medycznych. | Sprawdzić właściwy zakres oraz warunki szczególne. |
+| KZ3 | Certyfikat kursu autorskiego opisano jako dyplom państwowy. | Rozdzielić rodzaje dokumentów. |
+| KZ4 | Załącznik rozporządzenia dotyczący innego zawodu przeniesiono na osobę z innym przygotowaniem. | Ustalić właściwą normę; nie sumować kompetencji. |
+| KZ5 | Podano akt bez daty oceny i wersji. | Sprawdzić aktualność i zakres obowiązywania. |
+| KZ6 | W scenariuszu członkowie zespołu dyskutują o kwalifikacjach mimo ciężkiego zagrożenia życia. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+W 20 fikcyjnych rekordach 16 ma podstawę prawną, 12 potwierdzony status, 10 oba pola. Oba: 50%; co najmniej jedno: 90%; dwa bez żadnego. Jest to audyt informacji, nie odsetek osób uprawnionych do wykonywania zawodu. Po dwa punkty za kartę i cztery za rachunek i ograniczenie. [H5P: cztery pola kompetencji](h5p/97_01_cztery_pola_kompetencji.h5p) — hotspoty, cztery obrazy etapów, autorski GIF 3,2 s i trzy pytania; tekstowa alternatywa w tabeli. Import i renderowanie wymagają pilotażu.
+
 ## Bibliografia
 
 1. Obwieszczenie Marszałka Sejmu RP z 7 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o niektórych zawodach medycznych. Dz.U. 2025 poz. 1730. https://eli.gov.pl/eli/DU/2025/1730/ogl
@@ -97,5 +116,9 @@ Plan rozwoju indywidualnego: wskaż, w jakim zakresie chcesz rozwijać kompetenc
 6. Zintegrowana Platforma Edukacyjna. Egzamin zawodowy – Technik masażysta MD [Internet; dostęp 2026-12-23]. https://zpe.gov.pl/a/egzamin-zawodowy/DguU25Xdv
 7. Zintegrowana Platforma Edukacyjna. Egzamin zawodowy – Terapeuta zajęciowy MD [Internet; dostęp 2026-12-23]. https://zpe.gov.pl/a/egzamin-zawodowy/DGjj49QcI
 8. Centralna Komisja Egzaminacyjna. Opiekun medyczny (MED.14) – informator dla kształcenia rozpoczętego od 1 lutego 2025 r. [Internet; dostęp 2026-12-23]. https://egzaminy.gov.pl/cke/arkusze/2026-2027/egzamin-zawodowy/opiekun-medyczny-med14-obowiazuje-dla-ksztalcenia-rozpoczetego-od-1-lutego-2025-r/opiekun-medyczny-kwalifikacja-med-14-po-01-02-25
+
+9. Ustawa o niektórych zawodach medycznych, tekst jednolity Dz.U. 2025 poz. 1730, [art. 2][9], PL, odczyt 28.12.2026.
+
+[9]: https://eli.gov.pl/api/acts/DU/2025/1730/text/I/D20251730.pdf#page=11
 
 **Przed publikacją:** niezależna recenzja prawna i kliniczna, weryfikacja aktualnych aktów i warunków szczególnych, recenzja dydaktyczna i import Moodle. Diagram ma alternatywę tekstową; nie potwierdzono renderowania.
