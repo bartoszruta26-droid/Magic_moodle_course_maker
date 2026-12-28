@@ -7,3 +7,6 @@
 - [Engineering Statics – Couples](https://engineeringstatics.org/Chapter_04-couples.html), [NIST SP 330, Section 2](https://www.nist.gov/pml/special-publication-330/sp-330-section-2), EN, stacje C1–C2, odrębne warunki równowagi i jednostki SI; odczyt 28.12.2026, odsyłacze bez reprodukcji.
 
 - [OpenStax University Physics 10.8](https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion), EN, stacje D1–D2, różnice między momentem, pracą i mocą; odczyt 28.12.2026, odsyłacz bez kopiowania rycin lub zadań.
+
+- [OpenStax 10.4](https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy), [NIST TN1297](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-2-classification-components-uncertainty), EN, stacje E–F: jednostki i metryka wyniku; odsyłacze zachowane z rozdziału.
+- [JCGM GUM-1:2023, 5.3](https://www.bipm.org/documents/20126/2071204/JCGM_GUM-1.pdf/74e7aa56-2403-7037-f975-cd6b555b80e6?version=2.1#page=13) i [NIST, propagacja niepewności](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty), EN; stacje G1–G2, założenia modeli i granice wniosków. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.

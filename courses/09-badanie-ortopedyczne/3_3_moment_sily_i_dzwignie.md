@@ -180,6 +180,36 @@ Wszystkie liczby w poniższej tabeli są umownymi danymi odczytanymi z papierowe
 
 Zadanie końcowe: napisz metrykę dwóch fikcyjnych rekordów obejmującą jednostkę, źródło, punkt odniesienia oraz niewiadomą. Oceniaj poprawność i granice rozumowania bez przeprowadzania pomiaru ani projektowania urządzeń. H5P i rycina pozostają bez zmian.
 
+## 3.3.8. Pracownia G. Założenia modelu i zakres możliwego wyniku
+
+Model matematyczny obejmuje przyjętą zależność między wielkościami wejściowymi i wielkością obliczaną. W przypadku momentu siły takie informacje jak położenie osi, kierunek siły i ramię prostopadłe mają odrębne znaczenie. Nie wystarczy dopisać do wyniku jednostki: potrzebna jest również metryka modelu. W przewodniku JCGM GUM-1 z 2023 r. [10] wskazano, że model pomiaru powinien uwzględniać istotne wielkości wpływające na wynik. NIST TN 1297 [11] opisuje propagację niepewności, czyli uwzględnienie wpływu niepewności zmiennych wejściowych na wynik. W zależności od danych należy również uwzględniać ich wzajemne zależności. Nie jest to zezwolenie na przypisywanie fikcyjnym liczbom statusu rzeczywistych pomiarów.
+
+Rozróżniamy trzy typy liczbowych informacji: wartość przyjętą dokładnie w zadaniu, zakres rozważanych wartości i oszacowanie niepewności na podstawie rzeczywistych danych. Przykład zakresowy nie dostarcza automatycznie rozkładu prawdopodobieństwa ani przedziału ufności. Nie wiadomo, czy wszystkie kombinacje zmiennych są równie prawdopodobne. W kursie nie wyznaczamy parametrów rzeczywistych obciążeń i nie przeprowadzamy żadnych pomiarów.
+
+### Stacja G1 — zakres abstrakcyjnej zmiennej
+
+W modelu czysto matematycznym przyjmij dodatnie zmienne x i y, a wielkość z określ jako ich iloczyn. Wariant A: x od 2 do 3, y = 4. Wariant B: x od 2 do 3, y od 4 do 5, przy umownym dopuszczeniu wszystkich kombinacji. Wynik:
+
+| Wariant | Minimum z | Maksimum z |
+|---|---:|---:|
+| A | 2 × 4 = 8 | 3 × 4 = 12 |
+| B | 2 × 4 = 8 | 3 × 5 = 15 |
+
+Nie są to wartości sił, momentów ani parametrów człowieka. Otrzymane granice są wynikiem zadanego zakresu, nie oszacowaniem 95-procentowego przedziału ufności. Jeżeli zmienne mogą przyjmować wyłącznie określone pary wartości, granice także mogą się zmienić.
+
+### Stacja G2 — sześć kart założeń
+
+| Karta | Materiał fikcyjny | Rozwiązanie modelowe |
+|---|---|---|
+| DS31 | Zmieniono założenia, ale zachowano poprzednią metrykę wyniku. | Oznaczyć wersję modelu i powtórzyć rachunek w nowych założeniach. |
+| DS32 | Z dowolnego przedziału wartości wyprowadzono prawdopodobieństwo 95%. | Brak rozkładu i odpowiedniej podstawy statystycznej. |
+| DS33 | Dwa wejścia uznano za niezależne bez danych. | Zapisać nieznaną zależność i jej znaczenie. |
+| DS34 | Jedna liczba ma być wynikiem dla wszystkich możliwych konfiguracji. | Rozróżnić konkretny wariant i zakres modeli. |
+| DS35 | Brak wartości wejściowej zastąpiono jej środkiem bez uzasadnienia. | Nie tworzyć wartości pomiarowej na podstawie domysłu. |
+| DS36 | Założenia modelu uznano za potwierdzenie bezpieczeństwa klinicznego. | Odrzucić taki wniosek; model matematyczny nie określa tolerancji tkanek. |
+
+Uczestnik podaje dla dwóch kart rodzaj wielkości, założenia, źródło i jedno ograniczenie. Oceniana jest poprawność matematyczna i jawność założeń; żadnych prób obciążeniowych, pomiarów osób ani projektowania sprzętu. H5P i rycina pozostają bez zmian.
+
 ## Źródła
 
 1. OpenStax. [University Physics Volume 1, 10.6 Torque](https://openstax.org/books/university-physics-volume-1/pages/10-6-torque), EN.
@@ -195,5 +225,8 @@ Zadanie końcowe: napisz metrykę dwóch fikcyjnych rekordów obejmującą jedno
 
 8. NIST. [TN 1297, 2. Classification of Components of Uncertainty](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-2-classification-components-uncertainty), EN, odczyt 28.12.2026.
 9. NIST. [Unit Conversion](https://www.nist.gov/pml/owm/metric-si/unit-conversion), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+10. JCGM. [Guide to the expression of uncertainty in measurement, Part 1: Introduction, 2023, 5.3](https://www.bipm.org/documents/20126/2071204/JCGM_GUM-1.pdf/74e7aa56-2403-7037-f975-cd6b555b80e6?version=2.1#page=13), EN.
+11. NIST. [TN 1297, Appendix A: Law of Propagation of Uncertainty](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty), EN. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026. Źródła jako odsyłacze, rycina i przykłady własne. Cel 2500–3500 słów, niezależna recenzja i renderowanie Moodle otwarte.
