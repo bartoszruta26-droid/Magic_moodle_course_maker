@@ -105,6 +105,34 @@ Fikcyjna osoba prosi wspólnotę o obecność podczas długiego oczekiwania na w
 
 Po dwa punkty za wskazanie rozróżnienia w każdej karcie, cztery za uzasadnienie źródłowe oraz cztery za poszanowanie wolności i ograniczeń własnej roli. Nie ocenia się osobistych przeżyć religijnych. H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą tekstową.
 
+## 8. Pracownia F — wytrwałość w modlitwie i odpowiedzialność za codzienność
+
+[KKK 2742–2745][10] oraz [katecheza Franciszka z 9 czerwca 2021 r.][11] rozpatrują modlitwę nieustanną w powiązaniu z całym życiem chrześcijańskim. Wytrwałość nie jest konkurencją o liczbę godzin poświęconych na praktyki religijne. W ujęciu katechezy Franciszka także praca oraz codzienna odpowiedzialność za innych mają właściwe miejsce; modlitwa nie powinna stać się ucieczką od rzeczywistości. W kontekście towarzyszenia choremu trzeba odróżnić duchową postawę osoby wierzącej od fizycznych możliwości uczestnictwa, organizacyjnych obowiązków opiekunów i potrzeb odpoczynku.
+
+### Stacja F1. Plan pomocy bez rywalizacji
+
+Fikcyjna wspólnota przygotowuje plan tygodnia, w którym trzy osoby deklarują gotowość do dobrowolnego wsparcia. Pierwsza może pomóc przy zakupach, druga zna sposób kontaktowania się z kapelanem, trzecia ma czas na rozmowę. Osoba potrzebująca prosi o ograniczenie wizyt i zachowanie dyskrecji. Zadaniem kursanta jest stworzenie planu obejmującego tylko zaakceptowane działania, z możliwością ich późniejszej zmiany. Nie ustala liczby modlitw jako warunku otrzymania pomocy, nie wprowadza obowiązkowych świadectw ani nie angażuje uczestników w rzeczywiste działania wobec chorych.
+
+| Element planu | Przykładowe kryterium organizacyjne |
+|---|---|
+| Odpowiedzialność | Zadanie uzgodnione z osobą, która może je wykonać. |
+| Ciągłość | Możliwość bezpiecznego zastępstwa, gdy opiekun odpoczywa. |
+| Dostępność | Forma kontaktu dostosowana do wyrażonych potrzeb. |
+| Poufność | Minimalny zakres przekazywanych informacji. |
+
+### Stacja F2. Sześć kart decyzji
+
+| Karta | Dane modelowe | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| MW19 | Organizator odwołuje wcześniej uzgodnioną pomoc, ponieważ chce przedłużyć spotkanie modlitewne. | Ustalić zastępstwo lub dotrzymać zobowiązania; modlitwa i odpowiedzialność nie wykluczają się. |
+| MW20 | Osoba zmęczona chorobą wybiera krótsze spotkanie. | Dostosować czas, nie przypisywać tej decyzji braku wytrwałości. |
+| MW21 | Opiekun potrzebuje odpoczynku i prosi o zmianę dyżuru. | Uzgodnić realne zastępstwo bez moralizowania. |
+| MW22 | Uczestnik chce porównać jakość wiary na podstawie liczby spotkań. | Odrzucić taki wskaźnik; frekwencja nie mierzy relacji z Bogiem. |
+| MW23 | Osoba prosi o wycofanie zgody na odwiedziny. | Zaktualizować plan, nie wymuszać uzasadnienia religijnego. |
+| MW24 | Pomoc zorganizowano, lecz zabrakło odpowiedzialnej osoby za potwierdzenie terminu. | W projekcie przypisać konkretne zadanie; nie mylić deklaracji dobrej woli z wykonaniem działania. |
+
+Prowadzący sprawdza, czy uczestnik potrafi odnieść plan do KKK i odróżnić normy nauczania od lokalnych decyzji organizacyjnych. Uczestnik uzasadnia dwie zmiany planu i wskazuje, jak uszanować odmienną decyzję osoby potrzebującej. Oceniamy rozwiązania, nie osobiste praktyki duchowe. 
+
 ## Źródła
 
 1. KKK. [Foundations in the economy of salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), 1508, 1510–1511, EN.
@@ -123,5 +151,10 @@ Po dwa punkty za wskazanie rozróżnienia w każdej karcie, cztery za uzasadnien
 9. KKK. [Filial Trust][9], 2734–2737, EN.
 [8]: https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_one/article_3/ii_prayer_of_petition.html
 [9]: https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_three/article_2/iii_filial_trust.html
+
+10. KKK. [Persevering in Love][10], 2742–2745, EN.
+11. Franciszek. [Audiencja generalna, 9.06.2021][11], EN.
+[10]: https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_three/article_2/iv_perservering_in_love.html
+[11]: https://www.vatican.va/content/francesco/en/audiences/2021/documents/papa-francesco_20210609_udienza-generale.html
 
 Odsyłacze zweryfikowano 28.12.2026; bez kopiowania grafik i nagrań. Autorskie grafiki H5P są modelami pojęciowymi. Cel objętości tematu 2500–3500 słów; dalsza rozbudowa, niezależna recenzja i pilotaż Moodle pozostają otwarte.
