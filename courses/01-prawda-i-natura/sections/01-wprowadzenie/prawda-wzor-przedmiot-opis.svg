@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img" aria-labelledby="t d">
+<title id="t">Wzór, przedmiot i opis</title>
+<desc id="d">Plan P ma dwa trójkąty. Przedmiot O trzy. Opis S podaje trzy. R: P i O niezgodne, O i S zgodne.</desc>
+<rect width="840" height="420" fill="#edf2f7"/>
+<text x="32" y="40" font-family="sans-serif" font-size="24" font-weight="bold" fill="#152b41">Dwie relacje, jeden przedmiot</text>
+<g font-family="sans-serif" fill="#152b41" font-size="20">
+<rect x="32" y="66" width="360" height="135" rx="12" fill="#dbeafe" stroke="#355f8b" stroke-width="2"/>
+<text x="52" y="99" font-weight="bold">P · Wzór</text>
+<path d="M75 165L95 120 115 165Z M145 165L165 120 185 165Z" fill="#355f8b"/>
+<rect x="448" y="66" width="360" height="135" rx="12" fill="#fff1d1" stroke="#8c6127" stroke-width="2"/>
+<text x="468" y="99" font-weight="bold">O · Przedmiot</text>
+<path d="M491 165L511 120 531 165Z M561 165L581 120 601 165Z M631 165L651 120 671 165Z" fill="#8c6127"/>
+<rect x="32" y="222" width="360" height="135" rx="12" fill="#dff4e3" stroke="#386245" stroke-width="2"/>
+<text x="52" y="255" font-weight="bold">S · Opis</text>
+<text x="52" y="294">„Trzy trójkąty”</text>
+<text x="52" y="324">Opis się zgadza z O</text>
+<rect x="448" y="222" width="360" height="135" rx="12" fill="#eae4fa" stroke="#685585" stroke-width="2"/>
+<text x="468" y="255" font-weight="bold">R · Dwa porównania</text>
+<text x="468" y="294">P–O: niezgodne (2/3)</text>
+<text x="468" y="324">O–S: zgodne (3/3)</text>
+<path d="M398 133H440 M430 124L440 133 430 142" stroke="#152b41" stroke-width="3" fill="none"/>
+</g>
+<text x="32" y="393" font-family="sans-serif" font-size="18" fill="#152b41">Autorski papierowy model cech wytworu, nie model osoby ani Boga</text>
+</svg>

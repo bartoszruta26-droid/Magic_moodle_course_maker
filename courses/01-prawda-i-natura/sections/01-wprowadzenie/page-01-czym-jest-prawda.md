@@ -251,3 +251,72 @@ Dodatkowe ćwiczenie [H5P — Prawda i prawdomówność](h5p-02/content.h5p) zaw
 
 **Podsumowanie:** troska o prawdę obejmuje nie tylko sprawdzanie twierdzeń, lecz także odpowiedzialność za sposób, w jaki mówimy, przytaczamy, obiecujemy i korygujemy błędy. Szacunek dla prawdy i godności wymaga precyzji oraz rozróżniania tego, co wiemy, od tego, czego dopiero chcemy się dowiedzieć.
 
+
+
+## 🧭 Pracownia źródłowa: wytwór wobec wzoru, poznanie wobec rzeczy
+
+W pierwszym opracowaniu trzech rejestrów prawdy wspomnieliśmy *Summa theologiae* I, q. 16, a. 1–2. Teraz odczytamy dokładniej jedno z rozróżnień artykułu pierwszego. Tomasz z Akwinu opisuje relację rzeczy do intelektu, od którego zależy jej postać, oraz odmienną relację do intelektu, który tę rzecz poznaje. Jako przykład pierwszego rodzaju zależności wskazuje dom i intelekt architekta, zaś w drugim przypadku chodzi o poznającego, od którego dany dom nie zależy. Mówienie o prawdzie wytworu w odniesieniu do zamysłu jego twórcy nie jest tym samym, co mówienie o prawdzie poznania rzeczy. W artykule tym prawda znajduje się pierwotnie w intelekcie; wtórnie przypisuje się ją rzeczom ze względu na ich relację do intelektu będącego ich zasadą.
+
+W I, q. 21, a. 2 Akwinata powraca do tego rozróżnienia, używając pojęć miary i reguły. Intelekt otrzymujący poznanie od rzeczy jest w odmiennym stosunku od intelektu, który stanowi zasadę powstania wytworu. Jest to fragment historycznego rozumowania metafizyczno-teologicznego, a nie teoria współczesnej kontroli jakości. Nie przenosimy dalszych wniosków autora na obecne prawo, obowiązek posłuszeństwa ani status jakiejkolwiek osoby. Również w q. 16 Akwinata umieszcza w szerszym kontekście teologicznym relację rzeczy naturalnych do intelektu Bożego. Nie budujemy papierowego modelu Boga: ograniczamy przykład wyłącznie do dwóch odmiennych relacji w obrębie ludzkich wytworów i opisów. KKK 2465–2470 przedstawia oficjalne katolickie nauczanie o prawdzie i prawdomówności; nie ustanawia klasyfikatora osób według zgodności z projektem.
+
+### 🗂️ Dwie zgodności na trzech kartach
+
+Przyjmujemy zamknięty model kartonowych znaków. P zawiera plan wymyślonego przedmiotu, O zawiera ustaloną postać tego przedmiotu, S jest jego opisem. W każdym zadaniu wskazano tę samą cechę, o której mówią te karty. Porównanie P i O jest pytaniem o wykonanie zgodne z zamysłem. Porównanie O i S jest pytaniem o prawdziwość opisu stanu. Wspólny element O nie czyni obu pytań identycznymi. Zmienienie opisu nie zmienia automatycznie rzeczy, a zmienienie planu nie potwierdza jeszcze, że rzecz się zmieniła. Nie twierdzimy, że zapis P jest przez to sam w sobie prawdziwym lub fałszywym sprawozdaniem ze stanu O: jego funkcją w ćwiczeniu jest określenie projektowanego wyniku.
+
+| Pole | Funkcja | Porównanie |
+|---|---|---|
+| P | Przedmiot zaplanowany | Wzór wydrukowany wcześniej |
+| O | Przedmiot zastany | Cecha podana na osobnej karcie |
+| S | Zdanie o stanie przedmiotu | Opis tej określonej cechy |
+| R | Dwie odrębne odpowiedzi | P–O i O–S, albo brak podstawy do porównania |
+
+![Trzy karty P, O, S oraz oddzielne pole R; wzór i opis odnoszą się do przedmiotu w odmienny sposób.](prawda-wzor-przedmiot-opis.svg)
+
+```mermaid
+flowchart LR
+ P["📐 P: wzór"] --> O["📦 O: przedmiot"]
+ O --> S["📄 S: opis"]
+ P --> R["🔍 R: dwa porównania"]
+ O --> R
+ S --> R
+```
+
+Alternatywa: najpierw ustalamy oddzielnie wzór, przedmiot i opis. Porównujemy wzór z przedmiotem, potem opis z przedmiotem. Strzałki pokazują role w modelu, nie nieuchronne następstwo ani prawny obowiązek.
+
+### ✅ Rozwiązany przykład W: znaczek z wystawy
+
+Na planie P wydrukowano „dwa trójkąty”. Karta O pokazuje trzy trójkąty. Opis S brzmi „na znaczku są trzy trójkąty”. Odpowiedź R składa się z dwóch części. W pierwszej wskazujemy niezgodność O z P; w drugiej zgodność S z O. Rzetelny opis może więc poinformować o odstępstwie od planu. Nie należy zmieniać opisu na „dwa trójkąty”, aby uczynić cały zapis zgodnym z pierwotnym zamysłem. Tak zmieniony opis odpowiadałby P, ale nie O. Nie oznacza to, że sam plan jest fałszywym zdaniem o rzeczywistości: w zadaniu nie pełnił funkcji sprawozdania. Druga możliwa karta O z dwoma trójkątami byłaby zgodna z planem; opis z trzema pozostawałby jednak nieprawdziwy. Dwa kontrmodele pokazują niezależność porównań. W modelu nie używamy etykiet „dobry” i „zły” dla ludzi, lecz wyłącznie określeń zgodności cech kartek.
+
+### ✍️ Praca własna: cztery stanowiska
+
+**1. Dwie zgodności, cztery warianty.** Plan P zawiera dwa kwadraty. Warianty O–S: (a) O dwa, S dwa; (b) O dwa, S cztery; (c) O cztery, S cztery; (d) O cztery, S dwa. a) Narysuj tabelę czterech wariantów. b) Uzupełnij dla każdego pola P–O i O–S słowem „zgodne” albo „niezgodne”. c) Wybierz dwa warianty o identycznym opisie, lecz różnym stanie; wyjaśnij, dlaczego samo S nie ustala obu odpowiedzi. Każdy wariant to osobna fikcja, nie etapy zmiany przedmiotu.
+
+**2. Zmiana wzoru, nie przedmiotu.** P1 przewiduje koło, P2 przewiduje trójkąt; O przedstawia koło, S informuje o kole. Oba wzory są zachowane jako osobne kartki z numerami. a) Oblicz zgodności dla P1 i P2. b) Czy prawdziwość S zmienia się przy tej zmianie punktu odniesienia? c) Sformułuj podpis odróżniający zmianę wzoru od zmiany przedmiotu. Nie przyjmuj, że P2 zastąpił P1: w zadaniu oba wzory są jedynie porównywane.
+
+**3. Brak karty stanu.** Zostały P z dwiema gwiazdami oraz opis S z dwiema gwiazdami. O jest niedostępne w wymyślonym zestawie. a) Czy zgodność P i S rozstrzyga obie relacje? b) Podaj dwa hipotetyczne uzupełnienia O, przy których odpowiedzi będą się różniły. c) Napisz dokładny komunikat: co ustalono, czego nie ustalono i jakiego rodzaju kartki brakuje. W tej stacji nie wolno utożsamiać braku karty z zerem przedmiotów.
+
+**4. Własny kontrprzykład i lektura źródła.** Karta T zawiera parafrazę fragmentu q. 16 a.1 o domu i dwóch relacjach intelektu, karta K odnosi się do KKK 2468, a karta E opisuje autorski model P–O–S. a) Dopasuj źródło historyczne, oficjalne nauczanie i narzędzie dydaktyczne. b) Zmień kolor fikcyjnego znaczka, pozostawiając ten sam wzór i opis; zaproponuj zestaw, w którym zmienią się oba porównania. c) Wyjaśnij, dlaczego zgodność kartonowego wytworu z wzorem nie dowodzi niczego o godności, sumieniu lub wierze człowieka.
+
+### 🔑 Klucz i samokontrola
+
+1. (a) tak/tak, (b) tak/nie, (c) nie/tak, (d) nie/nie. Warianty (b) i (c) mają ten sam opis „cztery”, ale odmienny O; różnią się obie odpowiedzi. Samo S nie dowodzi wykonania planu.
+2. Przy P1 oba porównania są zgodne; przy P2 pierwsze jest niezgodne i drugie zgodne. S nadal dotyczy koła, a O się nie zmieniło. Różny wzór jest różnym punktem porównania, nie nową obserwacją.
+3. Nie. O z dwiema gwiazdami daje tak/tak, O z trzema nie/nie. Wiemy, że P i S opisują tę samą liczbę; nie ustalono, czy którakolwiek odpowiada przedmiotowi. Brakuje O.
+4. T jest tekstem historycznym w parafrazie, K odwołaniem do oficjalnego nauczania, E autorską analogią. Jeżeli P, wcześniejsze O i S oznaczają kolor A, oba porównania dają zgodność. Po zmianie tylko O na kolor B oba dają niezgodność. Dydaktyczny opis cech przedmiotów nie może stanowić skali osoby.
+
+Samokontrola: umiem wyjaśnić odmienność miary wytworu i miary opisu; potrafię skonstruować dwa kontrmodele; przy braku O nie zastępuję obserwacji planem; odróżniam argument filozoficzny, nauczanie i model. W każdym punkcie zaznacz „potrafię wyjaśnić” lub „wracam do W”. Nie oceniamy przekonań uczestnika.
+
+### 🎨 Interaktywny materiał
+
+[Pakiet H5P](h5p-01/prawda-wzor-przedmiot-opis.h5p) zawiera mapę z czterema punktami odkrywania, cztery ręcznie przełączane plansze P–O–S–R, trzy pytania z wyjaśnieniami i oryginalną niemą animację GIF (cztery klatki po 1,8 s bez zapętlenia). Tabela i stanowiska zapewniają równoważny odczyt statyczny. Pakiet sprawdzono statycznie, nie wykonywano importu ani renderu Moodle.
+
+### 🌍 Źródła
+
+- [Tomasz z Akwinu, *Summa theologiae* I, q.16 a.1](https://www.newadvent.org/summa/1016.htm), historyczny tekst EN, relacja rzeczy do intelektu.
+- [*Summa theologiae* I, q.21 a.2](https://www.newadvent.org/summa/1021.htm), historyczny tekst EN, dwa znaczenia miary w argumentacji autora.
+- [KKK 2465–2470](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.index.html), oficjalne nauczanie EN i inne języki.
+- [Thomas Aquinas, Summa Theologiae, Prima pars, q.16–17](https://www.youtube.com/watch?v=S2QLgwzj6mE), Gregory B. Sadler, EN, wykład z kursu 2013, komentarz o prawdzie i fałszu.
+- [Thomistic Epistemology](https://podcast.thomisticinstitute.org/videos/thomistic-epistemology-aquinas-101/), Thomistic Institute, EN, film kontekstowy, data dzienna niepotwierdzona.
+- [God’s Knowledge](https://podcast.thomisticinstitute.org/videos/gods-knowledge-aquinas-101/), Thomistic Institute, EN, film o odrębności porządków poznania, data dzienna niepotwierdzona.
+
+Zweryfikowano publiczne metadane tych trzech zasobów multimedialnych, nie potwierdzono swobodnej licencji, odtworzenia ani napisów. Wszystkie wizualizacje są autorskie; nie kopiowano materiałów wideo i nie przypisuje się modelowi statusu nauczania Kościoła.
