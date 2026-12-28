@@ -131,6 +131,23 @@ Globalna strategia WHO dotycząca medycyny tradycyjnej, komplementarnej i integr
 
 **Ćwiczenie:** w modelowych pięciu zadaniach cztery mają potwierdzonego właściciela, ale tylko dwa są wykonane. Pokrycie odpowiedzialności wynosi 80%, wykonanie 40%; żaden wskaźnik nie mierzy skuteczności leczenia. Wskaż jedno pytanie do osoby właściwej za koordynację. [H5P: cztery pola planowania opieki](h5p/98_01_cztery_pola_planowania_opieki.h5p) — klikalna plansza, etapy, animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Pakiet content-only, renderer i Moodle otwarte; ćwiczenie wyłącznie fikcyjne.
 
+## 9. Pracownia E. Zamknięcie pętli przekazu i odpowiedzialność
+
+AHRQ w programie TeamSTEPPS rozróżnia przekaz odpowiedzialności przy zmianie opieki (*handoff*) od potwierdzenia, że komunikat został właściwie zrozumiany (*check-back*) [8,9]. Wiadomość wysłana elektronicznie nie jest jeszcze dowodem odebrania, zrozumienia ani przyjęcia zadania. Uczymy się tych rozróżnień w ramach karty wsparcia organizacyjnego; nie przekazujemy uprawnień klinicznych osobie, która nie ma odpowiednich kwalifikacji. Nie kontaktujemy rzeczywistych placówek ani nie udostępniamy danych pacjentów.
+
+Prowadzący rozdziela role: osoba zgłaszająca lukę, odbiorca uprawniony do jej oceny i obserwator. Fikcyjna karta zawiera wyłącznie kod sprawy, uzgodniony zakres i czas. Odbiorca odtwarza sens pytania, nadawca potwierdza lub koryguje jego rozumienie. Jeżeli odpowiedzialność nie została przyjęta, status zadania pozostaje otwarty i wymaga wyjaśnienia właściwej drogi przekazu. Nie każda sprawa musi wymagać tego samego trybu, a stan nagły nie czeka na zwykłą korespondencję.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MI13 | Wysłano prośbę do poradni, nie potwierdzono jej otrzymania. | Rozdziel wysłanie i odebranie; zachowaj otwarty status. |
+| MI14 | Odbiorca potwierdził wiadomość, ale zrozumiał inny termin. | W symulacji skoryguj rozbieżność i ponownie uzgodnij treść. |
+| MI15 | Odbiorca zrozumiał pytanie, lecz nie należy do właściwego zespołu. | Nie utożsamiaj zrozumienia z kompetencją do rozstrzygnięcia. |
+| MI16 | Pacjent nie zgodził się na ujawnienie szczegółów osobie trzeciej. | Respektuj zakres zgody i właściwe podstawy udostępniania. |
+| MI17 | Termin planu zmienił się, ale wcześniejszy odbiorca nie wie o zmianie. | Zachowaj wersje i uzgodnij aktualny zakres odpowiedzialności. |
+| MI18 | Fikcyjna osoba traci przytomność podczas oczekiwania na odpowiedź. | W rzeczywistym zagrożeniu natychmiast wezwij pomoc 112/999. |
+
+**Rachunek:** z 12 umownych przekazów 10 ma potwierdzenie odbioru, 7 ma potwierdzenie przyjęcia właściwego zadania; wszystkie 7 należy do tych 10. Udział odebranych wynosi 83,3%, przyjętych 58,3%, a 3 odebrane pozostają bez potwierdzonego właściciela. Nie jest to miara wyniku leczenia. Ocena dotyczy poprawnego statusu i granic kompetencji. Istniejący H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. National Center for Complementary and Integrative Health. Complementary, alternative, or integrative health: what's in a name? [Internet]. https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name
@@ -141,5 +158,8 @@ Globalna strategia WHO dotycząca medycyny tradycyjnej, komplementarnej i integr
 
 6. WHO. [Global traditional medicine strategy 2025–2034](https://www.who.int/publications/i/item/9789240113176). 30.10.2025, EN; dokument strategiczny.
 7. NCCIH. [Whole Person Health: What It Is and Why It's Important](https://www.nccih.nih.gov/health/whole-person-health-what-it-is-and-why-its-important), EN, zakres badań wieloskładnikowych; odczyt obu 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+8. AHRQ. [TeamSTEPPS: Handoff](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html), EN.
+9. AHRQ. [TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN. Oba odczytano 28.12.2026; materiał i filmy u wydawcy jako odsyłacze, bez reprodukcji.
 
 Dostęp do źródeł: 23 i 28.12.2026. Przed publikacją niezależna recenzja kliniczna, prawna i dydaktyczna oraz próbny import Moodle. Rozdział jest pierwszą częścią praktyczną modułu 98; nie stanowi kompletnego programu opieki klinicznej.
