@@ -503,6 +503,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Ocena reakcji na niewielkie zaburzenia równowagi
 
 ### 6.6. Ocena równowagi dynamicznej
+- [Rozdział i pracownia](6_6_ocena_rownowagi_dynamicznej.md) · [H5P](h5p/06_06_cztery_pola_interpretacji_rownowagi.h5p) — do recenzji i pilotażu.
 - Zmiana pozycji ciała
 - Skręty i zwroty
 - Sięganie poza płaszczyznę podparcia

@@ -1,5 +1,7 @@
 # 6.6. Ocena równowagi dynamicznej
 
+> Opracowanie dydaktyczne do niezależnej recenzji klinicznej i pedagogicznej. Pracownia §23 i §27 dotyczy jedynie fikcyjnych dokumentów; nie wykonujemy prób na osobach.
+
 ## Wprowadzenie i zakres rozdziału
 
 Równowaga dynamiczna jest zdolnością do utrzymywania lub odzyskiwania stabilności posturalnej podczas ruchu, zmiany położenia ciała, przemieszczania środka masy, zmiany kierunku lokomocji oraz wykonywania czynności wymagających przenoszenia obciążenia między kończynami. W przeciwieństwie do równowagi statycznej, ocenianej przede wszystkim podczas utrzymywania względnie niezmiennej pozycji, równowaga dynamiczna ujawnia się w zadaniach, w których układ nerwowy musi przewidywać skutki ruchu, odpowiednio wcześniej przygotować ciało, a następnie korygować odchylenia na podstawie informacji czuciowych.
@@ -1385,60 +1387,25 @@ Pacjent może uzyskać poprawę czasu TUG, ale nadal mieć trudność z obrotem 
 
 ---
 
-## 23. Zadania praktyczne i stacje OSCE
+## 23. Zadania praktyczne i stacje OSCE — analiza fikcyjnych materiałów
+
+> W tej wersji kursu stacje są wyłącznie pracownią przy stole, bez przeprowadzania prób na osobach, ruchu wymuszanego, perturbacji, pomiarów, transferów ani ćwiczeń z zamkniętymi oczami. Opisy kliniczne rozdziału wymagają odrębnej recenzji i nie stanowią instrukcji samodzielnego badania.
 
 ### Stacja 1. Wstawanie i siadanie
 
-**Cel:** ocena przejścia z pozycji siedzącej do stojącej i kontroli ekscentrycznej podczas siadania.
-
-**Zadanie dla uczestnika:**
-- przygotuj stanowisko;
-- wyjaśnij próbę;
-- uzyskaj zgodę;
-- przeprowadź badanie;
-- opisz asymetrię, użycie rąk i stabilność po wstaniu;
-- zapisz wynik.
-
-**Kryteria oceny:** bezpieczeństwo, jasna instrukcja, właściwa asekuracja, systematyczna obserwacja i dokumentacja.
+**Cel:** rozpoznanie zakresu informacji w uprzednio przygotowanej fikcyjnej karcie. Wskazać datę, zadanie opisane przez uprawnionego badającego, relację o użyciu podparcia i obserwację, nie uzupełniając brakujących pomiarów. Oceniana jest poprawność dokumentacji, nie wykonanie ruchu.
 
 ### Stacja 2. Zwrot i stop–start
 
-**Cel:** ocena inicjacji, zatrzymania i zmiany kierunku.
-
-**Zadanie dla uczestnika:**
-- wyznacz bezpieczny odcinek;
-- poleć chód w zwykłym tempie;
-- oceń zatrzymanie;
-- poproś o ponowne ruszenie;
-- oceń zwrot w obie strony;
-- porównaj liczbę kroków, płynność i stabilność.
-
-**Kryteria oceny:** właściwe stopniowanie trudności, obserwacja jakości ruchu, rozpoznanie zamrożenia i asymetrii.
+**Cel:** odróżnienie opisu inicjacji, zatrzymania i zmiany kierunku. Porównać dwie fikcyjne karty, zachowując różnice warunków, nie interpretować liczby kroków jako rozpoznania. Oceniana jest kompletność i granice wniosku.
 
 ### Stacja 3. Sięganie poza podstawę podparcia
 
-**Cel:** ocena kontrolowanego przesunięcia środka masy.
+**Cel:** rozpoznać możliwe ograniczenia opisu. W modelowym raporcie wskazać odrębnie zgłoszoną trudność, zakres zadania oraz nieznane dane o przyczynie. Nie przeprowadzać sięgania ani oceny osoby.
 
-**Zadanie dla uczestnika:**
-- przygotuj stanowisko;
-- wyjaśnij zadanie;
-- oceń ruch w przód i w bok;
-- obserwuj stopy, tułów i powrót do pozycji wyjściowej;
-- zapisz ograniczenia i kompensacje.
+### Stacja 4. Przesunięcie ciężaru i decyzja o przerwaniu
 
-**Kryteria oceny:** rozróżnienie ograniczenia barku od ograniczenia równowagi, asekuracja i rzetelny opis.
-
-### Stacja 4. Reakcja na przesunięcie ciężaru i decyzja o przerwaniu
-
-**Cel:** ocena przenoszenia ciężaru oraz bezpieczeństwa.
-
-**Zadanie dla uczestnika:**
-- poleć niewielkie dobrowolne przenoszenie ciężaru;
-- oceń symetrię i kontrolę;
-- rozpoznaj moment, w którym należy zakończyć próbę;
-- zaproponuj dalsze postępowanie.
-
-**Kryteria oceny:** brak niekontrolowanej perturbacji, właściwa asekuracja, rozpoznanie objawów alarmowych.
+**Cel:** rozpoznanie granic bezpieczeństwa na podstawie pisemnych scenariuszy. W sytuacji faktycznego nagłego zagrożenia natychmiast wezwać właściwą pomoc 112/999. Oceniamy wskazanie ograniczeń i odpowiedzialnej roli, nie reakcje posturalne. 
 
 ---
 
@@ -1593,3 +1560,28 @@ Rzetelna ocena nie polega na wymuszaniu trudnego zadania ani na uzyskaniu jak na
 - Mini-BESTest, BESTest, FGA, TUG i FRT są odrębnymi narzędziami. Nie należy mieszać ich instrukcji, punktacji, norm ani progów odcięcia.
 - Próby perturbacyjne wymagają odpowiedniego przeszkolenia, zabezpieczenia i lokalnej procedury.
 - Ostateczna interpretacja zawsze wymaga uwzględnienia całego obrazu klinicznego i kompetencji osoby badającej.
+
+## 27. Pracownia interpretacji Mini-BESTest: punktacja porządkowa i populacja
+
+Badanie Franchignoniego i wsp. z 2015 r. (PMID 25653078) zastosowało analizę Rascha do danych 234 osób z różnymi chorobami neurologicznymi w rehabilitacji. Autorzy zaproponowali przekształcenie surowej sumy punktów w oszacowanie na skali interwałowej. Z samej sumy nie wynika jednak, że każdy przyrost o jeden punkt odzwierciedla identyczną zmianę zdolności w całym zakresie. Nie przeliczamy wyników na podstawie arbitralnego wzoru. W badaniu Miyaty i wsp. z 2024 r. dotyczącym ataksji rdzeniowo-móżdżkowej odnotowano także ograniczenia właściwości części pozycji, m.in. zależności lokalne między niektórymi zadaniami, mimo ogólnie użytecznych właściwości psychometrycznych. Wnioski o trafności narzędzia wymagają uwzględnienia populacji, warunków oraz celu jego zastosowania.
+
+### Stacja dokumentacyjna: trzy pary zapisów
+
+| Fikcyjna karta | Właściwe pytanie |
+|---|---|
+| RD1: w dwóch raportach suma zmieniła się o dwa punkty, od różnych wartości początkowych | Czy równa surowa różnica oznacza równe oszacowanie zmiany? Nie bez zweryfikowanej transformacji i kontekstu. |
+| RD2: publikację dotyczącą rehabilitowanych dorosłych zastosowano do zupełnie innej populacji | Sprawdź zakres badania przed uogólnieniem. |
+| RD3: jedno zadanie uznano za niezmierzone, ale automatycznie wstawiono zero | Zachowaj status i stosuj wyłącznie właściwy protokół w profesjonalnym kontekście. |
+| RD4: dobrą rzetelność przedstawiono jako dowód, że skala nie ma ograniczeń interpretacyjnych | Odróżnij rzetelność od trafności i ograniczeń pozycji. |
+| RD5: znajomość wyniku wykorzystano jako gwarancję braku upadku | Oddziel opis konstruktu od indywidualnej prognozy, zgodnie z NG249. |
+| RD6: nagłe ciężkie pogorszenie w modelu poprzedza planowy pomiar | W rzeczywistym zagrożeniu natychmiast wezwać właściwą pomoc 112/999, nie przeprowadzać próby. |
+
+W syntetycznym arkuszu wynik 10→12 i 24→26 daje w obu przypadkach surową różnicę +2, ale nie dowodzi jednakowej wielkości zmiany funkcji ani jej znaczenia klinicznego. Uczestnik wskazuje wersję skali, populację badania, zakres danych i pytanie, które należy przekazać właściwej osobie. Nie wykonujemy żadnych prób, nie oceniamy rzeczywistych osób i nie ustalamy indywidualnego ryzyka.
+
+[H5P: cztery pola interpretacji równowagi](h5p/06_06_cztery_pola_interpretacji_rownowagi.h5p) — numerowana mapa z hotspotami, cztery wybierane obrazy, autorski GIF 3,2 s bez zapętlenia z alternatywą tekstową, trzy decyzje z indywidualnymi informacjami zwrotnymi (wspólny autorski schemat). Pakiet content-only do pilotażu; nie potwierdzono renderowania ani importu.
+
+**Dodatkowe źródła (odczyt 28.12.2026):** 
+- Franchignoni F, Godi M, Guglielmetti S, Nardone A, Giordano A. Enhancing the usefulness of the Mini-BESTest for measuring dynamic balance: a Rasch validation study. Eur J Phys Rehabil Med. 2015;51(4):429–437. [PMID 25653078](https://pubmed.ncbi.nlm.nih.gov/25653078/).
+- Miyata K, Kondo Y, Bando K, Hara T, Takahashi Y. Structural Validity of the Mini-Balance Evaluation Systems Test in Individuals With Spinocerebellar Ataxia: A Rasch Analysis Study. Arch Phys Med Rehabil. 2024. [PMID 38218308](https://pubmed.ncbi.nlm.nih.gov/38218308/).
+- NICE. [NG249, §1.1.1 oraz uzasadnienie](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations); EN. Odsyłacze bez reprodukcji dokumentów, wnioski do niezależnego przeglądu neurologicznego i fizjoterapeutycznego.
+
