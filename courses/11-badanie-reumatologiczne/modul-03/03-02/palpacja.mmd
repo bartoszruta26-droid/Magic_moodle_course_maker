@@ -1,0 +1,11 @@
+flowchart TD
+ A["Zgoda i ocena stanu"] --> B{"Zagrożenie życia?"}
+ B -->|Tak| C["Wezwij pomoc ratunkową"]
+ B -->|Nie| D{"Podejrzenie zakażenia stawu?"}
+ D -->|Tak| E["Przerwij testy i zapewnij pilną ocenę szpitalną"]
+ D -->|Nie| F["Porównaj zarys i skórę obu dłoni"]
+ F --> G{"Zgoda na dotyk i dobra tolerancja?"}
+ G -->|Nie| H["Zapisz zakres i ograniczenia"]
+ G -->|Tak| I["Porównaj ciepłotę i tkanki wokół stawu"]
+ I --> J["Zapisz tkliwość i obrzęk oddzielnie"]
+ J --> H
