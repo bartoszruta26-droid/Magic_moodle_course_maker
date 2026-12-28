@@ -56,7 +56,7 @@
 
 ## 3. Biomechanika i kinezjologia
 
-3.1. Płaszczyzny i osie
+3.1. Płaszczyzny i osie — [materiał praktyczny](3_1_plaszczyzny_i_osie.md), [H5P do pilotażu](h5p/03_01_cztery_pola_opisu_ruchu.h5p)
    - 3.1.1. Podstawy teoretyczne i anatomia kliniczna
    - 3.1.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 3.1.3. Przypadek kliniczny, dokumentacja i samoocena
