@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::KAT_60_10_FORM_KONTEKST_01::Który fragment ma obraz uczty i nadziei {
+~Oz 13,12–15#Ozeasz ma tu inny kontekst.
+~1 Kor 15,58#To napomnienie w liście.
+=Iz 25,6–9#Tak, to kontekst Izajasza.
+}
+
+::KAT_60_10_FORM_KONTEKST_02::Który fragment analizowany jest jako proroctwo sądu {
+=Oz 13,12–15#Tak, porównaj kontekst Oz 13.
+~Iz 25,6–9#Tu dominuje obraz nadziei.
+~1 Kor 15,57#To dziękczynienie.
+}
+
+::KAT_60_10_FORM_KONTEKST_03::Który fragment łączy dwa motywy w kontekście zwycięstwa {
+~Oz 13,12–15#To osobny tekst prorocki.
+=1 Kor 15,54–55#Tak, list przywołuje wcześniejsze obrazy.
+~Iz 25,6–9#To osobny tekst prorocki.
+}
+
+::KAT_60_10_FORM_KONTEKST_04::Czy wspólny motyw śmierci przesądza o tej samej funkcji dwóch fragmentów {
+~Tak, wspólny motyw wystarcza#Motyw nie wystarcza.
+=Nie, trzeba odczytać konteksty#Tak, funkcja zależy od kontekstu.
+~Tak, jeśli przekład jest ten sam#Przekład nie zastępuje kontekstu.
+}
+
+::KAT_60_10_FORM_KONTEKST_05::Jaka jest funkcja pytań w 1 Kor 15,55 w kontekście 54–57 {
+~Zbieranie danych w ankiecie#Nie jest to ankieta.
+~Prośba o datę wydarzenia#Nie chodzi o datę.
+=Retoryczny element wypowiedzi o zwycięstwie#Tak, kontekst wyraża zwycięstwo.
+}
+
+::KAT_60_10_FORM_KONTEKST_06::Co opisuje 1 Kor 15,57 {
+=Dziękczynienie#Tak, dziękczynienie przez Chrystusa.
+~Napomnienie adresatów#Napomnienie następuje w 58.
+~Obraz uczty Izajasza#Uczta jest kontekstem Iz 25.
+}
+
+::KAT_60_10_FORM_KONTEKST_07::Co opisuje 1 Kor 15,58 {
+~Dziękczynienie z wersetu 57#To wcześniejszy werset.
+~Przypis redakcyjny#To część tekstu listu.
+=Napomnienie do adresatów#Tak, końcowa zachęta.
+}
+
+::KAT_60_10_FORM_KONTEKST_08::Jaki jest rodzaj przypisu USCCB do Oz 13,14 {
+=Komentarz do tekstu#Tak, przypis pomaga odczytać kontekst.
+~Osobny werset#Przypis nie jest wersetem.
+~Autorska mapa ćwiczenia#Mapa ma osobnego autora.
+}
+
+::KAT_60_10_FORM_KONTEKST_09::Jaki jest rodzaj tekstu KKK 988–989 {
+=Oficjalne nauczanie katolickie#Tak, referujemy doktrynalną perspektywę.
+~Fikcyjna karta katalogu#Nie jest kartą fikcyjną.
+~Instrukcja obrzędu#Nie stanowi instrukcji obrzędu.
+}
+
+::KAT_60_10_FORM_KONTEKST_10::Czym jest mapa I O P G {
+~Nowy dogmat#Nie ustanawia doktryny.
+=Autorska pomoc dydaktyczna#Tak, wspiera pracę z tekstem.
+~Opis obecnej sytuacji osoby#Nie dotyczy osób.
+}
+
+::KAT_60_10_FORM_KONTEKST_11::Co oznacza odmienny kontekst Ozeasza w zestawieniu z Pawłem {
+~Brak własnego kontekstu źródła#Ozeasz ma własny kontekst.
+~Ocena współczesnych wspólnot#Nie dokonujemy osądu grup.
+=Zachowanie własnego kontekstu i opis późniejszego użycia#Tak, oba źródła są odrębne.
+}
+
+::KAT_60_10_FORM_KONTEKST_12::Co należy odnotować przy różnym brzmieniu dwóch tłumaczeń {
+~Automatyczny błąd wydawcy#Nie ustaliliśmy przyczyny.
+=Nazwy przekładów i rozpoznaną różnicę#Tak, rozbieżność opisujemy jawnie.
+~Własną wymyśloną wersję#Nie dopisujemy tekstu.
+}
