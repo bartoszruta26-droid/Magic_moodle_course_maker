@@ -11,6 +11,7 @@
 // Audyt 27.12.2026: 8 nowych scenariuszy WR05-21–28; analogia, jawne przesłanki, prywatność, edycje źródłowe, korekta, przekład i dialog. Nie zmieniano wag ani progu.
 // Drugi audyt: 6 scenariuszy (11–15, 19), bardziej prawdopodobne dystraktory; WR05-12 sprawdza autonomię i samowystarczalność rozumu wg Fides et ratio 75. Zachowano wszystkie identyfikatory oraz pozycje poprawnych odpowiedzi. 
 // Audyt 28.12.2026: 24 objaśnienia odpowiedzi WR05-01–06; zachowane pytania, opcje i klucze. MoodleDocs GIFT 5.2: https://docs.moodle.org/502/en/GIFT_format
+// Audyt 28.12.2026: 24 rozwinięte objaśnienia WR05-07–10, 16–17; Fides et ratio 34, 88 (PL/EN), Gaudium et spes 36 (EN/LA). Nie zmieniano pytań, odpowiedzi ani kluczy.
 
 ::WR05-01 Interpretacja historii::Referat określa średniowieczne dzieło mianem modelu dialogu, lecz nie znajduje tego terminu u autora. Jak poprawić przypis? {
 ~Zostawić nazwę modelu jako parafrazę autora bez wskazania miejsca#Kategoria dialogu może być użytecznym narzędziem współczesnej interpretacji, ale należy najpierw wskazać fragment, który uzasadnia jej zastosowanie. Nie wkładaj późniejszej nazwy w usta autora.
@@ -55,31 +56,31 @@
 }
 
 ::WR05-07 Kosmologia::Podpis wystawy o kosmologii łączy obserwację przesunięć ku czerwieni i tezę o stworzeniu. Jak przywrócić rzetelność? {
-=Osobno opisać dane, ich interpretację kosmologiczną i pytanie o zależność istnienia#Każda część wymaga właściwego uzasadnienia.
-~Nazwać obserwacje bezpośrednim pomiarem aktu stworzenia#Dane nie mierzą takiego aktu metafizycznego.
-~Z faktu, że obserwacje nie rozstrzygają stworzenia, wyprowadzić nieistnienie Stwórcy#Brak rozstrzygnięcia pomiarowego nie dowodzi negacji.
-~Zastąpić model kosmologiczny odpowiedzią teologiczną#Odpowiedź teologiczna nie zastępuje sprawdzalnej interpretacji danych.
+=Osobno opisać dane, ich interpretację kosmologiczną i pytanie o zależność istnienia#Dobrze. Dane o przesunięciu ku czerwieni i model ich interpretacji mają określoną podstawę obserwacyjną. Osobno wyjaśnij pytanie metafizyczne o istnienie. Fides et ratio 34 ujmuje jedność prawdy bez utożsamiania metod.
+~Nazwać obserwacje bezpośrednim pomiarem aktu stworzenia#Przesunięcie ku czerwieni jest przedmiotem pomiaru, nie bezpośrednim pomiarem metafizycznego aktu stworzenia. Wskaż odrębną przesłankę argumentu.
+~Z faktu, że obserwacje nie rozstrzygają stworzenia, wyprowadzić nieistnienie Stwórcy#Brak metody pomiarowej dla takiego twierdzenia nie rozstrzyga jego negacji. Potrzeba odrębnego argumentu, który można ocenić na własnych przesłankach.
+~Zastąpić model kosmologiczny odpowiedzią teologiczną#Wniosek teologiczny nie dostarcza parametrów modelu kosmologicznego. Zachowaj sprawdzalną interpretację danych i jej ograniczenia.
 }
 
 ::WR05-08 Ewolucja::Autor prezentacji opisuje mechanizm ewolucji populacji, a w podsumowaniu orzeka, że życie nie może mieć sensu. Której przesłanki brakuje? {
-~Dodatkowego przykładu mechanizmu doboru naturalnego#Kolejny przykład biologiczny nadal nie rozstrzyga sensu.
-~Większej liczby obserwowanych pokoleń#Więcej danych biologicznych nie dostarcza automatycznie argumentu metafizycznego.
-=Argumentu uzasadniającego przejście od opisu biologicznego do sądu filozoficznego#Wniosek zmienia zakres twierdzenia.
-~Deklaracji, że autor rozumie metodę biologiczną#Kompetencja metodologiczna nie zastępuje argumentu o sensie.
+~Dodatkowego przykładu mechanizmu doboru naturalnego#Dalszy przykład może wzmocnić opis mechanizmu biologicznego, ale nie objaśnia przejścia do sądu o sensie. Rozpoznaj odmienny typ pytania.
+~Większej liczby obserwowanych pokoleń#Dłuższa obserwacja zwiększa zakres materiału empirycznego, nie stanowi jednak samodzielnego argumentu o sensie istnienia.
+=Argumentu uzasadniającego przejście od opisu biologicznego do sądu filozoficznego#Dobrze. Wskaż brak przesłanki pomostowej i uzasadnienia filozoficznego. Fides et ratio 88 ostrzega przed sprowadzaniem każdego rodzaju poznania do jednej metody.
+~Deklaracji, że autor rozumie metodę biologiczną#Deklaracja znajomości biologii nie dostarcza racji dla sądu metafizycznego. Oceń argument, a nie sam prestiż autora.
 }
 
 ::WR05-09 Autonomia nauk::Zespół zauważa, że wynik pomiaru nie pasuje do interpretacji teologicznej prowadzącego. Jak postąpić w duchu Gaudium et spes 36? {
-~Pominąć dane jako nietypowe, bez zastosowania ustalonego kryterium#Usuwanie wyników wymaga jawnego uzasadnienia metodologicznego.
-~Uznawać wszystkie wyniki za rozstrzygające także kwestie teologiczne#Autonomia metody nie oznacza nieograniczonego zakresu wniosków.
-~Skorygować liczby do przewidywanej wartości teologicznej#Zmienione wartości nie są pomiarami źródłowymi.
-=Zachować pierwotne dane i zbadać zarówno metodę, jak i zakres interpretacji#Rzetelność badań i właściwa autonomia nie wykluczają namysłu etycznego.
+~Pominąć dane jako nietypowe, bez zastosowania ustalonego kryterium#Odrzucenie danych bez jawnego kryterium wprowadza ryzyko arbitralnego doboru. Zapisz podstawę metodologiczną i zachowaj pierwotny materiał.
+~Uznawać wszystkie wyniki za rozstrzygające także kwestie teologiczne#Gaudium et spes 36 uznaje właściwą autonomię badań. Nie twierdzi, że ich wyniki automatycznie rozstrzygają każdą kwestię teologiczną.
+~Skorygować liczby do przewidywanej wartości teologicznej#Wartości dopasowane do oczekiwanego wniosku nie są zapisanym pomiarem. Odróżnij korektę błędu udokumentowaną metodologicznie od zmiany wyniku dla zgodności z tezą.
+=Zachować pierwotne dane i zbadać zarówno metodę, jak i zakres interpretacji#Dobrze. W świetle Gaudium et spes 36 rzetelność właściwej metody i odpowiedzialność moralna współistnieją. Przeanalizuj dane oraz zakres interpretacji.
 }
 
 ::WR05-10 Status hipotezy::Wstępny raport przedstawia hipotezę i plan jej weryfikacji. W komunikacie prasowym nazwano ją ostatecznym dowodem. Jak poprawić komunikat? {
-~Użyć słowa model, pozostawiając twierdzenie o ostatecznym dowodzie#Zmiana etykiety nie usuwa błędnej pewności.
-~Nazwać hipotezę odrzuconą, ponieważ nie ma jeszcze danych#Brak potwierdzenia nie dowodzi jej fałszu.
-=Opisać status hipotezy, dostępne dane i nierozstrzygnięte pytanie#Rozróżnienie planu i wyniku chroni przed nadinterpretacją.
-~Przytoczyć plan weryfikacji jako zrealizowany eksperyment#Plan nie jest wynikiem pomiaru.
+~Użyć słowa model, pozostawiając twierdzenie o ostatecznym dowodzie#Model i hipoteza mają określony status. Zmiana nazwy nie naprawia nieuzasadnionej pewności komunikatu.
+~Nazwać hipotezę odrzuconą, ponieważ nie ma jeszcze danych#Brak uzyskanych danych nie jest negatywnym wynikiem badania. Trzeba pozostawić status nieweryfikowanej hipotezy.
+=Opisać status hipotezy, dostępne dane i nierozstrzygnięte pytanie#Dobrze. Czytelnik powinien zobaczyć, czego dotyczy przypuszczenie, jakie dane rzeczywiście istnieją i czego jeszcze nie sprawdzono.
+~Przytoczyć plan weryfikacji jako zrealizowany eksperyment#Plan opisuje zamierzone działania. Nie wolno przypisać mu rezultatów, zanim zostanie wykonany i udokumentowany.
 }
 
 ::WR05-11 Fideizm::W dyskusji o wierze jedna osoba uznaje, że tekst objawiony jest dla niej źródłem prawdy, lecz druga twierdzi, że z tego powodu nie wolno badać spójności komentarza do tekstu. Która odpowiedź odpowiada rozróżnieniu w KKK 156–159 i Fides et ratio? {
@@ -118,17 +119,17 @@
 }
 
 ::WR05-16 Korekta źródła::W przypisie w eseju student odkrywa jedynie późniejszy komentarz zamiast przytoczonej tezy dawnego autora. Co zrobić? {
-=Oznaczyć autora komentarza, sprawdzić właściwy tekst i skorygować argument#Źródło musi odpowiadać rzeczywistemu twierdzeniu.
-~Pozostawić cytat, jeśli komentarz ma podobne znaczenie#Podobieństwo nie czyni komentarza cytatem z dzieła.
-~Zamienić cudzysłów na kursywę bez poprawy przypisu#Zmiana formatu nie naprawia atrybucji.
-~Usunąć datę, by uniknąć różnicy między źródłami#Chronologia jest ważna dla interpretacji.
+=Oznaczyć autora komentarza, sprawdzić właściwy tekst i skorygować argument#Dobrze. Zapisz metrykę komentarza i wróć do właściwej edycji dawnego autora. Jeżeli nie potwierdzisz tezy, zmień zakres argumentu i jawnie zaznacz niewiadomą.
+~Pozostawić cytat, jeśli komentarz ma podobne znaczenie#Podobieństwo sensu nie wystarcza do atrybucji. Komentarz stanowi odrębny tekst, dlatego nie podpisuj go imieniem autora pierwotnego.
+~Zamienić cudzysłów na kursywę bez poprawy przypisu#Kursywa może oznaczać wyróżnienie, ale nie potwierdza pochodzenia twierdzenia. Napraw źródło, a nie tylko format.
+~Usunąć datę, by uniknąć różnicy między źródłami#Chronologia pozwala odróżnić stanowisko pierwotne od późniejszej interpretacji. Usunięcie daty zaciera tę różnicę.
 }
 
 ::WR05-17 Świadectwo::Osoba mówi o własnym doświadczeniu religijnym. Jak ująć relację w pracy? {
-=Odróżnić świadectwo od niezależnych faktów i nie orzekać bez podstaw o jego pochodzeniu#Szacunek i rygor mogą współistnieć.
-~Uznać każde przeżycie za potwierdzony cud#To rozszerza wniosek bez podstaw.
-~Uznać rozmówcę za kłamcę#Brak weryfikacji nie dowodzi kłamstwa.
-~Wymagać ujawnienia życia prywatnego#Nie jest to potrzebne do oceny argumentu.
+=Odróżnić świadectwo od niezależnych faktów i nie orzekać bez podstaw o jego pochodzeniu#Dobrze. Odróżnij przekazaną relację, jej interpretację oraz niezależnie potwierdzalne okoliczności. Nie wyprowadzaj z niej uprawnień, natchnienia ani rozstrzygnięcia o osobie.
+~Uznać każde przeżycie za potwierdzony cud#Z samej relacji nie wynika potwierdzenie nadprzyrodzonego pochodzenia. Utrzymaj różnicę pomiędzy świadectwem, interpretacją i kompetentną oceną.
+~Uznać rozmówcę za kłamcę#Granice dostępnych dowodów nie pozwalają przypisać rozmówcy kłamstwa. Krytyczna analiza twierdzenia nie wymaga ataku na godność osoby.
+~Wymagać ujawnienia życia prywatnego#Do oceny zadania wystarczą neutralne źródła i argumenty. Szanuj prywatność i nie wymagaj deklaracji związanych z osobistym życiem religijnym.
 }
 
 ::WR05-18 Granica wniosku::W pracy wykazano zgodność dwóch poglądów w opisie jednego zjawiska. Co autor może zasadnie napisać? {
