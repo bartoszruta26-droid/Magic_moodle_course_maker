@@ -181,6 +181,25 @@ Na fikcyjnej karcie D-A widnieje potwierdzony przegląd z dnia 1, zgłoszenie pr
 
 W audycie 30 kart 21 ma zapis wykonanej kontroli funkcji, 18 kontroli bezpieczeństwa, 15 obie informacje. Oba pola: 50%; co najmniej jedno: 24/30 = 80%; sześć bez żadnego. To kompletność dokumentacji, nie odsetek urządzeń bezpiecznych. Po dwa punkty za kartę, cztery za obliczenia oraz nazwanie ograniczenia. H5P pozostaje powiązany z warsztatem, bez zmian.
 
+## 1.5.9. Pracownia L — użyteczność wyposażenia i środowisko jego stosowania
+
+[FDA – Human Factors Considerations][13] rozróżnia trzy powiązane obszary bezpieczeństwa użycia wyrobu: jego użytkowników, środowisko używania oraz interfejs. Ten ostatni obejmuje nie tylko ekran, lecz także oznakowanie, instrukcje, elementy sterujące i sposób przekazywania informacji. W pediatrii trzeba szczególnie odróżniać dziecko będące odbiorcą opieki od osoby odpowiedzialnej za obsługę wyposażenia. Część wyrobów przeznaczona jest dla profesjonalistów, inne mogą mieć przewidziane zastosowanie domowe. Nie oznacza to wymienności tych kontekstów. [FDA – Human Factors and Medical Devices][14] opisuje znaczenie odczytu informacji, jej interpretacji i odpowiedzi urządzenia. Są to materiały edukacyjne amerykańskiego regulatora, nie zasady dopuszczania wyrobów w Polsce.
+
+### Stacja L1. Trzy makiety informacyjne
+
+Prowadzący przygotowuje neutralną kartę abstrakcyjnego ekranu, opis warunków pomieszczenia i fikcyjny dokument przeznaczenia. Zadaniem kursanta jest odróżnienie czytelności wyświetlacza od prawidłowej interpretacji wyniku i formalnego zakresu zastosowania. Nie używa się prawdziwych urządzeń, alarmów ani rzeczywistych danych dzieci. W modelu nie rozstrzygamy gotowości do użycia; wskazujemy właściwą rolę i brakujące informacje.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WD37 | Dokument opisuje zastosowanie profesjonalne, a kartę odniesiono do domu. | Zachować odrębne środowiska użycia. |
+| WD38 | Wyraźny odczyt na ekranie uznano za potwierdzone rozpoznanie. | Rozdzielić odczyt i interpretację kliniczną. |
+| WD39 | Dwa podobne elementy oznaczono identycznie mimo innego przeznaczenia. | Sprawdzić identyfikację i przekazać rozbieżność właściwemu zespołowi. |
+| WD40 | Modelowy alarm opisano tylko za pomocą koloru. | Wskazać potrzebę właściwej informacji i oceny dostępności; nie modyfikować aparatury. |
+| WD41 | Znajomość jednego modelu przedstawiono jako potwierdzenie kompetencji do obsługi każdego urządzenia. | Odróżnić doświadczenie od właściwego zakresu przygotowania. |
+| WD42 | Brak wskazania planowanej grupy użytkowników pominięto w dokumentacji. | Zachować nieustalony zakres i przekazać do wyjaśnienia. |
+
+W 25 fikcyjnych rekordach 20 zawiera grupę użytkowników, 18 środowisko użycia, 16 oba pola. Oba: 64%; przynajmniej jedno: 22/25 = 88%; trzy bez żadnego. To audyt kompletności, nie badanie bezpieczeństwa sprzętu. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczenia. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities, standard 8.3][1], EN.
@@ -214,5 +233,10 @@ W audycie 30 kart 21 ma zapis wykonanej kontroli funkcji, 18 kontroli bezpiecze�
 12. WHO. [Inventory and maintenance management information systems][12], 2025, s. 55 PDF, EN; CC BY-NC-SA 3.0 IGO, tylko odsyłacz.
 [11]: https://www.who.int/publications/i/item/9789241501538
 [12]: https://iris.who.int/bitstream/handle/10665/381579/9789240111257-eng.pdf?sequence=1#page=55
+
+13. FDA. [Human Factors Considerations][13], EN.
+14. FDA. [Human Factors and Medical Devices][14], EN.
+[13]: https://www.fda.gov/medical-devices/human-factors-and-medical-devices/human-factors-considerations
+[14]: https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/human-factors-and-medical-devices
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
