@@ -33,6 +33,21 @@ flowchart TD
 
 Alternatywa: najpierw opisujemy zgłoszenie, czynnik, czas i kontekst; zachowujemy braki oraz niepewność, a następnie przekazujemy informacje do właściwej oceny. Nie jest to algorytm diagnozowania ani kwalifikowania testu.
 
+## 3.2.4. Kontakt jednorazowy a narażenie kumulacyjne
+
+W modelu wywiadu zawodowego należy odróżnić pojedyncze zdarzenie od wielokrotnie powtarzanych czynności. Brytyjski HSE w [HSG262][4] omawia ryzyko wynikające z kontaktu skóry z czynnikami w pracy, w tym z częstego kontaktu z wodą i środkami myjącymi. Liczba zdarzeń, ich czas trwania, materiały oraz okoliczności mogą różnicować opis ekspozycji. Nie istnieje prosty przelicznik minut pracy na prawdopodobieństwo choroby u konkretnej osoby.
+
+W ćwiczeniu nie wystarczy rubryka „rękawice: tak/nie”. Opisz zadanie, typ wyposażenia zapisany w fikcyjnej karcie, czas użycia i zgłoszone warunki. Brak danych o materiale rękawicy nie uprawnia do przypisania kontaktu z lateksem. Samo zastosowanie ochrony nie dowodzi całkowitego braku kontaktu. Nie proponujemy modyfikacji wyposażenia ani procedur higienicznych; ocenę warunków pracy przeprowadzają właściwe osoby. 
+
+| Wymiar | Przykład zapisu modelowego | Granica wnioskowania |
+|---|---|---|
+| Częstość | Sześć zgłoszonych epizodów | Nie określa intensywności |
+| Czas | Dwa okresy po 15 minut | Nie oznacza znanego stężenia |
+| Materiał | Produkt oznaczony kodem A | Skład i wersja wymagają potwierdzenia |
+| Źródło | Opis czynności lub karta produktu | Nie dowodzi rzeczywistej dawki kontaktu |
+| Ochrona | Użycie zgłoszone, typ nieustalony | Brak podstaw do potwierdzenia skuteczności |
+| Zmiana | Inne obowiązki od poniedziałku | Następstwo czasowe nie przesądza związku |
+
 ## Źródła
 
 1. NICE. [Drug allergy: diagnosis and management, CG183, 1.2.3][1], EN.
@@ -41,6 +56,9 @@ Alternatywa: najpierw opisujemy zgłoszenie, czynnik, czas i kontekst; zachowuje
 
 [1]: https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=16
 [2]: https://dermnetnz.org/topics/allergic-contact-dermatitis
+4. HSE. [Managing skin exposure risks at work, HSG262][4], EN, s. 10 (odsyłacz do źródła, bez reprodukcji).
+
 [3]: https://www.cdc.gov/yellow-book/hcp/post-travel-evaluation/post-travel-dermatologic-conditions.html
+[4]: https://books.hse.gov.uk/gempdf/hsg262.pdf#page=10
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów lub zdjęć. Niezależny przegląd i Moodle pozostają otwarte.

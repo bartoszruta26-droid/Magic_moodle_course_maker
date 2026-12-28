@@ -20,3 +20,18 @@ W pierwszej fikcyjnej karcie zapisano użycie preparatu, ale brakuje dokładnej 
 ## Stacja C. Rachunek kompletności
 
 W 16 modelowych kartach 12 zawiera nazwę czynnika, 11 chronologię, 9 oba pola. Oba: 56,25%; co najmniej jedno: 14/16 = 87,5%. Dwie karty nie mają żadnego. To audyt dokumentacji, nie miara częstości reakcji. Po dwa punkty za kartę i cztery za obliczenia oraz ograniczenia; nie oceniamy rzeczywistych osób.
+
+## Stacja D. Rekonstrukcja powtarzanych ekspozycji
+
+Wypełnij tabelę dla sześciu wymyślonych kart, bez wykonywania czynności z ich opisów. Każda odpowiedź zawiera zapis faktu, jedno brakujące pole i granicę interpretacji.
+
+| Karta | Dane modelowe | Rozwiązanie |
+|---|---|---|
+| E7 | Pięć krótkich kontaktów z wodą, brak czasu pojedynczych zdarzeń. | Zapisz liczbę, nie obliczaj sumy minut bez danych. |
+| E8 | Kontakt z produktem A według relacji; etykieta w folderze dotyczy produktu B. | Pozostaw skład A nieustalony, oznacz dokument B jako nieporównywalny. |
+| E9 | Karta wymienia rękawice, ale nie identyfikuje materiału. | Nie wnioskuj o lateksie ani o skuteczności ochrony. |
+| E10 | Trzy dni przerwy w zadaniach i zgłoszone zmniejszenie dolegliwości. | Zapisz oba fakty; nie uznawaj poprawy za potwierdzenie przyczyny. |
+| E11 | Dwa produkty używane na zmianę w jednej strefie pracy. | Zachowaj osobne identyfikatory oraz okresy; nie sumuj ich jako jednego czynnika. |
+| E12 | Fikcyjna karta ochrony i relacja osoby zawierają różne godziny. | Zachowaj oba źródła i rozbieżność do wyjaśnienia. |
+
+**Rachunek:** dwa rozłączne okresy po 15 min i jeden 10-minutowy dają 40 min udokumentowanego kontaktu. Gdy ostatni okres pokrywa się z jednym z poprzednich, sumowanie zawyża czas; przed obliczeniem należy ustalić godziny początku i końca. Liczba minut jest wskaźnikiem dokumentacji, nie dawką ani kryterium klinicznym. Oceniający sprawdza poprawną arytmetykę, rozróżnienie źródła oraz brak kategorycznego przypisania przyczyny.
