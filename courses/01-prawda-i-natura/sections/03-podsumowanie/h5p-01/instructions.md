@@ -150,3 +150,23 @@ Prowadzący przekazuje papierowy model czterech pól i przycisku „Dalej”. Uc
 | Q30 | Test wykonano wyłącznie wskaźnikiem lub na kartce. | Oznaczyć brak próby klawiatury w odtwarzaczu. |
 
 W przyszłym pilotażu wykonaj odrębne przejścia dla czterech pól mapy oraz dla pytań obu pakietów. Rejestruj faktyczny punkt fokusu przed i po działaniu, sposób wyjścia, możliwość cofnięcia i zaobserwowany wynik. Jeżeli w fikcyjnym modelu z czterech pól trzy pozwalają na powrót do właściwego miejsca, odsetek to 75%, nie wynik zgodności WCAG. Pojedyncza pułapka nadal wymaga naprawy. Oba H5P pozostają bez zmian, test odtwarzacza PENDING. Źródła EN odczytano 28.12.2026.
+
+
+## Warsztat: informacja o błędzie wprowadzania danych a informacja dydaktyczna
+
+[WCAG 2.2, 3.3.1 – Error Identification](https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html) odnosi się do automatycznie wykrytego błędu danych wejściowych. Osoba musi móc ustalić, które pole zawiera problem i na czym on polega, także bez postrzegania barwy. [WCAG 2.2, 3.3.3 – Error Suggestion](https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion.html) dotyczy podania znanej metody poprawy, jeśli nie naruszałaby bezpieczeństwa lub celu treści. Nie należy utożsamiać błędu wprowadzenia danych z merytorycznie nietrafną odpowiedzią na pytanie. Przykładowo brak wyboru przed zatwierdzeniem to problem ukończenia formularza; wybranie odpowiedzi, która zawiera błąd rozumowania, jest częścią procesu uczenia się. Dobrze zaprojektowana informacja zwrotna po odpowiedzi wyjaśnia sens, ale nie musi ujawniać klucza przed jej zatwierdzeniem.
+
+### Stacja G. Przejrzysty komunikat
+
+Na papierowej makiecie quizu przygotuj trzy modelowe komunikaty: „Brak wyboru w pytaniu 3”, „Niepoprawne” oraz „Twoja odpowiedź utożsamia opinię z dowodem; sprawdź źródło twierdzenia”. Uczestnik odróżnia brak danych od odpowiedzi merytorycznie nietrafnej. Proponuje wersję, która jasno wskazuje problem, potrzebną czynność i miejsce powrotu do zadania. Nie zmieniamy treści prawidłowych odpowiedzi, zasad ponowienia ani punktacji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| Q31 | Brak odpowiedzi pokazano tylko czerwoną ramką. | Zapewnić tekst określający brak i miejsce. |
+| Q32 | Komunikat „Błąd” nie wskazuje problemu ani pytania. | Określić problem i dostępną drogę korekty. |
+| Q33 | Zasugerowano ujawnienie odpowiedzi przed wyborem. | Oddzielić pomoc w obsłudze od celu sprawdzania wiedzy. |
+| Q34 | Informacja o zatwierdzeniu pojawia się bez zmiany fokusu. | Sprawdzić dostępność komunikatu również dla technologii asystujących. |
+| Q35 | Poprawa jednego pola usuwa wcześniejsze odpowiedzi. | Zarejestrować nieoczekiwany skutek i potrzebę bezpiecznej korekty. |
+| Q36 | Tekst zwrotny ocenia osobę zamiast rozumowania. | Przeformułować informację, wskazując przesłankę i możliwość poprawy. |
+
+Podczas pilotażu w rzeczywistym odtwarzaczu odnotuj, czy wykrywa brak wyboru, czy informuje o jego miejscu oraz czy zachowuje pozostałe odpowiedzi. Oddziel wynik testu klawiaturą od wyniku czytnika ekranu. Jeżeli nie ma mechanizmu automatycznej walidacji danego pola, zapisz odmienny zakres kryterium, zamiast wymyślać błąd. Makieta nie zastępuje testu. Oba H5P pozostają bez zmian, pilotaż PENDING. Źródła W3C EN odczytano 28.12.2026.
