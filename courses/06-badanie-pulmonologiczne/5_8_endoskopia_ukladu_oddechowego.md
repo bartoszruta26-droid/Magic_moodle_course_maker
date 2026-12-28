@@ -158,6 +158,23 @@ Odczytujemy wyłącznie opublikowane dane zbiorcze. Nie kwalifikujemy do biopsji
 
 94/119 ≈ 79,0%; 81/110 ≈ 73,6%. Proste odjęcie tych wartości daje około 5,4 punktu procentowego, nie 5,4% względnej poprawy. W mianownikach wyniku potwierdzonego uwzględniono 229 osób; nie przedstawiamy ich wyniku jako 175/234 bez objaśnienia różnicy. Uczestnik wskazuje dwie ograniczające informacje i rozróżnia pytanie statystyczne od klinicznego. H5P pozostaje powiązany. Bez wykonywania badań; przy rzeczywistym zagrożeniu życia należy niezwłocznie wezwać 112/999.
 
+## 15. Stacja L – porównywalność definicji wydajności diagnostycznej
+
+W stanowisku badawczym ATS/ACCP z 2024 r. [13] uzgodniono znormalizowane znaczenie wydajności diagnostycznej (*diagnostic yield*) dla badań dotyczących obwodowych zmian płuca. W ścisłej definicji licznik obejmuje konkretne rozpoznania uzyskane podczas ocenianej procedury, wystarczające do ukierunkowania opieki, a mianownik osoby, u których podjęto próbę procedury lub ją wykonano. Późniejsza obserwacja może stanowić element weryfikacji trafności, ale nie powinna zmieniać pierwotnego wyniku wydajności. Trafność dla określonego stanu docelowego i wydajność rozpoznania nie są zamienne. Jest to metodyka badań naukowych, nie instrukcja endoskopii.
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| BE25 | Nieswoisty raport nazwano konkretnym rozpoznaniem. | Zachować definicję wyniku z badania. |
+| BE26 | Późniejszą obserwację wpisano jako wynik pierwotnego badania. | Rozdzielić oba momenty i miary. |
+| BE27 | Usunięto nieudane próby z mianownika. | Odtworzyć zakres zgodny z przyjętą definicją. |
+| BE28 | Wydajność nazwano czułością dla jednej choroby. | Rozróżnić cele i definicje miar. |
+| BE29 | Wyniki dwóch publikacji porównano mimo różnych definicji. | Ujawnić różnicę, nie zestawiać automatycznie. |
+| BE30 | Wskaźnik populacyjny wykorzystano do samodzielnej kwalifikacji. | Pozostawić decyzję kompetentnemu zespołowi. |
+
+## 16. Stacja M – fikcyjna tablica wyników
+
+Na 40 umownych rekordów próby ocenianej metody przypada 25 konkretnych wyników w pierwszym etapie i pięć dalszych rozpoznań potwierdzonych w obserwacji wśród pozostałych. Pierwotna wydajność: 25/40 = 62,5%. Dodanie późniejszych rozpoznań dawałoby 30/40 = 75%, jednak byłaby to inna miara. Nie obliczamy trafności bez odpowiednio zdefiniowanego i dostępnego wzorca odniesienia. Dane wymyślone, nie stanowią prognozy klinicznej ani wskazania do procedury. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. NICE. Lung cancer: diagnosis and management. NG122, Diagnosis and staging [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/ng122/chapter/Diagnosis-and-staging
@@ -176,5 +193,7 @@ Odczytujemy wyłącznie opublikowane dane zbiorcze. Nie kwalifikujemy do biopsji
 11. CAP. [Lung Biomarker Reporting Template 2.0.1.0, s. 2](https://documents.cap.org/protocols/Lung.Bmk_2.0.1.0.REL_CAPCP_R.pdf#page=2), EN; przykład struktury opisu, nie zalecenie doboru badań. Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentu, formularza lub procedury.
 
 12. Lentz RJ, Frederick-Dyer K, Planz VB, et al. Navigational Bronchoscopy or Transthoracic Needle Biopsy for Lung Nodules. N Engl J Med. 2025;392:2100–2112. [doi:10.1056/NEJMoa2414059](https://www.nejm.org/doi/10.1056/NEJMoa2414059), EN, abstrakt i deklaracje finansowania odczytane 28.12.2026; odsyłacz bez reprodukcji dokumentu.
+
+13. ATS/ACCP. Assessment of Advanced Diagnostic Bronchoscopy Outcomes for Peripheral Lung Lesions: A Delphi Consensus Definition of Diagnostic Yield and Recommendations for Patient-centered Study Designs. Am J Respir Crit Care Med. 2024. [PMID 38394646](https://pubmed.ncbi.nlm.nih.gov/38394646/) · [PMC10945060](https://pmc.ncbi.nlm.nih.gov/articles/PMC10945060/), EN, odczyt 29.12.2026. Odsyłacz do stanowiska badawczego bez reprodukcji dokumentu, schematu lub protokołu.
 
 **Status:** materiał do recenzji klinicznej i próby importu Moodle, nie stanowi protokołu zabiegowego.
