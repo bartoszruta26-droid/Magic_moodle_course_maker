@@ -1,0 +1,49 @@
+# 5.1. Systematyczny przegląd skóry
+
+[Spis treści](../../course.md) · [Pracownia](praktyka.md) · [Multimedia](media.md)
+
+> Szkic dydaktyczny do niezależnego przeglądu dermatologa. Praca na fikcyjnych dokumentach i schematach, bez oglądania, fotografowania lub dotykania uczestników. Przegląd dokumentacji nie jest badaniem klinicznym.
+
+## 5.1.1. Głowa i szyja
+
+Systematyczność oznacza świadome ustalenie zakresu oceny, a nie automatyczne przypisywanie wyniku wszystkim okolicom ciała. Zgodnie z materiałem [DermNet, Examination of the skin][1] opis dermatologiczny uwzględnia lokalizację, rozmieszczenie i morfologię, a pełne badanie może obejmować również włosy, paznokcie i błony śluzowe. W dokumentacji odróżniamy więc powierzchnię skóry głowy, szyję, struktury dodatkowe oraz obszary pozostające poza zakresem. Zapis „bez zmian” wymaga rzeczywistej podstawy. Brak zapisu danej okolicy nie oznacza prawidłowego wyniku.
+
+## 5.1.2. Tułów i fałdy
+
+Różne okolice mają odmienne cechy anatomiczne i warunki obserwacji. Topografia danych nie jest tożsama z rozpoznaniem ich przyczyny. W fikcyjnym opisie każdej okolicy warto odróżnić informację uzyskaną z wywiadu, obserwację udokumentowaną przez właściwą osobę oraz zakres, którego nie oceniono. Niepołączone fragmenty opisu nie uzasadniają deklaracji kompletności całego badania. Szczególnej uwagi wymaga prywatność. [GMC][2] wskazuje, że odczucie intymności zależy także od konkretnej osoby, a zgoda obejmuje określony zakres i może zostać wycofana. Jest to brytyjska wskazówka zawodowa, nie polski przepis. Właściwe zasady prawne i organizacyjne powinny zostać uwzględnione przez prowadzącego klinicznego.
+
+## 5.1.3. Kończyny i przestrzenie międzypalcowe
+
+W danych modelowych rozróżniamy stronę, okolicę oraz powierzchnię. [DermNet, Terminology in dermatology][3] podaje słownictwo rozmieszczenia, np. akralnego i zgięciowego. Taki termin porządkuje opis, lecz sam nie potwierdza etiologii. Szczegółowa lokalizacja pozwala odróżnić podobne zapisy oraz wykazać luki. W przypadku obecności niezgodnych opisów nadajemy im identyfikatory źródeł i nie wybieramy bez uzasadnienia korzystniejszego wyniku.
+
+| Status modelowego pola | Znaczenie |
+|---|---|
+| Oceniono, wynik zapisano | Znany jest zakres i treść dokumentu. |
+| Zgłoszenie osoby | Informacja pochodzi z relacji, nie z obserwacji. |
+| Nie oceniono | Zakres jawnie ograniczony. |
+| Brak danych | Nie można ustalić, czy ocenę wykonano. |
+
+~~~mermaid
+flowchart TD
+ A[Fikcyjny dokument] --> B[Okolica i strona]
+ B --> C[Zrodlo i data]
+ C --> D{Czy zakres jest jawny?}
+ D -->|Tak| E[Zapis udokumentowanego wyniku]
+ D -->|Nie| F[Oznacz luke bez domyslu]
+ E --> G[Przekazanie do recenzji]
+ F --> G
+~~~
+
+Opis alternatywny: z dokumentu wyodrębnia się lokalizację, źródło i czas. Jeżeli zakres jest niejasny, pozostaje jawna luka. Nie jest to algorytm diagnostyczny.
+
+## Źródła
+
+1. DermNet. Examination of the skin, EN, materiał szkoleniowy. [1]
+2. General Medical Council. Intimate examinations and chaperones, EN, §§7–13. [2]
+3. DermNet. Terminology in dermatology, EN, część Distribution. [3]
+
+[1]: https://dermnetnz.org/cme/principles/examination-of-the-skin
+[2]: https://www.gmc-uk.org/professional-standards/the-professional-standards/intimate-examinations-and-chaperones/intimate-examinations-and-chaperones
+[3]: https://dermnetnz.org/topics/terminology
+
+Odczyt 28.12.2026. Odsyłacze do wydawców, bez kopiowania grafik i dokumentów.
