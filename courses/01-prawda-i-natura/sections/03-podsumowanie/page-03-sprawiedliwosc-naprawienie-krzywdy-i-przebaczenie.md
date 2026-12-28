@@ -293,3 +293,77 @@ Użytkownik uruchamia pojedyncze odsłonięcia kliknięciem lub klawiaturą; nie
 - 🌍 Vatican News, [Fratelli Tutti Audiobook, Chapter 7 Part 2](https://www.vaticannews.va/en/podcast/fratelli-tutti/2022/09/fratelli-tutti-audiobook-english-chapter-seven-part-two.html), EN wrzesień 2022, nagranie tekstu z 2020 r. Osobno rozważ sprawiedliwość, pamięć, przebaczenie i wolność.
 
 Sprawdzono publiczne metadane 26.12.2026, bez odtwarzania i bez kopiowania nagrań. Nie potwierdzono licencji na ponowne publikowanie filmów YouTube ani podcastu; korzystamy z linków i autorskiej grafiki. Brak zweryfikowanego odpowiedniego filmu RU/CZ/SK/ZH w tym zestawie. Wszystkie przypadki i rozkłady są własne, ilustracyjne, bez danych osobowych.
+
+
+## 9. ⚖️ Druga strona relacji i przenośnia: w jakim sensie sprawiedliwość dotyczy kogoś innego?
+
+### 9.1. Uważna lektura dwóch źródeł klasycznych
+
+W poprzednim warsztacie rozróżnialiśmy zwrot, zastąpienie i nowy przydział. Tutaj pytamy o wcześniejszy krok: co jest drugą stroną relacji, o której mówi filozof? Jest to odrębne zagadnienie od tego, jak wyrównać opisany uszczerbek. W *Etyce nikomachejskiej* V.11 (1138a–b) Arystoteles pod koniec księgi rozważa możliwość sprawiedliwości wobec samego siebie. Rozróżnia sprawiedliwość w relacjach z innymi od pewnego podobieństwa porządku zachodzącego wewnątrz jednego człowieka. W tym drugim kontekście mówi o części rozumnej i nierozumnej. Jego język należy do historycznej filozofii duszy; nie jest współczesnym opisem funkcji mózgu ani klasyfikacją osób.
+
+W *Summa theologiae* II–II, q.58, a.2, Tomasz rozwija argument: sprawiedliwość w ścisłym znaczeniu zawiera odniesienie do innego podmiotu działania. Równość rzeczy samej ze sobą nie wystarcza do wyznaczenia takiej relacji. W odniesieniu do różnych zasad działania w obrębie jednego człowieka można posługiwać się językiem sprawiedliwości w znaczeniu przenośnym. Odpowiedź na trzeci zarzut podkreśla, że w działaniu ku drugiemu nie wystarczy rozpatrywać samego działającego: trzeba uwzględnić również drugą stronę. Nie jest to twierdzenie, że troska o siebie nie ma wartości albo że każdy człowiek musi podporządkować się dowolnej decyzji innej osoby. Granica ścisłego znaczenia technicznego i podobieństwa nie ustanawia hierarchii godności ludzi.
+
+**Wykład doktrynalny osobno:** KKK 1807 przedstawia sprawiedliwość jako cnotę odnoszącą się do tego, co należne Bogu i bliźniemu. Nie jest to definicja w języku grafów ani identyfikatorów. Dzisiejsza pracownia dotyczy rozumienia argumentu historycznego i jego granicy; nie ustala rzeczywistych należności, kompetencji, obowiązków prawnych ani dyspozycji psychicznych. Nie analizujemy prywatnych przeżyć uczestników.
+
+### 9.2. 🧩 Autorski model kart: dwa podpisy nie zawsze oznaczają dwie strony
+
+Na potrzeby ćwiczenia mamy fikcyjny teatr papierowy. Karty przedstawiają całkowicie abstrakcyjne elementy opowieści, bez przypisywania im statusu ludzi. W legendzie A i B mogą oznaczać dwa odrębne fikcyjne ośrodki działania albo dwa głosy jednej kartonowej postaci. O tym, jak odczytać kartę, stanowi jawna legenda, nie jej kolor. Zapisujemy:
+
+| Pole | Co wpisujemy | Dlaczego potrzebne |
+|---|---|---|
+| O | liczba odrębnych ośrodków w legendzie, nie liczba nadruków | rozpoznajemy, czy układ jest między dwiema stronami |
+| R | treść odniesienia, np. obiecana w opowieści kartka | sama odrębność nie dowodzi określonej należności |
+| M | znaczenie przenośne zaznaczone w opisie | język porządku wewnętrznego nie oznacza powstania drugiej strony |
+| U | brak rozstrzygającej legendy lub brak treści | nie uzupełniamy luki przypuszczeniem |
+
+Może istnieć dwoje postaci, ale opis nie wyznacza żadnej relacji dotyczącej danego dobra. Może też istnieć jeden bohater i jego dwa wyraźnie opisane głosy w narracji: rozważanie i impuls. Język porządku między nimi ma tu sens literacki, nie stanowi dowodu, że bohater przestał być jednym podmiotem. Karty są jedynie analogią różnicy pojęciowej; nie służą obliczaniu wartości osób ani określaniu ich zdolności.
+
+**Przykład W.** W wersji pierwszej scenariusza A prowadzi fikcyjne archiwum, B przygotowuje oddzielny eksponat; zapis legendy mówi, że A ma przekazać B wydruk opisu. W wersji drugiej A i B są dwoma podpisami na kartach jednego fikcyjnego narratora. Legenda nazywa A głosem planu, a B głosem wahania. W wersji trzeciej zachowano dwa podpisy, ale zaginęła legenda. Rysunki wszystkich wersji są identyczne.
+
+| Wersja | O | R i M | Wniosek |
+|---|---:|---|---|
+| 1 | 2 | wyraźnie zadaną relacją jest przekazanie opisu | można omawiać odniesienie między stronami, bez rozstrzygania realnych powinności |
+| 2 | 1 | porządek dwóch głosów w opowieści, M | przenośnia porządku wewnętrznego |
+| 3 | ? | brak interpretacji podpisów | U, rysunek nie rozstrzyga |
+
+W pierwszej wersji nie udowodniliśmy jeszcze, czy coś wykonano. W drugiej nie nazywamy wahania krzywdą wyrządzoną odrębnej osobie. W trzeciej nie dzielimy fikcyjnego narratora przez liczbę jego etykiet. W każdej wersji oddzielamy poziom formalnego modelu od moralnej oceny człowieka.
+
+![Cztery karty: dwa ośrodki, jeden narrator, brak legendy oraz relacja bez potwierdzenia wykonania](sprawiedliwosc-dwie-strony-i-metafora.svg)
+
+```mermaid
+flowchart TD
+ A["📄 Dwa podpisy A i B"] --> L{"Co podaje legenda?"}
+ L -->|"Dwa ośrodki"| R["Odrębne pytanie o treść relacji"]
+ L -->|"Jeden narrator"| M["Porządek opisany przenośnie"]
+ L -->|"Brak danych"| U["Granica wniosku"]
+ R --> W["Oddziel samą relację i jej wykonanie"]
+```
+
+Alternatywa: najpierw ustalamy, czy dwa oznaczenia odnoszą się do dwóch stron czy do jednego narratora. Potem pytamy o treść relacji; brak legendy pozostaje brakiem danych, nie dowodem jakiejkolwiek oceny.
+
+### 9.3. ✍️ Cztery stacje papierowe
+
+**A. Zmiana podpisu.** Karta A opisuje fikcyjny przekaz opisu z działu K do działu L. Na następnej stronie drukarz zastąpił nazwę K jej innym skrótem, a legenda jednoznacznie mówi, że oznaczenie nadal dotyczy tego samego działu. W trzeciej edycji skrót K i L oznacza dwie części monologu, nie dwa działy. (1) Porównaj liczbę ośrodków we wszystkich edycjach. (2) Wskaż, w której zmiana pisowni pozostawia relację, a w której zmienia rodzaj opisu. (3) Zapisz zdanie wyjaśniające różnicę bez oceniania bohaterów.
+
+**B. Pusta strzałka.** Legenda potwierdza, że X i Y są odrębnymi fikcyjnymi ośrodkami. Na planszy umieszczono strzałkę, ale nie opisano jej sensu. Potem znaleziono kartę z opisem „Y otrzymuje kopię indeksu od X” oraz oddzielny zapis: „nie potwierdzono doręczenia”. (1) Co wiemy już z pierwszej legendy? (2) Co wnosi dodatkowy opis? (3) Dlaczego z drugiego nie wynika jeszcze wykonanie? Wyklucz możliwość dopisywania rzekomego obowiązku na podstawie samej strzałki.
+
+**C. Przenośnia bez degradacji.** W fikcyjnej sztuce echo i narrator są dwoma głosami tej samej kartonowej postaci. Opis mówi, że narracja „zadaje każdemu głosowi właściwe miejsce”. Inna plansza określa dwa samodzielne głosy dwojga bohaterów, lecz pozostawia nieznaną treść ich odniesienia. (1) Wskaż różnicę O i M. (2) Czy pierwsza scena wyklucza wartość porządku w opowieści? (3) Czy druga pozwala określić konkretną należność? Zapisz odpowiedzi w języku hipotetycznego scenariusza, nie psychologicznej diagnozy.
+
+**D. Recenzja źródłowa.** Cztery fikcyjne podpisy pod planszą brzmią: P „Tomasz omawia relacyjność sprawiedliwości”; Q „Tomasz stwierdza, że wszystkie sprawy dotyczące siebie są bezwartościowe”; S „model kart jest bezpośrednio przepisem Katechizmu”; T „model odróżnia literalny opis dwóch stron od przenośni porządku”. (1) Rozpoznaj zdanie historycznie uzasadnione. (2) Wskaż zdanie poprawnie opisujące autorskie ćwiczenie. (3) Popraw pozostałe bez dorabiania żadnej normy prawnej.
+
+**Klucz:** A: pierwsze dwie edycje mają O=2; zmiana nazwy K nie zmienia strony, natomiast trzecia przedstawia O=1 i M. Nie licz nadruków jako nowych ośrodków. B: pierwsza legenda ustala O=2, lecz R pozostaje nieznane; znaleziona treść ustala rodzaj przekazu, nie potwierdza jego wykonania. Nie wynika z niej żadne rozstrzygnięcie o rzeczywistych obowiązkach. C: pierwszy układ ma O=1 i M, co nie oznacza bezwartościowości porządku; drugi ma O=2 i U w polu R. Nie można uzupełnić brakującego dobra według własnego domysłu. D: P jest parafrazą argumentu ST II–II q.58 a.2, T opisuje nasze narzędzie. Q myli zakres pojęcia z oceną życia; S myli pomocniczą konstrukcję dydaktyczną z nauczaniem doktrynalnym. Korekta może mówić o odmiennym znaczeniu bez twierdzenia, że jeden poziom jest bezwartościowy.
+
+**Samoocena:** potrafię określić odrębność stron na podstawie legendy, rozpoznać przenośnię, oddzielić treść od wykonania oraz wskazać interpretację, której źródło nie uzasadnia. Jeżeli potrzebuję przykładu, wracam do W. To kontrola zrozumienia tekstu, nie ocena moralna uczestnika.
+
+[Infografika interaktywna H5P](h5p/sprawiedliwosc-dwie-strony-i-metafora.h5p): cztery hotspoty, cztery ręcznie przełączane etapy, niemy autorski GIF oraz trzy pytania z wyjaśnieniem odpowiedzi. Treść powyżej jest statyczną alternatywą. Sprawdzono strukturę pliku i integralność statycznie; nie potwierdzono renderu w Moodle.
+
+### 🌍 Źródła i materiały uzupełniające
+
+- [Arystoteles, *Etyka nikomachejska* V.11, przekład W.D. Ross](https://en.wikisource.org/wiki/Nicomachean_Ethics_%28Ross%29%2FBook_Five), 1925, EN, tekst historyczny. Porównaj zakończenie księgi.
+- [Tomasz z Akwinu, *Summa theologiae* II–II q.58 a.2](https://www.newadvent.org/summa/3058.htm), EN, przekład English Dominican Fathers, 1920. Rozróżnij odpowiedź zasadniczą od zarzutów i odpowiedzi na nie.
+- [KKK 1807, oficjalny tekst Watykanu](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN. Nie traktuj autorskiej tabeli jako definicji katechizmowej.
+- Materiał filmowy: [Thomistic Institute, Justice (Aquinas 101)](https://www.youtube.com/watch?v=udblbZNrPhc), ok. 2020, EN, wprowadzenie do pojęcia.
+- Materiał filmowy: [Thomistic Institute, The Potential Parts of Justice](https://www.youtube.com/watch?v=nWJmmYwxsB0), ok. 2020, EN; kontekst rozróżniania znaczeń i odniesień.
+- Publiczne nagranie: [GPITRAL12, Aristotle – Nicomachean Ethics – Book 5](https://www.youtube.com/watch?v=zFI3zCm-9Fo), 2026, EN, szczególnie opis rozdziału 11. Sprawdź tekst podstawowy niezależnie od nagrania.
+
+Linki filmowe sprawdzono na poziomie publicznych metadanych i opisu, nie odsłuchano ani nie potwierdzono praw do ponownego użycia. Nie osadzamy ani nie kopiujemy chronionych nagrań. Schemat i niema animacja są autorskie.
