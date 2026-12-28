@@ -114,6 +114,27 @@ W odrębnym, katolickim nauczaniu KKK 2477–2478 przestrzega przed przypisywani
 
 Uczestnik poprawia dwa fikcyjne zdania, zastępując etykietę osoby opisem konkretnego zdarzenia i jawnym wskazaniem niewiadomej. Jeżeli występuje krzywda, nie sprowadza rozwiązania do dobrego tonu rozmowy. Wskazuje rolę właściwej pomocy. Za każdą kartę można zdobyć dwa punkty za rozróżnienia, kolejne cztery za uzasadnienie granic działania. Oceniamy wyłącznie rozumienie materiału; nie odgrywamy sakramentów ani nie organizujemy realnej mediacji. Dotychczasowy H5P pozostaje powiązany.
 
+## 7. Pracownia F. Ochrona sumienia, prywatności i granic władzy
+
+Tytuł XI Księgi XCIX (858–864) rozwija ochronę człowieka przed ocenianiem na podstawie cech wyglądu, pochodzenia i zwykłych potrzeb. W 859 zwrócono uwagę na granice władzy w relacjach duchowych, rodzinnych i organizacyjnych, a w 860–861 na ochronę ludzi zależnych i na potrzebę profesjonalnej pomocy w razie krzywdy. Postanowienia 862–864 łączą odpowiedzialność za język z ochroną prywatności i rzetelnym rozpoznaniem faktów. To numeracja projektu autora, nie KPK.
+
+W katolickim nauczaniu KKK 1782–1785 łączy wolność osobistego osądu moralnego z potrzebą formowania sumienia; nie daje to katechecie prawa do zastępowania sumienia drugiej osoby. Kan. 220 KPK zabezpiecza dobre imię i prawo do prywatności przed bezprawnym naruszeniem. Ochrona prywatności nie oznacza zatajania krzywdy przed właściwymi organami. Nie mylimy uprawnionego, poufnego przekazania informacji w celu ochrony z publicznym rozpowszechnianiem pogłoski. W razie zagrożenia najważniejsza jest pomoc, a nie ocena moralna osoby poszkodowanej.
+
+### Stacja F1. Rozróżnienie roli i prawa osoby
+
+| Karta | Modelowy materiał | Odpowiedź modelowa |
+|---|---|---|
+| CH26 | Prowadzący uznał różnice językowe za brak szacunku. | Sprawdzić znaczenie wypowiedzi i odróżnić język od oceny osoby. |
+| CH27 | Osoba odmawia opowiedzenia o swoim sumieniu na forum. | Zaproponować analizę źródła lub fikcyjnej karty bez osobistych zwierzeń. |
+| CH28 | W modelu osoba zależna obawia się utraty pomocy, jeśli odmówi uczestnictwa. | Rozdzielić dostęp do pomocy od dobrowolności udziału. |
+| CH29 | Świadek krzywdy otrzymał polecenie zachowania ciszy dla reputacji grupy. | Nie utrudniać właściwego zgłoszenia i ochrony; nie organizować własnego dochodzenia. |
+| CH30 | Publiczna notatka zawiera niepotrzebne prywatne szczegóły. | Ograniczyć rozpowszechnianie; właściwe informacje przekazywać bezpiecznym kanałem do uprawnionej osoby. |
+| CH31 | Zapis zdarzenia opisuje tylko ogólną ocenę człowieka. | Zastąpić etykietę sprawdzalnym opisem i wskazać niewiadomą. |
+
+### Stacja F2. Dwa teksty i zakres wnioskowania
+
+Uczestnik przypisuje każde z sześciu rozwiązań do odpowiedniego fragmentu projektu XCIX i odrębnego punktu katolickiego źródła, jeśli istnieje bezpośrednia zależność. Nie dopisuje ekwiwalentnych kanonów na podstawie podobieństwa numeracji. Oceniane są: poprawne oznaczenie źródła, rozróżnienie faktu i oceny oraz zaproponowanie bezpiecznego rozwiązania w modelu. Żadna odpowiedź nie wymaga ujawnienia sumienia, doświadczenia przemocy czy deklaracji przebaczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Objawienie. [Księga XCIX, preambuła i postanowienia 975–978](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorski, odczyt 28.12.2026.
@@ -128,5 +149,8 @@ Uczestnik poprawia dwa fikcyjne zdania, zastępując etykietę osoby opisem konk
 
 8. Objawienie. [Księga XCIX, Tytuł X, postanowienia 850–857](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorski, odczyt 28.12.2026.
 9. KKK. [2477–2478 i 2487 – wykroczenia przeciw prawdzie](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), [1459–1460 – zadośćuczynienie](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/vii_the_acts_of_the_penitent.html), EN; odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+10. Objawienie. [Księga XCIX, Tytuł XI, postanowienia 858–864](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autora, odczyt 28.12.2026.
+11. KKK. [1782 – osąd sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html), [1783–1785 – formacja sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/ii_the_formation_of_conscience.html), EN; [KPK, kan. 220](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html), EN. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Cel rozbudowy 2500–3500 słów. Teksty źródłowe odczytano 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
