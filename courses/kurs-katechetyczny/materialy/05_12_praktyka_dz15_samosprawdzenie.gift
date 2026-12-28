@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::KAT_05_12_FORM_DZ15_01::Który fragment opisuje słuchanie Barnaby i Pawła {
+~Dz 15,23#To początek listu.
+=Dz 15,12#Tak, narrator streszcza relację.
+~Am 9,11#To wcześniejszy tekst prorocki.
+}
+
+::KAT_05_12_FORM_DZ15_02::Czy Dz 15,12 zawiera pełną transkrypcję obu mów {
+~Tak, każde słowo zapisano#Nie podano pełnych słów.
+~Tak, list jest transkrypcją#List jest odrębnym obiektem.
+=Nie, narrator podaje relację#Tak, zakres jest ograniczony.
+}
+
+::KAT_05_12_FORM_DZ15_03::Kto przemawia w Dz 15,13–18 {
+=Jakub#Tak, w tej mowie pojawia się proroctwo.
+~Sylas#Sylas jest wymieniony później.
+~Redaktor z 2018 roku#2018 to odrębne źródło.
+}
+
+::KAT_05_12_FORM_DZ15_04::Jakie źródło przywołano w Dz 15,16–17 {
+~Ga 1,13#Inny tekst.
+~KKK 988#Katechizm jest późniejszy.
+=Am 9,11–12#Tak, podaje to odsyłacz.
+}
+
+::KAT_05_12_FORM_DZ15_05::Czy Am 9 należy czytać wyłącznie jako fragment Dz 15 {
+~Tak, późniejszy tekst usuwa wcześniejszy#Pierwotna księga pozostaje odrębna.
+=Nie, ma własny kontekst#Tak, zachowujemy oba konteksty.
+~Tak, każde słowo musi być identyczne#Nie ustaliliśmy identyczności.
+}
+
+::KAT_05_12_FORM_DZ15_06::Który zakres zawiera przytoczony list {
+~Dz 15,7–11#To wypowiedź Piotra.
+=Dz 15,23–29#Tak, wprowadzenie i treść wiadomości.
+~Dz 15,30–31#To późniejsza narracja.
+}
+
+::KAT_05_12_FORM_DZ15_07::Kogo wskazano jako adresatów listu {
+=Adresatów pochodzenia nieżydowskiego z Antiochii Syrii i Cylicji#Tak, adres podano w 23.
+~Tylko Judasza i Sylasa#To osoby wymienione przy przekazie.
+~Redaktorów w 2018 roku#To późniejszy kontekst.
+}
+
+::KAT_05_12_FORM_DZ15_08::Czy posłaniec automatycznie jest nadawcą listu {
+~Tak, wystarczy dostarczenie#Dostarczenie nie ustala nadawcy.
+~Tak, jeśli przekazuje go ustnie#Ustny przekaz też nie ustala nadawcy.
+=Nie, role trzeba odczytać z tekstu#Tak, role są odrębne.
+}
+
+::KAT_05_12_FORM_DZ15_09::Który fragment opisuje reakcję po dostarczeniu listu {
+=Dz 15,30–31#Tak, narracja po liście.
+~Dz 15,23–29#To treść wiadomości.
+~Am 9,11–12#To odrębna księga.
+}
+
+::KAT_05_12_FORM_DZ15_10::Czym jest dokument Komisji Teologicznej z 2018 roku {
+=Późniejszym opracowaniem teologicznym#Tak, interpretuje epizod.
+~Dodatkowym wersetem Dz#Nie jest tekstem Dziejów.
+~Autorskim quizem#Nie jest naszym quizem.
+}
+
+::KAT_05_12_FORM_DZ15_11::Czym jest mapa R P L A {
+~Dokumentem nadającym urząd#Nie nadaje uprawnień.
+~Protokołem historycznego spotkania#Nie odtwarza pełnych obrad.
+=Autorską pomocą dydaktyczną#Tak, rozróżnia warstwy.
+}
+
+::KAT_05_12_FORM_DZ15_12::Co należy zrobić z rozbieżnością między przekładami {
+~Dopisać niewidoczny fragment#Nie uzupełniamy bez danych.
+=Oznaczyć źródła i zakres różnicy#Tak, zachowujemy sprawdzalność.
+~Automatycznie osądzić jednego wydawcę#Nie ustaliliśmy przyczyny.
+}
