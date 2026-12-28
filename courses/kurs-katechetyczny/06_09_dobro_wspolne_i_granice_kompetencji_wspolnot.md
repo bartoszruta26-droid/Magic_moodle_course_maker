@@ -48,6 +48,8 @@ flowchart TD
  G --> H[Przegląd i droga zgłoszenia]
 ```
 
+Opis alternatywny: cel i podstawa kompetencji poprzedzają ocenę praw oraz porównanie mniej obciążających możliwości. Gdy nie ma podstawy do działania, propozycję trzeba wstrzymać; pozostałe wymagają uzasadnienia i przeglądu.
+
 ## 4. Trzy pracownie
 
 **A. Przydział ograniczonego zasobu (25 minut).** Fikcyjna wspólnota ma jedną salę, z której korzysta pięć grup. Dwie mają zajęcia wymagające dostępności wejścia, inne korzystają z sali według utrwalonych terminów. Uczestnicy tworzą trzy warianty harmonogramu i oceniają każdy z punktu widzenia dostępności, przejrzystości oraz faktycznego celu działania. Nie uzależniają dostępu od osobistych sympatii czy religijnej deklaracji, jeśli nie wynika to z legalnego charakteru i celu działalności. Omawiają, jak zgłosić konflikt bez upubliczniania informacji o potrzebach zdrowotnych.
@@ -71,6 +73,27 @@ flowchart TD
 
 W fikcyjnym formularzu odnotuj cel, podstawę kompetencji, osoby dotknięte decyzją, alternatywy, możliwe szkody, sposób ochrony praw i właściwą drogę zgłoszenia. Przyznaj po 0–4 punkty za poprawne rozpoznanie kompetencji, uzasadnienie dobra wspólnego, ochronę praw, porównanie rozwiązań oraz sposób kontroli. Próg: 16/20 po korekcie błędów naruszających bezpieczeństwo i autonomię. Nie wykorzystuj prywatnych sporów uczestników w zajęciach.
 
+## 7. Pracownia D. Odpowiedzialne uczestnictwo
+
+KKK 1913–1917 [6] łączy troskę o dobro wspólne z osobistą odpowiedzialnością i udziałem według różnych ról. Zróżnicowanie sposobu uczestnictwa nie oznacza zróżnicowania podstawowej godności. W audiencji z 16 września 2026 r. Leon XIV [7] zwraca uwagę na wolny udział w budowaniu wspólnego dobra oraz ocenę projektów społecznych według godności i sprawiedliwości. Nie jest to przyznanie nowej jurysdykcji określonemu przywódcy lub wspólnocie. Wypracowany model organizacyjny należy odróżniać od oficjalnego nauczania oraz rzeczywistej podstawy prawnej.
+
+W fikcyjnej społeczności ustalono cel ograniczenia przeszkód w dostępie do zajęć. Przed podjęciem decyzji trzeba sprawdzić, czy osoby najbardziej dotknięte mogą zgłosić potrzeby w sposób bezpieczny i dostępny. Nie wymagamy ujawnienia sytuacji osobistej na forum, aby uzyskały wysłuchanie.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| DW1 | Frekwencję uznano za jedyny wyraz odpowiedzialności. | Rozpoznać różne formy uczestnictwa i bariery. |
+| DW2 | Dobrowolne uwagi mają zostać zastąpione deklaracją lojalności. | Oddzielić ocenę propozycji od deklaracji osobistej. |
+| DW3 | Uznano, że milczenie każdej osoby jest zgodą na decyzję. | Nie przypisywać zgody bez potwierdzenia. |
+| DW4 | Preferencję dostępnej formy zgłoszenia uznano za brak zaangażowania. | Zapewnić możliwość udziału w dostępnym formacie. |
+| DW5 | Ogólną zasadę dobra wspólnego potraktowano jako wystarczający mandat. | Odszukać właściwą normę kompetencyjną. |
+| DW6 | Zgłoszenie krzywdy ma zostać ukryte dla reputacji organizacji. | Priorytet ochrony osoby i właściwego zgłoszenia, bez przymusu pojednania. |
+
+## 8. Pracownia E. Cztery pola przeglądu
+
+W modelowych 20 propozycjach 16 ma określony cel, 13 podstawę kompetencji, 11 oba. Oba: 55%; tylko cel: 5; tylko podstawa: 2; brak obu: 2. Miernik dotyczy kompletności kart, nie sprawiedliwości decyzji. Uczestnik poprawia dwa zapisy i wskazuje kanał zgłoszenia uwag. Nie wykorzystujemy rzeczywistych konfliktów i nie oceniamy wiary ludzi.
+
+[H5P: cztery pola dobra wspólnego](h5p/06_09_cztery_pola_dobra_wspolnego.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi wyjaśnieniami. Wspólny ponumerowany schemat graficzny, opisy dla tematu; alternatywa w tabeli DW1–DW6. Pakiet content-only, renderowanie i import otwarte.
+
 ## Bibliografia
 
 1. Kościół katolicki. KKK 1906–1912. [Dobro wspólne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
@@ -79,4 +102,7 @@ W fikcyjnym formularzu odnotuj cel, podstawę kompetencji, osoby dotknięte decy
 4. Jan Paweł II. Kodeks Prawa Kanonicznego, kan. 215, 220–223. [Tekst Stolicy Apostolskiej](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html).
 5. Sobór Watykański II. *Gaudium et spes*, nr 26 i 74. [Tekst](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html).
 
-Źródła sprawdzono 24.12.2026. Recenzja teologiczna, prawna oraz test Moodle pozostają otwarte.
+6. KKK 1913–1917. [Responsibility and participation](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/iii_responsibility_and_participation.html), EN.
+7. Leon XIV. [Audiencja generalna, 16.09.2026, Wspólnota ludzka](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260916-udienza-generale.html), PL, odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+Źródła sprawdzono 24 i 29.12.2026. Recenzja teologiczna, prawna oraz test Moodle pozostają otwarte.
