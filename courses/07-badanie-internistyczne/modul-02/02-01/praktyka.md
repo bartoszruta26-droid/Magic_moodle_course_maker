@@ -86,3 +86,22 @@ Fikcyjna rozmowa dotyczy przekazania dokumentu do sekretariatu i uzgodnienia ter
 ## Stacja K. Dwie kompletności
 
 W 18 hipotetycznych notatkach 13 dokumentuje podsumowanie relacji, 12 zawiera odrębne sprawdzenie zrozumienia komunikatu, dziewięć oba. Oba: 50%; tylko podsumowanie: 4; tylko sprawdzenie komunikatu: 3; żadnego: 2. Co najmniej jedno: 16/18 = 88,9%. To miara obecności pól, nie jakość tłumaczenia ani skuteczność opieki. Wskaż jedną sytuację, w której zapis był pełny, ale nadal istnieje niejasność; wyjaśnij, dlaczego kompletność nie dowodzi poprawności.
+
+## Stacja L. Dokumentacja etapów przekazu
+
+W fikcyjnym wyciągu z wywiadu zapisano cztery odrębne informacje: wykonanie wcześniejszego badania, udostępnienie dokumentu, potwierdzenie jego odczytania przez właściwy zespół oraz uzgodnienie dalszego kontaktu. Uczestnik na papierowej karcie oznacza każde pole jako potwierdzone, niepotwierdzone lub nieznane. Jeżeli w fikcyjnej notatce wpisano „wynik dostępny”, nie podstawia automatycznie pozostałych statusów. Formułuje pytanie organizacyjne, nie rozstrzyga znaczenia medycznego.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| W31 | Osoba opisuje wykonane wcześniejsze badanie, raport nie jest jeszcze dostępny. | Rozdzielić wykonanie i status wyniku. |
+| W32 | Wynik wysłano, brak potwierdzenia odbioru. | Rozróżnić wysłanie i odbiór; wskazać lukę. |
+| W33 | Raport jest widoczny w systemie, ale osoba nie otrzymała wyjaśnienia. | Dostępność dokumentu nie oznacza zrozumienia ani omówienia. |
+| W34 | Dalszy kontakt znajduje się w planie, ale bez odpowiedzialnego podmiotu. | Oznaczyć brak; przekazać pytanie właściwemu zespołowi. |
+| W35 | W modelu ktoś proponuje przesłać poufną informację do niezweryfikowanego odbiorcy. | Zachować prywatność; nie wysyłać danych, ustalić właściwy bezpieczny kanał. |
+| W36 | W fikcyjnej historii ciężkie nagłe pogorszenie przed planowym kontaktem. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+## Stacja M. Ślad komunikacji i jego ograniczenia
+
+W 20 syntetycznych kartach 16 ma zapis wysłania wyniku, 13 z tych 16 zawiera potwierdzenie odbioru, a 9 z tych 13 potwierdzenie odrębnego omówienia. W całym zbiorze: 80%, 65% i 45%. Udział potwierdzeń odbioru wśród wysłanych: 13/16 = 81,25%; udział omówień wśród otrzymanych: 9/13 ≈ 69,2%. Nie są to wskaźniki skuteczności diagnostycznej. Jeśli nie odnaleziono zapisu, nie można wnioskować o jego przyczynie. 
+
+W dodatkowym modelu trzy potwierdzenia nie wskazują właściwego odbiorcy, a w czterech nie określono sposobu późniejszego kontaktu. Nie odejmujemy automatycznie tych liczb od siebie: grupy mogą się pokrywać, a pola wymagają odrębnego sprawdzenia. Uczestnik opisuje dwa brakujące ustalenia i formułuje jedno neutralne pytanie do odpowiedzialnego zespołu. Oceniamy poprawność wnioskowania i dokumentacji, nie decyzje zdrowotne, nie wykorzystujemy realnych dokumentów.

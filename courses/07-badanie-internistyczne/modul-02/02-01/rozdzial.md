@@ -57,6 +57,14 @@ AHRQ w trzecim wydaniu *Health Literacy Universal Precautions Toolkit*, narzędz
 
 W [stacjach J–K](praktyka.md#stacja-j-dwa-kierunki-weryfikacji) używamy wyłącznie fikcyjnych ustaleń organizacyjnych, bez przepisywania zaleceń klinicznych. Zapis zachowuje treść wyjaśnienia, odpowiedź osoby, ewentualne nieporozumienie oraz zakres pozostający do wyjaśnienia. Brak możliwości uzyskania odpowiedzi nie oznacza odmowy współpracy. W realnym nagłym zagrożeniu nie opóźnia się pomocy w celu przeprowadzenia takiej kontroli.
 
+## Wywiad jako początek kolejnego kontaktu
+
+AHRQ w opracowaniu o bezpieczeństwie diagnostycznym, sekcja 3.8.3 [7], opisuje domknięcie obiegu informacji jako przejście od wysłania wyniku przez jego odbiór i potwierdzenie do adekwatnej reakcji, z uwzględnieniem zrozumiałej komunikacji z pacjentem. W narzędziu 6 podręcznika *Health Literacy Universal Precautions Toolkit*, wyd. 3 [8], zwraca uwagę na określenie odpowiedzialności za dalszy kontakt, jego cel i bezpieczny sposób przekazania informacji. W wywiadzie ustalenie, że wcześniejsze badanie wykonano, nie wystarcza do potwierdzenia, że wynik odczytano, omówiono lub że uzgodniono następne kroki. Są to osobne etapy dokumentacji, nie synonimy. Nie przenosimy amerykańskich reguł organizacyjnych bezpośrednio na obowiązki w Polsce.
+
+W modelu zajęć osoba opisuje wcześniejszy kontakt oraz informuje, że nadal oczekuje wyjaśnienia. Uczestnik odróżnia wypowiedź od faktu potwierdzonego w przekazanej fikcyjnej karcie. Wskazuje, czego brakuje: daty, potwierdzenia odbioru, osoby odpowiedzialnej lub sposobu dalszego kontaktu. Nie nakłada na pacjenta wyłącznej odpowiedzialności za śledzenie wyniku; właściwy zespół ma stosowną rolę w zamknięciu obiegu informacji. W przypadku ciężkiego nagłego pogorszenia uzyskanie pilnej pomocy ma pierwszeństwo, niezależnie od statusu dokumentacji.
+
+[Stacje L–M](praktyka.md#stacja-l-dokumentacja-etapów-przekazu) służą wyłącznie analizie fikcyjnego obiegu informacji. Nie uzyskujemy dostępu do realnych wyników i nie komunikujemy ich osobom trzecim. Nie wykorzystujemy przypadków z życia uczestników ani nie próbujemy odtwarzać leczenia na podstawie wyników.
+
 ## Źródła
 
 1. AHRQ. [Toolkit for Engaging Patients To Improve Diagnostic Safety][1], EN; część dotycząca historii pacjenta.
@@ -72,5 +80,8 @@ W [stacjach J–K](praktyka.md#stacja-j-dwa-kierunki-weryfikacji) używamy wył�
 5. NHS England. [Improvement framework: community language translation and interpreting services](https://www.england.nhs.uk/long-read/improvement-framework-community-language-translation-and-interpreting-services/), 27.05.2025, aktualizacja 16.06.2025, EN; odsyłacz do źródła, brytyjski kontekst organizacyjny, odczyt 28.12.2026.
 
 6. AHRQ. [Health Literacy Universal Precautions Toolkit, 3rd ed., narzędzie 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
+
+7. AHRQ. [Current State of Diagnostic Safety, §3.8.3](https://www.ahrq.gov/diagnostic-safety/resources/issue-briefs/dxsafety-current-state3.html), EN.
+8. AHRQ. [Health Literacy Universal Precautions Toolkit, wyd. 3, narzędzie 6](https://www.ahrq.gov/health-literacy/improve/precautions/tool6.html), EN. Odczyt obu 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026. Odsyłacze, nie reprodukcja materiałów. Dalsza rozbudowa do 2500–3500 słów.

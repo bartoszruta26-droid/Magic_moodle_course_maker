@@ -17,3 +17,7 @@ Po dwa punkty za W19–24 i cztery za obliczenia oraz nazwanie różnicy między
 ## Ocena stacji J–K
 
 Po dwa punkty za W25–30, cztery za rachunek i wyjaśnienie różnicy między kompletnością, treścią i zrozumieniem. Bez testowania osoby, diagnozy ani realnych poufnych danych.
+
+## Ocena stacji L–M
+
+Po dwa punkty za W31–36, cztery za obliczenia i wyjaśnienie ograniczeń. Oceniaj odróżnienie wysłania, odbioru, omówienia i ustalenia dalszego kontaktu. Nie oceniaj klinicznie wyników ani nie organizuj realnych kontaktów.

@@ -11,3 +11,5 @@
 - [NHS England, ramy tłumaczenia i interpretacji językowej](https://www.england.nhs.uk/long-read/improvement-framework-community-language-translation-and-interpreting-services/), EN, 2025; do stacji H–I o źródłach wypowiedzi i poufności. Odczyt 28.12.2026, odsyłacz bez reprodukcji.
 
 - [AHRQ, Teach-Back, narzędzie 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN, do stacji J–K. Odczyt 28.12.2026; odsyłacz bez reprodukcji materiału.
+
+- [AHRQ, bezpieczeństwo diagnostyczne, §3.8.3](https://www.ahrq.gov/diagnostic-safety/resources/issue-briefs/dxsafety-current-state3.html) i [Follow Up with Patients, Tool 6](https://www.ahrq.gov/health-literacy/improve/precautions/tool6.html), EN; do stacji L–M, odczyt 28.12.2026, zwykłe odsyłacze.
