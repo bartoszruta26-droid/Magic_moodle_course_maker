@@ -404,6 +404,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji
 
 #### 6.8. Godność człowieka jako fundament praw
+
+[Opracowanie i pracownia](6_08_godnosc_czlowieka_jako_fundament_praw.md) · [H5P](h5p/06_08_cztery_pola_godnosci_i_praw.h5p) — w rozbudowie, do recenzji.
 - Plik: [06_08_godnosc_czlowieka_jako_fundament_praw.md](06_08_godnosc_czlowieka_jako_fundament_praw.md)
 - Status: opracowanie praktyczne do recenzji
 
