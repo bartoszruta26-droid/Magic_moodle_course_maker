@@ -1475,3 +1475,5 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - [13.3 — H5P: cztery pola ekspozycji](h5p/13_03_cztery_pola_ekspozycji.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
 
 - [5.6 — H5P: cztery pola opisu czucia korowego](h5p/05_06_cztery_pola_opisu_czucia_korowego.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
+
+- [13.4 — H5P: cztery pola wiarygodności preparatu roślinnego](h5p/13_04_cztery_pola_wiarygodnosci.h5p) — ćwiczenie syntetyczne, bez testu Moodle.

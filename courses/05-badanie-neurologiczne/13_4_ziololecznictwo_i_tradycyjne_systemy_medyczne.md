@@ -391,7 +391,7 @@ W publikacji z 2026 r. zwrócono uwagę na niestandaryzowanie produktów komercy
 
 ### 6.4. Ryzyko zmiennej zawartości lewodopy
 
-Analizy komercyjnych produktów Mucuna pruriens wykazały duże rozbieżności między zawartością lewodopy deklarowaną a oznaczoną laboratoryjnie. W jednym z opisywanych zestawów produktów zawartość wynosiła od 6% do 141% wartości podanej na etykiecie; w części produktów możliwa dobowa ekspozycja mogła osiągać zakres istotny farmakologicznie. Dane te ilustrują problem jakości konkretnych produktów, a nie uniwersalną charakterystykę wszystkich preparatów. [6]
+Analiza sześciu komercyjnych produktów przez Soumyanath i wsp. (2018) wykazała znaczący rozrzut stosunku oznaczenia laboratoryjnego do deklaracji na opakowaniu [37]. W badaniu Cohena i wsp. (2022) obejmującym 16 wybranych produktów z amerykańskiej bazy etykiet również stwierdzono nieprzewidywalną zawartość lewodopy [38]. Wyniki nie opisują wszystkich produktów, partii ani rynków; nie stanowią podstawy do przeliczania, zastępowania lub modyfikowania leczenia.
 
 **Wniosek praktyczny:** nie należy przeliczać dawki preparatu Mucuna na dawkę lewodopy na podstawie samej masy proszku lub deklaracji marketingowej. Do oceny potrzebna byłaby wiarygodna analiza zawartości i nadzór specjalisty.
 
@@ -1239,6 +1239,24 @@ Oceniane elementy:
 
 ---
 
+### Stacja 5. Cztery pola wiarygodności informacji o preparacie
+
+[Mapa interaktywna H5P](h5p/13_04_cztery_pola_wiarygodnosci.h5p) przedstawia cztery pytania: czy znamy tożsamość produktu, czy deklarację potwierdzono pomiarem, jaki jest zakres dokumentu regulacyjnego i czego jeszcze nie można wnioskować. Pakiet zawiera autorską planszę z czterema hotspotami, cztery wybierane etapy, animację GIF oraz trzy decyzje z indywidualnym objaśnieniem. Alternatywą jest tabela. Schemat graficzny pochodzi z własnego szablonu kursowego. Import i działanie w Moodle wymagają pilotażu.
+
+Prowadzący przekazuje fikcyjne opisy produktów i wyniki dwóch badań jakościowych [37,38]. Uczestnik rozróżnia pomiar składu od dowodu skuteczności klinicznej. W badaniu z 2022 r. analizowano 16 spośród 20 zidentyfikowanych wpisów; dla poszczególnych marek użyto pojedynczej próbki. To nie badanie wszystkich partii w czasie. [EMA, pytanie R15][39] odróżnia unijną monografię HMPC, dotyczącą surowca i wybranych przetworów, od charakterystyki konkretnego produktu leczniczego.
+
+| Karta | Materiał fikcyjny | Właściwe rozwiązanie |
+|---|---|---|
+| ZR1 | Dwa preparaty mają tę samą nazwę zwyczajową. | Nie wyprowadzać równoważności bez identyfikacji. |
+| ZR2 | Wynik analizy dotyczy jednej próbki konkretnego produktu. | Nie przenosić wyniku na inne partie. |
+| ZR3 | Badanie składu opisano jako próbę skuteczności w Parkinsonie. | Rozróżnić pytania i typy badania. |
+| ZR4 | Monografię zacytowano jako charakterystykę każdego suplementu. | Sprawdzić przedmiot dokumentu i status produktu. |
+| ZR5 | Osoba zgłasza dodatkowy preparat, nie ma opakowania. | Zapisać nieustalony skład, przekazać informację zespołowi. |
+| ZR6 | Zaproponowano samodzielne zastąpienie leku preparatem roślinnym. | Nie potwierdzać zamienności; decyzję pozostawić uprawnionemu zespołowi. |
+
+W ćwiczeniu 16/20 = 80% dotyczy udziału analizowanych pozycji w zidentyfikowanych wpisach, nie częstości niezgodności na rynku. Każda karta jest fikcyjna; nie stosujemy preparatów, nie proponujemy dawek, nie zmieniamy leczenia. Po dwa punkty za kartę i cztery za wskazanie ograniczenia badania.
+
+
 ## 22. Pytania kontrolne z odpowiedziami
 
 ### Pytanie 1
@@ -1508,6 +1526,10 @@ Najważniejszą kompetencją nie jest znajomość jak największej liczby nazw r
 - WHO – tradycyjna, komplementarna i integracyjna medycyna: https://www.who.int/health-topics/traditional-complementary-and-integrative-medicine
 
 ---
+
+37. Soumyanath A, Denne T, Hiller A, Ramachandran S, Shinto L. Analysis of levodopa content in commercial Mucuna pruriens products. J Altern Complement Med. 2018;24(2). doi:10.1089/acm.2017.0054. https://pubmed.ncbi.nlm.nih.gov/28922612/ — EN.
+38. Cohen PA, Avula B, Katragunta K, Khan I. Levodopa content of Mucuna pruriens supplements in the NIH Dietary Supplement Label Database. JAMA Neurol. 2022;79(10):1085–1086. doi:10.1001/jamaneurol.2022.2184. https://pmc.ncbi.nlm.nih.gov/articles/PMC9361182/ — EN.
+39. EMA. Herbal medicinal products: questions and answers, R15. https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/herbal-medicinal-products-questions-answers — EN; nowe źródła odczytano 28.12.2026, linki bez kopiowania grafik lub publikacji.
 
 ## 26. Nota redakcyjna i aktualizacja
 
