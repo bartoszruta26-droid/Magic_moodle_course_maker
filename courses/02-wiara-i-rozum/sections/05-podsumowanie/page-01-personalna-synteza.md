@@ -210,6 +210,23 @@ W fikcyjnym modelu zespół proponuje test edukacyjny na anonimowych, sztucznie 
 
 W pierwszej rundzie zapisz fakt, przesłankę moralną i decyzję jako trzy odrębne zdania. W drugiej przedstaw najmocniejszy argument rozmówcy, który nie przyjmuje twojej przesłanki; zaproponuj odpowiedź bez osobistego osądu. W trzeciej sprawdź, czy wniosek nie przekracza zakresu danych. Nie zbieramy informacji zdrowotnych, nie kontaktujemy się z uczestnikami badań i nie publikujemy rzeczywistych rezultatów. Ćwiczenie jest dodatkowe i nie zmienia konfiguracji ocen ani sześciopytaniowego H5P.
 
+## 14. Pracownia J: od sensu tekstu do odpowiedzialnej interpretacji
+
+W konstytucji soborowej [Dei Verbum, nr 12](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) [9] rozróżnia się poszukiwanie zamierzonego znaczenia wypowiedzi autorów biblijnych oraz odczytywanie tekstów w jedności Pisma, żywej Tradycji i analogii wiary. Uwzględnienie gatunku, epoki i kultury jest częścią pracy nad znaczeniem. Nie oznacza dowolności interpretacji. Jan Paweł II w [Fides et ratio, nr 94](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) [2] wskazuje problem filozoficznego odniesienia znaczenia do prawdy. Tekstu religijnego nie wystarczy potraktować ani jako całkowicie oderwanego od historii, ani wyłącznie jako wykazu faktów neutralnych.
+
+**Warsztat (30 minut).** Przygotuj trzy kolumny: co tekst mówi, w jakiej formie to wyraża, jakie dalsze uzasadnienie jest konieczne. Pracuj na fikcyjnych krótkich wypowiedziach, a nie na osobistych deklaracjach. Następnie przeczytaj wskazane dwa dokumenty i sprawdź, czy proponowana metoda respektuje zarówno kontekst wypowiedzi, jak i jej znaczenie. W eseju opisz, czy rekonstruujesz stanowisko katolickie, argument filozoficzny, czy proponujesz własne odczytanie.
+
+| Karta | Problem redakcyjny | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| J1 | Fikcyjna pieśń nazywa spokój przystanią. Autor traktuje to jak dane geograficzne. | Najpierw rozpoznaj poetycki obraz; rzeczywiste miejsce wymaga osobnego świadectwa. |
+| J2 | Dwie wersje tłumaczenia używają słów „poznanie” i „wiedza”. | Porównaj znaczenia w kontekście i zaznacz wersje; odmienny dobór słów jeszcze nie dowodzi sprzeczności. |
+| J3 | Z tekstu usunięto zdanie ograniczające zakres twierdzenia. | Przywróć kontekst i skoryguj wniosek; skrót nie może zmienić sensu autora. |
+| J4 | Student uznał każdą narrację za fikcję tylko dlatego, że zawiera symbol. | Obecność symbolu nie rozstrzyga o historyczności całej narracji. Potrzebne są dodatkowe dane i analiza gatunku. |
+| J5 | Komentator przypisuje własną interpretację całemu Kościołowi. | Oddziel dokument źródłowy od komentarza; określ jego autora, status i podstawę. |
+| J6 | Recenzent domaga się prywatnej deklaracji wiary zamiast uzasadnienia. | Wróć do kryterium argumentacji i poprawnej pracy źródłowej; nie zastępuj jej oceną osoby. |
+
+**Wynik pracy:** dwa akapity (łącznie 150–250 słów). Pierwszy rekonstruuje sens fikcyjnej wypowiedzi, wyjaśniając gatunek i zastrzeżenia; drugi formułuje możliwy kontrargument oraz jedno pytanie pozostające otwarte. Recenzent sprawdza, czy odtworzone zdanie rzeczywiście wynika z materiału oraz czy źródło dokumentu jest odróżnione od własnej interpretacji. Zapisz korektę jako oddzielną wersję wraz z datą, zachowując pierwotną tezę do porównania. Nie przyznajemy dodatkowych punktów za deklarację religijną ani za powtórzenie słów prowadzącego. Ćwiczenie uzupełnia, ale nie zmienia, wymagań projektu końcowego i istniejącego H5P.
+
 ## Bibliografia
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 158–159. https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
@@ -224,4 +241,6 @@ W pierwszej rundzie zapisz fakt, przesłankę moralną i decyzję jako trzy odr�
 7. UNESCO. [Universal Declaration on Bioethics and Human Rights](https://www.unesco.org/en/legal-affairs/universal-declaration-bioethics-and-human-rights?hub=66535), art. 3–5, EN.
 8. KKK. [The Sources of Morality](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html), 1750–1753, EN.
 
-Dostęp do źródeł: 24–26.12.2026. Materiał wymaga niezależnej recenzji filozoficznej i teologicznej oraz próby importu Moodle. Nie dodano niesprawdzonych nagrań ani deklaracji wykonania egzaminu.
+9. Sobór Watykański II. [Dei Verbum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html), 18.11.1965, nr 12, EN; odsyłacz do oficjalnego źródła, bez kopiowania tekstu.
+
+Dostęp do źródeł: 24–28.12.2026. Materiał wymaga niezależnej recenzji filozoficznej i teologicznej oraz próby importu Moodle. Nie dodano niesprawdzonych nagrań ani deklaracji wykonania egzaminu.
