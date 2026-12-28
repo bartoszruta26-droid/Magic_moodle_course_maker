@@ -5,3 +5,5 @@
 - Autorski diagram Mermaid w rozdziale, z opisem alternatywnym. Renderowanie nieprzetestowane.
 
 Odczyt 28.12.2026.
+
+- [Badanie WRASQ(L) w podstawowej opiece](https://pubmed.ncbi.nlm.nih.gov/25290815/) oraz [badanie wdrożeniowe](https://pmc.ncbi.nlm.nih.gov/articles/PMC9523520/), EN; stacje D1–D2, odrębność dodatkowej informacji od rozpoznania i bariery implementacji. Odczyt 29.12.2026; odsyłacze bez reprodukcji formularzy.

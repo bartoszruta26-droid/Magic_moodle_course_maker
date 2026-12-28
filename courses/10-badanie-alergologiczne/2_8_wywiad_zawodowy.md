@@ -54,10 +54,34 @@ W 24 modelowych rekordach 18 określa wykonywane zadanie, 15 zawiera metrykę ź
 
 [H5P](h5p/02_08_cztery_pola_wywiadu_zawodowego.h5p) — numerowana klikalna plansza, cztery wybierane etapy, animacja 3,2 s i trzy decyzje z indywidualną informacją zwrotną. Alternatywa tekstowa: tabela czterech pól i karty WZ1–WZ6. Autorski wspólny szablon graficzny, pakiet content-only; renderer, dostępność i import Moodle wymagają prób.
 
+## 6. Pracownia D. Dodatkowa informacja nie jest rozpoznaniem
+
+W badaniu wykorzystania kwestionariusza WRASQ(L) w podstawowej opiece [4] uwzględniono 37 uczestników. W porównaniu ze stosowaną tam standardową kartą dokumentacji narzędzie pozwoliło pozyskać dodatkowe informacje o objawach związanych z pracą u 38% uczestników oraz o narażeniach u 60%. Są to odsetki dotyczące dodatkowej informacji, nie potwierdzonej choroby zawodowej, czułości diagnostycznej ani skuteczności leczenia. Autorzy opisali również bariery praktycznego wykorzystania elektronicznego narzędzia. Późniejsze badanie wdrożeniowe [5] rozpatrywało między innymi przydatność, wykonalność i przeszkody w używaniu kwestionariusza.
+
+W naszym ćwiczeniu nie reprodukujemy, nie podajemy i nie punktujemy tego narzędzia. Zamiast tego rozdzielamy cztery role zapisu: informację dostarczoną przez osobę, wcześniej zachowane dane, nową informację oraz ustalenie wymagające fachowej oceny. Dodatkowy opis może otworzyć pytanie, lecz nie rozstrzyga przyczyny. Nie oceniamy wiarygodności człowieka na podstawie tego, że wcześniejsza karta była niepełna.
+
+### Stacja D1. Sześć kart porównania
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| WZ7 | 38% dodatkowych opisów objawów nazwano odsetkiem nowych rozpoznań. | Rozróżnić zakres informacji i potwierdzony wynik kliniczny. |
+| WZ8 | 60% dodatkowych informacji o narażeniu opisano jako częstość uczulenia. | Odróżnić fakt lub relację o kontakcie od mechanizmu choroby. |
+| WZ9 | Dwa odsetki z tej samej próby zsumowano jako rozłączne grupy. | Nie można ustalić przecięcia bez danych. |
+| WZ10 | Wdrożenie formularza utożsamiono z jego rzeczywistym wykorzystaniem. | Sprawdzić ślad użycia i możliwości odczytu. |
+| WZ11 | Jedno małe badanie potraktowano jako gwarancję działania w każdym zakładzie. | Zachować kontekst podstawowej opieki, liczebność i bariery. |
+| WZ12 | Dodatkowy zapis nazwano zgodą na przekazanie dokumentacji pracodawcy. | Oddzielić cel wywiadu i podstawę udostępnienia. |
+
+### Stacja D2. Fikcyjna macierz
+
+W 30 wymyślonych kartach 12 zawiera dodatkowy opis objawu, 18 dodatkowy opis warunków pracy, siedem oba. Oba: 7/30 ≈ 23,3%; tylko objaw: 5; tylko warunki: 11; brak obu: 7. To ćwiczenie logiczne, nie rzeczywiste dane [4]. Uczestnik zapisuje źródło, jednostkę, zakres i niewiadomą. Nie kontaktujemy się z pracownikami i nie przeprowadzamy żadnego badania lub prowokacji. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC/NIOSH. [Diagnosing Work-related Asthma](https://www.cdc.gov/niosh/asthma/hcp/diagnosing/), EN, odczyt 28.12.2026.
 2. CDC/NIOSH. [Information for Clinicians](https://www.cdc.gov/niosh/asthma/hcp/clinical-guidance/index.html), EN, odczyt 28.12.2026. Amerykański kontekst opieki, odsyłacze bez reprodukcji procedur.
 3. CDC/NIOSH. [Asthma (Work-related)](https://www.cdc.gov/niosh/asthma/about/), EN; materiał edukacyjny u wydawcy, odczyt 28.12.2026. Bez pobierania lub reprodukcji filmów i obrazów, bez odtwarzania protokołu badania.
+
+4. [The use of a work-related asthma screening questionnaire in a primary care asthma program: an intervention trial](https://pubmed.ncbi.nlm.nih.gov/25290815/), EN, abstrakt badania pierwotnego, odczyt 29.12.2026.
+5. [Implementation of a Work-Related Asthma Screening Questionnaire in Clinical Settings: Multimethods Study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9523520/), EN, badanie wdrożeniowe, odczyt 29.12.2026; odsyłacze bez reprodukcji formularzy.
 
 Niezależna recenzja kliniczna, medycyny pracy oraz test Moodle pozostają otwarte.
