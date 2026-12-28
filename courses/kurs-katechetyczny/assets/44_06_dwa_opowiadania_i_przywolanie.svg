@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img">
+<title>Dwie sceny Marka i ich przywołanie</title>
+<desc>A przedstawia Mk 6, pięć chlebów, pięć tysięcy mężczyzn i dwanaście koszy. B przedstawia Mk 8, siedem chlebów, około czterech tysięcy i siedem koszy. R wskazuje Mk 8,19 i 20, późniejsze przywołanie. T to KKK 1335 typologia.</desc>
+<rect width="800" height="420" fill="#f3f6fa"/>
+<text x="34" y="40" font-family="sans-serif" font-size="24" font-weight="bold" fill="#172f47">Dwie sceny i dwa rodzaje odniesienia</text>
+<g font-family="sans-serif" font-size="18" fill="#172f47">
+<rect x="34" y="64" width="350" height="144" rx="12" fill="#dbeafe" stroke="#1b4c85"/>
+<text x="50" y="94" font-weight="bold">A · Mk 6,30–44</text>
+<text x="50" y="124">5 chlebów i 2 ryby</text>
+<text x="50" y="154">5000 mężczyzn</text>
+<text x="50" y="184">12 koszy</text>
+<rect x="416" y="64" width="350" height="144" rx="12" fill="#fef3c7" stroke="#915718"/>
+<text x="432" y="94" font-weight="bold">B · Mk 8,1–10</text>
+<text x="432" y="124">7 chlebów i kilka ryb</text>
+<text x="432" y="154">Około 4000 osób</text>
+<text x="432" y="184">7 koszy</text>
+<rect x="34" y="232" width="350" height="144" rx="12" fill="#dcfce7" stroke="#1c6543"/>
+<text x="50" y="262" font-weight="bold">R · PRZYWOŁANIE</text>
+<text x="50" y="292">Mk 8,19 → A</text>
+<text x="50" y="322">Mk 8,20 → B</text>
+<text x="50" y="352">Nie trzecie nakarmienie tłumu</text>
+<rect x="416" y="232" width="350" height="144" rx="12" fill="#ede9fe" stroke="#5b419b"/>
+<text x="432" y="262" font-weight="bold">T · KKK 1335</text>
+<text x="432" y="292">Katolickie odczytanie</text>
+<text x="432" y="322">Zapowiedź Eucharystii</text>
+<text x="432" y="352">Inna ranga niż scena narracyjna</text>
+</g>
+<text x="34" y="405" font-family="sans-serif" font-size="17" fill="#172f47">Autorska mapa odsyłaczy, nie ilustracja obrzędu.</text>
+</svg>
