@@ -3,3 +3,5 @@
 Praca wyłącznie na fikcyjnych kartach, bez oceny zdrowia psychicznego uczestników, prób wysiłkowych, wymuszania zwierzeń lub odtwarzania traumatycznych doświadczeń. Ocena: po dwa punkty za DC1–DC6, cztery za rachunek i ograniczenia, cztery za właściwy zakres przekazu. Nie ocenia się osobistych emocji ani nie przypisuje kwalifikacji. Recenzja i pilotaż Moodle otwarte.
 
 Stacje D–E: po dwa punkty za DC7–DC12, cztery za rachunek i ograniczenia. Oceniaj rozróżnienie wyników, doświadczenia opieki i preferencji oraz bezpieczny zakres komunikacji; nie oceniaj rzeczywistych osób.
+
+Stacje F–G: po dwa punkty za DC13–DC18 oraz cztery za miary i ograniczenia. Ocena dotyczy lektury publikacji, nie skuteczności konkretnej terapii lub stanu uczestnika.

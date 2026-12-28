@@ -42,6 +42,12 @@ W wytycznych ESC dotyczących rehabilitacji kardiologicznej z 2026 r. [4], tabel
 
 W części 7.8 ESC odnosi wsparcie psychospołeczne do indywidualnych potrzeb i preferencji w kompleksowej rehabilitacji. W ćwiczeniu nie dobieramy interwencji psychologicznej, nie podajemy kwestionariuszy klinicznych i nie ustalamy kwalifikacji do rehabilitacji. Uporządkowanie relacji osoby, jej priorytetów i doświadczeń z dostępem do opieki ma pomóc w rozpoznaniu zakresu informacji. [Stacja D–E](praktyka.md#stacja-d-pytanie-o-wynik-i-doświadczenie) dotyczy wyłącznie fikcyjnych opisów.
 
+## 5. Wsparcie psychospołeczne i odrębne punkty końcowe
+
+W badaniu ENRICHD z 2003 r. [5] przydzielono losowo 2481 osób po zawale, z depresją lub niskim postrzeganym wsparciem społecznym, do zwykłej opieki medycznej albo wieloskładnikowej interwencji psychospołecznej. Po sześciu miesiącach obserwowano różnice w wynikach psychospołecznych, jednak w średnim okresie obserwacji 29 miesięcy nie wykazano istotnej różnicy w przeżyciu bez zdarzenia pierwotnego (zgonu lub ponownego zawału): 75,9% w zwykłej opiece wobec 75,8% w grupie interwencji. Nie oznacza to, że potrzeby psychologiczne były bez znaczenia ani że programy tego rodzaju są równoważne w każdych warunkach.
+
+W odrębnej publikacji z tego badania [6] oceniono jakość życia po sześciu miesiącach u pierwszych 1296 pacjentów objętych tą analizą. Wyniki określonych miar dobrostanu psychicznego i fizycznego różniły się: nie przenosimy wyniku jednej domeny na wszystkie aspekty zdrowia. W [pracowni F–G](praktyka.md#stacja-f-wyniki-w-odrębnych-domenach) analizujemy wyłącznie wyniki publikacji, bez realizacji interwencji, oceny psychicznej osób i stosowania skal klinicznych.
+
 ## Źródła
 
 1. ESC. [2025 Clinical Consensus Statement on mental health and cardiovascular disease](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/mental-health-and-cvd/), EN, 29.08.2025, doi:10.1093/eurheartj/ehaf191.
@@ -49,5 +55,8 @@ W części 7.8 ESC odnosi wsparcie psychospołeczne do indywidualnych potrzeb i 
 3. NICE. [Acute coronary syndromes, NG185](https://www.nice.org.uk/guidance/ng185/chapter/Recommendations), EN, zakres rehabilitacji po zawale.
 
 4. ESC. [2026 ESC Guidelines on cardiac rehabilitation](https://doi.org/10.1093/eurheartj/ehag099). Eur Heart J. 2026;47(39):5631–5729, tabela zaleceń 1 i część 7.8, EN, odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
+
+5. Berkman LF, Blumenthal J, Burg M i wsp. ENRICHD randomized trial. JAMA. 2003;289:3106–3116. doi:10.1001/jama.289.23.3106. [PMID 12813116](https://pubmed.ncbi.nlm.nih.gov/12813116/), EN, odczyt 28.12.2026.
+6. [ENRICHD: analiza jakości życia](https://pubmed.ncbi.nlm.nih.gov/16617220/), PMID 16617220, EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji skal lub materiałów interwencji.
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i Moodle otwarte.

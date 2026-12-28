@@ -37,3 +37,18 @@ H5P z klikalną planszą, czterema etapami, GIF 3,2 s i trzema zadaniami z infor
 ## Stacja E. Rachunek zakresu dokumentów
 
 W 18 modelowych opisach 13 zawiera potrzebę osoby, 12 informację o doświadczeniu opieki, dziewięć oba. Oba: 50%; tylko potrzeba: 4; tylko doświadczenie: 3; brak obu: 2. To kontrola zapisu, nie ocena samopoczucia ani wydolności. Uczestnik poprawia dwa zapisy i formułuje pytanie o dostępność odpowiedniego wsparcia dla fikcyjnej osoby. H5P pozostaje powiązany; żadnych testów i ćwiczeń terapeutycznych.
+
+## Stacja F. Wyniki w odrębnych domenach
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| DC13 | Poprawę wyniku psychospołecznego uznano za potwierdzenie dłuższego przeżycia. | Rozdziel główny i dodatkowe punkty końcowe. |
+| DC14 | 75,9% i 75,8% nazwano dowodem równoważności. | Brak wykazanej różnicy nie dowodzi równoważności. |
+| DC15 | Wynik w domenie psychicznej przypisano sprawności fizycznej. | Zachowaj nazwę miary. |
+| DC16 | Wtórną publikację uznano za niezależną kohortę. | Sprawdź wspólne pochodzenie uczestników i podgrupę. |
+| DC17 | Brak wykazanej poprawy przeżycia uznano za brak potrzeby wsparcia. | Uszanuj odrębne cele osoby i zakres dowodów. |
+| DC18 | Dane grupowe potraktowano jako osobistą prognozę. | Nie orzekaj indywidualnie; wskaż granice i właściwy zespół. |
+
+## Stacja G. Zakres wniosku
+
+Różnica raportowanych odsetków bez zdarzenia wynosi −0,1 punktu procentowego dla interwencji względem zwykłej opieki. W analizie jakości życia 1296/2481 ≈ 52,2% wielkości pierwotnej próby to stosunek liczebności, nie odsetek poprawy. W notatce zapisz populację, miarę, okres i ograniczenie. H5P pozostaje powiązany; żadnych testów na osobach ani ćwiczeń terapeutycznych.
