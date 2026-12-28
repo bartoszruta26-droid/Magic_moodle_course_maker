@@ -6,3 +6,5 @@
 - [GMC, Intimate examinations and chaperones](https://www.gmc-uk.org/professional-standards/the-professional-standards/intimate-examinations-and-chaperones/intimate-examinations-and-chaperones), EN: zgoda, ograniczenia i prywatność. 
 
 Odczyt: 28.12.2026. Nie przechowujemy obrazów pacjentów.
+
+- [GMC – Making and using visual and audio recordings: Principles](https://www.gmc-uk.org/professional-standards/the-professional-standards/making-and-using-visual-and-audio-recordings-of-patients/principles), EN, odczyt 28.12.2026. Odsyłacz do źródła, bez kopiowania zdjęć ani dokumentów.

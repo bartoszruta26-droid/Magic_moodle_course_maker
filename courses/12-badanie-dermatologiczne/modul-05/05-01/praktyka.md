@@ -40,3 +40,16 @@ Na planszy fikcyjnej umieść pola oznaczające włosy, powierzchnię skóry gł
 ## Stacja E. Rachunek zakresu
 
 W 12 modelowych rekordach 9 określa strukturę, 8 datę, a 7 oba pola. Oba: 7/12 ≈ 58,3%, co najmniej jedno: 10/12 ≈ 83,3%. Dwa wpisy nie mają żadnego z tych pól. To audyt metryki, a nie ocena kliniczna stanu skóry. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. H5P pozostaje powiązany, bez zmian.
+
+## Stacja F–G. Zakres i cel rejestracji
+
+| Karta | Modelowy zapis | Właściwe rozwiązanie |
+|---|---|---|
+| P13 | Schemat przedstawia jedną łopatkę, raport opisuje całe plecy. | Oznaczyć ograniczony zakres, nie uogólniać. |
+| P14 | Dwa syntetyczne obrazy mają różne daty, ale identyczną etykietę. | Zachować daty oraz wersje; nie zakładać jednego zdarzenia. |
+| P15 | Brak zdjęcia oznaczono jako brak zmian. | Oddzielić brak dokumentacji od ustalenia klinicznego. |
+| P16 | Cel udostępnienia zmieniono z opieki na materiał publiczny. | Wymaga odrębnej właściwej oceny podstawy użycia, nie automatycznego udostępnienia. |
+| P17 | Obraz bez twarzy nazwano zawsze anonimowym. | Zwrócić uwagę na inne cechy identyfikujące i kontekst. |
+| P18 | W ramach ćwiczenia ktoś proponuje zdjęcie skóry uczestnika. | Zastąpić je schematem, bez udostępnienia prywatnych danych. |
+
+**Rachunek kontroli:** z 14 modelowych rekordów 11 ma wskazany zakres, 9 udokumentowany cel, 7 oba pola. Oba: 50%; co najmniej jedno: 13/14 ≈ 92,9%. Jeden rekord nie ma żadnego. To audyt metryki, a nie potwierdzenie prawidłowej podstawy użycia obrazu lub jakości badania. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem ograniczenia.

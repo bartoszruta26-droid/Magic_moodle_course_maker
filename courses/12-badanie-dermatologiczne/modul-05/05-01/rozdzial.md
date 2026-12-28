@@ -42,6 +42,12 @@ Przegląd systematyczny nie powinien sprowadzać wszystkich obszarów do jednej 
 
 W załączeniu do dokumentacji można podać metrykę identyfikującą okolicę oraz zakres, lecz nie należy kopiować zbędnych danych lub zdjęć. W pracowni stosujemy wyłącznie schematy geometryczne. W przypadku rzeczywistej oceny zakres, prywatność i właściwe kwalifikacje pozostają po stronie kompetentnego zespołu.
 
+## F. Przegląd systematyczny a zakres dokumentacji graficznej
+
+Zdjęcie wybranego obszaru nie świadczy automatycznie o przeprowadzeniu pełnego przeglądu skóry. W dokumentacji należy odróżniać cel rejestracji, lokalizację, datę, zakres oraz informację, czego obraz nie pokazuje. Fotografia może podlegać szczególnej ochronie nawet wtedy, gdy nie przedstawia twarzy. Cechy skóry i kontekst mogą umożliwić identyfikację. Zasady GMC dotyczące wykorzystywania nagrań i obrazów podkreślają poszanowanie godności, prywatności i dobrowolności; nie zastępują polskich przepisów ani zasad placówki. Zgoda na ocenę zdrowia nie jest automatycznie zezwoleniem na każde inne wykorzystanie zdjęcia.
+
+W pracowni używamy wyłącznie autorskich schematów i fikcyjnych rekordów bez zdjęć ludzi. Uczestnik nie prosi koleżanki lub kolegi o odsłonięcie skóry, nie przesyła zdjęć do zewnętrznych usług i nie próbuje samodzielnie stwierdzić anonimowości rzeczywistego obrazu. Brak zdjęcia oznacza brak dokumentacji graficznej, nie brak zmian klinicznych.
+
 ## Źródła
 
 1. DermNet. Examination of the skin, EN, materiał szkoleniowy. [1]
@@ -56,5 +62,8 @@ W załączeniu do dokumentacji można podać metrykę identyfikującą okolicę 
 5. DermNet. [Nail terminology][5], EN, przegląd 2023.
 [4]: https://dermnetnz.org/cme/principles/examination-of-hair-and-scalp
 [5]: https://dermnetnz.org/topics/nail-terminology
+
+6. GMC. [Making and using visual and audio recordings of patients – Principles][6], EN; odsyłacz do standardu zawodowego Wielkiej Brytanii.
+[6]: https://www.gmc-uk.org/professional-standards/the-professional-standards/making-and-using-visual-and-audio-recordings-of-patients/principles
 
 Odczyt 28.12.2026. Odsyłacze do wydawców, bez kopiowania grafik i dokumentów.
