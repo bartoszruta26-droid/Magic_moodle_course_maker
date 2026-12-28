@@ -9,3 +9,5 @@ Odczyt 28.12.2026.
 - [NICE NG204, 1.2.11–1.2.15](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=15), EN, odczyt 28.12.2026, alternatywy komunikacyjne i zmienna gotowość do rozmowy (stacje D1–D2); odsyłacz bez reprodukcji.
 
 - [NICE NG204, 1.2.21–1.2.24](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations#providing-information), EN; stacje E1–E2: równoważne formaty informacji, tempo i możliwość pytań. Odczyt 28.12.2026, odsyłacz do źródła bez reprodukcji.
+
+- [NICE NG204, 1.2.25–1.2.28](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=19), EN, stacje F1–F2: wpływ emocjonalny informacji i wiarygodność źródeł, odczyt 28.12.2026; odsyłacz bez reprodukcji.

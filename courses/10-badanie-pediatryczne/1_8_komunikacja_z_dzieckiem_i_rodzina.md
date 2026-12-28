@@ -109,6 +109,25 @@ Na podstawie wymyślonej karty o miejscu i czasie wizyty przygotuj dwie równowa
 
 W 16 modelowych materiałach 12 zawiera miejsce, 11 termin, dziewięć oba. Oba: 56,25%; co najmniej jedno: 14/16; brak obu: 2/16. To kontrola zawartości kart, nie ocena zdrowia ani zrozumienia konkretnego dziecka. Uczestnik sprawdza dwa warianty i formułuje jedno neutralne zaproszenie do późniejszego pytania. Po dwa punkty za kompletność, zgodność sensu, dostępność i granicę odpowiedzialności. H5P pozostaje powiązany; żadnych rzeczywistych badań ani wywiadów.
 
+## 1.8.6. Pracownia F. Wpływ informacji i wiarygodność źródeł
+
+NICE NG204, 1.2.25–1.2.28 [6], uwzględnia emocjonalne następstwa komunikatów oraz potrzebę wsparcia dziecka w ocenie informacji zdrowotnych. Wyjaśnienie przekazane przez osobę postrzeganą jako autorytet może onieśmielać; milczenie nie dowodzi akceptacji. Warto rozróżniać informację, której dziecko szuka, od źródła odpowiedniego dla danej potrzeby. Internetowy film może być ilustracją, ale liczba wyświetleń nie przesądza o jego rzetelności. Wątpliwości dotyczące zdrowia wymagają wyjaśnienia przez kompetentny zespół, nie własnych rozstrzygnięć uczestników kursu.
+
+### Stacja F1. Karta źródła i granice przekazu
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| KD19 | Dziecko obawia się zapytać osobę w roli autorytetu. | Przewidzieć czas i bezpieczną alternatywę zadawania pytań. |
+| KD20 | W fikcyjnym materiale popularny film gwarantuje wynik leczenia. | Zidentyfikować twierdzenie i brak podstaw; skierować pytanie do właściwego specjalisty. |
+| KD21 | Wysoki zasięg posta uznano za potwierdzenie jakości naukowej. | Oddzielić popularność od dowodu. |
+| KD22 | Dwa źródła podają różne daty aktualizacji. | Oznaczyć wersje i zakres, nie uzgadniać samodzielnie leczenia. |
+| KD23 | Dziecko potrzebuje powrotu do trudnej informacji później. | Uwzględnić potrzebę wsparcia i ponownej rozmowy. |
+| KD24 | W modelu osoba publikuje prywatną historię dziecka jako dowód. | Nie wykorzystywać danych; zastąpić fikcyjnym materiałem i źródłem instytucjonalnym. |
+
+### Stacja F2. Audyt modelowych materiałów
+
+Spośród 20 wymyślonych kart 14 ma wskazaną instytucję odpowiedzialną, 12 datę aktualizacji, dziewięć oba pola. Oba: 45%; tylko instytucja: 5; tylko data: 3; żadnego: 3. Są to wskaźniki metryki źródeł, nie dowód prawdziwości treści. Przygotuj jedno zdanie uznające niepewność i wskazujące możliwość właściwego wyjaśnienia. Po dwa punkty za identyfikację źródła, ograniczenia, przejrzystość oraz poszanowanie prywatności. Dotychczasowy H5P pozostaje powiązany; pracujemy bez realnych historii, kontaktów i badań.
+
 ## Źródła
 
 1. ONZ. [Convention on the Rights of the Child](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=4), EN, art. 12–13, 16.
@@ -118,5 +137,7 @@ W 16 modelowych materiałach 12 zawiera miejsce, 11 termin, dziewięć oba. Oba:
 4. NICE. [NG204, 1.2.11–1.2.15, s. 15](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=15), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 5. NICE. [NG204, 1.2.21–1.2.24](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations#providing-information), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
+
+6. NICE. NG204, 1.2.25–1.2.28, [PDF s. 18–19](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=19), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu; brytyjski kontekst organizacji opieki.
 
 Źródła odczytano 28.12.2026. Cel 2500–3500 słów, niezależna recenzja kliniczna i pedagogiczna oraz test Moodle pozostają otwarte.
