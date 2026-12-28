@@ -818,6 +818,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Interpretacja wyników w zespole wielodyscyplinarnym
 
 ### 5.11. Zasady interpretacji wyników badań obrazowych
+- [Rozdział, aktualizacja konsensusu 2025 i pracownia](5_11_zasady_interpretacji_wynikow_badan_obrazowych.md) · [H5P do pilotażu](h5p/05_11_cztery_pola_opisu_przysadki.h5p)
 - Ocena jakości i kompletności badania
 - Charakterystyka zmian ogniskowych
 - Korelacja obrazu z objawami i wynikami laboratoryjnymi

@@ -452,6 +452,23 @@ Kontakt, przemieszczenie lub ucisk skrzyżowania wzrokowego wymaga korelacji z o
 
 Wytyczne Endocrine Society z 2011 r. dotyczące incidentaloma przysadki zalecają ocenę kliniczną i hormonalną, a w przypadku kontaktu zmiany z nerwami wzrokowymi lub skrzyżowaniem — formalne badanie pola widzenia. Wskazują również na potrzebę MRI, jeśli znalezisko wykryto początkowo w TK i nie ma odpowiedniej charakterystyki. Ponieważ dokument jest starszy, harmonogram kontroli należy ustalać z uwzględnieniem aktualnych zaleceń specjalistycznych, cech zmiany i lokalnych standardów.
 
+### 9.5. Aktualizacja: konsensus Pituitary Society 2025
+
+W międzynarodowym konsensusie Pituitary Society z 2025 r. (doi: 10.1038/s41574-025-01134-8) zdefiniowano przypadkowe znalezisko w obrębie siodła lub jego otoczenia poprzez wskazanie do pierwotnego badania: nie było ono wykonywane z powodu klinicznego podejrzenia zmiany przysadki. Autorzy rozróżniają gruczolaki, zmiany torbielowate i obraz pustego siodła. Zalecenie R12 odnosi ocenę hormonalną na początku do zmian wykrytych przypadkowo niezależnie od wielkości; R16 zwraca uwagę na możliwość ujawnienia niedoczynności przysadki bez równoczesnego wzrostu zmiany. Zatem wynik obrazowy i dane o czynności nie są wymienne. Konkretne badania, terminy i decyzje ustala zespół kliniczny z uwzględnieniem sytuacji osoby. Dokument z 2011 r. w bibliografii pozostaje źródłem historycznym w zestawieniu z nowszym konsensusem.
+
+W pracowni nie dokonujemy oceny prawdziwych obrazów ani kwalifikacji do badań. Uczestnik otrzymuje sześć syntetycznych kart i oddzielnie zapisuje wskazanie do badania, zakres opisany przez radiologa, źródło danych hormonalnych oraz informację niepotwierdzoną. Nie traktuje określenia „incydentalne” jako synonimu „łagodne” czy „nieczynne hormonalnie”.
+
+| Karta | Modelowy zapis | Wzorcowy kierunek analizy |
+|---|---|---|
+| IP1 | Badanie wykonano z powodu urazu, przy okazji opisano zmianę siodła. | Zidentyfikować okoliczność odkrycia; nie przypisywać histologii. |
+| IP2 | Badanie celowano w przysadkę po wcześniejszej konsultacji. | Nie przenosić automatycznie definicji przypadkowego znaleziska. |
+| IP3 | Wymiar nie zmienił się, brak nowego zapisu czynności hormonalnej. | Oddzielić stabilność wymiarową od nieznanej czynności. |
+| IP4 | Zmianę torbielowatą nazwano gruczolakiem bez potwierdzenia. | Zachować opis i stopień pewności; zapytać właściwy zespół. |
+| IP5 | Dwa opisy zawierają 10 i 12 mm, ale różne metody i płaszczyzny. | Różnica 2 mm (20% względem 10 mm) nie dowodzi rzeczywistego wzrostu. |
+| IP6 | W fikcyjnej historii występują nagłe ciężkie zaburzenia widzenia i ból głowy. | W realnym zagrożeniu pilna pomoc 112/999, bez oczekiwania na porównanie raportów. |
+
+W 12 umownych kartach dziewięć ma wskazanie do pierwotnego badania, osiem podaje status informacji hormonalnej, sześć oba. Oba 50%; co najmniej jedno 11/12; żadnego 1/12. To miara kompletności dokumentacji, nie ryzyka nowotworu. [H5P: cztery pola opisu przysadki](h5p/05_11_cztery_pola_opisu_przysadki.h5p) — numerowana plansza z hotspotami, cztery obrazy, autorski GIF 3,2 s i trzy pytania; abstrakcyjna infografika, alternatywa tekstowa: tabela IP1–IP6. Pakiet content-only, renderowanie i import otwarte.
+
 ---
 
 ## 10. Przytarczyce, gonady i inne narządy endokrynne
@@ -1034,6 +1051,8 @@ U pacjenta z rozpoznanym guzem neuroendokrynnym PET z analogiem somatostatyny wy
 
 ## 24. Ćwiczenia praktyczne
 
+Wszystkie aktywności w tym rozdziale to analiza fikcyjnych danych i opisów. Nie wykonujemy badań, nie pobieramy realnych danych pacjentów i nie podejmujemy decyzji klinicznych. Niezależna recenzja specjalisty pozostaje otwarta.
+
 ### Ćwiczenie 1. Audyt raportu
 
 Otrzymujesz raport TK nadnerczy. Zaznacz, czy zawiera:
@@ -1389,10 +1408,12 @@ Poniższe źródła obejmują wytyczne towarzystw naukowych, dokumenty standardy
 
 13. European Association of Nuclear Medicine. *Guidelines and procedure standards*. [Materiały EANM](https://www.eanm.org/publications/guidelines/).
 
+14. Pituitary Society. [Pituitary incidentaloma: international consensus guideline statement](https://www.nature.com/articles/s41574-025-01134-8). *Nature Reviews Endocrinology*. 2025;21:638–655. doi: 10.1038/s41574-025-01134-8, EN, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu, szczególnie R12 i R16.
+
 ### Uwagi do korzystania z bibliografii
 
 - Wytyczne dotyczące incidentaloma nadnerczy z 2023 r. są ważnym źródłem aktualnych kryteriów obrazowych, ale nie zastępują oceny hormonalnej.
-- Wytyczne Endocrine Society dotyczące incidentaloma przysadki pochodzą z 2011 r.; ich harmonogramów nie należy automatycznie traktować jako jedynego aktualnego standardu.
+- Wytyczne Endocrine Society dotyczące incidentaloma przysadki pochodzą z 2011 r.; ich harmonogramy należy konfrontować z konsensusem Pituitary Society z 2025 r. [14].
 - ACR TI-RADS i EU-TIRADS są odrębnymi systemami. Należy konsekwentnie stosować jeden system w ramach danego raportu.
 - RECIST 1.1 stosuje się w określonych sytuacjach onkologicznych i protokołach, a nie jako uniwersalną miarę zmian w endokrynologii.
 - W razie rozbieżności między dokumentami należy uwzględnić datę publikacji, zakres populacji, siłę zaleceń, lokalne standardy oraz aktualizacje.
