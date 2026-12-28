@@ -90,6 +90,26 @@ W pierwszym fikcyjnym dokumencie zapisano występowanie podobnego objawu u kilku
 
 W 30 fikcyjnych rekordach 18 dotyczy krewnych biologicznych, 12 innych domowników, a wspólne zamieszkanie potwierdzono w 8 rekordach krewnych biologicznych. Osiem na osiemnaście to około 44,4%, ale osiem na trzydzieści to około 26,7%. Obie wartości opisują dokumentację modelową, nie odziedziczalność ani ryzyko alergii. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. H5P pozostaje powiązany z warsztatem, bez zmian.
 
+## 7. Stacja E. Badanie rodzinne a częstość alergii klinicznej
+
+W badaniu Gupta i wsp. z 2016 r. [7], przeprowadzonym w ramach Chicago Family Cohort Food Allergy Study, uczestniczyły rodziny, w których dziecko miało alergię pokarmową według przyjętej definicji badawczej. U rodzeństwa autorzy rozróżnili trzy kategorie: 33,4% bez stwierdzonego uczulenia i zgłaszanych objawów, 53% z dodatnim wynikiem badania uczulenia bez zgłaszanych objawów oraz 13,6% z uczuleniem i kliniczną reaktywnością na ten sam pokarm. Te udziały odnoszą się do badanej grupy i definicji, nie do wszystkich rodzin w populacji. Nie są prognozą przyszłego wystąpienia alergii u konkretnego dziecka. Badanie podkreśla potrzebę rozróżnienia uczulenia od reaktywności, a jego autorzy wskazują konieczność dalszych danych o ryzyku bezwzględnym. Nie zalecamy samodzielnych badań przesiewowych, wprowadzania lub eliminacji pokarmów.
+
+### Stacja E1. Interpretacja danych populacji
+
+Uczestnik otrzymuje trzy liczby z abstraktu [7] i zapisuje właściwy mianownik. Suma 33,4 + 53 + 13,6 = 100%. Dodanie dwóch kategorii z wykrytym uczuleniem daje 66,6%; nie oznacza to 66,6% alergii klinicznej. W innym badaniu rodzinnym [8] oszacowano skojarzenie alergii między rodzeństwem za pomocą ilorazu szans. Iloraz szans nie jest odsetkiem ani ryzykiem bezwzględnym. Nie można z niego bez dodatkowych informacji wyliczyć indywidualnej prognozy. Dane obydwu badań nie powinny być traktowane jako niezależne, reprezentatywne szacunki dla całego świata; korzystają z badań rodzinnych w Chicago.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WR19 | Wszystkie dodatnie wyniki uczulenia nazwano alergią kliniczną. | Zachować rozróżnienie kategorii z analizy. |
+| WR20 | Udział 13,6% opisano jako ryzyko w przyszłości u każdego rodzeństwa. | Wskazać badaną grupę i odmienność częstości od prognozy. |
+| WR21 | Udziały z badania rodzinnego przeniesiono na całą populację. | Określić ograniczenia doboru. |
+| WR22 | Iloraz szans zapisano jako procent dzieci z alergią. | Rozróżnić rodzaj miary i mianownik. |
+| WR23 | Wyniki dwóch publikacji uznano za dwa niezależne reprezentatywne badania. | Sprawdzić pochodzenie uczestników i możliwość pokrywania się danych. |
+| WR24 | Wynik publikacji wykorzystano do samodzielnego testowania pokarmu. | Nie wykonywać; decyzje należą do właściwego specjalisty. |
+
+Po dwa punkty za kartę i cztery za kontrolę rachunku oraz zakres wniosku. Zajęcia obejmują tylko odczyt danych zagregowanych. H5P pozostaje powiązany; tekst i tabela stanowią dostępne uzupełnienie.
+
+
 ## Źródła
 
 1. CDC. [About Family Health History][1], 24.09.2024, EN, odsyłacz do źródła.
@@ -107,5 +127,10 @@ W 30 fikcyjnych rekordach 18 dotyczy krewnych biologicznych, 12 innych domownik�
 6. MedlinePlus Genetics. [Genetic predisposition][6], EN.
 [5]: https://medlineplus.gov/genetics/understanding/inheritance/heritability/
 [6]: https://medlineplus.gov/genetics/understanding/mutationsanddisorders/predisposition/
+
+7. Gupta RS i wsp. Food Allergy Sensitization and Presentation in Siblings of Food Allergic Children. J Allergy Clin Immunol Pract. 2016;4(5):956–962. doi:10.1016/j.jaip.2016.04.009. [PubMed][7], EN.
+8. Familial aggregation of food allergy and sensitization to food allergens: a family-based study. [PubMed][8], EN, 2008 (publikacja online).
+[7]: https://pubmed.ncbi.nlm.nih.gov/27421900/
+[8]: https://pubmed.ncbi.nlm.nih.gov/19016802/
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów; recenzja kliniczna otwarta.
