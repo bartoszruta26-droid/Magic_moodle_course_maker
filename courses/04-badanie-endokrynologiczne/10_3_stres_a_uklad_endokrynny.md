@@ -73,6 +73,27 @@ WHO proponuje ćwiczenia dotyczące radzenia sobie z napięciem, uważnego kiero
 
 Kryteria zaliczenia: poprawny schemat HPA i SAM (0–2 pkt); interpretacja danych z uwzględnieniem ograniczeń (0–2); rachunki (0–2); identyfikacja zagrożeń i granic kompetencji (0–2); przejrzysty przekaz do zespołu (0–2). Próg 8/10, brak właściwej reakcji w stanie nagłym wymaga poprawy niezależnie od sumy. Zaliczenie ma charakter dydaktyczny.
 
+## 7. Pracownia D. Odpowiedź kortyzolowa po przebudzeniu a czas zegarowy
+
+W badaniach psychoneuroendokrynologicznych opisuje się odpowiedź kortyzolową po przebudzeniu (CAR). Konsensus Stalder i wsp. z 2016 r. [7] oraz jego aktualizacja z 2022 r. [8] wskazują znaczenie rzeczywistego momentu przebudzenia i weryfikowanej chronologii pobrań w badaniach tej odpowiedzi. Jest to odrębny aspekt regulacji osi HPA związany z przejściem między snem i czuwaniem, a nie po prostu stężenie kortyzolu w jednej godzinie zegarowej. Zestawienie wyników z różnych okoliczności bez odpowiedniej metryki może prowadzić do błędnego przypisania różnic stresowi. Rekomendacje te dotyczą projektów naukowych, nie stanowią instrukcji samodzielnych pomiarów ani rozpoznawania stresu lub choroby nadnerczy. Nie pobieramy próbek, nie modyfikujemy rytmu snu ani leków.
+
+### Stacja D1. Dwie osie czasu na papierze
+
+Karta A zawiera fikcyjną godzinę przebudzenia 06:40 oraz czas opisanej obserwacji 07:10. Karta B zawiera godzinę przebudzenia 07:05 i czas obserwacji 07:10. W modelu pierwsza obserwacja następuje 30 minut po przebudzeniu, a druga po 5 minutach. Pomimo identycznego czasu zegarowego różnią się o 25 minut względem przebudzenia. Są to ćwiczenia arytmetyczne, nie harmonogram wykonania badań i nie wskazanie do interpretacji konkretnego wyniku.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| SE1 | W dwóch raportach zapisano identyczną godzinę, ale różny czas przebudzenia. | Rozdzielić oba odniesienia czasowe. |
+| SE2 | Jeden wynik opisano jako pełną odpowiedź po przebudzeniu. | Nie utożsamiać pojedynczej wartości z przebiegiem. |
+| SE3 | Brak godziny przebudzenia uzupełniono domysłem. | Pozostawić brak metryki. |
+| SE4 | W badaniu zmienił się sposób weryfikacji czasu. | Sprawdzić porównywalność metod. |
+| SE5 | Dane badawcze uznano za podstawę odstawienia leku. | Nie zmieniać terapii; przekazać pytanie właściwemu lekarzowi. |
+| SE6 | W scenariuszu wystąpiło ciężkie nagłe pogorszenie i zaburzenia świadomości. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie granicy wniosku. Zasady oceny dotyczą wyłącznie ćwiczenia.
+
+[H5P — cztery pola kontekstu stresu](h5p/10_03_cztery_pola_kontekstu_stresu.h5p): klikalna plansza, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia, trzy zadania i indywidualne objaśnienia. Tekstowa alternatywa: tabela. Pakiet content-only; pilotaż i renderowanie w Moodle pozostają otwarte.
+
 ## Bibliografia
 
 1. Endotext. Stress: Endocrine Physiology and Pathophysiology. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/sites/books/NBK278995/).
@@ -82,4 +103,7 @@ Kryteria zaliczenia: poprawny schemat HPA i SAM (0–2 pkt); interpretacja danyc
 5. European Society of Endocrinology, Endocrine Society. Glucocorticoid-Induced Adrenal Insufficiency. 2024. [Wytyczne](https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency).
 6. World Health Organization. Doing What Matters in Times of Stress. 2020. [Poradnik](https://www.who.int/publications/i/item/9789240003927).
 
-Dostęp: 24.12.2026. Wymagane niezależna recenzja kliniczna i sprawdzenie importu do Moodle.
+7. Stalder T i wsp. Assessment of the cortisol awakening response: Expert consensus guidelines. Psychoneuroendocrinology. 2016;63:414–432. [PubMed](https://pubmed.ncbi.nlm.nih.gov/26563991/), EN.
+8. Stalder T i wsp. Evaluation and update of the expert consensus guidelines for the assessment of the cortisol awakening response. [PubMed](https://pubmed.ncbi.nlm.nih.gov/36252387/), 2022, EN. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+Dostęp: 24–28.12.2026. Wymagane niezależna recenzja kliniczna i sprawdzenie importu do Moodle.
