@@ -55,6 +55,12 @@ Weir i wsp. [9] w prospektywnym badaniu porównali trzy subiektywne skale używa
 
 W opisie dydaktycznym odróżniamy cel skali, metodę przypisania etykiety, źródło obrazu i zakres wnioskowania. Nie przypisujemy fototypu ani odcienia ludziom, nie tworzymy danych uczących ze zdjęć osób. Zgodność oceniających nie oznacza sama w sobie prawidłowej klasyfikacji klinicznej ani gwarancji jednakowego działania algorytmu w każdej populacji. [Pracownia H–I](praktyka.md#stacja-h-odrębne-etykiety) obejmuje wyłącznie umowne nazwy pól i abstrakcyjne liczby.
 
+## 5.3.7. Zabarwienie a podejrzenie działania niepożądanego
+
+DermNet [10] opisuje odmienne mechanizmy pigmentacji związanej z niektórymi substancjami, np. zmianę wytwarzania melaniny oraz odkładanie związków w tkankach. Nie każde nietypowe zabarwienie jest skutkiem stosowanego produktu. W opisie medycznym trzeba odróżnić czas zaobserwowania zmiany od daty jej powstania. EMA [11] wyjaśnia ponadto, że zgłoszenie podejrzenia działania niepożądanego nie potwierdza samo w sobie związku przyczynowego; ocenę regulator prowadzi z uwzględnieniem innych dowodów. W modelu kursu uczymy się tego rozróżnienia, a nie kwalifikacji polekowej zmiany.
+
+[Stacje J–K](praktyka.md#stacja-j-podejrzenie-a-dowód) dotyczą fikcyjnych danych i komunikacji niepewności. Nie wprowadzamy ani nie odstawiamy leków, nie ponawiamy ekspozycji, nie dokonujemy rzeczywistych zgłoszeń. Przy ciężkim nagłym pogorszeniu lub bezpośrednim zagrożeniu życia konieczna jest pilna pomoc (112/999).
+
 ## Źródła
 
 1. DermNet. [Skin pigmentation problems](https://dermnetnz.org/topics/skin-pigmentation-problems), EN, wprowadzenie.
@@ -70,4 +76,7 @@ W opisie dydaktycznym odróżniamy cel skali, metodę przypisania etykiety, źr�
 
 9. Weir VR, Li Y, Gillis MC i wsp. Evaluating skin tone scales for dermatologic dataset labeling: a prospective-comparative study. NPJ Digit Med. 2025. doi:10.1038/s41746-025-02245-2. [PMID 41429926](https://pubmed.ncbi.nlm.nih.gov/41429926/), EN, odczyt 28.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji fotografii lub skal.
 
-Odczyt 28.12.2026; odsyłacze bez reprodukcji zdjęć klinicznych. Cel 2500–3500 słów, niezależna recenzja i test Moodle otwarte.
+10. DermNet. [Drug-induced skin pigmentation](https://dermnetnz.org/topics/drug-induced-pigmentation), EN, 2023; odsyłacz do opisu mechanizmów, bez kopiowania zdjęć klinicznych.
+11. European Medicines Agency. [Reporting suspected side effects](https://www.ema.europa.eu/en/about-us/what-we-do/safety-medicines/reporting-suspected-side-effects), EN, sekcje o związku przyczynowym i interpretacji danych, odczyt 29.12.2026.
+
+Odczyt 29.12.2026; odsyłacze bez reprodukcji zdjęć klinicznych. Cel 2500–3500 słów, niezależna recenzja i test Moodle otwarte.

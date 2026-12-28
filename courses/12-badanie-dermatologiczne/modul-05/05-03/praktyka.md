@@ -67,3 +67,18 @@ W 20 fikcyjnych opisach 15 wskazuje źródło światła, 12 rodzaj obrazu, dziew
 ## Stacja I. Wskaźnik metryki
 
 W 24 abstrakcyjnych rekordach 19 zawiera nazwę skali, 15 źródło etykiety, 12 oba pola. Oba: 50%; tylko nazwa: 7; tylko źródło: 3; brak obu: 2. To kontrola dokumentacji, nie miara sprawiedliwości algorytmu ani wyniku badania skóry. Kursant wyjaśnia dwa ograniczenia interpretacji. H5P pozostaje powiązany; żadnych pomiarów, zdjęć, kategoryzacji osób ani zabiegów.
+
+## Stacja J. Podejrzenie a dowód
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PI25 | Zmianę barwy zauważono po rozpoczęciu przyjmowania produktu X. | Zachować następstwo czasowe, nie orzekać przyczyny. |
+| PI26 | Dwa produkty w dokumentacji mają nieustalone daty. | Oznaczyć brak; nie wybierać przyczyny z domysłu. |
+| PI27 | Data zauważenia została opisana jako potwierdzony początek procesu. | Odróżnić obserwację od nieznanego początku. |
+| PI28 | Zgłoszenie podejrzenia nazwano potwierdzonym działaniem niepożądanym. | Zachować status i źródło oceny. |
+| PI29 | Liczbę zgłoszeń uznano za odsetek wszystkich użytkowników produktu. | Brak właściwego mianownika i potwierdzonych przypadków. |
+| PI30 | W modelu zaproponowano ponowną ekspozycję dla potwierdzenia związku. | Odrzucić eksperyment; sprawę pozostawić właściwemu klinicyście. |
+
+## Stacja K. Trzy osobne liczby
+
+W fikcyjnym zbiorze 10 zgłoszeń osiem zawiera informację o dacie zauważenia zmiany; są w nich łącznie 14 opisów zdarzeń. Wynik 8/10 = 80% dotyczy kompletności pola. Liczba 14 to liczba opisów, nie osób, a częstość zmian w całej populacji pozostaje nieznana. Uczestnik zapisuje trzy odrębne jednostki i wyjaśnia, dlaczego żaden wynik nie dowodzi związku przyczynowego. Ocena (8 pkt): po dwa za mianownik, jednostkę, interpretację i ograniczenie. H5P pozostaje powiązany; żadnych rzeczywistych zgłoszeń, zdjęć ani prób z substancjami.
