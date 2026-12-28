@@ -116,6 +116,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 5.1.2. Tułów i fałdy
 - 5.1.3. Kończyny i przestrzenie międzypalcowe
 
+[Teoria](modul-05/05-01/rozdzial.md)
+
 ### 5.2. Rozmieszczenie
 
 - 5.2.1. Symetria
