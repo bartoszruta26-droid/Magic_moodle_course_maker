@@ -1514,3 +1514,31 @@ Prawidłowo zaplanowana diagnostyka powinna odpowiadać na trzy pytania:
 3. Czy pacjent wymaga pilnej interwencji, czy może być bezpiecznie diagnozowany planowo?
 
 Wynik laboratoryjny bez kontekstu nie jest rozpoznaniem. Obraz MRI bez korelacji hormonalnej nie jest rozpoznaniem czynnościowym. Brak objawów klasycznych nie wyklucza choroby, a obecność przypadkowej zmiany nie dowodzi, że to ona odpowiada za dolegliwości. Właśnie dlatego diagnostyka przysadki powinna być etapowa, krytyczna, interdyscyplinarna i prowadzona z poszanowaniem bezpieczeństwa pacjenta.
+
+---
+
+## 30. Pracownia: przypadkowe znalezisko a przyczyna zgłoszonego problemu
+
+Konsensus Pituitary Society z 2025 r. [14] odnosi termin incidentaloma do nieoczekiwanej zmiany okolicy siodła tureckiego lub okołosiodłowej ujawnionej w badaniu obrazowym przeprowadzonym z innej przyczyny niż podejrzenie zmiany przysadki. Fakt przypadkowego odkrycia nie ustala etiologii ani funkcji hormonalnej. W prospektywnej pracy Kuo i wsp. [21] analizowano obrazowanie dorosłych wykonane z powodów niezwiązanych z rozpoznanym lub podejrzewanym problemem przysadkowym. Spośród 9572 badań 3840 spełniało kryteria włączenia, następnie 13 wykluczono po sprawdzeniu informacji. W pozostałych 3827 obrazach opisano 45 znalezisk i 3782 bez takich zmian. Najczęściej odnotowano obraz częściowo pustego lub pustego siodła. Wynik nie jest częstością gruczolaków w całej populacji ani oceną ryzyka dla pojedynczej osoby.
+
+**Rachunek metodyczny:** 3827 = 3840 − 13; 45/3827 ≈ 1,18% (1,2% po zaokrągleniu). Denominatorem nie jest 9572, ponieważ kryteria wyboru ograniczają zakres analizy. Nie utożsamiamy liczby badań z liczbą osób bez sprawdzenia projektu publikacji. Nie stosujemy wskaźnika do samodzielnych rozpoznań.
+
+W warsztacie przyjmujemy trzy odrębne pola: powód obrazowania, treść raportu i niezależną informację kliniczną. ETA w wytycznej z 2026 r. [22] dodatkowo podkreśla potrzebę wykluczenia interferencji oznaczeń w sytuacji niezgodnych wyników dotyczących tarczycy przed rozpoznawaniem rzadkich przyczyn. Współpraca klinicysty z laboratorium jest tu istotna; sam obraz przysadki nie rozstrzyga poprawności metody pomiarowej. Nie wykonujemy badań, nie korzystamy z rzeczywistych zdjęć ani nie zmieniamy leczenia.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PR1 | Wszystkie obrazy z ośrodka użyto jako mianownik wybranej kohorty. | Uwzględnić kryteria i późniejsze wyłączenia. |
+| PR2 | Każde przypadkowe znalezisko nazwano gruczolakiem. | Zachować dokładny opis i różne kategorie. |
+| PR3 | Obraz przysadki uznano za potwierdzenie wydzielania konkretnego hormonu. | Odróżnić obrazowanie od informacji czynnościowej. |
+| PR4 | Niezgodny wynik laboratoryjny utożsamiono z rzadką przyczyną. | Zachować niepewność i potrzebę właściwej weryfikacji. |
+| PR5 | Zmianę znaleziono w badaniu wykonanym z powodu jej podejrzenia, lecz opisano jako przypadkową. | Rozróżnić powód badania od wyniku. |
+| PR6 | Model opisuje ciężkie nagłe pogorszenie przed planową konsultacją. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za rachunek wraz z ograniczeniami. Nie rozstrzygamy przyczyn ani nie zlecamy diagnostyki.
+
+[H5P: cztery pola opisu przysadki](h5p/06_02_cztery_pola_opisu_przysadki.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Wspólny szablon graficzny, zoptymalizowane PNG; content-only, renderowanie i import otwarte.
+
+21. Kuo M i wsp. [Prospective Evaluation of Incidental Pituitary Imaging Findings in the Sella Turcica](https://pubmed.ncbi.nlm.nih.gov/33392424/). J Endocr Soc. 2021;5(2):bvaa186. doi:10.1210/jendso/bvaa186, EN.
+22. Campi I i wsp. [2026 ETA guideline on interference in immunoassay measurements used in assessment of thyroid function](https://pubmed.ncbi.nlm.nih.gov/42466561/). Eur Thyroid J. 2026;15(4). doi:10.1530/ETJ-26-0011, EN. Odczyt obu 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+> Projekt rozdziału wymaga niezależnego przeglądu klinicznego i metodologicznego oraz walidacji Moodle.

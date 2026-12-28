@@ -848,6 +848,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Algorytmy diagnostyczne i ograniczenia badań
 
 ### 6.2. Diagnostyka różnicowa chorób przysadki mózgowej
+
+- [Rozdział 6.2](6_2_diagnostyka_roznicowa_chorob_przysadki_mozgowej.md) · [H5P: opis przysadki](h5p/06_02_cztery_pola_opisu_przysadki.h5p)
 - Hiperprolaktynemia: przyczyny organiczne, czynnościowe i polekowe
 - Makroprolaktynemia
 - Niedoczynność przysadki: przyczyny pierwotne i wtórne
