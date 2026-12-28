@@ -1092,6 +1092,9 @@ D. Menopauzę fizjologiczną
 11. **NICE.** Heavy menstrual bleeding: assessment and management. Guideline NG88. [https://www.nice.org.uk/guidance/ng88](https://www.nice.org.uk/guidance/ng88). Ocena nieprawidłowych i obfitych krwawień miesiączkowych.
 12. **Endocrine Society.** Evaluation and Treatment of Hirsutism in Premenopausal Women. Clinical Practice Guideline. DOI: [10.1210/jc.2018-00241](https://doi.org/10.1210/jc.2018-00241). Klasyfikacja hirsutyzmu i zasady doboru badań androgenów.
 
+13. Steiner AZ, Pritchard D, Stanczyk FZ i wsp. Association Between Biomarkers of Ovarian Reserve and Infertility Among Older Women of Reproductive Age. JAMA. 2017;318:1367–1376. [PMID 29049585](https://pubmed.ncbi.nlm.nih.gov/29049585/); [CDC, pełny tekst](https://stacks.cdc.gov/view/cdc/50629/). EN, odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentu.
+14. ASRM. [Testing and interpreting measures of ovarian reserve: a committee opinion (2020)](https://www.asrm.org/practice-guidance/practice-committee-documents/testing-and-interpreting-measures-of-ovarian-reserve-a-committee-opinion-2020/), EN, odczyt 28.12.2026.
+
 ### Zasady korzystania ze źródeł
 
 - Zalecenia międzynarodowe należy interpretować w świetle polskich przepisów, dostępności badań, lokalnych procedur i zakresu kompetencji zawodowych.
@@ -1118,3 +1121,20 @@ D. Menopauzę fizjologiczną
 12. Każdy stan nagły, podejrzenie guza wydzielającego androgeny lub ciężkiej niewydolności hormonalnej wymaga odpowiednio pilnego skierowania.
 
 **Zasada końcowa:** rozpoznanie endokrynologiczne powinno wynikać ze zgodności wywiadu, badania fizykalnego, wiarygodnych badań laboratoryjnych i – gdy są wskazane – obrazowania. Celem diagnostyki jest nie tylko nazwanie zaburzenia, ale także rozpoznanie jego przyczyny, ocena ryzyka dla zdrowia i płodności oraz zaplanowanie bezpiecznej, skoordynowanej opieki.
+
+## 29. Pracownia: rezerwa jajnikowa a punkt końcowy badania
+
+> Materiał do niezależnego przeglądu endokrynologicznego i ginekologicznego. Wyłącznie lektura danych zagregowanych oraz fikcyjne zadania na papierze. Bez pobierania próbek, samodzielnych testów, interpretacji danych uczestników, zaleceń leczenia ani przewidywania indywidualnej płodności.
+
+Steiner i wsp. [13] analizowali prospektywną kohortę osób w wieku 30–44 lat bez historii niepłodności, starających się o ciążę nie dłużej niż trzy miesiące. W analizie 750 osób porównano m.in. skorygowane prawdopodobieństwa poczęcia według kategorii AMH. Po sześciu cyklach oszacowania wynosiły 65% (95% CI 50–75) i 62% (CI 57–66), po dwunastu 84% i 75%; różnice nie były istotne statystycznie. Punkt końcowy określano przez dodatni test ciążowy, nie żywe urodzenie. W stanowisku ASRM [14] podkreślono ograniczenia zastosowania markerów rezerwy do prognozowania płodności naturalnej. Nie przenosimy wyników tej kohorty na każdą populację ani indywidualną osobę.
+
+| Karta | Materiał | Klucz |
+|---|---|---|
+| RJ1 | Z 981 rekrutowanych 750 w analizie. | 76,5%; nie jest to odsetek poczęć. |
+| RJ2 | Po 6 cyklach 65% vs 62%. | Różnica 3 punkty procentowe; brak dowodu przewagi. |
+| RJ3 | Po 12 cyklach 84% vs 75%. | 9 punktów procentowych; nie dowód efektu przyczynowego. |
+| RJ4 | Punkt końcowy to dodatni test ciążowy. | Nie utożsamiać z żywym urodzeniem. |
+| RJ5 | Brak istotności nazwano równoważnością. | To różne pojęcia; potrzebny właściwy projekt i kryterium. |
+| RJ6 | Wynik grupowy przedstawiono jako osobistą prognozę. | Zachować kontekst i możliwość specjalistycznej konsultacji. |
+
+[H5P: cztery pola opisu rezerwy](h5p/06_07_cztery_pola_opisu_rezerwy.h5p) — klikalna plansza, cztery wybierane etapy, animacja 3,2 s i trzy decyzje z indywidualnym feedbackiem; współdzielony autorski szablon. Alternatywa tekstowa: populacja, marker, punkt końcowy, niepewność. Pakiet do pilotażu, test renderowania i import otwarte. Źródła aktualizowano w tej pracowni 28.12.2026.

@@ -909,6 +909,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Zaburzenia gospodarki kwasowo-zasadowej i elektrolitowej w endokrynopatiach
 
 ### 6.7. Diagnostyka różnicowa zaburzeń hormonalnych u kobiet
+- [Rozdział i pracownia](6_7_diagnostyka_roznicowa_zaburzen_hormonalnych_u_kobiet.md) · [H5P do pilotażu](h5p/06_07_cztery_pola_opisu_rezerwy.h5p)
 - Hirsutyzm: PCOS, guzy jajnika i nadnerczy, przyczyny idiopatyczne
 - Wirylizacja i szybko postępujący hiperandrogenizm
 - Zaburzenia miesiączkowania: przyczyny hormonalne i anatomiczne
