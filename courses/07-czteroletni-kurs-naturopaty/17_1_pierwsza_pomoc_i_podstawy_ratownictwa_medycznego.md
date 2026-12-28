@@ -116,6 +116,25 @@ W fikcyjnym modelu 12 kart omówienia, dziewięć opisuje konkretną obserwację
 
 [Pracownia H5P](h5p/17_01_cztery_pola_omowienia.h5p) łączy klikalne cztery pola, wybór etapów i trzy pytania wraz z rzeczową informacją zwrotną. Alternatywa tekstowa: tabela C1. [Rejestr multimediów](media/17_01_rejestr.md). Pakiet nie zastępuje zajęć z instruktorem ani nie nadaje uprawnień; renderowanie i pilotaż Moodle pozostają otwarte. W realnym zagrożeniu życia należy niezwłocznie wezwać 112/999.
 
+## 9. Pracownia D. Wiedza, umiejętność i trwałość efektu szkolenia
+
+W wytycznych ERC 2025 dotyczących edukacji [8] wyróżnia się przygotowanie teoretyczne, umiejętności, postawy i ocenę rezultatów uczenia. Podsumowanie ERC [9] wskazuje na znaczenie ocen kształtujących, ćwiczeń rozłożonych w czasie i łączenia metod edukacji. Narzędzia cyfrowe mogą uzupełniać szkolenie, ale nie są automatycznie jego równoważnikiem. Wynik quizu nie jest dowodem zachowania umiejętności praktycznej po upływie czasu. Nie można też z liczby osób zaliczających szkolenie wyprowadzić odsetka przeżycia w rzeczywistych zdarzeniach. Edukacja, wdrożenie lokalne i wiedza medyczna to odrębne elementy systemu.
+
+### Stacja D1. Zapis statusu uczenia
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| PR17-7 | Po lekturze rozdziału przyznano status umiejętności sprawdzonej praktycznie. | Rozdzielić zapoznanie się z materiałem i ocenę na właściwym szkoleniu. |
+| PR17-8 | Wynik uzyskany natychmiast po kursie uznano za potwierdzenie trwałości. | Określić okres oceny i brak późniejszego pomiaru. |
+| PR17-9 | Przygotowanie materiału określono jako ukończenie szkolenia. | Zachować odrębne etapy organizacyjne. |
+| PR17-10 | Wynik ćwiczeniowy nazwano prognozą przeżycia konkretnego człowieka. | Nie utożsamiać miar edukacyjnych z rzeczywistymi wynikami opieki. |
+| PR17-11 | Wszystkie grupy otrzymały identyczne zadanie mimo odmiennych potrzeb dostępu. | Zasygnalizować potrzebę równoważnych dostępnych form. |
+| PR17-12 | Brak oceny odroczonej zapisano jako niepowodzenie uczestnika. | Zachować stan nieustalony. |
+
+### Stacja D2. Metryka oceny
+
+W 20 fikcyjnych rekordach 16 ma wynik quizu oraz 12 udokumentowany przegląd późniejszego materiału, dziewięć oba pola. Oba: 45%; tylko quiz: 7; tylko przegląd: 3; brak obu: 1. Są to informacje o dokumentacji edukacyjnej, nie dowód sprawności ratowniczej. Uczestnik wskazuje miarę, czas i granicę wniosku. Nie wykonujemy testów na osobach, telefonów ani obsługi sprzętu. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. European Resuscitation Council. Guidelines 2025 [Internet]. 2025 [dostęp 24.12.2026]. https://www.erc.edu/science-research/guidelines/guidelines-2025
@@ -126,5 +145,8 @@ W fikcyjnym modelu 12 kart omówienia, dziewięć opisuje konkretną obserwację
 6. Ministerstwo Zdrowia. Pierwsza pomoc [Internet]. [dostęp 24.12.2026]. https://www.gov.pl/web/zdrowie/pierwsza-pomoc
 
 7. European Resuscitation Council. [Course Rules](https://www.erc.edu/education/for-professionals/course-rules/), EN, oraz [Guidelines 2025 – Education for resuscitation](https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-English/), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+8. Nabecker S i wsp. [ERC Guidelines 2025 Education for Resuscitation](https://pubmed.ncbi.nlm.nih.gov/41117567/). Resuscitation. 2025;215 Suppl 1:110739. doi:10.1016/j.resuscitation.2025.110739. EN.
+9. ERC. [Guidelines 2025 Executive Summary, Education for Resuscitation](https://www.erc.edu/media/ad5dtph1/gl2025-01-exec-e.pdf#page=68), EN, odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 **Bramka jakości:** sprawdzenie przez instruktora zgodności z aktualnym algorytmem ERC/Polskiej Rady Resuscytacji, przygotowanie scenariuszy i fantomów, niezależna recenzja oraz próba importu do Moodle pozostają do wykonania. Nie przeprowadzono zajęć z rzeczywistymi pacjentami.
