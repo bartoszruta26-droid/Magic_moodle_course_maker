@@ -111,6 +111,23 @@ W pracowni rozdzielamy model i przeznaczenie urządzenia, znane ograniczenia met
 
 **Rachunek modelowy:** dwa odczyty syntetyczne oznaczono jako 95% i 92%. Różnica arytmetyczna wynosi 3 punkty procentowe. Bez wiedzy o czasie, stanie i porównywalności metody nie określa zmiany klinicznej ani decyzji o tlenoterapii. Oceniamy wyłącznie poprawne odróżnienie wielkości i granic wniosku. Dotychczasowy H5P pozostaje powiązany.
 
+## 8c. Pracownia I. Ślad zdarzenia sprzętowego i informacja dla właściwego zespołu
+
+W obserwacji zdarzeń związanych z wyrobami medycznymi trzeba odróżnić stan chorego od zachowania urządzenia, a oba od przypuszczenia dotyczącego przyczyny. Polski URPL udostępnia procedurę zgłaszania poważnych incydentów i wskazuje potrzebę identyfikacji modelu oraz numeru serii [9]. WHO w poradniku nadzoru po wprowadzeniu do obrotu rozdziela informacje od użytkowników, analizę zgłoszeń przez producenta i ewentualne działania korygujące [10]. Zgłoszenie podejrzenia nie oznacza jeszcze potwierdzenia związku przyczynowego.
+
+Na stanowisku wykorzystujemy wyłącznie fikcyjne etykiety, karty i osie czasu. Pierwszeństwo ma bezpieczeństwo osoby i pilna pomoc w stanie zagrożenia. Nie uruchamiamy urządzenia, nie próbujemy odtworzyć usterki ani nie publikujemy danych pacjenta. O dalszym postępowaniu z rzeczywistym sprzętem decydują osoby odpowiedzialne zgodnie z procedurą placówki.
+
+| Karta | Materiał do oceny | Modelowe rozwiązanie |
+|---|---|---|
+| SR19 | Wpis: „monitor uszkodzony”, bez opisu zdarzenia. | Oddziel obserwowaną nieprawidłowość od hipotezy o uszkodzeniu. |
+| SR20 | Na karcie rozpoznano model, lecz brak identyfikatora egzemplarza. | Oznacz brak, nie wpisuj numeru z innego urządzenia. |
+| SR21 | Dwie relacje dotyczą jednego zdarzenia, różnią się czasem. | Zachowaj źródła i nie utożsamiaj czasu zauważenia z czasem zgłoszenia. |
+| SR22 | Zgłoszenie przyjęto, lecz producent nie zakończył analizy. | Status pozostaje otwarty; przyjęcie nie potwierdza przyczyny. |
+| SR23 | W symulowanym formularzu znalazły się pełne dane osobowe. | Użyj fikcyjnego identyfikatora; nie udostępniaj rzeczywistych danych na platformie kursu. |
+| SR24 | Pogorszenie stanu osoby współwystępuje z alarmem urządzenia. | W realnym zagrożeniu natychmiast wezwij właściwą pomoc; zgłoszenie techniczne nie zastępuje oceny klinicznej. |
+
+**Rachunek dokumentacyjny:** 12 kart obserwacji dotyczy 8 odrębnych modelowych zdarzeń. Trzy zdarzenia opisano dwukrotnie, jedno dodatkowe zgłoszenie powtarza wcześniejszą relację. Wskaźnik kompletności czterech pól obliczamy dla 8 zdarzeń, nie dla 12 kart. Jeżeli 5 zdarzeń ma pełną dokumentację, otrzymujemy 62,5%. Nie jest to częstość awarii ani miara bezpieczeństwa urządzeń. Ocenę zaliczamy, gdy uczestnik wskazuje właściwy mianownik i rozdziela obserwację, zgłoszenie i wynik postępowania.
+
 ## 9. Piśmiennictwo
 
 1. European Resuscitation Council. Guidelines 2025, w tym Adult Advanced Life Support i First Aid. https://www.erc.edu/science-research/guidelines/guidelines-2025
@@ -123,5 +140,8 @@ W pracowni rozdzielamy model i przeznaczenie urządzenia, znane ograniczenia met
 
 7. FDA. [Pulse Oximeters](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters) oraz [Pulse Oximeter Basics](https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics), EN, odczyt 28.12.2026.
 8. FDA. [Proposes Updated Recommendations to Help Improve Performance of Pulse Oximeters Across Skin Tones](https://www.fda.gov/news-events/press-announcements/fda-proposes-updated-recommendations-help-improve-performance-pulse-oximeters-across-skin-tones), 06.01.2025, EN, komunikat o projekcie wytycznych; odsyłacze bez reprodukcji dokumentów.
+
+9. URPL. [Zgłoś incydent medyczny](https://www.gov.pl/web/urpl/zgloszenie-incydentu-medycznego), PL, odczyt 28.12.2026.
+10. WHO. [Guidance for post-market surveillance and market surveillance of medical devices, including in vitro diagnostics](https://iris.who.int/bitstream/handle/10665/337551/9789240015319-eng.pdf), EN, część I, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Dostęp do źródeł: 24 i 28.12.2026. Nie przeprowadzono rzeczywistych ćwiczeń z urządzeniami ani walidacji klinicznej.
