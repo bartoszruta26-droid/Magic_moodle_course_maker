@@ -744,6 +744,9 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 
 ### 5.8. Badania densytometryczne (DXA/DEXA)
 
+- [Rozdział i pracownia języka raportu DXA](5_8_badania_densytometryczne_dxa_dexa.md)
+- [H5P do pilotażu](h5p/05_08_cztery_pola_opisu_dxa.h5p)
+
 - [Korekta wzrastania w pediatrycznym DXA](5_8_badania_densytometryczne_dxa_dexa.md#dxa-korekta-wzrastania) · [karta CSV](materialy/5_8_karta_korekty_wzrastania_dxa.csv)
 - [Porównywalność kontroli pediatrycznego DXA](5_8_badania_densytometryczne_dxa_dexa.md#dxa-kontrola-pediatryczna) · [karta CSV](materialy/5_8_karta_kontroli_pediatrycznej_dxa.csv)
 - Zasady pomiaru gęstości mineralnej kości

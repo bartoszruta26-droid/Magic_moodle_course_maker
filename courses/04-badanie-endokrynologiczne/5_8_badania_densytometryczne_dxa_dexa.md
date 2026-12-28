@@ -2049,3 +2049,21 @@ W trakcie zajęć warto rozdzielić trzy zagadnienia, które bywają błędnie u
 Najczęstszym błędem dydaktycznym jest sprowadzanie osteoporozy do pojedynczego T-score. W praktyce klinicznej równie istotne są złamania niskoenergetyczne, wtórne przyczyny utraty kości, zaburzenia mikroarchitektury, upadki i ryzyko wynikające z leczenia.
 
 Uczestnik powinien umieć rozpoznać, kiedy wynik DXA jest wiarygodny, kiedy wymaga korekty lub uzupełnienia, a kiedy nie odpowiada na zasadnicze pytanie kliniczne. Właściwe wykorzystanie densytometrii wymaga współpracy lekarza kierującego, personelu pracowni, specjalisty interpretującego obraz i zespołu prowadzącego pacjenta.
+
+## 26a. Pracownia syntezy: język raportu DXA bez nieuprawnionych etykiet
+
+W stanowiskach ISCD dla dorosłych z 2023 r. oraz w [przykładowym amerykańskim raporcie DXA z 2025 r.](https://iscd.org/wp-content/uploads/2025/03/US-ADULT-DXA-SAMPLE-REPORT-2025.pdf) rozróżnia się pomiar, klasyfikację i ocenę zmiany. Wskazówki dotyczące terminologii raportu nie popierają przypisywania osobie „wieku kości” przez porównania do wieku innego człowieka ani tworzenia oddzielnego rozpoznania osteoporozy dla każdego ROI. To nie unieważnia informacji o różnych lokalizacjach, lecz podkreśla potrzebę rzetelnej syntezy. Amerykański wzór raportu nie jest obowiązującym polskim formularzem.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| DXA-H1 | Opisując wynik, przypisano osobie wiek kości 80 lat. | Zachować rzeczywiste wielkości i metodę bez metafory sugerującej rozpoznanie. |
+| DXA-H2 | Wydano trzy niezależne rozpoznania na podstawie różnych ROI. | Zachować odrębne wyniki i pozostawić syntezę właściwemu specjaliście. |
+| DXA-H3 | Wynik jednego kręgu uznano za wystarczający do monitorowania lub klasyfikacji. | Zaznaczyć ograniczenie zgodnie ze stanowiskiem ISCD. |
+| DXA-H4 | W raporcie brakuje lokalizacji przy wartości BMD. | Uzupełnić pytanie o metrykę, nie domyślać miejsca. |
+| DXA-H5 | Różnicę BMD nazwano istotną bez informacji o odpowiednim LSC. | Oddzielić różnicę arytmetyczną i jej wiarygodną interpretację. |
+| DXA-H6 | Z samej klasyfikacji wyprowadzono pewną ocenę przyszłego złamania. | Rozróżnić klasyfikację i całościowe ryzyko. |
+
+W dwunastu modelowych raportach dziewięć podaje miejsce, osiem określa rodzaj parametru, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To audyt metryki, nie ocena jakości klinicznej urządzenia. Źródła [ISCD Official Adult Positions, część raportowania](https://iscd.org/official-positions-2023/) oraz wzór z 2025 r., EN, odczyt 28.12.2026. Nie odtwarzano dokumentów ani obrazów osób.
+
+[H5P: cztery pola opisu DXA](h5p/05_08_cztery_pola_opisu_dxa.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnym feedbackiem; wspólny autorski schemat graficzny. Tabela to alternatywa tekstowa. Pakiet content-only do pilotażu, bez potwierdzenia renderowania lub importu Moodle.
+
