@@ -156,6 +156,23 @@ Zadanie odbywa się na fikcyjnych kartach, bez kontaktu z krewnymi, badań i pr�
 **Obliczenie.** Z 12 wpisów siedem ma znane źródło, pięć znaną datę zdarzenia, trzy oba pola. Udział z oboma to 25%; liczba z co najmniej jednym polem wynosi 7+5−3=9 (75%). Trzy nie mają żadnego z tych pól. Nie obliczono częstości alergii, a jedynie kompletność syntetycznych danych. W ocenie zadania należy podać osobno niepewność i sposób jej zachowania.
 
 
+## 10. Stacja H. Wiek przy początku objawów, rozpoznaniu i aktualizacji wywiadu
+
+CDC podkreśla wartość informacji o rodzaju choroby krewnych i ich wieku przy rozpoznaniu w wywiadzie rodzinnym. Dla alergologicznej analizy dokumentacji rozróżniamy wiek przy pierwszej relacji o objawach, wiek przy formalnym rozpoznaniu oraz wiek w momencie ostatniej aktualizacji. Nie są to dane zamienne. Opóźnione rozpoznanie może zmienić obraz historii rodzinnej, a brak dotychczas rozpoznanej alergii u młodego krewnego nie oznacza, że w całym późniejszym życiu nie wystąpi choroba. Ustalenie to nie pozwala obliczyć indywidualnego ryzyka bez odpowiednich danych badawczych.
+
+W fikcyjnej karcie zapisano, że krewny sygnalizował dolegliwości od dziesiątego roku życia, a rozpoznanie przez specjalistę otrzymał w wieku 14 lat. Różnica wynosi cztery lata. Nie oznacza to automatycznie, że przez cztery lata istniała potwierdzona alergia. W modelu wiek podczas objawów i podczas rozpoznania zachowujemy oddzielnie. Pytanie do uzupełnienia powinno dotyczyć źródła wiedzy i czasu, nie wymuszać pozyskania prywatnych dokumentów innych osób.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| H1 | Podano wiek przy rozpoznaniu, ale nie wiek pierwszych objawów. | Zachować tylko potwierdzoną metrykę. |
+| H2 | Krewny jest bez rozpoznania w wieku pięciu lat. | Nie przedstawiać tego jako braku choroby przez całe życie. |
+| H3 | Liczbę lat od pierwszego opisu utożsamiono z czasem trwania potwierdzonej choroby. | Rozdzielić oba momenty. |
+| H4 | Wszystkie osoby bez danych oznaczono jako zdrowe. | Zachować kategorię brak informacji. |
+| H5 | W badaniu rodzinnym grupy mają różny rozkład wieku. | Wskazać ograniczenie bezpośredniego porównania częstości. |
+| H6 | Osoba odmawia ujawnienia historii krewnego. | Uszanować decyzję; pozostawić brak danych, nie naciskać. |
+
+W 15 modelowych rekordach 11 wskazuje wiek przy rozpoznaniu, 9 aktualność wpisu, 7 oba pola. Oba: 46,7%; co najmniej jedno: 13/15 ≈ 86,7%. Dwa wpisy nie mają żadnego. To audyt kompletności, nie szacowanie ryzyka alergii. Ćwiczenie odbywa się wyłącznie na danych fikcyjnych, bez badań, prowokacji i kontaktu z krewnymi. Po dwa punkty za kartę i cztery za obliczenie wraz ze wskazaniem ograniczenia.
+
 ## Źródła
 
 1. CDC. [About Family Health History][1], 24.09.2024, EN, odsyłacz do źródła.
@@ -182,6 +199,6 @@ Zadanie odbywa się na fikcyjnych kartach, bez kontaktu z krewnymi, badań i pr�
 9. CDC. [Family Health History and Your Child][9], EN, aktualizacja historii i adopcja.
 [9]: https://www.cdc.gov/family-health-history/family-health-history-and-you/family-health-history-and-your-child.html
 
-10. CDC. [Family Health History and Your Child](https://www.cdc.gov/family-health-history/family-health-history-and-you/family-health-history-and-your-child.html), aktualizacja 24.08.2026, EN; odsyłacz bez reprodukcji.
+10. CDC. [Family Health History and Adults](https://www.cdc.gov/family-health-history/family-health-history-and-you/family-health-history-and-adults.html), EN, wiek rozpoznania u krewnego; odczyt 28.12.2026. Odsyłacz bez reprodukcji. Wersja źródła nr 9: aktualizacja 24.08.2026.
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów; recenzja kliniczna otwarta.
