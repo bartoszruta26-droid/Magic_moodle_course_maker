@@ -113,6 +113,23 @@ Przy podejrzeniu naruszenia integralności pakietu należy przerwać planowane u
 
 Ocena: po 0–4 pkt za klasyfikację ryzyka, organizację stref, przerwanie niebezpiecznej sekwencji, weryfikację dokumentacji i komunikację. Próg dydaktyczny 16/20 oraz brak błędu krytycznego. Błąd krytyczny to m.in. dopuszczenie niezweryfikowanego wyrobu do użycia wymagającego sterylności. Uczeń powtarza odpowiednią stację po omówieniu błędu, bez rzeczywistego narażenia.
 
+## 8. Pracownia piąta. Integralność opakowania, termin i identyfikowalność
+
+W zaleceniach CDC dotyczących przechowywania materiałów sterylnych (sekcja 18, a–g) rozróżnia się podejście związane z czasem i zależne od zdarzeń naruszających barierę opakowania [6]. Nie oznacza to możliwości dowolnego ignorowania terminu ważności, instrukcji producenta czy procedur właściwych dla konkretnego miejsca. Stan opakowania, znany status wydania, warunki przechowywania i identyfikowalność mają odrębne znaczenie. Nie da się potwierdzić sterylności na podstawie samego upływu krótkiego czasu od przetwarzania.
+
+W pracowni wykorzystujemy wyłącznie papierowe karty z oznaczeniem DEMO. Nie otwieramy pakietów medycznych, nie obsługujemy sterylizatora, nie przygotowujemy wyrobu do użycia i nie zatwierdzamy partii. Uczestnik wskazuje niewiadomą oraz rolę właściwego przeszkolonego personelu, który może przeprowadzić wymaganą kontrolę. Nie przenosimy amerykańskich zaleceń na polskie obowiązki bez odrębnej weryfikacji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AS1 | Termin na karcie jeszcze nie minął, opisano uszkodzenie opakowania. | Nie uznawać daty za wystarczającą; zgłosić niezgodność, nie używać. |
+| AS2 | Zapis „integralne” bez potwierdzonego statusu partii. | Rozdzielić oba pola i przekazać brak do właściwej weryfikacji. |
+| AS3 | Zastosowano podejście zależne od zdarzeń bez sprawdzenia lokalnych warunków. | Nie przyjmować go automatycznie; ustalić właściwą procedurę. |
+| AS4 | Wykaz przechowywania obejmuje inną partię. | Nie przenosić statusu bez identyfikacji. |
+| AS5 | Brak informacji o transporcie nazwano potwierdzeniem prawidłowych warunków. | Oznaczyć lukę, nie przyjmować domniemania. |
+| AS6 | Fikcyjna karta dotyczy możliwego narażenia osoby. | W realnym przypadku przerwać użycie i uruchomić właściwą ocenę oraz pomoc, w ciężkim nagłym zagrożeniu 112/999. |
+
+**Rachunek kontroli:** z 12 umownych kart dziewięć ma numer partii, osiem podaje status opakowania, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To miernik kompletności kart, nie dowód sterylności. [H5P: cztery pola kontroli pakietu](h5p/16_01_cztery_pola_kontroli_pakietu.h5p) — numerowana plansza, cztery obrazy etapów, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Pakiet content-only, renderowanie i import otwarte.
+
 ## Bibliografia
 
 1. CDC. Recommendations for Disinfection and Sterilization in Healthcare Facilities. [Zalecenia](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/summary-recommendations.html).
@@ -121,4 +138,6 @@ Ocena: po 0–4 pkt za klasyfikację ryzyka, organizację stref, przerwanie nieb
 4. Główny Inspektor Sanitarny. Zalecenia i wymagania higieniczno-sanitarne w zakresie świadczenia usług w branży beauty. [GIS](https://www.gov.pl/attachment/d7f70359-a5ee-4f90-94e3-8f0d9dcd8104).
 5. PSSE Warszawa. Procedury do celów sanitarnych. [Gov.pl](https://www.gov.pl/web/psse-warszawa/procedury-do-celow-sanitarnych).
 
-Źródła sprawdzone 23.12.2026. Symulacje, dane, diagram i kryteria są autorskie. Niezależna recenzja specjalisty kontroli zakażeń, walidacja diagramu i import Moodle pozostają do wykonania.
+6. CDC. [Recommendations for Disinfection and Sterilization, część 18: Storage of Sterile Items](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/summary-recommendations.html), EN, odczyt 28.12.2026; przegląd strony 8.12.2026. Odsyłacz bez reprodukcji dokumentu.
+
+Źródła sprawdzone 23.12.2026 i 28.12.2026. Symulacje, dane, diagram i kryteria są autorskie. Niezależna recenzja specjalisty kontroli zakażeń, walidacja diagramu i import Moodle pozostają do wykonania.
