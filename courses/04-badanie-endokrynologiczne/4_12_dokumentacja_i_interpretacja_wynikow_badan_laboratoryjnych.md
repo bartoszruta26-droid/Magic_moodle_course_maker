@@ -1218,3 +1218,28 @@ Najważniejsze zasady praktyczne:
 15. World Health Organization. **Use of Glycated Haemoglobin (HbA1c) in the Diagnosis of Diabetes Mellitus.** Geneva: WHO; 2011. https://www.who.int/publications/i/item/9789241501491
 
 **Uwaga bibliograficzna:** przed wykorzystaniem w procedurze klinicznej należy sprawdzić aktualność wytycznych, edycję dokumentu, lokalne regulacje i instrukcję konkretnej metody laboratoryjnej. Katalogi CLSI mogą zawierać nowsze wydania lub aktualizacje dokumentów. Materiał nie zastępuje pełnych tekstów norm, wytycznych ani procedur laboratorium.
+
+
+## 24. Warsztat — korekta raportu a aktualność komunikatu
+
+[WHO Laboratory Quality Stepwise Implementation – Recording, Reporting and Archiving][16] omawia potrzebę wyraźnego oznaczania zmian raportu, zachowania poprzednich wersji, metryki korekty oraz powiadomienia właściwego odbiorcy, jeżeli wcześniej wydany wynik może być nieprawidłowy. Publiczny [opis CLSI GP47][17] podkreśla znaczenie systemu sprawnej identyfikacji i przekazu wyników wymagających pilnego przeglądu klinicznego. Zakres GP47 stanowi informację o celu standardu; nie odtwarzamy jego chronionych tabel ani nie ustalamy uniwersalnych wartości krytycznych. Odpowiedzialność za walidację, autoryzację raportu, właściwą ocenę kliniczną i drogę eskalacji należy do uprawnionego zespołu.
+
+### Stacja dokumentacji
+
+W modelu A wystawiono raport, w B odnotowano późniejszą niezgodność, w C zapisano decyzję o korekcie przez uprawnioną rolę. Uczestnik odróżnia czas zdarzenia od czasu zmiany dokumentu i status powiadomienia właściwego odbiorcy. Nie edytuje rzeczywistych wyników badań i nie tworzy formularza mogącego uchodzić za raport medyczny.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| KR1 | Po korekcie usunięto wszelką informację o poprzedniej wersji. | Zachować historię i aktualny status. |
+| KR2 | Informację o podejrzeniu problemu nazwano potwierdzoną korektą. | Odróżnić zgłoszenie od decyzji autoryzującej. |
+| KR3 | Wysłano informację, brak potwierdzenia odbioru. | Rozdzielić oba statusy; właściwa eskalacja zgodnie z pilnością. |
+| KR4 | Nie określono czasu korekty. | Zaznaczyć lukę metryki, nie zgadywać. |
+| KR5 | Uczestnik proponuje samodzielne uśrednienie dwóch wyników. | Nie modyfikować raportu; przekazać rozbieżność. |
+| KR6 | W scenariuszu aktualny stan osoby wskazuje ciężkie nagłe zagrożenie. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999, nie czekać na raport. |
+
+Po dwa punkty za kartę i cztery za uzasadnienie granicy między wynikiem i komunikacją. [H5P — cztery pola korekty raportu](h5p/04_12_cztery_pola_korekty_raportu.h5p) zawiera klikaną infografikę, slajdy, animację i trzy pytania; alternatywa tekstowa: KR1–6. Grafiki autorskie, wspólny schemat kart; recenzja kliniczna i test Moodle otwarte.
+
+[16]: https://extranet.who.int/lqsi/content/write-sop-recording-reporting-and-archiving-results
+[17]: https://clsi.org/shop/standards/gp47/
+
+Odsyłacze EN odczytano 28.12.2026.
