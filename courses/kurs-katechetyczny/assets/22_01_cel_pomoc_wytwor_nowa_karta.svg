@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img">
+<title>Cztery pola fikcyjnej pracowni</title>
+<desc>Cel: wspólny znak w MN i NO. Pomoc: wskazówka sposobu lub gotowy wynik N. Wytwór: N w obu protokołach. Nowa karta MO i NO ma oczekiwany wynik O, ale brak odnotowanej odpowiedzi.</desc>
+<rect width="800" height="420" fill="#edf2f7"/>
+<text x="34" y="40" font-family="sans-serif" font-size="24" font-weight="bold" fill="#172f47">Cel, pomoc, wytwór i nowa karta</text>
+<g font-family="sans-serif" font-size="19" fill="#172f47">
+<rect x="34" y="64" width="350" height="144" rx="12" fill="#dbeafe" stroke="#1b4c85"/>
+<text x="50" y="94" font-weight="bold">C · REGUŁA</text>
+<text x="50" y="124">MN i NO</text>
+<text x="50" y="154">Jeden wspólny znak</text>
+<text x="50" y="184">Oczekiwany: N</text>
+<rect x="416" y="64" width="350" height="144" rx="12" fill="#fef3c7" stroke="#915718"/>
+<text x="432" y="94" font-weight="bold">P · POMOC</text>
+<text x="432" y="124">P1: sposób porównania</text>
+<text x="432" y="154">P2: gotowy znak N</text>
+<text x="432" y="184">Różne warunki</text>
+<rect x="34" y="232" width="350" height="144" rx="12" fill="#dcfce7" stroke="#1c6543"/>
+<text x="50" y="262" font-weight="bold">W · WYTWÓR</text>
+<text x="50" y="292">W1: N</text>
+<text x="50" y="322">W2: N</text>
+<text x="50" y="352">Ta sama odpowiedź, inna pomoc</text>
+<rect x="416" y="232" width="350" height="144" rx="12" fill="#ede9fe" stroke="#5b419b"/>
+<text x="432" y="262" font-weight="bold">N · NOWA KARTA</text>
+<text x="432" y="292">MO i NO</text>
+<text x="432" y="322">Oczekiwany: O</text>
+<text x="432" y="352">Wytwór nieodnotowany</text>
+</g>
+<text x="34" y="405" font-family="sans-serif" font-size="17" fill="#172f47">Model znaków — nie pomiar rozwoju ani wiary.</text>
+</svg>
