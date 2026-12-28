@@ -77,6 +77,27 @@ Prowadzący przygotowuje neutralną kartę poprzedniego zatrudnienia A, kartę n
 
 **Wynik warsztatu:** w tabeli wpisujemy fakt, podstawę prawną, brakującą informację i właściwą rolę. Okres między umowami nie jest tym samym co okres niezdolności do pracy z §2. Po dwa punkty za kartę i cztery za poprawne rozróżnienie podstaw. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym. Nie analizujemy rzeczywistych akt osobowych.
 
+## 6. Stacja E. Orzeczenia elektroniczne, wydruk i obieg informacji w 2026 r.
+
+Od 17 kwietnia 2026 r. obowiązuje nowelizacja rozporządzenia o badaniach profilaktycznych [Dz.U. 2026 poz. 456][4]. Zgodnie z przepisem przejściowym dotychczasowe zasady wystawiania i przekazywania orzeczeń mogły być stosowane przez sześć miesięcy od wejścia rozporządzenia w życie. [Centrum e-Zdrowia, komunikat z 19.10.2026][5] wskazuje, że od 18 października 2026 r. standardem jest orzeczenie elektroniczne. Trzeba jednak odróżnić tę zasadę od wyjątków wyraźnie przewidzianych w §3 ust. 4e rozporządzenia zmienionego: m.in. brak dostępu do właściwego systemu teleinformatycznego. Na żądanie osoby badanej przewidziano też podpisany przez lekarza wydruk elektronicznego orzeczenia (§3 ust. 4g pkt 2). Wydruk nie jest tym samym co wystawienie pierwotnego dokumentu w formie papierowej.
+
+Orzeczenie elektroniczne trafia do SIM i jest dostępne w Internetowym Koncie Pacjenta. §3 ust. 4h przewiduje przekazanie pracodawcy orzeczenia przez podstawową jednostkę służby medycyny pracy zgodnie z jej umową. Nie oznacza to dostępu pracodawcy do całej dokumentacji medycznej pracownika. Nowelizacja obejmuje także odrębne indywidualne zalecenia prozdrowotne dla osoby badanej. Nie wolno utożsamiać ich z informacjami niezbędnymi pracodawcy do wykonania obowiązków. Pracodawca i osoba badana mogą mieć odrębne potrzeby informacyjne; nie kopiujemy danych medycznych do szkoleniowej dokumentacji.
+
+### Stacja E1. Różne statusy dokumentu
+
+Uczestnik otrzymuje trzy makiety opisowe bez imion, numerów identyfikacyjnych, danych medycznych i podpisów: informacja o wystawieniu e-orzeczenia, prośba o jego wydruk i zapis przekazania do pracodawcy. Nie tworzymy makiety urzędowego dokumentu ani nie logujemy się do IKP innych osób. Zaznaczamy odrębność wystawienia, dostępności, wydruku i przekazania. Weryfikacja rzeczywistej aktualności orzeczenia należy do właściwych osób.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| BL13 | Październikowy komunikat przedstawiono jako całkowity zakaz dokumentów papierowych. | Uwzględnić wyjątki §3 ust. 4e oraz odrębny wydruk. |
+| BL14 | Osoba żąda podpisanego wydruku orzeczenia elektronicznego. | Rozpoznać §3 ust. 4g pkt 2; nie utożsamiać z wystawieniem nowego orzeczenia. |
+| BL15 | Samo pobranie dokumentu z IKP uznano za potwierdzenie przekazania pracodawcy. | Zachować odrębne statusy. |
+| BL16 | Pracodawca wymaga dostępu do całego IKP. | Nie utożsamiać uprawnienia do orzeczenia z dostępem do całej dokumentacji. |
+| BL17 | Brak systemu teleinformatycznego opisano jako powód dowolnego zastąpienia orzeczenia notatką. | Wskazać przewidziany wyjątek, nie zastępować dokumentu nieuprawnionym wpisem. |
+| BL18 | Stare zasady z okresu przejściowego zastosowano bez sprawdzenia daty. | Ustalić chronologię normy i aktualne przepisy. |
+
+Po dwa punkty za kartę i cztery za oznaczenie podstawy prawnej oraz rozróżnienie trzech statusów. Dotychczasowy H5P pozostaje powiązany; dodatkowe zadania są jego tekstowym uzupełnieniem.
+
 ## Źródła
 
 1. Kodeks pracy, tekst jednolity Dz.U. 2026 poz. 1245, [art. 229][1], PL.
@@ -86,6 +107,12 @@ Prowadzący przygotowuje neutralną kartę poprzedniego zatrudnienia A, kartę n
 [1]: https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text/I/D20261245.pdf#page=82
 [2]: https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/profilaktyczna-ochrona-zdrowia-pracownikow-badania-lekarskie
 [3]: https://www.pip.gov.pl/dla-pracodawcow/pytania-i-odpowiedzi/jakim-badaniom-profilaktycznym-nalezy-poddac-pracownika
+
+4. Rozporządzenie Ministra Zdrowia z 20.03.2026, Dz.U. 2026 poz. 456, [§1 i §2–4][4], PL.
+5. Centrum e-Zdrowia. [Elektroniczne orzeczenia medycyny pracy obowiązkowe][5], 19.10.2026, PL.
+
+[4]: https://eli.gov.pl/api/acts/DU/2026/456/text/O/D20260456.pdf#page=4
+[5]: https://www.cez.gov.pl/pl/page/o-nas/aktualnosci/elektroniczne-orzeczenia-medycyny-pracy-obowiazkowe
 
 Odczyt art. 229 §1¹–1³ oraz §4 w tekście jednolitym Dz.U. 2026 poz. 1245, s. 82–83; 28.12.2026. Przy zastosowaniu do rzeczywistej sprawy wymagane jest sprawdzenie późniejszych zmian i właściwa ocena prawna. Usunięto nieadekwatny szablon procedur masażu z rozdziału prawnego; zachowano oznaczenie rekonstrukcji. Cel 2500–3500 słów, niezależna recenzja prawna i BHP oraz pilotaż otwarte.
 
