@@ -179,6 +179,31 @@ W modelowym zestawie są 22 rekordy zgłoszeń, w tym dwa potwierdzone duplikaty
 
 Po dwa punkty za kartę, cztery za obliczenia oraz nazwanie ograniczeń. H5P pozostaje powiązany z warsztatem, bez zmian.
 
+## 10. Pracownia H. Podejrzenie wady jakościowej a decyzja dotycząca partii
+
+Preparat roślinny posiadający status produktu leczniczego może podlegać nadzorowi jakościowemu niezależnie od tego, czy stwierdzono działanie niepożądane u konkretnej osoby. [EMA][13] odróżnia niezgodność produktu z wymaganą jakością od oceny indywidualnych zgłoszeń bezpieczeństwa. Jedna wada może dotyczyć określonej partii; zgłoszenie podejrzenia nie oznacza jeszcze potwierdzenia niezgodności. [GIF][14] rozróżnia czasowe wstrzymanie obrotu i wycofanie produktu lub serii. Należy odczytać zakres aktualnej decyzji, a nie interpretować sam nagłówek komunikatu. Status suplementów będących żywnością wymaga odrębnej ścieżki właściwej kategorii.
+
+### Stacja H1. Porównanie trzech dokumentów
+
+Prowadzący przygotowuje modelową etykietę z fikcyjnym numerem serii F-01, kopię modelowego komunikatu o F-02 oraz późniejszy dokument o zmianie statusu F-02. Uczestnik zapisuje identyfikator, datę, organ ogłaszający, zakres i stan weryfikacji. Nie kontaktuje się z dystrybutorem, nie otwiera produktu, nie przeprowadza analizy laboratoryjnej, nie proponuje zamiennika. [Rejestr Decyzji GIF][15] jest oficjalnym źródłem do sprawdzania rzeczywistych dokumentów; ćwiczenie nie dotyczy żadnego faktycznego produktu.
+
+| Karta | Modelowy problem | Właściwe rozwiązanie |
+|---|---|---|
+| FK31 | Nazwa produktu zgodna, numer serii różny. | Nie utożsamiać serii; sprawdzić pełny zakres decyzji. |
+| FK32 | Materiał medialny informuje o wycofaniu, oficjalny dokument mówi o wstrzymaniu. | Zachować rozróżnienie i weryfikować aktualny dokument. |
+| FK33 | Dwa dokumenty dotyczą tej samej serii, ale mają inne daty. | Ustalić chronologię i aktualny status, zachować oba. |
+| FK34 | Podejrzenie wady dotyczy opakowania bez zgłoszenia objawów. | Nie mylić problemu jakości z dowodem reakcji klinicznej. |
+| FK35 | Suplement został opisany jako produkt leczniczy bez potwierdzenia. | Najpierw ustalić kategorię i właściwy organ. |
+| FK36 | Osoba zgłasza niepokojące objawy i pyta o samodzielną zamianę produktu. | Przekazać pytanie właściwemu lekarzowi lub farmaceucie; przy nagłym zagrożeniu niezwłocznie wezwać 112/999. |
+
+### Stacja H2. Zbiory partii
+
+Fikcyjny komunikat A wymienia cztery serie, komunikat B trzy, a dwa identyfikatory są wspólne. Liczba odrębnych serii wymienionych w dokumentach wynosi 4 + 3 − 2 = 5. Nie oznacza to pięciu potwierdzonych wad ani pięciu osób narażonych. Ponadto aktualny status każdej serii może być różny. Dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem tego ograniczenia. Dotychczasowe ćwiczenie H5P pozostaje powiązane.
+
+[13]: https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/compliance-post-authorisation/quality-defects-recalls
+[14]: https://www.gov.pl/web/gif/czym-rozni-sie-wstrzymanie-od-wycofania-produktu-leczniczego
+[15]: https://ezdrowie.gov.pl/portal/home/rejestry-medyczne/rejestr-decyzji-gif/rdgif
+
 ## Bibliografia
 
 1. EMA. European Union monographs and list entries. [Źródło](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries).
@@ -199,5 +224,9 @@ Po dwa punkty za kartę, cztery za obliczenia oraz nazwanie ograniczeń. H5P poz
 12. EMA. [EudraVigilance user manual, s. 4][12], EN; odsyłacz bez reprodukcji dokumentu.
 [11]: https://www.ema.europa.eu/en/about-us/what-we-do/safety-medicines/reporting-suspected-side-effects
 [12]: https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/eudravigilance-european-database-suspected-adverse-reactions-related-medicines-user-manual-online-access-adrreportseu-portal_en.pdf#page=4
+
+13. EMA. [Quality defects and recalls][13], EN.
+14. GIF. [Czym różni się wstrzymanie od wycofania produktu leczniczego?][14], PL.
+15. Centrum e-Zdrowia. [Rejestr Decyzji GIF][15], PL. Odczyt 28.12.2026, zwykłe odsyłacze bez reprodukcji dokumentów.
 
 Dostęp: 24–28.12.2026. Wymagana niezależna recenzja kliniczna i farmaceutyczna oraz próba importu Moodle.
