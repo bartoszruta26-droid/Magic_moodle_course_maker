@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img" aria-labelledby="t d">
+<title id="t">Rerum novarum 43–45: dwa aspekty tej samej pracy</title>
+<desc id="d">A to stanowisko rozpatrywane w 43, O osobowy i K konieczny aspekt pracy z 44, W wniosek 45: porozumienie nie wystarcza do moralnego uzasadnienia.</desc>
+<rect width="840" height="420" fill="#edf2f7"/>
+<text x="32" y="40" font-family="sans-serif" font-size="24" font-weight="bold" fill="#152b41">Rerum novarum · tok lektury 43–45</text>
+<g font-family="sans-serif" fill="#152b41" font-size="20">
+<rect x="32" y="66" width="360" height="135" rx="12" fill="#dbeafe" stroke="#355f8b" stroke-width="2"/>
+<text x="52" y="99" font-weight="bold">A · Nr 43</text>
+<text x="52" y="138">Stanowisko przytoczone</text>
+<text x="52" y="168">nie wniosek autora</text>
+<rect x="448" y="66" width="360" height="135" rx="12" fill="#fff1d1" stroke="#8c6127" stroke-width="2"/>
+<text x="468" y="99" font-weight="bold">O · Nr 44</text>
+<text x="468" y="138">Aspekt osobowy pracy</text>
+<text x="468" y="168">jedna część argumentu</text>
+<rect x="32" y="222" width="360" height="135" rx="12" fill="#dff4e3" stroke="#386245" stroke-width="2"/>
+<text x="52" y="255" font-weight="bold">K · Nr 44</text>
+<text x="52" y="294">Aspekt konieczności</text>
+<text x="52" y="324">tej samej pracy</text>
+<rect x="448" y="222" width="360" height="135" rx="12" fill="#eae4fa" stroke="#685585" stroke-width="2"/>
+<text x="468" y="255" font-weight="bold">W · Nr 45</text>
+<text x="468" y="294">Samo porozumienie</text>
+<text x="468" y="324">nie wystarcza moralnie</text>
+</g>
+<text x="32" y="393" font-family="sans-serif" font-size="18" fill="#152b41">Autorski diagram lektury · nie poradnik zatrudnienia ani prawa</text>
+</svg>
