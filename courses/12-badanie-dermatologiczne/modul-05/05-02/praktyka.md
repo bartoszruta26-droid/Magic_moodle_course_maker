@@ -97,3 +97,18 @@ W 15 syntetycznych opisach 12 wskazuje okolicę, 10 relację wobec mieszków, os
 ## Stacja M. Dwie wersje słownika
 
 Na 18 fikcyjnych kartach 13 zawiera opis granic, 11 informację o wzajemnym ułożeniu, a osiem oba pola. Oba: 8/18 ≈ 44,4%; co najmniej jedno: 16/18; żadnego: 2/18. Wynik dotyczy zakresu informacji. Wybierz dwie karty i napisz dla każdej neutralny opis oraz osobne pole z terminem źródłowym. Zachowaj niepewność, jeśli definicje nie zgadzają się między autorami. Porównaj ILDS tabelę 2 i DermNet części Distribution oraz Morphology. Nie proponuj diagnostyki na podstawie samych kodów. Dotychczasowy H5P pozostaje powiązany.
+
+## Stacja N. Sieć i kontekst
+
+| Karta | Materiał umowny | Rozwiązanie |
+|---|---|---|
+| R37 | Rysunek obejmuje sieć połączeń w jednym z czterech pól. | Opisz konfigurację w tym polu; nie nazywaj jej rozsianą na całej mapie. |
+| R38 | Na innej karcie zapisano jedynie reticular dermis. | To określenie anatomiczne; brak danych o wzorcu powierzchni. |
+| R39 | Dwa oddzielne pierścienie nazwano siecią. | Wskaż różnicę między zamkniętymi konturami i połączeniami; zachowaj źródłowy zapis. |
+| R40 | Jeden kontur ma nieznaną ciągłość. | Nie uzupełniaj przerwy hipotetyczną linią; oznacz brak danych. |
+| R41 | W dwóch raportach pojawia się ten sam przymiotnik w odmiennych kontekstach. | Porównaj rzeczowniki i definicje, nie utożsamiaj treści automatycznie. |
+| R42 | Geometrii przypisano rozpoznanie bez innych informacji. | Zachowaj neutralny opis oraz osobne pytanie do właściwego specjalisty. |
+
+## Stacja O. Odczyt dwóch pól
+
+W zbiorze 20 fikcyjnych rekordów 14 zawiera nazwę konfiguracji, 12 określa zakres okolicy, a dziewięć oba pola. Oba: 9/20 = 45%; tylko konfiguracja: 5; tylko zakres: 3; żadne: 3. Prowadzący ocenia poprawność obliczeń i umiejętność wyjaśnienia, dlaczego kompletność zapisu nie określa występowania choroby. Uczestnik przygotowuje dwa krótkie opisy z neutralnym językiem i odrębnymi polami: kontekst, geometria, zakres, nieustalone informacje. Nie wykonuje badania na osobie ani samodzielnej interpretacji klinicznej. H5P pozostaje powiązany.

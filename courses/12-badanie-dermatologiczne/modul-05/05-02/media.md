@@ -17,3 +17,5 @@ Odczyt 28.12.2026. Nie przechowujemy obrazów pacjentów.
 - [ILDS 2016, tabela 2](https://ilds.contentfiles.net/media/documents/ILDS-Glossary-Cutaneous-Lesions.pdf#page=4), EN, CC BY-NC; [strona z przekładami ILDS](https://www.ilds.org/what-we-do/project-and-programme/glossary-for-dermatology-terms/), RU/ZH/JA i inne. Stacja J–K; odczyt 28.12.2026. Wyłącznie odsyłacze, nie pobierano ani nie reprodukowano zdjęć i tabel.
 
 - [DermNet, Terminology in dermatology – Distribution, Configuration, Morphology](https://dermnetnz.org/topics/terminology) oraz [ILDS 2016, tabela 2, s. 4–5 PDF](https://ilds.contentfiles.net/media/documents/ILDS-Glossary-Cutaneous-Lesions.pdf#page=4), EN; porównanie terminologii skupisk i kształtu w stacjach L–M. Odczyt 28.12.2026, odsyłacze bez reprodukcji jakichkolwiek zdjęć lub tabel.
+
+- [DermNet, Glossary](https://dermnetnz.org/glossary) oraz [Examination of the skin](https://dermnetnz.org/cme/principles/examination-of-the-skin), EN, odczyt 28.12.2026; stacje N–O, wyłącznie nazewnictwo i zakres opisu, bez pobierania zdjęć lub reprodukowania procedur.

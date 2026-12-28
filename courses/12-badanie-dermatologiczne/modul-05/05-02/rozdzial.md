@@ -74,6 +74,12 @@ Skupisko opisuje sąsiedztwo elementów; zlanie oznacza, że ich granice łącz�
 
 ILDS [10] odróżnia ponadto formę wielopierścieniową powstałą z połączenia kilku układów pierścieniowych od podstawowego kształtu obrączkowatego. W stacjach L–M korzystamy wyłącznie z umownych kół i konturów na papierze, by rozróżnić liczbę elementów, ich kształt i wzajemne ułożenie. Nie odtwarzamy klinicznych przypadków, nie wykorzystujemy obrazów pacjentów i nie wyprowadzamy etiologii z samej geometrii. [Pracownia L–M](praktyka.md#stacja-l-skupisko-czy-zlanie) pozwala również odnotować różnicę słownikową bez utraty oryginalnego zapisu.
 
+## 5.2.9. Układ siateczkowaty a pojęcie sieci
+
+Słownik DermNet [12] wyprowadza określenia reticulate i reticular z pojęcia sieci. W opisie powierzchni oznaczają podobieństwo do układu siatkowego, lecz przymiotnik reticular w innym kontekście może odnosić się także do określonej warstwy skóry właściwej. Zapis trzeba interpretować razem z rzeczownikiem i źródłem. Nie należy traktować nazwy warstwy jako informacji o rozmieszczeniu zmian.
+
+W materiale wprowadzającym DermNet [13] liczba, położenie, symetria, kształt i wzajemne ułożenie stanowią osobne pola opisu. W ćwiczeniu posługujemy się umownymi rysunkami: prostą siatką, linią łamaną oraz rozdzielonymi pierścieniami. Nie są to obrazy zmian dermatologicznych. Porównujemy charakter konturów i zakres rysunku; nie rozpoznajemy przyczyny. Nawet przy znajomości określenia topograficznego potrzebne jest rzeczywiste ustalenie zakresu opisu. [Stacja N–O](praktyka.md#stacja-n-sieć-i-kontekst) uczy zachowywania oryginalnego terminu i oddzielania opisu geometrii od znaczenia anatomicznego.
+
 ## Źródła
 
 1. DermNet. [Terminology in dermatology](https://dermnetnz.org/topics/terminology), EN.
@@ -87,4 +93,6 @@ ILDS [10] odróżnia ponadto formę wielopierścieniową powstałą z połączen
 9. DermNet. [Contact dermatitis – CME](https://dermnetnz.org/cme/dermatitis/contact-dermatitis-cme), EN; fragment o rozmieszczeniu i jego ograniczeniach, odczyt 28.12.2026. Odsyłacz bez reprodukcji dokumentu, zdjęć lub procedur.
 10. Nast A, Griffiths CEM, Hay R, Sterry W, Bolognia JL. [The 2016 ILDS revised glossary for the description of cutaneous lesions](https://ilds.contentfiles.net/media/documents/ILDS-Glossary-Cutaneous-Lesions.pdf#page=4). Br J Dermatol. 2016;174:1351–1358. doi:10.1111/bjd.14419, EN, tabela 2; CC BY-NC, odsyłacz bez reprodukcji.
 11. ILDS. [Glossary for Dermatology Terms](https://www.ilds.org/what-we-do/project-and-programme/glossary-for-dermatology-terms/), EN, lista przekładów m.in. RU, ZH, JA; odczyt 28.12.2026.
+12. DermNet. [Glossary](https://dermnetnz.org/glossary), EN, hasła Reticulate, Reticular, Reticular dermis; odsyłacz.
+13. DermNet. [Examination of the skin](https://dermnetnz.org/cme/principles/examination-of-the-skin), EN, wprowadzenie do pól opisu. Odsyłacz bez reprodukcji procedur lub zdjęć.
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów lub zdjęć.
