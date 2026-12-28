@@ -100,6 +100,27 @@ URPL [2,6] podkreśla, że zgłoszenie dotyczące podejrzewanego działania niep
 
 W 18 fikcyjnych rekordach 14 zawiera metrykę produktu, 12 opis okoliczności i dziewięć oba pola. Oba: 9/18 = 50%; tylko produkt: 5; tylko okoliczności: 3; żadne: 2. Nie jest to miara potwierdzenia alergii ani częstości działań niepożądanych. Uczestnik wybiera dwa rekordy, wyjaśnia różnice między formularzem zgłoszeniowym i notatką kliniczną oraz formułuje pytanie do właściwego specjalisty. Nie wysyła formularzy i nie odtwarza rzeczywistej historii leczenia. Przy faktycznym bezpośrednim zagrożeniu życia należy natychmiast wezwać 112/999. H5P pozostaje powiązany.
 
+## 2.7.7. Pracownia E. Informacja uzupełniająca i rozbieżne relacje
+
+W nadzorze farmakologicznym nadesłany opis może pozostać niepełny nawet wtedy, gdy zawiera dane wystarczające do przyjęcia zgłoszenia. EMA w GVP Module VI, VI.B.3 [7], rozróżnia uzupełnianie informacji istotnych dla oceny od ustalania minimalnej kompletności. Próby uzyskania dodatkowych informacji powinny pozostawiać ślad. Gdy opinia personelu i pierwotne podejrzenie osoby różnią się, zachowanie pochodzenia obu ocen ma znaczenie dla interpretacji. Nie należy usuwać pierwotnego podejrzenia tylko dlatego, że później pojawiła się odmienna opinia. EMA [8] wyjaśnia również, że sygnały ze zgłoszeń ocenia się razem z innymi danymi; zgłoszenie nie stanowi dowodu, że produkt wywołał reakcję.
+
+W ćwiczeniu nie tworzymy rzeczywistych formularzy ani nie kontaktujemy się z osobami. Rozróżniamy trzy daty: pierwotne zgłoszenie, wpływ uzupełnienia i dokonanie oceny. Zapis wersji powinien wskazywać, które pole uzupełniono, czy informacje są spójne i kto odpowiada za ich dalszą interpretację. Nie przesądzamy rozpoznania lub związku przyczynowego.
+
+### Stacja E1 — zachowanie historii modelowej
+
+| Karta | Materiał fikcyjny | Kierunek rozwiązania |
+|---|---|---|
+| WF19 | Nowa wersja zawiera datę, której nie było w pierwotnej. | Oznaczyć źródło uzupełnienia i zachować historię wersji. |
+| WF20 | Kolejny opis wyraża inną opinię niż pierwotne zgłoszenie. | Rozdzielić opinie, wskazując ich pochodzenie; bez rozstrzygania przyczyny. |
+| WF21 | Dwie kopie mają zbliżony opis, ale nie da się ustalić, czy dotyczą jednego zdarzenia. | Oznaczyć możliwą rozbieżność lub duplikat do weryfikacji, nie usuwać samodzielnie. |
+| WF22 | Uzupełnienie pochodzi z późniejszego dnia niż sama reakcja. | Zapisać odrębne daty, nie zmieniać chronologii. |
+| WF23 | Nie otrzymano odpowiedzi na pytanie o brakujący element. | Zachować brak danych i status próby; nie wnioskować o braku zdarzenia. |
+| WF24 | Na podstawie liczby kopii zapisów obliczono częstość alergii. | Brak właściwego mianownika i potwierdzonych odrębnych przypadków; nie publikować takiego wyniku. |
+
+### Stacja E2 — rachunek i kontrola śladu
+
+W fikcyjnym rejestrze 20 kart wymagało uzupełnienia. W dziewięciu nadeszła odpowiedź, w sześciu termin jeszcze nie upłynął, w pięciu nie potwierdzono rezultatu. Udział otrzymanych odpowiedzi wynosi 9/20 = 45%. Nie oznacza to 45% potwierdzonych działań niepożądanych. Uczestnik opisuje dwie różne wersje karty oraz wskazuje brakujące informacje. Ocena (8 punktów): źródło, daty, status i granice wnioskowania po dwa punkty. H5P pozostaje powiązany; żadnych danych rzeczywistych ani prób ekspozycji.
+
 ## Źródła
 
 1. NICE. [Drug allergy: diagnosis and management, CG183, 1.2, s. 15–16](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=15), EN.
@@ -110,5 +131,8 @@ W 18 fikcyjnych rekordach 14 zawiera metrykę produktu, 12 opis okoliczności i 
 
 5. NICE. [Drug allergy, CG183, 1.2.3, s. 16](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=16), EN, zakres dokumentacji; odsyłacz bez reprodukcji dokumentu.
 6. URPL. [Jak zgłosić działanie niepożądane](https://www.gov.pl/web/urpl/jak-zglosic-dzialanie-niepozadane2), PL, oraz [Minimum informacji](https://www.gov.pl/web/urpl/minimum-informacji3), PL, ponowny odczyt 28.12.2026; wyłącznie odsyłacze.
+
+7. EMA. [GVP Module VI, Rev 2, VI.B.3, s. 16](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/guideline-good-pharmacovigilance-practices-gvp-module-vi-collection-management-submission-reports-suspected-adverse-reactions-medicinal-products-rev-2_en.pdf#page=16), EN, odczyt 28.12.2026.
+8. EMA. [Reporting suspected side effects](https://www.ema.europa.eu/en/about-us/what-we-do/safety-medicines/reporting-suspected-side-effects), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. H5P content-only wymaga walidacji renderowania i importu, rozdział do dalszej rozbudowy 2500–3500 słów i niezależnej recenzji.
