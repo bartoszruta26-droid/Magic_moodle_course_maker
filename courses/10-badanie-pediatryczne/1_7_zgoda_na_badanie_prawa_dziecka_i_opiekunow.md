@@ -142,6 +142,27 @@ Fikcyjna karta zawiera wyłącznie określenie roli odbiorcy, zakres żądania i
 
 W 18 syntetycznych kartach 13 opisuje rolę odbiorcy, 12 zakres, dziewięć oba. Oba: 50%; co najmniej jedno: 16/18; żadnego: 2/18. To zakres kompletności tekstu, nie ocena legalności udostępnienia. Oceniamy wyłącznie analizę fikcyjnych informacji; nie wydajemy decyzji, nie zbieramy danych dziecka. W realnej sytuacji zagrożenia życia należy natychmiast wezwać pomoc 112/999. H5P pozostaje powiązany.
 
+## 1.7.9. Pracownia VII. Informacja zwrotna dziecku i ochrona prywatności
+
+Artykuł 16 Konwencji o prawach dziecka [14] obejmuje ochronę przed arbitralną lub bezprawną ingerencją w prywatność oraz przed bezprawnym naruszaniem jego dobrego imienia. Nie jest samodzielnym przepisem określającym w każdej sytuacji dostęp przedstawiciela ustawowego do dokumentacji. W poradniku Rady Europy [15], w części dotyczącej zasad rzeczywistego uczestnictwa, zwrócono uwagę na czas potrzebny do rozmowy, dostosowanie jej formy oraz przekazanie dziecku odpowiedniej informacji zwrotnej o uwzględnieniu jego wypowiedzi. Udział nie sprowadza się do jednokrotnego zadania pytania. Nie oznacza też, że każda preferencja dziecka automatycznie rozstrzyga formalną zgodę. Właściwe osoby zapewniają ochronę dziecka i potwierdzają zakres swojej odpowiedzialności według prawa krajowego.
+
+### Stacja E. Wysłuchanie i powrót z odpowiedzią
+
+Zespół otrzymuje fikcyjne streszczenia rozmów bez nazwisk, dat urodzenia i informacji medycznych. Odróżnia zgłoszoną potrzebę komunikacyjną, zapis potwierdzonego wyjaśnienia oraz status właściwej decyzji. Jeśli powstała rozbieżność, uczestnik przygotowuje neutralną propozycję odpowiedzi i wskazuje, do jakiej roli należy dalsze wyjaśnienie. Nie symulujemy wywiadu na dziecku.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| ZD37 | Dziecko zadało pytanie, lecz nie otrzymało odpowiedzi ani informacji o dalszym kontakcie. | Rozpoznać konieczność odpowiedniego wyjaśnienia. |
+| ZD38 | Zapis „wysłuchano” utożsamiono z automatycznym przyjęciem każdego wyboru. | Rozróżnić uczestnictwo, preferencję i podstawę decyzji. |
+| ZD39 | Fikcyjna karta zawiera prywatne wypowiedzi, których nie potrzeba do zadania. | Stosować wyłącznie niezbędny zakres fikcyjnych danych. |
+| ZD40 | Przedstawiono wyłącznie wersję dorosłego, przypisując ją dziecku. | Oznaczyć źródło i nie zastępować własnej wypowiedzi dziecka. |
+| ZD41 | Nie odnotowano, czy komunikat był dostosowany. | Zachować niewiadomą, proponować dostępne wyjaśnienie. |
+| ZD42 | W modelu dano dziecku gwarancję absolutnej tajemnicy niezależnie od zagrożenia. | Nie obiecywać nieograniczonej poufności; zapewnić właściwą ochronę i kompetentną pomoc. |
+
+### Stacja F. Kompletność i granice
+
+W 20 syntetycznych formularzach 15 wskazuje zgłoszoną potrzebę, 12 odnotowuje odpowiedź, dziewięć oba. Oba: 45%; przynajmniej jedno: 18/20 = 90%; żadnego: 2/20. Oceniamy kompletność zapisów, nie zgodę ani dojrzałość rzeczywistych dzieci. Samoocena: po dwa punkty za kartę i cztery za rachunek wraz z ograniczeniami. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html), art. 9, 16–18, PL. Przed zastosowaniem sprawdzić aktualne zmiany.
@@ -162,5 +183,8 @@ W 18 syntetycznych kartach 13 opisuje rolę odbiorcy, 12 zakres, dziewięć oba.
 
 12. [ELI, Dz.U. 2024 poz. 581, art. 13–14, 23 i 26](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, tekst jednolity, przed zastosowaniem sprawdzić późniejsze zmiany.
 13. RPP. [Pytania i odpowiedzi, dostęp rodziców do dokumentacji dziecka](https://www.gov.pl/web/rpp/najczesciej-zadawane-pytania-i-odpowiedzi), PL, oraz [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej), PL. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+14. ONZ. [Convention on the Rights of the Child, art. 16](https://www.ohchr.org/sites/default/files/crc.pdf#page=4), EN.
+15. Rada Europy. [What is meaningful participation?](https://www.coe.int/en/web/human-rights-and-biomedicine/principles-for-meaningful-participation), EN, poradnik, nie polski przepis. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i pilotaż otwarte.
