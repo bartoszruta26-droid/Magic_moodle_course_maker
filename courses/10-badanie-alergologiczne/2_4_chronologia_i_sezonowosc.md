@@ -170,6 +170,25 @@ W sezonie A opis obejmuje czternaście dni obserwacji w jednym rejonie, a w B cz
 
 W 25 fikcyjnych rekordach 19 zawiera informację o okresie, 17 o metodyce, 14 oba pola. Oba: 56%; co najmniej jedno: 22/25 = 88%; trzy nie mają żadnego. To audyt metryki, a nie oszacowanie efektu leczenia czy wpływu poszczególnego alergenu. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczenia. H5P pozostaje powiązany z warsztatem, bez zmian.
 
+## 8. Pracownia P — dwie osie klasyfikacji czasowej
+
+[Rhinitis 2020, s. 724–725][12] rozróżnia sezonowy, całoroczny lub epizodyczny wzorzec ekspozycji od częstości występowania objawów. Sezonowe nie oznacza automatycznie okresowe, a całoroczne nie oznacza automatycznie utrzymujące się. [International Consensus Statement on Allergy and Rhinology: Allergic Rhinitis 2023][13] również opisuje różnice pomiędzy klasyfikacją ze względu na ekspozycję, czas trwania oraz nasilenie. To różne pytania kliniczne. Jedna osoba może mieć objawy przez długi ciąg dni w określonym sezonie, inna zgłaszać epizody w różnych momentach roku. Nie przypisujemy rozpoznania ani nasilenia wyłącznie na podstawie tych wzorców.
+
+### Stacja P1. Kalendarz i funkcjonowanie
+
+W modelowym opisie A zaznaczono sześć kolejnych tygodni w jednym okresie roku; w opisie B podano kilka zdarzeń w różnych miesiącach. Oba zawierają niepełne dane o rzeczywistym kontakcie. Prowadzący prosi o oddzielne odnotowanie rytmu zgłoszeń, czasu odniesienia, potencjalnego kontekstu środowiskowego oraz wpływu na codzienne funkcje. Nie prosi o ustalanie progu rozpoznania ani rzeczywiste narażanie na czynniki.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| CS31 | Wszystkie zdarzenia opisano w jednym sezonie, ale były długotrwałe. | Rozdziel sezonowy kontekst i czas trwania. |
+| CS32 | Zgłoszenia pojawiają się w różnych miesiącach, między nimi brak danych. | Nie utożsamiaj całorocznego zakresu z codziennymi objawami. |
+| CS33 | Dwa regiony opisują ten sam rodzaj pyłku w różnych miesiącach. | Zachowaj kontekst geograficzny; nie wymuszaj wspólnego kalendarza. |
+| CS34 | Zapis o częstości objawów potraktowano jako pomiar ich nasilenia. | Opisz odrębne wymiary, zachowaj brak informacji o nasileniu. |
+| CS35 | Zmianę rytmu zgłoszeń uznano za potwierdzenie konkretnego alergenu. | Nie zastępuj właściwej oceny związku chronologią. |
+| CS36 | W modelu występuje ciężkie nagłe pogorszenie poza typowym sezonem. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Na koniec sporządź dwa zdania: jedno opisuje czas i częstość, drugie kontekst środowiskowy oraz granicę wniosku. Zapis o braku danych pozostaje odrębny od potwierdzonego braku objawów. Po dwa punkty za kartę i cztery za poprawne rozdzielenie osi oraz ograniczeń. H5P pozostaje powiązany z warsztatem, bez zmian.
+
 ## Źródła
 
 1. AAAAI/ACAAI. [Rhinitis 2020: A practice parameter update][1], EN.
@@ -202,5 +221,10 @@ W 25 fikcyjnych rekordach 19 zawiera informację o okresie, 17 o metodyce, 14 ob
 11. FDA. [Selecting, Developing, or Modifying Fit-for-Purpose Clinical Outcome Assessments][11], 2025, EN.
 [10]: https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-clinical-development-medicinal-products-treatment-allergic-rhino-conjunctivitis_en.pdf#page=7
 [11]: https://www.fda.gov/media/159500/download#page=29
+
+12. Dykewicz MS i wsp. [Rhinitis 2020: A practice parameter update][12]. J Allergy Clin Immunol. 2020;146:721–767, EN.
+13. [International consensus statement on allergy and rhinology: Allergic rhinitis – 2023][13], EN.
+[12]: https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Rhinitis-2020-A-practice-parameter-update.pdf#page=5
+[13]: https://onlinelibrary.wiley.com/doi/full/10.1002/alr.23090
 
 Odczyt 28.12.2026. Prognozy linkowane, nie pobierano map. Grafiki i animacja H5P oryginalne, bez danych osób; odrębna licencja publiczna nieustalona.
