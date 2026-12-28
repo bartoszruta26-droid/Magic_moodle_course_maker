@@ -106,6 +106,30 @@ W odrębnym, publicznym ujęciu UNICEF [8] wskazuje, że dobro małego dziecka z
 
 W modelowych 20 kartach 14 opisuje potrzebę i 11 potwierdzoną dostępną pomoc; osiem zawiera oba pola. Oba: 40%; tylko potrzeba: 6; tylko pomoc: 3; żadne: 3. Procent nie mierzy godności, wartości rodziny ani zdrowia dziecka. Uczestnik przygotowuje neutralną informację wskazującą zatwierdzony kanał kontaktu, zakres własnych kompetencji i dobrowolność. Dotychczasowy H5P pozostaje powiązany.
 
+## 8. Pracownia F. Ochrona godności w języku edukacji i mediów
+
+W *Evangelium vitae* 98 [9] Jan Paweł II przedstawia uczestnictwo wychowawców i pracowników mediów w kształtowaniu kultury szacunku dla życia. W kursie katechetycznym przekłada się to na odpowiedzialność za prawdziwość wypowiedzi, sposób przedstawiania osób i oddzielenie nauczania od twierdzeń o konkretnych zdarzeniach. Zgodność z przekonaniem moralnym nie zastępuje dowodu faktograficznego. W nauczaniu o ochronie życia na jego początku należy szczególnie unikać sprowadzania człowieka do przykładu w sporze i przypisywania motywów osobom, których nie znamy.
+
+### Stacja F1. Redakcja informacji bez stygmatyzacji
+
+Przygotuj trzy robocze komunikaty na papierze, bez publikacji. Oddziel stanowisko doktrynalne, możliwe do zweryfikowania informacje oraz propozycję pomocy. W propozycji zachowaj swobodę decyzji o przyjęciu wsparcia.
+
+| Karta | Fikcyjna sytuacja | Klucz do omówienia |
+|---|---|---|
+| Ż25 | Nagłówek przypisuje wszystkim osobom w trudnej sytuacji jeden motyw. | Usuń generalizację; nie orzekaj o sumieniu. |
+| Ż26 | Materiał przedstawia nauczanie Kościoła jako wynik badań medycznych. | Nazwij rodzaj źródła i granicę wniosku. |
+| Ż27 | Wykorzystano obraz z nieustalonym kontekstem i licencją. | Zastąp go autorskim schematem lub legalnym odsyłaczem. |
+
+### Stacja F2. Audyt komunikatu
+
+| Karta | Fikcyjna sytuacja | Klucz do omówienia |
+|---|---|---|
+| Ż28 | Materiał rozpowszechnia niesprawdzoną informację o dostępności pomocy. | Nie publikuj; oddziel zapowiedź od potwierdzenia. |
+| Ż29 | W dyskusji cytat wyjęto z dokumentu bez numeru akapitu. | Odszukaj nr 98 w dwóch wersjach językowych; podaj kontekst. |
+| Ż30 | Projekt informacji zawiera niepotrzebny opis prywatnego zdarzenia. | Usuń szczegóły i zachowaj sens dydaktyczny. |
+
+Zastosuj rubrykę: po 0–2 punkty za prawdziwość, kontekst źródła, ochronę godności i prywatności. Maksimum 8 na komunikat, 24 dla trzech prac; 18/24 to 75% punktów. Nie oceniaj przekonań religijnych. W przypadku niezweryfikowanego twierdzenia lub ujawnienia prywatności najpierw popraw materiał, niezależnie od punktacji. Istniejący H5P stanowi uzupełnienie do ćwiczeń.
+
 ## Źródła
 
 1. [Katechizm Kościoła Katolickiego, 2270–2275](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.html), EN.
@@ -119,5 +143,7 @@ W modelowych 20 kartach 14 opisuje potrzebę i 11 potwierdzoną dostępną pomoc
 7. RPP. [Pacjentki mają prawo do poszanowania intymności i godności](https://www.gov.pl/web/rpp/pacjentki-maja-prawo-do-poszanowania-intymnosci-i-godnosci), PL, 2026. Odczyt wszystkich 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 8. Jan Paweł II. [Evangelium vitae 92–94](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html), PL; UNICEF. [Support for parenting](https://www.unicef.org/support-parenting), EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów, bez przenoszenia zaleceń klinicznych.
+
+9. Jan Paweł II. *Evangelium vitae*, nr 98. [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html) · [ES](https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html). Lektura pierwotna: odpowiedzialność za formację i kulturę szacunku dla życia; odsyłacze bez reprodukcji dokumentów. 
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów. Recenzja i Moodle otwarte.
