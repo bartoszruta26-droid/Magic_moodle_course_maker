@@ -104,6 +104,25 @@ W 12 umownych kartach 9 dokumentuje propozycję wsparcia, a 7 z tych 9 ma inform
 
 [H5P: cztery pola wspierającej rozmowy](h5p/10_05_cztery_pola_wspierajacej_rozmowy.h5p) — numerowana plansza z hotspotami, cztery wybierane obrazy, autorski GIF 3,2 s i trzy zadania z wyjaśnieniami. Ilustracje abstrakcyjne, bez przedstawiania ciała, pożywienia, pomiarów i zachowań. Alternatywa tekstowa: tabela ZO7–ZO12. Pakiet content-only, renderowanie i import otwarte.
 
+## 6b. Pracownia E. Ciągłość opieki i współpraca zespołów
+
+W przypadku zaburzeń odżywiania współistniejące problemy hormonalne nie powinny prowadzić do rozdzielenia troski o bezpieczeństwo fizyczne od wsparcia psychicznego. NICE QS175, statement 5 [7], wskazuje znaczenie uzgodnionego planu współpracy między usługami, gdy osoba korzysta z więcej niż jednej formy opieki. Szczególnej uwagi wymagają momenty przejścia między zespołami i zmiany miejsca korzystania z opieki. NIMH [6] podkreśla, że powrót do zdrowia jest możliwy dzięki leczeniu, a bliscy mogą odgrywać wspierającą rolę. Włączenie bliskich nie oznacza automatycznie zgody na ujawnienie wszystkich informacji ani przeniesienia odpowiedzialności klinicznej na rodzinę.
+
+### Stacja dokumentacyjna: trzy odrębne potwierdzenia
+
+W fikcyjnym modelu zespół endokrynologiczny, poradnia specjalizująca się w zaburzeniach odżywiania i podstawowa opieka zdrowotna mają odrębne zadania. Uczestnik otrzymuje anonimowe karty z nazwą roli, uzgodnionym zakresem kontaktu i datą przekazania. Ustala, czy właściwy odbiorca potwierdził przyjęcie sprawy. Nie planujemy leczenia, nie rozstrzygamy kwalifikacji do świadczeń ani nie ujawniamy osobistych doświadczeń uczestników. W realnej opiece zakres przekazywanych informacji ocenia właściwy personel zgodnie z prawem i potrzebami osoby.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| ZO13 | Fikcyjna osoba zmienia miejsce zamieszkania, a w dokumentacji nie ustalono dalszego kontaktu. | Wskazać lukę w ciągłości opieki, nie obiecywać przyjęcia przez nowy zespół. |
+| ZO14 | Dwa zespoły zakładają, że drugi prowadzi uzgodnione wsparcie. | Oznaczyć brak potwierdzonej odpowiedzialności. |
+| ZO15 | Przekazanie wiadomości uznano za potwierdzenie jej odbioru. | Rozdzielić oba momenty i etap faktycznej opieki. |
+| ZO16 | Bliski prosi o pełną dokumentację bez ustalonego zakresu udostępnienia. | Rozpoznać potrzebę właściwej weryfikacji, zachować prywatność. |
+| ZO17 | Brak odpowiedzi na pytanie o termin potraktowano jako rezygnację ze wsparcia. | Nie przypisywać zamiaru, zachować nieznany status. |
+| ZO18 | W modelu następuje ciężkie nagłe pogorszenie przed planową wizytą. | W realnym zagrożeniu natychmiast wezwać pomoc 112/999. |
+
+W 16 syntetycznych kartach 12 określa odpowiedzialny zespół, 11 odnotowuje uzgodniony kontakt, osiem oba pola. Co najmniej jedno: 15/16; oba: 50%; żadnego: 1/16. To miernik kompletności zapisów, nie efekt zdrowotny. Oceniający sprawdza poprawne rozdzielenie roli, przekazu i odpowiedzialności. Nie uzależniamy oceny dydaktycznej od ujawnienia osobistej historii. Dotychczasowy H5P pozostaje powiązany.
+
 ## 7. Bibliografia
 
 1. Endocrine Society. Functional hypothalamic amenorrhea clinical practice guideline. 2017. [Zalecenia](https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea).
@@ -113,5 +132,7 @@ W 12 umownych kartach 9 dokumentuje propozycję wsparcia, a 7 z tych 9 ma inform
 5. NICE. Overweight and obesity management. NG246. [Ocena i komunikacja](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity).
 
 6. NIMH. [Eating Disorders: What You Need to Know](https://www.nimh.nih.gov/health/publications/eating-disorders), EN. NICE NG69 [2] ponownie odczytano 28.12.2026, w szczególności 1.2.1, 1.2.5 i 1.2.8–1.2.10. Odsyłacze bez reprodukcji dokumentów.
+
+7. NICE. [Eating disorders: quality statement 5, Coordinated care across services, QS175](https://www.nice.org.uk/guidance/QS175/chapter/quality-statement-5-coordinated-care-across-services), EN, odczyt 28.12.2026; brytyjski kontekst organizacyjny. NIMH [6] ponownie odczytano 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Źródła sprawdzono 24 i 28.12.2026. Przed publikacją wymagana recenzja endokrynologiczna i specjalisty zaburzeń odżywiania oraz próba importu Moodle. Następny temat: 10.6. Psychoterapia i interwencje psychologiczne.
