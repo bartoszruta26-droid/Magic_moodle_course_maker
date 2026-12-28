@@ -41,8 +41,38 @@ Z 12 modelowych rekordów dziewięć identyfikuje produkt, osiem podaje chronolo
 
 [H5P: cztery pola wywiadu żywieniowego](h5p/02_06_cztery_pola_wywiadu_zywieniowego.h5p) — hotspoty, cztery obrazy, autorski GIF 3,2 s i trzy pytania z objaśnieniami. Alternatywa tekstowa: tabela. Pakiet content-only, bezstratnie skompresowane obrazy; render i Moodle otwarte.
 
+## 4. Stacja C. Etykieta jako dokument z określonej partii
+
+W wywiadzie żywieniowym etykieta jest jednym ze źródeł informacji, a nie wynikiem diagnostycznym. Rozporządzenie (UE) nr 1169/2011 w art. 9 ust. 1 lit. c i art. 21 określa obowiązek informowania o substancjach i produktach z załącznika II oraz sposób ich wyróżnienia w wykazie składników. Artykuł 44 dotyczy także żywności oferowanej bez opakowania. Wymogi obejmują określone kategorie, z uwzględnieniem wyjątków w załączniku; nie oznaczają kompletnego katalogu każdej możliwej alergii. Wyraziste wyróżnienie składnika nie jest miarą indywidualnej reakcji.
+
+Przy zgłaszaniu reakcji istotne jest zachowanie właściwej wersji informacji. Zdjęcie etykiety wykonane wiele miesięcy później może dotyczyć odmiennego składu, producenta, wariantu lub partii. Informacja o możliwej przypadkowej obecności składnika nie jest tożsama z deklaracją, że użyto go jako składnika. Nie interpretujemy braku ostrzeżenia jako gwarancji braku zagrożenia. Nie kwalifikujemy do spożycia na podstawie ćwiczenia i nie proponujemy produktów zastępczych.
+
+| Modelowe pole | Dane do odnotowania | Dlaczego |
+|---|---|---|
+| Identyfikacja | Nazwa, wariant, producent, partia, data | Podobna nazwa nie gwarantuje identycznej receptury. |
+| Źródło składu | Etykieta, informacja sprzedawcy, relacja | Źródła mają odrębne ograniczenia. |
+| Typ informacji | Zadeklarowany skład; ostrzeżenie o możliwej obecności; brak danych | Nie łączymy tych kategorii. |
+| Powiązanie ze zdarzeniem | Czy można ustalić datę i tożsamość konkretnego produktu? | Późniejsze opakowanie nie dowodzi składu wcześniejszej porcji. |
+
+### Stacja C1. Sześć kart do analizy
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| WŻ7 | Dwie wersje etykiety mają tę samą nazwę handlową, lecz inny skład. | Zachować obie daty i wersje; nie łączyć automatycznie zapisów. |
+| WŻ8 | Wyróżniony składnik uznano za potwierdzoną przyczynę objawów. | Etykieta informuje o składzie, nie potwierdza rozpoznania. |
+| WŻ9 | Ostrzeżenie o możliwej obecności zamieniono na pewną ilość składnika. | Nie tworzyć ilości ani progu reakcji z takiego ostrzeżenia. |
+| WŻ10 | Nie zachowano etykiety, zapis pochodzi jedynie z pamięci. | Ustalić źródło i oznaczyć niepewność. |
+| WŻ11 | Sprzedawca przekazał informację o żywności bez opakowania, lecz nie odnotowano daty. | Zachować brak daty oraz źródło informacji, nie formułować zezwolenia na spożycie. |
+| WŻ12 | W modelu po posiłku występuje ciężkie nagłe pogorszenie. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999, nie czekać na odnalezienie etykiety. |
+
+### Stacja C2. Porównanie wersji dokumentu
+
+W 16 modelowych kartach dziesięć zawiera datę i numer partii, osiem identyfikuje źródło składu, pięć ma obie informacje. Oba pola: 31,25%; co najmniej jedno: 13/16 = 81,25%. Trzy rekordy nie mają żadnego. Wynik opisuje kompletność dokumentacji, nie ryzyko uczulenia. Ocena: po dwa punkty za kartę i cztery za obliczenia oraz wskazanie ograniczenia. Pracujemy na syntetycznych tekstach etykiet, bez rzeczywistych produktów, degustacji, prób pokarmowych i zaleceń dietetycznych. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Food allergy in under 19s: assessment and diagnosis, CG116, §1.1.3](https://www.nice.org.uk/guidance/cg116/chapter/Recommendations), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji.
+
+2. Parlament Europejski i Rada. [Rozporządzenie (UE) 1169/2011, tekst skonsolidowany z 1.04.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A02011R1169-20250401), art. 9, 21, 44 i załącznik II, PL. Odczyt 28.12.2026; przed wykorzystaniem prawnym należy sprawdzić aktualną wersję. Odsyłacz do aktu bez reprodukcji dokumentu.
 
 Cel rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna i pedagogiczna oraz import Moodle otwarte.
