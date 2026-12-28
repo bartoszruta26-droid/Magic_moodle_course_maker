@@ -227,10 +227,29 @@ W konstytucji soborowej [Dei Verbum, nr 12](https://www.vatican.va/archive/hist_
 
 **Wynik pracy:** dwa akapity (łącznie 150–250 słów). Pierwszy rekonstruuje sens fikcyjnej wypowiedzi, wyjaśniając gatunek i zastrzeżenia; drugi formułuje możliwy kontrargument oraz jedno pytanie pozostające otwarte. Recenzent sprawdza, czy odtworzone zdanie rzeczywiście wynika z materiału oraz czy źródło dokumentu jest odróżnione od własnej interpretacji. Zapisz korektę jako oddzielną wersję wraz z datą, zachowując pierwotną tezę do porównania. Nie przyznajemy dodatkowych punktów za deklarację religijną ani za powtórzenie słów prowadzącego. Ćwiczenie uzupełnia, ale nie zmienia, wymagań projektu końcowego i istniejącego H5P.
 
+## 15. Pracownia K: ufność, świadectwo i granice przejścia do wniosku
+
+W *Fides et ratio* 31–33 Jan Paweł II analizuje rolę zaufania innym ludziom w poznaniu. Rozróżnienie między samodzielnym ustalaniem danych a przyjmowaniem wiedzy przekazanej przez innych jest istotne dla filozofii poznania; encyklika wskazuje również osobowy wymiar wiary. Nie oznacza to, że każda wiarygodna osoba staje się nieomylna albo że świadectwo o jednym zdarzeniu rozstrzyga wszystkie związane z nim pytania empiryczne lub teologiczne. W syntezie należy określić, czy autor mówi o wiarygodności świadka, przedmiocie przekazywanej informacji, metafizycznej interpretacji, czy o chrześcijańskiej wierze w sensie teologicznym.
+
+### Zadanie: trzy niezależne kolumny
+
+Modelowy plan spotkania opisano w relacji świadka A, a jego przebieg udokumentowano później w zapisie B. Trzecia osoba C formułuje na tej podstawie ogólny pogląd na znaczenie zaufania. Przygotuj tabelę: fakt dostępny w źródle, racja za jego przyjęciem, granica wniosku. Nie utożsamiaj szacunku dla osoby z obowiązkiem przyjęcia każdego twierdzenia. Zachowaj możliwość korekty bez naruszania godności rozmówcy.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| K1 | Dwie osoby powtarzają informację pochodzącą z jednego dokumentu. | Rozpoznać wspólne źródło; nie liczyć automatycznie dwóch niezależnych potwierdzeń. |
+| K2 | Wiarygodność autora w jednej dziedzinie przeniesiono na wszystkie inne. | Sprawdzić kompetencje i zakres twierdzenia. |
+| K3 | Autor szanuje świadectwo rozmówcy, ale nie może sprawdzić szczegółów. | Zachować relację i otwarte pytanie bez osobistego osądu. |
+| K4 | Zdolność zaufania uznano za dowód każdego indywidualnego twierdzenia. | Oddziel wartość relacji od określonej podstawy epistemicznej. |
+| K5 | W eseju pomieszano ludzkie zaufanie i teologiczne pojęcie wiary. | Odróżnić znaczenia w kontekście źródła. |
+| K6 | Późniejszy dokument skorygował szczegół wcześniejszej relacji. | Zachować obie daty i poprawić wniosek bez przypisywania złej woli. |
+
+**Wynik pracy:** dwa akapity (150–250 słów): porównaj modelowe racje i przedstaw warunek rewizji własnego wniosku. Wskaż nr 31–33 encykliki oraz odrębne uzasadnienie filozoficzne. Nie oceniamy wiary uczestników, nie żądamy osobistych świadectw i nie przedstawiamy indywidualnych twierdzeń o natchnieniu jako zweryfikowanych faktów. Kryterium jest przejrzystość argumentu. Dotychczasowy H5P pozostaje powiązany; nie zmieniono wymagań projektu końcowego.
+
 ## Bibliografia
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 158–159. https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
-2. Jan Paweł II. Fides et ratio. 14.09.1998, 26–27, 48. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+2. Jan Paweł II. Fides et ratio. 14.09.1998, 26–27, 31–33, 48 i 94. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 3. Sobór Watykański II. Dignitatis humanae. 7.12.1965, 2 i 10. https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html
 
 4. NASA. [Universe Overview](https://science.nasa.gov/universe/overview/), EN; [Webb Telescope & The Big Bang – Q&A z Johnem Matherem](https://science.nasa.gov/mission/webb/big-bang-q-and-a/), EN.
@@ -243,4 +262,4 @@ W konstytucji soborowej [Dei Verbum, nr 12](https://www.vatican.va/archive/hist_
 
 9. Sobór Watykański II. [Dei Verbum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html), 18.11.1965, nr 12, EN; odsyłacz do oficjalnego źródła, bez kopiowania tekstu.
 
-Dostęp do źródeł: 24–28.12.2026. Materiał wymaga niezależnej recenzji filozoficznej i teologicznej oraz próby importu Moodle. Nie dodano niesprawdzonych nagrań ani deklaracji wykonania egzaminu.
+Dostęp do źródeł: 24–28.12.2026. Numery 31–33 Fides et ratio sprawdzono 28.12.2026 w oficjalnych wersjach [polskiej](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) oraz [angielskiej](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html?trk=article-ssr-frontend-pulse_little-text-block); odsyłacze bez reprodukcji dokumentów. Materiał wymaga niezależnej recenzji filozoficznej i teologicznej oraz próby importu Moodle. Nie dodano niesprawdzonych nagrań ani deklaracji wykonania egzaminu.
