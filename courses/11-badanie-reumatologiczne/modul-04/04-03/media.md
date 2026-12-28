@@ -5,3 +5,5 @@
 [ACR Chronic Shoulder Pain](https://acsearch.acr.org/docs/3101482/narrative/) oraz [NHS PMR – objawy](https://www.nhs.uk/conditions/polymyalgia-rheumatica/symptoms/), EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji.
 
 - [ACR Chronic Extremity Joint Pain, część Discussion](https://acsearch.acr.org/list/TopicNarrativePdf?topicId=225#page=3), EN, odczyt 28.12.2026. Znaczenie rozkładu objawów i korelacji klinicznej. Odsyłacz bez reprodukcji dokumentu.
+
+- [ACR Acute Shoulder Pain, Revised 2024](https://acsearch.acr.org/docs/69433/narrative/), EN, odczyt 28.12.2026. Różne kliniczne pytania i wcześniejsza radiografia; odsyłacz bez reprodukcji dokumentu.

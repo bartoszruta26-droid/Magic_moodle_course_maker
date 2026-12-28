@@ -68,6 +68,23 @@ W karcie A znajduje się fikcyjny raport jednego barku; w karcie B odrębna rela
 
 W dwunastu modelowych kartach dziesięć podaje źródło, osiem określa zakres anatomiczny, siedem oba. Oba: 58,3%; co najmniej jedno: 11/12; żadnego: 1/12. To audyt dokumentacji, nie rozpoznanie ani szacowanie ryzyka choroby. Wybierz dwie karty i ułóż neutralne pytania do przekazania właściwemu specjaliście. Dotychczasowy H5P pozostaje powiązany.
 
+## 7. Stacja D. Nagła zmiana objawów a wcześniejszy przewlekły problem barku
+
+ACR w opracowaniu *Acute Shoulder Pain* z aktualizacją z 2024 r. odróżnia początkowe obrazowanie ostrego problemu od sytuacji, w której po wcześniejszym badaniu pozostaje podejrzenie określonej patologii. W szczególności wariant 2 dotyczy podejrzenia złamania niewidocznego lub niejednoznacznego w wykonanej radiografii [5]. Nie jest to ta sama sytuacja co opis przewlekłego bólu w [1]. Z historycznego rozpoznania choroby zapalnej lub zwyrodnieniowej nie wynika, że nowe dolegliwości po zdarzeniu mają identyczną przyczynę. Prawidłowy lub niejednoznaczny wynik jednego badania nie pozwala samodzielnie zamknąć oceny. Wyboru dalszego postępowania dokonuje właściwy zespół kliniczny.
+
+W modelu A zgłoszono ból barku od kilku miesięcy, w modelu B nową zmianę po zdarzeniu, w modelu C występuje opis wcześniejszej radiografii bez daty. Uczestnik rozdziela czas, okoliczności i pytanie, na które odpowiadał dokument. Nie wykonujemy żadnych prób, nie oceniamy zdjęć osób, nie zlecamy diagnostyki.
+
+| Karta | Modelowy zapis | Kierunek rozwiązania |
+|---|---|---|
+| BK13 | Nowy ból po zdarzeniu nazwano automatycznie zaostrzeniem wcześniejszej choroby. | Zachować odrębne informacje i zgłosić potrzebę oceny. |
+| BK14 | Rezultat dawnego badania uznano za wynik aktualnej sytuacji. | Sprawdzić datę i epizod opieki. |
+| BK15 | Niejednoznaczny raport zinterpretowano jako definitywne wykluczenie urazu. | Zachować sformułowanie źródła i ograniczenie. |
+| BK16 | Zalecenie dla ostrego bólu przeniesiono na każdy przewlekły problem. | Odróżnić populację i kliniczne pytanie ACR. |
+| BK17 | Brak danych o okoliczności początku potraktowano jako brak nowego zdarzenia. | Nie zastępować niewiadomej zaprzeczeniem. |
+| BK18 | W modelu występuje nagłe ciężkie pogorszenie przed planową rozmową. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+**Rachunek dokumentacyjny:** z 14 kart 11 zawiera datę, 9 opis epizodu, a 7 oba pola. Oba: 50%; co najmniej jedno: 13/14; żadnego: 1/14. To zakres kompletności kart, nie dokładność rozpoznania. Zaliczenie stacji wymaga poprawnego wskazania kontekstu i wyjaśnienia, dlaczego nie wolno przenosić wyniku na inny epizod. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ACR. [Appropriateness Criteria: Chronic Shoulder Pain](https://acsearch.acr.org/docs/3101482/narrative/), EN.
@@ -75,5 +92,7 @@ W dwunastu modelowych kartach dziesięć podaje źródło, osiem określa zakres
 3. NHS. [Temporal arteritis](https://www.nhs.uk/conditions/temporal-arteritis/), EN, odsyłacz do źródła informacji o pilności.
 
 4. ACR. [Chronic Extremity Joint Pain—Suspected Inflammatory Arthritis, Crystalline Arthritis, or Erosive Osteoarthritis, część Discussion](https://acsearch.acr.org/list/TopicNarrativePdf?topicId=225#page=3), EN; odsyłacz do źródła, odczyt 28.12.2026.
+
+5. ACR. [Acute Shoulder Pain, Revised 2024, warianty 1–2](https://acsearch.acr.org/docs/69433/narrative/), EN, odczyt 28.12.2026. Odsyłacz do źródła, bez reprodukcji tabel.
 
 Odczyt 28.12.2026; bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i Moodle otwarte.
