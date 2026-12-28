@@ -228,6 +228,29 @@ Wykorzystaj próbkę P3 z etapu 2. Najpierw oceń ją samodzielnie według rubry
 Prowadzący prosi o krótkie przekazanie stanu: liczba prac, liczba zakończonych recenzji, nierozstrzygnięte braki i osoba odpowiedzialna za sprawdzenie fazy. Zadanie nie zmienia wag, progów ani rubryk kursu. Zachowana mapa H5P utrwala kryteria jakości; tabelę przydziału można rozwiązać niezależnie od platformy.
 
 
+## Etap 11. Recenzja rodzaju wnioskowania: dedukcja, indukcja i abdukcja
+
+Podręcznik [OpenStax Introduction to Philosophy, §5.4](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences) rozróżnia wnioskowania dedukcyjne, indukcyjne i abdukcyjne. Dedukcja wymaga, aby przy prawdziwych przesłankach wniosek nie mógł być fałszywy. Indukcja daje uzasadnienie probabilistyczne na podstawie dostępnych przypadków, a abdukcja poszukuje wyjaśnienia obserwowanych faktów. W recenzji należy sprawdzić, jaki rodzaj uzasadnienia autor rzeczywiście oferuje, a nie wymaganie jednego rodzaju dowodu przenosić automatycznie na wszystkie pytania filozoficzne i teologiczne.
+
+### Stacja A. Trzy argumenty modelowe
+
+- D: Wszystkie kwadraty mają cztery boki. Figura X jest kwadratem. Wniosek: X ma cztery boki. Forma jest poprawna, jeżeli przesłanki są spełnione.
+- I: W dziesięciu fikcyjnych krótkich recenzjach dziewięć wskazało źródło. Hipoteza: w większej grupie wiele recenzji również będzie miało źródło. Wniosek jest niepewny; trzeba ustalić reprezentatywność.
+- A: W umownej bibliotece brakuje kopii książki. Jedna hipoteza mówi o wypożyczeniu, druga o błędzie katalogu. Obie wymagają dodatkowych danych. Nie wybieramy przyczyny tylko dlatego, że brzmi przekonująco.
+
+### Stacja B. Sześć recenzji
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| WI1 | Poprawną formę dedukcji utożsamiono z prawdziwością przesłanek. | Sprawdzić osobno przesłanki. |
+| WI2 | Wniosek z dziesięciu przypadków nazwano dowodem bez wyjątku. | Zachować niepewność indukcji i warunki doboru. |
+| WI3 | Jedno możliwe wyjaśnienie nazwano jedyną przyczyną. | Porównać konkurencyjne hipotezy i wskazać brakujące dane. |
+| WI4 | Odmienny typ uzasadnienia ośmieszono bez analizy. | Ocenić jego adekwatność do konkretnego pytania. |
+| WI5 | Prawdziwy wniosek uznano za dowód poprawności każdego argumentu prowadzącego do niego. | Weryfikować przejście od przesłanek do wniosku. |
+| WI6 | Recenzent domaga się deklaracji wiary zamiast uzasadnienia. | Wskazać ograniczenie zadania do oceny argumentu. |
+
+Zadanie końcowe: przeredaguj jeden komentarz tak, by nazywał rodzaj wnioskowania, konkretne ograniczenie i możliwą korektę. Zachowana interakcja H5P służy powtórzeniu rubryki. Nie wprowadzamy nowych wag, progów ani zmian w konfiguracji Workshop.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio, nr 52–55. 1998. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
@@ -243,5 +266,7 @@ Prowadzący prosi o krótkie przekazanie stanu: liczba prac, liczba zakończonyc
 8. Leon XIV. [Audiencja generalna](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20260204-udienza-generale.html), 4.02.2026, EN; oba odsyłacze odczytano 27.12.2026.
 
 9. MoodleDocs. [Workshop activity](https://docs.moodle.org/503/en/Workshop_activity), EN, wersja 5.3; [Workshop settings](https://docs.moodle.org/502/en/Workshop_settings), EN, wersja 5.2. Dostęp 28.12.2026; odsyłacze do dokumentacji, nie kopie zasobów.
+
+10. OpenStax. [Introduction to Philosophy, §5.4 Types of Inferences](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences), EN, odczyt 28.12.2026. Odsyłacz do podręcznika, przykłady własne.
 
 Źródła sprawdzono 24, 26, 27 i 28.12.2026. Scenariusze, rubryki i przykłady są autorskie. Konieczne: niezależna recenzja filozoficzna, konfiguracja Workshop oraz import i pilotaż z fikcyjnymi kontami. Nie wykonano żadnego z tych etapów technicznych.
