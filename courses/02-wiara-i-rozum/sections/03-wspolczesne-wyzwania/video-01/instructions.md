@@ -148,6 +148,28 @@ W wywiadzie z 1964 r. Lemaître przedstawia swoje rozważania u kresu życia. Hi
 
 W drugiej rundzie przygotuj trzy datowane kartoniki: wywiad, późniejszy historyczny wykład oraz opis współczesnej misji. Wpisz pytanie, na które każdy dokument może odpowiedzieć, i przynajmniej jedno pytanie, którego nie rozstrzyga. Nie utożsamiaj daty opisanej obserwacji, daty publikacji i daty internetowego udostępnienia. Zadanie końcowe i rubryka pozostają bez zmian, oba animowane H5P zachowano. Odtwarzania filmu i Moodle nadal nie testowano.
 
+## 3.8. Pracownia późniejszych map CMB: obraz, informacja i legenda
+
+[ESA, Planck: mapa temperatury i polaryzacji z końcowego wydania danych z 2018 r.][13] udostępnia wizualizację różnic temperatury i polaryzacji mikrofalowego promieniowania tła. [NASA Science, Polarization of the Cosmic Microwave Background][14] objaśnia znaczenie koloru i tekstury na określonej mapie oraz zaznacza, że dane przefiltrowano w celach prezentacyjnych. Obraz nie jest po prostu fotografią zarejestrowaną aparatem w świetle widzialnym; to wizualizacja informacji z pomiarów, przetworzenia i konwencji przedstawienia. Informacja o temperaturze i informacja o polaryzacji są odrębne. Nie można ustalać znaczenia koloru intuicyjnie, ignorując legendę i opis autora.
+
+### Zadanie porównawcze
+
+Otwórz dwa oficjalne odsyłacze albo przeczytaj opisy tekstowe wydawców. Dla każdej wizualizacji zapisz misję, datę wydania materiału, opisaną wielkość fizyczną, przedstawienie jej na ekranie oraz zakres odczytu. Nie pobieraj ani nie przeklejaj obrazu do repozytorium. Jeżeli nie widzisz grafiki, korzystaj z opisów u wydawcy; nie wymagamy rozpoznawania kolorów ani podawania nowych oszacowań parametrów kosmologicznych. Własnym językiem wyjaśnij różnicę między mapą temperatury a zestawieniem informacji obejmującym także polaryzację.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| L23 | Barwę wizualizacji potraktowano jako naturalny kolor nieba w świetle widzialnym. | Sprawdzić konwencję przedstawienia danych. |
+| L24 | Z rozmieszczenia tekstury wyprowadzono temperaturę bez legendy. | Ustalić osobne znaczenie tekstury i barwy. |
+| L25 | Obraz przefiltrowany uznano za niezmieniony odczyt każdego detektora. | Odróżnić pomiar, przetworzenie i wizualizację. |
+| L26 | Dwa wydania danych uznano za identyczne tylko ze względu na zgodny tytuł. | Porównać datę i wersję produktu. |
+| L27 | Udostępnienie mapy uznano za zgodę na dowolną redystrybucję. | Sprawdzić zasady licencji; pozostać przy odsyłaczu. |
+| L28 | Uczestnika oceniono na podstawie zdolności rozróżnienia kolorów, mimo dostępnego opisu. | Zapewnić równoważny sposób odczytu znaczenia informacji. |
+
+Każdy uczestnik wskazuje jedną informację potwierdzoną przez metrykę źródła i jedną, której sama ilustracja nie rozstrzyga. Nie przypisujemy map współczesnych misji wypowiedzi Lemaître'a z 1964 r. Oba istniejące H5P pozostają bez zmian, a karta stanowi ich tekstowe uzupełnienie. Nie odtwarzano wideo ani nie sprawdzano interakcji w Moodle.
+
+[13]: https://www.esa.int/media/about-us/directorates/science/planck/the-cosmic-microwave-background-temperature-and-polarisation-en-229136
+[14]: https://science.nasa.gov/photojournal/polarization-of-the-cosmic-microwave-background/
+
 ## 4. Zadanie końcowe
 
 Napisz 250–400 słów w trzech częściach: (1) co historyczny wywiad pozwala ustalić, (2) czego sam w sobie nie dowodzi, (3) jak można prowadzić rozmowę naukowca z filozofem lub teologiem bez przypisywania któremukolwiek poglądów, których nie wyraził. 
@@ -186,5 +208,8 @@ Wykonaj po lekturze [03.01 – Nauka, ewolucja i kosmologia](../page-01-nauka-ew
 
 11. Wilson RW. [Nobel Lecture, 8 December 1978](https://www.nobelprize.org/uploads/2018/06/wilson-lecture-1.pdf#page=1), EN.
 12. NASA Science. [COBE: Science](https://science.nasa.gov/mission/cobe/science/), EN, dostęp 26.12.2026; odsyłacze bez reprodukcji.
+
+13. ESA. [The Cosmic Microwave Background: temperature and polarisation][13], 17.07.2018, EN, odsyłacz do ilustracji wydawcy.
+14. NASA Science. [Polarization of the Cosmic Microwave Background][14], EN. Odczyt 28.12.2026, odsyłacze bez reprodukcji.
 
 **Status:** karta edukacyjna do recenzji i konfiguracji Moodle; nie zawiera kopii filmu ani obietnicy dostępności zewnętrznej usługi.
