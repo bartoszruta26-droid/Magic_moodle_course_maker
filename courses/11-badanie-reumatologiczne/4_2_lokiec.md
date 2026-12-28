@@ -149,6 +149,32 @@ Opis łokcia powinien pozostawać częścią szerszej historii objawów, gdy ró
 
 **Rachunek dokumentacyjny:** z 14 fikcyjnych rekordów 10 określa liczbę opisanych okolic, 9 zawiera datę, 6 oba pola. Oba: 42,9%; co najmniej jedno: 13/14 ≈ 92,9%. Jeden rekord nie ma żadnego. Liczby odnoszą się do opisanych danych, nie do rozpoznania ani prawdopodobieństwa choroby. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem ograniczenia. Dotychczasowy H5P pozostaje powiązany.
 
+## 10. Stacja I. Funkcjonowanie kończyny górnej a opis miejscowego bólu
+
+W ocenie funkcjonowania łokcia można spotkać kwestionariusz QuickDASH, skróconą wersję DASH opracowaną przez Institute for Work & Health. Narzędzie obejmuje funkcje oraz objawy kończyny górnej; jego wynik nie dotyczy wyłącznie jednego stawu, nie rozstrzyga też, czy ograniczenie wynika z łokcia, nadgarstka, barku, innych problemów zdrowotnych lub uwarunkowań środowiskowych. Twórcy zwracają uwagę na różnicę precyzji między pełnym DASH a QuickDASH. Wybór odpowiedniej wersji i interpretacja wyniku wymagają sprawdzenia celu pomiaru, właściwej wersji językowej oraz instrukcji narzędzia. W pracowni nie reprodukujemy pytań kwestionariusza, nie oceniamy rzeczywistych osób i nie ustalamy progów leczenia.
+
+Instrukcja dla QuickDASH określa 11 pozycji podstawowych ocenianych od 1 do 5. Wynik oblicza się jako (średnia dostępnych odpowiedzi − 1) × 25, pod warunkiem odpowiedzi na co najmniej 10 z 11 pozycji. Moduły dodatkowe dotyczą innych zakresów funkcji i mają odrębne wyniki; wymagają wszystkich czterech odpowiedzi. Nie sumujemy ich z wynikiem podstawowym. Liczby w przykładach są syntetyczne, nie pochodzą z kwestionariuszy uczestników.
+
+| Model | Dane zbiorcze | Obliczenie i wniosek |
+|---|---|---|
+| A | 11 odpowiedzi, suma 33 | (33/11−1)×25 = 50; wynik modelowy. |
+| B | 10 odpowiedzi, suma 24 | (24/10−1)×25 = 35; jedna pozycja nieuzupełniona. |
+| C | 9 odpowiedzi | Nie obliczamy wyniku podstawowego; nie uzupełniamy braków zerem. |
+| D | Moduł dodatkowy: cztery odpowiedzi, suma 12 | (12/4−1)×25 = 50, oddzielny wynik modułu. |
+
+W modelu A i B różnią się wyniki o 15 punktów. Nie wiemy, czy obserwacje pochodzą od tej samej fikcyjnej osoby, czy są porównywalne i czy różnica jest klinicznie istotna. W rzeczywistych danych trzeba sprawdzić metrykę pomiaru i odpowiedni kontekst, nie korzystać z jednej uniwersalnej granicy zmiany.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| Ł37 | Wynik QuickDASH przypisano wyłącznie łokciowi. | Zachować ogólny zakres funkcji i objawów kończyny. |
+| Ł38 | Pominięte pozycje zastąpiono zerem. | Zastosować właściwą regułę braków; 9 odpowiedzi nie wystarcza. |
+| Ł39 | Wynik modułu dodatkowego dodano do podstawowego. | Obliczyć i przedstawić odrębne wyniki. |
+| Ł40 | Zmieniono wersję językową i instrument między pomiarami. | Wskazać ograniczenie porównania. |
+| Ł41 | Wynik narzędzia nazwano potwierdzeniem zapalenia stawu. | Odróżnić wynik funkcjonalny od rozpoznania. |
+| Ł42 | Fikcyjna karta opisuje nagłe ciężkie pogorszenie przed kolejnym pomiarem. | W realnym przypadku natychmiast wezwać właściwą pomoc 112/999. |
+
+Po dwa punkty za kartę oraz cztery za obliczenia i wyjaśnienie ograniczeń. W 12 modelowych rekordach osiem ma pełną identyfikację wersji, siedem określa liczbę odpowiedzi, pięć oba: 41,7% z oboma i 83,3% z co najmniej jednym polem. Nie ocenia to skuteczności klinicznej ani indywidualnej sprawności. Dotychczasowy H5P pozostaje powiązany; tabela pozwala przeprowadzić ćwiczenie bez kwestionariusza.
+
 ## Źródła
 
 1. OpenStax. [Anatomy of Selected Synovial Joints, §9.6][1], EN, odsyłacz do ilustracji wydawcy.
@@ -172,5 +198,7 @@ Opis łokcia powinien pozostawać częścią szerszej historii objawów, gdy ró
 [7]: https://pmc.ncbi.nlm.nih.gov/articles/PMC11103298/
 
 8. NICE. [Rheumatoid arthritis in adults: management NG100, §1.1.1](https://www.nice.org.uk/guidance/ng100/chapter/recommendations), EN; odsyłacz do źródła, sprawdzony 28.12.2026.
+
+9. Institute for Work & Health. [The QuickDASH](https://www.dash.iwh.on.ca/quickdash) oraz [QuickDASH Outcome Measure: Information for Users, instrukcja punktacji](https://dash.iwh.on.ca/sites/dash/files/downloads/QuickDASH_scoring_2010.pdf#page=4), EN, odczyt 28.12.2026; odsyłacze, bez reprodukcji kwestionariusza.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna otwarta.
