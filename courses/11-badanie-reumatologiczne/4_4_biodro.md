@@ -106,6 +106,25 @@ W prospektywnym badaniu CHECK [9] 588 uczestników z początkowymi dolegliwości
 
 69/588 ≈ 11,7%, zgodnie z zaokrąglonym odsetkiem 12% w abstrakcie. Nie przypisujemy go grupie, która ukończyła obserwację, bez potwierdzenia mianownika. Zapisz nazwę populacji, mierzoną wielkość, okres i ograniczenie dla obu raportowanych wyników. Oceniane są wyłącznie obliczenia oraz analiza publikacji. Nie wykonujemy badań, nie obciążamy ludzi, nie zalecamy leczenia. Dotychczasowy H5P pozostaje powiązany.
 
+## 9. Pracownia G. Trend i wahania dolegliwości jako odrębne właściwości
+
+W odrębnej analizie CHECK van Berkel i współautorzy [10] uwzględnili 495 uczestników z początkowym bólem biodra, analizując wyniki z początku oraz po 2, 5, 8 i 10 latach. Autorzy rozróżnili kierunek długoterminowej zmiany od odchyleń poszczególnych obserwacji od dopasowanego trendu. U 76% uczestników trend bólu był stabilny lub malejący, a u 37% stwierdzono istotne wahania według zdefiniowanego w pracy kryterium. Obie kategorie nie są rozłączne: dolegliwości mogą zmieniać się przejściowo także przy długoterminowym spadku. W tym badaniu nie wykazano związku wahań z początkowym rozpoznaniem radiologicznym ani klinicznym choroby zwyrodnieniowej. Nie jest to dowód, że dolegliwości mają wyłącznie psychiczne podłoże.
+
+### Stacja G1. Model przebiegu a średni wynik
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| B25 | Stabilny trend opisano jako brak jakichkolwiek wahań. | Rozróżnić kierunek i zmienność poszczególnych obserwacji. |
+| B26 | Zsumowano 76% oraz 37%, traktując kategorie jako rozłączne. | Sprawdzić możliwe współwystępowanie, nie wyznaczać dokładnego przecięcia bez danych. |
+| B27 | Dwa pomiary z różnych okresów uznano za pełną historię zmian. | Zachować ograniczenie obserwacji w czasie. |
+| B28 | Brak wykazanego związku z RTG nazwano dowodem innego konkretnego mechanizmu. | Nie zastępować braku dowodu nowym rozpoznaniem. |
+| B29 | Wniosek dotyczący 495 osób utożsamiono z wynikami innej analizy CHECK. | Sprawdzić kryteria włączenia i odrębne mianowniki. |
+| B30 | Fikcyjna karta opisuje nagłe ciężkie pogorszenie między zapisami. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc. |
+
+### Stacja G2. Prosty przykład arytmetyczny
+
+Dwa fikcyjne szeregi liczb A = 4, 4, 4, 4 oraz B = 2, 6, 2, 6 mają średnią 4, ale różnią się rozstępem (0 i 4). Jest to przykład matematyczny, nie rekonstrukcja metody CHECK, skala kliniczna lub test człowieka. Uczestnik zapisuje miarę, termin, obserwowane zróżnicowanie i ograniczenie. Nie wykonujemy badań ruchowych ani nie oceniamy bólu rzeczywistych osób. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. OpenStax. [Anatomy and Physiology 2e, 9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints), EN; CC BY-NC-SA, odsyłacz bez reprodukcji ilustracji.
@@ -120,5 +139,7 @@ W prospektywnym badaniu CHECK [9] 588 uczestników z początkowymi dolegliwości
 8. Kim C, Nevitt MC, Niu J i wsp. Association of hip pain with radiographic evidence of hip osteoarthritis: diagnostic test study. BMJ. 2015;351:h5983. doi:10.1136/bmj.h5983. [PubMed](https://pubmed.ncbi.nlm.nih.gov/26631296/), [BMJ](https://www.bmj.com/content/351/bmj.h5983), EN, CC BY-NC; odsyłacze bez reprodukcji tabel i obrazów.
 
 9. 10-Year natural course of early hip osteoarthritis in middle-aged persons with hip pain: a CHECK study. [PubMed PMID 33451999](https://pubmed.ncbi.nlm.nih.gov/33451999/), EN, abstrakt badania podłużnego, odczyt 28.12.2026. Odsyłacz bez reprodukcji formularzy i tabel.
+
+10. van Berkel AC, Schiphof D, Waarsing JH, et al. Course of pain and fluctuations in pain related to suspected early hip osteoarthritis: the CHECK study. Fam Pract. 2022;39(6):1041–1048. [PMID 35365995](https://pubmed.ncbi.nlm.nih.gov/35365995/), EN, abstrakt, odczyt 28.12.2026; odsyłacz bez reprodukcji formularzy.
 
 Źródła odczytano 28.12.2026. Cel 2500–3500 słów; niezależna recenzja kliniczna i test Moodle pozostają otwarte.

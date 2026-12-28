@@ -13,3 +13,5 @@ Odczyt 28.12.2026.
 - [Kim i wsp. 2015, BMJ](https://www.bmj.com/content/351/bmj.h5983), EN, CC BY-NC, stacje E1–E2: rozbieżność opisów radiologicznych i relacji o bólu; 28.12.2026, odsyłacz bez reprodukcji tabel lub obrazów.
 
 - [CHECK, 10-letnia obserwacja wczesnych dolegliwości biodra](https://pubmed.ncbi.nlm.nih.gov/33451999/), EN, abstrakt badania pierwotnego, stacja F1–F2: różne wyniki w czasie, kompletność i podgrupy. Odczyt 28.12.2026; odsyłacz bez reprodukcji materiału.
+
+- [van Berkel i wsp., 2022, CHECK](https://pubmed.ncbi.nlm.nih.gov/35365995/), EN; stacje G1–G2: trend i wahania, odrębne miary oraz ograniczenia obserwacji. Odczyt 28.12.2026, odsyłacz bez reprodukcji formularzy.
