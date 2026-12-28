@@ -116,6 +116,25 @@ W drugiej karcie zapisano dwa kierunki 358° i 2°. Ich średnia arytmetyczna wy
 Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. H5P pozostaje powiązany; rozwiązania tekstowe są dostępne bez renderowania.
 
 
+## 3.1.7. Pracownia G — kąt między wektorami a zwrot obrotu
+
+Iloczyn skalarny dwóch niezerowych wektorów pozwala ustalić cosinus kąta między nimi, ale nie koduje samodzielnie zwrotu obrotu. [OpenStax, University Physics §2.4][8] rozróżnia ten iloczyn od iloczynu wektorowego, którego kierunek zależy od kolejności argumentów w przyjętym układzie prawoskrętnym. W dokumentacji ruchu geometrii modelowej ma znaczenie, czy raport podaje kąt bez znaku, kąt względem osi o ustalonym zwrocie czy składową przestrzennej orientacji. Nie można automatycznie przypisać znaku kątowi bez określenia konwencji. Nie wyjaśnia to samodzielnie biomechaniki stawu ani przyczyny ograniczenia jego ruchu.
+
+### Stacja G1. Trzy rachunki na kartce
+
+Ustal układ prawoskrętny X, Y, Z. Wektor A = (1, 0, 0). Dla B = (0, 1, 0) iloczyn skalarny A·B wynosi 0, a kąt bez znaku 90°. Iloczyn wektorowy A×B = (0, 0, 1). W przypadku C = (0, −1, 0), A·C nadal wynosi 0 i kąt bez znaku 90°, ale A×C = (0, 0, −1). Przy ustalonej dodatniej osi Z i wektorach w płaszczyźnie XY kierunki od A do B i od A do C mają odpowiednio kąty skierowane +90° i −90°. Trzeci rachunek: A×(−A) = (0, 0, 0), mimo że kąt między tymi wektorami wynosi 180°. Sama zerowa wartość iloczynu wektorowego nie odróżnia równoległości o zgodnym i przeciwnym zwrocie.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PO25 | Kąt bez znaku 90° utożsamiono z dodatnim obrotem. | Potrzebna jest konwencja zwrotu. |
+| PO26 | Odwrócono kolejność A i B w iloczynie wektorowym. | Zmienić znak wyniku, nie długość. |
+| PO27 | Iloczyn wektorowy wynosi zero, zadeklarowano kąt 0°. | Sprawdzić również kierunki i iloczyn skalarny. |
+| PO28 | Jeden wektor ma zerową długość. | Kąt między nim i innym wektorem nie jest określony. |
+| PO29 | Zmieniono zwrot osi, a opis znaków pozostawiono bez zmian. | Zachować konwencję i ograniczenie porównania. |
+| PO30 | Wynik syntetyczny przedstawiono jako ocenę ruchomości. | Nie przenosić liczby na rzeczywisty wynik kliniczny. |
+
+Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie granicy interpretacji. Ćwiczenie nie obejmuje pomiarów na osobie. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. OpenStax. [Anatomical Terminology, Anatomy and Physiology 2e, §1.6][1], EN, odsyłacz do podręcznika, bez kopiowania ilustracji.
@@ -136,5 +155,8 @@ Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. H5P po
 7. SciPy. [circmean — dokumentacja funkcji][7], EN; definicja średniej kołowej, nie kliniczny standard pomiaru.
 [6]: https://openstax.org/books/precalculus-2e/pages/5-1-angles
 [7]: https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.circmean.html
+
+8. OpenStax. [Products of Vectors, University Physics 1, §2.4][8], EN, odsyłacz do podręcznika.
+[8]: https://openstax.org/books/university-physics-volume-1/pages/2-4-products-of-vectors
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów; recenzja kliniczna otwarta.
