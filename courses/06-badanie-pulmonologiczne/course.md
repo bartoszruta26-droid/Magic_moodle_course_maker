@@ -696,3 +696,5 @@
 - Interpretacja przypadków i wyników badań
 - Symulacje sytuacji klinicznych
 - Egzamin praktyczny i ocena umiejętności
+
+- [5.7 — H5P: cztery pola opisu obrazowania](h5p/05_07_cztery_pola_opisu_obrazowania.h5p) — ćwiczenie syntetyczne, bez testu Moodle.

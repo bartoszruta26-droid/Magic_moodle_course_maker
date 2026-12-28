@@ -79,7 +79,26 @@ flowchart TD
 
 Opis: wybór badania następuje po ustaleniu celu i warunków bezpieczeństwa, nie na podstawie samej dostępności urządzenia. Diagram nie jest algorytmem zlecania badań.
 
-## 6. Ocena i źródła
+## 6. Pracownia C — dokumentacja bezpieczeństwa MR
+
+[FDA, Benefits and Risks][8] oraz [FDA, Understanding MRI Safety Labeling][9] rozróżniają oznaczenia MR Safe, MR Conditional i MR Unsafe. MR Conditional nie oznacza bezpieczeństwa w każdych warunkach; ocena obejmuje zgodność dokładnie zidentyfikowanego wyrobu i wszystkich właściwych warunków z rzeczywistym środowiskiem pracowni. Nieznany status nie może być zastąpiony zapewnieniem o bezpieczeństwie. Ostateczne decyzje podejmuje właściwy zespół MR zgodnie z obowiązującymi procedurami, a nie uczestnik kursu. Brak promieniowania jonizującego nie usuwa ryzyka wynikającego m.in. z pól magnetycznych, nagrzewania, działania urządzeń aktywnych lub artefaktów obrazu.
+
+### Stacja dokumentacyjna
+
+Przygotuj trzy fikcyjne karty: A zawiera potwierdzone oznaczenie warunkowe, lecz nie pełną dokumentację warunków; B zawiera nieznaną nazwę urządzenia i historię wcześniejszego badania; C zawiera raport z podpisanym potwierdzeniem oceny właściwego zespołu. Uczestnik odróżnia status identyfikacji, kompletność dokumentacji i odnotowanie decyzji specjalisty. Nie wykonuje testów przyciągania, nie wchodzi do strefy MR, nie programuje implantów i nie dobiera parametrów. Jeśli w modelowym przypadku występuje pilne zagrożenie zdrowia, nie opóźnia się właściwej pomocy dla celów administracyjnych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MN1 | Oznaczenie MR Conditional opisano jako bezwarunkowe. | Zachować warunkowość, przekazać ocenę pracowni. |
+| MN2 | Brak danych identyfikacyjnych, wcześniejsze MR bez powikłań. | Nie wnioskować o przyszłym bezpieczeństwie. |
+| MN3 | Dwa elementy systemu mają osobne dokumenty, jeden nieustalony. | Nie traktować jednego potwierdzenia jako obejmującego całość. |
+| MN4 | Zapis braku promieniowania jonizującego zmieniono na brak jakiegokolwiek ryzyka. | Zachować rozróżnienie metody od bezpieczeństwa. |
+| MN5 | Dostępność dokumentu utożsamiono z faktyczną decyzją zespołu. | Rozdzielić dane, ocenę i potwierdzony status. |
+| MN6 | W scenariuszu podczas oczekiwania na dokumentację pojawiają się objawy nagłego zagrożenia. | W sytuacji faktycznej uzyskać natychmiastową pomoc 112/999. |
+
+Po dwa punkty za każdą kartę, cztery za wskazanie odpowiedzialnych ról i cztery za zachowanie bezpiecznych granic. [H5P — cztery pola opisu obrazowania](h5p/05_07_cztery_pola_opisu_obrazowania.h5p) zawiera klikaną infografikę, slajdy, animację i trzy pytania decyzyjne. Alternatywa tekstowa: tabele i karty MN1–6. Grafiki autorskie, wspólny schemat kart; test Moodle pozostaje otwarty.
+
+## 7. Ocena i źródła
 
 Rubryka (0–4 punkty za każde): opis właściwego pytania, rozróżnienie metod, dostrzeżenie ograniczeń, bezpieczeństwo i przekazanie do pełnej oceny. Błąd krytyczny: wejście do strefy MR bez weryfikacji, utożsamienie niediagnostycznego badania z wynikiem ujemnym, opóźnianie pomocy nagłej lub samodzielne rozpoznanie choroby z pojedynczej wartości obrazowej.
 
@@ -91,4 +110,7 @@ Rubryka (0–4 punkty za każde): opis właściwego pytania, rozróżnienie meto
 6. ACR. [Noninvasive Clinical Staging of Primary Lung Cancer](https://acsearch.acr.org/docs/69456/Narrative/).
 7. EANM. [Technologists' Guide: Nuclear Medicine in Thoracic Malignancies](https://eanm.org/wp-content/uploads/2024/06/EANM20_TechGuide_digital.pdf), rozdział dotyczący obrazowania guzów płuca.
 
-Źródła sprawdzone 24.12.2026. Diagram i opisy autorskie. Niezależna recenzja oraz próbny import Moodle pozostają otwarte.
+8. FDA. [Benefits and Risks](https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks), EN.
+9. FDA. [Understanding MRI Safety Labeling](https://www.fda.gov/media/101221/download#page=1), EN; tylko odsyłacz.
+
+Źródła sprawdzone 24 i 28.12.2026. Diagram i opisy autorskie. Niezależna recenzja oraz próbny import Moodle pozostają otwarte.
