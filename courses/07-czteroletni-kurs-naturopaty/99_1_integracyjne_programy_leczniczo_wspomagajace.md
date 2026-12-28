@@ -145,6 +145,27 @@ Rozważ trzy modelowe raporty, dotyczące wyłącznie wymyślonych usług organi
 
 Model A: +20 punktów procentowych, model B: +18 punktów. Prosta różnica przyrostów to 2 punkty procentowe. Jest to arytmetyczny opis danych, nie ustalenie przyczynowości ani skuteczności metody. W fikcyjnym modelu 40 zaproszonych osób 25 wypełniło ankietę (62,5%), 15 nie odpowiedziało (37,5%). Nie dopisujemy odpowiedzi brakujących osób. Uczestnik przygotowuje neutralną informację, wskazując źródło, ograniczenie, alternatywne wyjaśnienie i pytanie do właściwego zespołu. Nie modyfikuje leczenia i nie proponuje dodatkowych produktów. H5P pozostaje powiązany.
 
+## 10. Pracownia siódma: wynik badania a cel ważny dla osoby
+
+FDA [10] odróżnia punkty końcowe mierzące bezpośrednio korzyść kliniczną od zastępczych punktów końcowych. Te ostatnie mają przewidywać interesujący wynik na podstawie odpowiednich dowodów, a nie są same w sobie równoważne poprawie samopoczucia, funkcjonowania lub przeżycia. Cochrane w rozdz. 3 podręcznika [11] zaleca wybór punktów zainteresowania odpowiednio do decyzji, z uwzględnieniem wyników istotnych dla pacjentów. Nie należy wybierać wyniku do prezentacji dopiero dlatego, że okazał się korzystny. Są to zasady oceny dowodów, nie potwierdzenie skuteczności konkretnej praktyki komplementarnej.
+
+W fikcyjnych materiałach rozróżniamy cel osoby, miarę używaną w badaniu, rzeczywiste ustalenia oraz dane o obciążeniu i niepewności. Nawet przy wyniku istotnym dla pacjentów należy sprawdzić, czy porównywana populacja, czas i metoda odpowiadają pytaniu. Nie obiecujemy wyniku indywidualnego.
+
+### Stacja G1. Miarą czego jest wynik?
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| IP13 | Raport opisuje zmianę anonimowego wskaźnika laboratoryjnego, reklamuje ją jako poprawę funkcjonowania. | Sprawdzić podstawę powiązania wskaźnika z takim wynikiem; nie utożsamiać miar. |
+| IP14 | Osoba chce zachować samodzielność, badanie mierzy wyłącznie wskaźnik pośredni. | Rozpoznać brak bezpośredniej odpowiedzi na jej pytanie. |
+| IP15 | Spośród kilku punktów końcowych wybrano tylko najkorzystniejszy po odczycie wyników. | Sprawdzić wcześniej ustalony plan i wszystkie istotne rezultaty. |
+| IP16 | Raport podaje korzystny wynik, bez danych o obciążeniu i szkodach. | Oznaczyć ograniczenie oceny bilansu. |
+| IP17 | Różnica w skali nie ma opisanego znaczenia dla codziennego funkcjonowania. | Rozdzielić różnicę liczbową od znaczenia klinicznego i preferencji osoby. |
+| IP18 | Wynik uzyskano w innej populacji, ale uznano za gwarancję indywidualną. | Sprawdzić zgodność populacji; nie obiecywać efektu. |
+
+### Stacja G2. Porównanie dwóch zakresów
+
+W neutralnym modelu organizacyjnym 12/20 osób potwierdziło wykonanie celu, a 18/20 wypełniło ankietę. Są to odpowiednio 60% i 90%, opisujące odrębne wyniki. Nie wolno przedstawiać 90% jako odsetka osiągnięcia celu. Uczestnik zapisuje miarę, mianownik, okres oraz ograniczenie. Ocena (8 pkt): po dwa punkty za te cztery pola. Nie wykonujemy badań ani nie wprowadzamy metod lub produktów. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Global traditional medicine strategy 2025–2034. 2025. [WHO](https://www.who.int/publications/i/item/9789240113176).
@@ -158,5 +179,8 @@ Model A: +20 punktów procentowych, model B: +18 punktów. Prosta różnica przy
 
 8. NCCIH. [How To Make Sense of a Scientific Journal Article – Types of Research](https://www.nccih.nih.gov/health/know-science/how-to-make-sense-of-a-scientific-journal-article/methods/types-of-research), EN, odczyt 28.12.2026.
 9. NCCIH. [Checklist for Understanding Health News Stories](https://www.nccih.nih.gov/health/know-science/facts-health-news-stories/checklist-for-understanding-health-news-stories), EN, odczyt 28.12.2026. Odsyłacze do materiałów edukacyjnych instytucji; bez reprodukcji ich treści lub grafiki.
+
+10. FDA. [Surrogate Endpoint Resources for Drug and Biologic Development](https://www.fda.gov/drugs/development-resources/surrogate-endpoint-resources-drug-and-biologic-development), EN, odczyt 28.12.2026.
+11. Cochrane. [Handbook, chapter 3 – criteria and outcomes](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-03), rozdz. 3.2, EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Źródła sprawdzone 23 i 28.12.2026. Przykłady, dane i diagram autorskie; niezależna recenzja kliniczna, walidacja diagramu i próba importu Moodle pozostają do wykonania.
