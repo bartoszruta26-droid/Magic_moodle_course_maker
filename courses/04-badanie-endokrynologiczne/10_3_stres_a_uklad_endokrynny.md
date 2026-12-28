@@ -126,6 +126,31 @@ Wspólna wytyczna European Society of Endocrinology i Endocrine Society z 2024 r
 
 **Obliczenie i wniosek.** W 18 syntetycznych rekordach 14 opisuje czas ekspozycji, 11 drogę podania, 9 oba pola. Oba: 50%; co najmniej jedno: 16/18 ≈ 88,9%. Dwa nie posiadają żadnego z tych pól. To audyt kompletności, nie szacowanie ryzyka niedoczynności ani podstawy zmiany leczenia. Po dwa punkty za kartę i cztery za obliczenie wraz ze wskazaniem granicy wniosku. Dotychczasowy H5P pozostaje powiązany.
 
+## 10. Pracownia G. Własna relacja osoby a wynik laboratoryjny
+
+Dwa pytania wymagają odrębnych odpowiedzi: co osoba odczuwa i jak funkcjonuje oraz co pokazują pomiary fizjologiczne. Słownik FDA dotyczący rozwoju terapii zorientowanego na pacjenta wyodrębnia wynik zgłaszany bezpośrednio przez pacjenta (PRO) od oceny interpretowanej przez inną osobę [11]. Termin ma określone zastosowanie w badaniach. W praktycznym ćwiczeniu służy wyłącznie zrozumieniu źródła informacji; dowolna notatka w dzienniku nie staje się automatycznie zwalidowanym narzędziem pomiarowym. Standard ADA 2027 w rozdziale 5 rozróżnia trudności emocjonalne związane z cukrzycą, objawy depresyjne oraz lęk i wskazuje potrzebę profesjonalnej oceny przy dodatnich wynikach przesiewowych [2]. Nie utożsamiamy wyniku kwestionariusza z diagnozą ani interpretacją osi HPA.
+
+### Stacja G1. Oddzielenie źródeł informacji
+
+W każdej karcie zapisz cztery oddzielne pola: słowa osoby, obserwacja lub pomiar, wpływ na funkcję, następne pytanie do odpowiedniego specjalisty. Nie poprawiaj wypowiedzi osoby tak, aby pasowała do hipotezy o stresie.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SE19 | Osoba mówi, że mierzenie glikemii zajmuje jej myśli cały dzień; wynik laboratoryjny jest stabilny. | Nie bagatelizować obciążenia. Oddzielić stabilność wskaźnika od doświadczenia osoby i możliwości wsparcia. |
+| SE20 | Opiekun twierdzi, że osoba nie odczuwa zmęczenia, choć sama osoba zgłasza inaczej. | Zachować oba źródła; wypowiedź opiekuna nie zastępuje relacji osoby. |
+| SE21 | W raporcie dodatni wynik przesiewowy nazwano rozpoznaniem depresji. | Zmienić opis na wynik wymagający fachowej oceny, bez przyklejania etykiety. |
+| SE22 | Osoba obawia się niskiej glikemii i nie chce wychodzić sama. | Zapytać o wpływ na życie oraz wskazać możliwość omówienia obaw z zespołem diabetologicznym, bez zmiany leczenia. |
+| SE23 | Wynik kortyzolu i odpowiedź ankietowa zmieniają się w przeciwnych kierunkach. | Nie uzgadniać ich sztucznie; mierzą różne aspekty, w różnych skalach i czasie. |
+| SE24 | Jedno pytanie w nieformalnym dzienniku nazwano zwalidowaną skalą. | Opisać je jako relację własną; weryfikacja narzędzia wymaga źródła, wersji, języka i zasad punktacji. |
+
+### Stacja G2. Komunikacja i audyt porównywalności
+
+W fikcyjnych rekordach A i B osoba opisuje ograniczenia funkcjonalne w skali wyłącznie ćwiczeniowej od 0 do 10. W A podano 7, w B 4; obie wartości dotyczą innego okresu: całego poprzedniego tygodnia i jednego dnia. Różnica arytmetyczna wynosi 3 punkty, lecz nie wolno jej nazywać trzy­punktową poprawą stanu zdrowia. Zmieniło się okno odniesienia. Gdy raport C zawiera wartość 4/10, ale bez opisu kierunku skali, nie wiadomo nawet, czy większa liczba oznacza większe trudności. Przed zestawieniem danych należy sprawdzić, czy porównywane są ta sama domena, ten sam sposób zadawania pytania, identyczny zakres czasu i kierunek skali.
+
+Wzorcowy przekaz w modelu SE19: „Osoba zgłasza duże obciążenie codziennymi obowiązkami dotyczącymi cukrzycy. Raport laboratoryjny nie pokazuje istotnej zmiany według przekazanego opisu. Nie ustalono związku przyczynowego; potrzebna jest rozmowa o trudnościach i możliwościach wsparcia”. W rzeczywistym przypadku ciężkiego nagłego pogorszenia albo bezpośredniego zagrożenia życia nie czekamy na uzupełnienie danych, lecz organizujemy pilną pomoc.
+
+**Ocena:** sześć kart po dwa punkty, cztery punkty za wskazanie obu źródeł informacji, różnicy okien oraz ograniczenia wniosku. Zajęcia wykorzystują wyłącznie fikcyjne materiały; nie przeprowadzamy rzeczywistego przesiewu, nie odtwarzamy zastrzeżonych kwestionariuszy i nie oceniamy zdrowia uczestników. Powiązany H5P z pracowni D nadal służy do powtórki rozróżnienia kontekstów.
+
 ## Bibliografia
 
 1. Endotext. Stress: Endocrine Physiology and Pathophysiology. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/sites/books/NBK278995/).
@@ -141,5 +166,7 @@ Wspólna wytyczna European Society of Endocrinology i Endocrine Society z 2024 r
 9. [Towards a consensus definition of allostatic load: a multi-cohort, multi-system, multi-biomarker individual participant data (IPD) meta-analysis](https://pubmed.ncbi.nlm.nih.gov/37100008/). 2023, EN; odsyłacz do publikacji, odczyt 28.12.2026.
 
 10. ESE/Endocrine Society. [Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-Induced Adrenal Insufficiency](https://www.endocrine.org/journals/jcem/glucocorticoid-induced-adrenal-insufficiency), 2024, EN, streszczenie wytycznych; odczyt 28.12.2026.
+
+11. FDA. [Patient-Focused Drug Development Glossary](https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary). EN; hasło Patient-reported outcome; odczyt 28.12.2026. Publiczny odsyłacz, bez reprodukcji dokumentu ani skal.
 
 Dostęp: 24–28.12.2026. Wymagane niezależna recenzja kliniczna i sprawdzenie importu do Moodle.
