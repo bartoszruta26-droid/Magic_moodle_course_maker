@@ -60,6 +60,12 @@ AHRQ w narzędziu 13 [9] zwraca uwagę na pierwsze etapy kontaktu z placówką: 
 
 Przyjęcie organizacyjne i rozmowa kliniczna to różne etapy. Informacje o godzinie, pomieszczeniu i roli personelu mogą zmniejszyć niepewność, lecz nie zastępują odpowiedniego wsparcia ani oceny klinicznej. W [stacji J–K](praktyka.md#stacja-j-fikcyjna-mapa-dojścia) audytujemy wyłącznie wymyśloną mapę i opis organizacyjny. Nie odwiedzamy placówek ani nie zbieramy danych.
 
+## 8. Kontakt przed wywiadem i status odpowiedzi
+
+AHRQ w narzędziu 7 [10] trzeciego wydania zestawu dotyczącego dostępności komunikacji omawia funkcjonowanie kontaktu telefonicznego i bezpiecznej korespondencji elektronicznej. Przygotowanie wywiadu zaczyna się często jeszcze przed przybyciem osoby do placówki. Wówczas trudność może dotyczyć odnalezienia właściwego kontaktu, przejścia przez automatyczne menu lub uzyskania zrozumiałej informacji o kolejnych krokach. Nie oznacza to automatycznie braku motywacji ani rezygnacji z opieki.
+
+W materiałach organizacyjnych odróżniamy wiadomość wysłaną od dostarczonej, dostarczoną od odczytanej, a odczytaną od odpowiedzi. Każdy etap ma inny dowód. Potwierdzenie automatyczne nie jest potwierdzeniem konsultacji. W ćwiczeniu nie wykonujemy prawdziwych telefonów ani nie korzystamy z poczty placówek. Nie przesyłamy dokumentacji ani nie tworzymy zastępczych kanałów dla informacji klinicznych. Model dotyczy rozpoznania luk, nie ustalania rzeczywistych czasów odpowiedzi czy procedur medycznych. W rzeczywistym nagłym zagrożeniu życia nie należy oczekiwać odpowiedzi z systemu asynchronicznego; konieczne jest natychmiastowe uzyskanie właściwej pomocy. [Stacje L–M](praktyka.md#stacja-l-mapa-kontaktu) uczą analizy procesu na fikcyjnym schemacie.
+
 ## Źródła
 
 1. [Ustawa o prawach pacjenta i RPP, Dz.U. 2024 poz. 581, art. 9 i 20–22](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, tekst jednolity z koniecznością sprawdzenia późniejszych zmian.
@@ -75,5 +81,7 @@ Przyjęcie organizacyjne i rozmowa kliniczna to różne etapy. Informacje o godz
 8. AHRQ. [Assess, Select, and Create Easy-to-Understand Materials, Tool 11](https://www.ahrq.gov/health-literacy/improve/precautions/tool11.html), [Written Communication](https://www.ahrq.gov/health-literacy/improve/precautions/guide/written.html), wyd. 3, EN; odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 9. AHRQ. [Welcome Patients, Tool 13](https://www.ahrq.gov/health-literacy/improve/precautions/tool13.html), EN, wyd. 3, 2024; odsyłacz do źródła, bez reprodukcji dokumentu.
+
+10. AHRQ. [Be Easy To Reach, Tool 7](https://www.ahrq.gov/health-literacy/improve/precautions/tool7.html), EN, wyd. 3, 2024; odczyt 28.12.2026. Odsyłacz do oficjalnej metodyki, bez reprodukcji dokumentu; kontekst instytucji amerykańskich.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.

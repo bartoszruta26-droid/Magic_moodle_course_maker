@@ -10,3 +10,5 @@
 - [AHRQ Tool 11](https://www.ahrq.gov/health-literacy/improve/precautions/tool11.html) i [Written Communication](https://www.ahrq.gov/health-literacy/improve/precautions/guide/written.html), EN, odczyt 28.12.2026, stacje H–I, odsyłacze bez reprodukcji.
 
 - [AHRQ Tool 13](https://www.ahrq.gov/health-literacy/improve/precautions/tool13.html), EN, wyd. 3, stacje J–K: organizacja pierwszego kontaktu i oznakowanie; odczyt 28.12.2026, odsyłacz bez reprodukcji.
+
+- [AHRQ Tool 7](https://www.ahrq.gov/health-literacy/improve/precautions/tool7.html), EN, wyd. 3, stacje L–M: kanały kontaktu, rozróżnienie potwierdzenia technicznego i odpowiedzi. Odczyt 28.12.2026, odsyłacz bez reprodukcji.

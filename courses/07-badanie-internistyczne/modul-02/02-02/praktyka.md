@@ -82,3 +82,18 @@ Na schemacie umownym wejście prowadzi do punktu A, a następnie do rozwidlenia 
 ## Stacja K. Weryfikacja poprawności mapy
 
 Na 12 fikcyjnych odcinkach drogi osiem ma czytelny opis, dziewięć jednoznaczny symbol, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadne: 1/12. To audyt elementów mapy, nie miara dostępności całej placówki. Uczestnik poprawia dwa przykłady, uzasadniając wybór, i oznacza informacje wymagające potwierdzenia. H5P pozostaje powiązany.
+
+## Stacja L. Mapa kontaktu
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PW31 | Menu telefonu kończy się bez możliwości rozmowy z człowiekiem. | Wskazać lukę w dostępie, zaproponować przejrzystą alternatywę w projekcie. |
+| PW32 | Fikcyjna wiadomość otrzymała automatyczne potwierdzenie. | Oznaczyć jedynie potwierdzenie odbioru technicznego. |
+| PW33 | Dwa komunikaty podają odmienne godziny kontaktu. | Rozpoznać konflikt wersji, przekazać do uzgodnienia właściwemu zespołowi. |
+| PW34 | Brak odpowiedzi uznano za rezygnację osoby. | Zachować status nieustalony; nie przypisywać intencji. |
+| PW35 | Symulowany formularz sugeruje publiczny kanał dla poufnych danych. | Oznaczyć ryzyko, zachować prywatność; nie przesyłać danych. |
+| PW36 | Model wskazuje sytuację nagłego zagrożenia życia i oczekiwanie na e-mail. | W realnym zagrożeniu natychmiast uzyskać pomoc 112/999. |
+
+## Stacja M. Mianowniki procesu
+
+W 24 fikcyjnych rekordach 20 zawiera potwierdzenie techniczne, 12 odpowiedź człowieka, a 11 oba pola. Oba: 11/24 ≈ 45,8%; tylko potwierdzenie: 9; tylko odpowiedź: 1; żadne: 3. Wśród 20 potwierdzeń technicznych 11 ma odpowiedź (55%). Nie przekładaj 55% na wszystkie rekordy. Oba wskaźniki opisują zapis procesu, nie bezpieczeństwo lub wyniki leczenia. Zaproponuj neutralne objaśnienie statusu bez nieuprawnionej obietnicy terminu. H5P pozostaje powiązany.
