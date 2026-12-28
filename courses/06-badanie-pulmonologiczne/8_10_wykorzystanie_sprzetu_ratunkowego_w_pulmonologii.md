@@ -94,6 +94,23 @@ W publikacji WHO *Technical specifications for health facility based medical oxy
 
 W 14 modelowych kontrolach 10 identyfikuje element, dziewięć zawiera status, sześć oba. Oba: 42,9%; co najmniej jedno: 13/14 ≈ 92,9%. Jedna karta nie zawiera żadnego. To audyt dokumentacji, nie potwierdzenie sprawności technicznej. [H5P: cztery pola gotowości](h5p/08_10_cztery_pola_gotowosci.h5p) — hotspoty, cztery obrazy, autorski GIF 3,2 s i trzy zadania z wyjaśnieniami. Zoptymalizowane bezstratnie PNG. Alternatywa: tabela. Pakiet content-only, render i Moodle otwarte.
 
+## 8b. Pracownia H. Odczyt pulsoksymetru i ograniczenia wiarygodności
+
+FDA wskazuje, że pulsoksymetr szacuje stopień wysycenia hemoglobiny tlenem i nie powinien być jedyną podstawą oceny stanu zdrowia. Na dokładność mogą wpływać między innymi ukrwienie obwodowe, pigmentacja skóry, temperatura i warunki pomiaru [7]. W 2025 r. FDA opublikowała projekt zaktualizowanych zaleceń dotyczących walidacji urządzeń w zróżnicowanych odcieniach skóry; projekt nie jest równoznaczny z ostatecznym wymogiem regulacyjnym [8]. Nie można z tych obserwacji wyprowadzić uniwersalnej poprawki liczbowej dla konkretnej osoby ani zastąpić badania klinicznego. Odczyt SpO₂ nie jest informacją o PaCO₂.
+
+W pracowni rozdzielamy model i przeznaczenie urządzenia, znane ograniczenia metody, czas odczytu oraz stan opisywany przez właściwe źródło. Nie zakładamy czujników, nie wykonujemy pomiarów, nie oceniamy koloru skóry uczestników i nie modyfikujemy ustawień sprzętu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SR13 | W opisie odczytu nie ustalono klasy urządzenia. | Zachować nieznane przeznaczenie, nie utożsamiać urządzenia konsumenckiego ze specjalistycznym. |
+| SR14 | Wynik skorygowano stałą wartością na podstawie koloru skóry. | Nie stosować niesprawdzonej poprawki; uwzględnić niepewność i właściwą ocenę. |
+| SR15 | Modelowy odczyt pochodzi z chwili innej niż obserwowane pogorszenie. | Rozdzielić oba momenty. |
+| SR16 | Wynik potraktowano jako pomiar wentylacji. | Rozróżnić utlenowanie i wentylację. |
+| SR17 | Projekt wytycznych FDA przedstawiono jako obowiązujący polski przepis. | Wskazać rzeczywisty charakter i zakres dokumentu. |
+| SR18 | Przy ciężkim nagłym pogorszeniu polecono oczekiwać na kolejny wynik. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999, nie czekać na odczyt. |
+
+**Rachunek modelowy:** dwa odczyty syntetyczne oznaczono jako 95% i 92%. Różnica arytmetyczna wynosi 3 punkty procentowe. Bez wiedzy o czasie, stanie i porównywalności metody nie określa zmiany klinicznej ani decyzji o tlenoterapii. Oceniamy wyłącznie poprawne odróżnienie wielkości i granic wniosku. Dotychczasowy H5P pozostaje powiązany.
+
 ## 9. Piśmiennictwo
 
 1. European Resuscitation Council. Guidelines 2025, w tym Adult Advanced Life Support i First Aid. https://www.erc.edu/science-research/guidelines/guidelines-2025
@@ -103,5 +120,8 @@ W 14 modelowych kontrolach 10 identyfikuje element, dziewięć zawiera status, s
 5. Rochwerg B i wsp. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50:1602426. https://www.thoracic.org/statements/resources/cc/niv-guidelines.pdf
 
 6. WHO. [Technical specifications for health facility based medical oxygen systems](https://www.who.int/publications/i/item/9789240101616), 31.12.2024, EN, odsyłacz do źródła; odczyt 28.12.2026.
+
+7. FDA. [Pulse Oximeters](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters) oraz [Pulse Oximeter Basics](https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics), EN, odczyt 28.12.2026.
+8. FDA. [Proposes Updated Recommendations to Help Improve Performance of Pulse Oximeters Across Skin Tones](https://www.fda.gov/news-events/press-announcements/fda-proposes-updated-recommendations-help-improve-performance-pulse-oximeters-across-skin-tones), 06.01.2025, EN, komunikat o projekcie wytycznych; odsyłacze bez reprodukcji dokumentów.
 
 Dostęp do źródeł: 24 i 28.12.2026. Nie przeprowadzono rzeczywistych ćwiczeń z urządzeniami ani walidacji klinicznej.
