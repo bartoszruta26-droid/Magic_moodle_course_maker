@@ -141,3 +141,81 @@ Prawda nie zależy od przewagi w dyskusji. Kontekst nie jest jednak przeszkodą 
 ---
 
 **Przejdź do podsumowania →** użyj istniejącego przycisku lekcji. Dodatkowe ćwiczenia możesz wykonać później.
+
+
+## 8. 🧩 Pracownia filozoficzna: typ znaku, konkretne wystąpienie i jego jakość
+
+To dobrowolne rozwinięcie po wyjściu z ograniczonej czasowo lekcji. Nie zmienia pytania kierującego do tej strony ani warunków zaliczenia Moodle. Rozwija odrębne pytanie: jak wskazać przedmiot zdania o samym znaku, zanim zechcemy ocenić jego prawdziwość? Wykorzystujemy wyłącznie wymyślone napisy i własne grafiki. Wszystkie karty stanowią fikcyjne materiały edukacyjne, a nie dokumenty ludzi, dane osobowe, instrukcje kliniczne czy wypowiedzi o czyjejś wierze.
+
+### 8.1. 📖 Trzy pojęcia u Charlesa S. Peirce'a
+
+W artykule *Prolegomena to an Apology for Pragmaticism* z 1906 roku (The Monist, 16/4, [DOI](https://doi.org/10.5840/monist190616436)) Peirce rozróżnia trzy postaci znaku (CP 4.537). Po pierwsze typ (*type*) jest ogólną formą, która może wystąpić wielokrotnie, jak określony wyraz językowy. Po drugie konkretne wystąpienie (*token*) jest jednostkową rzeczą lub zdarzeniem mającym określone miejsce lub chwilę; pojedynczy druk wyrazu na konkretnej kartce jest takim przykładem. Po trzecie jakość znaku (*tone*) wskazuje na aspekt jakościowy, niezależnie od traktowania go jako tego jednego fizycznego przedmiotu lub powtarzalnej formy. Peirce wiąże znak-typ z jego ucieleśnieniem w wystąpieniach.
+
+W [dostępnej transkrypcji tekstu](https://www.jfsowa.com/exgraphs/peirceoneg/prolegomena.htm) można odczytać właśnie fragment o rodzaju bycia samego znaku. Nie jest to podział ze względu na relację znaku do przedmiotu, który Peirce rozważa osobno, ani klasyfikacja godności osób. Nie utożsamiamy jego ogólnej formy z kolekcją aktualnie wydrukowanych kartek. Współczesne analizy filozoficzne różnią się w wyjaśnianiu ontologii typów i ich relacji do wystąpień; nie rozstrzygamy całej tej dyskusji. W naszej pracowni jawnie ustalamy, jakie dokładnie cechy napisu określa umowny typ.
+
+Powiedzmy, że jeden papierowy znak LUM zapisano niebieskimi literami, drugi LUM czarnymi, a trzeci RAM niebieskimi. Jeśli w zadaniu typ określa wyłącznie sekwencja liter, pierwsze dwa napisy ucieleśniają ten sam typ LUM. Każdy jest jednak odrębnym wystąpieniem. Jakość niebieskości w tym modelu jest odrębną cechą możliwą do zaobserwowania w niejednym wystąpieniu. Gdyby projektant ustalił typ formatu przez równoczesne wskazanie liter i koloru, niebieskie i czarne LUM byłyby dwoma typami formatu. Nie jest to zmiana rzeczywistej kartki, tylko jawna zmiana kryterium grupowania.
+
+| Pole | Pytanie | Przykład |
+|---|---|---|
+| T — typ | Jaka powtarzalna forma została ustalona? | ciąg liter LUM |
+| E — wystąpienie | Na której konkretnej planszy zapisano znak? | LUM na karcie A |
+| J — jakość | Jaki aspekt jakościowy jest znaczący? | niebieskość obwódki |
+| G — granica | Czego nie wynika z tej własności? | uszkodzenie A nie rozstrzyga o wszystkich wydrukach LUM |
+
+To autorskie pola służące lekturze Peirce'a. Nie twierdzimy, że każda cecha fizyczna znaku automatycznie jest znakiem w pełnym semiotycznym sensie; dla przykładu zaznaczyliśmy aspekt, któremu fikcyjna instrukcja nadaje znaczenie. Nie jest to także część doktryny religijnej. Katechizm omawia prawdę i prawdomówność w innym, moralnym kontekście; nie przesądza niniejszego stanowiska ontologicznego.
+
+```mermaid
+flowchart TD
+ T["📖 T: typ znaku"] --> E1["🗂️ E: wystąpienie A"]
+ T --> E2["🗂️ E: wystąpienie B"]
+ E1 --> J["🎨 J: znacząca jakość"]
+ E2 --> G["📝 G: zakres twierdzenia"]
+ J --> G
+```
+
+**Tekstowy odpowiednik:** jedna ogólna forma może być ucieleśniona w różnych wystąpieniach; osobno opisujemy ich znaczące jakości i zakres twierdzenia. Nie wynika z tego, że wszystkie wystąpienia mają te same cechy.
+
+![Mapa typu, wystąpienia, jakości oraz granicy wnioskowania](../../h5p-01/mapa_typ_wystapienie_jakosc.svg)
+
+### 8.2. 🧪 Rozwiązany przykład W — trzy karty
+
+Wydanie A zawiera trzy wycięte kartki: A1 napis LUM z niebieską obwódką, A2 napis LUM z czarną obwódką i A3 napis RAM z niebieską obwódką. Instrukcja mówi, że sekwencja liter wyznacza typ napisu; obwódka stanowi informację o formacie. Karta A2 została w hipotetycznym opisie oznaczona jako nieczytelna w prawym dolnym rogu.
+
+Rozpoznajemy dwa typy napisów, trzy konkretne wystąpienia i dwie różne jakości obwódki. Zdanie „A2 ma nieczytelny róg” dotyczy jednostkowego wystąpienia. Zdanie „każdy napis typu LUM ma nieczytelny róg” nie wynika z pierwszego: A1 stanowi przeciwny przykład, jeśli jego róg w opisie oznaczono jako czytelny. Gdyby informacja o A1 nie została podana, nie przyjmowalibyśmy ani że potwierdza twierdzenie ogólne, ani że mu przeczy. Jedynie wiedzielibyśmy, jakiej informacji brakuje.
+
+### 8.3. ✍️ Sześć ćwiczeń z kluczem
+
+**A. Zmiana materialnego egzemplarza.** Model zawiera dwie osobne karty ZET w tym samym kolorze. Kartę A zastąpiono nowym wydrukiem A'. Czy zgodnie z regułą sekwencji liter zachowano typ? Czy A i A' są tym samym jednostkowym wystąpieniem? Wypisz dwie cechy, które mogą się zmienić bez zmiany typu.
+
+**B. Zmiana jakości.** W modelu ZET niebieska obwódka oznacza kategorię wystawy P, a czarna kategorię Q. Dwie karty ZET znajdują się w różnych kategoriach. Wykaż dlaczego identyczność typu napisu nie rozstrzyga o identyczności kategorii formatu. Ustal, na czym polega informacja przekazana przez kolor w tym modelu.
+
+**C. Zmiana ogólnej formy.** Na jednej kartce położono nową, odrębną etykietę LAM zamiast RAM. Korpus kartki pozostał ten sam. Wskaż przedmiot identyczności kartki, rodzaj zmienionego napisu i wystąpienie etykiety. Nie przypisuj zmiany wszystkich własności jednocześnie.
+
+**D. Test zdania ogólnego.** W opisie cztery karty ZET są czytelne, piąta ma nieczytelny róg. Ustal, które zdanie dotyczy tylko piątej, a które twierdzi, że cały typ jest nieczytelny. Wskaż konkretny kontrprzykład dla drugiego. Wyjaśnij różnicę między jakością wystąpienia i regułą określającą typ.
+
+**E. Zmiana kryterium.** Dwa modele grupują karty LUM w kolorze czarnym i LUM w niebieskim. W pierwszym typ napisu wyznaczają same litery; w drugim typ formatu wyznacza para literowo-kolorystyczna. Narysuj po jednym prostym diagramie dla każdego modelu. Zaznacz, że oba porządkują te same fizyczne karty, ale odpowiadają na inne pytania.
+
+**F. Granica pojęcia.** Fikcyjna instrukcja mówi, że znak z samą obwódką nie stanowi napisu, jeśli nie ma liter, ale obwódka informuje o grupie ekspozycyjnej. Karta A ma litery LUM i niebieską obwódkę, karta B tylko niebieską obwódkę. Czy mają ten sam typ napisu? Czy dzielą znaczącą jakość formatowania? Ułóż dwa precyzyjne zdania, nie nazywając braku napisu innym napisem.
+
+**Klucz:**
+
+- A: typ ZET pozostaje, A' jest innym wystąpieniem. Na przykład jego położenie i odcień obwódki mogą być inne.
+- B: obie ucieleśniają typ ZET, lecz ich znacząca jakość formatowa różni P i Q. To jawna konwencja zadania.
+- C: zachowano kartkę, zmieniono rodzaj napisu RAM na LAM i konkretne etykiety. Nie wolno z samej zmiany etykiety wnioskować o wymianie kartki.
+- D: właściwość piątej dotyczy wystąpienia; pierwsza czytelna karta jest kontrprzykładem twierdzenia o wszystkich. Typ określono przez litery, nie przez stan rogu.
+- E: pierwszy diagram to jeden typ prowadzący do dwóch wystąpień; drugi dwa typy formatu, każdy prowadzący do właściwego wystąpienia. Nie zmienia to fizycznych kart.
+- F: samej obwódki nie klasyfikujemy jako napisu LUM. Karty dzielą niebieskość jako znaczącą jakość formatu.
+
+Rubryka: 1 punkt za rozpoznanie właściwego przedmiotu twierdzenia, 1 za poprawne uzasadnienie granicy, po 2 na zadanie (12 informacyjnych punktów, bez wpływu na ocenę Moodle).
+
+### 8.4. 🎮 Interaktywna mapa i źródła
+
+[H5P — typ, wystąpienie, jakość](../../h5p-01/mapa_typ_wystapienie_jakosc.h5p): cztery pola odkrywania, cztery slajdy, jednorazowa czterofazowa animacja, trzy pytania z feedbackiem. Dostępny odpowiednik tekstowy: tabela i ćwiczenia A–F. Pakiet sprawdzony statycznie, bez importu do Moodle lub potwierdzenia renderu.
+
+- C. S. Peirce, [Prolegomena, 1906](https://www.jstor.org/stable/10.2307/27899680), *The Monist*, tekst źródłowy, EN; publiczna metadana i informacja JSTOR o domenie publicznej, artykułu nie kopiowano.
+- [Transkrypcja rękopisu Peirce'a, MS 292–295](https://fromthepage.com/display/display_page?page_id=14762), FromThePage, EN, rękopis 1906, publiczne cyfrowe źródło edukacyjne; sprawdź różnicę między typem i wystąpieniem.
+- [Stanford Encyclopedia of Philosophy, Types and Tokens](https://plato.stanford.edu/entries/types-tokens/), EN, aktualne opracowanie akademickie; kontekst sporu, nie źródło doktryny religijnej.
+- [C. S. Peirce's Semiotics, pt. 2/3](https://www.youtube.com/watch?v=-b3JQuI-3gU), EN, 2014, publiczne metadane wykładu, autor kanału niepotwierdzony w odczycie; pojęcia typ/wystąpienie jako część szerszej semiotyki.
+- [Type vs Token Distinction, 90 Second Philosophy](https://www.youtube.com/watch?v=i8E4mcfJnzc), EN, 2014, publiczne metadane krótkiego materiału; porównaj jego przykład z naszym kryterium typu.
+
+Linki zweryfikowano 28.12.2026 w wynikach/metadanych, bez odtwarzania i bez kopiowania chronionych nagrań. Publiczny dostęp nie jest licencją na ponowne wykorzystanie. Zamiast niezweryfikowanych linków wielojęzycznych użyto rzeczywiście znalezionych materiałów; grafiki i animacja własne.
