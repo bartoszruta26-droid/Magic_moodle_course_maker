@@ -144,6 +144,29 @@ Uczestnik wybiera spośród neutralnych sformułowań, np. „Co ułatwiłoby Ci
 
 W 20 fikcyjnych kartach 15 określa preferowany format informacji, 12 uzgodniony kontakt, dziewięć oba. Oba: 45%, co najmniej jedno: 18/20 = 90%, żadnego: 2/20. Nie jest to wskaźnik poprawy zdrowia ani skuteczności leczenia. Wybierz dwie karty i sformułuj krótką empatyczną odpowiedź oraz pytanie organizacyjne. Nie ustalamy planu leczenia, nie testujemy ludzi ani nie zbieramy danych; H5P pozostaje powiązany.
 
+## 6d. Pracownia G. Przejście z opieki pediatrycznej do dorosłej
+
+U osoby młodej z zaburzeniem odżywiania i współistniejącym problemem endokrynologicznym zmiana zespołu może dotyczyć kilku poradni naraz. Nie powinna oznaczać utraty dostępu do fachowej pomocy lub konieczności samodzielnego wyjaśniania niespójności zaleceń. Wytyczna NICE NG43 [9] dotyczy organizacji przejścia między usługami dla dzieci i dorosłych. W zaleceniach 1.2.3–1.2.5 akcentuje dopasowanie planowania do rozwoju i potrzeb osoby, przegląd planu oraz wyznaczenie osoby koordynującej. W brytyjskim modelu termin przejścia nie powinien wynikać wyłącznie ze sztywnej granicy wieku. Nie jest to podstawa prawna dla polskiego systemu, nie uprawnia do przedłużania opieki w placówce mimo zasad jej funkcjonowania i nie oznacza odroczenia koniecznej pomocy. W sytuacji faktycznego zagrożenia medycznego należy uzyskać natychmiastową pomoc 112/999.
+
+NICE NG43 (1.2.7–1.2.11) zwraca uwagę na powiązanie różnych usług, udział młodej osoby w uzgadnianiu planu i uwzględnianie jej szerszych potrzeb. W endokrynologii warto odróżnić przekazanie dokumentacji od dostępności ciągłej opieki: osoba może otrzymać dokument, a nadal nie znać właściwego kontaktu. Współpraca z bliskimi zależy od woli osoby, sytuacji prawnej i bezpieczeństwa; ochrona prywatności nie oznacza pozostawienia młodego człowieka bez wsparcia.
+
+### Stacja G1. Modelowy plan kontaktu
+
+Prowadzący przekazuje fikcyjny zestaw kart: planowany termin przejścia, kontakt z odpowiedzialnym zespołem, preferencje dotyczące komunikacji oraz potwierdzenia organizacyjne. Nie ma informacji o zachowaniach żywieniowych, sylwetce ani pomiarach. Uczestnik nie ustala terminu transferu samodzielnie, nie zmienia terapii, tylko identyfikuje niejasności i formułuje pytania do właściwego personelu.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| ZO25 | W modelu ukończenie określonego wieku nazwano końcem potrzeby opieki. | Odróżnić zasady organizacyjne od potrzeb zdrowotnych; wyjaśnić dalsze wsparcie. |
+| ZO26 | Dwie poradnie planują transfer, brak osoby koordynującej. | Wskazać lukę w organizacji i zwrócić się do odpowiedzialnych zespołów. |
+| ZO27 | Osoba młoda poprosiła o informację pisaną prostszym językiem. | Uwzględnić preferencję, nie zastępować jej decyzji. |
+| ZO28 | W modelu zmieniono termin konsultacji, ale nie wiadomo, czy osoba otrzymała wiadomość. | Oddzielić zmianę terminu i potwierdzony odbiór. |
+| ZO29 | W dokumentacji wymieniono potrzebę wsparcia w dojeździe, lecz bez uzgodnień. | Rozpoznać barierę, sprawdzić właściwą rolę i możliwy sposób pomocy. |
+| ZO30 | Osoba deklaruje, że nie chce ujawniać historii choroby grupie. | Zapewnić równoważne zadanie na fikcyjnych danych i zachować prywatność. |
+
+### Stacja G2. Kompletność zapisu przekazania
+
+W 24 modelowych kartach 17 opisuje rolę koordynatora, 15 potwierdzony kanał kontaktu, 11 oba pola. Oba: 11/24 ≈ 45,8%; tylko koordynator: 6; tylko kontakt: 4; brak obu: 3. Wskaźnik nie mierzy jakości terapii ani ciężkości zaburzenia. Uczestnik odróżnia „zaplanowano”, „przekazano”, „odebrano” i „uzgodniono dalszy kontakt” oraz proponuje język wspierający udział osoby. Nie dokonujemy oceny prawnej, klinicznej ani samodzielnej kwalifikacji do leczenia. Wybór formy zadania jest dobrowolny. Dotychczasowy H5P pozostaje powiązany.
+
 ## 7. Bibliografia
 
 1. Endocrine Society. Functional hypothalamic amenorrhea clinical practice guideline. 2017. [Zalecenia](https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea).
@@ -157,5 +180,7 @@ W 20 fikcyjnych kartach 15 określa preferowany format informacji, 12 uzgodniony
 7. NICE. [Eating disorders: quality statement 5, Coordinated care across services, QS175](https://www.nice.org.uk/guidance/QS175/chapter/quality-statement-5-coordinated-care-across-services), EN, odczyt 28.12.2026; brytyjski kontekst organizacyjny. NIMH [6] ponownie odczytano 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 8. NICE. [Shared decision making, NG197, 1.2.5–1.2.6, 1.2.9–1.2.14](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=10), EN; [NICE NG69, 1.1.1–1.1.5](https://www.nice.org.uk/guidance/ng69/resources/eating-disorders-re-cognition-and-treatment-pdf-1837582159813#page=6), EN. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów, w brytyjskim kontekście organizacyjnym.
+
+9. NICE. [Transition from children's to adults' services, NG43](https://www.nice.org.uk/guidance/ng43/resources/transition-from-childrens-to-adults-services-for-young-people-using-health-or-social-care-services-1837451149765#page=8), EN, 1.2.3–1.2.11, brytyjski kontekst organizacyjny; odczyt 28.12.2026. Odsyłacz bez reprodukcji dokumentu ani materiałów ilustracyjnych.
 
 Źródła sprawdzono 24 i 28.12.2026. Przed publikacją wymagana recenzja endokrynologiczna i specjalisty zaburzeń odżywiania oraz próba importu Moodle. Następny temat: 10.6. Psychoterapia i interwencje psychologiczne.
