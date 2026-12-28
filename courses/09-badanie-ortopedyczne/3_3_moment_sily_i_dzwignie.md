@@ -152,6 +152,34 @@ W pierwszych dwóch wierszach porównano równą masę przy różnych odległoś
 
 Ocena obejmuje poprawność jednostek i rachunku, oznaczenie osi oraz jedno zdanie o ograniczeniach zastosowania do narządu ruchu. Nie budujemy urządzeń, nie wyznaczamy obciążeń ani nie prowadzimy prób na osobach. Dotychczasowy H5P i rycina pozostają bez zmian.
 
+## 3.3.7. Pracownia F. Jednostki i niepewność wyniku modelowego
+
+W obliczeniach biomechanicznych nie wystarcza otrzymanie liczby matematycznie zgodnej ze wzorem. Należy wskazać, jaka wielkość została wyznaczona, w jakich jednostkach i przy jakich założeniach. NIST TN 1297 [8] odróżnia niepewność oszacowania od samego błędu pomiaru: wartość może być zbliżona do nieznanej wartości wielkości mimo istotnej niepewności. Liczba wyświetlanych miejsc po przecinku nie jest dowodem dokładności. NIST [9] wskazuje także na konieczność zachowania zasad przeliczania jednostek i zaokrąglania. Jeśli otrzymujemy dane z modelu, a nie z rzeczywistego pomiaru, nie przypisujemy im metryki pomiarowej, której nie ma.
+
+### Stacja F1. Kontrola zapisów bez przyrządów
+
+Wszystkie liczby w poniższej tabeli są umownymi danymi odczytanymi z papierowego arkusza, a nie siłami zmierzonymi na osobie lub sprzęcie. Przeliczenia jednostek nie zmieniają wartości fizycznej. Zapis z większą liczbą cyfr nie poprawia informacji źródłowej.
+
+| Zapis modelowy | Równoważny zapis | Uwagi |
+|---|---|---|
+| 0,25 m | 25 cm | Zmiana jednostki, nie długości. |
+| 0,05 kg | 50 g | Zachować rodzaj wielkości. |
+| 0,80 N·m | 80 N·cm | Nie jest to praca opisana w dżulach. |
+| 1,2 s | 1200 ms | Liczba cyfr po konwersji nie zwiększa precyzji. |
+
+### Stacja F2. Sześć kart wiarygodnego raportu
+
+| Karta | Materiał fikcyjny | Rozwiązanie modelowe |
+|---|---|---|
+| DS25 | W raporcie tę samą odległość w centymetrach uznano za większą od zapisanej w metrach. | Najpierw sprowadzić oba wpisy do tej samej jednostki. |
+| DS26 | Wartość obliczoną podano z sześcioma miejscami po przecinku, bez źródła danych. | Nazwać nieznaną niepewność i nie sugerować dokładności. |
+| DS27 | Dwie wartości w różnych układach odniesienia porównano po samym przeliczeniu jednostek. | Porównanie wymaga zgodności osi i modelu, nie tylko jednostki. |
+| DS28 | Brak wskazania urządzenia uznano za zerową niepewność. | Nie zastępować niewiadomego parametru zerem. |
+| DS29 | Umowny wynik matematyczny z tabeli nazwano pomiarem klinicznym. | Zachować oznaczenie danych syntetycznych. |
+| DS30 | Zmianę zaokrąglenia nazwano poprawą funkcji ciała. | Rozróżnić zapis liczby i rzeczywiste zjawisko. |
+
+Zadanie końcowe: napisz metrykę dwóch fikcyjnych rekordów obejmującą jednostkę, źródło, punkt odniesienia oraz niewiadomą. Oceniaj poprawność i granice rozumowania bez przeprowadzania pomiaru ani projektowania urządzeń. H5P i rycina pozostają bez zmian.
+
 ## Źródła
 
 1. OpenStax. [University Physics Volume 1, 10.6 Torque](https://openstax.org/books/university-physics-volume-1/pages/10-6-torque), EN.
@@ -164,5 +192,8 @@ Ocena obejmuje poprawność jednostek i rachunku, oznaczenie osi oraz jedno zdan
 6. OpenStax. [University Physics Volume 1, 10.8 Work and Power for Rotational Motion](https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji rycin lub ćwiczeń.
 
 7. OpenStax. [University Physics Volume 1, 10.4 Moment of Inertia and Rotational Kinetic Energy](https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji rycin i ćwiczeń.
+
+8. NIST. [TN 1297, 2. Classification of Components of Uncertainty](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-2-classification-components-uncertainty), EN, odczyt 28.12.2026.
+9. NIST. [Unit Conversion](https://www.nist.gov/pml/owm/metric-si/unit-conversion), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026. Źródła jako odsyłacze, rycina i przykłady własne. Cel 2500–3500 słów, niezależna recenzja i renderowanie Moodle otwarte.
