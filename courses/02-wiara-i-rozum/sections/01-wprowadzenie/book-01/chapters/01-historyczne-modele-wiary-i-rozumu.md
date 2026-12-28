@@ -290,6 +290,39 @@ W parach wybierzcie dwa zdania z właściwych miejsc źródeł i sporządźcie p
 
 Zespoły porównują rozwiązania i wskazują jedną zmianę, którą uzasadnia źródło. Dwa punkty za każdą kartę, cztery za właściwy kontekst historyczny i cztery za rozróżnienie poziomów argumentacji; to rubryka warsztatowa, bez zmiany systemu ocen kursu. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
 
+## 18. Pracownia J. Justyn — spotkanie chrześcijaństwa i filozofii
+
+Chronologię otwiera dodatkowy tekst II wieku, wcześniejszy od dzieła Augustyna. Justyn w [Drugiej Apologii, rozdziały 10 i 13][15] rozważa relację pomiędzy mądrością dostępną ludziom a poznaniem Logosu. W jego ujęciu prawdy dostrzeżone przez filozofów pozostają istotne, lecz nie są utożsamiane z pełnią objawienia w Chrystusie. Jednocześnie Justyn krytykuje określone stanowiska swych współczesnych. Nie wynika z jego rozumowania, że wszystkie szkoły filozoficzne głosiły jednolitą doktrynę albo że każdy ich wniosek jest prawdziwy. Zwróć uwagę na apologetyczny charakter wypowiedzi: autor przedstawia racje w kontekście obrony i wyjaśniania wiary, a nie pisze nowożytnego podręcznika historii filozofii.
+
+[Benedykt XVI, audiencja z 21 marca 2007 r.][16], przedstawia tę postać jako przykład wczesnego spotkania myśli chrześcijańskiej z filozofią. Wypowiedź ma charakter późniejszej katechezy. Pomocniczo porównaj [wersję włoską][17] z angielską. Własne tłumaczenie oznacz jako parafrazę; trzy języki lub trzy odsyłacze nie zawsze oznaczają trzy niezależne źródła. W tym zestawie tekst starożytny i katecheza są odrębnymi dokumentami, natomiast dwa przekłady lub wersje językowe katechezy to jeden dokument.
+
+### Stacja J1. Mapa pojęcia Logos
+
+Przygotuj trzy kartoniki. Na pierwszym zapisz pojęcie występujące w tekście Justyna, na drugim opis jego późniejszej interpretacji przez Benedykta XVI, na trzecim własną próbę określenia związku obu wypowiedzi z dzisiejszą refleksją filozoficzną. Wspólne słowo nie musi oznaczać identycznego pojęcia u różnych autorów. Dla każdej karty zapisz autorstwo, czas, gatunek i źródło. Gdy nie potrafisz ustalić znaczenia słowa w oryginale, wyraźnie ogranicz swoje twierdzenie do odczytanego przekładu. Nie przypisuj autorowi tez późniejszego systemu filozoficznego.
+
+| Rodzaj pytania | Czego poszukujemy |
+|---|---|
+| Historyczne | Jak i w jakim celu autor wypowiadał się w określonym kontekście? |
+| Filozoficzne | Jakie przesłanki i wnioski można rzetelnie zrekonstruować? |
+| Teologiczne | Jak autor rozumie relację rozumu, prawdy i objawienia? |
+| Metodyczne | Gdzie kończy się źródłowy opis, a zaczyna nasza interpretacja? |
+
+### Stacja J2. Sześć kart decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| JL1 | Stwierdzenie późniejszej katechezy przedstawiono jako nieoznaczony cytat Justyna. | Odtworzyć rzeczywiste pochodzenie wypowiedzi. |
+| JL2 | Ocenę jednej tezy filozoficznej przeniesiono na wszystkie szkoły antyczne. | Ograniczyć zakres uogólnienia. |
+| JL3 | Pojęcie Logos w dwóch notatkach uznano za identyczne bez kontekstu. | Sprawdzić znaczenie w każdym dziele. |
+| JL4 | Apologię potraktowano jako pomiar empiryczny. | Rozróżnić gatunek, argument i rodzaj potrzebnej racji. |
+| JL5 | Dwa języki katechezy podano jako dwa niezależne świadectwa. | Ustalić relację wersji tego samego dokumentu. |
+| JL6 | Osoba rekonstruuje tezę teologiczną, ale jej nie podziela. | Oceniać wierność i poprawność rozumowania, nie światopogląd. |
+
+### Stacja J3. Korekta trzech akapitów
+
+Wymyślony plakat zawiera trzy zdania o starożytnej filozofii i trzy odniesienia do współczesnej katechezy. Cztery przypisania są sprawdzalne, dwa nie mają podstawy źródłowej. Uczestnik wskazuje braki (2/6 = 33,3% w modelowej próbce) i poprawia tylko nieuzasadnione elementy. Liczba nie dowodzi jakości całej publikacji. Następnie tworzy krótką notatkę z trzema akapitami: tekst źródłowy, późniejsza interpretacja, własna refleksja. W ostatnim akapicie wskazuje najmocniejszy możliwy kontrargument wobec swojej tezy. Dwa punkty za każdą kartę, cztery za chronologię i cztery za uzasadnienie granic twierdzenia. Nie zmieniamy konfiguracji ocen; animowany H5P pozostaje powiązany, a zadania są dostępne także tekstowo.
+
+
 ## Bibliografia
 
 1. Augustyn z Hippony. De doctrina christiana. Lib. II, cap. 40. Przekład angielski [Internet; dostęp 2026-12-23]. https://www.newadvent.org/fathers/12022.htm
@@ -314,6 +347,13 @@ Zespoły porównują rozwiązania i wskazują jedną zmianę, którą uzasadnia 
 [13]: https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 [14]: https://www.vatican.va/content/pius-ix/it/documents/constitutio-dogmatica-dei-filius-24-aprilis-1870.html
 
-Źródła 12–14 odczytano 28.12.2026.
+15. Justyn. [Second Apology][15], rozdz. 10 i 13, EN, przekład udostępniony przez New Advent; odsyłacz bez reprodukcji.
+16. Benedykt XVI. [General Audience: Saint Justin, Philosopher and Martyr][16], 21.03.2007, EN.
+17. Benedykt XVI. [Udienza generale: San Giustino][17], IT, ten sam dokument.
+[15]: https://www.newadvent.org/fathers/0127.htm
+[16]: https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070321.html
+[17]: https://www.vatican.va/content/benedict-xvi/it/audiences/2007/documents/hf_ben-xvi_aud_20070321.html
+
+Źródła 12–17 odczytano 28.12.2026.
 
 **Status:** rozbudowany rozdział planowanej książki, treść ćwiczeń i źródła; bez twierdzenia o imporcie Moodle, renderowaniu diagramu czy ukończeniu całej książki. Recenzja merytoryczna oraz powiązanie z manifestami kursu pozostają do wykonania.
