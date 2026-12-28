@@ -60,6 +60,25 @@ Na stanowisku wykorzystujemy wyłącznie trzy fikcyjne kartoniki: informacja prz
 
 Oceniamy wyłącznie poprawne odróżnienie informacji, udziału i formalnego zapisu. Nie ustalamy prawnej skuteczności zgody konkretnego dziecka. H5P pozostaje powiązany.
 
+## 1.7.5. Pracownia III. Rola przedstawiciela ustawowego, opiekuna faktycznego i zakres czynności
+
+Artykuł 17 ust. 2 ustawy o prawach pacjenta odróżnia uprawnienie przedstawiciela ustawowego od węższego uprawnienia opiekuna faktycznego w odniesieniu do badania, gdy brak przedstawiciela ustawowego [6]. Pojęcie opiekuna faktycznego ma definicję ustawową i nie odnosi się automatycznie do każdej osoby dorosłej towarzyszącej dziecku. Rzecznik Praw Pacjenta w objaśnieniu dotyczącym opiekuna faktycznego [7] podkreśla ograniczony charakter takiej roli. Nie przenosimy uprawnienia dotyczącego badania na wszystkie inne świadczenia. Jeżeli pojawiają się rozbieżności związane ze sprzeciwem małoletniego po ukończeniu 16 lat, art. 17 ust. 3 przewiduje właściwe rozstrzygnięcie sądowe. Szczególne sytuacje i wyjątki ustawowe pozostają w kompetencji uprawnionego personelu i właściwych organów.
+
+### Stacja dokumentacyjna: trzy pola różniące role
+
+W fikcyjnym formularzu rozróżnij osobę towarzyszącą, oznaczenie potwierdzonej roli prawnej i zakres proponowanej czynności. Na podstawie samego pokrewieństwa nie ustalaj uprawnień, a na podstawie podpisu bez kontekstu nie potwierdzaj ważności decyzji. Uczestnik wskazuje nieznane pole oraz właściwą rolę do wyjaśnienia. Przegląd dotyczy tekstu, nie ustalania statusu rzeczywistych rodzin.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ZD13 | W opisie figuruje osoba dorosła odprowadzająca dziecko, bez ustalonej roli prawnej. | Oznaczyć brak; nie przypisywać reprezentacji ustawowej. |
+| ZD14 | W modelu wskazano opiekuna faktycznego, a zgodę na badanie rozciągnięto na inne świadczenia. | Oddzielić zakres ustawowego uprawnienia; przekazać pytanie właściwemu personelowi. |
+| ZD15 | W fikcyjnej karcie zapisano sprzeciw 16-latka mimo decyzji przedstawiciela. | Zachować odrębne wypowiedzi i potrzebę właściwego rozstrzygnięcia. |
+| ZD16 | W formularzu odnotowano decyzję, ale nie opisano czynności. | Rozpoznać, że nie potwierdzono jej zakresu. |
+| ZD17 | Wyciąg z dokumentu traktuje osobę towarzyszącą jako uprawnioną do dowolnych informacji. | Rozdzielić kwestie zgody, ról i poufności. |
+| ZD18 | W modelu wystąpiło bezpośrednie zagrożenie bez kompletnej dokumentacji. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999; nie odraczać jej dla warsztatu. |
+
+W 15 syntetycznych formularzach 12 wskazuje rolę, 10 zakres czynności, osiem oba pola. Oba: 8/15; co najmniej jedno: 14/15; żadnego: 1/15. To audyt kart edukacyjnych, nie ocena legalności świadczeń. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. Nie tworzymy prawdziwych zgód, nie kontaktujemy się z dziećmi, rodzicami ani placówkami. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html), art. 9, 16–18, PL. Przed zastosowaniem sprawdzić aktualne zmiany.
@@ -68,5 +87,8 @@ Oceniamy wyłącznie poprawne odróżnienie informacji, udziału i formalnego za
 
 4. ONZ. [Convention on the Rights of the Child, art. 12](https://www.ohchr.org/sites/default/files/crc.pdf#page=4), EN; norma międzynarodowa.
 5. Rada Europy. [Guide to children’s participation in decisions about their health](https://www.coe.int/en/web/human-rights-and-biomedicine/-/new-council-of-europe-guide-to-children-s-participation-in-decisions-about-their-health-released-1), EN, 2024; poradnik, nie polski przepis. Odczyt obu 28.12.2026.
+
+6. [Tekst ujednolicony ustawy o prawach pacjenta, art. 17 ust. 2–3](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240000581/U/D20240581Lj.pdf#page=9), ISAP Sejm, PL. Przed zastosowaniem sprawdzić aktualny stan prawny.
+7. RPP. [Dziecko u lekarza. Kim jest opiekun faktyczny?](https://www.gov.pl/web/rpp/dziecko-u-lekarza-kim-jest-opiekun-faktyczny), PL, odczyt 28.12.2026, odsyłacz do objaśnienia, nie zastępuje indywidualnej oceny prawnej.
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i pilotaż otwarte.
