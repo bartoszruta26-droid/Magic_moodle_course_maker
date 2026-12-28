@@ -41,11 +41,26 @@ W wieloproblemowym wywiadzie geriatrycznym istotny jest nie tylko spis chorób, 
 
 Warto odróżnić potrzebę wsparcia od wyboru terapii. W przypadku rozbieżnych zaleceń nie wybieramy samodzielnie jednej instrukcji. Oznaczamy wersję i źródło dokumentów, a nieustaloną kwestię przekazujemy uprawnionemu zespołowi. Modelowa karta ma umożliwić rozmowę o wyborach, nie kwalifikowanie do leczenia ani zmianę leków. [Stacja C i D](praktyka.md#stacja-c-obciążenie-opieką-i-priorytety) stosują wyłącznie fikcyjne dane.
 
+## 4. Historia przyjmowania preparatów i rozbieżności dokumentów
+
+W wywiadzie wieloproblemowym lista leków wydanych na recepcie, lista z wcześniejszego wypisu i własna relacja osoby mogą odpowiadać na różne pytania. NICE NG5, §1.3, opisuje rekonsyliację leków jako profesjonalny proces ustalania aktualnej listy, zestawiania jej z dotychczasową dokumentacją oraz wyjaśniania różnic. Obejmuje także preparaty dostępne bez recepty i produkty komplementarne. Nie jest to samodzielny przegląd dawkowania przez osobę bez właściwych kwalifikacji. Przy przejściu między miejscami opieki, na przykład po wypisie, szczególnie istotne jest zachowanie aktualności informacji.
+
+| Pole | Co ustalić w fikcyjnym dokumencie |
+|---|---|
+| Źródło i data | Który dokument lub relacja zawiera informację? |
+| Zakres | Czy zapis obejmuje także preparaty bez recepty i komplementarne? |
+| Rozbieżność | Czy dwa źródła rzeczywiście mówią o tym samym czasie? |
+| Odpowiedzialność | Kto jest uprawniony do wyjaśnienia różnicy? |
+
+W geriatrii ważny jest również sposób uzyskania informacji, np. dostępny format, możliwość własnej wypowiedzi i uzgodniony udział bliskich. Relacja o trudnościach w przyjmowaniu preparatu nie jest automatycznie rozpoznaniem, celowym niestosowaniem zaleceń czy wskazaniem do odstawienia. W stacjach E–F nie stosujemy faktycznych nazw leków ani dawek i nie nawiązujemy kontaktu z rzeczywistymi podmiotami.
+
 ## Źródła
 
 1. AHA. [Management of Acute Coronary Syndrome in the Older Adult Population](https://professional.heart.org/en/science-news/management-of-acute-coronary-syndrome-in-the-older-adult-population), 2022, EN.
 2. NICE. [Transient loss of consciousness in over 16s, QS71, statement 1](https://www.nice.org.uk/guidance/qs71/chapter/quality-statement-1-initial-assessment-recording-the-event-clinical-history-and-physical-examination), EN.
 
 3. NICE. [Multimorbidity: clinical assessment and management NG56, §1.6.3–7, 1.6.17](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations), EN. Wytyczna brytyjska, nie przepis prawa polskiego; odsyłacz bez reprodukcji dokumentu.
+
+4. NICE. [Medicines optimisation: the safe and effective use of medicines, NG5, §1.3](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations), EN, odczyt 28.12.2026. Wytyczna brytyjska, nie przepis prawa polskiego; odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 28.12.2026. Cel 2500–3500 słów, recenzja i Moodle otwarte.

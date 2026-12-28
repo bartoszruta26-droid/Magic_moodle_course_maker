@@ -31,3 +31,18 @@ W 16 modelowych kartach 12 określa czas, 10 źródło, osiem oba pola. Oba: 50%
 ## Stacja D. Trzy terminy, jeden plan
 
 Fikcyjna karta obejmuje trzy wizyty: dojazdy zajmują łącznie 150 minut, oczekiwanie 55, rozmowy 45. Łącznie 250 minut, czyli 4 godziny 10 minut. Wynik nie opisuje kosztów finansowych, zmęczenia ani jakości opieki. Uczestnik proponuje pytanie o ewentualne uzgodnienie terminów z właściwym koordynatorem; nie odwołuje żadnej wizyty. Na końcu zapisuje cel osoby jej własnymi słowami, źródła informacji i następny krok.
+
+## Stacja E. Fikcyjne listy preparatów
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WG13 | Wypis podaje produkt A, relacja osoby dotyczy produktu B, daty są różne. | Zachować źródła i daty; nie rozstrzygać aktualnej terapii. |
+| WG14 | Osoba zgłasza preparat bez recepty, którego nie ma w starej liście. | Odnotować go jako osobne źródło informacji do właściwej weryfikacji. |
+| WG15 | Preparat komplementarny uznano za nieistotny z powodu kategorii. | Uwzględnić zgłoszenie przy przekazie do uprawnionego zespołu. |
+| WG16 | Zgłoszenie trudności nazwano odmową leczenia. | Nie przypisywać decyzji i wyjaśnić znaczenie relacji. |
+| WG17 | Opiekun podaje inny wykaz niż osoba. | Zachować oba źródła i prywatność. |
+| WG18 | W modelu ciężkie nagłe pogorszenie przed uzgodnieniem listy. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc 112/999. |
+
+## Stacja F. Różnice wymagające uzgodnienia
+
+Fikcyjny dokument A zawiera siedem pozycji, dokument B sześć; pięć oznaczeń występuje w obu. Łącznie wykazy zawierają osiem różnych oznaczeń, ale trzy występują w tylko jednym z nich. Nie wiadomo, czy to różne preparaty, zapis nieaktualny czy pomyłka w dokumentacji. Rachunek nie rozstrzyga aktualnej listy. Uczestnik wymienia datę, źródło i właściwą rolę do wyjaśnienia zamiast zalecać zmianę leczenia.

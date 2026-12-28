@@ -5,3 +5,5 @@
 Odsyłacze AHA i NICE w [rozdziale](rozdzial.md), EN, odczyt 28.12.2026; bez reprodukcji dokumentów.
 
 [NICE NG56](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations) — EN, §1.6.3–7 i 1.6.17; do pracy ze stacją C–D o obciążeniu opieką i celach osoby. Odsyłacz bez reprodukcji dokumentu, odczyt 28.12.2026.
+
+[NICE NG5, §1.3](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations) — EN, rekonsyliacja leków, do analizy rozbieżności w fikcyjnych stacjach E–F; odczyt 28.12.2026. Odsyłacz bez reprodukcji.
