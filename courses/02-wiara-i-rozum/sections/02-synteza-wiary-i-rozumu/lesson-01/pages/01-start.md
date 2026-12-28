@@ -176,6 +176,23 @@ Otwórz [tekst łaciński Summa Theologiae I, q. 1, a. 8](https://www.corpusthom
 Prowadzący prosi o korektę jednego zdania po porównaniu źródeł. Ocenia odtworzenie argumentu, oznaczenie wersji źródła i granicę własnego wniosku. Student może przejść do następnej strony także bez H5P, korzystając z tekstowej alternatywy. Nie utożsamiamy poprawnej rekonstrukcji stanowiska autora z obowiązkiem przyjęcia tego stanowiska.
 
 
+## Krok 11. Pracownia logiczna: warunek konieczny i wystarczający
+
+W argumentacji warto odróżniać warunek wystarczający od koniecznego. Gdy obowiązuje implikacja P → Q, spełnienie P wystarcza do wniosku Q, a Q jest warunkiem koniecznym dla P w ramach tego zdania. Nie wynika stąd automatycznie implikacja odwrotna Q → P. Dla neutralnego przykładu: jeżeli figura jest kwadratem, to jest prostokątem; z ustalenia, że figura jest prostokątem, nie można wnioskować, że jest kwadratem. Ten model jest pomocniczym ćwiczeniem logicznym, nie interpretacją konkretnej tezy teologii Tomasza.
+
+[OpenStax, Contemporary Mathematics, §2.7](https://openstax.org/books/contemporary-mathematics/pages/2-7-logical-arguments) przedstawia poprawne formy wnioskowania: potwierdzenie poprzednika (modus ponens), zaprzeczenie następnikowi (modus tollens) oraz łańcuch implikacji. Poprawna forma nie gwarantuje prawdziwości przesłanek. W rozmowie filozoficznej trzeba więc osobno sprawdzić, czy przesłanka jest prawdziwa lub uzasadniona, oraz czy wniosek rzeczywiście z niej wynika. W kontekście *Summa Theologiae* I, q. 1, a. 8 [1, 5] ma to pomóc zobaczyć, dlaczego odrębne ustalenie przesłanki jest ważne, kiedy rozmówcy nie przyjmują tych samych założeń.
+
+| Karta | Modelowy argument | Korekta |
+|---|---|---|
+| J1 | P → Q oraz P, więc Q. | Poprawna forma modus ponens. |
+| J2 | P → Q oraz nie-Q, więc nie-P. | Poprawna forma modus tollens. |
+| J3 | P → Q oraz Q, więc P. | Nie wynika; błąd potwierdzenia następnika. |
+| J4 | P → Q oraz nie-P, więc nie-Q. | Nie wynika; błąd zaprzeczenia poprzednikowi. |
+| J5 | P → Q i Q → R, więc P → R. | Łańcuch implikacji, przy zachowaniu tego samego znaczenia terminów. |
+| J6 | Wniosek ma poprawną formę, ale jedna przesłanka jest niezweryfikowana. | Rozdziel poprawność formy od prawdziwości przesłanek. |
+
+Wybierz kartę J3 albo J4, podaj prosty kontrprzykład geometryczny i wyjaśnij różnicę między obaleniem wadliwego rozumowania a udowodnieniem tezy przeciwnej. Nie zmieniamy przejść lekcji, konfiguracji H5P ani formalnej oceny. Dotychczasowy sprawdzian H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa Theologiae I, q. 1, a. 8. [Tekst źródłowy w przekładzie angielskim](https://www.newadvent.org/summa/1001.htm).
@@ -185,5 +202,7 @@ Prowadzący prosi o korektę jednego zdania po porównaniu źródeł. Ocenia odt
 4. Jan Paweł II. Fides et ratio, nr 75–76. [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html). Odczyt 26.12.2026.
 
 5. Tomasz z Akwinu. [Summa Theologiae I, q. 1, a. 8, Corpus Thomisticum](https://www.corpusthomisticum.org/sth1001.html), LA, dostęp 26.12.2026.
+
+6. OpenStax. [Contemporary Mathematics §2.7, Logical Arguments](https://openstax.org/books/contemporary-mathematics/pages/2-7-logical-arguments), EN; matematyczny materiał pomocniczy, odczyt 28.12.2026, odsyłacz bez reprodukcji.
 
 Zadania, diagram i grafiki H5P autorskie. Źródła sprawdzone 24–26.12.2026. Niezależna recenzja filozoficzno-teologiczna, sprawdzenie renderu i konfiguracja Moodle Lesson pozostają otwarte.
