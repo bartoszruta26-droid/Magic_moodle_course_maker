@@ -142,6 +142,36 @@ Fikcyjna grupa przygotowuje wspólne spotkanie. Zaplanowano tylko materiały dź
 
 W dwunastu modelowych propozycjach dziewięć opisuje barierę, osiem podaje dostępny wariant, sześć zawiera oba elementy. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. Popraw ostatnią kartę, wskazując barierę i konkretny wariant. Taki wskaźnik mierzy kompletność projektu, nie godność ani zgodność prawną. Źródła EN odczytano 28.12.2026; stosujemy odsyłacze bez reprodukcji. Ocena warsztatowa nie zmienia wag kursu.
 
+## 4f. Pracownia I: zasady ogólne i konkretne zastosowanie prawa naturalnego
+
+W [Summa theologiae I–II, q. 94, a. 4](https://www.corpusthomisticum.org/sth2094.html) Tomasz z Akwinu odróżnia zasady wspólne rozumu praktycznego od bardziej szczegółowych wniosków, których zastosowanie wymaga uwzględnienia konkretnej sytuacji. Nie należy rozumieć tego jako twierdzenia, że dowolny cel usprawiedliwia każdy środek. KKK 1957–1959 rozróżnia trwałość podstawowych zasad prawa naturalnego od zróżnicowanego zastosowania w poszczególnych okolicznościach. Zależność prawa stanowionego od uzasadnienia moralnego nie oznacza, że każdy własny osąd staje się obowiązującym przepisem. W zadaniu porównujemy sposób argumentowania tekstu filozoficzno-teologicznego i katechizmu, nie rozstrzygamy kwestii prawnych rzeczywistych osób.
+
+### Stacja I1. Przejście od zasady do uzasadnionej decyzji
+
+Fikcyjna świetlica otrzymuje ograniczoną liczbę zestawów materiałów dla uczestników. Prowadzący chce rozdzielić je w sposób sprawiedliwy. W pierwszej kolejności określa cel i ogólną zasadę, następnie rozpoznaje fakty: liczbę uczestników, potrzeby, dostępne materiały i realne bariery. Proponuje rozwiązanie i podaje rację, a potem rozważa kontrprzykład, w którym początkowa reguła dawałaby niezamierzony skutek. Nie musi ujawniać prywatnych danych uczestników ani opierać przydziału na ich wierze. Nie zakładamy, że pierwsza wymyślona reguła jest jedynym możliwym wnioskiem z zasady.
+
+| Pole | Modelowy zapis | Pytanie kontrolne |
+|---|---|---|
+| Zasada | Szacunek dla każdej osoby i sprawiedliwość | Czy uzasadnienie chroni godność wszystkich? |
+| Fakty | Ograniczony zasób i różne potrzeby | Czy fakty są rzeczywiście ustalone? |
+| Wniosek praktyczny | Jasna, dostępna reguła rozdziału | Czy wynika z zasady oraz faktów, czy tylko z wygody? |
+| Granica | Zmiana okoliczności może wymagać ponownego rozważenia | Czy pominięto ważną potrzebę lub prawo? |
+
+### Stacja I2. Sześć kart z rozwiązaniami
+
+| Karta | Modelowy błąd | Kierunek rozwiązania |
+|---|---|---|
+| LR37 | Ogólną zasadę sprawiedliwości utożsamiono z konkretną kolejnością zgłoszeń. | Wskazać dodatkową rację potrzebną do wyboru reguły. |
+| LR38 | Zmianę warunków uznano za dowód zmienności godności osób. | Rozdzielić zasadę i okoliczności zastosowania. |
+| LR39 | Brak danych o liczbie potrzebujących zastąpiono domysłem. | Ustalić przesłankę faktyczną przed wnioskiem. |
+| LR40 | Własną interpretację tekstu nazwano przepisem krajowym. | Zachować odrębność źródeł i ich statusu. |
+| LR41 | Zmieniono regułę po ujawnieniu bariery, lecz uznano to za odstąpienie od każdej zasady. | Wyjaśnić, jak nowe rozwiązanie może lepiej chronić tę samą zasadę. |
+| LR42 | Rozmówcę o odmiennym uzasadnieniu wykluczono z dyskusji. | Ocenić jego argument, nie jego wartość ani przekonania. |
+
+W modelu dwunastu kart dziesięć wskazuje zasadę, dziewięć podaje istotną przesłankę faktyczną, osiem oba. Oba: 66,7%; co najmniej jedno: 11/12; żadnego: 1/12. Uczestnik poprawia kartę z brakiem, następnie pisze krótką argumentację za konkretnym rozwiązaniem oraz nazywa jedno jego ograniczenie. To audyt kompletności, nie ocena moralności ani legalności. Wariant tekstowy istniejącego [H5P syntezy](../../sections/03-podsumowanie/h5p-01/mapa_syntezy_dobro_wspolne.h5p) opiera się na odróżnianiu przesłanek i wniosków. Źródła LA/EN odczytano 28.12.2026; bez reprodukcji dokumentów. Ocena warsztatowa nie zmienia wag i progów kursu.
+
+**Weryfikacja partnerska:** recenzent wskazuje przesłankę, której wniosek wymaga, lecz której jeszcze nie wykazano. Autor może ją uzasadnić albo ograniczyć wniosek; nie musi zmieniać swojego światopoglądu.
+
 ## 5. Odsyłacze do materiałów kursu
 
 - [Czym jest prawda?](../../sections/01-wprowadzenie/page-01-czym-jest-prawda.md)
