@@ -1,0 +1,12 @@
+flowchart TD
+ A["Informacja do wpisu"] --> B{"Źródło?"}
+ B -->|Wywiad| C["S – kto zgłasza i od kiedy"]
+ B -->|Badanie| D{"Czy wykonano próbę?"}
+ D -->|Tak| E["O – strona, metoda i wynik"]
+ D -->|Nie| F["O – brak oceny i powód"]
+ C --> G["A – zestaw dane i wskaż niepewność"]
+ E --> G
+ F --> G
+ G --> H{"Podejrzenie stanu nagłego?"}
+ H -->|Tak| I["Pilna pomoc i zapis przekazania"]
+ H -->|Nie| J["P – zadanie, osoba i termin"]
