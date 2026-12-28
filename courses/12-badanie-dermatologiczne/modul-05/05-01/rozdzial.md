@@ -36,6 +36,12 @@ flowchart TD
 
 Opis alternatywny: z dokumentu wyodrębnia się lokalizację, źródło i czas. Jeżeli zakres jest niejasny, pozostaje jawna luka. Nie jest to algorytm diagnostyczny.
 
+## 5.1.4. Struktury dodatkowe i miejsca trudne do opisania
+
+Przegląd systematyczny nie powinien sprowadzać wszystkich obszarów do jednej zbiorczej etykiety. [DermNet, Examination of hair and scalp][4] odróżnia obserwacje odnoszące się do włosów od opisu powierzchni skóry głowy. W [Nail terminology][5] rozróżnia się między innymi cechy płytki paznokciowej i zmianę w obrębie wału paznokciowego. W rozdziale 5.1 wykorzystujemy ten podział wyłącznie do wskazywania zakresu opisu; szczegółową ocenę kliniczną struktur dodatkowych omawia się w odrębnych tematach. Ogląd wycinka obszaru nie potwierdza stanu całej okolicy. Na przykład w raporcie podano stan płytki paznokcia palca wskazującego, lecz nie opisano sąsiedniej skóry ani innych palców. Dobrze sformułowana dokumentacja zachowuje tę granicę. Nie próbujemy uzupełniać luk własnym badaniem uczestników ani sprawdzaniem reakcji skóry.
+
+W załączeniu do dokumentacji można podać metrykę identyfikującą okolicę oraz zakres, lecz nie należy kopiować zbędnych danych lub zdjęć. W pracowni stosujemy wyłącznie schematy geometryczne. W przypadku rzeczywistej oceny zakres, prywatność i właściwe kwalifikacje pozostają po stronie kompetentnego zespołu.
+
 ## Źródła
 
 1. DermNet. Examination of the skin, EN, materiał szkoleniowy. [1]
@@ -45,5 +51,10 @@ Opis alternatywny: z dokumentu wyodrębnia się lokalizację, źródło i czas. 
 [1]: https://dermnetnz.org/cme/principles/examination-of-the-skin
 [2]: https://www.gmc-uk.org/professional-standards/the-professional-standards/intimate-examinations-and-chaperones/intimate-examinations-and-chaperones
 [3]: https://dermnetnz.org/topics/terminology
+
+4. DermNet. [Examination of hair and scalp][4], EN, materiał szkoleniowy.
+5. DermNet. [Nail terminology][5], EN, przegląd 2023.
+[4]: https://dermnetnz.org/cme/principles/examination-of-hair-and-scalp
+[5]: https://dermnetnz.org/topics/nail-terminology
 
 Odczyt 28.12.2026. Odsyłacze do wydawców, bez kopiowania grafik i dokumentów.

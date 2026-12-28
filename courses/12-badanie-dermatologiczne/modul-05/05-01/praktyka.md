@@ -22,3 +22,21 @@ Na fikcyjnej karcie zaznacz sześć pól: głowa i szyja, tułów przedni, tuł�
 Dla ośmiu fikcyjnych pól 5 zawiera wynik, 2 mają status „nie oceniono”, a 1 brak danych. Udokumentowany zakres (wynik lub jawny brak oceny) = 7/8 = 87,5%. Pola z wynikiem = 5/8 = 62,5%. Wskaźniki odnoszą się wyłącznie do dokumentacji, nie do jakości badania ani stanu zdrowia. Różnica 25 punktów procentowych odpowiada dwóm polom jawnie nieocenionym.
 
 Po dwa punkty za każdą kartę, trzy za rachunki i jeden za nazwanie ograniczenia. Błędem krytycznym jest uznanie braku danych za prawidłowy wynik lub nakłanianie do ujawnienia intymnych informacji. Zasady oceny dotyczą jedynie ćwiczenia, nie ocen kursu.
+
+
+## Stacja D. Szczegółowość i kompletność nie są tym samym
+
+Na planszy fikcyjnej umieść pola oznaczające włosy, powierzchnię skóry głowy, szyję, płytkę modelowego paznokcia i otaczający ją obszar. Do każdego przyporządkuj kartę opisu albo status „brak danych”. Nie wykonujemy badania włosów, skóry ani paznokci.
+
+| Karta | Modelowy zapis | Właściwe rozwiązanie |
+|---|---|---|
+| P7 | Opis włosów wykorzystano jako wynik dotyczący całej skóry głowy. | Zachować odrębny zakres obydwu struktur. |
+| P8 | Zapis płytki paznokciowej zamieniono na zapis wału paznokciowego. | Rozdzielić lokalizacje, nie zgadywać cech. |
+| P9 | Modelowy raport jednego palca nazwano oceną wszystkich palców. | Zawęzić wniosek do udokumentowanego obszaru. |
+| P10 | Dwa opisy dotyczą różnych okresów i tego samego miejsca. | Zachować daty, nie interpretować automatycznie rozbieżności jako błędu. |
+| P11 | Brak opisu jednej struktury uznano za ujemny wynik całego badania. | Oznaczyć brak zakresu. |
+| P12 | Do ćwiczenia ktoś proponuje zdjęcie faktycznej osoby. | Zastąpić je schematem, nie naruszać prywatności. |
+
+## Stacja E. Rachunek zakresu
+
+W 12 modelowych rekordach 9 określa strukturę, 8 datę, a 7 oba pola. Oba: 7/12 ≈ 58,3%, co najmniej jedno: 10/12 ≈ 83,3%. Dwa wpisy nie mają żadnego z tych pól. To audyt metryki, a nie ocena kliniczna stanu skóry. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. H5P pozostaje powiązany, bez zmian.
