@@ -94,6 +94,28 @@ Przyjmij prawoskrętny układ osi X, Y, Z i wektor początkowy (0, 1, 0). Wykonu
 
 Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie ograniczeń. H5P pozostaje powiązany; tabela to dostępne uzupełnienie tekstowe.
 
+## 3.1.6. Pracownia F — kąty okresowe i kontrola granicy zapisu
+
+W [OpenStax, Precalculus 2e, §5.1][6] opisano kąty o identycznym ramieniu końcowym różniące się o wielokrotność pełnego obrotu. Oznaczenia 0–360° i −180–180° są przykładami konwencji zapisu kierunku, ale rzeczywiste wartości pomiarowe nie muszą w każdym systemie oznaczać okresowych współrzędnych. Należy odróżnić kierunek końcowy, rzeczywiście przebytą drogę kątową i zakres ruchu. Dwa identyczne kierunki mogą odpowiadać różnym przebiegom. Nawet przy znajomości obu kierunków nie można odtworzyć pełnej historii ruchu bez dodatkowych obserwacji. Nie stosujemy automatycznej normalizacji bez sprawdzenia tego, co zapis mierzy.
+
+### Stacja F1. Obliczenia na modelu kołowym
+
+Na abstrakcyjnej tarczy z osią pionową i ustalonym zwrotem dodatnim oznacz 350° i 10°. Różnica surowych wartości to −340°, natomiast krótsza zmiana kierunku w tej konwencji wynosi +20°. Jeżeli model obrócono dodatkowo o pełny obrót, kierunki końcowe mogą wyglądać identycznie; sama para wartości nie opisuje tej dodatkowej drogi.
+
+W drugiej karcie zapisano dwa kierunki 358° i 2°. Ich średnia arytmetyczna wyniosłaby 180°, wskazując stronę przeciwną do obu obserwacji. Średnia kołowa z wektorów jednostkowych, opisana np. w [dokumentacji SciPy circmean][7], ma w modelu kierunek 0° (lub równoważne 360°). Dla pary 90° i 270° wektory znoszą się; kierunek średni nie jest jednoznacznie określony. Nie uśredniamy tak bezpośrednio całych zestawów kątów przestrzennych ani klinicznych wyników różnych metod. W zadaniu nie rejestrujemy rzeczywistego ruchu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PO19 | 350° i −10° uznano za odrębne kierunki tej samej tarczy. | Sprawdzić równoważność modulo 360°. |
+| PO20 | Różnicę 350°→10° opisano jako potwierdzony pełny przebieg. | Odróżnić krótszą zmianę od nieznanej drogi. |
+| PO21 | Średnia arytmetyczna 358° i 2° ma opisywać kierunek. | Zastosować właściwą reprezentację okresową. |
+| PO22 | Wektory o przeciwnych kierunkach mają wyznaczyć pewną średnią kierunkową. | Rozpoznać znoszenie się wektorów. |
+| PO23 | Normalizację kątów zastosowano do danych bez określonej konwencji. | Ustalić znaczenie i źródło zapisu przed przekształceniem. |
+| PO24 | Obliczenie tarczy użyto jako normy ruchomości stawu. | Rozdzielić geometrię modelu i ocenę kliniczną. |
+
+Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczeń. H5P pozostaje powiązany; rozwiązania tekstowe są dostępne bez renderowania.
+
+
 ## Źródła
 
 1. OpenStax. [Anatomical Terminology, Anatomy and Physiology 2e, §1.6][1], EN, odsyłacz do podręcznika, bez kopiowania ilustracji.
@@ -109,5 +131,10 @@ Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie ograniczeń. H5
 
 5. Wu G, Cavanagh PR. [ISB recommendations for standardization in the reporting of kinematic data][5]. J Biomech. 1995;28:1257–1261, EN.
 [5]: https://media.isbweb.org/images/documents/standards/Wu%20and%20Cavanagh%20J%20Biomech%2028%20%281995%29%201258-1261.pdf#page=4
+
+6. OpenStax. [Precalculus 2e, §5.1 Angles][6], EN; odsyłacz do podręcznika.
+7. SciPy. [circmean — dokumentacja funkcji][7], EN; definicja średniej kołowej, nie kliniczny standard pomiaru.
+[6]: https://openstax.org/books/precalculus-2e/pages/5-1-angles
+[7]: https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.circmean.html
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów; recenzja kliniczna otwarta.
