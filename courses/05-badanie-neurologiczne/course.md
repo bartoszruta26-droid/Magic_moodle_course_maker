@@ -1060,6 +1060,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Trening poznawczy
 - Modyfikacja ekspozycji środowiskowej
 - Krytyczna ocena metod promowanych komercyjnie
+- [Warsztat: cztery pola jakości rejestru](13_9_biohacking_i_monitorowanie_stylu_zycia.md#24-warsztat-brak-zapisu-nie-oznacza-braku-zdarzenia) · [H5P](h5p/13_09_cztery_pola_jakosci_rejestru.h5p)
 
 ### 13.10. Bezpieczeństwo terapii komplementarnych
 - Interakcje z lekami

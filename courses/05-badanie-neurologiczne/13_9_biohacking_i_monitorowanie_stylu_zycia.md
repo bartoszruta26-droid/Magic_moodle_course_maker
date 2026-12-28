@@ -1090,6 +1090,8 @@ Najpierw określić problem i cel funkcjonalny, następnie wybrać bezpieczną, 
 
 25. National Institutes of Health. *Healthy Sleep*. Dostęp: https://health.nih.gov/health-topics-a-z/healthy-sleep
 
+26. U.S. Food and Drug Administration. Digital Health Technologies for Remote Data Acquisition in Clinical Investigations. Guidance for Industry, Investigators, and Other Stakeholders. December 2023; IV.E, IV.H.4. [Dokument FDA (EN)](https://www.fda.gov/media/155022/download). Publiczny odsyłacz do dokumentu urzędowego; nie kopiowano grafiki ani tekstu źródła. Sprawdzono 28.12.2026.
+
 ---
 
 ## 23. Materiały edukacyjne i źródła do dalszej nauki
@@ -1103,3 +1105,40 @@ Najpierw określić problem i cel funkcjonalny, następnie wybrać bezpieczną, 
 - Cochrane – przeglądy interwencji poznawczych: https://www.cochrane.org/
 
 **Uwaga dydaktyczna:** przed wykorzystaniem materiału w praktyce należy sprawdzić aktualność wytycznych, lokalne procedury, wskazania urządzeń i kompetencje zawodowe. Technologie rozwijają się szybko, a wynik nowego urządzenia wymaga niezależnej walidacji, zanim zostanie wykorzystany do podejmowania decyzji klinicznych.
+
+## 24. Warsztat: brak zapisu nie oznacza braku zdarzenia
+
+Materiał wyłącznie na fikcyjnych danych. W wytycznej FDA dotyczącej cyfrowego pozyskiwania danych w badaniach klinicznych (2023, IV.E i IV.H.4) wyróżniono ryzyko niekompletności, zmiany urządzenia i oprogramowania oraz potrzebę uprzedniego ustalenia zasad analizy [26]. Przenosimy tę zasadę na ćwiczenie z krytycznej lektury wykresów, nie na protokół diagnostyczny ani normę prawa polskiego.
+
+### 24.1. Cztery pola dokumentacji
+
+| Pole | Co odnotować |
+|---|---|
+| Okno | Planowany przedział i rzeczywisty czas obserwacji |
+| Pokrycie | Liczba poprawnie zarejestrowanych przedziałów wobec planowanych |
+| Wersja | Model, algorytm, jednostka i data zmiany |
+| Kontekst | Relacja osoby, ograniczenia i następne pytanie |
+
+```mermaid
+flowchart LR
+ A[Okno obserwacji] --> B[Pokrycie danych]
+ B --> C[Zgodność wersji]
+ C --> D[Kontekst i ograniczenia]
+```
+
+Alternatywa tekstowa: najpierw ustal przedział, następnie kompletność, porównywalność metody i kontekst. Żaden etap nie jest rozpoznaniem choroby.
+
+### 24.2. Sześć kart decyzyjnych z rozwiązaniami
+
+| Fikcyjna karta | Zadanie | Odpowiedź i uzasadnienie |
+|---|---|---|
+| D1 | Z siedmiu planowanych nocy są cztery poprawne zapisy. Oblicz pokrycie. | 4/7 = 57,1%; trzy noce nieznane, nie trzy noce bez snu. |
+| D2 | W tygodniu A 7/7 zapisów, w B 3/7. Średnie wynoszą 7 i 8 godzin. | Nie wnioskować o poprawie bez oceny braków; 8 godzin dotyczy tylko zarejestrowanych nocy. |
+| D3 | Po aktualizacji aplikacji ocena regeneracji wzrosła z 48 do 72 punktów. | Zmieniła się wersja pomiaru; ustalić datę i sposób wyliczenia, nie utożsamiać różnicy z efektem zdrowotnym. |
+| D4 | Brak zapisu kroków w środę po rozładowaniu baterii. | Oznaczyć brak jako brak danych technicznych, nie jako zero kroków. |
+| D5 | Wykres zapisuje 90% okien, ale pomija okresy zgłaszanych trudności. | Pokrycie nie gwarantuje reprezentatywności, braki mogą zależeć od objawów. |
+| D6 | Osoba zgłasza nowe trudności mimo dobrego wyniku urządzenia. | Nie odrzucać relacji na podstawie wykresu; potrzebna ocena właściwa dla objawów, a nie kolejny ranking aplikacji. |
+
+**Kryterium zaliczenia:** prawidłowe rozróżnienie zera i braku informacji, właściwy mianownik oraz opis ograniczeń. Nie wymagamy używania urządzeń na ludziach.
+
+**Interakcja:** [Cztery pola jakości rejestru](h5p/13_09_cztery_pola_jakosci_rejestru.h5p) — klikana infografika, etapy, animacja oraz trzy decyzje z informacją zwrotną. Pakiet do importu próbnego i sprawdzenia dostępności w Moodle. 
