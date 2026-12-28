@@ -153,6 +153,30 @@ W ćwiczeniu stosujemy jedynie sztuczne współrzędne, bez pomiarów człowieka
 **Próba porównawcza.** A=(3,4), B=(4,3): iloczyn 24, obie długości 5, cos=24/25=0,96, kąt około 16,26°. Jeżeli dwa raporty różnią się znakiem kąta, najpierw sprawdź ich definicję osi, kolejność wektorów i orientację. Jeżeli różnią się wartością bezwzględną, sprawdź dodatkowo płaszczyznę rzutu i zaokrąglenie. Nie uznawaj takiej różnicy samodzielnie za zmianę kliniczną. W modelu zaliczenie wymaga wskazania przypadków niezdefiniowanych i podania używanego układu, nie tylko uzyskania liczby.
 
 
+## 3.1.9. Pracownia I — odróżnienie obrotu i odbicia układu
+
+Zachowanie długości odcinka nie wystarcza do ustalenia, czy dwa obrazy reprezentują obrót, czy odbicie. W modelu dwuwymiarowym macierz ortogonalna R spełnia RᵀR=I, a jej wyznacznik ma wartość +1 albo −1. Właściwy obrót odpowiada wartości +1. Odbicie ma wyznacznik −1 i odwraca orientację układu. Ta właściwość nie oznacza, że każda macierz o wyznaczniku +1 jest obrotem: trzeba dodatkowo sprawdzić ortogonalność. W notatkach MIT dotyczących macierzy ortonormalnych (wykład 12) rozróżniono te własności. Jest to matematyczna kontrola reprezentacji, nie kliniczny test ortopedyczny.
+
+| Model transformacji | Współrzędne punktu (3,4) po przekształceniu | Wyznacznik |
+|---|---|---:|
+| Obrót 90°: (x,y) → (−y,x) | (−4,3) | +1 |
+| Odbicie względem osi y: (x,y) → (−x,y) | (−3,4) | −1 |
+| Odbicie względem osi x: (x,y) → (x,−y) | (3,−4) | −1 |
+| Dylatacja kierunkowa: (x,y) → (2x,y/2) | (6,2) | +1, nie jest obrotem |
+
+W pierwszych trzech przykładach długość wektora wynosi 5 zarówno przed, jak i po zmianie. W czwartym długość po zmianie to √40 ≈ 6,32. W bezpośrednim porównaniu rysunku lewej i prawej kończyny odbicie obrazu może zmienić znak niektórych wielkości zorientowanych. Nie określamy jednak strony anatomicznej tylko na tej podstawie: konieczne są metadane obrazu, definicja układu i właściwe oznaczenie strony. W szczególności nie poprawiamy automatycznie lewego oznaczenia na prawe tylko dlatego, że ilustracje wyglądają podobnie.
+
+| Karta | Modelowy problem | Rozwiązanie |
+|---|---|---|
+| I1 | Punkt (2,1) obrócono o 90° przeciwnie do ruchu wskazówek zegara. | Wynik (−1,2), długość √5, wyznacznik +1. |
+| I2 | Punkt (2,1) odbito względem osi y. | Wynik (−2,1), długość √5, wyznacznik −1. |
+| I3 | Zastosowano dwa odbicia kolejno względem osi x i y. | Wynik (−2,−1), wypadkowy wyznacznik +1; w tym modelu obrót 180°. |
+| I4 | Długości wyjściowe i końcowe są identyczne. | Sama ta informacja nie rozróżnia obrotu od odbicia. |
+| I5 | Macierz ma wyznacznik +1, ale skaluje jedną oś i zmienia drugą odwrotnie. | Sprawdzić ortogonalność, nie uznawać jej automatycznie za obrót. |
+| I6 | Na dwóch fikcyjnych rysunkach pominięto oznaczenie strony. | Nie uzupełniać strony na podstawie domysłu; zachować niepewność. |
+
+**Ocena jakości.** W 16 modelowych raportach 12 określa orientację układu, dziewięć podaje stronę, siedem oba. Oba: 43,75%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. Jest to kompletność metadanych, nie stwierdzenie prawidłowej anatomii. Po dwa punkty za kartę i cztery za uzasadnienie różnicy obrotu od odbicia. Nie wykonujemy badań osób ani nie modyfikujemy rzeczywistych obrazów klinicznych.
+
 ## Źródła
 
 1. OpenStax. [Anatomical Terminology, Anatomy and Physiology 2e, §1.6][1], EN, odsyłacz do podręcznika, bez kopiowania ilustracji.
@@ -178,5 +202,7 @@ W ćwiczeniu stosujemy jedynie sztuczne współrzędne, bez pomiarów człowieka
 [8]: https://openstax.org/books/university-physics-volume-1/pages/2-4-products-of-vectors
 
 9. OpenStax. [University Physics 1: Chapter 2 Summary](https://openstax.org/books/university-physics-volume-1/pages/2-summary), EN; matematyczny materiał pomocniczy, odsyłacz bez reprodukcji.
+
+10. MIT OpenCourseWare. [RES.18-011 Algebra I Student Notes, wykład 12: Orthonormal Matrices](https://ocw.mit.edu/courses/res-18-011-algebra-i-student-notes-fall-2021/mit18_701f21_full_lec_new.pdf#page=57), EN; matematyczny materiał pomocniczy, odsyłacz bez reprodukcji.
 
 Odczyt 28.12.2026. Cel rozbudowy 2500–3500 słów; recenzja kliniczna otwarta.
