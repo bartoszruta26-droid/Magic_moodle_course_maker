@@ -34,6 +34,12 @@ flowchart TD
 
 Opis alternatywny: cel poprzedza kontrolę warunków i wyposażenia. Brak porównywalności wymaga zaznaczenia ograniczenia, a interpretacja należy do właściwej osoby. To schemat analizy dokumentów, nie instrukcja badania.
 
+## 4.1.4. Dokumentowanie kontekstu i skali obrazu
+
+[AAD][2] rozróżnia zdjęcie orientacyjne, porównawcze oraz zbliżenie. Każde odpowiada na inny rodzaj pytania: gdzie znajduje się obserwowany obszar, jak wygląda jego otoczenie i jakie szczegóły pozostają widoczne. [DermNet, Digital cameras in dermatology][3] omawia wpływ odwzorowania barw i zniekształcenia optycznego na obraz. Nie należy utożsamiać większej liczby pikseli po powiększeniu cyfrowym z dodatkową informacją źródłową. Rozdzielczość obrazu, rzeczywiste pole widzenia, ostrość i metryka są różnymi cechami. Zdjęcie bez wiarygodnego odniesienia do skali i geometrii nie jest podstawą do dokładnego pomiaru zmian.
+
+W praktyce dokumentacyjnej należy zachować odrębne informacje o orientacji, lokalizacji, przyrządzie, przetworzeniu i dacie. W przypadku rzeczywistych materiałów medycznych właściwa osoba ustala zasady zgody, przechowywania i bezpiecznego przekazywania; nie umieszczamy fotografii osób w materiałach szkoleniowych. W poniższej pracowni używamy wyłącznie abstrakcyjnych kształtów i fikcyjnych danych liczbowych.
+
 ## Źródła
 
 1. DermNet. [Image acquisition in dermatology][1], EN.
@@ -41,5 +47,8 @@ Opis alternatywny: cel poprzedza kontrolę warunków i wyposażenia. Brak porów
 
 [1]: https://dermnetnz.org/topics/image-acquisition-in-dermatology
 [2]: https://www.aad.org/public/fad/digital-health/taking-pictures-skin
+
+3. DermNet. [Digital cameras in dermatology][3], EN.
+[3]: https://dermnetnz.org/topics/digital-cameras
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów i fotografii.
