@@ -2027,3 +2027,5 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [4.12 — H5P: cztery pola korekty raportu](h5p/04_12_cztery_pola_korekty_raportu.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
 
 - [5.1 — H5P: cztery pola optymalizacji](h5p/05_01_cztery_pola_optymalizacji.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
+
+- [5.2 — H5P: cztery pola opisu USG](h5p/05_02_cztery_pola_opisu_usg.h5p) — ćwiczenie syntetyczne, bez testu Moodle.

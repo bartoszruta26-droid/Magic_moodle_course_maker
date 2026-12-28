@@ -350,7 +350,7 @@ W kategorii ognisk echogenicznych można sumować punkty za współistniejące r
 
 Próg oznacza maksymalny wymiar guzka, przy którym system zaleca rozważenie FNA lub kontroli. Nie jest to nakaz wykonania biopsji w oderwaniu od kontekstu. Węzły chłonne o podejrzanym obrazie, naciekanie pozatarczycowe, istotny wywiad rodzinny lub przebyta radioterapia mogą zmienić sposób postępowania.
 
-W klasycznym harmonogramie ACR TI-RADS kontrolne USG dla guzków spełniających kryterium obserwacji wykonuje się orientacyjnie: TR3 w 1., 3. i 5. roku; TR4 w 1., 2., 3. i 5. roku; TR5 co roku przez okres do 5 lat. Harmonogram należy stosować zgodnie z oryginalnym systemem i aktualną wersją zaleceń, z uwzględnieniem nowych objawów, zmian morfologii, wyników biopsji i indywidualnego ryzyka. Stabilność przez 5 lat może przemawiać za zakończeniem dalszej kontroli obrazowej w ramach ACR, ale nie znosi potrzeby ponownej oceny, jeśli pojawią się nowe wskazania kliniczne.
+W klasycznym harmonogramie ACR TI-RADS dla zmian objętych zakresem standardowych zaleceń, nie jako samodzielna reguła dla guzków uprzednio biopsjowanych, kontrolne USG dla guzków spełniających kryterium obserwacji wykonuje się orientacyjnie: TR3 w 1., 3. i 5. roku; TR4 w 1., 2., 3. i 5. roku; TR5 co roku przez okres do 5 lat. Harmonogram należy stosować zgodnie z oryginalnym systemem i aktualną wersją zaleceń, z uwzględnieniem nowych objawów, zmian morfologii, wyników biopsji i indywidualnego ryzyka. Stabilność przez 5 lat może przemawiać za zakończeniem dalszej kontroli obrazowej w ramach ACR, ale nie znosi potrzeby ponownej oceny, jeśli pojawią się nowe wskazania kliniczne.
 
 ### 8.4. Przykład punktacji ACR
 
@@ -1008,7 +1008,7 @@ Mężczyzna, 19 lat, zgłasza nagły silny ból moszny, nudności i obrzęk. USG
 
 ## 25. Ćwiczenia praktyczne i warsztatowe
 
-Ćwiczenia należy wykonywać na obrazach dydaktycznych, fantomach lub w ramach nadzorowanej praktyki, zgodnie z kwalifikacjami i zasadami ochrony pacjenta.
+Ćwiczenia w tym kursie dotyczą wyłącznie syntetycznych ilustracji i fikcyjnych raportów. Nadzorowana praktyka kliniczna wymaga odrębnej organizacji, odpowiednich kwalifikacji i zasad ochrony pacjenta.
 
 ### Ćwiczenie 1. Rozpoznawanie prawidłowej anatomii tarczycy
 
@@ -1417,3 +1417,24 @@ W kolejnym rozdziale zostanie omówiona ocena przepływu krwi metodami Dopplera 
 18. **American Thyroid Association.** Thyroid Nodules – patient and professional information. [ATA](https://www.thyroid.org/thyroid-nodules/).
 
 **Uwaga bibliograficzna:** przed wykorzystaniem progów, schematów obserwacji i wskazań do biopsji w praktyce należy sprawdzić aktualną wersję wytycznych, lokalny standard pracowni i zalecenia zespołu wielodyscyplinarnego. Systemy klasyfikacji mogą być aktualizowane, a rekomendacje różnić się między towarzystwami naukowymi. W rozdziale podano datę bibliografii i nazwę systemu przy każdym zestawie progów, aby ograniczyć ryzyko ich nieprawidłowego przenoszenia.
+
+## 32. Pracownia dokumentacyjna: kategoria USG a wynik wcześniejszej biopsji
+
+W oficjalnym [ACR TI-RADS FAQ](https://radssupport.acr.org/support/solutions/articles/11000071474-acr-ti-rads-faq), zaktualizowanym 12.01.2026, pytania 115 i 116 rozdzielają klasyfikowanie wcześniej biopsjowanego guzka od podejmowania decyzji o jego dalszym postępowaniu. Możliwe jest zachowanie kategorii obrazowej, ale wniosek musi uwzględniać wcześniejszą cytologię. ACR wskazuje, że pierwotny system zaleceń nie rozstrzyga postępowania w guzkach uprzednio biopsjowanych; odpowiednia interpretacja kliniczna wymaga dodatkowego kontekstu. FAQ 111 omawia odmienny kontekst guzków wykazujących zwiększony wychwyt w PET i uwzględnia ogólną sytuację kliniczną. Nie należy traktować standardowej tabeli wielkości z USG jako samodzielnego algorytmu dla każdego z tych przypadków.
+
+### Stacja dokumentacyjna
+
+Pracujemy na syntetycznych raportach. Na karcie A wpisano kategorię ACR i wymiar, na karcie B odrębny wynik cytologii z wcześniejszą datą, a na karcie C wzmiankę o zmianie w PET. Uczestnik sprawdza oznaczenia lokalizacji i identyfikatory, odróżnia wyniki poszczególnych metod oraz zapisuje, czego nie wiadomo. Nie wykonuje ultrasonografii, nie kieruje na biopsję, nie odczytuje progu dla rzeczywistej osoby i nie sugeruje leczenia.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| UZ1 | Wcześniejszy wynik cytologii pominięto, kopiując tabelę dla nowo ocenianych guzków. | Ujawnić ograniczenie zakresu ACR i potrzebę oceny specjalistycznej. |
+| UZ2 | Raport cytologii dotyczy innej lokalizacji niż najnowszy opis USG. | Nie utożsamiać zmian bez potwierdzenia ich tożsamości. |
+| UZ3 | Numer kategorii EU-TIRADS przepisano jako kategorię ACR. | Sprawdzić nazwę systemu; nie przeliczać symboli mechanicznie. |
+| UZ4 | Dane z PET uznano za nieistotne z powodu kategorii USG. | Zachować odrębny kontekst i przekazać do właściwej oceny. |
+| UZ5 | W poprzednim dokumencie zapisano „przebyta biopsja”, brak wyniku. | Odróżnić fakt wykonania od rezultatu. |
+| UZ6 | W scenariuszu występuje ciężkie nagłe pogorszenie i trudność oddychania. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Po dwa punkty za kartę i cztery za wskazanie pochodzenia i granic informacji. [H5P — cztery pola opisu USG](h5p/05_02_cztery_pola_opisu_usg.h5p): klikalna plansza, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia, trzy zadania i indywidualne objaśnienia. Tekstowa alternatywa: tabela. Pakiet content-only; pilotaż i renderowanie Moodle wymagają testu.
+
+Źródło: ACR, [TI-RADS FAQ, 111, 115–116](https://radssupport.acr.org/support/solutions/articles/11000071474-acr-ti-rads-faq), EN. Odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
