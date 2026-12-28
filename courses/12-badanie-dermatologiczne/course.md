@@ -120,6 +120,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 5.3.2. Ocena zapalenia
 - 5.3.3. Porównanie okolic
 
+[Teoria](modul-05/05-03/rozdzial.md) · [Praktyka](modul-05/05-03/praktyka.md) · [Media](modul-05/05-03/media.md) · [H5P](modul-05/05-03/pigmentacja.h5p)
+
 ## Moduł 6. Morfologia wykwitów
 
 ### 6.1. Zmiany płaskie i lite
