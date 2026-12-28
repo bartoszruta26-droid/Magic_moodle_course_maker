@@ -172,6 +172,27 @@ W 24 modelowych kartach 17 podaje rodzaj raportu, 16 datę wersji, 12 zawiera ob
 
 [10]: https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=74&ReleaseId=2#page=4
 
+## 10. Pracownia F. Kontekst wykrycia guzka i wersja klasyfikacji
+
+[ACR Lung-RADS][11] dotyczy ustrukturyzowanego raportowania w badaniach przesiewowych raka płuca. Aktualizacja v2026 została ogłoszona przez ACR 30.11.2026 [12]; zmienia m.in. sposób przedstawiania wymiarów, kryteria wzrostu oraz opisy kategorii. Z kolei [Fleischner Society 2017][5] omawia przypadkowo wykryte guzki i nie obejmuje m.in. przesiewu, osób poniżej 35 lat, osób z immunosupresją lub znanym nowotworem pierwotnym. Nie przenosimy więc mechanicznie kategorii i schematów dalszych działań między tymi sytuacjami. Nie klasyfikujemy rzeczywistych obrazów, nie kwalifikujemy do przesiewu, nie określamy indywidualnych terminów lub metod diagnostyki.
+
+### Stacja F1. Sześć przypadków metadanych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| TK25 | Opis dotyczy przesiewu, ale dołączono dokument o guzkach wykrytych przypadkowo. | Sprawdzić zakres obu dokumentów, bez ustalania dalszej diagnostyki. |
+| TK26 | W karcie nie podano, czy TK wykonano celowo w przesiewie. | Zachować nieustalony kontekst, nie nadawać kategorii. |
+| TK27 | Raport z 2022 r. przepisano jako kategorię z 2026 r. | Zachować oryginalną wersję; nie zakładać identycznych kryteriów. |
+| TK28 | Z pojedynczego wymiaru wyprowadzono pewne rozpoznanie nowotworu. | Rozróżnić opis, klasyfikację i rozpoznanie. |
+| TK29 | Kartę dotyczącą immunosupresji włączono do modelu Fleischner bez zastrzeżeń. | Wskazać ograniczenie zakresu dokumentu. |
+| TK30 | W modelu ciężkie pogorszenie współistnieje z oczekiwaniem na planową ocenę. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+Uczestnik sporządza krótki zapis: cel badania, data, wersja źródłowa i brakujące informacje. Nie przypisuje kategorii na podstawie fragmentu opisu. Ocena: dwa punkty za kartę, cztery za wskazanie ograniczeń wersji i kontekstu. Istniejący H5P pozostaje powiązany z warsztatem, bez zmian.
+
+[11]: https://www.acr.org/clinical-resources/clinical-tools-and-reference/reporting-and-data-systems/lung-rads
+[12]: https://www.acr.org/News-and-Publications/Media-Center/2026/lung-rads-v2026-advances-lung-cancer-detection
+[5]: https://pubs.rsna.org/doi/pdf/10.1148/radiol.2017161659#page=2
+
 ## Bibliografia
 
 1. U.S. FDA. Computed Tomography (CT). https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/computed-tomography-ct
@@ -187,5 +208,8 @@ W 24 modelowych kartach 17 podaje rodzaj raportu, 16 datę wersji, 12 zawiera ob
 9. RadiologyInfo (ACR/RSNA). [How to Read Your Chest CT Report](https://www.radiologyinfo.org/en/info/how-to-read-your-chest-ct-report), EN, sprawdzono 27.12.2026; odsyłacz bez reprodukcji.
 
 10. ACR. [Practice Parameter for Communication of Diagnostic Imaging Findings, § II.D][10], EN; odczyt 28.12.2026. Odsyłacz bez reprodukcji dokumentu.
+
+11. ACR. [Lung-RADS, aktualne wydanie][11], EN.
+12. ACR. [New ACR Lung-RADS v2026][12], 30.11.2026, EN; odczyt 28.12.2026. Odsyłacze bez reprodukcji tabel.
 
 Status: opracowanie praktyczne; do niezależnej recenzji klinicznej i próbnego importu Moodle. Nie przeprowadzono rzeczywistych badań ani interpretacji obrazów pacjentów.
