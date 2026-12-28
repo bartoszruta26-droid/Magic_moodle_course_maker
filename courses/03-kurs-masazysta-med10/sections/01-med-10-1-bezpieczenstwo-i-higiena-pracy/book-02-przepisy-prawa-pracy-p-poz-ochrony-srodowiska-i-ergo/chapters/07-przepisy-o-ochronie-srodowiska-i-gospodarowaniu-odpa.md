@@ -1,61 +1,71 @@
 # 1.2.6. Przepisy o ochronie środowiska i gospodarowaniu odpadami
 
-*Rozdział szczegółowy (podrozdział) tematu 1.2 — Przepisy prawa pracy, p.poż., ochrony środowiska i ergonomii*
+*Rozdział szczegółowy tematu 1.2 — przepisy prawa pracy, ochrony przeciwpożarowej, środowiska i ergonomii.*
 
-## Dlaczego to ważne
+> Projekt do niezależnego przeglądu specjalisty BHP i gospodarki odpadami. Zastępuje wcześniejszy nietematyczny szablon wykonywania masażu, zachowany w historii repozytorium. Stan źródeł: 28.12.2026. Nie jest indywidualną poradą prawną ani potwierdzeniem zgodności gabinetu. Pracujemy na fikcyjnych kartach, bez rzeczywistych odpadów, materiałów biologicznych, środków chemicznych i rejestracji w BDO. Kurs nie nadaje państwowych kwalifikacji MED.10.
 
-Dokumentacja masażysty: karta pacjenta (wywiad, przeciwwskazania, kwalifikacja), karta zabiegowa (czas, techniki, reakcje), zgody (zabieg, RODO), skierowania i karty zdarzeń niepożądanych. Standard: wpisy niezwłoczne, czytelne, datowane, podpisane; przechowywanie zabezpieczone; prawo pacjenta do kopii (ustawa o prawach pacjenta). To nie formalność— to obrona dobra pacjenta i Ciebie samego.
+## 1. Cel ochrony środowiska w praktyce zawodowej
 
-Ochrona środowiska w praktyce masażysty to gospodarka odpadami zgodnie z ustawą o odpadach: segregacja (komunalne, medyczne, opakowania, zużyty sprzęt elektryczny), rejestracja wytwórcy odpadów medycznych w bazie BDO, przekazywanie odpadów uprawnionemu odbiorcy z kartą przekazania, postępowanie ze środkami biobójczymi zgodnie z kartami charakterystyki (REACH/CLP) oraz ograniczanie jednorazowości tam, gdzie nie narusza to bezpieczeństwa infekcyjnego.
+Ochrona środowiska obejmuje ograniczenie powstawania zbędnych odpadów, bezpieczeństwo ludzi oraz właściwe przekazywanie materiałów zgodnie z ich pochodzeniem i właściwościami. Nie wystarczy postawić kilku koszy w gabinecie. Przed rozpoczęciem działalności odpowiedzialna osoba musi ustalić charakter faktycznie wykonywanych świadczeń lub usług, rodzaje wytwarzanych odpadów i obowiązki danego podmiotu. Wspólne używanie pomieszczeń przez kilka podmiotów nie oznacza automatycznie, że każdy ma te same obowiązki.
 
-## Rozwinięcie zagadnienia
+Ustawa o odpadach z 14 grudnia 2012 r., tekst jednolity Dz.U. 2026 poz. 1328 [1], w art. 3 ust. 1 pkt 8 określa zakres odpadów medycznych poprzez ich związek z opieką zdrowotną lub działalnością badawczą z zakresu medycyny. Art. 17 ustala kolejność preferowanych sposobów postępowania: szczególnie istotne jest zapobieganie powstawaniu odpadów, dalej przygotowanie do ponownego użycia, odzysk materiałów i inne formy odzysku, a następnie unieszkodliwianie. Nie jest to dowolne uprawnienie do ponownego stosowania wyrobów medycznych, przetwarzania odpadów w gabinecie lub ograniczenia wymaganej higieny.
 
-Ochrona środowiska w praktyce masażysty to gospodarka odpadami zgodnie z ustawą o odpadach: segregacja (komunalne, medyczne, opakowania, zużyty sprzęt elektryczny), rejestracja wytwórcy odpadów medycznych w bazie BDO, przekazywanie odpadów uprawnionemu odbiorcy z kartą przekazania, postępowanie ze środkami biobójczymi zgodnie z kartami charakterystyki (REACH/CLP) oraz ograniczanie jednorazowości tam, gdzie nie narusza to bezpieczeństwa infekcyjnego.
+Z punktu widzenia organizacji pracy preferowanie trwałych produktów o udokumentowanym przeznaczeniu może ograniczać zbędne zużycie. Każdy wybór musi jednak uwzględniać instrukcję producenta, ryzyko i zakres lokalnych procedur. Nie zastępujemy ochrony przed zakażeniami własnymi pomysłami na oszczędzanie. Zużytego przedmiotu jednorazowego nie traktujemy jako wyrobu wielokrotnego użytku wyłącznie dlatego, że dobrze wygląda.
 
-## Istota zagadnienia — ujęcie systematyczne
+## 2. Rozróżnienie strumieni odpadów
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Katalog odpadów określony rozporządzeniem Dz.U. 2020 poz. 10 [2] wiąże klasyfikację z pochodzeniem i właściwościami. W gabinecie mogą powstawać odpady podobne do komunalnych, opakowania, zużyte urządzenia, a zależnie od rzeczywistej działalności także odpady medyczne lub inne odpady wymagające szczególnych zasad. Nie wolno ustalać kodu odpadu wyłącznie na podstawie nazwy zawodu, rodzaju kosza lub wyglądu materiału.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+| Strumień modelowy | Informacja potrzebna do sprawdzenia | Granica wnioskowania |
+|---|---|---|
+| Czyste opakowania z części administracyjnej | Pochodzenie, skład i zasady właściwego odbioru | Nie każdy materiał o podobnym wyglądzie można przypisać do tej samej kategorii. |
+| Materiał z obszaru świadczeń zdrowotnych | Rodzaj faktycznej czynności i ustalony status odpadu | Nie rozpoznajemy zagrożenia biologicznego przez oglądanie. |
+| Pozostałość produktu chemicznego | Właściwa informacja o produkcie, zakres procedury i źródło dokumentu | Nie rozcieńczamy, nie mieszamy ani nie odprowadzamy do kanalizacji na podstawie domysłu. |
+| Zużyte urządzenie elektryczne | Rodzaj urządzenia i właściwa ścieżka przekazania | Nie demontujemy go w ćwiczeniu ani nie uznajemy za zwykły odpad bez sprawdzenia. |
 
-## Metodyka postępowania — krok po kroku
+Dla odpadów medycznych rozporządzenie Ministra Zdrowia z 5 października 2017 r. [3] przewiduje szczególny sposób postępowania w miejscu powstawania i wstępnego magazynowania, zależny od właściwej kategorii. W kursie nie reprodukujemy procedur przetwarzania lub magazynowania materiału potencjalnie zakaźnego. Ustalenie właściwego postępowania należy do odpowiedzialnego, odpowiednio przygotowanego personelu. W przypadku nieznanego materiału, uszkodzenia pojemnika lub możliwego narażenia nie wykonuj improwizowanych czynności; zgłoś problem i zastosuj właściwą ścieżkę bezpieczeństwa. Przy faktycznym bezpośrednim zagrożeniu zdrowia lub życia wezwij pomoc 112/999.
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+## 3. BDO, ewidencja i przekazanie
 
-## Scenariusz sytuacyjny (studium przypadku)
+Obowiązek wpisu do BDO nie wynika automatycznie z samej nazwy „gabinet masażu”. Ministerstwo Klimatu i Środowiska w objaśnieniu dotyczącym drobnej działalności usługowej [4] wskazuje, że wytwórcy wyłącznie odpadów komunalnych mogą być zwolnieni z wpisu w tym zakresie. Osobno należy sprawdzić obowiązki związane z inną działalnością, np. z wprowadzaniem produktów lub opakowań, oraz czy powstają inne odpady. Zwolnienia z ewidencji dotyczą określonych przypadków i nie stanowią ogólnego przyzwolenia na przekazywanie materiału w dowolny sposób. Rozporządzenie Dz.U. 2024 poz. 1644 [5] zawiera odpowiednie wykazy rodzajów i ilości.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+W odniesieniu do odpadów podlegających ewidencji trzeba sprawdzić zakres obowiązku na podstawie ustawy i aktualnych przepisów wykonawczych. Art. 66–72 ustawy [1] dotyczy ewidencji i dokumentów przekazania; art. 27 reguluje odpowiedzialność za gospodarowanie i przekazywanie właściwym podmiotom. Samo przygotowanie dokumentu nie potwierdza jeszcze fizycznego przekazania. W kursie nie tworzymy prawdziwych kart przekazania, nie logujemy się do systemu ani nie rozstrzygamy indywidualnych obowiązków przedsiębiorcy.
 
-## Najczęstsze błędy początkujących
+~~~mermaid
+flowchart TD
+ A[Charakter działalności i pochodzenie odpadu] --> B[Właściwa klasyfikacja przez odpowiedzialną osobę]
+ B --> C[Odrębne wymagania i zakres BDO]
+ C --> D[Właściwy odbiorca i dokumentacja]
+ D --> E[Potwierdzenie oraz kontrola rozbieżności]
+~~~
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+Opis alternatywny: charakter działalności i materiału poprzedza klasyfikację, potem ustala się obowiązki i właściwego odbiorcę, a na końcu sprawdza dowody przekazania. Nie jest to instrukcja przetwarzania odpadów.
 
-## Pytania utrwalające
+## 4. Pracownia A. Sześć przypadków i rozwiązania
 
-1. Omów mechanizmy leżące u podstaw: Przepisy o ochronie środowiska i gospodarowaniu odpadami. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| OD1 | Nazwę usługi uznano za wystarczającą do automatycznego wpisu BDO. | Sprawdzić faktyczną działalność, strumienie i przepisy. |
+| OD2 | Wyjątek dotyczący odpadów komunalnych przeniesiono na każdy materiał w gabinecie. | Rozdzielić kategorie i zakres zwolnień. |
+| OD3 | Status odpadu odgadnięto z koloru pojemnika. | Nie zastępować klasyfikacji wyglądem; zgłosić niezgodność. |
+| OD4 | Sporządzono zapis przekazania, brak potwierdzenia odbioru. | Rozróżnić dokument przygotowany i stan potwierdzony. |
+| OD5 | Oszczędność ma uzasadniać ponowne użycie produktu wbrew przeznaczeniu. | Nie naruszać bezpieczeństwa, szukać zgodnych alternatyw. |
+| OD6 | Fikcyjna karta dotyczy możliwego narażenia po uszkodzeniu pojemnika. | Nie podejmować improwizowanych działań, zgłosić właściwemu personelowi; w realnym zagrożeniu natychmiast wezwać pomoc. |
 
-## Słowniczek minimalny
+## 5. Pracownia B. Obliczenia i karta decyzji
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+W syntetycznym zestawie 18 rekordów 14 zawiera określony strumień, 11 status przekazania, dziewięć oba pola. Oba: 9/18 = 50%; tylko strumień: 5; tylko status: 2; brak obu: 2. Jest to miernik kompletności modelowego zapisu, nie dowód legalności lub bezpieczeństwa. Uczestnik przygotowuje neutralną notatkę: miejsce powstania, metryka materiału, ustalony status, niewiadome, źródło aktualnej normy i odpowiedzialna rola. Oceniający sprawdza po dwa punkty za kartę, cztery za rachunek i cztery za granice wnioskowania. Nie dotykamy rzeczywistego odpadu ani nie wykonujemy procedur.
 
----
+[H5P: cztery pola odpadów](01_02_06_cztery_pola_odpadow.h5p) — abstrakcyjna numerowana plansza z hotspotami, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia i trzy zadania z wyjaśnieniami. Wspólny schemat graficzny, opisy dla tego tematu; alternatywa tabela OD1–OD6. Pakiet content-only, renderowanie i import otwarte.
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+## Źródła
+
+1. [Ustawa o odpadach, tekst jednolity Dz.U. 2026 poz. 1328](https://eli.gov.pl/eli/DU/2026/1328/ogl/pol), PL, art. 3, 17, 27, 50 i 66–72; sprawdzić późniejsze zmiany.
+2. [Rozporządzenie w sprawie katalogu odpadów, Dz.U. 2020 poz. 10](https://eli.gov.pl/eli/DU/2020/10/ogl/pol), PL.
+3. [Rozporządzenie w sprawie szczegółowego sposobu postępowania z odpadami medycznymi, Dz.U. 2017 poz. 1975](https://eli.gov.pl/api/acts/DU/2017/1975/text.html), PL.
+4. BDO. [Czy branża beauty podlega pod obowiązek wpisu do BDO?](https://bdo.mos.gov.pl/aktualnosci/czy-branza-beauty-podlega-pod-obowiazek-wpisu-do-bdo/), PL; kontekst drobnej działalności usługowej, nie indywidualna decyzja.
+5. [Rozporządzenie w sprawie rodzajów i ilości odpadów, dla których nie ma obowiązku prowadzenia ewidencji, Dz.U. 2024 poz. 1644](https://eli.gov.pl/eli/DU/2024/1644/ogl/pol), PL.
+
+Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; niezależna weryfikacja prawna, BHP i test Moodle pozostają otwarte.
 
 <!-- subch-v2 -->
