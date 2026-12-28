@@ -1,0 +1,4 @@
+# Multimedia 11.1
+
+- [H5P: cztery pola doświadczenia choroby](doswiadczenie.h5p) — numerowana abstrakcyjna infografika z hotspotami, cztery wybierane etapy, GIF 3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Wspólny ponumerowany schemat graficzny, opisy dla tematu; alternatywa [pracownia](praktyka.md). Pakiet content-only, renderer i import do sprawdzenia.
+- [ESC 2025](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/mental-health-and-cvd/), [AHA 2021](https://professional.heart.org/en/science-news/psychological-health-well-being-and-the-mind-heart-body-connection), [NICE NG185](https://www.nice.org.uk/guidance/ng185/chapter/Recommendations), EN, odczyt 28.12.2026. Odsyłacze do wydawców, bez reprodukcji obrazów, procedur lub materiałów.

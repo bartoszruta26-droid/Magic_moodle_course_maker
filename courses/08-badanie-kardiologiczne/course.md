@@ -290,6 +290,8 @@
 
 ### 11.1. Doświadczenie choroby
 
+[Teoria 11.1](modul-11/11-01/rozdzial.md) · [Praktyka](modul-11/11-01/praktyka.md) · [Prowadzący](modul-11/11-01/prowadzacy.md) · [Multimedia i H5P](modul-11/11-01/media.md)
+
 - Lęk przed nawrotem
 - Utrata samodzielności
 - Obciążenia rodziny

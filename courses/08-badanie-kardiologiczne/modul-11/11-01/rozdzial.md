@@ -1,0 +1,45 @@
+# 11.1. Doświadczenie choroby sercowo-naczyniowej
+
+[Spis treści](../../course.md) · [Praktyka](praktyka.md) · [Karta prowadzącego](prowadzacy.md) · [Multimedia](media.md)
+
+> Projekt do niezależnego przeglądu kardiologa, psychologa i pedagoga medycznego. Wszystkie przykłady oraz dane są fikcyjne. Nie stosujemy kwestionariuszy klinicznych u uczestników, nie prowadzimy psychoterapii, nie wywołujemy objawów ani nie zmieniamy leczenia.
+
+## 1. Lęk przed nawrotem
+
+Choroba sercowo-naczyniowa może mieć znaczenie dla poczucia bezpieczeństwa, niezależności, wcześniejszych planów i kontaktów społecznych. Doświadczenia człowieka nie da się wyprowadzić z samej diagnozy. Osoba po hospitalizacji może obawiać się kolejnego pogorszenia, nie rozumieć nowych zasad opieki lub mieć trudności w zorganizowaniu zwykłych obowiązków. Troska o funkcjonowanie nie oznacza przypisywania problemów somatycznych psychice. W badaniu właściwego zespołu dane o dolegliwościach, ich okolicznościach i stanie emocjonalnym powinny być traktowane jako odrębne informacje.
+
+ESC w stanowisku klinicznym z 2025 r. [1] opisuje wielokierunkowe powiązania między zdrowiem psychicznym i chorobami sercowo-naczyniowymi, podkreślając znaczenie współpracy wielu specjalistów w opiece nad osobą i jej bliskimi. AHA w stanowisku naukowym z 2021 r. [2] omawia związki czynników psychologicznych i zdrowia układu krążenia. Nie oznacza to, że pojedyncza deklaracja lęku dowodzi przyczyny objawu ani że osoba odpowiada moralnie za swoją chorobę. Oceniając scenariusze, zachowujemy źródła informacji i rozpoznajemy potrzebę profesjonalnej pomocy.
+
+Nagły ból w klatce piersiowej, ciężka duszność, utrata świadomości lub inne bezpośrednie zagrożenie wymagają właściwej pilnej pomocy. W sytuacji faktycznego zagrożenia wzywamy 112/999. Nie uznajemy objawów za psychogenne na podstawie stresu i nie opóźniamy pomocy w celu przeprowadzenia rozmowy.
+
+## 2. Utrata samodzielności i powrót do codzienności
+
+W wywiadzie można odróżnić to, co osoba wykonywała wcześniej, od tego, co obecnie opisuje jako trudne. Ustalenie priorytetu ma pomóc zespołowi zrozumieć potrzeby, nie zastępuje oceny wydolności czy kwalifikacji do aktywności. NICE NG185 [3] wskazuje znaczenie kompleksowej rehabilitacji po zawale i możliwości dostosowania organizacji wsparcia do potrzeb osoby. Zakres tej wytycznej jest określony; nie można jej przenosić na każdą chorobę serca ani samodzielnie ustalać planu rehabilitacji.
+
+| Pole | Modelowy zapis | Czego nie rozstrzyga |
+|---|---|---|
+| Przeżycie | Osoba zgłasza niepokój przed kolejną wizytą. | Diagnozy psychologicznej lub przyczyny dolegliwości. |
+| Funkcjonowanie | Osoba opisuje trudności w organizacji dnia. | Zdolności do bezpiecznego wysiłku. |
+| Istniejąca pomoc | Zgłoszono plan kontaktu z zespołem rehabilitacji. | Potwierdzenia jego rozpoczęcia. |
+| Potrzeba | Osoba chce jasnej informacji o kolejnych krokach. | Konieczności jednej określonej formy terapii. |
+
+## 3. Obciążenia bliskich
+
+Opiekunowie mogą doświadczać niepewności co do roli, warunków powrotu do domu i sposobów organizacji pomocy. Wsparcie rodziny nie powinno oznaczać automatycznego przenoszenia odpowiedzialności klinicznej na bliskich. Należy szanować prywatność osoby chorej oraz odrębne potrzeby opiekunów. W modelu rozpoznajemy wykonalność proponowanej pomocy: dostępny czas, potwierdzony kontakt z właściwym specjalistą, rozumienie organizacji opieki i ewentualne bariery. Nie wymagamy osobistych zwierzeń od uczestników kursu.
+
+~~~mermaid
+flowchart TD
+ A[Relacja osoby o doświadczeniu choroby] --> B[Potrzeba i kontekst funkcji]
+ B --> C[Wsparcie oraz granice ról]
+ C --> D[Właściwy kontakt i potwierdzenie]
+~~~
+
+Opis alternatywny: rozdzielamy doświadczenie, funkcjonowanie, możliwości wsparcia i potwierdzony kontakt. Diagram nie kwalifikuje do leczenia. [Pracownia](praktyka.md) utrwala formułowanie neutralnego przekazu.
+
+## Źródła
+
+1. ESC. [2025 Clinical Consensus Statement on mental health and cardiovascular disease](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/mental-health-and-cvd/), EN, 29.08.2025, doi:10.1093/eurheartj/ehaf191.
+2. AHA. [Psychological Health, Well-Being, and the Mind-Heart-Body Connection](https://professional.heart.org/en/science-news/psychological-health-well-being-and-the-mind-heart-body-connection), EN, 25.01.2021.
+3. NICE. [Acute coronary syndromes, NG185](https://www.nice.org.uk/guidance/ng185/chapter/Recommendations), EN, zakres rehabilitacji po zawale.
+
+Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i Moodle otwarte.
