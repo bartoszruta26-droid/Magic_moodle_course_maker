@@ -195,6 +195,31 @@ W zapisie anglojęzycznym sam ciąg cyfr może być niejednoznaczny. Cambridge E
 
 Ćwiczymy modelowe terminy zajęć, bez danych osobowych, medycznych i parametrów terapii. Po dwa punkty za kartę i cztery za jednoznaczne potwierdzenie terminu w dwóch wariantach języka. Ocenia się komunikację, nie akcent ani pochodzenie rozmówcy. Dotychczasowy H5P pozostaje powiązany.
 
+## 12. Stacja I. Literowanie, potwierdzanie nazwy i zapisywanie kodów
+
+W sytuacji zawodowej zrozumiałość nie zawsze polega na poprawnym wymówieniu całego wyrazu. Gdy niejasna jest nazwa sali, identyfikator ćwiczenia lub nazwa dokumentu, warto rozdzielić litery i poprosić o zapis. Cambridge Dictionary dokumentuje dwie angielskie wymowy litery Z: brytyjskie *zed* /zed/ i amerykańskie *zee* /ziː/. Nie oznaczają dwóch różnych liter. Materiały Goethe-Institut dla poziomu A1 obejmują umiejętność literowania i prośby o zapisanie słowa. W warsztacie posługujemy się wyłącznie losowymi kodami szkoleniowymi, bez nazwisk, numerów osobowych, adresów, dokumentacji pacjenta i danych uwierzytelniających.
+
+| Cel | Angielski | Niemiecki |
+|---|---|---|
+| Prośba o literowanie | Could you spell that, please? | Können Sie das bitte buchstabieren? |
+| Prośba o zapis | Could you write it down? | Könnten Sie das bitte aufschreiben? |
+| Ustalenie konkretnej litery | Did you say B or D? | Meinen Sie B oder D? |
+| Potwierdzenie | The code is Z-B-4, correct? | Der Code lautet Z-B-4, richtig? |
+| Brak pewności | I didn't catch the last letter. | Ich habe den letzten Buchstaben nicht verstanden. |
+
+### Sześć kart językowych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| I1 | Nagłos litery Z brzmi w innym wariancie niż znany uczniowi. | Rozpoznać *zed* i *zee* jako jedną literę. |
+| I2 | Zapis B-4 zamieniono na D-4. | Poprosić o potwierdzenie litery. |
+| I3 | Rozmówca powtarza całe słowo lecz nadal nie jest ono zrozumiałe. | Poprosić o literowanie lub zapis, nie udawać zrozumienia. |
+| I4 | Uczeń chce wykorzystać prawdziwy identyfikator pacjenta. | Zastąpić go fikcyjnym oznaczeniem. |
+| I5 | W komunikacie na głos omyłkowo pominięto cyfrę. | Sprawdzić cały zapis i kolejność, nie dopisywać domysłu. |
+| I6 | Rozmówca nie może użyć kanału głosowego. | Zaproponować dostępny wariant tekstowy lub właściwe wsparcie. |
+
+Przygotuj trzy kartoniki Z-B-4, D-7-A, B-Z-2. Jedna osoba odczytuje losowy kod, druga zapisuje go, trzecia sprawdza zgodność. Zamień role; dopuszczalny jest wariant całkowicie tekstowy. Po dwa punkty za kartę i cztery za poprawne potwierdzenie bez domysłu. Nie ocenia się akcentu regionalnego ani nie wykorzystuje danych wrażliwych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Cambridge Dictionary. [Pain — pronunciation][1], EN.
@@ -218,6 +243,8 @@ W zapisie anglojęzycznym sam ciąg cyfr może być niejednoznaczny. Cambridge E
 10. Goethe-Institut. [Goethe-Zertifikat A1: Wortliste — Zahlen, Datum, Uhrzeit](https://www.goethe.de/pro/relaunch/prf/sl/A1_SD1_Wortliste_02.pdf#page=7), DE, odsyłacz do materiału wydawcy, oraz interaktywne gry Goethe-Institut Polen. Odczyt 28.12.2026, bez redystrybucji materiałów.
 
 11. Cambridge Dictionary. [Dates – English Grammar Today](https://dictionary.cambridge.org/grammar/british-grammar/dates), EN, oraz GOV.UK. [A to Z style guide, sekcja Dates](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/), EN. Odczyt 28.12.2026; autorskie przykłady, bez reprodukcji dokumentów.
+
+12. Cambridge Dictionary. [Z — pronunciation](https://dictionary.cambridge.org/pronunciation/english/z) i [zee](https://dictionary.cambridge.org/dictionary/english/zee), EN; Goethe-Institut. [Deutsch Online A1, słownictwo, s. 10](https://lernen.goethe.de/deutschonline/A1/PDF/EN/A1_deutschonline_course_vocabulary_1-18.pdf#page=10), DE/EN. Odczyt 28.12.2026; odsyłacze do wydawców, autorskie przykłady, bez reprodukcji nagrań.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji nagrań. Recenzja językowa i zawodowa otwarte.
 
