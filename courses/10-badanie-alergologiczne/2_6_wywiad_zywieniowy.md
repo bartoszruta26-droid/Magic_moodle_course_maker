@@ -178,6 +178,23 @@ Fikcyjna karta A obejmuje opis objawów i ich datę. Karta B zawiera niezweryfik
 
 W 20 syntetycznych raportach 14 wskazuje typ dokumentu, 13 określa jego źródło, 10 oba pola. Oba: 50%; co najmniej jedno: 17/20 = 85%; żadnego: 3/20. To audyt dokumentacji, nie trafność rozpoznawania alergii. Uczestnik wskazuje dwie luki i formułuje jedno pytanie do odpowiedzialnego zespołu. Ocena dotyczy rzetelnej metryki, właściwego zakresu i nieprzekraczania kompetencji. Nie wykonujemy badań, nie pobieramy materiału, nie stosujemy diet eliminacyjnych ani prób pokarmowych. H5P pozostaje powiązany.
 
+## 10. Stacja I. Plan indywidualny, materiał ogólny i przekaz informacji
+
+Wytyczne EAACI dotyczące postępowania w potwierdzonej alergii pokarmowej IgE-zależnej [12] uwzględniają indywidualny plan opieki jako element profesjonalnego postępowania. W praktycznych uwagach autorzy wskazują konieczność dopasowania jego treści do konkretnej osoby, wieku, języka i lokalnego dostępu do pomocy. To dokument powiązany z rozpoznaniem i oceną specjalistyczną, nie ogólny artykuł ani wynik komercyjnego panelu. Wywiad może ujawnić, że osoba otrzymała wcześniej informacje, lecz nie wie, czy dokument nadal odpowiada aktualnej sytuacji. Nie należy rozciągać zaleceń na innych ludzi ani aktualizować ich samodzielnie.
+
+W fikcyjnej karcie zapisujemy rodzaj dokumentu, autora, jego datę, zakres oraz to, czy wyjaśniono wątpliwości dotyczące dostępności i języka. Nie opracowujemy planu medycznego, nie wpisujemy substancji do spożycia lub unikania, nie podajemy dawek i nie przeprowadzamy żadnych prób. Jeżeli wymagana jest aktualizacja dokumentu, kierujemy pytanie do odpowiedzialnego zespołu. Nagłe ciężkie zagrożenie wymaga natychmiastowej pomocy, nie czekania na dokument.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WŻ43 | Ogólną ulotkę przedstawiono jako spersonalizowany plan opieki. | Odróżnić rodzaj, zakres i autora dokumentu. |
+| WŻ44 | W karcie znajdują się dwie wersje z różnymi datami bez potwierdzenia aktualności. | Zachować obie metryki, przekazać pytanie właściwemu zespołowi. |
+| WŻ45 | Osoba zgłasza trudność z odczytaniem dokumentu w obcym języku. | Rozpoznać potrzebę dostępnej informacji i właściwego wsparcia. |
+| WŻ46 | Plan innej osoby uznano za wystarczający dla kolejnego pacjenta. | Nie przenosić indywidualnych ustaleń. |
+| WŻ47 | Wpis o planowanej konsultacji nazwano wykonanym przeglądem dokumentu. | Rozróżnić etapy i stan potwierdzenia. |
+| WŻ48 | W modelu występują nagłe objawy ciężkiego zagrożenia. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999, nie oczekiwać na dokument. |
+
+W 15 umownych kartach 12 wskazuje typ dokumentu, 10 datę i źródło, osiem oba. Oba: 8/15 = 53,3%; co najmniej jedno: 14/15; żadnego: 1/15. To miernik kompletności zapisu, nie poprawności opieki. Uczestnik poprawia dwa fikcyjne zapisy i formułuje pytanie o dostępność planu, bez tworzenia jego treści. Zachowany H5P służy powtórzeniu metodyki wywiadu.
+
 ## Źródła
 
 1. NICE. [Food allergy in under 19s: assessment and diagnosis, CG116, §1.1.3](https://www.nice.org.uk/guidance/cg116/chapter/Recommendations), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji.
@@ -197,5 +214,7 @@ W 20 syntetycznych raportach 14 wskazuje typ dokumentu, 13 określa jego źród�
 9. NICE. [CG116, §1.1.19](https://www.nice.org.uk/guidance/cg116/chapter/Recommendations), EN, zakres pediatryczny.
 10. AAAAI. [The myth of IgG food panel testing](https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/igg-food-test), EN; materiał edukacyjny instytucji specjalistycznej.
 11. AAAAI Adverse Reactions to Foods Committee. [Support of the EAACI position paper on IgG4](https://www.aaaai.org/aaaai/media/medialibrary/pdf%20documents/practice%20and%20parameters/eacci-igg4-2010.pdf#page=1), 2010, EN. Odczyt wszystkich 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+12. EAACI. [Guidelines on the Management of IgE-Mediated Food Allergy, practical implications, s. 20](https://pmc.ncbi.nlm.nih.gov/articles/PMC11724237/pdf/#page=7), EN; odsyłacz do źródła, odczyt 28.12.2026. Nie reprodukowano planów klinicznych.
 
 Cel rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna i pedagogiczna oraz import Moodle otwarte.
