@@ -107,6 +107,25 @@ W 16 modelowych kartach 12 określa odbiorcę, 10 status przejęcia, siedem oba.
 
 [H5P: cztery pola przekazania transportowego](h5p/08_11_cztery_pola_przekazania_transportowego.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Pakiet content-only, renderowanie i import otwarte.
 
+## 7.2. Pracownia E. Czas przybycia, stan przy przyjęciu i zakończenie dokumentacji
+
+Lista WHO Acute Transfer Checklist [3] zawiera w części końcowej pytanie o potwierdzenie przybycia, jego czas oraz stan chorego. Są to osobne informacje, a nie trzy nazwy tego samego zdarzenia. W dokumentacji dydaktycznej odróżniamy czas planowany, czas potwierdzonego zdarzenia oraz moment wprowadzenia informacji do rejestru. Aktualna informacja o stanie musi mieć źródło i czas. Samo odnotowanie przybycia nie dowodzi stabilności klinicznej ani prawidłowości wcześniejszego zabezpieczenia. W rozdziale 21 wytycznych ICS/FICM [2] przekazanie opieki jest odrębnym etapem. Nie opieramy rzeczywistych decyzji o transporcie na statusie ćwiczeniowej tabeli.
+
+### Stacja E1. Różne znaczenia czasu
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| TR13 | Wcześniejszą przewidywaną godzinę przyjazdu wpisano jako godzinę rzeczywistą. | Zachować przewidywanie odrębnie od potwierdzonego zdarzenia. |
+| TR14 | Potwierdzono przybycie, lecz w rejestrze nie ma opisu stanu. | Oznaczyć brak; nie wnioskować o dobrym stanie. |
+| TR15 | Dokument o przybyciu sporządzono później niż sam transfer. | Rozdzielić czas zdarzenia i czas wpisu. |
+| TR16 | Opis stanu przed przekazaniem przepisano jako opis stanu po przyjęciu. | Zachować pochodzenie i datę; nie uznawać dawnej oceny za nową. |
+| TR17 | Wewnętrzny rejestr uznano za dowód poinformowania uprawnionej osoby bliskiej. | Rozróżnić status dokumentu i potwierdzony kontakt, szanując prywatność. |
+| TR18 | Fikcyjna karta zawiera bezpośrednie zagrożenie życia w trakcie uzgadniania informacji. | Przy faktycznym zagrożeniu natychmiast uzyskać pomoc, nie czekać na uzupełnienie karty. |
+
+### Stacja E2. Jakość dokumentacji
+
+W wymyślonym zestawieniu 20 rekordów 16 ma potwierdzony czas przybycia, 13 odrębny opis stanu po przybyciu, 11 oba. Oba: 55%; tylko czas: 5; tylko opis: 2; brak obu: 2. To kompletność zapisów, a nie odsetek bezpiecznych transferów. Uczestnik poprawia dwa rekordy, wskazując źródło, czas, brak oraz odpowiedzialny zespół. Po dwa punkty za kartę i cztery za rachunek z ograniczeniami. Nie wykonujemy transportu ani działań na osobach, nie obsługujemy aparatury. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. Intensive Care Society. Guidance on the Transfer of the Critically Ill Adult. Wyd. 5. 2026. [Aktualizacja i publikacja](https://ics.ac.uk/resource/new-edition-of-the-guidance-on-the-transfer-of-the-critically-ill-adult-is-now-published.html).
@@ -116,5 +135,7 @@ W 16 modelowych kartach 12 określa odbiorcę, 10 status przejęcia, siedem oba.
 
 5. AHRQ. [TeamSTEPPS: Handoff](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html), EN.
 6. WHO. [Prehospital emergency care – operational guidance for ambulance systems](https://www.who.int/publications/i/item/9789240114067), 2025, EN; [sekcja 2.6.25](https://iris.who.int/bitstream/handle/10665/382772/9789240114067-eng.pdf?sequence=1#page=122). Ponownie odczytano [ICS/FICM 2026, rozdz. 21](https://www.ficm.ac.uk/sites/ficm/files/documents/2026-04/The%20Transfer%20Of%20The%20Critically%20Ill%20Adult_edition5_2026_FINALs.pdf#page=52), 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+7. WHO. [Acute Transfer Checklist, część końcowa – potwierdzenie przybycia](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/ect/acute-transfer-checklist.pdf#page=1), EN, ponowny odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
 
 Materiał dydaktyczny do niezależnej recenzji klinicznej, dostosowania do procedur lokalnych i próby importu Moodle.
