@@ -79,6 +79,25 @@ Art. 72 ust. 1 określa zasadniczy pięcioletni okres zachowania podstawowych do
 
 Dla fikcyjnego dokumentu ewidencji sporządzonego w 2026 r. punkt odniesienia z art. 72 ust. 1 to 31.12.2026, a pięć lat kończy się z końcem 2031 r. Jeśli karta sprawozdawcza dotyczy 2025 r., ale została sporządzona w 2026 r., w modelu porównaj odmienny punkt odniesienia art. 78 ust. 1. Nie usuwaj żadnych rzeczywistych dokumentów. Ocena (8 pkt): rodzaj dokumentu, właściwe źródło, rachunek i wyjątki po dwa punkty. H5P pozostaje powiązany; żadnych rzeczywistych operacji BDO ani postępowania z odpadami.
 
+## 7. Pracownia D. Awaria BDO a lokalny brak dostępu
+
+Art. 67 ust. 7–11 ustawy o odpadach [7] przewiduje odrębne zasady dla awarii systemu BDO, która uniemożliwia sporządzanie dokumentów ewidencyjnych zgodnie z normalnym trybem. W czasie takiej awarii dokumenty mogą być sporządzane poza systemem, a dane z właściwych kart wymagają uzupełnienia w BDO bez zbędnej zwłoki po ustaniu awarii, najpóźniej w ciągu 30 dni. Nie należy traktować tego okresu jako zwyczajnego terminu prowadzenia ewidencji. Administrator publikuje informację o okresie awarii, gdy pozwalają na to warunki techniczne. Objaśnienie BDO zaktualizowane 23.07.2026 [8] odróżnia lokalny brak prądu lub internetu od awarii centralnego systemu. Sam lokalny problem nie daje uprawnienia do zastosowania awaryjnego trybu na podstawie art. 67 ust. 7.
+
+### Stacja D1. Rozróżnienie stanów
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| OD13 | W gabinecie uszkodził się router, ale centralny system działa. | Nie utożsamiać lokalnego problemu z awarią BDO. |
+| OD14 | Opis awarii nie zawiera czasu jej ustania. | Nie wyznaczać terminu uzupełnienia na podstawie domysłu; ustalić źródło. |
+| OD15 | Papierowy zapis powstał w trybie awaryjnym, lecz uznano go za potwierdzenie późniejszego uzupełnienia elektronicznego. | Zachować odrębne statusy dokumentów. |
+| OD16 | Po przywróceniu systemu przyjęto, że można zawsze czekać pełne 30 dni. | Odróżnić obowiązek niezwłocznego uzupełnienia i maksymalną granicę. |
+| OD17 | Wewnętrzny brak danych nazwano awarią centralną. | Rozpoznać różne przyczyny i nie nadużywać wyjątku. |
+| OD18 | Zasadę o kartach ewidencyjnych przeniesiono automatycznie na wszystkie sprawozdania. | Sprawdzić przedmiot normy; art. 76 ust. 2a dotyczy sprawozdań odrębnie. |
+
+### Stacja D2. Sprawdzanie śladu uzupełnienia
+
+W fikcyjnym rejestrze 12 dokumentów dziewięć ma potwierdzony zapis utworzenia, osiem potwierdzony zapis uzupełnienia w systemie, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. Wynik opisuje kompletność modelowego śladu, a nie dopełnienie obowiązków prawnych. Uczestnik określa różnicę między zdarzeniem, źródłem potwierdzenia i statusem zapisu. Nie logujemy się do BDO, nie wystawiamy dokumentów ani nie operujemy na rzeczywistych odpadach. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o odpadach, tekst jednolity Dz.U. 2026 poz. 1328](https://eli.gov.pl/eli/DU/2026/1328/ogl/pol), PL, art. 3, 17, 27, 50 i 66–72; sprawdzić późniejsze zmiany.
@@ -88,6 +107,9 @@ Dla fikcyjnego dokumentu ewidencji sporządzonego w 2026 r. punkt odniesienia z 
 5. [Rozporządzenie w sprawie rodzajów i ilości odpadów, dla których nie ma obowiązku prowadzenia ewidencji, Dz.U. 2024 poz. 1644](https://eli.gov.pl/eli/DU/2024/1644/ogl/pol), PL.
 
 6. [Ustawa o odpadach, Dz.U. 2026 poz. 1328, art. 69–72, s. 65–66](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf#page=65), oraz [art. 78, s. 76](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf#page=76), PL; [BDO – potwierdzenie przejęcia](https://bdo.mos.gov.pl/pytania-i-odpowiedzi/czy-konieczne-jest-potwierdzanie-kazdej-kpo-kpok-w-systemie-przez-podmiot-przejmujacy/), PL. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów, w sprawie indywidualnej sprawdzić późniejsze zmiany.
+
+7. [Ustawa o odpadach, Dz.U. 2026 poz. 1328, art. 67 ust. 7–11, s. 64–65](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf#page=64) i [art. 76 ust. 2a, s. 76](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf#page=76), PL.
+8. BDO. [Brak energii elektrycznej lub internetu](https://bdo.mos.gov.pl/pytania-i-odpowiedzi/co-zrobic-w-przypadku-braku-energii-elektrycznej-awarii-internetu-lub-stalego-braku-dostepu-do-internetu/), PL, aktualizacja 23.07.2026; odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; niezależna weryfikacja prawna, BHP i test Moodle pozostają otwarte.
 
