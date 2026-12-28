@@ -85,6 +85,27 @@ W bezpiecznym fikcyjnym zadaniu organizacyjnym uczestnik otrzymuje zapis: „Dru
 
 W 16 modelowych odpowiedziach 12 oddziela uczucie od przypisywanego zamiaru, 10 dopuszcza wolną odpowiedź, osiem oba. Oba: 50%; co najmniej jedno: 14/16; żadnego: 2/16. Oceniana jest wyłącznie kompletność zadania. Uczestnik poprawia dwa zdania i wskazuje warunek, w którym bezpieczniejszą odpowiedzią będzie przerwanie rozmowy. Dotychczasowy H5P pozostaje powiązany.
 
+## 7. Pracownia E. Komunikowanie potrzeby bez ujawniania cudzej historii
+
+KKK 2488–2489 opisuje moralne znaczenie oceny, komu i w jakim zakresie należy przekazać informację, z uwzględnieniem prawdy, miłości bliźniego i bezpieczeństwa. Odpowiedź na pytanie o potrzebę nie musi zawierać wszystkich szczegółów życia osobistego. Przykładowo można poprosić o dostępniejszą formę spotkania bez publicznego wymieniania okoliczności zdrowotnych. Nie wolno jednak mylić dyskrecji z zatajeniem krzywdy przed osobą odpowiedzialną za ochronę. W sytuacji faktycznego zagrożenia bezpieczeństwo i właściwa pomoc mają pierwszeństwo. KKK nie zastępuje obowiązujących przepisów i procedur ochrony.
+
+*Fratelli tutti* 203 podkreśla możliwość wysłuchania racji drugiego człowieka nawet przy zachowaniu odmiennych przekonań. W pracowni uczymy się również odpowiadać na odmowę ujawnienia prywatnej informacji bez traktowania jej jako dowodu złych zamiarów.
+
+### Stacja E1. Informacja wystarczająca do uzgodnienia
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KP19 | Osoba prosi o cichsze miejsce, grupa domaga się jej historii zdrowotnej. | Uzgodnić potrzebę bez publicznego pozyskiwania zbędnych danych. |
+| KP20 | W rozmowie ktoś przytacza niepowiązane dane osoby trzeciej. | Powrócić do istotnej kwestii i chronić prywatność. |
+| KP21 | Odmowę wyjaśnienia osobistych przyczyn potraktowano jako wyraz braku zaufania. | Uszanować granicę, nie oceniać intencji. |
+| KP22 | Fikcyjna prośba o zmianę formy spotkania jest niejasna. | Zapytać, jaka zmiana jest potrzebna, bez wymogu zwierzeń. |
+| KP23 | Rozbieżne poglądy uznano za przeszkodę we wspólnym rozwiązaniu organizacyjnym. | Poszukać konkretnego wspólnego działania z zachowaniem odmiennych stanowisk. |
+| KP24 | Model zachęca do milczenia o niebezpieczeństwie dla reputacji grupy. | Nie utożsamiać ochrony prywatności z ukrywaniem zagrożenia; skorzystać z właściwej pomocy. |
+
+### Stacja E2. Odróżnienie treści od kanału
+
+Na fikcyjnej karcie zapisano trzy pola: cel rozmowy, konieczna informacja i odpowiedni odbiorca. Uczestnik poprawia dwa nadmiernie szczegółowe komunikaty, a następnie wskazuje przykład, w którym konieczne jest przekazanie informacji właściwej osobie dla ochrony bezpieczeństwa. Nie dokonuje indywidualnych rozstrzygnięć prawnych i nie opisuje własnych doświadczeń. Ocena dotyczy przejrzystości, odpowiedzialności i szacunku dla wolności odpowiedzi. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–141](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
@@ -93,5 +114,7 @@ W 16 modelowych odpowiedziach 12 oddziela uczucie od przypisywanego zamiaru, 10 
 3. Franciszek. [Amoris laetitia, 137–139, 241–242](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
 
 4. [Amoris laetitia 139–141, PL](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=43) oraz [KKK 1767–1768, EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_5/ii_passions_and_moral_life.html), odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+5. [KKK 2488–2489 – poszanowanie prawdy](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), EN; [Fratelli tutti 203](https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), IT. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja otwarta.
