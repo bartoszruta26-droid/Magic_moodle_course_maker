@@ -66,6 +66,7 @@ Proponowany wymiar: 240 godzin (120 teorii, 120 praktyki).
 [Opracowanie i pracownia](2_7_wywiad_farmakologiczny.md) · [H5P](h5p/02_07_cztery_pola_wywiadu_farmakologicznego.h5p) — w rozbudowie i do recenzji.
 
 ### 2.8. Wywiad zawodowy
+- [Materiał praktyczny](2_8_wywiad_zawodowy.md) · [H5P do pilotażu](h5p/02_08_cztery_pola_wywiadu_zawodowego.h5p)
 
 ### 2.9. Ekspozycja domowa
 
