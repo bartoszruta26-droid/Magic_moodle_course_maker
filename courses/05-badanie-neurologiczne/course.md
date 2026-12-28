@@ -1479,3 +1479,5 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - [13.4 — H5P: cztery pola wiarygodności preparatu roślinnego](h5p/13_04_cztery_pola_wiarygodnosci.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
 
 - [5.7 — H5P: cztery pola bezpiecznego odczytu mapy czucia](h5p/05_07_cztery_pola_opisu_czucia.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
+
+- [13.5 — H5P: cztery pola realizacji](h5p/13_05_cztery_pola_realizacji.h5p) — ćwiczenie syntetyczne, bez testu Moodle.

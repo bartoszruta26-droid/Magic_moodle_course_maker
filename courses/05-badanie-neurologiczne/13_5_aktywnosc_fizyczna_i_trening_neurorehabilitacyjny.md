@@ -1027,7 +1027,7 @@ Pacjent ma osłabione czucie stóp, chwiejny chód i modzele na podeszwach.
 
 ### Stacja 1. Kwalifikacja do treningu aerobowego
 
-**Zadanie:** przeprowadź krótki wywiad, określ najważniejsze czynniki ryzyka i zdecyduj, czy pacjent może rozpocząć zaplanowany wysiłek.
+**Zadanie:** na podstawie fikcyjnego wywiadu wskaż czynniki ryzyka, braki danych i pytania do osoby uprawnionej do kwalifikacji. Nie przeprowadzaj badania ani nie rozstrzygaj klinicznej zgody na wysiłek.
 
 **Oceniane elementy:**
 - pytania o objawy sercowo-oddechowe i omdlenia;
@@ -1039,7 +1039,7 @@ Pacjent ma osłabione czucie stóp, chwiejny chód i modzele na podeszwach.
 
 ### Stacja 2. Dobór FITT-VP
 
-**Zadanie:** dla pacjenta z przewlekłym ograniczeniem chodu zaproponuj ramowy program obejmujący cel, częstość, intensywność, czas, rodzaj, objętość i progresję.
+**Zadanie:** na podstawie fikcyjnego planu sporządzonego przez zespół kliniczny rozpoznaj elementy FITT-VP oraz brakujące pola. Nie dobieraj ani nie zmieniaj dawki.
 
 **Oceniane elementy:**
 - cel funkcjonalny;
@@ -1051,7 +1051,7 @@ Pacjent ma osłabione czucie stóp, chwiejny chód i modzele na podeszwach.
 
 ### Stacja 3. Asekuracja i trening równowagi
 
-**Zadanie:** przygotuj stanowisko i przeprowadź prostą próbę przenoszenia ciężaru u pacjenta z ryzykiem upadku.
+**Zadanie:** przeanalizuj fikcyjny opis stanowiska oraz dokumentację próby; wskaż potencjalne luki, odpowiedzialność i potrzebę przekazania informacji. Nie wykonuj próby na osobie.
 
 **Oceniane elementy:**
 - przygotowanie otoczenia;
@@ -1063,7 +1063,7 @@ Pacjent ma osłabione czucie stóp, chwiejny chód i modzele na podeszwach.
 
 ### Stacja 4. Reakcja na objawy alarmowe
 
-**Zadanie:** w trakcie ćwiczeń pacjent zgłasza ucisk w klatce piersiowej i zawroty głowy. Przedstaw postępowanie.
+**Zadanie:** fikcyjna karta opisuje zgłoszenie ucisku w klatce piersiowej i zawrotów głowy. Wskaż potrzebę pilnej pomocy i informacje do przekazania; nie odgrywaj objawów ani interwencji.
 
 **Oceniane elementy:**
 - natychmiastowe przerwanie wysiłku;
@@ -1275,3 +1275,27 @@ Wartościowe postępowanie łączy rzetelną wiedzę, szacunek dla autonomii pac
 - European Stroke Organisation – wytyczne rehabilitacji ruchowej po udarze: https://journals.sagepub.com/doi/full/10.1177/23969873251338142
 
 **Uwaga końcowa:** źródła należy sprawdzać przed wykorzystaniem dydaktycznym i klinicznym, ponieważ zalecenia, wersje narzędzi oraz zakres dowodów mogą ulegać zmianom. W praktyce należy stosować aktualne lokalne procedury, zakres kompetencji zawodowych i indywidualne zalecenia zespołu prowadzącego.
+
+## 28. Pracownia dokumentacyjna: plan, realizacja, modyfikacja, wynik
+
+W badaniach nad rehabilitacją samo stwierdzenie, że uczestnicy odbywali trening, nie pozwala ustalić faktycznie realizowanej interwencji. TIDieR (Hoffmann i wsp., 2014, pozycje 8–12) oddziela opis dawki i sposobu personalizacji od modyfikacji oraz od pomiaru zgodności realizacji z planem. CERT (Slade i wsp., 2016, pozycje 4–5, 11 i 16) dopełnia tę perspektywę przez opis nadzoru, pomiar przestrzegania programu i zdarzenia niepożądane. Są to standardy raportowania badań, nie normy kwalifikacji pacjenta do wysiłku. Ułatwiają krytyczną ocenę dokumentacji, nie ustalają właściwej dawki dla osoby.
+
+W stacji wykorzystujemy tylko zanonimizowane fikcyjne karty, bez prób ruchowych. Oceniając kompletność rejestru, należy zachować odrębne jednostki i mianowniki. Frekwencja nie określa wykonanej aktywności, a większy odsetek wykonania planu nie jest samodzielnym dowodem bezpieczeństwa ani skuteczności. Uzasadniona zmiana programu przez zespół kliniczny może być właściwa; nie należy kwalifikować jej jako niepowodzenia tylko dlatego, że różni się od pierwotnego planu.
+
+| Karta | Dane modelowe - wyłącznie dokumentacja | Rozwiązanie |
+|---|---|---|
+| R1 | Plan 12 wizyt, obecność na 9, brak danych o przebiegu. | Frekwencja 75%; rzeczywista realizacja programu nieustalona. |
+| R2 | W sześciu kartach zapisano wykonanie, w trzech tylko plan i w jednej brak danych. | 6/10 kart z zapisem wykonania; nie 90%. |
+| R3 | Plan uległ zmianie; wersja dokumentu nie ma daty. | Zachować obie wersje, odnotować nieustaloną chronologię. |
+| R4 | Wizyta zakończona wcześniej, odnotowano nowe objawy. | Nie utożsamiać skrócenia z brakiem współpracy; przekazać informację zespołowi. |
+| R5 | Zdalny formularz ma wpis „ukończono”, a zakres nadzoru nieznany. | Oddzielić deklarację od sposobu jej weryfikacji. |
+| R6 | Poprawa wyniku jednej próby, brak danych o codziennym funkcjonowaniu. | Wniosek ograniczyć do mierzonego wyniku; nie uogólniać efektu. |
+
+W modelowym audycie oceniamy za każdą kartę poprawny mianownik, rozdzielenie faktu i interpretacji oraz ochronę autonomii, maksymalnie trzy punkty. Brak danych nie jest równoważny zeru; zapis o zdarzeniu niepożądanym nie stanowi dowodu, że jego przyczyną był trening. W rzeczywistym stanie nagłym należy niezwłocznie wezwać właściwą pomoc. Żadne zadanie nie wymaga dobierania obciążeń ani podejmowania decyzji klinicznych przez uczestnika.
+
+**[Interaktywny H5P – cztery pola realizacji](h5p/13_05_cztery_pola_realizacji.h5p).** Plansza z hotspotami, cztery obrazy etapów, animacja GIF bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet content-only, zależności wskazane w manifeście; render i import Moodle wymagają testu.
+
+Źródła dodatkowe, EN, odczyt 28.12.2026, odsyłacze bez reprodukcji:
+
+- Hoffmann TC, et al. Better reporting of interventions: TIDieR checklist and guide. BMJ. 2014;348:g1687. https://doi.org/10.1136/bmj.g1687
+- Slade SC, Dionne CE, Underwood M, Buchbinder R. Consensus on Exercise Reporting Template (CERT): Explanation and Elaboration Statement. Br J Sports Med. 2016;50:1428–1437. https://doi.org/10.1136/bjsports-2016-096651
