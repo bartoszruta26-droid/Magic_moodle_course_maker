@@ -1,0 +1,50 @@
+# 5.2. Rozmieszczenie zmian skórnych
+
+[Spis treści](../../course.md) · [Pracownia](praktyka.md) · [Multimedia](media.md)
+
+> Szkic dydaktyczny do niezależnego przeglądu dermatologa. Praca na wyłącznie fikcyjnych mapach i opisach. Bez oglądania, fotografowania, dotykania skóry uczestników ani ekspozycji na światło. Nie jest to instrukcja samodiagnozy.
+
+## 5.2.1. Symetria
+
+Rozmieszczenie opisuje, gdzie występują zmiany w odniesieniu do całej powierzchni ciała; konfiguracja dotyczy układu względem siebie poszczególnych zmian. Morfologia natomiast określa ich widoczne właściwości. W [DermNet, Terminology in dermatology][1] lokalizację, symetrię oraz konfigurację analizuje się jako osobne aspekty opisu. Informacja „obustronnie” nie musi oznaczać symetrii: po obu stronach mogą występować zmiany różniące się liczbą, powierzchnią lub okolicą. Oceniając syntetyczną kartę, wskaż, czy porównywane powierzchnie są odpowiadające sobie oraz co rzeczywiście udokumentowano.
+
+W opisie używamy strony lewej i prawej z perspektywy osoby badanej. Nie wnioskujemy o drugiej stronie na podstawie odwróconego obrazu z nieznanym kierunkiem. Jeżeli dokument nie określa orientacji, zachowujemy tę niepewność. Symetryczny wzorzec nie rozstrzyga rozpoznania ani wykluczenia określonej choroby.
+
+## 5.2.2. Okolice odsłonięte
+
+W niektórych zaburzeniach związanych z nadwrażliwością na światło istotne bywa zajęcie okolic eksponowanych, a względne oszczędzenie osłoniętych [2]. Taki opis jest wskazówką do zebrania dalszych informacji przez właściwy zespół, nie dowodem, że doszło do konkretnego mechanizmu. Określenie „odsłonięte” wymaga odniesienia do rzeczywistych warunków ekspozycji. Nie zakładamy, że każda część ciała zwykle przykryta odzieżą była w danym przypadku osłonięta. Jeżeli wiemy jedynie, że w modelu opisano twarz i grzbiety dłoni, pozostałe okolice mają status nieznany.
+
+Nie prowokujemy reakcji skóry promieniowaniem ani substancjami, nie odstawiamy leków i nie sugerujemy rozpoznania na podstawie samej lokalizacji. Przedstawione schematy nie zastępują oceny klinicznej.
+
+## 5.2.3. Wzorce liniowe i obrączkowate
+
+Wzorzec liniowy oznacza układ wzdłuż wyobrażonej linii, natomiast obrączkowaty opisuje formę przypominającą pierścień. Są to określenia geometryczne, nie nazwy przyczyn. Obrączkowaty opis pojedynczej zmiany może współwystępować z rozproszeniem wielu zmian na ciele. Nie należy przenosić nazwy kształtu z jednego elementu na zasięg całej obserwacji.
+
+| Pole | Pytanie do fikcyjnego dokumentu |
+|---|---|
+| Lokalizacja | Jaka okolica, strona i powierzchnia zostały wskazane? |
+| Rozmieszczenie | Czy zapis obejmuje jedną lub wiele okolic? |
+| Konfiguracja | Jak opisano ułożenie albo kształt elementów? |
+| Kontekst | Kiedy, z jakiego źródła i w jakim zakresie pochodzi opis? |
+
+~~~mermaid
+flowchart TD
+ A[Modelowy opis] --> B[Okolica i strona]
+ B --> C[Rozmieszczenie i konfiguracja]
+ C --> D{Czy zakres jest znany?}
+ D -->|Tak| E[Zapis cech i granic]
+ D -->|Nie| F[Oznacz brak danych]
+ E --> G[Recenzja opisu]
+ F --> G
+~~~
+
+Alternatywa tekstowa: najpierw identyfikujemy okolicę oraz stronę, następnie rodzaj układu; przy braku wiedzy o zakresie zapisujemy lukę. Diagram nie prowadzi do rozpoznania.
+
+Informacje o szybko postępujących zmianach, gorączce, bolesnych pęcherzach lub zajęciu błon śluzowych wymagają właściwej oceny medycznej. Przy nagłym ciężkim zagrożeniu, np. trudnościach w oddychaniu, wzywamy pomoc 112/999 [3]. Nie opóźniamy pomocy w celu uzupełniania mapy.
+
+## Źródła
+
+1. DermNet. [Terminology in dermatology](https://dermnetnz.org/topics/terminology), EN.
+2. DermNet. [Photosensitivity](https://dermnetnz.org/topics/photosensitivity), EN.
+3. American Academy of Dermatology. [Rash 101 in adults: When to seek medical treatment](https://www.aad.org/public/everyday-care/itchy-skin/rash/rash-101), EN.
+Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów lub zdjęć.

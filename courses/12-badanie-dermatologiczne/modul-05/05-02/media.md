@@ -1,0 +1,8 @@
+# Rejestr mediów 5.2
+
+- [H5P: cztery pola rozmieszczenia](rozmieszczenie.h5p). Autorski pakiet content-only, klikalna plansza, cztery etapy, GIF 3,2 s bez zapętlenia, trzy zadania z odrębnymi objaśnieniami. Schemat z ponumerowanymi polami użyty w kilku tematach; opisy dostosowane do rozmieszczenia. Alternatywa: [pracownia](praktyka.md). Renderowanie i import otwarte.
+- [DermNet, Terminology in dermatology](https://dermnetnz.org/topics/terminology), EN, część Distribution i Configuration; odsyłacz do wydawcy, prawa reprodukcji obrazów niepotwierdzone.
+- [DermNet, Photosensitivity](https://dermnetnz.org/topics/photosensitivity), EN, część o rozmieszczeniu; odsyłacz.
+- [AAD, Rash 101 in adults](https://www.aad.org/public/everyday-care/itchy-skin/rash/rash-101), EN, film i tekst wydawcy o wskazaniach do oceny medycznej; odsyłacz, nie pobierano filmu ani muzyki, nie twierdzimy, że jest na otwartej licencji.
+
+Odczyt 28.12.2026. Nie przechowujemy obrazów pacjentów.

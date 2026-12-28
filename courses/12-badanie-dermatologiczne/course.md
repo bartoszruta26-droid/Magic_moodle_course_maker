@@ -112,6 +112,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 5.2.2. Okolice odsłonięte
 - 5.2.3. Wzorce liniowe i obrączkowate
 
+[Teoria](modul-05/05-02/rozdzial.md) · [Praktyka](modul-05/05-02/praktyka.md) · [Media](modul-05/05-02/media.md) · [H5P](modul-05/05-02/rozmieszczenie.h5p)
+
 ### 5.3. Zróżnicowanie pigmentacji
 
 - 5.3.1. Barwa wyjściowa
