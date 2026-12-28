@@ -1069,7 +1069,7 @@ Jeżeli występują dodatnie cechy zaburzenia czynnościowego, należy rozpoznaw
 
 ### Stacja 1. Wywiad i mapa bólu neuropatycznego
 
-**Zadanie:** przeprowadzić ukierunkowany wywiad z pacjentem zgłaszającym pieczenie i wyładowania w stopie.
+**Zadanie:** przeanalizować fikcyjną kartę wywiadu dotyczącą pieczenia i wyładowań w stopie; bez badania osoby.
 
 **Oceniane elementy:**
 - wybranie bólu indeksowego;
@@ -1083,13 +1083,13 @@ Jeżeli występują dodatnie cechy zaburzenia czynnościowego, należy rozpoznaw
 
 ### Stacja 2. Badanie allodynii
 
-**Zadanie:** ocenić reakcję na delikatny bodziec mechaniczny w obszarze objawowym i referencyjnym.
+**Zadanie:** porównać dwa fikcyjne opisy odpowiedzi na bodziec; nie stosować bodźców na osobach.
 
 **Oceniane elementy:**
 - uzyskanie zgody;
-- demonstracja bodźca;
-- zastosowanie porównywalnego bodźca;
-- unikanie nadmiernego ucisku;
+- rozpoznanie opisanego bodźca i jego porównywalności;
+- identyfikacja braków danych;
+- zaznaczenie zakazu wywoływania bólu w tym ćwiczeniu;
 - rozróżnienie bólu od nieprzyjemnego, ale niebolesnego odczucia;
 - zapis topografii i jakości odpowiedzi.
 
@@ -1110,13 +1110,13 @@ Jeżeli występują dodatnie cechy zaburzenia czynnościowego, należy rozpoznaw
 
 ### Stacja 4. Rozróżnienie bólu fantomowego i kikuta
 
-**Zadanie:** ocenić osobę po amputacji zgłaszającą ból w nieobecnej stopie i miejscowy ból kikuta.
+**Zadanie:** przeanalizować fikcyjną dokumentację po amputacji, bez oglądania lub badania rzeczywistej osoby.
 
 **Oceniane elementy:**
 - rozdzielenie trzech kategorii doznań;
 - zebranie danych o protezie;
-- oglądanie kikuta;
-- poszukiwanie zakażenia, niedokrwienia i uszkodzeń skóry;
+- analiza opisu oglądania w modelowej karcie;
+- rozpoznanie wzmiankowanych sygnałów alarmowych wymagających profesjonalnej oceny;
 - osobna dokumentacja obu dolegliwości;
 - wskazanie potrzeby konsultacji w razie czerwonych flag.
 
@@ -1324,6 +1324,21 @@ Rzetelna ocena bólu wymaga szacunku dla relacji pacjenta, precyzji w badaniu i 
 
 ---
 
+## 20a. Pracownia dokumentacyjna: opis nie przesądza mechanizmu
+
+IASP rozróżnia allodynię i hiperalgezję jako zjawiska kliniczne, które same nie identyfikują fizjologicznego mechanizmu. W analizie fikcyjnego opisu oddzielamy bodziec, odczucie, kontekst oraz wniosek. Allodynia dotyczy bólu przy bodźcu zwykle niebolesnym; hiperalgezja zwiększonej odpowiedzi bólowej przy bodźcu zwykle bolesnym. Nie przypisujemy rozpoznania wyłącznie na podstawie deskryptora i nie wykonujemy prób na osobach.
+
+| Karta | Modelowy opis | Wniosek |
+|---|---|---|
+| B1 | Dotyk ubrania opisano jako bolesny. | Zapisać kontekst i relację; bez rozstrzygania etiologii. |
+| B2 | Zwykle bolesny bodziec opisano jako wyjątkowo bolesny. | Fenomen hiperalgezji, nie automatyczny dowód mechanizmu. |
+| B3 | Dotyk był nieprzyjemny, ale nie bolesny. | Nie klasyfikować jako allodynii. |
+| B4 | W raporcie jest tylko słowo pieczenie. | Nie wystarcza do rozpoznania bólu neuropatycznego. |
+| B5 | W dwóch zapisach nie podano warunków porównania. | Zaznaczyć ograniczenie porównywalności. |
+| B6 | Fikcyjna osoba zgłasza nagły narastający niedowład. | W realnym przypadku pilna właściwa pomoc; nie kontynuować ćwiczenia. |
+
+Z dziesięciu modelowych raportów siedem opisuje bodziec, pięć opisuje odczucie, cztery oba: 40% z oboma, 80% z co najmniej jednym. To kompletność dokumentacji, nie częstość rozpoznania. [H5P: cztery pola opisu bólu](h5p/05_09_cztery_pola_opisu_bolu.h5p) łączy hotspoty, cztery obrazy, autorski GIF i trzy zadania z wyjaśnieniami. Alternatywa: powyższa tabela. Pakiet content-only, renderowanie i import otwarte.
+
 ## 21. Bibliografia
 
 1. International Association for the Study of Pain. **Identifying Neuropathic Pain in the Clinic: A Guide for Clinicians.** IASP Global Year 2026; opublikowano 6 kwietnia 2026. Dostęp: https://www.iasp-pain.org/resources/fact-sheets/identifying-neuropathic-pain-in-the-clinic-a-guide-for-clinicians/
@@ -1373,6 +1388,8 @@ Rzetelna ocena bólu wymaga szacunku dla relacji pacjenta, precyzji w badaniu i 
 23. Truini A. Objective Evidence in Neuropathic Pain Classification. *Eur J Pain.* 2026;30(9):e70421. doi:10.1002/ejp.70421. Dostęp: https://pubmed.ncbi.nlm.nih.gov/42862056/
 
 24. Bouhassira D, Attal N. Response to Andrea Truini: Diagnosing a Lesion or Diagnosing Neuropathic Pain? *Eur J Pain.* 2026;30(10):e70435. doi:10.1002/ejp.70435. Dostęp: https://pubmed.ncbi.nlm.nih.gov/42902819/
+
+25. IASP. [Allodynia and Hyperalgesia in Neuropathic Pain](https://www.iasp-pain.org/resources/fact-sheets/allodynia-and-hyperalgesia-in-neuropathic-pain/) oraz [Terminology](https://www.iasp-pain.org/resources/terminology/), EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji.
 
 ### Uwagi do bibliografii i stosowania narzędzi
 
