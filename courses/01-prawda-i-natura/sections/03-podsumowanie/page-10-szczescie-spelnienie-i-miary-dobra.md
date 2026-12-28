@@ -217,3 +217,77 @@ Każde zadanie: 0 pkt za pominięcie istotnego rozróżnienia, 1 pkt za części
 Dostępność publicznych stron i temat sprawdzono 25 grudnia 2026 r. Wersje językowe i kanały medialne służą porównaniu przekazu i nie są odrębnymi dowodami prawdziwości doktryny. Materiał autorski nie reprodukuje nagrań, tłumaczeń ani materiałów ilustracyjnych. Przed zajęciami prowadzący może ponownie sprawdzić linki oraz zaoferować tekstowe odpowiedniki ćwiczeń.
 
 **Wniosek:** zdolność rozróżniania szczęścia, przyjemności, powodzenia, cnoty i szczęśliwości umożliwia uczciwą rozmowę o sensie życia. Nie stawiamy celu zdobycia jak największej liczby punktów w rankingu osób. Uczymy się rozpoznawać dobra, ograniczenia i uzasadnienia bez odbierania komukolwiek godności.
+
+
+## 10. 🌿 Dwa znaczenia miłości siebie: wybór dobra a pierwszeństwo korzyści
+
+**Cel pracowni.** Rozpoznać, kiedy wspólne słowo oznacza dwa różne przedmioty oceny, a nie dwie sprzeczne odpowiedzi na to samo pytanie. Pracujemy na deklaracjach z fikcyjnego katalogu wystawy. Nie oceniamy rzeczywistych osób, ich wnętrza, relacji, zdrowia, religijności ani gotowości do poświęcenia. Nie jest to wskazówka dotycząca finansów, prawa lub postępowania w niebezpieczeństwie.
+
+### 10.1. 📖 Lektura źródłowa
+
+W [Etyce nikomachejskiej IX.8, 1168b–1169b](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0086.tlg010.perseus-eng2%3A9/) Arystoteles rozważa pozorną sprzeczność: ludzie krytykują miłość siebie (philautia), a równocześnie uznają relację do własnego dobra za ważny element przyjaźni. Rozwiązanie polega na odróżnieniu przedmiotu dążenia. Autor zauważa, że w użyciu potocznym ganimy szczególnie przypisywanie sobie nieproporcjonalnie wielkiej części pieniędzy, zaszczytów czy przyjemności. Inne znaczenie wiąże z wybieraniem tego, co uznaje za szlachetne, rozumne i zgodne z cnotą. W drugim sensie dobro własnego działania nie musi konkurować z dobrem innych.
+
+Nie chodzi o ogólną regułę, że każda własna korzyść jest zła ani że rezygnacja z korzyści zawsze jest dobra. Arystoteles formułuje historyczny argument w określonym systemie etyki, a nie współczesne zalecenie narażania siebie czy wymagania wyrzeczeń od innych. Jego przykłady skrajne pozostawiamy poza praktyką tej lekcji. W analizie zachowujemy wyłącznie rozróżnienie między przedmiotem dążenia a jego oceną w ramach argumentu filozoficznego. Uczestnik może krytycznie przedstawić to stanowisko, bez obowiązku przyjęcia go jako osobistego wyznania.
+
+Odrębnie [Katechizm Kościoła Katolickiego 1804 i 1807](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html) ujmuje cnoty ludzkie jako trwałe dyspozycje i opisuje sprawiedliwość w odniesieniu do tego, co należy się Bogu i bliźniemu. Nie wyprowadza się stąd przepisów dzisiejszego prawa ani testu wartości konkretnej osoby. Poniższe pola są autorską metodą lektury, nie terminologią Katechizmu.
+
+| Pole | Co czytamy? | Granica |
+|---|---|---|
+| K — korzyść | Deklaracja pierwszeństwa w uzyskaniu dobra zewnętrznego | Nie każdy własny udział jest nieproporcjonalny |
+| R — racja | Podane uzasadnienie wyboru działania | Nie dopowiadamy motywacji |
+| W — wspólne warunki | Ustalona reguła użycia dobra i skutki opisane na kartach | To fikcyjna reguła, nie obowiązujące prawo |
+| G — granica | Co naprawdę wynika z opisu | Nie przypisujemy cnoty ani wady osobie |
+
+```mermaid
+flowchart TD
+ K["📦 K: co ma zostać uzyskane?"] --> R["📖 R: jaka racja jest podana?"]
+ R --> W["🤝 W: wspólne warunki"]
+ W --> G["📝 G: wniosek ograniczony do karty"]
+```
+
+**Tekstowy odpowiednik:** rozpoznaj przedmiot dążenia, odczytaj rację i warunki wspólnego projektu, sformułuj ograniczony wniosek. Te pola nie tworzą rankingu osób.
+
+![K, R, W, G: korzyść, racja, wspólne warunki i granica wnioskowania](h5p-01/mapa_dwoch_znaczen_philautia.svg)
+
+### 10.2. 🧩 Rozwiązany przykład W — trzy zatwierdzone podpisy
+
+Projekt pokazuje trzy oryginalne rysunki: A, B i C. Zasada tej fikcyjnej wystawy brzmi: każdy podpis wskazuje dokładnie autora i opisuje właściwy rysunek. Karta X zawiera propozycję: „Dopiszmy do rysunku B jeszcze symbol autora A, bo A zyska na widoczności”. Karta Y brzmi: „Zachowajmy wszystkie trzy poprawne podpisy, także własny, ponieważ zależy nam na prawdziwości katalogu”. Karta Z mówi jedynie: „Zachowano podpisy”.
+
+W X przedmiotem żądania jest dodatkowe uznanie, ale jawnie ustalona reguła wystawy nie uzasadnia tego podpisu. W Y dążenie do zachowania własnego poprawnego wkładu łączy się z zachowaniem wkładu innych. W Z nie zapisano celu: wynik jest zgodny z regułą, lecz nie wolno dopisać do niego deklaracji z Y. Tak rozpoznajemy różnicę znaczeń słowa „korzyść”, nie dokonujemy oceny czyjegoś charakteru. Dodatkowo X nie dowodzi, czy w ogóle doszło do zmiany podpisu: to propozycja, nie raport wykonania.
+
+### 10.3. ✍️ Sześć zadań na papierze
+
+**A. Zmiana tytułu.** Reguła R1 przewiduje, że na stronie tytułowej stoją obok siebie trzy równorzędne symbole. A1 proponuje dwa swoje symbole zamiast jednego należnego B; A2 proponuje utrzymanie trzech znaków zgodnie z regułą. Wypełnij cztery pola K/R/W/G. Pokaż, dlaczego samo zachowanie własnego znaku nie jest zawłaszczeniem.
+
+**B. Zmiana przedmiotu dążenia.** Karta B1: „chcę mieć większy podpis”; B2: „chcę przygotować trafny opis”; B3: „chcę przygotować trafny opis i mieć należny podpis”. Oznacz, które twierdzenia obejmują dobro zewnętrzne, które jakość działania, które oba. Wskaż, której dodatkowej informacji potrzebuje ocena pierwszego żądania. Nie przyjmuj, że rozmiar podpisu sam rozstrzyga sprawę.
+
+**C. To samo wykonanie.** Dwa modele przewidują identyczny katalog poprawnych podpisów. Uzasadnienie C1 wskazuje jedynie możliwość uzyskania większego bonusu w grze symbolicznej; C2 wskazuje zgodność opisu z oryginałem. Opisz różnicę w jawnych racjach. Czy fakt identycznego wykonania oznacza, że karty deklarują identyczny cel? Uzupełnij trzeci model C3, w którym rację pominięto.
+
+**D. Kontrprzykład prostego wyrzeczenia.** Karta D opisuje usunięcie własnego poprawnego podpisu bez podania powodu. Ustal, czy zmiana zwiększa kompletność katalogu według R1. Wyjaśnij, dlaczego rezygnacja z dobra zewnętrznego sama nie dowodzi wyboru szlachetnego działania. Nie projektuj realnych wyrzeczeń.
+
+**E. Zmiana jawnej reguły.** W wersji R2 katalog obejmuje wyłącznie tytuły prac, bez żadnych podpisów. W wersji R1 wymagano trzech podpisów. Karta E domaga się dopisania symbolu A w R2 i odsyła do R1. Rozpisz, która reguła dotyczy którego wydania. Czy wcześniejszy należny wpis staje się automatycznie nowym wymogiem? Jakie dane wystarczą do korekty?
+
+**F. Granica interpretacji.** W fikcyjnej notatce „wybrał to, co najlepsze” zastąp słowo „najlepsze” dwiema odmiennymi definicjami uzgodnionymi dla katalogu: największa widoczność własnego znaku oraz największa dokładność opisu. Napisz dwa zdania o przedmiocie dążenia. Dodaj trzecią wersję, w której definicji nie podano, i wskaż, dlaczego nie wolno zastosować żadnej bez wyjaśnienia.
+
+### 10.4. ✅ Klucz i rubryka
+
+- A: A1 zwiększa własny udział kosztem ustalonego udziału innego symbolu; A2 zachowuje wszystkie, w tym własny. Wniosek dotyczy tego projektu.
+- B: B1 wskazuje dobro zewnętrzne, B2 jakość działania, B3 oba. Uczciwa ocena wymaga znajomości przyjętej reguły wielkości podpisu i pozostałych warunków.
+- C: deklarowane racje różnią się, chociaż rezultat jest identyczny; przy C3 nie znamy racji. Nie ma podstaw do dopowiedzenia motywacji.
+- D: usunięcie podpisu zmniejsza kompletność według R1. Samo pozbycie się korzyści nie wystarcza do moralnej oceny czynu; warunki konkretnego modelu są istotne.
+- E: R2 nie przewiduje podpisów. R1 nie może sama rozstrzygać aktualnego wydania. Potrzebny jest zakres obowiązywania każdej wersji katalogu.
+- F: każda definicja nadaje inny sens temu samemu zdaniu. Bez ustalenia sensu opis nie rozstrzyga dążenia.
+
+Punkt za poprawne rozpoznanie jawnych danych i drugi za wyraźne wskazanie ograniczenia wnioskowania, po dwa na zadanie (12 punktów informacyjnych, bez progu kwalifikacyjnego). Przy niepełnym rozwiązaniu wróć do pola, którego nie wypełniono. Oceniane jest wyłącznie rozumowanie na kartach.
+
+**🎞️ Interaktywna mapa:** [pakiet H5P](h5p-01/mapa_dwoch_znaczen_philautia.h5p) zawiera autorską infografikę z czterema punktami odkrywania, cztery slajdy, jednorazową animację i pytania z feedbackiem. Dostępny odpowiednik tekstowy to tabela i A–F. Pakiet sprawdzany statycznie, bez importu do Moodle i bez gwarancji zgodności renderu. Materiał do recenzji dydaktycznej.
+
+### 10.5. 🌍 Źródła i materiały uzupełniające
+
+- Arystoteles, [NE IX.8, przekład W.D. Rossa w Internet Classics Archive MIT](https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html), EN, tekst historyczny; porównaj dwa znaczenia samoodniesienia.
+- Arystoteles, [NE IX.8, wydanie edukacyjne Toronto Metropolitan University](https://pressbooks.library.torontomu.ca/nicomacheanethics/chapter/8-in-what-sense-it-is-right-to-love-ones-self/), EN, publiczny rozdział internetowy; odczytaj wyraźne odniesienie do nieproporcjonalnego udziału.
+- [Gregory B. Sadler, Self-Love and Love of Friends, Philosophy Core Concepts](https://www.youtube.com/watch?v=4SlRdpDdpg4), EN, 2016, wykład, publiczna metadana; zestaw jego interpretację z tekstem.
+- [Gregory B. Sadler, On Friendship, Introduction to Philosophy](https://www.youtube.com/watch?v=VGn9d5857tA), EN, 2013, wykład z kursu Marist, publiczna metadana; osadza problem w księgach VIII–IX.
+- [Cleveland State University, True self-love](https://pressbooks.ulib.csuohio.edu/nicomacheanethics/chapter/8-true-self-love/), EN, cyfrowy materiał dydaktyczny, data publikacji nieustalona; porównanie kontekstu wybranego fragmentu.
+
+Linki zweryfikowano 28.12.2026 w publicznych wynikach i metadanych. Nie odtwarzano nagrań, nie pobierano ani nie kopiowano treści chronionych; dostęp publiczny nie oznacza prawa do ponownego użycia. Wszystkie grafiki ćwiczenia są własne. Brak potwierdzonego materiału w innych językach nie jest uzupełniany przypadkowym odsyłaczem.
