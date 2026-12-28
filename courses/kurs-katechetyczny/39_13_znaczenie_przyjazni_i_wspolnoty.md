@@ -143,6 +143,27 @@ Wymyślona grupa ma przygotować tekstowy poradnik o dostępności spotkań. Jed
 
 W fikcyjnym projekcie zaproponowano 15 zadań; 11 przyjęto, 9 wykonano i sprawdzono. Udział potwierdzonych rezultatów wśród przyjętych zadań: 9/11 ≈ 81,8%. Wśród wszystkich propozycji: 9/15 = 60%. Dwa przyjęte zadania nie są potwierdzone; cztery pozostały propozycjami. Nie wyciągamy z tego wniosku o wierze lub moralności poszczególnych osób. Po dwa punkty za karty PW19–24 i cztery za obliczenia oraz rozróżnienie odpowiedzialności od wartości osoby. Dotychczasowy H5P pozostaje powiązany z warsztatem, bez zmian.
 
+## Warsztat G. Wierność przyjacielowi a prawda i dyskrecja
+
+W [KKK 2477–2480][9] omawia się szacunek dla dobrego imienia, pochopny osąd, ujawnianie cudzych uchybień bez uzasadnienia, fałszywe oskarżenie oraz szkodliwe pochlebstwo. Przyjaźń nie usprawiedliwia wprowadzania w błąd ani popierania krzywdy. Życzliwość w rozmowie wymaga uczciwego rozróżnienia faktów, przypuszczeń i ocen. [KKK 2488–2492][10] wskazuje, że przekazywanie informacji wymaga rozeznania, uwzględnienia prywatności i bezpieczeństwa. Dyskrecja nie oznacza obietnicy milczenia w obliczu zagrożenia ani zaniechania właściwego zgłoszenia. Prowadzący nie rozstrzyga publicznie winy osób z życia uczestników. Pracuje z wymyśloną sytuacją.
+
+### Stacja G1. Korekta informacji we wspólnocie
+
+Grupa redaguje fikcyjne ogłoszenie o zadaniu wykonanym wspólnie. W pierwszej wersji zapisano, że wszystkie osoby zaakceptowały projekt. W drugiej zapisano, że dwie osoby nie odpowiedziały. W trzeciej autor dopisał, że brak odpowiedzi jest wyrazem złej woli. Uczestnik ma znaleźć nieuzasadnione twierdzenia, zachować wiadomość niezbędną do pracy i zaproponować rzetelne sprostowanie bez ujawniania prywatnych okoliczności. Wzór: „Otrzymano osiem odpowiedzi. Dwie pozostają nieznane. Nie ustalono jeszcze ostatecznego stanowiska całej grupy”. Nie trzeba w tym celu wskazywać imion.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PW25 | Przyjaciel prosi o potwierdzenie nieprawdziwego raportu. | Odmówić potwierdzenia, zaproponować uczciwą korektę. |
+| PW26 | Wspólnota powtarza domysł o intencjach nieobecnej osoby. | Wskazać brak podstaw, oddzielić zdarzenie od przypisywanego zamiaru. |
+| PW27 | Ktoś chce publicznie ujawnić informację prywatną niewnoszącą nic do projektu. | Nie rozpowszechniać jej, wyjaśnić cel potrzebnej wiadomości. |
+| PW28 | Pochwała ma skłonić przyjaciela do poparcia fałszywego twierdzenia. | Wybrać życzliwą uczciwość zamiast manipulacji. |
+| PW29 | Przeprosiny za niewłaściwą informację nie zawierają sprostowania. | Zaproponować proporcjonalną naprawę błędu i uzasadnić zakres. |
+| PW30 | Osoba zgłasza zagrożenie i obawia się utraty przyjaźni. | Zapewnić możliwość bezpiecznego uzyskania właściwej pomocy; nie wymagać milczenia. |
+
+### Stacja G2. Ocena wiadomości, nie sumienia
+
+W fikcyjnym zestawie 18 zdań 10 opisuje sprawdzony fakt, 5 hipotezę oznaczoną jako hipotezę, 3 bezpodstawne twierdzenie przedstawione jako pewność. Trzy zdania wymagają sprostowania, czyli 3/18 = 16,7% po zaokrągleniu. Nie oznacza to, że 16,7% osób jest nieuczciwych. Za każdą kartę przyznaj dwa punkty, cztery za poprawne sprostowanie i określenie ograniczenia. H5P pozostaje powiązany z rozdziałem; karty nie zmieniają jego konfiguracji.
+
 ## Źródła
 
 1. Franciszek. *Christus vivit*, 25.03.2019, 151–157, PL, odsyłacz powyżej.
@@ -160,4 +181,10 @@ W fikcyjnym projekcie zaproponowano 15 zadań; 11 przyjęto, 9 wykonano i sprawd
 [7]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/iii_responsibility_and_participation.html
 [8]: https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20190325_christus-vivit.html
 
-Odczytano 27.12.2026. Odsyłacze publiczne, bez reprodukcji dokumentów, licencje redystrybucyjne niepotwierdzone. Autorskie grafiki H5P; cel 2500–3500 słów, recenzja teologiczna i pedagogiczna oraz Moodle otwarte.
+9. KKK. [Offenses Against Truth][9], 2477–2480, EN.
+10. KKK. [Respect for the Truth][10], 2488–2492, EN.
+
+[9]: https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html
+[10]: https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html
+
+Odczytano 28.12.2026. Odsyłacze publiczne, bez reprodukcji dokumentów, licencje redystrybucyjne niepotwierdzone. Autorskie grafiki H5P; cel 2500–3500 słów, recenzja teologiczna i pedagogiczna oraz Moodle otwarte.
