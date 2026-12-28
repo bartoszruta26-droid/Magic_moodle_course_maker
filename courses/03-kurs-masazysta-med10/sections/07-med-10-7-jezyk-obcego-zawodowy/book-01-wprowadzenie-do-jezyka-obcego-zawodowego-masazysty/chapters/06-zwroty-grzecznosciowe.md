@@ -50,6 +50,34 @@ Zadanie końcowe: przekształć dwie nieuprzejme lub niejasne wypowiedzi w neutr
 
 [H5P: cztery pola grzeczności](07_01_05_cztery_pola_grzecznosci.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: obie tabele. Pakiet content-only, renderowanie i import otwarte.
 
+## 5. Pytanie pośrednie i dobór czasownika modalnego
+
+Uprzejme pytanie może zaczynać się od *Could you tell me…?* albo *Do you know…?*. Po takim wprowadzeniu składnia podrzędnego pytania jest zwykle taka, jak w zdaniu oznajmującym: podmiot przed czasownikiem. Nie powtarzamy automatycznie szyku pytania bezpośredniego. Gdy oczekujemy odpowiedzi tak lub nie, używamy *if* albo *whether*. British Council [6,7] omawia tę konstrukcję oraz odróżnia uprzejme prośby od propozycji i pytań o pozwolenie.
+
+| Pytanie bezpośrednie | Własny przykład pytania pośredniego | Znaczenie |
+|---|---|---|
+| Where is the reception desk? | Could you tell me where the reception desk is? | Gdzie jest recepcja? |
+| When does the office open? | Do you know when the office opens? | Kiedy otwiera się biuro? |
+| Is the appointment confirmed? | Could you tell me whether the appointment is confirmed? | Czy wizyta jest potwierdzona? |
+| Which language do you prefer? | Could you tell me which language you prefer? | Który język Pan/Pani woli? |
+
+*Could you…?* może być prośbą o działanie, *May I…?* pytaniem o pozwolenie na własne działanie, a *Would you like…?* propozycją. To funkcje w kontekście, nie sztywne kategorie wszystkich zastosowań tych czasowników. „May I send you a reminder?” dotyczy pozwolenia na przekazanie przypomnienia. „Would you like a reminder?” dotyczy wyboru osoby. „Could you confirm the time?” jest prośbą o doprecyzowanie terminu. Żaden z tych przykładów nie wyraża zgody na świadczenie zdrowotne, nie upoważnia do ujawnienia poufnych informacji ani nie jest dowodem, że komunikat zrozumiano.
+
+## 6. Pracownia C. Uporządkuj pytanie, zachowaj sens
+
+| Karta | Modelowy materiał | Odpowiedź i wyjaśnienie |
+|---|---|---|
+| ZG7 | Could you tell me where is the office? | Could you tell me where the office is? — szyk w zdaniu podrzędnym. |
+| ZG8 | Do you know when does the visit begin? | Do you know when the visit begins? — bez dodatkowego does. |
+| ZG9 | Uczestnik chce zapytać, czy termin potwierdzono. | Could you tell me if the appointment is confirmed? — pytanie zależne typu yes/no. |
+| ZG10 | Pracownik chce zapytać o pozwolenie na wyjaśnienie informacji. | May I explain the arrangements? — pytanie o własne działanie. |
+| ZG11 | Pracownik chce zaproponować napisanie informacji. | Would you like the information in writing? — propozycja, nie przymus. |
+| ZG12 | Osoba odpowiada: I would rather not. | Of course. Is there another way you would prefer? — szacunek dla odmowy, bez nacisku. |
+
+## 7. Pracownia D. Odpowiedź i weryfikacja znaczenia
+
+Przygotuj trzy kartoniki z nagłówkami *request*, *permission*, *offer*. Przyporządkuj do nich trzy własne wypowiedzi z tabeli, a potem zmień kontekst na telefoniczne umawianie wizyty. Jedna osoba może przeczytać tekst, inna zapisać znaczenie po polsku, ale zadanie nie wymaga odgrywania pacjenta. Oceniający sprawdza poprawny szyk, uprzejmość, zachowanie sensu i czy wypowiedź pozwala na rzeczywistą odpowiedź. W 15 modelowych zdaniach 11 ma poprawny szyk i 10 zachowuje właściwą funkcję, osiem spełnia oba warunki. Oba: 8/15; tylko szyk: 3; tylko funkcja: 2; brak obu: 2. To wynik zadania językowego, nie ocena jakości klinicznej. Na zakończenie uczestnik uzasadnia zmianę dwóch zdań, bez wymogu ujawniania prywatnych danych. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Cambridge Dictionary. [Requests](https://dictionary.cambridge.org/grammar/british-grammar/requests), EN.
@@ -57,6 +85,9 @@ Zadanie końcowe: przekształć dwie nieuprzejme lub niejasne wypowiedzi w neutr
 3. Rzecznik Praw Pacjenta. [Szacunek w komunikacji](https://www.gov.pl/web/rpp/szacunek-w-komunikacji-poradnik-dobrej-komunikacji), PL.
 4. Rzecznik Praw Pacjenta. [Prawo pacjenta do godności i intymności](https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi), PL.
 5. AHRQ. [Tool: Teach-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html), EN.
+
+6. British Council. [Questions and negatives](https://learnenglish.britishcouncil.org/comment/139559), EN, część Other ways of asking questions, odczyt 28.12.2026.
+7. British Council. [Requests, offers and invitations](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/requests-offers-invitations), EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji materiału; przykłady własne.
 
 [1,2]: https://dictionary.cambridge.org/grammar/british-grammar/requests
 [3,4]: https://www.gov.pl/web/rpp/szacunek-w-komunikacji-poradnik-dobrej-komunikacji
