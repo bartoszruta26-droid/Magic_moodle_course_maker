@@ -66,6 +66,10 @@ W dokumentacji edukacyjnej warto rozpoznać, czy zapis dotyczy standardowych wym
 
 [CDC – Management of Potentially Infectious Exposures and Illnesses][10] wskazuje potrzebę szybkiej oceny potencjalnych narażeń zawodowych i dostępnego, poufnego sposobu zgłoszenia. Organizacja takiej pomocy zależy od właściwych procedur i kompetencji w miejscu pracy. W rzeczywistej sytuacji potencjalnego narażenia nie należy czekać na zamknięcie raportu przed skorzystaniem z właściwej pomocy. W kursie ćwiczymy wyłącznie dokumentowanie zmyślonych zdarzeń oraz identyfikację odpowiedzialnej roli. Nie wykonujemy ekspozycji, nie oceniamy zakaźności, nie określamy badań ani leczenia poekspozycyjnego.
 
+## 7. Audyt higieny: zdarzenie wymagające działania i wykonanie
+
+[WHO, Hand Hygiene Technical Reference Manual, część III.5–7][11] rozróżnia wskazania do higieny rąk od obserwowanych okazji, które stanowią jednostki w mianowniku wskaźnika zgodności. W jednej okazji może wystąpić więcej niż jedno wskazanie; nie należy wtedy automatycznie zwiększać liczby okazji. Zdarzenie wykonania, któremu nie można przypisać rozpoznanej okazji, nie jest dodatkowym sukcesem w tym wskaźniku. Braku obserwacji nie wolno zamieniać w pewność wykonania ani niewykonania. [CDC, Hand Hygiene 102][12] porównuje pomiary oparte na obserwacji, ilości zużywanych produktów oraz deklaracjach. Metody mierzą odmienne zjawiska, a obecność obserwatora może zmieniać zachowanie. Wskaźnik zgodności nie jest bezpośrednim pomiarem liczby zakażeń ani skuteczności biologicznej. W kursie analizujemy wyłącznie liczby na kartach, nie obserwujemy personelu i nie wykonujemy czynności.
+
 ## Źródła
 
 1. CDC. [Standard Precautions for All Patient Care][1], EN.
@@ -93,5 +97,10 @@ W dokumentacji edukacyjnej warto rozpoznać, czy zapis dotyczy standardowych wym
 10. CDC. [Management of Potentially Infectious Exposures and Illnesses][10], EN.
 [9]: https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=37
 [10]: https://www.cdc.gov/infection-control/hcp/healthcare-personnel-infrastructure-routine-practices/exposure-managment.html
+
+11. WHO. [Hand Hygiene Technical Reference Manual, III.5–7][11], 2009, EN.
+12. CDC. [Hand Hygiene 102, s. 9][12], EN.
+[11]: https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/hand-hygiene/monitoring/9789241598606_eng.pdf#page=21
+[12]: https://www.cdc.gov/infection-control/media/pdfs/Strive-HH102-508.pdf#page=9
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.

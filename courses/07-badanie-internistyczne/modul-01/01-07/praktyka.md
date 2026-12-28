@@ -72,3 +72,20 @@ Prowadzący przekazuje trzy papierowe karty. A: niezgodność oznaczenia usunię
 ## Stacja I. Macierz statusu
 
 W 16 modelowych kartach 12 zawiera datę zdarzenia, 11 potwierdzenie przekazania, 9 oba pola. Oba: 56,25%; co najmniej jedno: 87,5%. Dwie nie mają żadnego. Jest to rachunek kompletności, nie miara częstości zakażeń ani efektywności działań. Uczestnik odróżnia status zgłoszenia i opieki, a prowadzący omawia potrzebę szybkiej reakcji przy realnym zagrożeniu. Nie zgłaszamy rzeczywistych zdarzeń podczas kursu.
+
+## Stacja J. Właściwy mianownik i porównanie wskaźników
+
+Prowadzący przekazuje arkusz zawierający dwa fikcyjne zestawy obserwacji. W zestawie A jest 12 określonych okazji i 9 powiązanych wykonanych działań. W trzech dodatkowych sytuacjach brak pełnych danych umożliwiających przyporządkowanie okazji; te nie należą do obliczenia. W zestawie B są 8 określonych okazji i 5 wykonanych działań. Wskaźnik A to 75%, B 62,5%. Łączny wynik to 14/20 = 70%, a nie średnia arytmetyczna odsetków grup (68,75%). Oznacz liczbę wyłączonych, zakres czasu i metodę. Nie porównuj tych danych do norm klinicznych ani nie wnioskuj o faktycznych zakażeniach. Arkusz ma wyłącznie fikcyjne dane.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| HB25 | Dwa jednoczesne wskazania oznaczono jako dwie okazje. | Rozróżnić wskazania i jednostkę obserwacji zgodnie z podręcznikiem WHO. |
+| HB26 | Trzy niepełne obserwacje wpisano jako wykonane. | Nie zastępować braku obserwacji domysłem; opisać wyłączenia. |
+| HB27 | Dodatkowe działanie bez rozpoznanej okazji dodano do licznika. | Zachować powiązanie licznika z mianownikiem. |
+| HB28 | Zestaw 0 określonych okazji otrzymał wynik 100%. | Wskaźnik nieokreślony; nie dzielić przez zero. |
+| HB29 | Zużycie preparatu wzrosło, więc ogłoszono poprawę zgodności o 20 punktów procentowych. | Rozdzielić miary, nie przeliczać bez odpowiednich danych. |
+| HB30 | Obserwacje dwóch zespołów różnią się metodą i zakresem. | Wskazać ograniczenia porównania, nie przypisywać pochopnie winy. |
+
+## Stacja K. Korekta raportu
+
+Uczestnik przygotowuje neutralną notatkę: „W dwóch fikcyjnych zestawach zarejestrowano 20 określonych okazji i 14 działań. Trzy sytuacje w zestawie A nie miały pełnych danych. Wynik dotyczy obserwowanej zgodności w modelu”. Następnie usuwa zdanie sugerujące, że 70% oznacza odsetek osób wolnych od zakażenia. Nie wykonujemy monitoringu rzeczywistych osób.
