@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="570" viewBox="0 0 960 570" role="img" aria-labelledby="t d">
+<title id="t">Cztery pola formuł mind</title>
+<desc id="d">F: mind plus ing lub if I; W: adresat lub mówiący; O: No I don't mind oznacza brak sprzeciwu, No you can't odmawia możliwości; Z: odpowiedź nie stanowi raportu zdarzenia.</desc>
+<rect width="960" height="570" rx="18" fill="#edf2f7"/>
+<text x="40" y="48" font-family="sans-serif" font-size="29" font-weight="bold" fill="#172f47">Mind • forma, wykonawca, odpowiedź, zapis</text>
+<g font-family="sans-serif" font-size="21" fill="#172f47">
+<rect x="36" y="72" width="435" height="202" rx="12" fill="#dbeafe"/>
+<text x="54" y="105" font-weight="bold">F • Forma</text>
+<text x="54" y="151">Would you mind moving?</text>
+<text x="54" y="194">Would you mind if I moved?</text>
+<text x="54" y="251" font-size="17">-ing ≠ if I + zdanie</text>
+<rect x="489" y="72" width="435" height="202" rx="12" fill="#fef3c7"/>
+<text x="507" y="105" font-weight="bold">W • Wykonawca</text>
+<text x="507" y="151">moving → adresat B</text>
+<text x="507" y="194">if I moved → mówiący A</text>
+<text x="507" y="251" font-size="17">Forma przeszła ≠ przeszłe zdarzenie</text>
+<rect x="36" y="292" width="435" height="202" rx="12" fill="#dcfce7"/>
+<text x="54" y="325" font-weight="bold">O • Odpowiedź</text>
+<text x="54" y="367">No, I don't mind: brak sprzeciwu</text>
+<text x="54" y="410">No, you can't: odmowa możliwości</text>
+<text x="54" y="457" font-size="17">Pełna odpowiedź i własne pytanie</text>
+<rect x="489" y="292" width="435" height="202" rx="12" fill="#ede9fe"/>
+<text x="507" y="325" font-weight="bold">Z • Zapis zdarzenia</text>
+<rect x="507" y="345" width="168" height="70" rx="8" fill="#fff"/><text x="520" y="387">O: odpowiedź</text>
+<rect x="693" y="345" width="200" height="70" rx="8" fill="#fff"/><text x="709" y="387">Z: nieznane?</text>
+<text x="507" y="457" font-size="17">Potrzebny oddzielny raport</text>
+<text x="40" y="539" font-size="17">Fikcyjne karty wystawy; ćwiczenie języka, nie zgoda kliniczna ani prawna.</text>
+</g></svg>
