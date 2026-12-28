@@ -1313,15 +1313,15 @@ Pacjent po udarze ma ograniczenie funkcji ręki. Ośrodek proponuje rTMS bez pom
 
 ### Stacja 1 – kwalifikacja do TENS
 
-**Zadanie:** przeprowadź krótką kwalifikację pacjenta z bólem kończyny do próby TENS.
+**Zadanie:** przeanalizuj fikcyjny raport dotyczący TENS; nie kwalifikuj rzeczywistej osoby i nie uruchamiaj urządzenia.
 
 Oceniane elementy:
 - wywiad i wykluczenie czerwonych flag;
 - pytania o implanty, padaczkę, ciążę i czucie;
 - ocena skóry;
 - wyjaśnienie celu i ograniczeń;
-- prawidłowa kolejność podłączania;
-- instrukcja przerwania;
+- rozpoznanie, czy raport wskazuje odpowiedzialną osobę i zakres;
+- wskazanie udokumentowanych kryteriów przerwania;
 - dokumentacja wyniku.
 
 ### Stacja 2 – bezpieczeństwo tDCS
@@ -1350,7 +1350,7 @@ Oceniane elementy:
 
 ### Stacja 4 – kwalifikacja do HBOT
 
-**Zadanie:** przeprowadź wywiad u pacjenta kierowanego na HBOT z powodu przewlekłych zaburzeń pamięci.
+**Zadanie:** przeanalizuj fikcyjny zapis konsultacji dotyczącej HBOT przy zaburzeniach pamięci; bez kwalifikowania rzeczywistego pacjenta.
 
 Oceniane elementy:
 - sprawdzenie, czy istnieje uznane wskazanie;
@@ -1458,6 +1458,21 @@ Jaki wynik powinien decydować o kontynuacji metody fizykalnej?
 
 ---
 
+## 26a. Pracownia dowodów: wyniki przedkliniczne a korzyść kliniczna
+
+NEST-3 było randomizowanym badaniem klinicznym III fazy dotyczącym przezczaszkowej terapii laserowej w ostrym udarze niedokrwiennym. Publikacja Hacke i wsp. (2014) opisuje zakończenie badania z powodu małego prawdopodobieństwa wykazania oczekiwanej korzyści (futility). Analiza obejmowała 630 osób przydzielonych do grup badania (316 i 314). Wynik należy interpretować w granicach ocenianej technologii i konkretnego zastosowania; nie jest argumentem za wprowadzaniem zabiegu, nie rozstrzyga też wszystkich możliwych zastosowań światła. Badanie eksperymentalne na modelu zwierzęcym oceniające mechanizm biologiczny pod innymi warunkami nie unieważnia tej klinicznej obserwacji, lecz może dotyczyć innego pytania. Nie jest podstawą do stosowania parametrów badawczych u człowieka.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PB1 | Efekt w modelu zwierzęcym nazwano potwierdzonym leczeniem udaru. | Rozdzielić typy badań i populacje. |
+| PB2 | W badaniu klinicznym przerwanym z powodu futility wybrano wyłącznie wyniki korzystne. | Zachować pełny wynik i przyczynę przerwania. |
+| PB3 | Wynik pośredni utożsamiono z trwałą poprawą funkcji. | Zidentyfikować rzeczywiście mierzony punkt końcowy. |
+| PB4 | Wniosek dotyczący jednego urządzenia rozszerzono na każdą technologię. | Zachować zakres dowodu, nie przenosić automatycznie. |
+| PB5 | Materiał handlowy zawiera obietnicę zastąpienia leczenia. | Nie popierać; wskazać potrzebę właściwej profesjonalnej oceny. |
+| PB6 | W scenariuszu pojawia się nagły deficyt neurologiczny. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
+
+**Rachunek dokumentacyjny:** 316 + 314 = 630, udziały wynoszą około 50,16% i 49,84%. To rozdział uczestników, nie częstość poprawy ani miara skuteczności. Wykonujemy wyłącznie analizę publikacji i fikcyjnych danych. [H5P: cztery pola dowodu](h5p/13_08_cztery_pola_dowodu_pbm.h5p) łączy hotspoty, cztery obrazy i bezstratnie skompresowane PNG, autorski GIF oraz trzy pytania decyzyjne z wyjaśnieniami. Alternatywa: tabela. Pakiet content-only; render i Moodle otwarte.
+
 ## 27. Bibliografia
 
 Bibliografię opracowano w stylu Vancouver. Źródła obejmują przeglądy systematyczne, wytyczne, dokumenty instytucji państwowych i organizacji specjalistycznych. Stan wiedzy i dostępność zaleceń należy weryfikować przy każdej aktualizacji kursu.
@@ -1489,6 +1504,9 @@ Bibliografię opracowano w stylu Vancouver. Źródła obejmują przeglądy syste
 25. U.S. Food and Drug Administration. Hyperbaric oxygen therapy: get the facts. [https://content.govdelivery.com/accounts/USFDA/bulletins/2e9bfc7](https://content.govdelivery.com/accounts/USFDA/bulletins/2e9bfc7).
 
 ---
+
+- Hacke W i wsp. [Transcranial laser therapy in acute stroke treatment: results of NEST-3](https://doi.org/10.1161/STROKEAHA.114.005795). Stroke. 2014;45. PMID: 25293665. EN, odczyt 28.12.2026.
+- [Near-Infrared II Photobiomodulation Preconditioning Ameliorates Stroke Injury via Phosphorylation of eNOS](https://doi.org/10.1161/STROKEAHA.123.045358). Stroke. 2024. Publikacja przedkliniczna, EN; odsyłacz do źródła, bez reprodukcji procedury.
 
 ## 28. Materiały do dalszej nauki
 
