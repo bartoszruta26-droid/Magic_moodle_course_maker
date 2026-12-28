@@ -138,6 +138,32 @@ Preambuła i nowe przepisy odnoszą się do odpowiedzialności synodu biskupów 
 
 W 15 fikcyjnych kartach 12 wskazuje właściwy akt, 10 datę wersji, osiem oba. Oba: 8/15; co najmniej jedno: 14/15; żadnego: 1/15. To audyt kart, nie ocena legalności działań, statusu urzędu ani przynależności osoby. Nie symulujemy procedury prawnej. Dotychczasowy H5P pozostaje powiązany.
 
+## 10. Pracownia H. Eparchia, egzarchat i urząd pasterza
+
+W CCEO 177 §1 eparchia jest opisana jako określona część ludu Bożego powierzona biskupowi, który sprawuje troskę pasterską przy współpracy prezbiterium. Kan. 178 rozwija charakter władzy biskupa eparchialnego, nie utożsamiając jej ze statusem każdego biskupa. W tytule VIII kodeksu kan. 311 §1 opisuje egzarchat jako część ludu Bożego, której ze względu na okoliczności nie ustanowiono eparchią, powierzając opiekę egzarsze. Wyodrębnienie może opierać się na kryterium terytorialnym albo innym. Kan. 312 przewiduje różne podstawy wykonywania władzy przez egzarchę, zaś kan. 313 określa zakres stosowania norm dotyczących eparchii i biskupów eparchialnych do egzarchatów i egzarchów, z wyjątkami wynikającymi z prawa lub natury sprawy [7].
+
+| Pojęcie | Główne źródło | Ograniczenie wniosku |
+|---|---|---|
+| Eparchia | CCEO 177 | Nie jest synonimem całego Kościoła sui iuris. |
+| Biskup eparchialny | CCEO 178 | Nie można przypisać jego kompetencji każdemu, kto nosi tytuł biskupa. |
+| Egzarchat | CCEO 311 | Jego status nie wynika z wielkości grupy lub samego określenia terytorium. |
+| Egzarcha | CCEO 312–313 | Zakres posługi zależy od podstawy prawnej i właściwych norm. |
+
+### Stacja H1. Porównanie sześciu kart terminologicznych
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| WS31 | Każdy egzarchat nazwano eparchią, ponieważ obie formy dotyczą duszpasterstwa. | Wskaż różnicę w CCEO 177 i 311, nie wartościuj wspólnot. |
+| WS32 | Liczbę członków grupy przedstawiono jako wystarczający dowód formalnego statusu. | Wymagana jest właściwa dokumentacja i kompetentna ocena. |
+| WS33 | W karcie występuje tylko słowo „biskup”. | Nie wnioskować o powierzeniu eparchii. |
+| WS34 | Przepis o eparchii zastosowano do egzarchatu bez sprawdzenia wyjątków. | Odczytać zakres kan. 313. |
+| WS35 | W modelu wspólnota używa kryterium innego niż miejsce zamieszkania. | Zauważyć, że kan. 311 przewiduje także inne kryteria. |
+| WS36 | Komentarz do kodeksu uznano za akt ustanawiający jednostkę kościelną. | Rozróżnić metrykę normy, komentarz i akt dotyczący konkretnej jednostki. |
+
+### Stacja H2. Metryka porównania
+
+Dla dwóch fikcyjnych kart uzupełnij rubryki: pojęcie, źródło prawne, zakres normy, niewiadoma. Sprawdź aktualność łacińskiego dokumentu oraz zakres przywołanego przepisu. Nie ustalamy statusu istniejącej wspólnoty, nie przypisujemy urzędu osobie i nie sporządzamy aktów ustanowienia. Ocena (8 punktów): po dwa za pojęcie, trafne źródło, ograniczenie i rozróżnienie metryki. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Sobór Watykański II. [Orientalium Ecclesiarum][1], 21.11.1964, nr 2–5, EN.
@@ -146,6 +172,7 @@ W 15 fikcyjnych kartach 12 wskazuje właściwy akt, 10 datę wersji, osiem oba. 
 4. Leon XIV. [Audiencja generalna: Orientalium Ecclesiarum, wersja polska][4], 16.12.2026, PL.
 5. Jan Paweł II. [Indeks CCEO, tytuły IV–VII](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_index-codex-can-eccl-orient.html), LA; [tekst CCEO, kan. 151, 155, 174 i 177][2]. Odczyt 28.12.2026; porównanie wymaga aktualizacji i niezależnej recenzji kanonistycznej, odsyłacze bez reprodukcji dokumentów.
 6. Leon XIV. [Mutua Concordia, 29.08.2026 – tekst łaciński](https://press.vatican.va/content/leo-xiv/la/apost_letters/documents/20260829-mutua-concordia.html) i [wersja włoska](https://press.vatican.va/content/leo-xiv/it/apost_letters/documents/20260829-mutua-concordia.html), art. 1–2 oraz końcowa klauzula promulgacyjna. Zestawienie z CCEO [2], wersje nowe i wcześniejsze, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+7. Jan Paweł II. [CCEO, kan. 177–178, 311–313](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, aktualny tekst elektroniczny, odczyt 28.12.2026; porównanie wymaga niezależnej recenzji kanonistycznej. Odsyłacz bez reprodukcji dokumentu.
 [4]: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html
 [1]: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html
 [2]: https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html
