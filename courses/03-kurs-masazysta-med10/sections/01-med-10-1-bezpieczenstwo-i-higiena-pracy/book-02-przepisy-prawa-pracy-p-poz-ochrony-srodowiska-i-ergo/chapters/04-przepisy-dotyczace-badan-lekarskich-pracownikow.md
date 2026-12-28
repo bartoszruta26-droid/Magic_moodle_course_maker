@@ -98,6 +98,27 @@ Uczestnik otrzymuje trzy makiety opisowe bez imion, numerów identyfikacyjnych, 
 
 Po dwa punkty za kartę i cztery za oznaczenie podstawy prawnej oraz rozróżnienie trzech statusów. Dotychczasowy H5P pozostaje powiązany; dodatkowe zadania są jego tekstowym uzupełnieniem.
 
+## 7. Stacja F. Odwołanie od orzeczenia i właściwy obieg dokumentów
+
+Nowelizacja z 20 marca 2026 r. [Dz.U. 2026 poz. 456, §1 pkt 2 i pouczenia w załącznikach][6] zmienia między innymi kanał przekazywania odwołania. Zarówno pracownik badany, jak i pracodawca mogą skorzystać ze ścieżki odwoławczej. Termin to siedem dni liczonych od otrzymania orzeczenia, a odwołanie wymaga uzasadnienia. W aktualnym dokumencie przewidziano pośrednictwo podstawowej jednostki służby medycyny pracy, która wydała orzeczenie; nie należy automatycznie korzystać ze starszego opisu wskazującego indywidualnie lekarza. W zwykłym modelu podmiotem odwoławczym jest właściwy wojewódzki ośrodek medycyny pracy; przepisy wskazują również odrębne podmioty dla określonych sytuacji. Nie ustalamy właściwości w rzeczywistej sprawie, nie sporządzamy odwołania za osobę i nie interpretujemy jej stanu zdrowia.
+
+Orzeczenie wydane w trybie odwoławczym jest ostateczne w tym trybie. Nowy §5 ust. 7 reguluje obieg tego dokumentu, między innymi jego przekazanie jednostce, za pośrednictwem której wniesiono odwołanie, oraz pracodawcy. Nie należy utożsamiać ostateczności orzeczenia z decyzją ogólnie rozstrzygającą wszystkie prawa pracownika.
+
+### Stacja F1. Chronologia bez danych osobowych
+
+Trzy fikcyjne karty zdarzeń określają datę wystawienia, datę otrzymania i datę wpływu odwołania. Uczestnik wskazuje znaczenie drugiego zdarzenia i rozróżnia status złożenia od rozpatrzenia. Nie oblicza końca terminu prawnego w sytuacji niepełnych danych, m.in. nieustalonego dnia otrzymania i zasad dotyczących dni wolnych; w realnej sprawie wymagane jest pilne sprawdzenie właściwych reguł przez kompetentną osobę.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| BL19 | Datę wystawienia automatycznie uznano za datę otrzymania. | Rozdzielić oba zdarzenia, ustalić datę otrzymania. |
+| BL20 | Odwołanie zapisano jako rozstrzygnięte po jego wniesieniu. | Zachować odrębne statusy i rzeczywisty wynik. |
+| BL21 | Stara instrukcja wskazuje wyłącznie lekarza jako pośrednika. | Sprawdzić nowelizację §5 i właściwą jednostkę. |
+| BL22 | Nie odnotowano uzasadnienia odwołania. | Wskazać wymóg i brak informacji, nie wymyślać treści. |
+| BL23 | Wszystkie sprawy skierowano bez sprawdzenia do tego samego podmiotu. | Uwzględnić właściwość i szczególne sytuacje przewidziane prawem. |
+| BL24 | Dotychczasowy dokument zastąpiono ustną informacją o wyniku odwołania. | Zachować historię i potwierdzony dokument; nie wydawać własnego orzeczenia. |
+
+Za każdą kartę dwa punkty, cztery za wskazanie podstawy i cztery za poprawny obieg informacji. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą tekstową.
+
 ## Źródła
 
 1. Kodeks pracy, tekst jednolity Dz.U. 2026 poz. 1245, [art. 229][1], PL.
@@ -113,6 +134,9 @@ Po dwa punkty za kartę i cztery za oznaczenie podstawy prawnej oraz rozróżnie
 
 [4]: https://eli.gov.pl/api/acts/DU/2026/456/text/O/D20260456.pdf#page=4
 [5]: https://www.cez.gov.pl/pl/page/o-nas/aktualnosci/elektroniczne-orzeczenia-medycyny-pracy-obowiazkowe
+
+6. Rozporządzenie Ministra Zdrowia z 20.03.2026, [Dz.U. 2026 poz. 456, §1 pkt 2, pouczenia w załącznikach][6], PL, odczyt 28.12.2026.
+[6]: https://eli.gov.pl/api/acts/DU/2026/456/text/O/D20260456.pdf#page=4
 
 Odczyt art. 229 §1¹–1³ oraz §4 w tekście jednolitym Dz.U. 2026 poz. 1245, s. 82–83; 28.12.2026. Przy zastosowaniu do rzeczywistej sprawy wymagane jest sprawdzenie późniejszych zmian i właściwa ocena prawna. Usunięto nieadekwatny szablon procedur masażu z rozdziału prawnego; zachowano oznaczenie rekonstrukcji. Cel 2500–3500 słów, niezależna recenzja prawna i BHP oraz pilotaż otwarte.
 
