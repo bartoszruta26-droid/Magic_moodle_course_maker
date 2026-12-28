@@ -249,3 +249,84 @@ Wynik ma znaczenie dydaktyczne, nie jest oficjalną oceną kursu. Prowadzący oc
 Sprawdzono publicznie dostępne opisy i adresy 25.12.2026; nie deklaruje się obejrzenia całych nagrań ani dostępności we wszystkich państwach. Czeskie i słowackie materiały wymagają osobnego sprawdzenia przed włączeniem. Nie kopiujemy nagrań, nie przesyłamy komentarzy ani danych osobowych. Wszystkie zadania mają alternatywę tekstową w tej lekcji.
 
 **Pytanie końcowe:** co mogę uczciwie przyjąć jako wspólną rację działania, a czego nie mogę przypisać rozmówcy bez jego zgody? Odpowiedź na oba człony jest praktyczną syntezą umiejętności tego kursu.
+
+
+## 9. 🧭 Cztery racje otwartej dyskusji: John Stuart Mill i różnica między prawidłowym zdaniem a rozumieniem jego sensu
+
+### 9.1. Źródło historyczne i granice modelu
+
+W drugim rozdziale [On Liberty (1859)](https://www.gutenberg.org/ebooks/34901) John Stuart Mill broni wartości otwartej dyskusji nie tylko dlatego, że człowiek może popełnić błąd. Nawet przy założeniu, że przyjęta opinia jest prawdziwa, pozostaje pytanie, w jaki sposób jest rozumiana. Pod koniec rozdziału autor zestawia cztery racje swojej argumentacji. W poniższej pracowni oddzielimy je od siebie i zastosujemy wyłącznie do fikcyjnych materiałów dydaktycznych. Historyczne pojęcie *dead dogma* nie jest tu oceną katolickiego dogmatu ani charakterystyką jakiejkolwiek osoby: w tekście Milla wyraża krytykę takiego sposobu utrzymywania opinii, który nie korzysta z jej racjonalnych podstaw.
+
+| Symbol autorski | Wątpliwość według argumentacji Milla | Czego nie rozstrzyga |
+|---|---|---|
+| B – błąd | Przyjęte zdanie może okazać się fałszywe; odrzucona opinia może zawierać trafne rozpoznanie. | Sama krytyka nie dowodzi fałszu. |
+| C – część prawdy | Spór może ujawnić aspekt pominięty przez tezę, nawet jeśli ta ujmuje pewien istotny fakt. | Każdy oponent nie musi mieć racji, a dwie sprzeczne tezy nie stają się przez to prawdziwe. |
+| U – uzasadnienie | Nawet przy prawdziwym zdaniu można nie znać podstaw, dla których jest ono zasadne. | Brak uzasadnienia w kartce nie ustanawia fałszu zdania ani nie orzeka o wiedzy człowieka. |
+| S – sens | Przy powtarzaniu formuły może zostać pominięte to, do czego formuła się odnosi i jakie ma znaczenie w dalszym działaniu. | Sam zapis nie pozwala ocenić postawy lub wartości osoby. |
+
+Nie są to cztery dowody prawdziwości dowolnej opinii ani cztery etapy obowiązkowej rozmowy. B dotyczy możliwości korekty błędu. C dotyczy zakresu informacji. U i S są nadal istotne w przykładzie, w którym prawdziwość zdania przyjęto jako przesłankę zadania. U odpowiada na pytanie o podstawy twierdzenia, S na pytanie o rozumienie jego treści i rzeczywistych konsekwencji w obrębie fikcyjnego modelu. Różnica jest ważna: można wymienić argumenty historyczne, a mimo to błędnie zastosować uzasadnioną regułę do nowego przykładu. Można też poprawnie zilustrować regułę, nie znając jeszcze argumentu, który miałby ją ustanowić. Takie przypadki nie są próbą oceny ludzkiego wnętrza; dotyczą wyłącznie podanych kart, a nie rzeczywistych przekonań.
+
+Mill formułuje obronę swobody myśli i dyskusji w ramach swojego projektu filozoficznego. [Dignitatis humanae 2–3 i 10](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html) opiera katolickie nauczanie o wolności religijnej na godności osoby i wyraźnie wskazuje na wolny charakter odpowiedzi wiary. Nie jest to to samo uzasadnienie filozoficzne co stanowisko Milla. Wolność od przymusu nie oznacza, że Kościół uznaje każde twierdzenie za równie prawdziwe. Nie wyprowadzamy też z tekstu Milla obowiązującego prawa państwowego ani uprawnienia do żądania od kogokolwiek udziału w debacie. Analiza dotyczy publicznie dostępnych tekstów i autorskich przykładów. Uczestnik może wykonać zadania samodzielnie i nie musi ujawniać swojej wiary ani bronić przekonania, którego nie chce przedstawiać.
+
+### 9.2. Praktyczna mapa i przykład rozwiązany
+
+![Cztery odrębne racje dyskusji: możliwość błędu, częściowa prawda, uzasadnienie nawet tezy prawdziwej oraz sens](mill-cztery-racje.svg)
+
+```mermaid
+flowchart TD
+ P["📄 Rozważ twierdzenie i dane"] --> B["🔎 B: czy wykryto błąd?"]
+ P --> C["🧩 C: czy zakres jest niepełny?"]
+ P --> U["📚 U: czy wiadomo, skąd wynika prawdziwa teza?"]
+ P --> S["💬 S: czy uchwycono sens jej zastosowania?"]
+ B --> W["📝 Wniosek ograniczony do karty"]
+ C --> W
+ U --> W
+ S --> W
+```
+
+Alternatywa tekstowa: cztery niezależne pytania prowadzą do rozróżnienia błędu, niepełności, braku podanej racji i nieuchwyconego sensu. Nie wybiera się wniosku na podstawie liczby głosów.
+
+**Przykład modelowy M0 – katalog fikcyjnej wystawy.** Przyjęta teza T: wszystkie zielone karty z pudełka G można przeglądać. Legenda mówi naprawdę o wszystkich zielonych kartach G. Alternatywny katalog A twierdzi, że zielona karta G5 jest zamknięta; nie podaje podstawy. Katalog B informuje, że niektóre niebieskie karty z pudełka H także są dostępne, zgodnie z osobną legendą. Katalog C powtarza T, lecz w polu „źródło” ma tylko zapis „tak napisano na plakacie”. Katalog D powtarza T oraz przytacza odpowiednią legendę, ale jako przykład interpretacji podaje możliwość zabierania kart do domu. W modelu przeglądanie nie jest równoznaczne z zabieraniem.
+
+| Karta | Rodzaj problemu | Wniosek |
+|---|---|---|
+| A | B | G5 może stać się przedmiotem sprawdzenia, lecz twierdzenie A nie unieważnia jeszcze danych legendy. |
+| B | C | T dotyczy G; B dodaje zgodną, wcześniej pominiętą informację o H. Nie ma sprzeczności. |
+| C | U | T jest w zadaniu prawdziwe; C nie podaje jednak właściwej podstawy. |
+| D | S | Właściwe przywołanie legendy nie chroni przed niewłaściwym rozumieniem słowa „przeglądać”. |
+
+Zauważ, że T może pozostawać dosłownie tym samym zdaniem w czterech wariantach. Jeżeli B jedynie rozszerza katalog, nie nazywamy poprzedniego zdania fałszywym. Jeśli D źle przedstawia zakres korzystania z kart, nie przypisujemy tego błędu legendzie. Formułujemy precyzyjnie, co się zmieniło: zakres wiadomości, jej uzasadnienie, zastosowanie albo prawdziwość przyjętego twierdzenia. Ćwiczenie nie rozstrzyga, czy filozoficzna obrona swobody dyskusji Milla jest w każdym szczególe słuszna. Odczytuje wybraną strukturę argumentacji.
+
+### 9.3. Pięć nowych stacji
+
+**Stacja 1 – jedna uwaga zawiera korektę, druga tylko sprzeciw.** Fikcyjna legenda L1: „Karty R1 i R2 są czerwone, R3 jest szara”. Podpis plakatu P1 głosi: „Wszystkie trzy karty są czerwone”. Karta X odpowiada: „Nie zgadzamy się z plakatem”. Karta Y przytacza R3 ze źródłowo podanym kolorem. Karta Z mówi: „R3 ma okrągły kształt”; legenda nie podaje kształtu. Zaklasyfikuj X, Y, Z względem błędu P1 oraz zakresu dostępnej informacji. Która dostarcza podstawy do korekty? Czy informacja Z jest potrzebna do obalenia P1? Zapisz poprawione zdanie bez dodawania wiedzy o kształcie. Wyjaśnij różnicę między możliwością błędu a wykazaniem błędu.
+
+**Stacja 2 – aspekt dodatkowy i sprzeczne roszczenie.** Fikcyjna mapa zawiera dwa zatwierdzone opisy: K1 „przejście A jest opisane na planie w skali S”; K2 „plan zawiera również przejście B”. Karta Z1 wymienia tylko A. Karta Z2 wymienia B. Karta Z3 stwierdza „plan nie zawiera A”. Wskaż, które karty mogą uzupełnić się bez sprzeczności, która jest sprzeczna z podstawą i czy można automatycznie połączyć wszystkie trzy w jedną prawdziwą wiadomość. Napisz rozszerzony opis, zachowując wskazane fakty oraz nieustaloną skalę B. Jakie ograniczenie zawiera analogia do drugiej racji Milla? W szczególności nie twierdzimy, że każda sprzeczna opinia ma udział w prawdzie.
+
+**Stacja 3 – prawdziwe zdanie niewłaściwie uzasadnione.** Legenda pracy K wskazuje, że wszystkie fioletowe obiekty należą do zbioru V. Wystawiono cztery kartki z identycznym poprawnym zdaniem o tych obiektach. A1 uzasadnia przez odwołanie do legendy K. A2 mówi, że zdanie było napisane większą czcionką od innych. A3 wskazuje, że zdanie powtórzono na trzech plakatach, ale nie znamy ich pochodzenia. A4 podaje tylko zdanie, bez uzasadnienia. Ustal, czy te cztery kartki różnią się prawdziwością twierdzenia według danych zadania, oraz które mają podaną właściwą rację. Sformułuj pytanie o brakujący materiał w A4, nie zarzucając jego fikcyjnemu autorowi niewiedzy ani kłamstwa.
+
+**Stacja 4 – argument podany, lecz przykład zmienia sens.** Reguła R mówi: „Można powielać wyłącznie własne autorskie notatki w modelu ćwiczenia”. Przyjmij, że to umowna reguła zadania, nie wypowiedź o prawie autorskim. Karta B1 poprawnie przytacza R, lecz jej przykład obejmuje notatkę innego fikcyjnego katalogu. B2 poprawnie ilustruje własną notatkę, ale nie podaje, skąd wzięto R. B3 zawiera R i trafny przykład oraz wskazuje, że polecenie nie dotyczy nagrań. Porównaj U i S dla każdej karty. Czy poprawność B2 wystarcza do ustalenia historycznego pochodzenia reguły? Zapisz doprecyzowanie B1, zachowując sens R i bez twierdzeń o rzeczywistych licencjach.
+
+**Stacja 5 – dwa rodzaje problemu naraz.** Fikcyjna instrukcja I opisuje dostęp do katalogu A. Karta Q uzasadnia prawidłową informację o A przez powołanie się na niepowiązany katalog B. Następnie z R, która dotyczy przeglądania A, wyciąga wniosek o możliwości kasowania wpisów A. Karta S wymienia osobną wiadomość o katalogu C, niewymienioną w I, lecz ustaloną w legendzie C. Wskaż, jakie pytania U, S i C można zadać, zanim zostanie sporządzona poprawiona notatka. Czy wykazanie błędnej podstawy Q automatycznie obala twierdzenie o dostępie do A? Napisz zakończenie, które wskazuje nierozstrzygnięte pole dotyczące kasowania. Nie przypisuj prawa do realnej modyfikacji danych na podstawie modelu.
+
+### 9.4. Klucz oraz refleksja końcowa
+
+1. X sygnalizuje sprzeciw, ale nie wykazuje konkretnego błędu; Y wyraźnie wskazuje kontrprzypadek R3. Z nie rozstrzyga koloru ani nie ma ustalonej podstawy dla kształtu. Poprawione zdanie brzmi: „Dwie karty, R1 i R2, są czerwone; R3 jest szara”. Otwartość na korektę nie oznacza przyjmowania każdego zaprzeczenia jako dowodu.
+2. Z1 i Z2 można rozumieć jako dwa zgodne fragmenty. Z3 koliduje z K1. Poprawny opis: „A jest przedstawione na planie w skali S, a plan zawiera także B”. Nie podajemy skali B. Częściowa prawda dotyczy uzupełniających się informacji, a nie automatycznego uzgadniania sprzeczności.
+3. Wszystkie cztery kartki zawierają to samo prawdziwe zdanie. A1 podaje podstawę zgodną z danymi, A2 zastępuje ją stylem, A3 zastępuje ją powtórzeniem nieznanego pochodzenia, A4 nie pozwala ocenić podanej racji. Można zapytać: „Która legenda przypisuje obiekty do zbioru V?”. Nie wnioskujemy o stanie umysłu autora.
+4. B1 podaje regułę, lecz nie zachowuje jej zakresu w przykładzie, co wskazuje problem S. B2 ma trafny przykład, ale pozostawia pytanie U. B3 wiąże oba pola i nie rozciąga umownej reguły na nieokreślone media. Korekta B1 może zastąpić cudzą notatkę własną notatką opisaną w modelu. Sam przykład nie ustanawia pochodzenia reguły.
+5. Możemy zachować prawidłową informację A, poprawiając jej rację; błędna racja nie dowodzi automatycznie fałszu tezy. Przeglądanie nie stanowi podstawy wniosku o usuwaniu, więc możliwość kasowania pozostaje nieustalona. C dodaje niezależny zakres, nie rozstrzyga pola A. Trzy klasy pytań można zastosować łącznie, nie czyniąc z nich rankingu osób.
+
+**Samoocena bez punktów:** czy wskazuję odrębnie błąd, niepełność, rację i sens? Czy potrafię zachować prawdziwą tezę, korygując jej niewłaściwą podstawę? Czy umiem wyjaśnić różnicę historycznej argumentacji Milla i podstawy wolności religijnej w DH, bez sprowadzania jednej do drugiej? Czy moja odpowiedź dotyczy danych zadania, a nie wartości osoby? Można wrócić do dowolnej karty i porównać dwie uzasadnione interpretacje; nie zmieniamy poprzedniej rubryki ani instrumentu kursu.
+
+### 9.5. 🎬 Interakcja i odsyłacze
+
+[H5P: cztery racje dyskusji](h5p/mill-cztery-racje.h5p) zawiera mapę z punktami do odkrywania, cztery fazy, autorską animację bez dźwięku oraz sześć pytań z feedbackiem. Pełny odpowiednik tekstowy: przeczytaj tabelę B/C/U/S, przykład oraz stacje z kluczem. Animacja rozdziela cztery pola; nie pokazuje wyższości uczestnika nad innym rozmówcą. Zweryfikowano format statycznie, nie import i render w Moodle.
+
+Materiały uzupełniające (publiczne odsyłacze, niekopiowane):
+- [John Stuart Mill, On Liberty – Chapter 2, Part 1](https://www.youtube.com/watch?v=wUMIjol5v10), EN, seria omówień rozdziałów, dokładna data i licencja niepotwierdzone.
+- [Universidad de Chile: wykład Owena M. Fissa, La libertad de expresión en John Stuart Mill](https://geofisica.uchile.cl/videos/154891/charla-magistral-del-profesor-owen-m-fiss-en-espanol), ES, publikacja uczelniana; kontekst filozoficzny i prawny, nie wskazówka dotycząca prawa właściwego dla uczestnika.
+- [Daniel Gomes de Carvalho, Freedom of Speech | Stuart Mill](https://www.youtube.com/watch?v=FmfrXZBoPwI), materiał edukacyjny, metadane EN, języka dźwięku i dokładnej daty nie zweryfikowano; interpretacja, nie źródło pierwotne.
+- [J.S. Mill, De la liberté, rozdział II](https://fr.wikisource.org/wiki/De_la_libert%C3%A9/II), FR, przekład Dupont-White 1860, źródło historyczne w wersji tekstowej.
+
+Sprawdzono publiczne strony/metadane 28.12.2026; prawa do reprodukcji oraz pełne odtworzenie materiałów audiowizualnych niepotwierdzone. Nie pobrano ani nie włączono żadnych cudzych nagrań czy grafik. Źródło pierwotne Milla i DH mają odmienne statusy, a karty, infografika oraz animacja są autorskim narzędziem dydaktycznym wymagającym recenzji.
