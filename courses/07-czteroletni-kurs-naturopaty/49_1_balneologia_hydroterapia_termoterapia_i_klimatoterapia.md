@@ -109,6 +109,25 @@ Pierwsza fikcyjna karta dotyczy programu czynnego ruchu w wodzie, druga biernego
 
 Po dwa punkty za kartę i cztery za wskazanie ograniczeń porównania. [H5P: cztery pola oceny hydroterapii](h5p/49_01_cztery_pola_oceny_hydroterapii.h5p) — cztery hotspoty, cztery obrazy, autorski GIF 3,2 s bez pętli i trzy pytania wraz z objaśnieniami. Alternatywa: tabela. Wyłącznie karty modelowe; niezależna recenzja i test Moodle są otwarte.
 
+## 10. Pracownia VI — odczyt danych pogodowych a rzeczywista ekspozycja
+
+[WHO, Heat and health, 31.07.2026][7] opisuje obciążenie cieplne jako wynik współdziałania warunków środowiskowych, wytwarzania ciepła przez organizm i możliwości jego oddawania. Znaczenie mają między innymi wilgotność, promieniowanie cieplne i ruch powietrza. [CDC/NIOSH, Heat Safety Tool][8] rozróżnia wskaźnik odczuwalnego ciepła uwzględniający temperaturę i wilgotność (heat index) od WBGT, stosowanego między innymi w ocenie obciążenia cieplnego pracowników. Heat index opracowano dla określonych warunków osłoniętych od bezpośredniego słońca. Nie jest równoważny WBGT, a narzędzie ochrony pracowników nie jest tabelą indywidualnych zaleceń zabiegów uzdrowiskowych. Kursant nie wyznacza czasu ekspozycji, temperatur zabiegów ani zaleceń płynowych. Ocenia tylko adekwatność opisanych danych.
+
+### Stacja VI.1. Dwie różne lokalizacje
+
+Fikcyjna prognoza zawiera temperaturę powietrza z lokalnej stacji oraz wilgotność. Grupie zaproponowano dwa miejsca: osłonięte i wystawione na słońce. Uczestnik zapisuje, czy wartości odnoszą się do obu miejsc i czy wiadomo, kiedy je uzyskano. Nie uznaje identycznej temperatury powietrza za dowód takiego samego obciążenia cieplnego. Formułuje listę zagadnień dla odpowiedzialnego organizatora: lokalizacja, czas i aktualność prognozy, warunki rzeczywiste, dostępność bezpiecznej alternatywy, komunikacja i plan pomocy. W razie nieustalonych warunków nie deklaruje zgody na realizację. Nie prowadzi rzeczywistych zajęć w upale.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| HT7 | Raport podaje jedynie temperaturę powietrza. | Wskazać ograniczenie; nie rozstrzygać pełnego obciążenia. |
+| HT8 | Wskaźnik heat index nazwano pomiarem WBGT. | Rozróżnić definicje i zakres zastosowania. |
+| HT9 | Prognoza pochodzi z innej miejscowości i wcześniejszej pory. | Opisać rozbieżność miejsca i czasu, nie deklarować aktualności. |
+| HT10 | Wynik uzyskany dla zacienionego stanowiska automatycznie przypisano powierzchni nasłonecznionej. | Nie utożsamiać warunków; zaznaczyć brak właściwych danych. |
+| HT11 | Niską ocenę ryzyka populacyjnego potraktowano jako gwarancję indywidualnej tolerancji. | Rozdzielić prognozę i kompetentną indywidualną ocenę. |
+| HT12 | Modelowa karta zawiera nagłe splątanie i utratę przytomności podczas upału. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999, nie czekać na kolejny odczyt. |
+
+W 20 fikcyjnych rekordach 16 ma znacznik czasu, 14 lokalizację, 12 oba pola. Oba: 60%, co najmniej jedno: 90%, dwa bez żadnego. To audyt dokumentacji prognozy, nie pomiar bezpieczeństwa poszczególnych osób. Po dwa punkty za kartę i cztery za obliczenia oraz wskazanie ograniczenia. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą.
+
 ## Źródła — Vancouver
 
 1. National Institute for Health and Care Excellence. Osteoarthritis in over 16s: diagnosis and management. NG226. Recommendations [Internet]. 2022 [dostęp 2026-12-23]. https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
@@ -118,5 +137,8 @@ Po dwa punkty za kartę i cztery za wskazanie ograniczeń porównania. [H5P: czt
 
 5. [Aquatic versus land-based exercise for knee osteoarthritis: a randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/39169515/). 2024, EN.
 6. [Comparative Effectiveness of Aquatic Versus Land-Based Exercise on Pain, Physical Function, and Quality of Life in People with Knee Osteoarthritis: An Updated Systematic Review of Randomised Controlled Trials](https://pubmed.ncbi.nlm.nih.gov/42940433/). 2026, EN. Odczyt 28.12.2026.
+
+7. WHO. [Heat and health](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health). 31.07.2026, EN; wersje językowe m.in. RU i ZH na stronie wydawcy.
+8. CDC/NIOSH. [Heat Safety Tool App](https://www.cdc.gov/niosh/heat-stress/communication-resources/app.html). EN. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 **Kontrola przed publikacją:** niezależny przegląd kliniczny i sanitarny, dostosowanie do procedur polskiego obiektu, ocena programu przez osobę uprawnioną, sprawdzenie importu Moodle i renderowania diagramu. Nie potwierdzono wykonania tych etapów.
