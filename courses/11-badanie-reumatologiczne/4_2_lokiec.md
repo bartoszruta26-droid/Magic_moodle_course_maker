@@ -115,6 +115,25 @@ Rozdaj trzy karty syntetyczne: zapis osoby o dolegliwości dłoni, odrębny opis
 
 Po dwa punkty za kartę i cztery za właściwy opis zakresu, źródła oraz jego ograniczenia. Trafna odpowiedź nie wymaga wskazania choroby, lecz rzetelnego przekazania informacji zespołowi. Dotychczasowy H5P zachowano.
 
+## 8. Stacja G. Złogi krystaliczne, obraz i aktualne objawy
+
+W reumatologii opis guzka lub obrzęku w pobliżu łokcia może wymagać odróżnienia zmian stawowych od zmian tkanek okołostawowych. [EULAR 2023, zalecenia dotyczące obrazowania artropatii krystalicznych][7], opublikowane w 2024 r., w zasadzie nadrzędnej C zwraca uwagę, że cechy złogów w badaniu obrazowym nie zawsze wiążą się z aktualnymi dolegliwościami. W zaleceniu 3 oraz jego uzasadnieniu wskazano rolę charakterystycznych cech obrazowych dny i możliwość współistnienia odmiennych chorób, w tym zakażenia stawu. Nawet rozpoznanie dny w przeszłości nie rozstrzyga przyczyny każdego nowego bolesnego obrzęku. Nie należy automatycznie przypisywać współistniejącym cechom obrazowym znaczenia etiologicznego bez właściwej oceny. Nie wykonujemy badań obrazowych, nie ustalamy rozpoznania ani nie proponujemy zabiegów lub leczenia.
+
+### Stacja G1. Rozdzielenie trzech pól
+
+Prowadzący daje uczestnikowi fikcyjny opis przebytego epizodu stawowego, nowy opis obrzęku łokcia oraz odrębny modelowy raport o obecności złogów w innej lokalizacji. Uczestnik sporządza trzy pola: wcześniejsze dane, aktualna relacja oraz zakres specjalistycznego wyniku. Nie przepisuje rozpoznania z jednego dokumentu do innego. W razie ciężkiego nagłego zagrożenia w rzeczywistej sytuacji należy natychmiast wezwać właściwą pomoc.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| Ł25 | Obraz złogów bez aktualnych objawów nazwano aktualnym napadem choroby. | Rozdzielić cechę obrazową i dolegliwości. |
+| Ł26 | Dawne rozpoznanie dny wykorzystano do wykluczenia zakażenia. | Uwzględnić możliwość współwystępowania i pilną profesjonalną ocenę. |
+| Ł27 | Raport z innego stawu przepisano jako opis łokcia. | Zachować lokalizację i nie utożsamiać wyników. |
+| Ł28 | Opis guzka bez rozpoznania przedstawiono jako potwierdzony guzek dnawy. | Zachować charakter opisowy i niepewność. |
+| Ł29 | Wniosek oparty na obrazowaniu nazwano dowodem jednej wyłącznej przyczyny. | Ograniczyć wniosek do zakresu raportu. |
+| Ł30 | Karta opisuje faktyczne ciężkie nagłe pogorszenie przed planową konsultacją. | Natychmiastowa pomoc 112/999 w realnym zagrożeniu. |
+
+Po dwa punkty za kartę i cztery za wskazanie ograniczeń, czasu i źródła. Dotychczasowy H5P pozostaje powiązany. Nie oceniamy rzeczywistych osób.
+
 ## Źródła
 
 1. OpenStax. [Anatomy of Selected Synovial Joints, §9.6][1], EN, odsyłacz do ilustracji wydawcy.
@@ -133,5 +152,8 @@ Po dwa punkty za kartę i cztery za właściwy opis zakresu, źródła oraz jego
 
 6. AANEM. [Evidence-based guideline: Neuromuscular ultrasound for the diagnosis of ulnar neuropathy at the elbow][6], wnioski, EN.
 [6]: https://www.aanem.org/docs/default-source/documents/practice/evidence-based-guideline-nm-us-diagnosis-ulnar-neuropathy-elbow.pdf#page=5
+
+7. Mandl P i wsp. [2023 EULAR recommendations on imaging in diagnosis and management of crystal-induced arthropathies in clinical practice][7]. Ann Rheum Dis. 2024;83:752–759. EN, zasada C, zalecenie 3 i uzasadnienie.
+[7]: https://pmc.ncbi.nlm.nih.gov/articles/PMC11103298/
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna otwarta.
