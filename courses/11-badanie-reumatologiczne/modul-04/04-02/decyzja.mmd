@@ -1,0 +1,10 @@
+flowchart TD
+ A["Oceń stan ogólny i początek objawów"] --> B{"Zagrożenie życia?"}
+ B -->|Tak| C["Wezwij 112 lub 999"]
+ B -->|Nie| D{"Podejrzenie infekcji lub poważnego urazu?"}
+ D -->|Tak| E["Przerwij próby i zapewnij natychmiastową ocenę"]
+ D -->|Nie| F{"Zgoda i bezpieczny ruch?"}
+ F -->|Tak| G["Porównaj łokcie i oceń ruch czynny"]
+ F -->|Nie| H["Odstąp od próby"]
+ G --> I["Udokumentuj zakres i dalszy plan"]
+ H --> I
