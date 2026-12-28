@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="tit desc">
+<title id="tit">Godność, tekst, świadectwo, granica</title>
+<desc id="desc">G: godność osoby nie zależy od roli. T: J 4 i J 20 jako dwa opowiadania. S: MD 15 i 16 podkreślają rozmowę i świadectwo. L: nie wyprowadzamy statusu ani nie oceniamy wiary ludzi.</desc>
+<rect width="900" height="510" fill="#f1f5f9"/>
+<g fill="#172554" font-family="sans-serif">
+<text x="35" y="46" font-size="26" font-weight="bold">Cztery poziomy lektury MD</text>
+<rect x="35" y="72" width="400" height="170" rx="14" fill="#dbeafe"/>
+<text x="55" y="108" font-size="23" font-weight="bold">G · Godność</text>
+<text x="55" y="151" font-size="22">KKK 369, 1934–1935</text>
+<text x="55" y="190" font-size="18">Nie jest nagrodą za rolę</text>
+<rect x="465" y="72" width="400" height="170" rx="14" fill="#fef3c7"/>
+<text x="485" y="108" font-size="23" font-weight="bold">T · Tekst</text>
+<text x="485" y="151" font-size="22">J 4: rozmowa</text>
+<text x="485" y="190" font-size="22">J 20: spotkanie</text>
+<rect x="35" y="265" width="400" height="170" rx="14" fill="#dcfce7"/>
+<text x="55" y="301" font-size="23" font-weight="bold">S · Świadectwo</text>
+<text x="55" y="344" font-size="22">MD 15: treść dialogu</text>
+<text x="55" y="381" font-size="22">MD 16: przekaz wiadomości</text>
+<rect x="465" y="265" width="400" height="170" rx="14" fill="#ede9fe"/>
+<text x="485" y="301" font-size="23" font-weight="bold">L · Limit wniosku</text>
+<text x="485" y="344" font-size="18">Nie nadawaj statusu</text>
+<text x="485" y="381" font-size="18">Nie oceniaj wiary osób</text>
+<text x="35" y="479" font-size="20" font-weight="bold">Model autorski · źródła jawne · bez przymusu</text>
+</g>
+</svg>
