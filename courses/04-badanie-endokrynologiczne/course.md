@@ -2021,3 +2021,5 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [4.9 — H5P: cztery pola oceny otyłości i glikemii](h5p/04_09_cztery_pola_otylosci.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
 
 - [10.2 — H5P: cztery pola chronologii glikokortykosteroidów](h5p/10_02_cztery_pola_glikokortykosteroidow.h5p) — ćwiczenie syntetyczne, bez testu Moodle.
+
+- [4.11 — H5P: cztery pola wyniku genetycznego](h5p/04_11_cztery_pola_wyniku_genetycznego.h5p) — ćwiczenie syntetyczne, bez testu Moodle.

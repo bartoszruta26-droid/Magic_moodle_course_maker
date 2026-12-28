@@ -1143,4 +1143,23 @@ Przed zastosowaniem informacji w praktyce należy sprawdzić najnowszą wersję 
 
 ---
 
+## 22. Warsztat — merytoryczne rozróżnienie wyników ujemnych
+
+[NCI, Genetic Testing Fact Sheet](https://www.cancer.gov/about-cancer/causes-prevention/genetics/genetic-testing-fact-sheet), część dotycząca znaczenia wyniku, rozróżnia ujemny wynik ukierunkowany na znany rodzinny wariant chorobotwórczy od wyniku ujemnego nierozstrzygającego przy obciążającym wywiadzie i nieustalonej przyczynie rodzinnej. W pierwszej sytuacji właściwie wykonane badanie może potwierdzić, że danego wariantu rodzinnego nie wykryto; nie oznacza to braku wszelkiego ryzyka nowotworu. W drugiej sytuacji możliwości metody, aktualna wiedza i zakres panelu mogą nie pozwolić rozstrzygnąć predyspozycji. [ACMG/AMP 2015](https://pubmed.ncbi.nlm.nih.gov/25741868/) opisuje pięć klas wariantów dotyczących chorób mendelowskich. Nie należy mechanicznie przenosić tej klasyfikacji na każdy raport somatyczny. Przy ponownej klasyfikacji znaczenie ma aktualny dokument uprawnionego laboratorium oraz właściwa konsultacja.
+
+### Stacja dokumentacyjna — sześć fikcyjnych kart
+
+Nie posługujemy się prawdziwymi wariantami, sekwencjami ani danymi genetycznymi. W każdej karcie uczestnik określa zakres wniosku, brakujący dokument i właściwą rolę, bez kwalifikowania do badania, nadzoru lub leczenia.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| GO1 | Znany rodzinny wariant objęto odpowiednim badaniem i go nie wykryto. | Zachować zakres wyniku; nie ogłaszać zerowego ryzyka. |
+| GO2 | W obciążonej rodzinie jeszcze nie ustalono wariantu, panel jest ujemny. | Odróżnić wynik nierozstrzygający od informacyjnego ujemnego. |
+| GO3 | Raport z guza uznano za dowód braku wariantu dziedzicznego. | Rozdzielić materiał i cel badań. |
+| GO4 | Wariant niepewny wpisano jako patogenny. | Zachować rzeczywistą klasyfikację; nie podejmować decyzji na jej podstawie jak przy wariancie patogennym. |
+| GO5 | Panel nie obejmuje wskazanego typu zmiany. | Udokumentować ograniczenie, nie twierdzić, że zmianę wykluczono. |
+| GO6 | Laboratorium zmieniło klasyfikację, zachowano jedynie stary raport. | Zachować historię, nowe potwierdzenie i właściwą ścieżkę komunikacji. |
+
+Po dwa punkty za kartę oraz cztery za uzasadnienie różnic między zakresem metody, wynikiem i kliniczną interpretacją. [H5P — cztery pola wyniku genetycznego](h5p/04_11_cztery_pola_wyniku_genetycznego.h5p) łączy klikaną infografikę, slajdy, animację i trzy pytania; alternatywa tekstowa: GO1–6. Grafiki autorskie, wspólny schemat kart; niezależna recenzja genetyczna i kliniczna oraz test Moodle pozostają otwarte. Źródła odczytano 28.12.2026.
+
 **Koniec rozdziału 4.11.**
