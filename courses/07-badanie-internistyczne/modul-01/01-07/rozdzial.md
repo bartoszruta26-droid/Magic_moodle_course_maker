@@ -47,6 +47,19 @@ Te trzy pojęcia nie oznaczają tego samego. Czyszczenie odnosi się do usuwania
 
 Przy przeglądaniu dokumentów trzeba zachować rozróżnienie między wykonaniem czynności a oceną jej wyniku. [CDC Environmental Cleaning Procedures][6] wskazuje potrzebę ustalenia odpowiedzialności, sposobu postępowania zgodnego z instrukcją producenta i przeszkolenia. W kursie uczestnik nie wykonuje dezynfekcji ani sterylizacji. Poznaje jedynie ograniczenia informacji w neutralnej dokumentacji.
 
+## 5. Środki standardowe i dodatkowe środki ostrożności
+
+[CDC – Transmission-Based Precautions][7] odróżnia podstawowe środki ostrożności, stosowane w opiece nad wszystkimi osobami, od dodatkowych środków wynikających z określonej drogi transmisji i ryzyka. Opisane kategorie obejmują m.in. zagrożenia transmisją kontaktową, kropelkową i powietrzną. Nie są to trzy rozłączne klasy pacjentów; niektóre sytuacje mogą wymagać połączenia odpowiednich środków. Dodatkowe środki nie zastępują standardowych. W rozdziale [CDC, Precautions to Prevent Transmission, III.B][8] wskazano także potrzebę ograniczania możliwych niekorzystnych konsekwencji dla osoby, m.in. stygmatyzacji i utrudnionego kontaktu z personelem. Są to amerykańskie zalecenia organizacyjne i kliniczne; rzeczywistych decyzji dokonuje właściwy personel zgodnie z aktualnymi przepisami i lokalnymi procedurami.
+
+W dokumentacji edukacyjnej warto rozpoznać, czy zapis dotyczy standardowych wymagań, dodatkowego środka ustalonego przez właściwy zespół, czy wyłącznie podejrzenia wymagającego wyjaśnienia. Brak danych nie jest podstawą do samodzielnego zniesienia środka ostrożności ani zalecania określonego rozwiązania. Nie przeprowadzamy rzeczywistych procedur, nie dobieramy ochrony indywidualnej i nie przypisujemy człowiekowi zakażenia na podstawie pojedynczego objawu.
+
+| Pole | Modelowe rozróżnienie |
+|---|---|
+| Podstawowe środki | Nie zależą wyłącznie od potwierdzonego rozpoznania. |
+| Dodatkowe środki | Wymagają odpowiedniego stwierdzenia potrzeby i właściwej procedury. |
+| Status | Podejrzenie, potwierdzona informacja i zakończenie działania to różne dane. |
+| Godność | Należy chronić prywatność i możliwość właściwego kontaktu z personelem. |
+
 ## Źródła
 
 1. CDC. [Standard Precautions for All Patient Care][1], EN.
@@ -64,5 +77,10 @@ Przy przeglądaniu dokumentów trzeba zachować rozróżnienie między wykonanie
 [4]: https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/rational-approach.html
 [5]: https://iris.who.int/bitstream/handle/10665/364587/WHO-UHL-IHS-IPC-2022.4-eng.pdf?sequence=1
 [6]: https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html
+
+7. CDC. [Transmission-Based Precautions][7], EN.
+8. CDC. [Precautions to Prevent Transmission, III.B][8], EN.
+[7]: https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html
+[8]: https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.

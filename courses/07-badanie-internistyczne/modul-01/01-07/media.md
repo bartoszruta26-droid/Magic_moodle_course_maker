@@ -5,3 +5,5 @@
 [WHO – Hand Hygiene Technical Reference Manual](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/hand-hygiene/monitoring/9789241598606_eng.pdf#page=11), EN: ilustracje koncepcji stref i momentów higieny u wydawcy; odsyłacz bez reprodukcji. [CDC Standard Precautions](https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html), EN. Odczyt 27.12.2026.
 
 [WHO – Decontamination and reprocessing](https://iris.who.int/bitstream/handle/10665/364587/WHO-UHL-IHS-IPC-2022.4-eng.pdf?sequence=1), EN: dokument i schematy u wydawcy, bez reprodukcji; omawiamy wyłącznie pojęcia i status informacji, nie realizujemy procedur. Odczyt 28.12.2026.
+
+[CDC – Transmission-Based Precautions](https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html), EN: odsyłacz informacyjny do omówienia poziomów ostrożności, bez reprodukcji. Odczyt 28.12.2026.

@@ -37,3 +37,20 @@ W fikcyjnych kartach opisano dwa abstrakcyjne elementy wyposażenia. Karta A zaw
 ## Stacja E. Kompletność zapisów
 
 W 20 fikcyjnych kartach 15 wskazuje status, 13 odpowiedzialny zespół, 11 oba pola. Oba: 11/20 = 55%; co najmniej jedno: 17/20 = 85%; trzy karty nie zawierają żadnego. To audyt metryki, nie dowód prawidłowej dekontaminacji lub jej skuteczności biologicznej. Uczestnik proponuje poprawiony formularz, nie wykonuje żadnej procedury.
+
+## Stacja F. Dwa różne poziomy dokumentacji
+
+W modelowej karcie A zapisano standardowe wymagania, w B dodatkowe ustalenie zespołu, a w C wyłącznie informację o nieustalonym statusie. Uczestnik rozdziela dokumenty i określa, których zapisów brakuje do właściwego przekazania. Nie dokonuje klasyfikacji rzeczywistej osoby ani nie symuluje kontaktu z materiałem biologicznym. W drugim wariancie ktoś przedstawia dodatkowe środki jako powód do odmowy przekazania osobie informacji. Należy odróżnić bezpieczeństwo od stygmatyzacji i wskazać potrzebę właściwej, dostępnej komunikacji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| HB13 | Dodatkowe środki uznano za zastępstwo standardowych. | Rozróżnić oba poziomy. |
+| HB14 | Pojedynczy objaw przedstawiono jako potwierdzone zakażenie. | Zachować status informacji, nie stawiać rozpoznania. |
+| HB15 | Zapis dodatkowego środka nie wskazuje odpowiedzialnej roli. | Wskazać lukę do wyjaśnienia przez odpowiedni zespół. |
+| HB16 | Dwa nieaktualne dokumenty potraktowano jako obowiązujący zapis. | Ustalić wersję i daty, nie zmieniać samodzielnie ustaleń. |
+| HB17 | Ograniczenia bezpieczeństwa wykorzystano do zawstydzania osoby. | Chronić godność i właściwy kontakt. |
+| HB18 | Fikcyjna karta opisuje nagłe ciężkie zagrożenie. | W sytuacji faktycznej skorzystać z niezwłocznej właściwej pomocy. |
+
+## Stacja G. Kompletność zapisów
+
+W 18 fikcyjnych rekordach 14 wskazuje aktualny status, 12 właściwą rolę, 10 oba pola. Oba: 55,6%; co najmniej jedno: 88,9%; dwa nie zawierają żadnego. To audyt dokumentacji, nie ocena zakaźności lub skuteczności ochrony.
