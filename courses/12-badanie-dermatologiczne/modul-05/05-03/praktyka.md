@@ -52,3 +52,18 @@ W 18 fikcyjnych rekordach 13 opisuje wcześniejszy stan, 11 datę późniejszego
 ## Stacja G. Kompletność metryk
 
 W 20 fikcyjnych opisach 15 wskazuje źródło światła, 12 rodzaj obrazu, dziewięć oba. Oba: 45%; tylko światło: 6; tylko rodzaj: 3; brak obu: 2. To kontrola dokumentacji, nie miara jakości klinicznej zdjęć. Dla dwóch kart uczestnik zapisuje znane i nieznane warunki porównania oraz pytanie do odpowiedzialnego zespołu. Ocena (8 pkt): metryka, źródło, rachunek i ograniczenia po dwa. H5P pozostaje powiązany; żadnych rzeczywistych zdjęć, ocen skóry ani zabiegów.
+
+## Stacja H. Odrębne etykiety
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PI19 | W zbiorze danych nazwę fototypu utożsamiono z kolorem piksela. | Odróżnić przedmiot obu opisów. |
+| PI20 | Dwa pliki zawierają etykiety z różnych metod. | Zachować metrykę metody; nie przeliczać ich bez walidacji. |
+| PI21 | Brak etykiety uzupełniono z pochodzenia modelowej osoby. | Nie imputować cechy; zapisać brak. |
+| PI22 | Powtarzalność ocen nazwano dowodem trafności klinicznej. | Rozdzielić zgodność i trafność. |
+| PI23 | Wynik jednego zbioru uznano za gwarancję działania w każdym. | Wskazać ograniczenie populacji, urządzeń i warunków. |
+| PI24 | W projekcie chciano wykorzystać fotografie osób bez uprawnienia. | Nie pobierać zdjęć; używać wyłącznie fikcyjnych rekordów. |
+
+## Stacja I. Wskaźnik metryki
+
+W 24 abstrakcyjnych rekordach 19 zawiera nazwę skali, 15 źródło etykiety, 12 oba pola. Oba: 50%; tylko nazwa: 7; tylko źródło: 3; brak obu: 2. To kontrola dokumentacji, nie miara sprawiedliwości algorytmu ani wyniku badania skóry. Kursant wyjaśnia dwa ograniczenia interpretacji. H5P pozostaje powiązany; żadnych pomiarów, zdjęć, kategoryzacji osób ani zabiegów.

@@ -49,6 +49,12 @@ W pracy Hanlon i współautorów z 2022 r. [7] porównano widmo światła cztere
 
 DermNet [8] opisuje odmienne funkcje obrazów kontekstowych i zbliżeń oraz znaczenie prywatności i warunków rejestracji. W pracowni [F–G](praktyka.md#stacja-f-metryka-obrazu) rozpatrujemy tekstowe metryki fikcyjnych plików, bez fotografowania skóry, pobierania danych osób lub prób oświetlania. Nie przypisujemy diagnoz na podstawie obrazu ani nie korygujemy barw materiału klinicznego.
 
+## 5.3.6. Skala fototypu a opis koloru obrazu i zbioru danych
+
+Weir i wsp. [9] w prospektywnym badaniu porównali trzy subiektywne skale używane do opisu skóry oraz kolorymetrię w kontekście etykietowania danych dermatologicznych. Odczyty barwy z obrazów dermoskopowych słabo odpowiadały pomiarom kolorymetrycznym; powtarzalność ocen fotograficznych zależała od warunków oświetlenia. Autorzy wskazali, że fototyp Fitzpatricka nie zastępuje pomiaru odcienia skóry. Fototyp wiąże się z reakcją na promieniowanie; nie jest kategorią narodowości, pochodzenia ani samodzielną oceną koloru w konkretnym obrazie.
+
+W opisie dydaktycznym odróżniamy cel skali, metodę przypisania etykiety, źródło obrazu i zakres wnioskowania. Nie przypisujemy fototypu ani odcienia ludziom, nie tworzymy danych uczących ze zdjęć osób. Zgodność oceniających nie oznacza sama w sobie prawidłowej klasyfikacji klinicznej ani gwarancji jednakowego działania algorytmu w każdej populacji. [Pracownia H–I](praktyka.md#stacja-h-odrębne-etykiety) obejmuje wyłącznie umowne nazwy pól i abstrakcyjne liczby.
+
 ## Źródła
 
 1. DermNet. [Skin pigmentation problems](https://dermnetnz.org/topics/skin-pigmentation-problems), EN, wprowadzenie.
@@ -61,5 +67,7 @@ DermNet [8] opisuje odmienne funkcje obrazów kontekstowych i zbliżeń oraz zna
 
 7. Hanlon KL, Wei G, Correa-Selm L, Grichnik JM. Dermoscopy and skin imaging light sources: a comparison and review of spectral power distribution and color consistency. J Biomed Opt. 2022;27(8):080902. [PMID 36452032](https://pubmed.ncbi.nlm.nih.gov/36452032/), EN, abstrakt.
 8. DermNet. [Image acquisition in dermatology](https://dermnetnz.org/topics/image-acquisition-in-dermatology), EN, 2017, odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów i fotografii.
+
+9. Weir VR, Li Y, Gillis MC i wsp. Evaluating skin tone scales for dermatologic dataset labeling: a prospective-comparative study. NPJ Digit Med. 2025. doi:10.1038/s41746-025-02245-2. [PMID 41429926](https://pubmed.ncbi.nlm.nih.gov/41429926/), EN, odczyt 28.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji fotografii lub skal.
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji zdjęć klinicznych. Cel 2500–3500 słów, niezależna recenzja i test Moodle otwarte.

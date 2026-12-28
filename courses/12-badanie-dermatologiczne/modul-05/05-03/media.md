@@ -9,3 +9,5 @@ Odczyt 28.12.2026.
 - [DermNet, Postinflammatory hyperpigmentation](https://dermnetnz.org/topics/postinflammatory-hyperpigmentation) i [Pigmentation disorders](https://dermnetnz.org/topics/pigmentation-disorders), EN, odczyt 28.12.2026, stacje D–E; odsyłacze bez reprodukcji fotografii lub procedur.
 
 - [Hanlon i wsp., 2022](https://pubmed.ncbi.nlm.nih.gov/36452032/) oraz [DermNet, Image acquisition](https://dermnetnz.org/topics/image-acquisition-in-dermatology), EN; stacje F–G, porównywalność metryk i zakres obrazu. Odczyt 28.12.2026; odsyłacze bez reprodukcji zdjęć.
+
+- [Weir i wsp., 2025](https://pubmed.ncbi.nlm.nih.gov/41429926/), EN, stacje H–I, odczyt 28.12.2026; opis zakresu skal i metryk etykiet, odsyłacz bez reprodukcji fotografii.
