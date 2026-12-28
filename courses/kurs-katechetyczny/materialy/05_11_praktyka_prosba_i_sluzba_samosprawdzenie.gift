@@ -1,0 +1,71 @@
+::KAT_FORM_05_11_01_mk_mowi::Kto wypowiada początkową prośbę w Mk10,35? {
+~Ich matka#To szczegół Mt20,20.
+=Jakub i Jan#Tak, obaj bracia sami występują z prośbą.
+~Cała grupa uczniów#Reakcja dziesięciu pojawia się później.
+}
+
+::KAT_FORM_05_11_02_mt_mowi::Kto wypowiada początkową prośbę w Mt20,20–21? {
+~Jakub i Jan bez udziału matki#To wyróżnik Mk10.
+~Wszyscy uczniowie#Tekst wprowadza inną postać.
+=Matka synów Zebedeusza#Tak, prośba dotyczy jej synów.
+}
+
+::KAT_FORM_05_11_03_relacja::Co wspólne w rubryce osób, których dotyczy prośba w Mk i Mt? {
+=Dwaj bracia#Tak, choć mówiący nie jest identycznie opisany.
+~Wyłącznie matka#Nie, prośba dotyczy synów.
+~Każdy z pozostałych dziesięciu#Oni reagują później.
+}
+
+::KAT_FORM_05_11_04_lukasz::Co wprowadza Łk22,24? {
+~Prośba matki#To szczegół Mt20.
+~Lista urzędów#Tekst nie jest listą stanowisk.
+=Spór o pierwszeństwo#Tak, to odmienny początek jednostki.
+}
+
+::KAT_FORM_05_11_05_plural::Dlaczego warto zauważyć liczbę mnogą w Mt20,22–23? {
+=Pomaga rozpoznać zmianę adresu na synów#Tak, początkowa prośba i dalszy adres są różne.
+~Dowodzi jednej osoby mówiącej w całym fragmencie#Nie, liczba mnoga wskazuje inny adres.
+~Rozstrzyga status osób współczesnych#Nie, to obserwacja tekstowa.
+}
+
+::KAT_FORM_05_11_06_dziesieciu::Co narrator opisuje po wymianie zdań w Mk10 i Mt20? {
+~Listę przyszłych funkcji#Tekst nie daje takiej tabeli.
+=Reakcję pozostałych dziesięciu#Tak, to ważny kontekst dalszego nauczania.
+~Usunięcie motywu służby#Przeciwnie, dalej pojawia się nauczanie.
+}
+
+::KAT_FORM_05_11_07_stol::Który tekst używa obrazu służby przy stole w omawianej jednostce? {
+~Mk10,35–45#Tu porównanie ma inny początek i kontekst.
+=Łk22,24–27#Tak, obraz należy do charakterystycznego kontekstu.
+~Mt20,20–28#Nie przypisujemy obrazu Łukasza Mateuszowi.
+}
+
+::KAT_FORM_05_11_08_motyw::Co uzasadnia wspólny motyw służby? {
+=Porównanie z zachowaniem odrębnych odsyłaczy#Tak, nie trzeba ujednolicać szczegółów.
+~Usunięcie wszystkich numerów#To utrudnia weryfikację.
+~Dowód jednej identycznej kompozycji#Podobieństwo motywu nie wystarcza.
+}
+
+::KAT_FORM_05_11_09_dwa_zrodla::Jak traktować LG18 w katalogu? {
+~Dodatkowy werset Mk10#Nie, to odrębny dokument.
+~Autorską tabelkę bez źródła#Nie, ma własny numer i gatunek.
+=Osobny tekst oficjalnego nauczania katolickiego#Tak, nie jest częścią ewangelicznej fabuły.
+}
+
+::KAT_FORM_05_11_10_mapa::Czym jest P–R–W–G? {
+=Autorską metodą lektury#Tak, zachowujemy źródła i granicę.
+~Dokładnym podziałem soborowym#Nie, klasyfikacja jest autorska.
+~Wykazem urzędów#Nie, nie rozstrzyga statusu.
+}
+
+::KAT_FORM_05_11_11_brak::Karta podaje tylko słowo służba. Co możemy ustalić? {
+~Na pewno chodzi o Łk22#Nie, motyw występuje także w pozostałych źródłach.
+~Na pewno jest to dokument Soboru#Nie, brak podstawy.
+=Nie wystarcza do ustalenia konkretnego fragmentu#Tak, potrzebny odsyłacz i kontekst.
+}
+
+::KAT_FORM_05_11_12_granica::Czego nie dowodzi poprawna analiza opowiadań? {
+~Różnicy źródeł#Możemy ją ustalić z tekstu.
+=Uprawnień konkretnej współczesnej osoby#Tak, to nie materiał o indywidualnym statusie.
+~Zmiany adresu w Mt20#Tekst pozwala ją zauważyć.
+}
