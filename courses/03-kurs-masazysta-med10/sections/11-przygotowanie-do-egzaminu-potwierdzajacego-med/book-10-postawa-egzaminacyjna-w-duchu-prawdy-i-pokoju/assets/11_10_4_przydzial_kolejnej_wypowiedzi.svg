@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img" aria-labelledby="t d">
+<title id="t">Przydział kolejnej jednostki wypowiedzi</title>
+<desc id="d">M A to obecna karta; W wskazanie B albo jawny brak; S samowybór B przy braku wskazania; F zapis B w obu wariantach. Sam F nie rozstrzyga mechanizmu.</desc>
+<rect width="840" height="420" fill="#edf2f7"/>
+<text x="32" y="40" font-family="sans-serif" font-size="24" font-weight="bold" fill="#152b41">Kolejność i mechanizm przydziału</text>
+<g font-family="sans-serif" fill="#152b41" font-size="20">
+<rect x="32" y="66" width="360" height="135" rx="12" fill="#dbeafe" stroke="#355f8b" stroke-width="2"/>
+<text x="52" y="99" font-weight="bold">M · Obecna jednostka A</text>
+<text x="52" y="138">Jawna granica</text>
+<text x="52" y="168">Następne miejsce analizy</text>
+<rect x="448" y="66" width="360" height="135" rx="12" fill="#fff1d1" stroke="#8c6127" stroke-width="2"/>
+<text x="468" y="99" font-weight="bold">W · Wskazanie</text>
+<text x="468" y="138">X: B wskazane</text>
+<text x="468" y="168">Y: brak wskazania</text>
+<rect x="32" y="222" width="360" height="135" rx="12" fill="#dff4e3" stroke="#386245" stroke-width="2"/>
+<text x="52" y="255" font-weight="bold">S · Samowybór</text>
+<text x="52" y="294">Y: B przy braku W</text>
+<text x="52" y="324">Brak W i S → A możliwe</text>
+<rect x="448" y="222" width="360" height="135" rx="12" fill="#eae4fa" stroke="#685585" stroke-width="2"/>
+<text x="468" y="255" font-weight="bold">F · Odrębny zapis</text>
+<text x="468" y="294">X i Y: następuje B</text>
+<text x="468" y="324">Ten sam F, inny mechanizm</text>
+</g>
+<text x="32" y="393" font-family="sans-serif" font-size="18" fill="#152b41">Model papierowych ról · nie egzamin, ocena osób ani instrukcja rozmowy</text>
+</svg>
