@@ -1380,3 +1380,34 @@ Nowe i eksperymentalne metody diagnostyczne rozszerzają możliwości neurologii
 PET i SPECT mogą dostarczać ważnych informacji o określonych procesach biologicznych, ale nie zastępują badania neurologicznego. Biomarkery krwi mogą ułatwiać diagnostykę patologii Alzheimera i monitorowanie wybranych procesów, lecz ich wynik musi być interpretowany według właściwego testu i w kontekście klinicznym. NfL pozostaje markerem uszkodzenia neuroaksonalnego, a nie uniwersalnym testem etiologicznym. Płynna biopsja może uzupełniać neuroonkologię, ale nie wyklucza guza w przypadku wyniku ujemnego. Testy amplifikacji nasion patologicznej alfa-synukleiny są obiecujące, lecz wymagają dalszej standaryzacji i precyzyjnego określenia wskazań. Diagnostyka genetyczna może zmieniać opiekę nad pacjentem i jego rodziną, dlatego wymaga doboru metody do mechanizmu choroby, właściwej interpretacji wariantów oraz poradnictwa.
 
 Najważniejszą umiejętnością nie jest samo poznanie nazwy nowego testu, lecz umiejętność odpowiedzi na pięć pytań: co test mierzy, u kogo został zwalidowany, czego nie potrafi wykazać, jakie ryzyko i ograniczenia wiążą się z jego użyciem oraz jak wynik zmieni dalsze postępowanie. Odpowiedzialna diagnostyka łączy otwartość na postęp naukowy z pokorą wobec niepewności, ochroną godności pacjenta i pierwszeństwem jego bezpieczeństwa.
+
+## 27. Pracownia: kwalifikacja biomarkera a status konkretnego testu
+
+W [programie kwalifikacji biomarkerów FDA][31] ocena biomarkera dotyczy określonej interpretacji i konkretnego zastosowania w rozwoju produktu leczniczego (context of use, COU). Nie jest to automatycznie decyzja o dopuszczeniu wyrobu do diagnostyki pacjentów. Z drugiej strony dopuszczenie określonego urządzenia nie dowodzi kwalifikacji mierzonego biomarkera w badaniach nad lekami. FDA przedstawia te różnice także w [module dydaktycznym 5][32]. Dokumenty dotyczą amerykańskiej ścieżki regulacyjnej; ocena przydatności i statusu w Polsce wymaga odrębnych aktualnych źródeł. Nie kwalifikujemy rzeczywistych pacjentów, nie proponujemy badań ani terapii.
+
+| Pole | Co ustalić w fikcyjnej karcie |
+|---|---|
+| Cel | Badania nad lekiem? Rozpoznanie? Monitorowanie? |
+| Pomiar | Nazwa analitu, materiał, metoda i wersja |
+| Dowody | Populacja i zakres walidacji odpowiadający deklarowanemu celowi |
+| Status | Konkretny dokument regulacyjny, rynek, przeznaczenie |
+
+### 27.1. Sześć kart z rozwiązaniami
+
+| Karta | Stwierdzenie modelowe | Korekta |
+|---|---|---|
+| B1 | Biomarker zakwalifikowano do zastosowania w rozwoju leku, więc nadaje się do przesiewu populacji. | Odróżnij COU od klinicznego zastosowania przesiewowego i właściwych dowodów. |
+| B2 | Dopuszczono urządzenie A, zatem wszystkie urządzenia mierzące ten sam analit są dopuszczone. | Dokument musi dotyczyć konkretnego wyrobu i jego przeznaczenia. |
+| B3 | Badano osocze, a opis dotyczy płynu mózgowo-rdzeniowego. | Zachowaj różnicę materiału, nie przenoś automatycznie charakterystyk analitycznych. |
+| B4 | Marker prognozuje wynik w populacji badawczej; uznano go za samodzielny test rozpoznania. | Prognozowanie i rozpoznawanie to odrębne cele wymagające odpowiednich dowodów. |
+| B5 | W komunikacie prasowym pojawia się słowo „qualified”, bez wskazania konkretnego dokumentu. | Weryfikuj źródło formalne oraz zakres; zapisz brak potwierdzenia. |
+| B6 | W fikcyjnym raporcie wynik niejednoznaczny przepisano jako dodatni. | Zachowaj oryginalną kategorię i niepewność; nie przesądzaj rozpoznania. |
+
+Uczestnik sporządza po jednym zdaniu z każdego pola i odnotowuje jedno ograniczenie. Sprawdza zgodność z COU na przykładzie źródła, bez testowania biologicznego, pobierania próbek czy analizy danych rzeczywistych. W modelowym audycie 8 z 10 kart zawiera metodę, 6 z 10 cel, 5 oba pola: kompletność równoczesna 50%, a co najmniej jedno pole 90%. To miara dokumentacji, nie skuteczności diagnostycznej.
+
+[H5P: cztery pola oceny nowego biomarkera](h5p/12_09_cztery_pola_biomarkera.h5p) — cztery hotspoty, cztery ręcznie wybierane obrazy, autorski GIF 3,2 s bez zapętlenia i trzy pytania; tabela to alternatywa tekstowa. Pakiet content-only, zależności i import Moodle do pilotażu, recenzja neurologiczna otwarta.
+
+[31]: https://www.fda.gov/drugs/biomarker-qualification-program/qualifying-biomarker-through-biomarker-qualification-program
+[32]: https://www.fda.gov/media/103396/download#page=5
+
+Źródła FDA, EN; sprawdzenie 28.12.2026, odsyłacze bez kopiowania grafik.
