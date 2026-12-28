@@ -122,6 +122,23 @@ CDC w materiale *Clinical Safety: Hand Hygiene for Healthcare Workers* opisuje h
 
 **Rachunek kontroli:** w 16 syntetycznych rekordach 12 określa moment obserwacji, 10 status, osiem oba pola. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt kompletności, nie wskaźnik zgodności personelu ani prawdopodobieństwa zakażenia. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem odrębności dostępności, dokumentacji i wykonania.
 
+## 8. Stacja H. Bezpieczeństwo identyfikacji dziecka i dokumentu
+
+Bezpieczeństwo obejmuje również właściwe powiązanie informacji z osobą, której informacja dotyczy. Materiał WHO *Patient Identification* (2007) opisuje ryzyko wynikające z pomylenia pacjentów oraz znaczenie potwierdzania tożsamości za pomocą co najmniej dwóch identyfikatorów właściwych danej osobie, a nie numeru sali. Najnowsza dostępna aktualizacja objaśnienia Joint Commission z 18 lutego 2026 r. wskazuje na potrzebę odrębnych, wiarygodnych metod zapobiegających pomyłkom u noworodków, pozostawiając konkretne rozwiązania organizacji. Są to materiały międzynarodowe i amerykańskie, nie polska procedura identyfikacji. W rzeczywistej opiece należy przestrzegać obowiązujących norm oraz zasad placówki.
+
+W warsztacie każda karta reprezentuje fikcyjny rekord bez nazwiska, adresu, PESEL, daty urodzenia i fotografii. Używa się wyłącznie losowych oznaczeń A17, B17 oraz modelowych identyfikatorów dokumentów. Uczestnik odróżnia rozbieżność, brak potwierdzenia i zgodność zapisów; nie przeprowadza identyfikacji dzieci. Nie wykorzystuje danych jednego rekordu do uzupełniania innego.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| BH31 | Dwa rekordy mają podobny kod, lecz odmienne fikcyjne identyfikatory. | Rozdzielić rekordy i wskazać potrzebę właściwego wyjaśnienia. |
+| BH32 | Numer sali potraktowano jako wystarczający identyfikator dziecka. | Nie utożsamiać lokalizacji z tożsamością. |
+| BH33 | W modelu dwa noworodki mają podobne oznaczenia. | Rozpoznać ryzyko pomyłki i konieczność zróżnicowanej procedury właściwej placówki. |
+| BH34 | Wynik został przypisany do rekordu bez potwierdzenia zgodności. | Zaznaczyć rozbieżność i przekazać uprawnionej osobie, nie interpretować wyniku samodzielnie. |
+| BH35 | W celu wyjaśnienia pomyłki zaproponowano publiczne ujawnienie całych kart. | Zachować poufność i odpowiedni, ograniczony zakres przekazu. |
+| BH36 | W modelu występuje ciężkie nagłe pogorszenie przed uzupełnieniem dokumentacji. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc 112/999. |
+
+**Rachunek kontroli:** w 18 fikcyjnych rekordach 14 zawiera dwa umowne identyfikatory, 11 posiada potwierdzenie zgodności z dokumentem, 9 oba. Oba: 50%; co najmniej jedno: 16/18 ≈ 88,9%. Dwa wpisy nie mają żadnego. To audyt kart dydaktycznych, nie wskaźnik poprawności identyfikacji w placówce. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem, dlaczego kompletność zapisu nie gwarantuje prawidłowej tożsamości. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities][1], standard 8, 2018, EN.
@@ -139,5 +156,8 @@ CDC w materiale *Clinical Safety: Hand Hygiene for Healthcare Workers* opisuje h
 6. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities, standard 8, PDF](https://iris.who.int/bitstream/handle/10665/272346/9789241565554-eng.pdf#page=103), EN, odsyłacz do źródła, sprawdzony 28.12.2026.
 
 7. CDC. [Clinical Safety: Hand Hygiene for Healthcare Workers](https://www.cdc.gov/clean-hands/hcp/clinical-safety/), EN, odczyt 28.12.2026; materiał szkoleniowy, odsyłacz do źródła.
+
+8. WHO Collaborating Centre for Patient Safety Solutions. [Patient Identification, Patient Safety Solutions, vol. 1, solution 2](https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf), 2007, EN.
+9. Joint Commission. [Two Patient Identifiers – Distinct Newborn Identification Requirement](https://www.jointcommission.org/en/knowledge-library/support-center/standards-interpretation/standards-faqs/000001460), aktualizacja 18.02.2026, EN; odsyłacz do objaśnienia, bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna i pedagogiczna oraz Moodle otwarte.
