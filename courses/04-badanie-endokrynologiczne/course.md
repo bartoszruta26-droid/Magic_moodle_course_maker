@@ -2015,3 +2015,5 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Literatura i aktualizacja wiedzy na podstawie bieżących wytycznych
 
 - [4.7 — H5P: cztery pola metryki wapnia](h5p/04_07_cztery_pola_metryki_wapnia.h5p) — ćwiczenie dokumentacyjne, do pilotażu.
+
+- [4.8 — H5P: cztery pola interpretacji rezerwy jajnikowej](h5p/04_08_cztery_pola_rezerwy_jajnikowej.h5p) — ćwiczenie dokumentacyjne, do pilotażu.

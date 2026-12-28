@@ -1280,7 +1280,7 @@ D. Rozpoznanie na podstawie jednego wyniku hormonalnego
 9. European Society of Human Reproduction and Embryology. ESHRE evidence-based guideline on unexplained infertility. 2023. Dostęp: https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Unexplained-infertility
 10. Gordon C. S. S. Gordon, Janet E. Hall, Nanette F. Santoro, Cynthia A. Stuenkel, et al. Functional Hypothalamic Amenorrhea: An Endocrine Society Clinical Practice Guideline. *The Journal of Clinical Endocrinology & Metabolism*. 2017;102(5):1413–1439. DOI: https://doi.org/10.1210/jc.2017-00131
 11. World Health Organization. Infertility: fact sheet and reproductive health resources. Dostęp: https://www.who.int/health-topics/infertility
-12. National Institute for Health and Care Excellence. Fertility problems: assessment and treatment. NICE guideline CG156. Dostęp: https://www.nice.org.uk/guidance/cg156
+12. National Institute for Health and Care Excellence. Fertility problems: assessment and treatment. NICE guideline NG257, 2026 (zastępuje CG156). Dostęp: https://www.nice.org.uk/guidance/ng257/chapter/Investigation-of-fertility-problems-and-management-strategies
 
 **Uwaga bibliograficzna:** zalecenia mogą być aktualizowane, a zakresy referencyjne zależą od metody i laboratorium. Przed zastosowaniem klinicznym należy sprawdzić aktualną wersję wytycznych, dokumentację laboratorium i lokalne procedury.
 
@@ -1334,3 +1334,27 @@ D. Rozpoznanie na podstawie jednego wyniku hormonalnego
 ---
 
 **Zastrzeżenie aktualizacyjne i kliniczne:** kryteria rozpoznawania, progi decyzyjne i metody oznaczeń mogą różnić się między wytycznymi, laboratoriami i populacjami. W szczególności należy sprawdzić aktualne kryteria POI, PCOS, hipogonadyzmu i interpretacji seminogramu. Materiał służy nauczaniu bezpiecznego rozumowania diagnostycznego; nie zastępuje indywidualnej decyzji klinicznej ani konsultacji specjalistycznej.
+
+## 31. Pracownia porównawcza — rezerwa jajnikowa i pytanie predykcyjne
+
+Brytyjska wytyczna [NICE NG257, zalecenia 1.18.3–1.18.5][12] z 2026 r. zastąpiła CG156. Rozróżnia przydatność AMH i AFC w przewidywaniu odpowiedzi jajników w kontekście wspomaganego poczęcia oraz odradza stosowanie AMH do przewidywania klinicznej ciąży w wyniku poczęcia spontanicznego. W tym kontekście odradza także FSH jako predyktor odpowiedzi jajników lub wyniku wspomaganego poczęcia. Nie oznacza to braku znaczenia FSH w innych pytaniach endokrynologicznych. [ASRM, opinia 2026][1] omawia biologię rezerwy jajnikowej, znaczenie całego obrazu klinicznego i ograniczoną wartość AMH dla przewidywania naturalnej ciąży. Wnioski należy odnosić do konkretnego pytania, populacji i źródła, nie traktując biomarkera jako gwarancji wyniku ani rozstrzygnięcia o wartości osoby. Nie dokonujemy kwalifikacji do leczenia.
+
+### 31.1. Sześć przypadków dokumentacyjnych
+
+Wyłącznie fikcyjne karty, bez pobierania próbek, badania osób i wyznaczania terminów procedur.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| P81 | AMH przedstawiono jako pewną prognozę naturalnej ciąży. | Rozdzielić pytania predykcyjne zgodnie z NG257. |
+| P82 | AFC utożsamiono z bezpośrednim pomiarem jakości wszystkich komórek jajowych. | Zachować właściwy zakres informacji. |
+| P83 | FSH opisano jako uniwersalny predyktor odpowiedzi. | Sprawdzić aktualną wersję zaleceń i kontekst. |
+| P84 | Dwa wyniki pochodzą z odmiennych metod bez metryki. | Nie zakładać porównywalności. |
+| P85 | Rozbieżne rekomendacje uznano za zgodne po usunięciu kontekstu. | Zachować źródło, datę, populację i pytanie. |
+| P86 | Pojedynczy biomarker stał się podstawą kategorycznej prognozy dla osoby. | Nie przypisywać indywidualnego wyniku; właściwa konsultacja. |
+
+W 25 fikcyjnych wpisach 18 określa pytanie predykcyjne, 17 metodę, 13 oba pola. Oba: 52%; co najmniej jedno: 88%; trzy nie zawierają żadnego. To audyt dokumentacji, nie ocena płodności. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczenia. [H5P: cztery pola interpretacji rezerwy jajnikowej](h5p/04_08_cztery_pola_rezerwy_jajnikowej.h5p) — cztery hotspoty, cztery obrazy, autorski GIF 3,2 s bez pętli i trzy pytania wraz z objaśnieniami. Alternatywa: tabela. Test Moodle i przegląd kliniczny otwarte.
+
+[1]: https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026
+[12]: https://www.nice.org.uk/guidance/ng257/chapter/Investigation-of-fertility-problems-and-management-strategies
+
+Odczyt 28.12.2026.
