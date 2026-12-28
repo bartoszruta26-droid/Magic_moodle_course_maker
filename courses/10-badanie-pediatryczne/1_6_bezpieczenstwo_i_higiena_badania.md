@@ -71,6 +71,23 @@ Prowadzący przekazuje fikcyjny plan poczekalni. Na planszy znajdują się wejś
 
 Po dwa punkty za kartę i cztery za wskazanie odpowiedzialności, ograniczeń i pierwszeństwa pomocy. W zestawie 10 modelowych plansz 8 zawiera informację na wejściu, 6 potwierdzony dostępny format, 5 oba pola. Oba: 50%, co najmniej jedno: 90%. Wskaźniki odnoszą się wyłącznie do dokumentacji, nie skuteczności zapobiegania zakażeniom. Dotychczasowy H5P pozostaje powiązany.
 
+## 5. Stacja E. Sprzęt wspólny: rozdzielenie czystości, gotowości i odpowiedzialności
+
+Sprzęt używany w badaniu dzieci może przechodzić między stanowiskami. Standardowe środki ostrożności dotyczą wszystkich osób, niezależnie od rozpoznania zakażenia. W zaleceniach CDC dotyczących bezpieczeństwa opieki rozróżnia się higienę rąk, czyszczenie otoczenia, ocenę potrzeb ochrony oraz ponowne przygotowanie sprzętu wielorazowego. Odpowiednia procedura zależy od zastosowania wyrobu, instrukcji producenta i zasad placówki. Nie wolno uznać samego wyglądu sprzętu za potwierdzenie prawidłowego przygotowania, a wpisu „wyczyszczono” za zastępstwo dla informacji o jego gotowości do kolejnego zastosowania.
+
+W ćwiczeniu nie wykonuje się dezynfekcji, nie dobiera środków chemicznych ani nie używa rzeczywistego sprzętu do badania dzieci. Uczestnicy porównują syntetyczne karty i ustalają, kto w modelowej placówce może potwierdzić właściwy status.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie i uzasadnienie |
+|---|---|---|
+| BH13 | W karcie wyrobu widnieje jedynie „czysty”. | Sprawdzić, czy zapis wskazuje właściwe przygotowanie i odpowiedzialną rolę. |
+| BH14 | Dwa identycznie wyglądające przedmioty mają różne identyfikatory. | Rozdzielić ich zapisy; nie przenosić statusu jednego na drugi. |
+| BH15 | Raport zawiera datę, ale brak potwierdzenia zakończenia przygotowania. | Odróżnić rozpoczęcie od potwierdzonego wykonania. |
+| BH16 | Instrukcja wcześniejszego modelu wyrobu została użyta jako aktualna. | Wskazać konieczność weryfikacji instrukcji właściwego modelu. |
+| BH17 | Rodzic pyta, czy sprzęt jest bezpieczny, a karta jest niepełna. | Nie składać nieuprawnionych zapewnień; ustalić odpowiedź u właściwego personelu. |
+| BH18 | Fikcyjna sytuacja obejmuje nagłe ciężkie pogorszenie stanu. | W realnym przypadku natychmiast uruchomić właściwą pomoc 112/999; nie odraczać jej dla audytu. |
+
+W dwunastu modelowych kartach dziewięć ma identyfikator, osiem potwierdzenie gotowości, sześć oba pola. Oba: 50%; co najmniej jedno: 11/12 ≈ 91,7%. Jedna karta nie zawiera żadnego. Jest to wskaźnik kompletności zapisu, nie skuteczności dezynfekcji ani bezpieczeństwa klinicznego. Po dwa punkty za kartę i cztery za obliczenie i wskazanie odpowiedzialnej osoby. Ocena dotyczy tylko fikcyjnej dokumentacji, nie uprawnień klinicznych.
+
 ## Źródła
 
 1. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities][1], standard 8, 2018, EN.
@@ -82,5 +99,7 @@ Po dwa punkty za kartę i cztery za wskazanie odpowiedzialności, ograniczeń i 
 
 4. CDC. [Preventing Transmission of Viral Respiratory Pathogens in Healthcare Settings][4], §3 i dostępność informacji, EN.
 [4]: https://www.cdc.gov/infection-control/hcp/viral-respiratory-prevention/
+
+5. CDC. [Core Infection Prevention and Control Practices](https://www.cdc.gov/infection-control/hcp/core-practices/index.html), sekcje 4 i 5, EN; przygotowanie sprzętu i monitorowanie jakości, odsyłacz do źródła.
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna i pedagogiczna oraz Moodle otwarte.
