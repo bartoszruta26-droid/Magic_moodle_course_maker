@@ -1,0 +1,71 @@
+::med10_1_1_1_npzg_01::A ma P, B ma N, C ma niepodany wynik. Które karty mają zapisane powodzenie? {
+~A i C#C nie ma wyniku.
+~Tylko B#B ma N.
+=Tylko A#P jest jawnie na A.
+}
+
+::med10_1_1_1_npzg_02::Dwie karty mają AB oraz różne końcowe znaki P i N. Co wynika? {
+=AB nie wyznacza jednoznacznego symbolu w tym zbiorze#Oba wyniki są wydrukowane.
+~AB zawsze prowadzi do P#Kontrprzykład N.
+~AB zawsze prowadzi do N#Kontrprzykład P.
+}
+
+::med10_1_1_1_npzg_03::Katalog B i C mają tę samą liczbę N. Co można powiedzieć o ich kartach P? {
+~Muszą być identyczne#Nie podano ich zawartości.
+=Brak odpowiedzi bez osobnego odczytu P#Liczba N nie opisuje treści P.
+~Nie zawierają P#Nie znamy P.
+}
+
+::med10_1_1_1_npzg_04::Lista zawiera wszystkie N, ale nie P i niepodane wyniki. Co opisuje? {
+~Kompletny katalog#Brakuje pozostałych grup.
+=Kompletną odpowiedź N, nie cały katalog#Zakres pytania jest ograniczony.
+~Wyłącznie grupę P#Lista dotyczy N.
+}
+
+::med10_1_1_1_npzg_05::Pojedyncza karta ma AB oraz P. Co można o niej ustalić? {
+~Przyczynę P#Przyczyny nie podano.
+~Rzeczywiste bezpieczeństwo#Litery są umowne.
+=Wydrukowaną współobecność dwóch oznaczeń#To jawna treść karty.
+}
+
+::med10_1_1_1_npzg_06::Które stwierdzenie opisuje znak pytajnika? {
+=Końcowy znak niepodany#Brak wartości w modelu.
+~Zapisane P#Nie ma reguły przypisania do P.
+~Zapisane N#Nie ma reguły przypisania do N.
+}
+
+::med10_1_1_1_npzg_07::Dwa niezależne katalogi mają po trzy P, ale różne ciągi. Co opisuje to porównanie? {
+~Zmianę rzeczywistej pracy#Nie podano następstwa czasowego.
+~Wzrost bezpieczeństwa#Nie mamy rzeczywistych danych.
+=Tę samą liczebność, inną treść wpisów#To dwa aspekty porównania.
+}
+
+::med10_1_1_1_npzg_08::Na wydruku H nie ma N. Czy w pełnym katalogu E na pewno ich nie ma? {
+=Nie, zakres H nie wyklucza N poza nim#Zakres widoku jest ograniczony.
+~Tak, zawsze#Brak informacji o reszcie.
+~Nie, więc H ma tylko N#Na H nie ma N.
+}
+
+::med10_1_1_1_npzg_09::N i P jako pola analizy oznaczają w ćwiczeniu co? {
+~Rzeczywistą skalę kliniczną#Nie są parametrami klinicznymi.
+=Umowne zapisane końcowe symbole#Legenda dotyczy liter.
+~Oceny osób#Nie oceniamy ludzi.
+}
+
+::med10_1_1_1_npzg_10::Karty N mają ciągi AB i BA, karty P także AB i BA. Co można podać? {
+=Oba ciągi współwystępują z oboma symbolami#To bezpośrednio wynika z wydruku.
+~AB gwarantuje N#Istnieje AB z P.
+~BA gwarantuje P#Istnieje BA z N.
+}
+
+::med10_1_1_1_npzg_11::Karta D zawiera N, bez treści o przyczynach. Co wolno stwierdzić? {
+~Istnieje błąd osoby#Nie ma osób w modelu.
+~Znamy czynnik przyczynowy#Brak tej informacji.
+=D ma zapisany N, przyczyna nieustalona#Sam symbol nie określa przyczyny.
+}
+
+::med10_1_1_1_npzg_12::Jaką funkcję ma analiza dwóch pytań N i P? {
+~Ocena rzeczywistej organizacji#Nie mamy danych realnych.
+=Ujęcie dwóch zakresów zapisu z osobnymi ograniczeniami#To analiza papierowych kart.
+~Przewidywanie wyniku kolejnego ciągu#Reguły nie ustalono.
+}
