@@ -37,11 +37,20 @@ flowchart TD
 
 Opis alternatywny: rozdzielamy opis zabarwienia, punkt odniesienia, okolicę oraz metrykę źródła. Nie orzekamy o przyczynie. Ćwiczenia w [pracowni](praktyka.md) sprawdzają rozpoznanie ograniczeń porównania.
 
+## 5.3.4. Zmiana barwy po zapaleniu a odrębność opisu aktualnego stanu
+
+DermNet [5,6] omawia zmiany pigmentacji pojawiające się po zapaleniu lub uszkodzeniu skóry. Zwiększenie ilości lub zmiana rozmieszczenia melaniny może skutkować ciemniejszym zabarwieniem, a zaburzenie funkcji komórek pigmentowych lub utrata pigmentu może prowadzić do jaśniejszego pola. Czas utrzymywania się zmiany jest zmienny. Nie wolno na podstawie jej wyglądu samodzielnie przesądzać, że poprzedni proces się zakończył, że trwa nadal albo że rozwinęła się konkretna choroba. Uczestnik odróżnia termin opisujący barwę od informacji o przyczynie zawartej w profesjonalnej dokumentacji.
+
+W modelu A istnieje opis dawnego procesu zapalnego i późniejszego pola o innym odcieniu. W modelu B znamy tylko aktualny opis. Te karty mają różną wartość dla uporządkowania chronologii. Żadna nie pozwala kursantowi na wydanie rozpoznania. Rozróżniamy datę ostatniej udokumentowanej oceny, datę pojawienia się zmiany według relacji oraz datę bieżącego dokumentu. [Pracownia D–E](praktyka.md#stacja-d-chronologia-pigmentacji) służy analizie opisów, bez oglądania ludzi i bez prób z preparatami.
+
 ## Źródła
 
 1. DermNet. [Skin pigmentation problems](https://dermnetnz.org/topics/skin-pigmentation-problems), EN, wprowadzenie.
 2. DermNet. [Functions of the skin](https://dermnetnz.org/cme/principles/functions-of-the-skin), EN, materiały o roli pigmentu i innych cech skóry.
 3. DermNet. [Bacterial skin infections](https://dermnetnz.org/topics/bacterial-skin-infections), EN, opis odmienności widoczności rumienia, odsyłacz bez reprodukcji procedur.
 4. NICE. [Pressure ulcers: prevention and management, CG179](https://www.nice.org.uk/guidance/cg179/chapter/Recommendations), EN, kontekst rozpoznania zmian zabarwienia w ocenie ryzyka odleżyn.
+
+5. DermNet. [Postinflammatory hyperpigmentation](https://dermnetnz.org/topics/postinflammatory-hyperpigmentation), EN, odczyt 28.12.2026.
+6. DermNet. [Pigmentation disorders](https://dermnetnz.org/topics/pigmentation-disorders), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji zdjęć klinicznych i procedur.
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji zdjęć klinicznych. Cel 2500–3500 słów, niezależna recenzja i test Moodle otwarte.

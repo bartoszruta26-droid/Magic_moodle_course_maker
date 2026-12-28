@@ -5,3 +5,5 @@
 - [NICE CG179](https://www.nice.org.uk/guidance/cg179/chapter/Recommendations), EN, kontekst oceny zabarwienia przy ryzyku odleżyn. Odsyłacz bez reprodukcji procedur.
 
 Odczyt 28.12.2026.
+
+- [DermNet, Postinflammatory hyperpigmentation](https://dermnetnz.org/topics/postinflammatory-hyperpigmentation) i [Pigmentation disorders](https://dermnetnz.org/topics/pigmentation-disorders), EN, odczyt 28.12.2026, stacje D–E; odsyłacze bez reprodukcji fotografii lub procedur.
