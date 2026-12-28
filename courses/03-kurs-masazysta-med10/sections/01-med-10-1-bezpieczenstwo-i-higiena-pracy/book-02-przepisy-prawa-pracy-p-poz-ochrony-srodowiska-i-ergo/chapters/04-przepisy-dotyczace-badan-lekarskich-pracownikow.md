@@ -119,6 +119,28 @@ Trzy fikcyjne karty zdarzeń określają datę wystawienia, datę otrzymania i d
 
 Za każdą kartę dwa punkty, cztery za wskazanie podstawy i cztery za poprawny obieg informacji. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą tekstową.
 
+## 8. Stacja G. Kompletność skierowania i opis narażeń
+
+Wymagania dotyczące skierowania są określone w [§4 rozporządzenia w tekście jednolitym Dz.U. 2023 poz. 607][7]. Nowelizacja z 20 marca 2026 r. [6] reguluje między innymi postać orzeczenia; nie zmienia §4. Skierowanie pochodzi od pracodawcy, sporządzane jest w dwóch egzemplarzach, z których jeden otrzymuje osoba kierowana. W skierowaniu należy rozpoznać rodzaj badania, stanowisko i rzeczywiste warunki. Przy przyjmowaniu lub przenoszeniu pracownika możliwe jest wskazanie kilku stanowisk w kolejności wynikającej z potrzeb zakładu. Nie jest to dowód, że jedno orzeczenie bez sprawdzenia zakresu dotyczy dowolnego stanowiska. [PIP][8] rozdziela informacje identyfikujące stanowiska od opisu występujących na nich narażeń, ich wielkości oraz aktualnych wyników wymaganych badań i pomiarów.
+
+### Stacja G1. Porównanie informacji o stanowiskach
+
+W fikcyjnym gabinecie pracownik ma wykonywać zadania A oraz zadania B. Karta A opisuje ręczne przenoszenie wyposażenia i pracę w wymuszonej pozycji, a karta B dodatkowo identyfikuje czynności sprzątania z użyciem produktów chemicznych. W modelu dostępna jest aktualna ocena ryzyka dla A, ale brak potwierdzenia aktualności opisu B. Samo występowanie czynnika nie określa jeszcze wielkości ekspozycji. Zadaniem kursanta jest zadanie odpowiedzialnej osobie precyzyjnego pytania o brakujący opis; nie wykonuje on pomiarów ani nie ustala własnych wartości dopuszczalnych. Lekarz uwzględnia warunki pracy w zakresie swojej właściwości, nie zastępując obowiązków pracodawcy.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| BL25 | Skierowanie wymienia zawód bez zakresu stanowiska. | Ustalić rzeczywiste stanowisko i warunki. |
+| BL26 | Dwa stanowiska mają wspólną nazwę, lecz tylko jedno obejmuje kontakt z preparatami. | Rozróżnić narażenia i ich zakres zamiast kopiować opis. |
+| BL27 | W modelu zapisano czynnik, lecz nie wielkość narażenia. | Wskazać brak, nie wpisywać wymyślonej wartości. |
+| BL28 | Wynik pomiaru pochodzi z innej lokalizacji. | Sprawdzić związek wyniku z konkretnym stanowiskiem i aktualnością warunków. |
+| BL29 | Osoba kierowana nie otrzymała swojego egzemplarza. | Wskazać wymaganie §4 ust. 1a. |
+| BL30 | Przekazanie skierowania oznaczono jako wydanie orzeczenia. | Zachować odrębne dokumenty i statusy. |
+
+### Stacja G2. Kontrola jakości danych
+
+Prowadzący daje uczestnikom osiem fikcyjnych rekordów czynników. Sześć ma wskazane stanowisko, pięć ma udokumentowaną wielkość narażenia, cztery mają oba elementy. Uczestnik oblicza: kompletność obu pól 4/8 = 50%; co najmniej jedno pole 6 + 5 − 4 = 7 rekordów, czyli 87,5%; jeden rekord nie ma żadnego. Liczby mówią tylko o kompletności przyjętej próbki, nie o bezpieczeństwie miejsca pracy. Jeśli dokumentacja jest niepełna, nie wnioskujemy o niewystępowaniu zagrożenia. Sporządź krótką notatkę o niezgodności z podziałem na fakt, brak, odpowiedzialną rolę i dalszą kontrolę. Po dwa punkty za kartę oraz cztery za rachunek i interpretację. Nie sporządzamy dokumentu urzędowego. H5P pozostaje powiązany, a nowa stacja ma dostępną formę tekstową.
+
+
 ## Źródła
 
 1. Kodeks pracy, tekst jednolity Dz.U. 2026 poz. 1245, [art. 229][1], PL.
@@ -137,6 +159,11 @@ Za każdą kartę dwa punkty, cztery za wskazanie podstawy i cztery za poprawny 
 
 6. Rozporządzenie Ministra Zdrowia z 20.03.2026, [Dz.U. 2026 poz. 456, §1 pkt 2, pouczenia w załącznikach][6], PL, odczyt 28.12.2026.
 [6]: https://eli.gov.pl/api/acts/DU/2026/456/text/O/D20260456.pdf#page=4
+
+7. Rozporządzenie z 30.05.1996 r., tekst jednolity Dz.U. 2023 poz. 607, [§4 ust. 1–3][7], PL; odczyt 28.12.2026 wraz z nowelizacją [6].
+8. PIP. [Informacje w skierowaniu na badania profilaktyczne][8], PL; odczyt 28.12.2026.
+[7]: https://eli.gov.pl/api/acts/DU/2023/607/text.html
+[8]: https://www.pip.gov.pl/dla-pracodawcow/pytania-i-odpowiedzi/jakie-informacje-nalezy-zamiescic-w-skierowaniu-pracownika-na-badania-profilaktyczne?tmpl=pdf
 
 Odczyt art. 229 §1¹–1³ oraz §4 w tekście jednolitym Dz.U. 2026 poz. 1245, s. 82–83; 28.12.2026. Przy zastosowaniu do rzeczywistej sprawy wymagane jest sprawdzenie późniejszych zmian i właściwa ocena prawna. Usunięto nieadekwatny szablon procedur masażu z rozdziału prawnego; zachowano oznaczenie rekonstrukcji. Cel 2500–3500 słów, niezależna recenzja prawna i BHP oraz pilotaż otwarte.
 
