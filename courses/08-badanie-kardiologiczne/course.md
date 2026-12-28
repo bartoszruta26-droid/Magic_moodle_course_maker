@@ -242,6 +242,8 @@
 
 ### 9.2. Ocena sprawności
 
+[Teoria 9.2](modul-09/09-02/rozdzial.md) · [Praktyka](modul-09/09-02/praktyka.md) · [Karta prowadzącego](modul-09/09-02/prowadzacy.md) · [Multimedia i H5P](modul-09/09-02/media.md)
+
 - Kruchość
 - Samodzielność
 - Funkcje poznawcze
