@@ -43,6 +43,7 @@
    - 1.9.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.9.3. Przypadek kliniczny, dokumentacja i samoocena
 1.10. Dokumentacja medyczna
+   - [Ćwiczenie edukacyjne niekliniczne: odniesienie notatki do fragmentu](1_10_dokumentacja_medyczna.md) · [H5P](h5p/01_10_tpow.h5p), do recenzji
    - 1.10.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 1.10.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.10.3. Przypadek kliniczny, dokumentacja i samoocena
