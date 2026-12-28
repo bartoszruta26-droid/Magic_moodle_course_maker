@@ -92,12 +92,40 @@ Fikcyjna grupa ma przygotować otwarte spotkanie edukacyjne dotyczące chrześci
 
 W dwunastu modelowych opisach dziesięć rozpoznaje tradycję, dziewięć wskazuje właściwego autora dokumentu, osiem oba pola. Oba: 66,7%; co najmniej jedno: 11/12; żadnego: 1/12. Uczestnik poprawia jeden opis, uzasadniając co mówią źródła, a czego nie rozstrzygają. To kontrola informacji dydaktycznej, nie orzeczenie o statusie kościelnym. Istniejące ćwiczenie H5P pozostaje powiązane.
 
+## 8. Pracownia F. Formy organizacyjne opisane w CCEO
+
+Oficjalny Kodeks Kanonów Kościołów Wschodnich nie sprowadza wszystkich Kościołów sui iuris do identycznej struktury hierarchicznej. W układzie tytułów IV–VI przewidziano Kościoły patriarchalne, arcybiskupie większe, metropolitalne sui iuris oraz pozostałe Kościoły sui iuris [5]. Te określenia dotyczą form organizacji w określonym porządku prawnym, a nie stopni osobistej godności wiernych. Należy odróżniać ponadto Kościół sui iuris od eparchii opisanej w tytule VII. Eparchia jest jednostką Kościoła partykularnego powierzoną pasterzowi, a sama nazwa eparchii nie rozstrzyga, do jakiej formy organizacyjnej należy cały Kościół. 
+
+| Kategoria w CCEO | Zakres źródła | Pytanie do lektury |
+|---|---|---|
+| Kościół patriarchalny | Tytuł IV, kan. 55–150 | Co prawo stwierdza o instytucji i urzędzie patriarchy? |
+| Kościół arcybiskupi większy | Tytuł V, kan. 151–154 | Czy opis dotyczy całego Kościoła, czy jednej jednostki lokalnej? |
+| Kościół metropolitalny sui iuris | Tytuł VI, rozdział I, kan. 155–173 | Czy nazwa metropolii została użyta w tym szczególnym znaczeniu? |
+| Pozostałe Kościoły sui iuris | Tytuł VI, rozdział II, kan. 174–176 | Jaka jest właściwa regulacja i zakres odpowiedzialności? |
+| Eparchia | Tytuł VII, kan. 177 i następne | Jak odróżnić lokalny Kościół partykularny od kategorii wyżej wymienionych? |
+
+### Stacja F1. Rozpoznawanie źródła bez przypisywania urzędu
+
+Uczestnik otrzymuje anonimowe karty z nazwą typu dokumentu i numerami kanonów. Jego zadanie to odnaleźć właściwy tytuł kodeksu, porównać opis kategorii i wskazać, czego nie można ustalić na podstawie samego słowa. Kanon 151 opisuje urząd arcybiskupa większego w kontekście całego Kościoła wschodniego sui iuris, któremu nie nadano tytułu patriarchalnego. Kanon 155 §1 dotyczy szczególnej struktury Kościoła metropolitalnego sui iuris, a §2 określa kompetencję do jego erygowania, zmiany i zniesienia. Kanon 174 omawia pozostałe Kościoły, których nie zaliczono do żadnej z trzech wcześniejszych kategorii. To omówienie konstrukcji źródła, nie procedura tworzenia wspólnoty lub wydawania orzeczeń. Do spraw aktualnych należy sprawdzić nowe akty prawne i właściwe prawo partykularne.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WS19 | Każdy Kościół sui iuris automatycznie nazwano patriarchalnym. | Wskaż odmienne kategorie tytułów IV–VI. |
+| WS20 | Tytuł arcybiskupa utożsamiono bez sprawdzenia z urzędem arcybiskupa większego. | Odczytaj zakres kan. 151; nie rozstrzygaj statusu osoby. |
+| WS21 | Sama nazwa metropolii została uznana za dowód istnienia Kościoła metropolitalnego sui iuris. | Odróżnij termin od szczególnej kategorii prawnej. |
+| WS22 | Nazwę eparchii użyto zamiennie z nazwą całego Kościoła sui iuris. | Oddziel pojęcia według tytułów II oraz VII. |
+| WS23 | Wspólnota posługuje się samookreśleniem, bez wskazania uznania przez właściwą władzę. | Nie orzekaj jej statusu; sprawdź znaczenie kan. 27. |
+| WS24 | Różnicę organizacji przedstawiono jako różnicę godności człowieka. | Sprostuj błędny wniosek w świetle Orientalium Ecclesiarum 3. |
+
+Po dwa punkty za poprawne odniesienie do źródła, cztery za wskazanie ograniczeń porównania. Nie przyznajemy punktów za deklaracje przynależności, nie wydajemy orzeczeń kanonicznych, nie rekonstruujemy dokumentów urzędowych. Istniejący H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Sobór Watykański II. [Orientalium Ecclesiarum][1], 21.11.1964, nr 2–5, EN.
 2. Jan Paweł II. [Codex Canonum Ecclesiarum Orientalium][2], kan. 27–28, 31, 38–41, LA, 1990. Przed zastosowaniem sprawdzić aktualne zmiany i normy szczególne.
 3. Leon XIV. [Audiencja generalna: Orientalium Ecclesiarum][3], 16.12.2026, EN.
 4. Leon XIV. [Audiencja generalna: Orientalium Ecclesiarum, wersja polska][4], 16.12.2026, PL.
+5. Jan Paweł II. [Indeks CCEO, tytuły IV–VII](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_index-codex-can-eccl-orient.html), LA; [tekst CCEO, kan. 151, 155, 174 i 177][2]. Odczyt 28.12.2026; porównanie wymaga aktualizacji i niezależnej recenzji kanonistycznej, odsyłacze bez reprodukcji dokumentów.
 [4]: https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html
 [1]: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html
 [2]: https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html
