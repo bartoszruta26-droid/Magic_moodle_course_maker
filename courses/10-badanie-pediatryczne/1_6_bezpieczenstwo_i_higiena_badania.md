@@ -105,6 +105,23 @@ Na autorskim schemacie fikcyjnego stanowiska zaznacz wejście, miejsce uzyskiwan
 
 **Rachunek kontroli:** z czternastu modelowych stanowisk 10 ma opis drogi, 9 dostępny komunikat, 6 oba pola. Oba: 42,9%; co najmniej jedno: 13/14 ≈ 92,9%. Jedno nie ma żadnego. Jest to kompletność opisu, nie formalny audyt dostępności placówki. Po dwa punkty za kartę i cztery za obliczenie wraz ze wskazaniem właściwej odpowiedzialności.
 
+## 7. Stacja G. Higiena rąk i środki ochronne — odrębne elementy bezpieczeństwa
+
+CDC w materiale *Clinical Safety: Hand Hygiene for Healthcare Workers* opisuje higienę rąk jako ważny element zapobiegania zakażeniom i wskazuje, że stosowanie rękawic nie zastępuje odpowiedniej higieny rąk. Dobór ochrony zależy od oceny ryzyka oraz rodzaju kontaktu; nie można traktować obecności opakowania rękawic lub płynu jako dowodu przestrzegania procedury. W pediatrii szczególnie istotne jest zrozumiałe wyjaśnianie rodzinom zasad stanowiska i rozpoznawanie barier w dostępie do informacji. Nie przenosimy zaleceń amerykańskich automatycznie na polskie procedury. Nie wybieramy środków ochronnych dla rzeczywistych osób.
+
+Ćwiczenie polega na porównaniu zakodowanych fikcyjnych rekordów obserwacji, w których zapisano moment, zakres i potwierdzony status. Nie dokonujemy obserwacji personelu, nie zakładamy rękawic oraz nie stosujemy jakiejkolwiek substancji na dzieciach lub uczestnikach.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| BH25 | Sam fakt użycia rękawic uznano za potwierdzenie higieny rąk. | Rozdzielić oba elementy. |
+| BH26 | Na stanowisku dostępny jest środek, brak informacji o czynności. | Oznaczyć brak potwierdzenia, nie utożsamiać dostępności z wykonaniem. |
+| BH27 | W modelu zapis dotyczy innego momentu niż obserwowane zdarzenie. | Zachować chronologię i zakres. |
+| BH28 | Osobie z barierą językową zarzucono nieprzestrzeganie niezrozumiałej instrukcji. | Wskazać potrzebę dostępnej formy informacji. |
+| BH29 | Niepełny raport nazwano dowodem zaniedbania konkretnego pracownika. | Odróżnić brak dokumentacji od potwierdzonego zdarzenia. |
+| BH30 | Fikcyjna karta obejmuje ciężkie nagłe pogorszenie stanu. | W realnym przypadku natychmiast wezwać właściwą pomoc 112/999. |
+
+**Rachunek kontroli:** w 16 syntetycznych rekordach 12 określa moment obserwacji, 10 status, osiem oba pola. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt kompletności, nie wskaźnik zgodności personelu ani prawdopodobieństwa zakażenia. Po dwa punkty za kartę i cztery za obliczenie wraz z wyjaśnieniem odrębności dostępności, dokumentacji i wykonania.
+
 ## Źródła
 
 1. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities][1], standard 8, 2018, EN.
@@ -120,5 +137,7 @@ Na autorskim schemacie fikcyjnego stanowiska zaznacz wejście, miejsce uzyskiwan
 5. CDC. [Core Infection Prevention and Control Practices](https://www.cdc.gov/infection-control/hcp/core-practices/index.html), sekcje 4 i 5, EN; przygotowanie sprzętu i monitorowanie jakości, odsyłacz do źródła.
 
 6. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities, standard 8, PDF](https://iris.who.int/bitstream/handle/10665/272346/9789241565554-eng.pdf#page=103), EN, odsyłacz do źródła, sprawdzony 28.12.2026.
+
+7. CDC. [Clinical Safety: Hand Hygiene for Healthcare Workers](https://www.cdc.gov/clean-hands/hcp/clinical-safety/), EN, odczyt 28.12.2026; materiał szkoleniowy, odsyłacz do źródła.
 
 Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna i pedagogiczna oraz Moodle otwarte.
