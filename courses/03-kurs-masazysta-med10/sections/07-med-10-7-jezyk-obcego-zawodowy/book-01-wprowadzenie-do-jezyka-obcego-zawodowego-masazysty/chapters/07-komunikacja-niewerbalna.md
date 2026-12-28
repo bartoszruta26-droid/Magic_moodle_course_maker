@@ -1,55 +1,68 @@
 # 7.1.6. Komunikacja niewerbalna
 
-*Rozdział szczegółowy (podrozdział) tematu 7.1 — Wprowadzenie do języka obcego zawodowego masażysty*
+*Rozdział szczegółowy tematu 7.1 — wprowadzenie do języka obcego zawodowego masażysty.*
 
-## Dlaczego to ważne
+> Projekt do niezależnego przeglądu językowego, dydaktycznego i zawodowego. Zachowano tytuł i cel programu; zastąpiono powtarzalny, nietematyczny szablon zabiegowy, dostępny w historii repozytorium. Wszystkie sytuacje są fikcyjne; nie dotykamy osób, nie wykonujemy zabiegów, nie oceniamy stanu zdrowia ani zdolności uczestników. Kurs nie nadaje państwowych kwalifikacji MED.10.
 
-Komunikacja zawodowa: język prosty (max. 1 nowe pojęcie + wyjaśnienie), aktywne słuchanie (parafraza, pytania otwarte), informacja zwrotna o odczuciach („proszę mówić: za mocno / dobrze”), kulturowa wrażliwość (dotyk, skromność, płeć terapeuty). Bariera językowa: tłumacz/rysunki/piktogramy; w module języka obcego— standardowe frazy zabiegowe PL/EN/DE.
+## 1. Sygnał i jego znaczenie
 
-## Istota zagadnienia — ujęcie systematyczne
+W kontakcie zawodowym z osobą posługującą się innym językiem istotna jest nie tylko treść wypowiedzi, lecz także sposób jej przekazania. Postawa, gest, mimika, pauza, kierunek spojrzenia, odległość i ton głosu mogą wnosić informację, ale nie są uniwersalnym słownikiem. Znaczenie zależy od kontekstu, osoby, relacji i uzgodnionego sposobu kontaktu. Nie wolno przypisywać samopoczucia, zdolności czy zgody na podstawie pojedynczego zachowania. Nie należy też wymagać kontaktu wzrokowego lub określonej mimiki jako dowodu szacunku. Zbyt prosty wniosek może prowadzić do niepotrzebnego nieporozumienia.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Wytyczna NICE CG138 [1] zaleca ustalenie formy zwracania się do osoby oraz sposobu komunikacji odpowiadającego jej potrzebom. Wskazuje między innymi na możliwość stosowania symboli, różnych języków i odpowiednich narzędzi wspomagających. Nie wynika z niej, że symbol samodzielnie zastępuje wyjaśnienie lub świadomą zgodę. Wymaga rozważenia, czy informacja jest dla konkretnej osoby dostępna; brytyjska wytyczna jest punktem odniesienia dydaktycznego, a nie polskim przepisem prawa.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+Osoba może komunikować się za pomocą języka migowego, pisanego tekstu, urządzenia wspomagającego lub uzgodnionych gestów. Języki migowe są językami, a nie zbiorem domyślnych gestów. Nie zakładamy, że osoba łatwiej zrozumie angielski niż inny język, ani że wspólna znajomość kilku słów wystarcza do porozumienia o ważnej decyzji. Jeśli nie można osiągnąć jednoznacznego, dostępnego porozumienia, należy odstąpić od działania wymagającego zgody do czasu właściwego wyjaśnienia. W prawdziwym bezpośrednim zagrożeniu zdrowia lub życia wzywamy natychmiast pomoc 112/999.
 
-## Metodyka postępowania — krok po kroku
+## 2. Słownictwo i frazy zawodowe
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+| Funkcja | EN | PL |
+|---|---|---|
+| Ustalenie formy | How would you prefer to communicate? | W jaki sposób wolisz się komunikować? |
+| Prośba o wyjaśnienie | What does this gesture mean for you? | Co dla Ciebie oznacza ten gest? |
+| Przerwa | We can pause here. | Możemy zrobić przerwę. |
+| Wyjaśnienie | Would you like the information in writing? | Czy wolisz informację na piśmie? |
+| Brak pewności | I want to make sure I understand. | Chcę się upewnić, że dobrze rozumiem. |
+| Potwierdzenie | Could you confirm what you would like? | Czy możesz potwierdzić, czego oczekujesz? |
+| Pomoc w komunikacji | Would an interpreter help? | Czy tłumacz byłby pomocny? |
+| Poszanowanie decyzji | We do not have to continue. | Nie musimy kontynuować. |
 
-## Scenariusz sytuacyjny (studium przypadku)
+Nie korzystamy z fraz w celu wymuszenia odpowiedzi. Każde pytanie należy przedstawić w dostępnej formie. Zrozumienie treści i zgodę rozpatruje się osobno; samo poprawne powtórzenie słów nie jest deklaracją zgody. Ćwiczenie polega na porównywaniu zapisanych wypowiedzi, bez kontaktowania się z osobami trzecimi.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+## 3. Pracownia A. Opis bez interpretacji
 
-## Najczęstsze błędy początkujących
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| NV1 | Osoba odwraca wzrok. | Opisz obserwację bez wartościowania; nie przypisuj braku zainteresowania. |
+| NV2 | Uśmiech pojawia się po niezrozumianym komunikacie. | Nie uznawaj uśmiechu za potwierdzenie treści ani zgody. |
+| NV3 | Osoba unosi rękę, znaczenie gestu nie zostało ustalone. | Zatrzymaj działanie wymagające potwierdzenia, wyjaśnij znaczenie. |
+| NV4 | Osoba chce przeczytać informację zamiast słuchać. | Ustal dostępny format, nie oceniaj zdolności. |
+| NV5 | Kolega twierdzi, że jeden gest jest identyczny we wszystkich kulturach. | Sprawdź indywidualne znaczenie, nie opieraj się na stereotypie. |
+| NV6 | Fikcyjna karta dotyczy nagłego ciężkiego pogorszenia, bez możliwości porozumienia. | Nie opóźniać pomocy; przy bezpośrednim zagrożeniu 112/999. |
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+## 4. Pracownia B. Cztery pola bezpiecznego zrozumienia
 
-## Pytania utrwalające
+NHS England w standardzie dostępnej informacji [2] opisuje cykl ustalania, zapisywania, uwidaczniania, odpowiedniego udostępniania, realizowania i ponownego sprawdzania potrzeb komunikacyjnych. Zakres dokumentu dotyczy usług zdrowotnych i opieki w Anglii, zwłaszcza osób z niepełnosprawnościami lub ograniczeniami sensorycznymi. W kursie korzystamy z zasad dostępności, bez przyjmowania, że angielski system prawny obowiązuje polski gabinet. Zapis dotyczy niezbędnej potrzeby i preferowanego wsparcia, a nie domniemanej diagnozy.
 
-1. Omów mechanizmy leżące u podstaw: Komunikacja niewerbalna. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+~~~mermaid
+flowchart TD
+ A[Sygnal opisany bez oceny] --> B[Znaczenie ustalone z osoba]
+ B --> C[Potwierdzenie w dostepnej formie]
+ C --> D[Uzgodnienie lub przerwa]
+ D --> E[Metryka i weryfikacja dostepnosci]
+~~~
 
-## Słowniczek minimalny
+Opis alternatywny: zapisujemy sygnał bez oceny, ustalamy jego znaczenie, oddzielnie sprawdzamy potwierdzenie i rozstrzygamy, czy niezbędna jest przerwa. W dokumentacji utrwalamy wyłącznie wymagane informacje o dostępności.
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+## 5. Pracownia C. Dwie wersje notatki
 
----
+Wersja niepoprawna: „Osoba się uśmiechała, więc wyraziła zgodę”. Wersja poprawiona: „Po informacji zaobserwowano uśmiech; znaczenie i decyzja nie zostały potwierdzone. Potrzebne wyjaśnienie w preferowanej formie”. W fikcyjnych 18 kartach 13 zawiera opis sygnału, 11 potwierdzone znaczenie, osiem oba. Oba: 8/18 ≈ 44,4%; tylko sygnał: 5; tylko znaczenie: 3; żadnego: 2. To kompletność dokumentacji, nie wskaźnik zgody lub samopoczucia. Ocena (20 pkt): po dwa punkty za każdą kartę, cztery za obliczenia oraz cztery za neutralny zapis i jego granice.
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+[H5P: cztery pola komunikacji niewerbalnej](07_01_06_cztery_pola_komunikacji_niewerbalnej.h5p) — numerowana klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Wspólny ponumerowany schemat graficzny, opisy dla tematu; tekstowa alternatywa w kartach NV1–NV6. Pakiet content-only, renderowanie i import otwarte.
+
+## Źródła
+
+1. NICE. [Patient experience in adult NHS services, CG138, 1.5.3–1.5.4](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=15), EN.
+2. NHS England. [Accessible Information Standard – implementation guidance](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/), EN, standard DAPB1605, zakres dotyczący dostępności komunikacyjnej.
+
+Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; do dalszego rozwinięcia, recenzja i test Moodle otwarte.
 
 <!-- subch-v2 -->
