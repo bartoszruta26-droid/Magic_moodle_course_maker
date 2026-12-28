@@ -66,6 +66,12 @@ Podręcznik WHO ICOPE, drugie wydanie z 2025 r., rozróżnia wstępne rozpoznani
 
 Utrudniony odbiór pytania nie oznacza, że osoba nie potrafi na nie odpowiedzieć. W fikcyjnym opisie rozmowy odnotuj formę komunikatu, zgłoszoną barierę oraz to, czy udało się potwierdzić jego zrozumienie. Nie przypisuj rozpoznania zaburzenia poznawczego na podstawie trudności słyszenia, czytania lub obsługi urządzenia. Przy nowej zmianie funkcjonowania zachowaj czas i zgłoszone okoliczności. [Stacja I–J](praktyka.md#stacja-i-dostępność-wywiadu) pozwala rozróżnić dostępność przekazu, potrzebę dalszej profesjonalnej oceny i brak danych. Nie przeprowadzamy rzeczywistych badań słuchu, wzroku ani funkcji poznawczych.
 
+## 7. Podsumowanie kliniczne a plan dalszej opieki
+
+W wytycznej NICE NG106 dotyczącej przewlekłej niewydolności serca, §1.1.7–9, podsumowanie przygotowane przez zespół specjalistyczny stanowi podstawę spersonalizowanego planu dalszej opieki. W planie odrębnie opisuje się dalsze kontakty i odpowiedzialność, możliwość ponownego kontaktu ze specjalistami oraz wsparcie potrzebne osobie. Kopia planu powinna być dostępna odpowiednim odbiorcom, z uwzględnieniem sytuacji osoby i właściwego udziału bliskich [7]. Dokument ma określony zakres i nie oznacza, że każdy starszy pacjent ma niewydolność serca. Nie zawiera uniwersalnej instrukcji samodzielnych zmian leczenia.
+
+W [stacji K–L](praktyka.md#stacja-k-podsumowanie-i-plan) uczestnicy zestawiają fikcyjne podsumowanie wypisu z planem opieki i identyfikują niepotwierdzone pola. Opis funkcji i sytuacji społecznej przekazany w wywiadzie jest informacją do uzgodnienia z zespołem; nie zastępuje planu opracowanego przez kompetentnych specjalistów.
+
 ## Źródła
 
 1. AHA. [Management of Acute Coronary Syndrome in the Older Adult Population](https://professional.heart.org/en/science-news/management-of-acute-coronary-syndrome-in-the-older-adult-population), 2022, EN.
@@ -78,5 +84,7 @@ Utrudniony odbiór pytania nie oznacza, że osoba nie potrafi na nie odpowiedzie
 5. NICE. [Falls: assessment and prevention, NG249, §§1.1.1–1.1.3 i 1.2.2](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations), 2025, EN; odsyłacz do źródła, odczyt 28.12.2026.
 
 6. WHO. [Integrated care for older people (ICOPE), guidance for person-centred assessment and pathways in primary care, 2nd edition](https://www.who.int/publications/i/item/9789240103726), 22.09.2025, EN; [warunki licencji](https://www.who.int/publications/b/71300) CC BY-NC-SA 3.0 IGO, odczyt 28.12.2026. Odsyłacz bez reprodukcji dokumentu.
+
+7. NICE. [Chronic heart failure in adults: diagnosis and management, NG106, §1.1.7–9](https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adults-diagnosis-and-management-pdf-66141541311685#page=9), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu, brytyjski kontekst organizacyjny.
 
 Odczyt 28.12.2026. Cel 2500–3500 słów, recenzja i Moodle otwarte.

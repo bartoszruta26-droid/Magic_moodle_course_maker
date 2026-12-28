@@ -17,3 +17,7 @@ Po dwa punkty za WG19–24 i cztery za obliczenia oraz nazwanie ograniczeń. Nie
 ## Ocena stacji I–J
 
 Po dwa punkty za WG25–30 i cztery za obliczenia oraz rozróżnienie dostępności od wyniku oceny. Nie przyznawać punktów za domniemane rozpoznania lub ujawnianie danych rzeczywistych osób.
+
+## Ocena stacji K–L
+
+Po dwa punkty za WG31–36 i cztery za obliczenie wraz z wyjaśnieniem różnicy między podsumowaniem a aktualnym planem. Nie tworzyć planu terapeutycznego dla uczestnika, nie wymagać rzeczywistych dokumentów.

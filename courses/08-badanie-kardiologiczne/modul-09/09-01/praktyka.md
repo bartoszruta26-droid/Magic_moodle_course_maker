@@ -76,3 +76,18 @@ W fikcyjnym rejestrze 12 osób opisano 16 zdarzeń; cztery osoby zgłosiły po d
 ## Stacja J. Kompletność i granice danych
 
 W 16 modelowych kartach 12 wskazuje formę przekazu, 9 zgłoszoną barierę, 7 oba pola. Oba: 43,75%; co najmniej jedno: 14/16 = 87,5%. Dwie karty nie mają żadnego. Jest to zakres dokumentacji, nie częstość zaburzeń poznawczych. Uczestnik poprawia dwa zapisy, zachowując neutralną relację i nieznany stan kliniczny. Nie bada nikogo ani nie ocenia kompetencji do podejmowania decyzji.
+
+## Stacja K. Podsumowanie i plan
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WG31 | W dokumentacji jest opis dotychczasowej opieki, ale brak dalszych kontaktów. | Oddziel podsumowanie od planu, oznacz lukę organizacyjną. |
+| WG32 | Wypis podaje nazwę zespołu, lecz brak ustalonego koordynatora. | Nie przypisuj roli konkretnej osobie bez potwierdzenia. |
+| WG33 | Przekazano plan w formacie niedostępnym dla odbiorcy. | Odnotuj barierę, zaproponuj właściwe wyjaśnienie i dostępny format. |
+| WG34 | Bliski oczekuje kopii dokumentacji, brak ustalenia uprawnienia. | Uwzględnij prywatność i właściwy zakres udziału odbiorcy. |
+| WG35 | Dostępność kontaktu opisano jako zrealizowaną konsultację. | Rozdziel możliwość kontaktu od zdarzenia potwierdzonego. |
+| WG36 | W modelu wystąpiło ciężkie nagłe pogorszenie przed planową wizytą. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+## Stacja L. Uzgadnianie wersji
+
+W syntetycznym zbiorze 14 podsumowań i planów 11 zawiera wskazaną drogę kontaktu, 8 określa odpowiedzialność, 7 zawiera oba pola. Oba: 50%; co najmniej jedno: 12/14; żadnego: 2/14. Dwa dokumenty opatrzone są tym samym tytułem, ale różnymi datami. Uczestnik nie usuwa żadnego, zapisuje źródło i wskazuje potrzebę ustalenia aktualnej wersji przez właściwy zespół. To symulacja organizacji informacji, nie plan opieki dla rzeczywistej osoby.
