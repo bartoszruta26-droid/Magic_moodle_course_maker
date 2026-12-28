@@ -98,6 +98,25 @@ Art. 67 ust. 7–11 ustawy o odpadach [7] przewiduje odrębne zasady dla awarii 
 
 W fikcyjnym rejestrze 12 dokumentów dziewięć ma potwierdzony zapis utworzenia, osiem potwierdzony zapis uzupełnienia w systemie, sześć oba. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. Wynik opisuje kompletność modelowego śladu, a nie dopełnienie obowiązków prawnych. Uczestnik określa różnicę między zdarzeniem, źródłem potwierdzenia i statusem zapisu. Nie logujemy się do BDO, nie wystawiamy dokumentów ani nie operujemy na rzeczywistych odpadach. H5P pozostaje powiązany.
 
+## 8. Pracownia E. Ewidencja uproszczona nie jest pełnym zwolnieniem
+
+W aktualnym tekście jednolitym ustawy o odpadach art. 71 [9] wskazuje między innymi dwa progi roczne dla wytwórców: do 100 kg odpadów niebezpiecznych oraz do 5 ton odpadów innych niż niebezpieczne, z wyłączeniem komunalnych. Uproszczona forma ewidencji opiera się na KPO. Jej zastosowanie nie jest tym samym co brak wszelkiej ewidencji na podstawie art. 66 ust. 4 albo rozporządzenia wydanego na podstawie ust. 5. W rzeczywistej sprawie należy sprawdzić pełne warunki, kategorie, ilości z okresu rozliczeniowego i właściwy zakres obowiązku, również przy zbiegu wyjątków. BDO publikuje objaśnienie tego rozróżnienia [10]. Nie odgaduje się klasyfikacji odpadu ani nie ustala obowiązku wpisu na podstawie samej liczby.
+
+### Stacja E1. Rachunek i granica zastosowania
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| OD19 | Fikcyjna suma 64 + 36 kg. | 100 kg, wartość na granicy progu art. 71 pkt 1 lit. a; inne przesłanki do sprawdzenia. |
+| OD20 | Fikcyjna suma 64 + 37 kg. | 101 kg; przekracza wskazany próg o 1 kg. |
+| OD21 | Dwie wartości 2,2 t i 2,8 t, ta sama modelowa kategoria. | 5 t; na granicy liczbowej, bez orzekania o obowiązku. |
+| OD22 | Kategorię komunalną doliczono bez rozróżnienia do progu z lit. b. | Zachować odrębne strumienie; sprawdzić zakres normy. |
+| OD23 | Uproszczenie uznano za pozwolenie pominięcia każdej KPO. | Rozróżnić art. 71 i odrębny wyjątek art. 69 ust. 4. |
+| OD24 | Brak jednej miesięcznej wartości zastąpiono zerem. | Oznaczyć brak; nie przyjmować niepotwierdzonej sumy. |
+
+### Stacja E2. Klucz audytu
+
+Na każdej fikcyjnej karcie zapisz jednostkę, kategorię ustaloną w zadaniu, okres i podstawę prawną. Oceń po jednym punkcie za każde z czterech pól; maksimum 24. Wynik nie dowodzi zgodności prawnej. Nie wykonujemy żadnych operacji BDO ani pracy z rzeczywistymi odpadami. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o odpadach, tekst jednolity Dz.U. 2026 poz. 1328](https://eli.gov.pl/eli/DU/2026/1328/ogl/pol), PL, art. 3, 17, 27, 50 i 66–72; sprawdzić późniejsze zmiany.
@@ -110,6 +129,9 @@ W fikcyjnym rejestrze 12 dokumentów dziewięć ma potwierdzony zapis utworzenia
 
 7. [Ustawa o odpadach, Dz.U. 2026 poz. 1328, art. 67 ust. 7–11, s. 64–65](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf#page=64) i [art. 76 ust. 2a, s. 76](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf#page=76), PL.
 8. BDO. [Brak energii elektrycznej lub internetu](https://bdo.mos.gov.pl/pytania-i-odpowiedzi/co-zrobic-w-przypadku-braku-energii-elektrycznej-awarii-internetu-lub-stalego-braku-dostepu-do-internetu/), PL, aktualizacja 23.07.2026; odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+9. [Ustawa o odpadach, Dz.U. 2026 poz. 1328, art. 71, s. 66](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf#page=66), PL; sprawdzić późniejsze zmiany.
+10. BDO. [Przypadek szczególny – zbieg zwolnień, s. 4](https://bdo.mos.gov.pl/wp-content/uploads/2019/11/Informacje-dot.-wpisu-do-Rejestru-BDO.pdf#page=4), PL. Materiał objaśniający, nie zastępuje aktualnego tekstu ustawy. Odczyt 28.12.2026.
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; niezależna weryfikacja prawna, BHP i test Moodle pozostają otwarte.
 
