@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img">
+<title>Trzy pola materiału, nie trzy rangi ludzi</title>
+<desc>W A liczba ilustracji zmienia się z 8 na 10, ale brak uzasadnienia i metryki pozostaje. W B uzasadnienie jest, odsyłacza brak, C ma oba. To wyłącznie opis materiału dydaktycznego.</desc>
+<rect width="800" height="420" fill="#f3f6fa"/>
+<text x="34" y="40" font-family="sans-serif" font-size="24" font-weight="bold" fill="#172f47">Odrębne rodzaje informacji</text>
+<g font-family="sans-serif" font-size="19" fill="#172f47">
+<rect x="34" y="64" width="350" height="144" rx="12" fill="#dbeafe" stroke="#1b4c85"/>
+<text x="50" y="94" font-weight="bold">M · OPIS WYDANIA</text>
+<text x="50" y="124">A: 8 ilustracji</text>
+<text x="50" y="154">Dodano 2 ilustracje</text>
+<text x="50" y="184">M: 10 ilustracji</text>
+<rect x="416" y="64" width="350" height="144" rx="12" fill="#fef3c7" stroke="#915718"/>
+<text x="432" y="94" font-weight="bold">I · UZASADNIENIE</text>
+<text x="432" y="124">A: brak zapisu</text>
+<text x="432" y="154">B: pełny zapis</text>
+<text x="432" y="184">Ilustracje nie zastępują I</text>
+<rect x="34" y="232" width="350" height="144" rx="12" fill="#dcfce7" stroke="#1c6543"/>
+<text x="50" y="262" font-weight="bold">S · METRYKA FRAGMENTU</text>
+<text x="50" y="292">B: brak odsyłacza</text>
+<text x="50" y="322">C: odsyłacz podany</text>
+<text x="50" y="352">To pole dokumentacji</text>
+<rect x="416" y="232" width="350" height="144" rx="12" fill="#ede9fe" stroke="#5b419b"/>
+<text x="432" y="262" font-weight="bold">K · KRYTERIUM ZADANIA</text>
+<text x="432" y="292">A: M = 10, I brak, S brak</text>
+<text x="432" y="322">Dla argumentu potrzebne I</text>
+<text x="432" y="352">Nie sumuj różnych pól</text>
+</g>
+<text x="34" y="405" font-family="sans-serif" font-size="17" fill="#172f47">Autorska analogia — nie mierzy umysłu, miłości ani godności.</text>
+</svg>

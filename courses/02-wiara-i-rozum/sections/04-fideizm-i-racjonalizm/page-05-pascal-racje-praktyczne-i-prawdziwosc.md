@@ -88,6 +88,68 @@ Publiczne multimedia (metadane 28.12.2026, odtwarzanie i licencja ponownego uży
 - [Blaise Pascal, aux limites de la Raison](https://www.canal-u.tv/chaines/culturegnum/blaise-pascal-aux-limites-de-la-raison), Laurent Thirouin, Université Lyon-II, Canal-U, 15.01.2018, FR, kontekst relacji rozumu i myśli Pascala.
 - [Pensées — part 1](https://www.youtube.com/watch?v=ttciap30bUg), Graham H. Walker i David J. Theroux, C.S. Lewis Society of California, EN, 15.05.2020, odczytanie historyczno-religijne; nie wymaga przyjęcia przekonań. 
 
+
+### 2.2. 🧩 Pascal: trzy porządki wielkości a granice zastępowania kryteriów
+
+W odróżnieniu od fragmentu 1, omawianego w §2.1, fragment 793 *Myśli* w numeracji Brunschvicga nie dotyczy przede wszystkim sposobów ujmowania zasad przez intelekt. Pascal opisuje trzy porządki: ciał i wielkości doczesnej, umysłu oraz miłości (*charité*). Tekst jest powiązany z jego rozważaniem o wielkości Chrystusa, której nie wyczerpują rozważania o doczesnym splendorze ani osiągnięciach intelektualnych. Wielkość w innym porządku nie jest u Pascala prostym dodawaniem wielkości w porządku poprzednim. Rozróżnienie ma charakter jakościowy. Nie jest trzypoziomową skalą wartości człowieka, rankingiem społecznych grup, tabelą ocen moralnych lub matematycznym dowodem na prawdziwość religii.
+
+W pierwszym polu historycznego kontrastu pojawiają się władza i materialna wielkość, w drugim osiągnięcia umysłu, a w trzecim wielkość miłości, którą Pascal ujmuje w perspektywie nadprzyrodzonej. Związek między tymi porządkami nie oznacza, że rozum jest bezużyteczny albo że troska o sprawy materialne jest pozbawiona wartości. Pytanie tekstu dotyczy adekwatności rodzaju wielkości do tego, co ma zostać ukazane. Szczególnie ważny jest przykład, w którym doczesny sposób prezentacji nie przydaje osiągnięciu intelektualnemu właściwej mu wielkości. Można to potraktować jako zachętę do analizy przyjętego kryterium, ale nie jako receptę na ocenianie innych osób. 
+   
+Oficjalne nauczanie katolickie odczytujemy odrębnie, zwłaszcza KKK 1822 i 1827 dotyczące miłości teologalnej oraz jej relacji do cnót. Pascalowska konstrukcja nie jest tekstem Katechizmu i nie może go zastąpić. Nasz fikcyjny model nie mierzy również miłości teologalnej. Nie wyprowadzamy żadnego twierdzenia o tym, kto kocha, kto ma wiarę ani jaką ma godność. Przedmiotem ćwiczenia są podpisy i kategorie informacji.
+
+#### Rozwiązany przykład W — trzy niezależne rubryki wystawy
+
+Fikcyjna wystawa posiada karty M (materialny opis wydania), I (treść uzasadnienia matematycznego) oraz S (odsyłacz do źródła, które wyjaśnia historyczny sens słowa *charité* w tekście Pascala). Oznaczenie S odnosi się do kompletności metryki **dokumentu**, nie do miłości autora, wydawcy lub uczestnika. Żadna rubryka nie stanowi pomiaru jednego z historycznych porządków Pascala. Przyjmujemy jedynie odrębne kryteria oceny gotowości papierowego materiału.
+
+| Plansza | M: opis wydania | I: uzasadnienie | S: odsyłacz do B793 |
+|---|---|---|---|
+| A | 8 ilustracji | brak | brak |
+| B | 2 ilustracje | pełny zapis | brak |
+| C | 1 ilustracja | pełny zapis | podany |
+
+W A dodano dwie ilustracje, więc opis liczby zmienia się z 8 na 10; brak uzasadnienia pozostaje. W B dodano drugie poprawne obliczenie, lecz wciąż nie ma metryki fragmentu B793. W C usunięto jedną ilustrację, co nie kasuje automatycznie podanego uzasadnienia lub odsyłacza. Możemy rozstrzygać, która plansza ma dany typ informacji, ale nie wprowadzamy uniwersalnej sumy, w której liczba ilustracji zastępuje źródło albo poprawny dowód zastępuje lekturę historyczną. Nawet przy równych sumach utworzonych na podstawie umownych punktów nie zachowuje się typu brakującej informacji.
+
+Ta analogia dotyczy wyłącznie błędu zastępowania kryterium. Nie jest argumentem na rzecz filozoficznej hierarchii Pascala. Miłość nie jest bibliograficznym odsyłaczem S, intelekt nie jest liczbą zapisanych dowodów, a człowiek nie jest planszą.
+
+![Trzy pola M, I i S są odrębne. Kolejne ilustracje nie uzupełniają brakującego uzasadnienia.](pascal-trzy-porzadki-trzy-pola.svg)
+
+```mermaid
+flowchart TD
+ M["M: opis wydania"] --> K["Zachowaj typ informacji"]
+ I["I: uzasadnienie"] --> K
+ S["S: metryka tekstu"] --> K
+ K --> G["Nie zamieniaj jednego pola na drugie"]
+```
+
+Alternatywa: opis wydania, uzasadnienie i metryka są trzema polami fikcyjnego materiału. Zmiana jednego nie zapewnia automatycznego uzupełnienia pozostałych. Schemat nie przedstawia ludzkiego życia duchowego.
+
+#### ✍️ Cztery stacje porównawcze
+
+**A. Przyrost bez uzupełnienia.** Plansza A1 posiada 3 ilustracje i brak uzasadnienia; A2 posiada 30 ilustracji i ten sam brak. a) Co zmieniło się w M? b) Co pozostało niezmienione w I? c) Napisz poprawiony podpis zamiast „A2 musi mieć lepszy argument, skoro posiada więcej ilustracji”. Nie orzekaj o osobie, która wykonała planszę.
+
+**B. Korekta jednego pola.** B1 zawiera błędny numer ryciny oraz poprawne uzasadnienie. B2 poprawia numer, lecz usuwa fragment uzasadnienia. a) Wskaż dwie różne zmiany. b) Czy poprawiona metryka ryciny zapewnia kompletność argumentacji? c) Zaproponuj dwa odrębne działania fikcyjnej redakcji dotyczące wyłącznie braków materiału.
+
+**C. Równy zapis ogólny, różne braki.** W modelowym katalogu C1 zaznaczono M i S, a w C2 M i I. W każdym występują dwa kompletne pola. a) Jakiego pola nie ma w pierwszym i drugim? b) Czy równa liczba kompletnych pól czyni oba katalogi równoważnymi wobec zadania wyjaśnienia argumentu? c) Jak zmieni się odpowiedź, jeśli celem będzie udokumentowanie odsyłacza B793? Nie twórz uniwersalnego rankingu.
+
+**D. Ranga i granice.** Na jednym arkuszu zapisano D1: „Pascal w fragmencie B793 odróżnia trzy jakościowo różne porządki”. D2: „KKK 1822 mówi o miłości teologalnej”. D3: „W autorskiej pracowni nie zastępujemy uzasadnienia ilustracjami”. a) Przypisz każdej wypowiedzi właściwe źródło lub status. b) Wyjaśnij, dlaczego żadne z tych zdań nie upoważnia do twierdzenia o duchowej wartości osoby przygotowującej planszę. c) Napisz notę, która zachowuje odrębność historycznej filozofii, nauczania katolickiego i ilustracji pedagogicznej.
+
+**Klucz:** A: zmieniła się liczba ilustracji, nie dostępność uzasadnienia; A2 ma więcej ilustracji, lecz z tego nie wynika argument. B: skorygowano numer i jednocześnie powstał brak w I; działania naprawcze powinny dotyczyć oddzielnie metryki i uzasadnienia. C: w C1 brakuje I, w C2 S; do odczytu argumentu lepiej opisane jest odpowiednie pole C2, a do identyfikacji fragmentu B793 C1. Nie rozstrzyga to ogólnej jakości materiału ani godności autorów. D: B793 to historyczny tekst, KKK 1822 oficjalne nauczanie, D3 autorska analogia. Model nie mierzy wielkości umysłu i nie jest modelem cnót.
+
+
+**Dodatkowe pytanie źródłowe.** W samym fragmencie B793 Pascal przywołuje rozróżnienie między doczesną świetnością władcy, pracą geometryczną Archimedesa i wielkością Chrystusa rozpatrywaną w porządku miłości. Zapisz trzy odrębne przedmioty oceny, które rekonstruujesz z tekstu. Wyjaśnij, dlaczego wystawny tytuł książki geometrycznej nie rozstrzyga o jej treści. Następnie odróżnij to pytanie od religijnej interpretacji autora. **Klucz:** przykład Archimedesa dotyczy nieadekwatności kryterium doczesnej świetności wobec dzieła intelektualnego; rozważanie o Chrystusie rozwija kontrast innego rodzaju. Nie wynika z tego ocena wszystkich władców, uczonych lub czytelników. Nie zastępuj argumentacji Pascala własną tezą psychologiczną.
+
+**Rubryka samokontroli:** potrafię odróżnić rodzaj wielkości omawiany przez historycznego autora od liczby elementów w autorskim modelu; nie zastępuję brakującego pola innym; zapisuję kryterium zadania przed porównaniem; nie klasyfikuję osób. W razie wątpliwości wróć do W i rozdziel pola.
+
+#### 🎞️ Źródła i interaktywność
+
+- Blaise Pascal, [*Pensées*, fragment 793](https://gutenberg.pglaf.org/1/8/2/6/18269/18269-h/18269-h.htm), wydanie angielskie W. F. Trotter 1910, numeracja Brunschvicga, publiczny tekst historyczny, odsyłacz i własna parafraza.
+- [KKK 1822–1829](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.html), odrębne źródło nauczania.
+- [Pascal's Three Orders: Mind/Body/Charity](https://www.youtube.com/watch?v=dpcCM4JOUtY), EN, ok. 2016, autor niepotwierdzony w metadanych. Materiał dodatkowy o trzech porządkach.
+- [Blaise Pascal, Pensées — The Three Orders](https://www.youtube.com/watch?v=EkRkX2O1BKI), seria Philosophy Core Concepts, EN, ok. 2022 według metadanych; kontekst filozoficzny.
+- [Corps, esprits et charité: les trois concupiscences de Pascal](https://www.mediatheques.strasbourg.eu/doc/RADIOFRANCE/2019F52995E0023/corps-esprits-et-charite-les-trois-concupiscences-de-pascal), France Inter, FR, katalog mediateki w Strasburgu, opis z 2019 r.; kontekst historyczny, nie źródło doktryny.
+
+Nie odtwarzano nagrań, zweryfikowano jedynie opisy dostępności. Licencje reprodukcji niepotwierdzone. [H5P: trzy pola](h5p/pascal-trzy-porzadki-trzy-pola.h5p) zawiera mapę z czterema hotspotami, cztery ręcznie przełączane fazy, oryginalną niemą animację GIF (4 klatki po 1,8 sekundy) i sześć pytań z feedbackiem. Pełny odpowiednik tekstowy: W i cztery stacje z kluczem. Sprawdzono statycznie, bez importu do Moodle lub weryfikacji renderowania.
+
 ## 3. Racje epistemiczne i praktyczne
 
 Racja epistemiczna dotyczy prawdziwości twierdzenia. Przykładowo: zgodność daty dokumentu z niezależnym źródłem może stanowić rację przemawiającą za określoną hipotezą historyczną. Racja praktyczna dotyczy celowości działania, nawet jeśli nie rozstrzyga jeszcze, co jest prawdą. Przykładowo: warto przygotować dostępny tekst dla spotkania, zanim otrzyma się ostateczne potwierdzenie uczestnictwa, ponieważ tekst może służyć również później. Celowość przygotowania nie dowodzi, ilu uczestników faktycznie przyjdzie.
