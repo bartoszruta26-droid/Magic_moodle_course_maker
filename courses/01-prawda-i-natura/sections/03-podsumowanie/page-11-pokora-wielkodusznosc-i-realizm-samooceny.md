@@ -39,6 +39,63 @@ Arystotelesowska koncepcja ma związek z warunkami społecznymi jego epoki, mię
 
 W fikcyjnej redakcji jedna osoba przygotowuje plan, druga weryfikuje źródła, trzecia tworzy skład materiału. Nawet jeśli wyróżnienie publiczne otrzyma tylko jedna z nich, nie rozstrzyga to rzeczywistego podziału wkładu. Uczestnik może właściwie odnotować swoje osiągnięcie bez pomniejszania wkładu pozostałych osób. Rozpoznanie własnej zasługi wymaga takiej samej staranności źródłowej jak rozpoznanie zasługi drugiej osoby.
 
+
+### 3.1. 🧩 Wielkoduszność i magnificencja: dwa przedmioty rozważań
+
+W tej samej księdze IV *Etyki nikomachejskiej* rozdział 2 zajmuje się pojęciem *megaloprepeia*, oddawanym w przekładach jako wspaniałość albo magnificencja (*magnificence* u W. D. Rossa). Nie należy mylić go z omawianą w rozdziale 3 *megalopsychia*, wielkodusznością. Arystoteles w rozdziale 2 rozważa odpowiedniość zamierzonego dzieła i związanych z nim wydatków. Co innego wielkość wydatku, co innego wielkość dzieła w ramach określonej sytuacji. W rozdziale 3 centralny przedmiot analizy jest inny: chodzi o wielkie zaszczyty i odpowiednią miarę roszczenia do nich. Oba fragmenty powstały w kontekście antycznej kultury publicznej, której hierarchii społecznej nie przenosimy na współczesną godność osób.
+
+W *Sumie teologicznej* II–II, q. 134, a. 2–3, Tomasz rozwija odrębność magnificencji jako sprawności dotyczącej wielkich dzieł i nakładów związanych z ich wykonaniem. W odpowiedzi na drugi zarzut w artykule 2 wyjaśnia związek tej sprawności z wielkodusznością: wielkoduszność odnosi się do aspektu wielkości także w innych cnotach, natomiast każda z nich ma własny przedmiot. Nie wolno więc utożsamiać wszystkich sprawności tylko dlatego, że można mówić o wielkości działania. Rozróżnienie jest związane z celem danej sprawności, a nie tylko z rozgłosem przedsięwzięcia. Przyjmujemy je jako historyczny problem filozoficzny; nie jest współczesnym regulaminem wydatków, propozycją zbiórki, poradą finansową ani oceną charakteru człowieka.
+
+Oficjalne nauczanie katolickie o cnocie, np. KKK 1803–1804, rozpatrujemy odrębnie od tej historycznej systematyki. Autorska pracownia wprowadza jeszcze inny poziom, w którym porównywane będą jedynie fikcyjne opisy rezultatów. Nie wyznaczamy progu wielkiego dzieła i nie mierzymy cnoty, pokory lub godności osób. Nie przypisujemy nikomu zasług, rang ani uprawnień na podstawie przygotowanych plansz.
+
+#### Rozwiązany przykład W — trzy karty opisujące ten sam rodzaj wystawy
+
+Na papierze katalog określa zadanie E: przygotować komplet czterech czytelnych tablic A, B, C, D. Zapis N podaje liczbę umownych żetonów zużytych w fikcyjnym modelu, D oznacza rzeczywiście wskazane w katalogu gotowe tablice, Z zaś treść odrębnej notatki o wyróżnieniu projektu. Żetony nie są pieniędzmi i nie mają odpowiednika w rzeczywistości. Wytwór oceniamy wyłącznie względem jawnej reguły E. Notatka Z nie przesądza ani o kompletności dzieła, ani o moralnej wartości autorów.
+
+| Karta | N: fikcyjny nakład | D: zapisane tablice | Z: wyróżnienie |
+|---|---|---|---|
+| K1 | 12 | A, B | brak wpisu |
+| K2 | 6 | A, B, C, D | brak wpisu |
+| K3 | 6 | A, B | adnotacja o wyróżnieniu |
+
+W K1 liczba żetonów jest większa niż w K2, ale w K1 brakuje dwóch tablic przewidzianych przez E. W K2 zapisano wszystkie cztery. K3 zawiera adnotację o wyróżnieniu, ale nadal brakuje C i D. Nie ustalamy rzeczywistej wartości tablic ani trafności wyróżnienia, nie podajemy reguły wydawania środków. Przykład pozwala jedynie zauważyć, dlaczego w analizie historycznej warto oddzielać wielkość nakładu, dzieła i honoru. Jeżeli zmienia się cel E, np. do dwóch tablic A i B, zmienia się ocena kompletności wytworu, choć N i Z pozostają takie same. Tego nie należy mylić z oceną osoby.
+
+![Fikcyjna karta E, N, D i Z: wielkość nakładu nie przesądza kompletności dzieła, a adnotacja wyróżnienia ma odrębny zakres.](magnificencja-dzielo-naklad-uznanie.svg)
+
+```mermaid
+flowchart TD
+ E["E: cel zadania"] --> D["D: zapis dzieła"]
+ N["N: umowne żetony"] -. "osobna informacja" .-> D
+ Z["Z: adnotacja wyróżnienia"] -. "osobna informacja" .-> D
+```
+
+Alternatywa: E określa oczekiwany zestaw A–D. K1 ma dwanaście żetonów i A, B, K2 sześć i A–D, K3 sześć i A, B oraz wyróżnienie. Tylko K2 ma pełny zestaw w zadanej dziedzinie. To nie ranking wartości osób.
+
+#### ✍️ Cztery stacje porównawcze
+
+**A. Zmiana nakładu bez zmiany dzieła.** Karta A1 ma osiem żetonów i tablice A, B, C. Karta A2 ma szesnaście żetonów i ten sam zestaw tablic. E nadal przewiduje A–D. a) Wskaż jedną różnicę i dwa elementy wspólne. b) Czy zwiększenie N uzupełniło D? c) Popraw fikcyjny podpis „A2 musi być pełną wystawą, bo nakład jest podwojony”.
+
+**B. Zmiana przedmiotu zadania.** K1 z przykładu W podlega teraz E2, które wymaga tylko A, B. a) Co zmienia się względem poprzedniego kryterium? b) Czy liczba żetonów została zmieniona? c) Czy należy przypisać zmianie E znaczenie moralnej poprawy osoby? Rozdziel zmieniony wymóg od niezmienionego wpisu.
+
+**C. Adnotacja o uznaniu.** Fikcyjna karta C1 zawiera wszystkie cztery tablice, C2 tylko A, B; obie mają adnotację „wyróżniono prezentację okładki”. a) Czy adnotacja dotyczy kompletności E? b) Która karta odpowiada E przy danych w zadaniu? c) Wyjaśnij różnicę między zdaniem o wyróżnieniu i zdaniem o tym, co jest udokumentowane jako wykonane. Nie ustalaj, czy ktokolwiek zasłużył na pochwałę.
+
+**D. Rozpoznanie właściwego tekstu.** D1: problem wielkości dzieła i nakładu; D2: przedmiot wielkoduszności związany z wielkimi zaszczytami; D3: odrębna sprawność i związek z wielkodusznością u Tomasza. a) Przypisz D1 EN IV.2, D2 EN IV.3, D3 ST II–II q.134 a.2. b) Pokaż, który fragment odpowiada na pytanie o odrębność pojęć. c) Zapisz notę źródłową, oddzielając historię filozofii od KKK 1803–1804 i autorskiego modelu.
+
+**Klucz:** A: nakład wzrósł, D i E niezmienione; brak D nadal występuje. B: względem nowej reguły zestaw A, B jest kompletny; nie zmienia to liczby żetonów, nie wynika z tego żadna cecha autora. C: adnotacja dotyczy okładki, tylko C1 ma A–D; zachowaj oddzielne wpisy bez sądów o zasługach. D: źródła odpowiednio IV.2, IV.3, II–II q.134 a.2; u Tomasza odrębność dotyczy zakresu działania sprawności. Autorska analogia i KKK to dwa odrębne poziomy, nie cytaty z Arystotelesa.
+
+**Rubryka samokontroli:** potrafię wskazać przedmiot obu historycznych pojęć; zapisuję E przed oceną kompletności; nie zastępuję D nakładem lub adnotacją Z; nie klasyfikuję osób. W razie wątpliwości wracam do W.
+
+#### 🎞️ Źródła i interaktywność
+
+- Arystoteles, [*Nicomachean Ethics*, Book IV](https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html), przekład W. D. Ross, rozdz. 2–3. Parafraza autorska, bez przedruku.
+- Tomasz z Akwinu, [ST II–II q.134](https://www.newadvent.org/summa/3134.htm), zwłaszcza a.2 ad 2 i a.3, przekład angielski dostępny publicznie. Parafraza.
+- [KKK 1803–1804](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), odrębne oficjalne źródło katolickie.
+- [Aristotle, Nicomachean Ethics bk. 4 — The Virtue of Magnanimity](https://www.youtube.com/watch?v=wTExUOLuqiQ), Philosophy Core Concepts, EN, około 2013 według metadanych. Kontekst księgi IV.
+- [Introducción a la ética nicomáquea de Aristóteles](https://canal.uned.es/video/6a58ac40148d73a6c90b0c12), Canal UNED, ES, data niepotwierdzona. Wprowadzenie do przedmiotu etyki, nie komentarz do wszystkich szczegółów rozdziału 2.
+- [La ética de Aristóteles, 2ª parte](https://roble.intecca.uned.es/fez/view/intecca%3AVideoAVIP-103631), platforma UNED, ES, ok. 2013 według metadanych. Kontekst teoretyczny.
+
+Nagrania sprawdzono na poziomie opisów, nie odtwarzano ich i nie kopiowano. Licencje reprodukcji niepotwierdzone. [H5P: dzieło, nakład, uznanie](h5p/magnificencja-dzielo-naklad-uznanie.h5p) zawiera cztery hotspoty, cztery ręcznie przełączane fazy, oryginalny niemy GIF (4 klatki po 1,8 sekundy) i trzy pytania z feedbackiem. Pełny odpowiednik tekstowy to W i cztery stacje. Weryfikacja statyczna, bez importu do Moodle lub weryfikacji renderowania.
+
 ## 4. Akwinata: wielkoduszność i pokora bez sprzeczności
 
 Tomasz omawia wielkoduszność w Sumie teologicznej II–II, kwestii 129, a pokorę w kwestii 161. Z punktu widzenia jego etyki działanie ma zachowywać porządek rozumu. Wielkoduszność uzdalnia do podejmowania odpowiednio wielkich dóbr, zwłaszcza gdy człowiek rzeczywiście posiada możliwości służące ich realizacji. Pokora powstrzymuje nieuporządkowane dążenie do wielkości i uwzględnia ograniczenia podmiotu. W chrześcijańskiej interpretacji Tomasza szczególne znaczenie ma również uznanie pochodzenia otrzymanych dóbr od Boga.

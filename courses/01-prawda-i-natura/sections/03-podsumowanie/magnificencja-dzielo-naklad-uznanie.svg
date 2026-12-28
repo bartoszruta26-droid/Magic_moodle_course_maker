@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img">
+<title>Dzieło, fikcyjny nakład i uznanie</title>
+<desc>E to A B C D. K1 ma dwanaście żetonów i A B, K2 sześć i A B C D, K3 sześć i A B oraz wyróżnienie. Tylko K2 ma pełny zestaw w zadanej dziedzinie. Nie dotyczy wartości człowieka.</desc>
+<rect width="800" height="420" fill="#f3f6fa"/>
+<text x="34" y="40" font-family="sans-serif" font-size="24" font-weight="bold" fill="#172f47">Trzy przedmioty opisu, jedno zadanie</text>
+<g font-family="sans-serif" font-size="19" fill="#172f47">
+<rect x="34" y="64" width="350" height="144" rx="12" fill="#dbeafe" stroke="#1b4c85"/>
+<text x="50" y="94" font-weight="bold">E · CEL UMOWNY</text>
+<text x="50" y="124">A · B · C · D</text>
+<text x="50" y="154">Cztery tablice papierowe</text>
+<text x="50" y="184">Jawna kompletność</text>
+<rect x="416" y="64" width="350" height="144" rx="12" fill="#fef3c7" stroke="#915718"/>
+<text x="432" y="94" font-weight="bold">N · FIKCYJNY NAKŁAD</text>
+<text x="432" y="124">K1: 12 żetonów</text>
+<text x="432" y="154">K2: 6 żetonów</text>
+<text x="432" y="184">Nie pieniądze, nie budżet</text>
+<rect x="34" y="232" width="350" height="144" rx="12" fill="#dcfce7" stroke="#1c6543"/>
+<text x="50" y="262" font-weight="bold">D · ZAPISANE DZIEŁO</text>
+<text x="50" y="292">K1: A B</text>
+<text x="50" y="322">K2: A B C D</text>
+<text x="50" y="352">K2 spełnia E</text>
+<rect x="416" y="232" width="350" height="144" rx="12" fill="#ede9fe" stroke="#5b419b"/>
+<text x="432" y="262" font-weight="bold">Z · ADNOTACJA</text>
+<text x="432" y="292">K3: A B, wyróżnienie</text>
+<text x="432" y="322">Nadal brak C D</text>
+<text x="432" y="352">Z nie zastępuje D</text>
+</g>
+<text x="34" y="405" font-family="sans-serif" font-size="17" fill="#172f47">Model papierowy — nie ranking osób ani cnót.</text>
+</svg>
