@@ -163,6 +163,29 @@ Pierwsza fikcyjna rozmowa dotyczy wyjaśnienia zasady moralnej i możliwości za
 
 W modelowym zestawie 16 komunikatów 12 wskazuje podstawę źródłową, 10 dopuszcza zadanie pytania, 8 spełnia oba warunki. Oba: 50%; co najmniej jedno: 87,5%. Dwa nie spełniają żadnego. To audyt komunikatów, nie ocena sumienia ich autorów. Po dwa punkty za kartę i cztery za uzasadnienie różnicy. H5P pozostaje powiązany; dodatkowe ćwiczenie jest tekstową alternatywą.
 
+## Pracownia G. Sumienie, roztropność i odpowiedzialna rada
+
+W katolickiej nauce moralnej sumienie rozpoznaje jakość moralną konkretnego czynu, a roztropność jest cnotą, która uzdalnia rozum praktyczny do rozpoznania słusznego dobra oraz dobrania odpowiednich środków jego realizacji. [KKK 1806][13] odróżnia roztropność od strachu i kalkulacji nastawionej wyłącznie na korzyść własną. [KKK 1788–1789][14] wskazuje między innymi znaczenie doświadczenia, rady osób kompetentnych, szacunku dla bliźniego i zakazu wybierania zła jako środka do uzyskania dobra. Nie wynika stąd, że rada innej osoby zastępuje odpowiedzialny osąd sumienia. Właściwa rada pomaga rozpoznać rzeczywiste przesłanki i dostępne możliwości, a nie wymusza zadeklarowania określonej decyzji.
+
+Warto odróżnić dwa rodzaje błędu. Pierwszy dotyczy faktów, na przykład niewłaściwego odczytania terminu. Drugi może dotyczyć rozumowania moralnego, na przykład uznania świadomego wprowadzenia w błąd za dopuszczalne dlatego, że przyniesie korzyść grupie. W fikcyjnym przykładzie przedmiotem oceny jest sposób argumentacji, nie stan duchowy osoby. Katecheza może ukazywać znaczenie modlitwy i formacji sumienia, ale nie może przypisywać prywatnej sugestii statusu nieomylnego objawienia lub szczególnego uprawnienia. Jeśli sprawa wymaga wiedzy prawnej, medycznej albo ochrony osoby, nie zastępujemy jej uzasadnieniem religijnym.
+
+### Stacja G1. Porównanie możliwych środków
+
+W fikcyjnej społeczności grupa pragnie zorganizować otwarte spotkanie edukacyjne. Brak potwierdzenia jednego z warunków prowadzi do rozważenia trzech sposobów: wysłania informacji z zaznaczoną niepewnością, jawnego sprostowania wcześniejszej zapowiedzi albo świadomego ogłoszenia nieprawdziwej pewności. Uczestnik odróżnia słuszny cel od moralnej jakości środka, wybiera uzasadnione rozwiązanie i podaje informację wymagającą weryfikacji. Nie kontaktuje się z realnymi osobami i nie wypowiada się o winie autora zapowiedzi.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| SU25 | Dobro wspólnoty ma usprawiedliwić świadome zatajenie ważnego błędu. | Rozważyć moralną jakość środka, skorygować informację. |
+| SU26 | Osoba przyjęła radę bez sprawdzenia zakresu wiedzy doradzającego. | Odróżnić kompetencję, wiarygodność i własną odpowiedzialność. |
+| SU27 | Dwa uczciwe rozwiązania różnią się czasem realizacji. | Rozważyć konkretne okoliczności i dobro osób bez przypisywania winy. |
+| SU28 | Odroczenie decyzji wynika z lęku przed utratą prestiżu. | Zbadać właściwy cel i dostępne środki, nie diagnozować osoby. |
+| SU29 | Prowadzący uznaje własne przeświadczenie za rozstrzygnięcie sprawy prawnej. | Wskazać granicę roli i potrzebę właściwej kompetencji. |
+| SU30 | Rozmówca żąda wyjawienia osobistych przeżyć dla potwierdzenia formacji sumienia. | Chronić prywatność; oceniać argumentację na fikcyjnych danych. |
+
+### Stacja G2. Uzasadnienie i korekta
+
+Prowadzący przygotowuje trzy hipotetyczne odpowiedzi na kartę SU25. Pierwsza opisuje dobry cel, ale nie analizuje środka. Druga wskazuje problem, jednak nie proponuje żadnej naprawy. Trzecia oddziela cel, środek, wiedzę o faktach i możliwość sprostowania. Grupa porównuje odpowiedzi i poprawia dwa pierwsze uzasadnienia. Wymaga się wskazania konkretnej przesłanki, źródła i co najmniej jednego ograniczenia. Ocena dotyczy jasności argumentu, poszanowania prawdy i godności osoby. Dopuszczalne są różne sformułowania, o ile nie przypisują komuś nieznanych intencji. Po dwa punkty za kartę i cztery za uzasadnienie oraz korektę. W modelu można także wskazać rozwiązanie odwracalne, które nie zamyka drogi do późniejszego sprostowania, jeżeli istotna przesłanka okaże się błędna. H5P pozostaje powiązany.
+
 ## 9. Źródła
 
 1. Tomasz z Akwinu. Summa theologiae I, q. 79, a. 12–13. https://www.corpusthomisticum.org/sth1077.html
@@ -188,4 +211,9 @@ W modelowym zestawie 16 komunikatów 12 wskazuje podstawę źródłową, 10 dopu
 12. Sobór Watykański II. [Dignitatis humanae][12], 2–3, EN; wersje m.in. CS, DE, LA na stronie wydawcy.
 [12]: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html
 
-Pozycję 12 odczytano 28.12.2026. Pozycje 10–11 odczytano 28.12.2026. Dostęp 24.12.2026, pozycje 7–9 odczytano 27.12.2026. Do niezależnej recenzji i walidacji importu Moodle.
+13. KKK. [The Human Virtues][13], 1806, EN.
+14. KKK. [To Choose in Accord With Conscience][14], 1788–1789, EN.
+[13]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html
+[14]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html
+
+Pozycje 13–14 odczytano 28.12.2026. Pozycję 12 odczytano 28.12.2026. Pozycje 10–11 odczytano 28.12.2026. Dostęp 24.12.2026, pozycje 7–9 odczytano 27.12.2026. Do niezależnej recenzji i walidacji importu Moodle.
