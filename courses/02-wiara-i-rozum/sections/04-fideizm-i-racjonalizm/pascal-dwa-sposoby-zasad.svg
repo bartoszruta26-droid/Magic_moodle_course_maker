@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="t d">
+<title id="t">Pascal: dwa sposoby ujmowania zasad</title>
+<desc id="d">G: jasna reguła kodu A do grupy 1. F: dwa napisy Dalszy ciąg mają odmienne role zależne od nagłówka i autora. Ujęcie zasady poprzedza kontrolę wniosku. Model autorski, nie ocena osób.</desc>
+<rect width="1000" height="580" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#173047" font-size="21">
+<text x="35" y="46" font-weight="bold" font-size="27">Dwa problemy: rozpoznanie zasady i przejście do wniosku</text>
+<rect x="35" y="72" width="450" height="207" rx="12" fill="#dbeafe"/>
+<text x="55" y="108" font-weight="bold">G. Jawna reguła</text>
+<text x="55" y="155">A → grupa 1</text>
+<text x="55" y="195">B → grupa 2</text>
+<text x="55" y="240" font-size="18">W G1 kod A, więc grupa 1.</text>
+<rect x="515" y="72" width="450" height="207" rx="12" fill="#fef3c7"/>
+<text x="535" y="108" font-weight="bold">F. Drobne cechy kontekstu</text>
+<text x="535" y="150">„Dalszy ciąg”: tekst autora</text>
+<text x="535" y="189">„Dalszy ciąg”: komentarz</text>
+<text x="535" y="240" font-size="18">Nagłówek i autor rozróżniają role.</text>
+<rect x="35" y="296" width="450" height="203" rx="12" fill="#dcfce7"/>
+<text x="55" y="332" font-weight="bold">P. Ujęcie właściwej zasady</text>
+<text x="55" y="378">Które dane zmieniają rolę?</text>
+<text x="55" y="420">Czy reguła obejmuje tę kartę?</text>
+<text x="55" y="468" font-size="18">Brak kontekstu → nierozstrzygnięte.</text>
+<rect x="515" y="296" width="450" height="203" rx="12" fill="#ede9fe"/>
+<text x="535" y="332" font-weight="bold">W. Kontrola wniosku</text>
+<text x="535" y="378">Niezależna kontrola przejścia</text>
+<text x="535" y="420">od rozpoznanych zasad.</text>
+<text x="535" y="468" font-size="18">Nie klasyfikujemy ludzi ani wiary.</text>
+<text x="35" y="548" font-size="17">Pascal, Myśli 1: historia filozofii; G–F–P–W to autorski model.</text>
+</g>
+</svg>

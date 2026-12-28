@@ -29,6 +29,65 @@ Nie jest właściwe sprowadzanie całego Pascala do jednego argumentu. W materia
 
 W rozumowaniu tym Pascal zwraca uwagę na sytuację człowieka, który nie uważa istnienia Boga za sprawę dowiedzioną przez dostępne mu rozumowanie, a jednocześnie musi dokonywać wyborów życiowych. W rozważaniu pojawiają się możliwe następstwa wyborów i odwołanie do nieskończonego dobra. To ważne przesunięcie pytania: nie tylko „czy dane twierdzenie jest dowiedzione?”, ale także „jak postępować, jeżeli decyzja ma dla mnie znaczenie, a moje poznanie pozostaje niepełne?”. Odpowiedź na drugie pytanie nie staje się automatycznie odpowiedzią na pierwsze.
 
+
+### 2.1. 🧩 Pascal: *esprit de géométrie* i *esprit de finesse* — jak ujmujemy zasady?
+
+Nie wszystkie partie *Myśli* dotyczą wyboru działania w warunkach niepewności. Już fragment nr 1 (numeracja Brunschvicga, przekład W.F. Trottera z 1910 r.) rozważa różnicę między *esprit de géométrie* i *esprit de finesse*. Pierwszy sposób pracy intelektu dotyczy zasad wyraźnie uchwytnych po zwróceniu na nie uwagi, choć nie zawsze bliskich codziennemu doświadczeniu. Drugi dotyczy licznych i subtelnych zasad, które mogą być znane z codziennych sytuacji, ale których dostrzeżenie i uporządkowanie nie jest równie proste. W obu przypadkach można popełnić błąd: w pierwszym przez błędne przejście od zasad do wniosku, w drugim również przez przeoczenie ważnej zasady albo przypisanie całemu układowi fałszywego sensu.
+
+Nie przedstawiamy tych dwóch określeń jako rankingu ludzi ani testu psychologicznego. Nie oznaczają prostego przeciwstawienia wiedzy i wiary, rozumu i emocji, nauki i religii. Pascal w tym fragmencie analizuje charakter zasad ujmowanych w różnych dziedzinach. Newmanowskie pojęcie *illative sense* z poprzedniej strony dotyczy natomiast sprawności dochodzenia do uznania w konkretnym rozumowaniu. Związek tematów jest interesujący historycznie, ale nie tożsamy: tutaj pytamy w szczególności o sposób **ujawniania i stosowania zasad**, nie stopień pewności przekonania ani niezależność świadectw.
+
+Oficjalne nauczanie katolickie KKK 156–159 o wierze i rozumie pozostaje innym porządkiem. Nie wynika z definicji obu Pascalowskich terminów. W szczególności nie utożsamiamy podstawy wiary z intuicyjnym dostrzeżeniem reguł katalogu, a rozumu z jednym modelem dedukcji. W ćwiczeniu nie pytamy uczestników o ich przekonania. Wprowadzamy autorski, neutralny model papierowy ukazujący różne trudności na początku argumentacji i na późniejszym etapie wyprowadzania wniosku.
+
+#### Rozwiązany przykład W — dwie instrukcje fikcyjnej redakcji
+
+Redakcja wymyślonej antologii ma dwa zestawy arkuszy. Zestaw G zawiera z góry jawne zasady numerowania: kod A uprawnia do przypisania planszy do grupy 1 w fikcyjnej tabeli; kod B przypisuje ją do grupy 2. W arkuszu G1 widnieje kod A. Jeśli stosujemy podaną regułę, otrzymujemy grupę 1. Błąd na tym etapie polegałby np. na podaniu grupy 2 mimo jasnego kodu. To analogia do wnioskowania z już ujętych zasad, nie definicja geometrii.
+
+Zestaw F zawiera dwie wizualnie podobne karty. Obie mają ten sam napis „Dalszy ciąg”. Pierwsza karta jest kontynuacją tego samego tekstu, druga zawiera komentarz redaktora do innego fragmentu. W opisie podano również numery strony, rodzaj nagłówka i wskazanie autora poszczególnych części. Trzeba ująć łącznie te drobne elementy, aby w konkretnej sytuacji poprawnie opisać rolę karty. Samo odczytanie jednego napisu nie wystarcza. To analogia do problemu licznych subtelnych zasad, nie twierdzenie o tym, że nie da się ich nigdy nazwać lub sprawdzić. Zredagowanie poprawnego opisu może wymagać zarówno dostrzeżenia kontekstu, jak i jawnego wnioskowania.
+
+| Pole | G1 | F1/F2 |
+|---|---|---|
+| Co podano | Jedna wyraźna reguła kodu | Napis, rodzaj fragmentu, numer, autor |
+| Jaki jest problem | Wniosek zgodny z regułą | Ujęcie istotnych elementów przed wnioskiem |
+| Przykład pomyłki | Kod A → grupa 2 | Pominięcie informacji o odrębnym autorze |
+| Granica | Reguła dotyczy tylko fikcyjnego katalogu | Sam kontekst nie dowodzi twierdzeń spoza materiału |
+
+![Dwa rodzaje problemu: jawna reguła A do grupy 1; kilka cech kart F, których pominięcie zmienia opis; kontrola wniosku po rozpoznaniu zasad.](pascal-dwa-sposoby-zasad.svg)
+
+```mermaid
+flowchart TD
+  A["🗂️ Fikcyjna karta"] --> B["Jasna reguła G"]
+  A --> C["Cechy kontekstu F"]
+  C --> D["Ustal, które są istotne"]
+  B --> E["Sprawdź przejście do wniosku"]
+  D --> E
+  E --> F["Zapisz zakres, nie oceniaj osoby"]
+```
+
+Alternatywa: najpierw ustalamy warunki danego katalogu. W G zasady są podane wprost, w F rozpoznajemy cechy wpływające na rolę zapisu. Potem sprawdzamy wniosek. Diagram jest autorski i nie oznacza, że dwa sposoby pracy nigdy się nie łączą.
+
+#### ✍️ Cztery stacje papierowe z kluczem
+
+**A. Pomyłka w przejściu a pomyłka w zasadzie.** W fikcyjnej rubryce A1 zasada brzmi „kod R oznacza kartę 3”, odczyt R, wynik 4. A2: zasada dotyczy tylko działu I, rubryka pochodzi z działu II, odczyt R, wynik 3. (1) Czy A1 jest poprawnym wnioskowaniem z podanej zasady? (2) Czy A2 ma poprawną podstawę dla zastosowania zasady? (3) Dlaczego samo ponowienie przejścia R→3 nie usuwa problemu A2? **Klucz:** A1 narusza jasną regułę. A2 wykracza poza jej dziedzinę. Poprawne przejście przy błędnej przesłance zakresowej nie naprawia nieprawidłowego zastosowania. Nie przypisujemy autorowi błędu konkretnej cechy psychologicznej.
+
+**B. Jeden napis, odrębne role.** Trzy fikcyjne kartki mają „Wniosek”. W B1 następuje końcowe zdanie autora po przesłankach. W B2 poprzedza je wyraźna etykieta „wniosek o udostępnienie materiałów”. W B3 brakuje fragmentu otaczającego napis. (1) Jakie różnice dotyczą sensu napisu? (2) Czy jedna reguła „każdy napis Wniosek to konkluzja” obejmuje B2? (3) Co wpisać dla B3? **Klucz:** B1 opisuje konkluzję, B2 tekst prośby, B3 pozostaje nierozstrzygnięte. Samo rozbudowanie poprawnej dedukcji z wadliwego założenia o jednym sensie nie rozwiązuje problemu. Uwaga na drobny element kontekstu poprzedzający napis, nie liczba znaków, przesądza o odrębnej roli w modelu.
+
+**C. Ujawnienie subtelnej zasady.** W fikcyjnej redakcji C1 i C2 mają ten sam temat oraz numer rozdziału. C1 jest częścią autorskiego tekstu, C2 opisaną w nagłówku propozycją korekty. C3 powtarza C2, lecz bez nagłówka. (1) Zapisz, jaka cecha rozróżnia role C1/C2. (2) Czy zgodność tematu i numeru wystarcza? (3) Czy brak nagłówka w C3 dowodzi autorstwa tekstu? **Klucz:** odrębny status korekty jest istotną cechą; zgodne numer i temat nie wystarczają; brak nagłówka pozostawia status nierozstrzygnięty. Ujęcie zasady w tekście umożliwia jej późniejszą kontrolę; nie dowodzi, że każdą cechę każdej sytuacji można wyczerpująco spisać.
+
+**D. Współdziałanie obu sprawności.** Opis D1 zawiera kryterium grupy, ale jego zastosowanie zależy od tego, czy kartka jest tekstem głównym czy komentarzem. D2 to poprawne wykonanie rachunku dla tekstu głównego, przyłożone do komentarza. D3 to poprawne rozpoznanie komentarza, po którym zapisano błędną liczbę. (1) Wskaż, na którym etapie różnią się D2/D3. (2) Czy ostrość jednego etapu gwarantuje drugi? (3) Zredaguj krótkie zdanie o granicy analogii. **Klucz:** D2 ma błąd wyboru zasady, D3 błąd wykonania reguły. Jedna trafna czynność nie gwarantuje drugiej. „Model opisuje karty, nie typy osobowości, nie dowodzi prawdziwości przekonań religijnych.” To odrębne zadanie od liczenia użyteczności decyzji w §4.
+
+Samoocena: odróżniam błąd rozpoznania zasady od błędu przejścia do wniosku; wskazuję konkretną cechę kontekstową; potrafię nie przypisać rozstrzygnięcia do fragmentu niepełnego; nie utożsamiam historycznego rozróżnienia z doktryną. Przy niejasności wracam do W i B2–B3.
+
+#### 🎞️ Źródła i interaktywność
+
+[H5P — Dwa sposoby ujmowania zasad](h5p/pascal-dwa-sposoby-zasad.h5p) ma cztery pola odkrywania, cztery stopniowo odsłaniane plansze, autorski GIF oraz sześć pytań z feedbackiem. Jest wersja tekstowa. Zadanie końcowe: rozpoznaj w D2 i D3 dwa różne błędy. Bez obowiązku oglądania animacji; statycznie zwalidowany pakiet nie był renderowany ani importowany w Moodle.
+
+Źródła: [Pascal, *Pensées*, fragment 1, W.F. Trotter 1910, Project Gutenberg](https://www.gutenberg.org/files/18269/18269-h/18269-h.htm) — historyczny tekst, nie cytujemy dłuższych fragmentów; [KKK 156–159](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html) — odrębny oficjalny porządek doktrynalny. 
+
+Publiczne multimedia (metadane 28.12.2026, odtwarzanie i licencja ponownego użycia niepotwierdzone; tylko linki):
+- [The Intuitive Mind and the Mathematical Mind](https://www.youtube.com/watch?v=VSIGf-aAYPM), Gregory B. Sadler, Philosophy Core Concepts, 17.07.2018, EN, kontekst wybranego fragmentu; pozostałe oferty mogą być płatne.
+- [Blaise Pascal, aux limites de la Raison](https://www.canal-u.tv/chaines/culturegnum/blaise-pascal-aux-limites-de-la-raison), Laurent Thirouin, Université Lyon-II, Canal-U, 15.01.2018, FR, kontekst relacji rozumu i myśli Pascala.
+- [Pensées — part 1](https://www.youtube.com/watch?v=ttciap30bUg), Graham H. Walker i David J. Theroux, C.S. Lewis Society of California, EN, 15.05.2020, odczytanie historyczno-religijne; nie wymaga przyjęcia przekonań. 
+
 ## 3. Racje epistemiczne i praktyczne
 
 Racja epistemiczna dotyczy prawdziwości twierdzenia. Przykładowo: zgodność daty dokumentu z niezależnym źródłem może stanowić rację przemawiającą za określoną hipotezą historyczną. Racja praktyczna dotyczy celowości działania, nawet jeśli nie rozstrzyga jeszcze, co jest prawdą. Przykładowo: warto przygotować dostępny tekst dla spotkania, zanim otrzyma się ostateczne potwierdzenie uczestnictwa, ponieważ tekst może służyć również później. Celowość przygotowania nie dowodzi, ilu uczestników faktycznie przyjdzie.
