@@ -141,6 +141,21 @@ W modelowym raporcie dwa równe okresy mają odpowiednio poziom 50 i 60 dB; przy
 Zapisz w modelowej karcie źródło dźwięku, miejsce, czas, rodzaj przyrządu podany w dokumencie, jednostkę, okres uśredniania, brakujące dane i odpowiedzialną rolę. Wskazanie liczby nie jest rozpoznaniem zaburzenia słuchu. Po dwa punkty za kartę i cztery za obliczenie oraz nazwanie ograniczeń. Dotychczasowy H5P pozostaje powiązany; tabela stanowi alternatywę tekstową.
 
 
+## Pracownia. Wentylacja i ograniczenia wskaźnika CO₂
+
+CDC/NIOSH wskazuje, że monitorowanie CO₂ może pomóc zrozumieć wentylację pomieszczenia w określonym kontekście. Stężenie zależy m.in. od liczby osób, dopływu powietrza zewnętrznego, umiejscowienia czujnika i czasu. Nie jest bezpośrednim pomiarem ryzyka transmisji zakażeń, liczby zakażonych osób ani stężenia cząstek wirusa. Nie należy utożsamiać CO₂ z tlenkiem węgla (CO); są to różne związki, a pomiar jednego nie zastępuje odpowiedniego systemu ostrzegania dotyczącego drugiego.
+
+| Karta | Fikcyjna obserwacja | Rozwiązanie |
+|---|---|---|
+| W1 | CO₂ wzrosło po wejściu grupy. | Odnotować liczbę osób i czas; nie przypisywać zakażenia. |
+| W2 | Dwa czujniki w różnych miejscach dają inne wartości. | Porównać rozmieszczenie, kalibrację i warunki, nie uśredniać bez opisu. |
+| W3 | Niska wartość została uznana za pewność braku wirusa. | Wskazać ograniczenie wskaźnika. |
+| W4 | W karcie pomylono CO z CO₂. | Poprawić nazwę i jednostki; nie zastępować systemów bezpieczeństwa. |
+| W5 | Urządzenie zapisało wynik bez daty i informacji o zajętości. | Oznaczyć niekompletność danych. |
+| W6 | W fikcyjnym modelu wystąpił alarm czadu. | W rzeczywistej sytuacji niezwłocznie opuścić zagrożenie i wezwać pomoc 112; pomiar CO₂ nie rozstrzyga. |
+
+**Obliczenia:** modelowe wartości 600 i 900 ppm różnią się o 300 ppm; względem pierwszej to wzrost o 50%. Nie oznacza wzrostu ryzyka zakażenia o 50%. W dziesięciu kartach osiem ma godzinę, sześć zajętość, pięć oba: 50% kompletnych według obu pól, 90% według co najmniej jednego. Uczestnik wskazuje brak i proponuje sposób uzupełnienia w syntetycznych danych. Nie dokonujemy eksperymentów z wentylacją ani celowego narażania ludzi; ocena rzeczywistych instalacji należy do właściwych specjalistów.
+
 ## Bibliografia
 
 1. World Health Organization. Household air pollution and health [Internet]. https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health
@@ -156,5 +171,7 @@ Zapisz w modelowej karcie źródło dźwięku, miejsce, czas, rodzaj przyrządu 
 9. WHO. [Environmental noise guidelines for the European Region](https://www.who.int/publications/i/item/9789289053563), 2018, EN, CC BY-NC-SA 3.0 IGO, tylko odsyłacz.
 10. CDC/NIOSH. [Understand Noise Exposure](https://www.cdc.gov/niosh/noise/prevent/understand.html), EN.
 11. CDC/NIOSH. [About Occupational Hearing Loss](https://www.cdc.gov/niosh/noise/about/), EN, skala logarytmiczna. Odczyt 28.12.2026.
+
+12. CDC/NIOSH. [Ventilation FAQs, pytanie 3: CO₂ monitoring](https://www.cdc.gov/niosh/ventilation/faq/), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji.
 
 Dostęp do źródeł 23.12.2026 i 28.12.2026. Przed publikacją recenzja specjalisty zdrowia środowiskowego, kliniczna i dydaktyczna oraz próbny import Moodle. Jest to pierwszy podrozdział praktyczny, nie wyczerpuje całego modułu 15.
