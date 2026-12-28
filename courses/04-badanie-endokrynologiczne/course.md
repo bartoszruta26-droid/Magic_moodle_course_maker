@@ -727,6 +727,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Przygotowanie pacjenta i interferencje lekowe
 - Ograniczenia, przeciwwskazania i ochrona radiologiczna
 
+- [Warsztat: cel lokalizacji i rozbieżne wyniki](5_6_scyntygrafia_i_diagnostyka_radioizotopowa.md#24-warsztat-cel-lokalizacji-i-rozbieżne-wyniki) · [H5P](h5p/05_06_cztery_pola_opisu_lokalizacji.h5p)
+
 ### 5.7. Pozytonowa tomografia emisyjna (PET/CT i PET/MR)
 - PET z 18F-FDG
 - PET z analogami somatostatyny znakowanymi 68Ga

@@ -1454,4 +1454,29 @@ Progi są propozycją dydaktyczną, a nie formalnym standardem certyfikacji.
 16. International Atomic Energy Agency. *Summary of the IAEA Technical Meeting on Radiation Protection of Paediatric and Pregnant Patients*. 2023. [IAEA](https://www.iaea.org/sites/default/files/23/03/summary-of-the-iaea-technical-meeting-on-radiation-protection-of-paediatric-and-pregnant-patients.pdf).
 17. European Association of Nuclear Medicine. Clinical practice guidelines, procedure standards and educational resources. [EANM](https://eanm.org/).
 
+18. NICE. [Hyperparathyroidism (primary): diagnosis, assessment and initial management, NG132, §1.4.1–1.4.4](https://www.nice.org.uk/guidance/ng132/chapter/Recommendations), EN, odczyt 28.12.2026; odsyłacz do wytycznych bez reprodukcji dokumentu.
+
 **Uwaga bibliograficzna:** przed wykorzystaniem w procedurze klinicznej należy sprawdzić aktualność wersji wytycznych, charakterystykę konkretnego radiofarmaceutyku, krajowe przepisy i procedury lokalnej pracowni. Rozdział ma charakter edukacyjny i nie zastępuje aktualnych standardów wykonywania badań w medycynie nuklearnej.
+
+## 24. Warsztat: cel lokalizacji i rozbieżne wyniki
+
+Wytyczne NICE NG132, §1.4.1–1.4.4, odróżniają przedoperacyjne obrazowanie pierwotnej nadczynności przytarczyc od ustalenia rozpoznania. W określonej ścieżce przed pierwszą operacją NICE ogranicza dodatkowe obrazowanie po dwóch niezgodnych lub nielokalizujących wynikach [18]. Wytyczne EANM z 2021 r. opisują natomiast szeroką rolę metod lokalizacyjnych i szczególne znaczenie dokładnej lokalizacji przy ponownych operacjach [2]. Nie należy bezrefleksyjnie łączyć obu dokumentów w jedną regułę obejmującą każdą osobę. Decyzję o przydatności kolejnego badania i postępowaniu podejmuje właściwy zespół. Nie ustalamy kwalifikacji do operacji, nie przygotowujemy radiofarmaceutyków i nie wykonujemy ekspozycji.
+
+| Pole | Co rozróżnić w fikcyjnym opisie |
+|---|---|
+| Pytanie | Rozpoznanie biochemiczne czy lokalizacja przed planowanym leczeniem? |
+| Metoda | Co pokazuje dany raport oraz jaki jest jego zakres? |
+| Wyniki | Zgodne, rozbieżne, nielokalizujące albo nieporównywalne? |
+| Kontekst | Pierwsze planowane leczenie czy sytuacja po wcześniejszej operacji? |
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SI1 | Scyntygrafia nie lokalizuje zmiany, biochemia została odrębnie oceniona. | Nie utożsamiać braku lokalizacji z wykluczeniem choroby. |
+| SI2 | USG i scyntygrafia opisują odmienne obszary. | Zachować rozbieżność i oba źródła, nie wybierać arbitralnie. |
+| SI3 | Wynik z innego epizodu przedstawiono jako aktualny. | Zachować chronologię i zakres raportów. |
+| SI4 | Zalecenie dotyczące pierwszej operacji automatycznie przeniesiono na reoperację. | Sprawdzić populację i kontekst zaleceń. |
+| SI5 | Lokalizację jednej zmiany nazwano wykluczeniem innych zmian. | Ograniczyć wniosek do zakresu raportu. |
+| SI6 | Karta opisuje faktyczne ciężkie nagłe pogorszenie przed planową konsultacją. | Natychmiast wezwać właściwą pomoc 112/999 w rzeczywistym zagrożeniu. |
+
+[H5P: cztery pola opisu lokalizacji](h5p/05_06_cztery_pola_opisu_lokalizacji.h5p) — klikalna plansza, wybierane etapy, animacja i trzy decyzje z objaśnieniami. Alternatywa: tabela. Ćwiczenie dotyczy fikcyjnych danych i nie dobiera badań ani leczenia. Pakiet content-only; Moodle i recenzja kliniczna otwarte.
+
