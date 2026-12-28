@@ -56,6 +56,27 @@ Art. 229 §3 przewiduje wykonywanie badań okresowych i kontrolnych w miarę mo�
 
 H5P zawiera klikaną infografikę, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia i trzy pytania wraz z objaśnieniami. Alternatywa: tabela i opis. Import i renderowanie wymagają pilotażu Moodle.
 
+## 5. Stacja D. Wyjątki od badań wstępnych — porównanie warunków
+
+Art. 229 §1¹ pkt 1 i 2 oraz §1²–1³ [Kodeksu pracy][1] opisuje odmienne sytuacje, w których nie przeprowadza się badań wstępnych. W pierwszej chodzi o ponowne zatrudnienie u tego samego pracodawcy w ustawowym okresie 30 dni oraz identyczność stanowiska albo jego warunków. Druga dotyczy zatrudnienia u innego pracodawcy: oprócz właściwego terminu wymaga aktualnego orzeczenia i oceny zgodności opisanych warunków przez pracodawcę; wyjątek nie obejmuje prac szczególnie niebezpiecznych. Ustawa nakazuje odpowiednie stosowanie drugiego przypadku także do osób pozostających równolegle zatrudnionymi u innego pracodawcy. W tych dwóch sytuacjach pracodawca wymaga również skierowania stanowiącego podstawę odpowiedniego orzeczenia. [PIP][2] opisuje sposób rozróżnienia tych dokumentów.
+
+Nie jest to ogólne zwolnienie z obowiązków profilaktycznej ochrony zdrowia ani z wymogu aktualnego orzeczenia z §4. Nowy zakres czynności może zawierać inne warunki niż zapisane wcześniej. Porównanie jest zadaniem właściwego pracodawcy z uwzględnieniem rzeczywistych narażeń, a nie działaniem kursanta. Przy niejasnościach należy ustalić właściwą podstawę prawną i przekazać sprawę odpowiedzialnej osobie.
+
+### Stacja D1. Trzy modelowe dokumenty
+
+Prowadzący przygotowuje neutralną kartę poprzedniego zatrudnienia A, kartę nowego stanowiska B oraz makietę orzeczenia O bez nazwiska i danych zdrowotnych. Uczestnik rozdziela metrykę czasową, pracodawcę, opis warunków i rodzaj dokumentu. Zaznacza nieustalone elementy zamiast wpisywać potwierdzenie. Nie sporządza orzeczenia i nie podejmuje decyzji o dopuszczeniu do pracy.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| BL7 | Ponowne zatrudnienie po 20 dniach u tego samego pracodawcy, warunki nieustalone. | Sam termin nie wystarcza do wykazania warunków wyjątku. |
+| BL8 | Inny pracodawca, 15 dni, orzeczenie bez skierowania. | Wskazać konieczność ustalenia wymaganej dokumentacji; nie uznawać zgodności. |
+| BL9 | Inny pracodawca, 31 dni od zakończenia poprzedniej umowy. | Rozpoznać, że podstawowy warunek czasowy §1¹ pkt 2 nie jest spełniony. |
+| BL10 | Nowe zadanie oznaczono jako pracę szczególnie niebezpieczną. | Uwzględnić wyłączenie z drugiego wyjątku, nie rozstrzygać samodzielnie. |
+| BL11 | Pracownik nadal pozostaje zatrudniony u innego pracodawcy. | Rozpoznać szczególne zastosowanie §1² i wymogi §1³. |
+| BL12 | Nazwy stanowisk zgodne, lecz udokumentowane warunki nie są porównywalne. | Zachować rozbieżność; nie zastępować oceny samą nazwą. |
+
+**Wynik warsztatu:** w tabeli wpisujemy fakt, podstawę prawną, brakującą informację i właściwą rolę. Okres między umowami nie jest tym samym co okres niezdolności do pracy z §2. Po dwa punkty za kartę i cztery za poprawne rozróżnienie podstaw. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym. Nie analizujemy rzeczywistych akt osobowych.
+
 ## Źródła
 
 1. Kodeks pracy, tekst jednolity Dz.U. 2026 poz. 1245, [art. 229][1], PL.
@@ -66,6 +87,6 @@ H5P zawiera klikaną infografikę, cztery obrazy etapów, autorski GIF 3,2 s bez
 [2]: https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/profilaktyczna-ochrona-zdrowia-pracownikow-badania-lekarskie
 [3]: https://www.pip.gov.pl/dla-pracodawcow/pytania-i-odpowiedzi/jakim-badaniom-profilaktycznym-nalezy-poddac-pracownika
 
-Odczyt 28.12.2026. Usunięto nieadekwatny szablon procedur masażu z rozdziału prawnego; zachowano oznaczenie rekonstrukcji. Cel 2500–3500 słów, niezależna recenzja prawna i BHP oraz pilotaż otwarte.
+Odczyt art. 229 §1¹–1³ oraz §4 w tekście jednolitym Dz.U. 2026 poz. 1245, s. 82–83; 28.12.2026. Przy zastosowaniu do rzeczywistej sprawy wymagane jest sprawdzenie późniejszych zmian i właściwa ocena prawna. Usunięto nieadekwatny szablon procedur masażu z rozdziału prawnego; zachowano oznaczenie rekonstrukcji. Cel 2500–3500 słów, niezależna recenzja prawna i BHP oraz pilotaż otwarte.
 
 <!-- subch-v2 -->
