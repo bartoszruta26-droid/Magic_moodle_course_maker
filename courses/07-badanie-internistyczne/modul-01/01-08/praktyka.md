@@ -37,3 +37,21 @@ Fikcyjna osoba zgłasza, że dwie planowe wizyty odbywają się w różnych miej
 ## Stacja E. Rachunek obciążenia organizacyjnego
 
 W modelu dojazd na pierwsze spotkanie zajmuje 40 minut w jedną stronę, na drugie 25 minut. Dwa pełne dojazdy zajmują 2 × 40 + 2 × 25 = 130 minut. Jeżeli po uzgodnieniu z właściwym zespołem oba fikcyjne spotkania miałyby miejsce w tej samej lokalizacji pierwszego, łącznie czas dojazdów wynosiłby 80 minut. Różnica 50 minut dotyczy tylko fikcyjnego transportu; nie pozwala stwierdzić, że świadczenia są zamienne lub połączenie terminów jest bezpieczne. Uczestnik wskazuje jeszcze dwa nieustalone elementy, np. czas oczekiwania i dostępność transportu. 
+
+
+## Stacja F. Potrzeba, forma informacji, realizacja
+
+Uczestnik otrzymuje fikcyjne karty: prośba o informację tekstową, informacja o utrudnionym dostępie do aplikacji oraz wpis o przygotowaniu materiału w wybranym formacie, bez potwierdzenia jego dostarczenia. Zadaniem jest uzupełnienie rejestru zawierającego potrzebę, preferowany sposób kontaktu, odpowiedzialną rolę, status oraz datę przeglądu. Nie zakłada się, że bliska osoba może automatycznie otrzymywać dane kliniczne. Nie zbiera się rzeczywistych danych o zdrowiu ani dostępności osób w grupie.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| HP13 | Informację wysłano w formacie, którego osoba nie może odczytać. | Oznaczyć brak dostępności, ustalić właściwą alternatywę. |
+| HP14 | Nazwę ograniczenia słuchowego uznano za pełny opis potrzeb. | Ustalić konkretną preferowaną formę kontaktu bez domysłu. |
+| HP15 | Wpis wskazuje potrzebę, ale brak osoby odpowiedzialnej. | Odróżnić rozpoznanie potrzeby od jej realizacji. |
+| HP16 | Preferencja sprzed roku została automatycznie uznana za aktualną. | Zaznaczyć potrzebę przeglądu. |
+| HP17 | Właściwy format przygotowano, lecz nie potwierdzono odbioru. | Rozdzielić przygotowanie, dostarczenie i zrozumienie. |
+| HP18 | Problem komunikacji zinterpretowano jako brak zdolności do decyzji. | Nie utożsamiać bariery z oceną zdolności; ustalić wsparcie. |
+
+## Stacja G. Kompletność i realizacja
+
+W modelowych 14 kartach 10 wskazuje konkretną potrzebę, 8 zawiera potwierdzoną realizację, 6 oba pola. Oba: 6/14 ≈ 42,9%; co najmniej jedno: 12/14 ≈ 85,7%. Dwie karty nie mają żadnego pola. Rachunek nie ocenia dostępności rzeczywistej placówki ani skuteczności opieki. Wskaż jedną sytuację, w której zapis wymaga uaktualnienia, i jedną, w której konieczne jest potwierdzenie dostarczenia informacji.

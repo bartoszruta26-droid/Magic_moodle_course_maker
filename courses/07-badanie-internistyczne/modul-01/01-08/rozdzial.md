@@ -38,6 +38,10 @@ Opis alternatywny: rozpoznaj zagrożenie w pierwszej kolejności; w modelu bez a
 [NICE NG56, §1.6.4 i 1.6.17][2] rozróżnia ciężar życia z chorobami i obciążenie związane z wykonywaniem czynności przewidzianych w planie opieki. W wywiadzie mogą się pojawić informacje o czasie dojazdu, kolidujących terminach, sprawowaniu opieki nad bliskim, trudnościach w odczytaniu zaleceń i zmęczeniu. Nie oznaczają one automatycznie niewłaściwego stosowania się do zaleceń. Ich zapis dostarcza zespołowi kontekstu potrzebnego do uzgodnień; nie jest uprawnieniem do samodzielnego zmieniania planu medycznego. [NICE NG197, §1.2.9–1.2.14][3] podkreśla wspólne rozpatrywanie możliwości z uwzględnieniem tego, co ważne dla osoby, oraz ustalenie przeglądu decyzji. Zgłoszenie preferencji nie oznacza jeszcze podjęcia konkretnej decyzji ani jej realizacji. W sytuacji nagłego zagrożenia profesjonalna pomoc ma pierwszeństwo. Oba źródła dotyczą brytyjskiego systemu opieki, a ich wykorzystanie w ćwiczeniu nie przesądza o polskich kompetencjach zawodowych.
 
 
+## 4. Dostępność informacji jest częścią podejścia skoncentrowanego na osobie
+
+Zapewnienie informacji w formie dostępnej nie jest tym samym co sprawdzenie jej zrozumienia. [NHS England, Accessible Information Standard][4] opisuje systemowe działania dotyczące osób z niepełnosprawnościami, ograniczeniami i utratą sprawności sensorycznej: rozpoznanie potrzeb, ich zapisanie, oznaczenie, właściwe przekazanie, realizację i przegląd. Zgodnie z [wytycznymi wdrożeniowymi][5] sama nazwa niepełnosprawności nie określa specyficznego rodzaju potrzebnego wsparcia. Osoba może preferować różne formy komunikacji zależnie od sytuacji; właściwa informacja o tym powinna być aktualna. Dokumenty obowiązują w określonym systemie opieki w Anglii. Nie są polskimi przepisami ani podstawą do nieograniczonego udostępniania danych. W ćwiczeniu analizujemy jedynie modelowe potrzeby komunikacyjne i odróżniamy je od diagnozy, zdolności decyzyjnej i deklarowanej zgody.
+
 ## Źródła
 
 1. WHO. [Integrated people-centred care][1], EN.
@@ -47,5 +51,10 @@ Opis alternatywny: rozpoznaj zagrożenie w pierwszej kolejności; w modelu bez a
 
 3. NICE. [Shared decision making NG197][3], §1.2.9–1.2.14, EN.
 [3]: https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=11
+
+4. NHS England. [Accessible Information Standard – How to meet the standard][4], EN.
+5. NHS England. [Implementation guidance, DAPB1605][5], EN.
+[4]: https://www.england.nhs.uk/accessible-information-standard/how-to-meet-the-standard/
+[5]: https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/
 
 Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja kliniczna otwarta.
