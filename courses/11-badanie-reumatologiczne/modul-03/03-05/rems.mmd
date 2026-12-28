@@ -1,0 +1,12 @@
+flowchart TD
+ A["Wywiad, zgoda i ocena ryzyka"] --> B{"Podejrzenie zakażenia lub innego stanu nagłego?"}
+ B -->|Tak| C["Przerwij próby i zapewnij pilną pomoc"]
+ B -->|Nie| D["Oglądanie i delikatna palpacja"]
+ D --> E{"Ruch bezpieczny?"}
+ E -->|Nie| F["Zapisz ograniczenie i ustal dalszą ocenę"]
+ E -->|Tak| G["Porównaj ruch czynny i bierny"]
+ G --> H{"Obciążenie bezpieczne?"}
+ H -->|Nie| F
+ H -->|Tak| I["Oceń funkcję i kompensacje"]
+ I --> J["Podsumuj wynik i kolejny krok"]
+ F --> J
