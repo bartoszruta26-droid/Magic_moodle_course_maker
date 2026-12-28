@@ -21,3 +21,7 @@ Po dwa punkty za WG25–30 i cztery za obliczenia oraz rozróżnienie dostępno�
 ## Ocena stacji K–L
 
 Po dwa punkty za WG31–36 i cztery za obliczenie wraz z wyjaśnieniem różnicy między podsumowaniem a aktualnym planem. Nie tworzyć planu terapeutycznego dla uczestnika, nie wymagać rzeczywistych dokumentów.
+
+## Ocena stacji M–N
+
+Po dwa punkty za WG37–42, cztery za rachunek i wyjaśnienie kierunku warunkowania oraz ograniczenia. Ocena dotyczy interpretacji tekstu i danych, nie kompetencji do diagnozowania zawału.

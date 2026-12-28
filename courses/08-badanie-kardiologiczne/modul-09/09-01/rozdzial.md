@@ -72,6 +72,12 @@ W wytycznej NICE NG106 dotyczącej przewlekłej niewydolności serca, §1.1.7–
 
 W [stacji K–L](praktyka.md#stacja-k-podsumowanie-i-plan) uczestnicy zestawiają fikcyjne podsumowanie wypisu z planem opieki i identyfikują niepotwierdzone pola. Opis funkcji i sytuacji społecznej przekazany w wywiadzie jest informacją do uzgodnienia z zespołem; nie zastępuje planu opracowanego przez kompetentnych specjalistów.
 
+## 8. Główny objaw a inne dolegliwości u starszych osób
+
+W analizie obserwacyjnej SILVER-AMI [8], obejmującej 3041 hospitalizowanych osób w wieku co najmniej 75 lat z ostrym zawałem serca, odsetek bólu w klatce piersiowej jako głównego objawu różnił się między grupą osób w wieku co najmniej 85 lat (52,7%) a pozostałymi starszymi uczestnikami (57,7%). Jest to opis wybranej populacji z rozpoznanym zawałem, nie prawdopodobieństwo zawału u osoby zgłaszającej konkretny objaw. Brak bólu jako głównej dolegliwości również nie jest równoznaczny z potwierdzonym brakiem bólu. Stanowisko AHA [9] podkreśla zróżnicowanie obrazu klinicznego i konieczność uwzględnienia zmian funkcjonalnych, współchorobowości oraz innych cech geriatrycznych.
+
+W [stacji M–N](praktyka.md#stacja-m-główny-objaw-i-kontekst) uczestnik porządkuje relacje o głównej dolegliwości, objawach współwystępujących, czasie, stanie wyjściowym i źródłach. Nie rozpoznaje zawału z listy objawów ani nie interpretuje rzeczywistych badań. Przy nowych ciężkich objawach sugerujących zagrożenie konieczna jest natychmiastowa właściwa pomoc 112/999, a nie dalsze wypełnianie kart.
+
 ## Źródła
 
 1. AHA. [Management of Acute Coronary Syndrome in the Older Adult Population](https://professional.heart.org/en/science-news/management-of-acute-coronary-syndrome-in-the-older-adult-population), 2022, EN.
@@ -86,5 +92,8 @@ W [stacji K–L](praktyka.md#stacja-k-podsumowanie-i-plan) uczestnicy zestawiaj�
 6. WHO. [Integrated care for older people (ICOPE), guidance for person-centred assessment and pathways in primary care, 2nd edition](https://www.who.int/publications/i/item/9789240103726), 22.09.2025, EN; [warunki licencji](https://www.who.int/publications/b/71300) CC BY-NC-SA 3.0 IGO, odczyt 28.12.2026. Odsyłacz bez reprodukcji dokumentu.
 
 7. NICE. [Chronic heart failure in adults: diagnosis and management, NG106, §1.1.7–9](https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adults-diagnosis-and-management-pdf-66141541311685#page=9), EN, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu, brytyjski kontekst organizacyjny.
+
+8. [Presentation, Treatment, and Outcomes of the Oldest-Old Patients with Acute Myocardial Infarction: The SILVER-AMI Study](https://pubmed.ncbi.nlm.nih.gov/32805225/), badanie obserwacyjne, PMID 32805225, EN; odsyłacz do źródła.
+9. AHA. [Management of Acute Coronary Syndrome in the Older Adult Population](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001112), Circulation 2023;147:e32–e62, EN, publikacja online 2022; odczyt obu 28.12.2026, odsyłacze bez reprodukcji tabel.
 
 Odczyt 28.12.2026. Cel 2500–3500 słów, recenzja i Moodle otwarte.

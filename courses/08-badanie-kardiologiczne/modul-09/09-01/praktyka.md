@@ -91,3 +91,18 @@ W 16 modelowych kartach 12 wskazuje formę przekazu, 9 zgłoszoną barierę, 7 o
 ## Stacja L. Uzgadnianie wersji
 
 W syntetycznym zbiorze 14 podsumowań i planów 11 zawiera wskazaną drogę kontaktu, 8 określa odpowiedzialność, 7 zawiera oba pola. Oba: 50%; co najmniej jedno: 12/14; żadnego: 2/14. Dwa dokumenty opatrzone są tym samym tytułem, ale różnymi datami. Uczestnik nie usuwa żadnego, zapisuje źródło i wskazuje potrzebę ustalenia aktualnej wersji przez właściwy zespół. To symulacja organizacji informacji, nie plan opieki dla rzeczywistej osoby.
+
+## Stacja M. Główny objaw i kontekst
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WG37 | W karcie głównym objawem jest nagła duszność, nie opisano wszystkich współwystępujących dolegliwości. | Nie zastępuj nieznanego zapisu negatywnym wynikiem; w rzeczywistym zagrożeniu natychmiast wezwij pomoc. |
+| WG38 | Brak bólu jako głównego objawu uznano za brak jakiegokolwiek bólu. | Rozdziel główny objaw i pozostałe objawy. |
+| WG39 | Dane z grupy hospitalizowanej z zawałem uznano za prawdopodobieństwo zawału przy danym objawie. | Sprawdź populację i kierunek warunkowania. |
+| WG40 | Zgłoszenie nagłej zmiany stanu nazwano zwykłą cechą starzenia. | Zachowaj nową informację; nie przypisuj przyczyny. |
+| WG41 | W dwóch raportach zapisano odmienny główny problem z różnych dni. | Zachowaj oba okresy i źródła. |
+| WG42 | Osoba zgłasza ciężkie nagłe pogorszenie przed planową wizytą. | W sytuacji faktycznego zagrożenia natychmiast wezwać właściwą pomoc 112/999. |
+
+## Stacja N. Różnica odsetków i właściwa populacja
+
+Z odsetków przytoczonych w badaniu 57,7% − 52,7% = 5,0 punktów procentowych. Nie jest to różnica ryzyka zawału między grupami osób zgłaszających ból. Zależność opisuje rozkład głównego objawu u pacjentów już hospitalizowanych z rozpoznanym zawałem. Prowadzący prosi o neutralne zdanie, które zachowuje mianownik i ograniczenie uogólniania, oraz o wskazanie znaczenia niepełnego zapisu. Nie ustalamy progów diagnostycznych, nie wykonujemy wywiadów na osobach, EKG, prób wysiłkowych ani zmian leczenia.
