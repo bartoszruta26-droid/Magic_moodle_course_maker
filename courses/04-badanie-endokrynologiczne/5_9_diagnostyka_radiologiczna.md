@@ -780,6 +780,23 @@ Dla każdego z następujących scenariuszy uzasadnij wybór badania: podejrzenie
 
 **Oczekiwane elementy odpowiedzi:** RTG dla wielu złamań i deformacji kostnych; MRI dla zmiany przysadki i obrzęku szpiku; DXA dla BMD; radiogram dłoni i nadgarstka dla wieku kostnego.
 
+### 17.1. Pracownia dokumentacyjna: złamanie kręgu a kontekst rozpoznania
+
+W opracowaniu ACR *Management of Vertebral Compression Fractures* [11] warianty 1 i 2 odnoszą się do nowego objawowego złamania kompresyjnego wykrytego w radiografii, ale różnią się informacją o wcześniejszej chorobie nowotworowej. Wariant 3 ujmuje nowy ból po wcześniejszym leczeniu lub przy mnogich wcześniejszych złamaniach. To odrębne scenariusze, nie kolejne automatyczne kroki dla każdego przypadku. W szczególności nie należy wnioskować o etiologii hormonalnej lub nowotworowej jedynie z obniżenia wysokości trzonu. Informacje o lokalizacji, objawach, wcześniejszych wynikach i historii choroby pomagają właściwemu zespołowi ustalić pytanie do dalszego obrazowania.
+
+W stacji analizujemy wyłącznie modelowe, tekstowe raporty. Nie wykonujemy badań, nie odczytujemy rzeczywistych zdjęć, nie dobieramy kontrastu ani nie zlecamy diagnostyki. W każdej karcie wpisz oddzielnie udokumentowaną cechę radiologiczną, pytanie pozostające otwarte oraz dane, których nie ustalono.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| XR1 | Obniżenie wysokości trzonu uznano za potwierdzenie osteoporozy hormonalnej. | Oddzielić opis struktury od ustalenia przyczyny. |
+| XR2 | Brak informacji o historii nowotworowej wpisano jako jej wykluczenie. | Zachować nieustalony status. |
+| XR3 | W opisie odnotowano nowe objawy, a załączono dawny raport. | Zachować daty i zakres obu informacji. |
+| XR4 | Wariant dotyczący określonej historii klinicznej zastosowano do wszystkich. | Sprawdzić warunki wyboru scenariusza źródłowego. |
+| XR5 | W raporcie wymieniono kilka poziomów kręgosłupa, przyczynę przypisano jednemu. | Wskazać ograniczenie, przekazać pytanie kompetentnemu zespołowi. |
+| XR6 | Fikcyjna karta obejmuje nagłe ciężkie pogorszenie i nowe objawy neurologiczne. | W realnym zagrożeniu natychmiast wezwać pomoc 112/999; nie odraczać dla uzupełniania dokumentacji. |
+
+[H5P: cztery pola opisu złamania](h5p/05_09_cztery_pola_opisu_zlamania.h5p) — numerowana plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela. [ACR, warianty 1–3](https://acsearch.acr.org/docs/70545/Narrative/) odczytano 28.12.2026. Pakiet content-only, render i Moodle otwarte; niezależna ocena kliniczna wymagana.
+
 ## 18. Pytania kontrolne
 
 1. Dlaczego radiogram jest obrazem projekcyjnym?
@@ -992,7 +1009,7 @@ Poniższe źródła stanowią podstawę do dalszej nauki. Artykuły przeglądowe
 8. **Diagnostic approach to rickets: an Endocrine Society of Bengal consensus statement.** [https://pmc.ncbi.nlm.nih.gov/articles/PMC11541088/](https://pmc.ncbi.nlm.nih.gov/articles/PMC11541088/). Omówienie diagnostyki krzywicy, w tym cech radiologicznych i różnicowania przyczyn.
 9. **Imaging findings of vitamin deficiencies: are they forgotten diseases?** British Journal of Radiology. [https://academic.oup.com/bjro/article/3/1/20210011/7240335](https://academic.oup.com/bjro/article/3/1/20210011/7240335). Przegląd obrazowych następstw niedoborów witamin, w tym niedoboru witaminy D.
 10. Grados F i wsp. **Radiographic methods for evaluating osteoporotic vertebral fractures.** Joint Bone Spine. 2009;76(3):241–247. DOI: [10.1016/j.jbspin.2008.07.017](https://doi.org/10.1016/j.jbspin.2008.07.017). Przegląd metod oceny złamań kręgów.
-11. American College of Radiology. **ACR Appropriateness Criteria: Management of Vertebral Compression Fractures.** [https://acsearch.acr.org/](https://acsearch.acr.org/). Kryteria doboru obrazowania w złamaniach kompresyjnych kręgów; należy sprawdzić aktualną wersję dokumentu dla konkretnego scenariusza klinicznego.
+11. American College of Radiology. **ACR Appropriateness Criteria: Management of Vertebral Compression Fractures.** [Warianty kliniczne](https://acsearch.acr.org/docs/70545/Narrative/), odczyt 28.12.2026. Kryteria doboru obrazowania w złamaniach kompresyjnych kręgów; należy sprawdzić aktualną wersję dokumentu dla konkretnego scenariusza klinicznego.
 12. International Commission on Radiological Protection. **The 2007 Recommendations of the International Commission on Radiological Protection.** ICRP Publication 103. Ann ICRP. 2007;37(2–4). DOI: [10.1016/j.icrp.2007.10.003](https://doi.org/10.1016/j.icrp.2007.10.003). Podstawy ochrony radiologicznej i zasady uzasadnienia oraz optymalizacji.
 
 ### Uwagi do korzystania ze źródeł
