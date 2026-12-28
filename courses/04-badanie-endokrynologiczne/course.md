@@ -730,6 +730,9 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - [Warsztat: cel lokalizacji i rozbieżne wyniki](5_6_scyntygrafia_i_diagnostyka_radioizotopowa.md#24-warsztat-cel-lokalizacji-i-rozbieżne-wyniki) · [H5P](h5p/05_06_cztery_pola_opisu_lokalizacji.h5p)
 
 ### 5.7. Pozytonowa tomografia emisyjna (PET/CT i PET/MR)
+
+- [Rozdział i pracownia porównania raportów PET](5_7_pozytonowa_tomografia_emisyjna_pet_ct_i_pet_mr.md)
+- [H5P do pilotażu](h5p/05_07_cztery_pola_porownania_pet.h5p)
 - PET z 18F-FDG
 - PET z analogami somatostatyny znakowanymi 68Ga
 - Obrazowanie receptorów somatostatynowych

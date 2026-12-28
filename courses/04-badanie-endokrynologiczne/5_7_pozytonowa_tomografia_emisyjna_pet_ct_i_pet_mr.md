@@ -1157,6 +1157,23 @@ Należy unikać sformułowań: „PET wykrywa każdy nowotwór”, „ujemny PET
 14. Wynik PET musi być zintegrowany z biochemią, histopatologią i obrazowaniem anatomicznym.
 15. Decyzje o leczeniu, biopsji i terapii receptorowej należą do zespołu prowadzącego i wielodyscyplinarnego.
 
+## 25a. Pracownia porównania raportów PET: metryka przed wnioskiem
+
+Standard SNMMI/EANM dotyczący SSTR PET (2023, pozycja 1) wskazuje, że wartości SUV nie muszą być porównywalne między urządzeniami i ośrodkami bez standaryzacji protokołu, kwalifikacji aparatury i kalibracji. Znaczenie mają również cechy zmiany i sposób rejestracji obrazu. Zadanie nie polega na interpretacji obrazów pacjentów ani wyborze radiofarmaceutyku; uczestnik rozpoznaje metadane potrzebne do uczciwego porównania dwóch fikcyjnych raportów.
+
+| Karta | Modelowy zapis | Wniosek dokumentacyjny |
+|---|---|---|
+| PET1 | W dwóch raportach podano SUVmax, lecz użyto innych znaczników. | Nie utożsamiać parametrów różnych rodzajów obrazowania. |
+| PET2 | Jeden raport zawiera SUVmean, drugi SUVmax. | Odróżnić sposób opisu wielkości; nie obliczać bezpośrednio zmiany. |
+| PET3 | Brak informacji o porównywalności aparatów. | Zaznaczyć ograniczenie w porównaniu. |
+| PET4 | Oceniono dwie zmiany w różnych lokalizacjach, ale nazwano je jedną. | Wymagać identyfikacji odpowiadających sobie obszarów. |
+| PET5 | W jednym raporcie wskazano artefakt ruchowy. | Zachować informację o jakości; nie przypisywać różnicy chorobie. |
+| PET6 | Z samego zwiększenia SUV wywnioskowano progresję. | Nie rozstrzygać progresji z pojedynczego parametru; pozostawić ocenę właściwemu zespołowi. |
+
+W modelu technicznym dwa fikcyjne odczyty tej samej nazwanej wielkości wynoszą 5 i 6. Różnica arytmetyczna wynosi 1, czyli 20% względem 5. Bez potwierdzenia warunków nie jest to dowód biologicznej zmiany ani kryterium odpowiedzi na leczenie. W dziesięciu kartach osiem podaje znacznik, siedem rodzaj parametru, sześć oba pola. Oba: 60%; co najmniej jedno: 90%. Jedna karta nie zawiera żadnego. To audyt metadanych. Źródło: [SNMMI/EANM, część Semi-quantitative analysis](https://jnm.snmjournals.org/content/jnumed/64/2/204.full.pdf#page=7), EN, odczyt 28.12.2026, odsyłacz bez reprodukcji.
+
+[H5P: cztery pola porównania PET](h5p/05_07_cztery_pola_porownania_pet.h5p) — numerowana plansza z hotspotami, cztery etapy, GIF 3,2 s bez zapętlenia i trzy decyzje z indywidualnym feedbackiem. Wspólny autorski schemat graficzny, tabela jako alternatywa tekstowa. Pakiet content-only do pilotażu, bez potwierdzenia renderowania i importu Moodle.
+
 ## 26. Bibliografia i wiarygodne źródła
 
 Poniższe pozycje stanowią podstawę dydaktyczną. Przed zastosowaniem w praktyce należy sprawdzić aktualną wersję wytycznych, rejestrację preparatu, lokalną dostępność i przepisy krajowe.
