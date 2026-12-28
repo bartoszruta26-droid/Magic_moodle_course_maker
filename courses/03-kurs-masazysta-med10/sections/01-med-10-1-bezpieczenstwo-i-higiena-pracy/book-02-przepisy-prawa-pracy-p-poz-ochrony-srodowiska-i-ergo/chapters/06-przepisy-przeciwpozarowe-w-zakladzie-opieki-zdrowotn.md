@@ -99,6 +99,27 @@ W dokumentacji fikcyjnego obiektu pracownik odnotował trzy daty: przegląd wypo
 
 W 18 hipotetycznych kartach 13 wskazuje rodzaj obowiązku, 12 datę potwierdzonego zdarzenia, dziewięć oba. Oba: 50%; co najmniej jedno: 16/18 = 88,9%; żadnego: 2/18. Uczestnik poprawia dwa zapisy i opisuje brakujące dane. Nie ustala terminu dla rzeczywistego obiektu. Kryterium dotyczy kompletności kart, a nie spełnienia wymagań ochrony przeciwpożarowej. Dotychczasowy H5P pozostaje powiązany.
 
+## 8. Pracownia E. Warunki ewakuacji a potrzeby osób
+
+W §15 ust. 1–2 rozporządzenia [7] warunki ewakuacji rozpatruje się w odniesieniu do ludzi przebywających w obiekcie, ich liczby i sprawności oraz cech samego budynku. Przepis rozróżnia geometrię wyjść i dróg, ich wydzielenie oraz ochronę przed zadymieniem i odpowiednie oświetlenie. Jeżeli dla budynku wymagany jest dźwiękowy system ostrzegawczy, przewidziano również możliwość przekazywania ostrzeżeń i komunikatów. Szczegóły zależą od przepisów techniczno-budowlanych. Nie można zatem wnioskować o zgodności całego obiektu wyłącznie na podstawie obecności oznaczenia, a wymaganie odnoszące się do określonej kategorii budynku nie jest automatycznie wymaganiem dla wszystkich gabinetów. KG PSP w publicznym objaśnieniu [8] wskazuje, że odpowiednie warunki zależą od funkcji obiektu oraz użytkowników.
+
+### Stacja E1. Czytelny model potrzeb
+
+Na papierze porównujemy fikcyjne opisy dwóch gabinetów o tej samej powierzchni. W pierwszym brak informacji o potrzebach osób przychodzących na świadczenia, w drugim odnotowano możliwość trudności z samodzielnym przemieszczaniem się. Oba opisy pozostają niepełne. Zadaniem jest zapisanie pytania do osoby odpowiadającej za bezpieczeństwo: czy dokumentacja uwzględnia rzeczywiste funkcje i użytkowników? Nie ustalamy kwalifikacji strefy ani parametrów budowlanych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PP19 | Porównano dwa obiekty wyłącznie według powierzchni. | Rozpoznać brak danych o funkcji, osobach i organizacji. |
+| PP20 | W planie podano liczbę wyjść, pominięto dostępność całej drogi. | Oddzielić zakresy danych; przekazać pytanie właściwemu specjaliście. |
+| PP21 | Obecność oprawy oświetleniowej uznano za potwierdzenie całego wymaganego systemu. | Rozróżnić wyposażenie, wymaganie i potwierdzony stan. |
+| PP22 | Opis dotyczy systemu głosowego w innym budynku. | Nie przenosić automatycznie wymagań i wyników kontroli. |
+| PP23 | Model uwzględnia wyłącznie osoby poruszające się samodzielnie. | Wskazać lukę dotyczącą rzeczywistych potrzeb użytkowników. |
+| PP24 | Fikcyjna karta opisuje bezpośrednie zagrożenie ludzi. | W sytuacji faktycznej natychmiast ostrzec zagrożonych i wezwać 112. |
+
+### Stacja E2. Kompletność opisów
+
+W 20 syntetycznych kartach 15 wskazuje funkcję obiektu, 13 potrzeby użytkowników, 10 oba. Co najmniej jedno: 18/20 = 90%; oba: 50%; żadnego: 2/20. Ocena (2 punkty za kartę i 4 za rachunek wraz z ograniczeniami) dotyczy wyłącznie rozumienia dokumentów. Nie wykonujemy oględzin, pomiarów, prób alarmów ani przenoszenia uczestników i nie ustalamy rzeczywistej zgodności budynku. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o ochronie przeciwpożarowej, Dz.U. 2025 poz. 188, art. 3–4](https://eli.gov.pl/eli/DU/2025/188/ogl/pol), z późn. zm., w tym Dz.U. 2026 poz. 815.
@@ -108,6 +129,9 @@ W 18 hipotetycznych kartach 13 wskazuje rodzaj obowiązku, 12 datę potwierdzone
 5. KG PSP. [Pożary](https://www.gov.pl/web/kgpsp/pozary), PL, oraz [Bezpieczna ewakuacja](https://www.gov.pl/web/kgpsp/bezpieczna-ewakuacja), PL; materiały i filmy wyłącznie jako odsyłacze.
 
 6. [ELI, Dz.U. 2023 poz. 822, §17 ust. 1–4](https://eli.gov.pl/api/acts/DU/2023/822/text.html), PL, tekst jednolity z późniejszymi zmianami; [KG PSP, praktyczne sprawdzenie organizacji oraz warunków ewakuacji](https://www.gov.pl/web/kgpsp/praktyczne-sprawdzenie-organizacji-oraz-warunkow-ewakuacji), PL; odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+7. [ELI, Dz.U. 2023 poz. 822, §15 ust. 1–2](https://eli.gov.pl/api/acts/DU/2023/822/text.html), PL, tekst jednolity z późniejszymi zmianami.
+8. KG PSP. [Czy alejki w sklepach mogą być zastawione paletami lub towarem?](https://www.gov.pl/web/kgpsp/czy-alejki-w-sklepach-moga-byc-zastawione-paletami-lub-towarem), PL, objaśnienie ogólnej zasady z §15, nie ocena gabinetu. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026. Cel 2500–3500 słów, niezależna weryfikacja prawna i przeciwpożarowa oraz pilotaż Moodle otwarte.
 
