@@ -64,6 +64,27 @@ Polski informator Ministerstwa Zdrowia „Za Życiem” [4] jest źródłem info
 
 **Zadanie:** ułóż trzyzdaniową odpowiedź zawierającą przyjęcie potrzeby, faktycznie znane źródło i jedno ograniczenie. Nie umawiamy rzeczywistych wizyt ani nie zbieramy danych. Oceniamy dostępność i prawdziwość informacji, nie wybory osobiste. Dotychczasowy H5P pozostaje powiązany.
 
+## 6. Pracownia D. Ochrona intymności w kontakcie z pomocą zdrowotną
+
+W praktyce troska o życie obejmuje warunki, w których osoba korzysta z pomocy. W odrębnym od nauczania katolickiego porządku prawnym art. 20 i 21 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta odnoszą się do poszanowania intymności i godności podczas świadczeń zdrowotnych oraz możliwości obecności osoby bliskiej na życzenie pacjenta. Ograniczenia tego ostatniego uprawnienia określa art. 21 ust. 2 [5]. Rzecznik Praw Pacjenta w objaśnieniach z 2026 r. [6,7] zwraca uwagę na rzeczywiste warunki prywatności, możliwość rozmowy bez osób postronnych i bezpieczeństwo pacjentek. Obowiązki wynikające z wykonywania zawodu medycznego nie stają się obowiązkami lub uprawnieniami wolontariusza na mocy jego dobrej intencji. Katecheta nie decyduje, kto może uczestniczyć w świadczeniu, i nie żąda dostępu do dokumentacji.
+
+### Stacja D1. Rozpoznanie rodzaju pomocy
+
+W fikcyjnym scenariuszu osoba szuka informacji o konsultacji medycznej i chce mieć przy sobie wybraną osobę wspierającą. W innym fragmencie prosi o możliwość rozmowy na osobności. Uczestnik zapisuje oba życzenia odrębnie, z uwzględnieniem okoliczności i możliwości ich zmiany. Formułuje pytanie do odpowiedzialnego zespołu, bez powoływania się na rzekome uprawnienie do obecności przy badaniu. Nie zbiera historii zdrowotnej, nie zastępuje konsultacji, nie wymusza pojednania ani decyzji religijnych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| Ż13 | Wolontariusz oczekuje obecności podczas świadczenia bez zapytania osoby. | Rozróżnić ofertę wsparcia od życzenia pacjentki i właściwych zasad placówki. |
+| Ż14 | Osoba chce porozmawiać z lekarzem bez towarzyszących. | Uszanować potrzebę prywatności; nie interpretować jej jako odrzucenia pomocy. |
+| Ż15 | Fikcyjna karta opisuje ograniczenie obecności osoby bliskiej bez informacji o podstawie. | Zachować niejasność, wskazać możliwość wyjaśnienia u kompetentnego podmiotu. |
+| Ż16 | Podczas zajęć ktoś chce zebrać historie zdrowotne uczestników w imię ochrony życia. | Zastąpić zadanie fikcyjną kartą; nie ujawniać prywatnych danych. |
+| Ż17 | Pytanie o normę moralną potraktowano jako uprawnienie do orzekania o potrzebach medycznych. | Rozdzielić porządek nauczania, prawo i profesjonalną opiekę. |
+| Ż18 | Fikcyjna sytuacja dotyczy nagłego zagrożenia życia. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999, nie oczekiwać na rozmowę duszpasterską. |
+
+### Stacja D2. Sprawdzalny zapis pomocy
+
+W 16 modelowych kartach 12 wskazuje preferowany sposób kontaktu, 10 właściwy podmiot, a osiem oba. Oba: 50%; co najmniej jedno: 14/16; żadnego: 2/16. Wskaźnik dotyczy kompletności kart, nie godności osób, prawnej poprawności świadczeń ani ich skuteczności. Uczestnik proponuje jedno przejrzyste zdanie wsparcia oraz wskazuje granicę odpowiedzialności. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Katechizm Kościoła Katolickiego, 2270–2275](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.html), EN.
@@ -71,5 +92,9 @@ Polski informator Ministerstwa Zdrowia „Za Życiem” [4] jest źródłem info
 3. Jan Paweł II. [Evangelium vitae, 58–59 i 99](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html), 1995, PL.
 
 4. Ministerstwo Zdrowia. [Informator „Za Życiem”](https://www.gov.pl/web/zdrowie/informator-za-zyciem-), PL, odczyt 28.12.2026. Jan Paweł II, [Evangelium vitae, 87–88](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html), PL; odsyłacze bez reprodukcji dokumentów.
+
+5. [ELI, ustawa o prawach pacjenta i RPP, Dz.U. 2024 poz. 581, art. 20–21](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, tekst jednolity z uwzględnieniem konieczności sprawdzenia późniejszych zmian.
+6. RPP. [Prawo pacjenta do godności i intymności](https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi), PL, 2026.
+7. RPP. [Pacjentki mają prawo do poszanowania intymności i godności](https://www.gov.pl/web/rpp/pacjentki-maja-prawo-do-poszanowania-intymnosci-i-godnosci), PL, 2026. Odczyt wszystkich 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów. Recenzja i Moodle otwarte.
