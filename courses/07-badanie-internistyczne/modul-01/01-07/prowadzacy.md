@@ -9,3 +9,5 @@ Stacja F–G: po dwa punkty za HB13–18 i cztery za obliczenia oraz ograniczeni
 Stacja H–I: po dwa punkty za HB19–24 i cztery za obliczenia oraz ograniczenia; zachować rozróżnienie potencjalnego zdarzenia i szkody, nie zastępować właściwej pomocy dokumentowaniem.
 
 Stacja J–K: po dwa punkty za HB25–30, cztery za obliczenia (w tym łączny mianownik) i określenie ograniczenia. Nie utożsamiać zgodności procesu z częstością zakażeń.
+
+Stacja L–M: po dwa punkty za HB31–36, cztery za obliczenia oraz granice porównania metod. Nie utożsamiać wyglądu, wyniku ATP ani odczytu znacznika z dowodem jałowości.

@@ -89,3 +89,20 @@ Prowadzący przekazuje arkusz zawierający dwa fikcyjne zestawy obserwacji. W ze
 ## Stacja K. Korekta raportu
 
 Uczestnik przygotowuje neutralną notatkę: „W dwóch fikcyjnych zestawach zarejestrowano 20 określonych okazji i 14 działań. Trzy sytuacje w zestawie A nie miały pełnych danych. Wynik dotyczy obserwowanej zgodności w modelu”. Następnie usuwa zdanie sugerujące, że 70% oznacza odsetek osób wolnych od zakażenia. Nie wykonujemy monitoringu rzeczywistych osób.
+
+## Stacja L. Dwie różne miary jakości
+
+Na papierowych kartach przedstawiono dwa fikcyjne wyniki: 15/20 ocen wizualnych zgodnych z modelowym kryterium oraz 12/20 wyników odrębnej metody. Nie podano, czy dotyczyły tych samych powierzchni, dni i warunków. Wyniki 75% i 60% opisują dwa zestawy danych, nie dowodzą, że jedna metoda jest o 15 punktów procentowych dokładniejsza. Aby ocenić porównywalność, potrzebujemy definicji, mianowników i metryk. Nie wykonujemy badań środowiskowych, nie używamy markerów ani urządzeń.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| HB31 | Powierzchnia wygląda na czystą; wpisano „brak drobnoustrojów”. | Odróżnić wygląd od wyniku mikrobiologicznego. |
+| HB32 | Usunięcie modelowego znacznika uznano za pomiar liczby patogenów. | Wskazać zakres metody i ograniczenie. |
+| HB33 | Wynik ATP opisano jako uniwersalny dowód jałowości. | Nie utożsamiać miar; brak podstaw do takiego wniosku. |
+| HB34 | Porównano dwie metody bez informacji o powierzchniach i czasie. | Zaznaczyć brak porównywalności. |
+| HB35 | W audycie nie odnotowano metody ani definicji wyniku. | Uzupełnić metrykę przed interpretacją. |
+| HB36 | Wniosek o poprawie systemu uznano za potwierdzenie wykonania działań. | Rozdzielić propozycję, realizację i weryfikację. |
+
+## Stacja M. Zamknięcie pętli audytu
+
+Opracuj fikcyjną kartę z polami: metoda, zakres, wynik, ograniczenie, uzgodniona odpowiedzialność, plan ponownej oceny i status. W 20 kartach 16 ma metodę, 15 zakres, 13 oba pola. Oba: 65%; co najmniej jedno: 90%; dwie bez żadnego. Jest to wyłącznie rachunek kompletności. Nie określamy realnego ryzyka, nie zatwierdzamy wyposażenia do użycia.

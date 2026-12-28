@@ -70,6 +70,10 @@ W dokumentacji edukacyjnej warto rozpoznać, czy zapis dotyczy standardowych wym
 
 [WHO, Hand Hygiene Technical Reference Manual, część III.5–7][11] rozróżnia wskazania do higieny rąk od obserwowanych okazji, które stanowią jednostki w mianowniku wskaźnika zgodności. W jednej okazji może wystąpić więcej niż jedno wskazanie; nie należy wtedy automatycznie zwiększać liczby okazji. Zdarzenie wykonania, któremu nie można przypisać rozpoznanej okazji, nie jest dodatkowym sukcesem w tym wskaźniku. Braku obserwacji nie wolno zamieniać w pewność wykonania ani niewykonania. [CDC, Hand Hygiene 102][12] porównuje pomiary oparte na obserwacji, ilości zużywanych produktów oraz deklaracjach. Metody mierzą odmienne zjawiska, a obecność obserwatora może zmieniać zachowanie. Wskaźnik zgodności nie jest bezpośrednim pomiarem liczby zakażeń ani skuteczności biologicznej. W kursie analizujemy wyłącznie liczby na kartach, nie obserwujemy personelu i nie wykonujemy czynności.
 
+## 8. Audyt środowiska: różne sposoby oceny czyszczenia
+
+[CDC, Environmental Cleaning Procedures, §4.8][13] rozróżnia metody oceny przestrzegania procedur od metod oceny poziomu czystości. Obserwacja wizualna opisuje widoczne cechy, a znaczniki fluorescencyjne wykorzystuje się do oceny wykonania czyszczenia. Żaden z tych sposobów nie jest bezpośrednim oznaczeniem liczby drobnoustrojów. Pomiar ATP może dostarczyć informacji o obecności materiału organicznego, ale ma ograniczenia i nie stanowi uniwersalnej miary bezpieczeństwa określonej powierzchni. [CDC, Cleaning Programs, §2.5][14] wskazuje na znaczenie ujednoliconego monitorowania oraz informacji zwrotnej. Dokumenty dotyczą określonego programu kontroli zakażeń; nie ustalamy progów, metod pobierania próbek ani parametrów czyszczenia dla rzeczywistych placówek. W kursie porównujemy wyłącznie fikcyjne metryki.
+
 ## Źródła
 
 1. CDC. [Standard Precautions for All Patient Care][1], EN.
@@ -102,5 +106,10 @@ W dokumentacji edukacyjnej warto rozpoznać, czy zapis dotyczy standardowych wym
 12. CDC. [Hand Hygiene 102, s. 9][12], EN.
 [11]: https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/hand-hygiene/monitoring/9789241598606_eng.pdf#page=21
 [12]: https://www.cdc.gov/infection-control/media/pdfs/Strive-HH102-508.pdf#page=9
+
+13. CDC. [Environmental Cleaning Procedures, §4.8][13], EN.
+14. CDC. [Cleaning Programs, §2.5][14], EN.
+[13]: https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html
+[14]: https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/programs.html
 
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.

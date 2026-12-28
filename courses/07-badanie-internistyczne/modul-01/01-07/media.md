@@ -11,3 +11,5 @@
 [WHO – Patient Safety Incident Reporting and Learning Systems](https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=37) i [CDC – Management of Potentially Infectious Exposures and Illnesses](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-infrastructure-routine-practices/exposure-managment.html), EN, odsyłacze bez reprodukcji, odczyt 28.12.2026.
 
 [WHO – Hand Hygiene Technical Reference Manual, III.5–7](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/hand-hygiene/monitoring/9789241598606_eng.pdf#page=21), EN, oraz [CDC Hand Hygiene 102](https://www.cdc.gov/infection-control/media/pdfs/Strive-HH102-508.pdf#page=9), EN: porównanie jednostek obserwacji i metod pomiaru, odsyłacze bez reprodukcji. Odczyt 28.12.2026.
+
+[CDC – Environmental Cleaning Procedures, §4.8](https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html) i [Cleaning Programs, §2.5](https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/programs.html), EN: ograniczenia metod audytu, odsyłacze bez reprodukcji. Odczyt 28.12.2026.
