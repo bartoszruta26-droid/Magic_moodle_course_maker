@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="t d">
+<title id="t">Tłumaczenie zwrotne nie gwarantuje zachowania kontekstu</title>
+<desc id="d">Dwa źródła, stojak i stoisko, prowadzą do tego samego fikcyjnego terminu Stand. Oba powroty dają stojak. Tylko porównanie kontekstu pozwala rozpoznać utraconą różnicę.</desc>
+<rect width="1000" height="580" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#173047" font-size="21">
+<text x="35" y="46" font-weight="bold" font-size="28">S – T – R – C: nie myl powrotu z adekwatnością</text>
+<rect x="35" y="72" width="930" height="90" rx="12" fill="#dbeafe"/>
+<text x="55" y="107" font-weight="bold">S. Dwa teksty i konteksty</text>
+<text x="55" y="141">A1: stojak (plakat)              A2: stoisko (miejsce wystawy)</text>
+<rect x="35" y="180" width="930" height="90" rx="12" fill="#fef3c7"/>
+<text x="55" y="215" font-weight="bold">T. Jeden wspólny szkic</text>
+<text x="55" y="245">A1 → Stand               A2 → Stand</text>
+<rect x="35" y="288" width="930" height="90" rx="12" fill="#dcfce7"/>
+<text x="55" y="323" font-weight="bold">R. Fikcyjna tablica powrotna</text>
+<text x="55" y="353">Stojak ← Stand          Stojak ← Stand</text>
+<rect x="35" y="396" width="930" height="120" rx="12" fill="#ede9fe"/>
+<text x="55" y="431" font-weight="bold">C. Zachowaj kontekst i status</text>
+<text x="55" y="466">A1: Poster stand; A2: Exhibition stand — propozycje przekładu.</text>
+<text x="55" y="496" font-size="18">Zgodność w papierowym porównaniu ≠ zatwierdzenie dokumentu.</text>
+<text x="35" y="552" font-size="17">Wyłącznie autorska fikcyjna tablica — nie wynik działania narzędzia.</text>
+</g>
+</svg>
