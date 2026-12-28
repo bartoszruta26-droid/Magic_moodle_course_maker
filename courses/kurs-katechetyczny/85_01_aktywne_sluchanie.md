@@ -143,6 +143,29 @@ Przeformułuj trzy fikcyjne streszczenia, które zawierają dopowiedzenia motyw�
 
 [6]: https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html
 
+## Warsztat 9. Słuchanie jako towarzyszenie, nie przejmowanie decyzji
+
+[Christus vivit, nr 291–296][7] omawia uważność na osobę, rozeznawanie duchowe i pytanie o kierunek życia. W katolickiej perspektywie towarzyszenie nie jest zawłaszczeniem decyzji drugiej osoby. Franciszek odwołuje się do spotkania uczniów z Jezusem w Emaus, podkreślając również znaczenie pozostawienia przestrzeni wolności. W dydaktyce rozróżniamy takie nauczanie teologiczne od kompetencji w zakresie poradnictwa, zdrowia i ochrony dzieci. Nie próbujemy ustalać, jakie konkretne natchnienie otrzymała osoba, ani określać jej życia duchowego na podstawie zachowania. Nie przypisujemy prowadzącemu zdolności rozstrzygania za rozmówcę jego powołania.
+
+### Stacja A. Pytanie otwarte i wierność odpowiedzi
+
+W fikcyjnej karcie młoda osoba nie wie, czy chce dołączyć do grupy czy podjąć inne zadanie. Uczestnik ma przygotować trzy krótkie zdania: potwierdzenie, że usłyszał pytanie; zaproszenie do doprecyzowania, jeśli osoba tego chce; zapewnienie, że może potrzebować czasu. Wzorcowy komunikat: „Słyszę, że rozważasz więcej niż jedną możliwość. Jeśli chcesz, możemy porozmawiać o tym, czego w każdej z nich szukasz. Nie musisz rozstrzygać tego dzisiaj”. Nie narzucamy terminu ani określonej interpretacji. Jeżeli sprawa dotyczy bezpieczeństwa, właściwe działania ochronne mają pierwszeństwo przed warsztatem.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| Y1 | Rozmówca mówi o niepewności, prowadzący zapisuje pewną deklarację. | Zachować faktyczny status wypowiedzi. |
+| Y2 | Dorosły chce rozstrzygnąć powołanie na podstawie pojedynczego zdania. | Nie przypisywać sobie władzy nad osobistą decyzją; respektować wolność. |
+| Y3 | Uczestnik chce zakończyć rozmowę i wrócić później. | Uszanować granicę, nie wymuszać dalszej wypowiedzi. |
+| Y4 | Pytanie o złożoną potrzebę psychologiczną nazwano wyłącznie problemem duchowym. | Zachować potrzebę właściwej pomocy; nie zastępować specjalistycznej oceny. |
+| Y5 | Osoba zgadza się z parafrazą, lecz odrzuca propozycję dorosłego. | Rozdzielić zrozumienie, ocenę i osobistą decyzję. |
+| Y6 | W scenariuszu ktoś chce wymusić spotkanie ze sprawcą krzywdy w imię pojednania. | Nie organizować konfrontacji; chronić osobę, stosować właściwe procedury. |
+
+### Stacja B. Granica towarzyszenia
+
+Kursant zaznacza w modelowym komunikacie miejsce, w którym prowadzący mógłby nieświadomie narzucić własne cele. Następnie proponuje neutralną wersję pytania oraz sposób zakończenia rozmowy szanujący odmowę. Po dwa punkty za kartę i cztery za poprawne rozróżnienie troski, odpowiedzialności i decyzji. Nie wykorzystujemy rzeczywistych relacji młodzieży, nie odgrywamy sakramentów ani kierownictwa duchowego. H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
+
+[7]: https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20190325_christus-vivit.html
+
 ## Ocena
 
 Za każdą kartę A–F przyznaj dwa punkty: jeden za poprawne rozróżnienie wypowiedzi i interpretacji, drugi za odpowiedź respektującą wolność i bezpieczeństwo. Maksymalnie 12 punktów. Błąd dotyczący bezpieczeństwa wymaga omówienia niezależnie od sumy. Ocena ta służy wyłącznie ćwiczeniu, nie ustala progu zaliczenia kursu.
@@ -162,5 +185,7 @@ Za każdą kartę A–F przyznaj dwa punkty: jeden za poprawne rozróżnienie wy
 5. Franciszek. [Fratelli tutti, nr 200, 203–205](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=54), PL; odczyt 27.12.2026.
 
 6. Katechizm Kościoła Katolickiego. [Offenses Against Truth][6], nr 2477–2479, 2487, EN; odczyt 27.12.2026.
+
+7. Franciszek. [Christus vivit][7], nr 291–296, 25.03.2019, PL; odczyt 28.12.2026.
 
 Dokumenty źródłowe są publicznie dostępne, przywołane własnymi słowami; nie potwierdzono licencji pozwalającej na redystrybucję całości. Nie skopiowano nagrań. Infografika i animacja w pakiecie H5P stanowią autorskie materiały dydaktyczne. 
