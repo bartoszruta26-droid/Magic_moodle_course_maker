@@ -72,6 +72,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 3.2.2. Praca i kosmetyki
 - 3.2.3. Podróże i kontakty
 
+[Teoria](modul-03/03-02/rozdzial.md)
+
 ### 3.3. Kontekst
 
 - 3.3.1. Choroby przewlekłe
