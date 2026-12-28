@@ -74,6 +74,34 @@ Pierwszy wskaźnik dotyczy organizacji opieki, drugi opisu trudności przez osob
 
 Ocena warsztatu (20 pkt): zrozumienie metod 4, analiza przypadków 6, rozmowa 4, obliczenia i ograniczenia 4, karta przekazania 2. Pominięcie zagrożenia życia, diagnozowanie bez uprawnień, modyfikacja leczenia albo przymuszanie osoby do ćwiczeń wymaga korekty niezależnie od liczby punktów.
 
+## 8. Dwie stacje: od informacji do wspólnej decyzji
+
+W rozmowie o wsparciu psychologicznym warto rozdzielić cztery zagadnienia: osobiste cele, możliwości przedstawione przez specjalistę, pytania o dowody i dostępność oraz uzgodniony termin ponownego kontaktu. NICE NG197 (1.2.9–1.2.14) zaleca uwzględnianie wartości osoby oraz wspólne ustalenie momentu przeglądu decyzji [6]. Nie oznacza to, że każdą metodę można prowadzić poza kwalifikacją kliniczną. NG69 zwraca uwagę na dostosowanie informacji do wieku oraz na trudność rozmowy i poczucie winy bliskich [5].
+
+### Stacja D — zapis preferencji bez wartościowania
+
+Wybierz kartę. Wypełnij cztery rubryki: czego potrzebuje osoba; jaka informacja nie jest jeszcze potwierdzona; kto może udzielić fachowej odpowiedzi; kiedy należy zweryfikować ustalenie. Oceniana jest poprawność komunikacji, nie wybór konkretnej psychoterapii.
+
+| Karta | Materiał fikcyjny | Rozwiązanie modelowe |
+|---|---|---|
+| D1 | Osoba chce zachować możliwość pracy zmianowej i otrzymała dwa różne terminy konsultacji. | Zapisać priorytet organizacyjny; ustalić dostępność z poradnią, nie przesądzać o wskazaniach do metody. |
+| D2 | W opisie CBT występuje niejasny skrót, a osoba nie chce podpisywać zgody bez wyjaśnienia. | Przekazać pytanie właściwemu specjaliście, zapewniając czas na zrozumienie. Nie interpretować wahania jako odmowy współpracy. |
+| D3 | Bliski jest przekonany, że spowodował chorobę i chce uczestniczyć we wszystkich spotkaniach. | Nie utrwalać poczucia winy; zakres uczestnictwa ustalać z osobą i zespołem, z uwzględnieniem prywatności oraz zasad dotyczących małoletnich. |
+
+### Stacja E — sprawdzenie jakości uzgodnienia
+
+| Karta | Materiał fikcyjny | Rozwiązanie modelowe |
+|---|---|---|
+| E1 | W broszurze napisano „najskuteczniejsza metoda”, ale nie podano populacji ani źródła porównania. | Zaznaczyć niezweryfikowane twierdzenie; poprosić specjalistę o źródło, zakres i ograniczenia dowodu. |
+| E2 | Dokument zawiera „omówiono możliwości”, lecz nie określa dalszego kontaktu. | Rozróżnić fakt rozmowy od potwierdzonego planu; ustalić adresata i termin przeglądu. |
+| E3 | Z 24 fikcyjnych uzgodnień 18 ma podaną datę przeglądu; 4 nie mają daty, 2 mają status nieznany. | 18/24 = 75% udokumentowanych dat; brak danych nie jest dowodem odmowy. Wskaźnik nie mierzy skuteczności terapii. |
+
+**Kryteria stacji (8 punktów):** po dwa punkty za rozpoznanie preferencji, precyzyjne oznaczenie niepewności, właściwego adresata i możliwość ponownego omówienia. Jeśli uczestnik obiecuje efekt zdrowotny lub wymusza decyzję, poprawia odpowiedź niezależnie od punktacji.
+
+### Interaktywna infografika
+
+[H5P: cztery pola wspólnej decyzji](h5p/10_06_cztery_pola_wspolnej_decyzji.h5p). Cztery klikane pola, porównanie czterech ekranów, krótka animacja uwagi oraz trzy decyzje z informacją zwrotną. Alternatywa tekstowa: cele → dostępne informacje → pytania do specjalisty → ponowny kontakt. Pakiet przygotowany do sprawdzenia w środowisku testowym Moodle; nie zastępuje konsultacji.
+
 ## Bibliografia
 
 1. American Diabetes Association Professional Practice Committee. Facilitating positive health behaviors and well-being to improve health outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [ADA](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
@@ -82,4 +110,6 @@ Ocena warsztatu (20 pkt): zrozumienie metod 4, analiza przypadków 6, rozmowa 4,
 4. World Health Organization. Doing what matters in times of stress: an illustrated guide. Geneva: WHO; 2020. [WHO](https://www.who.int/publications/i/item/9789240003927/).
 5. National Institute for Health and Care Excellence. Eating disorders: recognition and treatment. NG69. [NICE](https://www.nice.org.uk/guidance/ng69/chapter/recommendations).
 
-Źródła sprawdzono 24.12.2026; recenzja kliniczna i próba importu Moodle pozostają otwarte.
+6. National Institute for Health and Care Excellence. Shared decision making. NG197. 2021, zalecenia 1.2.9–1.2.14. [NICE](https://www.nice.org.uk/guidance/ng197/chapter/recommendations) (EN, odsyłacz do źródła, sprawdzono 28.12.2026).
+
+Źródła pierwotnego szkicu sprawdzono 24.12.2026; nowe źródło i NG69 sprawdzono 28.12.2026; recenzja kliniczna i próba importu Moodle pozostają otwarte.

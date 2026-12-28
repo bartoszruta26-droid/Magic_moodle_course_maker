@@ -1446,6 +1446,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Wskazania do konsultacji specjalistycznej
 
 ### 10.6. Psychoterapia i interwencje psychologiczne
+[Materiał 10.6](10_6_psychoterapia_i_interwencje_psychologiczne.md) · [H5P: cztery pola wspólnej decyzji](h5p/10_06_cztery_pola_wspolnej_decyzji.h5p)
 - Terapia poznawczo-behawioralna
 - Interwencje motywujące
 - Terapia akceptacji i zaangażowania
