@@ -130,6 +130,28 @@ Przyjęcie innej formy wypowiedzi nie oznacza obniżenia poziomu wymagań meryto
 
 W arkuszu zapisz formę, wybór osoby, alternatywę i sposób sprawdzenia. Ocena po jednym punkcie za każde pole, łącznie 24 punkty dla sześciu kart. Przykład: 20/24 to 83⅓% kompletności projektu, nie miara zdolności uczestników. Pracujemy na fikcyjnych materiałach, bez symulowania niepełnosprawności i pozyskiwania danych o zdrowiu. Alternatywa tekstowa dla istniejącego H5P pozostaje dostępna w rozdziale; jego rzeczywiste testy dostępności nadal są potrzebne.
 
+## 9. Pracownia G. Życzliwa interpretacja bez lekceważenia faktów
+
+Katechizm 2477–2478 [7] przestrzega przed przypisywaniem bliźniemu moralnej winy bez dostatecznych podstaw. Zachęca do życzliwej interpretacji wypowiedzi i czynów, o ile jest to możliwe. W praktyce komunikowania potrzeb oznacza to odróżnienie dosłownej wypowiedzi, własnego rozumienia, potwierdzonych okoliczności i pytania wymagającego wyjaśnienia. Życzliwość nie oznacza zaprzeczania przemocy, ignorowania krzywdy ani nakazu rozmowy z osobą stwarzającą niebezpieczeństwo. Wolno chronić siebie i innych, szukać właściwej pomocy i odstąpić od kontaktu. Nie rozstrzygamy moralnej winy rzeczywistych osób.
+
+### Stacja G1. Korekta pochopnych wniosków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KP31 | Osoba zmieniła termin spotkania, a notatka nazywa to lekceważeniem. | Oddziel fakt zmiany od niepotwierdzonego przypisania zamiaru. |
+| KP32 | Odpowiedź była krótka, z czego grupa wyprowadziła brak życzliwości. | Zaznacz różnicę między treścią komunikatu a oceną intencji. |
+| KP33 | Fikcyjna prośba ma dwie możliwe interpretacje. | Jeśli kontakt jest bezpieczny, wyjaśnij znaczenie, zamiast narzucać interpretację. |
+
+### Stacja G2. Prawda i granice
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KP34 | Osoba proponuje zmianę zdania po otrzymaniu nowej informacji. | Przyjmij korektę jako możliwość uczciwego poszukiwania prawdy. |
+| KP35 | W modelu przypisano obowiązek przebaczenia natychmiast po przeprosinach. | Nie oceniaj wolności odpowiedzi; oddziel deklarację od przywrócenia relacji. |
+| KP36 | Życzliwą interpretację użyto jako argument przeciw szukaniu pomocy w sytuacji zagrożenia. | Bezpieczeństwo ma pierwszeństwo, nie wymuszaj mediacji ani milczenia. |
+
+Oceniane są cztery pola: fakt, hipoteza, możliwe pytanie, granica bezpieczeństwa. Uczestnik poprawia dwa fikcyjne zdania bez ujawniania prywatnych historii. Sprawdza też, czy proponowana odpowiedź zostawia realną możliwość odmowy. Nie symulujemy krzywdy ani nie wydajemy orzeczeń moralnych. Istniejące H5P pozostaje powiązane.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–141](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
@@ -143,4 +165,6 @@ W arkuszu zapisz formę, wybór osoby, alternatywę i sposób sprawdzenia. Ocena
 
 6. ONZ. Konwencja o prawach osób z niepełnosprawnościami, [art. 2 – definicje](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-2-definitions.html) i [art. 21 – swoboda wypowiedzi i dostęp do informacji](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-21-freedom-of-expression-and-opinion-and-access-to-information.html), EN. Oficjalne teksty do lektury, odczyt 28.12.2026; bez reprodukcji dokumentów i bez indywidualnej interpretacji prawnej.
 
-Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja otwarta.
+7. KKK 2477–2478. [Offenses Against Truth, EN](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), [Ósme przykazanie, ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a8_sp.html), oficjalne wersje Stolicy Apostolskiej. Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+Odczyt 28–29.12.2026, odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja otwarta.
