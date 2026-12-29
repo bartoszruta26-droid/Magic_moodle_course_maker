@@ -8,3 +8,5 @@
 Odczyt 28.12.2026. Bez zdjęć osób, materiałów chronionych i procedur na ludziach.
 
 - [Taylor i wsp., 1998](https://pubmed.ncbi.nlm.nih.gov/9699157/), EN, stacje D1–D2: zakres mierzonej cechy, warunki uwagi i niepewność porównania. Odczyt 29.12.2026; odsyłacz bez reprodukcji procedury lub ilustracji.
+
+- [Witvrouw i wsp. 2000](https://pubmed.ncbi.nlm.nih.gov/11032226/) oraz [Witvrouw i wsp. 2004](https://pubmed.ncbi.nlm.nih.gov/15262632/), EN, odczyt 29.12.2026. Stacje E1–E2: czas obserwacji, możliwe pokrywanie się prób i wielokrotne porównania. Odsyłacze bez reprodukcji procedur i skal.

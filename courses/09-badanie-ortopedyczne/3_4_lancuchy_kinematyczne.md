@@ -88,6 +88,25 @@ W pracowni zwracamy uwagę na wpływ metryki zadania: to, czy obie sytuacje mia�
 
 Dla symbolicznych danych A = 2, −2, 1, −1 średnia algebraiczna wynosi zero, średnia wartości bezwzględnych 1,5. Dla B = 1, 1, 1, 1 odpowiednio 1 i 1. Nie są to kąty rzeczywistych stawów ani wyniki badania [4]. Ćwiczenie pokazuje, że sposób podsumowania odchyleń zmienia znaczenie wyniku, a przeciwne odchylenia mogą znieść się w średniej. Oceniane są obliczenia oraz nazwanie jednostki, warunku i zakresu; żadnych testów na osobach. H5P pozostaje powiązany.
 
+## 3.4.5. Pracownia E. Czas obserwacji i powiązane publikacje
+
+Witvrouw i wsp. przedstawili w 2000 r. wyniki badania 60 osób z bólem rzepkowo-udowym, losowo przydzielonych do dwóch programów, z ocenami po zakończeniu programu i po trzech miesiącach [5]. W 2004 r. opublikowano wyniki dotyczące pięcioletniej obserwacji programu o odpowiadającej charakterystyce i tej samej początkowej liczebności [6]. W dłuższej obserwacji większość ocenianych parametrów nie wykazała istotnych różnic między grupami, a w trzech z 18 skal opisano różnice na korzyść jednej grupy. Nie utożsamiamy wyniku większości parametrów z formalnym dowodem równoważności. Dwie publikacje mogą opisywać nakładające się grupy i różne momenty pomiaru: przed metaanalizą trzeba sprawdzić pełny przepływ uczestników, identyfikację badania i zakres utraty obserwacji.
+
+### Stacja E1. Sześć kart lektury
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| LK13 | Dwa artykuły po 60 uczestników zsumowano do 120 niezależnych osób. | Najpierw ustalić, czy to odrębne próby lub dalsza obserwacja tej samej grupy. |
+| LK14 | Wynik po trzech miesiącach porównano z pięcioletnim bez datowania. | W dokumentacji jawnie rozdzielić okresy i punkty końcowe. |
+| LK15 | Liczebność randomizowaną przyjęto jako liczbę osób ocenionych po latach. | Sprawdzić dostępność wyników i odpływ uczestników. |
+| LK16 | Trzy wyniki istotne z 18 uznano za bezwarunkową przewagę programu. | Uwzględnić liczbę porównań, punkt główny i niepewność. |
+| LK17 | Brak istotnej różnicy nazwano formalnym badaniem równoważności. | Rozróżnić projekt, margines równoważności i wnioski. |
+| LK18 | Wynik jednej populacji przeniesiono na każdy rodzaj dolegliwości kolana. | Ograniczyć wniosek do badanej populacji i zbadanych miar. |
+
+### Stacja E2. Rachunek zakresu
+
+Trzy spośród osiemnastu miar to 16,7% miar, a nie odsetek osób, które odniosły korzyść. W modelowej tabeli wpisujemy identyfikator publikacji, projekt, liczebność na starcie, późniejszy mianownik i czas. Brak danych pozostawiamy jawny. Ocenie podlega interpretacja dokumentów, bez odtwarzania programów i bez badań obciążeniowych na osobach. Istniejące H5P pozostaje powiązane.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, Classification of Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints), EN.
@@ -95,5 +114,8 @@ Dla symbolicznych danych A = 2, −2, 1, −1 średnia algebraiczna wynosi zero,
 3. [Biomechanics of the knee during closed kinetic chain and open kinetic chain exercises](https://pubmed.ncbi.nlm.nih.gov/9565938/). Med Sci Sports Exerc. 1998. doi:10.1097/00005768-199804000-00014. EN, abstrakt badania pierwotnego; odsyłacz bez reprodukcji protokołu.
 
 4. Taylor RA, Marshall PH, Dunlap RD, Gable CD, Sizer PS. Knee position error detection in closed and open kinetic chain tasks during concurrent cognitive distraction. J Orthop Sports Phys Ther. 1998;28(2):81–87. doi:10.2519/jospt.1998.28.2.81. [PMID 9699157](https://pubmed.ncbi.nlm.nih.gov/9699157/), EN, abstrakt, odczyt 29.12.2026; bez reprodukcji procedury i narzędzi.
+
+5. Witvrouw E, Lysens R, Bellemans J, Peers K, Vanderstraeten G. Open versus closed kinetic chain exercises for patellofemoral pain. Am J Sports Med. 2000;28(5):687–694. [PMID 11032226](https://pubmed.ncbi.nlm.nih.gov/11032226/), DOI 10.1177/03635465000280051201.
+6. Witvrouw E, Danneels L, Van Tiggelen D, Willems TM, Cambier D. Open versus closed kinetic chain exercises in patellofemoral pain: a 5-year prospective randomized study. Am J Sports Med. 2004;32(5):1122–1130. [PMID 15262632](https://pubmed.ncbi.nlm.nih.gov/15262632/), DOI 10.1177/0363546503262187. EN, odsyłacze do abstraktów, odczyt 29.12.2026; bez reprodukcji procedur.
 
 Odczyt 29.12.2026. Recenzja kliniczna i dydaktyczna oraz test Moodle otwarte.
