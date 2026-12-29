@@ -38,10 +38,31 @@ W 20 syntetycznych kartach 15 wskazuje cel rozmowy, 12 uprawnionego odbiorcę, d
 
 [H5P: cztery pola poufności](07_01_08_cztery_pola_poufnosci.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela CF1–CF6. Renderowanie, dostępność i Moodle do sprawdzenia.
 
+
+## 5. Stacja C. Minimalizacja danych w rozmowie dwujęzycznej
+
+Art. 5 ust. 1 lit. b–c RODO [3] wymaga związku między konkretnym celem przetwarzania a zakresem informacji potrzebnych do osiągnięcia tego celu. Art. 32 odnosi się do doboru adekwatnych środków ochrony z uwzględnieniem ryzyka i charakteru przetwarzania. Sam język rozmowy nie zmienia podstawy prawnej ani uprawnień odbiorcy. Bezpieczna forma komunikacji nie jest automatycznym potwierdzeniem uprawnienia do ujawnienia danych, podobnie jak ogólna zgoda na rozmowę nie oznacza zgody na każdy sposób utrwalania i transferu. Tłumaczenie musi uwzględniać rozróżnienie między informacją potwierdzoną a wymagającą weryfikacji. W ćwiczeniu nie wprowadzamy danych do żadnego systemu lub translatora.
+
+| Karta | Modelowy materiał | Neutralny przykład EN / PL |
+|---|---|---|
+| CF7 | Prośba o nadmiarowe dane do ustalenia terminu. | We only need the details necessary for this purpose. / Potrzebujemy tylko informacji niezbędnych do tego celu. |
+| CF8 | Nie ustalono tożsamości odbiorcy. | The recipient's authority has not been verified. / Uprawnienie odbiorcy nie zostało potwierdzone. |
+| CF9 | Odbiorca prosi o wysłanie treści prywatnym kanałem. | We need to check the approved communication channel. / Musimy sprawdzić zatwierdzony kanał komunikacji. |
+| CF10 | Rozmówca zmienił cel prośby. | Let us clarify the new purpose first. / Najpierw doprecyzujmy nowy cel. |
+| CF11 | Fikcyjna notatka zawiera błąd tłumaczenia. | The translation needs verification before use. / Tłumaczenie wymaga sprawdzenia przed użyciem. |
+| CF12 | Uczestnik nie zna właściwej procedury. | I will refer this to the responsible person. / Przekażę sprawę osobie odpowiedzialnej. |
+
+### Stacja C2. Kompletność i poprawność językowa
+
+W 16 modelowych kartach 12 wskazuje cel, 11 bezpieczny kanał, dziewięć oba. Oba: 56,25%; tylko cel: 3; tylko kanał: 2; brak obu: 2. Rozróżnij status udokumentowany i zweryfikowany; kompletna karta nadal może zawierać błąd. Oceniający sprawdza poprawność języka, zakres informacji oraz jawne wskazanie niewiadomej. Nie ocenia zgodności konkretnego świadczeniodawcy z RODO. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji), PL.
 2. EUR-Lex. [RODO, art. 5, 9 i 32](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL), PL, 2016. Odczyt obu 29.12.2026, autorskie dialogi; recenzja prawna otwarta.
+
+3. EUR-Lex. [RODO w wersji równoległej EN/PL](https://eur-lex.europa.eu/legal-content/EN-PL/TXT/?uri=CELEX%3A32016R0679), art. 5 i 32, odczyt 29.12.2026. Dialogi autorskie; niezależna weryfikacja prawna otwarta.
 
 Zastąpiono ogólny szablon zabiegowy materiałem adekwatnym do tytułu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
