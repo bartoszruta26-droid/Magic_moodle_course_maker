@@ -101,6 +101,21 @@ EuReCa-THREE [7] to wieloośrodkowe badanie obserwacyjne z danymi z 28 państw, 
 
 Oblicz 32 033/45 251 ≈ 70,8%; to udział w opisanej grupie, nie wskaźnik skuteczności resuscytacji. Zapisz definicję, okres, mianownik i ograniczenie; nie rekonstruuj liczby zgonów z zaokrąglonych odsetków. H5P pozostaje powiązany. Pracownia wykorzystuje tylko zagregowane dane i fikcyjne opisy, bez wykonywania procedur na osobach.
 
+## 6.3. Pracownia F. Zasięg rejestru i porównanie okresów
+
+EuReCa TWO [8] obejmował dane z okresu październik–grudzień 2017 r. w 28 państwach o pokryciu populacyjnym wynoszącym 178 879 118 mieszkańców. Potwierdzono 37 054 pozaszpitalne zatrzymania krążenia, a w 25 171 przypadkach rozpoczęto resuscytację. W publikacji rozróżniono spontaniczny powrót krążenia, przeżycie do przyjęcia do szpitala oraz przeżycie do wypisu. EuReCa THREE [7] obejmował inny okres i zasięg rejestracji, mimo takiej samej liczby państw uczestniczących. Porównanie całkowitej liczby obserwowanych zdarzeń nie stanowi dowodu, że częstość OHCA w Europie wzrosła lub zmalała; potrzebne są porównywalne definicje, pokrycie populacji, okres i kompletność. Różnice wyników obserwacyjnych nie wykazują skuteczności konkretnej procedury ratunkowej.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| RK13 | Okres rejestru 2017 nazwano całym rokiem. | Zachować trzy miesiące obserwacji. |
+| RK14 | 178 879 118 mieszkańców nazwano liczbą zarejestrowanych zatrzymań krążenia. | Rozdziel populację objętą rejestracją i zdarzenia. |
+| RK15 | Tę samą liczbę państw uznano za identyczne pokrycie populacyjne. | Sprawdzić faktyczny zasięg. |
+| RK16 | 25 171 przypadków przedstawiono jako przeżycie do wypisu. | To grupa z rozpoczętą resuscytacją. |
+| RK17 | Surową różnicę liczby zdarzeń nazwano przyczynowym efektem zmiany procedury. | Rozpoznać ograniczenia porównania rejestrów. |
+| RK18 | Statystykę wykorzystano do zaniechania pomocy w nagłym zagrożeniu. | Dane grupowe nie uzasadniają odmowy pilnej pomocy 112/999. |
+
+25 171/37 054 ≈ 67,9% w TWO; 32 033/45 251 ≈ 70,8% w THREE. Podaj oba źródła i zaznacz odmienny zakres, nie interpretuj różnicy jako skuteczności leczenia. W fikcyjnym modelu pracowni zapisz definicje punktów końcowych i otwarte pytania do autora rejestru. H5P pozostaje powiązany; bez wykonywania procedur na osobach.
+
 ## 7. Ocena i źródła
 
 Po 0–2 pkt za rozpoznanie zagrożenia, szybkie wezwanie, organizację BLS/AED, analizę danych i granice ALS. Próg 8/10; opóźnienie pomocy lub nieuprawnione czynności wymagają powtórzenia. Ocena praktyczna na fantomie pod nadzorem instruktora pozostaje odrębnym zadaniem.
@@ -114,5 +129,7 @@ Po 0–2 pkt za rozpoznanie zagrożenia, szybkie wezwanie, organizację BLS/AED,
 6. Bray JE, Grasner JT, Nolan JP, et al. Cardiac Arrest and Cardiopulmonary Resuscitation Outcome Reports: 2024 Update of the Utstein Out-of-Hospital Cardiac Arrest Registry Template. Circulation. 2024;150(9):e203–e223. [PMID 39045706](https://pubmed.ncbi.nlm.nih.gov/39045706/), doi:10.1161/CIR.0000000000001243. EN, odczyt 29.12.2026, odsyłacz do stanowiska ILCOR.
 
 7. Gräsner JT, Wnent J, Lefering R, et al. European registry of cardiac arrest study THREE (EuReCa-THREE) – EMS response time influence on outcome in Europe. Resuscitation. 2025;110704. [DOI](https://doi.org/10.1016/j.resuscitation.2025.110704), [publikacja](https://www.sciencedirect.com/science/article/pii/S0300957225002163). EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, liczby z abstraktu.
+
+8. Gräsner JT, Wnent J, Herlitz J, et al. Survival after out-of-hospital cardiac arrest in Europe – Results of the EuReCa TWO study. Resuscitation. 2020;148:218–226. doi:10.1016/j.resuscitation.2019.12.042. [PMID 32027980](https://pubmed.ncbi.nlm.nih.gov/32027980/). EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego.
 
 Materiał do recenzji klinicznej, weryfikacji lokalnych procedur, zajęć nadzorowanych i próby importu Moodle.
