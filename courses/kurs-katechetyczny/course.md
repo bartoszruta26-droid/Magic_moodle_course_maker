@@ -3766,7 +3766,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 61.10. Namaszczenie a nadzieja uzdrowienia
 - Plik: `61_10_namaszczenie_a_nadzieja_uzdrowienia.md`
-- Status: do opracowania
+- Status: wersja robocza, 480 słów, sześć kart i animowany H5P; do dalszej rozbudowy, porównania z oryginałem i recenzji. [Materiał](61_10_namaszczenie_a_nadzieja_uzdrowienia.md) · [H5P](h5p/61_10_cztery_pola_nadziei_uzdrowienia.h5p)
 
 #### 61.11. Brak gwarancji fizycznego wyleczenia
 - Plik: `61_11_brak_gwarancji_fizycznego_wyleczenia.md`
