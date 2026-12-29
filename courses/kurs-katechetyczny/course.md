@@ -5915,7 +5915,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 102.2. Tradycja bizantyjska
 - Plik: [102_02_tradycja_bizantyjska.md](102_02_tradycja_bizantyjska.md)
-- Status: materiał praktyczny w rozbudowie (657 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny w rozbudowie (1667 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
 - [H5P do pilotażu](h5p/102_02_cztery_pola_tradycji_bizantyjskiej.h5p)
 
 #### 102.3. Tradycje aleksandryjska i antiocheńska

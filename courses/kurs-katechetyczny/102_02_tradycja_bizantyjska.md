@@ -104,6 +104,21 @@ Opracuj dwie krótkie notatki o KKK i CCEO: cel, właściwe pojęcie, adresat or
 
 Przygotuj dla fikcyjnej grupy dwa neutralne streszczenia: pierwsze o zasadzie teologicznej, drugie o konkretnej potrzebie organizacyjnej. Wskaż, co wynika z nr 2, co z nr 3 i co z nr 4. Nie utożsamiaj własnej propozycji organizacyjnej z decyzją kanoniczną. W przypadku braku informacji zapisz pytanie zamiast zgadywać. Nie pytamy uczestników o własną przynależność i nie podejmujemy czynności liturgicznych. H5P pozostaje powiązany.
 
+## 9. Pracownia G. Inkulturacja i wzajemne poznawanie
+
+W *Orientale lumen* nr 7–8 [8] Jan Paweł II ukazuje znaczenie świadectwa Cyryla i Metodego: głoszenie Ewangelii z szacunkiem dla języka i kultury ludzi oraz otwartość na powszechność Kościoła. W tym ujęciu Tradycja nie polega na mechanicznym powtarzaniu wszystkich historycznych form; zachowuje żywą pamięć o Chrystusie. Nr 24–26 kładą nacisk na zdobywanie wiedzy o chrześcijańskim Wschodzie, spotkania, wymianę doświadczeń i współpracę, w tym w środowiskach diaspory. Są to zachęty duszpasterskie i ekumeniczne, nie samodzielny akt zmieniający przynależność kanoniczną. Poznawanie dziedzictwa bizantyjskiego nie powinno oznaczać przypisywania wspólnotom identycznego języka, historii czy sytuacji prawnej.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| TB25 | Przekład tekstu utożsamiono z zerwaniem ciągłości tradycji. | Rozróżnij treść, język i właściwą normę. |
+| TB26 | Wzajemne poznawanie uznano za obowiązek zmiany obrządku. | Zachowaj odrębne pojęcia formacji i statusu kanonicznego. |
+| TB27 | Znajomość jednej tradycji przypisano wszystkim wspólnotom. | Sprawdź rzeczywiste źródło i zakres. |
+| TB28 | Pomoc charytatywną uzależniono od deklaracji religijnej. | Odrzuć przymus i zachowaj godność osoby. |
+| TB29 | Opis lokalnego spotkania potraktowano jako powszechnie obowiązującą normę. | Oddziel relację o wydarzeniu od aktu prawnego. |
+| TB30 | W ramach spotkania edukacyjnego proponuje się symulację sakramentu. | Wybierz lekturę, porównanie dokumentów i rozmowę. |
+
+Przygotuj trzy kartoteki źródłowe dla nr 7, 8 i 24 dokumentu. Każda zawiera temat, rodzaj wypowiedzi, adresata oraz granicę wniosku. Zestaw znaczenie języka z pojęciem ciągłości i wzajemnej wiedzy; nie przypisuj konkretnej osobie przynależności na podstawie jej języka. Na modelowych 15 kartach 11 wskazuje źródło i 10 jego gatunek, osiem oba; kompletność obu pól to 8/15. Nie jest to miara wiary. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja 16.12.2026 PL](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), [EN](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html), pięć tradycji, równa godność Kościołów.
@@ -115,5 +130,7 @@ Przygotuj dla fikcyjnej grupy dwa neutralne streszczenia: pierwsze o zasadzie te
 6. Jan Paweł II. [CCEO 39–41, LA](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). Odczyt 29.12.2026, odsyłacze do tekstów urzędowych bez przedruku.
 
 7. KKK 1200–1209. [Liturgical Diversity and the Unity of the Mystery, EN](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2.html) · [ES](https://www.vatican.va/archive/catechism_sp/p2s1c2a2_sp.html) · [LA](https://press.vatican.va/archive/catechism_lt/p2s1c2a2_lt.htm), odczyt 29.12.2026.
+
+8. Jan Paweł II. *Orientale lumen*, nr 7–8, 24–26. [EN](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html) · [LA](https://www.vatican.va/content/john-paul-ii/la/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html) · [ES](https://www.vatican.va/content/john-paul-ii/es/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html), odczyt 29.12.2026.
 
 Odczyt 29.12.2026; publiczne odsyłacze, nie stwierdzono licencji pozwalającej na przedruk. Recenzja i pilotaż Moodle otwarte.
