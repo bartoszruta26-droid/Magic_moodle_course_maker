@@ -87,6 +87,23 @@ Daghir i wsp. [5] porównali opisy kaletki podbarkowo-podnaramiennej u 22 osób 
 
 0,39 − 0,35 = 0,04 mm różnicy średnich w tej konkretnej analizie. W fikcyjnym modelu pomiar A1 ma wartość 10, A2 wartość 12, B1 wartość 20, B2 wartość 22 w umownych jednostkach. Zmiany obu serii wynoszą 2, lecz wartości bezwzględne różnią się. Uczestnik sporządza metrykę obu parametrów, bez przypisywania im znaczenia medycznego. H5P pozostaje powiązany.
 
+## 9. Stacja G. Zgodność kategorii i wartości predykcyjne
+
+Sana i wsp. [6] przedstawili przekrojowe porównanie obrazowania u 134 osób z podejrzeniem zapalenia kaletki podbarkowej, w wieku 20–60 lat. W projekcie przyjęto MRI jako metodę odniesienia, a uczestników dobierano kolejno, bez losowania z populacji ogólnej. Podano dla USG dodatnią wartość predykcyjną 91% i ujemną 60,7%, przy współczynniku kappa Cohena 0,54. Są to właściwości obserwowane w danym projekcie. Wartości predykcyjne zależą między innymi od częstości analizowanej cechy w badanej grupie. Kappa jest miarą zgodności kategorii uwzględniającą oczekiwaną zgodność przypadkową, nie odsetkiem identycznych pomiarów. Nie uogólniamy wyników na inne okolice anatomiczne ani nie ustalamy wyboru obrazowania lub indywidualnego rozpoznania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| KB19 | Kappa 0,54 nazwano 54% prawidłowych rozpoznań. | Rozdziel miarę zgodności i trafność. |
+| KB20 | MRI nazwano nieomylną metodą we wszystkich sytuacjach. | To odniesienie przyjęte w określonym badaniu. |
+| KB21 | PPV z wybranej próby zastosowano do całej populacji. | Zachowaj kontekst doboru i częstości kategorii. |
+| KB22 | Ujemną wartość predykcyjną utożsamiono z czułością. | Rozróżnij mianowniki. |
+| KB23 | Wynik dotyczący barku przypisano kaletkom kolana. | Ogranicz interpretację do okolicy i metody. |
+| KB24 | Pojedynczy wynik uznano za podstawę planu leczenia. | Nie zastępuje właściwej oceny. |
+
+### Stacja H. Fikcyjna tabela porównań
+
+W abstrakcyjnym modelu 20 kart metoda A ma 12 oznaczeń dodatnich, metoda B dziesięć. Osiem ma oba. Dla tej tabeli A względem B: 8/12 ≈ 66,7% dodatnich oznaczeń A pokrywa się z B, zaś 8/10 = 80% dodatnich oznaczeń B pokrywa się z A. To różne mianowniki i syntetyczne dane, nie wskaźniki medyczne. Opracuj metrykę jednostki, źródła i ograniczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NHS. [Bursitis](https://www.nhs.uk/conditions/bursitis/), EN.
@@ -96,3 +113,5 @@ Daghir i wsp. [5] porównali opisy kaletki podbarkowo-podnaramiennej u 22 osób 
 4. Blankstein A, Ganel A, Givon U, Mirovski Y, Chechick A. Ultrasonographic findings in patients with olecranon bursitis. Ultraschall Med. 2006;27(6):568–571. [PMID 16596513](https://pubmed.ncbi.nlm.nih.gov/16596513/), abstrakt EN, odczyt 29.12.2026; link bez reprodukcji rycin.
 
 5. Daghir AA, Sookur PA, Shah S, Watson M. Dynamic ultrasound of the subacromial-subdeltoid bursa in patients with shoulder impingement: a comparison with normal volunteers. Skeletal Radiol. 2012;41(9):1047–1053. [PMID 21997670](https://pubmed.ncbi.nlm.nih.gov/21997670/), doi:10.1007/s00256-011-1295-z, EN, abstrakt odczytano 29.12.2026.
+
+6. Sana M, Arif J, Umair M, et al. Diagnostic accuracy of ultrasonography in the detection of subacromial bursitis using magnetic resonance imaging as the gold standard. Cureus. 2026. [PMID 42614970](https://pubmed.ncbi.nlm.nih.gov/42614970/), doi:10.7759/cureus.112955, EN, abstrakt odczytano 29.12.2026.
