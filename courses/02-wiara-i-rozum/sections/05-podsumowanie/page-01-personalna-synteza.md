@@ -246,6 +246,10 @@ Modelowy plan spotkania opisano w relacji świadka A, a jego przebieg udokumento
 
 **Wynik pracy:** dwa akapity (150–250 słów): porównaj modelowe racje i przedstaw warunek rewizji własnego wniosku. Wskaż nr 31–33 encykliki oraz odrębne uzasadnienie filozoficzne. Nie oceniamy wiary uczestników, nie żądamy osobistych świadectw i nie przedstawiamy indywidualnych twierdzeń o natchnieniu jako zweryfikowanych faktów. Kryterium jest przejrzystość argumentu. Dotychczasowy H5P pozostaje powiązany; nie zmieniono wymagań projektu końcowego.
 
+## 16. Samokontrola syntezy z informacją zwrotną
+
+Przejdź sześć pytań w [przeglądzie H5P](h5p/przeglad_syntezy.h5p), a po udzieleniu każdej odpowiedzi przeczytaj indywidualne uzasadnienie. Zapisz przy jednej trafnej i jednej nietrafnej decyzji: rodzaj twierdzenia, przesłankę, ograniczenie i możliwą korektę. W szczególności sprawdź różnicę między brakiem sprzeczności a dowodem prawdziwości oraz między dziełem sztuki jako świadectwem recepcji a dokumentem potwierdzającym fakt. Alternatywa tekstowa: pracownie A–K, bez konieczności odtwarzania animacji. W świetle omawianych wcześniej źródeł [3,9] nie utożsamiamy odmienności metod z dowodem konfliktu, a rodzaju literackiego z dowolnością interpretacji. Rozwinięto 18 informacji zwrotnych, zachowując sześć pytań, klucze i zasoby wizualne. Ocena kursu nie została zmieniona; import i renderowanie pozostają otwarte.
+
 ## Bibliografia
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 158–159. https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
