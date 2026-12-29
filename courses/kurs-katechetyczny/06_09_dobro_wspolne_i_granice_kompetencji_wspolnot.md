@@ -170,6 +170,23 @@ KKK 1907–1909 [1] przedstawia trzy powiązane elementy dobra wspólnego: posza
 
 W 20 propozycjach fikcyjnej społeczności 14 opisuje obciążenie bieżące, 12 przyszłe, dziewięć oba. Oba: 45%; tylko bieżące: 5; tylko przyszłe: 3; brak obu: 3. To kompletność planów, nie pomiar moralności ludzi. Przygotuj krótkie porównanie dwóch alternatyw, uwzględnij perspektywę osoby słabszej, termin przeglądu i granicę odpowiedzialności. Nie uruchamiamy realnych zbiórek, nie gromadzimy danych. H5P pozostaje powiązany.
 
+
+## 13. Pracownia J. Dobro wspólne na poziomie lokalnym, państwowym i powszechnym
+
+KKK 1910–1912 [12] rozróżnia dobro poszczególnych wspólnot, odpowiedzialność społeczności politycznej oraz ogólnoludzką solidarność. Współzależność osób i narodów zobowiązuje do uwzględniania potrzeb przekraczających granice najbliższego otoczenia. W świetle tych punktów instytucje i rozwiązania organizacyjne mają służyć rozwojowi człowieka, a nie odwracać relację celów i środków. Nie wynika z nich jednolity model zarządzania wszystkimi wspólnotami ani upoważnienie do zastępowania właściwych organów publicznych przez grupy religijne. W fikcyjnym projekcie pomocy rodzinom można więc rozpatrzyć działania sąsiedzkie, współdziałanie z kompetentnymi instytucjami i szerszą solidarność bez utraty szacunku dla wolności i podmiotowości człowieka. Uczestnik rozróżnia moralną ocenę celu od prawnego zakresu kompetencji i konkretnych środków.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DW31 | Pomoc osobie spoza wspólnoty uznano za sprzeczną z własnym dobrem. | Uwzględnij powszechność godności i szerszą solidarność. |
+| DW32 | Każde zadanie publiczne przypisano grupie religijnej. | Odróżnij role i możliwości współpracy. |
+| DW33 | Sprawność procedury oceniono wyżej niż potrzeby osób korzystających. | Sprawdź, czy procedura służy człowiekowi. |
+| DW34 | Pomoc uzależniono od deklaracji religijnej. | Zachowaj dobrowolność i szacunek; nie instrumentalizuj potrzeb. |
+| DW35 | Obietnicę współpracy przedstawiono jako potwierdzoną decyzję instytucji. | Rozdziel zamiar i wykonanie. |
+| DW36 | Jedną lokalną decyzję uznano za prawo powszechne. | Sprawdź zakres podmiotu i normy. |
+
+**Stacja J2. Plan na papierze.** W fikcyjnej społeczności 25 propozycji obejmuje 16 opisów potrzeb osób i 15 opisów podmiotu odpowiedzialnego, 10 obu. Oba: 40%; tylko potrzeby: 6; tylko odpowiedzialność: 5; brak obu: 4. To kontrola kompletności projektu, nie pomiar dobra moralnego. Wybierz dwie propozycje, określ do kogo należą poszczególne decyzje, kto może pomóc, a jakie elementy wymagają weryfikacji. W uzasadnieniu wskaż odrębnie zasadę KKK, własną interpretację i ograniczenie praktyczne. Nie prowadzimy realnej zbiórki ani kontaktów z instytucjami. H5P pozostaje powiązany.
+
+
 ## Bibliografia
 
 1. Kościół katolicki. KKK 1906–1912. [Dobro wspólne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
@@ -188,5 +205,7 @@ W 20 propozycjach fikcyjnej społeczności 14 opisuje obciążenie bieżące, 12
 10. KKK 1902–1904. [Authority, EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/i-authority.index.html), [wydanie IT](https://www.vatican.va/archive/catechism_it/p3s1c2a2_it.htm). Odczyt 29.12.2026; odsyłacze do oficjalnych wersji, bez reprodukcji dokumentów.
 
 11. Franciszek. *Laudato si'*, nr 156–159, 24.05.2015. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html) · [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html) · [LA](https://www.vatican.va/content/francesco/la/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html). Odczyt 29.12.2026.
+
+12. KKK 1910–1912. [EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html) · [ES](https://www.vatican.va/content/dam/wss/archive/catechism_sp/p3s1c2a2_sp.html) · [IT](https://press.vatican.va/archive/ccc_it/documents/2663cat473-668.PDF#page=50), odczyt 29.12.2026. Odsyłacze do oficjalnych wersji, bez kopiowania dokumentu.
 
 Źródła sprawdzono 24 i 29.12.2026. Recenzja teologiczna, prawna oraz test Moodle pozostają otwarte.
