@@ -84,6 +84,21 @@ W przekrojowym badaniu osób dorosłych w wieku 20–60 lat [4] włączono 64 uc
 
 Opracuj dwa równoległe zdania raportu (jedno na poziomie osoby, drugie na poziomie przyczepu) i zaproponuj pytanie do autora publikacji o definicję danej cechy. Na tablicy zaznacz osobno liczby z projektu DEUS oraz badania osób zdrowych. Nie łącz ich do jednej tabeli trafności; odmienne grupy i definicje wyniku nie pozwalają na taki rachunek. Bez dodatkowych danych nie można ocenić wartości predykcyjnej u konkretnej osoby.
 
+## 6.2.8. Warsztat E. Korelacja, demografia i cecha obrazowa
+
+Moshrif i wsp. [5] w przekrojowej próbie 147 zdrowych osób ocenili 1470 entez. U 113 osób wykryto co najmniej jedną cechę entezopatii. Średni wiek wynosił 43,68 lat, odchylenie standardowe 14,53. Autorzy podali dodatnie korelacje wieku z oceną cech strukturalnych i z oceną cech określanych jako zapalne. Współczynnik Spearmana dla wieku i oceny strukturalnej wyniósł 0,354; dla BMI i oceny strukturalnej 0,154 (p = 0,062). Nie jest to dowód, że określony wiek lub BMI powoduje daną zmianę, ani że słabsza zależność jest zerowa. Różne cechy ultrasonograficzne wymagają odrębnej interpretacji; nie zastępują rozpoznania klinicznego. Współczynnik korelacji nie określa indywidualnego prawdopodobieństwa.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| EN19 | 1470 entez uznano za 1470 niezależnych uczestników. | Zachować jednostkę obserwacji i liczbę osób. |
+| EN20 | Średni wiek 43,68 lat uznano za wiek wszystkich badanych. | Rozróżnij średnią i zróżnicowanie. |
+| EN21 | 0,354 przedstawiono jako wzrost ryzyka o 35,4 punktu procentowego. | To współczynnik korelacji rang. |
+| EN22 | p = 0,062 uznano za wykazanie braku związku. | Zachować niepewność, nie dowodzi równości ani zera. |
+| EN23 | Cechę obrazową utożsamiono z rozpoznaniem zapalenia u każdego uczestnika. | Odróżnij terminologię obrazu i rozpoznanie. |
+| EN24 | Zależność grupową zastosowano do oceny jednej osoby. | Wskaż ograniczenia badania przekrojowego. |
+
+Rachunek: 113/147 ≈ 76,9% osób z co najmniej jedną cechą; 34 bez takiej cechy według definicji badania. 1470/147 = 10 miejsc na uczestnika w tej strukturze próby. Nie wyprowadzamy odsetka miejsc zmienionych z liczby osób z co najmniej jedną zmianą. Zapisz metrykę źródła i ograniczenie. H5P pozostaje powiązany; nie wykonujemy USG, prób ani oceny uczestników.
+
 ## Źródła
 
 1. NICE. Spondyloarthritis in over 16s: diagnosis and management, NG65. [Rekomendacje 1.1.10–1.1.12](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations). EN, odczyt 29.12.2026.
@@ -92,5 +107,7 @@ Opracuj dwa równoległe zdania raportu (jedno na poziomie osoby, drugie na pozi
 3. Di Matteo A, Smerilli G, Di Donato S, et al. Power Doppler signal at the enthesis and bone erosions are the most discriminative OMERACT ultrasound lesions for SpA: results from the DEUS multicentre study. Ann Rheum Dis. 2024;83(7):847–857. [PMID 38443140](https://pubmed.ncbi.nlm.nih.gov/38443140/), [DOI](https://doi.org/10.1136/ard-2023-225443). EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego z projektu DEUS.
 
 4. Ultrasound pathology of the entheses in an age and gender stratified sample of healthy adult subjects: a prospective cross-sectional frequency study. Clin Exp Rheumatol. [PMID 30620269](https://pubmed.ncbi.nlm.nih.gov/30620269/). EN, odczyt 29.12.2026; badanie pierwotne, link do publikacji.
+
+5. Moshrif A, Abdel Noor R, Aly H, Mortada M, Hafez A. Aging and entheses: An ultrasonographic probing of degenerative enthesopathy in a cohort of 147 healthy subjects. Int J Rheum Dis. 2022;25(4):481–488. doi:10.1111/1756-185X.14301. [PMID 35124901](https://pubmed.ncbi.nlm.nih.gov/35124901/). EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego.
 
 Recenzja kliniczna, lokalne procedury i import Moodle otwarte.
