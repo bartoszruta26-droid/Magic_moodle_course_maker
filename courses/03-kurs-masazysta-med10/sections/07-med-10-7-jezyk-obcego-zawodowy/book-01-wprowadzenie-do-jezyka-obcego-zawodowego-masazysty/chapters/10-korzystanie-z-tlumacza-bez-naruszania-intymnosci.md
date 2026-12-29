@@ -1,55 +1,63 @@
 # 7.1.9. Korzystanie z tłumacza bez naruszania intymności
 
-*Rozdział szczegółowy (podrozdział) tematu 7.1 — Wprowadzenie do języka obcego zawodowego masażysty*
+> Materiał dydaktyczny do niezależnego przeglądu prawnego, językowego i zawodowego. Wszystkie dialogi są fikcyjne. Nie wykonujemy zabiegów, nie zbieramy danych pacjentów i nie ustalamy rozpoznań. Sam kurs nie nadaje kwalifikacji państwowej MED.10. Cel 2500–3500 słów.
 
-## Dlaczego to ważne
+## 1. Rola tłumacza i granice poufności
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Komunikacja z osobą, która nie zna języka używanego przez personel, wymaga upewnienia się, że rozumie informacje istotne dla kontaktu. Tłumacz pomaga przekazać treść między językami, ale nie przejmuje odpowiedzialności zawodowej za decyzje medyczne ani nie staje się automatycznie przedstawicielem osoby. Obecność kogoś bliskiego może pomagać, lecz nie wolno zakładać, że każdy pacjent chce ujawniać mu wszystkie prywatne informacje. Należy odróżniać rolę tłumacza, osoby bliskiej, przedstawiciela ustawowego i osoby upoważnionej do otrzymania informacji.
 
-## Istota zagadnienia — ujęcie systematyczne
+Rzecznik Praw Pacjenta w Nawigatorze [1] opisuje możliwość korzystania z pomocy tłumacza przez osobę obcojęzyczną; wskazuje też potrzebę odnotowania w dokumentacji zgody na jego obecność. To informacja dotycząca świadczeń zdrowotnych, nie uniwersalny obowiązek zapewnienia tłumacza każdemu podmiotowi. Art. 9 oraz 20–22 ustawy o prawach pacjenta [2] odnoszą się do odpowiedniej informacji i poszanowania intymności. Zakres stosowania przepisów do danej działalności wymaga niezależnego ustalenia. W ćwiczeniu nie tworzymy klauzul prawnych gotowych do wdrożenia.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+## 2. Cztery pola bezpiecznej komunikacji
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+| Pole | Modelowy zapis | Czego unikać |
+|---|---|---|
+| Rola | Interpreter / tłumacz | Nazywania tłumacza lekarzem lub pełnomocnikiem |
+| Preferencja | Preferred language / preferowany język | Zakładania znajomości języka po obywatelstwie |
+| Poufność | Private conversation / rozmowa na osobności | Udostępniania treści przypadkowym osobom |
+| Status | Meaning not confirmed / znaczenie niepotwierdzone | Zgadywania ważnego słowa |
 
-## Metodyka postępowania — krok po kroku
+~~~mermaid
+flowchart TD
+ A[Preferowany język i rola] --> B[Uzgodniona obecność i zakres]
+ B --> C[Ochrona prywatności]
+ C --> D[Weryfikacja zrozumienia]
+~~~
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+Opis alternatywny: rozpoznaj preferencję, rolę, zakres obecności i status zrozumienia. Nie jest to procedura zabiegowa.
 
-## Scenariusz sytuacyjny (studium przypadku)
+## 3. Stacja A. Dialogi PL/EN
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+| Karta | Modelowy komunikat EN | Wersja PL |
+|---|---|---|
+| TL1 | Which language would you prefer to use? | W jakim języku woli Pan/Pani rozmawiać? |
+| TL2 | Would you like an interpreter to assist with this conversation? | Czy chce Pan/Pani skorzystać z pomocy tłumacza w tej rozmowie? |
+| TL3 | We can discuss the available options privately. | Możemy omówić dostępne możliwości na osobności. |
+| TL4 | I have not understood this expression. Please clarify it. | Nie zrozumiałam tego wyrażenia. Proszę je wyjaśnić. |
+| TL5 | The interpreter translates; the clinical decision remains with the authorised professional. | Tłumacz przekłada wypowiedź; decyzja kliniczna należy do uprawnionego profesjonalisty. |
+| TL6 | Please tell us if you would prefer a different arrangement. | Proszę powiedzieć, jeśli woli Pan/Pani inne rozwiązanie. |
 
-## Najczęstsze błędy początkujących
+W parach uczestnicy czytają dwa fikcyjne komunikaty, a trzecia osoba sprawdza poprawność przekładu. Nie przekazujemy informacji dotyczących zdrowia uczestników. Nie używamy realnych danych w translatorach internetowych.
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+## 4. Stacja B. Zapis intymności i granic
 
-## Pytania utrwalające
+Osoba fikcyjna chce pomocy językowej w objaśnieniu ogólnego dokumentu, ale nie podczas prywatnego kontaktu. Zapisz te preferencje oddzielnie. Nie utożsamiaj zgody na tłumaczenie jednego dokumentu ze zgodą na przekazanie całej historii. RPP [3] podkreśla możliwość rozmowy na osobności i poszanowanie intymności także w organizacji świadczeń. Jeżeli nie można zapewnić wzajemnego zrozumienia, trzeba wyjaśnić niewiadome z właściwą osobą, zamiast udawać biegłość. Nie opóźnia się pilnej pomocy w bezpośrednim zagrożeniu zdrowia lub życia; należy wezwać 112/999.
 
-1. Omów mechanizmy leżące u podstaw: Korzystanie z tłumacza bez naruszania intymności. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+## 5. Stacja C. Ćwiczenie ilościowe
 
-## Słowniczek minimalny
+W 20 syntetycznych kartach 16 określa język, 13 rolę tłumacza, 11 oba. Oba: 55%; tylko język: pięć; tylko rola: dwie; żadne: dwie. Przygotuj krótkie dwujęzyczne metryki dwóch niepełnych kart. Wynik nie dowodzi skuteczności komunikacji, prawidłowości zgody ani spełnienia wymogów prawnych. Oceniający sprawdza rzetelność tłumaczenia, role, poufność i status; nie wymaga ujawnienia prywatnej historii.
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+## 6. Interakcja
 
----
+[H5P: cztery pola tłumacza](07_01_09_cztery_pola_tlumacza.h5p) — cztery klikalne pola, wybór etapów, animacja GIF i trzy zadania z indywidualnymi objaśnieniami. Alternatywa tekstowa: TL1–TL6 oraz stacje B–C. Pakiet content-only do pilotażu i testów dostępności.
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+## Źródła
+
+1. RPP. [Pacjent obcojęzyczny](https://nawigatorpacjenta.rpp.gov.pl/nawigator/system-ochrony-zdrowia-w-polsce/pacjent-obcojezyczny/), PL.
+2. ELI. [Ustawa o prawach pacjenta, tekst jednolity Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, art. 9, 20–22; przed zastosowaniem sprawdzić aktualne zmiany.
+3. RPP. [Prawo pacjenta do godności i intymności](https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi), PL.
+Odczyt 29.12.2026. Dialogi i grafika autorskie. Recenzja i Moodle otwarte.
+
+Zastąpiono ogólny szablon zabiegowy treścią adekwatną do tematu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
 <!-- subch-v2 -->
