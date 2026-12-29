@@ -92,6 +92,25 @@ Przejrzyj 12 wymyślonych kart informacyjnych: dziewięć podaje źródło, osie
 
 [H5P: cztery pola szacunku](h5p/66_01_cztery_pola_szacunku.h5p) — cztery hotspoty, wybierane etapy, animacja GIF 3,2 s i trzy decyzje z indywidualnym feedbackiem. Alternatywa tekstowa: tabela PP1–PP6. Pakiet content-only, autorski wspólny szablon graficzny, renderowanie i Moodle do sprawdzenia.
 
+## 7. Pracownia E. Wsparcie decyzji bez zastępowania osoby
+
+Moduł WHO QualityRights dotyczący wspieranego podejmowania decyzji [8] oraz materiały WHO oparte na tym podejściu [9] odróżniają pomoc w rozumieniu i komunikowaniu wyboru od przejmowania decyzji. Potrzeba wsparcia może dotyczyć określonej sytuacji lub formy przekazywania informacji. Nie przesądza automatycznie o zdolności rozumienia innych spraw. Uczestnik kursu nie orzeka o zdolności prawnej, nie podejmuje decyzji dotyczących leczenia i nie zastępuje kompetentnego profesjonalisty. Dokumenty WHO stanowią ramę edukacyjną i prawoczłowieczą, nie są wykładnią polskich przepisów.
+
+### Stacja E1. Wybór i dostępność w fikcyjnych materiałach
+
+| Karta | Modelowy zapis | Rozwiązanie |
+|---|---|---|
+| PP7 | Osoba prosi o prostszą ulotkę; zapisano „nie potrafi decydować”. | Odróżnić potrzebę formatu informacji od oceny zdolności. |
+| PP8 | Znajomy deklaruje preferencję w imieniu osoby bez jej upoważnienia. | Zachować źródło wypowiedzi; nie utożsamiać z wyborem zainteresowanego. |
+| PP9 | Kanał kontaktu jest dostępny tylko głosowo. | Przewidzieć równoważną możliwość tekstową, gdy jest dostępna. |
+| PP10 | W zapisie nie odróżniono zaproszenia od podjętej decyzji. | Oznaczyć propozycję jako otwartą. |
+| PP11 | Odmienny wybór uznano za dowód niezrozumienia informacji. | Nie wyprowadzać takiego wniosku z samej różnicy zdań. |
+| PP12 | Ulotka sugeruje, że udział w kursie zastępuje opiekę psychiatryczną. | Usunąć sugestię i wskazać rzeczywisty zakres pomocy. |
+
+### Stacja E2. Cztery pola ochrony podmiotowości
+
+W 15 wymyślonych kartach kontaktowych 11 zawiera alternatywny format, osiem informację o dobrowolności, sześć oba pola. Oba: 6/15 = 40%; tylko format: 5; tylko dobrowolność: 2; brak obu: 2. To audyt treści, nie ocena zdolności do podejmowania decyzji. Zapisz osobno informację dostarczoną, preferencję, zaakceptowaną formę wsparcia i niewiadomą. Nie zbieraj rzeczywistych danych ani nie prowadź rozmów diagnostycznych. W przypadku faktycznego bezpośredniego zagrożenia życia pomoc alarmowa 112/999 ma pierwszeństwo przed ćwiczeniem.
+
 ## Bibliografia
 
 1. WHO. Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders. Geneva: WHO; 2024. [WHO](https://www.who.int/publications/i/item/9789240077263).
@@ -102,5 +121,8 @@ Przejrzyj 12 wymyślonych kart informacyjnych: dziewięć podaje źródło, osie
 
 6. WHO Europe. [Mosaic toolkit to end stigma and discrimination in mental health](https://www.who.int/europe/publications/i/item/9789289061384), EN; materiał edukacyjny, dostęp 29.12.2026, odsyłacz bez reprodukcji dokumentu.
 7. WHO. [Guidance on community mental health services: Promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025707), 2021, EN, odczyt 29.12.2026; odsyłacz do oficjalnych wytycznych, bez reprodukcji dokumentu.
+
+8. WHO. [WHO QualityRights module on supported decision-making & advance planning](https://www.who.int/publications/i/item/9789241516761). 2019, EN.
+9. WHO. QualityRights training, humanitarian edition, [Facilitator's guide, handout M3.1](https://cdn.who.int/media/docs/default-source/mental-health/qualityrights/who-qualityrights-training--humanitarian-edition/facilitator-s-guide_training_10.12.25_finalv2.pdf?download=true#page=59), EN. Odczyt obu 29.12.2026; odsyłacze bez reprodukcji dokumentu.
 
 Źródła sprawdzone 24 i 29.12.2026. Materiał wymaga niezależnej recenzji.
