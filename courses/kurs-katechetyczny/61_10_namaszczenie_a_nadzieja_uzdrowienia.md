@@ -66,6 +66,23 @@ KKK 1499 [3] przedstawia namaszczenie jako posługę całego Kościoła wobec ch
 W 16 modelowych komunikatach 12 zawiera uznanie uczuć, 11 respektuje decyzję osoby, osiem oba. Oba: 50%; tylko uznanie: 4; tylko decyzja: 3; brak obu: 1. Mierzymy kompletność komunikatu, nie łaskę ani wartość wiary. Przygotuj dwie krótkie neutralne odpowiedzi i wskaż granicę roli uczestnika. H5P pozostaje powiązany.
 
 
+## 6. Pracownia D. Modlitwa o zdrowie i zakres posługi
+
+Instrukcja Kongregacji Nauki Wiary o modlitwach w intencji uzdrowienia z 2000 roku [5] rozróżnia aspekt doktrynalny oraz zasady dyscyplinarne katolickiego życia liturgicznego. W art. 1–2 wskazano możliwość modlitwy wiernych o uzdrowienie oraz różnicę między modlitwą liturgiczną, należącą do zatwierdzonych ksiąg, a modlitwą nieliturgiczną. Nie każda modlitwa o zdrowie jest sakramentem, a organizacja zgromadzenia nie daje organizatorowi możliwości rozstrzygania o łasce, zdrowiu czy uprawnieniach do sprawowania sakramentów. Dokument należy interpretować w jego zakresie i w kontekście właściwego prawa. Uczestnik kursu poznaje rozróżnienie źródłowe, nie ćwiczy obrzędów, nie testuje skuteczności modlitwy i nie przypisuje sobie posługi urzędowej.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź wzorcowa |
+|---|---|---|
+| NU13 | Każde spontaniczne spotkanie nazwano liturgicznym namaszczeniem. | Rozdziel rodzaj modlitwy i sakrament; skieruj pytanie do duszpasterza. |
+| NU14 | Organizator obiecuje identyczne uzdrowienie wszystkim obecnym. | Nie przedstawiaj nadziei jako gwarancji wyniku. |
+| NU15 | Osoba odmawia udziału w spotkaniu. | Szanuj odmowę; nie stawiaj wsparcia pod warunkiem uczestnictwa. |
+| NU16 | Relację o poprawie nazwano potwierdzeniem medycznym. | Oddziel świadectwo od oceny zdrowia. |
+| NU17 | Organizator zamierza opublikować historię zdrowotną uczestnika. | Nie ujawniaj prywatnych informacji bez odpowiedniego uprawnienia. |
+| NU18 | Rodzina pyta o pomoc w nagłym pogorszeniu. | W faktycznym zagrożeniu natychmiast wezwać pomoc; nie zastępować jej praktyką religijną. |
+
+### Stacja D2. Redakcja zaproszenia
+
+W 20 fikcyjnych zaproszeniach 14 wskazuje dobrowolność, 12 nie obiecuje wyniku zdrowotnego, dziewięć spełnia oba warunki. Oba: 45%; tylko dobrowolność: pięć; tylko brak obietnicy: trzy; żadne: trzy. Opracuj dwa zaproszenia, w których osoba zna cel i może odmówić bez utraty pomocy. Wskaż kompetentny kontakt do rozstrzygnięcia pytań liturgicznych. Nie oceniaj stanu duchowego uczestników. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1520–1523. [The Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN.
@@ -73,3 +90,5 @@ W 16 modelowych komunikatach 12 zawiera uznanie uczuć, 11 respektuje decyzję o
 
 3. KKK 1499. [Article 5: The Anointing of the Sick](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5.html).
 4. KKK 1500–1505. [Foundations in the Economy of Salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.index.html), EN, odczyt 29.12.2026. Odsyłacze bez odtwarzania obrzędów.
+
+5. Kongregacja Nauki Wiary. [Instruction on Prayers for Healing](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20001123_istruzione_en.html), 2000, wprowadzenie i art. 1–2, EN, odczyt 29.12.2026. Odsyłacz do dokumentu, bez reprodukcji obrzędów.
