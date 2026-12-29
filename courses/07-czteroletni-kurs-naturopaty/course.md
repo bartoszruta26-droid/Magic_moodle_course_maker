@@ -146,7 +146,7 @@
 - **Moduł 51:** Medycyna sercowo-naczyniowa
   - [51.1. Ciągłość opieki i praktyka wspierania pacjenta](51_1_medycyna_sercowo_naczyniowa.md) — szkic do recenzji; [H5P: cztery pola ciągłości opieki](h5p/51_01_cztery_pola_ciaglosci_opieki.h5p).
 - **Moduł 52:** Medycyna pulmonologiczna
-  - [52.1. Praktyczne wsparcie ciągłości opieki](52_1_medycyna_pulmonologiczna.md) — szkic do recenzji.
+  - [52.1. Praktyczne wsparcie ciągłości opieki](52_1_medycyna_pulmonologiczna.md) — szkic do recenzji; [H5P do pilotażu](h5p/52_01_cztery_pola_opieki_pulmonologicznej.h5p).
 - **Moduł 53:** Medycyna neurologiczna
   - [53.1. Medycyna neurologiczna – współpraca, bezpieczeństwo i funkcjonowanie pacjenta](53_1_medycyna_neurologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 54:** Medycyna endokrynologiczna i metaboliczna

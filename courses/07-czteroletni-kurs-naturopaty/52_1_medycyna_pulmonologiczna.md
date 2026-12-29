@@ -102,6 +102,29 @@ Karta symulacji obejmuje identyfikator, datę, rozpoznanie z dokumentacji, zgło
 
 Ocena (20 pkt): poprawne rozróżnienie źródła i wypowiedzi pacjenta (4), uporządkowanie planu bez zmiany terapii (4), rachunek i ocena warunków dzienniczka (4), właściwa reakcja na pogorszenie (4), respektowanie zgody i współpracy (4). Proponowany próg 16/20. Samodzielna zmiana leków, tlenoterapii lub opóźnienie pilnej pomocy stanowią błąd krytyczny i wymagają powtórzenia stacji.
 
+## 7. Pracownia D. Skierowanie, rozpoczęcie i ukończenie programu
+
+W prospektywnym badaniu w trzech szpitalach w Australii [5] zaproszono do udziału 682 osoby z POChP, zgodę wyraziło 468, a dane były dostępne dla 391. Wśród 156 osób uznanych przez autorów za odpowiednie do programu rehabilitacji pulmonologicznej 74 zostały skierowane (47%, 95% CI 40–55%). Wskaźnik opisuje skierowania w badanym podzbiorze, nie ukończenie programu i nie wynik leczenia. Analiza wskazuje na konieczność rozpoznawania barier dostępu; z relacji o zainteresowaniu nie wynika samoistnie brak lub obecność wskazań klinicznych.
+
+W odrębnym badaniu jakościowym [6] analizowano relacje osób, które nie rozpoczęły lub nie ukończyły programu. Wśród omawianych przyczyn były trudności z transportem oraz postrzegana wartość programu. Nie interpretuje się wypowiedzi jako miar częstości w całej populacji. W ćwiczeniu nie kwalifikujemy do rehabilitacji, nie zalecamy treningu i nie stosujemy urządzeń oddechowych.
+
+### Stacja D1. Sześć przypadków
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| MP1 | 74 skierowania uznano za 74 ukończone programy. | Zachować odrębne etapy. |
+| MP2 | Wskaźnik 47% opisano jako udział wszystkich 682 zaproszonych. | Mianownikiem jest 156 osób uznanych za odpowiednie do programu. |
+| MP3 | Brak dojazdu wpisano jako brak motywacji. | Rozpoznać zgłoszoną barierę bez wartościowania. |
+| MP4 | Relacje jakościowe nazwano odsetkiem problemów w całej populacji. | Ustalić metodę doboru i zakres wyników. |
+| MP5 | Potwierdzony termin uznano za potwierdzenie uczestnictwa. | Zachować status i źródło potwierdzenia. |
+| MP6 | Przełożono pilną pomoc przy ciężkim pogorszeniu na termin rehabilitacji. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+### Stacja D2. Przepływ w fikcyjnej kolejce
+
+W modelu 20 osób uzyskało skierowanie, 12 podjęło kontakt organizacyjny, osiem rozpoczęło i sześć ukończyło program. W tym modelu etapy są zagnieżdżone. Udział ukończenia wśród skierowanych: 6/20 = 30%; wśród rozpoczynających: 6/8 = 75%. To wskaźniki organizacyjne, nie miary poprawy zdrowia. Uczestnik zapisuje etap, źródło, mianownik i ograniczenie. Nie wykorzystujemy danych osób, nie organizujemy rzeczywistych wizyt ani nie zmieniamy leczenia.
+
+[H5P: cztery pola opieki pulmonologicznej](h5p/52_01_cztery_pola_opieki_pulmonologicznej.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Wspólny ponumerowany schemat graficzny, opisy dla tematu; alternatywa w kartach MP1–MP6. Pakiet content-only, renderowanie i import otwarte.
+
 ## Bibliografia
 
 1. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for prevention, diagnosis and management of COPD. 2027 report, v1.1. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
@@ -109,4 +132,7 @@ Ocena (20 pkt): poprawne rozróżnienie źródła i wypowiedzi pacjenta (4), upo
 3. American Thoracic Society. Pulmonary rehabilitation [Internet]. https://site.thoracic.org/advocacy-patients/patient-resources/pulmonary-rehabilitation
 4. Pacjent.gov.pl. POChP – zawalcz o swoje płuca! [Internet]. https://pacjent.gov.pl/pochp-zawalcz-o-swoje-pluca
 
-Dostęp do źródeł: 23.12.2026. Wymagana niezależna recenzja pulmonologiczna, rehabilitacyjna i dydaktyczna oraz próbny import Moodle. Rozdział jest pierwszą praktyczną częścią modułu 52, nie wyczerpuje całej medycyny pulmonologicznej.
+5. [An Evaluation of Factors That Influence Referral to Pulmonary Rehabilitation Programs Among People With COPD](https://pubmed.ncbi.nlm.nih.gov/35032478/), EN, abstrakt badania prospektywnego, odczyt 29.12.2026.
+6. [Lack of perceived benefit and inadequate transport influence uptake and completion of pulmonary rehabilitation in people with chronic obstructive pulmonary disease: a qualitative study](https://pubmed.ncbi.nlm.nih.gov/21843834/), EN, abstrakt badania pierwotnego; odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+Dostęp do źródeł: 23 i 29.12.2026. Wymagana niezależna recenzja pulmonologiczna, rehabilitacyjna i dydaktyczna oraz próbny import Moodle. Rozdział jest pierwszą praktyczną częścią modułu 52, nie wyczerpuje całej medycyny pulmonologicznej.
