@@ -157,6 +157,25 @@ Benedykt XVI w orędziu na XX Światowy Dzień Chorego [11] (2012) łączy refle
 
 Dla dwóch wymyślonych sytuacji przygotuj kartę: rzeczywista prośba w modelu, źródło teologiczne, odpowiedzialna rola i otwarta kwestia. Zaznacz, czy informacja oznacza życzenie, uzgodnienie czy tylko propozycję. Nie odgrywamy sakramentu, nie formułujemy indywidualnej kwalifikacji, nie zbieramy danych o zdrowiu i nie kontaktujemy się z rzeczywistymi osobami. H5P pozostaje powiązany.
 
+## 11. Pracownia H. Słowo Boże i rozumienie znaku
+
+Benedykt XVI w adhortacji Verbum Domini, nr 61 [12], przypomina o znaczeniu Pisma Świętego nie tylko w Eucharystii, ale również w sakramentach uzdrowienia, szczególnie pokuty i namaszczenia chorych. Oznacza to, że w katechezie nie warto ograniczać się do zewnętrznego opisu gestu. Właściwe objaśnienie powinno ukazywać jego sens w kontekście wiary i misji Jezusa wobec cierpiących. Nie przypisujemy jednak słowom wypowiedzianym przez katechetę mocy sprawowania sakramentu. Rozróżnienie między lekturą edukacyjną, wsparciem duchowym i celebracją sakramentalną chroni właściwe role oraz wolność osoby. Z perspektywy dydaktycznej można porównywać teksty źródłowe w polskiej i angielskiej wersji, wyjaśniać terminy, sprawdzać zrozumienie i unikać obietnic konkretnego wyniku medycznego.
+
+### Stacja H1. Sześć kart o słowie i znaku
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| NR37 | Opis znaku przedstawiono bez jego kontekstu teologicznego. | Powiązać opis z nauczaniem o słowie i sakramencie. |
+| NR38 | Czytanie źródła w klasie uznano za sprawowanie sakramentu. | Oddzielić zadanie edukacyjne i celebrację. |
+| NR39 | Jedna osoba nie ma sił czytać dłuższego tekstu. | Zaproponować dostępną formę lub odroczenie bez nacisku. |
+| NR40 | Sformułowanie duchowe uznano za medyczną gwarancję. | Wyjaśnić zakres twierdzenia teologicznego. |
+| NR41 | Z potrzeby rozmowy o Biblii wyprowadzono zgodę na inny kontakt religijny. | Zachować odrębne preferencje i decyzje. |
+| NR42 | W prezentacji wypowiedź autora kursu nazwano tekstem adhortacji. | Sprawdzić pochodzenie i wyraźnie oznaczyć parafrazę. |
+
+### Stacja H2. Dwie wersje dostępnej odpowiedzi
+
+Uczestnik przygotowuje dwa fikcyjne komunikaty: krótki tekst dla osoby proszącej o pisemne wyjaśnienie oraz propozycję ustalenia rozmowy dla osoby, która woli kontakt ustny. Każdy tekst ma zawierać źródło nauczania, neutralny opis jego sensu, granicę odpowiedzialności katechety i możliwość dalszego pytania właściwemu duszpasterzowi. Nie przypisujemy osobie określonej interpretacji jej cierpienia. Prowadzący ocenia poprawność cytowania i zrozumiałość wypowiedzi, nie stan duchowy uczestnika. W modelu 20 kart 14 ma źródło, 12 granicę roli, osiem oba: obie rubryki 40%, tylko źródło 6, tylko granica 4, żadnej 2. To kontrola dokumentacji. Nie odgrywamy obrzędu i nie kontaktujemy się z rzeczywistymi chorymi. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [KKK 1517–1519, celebracja sakramentu](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html), EN.
@@ -175,5 +194,7 @@ Dla dwóch wymyślonych sytuacji przygotuj kartę: rzeczywista prośba w modelu,
 10. [KKK 1499](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5.index.html), EN; odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 11. Benedykt XVI. Orędzie na XX Światowy Dzień Chorego (11.02.2012), [PL](https://www.vatican.va/content/benedict-xvi/pl/messages/sick/documents/hf_ben-xvi_mes_20111120_world-day-of-the-sick-2012.html), [EN](https://www.vatican.va/content/benedict-xvi/en/messages/sick/documents/hf_ben-xvi_mes_20111120_world-day-of-the-sick-2012.html). Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentu.
+
+12. Benedykt XVI. Verbum Domini, 30.09.2010, nr 61. [PL, PDF s. 111](https://www.vatican.va/content/dam/benedict-xvi/pdf/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini_pl.pdf#page=111), [EN](https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html). Odczyt 29.12.2026; odsyłacze do oficjalnych wersji.
 
 Odczyt 29.12.2026; odsyłacze bez kopiowania tekstu źródłowego. Cel 2500–3500 słów. Niezależna recenzja i pilotaż/import Moodle otwarte.
