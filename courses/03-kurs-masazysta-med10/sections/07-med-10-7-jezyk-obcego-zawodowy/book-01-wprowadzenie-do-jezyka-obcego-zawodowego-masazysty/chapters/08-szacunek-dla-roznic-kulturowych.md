@@ -136,6 +136,23 @@ AHRQ w narzędziu *Include Family and Friends* [6] wskazuje możliwość wspiera
 
 W fikcyjnym modelu 18 kart 14 ma odnotowaną preferencję obecności bliskiej osoby, 12 określa zakres informacji, 10 ma oba pola. Oba: 55,6%; tylko obecność: 4; tylko zakres: 2; brak obu: 2. Sporządź po angielsku i polsku dwa różne komunikaty: zaproszenie osoby towarzyszącej i ustalenie zakresu upoważnienia. Rozróżnij propozycję, akceptację i stan wymagający właściwego potwierdzenia. Nie używamy danych rzeczywistych, nie wykonujemy zabiegów, nie składa się oświadczeń za inne osoby. H5P pozostaje powiązany.
 
+## 9. Pracownia V. Jasny język bez upraszczania osoby
+
+AHRQ w narzędziu *Communicate Clearly* [7] zaleca uporządkowanie informacji wokół niewielkiej liczby najważniejszych punktów, stosowanie zrozumiałego języka i sprawdzanie własnej skuteczności komunikacji. Prostota sformułowania nie oznacza zubożenia zakresu informacji, pominięcia ważnego zastrzeżenia lub traktowania osoby jak dziecka. W razie bariery językowej klarowne mówienie nie zastępuje odpowiedniego wsparcia tłumaczeniowego. Przy ustalaniu priorytetów należy uwzględnić potrzeby rozmówcy, a brak potwierdzenia zrozumienia odnotować jako niewiadomą. Ćwiczymy wyłącznie komunikaty organizacyjne, bez ustalania procedur zabiegowych.
+
+| Karta | Modelowy zwrot z żargonem lub problemem | Poprawa EN / PL |
+|---|---|---|
+| SC19 | Facilitate rescheduling. | We can look for another appointment time. / Możemy poszukać innego terminu. |
+| SC20 | All details are self-explanatory. | Which part would you like me to explain? / Którą część mam wyjaśnić? |
+| SC21 | Confirm comprehension immediately. | Take your time; tell me what is still unclear. / Nie spiesz się; powiedz, co nadal jest niejasne. |
+| SC22 | Utilise the designated channel. | Please use the contact method we agreed on. / Proszę korzystać z uzgodnionego sposobu kontaktu. |
+| SC23 | We have finalised the arrangements. | We have sent the request; we are waiting for confirmation. / Wysłaliśmy prośbę, czekamy na potwierdzenie. |
+| SC24 | Repeat it exactly or you have failed. | Could you explain the next step in your own words? / Czy możesz opisać następny krok własnymi słowami? |
+
+### Stacja B. Wersja skrócona i pełna
+
+Przygotuj trzy krótkie zdania określające cel kontaktu, ustalony kanał i status. Następnie dopisz warunek, bez którego przekaz byłby mylący. Dla modelu 15 komunikatów 11 zawiera jasny cel, dziewięć status, siedem oba. Oba: 46,7%; tylko cel: 4; tylko status: 2; brak obu: 2. To kontrola komunikatów, nie ocena rozmówców. H5P pozostaje powiązany; nie wykorzystujemy danych osobowych ani rzeczywistych dokumentów.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji) (PL).
@@ -147,6 +164,8 @@ W fikcyjnym modelu 18 kart 14 ma odnotowaną preferencję obecności bliskiej os
 5. AHRQ. [Address Language Differences: Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), 3rd ed., EN, odczyt 29.12.2026. Dialogi autorskie; odsyłacz do materiału instytucjonalnego.
 
 6. AHRQ. [Include Family and Friends: Tool 22](https://www.ahrq.gov/health-literacy/improve/precautions/tool22.html), 3rd ed., EN. Odczyt 29.12.2026; materiał organizacyjny, dialogi autorskie.
+
+7. AHRQ. [Communicate Clearly: Tool 4](https://www.ahrq.gov/health-literacy/improve/precautions/tool4.html), 3rd ed., EN, odczyt 29.12.2026. Instytucjonalne źródło komunikacji; autorskie przykłady PL/EN.
 
 Odsyłacze zweryfikowano 29.12.2026. Zastąpiono ogólny szablon zabiegowy materiałem językowym adekwatnym do tytułu; poprzednia wersja pozostaje w historii Git. Nie zmieniono programu, kwalifikacji ani konfiguracji.
 
