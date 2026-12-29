@@ -104,6 +104,21 @@ W 20 fikcyjnych kartach 16 wskazuje potrzebę, 13 datę ostatniego przeglądu, 1
 
 [H5P: cztery pola pielęgnacji](h5p/18_01_cztery_pola_pielegnacji.h5p) — autorska numerowana plansza z hotspotami, wybierane etapy, animacja GIF 3,2 s bez zapętlenia i trzy zadania z objaśnieniami. Alternatywa: preferencje, plan, status i odpowiedzialność. Pakiet content-only; rzeczywista dostępność i renderowanie Moodle do pilotażu.
 
+## 8. Pracownia D – godność, wybór i dostępność pomocy osobistej
+
+NICE NG86, pkt 1.4.11 oraz 1.4.13 [7], zwraca uwagę na terminowe i godne odpowiadanie na potrzeby pielęgnacyjne zgodnie z życzeniami osoby i jej planem wsparcia, a w placówkach całodobowych również na ochronę prywatności i możliwość dokonywania wyborów. Warto rozróżnić zadanie zapisane w harmonogramie, potrzebę zgłoszoną w danym momencie i rzeczywiście potwierdzony rezultat. Posiadanie planu nie upoważnia do ignorowania aktualnego życzenia osoby. Nie wnioskujemy o jej samodzielności wyłącznie z wieku, wyglądu lub faktu korzystania ze wsparcia. Te zalecenia brytyjskie dotyczą opieki społecznej; zakres kompetencji oraz zasady polskich placówek wymagają odrębnej weryfikacji.
+
+| Karta | Modelowy problem | Rozwiązanie |
+|---|---|---|
+| P7 | Zaplanowana wizyta ma sztywną godzinę, osoba zgłasza potrzebę innego terminu. | Zachować preferencję i przekazać właściwej osobie do uzgodnienia. |
+| P8 | Brak odpowiedzi na ofertę pomocy uznano za jej przyjęcie. | Zaznaczyć niepotwierdzony status. |
+| P9 | W modelu do pomieszczenia wchodzi postronny obserwator. | Chronić prywatność, nie prowadzić ćwiczenia na osobie. |
+| P10 | Osoba prosi tylko o przygotowanie potrzebnych przedmiotów. | Nie zastępować samodzielności bez uzasadnienia. |
+| P11 | Stary plan wskazuje inną preferencję niż aktualny zapis. | Zachować daty oraz przekazać potrzebę przeglądu. |
+| P12 | W dokumentacji użyto oceny zamiast opisu potrzeby. | Zastąpić etykietę neutralnym faktem i źródłem. |
+
+W 24 fikcyjnych kartach 18 podaje aktualną preferencję, 15 potwierdzony status pomocy, 12 oba. Oba: 50%; tylko preferencja: 6; tylko status: 3; brak obu: 3. Uczestnik poprawia dwa zapisy i wskazuje granicę własnej roli. Wskaźnik dokumentacyjny nie mierzy godności ani jakości życia. Nie wykonujemy czynności pielęgnacyjnych na osobach ani nie oceniamy ich klinicznie. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care. 2nd ed. 2025. https://www.who.int/publications/i/item/9789240103726
@@ -113,5 +128,7 @@ W 20 fikcyjnych kartach 16 wskazuje potrzebę, 13 datę ostatniego przeglądu, 1
 5. National Institute for Health and Care Excellence. Oral health for adults in care homes. NG48 [Internet]. https://www.nice.org.uk/guidance/ng48/chapter/Recommendations
 
 6. NICE. [NG48 1.2.1–1.2.4, PDF s. 8](https://www.nice.org.uk/guidance/ng48/resources/oral-health-for-adults-in-care-homes-pdf-1837459547845#page=8), [s. 9](https://www.nice.org.uk/guidance/ng48/resources/oral-health-for-adults-in-care-homes-pdf-1837459547845#page=9), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji procedur.
+
+7. NICE. [NG86, 1.4.11 i 1.4.13, s. 17](https://www.nice.org.uk/guidance/ng86/resources/peoples-experience-in-adult-social-care-services-improving-the-experience-of-care-and-support-for-people-using-adult-social-care-services-pdf-1837698053317#page=17), EN, odczyt 29.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 Źródła sprawdzono 24 i 29.12.2026. **Status:** praktyczny materiał do niezależnej recenzji pielęgniarskiej i medycznej, sprawdzenia lokalnych procedur oraz próbnego importu Moodle.
