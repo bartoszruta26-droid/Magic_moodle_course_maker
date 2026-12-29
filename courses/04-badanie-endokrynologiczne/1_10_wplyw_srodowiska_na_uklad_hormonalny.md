@@ -1412,6 +1412,8 @@ Poniższe pozycje stanowią podstawę do dalszej nauki. Dokumenty regulacyjne na
 26. Health Canada. **Human Biomonitoring of Environmental Chemicals.** Informacje o interpretacji i ograniczeniach biomonitoringu.  
     https://www.canada.ca/en/health-canada/services/environmental-workplace-health/environmental-contaminants/human-biomonitoring-environmental-chemicals.html
 
+27. [Variability of urinary concentrations of bisphenol A in spot samples, first morning voids, and 24-hour collections](https://pubmed.ncbi.nlm.nih.gov/21406337/), PMID 21406337, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji procedur i danych indywidualnych.
+
 ### Uwagi do aktualizacji bibliografii
 
 - Raport WHO/UNEP z 2026 r. jest najnowszą globalną syntezą naukową wskazaną w tym rozdziale; należy sprawdzić pełny raport i jego zalecenia przy kolejnej aktualizacji materiału.
@@ -1427,3 +1429,20 @@ Wpływ środowiska na układ hormonalny należy analizować w sposób wielowymia
 Dobra praktyka kliniczna łączy ostrożność z proporcjonalnością: nie bagatelizuje potwierdzonych zagrożeń, lecz także nie przypisuje choroby każdej ekspozycji. Chroni szczególnie osoby w okresach wrażliwych rozwojowo, wspiera eliminację rzeczywistych źródeł narażenia, korzysta ze zwalidowanych metod i jasno komunikuje niepewność.
 
 **Najważniejsza zasada:** diagnozuje się pacjenta, a nie samą obecność substancji w środowisku. Ekspozycję należy dokumentować, skutki oceniać na podstawie dowodów, a działania dobierać do konkretnego ryzyka i kompetencji zespołu.
+
+## 28. Pracownia: biomarker ekspozycji i zmienność w czasie
+
+W niewielkim badaniu [27] ośmioro dorosłych dostarczyło próbki moczu w ciągu tygodnia, a autorzy przeanalizowali zmienność stężenia bisfenolu A (BPA) pomiędzy osobami, dniami i w obrębie dnia. Dla próbek punktowych 70% oszacowanej wariancji przypisano różnicom w obrębie dnia, 21% różnicom między dniami u tej samej osoby, a 9% różnicom pomiędzy osobami. Oznacza to strukturę wariancji w tym badaniu, nie odsetek osób z ekspozycją, chorobą lub określonym efektem biologicznym. Wynik nie wyznacza uniwersalnej strategii pobierania próbek, indywidualnego progu diagnostycznego ani wskazania do leczenia. Analizujemy dokumentację i dane syntetyczne, bez pobierania materiału, zlecania badań i oceny narażenia rzeczywistych osób.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| ŚR1 | Osiem osób i wiele próbek nazwano wieloma niezależnymi uczestnikami. | Rozdziel jednostki i powtarzane pomiary. |
+| ŚR2 | 70% wariancji nazwano odsetkiem chorych. | To składnik zmienności wartości. |
+| ŚR3 | Z jednego wyniku wyprowadzono długoterminową ekspozycję. | Nie zastępuj nieznanego przebiegu czasowego pojedynczą wartością. |
+| ŚR4 | Wykrywalny biomarker nazwano dowodem zaburzenia hormonalnego. | Ekspozycja nie stanowi rozpoznania. |
+| ŚR5 | Zmianę między próbkami utożsamiono z efektem terapii. | Wymagana odrębna właściwa ocena. |
+| ŚR6 | Na podstawie wartości w pracy zaproponowano „detoks”. | Nie wyprowadzamy leczenia z danych populacyjnych. |
+
+70 + 21 + 9 = 100% wariancji przypisanej komponentom dla próbek punktowych. W abstrakcyjnym modelu A ma dwa wyniki 2 i 8, B dwa wyniki 5 i 5. Średnie obu serii wynoszą 5, ale zakres A to 6, B to 0 (umowne jednostki). Zapisz rodzaj miary, źródło, czas i ograniczenie wniosku. Nie interpretujemy tych liczb klinicznie.
+
+[H5P: cztery pola środowiska](materialy/01_10_cztery_pola_srodowiska.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: ŚR1–ŚR6. Pakiet content-only do pilotażu, recenzja kliniczna i Moodle otwarte.
