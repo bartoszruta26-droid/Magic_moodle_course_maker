@@ -82,6 +82,21 @@ Wassmer i wsp. [4] analizowali 51 nagranych kontaktów pediatrycznych. W abstrak
 
 W przyszłym pilotażu H5P sprawdź GIF (4 klatki, 3,2 s, bez zapętlenia), widoczność objaśnień i możliwość przejścia przez wszystkie decyzje oraz ich sens bez animacji. Wykorzystaj statyczną tabelę, sprawdź fokus klawiatury i status ukończenia na zatwierdzonym koncie testowym. Nie przeprowadzono testu renderera.
 
+## 9. Stacja F. Czas na odpowiedź i adresat wypowiedzi
+
+Cahill i Papageorgiou [5] przeprowadzili jakościową analizę nagrań 31 konsultacji podstawowej opieki w Wielkiej Brytanii obejmujących dzieci w wieku 6–12 lat, ich opiekunów i lekarzy. W projekcie uczestniczyło 16 lekarzy. Autorzy zaobserwowali między innymi, że dzieci potrzebowały więcej czasu na odpowiedź niż dorośli, a udział dziecka wiązał się ze sposobem adresowania wypowiedzi i możliwością wcześniejszego przedstawienia obaw opiekuna. Nie jest to dowód, że określony sposób prowadzenia rozmowy zadziała u każdego dziecka. Nie ustalamy uniwersalnego czasu oczekiwania na odpowiedź. Uczymy się rozpoznawać, czy opis wskazuje adresata i preferowaną formę komunikacji, czy też zawiera jedynie interpretację osoby dorosłej. Nie odtwarzamy nagrań i nie prowadzimy rzeczywistego wywiadu na dzieciach.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WY13 | Trzydzieści jeden konsultacji nazwano liczbą lekarzy. | Rozdziel jednostki. |
+| WY14 | Odpowiedź opiekuna przedstawiono jako własne słowa dziecka. | Zapisz źródła osobno. |
+| WY15 | Krótką ciszę nazwano odmową i brakiem potrzeby. | Nie przypisuj intencji. |
+| WY16 | Jedną obserwację uznano za uniwersalny czas odpowiedzi. | Nie wyznaczaj progu z analizy jakościowej. |
+| WY17 | Preferowaną komunikację niewerbalną uznano za brak udziału. | Rozpoznaj odrębne formy wyrażenia potrzeb. |
+| WY18 | Analiza rozmowy ma opóźniać pilną pomoc. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+W fikcyjnym modelu 20 kart zawiera 14 oznaczeń adresata wypowiedzi, 12 opisów źródła odpowiedzi, osiem oba. Oba: 40%; tylko adresat: sześć; tylko źródło: cztery; żadne: dwa. Wynik nie ocenia zdolności rozumienia, zgody ani zdrowia. Przygotuj dwie neutralne metryki zachowujące nieznane pole. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [NG204, 1.2.3–1.2.5](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
@@ -89,3 +104,5 @@ W przyszłym pilotażu H5P sprawdź GIF (4 klatki, 3,2 s, bez zapętlenia), wido
 
 3. Koenis i wsp. [Pełny tekst, tabela 2 i ryc. 1](https://link.springer.com/article/10.1007/s00431-024-05566-8), EN, 2024, CC BY 4.0, opracowanie danych z polskimi etykietami.
 4. Wassmer E, Minnaar G, Abdel Aal N, et al. How do paediatricians communicate with children and parents? Acta Paediatr. 2004;93(11):1501–1506. [PMID 15513580](https://pubmed.ncbi.nlm.nih.gov/15513580/), doi:10.1080/08035250410015079, EN, abstrakt odczytano 29.12.2026.
+
+5. Cahill P, Papageorgiou A. Video analysis of communication in paediatric consultations in primary care. Br J Gen Pract. 2007;57(544):866–871. [PMID 17976287](https://pubmed.ncbi.nlm.nih.gov/17976287/), [PMC2169310](https://pmc.ncbi.nlm.nih.gov/articles/PMC2169310/), EN, doi:10.3399/096016407782317838. Abstrakt odczytano 29.12.2026; bez reprodukcji nagrań. Recenzja pediatryczna otwarta.
