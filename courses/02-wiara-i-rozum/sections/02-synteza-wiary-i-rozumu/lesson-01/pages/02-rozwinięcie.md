@@ -214,6 +214,21 @@ W [mapie analogii](../h5p/mapa_analogii.h5p) trzy pytania pokazują odrębne gra
 
 Wersja tekstowa: wybierz obraz światła, przykład sporu o przesłankę i jeden zarzut. Każdy opracuj w czterech polach: co wolno wywnioskować, czego jeszcze nie wiadomo, jaka racja jest potrzebna oraz jak sformułować korektę. Prowadzący ocenia argument, nie osobę. Zachowano wszystkie klucze, obrazy, slajdy i GIF. Odtwarzanie oraz dostępność Moodle wymagają niezależnego testu.
 
+## Krok 15. Sześć decyzji o formie argumentu — korekta i kontrmodel
+
+[H5P — sześć decyzji o formie argumentu](../h5p/szesc_decyzji_o_formie_argumentu.h5p) zawiera rozszerzoną informację zwrotną dla osiemnastu odpowiedzi. Każde pytanie wymaga odróżnienia formy, treści, znaczenia albo zakresu wnioskowania.
+
+| Zadanie | Oczekiwana kontrola |
+|---|---|
+| Implikacja | Z A wynika B, ale z samego B nie wynika A. Przygotuj kontrmodel. |
+| Modus tollens | Ustal sens i racje obu przesłanek. |
+| Wieloznaczność | Zapisz dwa znaczenia pojęcia i sprawdź zachowanie kontekstu. |
+| Analogia | Wskaż podobieństwo i cechę, której nie przenosisz. |
+| Typ źródła | Odróżnij uzasadnienie empiryczne, filozoficzne i teologiczne. |
+| Wniosek | Wadliwa forma nie przesądza automatycznie prawdziwości tezy. |
+
+Alternatywa tekstowa: wybierz dwa przykłady, zapisz przesłanki, wniosek i proponowaną korektę. Objaśnij ograniczenie zmiany. Ocenie podlega rozumowanie, nie przekonanie uczestnika. Zachowano klucze i pozostałe zasoby pakietu; pilotaż renderowania otwarty.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa Theologiae I, q. 1, a. 8. https://www.newadvent.org/summa/1001.htm
