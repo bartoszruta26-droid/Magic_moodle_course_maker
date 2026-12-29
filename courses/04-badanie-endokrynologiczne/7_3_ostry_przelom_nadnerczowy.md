@@ -1227,9 +1227,26 @@ D. Test stymulacji ACTH musi być wykonany przed każdą dawką hydrokortyzonu.
 7. Niewydolność po glikokortykosteroidach może wystąpić po różnych drogach podania.
 8. Wymioty i biegunka mogą uniemożliwić wchłonięcie dawki doustnej.
 9. Dzieci wymagają odrębnych protokołów i dawek zależnych od wieku lub masy ciała.
-10. Edukacja, karta steroidowa, identyfikator i zestaw ratunkowy zmniejszają ryzyko opóźnienia leczenia.
+10. Edukacja i odpowiednie alerty są elementami zalecanego przygotowania przez właściwy zespół; NICE wskazuje ograniczone dowody bezpośrednie dotyczące skuteczności poszczególnych strategii niefarmakologicznych [15].
 
-## 27. Bibliografia i źródła
+## 27. Pracownia dokumentacyjna: częstość zdarzeń i zakres dowodów
+
+Hahner i wsp. [6,14] obserwowali prospektywnie 423 osoby z przewlekłą niewydolnością nadnerczy (221 z pierwotną, 202 z wtórną); pełny okres obserwacji ukończyły 364 osoby. W 767,5 osobolatach odnotowano 64 epizody przełomu, czyli około 8,3 zdarzenia na 100 osobolat. Epizody mogą dotyczyć tej samej osoby wielokrotnie. Nie należy utożsamiać współczynnika z odsetkiem pacjentów, którzy doświadczyli zdarzenia. Uczestnicy otrzymali informacje edukacyjne, lecz obserwowany wynik nie stanowi porównania losowego osób z edukacją i bez niej. NICE w uzasadnieniu NG243 [15] wskazuje również na ograniczenia materiału dowodowego oraz rolę doświadczenia klinicznego w opracowaniu zaleceń o wsparciu i edukacji. Nie przypisujemy rekomendacji potwierdzonej wielkości efektu, której badanie nie mierzyło.
+
+| Karta | Fikcyjny problem | Klucz |
+|---|---|---|
+| PN1 | 64 zdarzenia zapisano jako 64 osoby bez kontroli powtórzeń. | Odróżnić epizody i uczestników. |
+| PN2 | Liczbę rozpoczynających badanie utożsamiono z kończącymi. | Zachować oba mianowniki. |
+| PN3 | Częstość 8,3/100 osobolat nazwano ryzykiem indywidualnym 8,3%. | Odróżnić współczynnik czasu obserwacji i ryzyko osoby. |
+| PN4 | Obecność edukacji w obserwacji uznano za dowód jej efektu przyczynowego. | Sprawdzić projekt i grupę porównawczą. |
+| PN5 | Zalecenie konsensusu przedstawiono jako wynik randomizowanego badania. | Oznaczyć rodzaj dowodu. |
+| PN6 | Uzupełnianie formularza miałoby odroczyć uzyskanie pomocy. | W faktycznym zagrożeniu natychmiast uzyskać pomoc 112/999. |
+
+Przelicz 64/767,5 × 100 = 8,34 epizodu na 100 osobolat. Jest to odtworzenie miary epidemiologicznej, nie wskazówka terapeutyczna. Ćwiczenia dotyczą danych papierowych, bez podawania leków, wykonywania pomiarów ani samodzielnego rozpoznawania.
+
+[H5P: cztery pola dokumentacji](h5p/07_03_cztery_pola_dokumentacji_nadnerczowej.h5p) — cztery hotspoty, etapy, GIF 3,2 s, trzy decyzje. Alternatywa tekstowa: zdarzenia, czas, dowód, pilna pomoc. Pakiet content-only, recenzja kliniczna i renderer Moodle otwarte.
+
+## 28. Bibliografia i źródła
 
 1. National Institute for Health and Care Excellence. Adrenal insufficiency: identification and management. NICE guideline NG243. London: NICE; 2024. Dostęp: https://www.nice.org.uk/guidance/ng243
 2. National Institute for Health and Care Excellence. NG243: Recommendations — Emergency management of adrenal crisis. London: NICE; 2024. Dostęp: https://www.nice.org.uk/guidance/ng243/chapter/Recommendations
@@ -1244,6 +1261,9 @@ D. Test stymulacji ACTH musi być wykonany przed każdą dawką hydrokortyzonu.
 11. European Society of Endocrinology. Patient information and clinical resources on adrenal insufficiency. Dostęp: https://www.ese-hormones.org/
 12. Endocrine Society. Primary adrenal insufficiency guideline resources. Dostęp: https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency
 13. Endocrine Society. Glucocorticoid-induced adrenal insufficiency guideline resources. Dostęp: https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency
+
+14. Hahner S, et al. [PMID 25419882](https://pubmed.ncbi.nlm.nih.gov/25419882/), EN, abstrakt badania prospektywnego [6], doi:10.1210/jc.2014-3191.
+15. NICE. NG243. [Rationale and impact](https://www.nice.org.uk/guidance/ng243/chapter/Rationale-and-impact), [niefarmakologiczne wsparcie, s. 50](https://www.nice.org.uk/guidance/ng243/resources/adrenal-insufficiency-identification-and-management-pdf-66143954919877#page=50), EN. Odczyt 29.12.2026; odsyłacze bez reprodukcji procedur.
 
 ### Uwagi do korzystania ze źródeł
 
