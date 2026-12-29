@@ -119,6 +119,25 @@ Osoba, która może wyrazić swoje życzenia, powinna mieć możliwość wskazan
 
 Napisz dwie krótkie wersje odpowiedzi: dla osoby proszącej o zorganizowanie kontaktu oraz dla osoby, która woli prywatność. Oceniane są źródło, właściwa rola, wolność wyboru i granice wniosku (po dwa punkty). Nie wykonujemy żadnej celebracji, nie kontaktujemy się z rzeczywistymi osobami. H5P pozostaje powiązany.
 
+## 9. Pracownia F. Wspólnota i różne formy uczestnictwa
+
+Konstytucja Soboru Watykańskiego II Sacrosanctum Concilium [9], nr 26–28, podkreśla eklezjalny charakter liturgii oraz zróżnicowanie ról jej uczestników. W nr 27 preferencja dla wspólnotowej celebracji uwzględnia naturę konkretnego obrzędu i rzeczywiste możliwości. Nie można z niej wyprowadzić bezwarunkowego wymogu obecności licznej grupy przy każdym chorym. W nr 1499 Katechizm [10] opisuje modlitwę całego Kościoła za chorych i wskazuje na wolny charakter ich zjednoczenia z Chrystusem w cierpieniu. Dobrowolność uwzględnia również sytuację osoby, która nie ma sił do dłuższej rozmowy albo potrzebuje spokoju.
+
+### Stacja F1. Rozpoznawanie zakresu nauczania
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| NR25 | Ogólną preferencję wspólnotowej formy uznano za bezwzględną regułę liczebności. | Uwzględnić warunki i charakter celebracji wskazane w SC 27. |
+| NR26 | Dwie osoby mają odmienne role, lecz zaproponowano im identyczne czynności liturgiczne. | Rozróżnić uczestnictwo od kompetencji szafarza. |
+| NR27 | Brak publicznego wydarzenia uznano za brak więzi z Kościołem. | Rozdzielić fizyczną obecność zgromadzenia i wymiar eklezjalny. |
+| NR28 | Fikcyjna osoba chora potrzebuje ciszy; ktoś chce domagać się długiej deklaracji. | Uszanować potrzeby, przekazać pytanie właściwemu duszpasterzowi. |
+| NR29 | Dobrowolne ofiarowanie cierpienia zastąpiono wymaganiem odmowy opieki. | Nie utożsamiać sensu teologicznego z nakazem znoszenia krzywdy. |
+| NR30 | Pomocnik przedstawia swoją interpretację jako normę liturgiczną. | Rozpoznać rangę tekstu i odesłać konkretne pytanie do kompetentnej osoby. |
+
+### Stacja F2. Krótka odpowiedź dla rodziny
+
+Przygotuj pisemne, fikcyjne wyjaśnienie pojęcia wspólnoty w dwóch okolicznościach: osoba chce obecności bliskich oraz osoba prosi o prywatność. Wskaż nr źródłowy, deklarowany wybór osoby, właściwą rolę i granicę odpowiedzi. Cztery pola oceniane od zera do dwóch punktów, maksymalnie osiem na kartę. Nie kontaktujemy się z rzeczywistymi osobami, nie wykonujemy gestów sakramentalnych i nie rozstrzygamy indywidualnych uprawnień. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [KKK 1517–1519, celebracja sakramentu](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html), EN.
@@ -132,5 +151,8 @@ Napisz dwie krótkie wersje odpowiedzi: dla osoby proszącej o zorganizowanie ko
 7. [KKK 1514–1516 – przyjmujący i szafarz](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html), EN; [wersja ES](https://www.vatican.va/archive/catechism_sp/p2s2c2a5_sp.html), odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 8. [KKK 1517–1518, wersja hiszpańska](https://press.vatican.va/archive/catechism_sp/p2s2c2a5_sp.html), ES, oraz [wersja angielska](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html), EN; odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+9. Sobór Watykański II. [Sacrosanctum Concilium, nr 26–28](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html), 4.12.1963, EN; odsyłacz do tekstu soborowego.
+10. [KKK 1499](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5.index.html), EN; odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 29.12.2026; odsyłacze bez kopiowania tekstu źródłowego. Cel 2500–3500 słów. Niezależna recenzja i pilotaż/import Moodle otwarte.
