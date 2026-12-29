@@ -1765,8 +1765,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/29_02_cztery_pola_ochrony_zycia.h5p)
 
 #### 29.3. Prawo dziecka do opieki i miłości
-- Plik: `29_03_prawo_dziecka_do_opieki_i_milosci.md`
-- Status: do opracowania
+- Plik: [29_03_prawo_dziecka_do_opieki_i_milosci.md](29_03_prawo_dziecka_do_opieki_i_milosci.md)
+- Status: projekt praktyczny, do rozbudowy i niezależnej recenzji
+- [H5P do pilotażu](h5p/29_03_cztery_pola_opieki.h5p)
 
 #### 29.4. Prawo do tożsamości i poznawania własnego pochodzenia
 - Plik: `29_04_prawo_do_tozsamosci_i_poznawania_wlasnego_pochodzenia.md`

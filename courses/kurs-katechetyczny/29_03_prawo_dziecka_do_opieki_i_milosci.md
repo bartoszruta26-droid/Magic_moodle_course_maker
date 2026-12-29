@@ -1,0 +1,56 @@
+# 29.3. Prawo dziecka do opieki i miłości
+
+> Projekt katechetyczny do niezależnego przeglądu teologicznego, pedagogicznego i prawnego. Wszystkie sytuacje są fikcyjne. Nie ocenia się rodzin ani prywatnych doświadczeń uczestników. Nie rozstrzygamy indywidualnych spraw rodzicielskich i nie zastępujemy ochrony dziecka. Docelowo 2500–3500 słów.
+
+## 1. Godność jako podstawa opieki
+
+W katolickim rozumieniu dziecko jest osobą, nie projektem dorosłego ani środkiem realizacji jego ambicji. Miłość rodzicielska obejmuje przyjęcie osoby i odpowiedzialność za warunki jej rozwoju. W *Amoris laetitia* 166 oraz 170–172 [1] Franciszek ukazuje bezinteresowność przyjęcia dziecka i potrzebę troski niezależnie od oczekiwanych cech lub osiągnięć. Nie wynika z tego, że troska musi przyjmować identyczną formę na każdym etapie życia. Odpowiedzialność zmienia sposób wykonywania wraz z rozwojem możliwości dziecka. Autonomia rozwijająca się odpowiednio do wieku nie jest zanegowaniem więzi ani usprawiedliwieniem porzucenia obowiązków opieki.
+
+Miłości nie można sprowadzić do nagrody za posłuszeństwo, wynik szkolny lub deklarację religijną. Można wskazywać granice zachowania, lecz trzeba odróżniać ocenę czynu od godności osoby. Dziecko ma prawo do ochrony także wtedy, gdy potrzebuje dodatkowego wsparcia lub napotyka trudności w komunikacji.
+
+## 2. Nauczanie moralne i normy ochrony
+
+Konwencja o prawach dziecka [2] w art. 3 stanowi o uwzględnianiu najlepszego interesu dziecka i zapewnianiu mu ochrony oraz opieki. Art. 18 dotyczy odpowiedzialności rodziców za wychowanie i rozwój oraz wsparcia udzielanego opiekunom przez państwo. Art. 19 dotyczy ochrony przed przemocą i zaniedbaniem. Odmienny charakter mają oficjalne dokumenty katolickie i normy prawa międzynarodowego; można porównywać wartości, lecz nie należy utożsamiać ich zakresów ani przypisywać prywatnej osobie kompetencji publicznego organu.
+
+| Pole | Modelowy zakres troski | Granica |
+|---|---|---|
+| Bezpieczeństwo | Ochrona zdrowia i szukanie pomocy w razie zagrożenia | Nie zastępować działania odpowiedzialnych służb |
+| Więzi | Czas, cierpliwe słuchanie, życzliwość | Nie wymuszać zwierzeń ani uczuć |
+| Rozwój | Dostęp do nauki, odpoczynku i udziału | Nie mierzyć godności osiągnięciami |
+| Odpowiedzialność | Realne wykonanie uzgodnionego wsparcia | Nie uznawać samej obietnicy za rezultat |
+
+~~~mermaid
+flowchart TD
+ A[Godność osoby] --> B[Potrzeba i głos dziecka]
+ B --> C[Bezpieczne wsparcie]
+ C --> D[Weryfikacja wykonania]
+ D --> E[Przegląd i korekta]
+~~~
+
+Opis alternatywny: szacunek prowadzi do rozpoznania potrzeby, zorganizowania odpowiedniej pomocy, sprawdzenia wykonania i korekty. Schemat nie stanowi procedury interwencji.
+
+## 3. Pracownia A. Sześć kart decyzji
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| OM1 | Miłość dziecku obiecano wyłącznie za wysoką ocenę. | Oddziel wartość osoby od oceny działania. |
+| OM2 | Organizator oczekuje ujawnienia prywatnej historii rodzinnej w grupie. | Zachowaj dobrowolność i prywatność; wybierz fikcyjny przykład. |
+| OM3 | Dziecko nie rozumie złożonej informacji. | Zaproponuj prostszy przekaz i sprawdź zrozumienie, bez zawstydzania. |
+| OM4 | W notatce osobę z trudnościami nazwano niezdolną do rozwoju. | Ustal konkretną barierę, nie przypisuj jej niezmiennej cechy. |
+| OM5 | Pomoc ogłoszono jako wykonaną, choć potwierdzono tylko plan. | Zachowaj prawdziwy status i właściwą rolę odpowiedzialną. |
+| OM6 | Fikcyjna karta dotyczy bieżącego zagrożenia dziecka. | Przy rzeczywistym zagrożeniu niezwłoczna właściwa pomoc, 112 w sytuacji alarmowej; nie przeprowadzać własnego dochodzenia. |
+
+## 4. Pracownia B. Tydzień troski w modelowej sytuacji
+
+Ułóż plan dla wymyślonej rodziny: codzienna możliwość spokojnej rozmowy, dostępna forma informacji, odpowiedzialność za niezbędne potrzeby oraz sposób sprawdzenia, czy uzgodnione wsparcie rzeczywiście było dostępne. Nie sporządzaj rzeczywistych planów rodzinnych i nie oceniaj warunków mieszkaniowych. Gdy zaplanowana czynność nie może zostać wykonana, nie obwiniaj dziecka; oznacz przeszkodę i bezpieczną alternatywę.
+
+W 14 fikcyjnych kartach 10 ma właściwą rolę odpowiedzialną, dziewięć ma potwierdzony termin, siedem oba. Oba: 50%; tylko rola: 3; tylko termin: 2; brak obu: 2. To kompletność planu, nie miara miłości. Rubryka: godność, rozróżnienie źródeł, wykonalność, prywatność i bezpieczeństwo po 0–2 punkty. Każde naruszenie bezpieczeństwa wymaga poprawy niezależnie od sumy.
+
+## 5. Interakcja
+
+[H5P: cztery pola opieki](h5p/29_03_cztery_pola_opieki.h5p) — numerowana infografika, cztery wybierane etapy, animacja GIF z alternatywą tekstową, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa: karty OM1–6. Autorski pakiet content-only, renderowanie i Moodle do sprawdzenia.
+
+## Źródła
+
+1. Franciszek. [Amoris laetitia, 166, 170–172](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
+2. ONZ/OHCHR. [Convention on the Rights of the Child, art. 3, 18–19](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf), EN. Odczyt obu 29.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
