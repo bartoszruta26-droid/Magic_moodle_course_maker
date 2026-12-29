@@ -13,6 +13,7 @@ Do pracy przygotuj cztery krótkie notatki źródłowe, kartę chronologii, arku
 | Kontekst | Materiał źródłowy | Pytanie badawcze |
 |---|---|---|
 | Starożytność chrześcijańska | Augustyn, De doctrina christiana, II, 40 | W jaki sposób korzystać z wiedzy uzyskanej poza własną wspólnotą? |
+| Średniowiecze | Anzelm, Proslogion, przedmowa i I | Co oznacza poszukiwanie rozumienia w punkcie wyjścia wiary? |
 | Średniowiecze | Tomasz z Akwinu, Summa contra Gentiles, I, 3 i 7 | Czy rozum ma jeden sposób uzasadniania wszystkich prawd? |
 | Nauczanie XX wieku | Jan Paweł II, Fides et ratio, 38–43 | Jak autor rekonstruuje korzystanie z filozofii przez myśl chrześcijańską? |
 | Współczesny dialog akademicki | Benedykt XVI, wykład w Ratyzbonie oraz audiencja 20.09.2006 | Jak odróżnić cudzy cytat, argument autora i późniejsze wyjaśnienie? |
@@ -329,6 +330,12 @@ W [planszy H5P](../h5p/analiza_historyczna.h5p) rozwinięto objaśnienia wszystk
 
 W wersji tekstowej wybierz dwie z tych sytuacji. Dla każdej zapisz źródło, datę, gatunek, zakres wniosku oraz jeden brak do wyjaśnienia. Wymień jedno źródło, które pozwoliłoby rozstrzygnąć rozbieżność. Ocena dotyczy rozumowania, nie wyznania uczestnika. Układ pytań, prawidłowe odpowiedzi i konfiguracja punktacji pozostały bez zmian; renderowanie Moodle nadal do sprawdzenia.
 
+## 19. Pracownia K. Anzelm z Canterbury — wiara poszukująca rozumienia
+
+Między Augustynem i Tomaszem umieszczamy w chronologii Anzelma z Canterbury. W przedmowie i pierwszym rozdziale *Proslogionu* [18] autor przedstawia poszukiwanie rozumienia tego, co już przyjmuje w wierze. Pierwszy rozdział ma formę modlitewnego namysłu. Nie należy utożsamiać tego punktu wyjścia z formalnym dowodem wszystkich twierdzeń ani z empirycznym opisem świata. Benedykt XVI w audiencji z 23 września 2009 r. [19] przywołuje tę postawę w kontekście teologicznej pracy intelektualnej i jej granic. To późniejsza interpretacja, nie niezależne świadectwo XI-wiecznego wydarzenia.
+
+**Warsztat:** przygotuj trzy odrębne notatki: cel średniowiecznego tekstu wskazany w przedmowie, charakter pierwszego rozdziału oraz sposób, w jaki późniejsza katecheza go przedstawia. Następnie zapisz fikcyjne zdanie „Ponieważ autor zaczyna od wiary, każde twierdzenie przedstawione w dziele jest już udowodnione”. Skoryguj je, rozróżniając punkt wyjścia rozważań od uzasadnienia poszczególnych wniosków. Druga osoba przygotowuje kontrargument dotyczący sposobu uzasadnienia, nie osobistej wartości autora. W pracy określ, czy przedmiotem jest rekonstrukcja stanowiska historycznego, czy ocena samodzielnego argumentu filozoficznego. W razie korzystania z przekładu oznacz jego język i nie przypisuj własnej parafrazie statusu tekstu oryginalnego. Nie wymagamy deklaracji wiary i nie zmieniamy sześciu kart H5P ani kryteriów oceny.
+
 ## Bibliografia
 
 1. Augustyn z Hippony. De doctrina christiana. Lib. II, cap. 40. Przekład angielski [Internet; dostęp 2026-12-23]. https://www.newadvent.org/fathers/12022.htm
@@ -361,5 +368,8 @@ W wersji tekstowej wybierz dwie z tych sytuacji. Dla każdej zapisz źródło, d
 [17]: https://www.vatican.va/content/benedict-xvi/it/audiences/2007/documents/hf_ben-xvi_aud_20070321.html
 
 Źródła 12–17 odczytano 28.12.2026.
+
+18. Anzelm z Canterbury. [Proslogion: przedmowa i rozdz. I](https://ccel.org/ccel/anselm/basic_works.all.html), EN, przekład udostępniony w CCEL; odsyłacz bez reprodukcji.
+19. Benedykt XVI. [General Audience: Saint Anselm](https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20090923.html), 23.09.2009, EN. Oba źródła odczytano 30.12.2026.
 
 **Status:** rozbudowany rozdział planowanej książki, treść ćwiczeń i źródła; bez twierdzenia o imporcie Moodle, renderowaniu diagramu czy ukończeniu całej książki. Recenzja merytoryczna oraz powiązanie z manifestami kursu pozostają do wykonania.
