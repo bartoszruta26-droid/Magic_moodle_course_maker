@@ -157,6 +157,23 @@ De Vries i współautorzy [14] wykorzystali dane dsd-LIFE, analizując 1022 spo�
 
 Rachunek: 18/1040 to około 1,7%; 1022/1040 to około 98,3%. Odsetki dotyczą doboru do opisanej analizy, nie rozpowszechnienia tożsamości ani trudności psychicznych. Dwie osoby przygotowują krótką metrykę źródła i ograniczeń; trzecia sprawdza, czy pozostawiono miejsce na indywidualne preferencje i prywatność. Nie odtwarzamy narzędzi przesiewowych, nie badamy uczestników, nie proponujemy leczenia ani ujawniania informacji bez zgody.
 
+## 12. Pracownia I. Jakość struktury opieki i satysfakcja osoby
+
+Thyen i wsp. [15] w ramach dsd-LIFE porównali strukturę opieki w 14 klinikach sześciu państw oraz satysfakcję uczestników. W publikacji wyróżniono cztery analizowane grupy obejmujące odpowiednio 261, 173, 190 i 257 osób (łącznie 881); nie stanowią one nowej niezależnej próby względem wcześniejszych analiz projektu. Strukturę ośrodków oceniano za pomocą autorskiego Center Score, natomiast zadowolenie osób odrębnymi narzędziami samoopisowymi. Stwierdzono związek tych miar, lecz projekt przekrojowy nie dowodzi, że każda konkretna zmiana organizacji spowoduje taki sam wynik u jednostki. Wysoka ocena strukturalna nie zastępuje indywidualnej relacji o tym, czego zabrakło. W dokumentacji dydaktycznej odróżniamy dostępność pomocy, jej jakość postrzeganą przez osobę oraz zakres kompetencji zespołu, bez powiązania tych danych z oceną tożsamości.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DSD31 | Center Score opisano jako wynik samooceny pacjenta. | Rozdziel miarę struktury i satysfakcji. |
+| DSD32 | 881 uczestników dodano do 1040 jako nową kohortę. | Zachować wspólny projekt i odrębne podzbiory analizy. |
+| DSD33 | Związek obserwacyjny przedstawiono jako dowód efektu reformy. | Uwzględnić przekrojowy charakter danych. |
+| DSD34 | Wsparcie wymienione w wykazie uznano za wsparcie otrzymane. | Rozróżnić dostępność, wybór i potwierdzony rezultat. |
+| DSD35 | Korzystna średnia zastępuje zgłoszoną indywidualną trudność. | Zachować głos osoby bez wyprowadzania cech z grupy. |
+| DSD36 | Ocenę jakości opieki wykorzystano do przypisania tożsamości. | Nie utożsamiać przedmiotu narzędzia z tożsamością. |
+
+### Stacja I2. Weryfikacja metryki
+
+261 + 173 + 190 + 257 = 881; różnica względem pełnej kohorty wynosi 159. Bez danych szczegółowych nie przypisuj wszystkim 159 osobom jednej przyczyny nieuwzględnienia. W fikcyjnym modelu 20 kart 14 opisuje dostępną pomoc, 12 własne doświadczenie, dziewięć oba. Oba: 45%; tylko pomoc: 5; tylko doświadczenie: 3; brak obu: 3. Dane modelowe nie są wynikiem publikacji. Uczestnik przygotowuje neutralną notatkę, która wskazuje zakres źródła i preferencję osoby, bez ujawniania prywatnych informacji i przypisywania przyczyn biologicznych. Nie stosujemy kwestionariuszy ani nie rozstrzygamy indywidualnego leczenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. [Gender and health](https://www.who.int/news-room/questions-and-answers/item/gender-and-health).
@@ -178,5 +195,7 @@ Rachunek: 18/1040 to około 1,7%; 1022/1040 to około 98,3%. Odsetki dotyczą do
 13. Bennecke E, Köhler B, Röhle R, et al. Disorders or Differences of Sex Development? Views of Affected Individuals on DSD Terminology. J Sex Res. 2021;58(4):522–531. [PMID 31985272](https://pubmed.ncbi.nlm.nih.gov/31985272/), doi:10.1080/00224499.2019.1703130. [Amsterdam UMC — abstrakt autorów](https://pure.amsterdamumc.nl/en/publications/disorders-or-differences-of-sex-development-views-of-affected-ind/), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji.
 
 14. de Vries ALC, Roehle R, Marshall L, et al. Mental Health of a Large Group of Adults With Disorders of Sex Development in Six European Countries. Psychosom Med. 2019;81(7):629–640. doi:10.1097/PSY.0000000000000718. [Pełny artykuł](https://pmc.ncbi.nlm.nih.gov/articles/PMC6727927/), EN, odczyt 29.12.2026. Kolejna analiza tej samej kohorty dsd-LIFE.
+
+15. Thyen U, Ittermann T, Flessa S, et al. Quality of health care in adolescents and adults with disorders/differences of sex development (DSD) in six European countries (dsd-LIFE). BMC Health Serv Res. 2018;18:527. [Pełny artykuł](https://pmc.ncbi.nlm.nih.gov/articles/PMC6034291/), doi:10.1186/s12913-018-3342-0. EN, odczyt 29.12.2026; odsyłacz do analizy kohorty, bez reprodukcji narzędzi.
 
 Źródła 9–10 zweryfikowane 29.12.2026; są to odsyłacze do publikacji, nie kopie ilustracji. Pozostałe źródła sprawdzone 24.12.2026. Materiał wymaga niezależnej recenzji. Aktualne warunki prawne i kliniczne muszą zostać zweryfikowane przed zastosowaniem w opiece nad konkretną osobą.
