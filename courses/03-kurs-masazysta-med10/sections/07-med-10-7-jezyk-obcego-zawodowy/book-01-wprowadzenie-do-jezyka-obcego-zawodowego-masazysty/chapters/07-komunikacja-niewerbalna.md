@@ -100,6 +100,27 @@ W dwóch fikcyjnych kartach wpisano ten sam język ustny, lecz różne preferenc
 
 Na trzech papierowych kartach rozróżnij osobę podejmującą decyzję, osobę wspierającą i tłumacza. Przepisz niepoprawne zdanie „towarzyszący przytaknął, więc zgoda potwierdzona” tak, by opisywało fakty i brak potwierdzenia. Za każdą kartę przyznaj dwa punkty, dodatkowo cztery za rozróżnianie ról i cztery za dostępny przekaz. H5P pozostaje powiązany; żadnych rzeczywistych kontaktów, tłumaczenia danych zdrowotnych lub zabiegów.
 
+## 8. Pracownia F. Wrażliwość kulturowa i indywidualne granice
+
+AHRQ w Tool 10 [6] zwraca uwagę na zróżnicowanie sposobu komunikowania i potrzeb, także w odniesieniu do kontaktu wzrokowego i fizycznego. Nie należy jednak przewidywać indywidualnej preferencji wyłącznie na podstawie przypisania osoby do grupy, wieku, pochodzenia, ubioru lub języka. Zamiast tego należy rozpoznać właściwe dla kontaktu potrzeby, z szacunkiem dla prywatności i prawa do odmowy. W gabinecie masażu pytanie o komfort organizacyjny nie jest zgodą na dotyk. Zmiana warunków nie oznacza automatycznie przyzwolenia na wcześniej nieuzgodnioną czynność.
+
+| Karta | EN — proponowana fraza | PL — znaczenie i decyzja |
+|---|---|---|
+| NV19 | How would you like me to address you? | Jak mam się do Ciebie zwracać? Nie narzucamy formy z domysłu. |
+| NV20 | Is there anything about this setting you would like us to change? | Czy jest coś w tym otoczeniu, co chcesz zmienić? Nie wymuszamy ujawnienia przyczyny. |
+| NV21 | I will not assume what this silence means. | Nie będę zakładała, co oznacza to milczenie. Brak słów nie jest zgodą. |
+| NV22 | We can discuss your preferred level of privacy. | Możemy omówić preferowany poziom prywatności. Nie wymagamy osobistych zwierzeń. |
+| NV23 | You can decline without explaining your reasons. | Możesz odmówić bez wyjaśniania powodów. Nie uzależniamy szacunku od akceptacji. |
+| NV24 | Let me check whether I understood your preference. | Sprawdzę, czy dobrze zrozumiałam Twoją preferencję. Nie przypisujemy jej całej grupie. |
+
+### Stacja F1. Rozpoznawanie założeń
+
+W dwóch fikcyjnych notatkach podobny gest ma odmienne znaczenie wyjaśnione przez rozmówcę. Rozdziel opis i interpretację. Dopisz tłumaczenie NV21 oraz neutralny komunikat o nierozstrzygniętej kwestii. Nie próbujemy odgrywać kultury ani oceniać rzeczywistych osób.
+
+### Stacja F2. Wybór formy bez presji
+
+Uczestnik wymienia dwie możliwe formy dostępnego przekazu i jedną granicę kontaktu, zaznaczając, że o preferencji decyduje osoba. Po dwa punkty za karty oraz po cztery za poprawny przekład i rozróżnienie zgody od preferencji. H5P pozostaje powiązany; żadnych zabiegów, testów lub kontaktu z rzeczywistymi klientami.
+
 ## Źródła
 
 1. NICE. [Patient experience in adult NHS services, CG138, 1.5.3–1.5.4](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=15), EN.
@@ -109,6 +130,8 @@ Na trzech papierowych kartach rozróżnij osobę podejmującą decyzję, osobę 
 4. AHRQ. [Tool 5: Use the Teach-Back Method](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN. Odsyłacze do wydawcy, opracowanie własne fraz bez przedruku materiałów.
 
 5. AHRQ. [Address Language Differences, Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), 3rd ed., EN, preferencje i kwalifikowane wsparcie językowe. Opracowanie własne fraz, wyłącznie odsyłacz.
+
+6. AHRQ. [Consider Culture: Tool 10](https://www.ahrq.gov/health-literacy/improve/precautions/tool10.html), 3rd ed., EN, indywidualne preferencje i unikanie stereotypów; frazy autorskie, odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; do dalszego rozwinięcia, recenzja i test Moodle otwarte.
 
