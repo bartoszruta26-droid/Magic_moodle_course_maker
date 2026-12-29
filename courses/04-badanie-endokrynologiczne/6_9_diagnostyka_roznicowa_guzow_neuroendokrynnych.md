@@ -1206,6 +1206,9 @@ D. Zrezygnować z dalszej oceny.
 
 15. WHO Classification of Tumours Editorial Board. Endocrine and Neuroendocrine Tumours. 5th ed. Lyon: International Agency for Research on Cancer. https://tumourclassification.iarc.who.int/
 
+16. [A real-life treatment cohort of pancreatic neuroendocrine tumors: High-grade increase in metastases confers poor survival](https://pubmed.ncbi.nlm.nih.gov/36034463/), EN, abstrakt badania z Chin, odczyt 29.12.2026.
+17. Furukawa T, Ozaka M, Takamatsu M i wsp. Ki-67 Labeling Index Variability Between Surgically Resected Primary and Metastatic Hepatic Lesions of Gastroenteropancreatic Neuroendocrine Neoplasms. Int J Surg Pathol. 2021;29:475–481. [PMID 33543658](https://pubmed.ncbi.nlm.nih.gov/33543658/), EN, badanie z Japonii; odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
+
 ### 23.5. Zasady korzystania z literatury
 
 - Pierwszeństwo należy przyznawać aktualnym wytycznym towarzystw naukowych, klasyfikacji WHO i opracowaniom recenzowanym.
@@ -1216,7 +1219,24 @@ D. Zrezygnować z dalszej oceny.
 
 ---
 
-## 24. Uwagi końcowe dla prowadzącego zajęcia
+## 24. Pracownia porównawcza: niejednorodność Ki-67 i metryka materiału
+
+W retrospektywnej analizie z Fudan University Shanghai Cancer Center [16] z 648 ocenianych osób włączono 103 z PanNET i dostępnymi sparowanymi wynikami z ogniska pierwotnego oraz przerzutowego. Różnicę Ki-67 odnotowano u 50 (48,5%) badanych, wzrost grade u 18 (17,5%). To odrębne wyniki w wybranym podzbiorze, nie odsetki w całej populacji 648 i nie ryzyko indywidualne. W badaniu japońskim Furukawy i wsp. [17] ograniczonym do 19 osób z materiałem po resekcji ogniska pierwotnego i przerzutów wątrobowych wyższy Ki-67 w materiale przerzutowym odnotowano u 12 osób (63%). Nie przenosimy tego wyniku na każde ognisko lub materiał biopsyjny. Różne projekty, miejsca i kryteria włączenia mogą prowadzić do odmiennych oszacowań.
+
+| Karta | Materiał źródłowy lub fikcyjny | Klucz |
+|---|---|---|
+| NN1 | 50/103 przypadków z różnicą Ki-67. | 48,5%; podzbiór sparowanych wyników. |
+| NN2 | 18/103 ze wzrostem grade. | 17,5%; inny punkt końcowy. |
+| NN3 | 12/19 w badaniu japońskim. | 63,2%; wybrana grupa z materiałem po resekcji. |
+| NN4 | Różnicę proliferacji opisano jako zmianę stadium anatomicznego. | Zachować odrębne cechy raportu. |
+| NN5 | Dwa wyniki z różnych miejsc zastąpiono średnią. | Nie zacierać lokalizacji, czasu i metody. |
+| NN6 | Rozbieżność nazwana automatycznym dowodem określonej etiologii. | Zachować wyniki i pytanie do właściwego konsylium. |
+
+Uczestnik przygotowuje neutralną metrykę dwóch fikcyjnych raportów: miejsce, czas, rodzaj materiału i zakres oceny. Nie pobieramy materiału, nie liczymy komórek, nie określamy indywidualnego grade lub leczenia.
+
+[H5P: cztery pola opisu NET](h5p/06_09_cztery_pola_opisu_net.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Wspólny ponumerowany schemat graficzny, opisy dla tematu; alternatywa w kartach NN1–NN6. Pakiet content-only, renderowanie i import otwarte.
+
+## 25. Uwagi końcowe dla prowadzącego zajęcia
 
 Zajęcia warto zakończyć analizą przypadku, w którym pacjent ma przerzuty w wątrobie, podwyższoną chromograninę A i niejednoznaczny wychwyt w SSTR-PET/CT. Zadaniem uczestników powinno być wskazanie, których informacji brakuje do rozpoznania: potwierdzenia histopatologicznego, oceny Ki-67, panelu immunohistochemicznego, badań ukierunkowanych na zespół hormonalny, oceny czynników zakłócających markery oraz ustalenia, czy wynik zmieni postępowanie.
 
