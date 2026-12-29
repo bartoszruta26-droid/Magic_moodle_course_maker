@@ -251,6 +251,12 @@ Podręcznik [OpenStax Introduction to Philosophy, §5.4](https://openstax.org/bo
 
 Zadanie końcowe: przeredaguj jeden komentarz tak, by nazywał rodzaj wnioskowania, konkretne ograniczenie i możliwą korektę. Zachowana interakcja H5P służy powtórzeniu rubryki. Nie wprowadzamy nowych wag, progów ani zmian w konfiguracji Workshop.
 
+## Etap 12. Kalibracja uzasadnienia, nie tylko punktów
+
+[H5P — kalibracja recenzji](h5p/kalibracja_recenzji.h5p) zawiera trzy decyzje i dziewięć rozbudowanych objaśnień. Po wyborze rozwiązania uczestnik uzupełnia trzy pola: kryterium, fragment ocenianego tekstu i racja. W razie różnicy sum nie zakłada automatycznie błędu konkretnej osoby, a w razie równości sum sprawdza nadal oceny cząstkowe.
+
+**Wariant tekstowy:** przygotuj dwa fikcyjne zapisy recenzji o tej samej sumie punktów, lecz różnym uzasadnieniu. Wskaż pole wymagające wyjaśnienia i sformułuj pytanie do recenzenta. Odrębnie opisz ocenę zgłoszenia i ocenę jakości recenzji. Nie zmieniamy wag, progów, kluczy odpowiedzi ani ustawień Workshop. Grafiki i animacja pozostają zachowane, a odtwarzanie i dostępność wymagają pilotażu.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio, nr 52–55. 1998. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
