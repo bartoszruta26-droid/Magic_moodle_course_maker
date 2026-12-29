@@ -94,6 +94,25 @@ W badaniu nowojorskich dzieci [4] 403 rodziców wypełniło ankietę przesiewow�
 
 248/403 ≈ 61,5% dotyczy etapu wizyty względem ankiet; 239/248 ≈ 96,4% kompletności analizy ekspozycji wśród wizyt; 225/239 ≈ 94,1% dostępności próbek do analiz IgE w analizowanej podgrupie. Nie są to odsetki występowania uczulenia. Zapisz liczebność, jednostkę, przyczynę braku tylko gdy udokumentowana, oraz granicę wniosku. H5P pozostaje powiązany.
 
+## 8. Pracownia F. Okno ekspozycji a późniejsza obserwacja
+
+W kohorcie urodzeniowej URECA [5] z czterech miast USA uwzględniono 560 dzieci z grupy podwyższonego ryzyka astmy. Analiza odnosiła się do ekspozycji w pierwszym roku życia oraz skumulowanej ekspozycji w pierwszych trzech latach. Wzorce zależności z uczuleniem i nawracającym świszczącym oddechem różniły się według okresu i czynnika. U 104 dzieci przeprowadzono dodatkową analizę mikrobiologicznych danych środowiskowych w ramach zagnieżdżonego badania przypadków i kontroli. Wyniki nie uzasadniają celowej ekspozycji dzieci lub dorosłych na alergeny, szkodniki ani drobnoustroje. Obserwacja statystyczna nie stanowi zalecenia profilaktycznego. Potrzebne jest rozróżnienie momentu kontaktu, okresu jego rejestrowania i czasu oceny późniejszego wyniku.
+
+### Stacja F1. Sześć kart czasu i mianownika
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| ED19 | 104 uczestników dodatkowej analizy uznano za nową niezależną kohortę. | Rozpoznać podgrupę projektu URECA. |
+| ED20 | Ekspozycję w pierwszym roku utożsamiono z sumą z trzech lat. | Zachować odrębne przedziały obserwacji. |
+| ED21 | Świszczący oddech zawsze nazwano rozpoznaną astmą. | Odróżnić wynik wybrany w badaniu i diagnozę. |
+| ED22 | Związek odwrotny uznano za dowód skutecznej metody zapobiegania. | Rozpoznać badanie obserwacyjne; nie proponować celowej ekspozycji. |
+| ED23 | Badaną grupę podwyższonego ryzyka uznano za wszystkich noworodków. | Uwzględnić kryteria rekrutacji. |
+| ED24 | Brak wyniku z danego okresu zapisano jako nieobecność czynnika. | Zachować niewiadomą i zakres danych. |
+
+### Stacja F2. Przepływ i kompletność
+
+W publikacji [5] opisano 1850 rodzin na etapie przesiewu, 889 spełniających kryteria i 560 włączonych do kohorty wysokiego ryzyka. Oblicz 889/1850 ≈ 48,1% oraz 560/889 ≈ 63,0%; są to etapy rekrutacji, nie częstość alergii ani zachorowań. Uczestnik sporządza metrykę trzech okresów, zachowując źródło i niewiadome. Nie zbiera danych domowników ani nie wykonuje testów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Housing and health: health risks](https://www.who.int/teams/environment-climate-change-and-health/healthy-urban-environments/housing/health-risks) (EN, informacja instytucjonalna).
@@ -102,5 +121,7 @@ W badaniu nowojorskich dzieci [4] 403 rodziców wypełniło ankietę przesiewow�
 3. Gent JF, et al. Household mold and dust allergens: Exposure, sensitization and childhood asthma morbidity. [Pełny artykuł, tabela 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC3604733/), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji metod lub tabel.
 
 4. Neighborhood differences in exposure and sensitization to cockroach, mouse, dust mite, cat and dog allergens in New York City. [Pełny artykuł, Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC3271316/), EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji metod i tabel.
+
+5. Lynch SV, Wood RA, Boushey H, et al. Effects of early-life exposure to allergens and bacteria on recurrent wheeze and atopy in urban children. J Allergy Clin Immunol. 2014;134(3):593–601.e12. [PMID 24908147](https://pubmed.ncbi.nlm.nih.gov/24908147/), [pełny artykuł](https://pmc.ncbi.nlm.nih.gov/articles/PMC4151305/), EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji procedur.
 
 Źródła zweryfikowano 29.12.2026. Odsyłacze, nie reprodukcje grafik ani kwestionariuszy. Do dalszej rozbudowy i recenzji.
