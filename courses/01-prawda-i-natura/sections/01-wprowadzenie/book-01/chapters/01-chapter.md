@@ -236,6 +236,18 @@ Pakiet wykorzystuje standardowy format H5P content-only i wymaga odpowiednich bi
 
 W zadaniu końcowym uczestnik otrzymuje odpowiedź partnera na jedną kartę, sprawdza poprawność jej przesłanek i wybiera jedno zdanie wymagające doprecyzowania. W informacji zwrotnej opisuje konkretną rozbieżność, przedstawia możliwy kontrprzykład i pozostawia rozmówcy możliwość korekty. Po ponownej, samodzielnej próbie porównuje obie wersje argumentu, zaznaczając, czy zmieniła się tylko forma wypowiedzi, czy również jej przesłanka albo wniosek.
 
+## 5.8. Pracownia autokorekty — trzy granice wiedzy
+
+Rozwinięte objaśnienia [mapy weryfikacji](../../h5p-01/mapa-weryfikacji.h5p) dotyczą dziewięciu możliwych odpowiedzi. Po każdej decyzji przygotuj jedną poprawioną wersję zdania, nie ograniczając się do odnotowania wyniku.
+
+| Modelowe zdanie | Właściwe rozróżnienie |
+|---|---|
+| „Terminarz potwierdza wykonanie spotkania”. | Plan i faktyczne wykonanie są odrębnymi statusami. |
+| „Wiadomość powtórzono trzy razy, więc mamy trzy świadectwa”. | Liczba publikacji nie przesądza o niezależności źródeł. |
+| „Nie znaleźliśmy racji, zatem autor celowo kłamie”. | Brak uzasadnienia nie dowodzi ani fałszu, ani intencji. |
+
+W wariancie tekstowym dopisz do każdego zdania źródło, możliwą korektę, potrzebę sprawdzenia i pozostającą niepewność. Nie używaj rzeczywistych zarzutów wobec innych osób. Zachowano wszystkie klucze i pozostałe zasoby H5P; test renderowania nadal otwarty.
+
 ## 6. Kontrola i dalsze pytania
 
 Przygotuj kartę interpretacji złożoną z pola źródła, treści zdania, zakresu, racji, nieustalonego elementu i wniosku. Przyznaj po 0–2 punkty za poprawność twierdzenia, lokalizację źródła, uzasadnienie, granice i odpowiedzialność w przekazie. Wynik dotyczy zadania, nie osobistych przekonań. Tekstowy projekt ćwiczenia H5P może opierać się na kartach z pracowni A; dodatkowy pakiet binarny opisano w §5.7, a weryfikacja dostępności pozostaje do wykonania. Istniejący quiz sekcji nie został zmieniony.
