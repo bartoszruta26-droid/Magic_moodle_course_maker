@@ -144,6 +144,25 @@ Hayton i wsp. [7] przeanalizowali retrospektywnie dokumentację 711 osób z POCh
 
 W fikcyjnej karcie zapisano 24 zaproszenia, 18 osób z potwierdzonym rozpoczęciem oraz 12 osób z potwierdzonym zakończeniem. W tym modelu etapy są zagnieżdżone. Udział rozpoczęcia wynosi 75%, zakończenia wśród rozpoczynających 66,7%, a wśród zaproszonych 50%. Nie są to dane publikacji [7]. Uczestnik tworzy neutralny zapis czterech pól: etap, data, źródło i nierozwiązana bariera. Nie kontaktujemy się z rzeczywistymi osobami, nie wykonujemy prób oddechowych i nie kwalifikujemy do rehabilitacji. H5P pozostaje powiązany.
 
+## 9. Pracownia F. Udział w rehabilitacji a późniejsze wyniki
+
+Kjærgaard i wsp. [8] przeprowadzili wtórną analizę eksploracyjną badania COPD-EXA-REHAB, obejmującą 70 osób przydzielonych do wczesnej rehabilitacji po zaostrzeniu POChP. Liczba odbytych sesji była związana z mniejszą częstością hospitalizacji w ciągu roku: IRR 0,93 (95% CI 0,88–0,99; p=0,02). Nie wykazano istotnej statystycznie zależności liczby sesji z wynikiem kwestionariusza CAT w kontroli po dwóch miesiącach (p=0,55). Przydział do ramienia badania był losowy, lecz faktyczna liczba sesji nie była losowana. Nie wolno więc traktować tego wyniku jako dowodu, że dodanie jednej sesji zawsze zmniejsza ryzyko danej osoby o siedem punktów procentowych. Różnice w stanie zdrowia, możliwościach uczestnictwa i innych cechach mogą wpływać na obserwowane zależności.
+
+### Stacja F1. Odczyt wyniku
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| MP13 | IRR 0,93 nazwano bezwzględnym spadkiem o 7 punktów procentowych. | Odnosi się do względnej częstości zdarzeń, nie różnicy procentowej ryzyka. |
+| MP14 | Wtórną analizę jednego ramienia opisano jako losowe przydzielenie liczby sesji. | Rozdziel przydział do ramienia i rzeczywistą obecność. |
+| MP15 | Brak istotności wyniku CAT nazwano dowodem braku wpływu. | Zachowaj niepewność i ograniczenie mocy analizy. |
+| MP16 | Osobie przypisano gwarancję uniknięcia hospitalizacji. | Wynik grupowy nie przewiduje indywidualnego losu. |
+| MP17 | Liczba sesji została wpisana jako poprawa kliniczna. | Odróżnij uczestnictwo od wyniku zdrowotnego. |
+| MP18 | Nieznaną przyczynę nieobecności określono jako odmowę. | Zachowaj brak informacji, bez przypisywania motywów. |
+
+### Stacja F2. Mianownik i granica wniosku
+
+W fikcyjnym raporcie porównano 18 zdarzeń w 120 osobomiesiącach z 12 w 100 osobomiesiącach. Częstości wynoszą 0,15 i 0,12 zdarzenia na osobomiesiąc; stosunek drugiej do pierwszej to 0,80. Nie jest to hipotetyczne ryzyko osoby ani wynik publikacji [8]. Zadanie wymaga rozróżnienia liczby zdarzeń, czasu obserwacji, względnej miary i niepewności. Nie ustalamy intensywności rehabilitacji ani nie wykonujemy prób oddechowych. Animowany H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for prevention, diagnosis and management of COPD. 2027 report, v1.1. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
@@ -155,5 +174,7 @@ W fikcyjnej karcie zapisano 24 zaproszenia, 18 osób z potwierdzonym rozpoczęci
 6. [Lack of perceived benefit and inadequate transport influence uptake and completion of pulmonary rehabilitation in people with chronic obstructive pulmonary disease: a qualitative study](https://pubmed.ncbi.nlm.nih.gov/21843834/), EN, abstrakt badania pierwotnego; odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 7. Hayton C, Clark A, Olive S, et al. Barriers to pulmonary rehabilitation: characteristics that predict patient attendance and adherence. Respir Med. 2013;107(3):401–407. [PMID 23261311](https://pubmed.ncbi.nlm.nih.gov/23261311/), DOI 10.1016/j.rmed.2012.11.016. EN, odczyt 29.12.2026, odsyłacz bez reprodukcji dokumentacji.
+
+8. Kjærgaard J, Juhl CB, Lange P, Wilcke T. Adherence to early pulmonary rehabilitation after COPD exacerbation and risk of hospital readmission: a secondary analysis of the COPD-EXA-REHAB study. BMJ Open Respir Res. 2020;7:e000582. doi:10.1136/bmjresp-2020-000582. https://pubmed.ncbi.nlm.nih.gov/32816829/ (EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji).
 
 Dostęp do źródeł: 23 i 29.12.2026. Wymagana niezależna recenzja pulmonologiczna, rehabilitacyjna i dydaktyczna oraz próbny import Moodle. Rozdział jest pierwszą praktyczną częścią modułu 52, nie wyczerpuje całej medycyny pulmonologicznej.
