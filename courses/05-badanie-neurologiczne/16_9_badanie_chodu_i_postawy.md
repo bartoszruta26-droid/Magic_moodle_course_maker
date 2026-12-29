@@ -260,6 +260,21 @@ Przy DP1 stosujemy w ćwiczeniu konwencję dodatniego kosztu pogorszenia: (1,00 
 
 Na karcie przekazu wpisz osobno zastosowaną instrukcję, stan ukończenia oraz dostępność każdego wyniku. Nie przeprowadzaj powtórki bardziej wymagającej próby jedynie w celu uzyskania brakującej liczby. Gdy pojawia się nagłe pogorszenie, stosujemy bramkę bezpieczeństwa z 16.9.2. Ocena uczestnika dotyczy rzetelnej interpretacji zapisu, nie diagnozy zaburzeń poznawczych lub ryzyka upadku.
 
+## 16.9.17. Pracownia G. Prędkość chodu i częstość kroków jako różne wyniki
+
+W badaniu 35 osób z chorobą Parkinsona [18] porównano odtwarzalność prędkości i częstości kroków w określonych warunkach krótkiego pomiaru chodu. Dla prędkości ICC wynosił odpowiednio 0,92 i 0,96, zależnie od warunku tempa, a dla częstości kroków 0,73 i 0,82. Oszacowania minimalnej wykrywalnej zmiany dla prędkości wynosiły 0,22 i 0,23 m/s. Te liczby charakteryzują metodę i populację w badaniu, a nie progi bezpieczeństwa, normy ani kryteria istotnej klinicznie poprawy. W szczególności nie należy przypisywać wysokiej odtwarzalności jednej zmiennej drugiej zmiennej. Nie odtwarzamy zadań na uczestnikach.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| CH1 | Wartość ICC prędkości przypisano częstości kroków. | Zachowaj osobne miary i jednostki. |
+| CH2 | Wartość 0,22 m/s nazwano minimalną korzyścią kliniczną. | Rozróżnij próg błędu pomiarowego i znaczenie dla osoby. |
+| CH3 | Dwa wyniki w różnych warunkach tempa zestawiono bez metryki. | Zachowaj warunki, metodę i datę. |
+| CH4 | Wartość z grupy klinicznej przeniesiono na wszystkich starszych dorosłych. | Ogranicz do konkretnej populacji. |
+| CH5 | Prędkość w m/s przepisano jako liczbę kroków na minutę. | Rozdziel zmienne fizyczne. |
+| CH6 | Brak danych z drugiego pomiaru uznano za brak zmiany. | Pozostaw niewiadomą. |
+
+Fikcyjne odczyty prędkości 0,80 i 0,90 m/s różnią się o 0,10 m/s; nie stanowią danych badania i nie pozwalają określić rzeczywistej poprawy. Uczestnik przygotowuje neutralną metrykę dwóch raportów: jednostka, warunek, data, granica porównania. [H5P: prędkość i częstość](materialy/16_09_predkosc_i_czestosc.h5p) — cztery pola, animacja, trzy pytania; alternatywa tekstowa: karty CH1–CH6. Recenzja i renderowanie pozostają otwarte.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Natural Gait](https://neurologicexam.med.utah.edu/adult/html/gait_normal.html#02), University of Utah i współtwórcy, *Adult NeuroLogic Exam*. Sprawdzono indywidualną sekcję i angielski opis 4 grudnia 2026 r. W opisie odróżnij krok zwykły od warunków porównywania. Wariant tekstowy: przykład A–B i tabela w 16.9.3. Nie jest to polska norma tempa, wskazanie do próby ani próg samodzielności. Odtwarzanie, napisy i język ścieżki niesprawdzone; materiał podlinkowano bez kopiowania.⁴
@@ -293,3 +308,5 @@ Na karcie przekazu wpisz osobno zastosowaną instrukcję, stan ukończenia oraz 
 
 16. Lee J, Park S. Effects of a priority-based dual task on gait velocity and variability in older adults with mild cognitive impairment. J Exerc Rehabil. 2018;14(6):993–997. doi:10.12965/jer.1836402.201. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30656160/). Korea Południowa, abstrakt EN; weryfikacja 26.12.2026.
 17. Canadian Consortium on Neurodegeneration in Aging. Guidelines for Gait Assessments in the CCNA. [Pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6028168/). EN, 2018; weryfikacja 26.12.2026. Użyto do rozróżnienia domen wyniku, nie jako instrukcji samodzielnej próby.
+
+18. [Test-Retest Reliability and Minimal Detectable Change for the 10-Meter Walk Test in Older Adults With Parkinson's disease](https://pubmed.ncbi.nlm.nih.gov/26428902/). EN, abstrakt badania pierwotnego odczytano 29.12.2026.
