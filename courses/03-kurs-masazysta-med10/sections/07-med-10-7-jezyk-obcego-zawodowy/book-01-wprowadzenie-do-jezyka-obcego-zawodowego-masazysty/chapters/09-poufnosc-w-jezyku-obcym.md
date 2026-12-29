@@ -148,6 +148,21 @@ W fikcyjnym modelu dwa teksty zawierają odpowiednio zdania: „The source has n
 
 W 24 fikcyjnych komunikatach 18 zachowuje datę źródłową, 15 właściwie odtwarza status, 12 oba. Oba: 50%; tylko data: sześć; tylko status: trzy; żadne: trzy. Następnie osoba oceniająca sprawdza każdą kartę w obu językach, omawia znaczenie rozbieżności i odnotowuje, co wymaga ponownego potwierdzenia. Ocena dotyczy tłumaczenia i bezpieczeństwa komunikacji, nie zgodności prawnej rzeczywistej placówki. Nie korzystamy z danych pacjentów. H5P pozostaje powiązany.
 
+## 12. Stacja J. Żądanie, odpowiedź i potwierdzony termin
+
+Artykuł 12 ust. 3 RODO [9] dotyczy informacji o działaniach podjętych w odpowiedzi na żądania z art. 15–22. Administrator ma działać bez nieuzasadnionego opóźnienia, najpóźniej w ciągu miesiąca od otrzymania żądania. Jeżeli złożoność lub liczba żądań tego wymaga, okres może zostać przedłużony o dwa miesiące, lecz trzeba poinformować osobę w ciągu pierwszego miesiąca o przedłużeniu i jego przyczynach. Nie jest to automatyczny trzymiesięczny termin dla wszystkich żądań. Ustęp 4 osobno określa informację w przypadku niepodjęcia działań, w tym możliwość skargi i ochrony sądowej. W ćwiczeniu nie rozpatrujemy autentycznych spraw i nie ustalamy terminów operacyjnych placówki.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa EN / PL |
+|---|---|---|
+| CF43 | Otrzymanie nazwano realizacją. | We have received the request; it is not yet resolved. / Otrzymaliśmy żądanie; nie zostało jeszcze rozpatrzone. |
+| CF44 | Przedłużenie uznano za automatyczne. | An extension requires a justified reason. / Przedłużenie wymaga uzasadnienia. |
+| CF45 | Nie przekazano przyczyny. | The reason for the delay needs to be explained. / Należy wyjaśnić przyczynę opóźnienia. |
+| CF46 | Odmowę opisano jako brak odpowiedzi. | The decision and its reasons must be distinguished from silence. / Decyzję i jej uzasadnienie trzeba odróżnić od milczenia. |
+| CF47 | W tłumaczeniu datę otrzymania zastąpiono datą wysłania. | Preserve the date of receipt. / Zachowaj datę otrzymania. |
+| CF48 | Obiecano udostępnić dane bez ustalenia uprawnienia. | The authorised team will verify the request. / Uprawniony zespół zweryfikuje żądanie. |
+
+W modelowym raporcie 20 kart zawiera 16 potwierdzonych dat odbioru i 14 statusów odpowiedzi, 12 oba. Kompletność obu pól: 60%; cztery tylko datę, dwie tylko status, dwie żadne. To sprawdzian języka i dokumentacji, nie ocena dochowania terminu. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji), PL.
@@ -164,6 +179,8 @@ W 24 fikcyjnych komunikatach 18 zachowuje datę źródłową, 15 właściwie odt
 7. EUR-Lex. [RODO, art. 13–14](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/), EN, porównanie z wersją PL [3], odczyt 29.12.2026. Dialogi autorskie; recenzja prawna otwarta.
 
 8. EUR-Lex. [RODO, art. 14, PDF s. 41–42](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32016R0679#page=41), EN, zestawienie PL/EN [3]. Odczyt 29.12.2026. Dialogi i obliczenia autorskie; recenzja prawna otwarta.
+
+9. EUR-Lex. [RODO, art. 12 ust. 3–4, wersja EN/PL](https://eur-lex.europa.eu/legal-content/EN-PL/TXT/?uri=CELEX%3A32016R0679), odczyt 29.12.2026. Dialogi autorskie; recenzja prawna otwarta.
 
 Zastąpiono ogólny szablon zabiegowy materiałem adekwatnym do tytułu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
