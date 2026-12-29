@@ -87,6 +87,23 @@ Przykład notatki: „Osoba zgodziła się na przygotowanie przyborów i wykona�
 
 Kryteria zaliczenia 0–2 pkt w sześciu polach: komunikacja i zgoda, przygotowanie stanowiska, higiena i rozdział materiałów, rozpoznanie możliwości samodzielności, reagowanie na niepokojące obserwacje i dokumentacja. Proponowany próg autorski 10/12, bez błędu krytycznego. Błędem krytycznym jest kontynuowanie czynności bez zgody, opóźnienie pilnej pomocy, świadome użycie nieznanego środka lub zastosowanie ryzykownej procedury bez kwalifikacji. Po informacji zwrotnej uczeń wykonuje nową symulację.
 
+## 7. Pracownia C – plan potrzeb higieny jamy ustnej i jego aktualność
+
+NICE NG48, pkt 1.2.1–1.2.4 [6], odnosi się do potrzeb higieny jamy ustnej mieszkańców placówek opiekuńczych oraz ich dokumentowania w indywidualnym planie. Wskazuje na konieczność uwzględnienia dotychczasowych przyzwyczajeń, możliwości korzystania z pomocy, kontaktu z opieką stomatologiczną i przeglądu planu wtedy, gdy zmieniają się potrzeby. Włączenie bliskich do zbierania informacji zależy od odpowiednich warunków i zgody osoby. Te zalecenia nie przyznają uczestnikowi kursu prawa do badania jamy ustnej, rozpoznawania chorób zębów ani leczenia. W modelu analizujemy fikcyjne opisy potrzeb, potwierdzonych ustaleń i odpowiedzialności.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| P1 | Osoba potrzebuje pomocy w przygotowaniu przyborów, ale nie przy całej czynności. | Zachować dokładny zakres wsparcia. |
+| P2 | W planie wymieniono konsultację stomatologiczną bez potwierdzenia terminu. | Oddzielić plan i wykonany kontakt. |
+| P3 | Zmieniono preferowaną formę wsparcia, kartę pozostawiono bez aktualizacji. | Zapisać aktualną informację i datę. |
+| P4 | Brak wpisu o wcześniejszej konsultacji zinterpretowano jako brak jej wykonania. | Zachować niewiadomą, sprawdzić źródło. |
+| P5 | Bliski uczestniczył wcześniej w opiece, nie ustalono zakresu udostępnienia informacji. | Rozdzielić pomoc i podstawę udostępnienia. |
+| P6 | W fikcyjnym planie zgłoszono niepokojący dyskomfort. | Zachować relację i wskazać właściwą ocenę profesjonalną. |
+
+W 20 fikcyjnych kartach 16 wskazuje potrzebę, 13 datę ostatniego przeglądu, 11 oba. Oba: 55%; tylko potrzeba: 5; tylko data: 2; brak obu: 2. Wskaźnik dotyczy kompletności dokumentu, nie zdrowia jamy ustnej. Uczestnik poprawia dwa zapisy, bez wykonywania czynności pielęgnacyjnych na osobach.
+
+[H5P: cztery pola pielęgnacji](h5p/18_01_cztery_pola_pielegnacji.h5p) — autorska numerowana plansza z hotspotami, wybierane etapy, animacja GIF 3,2 s bez zapętlenia i trzy zadania z objaśnieniami. Alternatywa: preferencje, plan, status i odpowiedzialność. Pakiet content-only; rzeczywista dostępność i renderowanie Moodle do pilotażu.
+
 ## Bibliografia
 
 1. World Health Organization. Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care. 2nd ed. 2025. https://www.who.int/publications/i/item/9789240103726
@@ -95,4 +112,6 @@ Kryteria zaliczenia 0–2 pkt w sześciu polach: komunikacja i zgoda, przygotowa
 4. National Institute for Health and Care Excellence. Pressure ulcers: prevention and management. CG179 [Internet]. https://www.nice.org.uk/guidance/cg179/chapter/Recommendations
 5. National Institute for Health and Care Excellence. Oral health for adults in care homes. NG48 [Internet]. https://www.nice.org.uk/guidance/ng48/chapter/Recommendations
 
-Źródła sprawdzono 24.12.2026. **Status:** praktyczny materiał do niezależnej recenzji pielęgniarskiej i medycznej, sprawdzenia lokalnych procedur oraz próbnego importu Moodle.
+6. NICE. [NG48 1.2.1–1.2.4, PDF s. 8](https://www.nice.org.uk/guidance/ng48/resources/oral-health-for-adults-in-care-homes-pdf-1837459547845#page=8), [s. 9](https://www.nice.org.uk/guidance/ng48/resources/oral-health-for-adults-in-care-homes-pdf-1837459547845#page=9), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji procedur.
+
+Źródła sprawdzono 24 i 29.12.2026. **Status:** praktyczny materiał do niezależnej recenzji pielęgniarskiej i medycznej, sprawdzenia lokalnych procedur oraz próbnego importu Moodle.
