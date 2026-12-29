@@ -163,6 +163,25 @@ Kjærgaard i wsp. [8] przeprowadzili wtórną analizę eksploracyjną badania CO
 
 W fikcyjnym raporcie porównano 18 zdarzeń w 120 osobomiesiącach z 12 w 100 osobomiesiącach. Częstości wynoszą 0,15 i 0,12 zdarzenia na osobomiesiąc; stosunek drugiej do pierwszej to 0,80. Nie jest to hipotetyczne ryzyko osoby ani wynik publikacji [8]. Zadanie wymaga rozróżnienia liczby zdarzeń, czasu obserwacji, względnej miary i niepewności. Nie ustalamy intensywności rehabilitacji ani nie wykonujemy prób oddechowych. Animowany H5P pozostaje powiązany.
 
+## 10. Pracownia G. Nieukończenie programu a nieobecność na spotkaniu
+
+W prospektywnym wieloośrodkowym badaniu Fischera i wsp. [9] uwzględniono 217 skierowanych osób z POChP. Pięćdziesiąt osób nie ukończyło programu (około 23%), a w około połowie tych przypadków przyczyna była medyczna. Autorzy opisali średni udział w 92% planowanych spotkań; około jednej piątej opuszczonych spotkań wiązało się z okolicznościami pozostającymi poza kontrolą pacjentów. Nie można utożsamiać odsetka osób niekończących programu z odsetkiem opuszczonych wizyt. Różne jednostki analizy mogą dawać pozornie odmienne wnioski, nawet w obrębie tej samej populacji. Badane cechy początkowe nie pozwoliły przewidzieć nieukończenia programu; nie oznacza to, że wszelkie predyktory są nieprzydatne w każdej populacji.
+
+### Stacja G1. Mianownik i przyczyna
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| MP19 | Średnią frekwencję 92% nazwano udziałem osób kończących program. | Zachować odrębne miary. |
+| MP20 | Przyczyny medyczne wśród niekończących odniesiono do wszystkich 217 osób. | Ustalić właściwy podzbiór. |
+| MP21 | Ocenę opuszczonych terminów potraktowano jako liczbę osób. | Oddzielić jednostkę spotkania od jednostki uczestnika. |
+| MP22 | Z nieobecności wyprowadzono brak chęci poprawy zdrowia. | Nie przypisywać intencji na podstawie statusu wizyty. |
+| MP23 | Brak predykcji w jednym badaniu nazwano dowodem niemożności przyszłej predykcji. | Ograniczyć wniosek do analizowanych zmiennych i populacji. |
+| MP24 | Zmianę kontaktu organizacyjnego uznano za potwierdzone leczenie. | Zachować status i nie deklarować wyniku klinicznego. |
+
+### Stacja G2. Dwa różne poziomy rachunku
+
+W badaniu [9] 50/217 ≈ 23,0%. Osobno, w abstrakcyjnym modelu 10 osób ma po pięć zaplanowanych spotkań, odbyło się 40 z 50 (80%). Jeśli cztery osoby miały choć jedną nieobecność, udział takich osób wynosi 40%. To różne mianowniki. Nie jest to odtworzenie badania ani zalecenie liczby sesji. Uczestnik zapisuje jednostkę, etap, źródło i niewiadomą. Bez diagnozowania, kwalifikacji do rehabilitacji, kontaktowania się z osobami i wykonywania prób oddechowych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for prevention, diagnosis and management of COPD. 2027 report, v1.1. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
@@ -176,5 +195,7 @@ W fikcyjnym raporcie porównano 18 zdarzeń w 120 osobomiesiącach z 12 w 100 os
 7. Hayton C, Clark A, Olive S, et al. Barriers to pulmonary rehabilitation: characteristics that predict patient attendance and adherence. Respir Med. 2013;107(3):401–407. [PMID 23261311](https://pubmed.ncbi.nlm.nih.gov/23261311/), DOI 10.1016/j.rmed.2012.11.016. EN, odczyt 29.12.2026, odsyłacz bez reprodukcji dokumentacji.
 
 8. Kjærgaard J, Juhl CB, Lange P, Wilcke T. Adherence to early pulmonary rehabilitation after COPD exacerbation and risk of hospital readmission: a secondary analysis of the COPD-EXA-REHAB study. BMJ Open Respir Res. 2020;7:e000582. doi:10.1136/bmjresp-2020-000582. https://pubmed.ncbi.nlm.nih.gov/32816829/ (EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji).
+
+9. Fischer MJ, Scharloo M, Abbink JJ, et al. Drop-out and attendance in pulmonary rehabilitation: the role of clinical and psychosocial variables. Respir Med. 2009;103(10):1564–1571. [PMID 19481919](https://pubmed.ncbi.nlm.nih.gov/19481919/), [DOI](https://doi.org/10.1016/j.rmed.2008.11.020), EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego bez reprodukcji procedur.
 
 Dostęp do źródeł: 23 i 29.12.2026. Wymagana niezależna recenzja pulmonologiczna, rehabilitacyjna i dydaktyczna oraz próbny import Moodle. Rozdział jest pierwszą praktyczną częścią modułu 52, nie wyczerpuje całej medycyny pulmonologicznej.
