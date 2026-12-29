@@ -153,6 +153,25 @@ W *Orientale lumen* nr 12–13 [10] Jan Paweł II opisuje życie monastyczne chr
 
 W 16 modelowych kartach 12 wskazuje gatunek dokumentu, 10 adresata, osiem oba. Oba: 50%; tylko gatunek: cztery; tylko adresat: dwa; żadne: dwie. Przygotuj dwie karty z pojęciami „rozeznanie” i „ojcostwo duchowe”; określ kontekst monastyczny, a nie osobistą sytuację kursanta. Wynik nie ocenia wiary ani przynależności. H5P pozostaje powiązany.
 
+## 12. Pracownia L. Komunia i służba w duchowości wschodniej
+
+W *Orientale lumen* nr 14–15 [11] Jan Paweł II ukazuje duchowość monastyczną jako otwartą na drugiego człowieka i na wspólnotę Kościoła. W tym opisie wewnętrzna droga mnicha nie jest celem samym w sobie; znajduje wyraz również w miłości bliźniego i różnych formach służby. Autor wiąże chrześcijańskie rozumienie osoby z tajemnicą Wcielenia i wspólnotą miłości Trójcy Świętej. Treść tej wypowiedzi jest teologiczna i duchowa, a nie administracyjna. Nie wynika z niej automatyczne uprawnienie do sprawowania urzędu, kierowania wspólnotą lub podejmowania decyzji za inną osobę. Katecheza może wykorzystywać te idee do rozmowy o dobrowolnej pomocy, z zachowaniem specyfiki monastycznej tradycji i właściwego kontekstu kościelnego. Nie odgrywamy modlitw liturgicznych ani nie wprowadzamy uczestników w praktyki ascetyczne.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| TB43 | Pomoc bliźniemu nazwano automatycznym otrzymaniem urzędu. | Rozdziel czyn miłości i status kanoniczny. |
+| TB44 | Z życia monastycznego wyprowadzono obowiązek określonej praktyki dla wszystkich. | Zachowaj kontekst i adresata. |
+| TB45 | Służbę utożsamiono z prawem do dysponowania cudzym życiem. | Pomoc nie znosi autonomii osoby. |
+| TB46 | Jedną lokalną formę pomocy uznano za jedyny wyraz tradycji Wschodu. | Rozpoznaj różnorodność form i czasu. |
+| TB47 | Opis wspólnoty życia potraktowano jako zniesienie różnic liturgicznych. | Zachowaj rozróżnienie między komunią i dziedzictwem. |
+| TB48 | Z wypowiedzi o duchowości wyprowadzono nakaz ujawnienia prywatnej relacji. | Nie wymuszamy osobistego świadectwa. |
+
+### Stacja M. Od lektury do projektu fikcyjnej pomocy
+
+Przygotuj trzy kartoteki: pierwszą dotyczącą teologicznego sensu komunii, drugą dotyczącą historycznego przykładu służby monastycznej, trzecią dotyczącą własnego modelu pomocy edukacyjnej. Wskaż nr 14 lub 15 dokumentu przy odpowiednim polu. W trzeciej karcie oddziel propozycję od wykonania i nie przypisuj jej rangę normy kanonicznej. Przykładowy model: grupa przygotowuje neutralną informację w dwóch językach, uzgadnia jej dostępność, sprawdza poprawność tłumaczenia, ale nie deklaruje dostępności wcześniej niż po potwierdzeniu.
+
+W fikcyjnej próbie 18 kart dwanaście określa zakres pomocy, dziewięć zawiera potwierdzenie wykonania, siedem oba. Oba: 38,9%; tylko zakres: pięć; tylko potwierdzenie: dwa; żadne: cztery. To kontrola dokumentacji, nie miernik miłości ani życia duchowego. Uczestnik poprawia dwa zapisy, zachowując możliwość odmowy i nie oceniając przekonań innych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja 16.12.2026 PL](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), [EN](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html), pięć tradycji, równa godność Kościołów.
@@ -170,5 +189,7 @@ W 16 modelowych kartach 12 wskazuje gatunek dokumentu, 10 adresata, osiem oba. O
 9. Jan Paweł II. [CCEO, kan. 35–38, LA, promulgowany tekst](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf#page=1066), [tekst Vatican.va](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). Odczyt 29.12.2026; aktualizacja prawna i recenzja kanonistyczna pozostają otwarte.
 
 10. Jan Paweł II. [Orientale lumen nr 12–13, EN](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html), 1995, odczyt 29.12.2026. Parafraza i karty autorskie.
+
+11. Jan Paweł II. [Orientale lumen nr 14–15, EN](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html), 1995, odczyt 29.12.2026. Parafraza i karty autorskie.
 
 Odczyt 29.12.2026; publiczne odsyłacze, nie stwierdzono licencji pozwalającej na przedruk. Recenzja i pilotaż Moodle otwarte.
