@@ -1018,6 +1018,25 @@ Rzetelne przygotowanie jest wyrazem szacunku dla pacjenta. Łączy dokładność
 
 ---
 
+
+## Pracownia: dostępność rozmowy i granice oceny kompetencji
+
+Kagan i wsp. [15] w kontrolowanej próbie ocenili szkolenie partnerów rozmowy: 20 wolontariuszy szkolonych oraz 20 z grupy porównawczej. Obserwowano różnice w ocenach sposobu uznawania i ujawniania kompetencji rozmówców z afazją oraz ich udziału w wymianie informacji. Analiza wtórna z 2018 r. [16] opisywała te same 40 par i zwróciła uwagę na pogorszenie części wyników w grupie porównawczej. Nie stanowi to kolejnej niezależnej próby. Wynik dotyczy komunikacji w określonym środowisku, nie pomiaru zdolności rozumienia każdej osoby z afazją ani jej zdolności do podejmowania konkretnej decyzji. Ograniczony dostęp do rozmowy nie upoważnia do ignorowania wyborów pacjenta. Przygotowanie wymaga ustalenia preferowanej formy kontaktu i właściwych zasobów, stosownie do kompetencji zespołu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PR1 | Trudność w wypowiedzi utożsamiono z brakiem rozumienia. | Odróżnij funkcje i ograniczenia dostępności. |
+| PR2 | W raporcie połączono 40 i 40 par jako dwie próby. | Zachowaj powiązanie publikacji. |
+| PR3 | Brak odpowiedzi nazwano odmową. | Oznacz status nieustalony. |
+| PR4 | Wynik komunikacji uznano za rozstrzygnięcie o uprawnieniach. | Potrzebna odrębna, kompetentna ocena. |
+| PR5 | Informację osoby bliskiej przypisano pacjentowi. | Zachowaj odrębne źródła. |
+| PR6 | Nagłe rzeczywiste pogorszenie opóźnia przygotowanie dokumentu. | Natychmiastowa pomoc ma pierwszeństwo. |
+
+W fikcyjnym modelu 20 kart 14 opisuje preferowany kanał, 12 dostępność wsparcia, osiem oba: 40% kompletnych w obu polach. Tylko kanał: 6; tylko wsparcie: 4; brak obu: 2. Uczestnik przygotowuje neutralną metrykę dwóch fikcyjnych komunikatów. Nie wykonujemy badań ani testów na osobach.
+
+[H5P: mapa dostępności rozmowy](h5p/01_05_mapa_dostepnosci_rozmowy.h5p) — cztery pola, animacja i trzy decyzje; alternatywa tekstowa PR1–PR6. Pilotaż i recenzja otwarte.
+
+
 ## Bibliografia i źródła uzupełniające
 
 1. Rzecznik Praw Pacjenta. **Prawo pacjenta do informacji – fundament świadomego leczenia.** Gov.pl, 6 listopada 2025. [https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia)
@@ -1035,5 +1054,8 @@ Rzetelne przygotowanie jest wyrazem szacunku dla pacjenta. Łączy dokładność
 
 13. World Health Organization/The Joint Commission. [Patient Identification, Patient Safety Solutions](https://www.who.int/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf). EN, 2007, dostęp 26.12.2026; materiał porównawczy.
 14. Joint Commission. [Two Patient Identifiers – Understanding the Requirements](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463). EN, dostęp 26.12.2026, standard akredytacyjny USA, nie polska norma.
+
+15. Kagan A, Black SE, Duchan FJ, et al. Training volunteers as conversation partners using Supported Conversation for Adults with Aphasia: a controlled trial. J Speech Lang Hear Res. 2001;44(3):624–638. [PMID 11407567](https://pubmed.ncbi.nlm.nih.gov/11407567/).
+16. Kagan A, Simmons-Mackie N, Victor JC. The Impact of Exposure With No Training: Implications for Future Partner Training Research. J Speech Lang Hear Res. 2018;61(9):2347–2352. [PMID 30208393](https://pubmed.ncbi.nlm.nih.gov/30208393/). EN, abstrakty odczytano 29.12.2026.
 
 **Zasada aktualizacji:** przed wykorzystaniem materiału w praktyce należy sprawdzić aktualne brzmienie polskich przepisów, lokalne procedury identyfikacji, zgody, ochrony danych, kontroli zakażeń, zapobiegania upadkom i postępowania w stanach nagłych. Źródła zagraniczne służą jako materiały porównawcze i edukacyjne, a nie jako podstawa do pomijania krajowych regulacji.
