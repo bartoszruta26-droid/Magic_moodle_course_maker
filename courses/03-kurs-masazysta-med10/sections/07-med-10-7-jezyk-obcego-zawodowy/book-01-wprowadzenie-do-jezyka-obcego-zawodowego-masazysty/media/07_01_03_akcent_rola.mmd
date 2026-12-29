@@ -1,0 +1,24 @@
+%% Oryginalny model językowy, bez dźwięku.
+flowchart LR
+ subgraph R1["record"]
+ w1["record"] -->|rzeczownik| n1["REcord · 1"]
+ w1 -->|czasownik| v1["reCORD · 2"]
+ end
+ subgraph R2["present"]
+ w2["present"] -->|rzeczownik| n2["PREsent · 1"]
+ w2 -->|czasownik| v2["preSENT · 2"]
+ end
+ subgraph R3["object"]
+ w3["object"] -->|rzeczownik| n3["OBject · 1"]
+ w3 -->|czasownik| v3["obJECT · 2"]
+ end
+ subgraph R4["comment"]
+ w4["comment"] -->|rzeczownik| n4["COMment · 1"]
+ w4 -->|czasownik| v4["COMment · 1"]
+ end
+ classDef pisownia fill:#e2e8f0,stroke:#334155,color:#173047
+ classDef pierwszy fill:#dbeafe,stroke:#334155,color:#173047
+ classDef drugi fill:#dcfce7,stroke:#334155,color:#173047
+ class w1,w2,w3,w4 pisownia
+ class n1,n2,n3,n4,v4 pierwszy
+ class v1,v2,v3 drugi
