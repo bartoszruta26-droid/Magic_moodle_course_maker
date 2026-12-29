@@ -111,6 +111,23 @@ W zbiorze A z 80 sztucznych kart 76 jest poprawnie opracowanych (95%), a w zbior
 
 [H5P: cztery pola wiarygodności AI](102_1_technologie_cyfrowe_cztery_pola_weryfikacji.h5p) — cztery klikalne pola, wybór etapów, animacja GIF i trzy zadania z odpowiedziami oraz indywidualnymi objaśnieniami. Alternatywa tekstowa: AI7–AI12. Pakiet content-only, renderowanie, dostępność i import Moodle pozostają do sprawdzenia.
 
+## 8. Pracownia E. Weryfikacja cytowań i rejestr zmian wersji
+
+Profil generatywnej AI NIST [7] w działaniu MS-2.5-003 zaleca sprawdzanie cytowań i przypisanych źródeł podczas oceny ryzyka przed wdrożeniem oraz w toku monitorowania. W §2.8 dokument omawia znaczenie pochodzenia i weryfikowalności informacji. Jest to dobrowolny model zarządzania ryzykiem, a nie polski przepis ani potwierdzenie zgodności klinicznej urządzenia. W dydaktyce stosujemy go do oceny sztucznych materiałów edukacyjnych. Sama obecność poprawnego odsyłacza nie dowodzi, że przypisane mu zdanie jest prawdziwe. Trzeba sprawdzić istnienie źródła, zgodność treści, aktualność i zakres wniosku. Przy zmianie wersji modelu ponowny test powinien zawierać te same, od początku całkowicie syntetyczne karty i jawne reguły oceny; nie wykorzystujemy realnych danych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AI13 | DOI istnieje, ale artykuł dotyczy innego tematu. | Źródło istnieje, lecz nie uzasadnia zdania. |
+| AI14 | Model powtórzył tę samą błędną odpowiedź trzykrotnie. | Powtarzalność nie stanowi dowodu prawdziwości. |
+| AI15 | Nowa wersja poprawiła błędy A, lecz wprowadziła błąd B. | Zapisz poprawę i regresję osobno. |
+| AI16 | Wersję źródła zmieniono bez oznaczenia w raporcie. | Zaktualizuj metrykę przed porównaniem. |
+| AI17 | Model podał nazwę instytucji bez odsyłacza do dokumentu. | Wymagana weryfikacja konkretnego twierdzenia. |
+| AI18 | Materiał uznano za gotowy do indywidualnej opieki bez recenzji. | Nie zmieniaj przeznaczenia; zatrzymaj użycie kliniczne. |
+
+### Stacja F. Macierz zmian w kartach edukacyjnych
+
+W 30 fikcyjnych kartach wersja A ma 24 poprawne odpowiedzi, wersja B 26, wspólnych poprawnych jest 22. Cztery karty poprawiono, dwie uległy regresji, dwie nadal są niepoprawne. Zapisz wzrost samego udziału poprawności z 80% do 86,7%, ale także dwie regresje. Przed decyzją o przydatności dydaktycznej przeanalizuj rodzaj tych regresji, nie tylko średnią. Nie jest to walidacja kliniczna AI. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Ethics and governance of artificial intelligence for health: Guidance on large multi-modal models. ISBN 9789240084759. https://www.who.int/publications/i/item/9789240084759
@@ -120,5 +137,7 @@ W zbiorze A z 80 sztucznych kart 76 jest poprawnie opracowanych (95%), a w zbior
 5. Rozporządzenie (UE) 2026/1744. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601744
 
 6. WHO Regional Office for Europe. [Health data governance in the age of artificial intelligence: policy imperatives for the WHO European Region](https://www.who.int/europe/publications/i/item/WHO-EURO-2025-11462-51234-78079). 20.03.2025, EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji rycin; ćwiczenia i grafika autorskie.
+
+7. NIST. [Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=35), NIST AI 600-1, 2024, §2.8 i MS-2.5-003, EN, doi:10.6028/NIST.AI.600-1. Odczyt 29.12.2026; odsyłacz, nie reprodukcja tabel.
 
 Status: praktyczny szkic do recenzji, aktualnej oceny prawnej i próbnego importu Moodle. Nie testowano na danych pacjentów i nie wdrażano oprogramowania.
