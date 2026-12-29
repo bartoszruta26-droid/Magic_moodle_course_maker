@@ -139,6 +139,21 @@ Compiet i wsp. [8] analizowali internetowe winiety kliniczne dotyczące EKG. W b
 
 Fikcyjny zbiór 20 kart ma 14 zapisów wyboru badania, 13 statusów dalszej czynności, dziesięć obu. Oba: 50%; tylko wybór: cztery; tylko status: trzy; żadne: trzy. To kontrola dokumentacji. Nie wyznaczamy z niej trafności diagnostycznej. H5P pozostaje powiązany.
 
+## Stacja K. Własne określenie osoby zgłaszającej a kategoria zapisu
+
+W retrospektywnym badaniu rozmów z amerykańskim numerem alarmowym [9] przeanalizowano 1261 nagrań dotyczących zgłoszeń możliwego zawału. Ból lub dyskomfort w klatce piersiowej pojawiały się samodzielnie lub wraz z innymi dolegliwościami w 87,0% nagrań. Sam ból w klatce piersiowej wymieniono w 70,8%, natomiast samo określenie zawału w 4,0%. Wartości odnoszą się do określonej próby rozmów, nie do wszystkich potwierdzonych przypadków zawału. Kategoria 87% obejmuje między innymi kategorię 70,8%, nie są to rozłączne grupy. Pierwotne sformułowanie rozmówcy i kategoria przypisana przez system dokumentacji są odrębnymi polami. Ćwiczenie nie dotyczy działania dyspozytorni, rozpoznawania przyczyny objawu ani kwalifikacji do leczenia. W realnym bezpośrednim zagrożeniu zdrowia lub życia należy wezwać pomoc 112/999 bez zwłoki.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RZ49 | 87% i 70,8% potraktowano jako rozłączne kategorie. | Część obserwacji należy do szerszej kategorii. |
+| RZ50 | Wszystkie rozmowy nazwano potwierdzonymi zawałami. | Zachowaj charakter zgłoszeń i zakres badania. |
+| RZ51 | Własne sformułowanie rozmówcy zamieniono na pewną diagnozę. | Oddziel relację od oceny klinicznej. |
+| RZ52 | Milczenie o objawie zapisano jako jego negację. | Status nieustalony. |
+| RZ53 | Dane amerykańskie uznano za protokół polskiej dyspozytorni. | Nie przenoś procedur między jurysdykcjami. |
+| RZ54 | Dokończenie arkusza ma poprzedzać pilną pomoc. | Nie opóźniać pomocy ratunkowej. |
+
+W fikcyjnej próbce 30 zapisów 22 zawierają oryginalną relację, 18 jawnie przypisaną kategorię, 15 oba pola. Oba: 50%; tylko relacja: siedem; tylko kategoria: trzy; żadne: pięć. Służy to kontroli jakości zapisów, nie pomiarowi trafności rozpoznania. H5P pozostaje powiązany.
+
 [Plansza H5P](roznicowanie_objawow.h5p) — cztery klikalne pola, wybór etapów, animacja, trzy pytania decyzyjne. Alternatywa tekstowa: tabela RZ1–RZ6. Renderowanie i Moodle do sprawdzenia.
 
 ## Źródła
@@ -158,3 +173,5 @@ Fikcyjny zbiór 20 kart ma 14 zapisów wyboru badania, 13 statusów dalszej czyn
 7. Haverkamp HT, Fosse SO, Schuster P. Accuracy and usability of single-lead ECG from smartphones — A clinical study. Indian Pacing Electrophysiol J. 2019;19(4):145–149. [PMID 30794928](https://pubmed.ncbi.nlm.nih.gov/30794928/), doi:10.1016/j.ipej.2019.02.006; EN, abstrakt odczytano 29.12.2026.
 
 8. Compiet SAM, Willemsen RTA, Konings KTS, Stoffers HEJH. Competence of general practitioners in requesting and interpreting ECGs - a case vignette study. Neth Heart J. 2018;26:377–384. [PMID 29882041](https://pubmed.ncbi.nlm.nih.gov/29882041/), [PMC6046661](https://pmc.ncbi.nlm.nih.gov/articles/PMC6046661/), EN, abstrakt odczytano 29.12.2026.
+
+9. [9-1-1 Caller-Described Heart Attack Symptoms](https://pubmed.ncbi.nlm.nih.gov/35848225/), PMID 35848225, EN, abstrakt odczytano 29.12.2026. Odsyłacz do badania, bez kopiowania nagrań lub protokołów; niezależna recenzja kliniczna otwarta.
