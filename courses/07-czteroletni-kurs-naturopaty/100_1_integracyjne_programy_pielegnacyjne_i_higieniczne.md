@@ -165,6 +165,25 @@ NICE NG150 [10], pkt 1.2.8 oraz 1.3.1–1.3.4, zwraca uwagę na możliwość pou
 
 W 18 modelowych kartach 13 zawiera potrzebę opiekuna, 11 status wyjaśnienia, osiem oba. Oba: 44,4%; tylko potrzeba: 5; tylko status: 3; brak obu: 2. To miara dokumentacji, nie wyczerpania opiekunów czy skuteczności opieki. Zapisz osobno źródło, właściwą rolę, potwierdzony zakres wsparcia i niewiadomą. Bez ankietowania osób, ocen klinicznych i rzeczywistych kontaktów. H5P pozostaje powiązany.
 
+## 12. Warsztat G – dostępność planowania i rozróżnienie gotowości od możliwości
+
+NICE NG150, punkty 1.3.6–1.3.12 [11], wskazuje znaczenie dostosowania organizacji oceny potrzeb opiekuna do sytuacji i pilności jego potrzeb. Uwzględnia dostępność formy przekazywanej informacji, przygotowanie do spotkania, sieć wsparcia oraz możliwość koordynowania odrębnych ocen, jeśli zainteresowane osoby tego chcą. Nie oznacza to automatycznej zgody na wspólny dokument ani nie pozwala zakładać, że opiekun ma wszystkie potrzebne umiejętności lub chce podejmować każdy rodzaj pomocy. W planowaniu należy rozdzielić deklarowaną gotowość, rzeczywiste możliwości organizacyjne i potwierdzony zakres odpowiedzialności. Brytyjskie obowiązki ustawowe nie stanowią podstawy do samodzielnego rozstrzygania polskich uprawnień socjalnych.
+
+### Stacja G1. Organizacja kontaktu bez założeń
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| G1 | Opiekun zgłasza kolizję spotkania z pracą. | Odnotować potrzebę uzgodnienia terminu zamiast przypisywać brak zainteresowania. |
+| G2 | Udostępniono jedynie formularz trudny do odczytania. | Zapisać potrzebę dostępnego formatu i sposób potwierdzenia odbioru. |
+| G3 | Dwie osoby chcą oddzielnych spotkań, a zapis połączono. | Zachować odrębny zakres informacji i wybory. |
+| G4 | Opiekun deklaruje pomoc, lecz dostępne godziny nie zostały potwierdzone. | Oddzielić gotowość od możliwości i ustalonego zakresu. |
+| G5 | Osoba wspierana ma także innych opiekunów, których rolę pominięto. | Oznaczyć brak informacji o podziale obowiązków. |
+| G6 | Zmieniła się sytuacja rodziny, lecz użyto nieaktualnego planu. | Wskazać konieczność uzgodnienia z właściwym zespołem. |
+
+### Stacja G2. Model kolejki organizacyjnej
+
+W 30 abstrakcyjnych kartach 22 zawierają potwierdzoną preferencję formy spotkania, 19 zawiera informację o dostępności, 15 oba pola. Oba: 50%; tylko preferencja: 7; tylko dostępność: 4; brak obu: 4. To kompletność zapisów, a nie liczba osób wymagających konkretnego wsparcia. Kursant sprawdza rachunek: 15 + 7 + 4 + 4 = 30. Następnie dla dwóch kart przygotowuje neutralną informację przekazywaną koordynatorowi: czego dotyczy ustalenie, kiedy i przez kogo zostało przekazane, co wiadomo i co wymaga potwierdzenia. Ustalony termin nie jest dowodem wykonania spotkania. Wersja robocza dokumentu nie zastępuje potwierdzonych ustaleń. Po dwa punkty za rozróżnienie statusów, dwa za prawidłowe mianowniki i dwa za zachowanie poufności. Nie prowadzimy rzeczywistej oceny opiekunów, instruktażu ani kontaktów z rodzinami. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care. 2nd ed. Geneva: WHO; 2025. https://www.who.int/publications/i/item/9789240103726
@@ -181,5 +200,7 @@ W 18 modelowych kartach 13 zawiera potrzebę opiekuna, 11 status wyjaśnienia, o
 9. WHO. [ICOPE Module 17: Personalised Care Plan, Version 2.0, s. 13 PDF](https://cdn.who.int/media/docs/default-source/mca-documents/ageing/icope-training-programme/revised-modules-19-may-2025/who-icope_m17_personalised-care-plan_fg.pdf#page=13), EN; materiał szkoleniowy, odsyłacz do źródła, odczyt 29.12.2026.
 
 10. NICE. Supporting adult carers. NG150. [Pkt 1.2.8, s. 12](https://www.nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869#page=12), [pkt 1.3.1–1.3.4, s. 14](https://www.nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869#page=14), EN, odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentu.
+
+11. NICE. [Supporting adult carers, NG150, pkt 1.3.6–1.3.12, s. 15](https://www.nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869#page=15), EN, odczyt 29.12.2026, odsyłacz do oficjalnej rekomendacji.
 
 Źródła internetowe sprawdzono 24.12.2026; uzupełnienie 29.12.2026. **Status:** niezależna recenzja pielęgniarska i medyczna, weryfikacja lokalnych procedur oraz import próbny Moodle pozostają do wykonania.
