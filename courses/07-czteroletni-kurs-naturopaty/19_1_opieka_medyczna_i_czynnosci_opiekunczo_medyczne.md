@@ -100,6 +100,21 @@ W papierowej symulacji 20 wiadomości 14 ma potwierdzenie odbioru, 12 ustalony z
 [H5P: mapa przekazania](19_1_opieka_medyczna_i_czynnosci_opiekunczo_medyczne_mapa_przekazania.h5p) — cztery aktywne pola z animacją oraz trzema decyzjami i wyjaśnieniami. Alternatywa: karty OM1–OM6; renderowanie i import otwarte.
 
 
+## 8. Pracownia H. Rozbieżności dokumentów w przejściu między miejscami opieki
+
+WHO w raporcie *Medication safety in transitions of care* [8] wyróżnia proces uzgadniania informacji o lekach podczas przejść między miejscami opieki oraz odrębną ocenę terapeutyczną, której celem jest odpowiedni przyszły plan leczenia. Historia zgłoszona przez osobę może różnić się od zapisu w dokumentacji. Rozbieżność wymaga ustalenia przez właściwy zespół, czy zmiana była zamierzona i udokumentowana, czy jest niezamierzona. Słuchacz kursu nie posiada z samego uczestnictwa kompetencji do uzgadniania terapii, wydawania leków lub modyfikowania zaleceń. W pracowni uczy się rozpoznać rozbieżność w fikcyjnym dokumencie, zachować oba źródła i metrykę wersji oraz wskazać potrzebę profesjonalnego wyjaśnienia. WHO zwraca uwagę także na współpracę z pacjentem oraz jednoznaczne przekazywanie aktualnych informacji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OM7 | Dwie fikcyjne listy mają różne identyfikatory wersji. | Zachowaj obie i odnotuj rozbieżność. |
+| OM8 | Brak uzasadnienia zmiany opisano jako świadomą decyzję kliniczną. | Nie dopisuj intencji; skieruj pytanie do właściwej osoby. |
+| OM9 | Zgłoszenie różnicy uznano za jej wyjaśnienie. | Rozdziel zgłoszenie, odpowiedź i potwierdzony status. |
+| OM10 | Wersję nowszą automatycznie uznano za poprawną. | Data nie dowodzi prawidłowości; potrzebne właściwe ustalenie. |
+| OM11 | Dokumentacja zawiera nazwę niedoprecyzowaną w tłumaczeniu. | Nie zgaduj; zabezpiecz zakres informacji i poproś o wyjaśnienie. |
+| OM12 | W scenariuszu aktualne ciężkie pogorszenie ma czekać na uzupełnienie karty. | W realnym zagrożeniu natychmiast wezwać pomoc 112/999. |
+
+W modelu 24 kart 17 zawiera wersję źródła, 15 potwierdzenie wyjaśnienia, 10 oba. Oba: 41,7%; tylko wersja: siedem; tylko potwierdzenie: pięć; żadne: dwie. Przygotuj neutralną notatkę o niezgodności bez nazw rzeczywistych leków, danych podopiecznego i zaleceń terapeutycznych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. w sprawie szczegółowego wykazu czynności zawodowych osób wykonujących niektóre zawody medyczne. Dz.U. 2025 poz. 626, zał. 5. https://eli.gov.pl/eli/DU/2025/626/ogl
@@ -110,5 +125,7 @@ W papierowej symulacji 20 wiadomości 14 ma potwierdzenie odbioru, 12 ustalony z
 
 6. AHRQ. [TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN.
 7. AHRQ. [TeamSTEPPS: Handoff](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html), EN. Odczyt 29.12.2026; odsyłacze bez reprodukcji rycin i procedur medycznych.
+
+8. WHO. [Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9), 2019, [sekcja 1.2](https://www.who.int/docs/default-source/patient-safety/who-uhc-sds-2019-9-eng.pdf#page=14), EN, odczyt 29.12.2026. Odsyłacz do raportu, bez reprodukowania procedur klinicznych.
 
 Status: pierwsze praktyczne opracowanie podrozdziału 19.1; dalsze tematy procedur tylko w granicach kwalifikacji. Do niezależnej recenzji kliniczno-prawnej i próbnego importu Moodle.
