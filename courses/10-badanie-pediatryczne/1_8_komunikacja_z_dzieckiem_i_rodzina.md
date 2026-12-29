@@ -149,6 +149,27 @@ W ćwiczeniu nie inicjujemy kontaktu z małoletnimi i nie prosimy o zachowanie k
 
 W 16 modelowych kartach 11 określa warunek prywatności, 12 uzgodniony format, dziewięć oba. Oba: 56,25%; tylko prywatność: 2; tylko format: 3; brak obu: 2. To opis dokumentacji, nie ocena bezpieczeństwa konkretnego dziecka. Nie prowadzimy realnych rozmów ani nie zapisujemy danych osobowych. H5P pozostaje powiązany.
 
+## 1.8.8. Pracownia H. Zmienna rola rodziców i opiekunów
+
+NICE NG204, 1.5.1–1.5.6 [8], zwraca uwagę na rolę rodziców i opiekunów oraz na możliwość samodzielnego wyrażania opinii przez dziecko i młodego człowieka. Oczekiwany udział bliskich może zależeć od okoliczności i zmieniać się w czasie. Udział we wspólnej rozmowie nie jest równoznaczny z przeniesieniem wszystkich decyzji na jedną osobę, a wyrażenie opinii nie rozstrzyga samo w sobie formalnego uprawnienia do zgody. Warunki prawne, bezpieczeństwo oraz ochronę dziecka ustala właściwy zespół zgodnie z obowiązującymi w Polsce zasadami.
+
+W zadaniu analizujemy dokumenty opisujące fikcyjne preferencje. Nie nawiązujemy samodzielnego kontaktu z dziećmi, nie organizujemy spotkań na osobności, nie zachęcamy do tajemnicy przed opiekunami i nie kwalifikujemy do żadnej decyzji medycznej.
+
+### Stacja H1. Sześć kart
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| KD31 | Wcześniejszą preferencję udziału opiekuna uznano za niezmienną. | W dokumentacji odróżnić czas i aktualny zakres potrzeb. |
+| KD32 | Wypowiedź rodzica zapisano jako wypowiedź dziecka. | Zachować odrębne źródła. |
+| KD33 | Dziecko ma możliwość wyrażenia opinii, ale w innej formie. | Rozpoznać dostępność formy bez przypisywania braku kompetencji. |
+| KD34 | Opinię utożsamiono z formalną zgodą na każdą czynność. | Odróżnić udział w rozmowie od podstawy prawnej zgody. |
+| KD35 | Brak opiekuna uznano automatycznie za brak jakiegokolwiek wsparcia. | Właściwy zespół ustala bezpieczne, uprawnione możliwości pomocy. |
+| KD36 | Zagrożenie życia w modelu pominięto dla uzupełnienia zapisu preferencji. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+### Stacja H2. Metryka udziału
+
+W 18 modelowych opisach 14 rozróżnia wypowiedzi dziecka i opiekuna, 11 określa aktualną preferencję, dziewięć oba. Oba: 50%; tylko źródła: 5; tylko preferencja: 2; brak obu: 2. To kontrola zapisu, nie ocena rodziny. Uczestnik poprawia dwa fikcyjne rekordy, nazywa niewiadome i właściwą rolę. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ONZ. [Convention on the Rights of the Child](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=4), EN, art. 12–13, 16.
@@ -163,4 +184,6 @@ W 16 modelowych kartach 11 określa warunek prywatności, 12 uzgodniony format, 
 
 7. NICE. NG204, [1.4.8–1.4.10, PDF s. 24](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=24) i [1.4.12–1.4.14, s. 25](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=25), EN, odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
 
-Źródła odczytano 28.12.2026. Cel 2500–3500 słów, niezależna recenzja kliniczna i pedagogiczna oraz test Moodle pozostają otwarte.
+8. NICE. [NG204, 1.5.1–1.5.6, PDF s. 26](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=26), EN, odczyt 29.12.2026; brytyjski kontekst organizacji opieki, odsyłacz bez reprodukcji dokumentu.
+
+Źródła odczytano 28 i 29.12.2026. Cel 2500–3500 słów, niezależna recenzja kliniczna i pedagogiczna oraz test Moodle pozostają otwarte.
