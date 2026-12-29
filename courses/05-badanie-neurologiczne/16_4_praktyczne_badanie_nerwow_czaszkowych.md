@@ -291,6 +291,23 @@ W O5 należy zachować obie wersje i przekazać rozbieżność właściwemu odbi
 
 W notatce do każdej karty umieść trzy pola: strona anatomiczna potwierdzona / sposób jej ustalenia / granica obserwacji. Partner przygotowuje błędną notatkę, która zamienia stronę obrazu na stronę ciała, a drugi uczestnik wskazuje brak i proponuje korektę. Zaliczenie: prawidłowe rozróżnienie perspektyw i uczciwe oznaczenie niepewności w sześciu kartach. Nie wymaga się od uczestnika zgadywania etiologii. Krótki projekt interaktywnego pytania: „Widok lustrzany bez oznaczeń — którą stronę anatomiczną odnotujesz?”. Odpowiedź: nieustaloną, aż do weryfikacji. Nie zapisano nowego pakietu H5P.
 
+## 16.4.20. Pracownia danych. Wynik pola widzenia a granica metody
+
+Kerr i wsp. [11] porównali wyniki konfrontacyjnej oceny pola widzenia z automatyczną perymetrią w prospektywnej próbie 301 oczu u 163 pacjentów poradni okulistycznych. Dla najlepiej wypadającej pojedynczej metody w badaniu podali czułość 74,4% oraz swoistość 93,0%; dla wybranej kombinacji metod odpowiednio 78,3% i 90,1%. Nie są to wyniki wszystkich metod konfrontacyjnych ani uniwersalne własności każdej oceny nerwu II. Efekt zależał od rodzaju, nasilenia i przyczyny ubytku. Obserwacje oczu jednej osoby mogą być zależne. Bez wskazania konkretnego testu i populacji nie można przenosić wartości na indywidualny wynik.
+
+| Karta | Fikcyjna notatka | Rozwiązanie |
+|---|---|---|
+| NC01 | 301 oczu oznaczono jako 301 osób. | Odróżnić jednostkę obserwacji i uczestnika. |
+| NC02 | Czułość 74,4% nazwano prawdopodobieństwem ubytku przy wyniku dodatnim. | To inna miara niż wartość predykcyjna dodatnia. |
+| NC03 | Swoistość 93% przypisano wszystkim ocenianym metodom. | Zachować metodę i zakres oszacowania. |
+| NC04 | Wynik bez odchyleń uznano za wykluczenie każdej patologii. | Uwzględnić ograniczoną czułość. |
+| NC05 | Wzrost czułości opisano jako wzrost obu parametrów. | Porównaj również zmianę swoistości. |
+| NC06 | Brak zapisu metody nazwano dowodem prawidłowej oceny. | Oznaczyć brak; nie dopowiadać wyniku. |
+
+W abstrakcyjnym modelu 100 obserwacji ze stanem A, 75 z wynikiem dodatnim daje czułość 75%; w 100 obserwacjach bez A, 90 z wynikiem ujemnym daje swoistość 90%. Wartości są fikcyjne, nie stanowią rekonstrukcji badania [11]. Uczestnik wskazuje oba mianowniki i granice wnioskowania. Nie wykonujemy żadnych badań wzroku ani nie ustalamy rozpoznań. Przy rzeczywistym nagłym ubytku widzenia lub innych objawach udaru należy wezwać pilną pomoc 112/999.
+
+**Interakcja do pilotażu:** [Cztery pola opisu nerwów czaszkowych](h5p/16_04_cztery_pola_opisu_nerwow_czaszkowych.h5p) — klikalna infografika, cztery etapy i animacja z alternatywą tekstową, trzy zadania interpretacyjne. Grafiki autorskie, modelowe, bez danych pacjentów. Renderowanie, import i recenzja kliniczna pozostają otwarte.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i opisów wydawcy: 3 grudnia 2026 r. Materiały używane przez odnośnik, nie kopiowane. Odtwarzanie i napisy dla poszczególnych nagrań nie zostały potwierdzone. Uczestnik może wykonać zadanie bez filmu, korzystając z tabel i ćwiczeń w rozdziale.
@@ -314,3 +331,4 @@ Sprawdzenie adresów i opisów wydawcy: 3 grudnia 2026 r. Materiały używane pr
 8. Edlow JA, Carpenter C, Akhter M, Khoujah D, Marcolini E, Meurer WJ, i wsp. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department. Acad Emerg Med. 2023;30(5):442–86. doi:10.1111/acem.14728.
 9. American Speech-Language-Hearing Association. Swallowing Screening [Internet]. ASHA Practice Portal; [cyt. 2026 gru 3]. Dostęp: https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/swallowing-screening.
 10. Dziewas R, Michou E, Trapl-Grundschober M, Lal A, Arsava EM, Bath PM, i wsp. European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia. Eur Stroke J. 2021;6(3):LXXXIX–CXV. doi:10.1177/23969873211039721.
+11. Kerr NM, Chew SSL, Eady EK, Gamble GD, Danesh-Meyer HV. Diagnostic accuracy of confrontation visual field tests. Neurology. 2010;74(15):1184–1190. [PMID 20385890](https://pubmed.ncbi.nlm.nih.gov/20385890/), doi:10.1212/WNL.0b013e3181d90017. EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego bez reprodukcji procedur.
