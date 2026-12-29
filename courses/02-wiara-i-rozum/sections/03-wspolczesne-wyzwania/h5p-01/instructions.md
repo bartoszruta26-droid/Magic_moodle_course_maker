@@ -169,3 +169,7 @@ Przygotuj trzy modelowe widoki: domyślny, tekst powiększony do 200%, szerokoś
 ### Stacja R. Matryca zakresu testu
 
 Trzy fikcyjne warianty widoku i cztery funkcje dają 12 odrębnych komórek kontrolnych. Jeśli wykonano 7, a 6 z nich spełnia warunek, zasięg testu wynosi 7/12, wynik wśród wykonanych 6/7. Pozostałe pięć pozostaje niezweryfikowane. Nie przedstawiamy tych liczb jako wyników prawdziwego renderera. Właściwy pilotaż pozostaje otwarty, wszystkie pakiety i istniejące warunki ocen niezmienione. Źródła W3C WAI odczytano 28.12.2026.
+
+## Pracownia W — wyjaśnianie błędów w obliczeniu przesunięcia widma
+
+W [ćwiczeniu H5P](przesuniecie_widma.h5p) poszerzono informację zwrotną dla dziewięciu odpowiedzi. Porównaj zmianę długości fali z ilorazem i względną zmianą: 550 − 500 = 50 nm, 550/500 = 1,1, z = 0,1. Przy 400 nm i z = 0,2 wynik 480 nm można sprawdzić odwrotnie: (480−400)/400 = 0,2. Wyjaśnienie rozróżnia też błąd jednostki od nieuprawnionego wniosku filozoficznego. [Glosariusz NASA](https://science.nasa.gov/universe/glossary/) przedstawia odrębne mechanizmy przesunięcia ku czerwieni: związane z ruchem, grawitacją oraz ekspansją przestrzeni. Dydaktyczny rachunek sam nie identyfikuje mechanizmu ani nie uzasadnia wniosku metafizycznego. Źródło odczytano 29.12.2026. Ocena odpowiedzi, kolejność i konfiguracja pozostają bez zmian; pilotaż renderowania jest otwarty.
