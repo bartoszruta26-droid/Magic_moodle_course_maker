@@ -339,3 +339,22 @@ Sprawdzenie adresów i metadanych: **4 grudnia 2026 r.** Filmy odsyłają do wyd
 18. Agency for Healthcare Research and Quality. [TeamSTEPPS Measurement](https://www.ahrq.gov/teamstepps-program/curriculum/implement/pre/measure.html) [Internet]. Dostęp 26 grudnia 2026 r.; EN. Odsyłacz do opisu obserwacji, bez kopiowania formularza.
 
 **Przed użyciem dydaktycznym:** trener powinien uzgodnić scenariusz alarmowy z lokalną procedurą, potwierdzić zakres przygotowania uczestników, przeprowadzić niezależną recenzję kliniczną kart i skontrolować sposób rozdzielenia odpowiedzi w Moodle. Dodatkowo należy sprawdzić, czy odtwarzacz i materiały tekstowe są dostępne dla docelowych osób, a wymaganie filmu nie obniża możliwości wykonania ćwiczenia. Do ćwiczeń po odprawie służy 21 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**, a odpowiedzi do ćwiczeń otwartych znajdują się w 16.12.13. Do celów pilotażowych czytnik ekranu powinien odczytać znaczenie grafiki i tabel w kolejności tekstu. Publikacja robocza nie jest zatwierdzeniem klinicznym.
+
+## 16.12.16. Stacja dokumentacyjna: jakość przekazania a błąd medyczny
+
+Starmer i wsp. [PMID 25372088](https://pubmed.ncbi.nlm.nih.gov/25372088/) oceniali kompleksowy program przekazywania informacji w dziewięciu szpitalach pediatrycznych, obejmujący szkolenia, obserwację, ujednoliconą komunikację i działania podtrzymujące wdrożenie. W 10 740 hospitalizacjach odnotowano spadek częstości błędów z 24,5 do 18,8 na 100 hospitalizacji oraz zdarzeń niepożądanych możliwych do uniknięcia z 4,7 do 3,3 na 100 hospitalizacji. To porównanie okresów przed i po wdrożeniu całego programu, nie randomizowany test jednego formularza. Wyniku nie przenosimy automatycznie na kurs neurologiczny ani pojedyncze przekazanie. W symulacji sprawdzamy tylko komunikację na fikcyjnych kartach, nie podejmujemy indywidualnych decyzji klinicznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| SP1 | 10 740 hospitalizacji nazwano liczbą unikatowych pacjentów. | Zachowaj jednostkę analizy publikacji. |
+| SP2 | 24,5 błędu na 100 hospitalizacji uznano za odsetek osób z błędem. | Częstość zdarzeń nie jest automatycznie odsetkiem osób. |
+| SP3 | Wynik programu przypisano jednemu skrótowi komunikacyjnemu. | Rozpoznaj wieloskładnikowy charakter wdrożenia. |
+| SP4 | Różnicę przed–po uznano za dowód skuteczności w każdej placówce. | Wskaż ograniczenia projektu i zakres populacji. |
+| SP5 | Fikcyjna karta zawiera zalecenie bez statusu wykonania. | Zachowaj odrębne pola i jawnie zaznacz niewiadomą. |
+| SP6 | Aktualne zagrożenie ma czekać na ćwiczenie przekazania. | Pilna pomoc 112/999 w rzeczywistym zagrożeniu ma pierwszeństwo. |
+
+Różnica częstości błędów wynosi 5,7 zdarzenia na 100 hospitalizacji; względny spadek 5,7/24,5 ≈ 23,3%. Nie jest to 23,3 punktu procentowego przeżycia. Przygotuj fikcyjne przekazanie, w którym odróżniasz fakt, źródło, niewiadomą i potwierdzony odbiór. Oceniający sprawdza poprawność jednostek i treści bez wykonywania badania neurologicznego.
+
+[H5P: cztery pola przekazania](h5p/16_12_cztery_pola_symulacji.h5p) — cztery klikane pola, etapy, animacja GIF, tekstowa alternatywa oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa: karty SP1–SP6. Autorski pakiet content-only, import i dostępność pozostają do sprawdzenia.
+
+Źródło: Starmer AJ i wsp. Changes in medical errors after implementation of a handoff program. N Engl J Med. 2014;371:1803–1812. [PMID 25372088](https://pubmed.ncbi.nlm.nih.gov/25372088/), EN, abstrakt odczytano 29.12.2026.
