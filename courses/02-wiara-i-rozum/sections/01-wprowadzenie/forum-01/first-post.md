@@ -161,11 +161,33 @@ Wybierz fikcyjny dokument opisany przez prowadzącego jako tekst historyczny, ut
 
 W próbnej ocenie dwóch odpowiedzi recenzent zapisuje jedno mocne uzasadnienie i jedno pytanie do każdej, odnosząc uwagi do tekstu, nie do osoby. Dopiero po sprawdzeniu kontekstu może zaproponować poprawkę. Dodatkowa pracownia nie zmienia czterech wypowiedzi, kryteriów ani wagi forum. Zachowany H5P służy powtórzeniu mapy dialogu; nowe karty stanowią pracę pisemną, nie opublikowane wpisy.
 
+## 11. Pracownia pojęć – trwałość znaczenia i historyczność języka
+
+W *Fides et ratio* 95–96 [11] Jan Paweł II podejmuje problem relacji między historycznym kontekstem wypowiedzi a jej prawdziwością i zakresem. W odniesieniu do definicji doktrynalnych zwraca uwagę na kulturowe uwarunkowania słów oraz trwałość wyrażanej prawdy w katolickiej perspektywie. Nie oznacza to, że każdy termin używany w różnych epokach ma dokładnie to samo znaczenie. Nie oznacza również, że każda różnica słownictwa sama w sobie dowodzi sprzeczności. W praktyce forum trzeba zrekonstruować sens dwóch wypowiedzi, metrykę źródła i pytanie, którego dotyczą. Dopiero wtedy można badać zgodność lub konflikt argumentów.
+
+### Stacja A. Nazwać różnicę
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| A25 | Termin w historycznym tekście ma dwa współczesne odpowiedniki. | Zapisz kontekst i zakres każdego odpowiednika. |
+| A26 | Różnicę brzmienia dwóch przekładów nazwano automatycznie sprzecznością. | Porównaj znaczenie całych twierdzeń. |
+| A27 | To samo słowo występuje w dwóch epokach, lecz ma odmienną funkcję. | Nie utożsamiaj samych etykiet; ustal sposób użycia. |
+
+### Stacja B. Granice wniosku
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| A28 | Z historyczności sformułowania wyprowadzono wniosek o jego fałszywości. | Oddziel opis genezy od uzasadnienia tezy. |
+| A29 | Autor przypisał współczesne znaczenie dawnej definicji bez źródła. | Zabezpiecz cytowalny kontekst i oznacz niepewność. |
+| A30 | Recenzent domaga się deklaracji wiary zamiast uzasadnienia interpretacji. | Zastosuj kryteria analizy źródła, nie oceny przekonań. |
+
+Uczestnik formułuje jedno pytanie porównawcze oraz propozycję poprawy atrybucji. Ocena dotyczy metryki, kontekstu, znaczenia i jawności granicy wniosku. Nie zmieniamy wymaganej liczby wypowiedzi, rubryki ani wagi forum. Zachowany H5P służy powtórzeniu mapy dialogu. Ćwiczenie pozostaje projektem, bez publikacji rzeczywistych wpisów.
+
 ## Źródła
 
 1. Augustyn z Hippony. De doctrina christiana, II, 40. https://www.newadvent.org/fathers/12022.htm
 2. Tomasz z Akwinu. Summa contra Gentiles, I, 3 i 7. https://www.corpusthomisticum.org/scg1001.html
-3. Jan Paweł II. Fides et ratio. 1998, 38–43. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+3. Jan Paweł II. Fides et ratio. 1998, 32–34 i 38–43. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 4. Benedykt XVI. Meeting with the representatives of science, University of Regensburg. 12.09.2006. https://www.vatican.va/content/benedict-xvi/en/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html
 5. Benedykt XVI. General Audience. 20.09.2006. https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html
 
@@ -176,5 +198,7 @@ W próbnej ocenie dwóch odpowiedzi recenzent zapisuje jedno mocne uzasadnienie 
 
 9. Sobór Watykański II. [Dei Verbum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html), nr 12, EN.
 10. Międzynarodowa Komisja Teologiczna. [Theology Today: Perspectives, Principles and Criteria](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20111129_teologia-oggi_en.html), 2011, EN.
+
+11. Jan Paweł II. *Fides et ratio*, 95–96. [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), [LA](https://www.vatican.va/content/john-paul-ii/la/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), [ES](https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html). Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Odsyłacze [9–10] odczytano 27.12.2026. Źródła sprawdzono podczas opracowywania sekcji 01; Augustyna, Tomasza i audiencję Benedykta XVI sprawdzono ponownie 26.12.2026. Materiał forum wymaga jeszcze recenzji i próby importu.
