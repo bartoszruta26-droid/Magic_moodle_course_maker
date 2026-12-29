@@ -81,6 +81,21 @@ Sellyn i wsp. [5] przeanalizowali 36 publikacji dotyczących porównania pomiar�
 
 31/36 × 100 = 86,1%; 5/36 = 13,9%. Są to udziały publikacji względem zdefiniowanego kryterium raportowania, nie udziały pacjentów. Przygotuj dwie fikcyjne metryki artykułu: pierwszą z pełną charakterystyką i nieznaną miarą zgodności, drugą z podaną miarą i brakującym opisem populacji. Wskaż, o jaką informację należałoby uzupełnić każdą kartę. H5P pozostaje powiązany.
 
+## Stacja M. Powtarzalność między obserwatorami a zgodność z odniesieniem
+
+Russo i wsp. [6] przeanalizowali retrospektywnie w jednym ośrodku 320 zmian czerniaka pierwotnego skóry potwierdzonych histopatologicznie. Dwóch doświadczonych radiologów oceniało niezależnie obrazy UHFUS. Dla grubości zmiany raportowano zgodność między obserwatorami ICC = 0,96 (95% CI 0,95–0,97), dla średnicy poziomej ICC = 0,94. Porównanie grubości z histopatologią oceniono odrębnymi miarami, w tym współczynnikiem zgodności Lina (CCC = 0,95 dla obu obserwatorów) i analizą różnic, ze średnim dodatnim obciążeniem wynoszącym +0,12 i +0,10 mm. Zgodność między osobami analizującymi obraz nie jest tym samym co zgodność metody z niezależnym odniesieniem. Badanie ograniczono do potwierdzonych zmian, więc nie wyprowadzamy z jego wyników klasyfikacji dowolnego ogniska. Nie bada ono palpacyjnej spoistości lub ruchomości. Nie stosujemy parametrów klinicznych ani progów decyzji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OG61 | ICC 0,96 uznano za 96% prawidłowych rozpoznań. | Rozdziel miarę powtarzalności i rozpoznawanie. |
+| OG62 | CCC przypisano powtarzalności dwóch radiologów zamiast porównaniu metod. | Zachowaj relację i odniesienie. |
+| OG63 | Średnie obciążenie przedstawiono jako błąd każdej pary. | Różnice indywidualne mogą się różnić. |
+| OG64 | 320 zmian opisano jako próbę przesiewową ogółu populacji. | To wybrane, potwierdzone zmiany w jednym ośrodku. |
+| OG65 | Dwa wyniki tego samego obserwatora nazwano zgodnością między obserwatorami. | Rozróżnij typ powtarzalności. |
+| OG66 | Wniosek metodologiczny potraktowano jako podstawę diagnozy. | Nie oceniamy rzeczywistych ognisk. |
+
+0,12 − 0,10 = 0,02 mm różnicy średnich obciążeń w tym badaniu. Nie jest to różnica pomiarów konkretnej zmiany. Przygotuj dwie fikcyjne metryki: pierwszą dla porównania obserwatorów, drugą dla porównania metody z odniesieniem. Wskaż jawnie jednostkę, parametry oraz niewiadome. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [From Ultrasound to Histopathology: Agreement Analysis and Depth Correction Model for Basal Cell Carcinoma Using a Portable 20 MHz High-Frequency Ultrasound Device](https://pubmed.ncbi.nlm.nih.gov/41975691/), PMID 41975691, EN, abstrakt odczytano 29.12.2026. Ćwiczenie autorskie; bez reprodukcji rycin.
@@ -92,3 +107,5 @@ Sellyn i wsp. [5] przeanalizowali 36 publikacji dotyczących porównania pomiar�
 4. Moisoiu A i wsp. [Wersja online first, s. 2–3: Patients, Results](https://www.medultrason.ro/medultrason/index.php/medultrason/article/download/4540/2567#page=2), EN, doi:10.11152/mu-4540, odczyt 29.12.2026. Ta sama publikacja co [3], odsyłacz bez reprodukcji rycin i procedur.
 
 5. Sellyn GE, Lopez AA, Ghosh S, et al. High-frequency ultrasound accuracy in preoperative cutaneous melanoma assessment: A meta-analysis. J Eur Acad Dermatol Venereol. 2025;39:86–96. [PMID 38967397](https://pubmed.ncbi.nlm.nih.gov/38967397/), [PMC11664467](https://pmc.ncbi.nlm.nih.gov/articles/PMC11664467/), EN, doi:10.1111/jdv.20179. Abstrakt odczytano 29.12.2026; odsyłacze bez reprodukcji rycin.
+
+6. Russo A, Patanè V, Di Maio A, et al. Beyond Breslow Thickness: Reproducibility and Histopathologic Concordance of Ultra-High-Frequency Ultrasound in Primary Cutaneous Melanoma. Diagnostics (Basel). 2026;16(20):3416. [PMID 42938255](https://pubmed.ncbi.nlm.nih.gov/42938255/), [PMC13703478](https://pmc.ncbi.nlm.nih.gov/articles/PMC13703478/), doi:10.3390/diagnostics16203416, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji rycin i procedur.
