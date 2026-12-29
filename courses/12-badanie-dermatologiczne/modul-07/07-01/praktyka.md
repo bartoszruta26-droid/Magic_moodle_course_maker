@@ -113,3 +113,18 @@ W 20 czysto fikcyjnych notatkach 12 ma opis powierzchni, dziewięć podaje źró
 ## Stacja O. Różne rozstępy
 
 Dla abstrakcyjnych zestawów współczynników A: 0,72; 0,75; 0,78 i B: 0,25; 0,50; 0,84 oblicz rozstępy: A = 0,06; B = 0,59. Nie są to dane [9], lecz ćwiczenie rachunkowe. Nie traktujemy rozstępu jako przedziału ufności ani oceny indywidualnej. Popraw dwa dokumenty, zachowując cechę, miejsce, metodę, jednostkę i ograniczenie. H5P pozostaje powiązany.
+
+## Stacja P. Zakres mierzonej cechy
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| BP43 | W tabeli ICC unaczynienia wstawiono do kolumny grubości. | Wrócić do definicji mierzonej cechy. |
+| BP44 | Zgodność między oceniającymi zastąpiła wynik powtórzeń. | Zachować dwa odrębne oszacowania. |
+| BP45 | Wysoki ICC opisano jako dowód wykonalności wszystkich pomiarów. | Ustalić ilość danych brakujących oraz przyczyny. |
+| BP46 | Wyniki blizn pooparzeniowych rozszerzono na każdą zmianę skórną. | Wskazać badaną populację i ograniczenie uogólnienia. |
+| BP47 | Trzech oceniających uznano za trzy niezależne kohorty. | Rozróżnić osoby badane i osoby oceniające. |
+| BP48 | Wynik instrumentalny potraktowano jako podstawę rozpoznania palpacyjnego. | Nie zastępować walidacji jednej metody wynikiem innej. |
+
+## Stacja Q. Wykonalność a zgodność
+
+W modelowych raportach 24 z 30 kart zawierają dwie wartości cechy A, a 18 z 30 kart dwie wartości cechy B. Kompletność par wynosi odpowiednio 80% i 60%; różnica 20 punktów procentowych. Nie są to dane [10]. Nie wiemy, czy brakujące pary wynikają z właściwości obiektu, problemów technicznych lub innych przyczyn. Nie można obliczyć ICC z samego odsetka kompletności. Uczestnik wskazuje właściwy mianownik i ograniczenie, bez pomiarów, oceny blizn lub proponowania terapii. H5P pozostaje powiązany.

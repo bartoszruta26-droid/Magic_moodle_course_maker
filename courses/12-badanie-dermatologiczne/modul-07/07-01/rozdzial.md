@@ -66,6 +66,10 @@ Peperkamp i wsp. [9] badali 49 zdrowych uczestników, analizując sześć okolic
 
 [Stacje N–O](praktyka.md#stacja-n-odrębne-właściwości) dotyczą wyłącznie czytania syntetycznych raportów. Nie wykonujemy pomiarów mechanicznych ani prób rozciągania skóry.
 
+## 7.1.10. Odtwarzalność cech blizny: różnice między wskaźnikami
+
+Gankande i wsp. [10] ocenili przy użyciu DermaLab Combo cechy blizn pooparzeniowych u 30 osób, z udziałem trzech oceniających. Dla unaczynienia zakres ICC między oceniającymi wynosił 0,66–0,84, natomiast przy powtarzanych pomiarach 0,29–0,42. Dla grubości raportowano odpowiednio 0,86–0,96 i 0,92–0,97. Autorzy wskazali trudności techniczne w uzyskaniu części pomiarów, zwłaszcza dotyczących podatności mechanicznej. Nie jest to porównanie diagnostycznej trafności palpacji, a wyniki nie oznaczają, że każdy pomiar był możliwy. Zwróć uwagę na odmienny zakres populacji względem badania [9]. [Stacje P–Q](praktyka.md#stacja-p-zakres-mierzonej-cechy) służą wyłącznie interpretacji dokumentów. Nie badamy blizn ani nie stosujemy urządzeń.
+
 ## Źródła
 
 1. DermNet. [Examination of the skin](https://dermnetnz.org/cme/principles/examination-of-the-skin), EN, opis zakresu cech i zgody; odsyłacz bez reprodukcji procedur.
@@ -83,5 +87,7 @@ Peperkamp i wsp. [9] badali 49 zdrowych uczestników, analizując sześć okolic
 8. Bunn DK, Hooper L. Signs and Symptoms of Low-Intake Dehydration Do Not Work in Older Care Home Residents-DRIE Diagnostic Accuracy Study. J Am Med Dir Assoc. 2019;20(8):963–970. [PMID 30872081](https://pubmed.ncbi.nlm.nih.gov/30872081/), EN, odczyt 29.12.2026. Odsyłacz do badania pierwotnego bez reprodukcji procedur.
 
 9. Peperkamp K, Verhulst AC, Tielemans HJP, et al. The inter-rater and test-retest reliability of skin thickness and skin elasticity measurements by the DermaLab Combo in healthy participants. Skin Res Technol. 2019;25(6):787–792. [PMID 31106915](https://pubmed.ncbi.nlm.nih.gov/31106915/), doi:10.1111/srt.12718. EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego.
+
+10. Gankande TU, Duke JM, Danielsen PL, et al. Reliability of scar assessments performed with an integrated skin testing device — the DermaLab Combo. Burns. 2014;40(8):1521–1529. [PMID 24630817](https://pubmed.ncbi.nlm.nih.gov/24630817/), doi:10.1016/j.burns.2014.01.025. EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego, bez reprodukcji procedury.
 
 Recenzja kliniczna i dydaktyczna oraz Moodle otwarte.
