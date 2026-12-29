@@ -647,4 +647,6 @@ Proponowany wymiar: 240 godzin (120 teorii, 120 praktyki).
 
 ### 24.11. Egzamin teoretyczny
 
+- [Opracowanie pojęciowe i pracownia papierowa 24.11](24_11_egzamin_teoretyczny.md) — do recenzji.
+
 ### 24.12. Portfolio
