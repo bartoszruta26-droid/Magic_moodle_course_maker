@@ -151,6 +151,21 @@ Eliason i wsp. [9] zbadali 115 kolejnych osób z klinicznie określonym jednostr
 
 W osobnym fikcyjnym modelu 20 par: 12 ma kategorię A po stronie pierwszej, dziesięć po drugiej, osiem w obu. Tylko pierwsza: cztery; tylko druga: dwa; żadna: sześć. Obie: 40% par. Ten rachunek pokazuje, jakie informacje wnosi rzeczywista tabela sparowana. Nie jest rekonstrukcją wyników badania [9]. Zapisz metrykę obserwacji, strony i brakujących danych; H5P pozostaje powiązany.
 
+## 13. Stacja M. Dolegliwość bez uchwytnej nieprawidłowości w danej metodzie
+
+W przekrojowym badaniu Kumar i wsp. [10] w Indiach u 105 spośród 208 osób z reumatoidalnym zapaleniem stawów odnotowano ból barku. W podgrupie 105 osób autorzy opisali zapalenie kaletki podbarkowo-podnaramiennej u 50, podkruczej u 35 i zapalenie błony maziowej u 16. U 36 osób zgłaszających ból nie stwierdzono nieprawidłowości w użytej metodzie obrazowania. Nie oznacza to, że dolegliwość była nierzeczywista albo że wszystkie jej przyczyny wykluczono. Nie traktujemy wymienionych kategorii strukturalnych jako rozłącznych, jeżeli nie znamy pełnej tabeli nakładania się cech, i nie utożsamiamy wyników SPADI, relacji o bólu i opisu struktury. Badanie przekrojowe nie rozstrzyga kierunku zależności i nie jest podstawą do samodzielnej kwalifikacji do leczenia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| KB43 | 105 osób z bólem uznano za całą próbę 208 osób. | Zachowaj podgrupę. |
+| KB44 | 50/105 nazwano udziałem wszystkich badanych. | Mianownikiem są osoby zgłaszające ból. |
+| KB45 | 50, 35 i 16 zsumowano jako liczbę różnych osób. | Nieznane współwystępowanie cech. |
+| KB46 | 36 braków uchwytnych zmian uznano za 36 osób bez bólu. | Dolegliwość i wynik obrazowania to odrębne informacje. |
+| KB47 | Związek z wynikiem funkcjonalnym nazwano dowodem jednej przyczyny. | Projekt przekrojowy nie rozstrzyga przyczynowości. |
+| KB48 | Wynik publikacji wykorzystano do nakazania terapii. | Decyzja wymaga indywidualnej oceny. |
+
+105/208 ≈ 50,5% próby zgłaszało ból, a 36/105 ≈ 34,3% podgrupy z bólem nie miało uchwytnej nieprawidłowości w zastosowanej metodzie. W fikcyjnej karcie zapisz osobno relację, wynik i ograniczony zakres interpretacji. Nie przeprowadzamy rzeczywistej oceny, badania obrazowego ani kwestionariusza. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NHS. [Bursitis](https://www.nhs.uk/conditions/bursitis/), EN.
@@ -168,3 +183,5 @@ W osobnym fikcyjnym modelu 20 par: 12 ma kategorię A po stronie pierwszej, dzie
 8. Naranjo A, Marrero-Pulido T, Ojeda S, et al. Abnormal sonographic findings in the asymptomatic arthritic shoulder. Scand J Rheumatol. 2002;31(1):17–21. [PMID 11922195](https://pubmed.ncbi.nlm.nih.gov/11922195/), doi:10.1080/030097402317255318, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji procedur i rycin; recenzja kliniczna otwarta.
 
 9. Eliason A, Harringe M, Engström B, Sunding K, Werner S. Bilateral ultrasound findings in patients with unilateral subacromial pain syndrome. Physiother Theory Pract. 2022;38(13):2568–2579. [PMID 34402715](https://pubmed.ncbi.nlm.nih.gov/34402715/), doi:10.1080/09593985.2021.1962462, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji procedur i rycin; recenzja kliniczna otwarta.
+
+10. Kumar G, Kumar R, Singh A, et al. Shoulder Pain in Rheumatoid Arthritis: Ultrasound Findings and Clinical Correlations. Cureus. 2025;17(5):e84228. [PMID 40525077](https://pubmed.ncbi.nlm.nih.gov/40525077/), doi:10.7759/cureus.84228, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji procedur, rycin i kwestionariuszy; recenzja kliniczna otwarta.
