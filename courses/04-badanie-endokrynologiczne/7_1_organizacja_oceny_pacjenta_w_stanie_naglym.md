@@ -1364,7 +1364,7 @@ D. Przekazanie danych według ISBAR.
 
 4. National Institute for Health and Care Excellence. **Acutely ill adults in hospital: recognising and responding to deterioration.** Clinical guideline CG50. Opublikowano 25.07.2007; aktualne rekomendacje i informacje o nadzorze należy sprawdzać na stronie NICE. Dostęp: https://www.nice.org.uk/guidance/cg50/chapter/recommendations
 5. Royal College of Physicians. **National Early Warning Score (NEWS2): Standardising the assessment of acute-illness severity in the NHS.** London: RCP; 2017, z późniejszymi materiałami wdrożeniowymi. Dostęp: https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
-6. National Institute for Health and Care Excellence. **Sepsis: recognition, diagnosis and early management.** Guideline NG51. Dostęp: https://www.nice.org.uk/guidance/ng51
+6. National Institute for Health and Care Excellence. NG51 — dokument historyczny; [informacja o zastąpieniu przez trzy wytyczne](https://www.nice.org.uk/guidance/ng51/update/ng51-update-1/documents/evidence-review). Aktualne odsyłacze: [NG253](https://www.nice.org.uk/guidance/ng253/resources/suspected-sepsis-in-people-aged-16-or-over-recognition-assessment-and-early-management-pdf-66144015386053), [NG254](https://www.nice.org.uk/guidance/ng254/resources/suspected-sepsis-in-under-16s-recognition-diagnosis-and-early-management-pdf-66144017065669), [NG255](https://www.nice.org.uk/guidance/ng255/resources/suspected-sepsis-in-pregnant-or-recently-pregnant-people-recognition-diagnosis-and-early-management-pdf-66144018745285). EN, wydania odczytane 29.12.2026; bez reprodukcji procedur.
 
 ### System ratownictwa i informacje krajowe
 
@@ -1402,3 +1402,24 @@ D. Przekazanie danych według ISBAR.
 9. Materiał należy aktualizować po zmianie wytycznych, procedur i przepisów.
 
 **Zasada końcowa:** w stanie nagłym najpierw rozpoznaje się zagrożenie i uruchamia pomoc, następnie porządkuje ocenę według ABCDE, wykonuje czynności w granicach kompetencji, ponownie ocenia odpowiedź i zapewnia ciągłość opieki. Rozpoznanie endokrynologiczne jest ważne, ale nie może opóźniać zabezpieczenia podstawowych funkcji ani przesłaniać innych, równie pilnych przyczyn pogorszenia stanu pacjenta.
+
+---
+
+## 22. Pracownia dokumentacyjna: aktualność źródła i zakres populacji
+
+Aktualizacja źródłowa 29.12.2026: NICE zastąpił NG51 trzema odrębnymi dokumentami dotyczącymi podejrzenia sepsy: NG253 dla osób od 16. roku życia poza ciążą i okresem niedawnej ciąży, NG254 dla osób poniżej 16 lat poza tym kontekstem oraz NG255 dla osób w ciąży lub niedawno w ciąży [6]. Właściwe źródło zależy od populacji, a nie od samego wspólnego tytułu choroby. CG50, zalecenie 1.8 [4], wskazuje niezależne znaczenie obawy klinicznej przy uruchamianiu reakcji w warunkach szpitalnych dla dorosłych. Nie przenosimy progów, algorytmów ani zasad organizacji z zagranicznych dokumentów bez uwzględnienia polskiego porządku, lokalnych procedur i kompetencji.
+
+W ćwiczeniu nie wykonujemy pomiarów, nie korzystamy z rzeczywistych danych i nie podejmujemy decyzji o leczeniu. Analizujemy dokumenty i fikcyjne metryki.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| OE1 | W wykazie źródeł NG51 oznaczono jako aktualny dokument. | Zachować informację historyczną i wskazać właściwe dokumenty zastępujące. |
+| OE2 | Dokument dotyczący dorosłych wykorzystano jako uniwersalny dla dzieci. | Rozpoznać populację i odrębny zakres NG254. |
+| OE3 | W opisie niedawnej ciąży pominięto odrębny kontekst źródła. | Zaznaczyć NG255 jako dokument odpowiedni do tej populacji. |
+| OE4 | Niski wynik skali wykorzystano do zignorowania zgłoszonego pogorszenia. | Zachować obawę kliniczną jako ważną informację; nie opóźniać właściwej pomocy. |
+| OE5 | Dawny wynik przepisano jako aktualną obserwację. | Oddzielić datę pomiaru, odczytu i bieżącej relacji. |
+| OE6 | Informację o przekazaniu sprawy uznano za potwierdzenie przejęcia odpowiedzialności. | Rozróżnić wysłane zgłoszenie i potwierdzony odbiór. |
+
+Na dwóch fikcyjnych kartach określ populację, właściwe źródło, czas i status przekazu. Brak danych nie jest wynikiem prawidłowym. W faktycznym zagrożeniu życia należy bezzwłocznie wezwać 112/999.
+
+[H5P: cztery pola aktualności i eskalacji](h5p/07_01_cztery_pola_aktualnosci.h5p) — cztery klikalne pola, wybór etapów, animacja GIF 3,2 s i trzy decyzje z indywidualnymi wyjaśnieniami. Alternatywa tekstowa: tabela OE1–OE6. Pakiet content-only, autorski wspólny szablon graficzny, renderowanie i import do sprawdzenia. Recenzja specjalistyczna pozostaje otwarta.

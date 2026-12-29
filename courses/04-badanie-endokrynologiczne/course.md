@@ -988,6 +988,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 ## Moduł 7. Stany nagłe i pilne w endokrynologii
 
 ### 7.1. Organizacja oceny pacjenta w stanie nagłym
+- [Rozdział i pracownia](7_1_organizacja_oceny_pacjenta_w_stanie_naglym.md) · [H5P do pilotażu](h5p/07_01_cztery_pola_aktualnosci.h5p)
 - Wstępna ocena według schematu ABCDE
 - Ocena drożności dróg oddechowych i wydolności oddechowej
 - Ocena krążenia, perfuzji i stanu neurologicznego
