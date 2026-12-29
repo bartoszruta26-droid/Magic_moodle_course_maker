@@ -132,6 +132,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 5.3.2. Ocena zapalenia
 - 5.3.3. Porównanie okolic
 
+[Teoria](modul-05/05-03/rozdzial.md)
+
 ## Moduł 6. Morfologia wykwitów
 
 ### 6.1. Zmiany płaskie i lite
