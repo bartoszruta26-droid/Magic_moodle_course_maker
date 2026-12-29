@@ -56,9 +56,30 @@ Z 24 modelowych notatek 18 ma określone miejsce, 16 czas, a 13 oba pola. Oba: 5
 
 **Interaktywna plansza:** [Cztery pola ekspozycji domowej](h5p/02_09_cztery_pola_ekspozycji_domowej.h5p) — hotspoty, animowana sekwencja, trzy wybory z wyjaśnieniami. Alternatywa: tabela w sekcji 2 oraz karty ED1–ED6. Pakiet do pilotażu, renderowanie Moodle niezweryfikowane.
 
+## 6. Pracownia D. Źródło środowiskowe, uczulenie i objawy
+
+Gent i wsp. [3] badali 1233 dzieci w wieku szkolnym z astmą w Connecticut i Massachusetts, w okresie miesięcznej obserwacji. W projekcie oddzielnie oceniano składniki środowiska domowego, uczulenie i przebieg objawów. W tabeli 1 odnotowano atopię u 810 spośród 1233 uczestników. To nie oznacza, że każdy z nich był uczulony na każdy badany alergen. Wynik środowiskowy nie jest wynikiem immunologicznym, a uczulenie nie jest automatycznie przyczyną każdego objawu. Wnioski z badania dzieci z istniejącą astmą dotyczą analizowanych związków z jej przebiegiem, nie częstości nowych rozpoznań w całej populacji. Nie odtwarzamy metod pobierania próbek i nie proponujemy celowej ekspozycji.
+
+### Stacja D1. Rozróżnienie trzech rodzajów danych
+
+| Karta | Fikcyjny materiał | Rozwiązanie |
+|---|---|---|
+| ED7 | Informację o obecności czynnika w pomieszczeniu wpisano jako potwierdzenie uczulenia. | Oddziel ekspozycję i stan immunologiczny. |
+| ED8 | Atopię opisano jako uczulenie na wszystkie składniki kurzu. | Zachowaj definicję badanej właściwości. |
+| ED9 | Wyniki u dzieci z astmą przedstawiono jako ryzyko zachorowania wszystkich dzieci. | Zachowaj kryterium włączenia i cel obserwacji. |
+| ED10 | Brak raportu środowiskowego oznaczono jako brak kontaktu. | Nie zastępuj brakujących danych zerem. |
+| ED11 | Wynik dotyczący jednego okresu przypisano całemu rokowi. | Podaj miesiąc obserwacji i ograniczenie. |
+| ED12 | Zależność grupową uznano za rozpoznanie przyczyny u konkretnej osoby. | Zachowaj potrzebę właściwej oceny. |
+
+### Stacja D2. Brakujące informacje i mianownik
+
+W tabeli 1 liczby dotyczące palenia w domu wynoszą 1092 odpowiedzi przeczące i 123 twierdzące. Razem 1215, czyli o 18 mniej niż cała próba. Iloraz 123/1215 ≈ 10,1% dotyczy dostępnych odpowiedzi, a 123/1233 ≈ 10,0% całej liczebności. Nie uznajemy 18 braków za brak ekspozycji. Oblicz również 810/1233 ≈ 65,7% dla atopii. Zapisz miarę, źródło i niewiadome. Nie jest to ankieta własnego mieszkania ani ocena zdrowia uczestników. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Housing and health: health risks](https://www.who.int/teams/environment-climate-change-and-health/healthy-urban-environments/housing/health-risks) (EN, informacja instytucjonalna).
 2. Indoor allergens, asthma, and asthma-related symptoms among adolescents in Wuhan, China. 2004. [Pełny artykuł, EN](https://pmc.ncbi.nlm.nih.gov/articles/PMC1626161/) (badanie pierwotne z Chin).
+
+3. Gent JF, et al. Household mold and dust allergens: Exposure, sensitization and childhood asthma morbidity. [Pełny artykuł, tabela 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC3604733/), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji metod lub tabel.
 
 Źródła zweryfikowano 29.12.2026. Odsyłacze, nie reprodukcje grafik ani kwestionariuszy. Do dalszej rozbudowy i recenzji.
