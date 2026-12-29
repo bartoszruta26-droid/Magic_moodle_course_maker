@@ -1161,7 +1161,24 @@ W badaniu klinicznym należy dążyć do rzetelności i pokory diagnostycznej: o
 
 ---
 
-## 25. Bibliografia i źródła edukacyjne
+## 25. Pracownia dokumentacyjna: zgodność opisów odruchów
+
+Litvan i wsp. [6] porównali oceny czterech neurologów u 80 osób (40 przed szkoleniem i 40 po nim). Autorzy stwierdzili większą powtarzalność ocen tego samego obserwatora niż zgodność między obserwatorami. Manschot i wsp. [22], badając dwie grupy po 50 osób oraz dwie skale, odnotowali najwyższy współczynnik kappa równy 0,35. Stam i van Crevel [23] opisali rozbieżność co najmniej dwóch stopni w 28% ze 160 obserwowanych odruchów; różnicę ocen obecności asymetrii w 45% z 80 par. Różne skale, protokoły i grupy ograniczają bezpośrednie porównanie badań. Wyniki dotyczą powtarzalności ocen, nie trafności rozpoznawania konkretnej choroby.
+
+| Karta | Fikcyjny problem dokumentacyjny | Rozwiązanie |
+|---|---|---|
+| OG1 | Dwa opisy zawierają różne nazwy skali. | Zachować obie nazwy; nie wykonywać automatycznego przeliczenia. |
+| OG2 | Wynik jednego obserwatora powtarza się, ale drugi opis różni się. | Rozróżnić zgodność wewnątrz- i międzyobserwatorową. |
+| OG3 | Stopnie uznano za wartości interwałowe. | Zachować porządkowy charakter kategorii. |
+| OG4 | W zestawieniu liczba par odruchów zastępuje liczbę osób. | Wskazać właściwy mianownik i zależność obserwacji. |
+| OG5 | W dwóch zapisach nie podano daty ani warunków. | Nie przypisywać rozbieżności zmianie stanu zdrowia. |
+| OG6 | Kappa została przedstawiona jako miara trafności diagnozy. | Rozdzielić zgodność i trafność; nie wyciągać wniosku klinicznego. |
+
+W 40 fikcyjnych parach zapisów 26 kategorii jest zgodnych, 14 różni się. Odsetek zgodności wynosi 65%; nie jest to współczynnik kappa, do którego potrzebne są rozkłady kategorii obu oceniających. Nie rozstrzygamy poprawności badania ani przyczyny klinicznej. Zadania opierają się wyłącznie na danych papierowych; praktyczne badanie wymaga nadzoru kwalifikowanego prowadzącego.
+
+[H5P: cztery pola zgodności opisu odruchów](h5p/08_02_cztery_pola_zgodnosci_opisu_odruchow.h5p) — cztery hotspoty, wybierane etapy, animacja GIF 3,2 s bez zapętlenia oraz trzy decyzje z indywidualną informacją zwrotną. Alternatywa tekstowa: skala → obserwator → porównanie → granice. Pakiet content-only, rendering i dostępność Moodle do sprawdzenia.
+
+## 26. Bibliografia i źródła edukacyjne
 
 1. Rodriguez-Beato FY, De Jesus O. Physiology, Deep Tendon Reflexes. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; aktualizacja 28 sierpnia 2023. Dostęp: https://www.ncbi.nlm.nih.gov/books/NBK562238/
 2. Ooi Lin-Wei, Xian Leonard Leong Sang, Shen Vincent Tee Wei, Chuan Chee Yong, Halim Sanihah Abdul, Ghani Abdul Rahman Izani, Idris Zamzuri, Abdullah Jafri Malin. Deep Tendon Reflex: The Tools and Techniques. What Surgical Neurology Residents Should Know. Malays J Med Sci. 2021;28(2):48–62. doi:10.21315/mjms2021.28.2.5. https://pmc.ncbi.nlm.nih.gov/articles/PMC8075597/
@@ -1184,6 +1201,11 @@ W badaniu klinicznym należy dążyć do rzetelności i pokory diagnostycznej: o
 19. Palmer E, Ashby P. Evidence that a long latency stretch reflex in humans is transcortical. J Physiol. 1992;449:429–440. https://pmc.ncbi.nlm.nih.gov/articles/PMC1176087/
 20. Eccles RM, Lundberg A. Supraspinal control of interneurones mediating spinal reflexes. J Physiol. 1959;147(3):565–584. https://pmc.ncbi.nlm.nih.gov/articles/PMC1357103/
 21. National Institute of Neurological Disorders and Stroke. Materiały dotyczące badania neurologicznego i odruchów – zasoby edukacyjne. https://www.ninds.nih.gov/
+
+22. Manschot S, van Passel L, Buskens E, Algra A, van Gijn J. Mayo and NINDS scales for assessment of tendon reflexes: between observer agreement and implications for communication. J Neurol Neurosurg Psychiatry. 1998;64(2):253–255. doi:10.1136/jnnp.64.2.253. https://pubmed.ncbi.nlm.nih.gov/9489542/
+23. Stam J, van Crevel H. Reliability of the clinical and electromyographic examination of tendon reflexes. J Neurol. 1990;237(7):427–431. doi:10.1007/BF00314735. https://pubmed.ncbi.nlm.nih.gov/2273412/
+
+Badania 6, 22 i 23: zweryfikowane abstrakty EN 29.12.2026; odsyłacze do źródeł pierwotnych, bez reprodukcji materiału.
 
 ### Materiały wideo do nauki techniki
 
