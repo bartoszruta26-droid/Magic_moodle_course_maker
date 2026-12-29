@@ -132,6 +132,25 @@ NICE NG204 w pkt 1.5.4–1.5.6 [6] podkreśla rozwijanie możliwości udziału d
 
 W 20 modelowych kartach 14 wskazuje preferowaną osobę wspierającą, 12 status dostępności, osiem oba. Oba: 40%; tylko preferencja: 6; tylko status: 4; brak obu: 2. Nie jest to miara zaspokojenia potrzeb dzieci. Zanotuj role, zakres wsparcia, potwierdzone ustalenia i niewiadome. Nie rozmawiamy z rzeczywistymi dziećmi, nie oceniamy zgody ani nie wykonujemy badań. H5P pozostaje powiązany.
 
+## 1.9.8. Pracownia H. Rola personelu i zmieniające się potrzeby wsparcia
+
+NICE NG204, pkt 1.5.8–1.5.10 [7], wskazuje na potrzebę wyjaśnienia dziecku dostępnych form pomocy ze strony personelu i umożliwienia wyrażenia własnych preferencji. Znaczenie ma również jasne przedstawienie roli danego pracownika oraz informacja o dalszym postępowaniu z przekazaną uwagą. Potrzeba wsparcia nie jest stałą właściwością osoby. W fikcyjnych zapisach oddzielamy to, co dziecko zgłasza, od ustaleń organizacyjnych. Kontakt z kolejnym członkiem zespołu nie powinien automatycznie oznaczać, że wcześniejsze pytanie zostało rozwiązane.
+
+### Stacja H1. Sześć kart organizacyjnych
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| KB31 | W planie nie przedstawiono dziecku roli osoby wspierającej. | Uzupełnić informację o funkcji i zakresie pomocy. |
+| KB32 | Wczoraj dziecko prosiło o objaśnienia ustne, dziś o obraz i krótkie zdania. | Oznaczyć obie daty, respektować aktualną preferencję. |
+| KB33 | Przekazanie prośby innemu pracownikowi oznaczono jako jej realizację. | Oddzielić przekazanie, przyjęcie i rozwiązanie. |
+| KB34 | Dziecko zgłasza dyskomfort, a karta zawiera jedynie założenie osoby dorosłej. | Zachować odrębne źródło relacji. |
+| KB35 | Zapowiedziano wsparcie, którego dostępność jest nieznana. | Oznaczyć status jako niepotwierdzony, nie obiecywać. |
+| KB36 | W fikcyjnym opisie występuje bezpośrednie zagrożenie. | Przy rzeczywistym zagrożeniu niezwłoczna pomoc 112/999. |
+
+### Stacja H2. Dokumentacyjna kontrola obiegu
+
+W 18 modelowych kartach 14 wskazuje rolę pracownika, 11 opisuje status wsparcia, dziewięć zawiera oba pola. Oba: 50%; tylko rola: 5; tylko status: 2; żadnego: 2. Popraw dwa zapisy, uwzględniając aktualne życzenie, odpowiedzialność i niewiadomą. Nie oceniamy dojrzałości, zdolności do zgody ani nie kontaktujemy się z rzeczywistymi dziećmi. To wskaźnik dokumentacyjny, nie ocena opieki. H5P pozostaje uzupełnieniem tekstu.
+
 ## Źródła
 
 1. WHO. [Paediatric emergency triage, assessment and treatment: care of critically-ill children](https://www.who.int/publications/i/item/9789241510219), 2016, EN; przeznaczenie kliniczne dla właściwego personelu, odsyłacz bez reprodukcji procedur.
@@ -144,5 +163,7 @@ W 20 modelowych kartach 14 wskazuje preferowaną osobę wspierającą, 12 status
 5. NICE. [NG204, 1.3.1–1.3.4, s. 20–21](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=20), [s. 21](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=21), EN. Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 6. NICE. [NG204, pkt 1.5.4–1.5.6, s. 26](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=26), EN, odczyt 29.12.2026, odsyłacz bez reprodukcji dokumentu.
+
+7. NICE. [NG204, 1.5.8–1.5.10, s. 27](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=27), EN, odczyt 29.12.2026. Odsyłacz do finalnej rekomendacji, bez reprodukcji procedur.
 
 Odczyt 29.12.2026. Projekt wymaga recenzji pediatrycznej i dydaktycznej; pilotaż Moodle pozostaje otwarty.
