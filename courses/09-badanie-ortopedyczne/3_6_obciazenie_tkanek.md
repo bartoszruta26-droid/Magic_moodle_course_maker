@@ -68,9 +68,28 @@ Sztywność strukturalna jest opisywana przez zależność zmiany siły od przem
 W abstrakcyjnym modelu A zmiana siły o 6 umownych N odpowiada zmianie długości o 3 mm, a w B o 2 mm. Nachylenia odcinków wynoszą odpowiednio 2 i 3 N/mm. Nie są to dane ludzkich tkanek. Rachunek nie wyznacza modułu materiału bez dodatkowych danych geometrycznych. Uczestnik sporządza metrykę jednostek, źródła i ograniczeń, bez prób fizycznych. H5P pozostaje powiązany.
 
 
+## 3.6.5. Pracownia D. Powtarzalność pomiaru a rzeczywista zmiana
+
+Badanie powtarzalności oszacowań długości jednostki mięśniowo-ścięgnistej podczas chodu (PMID 34619612) obejmowało dziesięciu zdrowych dorosłych [4]. Autorzy porównali zmienność w obrębie sesji oraz między sesjami. W abstrakcie podano, że dla większości wielkości błąd wewnątrz sesji był mniejszy niż 2,2 mm, z wyjątkiem długości pęczków mięśniowych (3,1 mm); największy błąd między sesjami odnotowano dla absolutnych długości jednostki mięśniowo-ścięgnistej (5,6 mm). Są to miary zmienności właściwe tej metodzie, badanej populacji i warunkom. Nie są progami urazu, zmian klinicznie istotnych czy tolerowanego obciążenia. Nie należy też automatycznie utożsamiać miary rozproszenia powtórzeń z granicą wykrywalności zmiany indywidualnej.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OT13 | Błąd między sesjami nazwano błędem pojedynczego odczytu. | Ustalić, jakie powtórzenia i obserwacje składają się na miarę. |
+| OT14 | Dane dziesięciu zdrowych osób przypisano wszystkim pacjentom. | Zachować charakterystykę próby i ograniczenie uogólniania. |
+| OT15 | Raport zamienia długość bezwzględną na zmianę względem początku. | Rozdziel zmienne, nawet jeśli jednostki są takie same. |
+| OT16 | Krótkie odchylenie w jednej sesji uznano za trwałą zmianę strukturalną. | Nie utożsamiać zmienności pomiaru z przebudową tkanek. |
+| OT17 | Błąd w mm nazwano naprężeniem w MPa. | Wartości nie są porównywalne wymiarowo. |
+| OT18 | Z opublikowanego błędu skonstruowano indywidualny próg rehabilitacyjny. | Nie stosować do decyzji klinicznych. |
+
+### Stacja E. Rozróżnienie różnicy i niepewności
+
+Fikcyjny, abstrakcyjny model ma dwa zapisane wyniki długości: 102 mm i 104 mm. Różnica wynosi 2 mm. Jeżeli nie podano warunków powtarzalności tej metody, nie można określić, czy różnica odzwierciedla zmianę modelu czy zmienność pomiarową. Nie wstawiaj do tej karty wartości błędu z obcego badania. Uczestnik sporządza metrykę wyniku: definicja zmiennej, jednostka, źródło, warunki porównania, niewiadome. Oceniający sprawdza poprawność arytmetyczną i zachowanie granic interpretacyjnych. Żadnych pomiarów fizycznych nie wykonujemy.
+
 ## Bibliografia
 
 1. OpenStax. [University Physics Volume 1, 12.3 Stress, Strain, and Elastic Modulus](https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus), EN.
 2. [Structural and material properties of human foot tendons](https://pubmed.ncbi.nlm.nih.gov/27280323/). EN, abstrakt badania pierwotnego. Odczyt obu 29.12.2026; bez reprodukcji procedur.
 
 3. Maganaris CN, Paul JP. In vivo human tendon mechanical properties. J Physiol. 1999;521 Pt 1:307–313. [PMID 10562354](https://pubmed.ncbi.nlm.nih.gov/10562354/), [PMC2269645](https://pmc.ncbi.nlm.nih.gov/articles/PMC2269645/). EN, abstrakt odczytano 29.12.2026; bez reprodukcji procedur.
+
+4. [The reliability of measuring medial gastrocnemius muscle-tendon unit lengths during gait](https://pubmed.ncbi.nlm.nih.gov/34619612/), PMID 34619612, 2021, EN. Abstrakt odczytano 29.12.2026; bez reprodukcji procedury. Przykłady liczbowe w stacji E są autorskie.
