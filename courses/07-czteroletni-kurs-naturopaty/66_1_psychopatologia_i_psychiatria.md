@@ -111,6 +111,25 @@ Moduł WHO QualityRights dotyczący wspieranego podejmowania decyzji [8] oraz ma
 
 W 15 wymyślonych kartach kontaktowych 11 zawiera alternatywny format, osiem informację o dobrowolności, sześć oba pola. Oba: 6/15 = 40%; tylko format: 5; tylko dobrowolność: 2; brak obu: 2. To audyt treści, nie ocena zdolności do podejmowania decyzji. Zapisz osobno informację dostarczoną, preferencję, zaakceptowaną formę wsparcia i niewiadomą. Nie zbieraj rzeczywistych danych ani nie prowadź rozmów diagnostycznych. W przypadku faktycznego bezpośredniego zagrożenia życia pomoc alarmowa 112/999 ma pierwszeństwo przed ćwiczeniem.
 
+## 8. Pracownia F. Dostęp do pomocy: bariera organizacyjna i odpowiedzialność
+
+WHO w *Guidance on mental health policy and strategic action plans*, modułach 1 i 3 z 2025 r. [10–11], podkreśla rolę polityk opartych na prawach, uczestnictwa osób z doświadczeniem trudności psychicznych oraz współpracy różnych obszarów życia społecznego. Na użytek warsztatu rozróżniamy potrzebę osoby, barierę w uzyskaniu wsparcia i rzeczywisty zakres możliwości placówki. Nie każda trudność organizacyjna jest objawem zaburzenia psychicznego. Dostęp do informacji, transportu, odpowiedniego kanału kontaktu i bezpiecznego miejsca może stanowić osobny problem. WHO przedstawia ramy polityki publicznej, nie instrukcje indywidualnego leczenia ani wykładnię polskiego prawa.
+
+### Stacja F1. Projekt karty dostępu
+
+| Karta | Fikcyjny materiał | Rozwiązanie |
+|---|---|---|
+| PP13 | Brak możliwości dojazdu nazwano brakiem chęci uzyskania pomocy. | Oddziel barierę transportową od domniemanej intencji. |
+| PP14 | Punkt wsparcia wymaga połączenia głosowego, osoba preferuje pismo. | Ustal, czy istnieje równoważny kanał kontaktu. |
+| PP15 | W ulotce przypisano kursowi uprawnienia do terapii. | Uczciwie opisz granice działalności edukacyjnej. |
+| PP16 | Organizator uznał liczbę udostępnionych informacji za liczbę osób objętych leczeniem. | Rozróżnij etap informacji od świadczenia. |
+| PP17 | Osobie przypisano potrzebę pomocy na podstawie miejsca zamieszkania. | Nie zastępuj indywidualnej deklaracji stereotypem. |
+| PP18 | Projekt programu ogłoszono jako działający bez weryfikacji dostępności. | Zapisz stan i warunek potwierdzenia. |
+
+### Stacja F2. Audyt organizacyjny
+
+W 25 wymyślonych kartach 19 zawiera informację o zakresie pomocy, 16 sprawdzony kanał, 14 oba. Oba: 56%; tylko zakres: 5; tylko kanał: 2; żadne: 4. To wskaźnik kompletności fikcyjnych materiałów, nie stanu psychicznego lub skuteczności opieki. Wskaż rolę odpowiedzialną za kontrolę, niewiadome i sposób poprawy jednego komunikatu. Nie kontaktujemy się z rzeczywistymi osobami, nie wykonujemy przesiewu ani nie obiecujemy udzielenia świadczeń. H5P zachowuje dotychczasowy zakres.
+
 ## Bibliografia
 
 1. WHO. Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders. Geneva: WHO; 2024. [WHO](https://www.who.int/publications/i/item/9789240077263).
@@ -124,5 +143,8 @@ W 15 wymyślonych kartach kontaktowych 11 zawiera alternatywny format, osiem inf
 
 8. WHO. [WHO QualityRights module on supported decision-making & advance planning](https://www.who.int/publications/i/item/9789241516761). 2019, EN.
 9. WHO. QualityRights training, humanitarian edition, [Facilitator's guide, handout M3.1](https://cdn.who.int/media/docs/default-source/mental-health/qualityrights/who-qualityrights-training--humanitarian-edition/facilitator-s-guide_training_10.12.25_finalv2.pdf?download=true#page=59), EN. Odczyt obu 29.12.2026; odsyłacze bez reprodukcji dokumentu.
+
+10. WHO. [Guidance on mental health policy and strategic action plans: Module 1](https://www.who.int/publications/i/item/9789240106796), 2025, EN.
+11. WHO. [Guidance on mental health policy and strategic action plans: Module 3](https://www.who.int/publications/i/item/9789240106833), 2025, EN. Odczyt obu 29.12.2026; odsyłacze do dokumentów polityki publicznej.
 
 Źródła sprawdzone 24 i 29.12.2026. Materiał wymaga niezależnej recenzji.
