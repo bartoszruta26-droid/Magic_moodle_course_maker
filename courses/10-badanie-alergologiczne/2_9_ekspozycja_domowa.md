@@ -143,6 +143,21 @@ Gallant i Ellis [7] analizowali siedem rodzajów domowych czynników środowisko
 
 W tabeli fikcyjnej 20 kart opisuje 14 ekspozycji prenatalnych i 12 późniejszych; osiem ma oba pola. Oba: 40%; tylko prenatalne: 6; tylko późniejsze: 4; brak obu: 2. To kompletność zapisów, nie częstość narażenia. Sporządź metrykę czasową i zaznacz niewiadome. Nie wykonujemy testów, nie oceniamy mieszkań i nie zalecamy celowego kontaktu z żadnym czynnikiem. H5P pozostaje powiązany.
 
+## 11. Pracownia I. Dwa wyniki w kohorcie CHILD i ich jednostki
+
+W podgrupie kanadyjskiej kohorty CHILD [8] analizowano próbki kurzu pobrane w wieku trzech miesięcy oraz późniejsze dane o rozpoznanej przez lekarza astmie i osobno o spirometrii w wieku pięciu lat. Wśród 1050 dzieci z próbkami kurzu odsetek rozpoznanej astmy w wieku pięciu lat wyniósł 6,6%. Dla wyższego poziomu alergenu psa Can f 1 autorzy podali skorygowany OR 0,52 (95% CI 0,25–0,98), a dla wysokiego poziomu tego alergenu zależność z wynikiem znormalizowanej wartości FEV1: β = 0,23 (95% CI 0,06–0,40). To odmienne miary i punkty końcowe: iloraz szans rozpoznania oraz współczynnik regresji dla wyniku standaryzowanego. Zależności obserwacyjne nie dowodzą, że celowa ekspozycja przyniesie korzyść; nie są podstawą do nabywania zwierząt ani modyfikowania ekspozycji pacjenta.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| ED37 | OR 0,52 nazwano spadkiem o 48 punktów procentowych ryzyka. | To iloraz szans; nie wyprowadzamy bezwzględnej redukcji. |
+| ED38 | β 0,23 opisano jako wzrost FEV1 o 0,23 litra. | Dotyczy wyniku znormalizowanego, nie jednostki objętości. |
+| ED39 | 6,6% przypisano dzieciom w każdym podzbiorze analizy. | Zachowaj podany mianownik i ograniczenia dostępności danych. |
+| ED40 | Trzy miesiące i pięć lat wpisano jako jeden termin. | Oddziel daty ekspozycji i wyniku. |
+| ED41 | Wynik obserwacyjny nazwano eksperymentem profilaktycznym. | Nie było losowego przypisywania poziomu alergenu. |
+| ED42 | Wynik grupowy potraktowano jako zalecenie celowego kontaktu. | Nie wnioskuj o indywidualnym bezpieczeństwie ani leczeniu. |
+
+W fikcyjnym modelu 1000 rekordów 66 zawiera rozpoznanie w danym horyzoncie: 66/1000 = 6,6%. To przykład odsetka, nie odtworzenie liczebności przypadków publikacji z zaokrąglonego wyniku. Sporządź osobne metryki OR i β; dodaj datę, jednostkę, zakres niepewności i ograniczenie populacji. H5P pozostaje powiązany. Bez badań i ingerencji w środowisko.
+
 ## Źródła
 
 1. WHO. [Housing and health: health risks](https://www.who.int/teams/environment-climate-change-and-health/healthy-urban-environments/housing/health-risks) (EN, informacja instytucjonalna).
@@ -157,5 +172,7 @@ W tabeli fikcyjnej 20 kart opisuje 14 ekspozycji prenatalnych i 12 późniejszyc
 6. Indoor allergen exposure, sensitization, and development of asthma in a high-risk birth cohort. [PMID 20337962](https://pubmed.ncbi.nlm.nih.gov/20337962/). EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego; bez reprodukcji procedur.
 
 7. Gallant MJ, Ellis AK. Prenatal and early-life exposure to indoor air-polluting factors and allergic sensitization at 2 years of age. Ann Allergy Asthma Immunol. 2020;124(3):283–287. doi:10.1016/j.anai.2019.11.019. [PMID 31765814](https://pubmed.ncbi.nlm.nih.gov/31765814/). EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego.
+
+8. Nanishi M, Reyna ME, Pajdakovska M, et al. Protective effects of dog allergen and endotoxin for lung function and asthma. J Allergy Clin Immunol. 2026;157(6):1274–1284. [PMID 41740928](https://pubmed.ncbi.nlm.nih.gov/41740928/), doi:10.1016/j.jaci.2026.02.016. EN; abstrakt badania pierwotnego z projektu CHILD, odczyt 29.12.2026.
 
 Źródła zweryfikowano 29.12.2026. Odsyłacze, nie reprodukcje grafik ani kwestionariuszy. Do dalszej rozbudowy i recenzji.
