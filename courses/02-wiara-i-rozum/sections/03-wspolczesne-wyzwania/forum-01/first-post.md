@@ -191,3 +191,7 @@ W dyskusji o wierze zachowujemy autonomię badań empirycznych opisaną w *Gaudi
 Wybierz kartę K1–K6, wskaż porównywaną cechę, następnie zapisz zdanie, które stanowi wniosek biologiczny, i odrębne pytanie filozoficzne. Nie zmieniono zasad wpisu na forum ani wagi oceny. Źródła odczytano 28.12.2026; odsyłacze do wydawców, bez kopiowania grafik lub danych.
 
 *Materiał i przypadki autorskie. Źródła z §1 sprawdzone 24.12.2026; nowe odsyłacze w §6 sprawdzone 26.12.2026. Niezależna recenzja merytoryczna i import Moodle pozostają otwarte.*
+
+## 12. Runda dodatkowa — metryka obserwacji i granica wniosku
+
+[Mapa twierdzenia: nauka i wiara](h5p/mapa_twierdzenia_nauka_wiara.h5p) zachowuje cztery pola, animację i trzy pytania; rozwinięto dziewięć indywidualnych objaśnień. Wariant tekstowy: w modelowej tabeli częstość wariantu zmienia się z 20% na 35%; rozdziel różnicę 15 punktów procentowych od względnego wzrostu o 75%. Porównaj następnie dwa opisy instrumentów [NASA COBE](https://science.nasa.gov/mission/cobe/spacecraft-2/): FIRAS dotyczył widma, DMR mapowania anizotropii. Określ różne zmienne i pytania, nie traktuj ich jako sprzecznych stwierdzeń. W trzeciej karcie oddziel osobiste przekonanie od sprawdzalności wyniku. Nie zmieniono klucza ani wymagań forum. Autorska alternatywa tekstowa, odsyłacz NASA sprawdzony 29.12.2026. Import, dostępność i renderer Moodle otwarte.
