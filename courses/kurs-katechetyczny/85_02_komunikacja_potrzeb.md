@@ -174,6 +174,28 @@ Franciszek w *Fratelli tutti* 222–224 [8] przedstawia uprzejmość jako prakty
 
 Przygotuj dwie odpowiedzi na fikcyjną prośbę: potwierdzającą otrzymanie oraz informującą o ograniczeniu. Każdą oceń za jasność, szacunek, prawdziwość i wykonalność (0–2 pkt na pole). Maksimum 16 punktów odnosi się do projektu komunikatu, a nie osobistej wartości autora. Analogicznie sprawdź własność danych: czy w tekście znajduje się informacja niepotrzebna do rozwiązania problemu? Istniejący H5P pozostaje powiązany; nie prowadzimy rzeczywistej mediacji.
 
+## 11. Pracownia I. Przekazywanie potrzeb grupie i odpowiedzialna informacja
+
+Katechizm 2494–2495 [9] odnosi prawo do informacji i odpowiedzialność za komunikowanie do prawdy, sprawiedliwości, wolności, solidarności oraz miłości bliźniego. Dotyczy to przede wszystkim społecznych środków przekazu. W ćwiczeniu przenosimy zasadę na tworzenie ogólnych komunikatów organizacyjnych, nie na obowiązek ujawniania osobistych potrzeb członków grupy. Rzetelna informacja opisuje fakty istotne dla odbiorcy, sposób zgłoszenia potrzeby, granice dostępnej pomocy i aktualność danych. Nie musi zawierać prywatnych historii. Nie oceniamy moralnej winy rzeczywistych osób ani nie rozstrzygamy obowiązków prawnych.
+
+### Stacja I1. Redakcja komunikatu grupowego
+
+| Karta | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| KP43 | Ogłoszenie twierdzi, że zrealizowano każdą zgłoszoną potrzebę, lecz brak potwierdzenia. | Oddziel przyjęcie zgłoszeń od realizacji. |
+| KP44 | Wiadomość obiecuje pomoc, ale nie określa sposobu kontaktu. | Uzupełnij zweryfikowany kanał i zakres wsparcia. |
+| KP45 | W opisie potrzeby grupowej przytoczono prywatną historię członka. | Zachowaj niezbędną informację bez danych osobowych. |
+
+### Stacja I2. Kontrola czasu, wersji i odbiorców
+
+| Karta | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| KP46 | Dwie ulotki różnią się godziną dostępności. | Oznacz datę aktualizacji i sprawdź obowiązującą wersję. |
+| KP47 | Liczbę zgłoszeń nazwano dowodem poparcia wszystkich uczestników. | Oddziel liczbę komunikatów od liczby osób i ich stanowisk. |
+| KP48 | Informacja o poważnym zagrożeniu ma trafić na publiczne forum zamiast do właściwej pomocy. | Zadbaj o bezpieczeństwo i właściwy kanał; nie publikuj zbędnych danych. |
+
+W 20 fikcyjnych ogłoszeniach 13 ma datę weryfikacji, 15 określa zakres pomocy, dziewięć ma oba pola. Oba: 45%; tylko data: 4; tylko zakres: 6; żadnego: 1. Wskaźnik mierzy kompletność dokumentów, nie dobroć wspólnoty. Uczestnik poprawia jeden tekst i projektuje równoważny sposób dostępu. Nie publikujemy komunikatów ani nie kontaktujemy się z rzeczywistymi osobami. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–141](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
@@ -190,5 +212,7 @@ Przygotuj dwie odpowiedzi na fikcyjną prośbę: potwierdzającą otrzymanie ora
 7. KKK 2477–2478. [Offenses Against Truth, EN](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), [Ósme przykazanie, ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a8_sp.html), oficjalne wersje Stolicy Apostolskiej. Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 8. Franciszek. *Fratelli tutti* 222–224, [PL, s. 59](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=59), [EN, s. 56](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=56), [IT, s. 57](https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=57). Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+9. KKK 2494–2495. [The Use of the Social Communications Media, EN](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/v_the_use_of_the_social_communications_media.html) · [Ósme przykazanie, ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a8_sp.html). Oficjalne teksty, odczyt 29.12.2026.
 
 Odczyt 28–29.12.2026, odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja otwarta.
