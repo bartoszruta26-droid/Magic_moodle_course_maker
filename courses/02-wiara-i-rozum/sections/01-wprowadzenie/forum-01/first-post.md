@@ -183,6 +183,12 @@ W *Fides et ratio* 95–96 [11] Jan Paweł II podejmuje problem relacji między 
 
 Uczestnik formułuje jedno pytanie porównawcze oraz propozycję poprawy atrybucji. Ocena dotyczy metryki, kontekstu, znaczenia i jawności granicy wniosku. Nie zmieniamy wymaganej liczby wypowiedzi, rubryki ani wagi forum. Zachowany H5P służy powtórzeniu mapy dialogu. Ćwiczenie pozostaje projektem, bez publikacji rzeczywistych wpisów.
 
+## 11. Powrót do mapy dialogu: sprawdzian jakości odpowiedzi
+
+W *Fratelli tutti* 198–202 [12] rozróżniono dialog od równoległego wypowiadania opinii i podporządkowywania rozmowy własnej przewadze. Przed odpowiedzią na forum przejdź trzy decyzje w H5P: definicja, atrybucja, sprostowanie. Przeczytaj wyjaśnienia również wtedy, gdy odpowiedź była poprawna. Własnymi słowami odtwórz różnicę między dowodem formalnym i potwierdzaniem empirycznym. Następnie zapisz przykładową metrykę cytatu z komentarzem oraz wersję zdania przed korektą i po niej. Rozwiązanie powinno wskazywać, co zmieniło się w argumentacji, bez konieczności przyjęcia poglądu rozmówcy.
+
+Kryterium samokontroli: potrafię wskazać osobno znaczenie terminu, autora tezy, datę i kontekst wypowiedzi oraz treść sprostowania. Ćwiczenie nie zmienia zasad oceniania forum. W pakiecie zachowano animację, infografikę, trzy pytania i klucze; uzupełniono indywidualne informacje zwrotne dla dziewięciu odpowiedzi. Test renderowania nadal otwarty.
+
 ## Źródła
 
 1. Augustyn z Hippony. De doctrina christiana, II, 40. https://www.newadvent.org/fathers/12022.htm
@@ -200,5 +206,7 @@ Uczestnik formułuje jedno pytanie porównawcze oraz propozycję poprawy atrybuc
 10. Międzynarodowa Komisja Teologiczna. [Theology Today: Perspectives, Principles and Criteria](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20111129_teologia-oggi_en.html), 2011, EN.
 
 11. Jan Paweł II. *Fides et ratio*, 95–96. [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), [LA](https://www.vatican.va/content/john-paul-ii/la/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), [ES](https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html). Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+12. Franciszek. [Fratelli tutti, 198–202](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 29.12.2026, odsyłacz bez reprodukcji.
 
 Odsyłacze [9–10] odczytano 27.12.2026. Źródła sprawdzono podczas opracowywania sekcji 01; Augustyna, Tomasza i audiencję Benedykta XVI sprawdzono ponownie 26.12.2026. Materiał forum wymaga jeszcze recenzji i próby importu.
