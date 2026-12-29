@@ -68,6 +68,23 @@ Flores i wsp. [4] przeanalizowali nagrania 57 kontaktów w dwóch pediatrycznych
 
 20 + 27 + 10 = 57 kontaktów. W modelowym zbiorze 50 błędów przekładu osiem oznaczono jako potencjalnie istotne (16%). Nie oznacza to ośmiu poszkodowanych osób. Rozdziel liczbę rozmów, liczbę błędów i liczbę błędów potencjalnie istotnych. Ułóż dwujęzyczny raport na fikcyjnych danych, nie wykorzystując żadnej informacji medycznej o uczestnikach. H5P pozostaje powiązany.
 
+## 8. Stacja F. Preferencja pomocy językowej w dokumentacji
+
+W opracowaniu jakościowym [5] połączono przegląd literatury oraz rozmowy z osobami znającymi organizację elektronicznej dokumentacji. Autorzy analizowali możliwość ujednolicenia zapisu deklarowanej przez osobę preferencji skorzystania z tłumacza. Wskazali trzy zastosowania: opiekę skoncentrowaną na osobie, ciągłość informacji między miejscami opieki i cele administracyjne. Zauważyli problemy z niejednolitym stosowaniem standardów, wymianą danych i zaufaniem osób. Pole o potrzebie tłumacza nie jest tym samym co informacja o języku, potwierdzony kontakt z tłumaczem czy zgoda na udostępnienie prywatnej historii. Projekt dotyczył systemów amerykańskich, nie obowiązków prawnych w Polsce. W pracowni używamy wyłącznie formularzy syntetycznych.
+
+| Karta | Modelowy komunikat EN | Wersja PL i cel |
+|---|---|---|
+| TL13 | Preferred language is recorded separately from interpreter preference. | Preferowany język zapisuje się oddzielnie od preferencji dotyczącej tłumacza. |
+| TL14 | Interpreter availability has not been confirmed. | Dostępność tłumacza nie została potwierdzona. |
+| TL15 | The person has requested an explanation in writing. | Osoba poprosiła o wyjaśnienie na piśmie. |
+| TL16 | This preference may have changed since the previous visit. | Ta preferencja mogła się zmienić od poprzedniej wizyty. |
+| TL17 | We do not have permission to share this record. | Nie mamy uprawnienia do udostępnienia tego zapisu. |
+| TL18 | Please record the source and date of this information. | Proszę odnotować źródło i datę tej informacji. |
+
+### Stacja G. Kompletność i status trzech pól
+
+W 20 fikcyjnych rekordach 16 ma zapis języka, 12 ma preferencję tłumacza, dziewięć oba. Oba: 45%; tylko język: siedem; tylko preferencja: trzy; żadne: jedna. Nawet przy dwóch kompletnych polach status dostępności tłumacza może być nieznany. Przygotuj dwie dwujęzyczne metryki bez danych rzeczywistych osób i bez komunikacji z placówkami. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. RPP. [Pacjent obcojęzyczny](https://nawigatorpacjenta.rpp.gov.pl/nawigator/system-ochrony-zdrowia-w-polsce/pacjent-obcojezyczny/), PL.
@@ -76,6 +93,8 @@ Flores i wsp. [4] przeanalizowali nagrania 57 kontaktów w dwóch pediatrycznych
 Odczyt 29.12.2026. Dialogi i grafika autorskie. Recenzja i Moodle otwarte.
 
 4. Flores G, Abreu M, Barone CP, Bachur R, Lin H. Errors of medical interpretation and their potential clinical consequences: a comparison of professional versus ad hoc versus no interpreters. Ann Emerg Med. 2012;60(5):545–553. [PMID 22424655](https://pubmed.ncbi.nlm.nih.gov/22424655/), doi:10.1016/j.annemergmed.2012.01.025, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez transkrypcji nagrań.
+
+5. [Electronic Health Record Data Collection Practices to Advance Standardization and Interoperability of Patient Preferences for Interpretation Services: Qualitative Study](https://pubmed.ncbi.nlm.nih.gov/39888652/), PMID 39888652, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji; recenzja językowa i prawna otwarta.
 
 Zastąpiono ogólny szablon zabiegowy treścią adekwatną do tematu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
