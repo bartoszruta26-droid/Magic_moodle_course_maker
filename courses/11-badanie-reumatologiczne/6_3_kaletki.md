@@ -1,0 +1,60 @@
+# 6.3. Kaletki
+
+[Spis treści](course.md) · [H5P: cztery pola informacji](modul-06/06-03/kaletki.h5p) · [Rejestr multimediów](modul-06/06-03/media.md)
+
+> Projekt do niezależnego przeglądu reumatologicznego i fizjoterapeutycznego. Wszystkie przypadki fikcyjne. Nie badamy osób, nie uciskamy obrzęków, nie wykonujemy nakłuć i nie rozpoznajemy ani nie leczymy choroby. Cel 2500–3500 słów.
+
+## 1. Kaletka jako struktura, nie rozpoznanie
+
+Kaletki maziowe to niewielkie przestrzenie z płynem, umiejscowione w określonych okolicach anatomicznych, które ograniczają tarcie przy ruchu sąsiednich struktur. Mogą znajdować się między kością i ścięgnem lub między kością a tkankami powierzchownymi. Zapalenie kaletki, czyli bursitis, może wiązać się z bólem i obrzękiem. Nie należy jednak utożsamiać wszystkich obrzęków okolicy stawu z zapaleniem kaletki. W relacji pacjenta mogą pojawić się także trudności ruchowe i zmiana codziennego funkcjonowania [1].
+
+Kaletka, jama stawu i tkanki miękkie są odrębnymi pojęciami. Opis obrzęku nie rozstrzyga, która struktura jest źródłem dolegliwości ani czy występuje proces infekcyjny. Nagły silny ból stawu z obrzękiem, gorączką lub zmianą barwy skóry wymaga pilnej oceny lekarskiej z uwagi na możliwość poważnej infekcji [2]; w razie bezpośredniego zagrożenia życia lub zdrowia należy wezwać pomoc 112/999. Nie opóźnia się jej wykonywaniem ćwiczenia diagnostycznego.
+
+## 2. Cztery pola dokumentacji
+
+| Pole | Modelowy przykład | Czego nie rozstrzyga |
+|---|---|---|
+| Okolica | Obrzęk w pobliżu łokcia | Dokładnego źródła |
+| Czas i dynamika | Zgłoszenie zmiany od kilku dni | Mechanizmu choroby |
+| Funkcja | Trudność przy zwykłych czynnościach | Stopnia uszkodzenia |
+| Źródło i status | Relacja osoby; opis obrazowania | Rozpoznania bez pełnej oceny |
+
+~~~mermaid
+flowchart TD
+ A[Zgłoszona okolica] --> B[Chronologia i funkcja]
+ B --> C[Źródło i status informacji]
+ C --> D[Właściwa ocena profesjonalna]
+~~~
+
+Opis alternatywny: miejsce zgłoszonej dolegliwości, czas i funkcjonowanie są odrębnymi danymi; nie zastępują kompetentnej oceny klinicznej.
+
+## 3. Stacja A. Rozdzielanie informacji
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| KB1 | Obrzęk opisano jako pewne zapalenie kaletki. | Zachowaj opis, nie przypisuj rozpoznania. |
+| KB2 | Niewymienioną gorączkę zapisano jako nieobecną. | Brak zapisu to niepotwierdzony status. |
+| KB3 | Trudność podczas codziennej czynności oznaczono jako wynik badania zakresu ruchu. | Rozdziel relację i pomiar. |
+| KB4 | Opis prawej okolicy porównano z lewą bez zaznaczenia strony. | Zachowaj stronę i źródło dokumentu. |
+| KB5 | Raport obrazowania wymienia płyn, z czego wywnioskowano jego przyczynę. | Nie wyprowadzaj przyczyny z pojedynczej cechy. |
+| KB6 | W scenariuszu jest nagłe pogorszenie i gorączka. | Pilna profesjonalna ocena; nie wykonywać manewrów. |
+
+## 4. Stacja B. Porównanie metod w publikacji
+
+Draghi i wsp. [3] badali 158 pacjentów, których wyniki USG i MRI kolana oceniali radiolodzy. Względem MRI 13 spośród 15 przypadków zapalenia kaletki rozpoznano również w USG, a w 143 przypadkach bez cechy w MRI nie stwierdzono jej w USG. Podano czułość 86,67%, swoistość 100% oraz współczynnik kappa 0,92 w tej konkretnej próbie. MRI pełniło funkcję metody porównawczej. Nie oznacza to, że każda metoda daje bezbłędny wynik kliniczny ani że obserwowane parametry odnoszą się do każdej okolicy ciała.
+
+Pracownia statystyczna: 13/15 ≈ 86,7%; 143/143 = 100% w badanej grupie. Dwóch przypadków nie ujęto w dodatnich wynikach USG względem MRI. To opis tabeli porównań z jednego badania, nie instrukcja doboru obrazowania. Liczebność grupy dodatniej była niewielka; obserwacja 100% swoistości nie jest gwarancją przyszłych wyników.
+
+## 5. Stacja C. Przygotowanie neutralnej karty
+
+W fikcyjnych 20 rekordach 14 wskazuje okolicę, 12 źródło opisu, osiem oba. Oba: 40%; tylko okolica: sześć; tylko źródło: cztery; brak obu: dwa. Sporządź metrykę dwóch kart, jawnie zaznacz niewiadome i oddziel źródła. Nie podejmuj decyzji klinicznych. Rubryka obejmuje anatomię, pochodzenie informacji, rozróżnienie metod, poprawność obliczeń i bezpieczeństwo. Naruszenie bezpieczeństwa wymaga poprawy niezależnie od sumy.
+
+## 6. Interakcja
+
+[H5P: cztery pola informacji](modul-06/06-03/kaletki.h5p) — cztery klikalne pola, wybór etapów, animacja GIF z alternatywą tekstową, trzy pytania decyzyjne z indywidualnymi objaśnieniami. Alternatywa: karty KB1–KB6. Pakiet content-only; renderer, dostępność i import Moodle otwarte.
+
+## Źródła
+
+1. NHS. [Bursitis](https://www.nhs.uk/conditions/bursitis/), EN.
+2. NHS. [Septic arthritis](https://www.nhs.uk/conditions/septic-arthritis/), EN.
+3. Draghi F, Corti R, Urciuoli L, et al. Knee bursitis: a sonographic evaluation. J Ultrasound. 2015;18(3):251–257. [PMID 26261475](https://pubmed.ncbi.nlm.nih.gov/26261475/), EN/IT, abstrakt. Odczyt wszystkich 29.12.2026, odsyłacze bez reprodukcji rycin. Recenzja kliniczna otwarta.
