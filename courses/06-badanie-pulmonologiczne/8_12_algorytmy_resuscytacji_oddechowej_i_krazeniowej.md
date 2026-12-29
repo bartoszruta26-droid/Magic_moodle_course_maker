@@ -148,6 +148,23 @@ W brytyjskim badaniu łączenia danych rejestru OHCAO z danymi systemu NHS [12] 
 
 46,1% − 8,5% = 37,6 punktu procentowego zmniejszenia nieustalonego statusu. W fikcyjnym modelu 100 kart po sprawdzeniu 70 ma potwierdzony punkt końcowy, 30 nie; nie przypisujemy brakujących wyników żadnej kategorii. Zapisz datę wersji, definicję mianownika i status. H5P pozostaje powiązany. Bez odtwarzania procedur ratunkowych ani łączenia realnych rejestrów.
 
+## 6.6. Pracownia I. Porównywalność rejestrów międzynarodowych
+
+Nishiyama i wsp. [13] przeprowadzili retrospektywne porównanie danych z 13 rejestrów zatrzymania krążenia poza szpitalem w 13 krajach. Zestawienie obejmowało 125 840 przypadków oraz 265 jednostek systemów ratunkowych. Rejestry gromadziły 61,9% zalecanych zmiennych podstawowych oraz 42,9% zmiennych dotyczących czasu zdarzeń. Podano odrębne miary brakujących danych i wartości o nieustalonym statusie. Autorzy zwrócili uwagę na zróżnicowanie kryteriów włączania, definicji, kodowania i danych procesowych. Liczba zmiennych uwzględnionych przez rejestry nie jest równoznaczna z odsetkiem kompletnych rekordów pacjentów; nie opisuje też skuteczności ratowania. W ćwiczeniu nie porównujemy systemów na podstawie nieuzgodnionych definicji ani nie odtwarzamy procedur ratunkowych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RK31 | 13 rejestrów nazwano 13 pojedynczymi jednostkami ratunkowymi. | Rozdziel rejestr, jednostkę organizacyjną i przypadek. |
+| RK32 | 61,9% opisano jako przeżycie. | To udział zalecanych zmiennych uwzględnianych w zestawieniu. |
+| RK33 | Brak pola w strukturze rejestru utożsamiono z brakiem odpowiedzi w konkretnym rekordzie. | Zachowaj poziom definicji i poziom obserwacji. |
+| RK34 | Niezgodne definicje połączono pod wspólną nazwą. | Wymagana metryka wersji i definicji. |
+| RK35 | Przypadki z jednego rejestru potraktowano jako niezależne losowania z całej populacji. | Zachowaj strukturę danych i ograniczenie uogólnienia. |
+| RK36 | Wynik analizy wykorzystano do odwlekania wezwania pomocy. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+### Stacja I2. Pokrycie struktury a kompletność rekordów
+
+Fikcyjny standard zawiera 20 zmiennych. Rejestr A gromadzi 16 (80%), B 12 (60%), oba mają dziesięć wspólnych (50% standardu). W rejestrze A pięć z dziesięciu modelowych rekordów ma wszystkie 16 dostępnych pól. Kompletność tych rekordów to 50%, nie 80%. Opisz oddzielnie pokrycie standardu, wspólne definicje oraz kompletność na poziomie rekordu. Dane są syntetyczne. H5P pozostaje powiązany.
+
 ## 7. Ocena i źródła
 
 Po 0–2 pkt za rozpoznanie zagrożenia, szybkie wezwanie, organizację BLS/AED, analizę danych i granice ALS. Próg 8/10; opóźnienie pomocy lub nieuprawnione czynności wymagają powtórzenia. Ocena praktyczna na fantomie pod nadzorem instruktora pozostaje odrębnym zadaniem.
@@ -169,5 +186,7 @@ Po 0–2 pkt za rozpoznanie zagrożenia, szybkie wezwanie, organizację BLS/AED,
 11. Corrigendum. Resuscitation. 2016;109:145–146. [PMID 27750053](https://pubmed.ncbi.nlm.nih.gov/27750053/). EN, odczyt metryk i abstraktu protokołu 29.12.2026; treść sprostowania pozostaje do weryfikacji. Odsyłacze bez reprodukcji rycin.
 
 12. [Data quality and 30-day survival for out-of-hospital cardiac arrest in the UK out-of-hospital cardiac arrest registry: a data linkage study](https://pubmed.ncbi.nlm.nih.gov/29162573/), PMID 29162573, EN, abstrakt odczytano 29.12.2026. Autorskie ćwiczenie, bez danych indywidualnych.
+
+13. Nishiyama C, Brown SP, May S, et al. Apples to apples or apples to oranges? International variation in reporting of process and outcome of care for out-of-hospital cardiac arrest. Resuscitation. 2014;85(11):1599–1609. [PMID 25010784](https://pubmed.ncbi.nlm.nih.gov/25010784/), doi:10.1016/j.resuscitation.2014.06.031. EN, abstrakt odczytano 29.12.2026.
 
 Materiał do recenzji klinicznej, weryfikacji lokalnych procedur, zajęć nadzorowanych i próby importu Moodle.
