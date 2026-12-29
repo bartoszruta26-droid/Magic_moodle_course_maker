@@ -36,8 +36,25 @@ Song i wsp. [2] opisali 49 zmian skórnych u 40 pacjentów w obrębie głowy i s
 
 4,04 − 3,97 = 0,07 mm różnicy średnich. Nie oznacza to, że każda para różni się dokładnie o 0,07 mm. W modelu ćwiczeniowym sporządź dwa opisy danych: dla grupy i dla hipotetycznej pary bez znanej różnicy. W drugim zapisie oznacz „różnica nieustalona”. H5P pozostaje powiązany.
 
+## Stacja J. Klasyfikacja i pomiar wymiarów to dwa różne pytania
+
+Moisoiu i wsp. [3] badali wykorzystanie elastografii fali ścinającej (SWE) w klasyfikacji wybranych zmian skórnych oraz ultrasonografii wysokiej rozdzielczości (HRUS) w porównaniach wymiarów względem histopatologii. Abstrakt opisuje 106 pacjentów; wymienione następnie kategorie obejmują 46 raków podstawnokomórkowych, 15 płaskonabłonkowych i 35 znamion grupy kontrolnej. Suma wymienionych kategorii wynosi 96, a ich jednostki i pełny przepływ obserwacji wymagają weryfikacji w pełnym tekście. Nie dopisujemy brakujących dziesięciu do żadnej kategorii. Dla porównania długości i głębokości raportowano odrębne miary zgodności; różnica dotycząca jednej cechy nie określa poprawności całej klasyfikacji. Nie wyprowadzamy progów rozpoznania z badania ani nie przenosimy wartości SWE na palpacyjną ocenę spoistości.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OG43 | Suma kategorii 96 została przedstawiona jako cała próba 106. | Oznacz rozbieżność i sprawdź pełny przepływ danych. |
+| OG44 | Każdy brak zaklasyfikowano jako wynik ujemny. | Pozostaw brak odrębnym statusem. |
+| OG45 | Miara klasyfikacji została przypisana do pomiaru wymiarów. | Rozdziel zadania i miary ich oceny. |
+| OG46 | Wynik HRUS utożsamiono z palpacyjną oceną ruchomości. | Są to odrębne właściwości i metody. |
+| OG47 | Wysoki współczynnik zgodności uznano za idealną zamienność. | Potrzebne dodatkowe informacje o błędzie i zastosowaniu. |
+| OG48 | Z abstraktu wywnioskowano indywidualne rozpoznanie. | Nie zastępuje właściwej oceny klinicznej. |
+
+W modelowym raporcie 30 kart zawiera 26 opisów metody, 21 zdefiniowanych jednostek obserwacji, 19 obu. Oba: 63,3%; tylko metoda: siedem; tylko jednostka: dwa; żadne: dwa. Sporządź metrykę jakości zapisu bez klasyfikowania osób. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [From Ultrasound to Histopathology: Agreement Analysis and Depth Correction Model for Basal Cell Carcinoma Using a Portable 20 MHz High-Frequency Ultrasound Device](https://pubmed.ncbi.nlm.nih.gov/41975691/), PMID 41975691, EN, abstrakt odczytano 29.12.2026. Ćwiczenie autorskie; bez reprodukcji rycin.
 
 2. Song WJ, Choi HJ, Lee YM, et al. Clinical analysis of an ultrasound system in the evaluation of skin cancers: correlation with histology. Ann Plast Surg. 2014;73:427–433. [PMID 23903081](https://pubmed.ncbi.nlm.nih.gov/23903081/), EN, badanie z Korei Południowej. Abstrakt odczytano 29.12.2026.
+
+3. Moisoiu A, Solomon CM, Moisoiu T, et al. Diagnostic performance of shear wave elastography and high-resolution ultrasound in non-melanoma skin cancer: a study of basal and squamous cell carcinomas. Med Ultrason. 2026;28(1):51–57. [PMID 40970382](https://pubmed.ncbi.nlm.nih.gov/40970382/), doi:10.11152/mu-4540. EN, abstrakt odczytano 29.12.2026; pełny przepływ uczestników do weryfikacji.
