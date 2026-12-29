@@ -233,6 +233,12 @@ W fikcyjnym modelu 12 zgłoszeń dotyczących dostępności rozpatrzono w dwóch
 
 **Próba syntezy:** połącz prawdę o faktycznych okolicznościach, godność i odpowiedzialność w jednym uzasadnieniu. Wskaż granicę własnej kompetencji oraz sposób sprawdzenia skutku. Oceniany jest tekst, nie życiowa sytuacja uczestnika. Esej 1500 słów i dotychczasowe kryteria pozostają bez zmian. Zachowane ćwiczenia H5P służą osobnej autokontroli.
 
+## 17. Pracownia XIV. Samokontrola prawdy, godności i odpowiedzialności
+
+[H5P — mapa syntezy dobra wspólnego](h5p-01/mapa_syntezy_dobro_wspolne.h5p) zawiera trzy decyzje dotyczące ochrony poufnych informacji, dobrowolności pomocy i korekty błędnego sprawozdania. Po każdym wyborze uzasadnij, dlaczego poprawione działanie zachowuje prawdę bez naruszania godności. W wersji tekstowej przyporządkuj każdej z trzech sytuacji osobno fakt, uzasadnione ograniczenie informacji, możliwy środek oraz sposób sprawdzenia jego skutku. Nie odtwarzaj własnych doświadczeń ani nie ujawniaj cudzych danych.
+
+Sprawdzenie jest formacyjne: prowadzący ocenia wyłącznie zakres argumentu i jego zgodność z faktami, nie osobiste deklaracje. Dziewięć objaśnień rozwinięto bez zmian pytań, kluczy, punktacji i grafik. Pakiet zachowuje animację oraz etapową planszę; import i techniczna dostępność Moodle wymagają pilotażu. Esej i kryteria oceniania pozostają bez zmian.
+
 ## Bibliografia — źródła do samodzielnego odczytu
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 1954–1960: Prawo naturalne [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html
