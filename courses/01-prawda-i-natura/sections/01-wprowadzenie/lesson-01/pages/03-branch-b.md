@@ -28,6 +28,25 @@ W rozumowaniu można zachować poprawne dane i jednocześnie zmienić sposób ic
 
 Popraw B4, wprowadzając warunek faktycznego sprawdzenia zatwierdzonej listy, nie zmieniając treści dotychczasowych danych. Przy B6 podaj przykład poprawnie dodanych liczb, których wartości wejściowe mogły być błędne. Uzasadnienie oceniaj oddzielnie od osoby. [Powtórka H5P](../media/cztery_pola_uzasadnienia.h5p) jest opcjonalna; obecne zasady punktacji lekcji nie ulegają zmianie.
 
+## Dodatkowy wybór C: czy sprzeczność jest rzeczywista?
+
+Arystoteles w *Metafizyce*, księga IV, rozdział 3, omawia zasadę niesprzeczności: przed oceną przeciwstawnych twierdzeń należy ustalić przedmiot, czas oraz znaczenie przypisywanej cechy. [Tekst źródłowy, tłumaczenie EN](https://classics.mit.edu/Aristotle/metaphysics.4.iv.html). To ważne rozróżnienie w tradycji realistycznej. Nie wystarczy zauważyć, że w dwóch zdaniach użyto słów o odmiennym brzmieniu. Niektóre zdania opisują zmieniające się stany rzeczy, inne odmienne aspekty. Przy nieznanej dacie lub niejednoznaczności pojęcia nie można z góry przesądzać, czy występuje sprzeczność.
+
+### Stacja C1. Cztery pola porównania wypowiedzi
+
+| Karta | Fikcyjne pary zdań | Rozwiązanie |
+|---|---|---|
+| B7 | Sala A jest otwarta o 10:00 i zamknięta o 17:00. | Różne chwile; nie ma tu sprzeczności. |
+| B8 | Sala A jest otwarta i nie jest otwarta o tej samej porze, w tym samym znaczeniu. | W przyjętym modelu twierdzenia są sprzeczne; trzeba sprawdzić fakty. |
+| B9 | Osoba odczuwa chłód, a termometr wskazuje określoną wartość. | Relacja o odczuciu i pomiar stanowią różne informacje. |
+| B10 | Rezerwacja jest potwierdzona w projekcie i niepotwierdzona w rejestrze. | Ustalić źródła, znaczenia statusów i daty. |
+| B11 | „Wszystkie karty mają podpis” i „jedna karta nie ma podpisu”. | Jeżeli chodzi o ten sam zbiór, drugie zdanie podważa pierwsze. |
+| B12 | Dwie osoby podają odmienne definicje terminu. | Ustalić sensy; nie rozstrzygać sprzeczności na podstawie samego słowa. |
+
+### Stacja C2. Korekta odpowiedzi
+
+Wybierz dwie karty, zapisz przedmiot, czas, znaczenie oraz źródło. Następnie wskaż, co można zweryfikować i co pozostaje nierozstrzygnięte. Nie zmieniaj pierwotnych zdań, dopóki nie wyjaśnisz, jaki problem zawierają. Dobre wyjaśnienie pozwoli drugiej osobie prześledzić zmianę argumentacji. Nie oceniamy osoby za sam błąd odpowiedzi. Powtórka H5P pozostaje dostępna na tych samych zasadach.
+
 W projekcie lekcji przewidziano powrót do pytania lub przejście dalej. Skorzystaj z przycisków dostępnych po wdrożeniu. Nie zmieniono zasad oceniania; ich rzeczywiste działanie wymaga pilotażu Moodle.
 
-Źródła odczytano 27.12.2026 i 28.12.2026, EN; odsyłacze bez reprodukcji tekstów.
+Źródła odczytano 27.12.2026, 28.12.2026 i 29.12.2026 (Arystoteles, Metafizyka IV), EN; odsyłacze bez reprodukcji tekstów.
