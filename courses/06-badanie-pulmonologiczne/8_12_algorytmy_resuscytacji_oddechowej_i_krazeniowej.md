@@ -165,6 +165,21 @@ Nishiyama i wsp. [13] przeprowadzili retrospektywne porównanie danych z 13 reje
 
 Fikcyjny standard zawiera 20 zmiennych. Rejestr A gromadzi 16 (80%), B 12 (60%), oba mają dziesięć wspólnych (50% standardu). W rejestrze A pięć z dziesięciu modelowych rekordów ma wszystkie 16 dostępnych pól. Kompletność tych rekordów to 50%, nie 80%. Opisz oddzielnie pokrycie standardu, wspólne definicje oraz kompletność na poziomie rekordu. Dane są syntetyczne. H5P pozostaje powiązany.
 
+## 6.7. Pracownia J. Kompletność przypadków i weryfikacja kryteriów włączenia
+
+Alm-Kruse i wsp. [14] ocenili kompletność norweskiego rejestru zatrzymań krążenia poza szpitalem w latach 2015–2017. W rejestrze znajdowało się 8612 osób. Inne źródła wskazały 11 114 potencjalnych przypadków, w tym 3469 już zarejestrowanych. Spośród 7645 pozostałych kandydatów po ocenie dokumentacji stwierdzono 344 osoby spełniające kryteria włączenia. Oszacowana kompletność rejestru wyniosła około 96%. Zidentyfikowanie potencjalnego rekordu nie jest równoważne potwierdzeniu przypadku; ponadto kompletność przypadków nie oznacza, że każdy uwzględniony rekord zawiera wszystkie wymagane pola. Autorzy opisali różnice w niektórych wynikach między osobami zarejestrowanymi i brakującymi. Nie przenosimy tego badania na indywidualną ocenę szans przeżycia ani na parametry postępowania ratunkowego.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RK37 | 11 114 potencjalnych przypadków zapisano jako nowe potwierdzone. | Zachowaj status i kryteria włączenia. |
+| RK38 | 3469 przypadków ujętych w dwóch źródłach dodano podwójnie. | Rozpoznaj konieczność uwzględniania pokrywania się danych. |
+| RK39 | 96% kompletności nazwano odsetkiem przeżyć. | To miara pokrycia rejestru. |
+| RK40 | Wysoki udział zarejestrowanych przypadków uznano za brak brakujących pól. | Rozdziel kompletność przypadków i zmiennych. |
+| RK41 | Wynik norweskiego projektu przypisano Polsce bez danych. | Wskaż jurysdykcję, okres i definicję. |
+| RK42 | Sprawdzanie rejestru zastępuje wezwanie pomocy. | W realnym zagrożeniu natychmiast wezwać pomoc 112/999. |
+
+8612/(8612 + 344) ≈ 96,2%; 344/7645 ≈ 4,5%. Pierwszy odsetek opisuje kompletność względem rozszerzonego zbioru, drugi udział potwierdzonych dodatkowych przypadków w puli potencjalnej. W fikcyjnej karcie danych zapisz oba mianowniki, nie dokonując łączenia rzeczywistych rejestrów. H5P pozostaje powiązany.
+
 ## 7. Ocena i źródła
 
 Po 0–2 pkt za rozpoznanie zagrożenia, szybkie wezwanie, organizację BLS/AED, analizę danych i granice ALS. Próg 8/10; opóźnienie pomocy lub nieuprawnione czynności wymagają powtórzenia. Ocena praktyczna na fantomie pod nadzorem instruktora pozostaje odrębnym zadaniem.
@@ -188,5 +203,7 @@ Po 0–2 pkt za rozpoznanie zagrożenia, szybkie wezwanie, organizację BLS/AED,
 12. [Data quality and 30-day survival for out-of-hospital cardiac arrest in the UK out-of-hospital cardiac arrest registry: a data linkage study](https://pubmed.ncbi.nlm.nih.gov/29162573/), PMID 29162573, EN, abstrakt odczytano 29.12.2026. Autorskie ćwiczenie, bez danych indywidualnych.
 
 13. Nishiyama C, Brown SP, May S, et al. Apples to apples or apples to oranges? International variation in reporting of process and outcome of care for out-of-hospital cardiac arrest. Resuscitation. 2014;85(11):1599–1609. [PMID 25010784](https://pubmed.ncbi.nlm.nih.gov/25010784/), doi:10.1016/j.resuscitation.2014.06.031. EN, abstrakt odczytano 29.12.2026.
+
+14. Alm-Kruse K, Tjelmeland I, Kongsgård H, et al. Case completeness in the Norwegian Cardiac Arrest Registry. Resusc Plus. 2021;8:100182. [PMID 34825238](https://pubmed.ncbi.nlm.nih.gov/34825238/), doi:10.1016/j.resplu.2021.100182. EN, abstrakt odczytano 29.12.2026.
 
 Materiał do recenzji klinicznej, weryfikacji lokalnych procedur, zajęć nadzorowanych i próby importu Moodle.
