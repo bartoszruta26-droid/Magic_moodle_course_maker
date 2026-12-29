@@ -118,6 +118,21 @@ Na 20 modelowych kartach 15 wskazuje własny priorytet osoby, 12 datę uzgodnien
 
 [H5P: cztery pola opieki neurologicznej](h5p/53_01_cztery_pola_opieki_neurologicznej.h5p) — numerowana infografika, cztery wybierane etapy, animacja GIF i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa: karty MN1–MN6. Pakiet content-only, autorski, do pilotażu i niezależnej recenzji.
 
+## 9. Pracownia piąta. Punkt kontaktu pomiędzy planowymi wizytami
+
+NICE NG71, nr 1.1.5–1.1.6 oraz 1.7.1 [6], opisuje uzgodniony plan opieki w chorobie Parkinsona i dostępny kontakt do zespołu specjalistycznego. Osoba powinna mieć możliwość uzyskania wiarygodnej informacji i wsparcia także między zaplanowanymi ocenami. Zakres decyzyjny poszczególnych ról zależy od ich kompetencji; możliwość przekazania zgłoszenia nie jest uprawnieniem do modyfikowania leków ani samodzielnego prowadzenia neurologicznej oceny. W modelowym dokumencie zapisujemy, czego dotyczy potrzeba, kiedy ją zgłoszono, jaki kontakt uzgodniono i czy odpowiedź została potwierdzona. Wytyczna odnosi się do brytyjskiego systemu opieki; rzeczywiste zasady organizacji pomocy w Polsce trzeba sprawdzić lokalnie.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| MN7 | W planie podano kontakt, lecz jego aktualność jest nieznana. | Oddziel informację od potwierdzonej dostępności. |
+| MN8 | Osoba zgłasza zmianę sprawności między planowymi wizytami. | Zapisać relację i przekazać właściwemu zespołowi. |
+| MN9 | Pytanie o lek przekazano osobie bez właściwych kwalifikacji. | Rozdzielić kontakt organizacyjny i kompetencję kliniczną. |
+| MN10 | Uzgodniony plan nazwano niezmiennym mimo nowych potrzeb. | Zaznaczyć datę i konieczność profesjonalnego przeglądu. |
+| MN11 | Udział opiekuna uznano za dowolny dostęp do dokumentacji. | Zachować preferencję i właściwy zakres informacji. |
+| MN12 | Przy nagłym ciężkim pogorszeniu polecono czekać na kolejny przegląd. | W realnym zagrożeniu pilna pomoc 112/999 ma pierwszeństwo. |
+
+W modelu 20 kart 14 ma wskazany punkt kontaktu, 13 status odbioru zgłoszenia, dziewięć oba. Oba: 45%; tylko kontakt: 5; tylko status: 4; brak obu: 2. To kontrola dokumentacji. Uczestnik przygotowuje dwa fikcyjne komunikaty, jeden o potrzebie i drugi o stanie jej przekazania. Nie wysyła rzeczywistych wiadomości, nie wykonuje badań i nie ustala leczenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. NICE. Stroke rehabilitation in adults. NG236. 2023. [Zalecenia](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations).
@@ -126,5 +141,7 @@ Na 20 modelowych kartach 15 wskazuje własny priorytet osoby, 12 datę uzgodnien
 4. NICE. Epilepsies in children, young people and adults: treating status epilepticus, repeated or cluster seizures, and prolonged seizures. NG217. [Zalecenia](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures).
 
 5. NICE. [Stroke rehabilitation in adults, NG236, 1.2.7–1.2.13](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations), EN, odczyt 29.12.2026; [PDF, s. 13–14](https://www.nice.org.uk/guidance/ng236/resources/stroke-rehabilitation-in-adults-pdf-66143899492549#page=13), odsyłacz bez reprodukcji procedury.
+
+6. NICE. [Parkinson’s disease in adults, NG71, 1.1.5–1.1.6 i 1.7.1](https://www.nice.org.uk/guidance/ng71/chapter/Recommendations), EN, odczyt 29.12.2026. Odsyłacz do organizacji specjalistycznej opieki.
 
 Źródła sprawdzone 23.12.2026. Symulacje i diagram autorskie. Recenzja neurologiczna i rehabilitacyjna oraz próba importu Moodle pozostają do wykonania.
