@@ -1,0 +1,71 @@
+::med10_7_5_snfg_01::Która wersja odpowiada The tag stays blank unless the dot appears? {
+~The tag stays blank if the dot appears.#Zgubiono negację w warunku.
+=The tag stays blank if the dot does not appear.#Unless wprowadza wyjątek; zdanie główne pozostaje.
+~The tag does not stay blank if the dot does not appear.#Zmiana głównego skutku.
+}
+
+::med10_7_5_snfg_02::Które orzeczenie jest zanegowane w The panel will not change unless the mark moves? {
+=will not change#Not należy do zdania głównego.
+~moves#Po unless występuje dodatnia forma moves.
+~panel#Panel jest podmiotem.
+}
+
+::med10_7_5_snfg_03::Uzupełnij The label stays blank if the key ... appear. {
+~do not#Key jest pojedynczy.
+~does not appears#Appear już występuje po luce.
+=does not#Po does not używamy podstawowej formy.
+}
+
+::med10_7_5_snfg_04::W neutralnym opisie przyszłości wybierz poprawną formę warunku. {
+~unless the dot will appear#Will jest typowo w zdaniu głównym.
+~unless the dot appear#Dot jest pojedynczy i wymaga appears.
+=unless the dot appears#Present simple po unless.
+}
+
+::med10_7_5_snfg_05::Gdzie w neutralnym wariancie Unless the border changes the text stays visible zapiszesz przecinek? {
+~po border#Nie rozdzielamy podmiotu i orzeczenia.
+=po changes#Przecinek oddziela cały człon warunkowy.
+~po text#Przecinek nie dzieli głównego członu.
+}
+
+::med10_7_5_snfg_06::The frame stays grey unless the key appears. Klucz pojawił się. Co mówi zdanie o kolorze ramki? {
+=Nie rozstrzyga koloru przy wyjątku.#Skutek wyjątku nie został zapisany.
+~Ramka musi stać się niebieska.#Koloru niebieskiego nie podano.
+~Ramka musi pozostać szara.#Nie wynika utrzymanie szarości przy wyjątku.
+}
+
+::med10_7_5_snfg_07::Wybierz równoważną formę The icons do not align if the margins are not equal. {
+~The icons align unless the margins are equal.#Zmieniono główny skutek.
+~The icons do not align unless the margins are not equal.#Zmieniono zakres wyjątku.
+=The icons do not align unless the margins are equal.#Zachowuje negację główną i sens warunku.
+}
+
+::med10_7_5_snfg_08::Który spójnik podkreśla zachowanie konturu mimo zgięcia karty? {
+~unless#Unless wyznacza wyjątek.
+=even if#Even if podkreśla ustępstwo.
+~and#And łączy elementy, nie oddaje tu ustępstwa.
+}
+
+::med10_7_5_snfg_09::Legenda mówi o braku litery. Który warunek ma właściwą treść? {
+=if the letter is absent#Absent oznacza nieobecny.
+~if the letter is present#Present ma przeciwne znaczenie.
+~unless the letter is absent#Unless wprowadza wyjątek dla nieobecności.
+}
+
+::med10_7_5_snfg_10::The line becomes green if the triangle appears. Trójkąta brak. Jaki skutek wynika? {
+~Kreska zawsze jest czerwona.#Koloru czerwonego nie podano.
+=Brak rozstrzygnięcia.#Opis dotyczy obecności trójkąta.
+~Kreska zawsze jest zielona.#Nie ma gwarancji tego skutku przy braku.
+}
+
+::med10_7_5_snfg_11::Który wariant zachowuje treść The box remains empty unless the signs match przy przeniesieniu warunku na początek? {
+=Unless the signs match, the box remains empty.#Cały człon przeniesiono bez zmiany.
+~Unless the signs match, the box does not remain empty.#Zmieniono skutek.
+~If the signs match, the box remains empty.#If zastąpiło wyjątek bez odpowiedniej negacji.
+}
+
+::med10_7_5_snfg_12::Która forma po unless odpowiada if the stars do not appear? {
+~unless the stars appears#Błędna forma liczby mnogiej.
+~unless the stars do not appear#Negacja po unless w tym przypadku zmienia sens.
+=unless the stars appear#Liczba mnoga i dodatni warunek.
+}
