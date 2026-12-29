@@ -1220,6 +1220,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Współpraca z organizacjami pomocowymi
 
 ### 15.7. Tradycyjne systemy lecznicze a neurologia
+- [Rozdział i warsztat interpretacji bezpieczeństwa produktów](15_7_tradycyjne_systemy_lecznicze_a_neurologia.md)
+- [H5P: produkt i mianownik](h5p/15_07_produkt_i_mianownik.h5p)
 - Tradycyjne praktyki lecznicze
 - Zioła i preparaty lokalne
 - Ryzyko interakcji i toksyczności

@@ -1598,3 +1598,22 @@ Najważniejszą umiejętnością kliniczną nie jest ani automatyczne odrzucanie
 W neurologii szczególnie ważne jest, aby nie przeoczyć udaru, stanu padaczkowego, zatrucia, zaburzeń elektrolitowych, ostrego zespołu rdzeniowego i niewydolności oddechowej. Każda metoda – tradycyjna, komplementarna lub konwencjonalna – musi być oceniana w odniesieniu do konkretnego pacjenta, jego chorób, leków, celów i ryzyka.
 
 **Zasada końcowa:** prawdziwy szacunek dla pacjenta polega na połączeniu życzliwości z rzetelnością. Uważne słuchanie, jawne przyznawanie niepewności, ochrona przed szkodą i sprawiedliwy dostęp do skutecznej opieki są wspólnym fundamentem odpowiedzialnej neurologii.
+
+## 28. Warsztat: wykrycie składnika a rozpoznanie zatrucia
+
+Saper i wsp. (2008) w badaniu dostępnych w 2005 r. przez internet preparatów ajurwedyjskich wybrali 230 produktów, z których 193 otrzymano i zbadano. W 20,7% analizowanych produktów wykryto co najmniej jeden z oznaczanych metali (ołów, rtęć, arsen; 95% CI 15,2–27,1%). U części produktów z wykrytymi metalami deklarowano zgodność z dobrymi praktykami wytwarzania. Artykuł miał sprostowanie dwóch liczb w tekście, które według wydawcy nie zmieniało wniosków. Wynik dotyczy produktów objętych konkretną historyczną próbą, nie częstości zatrucia u ludzi, nie wszystkich produktów dostępnych współcześnie i nie wszystkich praktyk tradycyjnych. Należy odróżniać informację o składzie od indywidualnej oceny medycznej. Kraj wytworzenia i nazwa tradycji nie rozstrzygają bezpieczeństwa konkretnego preparatu.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| TL1 | Odsetek 20,7% opisano jako częstość zatruć. | Popraw jednostkę: badano produkty, nie osoby. |
+| TL2 | Wszystkie 230 wybranych produktów uznano za zbadane. | Zachowaj mianownik 193 i informację o brakach. |
+| TL3 | Deklarację jakości utożsamiono z wynikiem niezależnej analizy. | Odróżnij źródła i zakres potwierdzenia. |
+| TL4 | Historyczny wynik przeniesiono na każdy współczesny produkt. | Podaj czas pobrania próby i ograniczenie uogólnienia. |
+| TL5 | Niewykrycie oznaczanego składnika potraktowano jako kompletny certyfikat bezpieczeństwa. | Wniosek ogranicz do zbadanych składników i metody. |
+| TL6 | W scenariuszu nagłe ciężkie objawy przypisano z góry tradycyjnej metodzie. | Nie orzekaj przyczyny; przy realnym zagrożeniu natychmiast uzyskaj właściwą pomoc. |
+
+Dwie stacje: 193/230 ≈ 83,9% otrzymanych i zbadanych produktów; 37 nie weszło do analizy. Druga stacja: przygotowanie modelowej metryki źródła, daty, partii i niewiadomych. Nie pozyskujemy, nie stosujemy ani nie zalecamy preparatów. Nie wykonujemy badań na osobach.
+
+[H5P: produkt i mianownik](h5p/15_07_produkt_i_mianownik.h5p) — cztery hotspoty, cztery slajdy, jedna animacja GIF, trzy zadania z wyjaśnieniami. Autorski wspólny schemat mapy numerycznej z tekstową alternatywą; test Moodle pozostaje otwarty.
+
+Źródło: Saper RB, Phillips RS, Sehgal A, et al. Lead, mercury, and arsenic in US- and Indian-manufactured Ayurvedic medicines sold via the Internet. JAMA. 2008;300(8):915–923. [PMID 18728265](https://pubmed.ncbi.nlm.nih.gov/18728265/), [erratum](https://jamanetwork.com/journals/jama/fullarticle/182677), EN, odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów. Niezależna recenzja kliniczna otwarta.
