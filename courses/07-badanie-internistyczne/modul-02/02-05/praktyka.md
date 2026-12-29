@@ -45,3 +45,22 @@ Stuart i wsp. [3] przeprowadzili analizę 185 nagrań konsultacji w brytyjskiej 
 W grupie 20 fikcyjnych kontaktów osiem obejmuje jedną sprawę, dziewięć dwie, trzy po trzy. Łącznie 35 spraw, średnia 1,75 na kontakt. Kontakty wielotematyczne: 12/20 = 60%. Wskaż różnicę między liczbą spraw, liczbą kontaktów i odsetkiem kontaktów wielotematycznych. Wypełnij dwie karty z oznaczeniem zgłoszenia, priorytetu i niewiadomej. Nie używaj rzeczywistych danych ani nagrań. H5P pozostaje powiązany.
 
 [3] Stuart B, Leydon G, Woods C, et al. The elicitation and management of multiple health concerns in GP consultations. Patient Educ Couns. 2019;102(4):687–693. [PMID 30473249](https://pubmed.ncbi.nlm.nih.gov/30473249/), doi:10.1016/j.pec.2018.11.009; EN, abstrakt odczytano 29.12.2026.
+
+## Stacja G. To, co zgłoszono, a to, co odnotowano jako omówione
+
+Heidel i wsp. [4] przeanalizowali retrospektywnie dokumentację wizyt dorosłych w kanadyjskiej poradni medycyny rodzinnej. Pięciu lekarzy przekazało po 500 kart ostatnich wizyt spełniających określone kryteria. W połowie analizowanych kontaktów odnotowano omówienie więcej niż jednej sprawy; zakres liczby spraw w kontakcie wynosił od jednej do ośmiu. W badaniu analizowano to, co odnotowano w dokumentach jako omówione, a nie niezależny, pełny spis wszystkich zgłoszonych trosk. Udział kontaktów wielotematycznych w tej poradni nie jest miarą częstości chorób ani przewidywaniem liczby spraw podczas konkretnej przyszłej wizyty. Kontekst organizacyjny i definicje zapisów różnią się między placówkami. W pracowni nie rozstrzygamy pilności klinicznej ani nie przeprowadzamy rzeczywistego wywiadu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ13 | Pięciu lekarzy nazwano pięcioma pacjentami. | Rozdziel personel, kontakty i osoby. |
+| PZ14 | Połowę wielotematycznych wizyt nazwano odsetkiem chorób współistniejących. | To miara liczby omówionych spraw. |
+| PZ15 | Brak wpisu o jednej sprawie uznano za brak jej zgłoszenia. | Nie utożsamiaj treści dokumentu z pełnym przebiegiem rozmowy. |
+| PZ16 | Zakres 1–8 opisano jako średnią ośmiu spraw. | Rozdziel zakres i średnią. |
+| PZ17 | Dane jednej poradni przeniesiono na każdy oddział internistyczny. | Zachowaj kontekst i kryteria doboru. |
+| PZ18 | Z liczby spraw wyznaczono pilność. | Nie przypisuj pilności na tej podstawie; w realnym zagrożeniu natychmiast wezwać pomoc. |
+
+## Stacja H. Fikcyjna macierz statusów
+
+W zbiorze 30 modelowych spraw 22 oznaczono jako zgłoszone, 18 jako omówione, 16 ma oba potwierdzenia. Oba: 53,3%; tylko zgłoszenie: sześć; tylko omówienie: dwa; brak obu: sześć. Dwie karty tylko z omówieniem nie dowodzą, że spraw nie zgłoszono; brakuje zapisu drugiego pola. Przygotuj zapytanie o pochodzenie i aktualność danych na fikcyjnym formularzu. Nie wprowadzaj rzeczywistych informacji osobowych. H5P pozostaje powiązany.
+
+[4] Heidel MMM, Clay AT, Dash M, Cutts D. The true complexities of "standard" family practice visits unmasked: an observational cross-sectional study in Regina. Fam Pract. 2024;41(5):740–744. [PMID 38641556](https://pubmed.ncbi.nlm.nih.gov/38641556/), doi:10.1093/fampra/cmae022, EN, abstrakt odczytano 29.12.2026.
