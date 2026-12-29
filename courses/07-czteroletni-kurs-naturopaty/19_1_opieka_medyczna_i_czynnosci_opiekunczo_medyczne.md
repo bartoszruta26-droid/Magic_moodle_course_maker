@@ -115,6 +115,23 @@ WHO w raporcie *Medication safety in transitions of care* [8] wyróżnia proces 
 
 W modelu 24 kart 17 zawiera wersję źródła, 15 potwierdzenie wyjaśnienia, 10 oba. Oba: 41,7%; tylko wersja: siedem; tylko potwierdzenie: pięć; żadne: dwie. Przygotuj neutralną notatkę o niezgodności bez nazw rzeczywistych leków, danych podopiecznego i zaleceń terapeutycznych. H5P pozostaje powiązany.
 
+## 9. Pracownia I. Cztery rodzaje ciągłości opieki
+
+WHO w opracowaniu dotyczącym ciągłości i koordynacji opieki [9] rozróżnia ciągłość relacji z osobą, ciągłość w kolejnych kontaktach, koordynację zarządzania opieką i ciągłość informacji. Są to powiązane, lecz nieidentyczne aspekty. Nie każdy kontakt z tą samą placówką oznacza zapewnienie wszystkich czterech. Przekazanie dokumentu może być elementem ciągłości informacyjnej, natomiast ustalenie odpowiedzialnego zespołu i rzeczywiste wykonanie świadczenia są odrębnymi etapami. Wsparcie ma być spójne z potrzebami i preferencjami osoby. Opracowanie WHO nie przyznaje słuchaczowi uprawnień wynikających z polskich przepisów. W ćwiczeniu nie wykonujemy świadczeń ani nie dokonujemy rzeczywistego przekazania opieki.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OM13 | Dokument jest dostępny, ale nie wiadomo, kto odpowiada za dalszy kontakt. | Rozdziel ciągłość informacji i koordynację. |
+| OM14 | Osoba zgłasza inną preferencję niż określona wcześniej. | Zapisz aktualne życzenie i datę, bez narzucania rozwiązania. |
+| OM15 | Kontakt z zespołem uznano za wykonanie wszystkich planowanych świadczeń. | Zachowaj status poszczególnych działań. |
+| OM16 | Przekazanie danych nazwano potwierdzeniem ich prawidłowości. | Weryfikacja pozostaje odrębna. |
+| OM17 | Wspólny plan nie zawiera wskazania odpowiedzialności. | Ustal brakujące role w granicach właściwej organizacji. |
+| OM18 | Zasadę ciągłości wykorzystano do odwlekania pilnej pomocy. | W rzeczywistym zagrożeniu natychmiast wezwać 112/999. |
+
+### Stacja J. Metryka współpracy
+
+W 30 fikcyjnych rekordach 20 zawiera aktualną informację, 18 potwierdza odpowiedzialny kontakt, 14 oba. Oba: 46,7%; tylko informacja: sześć; tylko kontakt: cztery; żadne: sześć. Wynik nie dowodzi ciągłości klinicznej. Uczestnik sporządza dwie karty ze statusem wysłania, odbioru i potwierdzonym następnym krokiem lub niewiadomą. Nie wstawia nazw rzeczywistych osób i nie modyfikuje leczenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. w sprawie szczegółowego wykazu czynności zawodowych osób wykonujących niektóre zawody medyczne. Dz.U. 2025 poz. 626, zał. 5. https://eli.gov.pl/eli/DU/2025/626/ogl
@@ -127,5 +144,7 @@ W modelu 24 kart 17 zawiera wersję źródła, 15 potwierdzenie wyjaśnienia, 10
 7. AHRQ. [TeamSTEPPS: Handoff](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html), EN. Odczyt 29.12.2026; odsyłacze bez reprodukcji rycin i procedur medycznych.
 
 8. WHO. [Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9), 2019, [sekcja 1.2](https://www.who.int/docs/default-source/patient-safety/who-uhc-sds-2019-9-eng.pdf#page=14), EN, odczyt 29.12.2026. Odsyłacz do raportu, bez reprodukowania procedur klinicznych.
+
+9. WHO. [Continuity and coordination of care: a practice brief](https://www.who.int/publications/i/item/9789241514033), 2018; [ryc. 3, s. 18](https://iris.who.int/bitstream/handle/10665/274628/9789241514033-eng.pdf?sequence=1#page=20), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji ryciny.
 
 Status: pierwsze praktyczne opracowanie podrozdziału 19.1; dalsze tematy procedur tylko w granicach kwalifikacji. Do niezależnej recenzji kliniczno-prawnej i próbnego importu Moodle.
