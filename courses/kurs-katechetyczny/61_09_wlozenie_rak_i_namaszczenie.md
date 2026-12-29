@@ -138,6 +138,25 @@ Konstytucja Soboru Watykańskiego II Sacrosanctum Concilium [9], nr 26–28, pod
 
 Przygotuj pisemne, fikcyjne wyjaśnienie pojęcia wspólnoty w dwóch okolicznościach: osoba chce obecności bliskich oraz osoba prosi o prywatność. Wskaż nr źródłowy, deklarowany wybór osoby, właściwą rolę i granicę odpowiedzi. Cztery pola oceniane od zera do dwóch punktów, maksymalnie osiem na kartę. Nie kontaktujemy się z rzeczywistymi osobami, nie wykonujemy gestów sakramentalnych i nie rozstrzygamy indywidualnych uprawnień. H5P pozostaje powiązany.
 
+## 10. Pracownia G. Troska o chorego jako zadanie wspólnoty
+
+Benedykt XVI w orędziu na XX Światowy Dzień Chorego [11] (2012) łączy refleksję nad sakramentami uzdrowienia z duchową bliskością wobec osób pozostających w domach i placówkach opieki. Wymiar duszpasterski oznacza uwagę i miłość wobec człowieka, nie zaś gwarancję określonego przebiegu choroby. W innym miejscu orędzia papież zwraca uwagę na duchowe znaczenie troski o cierpiących również dla całej wspólnoty. Pomocnik nie powinien w tej perspektywie sprowadzać osoby do roli biernego odbiorcy działań. Może uszanować jej wybór kontaktu, ciszy lub innej formy wsparcia, z zachowaniem własnego zakresu kompetencji. Wypowiedzi papieskiej nie traktujemy jako protokołu klinicznego lub upoważnienia do czynności sakramentalnych.
+
+### Stacja G1. Odpowiedź na potrzeby
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| NR31 | Wsparcie przedstawiono jako korzyść wyłącznie dla organizatora. | Skoncentrować uwagę na osobie i jej potrzebach. |
+| NR32 | Z potrzeby pocieszenia wywnioskowano zgodę na konkretne działanie religijne. | Rozdzielić potrzebę od decyzji. |
+| NR33 | Wyrażenie duchowej nadziei uznano za przewidywanie medyczne. | Zachować różnicę zakresów. |
+| NR34 | Wspólnotowa troska ma polegać na obowiązkowym ujawnieniu prywatnych informacji. | Dostrzegać potrzebę wsparcia, chroniąc poufność. |
+| NR35 | Osoba chciałaby mieć kontakt z bliskim, lecz nie życzy sobie dalszej rozmowy. | Zachować konkretną preferencję bez przypisywania innych. |
+| NR36 | Zaplanowane spotkanie ma opóźnić pomoc w bezpośrednim zagrożeniu. | Nie odraczać pomocy 112/999. |
+
+### Stacja G2. Granica informacji
+
+Dla dwóch wymyślonych sytuacji przygotuj kartę: rzeczywista prośba w modelu, źródło teologiczne, odpowiedzialna rola i otwarta kwestia. Zaznacz, czy informacja oznacza życzenie, uzgodnienie czy tylko propozycję. Nie odgrywamy sakramentu, nie formułujemy indywidualnej kwalifikacji, nie zbieramy danych o zdrowiu i nie kontaktujemy się z rzeczywistymi osobami. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [KKK 1517–1519, celebracja sakramentu](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html), EN.
@@ -154,5 +173,7 @@ Przygotuj pisemne, fikcyjne wyjaśnienie pojęcia wspólnoty w dwóch okoliczno�
 
 9. Sobór Watykański II. [Sacrosanctum Concilium, nr 26–28](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html), 4.12.1963, EN; odsyłacz do tekstu soborowego.
 10. [KKK 1499](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5.index.html), EN; odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+11. Benedykt XVI. Orędzie na XX Światowy Dzień Chorego (11.02.2012), [PL](https://www.vatican.va/content/benedict-xvi/pl/messages/sick/documents/hf_ben-xvi_mes_20111120_world-day-of-the-sick-2012.html), [EN](https://www.vatican.va/content/benedict-xvi/en/messages/sick/documents/hf_ben-xvi_mes_20111120_world-day-of-the-sick-2012.html). Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentu.
 
 Odczyt 29.12.2026; odsyłacze bez kopiowania tekstu źródłowego. Cel 2500–3500 słów. Niezależna recenzja i pilotaż/import Moodle otwarte.
