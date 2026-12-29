@@ -93,6 +93,30 @@ AHRQ w narzędziu *Consider Culture* [4] wskazuje, że kompetencje międzykultur
 
 W fikcyjnym zbiorze 16 dialogów 12 zawiera neutralne pytanie, 11 proponuje alternatywę, osiem oba. Oba: 50%; tylko pytanie: 4; tylko alternatywa: 3; brak obu: 1. Mierzymy jakość modelowych zdań, nie kulturę ani zdolności uczestników. Dotychczasowe H5P pozostaje powiązane; nie zbieramy rzeczywistych danych.
 
+## 7. Pracownia III. Język rozmowy, język tekstu i dostęp do tłumacza
+
+AHRQ w aktualnym trzecim wydaniu *Address Language Differences* [5] rozróżnia indywidualne preferencje dotyczące rozmowy i czytania, kompetencje osób zapewniających dostęp językowy oraz dostępność informacji na kolejnych etapach kontaktu. Osoba może preferować jeden język w rozmowie, inny w materiałach pisemnych, a jej potrzeby mogą się zmienić w zależności od okoliczności. Nie należy oceniać ich wyłącznie na podstawie płynności krótkiej rozmowy. Tłumacz zawodowy jest czymś innym niż znajomy, który przypadkowo zna język. Odpowiedzialność za bezpieczne przekazanie informacji pozostaje po stronie właściwego personelu. Wymogi prawne opisane przez amerykańską instytucję nie są automatycznie wymogami prawa polskiego.
+
+### Stacja A. Sześć par zdań PL/EN
+
+| Karta | Modelowy problem | Neutralne zdanie |
+|---|---|---|
+| SC7 | Rozmowa odbywa się po angielsku, ale formularz ma być po polsku. | Which language would you prefer for the written notes? / W jakim języku wolisz notatki? |
+| SC8 | Pracownik zna tylko podstawowe zwroty. | I need to check whether qualified language support is available. / Muszę sprawdzić dostępność kompetentnego wsparcia językowego. |
+| SC9 | Osoba chce porozmawiać bez znajomego. | We can discuss your preferred way to communicate privately. / Możemy omówić preferowaną formę kontaktu na osobności. |
+| SC10 | Tłumacz nie został jeszcze potwierdzony. | The interpreter has not been confirmed yet. / Obecność tłumacza nie została jeszcze potwierdzona. |
+| SC11 | Poprzedni zapis preferencji jest nieaktualny. | Has your preferred language changed? / Czy zmienił się preferowany język? |
+| SC12 | Zrozumienie krótkiego powitania uznano za zrozumienie dokumentu. | Let's check whether the written information is clear. / Sprawdźmy, czy pisemna informacja jest jasna. |
+
+### Stacja B. Modelowa rozmowa i ślad uzgodnienia
+
+**A:** I can speak English, but I prefer reading in Polish.  
+**B:** Thank you. I will check whether the Polish written version is available.  
+**A:** Please do not send it to my companion.  
+**B:** Understood. I will record your communication preference separately.
+
+Kursant tłumaczy dialog i przygotowuje neutralny zapis czterech pól: język rozmowy, język tekstu, odbiorca uprawniony do informacji, status dostępności. Nie obiecuje dostarczenia materiału, dopóki dostępność nie jest potwierdzona. W 20 modelowych kartach 16 ma język rozmowy, 12 język tekstu, 10 oba; tylko rozmowa: 6, tylko tekst: 2, żadne: 2. To kontrola kompletności, nie ocena kompetencji osób. Nie stosujemy rzeczywistych dokumentów ani translatorów zawierających dane osobowe. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji) (PL).
@@ -100,6 +124,8 @@ W fikcyjnym zbiorze 16 dialogów 12 zawiera neutralne pytanie, 11 proponuje alte
 3. US HHS. [National CLAS Standards](https://thinkculturalhealth.hhs.gov/clas/standards), standardy 5–8 (EN).
 
 4. AHRQ. [Consider Culture: Tool 10](https://www.ahrq.gov/health-literacy/improve/precautions/tool10.html), 3rd ed., EN, przegląd 02.2024. Odczyt 29.12.2026, przykładowe dialogi autorskie.
+
+5. AHRQ. [Address Language Differences: Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), 3rd ed., EN, odczyt 29.12.2026. Dialogi autorskie; odsyłacz do materiału instytucjonalnego.
 
 Odsyłacze zweryfikowano 29.12.2026. Zastąpiono ogólny szablon zabiegowy materiałem językowym adekwatnym do tytułu; poprzednia wersja pozostaje w historii Git. Nie zmieniono programu, kwalifikacji ani konfiguracji.
 
