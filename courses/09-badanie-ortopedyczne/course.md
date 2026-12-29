@@ -613,6 +613,7 @@
    - 23.4.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 23.4.3. Przypadek kliniczny, dokumentacja i samoocena
 23.5. SOAP i ICF
+   - [Ćwiczenie edukacyjne niekliniczne: struktura zapisu a słownik pojęć](23_5_soap_i_icf.md) · [H5P](h5p/23_5_utsg.h5p), do recenzji
    - 23.5.1. Podstawy teoretyczne i anatomia kliniczna
    - 23.5.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 23.5.3. Przypadek kliniczny, dokumentacja i samoocena
