@@ -1,0 +1,71 @@
+::med10_7_9_cfog_01::Stopień wyższy small w przyjętym zestawie? {
+~more smallest#Połączono niezgodne formy.
+=smaller#To forma z er.
+~smallest#To stopień najwyższy.
+}
+
+::med10_7_9_cfog_02::Stopień najwyższy large? {
+=largest#Wyraz kończy się e, dodajemy st.
+~larger#To stopień wyższy.
+~largeest#Nie podwajamy e.
+}
+
+::med10_7_9_cfog_03::Wypełnij: A is ... than B, cecha detailed. {
+~most detailed#Most jest formą najwyższą.
+~as detailed#As wymaga drugiego as.
+=more detailed#Stopień wyższy z more.
+}
+
+::med10_7_9_cfog_04::Równość cechy narrow, E i F? {
+~E is narrower as F.#Niewłaściwa konstrukcja.
+~E is as narrower as F.#Nie używamy stopnia wyższego.
+=E is as narrow as F.#Forma równa między as.
+}
+
+::med10_7_9_cfog_05::A jest najmniejszą kartą zbioru X. Wybierz podpis. {
+~A is smaller than Set X.#Inna konstrukcja.
+=A is the smallest card in Set X.#Zachowano stopień i grupę.
+~A is the smallest card in Set Y.#Zmieniono grupę.
+}
+
+::med10_7_9_cfog_06::A is smaller than B. Czy podano wielkość różnicy? {
+=Nie, tylko relację.#Nie ma danych liczbowych.
+~Tak, jedną jednostkę.#Nie podano jednostki.
+~Tak, bo than podaje wartość.#Than wskazuje obiekt.
+}
+
+::med10_7_9_cfog_07::A is smaller than B i A is smaller than C. Co zmieniono? {
+~Formę przymiotnika.#Smaller pozostaje.
+~Czas zdania.#Is pozostaje.
+=Obiekt odniesienia.#B zastąpiono C.
+}
+
+::med10_7_9_cfog_08::C is as large as D i C is larger than D. Co zmieniono? {
+~Tylko obiekt.#Obie nazwy pozostają.
+=Konstrukcję i relację.#Równość cechy zastąpiono porównaniem wyższym.
+~Nie zmieniono niczego.#Forma jest inna.
+}
+
+::med10_7_9_cfog_09::Czy the smallest in Set X dotyczy automatycznie Set Y? {
+=Nie, podano zakres X.#Nie znamy Y.
+~Tak, wszystkie grupy.#Nie wynika z etykiety.
+~Tak, jeśli użyto the.#The nie rozszerza zakresu.
+}
+
+::med10_7_9_cfog_10::G is simpler than H i H is simpler than G. Czy zachowano kierunek? {
+~Tak, przymiotnik jest ten sam.#Sama forma nie wystarcza.
+=Nie, zamieniono obiekty.#Kolejność określa role.
+~Tak, than pozostaje.#Than nie rozstrzyga tożsamości.
+}
+
+::med10_7_9_cfog_11::Czy as small as B oznacza pełną identyczność z B? {
+=Nie, odnosi się do jednej cechy.#Zakres dotyczy small.
+~Tak, wszystkie cechy takie same.#Inne cechy nie są podane.
+~Tak, oznacza ten sam przedmiot.#Dwie etykiety nie ustanawiają tożsamości.
+}
+
+::med10_7_9_cfog_12::Co oznacza G w pracowni? {
+~Obowiązek zmierzenia eksponatu.#Nie ma pomiarów.
+~Ocena jego jakości.#Nie oceniono jakości.
+=Granica wniosku z podpisu.#Nie dopisujemy dodatkowych danych.
+}
