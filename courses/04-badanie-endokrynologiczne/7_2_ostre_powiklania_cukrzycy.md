@@ -1233,7 +1233,12 @@ D. Pominięcie edukacji, jeśli glikemia poprawiła się w szpitalu.
 11. International Society for Pediatric and Adolescent Diabetes (ISPAD). Clinical Practice Consensus Guidelines – rozdziały dotyczące DKA i hipoglikemii u dzieci i młodzieży. Należy stosować aktualną wersję pediatryczną: https://www.ispad.org/
 12. European Medicines Agency. Informacje o inhibitorach SGLT2 i ryzyku kwasicy ketonowej; dokumenty bezpieczeństwa i charakterystyki produktów leczniczych: https://www.ema.europa.eu/
 
-**Uwagi do korzystania ze źródeł:** najważniejszym współczesnym punktem odniesienia dla DKA i HHS u dorosłych jest konsensus ADA/EASD/JBDS/AACE/DTS z 2024 r., uzupełniany przez Standards of Care ADA 2026 i zalecenia PTD 2026. Starsze protokoły mogą stosować odmienne progi, tempo płynoterapii lub schematy insulinoterapii; nie należy łączyć wybranych elementów różnych algorytmów bez decyzji zespołu i zatwierdzenia lokalnej procedury. W pediatrii, ciąży, dializoterapii i ciężkiej niewydolności serca lub nerek wymagane są protokoły dostosowane do danej populacji.
+13. American Diabetes Association Professional Practice Committee for Diabetes. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S144–S171. doi:10.2337/dc27-S006. https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic
+14. American Diabetes Association. 16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2027. https://diabetesjournals.org/care/article/50/Supplement_1/S383/173028/16-Diabetes-Care-in-the-Hospital-Standards-of-Care
+
+Wydanie 2027 dostępne przed początkiem roku wydawniczego: zweryfikowane odsyłacze EN 29.12.2026, bez reprodukcji dokumentów.
+
+**Uwagi do korzystania ze źródeł:** najważniejszym współczesnym punktem odniesienia dla DKA i HHS u dorosłych jest konsensus ADA/EASD/JBDS/AACE/DTS z 2024 r., uzupełniany przez Standards of Care ADA 2027 [13,14] i zalecenia PTD 2026. Wydanie ADA 2026 pozostawiono w wykazie jako wcześniejsze; pełna rewizja poszczególnych zaleceń klinicznych według edycji 2027 jest nadal potrzebna. Starsze protokoły mogą stosować odmienne progi, tempo płynoterapii lub schematy insulinoterapii; nie należy łączyć wybranych elementów różnych algorytmów bez decyzji zespołu i zatwierdzenia lokalnej procedury. W pediatrii, ciąży, dializoterapii i ciężkiej niewydolności serca lub nerek wymagane są protokoły dostosowane do danej populacji.
 
 ---
 
@@ -1251,3 +1256,21 @@ D. Pominięcie edukacji, jeśli glikemia poprawiła się w szpitalu.
 10. Leczenie ostrego powikłania musi obejmować przyczynę wyzwalającą, edukację, dostęp do leków i plan zapobiegania nawrotom.
 
 **Najważniejsza zasada praktyczna:** w ostrych powikłaniach cukrzycy należy leczyć pacjenta, a nie pojedynczą liczbę. Bezpieczeństwo wymaga łącznej oceny stanu klinicznego, ketonemii, równowagi kwasowo-zasadowej, elektrolitów, osmolalności, perfuzji i odpowiedzi na leczenie.
+
+## 29. Pracownia: bariery dostępu i ciągłość informacji po ostrym powikłaniu
+
+Aktualne *Standards of Care in Diabetes—2027*, rozdział 6 [13], uwzględniają społeczne i strukturalne uwarunkowania ryzyka DKA i HHS, w tym trudności w dostępie do leków, urządzeń oraz profesjonalnego wsparcia. Po przebytym epizodzie dokument zaleca zespołowi rozpoznawanie tych barier i powiązanie osoby z odpowiednimi usługami. Rozdział 16 [14] omawia odrębnie opiekę szpitalną. Materiał edukacyjny powinien rozróżniać zalecenia dla zespołu klinicznego od organizacji informacji; nie można wnioskować o motywach osoby z samego braku zasobu. Poniższe zadania nie obejmują kwalifikowania stanu, podaży leków ani ustalania procedur postępowania.
+
+| Karta | Modelowa sytuacja dokumentacyjna | Klucz |
+|---|---|---|
+| OC1 | W opisie brak dostępu do urządzenia określono jako odmowę. | Zachować zgłoszoną barierę bez przypisywania motywu. |
+| OC2 | W dokumentacji wymieniono dwa różne czasy zgłoszenia. | Ustalić, czego dotyczy każdy znacznik i źródło. |
+| OC3 | Zapis wskazuje plan kontaktu, nie potwierdza dostępności. | Rozdzielić zapowiedź i rzeczywiste wykonanie. |
+| OC4 | W fikcyjnym materiale edukacyjnym brak odpowiedzialnego kontaktu. | Zaznaczyć brak; nie zastępować go domysłem. |
+| OC5 | W starszym opracowaniu wskazano ADA 2026 jako najnowsze wydanie. | Zaktualizować źródło, sprawdzić zgodność konkretnych twierdzeń osobno. |
+| OC6 | W modelowej karcie brak informacji utożsamiono z brakiem problemu. | Oznaczyć nieznany status, zachować zakres niepewności. |
+
+W 30 fikcyjnych kartach 21 zawiera opis zgłoszonej bariery, 18 status dalszego kontaktu, 15 oba pola. Oba: 50%; tylko bariera: 6; tylko kontakt: 3; brak obu: 6. To kompletność danych, nie częstość powikłań ani skuteczność programu. W rzeczywistym nagłym zagrożeniu zdrowia lub życia nie opóźnia się uzyskania pomocy (112/999) dla wypełnienia dokumentacji.
+
+[H5P: cztery pola opisu](h5p/07_02_cztery_pola_opisu_ostrych_powiklan_cukrzycy.h5p) — hotspoty, etapy, GIF 3,2 s bez zapętlenia, trzy decyzje z informacją zwrotną. Alternatywa: źródło, chronologia, bariery i potwierdzenie. Pakiet content-only; recenzja kliniczna, renderowanie i dostępność Moodle pozostają otwarte.
+
