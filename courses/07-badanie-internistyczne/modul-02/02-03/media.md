@@ -5,3 +5,5 @@
 - Autorski Mermaid w rozdziale z opisem alternatywnym. Renderowanie nieprzetestowane.
 
 Odczyt 29.12.2026.
+
+- [AHRQ Tool 14: Encourage Questions](https://www.ahrq.gov/health-literacy/improve/precautions/tool14.html), EN, odczyt 29.12.2026, stacje D–E. Odsyłacz bez reprodukcji dokumentów.

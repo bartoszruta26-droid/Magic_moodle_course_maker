@@ -36,10 +36,25 @@ flowchart TD
 
 Opis alternatywny: rozróżniamy cel pytania, relację osoby, niejasności i potwierdzony zakres zapisu. Nie jest to algorytm diagnostyczny. W rzeczywistej sytuacji bezpośredniego zagrożenia życia nie należy odwlekać wezwania pomocy (112/999) w celu dokończenia rozmowy.
 
+## 4. Zaproszenie do zadawania pytań i kontynuacja kontaktu
+
+AHRQ w narzędziu 14 [4] wskazuje, że osoba może nie zadać pytania z powodu obawy przed oceną, przyjętej relacji z autorytetem lub poczucia pośpiechu. Zaproszenie do pytań w różnych momentach kontaktu jest bardziej przydatne niż pozostawienie pojedynczego zamkniętego pytania na koniec. Rozróżniamy możliwość zadania pytania, rzeczywiste pytanie, odpowiedź oraz sprawę odroczoną do właściwego specjalisty. W modelu zapisujemy status odpowiedzi, ale nie obiecujemy późniejszego kontaktu bez ustalenia odpowiedzialności.
+
+| Rodzaj zapisu | Przykład fikcyjny |
+|---|---|
+| Zaproszenie | Który fragment informacji warto jeszcze wyjaśnić? |
+| Pytanie osoby | Osoba pyta o termin i sposób kontaktu. |
+| Odpowiedź | Przekazano zatwierdzoną informację organizacyjną. |
+| Sprawa otwarta | Pytanie wymaga konsultacji; nie ustalono terminu. |
+
+W [stacjach D–E](praktyka.md#stacja-d-zaproszenie-i-odpowiedź) oceniamy wyłącznie modelowe zapisy o organizacji opieki. Nie wywołujemy zwierzeń, nie powtarzamy rzeczywistych wywiadów ani nie rozwiązujemy klinicznych problemów.
+
 ## Źródła
 
 1. NICE. [CG138, komunikacja, 1.5.4–1.5.7](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429#page=16), EN.
 2. AHRQ. [Key strategies for clear communication, Tool 4, 3rd ed.](https://www.ahrq.gov/health-literacy/improve/precautions/tool4a.html), EN.
 3. AHRQ. [Use the Teach-Back Method, Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN. Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów oraz materiałów klinicznych.
+
+4. AHRQ. [Encourage Questions, Tool 14, 3rd ed.](https://www.ahrq.gov/health-literacy/improve/precautions/tool14.html), EN, odczyt 29.12.2026. Odsyłacz do oficjalnego opracowania; przykłady przygotowane samodzielnie.
 
 Recenzja i Moodle otwarte.

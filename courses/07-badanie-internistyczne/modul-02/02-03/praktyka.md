@@ -22,3 +22,18 @@ W fikcyjnej karcie zapisano: „nie wiedziałem, gdzie znaleźć informację”.
 W 16 modelowych notatkach 12 zachowuje źródło informacji, 10 określa niewiadomą, osiem oba. Oba: 50%; co najmniej jedno: 14/16; żadnego: 2/16. Jest to kompletność dokumentacji, nie ocena rozmówcy. Uczestnik proponuje dwie korekty zapisów, bez rozmowy z prawdziwymi osobami.
 
 [H5P: cztery pola rozmowy](komunikacja.h5p) — numerowana klikalna plansza, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa: obie tabele; pakiet content-only, renderowanie i import otwarte.
+
+## Stacja D. Zaproszenie i odpowiedź
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TK7 | Wszystkie pytania odłożono na ostatnią minutę kontaktu. | Zaplanować wcześniejsze możliwości wyjaśnienia. |
+| TK8 | Brak pytań uznano za pełne zrozumienie. | Nie utożsamiać milczenia z potwierdzeniem. |
+| TK9 | Osoba chce przynieść pisemną listę pytań. | Uwzględnić preferowaną formę kontaktu. |
+| TK10 | Współpracownik obiecał odpowiedź bez wskazania osoby odpowiedzialnej. | Oznaczyć nieuzgodniony kontakt. |
+| TK11 | Pytanie dotyczy decyzji medycznej wykraczającej poza rolę prowadzącego. | Wskazać właściwe kompetencje, nie udzielać samodzielnej porady. |
+| TK12 | Odpowiedź na jedno pytanie uznano za zamknięcie całej listy. | Zachować odrębne statusy i nierozwiązane kwestie. |
+
+## Stacja E. Kompletność zapisu
+
+W 20 fikcyjnych notatkach 16 zawiera pytanie, 12 odpowiedź, dziesięć oba pola. Oba: 50%; tylko pytanie: 6; tylko odpowiedź: 2; brak obu: 2. To kontrola dokumentacji, nie wskaźnik zrozumienia. Uczestnik poprawia dwa zapisy i nie pozyskuje żadnych rzeczywistych danych.
