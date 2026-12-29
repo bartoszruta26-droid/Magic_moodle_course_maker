@@ -166,6 +166,25 @@ Rozdział 4 rozporządzenia [16] rozróżnia kilka przesłanek. § 31 dotyczy po
 
 Podziel przykładowy arkusz na cztery kolumny: funkcja, norma, dowód, brak informacji. Oceniając odpowiedź kursanta, wymagaj rozpoznania właściwej przesłanki i wskazania konkretnej jednostki redakcyjnej, a nie deklarowania zgodności całego obiektu. Nie wykonujemy oględzin, pomiarów, projektów ani czynności sanitarnych na rzeczywistym stanowisku. Animowany H5P pozostaje powiązany.
 
+## 11. Pracownia J. Organizacja miejsc porządkowych i dokumentacja transportu
+
+Rozdzielamy trzy konteksty rozporządzenia [17]. W § 25 ust. 3 pomieszczenie porządkowe jest wskazane dla szpitali, innych zakładów z całodobowymi świadczeniami stacjonarnymi oraz centrum krwiodawstwa. Dla ambulatorium ust. 4 dopuszcza zarówno pomieszczenie, jak i wydzielone miejsce na środki służące utrzymaniu czystości. § 28 przewiduje dodatkową funkcję pomieszczenia w określonych zakładach stacjonarnych, a nie ogólny obowiązek wyposażenia każdego gabinetu. § 26 ust. 1–3 dotyczy wymagań dla przestrzeni ładunkowej i materiałów środków transportu, zależnie od rodzaju ładunku. Nie utożsamiamy przestrzeni transportowej z miejscem magazynowania. Wymogi dotyczące odpadów i bezpieczeństwa pracy należy rozpatrywać także na podstawie właściwych odrębnych przepisów.
+
+### Stacja J1. Sześć kart porównania zakresu
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PS43 | Ambulatorium oceniono wyłącznie według ust. 3. | Ustalić różnicę między ust. 3 a ust. 4 i rzeczywisty typ podmiotu. |
+| PS44 | Miejsce oznaczone na planie uznano za zorganizowane w praktyce. | Odróżnić projekt od dokumentacji stanu faktycznego. |
+| PS45 | Wymaganie dla środka transportu przypisano jako wymaganie dla szafy. | Rozróżnić funkcję magazynowania i transportu; wskazać odpowiednią normę. |
+| PS46 | Wyłączenie określonej kategorii opakowań uznano za zwolnienie ze wszystkich norm odpadowych. | Ograniczyć interpretację do właściwego przepisu. |
+| PS47 | Wykaz materiałów transportowych uznano za potwierdzenie wykonania czynności higienicznych. | Oddzielić cechy materiału i dowód wykonania. |
+| PS48 | W arkuszu wymagań przytoczono § 28 bez sprawdzenia rodzaju świadczeń. | Wskazać zakres podmiotowy i odnotować brakujące informacje. |
+
+### Stacja J2. Ocena zakresu audytu
+
+Na 18 modelowych pozycjach 13 zawiera oznaczenie podstawy, 11 opis dowodu, a dziewięć oba elementy. Wynik obliczenia: dziewięć kompletnych (50%), cztery tylko z podstawą, dwie tylko z dowodem i trzy bez obu pól. Licznik dotyczy kompletności kart, nie bezpieczeństwa lokalu. Przygotuj dwie poprawione metryki oraz listę pytań dla specjalisty. Nie wykonujemy transportu ani czynności sanitarnych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o działalności leczniczej, Dz.U. 2026 poz. 156, art. 22](https://eli.gov.pl/eli/DU/2026/156/ogl), PL, tekst jednolity; sprawdzić dalsze zmiany przed zastosowaniem.
@@ -190,6 +209,8 @@ Podziel przykładowy arkusz na cztery kolumny: funkcja, norma, dowód, brak info
 15. [ELI, Dz.U. 2024 poz. 1441, tytuł i zakres](https://eli.gov.pl/eli/DU/2024/1441/ogl), PL. Odczyt 29.12.2026; odsyłacze do urzędowych aktów, nie indywidualna ocena.
 
 16. [ELI, Dz.U. 2022 poz. 402, § 31–33](https://eli.gov.pl/api/acts/DU/2022/402/text.html), [PDF, s. 6](https://eli.gov.pl/api/acts/DU/2022/402/text.pdf#page=6), PL, odczyt 29.12.2026; urzędowy tekst, bez oceny konkretnego lokalu.
+
+17. [ELI, Dz.U. 2022 poz. 402, § 25–26 i § 28](https://eli.gov.pl/api/acts/DU/2022/402/text.html), PL, odczyt 29.12.2026; urzędowy odsyłacz, zakres analizy ograniczony.
 
 Odczyt 29.12.2026. Cel 2500–3500 słów; pełny audyt zmian przepisów, recenzja prawna i sanitarna oraz test Moodle pozostają otwarte.
 
