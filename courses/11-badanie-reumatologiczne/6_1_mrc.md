@@ -174,6 +174,25 @@ Bohannon i Corrigan [9] w retrospektywnej analizie siły prostowników kolana op
 
 Abstrakcyjna skala porządkowa ma maksymalną etykietę C. W modelowych dokumentach A i B oba wyniki mają kategorię C, lecz niezależna wielkość liczbowa wynosi odpowiednio 10 i 15 jednostek umownych. Różnica wynosi pięć jednostek mimo identycznej etykiety. Nie jest to przelicznik MRC, wartość fizyczna ani norma kliniczna. Uczestnik wpisuje metodę, kategorię, niezależną wielkość i ograniczenie. Nie wykonujemy badań siły. H5P pozostaje powiązany.
 
+## 11. Warsztat: MRC i MMT-8 — odrębne narzędzia
+
+Rider i wsp. [10] oceniali właściwości pomiarowe manualnej oceny siły w populacji z zapaleniem skórno-mięśniowym lub wielomięśniowym: 73 dzieci i 45 dorosłych. Porównywano pełniejszy zestaw ocen z wybranymi krótszymi zestawami. Stosowana w badaniu skala ocen pojedynczych grup mięśniowych miała zakres 0–10, różny od klasycznej skali MRC 0–5. Autorzy wyłonili zestaw ośmiu grup mięśniowych (MMT-8) i oceniali jego właściwości w określonej populacji. W abstrakcie podano zakres współczynników alfa Cronbacha 0,78–0,97 dla analizowanych zestawów oraz odrębne miary zgodności. Nie jest to zakres odsetka trafnych rozpoznań ani uniwersalna walidacja dowolnego przeliczenia pomiędzy skalami. Skrócony zestaw może mieć własny cel badawczy, ale nie zastępuje każdej składowej pełniejszej oceny.
+
+### Stacja N. Odrębne wersje narzędzia
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| M37 | Zakres 0–10 opisano jako klasyczne MRC. | Rozróżnić definicje skal. |
+| M38 | Wynik krótszego zestawu przeliczono proporcjonalnie na wynik pełnej oceny. | Nie zakładać zamienności bez walidacji. |
+| M39 | Alfa Cronbacha została przedstawiona jako czułość rozpoznawania. | Rozpoznać spójność wewnętrzną. |
+| M40 | Dane dzieci i dorosłych połączono bez wskazania populacji. | Zachować strukturę próby. |
+| M41 | Wyniki walidacji w dwóch chorobach uogólniono na wszystkie rozpoznania. | Określić kryteria włączenia i cel. |
+| M42 | Użycie nazwy MMT potraktowano jako wystarczający opis metody. | Wskazać wersję, zakres i źródło. |
+
+### Stacja O. Rachunek jednostek
+
+73 + 45 = 118 uczestników w opisanej próbie. Nie oznacza to 118 niezależnych obserwacji w każdej analizie właściwości pomiarowych; trzeba sprawdzić jej własny mianownik. Porównaj pola dwóch fikcyjnych raportów: nazwa, wersja, liczba elementów i skala. Braki pozostaw nieuzupełnione, bez przeliczeń klinicznych, testów siły lub oceniania osób. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. UKRI/MRC. MRC Muscle Scale. Aktualizacja 16.06.2026. [Wydawca](https://www.ukri.org/councils/mrc/facilities-and-resources/find-an-mrc-facility-or-resource/mrc-muscle-scale/), EN, OGL.
@@ -190,5 +209,7 @@ Abstrakcyjna skala porządkowa ma maksymalną etykietę C. W modelowych dokument
 8. Saygin D, Gupta L, Talreja T, et al. Systematic Review of Measurement Properties of Outcome Measurement Instruments in Adult Idiopathic Inflammatory Myopathies. Arthritis Care Res. 2026 Dec 11, online ahead of print. doi:10.1002/acr.80220. [PMID 43170559](https://pubmed.ncbi.nlm.nih.gov/43170559/). EN, odczyt obu abstraktów 29.12.2026, bez reprodukcji procedur.
 
 9. Bohannon RW, Corrigan D. A broad range of forces is encompassed by the maximum manual muscle test grade of five. Percept Mot Skills. 2000;90(3 Pt 1):747–750. [PMID 10883753](https://pubmed.ncbi.nlm.nih.gov/10883753/), [DOI](https://doi.org/10.2466/pms.2000.90.3.747). EN, odczyt 29.12.2026, odsyłacz do abstraktu bez reprodukcji metod.
+
+10. Rider LG, Koziol D, Giannini EH, et al. Validation of manual muscle testing and a subset of eight muscles for adult and juvenile idiopathic inflammatory myopathies. Arthritis Care Res. 2010;62(4):465–472. [PMID 20391500](https://pubmed.ncbi.nlm.nih.gov/20391500/), [DOI](https://doi.org/10.1002/acr.20035), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji formularza i metod.
 
 Sprawdzono 29.12.2026. Recenzja kliniczna, dydaktyczna i pilotaż Moodle pozostają otwarte.

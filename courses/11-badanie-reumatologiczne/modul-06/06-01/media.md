@@ -12,4 +12,6 @@
 
 | [Bohannon i Corrigan 2000](https://pubmed.ncbi.nlm.nih.gov/10883753/) | PubMed, EN, odczyt 29.12.2026, odsyłacz bez przedruku. | Efekt sufitu; stacje L–M. |
 
+| [Rider i wsp. 2010](https://pubmed.ncbi.nlm.nih.gov/20391500/) | PubMed, EN, 29.12.2026; odsyłacz bez reprodukcji. | Odrębne wersje MRC/MMT-8, stacje N–O. |
+
 Zawartość ZIP i ścieżki zweryfikowane. Nie przeprowadzono importu, renderowania ani testu czytnika ekranu. Nie pobierano innych materiałów chronionych prawem autorskim.
