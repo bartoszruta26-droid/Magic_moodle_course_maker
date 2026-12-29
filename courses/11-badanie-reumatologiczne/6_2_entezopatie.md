@@ -54,9 +54,26 @@ Zadanie: przygotuj neutralny raport, który przedstawia oba źródła i nie uto�
 
 [H5P: cztery pola opisu entezy](modul-06/06-02/entezopatie.h5p) łączy klikalną infografikę, cztery etapy, animację GIF z alternatywą tekstową i trzy pytania decyzyjne. Służy wyłącznie ćwiczeniu interpretacji modelowych dokumentów.
 
+## 6.2.6. Warsztat C. Związek statystyczny w badaniu porównawczym
+
+W innej publikacji z projektu DEUS [3], obejmującej 20 ośrodków, porównano 413 osób ze spondyloartropatią z 282 osobami z chorobą zwyrodnieniową lub fibromialgią. Grupa 413 uczestników odpowiada grupie SpA w poprzednio cytowanej analizie DEUS; nie traktujemy jej jako niezależnej replikacji ani nie sumujemy uczestników obu prac. W analizie wieloczynnikowej iloraz szans związku sygnału power Doppler ze SpA wyniósł 8,77 (95% CI 4,40–19,20), a dla nadżerek kostnych 4,75 (2,43–10,10). Nie oznacza to, że każdy przyczep z taką cechą ma zapalną etiologię. Iloraz szans nie jest prawdopodobieństwem rozpoznania ani bezpośrednio czułością i swoistością. Wybór grup porównawczych oraz definicja cech ograniczają zastosowanie oszacowań.
+
+| Karta | Modelowy materiał | Oczekiwana korekta |
+|---|---|---|
+| EN07 | Dwie publikacje DEUS przedstawiono jako dwie niezależne próby po 413 osób. | Oznaczyć możliwe pokrycie uczestników tego samego projektu. |
+| EN08 | 282 osoby kontrolne nazwano zdrowymi. | Zachować faktyczne grupy porównawcze: chorobę zwyrodnieniową i fibromialgię. |
+| EN09 | OR 8,77 opisano jako 87,7% trafnych rozpoznań. | Rozróżnić iloraz szans i odsetek klasyfikacji. |
+| EN10 | Przedział 4,40–19,20 przypisano wielkości zmiany w USG. | To przedział ufności oszacowania OR. |
+| EN11 | Opis nadżerki zastąpiono pewnym rozpoznaniem SpA. | Zachować cechę obrazową i potrzebę właściwej interpretacji. |
+| EN12 | Grupę wybraną do porównania uznano za reprezentatywną dla wszystkich osób z bólem. | Nie wnioskować o częstości w populacji ogólnej. |
+
+W tym zestawieniu 413 + 282 = 695 uczestników; ich udziały wynoszą odpowiednio około 59,4% oraz 40,6%. To struktura próby badawczej, nie rozpowszechnienie SpA. Uczestnik sporządza metrykę źródła i ograniczeń bez badania osób, wykonywania USG czy proponowania leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. Spondyloarthritis in over 16s: diagnosis and management, NG65. [Rekomendacje 1.1.10–1.1.12](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations). EN, odczyt 29.12.2026.
 2. Di Matteo A, Di Donato S, Smerilli G, et al. Relationship Between Ultrasound and Physical Examination in the Assessment of Enthesitis in Patients With Spondyloarthritis: Results From the DEUS Multicenter Study. Arthritis Rheumatol. 2025;77(1):22–33. [PMID 39165013](https://pubmed.ncbi.nlm.nih.gov/39165013/), doi:10.1002/art.42971. EN, odczyt 29.12.2026; badanie pierwotne, odsyłacz bez reprodukcji procedur.
+
+3. Di Matteo A, Smerilli G, Di Donato S, et al. Power Doppler signal at the enthesis and bone erosions are the most discriminative OMERACT ultrasound lesions for SpA: results from the DEUS multicentre study. Ann Rheum Dis. 2024;83(7):847–857. [PMID 38443140](https://pubmed.ncbi.nlm.nih.gov/38443140/), [DOI](https://doi.org/10.1136/ard-2023-225443). EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego z projektu DEUS.
 
 Recenzja kliniczna, lokalne procedury i import Moodle otwarte.
