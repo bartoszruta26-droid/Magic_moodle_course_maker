@@ -5,3 +5,5 @@
 - Autorski Mermaid w rozdziale z opisem alternatywnym. Renderowanie nieprzetestowane.
 
 - [Zaproudina i wsp., 2008](https://pubmed.ncbi.nlm.nih.gov/18401069/), EN, stacje D–E, odtwarzalność termografii; odsyłacz bez reprodukcji obrazów, odczyt 29.12.2026.
+
+- [Da Silva i wsp. 2022](https://pubmed.ncbi.nlm.nih.gov/36462854/), EN, [FDA: termometry bezdotykowe](https://www.fda.gov/medical-devices/general-hospital-devices-and-supplies/non-contact-infrared-thermometers), EN, stacje F–G, odczyt 29.12.2026; odsyłacze bez reprodukcji obrazów ani procedur.

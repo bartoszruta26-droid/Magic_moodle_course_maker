@@ -37,3 +37,19 @@ W 16 modelowych kartach 12 wskazuje metodę opisu, 10 okolicę, osiem oba. Oba: 
 ## Stacja E. Rachunek zakresu
 
 W abstrakcyjnym modelu różnice wskazań A–B wynoszą −2, −1, +1, +2 jednostki umowne. Średnia różnica = 0, średnia wartości bezwzględnych = 1,5. Brak średniego przesunięcia nie dowodzi identyczności wyników. Oznacz źródło, czas, okolicę i zakres wniosku. Nie są to dane medyczne ani wyniki [3]; nie wykonujemy pomiarów. H5P pozostaje powiązany.
+
+
+## Stacja F. Co porównywano?
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| BP13 | Zgodność odczytu już wykonanego obrazu utożsamiono ze zgodnością jego pozyskania. | Rozdzielić etapy. |
+| BP14 | ICC >0,98 nazwano czułością rozpoznania. | To miara odtwarzalności średniej, nie trafności. |
+| BP15 | Minimum, maksimum i średnią potraktowano jako jeden wynik. | Zachować odrębne wielkości i granice ich zgodności. |
+| BP16 | Wynik jednej okolicy przeniesiono na całą powierzchnię skóry. | Uwzględnić badaną okolicę i populację. |
+| BP17 | Dwa dokumenty zawierają wartości bez nazwy trybu urządzenia. | Nie zakładać zgodności metody; oznaczyć brak. |
+| BP18 | W modelu wartość z obrazu nazwano pewnym rozpoznaniem. | Pozostawić interpretację kliniczną właściwemu zespołowi. |
+
+## Stacja G. Trzy statystyki
+
+Dla czterech fikcyjnych liczb 2, 3, 5, 6 średnia wynosi 4, minimum 2, maksimum 6, rozstęp 4. W modelu 2, 4, 4, 6 średnia pozostaje 4, lecz inne jest rozmieszczenie wartości. To abstrakcyjne dane bez jednostek, nie termogram ani wynik publikacji. Uczestnik określa nazwę statystyki, źródło oraz zakres wniosku. H5P zachowuje dotychczasowy zakres.

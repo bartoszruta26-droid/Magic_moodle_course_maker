@@ -40,11 +40,20 @@ Zaproudina i wsp. [3] badali odtwarzalność termografii powierzchni skóry u 16
 
 [Pracownia D–E](praktyka.md#stacja-d-zgodność-i-czas) polega na porównaniu metryk gotowych fikcyjnych raportów. ICC nie wyrażamy w stopniach ani jako procentu poprawnych rozpoznań. Nie wykonujemy żadnych pomiarów, ekspozycji termicznej lub badania dotykiem.
 
+## 7.1.5. Odtwarzalność przetwarzania obrazu a odtwarzalność badania
+
+Da Silva i wsp. [4] porównali analizę termogramów 40 zdrowych uczestników przez ośmiu oceniających (czterech doświadczonych i czterech początkujących). Dla średniej temperatury w analizowanych okolicach podano wysokie wartości ICC (przód uda >0,98, tylna część podudzia >0,94). Granice zgodności dla średniej były węższe niż dla minimum i maksimum, a wybrane wyniki skrajne zależały od grupy oceniających. To badanie analizy już uzyskanych obrazów, nie rozpoznawania chorób ani palpacji. Nie dowodzi też, że uzyskanie obrazu przez dowolną osobę będzie równie odtwarzalne. FDA [5] wskazuje, że pomiary powierzchniowe termometrami bezdotykowymi zależą również od warunków i przeznaczenia urządzenia. Nie traktujemy wartości z różnych metod jako automatycznie porównywalnych.
+
+[Stacje F–G](praktyka.md#stacja-f-co-porównywano) wykorzystują wyłącznie abstrakcyjne liczby i metryki. Uczestnik nie mierzy temperatury, nie dotyka skóry i nie wyciąga diagnozy z odczytu.
+
 ## Źródła
 
 1. DermNet. [Examination of the skin](https://dermnetnz.org/cme/principles/examination-of-the-skin), EN, opis zakresu cech i zgody; odsyłacz bez reprodukcji procedur.
 2. NICE. [Pressure ulcers: prevention and management, CG179](https://www.nice.org.uk/guidance/cg179/chapter/Recommendations), EN, pkt 1.1.5, zakres dorosłych z wysokim ryzykiem odleżyn. Odczyt 29.12.2026.
 
 3. Zaproudina N, Varmavuo V, Airaksinen O, Närhi M. Reproducibility of infrared thermography measurements in healthy individuals. Physiol Meas. 2008;29(4):515–524. [PMID 18401069](https://pubmed.ncbi.nlm.nih.gov/18401069/), DOI 10.1088/0967-3334/29/4/007. EN; odsyłacz do badania pierwotnego, odczyt 29.12.2026, bez reprodukcji procedury.
+
+4. Da Silva W, Machado AS, Kunzler MR, et al. Reproducibility of skin temperature analyses by novice and experienced evaluators using infrared thermography. J Therm Biol. 2022;110:103345. doi:10.1016/j.jtherbio.2022.103345. [PMID 36462854](https://pubmed.ncbi.nlm.nih.gov/36462854/). EN, źródło pierwotne.
+5. FDA. [Non-contact Infrared Thermometers](https://www.fda.gov/medical-devices/general-hospital-devices-and-supplies/non-contact-infrared-thermometers). EN, ograniczenia metody. Odczyt obu 29.12.2026; odsyłacze bez reprodukcji procedur.
 
 Recenzja kliniczna i dydaktyczna oraz Moodle otwarte.
