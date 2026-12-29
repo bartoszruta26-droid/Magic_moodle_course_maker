@@ -111,6 +111,21 @@ Oranges i wsp. [7] ocenili obrazy 27 zmian czerniaka u 27 osób w jednym ośrodk
 
 W modelu A dokonał dwóch odczytów, B jednego. Sporządź metrykę trzech porównań: A1–A2, A1–B1 oraz A1–niezależne odniesienie. Jeśli brakuje ostatniej wartości, oznacz porównanie jako niemożliwe. Nie przyjmuj, że brak odchylenia jest wynikiem pomiaru. H5P pozostaje powiązany.
 
+## Stacja O. Dobór próby analitycznej i porównanie współczynników
+
+W prospektywnym badaniu [8] czerniaka potwierdzono histopatologicznie u 19 spośród 72 ocenianych osób; dalsza analiza dotyczyła właśnie 19 zakwalifikowanych osób. Porównano pomiary grubości uzyskane przy dwóch metodach obrazowania ultrasonograficznego z wynikiem histopatologicznym. Współczynniki korelacji wynosiły 0,759 oraz 0,734, a średnie oszacowania grubości w obu metodach wynosiły 0,74 mm. Równość średnich nie oznacza identycznych pomiarów w każdej parze. Różnica współczynników korelacji nie wskazuje sama w sobie istotnej przewagi jednej metody. Próba analityczna obejmuje wybrane, potwierdzone zmiany, więc nie wyprowadzamy z tych danych czułości wykrywania czerniaka w całej populacji 72 osób. Nie stosujemy parametrów obrazowania, nie oceniamy ognisk i nie określamy zakresu leczenia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OG73 | 72 osoby nazwano pełną grupą analizy pomiarów. | Dalsza analiza obejmuje 19 osób. |
+| OG74 | 19/72 opisano jako czułość badania ultrasonograficznego. | To udział potwierdzonych przypadków w opisanym doborze. |
+| OG75 | Równe średnie uznano za identyczność wszystkich par. | Potrzebna analiza różnic. |
+| OG76 | Różnicę 0,025 nazwano 2,5% redukcją błędu. | To różnica współczynników korelacji. |
+| OG77 | Wyższą korelację uznano automatycznie za istotną przewagę. | Potrzebne właściwe porównanie statystyczne i kontekst. |
+| OG78 | Dane o grubości uznano za ocenę spoistości ogniska. | Nie zastępuj nieznanej właściwości innym parametrem. |
+
+19/72 ≈ 26,4% badanych osób znalazło się w opisywanej analizie potwierdzonych zmian. W modelu A ma dwa wyniki 2 i 6, B dwa wyniki 3 i 5 w umownych jednostkach. Obie średnie to 4, lecz różnice sparowane wynoszą −1 i +1 dla A minus B. Sporządź metrykę jednostek, doboru i ograniczeń. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [From Ultrasound to Histopathology: Agreement Analysis and Depth Correction Model for Basal Cell Carcinoma Using a Portable 20 MHz High-Frequency Ultrasound Device](https://pubmed.ncbi.nlm.nih.gov/41975691/), PMID 41975691, EN, abstrakt odczytano 29.12.2026. Ćwiczenie autorskie; bez reprodukcji rycin.
@@ -126,3 +141,5 @@ W modelu A dokonał dwóch odczytów, B jednego. Sporządź metrykę trzech por�
 6. Russo A, Patanè V, Di Maio A, et al. Beyond Breslow Thickness: Reproducibility and Histopathologic Concordance of Ultra-High-Frequency Ultrasound in Primary Cutaneous Melanoma. Diagnostics (Basel). 2026;16(20):3416. [PMID 42938255](https://pubmed.ncbi.nlm.nih.gov/42938255/), [PMC13703478](https://pmc.ncbi.nlm.nih.gov/articles/PMC13703478/), doi:10.3390/diagnostics16203416, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji rycin i procedur.
 
 7. Oranges T, Janowska A, Scatena C, et al. Ultra-High Frequency Ultrasound in Melanoma Management: A New Combined Ultrasonographic-Histopathological Approach. J Ultrasound Med. 2023;42(1):99–108. [PMID 36117417](https://pubmed.ncbi.nlm.nih.gov/36117417/), doi:10.1002/jum.16096, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji obrazów i protokołu.
+
+8. [Evaluation of the clinical usefulness of high-frequency ultrasonography in pre-operative evaluation of cutaneous melanoma - a prospective study](https://pubmed.ncbi.nlm.nih.gov/32489356/), PMID 32489356, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji rycin i procedur; recenzja kliniczna otwarta.
