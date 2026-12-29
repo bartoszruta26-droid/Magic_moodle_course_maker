@@ -136,6 +136,21 @@ Diriba, Leung i Suen [14] opisali pilotażowe randomizowane badanie 76 par osoba
 
 Stacja G1: 76 par oznacza nominalnie 152 osoby o odmiennych rolach, nie 152 osoby z cukrzycą. Stacja G2: porównaj metryki obu publikacji z oddzielnym punktem końcowym. Nie przeprowadzamy interwencji, testów psychologicznych ani rozmów z rzeczywistymi osobami. H5P pozostaje powiązany.
 
+## 11. Warsztat H — obciążenie związane z chorobą w dwóch perspektywach
+
+Roddy i wsp. [16] przeanalizowali dane wyjściowe 297 par: osoby z cukrzycą typu 2 i osoby wspierającej. Związek między deklarowanym obciążeniem związanym z cukrzycą w obu rolach był niewielki (rho Spearmana 0,25; p < 0,01). W modelach skorygowanych większe zgłaszane szkodliwe zaangażowanie bliskich wiązało się z wyższym obciążeniem osoby z cukrzycą (standaryzowane beta 0,23). Analogiczny związek deklaracji osoby wspierającej z jej własnym obciążeniem wyniósł beta 0,35, a z obciążeniem osoby z cukrzycą beta 0,25. Są to zależności przekrojowe z danych samoopisowych, nie dowód kierunku przyczynowego ani efektu konkretnego hormonu. Publikacja [16] wskazuje ten sam grant R01 DK119282 co publikacja [12]; nie traktujemy tych danych jako niezależnego potwierdzenia efektu FAMS bez sprawdzenia pełnej dokumentacji próby.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| H1 | 297 par przedstawiono jako 594 osoby chore. | Rozdzielić jednostkę analizy i role. |
+| H2 | Rho 0,25 podano jako 25% osób z problemem. | Rozpoznać współczynnik korelacji rang. |
+| H3 | Beta 0,35 uznano za zmianę o 35%. | Rozróżnić miarę standaryzowaną i procent. |
+| H4 | Dane wyjściowe opisano jako wynik po interwencji. | Odróżnić czas pomiaru i typ analizy. |
+| H5 | Dwie relacje o wsparciu połączono w jedną deklarację. | Zachować odrębne źródła. |
+| H6 | Wynik grupowy uznano za podstawę przymusowego nadzoru. | Nie wyprowadzać takich uprawnień; uszanować autonomię. |
+
+Stacja H1: oznacz jednostkę, moment, miarę i ograniczenie wnioskowania. Stacja H2: porównaj grant i liczebności publikacji, nie sumując prób jako niezależnych osób. Nie przeprowadzamy testów psychologicznych, nie badamy stężenia hormonów ani nie rozstrzygamy o relacjach. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. The herding hormone: oxytocin stimulates in-group conformity. 2012. [PubMed PMID 22991128](https://pubmed.ncbi.nlm.nih.gov/22991128/).
@@ -157,5 +172,7 @@ Stacja G1: 76 par oznacza nominalnie 152 osoby o odmiennych rolach, nie 152 osob
 
 14. Diriba DC, Leung DYP, Suen LKP. Effects of family-based diabetes self-management education and support programme on support behaviour amongst adults with type 2 diabetes in Western Ethiopia. Sci Rep. 2023;13:20867. [PMID 38012247](https://pubmed.ncbi.nlm.nih.gov/38012247/), DOI 10.1038/s41598-023-48049-w.
 15. Diriba DC i wsp. [Effects of a culturally tailored, family-supported, community-based self management education and support programme on clinical outcomes among adults with type 2 diabetes in Western Ethiopia: A pilot randomised controlled trial](https://pubmed.ncbi.nlm.nih.gov/36995364/). EN, oba odsyłacze do publikacji pierwotnych, odczyt 29.12.2026; bez reprodukcji procedur i skal.
+
+16. Roddy MK, Nelson LA, Spieker AJ, Greevy RA Jr, Mayberry LS. Family involvement and diabetes distress across dyads for adults with type 2 diabetes. Patient Educ Couns. 2023;112:107719. doi:10.1016/j.pec.2023.107719. [PMID 37018880](https://pubmed.ncbi.nlm.nih.gov/37018880/), EN, abstrakt badania pierwotnego odczytany 29.12.2026; odsyłacz bez reprodukcji skal.
 
 Źródła sprawdzone 24.12.2026, uzupełnienie 29.12.2026; konieczna niezależna recenzja endokrynologiczna i psychologiczna.
