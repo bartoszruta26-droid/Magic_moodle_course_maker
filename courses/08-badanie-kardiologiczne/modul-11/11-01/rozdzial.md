@@ -54,6 +54,12 @@ W analizie Lett i współautorów [7] uczestników ENRICHD oceniano pod kątem r
 
 W komunikacji zawodowej odróżniamy dostępność osób gotowych pomóc, faktycznie uzyskiwaną pomoc i ocenę jej adekwatności przez osobę chorą. Osoba może mieć wiele kontaktów, ale nie otrzymywać wsparcia zgodnego z potrzebami. [Stacje H–I](praktyka.md#stacja-h-trzy-pola-wsparcia) służą wyłącznie lekturze fikcyjnych zapisów oraz opublikowanych wyników, bez podawania kwestionariuszy klinicznych.
 
+## 7. Wsparcie jako zmienny kontekst
+
+W prospektywnym badaniu Leifheit-Limson i wsp. [8] analizowano 1951 osób po zawale w 19 ośrodkach, porównując postrzegane wsparcie w czasie hospitalizacji z wynikiem po miesiącu. W streszczeniu 5,6% uczestników miało stale niskie wsparcie, 6,4% pogorszenie, 8,1% poprawę, a 80,0% utrzymujące się wysokie wsparcie. Suma 100,1% wynika z zaokrąglenia kategorii. Zmiany wiązały się z późniejszymi wynikami zdrowotnymi także w modelach uwzględniających wybrane czynniki, ale nie losowano osób do rodzaju wsparcia. Nie można z tych zależności wyprowadzać indywidualnej prognozy ani gwarancji efektu interwencji.
+
+W praktyce opis wsparcia w chwili wypisu powinien pozostać oznaczony jako historyczny. Obecne preferencje, dostępność pomocy i potwierdzony kontakt wymagają odrębnego zapisu. [Stacja J–K](praktyka.md#stacja-j-dwa-punkty-czasowe) ćwiczy rozdzielenie okresów i kontrolę procentów bez odpytywania uczestników o ich sytuację osobistą.
+
 ## Źródła
 
 1. ESC. [2025 Clinical Consensus Statement on mental health and cardiovascular disease](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/mental-health-and-cvd/), EN, 29.08.2025, doi:10.1093/eurheartj/ehaf191.
@@ -66,5 +72,7 @@ W komunikacji zawodowej odróżniamy dostępność osób gotowych pomóc, faktyc
 6. [ENRICHD: analiza jakości życia](https://pubmed.ncbi.nlm.nih.gov/16617220/), PMID 16617220, EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji skal lub materiałów interwencji.
 
 7. Lett HS, Blumenthal JA, Babyak MA i wsp. Social support and prognosis in patients at increased psychosocial risk recovering from myocardial infarction. Health Psychol. 2007;26:418–427. doi:10.1037/0278-6133.26.4.418. [Abstrakt](https://pubmed.ncbi.nlm.nih.gov/17605561/), [metryka uczelni](https://scholarship.miami.edu/esploro/outputs/journalArticle/Social-Support-and-Prognosis-in-Patients/991031560531802976), EN, odczyt 29.12.2026.
+
+8. Leifheit-Limson EC, Reid KJ, Kasl SV i wsp. Changes in social support within the early recovery period and outcomes after acute myocardial infarction. J Psychosom Res. 2012;73(1):35–41. [PMID 22691557](https://pubmed.ncbi.nlm.nih.gov/22691557/), [PMC3374926](https://pmc.ncbi.nlm.nih.gov/articles/PMC3374926/), doi:10.1016/j.jpsychores.2012.04.006. EN, odczyt 29.12.2026; odsyłacz bez reprodukcji formularzy.
 
 Odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i Moodle otwarte.

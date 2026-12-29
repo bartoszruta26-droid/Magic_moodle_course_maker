@@ -8,3 +8,5 @@
 - [ENRICHD 2003](https://pubmed.ncbi.nlm.nih.gov/12813116/) i [analiza jakości życia](https://pubmed.ncbi.nlm.nih.gov/16617220/), EN, stacje F–G, odczyt 28.12.2026; odsyłacze do badań pierwotnych bez reprodukcji formularzy.
 
 - [Lett i wsp., 2007](https://pubmed.ncbi.nlm.nih.gov/17605561/), [metryka uczelni](https://scholarship.miami.edu/esploro/outputs/journalArticle/Social-Support-and-Prognosis-in-Patients/991031560531802976), EN, stacje H–I: zakres miar wsparcia w analizie ENRICHD; odczyt 29.12.2026; odsyłacze bez reprodukcji skal.
+
+- [Leifheit-Limson i wsp., 2012](https://pubmed.ncbi.nlm.nih.gov/22691557/), [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3374926/), EN, stacje J–K: dwa terminy pomiaru i zaokrąglenia. Odsyłacz, odczyt 29.12.2026.

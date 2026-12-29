@@ -67,3 +67,18 @@ Różnica raportowanych odsetków bez zdarzenia wynosi −0,1 punktu procentoweg
 ## Stacja I. Mianowniki i zakres
 
 1296/2481 ≈ 52,2%, zaś 707/2481 ≈ 28,5%. Są to udziały dostępności danych poszczególnych miar względem całej kohorty, nie miary efektu. Nie znamy przecięcia podgrup tylko z tych dwóch liczb. Uczestnik sporządza notatkę określającą rodzaj wsparcia, źródło, populację i ograniczenie. H5P pozostaje powiązany; żadnych testów i ćwiczeń terapeutycznych.
+
+## Stacja J. Dwa punkty czasowe
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| DC25 | Opis wsparcia z hospitalizacji skopiowano do notatki po miesiącu. | Zachować datę i oznaczyć brak aktualnego potwierdzenia. |
+| DC26 | Poprawa jednej osoby została wyprowadzona z odsetka grupowego. | Odsetek nie daje wyniku jednostki. |
+| DC27 | Suma czterech wartości procentowych przekracza 100 o 0,1. | Sprawdzić zaokrąglenia, nie przypisywać dodatkowych osób. |
+| DC28 | Zmianę postrzeganego wsparcia uznano za efekt losowej interwencji. | Rozpoznać obserwacyjny charakter analizy. |
+| DC29 | Osoba zmieniła preferowany rodzaj pomocy, ale karta mówi wyłącznie o liczbie kontaktów. | Rozdzielić preferencję, dostępność i ocenę otrzymanej pomocy. |
+| DC30 | W podsumowaniu modelowym pominięto datę drugiego pomiaru. | Wskazać brak metryki czasowej i ograniczenie porównania. |
+
+## Stacja K. Rachunek zaokrągleń
+
+Zmiana kategorii w dwóch kierunkach daje w opublikowanych zaokrąglonych danych 6,4 + 8,1 = 14,5%. Nie wyliczamy z tego dokładnej liczby osób. W fikcyjnym raporcie uczestnik wymienia osobno okres początkowy, późniejszą obserwację i lukę informacyjną. Ocenia się poprawność opisów, nie stan psychiczny ani leczenie.
