@@ -135,6 +135,23 @@ Wszystkie liczby są umowne, nie są pomiarami lokalu ani zalecanymi wartościam
 W 16 modelowych kartach 12 zawiera zakres przestrzenny, 10 rodzaj wartości, osiem oba. Oba: 50%; tylko zakres: 4; tylko rodzaj: 2; brak obu: 2. Uczestnik tworzy metrykę źródła, rodzaju wartości, daty i zakresu; ocena po jednym punkcie za każde pole i jeden za ograniczenie. To ćwiczenie rachunkowe, a nie projekt, pomiar, odbiór ani ocena rzeczywistego gabinetu. H5P pozostaje powiązany.
 
 
+
+## 10. Pracownia G. Okna, świetliki i wilgotność: odrębne wymagania
+
+W § 29 ogólnych przepisów BHP [11] uregulowano kilka kwestii dotyczących okien i świetlików. Ustęp 1 odnosi się do skraplania pary w pomieszczeniach o dużej wilgotności, a w szczególnych okolicznościach do zapobiegania spadaniu kropli na stanowisko. Ustęp 2 dotyczy czystości szyb oraz dostępu umożliwiającego ich bezpieczne mycie. Ustępy 3 i 4 obejmują odpowiednio ograniczanie nadmiernego nasłonecznienia i bezpieczną obsługę okien przeznaczonych do wietrzenia. Żaden z tych przepisów samodzielnie nie wyznacza uniwersalnej wartości wilgotności w gabinecie. W czterech wcześniej sprawdzonych aktach zmieniających [6–9] nie odnaleziono zmiany § 29. Samo odczytanie przepisu nie zastępuje indywidualnej oceny warunków pracy, dokumentacji budynku i innych aktualnych wymagań. W pracowni nie dokonujemy oględzin, napraw ani pomiarów instalacji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WL31 | Odnotowano skropliny, ale bez daty i miejsca. | Zachowaj obserwację oraz niewiadome; nie rozpoznawaj przyczyny. |
+| WL32 | Czystość szyby uznano za dowód dostatecznego oświetlenia. | Rozdziel wymaganie utrzymania i ocenę parametrów. |
+| WL33 | Brak informacji o bezpiecznym dostępie uznano za potwierdzone bezpieczeństwo. | Wskaż potrzebę właściwej weryfikacji. |
+| WL34 | Z § 29 wyliczono jeden obowiązujący odsetek wilgotności. | Ten paragraf nie określa takiej wartości. |
+| WL35 | Przesłankę szczególnego zaparowania przypisano każdemu pomieszczeniu. | Zachowaj zakres i rzeczywiste warunki. |
+| WL36 | Zgłoszenie nadmiernego nasłonecznienia nazwano już wykonaną naprawą. | Oddziel zgłoszenie, właściwą ocenę i status wykonania. |
+
+W 25 fikcyjnych rekordach 16 ma określone miejsce, 14 datę, a 10 oba. Oba: 40%; tylko miejsce: 6; tylko data: 4; brak obu: 5. Uczestnik opracowuje dwie metryki zgłoszenia, z faktami, granicą własnej roli i statusem odpowiedzi. Jest to ćwiczenie obiegu dokumentów, bez ingerencji w lokal. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. ELI. [Dz.U. 2003 nr 169 poz. 1650, metryka i zmiany](https://eli.gov.pl/eli/DU/2003/1650/ogl), [tekst, §§ 25–37, s. 7–8](https://eli.gov.pl/api/acts/DU/2003/1650/text.pdf#page=7), PL.
@@ -151,5 +168,7 @@ W 16 modelowych kartach 12 zawiera zakres przestrzenny, 10 rodzaj wartości, osi
 9. ELI. [Dz.U. 2021 poz. 2088, § 1 pkt 2](https://eli.gov.pl/api/acts/DU/2021/2088/text.pdf), PL. Odczyt 29.12.2026; sprawdzenie wybranych przepisów, nie pełen audyt lokalu.
 
 10. ELI. [Dz.U. 2003 nr 169 poz. 1650, §§ 25–27](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL; odczyt 29.12.2026, porównanie z wymienionymi aktami zmieniającymi [6–9].
+
+11. ELI. [Ogólne przepisy BHP, § 29 części głównej](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL, odczyt 29.12.2026; porównanie z aktami zmieniającymi [6–9].
 
 <!-- subch-v2 -->
