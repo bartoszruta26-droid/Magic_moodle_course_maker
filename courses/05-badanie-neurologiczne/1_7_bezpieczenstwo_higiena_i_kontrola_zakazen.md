@@ -1256,6 +1256,23 @@ System kontroli zakażeń wymaga współpracy personelu, kierownictwa, zespołu 
 
 ---
 
+## 25.1. Pracownia danych: zdarzenie higieniczne a zgodność z zasadami
+
+W badaniu Srigley i wsp. [PMID 25002555](https://pubmed.ncbi.nlm.nih.gov/25002555/) przez osiem miesięcy analizowano zdarzenia rejestrowane przez system w dwóch oddziałach szpitalnych w zależności od obecności audytorów higieny rąk. W dozownikach widocznych dla audytorów raportowano średnią częstość 3,75 zdarzenia na dozownik na godzinę, natomiast w dozownikach niewidocznych w tym samym czasie 1,48. W tych samych dozownikach tydzień wcześniej wskaźnik wynosił 1,07. Dane ilustrują możliwy efekt obserwatora (efekt Hawthorne'a) i znaczenie warunków pomiaru. Liczba zdarzeń na godzinę nie jest odsetkiem wszystkich sytuacji wymagających higieny rąk, nie określa poprawności techniki ani nie dowodzi indywidualnego bezpieczeństwa. Nie prowadzimy ukrytego monitorowania osób i nie odtwarzamy systemu pomiarowego; analizujemy wyłącznie wyniki publikacji i modelowe liczby.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| HK1 | 3,75 zdarzenia na godzinę nazwano 3,75% zgodności. | Rozdziel częstość i odsetek. |
+| HK2 | Dwa miejsca obserwacji utożsamiono bez kontekstu. | Zachowaj warunki i definicję metody. |
+| HK3 | Większą częstość uznano za potwierdzenie poprawnej techniki każdej osoby. | Wskaźnik nie obejmuje oceny techniki. |
+| HK4 | Z obserwacyjnego związku wyprowadzono pewną przyczynę wszystkich różnic. | Zachowaj ograniczenia projektu. |
+| HK5 | Brak zarejestrowanego zdarzenia nazwano potwierdzonym naruszeniem. | Oznacz granice detekcji i niewiadomą. |
+| HK6 | Uczestnika proszono o tajne nagrywanie personelu lub pacjentów. | Nie zbieramy rzeczywistych danych; korzystamy z fikcyjnych kart. |
+
+Rachunek: 3,75/1,48 ≈ 2,53. Iloraz dotyczy częstości zdarzeń rejestrowanych w tych warunkach, nie względnego ryzyka zakażenia. Sporządź metrykę jednostki, źródła i ograniczeń wnioskowania. Nie wykonujemy żadnych badań ani czynności medycznych.
+
+[H5P: cztery pola audytu higieny](h5p/01_07_cztery_pola_higieny.h5p) — cztery klikane pola, etapy, animacja GIF, alternatywa tekstowa oraz trzy pytania decyzyjne. Alternatywa: karty HK1–HK6. Niezależny przegląd i import Moodle otwarte.
+
 ## 26. Bibliografia i źródła
 
 ### 26.1. Źródła polskie i akty prawne
@@ -1323,6 +1340,8 @@ System kontroli zakażeń wymaga współpracy personelu, kierownictwa, zespołu 
 
 20. Główny Inspektorat Sanitarny. **Zranienia ostrymi narzędziami.**  
     https://www.gov.pl/web/gis/zranienia-ostrymi-narzedziami
+
+21. Srigley JA, Furness CD, Baker GR, Gardam M. Quantification of the Hawthorne effect in hand hygiene compliance monitoring using an electronic monitoring system: a retrospective cohort study. BMJ Qual Saf. 2014;23:974–980. [PMID 25002555](https://pubmed.ncbi.nlm.nih.gov/25002555/), EN, abstrakt odczytano 29.12.2026.
 
 ### 26.4. Uwagi dotyczące aktualności i stosowania źródeł
 
