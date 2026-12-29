@@ -130,6 +130,25 @@ WHO w *Guidance on mental health policy and strategic action plans*, modułach 1
 
 W 25 wymyślonych kartach 19 zawiera informację o zakresie pomocy, 16 sprawdzony kanał, 14 oba. Oba: 56%; tylko zakres: 5; tylko kanał: 2; żadne: 4. To wskaźnik kompletności fikcyjnych materiałów, nie stanu psychicznego lub skuteczności opieki. Wskaż rolę odpowiedzialną za kontrolę, niewiadome i sposób poprawy jednego komunikatu. Nie kontaktujemy się z rzeczywistymi osobami, nie wykonujemy przesiewu ani nie obiecujemy udzielenia świadczeń. H5P zachowuje dotychczasowy zakres.
 
+## 9. Pracownia G. Rozpoznawanie zadań zespołu i granic odpowiedzialności
+
+Moduł 2 wytycznych WHO z 2025 r. [12] opisuje pięć obszarów reformy polityki zdrowia psychicznego. W szczególności obszar 3 dotyczy przygotowania i wspierania kadr, a obszar 4 indywidualnie dostosowanej, wielodyscyplinarnej opieki i wsparcia. Podział zadań w zespole nie nadaje automatycznie uprawnień każdej osobie uczestniczącej w działaniach edukacyjnych. Rozróżniamy informację o dostępnej pomocy, organizacyjne wsparcie kontaktu i rzeczywiste świadczenie zdrowotne. Współpraca nie oznacza zastępowania profesjonalnej oceny ani dowolnego dostępu do danych.
+
+### Stacja G1. Matryca ról w modelowym projekcie
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| PP19 | W opisie warsztatów edukatora nazwano osobą rozpoznającą zaburzenia. | Skorygować zakres zadań; rozpoznanie pozostawić kompetentnemu klinicyście. |
+| PP20 | Współpracę z poradnią potraktowano jako uprawnienie do wglądu w dokumentację. | Oddzielić współpracę od podstawy dostępu do danych. |
+| PP21 | Nie określono, kto odpowiada za aktualność informacji o dostępności pomocy. | W projekcie przypisać odpowiedzialność i datę weryfikacji. |
+| PP22 | Uczestnika programu opisano wyłącznie przez nazwę przebytej choroby. | Uwzględnić jego cele, preferencje i rzeczywiste potrzeby bez etykiet. |
+| PP23 | Współpracę między zawodami nazwano dowodem skuteczności programu. | Wymagać odrębnych danych o wynikach, nie wyłącznie opisu struktury. |
+| PP24 | Projekt szkolenia sugeruje zastępowanie konsultacji leczeniem niekonwencjonalnym. | Usunąć twierdzenie i jasno określić granice edukacji. |
+
+### Stacja G2. Weryfikacja dokumentu programu
+
+W 16 modelowych kartach zadań 12 wskazuje kompetentną rolę, dziewięć określa przekazanie odpowiedzialności, siedem oba. Oba: 43,75%; tylko rola: 5; tylko przekazanie: 2; brak obu: 2. Prowadzący ocenia kompletność i język projektu, a nie kwalifikacje konkretnych ludzi ani jakość opieki rzeczywistych placówek. Uczestnik poprawia dwa zapisy i opisuje niewiadome. Nie zbieramy danych, nie wykonujemy przesiewu ani diagnozy. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders. Geneva: WHO; 2024. [WHO](https://www.who.int/publications/i/item/9789240077263).
@@ -146,5 +165,7 @@ W 25 wymyślonych kartach 19 zawiera informację o zakresie pomocy, 16 sprawdzon
 
 10. WHO. [Guidance on mental health policy and strategic action plans: Module 1](https://www.who.int/publications/i/item/9789240106796), 2025, EN.
 11. WHO. [Guidance on mental health policy and strategic action plans: Module 3](https://www.who.int/publications/i/item/9789240106833), 2025, EN. Odczyt obu 29.12.2026; odsyłacze do dokumentów polityki publicznej.
+
+12. WHO. [Guidance on mental health policy and strategic action plans: Module 2](https://www.who.int/publications/i/item/9789240106819), 2025, EN; [PDF](https://iris.who.int/bitstream/handle/10665/380466/9789240106819-eng.pdf), obszary 3–4. Licencja dokumentu CC BY-NC-SA 3.0 IGO; odsyłacz bez reprodukcji, odczyt 29.12.2026.
 
 Źródła sprawdzone 24 i 29.12.2026. Materiał wymaga niezależnej recenzji.
