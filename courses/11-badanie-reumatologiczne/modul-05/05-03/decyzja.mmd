@@ -1,0 +1,10 @@
+flowchart TD
+ A["Ból lędźwiowy"] --> B{"Ostre zagrożenie lub podejrzenie zespołu ogona końskiego?"}
+ B -->|Tak| C["Przerwij próby i zapewnij natychmiastową pomoc"]
+ B -->|Nie| D{"Inne sygnały alarmowe lub niepewność?"}
+ D -->|Tak| E["Ocena lekarska przed próbami ruchowymi"]
+ D -->|Nie| F{"Początek przed 45 r.ż. i czas ponad 3 miesiące?"}
+ F -->|Tak| G["Sprawdź kryteria skierowania NICE NG65"]
+ F -->|Nie| H["Oceń inne przyczyny i funkcję"]
+ G --> I["Ustal dalszą ocenę i objawy wymagające powrotu"]
+ H --> I
