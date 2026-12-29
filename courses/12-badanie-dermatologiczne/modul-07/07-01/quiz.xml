@@ -1,0 +1,235 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>7.1 Zgoda</text>
+    </name>
+    <questiontext format="html">
+      <text>W trakcie badania pada słowo „stop”. Co robisz?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Cofam dłonie i pytam o komfort.</text>
+      <feedback format="html">
+        <text>Tak. Zgodę można cofnąć również po rozpoczęciu badania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Kończę porównanie stron.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Zgodę można cofnąć również po rozpoczęciu badania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zmniejszam nacisk bez przerywania.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Zgodę można cofnąć również po rozpoczęciu badania.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.1 Pilność</text>
+    </name>
+    <questiontext format="html">
+      <text>Od rana gwałtownie nasila się ból uda niewspółmierny do małej plamy. Wystąpiły dreszcze. Co ma pierwszeństwo?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Przerwanie ćwiczenia i natychmiastowa pomoc medyczna.</text>
+      <feedback format="html">
+        <text>Tak. Trzeba pilnie wykluczyć zakażenie głębokie.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Oczekiwanie na martwicę.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Trzeba pilnie wykluczyć zakażenie głębokie.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Głęboka palpacja całego uda.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Trzeba pilnie wykluczyć zakażenie głębokie.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.1 Porównanie</text>
+    </name>
+    <questiontext format="html">
+      <text>Prawa stopa była ogrzewana. Brak objawów alarmowych. Jak ograniczyć błąd?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Wyrównać warunki i porównać grzbiety obu stóp.</text>
+      <feedback format="html">
+        <text>Tak. Ogrzewanie i tarcie wpływają na temperaturę powierzchni.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Porównać stopę z udem.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Ogrzewanie i tarcie wpływają na temperaturę powierzchni.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Rozetrzeć lewą stopę.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Ogrzewanie i tarcie wpływają na temperaturę powierzchni.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.1 Pomiar</text>
+    </name>
+    <questiontext format="html">
+      <text>Co można wiarygodnie zapisać po porównaniu dotykiem?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Prawe podudzie wyczuwalnie cieplejsze od lewego.</text>
+      <feedback format="html">
+        <text>Tak. Dotyk daje ocenę jakościową.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Temperatura głęboka 38 °C.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Dotyk daje ocenę jakościową.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Różnica dokładnie 2 °C.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Dotyk daje ocenę jakościową.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.1 Wilgoć</text>
+    </name>
+    <questiontext format="html">
+      <text>Po zdjęciu paska widać połysk na skórze. Co sprawdzisz najpierw?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Obecność ubytku, potu i niedawne użycie maści.</text>
+      <feedback format="html">
+        <text>Tak. Sam połysk nie identyfikuje źródła wilgoci.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czy ucisk wyciśnie wydzielinę.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Sam połysk nie identyfikuje źródła wilgoci.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czy rozcieranie nasili połysk.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Sam połysk nie identyfikuje źródła wilgoci.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.1 Niedokrwienie</text>
+    </name>
+    <questiontext format="html">
+      <text>Stopa nagle stała się blada, zimna i zdrętwiała. Co robisz?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Wzywam natychmiast pomoc ratunkową.</text>
+      <feedback format="html">
+        <text>Tak. Podejrzenie ostrego niedokrwienia wymaga działania bez zwłoki.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czekam na wyrównanie temperatur.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Podejrzenie ostrego niedokrwienia wymaga działania bez zwłoki.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Masuję stopę.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Podejrzenie ostrego niedokrwienia wymaga działania bez zwłoki.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.1 Dokumentacja</text>
+    </name>
+    <questiontext format="html">
+      <text>Z powodu bólu nie dotknięto środka ogniska. Jak to zapisać?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Ciepłota centrum nieoceniona z powodu bólu.</text>
+      <feedback format="html">
+        <text>Tak. Brak oceny nie jest wynikiem ujemnym.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Temperatura prawidłowa.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Brak oceny nie jest wynikiem ujemnym.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Bez cech zapalenia.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Brak oceny nie jest wynikiem ujemnym.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.1 Czucie</text>
+    </name>
+    <questiontext format="html">
+      <text>Osoba z neuropatią nie zgłasza bólu przy widocznej ranie. Jaki wniosek jest uzasadniony?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Osłabione czucie może maskować ból.</text>
+      <feedback format="html">
+        <text>Tak. Głębokości uszkodzenia nie ustala się na podstawie bólu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Rana musi być płytka.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Głębokości uszkodzenia nie ustala się na podstawie bólu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Można zwiększać nacisk do wywołania bólu.</text>
+      <feedback format="html">
+        <text>Wróć do zasad bezpieczeństwa. Głębokości uszkodzenia nie ustala się na podstawie bólu.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

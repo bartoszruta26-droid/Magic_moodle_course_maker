@@ -1,0 +1,13 @@
+flowchart TD
+ A["Wywiad i oglądanie"] --> B{"Nagłe zagrożenie?"}
+ B -->|Tak| C["Przerwij i wezwij pomoc"]
+ B -->|Nie| D{"Zgoda i bezpieczny kontakt?"}
+ D -->|Nie| E["Zapisz ograniczenia"]
+ D -->|Tak| F["Lekki kontakt poza ogniskiem"]
+ F --> G{"Ból narasta lub cofnięto zgodę?"}
+ G -->|Tak| H["Przerwij i oceń pilność"]
+ H -->|Zagrożenie| C
+ H -->|Stabilnie| E
+ G -->|Nie| I["Porównaj temperaturę i oceń wilgoć"]
+ I --> J["Zapisz wynik i plan"]
+ E --> J
