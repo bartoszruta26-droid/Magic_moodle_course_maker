@@ -173,6 +173,21 @@ W retrospektywnym projekcie dotyczącym obrazowania klatki piersiowej [10] przea
 
 733/741 ≈ 98,9%; 8/741 ≈ 1,1%. W fikcyjnym modelu 20 kart ma 15 potwierdzeń odbioru, 13 statusów odpowiedzi, dziewięć oba. Oba: 45%; tylko odbiór: sześć; tylko odpowiedź: cztery; żadne: jedna. Przygotuj metrykę dwóch niepełnych kart. Nie oznaczaj przekazania jako wykonania czynności. H5P pozostaje powiązany.
 
+## 8.7. Pracownia J. Wykonanie kontroli a rozstrzygnięcie wskazania
+
+Mannix i wsp. [11] analizowali u 680 osób status dalszej kontroli po zaleceniach w opisach radiologicznych. W pierwotnej ocenie 503 osoby miały zrealizowaną kontrolę, 177 nie. Po przekazaniu powiadomień w drugiej grupie 36 osób odbyło kontrolę, w 34 przypadkach właściwy profesjonalista uznał ją za niewskazaną, a przy 107 osobach dalszy status pozostawał niepotwierdzony w obserwacji. Rozróżnienie między tymi trzema kategoriami pozwala nie mylić zakończonego działania z udokumentowanym rozstrzygnięciem jego potrzeby. Autorzy wykluczyli m.in. wyniki wymagające natychmiastowego postępowania; nie przenosimy okresu obserwacji na sytuacje nagłe. Badanie nie dotyczyło wyłącznie pulmonologii i nie uprawnia do indywidualnej oceny potrzeby obrazowania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| IW37 | 70 rozstrzygniętych przypadków nazwano 70 wykonanymi kontrolami. | Rozdziel 36 wykonanych i 34 niewskazane. |
+| IW38 | 107 przypadków braku dalszej informacji nazwano odmowami. | Przyczyna nie została automatycznie ustalona. |
+| IW39 | Uznanie kontroli za niewskazaną nazwano wynikiem ujemnym badania. | Nie wykonano badania; to inna kategoria. |
+| IW40 | Wysłanie zawiadomienia przedstawiono jako zakończenie działania. | Sprawdź potwierdzony status. |
+| IW41 | Dane projektu wykorzystano do ustalenia terminu indywidualnej kontroli. | Nie przenosimy definicji badawczej na decyzję kliniczną. |
+| IW42 | Wynik wymagający pilnej reakcji ma czekać na przypomnienie. | W realnym zagrożeniu natychmiastowa pomoc ma pierwszeństwo. |
+
+36 + 34 + 107 = 177; 70/177 ≈ 39,5% rozstrzygniętych, z czego 36/177 ≈ 20,3% potwierdzonych kontroli. To różne wskaźniki. W fikcyjnym formularzu wskaż datę, podstawę statusu i odrębne pole wyjaśnienia. H5P pozostaje powiązany.
+
 ## 9. Źródła
 
 1. Stanojevic S i wsp. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60:2101499. https://publications.ersnet.org/content/erj/60/1/2101499
@@ -192,4 +207,6 @@ W retrospektywnym projekcie dotyczącym obrazowania klatki piersiowej [10] przea
 
 10. [Critical radiology results in thoracic imaging; categorization by urgency and clinical outcome](https://pubmed.ncbi.nlm.nih.gov/40858091/), PMID 40858091, EN, abstrakt odczytano 29.12.2026. Odsyłacz do analizy obiegu informacji, bez reprodukcji procedur. Recenzja kliniczna otwarta.
 
-Dostęp: 24 i 29.12.2026. Do recenzji klinicznej i walidacji importu Moodle.
+11. Mannix J, LaVoye J, Wasserman M, et al. Notification System for Overdue Radiology Recommendations Improves Rates of Follow-Up and Diagnosis. AJR Am J Roentgenol. 2021;217(2):515–520. [PMID 34076452](https://pubmed.ncbi.nlm.nih.gov/34076452/), doi:10.2214/AJR.20.23173, EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy obiegu wyników; bez instrukcji klinicznych.
+
+Dostęp: 24, 29 i 30.12.2026. Do recenzji klinicznej i walidacji importu Moodle.
