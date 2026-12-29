@@ -55,10 +55,29 @@ W 24 modelowych kartach 18 określa model wyposażenia, 16 zawiera aktualną ins
 
 Rubryka: 0–2 punkty za identyfikację, poprawność źródła, rozdzielenie statusów, rachunek i bezpieczeństwo. Naruszenie bezpieczeństwa wymaga poprawy niezależnie od punktacji. Rozwiązanie nie zastępuje instrukcji zakładowej.
 
+## 7. Stacja D. Współodpowiedzialność za wyposażenie wspólne
+
+W ramach CDC dotyczących powierzchni w placówkach ochrony zdrowia [3] zwrócono uwagę na organizację, szkolenie, dobór rozwiązań, ujednolicenie zasad dla danego miejsca, monitorowanie oraz informację zwrotną. W szczególności powinno być jasne, kto odpowiada za utrzymanie higieny poszczególnych przedmiotów używanych przez różne osoby. Dokument dotyczy powierzchni niekrytycznych w kontekście placówek ochrony zdrowia; nie zastępuje odrębnych wymogów wobec sprzętu o innym przeznaczeniu ani polskich regulacji. Słuchacz nie ustala samodzielnie technologii dezynfekcji. Uczy się rozpoznać, czy istnieje aktualna instrukcja, czy właściwy personel został wskazany i czy status gotowości jest potwierdzony.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PS7 | Dwie osoby są przekonane, że kontrolę wykonała druga. | Ustalić odpowiedzialność i faktyczny status. |
+| PS8 | Gotowość oznaczono po zaplanowaniu działania. | Odróżnić harmonogram i wykonanie. |
+| PS9 | Nieaktualna instrukcja pozostała w obiegu. | Sprawdzić obowiązującą wersję z odpowiedzialną osobą. |
+| PS10 | Przedmiot przeniesiono między pomieszczeniami bez metryki. | Zachować identyfikator i status przekazania. |
+| PS11 | Uczestnika obwiniono za niejasny podział odpowiedzialności. | Rozpoznać problem organizacyjny bez pochopnych oskarżeń. |
+| PS12 | Sam wygląd powierzchni uznano za potwierdzenie skuteczności procesu. | Nie zastępować wymaganych dowodów obserwacją estetyczną. |
+
+### Stacja E. Macierz odpowiedzialności i dowodu
+
+Na fikcyjnej karcie 25 elementów wyposażenia 18 ma wskazaną rolę odpowiedzialną, 16 aktualny dokument, 12 oba. Oba: 48%; tylko rola: sześć; tylko dokument: cztery; żadne: trzy. To kontrola dokumentacji. W drugim modelu 12 kontroli zaplanowano, dziewięć wykonano i siedem zakończyło się zgodnym wynikiem. Zasięg: 75%; udział zgodnych w wykonanych: 7/9 ≈ 77,8%. Nie przypisujemy wyniku trzem niewykonanym kontrolom. Przygotuj przykładową metrykę bez danych realnej placówki i bez kontaktu z substancjami chemicznymi lub wyposażeniem. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ELI. [Dz.U. 2022 poz. 402 — tekst jednolity rozporządzenia o pomieszczeniach i urządzeniach podmiotów leczniczych](https://eli.gov.pl/eli/DU/2022/402/ogl), PL, w szczególności rozdział wymagań ogólnych. Przed zastosowaniem sprawdzić aktualne zmiany i zakres.
 2. CDC. [Core infection prevention and control practices for safe healthcare delivery](https://www.cdc.gov/infection-control/hcp/core-practices/index.html), EN. Odczyt obu 29.12.2026. Odsyłacze bez reprodukcji dokumentów, karty i diagram autorskie.
+
+3. CDC. [Considerations for Reducing Risk: Surfaces in Healthcare Facilities](https://www.cdc.gov/healthcare-associated-infections/hcp/infection-control/index.html), EN, odczyt 29.12.2026. Odsyłacz do organizacji bezpieczeństwa i zakresu odpowiedzialności; recenzja BHP i sanitarna otwarta.
 
 Usunięto ogólny szablon zabiegowy oraz nieuzasadnione stałe parametry. Poprzednia wersja pozostaje w historii Git. Zachowano indeks, ścieżkę i konfigurację kursu. Recenzja i Moodle otwarte.
 
