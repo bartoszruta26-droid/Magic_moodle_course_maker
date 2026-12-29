@@ -24,6 +24,11 @@ glossary:
     GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z objaśnieniami.
     Tekstowy odpowiednik: wybierz hasło, podaj przesłankę, oceń formę i zakres.
     H5P content-only wymaga bibliotek z manifestu; import nieprzetestowany.
+    Po każdej odpowiedzi w mapie przeczytaj uzasadnienie, następnie zapisz
+    własny przykład zmiany znaczenia terminu, kontrmodelu lub niezweryfikowanego
+    przypisania cytatu. Rozróżnij prawdziwość zdania od ważności rozumowania.
+    Wykonaj korektę w dwóch zdaniach: nazwij konkretny błąd i wskaż granicę
+    wniosku. Nie oceniaj przekonań ani intencji rozmówcy.
   intro_format: markdown
   entries:
   - term: "Fideizm"
