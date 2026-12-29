@@ -111,6 +111,25 @@ Metryka ELI tekstu jednolitego ustawy o zapobieganiu i zwalczaniu zakażeń, Dz.
 
 Dla czterech aktów zapisz numer, zmienianą jednostkę, datę wejścia w życie oraz zakres znaczenia dla analizy. Nie dopisuj norm niewynikających z dokumentu. Nie kontaktujemy się z urzędami i nie wydajemy ocen zgodności konkretnych lokali. H5P pozostaje powiązany.
 
+## 8. Pracownia G. Lokalizacja, wyodrębnienie i funkcjonalność pomieszczeń
+
+Rozporządzenie [2,13] w § 14 ust. 1–2 rozróżnia samodzielny budynek lub zespół budynków oraz dopuszczalną lokalizację w budynku o innym przeznaczeniu, przy warunkach wyodrębnienia zależnych od rodzaju zakładu. Dla wskazanych w ust. 2 pkt 2 typów zakładów przewidziano wyjątek dotyczący części wspólnych komunikacji. Ust. 3 odnosi się do praktyki zawodowej wykonywanej w lokalu mieszkalnym oraz wymaga wyodrębnienia pomieszczenia od pozostałych użytkowników. Nie wynika stąd ogólne pozwolenie na prowadzenie każdej działalności leczniczej w dowolnym mieszkaniu ani przyznanie kwalifikacji osobie wykonującej masaż. Ust. 5 dotyczy określonych pomieszczeń przeznaczonych na pobyt ludzi poniżej poziomu terenu i wymaga zgody właściwego państwowego wojewódzkiego inspektora sanitarnego. § 16 wymaga funkcjonalności powierzchni i kształtu pomieszczeń dla wyposażenia, nie ustanawia jednej liczbowej powierzchni minimalnej wszystkich gabinetów. Inne przepisy mogą zawierać dodatkowe wymagania.
+
+### Stacja G1. Rozpoznanie przesłanek
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PS25 | Wyjątek dotyczący praktyki zawodowej zastosowano do każdego podmiotu. | Ustalić status i zakres § 14 ust. 3. |
+| PS26 | Dopuszczalność wspólnych ciągów komunikacyjnych uogólniono na wszystkie pomieszczenia. | Odróżnić zakres odstępstwa w ust. 2 pkt 2. |
+| PS27 | Lokalizację poniżej poziomu terenu uznano za zatwierdzoną na podstawie projektu. | Sprawdzić przesłanki i właściwą zgodę. |
+| PS28 | Wymóg funkcjonalności zastąpiono liczbą metrów niewynikającą z § 16. | Nie przypisywać przepisowi nieistniejącej wartości. |
+| PS29 | Katalog urządzeń nazwano dowodem możliwości ich użytkowania. | Oddzielić wykaz od oceny funkcjonalnej. |
+| PS30 | Odczyt jednego paragrafu przedstawiono jako pełny audyt sanitarny. | Zachować zakres i otwarte wymagania. |
+
+### Stacja G2. Cztery pola metryki
+
+Dla modelowego dokumentu wpisz status podmiotu, funkcję pomieszczenia, właściwy przepis i dowód lub brak. Nie projektujemy lokalu, nie dokonujemy pomiarów, nie składamy wniosków ani nie oceniamy zgodności rzeczywistej działalności. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o działalności leczniczej, Dz.U. 2026 poz. 156, art. 22](https://eli.gov.pl/eli/DU/2026/156/ogl), PL, tekst jednolity; sprawdzić dalsze zmiany przed zastosowaniem.
@@ -128,6 +147,8 @@ Dla czterech aktów zapisz numer, zmienianą jednostkę, datę wejścia w życie
 10. [Dz.U. 2026 poz. 791, art. 5, s. 6](https://eli.gov.pl/api/acts/DU/2026/791/text.pdf#page=6).
 11. [Dz.U. 2026 poz. 1618, art. 2](https://eli.gov.pl/api/acts/DU/2026/1618/text/T/D20261618L.pdf).
 12. [Dz.U. 2026 poz. 1591, art. 1](https://eli.gov.pl/api/acts/DU/2026/1591/text/T/D20261591L.pdf). PL, źródła urzędowe sprawdzone 29.12.2026. Audyt ograniczony do wpływu wskazanych nowelizacji na art. 16 i 22.
+
+13. [ELI, Dz.U. 2022 poz. 402, § 14–16, s. 4](https://eli.gov.pl/api/acts/DU/2022/402/text.pdf#page=4), PL, odczyt 29.12.2026; urzędowy tekst, bez indywidualnej oceny zgodności.
 
 Odczyt 29.12.2026. Cel 2500–3500 słów; pełny audyt zmian przepisów, recenzja prawna i sanitarna oraz test Moodle pozostają otwarte.
 
