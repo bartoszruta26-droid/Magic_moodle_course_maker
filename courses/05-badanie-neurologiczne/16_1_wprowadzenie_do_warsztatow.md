@@ -832,6 +832,27 @@ Wybierz trzy zachowania ważne dla bezpieczeństwa i zapisz je w formie kryteri�
 
 Przeanalizuj sytuację, w której uczestnik kontynuuje ćwiczenie mimo zgłoszenia bólu przez osobę symulowaną. Wskaż, kto powinien zatrzymać ćwiczenie, jakie działania należy podjąć i jak zmienić organizację, aby podobna sytuacja się nie powtórzyła.
 
+## 21.1. Dodatkowa pracownia: ślad przygotowania, odprawy i omówienia
+
+W aktualizacji INACSL z 2025 r. [23] przygotowanie przed sesją oraz odprawa bezpośrednio poprzedzająca symulację są składowymi procesu prebriefing. Organizator powinien rozdzielić ich cele: wcześniejsze materiały umożliwiają zapoznanie się z zagadnieniem, odprawa natomiast ujednolica oczekiwania wobec konkretnego ćwiczenia. Nie można z samego faktu przesłania scenariusza wnioskować o zrozumieniu zasad pracy. Odrębnie zapisujemy plan omówienia po sesji. Poniższe karty są autorskim ćwiczeniem organizacyjnym, nie akredytowaną listą kontrolną INACSL.
+
+### Stacja A. Czy materiał był faktycznie dostępny?
+
+| Karta | Fikcyjny ślad organizacyjny | Rozwiązanie |
+|---|---|---|
+| W1 | Plik wysłano, lecz nie można go otworzyć na telefonie. | Zachować ślad przesłania i zgłoszony brak dostępu; zapewnić równoważną wersję. |
+| W2 | Cel stacji określono jako „zrobić badanie”. | Nazwać konkretną umiejętność podlegającą obserwacji, np. rozdzielenie danych od wniosków. |
+| W3 | Uczestnik nie odróżnia danych w karcie od własnej interpretacji. | Ustalić przykład dokumentacyjny przed oceną, bez badania osoby. |
+| W4 | Osoba odgrywająca rolę nie zgadza się na rzeczywisty kontakt fizyczny. | Nie zastępować rzeczywistej zgody zapisem fikcyjnego scenariusza. |
+| W5 | Odprawę odnotowano, brak planu omówienia. | Nie uznawać pełnego cyklu edukacyjnego za ukończony. |
+| W6 | Uczestnik zadaje pytanie o dostępność. | Wysłuchać i dostosować organizację, nie obniżać oceny za samo pytanie. |
+
+### Stacja B. Cztery pola śladu
+
+Wypełnij matrycę: przygotowanie, odprawa, granica, omówienie. Dla fikcyjnej grupy z sześcioma dostarczonymi pakietami i czterema potwierdzeniami dostępu oblicz 4/6 ≈ 66,7%. To wskaźnik potwierdzonego dostępu w modelu, nie ocena kompetencji i nie dowód braku dostępu pozostałych osób. Zanotuj brakujące informacje osobno. Praca wyłącznie z kartami tekstowymi; bez kontaktu fizycznego, badań osób lub przeprowadzania zabiegów.
+
+[H5P: cztery pola odprawy warsztatowej](h5p/16_01_cztery_pola_warsztatu.h5p) — klikalna infografika, cztery slajdy, animacja GIF i trzy decyzje. Alternatywą tekstową są karty powyżej. Pakiet do pilotażu, bez potwierdzenia renderowania Moodle.
+
 ## 22. Pytania kontrolne
 
 1. Dlaczego warsztat praktyczny nie powinien ograniczać się do mechanicznego odtwarzania listy czynności?
@@ -911,6 +932,8 @@ Najważniejszym rezultatem warsztatu nie jest liczba wykonanych prób, lecz wzro
 20. World Neurology Foundation. **Assessment of Neurological Disorders** – zestaw materiałów edukacyjnych, w tym filmy dydaktyczne University of British Columbia dotyczące badania nerwów czaszkowych oraz układu ruchowego, czucia i odruchów. Dostęp: https://www.worldneurologyfoundation.com/assessment-of-neurological-disorder
 21. Warwick Medical School. **Cranial Nerve Examination** – materiał demonstracyjny. Dostęp: https://www.youtube.com/watch?v=16c-YL51b6s
 22. JoVE Science Education. **Physical Examinations III** – demonstracje wybranych badań klinicznych, w tym badania nerwów czaszkowych. Dostęp: https://www.jove.com/education/science-education/clinical-skills/physical-examinations-iii
+
+23. INACSL Standards Committee, Persico L, Ramakrishnan S, et al. Healthcare Simulation Standard of Best Practice® Prebriefing Preparation and briefing. Clinical Simulation in Nursing. 2025;105:101777. [DOI](https://doi.org/10.1016/j.ecns.2025.101777); [wykaz standardów INACSL](https://www.inacsl.org/healthcare-simulation-standards-of-best-practice), EN, odczyt 29.12.2026, odsyłacz bez reprodukcji.
 
 ### Uwagi bibliograficzne
 
