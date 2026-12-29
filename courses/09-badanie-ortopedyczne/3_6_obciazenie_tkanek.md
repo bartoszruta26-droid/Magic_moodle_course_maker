@@ -100,6 +100,23 @@ Götschi i wsp. [5] badali możliwość trójwymiarowego mapowania prędkości f
 
 W abstrakcyjnym modelu pole A ma trzy wartości 2, 4, 6 umownych jednostek, a pole B trzy wartości 4, 4, 4. Obie średnie to 4, lecz rozstępy wynoszą odpowiednio 4 i 0. Nie są to dane SWE. Wskaż, czego sama średnia nie ujawnia, i przygotuj metrykę przestrzenną fikcyjnej tablicy. Bez obciążania tkanek i pomiarów. H5P pozostaje powiązany.
 
+## 3.6.7. Pracownia G. Powtarzalność zależy od sposobu porównania
+
+Baumer i wsp. [6] ocenili powtarzalność elastografii fali ścinającej z wykorzystaniem fantomów i danych dziesięciu uczestników. Dwóch użytkowników gromadziło powtórzenia obrazów mięśnia i ścięgna nadgrzebieniowego. Pięć osób uczestniczyło również w powtórnej sesji po około dobie. W abstrakcie współczynniki korelacji wewnątrzklasowej (ICC) dla powtórzeń tego samego użytkownika przekraczały 0,87, a przy porównaniu użytkowników 0,73. Wyniki porównań między dniami różniły się zależnie od badanej tkanki i warunków aktywności. Nie należy przenosić liczbowego ICC z jednego rodzaju powtórzeń na inny. ICC zależy między innymi od rozproszenia badanej próby oraz konstrukcji analizy; nie ma jednostki długości ani siły. Wysokie ICC samo w sobie nie wyznacza wielkości błędu bezwzględnego ani skuteczności klinicznej metody.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OT25 | Wynik powtórzeń jednej osoby wykonującej pomiar przypisano różnym użytkownikom. | Odróżnij źródła zmienności. |
+| OT26 | Pięć powtórnie zbadanych osób dodano do dziesięciu uczestników. | To podzbiór, nie dodatkowe osoby. |
+| OT27 | ICC 0,87 opisano jako 87% trafności rozpoznania. | ICC nie jest miarą trafności diagnostycznej. |
+| OT28 | Wynik fantomu nazwano skutecznością leczenia. | Fantom służy analizie właściwości pomiaru. |
+| OT29 | Dwie wartości bez informacji o warunkach nazwano porównywalnymi. | Oznacz brakujące metadane; nie wnioskuj o zmianie tkanki. |
+| OT30 | Z raportu powtarzalności utworzono zalecenie dotyczące obciążenia. | Zachowaj granice projektu badawczego. |
+
+### Stacja H. Metadane serii
+
+W modelowych danych cyfrowych 24 rekordy zawierają 17 oznaczeń sesji, 16 identyfikatorów fikcyjnego operatora i 12 obu pól. Kompletność obu: 50%; tylko sesja: pięć; tylko operator: cztery; brak obu: trzy. To miara jakości dokumentacji, nie powtarzalności metody. Wskaż pary, które można jednoznacznie przyporządkować do sesji i operatora, oraz brakujące dane. Nie odtwarzaj fizycznego badania. Oceniający sprawdza rachunek, poprawne jednostki i rozróżnienie między metadanymi a wynikiem pomiarowym. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. OpenStax. [University Physics Volume 1, 12.3 Stress, Strain, and Elastic Modulus](https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus), EN.
@@ -110,3 +127,5 @@ W abstrakcyjnym modelu pole A ma trzy wartości 2, 4, 6 umownych jednostek, a po
 4. [The reliability of measuring medial gastrocnemius muscle-tendon unit lengths during gait](https://pubmed.ncbi.nlm.nih.gov/34619612/), PMID 34619612, 2021, EN. Abstrakt odczytano 29.12.2026; bez reprodukcji procedury. Przykłady liczbowe w stacji E są autorskie.
 
 5. Götschi T, Schulz N, Snedeker JG, et al. Three-Dimensional Mapping of Shear Wave Velocity in Human Tendon: A Proof of Concept Study. Sensors. 2021;21(5):1655. [PMID 33673664](https://pubmed.ncbi.nlm.nih.gov/33673664/), doi:10.3390/s21051655, EN, abstrakt odczytano 29.12.2026.
+
+6. Baumer TG, Davis L, Dischler J, et al. Shear wave elastography of the supraspinatus muscle and tendon: Repeatability and preliminary findings. J Biomech. 2017;53:201–204. [PMID 28110933](https://pubmed.ncbi.nlm.nih.gov/28110933/), doi:10.1016/j.jbiomech.2017.01.008; EN, abstrakt odczytano 29.12.2026.
