@@ -1,0 +1,25 @@
+%% Oryginalny model papierowy — linie hierarchii NIE oznaczają czasu.
+flowchart TB
+ subgraph Z["WBS · hierarchia zakresu, relacje część–całość"]
+ direction TB
+ rootA["1 · Album wystawy"] --- cover["1.1 · Okładka"]
+ rootA --- index["1.2 · Spis"]
+ rootA --- cards["1.3 · Karty"]
+ rootA --- edit["1.4 · Redakcja albumu"]
+ cards --- texts["1.3.1 · Teksty"]
+ cards --- figs["1.3.2 · Ilustracje"]
+ end
+ subgraph K["Odrębne, hipotetyczne kolejności — nie wynikają z drzewa"]
+ direction LR
+ a1["A"] --> b1["B"]
+ b2["B"] --> a2["A"]
+ warning["Brak danych o zależnościach — kolejność nie wynika z WBS."]
+ end
+ classDef zakres fill:#dbeafe,stroke:#334155,color:#173047
+ classDef element fill:#dcfce7,stroke:#334155,color:#173047
+ classDef czesci fill:#fef3c7,stroke:#334155,color:#173047
+ classDef kolejnosc fill:#ede9fe,stroke:#334155,color:#173047
+ class rootA zakres
+ class cover,index,cards,edit element
+ class texts,figs czesci
+ class a1,b1,b2,a2 kolejnosc

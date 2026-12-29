@@ -1,0 +1,34 @@
+# MED.10 · 8.3.7 — Zakres planu a kolejność w dokumentacji: WBS
+
+**Materiały towarzyszące** [istniejącej lekcji 8.3: Planowanie wykonania zadania](../chapters/01-planowanie-wykonania-zadania.md). Uzupełnienie wizualne i źródłowe, nie nowa lekcja ani zestaw H5P. Nie zmieniono istniejącego tekstu. Wszelkie elementy planszy to umowne papierowe eksponaty, bez rzeczywistych danych, sprzętu, osób, procedur zawodowych lub medycznych. Przed wykorzystaniem w nauczaniu wymagana recenzja specjalisty.
+
+## Pojęcie uwidocznione na diagramie
+
+WBS (Work Breakdown Structure, struktura podziału pracy) przedstawia w tej interpretacji zakres poprzez hierarchię rezultatów i przypisanych im części. Nie jest sam w sobie kolejnością, instrukcją, listą obsad czy harmonogramem. W fikcyjnym modelu zakres albumu składa się z okładki, spisu, kart, oraz zestawienia/redakcji albumu. Karty obejmują dwa rodzaje rezultatów: teksty i ilustracje. Krawędź hierarchii oznacza przynależność do nadrzędnego elementu, a nie wcześniejszy etap. Ujęcie to nawiązuje do rozróżnienia opisanego w PMI i podręczniku NASA (zob. źródła poniżej); nie przenosimy standardów realizacji projektów NASA na medycynę.
+
+Nie wnioskuj z położenia pudełek o kolejności ani czasie. Dwa abstrakcyjne ciągi kart na dole (A przed B; B przed A) pokazują dwie możliwe reprezentacje, przy tym samym zakresie, **jeśli** nie podano dodatkowych zależności. Nie jest to plan rzeczywistej pracy. Hierarchia sama nie wystarcza do ustalenia, który z tych układów byłby wykonalny. W modelu "100% zakresu" oznacza kompletność względem jawnie zdefiniowanego fikcyjnego albumu, nie liczbę godzin, pieniędzy, ludzi ani stopień wykonania.
+
+## 🔎 Rejestr sprawdzonych źródeł i multimediów
+
+Sprawdzono strony i metadane publiczne 29.12.2026. Data publikacji jest oznaczona jako nieustalona, jeśli brak jednoznacznego wpisu. Nie pobierano filmów, dźwięku ani cudzych ilustracji. Podane daty są datami materiału, nie wersji obowiązującego prawa czy standardu.
+
+| Źródło i autor/instytucja | Język, data, typ | Konkretne zastosowanie w nauce | Dostęp i licencja |
+|---|---|---|---|
+| NASA, [Work Breakdown Structure Handbook, SP-3404](https://www.nasa.gov/wp-content/uploads/2023/08/nasa-work-breakdown-structure-handbook.pdf) | EN, wydanie 2021 według metadanych indeksu (adres publikacji pliku zawiera 2023), oficjalny podręcznik PDF, s. 9–10 i 43 | Porównanie relacji nadrzędnego elementu i części oraz różnicy między zakresem a późniejszym planowaniem. Nie kopiować przykładów technicznych. | Publiczny odczyt PDF indeksowany; nie potwierdzono indywidualnych praw do ilustracji, dlatego wyłącznie link. |
+| Project Management Institute, [Proactive Standard – Work Breakdown Structures](https://www.pmi.org/learning/library/practice-standard-work-breakdown-structures-8063) | EN, ok. 2005–2006 według metadanych, artykuł instytucjonalny omawiający historyczną edycję standardu | Sekcje The WBS Concept i Defining the WBS: zakres versus proces/harmonogram; zasada kompletności. Materiał historyczny, nie deklaracja aktualnej edycji standardu. | Strona otwarta, prawa do reprodukcji tekstu i figur nieustalone; tylko link i własne streszczenie. |
+| TU Delft OpenCourseWare, Jelle Koolwijk, [4.1.2 Lecture: Work Breakdown Structure (WBS)](https://ocw.tudelft.nl/course-lectures/4-1-2-lecture-work-breakdown-structure-wbs/) | EN; data publikacji nieustalona; wykład z osadzonym YouTube, uczelnia w Niderlandach. Strona deklaruje napisy m.in. EN, NL, DE, FR, ES, Hindi, chińskie. | Rozpoznanie celu i historii WBS, zestawienie przykładu fazowego z naszą umowną hierarchią rezultatów. Nie zakładać, że różne struktury muszą mieć identyczne elementy. | Strona i opis dostępne; nie potwierdzono faktycznego odtwarzania, dostępności deklarowanych napisów ani licencji konkretnego wideo; tylko link. |
+| Universitat Politècnica de València, [Tema 4: Proceso. Crear la Estructura de Desglose de Trabajo (EDT)](https://www.upv.es/visor/media/771ba290-7a0f-11eb-8cac-45d99f9ed997/c) | ES (tytuł i opis; audio nie odsłuchano), data tego materiału nieustalona, uczelniany odtwarzacz | Odnalezienie terminu EDT i porównanie jego nazwy z WBS; rozpoznanie hierarchicznego sposobu prezentacji. | Metadane i osadzenie potwierdzone, prawa i odtwarzanie nie; tylko link. |
+| Universitat Politècnica de València, [Work Breakdown Structure (WBS)](https://www.youtube.com/watch?v=1vABAcayl0o) | EN tytuł/metadane; język audio niepotwierdzony; ok. 2011 według indeksu; YouTube, zweryfikowany kanał uczelni | Rozróżnienie produktu i pakietu pracy na podstawie publicznego opisu; skonfrontować z podstawowym źródłem PMI. | Publiczne metadane potwierdzone, nie potwierdzono odtwarzania lub licencji; tylko link, bez zapisu lokalnego. |
+| DotaceEU, [Kurz – Dotace EU a projektové řízení](https://www.dotaceeu.cz/cs/microsites/vod/kurz), Lekce 12, 10:24–14:49 wg spisu tematów strony | CZ; data publikacji nieustalona; portal administracyjny UE w Czechach, wideo | Porównać opis WBS z innymi narzędziami planowania; na stronie lekcji 12 podano czasy segmentu dotyczącego VBS/WBS i późniejszych narzędzi. Nie wykorzystywać do planowania dotacji ani realnych działań. | Potwierdzono publiczny spis materiałów i metadane wideo; nie oglądano ani nie kopiowano, licencja odtwarzania i przeróbek nieustalona. |
+
+Źródło pierwotne instytucjonalne ma pierwszeństwo przed opisem filmu. Publiczne wyświetlenie linku nie oznacza prawa do reprodukcji. W razie braku odtwarzania lub napisów należy korzystać z opisu pisanego i własnej wizualizacji, nie zastępować materiału cudzą kopią.
+
+## Oryginalne zasoby
+
+- [Diagram Mermaid](8_3_wbs_zakres.mmd) — polskie etykiety, drzewo i dwie osobne sekwencje.
+- [Edytowalny diagram draw.io](8_3_wbs_zakres.drawio.xml) — rzeczywiste, oddzielne węzły i połączenia, nie obraz osadzony w XML.
+- ![Album jako zakres: okładka, spis, karty tekstowe i ilustracyjne oraz zestawienie/redakcja; dwie możliwe kolejności kart A i B nie wynikają ze struktury zakresu.](8_3_wbs_zakres.svg)
+
+**Alt tekstowy:** hierarchia zakresu ma na górze album, poniżej okładkę, spis, karty oraz zestawienie/redakcję. Karty mają dwie części: tekst i ilustracje. Na dole dwie oddzielne sekwencje A→B i B→A są hipotetycznymi rysunkami kolejności, a nie częściami drzewa. Obok notatka "Brak danych o zależnościach — kolejność nie wynika z WBS". Wszystkie diagramy wykonano od podstaw, bez kopiowania obcych figur, bez dźwięku, bez skryptów i zewnętrznych zasobów. Pliki źródłowe do dalszej redakcji na gałęzi kursu; brak osobnej deklaracji licencji dla cudzych materiałów.
+
+**Wskazówka odczytu:** porównaj na diagramie rodzaje połączeń: prosta linia w drzewie oznacza część zakresu, strzałka w dolnym rzędzie — umowną kolejność. Zrób ten sam odczyt tekstowo. Nie utożsamiaj dwóch wierszy z harmonogramem rzeczywistej pracy ani wymogiem określonej kolejności.
