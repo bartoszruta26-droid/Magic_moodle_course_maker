@@ -207,6 +207,12 @@ Rozwiązanie: od 2 do 20 zmian jest zakresem skrajnych możliwości przy podanym
 
 Treść jest przygotowana jako jedna aktywność Choice z pięcioma opcjami. Przy rzeczywistej konfiguracji nie publikować nazw osób przy odpowiedziach, nie obiecywać pełnej anonimowości wobec prowadzących; sposób dostępu do wyników zależy od ustawień i ról Moodle [3]. Omówienie udostępnić po oddaniu odpowiedzi. Test importu i konfiguracja nie zostały wykonane.
 
+
+## Pracownia informacji zwrotnej — wybór i uzasadnienie
+
+W [mapie analizy](h5p/mapa_analizy.h5p) poszerzono dziewięć informacji zwrotnych. Uczestnik rozdziela znaczenie pojęcia, odtwarzalność cytatu i mianownik odsetka. Na przykład 6/18 = 33,3% odpowiadających, 6/24 = 25% zaproszonych, natomiast 18/24 = 75% to wskaźnik odpowiedzi. Każda liczba odpowiada innemu pytaniu. Nie wyprowadzamy wniosków o przekonaniach osób, które nie odpowiedziały. [MoodleDocs 5.3: Choice settings](https://docs.moodle.org/503/en/mod/choice/mod) opisuje odrębne ustawienia widoczności wyników, osób bez odpowiedzi i uwzględnienia użytkowników nieaktywnych. W modelu instruktor wskazuje mianownik oraz zakres widoczności przed omówieniem danych; nie tworzy rzeczywistej ankiety. Ustawień, punktacji i odpowiedzi nie zmieniono. Źródło odczytano 29.12.2026; pilotaż renderowania i weryfikacja rzeczywistych uprawnień pozostają otwarte.
+
+
 ## Źródła
 
 1. Tomasz z Akwinu. *Summa theologiae*, I, q. 1, a. 1, 8. [Tekst źródłowy w przekładzie angielskim](https://www.newadvent.org/summa/1001.htm).
