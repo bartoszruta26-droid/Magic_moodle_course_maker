@@ -70,6 +70,23 @@ Blankstein i wsp. [4] opisali 34 osoby ze zgłoszonym obrzękiem okolicy wyrostk
 
 Dla fikcyjnego zbioru 30 osób przygotowano 60 kart stron ciała. Osiem osób ma dwie kompletne karty, dwanaście jedną kompletną, a dziesięć żadnej. Kompletność na poziomie kart wynosi (16 + 12)/60 = 46,7%; udział osób z obiema kompletnymi kartami to 8/30 = 26,7%. Obie wartości są prawidłowe, lecz odpowiadają na różne pytania. Zachowaj oba mianowniki w raporcie. To ćwiczenie z dokumentacji i metodologii, nie wskazanie do wykonywania obrazowania ani badania fizykalnego.
 
+## 8. Stacja E. Obraz statyczny i zmiana w czasie
+
+Daghir i wsp. [5] porównali opisy kaletki podbarkowo-podnaramiennej u 22 osób z klinicznym rozpoznaniem zespołu konfliktu podbarkowego i 23 zdrowych ochotników. Autorzy wyróżnili wyniki obrazów statycznych oraz zmianę grubości zbiornika płynu w obserwacji dynamicznej. W analizie tej drugiej zmiennej średnie różnice wynosiły odpowiednio 0,39 i 0,35 mm; nie wykazano istotnej statystycznie różnicy między grupami (p = 0,72). Nie jest to dowód równoważności obu populacji ani potwierdzenie, że każda obserwacja jest fizjologiczna. Wielkość bezwzględna i zmiana względem punktu odniesienia to różne parametry. Interpretacja jednego elementu obrazu nie zastępuje oceny klinicznej; nie odtwarzamy protokołu badania ani nie wyprowadzamy progów rozpoznania z wartości średnich.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| KB13 | Zmianę grubości nazwano całkowitą grubością. | Ustal definicję zmiennej i punkt odniesienia. |
+| KB14 | p = 0,72 opisano jako 72% identycznych wyników. | Wartość p nie jest częstością identycznych par. |
+| KB15 | Brak istotności nazwano dowodem równoważności. | Do równoważności potrzebny jest odrębny projekt i kryterium. |
+| KB16 | Wynik średni przypisano konkretnej osobie. | Zachowaj poziom agregacji danych. |
+| KB17 | Obserwacje z różnych warunków wpisano do jednej kolumny. | Odróżnij typ obserwacji i warunki odniesienia. |
+| KB18 | Z opisu obrazowego wyprowadzono polecenie wykonania manewru. | Nie wykonujemy badań ani zaleceń klinicznych. |
+
+### Stacja F. Różnica arytmetyczna i jej ograniczenie
+
+0,39 − 0,35 = 0,04 mm różnicy średnich w tej konkretnej analizie. W fikcyjnym modelu pomiar A1 ma wartość 10, A2 wartość 12, B1 wartość 20, B2 wartość 22 w umownych jednostkach. Zmiany obu serii wynoszą 2, lecz wartości bezwzględne różnią się. Uczestnik sporządza metrykę obu parametrów, bez przypisywania im znaczenia medycznego. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NHS. [Bursitis](https://www.nhs.uk/conditions/bursitis/), EN.
@@ -77,3 +94,5 @@ Dla fikcyjnego zbioru 30 osób przygotowano 60 kart stron ciała. Osiem osób ma
 3. Draghi F, Corti R, Urciuoli L, et al. Knee bursitis: a sonographic evaluation. J Ultrasound. 2015;18(3):251–257. [PMID 26261475](https://pubmed.ncbi.nlm.nih.gov/26261475/), EN/IT, abstrakt. Odczyt wszystkich 29.12.2026, odsyłacze bez reprodukcji rycin. Recenzja kliniczna otwarta.
 
 4. Blankstein A, Ganel A, Givon U, Mirovski Y, Chechick A. Ultrasonographic findings in patients with olecranon bursitis. Ultraschall Med. 2006;27(6):568–571. [PMID 16596513](https://pubmed.ncbi.nlm.nih.gov/16596513/), abstrakt EN, odczyt 29.12.2026; link bez reprodukcji rycin.
+
+5. Daghir AA, Sookur PA, Shah S, Watson M. Dynamic ultrasound of the subacromial-subdeltoid bursa in patients with shoulder impingement: a comparison with normal volunteers. Skeletal Radiol. 2012;41(9):1047–1053. [PMID 21997670](https://pubmed.ncbi.nlm.nih.gov/21997670/), doi:10.1007/s00256-011-1295-z, EN, abstrakt odczytano 29.12.2026.
