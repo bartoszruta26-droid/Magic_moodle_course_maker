@@ -69,6 +69,23 @@ Konwencja o prawach dziecka w art. 12 [4] odnosi się do swobody wypowiadania w�
 
 Wymyślona karta rodzinna dotyczy organizacji nauki. Ułóż trzy propozycje, z których każda opisuje sposób wysłuchania, odpowiedzialność dorosłego i czas ponownej rozmowy. Zaznacz różnicę między decyzją osoby dorosłej podjętą z uwzględnieniem głosu dziecka a sytuacją, w której dziecko pozostawiono całkowicie bez wsparcia. Kursant nie ocenia prawdziwej rodziny. Sprawdza jedynie, czy plan nie narusza godności ani bezpieczeństwa. H5P pozostaje powiązany.
 
+## 7. Pracownia E. Odpoczynek, zabawa i dostęp do kultury
+
+Odpoczynek nie jest brakiem wychowania. Konwencja o prawach dziecka, art. 31 [5], obejmuje odpoczynek, czas wolny, zabawę odpowiednią do wieku i dobrowolny udział w życiu kulturalnym oraz sztuce. Państwa mają także wspierać równe możliwości uczestnictwa. W przywołanym ustępie nie ustalono jednej liczby godzin odpoczynku właściwej dla wszystkich dzieci. Dziecko ma własne zainteresowania, potrzeby i ograniczenia, które warto rozpoznać w sposób dostosowany do jego wieku. W świetle *Amoris laetitia* 274–276 [6] rodzinna edukacja obejmuje krytyczny odbiór przekazów medialnych, uczenie cierpliwości i doświadczanie więzi społecznych. Wspólny czas może wspierać formację moralną, ale nie powinien sprowadzać każdego przejawu zabawy do obowiązkowego zadania ani warunkować opieki wynikami.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| OM13 | Każdy czas wolny wypełnia obowiązkowy konkurs. | Zachować przestrzeń na odpoczynek i dobrowolną zabawę; osiągnięcie nie stanowi miary godności. |
+| OM14 | Zajęcia kulturalne nie mają dostępnej formy dla fikcyjnego dziecka z niepełnosprawnością. | Rozważyć możliwe usprawnienia, nie przypisywać bariery brakowi zainteresowania. |
+| OM15 | Dziecko chce odpocząć po trudnym dniu. | Wysłuchać potrzeby, ustalić życzliwe granice bez zawstydzania. |
+| OM16 | Dorosły przedstawia art. 31 jako obowiązek udziału w każdej aktywności. | Odróżnić możliwość udziału od przymusu. |
+| OM17 | Wspólna rekreacja ma być premią za deklarację religijną. | Nie uzależniać podstawowej troski od deklaracji; rozdzielić formację i nagradzanie. |
+| OM18 | Organizator utożsamia wolny wybór z pozostawieniem dziecka bez opieki. | Uwzględnić rozwijającą się samodzielność i odpowiedzialność dorosłych. |
+
+### Stacja F. Dostępność czasu wolnego
+
+W modelowych 15 kartach planu zajęć 12 zawiera możliwość odpoczynku, dziewięć oferuje wybór dostępnej aktywności, siedem oba. Oba: 46,7% (7/15); tylko odpoczynek: pięć; tylko wybór: dwa; żadne: jedna. Wynik dotyczy planów, a nie rzeczywistych doświadczeń dzieci. Rozważ, jak zmienić jeden plan, by nie traktował odpoczynku jako przywileju. Nie gromadź prywatnych danych uczestników. W rubryce odnotuj rozróżnienie obowiązku opieki, wyboru i możliwości dostępu.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 166, 170–172](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
@@ -76,3 +93,5 @@ Wymyślona karta rodzinna dotyczy organizacji nauki. Ułóż trzy propozycje, z 
 
 3. [Katechizm Kościoła Katolickiego, 2221–2223, 2228](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), EN; [wydanie włoskie, 2228](https://press.vatican.va/archive/ccc_it/documents/2663cat473-668.PDF#page=124), IT.
 4. [Konwencja o prawach dziecka, art. 12](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=4), EN. Odczyt 29.12.2026; odsyłacze, nie reprodukcje.
+5. [Konwencja o prawach dziecka, art. 31](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=9), EN.
+6. Franciszek. [Amoris laetitia, 274–276](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016. Odczyt 29.12.2026. Odsyłacze, autorskie ćwiczenia, recenzja otwarta.
