@@ -170,3 +170,7 @@ Na papierowej makiecie quizu przygotuj trzy modelowe komunikaty: „Brak wyboru 
 | Q36 | Tekst zwrotny ocenia osobę zamiast rozumowania. | Przeformułować informację, wskazując przesłankę i możliwość poprawy. |
 
 Podczas pilotażu w rzeczywistym odtwarzaczu odnotuj, czy wykrywa brak wyboru, czy informuje o jego miejscu oraz czy zachowuje pozostałe odpowiedzi. Oddziel wynik testu klawiaturą od wyniku czytnika ekranu. Jeżeli nie ma mechanizmu automatycznej walidacji danego pola, zapisz odmienny zakres kryterium, zamiast wymyślać błąd. Makieta nie zastępuje testu. Oba H5P pozostają bez zmian, pilotaż PENDING. Źródła W3C EN odczytano 28.12.2026.
+
+## Pracownia syntezy — jawność decyzji i prywatność
+
+[KKK 2488–2489](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html) rozróżnia obowiązek poszanowania prawdy i potrzebę dyskrecji. W [mapie dobra wspólnego](mapa_syntezy_dobro_wspolne.h5p) poszerzono dziewięć objaśnień. W fikcyjnym projekcie odnotowano 12 obiecanych świadczeń i dziewięć potwierdzonych realizacji. Udział wykonania wynosi 75%; w sprawozdaniu wskaż definicję mianownika i brak trzech potwierdzeń, bez publikowania prywatnych historii. Odróżnij korektę liczby od naprawy jej skutków. Wyjaśnij zasady pomocy bez żądania pochwał. Podaj odbiorcy prawdziwy, potrzebny zakres informacji, nie wymyślaj zastępczego uzasadnienia. Źródło odczytano 29.12.2026. Oceny i klucze bez zmian, pilotaż otwarty.
