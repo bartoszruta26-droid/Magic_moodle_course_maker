@@ -30,8 +30,25 @@ Różnica odsetków rejestrowanego rytmu wynosi około 46,1 punktu procentowego.
 
 W trzech fikcyjnych notatkach znajdują się: zapis bez objawu, objaw bez zapisu oraz zapis podczas typowego objawu. Uczestnik przypisuje osobno źródło, czas, czytelność i rodzaj objawu. Nie próbuje interpretować krzywej ani rozstrzygać mechanizmu. Wybiera zdanie „brak danych z epizodu” zamiast „wykluczono arytmię”, gdy nie ma rejestracji. Jeśli w rzeczywistej sytuacji wystąpią objawy alarmowe, pierwszeństwo ma odpowiednia pomoc, nie dopełnienie dokumentacji.
 
+## Stacja D. Wdrożenie usługi a wynik badania randomizowanego
+
+Po badaniu IPED zespół opisał proces uruchomienia ambulatoryjnej poradni SPACC [2]. W pierwszym okresie skierowano 68 osób, z których 50 ukończyło pełną diagnostykę w ramach opisywanej usługi; u sześciu rozpoznano arytmię związaną z objawami. Publikacja dotyczy organizacji świadczenia i jego obserwowanych wyników, nie kolejnego randomizowanego porównania z opieką standardową. Osiągnięcie korelacji objaw–rytm u wszystkich osób, które ukończyły badania, nie oznacza identycznej skuteczności wśród wszystkich skierowanych. Wnioski zależą między innymi od kryteriów kwalifikacji, zakończenia obserwacji i organizacji danej poradni. Nie przenosimy tego modelu automatycznie do polskiego systemu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RZ7 | 50/50 osób z korelacją opisano jako 100% wszystkich skierowanych. | Zapisz warunek ukończenia diagnostyki i osobny mianownik skierowanych. |
+| RZ8 | 6 osób z arytmią utożsamiono z 50 osobami z zapisem rytmu. | Odróżnij korelację objawu z rytmem i rozpoznanie. |
+| RZ9 | Raport wdrożeniowy nazwano kolejną randomizacją. | Zachowaj typ badania i cel. |
+| RZ10 | Nieukończenie diagnostyki zapisano jako brak dolegliwości. | Nie wnioskuj o stanie klinicznym z braku wyniku. |
+| RZ11 | W raporcie zespołu nie odnotowano końcowej oceny, lecz oznaczono pełne zamknięcie. | Oddziel etap pozyskania danych i status oceny klinicznej. |
+| RZ12 | Rozmówca wymaga porównania z poprzednim epizodem bez jego metryki. | Zachowaj niewiadomą, nie przypisuj identyczności epizodów. |
+
+Rachunek: 50/68 ≈ 73,5% ukończenia; 6/68 ≈ 8,8% skierowanych z potwierdzoną arytmią związaną z objawami. W fikcyjnym modelu 20 pozycji 14 ma zapis epizodu i 11 potwierdzenie oceny, dziewięć oba: tylko zapis 5, tylko ocena 2, brak obu 4. To ćwiczenie obiegu dokumentów. W rzeczywistej sytuacji objawy alarmowe wymagają pilnej pomocy, nie czekania na rejestrację. H5P pozostaje powiązany.
+
 [Plansza H5P](roznicowanie_objawow.h5p) — cztery klikalne pola, wybór etapów, animacja, trzy pytania decyzyjne. Alternatywa tekstowa: tabela RZ1–RZ6. Renderowanie i Moodle do sprawdzenia.
 
 ## Źródła
 
 1. Reed MJ, Grubb NR, Lang CC, et al. Multi-centre Randomised Controlled Trial of a Smartphone-based Event Recorder Alongside Standard Care Versus Standard Care for Patients Presenting to the Emergency Department with Palpitations and Pre-syncope: The IPED study. EClinicalMedicine. 2019;8:37–46. [PMID 31193636](https://pubmed.ncbi.nlm.nih.gov/31193636/), doi:10.1016/j.eclinm.2019.02.005. EN, odczyt 29.12.2026.
+
+2. Reed MJ, Muir A, Cullen J, et al. Establishing a Smartphone Ambulatory ECG Service for Patients Presenting to the Emergency Department with Pre-Syncope and Palpitations. Medicina. 2021;57(2):147. [PMID 33562066](https://pubmed.ncbi.nlm.nih.gov/33562066/), doi:10.3390/medicina57020147. EN, abstrakt badania pierwotnego odczytano 29.12.2026.
