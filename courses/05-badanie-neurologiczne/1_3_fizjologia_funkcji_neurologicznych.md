@@ -165,6 +165,21 @@ Zaburzenia transportu, metabolizmu mitochondrialnego i gospodarki białkowej mog
 
 ---
 
+### 2.7. Pracownia interpretacji modeli pobudliwości
+
+Historyczne badania Hodgkina i Huxleya nad aksonem kałamarnicy ukształtowały ilościowy opis zależnych od napięcia i czasu prądów jonowych oraz model przewodzenia pobudzenia [20–21]. W modelu rozdzielono między innymi wkłady prądów sodowych i potasowych, co pozwoliło odróżniać potencjał błonowy od przepływu jonów. Znajomość modelu nie pozwala obliczyć indywidualnej sprawności układu nerwowego człowieka z jednego odczytu. Parametry zależą od typu komórki i warunków; nie są klinicznymi progami prawidłowości. Dydaktycznie odróżniamy pomiar, model matematyczny i jego przewidywanie od obserwacji zachowania człowieka.
+
+| Karta | Modelowe twierdzenie | Korekta |
+|---|---|---|
+| FM1 | Napięcie i natężenie prądu zapisano w tej samej jednostce. | Odróżnij wielkości fizyczne oraz jednostki. |
+| FM2 | Model pojedynczego aksonu utożsamiono z zapisem zbiorczym. | Zachowaj poziom organizacji i metodę rejestracji. |
+| FM3 | Parametr wyznaczony u kałamarnicy uznano za normę kliniczną człowieka. | Wskaż ograniczenie gatunku i modelu doświadczalnego. |
+| FM4 | Sygnał przewodzenia uznano za opis świadomego odczucia. | To różne poziomy obserwacji. |
+| FM5 | Brak wartości prądu zastąpiono zerem. | Brak pomiaru nie jest wartością zerową. |
+| FM6 | Zgodność modelu z fragmentem danych uznano za dowód uniwersalności. | Model ma warunki stosowalności; potrzebne są inne dane do innych pytań. |
+
+Rachunek wyłącznie na abstrakcyjnych danych: jeżeli trzy wartości napięcia wynoszą −60, −50 oraz −70 mV, ich średnia wynosi −60 mV. Zmiana od pierwszej do drugiej wynosi +10 mV. Nie są to dane z publikacji, normy ani instrukcja stymulacji. Uczestnik opisuje jednostkę, moment, poziom modelu i granicę wniosku. [Interaktywna plansza H5P](materialy/01_03_model_membrany.h5p) obejmuje cztery wybierane pola, animację i trzy pytania; alternatywa tekstowa: tabela FM1–FM6. Nie wykonujemy badań ani prób na osobach. Niezależna recenzja i renderowanie pozostają otwarte.
+
 ## 3. Przekaźnictwo synaptyczne
 
 ### 3.1. Synapsa jako miejsce integracji informacji
@@ -1364,6 +1379,9 @@ Poniższe pozycje stanowią punkt wyjścia do nauki. W pracy klinicznej należy 
 17. **Long-Term Potentiation and Depression as Putative Mechanisms for Memory Formation.** Neural Plasticity and Memory: From Genes to Brain Imaging. NCBI Bookshelf: https://www.ncbi.nlm.nih.gov/books/NBK3912/
 18. Rodríguez-Moreno A, Paulsen O. **Long-term potentiation in the brain: a synaptic memory mechanism.** Physiological Reviews. 2026;106(4). https://doi.org/10.1152/physrev.00028.2025
 19. **Synaptic Transmission in the Central Nervous System.** Neuroscience Online, The University of Texas Health Science Center at Houston: https://nba.uth.tmc.edu/neuroscience/s1/chapter06.html
+
+20. Hodgkin AL, Huxley AF. A quantitative description of membrane current and its application to conduction and excitation in nerve. J Physiol. 1952;117(4):500–544. [PMID 12991237](https://pubmed.ncbi.nlm.nih.gov/12991237/), doi:10.1113/jphysiol.1952.sp004764.
+21. Hodgkin AL, Huxley AF. [Currents carried by sodium and potassium ions through the membrane of the giant axon of Loligo](https://pubmed.ncbi.nlm.nih.gov/14946713/). J Physiol. 1952. EN; oba odsyłacze do badań pierwotnych sprawdzono 29.12.2026.
 
 ### 26.1. Zasady korzystania z bibliografii
 
