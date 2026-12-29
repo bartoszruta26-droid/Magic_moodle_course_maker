@@ -112,6 +112,29 @@ Zmiana z 2008 r. dotyczy § 39, a z 2011 r. definicji pomieszczeń higienicznosa
 
 W modelu 20 kart 14 ma oznaczenie wersji aktu, 12 właściwy paragraf, dziewięć oba. Oba: 45%; tylko wersja: 5; tylko paragraf: 3; brak obu: 3. Sporządź metrykę źródła i ograniczenia, bez pomiarów, zmian instalacji ani odbioru lokalu. H5P pozostaje powiązany.
 
+
+## 9. Pracownia F. Oświetlenie sąsiednich pomieszczeń i zakres porównania
+
+Przepisy ogólne BHP [10], § 25 i § 26, rozróżniają zapewnienie światła dziennego, dopuszczalne odstępstwo w określonych warunkach oraz jakość oświetlenia odpowiednią dla wykonywanych zadań. § 27 ust. 1 ustanawia relację między średnimi natężeniami oświetlenia w sąsiadujących pomieszczeniach, przez które przebiega komunikacja wewnętrzna: granica to 5 do 1. W ust. 2 wskazano potrzebę stopniowej adaptacji wzroku przy wychodzeniu z pomieszczeń, w których ciemność wynika z technologii pracy. W sprawdzonych wcześniej czterech aktach zmieniających [6–9] nie odnaleziono zmiany §§ 25–27. Nie należy jednak zastępować tym obowiązku sprawdzenia aktualnej podstawy prawnej, norm i odrębnych przepisów. Średnia nie oznacza wartości punktowej, a poprawny stosunek nie dowodzi odpowiedniego oświetlenia stanowiska.
+
+### F1. Obliczenia na modelu papierowym
+
+Wszystkie liczby są umowne, nie są pomiarami lokalu ani zalecanymi wartościami w gabinecie. Wartości w każdym wierszu mają tę samą jednostkę modelową.
+
+| Karta | Dane modelowe | Odpowiedź |
+|---|---|---|
+| WL25 | Sąsiednie A i B: średnie 300 i 100 | Stosunek 3:1. Nie potwierdza pełnej zgodności. |
+| WL26 | Średnie 600 i 100 | Stosunek 6:1, większy od granicy opisanej w § 27 ust. 1; konieczna właściwa ocena rzeczywistych danych. |
+| WL27 | Średnie 200 i 40 | Stosunek 5:1; nie jest to wystarczająca ocena bezwzględnych poziomów. |
+| WL28 | 400 w punkcie, 100 jako średnia | Nieporównywalne wielkości; zweryfikuj metrykę. |
+| WL29 | Dwa niepołączone pomieszczenia | Nie zakładaj zastosowania przepisu o komunikacji wewnętrznej. |
+| WL30 | Brak sposobu ustalenia średniej | Zachowaj niewiadomą, nie potwierdzaj wyniku. |
+
+### F2. Audyt zapisu
+
+W 16 modelowych kartach 12 zawiera zakres przestrzenny, 10 rodzaj wartości, osiem oba. Oba: 50%; tylko zakres: 4; tylko rodzaj: 2; brak obu: 2. Uczestnik tworzy metrykę źródła, rodzaju wartości, daty i zakresu; ocena po jednym punkcie za każde pole i jeden za ograniczenie. To ćwiczenie rachunkowe, a nie projekt, pomiar, odbiór ani ocena rzeczywistego gabinetu. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. ELI. [Dz.U. 2003 nr 169 poz. 1650, metryka i zmiany](https://eli.gov.pl/eli/DU/2003/1650/ogl), [tekst, §§ 25–37, s. 7–8](https://eli.gov.pl/api/acts/DU/2003/1650/text.pdf#page=7), PL.
@@ -126,5 +149,7 @@ W modelu 20 kart 14 ma oznaczenie wersji aktu, 12 właściwy paragraf, dziewię�
 7. ELI. [Dz.U. 2008 poz. 690](https://eli.gov.pl/api/acts/DU/2008/690/text.pdf), PL.
 8. ELI. [Dz.U. 2011 poz. 1034](https://eli.gov.pl/api/acts/DU/2011/1034/text.pdf), PL.
 9. ELI. [Dz.U. 2021 poz. 2088, § 1 pkt 2](https://eli.gov.pl/api/acts/DU/2021/2088/text.pdf), PL. Odczyt 29.12.2026; sprawdzenie wybranych przepisów, nie pełen audyt lokalu.
+
+10. ELI. [Dz.U. 2003 nr 169 poz. 1650, §§ 25–27](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL; odczyt 29.12.2026, porównanie z wymienionymi aktami zmieniającymi [6–9].
 
 <!-- subch-v2 -->
