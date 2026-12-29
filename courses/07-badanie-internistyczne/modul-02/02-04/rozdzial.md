@@ -30,10 +30,18 @@ flowchart LR
 
 Opis alternatywny: określ cel, zachowaj źródło, zapisz potrzebę i status możliwego wsparcia. Nie jest to narzędzie przesiewowe.
 
+## 3. Zainteresowanie pomocą, skierowanie i wynik kontaktu
+
+AHRQ w narzędziu 18 [3,4] opisuje organizację dostępu do lokalnych zasobów, w tym aktualizowanie informacji o dostępnych usługach, uzgodnienie z zainteresowaną osobą, czy chce z nich skorzystać, oraz sprawdzenie rezultatu. Osoba może zgłosić trudność, lecz nie życzyć sobie żadnej dodatkowej kontaktującej się instytucji. Nie należy traktować tego jako braku współpracy. W dokumentacji potrzeba, chęć przyjęcia informacji, zgoda na kontakt, samo przekazanie skierowania i potwierdzony wynik są odrębnymi statusami. Zasoby zmieniają się w czasie, więc wcześniejszy wpis nie gwarantuje obecnej dostępności. Wymogi prawne i zasady wymiany danych w systemie polskim określają właściwe przepisy oraz procedury, a nie amerykański formularz. Kursant analizuje wyłącznie modelowe karty, nie wysyła skierowań.
+
+[Stacje D–E](praktyka.md#stacja-d-pomoc-i-status-kontaktu) uczą odróżniania etapów i ochrony prywatności.
+
 ## Źródła
 
 1. EUR-Lex. [Rozporządzenie (UE) 2016/679, art. 5](https://eur-lex.europa.eu/eli/reg/2016/679/oj/pol), PL.
 2. WHO. [Social determinants of health](https://www.who.int/news-room/fact-sheets/detail/social-determinants-of-health), EN.
 3. AHRQ. [Attend to Social Needs: Tool 18](https://www.ahrq.gov/health-literacy/improve/precautions/tool18.html), EN, wydanie 3.
+
+4. AHRQ. [Attend to Social Needs: Tool 18, Connect patients with resources](https://www.ahrq.gov/health-literacy/improve/precautions/tool18.html), [Toolkit PDF, s. 85](https://www.ahrq.gov/sites/default/files/publications2/files/health-literacy-toolkit-third-edition.pdf#page=85), EN, odczyt 29.12.2026. Odsyłacz do źródła, bez odwzorowania formularza.
 
 Odczyt 29.12.2026. Odsyłacze bez reprodukcji formularzy. Recenzja i Moodle otwarte.

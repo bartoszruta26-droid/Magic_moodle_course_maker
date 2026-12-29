@@ -22,3 +22,18 @@ Na fikcyjnej karcie K–01 zapisana jest trudność dojazdu na wizytę. W drugim
 W 20 syntetycznych dokumentach 14 wskazuje cel, 11 źródło, osiem oba. Oba: 40%; tylko cel: 6; tylko źródło: 3; brak obu: 3. Wynik opisuje dokumenty, nie osoby. Uczestnik poprawia dwie notatki, kontrolując cel, niezbędność, źródło, status oraz granice kompetencji.
 
 [Plansza H5P: cztery pola kontekstu społecznego](kontekst_spoleczny.h5p) — hotspoty, animowany etap i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela DS1–DS6. Pakiet do pilotażu, renderowanie Moodle otwarte.
+
+## Stacja D. Pomoc i status kontaktu
+
+| Karta | Fikcyjny materiał | Wzorcowa odpowiedź |
+|---|---|---|
+| DS7 | Zgłoszenie trudności wpisano jako zgodę na kontakt z organizacją. | Rozdziel relację i decyzję osoby. |
+| DS8 | Wykaz świadczeń aktualizowano rok wcześniej. | Oznacz datę i niepewność bieżącej dostępności. |
+| DS9 | Skierowanie wysłano w modelu, ale brak odpowiedzi. | Zachowaj status oczekiwania, nie deklaruj realizacji. |
+| DS10 | Osoba zdecydowała samodzielnie zapytać o usługę. | Nie utożsamiaj przekazanej informacji z udzieloną pomocą. |
+| DS11 | Zapis o potrzebie udostępniono osobie bez ustalonej podstawy. | Odróżnij potrzeby informacyjne i uprawniony zakres. |
+| DS12 | Nieznany wynik kontaktu nazwano odmową. | Zachowaj status nieustalony. |
+
+## Stacja E. Zamknięcie obiegu
+
+W modelu 20 kart zawiera 15 zgłoszonych potrzeb, 12 uzgodnionych propozycji pomocy, dziewięć potwierdzonych realizacji. Przy założeniu, że etapy są zagnieżdżone, 12/15 = 80% uzgodnień wśród zgłoszeń, 9/12 = 75% realizacji wśród uzgodnień, 9/15 = 60% realizacji wśród zgłoszeń. Nie należy porównywać tych miar bez mianownika. AHRQ [4] wskazuje potrzebę aktualizacji wykazu zasobów i potwierdzenia rezultatu. Zapisz datę informacji, ustalony kanał, odbiorcę, status oraz brak; nie ustalaj świadczenia ani nie kontaktuj się z rzeczywistymi osobami. H5P pozostaje powiązany.
