@@ -298,6 +298,8 @@
 
 ### 11.2. Wywiad psychospołeczny
 
+[Teoria 11.2](modul-11/11-02/rozdzial.md) · [Praktyka](modul-11/11-02/praktyka.md) · [Prowadzący](modul-11/11-02/prowadzacy.md) · [Multimedia i H5P](modul-11/11-02/media.md)
+
 - Sen i stres
 - Nastrój
 - Izolacja społeczna

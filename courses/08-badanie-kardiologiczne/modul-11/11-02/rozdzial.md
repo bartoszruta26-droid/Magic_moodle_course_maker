@@ -1,0 +1,40 @@
+# 11.2. Wywiad psychospołeczny
+
+[Spis treści](../../course.md) · [Praktyka](praktyka.md) · [Prowadzący](prowadzacy.md) · [Multimedia](media.md)
+
+> Projekt do niezależnego przeglądu kardiologa, specjalisty zdrowia psychicznego i pedagoga medycznego. Wszystkie karty są fikcyjne. Nie badamy uczestników, nie stosujemy kwestionariuszy klinicznych, nie diagnozujemy ani nie zalecamy leczenia. Cel 2500–3500 słów.
+
+## 1. Sen i stres
+
+W wywiadzie psychospołecznym znaczenie mają doświadczenia osoby, jej środowisko i ograniczenia w życiu codziennym. Konsensus ESC z 2025 r. [1] podkreśla wielokierunkowy związek zdrowia psychicznego z chorobą sercowo-naczyniową; sekcja 6.3.12 omawia znaczenie snu i ograniczenia technologicznej oceny jego jakości. Należy odróżnić zgłaszany zły sen, dane z urządzenia, obciążenie codziennymi zadaniami oraz ocenę przyczyny. Nie należy traktować stresu jako samodzielnego wyjaśnienia bólu w klatce piersiowej, duszności lub nagłego pogorszenia. Jeżeli realnie występuje bezpośrednie zagrożenie, nie opóźniamy wezwania 112/999.
+
+## 2. Nastrój
+
+Zgłoszenie obniżonego nastroju może wskazywać potrzebę fachowej pomocy, lecz nie oznacza potwierdzonego rozpoznania. ESC przedstawia znaczenie identyfikacji trudności psychicznych, współpracy z odpowiednimi specjalistami i lokalnej organizacji wsparcia. W pracowni czytamy fikcyjne opisy już zapisane w dokumentacji. Nie prowadzimy wywiadów z uczestnikami, nie podajemy narzędzi przesiewowych i nie próbujemy odróżniać chorób na podstawie jednej deklaracji.
+
+## 3. Izolacja społeczna
+
+Liczba kontaktów i osobiste doświadczenie samotności nie są jedną wielkością. Osoba może mieć bliskich i odczuwać niewystarczające wsparcie albo preferować niewielką liczbę kontaktów i nie odczuwać osamotnienia. W modelowych kartach zapisujemy oddzielnie wydarzenie, zgłoszoną potrzebę, preferowaną formę wsparcia i granice udostępniania danych. Nie wymagamy ujawniania życia rodzinnego, nie przypisujemy ludziom winy za przebieg choroby.
+
+| Pole | Modelowy zapis | Czego nie wnioskujemy |
+|---|---|---|
+| Sen | Osoba opisuje przerwy w śnie | Przyczyny klinicznej |
+| Stres | Zgłoszono niepewność związaną z pracą | Że wszystkie objawy są psychogenne |
+| Nastrój | Określona wypowiedź o samopoczuciu | Rozpoznania psychiatrycznego |
+| Wsparcie | Wskazano preferowany rodzaj pomocy | Automatycznej zgody dla osób trzecich |
+
+~~~mermaid
+flowchart TD
+ A[Relacja i źródło] --> B[Odrębne obszary potrzeb]
+ B --> C[Właściwa odpowiedzialność]
+ C --> D[Udokumentowane ustalenia i braki]
+~~~
+
+Opis alternatywny: zapis relacji, zakres potrzeb, właściwa odpowiedzialność, ustalenia i niewiadome. Diagram dotyczy informacji, nie algorytmu diagnostycznego.
+
+## Źródła
+
+1. European Society of Cardiology. [2025 ESC Clinical Consensus Statement on mental health and cardiovascular disease](https://doi.org/10.1093/eurheartj/ehaf191), Eur Heart J. 2025;46; EN. Odsyłacz do dokumentu konsensusu, nie formalnych wytycznych praktyki.
+2. ESC. [Essential messages](https://dam-assets.escardio.org/download/6d0d8c46d04a11f0b779fa04290027be), EN, odczyt 29.12.2026, bez reprodukcji dokumentów.
+
+Recenzja i Moodle otwarte.
