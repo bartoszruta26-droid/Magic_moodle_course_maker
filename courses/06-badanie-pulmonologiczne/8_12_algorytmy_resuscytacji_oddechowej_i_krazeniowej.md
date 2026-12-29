@@ -86,6 +86,21 @@ W abstrakcyjnym zestawie 120 zdarzeń obsłużonych przez system, 90 spełnia de
 
 **Interakcja do pilotażu:** [Cztery pola rejestru resuscytacji](h5p/08_12_cztery_pola_rejestru_resuscytacji.h5p) — cztery hotspoty, cztery etapy, animowana sekwencja i trzy pytania z objaśnieniami. Autorskie grafiki schematyczne, bez danych pacjentów; alternatywa tekstowa wewnątrz pakietu. Renderowanie i import do Moodle wymagają pilotażu.
 
+## 6.2. Pracownia E. Porównywanie rejestrów i punktów końcowych
+
+EuReCa-THREE [7] to wieloośrodkowe badanie obserwacyjne z danymi z 28 państw, zbieranymi w trzech miesiącach 2022 r. W abstrakcie publikacji z 2025 r. podano 45 251 potwierdzonych pozaszpitalnych zatrzymań krążenia, spośród których 32 033 objęto resuscytacją rozpoczętą lub kontynuowaną przez system ratowniczy. Zasięg rejestracji różnił się między państwami; jedynie dziesięć raportowało pełne pokrycie populacji. W grupie objętej resuscytacją przez ratownictwo odróżniono jakikolwiek powrót spontanicznego krążenia (31,2%), jego utrzymanie do przekazania opieki w szpitalu (22,5%) oraz przeżycie ogółem według przyjętej definicji (7,5%). Nie są to trzy niezależne kohorty ani indywidualne przewidywania wyniku. Nie wyznaczamy z nich zasad zakończenia ratowania życia.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| RK07 | 32 033 zdarzenia opisano jako wszystkie potwierdzone OHCA. | Zachować odrębny mianownik 45 251 z abstraktu. |
+| RK08 | ROSC utożsamiono z przeżyciem ogółem. | Rozróżnić punkty końcowe. |
+| RK09 | Udział 28 krajów nazwano pełnym pokryciem populacji Europy. | Uwzględnić zasięg rejestracji i okres. |
+| RK10 | Współwystępowanie czynników w rejestrze nazwano efektem eksperymentu. | Rozpoznać ograniczenia projektu obserwacyjnego. |
+| RK11 | Różnicę odsetków przedstawiono jako oszacowanie efektu interwencji. | Nie utożsamiać punktów końcowych z porównaniem terapii. |
+| RK12 | Danych grupowych użyto do odwlekania pomocy potrzebującej osobie. | W realnym zagrożeniu natychmiast wezwać pomoc i postępować według dyspozytora. |
+
+Oblicz 32 033/45 251 ≈ 70,8%; to udział w opisanej grupie, nie wskaźnik skuteczności resuscytacji. Zapisz definicję, okres, mianownik i ograniczenie; nie rekonstruuj liczby zgonów z zaokrąglonych odsetków. H5P pozostaje powiązany. Pracownia wykorzystuje tylko zagregowane dane i fikcyjne opisy, bez wykonywania procedur na osobach.
+
 ## 7. Ocena i źródła
 
 Po 0–2 pkt za rozpoznanie zagrożenia, szybkie wezwanie, organizację BLS/AED, analizę danych i granice ALS. Próg 8/10; opóźnienie pomocy lub nieuprawnione czynności wymagają powtórzenia. Ocena praktyczna na fantomie pod nadzorem instruktora pozostaje odrębnym zadaniem.
@@ -97,5 +112,7 @@ Po 0–2 pkt za rozpoznanie zagrożenia, szybkie wezwanie, organizację BLS/AED,
 5. Resuscitation Council UK. Adult basic life support guidelines. 2025. [Wytyczne](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines).
 
 6. Bray JE, Grasner JT, Nolan JP, et al. Cardiac Arrest and Cardiopulmonary Resuscitation Outcome Reports: 2024 Update of the Utstein Out-of-Hospital Cardiac Arrest Registry Template. Circulation. 2024;150(9):e203–e223. [PMID 39045706](https://pubmed.ncbi.nlm.nih.gov/39045706/), doi:10.1161/CIR.0000000000001243. EN, odczyt 29.12.2026, odsyłacz do stanowiska ILCOR.
+
+7. Gräsner JT, Wnent J, Lefering R, et al. European registry of cardiac arrest study THREE (EuReCa-THREE) – EMS response time influence on outcome in Europe. Resuscitation. 2025;110704. [DOI](https://doi.org/10.1016/j.resuscitation.2025.110704), [publikacja](https://www.sciencedirect.com/science/article/pii/S0300957225002163). EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, liczby z abstraktu.
 
 Materiał do recenzji klinicznej, weryfikacji lokalnych procedur, zajęć nadzorowanych i próby importu Moodle.
