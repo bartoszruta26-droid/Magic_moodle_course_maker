@@ -165,6 +165,21 @@ Krzemińska i Bąk [12] przeprowadzili adaptację językową DDS i ocenę jej w�
 
 W symulacji redakcyjnej publikację A opisano na podstawie 30 kart, z czego 20 ma zapis wersji, 18 ma nazwę podskali, a 14 oba pola. Kompletność obu pól to 14/30, czyli 46,7%. Do wyjaśnienia pozostaje sześć kart tylko z wersją, cztery tylko z podskalą i sześć bez obu pól. Nie obliczamy tu współczynnika alfa, ponieważ brak danych pozycji. Uczestnik przygotowuje recenzję dwuosobową na kartach fikcyjnych, rozdzielając sprawdzalność dokumentacji od właściwości narzędzia. Nie stosuje kwestionariusza na uczestnikach ani nie formułuje zaleceń terapeutycznych.
 
+## 13. Warsztat J. Zależność statystyczna a interakcja
+
+Hayashino i wsp. [13] analizowali dane podłużne 3118 osób z cukrzycą typu 2 w japońskim rejestrze Tenri. Oceniano związki obciążenia cukrzycą i objawów depresyjnych z późniejszą umieralnością. W modelach obejmujących każdą z tych cech osobno podano skorygowane ilorazy hazardów odpowiednio 1,67 (95% CI 1,14–2,43) i 1,40 (95% CI 1,05–1,85). Autorzy nie wykazali istotnej statystycznie interakcji obu cech w badanym modelu. Istotna zależność w jednej podgrupie i brak istotności w drugiej nie dowodzą same przez się różnicy pomiędzy podgrupami. Iloraz hazardów nie jest bezwzględnym ryzykiem i nie wyznacza rokowania konkretnej osoby. Z danych rejestrowych nie należy wnioskować, że obciążenie psychiczne stanowi winę osoby, ani że zmniejszenie wyniku kwestionariusza automatycznie zmienia wynik kliniczny.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| HT37 | HR 1,67 odczytano jako 67 punktów procentowych ryzyka. | Rozdziel miarę względną i bezwzględną. |
+| HT38 | Dwa osobne HR przemnożono i nazwano wynikiem zbadanej interakcji. | Interakcja wymaga odrębnej analizy. |
+| HT39 | Brak istotności uznano za dowód braku dowolnego związku. | Zachowaj niepewność i zakres modelu. |
+| HT40 | Związek obserwacyjny nazwano jednoznaczną przyczyną. | Uwzględnij ograniczenia badania i możliwe czynniki zakłócające. |
+| HT41 | Badanie japońskiego rejestru przypisano całej populacji Polski. | Ogranicz zakres uogólnienia. |
+| HT42 | Wynik grupowy wykorzystano do oceny wartości osoby. | Odrzuć stygmatyzację; zachowaj granice roli. |
+
+W abstrakcyjnym modelu dwa przedziały ufności dla ilorazu wynoszą 0,85–1,40 oraz 1,10–1,80. Pierwszy obejmuje 1, drugi nie. Nie stanowi to testu różnicy między nimi. Uczestnik sporządza metrykę typu miary, populacji i granic wnioskowania. Nie ocenia uczestników kursu, nie stosuje kwestionariuszy ani nie ustala leczenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. NICE. Medicines adherence: involving patients in decisions about prescribed medicines and supporting adherence. CG76. https://www.nice.org.uk/guidance/cg76
@@ -185,5 +200,7 @@ W symulacji redakcyjnej publikację A opisano na podstawie 30 kart, z czego 20 m
 11. [Cut-off points for Polish-language versions of depression screening tools among patients with Type 2 diabetes](https://pubmed.ncbi.nlm.nih.gov/32571669/), PMID 32571669, EN, badanie polskie. Oba abstrakty odczytano 29.12.2026; bez reprodukcji narzędzi.
 
 12. Krzemińska S, Bąk E. Psychometric properties of the Polish version of the Diabetes Distress Scale (DDS). Psychol Res Behav Manag. 2021;14:1149–1156. [PMID 34377037](https://pubmed.ncbi.nlm.nih.gov/34377037/), doi:10.2147/PRBM.S320675. EN, abstrakt badania polskiego odczytano 29.12.2026.
+
+13. Hayashino Y, Okamura S, Tsujii S, Ishii H. The joint association of diabetes distress and depressive symptoms with all-cause mortality in Japanese individuals with type 2 diabetes: a prospective cohort study (DDCRT 20). Diabetologia. 2020;63(12):2595–2604. [PMID 32949245](https://pubmed.ncbi.nlm.nih.gov/32949245/), doi:10.1007/s00125-020-05274-6. EN, abstrakt odczytano 29.12.2026.
 
 Sprawdzenie źródeł: 24.12.2026, uzupełnienie 29.12.2026. Materiał do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
