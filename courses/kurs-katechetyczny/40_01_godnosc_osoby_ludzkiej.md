@@ -107,6 +107,23 @@ Deklaracja *Dignitas infinita* nr 21–22 [4] łączy chrześcijańskie powołan
 
 W 18 modelowych kartach 12 oddziela ocenę czynu od godności osoby, 10 określa bezpieczne działanie, siedem oba. Oba: 38,9%; tylko rozróżnienie: pięć; tylko działanie: trzy; żadne: trzy. To wynik dotyczący treści kart. Przygotuj krótkie uzasadnienie na podstawie nr 21–22 i wskaż, jak potwierdzić wykonanie pomocy w fikcyjnym scenariuszu. Nie mierz godności, nie oceniaj sumienia i nie żądaj ujawnienia osobistej historii. H5P pozostaje powiązany.
 
+## 8. Pracownia G. Godność jako podstawa praw, a nie wynik sprawności
+
+W deklaracji *Dignitas infinita* nr 23–24 [5] odniesiono niezbywalną godność do podstaw praw człowieka i odrzucono pogląd, według którego jej uznanie zależałoby od aktualnej zdolności rozumowania lub samodzielności. Katolickie ujęcie ontologiczne odróżnia wartość człowieka od jego sprawności, wieku i warunków życia. W praktyce oznacza to, że potrzeba pomocy nie odbiera osobie prawa do ochrony i szacunku. Nie jest to równoznaczne z twierdzeniem, że każda osoba może samodzielnie podejmować wszystkie decyzje prawne. Właściwe zasady wsparcia i zakres uprawnień wynikają z odrębnych przepisów oraz okoliczności. Dokument teologiczny i Powszechna Deklaracja Praw Człowieka pełnią różne funkcje; nie należy przypisywać prywatnej wspólnocie uprawnień organów publicznych.
+
+| Karta | Fikcyjna sytuacja | Kierunek rozwiązania |
+|---|---|---|
+| G25 | Osobie starszej odmówiono wysłuchania z powodu potrzeby pomocy. | Nie utożsamiaj zależności ze brakiem godności. |
+| G26 | Możliwość szybkiej odpowiedzi uznano za warunek szacunku. | Zapewnij dostępną formę i czas. |
+| G27 | Osobę z niepełnosprawnością opisano wyłącznie przez ocenę sprawności. | Zachowaj podmiotowość i preferencje. |
+| G28 | Ochronę godności uznano za pełnomocnictwo do działania za inną osobę. | Rozdziel wartość osoby i zakres prawnego umocowania. |
+| G29 | Organizatorka przyznaje pomoc tylko osobom o określonych poglądach. | Sprawdź cel i sprawiedliwe kryteria, unikaj arbitralnego wykluczenia. |
+| G30 | Deklarację szacunku nazwano dowodem wykonania wsparcia. | Zweryfikuj konkretne działanie i dostęp. |
+
+### Stacja G2. Model sprawiedliwej organizacji
+
+W 16 fikcyjnych kartach działań 12 wskazuje potrzebę osoby, 10 określa dostępny sposób wsparcia, osiem oba. Oba: 50%; tylko potrzeba: cztery; tylko sposób: dwa; żadne: dwie. Wynik nie mierzy godności. Przygotuj dwa uzasadnienia uwzględniające niezbywalną wartość, potrzebę dostosowania i granice kompetencji. Nie oceniaj sprawności ani przekonań uczestników. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego [1700](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one.html) i [1701–1715](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_1.html), EN, odsyłacze do nauczania.
@@ -115,5 +132,7 @@ W 18 modelowych kartach 12 oddziela ocenę czynu od godności osoby, 10 określa
 3. Katechizm Kościoła Katolickiego. [1934–1938, równość i różnice](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html), EN; [wydanie włoskie](https://www.vatican.va/archive/ccc_it/documents/2663cat473-668.PDF#page=53), IT.
 
 4. Dykasteria Nauki Wiary. [Dignitas infinita, 21–22](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024. Autorskie ćwiczenia i parafraza.
+
+5. Dykasteria Nauki Wiary. [Dignitas infinita, 23–24](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 29.12.2026. Parafraza i autorskie karty.
 
 Odczyt 29.12.2026. Nie reprodukowano dokumentów. Recenzja i Moodle pozostają otwarte.
