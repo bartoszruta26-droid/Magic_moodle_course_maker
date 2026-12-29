@@ -69,6 +69,23 @@ Fikcyjny pacjent obawia się, że powiedzenie o zmęczeniu lub pogorszeniu nastr
 
 20 punktów: dokumentacja, obliczenia, komunikacja wspierająca, granice kliniczne i bezpieczeństwo (po 4). Minimum 15/20 i brak błędu krytycznego: zachęty do odstawienia hormonalnego leczenia, nieuprawnionej diagnozy, pominięcia pilnego zagrożenia lub naruszenia prywatności. Wyniki ocenia się w kontekście indywidualnym i ponownie ustala potrzeby przy zmianie sytuacji.
 
+## 7. Warsztat D. Obciążenie związane z chorobą a objawy depresyjne
+
+W analizie danych 392 dorosłych osób z cukrzycą typu 2, uczestniczących w badaniu programu ograniczającego obciążenie związane z cukrzycą, Hessler i wsp. [6] porównali informacje na początku oraz po 4 i 12 miesiącach. Zmiany obciążenia związanego z organizacją leczenia i zmiany objawów depresyjnych współwystępowały, lecz modele nie wykazały przewidywania zmian jednego konstruktu przez zmiany drugiego. Współwystępowanie nie wykazuje przyczynowości. Wyniki odnoszą się do określonej populacji i projektu; nie stanowią dowodu o działaniach wszystkich leków hormonalnych. W szczególności nie oznaczają, że każdy trudny dzień jest objawem depresji lub że odpowiednia kontrola biochemiczna wyklucza potrzebę wsparcia psychologicznego.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| HT1 | Osoba zgłasza trudność pogodzenia wizyt z pracą. | Zapisz barierę organizacyjną i preferowany sposób kontaktu; nie diagnozuj depresji. |
+| HT2 | Dwa kwestionariusze mają wyniki, które zmieniają się równocześnie. | Zachowaj nazwy konstruktów oraz terminy; nie wnioskuj o przyczynie. |
+| HT3 | Z badania cukrzycy typu 2 wyprowadzono wniosek o każdej terapii hormonalnej. | Wskaż granice populacji i rodzaju badania. |
+| HT4 | W kolejnym terminie nie uzyskano odpowiedzi. | Oznacz brak, nie wpisuj zera ani ostatniej wartości bez uzasadnienia. |
+| HT5 | Pacjent obawia się ujawnienia sytuacji zawodowej. | Zapytaj o zgodę na zakres przekazania informacji i zapewnij dyskrecję. |
+| HT6 | W raporcie obciążenie przypisano „brakowi motywacji”. | Zachowaj opis zgłaszanych trudności, bez oceny moralnej. |
+
+W ćwiczeniu z czterema fikcyjnymi zapisami dwie osoby zgłaszają poprawę organizacji dnia, jedna brak zmian, jedna nie odpowiedziała. Wśród trzech odpowiadających udział poprawy wynosi 2/3 = 66,7%, a w całej czwórce 2/4 = 50% ma udokumentowaną poprawę. Nie imputujemy brakującej odpowiedzi. Przygotuj krótką notatkę dla zespołu z oddzielnymi polami: opis trudności, czas, perspektywa osoby, pytanie do klinicysty. Nie zmieniaj leczenia.
+
+[Interaktywna plansza H5P](materialy/10_09_obciazenie_i_dobrostan.h5p): cztery pola infografiki, animowane etapy i trzy pytania decyzyjne. Alternatywa tekstowa: powyższe karty. Niezależna recenzja i test renderowania otwarte.
+
 ## Bibliografia
 
 1. NICE. Medicines adherence: involving patients in decisions about prescribed medicines and supporting adherence. CG76. https://www.nice.org.uk/guidance/cg76
@@ -77,4 +94,6 @@ Fikcyjny pacjent obawia się, że powiedzenie o zmęczeniu lub pogorszeniu nastr
 4. Endocrine Society. Primary Adrenal Insufficiency Guideline Resources. https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency
 5. Pacjent.gov.pl. Pomoc psychiatryczna i leczenie uzależnień. https://pacjent.gov.pl/pomoc-psychiatryczna-i-leczenie-uzaleznien
 
-Sprawdzenie źródeł: 24.12.2026. Materiał do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
+6. Hessler D, Fisher L, Strycker LA, Arean PA, Bowyer V. Causal and bidirectional linkages over time between depression and diabetes regimen distress in adults with type 2 diabetes. Diabetes Res Clin Pract. 2015;108(2):360–366. [PMID 25819480](https://pubmed.ncbi.nlm.nih.gov/25819480/), doi:10.1016/j.diabres.2014.12.017. EN; abstrakt badania pierwotnego, odczyt 29.12.2026.
+
+Sprawdzenie źródeł: 24.12.2026, uzupełnienie 29.12.2026. Materiał do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
