@@ -83,6 +83,23 @@ Instrukcja Kongregacji Nauki Wiary o modlitwach w intencji uzdrowienia z 2000 ro
 
 W 20 fikcyjnych zaproszeniach 14 wskazuje dobrowolność, 12 nie obiecuje wyniku zdrowotnego, dziewięć spełnia oba warunki. Oba: 45%; tylko dobrowolność: pięć; tylko brak obietnicy: trzy; żadne: trzy. Opracuj dwa zaproszenia, w których osoba zna cel i może odmówić bez utraty pomocy. Wskaż kompetentny kontakt do rozstrzygnięcia pytań liturgicznych. Nie oceniaj stanu duchowego uczestników. H5P pozostaje powiązany.
 
+## 7. Pracownia E. Nadzieja i właściwy czas rozmowy duszpasterskiej
+
+KKK 1514–1515 [6] wyjaśniają, że namaszczenie chorych nie jest zastrzeżone wyłącznie dla osób znajdujących się w ostatnich chwilach życia. Katechizm omawia poważną chorobę lub starość jako okoliczności właściwego czasu oraz możliwość ponownego przyjęcia sakramentu w przewidzianych sytuacjach. Nie należy jednak zastępować rozmowy z duszpasterzem samodzielnym ustalaniem, czy konkretny stan zdrowia spełnia przesłanki. Wierny może potrzebować zarówno pocieszenia religijnego, jak i zwykłego ludzkiego wsparcia; nie musi publicznie objaśniać swojej historii zdrowotnej. Towarzyszący może pomóc w kontakcie z właściwym duszpasterzem, jeśli osoba tego pragnie. Nadzieja nie uzasadnia odraczania opieki medycznej ani wywierania nacisku na przyjęcie praktyki religijnej.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź wzorcowa |
+|---|---|---|
+| NU19 | Rodzina utożsamia każdy taki kontakt z zapowiedzią śmierci. | Spokojnie wyjaśnij zakres nauczania i zaproponuj rozmowę z duszpasterzem. |
+| NU20 | Osoba martwi się, że nie może ponownie poprosić o rozmowę. | Uszanuj prośbę; szczegóły pozostaw właściwemu duszpasterzowi. |
+| NU21 | Organizator żąda pełnego opisu choroby przed przekazaniem kontaktu. | Nie zbieraj zbędnych danych. |
+| NU22 | Uczestnika przekonuje się groźbą, by wyraził zgodę. | Nie wywieraj presji; szanuj wolność. |
+| NU23 | Wspólnota uważa wizytę za dowód wyleczenia. | Rozdziel wymiar duszpasterski od oceny zdrowia. |
+| NU24 | Nagłe pogorszenie ma być przeczekane do przybycia duszpasterza. | W realnym zagrożeniu natychmiast wezwij 112/999. |
+
+### Stacja F. Metryka uzgodnionego wsparcia
+
+W fikcyjnym modelu 20 kart 14 opisuje preferencję osoby, 13 uzgodniony kontakt, dziewięć oba. Oba: 45%; tylko preferencja: pięć; tylko kontakt: cztery; żadne: dwa. Sporządź komunikat, który nie sugeruje rozpoznania ani nie rozstrzyga warunków przyjęcia sakramentu. Prowadzący sprawdza poprawność odwołania do KKK, poszanowanie odmowy i uczciwość obietnic. Nie ocenia wiary osoby. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1520–1523. [The Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN.
@@ -92,3 +109,5 @@ W 20 fikcyjnych zaproszeniach 14 wskazuje dobrowolność, 12 nie obiecuje wyniku
 4. KKK 1500–1505. [Foundations in the Economy of Salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.index.html), EN, odczyt 29.12.2026. Odsyłacze bez odtwarzania obrzędów.
 
 5. Kongregacja Nauki Wiary. [Instruction on Prayers for Healing](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20001123_istruzione_en.html), 2000, wprowadzenie i art. 1–2, EN, odczyt 29.12.2026. Odsyłacz do dokumentu, bez reprodukcji obrzędów.
+
+6. KKK 1514–1515. [Who receives and who administers this sacrament?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji obrzędów; recenzja teologiczna i pastoralna otwarta.
