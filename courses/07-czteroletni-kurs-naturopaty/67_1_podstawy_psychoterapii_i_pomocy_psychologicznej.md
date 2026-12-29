@@ -68,6 +68,23 @@ Uczestnik otrzymuje niepełną, fikcyjną kartę miejsc wsparcia. Na oficjalnych
 
 20 punktów: kompetencje, komunikacja, bezpieczeństwo, ścieżka kontaktu, dokumentacja (po 4). Minimum 15/20, brak błędu krytycznego (opóźnienie pomocy w zagrożeniu życia, przymus zwierzeń, samodzielna diagnoza, zalecenie zmiany leków). Wynik opisuje osiągnięcie celów lekcji, nie zdolność do udzielania świadczeń psychoterapeutycznych.
 
+## 8. Pracownia D. Wsparcie skoncentrowane na osobie, a nie na etykiecie
+
+WHO w wytycznych dotyczących środowiskowych usług zdrowia psychicznego [6] przedstawia modele oparte na prawach człowieka i potrzebach osoby. Pakiet dotyczący wsparcia rówieśniczego [7] jest odrębnym materiałem organizacji takich usług. Wsparcie rówieśnicze, życzliwa obecność i psychoterapia nie stanowią jednej kategorii kwalifikacji zawodowych. Potrzeba rozmowy nie upoważnia do zbierania intymnych informacji, obiecywania diagnozy ani decydowania za osobę. W modelu kursowym porównujemy wyłącznie jakość informacji, sposób poszanowania preferencji i możliwość dotarcia do właściwego wsparcia. Nie przeprowadzamy interwencji terapeutycznych i nie wyciągamy wniosków o stanie psychicznym uczestników.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PY1 | Uczestnika opisano jako diagnozę, pomijając jego potrzeby. | Opisz konkretną potrzebę bez etykiety. |
+| PY2 | Oferta grupy wsparcia została uznana za równoważną psychoterapii. | Rozdziel formy pomocy i kwalifikacje. |
+| PY3 | Nieznany termin konsultacji nazwano zagwarantowanym. | Zachowaj status niepotwierdzony. |
+| PY4 | Osoba odmawia rozmowy o życiu prywatnym. | Nie wymuszaj zwierzeń; dostępna alternatywa. |
+| PY5 | Zgłoszenie potrzeby utożsamiono z zgodą na udostępnienie danych. | Rozdziel zakres pomocy i uprawnienie do przekazania. |
+| PY6 | Scenariusz dotyczy bezpośredniego zagrożenia życia. | W sytuacji faktycznego zagrożenia wezwać 112, nie opóźniać pomocy. |
+
+W 20 fikcyjnych kartach 14 ma określoną preferencję osoby, 12 potwierdzony dostępny kontakt, dziewięć oba. Oba: 45%; tylko preferencja: pięć; tylko kontakt: trzy; żadne: trzy. To kontrola dokumentacji, nie ocena skuteczności pomocy. Przygotuj krótkie neutralne zdanie o niewiadomej i alternatywnej formie informacji.
+
+[H5P: cztery pola pomocy psychologicznej](h5p/67_01_cztery_pola_pomocy_psychologicznej.h5p) — cztery klikane pola, wybór etapów, animacja GIF, trzy decyzje i indywidualne objaśnienia. Alternatywa: karty PY1–PY6. Autorski pakiet content-only, renderowanie i Moodle do sprawdzenia.
+
 ## Bibliografia
 
 1. WHO. Brief structured psychological treatment for adults with depression. https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/depression/brief-structured-psychological-treatment
@@ -76,4 +93,7 @@ Uczestnik otrzymuje niepełną, fikcyjną kartę miejsc wsparcia. Na oficjalnych
 4. Pacjent.gov.pl. Psychoterapia. https://pacjent.gov.pl/psychoterapia
 5. Pacjent.gov.pl. Centra Zdrowia Psychicznego – zmiany. https://pacjent.gov.pl/aktualnosc/centra-zdrowia-psychicznego-zmiany
 
-Źródła sprawdzono 24.12.2026. Opracowanie czteroletniego kursu, wymagające niezależnej recenzji psychologiczno-klinicznej i próbnego importu Moodle.
+6. WHO. [Guidance on community mental health services: Promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025707), 2021, EN.
+7. WHO. [Peer support mental health services](https://www.who.int/publications/i/item/9789240025783), 2021, EN. Odczyt obu 29.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+Źródła sprawdzono 24 i 29.12.2026. Cel rozbudowy 2500–3500 słów. Opracowanie czteroletniego kursu, wymagające niezależnej recenzji psychologiczno-klinicznej i próbnego importu Moodle.
