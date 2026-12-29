@@ -109,6 +109,21 @@ Karregat i wsp. [6] zaprosili 2239 lekarzy podstawowej opieki w Holandii do bada
 
 457/2239 ≈ 20,4% odpowiedzi; 1613/457 ≈ 3,53 ocen na odpowiadającego. Średnia nie oznacza, że każdy wykonał tę samą liczbę ocen. W syntetycznej karcie wskaż jednostkę analizy, źródło oceny i niewiadomą. H5P pozostaje powiązany.
 
+## Stacja I. Zgodność odstępów i wykrywanie kategorii rytmu
+
+Haverkamp i wsp. [7] porównywali zapisy jednoodprowadzeniowe z urządzenia współpracującego ze smartfonem z innymi danymi EKG. Badanie obejmowało 144 osoby, w tym 94 pacjentów objętych standardowym nadzorem z wykorzystaniem dwunastoodprowadzeniowego EKG. W abstrakcie raportowano brak istotnych różnic w niektórych porównywanych parametrach czasowych. W rozdzielaniu kategorii rytmów patologicznych od zatokowych podano czułość 0,75 oraz swoistość 0,97; dla odrębnej kategorii migotania przedsionków analizowano 11 osób, u których wystąpiła ta cecha. Nie należy przenosić wyniku jednej kategorii na wszystkie zaburzenia rytmu. Brak istotnej różnicy w parametrze czasowym nie dowodzi zamienności całych metod. Wynik zapisu nie zastępuje indywidualnej oceny przyczyny objawu ani właściwej pomocy przy zagrożeniu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RZ37 | 144 osoby i 94 osoby dodano jako dwa odrębne zbiory. | Druga liczba jest podgrupą pierwszej. |
+| RZ38 | Wynik klasyfikacji jednej kategorii przypisano wszystkim rytmom. | Zachowaj definicję i mianownik. |
+| RZ39 | Brak istotności porównania odstępu nazwano pełną zamiennością urządzeń. | Nie wynika to z pojedynczego parametru. |
+| RZ40 | Jeden zapis uznano za dowód braku przyczyn objawu. | Nie rozstrzygaj w ten sposób przyczyny. |
+| RZ41 | Nieczytelny zapis opisano jako prawidłowy. | Zachowaj status nieoceniony. |
+| RZ42 | Wysłanie zapisu zastępuje kontakt ratunkowy. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+W fikcyjnym modelu 20 kart opisuje 12 porównań z potwierdzonym odniesieniem i osiem bez niego. Udział potwierdzonego odniesienia to 60%; nie jest to czułość metody. Zapisz rodzaj urządzenia, wersję, status i zakres porównania. Nie wykonujemy pomiarów ani interpretacji rytmu. H5P pozostaje powiązany.
+
 [Plansza H5P](roznicowanie_objawow.h5p) — cztery klikalne pola, wybór etapów, animacja, trzy pytania decyzyjne. Alternatywa tekstowa: tabela RZ1–RZ6. Renderowanie i Moodle do sprawdzenia.
 
 ## Źródła
@@ -124,3 +139,5 @@ Karregat i wsp. [6] zaprosili 2239 lekarzy podstawowej opieki w Holandii do bada
 5. Cho GW, Almeida SO, Gang ES, et al. Performance and Integration of Smartphone Wireless ECG Monitoring into the Enterprise Electronic Health Record: First Clinical Experience. Clin Med Insights Case Rep. 2022;15:11795476211069194. [PMID 35095284](https://pubmed.ncbi.nlm.nih.gov/35095284/), EN, abstrakt odczytano 29.12.2026.
 
 6. Karregat EPM, Himmelreich JCL, Lucassen WAM, et al. Evaluation of general practitioners' single-lead electrocardiogram interpretation skills: a case-vignette study. Fam Pract. 2021;38:70–75. [PMID 32766703](https://pubmed.ncbi.nlm.nih.gov/32766703/), EN, abstrakt odczytano 29.12.2026.
+
+7. Haverkamp HT, Fosse SO, Schuster P. Accuracy and usability of single-lead ECG from smartphones — A clinical study. Indian Pacing Electrophysiol J. 2019;19(4):145–149. [PMID 30794928](https://pubmed.ncbi.nlm.nih.gov/30794928/), doi:10.1016/j.ipej.2019.02.006; EN, abstrakt odczytano 29.12.2026.
