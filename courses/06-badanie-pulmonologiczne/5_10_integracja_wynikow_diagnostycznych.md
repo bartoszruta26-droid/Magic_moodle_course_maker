@@ -111,6 +111,23 @@ Singh i wsp. [6] analizowali elektroniczne powiadomienia o wynikach badań obraz
 
 Rachunek: 1196/123 638 ≈ 0,97% dotyczy wygenerowanych alertów; 217/1196 ≈ 18,1% dotyczy braku odczytu, a 92/1196 ≈ 7,7% braku dalszej czynności w określonym horyzoncie. Bez danych o części wspólnej nie obliczamy łącznego odsetka. Zapisz trzy różne definicje i granicę wniosku. H5P pozostaje powiązany; nie kontaktujemy się z rzeczywistymi podmiotami ani nie interpretujemy obrazów.
 
+
+## 8.3. Pracownia: alert laboratoryjny i udokumentowana reakcja
+
+W osobnej analizie Singh i wsp. [7] dotyczącej czterech wybranych rodzajów wyników laboratoryjnych z 2008 r. 1163 spośród 78 158 badań wygenerowało alerty. Wśród nich 119 nie miało potwierdzonego odczytu, a 79 nie miało odnotowanej reakcji w horyzoncie przyjętym przez autorów. Badanie wykorzystuje podobny kontekst organizacyjny i częściowo pokrywający się okres z analizą wyników obrazowych [6]. Nie sumujemy tych prób jako niezależnych populacji pacjentów. Analiza dotyczyła wyników nieprawidłowych niezagrażających bezpośrednio życiu, nie wyłącznie badań pulmonologicznych. Nie wynika z niej bezpieczny termin czekania na reakcję. Statystyczny brak wykazanej różnicy między odczytanymi i nieodczytanymi alertami pod względem terminowości dalszej czynności nie dowodzi ich równoważności.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| IW13 | 78 158 badań nazwano liczbą nieodczytanych powiadomień. | Rozdziel liczbę badań i alertów. |
+| IW14 | 79 przypadków braku reakcji nazwano potwierdzoną szkodą. | Punkt końcowy dotyczył udokumentowanej reakcji. |
+| IW15 | Wynik bez potwierdzenia nazwano prawidłowym. | Zachowaj status nieustalony. |
+| IW16 | Obie publikacje uznano za niezależne kohorty pacjentów. | Sprawdź wspólny kontekst i okres. |
+| IW17 | Brak istotności statystycznej uznano za równoważność. | Nie są to równoważne wnioski. |
+| IW18 | Ustalono oczekiwanie w nagłym zagrożeniu na podstawie okresu badania. | W realnym zagrożeniu natychmiastowa pomoc ma pierwszeństwo. |
+
+119/1163 ≈ 10,2%; 79/1163 ≈ 6,8%. To dwa różne wskaźniki. W fikcyjnym modelu 20 komunikatów 15 potwierdzono, 12 ma udokumentowaną reakcję, dziewięć oba. Oba: 45%, brak obu: 2. Uczestnik rozdziela statusy, źródła i ograniczenia; bez interpretacji wyników klinicznych. H5P pozostaje powiązany.
+
+
 ## 9. Źródła
 
 1. Stanojevic S i wsp. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60:2101499. https://publications.ersnet.org/content/erj/60/1/2101499
@@ -121,5 +138,7 @@ Rachunek: 1196/123 638 ≈ 0,97% dotyczy wygenerowanych alertów; 217/1196 ≈ 1
 5. AHRQ. 2024 Results for the SOPS Diagnostic Safety Supplemental Item Set for Medical Offices. [Wykres 2, s. 10](https://www.ahrq.gov/sites/default/files/wysiwyg/sops/surveys/medical-office/medical-office-diagnostic-safety-database-report-2024.pdf#page=14). EN, odczyt 29.12.2026; odsyłacz do raportu, bez reprodukcji ankiety.
 
 6. Singh H, Thomas EJ, Mani S, et al. Timely follow-up of abnormal diagnostic imaging test results in an outpatient setting: are electronic medical records achieving their potential? Arch Intern Med. 2009;169(17):1578–1586. [PMID 19786677](https://pubmed.ncbi.nlm.nih.gov/19786677/), doi:10.1001/archinternmed.2009.263. EN; abstrakt badania pierwotnego odczytano 29.12.2026.
+
+7. Singh H, Thomas EJ, Sittig DF, et al. Notification of abnormal lab test results in an electronic medical record: do any safety concerns remain? Am J Med. 2010;123(3):238–244. [PMID 20193832](https://pubmed.ncbi.nlm.nih.gov/20193832/), EN, abstrakt odczytano 29.12.2026.
 
 Dostęp: 24 i 29.12.2026. Do recenzji klinicznej i walidacji importu Moodle.
