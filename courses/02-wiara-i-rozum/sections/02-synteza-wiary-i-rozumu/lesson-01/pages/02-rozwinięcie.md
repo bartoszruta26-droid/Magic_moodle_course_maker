@@ -208,6 +208,12 @@ Zadanie końcowe: napisz poprawioną odpowiedź na kartę R2, następnie zapisz 
 
 **Wariant tekstowy:** wybierz kartę z kroku 7 lub 12. Zapisz zdanie, typ błędu, zmianę i pozostające pytanie. W osobnej kolumnie umieść uzasadnienie poprawki. Wzajemna recenzja dotyczy wyłącznie tekstu i nie wymaga ujawniania własnych przekonań. Pakiet zachowuje infografikę, slajdy i animację oraz dotychczasowe klucze; dostępność i odtwarzanie w Moodle wymagają pilotażu.
 
+## Krok 14. Trzy granice analogii — informacja zwrotna
+
+W [mapie analogii](../h5p/mapa_analogii.h5p) trzy pytania pokazują odrębne granice wnioskowania: podobieństwo nie jest tożsamością wszystkich cech, zrozumienie argumentu nie jest akceptacją przesłanek, a rozstrzygnięcie jednego zarzutu nie dowodzi wszystkich tez. Po każdej decyzji przeczytaj informację zwrotną i napisz jedno zdanie, które zachowuje właściwy zakres wniosku. Przy błędnym wyborze odnotuj, która cecha obrazu, przesłanka lub podzakres odpowiedzi została bez racji rozszerzona.
+
+Wersja tekstowa: wybierz obraz światła, przykład sporu o przesłankę i jeden zarzut. Każdy opracuj w czterech polach: co wolno wywnioskować, czego jeszcze nie wiadomo, jaka racja jest potrzebna oraz jak sformułować korektę. Prowadzący ocenia argument, nie osobę. Zachowano wszystkie klucze, obrazy, slajdy i GIF. Odtwarzanie oraz dostępność Moodle wymagają niezależnego testu.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa Theologiae I, q. 1, a. 8. https://www.newadvent.org/summa/1001.htm
