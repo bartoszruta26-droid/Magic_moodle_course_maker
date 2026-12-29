@@ -150,6 +150,21 @@ Roy i wsp. [10] porównali wyniki kwestionariusza BDI i ocenę według kryterió
 
 38,8% − 29,2% = 9,6 punktu procentowego różnicy udziałów w tej próbie. W syntetycznej tabeli 20 kart 12 ma kategorię A, 10 kategorię B, siedem obie; co najmniej jedna kategoria: 15/20. Nie są to dane publikacji. Sporządź metrykę wersji narzędzia, mianownika i granic wniosku. H5P pozostaje powiązany.
 
+## 12. Warsztat I. Spójność wewnętrzna nie jest trafnością rozpoznania
+
+Krzemińska i Bąk [12] przeprowadzili adaptację językową DDS i ocenę jej właściwości w grupie 336 dorosłych objętych opieką diabetologiczną. Przeciętny wiek uczestników wynosił 59,13 roku. W podskali odnoszącej się do obciążenia związanego z planem leczenia współczynnik alfa Cronbacha wyniósł 0,614. Ta miara opisuje powiązanie odpowiedzi na pozycje w danej próbie; nie opisuje odsetka prawidłowych rozpoznań, nie przesądza o trafności treści ani o stabilności wyniku podczas ponownego pomiaru. Właściwości tłumaczenia należy oceniać dla konkretnej populacji, języka, wersji i celu. Nie utożsamiamy wyniku podskali z oceną zachowania, winą czy rozpoznaniem zaburzenia psychicznego.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| HT31 | Alfa 0,614 przedstawiona jako 61,4% poprawnych diagnoz. | To miara spójności wewnętrznej, nie dokładność rozpoznania. |
+| HT32 | Wynik jednej podskali przypisano całemu narzędziu. | Zachowaj poziom agregacji i nazwę podskali. |
+| HT33 | Wyniki z poradni dorosłych zastosowano do dzieci. | Ogranicz interpretację do zbadanej populacji. |
+| HT34 | Przetłumaczony formularz zmodyfikowano bez oznaczenia wersji. | Nie utożsamiaj zmienionego formularza z walidowaną wersją. |
+| HT35 | Podano samą wartość alfa bez liczby uczestników i konstruktu. | Uzupełnij metrykę źródła, grupy i ocenianej cechy. |
+| HT36 | Trudność organizacyjną uznano za niechęć do współpracy. | Zachowaj neutralną relację, bez oceniania osoby. |
+
+W symulacji redakcyjnej publikację A opisano na podstawie 30 kart, z czego 20 ma zapis wersji, 18 ma nazwę podskali, a 14 oba pola. Kompletność obu pól to 14/30, czyli 46,7%. Do wyjaśnienia pozostaje sześć kart tylko z wersją, cztery tylko z podskalą i sześć bez obu pól. Nie obliczamy tu współczynnika alfa, ponieważ brak danych pozycji. Uczestnik przygotowuje recenzję dwuosobową na kartach fikcyjnych, rozdzielając sprawdzalność dokumentacji od właściwości narzędzia. Nie stosuje kwestionariusza na uczestnikach ani nie formułuje zaleceń terapeutycznych.
+
 ## Bibliografia
 
 1. NICE. Medicines adherence: involving patients in decisions about prescribed medicines and supporting adherence. CG76. https://www.nice.org.uk/guidance/cg76
@@ -168,5 +183,7 @@ Roy i wsp. [10] porównali wyniki kwestionariusza BDI i ocenę według kryterió
 
 10. Roy M, Sengupta N, Sahana PK, et al. Type 2 diabetes and influence of diabetes-specific distress on depression. Diabetes Res Clin Pract. 2018;143:194–198. [PMID 30009934](https://pubmed.ncbi.nlm.nih.gov/30009934/), EN.
 11. [Cut-off points for Polish-language versions of depression screening tools among patients with Type 2 diabetes](https://pubmed.ncbi.nlm.nih.gov/32571669/), PMID 32571669, EN, badanie polskie. Oba abstrakty odczytano 29.12.2026; bez reprodukcji narzędzi.
+
+12. Krzemińska S, Bąk E. Psychometric properties of the Polish version of the Diabetes Distress Scale (DDS). Psychol Res Behav Manag. 2021;14:1149–1156. [PMID 34377037](https://pubmed.ncbi.nlm.nih.gov/34377037/), doi:10.2147/PRBM.S320675. EN, abstrakt badania polskiego odczytano 29.12.2026.
 
 Sprawdzenie źródeł: 24.12.2026, uzupełnienie 29.12.2026. Materiał do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
