@@ -67,6 +67,12 @@ Daneshjou i wsp. [12] ocenili modele rozpoznawania obrazów na zbiorze DDI, obej
 
 W [stacjach L–M](praktyka.md#stacja-l-reprezentatywność-i-zakres-oceny) analizujemy jedynie opublikowane wnioski i abstrakcyjne rekordy z kodami A oraz B. Nie pobieramy zdjęć klinicznych, nie klasyfikujemy pigmentacji ludzi, nie budujemy ani nie stosujemy narzędzia diagnostycznego.
 
+## 5.3.9. Reprezentatywność podręczników i zakres materiału dydaktycznego
+
+Louie i Wilkes [14] przeanalizowały 4146 ilustracji pochodzących z czterech wybranych podręczników medycznych. W badanej puli 74,5% obrazów zaklasyfikowano jako przedstawiające jasny odcień skóry, 21% jako pośredni, a 4,5% jako ciemny. Autorzy wskazali, że rozkład na poziomie całego podręcznika może ukrywać braki na poziomie poszczególnych rozdziałów i tematów. Badanie opisuje reprezentację w określonym materiale, nie częstość występowania chorób, nie indywidualne rozpoznania ani bezpośrednio skuteczność nauczania.
+
+Ocena dostępności tematu wymaga równoczesnego uwzględnienia źródeł, zakresu ilustracji oraz tego, czy opisy tekstowe zawierają ograniczenia interpretacji. Samo dodanie pojedynczego obrazu nie udowadnia zrównoważenia całej kolekcji. W naszej [pracowni N–O](praktyka.md#stacja-n-audyt-materiału-dydaktycznego) analizujemy wyłącznie liczebności i abstrakcyjne rekordy. Nie kopiujemy zdjęć pacjentów, nie przypisujemy własnych etykiet pigmentacji ludziom, nie analizujemy obrazów rzeczywistych osób.
+
 ## Źródła
 
 1. DermNet. [Skin pigmentation problems](https://dermnetnz.org/topics/skin-pigmentation-problems), EN, wprowadzenie.
@@ -87,5 +93,7 @@ W [stacjach L–M](praktyka.md#stacja-l-reprezentatywność-i-zakres-oceny) anal
 
 12. Daneshjou R, Vodrahalli K, Novoa RA i wsp. Disparities in dermatology AI performance on a diverse, curated clinical image set. Sci Adv. 2022;8:eabq6147. doi:10.1126/sciadv.abq6147. [PMID 35960806](https://pubmed.ncbi.nlm.nih.gov/35960806/), EN, publikacja badawcza.
 13. [Checklist for Evaluation of Image-Based Artificial Intelligence Reports in Dermatology: CLEAR Derm Consensus Guidelines](https://pubmed.ncbi.nlm.nih.gov/34851366/), EN, konsensus, odczyt 29.12.2026; odsyłacze bez pobierania zbiorów fotografii lub reprodukcji dokumentów.
+
+14. Louie P, Wilkes R. Representations of race and skin tone in medical textbook imagery. Soc Sci Med. 2018;202:38–42. [PMID 29501717](https://pubmed.ncbi.nlm.nih.gov/29501717/), DOI 10.1016/j.socscimed.2018.02.023, EN, odczyt 29.12.2026. Odsyłacz do badania, bez kopiowania ilustracji podręczników.
 
 Odczyt 29.12.2026; odsyłacze bez reprodukcji zdjęć klinicznych. Cel 2500–3500 słów, niezależna recenzja i test Moodle otwarte.

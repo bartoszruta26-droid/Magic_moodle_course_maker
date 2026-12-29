@@ -97,3 +97,18 @@ W fikcyjnym zbiorze 10 zgłoszeń osiem zawiera informację o dacie zauważenia 
 ## Stacja M. Dwa modelowe mianowniki
 
 W zbiorze fikcyjnym A poprawnie opisano 90/100 rekordów, w B 6/10; łączny wynik 96/110 ≈ 87,3% maskuje różnicę 90% i 60%. To wyłącznie ilustracja matematyczna, nie wyniki publikacji [12], ani miara kliniczna. Kursant zapisuje jednostkę, zakres, mianowniki i niepewność (8 pkt). Nie przypisujemy kodów ludziom, nie używamy modeli diagnostycznych. H5P pozostaje powiązany.
+
+## Stacja N. Audyt materiału dydaktycznego
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PI37 | Liczbę 4146 ilustracji nazwano liczbą przebadanych pacjentów. | Jednostką jest ilustracja, nie unikalna osoba. |
+| PI38 | Wskaźnik całego podręcznika przeniesiono na każdy rozdział. | Rozdziel analizę zbiorczą, rozdziały i podtematy. |
+| PI39 | Odsetek obrazów uznano za częstość choroby. | Oddziel reprezentację edukacyjną od epidemiologii. |
+| PI40 | Brak określonego materiału zinterpretowano jako brak występowania zjawiska. | Zapisz lukę kolekcji i granicę wniosku. |
+| PI41 | Dodanie jednej ilustracji nazwano gwarancją wiedzy klinicznej uczniów. | Dostępność materiału i wyniki uczenia wymagają odrębnej oceny. |
+| PI42 | Projekt używa fotografii bez udokumentowanej licencji. | Nie kopiować; wybrać autorski abstrakcyjny schemat lub legalny odsyłacz. |
+
+## Stacja O. Rachunek zakresu
+
+Podane w publikacji 74,5 + 21 + 4,5 = 100%. Nie wyprowadzamy dokładnej liczebności kategorii z zaokrąglonych udziałów. W modelowym katalogu 30 ilustracji, 12 ma pełną metrykę licencyjną i opis alternatywny. Udział 40% opisuje kompletność dokumentacji, nie reprezentację ani skuteczność kliniczną. Uczestnik proponuje plan opisu brakujących metryk, nie wyszukuje zdjęć osób. Oceniane są jednostka, kontekst źródła, ograniczenia i poprawna arytmetyka. H5P pozostaje powiązany.

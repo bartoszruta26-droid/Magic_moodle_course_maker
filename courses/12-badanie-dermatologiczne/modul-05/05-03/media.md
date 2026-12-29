@@ -15,3 +15,5 @@ Odczyt 28.12.2026.
 - [DermNet, Drug-induced skin pigmentation](https://dermnetnz.org/topics/drug-induced-pigmentation) oraz [EMA, Reporting suspected side effects](https://www.ema.europa.eu/en/about-us/what-we-do/safety-medicines/reporting-suspected-side-effects), EN, stacje J–K, odczyt 29.12.2026; odsyłacze do wydawców bez reprodukcji zdjęć.
 
 - [Daneshjou i wsp., 2022](https://pubmed.ncbi.nlm.nih.gov/35960806/) i [CLEAR Derm](https://pubmed.ncbi.nlm.nih.gov/34851366/), EN, stacje L–M: reprezentatywność danych i ocena zakresu modeli. Odczyt 29.12.2026; odsyłacze bez pobierania obrazów klinicznych.
+
+- [Louie i Wilkes, 2018](https://pubmed.ncbi.nlm.nih.gov/29501717/), EN, stacje N–O: reprezentacja w podręcznikach, różne poziomy agregacji, odczyt 29.12.2026. Odsyłacz bez reprodukcji fotografii.
