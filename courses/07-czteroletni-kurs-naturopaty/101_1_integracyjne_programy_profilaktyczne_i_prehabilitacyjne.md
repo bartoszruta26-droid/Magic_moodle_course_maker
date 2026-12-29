@@ -97,6 +97,28 @@ W parach sporządź dwuzdaniowy wniosek: co publikacja wykazała, czego nie rozs
 
 [Porównaj populację, komparator, wynik i niepewność](101_1_integracyjne_programy_profilaktyczne_i_prehabilitacyjne_porownanie_badan.h5p) — cztery aktywne obszary, animacja kolejności analizy, trzy pytania z informacją zwrotną. Alternatywa tekstowa: tabela A–F powyżej. Pakiet do testu importu, niepotwierdzony jeszcze w Moodle.
 
+## 6B. Laboratorium EBM: względna i bezwzględna różnica ryzyka
+
+W odrębnym, randomizowanym badaniu z dwóch holenderskich ośrodków [6] uczestniczyło 57 osób zakwalifikowanych do operacji jelita grubego, z podwyższonym ryzykiem powikłań. W grupie przygotowania przedoperacyjnego powikłania wystąpiły u 12/28 osób, w grupie zwykłej opieki u 21/29. Względne ryzyko wynosiło 0,59 (95% CI 0,37–0,96). Są to wyniki konkretnej próby, nie uniwersalny efekt programu prewencji. Nie kopiujemy ćwiczeń ani nie wyznaczamy dawki aktywności pacjentowi; omawiamy wyłącznie dowody naukowe.
+
+| Pole | Obliczenie w materiale badawczym | Znaczenie |
+|---|---:|---|
+| Ryzyko w grupie interwencji | 12/28 = 42,86% | Osoby z powikłaniami w tej grupie. |
+| Ryzyko w grupie kontrolnej | 21/29 = 72,41% | Osoby z powikłaniami w grupie odniesienia. |
+| Różnica bezwzględna | 72,41 − 42,86 = 29,55 p.p. | Różnica surowych odsetków grup. |
+| Względna redukcja | 1 − 0,59 = 0,41 | Około 41% w odniesieniu do ryzyka kontrolnego, nie 41 p.p. |
+
+| Karta | Pomyłka | Wzorcowy zapis |
+|---|---|---|
+| PB1 | Różnicę 29,55 p.p. nazwano względną redukcją. | Rozróżnij obie miary i jednostki. |
+| PB2 | RR 0,59 nazwano 59% osób bez powikłań. | Iloraz dwóch ryzyk, nie odsetek bez zdarzenia. |
+| PB3 | Przedział 0,37–0,96 pominięto. | Pokaż zakres niepewności oszacowania. |
+| PB4 | Grupę 57 osób uznano za reprezentatywną dla wszystkich operacji. | Zapisz cel rekrutacji i miejsca badania. |
+| PB5 | Liczbę osób z powikłaniami uznano za całkowitą liczbę zdarzeń. | Jedna osoba może mieć wiele zdarzeń. |
+| PB6 | Wynik uznano za gwarancję indywidualnej korzyści. | Nie przewiduje wyniku u konkretnej osoby. |
+
+W parach opracuj notatkę dla koordynatora zawierającą dwa rodzaje miar, populację, zakres niepewności i jedno pytanie o warunki organizacyjne. Porównaj z PREHAB i Carli bez uśredniania różnie zdefiniowanych punktów końcowych. Karta jest narzędziem interpretacji publikacji, nie zaleceniem klinicznym. H5P porównania badań pozostaje dostępny.
+
 ## 7. Bibliografia
 
 1. Pacjent.gov.pl. Program Moje Zdrowie [Internet; cyt. 24 XII 2026]. Dostępne: https://pacjent.gov.pl/program-moje-zdrowie/
@@ -105,5 +127,7 @@ W parach sporządź dwuzdaniowy wniosek: co publikacja wykazała, czego nie rozs
 4. Molenaar CJL, Minnella EM, Coca-Martinez M, et al. Effect of multimodal prehabilitation on reducing postoperative complications and enhancing functional capacity following colorectal cancer surgery: the PREHAB randomized clinical trial. JAMA Surg. 2023. Dostępne: https://jamanetwork.com/journals/jamasurgery/fullarticle/2803109
 
 5. Carli F, Bousquet-Dion G, Awasthi R, et al. Effect of multimodal prehabilitation vs postoperative rehabilitation on 30-day postoperative complications for frail patients undergoing resection of colorectal cancer: a randomized clinical trial. JAMA Surg. 2020;155(3):233–242. doi:10.1001/jamasurg.2019.5474. https://pmc.ncbi.nlm.nih.gov/articles/PMC6990653/
+
+6. [Effects of Community-based Exercise Prehabilitation for Patients Scheduled for Colorectal Surgery With High Risk for Postoperative Complications: Results of a Randomized Clinical Trial](https://pubmed.ncbi.nlm.nih.gov/33443905/). Badanie pierwotne, EN; abstrakt odczytano 29.12.2026.
 
 Status: pierwsze praktyczne opracowanie podrozdziału 101.1; recenzja kliniczna i próba importu Moodle nadal wymagane.
