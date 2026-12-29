@@ -204,6 +204,25 @@ WHO w przewodniku MIM PS z 2016 r. [12] rozróżnia dane potrzebne do zrozumieni
 
 W 20 przykładowych raportach 16 wskazuje czas zdarzenia, 15 status następstwa, 13 oba. Oba: 65%; tylko czas: 3; tylko status: 2; brak obu: 2. Wskaźniki nie mierzą częstości szkody ani jakości całego transportu. Wykonaj kontrolę słownika pól przed zsumowaniem raportów z dwóch fikcyjnych placówek. Nie rozstrzygamy przyczyn, nie wykonujemy transportu, nie zgłaszamy zdarzeń rzeczywistych. H5P pozostaje powiązany.
 
+## 7.7. Pracownia J. Zgłoszenie zdarzenia a udokumentowana szkoda w badaniu prospektywnym
+
+W badaniu prospektywnym [14] przeanalizowano 688 osób transportowanych między placówkami, dla których dostępne były kompletne rejestry. Zdarzenie dotyczące bezpieczeństwa odnotowano w 16,7% transportów, natomiast szkodę związaną z opieką w 3,9% przypadków. Te miary nie są zamienne. Należy uwzględnić sposób rejestrowania zdarzeń, kryteria włączenia oraz ewentualne pominięcie niekompletnych dokumentów. Zaokrąglone wartości procentowe nie stanowią wystarczającego dowodu na dokładne liczebności każdej podkategorii. Autorzy analizowali związki między cechami transportu i wystąpieniem szkody, ale związek obserwacyjny nie pozwala samodzielnie przypisać przyczyny ani odpowiedzialności w indywidualnej sprawie.
+
+### Stacja J1. Dwa odrębne wskaźniki
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TR43 | 16,7% zgłoszeń opisano jako odsetek poszkodowanych. | Zachować definicje obu wyników. |
+| TR44 | 688 kompletnych rejestrów nazwano wszystkimi przeprowadzonymi transferami. | Ustalić przepływ danych i zakres włączenia. |
+| TR45 | Odsetki z publikacji przeniesiono na konkretną placówkę. | Uwzględnić różnice organizacji i metod. |
+| TR46 | Wystąpienie związku statystycznego uznano za dowód winy. | Nie przypisywać indywidualnej odpowiedzialności. |
+| TR47 | Brak pełnego raportu potraktowano jako potwierdzenie braku szkody. | Oznaczyć brak. |
+| TR48 | Wstępny audyt nazwano potwierdzeniem wdrożonej poprawy. | Rozdzielić pomiar wyjściowy, zmianę i ponowną ocenę. |
+
+### Stacja J2. Różne mianowniki
+
+W abstrakcyjnych 50 kartach 10 opisuje zgłoszenie, trzy potwierdzoną szkodę; wszystkie trzy należą do pierwszej kategorii. 10/50 = 20%, 3/50 = 6%, 3/10 = 30%. Miary dotyczą modelu, nie wyniku publikacji. Zapisz zakres, jednostkę, źródło i niewiadomą. Nie przeprowadzamy transportów, nie rozstrzygamy klinicznych wskazań i nie wysyłamy rzeczywistych zgłoszeń. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. Intensive Care Society. Guidance on the Transfer of the Critically Ill Adult. Wyd. 5. 2026. [Aktualizacja i publikacja](https://ics.ac.uk/resource/new-edition-of-the-guidance-on-the-transfer-of-the-critically-ill-adult-is-now-published.html).
@@ -225,5 +244,7 @@ W 20 przykładowych raportach 16 wskazuje czas zdarzenia, 15 status następstwa,
 
 12. WHO. Minimal Information Model for Patient Safety Incident Reporting and Learning Systems: User Guide. 2016. [S. 7, PDF 13](https://www.who.int/docs/default-source/patient-safety/who-his-sds-2016-22-eng.pdf#page=13), EN. Odczyt 29.12.2026; odsyłacz bez reprodukcji dokumentu.
 13. ICS/FICM. The Transfer of the Critically Ill Adult, wyd. 5, 2026. [Pkt 25.3, s. 58](https://www.ficm.ac.uk/sites/ficm/files/documents/2026-04/The%20Transfer%20Of%20The%20Critically%20Ill%20Adult_edition5_2026_FINALs.pdf#page=58). EN; odczyt 29.12.2026.
+
+14. Patient safety incidents during interhospital transport of patients: A prospective analysis. [PMID 28939279](https://pubmed.ncbi.nlm.nih.gov/28939279/), EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego bez reprodukcji procedur.
 
 Materiał dydaktyczny do niezależnej recenzji klinicznej, dostosowania do procedur lokalnych i próby importu Moodle.
