@@ -1110,5 +1110,22 @@ Poniższe pozycje stanowią punkt wyjścia do dalszej nauki. Wytyczne aktualizuj
 
 ---
 
+## 1.7.27. Pracownia epidemiologiczna. Populacja badana i grupa referencyjna
+
+Hollowell i wsp. [23] przedstawili wyniki badania NHANES III, przeprowadzonego w USA w latach 1988–1994. Oceniono dane 17 353 osób w wieku co najmniej 12 lat. Do grupy bez zgłaszanej choroby tarczycy, wola lub stosowania leków tarczycowych zaliczono 16 533 osoby. Dodatkowe kryteria wyłączenia pozwoliły wyodrębnić próbę referencyjną 13 344 osób. Nie są to trzy niezależne próby. W publikacji oszacowano częstość określonych kategorii niedoczynności tarczycy, lecz wartości historyczne nie stanowią aktualnej statystyki Polski ani kryteriów diagnostycznych. Rozróżnienie grup pomaga pojąć, dlaczego rozkład wyników zależy od sposobu doboru uczestników i definicji użytych przez badaczy.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| EP1 | Trzy liczebności dodano jako niezależne grupy respondentów. | Rozpoznaj kolejne podzbiory. |
+| EP2 | 13 344 osoby nazwano pełną pierwotną próbą. | Wskaż kryteria grupy referencyjnej. |
+| EP3 | Historyczny wynik przedstawiono jako aktualny w Polsce. | Potrzebne odrębne dane aktualne i lokalne. |
+| EP4 | Brak zgłoszonej choroby nazwano wykluczeniem każdej nieprawidłowości. | Rozróżnij kryteria zgłoszenia i oceny. |
+| EP5 | Populacyjny odsetek uznano za rozpoznanie u osoby. | Wymagana odpowiednia ocena kliniczna. |
+| EP6 | Zakres referencyjny nazwano zaleceniem leczenia. | Nie zastępuje kryteriów decyzji medycznej. |
+
+W abstrakcyjnym modelu 100 rekordów tworzy grupę początkową, 80 spełnia pierwsze kryterium, 60 także drugie. 60/100 = 60% początkowej próby; 60/80 = 75% podgrupy. Zachowaj mianowniki. [H5P: cztery pola częstości zaburzeń](h5p/01_07_cztery_pola_czestosci_zaburzen.h5p) zawiera klikalne pola, wybór etapów, animację GIF i trzy pytania; alternatywa EP1–EP6. Pakiet content-only, import i renderowanie otwarte.
+
+23. Hollowell JG, Staehling NW, Flanders WD, et al. Serum TSH, T(4), and thyroid antibodies in the United States population (1988 to 1994): National Health and Nutrition Examination Survey (NHANES III). J Clin Endocrinol Metab. 2002;87(2):489–499. [PMID 11836274](https://pubmed.ncbi.nlm.nih.gov/11836274/), EN, abstrakt odczytano 29.12.2026.
+
 **Koniec rozdziału 1.7.**  
 **Punkt następny według konspektu:** 1.8. Znaczenie interdyscyplinarności w endokrynologii.
