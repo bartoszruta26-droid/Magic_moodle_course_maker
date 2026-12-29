@@ -1,0 +1,63 @@
+# 102.2. Tradycja bizantyjska
+
+[Spis treści](course.md) · [102.1 Kościoły sui iuris](102_01_katolickie_koscioly_wschodnie_sui_iuris.md) · [H5P: cztery pola tradycji bizantyjskiej](h5p/102_02_cztery_pola_tradycji_bizantyjskiej.h5p)
+
+> Rekonstrukcja robocza do porównania z oryginalnym programem oraz niezależnej recenzji teologicznej, liturgicznej i kanonistycznej. Wszystkie sytuacje są fikcyjne. Nie rozstrzygamy przynależności osób, nie odgrywamy liturgii ani sakramentów. Cel 2500–3500 słów.
+
+## 1. Dziedzictwo konstantynopolitańskie
+
+Tradycja bizantyjska rozwinęła się wokół chrześcijaństwa w Konstantynopolu i przybierała rozmaite formy w kolejnych warunkach kulturowych. Papież Leon XIV podczas audiencji 16 grudnia 2026 r. [1] umieścił ją wśród pięciu głównych tradycji wschodnich. Omówił ich znaczenie w perspektywie dekretu Soboru Watykańskiego II *Orientalium Ecclesiarum*. Nie jest to wspólnota określona jednym językiem, jedną narodowością lub jednym miejscem zamieszkania. Termin odnosi się do dziedzictwa, które może być obecne w różnych Kościołach.
+
+W prawie wschodnich Kościołów katolickich CCEO 28 §1 odnosi obrządek do czterech współistniejących wymiarów dziedzictwa: liturgicznego, teologicznego, duchowego i dyscyplinarnego. W §2 wymieniono tradycję konstantynopolitańską obok aleksandryjskiej, antiocheńskiej, ormiańskiej i chaldejskiej [2]. Kanon 27 określa natomiast Kościół sui iuris. Różnica pomiędzy tymi pojęciami zapobiega traktowaniu wszystkich wspólnot bizantyjskich jako jednej jednostki kanonicznej. Odróżniamy również katolickie Kościoły wschodnie od Kościołów prawosławnych, zachowując szacunek dla wspólnych korzeni i odmienności wspólnot.
+
+## 2. Liturgia i sposób przeżywania wiary
+
+W tradycji bizantyjskiej nabożeństwa i ikonografia wyrażają treści teologiczne, nie są jedynie znakami przynależności etnicznej. Jan Paweł II w *Orientale lumen* nr 11 omawia liturgiczną wrażliwość chrześcijańskiego Wschodu, uwzględniając rolę piękna i uczestnictwa całego człowieka [3]. W lekturze katechetycznej nie ograniczamy się do katalogu przedmiotów lub nazw. Pytamy, jaki wymiar dziedzictwa opisuje tekst, na jakim źródle opiera się wyjaśnienie i jakich obszarów nie rozstrzyga.
+
+Nazwy liturgii św. Jana Chryzostoma i św. Bazylego Wielkiego można poznać na przykładzie dokumentów Ukraińskiego Kościoła Greckokatolickiego. W 2024 r. jego zwierzchnik ogłosił nowe ukraińskie tłumaczenia tych tekstów, przewidując ich stosowanie od 25 marca 2024 r. [4]. Jest to konkretne rozstrzygnięcie dotyczące tego Kościoła i określonej wersji językowej, nie uniwersalny nakaz identycznego tłumaczenia dla wszystkich wspólnot bizantyjskich. Nie reprodukujemy, nie odtwarzamy i nie inscenizujemy obrzędu.
+
+| Wymiar | Przykład przedmiotu lektury | Czego sam fakt nie rozstrzyga |
+|---|---|---|
+| Liturgiczny | Nazwa tekstu liturgicznego, wydanie i data | Przynależności kanonicznej osoby |
+| Teologiczny | Wyjaśnienie znaczenia symbolu u właściwego wydawcy | Własnej kompetencji do urzędowej wykładni |
+| Duchowy | Opis tradycji modlitwy i formacji | Osobistej wiary lub doświadczeń uczestnika |
+| Dyscyplinarny | Normy właściwego Kościoła i ich zakres | Obowiązywania identycznej normy w innych Kościołach |
+
+## 3. Pracownia A. Cztery pola dziedzictwa
+
+Uczestnik otrzymuje cztery krótkie fikcyjne notatki: metrykę wydania, opis symbolu, informację o tradycji modlitwy oraz zapis dotyczący zakresu normy. Przyporządkowuje je do czterech wymiarów kan. 28 §1. Dla każdej notatki dopisuje nazwę źródła, datę, rodzaj dokumentu i granicę wniosku. Materiał nie stanowi formularza urzędowego. Nie wymaga podawania własnego obrządku, pochodzenia lub praktyk religijnych.
+
+~~~mermaid
+flowchart TD
+ A[Źródło i wydawca] --> B[Wymiar dziedzictwa]
+ B --> C[Kościół i zakres dokumentu]
+ C --> D[Wniosek oraz niewiadome]
+~~~
+
+Opis alternatywny: rozpoznaj źródło, określ wymiar dziedzictwa, sprawdź zakres dotyczący właściwego Kościoła i zapisz ograniczenie. To kolejność analizy dokumentów, nie przebieg liturgii.
+
+## 4. Pracownia B. Sześć przypadków
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TB1 | Dwie wspólnoty korzystają z pokrewnych form liturgicznych. | Nie utożsamiaj ich na tej podstawie jako jednej jednostki prawa. |
+| TB2 | Uczestnika zaklasyfikowano według języka, w którym czyta dokument. | Język nie wystarcza do ustalenia przynależności. |
+| TB3 | Nowe tłumaczenie z 2024 r. przypisano wszystkim Kościołom wschodnim. | Sprawdź wydawcę, wersję, datę i zakres. |
+| TB4 | Różnicę w tradycji liturgicznej uznano za różnicę godności. | Odróżnij różnorodność od hierarchii wartości osób i wspólnot. |
+| TB5 | Prowadzący chce samodzielnie wydać orzeczenie o skutku kanonicznym. | Ogranicz zadanie do lektury, wskaż właściwą kompetencję. |
+| TB6 | Zaproponowano odgrywanie sakramentu jako warunek zaliczenia. | Zastąp inscenizację analizą źródeł i fikcyjnego scenariusza. |
+
+## 5. Pracownia C. Metryka i ocena
+
+W 16 modelowych kartach 12 zawiera wydawcę, 10 datę i osiem oba pola. Oba: 50%; tylko wydawca: 4; tylko data: 2; brak obu: 2. Ćwiczenie dotyczy kompletności dokumentacji, nie przynależności, wiary ani ważności sakramentów. Po dwa punkty za każdą kartę, cztery za rachunek, cztery za zakres wniosku; razem 20.
+
+[H5P](h5p/102_02_cztery_pola_tradycji_bizantyjskiej.h5p): autorska numerowana plansza z czterema hotspotami, cztery wybierane obrazy, animacja GIF 3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa: tabela i karty TB1–TB6. Wspólny ponumerowany szablon graficzny z tekstami tematycznymi. Pakiet content-only; renderer, klawiatura i import Moodle otwarte.
+
+## Źródła
+
+1. Leon XIV. [Audiencja 16.12.2026 PL](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), [EN](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html), pięć tradycji, równa godność Kościołów.
+2. Jan Paweł II. [CCEO 27–28, LA](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html); Sobór Watykański II, [Orientalium Ecclesiarum 2–6, EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html).
+3. Jan Paweł II. [Orientale lumen, nr 11, EN](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html), [LA](https://www.vatican.va/content/john-paul-ii/la/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html), 02.05.1995.
+4. UGCC. [UGCC Head Proclaims New Service Book, EN](https://ugcc.ua/en/data/ugcc-head-proclaims-new-service-book-882/), 25.01.2024; [komisja katechetyczna: objaśnienie świątyni i Boskiej Liturgii, UK](https://ct.ugcc.ua/nashi-elektronni-vydannya/42961). Materiały do lektury, bez reprodukcji tekstów i muzyki.
+
+Odczyt 29.12.2026; publiczne odsyłacze, nie stwierdzono licencji pozwalającej na przedruk. Recenzja i pilotaż Moodle otwarte.
