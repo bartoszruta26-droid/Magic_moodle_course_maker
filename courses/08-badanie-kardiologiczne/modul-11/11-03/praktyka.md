@@ -124,6 +124,21 @@ Haverkamp i wsp. [7] porównywali zapisy jednoodprowadzeniowe z urządzenia wsp�
 
 W fikcyjnym modelu 20 kart opisuje 12 porównań z potwierdzonym odniesieniem i osiem bez niego. Udział potwierdzonego odniesienia to 60%; nie jest to czułość metody. Zapisz rodzaj urządzenia, wersję, status i zakres porównania. Nie wykonujemy pomiarów ani interpretacji rytmu. H5P pozostaje powiązany.
 
+## Stacja J. Wybór badania, interpretacja i wykorzystanie wyniku
+
+Compiet i wsp. [8] analizowali internetowe winiety kliniczne dotyczące EKG. W badaniu przedstawiono dziewięć sytuacji odnoszących się do ówczesnych holenderskich zaleceń. Ankietę ukończyło 50 lekarzy podstawowej opieki, którzy samodzielnie interpretowali EKG, ośmiu, którzy tego nie robili, oraz 12 kardiologów. Osobno oceniano wybór wykonania badania, interpretację oraz wykorzystanie wyniku w dalszych decyzjach. Wzorzec rozpoznania w winiecie ustalali autorzy eksperci. Wyniki trafności różniły się zależnie od analizowanej kategorii. Trafność interpretacji nie dowodzi zasadności wcześniejszego wyboru badania ani przydatności wyniku w konkretnym kontakcie. Historyczne kryteria holenderskie nie są tu instrukcją współczesnego postępowania w Polsce. Pracownia nie polega na interpretacji sygnałów EKG ani kwalifikowaniu do badań.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RZ43 | Dziewięć winiet przedstawiono jako dziewięć rzeczywistych wizyt. | Rozdziel opis dydaktyczny i kontakt kliniczny. |
+| RZ44 | 50 lekarzy uznano za wszystkich uczestników badania. | Uwzględnij pozostałe grupy i mianownik. |
+| RZ45 | Poprawną interpretację nazwano dowodem zasadności zlecenia. | Rozdziel etapy decyzji. |
+| RZ46 | Zapis wyniku nazwano jego wykorzystaniem w opiece. | Ustal odrębny status dalszego działania. |
+| RZ47 | Historyczne zalecenia uznano za aktualne w innej jurysdykcji. | Zachowaj datę i zakres źródła. |
+| RZ48 | Wyniki winiet mają zastąpić pilną ocenę zagrożenia. | W realnym zagrożeniu natychmiast wezwać pomoc 112/999. |
+
+Fikcyjny zbiór 20 kart ma 14 zapisów wyboru badania, 13 statusów dalszej czynności, dziesięć obu. Oba: 50%; tylko wybór: cztery; tylko status: trzy; żadne: trzy. To kontrola dokumentacji. Nie wyznaczamy z niej trafności diagnostycznej. H5P pozostaje powiązany.
+
 [Plansza H5P](roznicowanie_objawow.h5p) — cztery klikalne pola, wybór etapów, animacja, trzy pytania decyzyjne. Alternatywa tekstowa: tabela RZ1–RZ6. Renderowanie i Moodle do sprawdzenia.
 
 ## Źródła
@@ -141,3 +156,5 @@ W fikcyjnym modelu 20 kart opisuje 12 porównań z potwierdzonym odniesieniem i 
 6. Karregat EPM, Himmelreich JCL, Lucassen WAM, et al. Evaluation of general practitioners' single-lead electrocardiogram interpretation skills: a case-vignette study. Fam Pract. 2021;38:70–75. [PMID 32766703](https://pubmed.ncbi.nlm.nih.gov/32766703/), EN, abstrakt odczytano 29.12.2026.
 
 7. Haverkamp HT, Fosse SO, Schuster P. Accuracy and usability of single-lead ECG from smartphones — A clinical study. Indian Pacing Electrophysiol J. 2019;19(4):145–149. [PMID 30794928](https://pubmed.ncbi.nlm.nih.gov/30794928/), doi:10.1016/j.ipej.2019.02.006; EN, abstrakt odczytano 29.12.2026.
+
+8. Compiet SAM, Willemsen RTA, Konings KTS, Stoffers HEJH. Competence of general practitioners in requesting and interpreting ECGs - a case vignette study. Neth Heart J. 2018;26:377–384. [PMID 29882041](https://pubmed.ncbi.nlm.nih.gov/29882041/), [PMC6046661](https://pmc.ncbi.nlm.nih.gov/articles/PMC6046661/), EN, abstrakt odczytano 29.12.2026.
