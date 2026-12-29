@@ -91,6 +91,23 @@ W rozmowie dwujęzycznej trzeba odróżniać *access request* (wniosek o dostęp
 
 W 21 modelowych kartach 15 określa zakres wniosku, 12 zawiera status jego obsługi, dziewięć oba. Oba: 42,86%; tylko zakres: sześć; tylko status: trzy; żadne: trzy. Opracuj zwięzły komunikat PL/EN, podając, czego jeszcze nie potwierdzono. Nie obiecuj określonej decyzji administratora. Oceniający sprawdza poprawność językową, zakres, status i ochronę prywatności; nie przeprowadza rzeczywistej obsługi wniosków. H5P pozostaje powiązany.
 
+## 8. Stacja F. Zrozumiałość informacji i dostępność językowa
+
+Artykuł 12 ust. 1 RODO [6] wymaga odpowiedniej formy informacji dotyczących przetwarzania danych, tak aby osoba mogła je zrozumieć i odnaleźć. Szczególnej uwagi wymagają informacje kierowane do dzieci. Nie chodzi wyłącznie o przetłumaczenie wszystkich terminów technicznych. Wyjaśnienie powinno zachować sens, wskazać odpowiedzialny podmiot i umożliwić osobie rozpoznanie dalszego kroku. Przekaz ustny na żądanie osoby wiąże się z potwierdzeniem jej tożsamości inną drogą. W szkoleniu modelujemy komunikację, nie potwierdzamy tożsamości żadnej rzeczywistej osoby i nie rozstrzygamy, czy konkretny dokument spełnia wymogi prawa.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź modelowa EN / PL |
+|---|---|---|
+| CF25 | W informacji pozostawiono niezrozumiały skrót. | Let me explain what this term means. / Proszę pozwolić mi wyjaśnić znaczenie tego terminu. |
+| CF26 | Osoba nie znajduje danych kontaktowych administratora. | Let us locate the relevant contact details. / Odszukajmy właściwe dane kontaktowe. |
+| CF27 | Tekst angielski zawiera inny zakres celu niż polski. | The two language versions need to be reconciled. / Należy uzgodnić obie wersje językowe. |
+| CF28 | Fikcyjna rozmówczyni preferuje formę ustną. | We need to check arrangements for oral communication securely. / Musimy bezpiecznie sprawdzić zasady przekazu ustnego. |
+| CF29 | Dziecko otrzymało tekst przeznaczony dla specjalisty. | Use age-appropriate language without changing the meaning. / Użyj języka dostosowanego do wieku, zachowując sens. |
+| CF30 | Zrozumienie treści uznano za zgodę na ujawnienie. | Understanding the information is not the same as authorising disclosure. / Zrozumienie informacji nie jest upoważnieniem do ujawnienia. |
+
+### Stacja F2. Audyt czytelności
+
+W fikcyjnym zestawie 24 komunikatów 18 ma jasny cel, 16 wskazuje dalszy kontakt, 12 spełnia oba kryteria. Oba: 50%; tylko cel: sześć; tylko kontakt: cztery; żadne: dwa. Wynik nie dowodzi zgodności z RODO. W parach przeredagujcie dwa komunikaty, a następnie odtwórzcie ich sens w drugim języku bez udostępniania jakichkolwiek danych osobowych. Osoba oceniająca sprawdza poprawność językową i zachowanie pierwotnego zakresu, a nie deklarowaną zgodę. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji), PL.
@@ -101,6 +118,8 @@ W 21 modelowych kartach 15 określa zakres wniosku, 12 zawiera status jego obsł
 4. EUR-Lex. [RODO, art. 9 ust. 1–3, wersja EN](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/), odczyt 29.12.2026; zestawienie PL/EN na podstawie [3]. Dialogi i obliczenia autorskie.
 
 5. EUR-Lex. [RODO, art. 15–16, EN](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32016R0679#page=43), zestawienie PL/EN [3]. Odczyt 29.12.2026; dialogi autorskie, recenzja prawna otwarta.
+
+6. EUR-Lex. [RODO, art. 12 ust. 1, EN](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32016R0679#page=39), zestawienie PL/EN [3]. Odczyt 29.12.2026, dialogi i ćwiczenia autorskie; recenzja prawna otwarta.
 
 Zastąpiono ogólny szablon zabiegowy materiałem adekwatnym do tytułu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
