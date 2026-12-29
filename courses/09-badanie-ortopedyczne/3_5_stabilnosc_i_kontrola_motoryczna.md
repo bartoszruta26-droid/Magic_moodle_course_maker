@@ -96,6 +96,21 @@ Pardo-Ibáñez i wsp. [4] w badaniu przekrojowym porównali 153 uczestników w w
 
 **Rachunek:** 153/5 = 30,6 to średnia liczebność grup, nie dowód ich jednakowej wielkości. Sporządź abstrakcyjną tabelę grup, warunków i wymiarów, bez wartości klinicznych. Zaznacz niewiadome. Dotychczasowy H5P pozostaje powiązany.
 
+## Pracownia F. Odtwarzalność pomiaru a informacja o zmianie
+
+Takacs i wsp. [5] badali odtwarzalność parametrów środka nacisku w dwóch terminach u 25 dorosłych z radiologicznie potwierdzoną chorobą zwyrodnieniową kolana. Dla analizowanych parametrów wartości ICC wynosiły od 0,54 do 0,87; najniższe oszacowanie dotyczyło pola, a najwyższe długości drogi i prędkości. Wyniki dotyczą konkretnej metody, populacji i warunków pomiaru. Nie oznaczają, że każdy parametr jest jednakowo odtwarzalny ani że ICC 0,87 zapewnia wykrycie każdej zmiany u konkretnej osoby. Ocena zmiany wymaga także rozważenia błędu pomiarowego i znaczenia klinicznego. Odtwarzalność nie jest tym samym co trafność rozpoznania przyczyny zaburzonej stabilności. W kursie porównujemy wyłącznie statystyki i opisy fikcyjne, bez odtwarzania zadań ruchowych.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| SM19 | ICC 0,87 nazwano 87% poprawnych rozpoznań. | Rozpoznaj miarę odtwarzalności, nie trafność. |
+| SM20 | Wartość dla drogi przypisano powierzchni. | Zachowaj rzeczywistą zmienną. |
+| SM21 | Wynik uzyskany w próbie 25 osób uznano za uniwersalną normę. | Ogranicz do konkretnej populacji. |
+| SM22 | Dwa pomiary o różnej jednostce porównano jako jedną serię. | Sprawdź wielkość i jednostkę. |
+| SM23 | Każdą różnicę wyników nazwano zmianą klinicznie istotną. | Odróżnij zmienność, błąd i znaczenie kliniczne. |
+| SM24 | Brak powtórzenia pomiaru oznaczono jako brak zmiany. | Zachowaj niewiadomą. |
+
+**Rachunek:** dla modelowych różnic 1, −1, 3, −3 średnia wynosi 0, natomiast średnia wartości bezwzględnych wynosi 2 jednostki umowne. Przeciwne znaki mogą ukryć rozrzut. Nie są to dane [5], wskaźnik MDC ani wartości referencyjne. Kursant zapisuje metodę, zmienną, jednostkę, moment obserwacji i granicę wniosku. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Panjabi MM. The stabilizing system of the spine. Part I. Function, dysfunction, adaptation, and enhancement. J Spinal Disord. 1992;5(4):383–389. [PMID 1490034](https://pubmed.ncbi.nlm.nih.gov/1490034/), [DOI](https://doi.org/10.1097/00002517-199212000-00001).
@@ -104,5 +119,7 @@ Pardo-Ibáñez i wsp. [4] w badaniu przekrojowym porównali 153 uczestników w w
 3. Assländer L, Peterka RJ. Sensory reweighting dynamics in human postural control. J Neurophysiol. 2014;111(9):1852–1864. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC4044370/), EN, odczyt 29.12.2026.
 
 4. Pardo-Ibáñez A, Bermejo JL, Gandia S, et al. Sensory Reweighting During Bipedal Quiet Standing in Adolescents. Motor Control. 2020;24(3):383–396. [PMID 32413840](https://pubmed.ncbi.nlm.nih.gov/32413840/), EN, odczyt 29.12.2026, bez reprodukcji procedur.
+
+5. Takacs J, Carpenter MG, Garland SJ, Hunt MA. Test re-test reliability of centre of pressure measures during standing balance in individuals with knee osteoarthritis. Gait Posture. 2014;40(1):270–273. [PMID 24746407](https://pubmed.ncbi.nlm.nih.gov/24746407/), doi:10.1016/j.gaitpost.2014.03.016. EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego bez reprodukcji procedur.
 
 EN, źródła 1–2 odczytane 29.12.2026, odsyłacze do źródeł bez reprodukcji procedur, ilustracji lub dokumentów. Recenzja i Moodle pozostają otwarte.
