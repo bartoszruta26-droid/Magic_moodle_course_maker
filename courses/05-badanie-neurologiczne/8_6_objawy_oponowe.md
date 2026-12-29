@@ -968,6 +968,21 @@ Najważniejsze decyzje dotyczą bezpieczeństwa: rozpoznania czerwonych flag, un
 
 W praktyce klinicznej rzetelność oznacza zarówno umiejętność rozpoznania nieprawidłowości, jak i świadomość ograniczeń własnego badania. Bezpieczeństwo pacjenta, prawda w dokumentacji i terminowe przekazanie do właściwej diagnostyki mają pierwszeństwo przed uzyskaniem kompletnego zestawu objawów.
 
+### 27.1. Pracownia: podejrzenie zakażenia OUN a rozpoznanie odniesienia
+
+W prospektywnym badaniu Khatib i van de Beeka [17] uwzględniono 363 epizody podejrzenia zakażenia ośrodkowego układu nerwowego u dorosłych, u których wykonano specjalistyczną ocenę płynu mózgowo-rdzeniowego. Rozpoznanie zakażenia OUN ustalono dla 89 epizodów. Pozostałe kategorie obejmowały m.in. niezakaźne zapalenie OUN, inne choroby neurologiczne oraz zakażenia ogólnoustrojowe. Pojedyncze cechy kliniczne miały ograniczoną zdolność różnicowania. Autorzy podali AUC 0,93 dla liczby leukocytów w płynie w rozróżnieniu zakażeń OUN od pozostałych rozpoznań oraz 0,95 dla bakteryjnego zapalenia opon. AUC opisuje rozróżnianie w badanej próbie, nie prawdopodobieństwo choroby konkretnej osoby. Projekt nie upoważnia do samodzielnego zlecania procedur; wyniku ani braku objawów nie wolno używać do odraczania właściwej pomocy.
+
+| Karta | Fikcyjny opis danych | Rozwiązanie |
+|---|---|---|
+| OO1 | 363 epizody nazwano potwierdzonymi zakażeniami OUN. | Rozróżnij podejrzenie i rezultat oceny odniesienia. |
+| OO2 | 89/363 zapisano jako czułość badania. | Jest to udział kategorii rozpoznania w określonej kohorcie. |
+| OO3 | AUC 0,93 przedstawiono jako 93% ryzyka u pojedynczej osoby. | To inna miara statystyczna. |
+| OO4 | Brak klasycznego objawu uznano za dowód braku zakażenia. | Zachowaj ograniczenia pojedynczych cech. |
+| OO5 | Brak informacji nazwano wynikiem ujemnym. | Oznacz niewiadomą, nie uzupełniaj domysłem. |
+| OO6 | W modelowym raporcie pilne zagrożenie ma czekać na pełny formularz. | W rzeczywistym zagrożeniu natychmiastowa pomoc 112/999. |
+
+Oblicz 89/363 ≈ 24,5%; pozostałe 274 epizody należały do innych kategorii. Do interpretacji miary trafności potrzeba danych o wynikach i stanie odniesienia. [H5P: cztery pola podejrzenia zakażenia](h5p/08_06_cztery_pola_podejrzenia_zakazenia.h5p) — hotspoty, animacja i trzy decyzje. Alternatywa tekstowa: tabela. Analizujemy wyłącznie publikację i fikcyjne dokumenty, bez prób na osobach.
+
 ---
 
 ## 28. Bibliografia i źródła edukacyjne
@@ -988,6 +1003,8 @@ W praktyce klinicznej rzetelność oznacza zarówno umiejętność rozpoznania n
 14. National Institute for Health and Care Excellence. **Bacterial meningitis and meningococcal disease – neuroimaging and lumbar puncture recommendations.** [NICE NG240](https://www.nice.org.uk/guidance/ng240/chapter/Recommendations).
 15. World Health Organization. **WHO guidelines on meningitis diagnosis, treatment and care – recommendations on cranial imaging.** 2025. [NCBI Bookshelf, sekcja A.4](https://www.ncbi.nlm.nih.gov/books/NBK614844/).
 16. National Institute for Health and Care Excellence. **Subarachnoid haemorrhage – assessment and referral for diagnostic investigations.** [NICE NG228](https://www.nice.org.uk/guidance/ng228/chapter/Recommendations).
+
+17. Khatib U, van de Beek D. Adults with suspected central nervous system infection: a prospective study of diagnostic accuracy. 2017. [Pełny artykuł](https://pmc.ncbi.nlm.nih.gov/articles/PMC7612037/), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji metod.
 
 ### Uwagi dotyczące korzystania z bibliografii
 
