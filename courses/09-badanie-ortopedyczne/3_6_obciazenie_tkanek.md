@@ -134,6 +134,23 @@ Götschi i wsp. [7] oceniali możliwość tworzenia trójwymiarowych reprezentac
 
 W fikcyjnym modelu A ma wartości 2, 4, 6 w polach X, Y, Z, a B wartości 6, 4, 2 w tych samych polach. Średnie obu modeli wynoszą 4, lecz różnice B−A to odpowiednio 4, 0 i −4. Gdy oznaczenia regionów są niepotwierdzone, także te porównania pozostają nieustalone. Sporządź metrykę pola, jednostki, źródła i warunku porównania. Dane są abstrakcyjne, nie opisują ludzkich tkanek. H5P pozostaje powiązany.
 
+## 3.6.9. Pracownia K. Lepkosprężystość i zakres badania materiałowego
+
+Johnson i wsp. [8] opisali właściwości mechaniczne ludzkiego więzadła rzepki w badaniu materiału poza organizmem, porównując dwie grupy po 15 preparatów z różnych przedziałów wieku. Wśród mierzonych wielkości rozróżniali relaksację naprężenia, moduł oraz inne właściwości mechaniczne. Dla większości analizowanych parametrów nie wykazano istotnej statystycznie różnicy między grupami, zaś dla wytrzymałości na rozciąganie autorzy opisali różnicę. Wynik nie dowodzi równoważności żywych tkanek u wszystkich osób ani nie określa dopuszczalnego obciążenia w rehabilitacji. Relaksacja naprężenia jest zjawiskiem zależnym od historii i czasu oddziaływania na materiał; nie należy jej utożsamiać z regeneracją, rozluźnieniem odczuwanym przez pacjenta ani trwałą zmianą strukturalną. Pracownia obejmuje wyłącznie analizę pojęć, bez odtwarzania protokołu, testów fizycznych i parametrów urazowych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OT37 | 30 preparatów uznano za 30 uczestników interwencji rehabilitacyjnej. | Oddziel badanie materiałowe od klinicznego. |
+| OT38 | Relaksację naprężenia nazwano miarą ulgi w bólu. | Rozdziel właściwość materiału i doświadczenie osoby. |
+| OT39 | Brak wykazanej różnicy uznano za dowód identyczności tkanek. | Brak istotności nie dowodzi równoważności. |
+| OT40 | Moduł i siłę przypisano jednej jednostce. | Wskaż definicje i jednostki każdej miary. |
+| OT41 | Wynik poza organizmem przeniesiono na każdy żywy narząd. | Zachowaj warunki i ograniczenia. |
+| OT42 | Z badania mechanicznego utworzono parametry ćwiczeń dla osoby. | Nie wyznaczamy zaleceń klinicznych. |
+
+### Stacja L. Model czasowy
+
+W abstrakcyjnym modelu A stan początkowy opisano liczbą 10, a późniejszy 8; w B wartości wynoszą 5 i 4. W obu przypadkach względny spadek to 20%, choć różnice bezwzględne wynoszą 2 oraz 1. Dane nie opisują ludzkich tkanek. Zapisz jednostkę umowną, punkt odniesienia i czas obserwacji, jeżeli jest znany. Bez czasu nie można porównywać dynamiki obu procesów. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. OpenStax. [University Physics Volume 1, 12.3 Stress, Strain, and Elastic Modulus](https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus), EN.
@@ -148,3 +165,5 @@ W fikcyjnym modelu A ma wartości 2, 4, 6 w polach X, Y, Z, a B wartości 6, 4, 
 6. Baumer TG, Davis L, Dischler J, et al. Shear wave elastography of the supraspinatus muscle and tendon: Repeatability and preliminary findings. J Biomech. 2017;53:201–204. [PMID 28110933](https://pubmed.ncbi.nlm.nih.gov/28110933/), doi:10.1016/j.jbiomech.2017.01.008; EN, abstrakt odczytano 29.12.2026.
 
 7. Götschi T, Snedeker JG, Fitze DP, et al. Three-dimensional mapping of ultrasound-derived skeletal muscle shear wave velocity. Front Bioeng Biotechnol. 2023;11:1330301. [PMID 38179131](https://pubmed.ncbi.nlm.nih.gov/38179131/), doi:10.3389/fbioe.2023.1330301. EN, abstrakt odczytano 29.12.2026.
+
+8. Johnson GA, Tramaglini DM, Levine RE, et al. Tensile and viscoelastic properties of human patellar tendon. J Orthop Res. 1994;12(6):796–803. [PMID 7983555](https://pubmed.ncbi.nlm.nih.gov/7983555/), doi:10.1002/jor.1100120607. EN, abstrakt odczytano 29.12.2026.
