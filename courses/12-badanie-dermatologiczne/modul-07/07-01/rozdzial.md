@@ -60,6 +60,12 @@ Kottner i Halfens [7] w badaniu obserwacyjnym uwzględnili 339 osób korzystają
 
 W prospektywnym badaniu DRIE [8] Bunn i Hooper uwzględnili 188 mieszkańców 56 placówek opieki w Wielkiej Brytanii, w wieku co najmniej 65 lat. Sprawdzili wartość diagnostyczną 49 objawów i cech klinicznych w porównaniu ze zmierzoną osmolalnością surowicy. W przyjętej populacji 20% spełniało definicję aktualnego odwodnienia z niedostatecznego spożycia, a kolejne 28% kategorię zagrożenia odwodnieniem. Żaden z analizowanych powszechnych objawów nie pozwalał wystarczająco odróżnić osób według przyjętych kryteriów. Badanie wykluczało m.in. osoby z niewydolnością serca lub nerek oraz objęte opieką paliatywną. Nie dotyczy każdego rodzaju odwodnienia i nie upoważnia do wykorzystywania palpacji jako samodzielnego testu. [Stacje L–M](praktyka.md#stacja-l-zakres-oceny) uczą odrębności powierzchniowego opisu i stanu ogólnoustrojowego, bez badań na osobach.
 
+## 7.1.9. Grubość i elastyczność skóry: odrębne właściwości
+
+Peperkamp i wsp. [9] badali 49 zdrowych uczestników, analizując sześć okolic dominującej kończyny górnej z wykorzystaniem urządzenia DermaLab Combo. Dla grubości skóry zakres ICC wynosił 0,69–0,80 między oceniającymi i 0,71–0,83 przy powtarzanych pomiarach. Dla parametrów elastyczności zakresy były bardziej zróżnicowane: odpowiednio 0,23–0,80 oraz 0,25–0,84. Wniosek autorów o zależności od miejsca i parametru jest istotny także przy czytaniu raportu, w którym podano jedynie nazwę urządzenia. Nie oznacza to walidacji badania palpacyjnego ani jednakowej przydatności wszystkich miar klinicznych. ICC nie wyznacza wielkości różnicy istotnej dla konkretnej osoby.
+
+[Stacje N–O](praktyka.md#stacja-n-odrębne-właściwości) dotyczą wyłącznie czytania syntetycznych raportów. Nie wykonujemy pomiarów mechanicznych ani prób rozciągania skóry.
+
 ## Źródła
 
 1. DermNet. [Examination of the skin](https://dermnetnz.org/cme/principles/examination-of-the-skin), EN, opis zakresu cech i zgody; odsyłacz bez reprodukcji procedur.
@@ -75,5 +81,7 @@ W prospektywnym badaniu DRIE [8] Bunn i Hooper uwzględnili 188 mieszkańców 56
 7. Kottner J, Halfens R. Moisture lesions: interrater agreement and reliability. J Clin Nurs. 2010;19(5–6):716–720. [PMID 20500314](https://pubmed.ncbi.nlm.nih.gov/20500314/), [DOI](https://doi.org/10.1111/j.1365-2702.2009.03109.x). EN, odczyt 29.12.2026.
 
 8. Bunn DK, Hooper L. Signs and Symptoms of Low-Intake Dehydration Do Not Work in Older Care Home Residents-DRIE Diagnostic Accuracy Study. J Am Med Dir Assoc. 2019;20(8):963–970. [PMID 30872081](https://pubmed.ncbi.nlm.nih.gov/30872081/), EN, odczyt 29.12.2026. Odsyłacz do badania pierwotnego bez reprodukcji procedur.
+
+9. Peperkamp K, Verhulst AC, Tielemans HJP, et al. The inter-rater and test-retest reliability of skin thickness and skin elasticity measurements by the DermaLab Combo in healthy participants. Skin Res Technol. 2019;25(6):787–792. [PMID 31106915](https://pubmed.ncbi.nlm.nih.gov/31106915/), doi:10.1111/srt.12718. EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego.
 
 Recenzja kliniczna i dydaktyczna oraz Moodle otwarte.

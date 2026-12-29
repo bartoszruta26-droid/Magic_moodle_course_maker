@@ -98,3 +98,18 @@ W 20 abstrakcyjnych kartach 18 par ocen jest zgodnych; odsetek wynosi 90%. Nie o
 ## Stacja M. Liczby a znaczenie
 
 W 20 czysto fikcyjnych notatkach 12 ma opis powierzchni, dziewięć podaje źródło informacji, siedem oba. Oba: 35%; tylko opis: 5; tylko źródło: 2; żadne: 6. Nie jest to częstość odwodnienia ani wynik DRIE. Uczestnik wskazuje, jakich danych brakuje do oceny trafności badania, bez samodzielnej interpretacji stanu zdrowia, zmiany podaży płynów lub mierzenia turgoru.
+
+## Stacja N. Odrębne właściwości
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| BP37 | ICC dla grubości przypisano elastyczności. | Zachować nazwę mierzonej cechy. |
+| BP38 | Zakres 0,23–0,80 opisano jako jeden przedział ufności. | To różne oszacowania zależne od miejsca i parametru. |
+| BP39 | Odtwarzalność u zdrowych osób przeniesiono na zmienioną chorobowo skórę. | Nie wykraczać poza badaną populację. |
+| BP40 | Dwa wyniki instrumentalne uznano za potwierdzenie palpacji. | Rozdziel metody i ich walidację. |
+| BP41 | Dwie wartości bez określenia okolicy uznano za porównywalne. | Zachować metrykę anatomiczną lub brak. |
+| BP42 | ICC 0,80 przepisano jako zmianę grubości o 80%. | To bezwymiarowa miara odtwarzalności. |
+
+## Stacja O. Różne rozstępy
+
+Dla abstrakcyjnych zestawów współczynników A: 0,72; 0,75; 0,78 i B: 0,25; 0,50; 0,84 oblicz rozstępy: A = 0,06; B = 0,59. Nie są to dane [9], lecz ćwiczenie rachunkowe. Nie traktujemy rozstępu jako przedziału ufności ani oceny indywidualnej. Popraw dwa dokumenty, zachowując cechę, miejsce, metodę, jednostkę i ograniczenie. H5P pozostaje powiązany.
