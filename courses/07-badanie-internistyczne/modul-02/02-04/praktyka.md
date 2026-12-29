@@ -86,3 +86,18 @@ Town M i wsp. [MMWR 2024;73(9):204–208](https://www.cdc.gov/mmwr/volumes/73/wr
 ## Stacja K. Zbiór syntetyczny
 
 W 40 kartach 16 ma opis pierwszej kategorii, 12 drugiej, siedem obie. Co najmniej jedna: 16+12−7 = 21 kart (52,5%); 19 nie ma żadnego z tych zapisów. Brak zapisu nie jest potwierdzeniem braku potrzeb. To wyłącznie model dokumentacji. W parach przygotuj neutralną notatkę z datą, źródłem i niewiadomą, bez przeprowadzania wywiadów na realnych osobach. H5P pozostaje powiązany.
+
+## Stacja L. Współwystępowanie potrzeb społecznych i chorób przewlekłych
+
+Hacker i wsp. [Preventing Chronic Disease 2024;21:240362](https://www.cdc.gov/pcd/issues/2024/24_0362.htm) analizowali 12 wskaźników potrzeb społecznych i dziewięć chorób przewlekłych w próbie 324 631 dorosłych. Była to kolejna analiza tego samego modułu BRFSS 2022 co w stacji J; nie traktujemy jej jako niezależnej próby ani nie sumujemy uczestników obu publikacji. Oszacowania ważone wskazywały, że 66,3% osób zgłaszało przynajmniej jedną chorobę przewlekłą, a 59,4% przynajmniej jedno niekorzystne uwarunkowanie lub potrzebę społeczną. Większej liczbie zgłoszonych chorób częściej towarzyszyły potrzeby społeczne, ale przekrojowy projekt nie rozstrzyga kierunku przyczynowego. Nie uzasadnia automatycznego przypisywania potrzeb osobie z daną chorobą.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DS31 | Dwie publikacje BRFSS potraktowano jako niezależne kohorty. | Zachowaj identyfikator wspólnego modułu i nie sumuj liczebności. |
+| DS32 | Zsumowano 66,3% i 59,4% jako udział osób z potrzebami lub chorobą. | Kategorie mogą się pokrywać, brak wspólnego rozkładu uniemożliwia rachunek. |
+| DS33 | Związek przekrojowy nazwano przyczyną choroby. | Rozdziel współwystępowanie od mechanizmu przyczynowego. |
+| DS34 | Wynik populacyjny przypisano każdej osobie z daną chorobą. | Zachowaj relację i preferencję osoby, bez stygmatyzacji. |
+| DS35 | Wypełniono brakujące pole na podstawie diagnozy. | Oznacz brak, nie imputuj indywidualnej potrzeby. |
+| DS36 | Oszacowania z USA wpisano jako lokalną częstość potrzeb. | Zachowaj zakres terytorialny i populację. |
+
+W fikcyjnej tablicy 30 kart 18 obejmuje zgłoszoną chorobę, 15 potrzebę, 10 obie. Co najmniej jedna kategoria: 23/30; tylko choroba: 8; tylko potrzeba: 5; brak obu zapisów: 7. To model współwystępowania dokumentacji, nie dane CDC. Uczestnik przygotowuje neutralną metrykę dwóch kart, z jawnym źródłem, niewiadomą i ograniczeniem wniosku. H5P pozostaje powiązany. Bez pozyskiwania rzeczywistych danych.
