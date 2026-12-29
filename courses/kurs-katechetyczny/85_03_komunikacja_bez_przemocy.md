@@ -50,7 +50,25 @@ W 12 modelowych komunikatach osiem zawiera konkretną obserwację, siedem dobrow
 
 [H5P: cztery pola dialogu](h5p/85_03_cztery_pola_dialogu.h5p) — cztery aktywne obszary, wybór etapów, animacja GIF, trzy pytania z feedbackiem. Alternatywa tekstowa: karty BP1–BP6. Renderowanie i Moodle otwarte.
 
+## 6. Pracownia C. Dialog a różnica przekonań
+
+Franciszek w *Fratelli tutti* 198–203 [3] przedstawia dialog jako spotkanie i poszukiwanie wspólnego dobra oraz przestrzega przed dyskusją, która sprowadza się do wymiany obelg, wybiórczego przedstawiania informacji lub narzucania własnego stanowiska. Punkt 203 podkreśla możliwość uznania prawomocnych racji drugiej strony także wtedy, gdy sami nie przyjmujemy jej przekonań. Tekst dotyczy dialogu społecznego; zastosowanie do modelowej rozmowy rodzinnej lub parafialnej jest ćwiczeniem dydaktycznym, nie przeniesieniem wszystkich zasad na relację z osobą stosującą przemoc. Nie wymaga się od osoby krzywdzonej zrozumienia sprawcy ani podejmowania negocjacji z nim. Można chronić bezpieczeństwo i granice niezależnie od gotowości do rozmowy drugiej strony.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| BP7 | Jedna osoba nie zgadza się z proponowanym rozwiązaniem. | Przytoczyć jej argument uczciwie i wskazać własne racje, bez wymogu zgody. |
+| BP8 | Dyskusja w grupie zaczyna dotyczyć cech rozmówcy, nie przedmiotu sprawy. | Powrócić do konkretnego twierdzenia, nie obrażać osoby. |
+| BP9 | Powołano się na wyrwany fragment dokumentu. | Sprawdzić pełny kontekst i zaznaczyć potrzebę korekty. |
+| BP10 | Organizator domaga się publicznego wyjaśniania prywatnych przeżyć. | Zaproponować przykład fikcyjny, zachować dobrowolność. |
+| BP11 | Nie uzyskano porozumienia w niegroźnej sprawie organizacyjnej. | Zapisać rozbieżność; nie deklarować fikcyjnej jednomyślności. |
+| BP12 | Osoba jest zastraszana i oczekuje się od niej dialogu. | Nie nakłaniać do konfrontacji; bezpieczeństwo i właściwa pomoc mają pierwszeństwo. |
+
+### Stacja D. Rzeczowe podsumowanie, nie przymus porozumienia
+
+W 16 modelowych zapisach debat 11 zawiera poprawne odtworzenie stanowiska drugiej osoby, 10 oddziela fakt od oceny, siedem oba. Oba: 43,75%; tylko odtworzenie: cztery; tylko rozróżnienie: trzy; żadne: dwa. Wynik nie ocenia godności osób. Uczestnik sporządza krótkie neutralne podsumowanie rozmowy o terminie zebrania: punkty zgodne, różnica oraz niepotwierdzona informacja. Oceniający sprawdza poprawność odtworzenia i dobrowolność, nie wymaga osobistego wyznania przekonań. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–139](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016.
 2. [Gov.pl — pomoc dla osób doznających przemocy domowej](https://www.gov.pl/web/gov/skorzystaj-z-pomocy-dla-osob-dotknietych-przemoca-w-rodzinie), PL. Odczyt obu 29.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja otwarta.
+3. Franciszek. [Fratelli tutti, 198–203](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 29.12.2026. Autorskie ćwiczenia i parafraza. Recenzja otwarta.
