@@ -196,6 +196,18 @@ W makiecie umieszczono cztery linki nazwane „tutaj”. Zastąp etykiety opisam
 
 W ćwiczeniu nie zbieramy danych rzeczywistych studentów i nie zmieniamy sposobu oceniania. H5P orientacyjne pozostaje powiązane z warsztatem, a tabela stanowi tekstową alternatywę.
 
+## 12. Ścieżka startowa: wybór kanału i zgłoszenie problemu
+
+[MoodleDocs 5.3 — Forum FAQ](https://docs.moodle.org/503/en/Forum_module_FAQ) wyjaśnia, że forum ogłoszeń domyślnie ogranicza publikowanie wpisów do uprawnionych ról. Brak możliwości odpowiedzi nie jest automatycznie awarią. W [H5P ścieżki startowej](h5p/sciezka_startowa.h5p) poszerzono dziewięć wyjaśnień dotyczących wyboru kanału, sprawdzania źródła i zgłaszania problemu.
+
+| Fikcyjna sytuacja | Działanie |
+|---|---|
+| Pytanie o przesłankę argumentu | Właściwe forum merytoryczne |
+| Cytat bez źródła | Sprawdzenie i oznaczenie niepewności |
+| Komunikat błędu dostępu | Nazwa zasobu, data i opis bez prywatnych danych |
+
+Uczestnik przygotowuje neutralny modelowy komunikat bez haseł i cudzych danych. Prowadzący planuje próbę uprawnień odpowiednich ról; test nie został wykonany. Źródło odczytano 29.12.2026. Oceny i konfiguracja bez zmian.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio. 1998. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
