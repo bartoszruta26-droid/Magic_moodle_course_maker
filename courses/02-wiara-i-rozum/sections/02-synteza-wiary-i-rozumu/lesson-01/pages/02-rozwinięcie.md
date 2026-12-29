@@ -202,6 +202,12 @@ W [OpenStax, Introduction to Philosophy, 5.5](https://openstax.org/books/introdu
 
 Zadanie końcowe: napisz poprawioną odpowiedź na kartę R2, następnie zapisz inne możliwe stanowisko i jego rację; nie przypisuj stanowiska koledze ani koleżance. Porównaj z własnym zapisem przed ćwiczeniem. Prowadzący ocenia trafność rozróżnienia, nie deklarację religijną. Dotychczasowe trzy pakiety H5P pozostają bez zmian. Źródło EN, odczyt 28.12.2026, odsyłacz do wydawcy bez reprodukcji.
 
+## Krok 13. Informacja zwrotna jako narzędzie korekty
+
+[H5P — sześć kontroli argumentu](../h5p/szesc_kontroli_argumentu.h5p) uzupełnia pracownię o sześć decyzji i osiemnaście indywidualnych wskazówek. Rozwijają one znajomość struktury artykułu scholastycznego, rozróżnienie faktu i normy, wieloznaczność, zakres analogii oraz status przesłanki. Po każdej decyzji uczestnik zapisuje, jak poprawić fragment argumentu, zamiast wyłącznie odnotowywać wynik punktowy.
+
+**Wariant tekstowy:** wybierz kartę z kroku 7 lub 12. Zapisz zdanie, typ błędu, zmianę i pozostające pytanie. W osobnej kolumnie umieść uzasadnienie poprawki. Wzajemna recenzja dotyczy wyłącznie tekstu i nie wymaga ujawniania własnych przekonań. Pakiet zachowuje infografikę, slajdy i animację oraz dotychczasowe klucze; dostępność i odtwarzanie w Moodle wymagają pilotażu.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa Theologiae I, q. 1, a. 8. https://www.newadvent.org/summa/1001.htm
