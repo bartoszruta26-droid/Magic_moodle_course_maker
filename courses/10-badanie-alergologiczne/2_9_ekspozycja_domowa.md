@@ -113,6 +113,21 @@ W kohorcie urodzeniowej URECA [5] z czterech miast USA uwzględniono 560 dzieci 
 
 W publikacji [5] opisano 1850 rodzin na etapie przesiewu, 889 spełniających kryteria i 560 włączonych do kohorty wysokiego ryzyka. Oblicz 889/1850 ≈ 48,1% oraz 560/889 ≈ 63,0%; są to etapy rekrutacji, nie częstość alergii ani zachorowań. Uczestnik sporządza metrykę trzech okresów, zachowując źródło i niewiadome. Nie zbiera danych domowników ani nie wykonuje testów. H5P pozostaje powiązany.
 
+## 9. Pracownia G. Różne punkty końcowe jednego badania
+
+W kanadyjskiej kohorcie urodzeniowej dzieci z podwyższonym ryzykiem astmy [6] analizowano związki między ekspozycjami na czynniki domowe w różnych okresach a uczuleniem i astmą w wieku siedmiu lat. Była to analiza w ramach wieloskładnikowego programu profilaktycznego. W streszczeniu autorzy wskazali, że zależności różniły się według czynnika i punktu końcowego: w przypadku wczesnej ekspozycji na alergeny roztoczy opisano związek z uczuleniem, ale nie z astmą, w przypadku kontaktu z alergenem psa sytuacja była odmienna. Nie oznacza to, że każdy kontakt ma jednakowy skutek, ani że czynniki są przyczynowe; poszczególne ekspozycje nie były losowo przydzielanymi interwencjami. Nie wyprowadzamy zaleceń dotyczących posiadania zwierząt ani prowokowania ekspozycji.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| ED25 | Uczulenie i astmę połączono w jeden wynik. | Rozdziel nazwy i definicje punktów końcowych. |
+| ED26 | Wynik z kohorty wysokiego ryzyka uznano za reprezentatywny dla wszystkich dzieci. | Zachowaj kryterium włączenia. |
+| ED27 | Ekspozycję w pierwszym roku utożsamiono z ekspozycją w siódmym roku. | Ujmij odrębne przedziały czasowe. |
+| ED28 | Obecność psa w domu utożsamiono z ilością alergenu. | Oddziel relację o zwierzęciu od pomiaru środowiskowego. |
+| ED29 | Program profilaktyczny uznano za dowód losowego przydziału każdej pojedynczej ekspozycji. | Sprawdź projekt analizy konkretnego czynnika. |
+| ED30 | Brak związku z uczuleniem nazwano dowodem bezpiecznego kontaktu. | Nie wyprowadzaj zaleceń klinicznych z pojedynczego wyniku. |
+
+W modelu tabeli 30 fikcyjnych rekordów 18 ma zapis pierwszego roku, 20 siódmego, 14 oba. Brak obu: 6; tylko pierwszy: 4; tylko drugi: 6. Pełne pary 14/30 ≈ 46,7%. To kompletność dokumentacji, nie odsetek uczuleń. Zapisz odrębnie czas, jednostkę, rodzaj danych i punkt końcowy. Bez wykonywania badań, zbierania danych domowników ani zalecania zmian ekspozycji. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Housing and health: health risks](https://www.who.int/teams/environment-climate-change-and-health/healthy-urban-environments/housing/health-risks) (EN, informacja instytucjonalna).
@@ -123,5 +138,7 @@ W publikacji [5] opisano 1850 rodzin na etapie przesiewu, 889 spełniających kr
 4. Neighborhood differences in exposure and sensitization to cockroach, mouse, dust mite, cat and dog allergens in New York City. [Pełny artykuł, Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC3271316/), EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji metod i tabel.
 
 5. Lynch SV, Wood RA, Boushey H, et al. Effects of early-life exposure to allergens and bacteria on recurrent wheeze and atopy in urban children. J Allergy Clin Immunol. 2014;134(3):593–601.e12. [PMID 24908147](https://pubmed.ncbi.nlm.nih.gov/24908147/), [pełny artykuł](https://pmc.ncbi.nlm.nih.gov/articles/PMC4151305/), EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji procedur.
+
+6. Indoor allergen exposure, sensitization, and development of asthma in a high-risk birth cohort. [PMID 20337962](https://pubmed.ncbi.nlm.nih.gov/20337962/). EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego; bez reprodukcji procedur.
 
 Źródła zweryfikowano 29.12.2026. Odsyłacze, nie reprodukcje grafik ani kwestionariuszy. Do dalszej rozbudowy i recenzji.
