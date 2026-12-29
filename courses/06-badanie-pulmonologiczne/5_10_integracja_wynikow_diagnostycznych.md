@@ -128,6 +128,21 @@ W osobnej analizie Singh i wsp. [7] dotyczącej czterech wybranych rodzajów wyn
 119/1163 ≈ 10,2%; 79/1163 ≈ 6,8%. To dwa różne wskaźniki. W fikcyjnym modelu 20 komunikatów 15 potwierdzono, 12 ma udokumentowaną reakcję, dziewięć oba. Oba: 45%, brak obu: 2. Uczestnik rozdziela statusy, źródła i ograniczenia; bez interpretacji wyników klinicznych. H5P pozostaje powiązany.
 
 
+## 8.4. Pracownia G. Poprawność transmisji i kompletność wyniku
+
+Perrotta i Karcher [8] w badaniu Q-Probes oceniali wyniki 16 różnych rodzajów badań laboratoryjnych i patomorfologicznych w elektronicznej dokumentacji 45 instytucji. W abstrakcie poprawność transmisji określono na podstawie 1052 z 1059 wyników (ponad 99,3%), a kompletność wszystkich wymaganych elementów na podstawie 732 z 1051 (69,6%). Nie są to dwa odsetki tej samej cechy ani identyczne mianowniki. Zapis dotyczący formatowania zawiera rozbieżność: 90,9% przy podanym liczniku 98 i mianowniku 1010; 98/1010 daje około 9,7%. Przed cytowaniem tej proporcji należy sprawdzić pełny tekst lub sprostowanie. Nie korygujemy domyślnie liczebności. Dane obejmują różne rodzaje badań, nie tylko pulmonologiczne; poprawne przekazanie liczby nie dowodzi poprawności klinicznej oceny albo zakończenia obiegu informacji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| IW19 | 1052 poprawne transmisje nazwano 1052 pełnymi raportami. | Rozdziel metryki poprawności i kompletności. |
+| IW20 | 45 instytucji opisano jako 45 pacjentów. | Zachowaj jednostkę organizacyjną. |
+| IW21 | Rozbieżny licznik zastąpiono domysłem. | Oznacz rozbieżność i potrzebę weryfikacji. |
+| IW22 | Wynik bez jednostki uznano za kompletny, bo liczba się zgadza. | Poprawność liczby nie wystarcza do kompletności. |
+| IW23 | Wyniki różnych badań uznano za jedną kategorię pulmonologiczną. | Zachowaj metodę i zakres publikacji. |
+| IW24 | Alarmowy wynik ma czekać na ćwiczenie audytu. | W realnym zagrożeniu natychmiastowa pomoc ma pierwszeństwo. |
+
+W modelu 20 kart 18 ma poprawnie przeniesioną wartość, 13 komplet pól, 12 oba. Oba: 60%; tylko wartość: sześć; tylko kompletność: jedna; brak obu: jedna. To fikcyjny audyt dokumentów, bez rozpoznawania przyczyn i interpretowania rzeczywistych badań. H5P pozostaje powiązany.
+
 ## 9. Źródła
 
 1. Stanojevic S i wsp. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60:2101499. https://publications.ersnet.org/content/erj/60/1/2101499
@@ -140,5 +155,7 @@ W osobnej analizie Singh i wsp. [7] dotyczącej czterech wybranych rodzajów wyn
 6. Singh H, Thomas EJ, Mani S, et al. Timely follow-up of abnormal diagnostic imaging test results in an outpatient setting: are electronic medical records achieving their potential? Arch Intern Med. 2009;169(17):1578–1586. [PMID 19786677](https://pubmed.ncbi.nlm.nih.gov/19786677/), doi:10.1001/archinternmed.2009.263. EN; abstrakt badania pierwotnego odczytano 29.12.2026.
 
 7. Singh H, Thomas EJ, Sittig DF, et al. Notification of abnormal lab test results in an electronic medical record: do any safety concerns remain? Am J Med. 2010;123(3):238–244. [PMID 20193832](https://pubmed.ncbi.nlm.nih.gov/20193832/), EN, abstrakt odczytano 29.12.2026.
+
+8. Perrotta PL, Karcher DS. Validating Laboratory Results in Electronic Health Records: A College of American Pathologists Q-Probes Study. Arch Pathol Lab Med. 2016;140:926–931. [PMID 27575266](https://pubmed.ncbi.nlm.nih.gov/27575266/), EN, abstrakt odczytano 29.12.2026; rozbieżność w proporcji formatowania wymaga weryfikacji pełnego tekstu.
 
 Dostęp: 24 i 29.12.2026. Do recenzji klinicznej i walidacji importu Moodle.
