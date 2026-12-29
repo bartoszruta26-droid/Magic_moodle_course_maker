@@ -220,6 +220,21 @@ Opis alternatywny: linie A i B łączy bliższy wspólny węzeł X, a linia C od
 
 Uczestnik sporządza drugą wersję diagramu z odwróconą kolejnością liści A i B, następnie wyjaśnia zachowaną informację i dwa ograniczenia ilustracji. Prowadzący ocenia poprawność rozumowania oraz źródła, nie światopogląd. Odsyłacze EN zweryfikowano 28.12.2026; bez reprodukcji grafik. Istniejące ćwiczenia H5P nie uległy zmianie.
 
+## 14. Warsztat I. Ta sama hipoteza czy nowa relacja?
+
+![Trzy abstrakcyjne drzewa: I i II łączą A oraz B, III łączy A oraz C; długości gałęzi nie mają skali czasu.](drzewa_trzy_modele.svg)
+
+Ilustracja autorska; litery nie oznaczają rzeczywistych gatunków. Zadanie rozszerza stację H1 o porównanie trzech modeli, z których dwa przedstawiają tę samą relację, a trzeci odmienną. Materiał źródłowy do samodzielnego pogłębienia: [HHMI BioInteractive, Biodiversity and Evolutionary Trees](https://www.biointeractive.org/classroom-resources/biodiversity-and-evolutionary-trees), EN, odczyt 29.12.2026; link, bez kopiowania grafik i zadań.
+
+| Porównanie | Zadanie | Klucz |
+|---|---|---|
+| I – II | Wskaż relację zachowaną po zmianie kolejności etykiet. | A i B mają wspólny bezpośredni węzeł. |
+| II – III | Wskaż zmianę rzeczywistej hipotezy. | Trzeci model grupuje A z C. |
+| Wszystkie | Czy dłuższa linia C świadczy o większym wieku? | Nie, schemat nie ma skali czasu. |
+| I – III | Jak rozstrzygnąć, który model jest lepiej poparty? | Potrzebne dane i jawna metoda porównania, nie estetyka. |
+
+Zapisz w dwóch zdaniach, czym różni się poprawienie rysunku od zmiany hipotezy. Następnie uzasadnij, dlaczego żaden z modeli nie daje podstaw do hierarchii godności ludzi. Kryterium oceny: wskazanie węzła, rozpoznanie zakresu danych, oddzielenie faktu i wniosku normatywnego. Czytelnik może wykonać zadanie bez grafiki na podstawie jej opisu i tabeli. Nie zmieniono istniejących pakietów H5P.
+
 ## Bibliografia
 
 1. Jan Paweł II. Fides et ratio. Encyklika; 14 IX 1998, nr 34 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
