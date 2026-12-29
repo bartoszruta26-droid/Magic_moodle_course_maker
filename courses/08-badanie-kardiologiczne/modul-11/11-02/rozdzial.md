@@ -32,9 +32,15 @@ flowchart TD
 
 Opis alternatywny: zapis relacji, zakres potrzeb, właściwa odpowiedzialność, ustalenia i niewiadome. Diagram dotyczy informacji, nie algorytmu diagnostycznego.
 
+## 4. Izolacja i samotność jako odrębne zmienne w badaniach
+
+Analiza English Longitudinal Study of Ageing [3] objęła 5397 kobiet i mężczyzn po 50. roku życia; w średnim okresie obserwacji 5,4 roku odnotowano 571 nowych zdarzeń sercowo-naczyniowych. Samotność wiązała się z większymi szansami wystąpienia analizowanych zdarzeń (OR 1,27; 95% CI 1,01–1,57) po uwzględnieniu czynników w modelu. Dla izolacji społecznej nie stwierdzono takiej zależności. Badanie obserwacyjne nie rozstrzyga, czy samotność powoduje chorobę ani czy jej ograniczenie zmieni ryzyko u konkretnej osoby. Nie należy interpretować OR jako bezwzględnego wzrostu ryzyka o 27 punktów procentowych. Osobistą deklarację o samotności zachowujemy jako informację, nie rozpoznanie medyczne. W [stacjach D–E](praktyka.md#stacja-d-konstrukty-i-miary) ćwiczymy wyłącznie interpretację fikcyjnych dokumentów.
+
 ## Źródła
 
 1. European Society of Cardiology. [2025 ESC Clinical Consensus Statement on mental health and cardiovascular disease](https://doi.org/10.1093/eurheartj/ehaf191), Eur Heart J. 2025;46; EN. Odsyłacz do dokumentu konsensusu, nie formalnych wytycznych praktyki.
 2. ESC. [Essential messages](https://dam-assets.escardio.org/download/6d0d8c46d04a11f0b779fa04290027be), EN, odczyt 29.12.2026, bez reprodukcji dokumentów.
+
+3. Loneliness, social isolation and risk of cardiovascular disease in the English Longitudinal Study of Ageing. [PMID 30068233](https://pubmed.ncbi.nlm.nih.gov/30068233/), 2018, EN, odczyt 29.12.2026. Odsyłacz do badania pierwotnego bez reprodukcji narzędzi.
 
 Recenzja i Moodle otwarte.
