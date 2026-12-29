@@ -323,6 +323,12 @@ Przygotuj trzy kartoniki. Na pierwszym zapisz pojęcie występujące w tekście 
 Wymyślony plakat zawiera trzy zdania o starożytnej filozofii i trzy odniesienia do współczesnej katechezy. Cztery przypisania są sprawdzalne, dwa nie mają podstawy źródłowej. Uczestnik wskazuje braki (2/6 = 33,3% w modelowej próbce) i poprawia tylko nieuzasadnione elementy. Liczba nie dowodzi jakości całej publikacji. Następnie tworzy krótką notatkę z trzema akapitami: tekst źródłowy, późniejsza interpretacja, własna refleksja. W ostatnim akapicie wskazuje najmocniejszy możliwy kontrargument wobec swojej tezy. Dwa punkty za każdą kartę, cztery za chronologię i cztery za uzasadnienie granic twierdzenia. Nie zmieniamy konfiguracji ocen; animowany H5P pozostaje powiązany, a zadania są dostępne także tekstowo.
 
 
+## Powtórka interaktywna: sześć decyzji o wiarygodności źródeł
+
+W [planszy H5P](../h5p/analiza_historyczna.h5p) rozwinięto objaśnienia wszystkich osiemnastu wariantów odpowiedzi. Po wyborze zapoznaj się z wyjaśnieniem: wskazuje nie tylko poprawność, ale także konkretną czynność kontrolną. Rozróżnij tekst pierwotny od recepcji, podstawy pomiaru od autorytetu, strukturę od prawdziwości przesłanek, dzieło sztuki od dokumentacji wydarzenia, późniejszy komentarz od protokołu oraz znaczenia terminów od ich brzmienia.
+
+W wersji tekstowej wybierz dwie z tych sytuacji. Dla każdej zapisz źródło, datę, gatunek, zakres wniosku oraz jeden brak do wyjaśnienia. Wymień jedno źródło, które pozwoliłoby rozstrzygnąć rozbieżność. Ocena dotyczy rozumowania, nie wyznania uczestnika. Układ pytań, prawidłowe odpowiedzi i konfiguracja punktacji pozostały bez zmian; renderowanie Moodle nadal do sprawdzenia.
+
 ## Bibliografia
 
 1. Augustyn z Hippony. De doctrina christiana. Lib. II, cap. 40. Przekład angielski [Internet; dostęp 2026-12-23]. https://www.newadvent.org/fathers/12022.htm
