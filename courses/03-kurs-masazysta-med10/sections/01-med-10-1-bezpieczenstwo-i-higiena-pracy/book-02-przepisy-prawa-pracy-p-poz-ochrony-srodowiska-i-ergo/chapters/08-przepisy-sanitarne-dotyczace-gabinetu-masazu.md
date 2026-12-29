@@ -1,55 +1,65 @@
 # 1.2.7. Przepisy sanitarne dotyczące gabinetu masażu
 
-*Rozdział szczegółowy (podrozdział) tematu 1.2 — Przepisy prawa pracy, p.poż., ochrony środowiska i ergonomii*
+*Rozdział szczegółowy tematu 1.2 — przepisy prawa pracy, p.poż., ochrony środowiska i ergonomii.*
 
-## Dlaczego to ważne
+> Projekt do niezależnego przeglądu prawnego, sanitarnego i zawodowego. Zachowano tytuł i cel programu; zastąpiono nietematyczny szablon zabiegowy dostępny w historii repozytorium. Materiał nie stanowi indywidualnej oceny zgodności lokalu z prawem, zgody administracyjnej ani instrukcji wykonywania zabiegów. Nie używamy chemikaliów, sprzętu ani danych rzeczywistych klientów. Kurs nie nadaje państwowych kwalifikacji MED.10.
 
-Granice kompetencji masażysty: oceniasz potrzeby zabiegowe, NIE rozpoznajesz chorób; rekomendujesz konsultację, NIE zmieniasz leczenia; dbasz o autonomię klienta (informowana zgoda, prawo przerwania zabiegu w każdej chwili, obecność osoby towarzyszącej gdy chce). Piękno zawodu: dotyk jako służba— czysty intencyjnie, profesjonalny technicznie, sprawiedliwie dostępny dla każdego niezależnie od ceny usługi.
+## 1. Ustalenie właściwego zakresu przepisów
 
-## Istota zagadnienia — ujęcie systematyczne
+Sama nazwa „gabinet masażu” nie wyznacza wszystkich obowiązków prawnych. Znaczenie ma rzeczywisty charakter działalności i czynności, status podmiotu, zakres ewentualnych świadczeń zdrowotnych, sposób użytkowania lokalu oraz organizacja pracy. Przepisy dotyczące działalności leczniczej nie są automatycznie uniwersalnym regulaminem wszystkich usług odnowy biologicznej. Z drugiej strony brak wykonywania świadczeń zdrowotnych nie oznacza braku obowiązków sanitarnych i budowlanych.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Art. 22 ustawy o działalności leczniczej (tekst jednolity Dz.U. 2026 poz. 156) [1] dotyczy wymagań dla pomieszczeń i urządzeń podmiotów wykonujących działalność leczniczą. Rozporządzenie Ministra Zdrowia z 26 marca 2019 r., tekst jednolity Dz.U. 2022 poz. 402 [2], rozwija wymagania stosownie do rodzaju działalności. Przy analizie konieczne jest rozpoznanie właściwej kategorii podmiotu i odpowiedniego załącznika. W materiale nie ustalamy wymiarów ani dopuszczalności konkretnego gabinetu.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+Z kolei art. 16 ust. 1–3 ustawy o zapobieganiu zakażeniom i chorobom zakaźnym (tekst jednolity Dz.U. 2025 poz. 1675, z późniejszymi zmianami) [3] dotyczy szczególnych procedur dla osób innych niż udzielające świadczeń zdrowotnych wykonujących czynności naruszające ciągłość tkanek. Nie oznacza automatycznie identycznego obowiązku na tej podstawie dla każdej usługi masażu na nieuszkodzonej skórze. Art. 22 ust. 1 tej ustawy określa ogólny obowiązek utrzymania odpowiedniego stanu higieniczno-sanitarnego nieruchomości przez właściciela, posiadacza lub zarządzającego. To inny art. 22 niż w ustawie o działalności leczniczej.
 
-## Metodyka postępowania — krok po kroku
+Rozporządzenie z 17 lutego 2004 r. dotyczące zakładów fryzjerskich, kosmetycznych, tatuażu i odnowy biologicznej (Dz.U. 2004 nr 31 poz. 273) nie obowiązuje. ELI wskazuje na uchyloną podstawę prawną [4], a PSSE w Krakowie wyjaśnia utratę mocy z początkiem 2012 r. [5]. Nie wolno przedstawiać dawnych wymagań jako obowiązującej normy bez ustalenia aktualnego źródła.
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+## 2. Pracownia A. Dokumentacja wymagań
 
-## Scenariusz sytuacyjny (studium przypadku)
+| Pole | Modelowa analiza | Istotna granica |
+|---|---|---|
+| Rodzaj usługi | Opis rzeczywistych czynności i celu | Nie wnioskować z szyldu lub nazwy firmy |
+| Lokal | Przeznaczenie, sposób użytkowania i zakres prac | Nie potwierdzać zgodności bez właściwej oceny |
+| Podstawa | Tytuł i numer aktu, jednostka redakcyjna, stan prawny | Nie cytować uchylonego rozporządzenia jako obowiązującego |
+| Organizacja | Status czynności porządkowej, zakres i osoba odpowiedzialna | Nie wpisywać wykonania bez potwierdzenia |
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+Na papierowych kartach fikcyjnych lokali A i B porównaj wykaz wymagań, nie wchodząc do pomieszczeń ani nie dokonując pomiarów. Jeżeli pierwszy lokal ma ustalony status podmiotu leczniczego, a drugi jedynie nazwę handlową, zapisz odrębne podstawy lub niewiadomą. Zalecenia informacyjne organu sanitarnego odróżniaj od przepisów i decyzji wydanych w konkretnej sprawie. Dokumentację techniczną należy w realnym przedsięwzięciu konsultować z właściwymi specjalistami i organami.
 
-## Najczęstsze błędy początkujących
+~~~mermaid
+flowchart TD
+ A[Charakter działalności] --> B[Status podmiotu i lokalu]
+ B --> C[Właściwy aktualny przepis]
+ C --> D[Wymaganie i dowód spełnienia]
+ D --> E[Brak lub właściwa konsultacja]
+~~~
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+Opis alternatywny: pięć pól analizy dokumentów, bez uznawania tego schematu za decyzję administracyjną.
 
-## Pytania utrwalające
+## 3. Pracownia B. Sześć kart decyzji
 
-1. Omów mechanizmy leżące u podstaw: Przepisy sanitarne dotyczące gabinetu masażu. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PS1 | Checklistę dla podmiotu leczniczego zastosowano do usługi o nieustalonym charakterze. | Najpierw ustalić zakres i podstawę prawną. |
+| PS2 | Rozporządzenie z 2004 r. przytoczono jako aktualne. | Sprawdzić status ELI i obowiązujące przepisy. |
+| PS3 | Powołano „art. 22” bez nazwy ustawy. | Ustalić akt, jednostkę i zakres. |
+| PS4 | Procedury z art. 16 przedstawiono jako identyczny wymóg dla każdej usługi bez względu na czynności. | Uwzględnić warunki stosowania przepisu. |
+| PS5 | Zalecenie z poradnika nazwano wydaną zgodą na lokal. | Rozdzielić informację, normę i indywidualne rozstrzygnięcie. |
+| PS6 | Niepotwierdzoną czynność sanitarną oznaczono jako wykonaną. | Zachować prawdziwy status i wyjaśnić lukę przed dopuszczeniem miejsca przez właściwą osobę. |
 
-## Słowniczek minimalny
+## 4. Pracownia C. Audyt modelowego wykazu
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+W 16 kartach wymagań 12 wskazuje źródło, 10 datę sprawdzenia, osiem oba. Oba: 50%; tylko źródło: 4; tylko data: 2; brak obu: 2. To kompletność dokumentacji, nie wynik kontroli sanitarnej. Uczestnik poprawia dwa przykłady, nie składa wniosków, nie kontaktuje się z urzędem i nie stosuje środków chemicznych. Ocena (20 pkt): po dwa punkty za sześć kart, cztery za obliczenia oraz cztery za poprawny zakres i oznaczenie źródła.
 
----
+[H5P: cztery pola wymagań sanitarnych](01_02_07_cztery_pola_wymagan_sanitarnych.h5p) — numerowana klikalna plansza, cztery wybierane etapy, animacja GIF 3,2 s i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa: tabela i karty PS1–PS6. Wspólny ponumerowany autorski szablon, pakiet content-only; renderowanie i import otwarte.
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+## Źródła
+
+1. [Ustawa o działalności leczniczej, Dz.U. 2026 poz. 156, art. 22](https://eli.gov.pl/eli/DU/2026/156/ogl), PL, tekst jednolity; sprawdzić dalsze zmiany przed zastosowaniem.
+2. [Rozporządzenie z 26.03.2019 r., tekst jednolity Dz.U. 2022 poz. 402](https://eli.gov.pl/api/acts/DU/2022/402/text.html), PL, wymagania dla podmiotów leczniczych.
+3. [Ustawa o zapobieganiu i zwalczaniu zakażeń, Dz.U. 2025 poz. 1675, art. 16 i 22](https://eli.gov.pl/api/acts/DU/2025/1675/text/O/D20251675.pdf), PL; sprawdzić dalsze zmiany.
+4. [Rozporządzenie z 17.02.2004, Dz.U. 2004 poz. 273 — akt nieobowiązujący](https://eli.gov.pl/eli/DU/2004/273/ogl), PL.
+5. [PSSE Kraków — najczęściej zadawane pytania](https://www.gov.pl/web/psse-krakow/iv---najczesciej-zadawane-pytania-dotyczace-wody-do-picia-basenow-zakladow-fryzjerskich-kosmetycznych-hoteli), PL, pomocnicza informacja urzędu.
+
+Odczyt 29.12.2026. Cel 2500–3500 słów; pełny audyt zmian przepisów, recenzja prawna i sanitarna oraz test Moodle pozostają otwarte.
 
 <!-- subch-v2 -->
