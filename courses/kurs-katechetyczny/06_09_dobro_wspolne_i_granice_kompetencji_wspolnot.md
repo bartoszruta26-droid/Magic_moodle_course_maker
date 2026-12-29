@@ -132,6 +132,25 @@ Katechizm w nr 2238–2242 [9] przedstawia odpowiedzialność obywateli wobec pr
 
 Napisz dwa fikcyjne komunikaty dla społeczności: pierwszy informuje o celu działania, drugi o możliwości zgłoszenia uwagi. W każdym wskaż podmiot, podstawę kompetencji, zakres jawności oraz możliwą drogę weryfikacji. Nie twórz dokumentu urzędowego, rozstrzygnięcia prawnego ani dyspozycji wobec rzeczywistych osób. Prowadzący ocenia neutralność i poprawność rozróżnień, nie lojalność wobec instytucji. H5P pozostaje powiązany.
 
+## 11. Pracownia H. Dobry cel, godziwe środki i kontrola odpowiedzialności
+
+KKK 1902–1904 [10] odróżnia moralne uzasadnienie władzy od samego faktu jej wykonywania. W nauczaniu katolickim sprawowanie władzy powinno służyć dobru wspólnemu, posługiwać się środkami moralnie dopuszczalnymi i podlegać właściwym ograniczeniom. Zamiar pomocy nie usprawiedliwia zatem każdego sposobu działania. Przykładowo organizator akcji charytatywnej może dążyć do skuteczniejszego rozdzielania środków, ale nie powinien uzależniać pomocy od publicznego ujawniania prywatnych problemów. Rozważenie alternatyw pomaga dostrzec, że ten sam cel można osiągnąć bez niepotrzebnego obciążania osób. Nie jest to automatyczna porada prawna ani upoważnienie do rozstrzygania spraw innych organizacji.
+
+### Stacja H1. Cel nie zastępuje środka
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| DW19 | Sprawozdanie pomocy obejmuje zbędne szczegóły życia rodzinnego. | Zachować cel sprawozdawczy bez naruszania prywatności. |
+| DW20 | Koordynator sam rozpatruje każdą uwagę dotyczącą własnego działania. | Rozważyć właściwą niezależną drogę kontroli. |
+| DW21 | Pożyteczny cel uznano za przyzwolenie na wymuszenie deklaracji. | Rozdzielić cel i moralną ocenę środka. |
+| DW22 | Wątpliwość wobec rachunku finansowego uznano za atak na misję wspólnoty. | Umożliwić rzetelne wyjaśnienie i zachować godność. |
+| DW23 | W projekcie brak wskazania osoby odpowiedzialnej i terminu przeglądu. | Uzupełnić zakres odpowiedzialności oraz możliwość korekty. |
+| DW24 | Większość poparła działanie, więc pominięto ochronę praw mniejszości. | Oceniać także prawa i skutki dla każdej osoby. |
+
+### Stacja H2. Modelowy przegląd uzasadnienia
+
+W 16 fikcyjnych propozycjach 12 opisuje cel, 11 dokumentuje sposób kontroli, osiem oba. Oba: 50%; tylko cel: 4; tylko kontrola: 3; brak obu: 1. Nie jest to wskaźnik moralnej wartości osób. Wybierz dwie karty i zaproponuj mniej obciążający środek, określając jego zalety i ograniczenia. Ocena dotyczy argumentacji, nie deklaracji religijnych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Kościół katolicki. KKK 1906–1912. [Dobro wspólne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
@@ -146,5 +165,7 @@ Napisz dwa fikcyjne komunikaty dla społeczności: pierwszy informuje o celu dzi
 8. Sobór Watykański II. [Gaudium et spes, nr 75–76](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), 7.12.1965, EN; odsyłacz do oficjalnego źródła, odczyt 29.12.2026, bez reprodukcji dokumentu.
 
 9. KKK 2238–2242. [Władza w społeczności cywilnej, EN](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/v_the_authorities_in_civil_society.html); [wydanie ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a4_sp.html). Odczyt 29.12.2026, odsyłacze do oficjalnych wersji językowych, bez reprodukcji dokumentów.
+
+10. KKK 1902–1904. [Authority, EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/i-authority.index.html), [wydanie IT](https://www.vatican.va/archive/catechism_it/p3s1c2a2_it.htm). Odczyt 29.12.2026; odsyłacze do oficjalnych wersji, bez reprodukcji dokumentów.
 
 Źródła sprawdzono 24 i 29.12.2026. Recenzja teologiczna, prawna oraz test Moodle pozostają otwarte.
