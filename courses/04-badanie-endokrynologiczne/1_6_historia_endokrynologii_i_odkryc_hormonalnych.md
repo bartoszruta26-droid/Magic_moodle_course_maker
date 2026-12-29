@@ -970,6 +970,23 @@ Najważniejsze wnioski:
 
 Najważniejsza zasada praktyczna brzmi: postęp technologiczny zwiększa możliwości diagnostyczne, ale nie zastępuje krytycznego myślenia, wywiadu, badania fizykalnego, korelacji klinicznej i odpowiedzialności zawodowej.
 
+## 1.6.27. Pracownia historii źródłowej: odkrycie sekretyny i droga publikacji
+
+W chronologii prac Baylissa i Starlinga należy rozdzielić przeprowadzenie obserwacji, zakomunikowanie wyniku, wydanie pełnego artykułu i sformułowanie późniejszego pojęcia. Historyczne opracowanie *Secretin and the exposition of hormonal control* [19] podaje datę kluczowej obserwacji 16 stycznia 1902 r. oraz przedstawienie wyników w Royal Society tydzień później. Oryginalny pełny artykuł w *Journal of Physiology* [20] nosi datę 12 września 1902 r. W 1905 r. Starling przedstawił szerszą koncepcję chemicznej regulacji czynności narządów podczas wykładów Croonian, do której należało pojęcie hormonu. Nie utożsamiamy wyniku dotyczącego wydzielania trzustkowego z pełnym wyjaśnieniem wszystkich osi hormonalnych. Odczytujemy historię publikacji bez odtwarzania historycznych eksperymentów na zwierzętach czy ludziach.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| HE1 | Dzień obserwacji nazwano dniem wydania pełnego artykułu. | Rozdziel typ zdarzenia i jego źródło. |
+| HE2 | Wstępny komunikat i pełny artykuł policzono jako dwa niezależne odkrycia. | Zidentyfikuj powiązanie publikacji. |
+| HE3 | Późniejsze pojęcie przypisano dokładnie dacie pierwszej obserwacji. | Sprawdź historię nazewnictwa. |
+| HE4 | Współczesny komentarz oznaczono jako cytat z 1902 r. | Oddziel autorstwa, daty i typy źródeł. |
+| HE5 | Wynik dotyczący jednego sygnału nazwano dowodem wszystkich współczesnych mechanizmów. | Zachowaj zakres historycznego wniosku. |
+| HE6 | Materiał historyczny uznano za instrukcję współczesnej diagnostyki. | Nie zastępuje walidacji metod i aktualnych zaleceń. |
+
+### Stacja dokumentacyjna
+
+Między obserwacją 16 stycznia a komunikatem 23 stycznia 1902 r. upłynęło siedem dni. To odstęp między zdarzeniami historycznymi, nie czas potrzebny do niezależnego potwierdzenia. Przygotuj tabelę czterech etapów z datą, rodzajem dokumentu, autorstwem i ograniczeniem. Porównaj charakter historycznej metryki z [H5P czterech dat insuliny](h5p/01_06_cztery_daty_historii_insuliny.h5p), lecz nie utożsamiaj dwóch odrębnych odkryć.
+
 ## Bibliografia
 
 Poniższe źródła obejmują przeglądy historyczne, publikacje naukowe i materiały instytucji naukowych. W razie rozbieżności dat należy sprawdzić, czy autorzy odnoszą się do pierwszej obserwacji, publikacji, izolacji substancji, ustalenia struktury, czy wdrożenia klinicznego.
@@ -993,6 +1010,9 @@ Poniższe źródła obejmują przeglądy historyczne, publikacje naukowe i mater
 16. Yalow RS, Berson SA. Immunoassay of endogenous plasma insulin in man. J Clin Invest. 1960;39(7). doi:10.1172/JCI104130. [Artykuł pierwotny](https://www.jci.org/articles/view/104130).
 17. Yalow RS. [Nobel Lecture 1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf), EN.
 18. FDA. [Purple Book, Humulin R U-100, BLA 018780](https://purplebooksearch.fda.gov/index.cfm?blaNo=018780&event=productdetails), data pierwszej licencji produktu w USA 28.10.1982, EN.
+
+19. [Secretin and the exposition of hormonal control](https://pmc.ncbi.nlm.nih.gov/articles/PMC1665254/). J Physiol. 2004. EN, opracowanie historyczne, odczyt 29.12.2026.
+20. Bayliss WM, Starling EH. The mechanism of pancreatic secretion. J Physiol. 1902;28(5):325–353. [PMC1540572](https://pmc.ncbi.nlm.nih.gov/articles/PMC1540572/), doi:10.1113/jphysiol.1902.sp000920, EN, metrykę artykułu pierwotnego odczytano 29.12.2026.
 
 Źródła 10 oraz 16–18 sprawdzono 26.12.2026; publiczne odsyłacze bez reprodukcji.
 
