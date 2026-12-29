@@ -182,6 +182,25 @@ W prospektywnym wieloośrodkowym badaniu Fischera i wsp. [9] uwzględniono 217 s
 
 W badaniu [9] 50/217 ≈ 23,0%. Osobno, w abstrakcyjnym modelu 10 osób ma po pięć zaplanowanych spotkań, odbyło się 40 z 50 (80%). Jeśli cztery osoby miały choć jedną nieobecność, udział takich osób wynosi 40%. To różne mianowniki. Nie jest to odtworzenie badania ani zalecenie liczby sesji. Uczestnik zapisuje jednostkę, etap, źródło i niewiadomą. Bez diagnozowania, kwalifikacji do rehabilitacji, kontaktowania się z osobami i wykonywania prób oddechowych. H5P pozostaje powiązany.
 
+## 11. Pracownia H. Przyczyna przerwania a wynik uczestników kończących program
+
+Braeken i wsp. [10] opisali obserwacyjną kohortę osób z POChP: 518 oceniono przed rehabilitacją, 476 rozpoczęło program, a 419 go ukończyło. Ciężkie zaostrzenie podczas programu odnotowano częściej w grupie niekończącej niż kończącej (20,0% wobec 3,5%). Wśród kończących z ciężkim zaostrzeniem średnia zmiana wyniku sześciominutowego marszu wynosiła −24,8 m (95% CI od −94,0 do 44,5 m). Ten przedział obejmuje zero. Porównanie nie dowodzi, że zaostrzenie jest jedyną przyczyną przerwania udziału, ani nie określa odpowiedniego postępowania u konkretnej osoby.
+
+### Stacja H1. Audyt przepływu uczestników
+
+| Karta | Fikcyjna notatka do korekty | Rozwiązanie |
+|---|---|---|
+| MP25 | Wszystkie 518 osób rozpoczęło program. | Oddziel ocenionych od rozpoczynających. |
+| MP26 | Ukończenie wyniosło 419/518, czyli 88%. | Wartość 88% dotyczy 419/476. |
+| MP27 | Ciężkie zaostrzenie opisano jako rozpoznanie wszystkich nieobecnych. | To zdarzenie w podgrupie, nie wyjaśnienie każdego przypadku. |
+| MP28 | Średnia −24,8 m została przypisana każdej osobie. | Średnia grupowa nie jest wynikiem jednostki. |
+| MP29 | Wyniki kończących uznano za pełne dane wszystkich rozpoczynających. | Wskaż selekcję i brak pomiaru końcowego pozostałych. |
+| MP30 | Przedział obejmujący zero nazwano pewnym pogorszeniem. | Zachowaj niepewność oszacowania. |
+
+### Stacja H2. Trzy etapy, trzy mianowniki
+
+Z danych publikacji oblicz: 476/518 = 91,9% rozpoczęć wśród ocenionych; 419/476 = 88,0% ukończeń wśród rozpoczynających; 419/518 = 80,9% ukończeń względem całej grupy ocenionej. Różnice nie są sprzecznością, lecz skutkiem zmiany mianownika. Uczestnik kursu przygotowuje tabelę przepływu z trzema etapami, dopisuje 42 osoby nierozpoczynające i 57 niekończących w odrębnych rubrykach. Nie dopowiada przyczyn brakujących w źródle. Zadanie jest rachunkowe i dokumentacyjne, bez badania osób, planowania obciążeń lub decyzji klinicznych. Istniejący animowany H5P wspiera rozróżnianie etapów opieki.
+
 ## Bibliografia
 
 1. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for prevention, diagnosis and management of COPD. 2027 report, v1.1. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
@@ -197,5 +216,7 @@ W badaniu [9] 50/217 ≈ 23,0%. Osobno, w abstrakcyjnym modelu 10 osób ma po pi
 8. Kjærgaard J, Juhl CB, Lange P, Wilcke T. Adherence to early pulmonary rehabilitation after COPD exacerbation and risk of hospital readmission: a secondary analysis of the COPD-EXA-REHAB study. BMJ Open Respir Res. 2020;7:e000582. doi:10.1136/bmjresp-2020-000582. https://pubmed.ncbi.nlm.nih.gov/32816829/ (EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji).
 
 9. Fischer MJ, Scharloo M, Abbink JJ, et al. Drop-out and attendance in pulmonary rehabilitation: the role of clinical and psychosocial variables. Respir Med. 2009;103(10):1564–1571. [PMID 19481919](https://pubmed.ncbi.nlm.nih.gov/19481919/), [DOI](https://doi.org/10.1016/j.rmed.2008.11.020), EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego bez reprodukcji procedur.
+
+10. Braeken DCW, Spruit MA, Houben-Wilke S, et al. Impact of exacerbations on adherence and outcomes of pulmonary rehabilitation in patients with COPD. Respirology. 2017;22(5):942–949. [PMID 28139873](https://pubmed.ncbi.nlm.nih.gov/28139873/), doi:10.1111/resp.12987. EN, odczyt 29.12.2026, odsyłacz do abstraktu badania pierwotnego.
 
 Dostęp do źródeł: 23 i 29.12.2026. Wymagana niezależna recenzja pulmonologiczna, rehabilitacyjna i dydaktyczna oraz próbny import Moodle. Rozdział jest pierwszą praktyczną częścią modułu 52, nie wyczerpuje całej medycyny pulmonologicznej.
