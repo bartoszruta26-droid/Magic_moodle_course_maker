@@ -1068,6 +1068,27 @@ Jak należy zapisać wynik niejednoznaczny?
 
 ---
 
+## 20.1. Pracownia uzupełniająca: odrębność obserwacji i wniosku
+
+Araújo i wsp. [5] analizowali 1984 obserwacje odruchów u 62 osób. Dla zgodności ocen powtarzanych przez tego samego obserwatora oraz między obserwatorami mediany κ były mniejsze niż 0,4. W badanym projekcie czułość odpowiedzi Babińskiego wynosiła 59,7%, a dodatnia wartość predykcyjna 70,3%. Wielkości te odnoszą się do określonego wzorca odniesienia (dysfunkcja dróg piramidowych) i populacji, nie do wszystkich chorób neurologicznych. Nie pozwalają wyliczyć prawdopodobieństwa stanu konkretnego człowieka bez właściwej oceny. Duża liczba obserwacji nie oznacza analogicznej liczby niezależnych osób.
+
+### Stacja A. Czytanie mianowników i zakresu danych
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| OP1 | 1984 obserwacje opisano jako liczbę badanych osób. | Rozdzielić obserwacje i uczestników. |
+| OP2 | κ poniżej 0,4 przedstawiono jako odsetek trafnych diagnoz. | Rozpoznać miarę zgodności. |
+| OP3 | Czułość 59,7% uznano za wartość predykcyjną. | Rozróżnić mianowniki obu miar. |
+| OP4 | Brak odpowiedzi uznano za wykluczenie każdej dysfunkcji. | Zachować ograniczenia i nie zastępować specjalistycznej oceny. |
+| OP5 | Rozbieżność obserwatorów zastąpiono arbitralnie jednym wpisem. | Zachować oba źródła i niepewność. |
+| OP6 | Nieinformatywny zapis intymnego badania uznano za powód do powtórzenia ćwiczenia przez niewykwalifikowaną osobę. | Nie wykonywać prób; właściwa konsultacja i poszanowanie granic. |
+
+### Stacja B. Rachunek modelowy
+
+W 20 abstrakcyjnych kartach obserwatorzy uzgodnili kategorię w 14 przypadkach. Prosty odsetek zgodności to 70%, nie κ. Do wyliczenia κ potrzebne są także rozkłady kategorii. Uczestnik zapisuje źródło, kategorię, miarę i ograniczenie wniosku. Bez badania osób, ekspozycji, dotyku ani odtwarzania prób klinicznych.
+
+[H5P: cztery pola odruchów powierzchownych](h5p/08_04_cztery_pola_odruchow_powierzchownych.h5p) — klikalna infografika, cztery slajdy, GIF i trzy decyzje. Alternatywa tekstowa: karty OP1–OP6. Pakiet content-only, pilotaż Moodle i recenzja kliniczna otwarte.
+
 ## 21. Bibliografia i źródła edukacyjne
 
 1. Tomislav Sambolic, Dominik Ljubas, Ivan Jovanovic, Mario Habek. Superficial abdominal reflexes. *Practical Neurology*. 2021;21(6):541–542.  
@@ -1085,7 +1106,8 @@ Jak należy zapisać wynik niejednoznaczny?
 
 5. Rui Araújo, João Firmino-Machado, Pedro Correia, Mariana Leitão-Marques, João Carvalho, Marta Silva, Ana Nogueira, Carla Nunes. The plantar reflex: a study of observer agreement, sensitivity, and observer bias. *Neurology: Clinical Practice*. 2015;5(4):309–316.  
    https://doi.org/10.1212/CPJ.0000000000000155  
-   https://pmc.ncbi.nlm.nih.gov/articles/PMC5764473/
+   https://pmc.ncbi.nlm.nih.gov/articles/PMC5764473/  
+   [PMID 29443235](https://pubmed.ncbi.nlm.nih.gov/29443235/), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji procedur.
 
 6. Jennifer Singerman, Lee Lee. Consistency of the Babinski reflex and its variants. *European Journal of Neurology*. 2008;15(9):960–964.  
    https://doi.org/10.1111/j.1468-1331.2008.02219.x  
