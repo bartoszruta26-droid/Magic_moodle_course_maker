@@ -119,6 +119,21 @@ NICE NG86, pkt 1.4.11 oraz 1.4.13 [7], zwraca uwagę na terminowe i godne odpowi
 
 W 24 fikcyjnych kartach 18 podaje aktualną preferencję, 15 potwierdzony status pomocy, 12 oba. Oba: 50%; tylko preferencja: 6; tylko status: 3; brak obu: 3. Uczestnik poprawia dwa zapisy i wskazuje granicę własnej roli. Wskaźnik dokumentacyjny nie mierzy godności ani jakości życia. Nie wykonujemy czynności pielęgnacyjnych na osobach ani nie oceniamy ich klinicznie. H5P pozostaje powiązany.
 
+## 9. Pracownia E – ciągłość pomocy przy zmianie personelu
+
+NG86, punkty 1.4.6–1.4.8 [8], zwraca uwagę na odpowiedzialność organizatorów za odpowiednią obsadę i kompetencje zespołu, ciągłość wsparcia oraz przekazywanie istotnych informacji przy zmianie pracownika. Osoba korzystająca z pomocy powinna być informowana o zmianach, a uzgodnienia dotyczące jej wsparcia należy omawiać z nią, zamiast zakładać, że każda wcześniejsza decyzja nadal obowiązuje. Ciągłość nie oznacza obowiązku obecności jednej osoby w każdych warunkach; ważne jest zachowanie udokumentowanych preferencji oraz jasnego podziału odpowiedzialności. Nie wynika z tego, że pracownik może podejmować czynności poza swoimi kwalifikacjami. Wymogi organizacji opieki w Polsce podlegają własnym regulacjom i procedurom.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| P13 | Zmianę osoby wspierającej zapisano bez sprawdzenia zakresu jej kompetencji. | Wskazać odpowiedzialnego organizatora i niewiadomą. |
+| P14 | Nowy pracownik otrzymał wcześniejszy plan bez aktualizacji. | Oddzielić datę planu i datę aktualnej preferencji. |
+| P15 | Zapowiedź zmiany terminu uznano za uzgodniony termin. | Zachować status propozycji do potwierdzenia. |
+| P16 | Nieznaną przyczynę zmiany opiekuna zastąpiono domysłem. | Zapisać fakt i niewiadomą bez oceny osoby. |
+| P17 | Przekazanie dokumentu oznaczono jako wykonanie czynności. | Oddzielić informację, przyjęcie i wynik. |
+| P18 | W planie zabrakło odpowiedzialnego odbiorcy zgłoszenia. | Wskazać potrzebę ustalenia roli, nie podejmować nieuprawnionych działań. |
+
+W 25 fikcyjnych kartach 19 zawiera aktualną preferencję, 14 wskazuje odpowiedzialnego pracownika, 11 oba. Oba: 44%; tylko preferencja: 8; tylko rola: 3; żadnego: 3. Wskaźnik dotyczy dokumentacji. Porównaj dwie wersje przekazania, wskaż brak i sposób jego wyjaśnienia, bez kontaktów z realnymi pracownikami i bez wykonywania czynności pielęgnacyjnych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care. 2nd ed. 2025. https://www.who.int/publications/i/item/9789240103726
@@ -130,5 +145,7 @@ W 24 fikcyjnych kartach 18 podaje aktualną preferencję, 15 potwierdzony status
 6. NICE. [NG48 1.2.1–1.2.4, PDF s. 8](https://www.nice.org.uk/guidance/ng48/resources/oral-health-for-adults-in-care-homes-pdf-1837459547845#page=8), [s. 9](https://www.nice.org.uk/guidance/ng48/resources/oral-health-for-adults-in-care-homes-pdf-1837459547845#page=9), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji procedur.
 
 7. NICE. [NG86, 1.4.11 i 1.4.13, s. 17](https://www.nice.org.uk/guidance/ng86/resources/peoples-experience-in-adult-social-care-services-improving-the-experience-of-care-and-support-for-people-using-adult-social-care-services-pdf-1837698053317#page=17), EN, odczyt 29.12.2026, odsyłacz bez reprodukcji dokumentu.
+
+8. NICE. [NG86, pkt 1.4.6–1.4.8](https://www.nice.org.uk/guidance/ng86/chapter/Recommendations), EN, odczyt 29.12.2026; odsyłacz do oficjalnych rekomendacji dotyczących ciągłości pomocy.
 
 Źródła sprawdzono 24 i 29.12.2026. **Status:** praktyczny materiał do niezależnej recenzji pielęgniarskiej i medycznej, sprawdzenia lokalnych procedur oraz próbnego importu Moodle.
