@@ -117,6 +117,23 @@ Baumer i wsp. [6] ocenili powtarzalność elastografii fali ścinającej z wykor
 
 W modelowych danych cyfrowych 24 rekordy zawierają 17 oznaczeń sesji, 16 identyfikatorów fikcyjnego operatora i 12 obu pól. Kompletność obu: 50%; tylko sesja: pięć; tylko operator: cztery; brak obu: trzy. To miara jakości dokumentacji, nie powtarzalności metody. Wskaż pary, które można jednoznacznie przyporządkować do sesji i operatora, oraz brakujące dane. Nie odtwarzaj fizycznego badania. Oceniający sprawdza rachunek, poprawne jednostki i rozróżnienie między metadanymi a wynikiem pomiarowym. H5P pozostaje powiązany.
 
+## 3.6.8. Pracownia I. Odniesienie przestrzenne i zmiana pola pomiarowego
+
+Götschi i wsp. [7] oceniali możliwość tworzenia trójwymiarowych reprezentacji prędkości fali ścinającej w dwóch mięśniach uda u 16 zdrowych ochotników. Autorzy opisali powtarzalność map z ICC w zakresie 0,578–0,801 oraz systematyczne różnice regionalne w obrębie przedstawianych struktur. Porównanie całych map wymaga określenia wspólnego odniesienia geometrycznego i anatomicznego. Dwie wartości o tych samych jednostkach mogą dotyczyć różnych regionów, a przesunięcie obszaru analizy może zmienić wynik bez odpowiadającej mu zmiany całej struktury. W badaniu analizowano również zmienność po aktywności, lecz nie należy traktować tych obserwacji jako zatwierdzonego progu urazu czy kryterium dawkowania wysiłku. Pracownia nie odtwarza protokołu, nie obciąża tkanek i nie wykonuje obrazowania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OT31 | Próbę 16 ochotników uznano za 32 niezależne osoby. | Dwa regiony lub mięśnie nie podwajają liczby osób. |
+| OT32 | Zmianę wartości lokalnej nazwano zmianą całego mięśnia. | Wskaż zakres reprezentacji. |
+| OT33 | Dwa punkty bez wspólnego odniesienia uznano za ten sam region. | Zachowaj brak potwierdzonej porównywalności. |
+| OT34 | ICC uznano za bezwzględną niepewność w m/s. | Rozdziel miarę bezwymiarową i błąd w jednostce. |
+| OT35 | Związek parametru z cechą sprawności nazwano prognozą urazu. | Nie wyprowadzaj takiego wniosku z projektu wykonalności. |
+| OT36 | Wartość z mapy przypisano ćwiczeniu rehabilitacyjnemu. | Nie ustalaj indywidualnych zaleceń. |
+
+### Stacja J. Matryca odniesienia
+
+W fikcyjnym modelu A ma wartości 2, 4, 6 w polach X, Y, Z, a B wartości 6, 4, 2 w tych samych polach. Średnie obu modeli wynoszą 4, lecz różnice B−A to odpowiednio 4, 0 i −4. Gdy oznaczenia regionów są niepotwierdzone, także te porównania pozostają nieustalone. Sporządź metrykę pola, jednostki, źródła i warunku porównania. Dane są abstrakcyjne, nie opisują ludzkich tkanek. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. OpenStax. [University Physics Volume 1, 12.3 Stress, Strain, and Elastic Modulus](https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus), EN.
@@ -129,3 +146,5 @@ W modelowych danych cyfrowych 24 rekordy zawierają 17 oznaczeń sesji, 16 ident
 5. Götschi T, Schulz N, Snedeker JG, et al. Three-Dimensional Mapping of Shear Wave Velocity in Human Tendon: A Proof of Concept Study. Sensors. 2021;21(5):1655. [PMID 33673664](https://pubmed.ncbi.nlm.nih.gov/33673664/), doi:10.3390/s21051655, EN, abstrakt odczytano 29.12.2026.
 
 6. Baumer TG, Davis L, Dischler J, et al. Shear wave elastography of the supraspinatus muscle and tendon: Repeatability and preliminary findings. J Biomech. 2017;53:201–204. [PMID 28110933](https://pubmed.ncbi.nlm.nih.gov/28110933/), doi:10.1016/j.jbiomech.2017.01.008; EN, abstrakt odczytano 29.12.2026.
+
+7. Götschi T, Snedeker JG, Fitze DP, et al. Three-dimensional mapping of ultrasound-derived skeletal muscle shear wave velocity. Front Bioeng Biotechnol. 2023;11:1330301. [PMID 38179131](https://pubmed.ncbi.nlm.nih.gov/38179131/), doi:10.3389/fbioe.2023.1330301. EN, abstrakt odczytano 29.12.2026.
