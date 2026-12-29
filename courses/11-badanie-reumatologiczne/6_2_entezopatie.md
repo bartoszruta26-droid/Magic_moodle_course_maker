@@ -69,11 +69,28 @@ W innej publikacji z projektu DEUS [3], obejmującej 20 ośrodków, porównano 4
 
 W tym zestawieniu 413 + 282 = 695 uczestników; ich udziały wynoszą odpowiednio około 59,4% oraz 40,6%. To struktura próby badawczej, nie rozpowszechnienie SpA. Uczestnik sporządza metrykę źródła i ograniczeń bez badania osób, wykonywania USG czy proponowania leczenia. H5P pozostaje powiązany.
 
+## 6.2.7. Warsztat D. Cechy obrazowe także u osób bez choroby ścięgien
+
+W przekrojowym badaniu osób dorosłych w wieku 20–60 lat [4] włączono 64 uczestników bez choroby ścięgien i stawów kończyn dolnych. Opisano 320 entez; cechy elementarne w USG stwierdzono w 73 miejscach (22,8%) oraz u 47 osób (73,4%). To dwie różne jednostki analizy. W grupie 47 osób z cechami 27 miało je w jednym miejscu. Wybrane cechy obejmowały również entezofity i zwapnienia; nie wolno zamieniać liczby wszystkich zmian elementarnych na liczbę rozpoznań aktywnego zapalenia. Wiek i cel rekrutacji ograniczają przenoszenie wyników na inne populacje.
+
+| Karta | Zadanie | Odpowiedź wzorcowa |
+|---|---|---|
+| EN13 | Rozdziel licznik osób i miejsc | 47/64 osób, 73/320 miejsc; nie zamieniaj mianowników. |
+| EN14 | Ile osób nie miało opisywanych cech? | 64 − 47 = 17 według definicji badania, nie gwarancja braku choroby. |
+| EN15 | Ile spośród osób z cechami miało więcej niż jedno miejsce? | 47 − 27 = 20; liczba osób, nie miejsc. |
+| EN16 | Czy 73 miejsca stanowią 73 niezależne osoby? | Nie; wielokrotne obserwacje u jednej osoby mogą być zależne. |
+| EN17 | Czy częstość 22,8% oznacza częstość aktywnego zapalenia? | Nie; to zbiorcza kategoria zmian elementarnych. |
+| EN18 | Czy zdrowy uczestnik z cechą obrazową wymaga automatycznego leczenia? | Nie; badanie przekrojowe nie ustala wskazania do leczenia. |
+
+Opracuj dwa równoległe zdania raportu (jedno na poziomie osoby, drugie na poziomie przyczepu) i zaproponuj pytanie do autora publikacji o definicję danej cechy. Na tablicy zaznacz osobno liczby z projektu DEUS oraz badania osób zdrowych. Nie łącz ich do jednej tabeli trafności; odmienne grupy i definicje wyniku nie pozwalają na taki rachunek. Bez dodatkowych danych nie można ocenić wartości predykcyjnej u konkretnej osoby.
+
 ## Źródła
 
 1. NICE. Spondyloarthritis in over 16s: diagnosis and management, NG65. [Rekomendacje 1.1.10–1.1.12](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations). EN, odczyt 29.12.2026.
 2. Di Matteo A, Di Donato S, Smerilli G, et al. Relationship Between Ultrasound and Physical Examination in the Assessment of Enthesitis in Patients With Spondyloarthritis: Results From the DEUS Multicenter Study. Arthritis Rheumatol. 2025;77(1):22–33. [PMID 39165013](https://pubmed.ncbi.nlm.nih.gov/39165013/), doi:10.1002/art.42971. EN, odczyt 29.12.2026; badanie pierwotne, odsyłacz bez reprodukcji procedur.
 
 3. Di Matteo A, Smerilli G, Di Donato S, et al. Power Doppler signal at the enthesis and bone erosions are the most discriminative OMERACT ultrasound lesions for SpA: results from the DEUS multicentre study. Ann Rheum Dis. 2024;83(7):847–857. [PMID 38443140](https://pubmed.ncbi.nlm.nih.gov/38443140/), [DOI](https://doi.org/10.1136/ard-2023-225443). EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego z projektu DEUS.
+
+4. Ultrasound pathology of the entheses in an age and gender stratified sample of healthy adult subjects: a prospective cross-sectional frequency study. Clin Exp Rheumatol. [PMID 30620269](https://pubmed.ncbi.nlm.nih.gov/30620269/). EN, odczyt 29.12.2026; badanie pierwotne, link do publikacji.
 
 Recenzja kliniczna, lokalne procedury i import Moodle otwarte.
