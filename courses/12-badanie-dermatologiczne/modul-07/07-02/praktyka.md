@@ -53,6 +53,23 @@ W pilotażowym, retrospektywnym badaniu wieloośrodkowym Chauvel-Picard i wsp. [
 
 Rachunek: 77/117 ≈ 65,8% i 80/117 ≈ 68,4%; oba odsetki dotyczą ognisk, nie osób. W syntetycznej tabeli 20 kart opisano 12 ognisk o cechach kategorii A, 10 kategorii B, sześć obu; co najmniej jedna cecha w 16 kartach, czyli 80%. To nie są dane publikacji. Przygotuj krótką metrykę dwóch ognisk, z odrębnymi identyfikatorami, źródłem, metodą i ograniczeniem interpretacji. Bez badania, dotykania zmian ani rozpoznawania przyczyn.
 
+
+## Stacja F. Błąd systematyczny a granice zgodności
+
+W badaniu Mogensena i współautorów [5] obrazowano 93 osoby, do porównania grubości wybrano 34 ogniska łatwe do zidentyfikowania w OCT: 23 BCC i 11 rogowaceń słonecznych o grubości poniżej 2 mm. Metody OCT i HFUS odniesiono do biopsji. Średnie obciążenie pomiaru wynosiło odpowiednio 0,392 mm i 0,713 mm, w obu przypadkach w kierunku zawyżenia grubości. W badanej grupie OCT miało węższe granice zgodności. Wybór ognisk dobrze widocznych w obrazie ogranicza zakres wnioskowania: nie uzasadnia przeniesienia wyników na zmiany głębsze, niewidoczne ani inne rozpoznania. Nie jest to podstawa korekcji indywidualnego wyniku ani wybór metody diagnostycznej przez uczestnika.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OG19 | Liczbę 93 osób uznano za liczbę analizowanych ognisk. | Zachowaj osobno populację obrazowaną i wybraną podgrupę. |
+| OG20 | Średni błąd nazwano maksymalnym odchyleniem. | Średnia nie określa skrajnych różnic. |
+| OG21 | Węższe granice zgodności utożsamiono z identycznością metod. | Porównaj zakres rozrzutu i wielkość obciążenia, nie zakładaj zamienności. |
+| OG22 | Wartość 0,392 mm odjęto automatycznie od każdego wyniku. | Dane grupowe nie uzasadniają indywidualnej korekcji. |
+| OG23 | Grubość uznano za miarę ruchomości. | Nie zastępuj nieznanej właściwości innym parametrem. |
+| OG24 | Do porównania dopisano niewidoczne ogniska jako prawidłowe. | Zachowaj kryterium doboru i brak pomiaru. |
+
+Oblicz 0,713 − 0,392 = 0,321 mm: to różnica opisanych średnich obciążeń, nie granica zgodności. W fikcyjnym modelu dwa zestawy różnic: 0,1; 0,2; 0,3 oraz −0,4; 0,2; 0,8 mają identyczną średnią 0,2, lecz różny rozrzut. Uczestnik wskazuje źródło, jednostkę, badaną populację i ograniczenie. Nie wykonuje palpacji, obrazowania ani rozpoznania.
+
+
 [Interaktywna plansza H5P](ocena_ogniska.h5p) — cztery klikalne pola, wybierane etapy, krótka animacja i trzy pytania decyzyjne. Alternatywa tekstowa: karta OG1–OG6 i tabela w teorii. Import i dostępność pozostają do sprawdzenia.
 
 ## Źródła
@@ -60,3 +77,5 @@ Rachunek: 77/117 ≈ 65,8% i 80/117 ≈ 68,4%; oba odsetki dotyczą ognisk, nie 
 3. [High-frequency ultrasound: an essential non-invasive tool for the pre-therapeutic assessment of basal cell carcinoma](https://pubmed.ncbi.nlm.nih.gov/35024743/), EN, abstrakt badania pierwotnego; odczyt 29.12.2026. Odsyłacz bez reprodukcji materiału klinicznego.
 
 4. Chauvel-Picard J, Tognetti L, Cinotti E, et al. Role of ultra-high-frequency ultrasound in the diagnosis and management of basal cell carcinoma: pilot study based on 117 cases. Clin Exp Dermatol. 2023;48(5):468–475. [PMID 36763772](https://pubmed.ncbi.nlm.nih.gov/36763772/), doi:10.1093/ced/llad001. EN, abstrakt badania pierwotnego odczytano 29.12.2026.
+
+5. Mogensen M, Nürnberg BM, Forman JL, et al. In vivo thickness measurement of basal cell carcinoma and actinic keratosis with optical coherence tomography and 20-MHz ultrasound. Br J Dermatol. 2009;160(5):1026–1033. [PMID 19183171](https://pubmed.ncbi.nlm.nih.gov/19183171/), EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji rycin.
