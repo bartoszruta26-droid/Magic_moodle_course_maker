@@ -1309,3 +1309,23 @@ Uczestnik powinien wykazać, że potrafi:
 Przed wykorzystaniem rozdziału w kursie certyfikacyjnym lub szkoleniu klinicznym zaleca się okresowy przegląd bibliografii, zwłaszcza wytycznych dotyczących ciąży, dojrzewania, menopauzy, cukrzycy i przejścia do opieki dla dorosłych. Materiał powinien być aktualizowany po zmianie rekomendacji towarzystw naukowych, zakresów referencyjnych laboratoriów lub polskich regulacji zawodowych.
 
 **Najważniejsza zasada praktyczna:** prawidłowa interpretacja endokrynologiczna wymaga połączenia wieku, etapu rozwoju, fizjologii, objawów, metody laboratoryjnej i kontekstu pacjenta. Wynik laboratoryjny nie jest samodzielnym rozpoznaniem.
+
+
+## 27. Pracownia zakresów referencyjnych: populacja i metoda
+
+W badaniu CALIPER [21] włączono 600 zdrowych uczestników od urodzenia do 18 lat. Na konkretnej platformie immunochemicznej oceniono jedenaście oznaczeń; dziewięć wymagało podziału referencyjnego względem wieku, a siedem względem płci. Autorzy zauważyli różnice pomiędzy granicami wyznaczonymi na różnych platformach analitycznych. Zjawisko nie oznacza, że każdy analizowany parametr wymaga identycznego podziału ani że odsetki testów można przypisać pacjentom. Wiek i metoda to dwa odrębne pola, również jeżeli nazwa analitu jest taka sama. Zakres referencyjny opisuje określoną populację i procedurę analityczną; nie jest to indywidualny próg rozpoznania ani kryterium leczenia. W pracowni nie stosuje się zakresów liczbowych do ludzi, nie pobiera się próbek i nie interpretuje rzeczywistych badań.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PR1 | 600 uczestników nazwano 600 rodzajami testu. | Rozdziel jednostki. |
+| PR2 | Dziewięć oznaczeń z podziałem wieku uznano za dziewięciu pacjentów. | Jednostką jest oznaczenie w projekcie. |
+| PR3 | 9 i 7 dodano jako 16 różnych testów. | Kategorie mogą się pokrywać, całość to 11. |
+| PR4 | Zakres jednej platformy przeniesiono na drugą. | Wymagana odpowiednia lokalna weryfikacja. |
+| PR5 | Nieznany wiek zastąpiono kategorią osoby dorosłej. | Nie imputuj kontekstu. |
+| PR6 | Zakres referencyjny nazwano diagnozą. | Oddziel opis populacji i indywidualne rozpoznanie. |
+
+W fikcyjnym modelu 20 raportów 16 zawiera wiek, 14 identyfikator platformy, 11 oba. Oba: 55%; tylko wiek: pięć; tylko platforma: trzy; żadne: jedna. To kontrola dokumentacji, nie trafność diagnostyczna. Sporządź metrykę dwóch niepełnych kart, wskazując źródło, datę, jednostkę i granicę wniosku. Nie wykorzystujemy rzeczywistych danych dzieci.
+
+[H5P: cztery pola zakresu referencyjnego](materialy/01_09_cztery_pola_zakresu_referencyjnego.h5p) — cztery aktywne pola, wybór etapów, animacja GIF, trzy pytania decyzyjne z indywidualnymi objaśnieniami. Alternatywa tekstowa: PR1–PR6. Pakiet content-only do pilotażu, recenzja i renderowanie Moodle otwarte.
+
+21. [Pediatric reference intervals for endocrine markers and fertility hormones in healthy children and adolescents on the Siemens Healthineers Atellica immunoassay system](https://pubmed.ncbi.nlm.nih.gov/33957708/), PMID 33957708, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji tabel diagnostycznych; niezależna recenzja pediatryczno-endokrynologiczna otwarta.
