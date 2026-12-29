@@ -1214,6 +1214,21 @@ Klasyfikacja MDS opisuje cechy kliniczne drżenia i jego etiologię jako dwie od
 
 [Interaktywny H5P – kontekst drżenia](h5p/02_05_kontekst_drzenia.h5p) przedstawia cztery pola, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) i trzy decyzje z objaśnieniami. Alternatywa tekstowa: spoczynek, pozycja, ruch, zadanie. Animacja wyróżnia pojęcia; nie jest reprezentacją rzeczywistej kinematyki, amplitudy lub częstości drżenia. Sprawdzono strukturę archiwum content-only; nie testowano renderowania ani importu Moodle. Źródła odczytano 26.12.2026: [MDS, Consensus Statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC6530552/) i [NICE NG127, rekomendacje dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16).
 
+### Stacja 7. Dziennik ruchowy: zgodność w czasie a podsumowanie dnia
+
+W obserwacyjnym badaniu [17] 40 osób z chorobą Parkinsona oraz obserwatorzy dokonali 1288 sparowanych ocen w odstępach półgodzinnych. Zgodność kategorii w poszczególnych momentach była ograniczona (κ Cohena 0,358). Dodatkowo przedstawiono zgodność agregowanych danych o czasie w poszczególnych stanach ruchowych za pomocą współczynnika korelacji wewnątrzklasowej; dla czasu w stanie „Off” wynosił on 0,77. Tych dwóch wskaźników nie należy bezpośrednio odejmować ani utożsamiać. Opisują inne jednostki analizy i inne rodzaje zgodności. Samoocena zachowuje wartość jako źródło doświadczenia osoby; rozbieżność z obserwatorem nie oznacza celowej nierzetelności. Badanie dotyczyło wybranej populacji z fluktuacjami ruchowymi. Nie przeprowadzamy klasyfikacji stanów konkretnego pacjenta ani nie wyprowadzamy zmian leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| T7 | 1288 par ocen nazwano 1288 pacjentami. | Rozdziel liczbę osób i powtarzanych obserwacji. |
+| T8 | κ = 0,358 nazwano 35,8% identycznych wpisów. | Kappa uwzględnia zgodność oczekiwaną przypadkowo. |
+| T9 | ICC = 0,77 przypisano każdej półgodzinnej parze. | Dotyczy zagregowanego czasu w określonym stanie. |
+| T10 | Odmienną ocenę obserwatora uznano za dowód nieuczciwości osoby. | Dokumentuj odrębne perspektywy bez oceniania. |
+| T11 | Brak wpisu oznaczono jako brak objawu. | Oznacz brak danych. |
+| T12 | Różnicę raportów uznano za podstawę zmiany dawki. | Nie zastępuje indywidualnej oceny uprawnionego lekarza. |
+
+W abstrakcyjnym modelu A zapisano kategorię X w pierwszych dwóch z czterech przedziałów, w B w ostatnich dwóch. Obie sumy wynoszą dwa, jednak zgodność kategorii w czasie wynosi 0/4. Rachunek nie opisuje stanu klinicznego. Sporządź metrykę przedziałów, źródła i podsumowania; nie imputuj brakujących obserwacji. Zachowany H5P służy powtórzeniu pojęć. Niezależna recenzja neurologiczna i Moodle otwarte.
+
 ### Kryteria ogólne oceny OSCE
 
 | Kryterium | 0 punktów | 1 punkt | 2 punkty |
@@ -1302,6 +1317,8 @@ Poniższe źródła stanowią podstawę do dalszej nauki. Zalecenia należy każ
 14. **National Institute of Neurological Disorders and Stroke (NINDS).** Amyotrophic Lateral Sclerosis (ALS). [https://www.ninds.nih.gov/health-information/disorders/amyotrophic-lateral-sclerosis-als](https://www.ninds.nih.gov/health-information/disorders/amyotrophic-lateral-sclerosis-als). Informacje o chorobie neuronu ruchowego.
 15. **Myasthenia Gravis Foundation of America.** Myasthenia Gravis. [https://myasthenia.org/](https://myasthenia.org/). Materiały edukacyjne dla pacjentów i personelu, w tym informacje o kryzysie miastenicznym.
 16. **International Parkinson and Movement Disorder Society.** Clinical resources and educational materials. [https://www.movementdisorders.org/](https://www.movementdisorders.org/). Materiały dotyczące fenomenologii zaburzeń ruchowych.
+
+17. [Objective Observer vs. Patient Motor State Assessments Using the PD Home Diary in Advanced Parkinson's Disease](https://pubmed.ncbi.nlm.nih.gov/35903114/), PMID 35903114, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dziennika i procedur.
 
 ### Uwagi do korzystania z bibliografii
 
