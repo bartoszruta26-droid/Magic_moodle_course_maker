@@ -295,6 +295,23 @@ W zaleceniu NICE NG127 nr 1.10.4 wyróżniono współwystępowanie utrzymującyc
 
 Dwie osoby w fikcyjnym zestawie niezależnie opisały osiem kart. W pięciu opisach zgadzają się co do zakresu odpowiedzi, w dwóch różnią się, a w jednej brak drugiej oceny. Wśród siedmiu kart z dwiema ocenami zgodność wynosi 5/7, około 71,4%. Kompletność par w całym zestawie to 7/8, czyli 87,5%. Nie są to współczynniki kappa ani wskaźniki dokładności diagnostycznej, a brak oceny nie jest niezgodnością. Wyniki sztucznego zadania nie są wynikami badania Manschota i wsp.³ ani oszacowaniem zgodności u realnych pacjentów. W karcie zaliczenia odnotuj oddzielnie brak, rozbieżność i zgodność oraz jedno pytanie do odpowiedniego zespołu.
 
+## 16.7.18. Pracownia porównawcza: zgodność wewnątrz i pomiędzy obserwatorami
+
+Litvan i wsp. [14] ocenili odtwarzalność skali NINDS u czterech neurologów; analizą objęto 80 pacjentów, po 40 przed i po sesji szkoleniowej. Autorzy użyli statystyk kappa i opisali większą odtwarzalność oceny danego obserwatora niż zgodność między obserwatorami. Nie wykazali wpływu szkolenia na odtwarzalność w tym konkretnym projekcie. Wynik należy zestawić z odmiennymi rezultatami Manschota i wsp. [3], a nie traktować jako dowodu, że jedna skala zawsze zapewnia zgodność lub że szkolenia są pozbawione znaczenia. Różne projekty, liczebności, badani i warunki ograniczają bezpośrednią porównywalność. Odtwarzalność nie jest trafnością rozpoznania.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| ODR1 | 80 pacjentów nazwano 160 niezależnymi uczestnikami dwóch ocen. | Zachować faktyczny mianownik i strukturę projektu. |
+| ODR2 | Zgodność tego samego obserwatora nazwano zgodnością wszystkich neurologów. | Rozróżnić intra- i interobserver. |
+| ODR3 | Kappa utożsamiono z procentem prawidłowych rozpoznań. | Rozdzielić miarę zgodności oraz trafność. |
+| ODR4 | Wynik szkolenia przeniesiono na każdy program kształcenia. | Ograniczyć wniosek do badania. |
+| ODR5 | Rozbieżne wyniki dwóch badań zsumowano do jednej wartości. | Porównać projekt, skalę i warunki, nie uśredniać bez podstaw. |
+| ODR6 | Na podstawie stopnia odruchu przypisano rozpoznanie. | Zachować opis obserwacji i granicę interpretacji. |
+
+W sześciu abstrakcyjnych kartach pięć ma obie oceny, a spośród nich trzy są zgodne. 3/5 = 60% zgodności wśród dostępnych par, 5/6 ≈ 83,3% kompletności. To nie kappa ani dane publikacji. Napisz dwa zdania oddzielające zgodność i brak. Nie odtwarzamy prób, nie oceniamy odruchów uczestników ani nie wyznaczamy postępowania klinicznego.
+
+[H5P: cztery pola porównania odruchów](h5p/16_07_cztery_pola_porownania_odruchow.h5p) — klikalna infografika, animowane etapy i trzy decyzje. Alternatywa: karty ODR1–ODR6. Pakiet content-only, rzeczywiste odtwarzanie i test dostępności otwarte.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Odruchy głębokie kończyny górnej, wersja demonstracyjna](https://neurologicexam.med.utah.edu/adult/html/motor_normal.html#04). University of Utah, NeuroLogic Examination. Wydawca opisuje wybrane odruchy i podaje własną legendę skali. Na stacji porównaj przede wszystkim sposób podparcia, obserwacji i identyczność warunków, nie przepisuj legendy do innego protokołu.
@@ -322,3 +339,5 @@ W pięciu powyższych pozycjach sprawdzono tytuły i bezpośrednie sekcje na str
 12. World Health Organization. WHO Disability Assessment Schedule 2.0 [Internet]. [WHO](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule).
 
 13. NICE. [Uzasadnienie rekomendacji NG127 dla osób powyżej 16 lat](https://www.nice.org.uk/guidance/ng127/chapter/Rationale-recommendations-for-adults-aged-over-16), EN, dostęp 26.12.2026.
+
+14. Litvan I, Mangone CA, Werden W, et al. Reliability of the NINDS Myotatic Reflex Scale. Neurology. 1996;47(4):969–972. doi:10.1212/wnl.47.4.969. [PMID 8857728](https://pubmed.ncbi.nlm.nih.gov/8857728/). EN, odczyt 29.12.2026; badanie pierwotne, bez reprodukcji procedury.
