@@ -113,6 +113,25 @@ NICE NG204, pkt 1.3.1–1.3.4 [5], wskazuje możliwość udziału dzieci i młod
 
 W 24 modelowych kartach 18 wskazuje aktualną formę komunikacji, 16 datę potwierdzenia, 12 oba. Oba: 50%; tylko forma: 6; tylko data: 4; brak obu: 2. To kompletność dokumentacji, nie miara dojrzewania czy zdolności prawnej. Nie wykonujemy czynności na dzieciach. H5P pozostaje powiązany.
 
+## 1.9.7. Pracownia G. Dostępna osoba wspierająca i odrębność ról
+
+NICE NG204 w pkt 1.5.4–1.5.6 [6] podkreśla rozwijanie możliwości udziału dziecka i młodej osoby w podejmowaniu decyzji oraz rolę wspierających dorosłych. Preferowany zakres takiego udziału może się zmienić. Jeżeli zwykle dostępny opiekun nie może udzielić potrzebnego wsparcia, warto uwzględnić inną właściwą formę pomocy. Nie oznacza to automatycznego przeniesienia uprawnień rodzica na dowolną osobę towarzyszącą. W polskim kontekście zakres prawny, obowiązek ochrony dziecka i zasady udziału właściwych osób wymagają odrębnej oceny przez kompetentny personel. Ćwiczenia dotyczą odczytywania fikcyjnych statusów dokumentacji, nie rozstrzygania uprawnień.
+
+### Stacja G1. Role i aktualne życzenia
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| KB25 | Opiekun zapowiada obecność, dziecko prosi o inną formę wsparcia. | Zachować obie wypowiedzi i ustalić potrzebę właściwej konsultacji. |
+| KB26 | Propozycję pomocy nazwano potwierdzonym udziałem. | Rozdzielić plan od faktycznej dostępności. |
+| KB27 | Osoba wspierająca została oznaczona jako uprawniona do wszystkich decyzji. | Nie przypisywać uprawnień bez właściwej podstawy. |
+| KB28 | Starszą preferencję dotyczącą obecności potraktowano jako niezmienną. | Zachować daty i aktualny status. |
+| KB29 | Brak dostępnego opiekuna uznano za brak możliwości wysłuchania dziecka. | Wskazać potrzebę odpowiedniego wsparcia. |
+| KB30 | Organizacja kontaktu ma opóźnić pomoc w bezpośrednim zagrożeniu. | Przy faktycznym zagrożeniu natychmiast wezwać 112/999. |
+
+### Stacja G2. Metryka organizacji wsparcia
+
+W 20 modelowych kartach 14 wskazuje preferowaną osobę wspierającą, 12 status dostępności, osiem oba. Oba: 40%; tylko preferencja: 6; tylko status: 4; brak obu: 2. Nie jest to miara zaspokojenia potrzeb dzieci. Zanotuj role, zakres wsparcia, potwierdzone ustalenia i niewiadome. Nie rozmawiamy z rzeczywistymi dziećmi, nie oceniamy zgody ani nie wykonujemy badań. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Paediatric emergency triage, assessment and treatment: care of critically-ill children](https://www.who.int/publications/i/item/9789241510219), 2016, EN; przeznaczenie kliniczne dla właściwego personelu, odsyłacz bez reprodukcji procedur.
@@ -123,5 +142,7 @@ W 24 modelowych kartach 18 wskazuje aktualną formę komunikacji, 16 datę potwi
 4. NICE. [NG204, 1.6.2–1.6.3, s. 32](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=32), EN. Odczyt 29.12.2026, odsyłacz do źródła pierwotnego bez reprodukcji dokumentu.
 
 5. NICE. [NG204, 1.3.1–1.3.4, s. 20–21](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=20), [s. 21](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=21), EN. Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+6. NICE. [NG204, pkt 1.5.4–1.5.6, s. 26](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=26), EN, odczyt 29.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 29.12.2026. Projekt wymaga recenzji pediatrycznej i dydaktycznej; pilotaż Moodle pozostaje otwarty.
