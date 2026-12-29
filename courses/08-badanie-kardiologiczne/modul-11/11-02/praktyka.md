@@ -70,3 +70,20 @@ W 20 abstrakcyjnych kartach oba pomiary są dostępne u 15, tylko pierwszy u trz
 ## Stacja I. Współczynnik zdarzeń
 
 Na podstawie publikacji oblicz 1599 / 186762 × 1000 = 8,56 zdarzenia na 1000 osobolat. To surowy współczynnik całej analizowanej kohorty, nie wynik modelu i nie roczne prawdopodobieństwo konkretnej osoby. W fikcyjnym streszczeniu dopisz mianownik, jednostkę i zakres populacji. Nie stosujemy rzeczywistych kwestionariuszy ani nie oceniamy uczestników.
+
+## Stacja J. Porównanie populacji i punktów końcowych
+
+Naito R i wsp., [badanie PURE, BMJ Global Health 2021;6:e004124](https://pmc.ncbi.nlm.nih.gov/articles/PMC7986654/) (EN, odczyt 29.12.2026, CC BY-NC, wyłącznie odsyłacz), analizowali dane 119 894 dorosłych w średnim wieku z obszarów miejskich i wiejskich 20 państw. W publikacji odnotowano związek izolacji społecznej z nowymi zdarzeniami sercowo-naczyniowymi (HR 1,15; 95% CI 1,05–1,25), a osobno z udarem (HR 1,23; 95% CI 1,07–1,40). To oszacowania obserwacyjne dla określonych definicji ekspozycji i punktów końcowych, nie pomiary indywidualnego ryzyka i nie skuteczność pomocy społecznej. Duża i wielonarodowa próba nie gwarantuje identyczności zależności w każdym środowisku. Uczestnik odróżnia domeny wywiadu od miar populacyjnych.
+
+| Karta | Fikcyjny opis | Rozwiązanie |
+|---|---|---|
+| WP25 | HR 1,15 opisano jako wzrost ryzyka o 15 punktów procentowych. | Odróżnij względną miarę hazardu od ryzyka bezwzględnego. |
+| WP26 | Wynik dla udaru i wynik dla CVD zsumowano. | Zachowaj różne punkty końcowe, nie sumuj HR. |
+| WP27 | Liczbę państw uznano za liczbę niezależnych badań. | To wieloośrodkowa kohorta, sprawdź strukturę danych. |
+| WP28 | Izolację utożsamiono z subiektywną samotnością. | Zachowaj odrębne definicje. |
+| WP29 | Brak kontaktów automatycznie uznano za zaniedbanie rodziny. | Nie przypisuj winy, zachowaj potrzebę i relację osoby. |
+| WP30 | Przyczynę ostrego pogorszenia wyprowadzono z wyniku grupowego. | W rzeczywistej sytuacji zagrożenia niezwłoczna pomoc 112/999. |
+
+## Stacja K. Trzy pola porównania
+
+Zapisz osobno populację PURE i WHI, sposób określenia izolacji oraz punkt końcowy. Zaznacz, dlaczego odjęcie 1,08 od 1,15 nie jest różnicą skuteczności opieki. Przygotuj neutralne streszczenie z informacją o możliwości dobrowolnego wsparcia. Nie prowadź kontaktu z rzeczywistymi osobami ani nie wyznaczaj im ryzyka.
