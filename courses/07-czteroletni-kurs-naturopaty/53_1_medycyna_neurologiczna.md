@@ -163,6 +163,23 @@ W NICE NG71, punkty 1.7.2–1.7.8 [9], oddzielono zadania fizjoterapeuty, terape
 
 W 25 fikcyjnych kartach 17 opisuje zgłoszoną potrzebę, 15 zawiera wskazaną rolę odpowiedzialną, 12 oba: 48%. Tylko potrzeba: pięć; tylko rola: trzy; żadne: pięć. To kompletność dokumentu, nie miara sprawności osoby. Przygotuj fragment notatki bez przypisywania kompetencji, których nie potwierdzono; nie kontaktuj się z rzeczywistymi pacjentami. H5P pozostaje powiązany.
 
+## 12. Pracownia ósma. Priorytety osoby i rozmowa o przyszłej opiece
+
+NICE NG71, punkty 1.9.1–1.9.3 [10], obejmuje organizowanie rozmów o dalszym przebiegu choroby Parkinsona i przyszłej opiece, z uwzględnianiem priorytetów osoby, wspólnego podejmowania decyzji oraz odmiennych potrzeb informacyjnych bliskich i opiekunów. Uczestnik kursu odróżnia możliwość rozmowy od obowiązku ujawnienia prywatnych obaw. Dokumentacja powinna wskazywać, co omówiono z właściwym zespołem, a co dopiero planuje się omówić. Informacje o brytyjskich rozwiązaniach prawnych dotyczących przyszłych decyzji nie mogą być automatycznie przenoszone do polskiego porządku prawnego. Nie sporządzamy dyspozycji medycznych, nie przewidujemy przebiegu choroby konkretnej osoby i nie rozstrzygamy kwestii leczenia ani działań ratunkowych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| MN25 | Rodzina i osoba zgłaszają odmienne potrzeby informacyjne. | Rozdziel potrzeby; nie przyznawaj bliskim automatycznego dostępu do danych. |
+| MN26 | Zaplanowaną rozmowę zapisano jako zakończoną. | Zachowaj status i datę. |
+| MN27 | Edukator ma przewidzieć termin pogorszenia zdrowia. | Wyjaśnij granice roli i potrzebę właściwej oceny. |
+| MN28 | Osoba chce odłożyć rozmowę o przyszłości. | Uszanuj preferencję; nie wymuszaj deklaracji. |
+| MN29 | Brytyjski instrument prawny nazwano identycznym z polskim. | Oznacz jurysdykcję i potrzebę weryfikacji prawnej. |
+| MN30 | Przekazanie materiału pisemnego utożsamiono z jego zrozumieniem. | Rozdziel formę, odbiór i niepotwierdzone zrozumienie. |
+
+### Stacja I. Zapis statusu
+
+W 28 kartach syntetycznych 20 ma odnotowaną potrzebę informacyjną, 18 status rozmowy, a 14 oba pola. Oba: 50%; tylko potrzeba: sześć; tylko status: cztery; żadne: cztery. Oceniaj kompletność informacji, nie postawę osoby. Przygotuj dwa komunikaty: zaproszenie do rozmowy z właściwym zespołem i potwierdzenie, czego jeszcze nie ustalono. W razie rzeczywistego zagrożenia nie odracza się wezwania pomocy. Ćwiczenie nie dotyczy decyzji klinicznych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. NICE. Stroke rehabilitation in adults. NG236. 2023. [Zalecenia](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations).
@@ -178,5 +195,7 @@ W 25 fikcyjnych kartach 17 opisuje zgłoszoną potrzebę, 15 zawiera wskazaną r
 8. NICE. [NG71, 1.7.9, PDF s. 22](https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061#page=22), EN. Odczyt obu 29.12.2026; odsyłacze do oficjalnych rekomendacji.
 
 9. NICE. [NG71, 1.7.2–1.7.8, PDF s. 21](https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061#page=21), EN, odczyt 29.12.2026. Odsyłacz do ról specjalistycznych, bez instruktażu procedur.
+
+10. NICE. [NG71, 1.9.1–1.9.3, PDF s. 23–24](https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061#page=23), EN, odczyt 29.12.2026. Odsyłacz do zasad komunikacji, nie instrukcja postępowania.
 
 Źródła sprawdzone 23 i 29.12.2026. Symulacje i diagram autorskie. Recenzja neurologiczna i rehabilitacyjna oraz próba importu Moodle pozostają do wykonania.
