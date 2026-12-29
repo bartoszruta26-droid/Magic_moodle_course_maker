@@ -176,6 +176,25 @@ Odrębnie w KKK 1812–1813 opisano wiarę, nadzieję i miłość jako cnoty teo
 
 Na papierowym przykładzie wspólnego projektu zapisz osobno potwierdzony fakt, dobro wymagające ochrony i sprawiedliwy sposób przyznania zasług. Uzasadnij wybór z perspektywy miłości, bez oceniania sumienia. W razie fikcyjnego zagrożenia wskaż właściwą pomoc zamiast proponowania kontaktu między stronami. Oceniane są pojęcia oraz granice wniosku. H5P pozostaje powiązany.
 
+## 10. Pracownia I. Cztery cnoty kardynalne i trzy teologalne
+
+Tytuł XVI autorskiej Księgi XCIX, postanowienia 893–897 [16], rozróżnia cztery cnoty kardynalne i trzy teologalne, wskazując, że ich połączenie nie wyczerpuje wszystkich cnót i nie tworzy prostej odwrotności siedmiu wad głównych. W oficjalnym nauczaniu katolickim KKK 1805–1809 [17] przedstawia roztropność, sprawiedliwość, męstwo i umiarkowanie; KKK 1812–1813 omawia wiarę, nadzieję i miłość w ich odniesieniu do Boga. Zgodność klasyfikacji w tym punkcie nie czyni tekstu autorskiego dokumentem Magisterium ani prawem kanonicznym. Podczas zajęć rozpoznajemy znaczenie pojęć i ich możliwe współdziałanie, nie oceniamy stopnia cnoty czy wiary konkretnej osoby.
+
+### Stacja I1. Dobór pojęcia i zakres
+
+| Karta | Fikcyjny problem | Klucz |
+|---|---|---|
+| CH37 | Wybrano szybkie rozwiązanie bez ustalenia faktów. | Roztropność: poznanie sytuacji i odpowiedni środek, nie sam pośpiech. |
+| CH38 | W podziale zadań pominięto wcześniej uzgodnione prawa uczestnika. | Sprawiedliwość: odróżnij należne dobro od dowolnej nagrody. |
+| CH39 | Stanowcze zgłoszenie krzywdzącej sytuacji uznano za brak pokory. | Męstwo może służyć ochronie dobra; nie wymuszaj milczenia. |
+| CH40 | Umiarkowanie utożsamiono z odmową wszelkich zwykłych potrzeb. | Rozróżnij miarę i niepotrzebne wyrzeczenie. |
+| CH41 | Nadzieję zdefiniowano wyłącznie jako pozytywne przewidywania. | W ujęciu teologicznym ma odniesienie do Boga i łaski. |
+| CH42 | Zestaw siedmiu cnót nazwano kompletną listą wszystkich dyspozycji moralnych. | Odróżnij klasyfikację od pełnego katalogu. |
+
+### Stacja I2. Porównanie dokumentów
+
+Uczestnik zestawia trzy rubryki: pojęcie, oficjalne źródło i zakres autorskiego rozwinięcia. Za każdą kartę przyznaje dwa punkty za trafne rozróżnienie oraz jeden za granicę wniosku: maksimum 18. Wynik nie mierzy świętości ani wewnętrznej dyspozycji osoby. Wybierz dwie cnoty współdziałające w jednym fikcyjnym przypadku i uzasadnij wybór. Nie wymagamy deklaracji światopoglądowych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Objawienie. [Księga XCIX, preambuła i postanowienia 975–978](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorski, odczyt 28.12.2026.
@@ -199,5 +218,8 @@ Na papierowym przykładzie wspólnego projektu zapisz osobno potwierdzony fakt, 
 
 14. Objawienie. [Księga XCIX, Tytuł XV, postanowienia 880–887](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autora, odczyt 29.12.2026.
 15. KKK. [1812–1827](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.html), [1830–1832](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/iii_the_gifts_and_fruits_of_the_holy_spirit.html), EN, [1810–1813 IT](https://press.vatican.va/archive/ccc_it/documents/2663cat473-668.PDF#page=30), odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+16. Objawienie. [Księga XCIX, Tytuł XVI, postanowienia 893–897](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorski, odczyt 29.12.2026.
+17. KKK. [1805–1809 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), [1812–1813 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.html), [1803–1845 ES](https://www.vatican.va/archive/catechism_sp/p3s1c1a7_sp.html). Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Cel rozbudowy 2500–3500 słów. Teksty źródłowe odczytano 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
