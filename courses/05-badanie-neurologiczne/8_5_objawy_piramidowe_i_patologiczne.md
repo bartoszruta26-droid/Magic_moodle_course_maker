@@ -1067,6 +1067,21 @@ Przed sformułowaniem wniosku należy odpowiedzieć na pytania:
 - Czy wynik próby był technicznie wiarygodny?
 - Czy istnieje wcześniejsza dokumentacja pozwalająca ocenić dynamikę?
 
+### 24.2. Pracownia: trafność diagnostyczna nie jest zgodnością oceniających
+
+W badaniu Kato i wsp. z 2025 r. [22] porównano 46 osób operowanych z powodu ucisku rdzenia szyjnego z 42 kontrolami operowanymi w obrębie kręgosłupa lędźwiowego, spełniającymi określone warunki wykluczenia. Dla objawu Hoffmanna oszacowano czułość 46%, swoistość 98% oraz zgodność między oceniającymi κ = 0,84. Te trzy wielkości mają odmienne znaczenie. Wysoka zgodność oceniających nie dowodzi wysokiej czułości. Wyselekcjonowane grupy chirurgiczne nie stanowią próby losowej osób zgłaszających się do podstawowej opieki, a stan obrazowy nie jest identyczny z każdym klinicznym zespołem piramidowym. Nie przenosimy tych oszacowań na jednostkę ani nie wyprowadzamy z nich samodzielnego algorytmu diagnostycznego.
+
+| Karta | Fikcyjny opis danych | Rozwiązanie |
+|---|---|---|
+| OP1 | κ 0,84 przedstawiono jako 84% czułości. | Rozróżnij zgodność skorygowaną o przypadek i trafność. |
+| OP2 | Swoistość 98% uznano za prawdopodobieństwo choroby po wyniku dodatnim. | Odróżnij swoistość i wartość predykcyjną. |
+| OP3 | Grupy chirurgiczne nazwano populacją ogólną. | Zachowaj warunki doboru i ograniczoną przenośność. |
+| OP4 | Wynik ujemny ma wykluczyć wszystkie przyczyny objawów. | Odrzuć nieuprawnione rozszerzenie wniosku. |
+| OP5 | Brak informacji o osobie oceniającej uznano za potwierdzoną zgodność. | Zapisz niewiadomą. |
+| OP6 | W modelu opisano nagłe ciężkie pogorszenie. | W rzeczywistej sytuacji niezwłocznie uzyskać właściwą pomoc. |
+
+W abstrakcyjnej tabeli 100 fikcyjnych dodatnich stanów odniesienia występuje 46 zgodnych wyników dodatnich, a 100 ujemnych ma 98 zgodnych wyników ujemnych. Oblicz czułość i swoistość, następnie zmień wyłącznie proporcje populacji w innym modelu. Nie odtwarzamy badania klinicznego ani nie wykonujemy prób na uczestnikach. [H5P: cztery pola wiarygodności objawów](h5p/08_05_cztery_pola_wiarygodnosci_objawow.h5p): hotspoty, animowana plansza, trzy decyzje, alternatywa tekstowa w tabeli. Pakiet do pilotażu Moodle.
+
 ---
 
 ## 25. Podsumowanie kliniczne
@@ -1170,6 +1185,8 @@ Przed sformułowaniem wniosku należy odpowiedzieć na pytania:
 
 21. National Institute for Health and Care Excellence. **Neurological conditions: recognition and referral.** NICE guideline NG127.  
     https://www.nice.org.uk/guidance/ng127
+
+22. Kato Y, et al. Accuracy and Reliability of Physical Signs as a Diagnostic Tool for Cervical Cord Compression: A Cross-Sectional Study. 2025. [PMID 40223840](https://pubmed.ncbi.nlm.nih.gov/40223840/), EN, odczyt 29.12.2026. Badanie pierwotne, odsyłacz bez reprodukcji metod.
 
 ### Materiały edukacyjne
 
