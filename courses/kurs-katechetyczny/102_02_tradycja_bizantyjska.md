@@ -119,6 +119,23 @@ W *Orientale lumen* nr 7–8 [8] Jan Paweł II ukazuje znaczenie świadectwa Cyr
 
 Przygotuj trzy kartoteki źródłowe dla nr 7, 8 i 24 dokumentu. Każda zawiera temat, rodzaj wypowiedzi, adresata oraz granicę wniosku. Zestaw znaczenie języka z pojęciem ciągłości i wzajemnej wiedzy; nie przypisuj konkretnej osobie przynależności na podstawie jej języka. Na modelowych 15 kartach 11 wskazuje źródło i 10 jego gatunek, osiem oba; kompletność obu pól to 8/15. Nie jest to miara wiary. H5P pozostaje powiązany.
 
+## 10. Pracownia H. Przynależność kanoniczna a uczestnictwo w życiu wspólnoty
+
+W promulgowanym tekście CCEO, tytuł II, kan. 35–38 [9], odrębnie opisano zachowanie własnego obrządku w określonym przypadku wejścia do pełnej komunii katolickiej, formalny skutek przejścia do innego Kościoła sui iuris oraz odnotowanie przynależności i przejścia w dokumentacji. Kan. 38 odróżnia powierzenie wiernego opiece hierarchy lub proboszcza innego Kościoła sui iuris od zmiany jego przynależności. Zestawienie tych przepisów pomaga wyjaśnić, dlaczego obecność na wydarzeniu, język modlitwy, miejsce zamieszkania czy korzystanie z duszpasterskiej pomocy nie mogą same zastąpić kompetentnego ustalenia statusu. Przywołujemy tekst promulgowany w 1990 r.; przed rozstrzyganiem rzeczywistych spraw wymagana jest weryfikacja późniejszych zmian, prawa partykularnego i okoliczności przez kompetentnego kanonistę. Nie przeprowadzamy rzeczywistych zmian, nie składamy oświadczeń i nie odtwarzamy czynności sakramentalnych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| TB31 | Udział w katechezie bizantyjskiej nazwano zmianą przynależności. | Rozdziel wydarzenie i status kanoniczny. |
+| TB32 | Powierzenie opiece innego duszpasterza utożsamiono z przejściem. | Zwróć uwagę na odrębne pojęcia w kan. 38. |
+| TB33 | Relację ustną nazwano urzędowym wpisem. | Zachowaj źródło i status dokumentu. |
+| TB34 | Każdy autor materiału katechetycznego uznaje się za właściwą władzę. | Rozpoznaj ograniczenie roli i kompetencji. |
+| TB35 | Wersję kodeksu z 1990 r. uznano za pełną analizę aktualnej sprawy. | Potrzebna weryfikacja zmian i zakresu prawa. |
+| TB36 | Uczestnika proszono o ujawnienie prywatnej dokumentacji chrztu. | Wybierz fikcyjny przykład i chronić prywatność. |
+
+### Stacja I. Metryka źródła
+
+W modelowych 18 kartach 13 określa rodzaj dokumentu, 11 wskazuje jego datę, osiem oba. Oba: 44,4%; tylko rodzaj: pięć; tylko data: trzy; żadne: dwie. Przygotuj krótkie porównanie kan. 37 i 38 wskazujące, czego nie można wywnioskować z samego uczestnictwa w wydarzeniu. Nie oceniamy wiary ani przynależności uczestników. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja 16.12.2026 PL](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), [EN](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html), pięć tradycji, równa godność Kościołów.
@@ -132,5 +149,7 @@ Przygotuj trzy kartoteki źródłowe dla nr 7, 8 i 24 dokumentu. Każda zawiera 
 7. KKK 1200–1209. [Liturgical Diversity and the Unity of the Mystery, EN](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2.html) · [ES](https://www.vatican.va/archive/catechism_sp/p2s1c2a2_sp.html) · [LA](https://press.vatican.va/archive/catechism_lt/p2s1c2a2_lt.htm), odczyt 29.12.2026.
 
 8. Jan Paweł II. *Orientale lumen*, nr 7–8, 24–26. [EN](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html) · [LA](https://www.vatican.va/content/john-paul-ii/la/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html) · [ES](https://www.vatican.va/content/john-paul-ii/es/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html), odczyt 29.12.2026.
+
+9. Jan Paweł II. [CCEO, kan. 35–38, LA, promulgowany tekst](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf#page=1066), [tekst Vatican.va](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). Odczyt 29.12.2026; aktualizacja prawna i recenzja kanonistyczna pozostają otwarte.
 
 Odczyt 29.12.2026; publiczne odsyłacze, nie stwierdzono licencji pozwalającej na przedruk. Recenzja i pilotaż Moodle otwarte.
