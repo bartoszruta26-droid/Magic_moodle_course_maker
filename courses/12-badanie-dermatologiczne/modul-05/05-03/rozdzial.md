@@ -61,6 +61,12 @@ DermNet [10] opisuje odmienne mechanizmy pigmentacji związanej z niektórymi su
 
 [Stacje J–K](praktyka.md#stacja-j-podejrzenie-a-dowód) dotyczą fikcyjnych danych i komunikacji niepewności. Nie wprowadzamy ani nie odstawiamy leków, nie ponawiamy ekspozycji, nie dokonujemy rzeczywistych zgłoszeń. Przy ciężkim nagłym pogorszeniu lub bezpośrednim zagrożeniu życia konieczna jest pilna pomoc (112/999).
 
+## 5.3.8. Reprezentatywność obrazów a wyniki modeli
+
+Daneshjou i wsp. [12] ocenili modele rozpoznawania obrazów na zbiorze DDI, obejmującym różne odcienie skóry oraz rozpoznania potwierdzone patomorfologicznie. W badanym zbiorze wykazali istotne ograniczenia modeli, zwłaszcza dla ciemniejszych odcieni skóry i rzadziej spotykanych chorób. Dalsza adaptacja modeli w tym badaniu zmniejszała różnice wyników. Nie stanowi to potwierdzenia, że dowolny model jest bezpieczny w każdej populacji, ani że sztuczna inteligencja zastępuje niezależną ocenę dermatologiczną. Konsensus CLEAR Derm [13] podkreśla potrzebę jawnego opisu danych, metody oceny i warunków zastosowania systemu.
+
+W [stacjach L–M](praktyka.md#stacja-l-reprezentatywność-i-zakres-oceny) analizujemy jedynie opublikowane wnioski i abstrakcyjne rekordy z kodami A oraz B. Nie pobieramy zdjęć klinicznych, nie klasyfikujemy pigmentacji ludzi, nie budujemy ani nie stosujemy narzędzia diagnostycznego.
+
 ## Źródła
 
 1. DermNet. [Skin pigmentation problems](https://dermnetnz.org/topics/skin-pigmentation-problems), EN, wprowadzenie.
@@ -78,5 +84,8 @@ DermNet [10] opisuje odmienne mechanizmy pigmentacji związanej z niektórymi su
 
 10. DermNet. [Drug-induced skin pigmentation](https://dermnetnz.org/topics/drug-induced-pigmentation), EN, 2023; odsyłacz do opisu mechanizmów, bez kopiowania zdjęć klinicznych.
 11. European Medicines Agency. [Reporting suspected side effects](https://www.ema.europa.eu/en/about-us/what-we-do/safety-medicines/reporting-suspected-side-effects), EN, sekcje o związku przyczynowym i interpretacji danych, odczyt 29.12.2026.
+
+12. Daneshjou R, Vodrahalli K, Novoa RA i wsp. Disparities in dermatology AI performance on a diverse, curated clinical image set. Sci Adv. 2022;8:eabq6147. doi:10.1126/sciadv.abq6147. [PMID 35960806](https://pubmed.ncbi.nlm.nih.gov/35960806/), EN, publikacja badawcza.
+13. [Checklist for Evaluation of Image-Based Artificial Intelligence Reports in Dermatology: CLEAR Derm Consensus Guidelines](https://pubmed.ncbi.nlm.nih.gov/34851366/), EN, konsensus, odczyt 29.12.2026; odsyłacze bez pobierania zbiorów fotografii lub reprodukcji dokumentów.
 
 Odczyt 29.12.2026; odsyłacze bez reprodukcji zdjęć klinicznych. Cel 2500–3500 słów, niezależna recenzja i test Moodle otwarte.

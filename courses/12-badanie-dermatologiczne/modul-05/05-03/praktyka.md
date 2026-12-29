@@ -82,3 +82,18 @@ W 24 abstrakcyjnych rekordach 19 zawiera nazwę skali, 15 źródło etykiety, 12
 ## Stacja K. Trzy osobne liczby
 
 W fikcyjnym zbiorze 10 zgłoszeń osiem zawiera informację o dacie zauważenia zmiany; są w nich łącznie 14 opisów zdarzeń. Wynik 8/10 = 80% dotyczy kompletności pola. Liczba 14 to liczba opisów, nie osób, a częstość zmian w całej populacji pozostaje nieznana. Uczestnik zapisuje trzy odrębne jednostki i wyjaśnia, dlaczego żaden wynik nie dowodzi związku przyczynowego. Ocena (8 pkt): po dwa za mianownik, jednostkę, interpretację i ograniczenie. H5P pozostaje powiązany; żadnych rzeczywistych zgłoszeń, zdjęć ani prób z substancjami.
+
+## Stacja L. Reprezentatywność i zakres oceny
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PI31 | W raporcie podano tylko jeden zbiorczy wynik dla niejednorodnych danych. | Sprawdzić liczebności i wyniki podgrup. |
+| PI32 | Brak rzadkich klas uznano za dowód skuteczności w ich rozpoznawaniu. | Nie wnioskować o nieocenionych przypadkach. |
+| PI33 | Lepszy wynik po adaptacji w tym samym zbiorze nazwano dowodem działania wszędzie. | Rozróżnić wyniki badane i niezależną walidację. |
+| PI34 | Barwę obrazu przypisano osobie bez metryki warunków. | Zachować ograniczenie pomiaru, nie imputować cechy. |
+| PI35 | Ocenę techniczną modelu utożsamiono z wynikiem zdrowotnym. | Odróżnić punkt końcowy badania od efektu klinicznego. |
+| PI36 | Zaproponowano samodzielną ocenę zdjęcia osoby. | Nie wykonywać diagnozy; pozostawić właściwemu klinicyście. |
+
+## Stacja M. Dwa modelowe mianowniki
+
+W zbiorze fikcyjnym A poprawnie opisano 90/100 rekordów, w B 6/10; łączny wynik 96/110 ≈ 87,3% maskuje różnicę 90% i 60%. To wyłącznie ilustracja matematyczna, nie wyniki publikacji [12], ani miara kliniczna. Kursant zapisuje jednostkę, zakres, mianowniki i niepewność (8 pkt). Nie przypisujemy kodów ludziom, nie używamy modeli diagnostycznych. H5P pozostaje powiązany.
