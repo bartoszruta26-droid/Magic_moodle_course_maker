@@ -158,6 +158,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 6.3.2. Nadżerka i owrzodzenie
 - 6.3.3. Blizna i lichenizacja
 
+[Teoria](modul-06/06-03/rozdzial.md)
+
 ## Moduł 7. Badanie palpacyjne
 
 ### 7.1. Technika
