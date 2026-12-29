@@ -1,0 +1,24 @@
+flowchart LR
+    A["A: 2 jednostki — początek obu gałęzi"]
+    B["B: 3 jednostki — gałąź dłuższa"]
+    C["C: 1 jednostka — gałąź krótsza"]
+    D["D: 2 jednostki — po B i C"]
+    E["Koniec modelu — max(7, 5) = 7"]
+    F["Droga A–B–D — 2 + 3 + 2 = 7"]
+    G["Droga A–C–D — 2 + 1 + 2 = 5"]
+    H["Różnica gałęzi: 2 — Tylko w zadanych warunkach"]
+    A --> B
+    A --> C
+    B --> D
+    C --> D
+    D --> E
+    F --> H
+    G --> H
+    style A fill:#dbeafe,stroke:#334155,color:#172f47
+    style B fill:#fde68a,stroke:#334155,color:#172f47
+    style C fill:#d1fae5,stroke:#334155,color:#172f47
+    style D fill:#dbeafe,stroke:#334155,color:#172f47
+    style E fill:#e2e8f0,stroke:#334155,color:#172f47
+    style F fill:#fde68a,stroke:#334155,color:#172f47
+    style G fill:#d1fae5,stroke:#334155,color:#172f47
+    style H fill:#e2e8f0,stroke:#334155,color:#172f47
