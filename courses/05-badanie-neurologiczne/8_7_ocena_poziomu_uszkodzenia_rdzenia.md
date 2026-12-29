@@ -1286,3 +1286,22 @@ Nie. Pojedynczy test nie ma wystarczającej wartości do wykluczenia zespołu. P
 ISNCSCI 2026 jest najnowszym wydaniem standardu na dzień opracowania rozdziału. Dostępny publicznie arkusz 2026 stanowi podstawę prezentowanej kolejności klasyfikacji, definicji poziomów, oceny AIS i ZPP. Pełny tekst wydania 2019 wykorzystano jako szczegółowe źródło techniki badania i punktów kluczowych, z zastrzeżeniem nadrzędności wydania 2026. Przy stosowaniu standardu w dokumentacji klinicznej należy korzystać z oficjalnego arkusza obowiązującego w danej placówce i aktualnych materiałów szkoleniowych ASIA/ISCoS.
 
 Treść rozdziału jest opracowaniem dydaktycznym, a nie substytutem podręcznika ISNCSCI, lokalnej procedury urazowej ani indywidualnej decyzji klinicznej. W przypadku rozbieżności między materiałem dydaktycznym a aktualnym oficjalnym standardem należy stosować aktualny standard.
+
+## 25. Pracownia danych. Klasyfikacja i wersja standardu
+
+Snider i wsp. [19] przeprowadzili ankietowe badanie 107 specjalistów, którzy klasyfikowali sześć przypadków według wydania ISNCSCI 2019. Ogólna poprawność klasyfikacji wyniosła 74,6%, natomiast dla kompletności uszkodzenia 95,3%, poziomu czuciowego 91,1%, ruchowej strefy częściowego zachowania 54,7% i stopnia AIS 57,3%. Różnice pokazują, że poszczególne elementy klasyfikacji mogą mieć odmienną trudność. Nie można z nich wyprowadzić częstości błędnych rozpoznań u pacjentów ani dokładności nowszego wydania 2026. Wynik ankiety nie oznacza również, że 74,6% uczestników bezbłędnie wykonało wszystkie zadania. Uczestnik kursu odróżnia interpretację gotowego zapisu od wykonania badania.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PR01 | Wyniki wersji 2019 przypisano standardowi 2026. | Zachowaj wersję i datę klasyfikacji. |
+| PR02 | 107 osób i sześć przypadków nazwano 642 pacjentami. | Rozdziel ankietowanych, zadania i pacjentów. |
+| PR03 | 95,3% poprawności jednego pola przypisano całemu badaniu. | Zachowaj rozdzielne wyniki. |
+| PR04 | Wynik AIS utożsamiono z dokładnością badania czucia. | Odnotuj właściwą kategorię. |
+| PR05 | Brak wartości wpisano jako brak funkcji. | Nie zastępuj nieznanego wyniku zerem. |
+| PR06 | Poprawne zadanie uznano za potwierdzenie kwalifikacji klinicznej. | Oddziel rozwiązywanie kart i praktyczne uprawnienia. |
+
+W abstrakcyjnym modelu 12 formularzy zawiera po cztery pola, czyli 48 pól; 36 poprawnych daje 75% na poziomie pól. Nie wynika z tego liczba formularzy bez żadnego błędu. Jeśli dziewięć formularzy było całkowicie poprawnych, pozostałe trzy mogą mieć po cztery błędy; jeśli błędy są rozproszone, wynik formularzowy będzie inny. Liczby modelowe nie są danymi publikacji [19]. Oceniaj wersję, jednostkę, kompletność i granicę wniosku. Nie wykonujemy badań ani klasyfikacji klinicznych osób. Przy rzeczywistym nagłym zagrożeniu pierwszeństwo ma odpowiednia pomoc.
+
+**Interakcja do pilotażu:** [Cztery pola opisu poziomu rdzenia](h5p/08_07_cztery_pola_opisu_poziomu_rdzenia.h5p) — numerowana infografika, cztery etapy, animacja GIF, trzy zadania i alternatywa tekstowa. Autorskie grafiki schematyczne, bez danych pacjentów. Recenzja i renderowanie Moodle pozostają otwarte.
+
+19. Snider BA, Eren F, Reeves RK, Rupp R, Kirshblum SC. The International Standards for Neurological Classification of Spinal Cord Injury: Classification Accuracy and Challenges. Top Spinal Cord Inj Rehabil. 2023;29(1):1–15. [PMID 36819931](https://pubmed.ncbi.nlm.nih.gov/36819931/), doi:10.46292/sci22-00036. EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego.
