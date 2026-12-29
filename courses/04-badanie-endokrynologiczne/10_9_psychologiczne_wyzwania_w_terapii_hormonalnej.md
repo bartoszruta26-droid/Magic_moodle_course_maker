@@ -135,6 +135,21 @@ Dalsgaard i wsp. [9] w przekrojowej analizie ankiety z regionu środkowej Danii 
 Rachunek na zaokrąglonych odsetkach: 11% + 14% − 4% = około 21% w co najmniej jednej kategorii, jeżeli są to udziały całkowite zawierające część wspólną. Nie odtwarzamy z nich dokładnych liczebności. Uczestnik sporządza metrykę obu definicji i statusu odpowiedzi. H5P pozostaje powiązany; bez kwestionariuszy na osobach ani decyzji terapeutycznych.
 
 
+## 11. Warsztat H. Wynik kwestionariusza a ocena kliniczna
+
+Roy i wsp. [10] porównali wyniki kwestionariusza BDI i ocenę według kryteriów DSM-IV w próbie 250 dorosłych z cukrzycą typu 2. Według klasyfikacji opartej na BDI 97 osób (38,8%) znalazło się w kategorii depresji; według DSM-IV dotyczyło to 29,2%. Obciążenie związane z cukrzycą oceniane za pomocą DDS odnotowano u 62 osób (24,8%). Są to odrębne wyniki w określonym projekcie. Różnica odsetków nie jest odsetkiem wyników fałszywie dodatnich, do którego obliczenia potrzeba wspólnej tabeli klasyfikacji i uzgodnionego odniesienia. W polskim badaniu walidacyjnym obejmującym 101 osób [11] oceniano również właściwości tłumaczonych narzędzi względem odrębnej oceny klinicznej; autorzy wskazywali na wagę walidacji populacyjnej. Nie przenosimy historycznych kryteriów ani wartości odcięcia na osobę. W ćwiczeniu nie wykonujemy przesiewu, nie odtwarzamy kwestionariuszy i nie rozstrzygamy diagnozy.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| HT25 | Różnicę 38,8% i 29,2% nazwano częstością fałszywie dodatnich wyników. | Potrzebne wspólne dane klasyfikacji. |
+| HT26 | DDS potraktowano jako tożsame z klinicznym rozpoznaniem depresji. | Rozdziel obciążenie i diagnozę. |
+| HT27 | Historyczne DSM-IV nazwano aktualnym standardem postępowania. | Zachowaj wersję i czas źródła. |
+| HT28 | Tłumaczenie formularza uznano za pełną walidację. | Walidacja wymaga odrębnej oceny właściwości narzędzia. |
+| HT29 | Niepełny wynik opisano jako brak potrzeby wsparcia. | Zachowaj niewiadomą i relację osoby. |
+| HT30 | Różnicę wyników grupowych wykorzystano do zmiany farmakoterapii. | Decyzja kliniczna wykracza poza ćwiczenie. |
+
+38,8% − 29,2% = 9,6 punktu procentowego różnicy udziałów w tej próbie. W syntetycznej tabeli 20 kart 12 ma kategorię A, 10 kategorię B, siedem obie; co najmniej jedna kategoria: 15/20. Nie są to dane publikacji. Sporządź metrykę wersji narzędzia, mianownika i granic wniosku. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. NICE. Medicines adherence: involving patients in decisions about prescribed medicines and supporting adherence. CG76. https://www.nice.org.uk/guidance/cg76
@@ -150,5 +165,8 @@ Rachunek na zaokrąglonych odsetkach: 11% + 14% − 4% = około 21% w co najmnie
 8. Whitworth SR, Bruce DG, Starkstein SE, et al. Depression symptoms are persistent in Type 2 diabetes: risk factors and outcomes of 5-year depression trajectories using latent class growth analysis. Diabet Med. 2017. [PMID 28453875](https://pubmed.ncbi.nlm.nih.gov/28453875/), doi:10.1111/dme.13372. EN, abstrakt odczytano 29.12.2026.
 
 9. Dalsgaard EM, Graversen SB, Bjerg L, Sandbaek A, Laurberg T. Diabetes distress and depression in type 2 diabetes. Diabet Med. 2025;42(3):e15463. [PMID 39533536](https://pubmed.ncbi.nlm.nih.gov/39533536/). EN, abstrakt odczytano 29.12.2026.
+
+10. Roy M, Sengupta N, Sahana PK, et al. Type 2 diabetes and influence of diabetes-specific distress on depression. Diabetes Res Clin Pract. 2018;143:194–198. [PMID 30009934](https://pubmed.ncbi.nlm.nih.gov/30009934/), EN.
+11. [Cut-off points for Polish-language versions of depression screening tools among patients with Type 2 diabetes](https://pubmed.ncbi.nlm.nih.gov/32571669/), PMID 32571669, EN, badanie polskie. Oba abstrakty odczytano 29.12.2026; bez reprodukcji narzędzi.
 
 Sprawdzenie źródeł: 24.12.2026, uzupełnienie 29.12.2026. Materiał do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
