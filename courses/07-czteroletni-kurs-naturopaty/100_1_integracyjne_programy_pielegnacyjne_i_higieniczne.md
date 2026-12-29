@@ -91,6 +91,23 @@ Oceny nie służą przymusowi ani tworzeniu pozornie wysokiej realizacji. W kole
 
 Ocenia się sześć dziedzin od 0 do 2: indywidualność planu, poszanowanie zgody i godności, podział odpowiedzialności, higienę i bezpieczeństwo, poprawne wskaźniki oraz reakcję na pogorszenie. Proponowany próg 10/12 plus brak błędu krytycznego. Błędy krytyczne obejmują opóźnienie pomocy w stanie nagłym, wykonanie czynności mimo braku wymaganych kompetencji i zgody, umyślne zafałszowanie dokumentacji oraz świadome użycie nieprzygotowanego wyposażenia. Omówienie błędu kończy się ponowną symulacją na innym zestawie kart.
 
+## 8. Warsztat C – uzgodniony plan przy zmianie miejsca opieki
+
+NICE NG27 (1.5.1–2, 1.5.16–19) dotyczy przechodzenia między opieką szpitalną i środowiskową lub placówką opiekuńczą w systemie brytyjskim. Wyodrębnia koordynację wypisu, dostępność odpowiedniego wsparcia, uzgodnienie dalszej opieki oraz przekazywanie planu osobie i zaangażowanym opiekunom z poszanowaniem jej woli [6]. Nie przenosimy brytyjskich obowiązków organizacyjnych bezpośrednio na polski system ani na uprawnienia naturopaty. Uczymy się rozpoznawać brakujące elementy przekazania.
+
+| Karta | Zadanie na fikcyjnej dokumentacji | Rozwiązanie |
+|---|---|---|
+| C1 | Plan wymienia pięć osób, lecz żadna nie koordynuje uzgodnień. | Wskazać brak przypisanej roli i potrzebę ustalenia odpowiedzialności przez zespół. |
+| C2 | Zapisano „pomoc dostępna”, ale nie potwierdzono terminu. | Oddzielić deklarację od faktycznej dostępności; oznaczyć lukę do wyjaśnienia. |
+| C3 | Rodzina otrzymała starą wersję planu. | Zapisać daty obu wersji i potrzebę potwierdzenia aktualnej przez uprawnionego pracownika. |
+| C4 | Uzgodnione wsparcie wymaga specjalistycznego wyposażenia, którego dostępności nie potwierdzono. | Wskazać brak w gotowości organizacyjnej; decyzję o dalszym postępowaniu pozostawić właściwemu zespołowi. |
+| C5 | Osoba wyraziła zgodę na przekazanie rodzinie tylko informacji o organizacji wizyty. | Rozróżnić informacje organizacyjne i prywatną dokumentację kliniczną. |
+| C6 | Odnotowano planowany kontakt następnego dnia jako wykonany. | Poprawić status na planowany, zachować ślad korekty i oczekiwać potwierdzenia. |
+
+Dwie stacje: pierwsza porządkuje trzy wersje fikcyjnego planu, druga ocenia kartę przekazania pod kątem nieuzgodnionych ról, terminów i potrzeb osoby. Każdy zespół zapisuje, czego nie wie, zamiast uzupełniać domysłem. Ocenia się kompletność czterech pól: preferencje, aktualna wersja, odpowiedzialność i potwierdzenie. Nie wykonuje się rzeczywistych transferów, zabiegów ani kontaktów z pacjentami.
+
+**Ćwiczenie interaktywne:** [Ciągłość planu (.h5p)](h5p/100_01_ciaglosc_planu.h5p) — cztery hotspoty, cztery slajdy, animacja GIF i trzy zadania z merytoryczną informacją zwrotną. Autorski schemat graficzny numeryczny ponownie wykorzystany; dostępna alternatywa tekstowa. Pakiet strukturalnie sprawdzony; renderowanie i dostępność pozostają do pilotażu w Moodle.
+
 ## Bibliografia
 
 1. World Health Organization. Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care. 2nd ed. Geneva: WHO; 2025. https://www.who.int/publications/i/item/9789240103726
@@ -99,4 +116,6 @@ Ocenia się sześć dziedzin od 0 do 2: indywidualność planu, poszanowanie zgo
 4. Centers for Disease Control and Prevention. Core Infection Prevention and Control Practices for Safe Healthcare Delivery in All Settings [Internet]. https://www.cdc.gov/infection-control/hcp/core-practices/
 5. National Institute for Health and Care Excellence. Pressure ulcers: prevention and management. CG179 [Internet]. https://www.nice.org.uk/guidance/cg179/chapter/Recommendations
 
-Źródła internetowe sprawdzono 24.12.2026. **Status:** niezależna recenzja pielęgniarska i medyczna, weryfikacja lokalnych procedur oraz import próbny Moodle pozostają do wykonania.
+6. National Institute for Health and Care Excellence. Transition between inpatient hospital settings and community or care home settings for adults with social care needs. NG27. [Recommendations, 1.5.1–2, 1.5.16–19](https://www.nice.org.uk/guidance/ng27/chapter/Recommendations). EN; odsyłacz do oficjalnych zaleceń, sprawdzono 29.12.2026.
+
+Źródła internetowe sprawdzono 24.12.2026; uzupełnienie 29.12.2026. **Status:** niezależna recenzja pielęgniarska i medyczna, weryfikacja lokalnych procedur oraz import próbny Moodle pozostają do wykonania.

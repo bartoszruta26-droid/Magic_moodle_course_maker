@@ -252,6 +252,7 @@
   - [99.1. Integracyjne programy leczniczo-wspomagające – projektowanie, bezpieczeństwo i ocena efektu](99_1_integracyjne_programy_leczniczo_wspomagajace.md) – opracowanie praktyczne do recenzji; [H5P do pilotażu](h5p/99_01_cztery_pola_porownania_opcji.h5p).
 - **Moduł 100:** Integracyjne programy pielęgnacyjne i higieniczne
   - [100.1. Integracyjne programy pielęgnacyjne i higieniczne – planowanie, organizacja i kontrola jakości](100_1_integracyjne_programy_pielegnacyjne_i_higieniczne.md) – opracowanie praktyczne do recenzji.
+    - [H5P: ciągłość planu pielęgnacyjnego](h5p/100_01_ciaglosc_planu.h5p)
 - **Moduł 101:** Integracyjne programy profilaktyczne i prehabilitacyjne
   - [101.1. Integracyjne programy profilaktyczne i prehabilitacyjne – projektowanie, dostępność i pomiar efektów](101_1_integracyjne_programy_profilaktyczne_i_prehabilitacyjne.md) – opracowanie praktyczne do recenzji.
 - **Moduł 102:** Technologie cyfrowe i sztuczna inteligencja w naturopatii
