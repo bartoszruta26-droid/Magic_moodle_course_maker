@@ -158,6 +158,25 @@ W podgrupie kanadyjskiej kohorty CHILD [8] analizowano próbki kurzu pobrane w w
 
 W fikcyjnym modelu 1000 rekordów 66 zawiera rozpoznanie w danym horyzoncie: 66/1000 = 6,6%. To przykład odsetka, nie odtworzenie liczebności przypadków publikacji z zaokrąglonego wyniku. Sporządź osobne metryki OR i β; dodaj datę, jednostkę, zakres niepewności i ograniczenie populacji. H5P pozostaje powiązany. Bez badań i ingerencji w środowisko.
 
+## 12. Pracownia J. Wilgoć, pleśń i rozdzielenie wyników w kohorcie BAMSE
+
+W szwedzkiej kohorcie urodzeniowej BAMSE [9] analizowano relacje kwestionariuszowe dotyczące wskaźników wilgoci lub pleśni oraz wyników obserwacji alergologicznych u 3798 dzieci obserwowanych od urodzenia do 16. roku życia. Dane do oceny uczulenia pochodziły z próbek krwi 3293 dzieci. W analizie podłużnej opisano związek co najmniej jednego wskaźnika wilgoci lub pleśni z astmą do 16. roku życia: OR 1,31 (95% CI 1,08–1,59). Nie odnotowano związku tych wskaźników z uczuleniem IgE w analizowanych danych. To nie jest twierdzenie o nieistnieniu jakiegokolwiek wpływu na uczulenie. Odmienne punkty końcowe mogą mieć różne mianowniki. Związek obserwacyjny nie jest samodzielnym dowodem przyczyny indywidualnych objawów ani podstawą rozpoznania z opisu mieszkania. W warsztacie nie oceniamy rzeczywistych lokali i nie wykonujemy pomiarów środowiskowych.
+
+### Stacja J1. Metryka źródła i wyniku
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| ED43 | Relację o zapachu wilgoci nazwano pomiarem stężenia zarodników. | Zachowaj źródło: odpowiedź kwestionariuszowa, nie pomiar. |
+| ED44 | 3798 dzieci wpisano jako komplet wyników IgE. | Zachowaj osobny mianownik 3293 dla próbek. |
+| ED45 | OR 1,31 opisano jako wzrost indywidualnego ryzyka o 31 punktów procentowych. | Iloraz szans nie jest różnicą bezwzględnego ryzyka. |
+| ED46 | Brak odnotowanego związku z uczuleniem uznano za dowód bezpieczeństwa środowiska. | Nie wyprowadzaj takiego wniosku z pojedynczego wyniku. |
+| ED47 | Dane o astmie i nieżycie nosa połączono jako jeden wynik. | Rozdziel definicje i odpowiednie okresy. |
+| ED48 | Objawy konkretnego dziecka przypisano opisowi lokalu bez oceny medycznej. | Zachowaj chronologię, źródło i niewiadomą; nie rozpoznawaj przyczyny. |
+
+### Stacja J2. Mianowniki i dokumentacja
+
+3293/3798 ≈ 86,7% oznacza udział dzieci z danymi do oceny uczulenia względem liczby dzieci w przywołanej próbie. Pozostałe 505 nie jest grupą z wynikiem ujemnym. W odrębnym fikcyjnym modelu 20 kart 12 zawiera opis środowiska, 14 wynik obserwacji, dziewięć oba. Oba: 45%; tylko opis: 3; tylko wynik: 5; brak obu: 3. Wypełnij metrykę dwóch kart, określając źródło, termin, punkt końcowy i granicę wniosku. Przy utrzymujących się rzeczywistych dolegliwościach potrzebna jest właściwa ocena profesjonalna. Bez celowej ekspozycji. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Housing and health: health risks](https://www.who.int/teams/environment-climate-change-and-health/healthy-urban-environments/housing/health-risks) (EN, informacja instytucjonalna).
@@ -174,5 +193,7 @@ W fikcyjnym modelu 1000 rekordów 66 zawiera rozpoznanie w danym horyzoncie: 66/
 7. Gallant MJ, Ellis AK. Prenatal and early-life exposure to indoor air-polluting factors and allergic sensitization at 2 years of age. Ann Allergy Asthma Immunol. 2020;124(3):283–287. doi:10.1016/j.anai.2019.11.019. [PMID 31765814](https://pubmed.ncbi.nlm.nih.gov/31765814/). EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego.
 
 8. Nanishi M, Reyna ME, Pajdakovska M, et al. Protective effects of dog allergen and endotoxin for lung function and asthma. J Allergy Clin Immunol. 2026;157(6):1274–1284. [PMID 41740928](https://pubmed.ncbi.nlm.nih.gov/41740928/), doi:10.1016/j.jaci.2026.02.016. EN; abstrakt badania pierwotnego z projektu CHILD, odczyt 29.12.2026.
+
+9. Thacher JD, Gruzieva O, Pershagen G, et al. Mold and dampness exposure and allergic outcomes from birth to adolescence: data from the BAMSE cohort. Allergy. 2017. [PMID 27925656](https://pubmed.ncbi.nlm.nih.gov/27925656/), doi:10.1111/all.13102. EN, abstrakt badania pierwotnego odczytano 29.12.2026.
 
 Źródła zweryfikowano 29.12.2026. Odsyłacze, nie reprodukcje grafik ani kwestionariuszy. Do dalszej rozbudowy i recenzji.
