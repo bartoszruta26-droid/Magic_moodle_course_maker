@@ -106,6 +106,23 @@ Materiały CDC dotyczące utrzymania środowiska opieki [5] rozróżniają m.in.
 
 W próbie 24 fikcyjnych rekordów 18 ma właściwy kod modelu, 15 aktualną wersję instrukcji, 11 oba. Oba: 45,8%; tylko model: siedem; tylko instrukcja: cztery; żadne: dwa. Wybierz dwie karty z różnymi brakami i napisz neutralną prośbę o potwierdzenie statusu, bez nazw realnych produktów. Nie rozstrzygaj w tym ćwiczeniu zgodności technologicznej. H5P pozostaje powiązany.
 
+## 10. Stacja J. Różne metody kontroli, różne znaczenie wyniku
+
+CDC w rozdziale 4.8 [6] odróżnia kontrolę przebiegu sprzątania od metod oceny pozostałego zanieczyszczenia. Obserwacja z listą kontrolną może ujawnić niezgodność przebiegu z przyjętą zasadą. Ocena wzrokowa dotyczy widocznego stanu, nie obecności niewidocznych drobnoustrojów. Znacznik fluorescencyjny jest wskaźnikiem objęcia powierzchni procesem, a nie badaniem liczby drobnoustrojów. Wynik ATP jest wskaźnikiem zawartości materiału biologicznego, nie identyfikacją określonego patogenu. Różne miary wymagają różnych interpretacji. Źródło omawia również ograniczenia obserwacji, w której zachowanie może zmieniać się wskutek samego faktu kontroli. Na zajęciach analizujemy jedynie przygotowane dane, bez pobierania próbek, stosowania znaczników czy przeprowadzania rzeczywistych kontroli sanitarnych.
+
+| Karta | Fikcyjny zapis | Wzorcowy komentarz |
+|---|---|---|
+| PS25 | Obserwator odnotował zgodność z listą, ale nie ma innego wyniku. | Udokumentowana zgodność procesu nie jest pomiarem drobnoustrojów. |
+| PS26 | Zdjęcie gładkiego blatu bez zabrudzeń. | Zdjęcie nie potwierdza skuteczności mikrobiologicznej. |
+| PS27 | Raport o usunięciu znacznika nazwano badaniem bakteriologicznym. | Skoryguj nazwę miary; nie utożsamiaj jej z posiewem. |
+| PS28 | Wartość ATP przedstawiono jako liczbę konkretnego patogenu. | Wycofaj taki wniosek; ustal metodę i jednostki. |
+| PS29 | W dwóch raportach zmieniono definicję poprawnego wyniku. | Zestawienie trendu wymaga porównywalnych kryteriów. |
+| PS30 | Raport obejmuje tylko stanowiska wybrane jako łatwe do kontroli. | Ujawnij sposób doboru oraz ograniczenie reprezentatywności. |
+
+### Stacja K. Porównywanie raportów bez mieszania mianowników
+
+Otrzymujesz dwa fikcyjne raporty: A obejmuje obserwację 20 czynności, z czego 17 zgodnych z kartą (85%); B obejmuje 30 oznaczonych powierzchni, z czego 24 spełniają kryterium tego raportu (80%). Nie wyliczaj wspólnego wskaźnika skuteczności. Obie liczby mają inny mianownik, inną jednostkę i inne kryterium. W arkuszu dydaktycznym wpisz oddzielnie: metodę, jednostkę, zakres, liczbę obserwacji, wynik oraz granicę interpretacji. Przygotuj jednozdaniowy komentarz dla osoby odpowiedzialnej. Sprawdź, czy nie zawiera deklaracji bezpieczeństwa mikrobiologicznego bez podstawy. Wyjaśnij, dlaczego samo porównanie 85% i 80% nie wskazuje lepszej metody. 
+
 ## Źródła
 
 1. ELI. [Dz.U. 2022 poz. 402 — tekst jednolity rozporządzenia o pomieszczeniach i urządzeniach podmiotów leczniczych](https://eli.gov.pl/eli/DU/2022/402/ogl), PL, w szczególności rozdział wymagań ogólnych. Przed zastosowaniem sprawdzić aktualne zmiany i zakres.
@@ -116,6 +133,8 @@ W próbie 24 fikcyjnych rekordów 18 ma właściwy kod modelu, 15 aktualną wers
 4. ELI. [Rozporządzenie z 26 marca 2019 r. — metryka aktu](https://eli.gov.pl/eli/DU/2019/595/ogl); [tekst jednolity § 27 i §§ 30–31](https://eli.gov.pl/api/acts/DU/2022/402/text.html), odczyt 29.12.2026. Odsyłacze, nie kopia dokumentu. Interpretacja szczegółowa do niezależnego przeglądu prawnego i sanitarnego.
 
 5. CDC. [Environmental Services: Guidelines for Environmental Infection Control in Health-Care Facilities](https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-services.html), EN, odczyt 29.12.2026. Odsyłacz do zasad doboru dokumentacji, nie instrukcja techniczna. Recenzja BHP i sanitarna otwarta.
+
+6. CDC. [Environmental Cleaning Procedures, § 4.8, tabele 29–30](https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html), EN, odczyt 29.12.2026. Odsyłacz do porównania metod i ograniczeń; materiał dydaktyczny nie jest instrukcją sanitarną.
 
 Usunięto ogólny szablon zabiegowy oraz nieuzasadnione stałe parametry. Poprzednia wersja pozostaje w historii Git. Zachowano indeks, ścieżkę i konfigurację kursu. Recenzja i Moodle otwarte.
 
