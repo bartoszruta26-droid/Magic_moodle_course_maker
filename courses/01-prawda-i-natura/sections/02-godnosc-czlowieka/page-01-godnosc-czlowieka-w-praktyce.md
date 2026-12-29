@@ -187,6 +187,12 @@ Pakiet zawiera autorską klikaną infografikę z czterema polami, ręczne porów
 
 Po wykonaniu trzech pytań zapisz nie tylko literę odpowiedzi, ale także jedno zdanie uzasadnienia. Pierwsze pytanie rozdziela dostęp do treści i udział w dyskusji, drugie samodzielną wypowiedź od wsparcia, a trzecie czas otrzymania informacji od możliwości realnego współdecydowania. Przy każdej błędnej odpowiedzi popraw wniosek w modelowej sytuacji. Sprawdzenie odbywa się także w wersji tekstowej: odpowiednio karty A, D i E z powyższej tabeli. Nie wymagamy dokumentacji medycznej ani ujawniania osobistych potrzeb. Prowadzący ocenia zgodność argumentu z celem zadania, nie tempo ani wybraną formę komunikacji. Test klawiaturą, odczyt ekranu i import Moodle pozostają do wykonania; poprawienie informacji zwrotnej nie jest dowodem dostępności technicznej.
 
+### Pracownia odbioru dostępności — klawiatura i czas udziału
+
+W planie testu [WCAG 2.2](https://www.w3.org/WAI/WCAG22/quickref/) rozróżnij obsługę klawiaturą (2.1.1) i widoczność fokusu (2.4.7). Przygotuj kartę przyszłego sprawdzenia czterech elementów: wejścia do H5P, wyboru pola, zatwierdzenia odpowiedzi i odczytania wyjaśnienia. Osobno zaznacz oczekiwaną funkcję oraz widoczne wskazanie aktywnego elementu. Nie uznawaj testu za wykonany na podstawie samej instrukcji.
+
+W fikcyjnym zestawie ośmiu kontroli wykonano pięć, cztery przeszły. Zasięg: 5/8; wynik wśród wykonanych: 4/5. Trzy pozostają niezweryfikowane. W mapie godności poszerzono dziewięć informacji zwrotnych, w tym objaśnienia różnicy między udostępnieniem treści, rzeczywistym uczestnictwem i możliwością współdecydowania. Nie zmieniono klucza ani ocen. Test renderera pozostaje otwarty. Źródło odczytano 29.12.2026.
+
 ## Bibliografia i zakres wykorzystania źródeł
 
 1. Dykasteria Nauki Wiary. Deklaracja *Dignitas infinita* o godności człowieka. 2 kwietnia 2024; zwłaszcza nr 7–8. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
