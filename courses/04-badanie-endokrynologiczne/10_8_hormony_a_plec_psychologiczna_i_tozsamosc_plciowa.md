@@ -67,6 +67,28 @@ Przygotuj dla fikcyjnej osoby kartę obejmującą powód wizyty, pytania medyczn
 
 Rozróżnienie pojęć 0–3, rozumienie biologii bez determinizmu 0–2, właściwa ścieżka pomocy 0–3, prywatność i autonomia 0–2. Próg 8/10. Stygmatyzujące rozpoznanie, przymuszanie do zmiany tożsamości, samodzielny dobór leków lub zaniedbanie zagrożenia wymagają poprawy niezależnie od wyniku.
 
+## 7. Pracownia D: jakość życia i odczyt danych grupowych
+
+Celem ćwiczenia jest rozdzielenie potrzeb osoby od wniosków statystycznych. Projekt dsd-LIFE objął 1040 uczestników w 14 ośrodkach sześciu państw europejskich, w tym Polski. Rapp i współautorzy badali jakość życia przekrojowo, z podziałem na cztery domeny. W modelu dotyczącym relacji społecznych uwzględniono 962 osoby; model wyjaśniał 23% zmienności wyniku, a nie 23% tożsamości bądź przyczyn problemów jednostki [9]. W opracowaniu metodologicznym 47 osób nie odpowiedziało na kwestionariusze samoopisowe [10]. Publikacje korzystają z tej samej kohorty, nie stanowią dwóch niezależnych prób. Dane nie dowodzą wpływu konkretnej terapii ani nie są narzędziem przewidywania tożsamości.
+
+| Pole karty | Pytanie kontrolne |
+|---|---|
+| Populacja | Kogo włączono, kogo pominięto? |
+| Domena | Czy dotyczy zdrowia fizycznego, psychicznego, relacji czy środowiska? |
+| Wynik | Czy liczba jest średnią, odsetkiem czy miarą dopasowania modelu? |
+| Ograniczenie | Czego nie można przenieść na kolejną osobę? |
+
+**Sześć kart warsztatowych (fikcyjne rozmowy):**
+
+1. Raport wymienia 1040 uczestników i 962 obserwacje w modelu. Ustal różnicę: 78; nie przypisuj jej jednej przyczynie bez danych o kompletności.
+2. Autor prezentacji interpretuje 23% jako odsetek osób z trudnościami. Popraw podpis: to udział zmienności wyniku wyjaśniany przez model.
+3. Dwa artykuły podają identyczną liczebność kohorty. Zamiast sumować 2080, odnotuj powiązanie prób.
+4. Osoba nie chce omawiać życia prywatnego. Uznaj granicę, pozostaw otwartą możliwość zgłoszenia własnej potrzeby.
+5. Wynik grupowy ma służyć do przewidywania tożsamości osoby. Odrzuć wniosek: konstrukty i cel pomiaru są odmienne.
+6. Uczestnik proponuje ustalenie przyczyny niezadowolenia na podstawie jednego wyniku. Zapisz niepewność i pytanie o preferowany zakres wsparcia; nie interpretuj indywidualnych hormonów.
+
+**Interaktywna plansza:** [Cztery pola jakości życia DSD](h5p/10_08_cztery_pola_jakosci_zycia_dsd.h5p). Klikane pola, animowana sekwencja i trzy decyzje z objaśnieniami. Alternatywa: tabela i sześć kart powyżej. Pakiet do pilotażu Moodle; nie stanowi kwestionariusza klinicznego.
+
 ## Bibliografia
 
 1. WHO. [Gender and health](https://www.who.int/news-room/questions-and-answers/item/gender-and-health).
@@ -78,4 +100,7 @@ Rozróżnienie pojęć 0–3, rozumienie biologii bez determinizmu 0–2, właś
 7. Rzecznik Praw Pacjenta. [Prawa pacjenta: godność i intymność](https://nawigatorpacjenta.rpp.gov.pl/nawigator/prawa-pacjenta/).
 8. Pacjent.gov.pl. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
 
-Źródła sprawdzone 24.12.2026. Materiał wymaga niezależnej recenzji. Aktualne warunki prawne i kliniczne muszą zostać zweryfikowane przed zastosowaniem w opiece nad konkretną osobą.
+9. Rapp M, et al. Multicentre cross-sectional clinical evaluation study about quality of life in adults with DSD. Health Qual Life Outcomes. 2018;16:54. [Pełny artykuł, EN, tabela 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC5883311/).
+10. Roehle R, et al. Participation of adults with disorders/differences of sex development in the clinical study dsd-LIFE. 2017. [Metodyka, EN](https://pmc.ncbi.nlm.nih.gov/articles/PMC5562972/).
+
+Źródła 9–10 zweryfikowane 29.12.2026; są to odsyłacze do publikacji, nie kopie ilustracji. Pozostałe źródła sprawdzone 24.12.2026. Materiał wymaga niezależnej recenzji. Aktualne warunki prawne i kliniczne muszą zostać zweryfikowane przed zastosowaniem w opiece nad konkretną osobą.
