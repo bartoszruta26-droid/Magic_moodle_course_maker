@@ -53,10 +53,27 @@ W 16 modelowych kartach 12 wskazuje jednostkę i datę, dziesięć podaje źród
 
 [H5P: cztery pola warunków lokalu](01_02_08_cztery_pola_warunkow_lokalu.h5p) — klikalna infografika, cztery wybierane etapy, animacja GIF, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa: karty WL1–WL6. Autorski pakiet content-only; renderowanie Moodle i recenzja otwarte.
 
+## 6. Pracownia C. Wymiana całkowita a udział powietrza świeżego
+
+§ 38 ust. 1 tekstu jednolitego [4] dotyczy szczególnego przypadku wentylacji mechanicznej z recyrkulacją: ilości powietrza świeżego w odniesieniu do całej ilości wymienianego powietrza. Wskazany tam udział minimalny wynosi 10%, co również przytacza PIP [2]. Nie jest to uniwersalny wymóg projektowy każdej instalacji ani dowód odpowiedniego mikroklimatu. Ustępy 2 i 3 odnoszą się do ograniczeń dotyczących zanieczyszczeń i sytuacji, w których recyrkulacja nie powinna być stosowana. Przepisy branżowe mogą ustanawiać inne wymagania. W pracowni odróżniamy udział procentowy od wartości przepływu i identyfikujemy właściwy rodzaj instalacji. Nie ustalamy nastaw, nie wykonujemy pomiarów, nie dopuszczamy pomieszczeń do użytkowania.
+
+| Karta | Modelowy materiał | Oczekiwana odpowiedź |
+|---|---|---|
+| WL7 | Udział 10% nazwano uniwersalną liczbą wymian powietrza na godzinę. | Rozróżnij proporcję i częstość wymiany. |
+| WL8 | Dane katalogowe uznano za wartości potwierdzone dla użytkowanego pomieszczenia. | Zachowaj źródło i warunki odniesienia. |
+| WL9 | Nie podano typu wentylacji, lecz zastosowano regułę recyrkulacji. | Sprawdź zakres przepisu. |
+| WL10 | W dokumentacji obecny jest tylko udział świeżego powietrza. | Brakuje danych o ilości, warunkach i innych wymaganiach. |
+| WL11 | Wszystkie ograniczenia ust. 2–3 pominięto na podstawie spełnienia ust. 1. | Sprawdź odrębne warunki i właściwą rolę oceniającą. |
+| WL12 | Zastosowano § 38 załącznika dotyczącego innego zagadnienia zamiast przepisu głównego. | Przypisz właściwy dział i paragraf. |
+
+Rachunek wyłącznie na danych abstrakcyjnych: 12 jednostek z całkowitych 100 jednostek to 12%; 12 jednostek ze 150 to 8%. Procent zmienia się wraz z mianownikiem. Nie są to dane rzeczywistej instalacji ani ocena jej zgodności. W dwóch metrykach wskaż przepis, źródło liczb, jednostkę, zakres i niewiadomą. Pełny audyt zmian przepisów oraz ocena techniczna pozostają otwarte. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ELI. [Dz.U. 2003 nr 169 poz. 1650, metryka i zmiany](https://eli.gov.pl/eli/DU/2003/1650/ogl), [tekst, §§ 25–37, s. 7–8](https://eli.gov.pl/api/acts/DU/2003/1650/text.pdf#page=7), PL.
 2. Państwowa Inspekcja Pracy. [Pomieszczenia pracy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/pomieszczenia-pracy), PL.
 3. ELI. [Dz.U. 2022 poz. 402, § 40](https://eli.gov.pl/api/acts/DU/2022/402/text.html), PL. Odsyłacze urzędowe odczytane 29.12.2026; pełny audyt zmian i recenzja otwarte.
+
+4. ELI. [Ogólne przepisy BHP, tekst jednolity 2003, § 38 części głównej](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL, odczyt 29.12.2026. Porównano z informacją PIP; nie stanowi pełnego audytu aktualności prawnej.
 
 <!-- subch-v2 -->
