@@ -128,6 +128,21 @@ W kanadyjskiej kohorcie urodzeniowej dzieci z podwyższonym ryzykiem astmy [6] a
 
 W modelu tabeli 30 fikcyjnych rekordów 18 ma zapis pierwszego roku, 20 siódmego, 14 oba. Brak obu: 6; tylko pierwszy: 4; tylko drugi: 6. Pełne pary 14/30 ≈ 46,7%. To kompletność dokumentacji, nie odsetek uczuleń. Zapisz odrębnie czas, jednostkę, rodzaj danych i punkt końcowy. Bez wykonywania badań, zbierania danych domowników ani zalecania zmian ekspozycji. H5P pozostaje powiązany.
 
+## 10. Pracownia H. Jednoczesne czynniki i przedziały ufności
+
+Gallant i Ellis [7] analizowali siedem rodzajów domowych czynników środowiskowych w projekcie Kingston Allergy Birth Cohort, obejmującym 108 par matka–dziecko. Dane o ekspozycjach zbierano dla okresu prenatalnego oraz wieku sześciu miesięcy, roku i dwóch lat; analizowanym wynikiem był status uczulenia w drugim roku życia. W streszczeniu publikacji dla kontaktu ze świecami w okresie prenatalnym podano OR 5,096 (95% CI 1,69–13,86), natomiast dla dymu tytoniowego w wieku dwóch lat OR 3,78 (1,189–11,18) w odniesieniu do dodatniego wyniku badanej metody. Przedziały są szerokie. Poszczególne analizy mogą mieć różną liczbę dostępnych obserwacji. Nie należy traktować punktowego oszacowania jako pewnej siły związku, a wyniku uczulenia jako rozpoznania objawowej choroby. Współwystępowanie czynników nie uprawnia do przypisania indywidualnej przyczyny.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| ED31 | 108 par opisano jako 108 pojedynczych uczestników. | Zachować jednostkę pary matka–dziecko. |
+| ED32 | Dane prenatalne utożsamiono z danymi z wieku dwóch lat. | Rozdziel okna czasowe. |
+| ED33 | OR 5,096 nazwano 509,6% prawdopodobieństwa. | To iloraz szans, nie ryzyko bezwzględne. |
+| ED34 | Przedział 1,69–13,86 zastąpiono pojedynczą pewną wartością. | Zachować informację o niepewności. |
+| ED35 | Dwie odrębne ekspozycje uznano za identyczny mechanizm. | Rozdziel czynniki i kontekst analizy. |
+| ED36 | Wynik uczulenia przepisano jako rozpoznaną astmę. | Zachować faktyczny punkt końcowy. |
+
+W tabeli fikcyjnej 20 kart opisuje 14 ekspozycji prenatalnych i 12 późniejszych; osiem ma oba pola. Oba: 40%; tylko prenatalne: 6; tylko późniejsze: 4; brak obu: 2. To kompletność zapisów, nie częstość narażenia. Sporządź metrykę czasową i zaznacz niewiadome. Nie wykonujemy testów, nie oceniamy mieszkań i nie zalecamy celowego kontaktu z żadnym czynnikiem. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Housing and health: health risks](https://www.who.int/teams/environment-climate-change-and-health/healthy-urban-environments/housing/health-risks) (EN, informacja instytucjonalna).
@@ -140,5 +155,7 @@ W modelu tabeli 30 fikcyjnych rekordów 18 ma zapis pierwszego roku, 20 siódmeg
 5. Lynch SV, Wood RA, Boushey H, et al. Effects of early-life exposure to allergens and bacteria on recurrent wheeze and atopy in urban children. J Allergy Clin Immunol. 2014;134(3):593–601.e12. [PMID 24908147](https://pubmed.ncbi.nlm.nih.gov/24908147/), [pełny artykuł](https://pmc.ncbi.nlm.nih.gov/articles/PMC4151305/), EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji procedur.
 
 6. Indoor allergen exposure, sensitization, and development of asthma in a high-risk birth cohort. [PMID 20337962](https://pubmed.ncbi.nlm.nih.gov/20337962/). EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego; bez reprodukcji procedur.
+
+7. Gallant MJ, Ellis AK. Prenatal and early-life exposure to indoor air-polluting factors and allergic sensitization at 2 years of age. Ann Allergy Asthma Immunol. 2020;124(3):283–287. doi:10.1016/j.anai.2019.11.019. [PMID 31765814](https://pubmed.ncbi.nlm.nih.gov/31765814/). EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego.
 
 Źródła zweryfikowano 29.12.2026. Odsyłacze, nie reprodukcje grafik ani kwestionariuszy. Do dalszej rozbudowy i recenzji.
