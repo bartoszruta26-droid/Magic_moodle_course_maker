@@ -132,6 +132,23 @@ WHO w opracowaniu dotyczącym ciągłości i koordynacji opieki [9] rozróżnia 
 
 W 30 fikcyjnych rekordach 20 zawiera aktualną informację, 18 potwierdza odpowiedzialny kontakt, 14 oba. Oba: 46,7%; tylko informacja: sześć; tylko kontakt: cztery; żadne: sześć. Wynik nie dowodzi ciągłości klinicznej. Uczestnik sporządza dwie karty ze statusem wysłania, odbioru i potwierdzonym następnym krokiem lub niewiadomą. Nie wstawia nazw rzeczywistych osób i nie modyfikuje leczenia. H5P pozostaje powiązany.
 
+## 10. Pracownia K. Dwie części wykazu zawodowego i właściwy dokument
+
+Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. (Dz.U. poz. 626) [10] weszło w życie 14 czerwca 2025 r.; w metryce ELI podczas sprawdzenia widnieje jako obowiązujące. Załącznik nr 5 zawiera dwie części wykazu czynności opiekuna medycznego. Część A odnosi się do kwalifikacji wymienionych w lp. 6 pkt 2–6 załącznika do ustawy o niektórych zawodach medycznych. Część B obejmuje kwalifikacje z lp. 6 pkt 1 oraz określone w części B przypadki uzupełnienia MED.14 przez osoby z kwalifikacjami z pkt 2–6. Sam udział w prywatnym kursie nie jest równoznaczny ze spełnieniem tych warunków. Nie wolno ustalać zakresu kompetencji wyłącznie na podstawie nazwy stanowiska lub doświadczenia ani uznawać zlecenia za zastępujące wymagane kwalifikacje. Szczegóły rzeczywistej sytuacji należy zweryfikować z właściwą osobą, w aktualnym prawie i w dokumentacji kwalifikacji. Pracownia nie polega na wykonywaniu czynności medycznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OM19 | W karcie widnieje tytuł zawodowy bez dokumentu kwalifikacji. | Nie przypisuj części wykazu bez potwierdzenia. |
+| OM20 | Prywatny kurs nazwano formalnym kursem uzupełniającym MED.14. | Zweryfikuj podstawę, tryb i dokument, nie utożsamiaj nazw. |
+| OM21 | Zlecenie ma zastąpić kwalifikacje. | Są to odrębne warunki. |
+| OM22 | Załącznik innego zawodu przypisano opiekunowi medycznemu. | Sprawdź numer załącznika i zakres. |
+| OM23 | Dawne opracowanie nazwano aktualnym prawem. | Zweryfikuj metrykę ELI i obowiązujący tekst. |
+| OM24 | W rzeczywistym zagrożeniu weryfikacja dokumentu ma opóźniać pomoc. | Nie odraczaj wezwania pomocy 112/999. |
+
+### Stacja L. Macierz kwalifikacji i podstawy działania
+
+W 20 fikcyjnych rekordach 14 ma potwierdzony dokument kwalifikacji, 12 ustalony właściwy zakres zadania, dziewięć oba. Oba: 45%; tylko dokument: pięć; tylko zakres: trzy; żadne: trzy. Rachunek nie potwierdza jeszcze prawa do wykonania danej czynności; potrzebne są również wszystkie inne warunki. Opracuj dwa syntetyczne zapisy: jeden z nieustaloną podstawą kwalifikacji, drugi z nieustalonym zakresem działania. Nie wpisuj prywatnych danych i nie wykonuj czynności. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. w sprawie szczegółowego wykazu czynności zawodowych osób wykonujących niektóre zawody medyczne. Dz.U. 2025 poz. 626, zał. 5. https://eli.gov.pl/eli/DU/2025/626/ogl
@@ -146,5 +163,7 @@ W 30 fikcyjnych rekordach 20 zawiera aktualną informację, 18 potwierdza odpowi
 8. WHO. [Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9), 2019, [sekcja 1.2](https://www.who.int/docs/default-source/patient-safety/who-uhc-sds-2019-9-eng.pdf#page=14), EN, odczyt 29.12.2026. Odsyłacz do raportu, bez reprodukowania procedur klinicznych.
 
 9. WHO. [Continuity and coordination of care: a practice brief](https://www.who.int/publications/i/item/9789241514033), 2018; [ryc. 3, s. 18](https://iris.who.int/bitstream/handle/10665/274628/9789241514033-eng.pdf?sequence=1#page=20), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji ryciny.
+
+10. ELI. [Metryka aktu Dz.U. 2025 poz. 626](https://eli.gov.pl/eli/DU/2025/626/ogl); [zał. nr 5, s. 11](https://eli.gov.pl/api/acts/DU/2025/626/text/I/D20250626.pdf#page=11) i [s. 13](https://eli.gov.pl/api/acts/DU/2025/626/text/I/D20250626.pdf#page=13), PL, odczyt 29.12.2026. Odsyłacze do przepisów, bez odtwarzania procedur; niezależna recenzja prawna otwarta.
 
 Status: pierwsze praktyczne opracowanie podrozdziału 19.1; dalsze tematy procedur tylko w granicach kwalifikacji. Do niezależnej recenzji kliniczno-prawnej i próbnego importu Moodle.
