@@ -101,6 +101,23 @@ Lipscombe i wsp. [7] analizowali czteroletnie obserwacje 1135 kanadyjskich doros
 
 W fikcyjnym modelu 20 kart opisano w dwóch terminach; 14 ma oba zapisy, sześć niekompletnych. Kompletność wynosi 70%, nie świadczy o obciążeniu któregokolwiek pacjenta. Uczestnik sporządza metrykę dwóch kart i opisuje różnicę między własną relacją osoby, obserwacją a statystycznym przypisaniem do grupy. H5P pozostaje powiązany.
 
+
+## 9. Warsztat F. Objawy depresyjne a obciążenie związane z chorobą
+
+W australijskiej kohorcie Fremantle Diabetes Study Phase II Whitworth i wsp. [8] analizowali pięcioletnie obserwacje 1201 osób z cukrzycą typu 2 mieszkających w społeczności. Wyróżniono trzy modelowe trajektorie nasilenia objawów depresyjnych: utrzymujący się niski poziom (85,2%), początkowo niższy poziom z późniejszym narastaniem i poprawą (7,3%) oraz początkowo wyższy poziom z poprawą, po której nastąpiło pogorszenie (7,5%). To nie są te same konstrukty co pięć trajektorii obciążenia cukrzycą w [7]. Badacze nie stwierdzili związku utrzymujących się objawów depresyjnych ze zmianami HbA1c ani samokontroli glikemii w tym projekcie. Nie wykazano w ten sposób, że takich związków nie może być w innych warunkach, ani że wartość biochemiczna mówi wszystko o dobrostanie osoby.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| HT13 | 85,2% opisano jako osoby bez trudności organizacyjnych. | Model dotyczy nasilenia objawów depresyjnych, nie wszystkich trudności. |
+| HT14 | Grupowanie statystyczne potraktowano jako rozpoznanie kliniczne. | Zachowaj definicję modelu i odrębność diagnozy. |
+| HT15 | Brak wykazanego związku z HbA1c nazwano dowodem braku potrzeby wsparcia. | Wartość laboratoryjna nie zastępuje relacji osoby. |
+| HT16 | Zestawiono wszystkie trajektorie obu publikacji w jedną klasyfikację. | Rozdziel populacje, konstrukty i czas obserwacji. |
+| HT17 | Z charakterystyki grupowej wyprowadzono ocenę moralną osoby. | Zapisz jej doświadczenie bez stygmatyzacji. |
+| HT18 | W modelu brak odpowiedzi uznano za poprawę. | Zachowaj brak i dokonaj właściwej weryfikacji. |
+
+7,3% + 7,5% = 14,8% w dwóch modelowych trajektoriach, nie odsetek potwierdzonych diagnoz. Uczestnik przygotowuje neutralną metrykę źródła, okresu, konstruktu i ograniczenia, bez oceniania uczestników kursu czy modyfikacji leczenia. H5P pozostaje powiązany.
+
+
 ## Bibliografia
 
 1. NICE. Medicines adherence: involving patients in decisions about prescribed medicines and supporting adherence. CG76. https://www.nice.org.uk/guidance/cg76
@@ -112,5 +129,7 @@ W fikcyjnym modelu 20 kart opisano w dwóch terminach; 14 ma oba zapisy, sześć
 6. Hessler D, Fisher L, Strycker LA, Arean PA, Bowyer V. Causal and bidirectional linkages over time between depression and diabetes regimen distress in adults with type 2 diabetes. Diabetes Res Clin Pract. 2015;108(2):360–366. [PMID 25819480](https://pubmed.ncbi.nlm.nih.gov/25819480/), doi:10.1016/j.diabres.2014.12.017. EN; abstrakt badania pierwotnego, odczyt 29.12.2026.
 
 7. Lipscombe C, Burns RJ, Schmitz N. Exploring trajectories of diabetes distress in adults with type 2 diabetes; a latent class growth modeling approach. J Affect Disord. 2015;188:160–166. [PMID 26363265](https://pubmed.ncbi.nlm.nih.gov/26363265/), doi:10.1016/j.jad.2015.08.003. EN; abstrakt badania pierwotnego odczytano 29.12.2026.
+
+8. Whitworth SR, Bruce DG, Starkstein SE, et al. Depression symptoms are persistent in Type 2 diabetes: risk factors and outcomes of 5-year depression trajectories using latent class growth analysis. Diabet Med. 2017. [PMID 28453875](https://pubmed.ncbi.nlm.nih.gov/28453875/), doi:10.1111/dme.13372. EN, abstrakt odczytano 29.12.2026.
 
 Sprawdzenie źródeł: 24.12.2026, uzupełnienie 29.12.2026. Materiał do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
