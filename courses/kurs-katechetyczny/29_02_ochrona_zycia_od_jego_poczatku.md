@@ -174,6 +174,28 @@ W *Evangelium vitae* 90 [11] odpowiedzialność za ochronę życia obejmuje nie 
 
 W arkuszu porównaj 24 fikcyjne oferty: 18 z podanym terminem, 15 z potwierdzonym sposobem kontaktu, 12 z oboma. Oba: 50%; tylko termin: 6; tylko kontakt: 3; żadne: 3. Liczby mierzą wyłącznie kompletność informacji, nie rzeczywiste korzystanie ani skuteczność wsparcia. Przygotuj propozycję poprawy jednej bariery, nazwij odpowiedzialną instytucję i warunek weryfikacji. Nie publikuj ani nie kontaktuj się z rzeczywistymi osobami. Dotychczasowy H5P pozostaje powiązany.
 
+## 11. Pracownia I. Formacja sumienia i odpowiedzialne wychowanie
+
+W *Evangelium vitae* 97 [12] Jan Paweł II łączy ochronę życia z formacją sumienia i wychowaniem do odpowiedzialnych relacji. W katolickiej perspektywie odpowiedzialność obejmuje szacunek dla godności drugiego człowieka, uczciwość oraz służbę życiu. Wychowanie nie powinno sprowadzać się do zapamiętania haseł ani do wymuszania deklaracji. Dokument podejmuje także temat rodzicielstwa i przygotowania osób pomagających rodzinom. W kursie omawiamy sens nauczania, nie rozstrzygamy indywidualnych decyzji medycznych, prawnych ani rodzinnych. Materiały dla osób małoletnich wymagają adekwatności do wieku, kompetentnego opracowania i ochrony prywatności.
+
+### Stacja I1. Projekt celu edukacyjnego
+
+| Karta | Fikcyjna sytuacja | Kierunek rozwiązania |
+|---|---|---|
+| Ż43 | Cel lekcji ustalono jako ocenę prywatnej historii uczestników. | Zastąp go rozpoznawaniem rodzaju argumentu i właściwego źródła. |
+| Ż44 | Polecenie wymaga deklaracji osobistych zamiast wyjaśnienia nauczania. | Oceń rozumienie treści, nie sumienie osoby. |
+| Ż45 | Wychowawca posługuje się informacją medyczną bez źródła. | Oddziel ją od doktryny i przekaż do profesjonalnej weryfikacji. |
+
+### Stacja I2. Ocena dostępności i granic
+
+| Karta | Fikcyjna sytuacja | Kierunek rozwiązania |
+|---|---|---|
+| Ż46 | Rodzicom przedstawiono niepotwierdzony termin konsultacji. | Ustal dostępność, nie obiecuj cudzej pracy. |
+| Ż47 | Materiał ma jeden poziom trudności dla wszystkich grup wiekowych. | Przygotuj odpowiednie cele i język, bez żądania ujawniania doświadczeń. |
+| Ż48 | Osoba zwraca się o pomoc poza zadaniami katechety. | Wyjaśnij granice roli, wskaż dobrowolną możliwość profesjonalnej pomocy. |
+
+W trzech modelowych konspektach zaznacz po cztery pola: cel, źródło, forma i granica kompetencji. Jeżeli uzupełniono odpowiednio 4, 3 i 2 pola, łączna kompletność wynosi 9/12 = 75%. Nie jest to miara wiary ani godności. Popraw jedną kartę i uzasadnij wybór. Dotychczasowy H5P pozostaje powiązany. Nie wprowadzamy zmian w punktacji kursu ani nie publikujemy materiałów przed recenzją.
+
 ## Źródła
 
 1. [Katechizm Kościoła Katolickiego, 2270–2275](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.html), EN.
@@ -193,5 +215,7 @@ W arkuszu porównaj 24 fikcyjne oferty: 18 z podanym terminem, 15 z potwierdzony
 10. Jan Paweł II. *Evangelium vitae*, nr 99. [PL, s. 80](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.pdf#page=80), [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html). Lektura pierwotna dotycząca miłosierdzia i nadziei, odczyt 29.12.2026; bez reprodukcji dokumentu.
 
 11. Jan Paweł II. *Evangelium vitae*, nr 90. [PL, s. 73](https://m.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.pdf#page=73), [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html). Źródła pierwotne, odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+12. Jan Paweł II. *Evangelium vitae*, nr 97. [PL, s. 78](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.pdf#page=78) · [ES](https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html). Lektura źródłowa, odczyt 29.12.2026.
 
 Odczyt 28–29.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów. Recenzja i Moodle otwarte.
