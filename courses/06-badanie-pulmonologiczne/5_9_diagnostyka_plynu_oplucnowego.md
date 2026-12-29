@@ -127,6 +127,25 @@ Metaanaliza Kassirian i wsp. (2023) [6] obejmowała 36 badań i 6057 osób z now
 
 W abstrakcyjnym modelu A wykryto cechę u 8/10 znanych przypadków, w B u 40/100. Nieważona średnia procentów wynosi 60%, prosty iloraz sum 48/110 ≈ 43,6%. Żaden wynik nie jest metaanalizą efektów losowych. Wpisz miarę, mianownik, sposób agregacji i niewiadome. Nie interpretujemy indywidualnych raportów pacjentów, nie pobieramy materiału i nie zalecamy procedur. H5P pozostaje powiązany.
 
+## 9.2. Pracownia F. Populacja rekrutowana a populacja z diagnozą odniesienia
+
+W prospektywnym badaniu Arnolda i wsp. [7] uczestniczyło 921 osób kolejno zgłaszających się z jednostronnym płynem opłucnowym o niewyjaśnionej przyczynie. U 515 ustalono przyczynę nowotworową. Rozpoznanie odniesienia oceniano po dwunastu miesiącach; wynik potwierdzali dwaj konsultanci. W abstrakcie publikacji autorzy podali ogólną czułość cytologii 46%, a dla gruczolakoraków 79%. Nie należy zastępować rozpoznania odniesienia samą cytologią: to zmieniłoby definicję przypadku. Różnica między oszacowaniami podgrup nie dowodzi przewagi dowolnej metody u konkretnej osoby.
+
+### Stacja F1. Czytanie schematu rekrutacji
+
+| Karta | Błąd w fikcyjnym streszczeniu | Poprawka uczestnika |
+|---|---|---|
+| PO13 | Wszystkie 921 osób miało potwierdzoną chorobę nowotworową. | Tylko 515 spośród rekrutowanych miało taką przyczynę płynu. |
+| PO14 | 515/921 przedstawiono jako czułość cytologii. | Jest to udział określonej kategorii rozpoznań w kohorcie. |
+| PO15 | Każdej podgrupie przypisano czułość 46%. | Ogólne oszacowanie nie opisuje automatycznie każdej podgrupy. |
+| PO16 | Rozpoznanie po roku nazwano wynikiem pierwszej cytologii. | Są to różne etapy oceny i odrębne informacje. |
+| PO17 | 79% nazwano prawdopodobieństwem określonego typu raka po dodatnim wyniku. | Czułość w podgrupie nie jest dodatnią wartością predykcyjną. |
+| PO18 | Ujemny raport oznaczono symbolem „sprawa zamknięta”. | Raport nie przesądza o braku choroby; dalszą ocenę pozostawiamy specjalistom. |
+
+### Stacja F2. Spójność opisu i arytmetyki
+
+Oblicz 515/921 × 100 ≈ 55,9%. Pozostałe 406 osób nie należy do grupy z nowotworową przyczyną płynu w tej kohorcie. Nie wyliczaj dokładnej liczby wyników dodatnich, mnożąc zaokrągloną czułość przez 515; do tego potrzebna jest rzeczywista tabela liczebności. Zapisz cztery pola: populacja rekrutowana, populacja odniesienia, miara, ograniczenie. Porównaj je z pracowniami D i E; zbiorcze oszacowanie z metaanalizy może zawierać dane z wcześniej omawianych badań i nie stanowi automatycznie niezależnej replikacji. Zadanie dotyczy wyłącznie publikacji i fikcyjnych streszczeń, bez interpretowania rzeczywistych wyników osób ani ustalania postępowania.
+
 ## 10. Źródła
 
 1. Roberts ME i wsp. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1–s42. https://thorax.bmj.com/content/78/Suppl_3/s1
@@ -137,5 +156,7 @@ W abstrakcyjnym modelu A wykryto cechę u 8/10 znanych przypadków, w B u 40/100
 5. Pairman L, Beckert LEL, Dagger M, Maze MJ. Evaluation of pleural fluid cytology for the diagnosis of malignant pleural effusion: a retrospective cohort study. Intern Med J. 2022;52(7):1154–1159. [PMID 35191191](https://pubmed.ncbi.nlm.nih.gov/35191191/), [DOI](https://doi.org/10.1111/imj.15725), [PMC9542185](https://pmc.ncbi.nlm.nih.gov/articles/PMC9542185/), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji procedury.
 
 6. Kassirian S, Hinton SN, Cuninghame S, et al. Diagnostic sensitivity of pleural fluid cytology in malignant pleural effusions: systematic review and meta-analysis. Thorax. 2023;78(1):32–40. [PMID 35110369](https://pubmed.ncbi.nlm.nih.gov/35110369/), [DOI](https://doi.org/10.1136/thoraxjnl-2021-217959), EN, odczyt 29.12.2026, odsyłacz do abstraktu bez reprodukcji dokumentu.
+
+7. Arnold DT, De Fonseka D, Perry S, et al. Investigating unilateral pleural effusions: the role of cytology. Eur Respir J. 2018;52(5):1801254. [PMID 30262573](https://pubmed.ncbi.nlm.nih.gov/30262573/), [DOI](https://doi.org/10.1183/13993003.01254-2018), EN, odczyt 29.12.2026. Odsyłacz do źródła, bez reprodukcji dokumentu.
 
 Dostęp: 24.12.2026; uzupełnienie 29.12.2026. Wymagana recenzja kliniczna, weryfikacja lokalnych procedur i próba importu Moodle.
