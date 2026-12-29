@@ -1270,6 +1270,23 @@ Uczestnik powinien wykazać, że:
 
 ---
 
+## 26.1. Pracownia dokumentacyjna: zgodność narzędzi oceny ostrości wzroku
+
+W pracy Lim i wsp. [PMID 19557025](https://pubmed.ncbi.nlm.nih.gov/19557025/) porównano trzy rodzaje tablic ostrości wzroku u 40 pacjentów okulistycznych (40 oczu) ze stabilnymi chorobami oczu. Autorzy opisali podobne wyniki średnie, lecz różne empiryczne granice zmienności przy powtórzeniu: ±0,14 logMAR dla ETDRS, ±0,16 dla skróconej tablicy logMAR i ±0,18 dla Snellena. Zaobserwowano również niewielki efekt nabywania wprawy. Są to wyniki konkretnej próby klinicznej, nie uniwersalne progi rozpoznania ani kryteria pogorszenia u danej osoby. W badaniu nie dowiedziono identyczności wyników wszystkich tablic u każdego pacjenta. Odczytujemy wyłącznie nazwy metod i metrykę publikacji, bez wykonywania badania lub interpretowania rzeczywistych wyników.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| SD1 | Dwie tablice uznano za identyczne na podstawie podobnej średniej grupy. | Średnia nie określa zgodności indywidualnej. |
+| SD2 | Czterdzieści oczu nazwano osiemdziesięcioma obserwacjami. | Zachować jednostkę analizy: 40 oczu 40 osób. |
+| SD3 | Zmianę tablicy pominięto w metryce. | W dokumentacji zachować identyfikator metody. |
+| SD4 | Granicę zmienności ±0,14 logMAR nazwano progiem neurologicznego rozpoznania. | Rozdziel zmienność metody i diagnozę. |
+| SD5 | Większą wprawę nazwano pewną poprawą widzenia. | Uwzględnij możliwość efektu uczenia, nie rozstrzygaj klinicznie. |
+| SD6 | Wynik bez określenia skali wpisano do porównania. | Oznacz skalę jako brakującą i nie wykonuj automatycznej konwersji. |
+
+W abstrakcyjnym modelu dwóch odczytów tej samej skali zapisano 0,40 i 0,52. Różnica drugiego i pierwszego wynosi +0,12 jednostki. Bez znajomości metody, warunków porównania i niepewności nie nadajemy tej różnicy znaczenia klinicznego. Wyznaczamy tylko różnicę arytmetyczną i oznaczamy niewiadome.
+
+[H5P: cztery pola porównywalności sprzętu](h5p/01_06_cztery_pola_sprzetu.h5p) — cztery klikalne pola, wybór etapów, animacja GIF z alternatywą tekstową, trzy decyzje z indywidualnym objaśnieniem. Alternatywa: karty SD1–6. Autorski pakiet content-only; niezależna recenzja neurologiczna, okulistyczna i import Moodle otwarte.
+
 ## 27. Bibliografia i źródła uzupełniające
 
 Poniższe źródła służą do pogłębienia wiedzy i weryfikacji techniki. Przed wykorzystaniem w procedurze placówki należy sprawdzić aktualność zaleceń, zakres populacji i zgodność z lokalnymi standardami.
@@ -1318,6 +1335,8 @@ Poniższe źródła służą do pogłębienia wiedzy i weryfikacji techniki. Prz
 
 15. Ross University School of Medicine. **Essential Neurologic Exam – Neurologic Tools**. Przykładowy zestaw podstawowych pomocy do badania neurologicznego.  
     https://umedic.rossu.edu/Essential_Neurologic_Exam/intro_3.htm
+
+16. Lim LA, Frost NA, Powell RJ, Hewson P. Comparison of the ETDRS logMAR, 'compact reduced logMar' and Snellen charts in routine clinical practice. Eye. 2010;24. [PMID 19557025](https://pubmed.ncbi.nlm.nih.gov/19557025/), EN, abstrakt odczytano 29.12.2026. Autorskie karty.
 
 ### Uwagi do korzystania ze źródeł
 
