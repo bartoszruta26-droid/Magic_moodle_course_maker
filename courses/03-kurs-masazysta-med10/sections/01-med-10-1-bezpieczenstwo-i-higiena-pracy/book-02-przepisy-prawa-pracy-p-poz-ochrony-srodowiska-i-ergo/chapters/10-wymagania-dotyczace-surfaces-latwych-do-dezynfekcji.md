@@ -72,12 +72,31 @@ W ramach CDC dotyczących powierzchni w placówkach ochrony zdrowia [3] zwrócon
 
 Na fikcyjnej karcie 25 elementów wyposażenia 18 ma wskazaną rolę odpowiedzialną, 16 aktualny dokument, 12 oba. Oba: 48%; tylko rola: sześć; tylko dokument: cztery; żadne: trzy. To kontrola dokumentacji. W drugim modelu 12 kontroli zaplanowano, dziewięć wykonano i siedem zakończyło się zgodnym wynikiem. Zasięg: 75%; udział zgodnych w wykonanych: 7/9 ≈ 77,8%. Nie przypisujemy wyniku trzem niewykonanym kontrolom. Przygotuj przykładową metrykę bez danych realnej placówki i bez kontaktu z substancjami chemicznymi lub wyposażeniem. H5P pozostaje powiązany.
 
+## 8. Stacja F. Właściwy przepis a właściwa powierzchnia
+
+W tekście jednolitym [1] § 27 dotyczy mebli, § 30 posadzek oraz ich styku ze ścianą, a § 31 obejmuje wyposażenie i pomieszczenia, w których konieczna jest aseptyka. Wyłączenia w § 27 ust. 2 nie są identyczne z wyłączeniami w § 30 ust. 3: pierwszy odnosi się między innymi do pomieszczeń wskazanych w § 14 ust. 3, drugi obejmuje między innymi sale kinezyterapii. Dlatego nie wolno przenosić wyjątku dotyczącego jednego rodzaju powierzchni na wszystkie pozostałe. Odczyt dotyczy rozporządzenia o podmiotach leczniczych, nie przesądza kwalifikacji prawnej usług masażu. W ELI należy każdorazowo sprawdzić metrykę aktu, jego tekst jednolity i ewentualne zmiany [4].
+
+| Karta | Pytanie do dokumentacji | Odpowiedź wzorcowa |
+|---|---|---|
+| PS13 | Meble w pokoju socjalnym: czy § 27 ust. 1 działa bez wyjątku? | Nie, sprawdzić ust. 2; brak tego wymogu nie oznacza braku zasad higieny. |
+| PS14 | Sala kinezyterapii: czy wyjątek dla podłóg obejmuje automatycznie leżankę? | Nie; oddzielnie zweryfikować wymóg dotyczący mebli. |
+| PS15 | Pomieszczenie praktyki zawodowej wydzielone w mieszkaniu. | Sprawdzić § 14 ust. 3 i odesłanie § 27 ust. 2, bez rozszerzania na inne elementy. |
+| PS16 | Wykładzina i styk ze ścianą opisane jedną kartą. | Rozdzielić oba przedmioty oceny według § 30 ust. 1 oraz 2. |
+| PS17 | W karcie nie wyjaśniono, czy pomieszczenie wymaga aseptyki. | Nie przypisywać samodzielnie § 31; wyjaśnić zakres z właściwą osobą. |
+| PS18 | W raporcie widnieje numer przepisu z aktu z 2012 r. | Zweryfikować aktualny akt i odnotować korektę źródła. |
+
+### Stacja G. Przepis, wyjątek i dowód
+
+Dla trzech fikcyjnych pomieszczeń przygotuj oddzielne wiersze dotyczące mebli, podłogi i połączenia ze ścianą. Zastosuj trzy statusy: wymaganie do oceny, wyjątek wymagający potwierdzenia, brak danych. W próbce 30 wierszy poprawnie wskazano jednostkę redakcyjną w 24, a zakres wyjątku sprawdzono w 18; oba warunki w 15. To 50% kart kompletnych w tych dwóch polach. Certyfikatu zgodności lokalu nie wydajemy nawet przy wyniku 100%. Przykładowe rozwiązania omawia się na dokumentach modelowych, bez ingerencji w rzeczywistą infrastrukturę.
+
 ## Źródła
 
 1. ELI. [Dz.U. 2022 poz. 402 — tekst jednolity rozporządzenia o pomieszczeniach i urządzeniach podmiotów leczniczych](https://eli.gov.pl/eli/DU/2022/402/ogl), PL, w szczególności rozdział wymagań ogólnych. Przed zastosowaniem sprawdzić aktualne zmiany i zakres.
 2. CDC. [Core infection prevention and control practices for safe healthcare delivery](https://www.cdc.gov/infection-control/hcp/core-practices/index.html), EN. Odczyt obu 29.12.2026. Odsyłacze bez reprodukcji dokumentów, karty i diagram autorskie.
 
 3. CDC. [Considerations for Reducing Risk: Surfaces in Healthcare Facilities](https://www.cdc.gov/healthcare-associated-infections/hcp/infection-control/index.html), EN, odczyt 29.12.2026. Odsyłacz do organizacji bezpieczeństwa i zakresu odpowiedzialności; recenzja BHP i sanitarna otwarta.
+
+4. ELI. [Rozporządzenie z 26 marca 2019 r. — metryka aktu](https://eli.gov.pl/eli/DU/2019/595/ogl); [tekst jednolity § 27 i §§ 30–31](https://eli.gov.pl/api/acts/DU/2022/402/text.html), odczyt 29.12.2026. Odsyłacze, nie kopia dokumentu. Interpretacja szczegółowa do niezależnego przeglądu prawnego i sanitarnego.
 
 Usunięto ogólny szablon zabiegowy oraz nieuzasadnione stałe parametry. Poprzednia wersja pozostaje w historii Git. Zachowano indeks, ścieżkę i konfigurację kursu. Recenzja i Moodle otwarte.
 
