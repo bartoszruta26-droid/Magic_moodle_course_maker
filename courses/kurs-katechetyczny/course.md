@@ -5058,8 +5058,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/85_02_cztery_pola_komunikacji_potrzeb.h5p)
 
 #### 85.3. Komunikacja bez przemocy
-- Plik: `85_03_komunikacja_bez_przemocy.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Plik: [85_03_komunikacja_bez_przemocy.md](85_03_komunikacja_bez_przemocy.md)
+- Status: wersja robocza, 520 słów, sześć kart i H5P; do dalszej rozbudowy i recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [H5P do pilotażu](h5p/85_03_cztery_pola_dialogu.h5p)
 
 #### 85.4. Rozpoznawanie źródeł konfliktu
 - Plik: `85_04_rozpoznawanie_zrodel_konfliktu.md`
