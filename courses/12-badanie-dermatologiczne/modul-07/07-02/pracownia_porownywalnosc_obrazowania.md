@@ -66,6 +66,21 @@ Pełny tekst w wersji online first [4], sekcje Patients oraz Results, wyjaśnia 
 
 W syntetycznym zbiorze 25 kart 15 opisuje metodę odniesienia, 17 status potwierdzenia, 12 oba. Oba: 48%; tylko metoda: trzy; tylko status: pięć; żadne: pięć. To ćwiczenie o jakości dokumentacji, nie miara trafności metody. H5P pozostaje powiązany.
 
+## Stacja L. Brak raportowania w przeglądzie badań
+
+Sellyn i wsp. [5] przeanalizowali 36 publikacji dotyczących porównania pomiarów głębokości czerniaka w ultrasonografii i histopatologii. W 31 publikacjach nie podano co najmniej jednej istotnej informacji o badanych zmianach lub miarach statystycznych. Współczynniki korelacji w przeglądzie były zróżnicowane. Oceniając wiarygodność wniosku, trzeba odróżnić brak danych na temat badanej populacji od nieprawidłowego wyniku pomiaru, a korelację od zgodności. Wysoka korelacja w pewnej grupie nie uzupełnia luk w opisie innej grupy. Analiza dotyczy określonej cechy zmian nowotworowych, nie stanowi podstawy wnioskowania o ich palpacyjnej spoistości lub ruchomości. Nie wyznaczamy parametrów badania ani progów decyzji klinicznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OG55 | 31 braków przedstawiono jako 31 błędnych rozpoznań. | Jednostką jest publikacja z niepełnym raportowaniem. |
+| OG56 | Pięć pozostałych prac nazwano wolnymi od wszelkiego ryzyka błędu. | Kompletność określonych pól nie jest pełną oceną jakości. |
+| OG57 | Zakres współczynników korelacji nazwano zakresem grubości. | Sprawdzić typ miary i jednostkę. |
+| OG58 | Nie podano charakterystyki zmian, lecz wniosek dotyczy każdej populacji. | Ograniczyć zakres uogólnienia. |
+| OG59 | Brak danych zastąpiono średnią z innego badania. | Zachować brak; nie łączyć bez uzasadnienia. |
+| OG60 | Wynik przeglądu użyto do oceny konkretnej fotografii. | Przegląd nie zastępuje indywidualnej oceny. |
+
+31/36 × 100 = 86,1%; 5/36 = 13,9%. Są to udziały publikacji względem zdefiniowanego kryterium raportowania, nie udziały pacjentów. Przygotuj dwie fikcyjne metryki artykułu: pierwszą z pełną charakterystyką i nieznaną miarą zgodności, drugą z podaną miarą i brakującym opisem populacji. Wskaż, o jaką informację należałoby uzupełnić każdą kartę. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [From Ultrasound to Histopathology: Agreement Analysis and Depth Correction Model for Basal Cell Carcinoma Using a Portable 20 MHz High-Frequency Ultrasound Device](https://pubmed.ncbi.nlm.nih.gov/41975691/), PMID 41975691, EN, abstrakt odczytano 29.12.2026. Ćwiczenie autorskie; bez reprodukcji rycin.
@@ -75,3 +90,5 @@ W syntetycznym zbiorze 25 kart 15 opisuje metodę odniesienia, 17 status potwier
 3. Moisoiu A, Solomon CM, Moisoiu T, et al. Diagnostic performance of shear wave elastography and high-resolution ultrasound in non-melanoma skin cancer: a study of basal and squamous cell carcinomas. Med Ultrason. 2026;28(1):51–57. [PMID 40970382](https://pubmed.ncbi.nlm.nih.gov/40970382/), doi:10.11152/mu-4540. EN, abstrakt odczytano 29.12.2026; pełny opis włączenia i grup odczytano w [4].
 
 4. Moisoiu A i wsp. [Wersja online first, s. 2–3: Patients, Results](https://www.medultrason.ro/medultrason/index.php/medultrason/article/download/4540/2567#page=2), EN, doi:10.11152/mu-4540, odczyt 29.12.2026. Ta sama publikacja co [3], odsyłacz bez reprodukcji rycin i procedur.
+
+5. Sellyn GE, Lopez AA, Ghosh S, et al. High-frequency ultrasound accuracy in preoperative cutaneous melanoma assessment: A meta-analysis. J Eur Acad Dermatol Venereol. 2025;39:86–96. [PMID 38967397](https://pubmed.ncbi.nlm.nih.gov/38967397/), [PMC11664467](https://pmc.ncbi.nlm.nih.gov/articles/PMC11664467/), EN, doi:10.1111/jdv.20179. Abstrakt odczytano 29.12.2026; odsyłacze bez reprodukcji rycin.
