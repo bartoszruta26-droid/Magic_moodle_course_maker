@@ -146,6 +146,25 @@ WHO ICOPE, wydanie 2 z 2025 r. [1,8], opisuje model zintegrowanej opieki nad oso
 
 W 24 fikcyjnych kartach 18 wskazuje cel osoby, 16 status jego uzgodnienia, 12 oba. Oba: 50%; tylko cel: 6; tylko status: 4; brak obu: 2. To kompletność modelu, nie miara zdrowia czy skuteczności opieki. Uczestnik poprawia dwa wpisy i wskazuje warunek aktualizacji planu, bez kontaktów z rzeczywistymi osobami. H5P pozostaje powiązany.
 
+## 11. Warsztat F – potrzeby opiekuna jako odrębny obszar planowania
+
+NICE NG150 [10], pkt 1.2.8 oraz 1.3.1–1.3.4, zwraca uwagę na możliwość poufnej rozmowy o własnych potrzebach opiekuna i współpracę właściwie przygotowanych specjalistów. Ocena potrzeb opiekuna powinna odzwierciedlać jego priorytety, nie tylko organizację czynności wykonywanych na rzecz drugiej osoby. Przewidziane obowiązki prawne odnoszą się do systemu brytyjskiego. Nie stanowią upoważnienia dla osoby uczestniczącej w kursie do przeprowadzania oceny socjalnej, klinicznej lub samodzielnego ustalania świadczeń w Polsce. Z perspektywy dokumentacyjnej należy rozdzielić potrzeby osoby wspieranej, deklaracje opiekuna oraz ustalenia właściwego zespołu. Nie wymaga się ujawnienia prywatnych potrzeb na forum publicznym.
+
+### Stacja F1. Odrębne perspektywy i kompetencje
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| F1 | Potrzebę odpoczynku opiekuna zapisano jako niechęć do osoby wspieranej. | Unikać przypisywania intencji, zachować zgłoszoną potrzebę. |
+| F2 | Własne problemy zdrowotne opiekuna wpisano do dokumentu przekazywanego wielu osobom. | Oddzielić zakresy informacji i chronić poufność. |
+| F3 | Chęć pomocy uznano za przyjęcie stałych obowiązków zawodowych. | Zachować uzgodniony zakres i granice kompetencji. |
+| F4 | Potwierdzenie zainteresowania usługą nazwano jej realizacją. | Rozróżnić propozycję, uzgodnienie i wykonanie. |
+| F5 | Brak odpowiedniego wsparcia nazwano decyzją opiekuna. | Zachować niewiadomą i potrzebę właściwego kontaktu. |
+| F6 | Zmianę planu ustalono bez uwzględnienia osoby, której dotyczy. | Odróżnić perspektywy i wskazać potrzebę ponownego uzgodnienia. |
+
+### Stacja F2. Plan i jego granice
+
+W 18 modelowych kartach 13 zawiera potrzebę opiekuna, 11 status wyjaśnienia, osiem oba. Oba: 44,4%; tylko potrzeba: 5; tylko status: 3; brak obu: 2. To miara dokumentacji, nie wyczerpania opiekunów czy skuteczności opieki. Zapisz osobno źródło, właściwą rolę, potwierdzony zakres wsparcia i niewiadomą. Bez ankietowania osób, ocen klinicznych i rzeczywistych kontaktów. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care. 2nd ed. Geneva: WHO; 2025. https://www.who.int/publications/i/item/9789240103726
@@ -160,5 +179,7 @@ W 24 fikcyjnych kartach 18 wskazuje cel osoby, 16 status jego uzgodnienia, 12 ob
 
 8. WHO. [ICOPE, 2nd ed., strona wydania](https://www.who.int/publications/b/71300), 2025, EN; licencja podręcznika CC BY-NC-SA 3.0 IGO, odsyłacz bez reprodukcji.
 9. WHO. [ICOPE Module 17: Personalised Care Plan, Version 2.0, s. 13 PDF](https://cdn.who.int/media/docs/default-source/mca-documents/ageing/icope-training-programme/revised-modules-19-may-2025/who-icope_m17_personalised-care-plan_fg.pdf#page=13), EN; materiał szkoleniowy, odsyłacz do źródła, odczyt 29.12.2026.
+
+10. NICE. Supporting adult carers. NG150. [Pkt 1.2.8, s. 12](https://www.nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869#page=12), [pkt 1.3.1–1.3.4, s. 14](https://www.nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869#page=14), EN, odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentu.
 
 Źródła internetowe sprawdzono 24.12.2026; uzupełnienie 29.12.2026. **Status:** niezależna recenzja pielęgniarska i medyczna, weryfikacja lokalnych procedur oraz import próbny Moodle pozostają do wykonania.
