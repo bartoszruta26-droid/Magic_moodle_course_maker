@@ -1384,3 +1384,23 @@ Przed wdrożeniem lokalnego modelu współpracy należy:
 7. monitorować zdarzenia niepożądane i doświadczenia pacjentów.
 
 **Najważniejsza zasada praktyczna:** zespół jest skuteczny wtedy, gdy pacjent otrzymuje właściwą pomoc we właściwym czasie, rozumie plan, wie, kto odpowiada za kolejne kroki, a każda osoba wykonuje zadania w granicach swoich kompetencji.
+
+
+## 32. Pracownia interdyscyplinarna: zmiana decyzji, wykonanie i efekt
+
+Zandee i wsp. [13] prospektywnie włączyli 292 osoby z nowotworami neuroendokrynnymi przewodu pokarmowego i trzustki, nowo kierowane do dyskusji w siedmiu europejskich ośrodkach eksperckich. Projekt dotyczył kontaktów w okresie kwiecień–październik 2017 r. Zmianę postępowania zdefiniowano jako zmianę rozpoznania, stopnia zróżnicowania, zaawansowania lub leczenia. W tym ujęciu odnotowano zmianę u 61% uczestników, w tym zmianę rozpoznania u 7%, stopnia u 8% i zaawansowania u 16%; nową terapię zalecono u 51%. Kategorie mogą się pokrywać, a zalecenie nie jest potwierdzonym wykonaniem ani bezpośrednim dowodem poprawy zdrowia. Nie przenosimy odsetków na inne populacje, nie klasyfikujemy zmian i nie podejmujemy decyzji o badaniu lub leczeniu. Ćwiczenie dotyczy wyłącznie czytelnej dokumentacji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| INT1 | Siedem ośrodków uznano za siedmiu badanych. | Rozdziel ośrodki i osoby. |
+| INT2 | Sumę 7%, 8%, 16% i 51% nazwano odsetkiem różnych osób. | Kategorie mogą się pokrywać. |
+| INT3 | 61% zmian planu uznano za 61% wyleczeń. | Inny punkt końcowy. |
+| INT4 | Nowe zalecenie zapisano jako wykonane. | Potrzebne odrębne potwierdzenie. |
+| INT5 | Wynik ośrodków eksperckich przypisano każdej poradni. | Zachowaj zakres i dobór próby. |
+| INT6 | Notatka z posiedzenia ma zastąpić pilną pomoc. | Nie opóźniać pomocy przy rzeczywistym zagrożeniu. |
+
+W modelowym raporcie 30 kart 21 ma decyzję zespołu, 16 potwierdzenie dalszej czynności, 12 oba. Oba: 40%; tylko decyzja: dziewięć; tylko czynność: cztery; żadne: pięć. Nie jest to miara skuteczności klinicznej. Wskaż jawnie status, źródło, odpowiedzialność i niewiadome. Wszystkie karty są fikcyjne.
+
+[H5P: cztery pola współpracy](materialy/01_08_cztery_pola_wspolpracy.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: INT1–INT6. Pakiet content-only do pilotażu i testu dostępności; Moodle i niezależna recenzja otwarte.
+
+13. Zandee WT, Merola E, Poczkaj K, et al. Evaluation of multidisciplinary team decisions in neuroendocrine neoplasms: Impact of expert centres. Eur J Cancer Care (Engl). 2022;31(6):e13639. [PMID 35735226](https://pubmed.ncbi.nlm.nih.gov/35735226/), doi:10.1111/ecc.13639, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji procedur.
