@@ -1,55 +1,65 @@
-# 1.2.9. Wymagania dotyczące surfaces łatwych do dezynfekcji
+# 1.2.9. Wymagania dotyczące powierzchni łatwych do dezynfekcji
 
-*Rozdział szczegółowy (podrozdział) tematu 1.2 — Przepisy prawa pracy, p.poż., ochrony środowiska i ergonomii*
+> Materiał dydaktyczny do niezależnego przeglądu BHP, sanitarnego i prawnego. Wszystkie karty są fikcyjne. Nie audytujemy rzeczywistego gabinetu ani nie wykonujemy dezynfekcji, mieszania substancji lub zabiegów. Nie stanowi potwierdzenia kwalifikacji państwowej MED.10. Cel 2500–3500 słów.
 
-## Dlaczego to ważne
+## 1. Powierzchnia jako element bezpieczeństwa organizacyjnego
 
-Higiena w gabinecie: mycie rąk wg WHO („5 moments”), dezynfekcja preparatem alkoholowym 30 s (krótka procedura), powierzchnie kontaktu wysokiego— dezynfekcja między klientami (chustki dezynfekcyjne z zachowaniem czasu kontaktu!), tekstylia jednorazowo lub 60°C. Łańcuch infekcji: patogen— rezerwuar— wrota— gospodarz; masażysta przerywa go na każdym ogniwie. Dokumentacja higieny jest audytowalna (sanepid, praktyki).
+Dobór powierzchni nie sprowadza się do koloru, estetyki czy ceny. W gabinecie ważna jest możliwość utrzymania higieny odpowiednia do przeznaczenia wyposażenia, jego stanu i zakresu działalności. Powierzchnia o gładkim wyglądzie może mieć uszkodzenia, porowate łączenia lub ograniczenia kompatybilności z określonym środkiem. Estetyka nie jest dowodem gotowości stanowiska.
 
-## Istota zagadnienia — ujęcie systematyczne
+Rozporządzenie Ministra Zdrowia dotyczące pomieszczeń i urządzeń podmiotów wykonujących działalność leczniczą [1] określa wymagania w zależności od rodzaju i zakresu świadczeń. Nieprawidłowe jest przypisywanie każdego wymagania szpitalnego dowolnemu gabinetowi masażu, bez ustalenia statusu działalności i właściwych aktualnych przepisów. W szczególności przepisy dotyczące pomieszczeń wymagających aseptyki nie są automatycznie wymogiem dla wszystkich rodzajów pomieszczeń. W ćwiczeniu nie rozstrzygamy spełnienia warunków prawnych przez konkretny lokal.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+CDC [2] wskazuje potrzebę uwzględniania powierzchni położonych blisko pacjenta i często dotykanych w organizacji utrzymania higieny oraz przestrzegania instrukcji producentów. To źródło porównawcze dotyczące bezpieczeństwa opieki, a nie polski przepis. Ustalenie właściwego środka, czasu kontaktu i zgodności materiałowej pozostaje zadaniem odpowiedzialnego personelu na podstawie aktualnych instrukcji. Nie istnieje jeden czas odpowiedni dla każdego preparatu i wyposażenia.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+## 2. Cztery pola karty wyposażenia
 
-## Metodyka postępowania — krok po kroku
+| Pole | Modelowy zapis | Czego nie rozstrzyga |
+|---|---|---|
+| Materiał i model | Oznaczenie stołu A, powłoka zgodnie z dokumentem | Aktualnego stanu technicznego |
+| Stan | Zaobserwowano uszkodzoną powierzchnię | Możliwości bezpiecznej naprawy |
+| Dokumentacja | Instrukcja modelu A, wersja z datą | Wykonania czynności higienicznych |
+| Odpowiedzialność i status | Zgłoszenie przekazane, nie potwierdzono oceny | Dopuszczenia do użytkowania |
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+~~~mermaid
+flowchart TD
+ A[Identyfikacja wyposażenia] --> B[Stan i dokumentacja]
+ B --> C[Zgodność materiałowa do weryfikacji]
+ C --> D[Właściwa osoba i status]
+~~~
 
-## Scenariusz sytuacyjny (studium przypadku)
+Opis alternatywny: zidentyfikuj przedmiot, rozdziel stan i dokumentację, oznacz niewiadome i właściwą rolę. Schemat nie jest instrukcją dezynfekcji.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+## 3. Stacja A. Przegląd fikcyjnego stanowiska
 
-## Najczęstsze błędy początkujących
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PS1 | Powłoka stołu ma widoczne pęknięcie. | Zapisz uszkodzenie i przekaż do kompetentnej oceny, nie deklaruj gotowości. |
+| PS2 | Instrukcja dotyczy innego modelu. | Wskaż niewłaściwe źródło, ustal aktualny dokument. |
+| PS3 | Zapisano uniwersalny czas dla wszystkich środków. | Nie stosuj ogólnej wartości; wymagana aktualna instrukcja właściwego produktu. |
+| PS4 | Gładki blat uznano za potwierdzenie czystości mikrobiologicznej. | Wygląd nie stanowi dowodu. |
+| PS5 | Powierzchnię oznaczono jako gotową, mimo braku weryfikacji. | Rozdziel plan, wykonanie i potwierdzony status. |
+| PS6 | Nie ustalono, kto odpowiada za wspólne wyposażenie. | Wyjaśnij zakres roli i status przed użyciem. |
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+Przygotuj fikcyjną kartę dwóch elementów wyposażenia. W pierwszej sprawdź identyfikator dokumentu, w drugiej zaznacz uszkodzenie i brak opinii. Nie inicjuj rzeczywistej czynności technicznej, sanitarnej ani kontaktu z pacjentem. Oceniający sprawdza poprawność pojęć, zakres źródła, status i sposób przekazania sprawy.
 
-## Pytania utrwalające
+## 4. Stacja B. Powierzchnie często dotykane
 
-1. Omów mechanizmy leżące u podstaw: Wymagania dotyczące surfaces łatwych do dezynfekcji. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+Na fikcyjnym planie pomieszczenia zaznacz elementy, których może dotykać wiele osób, oraz wyposażenie przypisane jednej czynności. Nie ustalaj sztywnego czasu ani częstotliwości dezynfekcji; w realnym miejscu zależą od oceny ryzyka, rodzaju wykorzystania, instrukcji i właściwych zasad. Wykonaj dwa zestawienia różniące się sposobem użytkowania tego samego przedmiotu. Wskaż, jakie informacje o rzeczywistej organizacji pracy byłyby potrzebne przed wyborem reguły. Odróżnij miejsce kontaktu od dowodu zakażenia.
 
-## Słowniczek minimalny
+## 5. Stacja C. Kompletność i status
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+W 24 modelowych kartach 18 określa model wyposażenia, 16 zawiera aktualną instrukcję, 12 oba pola. Oba: 50%; tylko model: sześć; tylko instrukcja: cztery; żadne: dwa. Wynik nie dowodzi bezpieczeństwa żadnego produktu. W odrębnym zbiorze 12 planowanych kontroli osiem wykonano, a sześć z wykonanych ma potwierdzony zgodny wynik. Zasięg: 8/12 (66,7%); udział zgodnych w wykonanych: 6/8 (75%). Cztery pozostają niewykonane. Nie wolno ich zaliczyć jako zgodnych bądź niezgodnych bez dowodu.
 
----
+## 6. Interakcja i ocena
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+[H5P: cztery pola powierzchni](01_02_09_cztery_pola_powierzchni.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: PS1–PS6. Pakiet content-only do pilotażu i testu dostępności.
+
+Rubryka: 0–2 punkty za identyfikację, poprawność źródła, rozdzielenie statusów, rachunek i bezpieczeństwo. Naruszenie bezpieczeństwa wymaga poprawy niezależnie od punktacji. Rozwiązanie nie zastępuje instrukcji zakładowej.
+
+## Źródła
+
+1. ELI. [Dz.U. 2022 poz. 402 — tekst jednolity rozporządzenia o pomieszczeniach i urządzeniach podmiotów leczniczych](https://eli.gov.pl/eli/DU/2022/402/ogl), PL, w szczególności rozdział wymagań ogólnych. Przed zastosowaniem sprawdzić aktualne zmiany i zakres.
+2. CDC. [Core infection prevention and control practices for safe healthcare delivery](https://www.cdc.gov/infection-control/hcp/core-practices/index.html), EN. Odczyt obu 29.12.2026. Odsyłacze bez reprodukcji dokumentów, karty i diagram autorskie.
+
+Usunięto ogólny szablon zabiegowy oraz nieuzasadnione stałe parametry. Poprzednia wersja pozostaje w historii Git. Zachowano indeks, ścieżkę i konfigurację kursu. Recenzja i Moodle otwarte.
 
 <!-- subch-v2 -->
