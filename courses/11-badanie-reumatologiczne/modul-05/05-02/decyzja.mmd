@@ -1,0 +1,11 @@
+flowchart TD
+ A["Nowy ból odcinka piersiowego"] --> B{"Nagły niedowład, zaburzenia zwieraczy lub ciężka duszność?"}
+ B -->|Tak| C["Przerwij badanie i wezwij pomoc ratunkową"]
+ B -->|Nie| D{"Podejrzenie złamania po niewielkim obciążeniu?"}
+ D -->|Tak| E["Bez prób prowokacyjnych. Pilna ocena lekarska"]
+ D -->|Nie| F{"Inne sygnały alarmowe lub niepewność?"}
+ F -->|Tak| E
+ F -->|Nie| G["Zgoda i ocena pod nadzorem w tolerowanym zakresie"]
+ G --> H{"Nowe niepokojące objawy?"}
+ H -->|Tak| B
+ H -->|Nie| I["Zapisz wynik i ograniczenia"]
