@@ -130,6 +130,21 @@ Rzecznik Praw Pacjenta [10] rozróżnia możliwość zapoznania się z dokumenta
 W 25 fikcyjnych rekordach 16 ma określoną formę, 15 potwierdzenie wykonania, 10 obie. Oba: 40%; tylko forma: 6; tylko wykonanie: 5; brak obu: 4. To ćwiczenie kompletności, nie ocena legalności. Przygotuj dwie neutralne karty z pochodzeniem informacji, zakresem, datą i niewiadomą. H5P pozostaje powiązany.
 
 
+## 1.10.9. Pracownia I. Pierwsza kopia i zakres wcześniej udostępnionych dokumentów
+
+Materiały Rzecznika Praw Pacjenta [11–12] wskazują zasadę nieodpłatnego pierwszego udostępnienia kopii dokumentacji pacjentowi, przedstawicielowi ustawowemu lub osobie upoważnionej. Przy rozpatrywaniu kolejnego wniosku istotne jest rozróżnienie dokumentów już objętych wcześniejszym udostępnieniem oraz materiałów, które wcześniej nie były objęte jego zakresem. Sama liczba wniosków nie rozstrzyga o odpłatności. Ustalenie właściwej podstawy, wyjątków, aktualnych stawek i uprawnienia odbiorcy należy do kompetentnej osoby działającej zgodnie z prawem i procedurą. Nie uczymy się pobierania opłat ani wydawania arbitralnych decyzji. Fikcyjna karta powinna umożliwiać odtworzenie żądanego zakresu, daty i statusu poprzedniego udostępnienia bez ujawniania danych dziecka.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PD37 | Drugi wniosek dotyczy innych dokumentów niż pierwszy. | Porównać zakresy, nie wnioskować o odpłatności z numeru wniosku. |
+| PD38 | Brakuje informacji, czy wcześniejsza kopia obejmowała określony wynik. | Oznaczyć brak; potrzebna weryfikacja dokumentu. |
+| PD39 | Wniosek opatrzono numerem 1, ale nie ustalono odbiorcy. | Pierwszy wniosek nie przesądza o uprawnieniu. |
+| PD40 | W modelu wpisano stawkę z artykułu sprzed kilku lat. | Nie stosować historycznej kwoty; sprawdzić aktualną podstawę. |
+| PD41 | Przygotowanie dokumentu i jego odbiór mają różne znaczniki. | Zachować oba zdarzenia; nie zmieniać statusów automatycznie. |
+| PD42 | Uczestnik chce sprawdzić rzeczywiste konto dziecka dla przykładu. | Korzystać wyłącznie z fikcyjnego rekordu. |
+
+W modelu zakresu dokumentacji poprzednia kopia zawiera osiem kart, nowy wniosek obejmuje siedem, przy czym pięć się pokrywa. Dwie karty w nowym wniosku nie należały do poprzedniego zakresu. Wynik nie wyznacza opłaty. Przygotuj neutralną metrykę wersji, zakresu i niewiadomych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo pacjenta do informacji](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia), PL.
@@ -146,5 +161,8 @@ W 25 fikcyjnych rekordach 16 ma określoną formę, 15 potwierdzenie wykonania, 
 9. RPP. [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej), PL. Odczyt 29.12.2026.
 
 10. RPP. [Sprawdź, w jaki sposób można pozyskać dokumentację medyczną](https://www.gov.pl/web/rpp/sprawdz-w-jaki-sposob-mozna-pozyskac-dokumentacje-medyczna), PL, odczyt 29.12.2026; materiał informacyjny, nie indywidualna opinia prawna.
+
+11. RPP. [Nawigator Pacjenta — prawa pacjenta i pierwsza kopia](https://nawigatorpacjenta.rpp.gov.pl/nawigator/prawa-pacjenta/), PL.
+12. RPP. [Pytania i odpowiedzi, pierwsza i kolejna kopia](https://www.gov.pl/web/rpp/najczesciej-zadawane-pytania-i-odpowiedzi), PL, odczyt obu 29.12.2026. Nie przytaczamy historycznych stawek.
 
 Recenzja i Moodle otwarte.
