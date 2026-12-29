@@ -2413,7 +2413,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 [Opracowanie i pracownia](40_01_godnosc_osoby_ludzkiej.md) · [H5P](h5p/40_01_cztery_pola_godnosci.h5p) — projekt do rozbudowy i recenzji.
 - Plik: `40_01_godnosc_osoby_ludzkiej.md`
-- Status: wersja robocza, 852 słów treści, H5P; do dalszej rozbudowy do 2500–3500 słów, recenzji i pilotażu Moodle.
+- Status: wersja robocza, 1111 słów treści, H5P; do dalszej rozbudowy do 2500–3500 słów, recenzji i pilotażu Moodle.
 
 #### 40.2. Sprawiedliwość w szkole i pracy
 - Plik: `40_02_sprawiedliwosc_w_szkole_i_pracy.md`

@@ -71,9 +71,30 @@ W nr 15–16 deklaracji [2] odróżniono uznanie godności od jej przyznawania. 
 
 Wybierz jedną kartę i przygotuj trzy zdania: co się wydarzyło, która zasada została naruszona, jaka konkretna korekta jest możliwa. Druga osoba sprawdza, czy argument odwołuje się do tekstu dokumentu, a nie do domniemanych intencji. Nie wykorzystujemy przypadków osobistych. W modelu 12 komunikatów cztery zawierają realny wybór oraz informację o dostępności; to jedna trzecia kart, nie jedna trzecia godności uczestników. H5P pozostaje powiązany; pomoc tekstowa dostępna w tabeli.
 
+## 6. Pracownia E. Równa godność i różne potrzeby
+
+Katechizm w punktach 1934–1938 [3] przedstawia wspólne pochodzenie i powołanie ludzi jako podstawę ich równej godności. Różnorodność uzdolnień i indywidualnych warunków życia nie stanowi hierarchii wartości osób. W katolickiej nauce moralnej niesprawiedliwa dyskryminacja narusza godność, a nadmierne nierówności społeczne wymagają odpowiedzialności i działania. W praktyce równe traktowanie nie zawsze oznacza identyczną formę pomocy. Na przykład możliwość uzyskania tej samej informacji może wymagać innego formatu lub dodatkowego czasu. Nie należy jednak dobierać wsparcia na podstawie automatycznego założenia o czyichś potrzebach: najpierw trzeba umożliwić osobie ich wyrażenie.
+
+### Stacja E1. Różnica nie jest nierównością wartości
+
+| Karta | Fikcyjna sytuacja | Kierunek korekty |
+|---|---|---|
+| G13 | Wszyscy otrzymują pisemny materiał; ktoś nie może go odczytać. | Sprawdzić dostępną równoważną formę. |
+| G14 | Zdolniejszemu uczniowi przypisano większą wartość moralną. | Odróżnić uzdolnienie, działanie i niezbywalną godność. |
+| G15 | Osobie z innej wspólnoty odmówiono życzliwej pomocy. | Nie uzależniać podstawowego szacunku od przekonań. |
+| G16 | Pomoc ogłoszono bez ustalenia, czy rzeczywiście odpowiada potrzebie osoby. | Wysłuchać preferencji i zweryfikować możliwość wsparcia. |
+| G17 | Brak pieniędzy nazwano dowodem niższej wartości osoby. | Rozpoznać warunki społeczne, nie stygmatyzować. |
+| G18 | Różnicę zdań potraktowano jako podstawę publicznego poniżenia. | Oceniać argument i działanie, chroniąc godność rozmówcy. |
+
+### Stacja E2. Odpowiedzialność wspólnoty
+
+Fikcyjna grupa przygotowała sześć informacji w dostępnym formacie, ale tylko cztery zostały faktycznie przekazane osobom, które o nie poprosiły. 4/6 ≈ 66,7% opisuje wykonanie w tym modelu, nie poziom równości ani wartość ludzi. Uczestnik sporządza kartę korekty: źródło normy, konkretna bariera, uzgodniony sposób działania, status jego wykonania. Niewykonana deklaracja nie jest jeszcze pomocą. Nie zbiera się danych osobowych ani nie ocenia wiary uczestników. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego [1700](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one.html) i [1701–1715](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_1.html), EN, odsyłacze do nauczania.
 2. Dykasteria Nauki Wiary. *Dignitas infinita*, nr 7–9, 15–16 i 18–20, 2024. [PL](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html) · [EN](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_en.html).
+
+3. Katechizm Kościoła Katolickiego. [1934–1938, równość i różnice](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html), EN; [wydanie włoskie](https://www.vatican.va/archive/ccc_it/documents/2663cat473-668.PDF#page=53), IT.
 
 Odczyt 29.12.2026. Nie reprodukowano dokumentów. Recenzja i Moodle pozostają otwarte.
