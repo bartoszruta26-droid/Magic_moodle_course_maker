@@ -1,0 +1,64 @@
+# 4.1. Wywiad strukturyzowany
+
+[Spis treści](course.md)
+
+> Materiał dydaktyczny do niezależnego przeglądu ortopedycznego, fizjoterapeutycznego i prawnego. Cel 2500–3500 słów. Wszystkie przypadki, notatki i dane są fikcyjne. W pracowni nie zbieramy wywiadów zdrowotnych od kursantów, nie badamy osób i nie ustalamy rozpoznań ani leczenia.
+
+## 4.1.1. Podstawy: cel, źródło i ramy informacji
+
+Struktura wywiadu pomaga nie pominąć istotnych informacji, ale nie powinna tłumić indywidualnej relacji osoby. Początkowa skarga, sytuacje ograniczone przez problem i obawy mogą być różne. Nazwanie obszaru ciała nie wyjaśnia automatycznie przyczyny dolegliwości. Tak samo rozpoznanie odnotowane w poprzednim dokumencie nie pozwala wnioskować o aktualnej zdolności do każdej czynności.
+
+W badaniu jakościowym [1] przeanalizowano rozmowy i wywiady piętnastu osób oraz ich fizjoterapeutów. Opisane przez autorów trudności obejmowały rozpoznawanie kwestii istotnych dla danej osoby, wyrażanych nie zawsze w uporządkowany sposób. Badanie jakościowe pomaga zrozumieć doświadczenie i przebieg komunikacji, lecz nie szacuje częstości wszystkich rodzajów problemów w populacji i nie testuje skuteczności konkretnego schematu wywiadu. Model funkcjonowania WHO ICF [2] pomaga rozdzielić funkcje i struktury ciała, aktywności, uczestnictwo oraz kontekst środowiskowy. Nie jest listą rozpoznań ani hierarchią wartości osób.
+
+| Pole | Syntetyczny przykład | Granica wniosku |
+|---|---|---|
+| Dolegliwość | Zgłoszenie trudności w okolicy kolana | Nie określa przyczyny |
+| Chronologia | Zmianę odnotowano od poniedziałku, dokładna godzina nieznana | Nie dopisujemy dokładnej daty początku |
+| Funkcjonowanie | Osoba zgłasza trudność w drodze na zajęcia | Nie zastępuje obiektywnego badania |
+| Kontekst i cel | Stroma droga; celem jest udział w spotkaniu | Nie jest zaleceniem treningu |
+
+## 4.1.2. Pracownia A: porządkowanie informacji
+
+Dostajesz fikcyjne notatki od dwóch różnych autorów. Pierwszy zapis z poniedziałku dotyczy subiektywnej trudności, drugi z czwartku dotyczy otrzymanej informacji o dostępnym miejscu konsultacji. Nie łącz obu jako potwierdzonego pomiaru poprawy. W tabeli rozdziel datę wystąpienia zdarzenia od daty jego zapisu, źródło relacji od osoby zapisującej oraz stan informacji od jej interpretacji. Jeżeli nie masz dokładnej daty, zachowaj oznaczenie nieustalone zamiast dobierać datę orientacyjną z kalendarza.
+
+W drugim przykładzie osoba zgłasza potrzebę powrotu do określonej aktywności, ale nie podała, co uniemożliwia jej wykonanie. Zapis celu nie jest wynikiem pomiaru ani planem działania. W ćwiczeniu nie pytamy rzeczywistych osób o zdrowie i nie proponujemy czynności fizycznych. W rzeczywistym zagrożeniu zdrowia lub życia wzywamy pomoc 112/999; nie odraczamy jej dla wypełnienia formularza.
+
+~~~mermaid
+flowchart TD
+ A[Źródło i data relacji] --> B[Dolegliwość i przebieg]
+ B --> C[Funkcjonowanie i kontekst]
+ C --> D[Cel osoby]
+ D --> E{Czy pola potwierdzono?}
+ E -->|Tak| F[Zapis faktów i ograniczeń]
+ E -->|Nie| G[Jawna niewiadoma]
+~~~
+
+Opis alternatywny: ułóż notatkę według źródła, czasu, trudności, celu oraz luk. Schemat dotyczy organizacji fikcyjnego dokumentu, nie ścieżki diagnostycznej.
+
+## 4.1.3. Pracownia B: sześć kart z rozwiązaniami
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WY1 | Brak godziny początku uznano za potwierdzenie nagłego wystąpienia. | Zachowaj niewiadomą o czasie i dynamice. |
+| WY2 | Zgłoszenie trudności w domu opisano jako zmierzony zakres ruchu. | Rozdziel relację i wynik pomiaru. |
+| WY3 | Wypowiedź opiekuna zapisano jako własne słowa osoby. | Oznacz poszczególne źródła. |
+| WY4 | Osobie przypisano cel powrotu do konkretnej aktywności bez potwierdzenia. | Nie dopisuj celu z domysłu. |
+| WY5 | Utrudniony transport uznano za cechę funkcji stawu. | Rozdziel kontekst środowiskowy i strukturę. |
+| WY6 | Aktualizacja dokumentacji opóźnia pomoc w zagrożeniu. | Natychmiast wezwać pomoc, nie czekać na formularz. |
+
+Wybierz dwie karty. Przygotuj najpierw umyślnie niepoprawne skrócone streszczenie, a następnie korektę. W korekcie musi pojawić się źródło, czas, czego dotyczy relacja i co pozostaje nieznane. Prowadzący ocenia, czy z tekstu nie wyeliminowano ważnej informacji oraz czy nie dopisano diagnozy. Nie prosimy kursanta o osobiste doświadczenia zdrowotne.
+
+## 4. Pracownia C: kompletność nie jest trafnością rozpoznania
+
+W 24 syntetycznych kartach 18 zawiera chronologię, 15 cel osoby, 12 oba pola. Oba: 50%; tylko chronologia: sześć; tylko cel: trzy; żadne: trzy. To kontrola dokumentacji. W drugim zbiorze 10 kart z dwiema wersjami siedem zawiera jawne źródło korekty. Wynik 70% dotyczy kart z wersjami, a nie wszystkich 24 kart z poprzedniego zbioru. Nie łączymy tych mianowników. Przygotuj trzywierszowy raport zawierający liczby, definicję oraz ograniczenie interpretacji. Część bez potwierdzenia pozostaje otwarta.
+
+## 5. H5P i samoocena
+
+[H5P: cztery pola wywiadu](h5p/04_01_cztery_pola_wywiadu.h5p) — cztery klikalne pola, wybór etapów i autorska animacja GIF, trzy pytania decyzyjne z indywidualnym uzasadnieniem. Alternatywa tekstowa: WY1–WY6 i stacja C. Pakiet content-only do pilotażu i testów dostępności.
+
+Rubryka: 0–2 punkty za poprawność źródła, chronologię, rozdzielenie relacji i interpretacji, rachunek oraz prywatność. Nie ocenia się zdrowia fizycznego ani sprawności uczestnika. Niestosowne ujawnienie danych lub próba rzeczywistej oceny klinicznej wymaga przerwania i korekty pracy. Recenzja i Moodle otwarte.
+
+## Źródła
+
+1. [What matters most to people in musculoskeletal physiotherapy consultations? A qualitative study](https://pubmed.ncbi.nlm.nih.gov/29550697/), PMID 29550697, EN, abstrakt odczytano 29.12.2026.
+2. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN, odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów, dane i grafiki autorskie.
