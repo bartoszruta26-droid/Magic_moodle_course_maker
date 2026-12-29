@@ -1,55 +1,62 @@
 # 1.2.8. Wymagania dotyczące wentylacji, oświetlenia, temperatury i wilgotności
 
-*Rozdział szczegółowy (podrozdział) tematu 1.2 — Przepisy prawa pracy, p.poż., ochrony środowiska i ergonomii*
+*Rozdział szczegółowy tematu 1.2 — przepisy prawa pracy, ochrony przeciwpożarowej, środowiska i ergonomii.*
 
-## Dlaczego to ważne
+> Projekt do niezależnego przeglądu BHP, sanitarnego i prawnego. Zastąpiono nietematyczny szablon zabiegowy materiałem adekwatnym do programu; poprzednia wersja pozostaje w historii Git. Nie projektujemy instalacji, nie mierzymy rzeczywistych lokali ani nie wydajemy decyzji o zgodności. Kurs nie nadaje państwowych kwalifikacji MED.10. Cel 2500–3500 słów.
 
-Granice kompetencji masażysty: oceniasz potrzeby zabiegowe, NIE rozpoznajesz chorób; rekomendujesz konsultację, NIE zmieniasz leczenia; dbasz o autonomię klienta (informowana zgoda, prawo przerwania zabiegu w każdej chwili, obecność osoby towarzyszącej gdy chce). Piękno zawodu: dotyk jako służba— czysty intencyjnie, profesjonalny technicznie, sprawiedliwie dostępny dla każdego niezależnie od ceny usługi.
+## 1. Zakres wymagań
 
-## Istota zagadnienia — ujęcie systematyczne
+Warunki środowiskowe stanowiska pracy obejmują odpowiednie oświetlenie, wymianę powietrza i warunki cieplno-wilgotnościowe. Są rozpatrywane w związku z rzeczywistym przeznaczeniem pomieszczenia i czynnościami wykonywanymi przez pracowników. Inne wymagania mogą dotyczyć podmiotu leczniczego niż zakładu świadczącego wyłącznie usługi niemedyczne. Nie należy przenosić automatycznie wymagań jednego typu działalności na drugi. Kompetentna ocena uwzględnia m.in. wymagania BHP, przepisy budowlane i branżowe, a nie tylko odczuwany komfort.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Rozporządzenie dotyczące ogólnych przepisów BHP (tekst jednolity Dz.U. 2003 nr 169 poz. 1650 [1]) zawiera rozdziały o oświetleniu, ogrzewaniu i wentylacji. Metryka ELI wskazuje późniejsze zmiany; przed praktycznym zastosowaniem należy zweryfikować pełny aktualny stan prawny. PIP [2] objaśnia zakres wymagań dla pomieszczeń pracy. W niniejszym rozdziale porównujemy wybrane przepisy i informacje instytucjonalne, bez indywidualnej oceny sytuacji.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+## 2. Temperatura i wilgotność
 
-## Metodyka postępowania — krok po kroku
+W § 30 tekstu jednolitego [1] rozróżniono ogólne minimum temperatury w pomieszczeniu pracy (14°C, z zastrzeżeniem określonych względów technologicznych) oraz 18°C w przypadku lekkiej pracy fizycznej i pomieszczeń biurowych. PIP potwierdza to rozróżnienie [2]. Nie przesądzamy, do jakiej kategorii należy konkretne stanowisko masażysty, ani nie uznajemy tych temperatur za automatyczny zakres komfortu osoby otrzymującej usługę. § 31 omawia zabezpieczanie przed niekontrolowaną emisją ciepła i napływem chłodnego powietrza. Wilgotność ma znaczenie dla bilansu i wymiany powietrza; § 32 uwzględnia funkcję pomieszczenia, wilgotność oraz zanieczyszczenia. Nie wynika z niego jedna dopuszczalna wartość procentowa dla wszystkich gabinetów.
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+## 3. Oświetlenie i wymiana powietrza
 
-## Scenariusz sytuacyjny (studium przypadku)
+W § 25–28 rozporządzenia [1] ujęto oświetlenie dzienne, elektryczne, przejścia między pomieszczeniami i oświetlenie awaryjne. Wymagania zależą od funkcji i odpowiednich przesłanek, w tym od rodzaju wykonywanej pracy. Sam fakt posiadania lampy nie potwierdza właściwych parametrów. Nie podajemy wartości natężenia dla konkretnego zawodu bez źródła i właściwej normy. W § 29 ujęto m.in. zagadnienia skraplania pary, bezpiecznego dostępu i ochrony przed nadmiernym nasłonecznieniem.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+§ 32 dotyczy dostosowania wymiany powietrza do potrzeb użytkowych. § 35–37 określają wybrane wymagania dla stosowanych instalacji mechanicznych lub klimatyzacji. Rozróżnienie właściwości urządzenia, warunków jego użytkowania i potwierdzonych czynności konserwacyjnych jest istotne przy czytaniu dokumentacji. Nie projektujemy instalacji ani nie zmieniamy sposobu jej eksploatacji. Dla podmiotu wykonującego działalność leczniczą należy oddzielnie zweryfikować przepisy branżowe, m.in. § 40 rozporządzenia z 2019 r., tekst jednolity Dz.U. 2022 poz. 402 [3].
 
-## Najczęstsze błędy początkujących
+| Pole | Modelowy dokument | Granica wniosku |
+|---|---|---|
+| Temperatura | Wartość z jednostką i datą | Nie dowodzi komfortu każdego |
+| Wilgotność | Opis metryki i warunków | Nie rozstrzyga zgodności budynku |
+| Oświetlenie | Typ źródła, funkcja i zakres oceny | Nie zastępuje odpowiednich pomiarów |
+| Wentylacja | Rodzaj instalacji, data przeglądu | Plan nie jest wykonaniem |
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+~~~mermaid
+flowchart TD
+ A[Rodzaj i funkcja lokalu] --> B[Właściwe wymagania]
+ B --> C[Udokumentowane dane]
+ C --> D[Braki i kompetentna ocena]
+~~~
 
-## Pytania utrwalające
+Opis alternatywny: rozpoznaj funkcję, wymaganie, dokument i brak. Schemat nie jest procedurą odbioru lokalu.
 
-1. Omów mechanizmy leżące u podstaw: Wymagania dotyczące wentylacji, oświetlenia, temperatury i wilgotności. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+## 4. Pracownia A. Sześć kart decyzji
 
-## Słowniczek minimalny
+| Karta | Modelowy materiał | Oczekiwana odpowiedź |
+|---|---|---|
+| WL1 | Minimum temperatury pracy nazwano komfortem wszystkich klientów. | Oddziel wymaganie prawne i komfort. |
+| WL2 | Klasyfikację pracy ustalono po samej nazwie zawodu. | Rozpoznać czynności i właściwą rolę oceniającą. |
+| WL3 | W dokumentacji oświetlenia brak jednostki. | Nie dopisywać pomiaru ani nie potwierdzać zgodności. |
+| WL4 | Katalog wentylatora uznano za dowód skutecznej wymiany powietrza w lokalu. | Rozróżnić deklarowany parametr urządzenia i warunki użytkowania. |
+| WL5 | Przegląd zaplanowano bez dowodu realizacji. | Zachować prawdziwy status oraz właściwą datę. |
+| WL6 | Przepis dla podmiotu leczniczego przypisano każdej usłudze odnowy biologicznej. | Zweryfikować zakres działalności i podstawę prawną. |
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+## 5. Pracownia B. Weryfikacja dokumentu
 
----
+W 16 modelowych kartach 12 wskazuje jednostkę i datę, dziesięć podaje źródło wymagania, osiem oba. Oba: 50%; tylko metryka: 4; tylko źródło: 2; brak obu: 2. To kompletność dokumentacji, nie wynik kontroli BHP. Przygotuj dwie poprawione metryki z nazwą pomieszczenia, zakresem przepisu, dowodem i niewiadomą. Nie wykonywać pomiarów ani prac instalacyjnych na zajęciach.
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+[H5P: cztery pola warunków lokalu](01_02_08_cztery_pola_warunkow_lokalu.h5p) — klikalna infografika, cztery wybierane etapy, animacja GIF, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa: karty WL1–WL6. Autorski pakiet content-only; renderowanie Moodle i recenzja otwarte.
+
+## Źródła
+
+1. ELI. [Dz.U. 2003 nr 169 poz. 1650, metryka i zmiany](https://eli.gov.pl/eli/DU/2003/1650/ogl), [tekst, §§ 25–37, s. 7–8](https://eli.gov.pl/api/acts/DU/2003/1650/text.pdf#page=7), PL.
+2. Państwowa Inspekcja Pracy. [Pomieszczenia pracy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/pomieszczenia-pracy), PL.
+3. ELI. [Dz.U. 2022 poz. 402, § 40](https://eli.gov.pl/api/acts/DU/2022/402/text.html), PL. Odsyłacze urzędowe odczytane 29.12.2026; pełny audyt zmian i recenzja otwarte.
 
 <!-- subch-v2 -->
