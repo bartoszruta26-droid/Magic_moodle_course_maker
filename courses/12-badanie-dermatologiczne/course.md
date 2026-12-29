@@ -146,6 +146,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 
 ### 7.1. Technika
 
+[Teoria 7.1](modul-07/07-01/rozdzial.md) · [Praktyka](modul-07/07-01/praktyka.md) · [Multimedia i H5P](modul-07/07-01/media.md)
+
 - 7.1.1. Kontakt i ból
 - 7.1.2. Temperatura
 - 7.1.3. Wilgotność

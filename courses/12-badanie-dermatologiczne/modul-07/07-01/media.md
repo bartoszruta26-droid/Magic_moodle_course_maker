@@ -1,0 +1,5 @@
+# Media 7.1
+
+- [H5P: cztery pola opisu](palpacja.h5p), autorska abstrakcyjna infografika z hotspotami, cztery wybierane obrazy, GIF 3,2 s bez zapętlenia, trzy zadania. Wspólny ponumerowany szablon graficzny, opisy dla tematu. Alternatywa: [pracownia](praktyka.md). Bez rzeczywistych zdjęć skóry. Pakiet content-only, renderer, klawiatura i Moodle otwarte.
+- [DermNet, Examination of the skin](https://dermnetnz.org/cme/principles/examination-of-the-skin), [NICE CG179](https://www.nice.org.uk/guidance/cg179/chapter/Recommendations), EN, odczyt 29.12.2026. Odsyłacze bez reprodukcji zdjęć lub procedur.
+- Autorski Mermaid w rozdziale z opisem alternatywnym. Renderowanie nieprzetestowane.

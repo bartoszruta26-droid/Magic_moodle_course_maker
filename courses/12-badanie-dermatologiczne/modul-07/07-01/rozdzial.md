@@ -1,0 +1,42 @@
+# 7.1. Technika badania palpacyjnego — kontakt, ból, temperatura i wilgotność
+
+[Spis treści](../../course.md) · [Praktyka](praktyka.md) · [Multimedia](media.md)
+
+> Projekt do niezależnego przeglądu dermatologa, pielęgniarki oraz pedagoga medycznego. Wszystkie ćwiczenia dotyczą opisów fikcyjnych. Nie dotykamy osób, nie wywołujemy bólu, nie mierzymy temperatury, nie stosujemy preparatów i nie przeprowadzamy rzeczywistych badań. Cel 2500–3500 słów.
+
+## 7.1.1. Kontakt i ból
+
+Badanie palpacyjne w dermatologii uzupełnia opis wzrokowy o informacje, które kompetentny personel może ustalić w odpowiednich warunkach. DermNet [1] rozróżnia cechy powierzchowne i głębsze, a także opis rozmieszczenia oraz morfologii zmian. Samo nazwanie cechy nie dowodzi przyczyny. Przed rzeczywistą czynnością konieczne są właściwe kompetencje, wyjaśnienie celu, poszanowanie zgody i granic osoby oraz stosowanie zasad higieny. W ramach kursu odróżniamy relację o bólu od opisu obserwacji w raporcie klinicznym. Ból zgłaszany przed badaniem nie jest równoważny reakcji opisanej podczas czynności. Osoby nie wolno oceniać jako niewiarygodnej tylko dlatego, że dolegliwość nie jest widoczna.
+
+W wytycznej NICE CG179, pkt 1.1.5 [2], poświęconej zapobieganiu odleżynom u dorosłych o wysokim ryzyku, uwzględniono zgłaszany ból lub dyskomfort oraz odrębne cechy skóry. Ten zakres pokazuje potrzebę rozdzielania informacji; nie jest ogólnym protokołem rozpoznawania wszelkich chorób skóry.
+
+## 7.1.2. Temperatura
+
+Opis „cieplejszy obszar” wymaga punktu odniesienia i metryki. Temperatura powierzchni skóry i temperatura ciała nie stanowią jednej wielkości. Warunki otoczenia, miejsce oraz sposób uzyskania danych mają znaczenie dla porównania. Różnica w odczuciu dotykowym nie stanowi pomiaru liczbowego, a liczba bez jednostki nie pozwala na prawidłowe porównanie. Kursant analizuje tekstowe raporty już przedstawione w materiale, nie wykonuje żadnego pomiaru ani nie rozstrzyga o zakażeniu na podstawie różnicy.
+
+## 7.1.3. Wilgotność
+
+Wilgotność jest odrębną cechą opisu od temperatury, koloru i ciągłości skóry. Może zależeć od warunków zewnętrznych oraz tła opisanej sytuacji. Nie wyprowadzamy przyczyn etiologicznych z jednego pola. NICE CG179 omawia wilgotność w określonym kontekście skóry zagrożonej uszkodzeniem uciskowym. W modelowym zapisie zachowujemy źródło dokumentu, datę, okolicę oraz zakres, bez próby ustalania choroby lub proponowania leczenia.
+
+| Pole | Modelowy zapis | Czego nie rozstrzyga |
+|---|---|---|
+| Kontakt | Czynność opisana w raporcie, brak metryki zgody | Nie dowodzi wyrażenia zgody |
+| Ból | Relacja o bólu przed czynnością | Nie mierzy reakcji podczas czynności |
+| Temperatura | Opis jakościowy bez jednostki | Nie jest pomiarem temperatury ciała |
+| Wilgotność | Opis konkretnej okolicy i warunków | Nie stanowi rozpoznania przyczyny |
+
+~~~mermaid
+flowchart TD
+ A[Źródło i czas opisu] --> B[Odrębne cechy]
+ B --> C[Warunki i punkt odniesienia]
+ C --> D[Niewiadome i właściwy zakres]
+~~~
+
+Opis alternatywny: rozdzielamy źródło, cechy, warunki i ograniczenia. Diagram dotyczy dokumentacji, nie ruchów wykonywanych na skórze. Przy bezpośrednim zagrożeniu zdrowia lub życia pomoc 112/999 ma pierwszeństwo. [Pracownia](praktyka.md) utrwala bezpieczny zakres opisu.
+
+## Źródła
+
+1. DermNet. [Examination of the skin](https://dermnetnz.org/cme/principles/examination-of-the-skin), EN, opis zakresu cech i zgody; odsyłacz bez reprodukcji procedur.
+2. NICE. [Pressure ulcers: prevention and management, CG179](https://www.nice.org.uk/guidance/cg179/chapter/Recommendations), EN, pkt 1.1.5, zakres dorosłych z wysokim ryzykiem odleżyn. Odczyt 29.12.2026.
+
+Recenzja kliniczna i dydaktyczna oraz Moodle otwarte.
