@@ -174,6 +174,25 @@ Donnay i wsp. [12] wykorzystali dane badania EGEA dotyczące 176 osób, które p
 
 W 20 fikcyjnych opisach 12 wskazuje kategorię według metody A, 15 według B, dziesięć obie. Oba: 50%; tylko A: 2; tylko B: 5; żadna: 3. Różnica odsetków wynosi 15 punktów procentowych, a zgodność klasyfikacji wynosi 13/20 = 65%. To abstrakcyjne dane, nie pomiar ekspozycji. Zachowaj granicę między dostępnością opisu a wynikiem klinicznym. Nie odwiedzamy stanowisk, nie używamy substancji ani nie prowokujemy ekspozycji. H5P pozostaje powiązany.
 
+## 12. Pracownia J. Rozróżnianie przypadków a kalibracja modelu
+
+Pralong i wsp. [13] analizowali dane 169 pracowników skierowanych z podejrzeniem astmy zawodowej do ośrodka klinicznego. Dla modelu opartego na kwestionariuszu uzyskano AUC 0,69 (95% CI 0,58–0,80), a po dołączeniu wieku i czasu ekspozycji AUC 0,80 (95% CI 0,72–0,88). Różnica wynosi 0,11 w jednostkach AUC. Nie jest to wzrost czułości o 11 punktów procentowych przy konkretnym progu ani poprawa trafności rozpoznania u każdej osoby. AUC opisuje rozróżnianie kategorii w zakresie progów, nie zaś zgodność przewidywanego prawdopodobieństwa z częstością zdarzeń (kalibrację). Do oceny modelu poza badaną próbą potrzebne są odpowiednie dane walidacyjne. Przegląd [8] uwzględnia tę publikację, zatem nie sumujemy dowodów jak dwóch niezależnych prób.
+
+### Stacja J1. Porównanie dwóch modeli
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| WZ43 | AUC 0,80 zapisano jako 80% wykrytych przypadków. | AUC nie jest czułością przy jednym progu. |
+| WZ44 | Wynik w ośrodku specjalistycznym uogólniono na wszystkich pracowników. | Zachować sposób rekrutacji i kontekst. |
+| WZ45 | Poprawę AUC utożsamiono z dobrą kalibracją. | Rozdzielić właściwości modelu. |
+| WZ46 | Przedział ufności uznano za zakres indywidualnych ocen. | To niepewność oszacowania miary. |
+| WZ47 | Przegląd i badanie pierwotne zsumowano jako niezależne próby. | Sprawdzić wykaz badań włączonych. |
+| WZ48 | Model nazwano podstawą samodzielnego rozpoznania. | Nie zastępować profesjonalnej oceny. |
+
+### Stacja J2. Raport abstrakcyjny
+
+Oblicz 0,80 − 0,69 = 0,11. Wskaż miarę, dwa przedziały ufności, populację i ograniczenie. Nie wyprowadzaj istotności statystycznej różnicy jedynie z nakładania się przedziałów. W pracowni nie odtwarzamy kwestionariusza, nie obliczamy wyniku dla żadnej rzeczywistej osoby, nie prowokujemy ekspozycji ani nie wykonujemy badań. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC/NIOSH. [Diagnosing Work-related Asthma](https://www.cdc.gov/niosh/asthma/hcp/diagnosing/), EN, odczyt 28.12.2026.
@@ -194,5 +213,7 @@ W 20 fikcyjnych opisach 12 wskazuje kategorię według metody A, 15 według B, d
 11. [Understanding health beliefs and behaviour in workers with suspected occupational asthma](https://pubmed.ncbi.nlm.nih.gov/25657173/), EN, badanie jakościowe, odczyt 29.12.2026; odsyłacz bez reprodukcji wypowiedzi uczestników i procedur.
 
 12. Donnay C, Denis MA, Magis R, et al. Under-estimation of self-reported occupational exposure by questionnaire in hospital workers. Occup Environ Med. 2011;68(8):611–617. doi:10.1136/oem.2010.061671. [PMID 21515550](https://pubmed.ncbi.nlm.nih.gov/21515550/), EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego bez reprodukcji kwestionariusza.
+
+13. Pralong JA, Moullec G, Suarthana E, et al. Screening for occupational asthma by using a self-administered questionnaire in a clinical setting. J Occup Environ Med. 2013;55(5):527–531. [PMID 23618886](https://pubmed.ncbi.nlm.nih.gov/23618886/), [DOI](https://doi.org/10.1097/JOM.0b013e3182851790), EN, odczyt 29.12.2026, odsyłacz bez reprodukcji formularza.
 
 Niezależna recenzja kliniczna, medycyny pracy oraz test Moodle pozostają otwarte.
