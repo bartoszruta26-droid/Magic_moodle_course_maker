@@ -85,6 +85,21 @@ Badanie powtarzalności oszacowań długości jednostki mięśniowo-ścięgniste
 
 Fikcyjny, abstrakcyjny model ma dwa zapisane wyniki długości: 102 mm i 104 mm. Różnica wynosi 2 mm. Jeżeli nie podano warunków powtarzalności tej metody, nie można określić, czy różnica odzwierciedla zmianę modelu czy zmienność pomiarową. Nie wstawiaj do tej karty wartości błędu z obcego badania. Uczestnik sporządza metrykę wyniku: definicja zmiennej, jednostka, źródło, warunki porównania, niewiadome. Oceniający sprawdza poprawność arytmetyczną i zachowanie granic interpretacyjnych. Żadnych pomiarów fizycznych nie wykonujemy.
 
+## 3.6.6. Pracownia F. Właściwości lokalne i reprezentacja przestrzenna
+
+Götschi i wsp. [5] badali możliwość trójwymiarowego mapowania prędkości fali ścinającej (SWV) w ścięgnach. Wykorzystano fantom o znanych cechach oraz oceniono powtarzalność mapowania trzech rodzajów ścięgien u dziesięciu zdrowych ochotników. Autorzy opisali standardowy błąd pomiaru w zakresie 0,300–0,591 m/s w dwóch typach powtórzeń i stwierdzili przestrzenną zmienność prędkości wzdłuż badanych struktur. To badanie wykonalności technicznej, nie walidacja progu urazu u pacjentów. Prędkość fali ścinającej wyrażona w m/s nie jest tym samym co naprężenie w Pa ani sztywność całej struktury wyrażona w N/mm. W tkance niejednorodnej lub anizotropowej związek między mierzonym parametrem a właściwościami mechanicznymi zależy od przyjętego modelu. Nie stosujemy konwersji do wartości klinicznych i nie odtwarzamy protokołu badania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OT19 | Wynik z fantomu przypisano żywej tkance. | Oddziel walidację techniczną od biologicznej. |
+| OT20 | Zapis m/s nazwano naprężeniem. | Zachowaj definicję i jednostkę. |
+| OT21 | Trzy rodzaje ścięgien utożsamiono z trzema niezależnymi grupami osób. | Sprawdź jednostkę obserwacji i powiązania. |
+| OT22 | Jedną lokalną wartość rozciągnięto na całą strukturę. | Zachowaj odniesienie przestrzenne. |
+| OT23 | Błąd standardowy pomiaru nazwano progiem bezpiecznego wysiłku. | Są to odrębne pojęcia. |
+| OT24 | Wykonalność mapowania nazwano dowodem przewagi terapeutycznej. | Nie wyciągaj wniosków o efektach leczenia. |
+
+W abstrakcyjnym modelu pole A ma trzy wartości 2, 4, 6 umownych jednostek, a pole B trzy wartości 4, 4, 4. Obie średnie to 4, lecz rozstępy wynoszą odpowiednio 4 i 0. Nie są to dane SWE. Wskaż, czego sama średnia nie ujawnia, i przygotuj metrykę przestrzenną fikcyjnej tablicy. Bez obciążania tkanek i pomiarów. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. OpenStax. [University Physics Volume 1, 12.3 Stress, Strain, and Elastic Modulus](https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus), EN.
@@ -93,3 +108,5 @@ Fikcyjny, abstrakcyjny model ma dwa zapisane wyniki długości: 102 mm i 104 mm.
 3. Maganaris CN, Paul JP. In vivo human tendon mechanical properties. J Physiol. 1999;521 Pt 1:307–313. [PMID 10562354](https://pubmed.ncbi.nlm.nih.gov/10562354/), [PMC2269645](https://pmc.ncbi.nlm.nih.gov/articles/PMC2269645/). EN, abstrakt odczytano 29.12.2026; bez reprodukcji procedur.
 
 4. [The reliability of measuring medial gastrocnemius muscle-tendon unit lengths during gait](https://pubmed.ncbi.nlm.nih.gov/34619612/), PMID 34619612, 2021, EN. Abstrakt odczytano 29.12.2026; bez reprodukcji procedury. Przykłady liczbowe w stacji E są autorskie.
+
+5. Götschi T, Schulz N, Snedeker JG, et al. Three-Dimensional Mapping of Shear Wave Velocity in Human Tendon: A Proof of Concept Study. Sensors. 2021;21(5):1655. [PMID 33673664](https://pubmed.ncbi.nlm.nih.gov/33673664/), doi:10.3390/s21051655, EN, abstrakt odczytano 29.12.2026.
