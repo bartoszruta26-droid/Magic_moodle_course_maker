@@ -1,0 +1,71 @@
+::med10_7_10_trzg_01::A looked up the word. Wybierz drugi dopuszczalny szyk. {
+~A up looked the word.#To nie ten szyk.
+=A looked the word up.#Przesunięto dopełnienie, zachowując znaczenie.
+~A looked at the word.#Zmieniono znaczenie.
+}
+
+::med10_7_10_trzg_02::A looked up the word. Zastąp the word zaimkiem. {
+=A looked it up.#Zaimek w środku rozdzielnej konstrukcji.
+~A looked up it.#Nieprawidłowe miejsce.
+~A looked at it.#Zmieniono znaczenie.
+}
+
+::med10_7_10_trzg_03::B wrote down the labels. Wybierz wersję zaimkową. {
+~B wrote down them.#Zaimek ma złe miejsce.
+~B wrote it down.#Niedopasowana liczba.
+=B wrote them down.#Liczba mnoga i poprawne miejsce.
+}
+
+::med10_7_10_trzg_04::A looked at the word. Zastąp dopełnienie. {
+~A looked it at.#Nie rozdzielamy konstrukcji.
+~A looked it up.#To inna konstrukcja.
+=A looked at it.#Przyimek przed zaimkiem.
+}
+
+::med10_7_10_trzg_05::B referred to the symbols. Wybierz wersję z zaimkiem. {
+~B referred them to.#Zmieniono typ konstrukcji.
+=B referred to them.#Them po przyimku.
+~B referred to it.#Potrzeba liczby mnogiej.
+}
+
+::med10_7_10_trzg_06::C depended on the mark. Który wariant zachowuje wzorzec? {
+=C depended on it.#Przyimek poprzedza zaimek.
+~C depended it on.#Nie rozdzielamy tej konstrukcji.
+~C depended on them.#Niedopasowana liczba.
+}
+
+::med10_7_10_trzg_07::B wrote down it. Jak skorygować? {
+~B wrote up it.#Zmieniono partykułę.
+~B wrote them down.#Zmieniono liczbę.
+=B wrote it down.#Zaimek przed partykułą.
+}
+
+::med10_7_10_trzg_08::C crossed out the mark i C crossed the mark out. Co się zmienia? {
+~Dopełnienie.#Mark pozostaje.
+=Szyk, nie dopełnienie.#To drugi dopuszczalny szyk.
+~Czas opisu.#Crossed pozostaje w przeszłości.
+}
+
+::med10_7_10_trzg_09::A looked up the word i A looked at the word. Czy równoważne? {
+=Nie, odmienne znaczenia w legendzie.#Drugi człon zmienia znaczenie.
+~Tak, oba mają looked.#Sam czasownik nie wystarcza.
+~Tak, rzeczownik jest identyczny.#Dopełnienie nie rozstrzyga czynności.
+}
+
+::med10_7_10_trzg_10::Czy każdy czasownik wielowyrazowy dopuszcza dwa szyki? {
+~Tak, bez wyjątków.#Nie można uogólnić.
+=Nie, reguła dotyczy podanej klasy.#Wyróżniamy różne typy.
+~Tak, jeśli użyto zaimka.#Zaimek ma własny wzorzec.
+}
+
+::med10_7_10_trzg_11::Czy poprawna forma z zaimkiem ustala jego referent? {
+=Nie, potrzebna jest legenda.#Szyk i tożsamość są odrębne.
+~Tak, it wystarcza.#Liczba nie ustala tożsamości.
+~Tak, them wskazuje konkretne rzeczy.#Them sygnalizuje liczbę, nie konkretną tożsamość.
+}
+
+::med10_7_10_trzg_12::Co oznacza G? {
+~Każdy czasownik działa identycznie.#Typy są różne.
+~Wymóg rzeczywistej czynności.#To tylko papierowe zdania.
+=Granica reguły i wniosku.#Nie rozszerzamy modelu bez podstawy.
+}
