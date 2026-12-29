@@ -61,11 +61,32 @@ Karta: opis zdarzenia, zainteresowana osoba, uprawnienie i źródło, obowiązek
 
 Pytania z kluczem: czy prawo do godności zależy od spełnienia obowiązków organizacyjnych? Nie. Czy regulamin wewnętrzny znosi konstytucyjne wolności? Nie. Czy wszystkie obowiązki mają charakter prawny? Nie; należy wskazać rodzaj normy. W jaki sposób naprawić nieporozumienie? Ustalić fakty, wysłuchać zainteresowanych i uzgodnić wykonalne, proporcjonalne działanie.
 
+## 6. Pracownia D. Solidarność jako odpowiedzialność, a nie narzędzie nacisku
+
+Katechizm w punktach 1939–1942 [5] przedstawia solidarność jako konsekwencję braterstwa. Obejmuje ona troskę o sprawiedliwe warunki społeczne, wynagrodzenie, dostęp do dóbr oraz pokojowe rozwiązywanie sporów. Nie ogranicza się do przekazywania środków materialnych. W pracy wspólnotowej warto rozróżnić potrzebę osoby od zadania, które może podjąć konkretna grupa. Ochrona godności jest niezależna od przydatności człowieka dla organizatora. Pomoc nie może być stosowana jako środek wymuszania lojalności, a odpowiedzialność za zadania organizacyjne nie zastępuje wymogów prawa.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| SO1 | Pomoc uzależniono od publicznego poparcia lidera. | Rozdziel potrzeby osoby od deklaracji poglądów. |
+| SO2 | Przydzielono zadanie bez uzgodnienia możliwości wykonania. | Ustal dobrowolny zakres, termin i zastępstwo. |
+| SO3 | Brak środków nazwano brakiem solidarności konkretnej osoby. | Zbadaj dostępność i potrzeby bez przypisywania winy. |
+| SO4 | Konflikt organizacyjny rozstrzygnięto publicznym upokorzeniem. | Zastosuj proporcjonalną, poufną procedurę. |
+| SO5 | Nieprzekazane środki wpisano jako udzieloną pomoc. | Rozdziel obietnicę, przygotowanie i rzeczywiste przekazanie. |
+| SO6 | Nieznany cel wydatku nazwano potwierdzonym. | Zachowaj niewiadomą i uzgodnij sposób rozliczenia. |
+
+### Stacja E. Sprawdzalny plan współpracy
+
+W fikcyjnym planie 24 uzgodnionych działań 18 ma wskazane zadanie, 16 osobę odpowiedzialną, a 12 oba pola. Kompletność obu: 50%; tylko zadanie: sześć; tylko odpowiedzialność: cztery; brak obu: dwa. Wynik nie ocenia wartości żadnej osoby. Przygotuj dwie karty z terminem, uzgodnioną rolą i planem zastępstwa. Wskazuj, czego nie uzgodniono, bez wymuszania ujawnienia prywatnych przekonań. Rozwiązanie oceniający uzasadnia przez odwołanie do zasady solidarności, granic kompetencji i dobrowolności.
+
+[H5P: cztery pola solidarności](h5p/06_10_cztery_pola_solidarnosci.h5p). Cztery klikane pola, etapy, animacja GIF, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: SO1–SO6 i stacja E. Import, dostępność oraz działanie na Moodle wymagają testu.
+
 ## Bibliografia
 
 1. Katechizm Kościoła Katolickiego. Dobro wspólne, 1905–1912. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
 2. Katechizm Kościoła Katolickiego. Odpowiedzialność i uczestnictwo, 1913–1917. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/iii_responsibility_and_participation.html).
 3. Kodeks Prawa Kanonicznego, kan. 208–223. [Tekst oficjalny](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html).
 4. Konstytucja Rzeczypospolitej Polskiej z 2 kwietnia 1997 r., rozdział II. [Sejm RP](https://www.sejm.gov.pl/prawo/konst/polski/2.htm).
+
+5. KKK 1939–1942. [Human solidarity](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html), EN, odczyt 29.12.2026. Karty autorskie.
 
 Dostęp: 24.12.2026. Wymagane niezależna recenzja, dalsza rozbudowa do standardu pełnej lekcji i próba importu Moodle.
