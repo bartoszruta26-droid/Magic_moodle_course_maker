@@ -79,6 +79,23 @@ flowchart TD
 
 Karta pracy: identyfikator fikcyjny, chronologia, pytanie kliniczne, tabele wyników, jakość, rozbieżność, brakujące dane, właściwy odbiorca przekazu i termin. Ocena 0–2 pkt za kompletność, odróżnienie wzorca od rozpoznania, rozumienie niepewności, komunikację i bezpieczeństwo. Minimum 8/10 bez opóźniania pomocy przy ciężkich objawach lub podejmowania samodzielnej terapii.
 
+## 8A. Pracownia D. Odpowiedź ankietowa a potwierdzony obieg wyniku
+
+Raport AHRQ SOPS z 2024 r. [5] przedstawia średnie odsetki pozytywnych odpowiedzi dotyczących bezpieczeństwa diagnostycznego w uczestniczących placówkach ambulatoryjnych. Wykres 2 rozdziela śledzenie wyników (83%), podejmowanie działań po ich nieotrzymaniu (86%), komunikowanie wyników pacjentom (88%) i próby potwierdzania realizacji pilnego skierowania (82%). To odpowiedzi ankietowe dotyczące postrzeganych praktyk, a nie odsetki rzeczywiście odebranych raportów lub wykonanych konsultacji. Liczby nie pozwalają wyliczyć, jaki odsetek konkretnych wyników doprowadził do odpowiedniego postępowania. W pracowni oddzielamy analizę organizacji od interpretacji wyników czynnościowych.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| IW1 | 83% przedstawiono jako odsetek wyników faktycznie odebranych. | Zachować charakter odpowiedzi ankietowych. |
+| IW2 | 82% nazwano odsetkiem odbytych wizyt. | W raportowanej praktyce chodzi o próbę potwierdzenia. |
+| IW3 | Raport przesłano bez potwierdzenia. | Oznaczyć status i odpowiedzialnego odbiorcę. |
+| IW4 | Wynik uznano za rozpoznanie bez sprawdzenia kontekstu. | Oddziel opis i wniosek kliniczny. |
+| IW5 | Dane o różnych metodach uśredniono bez jednostek. | Ustalić pytanie, warunki i porównywalność. |
+| IW6 | Aktualne ciężkie pogorszenie odkładano do czasu wyniku kontrolnego. | W realnym zagrożeniu natychmiast pomoc 112/999. |
+
+Fikcyjny model: 20 raportów, 17 wysłanych, 15 potwierdzonych, 12 z odnotowanym wynikiem dalszego przekazu. Przy zagnieżdżonych etapach 15/17 ≈ 88,2% i 12/15 = 80%; to dwa etapy modelowego obiegu. Wskaźniki nie są danymi AHRQ ani miarą skuteczności leczenia. Zapisz role, status, niewiadomą i datę. Nie kontaktujemy się z rzeczywistymi podmiotami.
+
+[H5P: cztery pola integracji wyników](h5p/05_10_cztery_pola_integracji.h5p) — klikalna mapa, animacja i trzy pytania decyzyjne. Alternatywa: karty IW1–IW6. Pakiet content-only do pilotażu Moodle.
+
 ## 9. Źródła
 
 1. Stanojevic S i wsp. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60:2101499. https://publications.ersnet.org/content/erj/60/1/2101499
@@ -86,4 +103,6 @@ Karta pracy: identyfikator fikcyjny, chronologia, pytanie kliniczne, tabele wyni
 3. GINA. Global Strategy for Asthma Management and Prevention 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
 4. AHRQ. Diagnostic Safety: Current State and related findings. https://www.ahrq.gov/diagnostic-safety/resources/issue-briefs/dxsafety-current-state3.html
 
-Dostęp: 24.12.2026. Do recenzji klinicznej i walidacji importu Moodle.
+5. AHRQ. 2024 Results for the SOPS Diagnostic Safety Supplemental Item Set for Medical Offices. [Wykres 2, s. 10](https://www.ahrq.gov/sites/default/files/wysiwyg/sops/surveys/medical-office/medical-office-diagnostic-safety-database-report-2024.pdf#page=14). EN, odczyt 29.12.2026; odsyłacz do raportu, bez reprodukcji ankiety.
+
+Dostęp: 24 i 29.12.2026. Do recenzji klinicznej i walidacji importu Moodle.
