@@ -1,0 +1,218 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>6.2 • 1</text>
+    </name>
+    <questiontext>
+      <text>Trzy kopułki 3 mm w polu 22 mm. Co mierzysz?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Zachowane mostki skóry oddzielają pęcherzyki.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Elementy i całe pole osobno</text>
+      <feedback>
+        <text>Trafnie. Zachowane mostki skóry oddzielają pęcherzyki.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0">
+      <text>Jedynie średnicę pola</text>
+      <feedback>
+        <text>Sprawdź ponownie. Zachowane mostki skóry oddzielają pęcherzyki.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.2 • 2</text>
+    </name>
+    <questiontext>
+      <text>Czy napięta pokrywa potwierdza pemfigoid?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Napięcie zależy również od okolicy i wieku wykwitu.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Nie, to wskazówka</text>
+      <feedback>
+        <text>Trafnie. Napięcie zależy również od okolicy i wieku wykwitu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0">
+      <text>Tak, określa rozpoznanie</text>
+      <feedback>
+        <text>Sprawdź ponownie. Napięcie zależy również od okolicy i wieku wykwitu.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.2 • 3</text>
+    </name>
+    <questiontext>
+      <text>Co wynika z widocznej treści ropnej?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Krosty bywają jałowe.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Można opisać krostę</text>
+      <feedback>
+        <text>Trafnie. Krosty bywają jałowe.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0">
+      <text>Udowodniono zakażenie</text>
+      <feedback>
+        <text>Sprawdź ponownie. Krosty bywają jałowe.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.2 • 4</text>
+    </name>
+    <questiontext>
+      <text>Jak opisać krostę na podeszwie?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Podeszwa nie ma mieszków włosowych.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Pozamieszkowa</text>
+      <feedback>
+        <text>Trafnie. Podeszwa nie ma mieszków włosowych.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0">
+      <text>Mieszkowa</text>
+      <feedback>
+        <text>Sprawdź ponownie. Podeszwa nie ma mieszków włosowych.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.2 • 5</text>
+    </name>
+    <questiontext>
+      <text>Wysiew trwa tydzień. Co pomoże rozpoznać bąble?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Pojedynczy bąbel zwykle znika przed upływem doby.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Czas zaniku jednego ogniska</text>
+      <feedback>
+        <text>Trafnie. Pojedynczy bąbel zwykle znika przed upływem doby.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0">
+      <text>Wyłącznie dzień pierwszego wysiewu</text>
+      <feedback>
+        <text>Sprawdź ponownie. Pojedynczy bąbel zwykle znika przed upływem doby.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.2 • 6</text>
+    </name>
+    <questiontext>
+      <text>Ognisko piecze przez 48 godzin i pozostawia siny ślad. Co dalej?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Utrwalenie i ślad wymagają różnicowania.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Ocena lekarska pod kątem zapalenia naczyń</text>
+      <feedback>
+        <text>Trafnie. Utrwalenie i ślad wymagają różnicowania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0">
+      <text>Uznanie za typowy bąbel bez dalszej oceny</text>
+      <feedback>
+        <text>Sprawdź ponownie. Utrwalenie i ślad wymagają różnicowania.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.2 • 7</text>
+    </name>
+    <questiontext>
+      <text>Bąble i nagła duszność po użądleniu. Pierwsza decyzja?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Zagrożenie oddechu ma pierwszeństwo. Adrenalina domięśniowa jest lekiem pierwszego wyboru.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Wezwanie pomocy i postępowanie w anafilaksji</text>
+      <feedback>
+        <text>Trafnie. Zagrożenie oddechu ma pierwszeństwo. Adrenalina domięśniowa jest lekiem pierwszego wyboru.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0">
+      <text>Pomiar wszystkich bąbli</text>
+      <feedback>
+        <text>Sprawdź ponownie. Zagrożenie oddechu ma pierwszeństwo. Adrenalina domięśniowa jest lekiem pierwszego wyboru.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.2 • 8</text>
+    </name>
+    <questiontext>
+      <text>Gorączka i uogólnione krosty po nowym leku. Co robisz?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Możliwa ciężka reakcja polekowa lub zakażenie.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Organizuję pilną ocenę szpitalną</text>
+      <feedback>
+        <text>Trafnie. Możliwa ciężka reakcja polekowa lub zakażenie.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0">
+      <text>Czekam na rutynową kontrolę</text>
+      <feedback>
+        <text>Sprawdź ponownie. Możliwa ciężka reakcja polekowa lub zakażenie.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
