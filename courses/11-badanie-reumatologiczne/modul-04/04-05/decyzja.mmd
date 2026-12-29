@@ -1,0 +1,11 @@
+flowchart TD
+ A["Nagły ból i obrzęk kolana"] --> B{"Ciężki stan lub zaburzenia świadomości?"}
+ B -->|Tak| C["Wezwij 112 lub 999 i nadzoruj oddech"]
+ B -->|Nie| D{"Uraz z deformacją lub utratą funkcji?"}
+ D -->|Tak| E["Przerwij próby i zapewnij pilną pomoc urazową"]
+ D -->|Nie| F{"Podejrzenie zakażenia stawu?"}
+ F -->|Tak| G["Pilna ocena szpitalna także bez gorączki"]
+ F -->|Niepewne| H["Odrocz próby i skonsultuj pilnie z lekarzem"]
+ G --> I["Przekaż dynamikę, leki i zabiegi"]
+ H --> I
+ E --> I
