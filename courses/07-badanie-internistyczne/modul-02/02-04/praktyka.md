@@ -116,3 +116,21 @@ W badaniu mieszanym przeprowadzonym w placówkach podstawowej opieki w zachodnim
 | DS42 | Wynik z USA opisano jako regułę prawną dla Polski. | Odróżnij analizę doświadczeń od obowiązujących przepisów. |
 
 W fikcyjnym modelu 20 komunikatów 15 wyjaśnia cel, 12 opisuje dobrowolność odpowiedzi, dziewięć oba. Oba: 45%; tylko cel: 6; tylko dobrowolność: 3; brak obu: 2. Sporządź metrykę dwóch kart i popraw ich komunikat, nie zbierając rzeczywistych danych i nie inicjując przesiewu. H5P pozostaje powiązany.
+
+
+## Stacja N. Sygnał ryzyka a chęć otrzymania pomocy
+
+Gruß i wsp. [PMID 34535517](https://pubmed.ncbi.nlm.nih.gov/34535517/) analizowali informacje z przesiewu społecznego w jednym zintegrowanym systemie opieki w USA. Wśród 32 865 dorosłych uczestników z lat 2017–2019 u 7807 odnotowano co najmniej jeden zgłoszony czynnik ryzyka społecznego. Chęć pomocy przy danej trudności była odrębnym polem. Największą zgodność między zgłoszoną trudnością i chęcią pomocy (81,7%) opisano w kategorii trudności finansowych związanych z opieką medyczną. Ten odsetek nie dotyczy wszystkich badanych ani wszystkich rodzajów problemów. Nie oznacza otrzymania pomocy. Badanie obserwacyjne nie rozstrzyga też, dlaczego konkretna osoba przyjmuje albo odrzuca propozycję. W praktyce modelowej zachowujemy autonomię rozmówcy, nie wnioskujemy o potrzebie pomocy na podstawie grupy demograficznej i nie traktujemy jej zgłoszenia jako zgody na przekazanie danych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DS43 | 7807 zgłoszeń opisano jako 7807 zrealizowanych świadczeń. | Rozdziel sygnał ryzyka i faktyczne wykonanie. |
+| DS44 | 81,7% przypisano wszystkim uczestnikom. | Zachowaj kategorię i odpowiedni mianownik. |
+| DS45 | Brak chęci pomocy nazwano brakiem potrzeby. | Zachowaj odrębne informacje i nie oceniaj motywu. |
+| DS46 | Udzielono informacji o możliwości wsparcia, a raport nazwano zakończonym przekazaniem. | Rozróżnij ofertę, zgodę i faktyczne otrzymanie. |
+| DS47 | Zgłoszenie problemu potraktowano jako upoważnienie do udostępnienia danych. | Oddziel cel rozmowy od właściwej podstawy i odbiorcy. |
+| DS48 | Wyniki jednego systemu z USA uznano za wartości dla polskiej placówki. | Wskaż zakres i brak bezpośredniego uogólnienia. |
+
+7807/32 865 ≈ 23,75% uczestników zgłosiło co najmniej jeden czynnik. W modelu 20 kart 12 opisuje trudność, osiem chęć pomocy, sześć oba; tylko trudność: 6, tylko chęć: 2, brak obu: 6. To odrębne dane syntetyczne. Uczestnik przygotowuje neutralną metrykę źródła, preferencji i statusu działania. Bez inicjowania rzeczywistej pomocy czy zbierania danych. H5P pozostaje powiązany.
+
+Źródło: Gruß I, Varga A, Brooks N, Gold R, Banegas MP. Patient Interest in Receiving Assistance with Self-Reported Social Risks. J Am Board Fam Med. 2021;34(5):914–924. EN, abstrakt odczytano 29.12.2026.
