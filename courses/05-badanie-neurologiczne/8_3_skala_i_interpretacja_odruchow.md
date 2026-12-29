@@ -1159,7 +1159,24 @@ Co powinno znaleźć się w dokumentacji klonusu?
 
 ---
 
-## 24. Bibliografia i źródła edukacyjne
+## 24. Pracownia dokumentacyjna: wpływ wieku na zakres interpretacji
+
+Taams i wsp. [18] opisali przekrojowe dane populacyjne z Rotterdamu: 4179 uczestników, w tym 3780 osób niespełniających kryteriów przewlekłej polineuropatii. W tej drugiej grupie brak odruchu skokowego stwierdzono u 9% osób w wieku 40–49 lat i 33% osób w wieku co najmniej 80 lat. Cechy odruchu kolanowego wykazywały względną stabilność w porównaniu grup wiekowych. Te dane nie oznaczają, że u starszego człowieka każdy brak odpowiedzi jest fizjologiczny. Nie są też oszacowaniem czułości rozpoznawania polineuropatii. Badanie przekrojowe nie opisuje indywidualnej trajektorii starzenia się ani nie zastępuje pełnej oceny klinicznej.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| SO1 | Liczbę 3780 przedstawiono jako liczbę osób z polineuropatią. | Rozpoznać kryterium podgrupy. |
+| SO2 | Wynik 33% potraktowano jako odsetek wszystkich osób starszych z chorobą. | Wskazać cechę, populację i mianownik. |
+| SO3 | Dwa wyniki odruchów uznano za równoważne. | Zachować odrębny rodzaj odruchu. |
+| SO4 | Przekrojowe różnice nazwano zmianą każdej osoby w czasie. | Rozróżnić grupy wiekowe i obserwację podłużną. |
+| SO5 | Brak danych o wcześniejszym wyniku zastąpiono przyczyną związaną z wiekiem. | Zachować niewiadomą; nie rozstrzygać przyczyny. |
+| SO6 | Odsetek braku odpowiedzi uznano za czułość diagnozy. | Odróżnić rozpowszechnienie cechy i trafność badania. |
+
+Różnica podanych odsetków wynosi 24 punkty procentowe (33−9). Nie jest to ryzyko progresji konkretnej osoby. Na fikcyjnej karcie zaznacz populację odniesienia, cechę, wiek i ograniczenie interpretacji. Nie wykonujemy badań, nie klasyfikujemy uczestników ani nie rozpoznajemy chorób.
+
+[H5P: cztery pola interpretacji skali](h5p/08_03_cztery_pola_interpretacji_skali_odruchow.h5p) — cztery hotspoty, wybierane etapy, GIF 3,2 s, trzy decyzje z indywidualną informacją zwrotną. Alternatywa tekstowa: populacja, cecha, mianownik, granica. Pakiet content-only, Moodle i dostępność do pilotażu.
+
+## 25. Bibliografia i źródła edukacyjne
 
 1. Walker HK. Deep Tendon Reflexes. In: Walker HK, Hall WD, Hurst JW, editors. *Clinical Methods: The History, Physical, and Laboratory Examinations*. 3rd ed. Boston: Butterworths; 1990. Chapter 72. NCBI Bookshelf.  
    https://www.ncbi.nlm.nih.gov/books/NBK396/
@@ -1207,6 +1224,8 @@ Co powinno znaleźć się w dokumentacji klonusu?
 
 17. National Library of Medicine. PubMed – baza publikacji dotyczących badania odruchów i neurologii klinicznej.  
     https://pubmed.ncbi.nlm.nih.gov/
+
+18. Taams NE, Drenthen J, Hanewinckel R, Ikram MA, van Doorn PA. Age-Related Changes in Neurologic Examination and Sensory Nerve Amplitude in the General Population: Aging of the Peripheral Nervous System. Neurology. 2023;101(13):e1351–e1358. doi:10.1212/WNL.0000000000207665. https://pubmed.ncbi.nlm.nih.gov/37541844/ — EN, abstrakt badania pierwotnego, odczyt 29.12.2026; odsyłacz bez reprodukcji procedur.
 
 ### Materiały wideo
 
