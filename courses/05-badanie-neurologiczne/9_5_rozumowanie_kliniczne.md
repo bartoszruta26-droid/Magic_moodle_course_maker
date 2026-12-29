@@ -1373,6 +1373,9 @@ D. Oczekiwanie na ustąpienie objawów.
 19. Prabhakaran S, Gonzalez NR, Zachrison KS, et al. **2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association.** Stroke. 2026. DOI: [10.1161/STR.0000000000000513](https://doi.org/10.1161/STR.0000000000000513). Wytyczna opublikowana 26 stycznia 2026 r.; przed zastosowaniem należy sprawdzić oficjalną stronę pod kątem aktualizacji i korekt: [AHA Journals](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513).
 20. Fagan TJ. **Nomogram for Bayes theorem.** New England Journal of Medicine. 1975;293:257. DOI: [10.1056/NEJM197507312930513](https://doi.org/10.1056/NEJM197507312930513).
 
+
+21. Meyer AN, Payne VL, Meeks DW, Rao R, Singh H. Physicians' diagnostic accuracy, confidence, and resource requests: a vignette study. JAMA Intern Med. 2013;173:1952–1958. [PMID 23979070](https://pubmed.ncbi.nlm.nih.gov/23979070/), EN, abstrakt odczytano 29.12.2026. Odsyłacz, nie reprodukcja scenariuszy.
+
 ### Uwagi do interpretacji bibliografii
 
 - Publikacje dotyczące ilorazów wiarygodności i progów decyzyjnych dostarczają ram matematycznych, ale nie ustanawiają uniwersalnych progów dla wszystkich chorób neurologicznych.
@@ -1390,3 +1393,18 @@ Rozumowanie kliniczne w neurologii jest procesem, a nie pojedynczym aktem nazwan
 Prawdopodobieństwo, ryzyko przeoczenia i pilność należy oceniać oddzielnie. Test nie jest rozpoznaniem, a wynik dodatni lub ujemny zmienia prawdopodobieństwo w stopniu zależnym od właściwości metody i kontekstu. W przypadkach złożonych trzeba dopuszczać współistnienie chorób, niezgodność danych i ograniczenia badania. W razie nowych informacji należy korygować wcześniejsze hipotezy, zamiast bronić ich za wszelką cenę.
 
 Bezpieczne rozumowanie obejmuje również zamknięcie pętli diagnostycznej: odebranie i interpretację wyniku, przekazanie informacji pacjentowi, określenie dalszego działania i zaplanowanie ponownej oceny. W sytuacji nagłej pełna analiza ustępuje pilnemu działaniu. Wiedza, uczciwość wobec niepewności, szacunek dla pacjenta i gotowość do korekty własnych wniosków są podstawą rzetelnej praktyki klinicznej.
+
+## 22. Pracownia: pewność wypowiedzi a trafność wniosku
+
+W badaniu scenariuszowym Meyer i wsp. [21] 118 amerykańskich internistów rozważało cztery przypadki o różnej trudności, otrzymując informacje etapami. Trafność odpowiedzi dla łatwiejszych przypadków wynosiła 55,3%, a dla trudniejszych 5,8%. Średnia deklarowana pewność wynosiła odpowiednio 7,2 i 6,4 w skali 0–10. Większa pewność wiązała się z rzadszym zgłaszaniem potrzeby dodatkowych badań. Samo badanie nie dowodzi przyczynowości tej zależności. Wynik stanowi ilustrację niepełnej kalibracji pewności w określonym eksperymencie, a nie oszacowanie częstości błędów w neurologii czy właściwego postępowania dla konkretnego chorego. W ćwiczeniu nie wykonujemy czynności medycznych ani nie ustalamy rozpoznań.
+
+| Karta | Modelowy zapis w dyskusji | Odpowiedź wzorcowa |
+|---|---|---|
+| RK1 | Uczestnik podaje pewność 8/10 i nazywa ją prawdopodobieństwem 80%. | Skala deklaracji nie jest automatycznie skalibrowanym prawdopodobieństwem. |
+| RK2 | Różnicę 49,5 punktu procentowego w trafności nazwano zmianą pewności. | Rozróżnij osobne miary i skale. |
+| RK3 | Cztery przypadki uznano za obraz całej praktyki neurologicznej. | Ogranicz wniosek do symulacji i populacji badanej. |
+| RK4 | Pewność znacznie większa niż wcześniej wystarczyła do uznania hipotezy za fakt. | Nazwij podstawę aktualizacji i pozostające niewiadome. |
+| RK5 | Związek pewności z mniejszą liczbą próśb o badania nazwano przyczyną. | Nie utożsamiaj obserwowanej zależności z przyczynowością. |
+| RK6 | Uczestnik obawia się zmiany zdania, aby nie stracić wiarygodności. | Oceniaj uzasadnienie i aktualizację, nie spójność z pierwszym wrażeniem. |
+
+**Ćwiczenie na papierze:** 55,3 − 5,8 = 49,5 p.p., natomiast 7,2 − 6,4 = 0,8 punktu skali. Z tych dwóch różnic nie wyznaczamy progu klinicznego. W fikcyjnym protokole zapisz poziom deklarowanej pewności, dostępne dane, brakujący element i przyczynę zmiany opisu. W parach recenzujcie wyłącznie czytelność uzasadnienia, bez zmieniania faktycznej opieki. Zachowany [H5P: pętla informacji](h5p/09_05_petla_informacji.h5p) wspiera powtórzenie; niezależna recenzja neurologiczna i pilotaż Moodle pozostają otwarte.
