@@ -64,3 +64,22 @@ Heidel i wsp. [4] przeanalizowali retrospektywnie dokumentację wizyt dorosłych
 W zbiorze 30 modelowych spraw 22 oznaczono jako zgłoszone, 18 jako omówione, 16 ma oba potwierdzenia. Oba: 53,3%; tylko zgłoszenie: sześć; tylko omówienie: dwa; brak obu: sześć. Dwie karty tylko z omówieniem nie dowodzą, że spraw nie zgłoszono; brakuje zapisu drugiego pola. Przygotuj zapytanie o pochodzenie i aktualność danych na fikcyjnym formularzu. Nie wprowadzaj rzeczywistych informacji osobowych. H5P pozostaje powiązany.
 
 [4] Heidel MMM, Clay AT, Dash M, Cutts D. The true complexities of "standard" family practice visits unmasked: an observational cross-sectional study in Regina. Fam Pract. 2024;41(5):740–744. [PMID 38641556](https://pubmed.ncbi.nlm.nih.gov/38641556/), doi:10.1093/fampra/cmae022, EN, abstrakt odczytano 29.12.2026.
+
+## Stacja I. Zgłoszenie niepełne i nieujawniona obawa
+
+Barry i wsp. [5] przeprowadzili badanie jakościowe z udziałem 35 pacjentów i 20 lekarzy w 20 praktykach podstawowej opieki w Anglii. W badanym zbiorze tylko cztery osoby przedstawiły podczas konsultacji wszystkie uprzednio określone sprawy. Autorzy opisali między innymi nieujawnione obawy dotyczące możliwej diagnozy, przyszłości oraz kontekstu społecznego. Jest to analiza jakościowa wybranych kontaktów i nie wskazuje częstości wszystkich nieujawnionych potrzeb w populacji. Nie można też na jej podstawie stwierdzić, jakie konkretne informacje przemilczała osoba poza próbą. Zaproszenie do przedstawienia potrzeb nie jest obowiązkiem ujawnienia prywatnej historii. W ćwiczeniu nie wykonujemy wywiadów, a jedynie redagujemy fikcyjne notatki zachowujące niepewność i granice poufności.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ19 | Cztery osoby z pełną agendą nazwano jedynymi osobami mającymi potrzeby. | To cztery osoby, które zgłosiły wszystkie wcześniej określone sprawy. |
+| PZ20 | Nieujawnioną obawę wpisano jako domniemaną diagnozę. | Nie przypisuj treści niewyrażonej przez osobę. |
+| PZ21 | Brak odpowiedzi wykorzystano do wymuszenia zwierzeń. | Zachowaj dobrowolność i status niewiadomej. |
+| PZ22 | Z badania jakościowego wyprowadzono pewną przyczynę każdego problemu. | Rozpoznaj ograniczenie projektu. |
+| PZ23 | Wspólny cel rozmowy nazwano zgodą na publikację prywatnej informacji. | Rozdziel zakres rozmowy i uprawnienie do ujawnienia. |
+| PZ24 | Sprawdzanie kompletności ma opóźniać pilną pomoc. | W realnym zagrożeniu natychmiast wezwać pomoc 112/999. |
+
+## Stacja J. Metryka przed i po kontakcie
+
+4/35 ≈ 11,4% badanej próby przedstawiło wszystkie wcześniej określone sprawy; to nie estymacja częstości populacyjnej. W fikcyjnym modelu 20 kart ma 13 zapisów zgłoszonej agendy, 12 odnotowanych pytań uzupełniających, osiem oba. Oba: 40%; tylko agenda: pięć; tylko pytania: cztery; żadne: trzy. Rachunek nie wskazuje, które nieujawnione informacje istnieją. Przygotuj zdanie określające źródło, status i granicę wniosku. H5P pozostaje powiązany.
+
+[5] Barry CA, Bradley CP, Britten N, et al. Patients' unvoiced agendas in general practice consultations: qualitative study. BMJ. 2000;320(7244):1246–1250. [PMID 10797036](https://pubmed.ncbi.nlm.nih.gov/10797036/), doi:10.1136/bmj.320.7244.1246. EN, abstrakt odczytano 29.12.2026.
