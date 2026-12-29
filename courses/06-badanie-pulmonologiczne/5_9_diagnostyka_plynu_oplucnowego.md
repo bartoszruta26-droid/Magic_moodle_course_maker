@@ -161,6 +161,25 @@ Maleki i wsp. (2024) [8] przeanalizowali 223 przypadki z powiązanymi materiała
 
 **Rachunek kontrolny:** w 40 czysto fikcyjnych raportach 30 należy do kategorii ujemnej, a wśród nich stan odniesienia potwierdzono jako nienowotworowy u 24 osób i nowotworowy u sześciu. Odsetek kategorii ujemnej to 75%; w tej kategorii 24/30 = 80% stanów nienowotworowych. Nie są to dane publikacji Malekiego. W modelu odróżnij kategorię raportu, jego datę, rodzaj odniesienia i niepewność. Dotychczasowy H5P pozostaje powiązany; żadnych zabiegów na osobach.
 
+## 9.4. Pracownia H. Przewaga typu komórek a ostateczna etiologia
+
+Bansal i wsp. [9] przeanalizowali prospektywną kohortę pacjentów z jednostronnym płynem opłucnowym o niewyjaśnionej przyczynie w brytyjskim ośrodku referencyjnym. Z 1023 osób 26 wyłączono z powodu niekompletnych danych lub niejasnych rozpoznań, pozostawiając 997. U 532 odnotowano etiologię nowotworową. Raporty analizowano również według dominującego typu komórek; u 423 osób opisano obraz mieszany bez przewagi jednego typu, a u 95 przewagę neutrofilów. W tej ostatniej grupie 13 osób miało końcowe rozpoznanie nowotworowej przyczyny wysięku. Wniosek autorów wskazuje na ograniczoną samodzielną trafność rozróżniania komórek. Wynik opisu komórkowego nie jest rozpoznaniem etiologii. Ponieważ badanie dotyczy ośrodka w Bristolu, okresu 2008–2016 i zbliżonej populacji do publikacji Arnolda [7], możliwe jest nakładanie się uczestników; nie sumujemy prób jako niezależnych replikacji bez potwierdzenia ich rozłączności.
+
+### Stacja H1. Sześć kart o odrębności kategorii
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PO25 | Wszystkie 1023 osoby nazwano grupą z kompletnymi wynikami. | Rozróżnij rekrutację i analizę 997 rekordów. |
+| PO26 | Obraz mieszany przypisano konkretnej przyczynie choroby. | Zachowaj kategorię cytologiczną, nie ustalaj etiologii. |
+| PO27 | 13 nowotworowych przyczyn w grupie neutrofilowej pominięto, bo przeważały zakażenia. | Zachowaj rzeczywistą strukturę grupy. |
+| PO28 | 95 osób nazwano 95% spośród analizowanych. | Oddziel licznik i właściwy mianownik. |
+| PO29 | Próby [7] i [9] dodano jako w pełni rozłączne. | Sprawdź okres, ośrodek i możliwe powiązanie danych. |
+| PO30 | Raport bez ostatecznego rozpoznania oznaczono jako wynik prawidłowy. | Zachowaj status nieustalony. |
+
+### Stacja H2. Przepływ i dwa mianowniki
+
+997/1023 ≈ 97,5% to udział włączonych do analizy względem rekrutacji. 95/997 ≈ 9,5% to udział grupy z przewagą neutrofilów. 13/95 ≈ 13,7% to udział określonej etiologii w tej podgrupie, a nie czułość cytologii. Przygotuj trzy zdania zawierające nazwę miary, licznik, mianownik i ograniczenie. Wskaż, dlaczego żadne z nich nie jest indywidualną prognozą ani decyzją o zabiegu. Ocenia się po dwa punkty za poprawkę karty oraz oddzielnie za zachowanie niepewności co do nakładania się kohort. Nie wykonujemy badań, nie pobieramy płynu i nie ustalamy postępowania klinicznego. H5P pozostaje powiązany. Dodatkowo 532/997 ≈ 53,4% opisuje udział etiologii nowotworowej w całej analizowanej próbie, a nie odsetek dodatnich wyników testu.
+
 ## 10. Źródła
 
 1. Roberts ME i wsp. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1–s42. https://thorax.bmj.com/content/78/Suppl_3/s1
@@ -175,5 +194,7 @@ Maleki i wsp. (2024) [8] przeanalizowali 223 przypadki z powiązanymi materiała
 7. Arnold DT, De Fonseka D, Perry S, et al. Investigating unilateral pleural effusions: the role of cytology. Eur Respir J. 2018;52(5):1801254. [PMID 30262573](https://pubmed.ncbi.nlm.nih.gov/30262573/), [DOI](https://doi.org/10.1183/13993003.01254-2018), EN, odczyt 29.12.2026. Odsyłacz do źródła, bez reprodukcji dokumentu.
 
 8. Maleki Z, Graham AJ, Jones R, et al. Application of the international system for reporting serous fluid cytopathology on pleural effusion cytology with paired pleural biopsy. Cytopathology. 2024;35(6):695–705. [PMID 39091111](https://pubmed.ncbi.nlm.nih.gov/39091111/), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji procedur.
+
+9. Bansal K, Ee WW, Patole S, et al. The diagnostic implications of the pleural fluid cell differentiation. J Thorac Dis. 2025;17(10):8887–8892. [PMID 41229740](https://pubmed.ncbi.nlm.nih.gov/41229740/), doi:10.21037/jtd-2025-1017. EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego bez reprodukcji procedur.
 
 Dostęp: 24.12.2026; uzupełnienie 29.12.2026. Wymagana recenzja kliniczna, weryfikacja lokalnych procedur i próba importu Moodle.
