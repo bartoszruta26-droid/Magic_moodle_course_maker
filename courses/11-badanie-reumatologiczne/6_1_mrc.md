@@ -117,6 +117,25 @@ Conde i wsp. (2023) [5] porównali kryteria oryginalnej skali MRC i zmodyfikowan
 
 W 16 fikcyjnych rekordach 12 wskazuje wersję skali, 10 datę i osiem oba. Oba: 50%; tylko wersja: 4; tylko data: 2; brak obu: 2. To kompletność dokumentacji, nie współczynnik zgodności badania. Uczestnik opracowuje notatkę ze źródłem, miarą, wersją i ograniczeniem; nie wykonuje testów siły, prób oporowych ani przeliczeń klinicznych nieznanych skal. H5P pozostaje powiązany.
 
+## 8. Warsztat: technika oceny i warunki zgodności
+
+Parry i wsp. (2015) [6] przeprowadzili badanie w dwóch częściach. W pierwszej dwóch fizjoterapeutów oceniało 29 osób leczonych na intensywnej terapii i porównywało dwie techniki oraz dwie wersje skali. Dla jednej z kombinacji podano ICC = 0,90 i κ = 0,72. Wykazano też różnicę między wynikami uzyskanymi dwiema technikami (średnia różnica 1,76 punktu, p = 0,005). Druga część dotyczyła oceny siły chwytu u 60 osób. Autorzy wskazali konieczność dalszej weryfikacji nowej skali. Wyniki nie uzasadniają automatycznego przeliczenia kategorii, przeniesienia progów do reumatologii ani uznania różnych metod oceny za zamienne.
+
+### Stacja H. Sześć kart porównania
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| M19 | Dwie metody mają podobną nazwę, ale inne warunki. | Zachować metrykę metody oraz warunki. |
+| M20 | Różnicę 1,76 punktu opisano jako zmianę w niutonach. | To różnica wyniku punktowego, nie jednostka siły. |
+| M21 | ICC i κ odczytano jako tę samą właściwość. | Oddziel zgodność sumy od zgodności klasyfikacji. |
+| M22 | Dwie liczebności 29 i 60 bez sprawdzenia zsumowano jako niezależną próbę. | Ustalić przepływ i potencjalne nakładanie grup. |
+| M23 | Wynik badania intensywnej terapii uznano za normę reumatologiczną. | Zachować populację i cel badania. |
+| M24 | Wprowadzenie nowej skali nazwano ostatecznym potwierdzeniem jej trafności. | Rozróżnić opracowanie narzędzia i niezależną walidację. |
+
+### Stacja I. Abstrakcyjna tabela porównawcza
+
+W modelu A i B różnice punktowe wynoszą +2, −1, +1, −2. Średnia różnica to 0; średnia wartości bezwzględnych to 1,5. Brak średniego przesunięcia nie dowodzi identyczności wyników. Uczestnik wskazuje wersję narzędzia, metodę, populację i ograniczenie wniosku. Są to dane dydaktyczne, nie wyniki pacjentów; nie wykonujemy testów ani prób oporowych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. UKRI/MRC. MRC Muscle Scale. Aktualizacja 16.06.2026. [Wydawca](https://www.ukri.org/councils/mrc/facilities-and-resources/find-an-mrc-facility-or-resource/mrc-muscle-scale/), EN, OGL.
@@ -126,5 +145,7 @@ W 16 fikcyjnych rekordach 12 wskazuje wersję skali, 10 datę i osiem oba. Oba: 
 4. Connolly BA, Jones GD, Curtis AA, et al. Clinical predictive value of manual muscle strength testing during critical illness: an observational cohort study. Crit Care. 2013;17:R229. [PMID 24112540](https://pubmed.ncbi.nlm.nih.gov/24112540/), [DOI](https://doi.org/10.1186/cc13052), EN. Link do publikacji, bez kopiowania ilustracji.
 
 5. Conde RM, Pena LAP, Elias AHN, et al. Inter-rater reliability of the Rasch-modified medical research council scoring criteria for manual muscle testing in neuromuscular diseases. J Peripher Nerv Syst. 2023;28(1):119–124. [PMID 36721348](https://pubmed.ncbi.nlm.nih.gov/36721348/), DOI 10.1111/jns.12534. EN, odsyłacz bez reprodukcji protokołu badania.
+
+6. Parry SM, Berney S, Granger CL, et al. A new two-tier strength assessment approach to the diagnosis of weakness in intensive care: an observational study. Crit Care. 2015;19:52. [PMID 25882719](https://pubmed.ncbi.nlm.nih.gov/25882719/), DOI 10.1186/s13054-015-0780-5. EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji procedury.
 
 Sprawdzono 29.12.2026. Recenzja kliniczna, dydaktyczna i pilotaż Moodle pozostają otwarte.
