@@ -56,9 +56,24 @@ Modelowa wspólnota przygotowała 20 kart spotkań. Jedenaście zawiera informac
 
 **Plansza interaktywna:** [Cztery pola godności](h5p/40_01_cztery_pola_godnosci.h5p), klikalna infografika, animacja i trzy decyzje. Alternatywa tekstowa: tabela czterech wymiarów i karty G1–G6. Pakiet do pilotażu, renderowanie Moodle niezweryfikowane.
 
+## 5. Pracownia D. Wolność odpowiedzialna i trzy podstawy teologiczne
+
+W nr 15–16 deklaracji [2] odróżniono uznanie godności od jej przyznawania. Wartość osoby nie jest rezultatem decyzji grupy; z tego wynika potrzeba poszanowania myślenia i odpowiedzialnej wolności. Nr 18–20 rozwijają chrześcijańskie uzasadnienie tej wartości w stworzeniu na obraz Boga, wcieleniu Chrystusa oraz powołaniu do komunii z Bogiem. Godność dotyczy całej osoby, czyli także jej ciała; nie może być uzależniana od zdolności komunikowania się lub zdrowia. W ramach katechezy odróżniamy takie uzasadnienie doktrynalne od praktycznej oceny tego, czy dana decyzja grupy chroni osobę. Nie badamy wiary ani nie oceniamy sumienia uczestnika.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź wzorcowa |
+|---|---|---|
+| G7 | Grupa uznaje szacunek za nagrodę za dobre zachowanie. | Szacunek dla osoby nie zależy od oceny jej czynów. |
+| G8 | Osoba odmawia publicznego wypowiedzenia przekonania. | Pozostawić wolny wybór, bez wymuszania deklaracji. |
+| G9 | Wizerunek osoby udostępniono bez jej wiedzy. | Chronić prywatność i uznać cielesny wymiar godności. |
+| G10 | Osoba słabo komunikuje swoje potrzeby. | Zapewnić możliwość wyboru w dostępnej formie. |
+| G11 | Uczestnika oceniono jedynie według jego osiągnięć. | Rozdzielić ocenę zadania i wartość osoby. |
+| G12 | Zgłoszenie krzywdy potraktowano jako nielojalność wobec grupy. | Nie wymuszać milczenia, wskazać właściwe i bezpieczne wsparcie. |
+
+Wybierz jedną kartę i przygotuj trzy zdania: co się wydarzyło, która zasada została naruszona, jaka konkretna korekta jest możliwa. Druga osoba sprawdza, czy argument odwołuje się do tekstu dokumentu, a nie do domniemanych intencji. Nie wykorzystujemy przypadków osobistych. W modelu 12 komunikatów cztery zawierają realny wybór oraz informację o dostępności; to jedna trzecia kart, nie jedna trzecia godności uczestników. H5P pozostaje powiązany; pomoc tekstowa dostępna w tabeli.
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego [1700](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one.html) i [1701–1715](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_1.html), EN, odsyłacze do nauczania.
-2. Dykasteria Nauki Wiary. *Dignitas infinita*, nr 7–9, 2024. [PL](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html) · [EN](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_en.html).
+2. Dykasteria Nauki Wiary. *Dignitas infinita*, nr 7–9, 15–16 i 18–20, 2024. [PL](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html) · [EN](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_en.html).
 
 Odczyt 29.12.2026. Nie reprodukowano dokumentów. Recenzja i Moodle pozostają otwarte.

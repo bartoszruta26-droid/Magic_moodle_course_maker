@@ -2404,7 +2404,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 [Opracowanie i pracownia](39_14_ksztaltowanie_charakteru_w_swietle_ksiegi_xcix.md) · [H5P](h5p/39_14_cztery_pola_ksztaltowania_charakteru.h5p) — rekonstrukcja robocza, do porównania z oryginałem, recenzji i dalszej rozbudowy.
 - Plik: `39_14_ksztaltowanie_charakteru_w_swietle_ksiegi_xcix.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne, 2604 słów treści; cel objętości osiągnięty, rekonstrukcja robocza do porównania z oryginałem, recenzja i pilotaż Moodle otwarte.
 
 ### Rozdział 40. Katolicka nauka społeczna dla kandydatów do bierzmowania
 - Plik: `40_00_katolicka_nauka_spoleczna_dla_kandydatow_do_bierzmowania.md`
@@ -2413,7 +2413,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 [Opracowanie i pracownia](40_01_godnosc_osoby_ludzkiej.md) · [H5P](h5p/40_01_cztery_pola_godnosci.h5p) — projekt do rozbudowy i recenzji.
 - Plik: `40_01_godnosc_osoby_ludzkiej.md`
-- Status: do opracowania
+- Status: wersja robocza, 852 słów treści, H5P; do dalszej rozbudowy do 2500–3500 słów, recenzji i pilotażu Moodle.
 
 #### 40.2. Sprawiedliwość w szkole i pracy
 - Plik: `40_02_sprawiedliwosc_w_szkole_i_pracy.md`
