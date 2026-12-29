@@ -136,6 +136,21 @@ Naranjo i wsp. [8] opisali 57 osób z reumatoidalnym zapaleniem stawów (114 bar
 
 80/114 ≈ 70,2% barków w analizowanej grupie. W fikcyjnym modelu 20 kart ma 12 zapisów relacji o funkcjonowaniu, 13 opisów struktury, osiem oba. Oba: 40%; tylko funkcjonowanie: cztery; tylko struktura: pięć; żadne: trzy. Sporządź metrykę dwóch niepełnych kart; nie dopisuj objawów do samego opisu obrazowego. H5P pozostaje powiązany.
 
+## 12. Stacja L. Porównanie stron u tej samej osoby
+
+Eliason i wsp. [9] zbadali 115 kolejnych osób z klinicznie określonym jednostronnym zespołem bólu podbarkowego w regionie Sztokholmu. W obrazowaniu obu barków cechę zapalenia kaletki odnotowano częściej po stronie objawowej niż bezobjawowej (90% wobec 74%). Obie grupy wyników pochodzą od tych samych osób, dlatego obserwacje nie są niezależne. Autorzy odnotowali także obustronne występowanie cech. Odsetki dotyczą tej wybranej grupy, a nie zdrowej populacji. Nie pozwalają samodzielnie ustalić, czy obserwowana cecha jest przyczyną zgłaszanych trudności. W niniejszym ćwiczeniu nie wykonujemy obrazowania, nie oceniamy bólu rzeczywistych osób i nie ustalamy rozpoznania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| KB37 | 115 par barków uznano za 230 niezależnych osób. | Rozdziel liczbę osób i powiązanych obserwacji. |
+| KB38 | Bark bezobjawowy nazwano barkiem zdrowego ochotnika. | To druga strona osoby z wybranej grupy klinicznej. |
+| KB39 | 90% − 74% nazwano 16% ryzyka dla każdego pacjenta. | To 16 punktów procentowych różnicy odsetków grupowych. |
+| KB40 | Obustronny wynik utożsamiono z obustronnym bólem. | Cecha obrazowa i dolegliwość są odrębne. |
+| KB41 | Zaokrąglone odsetki przeliczono na dokładną tabelę par. | Nie odtwarzaj niepodanej tabeli z przybliżonych sum. |
+| KB42 | Jednostronną dolegliwość uznano za dowód jednostronnej zmiany strukturalnej. | Zachowaj źródło i zakres każdego opisu. |
+
+W osobnym fikcyjnym modelu 20 par: 12 ma kategorię A po stronie pierwszej, dziesięć po drugiej, osiem w obu. Tylko pierwsza: cztery; tylko druga: dwa; żadna: sześć. Obie: 40% par. Ten rachunek pokazuje, jakie informacje wnosi rzeczywista tabela sparowana. Nie jest rekonstrukcją wyników badania [9]. Zapisz metrykę obserwacji, strony i brakujących danych; H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NHS. [Bursitis](https://www.nhs.uk/conditions/bursitis/), EN.
@@ -151,3 +166,5 @@ Naranjo i wsp. [8] opisali 57 osób z reumatoidalnym zapaleniem stawów (114 bar
 7. Alasaarela EM, Alasaarela EL. Ultrasound evaluation of painful rheumatoid shoulders. J Rheumatol. 1994;21(9):1642–1648. [PMID 7799342](https://pubmed.ncbi.nlm.nih.gov/7799342/), EN, abstrakt odczytano 29.12.2026; odsyłacz bez reprodukcji rycin. Recenzja kliniczna otwarta.
 
 8. Naranjo A, Marrero-Pulido T, Ojeda S, et al. Abnormal sonographic findings in the asymptomatic arthritic shoulder. Scand J Rheumatol. 2002;31(1):17–21. [PMID 11922195](https://pubmed.ncbi.nlm.nih.gov/11922195/), doi:10.1080/030097402317255318, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji procedur i rycin; recenzja kliniczna otwarta.
+
+9. Eliason A, Harringe M, Engström B, Sunding K, Werner S. Bilateral ultrasound findings in patients with unilateral subacromial pain syndrome. Physiother Theory Pract. 2022;38(13):2568–2579. [PMID 34402715](https://pubmed.ncbi.nlm.nih.gov/34402715/), doi:10.1080/09593985.2021.1962462, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji procedur i rycin; recenzja kliniczna otwarta.
