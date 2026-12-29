@@ -2409,6 +2409,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `40_00_katolicka_nauka_spoleczna_dla_kandydatow_do_bierzmowania.md`
 
 #### 40.1. Godność osoby ludzkiej
+
+[Opracowanie i pracownia](40_01_godnosc_osoby_ludzkiej.md) · [H5P](h5p/40_01_cztery_pola_godnosci.h5p) — projekt do rozbudowy i recenzji.
 - Plik: `40_01_godnosc_osoby_ludzkiej.md`
 - Status: do opracowania
 
