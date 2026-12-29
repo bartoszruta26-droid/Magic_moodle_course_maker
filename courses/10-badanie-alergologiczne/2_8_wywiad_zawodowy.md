@@ -155,6 +155,25 @@ W jakościowym badaniu osób z rozpoznaną lub podejrzewaną astmą zawodową [1
 
 W abstrakcyjnych 12 notatkach dziewięć podaje źródło wypowiedzi, siedem granicę udostępnienia, pięć oba. Oba: 41,7%; tylko źródło: 4; tylko granica: 2; brak obu: 1. Jest to kompletność dokumentacji, nie częstość obaw zawodowych. Przepisz dwa fikcyjne zapisy bez wartościowania osoby. Nie pozyskujemy dokumentów pracowników, nie kontaktujemy się z pracodawcami i nie prowokujemy ekspozycji. H5P pozostaje powiązany.
 
+## 11. Pracownia I. Relacja o ekspozycji a ocena ekspercka
+
+Donnay i wsp. [12] wykorzystali dane badania EGEA dotyczące 176 osób, które pracowały w szpitalach, i 327 opisanych stanowisk pracy. Porównano ekspozycje deklarowane w kwestionariuszu z oceną ekspercką, przyjętą w analizie jako wzorzec odniesienia. Autorzy stwierdzili zaniżanie deklarowanej ekspozycji dla części analizowanych kategorii. Przykładowo dla jednej kategorii ilościowe zestawienie wyniosło 16,6% według samoopisu wobec 70,9% według oceny eksperckiej. Różnica 54,3 punktu procentowego opisuje rozbieżność dwóch oszacowań, nie dowodzi stężeń środowiskowych, indywidualnej ekspozycji lub rozpoznania alergii. Wzorzec ekspercki również jest metodą oceny i nie należy utożsamiać go z bezbłędnym pomiarem. Liczba stanowisk przekracza liczbę osób, zatem obserwacje mogą być zależne.
+
+### Stacja I1. Metryka źródła
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| WZ37 | 327 stanowisk pracy nazwano 327 odrębnymi pracownikami. | Rozróżnij osoby i historie zatrudnienia. |
+| WZ38 | Brak deklaracji przyjęto za potwierdzenie braku ekspozycji. | Zachowaj metodę i niepewność. |
+| WZ39 | Ocenę ekspercką nazwano bezpośrednim pomiarem. | Rozpoznaj rzeczywisty typ źródła. |
+| WZ40 | Różnicę odsetków 54,3 pp przedstawiono jako czułość wywiadu. | Do miar zgodności potrzebne są porównania sparowane. |
+| WZ41 | Wynik populacyjny uznano za dowód przyczyny choroby konkretnego człowieka. | Oddziel oszacowanie ekspozycji i ocenę kliniczną. |
+| WZ42 | Rozbieżność przypisano celowemu zatajeniu przez pracownika. | Nie oceniaj intencji na podstawie różnicy metod. |
+
+### Stacja I2. Rachunek porównań
+
+W 20 fikcyjnych opisach 12 wskazuje kategorię według metody A, 15 według B, dziesięć obie. Oba: 50%; tylko A: 2; tylko B: 5; żadna: 3. Różnica odsetków wynosi 15 punktów procentowych, a zgodność klasyfikacji wynosi 13/20 = 65%. To abstrakcyjne dane, nie pomiar ekspozycji. Zachowaj granicę między dostępnością opisu a wynikiem klinicznym. Nie odwiedzamy stanowisk, nie używamy substancji ani nie prowokujemy ekspozycji. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC/NIOSH. [Diagnosing Work-related Asthma](https://www.cdc.gov/niosh/asthma/hcp/diagnosing/), EN, odczyt 28.12.2026.
@@ -173,5 +192,7 @@ W abstrakcyjnych 12 notatkach dziewięć podaje źródło wypowiedzi, siedem gra
 10. CDC/NIOSH. [Work-related Asthma Surveillance](https://www.cdc.gov/niosh/surveillance/respiratorydisease/work-related-asthma.html). EN, strona opisująca program 2021–2026; odsyłacz bez reprodukcji mediów, odczyt 29.12.2026.
 
 11. [Understanding health beliefs and behaviour in workers with suspected occupational asthma](https://pubmed.ncbi.nlm.nih.gov/25657173/), EN, badanie jakościowe, odczyt 29.12.2026; odsyłacz bez reprodukcji wypowiedzi uczestników i procedur.
+
+12. Donnay C, Denis MA, Magis R, et al. Under-estimation of self-reported occupational exposure by questionnaire in hospital workers. Occup Environ Med. 2011;68(8):611–617. doi:10.1136/oem.2010.061671. [PMID 21515550](https://pubmed.ncbi.nlm.nih.gov/21515550/), EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego bez reprodukcji kwestionariusza.
 
 Niezależna recenzja kliniczna, medycyny pracy oraz test Moodle pozostają otwarte.

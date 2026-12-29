@@ -9,3 +9,5 @@ Odczyt 28.12.2026.
 - [Badanie WRASQ(L) w podstawowej opiece](https://pubmed.ncbi.nlm.nih.gov/25290815/) oraz [badanie wdrożeniowe](https://pmc.ncbi.nlm.nih.gov/articles/PMC9523520/), EN; stacje D1–D2, odrębność dodatkowej informacji od rozpoznania i bariery implementacji. Odczyt 29.12.2026; odsyłacze bez reprodukcji formularzy.
 
 - [Killorn i wsp. 2015](https://pubmed.ncbi.nlm.nih.gov/25180965/), EN, odczyt 29.12.2026; stacje E1–E2: powtarzalność, kompletność ponownej obserwacji i granice wniosku. Odsyłacz bez reprodukcji formularza.
+
+- [Donnay i wsp. 2011](https://pubmed.ncbi.nlm.nih.gov/21515550/), EN, odczyt 29.12.2026; stacje I1–I2 o źródłach oceny ekspozycji i mianownikach. Odsyłacz do badania pierwotnego bez przedruku formularzy.
