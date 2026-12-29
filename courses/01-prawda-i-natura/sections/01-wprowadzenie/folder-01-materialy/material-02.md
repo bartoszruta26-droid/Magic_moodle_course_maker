@@ -162,6 +162,28 @@ KKK 1740–1742 wskazuje, że korzystanie z wolności nie jest nieograniczonym p
 
 Uczestnik rozpisuje cztery pola: czyn, granicę wobec innych, warunek wolnego wyboru i źródło. Każde poprawne pole to punkt; 24 punkty oznaczają kompletność ćwiczenia, nie ocenę sumienia. Nie wymagamy deklaracji religijnych ani kontaktowania się z innymi osobami. H5P pozostaje powiązany; wersja PDF nadal wcześniejsza.
 
+## 10. Pracownia reguły wzajemności i poszanowania sumienia
+
+KKK 1789 podaje trzy wskazania: właściwy cel nie usprawiedliwia moralnie złego środka, należy traktować innych tak, jak sami chcielibyśmy być traktowani, a miłość bliźniego wymaga szacunku dla jego sumienia. Zasada wzajemności nie jest jednak nakazem narzucania własnych upodobań wszystkim. W praktyce dydaktycznej oznacza uwzględnienie cudzych możliwości i potrzeb, także gdy różnią się od naszych. Uczciwa odmowa lub sprzeciw mogą należeć do odpowiedzialnego działania; nie wymagamy zgody ze wszystkimi przekonaniami innych osób. Nr 1788 wskazuje na znaczenie roztropnej interpretacji doświadczenia i kompetentnej porady przy trudnych decyzjach.
+
+### Stacja XI. Wzajemność w dostępie do informacji
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| S31 | Organizator lubi jednolity format materiałów i usuwa dostępną wersję tekstową. | Uwzględnij potrzeby odbiorców, zamiast projektować wyłącznie według własnych preferencji. |
+| S32 | Zespół uchwala dodatkową odpowiedzialność jednej osoby bez możliwości zapoznania się z jej stanowiskiem. | Zaplanuj przejrzyste uzgodnienie i możliwość odpowiedzi. |
+| S33 | Uczestnik rozsyła niesprawdzony opis zdarzenia, którego sam nie chciałby otrzymać o sobie. | Wstrzymaj rozpowszechnianie, ustal fakty i zaproponuj korektę. |
+
+### Stacja XII. Szacunek nie oznacza rezygnacji z prawdy
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| S34 | W dyskusji zaproponowano akceptację nieprawdziwego twierdzenia, aby uniknąć różnic zdań. | Rozróżnij szacunek dla człowieka i ocenę argumentu. |
+| S35 | Fikcyjna osoba prosi o neutralną alternatywę dla aktywności wymagającej deklaracji wiary. | Zapewnij równoważne zadanie sprawdzające wiedzę. |
+| S36 | Grupa żąda pozostania w relacji z osobą krzywdzącą jako dowodu miłości. | Wskaż granice, bezpieczeństwo i możliwość właściwej pomocy; bez wymuszonej mediacji. |
+
+Uzasadnij każde rozwiązanie przez wskazanie celu, środka, perspektywy drugiej osoby i granicy wiedzy. Ocenie podlega wyłącznie argumentacja na fikcyjnych kartach, nie wiara ani osobiste decyzje. Po jednym punkcie za każde pole, razem 24. H5P pozostaje powiązany; wersja PDF nadal wcześniejsza.
+
 ## Źródła
 
 [KKK 1777–1782 – sąd sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html)
@@ -179,5 +201,7 @@ Uczestnik rozpisuje cztery pola: czyn, granicę wobec innych, warunek wolnego wy
 [KKK 1806, cnota roztropności EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), [ES, §§1803–1845](https://www.vatican.va/archive/catechism_sp/p3s1c1a7_sp.html). Oficjalne teksty do lektury, odczyt 29.12.2026; bez reprodukcji dokumentów.
 
 [KKK 1740–1742 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/ii_human_freedom_in_the_economy_of_salvation.index.html), [1738 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html), [ES, 1730–1748](https://press.vatican.va/archive/catechism_sp/p3s1c1a3_sp.html). Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+[KKK 1786–1789 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html), [ES, część III](https://press.vatican.va/archive/catechism_sp/p3s1c1a6_sp.html). Zweryfikowane odsyłacze do oficjalnych tekstów, odczyt 29.12.2026; bez reprodukcji dokumentów.
 
 Źródła sprawdzono 24, 28 i 29.12.2026. Opracowanie autorskie; niezależna recenzja i próba importu Moodle pozostają otwarte.
