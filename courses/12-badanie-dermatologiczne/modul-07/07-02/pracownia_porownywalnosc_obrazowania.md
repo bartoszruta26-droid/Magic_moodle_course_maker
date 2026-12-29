@@ -21,6 +21,23 @@ Szerokość opisanych granic zgodności wynosi 1,45 − (−1,58) = 3,03 mm. Nie
 
 [Powiązany H5P gałęzi kursowej](ocena_ogniska.h5p) zachowany bez zmian; alternatywa tekstowa: tabela OG31–36. Pakiet i materiały main nie były modyfikowane. Import Moodle i recenzja otwarte.
 
+## Stacja I. Średnie grupowe i rozrzut wyników
+
+Song i wsp. [2] opisali 49 zmian skórnych u 40 pacjentów w obrębie głowy i szyi, porównując oszacowania głębokości z ultrasonografii i histopatologii. Średnia głębokość wynosiła 3,97 mm (SD 3,15) w USG oraz 4,04 mm (SD 2,92) w histopatologii. Podany współczynnik korelacji wewnątrzklasowej wynosił 0,953. Rozrzut każdej serii oddzielnie nie jest równoważny rozrzutowi różnic sparowanych. Do interpretacji zamienności potrzebne są informacje o definicji współczynnika, granicach zgodności i klinicznej akceptowalności. W badaniu analizowano zmiany z określonych okolic i więcej niż jedną zmianę u części osób. Nie traktujemy tych obserwacji jako niezależnej próby obejmującej wszystkie możliwe ogniska skórne. Autorzy nie proponowali zastąpienia histopatologii samym obrazowaniem. W pracowni nie wybieramy techniki obrazowania, nie oceniamy głębokości rzeczywistych zmian ani wskazań do leczenia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OG37 | Średnie 3,97 i 4,04 nazwano takimi samymi wynikami u każdej osoby. | Średnie nie ujawniają różnic pojedynczych par. |
+| OG38 | SD wyniku USG uznano za SD różnic USG i histopatologii. | Potrzebne dane o różnicach sparowanych. |
+| OG39 | Współczynnik 0,953 nazwano 95,3% potwierdzonych rozpoznań. | Rozdziel miarę zgodności i trafność rozpoznania. |
+| OG40 | 49 zmian zbadanych u 40 osób uznano za 49 niezależnych osób. | Zachowaj jednostkę obserwacji. |
+| OG41 | Wniosek o głębokości przeniesiono na każdy typ i okolicę zmiany. | Uwzględnij zakres populacji i metodę. |
+| OG42 | Brak porównania w karcie nazwano potwierdzeniem braku zmiany. | Oznacz brak, nie imputuj wyniku. |
+
+4,04 − 3,97 = 0,07 mm różnicy średnich. Nie oznacza to, że każda para różni się dokładnie o 0,07 mm. W modelu ćwiczeniowym sporządź dwa opisy danych: dla grupy i dla hipotetycznej pary bez znanej różnicy. W drugim zapisie oznacz „różnica nieustalona”. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [From Ultrasound to Histopathology: Agreement Analysis and Depth Correction Model for Basal Cell Carcinoma Using a Portable 20 MHz High-Frequency Ultrasound Device](https://pubmed.ncbi.nlm.nih.gov/41975691/), PMID 41975691, EN, abstrakt odczytano 29.12.2026. Ćwiczenie autorskie; bez reprodukcji rycin.
+
+2. Song WJ, Choi HJ, Lee YM, et al. Clinical analysis of an ultrasound system in the evaluation of skin cancers: correlation with histology. Ann Plast Surg. 2014;73:427–433. [PMID 23903081](https://pubmed.ncbi.nlm.nih.gov/23903081/), EN, badanie z Korei Południowej. Abstrakt odczytano 29.12.2026.
