@@ -7,3 +7,5 @@ Stacje D–E: po dwa punkty za TK7–TK12, cztery za obliczenia oraz cztery za r
 Stacje F–G: po dwa punkty za TK13–TK18 i cztery za rachunek, cztery za rozróżnienie preferencji, formy wsparcia i potwierdzonego kontaktu. Bez przetwarzania danych rzeczywistych osób.
 
 Stacje H–I: po dwa punkty za TK19–TK24, cztery za rachunek i cztery za rozróżnienie potrzeb, źródła i klinicznej decyzji. Nie wymagaj ujawniania osobistych przekonań.
+
+Stacje J–K: po dwa punkty za TK25–TK30, cztery za rachunek i cztery za odróżnienie czytelności, zrozumiałości i możliwości działania. To autorska rubryka, nie PEMAT.

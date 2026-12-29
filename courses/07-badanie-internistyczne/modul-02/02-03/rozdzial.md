@@ -61,6 +61,12 @@ AHRQ w narzędziu 10 [6] podkreśla, że przynależność do grupy nie pozwala p
 
 [Stacje H–I](praktyka.md#stacja-h-preferencja-a-założenie) dotyczą fikcyjnych komunikatów i organizacji dostępnego kontaktu, bez rzeczywistych wywiadów. Preferencja sposobu przekazu nie jest decyzją kliniczną, a odmowa podania zbędnej informacji nie dowodzi braku współpracy.
 
+## 7. Zrozumiałość oraz możliwość wykorzystania informacji pisemnej
+
+AHRQ Tool 11 [7] odróżnia techniczną czytelność materiału od zrozumiałości i możliwości podjęcia opisanego działania. Krótki komunikat może pozostawać niejasny, jeżeli nie podaje odbiorcy, celu lub źródła aktualnej informacji. Ocena materiałów powinna również uwzględniać perspektywę osób korzystających z nich. W fikcyjnym materiale dydaktycznym odróżniamy poprawność merytoryczną, strukturę i praktyczne wykorzystanie informacji. PEMAT, wymieniony w opracowaniu AHRQ, posiada osobne wymiary zrozumiałości i możliwości działania; poniższe karty nie stanowią jego zwalidowanej wersji.
+
+Przykładowa karta organizacyjna zawiera cel, termin (lub informację, że jeszcze go nie ustalono), właściwy kanał kontaktu i status potwierdzenia. Nie zmienia treści zaleceń klinicznych; w razie niejasności wymaga weryfikacji u osoby uprawnionej. [Stacje J–K](praktyka.md#stacja-j-zrozumiałość-a-wykorzystanie) ćwiczą ocenę projektów organizacyjnych, nie rzeczywistej zdolności czytania.
+
 ## Źródła
 
 1. NICE. [CG138, komunikacja, 1.5.4–1.5.7](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429#page=16), EN.
@@ -72,5 +78,7 @@ AHRQ w narzędziu 10 [6] podkreśla, że przynależność do grupy nie pozwala p
 5. AHRQ. [Address Language Differences, Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), 3rd ed., EN, preferencje językowe i kwalifikowany tłumacz. Odczyt 29.12.2026; odsyłacz bez reprodukcji dokumentu.
 
 6. AHRQ. [Consider Culture, Tool 10](https://www.ahrq.gov/health-literacy/improve/precautions/tool10.html), 3rd ed., EN, przegląd 02.2024, odczyt 29.12.2026. Odsyłacz do oficjalnego opracowania, bez reprodukcji dokumentu.
+
+7. AHRQ. [Assess, Select, and Create Easy-to-Understand Materials, Tool 11](https://www.ahrq.gov/health-literacy/improve/precautions/tool11.html), 3rd ed., EN. Odczyt 29.12.2026; odsyłacz bez reprodukcji dokumentu.
 
 Recenzja i Moodle otwarte.

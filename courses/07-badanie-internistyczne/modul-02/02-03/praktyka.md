@@ -67,3 +67,19 @@ W 18 fikcyjnych rekordach 14 podaje preferowany język ustny, 11 pisemny, dziewi
 ## Stacja I. Kompletność i źródło zapisu
 
 W 16 modelowych kartach dziesięć zawiera wyrażoną preferencję, 12 jej źródło, osiem oba. Oba: 50%; tylko preferencja: 2; tylko źródło: 4; brak obu: 2. To wynik kontroli dokumentacji, nie charakterystyka kulturowa ludzi. Przepisz dwa fikcyjne zapisy bez przypisywania narodowości, wyznania ani intencji. Nie prowadzimy rzeczywistej rozmowy i nie rozstrzygamy leczenia.
+
+
+## Stacja J. Zrozumiałość a wykorzystanie
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TK25 | Krótka notatka nie podaje, którego terminu dotyczy. | Uzupełnić odniesienie, nie zgadywać daty. |
+| TK26 | Przypomnienie używa prostych słów, ale nie wskazuje miejsca ani kanału kontaktu. | Odróżnić łatwość lektury od możliwości skorzystania z informacji. |
+| TK27 | Dwie ulotki mają tę samą treść, lecz jedna jest dostępna tylko jako obraz. | Zapewnić równoważny tekst i sprawdzić dostępność. |
+| TK28 | Materiał z zewnętrznego źródła jest starszy od aktualnej wersji organizacyjnej. | Sprawdzić datę i wersję, zachować ślad źródła. |
+| TK29 | Formularz zbiera niepotrzebne szczegóły prywatne. | Usunąć nadmiar i ustalić uzasadnienie pozostałych pól. |
+| TK30 | Wynik automatycznej analizy długości zdań uznano za potwierdzenie zrozumienia. | Odróżnić wskaźnik techniczny od rzeczywistego odbioru. |
+
+## Stacja K. Ocena dwóch wymiarów
+
+Na 25 modelowych komunikatów 19 spełnia przyjęte kryterium zrozumiałości, 17 kryterium użyteczności, 14 oba. Oba: 56%; tylko pierwsze: 5; tylko drugie: 3; żadne: 3. Wskaźniki odnoszą się do fikcyjnych dokumentów, nie do kompetencji pacjentów. Skoryguj dwa przykładowe zapisy bez ustalania sposobu leczenia. 

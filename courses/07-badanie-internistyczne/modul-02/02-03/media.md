@@ -11,3 +11,5 @@ Odczyt 29.12.2026.
 - [AHRQ Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), EN, stacje F–G, odczyt 29.12.2026. Odsyłacz do wydawcy.
 
 - [AHRQ Tool 10: Consider Culture](https://www.ahrq.gov/health-literacy/improve/precautions/tool10.html), EN, stacje H–I, odczyt 29.12.2026; odsyłacz, nie reprodukcja.
+
+- [AHRQ Tool 11: Assess, Select, and Create Easy-to-Understand Materials](https://www.ahrq.gov/health-literacy/improve/precautions/tool11.html), EN, stacje J–K, odczyt 29.12.2026; odsyłacz, bez reprodukcji.
