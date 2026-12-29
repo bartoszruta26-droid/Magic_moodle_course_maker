@@ -54,9 +54,32 @@ Ocena: po dwa punkty za KB1–KB6, cztery za obliczenia oraz cztery za szacunek 
 
 [H5P: cztery pola kolejności badania](h5p/01_09_cztery_pola_kolejnosci_badania.h5p): autorska numerowana klikalna plansza, cztery wybierane etapy, animacja GIF 3,2 s i trzy decyzje z indywidualną informacją zwrotną. Alternatywa: modelowe karty KB1–KB6; wspólny szablon graficzny, pakiet content-only. Renderowanie, klawiatura i import Moodle otwarte.
 
+## 1.9.4. Pracownia D. Zakres narzędzia i kolejność przekazywania informacji
+
+WHO opisuje narzędzie IITT [3], opracowane wspólnie z Międzynarodowym Komitetem Czerwonego Krzyża i Médecins Sans Frontières, jako narzędzie segregacji medycznej w jednostkach ratunkowych. Dla zwykłych warunków przewidziano odrębne materiały dla wieku poniżej 12 lat i od 12 lat. Jest to zakres konkretnego narzędzia organizacji klinicznej, nie definicja dorosłości ani wieku samodzielnego wyrażania zgody. Nie należy przenosić wartości progowych do planowego badania ani samodzielnie ustalać kategorii pilności na zajęciach.
+
+NICE NG204, zalecenia 1.2.23–25 [2], podkreśla potrzebę dostosowania momentu, tempa i etapów przekazywania informacji, zapewnienia czasu na ponowne omówienie i pytań oraz uwzględnienia emocjonalnego odbioru. Organizacja takiego dostępu dotyczy komunikacji, nie jest automatycznym potwierdzeniem zgody na czynność.
+
+### Stacja D1. Sześć kart dokumentacyjnych
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| KB7 | Dokument dla wieku od 12 lat uznano za potwierdzenie prawnej dorosłości. | Rozróżnij zakres narzędzia i odrębny porządek prawny. |
+| KB8 | Niejasny wiek zastąpiono domysłem tylko dla wygody formularza. | Oznacz brak wiarygodnej informacji, nie przypisuj kategorii. |
+| KB9 | Wszystkie instrukcje podano jednorazowo mimo potrzeby ich podziału. | Zaplanuj dostępne etapy informacji. |
+| KB10 | Dziecko pyta ponownie o poprzednią informację. | Zapewnij możliwość ponownego wyjaśnienia bez zawstydzania. |
+| KB11 | Dziecko przytakuje, ale nie wiadomo, czego dotyczy odpowiedź. | Nie utożsamiaj reakcji z pełnym zrozumieniem lub zgodą. |
+| KB12 | W planowej dokumentacji odnotowano bezpośrednie zagrożenie. | Przy faktycznym zagrożeniu natychmiast wezwij 112/999, nie czekaj na uzupełnienie karty. |
+
+### Stacja D2. Sprawdzenie zakresu informacji
+
+W 12 fikcyjnych rekordach dziewięć podaje źródło dokumentu, osiem etap przekazu, sześć oba. Oba: 50%; tylko źródło: 3; tylko etap: 2; brak obu: 1. Kontrolujemy zapis, nie wiek rozwojowy ani zdrowie dzieci. Nie wykonujemy badań, nie kontaktujemy się z dziećmi i nie ustalamy pilności klinicznej. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Paediatric emergency triage, assessment and treatment: care of critically-ill children](https://www.who.int/publications/i/item/9789241510219), 2016, EN; przeznaczenie kliniczne dla właściwego personelu, odsyłacz bez reprodukcji procedur.
 2. NICE. [Babies, children and young people's experience of healthcare, NG204](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), 2021, EN, sekcje 1.2 i 1.6. Odsyłacz do wydawcy.
+
+3. WHO, ICRC, MSF. [Interagency Integrated Triage Tool](https://www.who.int/tools/triage), EN, zakres zastosowania i odrębne wersje wiekowe. Odsyłacz do oficjalnego źródła, bez reprodukcji procedur.
 
 Odczyt 29.12.2026. Projekt wymaga recenzji pediatrycznej i dydaktycznej; pilotaż Moodle pozostaje otwarty.
