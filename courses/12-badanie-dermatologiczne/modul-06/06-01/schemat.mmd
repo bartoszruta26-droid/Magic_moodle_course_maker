@@ -1,0 +1,14 @@
+flowchart TD
+ A["Oceń stan ogólny"] --> B{"Bezpośrednie zagrożenie?"}
+ B -->|Tak| C["Przerwij badanie i wezwij pomoc"]
+ B -->|Nie| D{"Bezpieczny dotyk za zgodą?"}
+ D -->|Nie| E["Opisz widok i ograniczenia"]
+ D -->|Tak| F{"Masa w głębi?"}
+ F -->|Tak| G["Guzek lub guz — zmierz oba zasięgi"]
+ F -->|Nie| H{"Tylko zmiana barwy?"}
+ H -->|Tak| I["Plama"]
+ H -->|Nie| J["Sprawdź litą podstawę i zlewanie grudek"]
+ E --> K["Oceń dynamikę i pilność konsultacji"]
+ G --> K
+ I --> K
+ J --> K
