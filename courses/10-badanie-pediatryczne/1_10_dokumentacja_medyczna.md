@@ -145,6 +145,21 @@ Materiały Rzecznika Praw Pacjenta [11–12] wskazują zasadę nieodpłatnego pi
 
 W modelu zakresu dokumentacji poprzednia kopia zawiera osiem kart, nowy wniosek obejmuje siedem, przy czym pięć się pokrywa. Dwie karty w nowym wniosku nie należały do poprzedniego zakresu. Wynik nie wyznacza opłaty. Przygotuj neutralną metrykę wersji, zakresu i niewiadomych. H5P pozostaje powiązany.
 
+## 1.10.10. Pracownia J. Preferowana forma komunikacji a dostęp do dokumentacji
+
+W NICE NG204, zalecenia 1.2.18–1.2.20 [13], wskazano potrzebę uwzględnienia różnic między preferencjami młodej osoby i jej opiekunów, również w dostępie do środków cyfrowych. Informacja powinna być przekazywana w formie odpowiedniej dla odbiorcy i, gdy jest to właściwe, w warunkach prywatności. Punkty 1.4.11–1.4.14 [14] rozwijają zasady ochrony poufności i wsparcia komunikowania, podkreślając również istnienie sytuacji, w których konieczne może być przekazanie informacji w celu ochrony bezpieczeństwa. Odwołujemy się do brytyjskich zaleceń komunikacyjnych, nie do polskiej podstawy prawnej konkretnego udostępnienia. Nie obiecujemy dziecku absolutnej tajemnicy ani nie rozstrzygamy kompetencji i uprawnień samodzielnie. W ćwiczeniu zapisujemy preferencję, jej źródło, datę i to, czy odpowiednią formę informacji zapewniono.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PD43 | Preferencję rodzica wpisano jako preferencję dziecka. | Rozdziel źródła i potrzeby. |
+| PD44 | Sam dostęp do telefonu uznano za uprawnienie do dokumentacji. | Rozdziel kanał i prawo dostępu. |
+| PD45 | Przekazanie materiału pisemnego nazwano potwierdzonym zrozumieniem. | Zachowaj status; forma nie gwarantuje zrozumienia. |
+| PD46 | Wymagano wyłącznie odpowiedzi ustnej. | W modelu rozważ dostępny alternatywny sposób komunikacji. |
+| PD47 | Obiecano poufność bez żadnych wyjątków. | Nie składaj obietnicy sprzecznej z ochroną bezpieczeństwa i prawem. |
+| PD48 | W scenariuszu aktualne zagrożenie ma czekać na formalny zapis. | W realnym zagrożeniu właściwa pilna pomoc ma pierwszeństwo. |
+
+W 25 fikcyjnych rekordach 18 zawiera preferencję, 14 potwierdzenie dostępności, 11 oba. Oba: 44%; tylko preferencja: siedem; tylko dostępność: trzy; żadne: cztery. Sporządź metrykę dwóch kart, nie deklarując nieustalonego uprawnienia. Nie zbieramy informacji o rzeczywistych dzieciach. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo pacjenta do informacji](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia), PL.
@@ -164,5 +179,8 @@ W modelu zakresu dokumentacji poprzednia kopia zawiera osiem kart, nowy wniosek 
 
 11. RPP. [Nawigator Pacjenta — prawa pacjenta i pierwsza kopia](https://nawigatorpacjenta.rpp.gov.pl/nawigator/prawa-pacjenta/), PL.
 12. RPP. [Pytania i odpowiedzi, pierwsza i kolejna kopia](https://www.gov.pl/web/rpp/najczesciej-zadawane-pytania-i-odpowiedzi), PL, odczyt obu 29.12.2026. Nie przytaczamy historycznych stawek.
+
+13. NICE. [NG204, 1.2.18–1.2.20](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
+14. NICE. [NG204, 1.4.11–1.4.14](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=24), EN. Odczyt obu 29.12.2026, odsyłacze do zasad komunikacyjnych i ochrony, nie interpretacja polskiego prawa.
 
 Recenzja i Moodle otwarte.
