@@ -94,6 +94,25 @@ W modelowych 20 propozycjach 16 ma określony cel, 13 podstawę kompetencji, 11 
 
 [H5P: cztery pola dobra wspólnego](h5p/06_09_cztery_pola_dobra_wspolnego.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi wyjaśnieniami. Wspólny ponumerowany schemat graficzny, opisy dla tematu; alternatywa w tabeli DW1–DW6. Pakiet content-only, renderowanie i import otwarte.
 
+## 9. Pracownia F. Odpowiedzialność obywatelska i mandat kościelny
+
+Sobór Watykański II w Gaudium et spes 75–76 [8] wyróżnia odpowiedzialne uczestnictwo obywateli w życiu publicznym oraz działania prowadzone w imieniu Kościoła w jedności z jego pasterzami. Nie każde działanie katolika w sferze publicznej jest zatem aktem urzędowym jego wspólnoty religijnej. Sobór uznaje odrębność kompetencji wspólnoty politycznej i Kościoła, wskazując jednocześnie na możliwość ich współdziałania dla wspólnego dobra. Uczestnictwo oparte na chrześcijańskim sumieniu nie zwalnia z odpowiedzialności za argumenty, a różnice w doczesnych rozwiązaniach mogą być przedmiotem uczciwego sporu. Ta perspektywa teologiczna nie zastępuje ustalenia konkretnego umocowania prawnego osoby lub instytucji.
+
+### Stacja F1. Kto i w jakiej roli?
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| DW7 | Obywatel przedstawia osobistą propozycję jako stanowisko całego Kościoła. | Zaznaczyć rolę autora i sprawdzić, czy ma rzeczywisty mandat. |
+| DW8 | Dwoje katolików proponuje odmienne rozwiązania organizacji pomocy lokalnej. | Oceniać argumenty, cel i skutki, nie domniemaną wierność religijną. |
+| DW9 | Wspólnota religijna chce wspólnie z gminą poprawić dostępność budynku. | Określić role, odpowiedzialność i granice współdziałania. |
+| DW10 | Udział w życiu obywatelskim uznano za uprawnienie do sprawowania jurysdykcji kościelnej. | Oddzielić uczestnictwo polityczne i kompetencje kanoniczne. |
+| DW11 | Wypowiedź o godności człowieka przedstawiono jako decyzję organu administracyjnego. | Rozróżnić wypowiedź moralną, poradę i wiążący akt właściwej władzy. |
+| DW12 | Spór o sposób działania wspólnoty uznano za powód do ujawnienia prywatnej korespondencji przeciwnika. | Chronić prywatność i omawiać właściwe argumenty bez osobistego nacisku. |
+
+### Stacja F2. Metryka stanowiska
+
+Przygotuj trzy robocze, fikcyjne opisy: inicjatywę obywatelską, działanie organizacji i oficjalny komunikat organu. W każdym odnotuj podmiot, źródło kompetencji, zakres odpowiedzialności oraz granicę wniosku. Brak dokumentu umocowania pozostaw jako niewiadomą. Nie kontaktujemy się z rzeczywistymi organizacjami i nie podejmujemy działań politycznych. Oceniamy po jednym punkcie za każde z czterech pól. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Kościół katolicki. KKK 1906–1912. [Dobro wspólne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
@@ -104,5 +123,7 @@ W modelowych 20 propozycjach 16 ma określony cel, 13 podstawę kompetencji, 11 
 
 6. KKK 1913–1917. [Responsibility and participation](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/iii_responsibility_and_participation.html), EN.
 7. Leon XIV. [Audiencja generalna, 16.09.2026, Wspólnota ludzka](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260916-udienza-generale.html), PL, odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+8. Sobór Watykański II. [Gaudium et spes, nr 75–76](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), 7.12.1965, EN; odsyłacz do oficjalnego źródła, odczyt 29.12.2026, bez reprodukcji dokumentu.
 
 Źródła sprawdzono 24 i 29.12.2026. Recenzja teologiczna, prawna oraz test Moodle pozostają otwarte.
