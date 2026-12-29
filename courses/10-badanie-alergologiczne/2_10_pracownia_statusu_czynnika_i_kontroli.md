@@ -21,6 +21,23 @@ W analizie kanadyjskiego rejestru anafilaksji [1] uwzględniono 3922 przypadki, 
 
 295/3922 ≈ 7,5% zarejestrowanych przypadków, 11/76 ≈ 14,5% osób objętych dalszym kontaktem w opisanej grupie. Porównanie tych odsetków bez wskazania etapów nie ma sensu. Przygotuj dwie syntetyczne metryki ze statusem początkowym i późniejszym, źródłem oraz datą. Nie przypisuj wyniku, którego nie potwierdzono.
 
-## Źródło
+## Stacja J. Kontrola specjalistyczna a aktualizacja opisu
+
+W retrospektywnym badaniu [2] z 573 osób spełniających przyjęte kryteria anafilaksji podczas kontaktu ratunkowego 217 miało udokumentowaną dalszą ocenę alergologiczną lub immunologiczną. W tej podgrupie u 77 osób odnotowano zmianę rozpoznania lub podejrzanego czynnika w następstwie oceny specjalistycznej. Wśród 74 osób z nieznanym początkowo czynnikiem u 24 został on następnie zidentyfikowany. Dane wskazują znaczenie odrębnego zapisu pierwotnego przypuszczenia i późniejszego ustalenia. Nie dokumentują pełnej sytuacji osób bez potwierdzonego kontaktu kontrolnego. Nie uznajemy pierwotnej niepewności za dowód błędu personelu ani późniejszej zmiany statusu za nową reakcję. W pracowni nie próbujemy identyfikować czynników, nie wykonujemy ekspozycji i nie ustalamy zaleceń klinicznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AW25 | 217 kontaktów kontrolnych nazwano wszystkimi 573 przypadkami. | Zachowaj podgrupę i mianownik. |
+| AW26 | 77 zmian statusu opisano jako 77 nowych epizodów. | Odróżnij nowy dokument i nowe zdarzenie. |
+| AW27 | Brak odnotowanej kontroli oznaczono jako brak potrzeby kontroli. | Zachowaj status niepotwierdzony. |
+| AW28 | Podejrzany czynnik wpisano do wszystkich kolejnych wersji jako pewny. | Rozdziel przypuszczenie i późniejsze ustalenie. |
+| AW29 | Wynik podgrupy uogólniono na wszystkie przypadki. | Uwzględnij dobór obserwacji i brak danych. |
+| AW30 | Informacja o kontroli zastępuje wezwanie pomocy przy realnym zagrożeniu. | Natychmiast wezwać pomoc 112/999. |
+
+217/573 ≈ 37,9% z udokumentowaną kontrolą; 77/217 ≈ 35,5% podgrupy ze zmianą rozpoznania lub czynnika; 24/74 ≈ 32,4% podgrupy z początkowo nieznanym czynnikiem. Nie utożsamiamy tych proporcji. Na dwóch fikcyjnych kartach zachowaj datę, wersję, autorstwo i nieustalony status. H5P pozostaje powiązany.
+
+## Źródła
 
 1. [Emergency Management of Anaphylaxis Due to an Unknown Trigger: An 8-Year Follow-Up Study in Canada](https://pubmed.ncbi.nlm.nih.gov/30476682/), PMID 30476682, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez odtwarzania procedur; recenzja i Moodle otwarte.
+
+2. [Outcomes of allergy/immunology follow-up after an emergency department evaluation for anaphylaxis](https://pubmed.ncbi.nlm.nih.gov/25577624/), PMID 25577624, EN, abstrakt odczytano 29.12.2026. Odsyłacz do analizy dokumentacji, nie instrukcja kliniczna.
