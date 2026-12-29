@@ -113,6 +113,25 @@ Sobór Watykański II w Gaudium et spes 75–76 [8] wyróżnia odpowiedzialne uc
 
 Przygotuj trzy robocze, fikcyjne opisy: inicjatywę obywatelską, działanie organizacji i oficjalny komunikat organu. W każdym odnotuj podmiot, źródło kompetencji, zakres odpowiedzialności oraz granicę wniosku. Brak dokumentu umocowania pozostaw jako niewiadomą. Nie kontaktujemy się z rzeczywistymi organizacjami i nie podejmujemy działań politycznych. Oceniamy po jednym punkcie za każde z czterech pól. H5P pozostaje powiązany.
 
+## 10. Pracownia G. Szacunek dla władzy i odpowiedzialne zgłaszanie nadużyć
+
+Katechizm w nr 2238–2242 [9] przedstawia odpowiedzialność obywateli wobec prawowitej władzy publicznej, łącząc współpracę dla dobra społeczeństwa z prawdą, sprawiedliwością, solidarnością i wolnością. Wskazuje również, że szacunek dla urzędu nie oznacza bezwarunkowego wykonywania poleceń sprzecznych z porządkiem moralnym lub podstawowymi prawami osób. Odróżniamy ocenę moralną od oceny skutków prawnych konkretnego działania. Nie przenosimy automatycznie przykładów dotyczących władzy publicznej na rodzinę, parafię lub grupę dobrowolną. Żadne autorskie ćwiczenie nie stanowi rozstrzygnięcia co do obowiązywania konkretnej normy prawnej.
+
+### Stacja G1. Rola, podstawa i granica
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| DW13 | Osoba szanuje instytucję, lecz zgłasza błąd jej dokumentu. | Odróżnić uczciwą krytykę od braku szacunku. |
+| DW14 | Koordynator uważa, że każda jego prywatna prośba jest prawnie wiążąca. | Wskazać potrzebę rzeczywistej kompetencji i podstawy działania. |
+| DW15 | Dwie możliwości działania różnią się kosztami dla osób słabszych. | Ocenić skutki i mniej obciążające warianty. |
+| DW16 | Fakt powołania na urząd nazwano dowodem nieomylności wszystkich wypowiedzi. | Oddzielić mandat, zakres i rzetelność uzasadnienia. |
+| DW17 | Członka wspólnoty zniechęcono do legalnego złożenia skargi. | Chronić właściwą drogę zgłaszania i autonomię. |
+| DW18 | Zgłoszenie krzywdy nazwano czynem przeciw dobru wspólnemu. | Priorytetem jest bezpieczeństwo osoby, nie reputacja organizacji. |
+
+### Stacja G2. Ocena projektu komunikatu
+
+Napisz dwa fikcyjne komunikaty dla społeczności: pierwszy informuje o celu działania, drugi o możliwości zgłoszenia uwagi. W każdym wskaż podmiot, podstawę kompetencji, zakres jawności oraz możliwą drogę weryfikacji. Nie twórz dokumentu urzędowego, rozstrzygnięcia prawnego ani dyspozycji wobec rzeczywistych osób. Prowadzący ocenia neutralność i poprawność rozróżnień, nie lojalność wobec instytucji. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Kościół katolicki. KKK 1906–1912. [Dobro wspólne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
@@ -125,5 +144,7 @@ Przygotuj trzy robocze, fikcyjne opisy: inicjatywę obywatelską, działanie org
 7. Leon XIV. [Audiencja generalna, 16.09.2026, Wspólnota ludzka](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260916-udienza-generale.html), PL, odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 8. Sobór Watykański II. [Gaudium et spes, nr 75–76](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), 7.12.1965, EN; odsyłacz do oficjalnego źródła, odczyt 29.12.2026, bez reprodukcji dokumentu.
+
+9. KKK 2238–2242. [Władza w społeczności cywilnej, EN](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/v_the_authorities_in_civil_society.html); [wydanie ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a4_sp.html). Odczyt 29.12.2026, odsyłacze do oficjalnych wersji językowych, bez reprodukcji dokumentów.
 
 Źródła sprawdzono 24 i 29.12.2026. Recenzja teologiczna, prawna oraz test Moodle pozostają otwarte.
