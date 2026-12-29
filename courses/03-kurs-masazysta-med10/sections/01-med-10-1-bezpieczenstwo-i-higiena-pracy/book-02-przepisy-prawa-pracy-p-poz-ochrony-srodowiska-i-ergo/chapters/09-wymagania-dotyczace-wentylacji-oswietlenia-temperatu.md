@@ -167,6 +167,21 @@ W ogólnych przepisach BHP, §§ 35–37 części głównej [12], rozdzielono wy
 
 W fikcyjnych 20 kartach 13 zawiera datę przeglądu, 12 potwierdzenie wykonania, osiem oba. Oba: 40%; tylko data: pięć; tylko potwierdzenie: cztery; brak obu: trzy. To kontrola zapisów, nie potwierdzenie bezpieczeństwa. Przygotuj dwie neutralne metryki zgłoszenia z zakresem obserwacji, źródłem i rolą odpowiedzialną. Nie przeprowadzamy kontroli instalacji, pomiarów, napraw ani odbiorów. H5P pozostaje powiązany.
 
+## 12. Pracownia I. Wentylacja ogólna a wymagania dotyczące szczególnych źródeł narażenia
+
+W §§ 32–34 części głównej ogólnych przepisów BHP [13] rozdzielono ogólną wymianę powietrza zależną od użytkowania pomieszczenia od szczególnych wymagań związanych m.in. z wydzielaniem ciepła przez promieniowanie oraz urządzeniami mogącymi wydzielać szkodliwe substancje. Treści § 33 nie zastępujemy temperaturą powietrza, ponieważ dotyczy innej wielkości fizycznej. § 34 odnosi się do ograniczania wydzielania substancji u źródła, nie do samodzielnego doboru instalacji przez pracownika. Nie wynika stąd, że każde urządzenie w gabinecie ma identyczne wymagania. Wymaga to profesjonalnej oceny rzeczywistych zagrożeń, właściwych instrukcji i przepisów. Pracownia obejmuje jedynie analizę metryki zgłoszenia i zakresu norm.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WL43 | Temperaturę powietrza przypisano jako miarę promieniowania cieplnego. | Rozdziel zmienne fizyczne. |
+| WL44 | Wszystkie pomieszczenia opisano jako wymagające identycznego rozwiązania. | Uwzględnij przesłanki i przeznaczenie pomieszczenia. |
+| WL45 | Brak informacji o źródle narażenia nazwano jego wykluczeniem. | Zachowaj niewiadomą i potrzebę właściwej oceny. |
+| WL46 | Zgłoszenie urządzenia do przeglądu uznano za wykonany przegląd. | Rozdziel statusy. |
+| WL47 | Przepis szczególny odczytano bez powiązanych norm. | Oznacz konieczność dalszej weryfikacji. |
+| WL48 | Uczestnika proszono o zmianę ustawienia istniejącej instalacji. | Nie ingerować; przekazać sprawę właściwej osobie. |
+
+W 25 modelowych zgłoszeniach 18 określa miejsce, 15 źródło obserwacji, 12 oba. Oba: 48%; tylko miejsce: sześć; tylko źródło: trzy; żadne: cztery. Sporządź metrykę dwóch kart, nie wyznaczając parametrów instalacji. To kontrola dokumentacji, nie ocena zgodności. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ELI. [Dz.U. 2003 nr 169 poz. 1650, metryka i zmiany](https://eli.gov.pl/eli/DU/2003/1650/ogl), [tekst, §§ 25–37, s. 7–8](https://eli.gov.pl/api/acts/DU/2003/1650/text.pdf#page=7), PL.
@@ -187,5 +202,7 @@ W fikcyjnych 20 kartach 13 zawiera datę przeglądu, 12 potwierdzenie wykonania,
 11. ELI. [Ogólne przepisy BHP, § 29 części głównej](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL, odczyt 29.12.2026; porównanie z aktami zmieniającymi [6–9].
 
 12. ELI. [Ogólne przepisy BHP, §§ 35–37 części głównej, s. 8](https://eli.gov.pl/api/acts/DU/2003/1650/text.pdf#page=8), [tekst HTML](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), odczyt 29.12.2026 i porównanie zakresu zmian [6–9]. Recenzja BHP i prawna otwarte.
+
+13. ELI. [Ogólne przepisy BHP, §§ 32–34 części głównej](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), [skan s. 8](https://eli.gov.pl/api/acts/DU/2003/1650/text/O/D20031650.pdf#page=8), odczyt 29.12.2026. Pełny audyt prawny i ocena techniczna lokalu pozostają otwarte.
 
 <!-- subch-v2 -->
