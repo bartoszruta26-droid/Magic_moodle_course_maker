@@ -64,9 +64,28 @@ Karta końcowa: źródło, opis zadania, dostępne informacje, obserwacja, niezn
 
 [H5P: cztery pola stabilności i kontroli](h5p/03_05_cztery_pola_stabilnosci.h5p) — numerowana klikalna infografika, cztery wybierane etapy, animacja GIF i trzy zadania z indywidualnymi objaśnieniami. Alternatywa tekstowa: karty SM1–SM6. Pakiet content-only; pilotaż Moodle, renderowanie i dostępność pozostają otwarte.
 
+## Pracownia D. Adaptacja informacji sensorycznych i czas
+
+W badaniu Assländer i Peterki [3] uczestniczyło 14 zdrowych młodych osób. Badacze porównali sześć warunków laboratoryjnych i wykazali, że zmiana udziału informacji wzrokowej i proprioceptywnej w kontroli postawy miała dynamikę zależną od kierunku zmiany warunków. Dostosowanie między modalnościami przebiegało wolniej niż dostosowanie w obrębie jednej modalności. Nie oznacza to, że każde zachowanie w codziennym otoczeniu ma identyczny mechanizm. Wnioski dotyczą konkretnej próby i modelu; nie dostarczają uniwersalnego progu czasu reakcji ani testu określającego uszkodzenie.
+
+W pracowni analizujemy wyłącznie abstrakcyjną oś czasu. Podpis osi powinien rozdzielać moment zmiany warunku, moment obserwacji i zakres danych. Nie odtwarzamy doświadczenia na osobach.
+
+| Karta | Modelowy zapis | Rozwiązanie |
+|---|---|---|
+| SM7 | Sześć warunków uznano za sześć niezależnych grup. | Odróżnij warunki od liczby uczestników. |
+| SM8 | Wynik zdrowych młodych osób przedstawiono jako normę dla wszystkich pacjentów. | Zachowaj zakres populacji. |
+| SM9 | Dostrojenie informacji nazwano pomiarem samej siły mięśni. | Rozdziel model integracji i obserwację ruchu. |
+| SM10 | Kierunki zmiany warunków uznano za równoważne. | Wskaż asymetrię opisaną w badaniu. |
+| SM11 | Dwa odcinki wykresu mają inne okna obserwacji. | Nie porównuj bez podania czasu i jednostki. |
+| SM12 | Model użyto do rozpoznania konkretnego uszkodzenia. | Odrzuć nieuprawniony wniosek, zachowaj ograniczenia. |
+
+**Obliczenie:** dwie fikcyjne sekwencje A: 2, 4, 6; B: 6, 4, 2 w jednostkach umownych. Średnie są jednakowe (4), lecz pierwsza rośnie, a druga maleje. Średnia nie zachowuje kierunku zmiany. Zapisz trzy różnice między tym, co mierzy abstrakcyjny model, a twierdzeniem klinicznym. Dotychczasowa plansza H5P pozostaje uzupełnieniem.
+
 ## Bibliografia
 
 1. Panjabi MM. The stabilizing system of the spine. Part I. Function, dysfunction, adaptation, and enhancement. J Spinal Disord. 1992;5(4):383–389. [PMID 1490034](https://pubmed.ncbi.nlm.nih.gov/1490034/), [DOI](https://doi.org/10.1097/00002517-199212000-00001).
 2. Peterka RJ. Sensorimotor integration in human postural control. J Neurophysiol. 2002;88(3):1097–1118. [PMID 12205132](https://pubmed.ncbi.nlm.nih.gov/12205132/), [DOI](https://doi.org/10.1152/jn.2002.88.3.1097).
 
-EN, oba odczytane 29.12.2026, odsyłacze do źródeł bez reprodukcji procedur, ilustracji lub dokumentów. Recenzja i Moodle pozostają otwarte.
+3. Assländer L, Peterka RJ. Sensory reweighting dynamics in human postural control. J Neurophysiol. 2014;111(9):1852–1864. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC4044370/), EN, odczyt 29.12.2026.
+
+EN, źródła 1–2 odczytane 29.12.2026, odsyłacze do źródeł bez reprodukcji procedur, ilustracji lub dokumentów. Recenzja i Moodle pozostają otwarte.
