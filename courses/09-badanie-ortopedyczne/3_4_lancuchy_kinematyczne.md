@@ -126,6 +126,25 @@ Trzy spośród osiemnastu miar to 16,7% miar, a nie odsetek osób, które odnios
 
 W fikcyjnym modelu A, B i C liczą po 20 rekordów. Zmiany umownego wskaźnika wynoszą odpowiednio +4, +3 oraz +1. Kontrasty opisowe A−C = 3, B−C = 2, A−B = 1. Bez oszacowania niepewności nie deklarujemy istotności. Nie są to wyniki publikacji ani jednostki kliniczne. Uczestnik podpisuje porównanie, domenę, czas i niewiadome. Nie odtwarzamy ćwiczeń, nie badamy osób i nie ustalamy kwalifikacji do leczenia. H5P pozostaje powiązany.
 
+## 3.4.7. Pracownia G. Równowaga, poziom dowodu i punkty pomiaru
+
+Kang, Lee i Park [8] opisali randomizowane badanie 22 kobiet w średnim wieku z chorobą zwyrodnieniową kolana, po 11 w dwóch grupach. W przeciwieństwie do pracy [7] oceniano przede wszystkim parametry środka nacisku (COP, centre of pressure), a dodatkowo wskaźnik dynamicznej równowagi YBT. Po dziesięciu tygodniach wykazano różnice między grupami w części parametrów COP i wyniku YBT. Nie oznacza to automatycznie różnicy w częstości upadków, sile kontaktowej w stawie lub trwałości wyników. Autorzy wskazali, że obliczona wcześniej minimalna liczebność wynosiła 26, a nie przeprowadzono odległej obserwacji. Ograniczenia obejmują również niepełne zaślepienie i brak pomiarów mechanizmów wewnątrzstawowych. Jest to przykład komplementarnego, lecz nie rozstrzygającego źródła.
+
+### Stacja G1. Dopasowanie wniosku do miary
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| LK25 | Wynik COP opisano jako zmierzoną siłę kontaktową w stawie. | Nazwać rzeczywistą zmienną, nie przypisywać pomiaru mechanizmu. |
+| LK26 | Wynik zadania YBT przepisano jako liczbę unikniętych upadków. | Rozdzielić miarę wykonania zadania i zdarzenie kliniczne. |
+| LK27 | Liczbę planowaną 26 przedstawiono jako rzeczywistą próbę. | Zachować 22 uczestniczki i dwa przydziały po 11. |
+| LK28 | Grupową różnicę po programie uznano za trwałą poprawę. | Brak odległej obserwacji ogranicza wniosek. |
+| LK29 | Wyniki dwóch kończyn zapisano jako dwa niezależne zbiory uczestniczek. | Dane jednej osoby mogą być skorelowane; odróżnić jednostkę analizy od obserwacji. |
+| LK30 | Dwa badania o różnych domenach opisano jako wzajemnie sprzeczne. | Porównać populację, miary, kontrasty i czas zamiast samych etykiet. |
+
+### Stacja G2. Rachunek zakresu próby
+
+Zrekrutowano 22 z planowanych 26 osób, czyli około 84,6% minimalnej liczebności. Różnica wynosi cztery osoby; nie jest to liczba osób utraconych z obserwacji ani odsetek skuteczności. W fikcyjnym arkuszu oceny kursant opisuje populację, domenę, porównanie i czas, następnie zaznacza niewiadome. Punktujemy rozpoznanie jednostki analizy oraz właściwe ograniczenie wniosku. Nie odtwarzamy zadań ruchowych, nie wykonujemy pomiaru równowagi i nie ustalamy programu leczenia. Istniejące H5P pozostaje powiązane.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, Classification of Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints), EN.
@@ -138,5 +157,7 @@ W fikcyjnym modelu A, B i C liczą po 20 rekordów. Zmiany umownego wskaźnika w
 6. Witvrouw E, Danneels L, Van Tiggelen D, Willems TM, Cambier D. Open versus closed kinetic chain exercises in patellofemoral pain: a 5-year prospective randomized study. Am J Sports Med. 2004;32(5):1122–1130. [PMID 15262632](https://pubmed.ncbi.nlm.nih.gov/15262632/), DOI 10.1177/0363546503262187. EN, odsyłacze do abstraktów, odczyt 29.12.2026; bez reprodukcji procedur.
 
 7. Özüdoğru A, Gelecek N. Effects of closed and open kinetic chain exercises on pain, muscle strength, function, and quality of life in patients with knee osteoarthritis. Rev Assoc Med Bras. 2023;69(7):e20230164. [PMID 37466598](https://pubmed.ncbi.nlm.nih.gov/37466598/), [DOI](https://doi.org/10.1590/1806-9282.20230164), EN, odsyłacz do badania pierwotnego, bez reprodukcji protokołu.
+
+8. Kang J, Lee JY, Park IB. Open Versus Closed Kinetic Chain: Exercise Effects on Center of Pressure and Y-Balance in Middle-Aged Women with Knee Osteoarthritis—A Randomized Controlled Trial. Healthcare. 2025;13(17):2173. [DOI](https://doi.org/10.3390/healthcare13172173), [pełna publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC12428673/), EN, odsyłacz do badania pierwotnego; bez reprodukcji procedur i rycin.
 
 Odczyt 29.12.2026. Recenzja kliniczna i dydaktyczna oraz test Moodle otwarte.
