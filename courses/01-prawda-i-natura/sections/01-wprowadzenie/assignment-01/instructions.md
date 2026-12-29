@@ -215,6 +215,18 @@ W modelowym sporze osoba A twierdzi, że wystarczy powtórzyć krążącą infor
 
 Przed oddaniem zaznacz w swoim tekście jednym sposobem przesłanki opisowe, innym normatywne, a osobno wnioski. Sprawdź, czy podano identyfikowalny odsyłacz przy każdym istotnym powołaniu się na dokument, a parafrazy nie oznaczono jako cytatu. W wersji dostępnej możesz stosować litery O, N, W zamiast kolorów. Usuń oznaczenia przed oddaniem, jeżeli prowadzący tego wymaga, zachowując jasną strukturę argumentacji. To niewiążąca karta pomocnicza w ramach dotychczasowych kryteriów; nie zmienia objętości pracy, terminów lub punktacji. Oba źródła odczytano 27.12.2026, EN; linki bez reprodukcji. Wcześniejszy H5P pozostaje powiązany z warsztatem, a powyższe karty są jego rozszerzeniem.
 
+## Pracownia V – trzy decyzje przed złożeniem eseju
+
+W [interaktywnej mapie przygotowania eseju](h5p/przygotowanie_eseju.h5p) rozszerzono informację zwrotną dla dziewięciu odpowiedzi. Porównaj sytuację fikcyjną, zapis przypisu i rozbieżną regułę oceniania.
+
+| Decyzja | Wzorzec rozumowania |
+|---|---|
+| Ochrona prywatności | Wybierz fikcyjny przypadek o porównywalnej złożoności; oceniaj argument, a nie osobiste wyznania. |
+| Parafraza | Zapisz własne sformułowanie, autora i identyfikowalny fragment dokumentu. |
+| Niejasna reguła | Oblicz 60 − 50 = 10 punktów różnicy. Zgłoś rozbieżność prowadzącemu przed publikacją, bez zmieniania progu. |
+
+Uczestnik przygotowuje jedną kartę autokorekty: zdanie pierwotne, wersja poprawiona, powód korekty. Dołącza źródło tylko tam, gdzie jest wymagane, i nie wpisuje danych osób rzeczywistych. Karta jest opcjonalną pomocą, nie nowym warunkiem zaliczenia. Tabela stanowi alternatywę tekstową dla interakcji. Renderowanie pozostaje do sprawdzenia.
+
 ## Uzgodnienia dla prowadzącego (przed publikacją)
 
 | Pole | Rozbieżność lub status | Wymagane uzgodnienie |
