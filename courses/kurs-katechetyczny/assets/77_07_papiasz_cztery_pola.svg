@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-labelledby="title desc">
+<title id="title">Cztery pola źródła w HE III.39</title>
+<desc id="desc">P: zachowane pismo Euzebiusza. G: przytoczone głosy Ireneusza i Papiasza. D: deklarowane drogi informacji, w tym pośredni przekaz. W: wniosek Euzebiusza o dwóch wzmiankach. Oddzielamy źródło od wniosku.</desc>
+<rect width="600" height="320" fill="#f3f6fa"/>
+<rect x="12" y="12" width="576" height="296" rx="14" fill="#ffffff"/>
+<g font-family="sans-serif" fill="#172f47">
+<rect x="22" y="24" width="270" height="122" rx="12" fill="#dbeafe" stroke="#3178aa"/>
+<text x="34" y="52" font-size="24" font-weight="bold">P • Pismo</text>
+<text x="34" y="82" font-size="17">HE III.39</text>
+<text x="34" y="110" font-size="15">Zachowany tekst Euzebiusza</text>
+<rect x="308" y="24" width="270" height="122" rx="12" fill="#fef3c7" stroke="#98600e"/>
+<text x="320" y="52" font-size="24" font-weight="bold">G • Głos</text>
+<text x="320" y="82" font-size="17">Ireneusz / Papiasz</text>
+<text x="320" y="110" font-size="15">Przypisana wypowiedź</text>
+<rect x="22" y="162" width="270" height="122" rx="12" fill="#dcfce7" stroke="#21753d"/>
+<text x="34" y="190" font-size="24" font-weight="bold">D • Droga</text>
+<text x="34" y="220" font-size="17">Pośredni przekaz</text>
+<text x="34" y="248" font-size="15">Nie dopisuj spotkania</text>
+<rect x="308" y="162" width="270" height="122" rx="12" fill="#ede9fe" stroke="#654ca1"/>
+<text x="320" y="190" font-size="24" font-weight="bold">W • Wniosek</text>
+<text x="320" y="220" font-size="17">Dwie wzmianki o Janie</text>
+<text x="320" y="248" font-size="15">Interpretacja ≠ tekst źródła</text>
+</g>
+<path d="M22 298H578" stroke="#172f47" stroke-width="3"/>
+</svg>
