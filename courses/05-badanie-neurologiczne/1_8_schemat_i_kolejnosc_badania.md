@@ -1113,6 +1113,23 @@ Uczestnik powinien ocenić, czy potrafi:
 
 ---
 
+## 29. Pracownia dokumentacyjna: zgodność ocen nie jest jednolitością wszystkich składników
+
+Lyden i wsp. [18] analizowali zgodność użytkowników materiałów certyfikacyjnych NIHSS. Zebrano odpowiedzi 8214 oceniających, w tym 7419 korzystających z internetu i 795 uczestniczących w innych formach. Dla 15 pozycji skali autorzy odnotowali różną zgodność między oceniającymi: dwie pozycje miały niską, jedenaście umiarkowaną, a dwie wysoką zgodność według przyjętej klasyfikacji kappa. Ocena dotyczyła materiału szkoleniowego i określonego sposobu analizy, nie ogólnej trafności rozpoznawania choroby. Współczynnik kappa zależy także od rozkładu kategorii. Zgodność całkowitego wyniku i zgodność pojedynczych elementów należy rozpatrywać osobno. Nie odtwarzamy skali ani procedur klinicznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| NS1 | Wynik sumaryczny obu kart jest jednakowy. | Sprawdź również zgodność składowych. |
+| NS2 | Brak oceny wpisano jako wynik prawidłowy. | Zachowaj status nieocenione i znaną przyczynę. |
+| NS3 | Wysoki poziom zgodności uznano za pewność rozpoznania. | Rozdziel zgodność i trafność. |
+| NS4 | 8214 oceniających nazwano 8214 pacjentami. | Zachowaj jednostkę obserwacji. |
+| NS5 | Wyniki dwóch różnych narzędzi porównano bez wersji i warunków. | Oznacz brakujące dane; nie deklaruj równoważności. |
+| NS6 | Ukończenie ćwiczenia nazwano certyfikacją kliniczną. | Nie zastępuje wymaganego szkolenia i uprawnień. |
+
+W abstrakcyjnym modelu A ma wartości 1, 2, 3, a B wartości 2, 1, 3. Obie sumy wynoszą 6, lecz dwie składowe różnią się. To fikcyjna tablica liczb, nie punktacja NIHSS. Uczestnik dokumentuje oddzielnie zakres, status, źródło i warunki porównania. 
+
+[H5P: cztery pola kolejności badania](h5p/01_08_cztery_pola_kolejnosci_badania.h5p): klikalna infografika, ręcznie wybierane etapy, GIF, trzy pytania z objaśnieniami. Alternatywa: NS1–NS6. Pakiet content-only; bez badania osób. Import i renderowanie wymagają testu.
+
 ## Bibliografia i źródła do dalszej nauki
 
 1. Bickley LS, Szilagyi PG, Hoffman RM, Soriano RP. *Bates' Guide to Physical Examination and History Taking*. 13th ed. Philadelphia: Wolters Kluwer; 2021. Informacje o badaniu neurologicznym i organizacji badania: https://shop.lww.com/Bates--Guide-to-Physical-Examination-and-History-Taking/p/9781975149821
@@ -1147,6 +1164,8 @@ Uczestnik powinien ocenić, czy potrafi:
 
 16. Glasgow Coma Scale. [Recording the GCS](https://www.glasgowcomascale.org/recording-gcs/), [FAQ](https://www.glasgowcomascale.org/faq/) i [GCS Aid](https://www.glasgowcomascale.org/gcs-aid/). EN, odczyt 26.12.2026.
 17. National Institute for Health and Care Excellence. [Head injury: assessment and early management, NG232](https://www.nice.org.uk/guidance/ng232/chapter/Recommendations). 2023 z aktualizacjami, §1.9; EN, odczyt 26.12.2026. Kontekst szpitalnej obserwacji urazu głowy.
+
+18. Lyden P, Raman R, Liu L, et al. National Institutes of Health Stroke Scale certification is reliable across multiple venues. Stroke. 2009;40(7):2507–2511. [PMID 19520998](https://pubmed.ncbi.nlm.nih.gov/19520998/), doi:10.1161/STROKEAHA.108.532069. EN, abstrakt odczytano 29.12.2026.
 
 ### Uwagi do korzystania ze źródeł
 
