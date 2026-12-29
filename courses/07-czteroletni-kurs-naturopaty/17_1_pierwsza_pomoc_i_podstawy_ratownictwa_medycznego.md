@@ -154,6 +154,25 @@ W opracowaniu ERC 2025 *Systems Saving Lives* [10] działania edukacyjne są cz�
 
 12/15 = 80% badań dotyczących warunków pozaszpitalnych. Nie jest to odsetek zdarzeń ani przeżycia. W fikcyjnym modelu uczestnik zapisuje miarę, jednostkę, zakres i pewność dowodów. Nie wykonuje się telefonów, czynności ratowniczych na osobach ani ćwiczeń z rzeczywistym sprzętem. W faktycznym zagrożeniu życia należy bezzwłocznie wezwać właściwą pomoc. H5P pozostaje powiązany.
 
+## 11. Pracownia F. Rejestry i mianowniki wyników ratownictwa
+
+Wytyczne ERC 2025 dotyczące epidemiologii [12] wskazują na znaczenie rejestrów pozwalających odróżniać częstość zdarzeń, organizację systemu oraz wyniki opieki, a także późniejsze funkcjonowanie osób, które przeżyły. Prospektywne badanie rejestrowe EuReCa THREE [13] obejmowało dane z 28 państw, zbierane od września do listopada 2022 r. Potwierdzono 45 251 pozaszpitalnych zatrzymań krążenia, spośród których 32 033 objęto resuscytacją rozpoczętą lub kontynuowaną przez zespoły ratownictwa. Wynik przywrócenia spontanicznego krążenia (ROSC), przetrwanie zdarzenia do przekazania opieki oraz przeżycie ogółem to różne punkty końcowe. Nie należy przenosić wyniku z podgrupy objętej określonym działaniem na wszystkie zdarzenia ani wyciągać z obserwacyjnego rejestru gwarancji skutku indywidualnego.
+
+### Stacja F1. Sześć kart interpretacji rejestru
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PR17-19 | Liczbę wszystkich potwierdzonych zdarzeń uznano za liczebność grupy objętej resuscytacją przez zespół. | Zachować odrębne mianowniki i definicje. |
+| PR17-20 | ROSC utożsamiono z przeżyciem do wypisu. | Rozpoznać różne punkty końcowe. |
+| PR17-21 | Trzymiesięczną obserwację nazwano roczną. | Zaznaczyć rzeczywisty okres zbierania danych. |
+| PR17-22 | Liczbę państw uznano za gwarancję pełnego pokrycia populacji Europy. | Sprawdzić zasięg rejestracji i kompletność. |
+| PR17-23 | Wynik obserwacyjny przedstawiono jako prognozę dla konkretnej osoby. | Nie utożsamiać danych grupowych z indywidualnym rokowaniem. |
+| PR17-24 | Przeżycie nazwano bezpośrednim pomiarem jakości życia. | Zachować rozróżnienie domen i okresów obserwacji. |
+
+### Stacja F2. Rachunek zakresu
+
+32 033/45 251 ≈ 70,8% potwierdzonych zdarzeń objęto wspomnianym działaniem zespołów. To udział określonej kategorii rejestru, nie wskaźnik przeżycia. Sporządź metrykę: populacja, okres, licznik, mianownik, punkt końcowy i niewiadome. Obliczenie punktujemy oddzielnie od określenia zakresu. Nie kontaktujemy się ze służbami, nie wykonujemy zabiegów, nie obsługujemy urządzeń ani nie wykorzystujemy danych osób. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. European Resuscitation Council. Guidelines 2025 [Internet]. 2025 [dostęp 24.12.2026]. https://www.erc.edu/science-research/guidelines/guidelines-2025
@@ -170,5 +189,8 @@ W opracowaniu ERC 2025 *Systems Saving Lives* [10] działania edukacyjne są cz�
 
 10. Semeraro F, Schnaubelt S, Olasveengen TM, et al. European Resuscitation Council Guidelines 2025 System Saving Lives. Resuscitation. 2025;215 Suppl 1:110821. [PMID 41117570](https://pubmed.ncbi.nlm.nih.gov/41117570/), DOI 10.1016/j.resuscitation.2025.110821.
 11. Ko YC, Lee TY, Hsieh MJ, et al. The impact of system performance improvement on patients with cardiac arrest: An updated systematic review. Am J Emerg Med. 2025;97:26–34. [PMID 40674972](https://pubmed.ncbi.nlm.nih.gov/40674972/), [DOI](https://doi.org/10.1016/j.ajem.2025.07.019). EN, odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+12. Baldi E, Wnent J, Caputo ML, et al. European Resuscitation Council Guidelines 2025 Epidemiology in Resuscitation. Resuscitation. 2025;215 Suppl 1:110733. [PMID 41117565](https://pubmed.ncbi.nlm.nih.gov/41117565/), DOI 10.1016/j.resuscitation.2025.110733.
+13. EuReCa-THREE Collaborator Group. [European registry of cardiac arrest study THREE – EMS response time influence on outcome in Europe](https://pubmed.ncbi.nlm.nih.gov/40633749/). 2025, EN, abstrakt badania pierwotnego. Odczyt obu źródeł 29.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 **Bramka jakości:** sprawdzenie przez instruktora zgodności z aktualnym algorytmem ERC/Polskiej Rady Resuscytacji, przygotowanie scenariuszy i fantomów, niezależna recenzja oraz próba importu do Moodle pozostają do wykonania. Nie przeprowadzono zajęć z rzeczywistymi pacjentami.
