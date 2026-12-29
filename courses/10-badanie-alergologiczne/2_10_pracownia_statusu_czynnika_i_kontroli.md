@@ -66,6 +66,21 @@ Motosue i wsp. [4] analizowali amerykańskie dane administracyjne dotyczące kon
 
 W fikcyjnym modelu 20 osób zarejestrowano po wypisie; siedem ma kontakt odnotowany do końca pierwszego okresu, dodatkowe cztery w drugim. Przy wspólnym mianowniku i kompletnych danych 7/20 = 35%, 11/20 = 55%. To dwie wartości skumulowane z różnych okresów, nie opis badania. Nie klasyfikujemy osób i nie ustalamy leczenia. H5P pozostaje powiązany.
 
+## Stacja M. Rozbieżności dokumentów między systemami
+
+W retrospektywnym badaniu dotyczącym zapisów alergii na leki w dwóch systemach ochrony zdrowia w Madrycie [5] uwzględniono 223 osoby z dokumentacją z 2022 r. U 94 zapis znajdował się wyłącznie w systemie szpitalnym, u 36 wyłącznie w systemie podstawowej opieki, a u 88 w obu. U pięciu osób informacja występowała jedynie w tekście swobodnym. Odróżniamy zatem obecność rekordu w konkretnym systemie, jego kompletność i zgodność treści. Nie przyjmujemy, że brak ustrukturyzowanej pozycji oznacza brak wcześniejszej reakcji. Badanie nie dotyczy wyłącznie anafilaksji i jego liczebności nie są liczbami epizodów anafilaksji. W odniesieniu do wywiadu ćwiczymy zachowanie pochodzenia i wersji informacji, nie wybieramy samodzielnie prawdziwego rekordu ani nie modyfikujemy rzeczywistych danych medycznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AW43 | W obu systemach znajduje się wpis, więc uznano zgodność szczegółów. | Obecność w obu nie dowodzi identycznej treści. |
+| AW44 | Brak wpisu w jednej bazie nazwano potwierdzeniem braku alergii. | Zachowaj status informacji i źródło. |
+| AW45 | Tekst swobodny pominięto z powodu innego formatu. | Oznacz odrębne źródło; nie usuwaj informacji bez oceny. |
+| AW46 | 223 osoby nazwano 223 epizodami anafilaksji. | Nie zmieniaj jednostki i zakresu badania. |
+| AW47 | Sprzeczne opisy połączono w pozornie pewną wersję. | Zachowaj oba i wskaż potrzebę właściwego wyjaśnienia. |
+| AW48 | Uzupełnienie rejestru opóźnia pomoc w aktualnym zagrożeniu. | Natychmiast wezwać 112/999. |
+
+94 + 36 + 88 + 5 = 223. Wśród tej próby odsetek osób z zapisami w obu systemach wyniósł 88/223 ≈ 39,5%. Nie jest to miara zgodności merytorycznej. Przygotuj dwie fikcyjne metryki tego samego identyfikatora epizodu, ze źródłem, datą i nieustalonymi polami. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Emergency Management of Anaphylaxis Due to an Unknown Trigger: An 8-Year Follow-Up Study in Canada](https://pubmed.ncbi.nlm.nih.gov/30476682/), PMID 30476682, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez odtwarzania procedur; recenzja i Moodle otwarte.
@@ -75,3 +90,5 @@ W fikcyjnym modelu 20 osób zarejestrowano po wypisie; siedem ma kontakt odnotow
 3. Acquisto NM, Bodkin RP, Vabishchevich Y, et al. Epinephrine autoinjector prescribing following anaphylaxis presentation to the emergency department. Allergy Asthma Proc. 2023;44(4):283–290. [PMID 37480198](https://pubmed.ncbi.nlm.nih.gov/37480198/), doi:10.2500/aap.2023.44.230023, EN, abstrakt odczytano 29.12.2026. Wykorzystano wyłącznie informacje o skierowaniach i kontroli; bez omawiania farmakoterapii. Recenzja kliniczna otwarta.
 
 4. Motosue MS, Bellolio MF, Van Houten HK, et al. Temporal Trends in Epinephrine Dispensing and Allergy/Immunology Follow-up Among Emergency Department Anaphylaxis Patients in the United States, 2005–2014. J Allergy Clin Immunol Pract. 2017;5(5):1272–1279.e1. [PMID 28756081](https://pubmed.ncbi.nlm.nih.gov/28756081/), doi:10.1016/j.jaip.2017.06.009, EN, abstrakt odczytano 29.12.2026. Wykorzystano informacje o kontroli, bez omawiania farmakoterapii. Recenzja kliniczna otwarta.
+
+5. [Discrepancies and Quality of Medication Allergy Documentation Between Primary Care and Hospital Information Systems: A Retrospective Cohort Study](https://pubmed.ncbi.nlm.nih.gov/42653755/), PMID 42653755, EN, abstrakt odczytano 29.12.2026. Odsyłacz do analizy dokumentacji, nie instrukcja kliniczna.
