@@ -1017,6 +1017,21 @@ Diagnostyka endokrynologiczna wymaga zintegrowanego podejścia. Badania laborato
 
 Najważniejszym standardem jest dobór badania do pytania klinicznego, rozpoznawanie ograniczeń metody, krytyczna ocena wyników niespójnych oraz ochrona pacjenta przed niepotrzebnymi procedurami. W stanach nagłych bezpieczeństwo i szybkie postępowanie mają pierwszeństwo przed planową diagnostyką.
 
+## 1.5.27. Pracownia porównawcza: podatność metody na interferencję
+
+Ylli i wsp. [15] przeprowadzili badanie prospektywne u 13 dorosłych, porównując oznaczenia parametrów związanych z tarczycą na czterech platformach analitycznych. W określonych warunkach badania ekspozycji na biotynę wykazano zmiany wyników TSH, fT4 i TT3 dla jednej z platform immunochemicznych oraz zaniżony wynik tyreoglobuliny dla innej użytej metody. Nie każdy parametr oznaczano każdą platformą. Zatem wynik porównania zależy zarówno od analitu, jak i technologii oznaczenia. Nie oznacza to, że każda rozbieżność jest interferencją biotyny ani że można wyznaczyć jedną regułę korekty dla wszystkich laboratoriów. Nie odtwarzamy protokołu ekspozycji, nie zmieniamy sposobu przyjmowania leków lub suplementów i nie modyfikujemy leczenia w reakcji na modelowe dane.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| IM1 | Cztery platformy nazwano czterema pełnymi kompletami wszystkich analitów. | Sprawdź matrycę analit–metoda. |
+| IM2 | Wynik z jednej platformy skorygowano wzorem opracowanym dla innej. | Nie przenoś korekt bez walidacji. |
+| IM3 | Zmianę odczytu utożsamiono z biologiczną zmianą stężenia. | Rozdziel zmianę pomiarową i biologiczną. |
+| IM4 | Niewymienioną metodę opisano jako niepodatną na interferencję. | Nie wnioskuj z braku danych. |
+| IM5 | Z 13 uczestników wyprowadzono częstość interferencji w populacji. | To wybrana próba badawcza, nie próba populacyjna. |
+| IM6 | Fikcyjna rozbieżność zostaje użyta jako podstawa zmiany leczenia. | Potrzebna właściwa weryfikacja laboratoryjna i kliniczna. |
+
+W abstrakcyjnym modelu 20 rekordów porównań ma 14 zapisów wersji metody, 15 identyfikatorów analitu, 11 oba. Kompletność obu: 55%; tylko metoda: trzy; tylko analit: cztery; żadne: dwa. Sporządź metrykę dwóch rekordów, bez obliczania indywidualnych korekt. Współczynnik kompletności nie mierzy zdolności rozpoznawania interferencji. [H5P: interferencja analityczna](h5p/01_05_interferencja_analityczna.h5p) pozostaje powiązany.
+
 ## Bibliografia i źródła do dalszej nauki
 
 1. Li D, Ferguson A, Cervinski MA, Lynch KL, Kyle PB. AACC Guidance Document on Biotin Interference in Laboratory Tests. *J Appl Lab Med*. 2020;5(3):575–587. doi:10.1093/jalm/jfz010. Dostęp: https://academic.oup.com/jalm/article/5/3/575/5700349
@@ -1034,5 +1049,7 @@ Najważniejszym standardem jest dobór badania do pytania klinicznego, rozpoznaw
 
 13. FDA. [Biotin Interference with Troponin Lab Tests](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference), EN, dostęp 26.12.2026.
 14. American Diabetes Association. [Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes), Diabetes Care 2027;50(Suppl 1), EN. Aktualniejsza edycja niż [2], dostęp 26.12.2026.
+
+15. Ylli D, Soldin SJ, Stolze B, et al. Biotin interference in assays for thyroid hormones, thyrotropin and thyroglobulin. Thyroid. 2021;31(8):1160–1170. [PMID 34042535](https://pubmed.ncbi.nlm.nih.gov/34042535/), doi:10.1089/thy.2020.0866. EN, abstrakt odczytano 29.12.2026.
 
 **Uwaga bibliograficzna:** przed wykorzystaniem rozdziału w procedurze klinicznej należy sprawdzić aktualność wytycznych, charakterystyki konkretnego testu, zakresów referencyjnych i lokalnych zasad laboratorium. Wytyczne przytoczone w bibliografii ilustrują zasady diagnostyczne; nie zastępują aktualnych zaleceń krajowych ani indywidualnej decyzji klinicznej.
