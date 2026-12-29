@@ -111,6 +111,21 @@ Takacs i wsp. [5] badali odtwarzalność parametrów środka nacisku w dwóch te
 
 **Rachunek:** dla modelowych różnic 1, −1, 3, −3 średnia wynosi 0, natomiast średnia wartości bezwzględnych wynosi 2 jednostki umowne. Przeciwne znaki mogą ukryć rozrzut. Nie są to dane [5], wskaźnik MDC ani wartości referencyjne. Kursant zapisuje metodę, zmienną, jednostkę, moment obserwacji i granicę wniosku. H5P pozostaje powiązany.
 
+## Pracownia G. Wysoka odtwarzalność a wielkość różnic
+
+Dobberke i wsp. [6] uwzględnili 156 osób w wieku co najmniej 75 lat uczestniczących w rehabilitacji kardiologicznej. W jednym z badanych warunków ICC dla długości drogi środka nacisku oraz średniej prędkości wynosił 0,95, dla pola elipsy 0,88. W drugim warunku wartości ICC wynosiły co najmniej 0,95 dla wszystkich trzech zmiennych, mimo większych różnic bezwzględnych między terminami. To ilustruje, że miary względnej odtwarzalności i wielkości różnic nie są zamienne. Jednostki drogi, prędkości oraz powierzchni są odmienne. Wyniki nie stanowią norm dla wszystkich pacjentów, progów bezpiecznego wysiłku ani walidacji indywidualnej oceny przyczyny zaburzonej stabilności. Nie odtwarzamy warunków badania.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| SM25 | ICC 0,95 utożsamiono z różnicą 0,05 jednostki. | To bezwymiarowa miara, nie błąd bezwzględny. |
+| SM26 | Większy ICC uznano za dowód mniejszych różnic pomiarowych. | Odczytać również miary bezwzględne. |
+| SM27 | Wartość pola elipsy wpisano z jednostką długości. | Zachować wymiar powierzchni i właściwą jednostkę. |
+| SM28 | Wyniki starszych osób w rehabilitacji kardiologicznej przeniesiono na młodzież. | Zachować zakres populacji. |
+| SM29 | Odczyt zmiany między terminami przedstawiono jako wynik terapii. | Rozpoznać cel badania odtwarzalności. |
+| SM30 | Przy brakującej informacji o warunkach porównano wartości bez zastrzeżeń. | Zachować metrykę i niewiadomą. |
+
+**Rachunek:** dla dwóch fikcyjnych różnic długości 10 i 20 jednostek umownych druga jest dwukrotnie większa. Nie wynika z tego dwukrotnie gorsza odtwarzalność ICC ani kliniczne pogorszenie. Zapisz typ wielkości, jednostkę, moment obserwacji i zakres interpretacji. Nie wykonujemy badań postawy ani prób ograniczających informacje sensoryczne. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Panjabi MM. The stabilizing system of the spine. Part I. Function, dysfunction, adaptation, and enhancement. J Spinal Disord. 1992;5(4):383–389. [PMID 1490034](https://pubmed.ncbi.nlm.nih.gov/1490034/), [DOI](https://doi.org/10.1097/00002517-199212000-00001).
@@ -121,5 +136,7 @@ Takacs i wsp. [5] badali odtwarzalność parametrów środka nacisku w dwóch te
 4. Pardo-Ibáñez A, Bermejo JL, Gandia S, et al. Sensory Reweighting During Bipedal Quiet Standing in Adolescents. Motor Control. 2020;24(3):383–396. [PMID 32413840](https://pubmed.ncbi.nlm.nih.gov/32413840/), EN, odczyt 29.12.2026, bez reprodukcji procedur.
 
 5. Takacs J, Carpenter MG, Garland SJ, Hunt MA. Test re-test reliability of centre of pressure measures during standing balance in individuals with knee osteoarthritis. Gait Posture. 2014;40(1):270–273. [PMID 24746407](https://pubmed.ncbi.nlm.nih.gov/24746407/), doi:10.1016/j.gaitpost.2014.03.016. EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego bez reprodukcji procedur.
+
+6. Dobberke J, Baritello O, Hadzic M, Völler H, Eichler S, Salzwedel A. Test-retest reliability of center of pressure measures for postural control assessment in older cardiac patients. Gait Posture. 2022;92:359–363. [PMID 34920361](https://pubmed.ncbi.nlm.nih.gov/34920361/), doi:10.1016/j.gaitpost.2021.12.011. EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji procedury.
 
 EN, źródła 1–2 odczytane 29.12.2026, odsyłacze do źródeł bez reprodukcji procedur, ilustracji lub dokumentów. Recenzja i Moodle pozostają otwarte.
