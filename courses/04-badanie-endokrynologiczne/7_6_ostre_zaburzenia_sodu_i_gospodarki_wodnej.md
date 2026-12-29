@@ -1332,3 +1332,31 @@ W obszarze zaburzeń sodu część zaleceń opiera się na badaniach obserwacyjn
 15. Każdy pacjent z drgawkami, śpiączką, wstrząsem, szybko zmieniającym się sodem lub ciężką hipernatremią wymaga pilnej eskalacji opieki.
 
 **Wniosek praktyczny:** w zaburzeniach sodu nie leczy się wyłącznie liczby. Leczy się pacjenta, mechanizm zaburzenia, objawy i przyczynę, jednocześnie kontrolując tempo zmian toniczności. Najważniejsze elementy bezpieczeństwa to prawidłowa klasyfikacja, ocena neurologiczna, kontrola diurezy, częste pomiary sodu, ochrona przed nadmierną korekcją i jasny podział odpowiedzialności w zespole.
+
+## 32. Pracownia danych. Rzadkie zdarzenie i wybór mianownika
+
+George i wsp. [13] przeanalizowali retrospektywnie 1490 hospitalizowanych osób z ciężką hiponatremią; 295 osób miało wykonane obrazowanie MR mózgu w trakcie lub po przyjęciu. W opisach obrazowania stwierdzono cechy demielinizacji osmotycznej u dziewięciu osób, w tym osiem nowych zdarzeń. U siedmiu spośród tych ośmiu dokumentacja wykazywała epizod szybkiej korekcji przed obrazowaniem. MacMillan i wsp. [14] opisali szerszą kohortę 22 858 hospitalizacji z hiponatremią, w której odnotowano 12 przypadków ODS. Różne kryteria włączenia, dostępność obrazowania i definicje wyniku nie pozwalają zestawić tych proporcji jako dowodu wyższości jednej strategii leczenia. Dane obserwacyjne nie zastępują zaleceń klinicznych.
+
+### 32.1. Stacja sześciu kart
+
+| Karta | Modelowy błąd interpretacyjny | Korekta |
+|---|---|---|
+| SN01 | 295 osób przedstawiono jako całą kohortę. | To podzbiór z obrazowaniem. |
+| SN02 | Dziewięć wyników obrazowania nazwano dziewięcioma nowymi zdarzeniami. | Rozróżnij wszystkie opisane i osiem nowych zdarzeń. |
+| SN03 | Siedem z ośmiu uznano za odsetek całej kohorty. | Mianownik dotyczy nowych przypadków ODS. |
+| SN04 | Brak MR potraktowano jako wykluczenie ODS. | Brak badania nie jest wynikiem ujemnym. |
+| SN05 | 12/22 858 i 8/1490 porównano bez kryteriów włączenia. | Najpierw porównaj populację, jednostkę i metodę wykrywania. |
+| SN06 | Rzadkość zdarzenia uznano za zgodę na dowolną korekcję. | Nie wyprowadzaj decyzji terapeutycznych z samej częstości. |
+
+### 32.2. Zadanie rachunkowe
+
+8/1490 ≈ 0,54%; 12/22 858 ≈ 0,05%; 295/1490 ≈ 19,8%. Każda liczba odpowiada innemu zakresowi obserwacji. W szczególności 8/295 nie jest częstością w całej kohorcie. Zapisz jednostkę analizy, sposób wykrywania i ograniczenie danych. Nie jest to kalkulator ryzyka indywidualnego ani harmonogram korekcji sodu. W razie rzeczywistych nagłych zaburzeń świadomości lub drgawek należy wezwać pilną pomoc 112/999.
+
+**Interakcja do pilotażu:** [Cztery pola interpretacji kohorty sodowej](h5p/07_06_cztery_pola_interpretacji_kohorty_sodowej.h5p) — klikana infografika, cztery etapy, animacja bez zapętlenia, tekstowa alternatywa i trzy pytania z objaśnieniami. Autorskie materiały graficzne oparte na syntetycznej strukturze danych, bez wizerunków pacjentów. Import i renderowanie w Moodle pozostają do sprawdzenia.
+
+**Uzupełnienie bibliografii:**
+
+13. George JC, Zafar W, Bucaloiu ID, Chang AR. Risk Factors and Outcomes of Rapid Correction of Severe Hyponatremia. Clin J Am Soc Nephrol. 2018;13(7):984–992. [PMID 29871886](https://pubmed.ncbi.nlm.nih.gov/29871886/), doi:10.2215/CJN.13061117.
+14. MacMillan TE, Shin S, Topf J, et al. Osmotic Demyelination Syndrome in Patients Hospitalized with Hyponatremia. NEJM Evid. 2023;2(4):EVIDoa2200215. [PMID 38320046](https://pubmed.ncbi.nlm.nih.gov/38320046/), doi:10.1056/EVIDoa2200215.
+
+Odczyt 29.12.2026; EN, odsyłacze do badań pierwotnych. Niezależna recenzja endokrynologiczna i nefrologiczna nadal wymagana.
