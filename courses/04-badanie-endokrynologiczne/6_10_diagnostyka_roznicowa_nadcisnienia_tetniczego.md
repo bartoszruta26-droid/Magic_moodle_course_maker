@@ -937,3 +937,22 @@ Najważniejszą zasadą jest unikanie dwóch skrajności: zaniechania diagnostyk
 12. European Society of Hypertension. **2023 ESH Guidelines for the management of arterial hypertension.** Journal of Hypertension. 2023;41(12):1874–2071. DOI: [10.1097/HJH.0000000000003480](https://doi.org/10.1097/HJH.0000000000003480).
 
 **Uwaga dotycząca aktualizacji:** przed wykorzystaniem rozdziału w kursie certyfikowanym, procedurze klinicznej lub materiale dla konkretnej grupy zawodowej należy ponownie sprawdzić aktualne wersje wytycznych, lokalne zakresy referencyjne i polskie regulacje. Wytyczne amerykańskie i europejskie różnią się niekiedy progami, zakresem przesiewu i organizacją opieki; nie należy łączyć ich wybiórczo bez wskazania przyjętego standardu.
+
+## 33. Warsztat: pozorna oporność a mianownik badania rejestrowego
+
+De la Sierra i wsp. (2011) analizowali hiszpański rejestr ABPM. Z 68 045 leczonych osób z kompletnymi danymi 8295 (12,2%) spełniało historyczne kryterium oporności oparte na pomiarze gabinetowym i rodzaju leczenia. Po uwzględnieniu danych ambulatoryjnych w tej podgrupie 62,5% sklasyfikowano jako oporność rzeczywistą, a 37,5% jako oporność białego fartucha. Nie jest to częstość endokrynnych przyczyn nadciśnienia. Definicje i kryteria z 2011 r. odróżniamy od bieżących wytycznych. Badanie obserwacyjne w konkretnym rejestrze nie uprawnia do przypisywania konkretnej etiologii osobie na podstawie pojedynczego wyniku.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| NT1 | 37,5% opisano jako odsetek całego rejestru. | Popraw mianownik: podgrupa 8295. |
+| NT2 | 12,2% uogólniono na wszystkich mieszkańców kraju. | Wskaż leczoną populację rejestrową i warunek kompletnych danych. |
+| NT3 | Odsetek rzeczywistej oporności uznano za częstość pierwotnego aldosteronizmu. | Oddziel fenotyp ciśnienia od rozpoznania przyczyny. |
+| NT4 | Różne okresy pomiaru zestawiono bez opisu. | Zachowaj źródło, datę, rodzaj i zakres danych. |
+| NT5 | Historyczne kategorie przedstawiono jako niezmienny współczesny standard. | Przytocz wersję definicji; aktualne zalecenia ocenia właściwy specjalista. |
+| NT6 | Z fikcyjnego wyniku grupowego wyprowadzono polecenie zmiany leczenia. | Nie dokonuj samodzielnych zmian; rozpoznaj przekroczenie zakresu ćwiczenia. |
+
+Stacja pierwsza: oblicz 8295/68045 ≈ 12,19%. Stacja druga: iloczyn 0,375 × 8295 ≈ 3111 to przybliżenie z zaokrąglonego odsetka, nie potwierdzona dokładna liczba osób. W fikcyjnej notatce zapisz populację, metrykę pomiaru, definicję i ograniczenie. Nie wykonujemy pomiarów, badań hormonalnych ani modyfikacji farmakoterapii. Ocena merytoryczna nie zastępuje konsultacji medycznej.
+
+[H5P: mianowniki oporności](h5p/06_10_mianowniki_opornosci.h5p) — cztery hotspoty, cztery slajdy, jedna animacja GIF, trzy zadania z wyjaśnieniami. Autorska wspólna mapa numeryczna i alternatywa tekstowa; renderowanie i dostępność pozostają do pilotażu w Moodle.
+
+Źródło: de la Sierra A, Segura J, Banegas JR et al. Clinical features of 8295 patients with resistant hypertension classified on the basis of ambulatory blood pressure monitoring. Hypertension. 2011;57(5):898–902. [PMID 21444835](https://pubmed.ncbi.nlm.nih.gov/21444835/), [DOI](https://doi.org/10.1161/HYPERTENSIONAHA.110.168948), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji procedury. Niezależna recenzja kliniczna otwarta.

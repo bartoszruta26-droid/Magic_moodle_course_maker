@@ -946,6 +946,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Różnicowanie zmian pierwotnych i przerzutowych
 
 ### 6.10. Diagnostyka różnicowa nadciśnienia tętniczego
+- [Rozdział i warsztat interpretacji rejestru](6_10_diagnostyka_roznicowa_nadcisnienia_tetniczego.md)
+- [H5P: mianowniki oporności](h5p/06_10_mianowniki_opornosci.h5p)
 - Nadciśnienie pierwotne i wtórne
 - Pierwotny hiperaldosteronizm
 - Guz chromochłonny i przyzwojak
