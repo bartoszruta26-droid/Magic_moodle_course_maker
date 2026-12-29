@@ -164,6 +164,27 @@ Materiał WHO QualityRights [13] przedstawia samodzielne lub wspierane planowani
 
 W osobnym fikcyjnym modelu 20 kart zawiera 15 celów opisanych przez osobę, 12 uzgodnionych form wsparcia i dziesięć obu pól. Oba: 50%; tylko cel: 5; tylko wsparcie: 2; brak obu: 3. To kompletność materiału dydaktycznego. Uczestnik poprawia dwa zapisy i opisuje dobrowolny, dostępny sposób sprawdzenia wykonania modelowego celu. Nie odtwarzamy formularza WHO, nie wypełniamy planów uczestników, nie badamy ich psychicznie ani nie zmieniamy leczenia. H5P pozostaje powiązany.
 
+## 11. Pracownia I. Wskaźniki wdrożenia i doświadczenia osoby
+
+Moduł 3 wytycznych WHO z 2025 r. [14], zwłaszcza część 7.4 i krok 9, odróżnia sprecyzowanie celów, wskaźników i ram czasowych od późniejszego monitorowania wykonania oraz oceny rezultatu. Realizacja zaplanowanego działania sama nie dowodzi osiągnięcia pożądanego wyniku ani nie wyklucza niezamierzonych konsekwencji. Na użytek kursu rozróżniamy dostępność informacji o pomocy, liczbę osób, które dobrowolnie z niej skorzystały, i odnotowane doświadczenie korzystania ze wsparcia. Nie są to dane diagnostyczne ani miary zdrowia psychicznego uczestników. Pracownia dotyczy modelowego programu edukacyjnego, nie prowadzenia terapii lub testów przesiewowych.
+
+### Stacja I1. Sześć kart do analizy
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PP31 | Liczbę wydrukowanych ulotek nazwano liczbą osób objętych opieką. | Rozdziel produkt organizacyjny i rzeczywistą usługę. |
+| PP32 | Cel programu ogłoszono jako osiągnięty bez dowodu. | Zachowaj status planu, miarę i wynik. |
+| PP33 | Nieodpowiedzenie na ankietę uznano za niezadowolenie. | Zachowaj brak odpowiedzi i dobrowolność. |
+| PP34 | Ustalono wskaźnik bez mianownika. | Podaj licznik, mianownik, okres i definicję. |
+| PP35 | Skargi na niedostępność potraktowano jako cechę uczestnika. | Rozpoznaj barierę organizacyjną, bez oceny osoby. |
+| PP36 | Wysoki odsetek udziału nazwano skutecznym leczeniem. | Odróżnij uczestnictwo od efektu klinicznego. |
+
+### Stacja I2. Audyt modelowego projektu
+
+W fikcyjnym projekcie zaplanowano 20 dostępnych kart informacyjnych i przygotowano 15, z których 12 sprawdził autor odpowiedzialny za ich aktualność. Wskaźnik wykonania wynosi 15/20 = 75%, weryfikacji przygotowanych 12/15 = 80%, a weryfikacji w odniesieniu do całego planu 12/20 = 60%. Wartości opisują materiały, nie zdrowie ludzi. Sporządź metrykę trzech miar i wskaż, które karty pozostają do sprawdzenia. Następnie przygotuj modelowy komunikat o ograniczeniu projektu tak, aby nie obiecywać pomocy, której dostępności jeszcze nie potwierdzono.
+
+Jeżeli w odpowiedzi modelowej osoba zgłasza brak dostępnej formy informacji, uczestnik nie przypisuje jej zaburzenia ani braku współpracy. Zapisuje przeszkodę, preferencję, odpowiedzialną rolę i status. W sytuacji faktycznego bezpośredniego zagrożenia należy zwrócić się o właściwą pomoc alarmową. Nie zbiera się danych realnych osób. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders. Geneva: WHO; 2024. [WHO](https://www.who.int/publications/i/item/9789240077263).
@@ -184,5 +205,7 @@ W osobnym fikcyjnym modelu 20 kart zawiera 15 celów opisanych przez osobę, 12 
 12. WHO. [Guidance on mental health policy and strategic action plans: Module 2](https://www.who.int/publications/i/item/9789240106819), 2025, EN; [PDF](https://iris.who.int/bitstream/handle/10665/380466/9789240106819-eng.pdf), obszary 3–4. Licencja dokumentu CC BY-NC-SA 3.0 IGO; odsyłacz bez reprodukcji, odczyt 29.12.2026.
 
 13. WHO. [Person-centred recovery planning for mental health and well-being: self-help tool](https://www.who.int/publications/i/item/9789241516822). WHO QualityRights, 2019, EN, odczyt 29.12.2026. Odsyłacz do podręcznika, przykłady autorskie.
+
+14. WHO. [Guidance on mental health policy and strategic action plans: Module 3, 7.4](https://iris.who.int/bitstream/handle/10665/380467/9789240106833-eng.pdf?sequence=1#page=46), [krok 9](https://iris.who.int/bitstream/handle/10665/380467/9789240106833-eng.pdf?sequence=1#page=52), 2025, EN; odsyłacze bez reprodukcji dokumentu, odczyt 29.12.2026.
 
 Źródła sprawdzone 24 i 29.12.2026. Materiał wymaga niezależnej recenzji.
