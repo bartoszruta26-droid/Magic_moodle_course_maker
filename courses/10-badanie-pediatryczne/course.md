@@ -50,7 +50,7 @@
 
 ## 2. Badanie podmiotowe
 
-2.1. Wywiad dotyczący aktualnych dolegliwości
+2.1. [Wywiad dotyczący aktualnych dolegliwości](2_1_wywiad_dotyczacy_aktualnych_dolegliwosci.md) – robocze opracowanie praktyczne, [H5P](h5p/02_01_cztery_pola_wywiadu.h5p), do recenzji
    - 2.1.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 2.1.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.1.3. Przypadek kliniczny, dokumentacja i samoocena

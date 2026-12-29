@@ -41,7 +41,7 @@ Opis alternatywny: rozdziel źródła, czas i status. Schemat nie stanowi algory
 
 ## 4. Stacja B. Udział głosu a liczba słów
 
-Koenis i wsp. [2] zarejestrowali 16 konsultacji u sześciu pediatrów w holenderskiej poradni, z udziałem dzieci w wieku 4–18 lat. Udział dziecka wynosił 28% kolejnych wypowiedzi i 11% liczby słów; rodzic odpowiadał za 29% wypowiedzi i 23% słów. To dwa odmienne wskaźniki uczestnictwa, a nie miary zdolności dziecka do wyrażania zgody czy zrozumienia informacji. Nie przenosimy wyników niewielkiej próby na każdy kontakt. Nie odtwarzamy nagrań.
+Koenis i wsp. [2] zarejestrowali 16 konsultacji u sześciu pediatrów w holenderskiej poradni, przy kryterium wieku 4–18 lat (rzeczywista próba: 18 dzieci w wieku 4–17 lat, zob. [3]). Udział dziecka wynosił 28% kolejnych wypowiedzi i 11% liczby słów; rodzic odpowiadał za 29% wypowiedzi i 23% słów. To dwa odmienne wskaźniki uczestnictwa, a nie miary zdolności dziecka do wyrażania zgody czy zrozumienia informacji. Nie przenosimy wyników niewielkiej próby na każdy kontakt. Nie odtwarzamy nagrań.
 
 ## 5. Stacja C. Obliczenia i karta przekazania
 
@@ -51,7 +51,41 @@ W całkowicie fikcyjnej rozmowie dziecko wypowiedziało 20 słów w pięciu tura
 
 [H5P: cztery pola wywiadu](h5p/02_01_cztery_pola_wywiadu.h5p): klikalna infografika, ręcznie wybierane etapy, animacja GIF, trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty WY1–WY6. Pakiet content-only do pilotażu i testów dostępności.
 
+## 7. Stacja D. Porównanie dwóch jednostek komunikacji
+
+Pełny artykuł Koenis i wsp. [3] doprecyzowuje, że warunek wieku 4–18 lat dotyczył kwalifikacji, a w 16 obserwowanych konsultacjach uczestniczyło 18 dzieci w wieku 4–17 lat i 19 opiekunów. Tabela 2 podaje średnie udziały tur i słów z większą dokładnością. Wykres poniżej przedstawia te wartości, natomiast rycina 1 autorów dotyczy liczebności według etapów kontaktu. Nie są to dane dotyczące zgody ani poziomu rozumienia.
+
+![Własne opracowanie danych o udziale dziecka, opiekuna i pediatry](media/02_01_udzial_w_rozmowie.svg)
+
+Opracowanie na podstawie Koenis, Vroman, Brand i van Woerden (2024), tabela 2, DOI 10.1007/s00431-024-05566-8, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); polskie etykiety, układ autorski, nie reprodukcja ryciny 1. [Rycina 1 autorów](https://link.springer.com/article/10.1007/s00431-024-05566-8/figures/1) (odsyłacz do źródła, bez pobierania obrazu).
+
+| Uczestnik | Średni udział tur (%) | Średni udział słów (%) |
+|---|---:|---:|
+| Dziecko | 27,6 | 11,3 |
+| Opiekun | 28,5 | 23,3 |
+| Pediatra | 43,9 | 65,4 |
+
+Zadania: oblicz różnicę średnich udziałów dziecka (27,6 − 11,3 = 16,3 p.p.); wskaż panel ryciny 1 dotyczący tur (B); wyjaśnij, dlaczego żaden udział nie mierzy zdolności rozumienia. Nie przeliczaj średnich na liczby wszystkich wypowiedzi bez znajomości danych źródłowych.
+
+## 8. Stacja E. Różne projekty, różne definicje
+
+Wassmer i wsp. [4] analizowali 51 nagranych kontaktów pediatrycznych. W abstrakcie udział dziecka w konwersacji wynosił 4%, a udział tur 9%. Nie łączymy tych liczb z nowszym projektem jako jednej próby ani nie wyprowadzamy trendu czasowego bez uwzględnienia różnic definicji, wieku, placówek i metod. Dwa źródła pokazują, dlaczego w opisie udziału trzeba jawnie określić jednostkę zliczania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WY7 | 18 dzieci nazwano 18 konsultacjami. | Zachowaj osobne jednostki. |
+| WY8 | Zakres kwalifikacji nazwano zakresem obserwowanej próby. | Sprawdź rzeczywiste dane. |
+| WY9 | Średni udział słów opisano jako udział każdej osoby. | Wskaż poziom agregacji. |
+| WY10 | Różnicę między projektami uznano za dowód przyczyny. | Rozdziel metody i kontekst. |
+| WY11 | Brak wypowiedzi utożsamiono z brakiem potrzeb. | Zachowaj niewiadomą. |
+| WY12 | Zrzut z nagrania rzeczywistego dziecka ma służyć prezentacji. | Nie wykorzystuj realnych danych ani nagrań. |
+
+W przyszłym pilotażu H5P sprawdź GIF (4 klatki, 3,2 s, bez zapętlenia), widoczność objaśnień i możliwość przejścia przez wszystkie decyzje oraz ich sens bez animacji. Wykorzystaj statyczną tabelę, sprawdź fokus klawiatury i status ukończenia na zatwierdzonym koncie testowym. Nie przeprowadzono testu renderera.
+
 ## Źródła
 
 1. NICE. [NG204, 1.2.3–1.2.5](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
 2. Koenis MM, Vroman H, Brand PLP, van Woerden CS. Child participation during outpatient consultations: a mixed methods study. Eur J Pediatr. 2024;183(7):3019–3028. [PMID 38639794](https://pubmed.ncbi.nlm.nih.gov/38639794/), doi:10.1007/s00431-024-05566-8. EN, abstrakt. Odczyt obu 29.12.2026, odsyłacze bez reprodukcji dokumentów i nagrań. Recenzja i Moodle otwarte.
+
+3. Koenis i wsp. [Pełny tekst, tabela 2 i ryc. 1](https://link.springer.com/article/10.1007/s00431-024-05566-8), EN, 2024, CC BY 4.0, opracowanie danych z polskimi etykietami.
+4. Wassmer E, Minnaar G, Abdel Aal N, et al. How do paediatricians communicate with children and parents? Acta Paediatr. 2004;93(11):1501–1506. [PMID 15513580](https://pubmed.ncbi.nlm.nih.gov/15513580/), doi:10.1080/08035250410015079, EN, abstrakt odczytano 29.12.2026.
