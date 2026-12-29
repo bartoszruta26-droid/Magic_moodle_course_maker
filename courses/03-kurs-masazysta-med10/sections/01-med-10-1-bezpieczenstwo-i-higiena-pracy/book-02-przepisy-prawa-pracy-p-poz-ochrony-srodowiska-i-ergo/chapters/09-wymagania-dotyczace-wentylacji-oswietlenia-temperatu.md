@@ -95,6 +95,23 @@ W § 40 rozporządzenia dotyczącego pomieszczeń podmiotu wykonującego działa
 
 Raport A: wykonanie 10 stycznia, nowy termin 8 stycznia następnego roku. Raport B: plan 10 stycznia, brak dowodu wykonania. W pierwszym przypadku porównaj daty jedynie jako ćwiczenie kalendarza; w drugim brak podstaw do przyjęcia aktualnej daty przeglądu. Dla 20 fikcyjnych rekordów 14 zawiera datę, 11 dokument wykonania, osiem oba. Oba: 40%; tylko data: 6; tylko dokument: 3; brak obu: 3. Wskaźnik nie jest wynikiem kontroli prawnej ani pomiarem jakości powietrza. Każdy student przygotowuje neutralną metrykę dwóch urządzeń i listę niewiadomych. Nie wykonujemy przeglądów, pomiarów ani zmian instalacyjnych. H5P pozostaje powiązany.
 
+## 8. Pracownia E. Tekst jednolity a obowiązujące brzmienie wymagań
+
+Metryka ELI tekstu jednolitego z 2003 r. wskazuje cztery późniejsze akty zmieniające [6–9]. Dla przepisów omawianych w tym materiale szczególnie istotne są dwie zmiany: Dz.U. 2007 poz. 330, § 1 pkt 4–5, nadał nowe brzmienie § 28 i § 38 ust. 3; Dz.U. 2021 poz. 2088, § 1 pkt 2, ponownie zmienił § 38 ust. 3. Późniejsze rozporządzenie dotyczące oświetlenia awaryjnego odsyła do odrębnych przepisów i Polskich Norm, nie jedynie do parametru natężenia. Brzmienie ust. 3 z 2021 r. obejmuje m.in. zagrożenia biologiczne i chemiczne, uciążliwe zapachy oraz zagrożenie wybuchem. Samo spełnienie udziału świeżego powietrza nie wystarcza do ustalenia dopuszczalności recyrkulacji. Nie oceniamy takich warunków bez kwalifikacji i dokumentacji właściwego lokalu.
+
+Zmiana z 2008 r. dotyczy § 39, a z 2011 r. definicji pomieszczeń higienicznosanitarnych oraz rozdziału załącznika nr 3. Należy odróżniać paragraf części głównej od paragrafu załącznika. Weryfikacja obejmuje wybrane przepisy i akty zmieniające, nie stanowi oceny całego lokalu ani kompletnego audytu wymagań branżowych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WL19 | Tekst z 2003 r. nazwano aktualnym bez sprawdzenia zmian. | Odczytać metrykę oraz właściwe przepisy zmieniające. |
+| WL20 | Awaryjne oświetlenie uznano za zgodne wyłącznie na podstawie katalogu lampy. | Zachować wymagania odrębnych przepisów i norm oraz dowód właściwej oceny. |
+| WL21 | W odniesieniu do § 38 ust. 3 przywołano wyłącznie wersję z 2007 r. | Sprawdzić nowelizację z 2021 r. |
+| WL22 | Odsetek świeżego powietrza potraktowano jako zgodę na recyrkulację. | Oddzielić wymaganie proporcji od ograniczeń stosowania. |
+| WL23 | Przepis załącznika przypisano rozdziałowi o oświetleniu. | Sprawdzić pełne oznaczenie miejsca w akcie. |
+| WL24 | Z identyfikacji przepisu wywnioskowano pozytywny odbiór techniczny. | Odróżnić podstawę prawną od dowodu spełnienia warunku. |
+
+W modelu 20 kart 14 ma oznaczenie wersji aktu, 12 właściwy paragraf, dziewięć oba. Oba: 45%; tylko wersja: 5; tylko paragraf: 3; brak obu: 3. Sporządź metrykę źródła i ograniczenia, bez pomiarów, zmian instalacji ani odbioru lokalu. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ELI. [Dz.U. 2003 nr 169 poz. 1650, metryka i zmiany](https://eli.gov.pl/eli/DU/2003/1650/ogl), [tekst, §§ 25–37, s. 7–8](https://eli.gov.pl/api/acts/DU/2003/1650/text.pdf#page=7), PL.
@@ -104,5 +121,10 @@ Raport A: wykonanie 10 stycznia, nowy termin 8 stycznia następnego roku. Raport
 4. ELI. [Ogólne przepisy BHP, tekst jednolity 2003, § 38 części głównej](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL, odczyt 29.12.2026. Porównano z informacją PIP; nie stanowi pełnego audytu aktualności prawnej.
 
 5. ELI. [Dz.U. 2022 poz. 402, status i metryka](https://eli.gov.pl/eli/DU/2022/402/ogl), [§ 40, s. 7](https://eli.gov.pl/api/acts/DU/2022/402/text.pdf#page=7), PL. Odczyt 29.12.2026; ocena zastosowania do lokalu wymaga niezależnego audytu.
+
+6. ELI. [Dz.U. 2007 poz. 330, § 1 pkt 4–5](https://eli.gov.pl/api/acts/DU/2007/330/text.pdf), PL.
+7. ELI. [Dz.U. 2008 poz. 690](https://eli.gov.pl/api/acts/DU/2008/690/text.pdf), PL.
+8. ELI. [Dz.U. 2011 poz. 1034](https://eli.gov.pl/api/acts/DU/2011/1034/text.pdf), PL.
+9. ELI. [Dz.U. 2021 poz. 2088, § 1 pkt 2](https://eli.gov.pl/api/acts/DU/2021/2088/text.pdf), PL. Odczyt 29.12.2026; sprawdzenie wybranych przepisów, nie pełen audyt lokalu.
 
 <!-- subch-v2 -->
