@@ -185,6 +185,25 @@ WHO w opracowaniu o raportowaniu zdarzeń [11] odróżnia przypadek, w którym n
 
 W 16 wymyślonych zgłoszeniach osiem opisuje zatrzymanie zdarzenia przed dotarciem, cztery dotarcie bez ustalonej szkody po ocenie, dwa potwierdzoną szkodę, dwa nieustalone następstwa. Kategorie w tym modelu są rozłączne. Nie raportujemy 14/16 zdarzeń jako bez szkody; tylko cztery spełniają warunek dotarcia i braku stwierdzonej szkody. Uczestnik odróżnia zakres danych, niewiadomą i rolę odpowiedzialnego zespołu. H5P pozostaje powiązany. Bez rzeczywistych transportów, oceny klinicznej i wysyłania zgłoszeń.
 
+## 7.6. Pracownia I. Minimalny zapis zdarzenia i późniejsze wyjaśnienie przyczyn
+
+WHO w przewodniku MIM PS z 2016 r. [12] rozróżnia dane potrzebne do zrozumienia zdarzenia i dodatkowe informacje dotyczące jego przyczyn. Wczesny raport może zachowywać niewiadome, ponieważ ustalenie przyczyn wymaga odrębnej analizy. W 5. wydaniu wytycznych ICS/FICM, pkt 25.3 [13], podkreślono znaczenie porównywalnych danych dla audytu transferu pacjentów w stanie ciężkim. W zajęciach stosujemy fikcyjne rejestry, nie odtwarzamy wzoru obowiązującej dokumentacji i nie przypisujemy odpowiedzialności pracownikom. Brytyjskie wymagania organizacyjne nie są automatycznie polskimi normami prawnymi.
+
+### Stacja I1. Rozdzielenie danych źródłowych
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TR37 | Wczesne zgłoszenie zawiera przypuszczenie co do przyczyny. | Oznacz hipotezę odrębnie od obserwacji. |
+| TR38 | Data zdarzenia jest znana, czas zgłoszenia inny. | Zachowaj dwa znaczniki i ich znaczenie. |
+| TR39 | W opisie brak wyjaśnienia, kto sporządził notatkę. | Zaznacz brak roli źródła, nie przypisuj autorstwa. |
+| TR40 | Raport zawiera zaplanowane działanie naprawcze bez potwierdzenia wykonania. | Rozróżnij propozycję, decyzję i potwierdzenie. |
+| TR41 | Dwie instytucje używają różnych definicji pola. | Uzgodnij interpretację przed agregacją. |
+| TR42 | Zgłoszenie zawiera identyfikujące szczegóły niepotrzebne w ćwiczeniu. | Zastąp je fikcyjnymi, minimalnymi danymi. |
+
+### Stacja I2. Porównywalność a kompletność
+
+W 20 przykładowych raportach 16 wskazuje czas zdarzenia, 15 status następstwa, 13 oba. Oba: 65%; tylko czas: 3; tylko status: 2; brak obu: 2. Wskaźniki nie mierzą częstości szkody ani jakości całego transportu. Wykonaj kontrolę słownika pól przed zsumowaniem raportów z dwóch fikcyjnych placówek. Nie rozstrzygamy przyczyn, nie wykonujemy transportu, nie zgłaszamy zdarzeń rzeczywistych. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. Intensive Care Society. Guidance on the Transfer of the Critically Ill Adult. Wyd. 5. 2026. [Aktualizacja i publikacja](https://ics.ac.uk/resource/new-edition-of-the-guidance-on-the-transfer-of-the-critically-ill-adult-is-now-published.html).
@@ -203,5 +222,8 @@ W 16 wymyślonych zgłoszeniach osiem opisuje zatrzymanie zdarzenia przed dotarc
 10. WHO. [Patient safety incident reporting and learning systems: technical report and guidance](https://www.who.int/publications/i/item/9789240010338), 2020, EN. Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 11. WHO. Patient safety incident reporting and learning systems: technical report and guidance. 2020. [Klasyfikacja zdarzeń, s. PDF 22](https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=22), EN, odczyt 29.12.2026. Parafraza definicji, autorskie przykłady, bez reprodukcji klasyfikacji lub ilustracji.
+
+12. WHO. Minimal Information Model for Patient Safety Incident Reporting and Learning Systems: User Guide. 2016. [S. 7, PDF 13](https://www.who.int/docs/default-source/patient-safety/who-his-sds-2016-22-eng.pdf#page=13), EN. Odczyt 29.12.2026; odsyłacz bez reprodukcji dokumentu.
+13. ICS/FICM. The Transfer of the Critically Ill Adult, wyd. 5, 2026. [Pkt 25.3, s. 58](https://www.ficm.ac.uk/sites/ficm/files/documents/2026-04/The%20Transfer%20Of%20The%20Critically%20Ill%20Adult_edition5_2026_FINALs.pdf#page=58). EN; odczyt 29.12.2026.
 
 Materiał dydaktyczny do niezależnej recenzji klinicznej, dostosowania do procedur lokalnych i próby importu Moodle.
