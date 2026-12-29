@@ -66,11 +66,29 @@ W wytycznej NICE NG204 [4] punkty 1.4.1–1.4.3 dotyczą rozmowy z dziećmi o zg
 
 W modelu 20 kart 14 opisuje preferencję komunikacji, 12 warunki prywatności, dziewięć oba. Oba: 45%; tylko preferencja: 5; tylko prywatność: 3; brak obu: 3. Mierzymy kompletność zapisu, nie kompetencje dziecka. Uczestnik przygotowuje neutralny model notatki z datą, źródłem, aktualną preferencją, statusem i granicą własnej roli. Nie wykonujemy rozmów na prawdziwych danych ani nie rozstrzygamy faktycznego uprawnienia. H5P pozostaje powiązany.
 
+## 1.10.5. Pracownia E. Ślad korekty i aktualność podstawy prawnej
+
+Tekst jednolity rozporządzenia o dokumentacji medycznej ogłoszony w Dz.U. 2026 poz. 1391 [5], § 4, reguluje termin wprowadzania wpisów, integralność danych, identyfikację osoby dokonującej wpisu lub zmiany i sposób wprowadzania korekty dokumentacji papierowej. W przypadku papieru korekta nie polega na usunięciu błędnej treści: zachowuje się możliwość odczytania historii wraz z przyczyną, datą i oznaczeniem osoby właściwej. W systemie elektronicznym trzeba rozróżnić mechanizmy integralności i identyfikacji zmian, nie kopiować mechanicznie papierowego sposobu korekty. W metryce ELI odnotowano późniejszą zmianę Dz.U. 2026 poz. 1573 [6], obowiązującą od 1 grudnia 2026 r.; jej wykaz zmian nie obejmuje § 4. To sprawdzenie ograniczone do omawianego paragrafu i aktu zmieniającego, nie kompleksowa opinia o zgodności systemu placówki.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PD13 | W elektronicznym opisie podmieniono wartość bez metryki zmiany. | Ustalić zakres korekty, autora i właściwą procedurę. |
+| PD14 | Błędne zdanie papierowej karty usunięto w sposób nieodwracalny. | Zachować ślad zgodnie z § 4 ust. 6. |
+| PD15 | Czas sporządzenia korekty wpisano jako czas wcześniejszej obserwacji. | Rozdzielić oba momenty. |
+| PD16 | Błędny wpis przypisano osobie na podstawie domysłu. | Weryfikować oznaczenie, nie dopisywać autorstwa. |
+| PD17 | Tekst jednolity potraktowano jako wykluczający późniejsze zmiany. | Sprawdzić metrykę i akt zmieniający. |
+| PD18 | Brak podpisu właściwej osoby uznano za nieważność wszystkich obserwacji bez dalszej oceny. | Zachować dokument i wskazać brak do kompetentnego wyjaśnienia. |
+
+W modelu 20 korekt 15 ma oznaczenie autora, 12 datę, 10 oba. Oba: 50%; tylko autor: 5; tylko data: 2; brak obu: 3. To kompletność fikcyjnego audytu, nie prawna kwalifikacja rzeczywistych dokumentów. Uczestnik sporządza neutralną kartę korekty. Nie modyfikujemy realnej dokumentacji. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo pacjenta do informacji](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia), PL.
 2. Rzecznik Praw Pacjenta. [Prawo do wyrażenia zgody – pacjent małoletni](https://www.gov.pl/web/rpp/prawo-do-wyrazenia-zgody-pacjent-maloletni2), PL.
 3. Rzecznik Praw Pacjenta. [Pytania i odpowiedzi, dostęp do dokumentacji](https://www.gov.pl/web/rpp/najczesciej-zadawane-pytania-i-odpowiedzi), PL. Odsyłacze do informacji instytucjonalnych, odczyt 29.12.2026. 
 4. NICE. [NG204, rekomendacje 1.4.1–1.4.3 i 1.4.8–1.4.10](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations). EN, odczyt 29.12.2026. Odsyłacz do komunikacyjnych zasad opieki, nie interpretacja polskiego prawa.
+
+5. ELI. [Dz.U. 2026 poz. 1391, tekst jednolity](https://eli.gov.pl/eli/DU/2026/1391/ogl), [§ 4, s. 6](https://eli.gov.pl/api/acts/DU/2026/1391/text/O/D20261391.pdf#page=6), PL.
+6. ELI. [Dz.U. 2026 poz. 1573, akt zmieniający](https://eli.gov.pl/eli/DU/2026/1573/ogl), [tekst](https://eli.gov.pl/api/acts/DU/2026/1573/text.pdf), PL. Odczyt obu 29.12.2026.
 
 Recenzja i Moodle otwarte.
