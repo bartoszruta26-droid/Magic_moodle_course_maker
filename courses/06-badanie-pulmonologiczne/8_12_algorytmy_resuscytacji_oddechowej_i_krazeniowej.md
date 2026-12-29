@@ -133,6 +133,21 @@ Protokół EuReCa ONE [9] zapowiadał wspólny okres obserwacji w październiku 
 W modelowym zestawie 50 kart 40 ma status przekazania, 35 wynik po 30 dniach, 30 oba. Oba: 60%; tylko status przekazania: 10; tylko wynik po 30 dniach: 5; brak obu: 5. Dane są fikcyjne. Uczestnik sporządza metrykę wersji: protokół, wynik, korekta, okres, mianownik oraz ograniczenie. Nie przeprowadzamy manewrów ratunkowych ani nie oceniamy rzeczywistych osób. H5P pozostaje powiązany.
 
 
+## 6.5. Pracownia H. Brak danych a wynik obserwacji w rejestrze
+
+W brytyjskim badaniu łączenia danych rejestru OHCAO z danymi systemu NHS [12] zidentyfikowano dopasowania dla 2513 przypadków (80,5%). Uzupełniono brakujące dane demograficzne w 1636 spośród 2249 wcześniej niekompletnych kart (72,7%). Po dołączeniu informacji o zgonach udział nieustalonego statusu przeżycia po 30 dniach zmniejszył się z 46,1% do 8,5%. To poprawa kompletności informacji, a nie dowód zmiany skuteczności resuscytacji. Dopasowanie rekordów wymaga odrębnej kontroli jakości i legalnych podstaw przetwarzania. W pracowni nie mamy dostępu do danych rejestrowych, nie wykonujemy identyfikacji osób. Wyniki jednego badania nie stanowią norm dla polskiego systemu ratunkowego.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RK25 | 2513 dopasowań opisano jako 2513 przeżyć. | Dopasowanie danych nie jest punktem końcowym leczenia. |
+| RK26 | 72,7% przypisano wszystkim kartom zamiast wcześniejszym brakom. | Zachować mianownik 2249. |
+| RK27 | Zmianę udziału nieustalonych wyników nazwano poprawą przeżycia. | Rozdziel jakość danych i wynik kliniczny. |
+| RK28 | Brak informacji o przeżyciu został zamieniony na zgon. | Zachować odrębny status nieustalony. |
+| RK29 | Dwie listy dodano mimo możliwej duplikacji przypadków. | Rozpoznać konieczność kontroli powiązań w uprawnionym procesie. |
+| RK30 | Statystykę wykorzystano jako powód wstrzymania wezwania pomocy. | W realnym zagrożeniu natychmiast wezwać pomoc 112/999. |
+
+46,1% − 8,5% = 37,6 punktu procentowego zmniejszenia nieustalonego statusu. W fikcyjnym modelu 100 kart po sprawdzeniu 70 ma potwierdzony punkt końcowy, 30 nie; nie przypisujemy brakujących wyników żadnej kategorii. Zapisz datę wersji, definicję mianownika i status. H5P pozostaje powiązany. Bez odtwarzania procedur ratunkowych ani łączenia realnych rejestrów.
+
 ## 7. Ocena i źródła
 
 Po 0–2 pkt za rozpoznanie zagrożenia, szybkie wezwanie, organizację BLS/AED, analizę danych i granice ALS. Próg 8/10; opóźnienie pomocy lub nieuprawnione czynności wymagają powtórzenia. Ocena praktyczna na fantomie pod nadzorem instruktora pozostaje odrębnym zadaniem.
@@ -152,5 +167,7 @@ Po 0–2 pkt za rozpoznanie zagrożenia, szybkie wezwanie, organizację BLS/AED,
 9. EuReCa ONE study protocol. [PMID 25927980](https://pubmed.ncbi.nlm.nih.gov/25927980/).
 10. EuReCa ONE, Resuscitation. 2016;105:188–195. [PMID 27321577](https://pubmed.ncbi.nlm.nih.gov/27321577/).
 11. Corrigendum. Resuscitation. 2016;109:145–146. [PMID 27750053](https://pubmed.ncbi.nlm.nih.gov/27750053/). EN, odczyt metryk i abstraktu protokołu 29.12.2026; treść sprostowania pozostaje do weryfikacji. Odsyłacze bez reprodukcji rycin.
+
+12. [Data quality and 30-day survival for out-of-hospital cardiac arrest in the UK out-of-hospital cardiac arrest registry: a data linkage study](https://pubmed.ncbi.nlm.nih.gov/29162573/), PMID 29162573, EN, abstrakt odczytano 29.12.2026. Autorskie ćwiczenie, bez danych indywidualnych.
 
 Materiał do recenzji klinicznej, weryfikacji lokalnych procedur, zajęć nadzorowanych i próby importu Moodle.
