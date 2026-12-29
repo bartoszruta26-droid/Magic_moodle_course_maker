@@ -75,10 +75,35 @@ Rubryka: 2 punkty za poprawną arytmetykę, 2 za odróżnienie braków i zer, 2 
 
 Mapa, slajdy i krótka animacja przedstawiają cztery etapy kontroli raportu. Trzy zadania z merytoryczną informacją zwrotną odnoszą się do fikcyjnej dokumentacji, nie do badania na żywo.
 
+## 6. Warsztat: zgodność liczby i zgodność klasyfikacji
+
+Connolly i wsp. (2013) rozdzielili badanie zgodności dwóch oceniających u 20 pacjentów intensywnej terapii i w 20 symulowanych prezentacjach osłabienia od odrębnej kohorty 94 pacjentów, służącej ocenie wartości prognostycznej [4]. W grupie pacjentów ICC wynosił 0,94 (95% CI 0,85–0,98), natomiast κ klasyfikacji osłabienia według przyjętej definicji 0,60 (0,25–0,95). Symulacje dawały większą zgodność; nie dowodzą, że rzeczywiste oceny są równie powtarzalne. Wyniki nie uzasadniają automatycznego przenoszenia progów intensywnej terapii do reumatologii.
+
+### Stacja D. Dwie zgodności
+
+Uczestnik otrzymuje fikcyjne dane dwóch ekspertów: sumy 47 i 48 dla tej samej osoby. Przy historycznej definicji badania (<48) otrzymuje różne kategorie pomimo różnicy jednego punktu. To wyłącznie ilustracja matematyczna, nie próg postępowania dla poradni. Następnie opisuje, dlaczego ICC nie jest odsetkiem identycznych wpisów. Współczynnik zależy między innymi od rozrzutu wyników oraz przyjętego modelu. Bez danych indywidualnych nie wyliczamy z ICC liczby zgodnych ocen.
+
+### Stacja E. Czytanie granic niepewności
+
+Rozdziel na plakacie trzy kolumny: rzeczywiste oceny, symulowane prezentacje i kohorta prognostyczna. Przepisz liczebności oddzielnie. Odnotuj, że przedziały ufności opisują niepewność oszacowań, nie zakres możliwej siły konkretnej osoby. Przy porównywaniu badań nie łącz liczebności bez sprawdzenia populacji, celu i ewentualnego nakładania uczestników.
+
+| Karta | Fikcyjna wypowiedź | Odpowiedź kontrolna |
+|---|---|---|
+| M07 | „ICC 0,94 oznacza 94% identycznych ocen”. | Nie; to współczynnik zgodności, nie prosty odsetek. |
+| M08 | „κ 0,60 jest błędem arytmetycznym, skoro ICC wynosi 0,94”. | Miary dotyczą różnych właściwości danych. |
+| M09 | „Symulacja dowodzi idealnej zgodności na oddziale”. | Rozdziel warunki symulacji i rzeczywiste raporty. |
+| M10 | „20+20+94 to na pewno 134 różnych pacjentów”. | Odróżnij próbę kliniczną, symulacje i analizę prognostyczną. |
+| M11 | „Zbliżone sumy pozwalają usunąć rozbieżny opis”. | Zachowaj oba źródła, daty i rozbieżności. |
+| M12 | „Współczynnik przewiduje los konkretnej osoby”. | Nie; wynik grupowy nie stanowi indywidualnej prognozy. |
+
+Za każdy poprawny wybór przyznaj punkt, drugi za uzasadnienie odnoszące się do właściwego rodzaju danych. Uczestnik kończy stację krótkim komunikatem o niepewności i przekazuje rozbieżność do wyjaśnienia przez odpowiedzialny zespół.
+
 ## Bibliografia
 
 1. UKRI/MRC. MRC Muscle Scale. Aktualizacja 16.06.2026. [Wydawca](https://www.ukri.org/councils/mrc/facilities-and-resources/find-an-mrc-facility-or-resource/mrc-muscle-scale/), EN, OGL.
 2. Medical Research Council. Aids to the Examination of the Peripheral Nervous System. Memorandum 45. [Dokument](https://www.ukri.org/wp-content/uploads/2021/12/MRC-011221-AidsToTheExaminationOfThePeripheralNervousSystem.pdf), s. 7, OGL 3.0, EN.
 3. Hermans G, Clerckx B, Vanhullebusch T, et al. Interobserver agreement of Medical Research Council sum-score and handgrip strength in the intensive care unit. Muscle Nerve. 2012;45(1):18–25. [PMID 22190301](https://pubmed.ncbi.nlm.nih.gov/22190301/), [DOI](https://doi.org/10.1002/mus.22219), EN.
+
+4. Connolly BA, Jones GD, Curtis AA, et al. Clinical predictive value of manual muscle strength testing during critical illness: an observational cohort study. Crit Care. 2013;17:R229. [PMID 24112540](https://pubmed.ncbi.nlm.nih.gov/24112540/), [DOI](https://doi.org/10.1186/cc13052), EN. Link do publikacji, bez kopiowania ilustracji.
 
 Sprawdzono 29.12.2026. Recenzja kliniczna, dydaktyczna i pilotaż Moodle pozostają otwarte.
