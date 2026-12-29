@@ -81,11 +81,28 @@ W pracowni analizujemy wyłącznie abstrakcyjną oś czasu. Podpis osi powinien 
 
 **Obliczenie:** dwie fikcyjne sekwencje A: 2, 4, 6; B: 6, 4, 2 w jednostkach umownych. Średnie są jednakowe (4), lecz pierwsza rośnie, a druga maleje. Średnia nie zachowuje kierunku zmiany. Zapisz trzy różnice między tym, co mierzy abstrakcyjny model, a twierdzeniem klinicznym. Dotychczasowa plansza H5P pozostaje uzupełnieniem.
 
+## Pracownia E. Rozwój a przenoszenie wyników badań stabilności
+
+Pardo-Ibáñez i wsp. [4] w badaniu przekrojowym porównali 153 uczestników w wieku 13–17 lat, podzielonych na pięć grup wieku. Analizowali trzy warunki sensoryczne oraz przemieszczenia środka nacisku w dwóch kierunkach. W określonych warunkach odnotowali różnice między młodszymi a starszymi nastolatkami, co wskazuje, że integracja informacji związanych z postawą zmienia się w okresie rozwoju. Projekt przekrojowy nie śledził tych samych dzieci w kolejnych latach, a wniosek o różnicach w wieku około 15 lat dotyczył badanych warunków. Nie jest to kliniczna granica dojrzałości, norma dla poszczególnych osób ani podstawa do kwalifikowania dzieci do określonej aktywności. Nie należy odtwarzać eksperymentów ani pozyskiwać danych osób małoletnich w kursie.
+
+| Karta | Modelowe zestawienie | Rozwiązanie |
+|---|---|---|
+| SM13 | Pięć grup wieku przedstawiono jako pięć kolejnych wizyt u tych samych osób. | Rozróżnij porównanie przekrojowe i obserwację podłużną. |
+| SM14 | Wiek 15 lat opisano jako granicę pełnej sprawności. | Zachowaj zakres warunków i różnice międzyosobnicze. |
+| SM15 | Dwa kierunki przemieszczenia utożsamiono z dwoma osobnymi uczestnikami. | Odróżnij zmienne pomiarowe i osoby. |
+| SM16 | Dane grupowe wykorzystano do klasyfikacji konkretnego dziecka. | Nie dokonuj indywidualnej oceny na podstawie wyników populacyjnych. |
+| SM17 | Różnicę między grupami nazwano zmianą po leczeniu. | W projekcie nie porównywano skuteczności interwencji. |
+| SM18 | Nieznaną liczebność podgrupy zastąpiono średnią liczby osób. | Oznacz brak rzeczywistego mianownika. |
+
+**Rachunek:** 153/5 = 30,6 to średnia liczebność grup, nie dowód ich jednakowej wielkości. Sporządź abstrakcyjną tabelę grup, warunków i wymiarów, bez wartości klinicznych. Zaznacz niewiadome. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Panjabi MM. The stabilizing system of the spine. Part I. Function, dysfunction, adaptation, and enhancement. J Spinal Disord. 1992;5(4):383–389. [PMID 1490034](https://pubmed.ncbi.nlm.nih.gov/1490034/), [DOI](https://doi.org/10.1097/00002517-199212000-00001).
 2. Peterka RJ. Sensorimotor integration in human postural control. J Neurophysiol. 2002;88(3):1097–1118. [PMID 12205132](https://pubmed.ncbi.nlm.nih.gov/12205132/), [DOI](https://doi.org/10.1152/jn.2002.88.3.1097).
 
 3. Assländer L, Peterka RJ. Sensory reweighting dynamics in human postural control. J Neurophysiol. 2014;111(9):1852–1864. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC4044370/), EN, odczyt 29.12.2026.
+
+4. Pardo-Ibáñez A, Bermejo JL, Gandia S, et al. Sensory Reweighting During Bipedal Quiet Standing in Adolescents. Motor Control. 2020;24(3):383–396. [PMID 32413840](https://pubmed.ncbi.nlm.nih.gov/32413840/), EN, odczyt 29.12.2026, bez reprodukcji procedur.
 
 EN, źródła 1–2 odczytane 29.12.2026, odsyłacze do źródeł bez reprodukcji procedur, ilustracji lub dokumentów. Recenzja i Moodle pozostają otwarte.
