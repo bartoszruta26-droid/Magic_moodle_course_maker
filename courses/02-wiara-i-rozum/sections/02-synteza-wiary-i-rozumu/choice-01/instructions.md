@@ -233,3 +233,7 @@ W [mapie analizy](h5p/mapa_analizy.h5p) poszerzono dziewięć informacji zwrotny
 11. OpenStax. [Introductory Statistics 2e, §3.4 Contingency Tables](https://openstax.org/books/introductory-statistics-2e/pages/3-4-contingency-tables), EN, odczyt 28.12.2026; odsyłacz do podstaw matematycznych, macierze własne.
 
 Status: treść do recenzji i wdrożenia; bez deklaracji istniejącej konfiguracji ani importu Moodle.
+
+## Dodatkowe ćwiczenie – sprawdzian syntezy
+
+[Sprawdzian syntezy](../h5p/sprawdzian_syntezy.h5p) zachowuje infografikę, animację, wybór etapów i sześć pytań; rozbudowano 18 indywidualnych objaśnień. Wariant tekstowy: odtwórz argument o przyczynie i początku, sprawdź podstawę empirycznego modelu, ustal charakter uzasadnienia metafizycznego, rozróżnij zarzut i odpowiedź autora oraz oceń logiczny zakres dwóch wniosków. W [Summa theologiae I, q. 46 a. 2](https://www.newadvent.org/summa/1046.htm) (por. [tekst łaciński](https://www.corpusthomisticum.org/sth1044.html)) Tomasz odróżnia możliwość racjonalnego argumentowania o przyczynowości od dowodzenia czasowego początku świata. Nie należy traktować zarzutu jako stanowiska autora ani utożsamiać średniowiecznego pojęcia stworzenia ze współczesnym modelem kosmologicznym. Odczyt obu źródeł 29.12.2026. Klucz, punktacja, siedem pozostałych zasobów bez zmian. Nie oceniamy przekonań uczestników. Recenzja, renderowanie i import Moodle otwarte.
