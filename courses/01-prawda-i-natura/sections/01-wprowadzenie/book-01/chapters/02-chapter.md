@@ -267,6 +267,12 @@ Uczeń opracowuje krótką notatkę: cel, stwierdzony problem, dane, proponowana
 
 Przegląd końcowy powinien odróżniać racje moralne od faktycznej skuteczności organizacyjnej. Zapisz jedną informację, która mogłaby zmienić proponowane rozwiązanie, oraz sposób jej uzyskania z poszanowaniem prywatności zainteresowanych.
 
+
+### Pracownia informacji zwrotnej — zasada a zastosowanie
+
+Poszerzono dziewięć wyjaśnień w [mapie prawa naturalnego](../../h5p-01/mapa_prawa_naturalnego.h5p). Uczestnik odróżnia stwierdzony fakt od przypisywanego motywu, krytykę moralną przepisu od kompetentnego rozstrzygnięcia prawnego oraz przedstawienie racji od przymusu. [KKK 1957–1960](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html) rozróżnia trwałość podstawowych zasad oraz refleksję nad ich stosowaniem w konkretnym kontekście. Zgodnie z katolicką nauką nie każde praktyczne rozstrzygnięcie ma jednakowy charakter. Uczestnik przygotowuje trzy zdania: obserwowany fakt, uzasadniona ocena i otwarta kwestia wymagająca sprawdzenia. Rozmowa odbywa się na fikcyjnych przypadkach, bez wydawania orzeczeń lub oceniania wyznania. Oficjalne źródło sprawdzono 29.12.2026. Oceny i konfiguracja bez zmian; pilotaż H5P otwarty.
+
+
 ## Podsumowanie
 
 - Prawo naturalne jest wpisane w naturę człowieka
