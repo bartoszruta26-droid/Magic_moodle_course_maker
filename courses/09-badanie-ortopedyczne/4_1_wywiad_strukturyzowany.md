@@ -58,7 +58,26 @@ W 24 syntetycznych kartach 18 zawiera chronologię, 15 cel osoby, 12 oba pola. O
 
 Rubryka: 0–2 punkty za poprawność źródła, chronologię, rozdzielenie relacji i interpretacji, rachunek oraz prywatność. Nie ocenia się zdrowia fizycznego ani sprawności uczestnika. Niestosowne ujawnienie danych lub próba rzeczywistej oceny klinicznej wymaga przerwania i korekty pracy. Recenzja i Moodle otwarte.
 
+## 6. Pracownia D. Przekazany komunikat a zapamiętana informacja
+
+Supp i wsp. [3] badali komunikację pomiędzy osobami z bólem dolnego odcinka kręgosłupa a fizjoterapeutami. Uzyskano 90 par kwestionariuszy po pierwszej wizycie, a część jakościowa obejmowała 14 rozmów. W badanej próbie pierwszą informację przekazano wszystkim 90 osobom, drugą 85, trzecią 51. Autorzy odnotowali zapamiętanie odpowiednio 100%, 92% i 67% tych informacji. Mianowniki różnią się zależnie od kolejnego elementu. Nie oznacza to, że każdy uczestnik, który zapamiętał komunikat, poprawnie go zrozumiał, wykonał lub uzyskał efekt kliniczny. Dane jakościowe dotyczące oczekiwań i obaw pomagają rozpoznawać granice jednostronnego zapisu dokumentacji. W pracowni nie udzielamy instrukcji ruchowych, nie oceniamy bólu rzeczywistych osób i nie przeprowadzamy rzeczywistego wywiadu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WY7 | 90 par kwestionariuszy nazwano 180 pacjentami. | Rozdziel formularze i osoby. |
+| WY8 | Udział 67% dla trzeciej informacji przypisano wszystkim 90 osobom. | Uwzględnij mianownik 51. |
+| WY9 | Zapamiętanie komunikatu nazwano potwierdzonym wykonaniem działania. | To różne statusy. |
+| WY10 | Zapis terapeuty utożsamiono z wypowiedzią osoby. | Zachowaj autorstwo i źródło. |
+| WY11 | Brak zapamiętanej informacji nazwano odmową współpracy. | Nie przypisuj intencji. |
+| WY12 | Projekt jakościowy przedstawiono jako dowód uniwersalnej strategii. | Zachowaj zakres i ograniczenia badania. |
+
+### Stacja E. Fikcyjna macierz komunikatów
+
+W 24 modelowych kartach 17 dokumentuje przekazanie informacji, 15 zawiera jej potwierdzony odbiór, 12 oba. Oba: 50%; tylko przekazanie: pięć; tylko odbiór: trzy; żadne: cztery. Nie przypisujemy brakującej informacji do którejkolwiek osoby. Przygotuj krótkie neutralne streszczenie z polami „przekazano”, „odnotowano odpowiedź” i „niepotwierdzone”. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [What matters most to people in musculoskeletal physiotherapy consultations? A qualitative study](https://pubmed.ncbi.nlm.nih.gov/29550697/), PMID 29550697, EN, abstrakt odczytano 29.12.2026.
 2. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN, odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów, dane i grafiki autorskie.
+
+3. Supp G, Schoch W, Baumstark MW, May S. Do patients with low back pain remember physiotherapists' advice? A mixed-methods study on patient-therapist communication. Physiother Res Int. 2020;25(4):e1868. [PMID 32776654](https://pubmed.ncbi.nlm.nih.gov/32776654/), doi:10.1002/pri.1868, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariuszy i zaleceń.
