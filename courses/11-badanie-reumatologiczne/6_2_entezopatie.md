@@ -114,6 +114,21 @@ W odrębnym badaniu przekrojowym Bakirci i wsp. [6] opisali 960 entez u 80 zdrow
 
 Rachunek kontrolny: 960/80 = 12 ocenianych miejsc przypadających średnio na uczestnika. W fikcyjnym przykładzie z 100 miejscami pogrubienie opisano w 20, a entezofity w 23; w ośmiu miejscach obie cechy. Łącznie co najmniej jedną odnotowano w 20 + 23 − 8 = 35 miejscach. Liczby fikcyjne nie są rekonstrukcją wyników publikacji. Uczestnik przygotowuje neutralną notatkę o ograniczeniach każdej z cech. Nie wykonujemy badań, nie zalecamy zmian aktywności ani postępowania klinicznego.
 
+## 6.2.10. Warsztat G. Zmiana cechy obrazowej w czasie
+
+W badaniach Schreiner i wsp. [7–8] opisano 51 zdrowych młodych osób, ze średnim wiekiem 23,7 lat i takim samym odsetkiem kobiet (52,9%). Publikacje mają wspólnych autorów i odpowiadające sobie dane wyjściowe, dlatego należy uwzględnić prawdopodobne pokrycie uczestników, nie traktować ich jako niezależnych replikacji. W analizie podłużnej opisano co najmniej jedną cechę entezy u 14 osób w punkcie wyjścia i u 29 po upływie 48 godzin od badanej aktywności [8]. To zmiana liczby osób z cechą obrazową według definicji badania, nie liczba nowych rozpoznań reumatologicznych. Nie oznacza też, że wszystkie osoby z pierwszego pomiaru zachowały tę samą cechę. W zajęciach nie odtwarzamy aktywności ani badania; analizujemy wyłącznie opublikowane liczebności.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| EN31 | Obie publikacje uznano za 102 niezależne osoby. | Wskaż podobieństwo próby i potrzebę potwierdzenia jej tożsamości. |
+| EN32 | 29 uczestników uznano za 29 nowych przypadków choroby. | Rozróżnij cechę obrazową i rozpoznanie. |
+| EN33 | Różnicę 15 nazwano dokładnie liczbą nowych cech. | Nie znamy przejść indywidualnych między kategoriami. |
+| EN34 | Dane młodych zdrowych osób przeniesiono na wszystkie populacje kliniczne. | Zachowaj dobór uczestników. |
+| EN35 | Wynik po określonym czasie uznano za dowód trwałej zmiany. | Nie wykraczaj poza obserwowany horyzont. |
+| EN36 | Z obserwacji wyprowadzono zalecenie unikania aktywności. | Badanie nie jest indywidualną rekomendacją. |
+
+14/51 ≈ 27,5%, 29/51 ≈ 56,9%; różnica surowych odsetków około 29,4 punktu procentowego. Bez tabeli przejść nie ustalamy liczby osób z nową cechą. W fikcyjnym modelu z 20 osobami, A=7, B=12, część wspólna=5: tylko A=2, tylko B=7, oba=5, żadna kategoria=6. Te dane są autorskie. Przygotuj dwa zdania o zakresie obserwacji i jej ograniczeniu. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. Spondyloarthritis in over 16s: diagnosis and management, NG65. [Rekomendacje 1.1.10–1.1.12](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations). EN, odczyt 29.12.2026.
@@ -126,5 +141,8 @@ Rachunek kontrolny: 960/80 = 12 ocenianych miejsc przypadających średnio na uc
 5. Moshrif A, Abdel Noor R, Aly H, Mortada M, Hafez A. Aging and entheses: An ultrasonographic probing of degenerative enthesopathy in a cohort of 147 healthy subjects. Int J Rheum Dis. 2022;25(4):481–488. doi:10.1111/1756-185X.14301. [PMID 35124901](https://pubmed.ncbi.nlm.nih.gov/35124901/). EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego.
 
 6. Bakirci S, Solmaz D, Stephenson W, Eder L, Roth J, Aydin SZ. Entheseal Changes in Response to Age, Body Mass Index, and Physical Activity: An Ultrasound Study in Healthy People. J Rheumatol. 2020;47(7):968–972. [PMID 32007938](https://pubmed.ncbi.nlm.nih.gov/32007938/), doi:10.3899/jrheum.190540. EN, odczyt 29.12.2026; odsyłacz do abstraktu badania pierwotnego.
+
+7. Schreiner JK, et al. [Prevalence of joint, entheseal, tendon, and bursal findings in young, healthy individuals by musculoskeletal ultrasound](https://pubmed.ncbi.nlm.nih.gov/34904536/). Scand J Rheumatol. 2023;52(1):51–59. doi:10.1080/03009742.2021.1998972.
+8. Schreiner JK, et al. [Changes in ultrasound imaging of joints, entheses, bursae and tendons 24 and 48 h after adjusted weight training](https://pubmed.ncbi.nlm.nih.gov/35898563/). Ther Adv Musculoskelet Dis. 2022. EN; oba abstrakty badań pierwotnych sprawdzono 29.12.2026; bez odwzorowania procedur.
 
 Recenzja kliniczna, lokalne procedury i import Moodle otwarte.
