@@ -1440,4 +1440,21 @@ Częstym źródłem błędów w przekazywaniu informacji jest zamiana braku dany
 
 Odsyłacze odczytano 26.12.2026. Materiał do recenzji klinicznej; nie wykorzystano danych pacjentów.
 
+## 29. Pracownia świadectwa: opis epizodu a trafność elementów relacji
+
+Muayqil i wsp. [18] oceniali relacje 172 dorosłych ochotników, którym przedstawiono nagrania dwóch różnych zdarzeń napadowych. Badanie dotyczyło jakości rozpoznawania cech przez osoby obserwujące takie zdarzenie po raz pierwszy. W zależności od analizowanego elementu odsetki fałszywie dodatnich odpowiedzi mieściły się w zakresie 2,5–32,5%. Nie jest to pojedynczy wskaźnik trafności wszystkich świadków ani częstość pomyłek w realnych kontaktach. Odpowiedź na pytanie o konkretną cechę może zależeć od sposobu pozyskania relacji. Dlatego w zapisie należy zachować odrębność spontanicznego opisu, dodatkowej informacji, obserwacji bezpośredniej i interpretacji właściwego specjalisty. Nie odtwarzamy nagrań ani nie uczymy samodzielnego rozpoznawania rodzaju napadu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WO7 | Zakres fałszywych odpowiedzi zamieniono na jedną dokładną wartość dla wszystkich osób. | Zachowaj różnice między analizowanymi cechami. |
+| WO8 | Świadek widział fragment zdarzenia, lecz opisano go jako pełną obserwację. | Oznacz dostępny zakres czasu. |
+| WO9 | Późniejszy opis przypisano pierwszej relacji. | Rozdziel wersje, daty i źródła. |
+| WO10 | Odpowiedź uzyskana po doprecyzowaniu została włączona do cytatu spontanicznego. | Zachowaj odrębne pochodzenie informacji. |
+| WO11 | Brak relacji o cesze uznano za jej wykluczenie. | Oznacz status nieustalony. |
+| WO12 | Statystyka świadków zastępuje wezwanie pomocy. | W realnym zagrożeniu natychmiast wezwać pomoc 112/999. |
+
+W fikcyjnej tablicy 28 rekordów 20 zawiera źródło, 18 opisuje zakres obserwacji, 14 oba pola. Oba: 50%; tylko źródło: sześć; tylko zakres: cztery; żadne: cztery. To miara kompletności wpisu, nie wiarygodności świadka. Opracuj metrykę dwóch relacji i oznacz informacje wymagające weryfikacji. Nie kontaktuj się z rzeczywistymi osobami. H5P pozostaje powiązany.
+
+18. Muayqil TA, Alanazy MH, Almalak HM, et al. Accuracy of seizure semiology obtained from first-time seizure witnesses. BMC Neurol. 2018. [PMID 30172251](https://pubmed.ncbi.nlm.nih.gov/30172251/), doi:10.1186/s12883-018-1137-x. EN, abstrakt odczytano 29.12.2026.
+
 **Koniec rozdziału 9.2.**
