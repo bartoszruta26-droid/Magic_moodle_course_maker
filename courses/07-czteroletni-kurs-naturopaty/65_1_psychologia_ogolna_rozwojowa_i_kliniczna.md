@@ -151,6 +151,27 @@ W porównaniu grupy łączącej responsywną stymulację i wsparcie żywieniowe 
 
 1302/1489 ≈ 87,4%; w stosunku do pierwotnej liczby 187 par nie uczestniczyło w tym etapie oceny. Różnica pomiędzy ponownym włączeniem a oceną wynosi 33 pary. Nie opisuje to przyczyny każdej nieobecności. Uczestnik zapisuje trzy etapy, mianownik i ograniczenie, następnie proponuje dostępny sposób prezentacji wyników bez danych osobowych. Nie wykonujemy testów rozwojowych, ćwiczeń terapeutycznych ani badań rodzin. H5P pozostaje powiązany.
 
+## 6e. Pracownia VIII – badanie kohortowe, iloraz szans i granice wniosku
+
+Wang i wsp. [12] analizowali 3714 par matka–dziecko z kohorty w Szanghaju, wykorzystując trzy terminy obserwacji w wieku 2, 6 i 12 miesięcy. Badano statystyczne zależności między warunkami opieki, sposobnościami wczesnego uczenia się oraz wynikami rozwojowymi. Wykorzystano modele uwzględniające powtarzane dane i wybrane czynniki towarzyszące. Nie był to eksperyment z losowym przydziałem rodzin do określonych warunków opieki. W tabeli 3, w podgrupie o rocznym dochodzie poniżej 200 tys. juanów, porównanie utrzymującej się wysokiej i niskiej ekspozycji na responsywną opiekę dało aOR = 0,456 (95% CI 0,325–0,638) dla podejrzenia opóźnienia rozwoju. Wynik dotyczy szans określonego zdarzenia w danym modelu, nie bezpośrednio bezwzględnego ryzyka. Nie wykorzystujemy tej informacji do rozpoznawania dziecka, oceny rodziny ani zalecania określonej terapii.
+
+Warto zauważyć również różnicę między wynikiem przesiewowego pomiaru rozwoju a formalnym rozpoznaniem klinicznym. Wniosek o zależności w kohorcie nie eliminuje możliwego wpływu innych warunków rodzinnych, materialnych, zdrowotnych i organizacyjnych. Sam fakt, że w jednej podgrupie przedział ufności obejmuje wartość 1, a w innej nie, nie wystarcza do dowodu różnicy efektów między podgrupami. Wymaga to oceny odpowiedniego porównania.
+
+### Stacja VIIIa. Sześć kart
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PS31 | Trzy terminy obserwacji uznano za trzy niezależne kohorty. | Zachować informację o powtarzanych pomiarach tych samych uczestników. |
+| PS32 | Kohortę obserwacyjną nazwano randomizowanym eksperymentem. | Poprawić klasyfikację projektu. |
+| PS33 | aOR 0,456 opisano jako zmniejszenie ryzyka o 54,4 punktu procentowego. | To względna różnica szans, nie bezwzględna różnica ryzyka. |
+| PS34 | Podejrzenie opóźnienia uznano za potwierdzone rozpoznanie. | Rozróżnić punkt końcowy badania i diagnozę. |
+| PS35 | Różnicę istotności podgrup uznano za dowód interakcji. | Sprawdzić analizę bezpośredniego porównania. |
+| PS36 | Zależność grupową zamieniono na ocenę pojedynczej rodziny. | Zachować niepewność i szacunek dla osoby; nie orzekać indywidualnie. |
+
+### Stacja VIIIb. Rachunek znaczenia
+
+1 − 0,456 = 0,544, czyli szanse w analizowanym modelu są niższe o 54,4%, co nie oznacza takiego samego względnego spadku ryzyka. Bez odpowiednich danych nie ustalamy różnicy prawdopodobieństw. W modelowej notatce zapisz jednostkę, typ badania, miarę, porównanie, czas i granicę. Nie reprodukujemy ani nie podajemy kwestionariuszy rozwojowych, nie przeprowadzamy rzeczywistych badań dzieci. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Mental health: strengthening our response. [WHO](https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response).
@@ -168,5 +189,7 @@ W porównaniu grupy łączącej responsywną stymulację i wsparcie żywieniowe 
 10. Yousafzai AK, Rasheed MA, Rizvi A, Armstrong R, Bhutta ZA. Effect of integrated responsive stimulation and nutrition interventions in the Lady Health Worker programme in Pakistan on child development, growth, and health outcomes. Lancet. 2014;384(9950):1282–1293. [PMID 24947106](https://pubmed.ncbi.nlm.nih.gov/24947106/), EN, abstrakt, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów i narzędzi testowych.
 
 11. Yousafzai AK, Obradović J, Rasheed MA i wsp. Effects of responsive stimulation and nutrition interventions on children's development and growth at age 4 years in a disadvantaged population in Pakistan: a longitudinal follow-up of a cluster-randomised factorial effectiveness trial. Lancet Glob Health. 2016;4:e548–e558. doi:10.1016/S2214-109X(16)30100-0. [PMID 27342433](https://pubmed.ncbi.nlm.nih.gov/27342433/), [tekst w repozytorium uczelni, s. 8](https://scholars.aku.edu/ws/portalfiles/portal/69802801/Effects%20of%20responsive%20stimulation%20and%20nutrition%20interventions%20on.pdf#page=8), EN, odczyt 29.12.2026, odsyłacze bez reprodukcji narzędzi.
+
+12. Wang K, Qi Y, Wei Q, Shi Y, Zhang Y, Shi H. Responsive Caregiving and Opportunities for Early Learning Associated With Infant Development: Results From a Prospective Birth Cohort in China. Front Pediatr. 2022;10:857107. [DOI](https://doi.org/10.3389/fped.2022.857107), [PMC9260074, tabela 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC9260074/pdf/#page=7), EN, odczyt 29.12.2026. Odsyłacz do badania, bez reprodukcji narzędzi.
 
 Źródła sprawdzono 24, 28 i 29.12.2026. Recenzja i próba importu Moodle pozostają otwarte.
