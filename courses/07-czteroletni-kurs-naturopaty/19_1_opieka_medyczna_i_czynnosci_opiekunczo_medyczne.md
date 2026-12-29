@@ -149,6 +149,23 @@ Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. (Dz.U. poz. 626) [10] wes
 
 W 20 fikcyjnych rekordach 14 ma potwierdzony dokument kwalifikacji, 12 ustalony właściwy zakres zadania, dziewięć oba. Oba: 45%; tylko dokument: pięć; tylko zakres: trzy; żadne: trzy. Rachunek nie potwierdza jeszcze prawa do wykonania danej czynności; potrzebne są również wszystkie inne warunki. Opracuj dwa syntetyczne zapisy: jeden z nieustaloną podstawą kwalifikacji, drugi z nieustalonym zakresem działania. Nie wpisuj prywatnych danych i nie wykonuj czynności. H5P pozostaje powiązany.
 
+## 11. Pracownia M. Tajemnica informacji i ograniczony zakres przekazania
+
+Art. 13–14 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta w tekście jednolitym [11] odnoszą się do ochrony informacji związanych z osobą, uzyskanych w związku z wykonywaniem zawodu medycznego. Ustawa przewiduje określone wyjątki, w tym konieczność przekazania niezbędnych informacji innym osobom wykonującym zawód medyczny, które uczestniczą w udzielaniu świadczeń danej osobie. Art. 14 ust. 2a ogranicza ujawnienie do niezbędnego zakresu; przy przypadkach opartych na zgodzie zakres może określić pacjent lub przedstawiciel ustawowy. Nie oznacza to ogólnej możliwości udostępniania całej kartoteki każdemu, kto deklaruje chęć pomocy. W sytuacji faktycznego zagrożenia życia lub zdrowia potrzebna jest pilna pomoc, nie opóźnianie jej z powodu obaw o udostępnienie informacji właściwym służbom. Przed zastosowaniem prawa potrzebne jest sprawdzenie aktualnego tekstu i konkretnej podstawy przez odpowiedzialną osobę. W pracowni nie przetwarzamy danych pacjentów.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OM25 | Współpracownik prosi o całą kartotekę bez wskazania zadania. | Określ właściwy cel, podstawę i niezbędny zakres. |
+| OM26 | Zgoda na rozmowę została potraktowana jako zgoda na publikację. | Rozdziel zakres i odbiorcę informacji. |
+| OM27 | Nadawca jest uprawniony do odczytu, lecz odbiorca niepotwierdzony. | Sam dostęp nie oznacza uprawnienia do dalszego ujawnienia. |
+| OM28 | Informację uzyskano od osoby bliskiej; uznano ją za publiczną. | Zachowaj poufność i właściwe źródło. |
+| OM29 | Informację przesłano bez sprawdzenia zakresu. | Rozróżnij fakt przesłania od prawidłowości przekazania. |
+| OM30 | Ochrona informacji służy odwlekaniu wezwania ratowników. | Nie opóźniaj pilnej pomocy 112/999 w rzeczywistym zagrożeniu. |
+
+### Stacja N. Metryka zakresu i podstawy
+
+W 24 fikcyjnych rekordach 16 ma wskazany cel, 15 potwierdzony zakres niezbędnych pól, 11 oba. Oba: 45,8%; tylko cel: pięć; tylko zakres: cztery; żadne: cztery. Dane nie dowodzą legalności przekazania. Dla każdej z dwóch przykładowych kart przygotuj minimalny zestaw sztucznych informacji, zaznacz odbiorcę i brakujące potwierdzenia. Jeżeli nie ma podstawy do ujawnienia, nie wykonujemy transferu. Nie kontaktujemy się z rzeczywistymi osobami. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. w sprawie szczegółowego wykazu czynności zawodowych osób wykonujących niektóre zawody medyczne. Dz.U. 2025 poz. 626, zał. 5. https://eli.gov.pl/eli/DU/2025/626/ogl
@@ -165,5 +182,7 @@ W 20 fikcyjnych rekordach 14 ma potwierdzony dokument kwalifikacji, 12 ustalony 
 9. WHO. [Continuity and coordination of care: a practice brief](https://www.who.int/publications/i/item/9789241514033), 2018; [ryc. 3, s. 18](https://iris.who.int/bitstream/handle/10665/274628/9789241514033-eng.pdf?sequence=1#page=20), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji ryciny.
 
 10. ELI. [Metryka aktu Dz.U. 2025 poz. 626](https://eli.gov.pl/eli/DU/2025/626/ogl); [zał. nr 5, s. 11](https://eli.gov.pl/api/acts/DU/2025/626/text/I/D20250626.pdf#page=11) i [s. 13](https://eli.gov.pl/api/acts/DU/2025/626/text/I/D20250626.pdf#page=13), PL, odczyt 29.12.2026. Odsyłacze do przepisów, bez odtwarzania procedur; niezależna recenzja prawna otwarta.
+
+11. ELI. [Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, Dz.U. 2024 poz. 581, art. 13–14](https://eli.gov.pl/api/acts/DU/2024/581/text.pdf#page=6), PL; RPP [omówienie prawa do tajemnicy](https://www.gov.pl/web/rpp/seniorze-poznaj-prawa-pacjenta--prawo-do-tajemnicy-informacji). Odczyt 30.12.2026. Odsyłacze bez reprodukcji dokumentów; aktualność i zakres prawny do niezależnego przeglądu.
 
 Status: pierwsze praktyczne opracowanie podrozdziału 19.1; dalsze tematy procedur tylko w granicach kwalifikacji. Do niezależnej recenzji kliniczno-prawnej i próbnego importu Moodle.
