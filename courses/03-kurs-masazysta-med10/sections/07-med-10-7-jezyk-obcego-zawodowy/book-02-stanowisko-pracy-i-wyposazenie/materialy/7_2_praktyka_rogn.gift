@@ -1,0 +1,71 @@
+::med10_7_2_rogn_01::W modelu map box który wyraz jest rdzeniem? {
+~map#Map określa box.
+=box#Ostatni człon wyznacza rodzaj obiektu.
+~oba równocześnie#Model przewiduje jeden rdzeń.
+}
+
+::med10_7_2_rogn_02::Odwrócenie map box na box map co zmienia? {
+=Rdzeń i rolę określenia.#Tak, rdzeniem staje się map.
+~Wyłącznie długość nazwy.#Długość nie zmienia się.
+~Wyłącznie zapis wielką literą.#Nie jest to zmiana wielkości liter.
+}
+
+::med10_7_2_rogn_03::Dwie karty map box mają różne definicje. Co można ustalić ze wspólnej etykiety? {
+~Identyczną relację.#Definicje mogą się różnić.
+~Rzeczywistą zawartość obu pudełek.#Etykieta nie potwierdza zawartości.
+=Wspólny rdzeń box w modelu.#Rdzeń jest wspólny.
+}
+
+::med10_7_2_rogn_04::W [gallery map] box jaki człon określa box? {
+~Tylko gallery.#Gallery należy do jednostki dwóch słów.
+~Tylko box.#Box jest rdzeniem.
+=Cała jednostka gallery map.#Nawias wskazuje wspólną jednostkę.
+}
+
+::med10_7_2_rogn_05::W gallery [map box] co tworzy mniejszą jednostkę? {
+~gallery map#To inne grupowanie.
+=map box#To wynika z nawiasu.
+~gallery box#Wyrazy nie sąsiadują w tej analizie.
+}
+
+::med10_7_2_rogn_06::Czy oba nawiasowania gallery map box mają ten sam rdzeń? {
+=Tak, box.#W obu jest ostatni człon box.
+~Nie, jedno gallery.#Gallery nie jest ostatni.
+~Nie, jedno map.#Map określa, ale nie jest rdzeniem całości.
+}
+
+::med10_7_2_rogn_07::Definicja mówi o pudełku na mapę galerii. Który układ odpowiada opisowi? {
+~gallery [map box]#Tutaj galeria określałaby pudełko na mapy.
+~box [gallery map]#To zmienia kolejność wyrazów.
+=[gallery map] box#Mapa galerii jest wspólną jednostką.
+}
+
+::med10_7_2_rogn_08::Brak definicji gallery map box. Jaki wniosek jest bezpieczny? {
+~Rdzeń map, grupowanie jednoznaczne.#Ostatni człon to box.
+=Rdzeń box, grupowanie nierozstrzygnięte.#Rozpoznanie rdzenia nie rozstrzyga grupowania.
+~Rzeczywista obecność pudełka.#Etykieta nie jest rejestrem obecności.
+}
+
+::med10_7_2_rogn_09::Czy paper box i gallery box mogą zachować rodzaj obiektu? {
+=Tak, mają rdzeń box.#Zmienia się określenie.
+~Nie, każdy pierwszy człon jest rdzeniem.#Model ma ostatni człon jako rdzeń.
+~Nie, różna pisownia zawsze zmienia rodzaj.#Nie wynika to z pisowni.
+}
+
+::med10_7_2_rogn_10::Czy poprawna analiza rdzenia dowodzi obecności rzeczy? {
+~Tak, bez dodatkowych przesłanek.#Nie ma informacji o obecności.
+=Nie, opisuje rodzaj w modelu.#Istnienie wymaga innej informacji.
+~Tak, gdy są trzy wyrazy.#Liczba wyrazów nie rozstrzyga.
+}
+
+::med10_7_2_rogn_11::Czy w realnym języku każde angielskie złożenie ma tę samą strukturę? {
+=Nie, przyjęta reguła dotyczy klasy przykładów.#Konwencja językowa może być odmienna.
+~Tak, bez wyjątku.#Model nie jest uniwersalną regułą.
+~Tak, gdy jest napisane osobno.#Odstęp w pisowni nie rozstrzyga.
+}
+
+::med10_7_2_rogn_12::Co oznacza N w tym ćwiczeniu? {
+~Nie można odczytać żadnego słowa.#Rdzeń można odczytać.
+~Należy wymyślić brakujący fakt.#Nie uzupełniamy fikcyjnego faktu bez definicji.
+=Nie rozstrzygnięto dodatkowej relacji.#N dotyczy granicy informacji.
+}
