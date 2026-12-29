@@ -101,3 +101,18 @@ Hacker i wsp. [Preventing Chronic Disease 2024;21:240362](https://www.cdc.gov/pc
 | DS36 | Oszacowania z USA wpisano jako lokalną częstość potrzeb. | Zachowaj zakres terytorialny i populację. |
 
 W fikcyjnej tablicy 30 kart 18 obejmuje zgłoszoną chorobę, 15 potrzebę, 10 obie. Co najmniej jedna kategoria: 23/30; tylko choroba: 8; tylko potrzeba: 5; brak obu zapisów: 7. To model współwystępowania dokumentacji, nie dane CDC. Uczestnik przygotowuje neutralną metrykę dwóch kart, z jawnym źródłem, niewiadomą i ograniczeniem wniosku. H5P pozostaje powiązany. Bez pozyskiwania rzeczywistych danych.
+
+## Stacja M. Uzasadnienie rozmowy i komfort udzielania odpowiedzi
+
+W badaniu mieszanym przeprowadzonym w placówkach podstawowej opieki w zachodnim Kolorado [Unpacking patient perspectives on social needs screening, PMID 38735120](https://pubmed.ncbi.nlm.nih.gov/38735120/) analizowano odpowiedzi 511 pacjentów oraz narracje z 20 wywiadów. Otrzymaniu wyjaśnienia celu przesiewu towarzyszyły większe szanse deklarowanego komfortu (OR 2,1; 95% CI 1,1–4,30) i postrzeganej użyteczności (OR 4,7; 2,8–7,8). To zależności obserwacyjne z określonej populacji, nie dowód, że jedno zdanie zapewni komfort każdej osobie. Relacje jakościowe pozwalały lepiej zrozumieć doświadczenia stygmatyzacji i znaczenie relacji z zespołem. W praktyce nie zastępujemy indywidualnej preferencji założeniem grupowym. W modelu uczymy się uzasadnienia celu i zachowania możliwości odmowy odpowiedzi.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DS37 | OR 2,1 przedstawiono jako wzrost komfortu o 110 punktów procentowych. | Iloraz szans nie jest różnicą bezwzględnych odsetków. |
+| DS38 | Postrzeganą użyteczność nazwano dowodem wykonania świadczenia. | Rozdziel ocenę doświadczenia od realizacji. |
+| DS39 | Liczbę wywiadów dodano do liczebności ankiet, zakładając niezależną próbę. | Sprawdź sposób doboru i możliwe pokrycie. |
+| DS40 | W modelu pytanie zadano bez wyjaśnienia celu. | Przygotuj krótkie neutralne wyjaśnienie i możliwość pominięcia. |
+| DS41 | Odmowę odpowiedzi nazwano brakiem współpracy. | Zachowaj status bez przypisywania motywacji. |
+| DS42 | Wynik z USA opisano jako regułę prawną dla Polski. | Odróżnij analizę doświadczeń od obowiązujących przepisów. |
+
+W fikcyjnym modelu 20 komunikatów 15 wyjaśnia cel, 12 opisuje dobrowolność odpowiedzi, dziewięć oba. Oba: 45%; tylko cel: 6; tylko dobrowolność: 3; brak obu: 2. Sporządź metrykę dwóch kart i popraw ich komunikat, nie zbierając rzeczywistych danych i nie inicjując przesiewu. H5P pozostaje powiązany.
