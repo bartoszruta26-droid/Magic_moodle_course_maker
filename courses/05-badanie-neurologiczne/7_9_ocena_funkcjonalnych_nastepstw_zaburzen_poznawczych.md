@@ -1637,3 +1637,24 @@ Poniższe źródła dobrano z uwzględnieniem wytycznych klinicznych, klasycznyc
 - Akty prawne należy odczytywać w aktualnym brzmieniu, z uwzględnieniem późniejszych zmian i przepisów wykonawczych.
 - Wytyczne międzynarodowe stanowią źródło wiedzy klinicznej, ale nie zastępują polskich przepisów, lokalnych procedur ani indywidualnej oceny pacjenta.
 - Materiał ma charakter dydaktyczny. Nie stanowi samodzielnej podstawy do rozpoznania, orzeczenia o zdolności do kierowania pojazdem, ograniczenia praw pacjenta ani zmiany farmakoterapii.
+
+## 25. Pracownia porównania źródeł informacji o funkcjonowaniu
+
+Badanie [PMID 38263747](https://pubmed.ncbi.nlm.nih.gov/38263747/) obejmowało 118 osób z łagodnymi zaburzeniami poznawczymi i ich informatorów. Autorzy analizowali rozbieżności pomiędzy ocenami funkcjonowania oraz wynikami obiektywnej oceny poznawczej. Większy stres informatora był związany z mniej korzystną oceną funkcjonowania osoby w odniesieniu do danych poznawczych. U osób z niższym poczuciem własnej skuteczności ocena własnych możliwości była mniej korzystna względem tych danych. Są to zależności w badanej grupie, nie podstawa do automatycznego odrzucania relacji osoby lub opiekuna. Pomiar poznawczy nie jest bezpośrednim pomiarem wykonania każdej czynności życiowej.
+
+W pracowni zapisujemy odrębne źródła, okres obserwacji, konkretną czynność i zakres niepewności. Nie przeprowadzamy żadnego rzeczywistego wywiadu, testu poznawczego, próby jazdy, operacji finansowej lub kontroli leków.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| OF1 | Opis osoby i opiekuna dotyczy różnych okresów. | Zachować daty oraz oba źródła. |
+| OF2 | Informator opisuje trudności, ale nie obserwował tej czynności. | Odróżnić relację pośrednią od bezpośredniej obserwacji. |
+| OF3 | Rozbieżność nazwana została dowodem kłamstwa. | Nie oceniać intencji, sprawdzić kontekst i zakres. |
+| OF4 | Dobry wynik poznawczy uznano za potwierdzenie wszystkich umiejętności domowych. | Rozdzielić przedmiot pomiaru i faktyczne wykonanie. |
+| OF5 | Grupowy związek stresu z ocenami przeniesiono na konkretną rodzinę. | Nie przypisywać indywidualnie mechanizmu bez odpowiedniej oceny. |
+| OF6 | Z braku raportu o jednej czynności wyprowadzono całkowitą niesamodzielność. | Wskazać brak informacji, pozostawić rozstrzygnięcie kompetentnemu zespołowi. |
+
+W fikcyjnych 20 zestawach 15 zawiera relację osoby, 12 relację informatora, dziewięć oba źródła. Oba: 45%; tylko osoba: 6; tylko informator: 3; brak obu: 2. To kompletność dokumentacji, nie zgodność ocen. Ocena po dwa punkty za kartę i po cztery za rachunek i granice.
+
+[Interaktywne H5P](h5p/07_09_cztery_pola_opisu_funkcjonowania.h5p): klikalna infografika, cztery wybierane etapy, animacja GIF 3,2 s i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa: karty OF1–OF6; wspólny autorski szablon, pakiet content-only. Renderowanie, dostępność, recenzja kliniczna i import Moodle otwarte.
+
+Źródło uzupełniające: Discrepancies between self- and informant-ratings of functional abilities and objective cognition: predictors of bias in mild cognitive impairment. [PMID 38263747](https://pubmed.ncbi.nlm.nih.gov/38263747/), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji formularzy.
