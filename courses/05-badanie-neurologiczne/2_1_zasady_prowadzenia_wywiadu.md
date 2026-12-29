@@ -1199,6 +1199,21 @@ Maksymalnie 12 punktów. Próg zaliczenia powinien być określony przez organiz
 11. Pacjent pozostaje podmiotem rozmowy, a jego godność i prywatność muszą być chronione.
 12. Zakres samodzielnych czynności zależy od kwalifikacji, uprawnień i procedur.
 
+## 25.1. Pracownia komunikacyjna. Właściwości rozmowy i jednostka analizy
+
+Kagan i wsp. przedstawili kontrolowaną ocenę szkolenia partnerów rozmowy osób z afazją [17]. W późniejszej analizie tej samej próby [18] opisano 80 uczestników tworzących 40 par: partner rozmowy i osoba z afazją. Po 20 par przydzielono do dwóch grup. W badaniu analizowano umiejętności partnerów oraz uczestnictwo osób z afazją; nie jest to próba rozpoznawania przyczyn zaburzeń mowy ani oceny zdolności do decyzji medycznych. Analiza wtórna z 2018 r. zwróciła uwagę na pogorszenie wybranych wyników u około jednej trzeciej nieprzeszkolonych uczestników grupy kontrolnej. To niewielka próba i wniosek eksploracyjny, nie diagnoza indywidualna. Nie sumujemy uczestników obu publikacji, ponieważ opisują ten sam projekt. W komunikacji należy rozdzielać możliwości osoby, warunki rozmowy i sposób, w jaki partner umożliwia jej wyrażenie zdania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WY1 | 40 par zapisano jako 40 wszystkich uczestników. | Rozdziel jednostki osób i par. |
+| WY2 | Analizę z 2018 r. dodano jako nowe niezależne badanie. | Zachowaj powiązanie publikacji. |
+| WY3 | Wypowiedź przy wsparciu nazwano automatycznie wypowiedzią osoby pomagającej. | Oznacz autorstwo oraz rolę wsparcia. |
+| WY4 | Długi czas odpowiedzi uznano za brak rozumienia. | Nie wnioskuj o poznaniu z samego tempa. |
+| WY5 | Udział w szkoleniu nazwano certyfikacją kompetencji klinicznych. | Zachowaj zakres i cel badania. |
+| WY6 | Brak odpowiedzi osoby uznano za jej zgodę. | Oznacz niewiadomą i respektuj właściwą procedurę. |
+
+W syntetycznym zbiorze 20 par 15 kart zawiera źródło wypowiedzi, 14 określa formę wsparcia, 11 oba. Oba: 55%; tylko źródło: cztery; tylko wsparcie: trzy; żadne: dwa. Sporządź metrykę dwóch fikcyjnych rozmów. Nie odgrywaj zaburzeń ani nie prowadź wywiadu z rzeczywistą osobą. [H5P: cztery pola wywiadu](h5p/02_01_wywiad_cztery_pola.h5p) pozostaje powiązany.
+
 ## 26. Bibliografia i źródła
 
 ### 26.1. Podręczniki i opracowania kliniczne
@@ -1229,6 +1244,9 @@ Maksymalnie 12 punktów. Próg zaliczenia powinien być określony przez organiz
 
 15. NICE. [Suspected neurological conditions: recognition and referral NG127](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), zal. 1.13.1; EN, dostęp 26.12.2026.
 16. Pacjent.gov.pl. Udar? Reaguj szybko. https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko, PL, dostęp 26.12.2026.
+
+17. Kagan A, Black SE, Duchan FJ, et al. Training volunteers as conversation partners using Supported Conversation for Adults with Aphasia: a controlled trial. J Speech Lang Hear Res. 2001;44(3):624–638. [PMID 11407567](https://pubmed.ncbi.nlm.nih.gov/11407567/).
+18. Kagan A, Simmons-Mackie N, Victor JC. The impact of exposure with no training: implications for future partner training research. J Speech Lang Hear Res. 2018;61(9):2347–2352. [PMID 30208393](https://pubmed.ncbi.nlm.nih.gov/30208393/). EN, abstrakty odczytano 29.12.2026; powiązana analiza wtórna.
 
 ### 26.5. Uwagi do korzystania ze źródeł
 
