@@ -67,8 +67,27 @@ Franciszek w *Fratelli tutti* 198–203 [3] przedstawia dialog jako spotkanie i 
 
 W 16 modelowych zapisach debat 11 zawiera poprawne odtworzenie stanowiska drugiej osoby, 10 oddziela fakt od oceny, siedem oba. Oba: 43,75%; tylko odtworzenie: cztery; tylko rozróżnienie: trzy; żadne: dwa. Wynik nie ocenia godności osób. Uczestnik sporządza krótkie neutralne podsumowanie rozmowy o terminie zebrania: punkty zgodne, różnica oraz niepotwierdzona informacja. Oceniający sprawdza poprawność odtworzenia i dobrowolność, nie wymaga osobistego wyznania przekonań. H5P pozostaje powiązany.
 
+## 7. Pracownia E. Rozmowa bez rywalizacji o wygraną
+
+W *Amoris laetitia* 140–141 [4] Franciszek wiąże rozwój dialogu rodzinnego z wrażliwością na drugą osobę, zakorzenieniem w wartościach oraz otwartością na rozwój własnego życia wewnętrznego i relacji społecznych. W zwykłej różnicy zdań można zrezygnować z potrzeby dowiedzenia własnej racji za wszelką cenę, nie rezygnując z uczciwego przedstawiania faktów. Uczucia nie są jednak obowiązkiem okazywania bliskości. Zalecenie budowania dialogu nie oznacza obowiązku rozmowy ze sprawcą przemocy ani pozostawania w niebezpiecznej relacji. Nie obciążamy osoby krzywdzonej odpowiedzialnością za zmianę postępowania sprawcy. W przypadku rzeczywistego zagrożenia pierwszeństwo ma bezpieczeństwo i właściwa pomoc, także 112. Ćwiczenie dotyczy wyłącznie fikcyjnych, niegroźnych sytuacji organizacyjnych.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| BP13 | Rozmówca traktuje uzgodnienie terminu jako wygraną nad drugą osobą. | Zapisz wspólny cel oraz różnicę w propozycjach. |
+| BP14 | Każdy brak zgody nazwano dowodem złej woli. | Nie przypisuj intencji bez podstawy. |
+| BP15 | Osoba chce odłożyć spokojną rozmowę. | Uznaj możliwość przerwy, bez kary i przymusu. |
+| BP16 | Gest czułości przedstawiono jako obowiązek niezależny od granic. | Szanuj autonomię i możliwość odmowy. |
+| BP17 | Rodzinne porozumienie ma zastąpić niezależną pomoc. | Nie ograniczaj bezpiecznych relacji i dostępu do wsparcia. |
+| BP18 | W modelu pojawia się groźba, a prowadzący wymaga mediacji. | Przerwij symulację konfrontacji; bezpieczeństwo ma pierwszeństwo. |
+
+### Stacja F. Wspólny cel i zakres sprzeciwu
+
+W 18 fikcyjnych notatkach 13 wskazuje wspólny cel, 12 opisuje możliwość odmowy, dziewięć oba. Oba: 50%; tylko cel: cztery; tylko odmowa: trzy; żadne: dwa. Opracuj podsumowanie, w którym pozostaje jawna różnica stanowisk oraz możliwość nieprzyjęcia propozycji. Wynik oceny dotyczy komunikatu, nie miłości ani wartości człowieka. Nie zbieramy wyznań o życiu prywatnym. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–139](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016.
 2. [Gov.pl — pomoc dla osób doznających przemocy domowej](https://www.gov.pl/web/gov/skorzystaj-z-pomocy-dla-osob-dotknietych-przemoca-w-rodzinie), PL. Odczyt obu 29.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja otwarta.
 3. Franciszek. [Fratelli tutti, 198–203](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 29.12.2026. Autorskie ćwiczenia i parafraza. Recenzja otwarta.
+
+4. Franciszek. [Amoris laetitia, 140–141](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016, odczyt 29.12.2026. Parafraza i przykłady autorskie; recenzja pastoralna otwarta.
