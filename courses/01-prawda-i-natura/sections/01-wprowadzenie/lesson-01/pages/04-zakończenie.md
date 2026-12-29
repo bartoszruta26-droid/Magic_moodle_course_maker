@@ -42,6 +42,21 @@ W fikcyjnej grupie edukacyjnej tablica z wtorku podaje sześć zgłoszeń, aktua
 
 Przed zakończeniem wybierz jedną kartę i w trzech zdaniach wyjaśnij: czego dotyczył błąd, jak go sprawdzić oraz jak poprawić informację z poszanowaniem godności. Nie wymagamy opisu osobistych konfliktów, wyznawania win ani ujawniania cudzych spraw. Wartość wychowawcza ćwiczenia polega na odpowiedzialnym uzasadnieniu i działaniu, nie na samej deklaracji. [Powtórka H5P](../media/cztery_pola_uzasadnienia.h5p) może uzupełnić lekcję; dostępność i nawigacja po imporcie nadal wymagają sprawdzenia. Karty są tekstową alternatywą, nie nowym ocenianym zadaniem.
 
+## Pracownia końcowa II. Sprostowanie bez przypisywania intencji
+
+[KKK 2477–2479, EN](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), [wersja ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a8_sp.html) odróżnia nieuzasadnione przypisywanie winy moralnej, nieuzasadnione ujawnianie cudzych przewinień i naruszanie reputacji przez twierdzenia niezgodne z prawdą. W ćwiczeniu nie rozstrzygamy indywidualnej winy: analizujemy zdania i ich podstawy. Życzliwa interpretacja nie oznacza obowiązku ignorowania udokumentowanej szkody ani powstrzymywania właściwego zgłoszenia zagrożenia. Można zachować niepewność co do zamiaru, jednocześnie stanowczo sprostować nieprawdziwą treść.
+
+| Karta | Modelowy komunikat | Proponowana korekta |
+|---|---|---|
+| Z7 | „Autor znał prawdę i celowo ją ukrył”, bez dowodu intencji. | Wskaż zweryfikowaną rozbieżność, pozostaw intencję nieustaloną. |
+| Z8 | Właściwemu odbiorcy nie przekazano sprostowania z obawy o reputację. | Oddziel ochronę dobrego imienia od zaniechania korekty. |
+| Z9 | Publiczna odpowiedź zawiera nieistotne informacje o rodzinie. | Zachowaj tylko treść niezbędną do wyjaśnienia. |
+| Z10 | Ocenę wniosku zastąpiono oceną całego człowieka. | Odnieś się do konkretnej tezy i jej podstawy. |
+| Z11 | Dwie wersje zapisu potraktowano jako dowód oszustwa. | Sprawdź datę, wersję i zakres zmiany. |
+| Z12 | W imię dyskrecji ktoś proponuje ukryć rzeczywiste zagrożenie. | Zachować właściwą drogę ochrony i zgłoszenia. |
+
+Zadanie końcowe: przeredaguj jedną kartę na dwa zdania, pierwsze weryfikowalne, drugie określające niewiadomą albo właściwy krok. Nie twórz komunikatu o realnej osobie i nie rozsyłaj go. To samoocena, bez nowych punktów. H5P pozostaje powiązany.
+
 Po zakończeniu użyj przewidzianego w lekcji przycisku kończącego. Samo odczytanie tej strony nie potwierdza uzyskania oceny, ukończenia kursu ani przyznania ECTS. Właściwe warunki poda organizator po weryfikacji konfiguracji.
 
-Źródła odczytano 27–28.12.2026, EN; linki bez reprodukcji.
+Źródła odczytano 27–29.12.2026, EN/ES; linki bez reprodukcji.
