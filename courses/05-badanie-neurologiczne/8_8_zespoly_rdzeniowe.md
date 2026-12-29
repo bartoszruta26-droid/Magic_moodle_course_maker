@@ -980,6 +980,21 @@ Jak należy postąpić, gdy obraz kliniczny wskazuje na uszkodzenie rdzenia, ale
 | MRI | Rezonans magnetyczny, podstawowe badanie miąższu rdzenia i tkanek miękkich |
 | TK | Tomografia komputerowa, szczególnie przydatna w ocenie struktur kostnych |
 
+## 21.1. Pracownia interpretacji czasu i obrazu w zespole rdzeniowym
+
+Zalewski i wsp. [18] opisali 133 dorosłych z rozpoznanym samoistnym zawałem rdzenia w historycznej serii klinicznej. Dane MRI były dostępne u 126 osób, a u 30 z nich początkowy obraz był opisany jako prawidłowy pomimo objawów. Wśród 29 osób z odpowiednią oceną danych dyfuzyjnych u 19 odnotowano ograniczenie dyfuzji. Te mianowniki dotyczą różnych podgrup. Nie wolno wyprowadzać z nich uniwersalnej czułości obrazowania ani szacować prawdopodobieństwa etiologii u nowej osoby. Badanie wykluczało m.in. uraz, ucisk i niedawną procedurę, dlatego nie obejmuje wszystkich zespołów rdzeniowych.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| ZR1 | Brak MRI u siedmiu osób uznano za obraz prawidłowy. | Rozdziel brak danych i wynik. |
+| ZR2 | 30 początkowych wyników bez zmian opisano jako 30 osób bez patologii. | Zachowaj czas, zakres oraz rozpoznanie w badaniu. |
+| ZR3 | Wynik 19/29 przypisano 133 uczestnikom. | Rozpoznaj odrębny mianownik. |
+| ZR4 | Dane z samoistnego zawału przeniesiono na każdy uraz. | Zachowaj kryteria włączenia. |
+| ZR5 | Zmianę obrazu nazwano pewnym dowodem określonej etiologii. | Pozostawić pełną interpretację właściwemu zespołowi. |
+| ZR6 | Fikcyjna karta opisuje nowy ciężki deficyt mimo wcześniejszego obrazu bez zmian. | W realnym zagrożeniu niezwłoczna pomoc; nie czekać na dodatkowe zajęcia. |
+
+Oblicz 30/126 ≈ 23,8% oraz 19/29 ≈ 65,5% (publikacja podaje 67%; wartość obliczona wprost z liczb różni się, dlatego zachowujemy liczby i oznaczenie rozbieżności). Nie są to udziały w populacji ogólnej. Uczestnik sporządza metrykę czasu, źródła, wyniku i braków. Pracujemy na fikcyjnych zapisach, bez badań na osobach, dobierania obrazowania lub leczenia. [H5P: cztery pola zespołów rdzeniowych](h5p/08_08_cztery_pola_zespolow_rdzeniowych.h5p) — numerowana infografika, cztery etapy, animacja GIF, trzy decyzje; alternatywa tekstowa: tabela ZR1–6. Autorski pakiet content-only, renderowanie i recenzja kliniczna otwarte.
+
 ## 22. Bibliografia i materiały edukacyjne
 
 1. Rupp R, Biering-Sørensen F, Burns S, Franz S, Furlan JC, Guest J, Jones L, Kirshblum S, Krassioukov A, McClure I, Rodriguez G, Schmidt Read M, Snider B, Schuld C, Tansey K, Walden K. **International Standards for Neurological Classification of Spinal Cord Injury: 9th edition 2026.** Top Spinal Cord Inj Rehabil. 2026;32(4):141–168. DOI: [10.46292/sci26-00067](https://doi.org/10.46292/sci26-00067). Pełny opis: [PubMed](https://pubmed.ncbi.nlm.nih.gov/42812624/).
@@ -999,6 +1014,8 @@ Jak należy postąpić, gdy obraz kliniczny wskazuje na uszkodzenie rdzenia, ale
 15. American Spinal Injury Association. **International Standards Committee Updates.** [https://asia-spinalinjury.org/international-standards-committee-updates/](https://asia-spinalinjury.org/international-standards-committee-updates/).
 16. EMSCI. **ISNCSCI Calculator and educational resources.** Narzędzie pomocnicze do sprawdzania klasyfikacji; nie zastępuje szkolenia i oceny klinicznej: [https://ais.emsci.org/](https://ais.emsci.org/).
 17. RadioGraphics. **Incomplete Cord Syndromes: Clinical and Imaging Review – rozmowa edukacyjna z autorami.** [YouTube](https://www.youtube.com/watch?v=ed8nW9bW_Q4).
+
+18. Zalewski NL, Rabinstein AA, Krecke KN, et al. Characteristics of Spontaneous Spinal Cord Infarction and Proposed Diagnostic Criteria. JAMA Neurol. 2019;76(1):56–63. [PMID 30264146](https://pubmed.ncbi.nlm.nih.gov/30264146/), doi:10.1001/jamaneurol.2018.2734. [Pełny tekst i tabela 2](https://jamanetwork.com/journals/jamaneurology/fullarticle/2702589). EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego, bez reprodukcji procedur.
 
 ### Uwagi dotyczące korzystania ze źródeł
 
