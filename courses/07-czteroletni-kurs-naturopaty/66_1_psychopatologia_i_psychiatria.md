@@ -149,6 +149,21 @@ Moduł 2 wytycznych WHO z 2025 r. [12] opisuje pięć obszarów reformy polityki
 
 W 16 modelowych kartach zadań 12 wskazuje kompetentną rolę, dziewięć określa przekazanie odpowiedzialności, siedem oba. Oba: 43,75%; tylko rola: 5; tylko przekazanie: 2; brak obu: 2. Prowadzący ocenia kompletność i język projektu, a nie kwalifikacje konkretnych ludzi ani jakość opieki rzeczywistych placówek. Uczestnik poprawia dwa zapisy i opisuje niewiadome. Nie zbieramy danych, nie wykonujemy przesiewu ani diagnozy. H5P pozostaje powiązany.
 
+## 10. Pracownia H. Osobisty cel i dobrowolny plan wsparcia
+
+Materiał WHO QualityRights [13] przedstawia samodzielne lub wspierane planowanie własnych celów dobrostanu. Plan jest tworzony przez zainteresowaną osobę, ewentualnie przy wsparciu osób przez nią wybranych. Z perspektywy edukacji należy odróżnić osobisty cel, możliwą pomoc, warunek organizacyjny i rzeczywiście potwierdzony rezultat. Nie należy zamieniać planu w nakaz ujawniania prywatnych przeżyć ani obietnicę wyleczenia. W sytuacji faktycznego kryzysu właściwa pomoc profesjonalna ma pierwszeństwo, a zajęcia edukacyjne nie zastępują leczenia. W Polsce w bezpośrednim zagrożeniu życia lub zdrowia należy pilnie wezwać pomoc 112/999.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PP25 | Organizator ustalił cel za osobę bez jej udziału. | Rozdziel propozycję i własny wybór osoby. |
+| PP26 | Wzór planu wymaga publicznego opowiedzenia o traumie. | Zachować dobrowolność, prywatność i możliwość pracy na karcie. |
+| PP27 | Sam udział w zajęciach nazwano poprawą zdrowia. | Odróżnić działanie od wyniku klinicznego. |
+| PP28 | W modelu osoba chce zmienić cel. | Zachować aktualną preferencję, nie oceniać jej motywacji. |
+| PP29 | Osobę wspierającą wybrano bez zainteresowanego. | Ustalić preferencję i granicę udostępnienia danych. |
+| PP30 | Organizator zapewnia, że plan zastąpi konsultację. | Skorygować fałszywą obietnicę i wskazać właściwe kompetencje. |
+
+W osobnym fikcyjnym modelu 20 kart zawiera 15 celów opisanych przez osobę, 12 uzgodnionych form wsparcia i dziesięć obu pól. Oba: 50%; tylko cel: 5; tylko wsparcie: 2; brak obu: 3. To kompletność materiału dydaktycznego. Uczestnik poprawia dwa zapisy i opisuje dobrowolny, dostępny sposób sprawdzenia wykonania modelowego celu. Nie odtwarzamy formularza WHO, nie wypełniamy planów uczestników, nie badamy ich psychicznie ani nie zmieniamy leczenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders. Geneva: WHO; 2024. [WHO](https://www.who.int/publications/i/item/9789240077263).
@@ -167,5 +182,7 @@ W 16 modelowych kartach zadań 12 wskazuje kompetentną rolę, dziewięć okreś
 11. WHO. [Guidance on mental health policy and strategic action plans: Module 3](https://www.who.int/publications/i/item/9789240106833), 2025, EN. Odczyt obu 29.12.2026; odsyłacze do dokumentów polityki publicznej.
 
 12. WHO. [Guidance on mental health policy and strategic action plans: Module 2](https://www.who.int/publications/i/item/9789240106819), 2025, EN; [PDF](https://iris.who.int/bitstream/handle/10665/380466/9789240106819-eng.pdf), obszary 3–4. Licencja dokumentu CC BY-NC-SA 3.0 IGO; odsyłacz bez reprodukcji, odczyt 29.12.2026.
+
+13. WHO. [Person-centred recovery planning for mental health and well-being: self-help tool](https://www.who.int/publications/i/item/9789241516822). WHO QualityRights, 2019, EN, odczyt 29.12.2026. Odsyłacz do podręcznika, przykłady autorskie.
 
 Źródła sprawdzone 24 i 29.12.2026. Materiał wymaga niezależnej recenzji.
