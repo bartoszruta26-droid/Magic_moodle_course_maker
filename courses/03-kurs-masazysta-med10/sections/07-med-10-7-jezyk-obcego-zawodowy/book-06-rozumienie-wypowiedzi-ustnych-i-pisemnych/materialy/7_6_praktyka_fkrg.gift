@@ -1,0 +1,71 @@
+::med10_7_6_fkrg_01::Wypełnij: ... the frame was narrow, the label was clear. {
+~Despite#Despite wymaga odpowiedniej frazy.
+=Although#Po łączniku jest pełne zdanie.
+~In spite#Brakuje of i odpowiedniej konstrukcji.
+}
+
+::med10_7_6_fkrg_02::Wypełnij: ... the small card, the title was long. {
+=Despite#Po despite jest fraza rzeczownikowa.
+~Although#W modelu although wprowadza zdanie.
+~Because#Because zmieniłoby relację.
+}
+
+::med10_7_6_fkrg_03::Który zapis odpowiada although the box was old? {
+~despite the box was old#Nie dostosowano konstrukcji.
+~despite the new box#Zmieniono cechę.
+=despite the old box#Zachowuje starość tego samego obiektu.
+}
+
+::med10_7_6_fkrg_04::Czy kontrast oznacza, że P jest fałszywe? {
+~Tak, zawsze P jest fałszywe.#P jest jawnie zadane.
+~Tak, zawsze Q jest fałszywe.#Q jest jawnie zadane.
+=Nie, w modelu oba fakty są podane.#Kontrast nie unieważnia stwierdzeń.
+}
+
+::med10_7_6_fkrg_05::Wersja despite the wide frame zamiast narrow frame co zmienia? {
+~Tylko kolejność.#Zmieniono cechę.
+=Pierwszy fakt.#Cecha ramki została zmieniona.
+~Tylko drugi fakt.#Q może pozostać bez zmiany.
+}
+
+::med10_7_6_fkrg_06::W modelu although the page was crowded, the symbol was visible. Co jest Q? {
+=Widoczność symbolu.#To drugie stwierdzenie.
+~Zatłoczenie strony.#To P.
+~Usunięcie napisów.#Nie podano takiego zdarzenia.
+}
+
+::med10_7_6_fkrg_07::Czy poprawna forma gramatyczna zapewnia zachowanie faktów? {
+~Tak, zawsze.#Można gramatycznie poprawnie zmienić cechę.
+~Nie, bo każde zdanie zmienia fakty.#Można też zachować treść.
+=Nie, trzeba sprawdzić treść.#Forma i treść są odrębne.
+}
+
+::med10_7_6_fkrg_08::Co wyraża because w odróżnieniu od although? {
+~Zawsze ten sam kontrast.#To inne znaczenie.
+=Relację przyczynową wskazaną w tekście.#Nie wolno dopisać jej bez podstawy.
+~Brak jakiejkolwiek relacji.#Because określa relację.
+}
+
+::med10_7_6_fkrg_09::Które zdanie zachowuje oba fakty: narrow frame i clear label? {
+=The label was clear despite the narrow frame.#Kolejność zmieniono, fakty nie.
+~The label was unclear despite the narrow frame.#Zmieniono cechę napisu.
+~The frame was clear despite the narrow label.#Zamieniono przypisanie cech.
+}
+
+::med10_7_6_fkrg_10::Co wynika z although the card was small, the title was long? {
+~Wszystkie małe karty uniemożliwiają długie tytuły.#To nie wynika z opisu.
+=Dwa fakty i kontrast w modelu.#Nie podano uniwersalnej przyczyny.
+~Małość spowodowała długość tytułu.#Przyczynowości nie stwierdzono.
+}
+
+::med10_7_6_fkrg_11::Czy despite the fact that P może być prawidłowe? {
+=Tak, po despite występuje fraza z fact.#Cała fraza zawiera osadzone zdanie.
+~Nie, żadne zdanie po fact nie jest dopuszczalne.#To nadmierne uproszczenie.
+~Tak, ale wyraża zawsze przyczynę.#Nie zmienia relacji na przyczynową.
+}
+
+::med10_7_6_fkrg_12::Co oznacza G? {
+~Obowiązek dopisania przyczyny.#Przyczyny nie podano.
+~Odrzucenie jednego faktu.#Oba fakty mogą pozostać.
+=Granica wniosku z podanych faktów.#Nie dodajemy nieustanowionej reguły.
+}
