@@ -146,6 +146,21 @@ W prospektywnym badaniu Arnolda i wsp. [7] uczestniczyło 921 osób kolejno zgł
 
 Oblicz 515/921 × 100 ≈ 55,9%. Pozostałe 406 osób nie należy do grupy z nowotworową przyczyną płynu w tej kohorcie. Nie wyliczaj dokładnej liczby wyników dodatnich, mnożąc zaokrągloną czułość przez 515; do tego potrzebna jest rzeczywista tabela liczebności. Zapisz cztery pola: populacja rekrutowana, populacja odniesienia, miara, ograniczenie. Porównaj je z pracowniami D i E; zbiorcze oszacowanie z metaanalizy może zawierać dane z wcześniej omawianych badań i nie stanowi automatycznie niezależnej replikacji. Zadanie dotyczy wyłącznie publikacji i fikcyjnych streszczeń, bez interpretowania rzeczywistych wyników osób ani ustalania postępowania.
 
+## 9.3. Pracownia G. Kategorie opisowe a wynik odniesienia
+
+Maleki i wsp. (2024) [8] przeanalizowali 223 przypadki z powiązanymi materiałami cytologicznymi płynu opłucnowego i biopsją opłucnej. W analizie wykorzystano międzynarodowy system raportowania cytopatologii płynów surowiczych (TIS). Kategoria ujemna w kierunku nowotworu stanowiła 75,8% raportów w badanej grupie; w tej kategorii odnotowano 23% rozpoznań nowotworowych w przyjętym standardzie odniesienia. Ogólna czułość wynosiła 45%, swoistość 97,7%, ujemna wartość predykcyjna 77%. Dobór osób z oboma materiałami ogranicza możliwość przeniesienia wyników na wszystkie osoby z wysiękiem. Nie interpretujemy tych wielkości jako niezmiennej częstości choroby w danej kategorii ani nie zlecamy biopsji lub innych zabiegów.
+
+| Karta | Fikcyjny opis | Rozwiązanie |
+|---|---|---|
+| PO19 | Raport niediagnostyczny uznano za ujemny. | Zachowaj odrębną kategorię i ograniczenie materiału. |
+| PO20 | 75,8% nazwano czułością cytologii. | To odsetek raportów w kategorii ujemnej. |
+| PO21 | Ujemną wartość predykcyjną 77% nazwano swoistością. | Rozróżnij miary oraz mianowniki. |
+| PO22 | Próbę z parami materiałów przedstawiono jako wszystkich pacjentów z płynem. | Zachowaj kryterium doboru. |
+| PO23 | Wynik „podejrzany” zastąpiono w notatce kategorycznym rozpoznaniem. | Przepisz dokładną kategorię raportu. |
+| PO24 | Brak raportu z materiału odniesienia uznano za wykluczenie choroby. | Zachowaj niewiadomą i potrzebę właściwego wyjaśnienia. |
+
+**Rachunek kontrolny:** w 40 czysto fikcyjnych raportach 30 należy do kategorii ujemnej, a wśród nich stan odniesienia potwierdzono jako nienowotworowy u 24 osób i nowotworowy u sześciu. Odsetek kategorii ujemnej to 75%; w tej kategorii 24/30 = 80% stanów nienowotworowych. Nie są to dane publikacji Malekiego. W modelu odróżnij kategorię raportu, jego datę, rodzaj odniesienia i niepewność. Dotychczasowy H5P pozostaje powiązany; żadnych zabiegów na osobach.
+
 ## 10. Źródła
 
 1. Roberts ME i wsp. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1–s42. https://thorax.bmj.com/content/78/Suppl_3/s1
@@ -158,5 +173,7 @@ Oblicz 515/921 × 100 ≈ 55,9%. Pozostałe 406 osób nie należy do grupy z now
 6. Kassirian S, Hinton SN, Cuninghame S, et al. Diagnostic sensitivity of pleural fluid cytology in malignant pleural effusions: systematic review and meta-analysis. Thorax. 2023;78(1):32–40. [PMID 35110369](https://pubmed.ncbi.nlm.nih.gov/35110369/), [DOI](https://doi.org/10.1136/thoraxjnl-2021-217959), EN, odczyt 29.12.2026, odsyłacz do abstraktu bez reprodukcji dokumentu.
 
 7. Arnold DT, De Fonseka D, Perry S, et al. Investigating unilateral pleural effusions: the role of cytology. Eur Respir J. 2018;52(5):1801254. [PMID 30262573](https://pubmed.ncbi.nlm.nih.gov/30262573/), [DOI](https://doi.org/10.1183/13993003.01254-2018), EN, odczyt 29.12.2026. Odsyłacz do źródła, bez reprodukcji dokumentu.
+
+8. Maleki Z, Graham AJ, Jones R, et al. Application of the international system for reporting serous fluid cytopathology on pleural effusion cytology with paired pleural biopsy. Cytopathology. 2024;35(6):695–705. [PMID 39091111](https://pubmed.ncbi.nlm.nih.gov/39091111/), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji procedur.
 
 Dostęp: 24.12.2026; uzupełnienie 29.12.2026. Wymagana recenzja kliniczna, weryfikacja lokalnych procedur i próba importu Moodle.
