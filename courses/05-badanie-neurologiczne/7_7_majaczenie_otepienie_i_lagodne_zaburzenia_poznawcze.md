@@ -1302,6 +1302,8 @@ Poniższe źródła dobrano z uwzględnieniem wytycznych klinicznych, stanowisk 
 29. Román GC, Tatemichi TK, Erkinjuntti T, Cummings JL, Masdeu JC, Garcia JH, Amaducci L, Orgogozo JM, Brun A, Hofman A, Moody DM, O'Brien MD, Yamaguchi T, Grafman J, Drayer BP, Bennett DA, Fisher M, Ogata J, Kokmen E, Bermejo F, Wolf PA, Gorelick PB, Bick KL, Pajeau AK, Bell MA, DeCarli C, Culebras A, Korczyn AD, Bogousslavsky J, Hartmann A, Scheinberg P. Vascular dementia: diagnostic criteria for research studies. Report of the NINDS-AIREN International Workshop. Neurology. 1993;43(2):250–260. DOI: [10.1212/WNL.43.2.250](https://doi.org/10.1212/WNL.43.2.250).
 30. World Health Organization. Dementia – fact sheet and public health information. [https://www.who.int/news-room/fact-sheets/detail/dementia](https://www.who.int/news-room/fact-sheets/detail/dementia).
 
+31. [Higher risk of progression to dementia in mild cognitive impairment cases who revert to normal](https://pubmed.ncbi.nlm.nih.gov/24353333/), EN, abstrakt badania prospektywnego, odczyt 29.12.2026; odsyłacz bez reprodukcji dokumentów i narzędzi badania.
+
 ## 24. Materiały edukacyjne i odnośniki praktyczne
 
 - **4AT – formularz, podręcznik i wersje językowe:** [https://www.the4at.com/](https://www.the4at.com/).
@@ -1311,6 +1313,23 @@ Poniższe źródła dobrano z uwzględnieniem wytycznych klinicznych, stanowisk 
 - **WHO, wytyczne redukcji ryzyka zaburzeń poznawczych i otępienia, wydanie drugie z 2026 r.:** [https://www.who.int/publications/i/item/9789240123557](https://www.who.int/publications/i/item/9789240123557).
 - **Główny Inspektorat Sanitarny – choroby otępienne:** [https://www.gov.pl/web/gis/choroby-otepienne](https://www.gov.pl/web/gis/choroby-otepienne).
 - **Alzheimer Europe – informacje dla osób z otępieniem i opiekunów:** [https://www.alzheimer-europe.org/](https://www.alzheimer-europe.org/).
+
+## 25. Warsztat: ponowna ocena poznawcza nie jest nieodwołalnym rozstrzygnięciem
+
+W populacyjnym badaniu Mayo Clinic Study of Aging [31] obserwowano 534 osoby w wieku co najmniej 70 lat z MCI. W czasie obserwacji o medianie 5,1 roku u 153 osób (28,7%) stwierdzono przejście do otępienia. U 201 (około 38%) status przynajmniej raz zmienił się na prawidłowe funkcjonowanie poznawcze, ale u 65% tej podgrupy później wystąpiło ponownie MCI lub otępienie. Wyniki opisują odrębne zdarzenia w kohorcie i różne mianowniki; kategorie nie są rozłączne w całej historii obserwacji. Nie można z nich wyznaczyć indywidualnego rokowania ani na ich podstawie uznać konkretnej osoby za wyleczoną. Nie zastępują one oceny nowej ostrej zmiany.
+
+| Karta | Materiał źródłowy lub fikcyjny | Klucz rozróżnienia |
+|---|---|---|
+| MC1 | 153/534 uczestników. | 28,7%; udział odnotowanej progresji w badanej kohorcie. |
+| MC2 | 201/534 uczestników. | Około 37,6%; udział odnotowanej rewersji. |
+| MC3 | 65% późniejszych zmian wśród osób po rewersji uznano za 65% całej próby. | Zachować właściwą podgrupę. |
+| MC4 | Dwie kategorie potraktowano jako wykluczające się przez cały okres. | Rozróżnić stany i zdarzenia w czasie. |
+| MC5 | Pojedynczy prawidłowy opis potraktowano jako gwarancję przyszłego stanu. | Nie wnioskować poza zakresem obserwacji. |
+| MC6 | Nagłe ciężkie pogorszenie w modelu nazwano rutynowym etapem wcześniejszego zaburzenia. | Przy faktycznym zagrożeniu natychmiast wezwać 112/999. |
+
+Uczestnik zapisuje datę, źródło, stan odniesienia i niewiadome. Nie dokonuje testów poznawczych, nie ocenia uczestników ani nie diagnozuje fikcyjnych osób.
+
+[H5P: cztery pola chronologii poznawczej](h5p/07_07_cztery_pola_chronologii_poznawczej.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Wspólny ponumerowany schemat graficzny, opisy dla tematu; alternatywa w kartach MC1–MC6. Pakiet content-only, renderowanie i import otwarte.
 
 ## Zakończenie
 
