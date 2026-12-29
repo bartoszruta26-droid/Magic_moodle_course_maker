@@ -151,6 +151,25 @@ KKK 1902–1904 [10] odróżnia moralne uzasadnienie władzy od samego faktu jej
 
 W 16 fikcyjnych propozycjach 12 opisuje cel, 11 dokumentuje sposób kontroli, osiem oba. Oba: 50%; tylko cel: 4; tylko kontrola: 3; brak obu: 1. Nie jest to wskaźnik moralnej wartości osób. Wybierz dwie karty i zaproponuj mniej obciążający środek, określając jego zalety i ograniczenia. Ocena dotyczy argumentacji, nie deklaracji religijnych. H5P pozostaje powiązany.
 
+## 12. Pracownia I. Trzy wymiary dobra wspólnego i odpowiedzialność za przyszłość
+
+KKK 1907–1909 [1] przedstawia trzy powiązane elementy dobra wspólnego: poszanowanie osoby i jej praw, warunki rozwoju społecznego oraz pokój wynikający ze sprawiedliwego porządku. Franciszek w *Laudato si'* 156–159 [11] wiąże tę zasadę z troską o ubogich i sprawiedliwością między pokoleniami. W fikcyjnym planie remontu wspólnego pomieszczenia efekt finansowy nie stanowi jedynego kryterium: uwzględnij obecnych uczestników, osoby o ograniczonym dostępie, trwałość rozwiązania oraz przyszłe koszty eksploatacji. Troska o przyszłość nie oznacza odmowy pomocy osobom potrzebującym dzisiaj. Nie należy też przedstawiać konkretnego wariantu finansowego jako jedynego rozwiązania nakazanego przez encyklikę. Wybór środków wymaga odpowiedzialnej oceny sytuacji, danych i kompetencji.
+
+### Stacja I1. Sześć kart planowania
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DW25 | Najtańszy wariant wyklucza część osób z uczestnictwa. | Uwzględnić prawo do szacunku i rzeczywistą dostępność. |
+| DW26 | Koszt późniejszej naprawy przeniesiono na przyszłych użytkowników bez analizy. | Włączyć skutki długofalowe. |
+| DW27 | Zakup nowego wyposażenia uznano za jedyny wyraz solidarności. | Rozważyć wariant wykorzystania istniejących zasobów. |
+| DW28 | Brak konfliktu nazwano dowodem sprawiedliwości. | Sprawdzić możliwość wyrażenia uwagi i rzeczywiste warunki. |
+| DW29 | Osoby o małych dochodach pominięto z powodu niskiej liczebności. | Rozważyć skutki dla osób szczególnie narażonych na wykluczenie. |
+| DW30 | Autorski harmonogram przedstawiono jako urzędowy nakaz Kościoła. | Rozróżnić zasadę doktrynalną i praktyczne rozwiązanie. |
+
+### Stacja I2. Audyt modelowy
+
+W 20 propozycjach fikcyjnej społeczności 14 opisuje obciążenie bieżące, 12 przyszłe, dziewięć oba. Oba: 45%; tylko bieżące: 5; tylko przyszłe: 3; brak obu: 3. To kompletność planów, nie pomiar moralności ludzi. Przygotuj krótkie porównanie dwóch alternatyw, uwzględnij perspektywę osoby słabszej, termin przeglądu i granicę odpowiedzialności. Nie uruchamiamy realnych zbiórek, nie gromadzimy danych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Kościół katolicki. KKK 1906–1912. [Dobro wspólne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
@@ -167,5 +186,7 @@ W 16 fikcyjnych propozycjach 12 opisuje cel, 11 dokumentuje sposób kontroli, os
 9. KKK 2238–2242. [Władza w społeczności cywilnej, EN](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/v_the_authorities_in_civil_society.html); [wydanie ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a4_sp.html). Odczyt 29.12.2026, odsyłacze do oficjalnych wersji językowych, bez reprodukcji dokumentów.
 
 10. KKK 1902–1904. [Authority, EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/i-authority.index.html), [wydanie IT](https://www.vatican.va/archive/catechism_it/p3s1c2a2_it.htm). Odczyt 29.12.2026; odsyłacze do oficjalnych wersji, bez reprodukcji dokumentów.
+
+11. Franciszek. *Laudato si'*, nr 156–159, 24.05.2015. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html) · [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html) · [LA](https://www.vatican.va/content/francesco/la/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html). Odczyt 29.12.2026.
 
 Źródła sprawdzono 24 i 29.12.2026. Recenzja teologiczna, prawna oraz test Moodle pozostają otwarte.
