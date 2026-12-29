@@ -89,6 +89,23 @@ W tekście jednolitym [1] § 27 dotyczy mebli, § 30 posadzek oraz ich styku ze 
 
 Dla trzech fikcyjnych pomieszczeń przygotuj oddzielne wiersze dotyczące mebli, podłogi i połączenia ze ścianą. Zastosuj trzy statusy: wymaganie do oceny, wyjątek wymagający potwierdzenia, brak danych. W próbce 30 wierszy poprawnie wskazano jednostkę redakcyjną w 24, a zakres wyjątku sprawdzono w 18; oba warunki w 15. To 50% kart kompletnych w tych dwóch polach. Certyfikatu zgodności lokalu nie wydajemy nawet przy wyniku 100%. Przykładowe rozwiązania omawia się na dokumentach modelowych, bez ingerencji w rzeczywistą infrastrukturę.
 
+## 9. Stacja H. Zgodność powierzchni i dokumentacja producenta
+
+Materiały CDC dotyczące utrzymania środowiska opieki [5] rozróżniają m.in. często dotykane powierzchnie wyposażenia, powierzchnie mające niewielki kontakt z rękami oraz przedmioty o szczególnych wymaganiach producenta. Istotna jest nie tylko możliwość osiągnięcia pożądanego efektu higienicznego, lecz również zgodność stosowanych rozwiązań z materiałem, funkcją urządzenia i instrukcją bezpiecznej eksploatacji. Dokument producenta określonego urządzenia może dotyczyć tylko jego bieżącej wersji. Nie należy przenosić informacji z instrukcji innego modelu na wyposażenie o podobnym wyglądzie. Brak dokumentacji nie jest automatycznym dowodem dopuszczalności dowolnego produktu. Wątpliwości dotyczące rzeczywistej zgodności należy przekazać osobie odpowiedzialnej i wyjaśnić z producentem lub właściwym specjalistą. CDC to źródło amerykańskie, a nie polski przepis sanitarny. Ćwiczenie nie dotyczy doboru substancji, przygotowania roztworów, postępowania z urządzeniami ani wykonywania dezynfekcji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PS19 | Instrukcja ma poprawną nazwę serii, ale inny wariant urządzenia. | Porównaj identyfikator i wersję. |
+| PS20 | Zgodność materiału uznano za dowód skuteczności procesu. | Rozdziel wymagania materiałowe i ocenę procedury higienicznej. |
+| PS21 | Brak instrukcji opisano jako zgodność bez ograniczeń. | Oznacz brak dokumentu i potrzebę właściwego ustalenia. |
+| PS22 | Dostępność produktu została uznana za jego dopuszczenie. | To różne statusy. |
+| PS23 | Zmianę wyglądu uznano za potwierdzenie oceny technicznej. | Zapisz obserwację bez wnioskowania krzyżowego. |
+| PS24 | Zagraniczne wskazówki nazwano polskimi obowiązkami prawnymi. | Rozróżnij kontekst źródła i podstawę prawną. |
+
+### Stacja I. Matryca zgodności dokumentów
+
+W próbie 24 fikcyjnych rekordów 18 ma właściwy kod modelu, 15 aktualną wersję instrukcji, 11 oba. Oba: 45,8%; tylko model: siedem; tylko instrukcja: cztery; żadne: dwa. Wybierz dwie karty z różnymi brakami i napisz neutralną prośbę o potwierdzenie statusu, bez nazw realnych produktów. Nie rozstrzygaj w tym ćwiczeniu zgodności technologicznej. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ELI. [Dz.U. 2022 poz. 402 — tekst jednolity rozporządzenia o pomieszczeniach i urządzeniach podmiotów leczniczych](https://eli.gov.pl/eli/DU/2022/402/ogl), PL, w szczególności rozdział wymagań ogólnych. Przed zastosowaniem sprawdzić aktualne zmiany i zakres.
@@ -97,6 +114,8 @@ Dla trzech fikcyjnych pomieszczeń przygotuj oddzielne wiersze dotyczące mebli,
 3. CDC. [Considerations for Reducing Risk: Surfaces in Healthcare Facilities](https://www.cdc.gov/healthcare-associated-infections/hcp/infection-control/index.html), EN, odczyt 29.12.2026. Odsyłacz do organizacji bezpieczeństwa i zakresu odpowiedzialności; recenzja BHP i sanitarna otwarta.
 
 4. ELI. [Rozporządzenie z 26 marca 2019 r. — metryka aktu](https://eli.gov.pl/eli/DU/2019/595/ogl); [tekst jednolity § 27 i §§ 30–31](https://eli.gov.pl/api/acts/DU/2022/402/text.html), odczyt 29.12.2026. Odsyłacze, nie kopia dokumentu. Interpretacja szczegółowa do niezależnego przeglądu prawnego i sanitarnego.
+
+5. CDC. [Environmental Services: Guidelines for Environmental Infection Control in Health-Care Facilities](https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-services.html), EN, odczyt 29.12.2026. Odsyłacz do zasad doboru dokumentacji, nie instrukcja techniczna. Recenzja BHP i sanitarna otwarta.
 
 Usunięto ogólny szablon zabiegowy oraz nieuzasadnione stałe parametry. Poprzednia wersja pozostaje w historii Git. Zachowano indeks, ścieżkę i konfigurację kursu. Recenzja i Moodle otwarte.
 
