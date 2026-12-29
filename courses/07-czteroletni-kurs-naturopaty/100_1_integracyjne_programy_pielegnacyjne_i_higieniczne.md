@@ -127,6 +127,25 @@ Zalecenia NICE NG27, pkt 1.5.29–36 [7], rozpatrują udział bliskich w planowa
 
 W 16 fikcyjnych rekordach 12 zawiera potwierdzoną gotowość, dziewięć zakres dostępności, siedem oba. Oba: 43,75%; tylko gotowość: 5; tylko dostępność: 2; brak obu: 2. To kontrola dokumentacji, nie ocena jakości opieki. Uczestnik zapisuje źródło, datę, zakres i niewiadomą. Nie przeprowadzamy rzeczywistych instruktaży pielęgnacyjnych, transferów ani rozmów z opiekunami. H5P pozostaje powiązany.
 
+## 10. Warsztat E – cel osoby, uzgodniony plan i jego aktualizacja
+
+WHO ICOPE, wydanie 2 z 2025 r. [1,8], opisuje model zintegrowanej opieki nad osobami starszymi uwzględniający indywidualne potrzeby, priorytety oraz uwarunkowania społeczne. Przewodnik szkoleniowy modułu 17 [9] odróżnia ustalenie celu osoby, uzgodnienie działań, ich zapis i przekazanie planu za jej zgodą. W praktyce organizacyjnej plan nie powinien być utożsamiany z samym wykazem usług: trzeba zachować, kto określił cel, kto uzgodnił zakres pomocy oraz jakie warunki wymagają późniejszego sprawdzenia. Uczestnik kursu nie dokonuje oceny funkcjonalnej ani nie przejmuje roli zespołu medycznego. Nie uznaje też potrzeb opiekuna za tożsame z potrzebami osoby wspieranej.
+
+### Stacja E1. Cel i środki
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| E1 | Termin usługi wpisano jako cel osoby bez jej wypowiedzi. | Oddzielić cel od środka organizacyjnego. |
+| E2 | Plan zawiera zaplanowane działanie, ale brak uzgodnienia. | Zachować status propozycji. |
+| E3 | Dwa dokumenty dotyczą różnych wersji planu. | Wskazać daty, źródło i potwierdzoną wersję. |
+| E4 | W modelowym formularzu skopiowano cel opiekuna do pola osoby wspieranej. | Zachować odrębne perspektywy. |
+| E5 | Zmieniono warunki zamieszkania bez sprawdzenia dotychczasowego planu. | Odnotować potrzebę aktualizacji przez właściwy zespół. |
+| E6 | W projekcie nie ma ustalonego terminu ponownego kontaktu. | Oznaczyć brak, nie obiecywać wykonania. |
+
+### Stacja E2. Kontrola wersji
+
+W 24 fikcyjnych kartach 18 wskazuje cel osoby, 16 status jego uzgodnienia, 12 oba. Oba: 50%; tylko cel: 6; tylko status: 4; brak obu: 2. To kompletność modelu, nie miara zdrowia czy skuteczności opieki. Uczestnik poprawia dwa wpisy i wskazuje warunek aktualizacji planu, bez kontaktów z rzeczywistymi osobami. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care. 2nd ed. Geneva: WHO; 2025. https://www.who.int/publications/i/item/9789240103726
@@ -138,5 +157,8 @@ W 16 fikcyjnych rekordach 12 zawiera potwierdzoną gotowość, dziewięć zakres
 6. National Institute for Health and Care Excellence. Transition between inpatient hospital settings and community or care home settings for adults with social care needs. NG27. [Recommendations, 1.5.1–2, 1.5.16–19](https://www.nice.org.uk/guidance/ng27/chapter/Recommendations). EN; odsyłacz do oficjalnych zaleceń, sprawdzono 29.12.2026.
 
 7. NICE. [NG27, 1.5.29–36: Involving carers, Support and training for carers, After transfer from hospital](https://www.nice.org.uk/guidance/ng27/chapter/Recommendations), EN, odczyt 29.12.2026, odsyłacz bez reprodukcji dokumentu.
+
+8. WHO. [ICOPE, 2nd ed., strona wydania](https://www.who.int/publications/b/71300), 2025, EN; licencja podręcznika CC BY-NC-SA 3.0 IGO, odsyłacz bez reprodukcji.
+9. WHO. [ICOPE Module 17: Personalised Care Plan, Version 2.0, s. 13 PDF](https://cdn.who.int/media/docs/default-source/mca-documents/ageing/icope-training-programme/revised-modules-19-may-2025/who-icope_m17_personalised-care-plan_fg.pdf#page=13), EN; materiał szkoleniowy, odsyłacz do źródła, odczyt 29.12.2026.
 
 Źródła internetowe sprawdzono 24.12.2026; uzupełnienie 29.12.2026. **Status:** niezależna recenzja pielęgniarska i medyczna, weryfikacja lokalnych procedur oraz import próbny Moodle pozostają do wykonania.
