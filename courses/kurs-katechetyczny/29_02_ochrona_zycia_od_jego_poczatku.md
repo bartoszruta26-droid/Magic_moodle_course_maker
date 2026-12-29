@@ -152,6 +152,28 @@ W *Evangelium vitae* 99 [10] Jan Paweł II zwraca się również do kobiet, któ
 
 W arkuszu oceniane są cztery elementy: poprawne przywołanie źródła, nienaruszanie prywatności, wolność wyboru oraz właściwa rola pomocy. Uczestnik opracowuje krótkie fikcyjne ogłoszenie o możliwościach wsparcia. Nie publikuje go, nie kontaktuje się z rzeczywistymi osobami i nie przeprowadza indywidualnej oceny sytuacji. Dotychczasowy H5P pozostaje powiązany.
 
+## 10. Pracownia H. Warunki społeczne sprzyjające ochronie życia
+
+W *Evangelium vitae* 90 [11] odpowiedzialność za ochronę życia obejmuje nie tylko osobiste działania, ale także kształtowanie warunków instytucjonalnych i społecznych. Dokument zwraca uwagę na współodpowiedzialność osób, rodzin, stowarzyszeń oraz władz publicznych, z poszanowaniem wszystkich i zasad demokratycznych. Wskazuje m.in. na potrzebę usuwania przyczyn utrudniających przyjęcie dziecka oraz pogodzenia pracy zawodowej z życiem rodzinnym. Nie nadaje katechecie kompetencji do rozstrzygania indywidualnych świadczeń lub sporów prawnych. Ćwiczymy rozpoznawanie barier i zakresu odpowiedzialności, a nie ocenę czyichś decyzji.
+
+### Stacja H1. Od bariery do możliwej zmiany
+
+| Karta | Fikcyjna sytuacja | Klucz do omówienia |
+|---|---|---|
+| Ż37 | Oferta wsparcia działa wyłącznie w godzinach pracy zainteresowanych. | Rozpoznaj barierę czasu; porównaj możliwość innego terminu. |
+| Ż38 | Informacja o pomocy jest dostępna wyłącznie na niedostępnym dla części odbiorców plakacie. | Zaproponuj dostępny odpowiednik tekstowy i sprawdzalny kontakt. |
+| Ż39 | Grupa uważa, że sama deklaracja wystarczy do usunięcia przeszkody mieszkaniowej. | Rozróżnij wartość moralną, rzeczywisty problem i kompetencje instytucji. |
+
+### Stacja H2. Ocena propozycji społecznej
+
+| Karta | Fikcyjna sytuacja | Klucz do omówienia |
+|---|---|---|
+| Ż40 | W projekcie pomocy brak informacji o dostępności dla osób z niepełnosprawnością. | Uzupełnij warunki dostępu bez zbierania prywatnych danych. |
+| Ż41 | Fikcyjne stowarzyszenie przypisuje sobie rozstrzyganie prawa do świadczenia. | Wskaż właściwy organ; nie przedstawiaj interpretacji jako decyzji. |
+| Ż42 | W analizie programu pomocy policzono deklaracje, ale nie potwierdzone możliwości skorzystania. | Odróżnij obietnice od dostępności; zaplanuj niezależną kontrolę. |
+
+W arkuszu porównaj 24 fikcyjne oferty: 18 z podanym terminem, 15 z potwierdzonym sposobem kontaktu, 12 z oboma. Oba: 50%; tylko termin: 6; tylko kontakt: 3; żadne: 3. Liczby mierzą wyłącznie kompletność informacji, nie rzeczywiste korzystanie ani skuteczność wsparcia. Przygotuj propozycję poprawy jednej bariery, nazwij odpowiedzialną instytucję i warunek weryfikacji. Nie publikuj ani nie kontaktuj się z rzeczywistymi osobami. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Katechizm Kościoła Katolickiego, 2270–2275](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.html), EN.
@@ -169,5 +191,7 @@ W arkuszu oceniane są cztery elementy: poprawne przywołanie źródła, nienaru
 9. Jan Paweł II. *Evangelium vitae*, nr 98. [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html) · [ES](https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html). Lektura pierwotna: odpowiedzialność za formację i kulturę szacunku dla życia; odsyłacze bez reprodukcji dokumentów. 
 
 10. Jan Paweł II. *Evangelium vitae*, nr 99. [PL, s. 80](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.pdf#page=80), [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html). Lektura pierwotna dotycząca miłosierdzia i nadziei, odczyt 29.12.2026; bez reprodukcji dokumentu.
+
+11. Jan Paweł II. *Evangelium vitae*, nr 90. [PL, s. 73](https://m.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.pdf#page=73), [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html). Źródła pierwotne, odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28–29.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów. Recenzja i Moodle otwarte.
