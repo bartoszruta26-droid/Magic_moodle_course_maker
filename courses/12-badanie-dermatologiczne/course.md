@@ -154,6 +154,9 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 
 ### 7.2. Ocena ogniska
 
+[Teoria 7.2](modul-07/07-02/rozdzial.md) · [Praktyka](modul-07/07-02/praktyka.md) · [Multimedia i H5P](modul-07/07-02/media.md)
+
+
 - 7.2.1. Spoistość
 - 7.2.2. Głębokość
 - 7.2.3. Ruchomość względem podłoża
