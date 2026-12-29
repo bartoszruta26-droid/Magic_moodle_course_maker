@@ -68,6 +68,33 @@ W 16 modelowych kartach 12 wskazuje jednostkę i datę, dziesięć podaje źród
 
 Rachunek wyłącznie na danych abstrakcyjnych: 12 jednostek z całkowitych 100 jednostek to 12%; 12 jednostek ze 150 to 8%. Procent zmienia się wraz z mianownikiem. Nie są to dane rzeczywistej instalacji ani ocena jej zgodności. W dwóch metrykach wskaż przepis, źródło liczb, jednostkę, zakres i niewiadomą. Pełny audyt zmian przepisów oraz ocena techniczna pozostają otwarte. H5P pozostaje powiązany.
 
+## 7. Pracownia D. Termin przeglądu i dowód wykonania
+
+W § 40 rozporządzenia dotyczącego pomieszczeń podmiotu wykonującego działalność leczniczą [3,5] przewidziano okresowe przeglądy i odpowiednie czynności utrzymania instalacji mechanicznej wentylacji i klimatyzacji według zaleceń producenta, co najmniej raz na 12 miesięcy, z obowiązkiem dokumentowania wykonania. Należy ustalić zakres stosowania regulacji i rzeczywisty typ instalacji. Wymóg ten nie zastępuje instrukcji urządzenia ani oceny technicznej, a w określonych warunkach mogą być potrzebne częstsze czynności. Nie przenosimy tej reguły automatycznie na wszystkie lokale niemedyczne. Metryka ELI tekstu jednolitego z 2022 r. wskazuje status obowiązujący; sprawdzenie ograniczono do wskazanego przepisu i strony aktu, nie całej dokumentacji budynku.
+
+| Pole kontrolne | Przykładowy wpis | Co trzeba rozróżnić? |
+|---|---|---|
+| Urządzenie | Kod A, lokal X | Czy dokument dotyczy dokładnie tej instalacji |
+| Termin | Plan 12 czerwca | Termin planowany nie jest datą wykonania |
+| Zakres | Opis wykonanych czynności | Sama faktura nie wyjaśnia zakresu |
+| Odpowiedzialność | Osoba wyznaczona do sprawdzenia | Kto potwierdza dokument, nie kto go tylko przesłał |
+| Niewiadome | Brak aktualnej instrukcji | Potrzeba profesjonalnej weryfikacji |
+
+### Stacja D1. Sześć kart decyzji
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| WL13 | Harmonogram przeglądów przedstawiono jako rejestr wykonanych prac. | Odróżnij zamiar od potwierdzenia. |
+| WL14 | Dokument innego urządzenia przypisano temu samemu lokalowi. | Sprawdź identyfikator i zakres. |
+| WL15 | Termin co 12 miesięcy uznano za jedyny wyznacznik niezależnie od instrukcji. | Uwzględnij właściwe zalecenia i warunki. |
+| WL16 | Wykonanie opisano bez daty. | Zachowaj brak, nie wpisuj daty planowanej. |
+| WL17 | Podpis odbiorcy faktury uznano za techniczne potwierdzenie sprawności. | Rozdziel funkcje i odpowiedzialność. |
+| WL18 | Przepis dla podmiotu leczniczego zastosowano bez ustalenia charakteru działalności. | Zweryfikuj zakres regulacji. |
+
+### Stacja D2. Fikcyjna oś czasu
+
+Raport A: wykonanie 10 stycznia, nowy termin 8 stycznia następnego roku. Raport B: plan 10 stycznia, brak dowodu wykonania. W pierwszym przypadku porównaj daty jedynie jako ćwiczenie kalendarza; w drugim brak podstaw do przyjęcia aktualnej daty przeglądu. Dla 20 fikcyjnych rekordów 14 zawiera datę, 11 dokument wykonania, osiem oba. Oba: 40%; tylko data: 6; tylko dokument: 3; brak obu: 3. Wskaźnik nie jest wynikiem kontroli prawnej ani pomiarem jakości powietrza. Każdy student przygotowuje neutralną metrykę dwóch urządzeń i listę niewiadomych. Nie wykonujemy przeglądów, pomiarów ani zmian instalacyjnych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ELI. [Dz.U. 2003 nr 169 poz. 1650, metryka i zmiany](https://eli.gov.pl/eli/DU/2003/1650/ogl), [tekst, §§ 25–37, s. 7–8](https://eli.gov.pl/api/acts/DU/2003/1650/text.pdf#page=7), PL.
@@ -75,5 +102,7 @@ Rachunek wyłącznie na danych abstrakcyjnych: 12 jednostek z całkowitych 100 j
 3. ELI. [Dz.U. 2022 poz. 402, § 40](https://eli.gov.pl/api/acts/DU/2022/402/text.html), PL. Odsyłacze urzędowe odczytane 29.12.2026; pełny audyt zmian i recenzja otwarte.
 
 4. ELI. [Ogólne przepisy BHP, tekst jednolity 2003, § 38 części głównej](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL, odczyt 29.12.2026. Porównano z informacją PIP; nie stanowi pełnego audytu aktualności prawnej.
+
+5. ELI. [Dz.U. 2022 poz. 402, status i metryka](https://eli.gov.pl/eli/DU/2022/402/ogl), [§ 40, s. 7](https://eli.gov.pl/api/acts/DU/2022/402/text.pdf#page=7), PL. Odczyt 29.12.2026; ocena zastosowania do lokalu wymaga niezależnego audytu.
 
 <!-- subch-v2 -->
