@@ -119,6 +119,23 @@ Portal Pacjent.gov.pl opisuje rolę punktu zgłoszeniowo-koordynacyjnego centrum
 
 W fikcyjnym modelu 20 kart ma 14 sprawdzonych dat i 12 potwierdzonych informacji o obszarze działania, dziewięć oba. Oba: 45%; tylko data: pięć; tylko obszar: trzy; żadne: trzy. To kontrola informacji, nie ocena dostępności świadczeń w rzeczywistości. Przygotuj dwie karty z oznaczeniem braków; nie dzwoń do placówek w celu symulacji i nie wykorzystuj danych osób. H5P pozostaje powiązany.
 
+## 11. Pracownia I. Pomoc środowiskowa i różne cele wsparcia
+
+Pakiet WHO dotyczący środowiskowych usług docierających do osób potrzebujących pomocy [10] opisuje formy organizacyjne pozwalające wspierać osoby w różnych miejscach życia, z poszanowaniem praw człowieka i ich potrzeb. Odróżnia się udostępnienie informacji o usłudze, organizację dostępu, potwierdzony kontakt oraz rzeczywiście dostarczoną profesjonalną pomoc. Dodatkowe wsparcie socjalne, np. związane z miejscem zamieszkania, nie jest automatycznie świadczeniem psychoterapeutycznym. Dokument WHO jest materiałem dotyczącym systemów i organizacji usług, nie uprawnieniem do samodzielnych interwencji w domu osoby. W ćwiczeniu nie odwiedzamy nikogo, nie oceniamy stanu psychicznego i nie inicjujemy kontaktu z rzeczywistymi osobami. Zachowujemy granice kompetencji i prywatności.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PY19 | Zorganizowany dojazd uznano za przeprowadzoną psychoterapię. | Rozdziel pomoc organizacyjną i kliniczną. |
+| PY20 | Samo istnienie usługi przedstawiono jako potwierdzony dostęp. | Sprawdź warunki i status. |
+| PY21 | Osoba wspierająca uznała, że może odwiedzić kogoś bez uzgodnienia. | Szanuj prywatność i właściwy zakres działania. |
+| PY22 | Brak odpowiedzi nazwano odmową wszelkiej pomocy. | Nie przypisuj intencji; zachowaj niewiadomą. |
+| PY23 | Opis zagranicznego modelu usług nazwano polską normą prawną. | Rozróżnij kontekst i obowiązujące przepisy. |
+| PY24 | W realnym zagrożeniu pomoc ma czekać na zwykły kontakt. | Natychmiast wezwać 112. |
+
+### Stacja J. Karta kolejnych statusów
+
+W fikcyjnym modelu 20 kart zawiera 15 potwierdzeń otrzymania informacji i 12 potwierdzeń kontaktu, dziewięć oba. Oba: 45%; tylko informacja: sześć; tylko kontakt: trzy; żadne: dwie. Wpisz odrębne pola informacji, dostępu i faktycznie zrealizowanego świadczenia. Żaden wynik nie mierzy jakości życia ani skuteczności terapii. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Brief structured psychological treatment for adults with depression. https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/depression/brief-structured-psychological-treatment
@@ -134,4 +151,6 @@ W fikcyjnym modelu 20 kart ma 14 sprawdzonych dat i 12 potwierdzonych informacji
 
 9. Pacjent.gov.pl. [Leczenie ambulatoryjne dorosłych](https://pacjent.gov.pl/leczenie-ambulatoryjne-doroslych) i [pomoc psychiatryczna i leczenie uzależnień](https://pacjent.gov.pl/pomoc-psychiatryczna-i-leczenie-uzaleznien), PL, odczyt 29.12.2026. Informację dotyczącą zapowiedzianych zmian sprawdzono także w [5]. Przed wykorzystaniem sprawdzić aktualną organizację usług.
 
-Źródła sprawdzono 24 i 29.12.2026. Cel rozbudowy 2500–3500 słów. Opracowanie czteroletniego kursu, wymagające niezależnej recenzji psychologiczno-klinicznej i próbnego importu Moodle.
+10. WHO. [Community outreach mental health services: Promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025806), 2021, EN, odczyt 30.12.2026. Odsyłacz do organizacji usług; autorskie przykłady, bez reprodukcji dokumentu.
+
+Źródła sprawdzono 24, 29 i 30.12.2026. Cel rozbudowy 2500–3500 słów. Opracowanie czteroletniego kursu, wymagające niezależnej recenzji psychologiczno-klinicznej i próbnego importu Moodle.
