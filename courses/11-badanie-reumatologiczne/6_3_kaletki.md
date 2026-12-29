@@ -121,6 +121,21 @@ Alasaarela i Alasaarela [7] opisali 44 osoby z reumatoidalnym zapaleniem stawów
 
 61/88 ≈ 69,3% barków oraz 35/44 ≈ 79,5% osób; 51/88 ≈ 58,0% barków oraz 32/44 ≈ 72,7% osób. Proporcje różnią się, ponieważ jednostki są powiązane wewnątrz osób. Sporządź metrykę dwóch rzędów tabeli, z osobną kolumną „liczba osób” i „liczba barków”. Następnie wpisz „współwystępowanie nieustalone” zamiast wyliczać je z samych sum. To analiza opublikowanego zestawienia i kart fikcyjnych, nie badanie kliniczne. H5P pozostaje powiązany.
 
+## 11. Stacja K. Obecność cechy obrazowej a doświadczenie osoby
+
+Naranjo i wsp. [8] opisali 57 osób z reumatoidalnym zapaleniem stawów (114 barków) oraz grupę kontrolną 32 osób (32 barki). W grupie RZS cechy nieprawidłowości w obrazowaniu stwierdzono w 80 barkach, a zapalenie kaletki podbarkowo-podnaramiennej wymieniono w 29%. W bezobjawowych barkach tej grupy również obserwowano nieprawidłowości obrazowe (51%). Wynik dotyczy ogółu opisanych cech w tej podgrupie, nie wyłącznie kaletek. Sam opis cechy strukturalnej nie rozstrzyga, czy osoba jej doświadcza jako dolegliwości ani czy jest to przyczyna jej trudności. Praca ma ograniczony zakres populacji i nie określa indywidualnych decyzji. Nie wykonujemy obrazowania, nie oceniamy bólu rzeczywistych osób i nie ustalamy potrzeby terapii.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| KB31 | 80 barków z cechami nazwano 80 osobami. | Rozdziel jednostki. |
+| KB32 | 51% bezobjawowych barków z dowolnymi nieprawidłowościami uznano za 51% przypadków bursitis. | Zachowaj definicję zbiorczego wyniku. |
+| KB33 | Brak dolegliwości oznaczono jako brak cech obrazowych. | To różne informacje. |
+| KB34 | Opis obrazowy uznano za pewną przyczynę dolegliwości. | Nie utożsamiaj obserwacji z przyczyną. |
+| KB35 | Próby 57 i 32 połączono bez zachowania grup. | Oznacz odrębne grupy. |
+| KB36 | Wynik populacyjny uznano za wskazanie do terapii. | Decyzja wymaga właściwej oceny. |
+
+80/114 ≈ 70,2% barków w analizowanej grupie. W fikcyjnym modelu 20 kart ma 12 zapisów relacji o funkcjonowaniu, 13 opisów struktury, osiem oba. Oba: 40%; tylko funkcjonowanie: cztery; tylko struktura: pięć; żadne: trzy. Sporządź metrykę dwóch niepełnych kart; nie dopisuj objawów do samego opisu obrazowego. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NHS. [Bursitis](https://www.nhs.uk/conditions/bursitis/), EN.
@@ -134,3 +149,5 @@ Alasaarela i Alasaarela [7] opisali 44 osoby z reumatoidalnym zapaleniem stawów
 6. Sana M, Arif J, Umair M, et al. Diagnostic accuracy of ultrasonography in the detection of subacromial bursitis using magnetic resonance imaging as the gold standard. Cureus. 2026. [PMID 42614970](https://pubmed.ncbi.nlm.nih.gov/42614970/), doi:10.7759/cureus.112955, EN, abstrakt odczytano 29.12.2026.
 
 7. Alasaarela EM, Alasaarela EL. Ultrasound evaluation of painful rheumatoid shoulders. J Rheumatol. 1994;21(9):1642–1648. [PMID 7799342](https://pubmed.ncbi.nlm.nih.gov/7799342/), EN, abstrakt odczytano 29.12.2026; odsyłacz bez reprodukcji rycin. Recenzja kliniczna otwarta.
+
+8. Naranjo A, Marrero-Pulido T, Ojeda S, et al. Abnormal sonographic findings in the asymptomatic arthritic shoulder. Scand J Rheumatol. 2002;31(1):17–21. [PMID 11922195](https://pubmed.ncbi.nlm.nih.gov/11922195/), doi:10.1080/030097402317255318, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji procedur i rycin; recenzja kliniczna otwarta.
