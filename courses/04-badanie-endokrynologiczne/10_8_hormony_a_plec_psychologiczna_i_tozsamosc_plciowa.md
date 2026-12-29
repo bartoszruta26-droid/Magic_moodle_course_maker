@@ -89,6 +89,25 @@ Celem ćwiczenia jest rozdzielenie potrzeb osoby od wniosków statystycznych. Pr
 
 **Interaktywna plansza:** [Cztery pola jakości życia DSD](h5p/10_08_cztery_pola_jakosci_zycia_dsd.h5p). Klikane pola, animowana sekwencja i trzy decyzje z objaśnieniami. Alternatywa: tabela i sześć kart powyżej. Pakiet do pilotażu Moodle; nie stanowi kwestionariusza klinicznego.
 
+## 8. Pracownia E: niejednorodność próby i obszarów jakości życia
+
+D'Alberton i wsp. [11] przeprowadzili we Włoszech badanie przekrojowe obejmujące 43 kobiety z 46,XY DSD i grupę porównawczą 43 kobiet z kariotypem 46,XX. W pierwszej grupie 34 osoby deklarowały całkowitą niewrażliwość na androgeny; trzy nie znały rozpoznania szczegółowego. W analizie opisano dobre ogólne wyniki jakości życia przy jednoczesnych różnicach w obszarach psychospołecznych. Jest to przykład tego, że jedna ogólna miara nie zastępuje wszystkich domen i że wyniki grupowe nie opisują automatycznie jednostek. Badanie nie ustala przyczyn różnic, nie przewiduje tożsamości na podstawie kariotypu, nie uzasadnia żadnej interwencji u konkretnej osoby. Deklarowane rozpoznanie jest informacją o metodzie badania, nie niezależnym potwierdzeniem genetycznym.
+
+### Stacja E1. Sześć kart porównania populacji
+
+| Karta | Fikcyjny opis badania | Korekta |
+|---|---|---|
+| DSD7 | Wszystkie 43 osoby uznano za jednorodną kategorię rozpoznania. | Zachowaj strukturę podgrup. |
+| DSD8 | Brak określonego rozpoznania zastąpiono najczęstszą kategorią. | Zachowaj trzy niewiadome. |
+| DSD9 | Wynik jakości życia nazwano pomiarem tożsamości. | Rozróżnij przedmiot narzędzia. |
+| DSD10 | Średnią w jednej domenie przyjęto jako opis wszystkich potrzeb. | Rozpatrz domeny i własne zgłoszenie osoby odrębnie. |
+| DSD11 | Różnicę między grupami uznano za dowód wpływu samego hormonu. | Zachowaj ograniczenia projektu przekrojowego. |
+| DSD12 | Fikcyjna osoba prosi o niezależne wsparcie, ale notatka powołuje się na dobry średni wynik grupy. | Nie zastępuj indywidualnej potrzeby statystyką. |
+
+### Stacja E2. Mianownik i komunikacja
+
+W artykule 34/43 ≈ 79,1% dotyczy deklaracji danego rozpoznania w konkretnej próbie, a 3/43 ≈ 7% braku jego szczegółowej nazwy. Nie są to odsetki w ogólnej populacji osób z DSD. Opracuj neutralny komunikat rozróżniający potrzeby, stan informacji i właściwą rolę specjalisty, bez oceniania własnej tożsamości lub cech uczestników. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. [Gender and health](https://www.who.int/news-room/questions-and-answers/item/gender-and-health).
@@ -102,5 +121,7 @@ Celem ćwiczenia jest rozdzielenie potrzeb osoby od wniosków statystycznych. Pr
 
 9. Rapp M, et al. Multicentre cross-sectional clinical evaluation study about quality of life in adults with DSD. Health Qual Life Outcomes. 2018;16:54. [Pełny artykuł, EN, tabela 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC5883311/).
 10. Roehle R, et al. Participation of adults with disorders/differences of sex development in the clinical study dsd-LIFE. 2017. [Metodyka, EN](https://pmc.ncbi.nlm.nih.gov/articles/PMC5562972/).
+
+11. D'Alberton F, Assante MT, Foresti M, et al. Quality of Life and Psychological Adjustment of Women Living with 46,XY Differences of Sex Development. J Sex Med. 2015;12(6):1440–1449. [PMID 25893774](https://pubmed.ncbi.nlm.nih.gov/25893774/), EN, odczyt 29.12.2026, odsyłacz bez reprodukcji kwestionariuszy.
 
 Źródła 9–10 zweryfikowane 29.12.2026; są to odsyłacze do publikacji, nie kopie ilustracji. Pozostałe źródła sprawdzone 24.12.2026. Materiał wymaga niezależnej recenzji. Aktualne warunki prawne i kliniczne muszą zostać zweryfikowane przed zastosowaniem w opiece nad konkretną osobą.
