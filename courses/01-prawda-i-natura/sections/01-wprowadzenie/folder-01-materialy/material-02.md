@@ -206,6 +206,28 @@ W *Gaudium et spes* 16–17 Sobór Watykański II łączy godność człowieka z
 
 Zapisz dla każdej karty dostępne źródło, warunki wyboru, możliwy skutek i jedną granicę wnioskowania. Porównaj dwie wersje językowe dokumentu; wskaż, czy różnica w sformułowaniu zmienia sens, czy tylko sposób wyrażenia. Maksimum 24 punkty za kompletność, nie za stan sumienia. H5P pozostaje powiązany, PDF nadal wcześniejszy.
 
+## 12. Pracownia prawdziwości sądu i gotowości do korekty
+
+W encyklice *Veritatis splendor* 60–63 Jan Paweł II omawia relację między sądem sumienia, prawdą o dobru i odpowiedzialnością. W katolickim ujęciu sąd sumienia ma odnosić się do obiektywnego dobra, a nie ustanawiać dowolną normę w zależności od własnych korzyści. Zarazem dokument rozróżnia moralną jakość działania, błąd sądu oraz stopień odpowiedzialności człowieka w danych okolicznościach. Trudność w uzyskaniu właściwej informacji nie jest sama w sobie dowodem złej woli. W pracy edukacyjnej należy sprawdzać przesłanki i sposób uzasadnienia, bez twierdzeń o stanie duchowym rzeczywistych osób. W sprawach osobistych, prawnych czy wymagających wiedzy profesjonalnej rozpoznanie kompetencji pozostaje odrębnym zadaniem.
+
+### Stacja XV. Rozróżnienie sądu i źródła normy
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| S43 | Organizator usprawiedliwia wprowadzenie uczestników w błąd własnym przekonaniem o dobrym celu. | Rozdzielić ocenę środka, celu i faktów. |
+| S44 | Prowadzący utożsamia brak wiedzy z celowym zaniedbaniem. | Nie przypisywać winy bez ustalenia okoliczności. |
+| S45 | W modelowej wypowiedzi własny sąd został potraktowany jako powszechnie wiążąca norma. | Wskazać odrębny zakres normy i uzasadnienia. |
+
+### Stacja XVI. Korekta bez naruszania godności
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| S46 | Zespół poznał nowy fakt, ale nie chce poprawić poprzedniego wniosku. | Zaproponować uzasadnione sprostowanie z zachowaniem śladu. |
+| S47 | W fikcyjnym sporze błąd argumentu zamieniono w oskarżenie osoby. | Oceniać treść i wykorzystane źródło, nie cudze sumienie. |
+| S48 | Uczestnikowi nakazano ujawnić prywatne decyzje w celu wykazania poprawności osądu. | Zapewnić równoważne zadanie bez przymusu. |
+
+W każdej karcie zaznacz fakt, zasadę, granicę i możliwą korektę. Dla sześciu kart maksimum 24 punkty. Przykład 21/24 = 87,5% kompletności uzasadnienia, nie ocena moralnej osoby. Porównaj dwie wersje językowe encykliki. H5P pozostaje powiązany, PDF zachowany jako wcześniejsza wersja.
+
 ## Źródła
 
 [KKK 1777–1782 – sąd sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html)
@@ -227,5 +249,7 @@ Zapisz dla każdej karty dostępne źródło, warunki wyboru, możliwy skutek i 
 [KKK 1786–1789 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html), [ES, część III](https://press.vatican.va/archive/catechism_sp/p3s1c1a6_sp.html). Zweryfikowane odsyłacze do oficjalnych tekstów, odczyt 29.12.2026; bez reprodukcji dokumentów.
 
 Sobór Watykański II. *Gaudium et spes*, 15–17. [EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html), [LA](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_lt.html). Leon XIV. Audiencja 9.09.2026, [PL](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260909-udienza-generale.html), [EN](https://press.vatican.va/content/leo-xiv/en/audiences/2026/documents/20260909-udienza-generale.html). Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+Jan Paweł II. *Veritatis splendor*, 60–63. [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html), [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html), [IT](https://www.vatican.va/content/john-paul-ii/it/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html). Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Źródła sprawdzono 24, 28 i 29.12.2026. Opracowanie autorskie; niezależna recenzja i próba importu Moodle pozostają otwarte.
