@@ -128,3 +128,16 @@ Dla abstrakcyjnych zestawów współczynników A: 0,72; 0,75; 0,78 i B: 0,25; 0,
 ## Stacja Q. Wykonalność a zgodność
 
 W modelowych raportach 24 z 30 kart zawierają dwie wartości cechy A, a 18 z 30 kart dwie wartości cechy B. Kompletność par wynosi odpowiednio 80% i 60%; różnica 20 punktów procentowych. Nie są to dane [10]. Nie wiemy, czy brakujące pary wynikają z właściwości obiektu, problemów technicznych lub innych przyczyn. Nie można obliczyć ICC z samego odsetka kompletności. Uczestnik wskazuje właściwy mianownik i ograniczenie, bez pomiarów, oceny blizn lub proponowania terapii. H5P pozostaje powiązany.
+
+## Stacja R. Perspektywy
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| BP49 | 49 obszarów nazwano 49 niezależnymi osobami. | Rozróżnij liczbę obszarów i 20 pacjentów. |
+| BP50 | Brak widocznej zmiany uznano za dowód braku świądu. | Zachowaj relację osoby niezależnie od obserwacji. |
+| BP51 | Alfa 0,76 nazwano 76% zgodnych rozpoznań. | Rozróżnij spójność wewnętrzną i trafność. |
+| BP52 | Ocenę pacjenta zastąpiono opinią obserwatora. | Zachowaj odrębne źródła. |
+| BP53 | Wynik skali blizn rozciągnięto na wszystkie choroby dermatologiczne. | Zachowaj zakres badania. |
+| BP54 | Odczyt statystyki nazwano oceną rzeczywistej blizny. | Pracuj jedynie na fikcyjnych danych. |
+
+W modelowych kartach osobno zapisz relację, obserwację i ograniczenie. Nie odtwarzamy skali ani nie badamy uczestników. H5P pozostaje powiązany.
