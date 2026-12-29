@@ -84,6 +84,23 @@ W *Amoris laetitia* 140–141 [4] Franciszek wiąże rozwój dialogu rodzinnego 
 
 W 18 fikcyjnych notatkach 13 wskazuje wspólny cel, 12 opisuje możliwość odmowy, dziewięć oba. Oba: 50%; tylko cel: cztery; tylko odmowa: trzy; żadne: dwa. Opracuj podsumowanie, w którym pozostaje jawna różnica stanowisk oraz możliwość nieprzyjęcia propozycji. Wynik oceny dotyczy komunikatu, nie miłości ani wartości człowieka. Nie zbieramy wyznań o życiu prywatnym. H5P pozostaje powiązany.
 
+## 8. Pracownia G. Uczucie gniewu, odpowiedzialność i granice
+
+W *Amoris laetitia* 103–105 [5] Franciszek odróżnia doświadczenie oburzenia od utrwalania agresywnej postawy oraz wskazuje na różnicę między obroną własnej godności a pragnieniem odwetu. W działaniu pedagogicznym nie mylimy przeżywanego uczucia z moralną oceną całej osoby. Można nazwać krzywdzące działanie, wyrazić sprzeciw i postawić granicę bez obrażania rozmówcy. Odpowiedzialność za krzywdę należy jednak do osoby, która ją wyrządza; nie do osoby, która reaguje lękiem lub gniewem. Przebaczenie w chrześcijańskiej tradycji nie jest nakazem znoszenia przemocy, ponawiania kontaktu ani rezygnowania z pomocy prawnej. Nie stosujemy tych ćwiczeń jako mediacji w relacji z zagrożeniem. W faktycznym niebezpieczeństwie zapewnia się bezpieczeństwo i właściwą pomoc, w tym 112 przy bezpośrednim zagrożeniu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| BP19 | Osoba wyraża gniew z powodu niezrealizowanego uzgodnienia. | Rozdziel uczucie, zdarzenie i sposób reakcji. |
+| BP20 | Organizator żąda przeprosin za samo odczuwanie złości. | Nie oceniaj osoby za uczucie; rozważ konkretne działanie. |
+| BP21 | Sprzeciw wobec obraźliwego komentarza nazwano brakiem miłości. | Ochrona godności nie jest zaprzeczeniem miłości. |
+| BP22 | Zaproponowano upokorzenie drugiej osoby jako formę odwetu. | Oddziel naprawę szkody od zemsty. |
+| BP23 | Przebaczenie utożsamiono z obowiązkiem powrotu do niebezpiecznej relacji. | Nie wymuszaj pojednania ani kontaktu. |
+| BP24 | Prowadzący wymaga osobistego świadectwa krzywdy. | Stosuj wyłącznie przykłady fikcyjne. |
+
+### Stacja H. Informacja i granice
+
+W 16 modelowych komunikatach 12 opisuje konkretne zdarzenie, 10 wskazuje granicę, osiem oba. Oba: 50%; tylko zdarzenie: cztery; tylko granica: dwie; żadne: dwie. Opracuj dwa zdania dotyczące fikcyjnej różnicy organizacyjnej, zachowując możliwość odmowy i bez oceniania uczuć. Nie zmuszaj do rozmowy ani nie gromadź prywatnych danych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–139](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016.
@@ -91,3 +108,5 @@ W 18 fikcyjnych notatkach 13 wskazuje wspólny cel, 12 opisuje możliwość odmo
 3. Franciszek. [Fratelli tutti, 198–203](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 29.12.2026. Autorskie ćwiczenia i parafraza. Recenzja otwarta.
 
 4. Franciszek. [Amoris laetitia, 140–141](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016, odczyt 29.12.2026. Parafraza i przykłady autorskie; recenzja pastoralna otwarta.
+
+5. Franciszek. [Amoris laetitia, 103–105, PDF s. 32–33](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=33), PL, 2016, odczyt 29.12.2026. Parafraza i fikcyjne ćwiczenia, nie program terapii ani mediacji. Recenzja pastoralna otwarta.
