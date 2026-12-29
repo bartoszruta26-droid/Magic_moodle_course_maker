@@ -1470,6 +1470,8 @@ Najważniejsze zasady praktyczne:
 
 25. World Health Organization. *Rehabilitation.* Geneva: WHO. Zasoby dotyczące rehabilitacji, funkcjonowania i uczestnictwa. Dostęp: https://www.who.int/health-topics/rehabilitation
 
+26. [Trade-Offs in Quality-of-Life Assessment Between the Modified Rankin Scale and Neuro-QoL Measures](https://pubmed.ncbi.nlm.nih.gov/33032781/), PMID 33032781, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariuszy.
+
 ---
 
 ## Materiały edukacyjne i narzędzia do dalszej nauki
@@ -1482,3 +1484,18 @@ Najważniejsze zasady praktyczne:
 - Przegląd MCID w skalach udarowych: https://doi.org/10.3390/brainsci14010080
 
 **Uwaga końcowa:** wartości punktowe, progi i zalecenia należy każdorazowo sprawdzać w aktualnej wersji właściwego narzędzia lub wytycznej. Materiał ma charakter dydaktyczny i nie zastępuje indywidualnej oceny klinicznej, lokalnych procedur ani kwalifikacji zawodowych.
+
+## 28. Pracownia: korelacja przekrojowa a zgodność zmian w czasie
+
+W podłużnym badaniu obserwacyjnym [26] uczestniczyło 745 osób po udarze niedokrwiennym (79%) lub przemijającym ataku niedokrwiennym (21%). Porównano wynik zmodyfikowanej skali Rankina (mRS) z domenami Neuro-QoL dotyczącymi między innymi mobilności, sprawności manualnej oraz funkcji poznawczych. W abstrakcie raportowano silniejsze korelacje przekrojowe między wynikami (r = 0,61–0,83) niż korelacje oszacowanych zmian w czasie (r = 0,14–0,44). Te miary odnoszą się do odrębnych pytań. Rozróżnianie grup osób w jednym momencie nie gwarantuje, że narzędzia podobnie odzwierciedlą zmianę u poszczególnej osoby. Nie należy przenosić wartości współczynników na każdą skalę neurologiczną ani wyprowadzać indywidualnych progów poprawy. W pracowni nie stosujemy kwestionariuszy ani nie oceniamy zdrowia uczestników.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FC1 | 745 osób nazwano grupą składającą się wyłącznie z udarów. | Zachowaj podane grupy udaru i TIA. |
+| FC2 | Silną korelację przekrojową uznano za równie silną korelację zmian. | Rozdziel analizowane zależności. |
+| FC3 | r = 0,83 nazwano 83% osób z poprawą. | Współczynnik nie jest odsetkiem osób. |
+| FC4 | Wynik mRS nazwano pełnym opisem wszystkich domen jakości życia. | Zachowaj odrębne konstrukty i perspektywy. |
+| FC5 | Brak zmiany w jednej skali uznano za brak jakiejkolwiek zmiany. | Nie wykluczaj zmiany w innym obszarze; zachowaj granice miary. |
+| FC6 | Wynik badania wykorzystano do narzucenia indywidualnego celu rehabilitacji. | Potrzebna właściwa ocena i preferencje osoby. |
+
+W abstrakcyjnym modelu A ma wartości 4 i 6, B 8 i 9 w umownych skalach. Zmiany wynoszą 2 i 1, lecz nie wolno uznać większej liczby za większą poprawę bez zdefiniowania kierunku, jednostki i właściwości miary. Sporządź metrykę dwóch osobnych obserwacji w czasie; nie stosujemy danych klinicznych. Zachowany [H5P: funkcjonowanie w kontekście](h5p/09_06_funkcjonowanie_w_kontekscie.h5p) wspiera powtórzenie pojęć. Recenzja i Moodle otwarte.
