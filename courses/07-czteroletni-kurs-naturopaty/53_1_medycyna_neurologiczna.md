@@ -148,6 +148,21 @@ NICE NG71, punkty 1.1.1–1.1.3 i 1.7.9 [7–8], zwraca uwagę na udział osoby 
 
 W modelu 18 kart 14 ma odnotowaną preferencję, 12 potwierdzoną dostępność materiału, dziewięć oba. Oba: 50%; tylko preferencja: 5; tylko dostępność: 3; brak obu: 1. Uczestnik przygotowuje neutralny komunikat w dwóch formach i wskazuje, które elementy wymagają potwierdzenia przez właściwy zespół. Nie zbiera realnych danych, nie wykonuje badań i nie modyfikuje leczenia. H5P pozostaje powiązany.
 
+## 11. Pracownia siódma. Rozróżnienie ról w zespole rehabilitacyjnym
+
+W NICE NG71, punkty 1.7.2–1.7.8 [9], oddzielono zadania fizjoterapeuty, terapeuty zajęciowego oraz specjalisty terapii mowy i języka. Kompetencje odnoszą się do odpowiednio wykwalifikowanych osób z doświadczeniem w opiece nad osobami z chorobą Parkinsona. Trudności ruchowe, uczestnictwo w codziennym życiu oraz zaburzenia komunikowania się czy połykania mogą się nakładać. Nie oznacza to, że każdą z nich będzie samodzielnie oceniać ten sam wykonawca. Rola edukatora zdrowotnego nie obejmuje oceny bezpieczeństwa połykania, badania równowagi ani przepisywania ćwiczeń neurologicznych. Nie utożsamiamy też brytyjskiej nazwy zawodu z polskim zakresem uprawnień. Celem pracowni jest nazwanie potrzeb w fikcyjnej karcie, zachowanie wątpliwości i rozpoznanie, że dobór specjalistycznego wsparcia wymaga właściwej oceny.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| MN19 | Osoba zgłasza trudność poruszania się. | Zapisz zgłoszenie; nie przypisuj rozpoznania ani ćwiczeń. |
+| MN20 | Trudność z codziennymi czynnościami nazwano brakiem motywacji. | Opisz zgłoszoną barierę bez stygmatyzacji. |
+| MN21 | Zmianę komunikowania się utożsamiono z zaburzeniami rozumienia. | Rozdziel opis komunikacji i niewiadomą. |
+| MN22 | W modelu edukator ma samodzielnie sprawdzić bezpieczeństwo połykania. | Wykracza to poza rolę; potrzebna ocena specjalistyczna. |
+| MN23 | Dwa zalecenia wpisano bez wskazania odpowiedzialnego zespołu. | Ustal źródło dokumentu, rolę i status. |
+| MN24 | Wysłanie skierowania nazwano rozpoczęciem rehabilitacji. | Oddziel czynność organizacyjną od potwierdzonego świadczenia. |
+
+W 25 fikcyjnych kartach 17 opisuje zgłoszoną potrzebę, 15 zawiera wskazaną rolę odpowiedzialną, 12 oba: 48%. Tylko potrzeba: pięć; tylko rola: trzy; żadne: pięć. To kompletność dokumentu, nie miara sprawności osoby. Przygotuj fragment notatki bez przypisywania kompetencji, których nie potwierdzono; nie kontaktuj się z rzeczywistymi pacjentami. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. NICE. Stroke rehabilitation in adults. NG236. 2023. [Zalecenia](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations).
@@ -161,5 +176,7 @@ W modelu 18 kart 14 ma odnotowaną preferencję, 12 potwierdzoną dostępność 
 
 7. NICE. [NG71, 1.1.1–1.1.3, PDF s. 5](https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061#page=5), EN.
 8. NICE. [NG71, 1.7.9, PDF s. 22](https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061#page=22), EN. Odczyt obu 29.12.2026; odsyłacze do oficjalnych rekomendacji.
+
+9. NICE. [NG71, 1.7.2–1.7.8, PDF s. 21](https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061#page=21), EN, odczyt 29.12.2026. Odsyłacz do ról specjalistycznych, bez instruktażu procedur.
 
 Źródła sprawdzone 23 i 29.12.2026. Symulacje i diagram autorskie. Recenzja neurologiczna i rehabilitacyjna oraz próba importu Moodle pozostają do wykonania.
