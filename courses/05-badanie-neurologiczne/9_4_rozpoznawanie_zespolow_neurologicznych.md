@@ -1509,3 +1509,21 @@ Rozpoznawanie zespołów neurologicznych wymaga łączenia objawów i oznak w sp
 Najważniejszą kompetencją nie jest mechaniczne przyporządkowanie pacjenta do tabeli, lecz krytyczna ocena zgodności objawów z neuroanatomią, uwzględnienie czasu i dynamiki oraz rozpoznanie sytuacji wymagających natychmiastowej pomocy. W razie niepełnego lub mieszanego obrazu należy zachować ostrożność, opisać niepewność i zaplanować ponowną ocenę. Rzetelna dokumentacja, bezpieczeństwo pacjenta i uczciwe określenie granic wnioskowania są równie ważne jak znajomość klasycznych zespołów.
 
 W pracy klinicznej wiedza neurologiczna powinna służyć człowiekowi: pomagać rozpoznawać zagrożenia, ograniczać cierpienie, chronić godność pacjenta i wspierać decyzje oparte na dowodach.
+
+
+## 28. Pracownia zgodności klasyfikacji zespołu i etiologii
+
+Selvarajah i wsp. [27] przeanalizowali zgodność klasyfikacji u czterech lekarzy na podstawie danych 90 pacjentów z niewielkim udarem w opiece ambulatoryjnej. Zestawili klasyfikację kliniczną Oxfordshire Community Stroke Project (OCSP) oraz klasyfikację etiologiczną TOAST. Między obserwatorami raportowano kappa = 0,64 dla OCSP i 0,42 dla TOAST; zgodność tego samego obserwatora mieściła się w zakresie 0,48–0,83 dla analizowanych klasyfikacji. Wyniki nie przesądzają, która klasyfikacja jest bezwzględnie bardziej trafna, ponieważ dotyczą różnych aspektów i określonej populacji. Kappa jest miarą zgodności kategorii uwzględniającą oczekiwaną zgodność przypadkową, nie odsetkiem trafnych rozpoznań. Nie stosujemy klasyfikacji do rzeczywistych osób, nie wykonujemy badania i nie wyprowadzamy decyzji terapeutycznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| ZR1 | 90 pacjentów nazwano 90 obserwatorami. | Rozdziel jednostki. |
+| ZR2 | Kappa 0,64 opisana jako 64% trafnych rozpoznań. | Rozdziel zgodność i trafność. |
+| ZR3 | OCSP i TOAST potraktowano jako to samo pytanie kliniczne. | Rozróżnij wzorzec kliniczny i etiologię. |
+| ZR4 | Zgodność tego samego obserwatora przypisano różnym obserwatorom. | Sprawdź typ porównania. |
+| ZR5 | Wyniki z niewielkich udarów przeniesiono na wszystkie zespoły. | Ogranicz do badanej populacji. |
+| ZR6 | Uzupełnianie klasyfikacji ma opóźniać pomoc. | Przy aktualnym zagrożeniu natychmiast wezwać 112/999. |
+
+W abstrakcyjnym modelu 20 kart ma zgodną etykietę zespołu w 14 parach, zgodny opis przyczyny w 12 parach, dziewięć oba. Oba: 45%; tylko zespół: pięć; tylko przyczyna: trzy; żadne: trzy. To kontrola dwóch odrębnych pól w fikcyjnym zbiorze, nie obliczenie kappa. Zapisz zakres, autora i status obu ocen. Dotychczasowy H5P pozostaje powiązany.
+
+27. Selvarajah JR, Glaves M, Wainwright J, et al. Classification of minor stroke: intra- and inter-observer reliability. Cerebrovasc Dis. 2009;27(3):209–214. [PMID 19176952](https://pubmed.ncbi.nlm.nih.gov/19176952/), doi:10.1159/000196817, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji procedur. Niezależny przegląd neurologiczny i Moodle otwarte.
