@@ -126,6 +126,30 @@ Dobberke i wsp. [6] uwzględnili 156 osób w wieku co najmniej 75 lat uczestnicz
 
 **Rachunek:** dla dwóch fikcyjnych różnic długości 10 i 20 jednostek umownych druga jest dwukrotnie większa. Nie wynika z tego dwukrotnie gorsza odtwarzalność ICC ani kliniczne pogorszenie. Zapisz typ wielkości, jednostkę, moment obserwacji i zakres interpretacji. Nie wykonujemy badań postawy ani prób ograniczających informacje sensoryczne. H5P pozostaje powiązany.
 
+## Pracownia H. Zmienność między osobami i między terminami
+
+W uzupełnieniu [5–6] rozważ dwie całkowicie abstrakcyjne serie wyników. W obu kolejność osób jest zachowana, lecz odległość między pomiarami może być inna. Nie obliczamy tu ICC: do jego interpretacji potrzebny jest określony model oraz informacja o tym, czy ocenia zgodność bezwzględną lub spójność. Nie można wyprowadzić ICC z samego uporządkowania wyników. Uczestnik ma rozróżnić przesunięcie systematyczne, rozrzut, brak danych oraz nieznane znaczenie kliniczne.
+
+| Kod fikcyjny | Termin A (j.u.) | Termin B (j.u.) | Różnica B − A |
+|---|---:|---:|---:|
+| X1 | 10 | 12 | 2 |
+| X2 | 20 | 22 | 2 |
+| X3 | 30 | 32 | 2 |
+| X4 | 40 | brak | nieznana |
+
+Dla trzech pełnych par średnia różnica wynosi 2 j.u.; średnia różnica bezwzględna również 2 j.u. Kompletność to 3/4 = 75%. Nie włączamy brakującej wartości jako zera; średnia nie opisuje osoby X4. Rachunek nie ustala minimalnej wykrywalnej zmiany ani wartości referencyjnej.
+
+| Karta | Błędne stwierdzenie | Sprostowanie |
+|---|---|---|
+| SM31 | Zgodna kolejność dowodzi braku przesunięcia. | Zachowana kolejność nie wyklucza różnic bezwzględnych. |
+| SM32 | Wynik X4 w drugim terminie wynosi zero. | Brak danych, nie wynik zerowy. |
+| SM33 | Różnicę 2 nazwano poprawą kliniczną. | Brak definicji zmiennej i progu znaczenia. |
+| SM34 | Średnią różnicę utożsamiono z ICC. | Różne jednostki i konstrukty. |
+| SM35 | Trzy pełne pary uznano za cztery. | Zachować mianownik i określić kompletność. |
+| SM36 | Dane uznano za wyniki Dobberke. | To wyłącznie model dydaktyczny, nie dane badawcze. |
+
+Zadanie końcowe: napisz dwie wersje raportu, jedną dla osoby analizującej dokumentację, drugą dla ucznia. Każda zawiera liczbę pełnych par, jednostkę, niepewność i granicę wniosku. Nie oceniamy rzeczywistych osób, nie wykonujemy prób postawy ani nie interpretujemy indywidualnej sprawności. Zachowujemy istniejący H5P.
+
 ## Bibliografia
 
 1. Panjabi MM. The stabilizing system of the spine. Part I. Function, dysfunction, adaptation, and enhancement. J Spinal Disord. 1992;5(4):383–389. [PMID 1490034](https://pubmed.ncbi.nlm.nih.gov/1490034/), [DOI](https://doi.org/10.1097/00002517-199212000-00001).
