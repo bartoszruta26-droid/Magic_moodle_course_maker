@@ -311,6 +311,23 @@ Sprawdzenie odnośników i metadanych: **4 grudnia 2026 r.** Filmy wybrano ze wz
 | [NICE NG127, 1.7](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16), NICE, strona WWW | Angielski. Porównanie podejrzenia udaru, progresji obustronnej i zespołu ogona końskiego | Wytyczne brytyjskie, nie polska procedura; własnymi słowami opisz, które cechy wymagają przerwania stacji |
 | [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke), Pacjent.gov.pl, strona WWW | Polski materiał publiczny: osadzenie decyzji w miejscu i rodzaju zagrożenia | W swojej odpowiedzi rozdziel, co zauważono, kiedy i gdzie potrzebna jest pomoc. Nie zapisuj danych osobowych w arkuszu |
 
+
+## Pracownia: niepewność diagnostyczna i szacunek wobec różnych rozpoznań
+
+W szkockim badaniu kohortowym Walzla i wsp. [19], dotyczącym 2637 nowych skierowań do poradni neurologicznych z objawami w znacznym stopniu wyjaśnianymi początkowym rozpoznaniem choroby neurologicznej, uzyskano 2378 ważnych odpowiedzi w obserwacji po 19 miesiącach. Autorzy odnotowali 48 przypadków błędu rozpoznania: w dziesięciu lepiej wyjaśniało początkowe objawy rozpoznanie zaburzenia czynnościowego, a w 38 inne rozpoznanie choroby neurologicznej. Są to definicje autorów, a nie nowe kryteria diagnostyczne. Zaburzenia czynnościowe nie oznaczają symulowania objawów. Sam niejednoznaczny wynik albo brak uchwytnej nieprawidłowości w danym badaniu nie przesądza o przyczynie. W dokumentacji należy zachować niepewność, dane przemawiające za poszczególnymi hipotezami i możliwość właściwej ponownej oceny. Nie diagnozujemy osób na zajęciach.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| IW1 | 2637 skierowań nazwano kompletną próbą obserwacji. | Rozdziel liczebność wyjściową i odpowiedzi. |
+| IW2 | Brak 259 odpowiedzi uznano za prawidłowe rozpoznania. | Brak danych nie jest potwierdzeniem. |
+| IW3 | Zmianę rozpoznania czynnościowego uznano za dowód udawania. | To nieuzasadnione i stygmatyzujące. |
+| IW4 | Wynik jednego badania wykluczył wszystkie inne hipotezy. | Zachowaj jego rzeczywisty zakres. |
+| IW5 | W raporcie dopisano przyczynę bez nowego źródła. | Zapisz niepewność i podstawę każdej wersji. |
+| IW6 | Obserwacja badawcza stała się uzasadnieniem zwlekania z pomocą w stanie nagłym. | W realnym zagrożeniu natychmiast wezwać pomoc. |
+
+48/2378 ≈ 2,0%; 10/2378 ≈ 0,4%; 38/2378 ≈ 1,6%. Wnioski dotyczą badanej populacji i definicji, nie indywidualnej szansy błędu. [H5P: mapa ponownej oceny](h5p/16_11_mapa_ponownej_oceny.h5p), cztery pola i trzy decyzje; alternatywa: tabela IW1–IW6. Recenzja i Moodle otwarte.
+
+
 ## Bibliografia
 
 1. Pacjent.gov.pl. Niespodziewany udar [Internet]. [dostęp 4 grudnia 2026]. [Polski materiał edukacyjny](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar).
@@ -334,3 +351,5 @@ Sprawdzenie odnośników i metadanych: **4 grudnia 2026 r.** Filmy wybrano ze wz
 16. World Health Organization. WHO Disability Assessment Schedule 2.0 [Internet]. Geneva: WHO [dostęp 4 grudnia 2026]. [Opis wersji i sposobów punktowania](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule). Bez reprodukcji formularzy.
 17. COSMIN. [Manual for systematic reviews of PROMs, wersja 2, właściwość pomiarowa 6](https://www.cosmin.nl/wp-content/uploads/COSMIN-manual-V2_final.pdf#page=186). EN, odczyt 26 grudnia 2026; pomiar błędu i rozróżnienie SDC/MIC.
 18. Beauchamp MK, Niebuhr R, Roche P, Kirkwood R, Sibley KM. A prospective study to establish the minimal clinically important difference of the Mini-BESTest in individuals with stroke. Clin Rehabil. 2021;35(8):1207–1215. doi:10.1177/02692155211025131. [Publikacja, CC BY-NC 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC8273365/). Odczyt 26 grudnia 2026.
+
+19. Walzl D, Carson AJ, Stone J. The misdiagnosis of functional disorders as other neurological conditions. J Neurol. 2019;266(8):2018–2026. [PMID 31115678](https://pubmed.ncbi.nlm.nih.gov/31115678/), [PMC6647145](https://pmc.ncbi.nlm.nih.gov/articles/PMC6647145/). EN, abstrakt odczytano 29.12.2026.
