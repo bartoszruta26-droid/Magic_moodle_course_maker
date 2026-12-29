@@ -91,11 +91,30 @@ Fikcyjny identyfikator; rodzaj i czas próbek; jednostki; trzy obliczenia; wynik
 
 Ocena po 0–2 pkt za poprawność danych, rachunki, rozdzielenie klasyfikacji od etiologii, komunikację oraz bezpieczeństwo. Zaliczenie 8/10 bez krytycznego błędu: np. zalecenie samodzielnej torakocentezy, opóźnienie pilnej pomocy lub uznanie ujemnej cytologii za wykluczenie choroby.
 
-## 9. Źródła
+## 9. Pracownia D. Czułość cytologii a status raportu
+
+W retrospektywnym badaniu Pairman i wsp. (2022), zrealizowanym w Christchurch, pierwsza ocena cytologiczna była rozstrzygająca u 117 z 156 osób z nowotworowym płynem opłucnowym. Otrzymano czułość 75,0% (95% CI 67,4–81,6). Autorzy odnotowali różnice w zależności od rodzaju nowotworu, w tym 33,3% w przypadku międzybłoniaka. Ustalenie stanu referencyjnego uwzględniało cytologię, histologię lub konsensus zespołu. Metoda, dobór przypadków i niejednorodność podgrup ograniczają przenoszenie wyniku na inne populacje. Ujemna cytologia nie wystarcza do wykluczenia nowotworowej przyczyny. Nie jest to podstawa do samodzielnego zlecania kolejnych procedur.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| PO1 | 117/156 nazwano częstością choroby w populacji. | Mianownik obejmuje osoby z ustalonym nowotworowym płynem; to czułość pierwszej oceny w tej próbie. |
+| PO2 | Czułość 75% przedstawiono jako prawdopodobieństwo zdrowia przy wyniku ujemnym. | Rozróżnij czułość i ujemną wartość predykcyjną. |
+| PO3 | Raport niediagnostyczny zapisano jako prawidłowy. | Zachowaj dokładną kategorię materiału i niewiadomą. |
+| PO4 | Wynik jednej podgrupy uogólniono na wszystkie rodzaje nowotworów. | Zachowaj populację, miarę, niepewność i kontekst. |
+| PO5 | Płyn spełnia kryteria wysięku; przyczynę opisano jako pewny nowotwór. | Oddziel klasyfikację biochemiczną od etiologii. |
+| PO6 | W scenariuszu nagłe ciężkie pogorszenie przed wydaniem raportu. | W sytuacji faktycznego zagrożenia natychmiast uzyskaj właściwą pomoc. |
+
+Stacja D1: oblicz 117/156 = 75,0%; 39 osób nie uzyskało rozstrzygającego wyniku pierwszej cytologii. Stacja D2: porównaj trzy fikcyjne raporty: dodatni, ujemny i nierozstrzygający. Zapisz źródło, datę, status materiału, niewiadomą i właściwego odbiorcę informacji. Nie utożsamiamy wyniku nierozstrzygającego z diagnozą. Nie pobieramy materiału, nie przeprowadzamy zabiegów ani nie oceniamy rzeczywistych osób.
+
+[H5P: cytologia i mianowniki](h5p/05_09_cytologia_mianowniki.h5p) — cztery hotspoty, cztery slajdy, jedna animacja GIF i trzy zadania z wyjaśnieniami. Autorski wspólny schemat mapy numerycznej, tekstowa alternatywa; renderowanie i dostępność pozostają do pilotażu w Moodle.
+
+## 10. Źródła
 
 1. Roberts ME i wsp. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1–s42. https://thorax.bmj.com/content/78/Suppl_3/s1
 2. BTS. Clinical Statement on Pleural Procedures. 2023. https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/pleural-procedures/
 3. Light RW, Macgregor MI, Luchsinger PC, Ball WC. Pleural effusions: the diagnostic separation of transudates and exudates. Ann Intern Med. 1972;77:507–513. https://pubmed.ncbi.nlm.nih.gov/4642731/
 4. Is it meaningful to use biochemical parameters to discriminate between transudative and exudative pleural effusions? Badanie porównawcze, 2002. https://pubmed.ncbi.nlm.nih.gov/12426248/
 
-Dostęp: 24.12.2026. Wymagana recenzja kliniczna, weryfikacja lokalnych procedur i próba importu Moodle.
+5. Pairman L, Beckert LEL, Dagger M, Maze MJ. Evaluation of pleural fluid cytology for the diagnosis of malignant pleural effusion: a retrospective cohort study. Intern Med J. 2022;52(7):1154–1159. [PMID 35191191](https://pubmed.ncbi.nlm.nih.gov/35191191/), [DOI](https://doi.org/10.1111/imj.15725), [PMC9542185](https://pmc.ncbi.nlm.nih.gov/articles/PMC9542185/), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji procedury.
+
+Dostęp: 24.12.2026; uzupełnienie 29.12.2026. Wymagana recenzja kliniczna, weryfikacja lokalnych procedur i próba importu Moodle.

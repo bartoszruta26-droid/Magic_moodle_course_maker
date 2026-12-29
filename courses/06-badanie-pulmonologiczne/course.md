@@ -328,6 +328,8 @@
 - Przygotowanie i monitorowanie pacjenta
 - Powikłania i zasady bezpieczeństwa
 ### 5.9. Diagnostyka płynu opłucnowego
+- [Rozdział i warsztat interpretacji cytologii](5_9_diagnostyka_plynu_oplucnowego.md)
+- [H5P: cytologia i mianowniki](h5p/05_09_cytologia_mianowniki.h5p)
 - Torakocenteza diagnostyczna
 - Badanie biochemiczne, cytologiczne i mikrobiologiczne
 - Kryteria Lighta
