@@ -121,3 +121,20 @@ Gronewold J i wsp. [Heinz Nixdorf Recall, Heart 2020;106:1317–1323](https://pm
 ## Stacja O. Mianownik i granice decyzji
 
 4316 − 4139 = 177 osób bez pełnych danych dotyczących obu obszarów w odpowiedniej grupie. 4139/4316 ≈ 95,9% kompletności; nie jest to odsetek osób z dostępną pomocą. W modelowej notatce ujmij odrębnie własną relację osoby, potrzebę, dostępność, dobrowolny wybór oraz niewiadomą. Bez zbierania rzeczywistych danych, ustalania ryzyka lub kontaktowania się z rodziną. H5P pozostaje powiązany; obie wersje teorii zachowano bez zmian.
+
+## Stacja P. Odmienność danych rejestrowych i samoopisowych
+
+Christensen AV i wsp. [DenHeart, Heart 2020;106:140–146](https://heart.bmj.com/content/106/2/140) (EN, odczyt 29.12.2026) połączyli wywiad przy wypisie z duńskich ośrodków kardiologicznych z obserwacją rejestrową przez rok. Ankietę wypełniło 13 443 uczestników, 53% uprawnionych. Współzamieszkiwanie ustalono z rejestru, a samotność z odpowiedzi uczestnika. W odniesieniu do śmiertelności ogólnej oszacowania HR samotności wynosiły 2,92 (95% CI 1,55–5,49) u kobiet i 2,14 (1,43–3,22) u mężczyzn. Dla mieszkania samotnie oszacowanie związku ze zdarzeniami sercowymi w grupie mężczyzn wyniosło 1,39 (1,05–1,85). Różne ekspozycje i punkty końcowe nie pozwalają traktować tych liczb jako rankingu indywidualnego ryzyka. Rozbieżne oszacowania wg płci nie są same w sobie formalnym dowodem interakcji. Wynik obserwacyjny pozostaje podatny na selekcję i czynniki zakłócające.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| WP43 | Rejestr gospodarstw domowych nazwano pomiarem odczuwanej samotności. | Zachować rozdział źródeł. |
+| WP44 | 53% opisano jako częstość samotności. | To odsetek odpowiedzi. |
+| WP45 | HR śmiertelności porównano wprost z HR zdarzeń sercowych. | Zachować odmienne punkty końcowe. |
+| WP46 | 2,92 przedstawiono jako prawdopodobieństwo zgonu. | Rozróżnić iloraz hazardów i ryzyko bezwzględne. |
+| WP47 | Różnicę HR uznano za dowód odmiennego mechanizmu biologicznego. | Potrzebny formalny test interakcji i ostrożna interpretacja. |
+| WP48 | Z wyniku grupowego wyprowadzono przymus kontaktów społecznych. | Uznawać autonomię i dobrowolne wsparcie. |
+
+## Stacja Q. Notatka do zespołu
+
+W fikcyjnym modelu 100 zaproszonych osób 53 odpowiedziały, 47 nie. Brak odpowiedzi nie informuje o ich samotności. Sporządź metrykę źródła, daty i zakresu; odnotuj niewiadome oraz neutralną propozycję rozmowy o preferowanej pomocy. Nie stosujemy kwestionariuszy wobec uczestników ani nie szacujemy ich ryzyka. Obie wersje teorii pozostają nienaruszone; H5P zachowany.
