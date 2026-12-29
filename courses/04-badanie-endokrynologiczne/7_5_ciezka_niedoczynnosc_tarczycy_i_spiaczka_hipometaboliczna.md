@@ -1404,6 +1404,21 @@ Wynik testu ma charakter dydaktyczny. Nie potwierdza samodzielnie kompetencji do
 15. Monitorowanie musi obejmować świadomość, wentylację, krążenie, temperaturę, glikemię, elektrolity i trend hormonów tarczycy.
 16. W ambulatoryjnej opiece najważniejsze jest rozpoznanie zagrożenia, wezwanie pomocy, bezpieczne monitorowanie i przekazanie pacjenta.
 
+### 30.1. Pracownia: kohorta przełomu hipometabolicznego i stan świadomości
+
+Retrospektywna analiza Ono i wsp. [13] objęła 149 rozpoznań śpiączki hipometabolicznej w japońskiej bazie hospitalizacji w latach 2010–2013. W tabeli 1 odnotowano 50 osób przytomnych (JCS = 0) w chwili przyjęcia, a 27 w kategorii śpiączki (JCS 100–300). Nazwa zespołu nie oznacza więc identycznego stanu świadomości w każdym rekordzie. Śmiertelność wewnątrzszpitalna wyniosła 44/149, czyli 29,5%. Badanie opierało się na administracyjnych rozpoznaniach; brakowało pełnych parametrów ciężkości i wyników po wypisie. Obserwacyjne powiązania z leczeniem mogą odzwierciedlać ciężkość stanu, nie dowodzą jego szkodliwości ani skuteczności. Nie przenosimy odsetków na indywidualne rokowanie.
+
+| Karta | Fikcyjny zapis | Rozwiązanie |
+|---|---|---|
+| MH1 | Wszystkie 149 osób opisano jako nieprzytomne przy przyjęciu. | Rozróżnij nazwę rozpoznania i zapis JCS. |
+| MH2 | 50 osób przytomnych uznano za grupę bez zagrożenia. | Stan świadomości nie ustala samodzielnie bezpieczeństwa. |
+| MH3 | 44/149 nazwano roczną śmiertelnością. | W publikacji to wynik hospitalizacji, bez danych po wypisie. |
+| MH4 | Wyższą śmiertelność leczonych uznano za dowód szkodliwości leczenia. | Rozpoznaj możliwy wpływ ciężkości choroby i doboru leczenia. |
+| MH5 | Brak wyniku laboratoryjnego wpisano jako wynik prawidłowy. | Zachowaj niewiadomą. |
+| MH6 | W modelu występuje ciężkie nagłe pogorszenie. | W faktycznym zagrożeniu natychmiastowa pomoc 112/999. |
+
+Oblicz 50/149 ≈ 33,6% i 27/149 ≈ 18,1%. Pozostałe 72 osoby należały do innych kategorii JCS przy przyjęciu. Nie przeliczaj skali na GCS bez zweryfikowanej podstawy. [H5P: cztery pola raportu hipometabolicznego](h5p/07_05_cztery_pola_raportu_hipometabolicznego.h5p) — hotspoty, animacja i trzy decyzje. Alternatywę stanowi tabela. Bez badań, symulowania leczenia i indywidualnej kwalifikacji; wymagana recenzja i pilotaż Moodle.
+
 ---
 
 ## 31. Bibliografia i wiarygodne źródła
@@ -1428,6 +1443,8 @@ Wynik testu ma charakter dydaktyczny. Nie potwierdza samodzielnie kompetencji do
 10. British Thyroid Association. [Clinical guidance and resources](https://www.british-thyroid-association.org/).
 11. Society for Endocrinology. [Endocrine emergency guidance](https://www.endocrinology.org/clinical-practice/clinical-guidance/).
 12. Polskie Towarzystwo Endokrynologiczne. [Materiały i rekomendacje](https://www.ptendo.org.pl/).
+
+13. Ono Y, et al. Clinical characteristics and outcomes of myxedema coma: Analysis of a national inpatient database in Japan. J Epidemiol. 2017;27:117–122. [Pełny artykuł, tabela 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC5350620/), EN, odczyt 29.12.2026; CC BY-NC-ND, wyłącznie odsyłacz, bez reprodukcji tabel i grafik.
 
 ### 31.4. Zasady korzystania ze źródeł
 
