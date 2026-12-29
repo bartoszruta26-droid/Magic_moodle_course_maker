@@ -124,6 +124,23 @@ W deklaracji *Dignitas infinita* nr 23–24 [5] odniesiono niezbywalną godnoś�
 
 W 16 fikcyjnych kartach działań 12 wskazuje potrzebę osoby, 10 określa dostępny sposób wsparcia, osiem oba. Oba: 50%; tylko potrzeba: cztery; tylko sposób: dwa; żadne: dwie. Wynik nie mierzy godności. Przygotuj dwa uzasadnienia uwzględniające niezbywalną wartość, potrzebę dostosowania i granice kompetencji. Nie oceniaj sprawności ani przekonań uczestników. H5P pozostaje powiązany.
 
+## 9. Pracownia H. Wolność w relacji z drugim człowiekiem
+
+W deklaracji *Dignitas infinita* nr 25–26 [6] katolicką refleksję o godności powiązano z odpowiedzialnością za innych i obiektywnym odniesieniem moralnym. Wolność nie oznacza, że każda indywidualna preferencja automatycznie staje się obowiązkiem innych ludzi. Jednocześnie odwołanie do dobra wspólnego nie usprawiedliwia arbitralnej presji, poniżania ani wymuszania ujawnienia prywatnych spraw. W katechezie odróżniamy dobrowolne zobowiązanie od cudzej deklaracji złożonej w imieniu osoby. Rozważamy, czy proponowane działanie szanuje potrzeby innych oraz granice uprawnień organizatora. Nie oceniamy sumienia uczestników i nie zastępujemy interpretacji prawnej tekstem doktrynalnym.
+
+| Karta | Fikcyjna sytuacja | Kierunek rozwiązania |
+|---|---|---|
+| G31 | Uczestnik domaga się, by wszyscy przyjęli jego preferowany format spotkania. | Uwzględnij także potrzeby i dostępność dla innych. |
+| G32 | Organizator powołuje się na dobro wspólne, by wymusić prywatne zwierzenia. | Nie utożsamiaj troski z prawem do przymusu. |
+| G33 | Osoba deklaruje pomoc w określonym terminie; grupa zapisuje ją na cały miesiąc. | Zachowaj rzeczywisty zakres dobrowolnego zobowiązania. |
+| G34 | Różnicę zdań nazwano brakiem godności rozmówcy. | Rozróżnij argument i wartość osoby. |
+| G35 | Zadanie przekracza możliwości osoby, ale nie proponuje się alternatywy. | Ustal wykonalny sposób udziału bez degradacji. |
+| G36 | Prywatna preferencja przewodniczącego została nazwana prawem całej wspólnoty. | Sprawdź podstawę uprawnienia i skutki dla innych. |
+
+### Stacja H2. Troska i potwierdzony zakres zobowiązania
+
+W modelowych 20 kartach 15 wskazuje dobrowolne przyjęcie określonej roli, 14 określa jej zakres, 11 oba. Oba: 55%; tylko przyjęcie roli: cztery; tylko zakres: trzy; żadne: dwie. Oceniana jest kompletność dokumentacji, nie wartość moralna osoby. Wybierz dwie karty i przedstaw neutralną korektę, która nie rozszerza zobowiązania ponad treść deklaracji. Uzasadnij ją w odniesieniu do nr 25–26, pozostawiając wolność odpowiedzi. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego [1700](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one.html) i [1701–1715](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_1.html), EN, odsyłacze do nauczania.
@@ -134,5 +151,7 @@ W 16 fikcyjnych kartach działań 12 wskazuje potrzebę osoby, 10 określa dost�
 4. Dykasteria Nauki Wiary. [Dignitas infinita, 21–22](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024. Autorskie ćwiczenia i parafraza.
 
 5. Dykasteria Nauki Wiary. [Dignitas infinita, 23–24](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 29.12.2026. Parafraza i autorskie karty.
+
+6. Dykasteria Nauki Wiary. [Dignitas infinita, 25–26](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 29.12.2026. Parafraza, autorskie ćwiczenia i karty.
 
 Odczyt 29.12.2026. Nie reprodukowano dokumentów. Recenzja i Moodle pozostają otwarte.
