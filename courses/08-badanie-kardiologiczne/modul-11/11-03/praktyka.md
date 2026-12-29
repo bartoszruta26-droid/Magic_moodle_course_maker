@@ -45,6 +45,23 @@ Po badaniu IPED zespół opisał proces uruchomienia ambulatoryjnej poradni SPAC
 
 Rachunek: 50/68 ≈ 73,5% ukończenia; 6/68 ≈ 8,8% skierowanych z potwierdzoną arytmią związaną z objawami. W fikcyjnym modelu 20 pozycji 14 ma zapis epizodu i 11 potwierdzenie oceny, dziewięć oba: tylko zapis 5, tylko ocena 2, brak obu 4. To ćwiczenie obiegu dokumentów. W rzeczywistej sytuacji objawy alarmowe wymagają pilnej pomocy, nie czekania na rejestrację. H5P pozostaje powiązany.
 
+
+## Stacja E. Porównanie sparowane a odrębne grupy
+
+Badanie Narasimhy i wsp. [3] dotyczyło porównania przenośnego rejestratora smartfonowego oraz zewnętrznego rejestratora pętlowego u osób z kołataniem serca. Do próby włączono 38 osób, a w analizie zgodnej z protokołem uwzględniono 33. Zapis podczas co najmniej jednego objawu, stanowiący podstawę potencjalnego rozpoznania według definicji autorów, uzyskano odpowiednio u 34/38 i 26/38 osób. Wyniki metod były sparowane, dlatego z samych sum brzegowych nie można odtworzyć pełnej tabeli zgodności ani traktować ich jako dwóch niezależnych prób. W abstrakcie pojawia się ponadto 24 osoby i 72,2% w analizie zgodnej z protokołem, choć 24/33 daje 72,7%. Przed cytowaniem tej proporcji potrzebna jest weryfikacja pełnego tekstu. Nie wybieramy urządzenia dla pacjenta na podstawie pojedynczego badania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RZ13 | Liczby 38 i 38 uznano za 76 osób. | To porównanie sparowane w obrębie próby. |
+| RZ14 | 34 zapisy nazwano 34 potwierdzonymi arytmiami. | Rozdziel zapis objawu i rozpoznanie. |
+| RZ15 | 33 analizowane osoby opisano jako całą włączoną próbę. | Zachowaj mianowniki i status uczestnictwa. |
+| RZ16 | Rozbieżność odsetka poprawiono bez oznaczenia źródła. | Zapisz obliczenie i potrzebę weryfikacji. |
+| RZ17 | Z sum brzegowych odtworzono rzekomo pełną tabelę par. | Nie znamy wszystkich kombinacji. |
+| RZ18 | W modelu osoba z objawami alarmowymi oczekuje na zapis. | W realnym zagrożeniu natychmiastowa pomoc jest ważniejsza. |
+
+34/38 ≈ 89,5%; 26/38 ≈ 68,4%; surowa różnica 21,1 p.p., nie wynik testu dla par. Uczestnik sporządza metrykę obu urządzeń, populacji, punktu końcowego i ograniczenia, bez rejestracji EKG na ludziach.
+
+
 [Plansza H5P](roznicowanie_objawow.h5p) — cztery klikalne pola, wybór etapów, animacja, trzy pytania decyzyjne. Alternatywa tekstowa: tabela RZ1–RZ6. Renderowanie i Moodle do sprawdzenia.
 
 ## Źródła
@@ -52,3 +69,5 @@ Rachunek: 50/68 ≈ 73,5% ukończenia; 6/68 ≈ 8,8% skierowanych z potwierdzon�
 1. Reed MJ, Grubb NR, Lang CC, et al. Multi-centre Randomised Controlled Trial of a Smartphone-based Event Recorder Alongside Standard Care Versus Standard Care for Patients Presenting to the Emergency Department with Palpitations and Pre-syncope: The IPED study. EClinicalMedicine. 2019;8:37–46. [PMID 31193636](https://pubmed.ncbi.nlm.nih.gov/31193636/), doi:10.1016/j.eclinm.2019.02.005. EN, odczyt 29.12.2026.
 
 2. Reed MJ, Muir A, Cullen J, et al. Establishing a Smartphone Ambulatory ECG Service for Patients Presenting to the Emergency Department with Pre-Syncope and Palpitations. Medicina. 2021;57(2):147. [PMID 33562066](https://pubmed.ncbi.nlm.nih.gov/33562066/), doi:10.3390/medicina57020147. EN, abstrakt badania pierwotnego odczytano 29.12.2026.
+
+3. Narasimha D, Hanna N, Beck H, et al. Validation of a smartphone-based event recorder for arrhythmia detection. Pacing Clin Electrophysiol. 2018;41(5):487–494. [PMID 29493801](https://pubmed.ncbi.nlm.nih.gov/29493801/). EN, abstrakt odczytano 29.12.2026; pełny tekst do sprawdzenia w zakresie powyższej rozbieżności.
