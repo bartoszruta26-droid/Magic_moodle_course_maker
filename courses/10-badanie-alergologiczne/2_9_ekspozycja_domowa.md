@@ -177,6 +177,23 @@ W szwedzkiej kohorcie urodzeniowej BAMSE [9] analizowano relacje kwestionariuszo
 
 3293/3798 ≈ 86,7% oznacza udział dzieci z danymi do oceny uczulenia względem liczby dzieci w przywołanej próbie. Pozostałe 505 nie jest grupą z wynikiem ujemnym. W odrębnym fikcyjnym modelu 20 kart 12 zawiera opis środowiska, 14 wynik obserwacji, dziewięć oba. Oba: 45%; tylko opis: 3; tylko wynik: 5; brak obu: 3. Wypełnij metrykę dwóch kart, określając źródło, termin, punkt końcowy i granicę wniosku. Przy utrzymujących się rzeczywistych dolegliwościach potrzebna jest właściwa ocena profesjonalna. Bez celowej ekspozycji. H5P pozostaje powiązany.
 
+
+## 13. Pracownia K. Lokalizacja ekspozycji i niepewność oszacowania
+
+W fińskim badaniu kohortowym Karvonen i wsp. [10] obserwowano 398 dzieci do szóstego roku życia, a ustrukturyzowane oględziny lokali przeprowadzano średnio w wieku pięciu miesięcy. Dla uszkodzeń wilgocią z widoczną pleśnią w sypialni dziecka autorzy podali skorygowany OR rozpoznanej kiedykolwiek astmy 4,82 (95% CI 1,29–18,02), a dla pokoju dziennego 7,51 (1,49–37,83). Szerokie przedziały oznaczają dużą niepewność oszacowania. Nie wolno uznać większego OR za dowód większej szkodliwości jednej lokalizacji bez bezpośredniego porównania. Nie stwierdzono konsekwentnych związków z uczuleniem atopowym w tym badaniu. Porównując [9] i [10], zachowaj różnice metod oceny ekspozycji, wieku końca obserwacji i definicji wyników. Nie diagnozujemy astmy na podstawie stanu mieszkania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| ED49 | Oględziny nazwano pomiarem wszystkich alergenów. | Rozdziel metody obserwacji i oznaczenia. |
+| ED50 | 4,82 uznano za bezwzględne ryzyko 482%. | OR to iloraz szans, nie odsetek. |
+| ED51 | Z wyższej wartości punktowej wyprowadzono pewny ranking pomieszczeń. | Zachowaj przedziały i brak bezpośredniego porównania. |
+| ED52 | Uśredniono wyniki z różnych definicji astmy. | Sprawdź endpoint i horyzont. |
+| ED53 | Brak konsekwentnego związku z uczuleniem nazwano dowodem bezpieczeństwa. | Wniosek nie dotyczy wszystkich zagrożeń. |
+| ED54 | Zaproponowano celową ekspozycję w celu sprawdzenia objawu. | Nie wykonujemy prowokacji; potrzebna jest odpowiednia ocena profesjonalna. |
+
+W dwóch fikcyjnych modelach OR=4 opisano z CI 1–16 oraz 3–5. To samo oszacowanie, różna precyzja; żadne nie daje bezwzględnego ryzyka. Uczestnik przygotowuje metrykę źródła, miejsca, okresu i granic wnioskowania. Nie wykonujemy oględzin rzeczywistych lokali ani prób ekspozycyjnych. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. WHO. [Housing and health: health risks](https://www.who.int/teams/environment-climate-change-and-health/healthy-urban-environments/housing/health-risks) (EN, informacja instytucjonalna).
@@ -195,5 +212,7 @@ W szwedzkiej kohorcie urodzeniowej BAMSE [9] analizowano relacje kwestionariuszo
 8. Nanishi M, Reyna ME, Pajdakovska M, et al. Protective effects of dog allergen and endotoxin for lung function and asthma. J Allergy Clin Immunol. 2026;157(6):1274–1284. [PMID 41740928](https://pubmed.ncbi.nlm.nih.gov/41740928/), doi:10.1016/j.jaci.2026.02.016. EN; abstrakt badania pierwotnego z projektu CHILD, odczyt 29.12.2026.
 
 9. Thacher JD, Gruzieva O, Pershagen G, et al. Mold and dampness exposure and allergic outcomes from birth to adolescence: data from the BAMSE cohort. Allergy. 2017. [PMID 27925656](https://pubmed.ncbi.nlm.nih.gov/27925656/), doi:10.1111/all.13102. EN, abstrakt badania pierwotnego odczytano 29.12.2026.
+
+10. Karvonen AM, Hyvärinen A, Korppi M, et al. Moisture damage and asthma: a birth cohort study. Pediatrics. 2015;135(3):e598–606. [PMID 25687143](https://pubmed.ncbi.nlm.nih.gov/25687143/). EN, abstrakt odczytano 29.12.2026.
 
 Źródła zweryfikowano 29.12.2026. Odsyłacze, nie reprodukcje grafik ani kwestionariuszy. Do dalszej rozbudowy i recenzji.
