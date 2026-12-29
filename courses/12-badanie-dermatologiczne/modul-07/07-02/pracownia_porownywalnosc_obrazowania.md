@@ -96,6 +96,21 @@ Russo i wsp. [6] przeanalizowali retrospektywnie w jednym ośrodku 320 zmian cze
 
 0,12 − 0,10 = 0,02 mm różnicy średnich obciążeń w tym badaniu. Nie jest to różnica pomiarów konkretnej zmiany. Przygotuj dwie fikcyjne metryki: pierwszą dla porównania obserwatorów, drugą dla porównania metody z odniesieniem. Wskaż jawnie jednostkę, parametry oraz niewiadome. H5P pozostaje powiązany.
 
+## Stacja N. Powtarzalność w obrębie obserwatora i między obserwatorami
+
+Oranges i wsp. [7] ocenili obrazy 27 zmian czerniaka u 27 osób w jednym ośrodku we Włoszech. Dwaj doświadczeni oceniający analizowali obrazy w sposób zaślepiony. Odrębnie rozpatrywano powtarzalność wyników tego samego obserwatora, różnice pomiędzy obserwatorami oraz porównanie obrazowania z grubością ustaloną histopatologicznie. W abstrakcie opisano korzystną zgodność i małą zmienność, ale nie podano liczbowych granic zgodności. Nie dopisujemy ich ani nie przenosimy z innej publikacji. Jest to badanie dotyczące określonej populacji i pomiaru grubości. Sugestie dotyczące potencjalnych korzyści klinicznych są propozycją autorów, a nie wykazanym w tym abstrakcie skutkiem w zakresie przeżycia. Uczymy się rozpoznawać rodzaj oceny na podstawie opisu badania, bez wykonywania obrazowania lub rozpoznawania zmian.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OG67 | Dwa odczyty jednej osoby nazwano porównaniem między obserwatorami. | Rozróżnij relację wewnątrz obserwatora i między obserwatorami. |
+| OG68 | Dwóch zgodnych obserwatorów uznano za niezależny dowód trafności klinicznej. | Potrzebne osobne odniesienie i właściwy projekt. |
+| OG69 | Brak granic zgodności zastąpiono liczbami z pracy Russo. | Zachowaj brak w tym źródle. |
+| OG70 | Wniosek autorów o możliwej korzyści nazwano wykazanym wzrostem przeżycia. | Rozróżnij możliwość i zmierzony punkt końcowy. |
+| OG71 | Wynik uzyskany dla 27 potwierdzonych zmian uogólniono na wszystkie ogniska skórne. | Zachowaj zakres próby. |
+| OG72 | Mała zmienność uzasadniła ocenę palpacyjnej spoistości. | Nie zastępuj nieznanej właściwości innym pomiarem. |
+
+W modelu A dokonał dwóch odczytów, B jednego. Sporządź metrykę trzech porównań: A1–A2, A1–B1 oraz A1–niezależne odniesienie. Jeśli brakuje ostatniej wartości, oznacz porównanie jako niemożliwe. Nie przyjmuj, że brak odchylenia jest wynikiem pomiaru. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [From Ultrasound to Histopathology: Agreement Analysis and Depth Correction Model for Basal Cell Carcinoma Using a Portable 20 MHz High-Frequency Ultrasound Device](https://pubmed.ncbi.nlm.nih.gov/41975691/), PMID 41975691, EN, abstrakt odczytano 29.12.2026. Ćwiczenie autorskie; bez reprodukcji rycin.
@@ -109,3 +124,5 @@ Russo i wsp. [6] przeanalizowali retrospektywnie w jednym ośrodku 320 zmian cze
 5. Sellyn GE, Lopez AA, Ghosh S, et al. High-frequency ultrasound accuracy in preoperative cutaneous melanoma assessment: A meta-analysis. J Eur Acad Dermatol Venereol. 2025;39:86–96. [PMID 38967397](https://pubmed.ncbi.nlm.nih.gov/38967397/), [PMC11664467](https://pmc.ncbi.nlm.nih.gov/articles/PMC11664467/), EN, doi:10.1111/jdv.20179. Abstrakt odczytano 29.12.2026; odsyłacze bez reprodukcji rycin.
 
 6. Russo A, Patanè V, Di Maio A, et al. Beyond Breslow Thickness: Reproducibility and Histopathologic Concordance of Ultra-High-Frequency Ultrasound in Primary Cutaneous Melanoma. Diagnostics (Basel). 2026;16(20):3416. [PMID 42938255](https://pubmed.ncbi.nlm.nih.gov/42938255/), [PMC13703478](https://pmc.ncbi.nlm.nih.gov/articles/PMC13703478/), doi:10.3390/diagnostics16203416, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji rycin i procedur.
+
+7. Oranges T, Janowska A, Scatena C, et al. Ultra-High Frequency Ultrasound in Melanoma Management: A New Combined Ultrasonographic-Histopathological Approach. J Ultrasound Med. 2023;42(1):99–108. [PMID 36117417](https://pubmed.ncbi.nlm.nih.gov/36117417/), doi:10.1002/jum.16096, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji obrazów i protokołu.
