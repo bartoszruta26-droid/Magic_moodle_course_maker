@@ -145,6 +145,27 @@ ICS/FICM 2026, rozdział 14 i pkt 21.9 [8], zwraca uwagę na komunikację z chor
 
 W 16 modelowych kartach 12 wskazuje właściwego adresata, dziewięć status przekazania informacji, siedem oba. Oba: 43,75%; tylko adresat: 5; tylko status: 2; brak obu: 2. Wynik dotyczy dokumentacji, nie bezpieczeństwa transferu. Uczestnik poprawia dwa zapisy, odróżniając informację potwierdzoną, niewiadomą i rolę odpowiedzialnego zespołu. Po dwa punkty za kartę oraz cztery za rachunek i ograniczenia. H5P pozostaje powiązany.
 
+## 7.4. Pracownia G. Raport zdarzenia a wniosek o jakości
+
+W piątym wydaniu wytycznych ICS/FICM [9], rozdz. 12 i 25, dokumentacja transferów jest podstawą audytu, analizy zgłoszeń i uczenia się z doświadczeń osób chorych i ich bliskich. WHO w opracowaniu o systemach zgłaszania zdarzeń [10] podkreśla potrzebę ostrożnej interpretacji danych. Większa liczba zgłoszeń nie musi oznaczać pogorszenia bezpieczeństwa; może również wynikać z poprawy zgłaszalności. Brak zgłoszenia nie potwierdza braku zdarzenia. Wniosek o częstości wymaga zdefiniowania jednostki, mianownika, kompletności oraz zakresu obserwacji.
+
+Nie rozstrzygamy, kto jest winny, nie analizujemy rzeczywistych dokumentów i nie wysyłamy zgłoszeń. Oceniamy wyłącznie zawartość fikcyjnej karty; pilne działania kliniczne pozostają odrębnym zadaniem uprawnionego zespołu.
+
+### Stacja G1. Sześć przypadków
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| TR25 | Wzrost liczby zgłoszeń nazwano dowodem wzrostu liczby szkód. | Rozróżnić zgłoszenia od niezależnie potwierdzonych zdarzeń. |
+| TR26 | W zestawieniu brak zgłoszenia, więc opisano transfer jako bezpieczny. | Zachować niepewność, nie wyprowadzać gwarancji. |
+| TR27 | Dwa zgłoszenia dotyczą tego samego modelowego zdarzenia. | Oddzielić liczbę wpisów od liczby zdarzeń. |
+| TR28 | Zgłoszenie przypisuje winę na podstawie jednej niepotwierdzonej wersji. | Zachować fakty, źródła i potrzebę właściwej analizy. |
+| TR29 | Wniosek opiera się na zestawieniach o różnych mianownikach. | Sprawdzić populację i okres. |
+| TR30 | Uzupełnianie formularza ma wyprzedzić uzyskanie pomocy w nagłym zagrożeniu. | W sytuacji faktycznego zagrożenia natychmiast uzyskać pomoc. |
+
+### Stacja G2. Modelowe zgłoszenia
+
+W okresie A zarejestrowano 5 zgłoszeń na 50 modelowych transferów; w B 8 na 80. W obu przypadkach stosunek wynosi 10 zgłoszeń na 100 transferów. Nie oznacza to 10% transferów ze szkodą, ponieważ liczba zgłoszeń może różnić się od liczby zdarzeń. Uczestnik wskazuje licznik, mianownik, okres i niewiadome. H5P pozostaje powiązany; żadnych rzeczywistych transportów, pomiarów albo zgłoszeń.
+
 ## 8. Bibliografia (Vancouver)
 
 1. Intensive Care Society. Guidance on the Transfer of the Critically Ill Adult. Wyd. 5. 2026. [Aktualizacja i publikacja](https://ics.ac.uk/resource/new-edition-of-the-guidance-on-the-transfer-of-the-critically-ill-adult-is-now-published.html).
@@ -158,5 +179,8 @@ W 16 modelowych kartach 12 wskazuje właściwego adresata, dziewięć status prz
 7. WHO. [Acute Transfer Checklist, część końcowa – potwierdzenie przybycia](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/ect/acute-transfer-checklist.pdf#page=1), EN, ponowny odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
 
 8. ICS/FICM. The Transfer of the Critically Ill Adult, wyd. 5, 2026. [Rozdz. 14](https://www.ficm.ac.uk/sites/ficm/files/documents/2026-04/The%20Transfer%20Of%20The%20Critically%20Ill%20Adult_edition5_2026_FINALs.pdf#page=39), [pkt 21.9](https://www.ficm.ac.uk/sites/ficm/files/documents/2026-04/The%20Transfer%20Of%20The%20Critically%20Ill%20Adult_edition5_2026_FINALs.pdf#page=52), EN. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentu.
+
+9. ICS/FICM. The Transfer of the Critically Ill Adult. 2026. [Rozdz. 12](https://www.ficm.ac.uk/sites/ficm/files/documents/2026-04/The%20Transfer%20Of%20The%20Critically%20Ill%20Adult_edition5_2026_FINALs.pdf#page=36), [rozdz. 25](https://www.ficm.ac.uk/sites/ficm/files/documents/2026-04/The%20Transfer%20Of%20The%20Critically%20Ill%20Adult_edition5_2026_FINALs.pdf#page=58), EN.
+10. WHO. [Patient safety incident reporting and learning systems: technical report and guidance](https://www.who.int/publications/i/item/9789240010338), 2020, EN. Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 Materiał dydaktyczny do niezależnej recenzji klinicznej, dostosowania do procedur lokalnych i próby importu Moodle.
