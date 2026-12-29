@@ -81,6 +81,21 @@ W retrospektywnym badaniu dotyczącym zapisów alergii na leki w dwóch systemac
 
 94 + 36 + 88 + 5 = 223. Wśród tej próby odsetek osób z zapisami w obu systemach wyniósł 88/223 ≈ 39,5%. Nie jest to miara zgodności merytorycznej. Przygotuj dwie fikcyjne metryki tego samego identyfikatora epizodu, ze źródłem, datą i nieustalonymi polami. H5P pozostaje powiązany.
 
+## Stacja N. Kod administracyjny a zweryfikowane zdarzenie
+
+Bann i wsp. [6] przeprowadzili badanie walidacyjne danych elektronicznych z systemu opieki w stanie Waszyngton z lat 2015–2018. Dwóch lekarzy oceniało, czy potencjalne zdarzenia spełniały przyjęte kryteria. Dla 239 zdarzeń z kodami anafilaksji dodatnia wartość predykcyjna względem zweryfikowanych zdarzeń wynosiła 64% (95% CI 58–70%). Czułość wyszukiwania na podstawie kodów z oddziału ratunkowego i hospitalizacji wynosiła 58% (95% CI 51–65%), a po uwzględnieniu kodów z opieki ambulatoryjnej 95% (95% CI 74–99%). Są to właściwości metod identyfikowania zdarzeń w dokumentacji badawczej, nie czułość i swoistość badania klinicznego pacjenta. Nie używamy ich do rozpoznawania, kwalifikowania lub wykluczania anafilaksji u konkretnej osoby. Przy rzeczywistym zagrożeniu natychmiast wezwać pomoc 112/999.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AW49 | 239 oznaczonych zdarzeń nazwano liczbą potwierdzonych przypadków. | Rozdziel potencjalne i zweryfikowane zdarzenia. |
+| AW50 | PPV 64% uznano za czułość. | Są to odmienne mianowniki. |
+| AW51 | Wynik 95% uznano za gwarancję pełnej identyfikacji. | Zachowaj przedział ufności i zakres danych. |
+| AW52 | Brak kodu oznaczono jako brak wcześniejszej reakcji. | Brak kodu nie wyklucza zdarzenia. |
+| AW53 | Poszerzenie zakresu danych nazwano zmianą stanu zdrowia. | To zmiana sposobu identyfikowania rekordów. |
+| AW54 | Weryfikacja kodu ma poprzedzać pilną pomoc. | Nie opóźniaj pomocy przy realnym zagrożeniu. |
+
+95 − 58 = 37 p.p. różnicy oszacowanej czułości identyfikacji. Nie jest to odsetek dodatkowo wyleczonych osób. W fikcyjnym formularzu zapisz osobno kod, źródło dokumentu, status weryfikacji i brak danych. Nie modyfikuj realnej dokumentacji. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Emergency Management of Anaphylaxis Due to an Unknown Trigger: An 8-Year Follow-Up Study in Canada](https://pubmed.ncbi.nlm.nih.gov/30476682/), PMID 30476682, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez odtwarzania procedur; recenzja i Moodle otwarte.
@@ -92,3 +107,5 @@ W retrospektywnym badaniu dotyczącym zapisów alergii na leki w dwóch systemac
 4. Motosue MS, Bellolio MF, Van Houten HK, et al. Temporal Trends in Epinephrine Dispensing and Allergy/Immunology Follow-up Among Emergency Department Anaphylaxis Patients in the United States, 2005–2014. J Allergy Clin Immunol Pract. 2017;5(5):1272–1279.e1. [PMID 28756081](https://pubmed.ncbi.nlm.nih.gov/28756081/), doi:10.1016/j.jaip.2017.06.009, EN, abstrakt odczytano 29.12.2026. Wykorzystano informacje o kontroli, bez omawiania farmakoterapii. Recenzja kliniczna otwarta.
 
 5. [Discrepancies and Quality of Medication Allergy Documentation Between Primary Care and Hospital Information Systems: A Retrospective Cohort Study](https://pubmed.ncbi.nlm.nih.gov/42653755/), PMID 42653755, EN, abstrakt odczytano 29.12.2026. Odsyłacz do analizy dokumentacji, nie instrukcja kliniczna.
+
+6. Bann MA, Carrell DS, Gruber S, et al. Identification and Validation of Anaphylaxis Using Electronic Health Data in a Population-based Setting. Epidemiology. 2021;32(3):439–443. [PMID 33591057](https://pubmed.ncbi.nlm.nih.gov/33591057/), doi:10.1097/EDE.0000000000001330, EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy metodologicznej, nie instrukcja kliniczna.
