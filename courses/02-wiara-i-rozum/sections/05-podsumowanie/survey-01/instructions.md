@@ -219,6 +219,19 @@ Zespół otrzymuje wyłącznie modelowe zestawienia, bez nazwisk, danych kontakt
 
 Przyszła kontrola obejmuje zakres pól, opis celu, odbiorców raportu, dostępne role i retencję. Uczestnik odróżnia propozycję od zatwierdzonego rozwiązania. Nie modyfikujemy konfiguracji Moodle i nie przetwarzamy realnych danych. Dotychczasowy H5P pozostaje powiązany z warsztatem mianowników. 
 
+## 14. Trzy mianowniki, trzy różne pytania
+
+Przy ocenie anonimowego, dobrowolnego formularza używamy wyłącznie danych syntetycznych. W grupie 20 osób 12 zwróciło formularz, 9 odpowiedziało na daną pozycję, a 7 odpowiedziało pozytywnie.
+
+| Ułamek | Wynik | Znaczenie |
+|---|---:|---|
+| 12/20 | 60% | Udział zwracających formularz. |
+| 7/9 | 77,8% | Udział pozytywnych odpowiedzi wśród odpowiadających na pozycję. |
+| 7/12 | 58,3% | Udział zwracających formularz z udokumentowaną pozytywną odpowiedzią. |
+| 7/20 | 35% | Udział wszystkich uczestników z udokumentowaną pozytywną odpowiedzią. |
+
+Nie znamy poglądów ośmiu osób, które nie zwróciły formularza, ani trzech, które pominęły pytanie. Nie zakładamy, że były niezadowolone, neutralne lub zadowolone. W [planszy H5P](h5p/mapa_mianownikow.h5p) rozszerzono informację zwrotną dla dziewięciu odpowiedzi. Prowadzący ocenia jawność mianownika, poprawność obliczenia oraz szacunek dla dobrowolności; nie ocenia przekonań uczestników. Alternatywa tekstowa: tabela i opis powyżej.
+
 ## Źródła
 
 1. MoodleDocs. [Survey activity](https://docs.moodle.org/403/en/Survey_activity).
