@@ -176,7 +176,10 @@ Pierwsza dotyczy sytuacji, w której rozmówca czuje się oskarżony o niewiarę
 
 ## 10. Interaktywny sprawdzian argumentów
 
-[Pakiet H5P – Fideizm i racjonalizm: analiza argumentów](h5p/sprawdzian_argumentow.h5p) (648772 B) realizuje opisany wcześniej projekt. Zawiera cztery klikalne punkty infografiki, cztery wybierane etapy poświęcone kartom L1–L4, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) i **sześć pytań decyzyjnych**, każde z trzema odpowiedziami oraz indywidualnym wyjaśnieniem. Cztery pytania dotyczą błędów rozumowania, dwa metod i źródeł. Alternatywa tekstowa: karty L1–L4 oraz pytania o rzeczywiste stanowisko autora i odróżnienie dokumentu teologicznego od dowodu empirycznego. Uczestnik może ominąć animację i skorzystać z opisu. Pakiet content-only wymaga bibliotek z manifestu; sprawdzono strukturę archiwum i sześć pytań z jednym kluczem, lecz nie testowano renderowania, dostępności interakcji ani importu Moodle. Nie jest to dodatkowy składnik formalnej oceny.
+**Przegląd informacji zwrotnej 29.12.2026:** w sześciu pytaniach doprecyzowano wszystkie 18 objaśnień wyboru. Dwa kontrmodele podają jawnie wartości P i Q; pozostałe wyjaśniają zakres uogólnienia, wieloznaczność, źródło historyczne i różnicę między cytatem teologicznym a pomiarem. Odpowiedzi, klucze i ustawienia pozostają bez zmian. Siedem pozostałych składników ZIP zachowano bajtowo (w tym animację); nie wykonano renderowania.
+
+
+[Pakiet H5P – Fideizm i racjonalizm: analiza argumentów](h5p/sprawdzian_argumentow.h5p) (637439 B) realizuje opisany wcześniej projekt. Zawiera cztery klikalne punkty infografiki, cztery wybierane etapy poświęcone kartom L1–L4, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) i **sześć pytań decyzyjnych**, każde z trzema odpowiedziami oraz indywidualnym wyjaśnieniem. Cztery pytania dotyczą błędów rozumowania, dwa metod i źródeł. Alternatywa tekstowa: karty L1–L4 oraz pytania o rzeczywiste stanowisko autora i odróżnienie dokumentu teologicznego od dowodu empirycznego. Uczestnik może ominąć animację i skorzystać z opisu. Pakiet content-only wymaga bibliotek z manifestu; sprawdzono strukturę archiwum i sześć pytań z jednym kluczem, lecz nie testowano renderowania, dostępności interakcji ani importu Moodle. Nie jest to dodatkowy składnik formalnej oceny.
 
 ## 11. Pracownia G: zakres odpowiedzi i mocny kontrargument
 
