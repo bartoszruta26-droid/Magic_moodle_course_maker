@@ -103,6 +103,23 @@ Konwencja o prawach dziecka, art. 23 [7], łączy godne warunki życia dziecka z
 
 W modelowych 20 kartach zajęć 14 zawiera dostępną alternatywę, 15 możliwość wyrażenia preferencji, 11 oba. Oba: 55%; tylko alternatywa: trzy; tylko preferencja: cztery; żadne: dwa. Opracuj dwa plany z osobnym zakresem odpowiedzialności dorosłego i przestrzenią wyboru dziecka. Nie oceniaj prawdziwych rodzin ani nie gromadź informacji zdrowotnych. Wynik to ocena planu, nie miara miłości. H5P pozostaje powiązany.
 
+## 9. Pracownia I. Edukacja, godność i odpowiedzialność wychowawcza
+
+Artykuł 28 Konwencji o prawach dziecka [8] wiąże prawo do edukacji z równymi szansami, a ust. 2 dotyczy stosowania dyscypliny szkolnej z poszanowaniem godności dziecka. Artykuł 29 opisuje cele wychowania, w tym rozwijanie osobowości, zdolności, szacunku do praw człowieka i jego własnego dziedzictwa oraz przygotowanie do odpowiedzialnego życia we wspólnocie. Są to zobowiązania państw stron; nie należy z nich samodzielnie wyprowadzać uprawnień organizatora do wymuszania zachowania ani roszczeń o konkretne zajęcia bez właściwej podstawy. W katechezie można z tymi zasadami zestawić odpowiedzialność rodziców za wychowanie, rozwój dziecka oraz szacunek dla jego godności (KKK 2221–2223 [3]). Dyscyplina nie polega na publicznym upokarzaniu, a troska o dziecko nie jest nagrodą za wysokie wyniki. Nauczyciel może stawiać jasne wymagania, zachowując bezpieczeństwo i dostosowanie do potrzeb.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| OM25 | Wynik w nauce uznano za miarę wartości dziecka. | Oddziel osiągnięcie edukacyjne od godności osoby. |
+| OM26 | Pomyłkę ucznia wykorzystano do publicznego zawstydzenia. | Wskaż błąd rzeczowo i zaproponuj możliwość poprawy. |
+| OM27 | Dostęp do zajęć zależy od deklaracji osobistych przekonań. | Rozdziel edukację i przymus deklaracji. |
+| OM28 | Dziecko nie rozumie instrukcji z powodu bariery językowej. | Zapewnij dostępną formę informacji. |
+| OM29 | Różnicę kulturową uznano za brak szacunku do wspólnoty. | Ustal fakty i potrzeby bez stereotypu. |
+| OM30 | Odpowiedzialność wychowawczą nazwano pełną kontrolą sumienia. | Uznaj granice kompetencji i autonomię osoby odpowiednio do wieku. |
+
+### Stacja J. Plan wsparcia edukacyjnego
+
+W modelowych 20 kartach 15 zawiera jasny cel dydaktyczny, 14 wskazuje dostępną drogę poprawy, dziesięć oba. Oba: 50%; tylko cel: pięć; tylko poprawa: cztery; żadne: jedna. Przygotuj krótkie zasady informacji zwrotnej dla fikcyjnych zajęć. Nie oceniaj rodzin i nie zbieraj danych dzieci. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 166, 170–172](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
@@ -114,3 +131,5 @@ W modelowych 20 kartach zajęć 14 zawiera dostępną alternatywę, 15 możliwo�
 6. Franciszek. [Amoris laetitia, 274–276](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016. Odczyt 29.12.2026. Odsyłacze, autorskie ćwiczenia, recenzja otwarta.
 
 7. ONZ/OHCHR. [Konwencja o prawach dziecka, art. 23](https://cambodia.ohchr.org/sites/default/files/Treaty/CRC-EN.pdf#page=24), EN, odczyt 29.12.2026. Odsyłacz do tekstu traktatu; autorskie ćwiczenie, recenzja prawna i pastoralna otwarta.
+
+8. ELI. [Konwencja o prawach dziecka, Dz.U. 1991 poz. 526, art. 28–29](https://eli.gov.pl/api/acts/DU/1991/526/text/T/D19910526L.pdf#page=11), PL, [wersja OHCHR](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=8), EN. Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentu, recenzja prawna i pastoralna otwarta.
