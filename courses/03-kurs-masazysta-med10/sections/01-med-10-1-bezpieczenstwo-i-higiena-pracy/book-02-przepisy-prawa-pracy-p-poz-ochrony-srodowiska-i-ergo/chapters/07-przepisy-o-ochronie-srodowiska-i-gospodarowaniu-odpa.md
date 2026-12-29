@@ -140,7 +140,7 @@ Przygotuj trzykolumnową kartę: dane ustalone w zadaniu, źródło z datą obow
 
 Art. 75 ust. 1 pkt 1 ustawy o odpadach [13] wiąże sprawozdawczość w zakresie wytwarzania odpadów z obowiązkiem ich ewidencjonowania. Nie należy jednak utożsamiać wszystkich rodzajów wpisu do BDO z identycznym obowiązkiem sprawozdawczym. BDO [14] opisuje odrębne podstawy wpisu i sprawozdawczości. Wytwarzanie odpadów, wprowadzanie produktów oraz gospodarowanie odpadami nie są zamiennymi określeniami.
 
-Art. 76 ust. 1 wskazuje zasadniczy termin 15 marca roku następnego. Przy sprawozdaniu o wytwarzanych odpadach właściwość marszałka wiąże się z miejscem wytwarzania lub gospodarowania nimi. Ust. 3 przewiduje osobny termin siedmiu dni po trwałym zakończeniu działalności. Ust. 5 odsyła do przepisów KPA o obliczaniu i zachowaniu terminu. Przy rzeczywistym obowiązku trzeba sprawdzić aktualny akt, sytuację podmiotu, właściwość oraz ewentualne wyjątki, nie traktować kalendarza kursu jako indywidualnej porady. Roczne sprawozdanie nie zastępuje bieżącej ewidencji, a samo przygotowanie sprawozdania nie potwierdza jego złożenia.
+Art. 76 ust. 1 wskazuje zasadniczy termin 15 marca roku następnego. Przy sprawozdaniu o wytwarzanych odpadach właściwość marszałka wiąże się z miejscem wytwarzania lub gospodarowania nimi. Ust. 3 przewiduje osobny termin siedmiu dni po trwałym zakończeniu działalności. Ust. 5 w odniesieniu do terminu z ust. 1 odsyła do art. 57 § 4 i 5 KPA; nie rozszerzamy tego odesłania automatycznie na inne terminy. Przy rzeczywistym obowiązku trzeba sprawdzić aktualny akt, sytuację podmiotu, właściwość oraz ewentualne wyjątki, nie traktować kalendarza kursu jako indywidualnej porady. Roczne sprawozdanie nie zastępuje bieżącej ewidencji, a samo przygotowanie sprawozdania nie potwierdza jego złożenia.
 
 ### Stacja G1. Kontrola zakresu obowiązku
 
@@ -156,6 +156,21 @@ Art. 76 ust. 1 wskazuje zasadniczy termin 15 marca roku następnego. Przy sprawo
 ### Stacja G2. Rachunek kompletności
 
 W 16 fikcyjnych rekordach 12 zawiera zakres sprawozdania, 10 potwierdzenie złożenia, osiem oba. Oba: 50%; tylko zakres: 4; tylko potwierdzenie: 2; brak obu: 2. Kontrola dokumentów nie zastępuje oceny prawnej. Uczestnik sporządza metrykę: rodzaj obowiązku, okres, podstawa prawna, status i właściwa rola odpowiedzialna. Nie składamy sprawozdań, nie logujemy się do BDO i nie operujemy na odpadach. H5P pozostaje powiązany.
+
+## 11. Pracownia H. Wezwanie do korekty sprawozdania
+
+Art. 77 ust. 1–3 ustawy o odpadach [13] rozdziela termin weryfikacji sprawozdań przez marszałka (do 30 września następnego roku) od terminu wyznaczanego konkretnemu adresatowi wezwania do korekty. Ten ostatni nie przekracza 14 dni od otrzymania wezwania; może być krótszy. Niedokonanie korekty w wyznaczonym terminie skutkuje uznaniem obowiązku przekazania sprawozdania za niewykonany. Art. 76 ust. 2 stosuje się odpowiednio. W zadaniu nie dokonujemy rzeczywistego doręczenia ani ustalania terminu dla konkretnego podmiotu.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| OD37 | Wezwanie wyznacza 8 dni, księgę oznaczono jako 14 dni. | Zachować konkretny termin z wezwania; 14 dni to maksymalna długość. |
+| OD38 | 30 września oznaczono jako termin korekty dla każdego. | Rozdziel kompetencję i termin organu od indywidualnego terminu. |
+| OD39 | Zapisano datę utworzenia pisma, brak daty otrzymania. | Nie podstawiać bez potwierdzenia innej daty. |
+| OD40 | Przygotowaną korektę oznaczono jako złożoną. | Oddziel wersję roboczą od potwierdzonego przekazania. |
+| OD41 | Brak korekty potraktowano jako brak skutku dla obowiązku. | Uwzględnij art. 77 ust. 3. |
+| OD42 | Przyjęto, że każda nowelizacja działa od dnia ogłoszenia. | Sprawdź przepis wejścia w życie oraz jednostki zmieniane. |
+
+Weryfikacja zmian: art. 10 ustawy Dz.U. 2026 poz. 1605 dotyczy art. 49 i 79 ustawy o odpadach i wchodzi w życie zasadniczo 1.01.2028. Art. 4 ustawy Dz.U. 2026 poz. 1754 zmienia m.in. art. 50 i 73–74, od 1.01.2027. Nie zmieniają one omawianego art. 77. Uczestnik przygotowuje fikcyjną metrykę wersji: przepis, dzień obowiązywania i zakres zmiany. Nie logujemy się do BDO ani nie składamy dokumentów.
 
 ## Źródła
 
@@ -178,6 +193,8 @@ W 16 fikcyjnych rekordach 12 zawiera zakres sprawozdania, 10 potwierdzenie zło�
 
 13. Ustawa o odpadach, Dz.U. 2026 poz. 1328, [art. 75, s. 73](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf#page=73) i [art. 76–77, s. 76](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf#page=76), PL; sprawdzić późniejsze zmiany.
 14. BDO. [Wpis do rejestru a sprawozdawczość](https://bdo.mos.gov.pl/pytania-i-odpowiedzi/30-czy-obowiazek-wpisu-do-rejestru-bdo-wiaze-sie-z-koniecznoscia-sporzadzenia-i-przekazywania-sprawozdan/), PL; materiał objaśniający, nie zastępuje aktualnego przepisu.
+
+15. [Dz.U. 2026 poz. 1605, art. 10 i 25](https://eli.gov.pl/api/acts/DU/2026/1605/text.pdf), [Dz.U. 2026 poz. 1754, art. 4 i 6](https://eli.gov.pl/api/acts/DU/2026/1754/text/T/D20261754L.pdf). Teksty nowelizacji, PL, odczyt 29.12.2026.
 
 Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; niezależna weryfikacja prawna, BHP i test Moodle pozostają otwarte.
 
