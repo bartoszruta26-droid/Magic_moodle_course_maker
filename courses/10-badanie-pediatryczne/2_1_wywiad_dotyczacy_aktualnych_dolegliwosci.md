@@ -112,6 +112,21 @@ W wielometodowym projekcie [6] dotyczącym nastolatków z chorobami przewlekłym
 
 W fikcyjnym modelu 20 kart ma 13 zapisów preferowanej formy kontaktu, 12 opisów obserwowanej aktywności, osiem oba. Oba: 40%; tylko preferencja: pięć; tylko aktywność: cztery; żadne: trzy. Sporządź dwa zapisy wyraźnie oddzielające źródła. H5P pozostaje powiązany.
 
+## 11. Stacja H. Przegląd zakresu badań i techniki włączania dziecka do rozmowy
+
+Van Woerden i wsp. [7] wykonali przegląd zakresu literatury dotyczącej udziału dzieci w kontaktach z udziałem dziecka, opiekuna i profesjonalisty. Z 1678 rekordów włączono 39 publikacji: 22 ilościowe, 14 jakościowych i trzy mieszane. W badaniach stosowano różne miary udziału, m.in. liczbę wypowiedzi, tury i czas mówienia. Raportowany przedział 4–14% nie jest pojedynczym wspólnym oszacowaniem zdolności rozumienia lub akceptacji świadczenia. Autorzy omawiają m.in. dostępność komunikacji i kierowanie uwagi bezpośrednio do dziecka; różnorodność badań wymaga zachowania ich kontekstu. Nie ustalamy wymaganego udziału procentowego dla żadnego dziecka. W pracowni analizujemy wyłącznie fikcyjne opisy, bez nagrywania i bez stosowania narzędzi oceny dzieci.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WY25 | 1678 rekordów wyszukiwania nazwano liczbą zbadanych dzieci. | To jednostki bibliograficzne. |
+| WY26 | 39 publikacji nazwano rozłącznymi próbami dzieci. | Nie ustalono niezależności prób. |
+| WY27 | Zakres 4–14% opisano jako wspólną średnią. | Rozróżnij zakres i oszacowanie zbiorcze. |
+| WY28 | Udział głosu utożsamiono z prawnie ważną zgodą. | To różne pojęcia. |
+| WY29 | Wniosek ogólny wykorzystano do wymuszania wypowiedzi. | Zapewnij możliwość, nie przymus. |
+| WY30 | Dokumentacja ma opóźniać wezwanie pomocy. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+22 + 14 + 3 = 39 publikacji; ilościowe stanowią 22/39 ≈ 56,4% włączonych prac. Nie jest to odsetek dzieci. Sporządź metrykę dwóch fikcyjnych artykułów, każdy z własną definicją uczestnictwa, jednostką pomiaru i granicą porównania. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [NG204, 1.2.3–1.2.5](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
@@ -123,3 +138,5 @@ W fikcyjnym modelu 20 kart ma 13 zapisów preferowanej formy kontaktu, 12 opisó
 5. Cahill P, Papageorgiou A. Video analysis of communication in paediatric consultations in primary care. Br J Gen Pract. 2007;57(544):866–871. [PMID 17976287](https://pubmed.ncbi.nlm.nih.gov/17976287/), [PMC2169310](https://pmc.ncbi.nlm.nih.gov/articles/PMC2169310/), EN, doi:10.3399/096016407782317838. Abstrakt odczytano 29.12.2026; bez reprodukcji nagrań. Recenzja pediatryczna otwarta.
 
 6. [Unraveling triadic communication in hospital consultations with adolescents with chronic conditions: the added value of mixed methods research](https://pubmed.ncbi.nlm.nih.gov/21194872/), PMID 21194872, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji dokumentów, ankiet i nagrań. Recenzja pediatryczna otwarta.
+
+7. van Woerden CS, Vroman H, Brand PLP. Child participation in triadic medical consultations: A scoping review and summary of promotive interventions. Patient Educ Couns. 2023;113:107749. [PMID 37126992](https://pubmed.ncbi.nlm.nih.gov/37126992/), doi:10.1016/j.pec.2023.107749, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji danych indywidualnych i narzędzi; recenzja pediatryczna otwarta.
