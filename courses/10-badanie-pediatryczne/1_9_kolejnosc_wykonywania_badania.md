@@ -94,6 +94,25 @@ NICE NG204 w pkt 1.6.2–1.6.3 [4] podkreśla rolę przygotowania informacyjnego
 
 W 20 modelowych wpisach 15 zawiera zgłoszoną obawę, 14 status odpowiedzi, 11 oba. Oba: 55%; tylko obawa: 4; tylko status: 3; brak obu: 2. Nie jest to wskaźnik występowania bólu ani ocena skuteczności opieki. Uczestnik poprawia dwa przykładowe komunikaty, wskazując źródło, status i granicę kompetencji. Nie gromadzimy realnych danych ani nie oceniamy zdolności dzieci do wyrażania zgody. H5P zachowuje dotychczasowy zakres.
 
+## 1.9.6. Pracownia F. Zmienność preferencji i uczestnictwo w decyzjach
+
+NICE NG204, pkt 1.3.1–1.3.4 [5], wskazuje możliwość udziału dzieci i młodzieży w rozmowach o opiece oraz konieczność uwzględniania zmieniających się preferencji. Zakres zaangażowania może różnić się między kolejnymi kontaktami; dziecko może potrzebować więcej czasu, innego formatu informacji albo pomocy wybranej osoby. Plan organizacyjny powinien uwzględniać możliwość ponownego omówienia ustaleń. Nie utożsamiamy wypowiedzi dziecka o sposobie przekazywania informacji z prawnie skuteczną zgodą na czynność. Brytyjskie reguły kompetencji i zgody w sprawach zdrowotnych nie są automatycznie stosowane w Polsce. Na zajęciach nie ustalamy zdolności dziecka do wyrażenia zgody ani nie przeprowadzamy wywiadu klinicznego.
+
+### Stacja F1. Preferencja a status decyzji
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| KB19 | Dziecko wcześniej wolało rozmowę, teraz prosi o krótką kartę. | Zachować oba źródła z datami; rozpoznać aktualną preferencję. |
+| KB20 | Chęć uzyskania informacji utożsamiono z akceptacją działania. | Rozdzielić dostęp do informacji i status decyzji. |
+| KB21 | W fikcyjnym planie przypisano opiekunowi wszystkie odpowiedzi dziecka. | Zachować odrębne wypowiedzi i ich źródło. |
+| KB22 | Zmianę preferencji uznano za brak współpracy. | Dokumentować aktualne życzenie bez wartościowania. |
+| KB23 | Dziecko prosi o czas do namysłu w niepilnej kwestii organizacyjnej. | Uzgodnić możliwość ponownego omówienia, bez przymusu. |
+| KB24 | Stary zapis przedstawiono jako aktualny, mimo nowych okoliczności. | Zachować ślad aktualizacji i niewiadome. |
+
+### Stacja F2. Kontrola aktualności
+
+W 24 modelowych kartach 18 wskazuje aktualną formę komunikacji, 16 datę potwierdzenia, 12 oba. Oba: 50%; tylko forma: 6; tylko data: 4; brak obu: 2. To kompletność dokumentacji, nie miara dojrzewania czy zdolności prawnej. Nie wykonujemy czynności na dzieciach. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Paediatric emergency triage, assessment and treatment: care of critically-ill children](https://www.who.int/publications/i/item/9789241510219), 2016, EN; przeznaczenie kliniczne dla właściwego personelu, odsyłacz bez reprodukcji procedur.
@@ -102,5 +121,7 @@ W 20 modelowych wpisach 15 zawiera zgłoszoną obawę, 14 status odpowiedzi, 11 
 3. WHO, ICRC, MSF. [Interagency Integrated Triage Tool](https://www.who.int/tools/triage), EN, zakres zastosowania i odrębne wersje wiekowe. Odsyłacz do oficjalnego źródła, bez reprodukcji procedur.
 
 4. NICE. [NG204, 1.6.2–1.6.3, s. 32](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=32), EN. Odczyt 29.12.2026, odsyłacz do źródła pierwotnego bez reprodukcji dokumentu.
+
+5. NICE. [NG204, 1.3.1–1.3.4, s. 20–21](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=20), [s. 21](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=21), EN. Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 29.12.2026. Projekt wymaga recenzji pediatrycznej i dydaktycznej; pilotaż Moodle pozostaje otwarty.
