@@ -1,0 +1,12 @@
+flowchart TD
+  s["S | reguły strukturalne<br/>Fikcyjny regulamin wystawy<br/>Ustala miejsca dystrybucji kart"]
+  p["P | pozycja w systemie<br/>Strefa A / strefa B<br/>Jawny przydział w regulaminie"]
+  w["W | warunki pośredniczące<br/>Papierowa karta jest dostępna<br/>albo nie ma jej na stanowisku"]
+  o["O | obserwacja modelowa<br/>Liczba dostępnych kart<br/>Nie wynik zdrowotny"]
+  g["G | granica wnioskowania<br/>Strzałka = hipoteza w modelu<br/>Nie dowód o osobie ani populacji"]
+  s --> p
+  p --> w
+  w --> o
+  o --> g
+  classDef boundary fill:#fff4d5,stroke:#8a5b00,color:#26334a;
+  class g boundary;
