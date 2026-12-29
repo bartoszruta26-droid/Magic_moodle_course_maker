@@ -60,6 +60,10 @@ W prospektywnym badaniu Leifheit-Limson i wsp. [8] analizowano 1951 osób po zaw
 
 W praktyce opis wsparcia w chwili wypisu powinien pozostać oznaczony jako historyczny. Obecne preferencje, dostępność pomocy i potwierdzony kontakt wymagają odrębnego zapisu. [Stacja J–K](praktyka.md#stacja-j-dwa-punkty-czasowe) ćwiczy rozdzielenie okresów i kontrolę procentów bez odpytywania uczestników o ich sytuację osobistą.
 
+## 8. Długoterminowe wsparcie i brakujące odpowiedzi
+
+W fińskim badaniu Kähkönen i wsp. [9] zebrano informacje od 416 osób w 2013 r. oraz od 154 w 2019 r. W tabeli 3 autorzy przedstawiają zmiany od czwartego miesiąca do sześciu lat po PCI w trzech domenach postrzeganego wsparcia: informacyjnym, emocjonalnym i funkcjonalnym. Przeciętne wyniki ostatniej domeny wyniosły odpowiednio 4,25 i 3,75. Wartości te pochodzą z narzędzia badawczego, nie są pomiarem samodzielności ani siły mięśniowej. Mniejsza liczebność późniejszego pomiaru wymaga uwzględnienia możliwego błędu selekcji. Nie należy interpretować braku odpowiedzi jako pogorszenia, zgonu lub rezygnacji z leczenia. [Stacje L–M](praktyka.md#stacja-l-długi-okres-obserwacji) porządkują dokumentację i arytmetykę bez odtwarzania kwestionariusza.
+
 ## Źródła
 
 1. ESC. [2025 Clinical Consensus Statement on mental health and cardiovascular disease](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/mental-health-and-cvd/), EN, 29.08.2025, doi:10.1093/eurheartj/ehaf191.
@@ -74,5 +78,7 @@ W praktyce opis wsparcia w chwili wypisu powinien pozostać oznaczony jako histo
 7. Lett HS, Blumenthal JA, Babyak MA i wsp. Social support and prognosis in patients at increased psychosocial risk recovering from myocardial infarction. Health Psychol. 2007;26:418–427. doi:10.1037/0278-6133.26.4.418. [Abstrakt](https://pubmed.ncbi.nlm.nih.gov/17605561/), [metryka uczelni](https://scholarship.miami.edu/esploro/outputs/journalArticle/Social-Support-and-Prognosis-in-Patients/991031560531802976), EN, odczyt 29.12.2026.
 
 8. Leifheit-Limson EC, Reid KJ, Kasl SV i wsp. Changes in social support within the early recovery period and outcomes after acute myocardial infarction. J Psychosom Res. 2012;73(1):35–41. [PMID 22691557](https://pubmed.ncbi.nlm.nih.gov/22691557/), [PMC3374926](https://pmc.ncbi.nlm.nih.gov/articles/PMC3374926/), doi:10.1016/j.jpsychores.2012.04.006. EN, odczyt 29.12.2026; odsyłacz bez reprodukcji formularzy.
+
+9. Kähkönen O, Paukkonen L, Vähänikkilä H, Oikarinen A. Perceived social support among percutaneous coronary intervention patients over a long-term follow-up period. Nurs Open. 2024;11(2):e2087. [PMID 38332498](https://pubmed.ncbi.nlm.nih.gov/38332498/), [DOI](https://doi.org/10.1002/nop2.2087), [otwarta publikacja uczelni](https://oulurepo.oulu.fi/handle/10024/47950), EN, CC BY według repozytorium uczelni; odsyłacz bez reprodukcji narzędzia.
 
 Odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i Moodle otwarte.

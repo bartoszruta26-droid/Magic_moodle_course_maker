@@ -9,3 +9,5 @@ Stacje F–G: po dwa punkty za DC13–DC18 oraz cztery za miary i ograniczenia. 
 Stacje H–I: po dwa punkty za DC19–DC24, cztery za obliczenia oraz ograniczenia. Ocena dotyczy odróżniania wymiarów wsparcia, nie sytuacji rodzinnej czy emocjonalnej uczestnika.
 
 Stacje J–K: po dwa punkty za DC25–DC30 oraz cztery za rachunek i ograniczenia danych. Uczestnik uzasadnia datowanie i zakres wniosku, bez oceny osób.
+
+Stacje L–M: po dwa punkty za DC31–DC36 i cztery za poprawny mianownik, jednostkę miary oraz ograniczenia selekcji. Oceniaj lekturę danych, nie stan chorego.

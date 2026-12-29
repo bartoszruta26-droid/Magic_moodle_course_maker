@@ -82,3 +82,18 @@ Różnica raportowanych odsetków bez zdarzenia wynosi −0,1 punktu procentoweg
 ## Stacja K. Rachunek zaokrągleń
 
 Zmiana kategorii w dwóch kierunkach daje w opublikowanych zaokrąglonych danych 6,4 + 8,1 = 14,5%. Nie wyliczamy z tego dokładnej liczby osób. W fikcyjnym raporcie uczestnik wymienia osobno okres początkowy, późniejszą obserwację i lukę informacyjną. Ocenia się poprawność opisów, nie stan psychiczny ani leczenie.
+
+## Stacja L. Długi okres obserwacji
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| DC31 | Zapis z 2013 r. stanowi jedyny dokument o dostępności pomocy. | Oznaczyć historyczny charakter; nie przypisywać mu aktualności. |
+| DC32 | W późniejszym badaniu uzyskano mniej odpowiedzi niż w pierwszym. | Ustalić liczebność i brakujące dane; nie zakładać ich przyczyn. |
+| DC33 | Średnią domeny funkcjonalnego wsparcia odczytano jako sprawność ruchową. | Zachować definicję miary oraz odrębność wyniku klinicznego. |
+| DC34 | Różnicę 4,25−3,75 przedstawiono jako spadek o 0,5 punktu procentowego. | To różnica wartości skali, nie punktów procentowych. |
+| DC35 | Związek z uczestnictwem w późniejszych konsultacjach uznano za dowód skuteczności konkretnej terapii. | Rozpoznać obserwacyjny charakter i możliwe czynniki zakłócające. |
+| DC36 | Bliski prosi o przekazanie wszystkich informacji bez potwierdzenia uprawnienia. | Odróżnić potrzebę informacyjną od podstawy udostępnienia. |
+
+## Stacja M. Mianownik obserwacji
+
+154/416 ≈ 37,0% to stosunek liczebności późniejszej i wcześniejszej próby. Różnica liczebności 262 nie oznacza 262 osób bez wsparcia. Uczestnik przygotowuje modelową notatkę, która oddziela zgłoszony rodzaj pomocy, datę, źródło, brak danych oraz zakres możliwego wniosku. Zapis nie stanowi oceny uczestnika, konsultacji ani planu leczenia.
