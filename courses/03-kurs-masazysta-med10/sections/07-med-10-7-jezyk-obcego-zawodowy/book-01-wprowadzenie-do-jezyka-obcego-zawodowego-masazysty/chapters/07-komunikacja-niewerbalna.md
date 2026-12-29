@@ -58,10 +58,34 @@ Wersja niepoprawna: „Osoba się uśmiechała, więc wyraziła zgodę”. Wersj
 
 [H5P: cztery pola komunikacji niewerbalnej](07_01_06_cztery_pola_komunikacji_niewerbalnej.h5p) — numerowana klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Wspólny ponumerowany schemat graficzny, opisy dla tematu; tekstowa alternatywa w kartach NV1–NV6. Pakiet content-only, renderowanie i import otwarte.
 
+## 6. Pracownia D. Jasność przekazu, sygnały i weryfikacja
+
+AHRQ w trzecim wydaniu Health Literacy Universal Precautions Toolkit [3,4] opisuje sposoby ułatwiania zrozumienia informacji niezależnie od zakładanych kompetencji odbiorcy. Tool 4 obejmuje jasny język, szacunek i pytania otwarte oraz odpowiednie wsparcie tłumacza. Tool 5 zachęca do sprawdzenia, czy wyjaśnienie było zrozumiałe poprzez opis własnymi słowami. Nie jest to egzamin językowy i nie zastępuje niezależnego ustalenia zgody. W fikcyjnych scenariuszach zawodowych można porównać tekst, symbol i opis wiadomości. W realnej rozmowie nie należy przeprowadzać czynności wymagającej zgody, jeśli porozumienie nie jest możliwe.
+
+| Karta | EN — proponowana wypowiedź | PL — znaczenie i rozwiązanie |
+|---|---|---|
+| NV7 | What would help you understand this information? | Co pomogłoby Ci zrozumieć tę informację? Nie przypisujemy trudności osobie bez ustalenia jej preferencji. |
+| NV8 | I may not have explained that clearly. | Być może nie wyjaśniłam tego jasno. Pracownik bierze odpowiedzialność za przekaz. |
+| NV9 | Could you tell me what this symbol means to you? | Czy możesz powiedzieć, co ten symbol dla Ciebie oznacza? Nie zakładamy uniwersalnej interpretacji. |
+| NV10 | We can use a different format. | Możemy użyć innej formy. Dostosowanie formy nie oznacza obniżenia wymagań dotyczących zgody. |
+| NV11 | Let us check whether the information is clear. | Sprawdźmy, czy informacja jest jasna. Nie oceniamy ogólnych zdolności uczestnika. |
+| NV12 | Your decision does not have to be made now. | Nie musisz podejmować decyzji teraz. Nie naciskamy na akceptację. |
+
+### Stacja D1. Korekta fraz
+
+Na papierowych kartach przyporządkuj sześć polsko-angielskich wypowiedzi do funkcji: ułatwienie dostępu, przyjęcie odpowiedzialności za niejasność, interpretacja symbolu, zmiana formatu, sprawdzenie przekazu i poszanowanie decyzji. Następnie zamień fikcyjne zdanie „rozumie, bo przytaknął” na notatkę o niepotwierdzonym znaczeniu.
+
+### Stacja D2. Informacja i decyzja
+
+Zespół porównuje dwie anonimowe karty: w pierwszej potwierdzono sens symbolu, w drugiej ustalono zgodę na konkretną czynność. Nie można uznać tych zapisów za równoważne. Rubryka obejmuje trafność przekładu, neutralność, dostępność oraz rozpoznanie ograniczenia. H5P pozostaje powiązany; żadnych rzeczywistych kontaktów ani zabiegów.
+
 ## Źródła
 
 1. NICE. [Patient experience in adult NHS services, CG138, 1.5.3–1.5.4](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=15), EN.
 2. NHS England. [Accessible Information Standard – implementation guidance](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/), EN, standard DAPB1605, zakres dotyczący dostępności komunikacyjnej.
+
+3. AHRQ. Health Literacy Universal Precautions Toolkit, 3rd ed. [Tool 4: Communicate Clearly, s. 11](https://www.ahrq.gov/sites/default/files/publications2/files/health-literacy-universal-precautions-toolkit-3rd-edition.pdf#page=22), EN.
+4. AHRQ. [Tool 5: Use the Teach-Back Method](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN. Odsyłacze do wydawcy, opracowanie własne fraz bez przedruku materiałów.
 
 Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; do dalszego rozwinięcia, recenzja i test Moodle otwarte.
 
