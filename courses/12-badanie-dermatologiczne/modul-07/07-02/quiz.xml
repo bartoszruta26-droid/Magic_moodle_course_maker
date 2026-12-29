@@ -1,0 +1,235 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>7.2 Ruch</text>
+    </name>
+    <questiontext format="html">
+      <text>Skóra i guzek przesuwają się razem nad mięśniem. Co zapiszesz?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Ograniczony poślizg skóry, zachowany ruch całości nad podłożem.</text>
+      <feedback format="html">
+        <text>Tak. Oceniaj oddzielnie dwie granice między warstwami.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Obie próby ujemne.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. Oceniaj oddzielnie dwie granice między warstwami.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Swobodny poślizg skóry nad guzkiem.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. Oceniaj oddzielnie dwie granice między warstwami.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.2 Podparcie</text>
+    </name>
+    <questiontext format="html">
+      <text>Przy próbie przesuwa się cała kończyna. Co poprawisz?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Podeprę kończynę i wybiorę stały punkt odniesienia.</text>
+      <feedback format="html">
+        <text>Tak. Ruch kończyny maskuje ruch ogniska.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zwiększę nacisk w głąb.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. Ruch kończyny maskuje ruch ogniska.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zapiszę pełną ruchomość.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. Ruch kończyny maskuje ruch ogniska.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.2 Ujście</text>
+    </name>
+    <questiontext format="html">
+      <text>Spoisty guzek związany ze skórą ma centralne ujście. Jaka hipoteza dobrze pasuje?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Torbiel naskórkowa.</text>
+      <feedback format="html">
+        <text>Tak. Keratyna może nadać torbieli znaczną spoistość.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyłącznie tłuszczak.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. Keratyna może nadać torbieli znaczną spoistość.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Na pewno ropień.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. Keratyna może nadać torbieli znaczną spoistość.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.2 Granica</text>
+    </name>
+    <questiontext format="html">
+      <text>Nie można wyczuć dolnej granicy. Co wynika z badania?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Relacja do powięzi pozostaje nieustalona.</text>
+      <feedback format="html">
+        <text>Tak. Niepewność trzeba zachować w opisie.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pewny naciek powięzi.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. Niepewność trzeba zachować w opisie.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Głębokość równa średnicy.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. Niepewność trzeba zachować w opisie.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.2 Wzrost</text>
+    </name>
+    <questiontext format="html">
+      <text>Niewyjaśniony guzek dorosłego wzrósł z 12 do 24 mm. Co zalecisz?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Pilną ocenę lekarską i rozważenie USG.</text>
+      <feedback format="html">
+        <text>Tak. Wzrost wymaga uwagi także poniżej 5 cm.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czekanie do 5 cm.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. Wzrost wymaga uwagi także poniżej 5 cm.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Masaż poprzeczny.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. Wzrost wymaga uwagi także poniżej 5 cm.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.2 Tętnienie</text>
+    </name>
+    <questiontext format="html">
+      <text>Tętniący guz pachwiny po zabiegu naczyniowym. Jak postąpisz?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Odstąpię od manipulacji i zapewnię pilną ocenę.</text>
+      <feedback format="html">
+        <text>Tak. Trzeba uwzględnić tętniaka rzekomego.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Sprawdzę chełbotanie.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. Trzeba uwzględnić tętniaka rzekomego.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Spróbuję przesunąć guz.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. Trzeba uwzględnić tętniaka rzekomego.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.2 Ból</text>
+    </name>
+    <questiontext format="html">
+      <text>Bolesne stwardnienie bez wyraźnego chełbotania. Co jest prawdą?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Głęboki ropień jest nadal możliwy.</text>
+      <feedback format="html">
+        <text>Tak. W razie wątpliwości lekarz może wykorzystać USG.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wykluczono zbiornik płynu.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. W razie wątpliwości lekarz może wykorzystać USG.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Należy wycisnąć treść.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. W razie wątpliwości lekarz może wykorzystać USG.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.2 Pomiar</text>
+    </name>
+    <questiontext format="html">
+      <text>Widoczna wypukłość ma 11 mm, wyczuwalny zarys 20 mm. Co zapisać?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Oba wymiary z metodą oceny.</text>
+      <feedback format="html">
+        <text>Tak. Widoczny i wyczuwalny zasięg mogą się różnić.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Średnią 15,5 mm jako głębokość.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. Widoczny i wyczuwalny zasięg mogą się różnić.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tylko wymiar powierzchni.</text>
+      <feedback format="html">
+        <text>Spróbuj ponownie. Widoczny i wyczuwalny zasięg mogą się różnić.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
