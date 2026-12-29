@@ -79,6 +79,27 @@ Na papierowych kartach przyporządkuj sześć polsko-angielskich wypowiedzi do f
 
 Zespół porównuje dwie anonimowe karty: w pierwszej potwierdzono sens symbolu, w drugiej ustalono zgodę na konkretną czynność. Nie można uznać tych zapisów za równoważne. Rubryka obejmuje trafność przekładu, neutralność, dostępność oraz rozpoznanie ograniczenia. H5P pozostaje powiązany; żadnych rzeczywistych kontaktów ani zabiegów.
 
+## 7. Pracownia E. Dostęp językowy i rola tłumacza
+
+AHRQ w Tool 9 [5] rozróżnia preferencje językowe dotyczące mowy i materiałów pisemnych oraz zwraca uwagę na kwalifikacje tłumaczy. Swobodne porozumiewanie się w codziennym życiu nie dowodzi kompetencji do tłumaczenia specjalistycznego. Osoba korzystająca z języka migowego niekoniecznie preferuje pisemny angielski. Wymogi prawne opisane w dokumencie dotyczą USA; nie przenosimy ich automatycznie do Polski. W ćwiczeniu uczymy się uzgadniania formy przekazu i poszanowania decyzji, bez udziału rzeczywistych klientów.
+
+| Karta | EN — przykładowa fraza | PL — znaczenie i decyzja |
+|---|---|---|
+| NV13 | Which language suits you best for written information? | W jakim języku najwygodniej Ci czytać informacje? Oddziel preferencję pisemną i ustną. |
+| NV14 | We need someone qualified to interpret this conversation. | Potrzebujemy osoby z odpowiednimi kwalifikacjami do tłumaczenia tej rozmowy. Nie opieramy się jedynie na obecności znajomego. |
+| NV15 | Would you prefer a sign language interpreter? | Czy wolisz tłumacza języka migowego? Ustal odpowiedni język, nie utożsamiaj języków migowych. |
+| NV16 | I will address you directly. | Będę zwracała się bezpośrednio do Ciebie. Tłumacz wspiera rozmowę, nie zastępuje osoby. |
+| NV17 | Please let us know if the written version is unclear. | Daj znać, jeśli wersja pisemna jest niejasna. Nie obciążaj osoby winą za przekaz. |
+| NV18 | We can wait until the appropriate support is available. | Możemy poczekać na właściwe wsparcie. Dotyczy decyzji niepilnej; nie opóźniaj pomocy przy bezpośrednim zagrożeniu. |
+
+### Stacja E1. Dobór formy
+
+W dwóch fikcyjnych kartach wpisano ten sam język ustny, lecz różne preferencje pisemne. Uczestnik wskazuje, jakie pola należy zapisać osobno. Następnie tłumaczy zdanie NV13 i uzasadnia, dlaczego nie wolno wypełniać brakującego pola domysłem.
+
+### Stacja E2. Granice udziału osoby towarzyszącej
+
+Na trzech papierowych kartach rozróżnij osobę podejmującą decyzję, osobę wspierającą i tłumacza. Przepisz niepoprawne zdanie „towarzyszący przytaknął, więc zgoda potwierdzona” tak, by opisywało fakty i brak potwierdzenia. Za każdą kartę przyznaj dwa punkty, dodatkowo cztery za rozróżnianie ról i cztery za dostępny przekaz. H5P pozostaje powiązany; żadnych rzeczywistych kontaktów, tłumaczenia danych zdrowotnych lub zabiegów.
+
 ## Źródła
 
 1. NICE. [Patient experience in adult NHS services, CG138, 1.5.3–1.5.4](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=15), EN.
@@ -86,6 +107,8 @@ Zespół porównuje dwie anonimowe karty: w pierwszej potwierdzono sens symbolu,
 
 3. AHRQ. Health Literacy Universal Precautions Toolkit, 3rd ed. [Tool 4: Communicate Clearly, s. 11](https://www.ahrq.gov/sites/default/files/publications2/files/health-literacy-universal-precautions-toolkit-3rd-edition.pdf#page=22), EN.
 4. AHRQ. [Tool 5: Use the Teach-Back Method](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN. Odsyłacze do wydawcy, opracowanie własne fraz bez przedruku materiałów.
+
+5. AHRQ. [Address Language Differences, Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), 3rd ed., EN, preferencje i kwalifikowane wsparcie językowe. Opracowanie własne fraz, wyłącznie odsyłacz.
 
 Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; do dalszego rozwinięcia, recenzja i test Moodle otwarte.
 
