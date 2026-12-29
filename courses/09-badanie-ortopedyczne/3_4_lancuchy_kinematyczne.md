@@ -107,6 +107,25 @@ Witvrouw i wsp. przedstawili w 2000 r. wyniki badania 60 osób z bólem rzepkowo
 
 Trzy spośród osiemnastu miar to 16,7% miar, a nie odsetek osób, które odniosły korzyść. W modelowej tabeli wpisujemy identyfikator publikacji, projekt, liczebność na starcie, późniejszy mianownik i czas. Brak danych pozostawiamy jawny. Ocenie podlega interpretacja dokumentów, bez odtwarzania programów i bez badań obciążeniowych na osobach. Istniejące H5P pozostaje powiązane.
 
+## 3.4.6. Pracownia F. Trzy grupy i właściwe porównania
+
+Özüdoğru i Gelecek [7] opisali badanie 60 osób z jednostronną pierwotną chorobą zwyrodnieniową kolana stopnia I lub II, rozpatrywanych w trzech grupach po 20. W analizie odróżniano grupę kontrolną oraz dwa programy określane jako otwarty i zamknięty łańcuch. Wyniki zbierano na początku oraz po 6 i 12 tygodniach, analizując odrębnie ból, siłę, stan funkcjonalny i jakość życia. Autorzy opisali różnice obu programów względem kontroli, ale nie stwierdzili istotnych różnic w zmianach między programami. Nie oznacza to formalnego udowodnienia równoważności, identycznego profilu bezpieczeństwa czy możliwości przeniesienia wyników do innych schorzeń i stopni zaawansowania.
+
+### Stacja F1. Rozdziel kontrasty
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| LK19 | Obie grupy porównano z kontrolą, więc jedna musi przewyższać drugą. | Potrzebne jest bezpośrednie porównanie między programami. |
+| LK20 | Wynik miary jakości życia przepisano jako zmianę siły. | Zachować osobną nazwę domeny i jednostkę. |
+| LK21 | Trzy terminy pomiaru uznano za trzy niezależne próby. | Odróżnić obserwację powtórną od odrębnej rekrutacji. |
+| LK22 | Liczebność 20 osób w każdej grupie podstawiono do każdej analizy bez kontroli braków. | Ustalić rzeczywisty mianownik danego pomiaru. |
+| LK23 | Wynik z jednostronnej choroby stopnia I–II przeniesiono na każdy stan kolana. | Zachować kryteria populacji i granice zastosowania. |
+| LK24 | Brak przewagi nazwano dowodem identycznej tolerancji indywidualnej. | Nie utożsamiać wyniku grupowego z indywidualnym bezpieczeństwem. |
+
+### Stacja F2. Tabela kontrastów
+
+W fikcyjnym modelu A, B i C liczą po 20 rekordów. Zmiany umownego wskaźnika wynoszą odpowiednio +4, +3 oraz +1. Kontrasty opisowe A−C = 3, B−C = 2, A−B = 1. Bez oszacowania niepewności nie deklarujemy istotności. Nie są to wyniki publikacji ani jednostki kliniczne. Uczestnik podpisuje porównanie, domenę, czas i niewiadome. Nie odtwarzamy ćwiczeń, nie badamy osób i nie ustalamy kwalifikacji do leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, Classification of Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints), EN.
@@ -117,5 +136,7 @@ Trzy spośród osiemnastu miar to 16,7% miar, a nie odsetek osób, które odnios
 
 5. Witvrouw E, Lysens R, Bellemans J, Peers K, Vanderstraeten G. Open versus closed kinetic chain exercises for patellofemoral pain. Am J Sports Med. 2000;28(5):687–694. [PMID 11032226](https://pubmed.ncbi.nlm.nih.gov/11032226/), DOI 10.1177/03635465000280051201.
 6. Witvrouw E, Danneels L, Van Tiggelen D, Willems TM, Cambier D. Open versus closed kinetic chain exercises in patellofemoral pain: a 5-year prospective randomized study. Am J Sports Med. 2004;32(5):1122–1130. [PMID 15262632](https://pubmed.ncbi.nlm.nih.gov/15262632/), DOI 10.1177/0363546503262187. EN, odsyłacze do abstraktów, odczyt 29.12.2026; bez reprodukcji procedur.
+
+7. Özüdoğru A, Gelecek N. Effects of closed and open kinetic chain exercises on pain, muscle strength, function, and quality of life in patients with knee osteoarthritis. Rev Assoc Med Bras. 2023;69(7):e20230164. [PMID 37466598](https://pubmed.ncbi.nlm.nih.gov/37466598/), [DOI](https://doi.org/10.1590/1806-9282.20230164), EN, odsyłacz do badania pierwotnego, bez reprodukcji protokołu.
 
 Odczyt 29.12.2026. Recenzja kliniczna i dydaktyczna oraz test Moodle otwarte.
