@@ -140,6 +140,28 @@ W KKK 1806 roztropność jest cnotą pomagającą rozumowi praktycznemu rozpozna
 
 Uczestnik zapisuje cel, środek, zasób wiedzy i granicę odpowiedzialności. Oceniane są cztery pola po jednym punkcie w każdej z sześciu kart. Nie ocenia się sumienia uczestnika, nie wymaga osobistego wyznania i nie stosuje przymusu. Odpowiedź na kartę jest ćwiczeniem rozumowania. Dotychczasowy H5P pozostaje powiązany; wersja PDF nadal wcześniejsza.
 
+## 9. Pracownia wolności, dobra wspólnego i łaski
+
+KKK 1740–1742 wskazuje, że korzystanie z wolności nie jest nieograniczonym przyzwoleniem na każde zachowanie. Warunki społeczne, niesprawiedliwość oraz nacisk mogą utrudniać odpowiedzialne działanie. W perspektywie katolickiej wyzwolenie przez Chrystusa i pomoc łaski nie przeciwstawiają się wolnej odpowiedzi człowieka na dobro. Nie można z tej nauki wyprowadzać uprawnienia do przymuszania innych osób do praktyk religijnych, ujawniania przeżyć czy pozostawania w niebezpiecznej relacji. KKK 1738 odnosi ochronę wolności w sprawach moralnych i religijnych do godności człowieka. W ćwiczeniu nie rozpatrujemy realnych sporów prawnych lub osobistych doświadczeń.
+
+### Stacja IX. Rozpoznanie granic działania
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| S25 | Fikcyjna osoba uzasadnia rozpowszechnienie nieprawdziwej pogłoski wolnością wypowiedzi. | Rozróżnij wolność od odpowiedzialności za konkretne krzywdzące działanie. |
+| S26 | Zespół oferuje dostęp do materiałów jedynie pod warunkiem osobistego wyznania. | Zaproponuj neutralne kryterium udziału; nie stosuj przymusu. |
+| S27 | Dwa uzgodnienia różnią się zakresem obowiązków i możliwościami ich wykonania. | Rozpoznaj rzeczywiste warunki, nie przypisuj złej woli. |
+
+### Stacja X. Wolna odpowiedź i poszanowanie osoby
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| S28 | Prowadzący utożsamił pomoc duchową z koniecznością bezwarunkowego podporządkowania. | Odróżnij dobrowolną formację od wymuszonej zależności. |
+| S29 | W fikcyjnym modelu grupa uważa, że pokój wymaga przemilczenia krzywdy. | Wskaż bezpieczeństwo i właściwą pomoc, nie wymuszaj milczenia. |
+| S30 | Osoba zmieniła zdanie po poznaniu faktów, co uznano za utratę wolności. | Rozpoznaj możliwość odpowiedzialnej korekty własnej decyzji. |
+
+Uczestnik rozpisuje cztery pola: czyn, granicę wobec innych, warunek wolnego wyboru i źródło. Każde poprawne pole to punkt; 24 punkty oznaczają kompletność ćwiczenia, nie ocenę sumienia. Nie wymagamy deklaracji religijnych ani kontaktowania się z innymi osobami. H5P pozostaje powiązany; wersja PDF nadal wcześniejsza.
+
 ## Źródła
 
 [KKK 1777–1782 – sąd sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html)
@@ -155,5 +177,7 @@ Uczestnik zapisuje cel, środek, zasób wiedzy i granicę odpowiedzialności. Oc
 [KKK 1734–1737 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.index.html), [wersja ES](https://press.vatican.va/archive/catechism_sp/p3s1c1a3_sp.html). Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 [KKK 1806, cnota roztropności EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), [ES, §§1803–1845](https://www.vatican.va/archive/catechism_sp/p3s1c1a7_sp.html). Oficjalne teksty do lektury, odczyt 29.12.2026; bez reprodukcji dokumentów.
+
+[KKK 1740–1742 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/ii_human_freedom_in_the_economy_of_salvation.index.html), [1738 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html), [ES, 1730–1748](https://press.vatican.va/archive/catechism_sp/p3s1c1a3_sp.html). Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Źródła sprawdzono 24, 28 i 29.12.2026. Opracowanie autorskie; niezależna recenzja i próba importu Moodle pozostają otwarte.
