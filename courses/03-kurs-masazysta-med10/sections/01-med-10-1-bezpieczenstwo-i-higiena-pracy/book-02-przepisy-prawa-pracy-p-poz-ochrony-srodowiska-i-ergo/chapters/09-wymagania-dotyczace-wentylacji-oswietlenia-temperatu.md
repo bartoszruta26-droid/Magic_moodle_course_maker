@@ -152,6 +152,21 @@ W § 29 ogólnych przepisów BHP [11] uregulowano kilka kwestii dotyczących oki
 W 25 fikcyjnych rekordach 16 ma określone miejsce, 14 datę, a 10 oba. Oba: 40%; tylko miejsce: 6; tylko data: 4; brak obu: 5. Uczestnik opracowuje dwie metryki zgłoszenia, z faktami, granicą własnej roli i statusem odpowiedzi. Jest to ćwiczenie obiegu dokumentów, bez ingerencji w lokal. H5P pozostaje powiązany.
 
 
+## 11. Pracownia H. Wentylacja — działanie, konserwacja i sygnalizacja
+
+W ogólnych przepisach BHP, §§ 35–37 części głównej [12], rozdzielono wymagania dotyczące jakości doprowadzanego powietrza, oddziaływania wentylacji na stanowisko, parametrów nawiewu oraz utrzymania instalacji. § 35 odnosi się m.in. do oczyszczania powietrza zewnętrznego w systemach mechanicznych i do unikania niepożądanych warunków termicznych; uwzględnia wyjątek dotyczący wentylacji awaryjnej. § 36 określa warunkowe ograniczenia temperatury powietrza nawiewanego, a nie zalecaną temperaturę powietrza w gabinecie. § 37 obejmuje utrzymanie urządzeń, ograniczanie hałasu i drgań oraz szczególny wymóg sygnalizowania zagrożenia w określonych warunkach awarii. Nie wynika z niego, że każdy lokal wymaga identycznego systemu alarmowego. W sprawdzanych aktach zmieniających [6–9] nie odnaleziono zmiany tych trzech paragrafów części głównej. Ocena zastosowania odrębnych przepisów oraz zgodności konkretnego lokalu pozostaje zadaniem kompetentnych specjalistów.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WL37 | Przeciąg zgłoszono bez informacji, gdzie występuje. | Zapisać obserwację, miejsce i niepewność, bez regulowania instalacji. |
+| WL38 | Temperaturę nawiewu opisano jako temperaturę pomieszczenia. | Rozdziel zmienne i zakres przepisu. |
+| WL39 | Datę zaplanowanego przeglądu nazwano jego wykonaniem. | Wymaga odrębnego potwierdzenia. |
+| WL40 | Brak odnotowanej awarii uznano za potwierdzenie sprawności. | To różne informacje; potrzebna właściwa weryfikacja. |
+| WL41 | Szczególny wymóg sygnalizacji rozszerzono na każdy lokal. | Ustal przesłanki zastosowania, bez samodzielnego projektowania. |
+| WL42 | Zgłoszenie drgań nazwano diagnozą usterki. | Zachowaj relację i status zgłoszenia. |
+
+W fikcyjnych 20 kartach 13 zawiera datę przeglądu, 12 potwierdzenie wykonania, osiem oba. Oba: 40%; tylko data: pięć; tylko potwierdzenie: cztery; brak obu: trzy. To kontrola zapisów, nie potwierdzenie bezpieczeństwa. Przygotuj dwie neutralne metryki zgłoszenia z zakresem obserwacji, źródłem i rolą odpowiedzialną. Nie przeprowadzamy kontroli instalacji, pomiarów, napraw ani odbiorów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ELI. [Dz.U. 2003 nr 169 poz. 1650, metryka i zmiany](https://eli.gov.pl/eli/DU/2003/1650/ogl), [tekst, §§ 25–37, s. 7–8](https://eli.gov.pl/api/acts/DU/2003/1650/text.pdf#page=7), PL.
@@ -170,5 +185,7 @@ W 25 fikcyjnych rekordach 16 ma określone miejsce, 14 datę, a 10 oba. Oba: 40%
 10. ELI. [Dz.U. 2003 nr 169 poz. 1650, §§ 25–27](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL; odczyt 29.12.2026, porównanie z wymienionymi aktami zmieniającymi [6–9].
 
 11. ELI. [Ogólne przepisy BHP, § 29 części głównej](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL, odczyt 29.12.2026; porównanie z aktami zmieniającymi [6–9].
+
+12. ELI. [Ogólne przepisy BHP, §§ 35–37 części głównej, s. 8](https://eli.gov.pl/api/acts/DU/2003/1650/text.pdf#page=8), [tekst HTML](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), odczyt 29.12.2026 i porównanie zakresu zmian [6–9]. Recenzja BHP i prawna otwarte.
 
 <!-- subch-v2 -->
