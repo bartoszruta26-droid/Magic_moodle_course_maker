@@ -53,11 +53,35 @@ W 16 modelowych kartach 12 zawiera wydawcę, 10 datę i osiem oba pola. Oba: 50%
 
 [H5P](h5p/102_02_cztery_pola_tradycji_bizantyjskiej.h5p): autorska numerowana plansza z czterema hotspotami, cztery wybierane obrazy, animacja GIF 3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa: tabela i karty TB1–TB6. Wspólny ponumerowany szablon graficzny z tekstami tematycznymi. Pakiet content-only; renderer, klawiatura i import Moodle otwarte.
 
+## 6. Pracownia D. Zachowanie, rozwój i poznawanie dziedzictwa
+
+Sobór Watykański II w *Orientalium Ecclesiarum* 5–6 [5] określa znaczenie dziedzictwa Kościołów wschodnich dla całego Kościoła katolickiego. Wskazuje na zachowanie własnej dyscypliny i prawowitych tradycji liturgicznych przy możliwości ich organicznego rozwoju. CCEO 39–41 [6] rozwija te zasady: kan. 39 dotyczy troski o dziedzictwo, kan. 40 różnicuje odpowiedzialność hierarchów, duchownych i innych wiernych, kan. 41 dotyczy odpowiedniej formacji osób, które z racji pełnionych zadań często spotykają się z wiernymi innego Kościoła sui iuris. Nie wynika z nich dowolna kompetencja osoby prywatnej do zmiany tekstów liturgicznych ani automatyczne przenoszenie przynależności. W katechezie odróżniamy treść dokumentu soborowego, aktualną normę prawa i konkretne rozstrzygnięcie właściwej władzy.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TB7 | Zasadę poszanowania dziedzictwa uznano za zakaz wszelkiego rozwoju. | Rozpoznaj warunek organicznego rozwoju z dokumentu. |
+| TB8 | Prywatny komentarz ogłasza obowiązkową zmianę księgi liturgicznej. | Sprawdź kompetencję i rodzaj dokumentu. |
+| TB9 | Fragment kan. 41 przedstawiono jako nakaz zmiany obrządku. | Rozróżnij formację do współpracy i przynależność kanoniczną. |
+| TB10 | Uczestnika oceniono na podstawie znajomości obcej tradycji. | Oceniaj analizę źródła, nie tożsamość i wiarę osoby. |
+| TB11 | Tekst z jednego Kościoła uznano za normę wszystkich Kościołów wschodnich. | Wskaż wydawcę, adresata i zakres. |
+| TB12 | Różnorodność form przedstawiono jako brak wspólnej wiary. | Rozróżnij dziedzictwo, prawo i jedność w różnorodności. |
+
+### Stacja D1. Zakres trzech dokumentów
+
+Porównaj fikcyjne notatki o dokumencie soborowym, kanonie i wydaniu tekstu liturgicznego. Dla każdej wskaż źródło, adresata, odpowiedzialność oraz granicę. Nie odgrywamy funkcji liturgicznych ani nie formułujemy decyzji o statusie rzeczywistych osób.
+
+### Stacja D2. Ocena metryki
+
+W 20 modelowych kartach 15 podaje dokument, 14 adresata, 11 oba. Oba: 55%; tylko dokument: 4; tylko adresat: 3; brak obu: 2. To kompletność opisu źródła, nie miara znajomości liturgii czy ocena wiary. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja 16.12.2026 PL](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), [EN](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html), pięć tradycji, równa godność Kościołów.
 2. Jan Paweł II. [CCEO 27–28, LA](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html); Sobór Watykański II, [Orientalium Ecclesiarum 2–6, EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html).
 3. Jan Paweł II. [Orientale lumen, nr 11, EN](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html), [LA](https://www.vatican.va/content/john-paul-ii/la/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html), 02.05.1995.
 4. UGCC. [UGCC Head Proclaims New Service Book, EN](https://ugcc.ua/en/data/ugcc-head-proclaims-new-service-book-882/), 25.01.2024; [komisja katechetyczna: objaśnienie świątyni i Boskiej Liturgii, UK](https://ct.ugcc.ua/nashi-elektronni-vydannya/42961). Materiały do lektury, bez reprodukcji tekstów i muzyki.
+
+5. Sobór Watykański II. *Orientalium Ecclesiarum*, 5–6. [EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html), [LA](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_lt.html), [ES](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_sp.html).
+6. Jan Paweł II. [CCEO 39–41, LA](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). Odczyt 29.12.2026, odsyłacze do tekstów urzędowych bez przedruku.
 
 Odczyt 29.12.2026; publiczne odsyłacze, nie stwierdzono licencji pozwalającej na przedruk. Recenzja i pilotaż Moodle otwarte.
