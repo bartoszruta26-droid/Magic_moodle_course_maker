@@ -184,6 +184,28 @@ KKK 1789 podaje trzy wskazania: właściwy cel nie usprawiedliwia moralnie złeg
 
 Uzasadnij każde rozwiązanie przez wskazanie celu, środka, perspektywy drugiej osoby i granicy wiedzy. Ocenie podlega wyłącznie argumentacja na fikcyjnych kartach, nie wiara ani osobiste decyzje. Po jednym punkcie za każde pole, razem 24. H5P pozostaje powiązany; wersja PDF nadal wcześniejsza.
 
+## 11. Pracownia sumienia i wolności w perspektywie Soboru Watykańskiego II
+
+W *Gaudium et spes* 16–17 Sobór Watykański II łączy godność człowieka z sumieniem, poszukiwaniem prawdy i odpowiedzialnym korzystaniem z wolności. W katolickim ujęciu sumienie nie jest źródłem dowolnych reguł; wymaga formacji i odniesienia do dobra. Dokument odróżnia możliwość błędu niezawinionego od zaniedbania poszukiwania prawdy. Prawdziwa wolność wymaga świadomego wyboru, a nie wyłącznie ulegania bodźcom lub przymusowi. W audiencji z 9 września 2026 r. Leon XIV omawia te dwa akapity razem z rolą rozumu (nr 15), wskazując na odpowiedzialność człowieka za własne decyzje. W modelu edukacyjnym rozróżniamy te trzy aspekty bez wkraczania w cudze sumienie.
+
+### Stacja XIII. Dostęp do prawdy i możliwość wyboru
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| S37 | Dwa fikcyjne komunikaty informują o decyzji organizatora, lecz tylko jeden wyjaśnia przyczynę. | Porównaj możliwość samodzielnej oceny; informacja służy odpowiedzialnej decyzji. |
+| S38 | Uczestnik wybiera rozwiązanie bez sprawdzenia istotnego, dostępnego faktu. | Wskaż brak w procesie uzasadnienia, nie orzekaj o stopniu winy. |
+| S39 | Osoba nie otrzymała informacji zmieniającej warunki wyboru. | Rozróżnij dostępne wiadomości i późniejszą wiedzę. |
+
+### Stacja XIV. Wolność i odpowiedzialność za działanie
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| S40 | Grupie pozostawiono pozorny wybór, ponieważ jedna odpowiedź skutkuje arbitralnym wykluczeniem. | Rozpoznaj nacisk; zaproponuj równoważne zadanie. |
+| S41 | Fikcyjny uczestnik podaje silne przekonanie zamiast uzasadnienia faktograficznego. | Traktuj przekonanie z szacunkiem, a twierdzenie sprawdź osobno. |
+| S42 | W modelowym projekcie korekta niesłusznej decyzji narusza interes organizatora. | Rozważ rzeczywistą odpowiedzialność i naprawę, bez oceniania jego sumienia. |
+
+Zapisz dla każdej karty dostępne źródło, warunki wyboru, możliwy skutek i jedną granicę wnioskowania. Porównaj dwie wersje językowe dokumentu; wskaż, czy różnica w sformułowaniu zmienia sens, czy tylko sposób wyrażenia. Maksimum 24 punkty za kompletność, nie za stan sumienia. H5P pozostaje powiązany, PDF nadal wcześniejszy.
+
 ## Źródła
 
 [KKK 1777–1782 – sąd sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html)
@@ -203,5 +225,7 @@ Uzasadnij każde rozwiązanie przez wskazanie celu, środka, perspektywy drugiej
 [KKK 1740–1742 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/ii_human_freedom_in_the_economy_of_salvation.index.html), [1738 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html), [ES, 1730–1748](https://press.vatican.va/archive/catechism_sp/p3s1c1a3_sp.html). Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 [KKK 1786–1789 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html), [ES, część III](https://press.vatican.va/archive/catechism_sp/p3s1c1a6_sp.html). Zweryfikowane odsyłacze do oficjalnych tekstów, odczyt 29.12.2026; bez reprodukcji dokumentów.
+
+Sobór Watykański II. *Gaudium et spes*, 15–17. [EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html), [LA](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_lt.html). Leon XIV. Audiencja 9.09.2026, [PL](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260909-udienza-generale.html), [EN](https://press.vatican.va/content/leo-xiv/en/audiences/2026/documents/20260909-udienza-generale.html). Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Źródła sprawdzono 24, 28 i 29.12.2026. Opracowanie autorskie; niezależna recenzja i próba importu Moodle pozostają otwarte.
