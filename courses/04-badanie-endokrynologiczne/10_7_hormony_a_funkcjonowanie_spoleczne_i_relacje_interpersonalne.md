@@ -121,6 +121,21 @@ W badaniu FAMS 2.0 [12,13] analizowano wsparcie samoopieki osób z cukrzycą typ
 
 Stacja F1: 294/329 ≈ 89,4% jako stosunek liczebności dwóch grup opisanych w publikacji psychospołecznej, nie proporcja osób skutecznie leczonych. Stacja F2: sporządź dwa neutralne streszczenia wyników, osobno dobrostanu i HbA1c. Nie przeprowadzamy interwencji, nie dobieramy leczenia ani nie oceniamy rzeczywistych relacji. H5P pozostaje powiązany.
 
+## 10. Warsztat G — odmienny kontekst i powiązane wyniki pilotażu
+
+Diriba, Leung i Suen [14] opisali pilotażowe randomizowane badanie 76 par osoba z cukrzycą typu 2–opiekun w zachodniej Etiopii. Uczestników dobrano na zasadzie dostępności, a następnie losowo przydzielono do grup. W badaniu analizowano oddzielnie postrzegane potrzeby wsparcia, otrzymywane wsparcie i zachowania osób wspierających. W późniejszym punkcie obserwacji podano międzygrupowe wielkości efektu d = 1,35 dla potrzeb wsparcia oraz d = 1,44 dla otrzymywanego wsparcia. Są to efekty standaryzowane dotyczące różnych konstruktów. W publikacji klinicznej z tego projektu [15] oceniano między innymi HbA1c, lecz obie prace nie stanowią dwóch niezależnych randomizacji. Wspólny numer rejestracji ChiCTR2000040292 jest wskazówką pozwalającą rozpoznać wspólny projekt. Dobór próby, skala pilotażu i lokalny kontekst ograniczają uogólnienie.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| G1 | 76 par opisano jako 76 osób łącznie. | Odróżnij jednostkę pary i osoby pełniące różne role. |
+| G2 | Losowy przydział utożsamiono z losowym doborem całej populacji. | Rozróżnij rekrutację i randomizację. |
+| G3 | d = 1,44 przedstawiono jako wzrost o 144%. | Rozpoznaj miarę standaryzowaną. |
+| G4 | Miary potrzeb i otrzymywanego wsparcia połączono jako jeden wynik. | Zachowaj odrębne konstrukty. |
+| G5 | Dwie publikacje opisano jako niezależne powtórzenie programu. | Sprawdź wspólny identyfikator i próbę. |
+| G6 | Wynik pilotażu uznano za nakaz nadzoru bliskich. | Nie zastępuj dobrowolności i poszanowania prywatności wynikiem grupowym. |
+
+Stacja G1: 76 par oznacza nominalnie 152 osoby o odmiennych rolach, nie 152 osoby z cukrzycą. Stacja G2: porównaj metryki obu publikacji z oddzielnym punktem końcowym. Nie przeprowadzamy interwencji, testów psychologicznych ani rozmów z rzeczywistymi osobami. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. The herding hormone: oxytocin stimulates in-group conformity. 2012. [PubMed PMID 22991128](https://pubmed.ncbi.nlm.nih.gov/22991128/).
@@ -139,5 +154,8 @@ Stacja F1: 294/329 ≈ 89,4% jako stosunek liczebności dwóch grup opisanych w 
 
 12. Well-being outcomes of a family-focused intervention for persons with type 2 diabetes and support persons: Main, mediated, and subgroup effects from the FAMS 2.0 RCT. [PMID 37742801](https://pubmed.ncbi.nlm.nih.gov/37742801/), EN, odczyt 29.12.2026.
 13. Glycemic outcomes of a family-focused intervention for adults with type 2 diabetes: Main, mediated, and subgroup effects from the FAMS 2.0 RCT. [PMID 37925077](https://pubmed.ncbi.nlm.nih.gov/37925077/), EN, odczyt 29.12.2026; odsyłacze bez reprodukcji protokołu i skal.
+
+14. Diriba DC, Leung DYP, Suen LKP. Effects of family-based diabetes self-management education and support programme on support behaviour amongst adults with type 2 diabetes in Western Ethiopia. Sci Rep. 2023;13:20867. [PMID 38012247](https://pubmed.ncbi.nlm.nih.gov/38012247/), DOI 10.1038/s41598-023-48049-w.
+15. Diriba DC i wsp. [Effects of a culturally tailored, family-supported, community-based self management education and support programme on clinical outcomes among adults with type 2 diabetes in Western Ethiopia: A pilot randomised controlled trial](https://pubmed.ncbi.nlm.nih.gov/36995364/). EN, oba odsyłacze do publikacji pierwotnych, odczyt 29.12.2026; bez reprodukcji procedur i skal.
 
 Źródła sprawdzone 24.12.2026, uzupełnienie 29.12.2026; konieczna niezależna recenzja endokrynologiczna i psychologiczna.
