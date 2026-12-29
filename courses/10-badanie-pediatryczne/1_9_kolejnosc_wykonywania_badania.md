@@ -151,6 +151,25 @@ NICE NG204, pkt 1.5.8–1.5.10 [7], wskazuje na potrzebę wyjaśnienia dziecku d
 
 W 18 modelowych kartach 14 wskazuje rolę pracownika, 11 opisuje status wsparcia, dziewięć zawiera oba pola. Oba: 50%; tylko rola: 5; tylko status: 2; żadnego: 2. Popraw dwa zapisy, uwzględniając aktualne życzenie, odpowiedzialność i niewiadomą. Nie oceniamy dojrzałości, zdolności do zgody ani nie kontaktujemy się z rzeczywistymi dziećmi. To wskaźnik dokumentacyjny, nie ocena opieki. H5P pozostaje uzupełnieniem tekstu.
 
+## 1.9.9. Pracownia I. Prośba o wsparcie i możliwość jego zmiany
+
+W rekomendacji NG204, punkty 1.5.11–1.5.13 [8], NICE omawia pomoc w przekazywaniu własnych potrzeb, dostęp do zaufanej osoby, wspieranie znanych dziecku sposobów radzenia sobie oraz informowanie o innych zasobach pomocy. Przy organizacji kolejności kontaktów warto przewidzieć miejsce na ponowne zgłoszenie potrzeby. Dostępność pomocy, jej zaakceptowanie i subiektywna przydatność to odrębne informacje. Samo zaproponowanie wsparcia nie stanowi dowodu, że jest ono dla dziecka komfortowe. Nie oceniamy reakcji dzieci na żywo ani nie rozstrzygamy, kto ma prawne kompetencje do podejmowania decyzji.
+
+### Stacja I1. Od zgłoszenia do odpowiedzi
+
+| Karta | Fikcyjny zapis | Korekta |
+|---|---|---|
+| KB37 | Zgłoszenie przekazano dalej, ale uznano sprawę za zamkniętą. | Zostawić status oczekiwania na odpowiedź. |
+| KB38 | Dziecko wskazało własny sposób uzyskania poczucia bezpieczeństwa. | Zapisać preferencję bez automatycznej oceny jej skuteczności. |
+| KB39 | W planie jest pomoc, którą dziecko odrzuciło. | Oznaczyć odmowę i możliwość innej formy pomocy. |
+| KB40 | Osoba wspierająca jest wskazana, lecz nie wiadomo, czy dostępna. | Nie przedstawiać obecności jako potwierdzonej. |
+| KB41 | Dziecko podaje, że poprzednie zgłoszenie pozostało bez odpowiedzi. | Zachować jego relację i wskazać potrzebę wyjaśnienia. |
+| KB42 | Podano nazwę organizacji wspierającej bez sprawdzenia dostępności. | Rozróżnić informację o zasobie i rzeczywisty dostęp. |
+
+### Stacja I2. Odpowiedź zwrotna
+
+W 16 syntetycznych kartach 12 zawiera preferencję dziecka, 10 informację o dostępności wsparcia, osiem oba pola. Oba: 50%; tylko preferencja: 4; tylko dostępność: 2; żadnego: 2. W oddzielnym polu należy umieścić informację, czy pomoc została zaakceptowana. Nie wolno zakładać, że brak wpisu oznacza odmowę albo niepowodzenie. Wybierz dwie karty, oznacz źródło informacji i sformułuj neutralny zapis dla kolejnego pracownika. To ćwiczenie dokumentacyjne bez kontaktu z realnymi dziećmi. Zachowany H5P pozwala przećwiczyć kolejność etapów na modelowych danych.
+
 ## Źródła
 
 1. WHO. [Paediatric emergency triage, assessment and treatment: care of critically-ill children](https://www.who.int/publications/i/item/9789241510219), 2016, EN; przeznaczenie kliniczne dla właściwego personelu, odsyłacz bez reprodukcji procedur.
@@ -165,5 +184,7 @@ W 18 modelowych kartach 14 wskazuje rolę pracownika, 11 opisuje status wsparcia
 6. NICE. [NG204, pkt 1.5.4–1.5.6, s. 26](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=26), EN, odczyt 29.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 7. NICE. [NG204, 1.5.8–1.5.10, s. 27](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=27), EN, odczyt 29.12.2026. Odsyłacz do finalnej rekomendacji, bez reprodukcji procedur.
+
+8. NICE. [NG204, pkt 1.5.11–1.5.13](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN, odczyt 29.12.2026, odsyłacz do finalnej rekomendacji bez reprodukcji procedur.
 
 Odczyt 29.12.2026. Projekt wymaga recenzji pediatrycznej i dydaktycznej; pilotaż Moodle pozostaje otwarty.
