@@ -79,6 +79,21 @@ W raporcie pierwszego roku poradni SPACC [4], obejmującym okres od lipca 2019 d
 220/290 ≈ 75,9% pełnych ocen; 17/237 ≈ 7,2% w określonej grupie. To różne miary, nie indywidualna prognoza. Uczestnik przygotowuje neutralną metrykę etapu, potwierdzenia i niewiadomej. Bez badań i interpretacji rzeczywistych zapisów.
 
 
+## Stacja G. Jednostki analizy przy zdalnej rejestracji EKG
+
+W pracy Cho i wsp. [5] opisano pilotażową integrację zdalnego monitorowania smartfonowego z elektroniczną dokumentacją medyczną. W okresie wdrożenia odnotowano 322 pacjentów oraz 32 179 zapisów EKG. Algorytm oznaczył 16,7% zapisów jako prawdopodobne migotanie przedsionków, a 2,3% nie analizował ze względu na artefakty albo ucięcie sygnału. Odsetki dotyczą zapisów, nie osób; liczba zapisów może być bardzo różna między pacjentami. W publikacji uwzględniono odrębną ocenę lekarską, co nie oznacza, że każdy komunikat algorytmu sam rozstrzyga rozpoznanie. Wykonalność integracji nie jest potwierdzeniem poprawy wyników zdrowotnych lub oszczędności w każdym systemie. Ćwiczenie dotyczy wyłącznie opisu przepływu danych, bez rejestracji EKG i bez rozpoznawania rytmów.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RZ25 | 32 179 zapisów nazwano 32 179 pacjentami. | Zachowaj jednostkę analizy. |
+| RZ26 | 16,7% zapisów nazwano odsetkiem osób z potwierdzonym rozpoznaniem. | Rozdziel klasyfikację algorytmu i ocenę specjalistyczną. |
+| RZ27 | Zapis nieanalizowany oznaczono jako prawidłowy. | Zachowaj status nieanalizowany. |
+| RZ28 | Sprawne przesłanie dokumentu uznano za potwierdzenie diagnozy. | Oddziel integrację techniczną od wniosku klinicznego. |
+| RZ29 | Z wyniku wdrożenia przewidziano koszty każdej placówki. | Brak odpowiedniej analizy ekonomicznej dla tego zastosowania. |
+| RZ30 | Wysłanie zapisu ma zastąpić pilną pomoc przy realnych objawach alarmowych. | W sytuacji faktycznego zagrożenia wezwać pomoc 112/999. |
+
+32 179/322 ≈ 99,9 zapisów na pacjenta średnio w tej próbie. Nie dowodzi to identycznej liczby zapisów u poszczególnych osób. W fikcyjnym modelu 100 zapisów 15 oznaczono jako wymagające oceny, pięć jako nieanalizowane, pozostałych 80 nie przypisujemy automatycznie do kategorii prawidłowej. Uczestnik sporządza metrykę etapu, źródła i ograniczenia. H5P pozostaje powiązany.
+
 [Plansza H5P](roznicowanie_objawow.h5p) — cztery klikalne pola, wybór etapów, animacja, trzy pytania decyzyjne. Alternatywa tekstowa: tabela RZ1–RZ6. Renderowanie i Moodle do sprawdzenia.
 
 ## Źródła
@@ -90,3 +105,5 @@ W raporcie pierwszego roku poradni SPACC [4], obejmującym okres od lipca 2019 d
 3. Narasimha D, Hanna N, Beck H, et al. Validation of a smartphone-based event recorder for arrhythmia detection. Pacing Clin Electrophysiol. 2018;41(5):487–494. [PMID 29493801](https://pubmed.ncbi.nlm.nih.gov/29493801/). EN, abstrakt odczytano 29.12.2026; pełny tekst do sprawdzenia w zakresie powyższej rozbieżności.
 
 4. Cullen J, Reed MJ, Muir A, et al. Experience of a smartphone ambulatory ECG clinic for emergency department patients with palpitation: a single-centre cohort study. Eur J Emerg Med. 2021;28(6):463–468. [PMID 34406135](https://pubmed.ncbi.nlm.nih.gov/34406135/), [wersja autorska, wyniki](https://www.research.ed.ac.uk/files/226215080/EJEM_final_accepted_version.pdf#page=11). EN, odczyt 29.12.2026.
+
+5. Cho GW, Almeida SO, Gang ES, et al. Performance and Integration of Smartphone Wireless ECG Monitoring into the Enterprise Electronic Health Record: First Clinical Experience. Clin Med Insights Case Rep. 2022;15:11795476211069194. [PMID 35095284](https://pubmed.ncbi.nlm.nih.gov/35095284/), EN, abstrakt odczytano 29.12.2026.
