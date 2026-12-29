@@ -103,3 +103,23 @@ W przekrojowym badaniu ankietowym [6] z okresu grudzień 2023 – styczeń 2024 
 680/2104 × 100 ≈ 32,3%; udział ten dotyczy osób odpowiadających w badaniu. W fikcyjnym modelu 20 kart ma 14 zapisów celu kontaktu i 13 oznaczeń preferencji informacyjnych, dziewięć oba. Oba: 45%; tylko cel: pięć; tylko preferencje: cztery; żadne: dwa. Napisz neutralny opis braku bez wnioskowania o przyczynach. W razie braku danych zachowaj status nieustalony. H5P pozostaje powiązany.
 
 [6] [Factors associated with unvoiced concerns of patients attributed to embarrassment, modesty or a fear of being judged](https://pubmed.ncbi.nlm.nih.gov/40264011/), PMID 40264011, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji kwestionariusza. Przegląd kliniczny i Moodle otwarte.
+
+
+## Stacja M. Sprawa ujawniona podczas kontaktu a początkowe oczekiwania
+
+Peltenburg i wsp. [7] analizowali 2243 kontakty w 182 praktykach podstawowej opieki w dziewięciu europejskich regionach kulturowych. Zastosowano kwestionariusze przed konsultacją i po niej, aby określić oczekiwania osoby oraz to, co jej zdaniem uzyskała. W 15,8% kontaktów ujawniały się dodatkowe sprawy psychospołeczne, a w 14,5% biomedyczne, w rozumieniu przyjętej w badaniu definicji opieki wykraczającej poza oczekiwania. Nie są to odsetki nowych rozpoznań, a obie kategorie nie muszą być rozłączne. Wniosek nie dotyczy każdej sytuacji klinicznej ani nie wyznacza czasu rozmowy. W praktycznym zapisie rozróżniamy pierwotny cel, dodatkową potrzebę, jej status i informację o zakresie dalszego kontaktu. Nie oznacza to obowiązku ujawnienia prywatnej historii.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ31 | 182 praktyki nazwano 182 pacjentami. | Rozdziel jednostki. |
+| PZ32 | 15,8% i 14,5% dodano jako udział kontaktów z nową sprawą. | Bez tabeli wspólnego występowania nie ustalimy sumy rozłącznej. |
+| PZ33 | Dodatkową potrzebę nazwano nowym rozpoznaniem. | To różne pojęcia. |
+| PZ34 | Oczekiwanie przed kontaktem utożsamiono z oceną po nim. | Zachowaj moment pomiaru. |
+| PZ35 | Nieznany cel dodatkowy dopisano na podstawie domysłu. | Zaznacz niewiadomą. |
+| PZ36 | Uzupełnianie karty ma opóźniać pomoc. | Nie opóźniaj pilnej pomocy w sytuacji zagrożenia. |
+
+## Stacja N. Metryka zmieniających się oczekiwań
+
+W fikcyjnym modelu 20 kontaktów sześć zawiera dodatkową sprawę A, pięć sprawę B, trzy obie. Liczba kontaktów z co najmniej jedną dodatkową sprawą: 6 + 5 − 3 = 8, czyli 40%. Nie jest to odsetek z badania [7]. Opracuj neutralny zapis dwóch modelowych kontaktów, oddzielając pierwotny cel od kolejno ujawnionych potrzeb i niepotwierdzonych ustaleń. Nie przeprowadzamy rzeczywistego wywiadu. H5P pozostaje powiązany.
+
+[7] Peltenburg M, Fischer JE, Bahrs O, et al. The unexpected in primary care: a multicenter study on the emergence of unvoiced patient agenda. Ann Fam Med. 2004;2(6):534–540. [PMID 15576537](https://pubmed.ncbi.nlm.nih.gov/15576537/), doi:10.1370/afm.241, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji kwestionariuszy i nagrań. Recenzja kliniczna otwarta.
