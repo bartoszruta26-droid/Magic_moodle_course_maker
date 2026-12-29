@@ -182,6 +182,23 @@ Zaproponowany prosty schemat ewaluacji nie jest dodatkowym formalnym składnikie
 
 W ramach samokontroli wykonaj istniejące [ćwiczenie H5P sekcji 01](h5p-01/instructions.md), z dziesięcioma pytaniami i wyjaśnieniami. Jeżeli środowisko Moodle nie obsługuje potrzebnych bibliotek, wykorzystaj tekstowy wariant z odpowiedziami po samodzielnym wykonaniu pytań. [Pakiet treści H5P](h5p-01/content.h5p) jest już zapisany w repozytorium i pozostaje bez zmian. Jego działanie w docelowym Moodle wymaga odrębnego sprawdzenia. Nie oceniaj za zgodność światopoglądową; oceniaj umiejętność rozróżnienia faktów, argumentów, norm i niepewności.
 
+## 11. Pracownia: niezależność źródeł i wielokrotne powtórzenie
+
+![Trzy publikacje powtarzają jeden dokument X; dwie inne mają odrębne dokumenty Y i Z. Liczba przekazów nie jest liczbą niezależnych podstaw.](niezaleznosc_zrodel.svg)
+
+Autorska ilustracja przedstawia wyłącznie hipotetyczny przepływ informacji. [UNESCO, moduł 2, jednostka 4](https://www.unesco.org/mil4teachers/en/module2/unit4) uczy sprawdzania wiarygodności przekazu i dokumentowania procesu weryfikacji. W praktyce kilka witryn może powtarzać ten sam materiał, co nie stanowi wielokrotnego niezależnego potwierdzenia. Rozpoznanie odrębności dokumentów także nie kończy kontroli: każdy musi rzeczywiście wspierać twierdzenie i odpowiadać jego zakresowi.
+
+| Karta | Zadanie | Klucz |
+|---|---|---|
+| NZ1 | Trzy wpisy powtarzają identyczny komunikat X. | Jeden pierwotny dokument i trzy przekazy. |
+| NZ2 | Dwa dokumenty Y i Z opisują zdarzenie z niezależnych obserwacji. | Sprawdzić jakość każdej obserwacji i zgodność zakresu. |
+| NZ3 | Nie wiadomo, czy Z opiera się na Y. | Niepotwierdzona niezależność. |
+| NZ4 | Post zawiera fragment X z pominięciem daty. | Odtworzyć kontekst przed oceną twierdzenia. |
+| NZ5 | Komunikat jest błędny, ale często cytowany. | Popularność nie dowodzi prawdziwości. |
+| NZ6 | Osoba koryguje własny wpis. | Zapisz podstawę korekty bez oskarżeń o intencje. |
+
+Przygotuj fikcyjny wykaz pięciu przekazów z identyfikatorem źródła. W przykładzie graficznym liczba wpisów wynosi pięć, ale liczba odrębnych dokumentów trzy, nie pięć. Nie oznacza to automatycznie trzech niezależnych obserwacji. Drugi krok polega na sprawdzeniu zależności dokumentów. Alternatywa tekstowa jest w tabeli NZ1–NZ6. Nie zmieniono ocen, konfiguracji ani H5P; odsyłacz UNESCO sprawdzono 29.12.2026.
+
 ## Podsumowanie
 
 - Prawda jest obiektywna i niezależna od opinii
