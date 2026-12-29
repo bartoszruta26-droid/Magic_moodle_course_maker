@@ -136,6 +136,25 @@ Brytyjski HSE [9] odróżnia powtarzaną obserwację zdrowia pracowników naraż
 
 Dwa fikcyjne zbiory zawierają 18 i 12 zgłoszeń; pięć oznaczonych kodami ćwiczeniowymi występuje w obu. Łącznie 25 unikalnych rekordów, w tym 13 tylko w A, siedem tylko w B, pięć wspólnych. Przy braku możliwości powiązania rekordów liczba unikalnych mieściłaby się między 18 a 30. Bez liczebności populacji i definicji przypadku nie obliczamy częstości choroby. W zadaniu nie korzystamy z rzeczywistych identyfikatorów, nie łączymy dokumentacji pracowników i nie wysyłamy zgłoszeń. Ocena (10 punktów): cztery za rachunek, trzy za metrykę źródła, trzy za granice wniosku. H5P pozostaje powiązany.
 
+## 10. Pracownia H. Bariery zgłaszania dolegliwości
+
+W jakościowym badaniu osób z rozpoznaną lub podejrzewaną astmą zawodową [11] celowo dobrano 20 uczestników i przeanalizowano ich relacje. Wśród czterech tematów wyodrębniono rozumienie objawów, stosunki w pracy, podejmowane działania i kontakty z personelem ochrony zdrowia. Uczestnicy opisywali między innymi obawy o utratę zatrudnienia i trudności z uzyskaniem pomocy. Wynik jakościowy pomaga dostrzec bariery, ale nie podaje reprezentatywnego odsetka pracowników, którzy ich doświadczają. Nie uzasadnia przypisywania intencji konkretnemu człowiekowi ani uznawania niepełnego wywiadu za świadome zatajenie. Osobę należy traktować z szacunkiem, ograniczyć niepotrzebne udostępnianie informacji i wskazać właściwe kanały profesjonalnego wsparcia.
+
+### Stacja H1. Język, kontekst i niewiadome
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| WZ31 | Brak informacji o pracy nazwano dowodem świadomego zatajenia. | Zachować brak przyczyny i nie przypisywać intencji. |
+| WZ32 | Osoba fikcyjnie zgłasza obawę o zatrudnienie. | Odnotować ją jako zgłoszoną potrzebę, nie rozpoznanie. |
+| WZ33 | Cztery tematy analizy uznano za cztery rozłączne grupy ludzi. | Odróżnić tematy od uczestników. |
+| WZ34 | Próbę celową 20 osób potraktowano jako reprezentatywną statystykę całej branży. | Zachować cel i metodę doboru próby. |
+| WZ35 | Zapis miał być przesłany pracodawcy bez ustalenia podstawy. | Oddzielić cel kliniczny i zasady udostępnienia. |
+| WZ36 | Rozmowę z przełożonym zaproponowano jako zastępstwo fachowej oceny. | Wskazać odrębną drogę profesjonalnej pomocy, bez wymuszania kontaktu. |
+
+### Stacja H2. Analiza fragmentu
+
+W abstrakcyjnych 12 notatkach dziewięć podaje źródło wypowiedzi, siedem granicę udostępnienia, pięć oba. Oba: 41,7%; tylko źródło: 4; tylko granica: 2; brak obu: 1. Jest to kompletność dokumentacji, nie częstość obaw zawodowych. Przepisz dwa fikcyjne zapisy bez wartościowania osoby. Nie pozyskujemy dokumentów pracowników, nie kontaktujemy się z pracodawcami i nie prowokujemy ekspozycji. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC/NIOSH. [Diagnosing Work-related Asthma](https://www.cdc.gov/niosh/asthma/hcp/diagnosing/), EN, odczyt 28.12.2026.
@@ -152,5 +171,7 @@ Dwa fikcyjne zbiory zawierają 18 i 12 zgłoszeń; pięć oznaczonych kodami ćw
 
 9. Health and Safety Executive. [Health surveillance: overview](https://www.hse.gov.uk/health-surveillance/overview.htm). Aktualizacja 3.02.2026; EN, Open Government Licence v3.0 z wyjątkami; odsyłacz do źródła, odczyt 29.12.2026.
 10. CDC/NIOSH. [Work-related Asthma Surveillance](https://www.cdc.gov/niosh/surveillance/respiratorydisease/work-related-asthma.html). EN, strona opisująca program 2021–2026; odsyłacz bez reprodukcji mediów, odczyt 29.12.2026.
+
+11. [Understanding health beliefs and behaviour in workers with suspected occupational asthma](https://pubmed.ncbi.nlm.nih.gov/25657173/), EN, badanie jakościowe, odczyt 29.12.2026; odsyłacz bez reprodukcji wypowiedzi uczestników i procedur.
 
 Niezależna recenzja kliniczna, medycyny pracy oraz test Moodle pozostają otwarte.
