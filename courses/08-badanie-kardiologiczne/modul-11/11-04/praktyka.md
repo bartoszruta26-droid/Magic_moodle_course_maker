@@ -53,6 +53,23 @@ W fikcyjnym modelu 20 osób otrzymało informację o możliwości konsultacji; 1
 
 Rubryka: 0–2 punkty za poprawne źródło, rozróżnienie statusów, rachunek, neutralność sformułowań i granice kompetencji. Bez oceny faktycznego zdrowia czy motywacji. Przy naruszeniu prywatności lub pomyleniu scenariusza edukacyjnego z decyzją kliniczną konieczna korekta. Nie zmieniono konfiguracji Moodle.
 
+## 6. Stacja D. Forma zaproszenia i rzeczywisty udział
+
+Mosleh i wsp. [2] przeprowadzili randomizowane badanie w schemacie czynnikowym 2 × 2, obejmujące 375 osób po zawale lub rewaskularyzacji wieńcowej. Porównano dwa sposoby formułowania zaproszenia do rehabilitacji oraz obecność lub brak dodatkowej ulotki motywacyjnej. Główny punkt końcowy obejmował odbycie co najmniej jednego spotkania. Dla zaproszenia opracowanego na podstawie teorii zachowania i interpretacji choroby raportowano 84% udziału, wobec 74% dla standardowego zaproszenia; podany iloraz szans wynosił 2,93 (95% CI 1,54–5,56). W przypadku dodatkowej ulotki nie wykazano istotnego efektu. Wynik nie dowodzi, że każdy komunikat motywacyjny zwiększa uczestnictwo, ani że pierwsza wizyta oznacza ukończenie programu. Nie odtwarzamy listu badaczy. Analizujemy odrębne punkty końcowe i zachowujemy dobrowolność decyzji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WS7 | Pierwsze spotkanie nazwano ukończeniem rehabilitacji. | Rozdziel rozpoczęcie i ukończenie. |
+| WS8 | 2,93 nazwano odsetkiem osób, które przyszły na zajęcia. | To iloraz szans. |
+| WS9 | Dodatkową ulotkę uznano za skuteczną, ponieważ zmienione zaproszenie miało efekt. | Rozdziel oba czynniki projektu. |
+| WS10 | Brak istotności nazwano dowodem równoważności. | Nie to samo; potrzebny odrębny projekt. |
+| WS11 | Zaproszenie przedstawiono jako zgodę osoby na wysiłek. | Są to odrębne statusy, potrzebna właściwa ocena. |
+| WS12 | Dane grupowe potraktowano jako podstawę wymuszania udziału. | Szanuj preferencje i kompetencje zespołu. |
+
+Różnica raportowanych odsetków wynosi około 10 p.p. (84 − 74). Nie rekonstruujemy skorygowanego ilorazu szans z samych zaokrąglonych odsetków. W syntetycznym zestawie 20 kart 14 ma odnotowaną propozycję kontaktu, 13 potwierdzenie uczestnictwa, dziewięć oba. Oba: 45%; tylko propozycja: pięć; tylko uczestnictwo: cztery; żadne: dwie. Przygotuj dwie karty z oznaczeniem brakujących danych; nie wysyłamy zaproszeń rzeczywistym osobom. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [The evaluation of a brief motivational intervention to promote intention to participate in cardiac rehabilitation: A randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/30017536/), PMID 30017536, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji scenariuszy badania; ćwiczenia i grafika autorskie. Recenzja i Moodle otwarte.
+
+2. Mosleh SM, Bond CM, Lee AJ, Kiger A, Campbell NC. Effectiveness of theory-based invitations to improve attendance at cardiac rehabilitation: a randomized controlled trial. Eur J Cardiovasc Nurs. 2014;13(3):201–210. [PMID 23733348](https://pubmed.ncbi.nlm.nih.gov/23733348/), doi:10.1177/1474515113491348, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji zaproszeń i ulotek.
