@@ -142,3 +142,22 @@ W analizie 181 nagranych kontaktów w holenderskiej podstawowej opiece [8] wyró
 36,3 − 31,1 = 5,2 punktu na skali wyniku, nie 5,2% pacjentów. W modelu 20 kart 12 zawiera prośbę, 14 odnotowaną obawę, dziewięć oba. Oba: 45%; tylko prośba: trzy; tylko obawa: pięć; żadne: trzy. To metryka dokumentacji fikcyjnej. Napisz dwa zdania oddzielające wypowiedź od jej interpretacji; nie ustalaj żadnego działania medycznego. H5P pozostaje powiązany.
 
 [8] ['There is no need to worry': How general practitioners integrate patient concerns into the shared decision-making dialogue](https://pubmed.ncbi.nlm.nih.gov/41855847/), PMID 41855847, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji narzędzi badawczych. Recenzja kliniczna i Moodle otwarte.
+
+## Stacja Q. Powód bieżącego kontaktu w relacji długoterminowej
+
+W jakościowym badaniu duńskiej podstawowej opieki [9] przeanalizowano relacje dwunastu par lekarz–pacjent, w których osoby miały złożone problemy przewlekłe i trudności w realizowaniu planów leczenia w ocenie lekarzy. Autorzy opisali między innymi doświadczenia rozmów postrzeganych jako mało użyteczne, konflikty oczekiwań i trudności we współpracy. Wskazali znaczenie odrębnego wysłuchania perspektyw, dostosowania wsparcia i podtrzymywania relacji również wtedy, gdy problem nie został rozwiązany. Kategorie analizy jakościowej nie są diagnozami osobowości. Nie powinny służyć do etykietowania pacjentów lub do ustalenia częstości podobnych relacji w całej populacji. W pracowni rozróżniamy cel bieżącej wizyty od długoterminowego problemu organizacyjnego. Nie przypisujemy osobie intencji ani nie ustalamy sposobu leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ43 | 12 par nazwano 24 pacjentami. | Rozdziel parę i jej uczestników. |
+| PZ44 | Trudność opisaną przez lekarza uznano za słowa pacjenta. | Zachowaj źródło oceny. |
+| PZ45 | Brak rozwiązania problemu nazwano dowodem bezwartościowości każdej rozmowy. | Rozdziel aktualny wynik i inne cele kontaktu. |
+| PZ46 | Oczekiwanie następnej wizyty uznano za potwierdzenie jej odbycia. | Oznacz odrębne statusy. |
+| PZ47 | Kategorie jakościowe uznano za odsetki populacji. | Nie wyprowadzaj częstości z takiego projektu. |
+| PZ48 | Spór o wcześniejsze ustalenia opóźnia pomoc w nagłym zagrożeniu. | Natychmiast wezwać 112/999. |
+
+## Stacja R. Fikcyjna karta dwóch perspektyw
+
+W modelu 20 par notatek 15 zawiera bieżącą potrzebę zgłoszoną przez osobę, 12 odnotowany cel określony przez profesjonalistę, dziewięć oba. Oba: 45%; tylko potrzeba: sześć; tylko cel: trzy; żadne: dwie. Przygotuj dwie karty z oznaczeniem różnicy celów oraz pytaniem do wyjaśnienia. Nie dopisuj wspólnego porozumienia bez potwierdzenia. Ocena dotyczy dokumentacji, nie stanu zdrowia lub wartości osoby. H5P pozostaje powiązany.
+
+[9] Kristensen MAT, Risør MB, Heltberg AS, et al. 'Stuck or unstable' - partnerships between GPs and patients with complex chronic conditions: A qualitative study. BJGP Open. 2025;9(2). [PMID 39773933](https://pubmed.ncbi.nlm.nih.gov/39773933/), doi:10.3399/BJGPO.2024.0146, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji rozmów.
