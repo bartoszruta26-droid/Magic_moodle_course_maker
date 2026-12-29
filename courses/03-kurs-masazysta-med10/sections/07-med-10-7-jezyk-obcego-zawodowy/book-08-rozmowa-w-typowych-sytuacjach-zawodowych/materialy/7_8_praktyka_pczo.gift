@@ -1,0 +1,71 @@
+::med10_7_8_pczo_01::The card is blue, ...? {
+~aren't they?#Niedopasowana liczba i zaimek.
+=isn't it?#Część twierdząca, liczba pojedyncza.
+~is it?#Inny typ taga, nie nasz wzorzec.
+}
+
+::med10_7_8_pczo_02::The label isn't clear, ...? {
+=is it?#Przecząca część, końcówka twierdząca.
+~isn't it?#Nie odwrócono polaryzacji.
+~are they?#Nie dopasowano liczby.
+}
+
+::med10_7_8_pczo_03::The panels are white, ...? {
+~isn't it?#Nie dopasowano liczby.
+~are they?#Polaryzacja nie została odwrócona.
+=aren't they?#Liczba mnoga i przeciwna polaryzacja.
+}
+
+::med10_7_8_pczo_04::The sketch was ready, ...? {
+~isn't it?#Nie zachowuje czasu.
+~was it?#Nie odwrócono polaryzacji.
+=wasn't it?#Zachowuje czas i odwraca polaryzację.
+}
+
+::med10_7_8_pczo_05::The card shows a star, ...? {
+~isn't it?#Nie ma be w głównej konstrukcji.
+=doesn't it?#Czas teraźniejszy i liczba pojedyncza.
+~don't it?#Potrzeba does.
+}
+
+::med10_7_8_pczo_06::The cards don't show stars, ...? {
+=do they?#Przeczenie i liczba mnoga.
+~don't they?#Nie odwrócono polaryzacji.
+~does it?#Nie dopasowano liczby.
+}
+
+::med10_7_8_pczo_07::The sketch showed a circle, ...? {
+~doesn't it?#Nie zachowano czasu.
+~did it?#Nie odwrócono polaryzacji.
+=didn't it?#Czas przeszły i przeciwna polaryzacja.
+}
+
+::med10_7_8_pczo_08::The card isn't blue, is it? Legenda: niebieska. Jaka odpowiedź? {
+~No, it isn't.#To przeciwna treść.
+=Yes, it is.#Odpowiedź zachowuje fakt z legendy.
+~Yes, they are.#Nie dopasowano liczby.
+}
+
+::med10_7_8_pczo_09::The panels aren't white, are they? Legenda: nie są białe. {
+=No, they aren't.#Przecząca treść w liczbie mnogiej.
+~Yes, they are.#To inny fakt.
+~No, it isn't.#Nie dopasowano liczby.
+}
+
+::med10_7_8_pczo_10::The card shows a star, doesn't it? Legenda tylko o kolorze. {
+~Yes, it does.#Brak potwierdzenia.
+=Nie wiadomo, czy przedstawia gwiazdkę.#Kolor nie rozstrzyga predykatu.
+~No, it doesn't.#Brak zaprzeczenia.
+}
+
+::med10_7_8_pczo_11::Czy każda angielska końcówka tag ma przeciwną polaryzację? {
+=Nie, ćwiczymy tylko jeden typ.#Źródło opisuje też inne typy.
+~Tak, bez wyjątków.#Nie można uogólnić modelu.
+~Tak, jeśli jest znak zapytania.#Znak nie wyznacza rodzaju.
+}
+
+::med10_7_8_pczo_12::Czy poprawna końcówka dowodzi prawdziwości części głównej? {
+~Tak, gdy końcówka przecząca.#Przeczenie nie dostarcza faktu.
+~Tak, gdy występuje it.#Zaimek nie ustala prawdziwości.
+=Nie, potrzebna jest legenda.#Forma i treść są odrębne.
+}
