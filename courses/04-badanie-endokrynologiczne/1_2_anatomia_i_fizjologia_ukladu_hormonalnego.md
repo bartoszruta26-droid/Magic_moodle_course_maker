@@ -1321,3 +1321,22 @@ Funkcje hormonalne pełnią również przewód pokarmowy, tkanka tłuszczowa, ne
 W praktyce bezpieczne badanie endokrynologiczne wymaga połączenia wiedzy o topografii narządów z rozumieniem osi hormonalnych, rytmów wydzielania, sprzężeń zwrotnych i czynników modyfikujących. Prawidłowe rozumowanie rozpoczyna się od rzetelnej obserwacji, a kończy na właściwym przekazaniu informacji i współpracy z osobą uprawnioną do diagnozowania oraz leczenia.
 
 **Najważniejsza zasada:** organizm należy oceniać jako zintegrowaną całość. Anatomia wskazuje, gdzie zachodzi proces, fizjologia wyjaśnia, jak działa, a odpowiedzialna praktyka kliniczna określa, jakie wnioski wolno wyciągnąć z dostępnych danych.
+
+
+## Pracownia porównawcza: wspólny prekursor a odrębne oznaczenia
+
+Wczesna walidacja oznaczenia kopeptyny [15] dotyczyła peptydu pochodzącego z prekursora wazopresyny (AVP). Autorzy podkreślili stabilność analityczną kopeptyny i opisali korelację jej stężenia z AVP w 110 próbkach: r = 0,78. W odrębnym opracowaniu porównano właściwości oznaczeń w różnych warunkach przedanalitycznych [16]. Wspólne pochodzenie biologiczne nie oznacza identycznej wielkości mierzonej ani stałego stosunku stężeń w każdej sytuacji. Korelacja w określonym zbiorze nie jest dowodem wymienności wyników laboratoryjnych. Uczestnik powinien zachować w opisie nazwę analitu, kontekst biologiczny, metodę oraz warunki uzyskania wyniku. Nie przeprowadza prób, nie pobiera materiału i nie stosuje progów diagnostycznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AP1 | Kopeptynę nazwano aktywną wazopresyną. | Odróżnij analizowane związki mimo wspólnego prekursora. |
+| AP2 | r = 0,78 nazwano zgodnością 78% próbek. | Korelacja opisuje zależność, nie odsetek zgodności. |
+| AP3 | 110 próbek uznano za 110 niezależnych osób. | Jednostka obserwacji nie musi odpowiadać uczestnikowi. |
+| AP4 | Stabilność analityczną nazwano dowodem dokładności rozpoznania. | To różne rodzaje walidacji. |
+| AP5 | Brak informacji o warunkach uznano za pełną porównywalność. | Zachowaj niewiadomą w metryce. |
+| AP6 | Z pochodzenia hormonu wyprowadzono polecenie zmiany leczenia. | Pozostań przy opisie fizjologii i właściwej ocenie klinicznej. |
+
+W modelu abstrakcyjnym dwa szeregi liczb 1, 2, 3 oraz 2, 4, 6 mają korelację idealną, lecz różne wartości. Zapisz odrębnie wielkości i jednostki, nie przeliczaj wyników pacjentów. H5P dróg przysadkowych pozostaje powiązany.
+
+15. Assay for the measurement of copeptin, a stable peptide derived from the precursor of vasopressin. Clin Chem. 2006. [PMID 16269513](https://pubmed.ncbi.nlm.nih.gov/16269513/).
+16. Comparison of ex vivo stability of copeptin and vasopressin. [PMID 27879483](https://pubmed.ncbi.nlm.nih.gov/27879483/). EN, abstrakty odczytano 29.12.2026.
