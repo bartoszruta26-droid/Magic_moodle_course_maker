@@ -1237,6 +1237,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Dostępność leków i rehabilitacji
 
 ### 15.9. Telemedycyna i edukacja globalna
+- [Rozdział i pracownia](15_9_telemedycyna_i_edukacja_globalna.md) · [H5P do pilotażu](h5p/15_09_cztery_pola_telekonsultacji.h5p)
 - Telekonsultacje w regionach oddalonych
 - Zdalne wsparcie diagnostyczne
 - Edukacja personelu lokalnego

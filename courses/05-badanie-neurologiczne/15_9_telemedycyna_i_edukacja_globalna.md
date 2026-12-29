@@ -1319,11 +1319,13 @@ Najwyższą wartość ma model, w którym technologia, wiedza ekspercka, kompete
 29. European Commission. European Health Data Space Regulation. Dostęp: [https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en).
 30. European Commission. Digital health and care. Dostęp: [https://health.ec.europa.eu/ehealth-digital-health-and-care/digital-health-and-care_en](https://health.ec.europa.eu/ehealth-digital-health-and-care/digital-health-and-care_en).
 31. Dyrektywa Parlamentu Europejskiego i Rady 2011/24/UE w sprawie stosowania praw pacjentów w transgranicznej opiece zdrowotnej. Dostęp: [https://eur-lex.europa.eu/eli/dir/2011/24/oj](https://eur-lex.europa.eu/eli/dir/2011/24/oj).
-32. Ustawa z dnia 15 kwietnia 2011 r. o działalności leczniczej, tekst jednolity i aktualne zmiany. ELI: [https://eli.gov.pl/eli/DU/2025/450/ogl](https://eli.gov.pl/eli/DU/2025/450/ogl).
+32. Ustawa z dnia 15 kwietnia 2011 r. o działalności leczniczej, tekst jednolity [Dz.U. 2026 poz. 156](https://eli.gov.pl/eli/DU/2026/156/ogl); sprawdzić późniejsze zmiany, m.in. [Dz.U. 2026 poz. 1607](https://eli.gov.pl/eli/DU/2026/1607). Aktualizacja odsyłaczy 29.12.2026, pełna recenzja prawna otwarta.
 33. Rzecznik Praw Pacjenta. Elektroniczna Dokumentacja Medyczna może zwiększyć bezpieczeństwo pacjenta. 2 października 2026 r. Dostęp: [https://www.gov.pl/web/rpp/elektroniczna-dokumentacja-medyczna-moze-zwiekszyc-bezpieczenstwo-pacjenta](https://www.gov.pl/web/rpp/elektroniczna-dokumentacja-medyczna-moze-zwiekszyc-bezpieczenstwo-pacjenta).
 34. Pacjent.gov.pl. Zasady korzystania z porad lekarskich. Dostęp: [https://pacjent.gov.pl/zasady-korzystania-z-porad-lekarskich](https://pacjent.gov.pl/zasady-korzystania-z-porad-lekarskich).
 35. Ministerstwo Zdrowia. Teleporady – zbiór zasad i dobrych praktyk dla lekarzy POZ. 17 sierpnia 2020 r. Dostęp: [https://www.gov.pl/web/zdrowie/teleporady---zbior-zasad-i-dobrych-praktyk-dla-lekarzy-poz](https://www.gov.pl/web/zdrowie/teleporady---zbior-zasad-i-dobrych-praktyk-dla-lekarzy-poz).
 36. Rzecznik Praw Pacjenta. Pytania i odpowiedzi. Dostęp: [https://www.gov.pl/web/rpp/najczesciej-zadawane-pytania-i-odpowiedzi](https://www.gov.pl/web/rpp/najczesciej-zadawane-pytania-i-odpowiedzi).
+
+37. Beck CA i wsp. National randomized controlled trial of virtual house calls for Parkinson disease. Neurology. 2017. [PMID 28814455](https://pubmed.ncbi.nlm.nih.gov/28814455/), EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji procedur.
 
 ### 32.5. Zasoby edukacyjne do wykorzystania na zajęciach
 
@@ -1352,3 +1354,22 @@ Najwyższą wartość ma model, w którym technologia, wiedza ekspercka, kompete
 10. Współpraca międzynarodowa powinna wzmacniać lokalną zdolność do świadczenia opieki, szanować autonomię pacjentów i zapewniać sprawiedliwy podział korzyści.
 
 **Najważniejszy wniosek:** dobra tele-neurologia nie polega na tym, że specjalista może zobaczyć pacjenta przez ekran. Polega na tym, że pacjent otrzymuje właściwą pomoc we właściwym czasie, lokalny zespół ma wsparcie i kompetencje, a cała sieć potrafi bezpiecznie działać również wtedy, gdy technologia zawodzi.
+
+---
+
+## 34. Pracownia dokumentacyjna: wykonalność telewizyt a wynik kliniczny
+
+Randomizowane badanie Connect.Parkinson z 2017 r. [37] oceniało zwykłą opiekę oraz zwykłą opiekę uzupełnioną zdalnymi wizytami specjalisty w ciągu roku. Z 927 osób zgłaszających zainteresowanie, 210 włączono, a 195 przydzielono losowo. Co najmniej jedną telewizytę odbyło 95 osób z grupy interwencji (98%); zrealizowano 91% z 388 zaplanowanych wizyt. Nie wykazano istotnej różnicy w jakości życia (p = 0,78), natomiast pojedyncza wizyta wiązała się z medianą oszczędności czasu 88 minut. W populacji przeważały osoby z wcześniejszym dostępem do specjalisty, co ogranicza uogólnienie na osoby zagrożone wykluczeniem cyfrowym. Nie było to badanie zastąpienia całości opieki przez telemedycynę ani formalny dowód równoważności wszystkich funkcji klinicznych.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TN1 | 927 zainteresowanych przedstawiono jako uczestników randomizacji. | Odróżnij zainteresowanie, włączenie i 195 osób przydzielonych. |
+| TN2 | 98% osób i 91% wizyt uznano za identyczny wskaźnik. | Rozpoznaj odrębne jednostki i mianowniki. |
+| TN3 | Brak wykazanej różnicy uznano za formalną równoważność. | Nie zastępuj projektu równoważności wynikiem testu różnicy. |
+| TN4 | Oszczędność czasu przepisano jako zmianę jakości życia. | Zachowaj domenę i jednostki miary. |
+| TN5 | Model uzupełniających wizyt uznano za dowód możliwości zastąpienia całej opieki. | Odtwórz rzeczywiste porównanie. |
+| TN6 | Wysoki odsetek realizacji w tej próbie uznano za powszechny dostęp niezależnie od barier. | Uwzględnij selekcję uczestników i nierówności dostępu. |
+
+W ćwiczeniu 195/210 ≈ 92,9% włączonych osób poddano randomizacji. To wskaźnik przepływu w badaniu, nie odsetek poprawy zdrowia. Zapisz cztery pola: etap, jednostka, wynik i zakres. Nie przeprowadzamy rzeczywistych konsultacji, nagrań, badań ani przetwarzania danych pacjentów.
+
+[H5P: cztery pola oceny telekonsultacji](h5p/15_09_cztery_pola_telekonsultacji.h5p) — cztery hotspoty, wybierane etapy, animacja GIF 3,2 s i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela TN1–TN6. Autorski wspólny szablon i pakiet content-only; renderer, dostępność i pilotaż Moodle pozostają otwarte. Recenzja specjalistyczna wymagana.
