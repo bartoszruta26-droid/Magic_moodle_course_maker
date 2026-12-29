@@ -193,6 +193,19 @@ W planie testu [WCAG 2.2](https://www.w3.org/WAI/WCAG22/quickref/) rozróżnij o
 
 W fikcyjnym zestawie ośmiu kontroli wykonano pięć, cztery przeszły. Zasięg: 5/8; wynik wśród wykonanych: 4/5. Trzy pozostają niezweryfikowane. W mapie godności poszerzono dziewięć informacji zwrotnych, w tym objaśnienia różnicy między udostępnieniem treści, rzeczywistym uczestnictwem i możliwością współdecydowania. Nie zmieniono klucza ani ocen. Test renderera pozostaje otwarty. Źródło odczytano 29.12.2026.
 
+### Pracownia odbioru animacji — równoważny dostęp do treści
+
+[WCAG 2.2, kryterium 2.2.2](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide) odnosi się m.in. do ruchomych treści uruchamianych automatycznie, prezentowanych obok innych treści i trwających ponad pięć sekund. Nie oznacza to, że dowolna krótsza animacja jest dostępna: należy osobno sprawdzić jej rolę, równoważny opis, możliwość samodzielnego przejścia przez zadanie oraz zachowanie całego odtwarzacza. Kryterium dotyczące automatycznej aktualizacji treści ma odrębne warunki. [WCAG 2.2](https://www.w3.org/TR/wcag/) stanowi podstawę do zaplanowania kontroli, nie potwierdzenie zgodności lokalnego Moodle.
+
+| Element | Sprawdzenie zaplanowane | Oczekiwany rezultat |
+|---|---|---|
+| GIF | Odtworzenie w rzeczywistym H5P | Brak powtarzania automatycznego; brak utraty możliwości obsługi |
+| Tekst | Porównanie karty A–F z animacją | Te same pojęcia i cele bez konieczności oglądania |
+| Etapy | Wybór ręczny bez presji czasu | Można wrócić i przeczytać objaśnienie |
+| Odpowiedź | Odczyt objaśnienia po wyborze | Informacja zrozumiała także bez grafiki |
+
+**Kontrola pliku (29.12.2026):** odczytano pakiet i zasób `content/images/etapy.gif` (GIF89a, 132 666 bajtów). Cztery bloki sterowania klatkami wskazują po 800 ms, razem 3,2 s; nie znaleziono identyfikatora pętli NETSCAPE2.0. Nie jest to kontrola działania animacji po imporcie ani zgodności WCAG. Każdy punkt tabeli ma status „test Moodle do wykonania”. W modelowym raporcie nie wolno zamienić statycznej kontroli pliku na pozytywny wynik testu uczestnika. H5P, klucz i konfigurację zachowano.
+
 ## Bibliografia i zakres wykorzystania źródeł
 
 1. Dykasteria Nauki Wiary. Deklaracja *Dignitas infinita* o godności człowieka. 2 kwietnia 2024; zwłaszcza nr 7–8. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
