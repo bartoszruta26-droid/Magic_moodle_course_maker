@@ -1,0 +1,26 @@
+flowchart TD
+    A["Zadane wymaganie — kwadrat i litera K"]
+    B["Przykład — kwadrat K + ukośny pasek"]
+    C["Wymagana właściwość — kwadrat z K"]
+    D["Dodatkowa cecha przykładu — pasek nie jest wymagany"]
+    E["Karta A — kwadrat K + pasek"]
+    F["Karta B — kwadrat K bez paska"]
+    G["Karta C — koło K + pasek"]
+    H["A i B zgodne; C niezgodna — Powtórzenie nie dowodzi fiksacji"]
+    A --> C
+    B --> D
+    C --> E
+    C --> F
+    D --> E
+    D --> G
+    E --> H
+    F --> H
+    G --> H
+    style A fill:#dbeafe,stroke:#334155,color:#172f47
+    style B fill:#fef3c7,stroke:#334155,color:#172f47
+    style C fill:#dbeafe,stroke:#334155,color:#172f47
+    style D fill:#fef3c7,stroke:#334155,color:#172f47
+    style E fill:#d1fae5,stroke:#334155,color:#172f47
+    style F fill:#d1fae5,stroke:#334155,color:#172f47
+    style G fill:#fce7f3,stroke:#334155,color:#172f47
+    style H fill:#e2e8f0,stroke:#334155,color:#172f47
