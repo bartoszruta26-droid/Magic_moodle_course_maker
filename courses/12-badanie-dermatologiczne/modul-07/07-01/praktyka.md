@@ -83,3 +83,18 @@ W modelu abstrakcyjnym A odnotowuje 1, 2, 3, 4, B odnotowuje 6, 7, 8, 9. Uporzą
 ## Stacja K. Prosta macierz
 
 W 20 abstrakcyjnych kartach 18 par ocen jest zgodnych; odsetek wynosi 90%. Nie obliczamy z tego ICC ani czułości rozpoznawania. Zaznacz, jaka dodatkowa informacja o kategoriach i wzorcu byłaby potrzebna do innych obliczeń. Nie są to dane publikacji ani wyniki badań skóry. H5P pozostaje powiązany.
+
+## Stacja L. Zakres oceny
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| BP31 | Suchość skóry nazwano pewnym rozpoznaniem odwodnienia. | Oddziel cechę powierzchniową od rozpoznania ogólnoustrojowego. |
+| BP32 | 49 ocenianych cech zamieniono na liczbę osób. | Odróżnij liczbę cech, uczestników i placówek. |
+| BP33 | 20% nazwano czułością obserwacji skóry. | To częstość określonego stanu w próbie. |
+| BP34 | Oszacowanie przeniesiono na dzieci i osoby z niewydolnością nerek. | Zachowaj zakres i wykluczenia badania. |
+| BP35 | Brak odnotowanej suchości uznano za potwierdzenie prawidłowego nawodnienia. | Nie wyciągaj wniosku bez właściwej oceny. |
+| BP36 | W opisie nagłego pogorszenia skupiono się na wyglądzie skóry. | W rzeczywistym zagrożeniu niezwłoczna pomoc 112/999. |
+
+## Stacja M. Liczby a znaczenie
+
+W 20 czysto fikcyjnych notatkach 12 ma opis powierzchni, dziewięć podaje źródło informacji, siedem oba. Oba: 35%; tylko opis: 5; tylko źródło: 2; żadne: 6. Nie jest to częstość odwodnienia ani wynik DRIE. Uczestnik wskazuje, jakich danych brakuje do oceny trafności badania, bez samodzielnej interpretacji stanu zdrowia, zmiany podaży płynów lub mierzenia turgoru.

@@ -56,6 +56,10 @@ Liczba próbek odzwierciedla ocenę obustronną, nie liczbę niezależnych uczes
 
 Kottner i Halfens [7] w badaniu obserwacyjnym uwzględnili 339 osób korzystających z opieki domowej, ocenianych niezależnie przez przeszkolone pielęgniarki. W klasyfikacji obecności zmian skórnych związanych z wilgotnością odsetek identycznych ocen wyniósł 95%, natomiast ICC(1,1) = 0,67 (95% CI 0,61–0,73). Miary opisują różne aspekty odtwarzalności. Duży odsetek zgodnych ocen może między innymi wynikać z przewagi jednej kategorii; nie dowodzi wysokiej trafności względem niezależnego wzorca. Wniosek dotyczy klasyfikacji, nie instrumentalnego pomiaru zawartości wody w skórze. Nie rozstrzygamy przyczyn rozbieżności w indywidualnym przypadku. [Stacje J–K](praktyka.md#stacja-j-zgodność-klasyfikacji) dotyczą wyłącznie modelowych zapisów, nie oceny zmian skórnych.
 
+## 7.1.8. Suchość powierzchniowa a odwodnienie z niedostatecznego spożycia
+
+W prospektywnym badaniu DRIE [8] Bunn i Hooper uwzględnili 188 mieszkańców 56 placówek opieki w Wielkiej Brytanii, w wieku co najmniej 65 lat. Sprawdzili wartość diagnostyczną 49 objawów i cech klinicznych w porównaniu ze zmierzoną osmolalnością surowicy. W przyjętej populacji 20% spełniało definicję aktualnego odwodnienia z niedostatecznego spożycia, a kolejne 28% kategorię zagrożenia odwodnieniem. Żaden z analizowanych powszechnych objawów nie pozwalał wystarczająco odróżnić osób według przyjętych kryteriów. Badanie wykluczało m.in. osoby z niewydolnością serca lub nerek oraz objęte opieką paliatywną. Nie dotyczy każdego rodzaju odwodnienia i nie upoważnia do wykorzystywania palpacji jako samodzielnego testu. [Stacje L–M](praktyka.md#stacja-l-zakres-oceny) uczą odrębności powierzchniowego opisu i stanu ogólnoustrojowego, bez badań na osobach.
+
 ## Źródła
 
 1. DermNet. [Examination of the skin](https://dermnetnz.org/cme/principles/examination-of-the-skin), EN, opis zakresu cech i zgody; odsyłacz bez reprodukcji procedur.
@@ -69,5 +73,7 @@ Kottner i Halfens [7] w badaniu obserwacyjnym uwzględnili 339 osób korzystają
 6. Girasol CE, Rangon FB, Borsari GC, et al. Intrareliability and Interreliability of Low-Cost Devices to Measure Skin Tone, Moisture, and Oiliness. Adv Skin Wound Care. 2023;36(7):1–6. [PMID 37338950](https://pubmed.ncbi.nlm.nih.gov/37338950/), [DOI](https://doi.org/10.1097/01.ASW.0000935992.43962.1f). EN, odczyt 29.12.2026, odsyłacz do abstraktu bez reprodukcji.
 
 7. Kottner J, Halfens R. Moisture lesions: interrater agreement and reliability. J Clin Nurs. 2010;19(5–6):716–720. [PMID 20500314](https://pubmed.ncbi.nlm.nih.gov/20500314/), [DOI](https://doi.org/10.1111/j.1365-2702.2009.03109.x). EN, odczyt 29.12.2026.
+
+8. Bunn DK, Hooper L. Signs and Symptoms of Low-Intake Dehydration Do Not Work in Older Care Home Residents-DRIE Diagnostic Accuracy Study. J Am Med Dir Assoc. 2019;20(8):963–970. [PMID 30872081](https://pubmed.ncbi.nlm.nih.gov/30872081/), EN, odczyt 29.12.2026. Odsyłacz do badania pierwotnego bez reprodukcji procedur.
 
 Recenzja kliniczna i dydaktyczna oraz Moodle otwarte.
