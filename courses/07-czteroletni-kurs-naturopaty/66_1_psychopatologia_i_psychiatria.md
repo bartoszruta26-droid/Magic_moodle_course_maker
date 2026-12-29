@@ -185,6 +185,23 @@ W fikcyjnym projekcie zaplanowano 20 dostępnych kart informacyjnych i przygotow
 
 Jeżeli w odpowiedzi modelowej osoba zgłasza brak dostępnej formy informacji, uczestnik nie przypisuje jej zaburzenia ani braku współpracy. Zapisuje przeszkodę, preferencję, odpowiedzialną rolę i status. W sytuacji faktycznego bezpośredniego zagrożenia należy zwrócić się o właściwą pomoc alarmową. Nie zbiera się danych realnych osób. H5P pozostaje powiązany.
 
+
+## 12. Pracownia J. Zamierzony rezultat i niezamierzona bariera
+
+WHO [15] podkreśla potrzebę rozpoznawania zarówno pożądanych, jak i nieplanowanych skutków działania edukacyjnego lub zdrowotnego. Osiągnięcie liczb zaplanowanych w projekcie nie wyklucza pojawienia się przeszkód dla określonych grup. W przykładowym programie informującym o możliwościach wsparcia psychicznego uczestnik odróżnia wykonanie materiału od jego dostępności, dobrowolności korzystania oraz zgłoszeń dotyczących prywatności. Nie ocenia stanu psychicznego ludzi na podstawie tych danych i nie przeprowadza interwencji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PP37 | Plan wykonano, lecz materiał jest niedostępny dla części osób. | Odrębnie oceń dostępność. |
+| PP38 | Wzrósł udział, ale nie wiadomo, czy był dobrowolny. | Zachowaj niewiadomą i nie wnioskuj o akceptacji. |
+| PP39 | Zgłoszenie naruszenia prywatności pominięto z powodu osiągnięcia celu. | Uwzględnij niezamierzony skutek. |
+| PP40 | Brak zgłoszeń utożsamiono z brakiem przeszkód. | Oceniaj ograniczenia sposobu pozyskania informacji. |
+| PP41 | Przeszkodę organizacyjną przypisano stanowi psychicznemu osoby. | Odróżnij warunki od oceny człowieka. |
+| PP42 | W realnym zagrożeniu oczekuje się na ankietę. | Nie opóźniać właściwej pomocy. |
+
+W symulacji 20 materiałów 18 ukończono, 12 ma potwierdzoną dostępność: 90% i 60% planu. Nie są to miary leczenia. Zaproponuj neutralne pytanie do osoby odpowiedzialnej za weryfikację i zapisz zakres niewiadomych. H5P pozostaje powiązany.
+
+
 ## Bibliografia
 
 1. WHO. Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders. Geneva: WHO; 2024. [WHO](https://www.who.int/publications/i/item/9789240077263).
@@ -207,5 +224,7 @@ Jeżeli w odpowiedzi modelowej osoba zgłasza brak dostępnej formy informacji, 
 13. WHO. [Person-centred recovery planning for mental health and well-being: self-help tool](https://www.who.int/publications/i/item/9789241516822). WHO QualityRights, 2019, EN, odczyt 29.12.2026. Odsyłacz do podręcznika, przykłady autorskie.
 
 14. WHO. [Guidance on mental health policy and strategic action plans: Module 3, 7.4](https://iris.who.int/bitstream/handle/10665/380467/9789240106833-eng.pdf?sequence=1#page=46), [krok 9](https://iris.who.int/bitstream/handle/10665/380467/9789240106833-eng.pdf?sequence=1#page=52), 2025, EN; odsyłacze bez reprodukcji dokumentu, odczyt 29.12.2026.
+
+15. WHO Europe. [Guide to evaluating behaviourally and culturally informed interventions, s. 6 PDF](https://iris.who.int/bitstream/handle/10665/362317/WHO-EURO-2022-6045-45810-65956-eng.pdf#page=6), EN, odczyt 29.12.2026.
 
 Źródła sprawdzone 24 i 29.12.2026. Materiał wymaga niezależnej recenzji.
