@@ -108,6 +108,25 @@ Stacja D1: oblicz 117/156 = 75,0%; 39 osób nie uzyskało rozstrzygającego wyni
 
 [H5P: cytologia i mianowniki](h5p/05_09_cytologia_mianowniki.h5p) — cztery hotspoty, cztery slajdy, jedna animacja GIF i trzy zadania z wyjaśnieniami. Autorski wspólny schemat mapy numerycznej, tekstowa alternatywa; renderowanie i dostępność pozostają do pilotażu w Moodle.
 
+## 9.1. Pracownia E. Wynik zbiorczy a różnice między badaniami
+
+Metaanaliza Kassirian i wsp. (2023) [6] obejmowała 36 badań i 6057 osób z nowotworowym płynem opłucnowym. Zbiorcza czułość cytologii, oszacowana modelem efektów losowych, wyniosła 58,2% (95% CI 52,5–63,9%), przy znacznej heterogeniczności (I² = 95,5%). Oszacowanie to nie jest prostym odsetkiem dodatnich wyników z 6057 osób. Autorzy opisali różnice między typami nowotworów; różnice między populacjami, metodami i standardami odniesienia mogą wpływać na wynik. Nie można potraktować 58,2% jako uniwersalnej czułości każdego laboratorium ani bezpośrednio przeliczyć jej na ryzyko choroby przy ujemnym raporcie.
+
+### Stacja E1. Interpretacja przedziału i heterogeniczności
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PO7 | Przedział 52,5–63,9% opisano jako zakres wszystkich wyników indywidualnych. | To niepewność oszacowania zbiorczego, nie zakres wyników osób. |
+| PO8 | I² = 95,5% nazwano odsetkiem wyników fałszywie ujemnych. | Rozróżnij heterogeniczność badań i błędy testu. |
+| PO9 | Zbiorczy wynik pomnożono przez 6057, by obliczyć dokładny licznik prawdziwie dodatnich. | Model efektów losowych nie jest prostym ilorazem wspólnych sum. |
+| PO10 | Porównanie 75,0% z badania lokalnego i 58,2% z metaanalizy uznano za bezpośredni dowód przewagi laboratorium. | Uwzględnij projekty, populacje i definicje. |
+| PO11 | Czułość w wybranym typie nowotworu przeniesiono na wszystkie przyczyny wysięku. | Zachowaj konkretną populację i kontekst. |
+| PO12 | Ujemny raport nazwano dowodem, że kolejna ocena specjalistyczna nie jest potrzebna. | Nie zastępuj leczenia i diagnozy pojedynczą miarą. |
+
+### Stacja E2. Liczby fikcyjne
+
+W abstrakcyjnym modelu A wykryto cechę u 8/10 znanych przypadków, w B u 40/100. Nieważona średnia procentów wynosi 60%, prosty iloraz sum 48/110 ≈ 43,6%. Żaden wynik nie jest metaanalizą efektów losowych. Wpisz miarę, mianownik, sposób agregacji i niewiadome. Nie interpretujemy indywidualnych raportów pacjentów, nie pobieramy materiału i nie zalecamy procedur. H5P pozostaje powiązany.
+
 ## 10. Źródła
 
 1. Roberts ME i wsp. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1–s42. https://thorax.bmj.com/content/78/Suppl_3/s1
@@ -116,5 +135,7 @@ Stacja D1: oblicz 117/156 = 75,0%; 39 osób nie uzyskało rozstrzygającego wyni
 4. Is it meaningful to use biochemical parameters to discriminate between transudative and exudative pleural effusions? Badanie porównawcze, 2002. https://pubmed.ncbi.nlm.nih.gov/12426248/
 
 5. Pairman L, Beckert LEL, Dagger M, Maze MJ. Evaluation of pleural fluid cytology for the diagnosis of malignant pleural effusion: a retrospective cohort study. Intern Med J. 2022;52(7):1154–1159. [PMID 35191191](https://pubmed.ncbi.nlm.nih.gov/35191191/), [DOI](https://doi.org/10.1111/imj.15725), [PMC9542185](https://pmc.ncbi.nlm.nih.gov/articles/PMC9542185/), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji procedury.
+
+6. Kassirian S, Hinton SN, Cuninghame S, et al. Diagnostic sensitivity of pleural fluid cytology in malignant pleural effusions: systematic review and meta-analysis. Thorax. 2023;78(1):32–40. [PMID 35110369](https://pubmed.ncbi.nlm.nih.gov/35110369/), [DOI](https://doi.org/10.1136/thoraxjnl-2021-217959), EN, odczyt 29.12.2026, odsyłacz do abstraktu bez reprodukcji dokumentu.
 
 Dostęp: 24.12.2026; uzupełnienie 29.12.2026. Wymagana recenzja kliniczna, weryfikacja lokalnych procedur i próba importu Moodle.
