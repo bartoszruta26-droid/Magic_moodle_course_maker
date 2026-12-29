@@ -38,7 +38,7 @@ Song i wsp. [2] opisali 49 zmian skórnych u 40 pacjentów w obrębie głowy i s
 
 ## Stacja J. Klasyfikacja i pomiar wymiarów to dwa różne pytania
 
-Moisoiu i wsp. [3] badali wykorzystanie elastografii fali ścinającej (SWE) w klasyfikacji wybranych zmian skórnych oraz ultrasonografii wysokiej rozdzielczości (HRUS) w porównaniach wymiarów względem histopatologii. Abstrakt opisuje 106 pacjentów; wymienione następnie kategorie obejmują 46 raków podstawnokomórkowych, 15 płaskonabłonkowych i 35 znamion grupy kontrolnej. Suma wymienionych kategorii wynosi 96, a ich jednostki i pełny przepływ obserwacji wymagają weryfikacji w pełnym tekście. Nie dopisujemy brakujących dziesięciu do żadnej kategorii. Dla porównania długości i głębokości raportowano odrębne miary zgodności; różnica dotycząca jednej cechy nie określa poprawności całej klasyfikacji. Nie wyprowadzamy progów rozpoznania z badania ani nie przenosimy wartości SWE na palpacyjną ocenę spoistości.
+Moisoiu i wsp. [3] badali wykorzystanie elastografii fali ścinającej (SWE) w klasyfikacji wybranych zmian skórnych oraz ultrasonografii wysokiej rozdzielczości (HRUS) w porównaniach wymiarów względem histopatologii. Abstrakt opisuje 106 pacjentów; wymienione następnie kategorie obejmują 46 raków podstawnokomórkowych, 15 płaskonabłonkowych i 35 znamion grupy kontrolnej. Suma wymienionych kategorii wynosi 96, a ich jednostki i pełny przepływ obserwacji wymagają weryfikacji w pełnym tekście. Pełny tekst następnie odczytano: dziesięć dodatkowych zmian było łagodnych po wycięciu (zob. stacja K). Nie dopisujemy kategorii z domysłu. Dla porównania długości i głębokości raportowano odrębne miary zgodności; różnica dotycząca jednej cechy nie określa poprawności całej klasyfikacji. Nie wyprowadzamy progów rozpoznania z badania ani nie przenosimy wartości SWE na palpacyjną ocenę spoistości.
 
 | Karta | Modelowy materiał | Odpowiedź wzorcowa |
 |---|---|---|
@@ -51,10 +51,27 @@ Moisoiu i wsp. [3] badali wykorzystanie elastografii fali ścinającej (SWE) w k
 
 W modelowym raporcie 30 kart zawiera 26 opisów metody, 21 zdefiniowanych jednostek obserwacji, 19 obu. Oba: 63,3%; tylko metoda: siedem; tylko jednostka: dwa; żadne: dwa. Sporządź metrykę jakości zapisu bez klasyfikowania osób. H5P pozostaje powiązany.
 
+## Stacja K. Weryfikacja przepływu i różne metody odniesienia
+
+Pełny tekst w wersji online first [4], sekcje Patients oraz Results, wyjaśnia liczebności wskazane w abstrakcie [3]. Włączono 71 osób z podejrzeniem raka skóry innego niż czerniak i kontrolną grupę 35 znamion. U 61 spośród pierwszych przypadków histopatologia potwierdziła raka; pozostałych dziesięć zmian po wycięciu okazało się łagodnych. Znamion kontrolnych nie wycinano, a ich ocenę oparto na badaniu klinicznym i dermatoskopii. Nie wolno więc opisywać wszystkich grup jako potwierdzonych identyczną metodą. Zestawienie 46 + 15 + 10 + 35 = 106 wyjaśnia liczbową różnicę w abstrakcie. Nadal zachowujemy rozróżnienie osób, zmian oraz podgrup analiz, nie przypisując wszystkim wynikom jednego wspólnego odniesienia. Pełny tekst wskazuje również brak oceny zgodności pomiędzy obserwatorami jako ograniczenie projektu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OG49 | Dziesięć niewymienionych zmian uznano za utratę obserwacji. | Pełny tekst wskazuje łagodne zmiany po wycięciu. |
+| OG50 | 35 znamion kontrolnych opisano jako histopatologicznie zweryfikowane. | Zastosowano inną metodę odniesienia. |
+| OG51 | Sumę 106 nazwano liczbą złośliwych zmian. | Zawiera również grupy łagodne. |
+| OG52 | Wynik porównawczy uznano za dowód zgodności różnych operatorów. | Tego aspektu nie oceniono w projekcie. |
+| OG53 | Jedno wyjaśnienie rozbieżności nazwano pełnym audytem artykułu. | Ogranicz zakres sprawdzenia. |
+| OG54 | Wniosek metodologiczny potraktowano jako podstawę rozpoznania. | Nie oceniamy rzeczywistych ognisk. |
+
+W syntetycznym zbiorze 25 kart 15 opisuje metodę odniesienia, 17 status potwierdzenia, 12 oba. Oba: 48%; tylko metoda: trzy; tylko status: pięć; żadne: pięć. To ćwiczenie o jakości dokumentacji, nie miara trafności metody. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [From Ultrasound to Histopathology: Agreement Analysis and Depth Correction Model for Basal Cell Carcinoma Using a Portable 20 MHz High-Frequency Ultrasound Device](https://pubmed.ncbi.nlm.nih.gov/41975691/), PMID 41975691, EN, abstrakt odczytano 29.12.2026. Ćwiczenie autorskie; bez reprodukcji rycin.
 
 2. Song WJ, Choi HJ, Lee YM, et al. Clinical analysis of an ultrasound system in the evaluation of skin cancers: correlation with histology. Ann Plast Surg. 2014;73:427–433. [PMID 23903081](https://pubmed.ncbi.nlm.nih.gov/23903081/), EN, badanie z Korei Południowej. Abstrakt odczytano 29.12.2026.
 
-3. Moisoiu A, Solomon CM, Moisoiu T, et al. Diagnostic performance of shear wave elastography and high-resolution ultrasound in non-melanoma skin cancer: a study of basal and squamous cell carcinomas. Med Ultrason. 2026;28(1):51–57. [PMID 40970382](https://pubmed.ncbi.nlm.nih.gov/40970382/), doi:10.11152/mu-4540. EN, abstrakt odczytano 29.12.2026; pełny przepływ uczestników do weryfikacji.
+3. Moisoiu A, Solomon CM, Moisoiu T, et al. Diagnostic performance of shear wave elastography and high-resolution ultrasound in non-melanoma skin cancer: a study of basal and squamous cell carcinomas. Med Ultrason. 2026;28(1):51–57. [PMID 40970382](https://pubmed.ncbi.nlm.nih.gov/40970382/), doi:10.11152/mu-4540. EN, abstrakt odczytano 29.12.2026; pełny opis włączenia i grup odczytano w [4].
+
+4. Moisoiu A i wsp. [Wersja online first, s. 2–3: Patients, Results](https://www.medultrason.ro/medultrason/index.php/medultrason/article/download/4540/2567#page=2), EN, doi:10.11152/mu-4540, odczyt 29.12.2026. Ta sama publikacja co [3], odsyłacz bez reprodukcji rycin i procedur.
