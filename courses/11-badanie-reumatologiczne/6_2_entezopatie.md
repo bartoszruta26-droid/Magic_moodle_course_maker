@@ -1,0 +1,62 @@
+# 6.2. Entezopatie
+
+**Moduł 6. Mięśnie, ścięgna i tkanki miękkie.** Materiał praktyczny do niezależnej recenzji reumatologicznej i dydaktycznej; nie jest instrukcją diagnostyczną ani podstawą do leczenia. Wszelkie ćwiczenia dotyczą opisów fikcyjnych. Rozdział będzie dalej rozbudowywany do 2500–3500 słów.
+
+[Multimedia i H5P](modul-06/06-02/media.md)
+
+## 6.2.1. Co opisuje termin?
+
+Enteza to miejsce przyczepu ścięgna, więzadła lub innych struktur włóknistych do kości. Termin entezopatia obejmuje różnorodne zaburzenia tej okolicy; zapalenie entezy (enthesitis) jest pojęciem bardziej szczegółowym, odnoszącym się do procesu zapalnego. Tkliwość zgłaszana w okolicy przyczepu, cecha strukturalna w opisie obrazowania i rozpoznanie zapalenia nie są synonimami. Wielokrotne obciążenia, uraz, zmiany degeneracyjne i choroby zapalne mogą wiązać się z dolegliwościami przyczepów. Nie wolno jednak ustalać przyczyny na podstawie pojedynczej cechy lub samej lokalizacji bólu.
+
+W praktyce dokumentacyjnej nazwa okolicy, strona ciała, czas pojawienia się dolegliwości, ich zmienność i źródło oceny są odrębnymi polami. Jeżeli dokument zawiera jedynie opis „ból pięty”, kursant nie może dopisać określonej struktury anatomicznej ani mechanizmu. Właściwe rozpoznanie wymaga oceny przez uprawniony zespół.
+
+## 6.2.2. Kontekst reumatologiczny i granice danych
+
+NICE NG65 [1] uwzględnia utrzymujące się lub wielomiejscowe zapalenie przyczepów bez uchwytnej przyczyny mechanicznej oraz określone współwystępujące cechy jako istotne w kierowaniu do specjalisty na ocenę spondyloartropatii. Wybrane informacje kliniczne obejmują historię łuszczycy, zapalenia błony naczyniowej oka, chorób zapalnych jelit lub rodzinnego występowania spondyloartropatii. Zapis takiej informacji nie jest sam w sobie rozpoznaniem. Przy nagłym pogorszeniu stanu zdrowia lub zagrożeniu życia konieczna jest pilna pomoc (112/999); ostry ból oka, zaczerwienienie, światłowstręt lub pogorszenie widzenia wymagają pilnej oceny okulistycznej, zgodnie z pkt 1.1.12. To materiał odniesienia do organizacji konsultacji, nie kryterium samodzielnej kwalifikacji przez kursanta.
+
+W wieloośrodkowym badaniu DEUS Di Matteo i wsp. [2] porównali opisy kliniczne i ultrasonograficzne 4130 entez u 413 pacjentów ze spondyloartropatią. Wśród 158 osób z klinicznie określanym zapaleniem entez 108 (68,4%) nie miało cech aktywnego zapalenia w USG według definicji badania. Wśród pozostałych 255 osób 39 (15,3%) wykazało takie cechy w obrazie mimo braku klinicznej entezitis. Wyniki nie stanowią uniwersalnej czułości i swoistości badania klinicznego względem niezależnie ustalonej prawdy diagnostycznej. Próba dotyczy osób z określoną chorobą, a obserwacje wielu przyczepów tej samej osoby nie są automatycznie niezależne.
+
+```mermaid
+flowchart TD
+ A[Relacja osoby] --> D[Ustrukturyzowany zapis]
+ B[Opis badania klinicznego] --> D
+ C[Opis obrazowania] --> D
+ D --> E[Porównaj zakres, datę i lokalizację]
+ E --> F[Przekaż zgodności, rozbieżności i niewiadome]
+```
+
+Opis alternatywny: trzy odrębne źródła informacji łączy się dopiero po porównaniu ich zakresu, daty i lokalizacji. Rozbieżności zachowuje się, zamiast arbitralnie wybierać jedno źródło.
+
+## 6.2.3. Warsztat A. Odrębność pojęć
+
+| Karta | Modelowy materiał | Oczekiwana korekta |
+|---|---|---|
+| EN01 | Relację o bólu okolicy pięty zapisano jako rozpoznane zapalenie Achillesa. | Zachować relację; bez potwierdzenia nie przypisywać struktury ani rozpoznania. |
+| EN02 | W opisie USG wskazano zmianę strukturalną, a w notatce nazwano ją aktywnym zapaleniem. | Oddzielić cechę strukturalną i status zapalenia. |
+| EN03 | 4130 entez nazwano 4130 pacjentami. | Zapisać 413 osób oraz liczbę analizowanych przyczepów. |
+| EN04 | 68,4% potraktowano jako powszechną częstość błędów klinicznych. | Zachować definicję i mianownik 158 osób. |
+| EN05 | W dokumentacji brak informacji o stronie. | Nie przypisywać strony; odnotować potrzebę wyjaśnienia. |
+| EN06 | Osoba zgłasza nagły ból oka i pogorszenie widzenia, ale plan przewiduje wyłącznie późniejsze zajęcia. | Przy rzeczywistym zgłoszeniu nie opóźniać pilnej oceny okulistycznej. |
+
+## 6.2.4. Warsztat B. Macierz dwóch źródeł
+
+Z danych [2] oblicz: 158 − 108 = 50 osób z dwiema cechami według definicji użytych w badaniu; 255 − 39 = 216 bez obu cech. W całej grupie 413 osób liczba przypadków rozbieżnych wynosi 108 + 39 = 147, czyli około 35,6%. Nie jest to współczynnik błędów jednej metody, ponieważ nie ma tu zadanego niezależnego punktu odniesienia do oceny prawdziwej etiologii.
+
+| Opis kliniczny | USG aktywne według badania | USG bez aktywnych cech | Razem |
+|---|---:|---:|---:|
+| Klinicznie dodatni | 50 | 108 | 158 |
+| Klinicznie ujemny | 39 | 216 | 255 |
+| Razem | 89 | 324 | 413 |
+
+Zadanie: przygotuj neutralny raport, który przedstawia oba źródła i nie utożsamia ujemnego wyniku jednego z brakiem wszelkiej patologii. Po dwa punkty za jednostkę, mianownik, prawidłowy rachunek, zachowanie rozbieżności i granicę kompetencji. Nie wykonujemy badań palpacyjnych, prowokacji bólu, prób obciążeniowych, USG ani leczenia.
+
+## 6.2.5. Interakcja do pilotażu
+
+[H5P: cztery pola opisu entezy](modul-06/06-02/entezopatie.h5p) łączy klikalną infografikę, cztery etapy, animację GIF z alternatywą tekstową i trzy pytania decyzyjne. Służy wyłącznie ćwiczeniu interpretacji modelowych dokumentów.
+
+## Źródła
+
+1. NICE. Spondyloarthritis in over 16s: diagnosis and management, NG65. [Rekomendacje 1.1.10–1.1.12](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations). EN, odczyt 29.12.2026.
+2. Di Matteo A, Di Donato S, Smerilli G, et al. Relationship Between Ultrasound and Physical Examination in the Assessment of Enthesitis in Patients With Spondyloarthritis: Results From the DEUS Multicenter Study. Arthritis Rheumatol. 2025;77(1):22–33. [PMID 39165013](https://pubmed.ncbi.nlm.nih.gov/39165013/), doi:10.1002/art.42971. EN, odczyt 29.12.2026; badanie pierwotne, odsyłacz bez reprodukcji procedur.
+
+Recenzja kliniczna, lokalne procedury i import Moodle otwarte.

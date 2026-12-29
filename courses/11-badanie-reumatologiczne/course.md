@@ -96,6 +96,8 @@
 
 ### 6.2. Entezopatie
 
+[Temat i ćwiczenia](6_2_entezopatie.md) · [Multimedia i H5P](modul-06/06-02/media.md)
+
 ### 6.3. Kaletki
 
 ### 6.4. Powięzi
