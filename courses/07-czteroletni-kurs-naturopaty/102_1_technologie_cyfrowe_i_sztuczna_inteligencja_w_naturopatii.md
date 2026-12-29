@@ -92,6 +92,25 @@ Przed realnym wdrożeniem wymagane byłoby rozpoznanie przeznaczenia, populacji,
 
 Po 0–2 pkt za określenie celu, ochronę danych, weryfikację źródeł, interpretację obliczeń, zakres kompetencji oraz bezpieczeństwo. Próg roboczy 10/12. Ujawnienie danych, ukrycie błędu lub zastosowanie niezweryfikowanej rekomendacji do decyzji medycznej wymaga powtórzenia. Przejście pracowni nie jest certyfikacją systemu AI.
 
+## 7. Pracownia C. Jakość danych nie jest wyłącznie średnią
+
+Raport WHO dla Regionu Europejskiego [6] wiąże rozwój AI z odpowiedzialnym zarządzaniem danymi, ich jakością, reprezentatywnością, ochroną prywatności i ograniczaniem nierówności. W ćwiczeniu nie gromadzimy danych pacjentów, nie trenujemy modelu klinicznego i nie oceniamy działania realnego wyrobu medycznego. Analizujemy dwa sztuczne zbiory arkuszy szkoleniowych A i B, które różnią się formatem oraz kompletnością opisu. Model może wytworzyć poprawne streszczenie dla jednej grupy i błędne dla innej, choć globalny wynik wydaje się wysoki. Zmiana wersji narzędzia lub dokumentu źródłowego może ograniczyć porównywalność kolejnych testów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AI7 | 95% poprawności w zbiorze A przypisano zbiorowi B. | Raportuj oba wyniki oddzielnie. |
+| AI8 | Zbiór zawiera prawdziwą kartotekę bez nazwisk. | Nie używaj; dane mogą nadal identyfikować osoby. |
+| AI9 | Wynik bez wersji źródła oznaczono jako powtarzalny. | Uzupełnij metrykę lub jawnie oznacz brak. |
+| AI10 | Część niezweryfikowaną zaliczono jako poprawną. | Rozdziel statusy. |
+| AI11 | Różnica dostępności została pominięta w raporcie. | Zapisz ograniczenia formatu i alternatywę tekstową. |
+| AI12 | Wysoki wynik testowy przedstawiono jako certyfikat medyczny. | Nie jest nim; zachowaj granice. |
+
+### Stacja D. Średnia ważona i status niezależnej kontroli
+
+W zbiorze A z 80 sztucznych kart 76 jest poprawnie opracowanych (95%), a w zbiorze B 12 z 20 (60%). Łącznie 88/100 = 88%; średnia nieważona obu odsetków = 77,5%. Są to odmienne miary; nie wolno ominąć wyniku słabszej grupy. Zapisz w metryce oba mianowniki, datę, wersję, typ dokumentu i status recenzji. Zamiast obietnicy skuteczności zaproponuj korektę materiału oraz ponowną niezależną ocenę. Nie używamy rzeczywistych danych.
+
+[H5P: cztery pola wiarygodności AI](102_1_technologie_cyfrowe_cztery_pola_weryfikacji.h5p) — cztery klikalne pola, wybór etapów, animacja GIF i trzy zadania z odpowiedziami oraz indywidualnymi objaśnieniami. Alternatywa tekstowa: AI7–AI12. Pakiet content-only, renderowanie, dostępność i import Moodle pozostają do sprawdzenia.
+
 ## Bibliografia
 
 1. WHO. Ethics and governance of artificial intelligence for health: Guidance on large multi-modal models. ISBN 9789240084759. https://www.who.int/publications/i/item/9789240084759
@@ -99,5 +118,7 @@ Po 0–2 pkt za określenie celu, ochronę danych, weryfikację źródeł, inter
 3. Medical Device Coordination Group. MDCG 2019-11 Rev.1 – Guidance on Qualification and Classification of Software. 2025. https://health.ec.europa.eu/system/files/2025-06/mdcg_2019_11_en.pdf
 4. Rozporządzenie (UE) 2024/1689 (AI Act). https://eur-lex.europa.eu/eli/reg/2024/1689
 5. Rozporządzenie (UE) 2026/1744. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601744
+
+6. WHO Regional Office for Europe. [Health data governance in the age of artificial intelligence: policy imperatives for the WHO European Region](https://www.who.int/europe/publications/i/item/WHO-EURO-2025-11462-51234-78079). 20.03.2025, EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji rycin; ćwiczenia i grafika autorskie.
 
 Status: praktyczny szkic do recenzji, aktualnej oceny prawnej i próbnego importu Moodle. Nie testowano na danych pacjentów i nie wdrażano oprogramowania.
