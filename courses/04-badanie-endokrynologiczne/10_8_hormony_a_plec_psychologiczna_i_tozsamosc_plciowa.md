@@ -142,6 +142,21 @@ Bennecke i współautorzy [13] analizowali preferencje dotyczące terminów uży
 
 W osobnym fikcyjnym modelu 20 kart zawiera 10 preferencji określonego terminu, sześć odpowiedzi neutralnych i cztery odmienne preferencje. Połączona kategoria to 16/20 = 80%, lecz jawna preferencja to 10/20 = 50%. Nie są to dane publikacji [13]. Zachowaj różnicę między kategoriami i nie odtwarzaj kwestionariusza. H5P pozostaje powiązany; nie oceniamy rzeczywistych osób.
 
+## 11. Pracownia H. Reprezentatywność wyników dobrostanu psychicznego
+
+De Vries i współautorzy [14] wykorzystali dane dsd-LIFE, analizując 1022 spośród 1040 uczestników. W publikacji podano 36% udziału zaproszonych osób; odsetek różnił się między państwami. Autorzy wyłączyli 18 osób z analiz charakterystycznych dla grup rozpoznań, aby porównać te grupy z normami odniesienia według płci. Nie jest to informacja o błędności lub mniejszej wartości wypowiedzi wyłączonych osób. Porównanie wyników HADS wykorzystało dane 20 992 pracujących osób z Francji, a nie równolegle rekrutowaną, dopasowaną indywidualnie grupę kontrolną. Kontekst zatrudnienia, kraju i doboru próby należy zachować w notatce metodologicznej.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| DSD25 | 36% uczestnictwa nazwano częstością problemu zdrowotnego. | To udział zaproszonych, którzy wzięli udział w projekcie. |
+| DSD26 | 18 wyłączonych osób uznano za osoby bez potrzeb. | Nie można przypisać im wyniku ani potrzeby na podstawie wyłączenia. |
+| DSD27 | 1022 i 1040 zsumowano jako dwa badania. | Zachować relację podzbioru do całej kohorty. |
+| DSD28 | Francuskie dane pracowników uznano za idealnie dopasowaną próbę kontrolną. | Wskazać pochodzenie i możliwą nieporównywalność. |
+| DSD29 | Wynik HADS zamieniono na rozpoznanie kliniczne. | Zachować charakter miary samoopisowej. |
+| DSD30 | Osoba zgłasza potrzebę wsparcia, a raport przywołuje wyłącznie statystykę. | Uznawać indywidualną relację niezależnie od średniej. |
+
+Rachunek: 18/1040 to około 1,7%; 1022/1040 to około 98,3%. Odsetki dotyczą doboru do opisanej analizy, nie rozpowszechnienia tożsamości ani trudności psychicznych. Dwie osoby przygotowują krótką metrykę źródła i ograniczeń; trzecia sprawdza, czy pozostawiono miejsce na indywidualne preferencje i prywatność. Nie odtwarzamy narzędzi przesiewowych, nie badamy uczestników, nie proponujemy leczenia ani ujawniania informacji bez zgody.
+
 ## Bibliografia
 
 1. WHO. [Gender and health](https://www.who.int/news-room/questions-and-answers/item/gender-and-health).
@@ -161,5 +176,7 @@ W osobnym fikcyjnym modelu 20 kart zawiera 10 preferencji określonego terminu, 
 12. Bennecke E, Thyen U, Grüters A, Lux A, Köhler B. Health-related quality of life and psychological well-being in adults with differences/disorders of sex development. Clin Endocrinol (Oxf). 2017;86(4):634–643. [PMID 28005277](https://pubmed.ncbi.nlm.nih.gov/28005277/), doi:10.1111/cen.13296. EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego bez reprodukcji narzędzi.
 
 13. Bennecke E, Köhler B, Röhle R, et al. Disorders or Differences of Sex Development? Views of Affected Individuals on DSD Terminology. J Sex Res. 2021;58(4):522–531. [PMID 31985272](https://pubmed.ncbi.nlm.nih.gov/31985272/), doi:10.1080/00224499.2019.1703130. [Amsterdam UMC — abstrakt autorów](https://pure.amsterdamumc.nl/en/publications/disorders-or-differences-of-sex-development-views-of-affected-ind/), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji.
+
+14. de Vries ALC, Roehle R, Marshall L, et al. Mental Health of a Large Group of Adults With Disorders of Sex Development in Six European Countries. Psychosom Med. 2019;81(7):629–640. doi:10.1097/PSY.0000000000000718. [Pełny artykuł](https://pmc.ncbi.nlm.nih.gov/articles/PMC6727927/), EN, odczyt 29.12.2026. Kolejna analiza tej samej kohorty dsd-LIFE.
 
 Źródła 9–10 zweryfikowane 29.12.2026; są to odsyłacze do publikacji, nie kopie ilustracji. Pozostałe źródła sprawdzone 24.12.2026. Materiał wymaga niezależnej recenzji. Aktualne warunki prawne i kliniczne muszą zostać zweryfikowane przed zastosowaniem w opiece nad konkretną osobą.
