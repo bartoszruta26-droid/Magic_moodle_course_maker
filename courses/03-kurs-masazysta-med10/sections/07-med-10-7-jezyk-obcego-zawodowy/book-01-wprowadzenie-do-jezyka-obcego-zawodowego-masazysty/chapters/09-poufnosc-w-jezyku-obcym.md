@@ -108,6 +108,23 @@ Artykuł 12 ust. 1 RODO [6] wymaga odpowiedniej formy informacji dotyczących pr
 
 W fikcyjnym zestawie 24 komunikatów 18 ma jasny cel, 16 wskazuje dalszy kontakt, 12 spełnia oba kryteria. Oba: 50%; tylko cel: sześć; tylko kontakt: cztery; żadne: dwa. Wynik nie dowodzi zgodności z RODO. W parach przeredagujcie dwa komunikaty, a następnie odtwórzcie ich sens w drugim języku bez udostępniania jakichkolwiek danych osobowych. Osoba oceniająca sprawdza poprawność językową i zachowanie pierwotnego zakresu, a nie deklarowaną zgodę. H5P pozostaje powiązany.
 
+## 9. Stacja G. Informacja przy pozyskiwaniu danych
+
+Art. 13 RODO [7] określa obowiązek informacyjny administratora w sytuacji, gdy pozyskuje dane od osoby, której dotyczą. Wśród wymaganych informacji są określenie administratora, jego dane kontaktowe, cele przetwarzania i podstawa prawna oraz dalsze informacje wskazane w przepisie. Jeżeli dane pozyskiwane są z innego źródła, zakres obowiązku rozpatruje się według art. 14, z uwzględnieniem jego warunków i wyjątków. W języku zawodowym nie należy utożsamiać terminu *controller* z każdą osobą, która przypadkowo obsługuje dokument, ani *privacy notice* z formularzem zgody. Ćwiczenie polega na przygotowaniu zrozumiałego objaśnienia fikcyjnych informacji; nie tworzymy klauzuli gotowej do wdrożenia w placówce, nie ustalamy podstaw przetwarzania i nie zbieramy danych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa EN / PL |
+|---|---|---|
+| CF31 | W treści nie wskazano administratora. | Identify the controller and the relevant contact details. / Wskaż administratora i właściwe dane kontaktowe. |
+| CF32 | Tłumaczenie pomija opis celu. | Please retain the stated purpose in both versions. / Proszę zachować wskazany cel w obu wersjach. |
+| CF33 | Informację nazwano zgodą. | A privacy notice explains processing; it is not necessarily a consent form. / Informacja wyjaśnia przetwarzanie; nie musi być formularzem zgody. |
+| CF34 | Nie wiadomo, skąd pozyskano informacje. | The source of the information has not been established. / Pochodzenie informacji nie zostało ustalone. |
+| CF35 | Pracownik został nazwany administratorem bez ustalenia roli. | We need to verify who is responsible for determining the processing. / Musimy ustalić, kto odpowiada za określenie przetwarzania. |
+| CF36 | Przeczytanie informacji uznano za akceptację dowolnego celu. | Reading the notice does not authorise additional purposes. / Przeczytanie informacji nie upoważnia do dodatkowych celów. |
+
+### Stacja G2. Kontrola dwóch wersji
+
+W 20 fikcyjnych tekstach 15 wskazuje administratora, 14 określa cel, a 11 oba pola. Oba: 55%; tylko administrator: cztery; tylko cel: trzy; żadne: dwa. Wynik nie dowodzi kompletności obowiązku informacyjnego. Przygotuj dwie wersje językowe jednego fragmentu i zaznacz brakujące fakty. Nie wprowadzaj rzeczywistych danych do translatora. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji), PL.
@@ -120,6 +137,8 @@ W fikcyjnym zestawie 24 komunikatów 18 ma jasny cel, 16 wskazuje dalszy kontakt
 5. EUR-Lex. [RODO, art. 15–16, EN](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32016R0679#page=43), zestawienie PL/EN [3]. Odczyt 29.12.2026; dialogi autorskie, recenzja prawna otwarta.
 
 6. EUR-Lex. [RODO, art. 12 ust. 1, EN](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32016R0679#page=39), zestawienie PL/EN [3]. Odczyt 29.12.2026, dialogi i ćwiczenia autorskie; recenzja prawna otwarta.
+
+7. EUR-Lex. [RODO, art. 13–14](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/), EN, porównanie z wersją PL [3], odczyt 29.12.2026. Dialogi autorskie; recenzja prawna otwarta.
 
 Zastąpiono ogólny szablon zabiegowy materiałem adekwatnym do tytułu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
