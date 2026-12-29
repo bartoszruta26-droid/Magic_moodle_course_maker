@@ -151,6 +151,25 @@ Johnson i wsp. [8] opisali właściwości mechaniczne ludzkiego więzadła rzepk
 
 W abstrakcyjnym modelu A stan początkowy opisano liczbą 10, a późniejszy 8; w B wartości wynoszą 5 i 4. W obu przypadkach względny spadek to 20%, choć różnice bezwzględne wynoszą 2 oraz 1. Dane nie opisują ludzkich tkanek. Zapisz jednostkę umowną, punkt odniesienia i czas obserwacji, jeżeli jest znany. Bez czasu nie można porównywać dynamiki obu procesów. H5P pozostaje powiązany.
 
+## 3.6.10. Pracownia M. Model mechaniczny i więcej niż jedna zmienna
+
+Klahr i wsp. [9] porównali trzy modele zachowania ścięgien zależnego od czasu: lepkosprężysty, porosprężysty i porolepkosprężysty. W analizowanym projekcie tylko trzeci model pozwolił opisać zarówno obserwowaną odpowiedź siłową, jak i zmiany objętości próbek. Właściwości fazy płynnej i stałej mogą różnie wnosić wkład w obserwowane zjawiska. Dopasowanie jednej zmiennej nie gwarantuje prawidłowego opisu innej, nawet gdy pomiary pochodzą z tego samego doświadczenia. Wniosek autorów dotyczy określonej charakterystyki materiałowej i porównania trzech modeli, nie wszystkich możliwych modeli tkanek ani wyniku leczenia. Nie kopiujemy doświadczenia, nie określamy parametrów materiałowych dla człowieka i nie planujemy obciążeń klinicznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OT43 | Dobry opis siły nazwano dowodem poprawnego opisu objętości. | Oceniaj każdą wielkość osobno. |
+| OT44 | Wynik porównania trzech modeli przedstawiono jako ocenę wszystkich modeli. | Ogranicz wniosek do zakresu analizy. |
+| OT45 | Właściwości fazy płynnej i stałej utożsamiono w jednej kolumnie. | Zachowaj definicje i wkład poszczególnych składników. |
+| OT46 | Wynik dopasowania nazwano niezależną walidacją. | Rozdziel kalibrację i sprawdzanie na niezależnych danych. |
+| OT47 | Próbkę materiału utożsamiono z całym organizmem. | Uwzględnij poziom modelowania. |
+| OT48 | Parametr modelu nazwano zaleceniem obciążania. | Nie wyznaczamy zastosowań klinicznych z takiej analizy. |
+
+### Stacja N. Dwie obserwacje i błąd modelu
+
+W abstrakcyjnym modelu, niezwiązanym z tkankami, wartości zaobserwowane dla dwóch osobnych wielkości to 10 i 20 w jednostkach umownych. Model A przewiduje 9 i 12, model B 8 i 19. Błędy bezwzględne A: 1 i 8; B: 2 i 1. Pierwszy model ma mniejszy błąd dla pierwszej zmiennej, drugi dla drugiej. Nie wolno sumować wartości błędów różnych wielkości bez uzgodnienia jednostek, skali i kryterium porównania. Jeżeli w dodatkowym modelu wszystkie miary są znormalizowane według jawnej reguły, można rozważyć ich agregację, zachowując wyniki jednostkowe. Wskaż także, czy dane użyte do dopasowania i oceny były niezależne. Jeżeli nie ma informacji o podziale próby, oznacz to jako niewiadome.
+
+Sporządź krótką metrykę zawierającą nazwę modelu, zmienną, sposób jej zdefiniowania, źródło danych oraz zakres porównania. Rejestruj nieporównywalność zamiast przypisywać wynik korzystniejszemu modelowi tylko na podstawie jednej liczby. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. OpenStax. [University Physics Volume 1, 12.3 Stress, Strain, and Elastic Modulus](https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus), EN.
@@ -167,3 +186,5 @@ W abstrakcyjnym modelu A stan początkowy opisano liczbą 10, a późniejszy 8; 
 7. Götschi T, Snedeker JG, Fitze DP, et al. Three-dimensional mapping of ultrasound-derived skeletal muscle shear wave velocity. Front Bioeng Biotechnol. 2023;11:1330301. [PMID 38179131](https://pubmed.ncbi.nlm.nih.gov/38179131/), doi:10.3389/fbioe.2023.1330301. EN, abstrakt odczytano 29.12.2026.
 
 8. Johnson GA, Tramaglini DM, Levine RE, et al. Tensile and viscoelastic properties of human patellar tendon. J Orthop Res. 1994;12(6):796–803. [PMID 7983555](https://pubmed.ncbi.nlm.nih.gov/7983555/), doi:10.1002/jor.1100120607. EN, abstrakt odczytano 29.12.2026.
+
+9. Klahr B, Lanzendorf JZ, Thiesen JLM, et al. On the contribution of solid and fluid behavior to the modeling of the time-dependent mechanics of tendons under semi-confined compression. J Mech Behav Biomed Mater. 2023;148:106220. [PMID 37944227](https://pubmed.ncbi.nlm.nih.gov/37944227/), doi:10.1016/j.jmbbm.2023.106220, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez odtwarzania procedur; recenzja kliniczna otwarta.
