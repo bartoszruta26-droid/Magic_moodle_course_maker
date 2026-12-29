@@ -150,6 +150,21 @@ Dla trzech pełnych par średnia różnica wynosi 2 j.u.; średnia różnica bez
 
 Zadanie końcowe: napisz dwie wersje raportu, jedną dla osoby analizującej dokumentację, drugą dla ucznia. Każda zawiera liczbę pełnych par, jednostkę, niepewność i granicę wniosku. Nie oceniamy rzeczywistych osób, nie wykonujemy prób postawy ani nie interpretujemy indywidualnej sprawności. Zachowujemy istniejący H5P.
 
+## Pracownia I. Pojedynczy pomiar i średnia powtórzeń
+
+W badaniu odtwarzalności przenośnej platformy [7] autorzy uzyskali dla pojedynczych pomiarów ICC od 0,06 do 0,53. Rozpatrywali również średnie z wielu zapisów; liczba powtórzeń związana z uzyskaniem przyjętego progu odtwarzalności różniła się zależnie od analizowanej zmiennej. To wynik określonego urządzenia, modelu statystycznego i badanych warunków, nie uniwersalny protokół badania postawy. Nie należy przenosić liczby pomiarów ani kryterium ICC na inny przyrząd lub populację. Wynik obliczony dla średniej kilku powtórzeń nie może być automatycznie przypisany pojedynczemu wynikowi. Przy analizie dokumentu trzeba podać typ statystyki, metodę agregacji i liczbę dostępnych obserwacji. Nie wykonujemy żadnych prób ruchowych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| SM37 | ICC średniej przypisano pojedynczemu odczytowi platformy. | Zachować jednostkę analizy i sposób agregacji. |
+| SM38 | 0,53 przedstawiono jako 53% trafnych rozpoznań. | Rozróżnić odtwarzalność i trafność. |
+| SM39 | Próg przyjęty w badaniu uznano za normę kliniczną. | Zachować cel metodologiczny, nie klasyfikować osoby. |
+| SM40 | Dwa urządzenia uznano za identyczne bez porównania. | Sprawdzić model i warunki odniesienia. |
+| SM41 | Średnią kilku danych obliczono po zamianie braków na zero. | Oznaczyć brak i mianownik dostępnych danych. |
+| SM42 | Zwiększoną odtwarzalność nazwano dowodem poprawy sprawności. | Rozdziel miarę statystyczną od wyniku klinicznego. |
+
+Model A: 4, 6, 8 jednostek umownych, średnia = 6. Model B: 6, brak, 8; średnia dostępnych = 7, kompletność 2/3. Nie jest to dowód, że drugi wynik oznacza zmianę stanu. Przygotuj dwie metryki z jednostką, liczbą zapisów, zakresem obliczenia oraz niewiadomą. H5P pozostaje powiązany; żadnych badań na uczestnikach ani zaleceń treningowych.
+
 ## Bibliografia
 
 1. Panjabi MM. The stabilizing system of the spine. Part I. Function, dysfunction, adaptation, and enhancement. J Spinal Disord. 1992;5(4):383–389. [PMID 1490034](https://pubmed.ncbi.nlm.nih.gov/1490034/), [DOI](https://doi.org/10.1097/00002517-199212000-00001).
@@ -162,5 +177,7 @@ Zadanie końcowe: napisz dwie wersje raportu, jedną dla osoby analizującej dok
 5. Takacs J, Carpenter MG, Garland SJ, Hunt MA. Test re-test reliability of centre of pressure measures during standing balance in individuals with knee osteoarthritis. Gait Posture. 2014;40(1):270–273. [PMID 24746407](https://pubmed.ncbi.nlm.nih.gov/24746407/), doi:10.1016/j.gaitpost.2014.03.016. EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego bez reprodukcji procedur.
 
 6. Dobberke J, Baritello O, Hadzic M, Völler H, Eichler S, Salzwedel A. Test-retest reliability of center of pressure measures for postural control assessment in older cardiac patients. Gait Posture. 2022;92:359–363. [PMID 34920361](https://pubmed.ncbi.nlm.nih.gov/34920361/), doi:10.1016/j.gaitpost.2021.12.011. EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji procedury.
+
+7. The reliability of a portable clinical force plate used for the assessment of static postural control: repeated measures reliability study. Chiropr Man Therap. 2012;20:14. [PMID 22620678](https://pubmed.ncbi.nlm.nih.gov/22620678/), [pełny artykuł](https://pmc.ncbi.nlm.nih.gov/articles/PMC3502132/). EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego.
 
 EN, źródła 1–2 odczytane 29.12.2026, odsyłacze do źródeł bez reprodukcji procedur, ilustracji lub dokumentów. Recenzja i Moodle pozostają otwarte.
