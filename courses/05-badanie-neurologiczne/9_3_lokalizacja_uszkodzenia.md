@@ -1325,3 +1325,21 @@ Lokalizacja uszkodzenia jest jednym z najważniejszych etapów badania neurologi
 Właściwa lokalizacja nie polega na szybkim przypisaniu objawu do nazwy choroby. Polega na uczciwym określeniu tego, co wynika z badania, czego jeszcze nie wiadomo i jakie działanie jest potrzebne, aby zmniejszyć niepewność. Takie postępowanie chroni pacjenta przed pochopnym rozpoznaniem, pomaga zespołowi medycznemu podejmować racjonalne decyzje i sprzyja ciągłości opieki.
 
 **Najważniejsza reguła praktyczna:** najpierw ustal wzorzec, następnie lokalizację, potem mechanizm i etiologię; w każdym etapie zachowuj krytycyzm, dokumentuj ograniczenia i reaguj natychmiast na objawy alarmowe.
+
+
+## 24. Pracownia porównania hipotezy klinicznej z opisem obrazowym
+
+W badaniu [21] analizowano 137 osób z łagodnym zespołem udarowym i ostrym ogniskiem niedokrwienia widocznym w DWI. W grupie 93 osób z klinicznym zespołem korowym 21 miało w obrazowaniu ognisko lakunarne, a pośród 44 osób z zespołem lakunarnym u siedmiu opisano ognisko korowe. Liczebności pokazują rozbieżności w klasyfikacji kliniczno-obrazowej w tej określonej próbie. Nie dowodzą, że jedna metoda jest zawsze bezbłędna ani że można przewidywać indywidualny wynik na podstawie tych odsetków. W praktyce lokalizacyjna hipoteza nie jest tożsama z opisem struktury, a zakres porównania wymaga uzgodnienia z właściwym specjalistą. Pracownia nie służy klasyfikowaniu rzeczywistych pacjentów; nie wykonujemy badania, nie interpretujemy obrazów i nie podejmujemy decyzji o leczeniu. Przy nagłych rzeczywistych objawach alarmowych potrzebna jest pilna pomoc, a nie samodzielna lokalizacja.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| LD1 | 21 osób podzielono przez 137, nazywając wynik udziałem w zespole korowym. | Użyć mianownika 93 dla wskazanej grupy. |
+| LD2 | 7/44 uznano za prawdopodobieństwo dla dowolnego pacjenta. | To udział w wybranej próbie. |
+| LD3 | Rozbieżność nazwana błędem osoby badanej. | Porównanie różnych sposobów klasyfikacji, nie ocena osoby. |
+| LD4 | Brak opisu obrazowego uznano za zgodność z hipotezą. | Oznaczyć brak danych. |
+| LD5 | Rozpoznanie anatomiczne uznano za rozpoznanie etiologii. | Oddzielić poziom, mechanizm i przyczynę. |
+| LD6 | Pilność odroczono do pełnego uzgodnienia lokalizacji. | Nie opóźniać właściwej pomocy. |
+
+21/93 = 22,6%; 7/44 = 15,9%; 28/137 = 20,4%. Ostatni wynik dotyczy obu wymienionych rozbieżności łącznie, nie jest średnią arytmetyczną odsetków dwóch grup. Uczestnik zapisuje fikcyjny raport z odrębnymi polami: opis kliniczny, opis obrazowy, status uzgodnienia oraz zakres niepewności. Nie wpisuje diagnoz osobom. Istniejąca interaktywna mapa H5P pozostaje powiązana.
+
+21. [Associations of clinical stroke misclassification ('clinical-imaging dissociation') in acute ischemic stroke](https://pubmed.ncbi.nlm.nih.gov/20173323/), PMID 20173323, EN, abstrakt odczytano 29.12.2026. Odsyłacz do badania, bez reprodukcji rycin. Niezależny przegląd neurologiczny i próba Moodle nadal wymagane.
