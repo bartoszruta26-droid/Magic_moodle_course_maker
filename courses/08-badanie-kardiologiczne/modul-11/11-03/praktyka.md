@@ -62,6 +62,23 @@ Badanie Narasimhy i wsp. [3] dotyczyło porównania przenośnego rejestratora sm
 34/38 ≈ 89,5%; 26/38 ≈ 68,4%; surowa różnica 21,1 p.p., nie wynik testu dla par. Uczestnik sporządza metrykę obu urządzeń, populacji, punktu końcowego i ograniczenia, bez rejestracji EKG na ludziach.
 
 
+
+## Stacja F. Skierowanie, dopasowanie i zakończenie obserwacji
+
+W raporcie pierwszego roku poradni SPACC [4], obejmującym okres od lipca 2019 do lipca 2020 r., skierowano 290 osób, a pełną diagnostykę w ramach opisanego procesu przeszło 220. W tym samym raporcie odnotowano odrębną liczebność 237 osób związanych z zastosowaniem urządzenia; u 17 z nich rozpoznano przyczynę kardiologiczną. Nie mieszamy tych mianowników. Ponieważ wcześniejszy raport [2] dotyczył początkowej działalności tej poradni, okresy obserwacji częściowo się pokrywają i nie należy sumować liczebności jako dwóch niezależnych kohort. Raport nie jest randomizowanym porównaniem metod. Przydatność urządzenia zależy także od warunków jego używania, dostępu i preferencji osoby; nie wybieramy metody dla pacjenta na podstawie tych danych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RZ19 | 290 skierowań nazwano ukończonymi ocenami. | Zachowaj osobne etapy. |
+| RZ20 | 237 osób przypisano automatycznie do 220 pełnych ocen. | Sprawdź definicję każdego etapu. |
+| RZ21 | 17 rozpoznań przedstawiono jako odsetek wszystkich skierowanych bez podania mianownika. | Podaj odniesienie do 237 zgodnie z analizą. |
+| RZ22 | Dwa raporty tej samej poradni uznano za niezależne. | Zachowaj daty i wspólny kontekst. |
+| RZ23 | Brak dopasowania urządzenia uznano za brak dolegliwości. | Rozdziel dostęp i stan kliniczny. |
+| RZ24 | Pacjent z nagłymi objawami alarmowymi ma czekać na urządzenie. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc. |
+
+220/290 ≈ 75,9% pełnych ocen; 17/237 ≈ 7,2% w określonej grupie. To różne miary, nie indywidualna prognoza. Uczestnik przygotowuje neutralną metrykę etapu, potwierdzenia i niewiadomej. Bez badań i interpretacji rzeczywistych zapisów.
+
+
 [Plansza H5P](roznicowanie_objawow.h5p) — cztery klikalne pola, wybór etapów, animacja, trzy pytania decyzyjne. Alternatywa tekstowa: tabela RZ1–RZ6. Renderowanie i Moodle do sprawdzenia.
 
 ## Źródła
@@ -71,3 +88,5 @@ Badanie Narasimhy i wsp. [3] dotyczyło porównania przenośnego rejestratora sm
 2. Reed MJ, Muir A, Cullen J, et al. Establishing a Smartphone Ambulatory ECG Service for Patients Presenting to the Emergency Department with Pre-Syncope and Palpitations. Medicina. 2021;57(2):147. [PMID 33562066](https://pubmed.ncbi.nlm.nih.gov/33562066/), doi:10.3390/medicina57020147. EN, abstrakt badania pierwotnego odczytano 29.12.2026.
 
 3. Narasimha D, Hanna N, Beck H, et al. Validation of a smartphone-based event recorder for arrhythmia detection. Pacing Clin Electrophysiol. 2018;41(5):487–494. [PMID 29493801](https://pubmed.ncbi.nlm.nih.gov/29493801/). EN, abstrakt odczytano 29.12.2026; pełny tekst do sprawdzenia w zakresie powyższej rozbieżności.
+
+4. Cullen J, Reed MJ, Muir A, et al. Experience of a smartphone ambulatory ECG clinic for emergency department patients with palpitation: a single-centre cohort study. Eur J Emerg Med. 2021;28(6):463–468. [PMID 34406135](https://pubmed.ncbi.nlm.nih.gov/34406135/), [wersja autorska, wyniki](https://www.research.ed.ac.uk/files/226215080/EJEM_final_accepted_version.pdf#page=11). EN, odczyt 29.12.2026.
