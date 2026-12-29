@@ -130,7 +130,7 @@ W osobnej analizie Singh i wsp. [7] dotyczącej czterech wybranych rodzajów wyn
 
 ## 8.4. Pracownia G. Poprawność transmisji i kompletność wyniku
 
-Perrotta i Karcher [8] w badaniu Q-Probes oceniali wyniki 16 różnych rodzajów badań laboratoryjnych i patomorfologicznych w elektronicznej dokumentacji 45 instytucji. W abstrakcie poprawność transmisji określono na podstawie 1052 z 1059 wyników (ponad 99,3%), a kompletność wszystkich wymaganych elementów na podstawie 732 z 1051 (69,6%). Nie są to dwa odsetki tej samej cechy ani identyczne mianowniki. Zapis dotyczący formatowania zawiera rozbieżność: 90,9% przy podanym liczniku 98 i mianowniku 1010; 98/1010 daje około 9,7%. Przed cytowaniem tej proporcji należy sprawdzić pełny tekst lub sprostowanie. Nie korygujemy domyślnie liczebności. Dane obejmują różne rodzaje badań, nie tylko pulmonologiczne; poprawne przekazanie liczby nie dowodzi poprawności klinicznej oceny albo zakończenia obiegu informacji.
+Perrotta i Karcher [8] w badaniu Q-Probes oceniali wyniki 16 różnych rodzajów badań laboratoryjnych i patomorfologicznych w elektronicznej dokumentacji 45 instytucji. W abstrakcie poprawność transmisji określono na podstawie 1052 z 1059 wyników (ponad 99,3%), a kompletność wszystkich wymaganych elementów na podstawie 732 z 1051 (69,6%). Nie są to dwa odsetki tej samej cechy ani identyczne mianowniki. Zapis dotyczący formatowania zawiera rozbieżność: 90,9% przy podanym liczniku 98 i mianowniku 1010; 98/1010 daje około 9,7%. W pełnym tekście podano 918/1010, co wyjaśnia rozbieżność arytmetyczną (zob. pracownia H i źródło [9]). Nie zastępujemy po cichu liczebności z abstraktu. Dane obejmują różne rodzaje badań, nie tylko pulmonologiczne; poprawne przekazanie liczby nie dowodzi poprawności klinicznej oceny albo zakończenia obiegu informacji.
 
 | Karta | Modelowy materiał | Odpowiedź wzorcowa |
 |---|---|---|
@@ -142,6 +142,21 @@ Perrotta i Karcher [8] w badaniu Q-Probes oceniali wyniki 16 różnych rodzajów
 | IW24 | Alarmowy wynik ma czekać na ćwiczenie audytu. | W realnym zagrożeniu natychmiastowa pomoc ma pierwszeństwo. |
 
 W modelu 20 kart 18 ma poprawnie przeniesioną wartość, 13 komplet pól, 12 oba. Oba: 60%; tylko wartość: sześć; tylko kompletność: jedna; brak obu: jedna. To fikcyjny audyt dokumentów, bez rozpoznawania przyczyn i interpretowania rzeczywistych badań. H5P pozostaje powiązany.
+
+## 8.5. Pracownia H. Rozbieżność między abstraktem i pełnym opisem wyników
+
+W pełnym tekście pracy Perrotty i Karchera [9], sekcja Results, Performance Indicators, odczytano licznik 918 spośród 1010 wyników odpowiednio sformatowanych. Jest on zgodny arytmetycznie z podanym odsetkiem 90,9% (918/1010 ≈ 90,89%). Abstrakt tej samej publikacji nadal zawiera licznik 98. Nie traktujemy zmiany jako osobnego badania ani nie przypisujemy autorom wydania formalnego sprostowania, którego nie potwierdzono. Przy cytowaniu rozbieżności wskazujemy oba miejsca i jasno opisujemy, dlaczego cytowany licznik pochodzi z pełnego tekstu. Tabela 1 przedstawia także rozkłady wartości na poziomie instytucji: mediana kompletności wyniosła 92,9%, podczas gdy agregat wszystkich sprawdzanych wyników to 69,6%. Te miary odpowiadają różnym celom; nie jest to kolejna sprzeczność arytmetyczna.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| IW25 | Licznik z abstraktu cicho zastąpiono odczytanym w pełnym tekście. | Zapisz oba źródła i uzasadnienie wyboru. |
+| IW26 | Ustalono, że pełny tekst zgadza się arytmetycznie, więc uznano wszystkie dane za bezbłędne. | Zakres kontroli dotyczy jednej proporcji. |
+| IW27 | Mediana wskaźników instytucji została nazwana wynikiem wszystkich kart. | Rozdziel miarę agregacji. |
+| IW28 | Tekst pierwotny i jego kopię w bazie policzono jako dwa badania. | Zachowaj identyfikator wspólnej publikacji. |
+| IW29 | Czytelny raport nazwano dowodem rzeczywistej reakcji klinicznej. | Oddziel format, odbiór i dalsze działania. |
+| IW30 | W modelu pilny kontakt czeka na sprawdzenie bibliografii. | W realnym zagrożeniu natychmiast wezwać pomoc 112/999. |
+
+Fikcyjne instytucje A i B mają po 10 i 90 raportów, z czego kompletnych jest odpowiednio 10 i 45. Średnia dwóch wskaźników instytucjonalnych to (100% + 50%)/2 = 75%, natomiast łączny udział kompletnych raportów 55/100 = 55%. Uczestnik zapisuje mianowniki i zakres wniosku. H5P pozostaje powiązany.
 
 ## 9. Źródła
 
@@ -156,6 +171,8 @@ W modelu 20 kart 18 ma poprawnie przeniesioną wartość, 13 komplet pól, 12 ob
 
 7. Singh H, Thomas EJ, Sittig DF, et al. Notification of abnormal lab test results in an electronic medical record: do any safety concerns remain? Am J Med. 2010;123(3):238–244. [PMID 20193832](https://pubmed.ncbi.nlm.nih.gov/20193832/), EN, abstrakt odczytano 29.12.2026.
 
-8. Perrotta PL, Karcher DS. Validating Laboratory Results in Electronic Health Records: A College of American Pathologists Q-Probes Study. Arch Pathol Lab Med. 2016;140:926–931. [PMID 27575266](https://pubmed.ncbi.nlm.nih.gov/27575266/), EN, abstrakt odczytano 29.12.2026; rozbieżność w proporcji formatowania wymaga weryfikacji pełnego tekstu.
+8. Perrotta PL, Karcher DS. Validating Laboratory Results in Electronic Health Records: A College of American Pathologists Q-Probes Study. Arch Pathol Lab Med. 2016;140:926–931. [PMID 27575266](https://pubmed.ncbi.nlm.nih.gov/27575266/), EN, abstrakt odczytano 29.12.2026; rozbieżność w abstrakcie; licznik pełnego tekstu zweryfikowano w [9].
+
+9. Perrotta PL, Karcher DS. [Pełny tekst PMC5513146, Results: Performance Indicators i tabela 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC5513146/), EN, odczyt 29.12.2026. Ta sama publikacja co [8]; licznik 918/1010 potwierdzono w treści, nie w abstrakcie.
 
 Dostęp: 24 i 29.12.2026. Do recenzji klinicznej i walidacji importu Moodle.
