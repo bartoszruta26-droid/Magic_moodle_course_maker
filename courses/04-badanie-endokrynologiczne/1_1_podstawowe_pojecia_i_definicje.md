@@ -846,3 +846,23 @@ Uczestnik wybiera po jednej karcie dotyczącej stężenia i odpowiedzi, wskazuje
 [H5P: sygnał hormonalny i odpowiedź](h5p/01_01_sygnal_i_odpowiedz.h5p) (640443 B) zawiera klikalną mapę czterech pojęć, cztery wybierane grafiki schematyczne, animację GIF sygnału przemieszczającego się od źródła do receptora i wyodrębnionego symbolu odpowiedzi (4 klatki, 3,2 s, bez zapętlenia), trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: wydzielanie → transport → rozpoznanie przez swoisty receptor → mechanizmy odpowiedzi. Grafika nie przedstawia przejścia hormonu do wnętrza komórki w każdym szlaku, jego kinetyki ani ilościowego pomiaru efektu. Pakiet content-only wymaga bibliotek z manifestu; sprawdzono strukturę, nie renderer, dostępność interakcji ani import Moodle. Pracownia do recenzji klinicznej i dydaktycznej.
 
 Źródła uzupełniające (EN, odczyt 26.12.2026): [OpenStax §17.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones) oraz [Endotext – receptor insulinowy](https://www.ncbi.nlm.nih.gov/sites/books/NBK378978/). Odsyłacze wskazują materiały publicznie dostępne; nie kopiowano ich rycin.
+
+
+## 24. Warsztat: czas ekspozycji a liczba receptorów
+
+Historyczna praca Gavina i współautorów z 1974 r. [10] opisuje doświadczenie na hodowanych ludzkich limfocytach. Dłuższy kontakt z insuliną wiązał się ze spadkiem oznaczanej liczby receptorów, którego nie wyjaśniano jedynie czasowym zajęciem miejsc wiążących; w krótszym okresie takiego efektu nie zaobserwowano. Mechanizm regulacji w komórce docelowej jest odrębny od ilości wydzielanego hormonu. Badanie in vitro dostarcza mechanistycznego kontekstu, ale nie ustala na jego podstawie rozpoznania insulinooporności u pacjenta ani nie wyznacza wartości docelowych czy dawkowania.
+
+Uczestnik otrzymuje sześć kart zawierających umowne wartości. Wszystkie liczby w poniższej tabeli są fikcyjne i nie są wynikami badań autorów.
+
+| Karta | Model | Uzasadniona interpretacja |
+|---|---|---|
+| R1 | 100 receptorów, następnie 75 | Spadek liczby o 25%, nie o 25 punktów procentowych zajętości. |
+| R2 | 75 receptorów, następnie 100 | Wzrost względem 75 o 33,3%; inny mianownik niż R1. |
+| R3 | Zajętość 40% i 100 receptorów | 40 zajętych miejsc w uproszczonym modelu. |
+| R4 | Zajętość 40% i 75 receptorów | 30 zajętych miejsc, nie 40. |
+| R5 | Zmieniło się wiązanie, nie zmierzono liczby receptorów | Nie rozstrzygamy, czy zmieniła się liczba, czy właściwości wiązania. |
+| R6 | Oznaczenie wykonano w hodowli, brak wyniku klinicznego | Nie wnioskuj o stanie metabolicznym człowieka. |
+
+Zadanie końcowe: sporządź dwa zdania oddzielające obserwację od hipotezy. Oceń po jednym punkcie za poprawną wielkość i jawne ograniczenie dla każdej karty. Nie wykonujemy żadnych eksperymentów, pobrań ani ocen pacjentów; nie wykorzystujemy jednostek klinicznych w fikcyjnym modelu. Dotychczasowy H5P sygnału i odpowiedzi pozostaje użyteczną mapą pojęć.
+
+10. Gavin JR 3rd, Roth J, Neville DM Jr, de Meyts P, Buell DN. Insulin-dependent regulation of insulin receptor concentrations: a direct demonstration in cell culture. Proc Natl Acad Sci U S A. 1974;71(1):84–88. [PMID 4359334](https://pubmed.ncbi.nlm.nih.gov/4359334/), [PMCID PMC387937](https://pmc.ncbi.nlm.nih.gov/articles/PMC387937/). EN, odczyt abstraktu 29.12.2026; odsyłacz, nie reprodukcja rycin.
