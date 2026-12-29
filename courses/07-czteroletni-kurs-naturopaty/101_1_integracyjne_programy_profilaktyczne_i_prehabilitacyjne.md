@@ -78,11 +78,32 @@ Rejestr bezpieczeństwa powinien zawierać zdarzenie, datę, przerwanie aktywno�
 
 W parach przygotuj kartę dla jednego z przypadków, odegraj pięciominutową rozmowę wstępną i przekaż sprawę właściwemu członkowi zespołu. Obserwator ocenia 0–2 pkt w sześciu obszarach: cel i grupa; rozdzielenie profilaktyki od diagnostyki i prehabilitacji; dostępność; zakres kompetencji; mierniki; bezpieczeństwo. Roboczy próg 10/12, krytyczny błąd bezpieczeństwa wymaga powtórki niezależnie od punktów. Zapisz jedną zmianę na kolejny przebieg programu, osobę odpowiedzialną i termin sprawdzenia. Nie rozszerzaj zakresu bez ponownej oceny wykonalności i uprawnień.
 
+## 6A. Laboratorium EBM: dwa badania, dwa różne pytania
+
+Przygotuj dwie karty publikacji: PREHAB 2023 [4] oraz Carli i wsp. 2020 [5]. Porównuj cel, populację, interwencję, komparator i punkt końcowy, a nie sam rok publikacji. W drugim badaniu analizowano 110 osób starszych z osłabieniem związanym z kruchością, po 55 w grupie przygotowania przedoperacyjnego i rehabilitacji pooperacyjnej. Obie grupy objęto ścieżką przyspieszonego powrotu do zdrowia. Różnica skorygowanych średnich w Comprehensive Complications Index po 30 dniach wyniosła −3,2 (95% CI −11,8 do 5,3); nie wykazano różnicy w głównym wyniku. Nie oznacza to wykazania równoważności programów.
+
+| Karta | Zadanie | Oczekiwane rozumowanie |
+|---|---|---|
+| A | Porównaj komparatory | Standardowa opieka w PREHAB a aktywny program pooperacyjny u Carli; nie są to identyczne warunki. |
+| B | Odczytaj 120 randomizowanych i 110 analizowanych | 10 osób wyłączono po randomizacji; odsetek to 8,3%. Oceń przyczyny i możliwy wpływ, nie dopisuj im wyników. |
+| C | Odczytaj CI −11,8 do 5,3 | Przedział obejmuje zero; dane dopuszczają wyniki o różnych kierunkach. |
+| D | Zestaw CCI z odsetkiem ciężkich powikłań | Jednostki i definicje wyniku są różne; nie odejmuj tych wartości. |
+| E | Oceń transfer do promocji zdrowia | Populacja operowana różni się od zdrowych uczestników zajęć; nie wyprowadzaj uniwersalnej obietnicy. |
+| F | Przygotuj komunikat dla koordynatora | Wyniki nie uzasadniają samodzielnej zmiany przygotowania; potrzebne są informacje o dopasowaniu programu do osoby. |
+
+W parach sporządź dwuzdaniowy wniosek: co publikacja wykazała, czego nie rozstrzyga. Obserwator przyznaje punkt za jawny komparator, jednostkę, niepewność i granicę uogólnienia. Każde niedopowiedzenie uzupełnij przed przekazaniem notatki.
+
+### Interaktywna mapa H5P
+
+[Porównaj populację, komparator, wynik i niepewność](101_1_integracyjne_programy_profilaktyczne_i_prehabilitacyjne_porownanie_badan.h5p) — cztery aktywne obszary, animacja kolejności analizy, trzy pytania z informacją zwrotną. Alternatywa tekstowa: tabela A–F powyżej. Pakiet do testu importu, niepotwierdzony jeszcze w Moodle.
+
 ## 7. Bibliografia
 
 1. Pacjent.gov.pl. Program Moje Zdrowie [Internet; cyt. 24 XII 2026]. Dostępne: https://pacjent.gov.pl/program-moje-zdrowie/
 2. World Health Organization. WHO guidelines on physical activity and sedentary behaviour. Geneva: WHO; 2020. Dostępne: https://www.who.int/publications/i/item/9789240015128
 3. National Institute for Health and Care Excellence. Perioperative care in adults. NG180. 2020 [cyt. 24 XII 2026]. Dostępne: https://www.nice.org.uk/guidance/ng180/chapter/Recommendations
 4. Molenaar CJL, Minnella EM, Coca-Martinez M, et al. Effect of multimodal prehabilitation on reducing postoperative complications and enhancing functional capacity following colorectal cancer surgery: the PREHAB randomized clinical trial. JAMA Surg. 2023. Dostępne: https://jamanetwork.com/journals/jamasurgery/fullarticle/2803109
+
+5. Carli F, Bousquet-Dion G, Awasthi R, et al. Effect of multimodal prehabilitation vs postoperative rehabilitation on 30-day postoperative complications for frail patients undergoing resection of colorectal cancer: a randomized clinical trial. JAMA Surg. 2020;155(3):233–242. doi:10.1001/jamasurg.2019.5474. https://pmc.ncbi.nlm.nih.gov/articles/PMC6990653/
 
 Status: pierwsze praktyczne opracowanie podrozdziału 101.1; recenzja kliniczna i próba importu Moodle nadal wymagane.
