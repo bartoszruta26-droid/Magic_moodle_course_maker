@@ -89,6 +89,21 @@ KKK 1200–1209 [7] przedstawia jedność celebrowanego misterium Chrystusa oraz
 
 Opracuj dwie krótkie notatki o KKK i CCEO: cel, właściwe pojęcie, adresat oraz granica wniosku. Nie wydawaj decyzji o przynależności ani nie odgrywaj liturgii. Istniejący H5P pozostaje materiałem wspierającym.
 
+## 8. Pracownia F. Równa godność a koordynacja duszpasterska
+
+*Orientalium Ecclesiarum* nr 2–4 [2] przedstawia różnorodność tradycji jako zgodną z jednością Kościoła katolickiego. Nr 3 nie ustanawia pierwszeństwa wartości jednego obrządku nad drugim; nr 4 omawia troskę o wiernych różnych Kościołów i odpowiednią koordynację duszpasterską. Od niedostatku lokalnych możliwości nie wyprowadzamy wniosku, że dziedzictwo danej wspólnoty jest gorsze lub że należy je porzucić. Dokument soborowy wskazuje również na zachowanie własnej tradycji, w tym w kontekście pełnej komunii katolickiej, z uwzględnieniem kompetencji Stolicy Apostolskiej w sprawach szczególnych. Nie jest to instrukcja samodzielnego rozstrzygnięcia przynależności konkretnej osoby.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TB19 | Większa liczebność wspólnoty ma dowodzić wyższej godności jej obrządku. | Oddziel liczebność i zasadę równej godności. |
+| TB20 | Wspólnota nie dysponuje lokalnymi materiałami w swoim języku. | Rozpoznaj potrzebę organizacyjną, nie oceniaj tradycji. |
+| TB21 | Współpracę dwóch Kościołów nazwano automatycznym połączeniem ich struktur. | Rozróżnij koordynację i status kanoniczny. |
+| TB22 | Prywatna wypowiedź przedstawia decyzję o zmianie przynależności. | Wskaż granice kompetencji i potrzebę właściwego źródła. |
+| TB23 | Różnicę w tradycji nazwano przeszkodą we wspólnej katechezie o Chrystusie. | Zachowaj możliwość wspólnej lektury przy poszanowaniu różnic. |
+| TB24 | Wiadomość o dostępności spotkania przypisano każdej parafii. | Sprawdź adres, datę, wydawcę i zakres informacji. |
+
+Przygotuj dla fikcyjnej grupy dwa neutralne streszczenia: pierwsze o zasadzie teologicznej, drugie o konkretnej potrzebie organizacyjnej. Wskaż, co wynika z nr 2, co z nr 3 i co z nr 4. Nie utożsamiaj własnej propozycji organizacyjnej z decyzją kanoniczną. W przypadku braku informacji zapisz pytanie zamiast zgadywać. Nie pytamy uczestników o własną przynależność i nie podejmujemy czynności liturgicznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja 16.12.2026 PL](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), [EN](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html), pięć tradycji, równa godność Kościołów.
