@@ -6,7 +6,7 @@ Rozdział przedstawia kliniczne i laboratoryjne podejście do rozpoznawania zabu
 
 Opracowanie uwzględnia zalecenia Polskiego Towarzystwa Diabetologicznego (PTD) na 2026 r., Standards of Care in Diabetes American Diabetes Association (ADA) na 2026 r., dokumenty WHO, ISPAD oraz klasyczne zalecenia Endocrine Society dotyczące hipoglikemii u dorosłych. Poszczególne systemy wytycznych mogą różnić się szczegółami kryteriów, zwłaszcza w ciąży i w zakresie potwierdzania wyniku diagnostycznego. W praktyce należy stosować aktualny standard obowiązujący w danym kraju i ośrodku, a rozbieżności jawnie odnotowywać.
 
-Treść ma charakter dydaktyczny. Nie zastępuje indywidualnej oceny klinicznej, aktualnych wytycznych, lokalnych procedur ani konsultacji diabetologicznej, endokrynologicznej, pediatrycznej lub położniczej. Wartości progowe nie mogą być interpretowane bez uwzględnienia rodzaju materiału, metody oznaczenia, warunków pobrania, objawów, wieku, ciąży, chorób współistniejących i przyjmowanych leków.
+**Aktualizacja źródła 29.12.2026:** wydano ADA Standards of Care 2027; zob. uzupełnienie w §32 dotyczące rozbieżności wyników i odrębności monitorowania od rozpoznania. Pozostałe historyczne odwołania do wydania 2026 zachowano do pełnego audytu. Treść ma charakter dydaktyczny. Nie zastępuje indywidualnej oceny klinicznej, aktualnych wytycznych, lokalnych procedur ani konsultacji diabetologicznej, endokrynologicznej, pediatrycznej lub położniczej. Wartości progowe nie mogą być interpretowane bez uwzględnienia rodzaju materiału, metody oznaczenia, warunków pobrania, objawów, wieku, ciąży, chorób współistniejących i przyjmowanych leków.
 
 ## 1. Cele kształcenia
 
@@ -1250,3 +1250,24 @@ Diagnostyka zaburzeń gospodarki węglowodanowej wymaga oddzielenia trzech pyta�
 W diagnostyce hipoglikemii u osoby bez cukrzycy podstawą jest udokumentowanie triady Whipple’a. Jeśli triada jest spełniona, próbka krytyczna pozwala odróżnić mechanizm hiperinsulinemiczny od innych przyczyn. W podejrzeniu insulinoma najpierw potwierdza się biochemicznie endogenny hiperinsulinizm, a dopiero później lokalizuje zmianę. W każdym etapie należy wykluczać artefakty pomiarowe, uwzględniać leki i dbać o bezpieczeństwo pacjenta.
 
 Najważniejsza zasada dydaktyczna: **nie rozpoznawać choroby na podstawie pojedynczego, niewiarygodnego pomiaru i nie rozpoczynać kosztownej diagnostyki bez potwierdzenia mechanizmu klinicznego.**
+
+## 32. Pracownia dokumentacyjna: aktualizacja ADA 2027 i rozbieżne wyniki
+
+W rozdziale 2 standardu ADA 2027 [1] podkreślono, że HbA1c i pomiary glukozy laboratoryjnej opisują różne aspekty gospodarki glukozowej. W części dotyczącej potwierdzania rozpoznania odrębnie opisano niezgodne wyniki i potrzebę wyjaśnienia możliwych zakłóceń analitycznych. Dane CGM nie mają wystarczającego uzasadnienia jako samodzielna metoda przesiewu lub rozpoznawania cukrzycy i stanu przedcukrzycowego. Rozdział 6 [2] omawia zastosowania monitorowania, wskazując między innymi, że GMI wyliczany z danych CGM może różnić się od laboratoryjnej HbA1c. W kursie nie wybieramy testów, nie interpretujemy indywidualnych wyników klinicznych i nie ustalamy zmian leczenia.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| GL1 | W opisie podano liczbę bez rodzaju materiału. | Zachować niewiadomą, ustalić metrykę źródła. |
+| GL2 | GMI skopiowano do pola laboratoryjnej HbA1c. | Rozdzielić wskaźnik wyliczony i oznaczenie laboratoryjne. |
+| GL3 | Dwa wyniki powstały w różnych dniach i warunkach. | Zachować daty, metody i kontekst. |
+| GL4 | Rozbieżność nazwano dowodem złej obsługi urządzenia. | Nie przypisywać jej przyczyny bez właściwej oceny. |
+| GL5 | Wynik CGM przedstawiono jako potwierdzone rozpoznanie. | Rozróżnić monitorowanie i kryteria rozpoznania; wskazać kompetentną ocenę. |
+| GL6 | Fikcyjna karta dotyczy ciężkiego pogorszenia świadomości. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+W 20 papierowych rekordach 16 ma określoną metodę, 12 datę, dziesięć oba pola; oba 50%, tylko metoda 6, tylko data 2, brak obu 2. To kontrola dokumentacji. Nie wykonujemy badań, nie podajemy substancji ani nie zmieniamy leczenia.
+
+[Interaktywne H5P](h5p/06_11_cztery_pola_opisu_glikemii.h5p) — numerowana klikalna plansza, cztery etapy, GIF 3,2 s i trzy decyzje z merytorycznym feedbackiem; wspólny autorski szablon graficzny. Alternatywa: karty GL1–GL6. Pakiet content-only; recenzja, render i Moodle otwarte.
+
+Aktualizacja źródeł, 29.12.2026:
+1. ADA. [Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes), sekcja Confirming the Diagnosis, EN.
+2. ADA. [Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic), tabela 6.2, EN. Odsyłacze bez reprodukcji tabel i protokołów.
