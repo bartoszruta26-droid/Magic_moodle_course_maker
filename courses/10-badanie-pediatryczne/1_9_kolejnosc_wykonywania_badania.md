@@ -170,6 +170,25 @@ W rekomendacji NG204, punkty 1.5.11–1.5.13 [8], NICE omawia pomoc w przekazywa
 
 W 16 syntetycznych kartach 12 zawiera preferencję dziecka, 10 informację o dostępności wsparcia, osiem oba pola. Oba: 50%; tylko preferencja: 4; tylko dostępność: 2; żadnego: 2. W oddzielnym polu należy umieścić informację, czy pomoc została zaakceptowana. Nie wolno zakładać, że brak wpisu oznacza odmowę albo niepowodzenie. Wybierz dwie karty, oznacz źródło informacji i sformułuj neutralny zapis dla kolejnego pracownika. To ćwiczenie dokumentacyjne bez kontaktu z realnymi dziećmi. Zachowany H5P pozwala przećwiczyć kolejność etapów na modelowych danych.
 
+## 1.9.10. Pracownia J. Prywatność w rozmowie stacjonarnej i zdalnej
+
+W NG204, pkt 1.4.8–1.4.10 [9], NICE zwraca uwagę na ochronę prywatności i godności podczas rozmów, badań i opieki, a w przypadku tematów wrażliwych na odpowiednie warunki rozmowy. W kontakcie zdalnym istotne jest odrębne ustalenie możliwości swobodnego porozumiewania się. Fakt użycia słuchawek lub zamknięcia drzwi nie potwierdza sam przez się, że dziecko może mówić bez obaw. Preferowany czas i forma kontaktu mogą być różne na kolejnych etapach. Omawiając organizację kolejności badania, należy odróżniać przygotowanie otoczenia, przekazanie informacji, zgłoszoną potrzebę i decyzję właściwego personelu. Zalecenia brytyjskie nie zastępują polskich zasad dotyczących dokumentacji, zgody, poufności i ochrony małoletnich. Nie obiecujemy bezwzględnej tajemnicy w razie zagrożenia bezpieczeństwa; rzeczywiste przypadki podlegają właściwym procedurom.
+
+### Stacja J1. Organizacja przestrzeni i kontaktu
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| KB43 | Fikcyjna rozmowa o wrażliwym temacie jest słyszalna z poczekalni. | Wskazać potrzebę właściwego miejsca, bez omawiania treści publicznie. |
+| KB44 | W opisie wideo nie wiadomo, kto znajduje się poza kadrem. | Zachować niewiadomą; nie uznawać kontroli prywatności za wykonaną. |
+| KB45 | Prośbę o inny termin utożsamiono z odmową współpracy. | Oddzielić preferencję organizacyjną od decyzji medycznej. |
+| KB46 | Wcześniejsza zgoda na rozmowę przy opiekunie została uznana za niezmienną. | Zaznaczyć konieczność uwzględnienia aktualnych potrzeb przez personel. |
+| KB47 | Zgłoszenie potrzeby spokojnej rozmowy opublikowano na forum. | Ograniczyć zakres i dostęp do informacji zgodnie z jej celem. |
+| KB48 | Osoba obiecuje pełną tajemnicę niezależnie od zagrożenia. | Nie składać takiej obietnicy; znać właściwą ścieżkę ochronną. |
+
+### Stacja J2. Przełożenie fikcyjnej rozmowy na metrykę
+
+W 21 modelowych kartach 15 wskazuje preferowaną formę kontaktu, 13 status warunków prywatności, dziewięć oba. Oba: 42,9%; tylko forma: 6; tylko status: 4; żadnego: 2. Kontrola dotyczy opisu warunków, nie jakości badania klinicznego ani prywatnych preferencji rzeczywistych dzieci. Zapisz datę ustalenia, źródło, status i odpowiedzialną rolę. W drugiej części przepisz dwie notatki tak, aby rozróżniały potwierdzony fakt od zapowiedzi: zamiast „zapewniono prywatność”, gdy jest ona dopiero planowana, użyj „warunki prywatności do potwierdzenia przez właściwego pracownika”. W przykładowej karcie wideo pozostaw brak wiadomości o otoczeniu. Ocena obejmuje cztery pola po dwa punkty oraz dwa za niedopisywanie informacji bez podstawy. W realnym bezpośrednim zagrożeniu bezpieczeństwo i wezwanie 112/999 mają pierwszeństwo. Nie nawiązujemy rzeczywistych kontaktów, nie prowadzimy wywiadów ani badań, nie rozstrzygamy indywidualnych uprawnień. Zachowany H5P stanowi uzupełnienie kart. Przy ponownej samoocenie porównaj dwie wersje wpisu, wskaż dokładną zmianę statusu oraz uzasadnij, dlaczego odbiorcy nie potrzebują treści poufnego zgłoszenia.
+
 ## Źródła
 
 1. WHO. [Paediatric emergency triage, assessment and treatment: care of critically-ill children](https://www.who.int/publications/i/item/9789241510219), 2016, EN; przeznaczenie kliniczne dla właściwego personelu, odsyłacz bez reprodukcji procedur.
@@ -186,5 +205,7 @@ W 16 syntetycznych kartach 12 zawiera preferencję dziecka, 10 informację o dos
 7. NICE. [NG204, 1.5.8–1.5.10, s. 27](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=27), EN, odczyt 29.12.2026. Odsyłacz do finalnej rekomendacji, bez reprodukcji procedur.
 
 8. NICE. [NG204, pkt 1.5.11–1.5.13](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN, odczyt 29.12.2026, odsyłacz do finalnej rekomendacji bez reprodukcji procedur.
+
+9. NICE. [NG204, pkt 1.4.8–1.4.10, s. 24](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=24), EN, odczyt 29.12.2026; odsyłacz do oficjalnej rekomendacji.
 
 Odczyt 29.12.2026. Projekt wymaga recenzji pediatrycznej i dydaktycznej; pilotaż Moodle pozostaje otwarty.
