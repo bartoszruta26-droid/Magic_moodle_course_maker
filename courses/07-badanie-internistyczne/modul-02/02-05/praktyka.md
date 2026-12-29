@@ -83,3 +83,23 @@ Barry i wsp. [5] przeprowadzili badanie jakościowe z udziałem 35 pacjentów i 
 4/35 ≈ 11,4% badanej próby przedstawiło wszystkie wcześniej określone sprawy; to nie estymacja częstości populacyjnej. W fikcyjnym modelu 20 kart ma 13 zapisów zgłoszonej agendy, 12 odnotowanych pytań uzupełniających, osiem oba. Oba: 40%; tylko agenda: pięć; tylko pytania: cztery; żadne: trzy. Rachunek nie wskazuje, które nieujawnione informacje istnieją. Przygotuj zdanie określające źródło, status i granicę wniosku. H5P pozostaje powiązany.
 
 [5] Barry CA, Bradley CP, Britten N, et al. Patients' unvoiced agendas in general practice consultations: qualitative study. BMJ. 2000;320(7244):1246–1250. [PMID 10797036](https://pubmed.ncbi.nlm.nih.gov/10797036/), doi:10.1136/bmj.320.7244.1246. EN, abstrakt odczytano 29.12.2026.
+
+
+## Stacja K. Dobrowolność i obawa przed oceną
+
+W przekrojowym badaniu ankietowym [6] z okresu grudzień 2023 – styczeń 2024 uczestniczyły 2104 osoby dorosłe. W tej próbie 680 osób (32,3%; 95% CI 30,3–34,3%) zgłosiło, że podczas konsultacji pozostawiło niewypowiedziane obawy związane ze wstydem, skrępowaniem lub obawą przed oceną. Był to samoopis ochotników w kwestionariuszu przygotowanym dla projektu, a nie bezpośrednia obserwacja każdego kontaktu. Przedział ufności nie usuwa ryzyka doboru próby ani błędu samoopisu. Wynik nie wyjaśnia przyczyny milczenia konkretnej osoby i nie upoważnia do zgadywania zawartości prywatnej historii. W ćwiczeniu nie pytamy uczestników o ich doświadczenia zdrowotne; analizujemy fikcyjne metryki.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ25 | 680 odpowiedzi nazwano obserwowanymi zdarzeniami podczas wizyt. | To deklaracje uczestników badania ankietowego. |
+| PZ26 | 32,3% zastosowano do każdej placówki. | Zachowaj dobór próby i zakres. |
+| PZ27 | Przedział ufności opisano jako gwarancję braku stronniczości. | Nie usuwa błędów systematycznych. |
+| PZ28 | Milczenie oznacza dla organizatora wstyd. | Nie przypisuj intencji bez potwierdzenia. |
+| PZ29 | Zgłoszenie trudności nazwano zgodą na udostępnienie danych. | To odrębne kwestie. |
+| PZ30 | Weryfikacja dokumentu ma zastąpić pilną pomoc. | Nie odraczać pomocy: 112/999 w bezpośrednim zagrożeniu. |
+
+## Stacja L. Modelowy raport kompletności
+
+680/2104 × 100 ≈ 32,3%; udział ten dotyczy osób odpowiadających w badaniu. W fikcyjnym modelu 20 kart ma 14 zapisów celu kontaktu i 13 oznaczeń preferencji informacyjnych, dziewięć oba. Oba: 45%; tylko cel: pięć; tylko preferencje: cztery; żadne: dwa. Napisz neutralny opis braku bez wnioskowania o przyczynach. W razie braku danych zachowaj status nieustalony. H5P pozostaje powiązany.
+
+[6] [Factors associated with unvoiced concerns of patients attributed to embarrassment, modesty or a fear of being judged](https://pubmed.ncbi.nlm.nih.gov/40264011/), PMID 40264011, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji kwestionariusza. Przegląd kliniczny i Moodle otwarte.
