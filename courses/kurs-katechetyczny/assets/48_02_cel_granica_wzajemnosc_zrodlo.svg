@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="title desc">
+<title id="title">Cel, granica, wzajemność i źródło</title>
+<desc id="desc">W 2 Kor 8,13 cel równości i granica przerzucania ciężaru, 8,14 obecna relacja oraz możliwa odwrotna, 8,15 przywołanie Wj 16,18.</desc>
+<rect width="900" height="510" fill="#f3f6fa"/>
+<text x="32" y="46" font-family="sans-serif" font-size="25" fill="#172f47" font-weight="bold">2 Kor 8 • cztery funkcje wypowiedzi</text>
+<g font-family="sans-serif" fill="#172f47">
+<rect x="30" y="75" width="400" height="112" rx="14" fill="#dbeafe" stroke="#3178aa"/>
+<text x="52" y="108" font-size="21" font-weight="bold">C — 8,13 · Cel</text>
+<text x="52" y="154" font-size="21">Równość</text>
+<rect x="470" y="75" width="400" height="112" rx="14" fill="#fef3c7" stroke="#98600e"/>
+<text x="492" y="108" font-size="21" font-weight="bold">G — 8,13 · Granica</text>
+<text x="492" y="154" font-size="18">Nie przerzucenie ciężaru</text>
+<rect x="30" y="220" width="400" height="190" rx="14" fill="#dcfce7" stroke="#21753d"/>
+<text x="52" y="253" font-size="21" font-weight="bold">W — 8,14 · Wzajemność</text>
+<text x="62" y="301" font-size="18">A → B: obecna relacja</text>
+<text x="62" y="350" font-size="18">A ← B: możliwość</text>
+<rect x="470" y="220" width="400" height="190" rx="14" fill="#ede9fe" stroke="#654ca1"/>
+<text x="492" y="253" font-size="21" font-weight="bold">Ź — 8,15 · Przywołanie</text>
+<text x="492" y="303" font-size="18">Wj 16,18: wcześniejsza narracja</text>
+<text x="492" y="350" font-size="18">2 Kor 8,15: funkcja w argumencie</text>
+<text x="32" y="470" font-size="16">Strzałki to status relacji w tekście, nie realny przepływ zasobów.</text>
+</g>
+</svg>
