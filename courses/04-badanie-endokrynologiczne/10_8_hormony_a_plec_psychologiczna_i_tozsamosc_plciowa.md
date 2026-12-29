@@ -127,6 +127,21 @@ Bennecke i wsp. [12] opisali 110 uczestników z różnymi wariantami rozwoju pł
 
 47/110 ≈ 42,7%. Z tej proporcji nie oblicza się ryzyka konkretnej osoby ani nie określa potrzeby terapii. W oddzielnym fikcyjnym modelu 20 kart obejmuje 12 opisów dobrostanu, 11 własnych zgłoszeń potrzeb, osiem obu. Oba: 40%; tylko dobrostan: 4; tylko potrzeba: 3; brak obu: 5. To kontrola dokumentacji. Nie stosujemy kwestionariuszy wobec uczestników kursu, nie oceniamy ich tożsamości i nie interpretujemy indywidualnych wyników hormonalnych. H5P pozostaje powiązany.
 
+## 10. Pracownia G. Nazewnictwo medyczne a preferencje osoby
+
+Bennecke i współautorzy [13] analizowali preferencje dotyczące terminów używanych w DSD w projekcie dsd-LIFE (1040 uczestników z sześciu państw). W streszczeniu publikacji wskazano, że 69% uznawało określenie *disorders of sex development* za odnoszące się do ich sytuacji lub miało wobec niego neutralny stosunek. Większość preferowała nazwy właściwe dla konkretnego rozpoznania somatycznego. Połączenie odpowiedzi akceptującej i neutralnej nie jest odsetkiem osób preferujących tę nazwę. Autorzy zalecają uwzględnianie indywidualnych preferencji w kontakcie klinicznym. To kolejna analiza tej samej kohorty co [9–10], nie dodatkowa niezależna próba. Nazwa medyczna nie przesądza o tożsamości i nie uzasadnia ujawniania prywatnych informacji.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| DSD19 | 69% przedstawiono jako odsetek preferujących nazwę ogólną. | Odróżnić akceptację i obojętność od preferencji. |
+| DSD20 | Wynik grupowy zastosowano jako nakaz nazewnictwa dla każdego pacjenta. | Zachować indywidualny wybór języka, gdy jest to możliwe. |
+| DSD21 | Z nazwy rozpoznania somatycznego wyprowadzono tożsamość osoby. | Nie utożsamiać tych odrębnych informacji. |
+| DSD22 | Dwa artykuły dsd-LIFE zsumowano jako 2080 różnych uczestników. | Zachować wspólną kohortę i odrębne analizy. |
+| DSD23 | W publicznym komunikacie bez potrzeby przytoczono wrażliwą historię medyczną. | Ograniczyć dane do właściwego celu i uprawnionego odbiorcy. |
+| DSD24 | Neutralną odpowiedź uznano za zgodę na dowolny zakres rozmowy. | Rozróżnić stosunek do terminu i zgodę na omawianie informacji. |
+
+W osobnym fikcyjnym modelu 20 kart zawiera 10 preferencji określonego terminu, sześć odpowiedzi neutralnych i cztery odmienne preferencje. Połączona kategoria to 16/20 = 80%, lecz jawna preferencja to 10/20 = 50%. Nie są to dane publikacji [13]. Zachowaj różnicę między kategoriami i nie odtwarzaj kwestionariusza. H5P pozostaje powiązany; nie oceniamy rzeczywistych osób.
+
 ## Bibliografia
 
 1. WHO. [Gender and health](https://www.who.int/news-room/questions-and-answers/item/gender-and-health).
@@ -144,5 +159,7 @@ Bennecke i wsp. [12] opisali 110 uczestników z różnymi wariantami rozwoju pł
 11. D'Alberton F, Assante MT, Foresti M, et al. Quality of Life and Psychological Adjustment of Women Living with 46,XY Differences of Sex Development. J Sex Med. 2015;12(6):1440–1449. [PMID 25893774](https://pubmed.ncbi.nlm.nih.gov/25893774/), EN, odczyt 29.12.2026, odsyłacz bez reprodukcji kwestionariuszy.
 
 12. Bennecke E, Thyen U, Grüters A, Lux A, Köhler B. Health-related quality of life and psychological well-being in adults with differences/disorders of sex development. Clin Endocrinol (Oxf). 2017;86(4):634–643. [PMID 28005277](https://pubmed.ncbi.nlm.nih.gov/28005277/), doi:10.1111/cen.13296. EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego bez reprodukcji narzędzi.
+
+13. Bennecke E, Köhler B, Röhle R, et al. Disorders or Differences of Sex Development? Views of Affected Individuals on DSD Terminology. J Sex Res. 2021;58(4):522–531. [PMID 31985272](https://pubmed.ncbi.nlm.nih.gov/31985272/), doi:10.1080/00224499.2019.1703130. [Amsterdam UMC — abstrakt autorów](https://pure.amsterdamumc.nl/en/publications/disorders-or-differences-of-sex-development-views-of-affected-ind/), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji.
 
 Źródła 9–10 zweryfikowane 29.12.2026; są to odsyłacze do publikacji, nie kopie ilustracji. Pozostałe źródła sprawdzone 24.12.2026. Materiał wymaga niezależnej recenzji. Aktualne warunki prawne i kliniczne muszą zostać zweryfikowane przed zastosowaniem w opiece nad konkretną osobą.
