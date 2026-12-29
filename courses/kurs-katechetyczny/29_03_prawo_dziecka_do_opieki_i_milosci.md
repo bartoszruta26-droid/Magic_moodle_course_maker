@@ -50,7 +50,29 @@ W 14 fikcyjnych kartach 10 ma właściwą rolę odpowiedzialną, dziewięć ma p
 
 [H5P: cztery pola opieki](h5p/29_03_cztery_pola_opieki.h5p) — numerowana infografika, cztery wybierane etapy, animacja GIF z alternatywą tekstową, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa: karty OM1–6. Autorski pakiet content-only, renderowanie i Moodle do sprawdzenia.
 
+## 6. Pracownia C. Opieka jako odpowiedzialność, słuchanie i rozwój wolności
+
+Katechizm Kościoła Katolickiego w punktach 2221–2223 [3] przedstawia odpowiedzialność rodziców za wychowanie, szacunek dla osobowej godności dzieci oraz domowe środowisko sprzyjające czułości, przebaczeniu i wzajemnemu szacunkowi. Punkt 2228 wskazuje, że troska dotyczy potrzeb materialnych i duchowych, a wraz z dojrzewaniem obejmuje uczenie właściwego korzystania z rozumu i wolności. Oznacza to, że wsparcie powinno rozwijać sprawczość osoby, a nie budować trwałej zależności. Wymagania nie usprawiedliwiają przemocy, poniżania ani uzależniania bezpieczeństwa od spełnienia oczekiwań rodziców.
+
+Konwencja o prawach dziecka w art. 12 [4] odnosi się do swobody wypowiadania własnego zdania w sprawach dotyczących dziecka, z uwzględnieniem wieku i dojrzałości. Nie jest to to samo co nieograniczona możliwość samodzielnego rozstrzygania każdej sprawy. Dokument prawny i Katechizm mają różne funkcje; oba przywołujemy z zachowaniem ich zakresu.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| OM7 | Dziecko prosi o inną formę wyjaśnienia. | Zaproponować dostępną formę i upewnić się, że nie pozbawiono go głosu. |
+| OM8 | Dorosły odpowiada za dziecko bez poznania jego zdania. | Stworzyć bezpieczną możliwość wypowiedzi odpowiednią do wieku. |
+| OM9 | Rodzic uważa, że przeprosiny osłabiają jego autorytet. | Rozważyć odpowiedzialność dorosłego za naprawienie krzywdy i przykład szacunku. |
+| OM10 | Organizator utożsamia wypowiedź dziecka z pełną kompetencją prawną. | Odróżnić wysłuchanie od prawnego zakresu decyzji. |
+| OM11 | Osoba młoda potrzebuje czasu na namysł. | Nie wymuszać natychmiastowej odpowiedzi, o ile bezpieczeństwo nie wymaga działania. |
+| OM12 | Wobec uczestników zajęć żąda się ujawnienia rodzinnych konfliktów. | Posłużyć się wyłącznie fikcyjną kartą; chronić prywatność. |
+
+### Stacja D. Ocena przygotowanego wsparcia
+
+Wymyślona karta rodzinna dotyczy organizacji nauki. Ułóż trzy propozycje, z których każda opisuje sposób wysłuchania, odpowiedzialność dorosłego i czas ponownej rozmowy. Zaznacz różnicę między decyzją osoby dorosłej podjętą z uwzględnieniem głosu dziecka a sytuacją, w której dziecko pozostawiono całkowicie bez wsparcia. Kursant nie ocenia prawdziwej rodziny. Sprawdza jedynie, czy plan nie narusza godności ani bezpieczeństwa. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 166, 170–172](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
 2. ONZ/OHCHR. [Convention on the Rights of the Child, art. 3, 18–19](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf), EN. Odczyt obu 29.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
+
+3. [Katechizm Kościoła Katolickiego, 2221–2223, 2228](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), EN; [wydanie włoskie, 2228](https://press.vatican.va/archive/ccc_it/documents/2663cat473-668.PDF#page=124), IT.
+4. [Konwencja o prawach dziecka, art. 12](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=4), EN. Odczyt 29.12.2026; odsyłacze, nie reprodukcje.
