@@ -51,6 +51,21 @@ Acquisto i wsp. [3] przeanalizowali retrospektywnie dokumentację 102 pacjentów
 
 W fikcyjnych 25 kartach 16 ma udokumentowane skierowanie, 14 zrealizowany kontakt, dziewięć oba. Oba: 36%; tylko skierowanie: siedem; tylko kontakt: pięć; żadne: cztery. Spośród 16 kart ze skierowaniem dziewięć zawiera kontakt, czyli 56,3%. Jest to syntetyczna macierz informacji, nie opis badania [3]. Sporządź metrykę wersji, bez ustalania przyczyny reakcji lub podejmowania leczenia. H5P pozostaje powiązany.
 
+## Stacja L. Okres obserwacji i dane administracyjne
+
+Motosue i wsp. [4] analizowali amerykańskie dane administracyjne dotyczące kontaktów ratunkowych z powodu anafilaksji w latach 2005–2014. Kohorta obejmowała 18 279 osób; 86% wypisano z oddziału ratunkowego. W ciągu roku po wypisie w badaniu odnotowano dalszy kontakt alergologiczny lub immunologiczny u 29%. W skali całej próby nie odnotowano zmiany rocznych wskaźników kontroli w badanym okresie, choć trendy różniły się między dziećmi i dorosłymi. Dane rozliczeniowe nie są identyczne z pełnym opisem klinicznym. Brak rekordu kontroli nie musi oznaczać, że osoba nie potrzebowała pomocy albo jej odmówiła. Również okres roku to horyzont projektu, nie określenie właściwego terminu wizyty. Nie porównujemy bezpośrednio odsetków z [3], gdzie okres obserwacji wynosił 60 dni.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AW37 | 18 279 nazwano liczbą zrealizowanych konsultacji. | To kohorta badania. |
+| AW38 | 29% pomnożono przez wielkość kohorty bez sprawdzenia podgrupy po wypisie. | Ustal dokładny mianownik; nie rekonstruuj licznika. |
+| AW39 | Brak trendu w całej grupie utożsamiono z brakiem zmian w każdej podgrupie. | Zachowaj poziom agregacji. |
+| AW40 | Rekord rozliczeniowy nazwano pełnym wywiadem. | To odrębne źródło o ograniczonym zakresie. |
+| AW41 | Okres obserwacji uznano za termin zalecony konkretnej osobie. | Nie wyznaczamy terminu klinicznego. |
+| AW42 | Brak wpisu oznaczono jako odmowę kontroli. | Przyczyna pozostaje nieustalona. |
+
+W fikcyjnym modelu 20 osób zarejestrowano po wypisie; siedem ma kontakt odnotowany do końca pierwszego okresu, dodatkowe cztery w drugim. Przy wspólnym mianowniku i kompletnych danych 7/20 = 35%, 11/20 = 55%. To dwie wartości skumulowane z różnych okresów, nie opis badania. Nie klasyfikujemy osób i nie ustalamy leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Emergency Management of Anaphylaxis Due to an Unknown Trigger: An 8-Year Follow-Up Study in Canada](https://pubmed.ncbi.nlm.nih.gov/30476682/), PMID 30476682, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez odtwarzania procedur; recenzja i Moodle otwarte.
@@ -58,3 +73,5 @@ W fikcyjnych 25 kartach 16 ma udokumentowane skierowanie, 14 zrealizowany kontak
 2. [Outcomes of allergy/immunology follow-up after an emergency department evaluation for anaphylaxis](https://pubmed.ncbi.nlm.nih.gov/25577624/), PMID 25577624, EN, abstrakt odczytano 29.12.2026. Odsyłacz do analizy dokumentacji, nie instrukcja kliniczna.
 
 3. Acquisto NM, Bodkin RP, Vabishchevich Y, et al. Epinephrine autoinjector prescribing following anaphylaxis presentation to the emergency department. Allergy Asthma Proc. 2023;44(4):283–290. [PMID 37480198](https://pubmed.ncbi.nlm.nih.gov/37480198/), doi:10.2500/aap.2023.44.230023, EN, abstrakt odczytano 29.12.2026. Wykorzystano wyłącznie informacje o skierowaniach i kontroli; bez omawiania farmakoterapii. Recenzja kliniczna otwarta.
+
+4. Motosue MS, Bellolio MF, Van Houten HK, et al. Temporal Trends in Epinephrine Dispensing and Allergy/Immunology Follow-up Among Emergency Department Anaphylaxis Patients in the United States, 2005–2014. J Allergy Clin Immunol Pract. 2017;5(5):1272–1279.e1. [PMID 28756081](https://pubmed.ncbi.nlm.nih.gov/28756081/), doi:10.1016/j.jaip.2017.06.009, EN, abstrakt odczytano 29.12.2026. Wykorzystano informacje o kontroli, bez omawiania farmakoterapii. Recenzja kliniczna otwarta.
