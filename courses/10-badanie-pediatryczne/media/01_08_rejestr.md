@@ -15,3 +15,5 @@ Odczyt 28.12.2026.
 - [NICE NG204, 1.4.8–1.4.14](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=24), EN, stacje G1–G2: warunki prywatności i dostępny kontakt. Odczyt 29.12.2026; odsyłacz bez reprodukcji.
 
 - [NICE NG204, 1.5.1–1.5.6](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=26), EN, stacje H1–H2: potrzeby udziału, role rodziny i odrębność źródeł. Odczyt 29.12.2026; odsyłacz bez reprodukcji.
+
+- [NICE NG204, 1.5.7–1.5.10](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=27), EN, stacje I1–I2: rola personelu, uznanie doświadczeń i zakres pomocy. Odczyt 29.12.2026; odsyłacz bez reprodukcji.

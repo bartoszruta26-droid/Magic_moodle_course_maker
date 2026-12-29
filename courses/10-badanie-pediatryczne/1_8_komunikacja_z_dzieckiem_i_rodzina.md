@@ -170,6 +170,27 @@ W zadaniu analizujemy dokumenty opisujące fikcyjne preferencje. Nie nawiązujem
 
 W 18 modelowych opisach 14 rozróżnia wypowiedzi dziecka i opiekuna, 11 określa aktualną preferencję, dziewięć oba. Oba: 50%; tylko źródła: 5; tylko preferencja: 2; brak obu: 2. To kontrola zapisu, nie ocena rodziny. Uczestnik poprawia dwa fikcyjne rekordy, nazywa niewiadome i właściwą rolę. H5P pozostaje powiązany.
 
+## 1.8.9. Pracownia I. Rola personelu, uznanie doświadczeń i odpowiedzialność
+
+NICE NG204, zalecenia 1.5.7–1.5.10 [9], odnoszą wsparcie ze strony personelu do respektowania praw dziecka, objaśniania własnej roli i słuchania jego relacji. Potrzeba wsparcia nie jest niezmienną cechą osoby. Może zależeć od rodzaju kontaktu, samopoczucia, dostępu do informacji i wcześniejszych doświadczeń. W pracowni odróżniamy przyjęcie relacji o dyskomforcie od samodzielnego wnioskowania o jego przyczynie. Uznanie doświadczenia nie wymaga natychmiastowego orzeczenia o etiologii; oznacza uważne potraktowanie zgłoszenia i właściwe przekazanie informacji uprawnionej osobie.
+
+Przejrzystość odpowiedzialności obejmuje wyjaśnienie, co osoba z zespołu może zrobić, jaką informację może przekazać i który problem pozostaje do rozpatrzenia. Nie zastępujemy woli dziecka, opiekuna ani obowiązujących w Polsce zasad zgody i ochrony małoletnich. W ćwiczeniu nie wykonuje się rzeczywistych rozmów, świadczeń ani kontaktów z małoletnimi. Wszystkie karty stanowią fikcyjne przykłady dokumentacji.
+
+### Stacja I1. Sześć przypadków
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| KD37 | W karcie nie podano, kto przyjął wiadomość o dyskomforcie. | Wskazać brak informacji o źródle i właściwej odpowiedzialności. |
+| KD38 | Zgłoszenie dziecka zastąpiono domysłem personelu. | Zachować relację i hipotezę jako oddzielne wpisy. |
+| KD39 | Zapewniono, że wszystkie sprawy zostaną rozwiązane, bez ustalenia zakresu. | Rozróżnić gotowość do wysłuchania i potwierdzony zakres pomocy. |
+| KD40 | Wcześniejszą potrzebę wsparcia potraktowano jako stałą cechę. | Odnotować kontekst i możliwość aktualizacji przez właściwy zespół. |
+| KD41 | Zapis informacji o przekazaniu sprawy nie ma statusu. | Oznaczyć, czy przekazanie było planowane, czy potwierdzone. |
+| KD42 | Relację dziecka o niepokoju uznano za przeszkodę organizacyjną. | Zachować potrzeby osoby, wskazać odpowiedzialny zespół i nie umniejszać doświadczenia. |
+
+### Stacja I2. Kontrola jakości przekazu
+
+W 20 fikcyjnych rekordach 16 zachowuje relację dziecka, 13 określa odpowiedzialną rolę, 11 oba. Oba: 55%; tylko relacja: 5; tylko rola: 2; brak obu: 2. To kontrola dokumentacji, nie miara dobrostanu. Uczestnik poprawia dwa zapisy i wskazuje, które informacje pozostają niewiadome. Rubryka obejmuje neutralność, źródło, odpowiedzialność, bezpieczeństwo i poprawność rachunku. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ONZ. [Convention on the Rights of the Child](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=4), EN, art. 12–13, 16.
@@ -185,5 +206,7 @@ W 18 modelowych opisach 14 rozróżnia wypowiedzi dziecka i opiekuna, 11 określ
 7. NICE. NG204, [1.4.8–1.4.10, PDF s. 24](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=24) i [1.4.12–1.4.14, s. 25](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=25), EN, odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 8. NICE. [NG204, 1.5.1–1.5.6, PDF s. 26](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=26), EN, odczyt 29.12.2026; brytyjski kontekst organizacji opieki, odsyłacz bez reprodukcji dokumentu.
+
+9. NICE. NG204, [1.5.7–1.5.10, PDF s. 27](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=27), EN, odczyt 29.12.2026. Odsyłacz do oficjalnych zaleceń brytyjskich, bez reprodukcji dokumentu.
 
 Źródła odczytano 28 i 29.12.2026. Cel 2500–3500 słów, niezależna recenzja kliniczna i pedagogiczna oraz test Moodle pozostają otwarte.
