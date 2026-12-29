@@ -96,6 +96,8 @@
 
 ### 2.4. Dane demograficzne i socjologiczne
 
+[Teoria 2.4](modul-02/02-04/rozdzial.md) · [Praktyka](modul-02/02-04/praktyka.md) · [Prowadzący](modul-02/02-04/prowadzacy.md) · [Multimedia i H5P](modul-02/02-04/media.md)
+
 - Identyfikacja pacjenta
 - Styl życia, nawyki i środowisko
 
