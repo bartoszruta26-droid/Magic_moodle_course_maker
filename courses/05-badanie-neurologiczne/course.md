@@ -627,6 +627,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 ## Moduł 8. Odruchy neurologiczne, objawy oponowe i ocena rdzeniowa
 
 ### 8.1. Podstawy neurofizjologii odruchów
+- [Rozdział i pracownia](8_1_podstawy_neurofizjologii_odruchow.md) · [H5P do pilotażu](h5p/08_01_cztery_pola_modulacji_odruchu.h5p)
 - Łuk odruchowy
 - Odruchy głębokie i powierzchowne
 - Modulacja odruchów przez ośrodkowy układ nerwowy

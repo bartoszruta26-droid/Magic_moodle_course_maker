@@ -1158,8 +1158,29 @@ Interpretacja kliniczna wymaga ostrożności. Odruch osłabiony może wskazywać
 21. Stålberg Erik, van Dijk Hans, Falck Björn, Kimura Jun, Neuwirth Christian, Pitt Martin, Podnar Simon, Rubin Daniel I., Rutkove Steven, Sanders David B., Sonoo Masahiro, Tankisi Hülya, Zwarts Martin. **Standards for quantification of EMG and neurography.** Clin Neurophysiol. 2019;130(9):1688–1729.  
     https://doi.org/10.1016/j.clinph.2019.05.008
 
+22. Doshi A, Handa A, Kesar T, Madhavan S. Bidirectional modulation of soleus spinal excitability induced by upper limb movement practice. Exp Brain Res. 2026;244:98. [DOI](https://doi.org/10.1007/s00221-026-07299-6), [PMID 42043580](https://pubmed.ncbi.nlm.nih.gov/42043580/), EN, CC BY 4.0 z wyjątkami; odsyłacz do badania, odczyt 29.12.2026; bez reprodukcji procedury i rycin.
+
 ### Uwagi dotyczące korzystania z bibliografii
 
 Bibliografię dobrano tak, aby łączyła podręczniki neurofizjologii, materiały akademickie, opracowania dostępne w NCBI Bookshelf i recenzowane publikacje naukowe. W przypadku różnic między źródłami dotyczących poziomów segmentarnych, podziałów włókien lub mechanizmów modulacji należy preferować opis ostrożny, uwzględniający nakładanie się unerwienia i zależność obwodów od zadania.
 
 Materiał jest opracowaniem dydaktycznym i nie zastępuje aktualnych wytycznych klinicznych, lokalnych procedur ani konsultacji specjalistycznej.
+
+---
+
+## 26. Pracownia dokumentacyjna: modulacja odruchu i zróżnicowanie odpowiedzi
+
+Doshi i wsp. (2026) [22] przeanalizowali odpowiedź elektrofizjologiczną po zadaniu ruchowym kończyn górnych u 24 dorosłych bez chorób neurologicznych (opis metod wymienia 25 uczestników). W całej analizowanej grupie nie wykazano istotnej zmiany wskaźnika Hmax/Mmax (p = 0,564). Analiza skupień według zmian indywidualnych wyodrębniła dwie grupy o przeciwnych kierunkach odpowiedzi (13 i 11 osób). To ilustracja zmienności modulacji, nie niezależnie potwierdzony podział kliniczny. Podgrupy powstały na podstawie tych samych danych, których zmiany potem opisano. Potrzebują niezależnego sprawdzenia; nie wolno na tej podstawie kwalifikować do terapii ani przewidywać indywidualnego efektu. Wskaźnik elektrofizjologiczny nie jest wynikiem pomiaru chodu lub samodzielności.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| NO1 | Brak istotnej zmiany grupowej uznano za brak każdej zmiany jednostkowej. | Rozdziel analizę grupową i rozrzut odpowiedzi. |
+| NO2 | Podgrupy wybrane ze zmian nazwano niezależnymi typami klinicznymi. | Rozpoznaj eksploracyjny charakter podziału. |
+| NO3 | Liczbę 25 potraktowano jako mianownik każdej analizy. | Sprawdź rzeczywisty mianownik 24 i przepływ uczestników. |
+| NO4 | Hmax/Mmax zapisano jako stopień samodzielności. | Uwzględnij nazwę miary i niezależną domenę funkcji. |
+| NO5 | Dane osób bez chorób neurologicznych uznano za bezpośrednio reprezentatywne dla chorych. | Zachowaj rzeczywistą populację i granicę wniosku. |
+| NO6 | Wynik krótkiej obserwacji nazwano trwałym efektem leczenia. | Oddziel czas obserwacji, marker fizjologiczny i wynik kliniczny. |
+
+W abstrakcyjnym modelu 13/24 to 54,2%, 11/24 to 45,8%. To udziały grup odkrytych w tej próbie, nie prawdopodobieństwo przyszłej reakcji pacjenta. Oceniane są cztery pola: populacja, miara, wniosek grupowy i ograniczenia. Nie wykonujemy stymulacji, badań odruchów ani ćwiczeń na ludziach.
+
+[H5P: cztery pola modulacji odruchu](h5p/08_01_cztery_pola_modulacji_odruchu.h5p) — cztery hotspoty, wybierane etapy, animacja GIF 3,2 s i trzy decyzje z indywidualną informacją zwrotną. Alternatywa tekstowa: tabela NO1–NO6. Pakiet content-only, autorski wspólny szablon graficzny, test renderowania i dostępności Moodle pozostaje otwarty. Materiał do niezależnego przeglądu neurologicznego i dydaktycznego.
