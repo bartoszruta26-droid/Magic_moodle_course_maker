@@ -7,3 +7,5 @@
 Odczyt 29.12.2026.
 
 - [AHRQ Tool 14: Encourage Questions](https://www.ahrq.gov/health-literacy/improve/precautions/tool14.html), EN, odczyt 29.12.2026, stacje D–E. Odsyłacz bez reprodukcji dokumentów.
+
+- [AHRQ Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), EN, stacje F–G, odczyt 29.12.2026. Odsyłacz do wydawcy.

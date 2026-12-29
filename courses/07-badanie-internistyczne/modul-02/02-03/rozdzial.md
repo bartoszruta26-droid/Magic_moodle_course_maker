@@ -49,6 +49,12 @@ AHRQ w narzędziu 14 [4] wskazuje, że osoba może nie zadać pytania z powodu o
 
 W [stacjach D–E](praktyka.md#stacja-d-zaproszenie-i-odpowiedź) oceniamy wyłącznie modelowe zapisy o organizacji opieki. Nie wywołujemy zwierzeń, nie powtarzamy rzeczywistych wywiadów ani nie rozwiązujemy klinicznych problemów.
 
+## 5. Komunikacja z pomocą tłumacza
+
+AHRQ w narzędziu 9 [5] rozróżnia preferowaną formę języka ustnego i pisemnego, a także możliwość korzystania z odpowiednio wykwalifikowanego tłumacza. Informacja o języku decyduje o organizacji dostępnego kontaktu, nie stanowi oceny zdolności rozumienia, statusu społecznego albo pochodzenia. Użycie tłumacza nie znosi prawa osoby do udziału w rozmowie, kontroli udostępniania informacji i uzyskania zrozumiałego wyjaśnienia. Przedstawione w dokumencie obowiązki prawne dotyczą USA; nie przenosimy ich automatycznie do Polski.
+
+W fikcyjnej karcie zapisujemy osobno preferencję, sposób wsparcia, potwierdzony zakres oraz nierozwiązane pytanie. Nie należy traktować osoby towarzyszącej jako automatycznego tłumacza, uprawnionego odbiorcy informacji lub reprezentanta osoby chorej. [Stacja F–G](praktyka.md#stacja-f-wsparcie-językowe) ćwiczy organizację i odpowiedzialność, bez tłumaczenia rzeczywistych danych zdrowotnych.
+
 ## Źródła
 
 1. NICE. [CG138, komunikacja, 1.5.4–1.5.7](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429#page=16), EN.
@@ -56,5 +62,7 @@ W [stacjach D–E](praktyka.md#stacja-d-zaproszenie-i-odpowiedź) oceniamy wył�
 3. AHRQ. [Use the Teach-Back Method, Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN. Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów oraz materiałów klinicznych.
 
 4. AHRQ. [Encourage Questions, Tool 14, 3rd ed.](https://www.ahrq.gov/health-literacy/improve/precautions/tool14.html), EN, odczyt 29.12.2026. Odsyłacz do oficjalnego opracowania; przykłady przygotowane samodzielnie.
+
+5. AHRQ. [Address Language Differences, Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), 3rd ed., EN, preferencje językowe i kwalifikowany tłumacz. Odczyt 29.12.2026; odsyłacz bez reprodukcji dokumentu.
 
 Recenzja i Moodle otwarte.

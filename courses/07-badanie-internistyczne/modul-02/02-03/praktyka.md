@@ -37,3 +37,18 @@ W 16 modelowych notatkach 12 zachowuje źródło informacji, 10 określa niewiad
 ## Stacja E. Kompletność zapisu
 
 W 20 fikcyjnych notatkach 16 zawiera pytanie, 12 odpowiedź, dziesięć oba pola. Oba: 50%; tylko pytanie: 6; tylko odpowiedź: 2; brak obu: 2. To kontrola dokumentacji, nie wskaźnik zrozumienia. Uczestnik poprawia dwa zapisy i nie pozyskuje żadnych rzeczywistych danych.
+
+## Stacja F. Wsparcie językowe
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TK13 | W dwóch kartach wpisano identyczny język mowy, ale różne języki lektury. | Zachować odrębne preferencje. |
+| TK14 | Znajomość kilku fraz uznano za wystarczającą do tłumaczenia ważnej informacji. | Rozpoznać konieczność właściwego wsparcia językowego. |
+| TK15 | Obecność bliskiego uznano za zgodę na udostępnianie wszystkich danych. | Oddzielić rolę osoby towarzyszącej od podstawy udostępnienia. |
+| TK16 | Zapis „zaplanowano tłumacza” przedstawiono jako potwierdzony udział. | Odróżnić plan i rzeczywistą dostępność. |
+| TK17 | Pytanie skierowano wyłącznie do tłumacza zamiast do osoby. | Przywrócić osobie udział i respektować jej preferowaną formę. |
+| TK18 | Brak właściwego tłumacza uznano za potwierdzenie odmowy. | Zachować niewiadomą, nie przypisywać decyzji ani intencji. |
+
+## Stacja G. Status przekazu
+
+W 18 fikcyjnych rekordach 14 podaje preferowany język ustny, 11 pisemny, dziewięć oba. Oba: 50%; tylko ustny: 5; tylko pisemny: 2; brak obu: 2. Kontrolujemy kompletność organizacyjnego zapisu, nie rozumienie języka. Zespół poprawia przykładową notatkę, która myli ofertę tłumacza z wykonanym kontaktem. Nie prowadzi rzeczywistej rozmowy ani nie ustala leczenia.
