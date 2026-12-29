@@ -92,6 +92,8 @@
 
 ### 6.1. MRC
 
+[Temat i ćwiczenia](6_1_mrc.md) · [Multimedia i H5P](modul-06/06-01/media.md)
+
 ### 6.2. Entezopatie
 
 ### 6.3. Kaletki
