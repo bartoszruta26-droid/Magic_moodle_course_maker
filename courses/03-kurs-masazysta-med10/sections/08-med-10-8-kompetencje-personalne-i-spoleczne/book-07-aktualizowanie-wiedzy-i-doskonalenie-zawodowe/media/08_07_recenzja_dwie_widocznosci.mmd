@@ -1,0 +1,33 @@
+flowchart TD
+    A["Jednostronnie anonimowa — R zna A; A nie zna R"]
+    B["Obustronnie anonimowa — A nie zna R; R nie zna A"]
+    C["Jawność w relacji A–R — A zna R; R zna A"]
+    D["Karta S1: raport niepubliczny — Jednostronna anonimowość"]
+    E["Karta D1: raport niepubliczny — Obustronna anonimowość"]
+    F["Karta J1: raport niepubliczny — Jawność między A i R"]
+    G["Karta S2: raport publiczny — Bez nazwiska R"]
+    H["Karta D2: raport publiczny — Bez nazwiska R"]
+    I["Karta J2: raport publiczny — Jawność A–R; raport bez nazwiska R"]
+    J["Dwie cechy opisu, nie ranking — Umowne karty nie mówią o jakości treści"]
+    A --> D
+    B --> E
+    C --> F
+    A --> G
+    B --> H
+    C --> I
+    D --> J
+    E --> J
+    F --> J
+    G --> J
+    H --> J
+    I --> J
+    style A fill:#dbeafe,stroke:#334155,color:#172f47
+    style B fill:#dbeafe,stroke:#334155,color:#172f47
+    style C fill:#dbeafe,stroke:#334155,color:#172f47
+    style D fill:#fef3c7,stroke:#334155,color:#172f47
+    style E fill:#fef3c7,stroke:#334155,color:#172f47
+    style F fill:#fef3c7,stroke:#334155,color:#172f47
+    style G fill:#d1fae5,stroke:#334155,color:#172f47
+    style H fill:#d1fae5,stroke:#334155,color:#172f47
+    style I fill:#d1fae5,stroke:#334155,color:#172f47
+    style J fill:#e2e8f0,stroke:#334155,color:#172f47
