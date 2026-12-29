@@ -53,3 +53,20 @@ W 30 fikcyjnych notatkach 18 zawiera relację osoby, 21 opis kontaktów, 14 oba.
 ## Stacja G. Fikcyjna oś czasu
 
 W 20 abstrakcyjnych kartach oba pomiary są dostępne u 15, tylko pierwszy u trzech, tylko drugi u dwóch. Pełne pary stanowią 75%. Braki nie oznaczają braku izolacji. Wpisz daty, źródło, kategorię oraz niewiadomą. Nie stosujemy kwestionariuszy ani nie badamy rzeczywistych relacji.
+
+## Stacja H. Porównanie modeli
+
+Źródło do ćwiczenia: Golaszewski NM i wsp., [badanie Women’s Health Initiative, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC8811637/) (EN, odczyt 29.12.2026). Kohorta 57 825 kobiet w wieku 65–99 lat; 1599 poważnych zdarzeń w 186 762 osobolatach. Dodatkowa korekta o zachowania i stan zdrowia zmieniła HR dla izolacji z 1,18 na 1,08 (95% CI 1,03–1,12), a dla samotności z 1,14 na 1,05 (95% CI 1,01–1,09). Nie są to efekty terapii i nie prognozują indywidualnej sytuacji. Przed porównaniem z innym badaniem sprawdź definicje ekspozycji, zdarzenia, populację i zmienne w modelu. Pracownia jest uzupełnieniem obu niezależnie rozwijanych wersji teorii 11.2; pozostawiono je bez zmian.
+
+| Karta | Fikcyjny opis prezentacji | Rozwiązanie |
+|---|---|---|
+| WP19 | HR 1,18 i 1,08 opisano jako dwa wyniki różnych pacjentek. | To dwa zestawy korekt modelu w jednej analizie. |
+| WP20 | Spadek HR uznano za dowód, że leczenie zlikwidowało izolację. | Zmiana oszacowania obserwacyjnego nie oznacza efektu interwencji. |
+| WP21 | 186 762 osobolat nazwano liczbą kobiet. | Odróżnij czas obserwacji od liczby uczestniczek. |
+| WP22 | HR 1,05 utożsamiono z 5 punktami procentowymi ryzyka. | Jest to względna miara hazardu. |
+| WP23 | Wynik z USA uznano za automatycznie właściwy dla wszystkich państw. | Sprawdź populację, kontekst i definicję zdarzenia. |
+| WP24 | Informację z grupy przypisano konkretnej osobie w notatce. | Oznacz źródło i nie zastępuj jej relacji wynikiem populacyjnym. |
+
+## Stacja I. Współczynnik zdarzeń
+
+Na podstawie publikacji oblicz 1599 / 186762 × 1000 = 8,56 zdarzenia na 1000 osobolat. To surowy współczynnik całej analizowanej kohorty, nie wynik modelu i nie roczne prawdopodobieństwo konkretnej osoby. W fikcyjnym streszczeniu dopisz mianownik, jednostkę i zakres populacji. Nie stosujemy rzeczywistych kwestionariuszy ani nie oceniamy uczestników.
