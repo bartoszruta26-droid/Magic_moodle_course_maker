@@ -135,6 +135,25 @@ W wytycznych ERC 2025 dotyczących edukacji [8] wyróżnia się przygotowanie te
 
 W 20 fikcyjnych rekordach 16 ma wynik quizu oraz 12 udokumentowany przegląd późniejszego materiału, dziewięć oba pola. Oba: 45%; tylko quiz: 7; tylko przegląd: 3; brak obu: 1. Są to informacje o dokumentacji edukacyjnej, nie dowód sprawności ratowniczej. Uczestnik wskazuje miarę, czas i granicę wniosku. Nie wykonujemy testów na osobach, telefonów ani obsługi sprzętu. H5P pozostaje powiązany.
 
+## 10. Pracownia E. Wskaźniki systemu i pewność dowodów
+
+W opracowaniu ERC 2025 *Systems Saving Lives* [10] działania edukacyjne są częścią szerszego systemu obejmującego organizację opieki, współpracę i poprawę jakości. Nie można przypisywać zmiany wyniku całego systemu samej liczbie szkoleń. Aktualizacja przeglądu Ko i wsp. (2025) [11] zakwalifikowała 15 badań nierandomizowanych spośród 4162 przesiewanych publikacji, w tym 12 dotyczących zdarzeń pozaszpitalnych i trzy szpitalnych. Autorzy opisali powiązania działań systemowych z niektórymi lepszymi wynikami, ale pewność dowodów była bardzo niska, ryzyko błędu od umiarkowanego do krytycznego. Z powodu różnorodności interwencji nie przeprowadzono metaanalizy. Nie wyprowadzamy z tych wyników obietnicy efektu pojedynczego szkolenia.
+
+### Stacja E1. Interpretacja badań
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PR17-13 | Liczbę publikacji przesiewanych uznano za liczebność pacjentów. | Rozróżnij jednostkę publikacji i osoby uczestniczące w badaniach. |
+| PR17-14 | Badania szpitalne i pozaszpitalne połączono bez kontekstu. | Zachowaj odrębne warunki organizacyjne i populacje. |
+| PR17-15 | Wynik wieloskładnikowej strategii przypisano jedynie szkoleniu. | Nie wnioskuj o skutku pojedynczego elementu bez odpowiedniego projektu. |
+| PR17-16 | Związek obserwacyjny ogłoszono dowodem przyczynowym. | Uwzględnij projekt i ryzyko błędu. |
+| PR17-17 | Liczba publikacji z korzystnym wynikiem została uznana za odsetek przeżycia. | Rozróżnij licznik badań od wyników pacjentów. |
+| PR17-18 | Wynik quizu opisano jako wdrożoną zmianę systemową. | Oddziel proces edukacyjny, wdrożenie i ocenę. |
+
+### Stacja E2. Rachunek zakresu przeglądu
+
+12/15 = 80% badań dotyczących warunków pozaszpitalnych. Nie jest to odsetek zdarzeń ani przeżycia. W fikcyjnym modelu uczestnik zapisuje miarę, jednostkę, zakres i pewność dowodów. Nie wykonuje się telefonów, czynności ratowniczych na osobach ani ćwiczeń z rzeczywistym sprzętem. W faktycznym zagrożeniu życia należy bezzwłocznie wezwać właściwą pomoc. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. European Resuscitation Council. Guidelines 2025 [Internet]. 2025 [dostęp 24.12.2026]. https://www.erc.edu/science-research/guidelines/guidelines-2025
@@ -148,5 +167,8 @@ W 20 fikcyjnych rekordach 16 ma wynik quizu oraz 12 udokumentowany przegląd pó
 
 8. Nabecker S i wsp. [ERC Guidelines 2025 Education for Resuscitation](https://pubmed.ncbi.nlm.nih.gov/41117567/). Resuscitation. 2025;215 Suppl 1:110739. doi:10.1016/j.resuscitation.2025.110739. EN.
 9. ERC. [Guidelines 2025 Executive Summary, Education for Resuscitation](https://www.erc.edu/media/ad5dtph1/gl2025-01-exec-e.pdf#page=68), EN, odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+10. Semeraro F, Schnaubelt S, Olasveengen TM, et al. European Resuscitation Council Guidelines 2025 System Saving Lives. Resuscitation. 2025;215 Suppl 1:110821. [PMID 41117570](https://pubmed.ncbi.nlm.nih.gov/41117570/), DOI 10.1016/j.resuscitation.2025.110821.
+11. Ko YC, Lee TY, Hsieh MJ, et al. The impact of system performance improvement on patients with cardiac arrest: An updated systematic review. Am J Emerg Med. 2025;97:26–34. [PMID 40674972](https://pubmed.ncbi.nlm.nih.gov/40674972/), [DOI](https://doi.org/10.1016/j.ajem.2025.07.019). EN, odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 **Bramka jakości:** sprawdzenie przez instruktora zgodności z aktualnym algorytmem ERC/Polskiej Rady Resuscytacji, przygotowanie scenariuszy i fantomów, niezależna recenzja oraz próba importu do Moodle pozostają do wykonania. Nie przeprowadzono zajęć z rzeczywistymi pacjentami.
