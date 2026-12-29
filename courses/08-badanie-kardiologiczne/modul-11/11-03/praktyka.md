@@ -154,6 +154,21 @@ W retrospektywnym badaniu rozmów z amerykańskim numerem alarmowym [9] przeanal
 
 W fikcyjnej próbce 30 zapisów 22 zawierają oryginalną relację, 18 jawnie przypisaną kategorię, 15 oba pola. Oba: 50%; tylko relacja: siedem; tylko kategoria: trzy; żadne: pięć. Służy to kontroli jakości zapisów, nie pomiarowi trafności rozpoznania. H5P pozostaje powiązany.
 
+## Stacja L. Relacja osoby i zapis kliniczny: dwa źródła
+
+W prospektywnym rejestrze 90 osób poddawanych obrazowaniu perfuzji mięśnia sercowego [10] porównano informacje zgłaszane przez uczestników z opisem klinicznym. Ból w klatce piersiowej odnotowano odpowiednio u 29,0% i 36,6% osób; współczynnik kappa wynosił 0,54. Dla uczucia ucisku odsetki wynosiły 18,3% i 10,8%, a kappa 0,27. Odróżniamy częstość określenia w jednym źródle od zgodności zapisów w parach i od trafności rozpoznania. Rozbieżność nie przesądza, czyje spostrzeżenie jest błędne; może wynikać z różnych definicji, czasu lub sposobu rejestrowania informacji. Wyniki tej wybranej grupy nie pozwalają ocenić przyczyny objawu u konkretnej osoby. Nie wykonujemy badań, nie kwalifikujemy do obrazowania i nie interpretujemy sygnałów.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RZ55 | 29% relacji uznano za 29% potwierdzonych rozpoznań. | Rozdziel opis i diagnozę. |
+| RZ56 | Kappa 0,54 oznacza dla autora 54% prawidłowych rozpoznań. | To miara zgodności kategorii. |
+| RZ57 | Ból i ucisk automatycznie zapisano jako jeden termin. | Zachowaj oryginalną nazwę i definicję. |
+| RZ58 | Różnica odsetków grupowych przedstawiona jako liczba rozbieżnych par. | Potrzebna pełna tabela par. |
+| RZ59 | Brak zapisu uznano za potwierdzenie braku dolegliwości. | Pozostaw niewiadomą. |
+| RZ60 | Przy nagłym pogorszeniu najpierw uzupełniono arkusz. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+36,6 − 29,0 = 7,6 p.p., 18,3 − 10,8 = 7,5 p.p. Różnice odnoszą się do udziałów w zbiorze, nie liczby osób z konkretną rozbieżnością. Sporządź fikcyjną metrykę dwóch wersji opisu i ich źródeł. H5P pozostaje powiązany.
+
 [Plansza H5P](roznicowanie_objawow.h5p) — cztery klikalne pola, wybór etapów, animacja, trzy pytania decyzyjne. Alternatywa tekstowa: tabela RZ1–RZ6. Renderowanie i Moodle do sprawdzenia.
 
 ## Źródła
@@ -175,3 +190,5 @@ W fikcyjnej próbce 30 zapisów 22 zawierają oryginalną relację, 18 jawnie pr
 8. Compiet SAM, Willemsen RTA, Konings KTS, Stoffers HEJH. Competence of general practitioners in requesting and interpreting ECGs - a case vignette study. Neth Heart J. 2018;26:377–384. [PMID 29882041](https://pubmed.ncbi.nlm.nih.gov/29882041/), [PMC6046661](https://pmc.ncbi.nlm.nih.gov/articles/PMC6046661/), EN, abstrakt odczytano 29.12.2026.
 
 9. [9-1-1 Caller-Described Heart Attack Symptoms](https://pubmed.ncbi.nlm.nih.gov/35848225/), PMID 35848225, EN, abstrakt odczytano 29.12.2026. Odsyłacz do badania, bez kopiowania nagrań lub protokołów; niezależna recenzja kliniczna otwarta.
+
+10. [Discrepancy between patient-reported and clinician-documented symptoms for myocardial perfusion imaging: initial findings from a prospective registry](https://pubmed.ncbi.nlm.nih.gov/33913488/), PMID 33913488, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji procedur i danych jednostkowych. Recenzja kliniczna otwarta.
