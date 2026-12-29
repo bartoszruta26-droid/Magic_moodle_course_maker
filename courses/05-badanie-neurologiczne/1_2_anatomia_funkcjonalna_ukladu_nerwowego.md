@@ -1279,6 +1279,25 @@ Uczestnik powinien potrafić:
 
 ---
 
+## 21A. Pracownia anatomii przekrojowej: co przedstawia atlas?
+
+National Library of Medicine [13] udostępnia projekt Visible Human: dane przekrojowe anatomiczne, TK i MR pochodzące z dwóch ciał zmarłych osób, opublikowane odpowiednio w 1994 i 1995 r. Wydawca określa zbiór jako domenę publiczną. Oznacza to możliwość studiowania referencyjnych przekrojów, nie reprezentatywność dla całej populacji ani automatyczną zgodność ze współczesnym badaniem konkretnego pacjenta. Parametry i odstępy przekrojów zależą od modalności oraz zestawu. W pracowni rozdzielamy płaszczyznę, orientację, modalność i poziom anatomiczny. Nie należy rozstrzygać strony na podstawie przyzwyczajenia do układu jednego atlasu.
+
+**Grafika źródłowa:** [NLM — pełnokolorowe przekroje anatomiczne](https://www.nlm.nih.gov/research/visible/full_color_png.html) oraz [przykłady MR](https://www.nlm.nih.gov/research/visible/mri.html), materiały VHP, domena publiczna według wydawcy; odsyłacze bez kopii. Alternatywa: modelowe metryki poniżej; oglądanie materiału pośmiertnego nie jest wymagane.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| AN1 | Schemat przekroju nie posiada oznaczenia strony. | Nie przypisywać strony; sprawdzić metrykę. |
+| AN2 | Obraz MR i przekrój anatomiczny nazwano identyczną modalnością. | Rozdziel metody i ich właściwości. |
+| AN3 | Atlas dwóch preparatów uznano za normę dla wszystkich. | Ograniczyć zakres danych referencyjnych. |
+| AN4 | Odstęp przekrojów nazwano grubością struktury. | Odróżnić parametr zbioru i wymiar anatomiczny. |
+| AN5 | Z samego atlasu wyprowadzono rozpoznanie kliniczne. | Atlas służy orientacji, nie ocenie pacjenta. |
+| AN6 | Obrazowi nadano datę i źródło bez potwierdzenia. | Zachować niewiadomą i wskazać wydawcę. |
+
+W modelu 12 kart 9 zawiera modalność, 8 orientację, 6 oba; oba 50%, tylko modalność 3, tylko orientacja 2, brak obu 1. Dotyczy to dokumentów, nie anatomii osób. H5P: [cztery pola anatomii przekrojowej](h5p/01_02_cztery_pola_anatomii_przekrojowej.h5p), klikalna mapa, animacja i trzy pytania; alternatywa w tabeli, pilotaż Moodle otwarty.
+
+---
+
 ## 22. Bibliografia i źródła uzupełniające
 
 Poniższe źródła służą do pogłębienia wiedzy i weryfikacji szczegółów anatomicznych. Materiał rozdziału jest syntezą dydaktyczną, a nie tłumaczeniem ani reprodukcją pojedynczego podręcznika. W razie rozbieżności terminologicznych należy uwzględnić aktualną nomenklaturę anatomiczną i standardy nauczania.
@@ -1316,6 +1335,8 @@ Poniższe źródła służą do pogłębienia wiedzy i weryfikacji szczegółów
 11. Standring S, red. **Gray’s Anatomy: The Anatomical Basis of Clinical Practice.** 42nd ed. Elsevier. Podręcznik referencyjny anatomii człowieka; należy korzystać z wydania dostępnego w bibliotece lub legalnym dostępie instytucjonalnym.
 
 12. Blumenfeld H. **Neuroanatomy Through Clinical Cases.** 3rd ed. Oxford University Press. Podręcznik łączący anatomię układu nerwowego z lokalizacją kliniczną.
+
+13. National Library of Medicine. [Visible Human Project](https://www.nlm.nih.gov/research/visible/index.html), [Getting the Data](https://www.nlm.nih.gov/research/visible/getting_data.html), EN, odczyt 29.12.2026. Zbiór referencyjny domeny publicznej, wyłącznie odsyłacze.
 
 ### Materiały ilustracyjne i atlasy
 
