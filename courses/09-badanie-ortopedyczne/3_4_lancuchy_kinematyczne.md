@@ -164,6 +164,27 @@ Ayık, Armağan i Bakılan [9] opisali randomizowane badanie 30 osób z zespołe
 
 23 + 22 = 45 kolan, 15 + 15 = 30 osób. Stosunek 45/30 = 1,5 obserwacji kolan na osobę, nie odsetek skuteczności. W fikcyjnym arkuszu wpisz oddzielnie grupy, jednostkę randomizacji, miarę i metodę analizy. Nie wykonujemy testów ani obciążeń, nie proponujemy programu leczenia. H5P pozostaje powiązany.
 
+## 3.4.9. Pracownia I. Łańcuch kinematyczny kończyny górnej a wyniki różnych domen
+
+W randomizowanym badaniu opisanym w *International Journal of Therapy and Rehabilitation* [10] porównano trzy grupy obejmujące łącznie 30 zdrowych osób bez urazu: dwa modele ćwiczeń łańcucha kinematycznego obręczy barkowej i grupę kontrolną. W sześciotygodniowej obserwacji nie stwierdzono istotnych różnic między grupami dotyczących poprawy szczytowego momentu siły i średniej mocy. Autorzy wskazują m.in. na możliwy efekt uczenia się pomiaru. Brak istotnej różnicy nie wystarcza, aby uznać metody za równoważne w rozumieniu statystycznym; w szczególności nie można rozciągać tych obserwacji na osoby z urazami, przewlekłym bólem lub odmienną wydolnością.
+
+W badaniu naprzemiennym [11] obejmującym 24 osoby, w tym 12 z bólem barku i 12 bez bólu, porównano aktywację mięśni w dwóch warunkach. Autorzy opisali różnice aktywacji wybranych mięśni, nie dowiedli na tej podstawie długoterminowych wyników klinicznych ani przewagi jednej formy rehabilitacji. Oba badania dotyczą odmiennych domen: pierwsze momentu siły i mocy w czasie, drugie aktywacji mięśni w warunkach eksperymentu. W dokumentacji trzeba zachować jednostkę oraz zakres wniosku odpowiadający rzeczywistemu pomiarowi.
+
+### Stacja I1. Sześć kart interpretacji
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| LK37 | Poprawę w jednej grupie przedstawiono jako wyższą skuteczność względem kontroli. | Wymaga to bezpośredniego porównania zmian między grupami. |
+| LK38 | Brak istotnej różnicy nazwano dowodem równoważności. | Sprawdź projekt i granice niepewności. |
+| LK39 | Wynik badania zdrowych osób przeniesiono na pacjentów po urazie. | Zachowaj zakres populacji. |
+| LK40 | Aktywację EMG utożsamiono ze szczytowym momentem siły. | Rozdziel mierzone wielkości. |
+| LK41 | Dwie obserwacje tej samej osoby opisano jako dwóch niezależnych uczestników. | Rozpoznaj projekt naprzemienny i zależność obserwacji. |
+| LK42 | Różnicę aktywacji uznano za dowód poprawy funkcjonowania. | Wymagaj danych o właściwym punkcie końcowym. |
+
+### Stacja I2. Kontrast w modelu
+
+W fikcyjnych trzech grupach średnie zmiany wynoszą 4, 3 i 2 jednostki umowne. Kontrasty względem kontroli wynoszą odpowiednio 2 i 1, a kontrast między pierwszą i drugą grupą 1. Do oceny precyzji potrzebne są dodatkowe dane o rozrzucie i modelu analizy. Nie jest to wynik żadnej z publikacji ani model obciążenia. Zapisz populację, miarę, kontrast i ograniczenie. Nie wykonujemy ćwiczeń ani prób, nie proponujemy leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, Classification of Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints), EN.
@@ -180,5 +201,8 @@ Ayık, Armağan i Bakılan [9] opisali randomizowane badanie 30 osób z zespołe
 8. Kang J, Lee JY, Park IB. Open Versus Closed Kinetic Chain: Exercise Effects on Center of Pressure and Y-Balance in Middle-Aged Women with Knee Osteoarthritis—A Randomized Controlled Trial. Healthcare. 2025;13(17):2173. [DOI](https://doi.org/10.3390/healthcare13172173), [pełna publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC12428673/), EN, odsyłacz do badania pierwotnego; bez reprodukcji procedur i rycin.
 
 9. Ayık B, Armağan O, Bakılan F. Comparison of open and closed kinetic chain exercises on vastus medialis and vastus medialis oblique in patellofemoral pain syndrome: A randomized, single-blinded, prospective study. Turk J Phys Med Rehab. 2025;71(2):216–225. [DOI](https://doi.org/10.5606/tftrd.2025.15971), [publikacja, tabela 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12305690/), EN, CC BY-NC 4.0; wyłącznie odsyłacz, bez reprodukcji tabel i procedur.
+
+10. Effects of open versus closed kinetic chain shoulder resistance exercise training on torque and power: a randomised controlled trial. Int J Ther Rehabil. [DOI 10.12968/ijtr.2024.0147](https://www.magonlinelibrary.com/doi/full/10.12968/ijtr.2024.0147), [wnioski, PDF s. 10](https://www.magonlinelibrary.com/doi/pdf/10.12968/ijtr.2024.0147#page=10). EN, badanie pierwotne.
+11. Kinetic chain modifies muscle activation in adults with shoulder pain: a randomized cross-over trial. [PMID 39725018](https://pubmed.ncbi.nlm.nih.gov/39725018/), EN, abstrakt badania pierwotnego. Odczyt obu 29.12.2026; odsyłacze bez reprodukcji protokołów.
 
 Odczyt 29.12.2026. Recenzja kliniczna i dydaktyczna oraz test Moodle otwarte.
