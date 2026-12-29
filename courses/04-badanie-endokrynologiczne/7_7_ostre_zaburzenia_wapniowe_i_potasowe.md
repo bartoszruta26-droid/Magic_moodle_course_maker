@@ -213,3 +213,22 @@ Klucz: 1A, 2B, 3B, 4B, 5A, 6B, 7A, 8A, 9B, 10A. Uzasadnienia wynikają z fizjolo
 7. European Resuscitation Council. Guidelines. https://www.erc.edu/
 
 Przed zastosowaniem klinicznym należy sprawdzić aktualną wersję wytycznych, charakterystyki produktów i procedury lokalne. Materiał nie zastępuje konsultacji specjalistycznej.
+
+## 18. Pracownia danych. Wapń całkowity, przeliczony i zjonizowany
+
+Desgagnés i wsp. [8] porównali w badaniu przekrojowym dane 22 658 dorosłych z Alberty, u których oznaczono wapń całkowity i zjonizowany jednocześnie. W klasyfikacji trzech kategorii stężenia zgodność niekorygowanego wapnia całkowitego z wynikiem zjonizowanym wynosiła 74,5%, a dla oryginalnego i uproszczonego wzoru Payne'a odpowiednio 63,0% i 58,7%. Rozbieżności związane z korektą nasilały się przy hipoalbuminemii. Autorzy analizowali też związek wartości liczbowych, lecz miara dopasowania modelu R² nie jest tym samym co zgodność kategorii. Wyniku studyjnego nie należy stosować jako szybkiego przelicznika stężenia aktywnej frakcji u konkretnej osoby. Przy decyzjach klinicznych konieczna jest interpretacja właściwych oznaczeń przez uprawniony zespół.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| WP01 | Wynik skorygowany względem albuminy nazwano bezpośrednim oznaczeniem zjonizowanym. | Zachowaj odrębne przedmioty pomiaru i obliczenia. |
+| WP02 | 74,5% zgodności nazwano czułością hipokalcemii. | To ogólna zgodność klasyfikacji, nie czułość konkretnej kategorii. |
+| WP03 | R² zapisano jako odsetek poprawnych rozpoznań. | Rozpoznaj odrębną miarę statystyczną. |
+| WP04 | Zgodność kategorii uznano za identyczność wartości liczbowych. | Oddziel zgodność kategorii i bezwzględną różnicę. |
+| WP05 | Dane populacji z dwoma oznaczeniami uogólniono na wszystkie osoby. | Uwzględnij kryteria włączenia. |
+| WP06 | Brak wyniku zjonizowanego zastąpiono obliczoną wartością z etykietą „zmierzono”. | Odnotuj brak i rodzaj dostępnego wyniku. |
+
+**Rachunek:** różnica między raportowanymi zgodnościami 74,5% i 58,7% wynosi 15,8 punktu procentowego. Nie jest to różnica stężenia wapnia ani skuteczność leczenia. W fikcyjnym zestawieniu 20 par wyników 15 zgodnych kategorii oznacza 75%, nie 75% czułości. Nie obliczamy progów działania, nie wykonujemy pobrań ani nie zmieniamy leczenia. W rzeczywistym nagłym zagrożeniu potrzebna jest pilna pomoc.
+
+[H5P: cztery pola opisu wapnia i potasu](h5p/07_07_cztery_pola_opisu_wapnia_i_potasu.h5p) — klikalna infografika, cztery etapy i animacja z alternatywą tekstową, trzy zadania interpretacyjne. Grafiki autorskie; pilotaż renderowania/importu i recenzja kliniczna pozostają otwarte.
+
+8. Desgagnés N, King JA, Kline GA, Seiden-Long I, Leung AA. Use of Albumin-Adjusted Calcium Measurements in Clinical Practice. JAMA Netw Open. 2025. [PMID 39836424](https://pubmed.ncbi.nlm.nih.gov/39836424/), doi:10.1001/jamanetworkopen.2024.55251. EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego.
