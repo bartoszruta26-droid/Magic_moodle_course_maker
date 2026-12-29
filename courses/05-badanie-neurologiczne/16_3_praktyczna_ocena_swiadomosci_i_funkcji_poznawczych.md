@@ -299,6 +299,21 @@ Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?
 
 **Klucz:** dostępna jest obserwacja skutecznego wykonania zadania w obu zapisach, ale B dotyczy dodatkowej demonstracji i innego kanału odpowiedzi. Nie wiadomo, czy osoba wykonałaby je nadal po jednym poleceniu ustnym. Ustal, czy doszło do rzeczywistej zmiany stanu, i porównaj te same warunki, gdy jest to bezpieczne. W aktywności warsztatowej obserwator przyznaje punkt za pozostawienie w notatce także informacji o potrzebnej demonstracji. Sama etykieta „kontakt zachowany” tego warunku nie spełnia.
 
+### 8.6. Pracownia dokumentacji: wykonanie oceny a jej trafność
+
+Ihle-Hansen i wsp. [12] opisali projekt poprawy jakości w oddziale udarowym, obejmujący 62 osoby z potwierdzonym udarem. W ciągu pierwszej doby pielęgniarki odnotowały wykonanie 4AT u 49 osób, przy wypisie u 39, a co najmniej raz podczas hospitalizacji u 56. Te trzy wskaźniki dotyczą wykonalności procesu w badanym miejscu, nie czułości narzędzia. Autorzy wskazali trudność w ustalaniu ostrej zmiany stanu w przypadku niedostępności informacji wyjściowej. Zgodziło się uczestniczyć 56% osób spełniających kryteria; próba nie była reprezentatywna dla wszystkich udarów. Projekt nie miał na celu walidacji zgodności między oceniającymi. Nie wyliczamy nieudokumentowanego wyniku ani nie wnioskujemy o nieobecności zaburzeń na podstawie braku oceny.
+
+| Karta | Fikcyjny zapis | Rozwiązanie |
+|---|---|---|
+| SP1 | 49/62 nazwano czułością narzędzia. | To odsetek wykonanych ocen we wskazanym okresie. |
+| SP2 | 39 i 49 potraktowano jako dwie rozłączne grupy. | Bez tabeli par nie zakładaj rozłączności. |
+| SP3 | Brak historii stanu wyjściowego nazwano brakiem ostrej zmiany. | Zachowaj informację nieznaną. |
+| SP4 | 56% uczestnictwa utożsamiono ze skutecznością przesiewu. | To udział osób wyrażających zgodę wśród kwalifikujących się. |
+| SP5 | Wynik projektu jakościowego uznano za pełną walidację narzędzia. | Rozróżnij cele i projekt badania. |
+| SP6 | Z powodu niepełnej karty odroczono zgłoszenie nagłego pogorszenia. | W rzeczywistym zagrożeniu natychmiastowa pomoc. |
+
+Oblicz 56/62 ≈ 90,3% i 39/62 ≈ 62,9%. Nie ustalaj wyników klinicznych z tych mianowników. [Interaktywna plansza: cztery pola oceny i braków](h5p/16_03_cztery_pola_oceny_i_brakow.h5p) — cztery hotspoty, animacja oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa w tabeli. Pakiet do recenzji i pilotażu Moodle; nie wykonujemy badań na osobach.
+
 ## 9. Materiały audiowizualne i źródła internetowe
 
 | Materiał | Język, wydawca i stan kontroli | Proponowana praca |
@@ -326,5 +341,7 @@ Podczas ponownej oceny użyj krótkiej listy kontrolnej. **Czy oceniasz to samo?
 10. The 4AT. [4AT Polski](https://www.the4at.com/4at-polskie), [polska karta PDF, wersja 1.0](https://www.the4at.com/wp-content/uploads/2026/07/4AT_Polish_10_PDF.pdf). Materiał źródłowy tłumaczenia i punktacji; zakres użycia określa miejscowa procedura. Dostęp: 3 grudnia 2026.
 
 11. World Health Organization. [International Classification of Functioning, Disability and Health (ICF)](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health). Ramy opisu funkcjonowania i środowiska; w warsztacie nie określa się kwalifikatorów na podstawie pojedynczej obserwacji. Dostęp: 3 grudnia 2026.
+
+12. Ihle-Hansen H, Johnsen N, Jankowiak T, et al. Delirium screening in a stroke unit by nurses using 4AT: Results from a quality improvement project. Nurs Open. 2023. [Pełny artykuł](https://pmc.ncbi.nlm.nih.gov/articles/PMC10563406/), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji procedur.
 
 **Do rozbudowy 16.3:** przegląd merytoryczny, dalsza kontrola nagrań oraz test Moodle przed uznaniem lekcji za ukończoną.
