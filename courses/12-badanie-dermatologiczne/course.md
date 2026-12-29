@@ -168,6 +168,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 7.1.2. Temperatura
 - 7.1.3. Wilgotność
 
+[Teoria](modul-07/07-01/rozdzial.md)
+
 ### 7.2. Ocena ogniska
 
 - 7.2.1. Spoistość
