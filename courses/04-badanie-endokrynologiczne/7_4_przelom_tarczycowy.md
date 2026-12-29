@@ -1290,6 +1290,27 @@ W dokumentacji należy odnotować:
 - Wczesna poprawa kliniczna jest ważniejsza niż szybka normalizacja TSH.
 - Pacjent wymaga leczenia w warunkach szpitalnych, często intensywnego nadzoru.
 
+## 29.1. Pracownia uzupełniająca: wynik rejestru i brakujące dane
+
+W japońskim prospektywnym rejestrze Furukawy i wsp. [6] włączono 110 osób. W tabeli 1 wynik śmiertelności w 30. dniu opisano jako 6/109 (5,5%), wobec 38/356 (10,7%) we wcześniejszym badaniu ogólnokrajowym; p = 0,13. W 180. dniu odnotowano 7/106 (6,6%). Różna dostępność danych i odmienny horyzont obserwacji wymagają zachowania oddzielnych mianowników. W porównaniu historycznym nie losowano pacjentów do okresów, a rejestr miał ograniczenia rekrutacji. Różnicy odsetków nie wolno przedstawiać jako pewnego efektu konkretnej interwencji. Brak istotności nie oznacza dowodu równoważności obu okresów. Aktualny konsensus wielotowarzystwowy z 2026 r. [1] pozostawia rozpoznanie w zakresie profesjonalnej oceny klinicznej.
+
+### Stacja A. Sześć kart metryki dowodu
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PT1 | Wynik dnia 30 zapisano z mianownikiem 110 bez oznaczenia braku. | Zachować 109 dostępnych wyników oraz brak. |
+| PT2 | Porównano dzień 30 z dniem 180 bez daty. | Odnotować odrębne horyzonty i mianowniki. |
+| PT3 | p = 0,13 uznano za dowód identyczności wyników. | Nie utożsamiać braku istotności z równoważnością. |
+| PT4 | Rejestr i dane historyczne nazwano randomizowanym eksperymentem. | Ustalić projekt i ograniczenia doboru. |
+| PT5 | Wynik grupowy uznano za pewne rokowanie konkretnej osoby. | Nie wywodzić takiego wniosku z rejestru. |
+| PT6 | Nieznany raport uznano za powód opóźnienia pilnej pomocy. | W realnym zagrożeniu nie czekać, wezwać 112/999. |
+
+### Stacja B. Rachunek i granica
+
+Oblicz 6/109 ≈ 5,5%, 7/106 ≈ 6,6%. Nie sumuj liczników z kolejnych momentów obserwacji. Zapisz populację, czas, dostępne dane i ograniczenie. Nie wykonujemy badań na osobach, nie ustalamy dawek, nie stosujemy skali klinicznej na uczestnikach.
+
+[H5P: cztery pola odczytu rejestru przełomu tarczycowego](h5p/07_04_cztery_pola_przelomu_tarczycowego.h5p) — cztery hotspoty, wybierane slajdy, GIF i trzy decyzje. Alternatywa: karty PT1–PT6; pakiet content-only, renderowanie i recenzja kliniczna otwarte.
+
 ## 30. Bibliografia i wiarygodne źródła
 
 Poniższe źródła dobrano z uwzględnieniem aktualności, rangi organizacji naukowych, dostępności pełnego tekstu i przydatności klinicznej. Najnowszym dokumentem w zakresie postępowania jest wspólny konsensus z 2026 r. Nie jest to dokument oparty na dużych randomizowanych badaniach interwencyjnych – ze względu na rzadkość przełomu wiele zaleceń opiera się na obserwacjach, rejestrach i konsensusie ekspertów.
@@ -1304,7 +1325,7 @@ Poniższe źródła dobrano z uwzględnieniem aktualności, rangi organizacji na
 
 5. Kahaly GJ, Bartalena L, Hegedüs L, Leenhardt L, Poppe K, Pearce SH. 2018 European Thyroid Association Guideline for the Management of Graves’ Hyperthyroidism. *European Thyroid Journal*. 2018;7(4):167–186. doi:10.1159/000490384. https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/
 
-6. Furukawa Y, Tanaka K, Isozaki O, et al. Prospective Multicenter Registry-Based Study on Thyroid Storm: The Guidelines for Management From Japan Are Useful. *The Journal of Clinical Endocrinology & Metabolism*. 2025;110(1):e87–e96. doi:10.1210/clinem/dgae124. Publikacja elektroniczna: 2024. https://academic.oup.com/jcem/article/110/1/e87/7624230
+6. Furukawa Y, Tanaka K, Isozaki O, et al. Prospective Multicenter Registry-Based Study on Thyroid Storm: The Guidelines for Management From Japan Are Useful. *The Journal of Clinical Endocrinology & Metabolism*. 2025;110(1):e87–e96. doi:10.1210/clinem/dgae124. Publikacja elektroniczna: 2024. https://academic.oup.com/jcem/article/110/1/e87/7624230; [PMC11651683, tabela 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC11651683/), EN, odczyt 29.12.2026.
 
 7. Lee SY, Modzelewski KL, Law AC, et al. Comparison of Propylthiouracil vs Methimazole for Thyroid Storm in Critically Ill Patients. *JAMA Network Open*. 2023;6(4):e238655. doi:10.1001/jamanetworkopen.2023.8655. https://pmc.ncbi.nlm.nih.gov/articles/PMC10083678/
 
