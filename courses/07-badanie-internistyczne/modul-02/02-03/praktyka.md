@@ -114,3 +114,18 @@ W 30 fikcyjnych rekordach 24 opisuje przekazanie materiału, 18 potwierdzony dos
 ## Stacja O. Dwa mianowniki
 
 W 30 fikcyjnych zaproszeniach do oceny tekstu odnotowano 18 odpowiedzi, z czego sześć wskazuje tę samą trudność. Wskaźnik odpowiedzi: 60%; odsetek zgłoszeń tej trudności wśród odpowiedzi: 33,3%. Iloraz 6/30 = 20% odnosi się do zaproszeń, nie oszacowania częstości problemu u wszystkich. Nieznany status pozostałych kart zachowujemy odrębnie. Zaproponuj korektę fikcyjnego materiału i sposób jej oceny na przykładowych dokumentach, nie na rzeczywistych osobach.
+
+## Stacja P. Przekazanie odpowiedzialności
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TK43 | W notatce „ktoś oddzwoni” brak wskazania funkcji odpowiedzialnej. | Oddziel intencję od uzgodnionych zadań. |
+| TK44 | Wiadomość w portalu ma status wysłanej, lecz brak informacji o odbiorze. | Zachować dwa odrębne statusy oraz niewiadomą. |
+| TK45 | Osoba podała numer telefonu, ale nie wyraziła preferencji SMS. | Zaznaczyć brak ustalenia; nie przyjmować preferencji automatycznie. |
+| TK46 | Formularz zawiera pytanie o wynik kliniczny, które zamknięto po wpisaniu daty następnej wizyty. | Nie zamykać sprawy merytorycznej bez potwierdzonego rozstrzygnięcia. |
+| TK47 | Do zwykłego przypomnienia dołączono zbędny opis zdrowia. | Rozpoznać ryzyko prywatności; oddzielić informacje chronione od organizacyjnych. |
+| TK48 | Zespół policzył wszystkie próby kontaktu jako odrębne osoby. | Rozróżnić jednostkę liczenia, zachować identyfikator fikcyjnej sprawy. |
+
+## Stacja Q. Oś i odpowiedzialność
+
+Na 12 abstrakcyjnych kartach odnotowano 18 prób, w tym 10 zakończonych potwierdzonym odbiorem; próby dotyczą ośmiu odrębnych kart. Iloraz 10/18 = 55,6% dotyczy prób, 8/12 = 66,7% dotyczy kart z przynajmniej jedną potwierdzoną odpowiedzią. Wzrost liczby prób nie musi oznaczać większego zasięgu. Nie wiemy, ile pytań merytorycznych zostało rozstrzygniętych. Uczestnik tworzy wzorcowy zapis z pięcioma polami: cel, termin, odpowiedzialna funkcja, dopuszczalny kanał, stan sprawy. Następnie wskazuje, gdzie potrzebne jest potwierdzenie przez właściwą osobę. Nie używa rzeczywistych danych kontaktowych, nie wysyła wiadomości ani nie ustala rzeczywistych terminów czy decyzji klinicznych. Oceniamy poprawność rozróżnienia etapów oraz ochronę prywatności, nie skuteczność opieki.

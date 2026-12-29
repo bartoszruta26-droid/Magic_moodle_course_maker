@@ -75,6 +75,12 @@ AHRQ Tool 12 [8] zwraca uwagę na odrębność posiadania materiału edukacyjneg
 
 AHRQ Tool 17 [9] opisuje wykorzystanie perspektywy pacjentów do rozpoznawania przeszkód organizacyjnych i informacyjnych. Należy odróżnić zebrane uwagi od reprezentatywnej oceny całej populacji oraz wybór rozwiązania od potwierdzenia jego wdrożenia. Dokument podkreśla dobrowolność przekazania opinii, ochronę poufności i zbiorcze wykorzystanie wyników. W praktyce dydaktycznej analizujemy wyłącznie syntetyczne notatki o materiałach organizacyjnych, bez ankietowania rzeczywistych osób. Brak odpowiedzi nie dowodzi ani zadowolenia, ani niezadowolenia. Uwaga dotycząca jednej wersji komunikatu powinna być powiązana z jej datą, aby po poprawie nie tworzyć pozoru zweryfikowanej skuteczności. [Stacje N–O](praktyka.md#stacja-n-uwaga-i-status-korekty) uczą takiego rozróżnienia.
 
+## 10. Kontakt następczy: odpowiedzialność i zamknięcie sprawy
+
+AHRQ Tool 6 [10] podkreśla konieczność ustalenia celu kontaktu, przypisania odpowiedzialności, preferowanego kanału oraz monitorowania faktycznego wykonania. W praktyce organizacyjnej jest różnica pomiędzy odnotowaniem możliwości kontaktu, zaplanowaniem konkretnego terminu, potwierdzeniem dotarcia wiadomości i rozstrzygnięciem pytania. Każdy etap może zakończyć się inaczej. Przykładowo system wysłał przypomnienie, ale nie ma podstaw, by uznać, że odbiorca je przeczytał. Potwierdzenie odebrania wiadomości również nie zamyka pytania klinicznego, jeśli wymaga ono konsultacji osoby uprawnionej.
+
+Rozdzielamy zwykłe uzgodnienie organizacyjne od informacji wymagającej ochrony i właściwej oceny klinicznej. Nie należy zakładać preferencji SMS tylko na podstawie posiadania telefonu. Nie przesyłamy poufnych informacji kanałem niezatwierdzonym. Pilność ustala kompetentny członek zespołu; w faktycznym nagłym zagrożeniu potrzebna jest natychmiastowa pomoc, nie oczekiwanie na rutynowy kontakt. [Stacje P–Q](praktyka.md#stacja-p-przekazanie-odpowiedzialności) dotyczą dokumentacji organizacyjnej, a nie decyzji terapeutycznych. Przed zastosowaniem rozwiązań amerykańskiego poradnika konieczna jest ocena lokalnych wymogów i kompetencji.
+
 ## Źródła
 
 1. NICE. [CG138, komunikacja, 1.5.4–1.5.7](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429#page=16), EN.
@@ -92,5 +98,7 @@ AHRQ Tool 17 [9] opisuje wykorzystanie perspektywy pacjentów do rozpoznawania p
 8. AHRQ. [Use Health Education Material Effectively: Tool 12](https://www.ahrq.gov/health-literacy/improve/precautions/tool12.html), 3rd ed., EN, przegląd 02.2024, odczyt 29.12.2026. Odsyłacz bez reprodukcji dokumentu.
 
 9. AHRQ. [Get Patient Feedback: Tool 17](https://www.ahrq.gov/health-literacy/improve/precautions/tool17.html), 3rd ed., EN, przegląd 05.2024, odczyt 29.12.2026; odsyłacz bez reprodukcji formularzy.
+
+10. AHRQ. [Follow Up with Patients: Tool 6](https://www.ahrq.gov/health-literacy/improve/precautions/tool6.html), 3rd ed., EN, przegląd 02.2024, odczyt 29.12.2026. Odsyłacz do opracowania organizacyjnego bez kopiowania formularzy.
 
 Recenzja i Moodle otwarte.
