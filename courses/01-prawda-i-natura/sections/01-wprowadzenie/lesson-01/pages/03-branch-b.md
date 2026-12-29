@@ -47,6 +47,25 @@ Arystoteles w *Metafizyce*, księga IV, rozdział 3, omawia zasadę niesprzeczno
 
 Wybierz dwie karty, zapisz przedmiot, czas, znaczenie oraz źródło. Następnie wskaż, co można zweryfikować i co pozostaje nierozstrzygnięte. Nie zmieniaj pierwotnych zdań, dopóki nie wyjaśnisz, jaki problem zawierają. Dobre wyjaśnienie pozwoli drugiej osobie prześledzić zmianę argumentacji. Nie oceniamy osoby za sam błąd odpowiedzi. Powtórka H5P pozostaje dostępna na tych samych zasadach.
 
+## Dodatkowy wybór D: dokładne zaprzeczenie i twierdzenia przeciwne
+
+W *Hermeneutyce* (De interpretatione), rozdziały 6–7, Arystoteles rozróżnia afirmację i negację oraz analizuje zakres twierdzeń ogólnych. Porównaj [tekst źródłowy, EN](https://classics.mit.edu/Aristotle/interpretation.1.1.html) i [wydanie greckie Bekker, rozdział 7](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0086.tlg017.1st1K-grc1%3A7/). W naszym ćwiczeniu posługujemy się współczesnym modelem logicznym nad określonym, niepustym zbiorem kart. Zaprzeczeniem zdania „wszystkie karty mają oznaczenie” jest „co najmniej jedna karta nie ma oznaczenia”, a nie „żadna karta nie ma oznaczenia”. To drugie jest mocniejszym twierdzeniem przeciwnym. Oba twierdzenia ogólne mogą być fałszywe, jeśli zbiór zawiera karty obu rodzajów.
+
+### Stacja D1. Sześć kart zaprzeczeń
+
+| Karta | Fikcyjny zapis | Rozwiązanie |
+|---|---|---|
+| B13 | Każdy z pięciu dokumentów ma datę. | Dokładna negacja: przynajmniej jeden nie ma daty. |
+| B14 | Żaden dokument nie ma daty. | Negacja: przynajmniej jeden ma datę. |
+| B15 | Trzy karty podpisane, dwie niepodpisane. | Fałszywe są oba twierdzenia: wszystkie podpisane i żadna podpisana. |
+| B16 | Znaleziono jeden wyjątek od reguły ogólnej. | Wystarczy do jej obalenia w danym zbiorze, nie dowodzi braku reguły gdzie indziej. |
+| B17 | Widziano tylko jedną z pięciu kart. | Nie wnioskuj o wszystkich bez dodatkowych danych. |
+| B18 | Nie wiadomo, czy zestaw jest kompletny. | Rozdziel znany fragment od zakresu ogólnej tezy. |
+
+### Stacja D2. Sprawdź wniosek na przykładzie
+
+Narysuj pięć prostokątów, zaznacz trzy. Zapisz cztery zdania o obecności i braku oznaczenia, następnie nadaj im wartości logiczne dla tego modelu. Zmień jedną kartę i sprawdź, które zdania zmieniły wartość. Wyjaśnij koledze, dlaczego nie każdy spór o regułę ogólną wymaga przedstawiania przeciwnej reguły ogólnej. Nie zmieniaj punktacji lekcji i nie używaj przykładów dotyczących wartości osób. Żadna z kart nie zastępuje uzasadnienia źródłowego.
+
 W projekcie lekcji przewidziano powrót do pytania lub przejście dalej. Skorzystaj z przycisków dostępnych po wdrożeniu. Nie zmieniono zasad oceniania; ich rzeczywiste działanie wymaga pilotażu Moodle.
 
-Źródła odczytano 27.12.2026, 28.12.2026 i 29.12.2026 (Arystoteles, Metafizyka IV), EN; odsyłacze bez reprodukcji tekstów.
+Źródła odczytano 27.12.2026, 28.12.2026 i 29.12.2026 (Arystoteles, Metafizyka IV), EN; odsyłacze bez reprodukcji tekstów. Arystoteles, De interpretatione 6–7, wersje EN i grecka, odczyt 29.12.2026.
