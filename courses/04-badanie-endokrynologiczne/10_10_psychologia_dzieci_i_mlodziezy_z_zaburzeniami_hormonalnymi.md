@@ -96,6 +96,21 @@ Lafontaine i wsp. [7] przeanalizowali dane początkowe 153 nastolatków z cukrzy
 
 W fikcyjnym modelu 20 kart przejścia 15 ma opis preferencji osoby, 12 potwierdzonego kontaktu z zespołem, dziewięć oba. Oba: 45%; tylko preferencje: sześć; tylko kontakt: trzy; żadne: dwa. Sporządź metrykę braków i statusów bez używania prawdziwych danych. Nie jest to miara gotowości psychologicznej i nie zastępuje indywidualnego planu opieki. H5P pozostaje powiązany.
 
+## 7.3. Pracownia F. Początkowe przejście a utrzymanie ciągłości opieki
+
+W retrospektywnym opracowaniu doświadczeń jednego ośrodka [8] opisano 59 osób z wrodzonym przerostem nadnerczy, które przekazano do opieki dla dorosłych. Autorzy przyjęli jako wskaźnik udanego przejścia co najmniej dwie wizyty w poradni dla dorosłych po pierwszym kontakcie w poradni przejściowej; uzyskali 84,7%. Jednocześnie 34 osoby (57,6%) nadal pozostawały pod opieką poradni w momencie analizy, jedna się przeprowadziła, a 24 (40,7%) utracono z dalszej obserwacji. Są to różne punkty końcowe i perspektywy czasowe, więc nie należy traktować 84,7% i 57,6% jako miar identycznego zjawiska. Zachowanie ciągłości kontaktu nie jest równoznaczne z określeniem dobrostanu psychicznego ani wyleczeniem. Nie przypisujemy przyczyn braku kontaktu bez danych, nie oceniamy nastolatków i nie podejmujemy decyzji dotyczących farmakoterapii.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DM13 | Dwie wizyty uznano za gwarancję wieloletniej opieki. | To operacyjna definicja początkowego przejścia. |
+| DM14 | Utratę kontaktu nazwano odmową osoby. | Przyczyna nie została automatycznie ustalona. |
+| DM15 | 34 osoby nadal w poradni nazwano 34 osobami wyleczonymi. | To status kontaktu, nie efekt zdrowotny. |
+| DM16 | Przeprowadzkę utożsamiono z zerwaniem całej opieki. | Brak informacji o dalszej opiece w innym miejscu. |
+| DM17 | Dane jednego ośrodka uznano za wskaźnik każdego programu. | Zachowaj kontekst projektu. |
+| DM18 | Ocenę ciągłości nazwano oceną wartości człowieka. | Nie utożsamiaj wskaźnika organizacyjnego z godnością. |
+
+34/59 ≈ 57,6%; 24/59 ≈ 40,7%; 1/59 ≈ 1,7%. W modelowej karcie zapisz osobno datę pierwszego kontaktu, potwierdzenie kolejnego, aktualny status opieki i ewentualny brak informacji. Oceniający sprawdza poprawność danych, nie zachowanie młodej osoby. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. American Thyroid Association. Hypothyroidism in Children and Adolescents. [Materiał](https://www.thyroid.org/hypothyroidism-children-adolescents/).
@@ -107,5 +122,7 @@ W fikcyjnym modelu 20 kart przejścia 15 ma opis preferencji osoby, 12 potwierdz
 6. [Health-related quality of life among adolescents with type 1 diabetes since the second wave of the COVID-19 pandemic in Germany](https://pubmed.ncbi.nlm.nih.gov/37967993/), PMID 37967993, [PMC10660822](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660822/), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji kwestionariusza.
 
 7. Lafontaine S, Mok E, Frei J, et al. Associations of Diabetes-related and Health-related Quality of Life With Glycemic Levels in Adolescents With Type 1 Diabetes Preparing to Transition to Adult Care. Can J Diabetes. 2023;47(6):525–531. [PMID 37182591](https://pubmed.ncbi.nlm.nih.gov/37182591/), doi:10.1016/j.jcjd.2023.05.002, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji kwestionariuszy.
+
+8. [Transition from Paediatric to Adult Care in CAH: 20 Years of Experience at a Tertiary Referral Center](https://pubmed.ncbi.nlm.nih.gov/38171370/), PMID 38171370, EN, abstrakt odczytano 29.12.2026. Odsyłacz do analizy organizacji opieki, nie instrukcja kliniczna.
 
 Materiał dydaktyczny do niezależnej recenzji pediatrycznej, endokrynologicznej, psychologicznej i prawnej oraz próby importu Moodle.
