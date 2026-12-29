@@ -1,0 +1,26 @@
+# 2.10. Pracownia uzupełniająca: status czynnika i kontrola informacji
+
+[Materiał gałęzi kursowej](2_10_anafilaksja_w_wywiadzie.md) · [Odrębna wersja na main](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/07acda7b00c31e507b2af876b5a101b8075bb509/courses/10-badanie-alergologiczne/2_10_anafilaksja_w_wywiadzie.md) · [H5P](h5p/02_10_cztery_pola_wywiadu.h5p)
+
+> Materiał do recenzji klinicznej i dydaktycznej, uzupełnienie dwóch niezależnie rozwijanych wersji. Nie zmieniono żadnej z nich. Karty są fikcyjne. W rzeczywistym zagrożeniu natychmiast wezwać pomoc 112/999, nie odraczać jej dla dokumentacji. Nie przeprowadzamy wywiadów na osobach, prób ekspozycyjnych ani leczenia.
+
+## Stacja H. Czynnik nieznany a stan informacji
+
+W analizie kanadyjskiego rejestru anafilaksji [1] uwzględniono 3922 przypadki, spośród których 295 zaklasyfikowano jako anafilaksję o nieznanym czynniku wyzwalającym. Ośrodki uczestniczyły w zbieraniu danych na oddziałach ratunkowych w latach 2011–2018. Autorzy oceniali również informacje uzyskane podczas dalszej obserwacji. U 11 spośród 76 osób, do których dotarto w tej fazie, wskazano pokarm jako przyczynę zdarzenia. Wartości odnoszą się do określonych etapów i odpowiednich mianowników; nie należy przypisywać tej proporcji każdemu przypadkowi z nieustalonym czynnikiem. Nieznany czynnik nie oznacza, że udowodniono jego nieistnienie. Zmiana statusu informacji nie jest nowym epizodem. Nie podejmujemy prób ponownej ekspozycji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AW19 | Nieznany czynnik wpisano jako brak czynnika. | Zachowaj status nieustalony. |
+| AW20 | 295 nazwano liczbą potwierdzonych alergii pokarmowych. | To grupa z nieznanym czynnikiem. |
+| AW21 | 11/76 odniesiono do wszystkich 3922 przypadków. | Rozdziel podgrupę kontrolowaną i rejestr. |
+| AW22 | Zmianę statusu dokumentacji uznano za nową reakcję. | Zachowaj identyfikator epizodu. |
+| AW23 | Nieodnotowany kontakt kontrolny nazwano potwierdzonym brakiem przyczyny. | Oddziel brak kontaktu i wynik oceny. |
+| AW24 | Fikcyjna karta sugeruje próbę ponownej ekspozycji. | Nie wykonujemy prób; pilna pomoc w realnym zagrożeniu. |
+
+## Stacja I. Mianowniki
+
+295/3922 ≈ 7,5% zarejestrowanych przypadków, 11/76 ≈ 14,5% osób objętych dalszym kontaktem w opisanej grupie. Porównanie tych odsetków bez wskazania etapów nie ma sensu. Przygotuj dwie syntetyczne metryki ze statusem początkowym i późniejszym, źródłem oraz datą. Nie przypisuj wyniku, którego nie potwierdzono.
+
+## Źródło
+
+1. [Emergency Management of Anaphylaxis Due to an Unknown Trigger: An 8-Year Follow-Up Study in Canada](https://pubmed.ncbi.nlm.nih.gov/30476682/), PMID 30476682, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez odtwarzania procedur; recenzja i Moodle otwarte.
