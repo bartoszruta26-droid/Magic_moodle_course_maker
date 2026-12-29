@@ -53,3 +53,18 @@ W abstrakcyjnym modelu różnice wskazań A–B wynoszą −2, −1, +1, +2 jedn
 ## Stacja G. Trzy statystyki
 
 Dla czterech fikcyjnych liczb 2, 3, 5, 6 średnia wynosi 4, minimum 2, maksimum 6, rozstęp 4. W modelu 2, 4, 4, 6 średnia pozostaje 4, lecz inne jest rozmieszczenie wartości. To abstrakcyjne dane bez jednostek, nie termogram ani wynik publikacji. Uczestnik określa nazwę statystyki, źródło oraz zakres wniosku. H5P zachowuje dotychczasowy zakres.
+
+## Stacja H. Odrębne jednostki analizy
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| BP19 | 36 próbek opisano jako 36 osób. | Ustalić oddzielnie 18 uczestników i 36 obserwacji. |
+| BP20 | Zakres 0,747–0,971 nazwano przedziałem ufności. | To zestaw wartości dla różnych analiz. |
+| BP21 | Wyniki różnych cech przypisano tylko wilgotności. | Sprawdzić zmienną i właściwe oszacowanie. |
+| BP22 | Dwa urządzenia dają powtarzalne wyniki, więc uznano je za zamienne. | Powtarzalność wewnątrz metody nie wystarcza. |
+| BP23 | Korelacja została zapisana jako zgodność bezwzględna. | Rozdzielić współzmienność od wielkości różnic. |
+| BP24 | Z cechy powierzchniowej wyprowadzono pewną ocenę nawodnienia całego organizmu. | Zachować zakres pomiaru; nie ustalać rozpoznania. |
+
+## Stacja I. Przykład liczbowy
+
+W modelu abstrakcyjnym A odnotowuje 1, 2, 3, 4, B odnotowuje 6, 7, 8, 9. Uporządkowanie jest identyczne, korelacja liniowa wynosi 1, lecz każda różnica B−A wynosi 5 jednostek umownych. Nie są to wyniki badania [6]. Zapisz miarę, jednostkę analizy, metodę i ograniczenie. Nie wykonujemy pomiarów ani badań skóry.

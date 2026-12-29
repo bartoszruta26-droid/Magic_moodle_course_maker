@@ -46,6 +46,12 @@ Da Silva i wsp. [4] porównali analizę termogramów 40 zdrowych uczestników pr
 
 [Stacje F–G](praktyka.md#stacja-f-co-porównywano) wykorzystują wyłącznie abstrakcyjne liczby i metryki. Uczestnik nie mierzy temperatury, nie dotyka skóry i nie wyciąga diagnozy z odczytu.
 
+## 7.1.6. Odtwarzalność jednej metody a porównywalność urządzeń
+
+Girasol i wsp. [6] analizowali pomiary trzech odrębnych cech skóry (tonacji, wilgotności, natłuszczenia), obejmując 36 próbek od 18 uczestników i dwóch doświadczonych oceniających. Zbiorczo dla analizowanych miar podali zakres ICC przy powtórzeniach przez tego samego oceniającego 0,747–0,971, a między oceniającymi 0,541–0,939. Nie są to przedziały ufności jednego wyniku ani wartości przypisane wyłącznie wilgotności. W porównaniu urządzeń zarejestrowano niewielki związek wyników wilgotności. Odtwarzalność w określonych warunkach nie wystarcza zatem do wnioskowania o zamienności urządzeń. Związek statystyczny również nie dowodzi zgodności wartości bezwzględnych.
+
+Liczba próbek odzwierciedla ocenę obustronną, nie liczbę niezależnych uczestników; zależność między obserwacjami może mieć znaczenie dla analizy. Odsyłacz do [stacji H–I](praktyka.md#stacja-h-odrębne-jednostki-analizy) służy ćwiczeniu czytania dokumentów bez oceny rzeczywistego nawodnienia ani stanu skóry.
+
 ## Źródła
 
 1. DermNet. [Examination of the skin](https://dermnetnz.org/cme/principles/examination-of-the-skin), EN, opis zakresu cech i zgody; odsyłacz bez reprodukcji procedur.
@@ -55,5 +61,7 @@ Da Silva i wsp. [4] porównali analizę termogramów 40 zdrowych uczestników pr
 
 4. Da Silva W, Machado AS, Kunzler MR, et al. Reproducibility of skin temperature analyses by novice and experienced evaluators using infrared thermography. J Therm Biol. 2022;110:103345. doi:10.1016/j.jtherbio.2022.103345. [PMID 36462854](https://pubmed.ncbi.nlm.nih.gov/36462854/). EN, źródło pierwotne.
 5. FDA. [Non-contact Infrared Thermometers](https://www.fda.gov/medical-devices/general-hospital-devices-and-supplies/non-contact-infrared-thermometers). EN, ograniczenia metody. Odczyt obu 29.12.2026; odsyłacze bez reprodukcji procedur.
+
+6. Girasol CE, Rangon FB, Borsari GC, et al. Intrareliability and Interreliability of Low-Cost Devices to Measure Skin Tone, Moisture, and Oiliness. Adv Skin Wound Care. 2023;36(7):1–6. [PMID 37338950](https://pubmed.ncbi.nlm.nih.gov/37338950/), [DOI](https://doi.org/10.1097/01.ASW.0000935992.43962.1f). EN, odczyt 29.12.2026, odsyłacz do abstraktu bez reprodukcji.
 
 Recenzja kliniczna i dydaktyczna oraz Moodle otwarte.
