@@ -1388,4 +1388,24 @@ Podczas nauczania narzędzi przesiewowych należy szczególnie podkreślać, że
 
 W ocenie neurologicznej ważne jest zarówno wykrycie zaburzenia, jak i uczciwe określenie granic pomiaru. Pacjent nie jest sumą punktów. Rzetelny badający łączy wiedzę naukową z uważnym słuchaniem, szacunkiem dla godności człowieka i odpowiedzialnością za bezpieczeństwo. Właściwie dobrany test ma służyć rozumieniu potrzeb pacjenta i organizacji pomocy, a nie etykietowaniu go ani ograniczaniu jego podmiotowości.
 
+
+## 29. Warsztat: liczba osób a liczba powtórnych obserwacji
+
+Hogan i wsp. (2026) zestawili dane dwóch prospektywnych kohort DELPHIC i DECIDE, przy czym wynik 4AT został zoperacjonalizowany z już istniejących danych dotyczących oceny majaczenia, a nie pozyskany przez identyczne stosowanie oryginalnego formularza w każdym przypadku. W 396 unikalnych uczestnikach przeanalizowano 2468 ocen. Oszacowania czułości i swoistości wyniosły 0,73 i 0,89. W trzech podgrupach wyodrębnionych według wyjściowego funkcjonowania poznawczego czułość wynosiła odpowiednio 0,82, 0,73 i 0,71. Autorzy wskazali ograniczenie związane z dostępnością informacji klinicznych. Nie traktujemy wyniku zrekonstruowanego narzędzia jako indywidualnego rozpoznania ani jako formalnego dowodu równoważności między kategoriami.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| NP1 | 2468 ocen nazwano liczbą niezależnych uczestników. | Rozdziel liczbę osób i obserwacji; uwzględnij powtarzane pomiary. |
+| NP2 | Wynik odtworzono z innych ocen, ale opisano jako oryginalny formularz. | Zachowaj metodę operacjonalizacji i jej ograniczenia. |
+| NP3 | Trzy estymaty czułości uznano za identyczne. | Sprawdź niepewność i projekt porównania, nie deklaruj równoważności. |
+| NP4 | 0,89 swoistości nazwano odsetkiem chorych. | Odróżnij definicję parametru od częstości choroby. |
+| NP5 | Brak informacji klinicznej uznano za potwierdzenie prawidłowej obserwacji. | Zapisz brak i jego wpływ na interpretację. |
+| NP6 | Wynik grupowy potraktowano jako wystarczającą podstawę rozpoznania u jednej osoby. | Wskaż granice przesiewu i odpowiedzialność uprawnionego zespołu. |
+
+Stacja pierwsza: porównaj mianowniki i jednostki analizy; 2468/396 ≈ 6,23 to stosunek liczby ocen do uczestników, nie liczba ocen każdej osoby. Stacja druga: popraw trzy zdania zawierające wnioski szersze od danych. Ćwiczenie dotyczy agregatów i fikcyjnej dokumentacji, nie wykonujemy testów przesiewowych, nie odtwarzamy arkuszy oraz nie podejmujemy indywidualnych decyzji klinicznych.
+
+[H5P: osoby i obserwacje](h5p/07_08_osoby_i_obserwacje.h5p) — cztery hotspoty, cztery slajdy, GIF i trzy zadania z wyjaśnieniami. Autorski wspólny schemat mapy numerycznej z tekstową alternatywą; dostępność i renderowanie wymagają pilotażu w Moodle.
+
+Źródło: Hogan P, Cheston H, Dunne O, et al. Diagnostic test accuracies of 4AT items are consistent across the range of baseline cognition: results from two prospective studies. Age Ageing. 2026;55(6):afag182. [PMID 42341202](https://pubmed.ncbi.nlm.nih.gov/42341202/), [DOI](https://doi.org/10.1093/ageing/afag182), EN, CC BY 4.0 zgodnie z artykułem [PMC13293242](https://pmc.ncbi.nlm.nih.gov/articles/PMC13293242/). Odczyt 29.12.2026; odsyłacz bez reprodukcji formularzy. Niezależna recenzja kliniczna otwarta.
+
 **Koniec rozdziału 7.8.**

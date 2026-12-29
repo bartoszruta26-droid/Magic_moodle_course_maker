@@ -604,6 +604,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Znaczenie informacji od opiekuna
 
 ### 7.8. Narzędzia przesiewowe
+- [Rozdział i warsztat interpretacji obserwacji](7_8_narzedzia_przesiewowe.md)
+- [H5P: osoby i obserwacje](h5p/07_08_osoby_i_obserwacje.h5p)
 - MMSE
 - MoCA
 - Mini-Cog
