@@ -108,6 +108,25 @@ D'Alberton i wsp. [11] przeprowadzili we Włoszech badanie przekrojowe obejmują
 
 W artykule 34/43 ≈ 79,1% dotyczy deklaracji danego rozpoznania w konkretnej próbie, a 3/43 ≈ 7% braku jego szczegółowej nazwy. Nie są to odsetki w ogólnej populacji osób z DSD. Opracuj neutralny komunikat rozróżniający potrzeby, stan informacji i właściwą rolę specjalisty, bez oceniania własnej tożsamości lub cech uczestników. H5P pozostaje powiązany.
 
+## 9. Pracownia F: jakość życia związana ze zdrowiem a dobrostan psychiczny
+
+Bennecke i wsp. [12] opisali 110 uczestników z różnymi wariantami rozwoju płciowego, w wieku 17–62 lat. Badanie korzystało z dwóch odrębnych narzędzi: SF-36 do oceny jakości życia związanej ze zdrowiem i BSI do badania dobrostanu psychicznego w zakresie objawów. Czterdzieści siedem osób (42,7%) uzyskało wynik BSI w zakresie określonym przez autorów jako klinicznie istotny poziom dystresu. Jednocześnie nie stwierdzono istotnego pogorszenia ogólnej jakości życia związanej ze zdrowiem. Wynik narzędzia samoopisowego nie jest rozpoznaniem zaburzenia psychicznego i nie jest pomiarem tożsamości. Badanie dotyczy konkretnej sieci klinicznej i historycznego okresu rekrutacji. Nie wyjaśnia przyczyn trudności przez samo stężenie hormonów ani nie uzasadnia interwencji wobec jednostki.
+
+### Stacja F1. Dwie różne miary
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| DSD13 | BSI nazwano wskaźnikiem tożsamości płciowej. | Zachować faktyczny przedmiot narzędzia. |
+| DSD14 | 47 osób przedstawiono jako nowo rozpoznane przypadki kliniczne. | Rozróżnić wynik kwestionariusza i diagnozę. |
+| DSD15 | Brak istotnej różnicy ogólnego HRQoL uznano za brak potrzeb psychologicznych. | Zachować odrębne domeny. |
+| DSD16 | Wszystkie grupy opisano jednym mechanizmem biologicznym. | Uwzględnić zróżnicowanie populacji i ograniczenia danych. |
+| DSD17 | Wynik historycznej próby przeniesiono na każdy współczesny system opieki. | Uwzględnić okres i sposób rekrutacji. |
+| DSD18 | Fikcyjna osoba mówi o obawie, mimo korzystnej średniej grupy. | Zachować jej własną relację, nie zastępować jej statystyką. |
+
+### Stacja F2. Rachunek i granica wniosku
+
+47/110 ≈ 42,7%. Z tej proporcji nie oblicza się ryzyka konkretnej osoby ani nie określa potrzeby terapii. W oddzielnym fikcyjnym modelu 20 kart obejmuje 12 opisów dobrostanu, 11 własnych zgłoszeń potrzeb, osiem obu. Oba: 40%; tylko dobrostan: 4; tylko potrzeba: 3; brak obu: 5. To kontrola dokumentacji. Nie stosujemy kwestionariuszy wobec uczestników kursu, nie oceniamy ich tożsamości i nie interpretujemy indywidualnych wyników hormonalnych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. [Gender and health](https://www.who.int/news-room/questions-and-answers/item/gender-and-health).
@@ -123,5 +142,7 @@ W artykule 34/43 ≈ 79,1% dotyczy deklaracji danego rozpoznania w konkretnej pr
 10. Roehle R, et al. Participation of adults with disorders/differences of sex development in the clinical study dsd-LIFE. 2017. [Metodyka, EN](https://pmc.ncbi.nlm.nih.gov/articles/PMC5562972/).
 
 11. D'Alberton F, Assante MT, Foresti M, et al. Quality of Life and Psychological Adjustment of Women Living with 46,XY Differences of Sex Development. J Sex Med. 2015;12(6):1440–1449. [PMID 25893774](https://pubmed.ncbi.nlm.nih.gov/25893774/), EN, odczyt 29.12.2026, odsyłacz bez reprodukcji kwestionariuszy.
+
+12. Bennecke E, Thyen U, Grüters A, Lux A, Köhler B. Health-related quality of life and psychological well-being in adults with differences/disorders of sex development. Clin Endocrinol (Oxf). 2017;86(4):634–643. [PMID 28005277](https://pubmed.ncbi.nlm.nih.gov/28005277/), doi:10.1111/cen.13296. EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego bez reprodukcji narzędzi.
 
 Źródła 9–10 zweryfikowane 29.12.2026; są to odsyłacze do publikacji, nie kopie ilustracji. Pozostałe źródła sprawdzone 24.12.2026. Materiał wymaga niezależnej recenzji. Aktualne warunki prawne i kliniczne muszą zostać zweryfikowane przed zastosowaniem w opiece nad konkretną osobą.
