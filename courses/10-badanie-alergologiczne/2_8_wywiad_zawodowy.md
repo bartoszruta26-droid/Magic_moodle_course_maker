@@ -96,6 +96,27 @@ W nauce wywiadu warto odróżnić wynik pierwszego zapisu, wynik powtórny i zmi
 
 26/39 = 66,7% liczby zrekrutowanych osób; 13 nie wypełniło formularza drugi raz. Ten wskaźnik opisuje udział ponownej obserwacji, nie wartość zgodności, częstość astmy ani odsetek odpowiedzi poprawnych. Uczestnik przygotowuje neutralną notatkę. Nie podajemy kwestionariusza, nie przeprowadzamy testów na osobach i nie kontaktujemy się z rzeczywistym zakładem pracy. H5P pozostaje powiązany.
 
+## 8. Pracownia F. Projekt narzędzia a dowody jego przydatności
+
+Raport grupy zadaniowej EAACI [7] opierał projekt nowego narzędzia przesiewowego na przeglądzie sześciu prac. Autorzy proponują ujednolicenie zbierania danych, jednocześnie wskazując na konieczność dalszej oceny działania w różnych krajach i środowiskach zawodowych. Opracowanie narzędzia z wykorzystaniem wcześniej analizowanych pytań nie stanowi jeszcze dowodu jego trafności we wszystkich populacjach. Nie reprodukujemy pytań, progów ani algorytmu; oceniamy wyłącznie zakres argumentacji badaczy.
+
+W niezależnym przeglądzie Kongsupon i wsp. [8] spośród 17 504 zidentyfikowanych pozycji włączono siedem badań, pięć z ośrodków szpitalnych trzeciego stopnia i dwa z centrów specjalistycznych. Autorzy wskazali niedostatek danych z podstawowej opieki i zakładów pracy. Nie utożsamiamy liczby pozycji bibliograficznych z liczbą przebadanych osób. Odmienność populacji oraz metody odniesienia ogranicza możliwość uogólnienia wyników.
+
+### Stacja F1. Rozpoznawanie zakresu dowodu
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| WZ19 | Narzędzie opracowano na podstawie sześciu badań, więc nie wymaga walidacji. | Rozdziel projekt, walidację i lokalne wdrożenie. |
+| WZ20 | Liczbę 17 504 uznano za liczebność próby klinicznej. | To pozycje wyszukiwania, nie uczestnicy. |
+| WZ21 | Pięć badań szpitalnych i dwa specjalistyczne nazwano reprezentatywnymi dla wszystkich pracowników. | Zachowaj rzeczywiste środowiska badań. |
+| WZ22 | Dwa przeglądy o różnych kryteriach zsumowano jako 13 niezależnych badań. | Sprawdź nakładanie publikacji; nie sumuj automatycznie. |
+| WZ23 | Wynik przesiewowy uznano za orzeczenie o chorobie zawodowej. | Oddziel wskazanie do fachowej oceny od rozpoznania i orzeczenia. |
+| WZ24 | Niepełny wywiad skorygowano przez zaplanowanie ponownego kontaktu z materiałem. | Nie prowokuj ekspozycji; zachowaj brak i właściwe pytanie do specjalisty. |
+
+### Stacja F2. Audyt piśmiennictwa
+
+Wartość 7/17 504 ≈ 0,040% opisuje relację liczby włączonych badań do zidentyfikowanych pozycji, a nie częstość astmy ani miarę jakości narzędzia. Sporządź zapis obejmujący cel, środowisko, liczebność i granicę zastosowania. Punktujemy rozróżnienie czterech pól oraz uzasadnienie kart. H5P pozostaje powiązany; żadnych testów, kontaktu z materiałami lub osobami.
+
 ## Źródła
 
 1. CDC/NIOSH. [Diagnosing Work-related Asthma](https://www.cdc.gov/niosh/asthma/hcp/diagnosing/), EN, odczyt 28.12.2026.
@@ -106,5 +127,8 @@ W nauce wywiadu warto odróżnić wynik pierwszego zapisu, wynik powtórny i zmi
 5. [Implementation of a Work-Related Asthma Screening Questionnaire in Clinical Settings: Multimethods Study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9523520/), EN, badanie wdrożeniowe, odczyt 29.12.2026; odsyłacze bez reprodukcji formularzy.
 
 6. Killorn KR, Dostaler SM, Olajos-Clow J, et al. The development and test re-test reliability of a work-related asthma screening questionnaire. J Asthma. 2015;52(3):279–288. [PMID 25180965](https://pubmed.ncbi.nlm.nih.gov/25180965/), DOI 10.3109/02770903.2014.956892. EN, odczyt 29.12.2026; bez reprodukcji formularza.
+
+7. EAACI Task Force. A Novel Questionnaire and Algorithm for Work-Related Asthma Screening and Surveillance: An EAACI Task Force Report. [PMID 40682334](https://pubmed.ncbi.nlm.nih.gov/40682334/), EN, odczyt 29.12.2026.
+8. Kongsupon N, Adab P, Jordan RE, et al. Screening tools for work-related asthma and their diagnostic accuracy: a systematic review. BMJ Open Respir Res. 2025;12:e003251. [PMID 40664435](https://pubmed.ncbi.nlm.nih.gov/40664435/), [DOI](https://doi.org/10.1136/bmjresp-2025-003251), EN, CC BY-NC; wyłącznie odsyłacz, odczyt 29.12.2026.
 
 Niezależna recenzja kliniczna, medycyny pracy oraz test Moodle pozostają otwarte.
