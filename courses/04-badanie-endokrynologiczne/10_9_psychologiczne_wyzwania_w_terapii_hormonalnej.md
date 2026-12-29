@@ -118,6 +118,23 @@ W australijskiej kohorcie Fremantle Diabetes Study Phase II Whitworth i wsp. [8]
 7,3% + 7,5% = 14,8% w dwóch modelowych trajektoriach, nie odsetek potwierdzonych diagnoz. Uczestnik przygotowuje neutralną metrykę źródła, okresu, konstruktu i ograniczenia, bez oceniania uczestników kursu czy modyfikacji leczenia. H5P pozostaje powiązany.
 
 
+
+## 10. Warsztat G. Współwystępowanie, definicje i brak odpowiedzi
+
+Dalsgaard i wsp. [9] w przekrojowej analizie ankiety z regionu środkowej Danii uwzględnili 18 222 odpowiadających dorosłych w wieku 18–75 lat z cukrzycą typu 2 (odsetek odpowiedzi 46%). Obciążenie związane z cukrzycą określono za pomocą kwestionariusza PAID, a kategorię depresji na podstawie danych o rozpoznaniu szpitalnym i przepisanych lekach. Raport wskazał 11% osób w kategorii depresji, 14% z obciążeniem cukrzycą oraz 4% z oboma. Są to zaokrąglone odsetki w ramach definicji badania; nie dotyczą wszystkich zaproszonych ani nie stanowią indywidualnych rozpoznań. Współwystępowanie nie oznacza identyczności konstruktów. Z zależności przekrojowych nie wnioskujemy o kierunku przyczynowym między obciążeniem, wartościami metabolicznymi i zachowaniami. Wyniki nie uzasadniają ocen moralnych ani automatycznego przypisywania stanu na podstawie leczenia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| HT19 | 18 222 nazwano wszystkimi zaproszonymi. | Odróżnij odpowiedzi od zaproszeń. |
+| HT20 | 46% przedstawiono jako odsetek depresji. | To wskaźnik odpowiedzi. |
+| HT21 | 11% i 14% dodano bez uwzględnienia części wspólnej. | Zachowaj nakładanie się kategorii. |
+| HT22 | Kwestionariusz uznano za identyczny z zapisem rozpoznania. | Rozdziel metody i konstrukty. |
+| HT23 | Dane przekrojowe wykorzystano do przypisania przyczyny. | Nie można ustalić kierunku zależności z samego projektu. |
+| HT24 | Brak odpowiedzi osoby uznano za brak cierpienia. | Zachowaj niewiadomą, nie oceniaj motywu. |
+
+Rachunek na zaokrąglonych odsetkach: 11% + 14% − 4% = około 21% w co najmniej jednej kategorii, jeżeli są to udziały całkowite zawierające część wspólną. Nie odtwarzamy z nich dokładnych liczebności. Uczestnik sporządza metrykę obu definicji i statusu odpowiedzi. H5P pozostaje powiązany; bez kwestionariuszy na osobach ani decyzji terapeutycznych.
+
+
 ## Bibliografia
 
 1. NICE. Medicines adherence: involving patients in decisions about prescribed medicines and supporting adherence. CG76. https://www.nice.org.uk/guidance/cg76
@@ -131,5 +148,7 @@ W australijskiej kohorcie Fremantle Diabetes Study Phase II Whitworth i wsp. [8]
 7. Lipscombe C, Burns RJ, Schmitz N. Exploring trajectories of diabetes distress in adults with type 2 diabetes; a latent class growth modeling approach. J Affect Disord. 2015;188:160–166. [PMID 26363265](https://pubmed.ncbi.nlm.nih.gov/26363265/), doi:10.1016/j.jad.2015.08.003. EN; abstrakt badania pierwotnego odczytano 29.12.2026.
 
 8. Whitworth SR, Bruce DG, Starkstein SE, et al. Depression symptoms are persistent in Type 2 diabetes: risk factors and outcomes of 5-year depression trajectories using latent class growth analysis. Diabet Med. 2017. [PMID 28453875](https://pubmed.ncbi.nlm.nih.gov/28453875/), doi:10.1111/dme.13372. EN, abstrakt odczytano 29.12.2026.
+
+9. Dalsgaard EM, Graversen SB, Bjerg L, Sandbaek A, Laurberg T. Diabetes distress and depression in type 2 diabetes. Diabet Med. 2025;42(3):e15463. [PMID 39533536](https://pubmed.ncbi.nlm.nih.gov/39533536/). EN, abstrakt odczytano 29.12.2026.
 
 Sprawdzenie źródeł: 24.12.2026, uzupełnienie 29.12.2026. Materiał do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
