@@ -302,6 +302,21 @@ Następnie uzupełnij tabelę dwoma fikcyjnymi informacjami o aktywności: podcz
 
 Prowadzący sprawdza sześć decyzji w tabeli, poprawność trzech rachunków dotyczących kompletności oraz opis źródeł informacji. Krytycznym błędem jest zastąpienie nieocenionego ruchu zerem lub przeoczenie nowego objawu wymagającego pilnej pomocy. W realnej sytuacji świeży deficyt nie powinien czekać na uzupełnienie brakujących pól. Wyniki tej stacji służą ocenie umiejętności interpretacji dokumentacji, nie rozpoznaniu etiologii ani kwalifikowaniu do terapii. Istniejący schemat odciążenia i grawitacji w 16.5.4 pozostaje materiałem pomocniczym; nie zmieniono jego pliku.
 
+## 16.5.19. Stacja interpretacji wiarygodności i wykonalności
+
+Hough i współautorzy [10] zbadali możliwość uzyskania porównywalnych ocen siły u osób ciężko chorych. Spośród 135 spełniających kryteria 34 włączono do badania, a u 30 uzyskano ocenę obojga obserwatorów. Zgodność klasyfikacji w tej ocenionej grupie wyniosła 93%, kappa 0,76 (95% CI 0,44–1,00). Dla wartości sumy ICC wyniósł 0,83 (95% CI 0,67–0,91), lecz u 23% ocenionych różnica między obserwatorami osiągała co najmniej sześć punktów. W badaniu wykonalność ograniczały m.in. zaburzenia świadomości i urazy. Nie przenosimy tych liczb na dowolną populację ani nie odtwarzamy procedury przy łóżku pacjenta.
+
+| Karta | Pytanie do danych | Rozwiązanie |
+|---|---|---|
+| M19A | Jaki odsetek spełniających kryteria włączono? | 34/135 = 25,2%; to udział włączonych, nie częstość osłabienia. |
+| M19B | U ilu włączonych uzyskano parę ocen? | 30/34 = 88,2%; w odniesieniu do całej grupy 30/135 = 22,2%. |
+| M19C | Czy brak oceny oznacza wynik zero? | Nie; zapisz brak i znaną przyczynę. |
+| M19D | Czy 93% zgodności oznacza identyczne sumy? | Nie; to wynik zgodności klasyfikacji, nie zgodność każdej liczby. |
+| M19E | Czy ICC 0,83 to 83% prawidłowej siły? | Nie; to miara zgodności wyników w określonym modelu statystycznym. |
+| M19F | Czy można wnioskować o wszystkich 135 z 30 par? | Nie bez założeń i uwzględnienia selekcji; zachowaj granice badania. |
+
+Uczestnik sporządza krótką metrykę: populacja, mianownik, porównywany konstrukt, niepewność. Ocena dotyczy interpretacji danych, a nie kwalifikacji klinicznej. Wykonaj [H5P: cztery pola opisu motoryki](h5p/16_05_cztery_pola_opisu_motoryki.h5p): klikalna infografika, cztery wybierane etapy, animacja GIF, trzy decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabela M19A–F. Pakiet autorski, content-only; renderowanie i import do Moodle oraz niezależna recenzja pozostają do wykonania.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i metadanych wydawców: 3 grudnia 2026 r. Nagrania linkowane, niekopiowane. Odtwarzanie i napisy nie zostały potwierdzone. Ćwiczenia w rozdziale można wykonać niezależnie od filmu.
@@ -323,3 +338,4 @@ Sprawdzenie adresów i metadanych wydawców: 3 grudnia 2026 r. Nagrania linkowan
 7. Bhatia KP, Bain P, Bajaj N, Elble RJ, Hallett M, Louis ED, i wsp. Consensus Statement on the classification of tremors, from the task force on tremor of the International Parkinson and Movement Disorder Society. Mov Disord. 2018;33(1):75–87. doi:10.1002/mds.27121.
 8. World Health Organization. International Classification of Functioning, Disability and Health: ICF [Internet]. Genewa: WHO; 2001 [cyt. 2026 gru 3]. Dostęp: https://iris.who.int/handle/10665/42407.
 9. Sutherland EJ, Kahn MB, Williams GP. Clinimetric evaluation of five clinically feasible measures of the leg extensor muscle strength in neurological rehabilitation settings. Int J Rehabil Res. 2023;46(4):344–9. doi:10.1097/MRR.0000000000000594.
+10. Hough CL, Lieu BK, Caldwell ES. Manual muscle strength testing of critically ill patients: feasibility and interobserver agreement. Crit Care. 2011;15(1):R43. doi:10.1186/cc10005. [PubMed](https://pubmed.ncbi.nlm.nih.gov/21276225/), EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji.
