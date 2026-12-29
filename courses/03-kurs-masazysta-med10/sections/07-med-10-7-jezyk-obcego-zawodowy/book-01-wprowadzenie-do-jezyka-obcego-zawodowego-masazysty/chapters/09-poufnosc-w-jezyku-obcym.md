@@ -74,6 +74,23 @@ W języku angielskim słowo *consent* może dotyczyć zgody na czynność, zgody
 
 W 18 fikcyjnych komunikatach 14 precyzuje przedmiot zgody, 10 wskazuje odbiorcę, osiem oba. Oba: 44,4% (8/18); wyłącznie przedmiot: sześć; wyłącznie odbiorca: dwa; żadne: dwa. Wynik nie dowodzi ważności zgód. W parach przygotujcie dwie wersje zdania: potwierdzenie rozumienia i wskazanie niewiadomej. Oceniający sprawdza poprawność dwujęzyczną, rozdzielenie pojęć oraz to, czy odpowiedź nie deklaruje niepotwierdzonych uprawnień. Korzystajcie wyłącznie z kart modelowych; nie wprowadzajcie danych osobowych do tłumacza.
 
+## 7. Stacja E. Dostęp do danych i sprostowanie
+
+W rozmowie dwujęzycznej trzeba odróżniać *access request* (wniosek o dostęp), *copy* (kopię) i *rectification* (sprostowanie). Art. 15 RODO [5] obejmuje prawo uzyskania informacji o przetwarzaniu danych osoby oraz dostępu do danych i określonych informacji; kopia nie może naruszać praw i wolności innych osób. Art. 16 przewiduje sprostowanie nieprawidłowych danych i, odpowiednio do celu, uzupełnienie danych niekompletnych. Nie jest to dowolne uprawnienie do zmiany treści klinicznej dokumentu. Nie utożsamiamy kopii danych w rozumieniu RODO z każdym rodzajem udostępnienia dokumentacji medycznej. Kwalifikacji wniosku, weryfikacji tożsamości i zakresu odpowiedzi dokonuje właściwy administrator w ramach obowiązujących przepisów. Ćwiczenie polega wyłącznie na redakcji fikcyjnych komunikatów.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa EN / PL |
+|---|---|---|
+| CF19 | Osoba pyta, czy jej informacje są przetwarzane. | Your request concerns access to your personal data. / Pana lub Pani wniosek dotyczy dostępu do danych osobowych. |
+| CF20 | W fikcyjnej karcie pomylono pisownię nazwiska. | This entry may need rectification. / Ten wpis może wymagać sprostowania. |
+| CF21 | Osoba prosi o kopię cudzych danych. | We must establish the scope of the request and protect other people's rights. / Musimy ustalić zakres wniosku i chronić prawa innych osób. |
+| CF22 | Odczyt błędnego tłumaczenia uznano za sprostowanie źródła. | The original record has not yet been corrected. / Dokument źródłowy nie został jeszcze sprostowany. |
+| CF23 | Wersję przygotowaną nazwano przekazaną. | The copy is prepared, but delivery has not been confirmed. / Kopia jest przygotowana, lecz jej przekazanie nie zostało potwierdzone. |
+| CF24 | Uczestnika poproszono o realny przykład z dokumentacji pacjenta. | Use a fictional record only. / Proszę korzystać wyłącznie z fikcyjnego rekordu. |
+
+### Stacja E2. Metryka wniosku w dwóch językach
+
+W 21 modelowych kartach 15 określa zakres wniosku, 12 zawiera status jego obsługi, dziewięć oba. Oba: 42,86%; tylko zakres: sześć; tylko status: trzy; żadne: trzy. Opracuj zwięzły komunikat PL/EN, podając, czego jeszcze nie potwierdzono. Nie obiecuj określonej decyzji administratora. Oceniający sprawdza poprawność językową, zakres, status i ochronę prywatności; nie przeprowadza rzeczywistej obsługi wniosków. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji), PL.
@@ -82,6 +99,8 @@ W 18 fikcyjnych komunikatach 14 precyzuje przedmiot zgody, 10 wskazuje odbiorcę
 3. EUR-Lex. [RODO w wersji równoległej EN/PL](https://eur-lex.europa.eu/legal-content/EN-PL/TXT/?uri=CELEX%3A32016R0679), art. 5 i 32, odczyt 29.12.2026. Dialogi autorskie; niezależna weryfikacja prawna otwarta.
 
 4. EUR-Lex. [RODO, art. 9 ust. 1–3, wersja EN](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/), odczyt 29.12.2026; zestawienie PL/EN na podstawie [3]. Dialogi i obliczenia autorskie.
+
+5. EUR-Lex. [RODO, art. 15–16, EN](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32016R0679#page=43), zestawienie PL/EN [3]. Odczyt 29.12.2026; dialogi autorskie, recenzja prawna otwarta.
 
 Zastąpiono ogólny szablon zabiegowy materiałem adekwatnym do tytułu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
