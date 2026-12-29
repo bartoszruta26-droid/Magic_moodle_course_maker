@@ -104,3 +104,20 @@ Lee HH i wsp. [2025, International Journal of Epidemiology, 54(3):dyaf050](https
 ## Stacja M. Jednostki i niepewność
 
 13 073 + 8311 = 21 384 uczestników obu analiz opisowych. Nie jest to wspólne oszacowanie HR. Wyjaśnij, dlaczego prosta średnia 1,155 nie jest metaanalizą ani ryzykiem jednostki. Zapisz populację, definicję samotności, punkt końcowy i ograniczenia. Nie zbieramy danych rzeczywistych ani nie oceniamy zdrowia uczestników. H5P pozostaje powiązany.
+
+## Stacja N. Dostępność pomocy a jej adekwatność
+
+Gronewold J i wsp. [Heinz Nixdorf Recall, Heart 2020;106:1317–1323](https://pmc.ncbi.nlm.nih.gov/articles/PMC7476279/) (EN, odczyt 29.12.2026) rozróżniali jakość wsparcia (praktycznego, emocjonalnego, finansowego) od ilościowych aspektów relacji społecznych. W kohorcie 4814 osób, 4316 nie miało przy włączeniu określonych chorób naczyniowych, a 4139 miało kompletne dane dotyczące wsparcia i integracji. Mediana czasu obserwacji wyniosła 13,4 roku. Rozróżnienie między niewykorzystaną dostępną pomocą a pomocą niewystarczającą jest ważne w analizie dokumentu, ponieważ brak korzystania nie zawsze oznacza brak dostępności. Badanie obserwacyjne nie dowodzi skuteczności narzucania wsparcia. Nie odtwarzamy użytych kwestionariuszy.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| WP37 | Osoba nie potrzebowała dostępnej pomocy; opisano brak wsparcia. | Rozróżnić brak potrzeby i brak dostępności. |
+| WP38 | Liczbę kontaktów uznano za miarę wystarczającej pomocy praktycznej. | Zachować odrębne aspekty ilości i jakości relacji. |
+| WP39 | 4814 osób opisano jako próbę z kompletnymi danymi. | Właściwa liczebność analizowana to 4139. |
+| WP40 | Medianę 13,4 roku przypisano każdej osobie. | Rozpoznać statystykę zbiorczą, nie indywidualny czas. |
+| WP41 | Pomoc emocjonalną uznano za równoważną pomocy finansowej. | Oddzielić potrzeby i rodzaje wsparcia. |
+| WP42 | W dokumencie zapisano zgodę na kontakt z rodziną bez potwierdzenia. | Nie utożsamiać dostępnej pomocy z upoważnieniem. |
+
+## Stacja O. Mianownik i granice decyzji
+
+4316 − 4139 = 177 osób bez pełnych danych dotyczących obu obszarów w odpowiedniej grupie. 4139/4316 ≈ 95,9% kompletności; nie jest to odsetek osób z dostępną pomocą. W modelowej notatce ujmij odrębnie własną relację osoby, potrzebę, dostępność, dobrowolny wybór oraz niewiadomą. Bez zbierania rzeczywistych danych, ustalania ryzyka lub kontaktowania się z rodziną. H5P pozostaje powiązany; obie wersje teorii zachowano bez zmian.
