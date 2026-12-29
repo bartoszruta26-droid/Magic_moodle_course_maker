@@ -145,6 +145,25 @@ Kang, Lee i Park [8] opisali randomizowane badanie 22 kobiet w średnim wieku z 
 
 Zrekrutowano 22 z planowanych 26 osób, czyli około 84,6% minimalnej liczebności. Różnica wynosi cztery osoby; nie jest to liczba osób utraconych z obserwacji ani odsetek skuteczności. W fikcyjnym arkuszu oceny kursant opisuje populację, domenę, porównanie i czas, następnie zaznacza niewiadome. Punktujemy rozpoznanie jednostki analizy oraz właściwe ograniczenie wniosku. Nie odtwarzamy zadań ruchowych, nie wykonujemy pomiaru równowagi i nie ustalamy programu leczenia. Istniejące H5P pozostaje powiązane.
 
+## 3.4.8. Pracownia H. Liczba kolan a liczba uczestników
+
+Ayık, Armağan i Bakılan [9] opisali randomizowane badanie 30 osób z zespołem bólu rzepkowo-udowego, po 15 w każdej grupie, ale raportowane liczby kolan wynosiły 23 i 22. W tabeli 3 przedstawili analizę wyników po programie skorygowaną o wyniki wyjściowe. Wykazano różnicę w odniesieniu do VAS (p = 0,006), natomiast dla badanych cech geometrycznych i grubości mięśni nie wykazano istotnych różnic między grupami w tej analizie. Warto odróżniać skorygowane porównanie od prostego zestawienia wartości końcowych. Obserwacje obu kolan tej samej osoby mogą być zależne. Przed oceną precyzji oszacowań trzeba sprawdzić metodę uwzględniania tej zależności; nie zakładamy niezależności wszystkich pomiarów. Wynik jednej domeny nie stanowi dowodu uniwersalnej przewagi programu.
+
+### Stacja H1. Sześć kart odczytu tabeli
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| LK31 | 45 badanych kolan opisano jako 45 niezależnych uczestników. | Odróżnić jednostkę randomizacji i obserwacji. |
+| LK32 | Porównanie skorygowane utożsamiono z prostym zestawieniem końcowym. | Odczytać model i uwzględnione wartości początkowe. |
+| LK33 | Wynik VAS uznano za wynik pomiaru grubości mięśni. | Zachować odrębne domeny. |
+| LK34 | Brak istotnych różnic geometrycznych uznano za dowód identyczności wszystkich cech. | Nie utożsamiać braku różnicy istotnej z równoważnością. |
+| LK35 | Wynik z zespołu bólu rzepkowo-udowego przeniesiono na całą populację z chorobami kolana. | Określić rzeczywistą populację i granicę uogólnienia. |
+| LK36 | Istotność statystyczną uznano za wystarczającą do indywidualnego doboru obciążenia. | Oddzielić analizę publikacji od decyzji klinicznej. |
+
+### Stacja H2. Rachunek jednostek
+
+23 + 22 = 45 kolan, 15 + 15 = 30 osób. Stosunek 45/30 = 1,5 obserwacji kolan na osobę, nie odsetek skuteczności. W fikcyjnym arkuszu wpisz oddzielnie grupy, jednostkę randomizacji, miarę i metodę analizy. Nie wykonujemy testów ani obciążeń, nie proponujemy programu leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, Classification of Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints), EN.
@@ -159,5 +178,7 @@ Zrekrutowano 22 z planowanych 26 osób, czyli około 84,6% minimalnej liczebnoś
 7. Özüdoğru A, Gelecek N. Effects of closed and open kinetic chain exercises on pain, muscle strength, function, and quality of life in patients with knee osteoarthritis. Rev Assoc Med Bras. 2023;69(7):e20230164. [PMID 37466598](https://pubmed.ncbi.nlm.nih.gov/37466598/), [DOI](https://doi.org/10.1590/1806-9282.20230164), EN, odsyłacz do badania pierwotnego, bez reprodukcji protokołu.
 
 8. Kang J, Lee JY, Park IB. Open Versus Closed Kinetic Chain: Exercise Effects on Center of Pressure and Y-Balance in Middle-Aged Women with Knee Osteoarthritis—A Randomized Controlled Trial. Healthcare. 2025;13(17):2173. [DOI](https://doi.org/10.3390/healthcare13172173), [pełna publikacja](https://pmc.ncbi.nlm.nih.gov/articles/PMC12428673/), EN, odsyłacz do badania pierwotnego; bez reprodukcji procedur i rycin.
+
+9. Ayık B, Armağan O, Bakılan F. Comparison of open and closed kinetic chain exercises on vastus medialis and vastus medialis oblique in patellofemoral pain syndrome: A randomized, single-blinded, prospective study. Turk J Phys Med Rehab. 2025;71(2):216–225. [DOI](https://doi.org/10.5606/tftrd.2025.15971), [publikacja, tabela 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12305690/), EN, CC BY-NC 4.0; wyłącznie odsyłacz, bez reprodukcji tabel i procedur.
 
 Odczyt 29.12.2026. Recenzja kliniczna i dydaktyczna oraz test Moodle otwarte.
