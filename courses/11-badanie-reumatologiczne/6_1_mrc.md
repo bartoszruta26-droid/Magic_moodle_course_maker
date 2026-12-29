@@ -193,6 +193,25 @@ Rider i wsp. [10] oceniali właściwości pomiarowe manualnej oceny siły w popu
 
 73 + 45 = 118 uczestników w opisanej próbie. Nie oznacza to 118 niezależnych obserwacji w każdej analizie właściwości pomiarowych; trzeba sprawdzić jej własny mianownik. Porównaj pola dwóch fikcyjnych raportów: nazwa, wersja, liczba elementów i skala. Braki pozostaw nieuzupełnione, bez przeliczeń klinicznych, testów siły lub oceniania osób. H5P pozostaje powiązany.
 
+## 12. Warsztat: wynik sumaryczny i ocena pojedynczych grup mięśniowych
+
+Baschung Pfister i wsp. [11] badali 50 dorosłych osób z miopatią zapalną. Dla wyniku łącznego MMT-8 odnotowali ICC powyżej 0,9 w ocenie powtarzanej przez tych samych i różnych oceniających. Dla pojedynczych grup mięśniowych stosowano liniowy współczynnik κ Cohena: zgodność różnych oceniających była bardzo zróżnicowana, w zakresie od 0,08 dla prostowania kolana do 0,54 dla zginania szyi w opisanych wynikach. Nie można utożsamić wysokiej odtwarzalności sumy z równie wysoką odtwarzalnością każdego elementu. Nie są to odsetki zgodnych ocen ani wskaźniki trafności rozpoznawania chorób. Populacja i sposób agregacji różnią się od klasycznej skali MRC; nie wyprowadzamy przeliczników ani reguł rozpoznawania.
+
+### Stacja P. Sześć kart — miary i składowe
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| M43 | ICC powyżej 0,9 przypisano każdej pojedynczej grupie. | Odróżnij wynik sumaryczny od elementu. |
+| M44 | κ 0,08 nazwano 8-procentową siłą mięśnia. | Rozpoznaj statystykę zgodności, nie jednostkę siły. |
+| M45 | Wyniki MMT-8 bezpośrednio przeliczono na niutony. | Nie zakładaj zamienności metod. |
+| M46 | 50 uczestników utożsamiono z liczbą wszystkich pomiarów. | Rozdziel osoby, elementy i powtórzenia. |
+| M47 | Wynik pojedynczego mięśnia uznano za pełną ocenę funkcjonowania. | Zachowaj zakres narzędzia. |
+| M48 | Dwa identyczne wyniki sumaryczne uznano za identyczne profile. | Porównaj elementy, gdy dostępne. |
+
+### Stacja Q. Model sumy
+
+W całkowicie abstrakcyjnym zbiorze A: 2, 4, 6, 8 i B: 3, 3, 7, 7 obie sumy wynoszą 20, lecz elementy się różnią. Wskaż cztery różnice A–B i opisz ograniczenie sumy. To model matematyczny, nie wyniki MRC ani MMT-8. Nie wykonujemy prób siły na osobach, nie interpretujemy indywidualnych wyników. Dotychczasowy H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. UKRI/MRC. MRC Muscle Scale. Aktualizacja 16.06.2026. [Wydawca](https://www.ukri.org/councils/mrc/facilities-and-resources/find-an-mrc-facility-or-resource/mrc-muscle-scale/), EN, OGL.
@@ -211,5 +230,7 @@ Rider i wsp. [10] oceniali właściwości pomiarowe manualnej oceny siły w popu
 9. Bohannon RW, Corrigan D. A broad range of forces is encompassed by the maximum manual muscle test grade of five. Percept Mot Skills. 2000;90(3 Pt 1):747–750. [PMID 10883753](https://pubmed.ncbi.nlm.nih.gov/10883753/), [DOI](https://doi.org/10.2466/pms.2000.90.3.747). EN, odczyt 29.12.2026, odsyłacz do abstraktu bez reprodukcji metod.
 
 10. Rider LG, Koziol D, Giannini EH, et al. Validation of manual muscle testing and a subset of eight muscles for adult and juvenile idiopathic inflammatory myopathies. Arthritis Care Res. 2010;62(4):465–472. [PMID 20391500](https://pubmed.ncbi.nlm.nih.gov/20391500/), [DOI](https://doi.org/10.1002/acr.20035), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji formularza i metod.
+
+11. Baschung Pfister P, de Bruin ED, Sterkele I, et al. Manual muscle testing and hand-held dynamometry in people with inflammatory myopathy: An intra- and interrater reliability and validity study. PLoS One. 2018;13:e0194531. [PMID 29596450](https://pubmed.ncbi.nlm.nih.gov/29596450/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC5875759/), EN, odczyt 29.12.2026, bez reprodukcji metod.
 
 Sprawdzono 29.12.2026. Recenzja kliniczna, dydaktyczna i pilotaż Moodle pozostają otwarte.
