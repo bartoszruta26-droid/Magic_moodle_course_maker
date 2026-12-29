@@ -36,6 +36,12 @@ AHRQ w narzędziu 18 [3,4] opisuje organizację dostępu do lokalnych zasobów, 
 
 [Stacje D–E](praktyka.md#stacja-d-pomoc-i-status-kontaktu) uczą odróżniania etapów i ochrony prywatności.
 
+## 4. Dane społeczne w dokumentacji a uprawniony odbiorca
+
+Rzecznik Praw Pacjenta [5–6] wskazuje prawo pacjenta do dokumentacji i dostęp osób upoważnionych zgodnie z jej właściwym zakresem. Należy odróżniać prawo otrzymania dokumentacji od organizacyjnej pomocy w umówieniu wizyty lub przekazaniu informacji o dostępnych usługach. Sama relacja bliskości albo obecność przy rozmowie nie wystarcza do wywodzenia dowolnego dostępu. Z drugiej strony ochrona danych nie może być pretekstem do odmawiania dostępu uprawnionemu odbiorcy. Wszelkie rzeczywiste ustalenia wymagają zastosowania aktualnych przepisów i procedur podmiotu. W ćwiczeniu sprawdzamy jedynie, czy fikcyjny dokument zachowuje odrębne pola celu, odbiorcy, zakresu i statusu weryfikacji. Nie kontaktujemy się z rzeczywistymi podmiotami ani nie przekazujemy danych.
+
+[Stacje F–G](praktyka.md#stacja-f-zakres-odbiorcy) dotyczą modelowej dokumentacji.
+
 ## Źródła
 
 1. EUR-Lex. [Rozporządzenie (UE) 2016/679, art. 5](https://eur-lex.europa.eu/eli/reg/2016/679/oj/pol), PL.
@@ -43,5 +49,8 @@ AHRQ w narzędziu 18 [3,4] opisuje organizację dostępu do lokalnych zasobów, 
 3. AHRQ. [Attend to Social Needs: Tool 18](https://www.ahrq.gov/health-literacy/improve/precautions/tool18.html), EN, wydanie 3.
 
 4. AHRQ. [Attend to Social Needs: Tool 18, Connect patients with resources](https://www.ahrq.gov/health-literacy/improve/precautions/tool18.html), [Toolkit PDF, s. 85](https://www.ahrq.gov/sites/default/files/publications2/files/health-literacy-toolkit-third-edition.pdf#page=85), EN, odczyt 29.12.2026. Odsyłacz do źródła, bez odwzorowania formularza.
+
+5. Rzecznik Praw Pacjenta. [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej), PL.
+6. Rzecznik Praw Pacjenta. [Sposoby uzyskania dokumentacji medycznej](https://www.gov.pl/web/rpp/sprawdz-w-jaki-sposob-mozna-pozyskac-dokumentacje-medyczna), PL. Odczyt 29.12.2026; informacja instytucjonalna, nie indywidualna opinia prawna.
 
 Odczyt 29.12.2026. Odsyłacze bez reprodukcji formularzy. Recenzja i Moodle otwarte.

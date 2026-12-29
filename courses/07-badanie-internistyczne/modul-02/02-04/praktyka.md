@@ -37,3 +37,18 @@ W 20 syntetycznych dokumentach 14 wskazuje cel, 11 źródło, osiem oba. Oba: 40
 ## Stacja E. Zamknięcie obiegu
 
 W modelu 20 kart zawiera 15 zgłoszonych potrzeb, 12 uzgodnionych propozycji pomocy, dziewięć potwierdzonych realizacji. Przy założeniu, że etapy są zagnieżdżone, 12/15 = 80% uzgodnień wśród zgłoszeń, 9/12 = 75% realizacji wśród uzgodnień, 9/15 = 60% realizacji wśród zgłoszeń. Nie należy porównywać tych miar bez mianownika. AHRQ [4] wskazuje potrzebę aktualizacji wykazu zasobów i potwierdzenia rezultatu. Zapisz datę informacji, ustalony kanał, odbiorcę, status oraz brak; nie ustalaj świadczenia ani nie kontaktuj się z rzeczywistymi osobami. H5P pozostaje powiązany.
+
+## Stacja F. Zakres odbiorcy
+
+| Karta | Fikcyjny materiał | Wzorcowa odpowiedź |
+|---|---|---|
+| DS13 | Pomoc w rejestracji nazwana upoważnieniem do pełnej dokumentacji. | Rozdziel czynności organizacyjne i zakres dostępu. |
+| DS14 | Osobie uprawnionej odmówiono dostępu wyłącznie powołując się na ochronę danych. | Wskaż potrzebę prawidłowej weryfikacji uprawnienia, nie arbitralnej odmowy. |
+| DS15 | W karcie brak zapisu, czego dotyczy upoważnienie. | Zachowaj niewiadomą i skieruj do właściwej roli. |
+| DS16 | Przekazanie materiału organizacyjnego opisano jako wydanie dokumentacji. | Rozróżnij rodzaj informacji i odbiorcę. |
+| DS17 | W rekordzie dwie wersje preferowanego kanału kontaktu. | Sprawdź aktualność i nie nadpisuj bez potwierdzenia. |
+| DS18 | Uczestnik proponuje udostępnienie własnej kartoteki w ćwiczeniu. | Stosuj wyłącznie fikcyjne materiały. |
+
+## Stacja G. Kompletność i odpowiedzialność
+
+Na 18 modelowych kartach 13 opisuje cel, 11 określa zakres odbiorcy, dziewięć oba. Oba: 50%; tylko cel: 4; tylko zakres: 2; brak obu: 3. Wskaźnik nie potwierdza prawidłowości prawnej rzeczywistego udostępnienia. Uczestnik przygotowuje neutralną metrykę dwóch kart, wskazując źródło informacji, brak oraz odpowiedzialną rolę. Bez dostępu do realnych danych. H5P pozostaje powiązany.
