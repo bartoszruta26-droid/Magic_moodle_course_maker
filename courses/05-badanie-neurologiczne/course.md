@@ -1208,6 +1208,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Nierówności zdrowotne i społeczne
 
 ### 15.6. Migracja, uchodźstwo i zdrowie neurologiczne
+- [Rozdział i warsztat interpretacji barier](15_6_migracja_uchodzstwo_i_zdrowie_neurologiczne.md)
+- [Interaktywne H5P: dwie bariery dostępu](h5p/15_06_dwie_bariery_dostepu.h5p)
 - Przerwanie ciągłości leczenia
 - Urazy i następstwa przemocy
 - Stres, trauma i objawy somatyczne

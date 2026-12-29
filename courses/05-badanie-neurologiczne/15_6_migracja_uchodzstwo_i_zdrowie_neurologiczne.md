@@ -1427,3 +1427,27 @@ Poniższe źródła dobrano z uwzględnieniem dokumentów WHO, UNHCR, ECDC, CDC,
 - Urząd do Spraw Cudzoziemców – informacje o pomocy medycznej: https://www.gov.pl/web/udsc/pomoc-medyczna
 
 **Uwaga redakcyjna:** przed wykorzystaniem materiału w szkoleniu lub praktyce należy sprawdzić aktualność prawa, lokalnych procedur ratunkowych, wytycznych dotyczących urazów, zakażeń, leków i zasad finansowania świadczeń. Dokument ma charakter dydaktyczny i nie zastępuje indywidualnej decyzji klinicznej ani aktualnych aktów prawnych.
+
+## 32. Warsztat: odsetki barier a ciągłość informacji
+
+W badaniu Dubenko i wsp. (2024), przeprowadzonym w siedmiu ukraińskich ośrodkach w 2023 r., ankietę wypełniło 305 dorosłych z padaczką. Autorzy przedstawili w streszczeniu trudności w uzyskaniu opieki (25%) oraz dostępie do leków (34%). Oceniano również doświadczenia przesiedlenia i dobrostan psychiczny. Próba ośrodkowa nie reprezentuje automatycznie wszystkich uchodźców ani osób, które nie mogły dotrzeć do placówki. Odsetki pochodzą z badania przekrojowego; nie są dowodem przyczynowego wpływu konkretnej bariery na przebieg choroby.
+
+| Karta | Fikcyjna sytuacja i zadanie | Oczekiwane rozwiązanie |
+|---|---|---|
+| M01 | Koordynator dodaje 25% i 34% jako liczbę osób z barierą. | Kategorie mogą się pokrywać. Potrzebna jest tabela wspólnego występowania i liczba ważnych odpowiedzi. |
+| M02 | W opracowaniu podano 305 ankiet, ale dla jednej pozycji nie znamy liczby odpowiedzi. | Nie przeliczaj procentu na dokładną liczbę osób bez mianownika; wskaż niepewność. |
+| M03 | Zespół traktuje uczestników ośrodków jako próbę wszystkich osób przesiedlonych. | Zapisz sposób rekrutacji, granice uogólnienia i możliwość niedostatecznej reprezentacji ludzi bez dostępu do placówek. |
+| M04 | Raport utożsamia brak dostępu z niechęcią do opieki. | Brak świadczenia nie dowodzi decyzji pacjenta; rozdziel przeszkody organizacyjne, ekonomiczne i osobiste. |
+| M05 | Fikcyjny zespół planujący usługi chce gromadzić kopie dokumentów tożsamości. | Oceń niezbędność informacji i ogranicz dostęp; rozróżnij rejestr kliniczny od danych zbiorczych. |
+| M06 | Dwa zestawienia różnią się liczbą zgłoszeń, choć obejmują różne okresy obserwacji. | Najpierw porównaj mianowniki, definicje i daty; nie ogłaszaj pogorszenia bez zgodnych pomiarów. |
+
+W stacji pierwszej uczestnicy poprawiają fikcyjną tabelę wskaźników. W drugiej tworzą zwięzłe, anonimowe podsumowanie braków informacyjnych. Rubryka: 1 punkt za rozpoznanie mianownika, 1 za granicę wniosku, 1 za ochronę danych i 1 za jasną informację o potrzebnym źródle. Nie zbiera się danych prawdziwych osób ani nie symuluje zmiany leczenia.
+
+**Interakcja:** [Cztery pola i dwie bariery dostępu (.h5p)](h5p/15_06_dwie_bariery_dostepu.h5p). Mapa z czterema hotspotami, cztery slajdy, krótka animacja GIF, trzy zadania z wyjaśnieniami. Autorski schemat numeryczny ponownie wykorzystany w tej lekcji; tekst alternatywny uwzględnia wszystkie etapy. Struktura pakietu zweryfikowana; dostępność i renderowanie wymagają pilotażu w Moodle.
+
+Źródła do samodzielnej analizy (EN, odsyłacze, nie przedruk):
+
+- Dubenko A, Morelli R, Cross JH, et al. Mental health and quality of life of individuals with epilepsy during the war in Ukraine. Epilepsia. 2024;65(9):2718–2727. [DOI](https://doi.org/10.1111/epi.18052), [PMID 38943522](https://pubmed.ncbi.nlm.nih.gov/38943522/).
+- WHO. Refugee and Migrant Health Toolkit, [Tool 14: Health information, health monitoring and evaluation](https://www.who.int/tools/refugee-and-migrant-health-toolkit/module-4/tool-14). Zasady poufności, dostępności, wiarygodności i adekwatności danych. Sprawdzono 29.12.2026.
+
+Materiał do niezależnej recenzji klinicznej i dydaktycznej; brak testu importu.
