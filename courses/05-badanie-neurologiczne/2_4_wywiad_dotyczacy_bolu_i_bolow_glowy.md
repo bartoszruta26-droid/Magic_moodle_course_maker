@@ -1387,3 +1387,21 @@ W praktyce należy pamiętać o trzech poziomach analizy:
 Rzetelny wywiad nie polega na szybkim przypisaniu bólu do jednej etykiety. Polega na odróżnieniu faktów od interpretacji, zauważeniu niepewności i przekazaniu informacji, które pozwolą podjąć właściwą decyzję kliniczną. Wymaga szacunku dla pacjenta, pokory wobec ograniczeń wiedzy i odpowiedzialności za bezpieczeństwo.
 
 Prawdziwie profesjonalna praktyka nie bagatelizuje cierpienia, nie obiecuje pewności tam, gdzie jej nie ma, i nie opóźnia pomocy w sytuacji zagrożenia. Łączy wiedzę, dokładność, sprawiedliwe traktowanie i troskę o dobro człowieka.
+
+
+## 28. Pracownia porównania liczby dni, rozrzutu i źródła danych
+
+Van Casteren i wsp. [18] przeanalizowali zastosowanie elektronicznego dziennika w grupie 596 osób kierowanych do poradni bólów głowy. W podgrupie 484 osób z migreną porównano własne szacunki uczestników z danymi dziennika. Średnia bezwzględna różnica miesięcznej liczby dni z migreną wyniosła 4,7 dnia (SD 5,0), a dni z innym bólem głowy 6,2 dnia (SD 6,6). Bezwzględna różnica nie opisuje kierunku rozbieżności: nie pozwala stwierdzić, czy każda osoba zaniżyła lub zawyżyła szacunek. Odchylenie standardowe nie jest błędem dla każdej indywidualnej pary. Dziennik w tym projekcie stanowił określone narzędzie z własnymi definicjami; nie daje podstaw do uznania dowolnego rejestru za bezbłędny. Nie stosujemy klasyfikacji, nie podejmujemy decyzji o leczeniu i nie przeprowadzamy rzeczywistego wywiadu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| BG1 | 484 osoby dodano do 596 jako odrębną próbę. | To podgrupa. |
+| BG2 | 4,7 dnia nazwano średnim zaniżeniem. | Bezwzględna różnica nie określa kierunku. |
+| BG3 | 5,0 dnia SD przedstawiono jako błąd każdej osoby. | To miara rozrzutu. |
+| BG4 | Dni z bólem i pojedyncze epizody zliczono łącznie. | Zachowaj definicje jednostek. |
+| BG5 | Nieuzupełniony dziennik uznano za brak dolegliwości. | Oznacz brak wpisu. |
+| BG6 | Kompletowanie informacji ma poprzedzać pilną pomoc przy nagłym ciężkim pogorszeniu. | Nie opóźniaj pomocy; 112/999 w bezpośrednim zagrożeniu. |
+
+W abstrakcyjnym modelu różnice dwóch par wynoszą −4 i +4. Średnia podpisana wynosi zero, średnia bezwzględnych różnic cztery. Zero pierwszej miary nie dowodzi zgodności indywidualnych zapisów. Zapisz jednostkę, zakres obserwacji i typ różnicy w modelowej metryce. Istniejący interaktywny H5P pozostaje powiązany.
+
+18. Van Casteren DS, Verhagen IE, de Boer I, et al. E-diary use in clinical headache practice: A prospective observational study. Cephalalgia. 2021;41. [PMID 33938248](https://pubmed.ncbi.nlm.nih.gov/33938248/), [PMC8504420](https://pmc.ncbi.nlm.nih.gov/articles/PMC8504420/), doi:10.1177/03331024211010306, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji kwestionariuszy i algorytmów. Recenzja kliniczna otwarta.
