@@ -73,9 +73,28 @@ W analizie Worm i wsp. [3] danych European Anaphylaxis Registry obejmujących la
 
 8310/16 915 ≈ 49,13% zarejestrowanych przypadków. Pozostałe 8605 nie zostało ujęte w grupie z co najmniej jednym podejrzewanym kofaktorem; nie dowodzi to wykluczenia wszystkich okoliczności. W 25 fikcyjnych rekordach 16 ma opis okoliczności, 14 określa status ich potwierdzenia, 11 oba. Oba: 44%; tylko opis: pięć; tylko status: trzy; żadne: sześć. Sporządź metrykę przypuszczenia i niepewności bez danych osobowych. H5P pozostaje powiązany.
 
+## 8. Stacja F. Rejestr pacjentów i wielokrotność zdarzeń
+
+Gaspar i wsp. [4] opisali 1783 osoby zgłoszone przez alergologów do portugalskiego rejestru anafilaksji prowadzonego przez dziesięć lat. W analizie około 30% stanowiły osoby poniżej osiemnastego roku życia; nawroty odnotowano u 41% pacjentów, a co najmniej trzy epizody u 21%. Podane udziały są zaokrąglone. Dobrowolne zgłaszanie przez określoną grupę specjalistów wpływa na reprezentatywność danych. Jedna osoba może mieć wiele epizodów, a kilka zapisów może opisywać jedno zdarzenie. Liczba zgłoszonych pacjentów nie jest więc automatycznie liczbą reakcji. Na podstawie tych danych nie ustalamy indywidualnego rokowania, przyczyny reakcji ani zaleceń dotyczących ponownego kontaktu z podejrzanym czynnikiem.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AW13 | Trzy wypisy tej samej osoby uznano za trzy oddzielne osoby. | Rozdziel identyfikatory zdarzeń i osób. |
+| AW14 | 41% opisano jako roczne ryzyko w populacji ogólnej. | To udział nawrotów w zarejestrowanej grupie. |
+| AW15 | 21% dodano do 41% jako osobną grupę. | Co najmniej trzy epizody mieszczą się w nawrotach. |
+| AW16 | Brak zgłoszenia przypisano brakowi reakcji. | Nie znamy kompletności rejestracji. |
+| AW17 | Z historii kolejnych epizodów wyprowadzono pewną przyczynę. | W dokumentacji zachowaj status poszczególnych hipotez. |
+| AW18 | Porównanie relacji zastępuje wezwanie pomocy w sytuacji zagrożenia. | Przerwij ćwiczenie; w rzeczywistym zagrożeniu natychmiast wezwij pomoc. |
+
+### Stacja G. Dwa mianowniki
+
+W zbiorze całkowicie fikcyjnych rekordów osiem osób ma po jednym zdarzeniu, pięć po dwa, a dwie po trzy. Osób jest 15, epizodów 24; siedem osób ma więcej niż jeden epizod (46,7%). Zapisz osobno mianownik osób i zdarzeń. Nie zgaduj, ile kontaktów z placówkami odpowiadało poszczególnym zdarzeniom. Przed przekazaniem zestawienia usuń zbędne identyfikatory syntetyczne. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Cardona V i wsp. [World Allergy Organization Anaphylaxis Guidance 2020](https://www.worldallergyorganizationjournal.org/article/S1939-4551%2820%2930375-6/fulltext), WAO Journal, 2020, EN.
 2. NICE. [Anaphylaxis: assessment and referral after emergency treatment (NG258)](https://www.nice.org.uk/guidance/ng258/resources/anaphylaxis-assessment-and-referral-after-emergency-treatment-pdf-66144023784133#page=6), EN. Odczyt obu 29.12.2026. Odsyłacze bez reprodukcji; recenzja kliniczna otwarta.
 
 3. Worm M, Dölle-Bierke S, Pouessel G, et al. Cofactors in Anaphylaxis: Insights From the European Anaphylaxis Registry. Clin Exp Allergy. 2026 Oct 23, aheadofprint. [PMID 42920250](https://pubmed.ncbi.nlm.nih.gov/42920250/), doi:10.1111/cea.70457. EN, abstrakt odczytano 29.12.2026.
+
+4. Gaspar A, Santos N, Faria E, et al. Anaphylaxis: A decade of a nationwide allergy society registry. J Investig Allergol Clin Immunol. 32(1):23–32. [PMID 32732188](https://pubmed.ncbi.nlm.nih.gov/32732188/), doi:10.18176/jiaci.0515; EN, abstrakt odczytano 29.12.2026.
