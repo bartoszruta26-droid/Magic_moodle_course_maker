@@ -1590,6 +1590,23 @@ Rozwój neurologii powinien służyć człowiekowi. Postęp naukowy, sprawność
 
 ---
 
+## 28. Pracownia: status strategii cyfrowej i rzeczywiste korzystanie z opieki
+
+WHO wydała zaktualizowaną *Global strategy on digital health 2020–2027* w grudniu 2025 r. [43]. Decyzja WHA78(22) [44] przedłuża horyzont dotychczasowej strategii do 2027 r. i nakazuje opracowanie projektu następnej na lata 2028–2033 do rozpatrzenia przez Zgromadzenie w 2027 r. WHO zaznacza, że poza okresem obowiązywania treść wydania pozostaje taka sama. Dokument strategiczny nie jest dowodem dostępności określonej usługi, wdrożenia we wszystkich państwach ani nadania uprawnień do świadczenia. W neurologii należy odróżniać możliwość dostępu cyfrowego od rzeczywistego uczestnictwa oraz od uzyskania odpowiedniego wyniku klinicznego.
+
+| Karta | Modelowa sytuacja | Rozwiązanie |
+|---|---|---|
+| SZ1 | W prezentacji uznano 2025 za koniec aktualnego okresu strategii. | Wskazać wydłużenie do 2027 i źródło decyzji. |
+| SZ2 | Projekt następnej strategii nazwano już przyjętym dokumentem. | Rozdzielić opracowanie projektu, rozpatrzenie i przyjęcie. |
+| SZ3 | Dostęp do portalu utożsamiono z wykonanym kontaktem medycznym. | Oddzielić dostęp, próbę połączenia i potwierdzony kontakt. |
+| SZ4 | Wskaźnik dostępności liczono wyłącznie wśród osób posiadających aplikację. | Ujawnić ograniczenie mianownika i wykluczonych obserwacji. |
+| SZ5 | Nieodbytą zdalną wizytę przypisano brakowi współpracy. | Zachować nieznaną przyczynę; rozpoznać możliwość bariery technicznej. |
+| SZ6 | W modelowym programie brak danych o alternatywnym kanale. | Oznaczyć lukę i nie deklarować pełnej dostępności. |
+
+W 50 fikcyjnych skierowaniach 40 osób otrzymało propozycję kontaktu cyfrowego, 30 potwierdzone połączenie w tej grupie. Wśród osób z ofertą: 75%; wśród wszystkich skierowanych: 60%. Nie jest to odsetek populacji wymagającej opieki ani miara jakości neurologicznej. Nie używamy realnych danych pacjentów ani nie prowadzimy wizyt.
+
+[H5P: cztery pola dostępu](h5p/15_10_cztery_pola_dostepnosci_opieki.h5p) — cztery hotspoty, wybierane etapy, animacja GIF 3,2 s bez zapętlenia, trzy decyzje z objaśnieniami. Alternatywa: status, zakres, mianownik, alternatywa. Pakiet content-only, renderowanie Moodle otwarte.
+
 ## Bibliografia i źródła
 
 Poniższe źródła obejmują dokumenty organizacji międzynarodowych, raporty instytucjonalne, wytyczne i publikacje naukowe. W przypadku aktualizacji prawa, wskaźników i zaleceń należy sprawdzić wersję obowiązującą w dniu wykorzystania materiału.
@@ -1631,11 +1648,14 @@ Poniższe źródła obejmują dokumenty organizacji międzynarodowych, raporty i
 35. World Health Organization. *Ethics and governance of artificial intelligence for health*. Geneva: WHO; 2021. [https://www.who.int/publications/i/item/9789240029200](https://www.who.int/publications/i/item/9789240029200)
 36. World Health Organization. *Regulatory considerations on artificial intelligence for health*. Geneva: WHO; 2023. [https://www.who.int/publications/i/item/9789240078871](https://www.who.int/publications/i/item/9789240078871)
 37. World Health Organization. *Ethics and governance of artificial intelligence for health: guidance on large multi-modal models*. Geneva: WHO; 2024. [https://www.who.int/publications/i/item/9789240084759](https://www.who.int/publications/i/item/9789240084759)
-38. World Health Organization. *Global strategy on digital health 2020–2025*. Geneva: WHO; 2021. [https://www.who.int/publications/i/item/9789240020924](https://www.who.int/publications/i/item/9789240020924)
+38. World Health Organization. *Global strategy on digital health 2020–2025*. Geneva: WHO; 2021 (pierwotne wydanie, horyzont przedłużono do 2027 r., zob. 43–44). [https://www.who.int/publications/i/item/9789240020924](https://www.who.int/publications/i/item/9789240020924)
 39. World Health Organization. *WHO guideline: recommendations on digital interventions for health system strengthening*. Geneva: WHO; 2019. [https://www.who.int/publications/i/item/9789241550505](https://www.who.int/publications/i/item/9789241550505)
 40. European Commission. *European Health Data Space*. [https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en)
 41. World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. [https://icd.who.int/](https://icd.who.int/)
 42. World Health Organization. *World report on ageing and health*. Geneva: WHO; 2015. [https://www.who.int/publications/i/item/9789241565042](https://www.who.int/publications/i/item/9789241565042)
+
+43. WHO. *Global strategy on digital health 2020–2027*. 1.12.2025. [Publikacja, EN](https://www.who.int/publications/i/item/9789240116870); [informacja o zmianie okresu](https://www.who.int/publications/b/81640).
+44. WHO. WHA78(22). [Decyzja EN](https://resolutionsportal.who.int/es/akn?query=%2Fakn%2Fun%2Fstatement%2Fdeliberation%2Fwhowha%2F2025-05-27%2Fwha78-22%2Feng%40%2F%21main), [RU](https://resolutionsportal.who.int/es/akn?query=%2Fakn%2Fun%2Fstatement%2Fdeliberation%2Fwhowha%2F2025-05-27%2Fwha78-22%2Frus%40%2F%21main). Odczyt 29.12.2026; odsyłacze do dokumentów pierwotnych, bez reprodukcji.
 
 ---
 
@@ -1654,6 +1674,6 @@ Poniższe źródła obejmują dokumenty organizacji międzynarodowych, raporty i
 
 Podczas omawiania sprawiedliwości zdrowotnej należy zachować równowagę między analizą populacyjną a doświadczeniem pojedynczego pacjenta. Dane statystyczne pozwalają rozpoznawać systematyczne różnice, ale nie opisują całej historii konkretnej osoby. Z kolei pojedynczy przypadek nie wystarcza do wnioskowania o całej populacji.
 
-Warto prowadzić zajęcia na rzeczywistych, zanonimizowanych ścieżkach pacjentów, analizować miejsca przerwania opieki i ćwiczyć formułowanie planów, które uwzględniają zarówno wskazania kliniczne, jak i warunki życia. W dyskusji należy pytać nie tylko „jakie leczenie jest właściwe?”, lecz również „czy pacjent może z niego skorzystać?”, „kto odpowiada za kolejny etap?” oraz „jak sprawdzimy, że uzgodniony plan rzeczywiście został zrealizowany?”.
+W tym kursie należy prowadzić zajęcia na fikcyjnych, syntetycznych ścieżkach pacjentów, analizować miejsca przerwania opieki i ćwiczyć formułowanie planów, które uwzględniają zarówno wskazania kliniczne, jak i warunki życia. W dyskusji należy pytać nie tylko „jakie leczenie jest właściwe?”, lecz również „czy pacjent może z niego skorzystać?”, „kto odpowiada za kolejny etap?” oraz „jak sprawdzimy, że uzgodniony plan rzeczywiście został zrealizowany?”.
 
 **Standardem dobrej praktyki jest połączenie rzetelności naukowej, bezpieczeństwa klinicznego, poszanowania autonomii, przejrzystości decyzji i troski o osoby, które z powodu choroby, niepełnosprawności lub warunków społecznych mają ograniczone możliwości uzyskania pomocy.**
