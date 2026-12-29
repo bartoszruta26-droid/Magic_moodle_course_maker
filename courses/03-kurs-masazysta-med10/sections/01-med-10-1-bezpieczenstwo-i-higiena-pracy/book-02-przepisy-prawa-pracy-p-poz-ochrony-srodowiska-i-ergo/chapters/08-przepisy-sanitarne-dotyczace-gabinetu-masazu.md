@@ -147,6 +147,25 @@ W tekście jednolitym Dz.U. 2022 poz. 402 [14] § 27 ust. 1 dotyczy możliwości
 
 Uczestnik sporządza dwie fikcyjne metryki: akt, jednostka, rodzaj pomieszczenia, dowód i niewiadoma. Nie stosujemy środków chemicznych, nie dokonujemy oględzin rzeczywistych lokali ani nie wydajemy opinii prawnych. H5P pozostaje powiązany.
 
+## 10. Pracownia I. Funkcja pomieszczenia a wymagania ogólnobudowlane
+
+Rozdział 4 rozporządzenia [16] rozróżnia kilka przesłanek. § 31 dotyczy pomieszczeń i urządzeń, dla których konieczne jest zachowanie aseptyki, także wyposażenia takich pomieszczeń. § 32 opisuje szczególny przypadek montowania sufitów podwieszonych w pomieszczeniach o podwyższonym rygorze higienicznym. Wymaga wówczas odpowiednich właściwości powierzchni. Wyliczenie rodzajów pomieszczeń ma charakter przykładowy, więc nie wystarcza sam brak nazwy danego gabinetu na liście. Nie oznacza też, że każdego gabinetu masażu automatycznie dotyczą wszystkie wymagania sali operacyjnej. § 33 wiąże wymaganą szerokość drzwi z możliwością przemieszczania pacjentów na łóżkach, jeśli taki ruch się odbywa. W tej jednostce nie wskazano jednej wartości liczbowej dla wszystkich drzwi; pozostałe wymagania budowlane i dostępności należy rozpatrywać osobno.
+
+### Stacja I1. Przesłanka, dowód, niepewność
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PS37 | W projekcie przepis o aseptyce przypisano każdemu lokalowi na podstawie nazwy zawodu. | Ustalić rzeczywistą funkcję pomieszczenia i zakres zastosowania. |
+| PS38 | Sufit podwieszony nazwano obowiązkowym dla każdego zakładu. | § 32 określa warunek, gdy taki sufit jest konieczny w określonym środowisku. |
+| PS39 | Brak danego pomieszczenia w przykładowym wyliczeniu uznano za zwolnienie. | Sprawdzić przesłankę podwyższonych wymagań higienicznych. |
+| PS40 | Parametr drzwi przepisano z katalogu bez sprawdzenia funkcji komunikacji. | Rozróżnić deklarowany wymiar od właściwego wymagania. |
+| PS41 | Dokumentację wykończenia nazwano potwierdzeniem skuteczności higieny. | Odróżnić właściwość materiału od stanu i sposobu użytkowania. |
+| PS42 | Niespełnienie kryterium zastosowania § 33 uznano za brak innych obowiązków dostępności. | Zachować odrębne przepisy i otwarte pytania. |
+
+### Stacja I2. Weryfikacja dokumentu
+
+Podziel przykładowy arkusz na cztery kolumny: funkcja, norma, dowód, brak informacji. Oceniając odpowiedź kursanta, wymagaj rozpoznania właściwej przesłanki i wskazania konkretnej jednostki redakcyjnej, a nie deklarowania zgodności całego obiektu. Nie wykonujemy oględzin, pomiarów, projektów ani czynności sanitarnych na rzeczywistym stanowisku. Animowany H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o działalności leczniczej, Dz.U. 2026 poz. 156, art. 22](https://eli.gov.pl/eli/DU/2026/156/ogl), PL, tekst jednolity; sprawdzić dalsze zmiany przed zastosowaniem.
@@ -169,6 +188,8 @@ Uczestnik sporządza dwie fikcyjne metryki: akt, jednostka, rodzaj pomieszczenia
 
 14. [ELI, Dz.U. 2022 poz. 402, § 27–28](https://eli.gov.pl/api/acts/DU/2022/402/text.html), [PDF s. 5–6](https://eli.gov.pl/api/acts/DU/2022/402/text.pdf#page=5), PL.
 15. [ELI, Dz.U. 2024 poz. 1441, tytuł i zakres](https://eli.gov.pl/eli/DU/2024/1441/ogl), PL. Odczyt 29.12.2026; odsyłacze do urzędowych aktów, nie indywidualna ocena.
+
+16. [ELI, Dz.U. 2022 poz. 402, § 31–33](https://eli.gov.pl/api/acts/DU/2022/402/text.html), [PDF, s. 6](https://eli.gov.pl/api/acts/DU/2022/402/text.pdf#page=6), PL, odczyt 29.12.2026; urzędowy tekst, bez oceny konkretnego lokalu.
 
 Odczyt 29.12.2026. Cel 2500–3500 słów; pełny audyt zmian przepisów, recenzja prawna i sanitarna oraz test Moodle pozostają otwarte.
 
