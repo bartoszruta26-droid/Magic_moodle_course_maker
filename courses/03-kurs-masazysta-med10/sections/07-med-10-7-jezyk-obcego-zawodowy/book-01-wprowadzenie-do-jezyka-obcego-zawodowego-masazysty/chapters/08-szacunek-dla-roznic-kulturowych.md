@@ -153,6 +153,25 @@ AHRQ w narzędziu *Communicate Clearly* [7] zaleca uporządkowanie informacji wo
 
 Przygotuj trzy krótkie zdania określające cel kontaktu, ustalony kanał i status. Następnie dopisz warunek, bez którego przekaz byłby mylący. Dla modelu 15 komunikatów 11 zawiera jasny cel, dziewięć status, siedem oba. Oba: 46,7%; tylko cel: 4; tylko status: 2; brak obu: 2. To kontrola komunikatów, nie ocena rozmówców. H5P pozostaje powiązany; nie wykorzystujemy danych osobowych ani rzeczywistych dokumentów.
 
+## 10. Pracownia VI. Zapraszanie do pytań i zamknięcie obiegu rozmowy
+
+AHRQ w narzędziu *Encourage Questions* [8] wskazuje, że osoba może powstrzymywać się od zadawania pytań ze względu na obawę przed oceną, pośpiech lub przyjęty sposób komunikowania się. Rozmowa powinna stwarzać więcej niż jedną możliwość zadania pytania i dopuszczać odpowiedni kanał pisemny. Nie wolno jednak przypisywać tej samej motywacji wszystkim osobom z określonej kultury. Brak pytania może oznaczać zrozumienie, brak potrzeby rozmowy albo niemożność sformułowania wątpliwości; nie rozstrzygamy tego z góry. Pracownik powinien jasno rozróżnić sprawę organizacyjną, na którą może odpowiedzieć, od pytania wymagającego profesjonalnej oceny. To ćwiczenie językowe, nie kliniczne.
+
+### Stacja A. Pytanie otwarte i status odpowiedzi
+
+| Karta | Modelowy problem | Neutralny przykład EN / PL |
+|---|---|---|
+| SC25 | Rozmówca ma pytanie, lecz pracownik kończy spotkanie. | Which part would you like to discuss before we finish? / Którą część chcesz omówić przed zakończeniem? |
+| SC26 | Osoba woli później napisać wiadomość. | Would a written question be easier for you? / Czy łatwiej będzie zadać pytanie pisemnie? |
+| SC27 | Pojawia się pytanie spoza kompetencji. | That needs an answer from the appropriate professional. / Na to powinien odpowiedzieć właściwy specjalista. |
+| SC28 | Pracownik nie zna terminu odpowiedzi. | We have not received a confirmed reply yet. / Nie otrzymaliśmy jeszcze potwierdzonej odpowiedzi. |
+| SC29 | Brak pytań odnotowano jako zrozumienie wszystkiego. | We have not confirmed whether this is clear to you. / Nie potwierdziliśmy jeszcze, czy informacja jest jasna. |
+| SC30 | Osoba chce zachować pytanie dla siebie. | You can choose not to discuss this now. / Możesz zdecydować, że nie chcesz tego teraz omawiać. |
+
+### Stacja B. Odpowiedź a przekazanie sprawy
+
+W modelu 20 pytań 15 ma odnotowany temat, 12 ustalony kanał odpowiedzi, dziewięć oba. Oba: 45%; tylko temat: 6; tylko kanał: 3; brak obu: 2. Sporządź dla dwóch kart zapis w językach PL/EN: pytanie, właściwa rola, wybrany kanał oraz status. Wysłanie pytania nie jest odpowiedzią. Nie wykorzystujemy rzeczywistych danych ani nie obiecujemy realizacji świadczeń. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji) (PL).
@@ -166,6 +185,8 @@ Przygotuj trzy krótkie zdania określające cel kontaktu, ustalony kanał i sta
 6. AHRQ. [Include Family and Friends: Tool 22](https://www.ahrq.gov/health-literacy/improve/precautions/tool22.html), 3rd ed., EN. Odczyt 29.12.2026; materiał organizacyjny, dialogi autorskie.
 
 7. AHRQ. [Communicate Clearly: Tool 4](https://www.ahrq.gov/health-literacy/improve/precautions/tool4.html), 3rd ed., EN, odczyt 29.12.2026. Instytucjonalne źródło komunikacji; autorskie przykłady PL/EN.
+
+8. AHRQ. [Encourage Questions: Tool 14](https://www.ahrq.gov/health-literacy/improve/precautions/tool14.html), 3rd ed., EN, odczyt 29.12.2026. Instytucjonalne źródło komunikacji; dialogi PL/EN autorskie.
 
 Odsyłacze zweryfikowano 29.12.2026. Zastąpiono ogólny szablon zabiegowy materiałem językowym adekwatnym do tytułu; poprzednia wersja pozostaje w historii Git. Nie zmieniono programu, kwalifikacji ani konfiguracji.
 
