@@ -151,6 +151,23 @@ Roddy i wsp. [16] przeanalizowali dane wyjściowe 297 par: osoby z cukrzycą typ
 
 Stacja H1: oznacz jednostkę, moment, miarę i ograniczenie wnioskowania. Stacja H2: porównaj grant i liczebności publikacji, nie sumując prób jako niezależnych osób. Nie przeprowadzamy testów psychologicznych, nie badamy stężenia hormonów ani nie rozstrzygamy o relacjach. H5P pozostaje powiązany.
 
+## 12. Warsztat I — aktywacja, wyniki fizjologiczne i ryzyko
+
+W badaniu CO-IMPACT [17] uczestniczyło 239 par osoby z cukrzycą i osoby wspierającej, z dwóch placówek Veterans Health Administration. Spośród uczestników z cukrzycą 231 (96,7%) było mężczyznami, a 229 miało pełne dane wynikowe po 12 miesiącach. Jednym z dwóch głównych punktów końcowych była zmiana aktywacji według PAM-13; oszacowana różnica zmian między grupami wyniosła 2,60 punktu (95% CI 0,02–5,18). Dla drugiego głównego wyniku, szacowanego pięcioletniego ryzyka zdarzenia sercowego, nie wykazano istotnej różnicy: 1,01 punktu (95% CI −0,74–2,77). Nie wykazano również różnicy między grupami w poprawie HbA1c. Jeden wynik dotyczący funkcjonowania nie jest dowodem analogicznej zmiany klinicznej ani dowodem działania hormonu. Przedział blisko zera wymaga ostrożności w ocenie znaczenia praktycznego.
+
+Artykuł o obciążeniu związanym z cukrzycą [18] opisuje dane wyjściowe 239 par z tego projektu. Nie jest drugim niezależnym eksperymentem. Kontekst placówek i skład próby ograniczają przenoszenie wyników na inne populacje.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| I1 | 2,60 punktu nazwano poprawą HbA1c o 2,60%. | To różnica zmian w PAM-13, inny punkt końcowy. |
+| I2 | Przedział obejmujący zero uznano za dowód identyczności. | Brak istotności nie dowodzi równoważności. |
+| I3 | Ryzyko modelowane nazwano liczbą rzeczywistych zdarzeń. | Rozróżnić estymację ryzyka i obserwowane zdarzenia. |
+| I4 | 229 pełnych wyników uznano za liczbę wszystkich rekrutowanych par. | Zachować mianownik 239 oraz zakres braków. |
+| I5 | Wyniki uogólniono na wszystkie grupy demograficzne. | Uwzględnić strukturę i kontekst próby. |
+| I6 | Dane wyjściowe i wyniki po interwencji dodano jako niezależne osoby. | Rozróżnić publikację, projekt i moment pomiaru. |
+
+Stacja I1: 229/239 ≈ 95,8%; odnotuj 10 brakujących pełnych wyników, bez przypisywania ich przyczyn. Stacja I2: sporządź dwa osobne zdania o aktywacji i ryzyku; zachowaj przedziały i zakres wnioskowania. Bez przeprowadzania testów, terapii, pomiarów hormonalnych lub oceniania rzeczywistych relacji. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. The herding hormone: oxytocin stimulates in-group conformity. 2012. [PubMed PMID 22991128](https://pubmed.ncbi.nlm.nih.gov/22991128/).
@@ -174,5 +191,8 @@ Stacja H1: oznacz jednostkę, moment, miarę i ograniczenie wnioskowania. Stacja
 15. Diriba DC i wsp. [Effects of a culturally tailored, family-supported, community-based self management education and support programme on clinical outcomes among adults with type 2 diabetes in Western Ethiopia: A pilot randomised controlled trial](https://pubmed.ncbi.nlm.nih.gov/36995364/). EN, oba odsyłacze do publikacji pierwotnych, odczyt 29.12.2026; bez reprodukcji procedur i skal.
 
 16. Roddy MK, Nelson LA, Spieker AJ, Greevy RA Jr, Mayberry LS. Family involvement and diabetes distress across dyads for adults with type 2 diabetes. Patient Educ Couns. 2023;112:107719. doi:10.1016/j.pec.2023.107719. [PMID 37018880](https://pubmed.ncbi.nlm.nih.gov/37018880/), EN, abstrakt badania pierwotnego odczytany 29.12.2026; odsyłacz bez reprodukcji skal.
+
+17. Rosland AM i wsp. Effectiveness of a Health Coaching Intervention for Patient-Family Dyads to Improve Outcomes Among Adults With Diabetes: A Randomized Clinical Trial. 2022. [PMID 36374502](https://pubmed.ncbi.nlm.nih.gov/36374502/), [PMC9664266](https://pmc.ncbi.nlm.nih.gov/articles/PMC9664266/), NCT02328326.
+18. Diabetes Distress Among Dyads of Patients and Their Health Supporters: Links With Functional Support, Metabolic Outcomes, and Cardiac Risk. [PMID 33044495](https://pubmed.ncbi.nlm.nih.gov/33044495/), [PMC8677591](https://pmc.ncbi.nlm.nih.gov/articles/PMC8677591/). EN, oba odczytane 29.12.2026; odsyłacze bez reprodukcji skal czy procedur.
 
 Źródła sprawdzone 24.12.2026, uzupełnienie 29.12.2026; konieczna niezależna recenzja endokrynologiczna i psychologiczna.
