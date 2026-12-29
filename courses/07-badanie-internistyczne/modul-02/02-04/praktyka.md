@@ -52,3 +52,20 @@ W modelu 20 kart zawiera 15 zgłoszonych potrzeb, 12 uzgodnionych propozycji pom
 ## Stacja G. Kompletność i odpowiedzialność
 
 Na 18 modelowych kartach 13 opisuje cel, 11 określa zakres odbiorcy, dziewięć oba. Oba: 50%; tylko cel: 4; tylko zakres: 2; brak obu: 3. Wskaźnik nie potwierdza prawidłowości prawnej rzeczywistego udostępnienia. Uczestnik przygotowuje neutralną metrykę dwóch kart, wskazując źródło informacji, brak oraz odpowiedzialną rolę. Bez dostępu do realnych danych. H5P pozostaje powiązany.
+
+## Stacja H. Dojazd: potrzeba, wybór i warunki
+
+Soto G i wsp. [Transportation Walking Among US Adults With and Without Transportation Insecurity, 2022 NHIS, PCD 2026;23:250436](https://www.cdc.gov/pcd/issues/2026/25_0436.htm) (EN, odczyt 29.12.2026) analizowali dane 25 889 dorosłych z USA. Około 5% zgłaszało trudności związane z dostępem do transportu, a około 16% przemieszczało się pieszo w celach transportowych. W grupie deklarującej trudności chodzenie w takim celu było około dwukrotnie częstsze. Są to oszacowania z badania ankietowego, a nie norma sprawności, dowód preferowania marszu czy efekt interwencji. Przemieszczanie się pieszo może wynikać z konieczności bądź wyboru. W indywidualnej notatce zachowujemy źródło zgłoszenia i odrębne pole preferencji. Nie wyprowadzamy zaleceń wysiłkowych, nie oceniamy możliwości ruchowych i nie przenosimy amerykańskich szacunków na polską placówkę.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| DS19 | Osoba przyszła pieszo; uznano, że nie ma problemu transportowego. | Rozdziel sposób dotarcia i dostępność alternatywy. |
+| DS20 | Dwukrotnie częstszy marsz nazwano dowodem dwukrotnie większej sprawności. | Rozróżnij aktywność transportową i pomiar funkcji. |
+| DS21 | 5% uznano za odsetek pacjentów w lokalnej poradni. | Ogranicz do badanej populacji i definicji. |
+| DS22 | 16% wpisano jako odsetek osób z trudnościami. | Zachowaj różne konstrukty. |
+| DS23 | Brak odpowiedzi uznano za dostępność transportu. | Wskaż stan nieustalony. |
+| DS24 | W notatce narzucono dojazd bez uzgodnienia z osobą. | Zachowaj wybór i potwierdzony status pomocy. |
+
+## Stacja I. Modelowe mianowniki
+
+W 40 fikcyjnych rekordach 12 wskazuje trudność transportową, 18 opisuje marsz transportowy, sześć oba. Oba: 15%; tylko trudność: 6; tylko marsz: 12; brak obu: 16. Nie są to dane publikacji. Uczestnik przygotowuje neutralną metrykę dwóch kart i oddziela zgłoszenie od decyzji o organizacji pomocy. H5P pozostaje powiązany. Bez pozyskiwania rzeczywistych danych lub inicjowania kontaktu.
