@@ -151,6 +151,23 @@ Northgraves i wsp. [9] przeprowadzili randomizowane badanie wykonalności progra
 
 84/198 ≈ 42,4% ocenianych miało wskazaną barierę czasu; 22/198 ≈ 11,1% całej puli poddano randomizacji. Drugi odsetek nie jest odsetkiem zgody wśród kwalifikujących się. Wykonaj tabelę przepływu, wskazując brak pełnych mianowników dla poszczególnych etapów i pytanie o warunki organizacyjne. H5P pozostaje powiązany; żadnych rzeczywistych interwencji.
 
+## 6E. Laboratorium EBM. Rekrutacja, realizacja i kompletność obserwacji
+
+McIsaac i wsp. [10] opisali wewnętrzny pilotaż wieloośrodkowej próby z losowym przydziałem, dotyczącej prehabilitacji przed planowanymi operacjami. W pięciu ośrodkach kanadyjskich przydzielono losowo 144 ze 154 kwalifikujących się osób, czyli 93,5%. Autorzy raportowali medianę realizacji programu równą 95% oraz kompletność wyników zgłaszanych przez uczestników: 137 osób po 30 dniach, 136 po 90 dniach i 129 po 365 dniach od operacji. Te wartości dotyczą odrębnych aspektów wykonalności. Wysoka mediana realizacji nie oznacza, że każda osoba wykonała 95% zaplanowanych działań, a kompletność obserwacji nie oznacza odsetka osób z poprawą zdrowia. Badanie pilotażowe uzasadniało kontynuację większej próby, nie stanowiło rozstrzygającego dowodu skuteczności klinicznej. Nie odtwarzamy składników programu, nie ustalamy obciążenia, suplementacji ani czasu przygotowania do operacji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PB19 | 154 nazwano liczbą randomizowanych. | Oddziel kwalifikację i losowanie. |
+| PB20 | Medianę 95% przypisano każdej osobie. | Zachowaj miarę grupową i jej definicję. |
+| PB21 | 137 kompletnych wyników uznano za 137 popraw klinicznych. | Kompletność i rezultat to odrębne pojęcia. |
+| PB22 | Mianowniki obserwacji po różnych terminach zamieniono na osobne grupy. | Zachowaj powiązanie czasowe próby. |
+| PB23 | Związek barier z realizacją nazwano przyczyną. | Zależność statystyczna nie rozstrzyga przyczynowości. |
+| PB24 | Pilotaż potraktowano jako podstawę indywidualnego programu. | Wykonalność badania nie zastępuje oceny klinicznej. |
+
+### Stacja E2. Odróżnij punkt końcowy od braku danych
+
+144/154 = 93,51%; 137/144 ≈ 95,14%; 129/144 ≈ 89,58%. W pierwszym odsetku mianownikiem są osoby kwalifikujące się, w pozostałych osoby randomizowane. Różnica liczebności 137−129 = 8 nie dowodzi, że dokładnie te same osiem osób utraciło kontakt między terminami; potrzebne są informacje o powiązaniu rekordów. Zapisz datę, rodzaj miary i ograniczenie. W fikcyjnym modelu porównaj dwie tabele kompletności bez przypisywania brakom wyniku klinicznego. H5P pozostaje powiązany.
+
 ## 7. Bibliografia
 
 1. Pacjent.gov.pl. Program Moje Zdrowie [Internet; cyt. 24 XII 2026]. Dostępne: https://pacjent.gov.pl/program-moje-zdrowie/
@@ -166,5 +183,7 @@ Northgraves i wsp. [9] przeprowadzili randomizowane badanie wykonalności progra
 8. Post-discharge impact and cost-consequence analysis of prehabilitation in high-risk patients undergoing major abdominal surgery: secondary results from a randomised controlled trial. [PMID 31248644](https://pubmed.ncbi.nlm.nih.gov/31248644/). EN, abstrakty odczytano 29.12.2026.
 
 9. Northgraves MJ, Arunachalam L, Madden LA, et al. Feasibility of a novel exercise prehabilitation programme in patients scheduled for elective colorectal surgery: a feasibility randomised controlled trial. Support Care Cancer. 2020;28:3197–3206. [PMID 31712950](https://pubmed.ncbi.nlm.nih.gov/31712950/), EN, abstrakt odczytano 29.12.2026.
+
+10. McIsaac DI, Hallet J, Kidd G, et al. Home-based, virtually supported multimodal prehabilitation compared with usual care prior to major surgery: a multicentre, pragmatic pilot randomised trial. BJA Open. 2026;18:100550. [PMID 42027625](https://pubmed.ncbi.nlm.nih.gov/42027625/), doi:10.1016/j.bjao.2026.100550. EN, abstrakt odczytano 29.12.2026.
 
 Status: pierwsze praktyczne opracowanie podrozdziału 101.1; recenzja kliniczna i próba importu Moodle nadal wymagane.
