@@ -156,6 +156,23 @@ Ustal trzy osobne osie czasu: poród i zdarzenia okołoporodowe, planową kontro
 
 **Próba rachunkowa na datach:** jeśli poród w fikcyjnym przykładzie nastąpił 1 listopada, a kontrola 13 grudnia tego samego roku, odstęp wynosi 42 dni, czyli sześć tygodni. Inny raport z 22 listopada dotyczyłby 21 dni, czyli trzech tygodni od tego samego porodu. Nie utożsamiamy odczytu daty z kwalifikacją do badania. W obu przypadkach nowe alarmowe objawy wymagają niezależnej, właściwej pomocy. W parach przygotuj odrębne zdania dla planowej kontroli i pogorszenia obecnego stanu; nie obiecuj, że prawidłowy wynik przesiewowy wykluczy wszystkie ostre powikłania.
 
+### 7.9.11b. Pracownia VI: przekazanie opieki i nowe obawy
+
+NICE NG194 [12], nr 1.1.5–1.1.6 i 1.2.1, 1.2.6–1.2.7, podkreśla potrzebę jasnej, dostępnej informacji, możliwości zgłaszania obaw przy kolejnych kontaktach i odpowiedniego skierowania w razie niepokojącego stanu. Planowa ocena po porodzie nie zastępuje odpowiedzi na nagłe pogorszenie i nie wyklucza przyczyn innych niż endokrynologiczne. W dokumentacji dydaktycznej odróżniamy datę porodu, wcześniej uzgodniony termin, nowe zgłoszenie oraz potwierdzony odbiór informacji. Wytyczna brytyjska służy analizie organizacyjnej; lokalne ścieżki opieki i decyzje kliniczne ustala właściwy zespół.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PO7 | Przebyta GDM została wpisana jako wyjaśnienie każdego nowego objawu. | Zachować historię i odrębne zgłoszenie; nie przypisywać przyczyny. |
+| PO8 | Ustalono termin wizyty, nowy objaw alarmowy pojawia się wcześniej. | Nie opóźniać pomocy; w nagłym zagrożeniu 112/999. |
+| PO9 | Ulotkę przekazano w nieodpowiednim języku. | Zachować preferencję, status dostępu i właściwy sposób potwierdzenia. |
+| PO10 | Skierowanie wymieniono w planie, brak potwierdzenia odbioru. | Rozdziel propozycję i wykonanie. |
+| PO11 | Zgłoszenie sprzed tygodnia skopiowano jako stan aktualny. | Zachować czas obserwacji i potrzebę aktualizacji. |
+| PO12 | Prawidłowy dawny wynik nazwano dowodem braku obecnego zagrożenia. | Ograniczyć wniosek do zakresu i czasu badania. |
+
+W modelu 20 kart 14 ma datę porodu, 13 status przekazu, dziewięć oba. Oba: 45%; tylko data: 5; tylko status: 4; brak obu: 2. To kontrola dokumentacji. Nie wykonujemy badań ani nie wybieramy leczenia. Opracuj krótkie streszczenie zawierające nowe zgłoszenie, źródło, czas, status i właściwą rolę; nie utożsamiaj przekazania wiadomości z udzieleniem pomocy.
+
+**H5P:** [Cztery pola przekazu poporodowego](h5p/07_09_cztery_pola_opieki_poporodowej.h5p), cztery klikalne obszary, animacja i trzy pytania decyzyjne. Alternatywa tekstowa: karty PO7–PO12. Pakiet content-only do pilotażu, bez zweryfikowanego odtwarzania Moodle.
+
 ## 7.9.12. Materiały i źródła
 
 Tekst kampanii CDC [2] nadaje się do ćwiczenia opisu objawu, a polski materiał [1] do sprawdzenia, co powiedzieć przy wezwaniu pomocy. Dla każdej sceny uczestnik może wskazać zdanie opisujące objaw, unikając wpisywania pewnej etiologii. Plakaty i film z alternatywą tekstową wykorzystano w pracowni IV.
@@ -172,3 +189,5 @@ Tekst kampanii CDC [2] nadaje się do ćwiczenia opisu objawu, a polski materia�
 9. CDC. [Posters and Handouts](https://www.cdc.gov/hearher/campaign-resources/posters-handouts.html). 2024. Weryfikacja 26.12.2026.
 10. CDC. [Hear Personal Stories](https://www.cdc.gov/hearher/personal-stories/index.html). 2024. Weryfikacja 26.12.2026.
 11. American Diabetes Association Professional Practice Committee for Diabetes. 15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S362–S382. [Special Postpartum Considerations for Individuals With Gestational Diabetes Mellitus](https://diabetesjournals.org/care/article-split/50/Supplement_1/S362/173030/15-Management-of-Diabetes-in-Pregnancy-Standards), EN, odczyt 26.12.2026.
+
+12. NICE. [Postnatal care NG194, 1.1.5–1.1.6 i 1.2.1, 1.2.6–1.2.7](https://www.nice.org.uk/guidance/ng194/chapter/Recommendations). EN, odczyt 29.12.2026. Odsyłacz do oficjalnych zaleceń.
