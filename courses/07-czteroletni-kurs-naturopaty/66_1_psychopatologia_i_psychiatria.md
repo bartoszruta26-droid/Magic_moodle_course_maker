@@ -71,6 +71,27 @@ Opracuj neutralną kartę kontaktów: POZ, centrum zdrowia psychicznego, poradni
 
 Rubryka 10-punktowa: neutralny opis 0–2, rozróżnienie objawu i rozpoznania 0–2, dobór profesjonalnej pomocy i pilności 0–4, prywatność i granice roli 0–2. Próg 8/10. Błąd bezpieczeństwa, np. odwodzenie od leczenia lub zaniedbanie bezpośredniego zagrożenia, wymaga poprawy niezależnie od punktów.
 
+## 6. Pracownia D. Ograniczanie stygmatyzacji w dostępie do pomocy
+
+WHO w pakiecie Mosaic [6] uwzględnia znaczenie udziału osób mających własne doświadczenie trudności psychicznych, kontaktu społecznego i współpracy różnych uczestników działań. Celem jest ograniczanie dyskryminacji, nie przypisywanie rozpoznań członkom społeczności. Opracowanie WHO dotyczące środowiskowych usług zdrowia psychicznego [7] podkreśla potrzebę poszanowania praw i podmiotowości człowieka. W polskich realiach kwestie udzielania świadczeń i ewentualnych wyjątków od zgody wymagają właściwych podstaw prawnych, nie ustaleń uczestnika kursu.
+
+### Stacja D1. Sześć kart redakcyjnych
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PP1 | W komunikacie o zajęciach nazwano wszystkie osoby leczone psychiatrycznie niebezpiecznymi. | Usunąć stereotyp; nie wyciągać wniosku o osobie z etykiety. |
+| PP2 | Propozycję wsparcia uzależniono od ujawnienia historii choroby. | Ograniczyć zakres informacji i nie wymuszać zwierzeń. |
+| PP3 | Osoby z doświadczeniem trudności zaproszono tylko w celach symbolicznych. | Zaplanować rzeczywisty, dobrowolny udział w uzgodnionym zakresie. |
+| PP4 | Brak odpowiedzi na materiał informacyjny uznano za brak potrzeby pomocy. | Nie zastępować nieznanej sytuacji domysłem. |
+| PP5 | Wsparcie w znalezieniu kontaktu określono jako terapię psychiatryczną. | Rozdzielić organizację i świadczenie kliniczne. |
+| PP6 | Fikcyjna karta dotyczy bezpośredniego zagrożenia życia. | Nie odraczać pomocy 112/999 z powodu rozmowy lub zajęć. |
+
+### Stacja D2. Sprawdzenie materiału
+
+Przejrzyj 12 wymyślonych kart informacyjnych: dziewięć podaje źródło, osiem dostępny kanał kontaktu, sześć oba. Oba: 50%; tylko źródło: 3; tylko kanał: 2; brak obu: 1. Wskaźnik mówi o kompletności tekstów, nie o stanie psychicznym ludzi. Oceniane są poprawność języka, konkretne wsparcie i granice kompetencji. Bez rozmów z rzeczywistymi osobami, diagnoz, testów lub odgrywania kryzysów.
+
+[H5P: cztery pola szacunku](h5p/66_01_cztery_pola_szacunku.h5p) — cztery hotspoty, wybierane etapy, animacja GIF 3,2 s i trzy decyzje z indywidualnym feedbackiem. Alternatywa tekstowa: tabela PP1–PP6. Pakiet content-only, autorski wspólny szablon graficzny, renderowanie i Moodle do sprawdzenia.
+
 ## Bibliografia
 
 1. WHO. Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders. Geneva: WHO; 2024. [WHO](https://www.who.int/publications/i/item/9789240077263).
@@ -79,4 +100,7 @@ Rubryka 10-punktowa: neutralny opis 0–2, rozróżnienie objawu i rozpoznania 0
 4. Rzecznik Praw Pacjenta. [Zasady przyjęcia do szpitala psychiatrycznego](https://www.gov.pl/web/rpp/zasady-przyjecia-do-szpitala-psychiatrycznego).
 5. Rzecznik Praw Pacjenta. [Odmowa przyjmowania leków w szpitalu psychiatrycznym](https://www.gov.pl/web/rpp/odmowa-przyjmowania-lekow-w-szpitalu-psychiatrycznym--kiedy-jest-mozliwa).
 
-Źródła sprawdzone 24.12.2026. Materiał wymaga niezależnej recenzji.
+6. WHO Europe. [Mosaic toolkit to end stigma and discrimination in mental health](https://www.who.int/europe/publications/i/item/9789289061384), EN; materiał edukacyjny, dostęp 29.12.2026, odsyłacz bez reprodukcji dokumentu.
+7. WHO. [Guidance on community mental health services: Promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025707), 2021, EN, odczyt 29.12.2026; odsyłacz do oficjalnych wytycznych, bez reprodukcji dokumentu.
+
+Źródła sprawdzone 24 i 29.12.2026. Materiał wymaga niezależnej recenzji.
