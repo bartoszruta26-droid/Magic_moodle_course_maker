@@ -136,6 +136,27 @@ Rozporządzenie z 5 listopada 2024 r. [11] obowiązuje od 1 stycznia 2025 r.; za
 
 Przygotuj trzykolumnową kartę: dane ustalone w zadaniu, źródło z datą obowiązywania, wniosek ograniczony do sprawdzonej normy. Wskaż także, czego nie da się rozstrzygnąć ze zbioru danych. Przyznaj po jednym punkcie za jednostkę, zakres kodu, aktualność wykazu oraz opis niepewności (maksimum 24 pkt dla sześciu kart). Nie dokonujemy rzeczywistej klasyfikacji, przekazania ani rejestracji odpadów. H5P pozostaje powiązany.
 
+## 10. Pracownia G. Sprawozdanie roczne a bieżąca ewidencja
+
+Art. 75 ust. 1 pkt 1 ustawy o odpadach [13] wiąże sprawozdawczość w zakresie wytwarzania odpadów z obowiązkiem ich ewidencjonowania. Nie należy jednak utożsamiać wszystkich rodzajów wpisu do BDO z identycznym obowiązkiem sprawozdawczym. BDO [14] opisuje odrębne podstawy wpisu i sprawozdawczości. Wytwarzanie odpadów, wprowadzanie produktów oraz gospodarowanie odpadami nie są zamiennymi określeniami.
+
+Art. 76 ust. 1 wskazuje zasadniczy termin 15 marca roku następnego. Przy sprawozdaniu o wytwarzanych odpadach właściwość marszałka wiąże się z miejscem wytwarzania lub gospodarowania nimi. Ust. 3 przewiduje osobny termin siedmiu dni po trwałym zakończeniu działalności. Ust. 5 odsyła do przepisów KPA o obliczaniu i zachowaniu terminu. Przy rzeczywistym obowiązku trzeba sprawdzić aktualny akt, sytuację podmiotu, właściwość oraz ewentualne wyjątki, nie traktować kalendarza kursu jako indywidualnej porady. Roczne sprawozdanie nie zastępuje bieżącej ewidencji, a samo przygotowanie sprawozdania nie potwierdza jego złożenia.
+
+### Stacja G1. Kontrola zakresu obowiązku
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| OD31 | Sam numer BDO nazwano dowodem obowiązku każdego typu sprawozdania. | Ustalić rzeczywistą podstawę i zakres działalności. |
+| OD32 | Wytwórca obowiązany do ewidencji pomija analizę art. 75 ust. 1. | Sprawdzić obowiązek sprawozdawczy niezależnie od terminu. |
+| OD33 | Dla sprawozdania za 2026 r. wskazano 15 marca 2026 r. | Zasadniczy termin dotyczy następnego roku. |
+| OD34 | Trwałe zakończenie działalności potraktowano jak zwykłe zamknięcie roku. | Sprawdzić odrębną normę art. 76 ust. 3. |
+| OD35 | Na podstawie adresu zamieszkania wyznaczono bez sprawdzenia organ właściwy dla wszystkich sprawozdań. | Sprawdzić rodzaj sprawozdania i właściwość miejscową. |
+| OD36 | Wersję roboczą uznano za potwierdzenie złożenia. | Zachować odrębne statusy dokumentu i potwierdzenia. |
+
+### Stacja G2. Rachunek kompletności
+
+W 16 fikcyjnych rekordach 12 zawiera zakres sprawozdania, 10 potwierdzenie złożenia, osiem oba. Oba: 50%; tylko zakres: 4; tylko potwierdzenie: 2; brak obu: 2. Kontrola dokumentów nie zastępuje oceny prawnej. Uczestnik sporządza metrykę: rodzaj obowiązku, okres, podstawa prawna, status i właściwa rola odpowiedzialna. Nie składamy sprawozdań, nie logujemy się do BDO i nie operujemy na odpadach. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o odpadach, tekst jednolity Dz.U. 2026 poz. 1328](https://eli.gov.pl/eli/DU/2026/1328/ogl/pol), PL, art. 3, 17, 27, 50 i 66–72; sprawdzić późniejsze zmiany.
@@ -154,6 +175,9 @@ Przygotuj trzykolumnową kartę: dane ustalone w zadaniu, źródło z datą obow
 
 11. [Rozporządzenie Dz.U. 2024 poz. 1644, załącznik, pozycje 10–11](https://eli.gov.pl/api/acts/DU/2024/1644/text.pdf#page=2), PL; [status aktu](https://eli.gov.pl/eli/DU/2024/1644/ogl/pol), obowiązujący, wejście w życie 01.01.2025.
 12. BDO. [Nowe rozporządzenie o zwolnieniach z ewidencji](https://bdo.mos.gov.pl/aktualnosci/nowe-rozporzadzenie-ministra-klimatu-i-srodowiska-w-sprawie-rodzajow-i-ilosci-odpadow-dla-ktorych-nie-ma-obowiazku-prowadzenia-ewidencji-odpadow/), PL; omówienie zmiany od 2025 r.; odsyłacz, nie reprodukcja.
+
+13. Ustawa o odpadach, Dz.U. 2026 poz. 1328, [art. 75, s. 73](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf#page=73) i [art. 76–77, s. 76](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf#page=76), PL; sprawdzić późniejsze zmiany.
+14. BDO. [Wpis do rejestru a sprawozdawczość](https://bdo.mos.gov.pl/pytania-i-odpowiedzi/30-czy-obowiazek-wpisu-do-rejestru-bdo-wiaze-sie-z-koniecznoscia-sporzadzenia-i-przekazywania-sprawozdan/), PL; materiał objaśniający, nie zastępuje aktualnego przepisu.
 
 Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; niezależna weryfikacja prawna, BHP i test Moodle pozostają otwarte.
 
