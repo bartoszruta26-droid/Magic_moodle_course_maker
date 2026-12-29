@@ -81,6 +81,21 @@ W modelowym zestawie 20 par 14 zawiera samoopis, 15 relację opiekuna, 12 oba. K
 
 [H5P: cztery pola dobrostanu młodzieży](materialy/10_10_cztery_pola_dobrostanu_mlodziezy.h5p): cztery pola, etapy, animacja GIF, trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty DM1–DM6. Pakiet content-only do pilotażu, bez testu Moodle.
 
+## 7.2. Pracownia E. Przejście do opieki dorosłych i odrębne konstrukty jakości życia
+
+Lafontaine i wsp. [7] przeanalizowali dane początkowe 153 nastolatków z cukrzycą typu 1 w wieku 16–17 lat, przed przejściem do opieki dorosłych. W analizie przekrojowej rozpatrywano osobno jakość życia związaną z cukrzycą oraz ogólną jakość życia związaną ze zdrowiem. W modelach uwzględniono m.in. płeć, czas choroby, status socjoekonomiczny i współchorobowość psychiczną. Autorzy opisali odwrotny związek punktacji swoistej dla cukrzycy z A1C, nie stwierdzili natomiast związku dla całkowitej punktacji ogólnej jakości życia (choć podskala psychospołeczna wykazała związek). Wynik dotyczący podskali nie jest wynikiem całego narzędzia. Projekt przekrojowy nie pozwala ustalić kierunku przyczynowego ani efektu interwencji. Nie stosujemy kwestionariuszy, nie klasyfikujemy młodzieży i nie zmieniamy leczenia na podstawie tych danych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DM7 | Analizę początkową nazwano efektem programu przejścia. | To przekrojowe dane wyjściowe, nie ocena efektu programu. |
+| DM8 | Wynik podskali psychospołecznej przypisano całkowitej punktacji ogólnej. | Zachowaj poziom miary. |
+| DM9 | Związek statystyczny nazwano koniecznym skutkiem przyczynowym. | Nie ustalono kierunku zależności. |
+| DM10 | 153 nastolatków przedstawiono jako osoby ze wszystkich grup wieku. | Zachowaj zakres 16–17 lat. |
+| DM11 | Z wyniku A1C wyprowadzono ocenę wartości osoby. | Dane medyczne nie określają godności ani wysiłku. |
+| DM12 | Gotowość do przejścia uznano za przesądzoną jednym wynikiem. | Potrzeby i uzgodnienia wymagają osobnej oceny. |
+
+W fikcyjnym modelu 20 kart przejścia 15 ma opis preferencji osoby, 12 potwierdzonego kontaktu z zespołem, dziewięć oba. Oba: 45%; tylko preferencje: sześć; tylko kontakt: trzy; żadne: dwa. Sporządź metrykę braków i statusów bez używania prawdziwych danych. Nie jest to miara gotowości psychologicznej i nie zastępuje indywidualnego planu opieki. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. American Thyroid Association. Hypothyroidism in Children and Adolescents. [Materiał](https://www.thyroid.org/hypothyroidism-children-adolescents/).
@@ -90,5 +105,7 @@ W modelowym zestawie 20 par 14 zawiera samoopis, 15 relację opiekuna, 12 oba. K
 5. Rzecznik Praw Pacjenta. Prawo pacjenta do informacji. [Informacje](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia).
 
 6. [Health-related quality of life among adolescents with type 1 diabetes since the second wave of the COVID-19 pandemic in Germany](https://pubmed.ncbi.nlm.nih.gov/37967993/), PMID 37967993, [PMC10660822](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660822/), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji kwestionariusza.
+
+7. Lafontaine S, Mok E, Frei J, et al. Associations of Diabetes-related and Health-related Quality of Life With Glycemic Levels in Adolescents With Type 1 Diabetes Preparing to Transition to Adult Care. Can J Diabetes. 2023;47(6):525–531. [PMID 37182591](https://pubmed.ncbi.nlm.nih.gov/37182591/), doi:10.1016/j.jcjd.2023.05.002, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji kwestionariuszy.
 
 Materiał dydaktyczny do niezależnej recenzji pediatrycznej, endokrynologicznej, psychologicznej i prawnej oraz próby importu Moodle.
