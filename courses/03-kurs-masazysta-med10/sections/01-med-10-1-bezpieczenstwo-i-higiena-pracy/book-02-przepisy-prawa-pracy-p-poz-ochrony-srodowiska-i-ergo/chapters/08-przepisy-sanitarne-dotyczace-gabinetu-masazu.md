@@ -71,6 +71,27 @@ W tekście jednolitym rozporządzenia [2] § 8 odsyła do załącznika nr 6 dla 
 
 W modelowych kartach określ podmiot, jednostkę redakcyjną, warunek stosowania oraz dokument potwierdzający stan faktyczny. Nie projektujemy instalacji, nie mierzymy pomieszczeń i nie składamy wniosków. ELI dla aktu Dz.U. 2019 poz. 595 wskazuje jedną nowelizację, włączoną do tekstu jednolitego z 2022 r. [6]. Pełny audyt pozostałych przepisów wymaga niezależnej recenzji. H5P pozostaje powiązany.
 
+## 6. Pracownia E. Rozróżnienie wymagań instalacyjnych i dowodów wykonania
+
+W rozporządzeniu [2,7] § 37 ust. 1 określa wyposażenie pomieszczeń, w których odbywają się badania lub zabiegi, z wyjątkiem pomieszczeń rezonansu magnetycznego. Ust. 2 przewiduje dodatkowy zlew przy używaniu narzędzi i sprzętu wielokrotnego użytku. Ust. 3 określa dwa przypadki niestosowania ust. 2: odpowiednio zorganizowane odrębne pomieszczenie i przenoszenie sprzętu w szczelnych pojemnikach albo mycie i sterylizację realizowane w innym podmiocie. Wyjątek dotyczy ust. 2, nie znosi automatycznie wymogów z ust. 1. Warunki muszą zostać odrębnie zweryfikowane dla rzeczywistego podmiotu.
+
+W § 40 uregulowano przeglądy i odpowiednie czynności dotyczące istniejącej wentylacji mechanicznej i klimatyzacji zgodnie z zaleceniami producenta, z częstotliwością co najmniej raz na 12 miesięcy; ust. 2 wymaga udokumentowania. Nie jest to ogólny nakaz posiadania klimatyzacji w każdym gabinecie. Inne obowiązki instalacyjne mogą wynikać z odrębnych przepisów. Nie projektujemy ani nie obsługujemy instalacji na zajęciach.
+
+### Stacja E1. Klasyfikacja wymagań
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PS13 | Wyjątek od dodatkowego zlewu przedstawiono jako zwolnienie z całego § 37. | Rozróżnić ust. 1, 2 i 3. |
+| PS14 | Wykaz wyposażenia nie rozróżnia rodzaju pomieszczeń. | Ustalić funkcję i zakres stosowania przepisu. |
+| PS15 | Plan współpracy z innym podmiotem uznano za wykonanie usługi. | Zachować odrębnie plan, umowę i dowód wykonania. |
+| PS16 | § 40 przedstawiono jako obowiązek montażu klimatyzacji. | Rozpoznać zakres przepisu o istniejących instalacjach. |
+| PS17 | Zaplanowany przegląd ma status wykonany bez potwierdzenia. | Zweryfikować dokumentację, nie uzupełniać fikcyjnej daty. |
+| PS18 | Producent przewiduje częstsze czynności, lecz wpisano tylko roczny termin. | Odróżnić granicę 12 miesięcy i zalecenia producenta. |
+
+### Stacja E2. Dokumentacja
+
+W 20 fikcyjnych kartach 15 podaje podstawę zakresu wymagania, 12 dokument potwierdzający, 10 oba. Oba: 50%; tylko podstawa: 5; tylko dowód: 2; brak obu: 3. Wskaźnik nie potwierdza zgodności lokalu. Zachowaj niewiadome i wskaż kompetentną osobę do ich wyjaśnienia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o działalności leczniczej, Dz.U. 2026 poz. 156, art. 22](https://eli.gov.pl/eli/DU/2026/156/ogl), PL, tekst jednolity; sprawdzić dalsze zmiany przed zastosowaniem.
@@ -80,6 +101,8 @@ W modelowych kartach określ podmiot, jednostkę redakcyjną, warunek stosowania
 5. [PSSE Kraków — najczęściej zadawane pytania](https://www.gov.pl/web/psse-krakow/iv---najczesciej-zadawane-pytania-dotyczace-wody-do-picia-basenow-zakladow-fryzjerskich-kosmetycznych-hoteli), PL, pomocnicza informacja urzędu.
 
 6. [ELI — rozporządzenie Dz.U. 2019 poz. 595](https://eli.gov.pl/eli/DU/2019/595/ogl), metryka aktu; [tekst jednolity, § 8, 25, 30, 43 i załącznik nr 6](https://eli.gov.pl/api/acts/DU/2022/402/text.html), PL, odczyt 29.12.2026. Odsyłacze do urzędowych tekstów.
+
+7. [ELI, Dz.U. 2022 poz. 402, § 37–40, s. 6–7](https://eli.gov.pl/api/acts/DU/2022/402/text.pdf#page=6), [s. 7](https://eli.gov.pl/api/acts/DU/2022/402/text.pdf#page=7), PL. Sprawdzone 29.12.2026; urzędowe źródło, bez indywidualnej oceny zgodności.
 
 Odczyt 29.12.2026. Cel 2500–3500 słów; pełny audyt zmian przepisów, recenzja prawna i sanitarna oraz test Moodle pozostają otwarte.
 
