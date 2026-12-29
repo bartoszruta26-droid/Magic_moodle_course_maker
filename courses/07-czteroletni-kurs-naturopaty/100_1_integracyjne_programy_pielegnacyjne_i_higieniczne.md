@@ -108,6 +108,25 @@ Dwie stacje: pierwsza porządkuje trzy wersje fikcyjnego planu, druga ocenia kar
 
 **Ćwiczenie interaktywne:** [Ciągłość planu (.h5p)](h5p/100_01_ciaglosc_planu.h5p) — cztery hotspoty, cztery slajdy, animacja GIF i trzy zadania z merytoryczną informacją zwrotną. Autorski schemat graficzny numeryczny ponownie wykorzystany; dostępna alternatywa tekstowa. Pakiet strukturalnie sprawdzony; renderowanie i dostępność pozostają do pilotażu w Moodle.
 
+## 9. Warsztat D – dobrowolność wsparcia i przygotowanie opiekuna
+
+Zalecenia NICE NG27, pkt 1.5.29–36 [7], rozpatrują udział bliskich w planowaniu wypisu za zgodą osoby korzystającej z opieki, a także ich gotowość, rzeczywiste możliwości, potrzeby i warunki wsparcia. Przewidują rozważenie przygotowania praktycznego ze strony właściwego zespołu oraz regularny przegląd zmieniających się potrzeb opiekunów. Jest to wytyczna dla systemu brytyjskiego, a nie źródło dodatkowych uprawnień naturopaty w Polsce. Włączenie bliskiego do planu nie może polegać na automatycznym przypisaniu mu odpowiedzialności zawodowej lub na domniemaniu całodobowej dostępności.
+
+### Stacja D1. Rozróżnienie gotowości i możliwości
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| D1 | Osoba wspierająca zgodziła się na pomoc w jednym określonym terminie. | Zachować zakres uzgodnienia, nie przypisywać stałej dyspozycyjności. |
+| D2 | Gotowość bliskiego uznano za potwierdzenie umiejętności zawodowych. | Rozdzielić chęć, kompetencje i właściwe przeszkolenie. |
+| D3 | Opiekun zgłasza potrzebę odpoczynku, lecz brak zastępstwa. | Wskazać lukę w organizacji; nie wywierać presji. |
+| D4 | Plan wymienia instruktaż, ale brak jego potwierdzenia. | Oddzielić zaplanowane szkolenie od rzeczywistego wykonania. |
+| D5 | Wola opiekuna różni się od preferencji osoby wspieranej. | Zachować odrębne perspektywy; właściwy zespół uzgadnia bezpieczny zakres. |
+| D6 | Dawny plan przepisano mimo zmiany warunków rodzinnych. | Odnotować datę i potrzebę aktualizacji, nie zakładać ciągłości. |
+
+### Stacja D2. Sprawdzalny ślad organizacyjny
+
+W 16 fikcyjnych rekordach 12 zawiera potwierdzoną gotowość, dziewięć zakres dostępności, siedem oba. Oba: 43,75%; tylko gotowość: 5; tylko dostępność: 2; brak obu: 2. To kontrola dokumentacji, nie ocena jakości opieki. Uczestnik zapisuje źródło, datę, zakres i niewiadomą. Nie przeprowadzamy rzeczywistych instruktaży pielęgnacyjnych, transferów ani rozmów z opiekunami. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care. 2nd ed. Geneva: WHO; 2025. https://www.who.int/publications/i/item/9789240103726
@@ -117,5 +136,7 @@ Dwie stacje: pierwsza porządkuje trzy wersje fikcyjnego planu, druga ocenia kar
 5. National Institute for Health and Care Excellence. Pressure ulcers: prevention and management. CG179 [Internet]. https://www.nice.org.uk/guidance/cg179/chapter/Recommendations
 
 6. National Institute for Health and Care Excellence. Transition between inpatient hospital settings and community or care home settings for adults with social care needs. NG27. [Recommendations, 1.5.1–2, 1.5.16–19](https://www.nice.org.uk/guidance/ng27/chapter/Recommendations). EN; odsyłacz do oficjalnych zaleceń, sprawdzono 29.12.2026.
+
+7. NICE. [NG27, 1.5.29–36: Involving carers, Support and training for carers, After transfer from hospital](https://www.nice.org.uk/guidance/ng27/chapter/Recommendations), EN, odczyt 29.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 Źródła internetowe sprawdzono 24.12.2026; uzupełnienie 29.12.2026. **Status:** niezależna recenzja pielęgniarska i medyczna, weryfikacja lokalnych procedur oraz import próbny Moodle pozostają do wykonania.
