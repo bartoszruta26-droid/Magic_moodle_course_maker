@@ -97,6 +97,21 @@ Cahill i Papageorgiou [5] przeprowadzili jakościową analizę nagrań 31 konsul
 
 W fikcyjnym modelu 20 kart zawiera 14 oznaczeń adresata wypowiedzi, 12 opisów źródła odpowiedzi, osiem oba. Oba: 40%; tylko adresat: sześć; tylko źródło: cztery; żadne: dwa. Wynik nie ocenia zdolności rozumienia, zgody ani zdrowia. Przygotuj dwie neutralne metryki zachowujące nieznane pole. H5P pozostaje powiązany.
 
+## 10. Stacja G. Preferencje nastolatka a obserwowany udział w kontakcie
+
+W wielometodowym projekcie [6] dotyczącym nastolatków z chorobami przewlekłymi w wieku 12–19 lat wykorzystano między innymi 31 rozmów indywidualnych, 39 obserwacji konsultacji, trzy grupy dyskusyjne z 27 pracownikami ochrony zdrowia oraz ankietę internetową obejmującą 960 nastolatków. Autorzy opisali różnice w preferencjach komunikacyjnych, chęć partnerskiego udziału oraz niewielki rzeczywisty udział młodzieży podczas obserwowanych kontaktów. Poszczególne komponenty projektu nie muszą obejmować rozłącznych grup osób. Nie można dodawać ich liczebności jako wielkości jednej próby. Należy odróżniać własną ocenę możliwości działania od zaobserwowanego zachowania w konkretnym kontakcie. Chęć udziału nie stanowi automatycznie zgody prawnej na świadczenie. Pracownia nie służy wywiadom z rzeczywistymi nastolatkami, rozpoznawaniu dolegliwości ani ocenie kompetencji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WY19 | 31 rozmów i 39 obserwacji nazwano 70 różnymi osobami. | Rozdziel metody i jednostki. |
+| WY20 | Ankietę 960 osób uznano za 960 obserwowanych konsultacji. | To odrębne źródło samoopisu. |
+| WY21 | Niewielki udział w kontakcie nazwano brakiem chęci współpracy. | Nie przypisuj intencji ani cech osoby. |
+| WY22 | Wzmiankę o preferencji opisano jako prawnie skuteczną zgodę. | Rozdziel uczestnictwo i zgodę. |
+| WY23 | Jedną metodę uznano za kompletny opis doświadczenia. | Uwzględnij zakres i ograniczenia źródła. |
+| WY24 | Uzupełnianie metryki ma opóźniać pomoc. | Nie odraczaj pilnej pomocy w sytuacji zagrożenia. |
+
+W fikcyjnym modelu 20 kart ma 13 zapisów preferowanej formy kontaktu, 12 opisów obserwowanej aktywności, osiem oba. Oba: 40%; tylko preferencja: pięć; tylko aktywność: cztery; żadne: trzy. Sporządź dwa zapisy wyraźnie oddzielające źródła. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [NG204, 1.2.3–1.2.5](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
@@ -106,3 +121,5 @@ W fikcyjnym modelu 20 kart zawiera 14 oznaczeń adresata wypowiedzi, 12 opisów 
 4. Wassmer E, Minnaar G, Abdel Aal N, et al. How do paediatricians communicate with children and parents? Acta Paediatr. 2004;93(11):1501–1506. [PMID 15513580](https://pubmed.ncbi.nlm.nih.gov/15513580/), doi:10.1080/08035250410015079, EN, abstrakt odczytano 29.12.2026.
 
 5. Cahill P, Papageorgiou A. Video analysis of communication in paediatric consultations in primary care. Br J Gen Pract. 2007;57(544):866–871. [PMID 17976287](https://pubmed.ncbi.nlm.nih.gov/17976287/), [PMC2169310](https://pmc.ncbi.nlm.nih.gov/articles/PMC2169310/), EN, doi:10.3399/096016407782317838. Abstrakt odczytano 29.12.2026; bez reprodukcji nagrań. Recenzja pediatryczna otwarta.
+
+6. [Unraveling triadic communication in hospital consultations with adolescents with chronic conditions: the added value of mixed methods research](https://pubmed.ncbi.nlm.nih.gov/21194872/), PMID 21194872, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji dokumentów, ankiet i nagrań. Recenzja pediatryczna otwarta.
