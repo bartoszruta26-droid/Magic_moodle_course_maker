@@ -121,6 +121,27 @@ W dwóch fikcyjnych notatkach podobny gest ma odmienne znaczenie wyjaśnione prz
 
 Uczestnik wymienia dwie możliwe formy dostępnego przekazu i jedną granicę kontaktu, zaznaczając, że o preferencji decyduje osoba. Po dwa punkty za karty oraz po cztery za poprawny przekład i rozróżnienie zgody od preferencji. H5P pozostaje powiązany; żadnych zabiegów, testów lub kontaktu z rzeczywistymi klientami.
 
+## 9. Pracownia G. Zaproszenie do pytań i sygnały pośpiechu
+
+AHRQ w Tool 14 [7] wskazuje, że sposób zachowania personelu może zachęcać lub zniechęcać do pytań. Organizacja rozmowy, zapewnienie czasu i możliwość skorzystania z formy pisemnej pomagają osobie wrócić do niejasnych informacji. Nie należy jednak narzucać sposobu wykorzystania przestrzeni, kontaktu wzrokowego ani pozycji ciała, jeśli osoba ma inne preferencje. Zrozumienie, możliwość zapytania i decyzja to osobne elementy. W gabinecie masażu kwestie organizacyjne można omawiać w dostępny sposób, natomiast pytania przekraczające kompetencje pozostawia się właściwym specjalistom.
+
+| Karta | EN — proponowana fraza | PL — znaczenie i decyzja |
+|---|---|---|
+| NV25 | We have time to clarify this point. | Mamy czas, aby wyjaśnić ten punkt. Nie poganiaj osoby. |
+| NV26 | You may write your questions down. | Możesz zapisać swoje pytania. Umożliwiają to dostępne formy. |
+| NV27 | Which part would you like me to explain again? | Którą część mam wyjaśnić ponownie? Nie utożsamiaj milczenia ze zrozumieniem. |
+| NV28 | I can explain the arrangements, but this medical question needs a specialist. | Mogę wyjaśnić kwestie organizacyjne, ale to pytanie medyczne wymaga specjalisty. Zachowaj granice roli. |
+| NV29 | Let us leave that question open until it is answered. | Pozostawmy tę kwestię otwartą, dopóki nie uzyskamy odpowiedzi. Nie wpisuj fikcyjnej realizacji. |
+| NV30 | You can take more time before deciding. | Możesz poświęcić więcej czasu na decyzję. Dotyczy sytuacji niepilnej; nie odraczaj pomocy alarmowej. |
+
+### Stacja G1. Dobór formy
+
+Wybierz właściwą frazę do trzech kart fikcyjnych: niejasność organizacyjna, pytanie wymagające specjalisty i preferencja pisemna. Odnotuj, czy udzielono odpowiedzi na pytanie, czy czeka na odpowiedź, i popraw sformułowanie „nie pytał, więc się zgodził”.
+
+### Stacja G2. Metryka statusu
+
+W 12 modelowych kartach dziewięć podaje pytanie, osiem status odpowiedzi, sześć oba. Oba: 50%; tylko pytanie: 3; tylko status: 2; brak obu: 1. To kompletność notatek, nie miara rozumienia. Oceniaj przekład, neutralność, status i granice roli. Nie kontaktujemy się z osobami, nie przetwarzamy danych zdrowotnych i nie prowadzimy zabiegów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Patient experience in adult NHS services, CG138, 1.5.3–1.5.4](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=15), EN.
@@ -132,6 +153,8 @@ Uczestnik wymienia dwie możliwe formy dostępnego przekazu i jedną granicę ko
 5. AHRQ. [Address Language Differences, Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), 3rd ed., EN, preferencje i kwalifikowane wsparcie językowe. Opracowanie własne fraz, wyłącznie odsyłacz.
 
 6. AHRQ. [Consider Culture: Tool 10](https://www.ahrq.gov/health-literacy/improve/precautions/tool10.html), 3rd ed., EN, indywidualne preferencje i unikanie stereotypów; frazy autorskie, odsyłacz bez reprodukcji dokumentu.
+
+7. AHRQ. [Encourage Questions: Tool 14](https://www.ahrq.gov/health-literacy/improve/precautions/tool14.html), 3rd ed., EN, przegląd 04.2024. Odczyt 29.12.2026; frazy autorskie, odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; do dalszego rozwinięcia, recenzja i test Moodle otwarte.
 
