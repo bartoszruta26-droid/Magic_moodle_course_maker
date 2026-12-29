@@ -294,3 +294,20 @@ Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpow
 10. Cohen J. A coefficient of agreement for nominal scales. Educ Psychol Meas. 1960;20(1):37–46. [doi:10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104).
 
 **Stan materiału:** wersja robocza do niezależnego przeglądu i próby Moodle. Do sprawdzenia pozostają m.in. porównywalność kart w praktyce, zakres osoby oceniającej, napisy i odtwarzanie filmów, rzeczywiste odseparowanie klucza od stacji uczestnika i użyteczność arkusza testowego. Wszystkie dane w przykładach są syntetyczne. Sprawdzenie techniczne plików nie jest walidacją progu, poświadczeniem kompetencji ani zatwierdzeniem do formalnego egzaminu.
+
+## 16.13.14. Pracownia danych: kalibracja oceniających i wynik ogólny
+
+W randomizowanej próbie Align [11], przeprowadzonej w 12 brytyjskich szkołach medycznych, uczestniczyło 171 przeszkolonych i medycznie wykwalifikowanych egzaminatorów OSCE. Badano zastosowanie uzgadniania standardu poprzez porównanie ocen filmów wzorcowych. Nie wykazano istotnego wpływu na ogólną zmienność ocen pomiędzy egzaminatorami. W uprzednio określonych analizach dotyczących wybranych sytuacji granicznych odnotowano jednak zmianę zmienności ocen osób początkowo odstających od średniej oraz większą szansę prawidłowej klasyfikacji prezentacji modelowo niespełniającej progu (OR 2,133; 95% CI 1,081–4,208). To wyniki dla określonych scenariuszy, nie uniwersalny dowód skuteczności wszystkich kalibracji. Nie przenosimy progu egzaminu ani nie zmieniamy reguły zaliczenia kursu. Sprawdzamy wyłącznie czytelność kryteriów na syntetycznych kartach.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OK1 | Wynik podgrupy przedstawiono jako wynik ogólny. | Zachowaj rozdzielenie analiz. |
+| OK2 | Brak wykazanego efektu ogólnego nazwano dowodem idealnej równoważności. | Brak istotności nie dowodzi równoważności. |
+| OK3 | OR 2,133 nazwano wzrostem o 113,3 punkty procentowe. | Iloraz szans nie jest różnicą bezwzględną odsetków. |
+| OK4 | Liczbę egzaminatorów nazwano liczbą studentów. | Zachowaj jednostkę obserwacji. |
+| OK5 | Przyjęto obcy próg jako lokalne kryterium poświadczenia kompetencji. | Potrzebna odrębna walidacja i uprawniony organ. |
+| OK6 | Rozbieżną ocenę przypisano cechom osoby zamiast uzasadnieniu. | Wskaż kryterium i udokumentuj obserwację bez etykiet. |
+
+W fikcyjnych 20 kartach oceniający A zaznaczył spełnienie kryterium w 12, B w 10, obaj w ośmiu. Zgodność obejmuje osiem ocen dodatnich i sześć ujemnych, czyli 14/20 = 70%. To prosta zgodność obserwowana, bez korekty na przypadek i nie walidacja egzaminu. Uzasadnij rozbieżność na przykładzie fikcyjnej karty, nie zmieniając reguł oceniania po fakcie. Dotychczasowy H5P pozostaje powiązany.
+
+11. [Determining the influence of video-based benchmarking (VBB) on examiner variability in objective structured clinical exams (OSCE): The Align study](https://pubmed.ncbi.nlm.nih.gov/41766165/), PMID 41766165, EN. Abstrakt odczytano 29.12.2026; dane syntetyczne autorskie.
