@@ -250,6 +250,14 @@ Modelowy plan spotkania opisano w relacji świadka A, a jego przebieg udokumento
 
 Przejdź sześć pytań w [przeglądzie H5P](h5p/przeglad_syntezy.h5p), a po udzieleniu każdej odpowiedzi przeczytaj indywidualne uzasadnienie. Zapisz przy jednej trafnej i jednej nietrafnej decyzji: rodzaj twierdzenia, przesłankę, ograniczenie i możliwą korektę. W szczególności sprawdź różnicę między brakiem sprzeczności a dowodem prawdziwości oraz między dziełem sztuki jako świadectwem recepcji a dokumentem potwierdzającym fakt. Alternatywa tekstowa: pracownie A–K, bez konieczności odtwarzania animacji. W świetle omawianych wcześniej źródeł [3,9] nie utożsamiamy odmienności metod z dowodem konfliktu, a rodzaju literackiego z dowolnością interpretacji. Rozwinięto 18 informacji zwrotnych, zachowując sześć pytań, klucze i zasoby wizualne. Ocena kursu nie została zmieniona; import i renderowanie pozostają otwarte.
 
+## 17. Mapa zależności świadectw w eseju końcowym
+
+![Dwie relacje ze wspólnego dokumentu O oraz dwie relacje z odrębnych obserwacji P i Q](h5p/mapa_zaleznosci_swiadectw.svg)
+
+*Rycina autorska. Alternatywa tekstowa:* A i B wywodzą się z dokumentu O, zatem nie tworzą dwóch niezależnych źródeł. C i D pochodzą z oddzielnych obserwacji P i Q; nadal trzeba oddzielnie ocenić ich wiarygodność. Sama niezależność nie zapewnia prawdziwości. W nawiązaniu do [Fides et ratio, nr 31](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) [2] rozpoznajemy rolę wiedzy przekazywanej przez innych oraz możliwość jej krytycznego sprawdzania. Schemat jest metodą dydaktyczną, a nie twierdzeniem zaczerpniętym z encykliki.
+
+**Zadanie praktyczne.** Fikcyjna kronika zawiera datę otwarcia biblioteki. Dwa portale przepisały tę datę z kroniki. Trzeci portal powołuje się na niezależny list dotyczący tego samego wydarzenia, ale podaje inną datę. Wypisz cztery dostępne teksty, połącz zależne w jedną rodzinę źródeł, a rozbieżność oznacz jako otwartą. Ustal, czy list mówi o otwarciu, czy jedynie o planowanym otwarciu. Zapisz dwa zdania do eseju: pierwsze o tym, co stwierdzają dostępne źródła, drugie o warunku rozstrzygnięcia rozbieżności. Nie wybieraj daty na podstawie liczby portali. Wzorcowy wynik pracy to przejrzysta mapa pochodzenia i jawne ograniczenie wniosku, a nie arbitralne procentowe oszacowanie pewności. Nie zmieniono ocen, pytań H5P ani warunków zaliczenia.
+
 ## Bibliografia
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 158–159. https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
