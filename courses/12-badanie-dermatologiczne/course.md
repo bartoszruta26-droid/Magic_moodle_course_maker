@@ -184,6 +184,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 7.3.2. Naciek
 - 7.3.3. Węzły chłonne
 
+[Teoria](modul-07/07-03/rozdzial.md)
+
 ## Moduł 8. Włosy i paznokcie
 
 ### 8.1. Skóra owłosiona
