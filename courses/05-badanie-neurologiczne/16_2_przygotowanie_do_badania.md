@@ -291,6 +291,23 @@ Wybierz kartę A albo C. Napisz zwięzłe uzupełnienie do ćwiczeniowej dokumen
 
 Prowadzący przyznaje po jednym punkcie za opis faktów i ich źródła, ograniczenie porównania, brak nieuprawnionego wniosku i wykonalny następny krok. Nie jest to skala kliniczna. Wadliwy priorytet w karcie D wymaga powtórzenia tej karty po omówieniu, niezależnie od sumy punktów. Po ćwiczeniu poproś każdą parę o przeczytanie jednego poprawionego zdania; druga para ma wskazać, jakiego działania ono wymaga i czy można je podjąć w jej roli.
 
+## 6.1. Pracownia: potrzeba komunikacyjna i potwierdzenie dostępności stanowiska
+
+Standard NHS England DAPB1605 [13] przedstawia cykl postępowania z informacją o potrzebach komunikacyjnych, obejmujący ich rozpoznanie, dokumentację, oznaczenie, właściwe przekazanie, zapewnienie pomocy i ponowną ocenę. W analizie przygotowania stanowiska rozróżniamy zatem informację o potrzebie od potwierdzonej dostępności uzgodnionej formy wsparcia. Sam wpis o niedosłuchu lub niepełnosprawności nie przesądza o preferencji osoby. Wymagania organizacyjne NHS dotyczą Anglii, nie są automatycznie polskimi przepisami. Stosujemy tę ramę do nauki rzetelnej dokumentacji, nie do oceny klinicznej.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PRZ1 | Zarejestrowano ogólną kategorię, ale nie potrzebny format. | Odnotować brak konkretnej informacji. |
+| PRZ2 | Zapowiedziano wsparcie komunikacyjne bez potwierdzenia. | Zachować odrębnie plan i dostępność. |
+| PRZ3 | Dawniejsze życzenie przedstawiono jako aktualne. | Rozróżnić daty oraz stan potwierdzenia. |
+| PRZ4 | Brak odpowiedzi w niedostępnej formie nazwano deficytem. | Nie przypisywać rozpoznania; zachować warunki komunikacji. |
+| PRZ5 | Informację o potrzebie udostępniono bez ustalenia podstawy. | Chronić prywatność i właściwy zakres odbiorców. |
+| PRZ6 | Uzupełnianie informacji organizacyjnych miało opóźnić pomoc w ciężkim nagłym zagrożeniu. | W realnym zagrożeniu natychmiast uzyskać pomoc 112/999. |
+
+**Druga stacja:** w 20 modelowych kartach 15 podaje potrzebę, 12 potwierdza dostępność wsparcia, 10 zawiera oba pola. Oba: 50%; tylko potrzeba: 5; tylko dostępność: 2; brak obu: 3. Jest to kompletność dokumentów, nie ocena zdolności osób ani skuteczności badania. Zapisz źródło, datę, status i niewiadomą. Nie przeprowadzamy prób, nie kontaktujemy się z rzeczywistymi osobami ani nie wykorzystujemy prywatnych danych.
+
+[H5P: cztery pola dostępnego przygotowania](h5p/16_02_cztery_pola_przygotowania.h5p) — cztery hotspoty, wybierane slajdy, GIF i trzy decyzje, z alternatywą w tabeli PRZ1–PRZ6. Pakiet content-only; renderer i pilotaż Moodle pozostają otwarte.
+
 ## 7. Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie stron źródłowych: 3 grudnia 2026 r. Materiały są podlinkowane u wydawców, bez kopiowania. Nie potwierdzono prawa do ponownego wykorzystania nagrań ani dostępności napisów. Brak odtworzenia podczas kontroli zaznaczono przy danym materiale.
@@ -318,5 +335,7 @@ Sprawdzenie stron źródłowych: 3 grudnia 2026 r. Materiały są podlinkowane u
 10. Agency for Healthcare Research and Quality. [TeamSTEPPS: Tool: SBAR](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html). Struktura przekazywania informacji z programu amerykańskiego, a nie lokalna procedura alarmowa. Dostęp: 3 grudnia 2026.
 11. Mokkink LB, Terwee CB, Patrick DL, Alonso J, Stratford PW, Knol DL, et al. [The COSMIN checklist for assessing the methodological quality of studies on measurement properties of health status measurement instruments: an international Delphi study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2852520/). Qual Life Res. 2010;19(4):539–549. Metodyka badania właściwości pomiarowych i błędu, nie standard wykonania badania neurologicznego. Dostęp: 3 grudnia 2026.
 12. Mokkink LB, Prinsen CAC, Patrick DL, Alonso J, Bouter LM, de Vet HCW, et al. [COSMIN Study Design checklist for Patient-reported outcome measurement instruments](https://cosmin.nl/wp-content/uploads/COSMIN-study-designing-checklist_final.pdf). Amsterdam: COSMIN; 2019. Ramy porównywalności warunków i interpretacji błędu w badaniach kwestionariuszy samoopisowych; nie dostarcza progów dla prób przyłóżkowych. Dostęp: 3 grudnia 2026.
+
+13. NHS England. [Accessible Information Standard – implementation guidance, DAPB1605](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/), EN; [wersja wymagań](https://www.england.nhs.uk/long-read/accessible-information-standard-requirements-dapb1605/). Odczyt 29.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 **Przed ukończeniem 16.2:** przegląd bibliografii i materiałów, recenzja kliniczna oraz test renderowania w Moodle. Materiał pozostaje roboczy.
