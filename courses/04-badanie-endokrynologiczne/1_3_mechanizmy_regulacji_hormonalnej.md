@@ -1171,6 +1171,21 @@ Właściwa ocena wymaga współpracy wywiadu, badania fizykalnego, badań labora
 
 ---
 
+## 23.1. Pracownia danych: poziom średni, amplituda i faza rytmu
+
+W badaniu pierwotnym [PMID 36330292](https://pubmed.ncbi.nlm.nih.gov/36330292/) czternastu zdrowych dorosłych przydzielono losowo do modelowych warunków pracy dziennej lub nocnej, a następnie analizowano profile steroidów. W modelu cosinor rozdzielono poziom centralny (MESOR), amplitudę oscylacji oraz akrofazę, czyli czas szczytu dopasowanej krzywej. Autorzy opisali utrzymujące się endogenne rytmy steroidów nadnerczowych, w tym 11-ketotestosteronu, oraz odmienny obraz dla testosteronu i progesteronu w warunkach tego eksperymentu. Nie stwierdzili zmiany amplitudy ani akrofazy badanych profili związanej z symulowaną nocną pracą. To niewielka próba i konkretne warunki doświadczalne, nie model wszystkich pracowników zmianowych. Nie odtwarzamy protokołu, nie ustalamy godzin badań ani nie interpretujemy indywidualnych stężeń.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RH1 | Amplitudę nazwano średnim poziomem. | Rozdziel wielkość oscylacji od poziomu centralnego. |
+| RH2 | Akrofazę wpisano w jednostkach stężenia. | To parametr położenia szczytu w czasie lub kącie fazowym. |
+| RH3 | Brak wykrytej zmiany fazy uznano za absolutną niezmienność wszystkich rytmów. | Zachować zakres eksperymentu i niepewność. |
+| RH4 | Czternastu zdrowych uczestników uznano za wszystkich pacjentów. | Nie uogólniać bez walidacji. |
+| RH5 | Steroidy o różnym pochodzeniu potraktowano jako jeden identyczny profil. | Zachować nazwę analitu i warunki odniesienia. |
+| RH6 | Fikcyjny punkt czasowy nazwano miarą amplitudy. | Jeden punkt nie określa całej oscylacji. |
+
+W abstrakcyjnym modelu sinusoidalnym poziom centralny wynosi 10 jednostek umownych, amplituda 3. Maksimum modelu to 13, minimum 7, rozstęp szczyt–minimum 6. Przesunięcie fazy przy zachowaniu tych parametrów zmieni chwilę szczytu, nie zmieni ekstremów. Nie są to dane hormonalne ani zakresy referencyjne. Zapisz trzy różne parametry i ich jednostki. H5P pozostaje powiązany; niezależna recenzja endokrynologiczna i renderer Moodle otwarte.
+
 ## 24. Bibliografia i źródła do dalszej nauki
 
 ### 1.3.83. Podręczniki i opracowania podstawowe
@@ -1188,6 +1203,8 @@ Właściwa ocena wymaga współpracy wywiadu, badania fizykalnego, badań labora
 8. National Institute of Diabetes and Digestive and Kidney Diseases. **Diabetes and Insulin Resistance.** Materiały edukacyjne i naukowe dotyczące regulacji glikemii oraz insulinooporności. https://www.niddk.nih.gov/
 9. Endocrine Society. **Clinical Practice Guidelines.** Aktualizowane wytyczne dotyczące wybranych zaburzeń endokrynologicznych. https://www.endocrine.org/clinical-practice-guidelines
 10. European Society of Endocrinology. **Clinical Practice Guidelines and Scientific Statements.** https://www.ese-hormones.org/
+
+11. [Endogenous Diurnal Patterns of Adrenal and Gonadal Hormones During a 24-Hour Constant Routine After Simulated Shift Work](https://pubmed.ncbi.nlm.nih.gov/36330292/), PMID 36330292, EN. Abstrakt odczytano 29.12.2026; modele arytmetyczne autorskie.
 
 ### 1.3.85. Zasady korzystania ze źródeł
 
