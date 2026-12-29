@@ -933,6 +933,27 @@ W karcie Z2 różnica pomiędzy godzinami wynosi 70 minut. Nie jest to potwierdz
 **Ilustracja źródłowa:** [AHRQ, Closed-Loop Communication](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/loop.html), EN, oficjalny schemat trzech etapów; odsyłacz, nie kopia, warunki ponownego użycia konkretnej ilustracji niepotwierdzone. **Opis alternatywny:** nadawca przekazuje wiadomość, odbiorca potwierdza jej znaczenie, nadawca sprawdza poprawność odbioru. Na karcie zaliczenia każdy z tych etapów ma odrębne pole. Jeśli odpowiedzi brak, zapisz to wprost i postępuj według odpowiedniej ścieżki, nie oznaczaj przekazania jako zakończonego.
 
 
+
+### 20.7. Warsztat: ponowna ocena wniosku a błąd diagnostyczny
+
+W prospektywnej obserwacji konsultacji neurologicznych w jednym szpitalu (306 hospitalizowanych skierowanych do neurologa w latach 2007–2009) rozpoznanie zmieniało się po konsultacji w 38,2% przypadków, natomiast późniejszy przegląd dokumentacji wykazał zmianę pierwotnego rozpoznania neurologa u 10 osób. To dwa różne momenty procesu i dwa odmienne punkty odniesienia. Nowsze informacje mogą uzasadniać rewizję bez automatycznego przypisywania wcześniejszemu zespołowi błędu. Badanie obserwacyjne w wyselekcjonowanej populacji nie określa dokładności konsultacji w całej populacji ani nie dowodzi przyczynowego efektu konsultacji [13].
+
+**Stanowisko symulacyjne:** zespół otrzymuje wyłącznie fikcyjne opisy dokumentów. Uczestnik sporządza tabelę wersji, rozdziela obserwację od interpretacji, przypisuje brakującą informację do właściwego źródła i przedstawia granicę wniosku. Nie przeprowadza badań na osobach.
+
+| Karta | Dane do analizy | Oczekiwany wynik |
+|---|---|---|
+| A | 38,2% ze 306 skierowań | Około 117 zmian, nie dokładna liczba bez danych surowych. |
+| B | 10 spośród 306 | 3,27%, po zaokrągleniu 3,3%; inny etap niż A. |
+| C | Zmiana kategorii po uzyskaniu nowych informacji | Zachowaj poprzednią wersję oraz podstawę rewizji, nie etykietuj jej automatycznie jako błędu. |
+| D | Zapis „brak danych o początku” | Wniosek o chronologii pozostaje niepewny; nie zastępuj braku wartością ujemną. |
+| E | Zmieniono ocenę, ale nie wiadomo dlaczego | Oznacz brak uzasadnienia; nie wymyślaj wyniku badania. |
+| F | Zespół chce zastosować 38,2% do wszystkich porad ambulatoryjnych | Wskaż ograniczenie populacji, miejsca i doboru skierowań. |
+
+**Ocena:** za każdą kartę jeden punkt za poprawne odniesienie wyniku do danych oraz jeden za jawne wskazanie ograniczenia. Kryterium warsztatowe (nie ocena klinicznej kompetencji): 10/12. Po pomyłce uczestnik poprawia zapis, zaznaczając co i dlaczego zmienił.
+
+[Interaktywna mapa rewizji rozpoznania (H5P)](h5p/01_04_mapa_rewizji_wniosku.h5p): cztery pola porównania, animowany schemat i trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela kart A–F. Źródło [13] dostępne jako odsyłacz do abstraktu, bez kopiowania cudzej grafiki.
+
+
 ## 21. Najważniejsze zasady do zapamiętania
 
 - Badanie neurologiczne zaczyna się od oceny bezpieczeństwa i określenia problemu.
@@ -990,6 +1011,8 @@ Poniższe źródła służą do dalszego pogłębiania wiedzy. Wytyczne należy 
     https://www.nice.org.uk/guidance/ng127/chapter/rationale-recommendations-for-adults-aged-over-16
 
 12. Agency for Healthcare Research and Quality. [TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) i [Closed-Loop Communication](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/loop.html). EN, dostęp 26.12.2026.
+
+13. The value of a liaison neurology service in a district general hospital. [PubMed PMID 21186196](https://pubmed.ncbi.nlm.nih.gov/21186196/). Dostęp 29.12.2026.
 
 ### Uwagi do korzystania ze źródeł
 
