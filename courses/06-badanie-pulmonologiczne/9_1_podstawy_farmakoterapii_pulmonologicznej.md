@@ -87,10 +87,29 @@ flowchart TD
 
 Identyfikator fikcyjny; zgłoszony cel, objawy, rodzaj i źródło informacji o leku; model urządzenia; bariery, obserwacje, sygnały alarmowe; odbiorca i czas kontaktu. Po 0–2 pkt za rozróżnienie celów terapii, dokumentację, ocenę ograniczeń, rozmowę oraz pilność. Minimum 8/10 bez samodzielnej zmiany leczenia lub opóźniania pomocy.
 
+## 8.1. Pracownia D. Otrzymanie materiałów i potwierdzona umiejętność
+
+Axtell i wsp. [4] w randomizowanym badaniu porównali cztery formy instruktażu dotyczącego inhalatorów u dorosłych ochotników nieużywających wcześniej takiego urządzenia, czytających i mówiących po angielsku. Były to materiały pisemne, dwa rodzaje materiału wideo oraz bezpośrednia edukacja przez farmaceutę. W całej próbie 21 spośród 72 osób spełniło przyjęte w badaniu kryterium wykonania wszystkich sprawdzanych elementów. Autorzy odnotowali różnicę na korzyść bezpośredniego instruktażu w tym projekcie. Nie oznacza to, że każdy film jest niewłaściwy albo że każdy rodzaj bezpośredniego szkolenia będzie skuteczny w dowolnej populacji. Umiejętność w warunkach projektu jest odrębnym wynikiem od poprawy objawów. Pracownia dotyczy metryki edukacji; nie odtwarza instruktażu, nie używa inhalatorów i nie podejmuje decyzji o leczeniu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| FW1 | 21 osób spełniających kryterium uznano za osoby wyleczone. | To wynik oceny umiejętności. |
+| FW2 | Wynik wszystkich 72 osób przypisano jednej formie edukacji. | Potrzebne odrębne liczebności grup. |
+| FW3 | Wysłanie filmu uznano za potwierdzenie prawidłowej techniki. | Rozdziel przekazanie i weryfikację. |
+| FW4 | Wynik dotyczący konkretnej próby przeniesiono na każdy model inhalatora. | Zachowaj zakres i metodę. |
+| FW5 | Brak oceny uznano za błąd osoby. | Oznacz niepotwierdzony status. |
+| FW6 | W scenariuszu nasilone zagrożenie ma czekać na instruktaż. | Nie opóźniać pilnej pomocy. |
+
+21/72 ≈ 29,2%. Jest to udział spełniających kryterium umiejętności w badaniu, nie miara korzyści klinicznej. W fikcyjnym modelu 20 kart ma 14 zapisów przekazania materiału, 13 statusów oceny, dziewięć oba. Oba: 45%; tylko przekazanie: pięć; tylko ocena: cztery; żadne: dwie. Przygotuj krótką metrykę przed i po kontakcie bez danych pacjentów. Nie uzupełniaj schematu leczenia samodzielnie.
+
+[H5P: cztery pola edukacji wziewnej](h5p/09_01_cztery_pola_edukacji_wziewnej.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z indywidualnymi objaśnieniami. Alternatywa tekstowa: FW1–FW6. Pakiet content-only do pilotażu i testów dostępności.
+
 ## 9. Piśmiennictwo
 
 1. GINA. Global Strategy for Asthma Management and Prevention 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
 2. GOLD. Global Strategy for Prevention, Diagnosis and Management of COPD 2027, v1.1. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
 3. NICE. Medicines adherence. CG76. https://www.nice.org.uk/guidance/cg76/chapter/Recommendations
 
-Dostęp 24.12.2026. Wymagana recenzja kliniczna, sprawdzenie instrukcji konkretnych urządzeń oraz próba importu Moodle.
+4. Axtell S, Haines S, Fairclough J. Effectiveness of Various Methods of Teaching Proper Inhaler Technique. J Pharm Pract. 2017;30. [PMID 26912531](https://pubmed.ncbi.nlm.nih.gov/26912531/), doi:10.1177/0897190016628961, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji procedur i nagrań.
+
+Dostęp 24 i 29.12.2026. Wymagana recenzja kliniczna, sprawdzenie instrukcji konkretnych urządzeń oraz próba importu Moodle.
