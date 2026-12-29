@@ -38,7 +38,7 @@
    - 1.8.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 1.8.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.8.3. Przypadek kliniczny, dokumentacja i samoocena
-1.9. Kolejność wykonywania badania
+1.9. Kolejność wykonywania badania — [materiał praktyczny](1_9_kolejnosc_wykonywania_badania.md), [H5P do pilotażu](h5p/01_09_cztery_pola_kolejnosci_badania.h5p)
    - 1.9.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 1.9.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.9.3. Przypadek kliniczny, dokumentacja i samoocena

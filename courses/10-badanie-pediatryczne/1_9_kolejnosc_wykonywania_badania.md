@@ -1,0 +1,62 @@
+# 1.9. Kolejność wykonywania badania
+
+[Spis treści](course.md) · [Komunikacja z dzieckiem i rodziną](1_8_komunikacja_z_dzieckiem_i_rodzina.md) · [H5P: cztery pola organizacji](h5p/01_09_cztery_pola_kolejnosci_badania.h5p)
+
+> Projekt do niezależnego przeglądu pediatry, pielęgniarki pediatrycznej oraz pedagoga medycznego. Wszystkie przypadki są fikcyjne. Uczymy się organizacji informacji. Nie badamy dzieci, nie przeprowadzamy czynności na uczestnikach ani nie symulujemy zabiegów. Nie ustalamy pilności klinicznej w rzeczywistych przypadkach. Cel 2500–3500 słów.
+
+## 1.9.1. Podstawy teoretyczne i odrębności wieku rozwojowego
+
+Kolejność badania pediatrycznego zależy od celu, wieku i rozwoju dziecka, powodów kontaktu, jego aktualnego stanu oraz warunków opieki. Schemat planowej konsultacji nie jest tożsamy z działaniami wykwalifikowanego zespołu przy nagłym pogorszeniu. W szczególności nie należy mylić pierwszeństwa organizacyjnego wynikającego z terminarza z pierwszeństwem klinicznym wynikającym z aktualnej sytuacji. WHO w dokumencie ETAT [1] opisuje znaczenie wczesnego rozpoznawania ciężkiego stanu dziecka w placówkach. Nie jest to instrukcja samodzielnego prowadzenia badania przez uczestnika kursu. W faktycznym bezpośrednim zagrożeniu, np. przy utracie świadomości lub ciężkiej duszności, konieczna jest natychmiastowa pomoc 112/999.
+
+W planowym kontakcie ważne są wyjaśnienie celu, dostępny język, szacunek dla dziecka i jego granic, przygotowanie warunków oraz odpowiednie zaangażowanie opiekuna. NICE NG204 [2], szczególnie rozdziały 1.2 i 1.6, przedstawia znaczenie wspierania dziecka w zrozumieniu informacji, dostosowania ich zakresu oraz ograniczania lęku i uznawania doświadczenia bólu. Informacja i zgoda to osobne zagadnienia. Uczestnictwo opiekuna nie oznacza, że należy pominąć głos dziecka; jego sposób komunikacji i potrzeby zależą od indywidualnych okoliczności.
+
+| Obszar | Zapis modelowy | Granice |
+|---|---|---|
+| Organizacja | Potwierdzono cel planowego kontaktu. | Nie zastępuje oceny bieżącej sytuacji. |
+| Dostępność | Dziecko preferuje informacje etapami. | Nie dowodzi poziomu rozwoju ani określonej diagnozy. |
+| Bezpieczeństwo | W fikcyjnej karcie zapisano nagłą zmianę. | Wymaga właściwego zespołu, nie samodzielnej kwalifikacji. |
+| Dokumentacja | Jeden planowany element odroczono. | Nie wolno oznaczać go jako wykonanego. |
+
+## 1.9.2. Procedura praktyczna, bezpieczeństwo i interpretacja
+
+### Stacja A. Kolejność dokumentów, nie czynności na dziecku
+
+Przygotuj trzy kartoniki zawierające fikcyjne informacje: zgłoszone potrzeby, potwierdzony cel kontaktu i zapis wykonania. Czwarty kartonik zawiera zmianę okoliczności. Uczestnik układa kartoniki w logiczną kolejność i wprowadza zmianę do notatki. Odróżnia plan od zdarzenia, które rzeczywiście opisano; nie tworzy protokołu badania klinicznego. Jeżeli pojawia się sygnał faktycznego zagrożenia, pierwszeństwo ma odpowiednia pomoc, nie ukończenie ćwiczenia lub formularza.
+
+~~~mermaid
+flowchart TD
+ A[Źródło i cel kontaktu] --> B[Warunki komunikacji]
+ B --> C[Potwierdzony status]
+ C --> D[Braki i zmiana okoliczności]
+ D --> E[Przekazanie do właściwej osoby]
+~~~
+
+Opis alternatywny: zapis celu, dostępności, potwierdzonego statusu, nierozwiązanych spraw i odpowiedzialności. Diagram dotyczy dokumentacji, nie algorytmu klinicznego.
+
+### Stacja B. Sześć modelowych sytuacji
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| KB1 | Grafik przewiduje kontakt za godzinę, ale pojawia się ciężkie nagłe pogorszenie. | W przypadku faktycznego zagrożenia wezwać natychmiast 112/999, nie czekać na kolejkę. |
+| KB2 | Dziecko prosi o spokojniejsze wyjaśnienie. | Ustalić dostępną formę, nie traktować prośby jako odmowy współpracy. |
+| KB3 | Opiekun podaje termin, dziecko opisuje inną obawę. | Zapisać osobno oba źródła i nie utożsamiać wypowiedzi. |
+| KB4 | Zmianę kolejności przypisano „niegrzeczności”. | Opisać sytuację i potrzeby bez wartościowania osoby. |
+| KB5 | Czynność pozostaje niewykonana z powodu odroczenia. | Zachować prawidłowy status, nie wpisywać wyniku. |
+| KB6 | W fikcyjnym planie pominięto osobę odpowiedzialną za dalszy kontakt. | Wskazać brak potwierdzenia, nie obiecywać terminu bez uzgodnienia. |
+
+## 1.9.3. Przypadek kliniczny, dokumentacja i samoocena
+
+### Stacja C. Rachunek statusów
+
+Na 18 modelowych kartach 14 ma odnotowany plan, 11 status wykonania, dziewięć oba pola. Oblicz udział kart z oboma polami: 9/18 = 50%. Tylko plan: 5; tylko status: 2; brak obu: 2. Kontrolujemy kompletność zapisów, nie stan dzieci czy jakość faktycznego badania. Uczestnik opisuje dwie różnice między planem, wykonaniem i odroczeniem. W razie braku danych zachowuje jawną niewiadomą zamiast wymyślania wyniku.
+
+Ocena: po dwa punkty za KB1–KB6, cztery za obliczenia oraz cztery za szacunek dla dziecka i granice kompetencji. Oceniana jest analiza fikcyjnego materiału, nie rzeczywista kwalifikacja kliniczna.
+
+[H5P: cztery pola kolejności badania](h5p/01_09_cztery_pola_kolejnosci_badania.h5p): autorska numerowana klikalna plansza, cztery wybierane etapy, animacja GIF 3,2 s i trzy decyzje z indywidualną informacją zwrotną. Alternatywa: modelowe karty KB1–KB6; wspólny szablon graficzny, pakiet content-only. Renderowanie, klawiatura i import Moodle otwarte.
+
+## Źródła
+
+1. WHO. [Paediatric emergency triage, assessment and treatment: care of critically-ill children](https://www.who.int/publications/i/item/9789241510219), 2016, EN; przeznaczenie kliniczne dla właściwego personelu, odsyłacz bez reprodukcji procedur.
+2. NICE. [Babies, children and young people's experience of healthcare, NG204](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), 2021, EN, sekcje 1.2 i 1.6. Odsyłacz do wydawcy.
+
+Odczyt 29.12.2026. Projekt wymaga recenzji pediatrycznej i dydaktycznej; pilotaż Moodle pozostaje otwarty.
