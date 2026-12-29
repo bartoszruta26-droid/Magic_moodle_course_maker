@@ -158,6 +158,21 @@ W pełnym tekście pracy Perrotty i Karchera [9], sekcja Results, Performance In
 
 Fikcyjne instytucje A i B mają po 10 i 90 raportów, z czego kompletnych jest odpowiednio 10 i 45. Średnia dwóch wskaźników instytucjonalnych to (100% + 50%)/2 = 75%, natomiast łączny udział kompletnych raportów 55/100 = 55%. Uczestnik zapisuje mianowniki i zakres wniosku. H5P pozostaje powiązany.
 
+## 8.6. Pracownia I. Wynik obrazowania i udokumentowana odpowiedź
+
+W retrospektywnym projekcie dotyczącym obrazowania klatki piersiowej [10] przeanalizowano 741 krytycznych wyników radiologicznych z tomografii komputerowej oraz radiografii w jednym ośrodku w okresie sierpień 2018 – marzec 2021. Autorzy definiowali aktywną kontrolę jako udokumentowaną reakcję diagnostyczną lub terapeutyczną. Odnotowali ją w 733 przypadkach (98,9%). Jest to miara opisana w odniesieniu do zdefiniowanych krytycznych wyników, nie odsetek wszystkich wykonanych badań klatki piersiowej. Brak zapisu reakcji wymaga wyjaśnienia, ale sam nie dowodzi rzeczywistego przebiegu opieki. Podobnie obecność zapisu nie jest miarą skuteczności leczenia. Nie kopiujemy kategorii pilności tego ośrodka jako lokalnego protokołu, nie interpretujemy obrazów i nie kwalifikujemy do diagnostyki. Uczymy się rozdzielać statusy kolejnych elementów obiegu informacji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| IW31 | 741 krytycznych wyników nazwano wszystkimi badaniami obrazowymi. | Zachowaj definicję próby. |
+| IW32 | 733 udokumentowane reakcje uznano za wyleczenia. | To odrębne punkty końcowe. |
+| IW33 | Osiem braków wpisu nazwano ośmioma szkodami klinicznymi. | Nie można ustalić skutku na podstawie samego braku. |
+| IW34 | Opis odpowiadający jednemu ośrodkowi uznano za procedurę uniwersalną. | Zachowaj zakres i lokalny kontekst. |
+| IW35 | Dostarczenie raportu uznano za potwierdzenie reakcji. | Oddziel wysłanie, odbiór i dalsze działanie. |
+| IW36 | Weryfikacja dokumentu ma zastępować natychmiastową pomoc. | Nie odraczaj pilnej pomocy w rzeczywistym zagrożeniu. |
+
+733/741 ≈ 98,9%; 8/741 ≈ 1,1%. W fikcyjnym modelu 20 kart ma 15 potwierdzeń odbioru, 13 statusów odpowiedzi, dziewięć oba. Oba: 45%; tylko odbiór: sześć; tylko odpowiedź: cztery; żadne: jedna. Przygotuj metrykę dwóch niepełnych kart. Nie oznaczaj przekazania jako wykonania czynności. H5P pozostaje powiązany.
+
 ## 9. Źródła
 
 1. Stanojevic S i wsp. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60:2101499. https://publications.ersnet.org/content/erj/60/1/2101499
@@ -174,5 +189,7 @@ Fikcyjne instytucje A i B mają po 10 i 90 raportów, z czego kompletnych jest o
 8. Perrotta PL, Karcher DS. Validating Laboratory Results in Electronic Health Records: A College of American Pathologists Q-Probes Study. Arch Pathol Lab Med. 2016;140:926–931. [PMID 27575266](https://pubmed.ncbi.nlm.nih.gov/27575266/), EN, abstrakt odczytano 29.12.2026; rozbieżność w abstrakcie; licznik pełnego tekstu zweryfikowano w [9].
 
 9. Perrotta PL, Karcher DS. [Pełny tekst PMC5513146, Results: Performance Indicators i tabela 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC5513146/), EN, odczyt 29.12.2026. Ta sama publikacja co [8]; licznik 918/1010 potwierdzono w treści, nie w abstrakcie.
+
+10. [Critical radiology results in thoracic imaging; categorization by urgency and clinical outcome](https://pubmed.ncbi.nlm.nih.gov/40858091/), PMID 40858091, EN, abstrakt odczytano 29.12.2026. Odsyłacz do analizy obiegu informacji, bez reprodukcji procedur. Recenzja kliniczna otwarta.
 
 Dostęp: 24 i 29.12.2026. Do recenzji klinicznej i walidacji importu Moodle.
