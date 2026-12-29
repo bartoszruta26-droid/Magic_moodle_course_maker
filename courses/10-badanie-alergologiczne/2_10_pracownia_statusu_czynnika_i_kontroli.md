@@ -36,8 +36,25 @@ W retrospektywnym badaniu [2] z 573 osób spełniających przyjęte kryteria ana
 
 217/573 ≈ 37,9% z udokumentowaną kontrolą; 77/217 ≈ 35,5% podgrupy ze zmianą rozpoznania lub czynnika; 24/74 ≈ 32,4% podgrupy z początkowo nieznanym czynnikiem. Nie utożsamiamy tych proporcji. Na dwóch fikcyjnych kartach zachowaj datę, wersję, autorstwo i nieustalony status. H5P pozostaje powiązany.
 
+## Stacja K. Skierowanie a rzeczywisty kontakt kontrolny
+
+Acquisto i wsp. [3] przeanalizowali retrospektywnie dokumentację 102 pacjentów dorosłych i pediatrycznych zgłaszających się z anafilaksją do oddziału ratunkowego od lipca do grudnia 2020 r. W abstrakcie odnotowano skierowanie do alergologa u 22% osób, natomiast kontakt z alergologiem w ciągu 60 dni u 28%. To dwie odrębne zmienne opisujące określony projekt. Nie znając tabeli wspólnego występowania, nie można ustalić, ile z osób skierowanych odbyło kontakt i ile kontaktów zrealizowano inną drogą. Różnica odsetków nie jest wskaźnikiem skuteczności skierowania ani normą terminu oczekiwania na wizytę. Uczymy się rejestrować odrębne etapy ciągłości opieki, a nie odtwarzać zalecenia kliniczne.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AW31 | Skierowanie nazwano zrealizowaną konsultacją. | Rozdziel plan, skierowanie i kontakt. |
+| AW32 | 28/22 przedstawiono jako odsetek skierowań zakończonych wizytą. | Nieznane jest współwystępowanie zdarzeń. |
+| AW33 | Brak zapisu kontaktu oznaczono jako odmowę osoby. | Przyczyna nie została ustalona. |
+| AW34 | Obserwacja przez 60 dni uznana za zalecany termin kliniczny. | To okres analizowany w badaniu. |
+| AW35 | Sytuację z jednego projektu przypisano każdej placówce. | Wskaż czas, populację i źródło. |
+| AW36 | Kontrolę administracyjną uznano za zastępstwo pilnej pomocy. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+W fikcyjnych 25 kartach 16 ma udokumentowane skierowanie, 14 zrealizowany kontakt, dziewięć oba. Oba: 36%; tylko skierowanie: siedem; tylko kontakt: pięć; żadne: cztery. Spośród 16 kart ze skierowaniem dziewięć zawiera kontakt, czyli 56,3%. Jest to syntetyczna macierz informacji, nie opis badania [3]. Sporządź metrykę wersji, bez ustalania przyczyny reakcji lub podejmowania leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Emergency Management of Anaphylaxis Due to an Unknown Trigger: An 8-Year Follow-Up Study in Canada](https://pubmed.ncbi.nlm.nih.gov/30476682/), PMID 30476682, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez odtwarzania procedur; recenzja i Moodle otwarte.
 
 2. [Outcomes of allergy/immunology follow-up after an emergency department evaluation for anaphylaxis](https://pubmed.ncbi.nlm.nih.gov/25577624/), PMID 25577624, EN, abstrakt odczytano 29.12.2026. Odsyłacz do analizy dokumentacji, nie instrukcja kliniczna.
+
+3. Acquisto NM, Bodkin RP, Vabishchevich Y, et al. Epinephrine autoinjector prescribing following anaphylaxis presentation to the emergency department. Allergy Asthma Proc. 2023;44(4):283–290. [PMID 37480198](https://pubmed.ncbi.nlm.nih.gov/37480198/), doi:10.2500/aap.2023.44.230023, EN, abstrakt odczytano 29.12.2026. Wykorzystano wyłącznie informacje o skierowaniach i kontroli; bez omawiania farmakoterapii. Recenzja kliniczna otwarta.
