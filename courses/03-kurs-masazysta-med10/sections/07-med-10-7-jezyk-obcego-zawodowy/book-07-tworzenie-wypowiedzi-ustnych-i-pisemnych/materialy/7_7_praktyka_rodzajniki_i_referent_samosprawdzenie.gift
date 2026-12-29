@@ -1,0 +1,71 @@
+::MED10_FORM_07_07_01_powrot::There is a card. O tej samej karcie dalej powiemy {
+~Another card#To jawnie nowy egzemplarz.
+~The a card#Nie łączymy dwóch rodzajników.
+=The card#Tak, odniesienie wskazano wcześniej.
+}
+
+::MED10_FORM_07_07_02_inna::Jak jawnie wprowadzić dodatkową kartę? {
+=Another card#Tak, wyrażenie wskazuje dodatkowy egzemplarz.
+~The card#W tym kontekście wraca do określonej karty.
+~The another card#Niepoprawne połączenie w tym ćwiczeniu.
+}
+
+::MED10_FORM_07_07_03_only::Pierwsza wzmianka, jeden folder w podanym polu. Wybierz frazę. {
+~A the folder#Błędnie łączy rodzajniki.
+=The only folder#Tak, opis zapewnia podstawę identyfikacji.
+~An only folder#Nie oddaje tu jawnego określenia jedynego folderu.
+}
+
+::MED10_FORM_07_07_04_an::Wybierz rodzajnik nieokreślony przed orange label. {
+~A orange label#Nie w tej wymowie.
+=An orange label#Tak, początkowy dźwięk jest samogłoskowy.
+~The orange label#To rodzajnik określony, nie zadany nieokreślony.
+}
+
+::MED10_FORM_07_07_05_a::Wybierz rodzajnik nieokreślony przed useful diagram. {
+~An useful diagram#Litera u nie wystarcza do wyboru an.
+~The useful diagram#To odrębna funkcja określoności.
+=A useful diagram#Tak, początek ma wartość spółgłoskową.
+}
+
+::MED10_FORM_07_07_06_brak::Dwie karty, niebieska i zielona, tekst mówi tylko the card. Co wiemy? {
+=Odsyłacz nie jest jednoznaczny#Tak, są dwa możliwe egzemplarze.
+~Zawsze pierwsza karta#Nie ma takiej reguły.
+~Zawsze ostatnia karta#Zadanie nie podaje takiej wskazówki.
+}
+
+::MED10_FORM_07_07_07_cecha::Jak jednoznacznie wskazać niebieską kartę? {
+~The card#Bez cechy brak precyzji.
+~Another green card#Zmienia opis i wprowadza inną.
+=The blue card#Tak, jawna cecha odróżnia jedną kartę.
+}
+
+::MED10_FORM_07_07_08_liczba::There is a card. The card has a star. Co wynika? {
+~Na całej wystawie jest tylko jedna karta#Zakres nie został podany.
+=Dwa zdania mogą opisywać jedną kartę#Tak, powrót nie zwiększa liczby egzemplarzy.
+~Mowa z konieczności o dwóch kartach#Powtórzenie słowa nie dowodzi tego.
+}
+
+::MED10_FORM_07_07_09_determiner::Która fraza jest poprawna w omawianej konstrukcji? {
+=This card#Tak, this pełni funkcję określnika.
+~The this card#Zbędny dodatkowy rodzajnik.
+~A this card#Niepoprawne połączenie.
+}
+
+::MED10_FORM_07_07_10_oznaczenie::W legendzie pojedyncza karta ma Q. Wybierz określoną frazę. {
+=The card marked Q#Tak, znak umożliwia identyfikację.
+~An card marked Q#Błędna forma i nie określa.
+~A the card Q#Łączy rodzajniki błędnie.
+}
+
+::MED10_FORM_07_07_11_granica::The only folder on sheet B pozwala ustalić {
+~Liczbę folderów całej wystawy#Nie podano.
+~Czyjąś ocenę pracy#Nie ma osób w zadaniu.
+=Jedyny folder na arkuszu B#Tak, tylko lokalny zakres.
+}
+
+::MED10_FORM_07_07_12_sens::Co mierzy rubryka? {
+~Umiejętności kliniczne#Nie badamy ich.
+=Poprawność języka i odniesienia#Tak, tylko kompetencja w zadaniu.
+~Rzeczywistą ewidencję przedmiotów#Karty są fikcyjne.
+}

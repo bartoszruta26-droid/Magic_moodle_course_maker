@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="570" viewBox="0 0 960 570" role="img" aria-labelledby="t d">
+<title id="t">Rodzajniki i referent</title>
+<desc id="d">D: pierwsza wzmianka lub jawna podstawa. E: ten sam egzemplarz A lub odrębny B. P: a an, the, inny określnik. G: lokalne odniesienie nie określa wszystkich egzemplarzy.</desc>
+<rect width="960" height="570" rx="18" fill="#edf2f7"/>
+<text x="40" y="48" font-family="sans-serif" font-size="29" font-weight="bold" fill="#172f47">A / an / the • odniesienie w kontekście</text>
+<g font-family="sans-serif" font-size="21" fill="#172f47">
+<rect x="36" y="72" width="435" height="202" rx="12" fill="#dbeafe"/>
+<text x="54" y="105" font-weight="bold">D • Podstawa odniesienia</text>
+<text x="54" y="151">a card → the card</text>
+<text x="54" y="195">the only card on sheet A</text>
+<text x="54" y="251" font-size="17">Wzmianka lub jawny kontekst</text>
+<rect x="489" y="72" width="435" height="202" rx="12" fill="#fef3c7"/>
+<text x="507" y="105" font-weight="bold">E • Egzemplarz</text>
+<rect x="507" y="126" width="76" height="50" rx="7" fill="#fff"/><text x="535" y="158">A</text><text x="600" y="158">→ A: ten sam</text>
+<rect x="507" y="185" width="76" height="50" rx="7" fill="#fff"/><text x="535" y="217">A</text><text x="600" y="217">→ B: dodatkowy</text>
+<rect x="36" y="292" width="435" height="202" rx="12" fill="#dcfce7"/>
+<text x="54" y="325" font-weight="bold">P • Postać frazy</text>
+<text x="54" y="367">a useful diagram / an orange label</text>
+<text x="54" y="409">the card / this card / my card</text>
+<text x="54" y="457" font-size="17">Dźwięk ≠ podstawa odniesienia</text>
+<rect x="489" y="292" width="435" height="202" rx="12" fill="#ede9fe"/>
+<text x="507" y="325" font-weight="bold">G • Granica</text>
+<rect x="507" y="352" width="180" height="70" rx="8" fill="#fff"/><text x="525" y="394">A: określony</text>
+<rect x="706" y="352" width="180" height="70" rx="8" fill="#fff"/><text x="725" y="394">Inne: ?</text>
+<text x="507" y="457" font-size="17">Jeden wskazany ≠ jedyny w kolekcji</text>
+<text x="40" y="539" font-size="17">Własne modele kart, a nie rzeczywista ewidencja lub dane osób.</text>
+</g></svg>
