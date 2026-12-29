@@ -142,6 +142,27 @@ Wybierz właściwą frazę do trzech kart fikcyjnych: niejasność organizacyjna
 
 W 12 modelowych kartach dziewięć podaje pytanie, osiem status odpowiedzi, sześć oba. Oba: 50%; tylko pytanie: 3; tylko status: 2; brak obu: 1. To kompletność notatek, nie miara rozumienia. Oceniaj przekład, neutralność, status i granice roli. Nie kontaktujemy się z osobami, nie przetwarzamy danych zdrowotnych i nie prowadzimy zabiegów. H5P pozostaje powiązany.
 
+## 10. Pracownia H. Materiały wizualne, symbole i równoważne formy
+
+AHRQ Tool 11 [8] rozróżnia czytelność, zrozumiałość i możliwość wykorzystania materiału. W rozmowie zawodowej grafika, symbol czy opis pisemny mogą ułatwiać komunikację, ale ich użycie nie gwarantuje, że odbiorca nada im to samo znaczenie. Symbol bez tekstu może być niejednoznaczny. W praktyce organizacyjnej należy odróżnić przedstawienie informacji od potwierdzenia jej odbioru. Nie interpretujemy samodzielnie gestu lub zachowania jako zgody i nie wymagamy korzystania z określonego sposobu komunikacji. Poniższe frazy dotyczą fikcyjnych, nieklinicznych uzgodnień.
+
+| Karta | EN — proponowana fraza | PL — znaczenie i decyzja |
+|---|---|---|
+| NV31 | Would you prefer a written explanation? | Czy wolisz wyjaśnienie na piśmie? Pozostaw wybór formy. |
+| NV32 | This symbol shows the waiting area. | Ten symbol wskazuje poczekalnię. Dodaj jednoznaczny opis tekstowy. |
+| NV33 | I will explain the meaning of this picture. | Wyjaśnię znaczenie tego obrazka. Nie zakładaj pełnej zgodności interpretacji. |
+| NV34 | Which format works better for you? | Który format jest dla Ciebie wygodniejszy? Nie wymagaj uzasadnienia preferencji. |
+| NV35 | This is a draft, not a confirmed appointment. | To projekt, nie potwierdzona wizyta. Ustal rzeczywisty status. |
+| NV36 | Please let me know if the information is unclear. | Daj znać, jeśli informacja jest niejasna. Nie oceniaj osoby ani nie wymuszaj odpowiedzi. |
+
+### Stacja H1. Dwie formy informacji
+
+Wybierz trzy fikcyjne symbole organizacyjne: poczekalnia, informacja, wyjście. Dopisz krótkie objaśnienia EN/PL i wskaż, jaka informacja pozostaje niejasna. Nie projektujemy oznaczeń urzędowych, alarmowych ani klinicznych. Oceniaj jednoznaczność języka oraz równoważny dostęp.
+
+### Stacja H2. Użyteczność zapisu
+
+W 16 modelowych komunikatach 12 podaje podpis tekstowy, 11 potwierdzony zakres informacji, osiem oba. Oba: 50%; tylko podpis: 4; tylko zakres: 3; brak obu: 1. Nie jest to pomiar umiejętności czytania. Oceniaj przekład, status, dostępność i granice kompetencji. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Patient experience in adult NHS services, CG138, 1.5.3–1.5.4](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=15), EN.
@@ -155,6 +176,8 @@ W 12 modelowych kartach dziewięć podaje pytanie, osiem status odpowiedzi, sze�
 6. AHRQ. [Consider Culture: Tool 10](https://www.ahrq.gov/health-literacy/improve/precautions/tool10.html), 3rd ed., EN, indywidualne preferencje i unikanie stereotypów; frazy autorskie, odsyłacz bez reprodukcji dokumentu.
 
 7. AHRQ. [Encourage Questions: Tool 14](https://www.ahrq.gov/health-literacy/improve/precautions/tool14.html), 3rd ed., EN, przegląd 04.2024. Odczyt 29.12.2026; frazy autorskie, odsyłacz bez reprodukcji dokumentu.
+
+8. AHRQ. [Assess, Select, and Create Easy-to-Understand Materials: Tool 11](https://www.ahrq.gov/health-literacy/improve/precautions/tool11.html), 3rd ed., EN. Odczyt 29.12.2026, frazy autorskie, odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; do dalszego rozwinięcia, recenzja i test Moodle otwarte.
 
