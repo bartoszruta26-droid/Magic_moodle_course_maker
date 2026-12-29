@@ -74,6 +74,21 @@ Porównaj fikcyjne notatki o dokumencie soborowym, kanonie i wydaniu tekstu litu
 
 W 20 modelowych kartach 15 podaje dokument, 14 adresata, 11 oba. Oba: 55%; tylko dokument: 4; tylko adresat: 3; brak obu: 2. To kompletność opisu źródła, nie miara znajomości liturgii czy ocena wiary. H5P pozostaje powiązany.
 
+## 7. Pracownia E. Jedność misterium i różnorodność tradycji
+
+KKK 1200–1209 [7] przedstawia jedność celebrowanego misterium Chrystusa oraz różnorodność uznanych tradycji liturgicznych w Kościele katolickim. W nr 1203 wymieniono m.in. obrządek bizantyjski, łaciński, aleksandryjski, syryjski, ormiański, maronicki i chaldejski. Zestawienie katechizmowe nie jest tym samym co podział na tradycje określony w CCEO 28 §2: oba teksty służą odrębnym celom i trzeba zachować ich terminologię. Nr 1205–1206 rozróżnia w liturgii to, co pozostaje niezmienne z ustanowienia Bożego, oraz elementy podlegające właściwie dokonywanej adaptacji. Nie oznacza to uprawnienia pojedynczego katechety do samodzielnego zmieniania obrzędu. Jedność nie jest identycznością języka, śpiewu lub wszystkich zwyczajów, a różnorodność wymaga wierności tradycji apostolskiej i poszanowania innych.
+
+| Karta | Modelowa notatka | Rozwiązanie |
+|---|---|---|
+| TB13 | Listę KKK 1203 przedstawiono jako dosłowne brzmienie CCEO 28 §2. | Rozróżnij tekst, cel i klasyfikację. |
+| TB14 | Dwie formy językowe uznano za dwa różne misteria. | Odróżnij formę wyrazu od treści teologicznej. |
+| TB15 | Adaptację kulturową uznano za prawo każdej osoby do dowolnej zmiany. | Sprawdź zakres dokumentu i właściwą kompetencję. |
+| TB16 | Różnorodność uznano za dowód niższej wartości jednej wspólnoty. | Nie ustalaj hierarchii godności na podstawie form. |
+| TB17 | Komentarz liturgiczny przedstawiono jako urzędowe rozstrzygnięcie kanoniczne. | Zachowaj gatunek i autorstwo źródła. |
+| TB18 | W warsztacie proponuje się inscenizację sakramentu. | Zastąp ją analizą źródłową i metryką. |
+
+Opracuj dwie krótkie notatki o KKK i CCEO: cel, właściwe pojęcie, adresat oraz granica wniosku. Nie wydawaj decyzji o przynależności ani nie odgrywaj liturgii. Istniejący H5P pozostaje materiałem wspierającym.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja 16.12.2026 PL](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), [EN](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html), pięć tradycji, równa godność Kościołów.
@@ -83,5 +98,7 @@ W 20 modelowych kartach 15 podaje dokument, 14 adresata, 11 oba. Oba: 55%; tylko
 
 5. Sobór Watykański II. *Orientalium Ecclesiarum*, 5–6. [EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html), [LA](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_lt.html), [ES](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_sp.html).
 6. Jan Paweł II. [CCEO 39–41, LA](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). Odczyt 29.12.2026, odsyłacze do tekstów urzędowych bez przedruku.
+
+7. KKK 1200–1209. [Liturgical Diversity and the Unity of the Mystery, EN](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2.html) · [ES](https://www.vatican.va/archive/catechism_sp/p2s1c2a2_sp.html) · [LA](https://press.vatican.va/archive/catechism_lt/p2s1c2a2_lt.htm), odczyt 29.12.2026.
 
 Odczyt 29.12.2026; publiczne odsyłacze, nie stwierdzono licencji pozwalającej na przedruk. Recenzja i pilotaż Moodle otwarte.
