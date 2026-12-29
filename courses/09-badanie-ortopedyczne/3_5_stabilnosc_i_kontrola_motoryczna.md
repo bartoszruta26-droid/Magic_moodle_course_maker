@@ -165,6 +165,34 @@ W badaniu odtwarzalności przenośnej platformy [7] autorzy uzyskali dla pojedyn
 
 Model A: 4, 6, 8 jednostek umownych, średnia = 6. Model B: 6, brak, 8; średnia dostępnych = 7, kompletność 2/3. Nie jest to dowód, że drugi wynik oznacza zmianę stanu. Przygotuj dwie metryki z jednostką, liczbą zapisów, zakresem obliczenia oraz niewiadomą. H5P pozostaje powiązany; żadnych badań na uczestnikach ani zaleceń treningowych.
 
+## Pracownia J. Zgodność między przyrządami a zmiana stanu osoby
+
+W badaniu 111 zdrowych młodych uczestników [8] z udziałem badaczy z Uniwersytetu Rzeszowskiego porównano trzy platformy posturograficzne, analizując między innymi długość drogi oraz pole środka nacisku, a także iloraz Romberga. Autorzy odnotowali różnice dla analizowanych parametrów oraz niską zgodność porównywanych platform w analizie Bland–Altmana wartości standaryzowanych względem przyrządu odniesienia. Standaryzacja danych nie usuwa automatycznie rozbieżności pomiędzy urządzeniami. Jest to badanie zgodności metod w konkretnej próbie, a nie ocena skuteczności ćwiczeń czy rozpoznawania przyczyn zaburzeń ortopedycznych. Wymiana przyrządu może zmienić porównywalność szeregu danych nawet wtedy, gdy nazwy parametrów pozostają identyczne.
+
+### Stacja J1. Metryka porównania
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| SM43 | Pole środka nacisku z dwóch platform uznano bez sprawdzenia za zamienne. | Zachowaj identyfikatory urządzeń, jednostki i informację o zgodności. |
+| SM44 | Wyniki standaryzowane nazwano pomiarami w milimetrach. | Odróżnij bezwymiarowy z-score od pierwotnej jednostki. |
+| SM45 | Każdą różnicę między urządzeniami nazwano pogorszeniem pacjenta. | Rozdziel zmianę źródła pomiaru i możliwą zmianę osoby. |
+| SM46 | 111 osób uznano za 333 niezależnych uczestników, bo były trzy platformy. | Zachowaj powtarzalność obserwacji w obrębie osoby. |
+| SM47 | Badanie młodych zdrowych osób uznano za walidację dla wszystkich pacjentów. | Wskaż granicę populacji, nie uogólniaj. |
+| SM48 | Analizę zgodności opisano wyłącznie wartością p. | Zachowaj informację o metodzie, różnicy oraz zakresie zgodności. |
+
+### Stacja J2. Porównanie dwóch abstrakcyjnych serii
+
+| Identyfikator | Źródło A (j.u.) | Źródło B (j.u.) | B − A |
+|---|---:|---:|---:|
+| F1 | 10 | 12 | 2 |
+| F2 | 20 | 19 | −1 |
+| F3 | 30 | 34 | 4 |
+| F4 | 40 | brak | nieznana |
+
+Dla pełnych par średnia różnica = (2 − 1 + 4)/3 = 5/3 ≈ 1,67 jednostki umownej. Średnia różnica bezwzględna = (2 + 1 + 4)/3 = 7/3 ≈ 2,33. Kompletność wynosi 3/4. Dane są fikcyjne, nie pochodzą z publikacji [8] i nie stanowią wiarygodnej estymacji granic zgodności. Nie wyprowadzamy progów klinicznych.
+
+W parach przygotuj opis przejęcia dokumentacji po wymianie urządzenia. Wymień nazwę zmiennej, jednostkę, identyfikator źródła, moment pomiaru, liczbę par i zastrzeżenie o porównywalności. Następnie skróć dokument dla osoby nieznającej analizy statystycznej: zachowaj najważniejszą niewiadomą, zamiast formułować pewny wniosek o stanie zdrowia. Obserwator przyznaje po jednym punkcie za sześć wymienionych pól i powstrzymanie się od nieuzasadnionej interpretacji. H5P pozostaje powiązany; nie wykonujemy prób na uczestnikach ani żadnych pomiarów platformą.
+
 ## Bibliografia
 
 1. Panjabi MM. The stabilizing system of the spine. Part I. Function, dysfunction, adaptation, and enhancement. J Spinal Disord. 1992;5(4):383–389. [PMID 1490034](https://pubmed.ncbi.nlm.nih.gov/1490034/), [DOI](https://doi.org/10.1097/00002517-199212000-00001).
@@ -179,5 +207,7 @@ Model A: 4, 6, 8 jednostek umownych, średnia = 6. Model B: 6, brak, 8; średnia
 6. Dobberke J, Baritello O, Hadzic M, Völler H, Eichler S, Salzwedel A. Test-retest reliability of center of pressure measures for postural control assessment in older cardiac patients. Gait Posture. 2022;92:359–363. [PMID 34920361](https://pubmed.ncbi.nlm.nih.gov/34920361/), doi:10.1016/j.gaitpost.2021.12.011. EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji procedury.
 
 7. The reliability of a portable clinical force plate used for the assessment of static postural control: repeated measures reliability study. Chiropr Man Therap. 2012;20:14. [PMID 22620678](https://pubmed.ncbi.nlm.nih.gov/22620678/), [pełny artykuł](https://pmc.ncbi.nlm.nih.gov/articles/PMC3502132/). EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego.
+
+8. [Agreement of Three Posturographic Force Plates in the Assessment of Postural Stability](https://pubmed.ncbi.nlm.nih.gov/32375315/). Int J Environ Res Public Health. 2020;17(9):3188. doi:10.3390/ijerph17093188. EN, pierwotne badanie z udziałem polskiego ośrodka; abstrakt odczytano 29.12.2026.
 
 EN, źródła 1–2 odczytane 29.12.2026, odsyłacze do źródeł bez reprodukcji procedur, ilustracji lub dokumentów. Recenzja i Moodle pozostają otwarte.
