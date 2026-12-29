@@ -123,6 +123,23 @@ CDC w rozdziale 4.8 [6] odróżnia kontrolę przebiegu sprzątania od metod ocen
 
 Otrzymujesz dwa fikcyjne raporty: A obejmuje obserwację 20 czynności, z czego 17 zgodnych z kartą (85%); B obejmuje 30 oznaczonych powierzchni, z czego 24 spełniają kryterium tego raportu (80%). Nie wyliczaj wspólnego wskaźnika skuteczności. Obie liczby mają inny mianownik, inną jednostkę i inne kryterium. W arkuszu dydaktycznym wpisz oddzielnie: metodę, jednostkę, zakres, liczbę obserwacji, wynik oraz granicę interpretacji. Przygotuj jednozdaniowy komentarz dla osoby odpowiedzialnej. Sprawdź, czy nie zawiera deklaracji bezpieczeństwa mikrobiologicznego bez podstawy. Wyjaśnij, dlaczego samo porównanie 85% i 80% nie wskazuje lepszej metody. 
 
+## 11. Stacja L. Zestawienie różnych metod w jednej próbie
+
+W badaniu prospektywnym [7] porównano ocenę czystości powierzchni szpitalnych po wypisie przy użyciu czterech metod. W 20 pokojach oceniano 293 powierzchnie, a dla 290 uzyskano komplet danych wszystkimi czterema metodami. W odniesieniu do przyjętych w badaniu kryteriów odsetki powierzchni zakwalifikowanych jako czyste wyniosły 72% dla hodowli tlenowej, 57% dla oceny wzrokowej, 49% dla znacznika fluorescencyjnego i 66% dla pomiaru ATP. To różne kryteria przypisania kategorii, a nie odsetki zakażonych osób lub skuteczności zapobiegania chorobom. Wartości odnoszą się do określonego projektu szpitalnego i nie stanowią progów dla gabinetu masażu. W ćwiczeniu nie odtwarzamy protokołu, nie wykonujemy sanitarnych badań środowiska ani nie stosujemy żadnych substancji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PS31 | 293 powierzchnie nazwano 293 pacjentami. | Rozdziel jednostki obserwacji. |
+| PS32 | 290 kompletnych zestawów nazwano 290 bezpiecznymi powierzchniami. | Kompletność zestawu to inna miara. |
+| PS33 | 57% i 66% potraktowano jako pomiary tej samej wielkości. | Zachowaj definicję metody i kategorii. |
+| PS34 | Brak trzech kompletnych zestawów uznano za niezgodność sanitarną. | Brak danych nie jest wynikiem pomiaru. |
+| PS35 | Odsetek z projektu zastosowano jako wzorcową normę prawną. | Badanie porównawcze nie stanowi polskiego przepisu. |
+| PS36 | Średnią z czterech odsetków przedstawiono jako bezpieczeństwo całej placówki. | Nie łącz niejednorodnych wskaźników w taki sposób. |
+
+### Stacja M. Kompletność zestawu pomiarowego
+
+290/293 ≈ 99,0% powierzchni z ocenami wszystkimi czterema metodami. W modelowym zbiorze 20 kart 16 zawiera wynik A, 15 wynik B, 12 oba. Oba: 60%; tylko A: cztery; tylko B: trzy; żadne: jedna. Oceniający sprawdza poprawność tabeli i metrykę źródła, nie bezpieczeństwo rzeczywistej powierzchni. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ELI. [Dz.U. 2022 poz. 402 — tekst jednolity rozporządzenia o pomieszczeniach i urządzeniach podmiotów leczniczych](https://eli.gov.pl/eli/DU/2022/402/ogl), PL, w szczególności rozdział wymagań ogólnych. Przed zastosowaniem sprawdzić aktualne zmiany i zakres.
@@ -135,6 +152,8 @@ Otrzymujesz dwa fikcyjne raporty: A obejmuje obserwację 20 czynności, z czego 
 5. CDC. [Environmental Services: Guidelines for Environmental Infection Control in Health-Care Facilities](https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-services.html), EN, odczyt 29.12.2026. Odsyłacz do zasad doboru dokumentacji, nie instrukcja techniczna. Recenzja BHP i sanitarna otwarta.
 
 6. CDC. [Environmental Cleaning Procedures, § 4.8, tabele 29–30](https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html), EN, odczyt 29.12.2026. Odsyłacz do porównania metod i ograniczeń; materiał dydaktyczny nie jest instrukcją sanitarną.
+
+7. [Effectiveness of visual inspection compared with non-microbiologic methods to determine the thoroughness of post-discharge cleaning](https://pubmed.ncbi.nlm.nih.gov/24088298/), PMID 24088298, EN, abstrakt odczytano 30.12.2026. Odsyłacz, nie reprodukcja procedur; recenzja sanitarna otwarta.
 
 Usunięto ogólny szablon zabiegowy oraz nieuzasadnione stałe parametry. Poprzednia wersja pozostaje w historii Git. Zachowano indeks, ścieżkę i konfigurację kursu. Recenzja i Moodle otwarte.
 
