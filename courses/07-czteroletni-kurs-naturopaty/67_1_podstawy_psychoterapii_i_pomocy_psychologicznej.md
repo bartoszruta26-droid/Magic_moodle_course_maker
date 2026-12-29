@@ -102,6 +102,23 @@ Poradnik WHO dotyczący pierwszej pomocy psychologicznej [8] opisuje życzliwy, 
 
 W 16 modelowych kartach 12 wskazuje dobrowolność, 11 odróżnia fakt od niewiadomej, osiem oba. Oba: 50%; tylko dobrowolność: cztery; tylko rozróżnienie: trzy; żadne: jedna. Przeredaguj dwa komunikaty tak, by nie przypisywały diagnozy, nie wymuszały zwierzeń i nie składały niepotwierdzonych obietnic. Sprawdzamy jakość komunikatu, nie stan psychiczny ani gotowość osoby do terapii. H5P pozostaje powiązany.
 
+## 10. Pracownia G. Aktualna informacja o drodze do pomocy
+
+Portal Pacjent.gov.pl opisuje rolę punktu zgłoszeniowo-koordynacyjnego centrum zdrowia psychicznego (CZP) dla osoby dorosłej, jeżeli centrum działa na obszarze jej zamieszkania [9]. Pomoc CZP nie wymaga skierowania [3,5]. W informacji urzędowej dotyczącej zmian zapowiedziano przechodzenie od programu pilotażowego do świadczeń gwarantowanych od stycznia 2027 r. [5]. Jest to informacja o organizacji systemu, nie gwarancja dostępności konkretnej wizyty w każdej miejscowości. Ponieważ warunki mogą się zmienić, w metryce edukacyjnej podajemy datę sprawdzenia i właściwą ścieżkę kontaktu. Należy odróżniać wsparcie telefoniczne, kontakt z PZK, poradę psychologiczną i sytuację nagłą. Przy bezpośrednim zagrożeniu życia lub zdrowia nie czeka się na zwykłą konsultację; wzywa się pomoc 112. Nie przeprowadzamy interwencji w kryzysie ani nie ustalamy rozpoznania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PY13 | Stara lista placówek została uznana za aktualną. | Sprawdź datę i oficjalne źródło. |
+| PY14 | Informację o świadczeniach CZP przeniesiono na każdy rodzaj pomocy. | Rozdziel zakres i warunki. |
+| PY15 | Miejscowość nie ma potwierdzonego CZP, ale obiecano wizytę w nim. | Sprawdź właściwy obszar i zachowaj niewiadomą. |
+| PY16 | Zapowiedź reformy nazwano dowodem jej wdrożenia. | Odróżnij termin zapowiedziany i stan rzeczywisty. |
+| PY17 | Potrzebę informacji nazwano zgodą na przekazanie prywatnych danych. | Nie ujawniaj bez właściwej podstawy. |
+| PY18 | Pomoc w nagłym zagrożeniu ma czekać na skierowanie. | Natychmiast wezwać 112. |
+
+### Stacja H. Metryka skierowania do źródła
+
+W fikcyjnym modelu 20 kart ma 14 sprawdzonych dat i 12 potwierdzonych informacji o obszarze działania, dziewięć oba. Oba: 45%; tylko data: pięć; tylko obszar: trzy; żadne: trzy. To kontrola informacji, nie ocena dostępności świadczeń w rzeczywistości. Przygotuj dwie karty z oznaczeniem braków; nie dzwoń do placówek w celu symulacji i nie wykorzystuj danych osób. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Brief structured psychological treatment for adults with depression. https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/depression/brief-structured-psychological-treatment
@@ -114,5 +131,7 @@ W 16 modelowych kartach 12 wskazuje dobrowolność, 11 odróżnia fakt od niewia
 7. WHO. [Peer support mental health services](https://www.who.int/publications/i/item/9789240025783), 2021, EN. Odczyt obu 29.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 8. WHO. [Psychological first aid: Guide for field workers, s. 15 — komunikacja](https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=22), EN, odczyt 29.12.2026. Odsyłacz do zasad komunikacyjnych, bez reprodukcji procedur terapeutycznych.
+
+9. Pacjent.gov.pl. [Leczenie ambulatoryjne dorosłych](https://pacjent.gov.pl/leczenie-ambulatoryjne-doroslych) i [pomoc psychiatryczna i leczenie uzależnień](https://pacjent.gov.pl/pomoc-psychiatryczna-i-leczenie-uzaleznien), PL, odczyt 29.12.2026. Informację dotyczącą zapowiedzianych zmian sprawdzono także w [5]. Przed wykorzystaniem sprawdzić aktualną organizację usług.
 
 Źródła sprawdzono 24 i 29.12.2026. Cel rozbudowy 2500–3500 słów. Opracowanie czteroletniego kursu, wymagające niezależnej recenzji psychologiczno-klinicznej i próbnego importu Moodle.
