@@ -129,6 +129,23 @@ W badaniach Schreiner i wsp. [7–8] opisano 51 zdrowych młodych osób, ze śre
 
 14/51 ≈ 27,5%, 29/51 ≈ 56,9%; różnica surowych odsetków około 29,4 punktu procentowego. Bez tabeli przejść nie ustalamy liczby osób z nową cechą. W fikcyjnym modelu z 20 osobami, A=7, B=12, część wspólna=5: tylko A=2, tylko B=7, oba=5, żadna kategoria=6. Te dane są autorskie. Przygotuj dwa zdania o zakresie obserwacji i jej ograniczeniu. H5P pozostaje powiązany.
 
+
+## 6.2.11. Warsztat H. Częstość cechy a trafność klasyfikacji
+
+Badanie wartości odniesienia grubości entez [9] opisuje porównanie cechy obrazowej u osób zdrowych i z osiową spondyloartropatią. Przy dotychczasowych wartościach odniesienia cechę pogrubienia odnotowano w 196 z 960 entez uczestników zdrowych oraz 396 z 1200 entez uczestników z axSpA. W grupie zdrowej liczba miejsc odpowiada wcześniejszej pracy [6], dlatego nie należy traktować tych dwóch publikacji jako potwierdzenia w niezależnych próbach bez ustalenia tożsamości kohort. Wartości odnoszą się do entez, nie do osób. Autorzy oceniali właściwości klasyfikacyjne różnych wartości odniesienia; wynik zależy od miejsca i badanej populacji. Pojedyncza cecha nie rozstrzyga etiologii entezopatii. Nie przedstawiamy uczestnikowi progów decyzyjnych ani wskazań do wykonywania badania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| EN37 | 196/960 uznano za odsetek osób zdrowych z chorobą. | To odsetek ocenianych entez z cechą według definicji. |
+| EN38 | 396/1200 porównano z 196/960 jako surowe liczby bez mianownika. | Podaj obie proporcje. |
+| EN39 | Obserwacje każdej entezy uznano za niezależne. | Zachowaj możliwość zależności w obrębie uczestnika. |
+| EN40 | Wykrycie pogrubienia nazwano rozpoznaniem axSpA. | Cecha nie jest samodzielnym rozpoznaniem. |
+| EN41 | Nową wartość odniesienia uznano za uniwersalną. | Wymagana niezależna walidacja w odpowiedniej populacji. |
+| EN42 | Z odsetka cech wyprowadzono prawdopodobieństwo choroby u pacjenta. | Potrzebne inne dane, w tym właściwy mianownik i dobór populacji. |
+
+196/960 ≈ 20,4%; 396/1200 = 33%; różnica 12,6 punktu procentowego. To opis grup badanych, nie indywidualne ryzyko. Uczestnik sporządza metrykę porównania z definicją cechy, jednostką obserwacji, metodą i ograniczeniem; nie bada osób i nie ustala rozpoznania. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. NICE. Spondyloarthritis in over 16s: diagnosis and management, NG65. [Rekomendacje 1.1.10–1.1.12](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations). EN, odczyt 29.12.2026.
@@ -144,5 +161,7 @@ W badaniach Schreiner i wsp. [7–8] opisano 51 zdrowych młodych osób, ze śre
 
 7. Schreiner JK, et al. [Prevalence of joint, entheseal, tendon, and bursal findings in young, healthy individuals by musculoskeletal ultrasound](https://pubmed.ncbi.nlm.nih.gov/34904536/). Scand J Rheumatol. 2023;52(1):51–59. doi:10.1080/03009742.2021.1998972.
 8. Schreiner JK, et al. [Changes in ultrasound imaging of joints, entheses, bursae and tendons 24 and 48 h after adjusted weight training](https://pubmed.ncbi.nlm.nih.gov/35898563/). Ther Adv Musculoskelet Dis. 2022. EN; oba abstrakty badań pierwotnych sprawdzono 29.12.2026; bez odwzorowania procedur.
+
+9. Evaluation of Standard and Proposed Reference Values for Entheseal Thickening by Using Musculoskeletal Ultrasound. [PMID 36379580](https://pubmed.ncbi.nlm.nih.gov/36379580/). EN, abstrakt badania pierwotnego odczytano 29.12.2026; odsyłacz bez reprodukcji rycin.
 
 Recenzja kliniczna, lokalne procedury i import Moodle otwarte.
