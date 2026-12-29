@@ -119,6 +119,23 @@ W odrębnym, randomizowanym badaniu z dwóch holenderskich ośrodków [6] uczest
 
 W parach opracuj notatkę dla koordynatora zawierającą dwa rodzaje miar, populację, zakres niepewności i jedno pytanie o warunki organizacyjne. Porównaj z PREHAB i Carli bez uśredniania różnie zdefiniowanych punktów końcowych. Karta jest narzędziem interpretacji publikacji, nie zaleceniem klinicznym. H5P porównania badań pozostaje dostępny.
 
+
+## 6C. Laboratorium EBM: przepływ uczestników i analiza wtórna
+
+W randomizowanej próbie Barberan-Garcia i wsp. [7] dotyczącej osób o podwyższonym ryzyku poddawanych planowym dużym operacjom brzusznym przydzielono 71 osób do grupy kontrolnej i 73 do interwencyjnej. Po zmianach planu operacyjnego wyłączono 19 osób; analiza określona przez autorów jako intention-to-treat obejmowała 63 oraz 62 osoby. Należy odnotować wyłączenia po randomizacji, niezależnie od nazwy analizy. W publikacji podano RR powikłań 0,5 (95% CI 0,3–0,8). Nie oznacza to, że każda osoba ma o połowę mniejsze indywidualne ryzyko. Analiza wtórna z 2019 r. [8] ponownie obejmowała 125 osób z tej próby i dotyczyła m.in. readmisji i kosztów; nie jest drugim niezależnym RCT. Nie kopiujemy programu aktywności, a jedynie analizujemy sprawozdanie naukowe.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PB7 | 125 nazwano liczbą randomizowanych. | Przydzielono 144, analizowano 125. |
+| PB8 | Zmianę planu operacyjnego uznano za niekorzystny wynik każdej wyłączonej osoby. | Przyczyna wyłączenia i kliniczny punkt końcowy są odrębne. |
+| PB9 | Analizę wtórną uznano za 125 kolejnych niezależnych uczestników. | Zachowaj identyfikację próby i powiązanie publikacji. |
+| PB10 | RR zamieniono na bezwzględną redukcję 50 p.p. | Iloraz ryzyk nie daje takiej różnicy bez ryzyka bazowego. |
+| PB11 | Wynik o kosztach przedstawiono jako potwierdzone oszczędności każdego szpitala. | Wniosek zależy od perspektywy, zakresu i niepewności. |
+| PB12 | Wynik przeniesiono na każdy program rekreacyjny. | Zachowaj kryteria populacji i kontekst okołooperacyjny. |
+
+19/144 ≈ 13,2% uczestników wyłączonych; 125/144 ≈ 86,8% analizowanych. W dwóch grupach różnica między przydziałem a analizą wynosi odpowiednio 8 oraz 11. Sporządź metrykę wersji badania i zakresu analizy, nie dopowiadając nieznanych wyników. H5P pozostaje powiązany.
+
+
 ## 7. Bibliografia
 
 1. Pacjent.gov.pl. Program Moje Zdrowie [Internet; cyt. 24 XII 2026]. Dostępne: https://pacjent.gov.pl/program-moje-zdrowie/
@@ -129,5 +146,8 @@ W parach opracuj notatkę dla koordynatora zawierającą dwa rodzaje miar, popul
 5. Carli F, Bousquet-Dion G, Awasthi R, et al. Effect of multimodal prehabilitation vs postoperative rehabilitation on 30-day postoperative complications for frail patients undergoing resection of colorectal cancer: a randomized clinical trial. JAMA Surg. 2020;155(3):233–242. doi:10.1001/jamasurg.2019.5474. https://pmc.ncbi.nlm.nih.gov/articles/PMC6990653/
 
 6. [Effects of Community-based Exercise Prehabilitation for Patients Scheduled for Colorectal Surgery With High Risk for Postoperative Complications: Results of a Randomized Clinical Trial](https://pubmed.ncbi.nlm.nih.gov/33443905/). Badanie pierwotne, EN; abstrakt odczytano 29.12.2026.
+
+7. Barberan-Garcia A, Ubré M, Roca J, et al. Personalised Prehabilitation in High-risk Patients Undergoing Elective Major Abdominal Surgery: A Randomized Blinded Controlled Trial. Ann Surg. 2018;267(1):50–56. [PMID 28489682](https://pubmed.ncbi.nlm.nih.gov/28489682/).
+8. Post-discharge impact and cost-consequence analysis of prehabilitation in high-risk patients undergoing major abdominal surgery: secondary results from a randomised controlled trial. [PMID 31248644](https://pubmed.ncbi.nlm.nih.gov/31248644/). EN, abstrakty odczytano 29.12.2026.
 
 Status: pierwsze praktyczne opracowanie podrozdziału 101.1; recenzja kliniczna i próba importu Moodle nadal wymagane.
