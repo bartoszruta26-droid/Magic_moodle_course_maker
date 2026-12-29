@@ -113,6 +113,23 @@ Portal pacjent.gov.pl [8] opisuje uprawnienia w Internetowym Koncie Pacjenta w z
 **Ćwiczenie:** na 30 fikcyjnych rekordów 18 ma aktualny znacznik czasu, 15 podstawę dostępu, a 12 obie informacje. Oba pola: 40%; tylko czas: 6; tylko podstawa: 3; brak obu: 9. To miara kompletności ćwiczenia, nie rozstrzygnięcie o uprawnieniach. Uczestnik przygotowuje neutralną metrykę wersji z datą, źródłem i niewiadomą. Nie logujemy się do IKP i nie wykorzystujemy realnych danych. Zachowano dotychczasową planszę H5P.
 
 
+
+## 1.10.8. Pracownia H. Forma udostępnienia a wykonanie wniosku
+
+Rzecznik Praw Pacjenta [10] rozróżnia możliwość zapoznania się z dokumentacją na miejscu, otrzymania kopii, przekazania drogą elektroniczną oraz inne formy określone przepisami. Odrębnie od sposobu udostępnienia rozstrzyga się uprawnienie odbiorcy i zakres wniosku. RPP zwraca uwagę, że placówka nie powinna uzależniać dostępu do wyników badań od wcześniejszej wizyty u lekarza, który je zlecił. Istnieją szczególne warunki dotyczące wydawania oryginału oraz skanowania dokumentacji papierowej. W przypadku pediatrycznym nie rozstrzygamy uprawnienia na podstawie samego wieku, deklarowanej relacji rodzinnej czy posiadania urządzenia. Potrzeba odrębnego sprawdzenia aktualnej sytuacji i właściwej procedury. W ćwiczeniu nie tworzymy rzeczywistych wniosków ani nie udostępniamy danych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PD31 | Wniosek o wgląd opisano jako prośbę o wydanie oryginału. | Nazwać rzeczywistą formę. |
+| PD32 | Przygotowanie kopii nazwano jej przekazaniem. | Rozdziel status przygotowania i wykonania. |
+| PD33 | Brak potwierdzenia odbioru zastąpiono datą wysłania. | Zachowaj różne zdarzenia i niewiadomą. |
+| PD34 | Wymagano konsultacji przed udostępnieniem wyniku bez wskazania podstawy. | Uwzględnij informację RPP; rozróżnij dostęp i omówienie kliniczne. |
+| PD35 | Samą obecność rodzica uznano za wystarczającą do każdej formy dostępu. | Ustalenie uprawnienia należy do właściwej osoby i procedury. |
+| PD36 | Wniosek o konkretny dokument rozszerzono bez ustalenia zakresu. | Rozdziel zakres żądany i rzeczywiście udostępniony. |
+
+W 25 fikcyjnych rekordach 16 ma określoną formę, 15 potwierdzenie wykonania, 10 obie. Oba: 40%; tylko forma: 6; tylko wykonanie: 5; brak obu: 4. To ćwiczenie kompletności, nie ocena legalności. Przygotuj dwie neutralne karty z pochodzeniem informacji, zakresem, datą i niewiadomą. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo pacjenta do informacji](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia), PL.
@@ -127,5 +144,7 @@ Portal pacjent.gov.pl [8] opisuje uprawnienia w Internetowym Koncie Pacjenta w z
 
 8. Centrum e-Zdrowia / pacjent.gov.pl. [Gdzie moje dziecko](https://pacjent.gov.pl/gdzie-moje-dziecko), PL. Informacje o dostępie do IKP zależnie od wieku, odczyt 29.12.2026.
 9. RPP. [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej), PL. Odczyt 29.12.2026.
+
+10. RPP. [Sprawdź, w jaki sposób można pozyskać dokumentację medyczną](https://www.gov.pl/web/rpp/sprawdz-w-jaki-sposob-mozna-pozyskac-dokumentacje-medyczna), PL, odczyt 29.12.2026; materiał informacyjny, nie indywidualna opinia prawna.
 
 Recenzja i Moodle otwarte.
