@@ -118,6 +118,28 @@ W pracowni nie próbujemy oceniać prawdziwej winy, sumienia ani stanu psychiczn
 
 Oceniaj po jednym punkcie za odróżnienie czynu, następstwa, warunków oraz brakującego faktu (maksimum 24). Opracuj propozycję naprawy dwóch modelowych skutków. Nie wymagamy osobistych deklaracji ani ujawniania przeżyć. H5P pozostaje powiązany; wersja PDF nadal wcześniejsza.
 
+## 8. Pracownia roztropnego wyboru środków
+
+W KKK 1806 roztropność jest cnotą pomagającą rozumowi praktycznemu rozpoznawać dobro w konkretnych warunkach i dobierać właściwe środki. Kieruje sądem sumienia, nie jest natomiast synonimem lęku, bierności lub sprytu służącego dowolnemu celowi. W zastosowaniu dydaktycznym porównujemy dostępne możliwości, ich uzasadnienie oraz przewidywalne ograniczenia. Nie sprowadzamy roztropności do wyboru opcji najłatwiejszej dla organizatora ani do rachunku korzyści ignorującego godność innych. Samo odroczenie decyzji bywa odpowiedzialne, jeśli brakuje istotnych informacji; nie może jednak służyć odsuwaniu koniecznej pomocy w sytuacji faktycznego zagrożenia.
+
+### Stacja VII. Dobór odpowiedniego środka
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| S19 | Organizator chce umożliwić udział osobom o różnych potrzebach, wybiera wyłącznie rozwiązanie dla siebie wygodne. | Porównaj środki, uwzględnij dostępność i cel wspólnego działania. |
+| S20 | Plan działania zależy od niepotwierdzonego źródła. | Zapisz brak i wybierz sposób uzyskania wiarygodnej informacji. |
+| S21 | Dwie propozycje prowadzą do podobnego skutku, jedna wymaga zbędnego ujawnienia danych. | Wybierz adekwatny środek szanujący prywatność. |
+
+### Stacja VIII. Czas decyzji i granice
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| S22 | Grupa utożsamia natychmiastową odpowiedź ze słusznością decyzji. | Rozróżnij tempo i jakość uzasadnienia. |
+| S23 | Osoba proponuje poprawić stanowisko po poznaniu faktów, a grupa uznaje to za błąd charakteru. | Oceń argument i zmianę źródeł, nie osobę. |
+| S24 | W modelu istnieje realne bezpośrednie niebezpieczeństwo, ktoś proponuje zaczekać wyłącznie dla wygody. | Priorytetem jest bezpieczeństwo i właściwa pomoc, nie przedłużanie refleksji. |
+
+Uczestnik zapisuje cel, środek, zasób wiedzy i granicę odpowiedzialności. Oceniane są cztery pola po jednym punkcie w każdej z sześciu kart. Nie ocenia się sumienia uczestnika, nie wymaga osobistego wyznania i nie stosuje przymusu. Odpowiedź na kartę jest ćwiczeniem rozumowania. Dotychczasowy H5P pozostaje powiązany; wersja PDF nadal wcześniejsza.
+
 ## Źródła
 
 [KKK 1777–1782 – sąd sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html)
@@ -131,5 +153,7 @@ Oceniaj po jednym punkcie za odróżnienie czynu, następstwa, warunków oraz br
 [KKK 1750–1754 – źródła moralności EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.index.html), [1755–1756 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.html), [cały artykuł ES](https://press.vatican.va/archive/catechism_sp/p3s1c1a4_sp.html). Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 [KKK 1734–1737 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.index.html), [wersja ES](https://press.vatican.va/archive/catechism_sp/p3s1c1a3_sp.html). Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+[KKK 1806, cnota roztropności EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), [ES, §§1803–1845](https://www.vatican.va/archive/catechism_sp/p3s1c1a7_sp.html). Oficjalne teksty do lektury, odczyt 29.12.2026; bez reprodukcji dokumentów.
 
 Źródła sprawdzono 24, 28 i 29.12.2026. Opracowanie autorskie; niezależna recenzja i próba importu Moodle pozostają otwarte.
