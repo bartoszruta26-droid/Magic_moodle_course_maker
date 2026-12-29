@@ -70,6 +70,23 @@ W badaniu Mogensena i współautorów [5] obrazowano 93 osoby, do porównania gr
 Oblicz 0,713 − 0,392 = 0,321 mm: to różnica opisanych średnich obciążeń, nie granica zgodności. W fikcyjnym modelu dwa zestawy różnic: 0,1; 0,2; 0,3 oraz −0,4; 0,2; 0,8 mają identyczną średnią 0,2, lecz różny rozrzut. Uczestnik wskazuje źródło, jednostkę, badaną populację i ograniczenie. Nie wykonuje palpacji, obrazowania ani rozpoznania.
 
 
+
+## Stacja G. Zgodność pomiaru ex vivo a bezpieczeństwo uogólnienia
+
+W prospektywnym badaniu porównawczym [6] analizowano 19 ognisk BCC od 17 osób, używając próbek tkankowych utrwalonych w formaldehydzie. Dla porównania głębokości ogniska ultrasonografią oraz histopatologią podano granice zgodności od −3,35 do +3,77 mm. W tej próbie dla głębokości nie wykazano istotnego statystycznie obciążenia systematycznego lub proporcjonalnego, jednak granice zgodności pozostawały szerokie. Brak wykazanego obciążenia średniego nie jest dowodem identyczności wyników u każdej osoby. Materiał utrwalony, niewielka liczebność, rodzaj ogniska i metoda wyznaczania wymiaru ograniczają przenoszenie wniosków na skórę żywej osoby. Nie dobieramy metod diagnostycznych ani terapii na podstawie tych danych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OG25 | 19 ognisk opisano jako 19 niezależnych osób. | Rozdziel jednostkę obserwacji i liczbę osób. |
+| OG26 | Badanie utrwalonych próbek nazwano oceną skóry in vivo. | Zachowaj warunki ex vivo. |
+| OG27 | Brak wykazanego obciążenia nazwano idealną zgodnością. | Sprawdź wielkość rozrzutu i niepewność. |
+| OG28 | Granice zgodności opisano jako przedział ufności średniej. | To różne pojęcia statystyczne. |
+| OG29 | Wniosek o głębokości wykorzystano do oszacowania spoistości. | Zachowaj odrębne właściwości. |
+| OG30 | Z wyniku małej próby wyprowadzono korektę raportów klinicznych. | Potrzebne odrębne dane i kompetentna walidacja. |
+
+Różnica między górną i dolną granicą zgodności wynosi 3,77 − (−3,35) = 7,12 mm. To szerokość przedstawionego przedziału, nie maksymalny błąd ani zalecany margines kliniczny. Uczestnik przygotowuje neutralną metrykę źródła, rodzaju materiału, metody i ograniczeń, bez palpacji, obrazowania i rozpoznawania przyczyn.
+
+
 [Interaktywna plansza H5P](ocena_ogniska.h5p) — cztery klikalne pola, wybierane etapy, krótka animacja i trzy pytania decyzyjne. Alternatywa tekstowa: karta OG1–OG6 i tabela w teorii. Import i dostępność pozostają do sprawdzenia.
 
 ## Źródła
@@ -79,3 +96,5 @@ Oblicz 0,713 − 0,392 = 0,321 mm: to różnica opisanych średnich obciążeń,
 4. Chauvel-Picard J, Tognetti L, Cinotti E, et al. Role of ultra-high-frequency ultrasound in the diagnosis and management of basal cell carcinoma: pilot study based on 117 cases. Clin Exp Dermatol. 2023;48(5):468–475. [PMID 36763772](https://pubmed.ncbi.nlm.nih.gov/36763772/), doi:10.1093/ced/llad001. EN, abstrakt badania pierwotnego odczytano 29.12.2026.
 
 5. Mogensen M, Nürnberg BM, Forman JL, et al. In vivo thickness measurement of basal cell carcinoma and actinic keratosis with optical coherence tomography and 20-MHz ultrasound. Br J Dermatol. 2009;160(5):1026–1033. [PMID 19183171](https://pubmed.ncbi.nlm.nih.gov/19183171/), EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji rycin.
+
+6. Ex Vivo High-Frequency Ultrasound of the Skin in the Morphologic Assessment of Basal Cell Carcinoma: A Comparative Study. [PMID 42793845](https://pubmed.ncbi.nlm.nih.gov/42793845/), EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji rycin.
