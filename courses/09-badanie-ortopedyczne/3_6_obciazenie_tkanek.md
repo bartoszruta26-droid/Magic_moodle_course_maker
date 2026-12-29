@@ -49,7 +49,28 @@ Dwa fikcyjne materiały poddano tej samej abstrakcyjnej sile 10 N. Pole przekroj
 
 Fikcyjna karta zawiera wyłącznie określenie „obciążenie większe niż wcześniej” bez jednostki ani daty. Uczestnik zapisuje niewiadome, nie wyprowadza diagnozy uszkodzenia. Przy autentycznych objawach odpowiednia ocena profesjonalna ma pierwszeństwo. Ocena karty: jednostki, metryka, rozróżnienie wielkości, ograniczenie modelu, bezpieczeństwo po dwa punkty. H5P obejmuje interaktywną infografikę, animację i trzy pytania; alternatywą jest tabela i karty OT1–OT6. Import i renderowanie wymagają pilotażu.
 
+
+## 3.6.4. Pracownia C. Wielkości modelowe a parametry rzeczywistej tkanki
+
+W badaniu Maganarisa i Paula [3] pięciu mężczyzn uczestniczyło w badaniu właściwości mechanicznych ścięgna mięśnia piszczelowego przedniego in vivo. Autorzy korzystali z danych o geometrii, momentach siły i przemieszczeniu struktur, aby wyznaczyć zależności między oszacowaną siłą, naprężeniem oraz odkształceniem. Opisali nieliniowe zależności między tymi zmiennymi. Obserwacja ta nie oznacza, że wszystkie tkanki człowieka mają identyczną charakterystykę mechaniczną. Niewielka próba i określona struktura ograniczają możliwość przeniesienia wyników. Odczytujemy metodę naukową na poziomie nazw wielkości, nie odtwarzamy procedury, nie wykorzystujemy opublikowanych obciążeń jako norm dla pacjenta.
+
+Sztywność strukturalna jest opisywana przez zależność zmiany siły od przemieszczenia, np. w N/mm. Moduł sprężystości w modelu opisuje zależność naprężenia od odkształcenia względnego, zwykle w Pa. Dla nieliniowej zależności nachylenie może być inne w różnych zakresach. Zanim porówna się wyniki, trzeba sprawdzić, czy oba opisy odnoszą się do odpowiadających sobie zakresów i definicji, a także czy obciążenie i przemieszczenie są mierzone bezpośrednio czy szacowane.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OT7 | N/mm zapisano jako moduł sprężystości. | Rozdziel sztywność i moduł. |
+| OT8 | Zależność nieliniową opisano jedną stałą dla wszystkich zakresów. | Zachowaj zakres wyznaczania nachylenia. |
+| OT9 | Siłę oszacowaną z innych danych nazwano bezpośrednim pomiarem. | Wskaż metodę i charakter oszacowania. |
+| OT10 | Pięciu uczestników uznano za reprezentację wszystkich pacjentów. | Wskaż ograniczenia populacji. |
+| OT11 | Parametr ścięgna przypisano chrząstce. | Rozdziel tkanki i warunki odniesienia. |
+| OT12 | Wynik publikacji wykorzystano do ustalenia obciążenia rehabilitacyjnego. | Nie wyznaczamy zaleceń klinicznych z ćwiczenia. |
+
+W abstrakcyjnym modelu A zmiana siły o 6 umownych N odpowiada zmianie długości o 3 mm, a w B o 2 mm. Nachylenia odcinków wynoszą odpowiednio 2 i 3 N/mm. Nie są to dane ludzkich tkanek. Rachunek nie wyznacza modułu materiału bez dodatkowych danych geometrycznych. Uczestnik sporządza metrykę jednostek, źródła i ograniczeń, bez prób fizycznych. H5P pozostaje powiązany.
+
+
 ## Bibliografia
 
 1. OpenStax. [University Physics Volume 1, 12.3 Stress, Strain, and Elastic Modulus](https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus), EN.
 2. [Structural and material properties of human foot tendons](https://pubmed.ncbi.nlm.nih.gov/27280323/). EN, abstrakt badania pierwotnego. Odczyt obu 29.12.2026; bez reprodukcji procedur.
+
+3. Maganaris CN, Paul JP. In vivo human tendon mechanical properties. J Physiol. 1999;521 Pt 1:307–313. [PMID 10562354](https://pubmed.ncbi.nlm.nih.gov/10562354/), [PMC2269645](https://pmc.ncbi.nlm.nih.gov/articles/PMC2269645/). EN, abstrakt odczytano 29.12.2026; bez reprodukcji procedur.
