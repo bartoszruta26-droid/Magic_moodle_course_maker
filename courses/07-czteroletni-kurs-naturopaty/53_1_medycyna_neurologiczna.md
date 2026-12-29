@@ -101,11 +101,30 @@ Zapisz zgłaszane objawy, to, co zaobserwowano, czas, znane ograniczenia i plan,
 
 Ocena po 0–4 pkt za bezpieczeństwo, granice kompetencji, cel funkcjonalny, komunikację i dokumentowanie. Próg 16/20 bez błędu krytycznego. Błędy krytyczne: kontynuacja zajęć pomimo nowych objawów alarmowych, nieuprawniona zmiana terapii lub narzucenie ryzykownej czynności. Po błędzie powtarza się symulację z inną fikcyjną kartą.
 
+## 8. Pracownia czwarta: dostępny cel i jego ponowne uzgodnienie
+
+W NICE NG236, 1.2.7–1.2.13 [5], cele rehabilitacji po udarze mają znaczenie dla codziennego funkcjonowania osoby, uwzględniają jej udział w ustaleniach, są przekazywane w dostępnej formie i okresowo przeglądane. Oddzielamy zgłoszony priorytet, uzgodniony cel i plan specjalistycznego działania. Przegląd celu przez właściwy zespół nie oznacza automatycznie powtórzenia wszystkich badań ani samodzielnej zmiany leczenia. Dostarczenie dokumentu nie potwierdza jego dostępności. Członkowie rodziny mogą uczestniczyć w odpowiednim zakresie; nie oznacza to przejęcia decyzji człowieka.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| MN1 | W planie podano wyłącznie wskaźnik laboratoryjny, a brak celu osoby. | Odróżnić wynik pomiaru od priorytetu funkcjonalnego. |
+| MN2 | Kopię celu przesłano, lecz odbiorca nie może jej odczytać. | Wskazać potrzebę dostępnego formatu i potwierdzenia rezultatu. |
+| MN3 | Zmianę preferencji uznano za nieposłuszeństwo. | Zachować relację i przekazać potrzebę przeglądu. |
+| MN4 | Wcześniejszy cel opisano jako nadal aktualny bez sprawdzenia. | Zachować datę i niepewność. |
+| MN5 | Przegląd celu nazwano samodzielnym doborem terapii przez edukatora. | Rozdzielić organizacyjne wsparcie i kompetencje zespołu. |
+| MN6 | W fikcyjnej karcie zapisano nagłe pogorszenie, lecz oczekuje się zakończenia spotkania. | W rzeczywistej sytuacji niezwłoczna pomoc ma pierwszeństwo. |
+
+Na 20 modelowych kartach 15 wskazuje własny priorytet osoby, 12 datę uzgodnienia, dziesięć oba. Oba: 50%; tylko priorytet: 5; tylko data: 2; brak obu: 3. To kompletność dokumentacji, nie skuteczność rehabilitacji. Uczestnik sporządza poprawioną kartę bez kontaktu z rzeczywistymi osobami, badań i zmian leczenia.
+
+[H5P: cztery pola opieki neurologicznej](h5p/53_01_cztery_pola_opieki_neurologicznej.h5p) — numerowana infografika, cztery wybierane etapy, animacja GIF i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa: karty MN1–MN6. Pakiet content-only, autorski, do pilotażu i niezależnej recenzji.
+
 ## Bibliografia
 
 1. NICE. Stroke rehabilitation in adults. NG236. 2023. [Zalecenia](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations).
 2. NICE. Parkinson’s disease in adults. NG71. [Zalecenia](https://www.nice.org.uk/guidance/ng71/chapter/Recommendations).
 3. NFZ. Udar? Reaguj szybko. [Pacjent.gov.pl](https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko).
 4. NICE. Epilepsies in children, young people and adults: treating status epilepticus, repeated or cluster seizures, and prolonged seizures. NG217. [Zalecenia](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures).
+
+5. NICE. [Stroke rehabilitation in adults, NG236, 1.2.7–1.2.13](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations), EN, odczyt 29.12.2026; [PDF, s. 13–14](https://www.nice.org.uk/guidance/ng236/resources/stroke-rehabilitation-in-adults-pdf-66143899492549#page=13), odsyłacz bez reprodukcji procedury.
 
 Źródła sprawdzone 23.12.2026. Symulacje i diagram autorskie. Recenzja neurologiczna i rehabilitacyjna oraz próba importu Moodle pozostają do wykonania.
