@@ -239,6 +239,16 @@ W fikcyjnym modelu 12 zgłoszeń dotyczących dostępności rozpatrzono w dwóch
 
 Sprawdzenie jest formacyjne: prowadzący ocenia wyłącznie zakres argumentu i jego zgodność z faktami, nie osobiste deklaracje. Dziewięć objaśnień rozwinięto bez zmian pytań, kluczy, punktacji i grafik. Pakiet zachowuje animację oraz etapową planszę; import i techniczna dostępność Moodle wymagają pilotażu. Esej i kryteria oceniania pozostają bez zmian.
 
+## 18. Pracownia XV. Bezpośrednia pomoc i zmiana warunków
+
+Franciszek w *Fratelli tutti* 185–187 [18] łączy działanie dla dobra innych z prawdą oraz troską o rzeczywisty rezultat. Odróżnia pomoc skierowaną do człowieka od działań prowadzących do poprawy instytucji i warunków życia. Obie mogą realizować miłość społeczną, lecz każda wymaga innego dowodu wykonania oraz właściwej odpowiedzialności. Nie oznacza to uprawnienia do samowolnej zmiany cudzych reguł ani do przejmowania decyzji osoby potrzebującej.
+
+![Dwa poziomy troski o dobro wspólne, wsparcie bezpośrednie i zmiana warunków](h5p-01/dwa_poziomy_wsparcia.svg)
+
+*Rycina autorska; alternatywa tekstowa:* wsparcie bezpośrednie dotyczy konkretnej zgłoszonej potrzeby i potwierdzenia działania; zmiana warunków dotyczy powtarzającej się bariery oraz sprawdzenia dostępności po właściwej decyzji organizacyjnej. Obie drogi wymagają faktów, szacunku, kompetencji i weryfikacji.
+
+**Próba syntezy:** w fikcyjnej bibliotece jedna osoba poprosiła o materiał w dostępnym formacie. Lokalna grupa może przygotować równoważny materiał, a odpowiedzialny organizator może rozważyć zmianę sposobu udostępniania wszystkich kolejnych tekstów. Opisz dwie możliwości, osobno potrzebę, uprawnienie do działania, możliwy rezultat i sposób jego sprawdzenia. Przekazanie materiału jednej osobie nie dowodzi usunięcia bariery dla wszystkich. Zapowiedź reformy również nie potwierdza jej wykonania. Nie gromadzimy danych prywatnych i nie oceniano przekonań. Kryteria eseju oraz H5P pozostają bez zmian.
+
 ## Bibliografia — źródła do samodzielnego odczytu
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 1954–1960: Prawo naturalne [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html
@@ -263,6 +273,8 @@ Sprawdzenie jest formacyjne: prowadzący ocenia wyłącznie zakres argumentu i j
 15. KKK. [The Communal Character of the Human Vocation](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_1/i_human-vocation.index.html), 1883–1885, EN.
 16. Benedykt XVI. [Caritas in veritate](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html), nr 57–58, PL.
 17. KKK. [Responsibility and Participation](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/iii_responsibility_and_participation.html), 1913–1917, EN. Nowe odsyłacze sprawdzono 27.12.2026.
+
+18. Franciszek. [Fratelli tutti, nr 185–187](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020, odczyt 30.12.2026. Parafraza i rycina autorska.
 
 **Status:** treść i diagram w Markdown, pytania z kluczem tekstowym. Nie zastępuje odrębnego pakietu H5P, ankiety Moodle ani egzaminu. Niezależna recenzja i import nie zostały wykonane.
 
