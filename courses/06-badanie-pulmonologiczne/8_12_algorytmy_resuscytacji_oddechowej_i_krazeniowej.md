@@ -116,6 +116,23 @@ EuReCa TWO [8] obejmował dane z okresu październik–grudzień 2017 r. w 28 pa
 
 25 171/37 054 ≈ 67,9% w TWO; 32 033/45 251 ≈ 70,8% w THREE. Podaj oba źródła i zaznacz odmienny zakres, nie interpretuj różnicy jako skuteczności leczenia. W fikcyjnym modelu pracowni zapisz definicje punktów końcowych i otwarte pytania do autora rejestru. H5P pozostaje powiązany; bez wykonywania procedur na osobach.
 
+
+## 6.4. Pracownia G. Protokół, publikacja i korekta danych
+
+Protokół EuReCa ONE [9] zapowiadał wspólny okres obserwacji w październiku 2014 r., uczestnictwo 27 krajów i zbieranie danych z rejestrów opartych na definicjach Utstein. Wskazywał odrębne punkty końcowe: powrót spontanicznego krążenia, status przy przekazaniu opieki, przeżycie po 30 dniach i wypis. Protokół opisuje zamiar, a nie rzeczywiście uzyskaną kompletność danych. Publikacja wyników [10] ma również powiązane sprostowanie [11]. Uczestnik powinien zachować tę relację w metryce źródła; bez weryfikacji dokładnego zakresu sprostowania nie cytujemy liczbowych wyników tej edycji jako ostatecznych. Jednomiesięcznego okresu ONE nie utożsamiamy z trzymiesięcznymi okresami TWO i THREE.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RK19 | Planowana liczba rejestrów została przepisana jako rzeczywista liczba kompletnych rekordów. | Rozdziel protokół od raportu realizacji. |
+| RK20 | Przeżycie po 30 dniach zastąpiono statusem przy przyjęciu. | Rozdziel punkty końcowe. |
+| RK21 | W metryce pominięto powiązane sprostowanie. | Zachowaj identyfikator korekty i status jej sprawdzenia. |
+| RK22 | Miesięczny rejestr porównano bez uwzględnienia różnej długości obserwacji. | Wskaż odmienny przedział czasu i zasięg. |
+| RK23 | Wynik bez określonego statusu uznano za niekorzystny. | Pozostaw brak odrębną kategorią. |
+| RK24 | Raport rejestrowy wykorzystano do odwlekania wezwania pomocy. | W rzeczywistym zagrożeniu natychmiastowa pomoc 112/999 i instrukcje dyspozytora mają pierwszeństwo. |
+
+W modelowym zestawie 50 kart 40 ma status przekazania, 35 wynik po 30 dniach, 30 oba. Oba: 60%; tylko status przekazania: 10; tylko wynik po 30 dniach: 5; brak obu: 5. Dane są fikcyjne. Uczestnik sporządza metrykę wersji: protokół, wynik, korekta, okres, mianownik oraz ograniczenie. Nie przeprowadzamy manewrów ratunkowych ani nie oceniamy rzeczywistych osób. H5P pozostaje powiązany.
+
+
 ## 7. Ocena i źródła
 
 Po 0–2 pkt za rozpoznanie zagrożenia, szybkie wezwanie, organizację BLS/AED, analizę danych i granice ALS. Próg 8/10; opóźnienie pomocy lub nieuprawnione czynności wymagają powtórzenia. Ocena praktyczna na fantomie pod nadzorem instruktora pozostaje odrębnym zadaniem.
@@ -131,5 +148,9 @@ Po 0–2 pkt za rozpoznanie zagrożenia, szybkie wezwanie, organizację BLS/AED,
 7. Gräsner JT, Wnent J, Lefering R, et al. European registry of cardiac arrest study THREE (EuReCa-THREE) – EMS response time influence on outcome in Europe. Resuscitation. 2025;110704. [DOI](https://doi.org/10.1016/j.resuscitation.2025.110704), [publikacja](https://www.sciencedirect.com/science/article/pii/S0300957225002163). EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, liczby z abstraktu.
 
 8. Gräsner JT, Wnent J, Herlitz J, et al. Survival after out-of-hospital cardiac arrest in Europe – Results of the EuReCa TWO study. Resuscitation. 2020;148:218–226. doi:10.1016/j.resuscitation.2019.12.042. [PMID 32027980](https://pubmed.ncbi.nlm.nih.gov/32027980/). EN, odczyt 29.12.2026, odsyłacz do badania pierwotnego.
+
+9. EuReCa ONE study protocol. [PMID 25927980](https://pubmed.ncbi.nlm.nih.gov/25927980/).
+10. EuReCa ONE, Resuscitation. 2016;105:188–195. [PMID 27321577](https://pubmed.ncbi.nlm.nih.gov/27321577/).
+11. Corrigendum. Resuscitation. 2016;109:145–146. [PMID 27750053](https://pubmed.ncbi.nlm.nih.gov/27750053/). EN, odczyt metryk i abstraktu protokołu 29.12.2026; treść sprostowania pozostaje do weryfikacji. Odsyłacze bez reprodukcji rycin.
 
 Materiał do recenzji klinicznej, weryfikacji lokalnych procedur, zajęć nadzorowanych i próby importu Moodle.
