@@ -163,6 +163,27 @@ Wybierz trzy fikcyjne symbole organizacyjne: poczekalnia, informacja, wyjście. 
 
 W 16 modelowych komunikatach 12 podaje podpis tekstowy, 11 potwierdzony zakres informacji, osiem oba. Oba: 50%; tylko podpis: 4; tylko zakres: 3; brak obu: 1. Nie jest to pomiar umiejętności czytania. Oceniaj przekład, status, dostępność i granice kompetencji. H5P pozostaje powiązany.
 
+## 11. Pracownia I. Dostęp do nagrania a rozumienie informacji
+
+AHRQ Tool 12 [9] podkreśla, że samo wręczenie materiału lub wskazanie strony internetowej nie wystarcza do skutecznego przekazu. Należy uwzględniać preferowaną formę, rzeczywistą możliwość skorzystania z materiału oraz wyjaśnienie treści. Film organizacyjny bez napisów może być niedostępny dla odbiorcy; deklarowana możliwość korzystania z internetu nie dowodzi możliwości otwarcia konkretnego pliku. Nie utożsamiamy odtworzenia nagrania z jego zrozumieniem. W ramach kursu przekładamy wyłącznie autorskie komunikaty dotyczące organizacji, bez udzielania porad klinicznych.
+
+| Karta | EN — proponowana fraza | PL — znaczenie i decyzja |
+|---|---|---|
+| NV37 | The video has a text alternative. | Film ma odpowiednik tekstowy. Upewnij się, że jest dostępny, zanim tak powiesz. |
+| NV38 | Is it possible for you to open this file? | Czy możesz otworzyć ten plik? Oddziel przesłanie od dostępu. |
+| NV39 | We can go over the main points in another format. | Możemy omówić główne informacje w innej formie. Nie wymagaj korzystania z nagrania. |
+| NV40 | The link has been sent, but access is not confirmed. | Link wysłano, lecz dostęp nie jest potwierdzony. Zachowaj prawdziwy status. |
+| NV41 | Let us check which information is still unclear. | Sprawdźmy, która informacja nadal jest niejasna. Nie oceniaj zdolności osoby. |
+| NV42 | I can provide an alternative if this format is unavailable. | Mogę udostępnić inną formę, jeśli ta jest niedostępna. Nie obiecuj nieistniejącego zasobu. |
+
+### Stacja I1. Przekład a działający odsyłacz
+
+Uczestnik opisuje trzy fikcyjne sytuacje: plik przesłany, plik otworzony, informacja omówiona. Dopasowuje frazę, status i możliwą alternatywę. Nie zastępuje potwierdzenia dostępu domysłem.
+
+### Stacja I2. Audyt dwóch statusów
+
+W 20 wymyślonych kartach 15 potwierdza wysłanie, 12 potwierdza dostęp, przy założeniu, że wszystkie potwierdzenia dostępu dotyczą wysłanych plików. 12/15 = 80% wysłanych ma potwierdzony dostęp; trzy oczekują na potwierdzenie. To miara dokumentacji, nie stopień rozumienia informacji. Oceniaj angielski przekład, status, równoważny dostęp oraz ograniczenie. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Patient experience in adult NHS services, CG138, 1.5.3–1.5.4](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=15), EN.
@@ -179,6 +200,8 @@ W 16 modelowych komunikatach 12 podaje podpis tekstowy, 11 potwierdzony zakres i
 
 8. AHRQ. [Assess, Select, and Create Easy-to-Understand Materials: Tool 11](https://www.ahrq.gov/health-literacy/improve/precautions/tool11.html), 3rd ed., EN. Odczyt 29.12.2026, frazy autorskie, odsyłacz bez reprodukcji dokumentu.
 
-Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; do dalszego rozwinięcia, recenzja i test Moodle otwarte.
+9. AHRQ. [Use Health Education Material Effectively: Tool 12](https://www.ahrq.gov/health-literacy/improve/precautions/tool12.html), 3rd ed., EN, aktualizacja 02.2024, odczyt 29.12.2026; frazy autorskie, odsyłacz bez reprodukcji dokumentu.
+
+Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów; recenzja i test Moodle otwarte.
 
 <!-- subch-v2 -->
