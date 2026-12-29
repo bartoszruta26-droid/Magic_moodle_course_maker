@@ -77,6 +77,29 @@ W stanie bezpośredniego zagrożenia życia lub zdrowia pierwszeństwo ma ratowa
 
 Zadanie w parach trwa około 15 minut: jedna osoba odgrywa koordynatora, druga przyjmuje zadanie i przygotowuje zanonimizowany zapis. Obserwator ocenia po 0–2 pkt: poprawne ustalenie tożsamości i zakresu; granice kwalifikacji; zgoda i prywatność; bezpieczeństwo; przekazanie i potwierdzenie; dokumentowanie faktów. Próg dydaktyczny 10/12. Zignorowanie objawu alarmowego, nieuprawnione wykonanie czynności lub sfałszowanie zapisu wymaga powtórki niezależnie od sumy punktów. Zaliczenie pracowni nie potwierdza prawa do wykonywania zawodu.
 
+
+## 7. Pracownia G. Odbiór komunikatu a przejęcie odpowiedzialności
+
+AHRQ w materiałach TeamSTEPPS [6,7] rozróżnia sprawdzanie zrozumienia komunikatu (check-back) od przekazania informacji i odpowiedzialności podczas zmiany osoby sprawującej opiekę (handoff). Pierwsza metoda zakłada informację zwrotną odbiorcy oraz potwierdzenie prawidłowego zrozumienia przez nadawcę. Druga obejmuje dodatkowo ustalenie, kto i kiedy przejmuje odpowiedzialność, możliwość zadawania pytań i wyjaśnianie niepewności. Nie nadaje to słuchaczowi uprawnień medycznych. W rzeczywistej placówce warunki przekazania wynikają z właściwych procedur i kompetencji zawodowych, a kontakt elektroniczny nie może opóźniać pilnej pomocy.
+
+### Stacja G1. Sześć przypadków dokumentacyjnych
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OM1 | System oznacza wiadomość jako wysłaną. | Nie jest to dowód zrozumienia przez odbiorcę. |
+| OM2 | Odbiorca potwierdza odbiór, ale nie zakres. | Wyjaśnić znaczenie bez domniemania. |
+| OM3 | Dwie osoby są przekonane, że zadanie przyjęła druga. | Ustalić osobę właściwą i stan przekazania. |
+| OM4 | Nieustaloną informację wpisano jako wynik ujemny. | Zachować niewiadomą i źródło. |
+| OM5 | Potwierdzenie przesłano bez sprawdzenia kompetencji odbiorcy. | Odróżnić techniczny odbiór od właściwego przejęcia. |
+| OM6 | W scenariuszu nagłe zagrożenie wymaga pomocy, ale trwa wypełnianie karty. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+### Stacja G2. Model statusów
+
+W papierowej symulacji 20 wiadomości 14 ma potwierdzenie odbioru, 12 ustalony zakres odpowiedzialności, dziewięć oba. Oba: 45%; tylko potwierdzenie: 5; tylko zakres: 3; brak obu: 3. Mierzymy kompletność zapisu, nie bezpieczeństwo kliniczne ani faktyczną jakość opieki. W dwóch metrykach wskaż datę, źródło, odbiorcę, zakres, status i niewiadomą. Nie wysyłamy rzeczywistych informacji, nie wykonujemy świadczeń ani nie przekazujemy realnej odpowiedzialności.
+
+[H5P: mapa przekazania](19_1_opieka_medyczna_i_czynnosci_opiekunczo_medyczne_mapa_przekazania.h5p) — cztery aktywne pola z animacją oraz trzema decyzjami i wyjaśnieniami. Alternatywa: karty OM1–OM6; renderowanie i import otwarte.
+
+
 ## Bibliografia
 
 1. Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. w sprawie szczegółowego wykazu czynności zawodowych osób wykonujących niektóre zawody medyczne. Dz.U. 2025 poz. 626, zał. 5. https://eli.gov.pl/eli/DU/2025/626/ogl
@@ -84,5 +107,8 @@ Zadanie w parach trwa około 15 minut: jedna osoba odgrywa koordynatora, druga p
 3. WHO Collaborating Centre for Patient Safety Solutions. Communication during patient hand-overs. 2007. https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution3-communication-during-patient-handovers.pdf
 4. Pacjent.gov.pl. Kiedy wezwać karetkę. https://pacjent.gov.pl/kiedy-wezwac-karetke
 5. Zintegrowana Platforma Edukacyjna. Przewodnik dla nauczyciela: czynności higieniczne, pielęgnacyjne i opiekuńcze. https://zpe.gov.pl/a/przewodnik-dla-nauczyciela/DHqVPZmtC
+
+6. AHRQ. [TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN.
+7. AHRQ. [TeamSTEPPS: Handoff](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html), EN. Odczyt 29.12.2026; odsyłacze bez reprodukcji rycin i procedur medycznych.
 
 Status: pierwsze praktyczne opracowanie podrozdziału 19.1; dalsze tematy procedur tylko w granicach kwalifikacji. Do niezależnej recenzji kliniczno-prawnej i próbnego importu Moodle.
