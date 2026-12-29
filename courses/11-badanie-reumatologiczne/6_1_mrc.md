@@ -136,6 +136,25 @@ Parry i wsp. (2015) [6] przeprowadzili badanie w dwóch częściach. W pierwszej
 
 W modelu A i B różnice punktowe wynoszą +2, −1, +1, −2. Średnia różnica to 0; średnia wartości bezwzględnych to 1,5. Brak średniego przesunięcia nie dowodzi identyczności wyników. Uczestnik wskazuje wersję narzędzia, metodę, populację i ograniczenie wniosku. Są to dane dydaktyczne, nie wyniki pacjentów; nie wykonujemy testów ani prób oporowych. H5P pozostaje powiązany.
 
+## 9. Warsztat: zgodność oceny a zdolność wykrywania różnic
+
+Bohannon [7] w analizie wtórnej danych przekrojowych 107 osób hospitalizowanych w rehabilitacji porównał ocenę manualną siły prostowników kolana z dynamometrią. W rozpatrywanych wariantach czułość oceny manualnej w wykrywaniu różnic i deficytów nie przekraczała 75%, swoistość przeważnie była powyżej 80%, a trafność nie przekraczała 78%. Liczby zależą od przyjętego wzorca i definicji deficytu. Nie należy przekładać ich na czułość rozpoznawania choroby reumatycznej. W aktualnym przeglądzie właściwości pomiarowych w idiopatycznych miopatiach zapalnych (48 badań, z wyłączeniem wtrętowego zapalenia mięśni), Saygin i wsp. [8] uzyskali w algorytmie OMERACT warunkowe poparcie dla MMT-8 i dynamometrii ręcznej jako narzędzi oceny siły. Nie oznacza to ich zamienności ani ostatecznego zatwierdzenia wszystkich właściwości pomiarowych.
+
+### Stacja J. Interpretacja miar
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| M25 | Czułość oceny różnicy siły nazwano czułością rozpoznawania miopatii. | Zachować zakres badanego wyniku. |
+| M26 | Dwa wyniki po 5 punktów uznano za identyczną siłę w niutonach. | Nie przeliczać kategorii na jednostkę fizyczną. |
+| M27 | Wynik prawidłowej kategorii potraktowano jako wykluczenie wszystkich deficytów. | Zachować ograniczenia wykrywania różnic. |
+| M28 | Warunkowe poparcie dla MMT-8 przedstawiono jako pełną walidację. | Rozróżnić poziomy poparcia dowodowego. |
+| M29 | Przegląd obejmujący dorosłych rozszerzono na dzieci i wszystkie miopatie. | Uwzględnić kryteria włączenia i wyłączenia. |
+| M30 | Czułość i swoistość zapisano bez zdefiniowanej populacji. | Wskazać kontekst i wzorzec odniesienia. |
+
+### Stacja K. Fikcyjna tabela zgodności
+
+W abstrakcyjnym przykładzie 20 zapisów spełnia warunek odniesienia; 15 spośród nich spełnia warunek porównywany. Udział 15/20 = 75%. Wśród 30 zapisów niespełniających warunku odniesienia 24 poprawnie pozostają poza nim (24/30 = 80%). To sztuczne dane do nauki mianowników, nie wyniki publikacji ani progi kliniczne. Nie wykonujemy badań siły i nie rozpoznajemy chorób. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. UKRI/MRC. MRC Muscle Scale. Aktualizacja 16.06.2026. [Wydawca](https://www.ukri.org/councils/mrc/facilities-and-resources/find-an-mrc-facility-or-resource/mrc-muscle-scale/), EN, OGL.
@@ -147,5 +166,8 @@ W modelu A i B różnice punktowe wynoszą +2, −1, +1, −2. Średnia różnic
 5. Conde RM, Pena LAP, Elias AHN, et al. Inter-rater reliability of the Rasch-modified medical research council scoring criteria for manual muscle testing in neuromuscular diseases. J Peripher Nerv Syst. 2023;28(1):119–124. [PMID 36721348](https://pubmed.ncbi.nlm.nih.gov/36721348/), DOI 10.1111/jns.12534. EN, odsyłacz bez reprodukcji protokołu badania.
 
 6. Parry SM, Berney S, Granger CL, et al. A new two-tier strength assessment approach to the diagnosis of weakness in intensive care: an observational study. Crit Care. 2015;19:52. [PMID 25882719](https://pubmed.ncbi.nlm.nih.gov/25882719/), DOI 10.1186/s13054-015-0780-5. EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji procedury.
+
+7. Bohannon RW. Manual muscle testing: does it meet the standards of an adequate screening test? Clin Rehabil. 2005;19(6):662–667. doi:10.1191/0269215505cr873oa. [PMID 16180603](https://pubmed.ncbi.nlm.nih.gov/16180603/). EN, badanie pierwotne.
+8. Saygin D, Gupta L, Talreja T, et al. Systematic Review of Measurement Properties of Outcome Measurement Instruments in Adult Idiopathic Inflammatory Myopathies. Arthritis Care Res. 2026 Dec 11, online ahead of print. doi:10.1002/acr.80220. [PMID 43170559](https://pubmed.ncbi.nlm.nih.gov/43170559/). EN, odczyt obu abstraktów 29.12.2026, bez reprodukcji procedur.
 
 Sprawdzono 29.12.2026. Recenzja kliniczna, dydaktyczna i pilotaż Moodle pozostają otwarte.

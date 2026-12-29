@@ -7,4 +7,7 @@
 | [Hermans i wsp.](https://pubmed.ncbi.nlm.nih.gov/22190301/) | PubMed, 2012; link, bez przedruku, 29.12.2026 | Interpretacja zgodności wyników; EN. |
 | [mrc.h5p](mrc.h5p) | Autorski pakiet edukacyjny; wspólny schemat mapy numerycznej i animacji, nowe etykiety, pytania i informacje zwrotne. | Cztery hotspoty, cztery slajdy, 1 GIF (3,2 s bez zapętlenia), trzy zadania. Alternatywa tekstowa wewnątrz pakietu. |
 
+| [Bohannon 2005](https://pubmed.ncbi.nlm.nih.gov/16180603/) | PubMed, EN, 29.12.2026; link do badania bez przedruku. | Czułość i swoistość w określonej populacji. |
+| [Saygin i wsp. 2026](https://pubmed.ncbi.nlm.nih.gov/43170559/) | PubMed, EN, 29.12.2026; link do przeglądu bez przedruku. | Warunkowe poparcie metod w określonej populacji. |
+
 Zawartość ZIP i ścieżki zweryfikowane. Nie przeprowadzono importu, renderowania ani testu czytnika ekranu. Nie pobierano innych materiałów chronionych prawem autorskim.
