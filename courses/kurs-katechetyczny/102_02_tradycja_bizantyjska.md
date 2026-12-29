@@ -136,6 +136,23 @@ W promulgowanym tekście CCEO, tytuł II, kan. 35–38 [9], odrębnie opisano za
 
 W modelowych 18 kartach 13 określa rodzaj dokumentu, 11 wskazuje jego datę, osiem oba. Oba: 44,4%; tylko rodzaj: pięć; tylko data: trzy; żadne: dwie. Przygotuj krótkie porównanie kan. 37 i 38 wskazujące, czego nie można wywnioskować z samego uczestnictwa w wydarzeniu. Nie oceniamy wiary ani przynależności uczestników. H5P pozostaje powiązany.
 
+## 11. Pracownia J. Monastyczne dziedzictwo Wschodu i rozeznanie
+
+W *Orientale lumen* nr 12–13 [10] Jan Paweł II opisuje życie monastyczne chrześcijańskiego Wschodu jako drogę ukierunkowaną na Chrystusa, nawrócenie i rozeznawanie, wskazując także rolę ojca duchowego w osobistym wymiarze tej drogi. Tekst przestrzega przed przypisywaniem owoców życia duchowego wyłącznie własnym wysiłkom i związanym z tym ryzykiem pychy. Przy interpretacji należy zachować jego konkretny kontekst monastyczny. Nie jest to przepis ustanawiający dowolnego katechetę ojcem duchowym, ani uprawnienie do kierowania prywatnym życiem uczestników. Nie utożsamiamy życzliwego towarzyszenia, urzędowej posługi kościelnej i uprawnienia do sprawowania sakramentów. Żadne z tych pojęć nie oznacza obowiązku ujawniania prywatnych przeżyć przed grupą. Nie odtwarzamy praktyk ascetycznych, obrzędów ani relacji kierownictwa duchowego.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| TB37 | Opis życia mnicha potraktowano jako jednolity nakaz dla wszystkich uczestników kursu. | Rozpoznaj adresata, gatunek i kontekst dokumentu. |
+| TB38 | Pojęcie ojcostwa duchowego nazwano formalnym ustanowieniem urzędu. | Rozdziel opis duchowości i normę kanoniczną. |
+| TB39 | Bezpieczną odmowę rozmowy uznano za dowód braku wiary. | Szanuj prywatność i autonomię. |
+| TB40 | Kontemplację przedstawiono jako ocenę przewagi jednej tradycji. | Nie wartościuj godności osób i wspólnot. |
+| TB41 | Późniejsze objaśnienie dokumentu nazwano jego tekstem. | Oddziel źródła i autorstwo. |
+| TB42 | W ćwiczeniu proponuje się odtwarzanie ascetycznej praktyki. | Zastąp lekturą i analizą źródłową bez czynności praktycznych. |
+
+### Stacja K. Metryka tradycji
+
+W 16 modelowych kartach 12 wskazuje gatunek dokumentu, 10 adresata, osiem oba. Oba: 50%; tylko gatunek: cztery; tylko adresat: dwa; żadne: dwie. Przygotuj dwie karty z pojęciami „rozeznanie” i „ojcostwo duchowe”; określ kontekst monastyczny, a nie osobistą sytuację kursanta. Wynik nie ocenia wiary ani przynależności. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja 16.12.2026 PL](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), [EN](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html), pięć tradycji, równa godność Kościołów.
@@ -151,5 +168,7 @@ W modelowych 18 kartach 13 określa rodzaj dokumentu, 11 wskazuje jego datę, os
 8. Jan Paweł II. *Orientale lumen*, nr 7–8, 24–26. [EN](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html) · [LA](https://www.vatican.va/content/john-paul-ii/la/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html) · [ES](https://www.vatican.va/content/john-paul-ii/es/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html), odczyt 29.12.2026.
 
 9. Jan Paweł II. [CCEO, kan. 35–38, LA, promulgowany tekst](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf#page=1066), [tekst Vatican.va](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html). Odczyt 29.12.2026; aktualizacja prawna i recenzja kanonistyczna pozostają otwarte.
+
+10. Jan Paweł II. [Orientale lumen nr 12–13, EN](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html), 1995, odczyt 29.12.2026. Parafraza i karty autorskie.
 
 Odczyt 29.12.2026; publiczne odsyłacze, nie stwierdzono licencji pozwalającej na przedruk. Recenzja i pilotaż Moodle otwarte.
