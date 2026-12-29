@@ -130,6 +130,23 @@ Rozporządzenie [2,13] w § 14 ust. 1–2 rozróżnia samodzielny budynek lub ze
 
 Dla modelowego dokumentu wpisz status podmiotu, funkcję pomieszczenia, właściwy przepis i dowód lub brak. Nie projektujemy lokalu, nie dokonujemy pomiarów, nie składamy wniosków ani nie oceniamy zgodności rzeczywistej działalności. H5P pozostaje powiązany.
 
+## 9. Pracownia H. Meble, wyjątki i pomieszczenia porządkowe
+
+W tekście jednolitym Dz.U. 2022 poz. 402 [14] § 27 ust. 1 dotyczy możliwości mycia i dezynfekowania mebli w pomieszczeniach podmiotu wykonującego działalność leczniczą. Ust. 2 wymienia wyłączenia: meble w pomieszczeniach administracyjnych i socjalnych, określone poradnie i gabinety psychiatrii i leczenia uzależnień oraz pomieszczenia wskazane w § 14 ust. 3. Nie jest to ogólne zwolnienie z zapobiegania zakażeniom. Wyłączenie dotyczy konkretnej jednostki redakcyjnej, a ocena innych norm i sposobu działania nadal wymaga właściwego ustalenia.
+
+§ 28 dotyczy szpitala i określonego zakładu leczniczego udzielającego stacjonarnych i całodobowych świadczeń innych niż szpitalne. Przewidziane tam pomieszczenie porządkowe umożliwia dodatkowo mycie i dezynfekcję środków transportu. Nie należy rozciągać tego przepisu na każdy gabinet ambulatoryjny. Wyszukując regulacje, warto odróżnić akt Ministra Zdrowia od tekstu Ministra Sprawiedliwości dotyczącego podmiotów leczniczych dla osób pozbawionych wolności (Dz.U. 2024 poz. 1441 [15]). Podobne sformułowania nie oznaczają identycznego zakresu.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PS31 | Wyjątek dla mebli socjalnych zastosowano do całego zakładu. | Wskazać pomieszczenie i zakres § 27 ust. 2. |
+| PS32 | § 14 ust. 3 uznano za zniesienie zasad higieny. | Odróżnić wyłączenie jednej normy od pozostałych obowiązków. |
+| PS33 | Katalog mebli uznano za dowód rzeczywistego stanu. | Oddzielić deklarację właściwości od dowodu użytkowania. |
+| PS34 | § 28 przedstawiono jako obowiązek każdego ambulatorium. | Sprawdzić wymienione rodzaje świadczeń i podmiotów. |
+| PS35 | Tekst dotyczący zakładów karnych uznano za nowelizację ogólnego rozporządzenia. | Odczytać tytuł, organ wydający i zakres. |
+| PS36 | Brak wymogu z jednego paragrafu uznano za zgodność z całym prawem. | Zachować otwarte wymagania i potrzebę recenzji. |
+
+Uczestnik sporządza dwie fikcyjne metryki: akt, jednostka, rodzaj pomieszczenia, dowód i niewiadoma. Nie stosujemy środków chemicznych, nie dokonujemy oględzin rzeczywistych lokali ani nie wydajemy opinii prawnych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o działalności leczniczej, Dz.U. 2026 poz. 156, art. 22](https://eli.gov.pl/eli/DU/2026/156/ogl), PL, tekst jednolity; sprawdzić dalsze zmiany przed zastosowaniem.
@@ -149,6 +166,9 @@ Dla modelowego dokumentu wpisz status podmiotu, funkcję pomieszczenia, właści
 12. [Dz.U. 2026 poz. 1591, art. 1](https://eli.gov.pl/api/acts/DU/2026/1591/text/T/D20261591L.pdf). PL, źródła urzędowe sprawdzone 29.12.2026. Audyt ograniczony do wpływu wskazanych nowelizacji na art. 16 i 22.
 
 13. [ELI, Dz.U. 2022 poz. 402, § 14–16, s. 4](https://eli.gov.pl/api/acts/DU/2022/402/text.pdf#page=4), PL, odczyt 29.12.2026; urzędowy tekst, bez indywidualnej oceny zgodności.
+
+14. [ELI, Dz.U. 2022 poz. 402, § 27–28](https://eli.gov.pl/api/acts/DU/2022/402/text.html), [PDF s. 5–6](https://eli.gov.pl/api/acts/DU/2022/402/text.pdf#page=5), PL.
+15. [ELI, Dz.U. 2024 poz. 1441, tytuł i zakres](https://eli.gov.pl/eli/DU/2024/1441/ogl), PL. Odczyt 29.12.2026; odsyłacze do urzędowych aktów, nie indywidualna ocena.
 
 Odczyt 29.12.2026. Cel 2500–3500 słów; pełny audyt zmian przepisów, recenzja prawna i sanitarna oraz test Moodle pozostają otwarte.
 
