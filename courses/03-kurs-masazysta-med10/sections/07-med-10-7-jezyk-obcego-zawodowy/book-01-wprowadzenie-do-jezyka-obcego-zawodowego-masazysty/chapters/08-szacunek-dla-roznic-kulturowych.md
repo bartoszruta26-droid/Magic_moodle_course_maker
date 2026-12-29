@@ -172,6 +172,23 @@ AHRQ w narzędziu *Encourage Questions* [8] wskazuje, że osoba może powstrzymy
 
 W modelu 20 pytań 15 ma odnotowany temat, 12 ustalony kanał odpowiedzi, dziewięć oba. Oba: 45%; tylko temat: 6; tylko kanał: 3; brak obu: 2. Sporządź dla dwóch kart zapis w językach PL/EN: pytanie, właściwa rola, wybrany kanał oraz status. Wysłanie pytania nie jest odpowiedzią. Nie wykorzystujemy rzeczywistych danych ani nie obiecujemy realizacji świadczeń. H5P pozostaje powiązany.
 
+## 11. Pracownia VII. Teach-back jako sprawdzenie własnego przekazu
+
+AHRQ w narzędziu *Use the Teach-Back Method* [9] opisuje sprawdzanie, czy osoba otrzymała zrozumiałe wyjaśnienie, poprzez zaproszenie jej do przedstawienia istotnej informacji własnymi słowami. To informacja zwrotna dla wyjaśniającego, nie test inteligencji, znajomości języka ani kultury rozmówcy. Kiedy odpowiedź jest niepełna, należy zmienić sposób przekazu i umożliwić ponowne wyjaśnienie, zamiast powtarzać ten sam tekst głośniej. Osoba może skorzystać z pisemnego podsumowania lub odpowiedniego wsparcia językowego. Zajęcia obejmują fikcyjne uzgodnienia organizacyjne, nie instruktaż zabiegowy lub ocenę zdolności do wyrażenia zgody.
+
+| Karta | Modelowy problem | Neutralny przykład EN / PL |
+|---|---|---|
+| SC31 | Pracownik chce usłyszeć dokładnie powtórzone słowa. | Could you describe the next step in your own words? / Czy możesz opisać następny krok własnymi słowami? |
+| SC32 | Wyjaśnienie miejsca spotkania było nieczytelne. | I may not have explained the location clearly. Let me try again. / Mogłam niejasno wyjaśnić miejsce. Spróbuję inaczej. |
+| SC33 | Osoba pamięta termin, ale nie status potwierdzenia. | The date is proposed, not confirmed yet. / Termin jest proponowany, jeszcze nie potwierdzony. |
+| SC34 | Rozmówca woli skorzystać z pisemnej informacji. | You can refer to the written note. / Możesz skorzystać z pisemnej notatki. |
+| SC35 | Wciąż utrzymuje się bariera językowa. | We need to check which language support is available. / Musimy sprawdzić dostępne wsparcie językowe. |
+| SC36 | Osoba nie chce uczestniczyć w ćwiczeniu. | That is fine. We can agree on another way to clarify the information. / Oczywiście. Możemy ustalić inny sposób wyjaśnienia informacji. |
+
+### Stacja B. Pętla ponownego wyjaśnienia
+
+W fikcyjnym modelu 20 komunikatów 15 wyjaśniono skutecznie według przyjętego kryterium w pierwszej rozmowie; z pozostałych pięciu w trzech odnotowano późniejsze potwierdzenie. Łącznie 18/20 = 90% komunikatów ma udokumentowane potwierdzenie. Dwa pozostają bez potwierdzenia; nie uznajemy ich odbiorców za osoby niezdolne do rozumienia. Przygotuj parę zdań w językach PL/EN: pierwsze wyjaśnienie oraz odmienną wersję po zasygnalizowaniu trudności. Ustal sposób i status przekazania. Nie wykorzystujemy danych rzeczywistych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji) (PL).
@@ -187,6 +204,8 @@ W modelu 20 pytań 15 ma odnotowany temat, 12 ustalony kanał odpowiedzi, dziewi
 7. AHRQ. [Communicate Clearly: Tool 4](https://www.ahrq.gov/health-literacy/improve/precautions/tool4.html), 3rd ed., EN, odczyt 29.12.2026. Instytucjonalne źródło komunikacji; autorskie przykłady PL/EN.
 
 8. AHRQ. [Encourage Questions: Tool 14](https://www.ahrq.gov/health-literacy/improve/precautions/tool14.html), 3rd ed., EN, odczyt 29.12.2026. Instytucjonalne źródło komunikacji; dialogi PL/EN autorskie.
+
+9. AHRQ. [Use the Teach-Back Method: Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), 3rd ed., EN, odczyt 29.12.2026. Instytucjonalny materiał dydaktyczny, autorskie dialogi PL/EN.
 
 Odsyłacze zweryfikowano 29.12.2026. Zastąpiono ogólny szablon zabiegowy materiałem językowym adekwatnym do tytułu; poprzednia wersja pozostaje w historii Git. Nie zmieniono programu, kwalifikacji ani konfiguracji.
 
