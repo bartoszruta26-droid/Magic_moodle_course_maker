@@ -36,11 +36,17 @@ Opis alternatywny: zapis relacji, zakres potrzeb, właściwa odpowiedzialność,
 
 Analiza English Longitudinal Study of Ageing [3] objęła 5397 kobiet i mężczyzn po 50. roku życia; w średnim okresie obserwacji 5,4 roku odnotowano 571 nowych zdarzeń sercowo-naczyniowych. Samotność wiązała się z większymi szansami wystąpienia analizowanych zdarzeń (OR 1,27; 95% CI 1,01–1,57) po uwzględnieniu czynników w modelu. Dla izolacji społecznej nie stwierdzono takiej zależności. Badanie obserwacyjne nie rozstrzyga, czy samotność powoduje chorobę ani czy jej ograniczenie zmieni ryzyko u konkretnej osoby. Nie należy interpretować OR jako bezwzględnego wzrostu ryzyka o 27 punktów procentowych. Osobistą deklarację o samotności zachowujemy jako informację, nie rozpoznanie medyczne. W [stacjach D–E](praktyka.md#stacja-d-konstrukty-i-miary) ćwiczymy wyłącznie interpretację fikcyjnych dokumentów.
 
+## 5. Zmiana sytuacji społecznej i czas obserwacji
+
+Badanie UK Biobank [4] objęło 18 258 osób w wieku 38–73 lat, uczestniczących w dwóch rundach oceny (2006–2010 i 2012–2013). Po medianie 8,3 roku obserwacji utrzymująca się izolacja, w porównaniu z jej brakiem w obu rundach, wiązała się z HR 1,17 (95% CI 1,03–1,33) dla nowych zdarzeń sercowo-naczyniowych. Jest to iloraz hazardów w modelu obserwacyjnym, nie różnica bezwzględnego ryzyka ani prawdopodobieństwo zdarzenia u jednostki. Dwa pomiary nie potwierdzają ciągłego stanu między nimi. Porównanie z badaniem ELSA [3] wymaga uwzględnienia odmiennych populacji, definicji i miar; nie należy automatycznie uznawać wyników za sprzeczne. W [pracowni F–G](praktyka.md#stacja-f-czas-i-przedmiot-wniosku) oddzielamy relację, okres, niepewność i ograniczenie.
+
 ## Źródła
 
 1. European Society of Cardiology. [2025 ESC Clinical Consensus Statement on mental health and cardiovascular disease](https://doi.org/10.1093/eurheartj/ehaf191), Eur Heart J. 2025;46; EN. Odsyłacz do dokumentu konsensusu, nie formalnych wytycznych praktyki.
 2. ESC. [Essential messages](https://dam-assets.escardio.org/download/6d0d8c46d04a11f0b779fa04290027be), EN, odczyt 29.12.2026, bez reprodukcji dokumentów.
 
 3. Loneliness, social isolation and risk of cardiovascular disease in the English Longitudinal Study of Ageing. [PMID 30068233](https://pubmed.ncbi.nlm.nih.gov/30068233/), 2018, EN, odczyt 29.12.2026. Odsyłacz do badania pierwotnego bez reprodukcji narzędzi.
+
+4. Evaluation of Changes in Social Isolation and Loneliness with Incident Cardiovascular Events and Mortality. J Epidemiol Glob Health. 2024;14:962–973. [PMID 38801491](https://pubmed.ncbi.nlm.nih.gov/38801491/), [DOI](https://doi.org/10.1007/s44197-024-00243-3), EN, odczyt 29.12.2026, odsyłacz bez reprodukcji narzędzi.
 
 Recenzja i Moodle otwarte.

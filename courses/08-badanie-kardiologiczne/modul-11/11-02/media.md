@@ -5,3 +5,5 @@
 - Autorski Mermaid z opisem alternatywnym w rozdziale.
 
 - [English Longitudinal Study of Ageing, PMID 30068233](https://pubmed.ncbi.nlm.nih.gov/30068233/), EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, stacje D–E.
+
+- [UK Biobank 2024, PMID 38801491](https://pubmed.ncbi.nlm.nih.gov/38801491/), EN, stacje F–G; odczyt 29.12.2026, odsyłacz do publikacji bez reprodukcji.

@@ -38,3 +38,18 @@ W 16 fikcyjnych notatkach 12 wskazuje źródło, dziesięć zapisuje potrzebę, 
 ## Stacja E. Mianownik
 
 W 30 fikcyjnych notatkach 18 zawiera relację osoby, 21 opis kontaktów, 14 oba. Oba: 46,7%; tylko relacja: 4; tylko kontakty: 7; brak obu: 5. To kompletność modelu dokumentacji, nie rozpowszechnienie samotności. Nie oceniamy życia prywatnego uczestników.
+
+## Stacja F. Czas i przedmiot wniosku
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| WP13 | Dwie odrębne rundy nazwano ciągłą obserwacją sytuacji społecznej. | Zachować daty i nieznany stan pomiędzy pomiarami. |
+| WP14 | HR 1,17 nazwano wzrostem ryzyka o 17 punktów procentowych. | Odróżnić iloraz hazardów od różnicy ryzyka. |
+| WP15 | Utrzymywanie się izolacji utożsamiono z utrzymaniem się samotności. | Rozdzielić oba konstrukty. |
+| WP16 | Wynik w wybranej próbie uznano za normę dla całej populacji. | Uwzględnić kryteria uczestnictwa i wiek. |
+| WP17 | Odmienne miary OR i HR odjęto od siebie jako punkty procentowe. | Nie porównywać wielkości w ten sposób. |
+| WP18 | Z obserwacji wyprowadzono zalecenie narzucania kontaktów. | Zachować dobrowolność i nie wyciągać wniosku przyczynowego. |
+
+## Stacja G. Fikcyjna oś czasu
+
+W 20 abstrakcyjnych kartach oba pomiary są dostępne u 15, tylko pierwszy u trzech, tylko drugi u dwóch. Pełne pary stanowią 75%. Braki nie oznaczają braku izolacji. Wpisz daty, źródło, kategorię oraz niewiadomą. Nie stosujemy kwestionariuszy ani nie badamy rzeczywistych relacji.
