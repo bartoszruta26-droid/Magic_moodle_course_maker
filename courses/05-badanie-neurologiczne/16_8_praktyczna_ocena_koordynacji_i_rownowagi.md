@@ -253,6 +253,25 @@ W karcie z dziewięcioma zgłoszonymi wyjściami w tygodniu trzy wymagały pomoc
 
 **Grafika źródłowa:** [Cerebellum.png – Anatomography, Life Science Databases/BodyParts3D, Database Center for Life Science](https://commons.wikimedia.org/wiki/File%3ACerebellum.png), 2009, Japonia, [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). Opis tekstowy: model anatomiczny móżdżku z Anatomography. Pokazuje strukturę, nie stan konkretnej osoby. Zestawienie obrazu z kartami OR1–OR6 przypomina, że relacja o obawach i wynik obserwacji nie pozwalają same w sobie określić lokalizacji uszkodzenia. Zweryfikowano metadane i licencję 26.12.2026, bez kopiowania grafiki. Wariant tekstowy wystarcza do zaliczenia.
 
+## 16.8.15. Zgodność całej skali a zgodność poszczególnych pozycji
+
+W badaniu 21 osób z dziedziczną ataksją móżdżkową porównano oceny dwóch oceniających dla SARA, BBS i motorycznej części FIM. Dla sum SARA współczynnik ICC wyniósł 0,92 (95% CI 0,86–0,96); dla BBS 0,99 (95% CI 0,98–0,99). Zgodność pojedynczych pozycji nie była jednak jednolita [16]. Dobra powtarzalność sumy nie oznacza, że każdy składnik ma tę samą wiarygodność. Nie dowodzi też skuteczności diagnostycznej ani możliwości wykonywania pomiarów przez osoby nieprzeszkolone. Dane dotyczą tej konkretnej populacji, nie wszystkich przyczyn zaburzeń równowagi.
+
+### Warsztat: przeczytaj już sporządzony, fikcyjny raport
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| ZR1 | Dwie sumy zgodne; różne wartości w składowych. | Zachowaj profile obu ocen, nie tylko sumę. |
+| ZR2 | ICC 0,92 opisane jako 92% rozpoznań prawidłowych. | Nazwij współczynnik zgodności ocen, nie dokładność rozpoznania. |
+| ZR3 | Przedział 0,86–0,96 pominięty w streszczeniu. | Podaj oszacowanie wraz z jego niepewnością. |
+| ZR4 | Wynik z dziedzicznej ataksji przeniesiony na każdą populację. | Wskaż ograniczenia doboru uczestników. |
+| ZR5 | W jednym raporcie brak składowej; wpisano zero. | Pozostaw brak odrębny od zaobserwowanego wyniku. |
+| ZR6 | Dwie wartości zapisano bez informacji o oceniających. | Przywróć metrykę źródła, czasu i warunków. |
+
+W uproszczonych fikcyjnych danych ćwiczeniowych oceniający A zapisał dwa abstrakcyjne składniki: 1 i 3, a B: 2 i 2. Sumy wynoszą 4, lecz oba składniki różnią się. To nie jest sposób punktowania SARA. Uczestnik wyjaśnia różnicę między zgodnością sum i składników oraz opisuje brak podstaw do wnioskowania o zmianie stanu osoby. Ocena: po punkcie za metrykę, zakres populacji, niepewność, zachowanie danych składowych i granicę interpretacji. Bez prób na ludziach.
+
+[Interaktywna plansza: zgodność oceniających](materialy/16_08_zgodnosc_oceniaj%C4%85cych.h5p) — cztery pola infografiki, wybór etapów, animacja oraz trzy pytania; alternatywa tekstowa: powyższe karty. Test renderowania i recenzja kliniczna pozostają otwarte.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Finger-to-nose](https://neurologicexam.med.utah.edu/adult/html/coordination_normal.html#06), University of Utah, indywidualna sekcja demonstracji, opis EN.³ Zidentyfikuj, czym jest cel i co zmienia jego przestawienie. Polski odpowiednik: opis i tabela w 16.8.3. Materiał pokazuje przykład, nie bezpieczny zakres dla każdej osoby.
@@ -289,3 +308,5 @@ W trzech oddzielnych sekcjach sprawdzono tytuły i opisy u wydawcy 4 grudnia 202
 14. University of Utah. Adult NeuroLogic Exam: Coordination, Anatomy [Internet; cyt. 2026 gru 4]. [Opracowanie dydaktyczne wydawcy](https://neurologicexam.med.utah.edu/adult/html/coordination_anatomy.html).
 
 15. Life Science Databases (LSDB), BodyParts3D/DBCLS. [Cerebellum.png](https://commons.wikimedia.org/wiki/File%3ACerebellum.png). 2009, CC BY-SA 2.1 JP; dostęp 26.12.2026.
+
+16. [Interrater Reliability of the Scale for the Assessment and Rating of Ataxia, Berg Balance Scale, and Functional Independence Measure Motor Domain in Individuals With Hereditary Cerebellar Ataxia](https://pubmed.ncbi.nlm.nih.gov/37268274/). Badanie pierwotne, EN; abstrakt sprawdzony 29.12.2026.
