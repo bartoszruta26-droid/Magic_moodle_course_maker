@@ -176,6 +176,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 7.2.2. Głębokość
 - 7.2.3. Ruchomość względem podłoża
 
+[Teoria](modul-07/07-02/rozdzial.md)
+
 ### 7.3. Badanie otoczenia
 
 - 7.3.1. Obrzęk
