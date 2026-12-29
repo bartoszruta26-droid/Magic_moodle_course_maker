@@ -170,6 +170,19 @@ W abstrakcyjnym modelu, niezwiązanym z tkankami, wartości zaobserwowane dla dw
 
 Sporządź krótką metrykę zawierającą nazwę modelu, zmienną, sposób jej zdefiniowania, źródło danych oraz zakres porównania. Rejestruj nieporównywalność zamiast przypisywać wynik korzystniejszemu modelowi tylko na podstawie jednej liczby. H5P pozostaje powiązany.
 
+## 3.6.11. Pracownia O. Właściwość całej struktury a poszczególne składowe
+
+Badanie Ekiert i wsp. [10] z wykorzystaniem materiału poza organizmem porównywało właściwości lepkosprężyste trzech składowych ścięgna Achillesa związanych z mięśniem płaszczkowatym oraz głowami boczną i przyśrodkową mięśnia brzuchatego łydki. Autorzy opisali różnice przede wszystkim między składową związaną z mięśniem płaszczkowatym a pozostałymi, a dane wykorzystali do kalibracji modeli materiałowych. W rozumowaniu należy zachować odrębność lokalnego wyniku i ogólnego opisu struktury. Nie oznacza to, że wyniki danego modelu mogą służyć do wyznaczania bezpiecznych lub skutecznych obciążeń dla konkretnego człowieka.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OT49 | Wynik jednej składowej przypisano całemu ścięgnu. | Ogranicz zakres do badanej struktury. |
+| OT50 | Trzy modele uznano za trzy niezależne próby. | Modele kalibrowano na danych badania. |
+| OT51 | Z cechy materiałowej wyprowadzono prognozę indywidualnego urazu. | Nie wynika z projektu. |
+| OT52 | Wynik ex vivo potraktowano jako pomiar żywej osoby. | Zachowaj warunki badania. |
+
+W abstrakcyjnym modelu A trzy pola mają wartości 3, 6 i 9, a w B 6, 6 i 6. Średnie wynoszą 6, lecz rozkład jest różny. Zapisz osobno właściwości każdej składowej i ograniczenie miary zbiorczej. Model nie przedstawia ludzkiego ścięgna ani obciążeń terapeutycznych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. OpenStax. [University Physics Volume 1, 12.3 Stress, Strain, and Elastic Modulus](https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus), EN.
@@ -188,3 +201,5 @@ Sporządź krótką metrykę zawierającą nazwę modelu, zmienną, sposób jej 
 8. Johnson GA, Tramaglini DM, Levine RE, et al. Tensile and viscoelastic properties of human patellar tendon. J Orthop Res. 1994;12(6):796–803. [PMID 7983555](https://pubmed.ncbi.nlm.nih.gov/7983555/), doi:10.1002/jor.1100120607. EN, abstrakt odczytano 29.12.2026.
 
 9. Klahr B, Lanzendorf JZ, Thiesen JLM, et al. On the contribution of solid and fluid behavior to the modeling of the time-dependent mechanics of tendons under semi-confined compression. J Mech Behav Biomed Mater. 2023;148:106220. [PMID 37944227](https://pubmed.ncbi.nlm.nih.gov/37944227/), doi:10.1016/j.jmbbm.2023.106220, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez odtwarzania procedur; recenzja kliniczna otwarta.
+
+10. Ekiert M, Tomaszewski KA, Mlyniec A. The differences in viscoelastic properties of subtendons result from the anatomical tripartite structure of human Achilles tendon — ex vivo experimental study and modeling. Acta Biomater. 2021;125:138–153. [PMID 33677161](https://pubmed.ncbi.nlm.nih.gov/33677161/), doi:10.1016/j.actbio.2021.02.041, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji procedur.
