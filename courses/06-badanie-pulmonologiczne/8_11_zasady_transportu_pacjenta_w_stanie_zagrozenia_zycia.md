@@ -166,6 +166,25 @@ Nie rozstrzygamy, kto jest winny, nie analizujemy rzeczywistych dokumentów i ni
 
 W okresie A zarejestrowano 5 zgłoszeń na 50 modelowych transferów; w B 8 na 80. W obu przypadkach stosunek wynosi 10 zgłoszeń na 100 transferów. Nie oznacza to 10% transferów ze szkodą, ponieważ liczba zgłoszeń może różnić się od liczby zdarzeń. Uczestnik wskazuje licznik, mianownik, okres i niewiadome. H5P pozostaje powiązany; żadnych rzeczywistych transportów, pomiarów albo zgłoszeń.
 
+## 7.5. Pracownia H. Zdarzenie zatrzymane przed dotarciem do osoby i zdarzenie bez szkody
+
+WHO w opracowaniu o raportowaniu zdarzeń [11] odróżnia przypadek, w którym nieprawidłowość została zatrzymana przed dotarciem do pacjenta (near miss), od sytuacji, w której zdarzenie dotarło do osoby, ale nie stwierdzono szkody (no harm incident). Trzecia sytuacja dotyczy ustalonej szkody. Sama możliwość wystąpienia nieprawidłowości może stanowić zagrożenie wymagające analizy, nawet gdy nie doszło do zdarzenia. W dokumentacji należy odróżniać brak stwierdzonej szkody od stanu, w którym nie ustalono następstw. Nie przypisujemy przyczyn ani odpowiedzialności prawnej na podstawie pojedynczej notatki.
+
+### Stacja H1. Sześć przypadków porównania
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TR31 | W fikcyjnym formularzu nieprawidłową wersję zatrzymano zanim dotarła do osoby. | Wskaż okoliczność zatrzymania; rozważ kategorię near miss w modelu. |
+| TR32 | Nieprawidłowość dotarła do osoby, późniejszy raport wyklucza dostrzegalną szkodę. | Rozróżnij od zdarzenia zatrzymanego przed dotarciem. |
+| TR33 | Nie odnaleziono późniejszego zapisu o następstwach. | Zapisz nieustalony skutek, nie przypisuj braku szkody. |
+| TR34 | Wykryto potencjalną lukę organizacyjną, ale brak zdarzenia. | Oddziel zagrożenie i zdarzenie, zachowaj źródło. |
+| TR35 | Dwie notatki dotyczą jednego zdarzenia. | Nie liczyć dwukrotnie tej samej sytuacji bez uzasadnienia. |
+| TR36 | Fikcyjna karta dotyczy nagłego zagrożenia, a zespół proponuje najpierw uzupełnić klasyfikację. | Przy faktycznym zagrożeniu natychmiast uzyskać pomoc. |
+
+### Stacja H2. Model rejestru
+
+W 16 wymyślonych zgłoszeniach osiem opisuje zatrzymanie zdarzenia przed dotarciem, cztery dotarcie bez ustalonej szkody po ocenie, dwa potwierdzoną szkodę, dwa nieustalone następstwa. Kategorie w tym modelu są rozłączne. Nie raportujemy 14/16 zdarzeń jako bez szkody; tylko cztery spełniają warunek dotarcia i braku stwierdzonej szkody. Uczestnik odróżnia zakres danych, niewiadomą i rolę odpowiedzialnego zespołu. H5P pozostaje powiązany. Bez rzeczywistych transportów, oceny klinicznej i wysyłania zgłoszeń.
+
 ## 8. Bibliografia (Vancouver)
 
 1. Intensive Care Society. Guidance on the Transfer of the Critically Ill Adult. Wyd. 5. 2026. [Aktualizacja i publikacja](https://ics.ac.uk/resource/new-edition-of-the-guidance-on-the-transfer-of-the-critically-ill-adult-is-now-published.html).
@@ -182,5 +201,7 @@ W okresie A zarejestrowano 5 zgłoszeń na 50 modelowych transferów; w B 8 na 8
 
 9. ICS/FICM. The Transfer of the Critically Ill Adult. 2026. [Rozdz. 12](https://www.ficm.ac.uk/sites/ficm/files/documents/2026-04/The%20Transfer%20Of%20The%20Critically%20Ill%20Adult_edition5_2026_FINALs.pdf#page=36), [rozdz. 25](https://www.ficm.ac.uk/sites/ficm/files/documents/2026-04/The%20Transfer%20Of%20The%20Critically%20Ill%20Adult_edition5_2026_FINALs.pdf#page=58), EN.
 10. WHO. [Patient safety incident reporting and learning systems: technical report and guidance](https://www.who.int/publications/i/item/9789240010338), 2020, EN. Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+11. WHO. Patient safety incident reporting and learning systems: technical report and guidance. 2020. [Klasyfikacja zdarzeń, s. PDF 22](https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=22), EN, odczyt 29.12.2026. Parafraza definicji, autorskie przykłady, bez reprodukcji klasyfikacji lub ilustracji.
 
 Materiał dydaktyczny do niezależnej recenzji klinicznej, dostosowania do procedur lokalnych i próby importu Moodle.
