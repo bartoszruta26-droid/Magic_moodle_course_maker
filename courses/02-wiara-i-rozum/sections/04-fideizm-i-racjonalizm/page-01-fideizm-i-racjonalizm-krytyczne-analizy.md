@@ -240,6 +240,19 @@ W grupach przygotujcie trzy krótkie fikcyjne argumenty, po jednym dla każdego 
 [7]: https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences
 [8]: https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 
+## 14. Pracownia J. Naprawianie ekwiwokacji i kontrmodel
+
+[OpenStax 5.5](https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies) omawia błędy nieformalne; w [H5P mapy pojęć](glossary-01/h5p/mapa_pojec_argumentacji.h5p) poszerzono dziewięć wyjaśnień. Zapisz dwa znaczenia jednego słowa jako W1 i W2. Wniosek dotyczący W2 nie wynika z przesłanki o W1 bez dalszej racji.
+
+| P | Q | P→Q | P→Q i Q | Wniosek P |
+|---|---|---|---|---|
+| 0 | 0 | 1 | 0 | 0 |
+| 0 | 1 | 1 | 1 | 0 |
+| 1 | 0 | 0 | 0 | 1 |
+| 1 | 1 | 1 | 1 | 1 |
+
+Wiersz drugi pokazuje kontrmodel potwierdzania następnika. Własnymi słowami wyjaśnij różnicę między błędem formy, niejednoznacznością terminu a niepotwierdzonym cytatem. Oceniane są argumenty, nie przekonania autora. Odczyt źródła 29.12.2026; tabela autorska. Nie zmieniono ocen ani klucza H5P.
+
 ## Bibliografia
 
 1. Jan Paweł II. Fides et ratio. 14.09.1998, zwłaszcza części II, IV i V. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
