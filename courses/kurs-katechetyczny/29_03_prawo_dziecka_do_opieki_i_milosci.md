@@ -86,6 +86,23 @@ Odpoczynek nie jest brakiem wychowania. Konwencja o prawach dziecka, art. 31 [5]
 
 W modelowych 15 kartach planu zajęć 12 zawiera możliwość odpoczynku, dziewięć oferuje wybór dostępnej aktywności, siedem oba. Oba: 46,7% (7/15); tylko odpoczynek: pięć; tylko wybór: dwa; żadne: jedna. Wynik dotyczy planów, a nie rzeczywistych doświadczeń dzieci. Rozważ, jak zmienić jeden plan, by nie traktował odpoczynku jako przywileju. Nie gromadź prywatnych danych uczestników. W rubryce odnotuj rozróżnienie obowiązku opieki, wyboru i możliwości dostępu.
 
+## 8. Pracownia G. Opieka a uczestnictwo dziecka z niepełnosprawnością
+
+Konwencja o prawach dziecka, art. 23 [7], łączy godne warunki życia dziecka z niepełnosprawnością z rozwijaniem samodzielności i możliwością uczestnictwa w społeczności. Obejmuje również wsparcie odpowiednie do potrzeb dziecka i jego opiekunów oraz dostęp do edukacji, rehabilitacji, opieki zdrowotnej i rekreacji. Przepis kierowany jest do państw stron; nie stanowi automatycznego uprawnienia do konkretnego świadczenia bez ustalenia jego podstawy prawnej. W wychowaniu chrześcijańskim nie wolno utożsamiać zależności od wsparcia z mniejszą wartością osoby. Zadaniem dorosłego jest usuwać bariery w granicach właściwej odpowiedzialności, a nie nakładać na dziecko obowiązek wykazania się samodzielnością przed otrzymaniem pomocy. Wymaga to również wysłuchania potrzeb i preferencji oraz poszanowania prywatności.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| OM19 | Organizator pomija dziecko, ponieważ zadanie wymaga dostosowania. | Rozważ dostępne rozwiązania umożliwiające uczestnictwo, bez stygmatyzacji. |
+| OM20 | Potrzebę wsparcia uznano za brak samodzielności we wszystkich sprawach. | Rozdziel konkretne potrzeby i możliwości wyboru. |
+| OM21 | Osobiste dane zdrowotne mają zostać ujawnione całej grupie. | Zachowaj prywatność; ustal potrzebny zakres informacji. |
+| OM22 | Rodzic nie może sam zapewnić całej potrzebnej pomocy. | Wskaż możliwości uzyskania właściwego wsparcia, nie przypisuj winy. |
+| OM23 | Obowiązkowy udział nazwano integracją. | Uszanuj dobrowolność odpowiednio do wieku i sytuacji. |
+| OM24 | Dostępność pomylono z identycznym sposobem wykonania zadania. | Uwzględnij równoważne cele i alternatywne formy. |
+
+### Stacja H. Projekt dostępnego spotkania
+
+W modelowych 20 kartach zajęć 14 zawiera dostępną alternatywę, 15 możliwość wyrażenia preferencji, 11 oba. Oba: 55%; tylko alternatywa: trzy; tylko preferencja: cztery; żadne: dwa. Opracuj dwa plany z osobnym zakresem odpowiedzialności dorosłego i przestrzenią wyboru dziecka. Nie oceniaj prawdziwych rodzin ani nie gromadź informacji zdrowotnych. Wynik to ocena planu, nie miara miłości. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 166, 170–172](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
@@ -95,3 +112,5 @@ W modelowych 15 kartach planu zajęć 12 zawiera możliwość odpoczynku, dziewi
 4. [Konwencja o prawach dziecka, art. 12](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=4), EN. Odczyt 29.12.2026; odsyłacze, nie reprodukcje.
 5. [Konwencja o prawach dziecka, art. 31](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=9), EN.
 6. Franciszek. [Amoris laetitia, 274–276](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016. Odczyt 29.12.2026. Odsyłacze, autorskie ćwiczenia, recenzja otwarta.
+
+7. ONZ/OHCHR. [Konwencja o prawach dziecka, art. 23](https://cambodia.ohchr.org/sites/default/files/Treaty/CRC-EN.pdf#page=24), EN, odczyt 29.12.2026. Odsyłacz do tekstu traktatu; autorskie ćwiczenie, recenzja prawna i pastoralna otwarta.
