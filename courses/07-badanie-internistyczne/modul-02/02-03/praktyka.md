@@ -83,3 +83,19 @@ W 16 modelowych kartach dziesięć zawiera wyrażoną preferencję, 12 jej źró
 ## Stacja K. Ocena dwóch wymiarów
 
 Na 25 modelowych komunikatów 19 spełnia przyjęte kryterium zrozumiałości, 17 kryterium użyteczności, 14 oba. Oba: 56%; tylko pierwsze: 5; tylko drugie: 3; żadne: 3. Wskaźniki odnoszą się do fikcyjnych dokumentów, nie do kompetencji pacjentów. Skoryguj dwa przykładowe zapisy bez ustalania sposobu leczenia. 
+
+
+## Stacja L. Status materiału i dostęp
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TK31 | Udostępniony link nie działa, ale karta ma status „omówione”. | Odróżnić wysłanie, dostęp i omówienie. |
+| TK32 | Uczestnik potrzebuje wersji drukowanej, dostępny jest tylko portal. | Wskazać brak alternatywy i potrzebę równoważnego dostępu. |
+| TK33 | Materiał pokazano na ekranie, brak informacji o możliwości zadania pytań. | Zachować odrębny status wyjaśnień. |
+| TK34 | Fikcyjna osoba nie zapoznała się z materiałem, przypisano jej brak motywacji. | Nie wnioskować o przyczynie; rozpoznać możliwą barierę. |
+| TK35 | Dwie wersje materiału różnią się datą aktualizacji. | Oznaczyć źródło i sprawdzić obowiązującą wersję. |
+| TK36 | Ulotkę przedstawiono jako rozstrzygnięcie pytania klinicznego. | Wymaga ono właściwego specjalisty, nie samego linku. |
+
+## Stacja M. Rachunek trzech statusów
+
+W 30 fikcyjnych rekordach 24 opisuje przekazanie materiału, 18 potwierdzony dostęp, 12 jego omówienie; w tym modelu etapy są zagnieżdżone. Dostęp wśród przekazanych: 75%; omówienie wśród dostępnych: 66,7%; omówienie wśród wszystkich: 40%. Liczby opisują modelowy przepływ informacji, nie rozumienie ani wynik opieki. Opracuj korektę dwóch zapisów bez pozyskiwania danych osób.

@@ -67,6 +67,10 @@ AHRQ Tool 11 [7] odróżnia techniczną czytelność materiału od zrozumiałoś
 
 Przykładowa karta organizacyjna zawiera cel, termin (lub informację, że jeszcze go nie ustalono), właściwy kanał kontaktu i status potwierdzenia. Nie zmienia treści zaleceń klinicznych; w razie niejasności wymaga weryfikacji u osoby uprawnionej. [Stacje J–K](praktyka.md#stacja-j-zrozumiałość-a-wykorzystanie) ćwiczą ocenę projektów organizacyjnych, nie rzeczywistej zdolności czytania.
 
+## 8. Przekazanie materiału, dostęp i potwierdzenie jego omówienia
+
+AHRQ Tool 12 [8] zwraca uwagę na odrębność posiadania materiału edukacyjnego i rzeczywistego korzystania z niego. Sam odsyłacz nie jest dowodem, że osoba mogła otworzyć zasób, zapoznać się z nim i wyjaśnić wątpliwości. Zespół powinien uwzględniać preferowaną formę, dostęp do technologii i aktualność treści. Preferowana forma nie jest sztywną kategorią zdolności uczenia się i może zmieniać się przy kolejnych kontaktach. Istotne informacje medyczne wymagają omówienia przez właściwego profesjonalistę; materiały i narzędzia multimedialne nie zastępują rozmowy ani decyzji klinicznej. W [stacjach L–M](praktyka.md#stacja-l-status-materiału-i-dostęp) kontrolujemy fikcyjne zapisy o dostarczeniu i dostępności materiałów organizacyjnych.
+
 ## Źródła
 
 1. NICE. [CG138, komunikacja, 1.5.4–1.5.7](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429#page=16), EN.
@@ -80,5 +84,7 @@ Przykładowa karta organizacyjna zawiera cel, termin (lub informację, że jeszc
 6. AHRQ. [Consider Culture, Tool 10](https://www.ahrq.gov/health-literacy/improve/precautions/tool10.html), 3rd ed., EN, przegląd 02.2024, odczyt 29.12.2026. Odsyłacz do oficjalnego opracowania, bez reprodukcji dokumentu.
 
 7. AHRQ. [Assess, Select, and Create Easy-to-Understand Materials, Tool 11](https://www.ahrq.gov/health-literacy/improve/precautions/tool11.html), 3rd ed., EN. Odczyt 29.12.2026; odsyłacz bez reprodukcji dokumentu.
+
+8. AHRQ. [Use Health Education Material Effectively: Tool 12](https://www.ahrq.gov/health-literacy/improve/precautions/tool12.html), 3rd ed., EN, przegląd 02.2024, odczyt 29.12.2026. Odsyłacz bez reprodukcji dokumentu.
 
 Recenzja i Moodle otwarte.
