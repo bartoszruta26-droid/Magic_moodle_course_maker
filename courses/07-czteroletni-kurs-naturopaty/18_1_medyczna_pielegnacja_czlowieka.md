@@ -149,6 +149,27 @@ NICE NG86, pkt 1.4.4–1.4.5 oraz 1.3.11 [9], opisuje elastyczne reagowanie na c
 
 Na 30 fikcyjnych kartach 22 opisują aktualny priorytet, 18 uzgodnioną zmianę, 15 oba. Oba: 50%; tylko priorytet: 7; tylko uzgodnienie: 3; brak obu: 5. To wskaźnik dokumentacyjny, nie miara jakości opieki. W parach przygotuj neutralne streszczenie dwóch kart: co wybrała osoba, co wymaga potwierdzenia, co wykonano, a co pozostaje nieznane. Bez danych rzeczywistych, czynności pielęgnacyjnych i zmian leczenia. H5P pozostaje powiązany.
 
+## 11. Pracownia G – przegląd planu i ciągłość informacji
+
+NICE NG86, pkt 1.3.16–1.3.17 oraz 1.4.10 [10], obejmuje regularny przegląd planu wraz z określeniem sposobu i terminu jego aktualizacji, przygotowanie na sytuacje kryzysowe oraz uporządkowanie wymiany istotnych informacji między usługami. Plan jest aktualnym uzgodnieniem, nie niezmienną deklaracją. Nie należy jednak zastępować planu opieki przypadkową notatką ani samodzielnie ustalać procedur klinicznych. Organizacja przekazywania informacji musi respektować właściwe przepisy, zakres upoważnienia i podział odpowiedzialności. Brytyjskie regulacje przywołane w rekomendacji nie obowiązują automatycznie w Polsce. W pracowni ćwiczymy wyłącznie czytelność syntetycznej dokumentacji.
+
+### Stacja G1. Modelowe karty przeglądu
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| P25 | Plan ma datę utworzenia, ale nie ma daty kolejnego przeglądu. | Oznaczyć brak i wskazać odpowiedzialną rolę. |
+| P26 | Wpis „przegląd zaplanowany” oznaczono jako zakończony. | Rozdzielić plan, potwierdzony termin i wykonanie. |
+| P27 | Przekazano pełną modelową kartotekę mimo potrzeby tylko jednej informacji. | Rozróżnić zakres potrzebnych danych i podstawę udostępnienia. |
+| P28 | Dwie organizacje używają różnych wersji planu. | Rozpoznać rozbieżność, zachować daty, przekazać do właściwej roli. |
+| P29 | W modelu brak danych o ścieżce pomocy na wypadek kryzysu. | Wskazać konieczność uzgodnienia z uprawnionym zespołem. |
+| P30 | Nową potrzebę zgłoszono po przeglądzie. | Zachować aktualny zapis i jego źródło, nie przypisywać go wcześniejszej wersji. |
+
+### Stacja G2. Odbiór planu szkoleniowego
+
+W 24 syntetycznych planach 17 podaje termin przeglądu, 16 wskazuje odpowiedzialną rolę, 12 zawiera oba pola. Oba: 50%; tylko termin: 5; tylko rola: 4; brak obu: 3. Te liczby nie mierzą jakości rzeczywistej opieki. W parach przygotuj dwie metryki tego samego fikcyjnego planu, przed i po zmianie: zapisz datę, co zgłoszono, co ustalono, czego nadal nie wiadomo. Nie kasuj historii na rzecz nowszej notatki. Oceniający sprawdza poprawność statusów, ochronę danych, respektowanie preferencji oraz ustalenie roli odpowiedzialnej. Przy realnym bezpośrednim zagrożeniu pierwszeństwo ma odpowiednia pomoc, nie aktualizacja formularza.
+
+Ćwiczenie nie obejmuje oceny stanu zdrowia ani pielęgnacji na osobach, przekazywania realnych dokumentów lub przygotowania klinicznego planu kryzysowego. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care. 2nd ed. 2025. https://www.who.int/publications/i/item/9789240103726
@@ -164,5 +185,7 @@ Na 30 fikcyjnych kartach 22 opisują aktualny priorytet, 18 uzgodnioną zmianę,
 8. NICE. [NG86, pkt 1.4.6–1.4.8](https://www.nice.org.uk/guidance/ng86/chapter/Recommendations), EN, odczyt 29.12.2026; odsyłacz do oficjalnych rekomendacji dotyczących ciągłości pomocy.
 
 9. NICE. [NG86, 1.4.4–1.4.5 i 1.3.11](https://www.nice.org.uk/guidance/ng86/chapter/Recommendations), EN, odczyt 29.12.2026. Odsyłacz do oficjalnych rekomendacji dotyczących elastyczności wsparcia.
+
+10. NICE. [NG86, 1.3.16–1.3.17 i 1.4.10](https://www.nice.org.uk/guidance/ng86/chapter/Recommendations); [pełna wytyczna, s. 372](https://www.nice.org.uk/guidance/ng86/evidence/full-guidance-pdf-4731854077#page=372), EN, odczyt 29.12.2026. Odsyłacze do oficjalnych rekomendacji.
 
 Źródła sprawdzono 24 i 29.12.2026. **Status:** praktyczny materiał do niezależnej recenzji pielęgniarskiej i medycznej, sprawdzenia lokalnych procedur oraz próbnego importu Moodle.
