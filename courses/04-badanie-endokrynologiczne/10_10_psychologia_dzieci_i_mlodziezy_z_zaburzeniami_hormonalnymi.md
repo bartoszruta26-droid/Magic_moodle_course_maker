@@ -64,6 +64,23 @@ W fikcyjnym tygodniu nastolatek zaplanował cztery spotkania z grupą, odbył tr
 
 Po 0–2 pkt za rozpoznanie potrzeb rozwojowych, sposób komunikowania, poszanowanie autonomii, współpracę i rozpoznanie zagrożenia. Próg 8/10; publiczne ujawnienie danych, obwinianie dziecka lub zmiana leczenia bez kompetencji wymaga powtórzenia. Nie stosujemy tej punktacji do oceniania zdrowia psychicznego dziecka.
 
+## 7.1. Pracownia D. Dobrostan z perspektywy nastolatka i opiekuna
+
+W niemieckim projekcie przekrojowym [6] uczestniczyło 445 nastolatków w wieku 12–18 lat z cukrzycą typu 1 oraz 413 rodziców. Badanie prowadzono w trzech ośrodkach od stycznia 2021 r. do czerwca 2022 r. Wyniki samoopisu i raportów zastępczych rodziców analizowano oddzielnie. W samoopisie 75,5% młodych osób znalazło się w środkowej kategorii jakości życia związanej ze zdrowiem, 11,3% w wysokiej i 13,2% w niskiej. Są to badawcze kategorie kwestionariusza, a nie diagnozy zaburzeń psychicznych. Liczebności rodziców i młodzieży nie określają automatycznie liczby kompletnych par. Związki przekrojowe między dobrostanem a innymi cechami nie przesądzają o kierunku przyczynowym. Uczymy się zachowania różnych perspektyw bez oceniania młodej osoby i bez stosowania kwestionariuszy.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DM1 | 445 i 413 nazwano liczbą 858 par. | Rozdziel liczbę osób i powiązanych par. |
+| DM2 | Relację rodzica przypisano nastolatkowi. | Zachowaj odrębne źródła. |
+| DM3 | Kategorię jakości życia nazwano diagnozą depresji. | Nie utożsamiaj badanych konstruktów. |
+| DM4 | Wynik z okresu pandemii przeniesiono na każdy rok. | Wskaż czas i kontekst badania. |
+| DM5 | Brak odpowiedzi osoby uznano za potwierdzenie opinii opiekuna. | Pozostaw niewiadomą. |
+| DM6 | Wniosek grupowy wykorzystano do zmiany farmakoterapii. | Decyzja kliniczna wymaga kompetentnej oceny. |
+
+W modelowym zestawie 20 par 14 zawiera samoopis, 15 relację opiekuna, 12 oba. Kompletność par: 60%; tylko samoopis: dwie; tylko relacja opiekuna: trzy; żadne: trzy. To wynik audytu kart, nie miara dobrostanu. Sporządź metrykę dwóch wersji wypowiedzi i odnotuj niewiadomą. Nie wykorzystujemy danych rzeczywistych dzieci.
+
+[H5P: cztery pola dobrostanu młodzieży](materialy/10_10_cztery_pola_dobrostanu_mlodziezy.h5p): cztery pola, etapy, animacja GIF, trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty DM1–DM6. Pakiet content-only do pilotażu, bez testu Moodle.
+
 ## 8. Bibliografia (Vancouver)
 
 1. American Thyroid Association. Hypothyroidism in Children and Adolescents. [Materiał](https://www.thyroid.org/hypothyroidism-children-adolescents/).
@@ -71,5 +88,7 @@ Po 0–2 pkt za rozpoznanie potrzeb rozwojowych, sposób komunikowania, poszanow
 3. Rzecznik Praw Pacjenta. Prawo do wyrażenia zgody – pacjent małoletni. [Informacje](https://www.gov.pl/web/rpp/prawo-do-wyrazenia-zgody-pacjent-maloletni2).
 4. Rzecznik Praw Pacjenta. Dziecko u lekarza. [Nawigator](https://nawigatorpacjenta.rpp.gov.pl/nawigator/porady-dla-rodzicow/dziecko-u-lekarza/).
 5. Rzecznik Praw Pacjenta. Prawo pacjenta do informacji. [Informacje](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia).
+
+6. [Health-related quality of life among adolescents with type 1 diabetes since the second wave of the COVID-19 pandemic in Germany](https://pubmed.ncbi.nlm.nih.gov/37967993/), PMID 37967993, [PMC10660822](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660822/), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji kwestionariusza.
 
 Materiał dydaktyczny do niezależnej recenzji pediatrycznej, endokrynologicznej, psychologicznej i prawnej oraz próby importu Moodle.
