@@ -93,6 +93,25 @@ Rozmowa kończy się wskazaniem jednego realnego zadania; przy kolejnej ocenie z
 
 Rubryka zawiera sześć kryteriów od 0 do 2: zakres kompetencji, odtworzenie aktualnego planu, identyfikacja bariery, komunikacja teach-back, poprawne obliczenie i rozpoznanie sytuacji alarmowej. Autorski próg wynosi 10/12 bez błędu krytycznego. Błąd krytyczny to m.in. odroczenie pilnej pomocy, samodzielna modyfikacja leczenia lub ujawnienie danych pacjenta poza uzgodnionym zakresem. Po omówieniu student rozwiązuje inny scenariusz i sporządza krótką notatkę na potrzeby zespołu.
 
+## 8. Pracownia C. Zrozumienie natychmiastowe i utrzymanie wiedzy
+
+W badaniu [6] obejmującym dwa eksperymenty z multimedialnym programem edukacji dotyczącej cukrzycy w pierwszym uczestniczyło 113 dorosłych pacjentów podstawowej opieki, a w drugim 58. Drugi eksperyment dodawał procedurę teach-back po błędnej odpowiedzi. W analizach nie wykazano poprawy utrzymania wiedzy po dwóch tygodniach dzięki dodanej procedurze w tym konkretnym projekcie. Nie oznacza to, że sprawdzanie zrozumienia jest niepotrzebne ani że ma zawsze taki sam efekt. Natychmiastowa odpowiedź, długoterminowe zapamiętanie, możliwość wykonania zadania i stan kliniczny to odrębne wyniki. Nie uczymy się zmieniać zaleceń ani konkretnych procedur medycznych. Analizujemy fikcyjne materiały informacyjne i jakość ich przekazania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| EM1 | 113 i 58 określono jako identyczną grupę w obu porównaniach. | Zachowaj odrębne eksperymenty i mianowniki. |
+| EM2 | Poprawną odpowiedź natychmiast uznano za trwałą wiedzę. | Potrzebny odrębny pomiar w czasie. |
+| EM3 | Brak wykazanej poprawy nazwano dowodem bezwartościowości metody. | Ogranicz wniosek do projektu i badanej miary. |
+| EM4 | Wynik wiedzy nazwano poprawą parametrów hormonalnych. | Rozdziel edukację i wyniki kliniczne. |
+| EM5 | Niepełny zapis uznano za brak chęci współpracy. | Zachowaj niewiadomą bez obwiniania. |
+| EM6 | Zrozumienie materiału edukacyjnego uznano za prawo do zmiany leczenia. | Decyzje należą do właściwego zespołu. |
+
+### Stacja D. Ocena materiału po upływie czasu
+
+W fikcyjnej grupie 20 kart po lekcji 16 ma poprawną odpowiedź, po okresie kontrolnym 13, a 11 oba potwierdzenia. Rozdziel początkowy wynik, utrwalenie i niepełną informację. Oba: 55%; tylko pierwsza: pięć; tylko druga: dwie; żadne: dwie. Przygotuj krótkie neutralne wyjaśnienie zagadnienia organizacyjnego, nie klinicznego. Odbiorcy umożliwiaj zadanie pytania, bez wymogu ujawniania danych. Nie jest to pomiar skuteczności opieki.
+
+[H5P: cztery pola edukacji metabolicznej](h5p/54_01_cztery_pola_edukacji_metabolicznej.h5p) — cztery aktywne pola, wybór etapów, animacja GIF, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: EM1–EM6. Pakiet content-only do pilotażu i testów dostępności.
+
 ## Bibliografia
 
 1. American Diabetes Association Professional Practice Committee. 5. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S95. https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well
@@ -100,5 +119,7 @@ Rubryka zawiera sześć kryteriów od 0 do 2: zakres kompetencji, odtworzenie ak
 3. National Institute for Health and Care Excellence. Thyroid disease: assessment and management. NG145 [Internet]. [dostęp 24.12.2026]. https://www.nice.org.uk/guidance/ng145/chapter/recommendations
 4. American Diabetes Association Professional Practice Committee. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S144. https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic
 5. Endocrine Society. Primary Adrenal Insufficiency Guideline Resources [Internet]. [dostęp 24.12.2026]. https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency
+
+6. [Literacy and retention of information after a multimedia diabetes education program and teach-back](https://pubmed.ncbi.nlm.nih.gov/21951245/), PMID 21951245, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji materiału i kwestionariuszy; recenzja edukacyjna i kliniczna otwarta.
 
 **Status:** opracowanie do niezależnej recenzji medycznej, weryfikacji lokalnych zakresów kompetencji i próbnego importu Moodle. Nie przeprowadzono żadnych świadczeń na pacjentach.
