@@ -138,3 +138,20 @@ Christensen AV i wsp. [DenHeart, Heart 2020;106:140–146](https://heart.bmj.com
 ## Stacja Q. Notatka do zespołu
 
 W fikcyjnym modelu 100 zaproszonych osób 53 odpowiedziały, 47 nie. Brak odpowiedzi nie informuje o ich samotności. Sporządź metrykę źródła, daty i zakresu; odnotuj niewiadome oraz neutralną propozycję rozmowy o preferowanej pomocy. Nie stosujemy kwestionariuszy wobec uczestników ani nie szacujemy ich ryzyka. Obie wersje teorii pozostają nienaruszone; H5P zachowany.
+
+## Stacja R. Kontekst społeczno-ekonomiczny i długość obserwacji
+
+Jensen MT i wsp. [Copenhagen Male Study, Eur Heart J Qual Care Clin Outcomes 2019;5(3):208–217](https://pubmed.ncbi.nlm.nih.gov/30689783/) (EN, odczyt 29.12.2026) opisali obserwację 3346 mężczyzn włączonych w latach 1985–1986. Okres obserwacji obejmował 32,2 roku; analizowano mieszkanie samotnie i cztery kategorie pozycji społeczno-ekonomicznej. Skorygowane HR wynosiły 1,23 (95% CI 1,09–1,39) dla śmiertelności ogólnej i 1,36 (1,13–1,63) dla śmiertelności sercowo-naczyniowej. Autorzy opisali różnice zależnie od pozycji społeczno-ekonomicznej. W analizie wrażliwości wyłączono 274 osoby, które zmarły w pierwszych pięciu latach; oszacowania nie zmieniły się zasadniczo. Taka kontrola nie wyklucza wszystkich czynników zakłócających ani odwróconej przyczynowości. Długi czas badania nie oznacza identycznej sytuacji społecznej każdego uczestnika przez cały okres. Nie można przenosić wyniku na obecne środowisko opieki bez rozważenia zmian kontekstu.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| WP49 | Włączenie w 1985–1986 opisano jako stan społeczny aktualnych pacjentów. | Zachować historyczny kontekst. |
+| WP50 | Mieszkanie samotnie nazwano subiektywnym odczuciem samotności. | Rozdziel konstrukty. |
+| WP51 | HR 1,36 przedstawiono jako wzrost o 36 punktów procentowych. | Rozróżnij względną miarę hazardu i ryzyko. |
+| WP52 | Wynik całej kohorty uznano za identyczny dla wszystkich poziomów pozycji społecznej. | Zachowaj strukturę podgrup i ograniczenia oszacowania. |
+| WP53 | Wyłączenie wczesnych zgonów uznano za dowód przyczynowości. | To analiza wrażliwości, nie eksperyment. |
+| WP54 | Długą obserwację opisano jako aktualizowanie każdej ekspozycji każdego dnia. | Nie dopisywać pomiarów, których nie opisano. |
+
+## Stacja S. Granice wniosku i działania
+
+274/3346 ≈ 8,2% to udział wyłączonych w analizie wrażliwości, nie odsetek osób mieszkających samotnie. Przygotuj dwa zdania o przedmiocie pomiaru, czasie rekrutacji, zakresie populacji i niepewności. Następnie zapisz osobno neutralne pytanie o dobrowolnie wybraną pomoc. Nie gromadzimy realnych danych ekonomicznych ani nie przydzielamy indywidualnego ryzyka. Obie wersje teorii zachowano, H5P pozostaje powiązany. W rzeczywistym nagłym zagrożeniu pomoc 112/999 ma pierwszeństwo przed uzupełnianiem wywiadu.
