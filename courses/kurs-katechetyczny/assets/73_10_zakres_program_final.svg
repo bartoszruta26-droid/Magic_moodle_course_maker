@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-labelledby="title desc">
+<title id="title">Zakres, program, finał i dokument</title>
+<desc id="desc">Z oznacza zakres Mt28, P program przestrzenny Dz1, F finał Dz28 w Rzymie, D odrębne późniejsze dokumenty. Finał nie wyczerpuje zakresu.</desc>
+<rect width="600" height="320" fill="#f3f6fa"/>
+<rect x="10" y="12" width="580" height="296" rx="14" fill="#fff"/>
+<g font-family="sans-serif" fill="#172f47">
+<rect x="22" y="24" width="270" height="122" rx="12" fill="#dbeafe" stroke="#3178aa"/>
+<text x="34" y="53" font-size="24" font-weight="bold">Z • Zakres</text>
+<text x="34" y="83" font-size="17">Mt 28,18–20</text>
+<text x="34" y="112" font-size="15">Powszechność ≠ sprawozdanie</text>
+<rect x="308" y="24" width="270" height="122" rx="12" fill="#fef3c7" stroke="#98600e"/>
+<text x="320" y="53" font-size="24" font-weight="bold">P • Program</text>
+<text x="320" y="83" font-size="17">Dz 1,8</text>
+<text x="320" y="112" font-size="15">Nazwy miejsc ≠ kalendarz</text>
+<rect x="22" y="162" width="270" height="122" rx="12" fill="#dcfce7" stroke="#21753d"/>
+<text x="34" y="191" font-size="24" font-weight="bold">F • Finał</text>
+<text x="34" y="221" font-size="17">Dz 28,30–31</text>
+<text x="34" y="250" font-size="15">Rzym: ostatnia scena księgi</text>
+<rect x="308" y="162" width="270" height="122" rx="12" fill="#ede9fe" stroke="#654ca1"/>
+<text x="320" y="191" font-size="24" font-weight="bold">D • Dokument</text>
+<text x="320" y="221" font-size="17">Ad gentes / Franciszek</text>
+<text x="320" y="250" font-size="15">Odrębne późniejsze źródła</text>
+</g>
+<path d="M22 298H578" stroke="#172f47" stroke-width="3"/>
+</svg>
