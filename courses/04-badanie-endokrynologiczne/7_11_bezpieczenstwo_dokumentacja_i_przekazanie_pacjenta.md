@@ -170,6 +170,21 @@ W K1 należy odróżnić wersję przekazaną od aktualnej; potwierdzenie wcześn
 
 **Dodatkowe obliczenie kontrolne:** w oddzielnym zbiorze czterech pozycji potwierdzono odbiór A, B i C, a przejęcie B i D. Część wspólna obejmuje tylko B. Jeżeli pytamy o udział przejętych wśród trzech odebranych, to wynosi 1/3, a nie 2/3. Jednocześnie D wymaga wyjaśnienia niespójnego zapisu. Nie poprawiamy go przez dopisanie potwierdzenia odbioru bez dowodu. Dane dotyczą jakości dokumentacji, nie skuteczności opieki.
 
+## 7.11.15. Pracownia H: wynik otrzymany po zakończeniu pobytu
+
+Roy i wsp. [8] w prospektywnym badaniu przekazów po wypisie zidentyfikowali 1095 osób, których 2033 wyniki wróciły po zakończeniu pobytu. Z tej liczby 191 wyników (9,4%) oceniono jako potencjalnie wymagające działania. Ankiety dotyczące 155 wyników przyniosły 105 odpowiedzi. Lekarze nie byli wcześniej świadomi 65 wyników z tej grupy. Badacze nie ustalili, czy brak wiedzy o wynikach powodował niekorzystne skutki zdrowotne. Dane dotyczą konkretnego badania szpitalnego, nie są wskaźnikiem obecnej jakości opieki w Polsce ani częstości błędów w diagnostyce endokrynologicznej. W kursie analizujemy wyłącznie znaczenie różnych statusów i mianowników.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PR1 | 2033 wyniki nazwano 2033 pacjentami. | Rozdziel liczbę osób i wyników. |
+| PR2 | Potencjalną potrzebę działania uznano za dowód szkody. | To różne punkty końcowe, szkody nie oceniono. |
+| PR3 | 65 wyników odniesiono do całej grupy 2033. | Wskaż 105 odpowiedzi jako właściwy mianownik tej analizy. |
+| PR4 | Brak odpowiedzi na ankietę uznano za potwierdzenie znajomości wyniku. | Oznacz niewiadomą. |
+| PR5 | Wynik po wypisie automatycznie przypisano osobie odpowiedzialnej. | W modelu zapisz potrzebę weryfikacji odbiorcy i statusu przejęcia. |
+| PR6 | Potwierdzony odbiór nazwano zakończoną oceną kliniczną. | Rozdziel odbiór, przejęcie i rzeczywistą decyzję. |
+
+Rachunek niezważony: 105/155 ≈ 67,7% odpowiedzi względem wysłanych ankiet. Surowe 65/105 ≈ 61,9% opisuje odpowiedzi z brakiem wcześniejszej świadomości; publikacja podaje oszacowanie 61,6% wraz z przedziałem ufności. Nie traktujemy różnicy jako błędu bez wyjaśnienia metody. Uczestnik przygotowuje modelowy rejestr otwartych pozycji z datą, źródłem, odpowiedzialną rolą i statusem. Nie ustalamy pilności konkretnych wyników, nie interpretujemy oznaczeń hormonalnych i nie inicjujemy kontaktu. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia. System Państwowe Ratownictwo Medyczne [Internet; cyt. 4 gru 2026]. [Zasady wezwania pomocy w Polsce](https://www.gov.pl/web/zdrowie/system-panstwowe-ratownictwo-medyczne).
@@ -180,3 +195,5 @@ W K1 należy odróżnić wersję przekazaną od aktualnej; potwierdzenie wcześn
 5. WHO. [Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9). 2019.
 6. FDA. [Biotin interference with troponin lab tests](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference). Dostęp 26.12.2026.
 7. AHRQ. [Health Literacy Universal Precautions Toolkit: Use the Teach-Back Method](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html). Wyd. 3. Dostęp 26.12.2026.
+
+8. Roy CL, Poon EG, Karson AS, et al. Patient safety concerns arising from test results that return after hospital discharge. Ann Intern Med. 2005;143(2):121–128. [PMID 16027454](https://pubmed.ncbi.nlm.nih.gov/16027454/), doi:10.7326/0003-4819-143-2-200507190-00011. EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego.
