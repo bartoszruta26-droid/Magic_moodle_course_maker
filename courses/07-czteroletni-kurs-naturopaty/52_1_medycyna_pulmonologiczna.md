@@ -125,6 +125,25 @@ W modelu 20 osób uzyskało skierowanie, 12 podjęło kontakt organizacyjny, osi
 
 [H5P: cztery pola opieki pulmonologicznej](h5p/52_01_cztery_pola_opieki_pulmonologicznej.h5p) — numerowana klikalna plansza, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Wspólny ponumerowany schemat graficzny, opisy dla tematu; alternatywa w kartach MP1–MP6. Pakiet content-only, renderowanie i import otwarte.
 
+## 8. Pracownia E. Dostęp, obecność i regularność korzystania z opieki
+
+Hayton i wsp. [7] przeanalizowali retrospektywnie dokumentację 711 osób z POChP zaproszonych do rehabilitacji pulmonologicznej. W badaniu odróżniano brak udziału od nieregularnej obecności według przyjętej definicji badawczej. Autorzy opisali 31,8% nieuczestniczących i dalsze 29,1% niespełniających przyjętego kryterium regularności. Nie należy utożsamiać tej definicji z uniwersalnym warunkiem ukończenia programu, a z podanych zaokrąglonych wartości nie odtwarzamy dokładnych liczebności. Analiza wskazywała zależności m.in. z warunkami wsparcia społecznego i cechami stanu zdrowia. Nie jest to dowód, że pojedyncza cecha osoby powoduje brak udziału lub że osoba potrzebuje określonej interwencji.
+
+### Stacja E1. Rozróżnienie barier
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| MP7 | Fikcyjna osoba nie uczestniczyła w pierwszej wizycie, mimo wcześniejszej deklaracji. | Zachować odrębnie deklarację, zaproszenie i faktyczną obecność. |
+| MP8 | Niepełny udział uznano za niepowodzenie kliniczne. | Rozdzielić wskaźnik organizacyjny od wyniku zdrowotnego. |
+| MP9 | Związek statystyczny ze wsparciem społecznym opisano jako indywidualną przyczynę. | Nie wyprowadzać rozstrzygnięcia bez właściwych danych. |
+| MP10 | Brak części zapisów zastąpiono zerem obecności. | Oznaczyć brak; ustalić źródło dokumentu. |
+| MP11 | Nieobecność opisano wyłącznie jako brak motywacji. | Uwzględnić bariery organizacyjne i preferencje bez stygmatyzacji. |
+| MP12 | Kryterium badawcze przeniesiono wprost do regulaminu innego programu. | Sprawdzić cel, definicję oraz warunki właściwego programu. |
+
+### Stacja E2. Rachunek organizacyjny
+
+W fikcyjnej karcie zapisano 24 zaproszenia, 18 osób z potwierdzonym rozpoczęciem oraz 12 osób z potwierdzonym zakończeniem. W tym modelu etapy są zagnieżdżone. Udział rozpoczęcia wynosi 75%, zakończenia wśród rozpoczynających 66,7%, a wśród zaproszonych 50%. Nie są to dane publikacji [7]. Uczestnik tworzy neutralny zapis czterech pól: etap, data, źródło i nierozwiązana bariera. Nie kontaktujemy się z rzeczywistymi osobami, nie wykonujemy prób oddechowych i nie kwalifikujemy do rehabilitacji. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for prevention, diagnosis and management of COPD. 2027 report, v1.1. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
@@ -134,5 +153,7 @@ W modelu 20 osób uzyskało skierowanie, 12 podjęło kontakt organizacyjny, osi
 
 5. [An Evaluation of Factors That Influence Referral to Pulmonary Rehabilitation Programs Among People With COPD](https://pubmed.ncbi.nlm.nih.gov/35032478/), EN, abstrakt badania prospektywnego, odczyt 29.12.2026.
 6. [Lack of perceived benefit and inadequate transport influence uptake and completion of pulmonary rehabilitation in people with chronic obstructive pulmonary disease: a qualitative study](https://pubmed.ncbi.nlm.nih.gov/21843834/), EN, abstrakt badania pierwotnego; odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+7. Hayton C, Clark A, Olive S, et al. Barriers to pulmonary rehabilitation: characteristics that predict patient attendance and adherence. Respir Med. 2013;107(3):401–407. [PMID 23261311](https://pubmed.ncbi.nlm.nih.gov/23261311/), DOI 10.1016/j.rmed.2012.11.016. EN, odczyt 29.12.2026, odsyłacz bez reprodukcji dokumentacji.
 
 Dostęp do źródeł: 23 i 29.12.2026. Wymagana niezależna recenzja pulmonologiczna, rehabilitacyjna i dydaktyczna oraz próbny import Moodle. Rozdział jest pierwszą praktyczną częścią modułu 52, nie wyczerpuje całej medycyny pulmonologicznej.
