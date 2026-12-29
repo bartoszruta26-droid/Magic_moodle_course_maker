@@ -111,6 +111,21 @@ W retrospektywnym opracowaniu doświadczeń jednego ośrodka [8] opisano 59 osó
 
 34/59 ≈ 57,6%; 24/59 ≈ 40,7%; 1/59 ≈ 1,7%. W modelowej karcie zapisz osobno datę pierwszego kontaktu, potwierdzenie kolejnego, aktualny status opieki i ewentualny brak informacji. Oceniający sprawdza poprawność danych, nie zachowanie młodej osoby. H5P pozostaje powiązany.
 
+## 7.4. Pracownia G. Gotowość deklarowana a rzeczywisty przebieg przekazania
+
+Ekbom i wsp. [9] oceniali gotowość do przejścia do opieki dorosłych u młodzieży i młodych dorosłych z wrodzonym przerostem nadnerczy. W grupie 38 osób w wieku 16–35 lat 26 uczestników (około 68%) spełniało przyjęte w badaniu kryterium dobrej gotowości na podstawie zmodyfikowanego kwestionariusza. Jakość życia i deklarowane przestrzeganie leczenia oceniano za pomocą odrębnych narzędzi. Autorzy opisali związki pomiędzy tymi miarami. Nie oznacza to, że gotowość powoduje poprawę jakości życia ani że osoba o wysokiej punktacji na pewno pozostanie w opiece. W porównaniu ze stacją F mamy inne badanie i inne kryterium, dlatego nie odejmujemy odsetków 68% i 57,6% jako wskaźnika utraty kontaktu. Nie stosujemy kwestionariusza badawczego, nie ustalamy progów klinicznych ani dawek leków.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| DM19 | Grupę 16–35 lat opisano jako wyłącznie małoletnich. | Zachowaj rzeczywisty zakres wieku. |
+| DM20 | Kryterium gotowości nazwano potwierdzeniem odbycia wizyty. | Rozdziel samoopis i faktyczne zdarzenie. |
+| DM21 | Związek jakości życia z gotowością nazwano dowodem efektu interwencji. | Nie przypisuj przyczynowości. |
+| DM22 | Pozostałych 12 osób nazwano niezdolnymi do samodzielności. | To kategoria w danym badaniu, nie stała cecha osoby. |
+| DM23 | Wyniki dwóch różnych ośrodków połączono bez uzgodnienia definicji. | Nie utożsamiaj różnych punktów końcowych. |
+| DM24 | Brak odpowiedzi osoby uznano za niechęć do współpracy. | Zachowaj niewiadomą i możliwość dostosowania komunikacji. |
+
+26/38 ≈ 68,4%; w odrębnym fikcyjnym modelu 20 kart obejmuje 12 deklaracji gotowości i 14 potwierdzeń odbycia wizyty, osiem obu. Oba: 40%; tylko deklaracja: cztery; tylko wizyta: sześć; żadne: dwa. To karty dydaktyczne, nie dane badania. Oznacz każde pole z osobnym źródłem i czasem, nie wymuszając deklaracji. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. American Thyroid Association. Hypothyroidism in Children and Adolescents. [Materiał](https://www.thyroid.org/hypothyroidism-children-adolescents/).
@@ -124,5 +139,7 @@ W retrospektywnym opracowaniu doświadczeń jednego ośrodka [8] opisano 59 osó
 7. Lafontaine S, Mok E, Frei J, et al. Associations of Diabetes-related and Health-related Quality of Life With Glycemic Levels in Adolescents With Type 1 Diabetes Preparing to Transition to Adult Care. Can J Diabetes. 2023;47(6):525–531. [PMID 37182591](https://pubmed.ncbi.nlm.nih.gov/37182591/), doi:10.1016/j.jcjd.2023.05.002, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji kwestionariuszy.
 
 8. [Transition from Paediatric to Adult Care in CAH: 20 Years of Experience at a Tertiary Referral Center](https://pubmed.ncbi.nlm.nih.gov/38171370/), PMID 38171370, EN, abstrakt odczytano 29.12.2026. Odsyłacz do analizy organizacji opieki, nie instrukcja kliniczna.
+
+9. Ekbom K, Lajic S, Falhammar H, Nordenström A. Transition Readiness in Adolescents and Young Adults Living With Congenital Adrenal Hyperplasia. Endocr Pract. 2023 Apr. [PMID 36693541](https://pubmed.ncbi.nlm.nih.gov/36693541/), doi:10.1016/j.eprac.2023.01.010, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji kwestionariuszy.
 
 Materiał dydaktyczny do niezależnej recenzji pediatrycznej, endokrynologicznej, psychologicznej i prawnej oraz próby importu Moodle.
