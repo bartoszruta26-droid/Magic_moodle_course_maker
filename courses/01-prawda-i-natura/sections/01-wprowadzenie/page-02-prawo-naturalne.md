@@ -175,6 +175,16 @@ Prowadzący wraca do przypadku błędu w raporcie i dodaje informację, że ucze
 
 W oddawanej pracy wskazuj daty dostępu do dokumentów. Jeśli źródło nie rozstrzyga określonej kwestii, jawnie oznacz brak i nie przypisuj autorowi własnego wniosku.
 
+## 14. Pracownia I. Pomocniczość: między przejęciem zadania a zaniechaniem pomocy
+
+W KKK 1883–1885 [8] zasada pomocniczości odnosi się do relacji między wspólnotami i instytucjami. Szanuje inicjatywę oraz odpowiedzialność mniejszych wspólnot, ale przewiduje wsparcie w razie potrzeby i koordynację w świetle dobra wspólnego. Nie oznacza automatycznie, że każdą sprawę należy pozostawić najniższemu szczeblowi albo że silniejsza instytucja może dowolnie przejąć cudze zadania. To zasada społeczna i moralna; nie rozstrzyga sama o kompetencjach w określonym systemie prawnym.
+
+![Trzy modele: przejęcie bez podstawy, potrzebne wsparcie z zachowaniem odpowiedzialności, zaniechanie pomocy](h5p-01/pomocniczosc_trzy_warianty.svg)
+
+*Rycina autorska; alternatywa tekstowa:* porównaj odebranie zadania, wsparcie jego wykonania i brak koniecznego wsparcia. Ustal fakty i odpowiedzialność, zanim wybierzesz rozwiązanie.
+
+**Warsztat:** fikcyjna grupa umie przygotować informację dla społeczności, ale nie posiada narzędzia do stworzenia wersji dostępnej dla osób korzystających z czytników ekranu. Pierwsza propozycja zakłada odebranie jej całego zadania, druga udostępnienie zasobów i szkolenia, trzecia pozostawienie problemu bez pomocy. Wskaż, czego grupa rzeczywiście potrzebuje, kto może zapewnić wsparcie i co powinno pozostać w jej odpowiedzialności. Nie zakładaj, że wszystkie osoby mają takie same potrzeby. Uczestnik zapisuje argument za jednym wariantem i granicę jego zastosowania. Druga osoba sprawdza, czy argument nie zamienia zasady moralnej w samodzielny nakaz prawny. Nie zmieniono konfiguracji ani pytań H5P.
+
 ## Źródła
 
 1. Tomasz z Akwinu. [Summa theologiae I–II, q. 90–92](https://www.corpusthomisticum.org/sth2090.html); [q. 94](https://www.corpusthomisticum.org/sth2094.html); [q. 95–97](https://www.corpusthomisticum.org/sth2095.html), LA.
@@ -184,5 +194,7 @@ W oddawanej pracy wskazuj daty dostępu do dokumentów. Jeśli źródło nie roz
 5. Międzynarodowa Komisja Teologiczna. [W poszukiwaniu etyki uniwersalnej: nowe spojrzenie na prawo naturalne](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_pl.html), 2009, PL; także EN, CS, RU, KO.
 6. Jan Paweł II. [Evangelium vitae](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html), 43–48, 1995, PL.
 7. Benedykt XVI. [Caritas in veritate](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html), 27–29, 2009, PL.
+
+8. Katechizm Kościoła Katolickiego. [1883–1885, wspólnotowy charakter powołania człowieka](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_1/i_human-vocation.index.html), EN; [ES](https://www.vatican.va/archive/catechism_sp/p3s1c2a1_sp.html). Odczyt 29.12.2026. Parafraza i rycina autorska.
 
 Dostęp 26.12.2026. Materiał rozbudowany, do niezależnej recenzji. Pakiet H5P przygotowany; test importu i renderowania Moodle pozostaje otwarty.
