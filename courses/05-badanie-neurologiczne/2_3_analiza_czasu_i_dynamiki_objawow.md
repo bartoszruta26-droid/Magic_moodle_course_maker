@@ -1460,3 +1460,21 @@ Oblicz nominalną odległość między punktami T1: od 22:30 do północy upływ
 [H5P: oś czasu i niepewność](h5p/02_03_os_czasu.h5p) (640056 B): cztery hotspoty, cztery wybierane etapy infografiki, autorski GIF (4 klatki, 3,2 s, bez zapętlenia), trzy decyzje z objaśnieniami. Alternatywa tekstowa: potwierdź stan wyjściowy i źródło, oddziel odkrycie objawu od jego początku, uruchom pilną pomoc przy objawach alarmowych, przekaż jawnie nieustalone dane. Strukturę pakietu content-only sprawdzono; zgodność z lokalnymi bibliotekami, renderowanie i import do Moodle nie były testowane. Materiał do recenzji klinicznej.
 
 15. American Stroke Association. [Top 10 Things to Know from the 2026 Acute Ischemic Stroke Guideline](https://www.stroke.org/en/about-stroke/types-of-stroke/ischemic-stroke-clots/ais-top-things-to-know), EN, 2026. Odsyłacz sprawdzono 26.12.2026; publiczny dostęp nie jest potwierdzeniem otwartej licencji.
+
+
+## 29. Pracownia porównania zapisu bieżącego i relacji retrospektywnej
+
+We wtórnej analizie danych badania z udziałem 182 osób [16] porównano elektroniczny dziennik bólów głowy z kwestionariuszem retrospektywnym. W czterech ocenianych okresach po 28 dni średnia liczba dni z bólem głowy wynosiła odpowiednio 13,7 w dzienniku i 11,1 w kwestionariuszu. W każdym z tych okresów relacja retrospektywna przedstawiała niższą średnią, a zgodność zależała m.in. od czasu trwania dolegliwości. Nie oznacza to, że każda osoba zaniżyła wynik ani że dziennik jest nieomylnym odniesieniem. Dwa sposoby zbierania informacji nie powinny być traktowane jako wymienne bez sprawdzenia zakresu i definicji. W analizie odróżniamy dzień z objawem od liczby epizodów, a brak wpisu od potwierdzonego braku objawu. Nie diagnozujemy bólu głowy, nie prowadzimy rzeczywistego dziennika i nie podejmujemy decyzji o leczeniu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| TC1 | Średnią 13,7 nazwano liczbą epizodów u konkretnej osoby. | To średnia liczba dni w badaniu. |
+| TC2 | Różnicę 2,6 dni przypisano każdej parze. | Różnica średnich nie określa różnicy indywidualnej. |
+| TC3 | Dwa epizody tego samego dnia zapisano jako dwa dni z objawem. | Rozdziel jednostki. |
+| TC4 | Nieuzupełniony dzień oznaczono jako bezobjawowy. | Zachowaj status nieustalony. |
+| TC5 | Zmianę sposobu zapisu nazwano zmianą stanu zdrowia. | Najpierw sprawdzić porównywalność metody. |
+| TC6 | Obliczenia mają zastąpić pilną reakcję na nagłe objawy. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+13,7 − 11,1 = 2,6 dnia różnicy średnich w konkretnym badaniu. W fikcyjnym modelu 28 pól ma 20 wypełnionych, w tym 12 z odnotowanym zdarzeniem i osiem bez zdarzenia. Nie wolno uznać pozostałych ośmiu pól za dni bez objawu. Zapisz 12/20 jako udział wśród wypełnionych pól i 20/28 jako kompletność. Nie estymuj stanu osoby. H5P pozostaje powiązany.
+
+16. [Comparing prospective headache diary and retrospective four-week headache questionnaire over 20 weeks: Secondary data analysis from a randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/32799667/), PMID 32799667, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji kwestionariusza; recenzja neurologiczna otwarta.
