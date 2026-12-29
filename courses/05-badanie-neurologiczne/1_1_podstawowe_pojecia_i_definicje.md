@@ -1040,6 +1040,25 @@ Zapis „nieznany” jest oznaczeniem danych, których nie ustalono. Nie zastęp
 
 ---
 
+## 18A. Pracownia pojęć ICF: zdolność i wykonanie
+
+WHO [12] w obszarze aktywności i uczestnictwa rozróżnia wykonanie w aktualnym środowisku od zdolności rozpatrywanej w ujednoliconych warunkach. Nie oznacza to, że każdy dokument z poradni automatycznie zawiera pomiar zdolności. Trzeba wiedzieć, jakie warunki przyjęto i czy uwzględniono urządzenia pomocnicze oraz pomoc innej osoby. Zmiana środowiska może wpływać na to, co człowiek faktycznie robi, bez równoczesnej zmiany przyczyny neurologicznej. Pracownia dotyczy analizy dokumentów; nie usuwamy pomocy, nie odtwarzamy prób ani nie nadajemy kwalifikatorów klinicznych na podstawie tych kart.
+
+| Karta | Modelowy materiał | Korekta |
+|---|---|---|
+| ICF1 | Rozmowa odbyła się w gabinecie; zapisano, że odzwierciedla całe życie codzienne. | Zachować kontekst i nie uogólniać. |
+| ICF2 | Osoba zgłasza samodzielny udział w spotkaniu przy odpowiednim wsparciu. | Rozdziel wykonanie i warunki umożliwiające udział. |
+| ICF3 | W opisie brak danych o używanej pomocy. | Oznaczyć niewiadomą, nie przypisywać samodzielności ani zależności. |
+| ICF4 | Różnicę między domem i pracą nazwano dowodem progresji choroby. | Rozpoznać możliwy wpływ środowiska i brak podstaw do przyczynowego wniosku. |
+| ICF5 | Brak codziennej aktywności nazwano brakiem zdolności. | Uwzględnić preferencje, dostęp i odrębny przedmiot oceny. |
+| ICF6 | Wypełnienie formularza uznano za potwierdzenie rozpoznania. | ICF opisuje funkcjonowanie, nie rozstrzyga etiologii. |
+
+W modelu 20 kart 12 opisuje aktualne otoczenie, 10 warunki porównania, sześć oba. Oba: 30%; tylko otoczenie: 6; tylko warunki: 4; brak obu: 4. To kompletność dokumentacji, nie miara sprawności. Wybierz dwie karty i zapisz zakres, źródło, czas, pomoc oraz niewiadome. Nie dokonujemy pomiarów u uczestników.
+
+[Interaktywna mapa H5P](h5p/01_01_zdolnosc_wykonanie_kontekst.h5p) — cztery pola, animacja, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela ICF1–ICF6; do pilotażu i niezależnej recenzji.
+
+---
+
 ## 19. Bibliografia i źródła uzupełniające
 
 Poniższe źródła służą pogłębieniu wiedzy i weryfikacji zasad przedstawionych w rozdziale. Zaleca się korzystanie z aktualnych wydań podręczników oraz bieżących wytycznych właściwych towarzystw naukowych. Linki prowadzą do źródeł pierwotnych lub instytucjonalnych.
@@ -1073,6 +1092,8 @@ Poniższe źródła służą pogłębieniu wiedzy i weryfikacji zasad przedstawi
 
 10. Akademia NFZ. [Objawy udaru mózgu – jak je rozpoznać?](https://akademia.nfz.gov.pl/artykuly/objawy-udaru-mozgu-jak-je-rozpoznac/). Dostęp 26.12.2026.
 11. CDC. [Signs and Symptoms of Stroke](https://www.cdc.gov/stroke/signs-symptoms/). Dostęp 26.12.2026; materiał amerykański, lokalny numer alarmowy w Polsce 112/999.
+
+12. WHO. International Classification of Functioning, Disability and Health, 2001. [ICF, s. 15: capacity i performance](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=19). EN, odczyt 29.12.2026; odsyłacz do źródła, bez reprodukcji skali.
 
 ### Uwagi do korzystania ze źródeł
 
