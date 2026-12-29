@@ -96,6 +96,23 @@ W § 8 ust. 1–2 tekstu jednolitego rozporządzenia [7] wyróżniono oświadcze
 
 W 25 fikcyjnych rekordach 16 ma status oświadczenia dotyczącego informacji, 14 dostępu, dziewięć oba. Oba: 36%; tylko jedno odpowiednio 7 i 5; brak obu: 4. To kompletność modelowego zapisu, nie potwierdzenie prawidłowości prawnej. Sporządź metrykę dwóch kart z rodzajem oświadczenia, źródłem, datą i niewiadomą. H5P pozostaje powiązany.
 
+
+## 1.10.7. Pracownia G. Przejście między kontem dziecka a kontem dorosłego
+
+Portal pacjent.gov.pl [8] opisuje uprawnienia w Internetowym Koncie Pacjenta w zależności od wieku. Od 16. roku życia małoletni może zapoznawać się z treścią swojego konta; nie oznacza to samodzielności we wszystkich decyzjach zdrowotnych. Od pełnoletności zwykły dostęp rodzicielski do konta ustaje, a użytkownik zarządza własnym IKP. Są to informacje o funkcjonalności i dostępie do konta; nie rozstrzygają wszystkich wyjątków dotyczących reprezentacji, zdolności do decyzji czy udostępnienia dokumentacji. Rzecznik Praw Pacjenta [9] rozróżnia ponadto formy dostępu do dokumentacji i uprawnienia osoby upoważnionej. Zespół nie może traktować znajomości danych logowania jako dowodu prawidłowego upoważnienia.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| PD25 | Ukończenie 16 lat potraktowano jako pełną samodzielność zdrowotną. | Rozdzielić możliwość wglądu w IKP od kompetencji do wyrażania zgody. |
+| PD26 | W systemie modelowym pozostaje status dostępu rodzicielskiego sprzed pełnoletności. | Wskazać konieczność weryfikacji aktualnego zakresu. |
+| PD27 | Zapisano, że udostępnienie konta oznacza dostęp do wszystkich dokumentów. | Rozróżnić konto, dokumentację i podstawę prawną. |
+| PD28 | Użytkownik pokazuje dostęp aplikacji na innym urządzeniu. | Nie zastępować tym ustalenia uprawnienia. |
+| PD29 | Rodzic pyta o aktualność dostępu po zmianie sytuacji rodzinnej. | Skierować do właściwych procedur i kompetentnej weryfikacji, nie zakładać wyniku. |
+| PD30 | Brakuje daty aktualizacji statusu w modelowej karcie. | Odnotować brak, nie dopisywać domniemanej daty. |
+
+**Ćwiczenie:** na 30 fikcyjnych rekordów 18 ma aktualny znacznik czasu, 15 podstawę dostępu, a 12 obie informacje. Oba pola: 40%; tylko czas: 6; tylko podstawa: 3; brak obu: 9. To miara kompletności ćwiczenia, nie rozstrzygnięcie o uprawnieniach. Uczestnik przygotowuje neutralną metrykę wersji z datą, źródłem i niewiadomą. Nie logujemy się do IKP i nie wykorzystujemy realnych danych. Zachowano dotychczasową planszę H5P.
+
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo pacjenta do informacji](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia), PL.
@@ -107,5 +124,8 @@ W 25 fikcyjnych rekordach 16 ma status oświadczenia dotyczącego informacji, 14
 6. ELI. [Dz.U. 2026 poz. 1573, akt zmieniający](https://eli.gov.pl/eli/DU/2026/1573/ogl), [tekst](https://eli.gov.pl/api/acts/DU/2026/1573/text.pdf), PL. Odczyt obu 29.12.2026.
 
 7. ELI. [Dz.U. 2026 poz. 1391, § 8, s. 7](https://eli.gov.pl/api/acts/DU/2026/1391/text/O/D20261391.pdf#page=7), PL. [Akt zmieniający, Dz.U. 2026 poz. 1573](https://eli.gov.pl/api/acts/DU/2026/1573/text.pdf), PL. Odczyt 29.12.2026, zakres sprawdzenia: § 8.
+
+8. Centrum e-Zdrowia / pacjent.gov.pl. [Gdzie moje dziecko](https://pacjent.gov.pl/gdzie-moje-dziecko), PL. Informacje o dostępie do IKP zależnie od wieku, odczyt 29.12.2026.
+9. RPP. [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej), PL. Odczyt 29.12.2026.
 
 Recenzja i Moodle otwarte.
