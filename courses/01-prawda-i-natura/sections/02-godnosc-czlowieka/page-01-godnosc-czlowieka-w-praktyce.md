@@ -183,6 +183,10 @@ Pakiet zawiera autorską klikaną infografikę z czterema polami, ręczne porów
 
 **Kryterium zakończenia pracowni:** uczestnik potrafi wskazać konkretną barierę, propozycję działania i sposób sprawdzenia rezultatu bez naruszania prywatności. W sytuacji faktycznego sporu o prawa trzeba skierować sprawę do właściwego specjalisty, nie rozstrzygać jej na podstawie fikcyjnego zadania.
 
+### Sprawdzenie odpowiedzi H5P bez wykluczenia uczestnika
+
+Po wykonaniu trzech pytań zapisz nie tylko literę odpowiedzi, ale także jedno zdanie uzasadnienia. Pierwsze pytanie rozdziela dostęp do treści i udział w dyskusji, drugie samodzielną wypowiedź od wsparcia, a trzecie czas otrzymania informacji od możliwości realnego współdecydowania. Przy każdej błędnej odpowiedzi popraw wniosek w modelowej sytuacji. Sprawdzenie odbywa się także w wersji tekstowej: odpowiednio karty A, D i E z powyższej tabeli. Nie wymagamy dokumentacji medycznej ani ujawniania osobistych potrzeb. Prowadzący ocenia zgodność argumentu z celem zadania, nie tempo ani wybraną formę komunikacji. Test klawiaturą, odczyt ekranu i import Moodle pozostają do wykonania; poprawienie informacji zwrotnej nie jest dowodem dostępności technicznej.
+
 ## Bibliografia i zakres wykorzystania źródeł
 
 1. Dykasteria Nauki Wiary. Deklaracja *Dignitas infinita* o godności człowieka. 2 kwietnia 2024; zwłaszcza nr 7–8. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
