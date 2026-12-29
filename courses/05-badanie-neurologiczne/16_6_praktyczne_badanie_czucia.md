@@ -323,6 +323,21 @@ W każdym przypadku rozróżnij także możliwość występowania innych przyczy
 
 Fikcyjny zestaw pięciu raportów zawiera cztery wyniki czucia ochronnego oraz trzy dodatkowe oceny neurologiczne. Kompletność tych pól wynosi odpowiednio 4/5 = 80% i 3/5 = 60%. Nie można wyznaczyć na podstawie tych liczebności dokładnej liczby osób z kompletnym zestawem obu ocen: trzeba porównać poszczególne wiersze. Braku danych naczyniowych lub skórnych nie zastępuj potwierdzeniem prawidłowego wyniku. Na zakończenie przedstaw krótkie przekazanie: zawartość raportu, ograniczenia i następny krok. Nie proponuj częstotliwości badań lub decyzji terapeutycznych bez właściwego kontekstu klinicznego i uprawnień.
 
+## 16.6.17. Stacja interpretacji trafności w badaniu wieloośrodkowym
+
+Dunker i wsp. [11] uwzględnili 506 osób z cukrzycą, skierowanych do norweskich poradni neurologicznych na ocenę polineuropatii. W tabeli 2 porównali klasyfikację badania monofilamentem z kryteriami Toronto. Spośród 332 osób spełniających kryteria odniesienia 200 miało wynik dodatni; spośród 174 bez tak ustalonego rozpoznania u 142 wynik był ujemny. Czułość wyniosła 0,60, swoistość 0,82, a ujemna wartość predykcyjna 0,52. Wnioski dotyczą wybranej populacji i przyjętej definicji. Nie można utożsamić tego badania diagnostycznej trafności wobec polineuropatii ze sprawdzeniem ryzyka owrzodzenia stopy lub przyczyn dolegliwości danej osoby. Autorzy wskazali ograniczoną użyteczność pojedynczego wyniku w grupie skierowanej do specjalistycznej oceny.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| CZ1 | 200/506 opisano jako czułość. | Użyć odpowiedniego mianownika: 200/332. |
+| CZ2 | 142/174 uznano za ujemną wartość predykcyjną. | To swoistość według przyjętego wzorca. |
+| CZ3 | 132 ujemne wyniki w grupie z rozpoznaniem uznano za brak neuropatii. | Zachować rozbieżność z kryterium odniesienia. |
+| CZ4 | Wynik z poradni specjalistycznej przeniesiono na badania populacyjne. | Rozpoznać selekcję uczestników. |
+| CZ5 | Trafność wobec polineuropatii nazwano trafnością przewidywania owrzodzenia. | Rozdzielić punkty końcowe. |
+| CZ6 | Nowy nagły deficyt ma być oceniany kolejnymi rutynowymi próbami. | W realnym zagrożeniu nie opóźniać właściwej pomocy. |
+
+Przy danych z tabeli 2 oblicz: 200/332 ≈ 60,2%; 142/174 ≈ 81,6%; 142/(142+132) ≈ 51,8%. To trzy różne miary, nie prognozy konkretnej osoby. [H5P: cztery pola opisu czucia](h5p/16_06_cztery_pola_opisu_czucia.h5p) — numerowana infografika, cztery wybierane etapy, animacja GIF, trzy decyzje; alternatywa: karty CZ1–CZ6. Pakiet autorski content-only, renderowanie i recenzja otwarte. Nie wykonujemy żadnych prób na osobach.
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia, Narodowy Fundusz Zdrowia. Niespodziewany udar [Internet]. [Pacjent.gov.pl](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar).
@@ -335,3 +350,4 @@ Fikcyjny zestaw pięciu raportów zawiera cztery wyniki czucia ochronnego oraz t
 8. Heutehaus L, Schuld C, Solinas D, Hensel C, Kämmerer T, Weidner N, et al. Revisiting the examination of sharp/dull discrimination as clinical measure of spinothalamic tract integrity. Front Neurol. 2021;12:677888. [doi:10.3389/fneur.2021.677888](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.677888/full).
 9. Armstrong AJ, Clark JM, Ho DT, Payne CJ, Nolan S, Goodes LM, et al. Achieving assessor accuracy on the International Standards for Neurological Classification of Spinal Cord Injury. Spinal Cord. 2017;55:994–1001. [doi:10.1038/sc.2017.67](https://www.nature.com/articles/sc201767).
 10. American Diabetes Association Professional Practice Committee. 12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [doi:10.2337/dc27-S012](https://doi.org/10.2337/dc27-S012). Dostęp 26.12.2026.
+11. Dunker Ø, Uglem M, Kvaløy MB, et al. Diagnostic accuracy of the 5.07 monofilament test for diabetes polyneuropathy: influence of age, sex, neuropathic pain and neuropathy severity. BMJ Open Diabetes Res Care. 2023;11:e003545. [PMID 37989346](https://pubmed.ncbi.nlm.nih.gov/37989346/), doi:10.1136/bmjdrc-2023-003545. [Pełny tekst, tabela 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660161/), EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji procedury.
