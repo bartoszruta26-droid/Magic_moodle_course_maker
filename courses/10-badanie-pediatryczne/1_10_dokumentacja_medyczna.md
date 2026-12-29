@@ -81,6 +81,21 @@ Tekst jednolity rozporządzenia o dokumentacji medycznej ogłoszony w Dz.U. 2026
 
 W modelu 20 korekt 15 ma oznaczenie autora, 12 datę, 10 oba. Oba: 50%; tylko autor: 5; tylko data: 2; brak obu: 3. To kompletność fikcyjnego audytu, nie prawna kwalifikacja rzeczywistych dokumentów. Uczestnik sporządza neutralną kartę korekty. Nie modyfikujemy realnej dokumentacji. H5P pozostaje powiązany.
 
+## 1.10.6. Pracownia F. Rozdzielność oświadczeń i statusów
+
+W § 8 ust. 1–2 tekstu jednolitego rozporządzenia [7] wyróżniono oświadczenia odnoszące się do udzielania informacji, dostępu do dokumentacji i zgody na świadczenia. Jeżeli złożono je poza IKP, przepis określa miejsce ich odnotowania w dokumentacji indywidualnej wewnętrznej. Podmiot ma też obowiązek poinformować pacjenta o możliwości złożenia takich oświadczeń przez IKP i skutkach. Nie jest to przepis samodzielnie przesądzający, kto w konkretnej sytuacji ma uprawnienie do złożenia oświadczenia za dziecko. Niezbędne jest odrębne rozpatrzenie zasad ustawy, wieku i właściwego statusu osoby. W sprawdzonym akcie zmieniającym Dz.U. 2026 poz. 1573 [6] nie wymieniono § 8. W ćwiczeniu nie tworzymy upoważnień, nie weryfikujemy prawdziwych danych i nie podejmujemy decyzji o udostępnieniu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PD19 | Zgodę na udzielanie informacji potraktowano jako upoważnienie do pełnej dokumentacji. | Rozdzielić rodzaj oświadczenia i jego zakres. |
+| PD20 | W kartę wpisano status zgody na świadczenie na podstawie obecności opiekuna. | Nie zastępować właściwego ustalenia domysłem. |
+| PD21 | Propozycję złożenia oświadczenia w IKP nazwano wykonaniem. | Rozróżnić informację o możliwości i faktyczne oświadczenie. |
+| PD22 | Zmianę preferencji rozmowy utożsamiono z cofnięciem wszystkich upoważnień. | Rozdzielić komunikację i formalne oświadczenia. |
+| PD23 | Brak jednego dokumentu uzupełniono treścią innego. | Zachować niewiadomą i skierować do kompetentnej weryfikacji. |
+| PD24 | Z § 8 wyprowadzono automatyczne uprawnienie każdej osoby towarzyszącej. | Nie wnioskować o reprezentacji na podstawie tego paragrafu. |
+
+W 25 fikcyjnych rekordach 16 ma status oświadczenia dotyczącego informacji, 14 dostępu, dziewięć oba. Oba: 36%; tylko jedno odpowiednio 7 i 5; brak obu: 4. To kompletność modelowego zapisu, nie potwierdzenie prawidłowości prawnej. Sporządź metrykę dwóch kart z rodzajem oświadczenia, źródłem, datą i niewiadomą. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo pacjenta do informacji](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia), PL.
@@ -90,5 +105,7 @@ W modelu 20 korekt 15 ma oznaczenie autora, 12 datę, 10 oba. Oba: 50%; tylko au
 
 5. ELI. [Dz.U. 2026 poz. 1391, tekst jednolity](https://eli.gov.pl/eli/DU/2026/1391/ogl), [§ 4, s. 6](https://eli.gov.pl/api/acts/DU/2026/1391/text/O/D20261391.pdf#page=6), PL.
 6. ELI. [Dz.U. 2026 poz. 1573, akt zmieniający](https://eli.gov.pl/eli/DU/2026/1573/ogl), [tekst](https://eli.gov.pl/api/acts/DU/2026/1573/text.pdf), PL. Odczyt obu 29.12.2026.
+
+7. ELI. [Dz.U. 2026 poz. 1391, § 8, s. 7](https://eli.gov.pl/api/acts/DU/2026/1391/text/O/D20261391.pdf#page=7), PL. [Akt zmieniający, Dz.U. 2026 poz. 1573](https://eli.gov.pl/api/acts/DU/2026/1573/text.pdf), PL. Odczyt 29.12.2026, zakres sprawdzenia: § 8.
 
 Recenzja i Moodle otwarte.
