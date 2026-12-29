@@ -90,11 +90,30 @@ Katechizm w punktach 1934–1938 [3] przedstawia wspólne pochodzenie i powołan
 
 Fikcyjna grupa przygotowała sześć informacji w dostępnym formacie, ale tylko cztery zostały faktycznie przekazane osobom, które o nie poprosiły. 4/6 ≈ 66,7% opisuje wykonanie w tym modelu, nie poziom równości ani wartość ludzi. Uczestnik sporządza kartę korekty: źródło normy, konkretna bariera, uzgodniony sposób działania, status jego wykonania. Niewykonana deklaracja nie jest jeszcze pomocą. Nie zbiera się danych osobowych ani nie ocenia wiary uczestników. H5P pozostaje powiązany.
 
+## 7. Pracownia F. Niezbywalna godność a odpowiedzialność moralna
+
+Deklaracja *Dignitas infinita* nr 21–22 [4] łączy chrześcijańskie powołanie człowieka z działaniem Ducha Świętego oraz rozróżnia niezbywalną godność od sposobu jej wyrażania w wolnych czynach. Postępowanie człowieka może pozostawać sprzeczne z dobrem, lecz nie unicestwia jego osobowej wartości. Prawda o krzywdzie umożliwia nazwanie odpowiedzialności i szukanie sprawiedliwości; nie uprawnia do poniżania, przemocy ani wykluczania z podstawowego szacunku. Zasada ochrony godności nie oznacza tolerowania szkodliwych działań, obowiązku natychmiastowego pojednania ani rezygnacji z odpowiednich środków ochronnych. Weryfikujemy zasadę w fikcyjnych decyzjach, nie oceniamy stanu duszy czy konkretnych przeżyć osób.
+
+| Karta | Fikcyjna sytuacja | Kierunek rozwiązania |
+|---|---|---|
+| G19 | Błąd uczestnika przedstawiono jako utratę jego ludzkiej wartości. | Rozdziel czyn, odpowiedzialność i godność. |
+| G20 | Z poszanowania osoby wyprowadzono zakaz krytyki krzywdzącego działania. | Nazwać działanie i chronić osoby narażone na krzywdę. |
+| G21 | Pomoc dla osoby w trudności uwarunkowano publicznym wyznaniem jej winy. | Nie wymuszać zwierzeń; zachować adekwatną pomoc. |
+| G22 | Przeprosiny uznano za automatyczne przywrócenie zaufania. | Odróżnić deklarację, naprawę i bezpieczną odbudowę relacji. |
+| G23 | Fikcyjna wspólnota myli prawo do ochrony z obowiązkiem pojednania. | Poszanowanie godności obejmuje prawo do bezpieczeństwa. |
+| G24 | Ocenę działania nazwano oceną ostatecznej relacji człowieka z Bogiem. | Nie przypisywać sobie kompetencji przekraczających zakres zadania. |
+
+### Stacja F2. Od zasady do sprawdzalnej korekty
+
+W 18 modelowych kartach 12 oddziela ocenę czynu od godności osoby, 10 określa bezpieczne działanie, siedem oba. Oba: 38,9%; tylko rozróżnienie: pięć; tylko działanie: trzy; żadne: trzy. To wynik dotyczący treści kart. Przygotuj krótkie uzasadnienie na podstawie nr 21–22 i wskaż, jak potwierdzić wykonanie pomocy w fikcyjnym scenariuszu. Nie mierz godności, nie oceniaj sumienia i nie żądaj ujawnienia osobistej historii. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego [1700](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one.html) i [1701–1715](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_1.html), EN, odsyłacze do nauczania.
 2. Dykasteria Nauki Wiary. *Dignitas infinita*, nr 7–9, 15–16 i 18–20, 2024. [PL](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html) · [EN](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_en.html).
 
 3. Katechizm Kościoła Katolickiego. [1934–1938, równość i różnice](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html), EN; [wydanie włoskie](https://www.vatican.va/archive/ccc_it/documents/2663cat473-668.PDF#page=53), IT.
+
+4. Dykasteria Nauki Wiary. [Dignitas infinita, 21–22](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024. Autorskie ćwiczenia i parafraza.
 
 Odczyt 29.12.2026. Nie reprodukowano dokumentów. Recenzja i Moodle pozostają otwarte.
