@@ -130,6 +130,28 @@ Przygotuj trzy robocze komunikaty na papierze, bez publikacji. Oddziel stanowisk
 
 Zastosuj rubrykę: po 0–2 punkty za prawdziwość, kontekst źródła, ochronę godności i prywatności. Maksimum 8 na komunikat, 24 dla trzech prac; 18/24 to 75% punktów. Nie oceniaj przekonań religijnych. W przypadku niezweryfikowanego twierdzenia lub ujawnienia prywatności najpierw popraw materiał, niezależnie od punktacji. Istniejący H5P stanowi uzupełnienie do ćwiczeń.
 
+## 9. Pracownia G. Nadzieja, miłosierdzie i dobrowolność wsparcia
+
+W *Evangelium vitae* 99 [10] Jan Paweł II zwraca się również do kobiet, które doświadczyły aborcji. W katolickim ujęciu moralnym dokument nie zmienia wcześniejszego nauczania, ale wskazuje możliwość przebaczenia, pokoju i nadziei. Uwzględnia złożone okoliczności decyzji i kieruje słowa do osób, które mogą doświadczać cierpienia. W materiale katechetycznym nie wolno z tego wyprowadzać założenia, że każda osoba ma takie samo doświadczenie emocjonalne, wymaga określonej rozmowy lub powinna podzielić się swoją historią. Nauczanie nie jest diagnozą psychologiczną ani medyczną. Proponowanie wsparcia wymaga szacunku dla wolności osoby.
+
+### Stacja G1. Rozpoznawanie funkcji wypowiedzi
+
+| Karta | Fikcyjna sytuacja | Klucz do omówienia |
+|---|---|---|
+| Ż31 | W notatce do zajęć przepisano normę moralną jako ocenę konkretnych uczestników. | Przywrócić ogólny zakres nauczania i nie oceniać indywidualnych sumień. |
+| Ż32 | Komunikat zakłada identyczne przeżycia wszystkich kobiet. | Usunąć generalizację; nie przypisywać innym emocji i potrzeb. |
+| Ż33 | Oferta rozmowy łączy pomoc organizacyjną z wymogiem opowiedzenia historii osobistej. | Oddzielić wsparcie od ujawnienia prywatnej informacji. |
+
+### Stacja G2. Dostępność pomocy i odpowiedzialność
+
+| Karta | Fikcyjna sytuacja | Klucz do omówienia |
+|---|---|---|
+| Ż34 | Osoba odmawia kontaktu duszpasterskiego, ale pyta o profesjonalną pomoc. | Uszanować wybór i nie utrudniać dostępu do właściwego specjalisty. |
+| Ż35 | W modelu zapowiedziano sakrament zamiast zwykłego przekazania informacji. | Rozróżnić role, nie odgrywać sakramentu i nie obiecywać działań innych osób. |
+| Ż36 | Nagłe zagrożenie zdrowia opisano jako problem wymagający najpierw rozmowy religijnej. | W sytuacji faktycznego zagrożenia natychmiast uzyskać właściwą pomoc. |
+
+W arkuszu oceniane są cztery elementy: poprawne przywołanie źródła, nienaruszanie prywatności, wolność wyboru oraz właściwa rola pomocy. Uczestnik opracowuje krótkie fikcyjne ogłoszenie o możliwościach wsparcia. Nie publikuje go, nie kontaktuje się z rzeczywistymi osobami i nie przeprowadza indywidualnej oceny sytuacji. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Katechizm Kościoła Katolickiego, 2270–2275](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.html), EN.
@@ -146,4 +168,6 @@ Zastosuj rubrykę: po 0–2 punkty za prawdziwość, kontekst źródła, ochron�
 
 9. Jan Paweł II. *Evangelium vitae*, nr 98. [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html) · [ES](https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html). Lektura pierwotna: odpowiedzialność za formację i kulturę szacunku dla życia; odsyłacze bez reprodukcji dokumentów. 
 
-Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów. Recenzja i Moodle otwarte.
+10. Jan Paweł II. *Evangelium vitae*, nr 99. [PL, s. 80](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.pdf#page=80), [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html). Lektura pierwotna dotycząca miłosierdzia i nadziei, odczyt 29.12.2026; bez reprodukcji dokumentu.
+
+Odczyt 28–29.12.2026; odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów. Recenzja i Moodle otwarte.
