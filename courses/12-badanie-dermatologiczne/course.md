@@ -150,6 +150,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 6.2.2. Krosta
 - 6.2.3. Bąbel pokrzywkowy
 
+[Teoria](modul-06/06-02/rozdzial.md)
+
 ### 6.3. Zmiany wtórne
 
 - 6.3.1. Łuska i strup
