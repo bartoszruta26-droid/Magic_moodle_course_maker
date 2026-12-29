@@ -47,7 +47,29 @@ Przy ocenie prowadzący przyznaje po dwa punkty za poprawność źródła, uczci
 
 **H5P:** [Cztery pola nadziei uzdrowienia](h5p/61_10_cztery_pola_nadziei_uzdrowienia.h5p), klikalna infografika, ręcznie wybierane etapy, animacja GIF i trzy decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabela NU1–NU6. Pakiet content-only do pilotażu, bez odtwarzania obrzędów.
 
+
+## 5. Pracownia C. Współczucie wobec osoby, a nie interpretacja przyczyny choroby
+
+KKK 1499 [3] przedstawia namaszczenie jako posługę całego Kościoła wobec chorych, powierzanych Chrystusowi cierpiącemu i uwielbionemu. Punkty 1500–1505 [4] mówią o doświadczeniu własnej kruchości, zmaganiu się człowieka z chorobą oraz współczuciu Chrystusa, który odnosi uzdrowienie do całej osoby. Katechizm odróżnia znaki uzdrowienia od ostatecznej przemiany związanej ze zbawieniem. Nie zezwala to na przypisywanie konkretnej choroby karze, brakowi wiary czy osobistemu przewinieniu bez podstawy. Nadzieja chrześcijańska nie jest prognozą kliniczną. Wspólnota może towarzyszyć cierpiącemu z poszanowaniem jego sytuacji, odmowy i potrzeby opieki, a przy prośbie o sakrament skierować sprawę do właściwego duszpasterza. Nie zastępujemy posługi duchownej własnym działaniem ani nie ustalamy kwalifikacji do sakramentu w ćwiczeniu.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź wzorcowa |
+|---|---|---|
+| NU7 | Osoba wyraża gniew i lęk w chorobie. | Przyjąć jej doświadczenie bez oceny wiary. |
+| NU8 | Rozmówca uznaje każde cierpienie za karę za konkretny grzech. | Nie przypisywać nieznanej przyczyny moralnej. |
+| NU9 | Ktoś interpretuje poprawę zdrowia jako potwierdzenie przewagi jednej osoby nad drugą. | Oddziel wdzięczność i nadzieję od oceny ludzi. |
+| NU10 | Osoba nie chce rozmawiać o religii podczas wizyty. | Uszanować decyzję i nie uzależniać pomocy od deklaracji. |
+| NU11 | Rodzina pyta o możliwość sakramentu. | Wskazać właściwego duszpasterza, bez orzekania samodzielnie. |
+| NU12 | W modelu opóźnia się pilną pomoc w oczekiwaniu na modlitwę. | W faktycznym zagrożeniu natychmiast wezwać pomoc. |
+
+### Stacja C2. Odpowiedź bez presji
+
+W 16 modelowych komunikatach 12 zawiera uznanie uczuć, 11 respektuje decyzję osoby, osiem oba. Oba: 50%; tylko uznanie: 4; tylko decyzja: 3; brak obu: 1. Mierzymy kompletność komunikatu, nie łaskę ani wartość wiary. Przygotuj dwie krótkie neutralne odpowiedzi i wskaż granicę roli uczestnika. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. KKK 1520–1523. [The Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN.
 2. KKK 1532. [In Brief](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html), EN. Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
+
+3. KKK 1499. [Article 5: The Anointing of the Sick](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5.html).
+4. KKK 1500–1505. [Foundations in the Economy of Salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.index.html), EN, odczyt 29.12.2026. Odsyłacze bez odtwarzania obrzędów.
