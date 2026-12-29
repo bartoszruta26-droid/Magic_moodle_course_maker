@@ -99,6 +99,21 @@ Moshrif i wsp. [5] w przekrojowej próbie 147 zdrowych osób ocenili 1470 entez.
 
 Rachunek: 113/147 ≈ 76,9% osób z co najmniej jedną cechą; 34 bez takiej cechy według definicji badania. 1470/147 = 10 miejsc na uczestnika w tej strukturze próby. Nie wyprowadzamy odsetka miejsc zmienionych z liczby osób z co najmniej jedną zmianą. Zapisz metrykę źródła i ograniczenie. H5P pozostaje powiązany; nie wykonujemy USG, prób ani oceny uczestników.
 
+## 6.2.9. Warsztat F. Model wieloczynnikowy i historia obciążeń
+
+W odrębnym badaniu przekrojowym Bakirci i wsp. [6] opisali 960 entez u 80 zdrowych uczestników. Wśród ocenianych miejsc najczęściej odnotowano pogrubienie (20,4%) i entezofity (23,1%) w odpowiednich kategoriach cech. W modelu regresji wiek, płeć, BMI i duża aktywność fizyczna wiązały się niezależnie z wynikiem ultrasonograficznej oceny entezitis. Niezależność w modelu oznacza uwzględnienie pozostałych zmiennych w danej analizie, a nie eksperymentalne udowodnienie przyczyny. Badanie nie dostarcza indywidualnych progów rozpoznania ani bezpiecznego obciążenia. Nie wolno także interpretować BMI jako samodzielnego wskaźnika choroby. Porównanie z wcześniejszymi badaniami wymaga uwzględnienia różnic populacji, liczby badanych miejsc i definicji cech.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| EN25 | 23,1% entezofitów opisano jako 23,1% osób z zapaleniem. | Popraw jednostkę i kategorię cechy: odsetek miejsc z entezofitem. |
+| EN26 | Dwa odsetki dodano jako częstość wszystkich zmian. | Nie znamy nakładania się cech, nie sumujemy ich bez danych wspólnych. |
+| EN27 | W modelu wykazano związek aktywności, więc zalecono przerwanie ruchu. | Związek przekrojowy nie jest zaleceniem postępowania. |
+| EN28 | Wynik p = 0,007 nazwano wielkością efektu. | To wartość p w analizie; nie opisuje siły związku ani znaczenia klinicznego. |
+| EN29 | Osobę zaklasyfikowano wyłącznie według BMI. | Zachowaj godność i granicę interpretacji; pojedyncza cecha nie rozstrzyga. |
+| EN30 | W badaniu 960 miejsc nazwano 960 niezależnymi uczestnikami. | 80 uczestników; wielokrotne obserwacje mogą być zależne. |
+
+Rachunek kontrolny: 960/80 = 12 ocenianych miejsc przypadających średnio na uczestnika. W fikcyjnym przykładzie z 100 miejscami pogrubienie opisano w 20, a entezofity w 23; w ośmiu miejscach obie cechy. Łącznie co najmniej jedną odnotowano w 20 + 23 − 8 = 35 miejscach. Liczby fikcyjne nie są rekonstrukcją wyników publikacji. Uczestnik przygotowuje neutralną notatkę o ograniczeniach każdej z cech. Nie wykonujemy badań, nie zalecamy zmian aktywności ani postępowania klinicznego.
+
 ## Źródła
 
 1. NICE. Spondyloarthritis in over 16s: diagnosis and management, NG65. [Rekomendacje 1.1.10–1.1.12](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations). EN, odczyt 29.12.2026.
@@ -109,5 +124,7 @@ Rachunek: 113/147 ≈ 76,9% osób z co najmniej jedną cechą; 34 bez takiej cec
 4. Ultrasound pathology of the entheses in an age and gender stratified sample of healthy adult subjects: a prospective cross-sectional frequency study. Clin Exp Rheumatol. [PMID 30620269](https://pubmed.ncbi.nlm.nih.gov/30620269/). EN, odczyt 29.12.2026; badanie pierwotne, link do publikacji.
 
 5. Moshrif A, Abdel Noor R, Aly H, Mortada M, Hafez A. Aging and entheses: An ultrasonographic probing of degenerative enthesopathy in a cohort of 147 healthy subjects. Int J Rheum Dis. 2022;25(4):481–488. doi:10.1111/1756-185X.14301. [PMID 35124901](https://pubmed.ncbi.nlm.nih.gov/35124901/). EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego.
+
+6. Bakirci S, Solmaz D, Stephenson W, Eder L, Roth J, Aydin SZ. Entheseal Changes in Response to Age, Body Mass Index, and Physical Activity: An Ultrasound Study in Healthy People. J Rheumatol. 2020;47(7):968–972. [PMID 32007938](https://pubmed.ncbi.nlm.nih.gov/32007938/), doi:10.3899/jrheum.190540. EN, odczyt 29.12.2026; odsyłacz do abstraktu badania pierwotnego.
 
 Recenzja kliniczna, lokalne procedury i import Moodle otwarte.
