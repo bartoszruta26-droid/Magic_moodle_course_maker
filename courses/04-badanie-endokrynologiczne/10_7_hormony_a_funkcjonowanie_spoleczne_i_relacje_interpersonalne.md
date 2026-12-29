@@ -106,6 +106,21 @@ Boulton i wsp. [11] w 2026 r. opisali fazę wstępną tego samego badania, przed
 
 Stacja E1: 42/87 ≈ 48,3% według definicji użytej w badaniu. Stacja E2: przygotuj metrykę fazy, jednostki i ograniczenia, bez szkolenia w stosowaniu hormonów, bez testowania dzieci. H5P pozostaje powiązany.
 
+## 9. Warsztat F — dobrowolne wsparcie społeczne i odrębne wyniki
+
+W badaniu FAMS 2.0 [12,13] analizowano wsparcie samoopieki osób z cukrzycą typu 2, z możliwością udziału bliskiego lub znajomego. W publikacjach wynikowych uwzględniono 329 osób z cukrzycą; analizę psychospołeczną uzupełniały wyniki 294 osób wspierających. Autorzy opisali niewielkie efekty w zakresie obciążenia związanego z cukrzycą (d = −0,19) i dobrostanu (d = 0,21) podczas interwencji. W publikacji dotyczącej HbA1c nie wykazano istotnego ogólnego efektu, pomimo wyniku w podgrupie osób ze wsparciem kogoś niemieszkającego wspólnie. Nie są to dwa niezależne badania z odrębnymi próbami: publikacje odnoszą się do FAMS 2.0. Zmiana miary dobrostanu nie oznacza identycznej zmiany glikemii ani gwarancji skuteczności konkretnej formy wsparcia.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| F1 | 329 osób i 294 wspierających opisano jako 623 osoby leczone na cukrzycę. | Rozróżnij populacje i role. |
+| F2 | Wielkość efektu d = 0,21 nazwano poprawą o 21%. | Jest to standaryzowana wielkość efektu, nie odsetek odpowiedzi. |
+| F3 | Poprawę dobrostanu utożsamiono z ogólną poprawą HbA1c. | Zachowaj odrębne punkty końcowe. |
+| F4 | Wynik podgrupy uogólniono na każdego chorego. | Zapisz zakres, definicję podgrupy i niepewność. |
+| F5 | Dwie publikacje opisano jako niezależne powtórzenie badania. | Sprawdź wspólny identyfikator projektu i przepływ uczestników. |
+| F6 | Pomoc bliskiego przedstawiono jako zgodę na stałe monitorowanie osoby. | Wsparcie wymaga poszanowania autonomii i granic. |
+
+Stacja F1: 294/329 ≈ 89,4% jako stosunek liczebności dwóch grup opisanych w publikacji psychospołecznej, nie proporcja osób skutecznie leczonych. Stacja F2: sporządź dwa neutralne streszczenia wyników, osobno dobrostanu i HbA1c. Nie przeprowadzamy interwencji, nie dobieramy leczenia ani nie oceniamy rzeczywistych relacji. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. The herding hormone: oxytocin stimulates in-group conformity. 2012. [PubMed PMID 22991128](https://pubmed.ncbi.nlm.nih.gov/22991128/).
@@ -121,5 +136,8 @@ Stacja E1: 42/87 ≈ 48,3% według definicji użytej w badaniu. Stacja E2: przyg
 
 10. Guastella AJ, Boulton KA, Whitehouse AJO, et al. The effect of oxytocin nasal spray on social interaction in young children with autism: a randomized clinical trial. Mol Psychiatry. 2023;28(2):834–842. [PMID 36302965](https://pubmed.ncbi.nlm.nih.gov/36302965/), DOI 10.1038/s41380-022-01845-8.
 11. Boulton KA, Thapa R, Song YJ, et al. Evaluating placebo responses to intranasal oxytocin in autism: findings from the placebo lead-in phase of a randomised controlled trial. J Child Psychol Psychiatry. 2026;67(7):1085–1094. [PMID 41550040](https://pubmed.ncbi.nlm.nih.gov/41550040/), DOI 10.1111/jcpp.70116. EN, odczyt 29.12.2026; odsyłacze bez reprodukcji formularzy i procedur.
+
+12. Well-being outcomes of a family-focused intervention for persons with type 2 diabetes and support persons: Main, mediated, and subgroup effects from the FAMS 2.0 RCT. [PMID 37742801](https://pubmed.ncbi.nlm.nih.gov/37742801/), EN, odczyt 29.12.2026.
+13. Glycemic outcomes of a family-focused intervention for adults with type 2 diabetes: Main, mediated, and subgroup effects from the FAMS 2.0 RCT. [PMID 37925077](https://pubmed.ncbi.nlm.nih.gov/37925077/), EN, odczyt 29.12.2026; odsyłacze bez reprodukcji protokołu i skal.
 
 Źródła sprawdzone 24.12.2026, uzupełnienie 29.12.2026; konieczna niezależna recenzja endokrynologiczna i psychologiczna.
