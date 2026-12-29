@@ -57,12 +57,31 @@ Art. 5 ust. 1 lit. b–c RODO [3] wymaga związku między konkretnym celem przet
 W 16 modelowych kartach 12 wskazuje cel, 11 bezpieczny kanał, dziewięć oba. Oba: 56,25%; tylko cel: 3; tylko kanał: 2; brak obu: 2. Rozróżnij status udokumentowany i zweryfikowany; kompletna karta nadal może zawierać błąd. Oceniający sprawdza poprawność języka, zakres informacji oraz jawne wskazanie niewiadomej. Nie ocenia zgodności konkretnego świadczeniodawcy z RODO. H5P pozostaje powiązany.
 
 
+## 6. Stacja D. Dane zdrowotne, zgoda i tajemnica zawodowa
+
+W języku angielskim słowo *consent* może dotyczyć zgody na czynność, zgody na przetwarzanie danych albo zgody na określone ujawnienie. W rozumieniu art. 9 RODO dane o zdrowiu należą do szczególnych kategorii danych osobowych. Art. 9 ust. 2 lit. a wymienia wyraźną zgodę na określony cel jako jedną z możliwych przesłanek, z zastrzeżeniem ograniczeń prawnych. Lit. h i ust. 3 dotyczą określonych celów opieki zdrowotnej oraz wymogów związanych z tajemnicą zawodową [4]. Nie należy zamieniać tych pojęć w jeden ogólny formularz zgody. Warunki konkretnego przetwarzania ocenia administrator m.in. z uwzględnieniem art. 6 i 9. Uczestnik ćwiczenia nie ustala samodzielnie podstawy prawnej.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź modelowa EN / PL |
+|---|---|---|
+| CF13 | Termin wizyty i opis choroby pojawiają się w jednym komunikacie. | The appointment time and health information serve different purposes. / Termin wizyty i informacja o zdrowiu służą różnym celom. |
+| CF14 | Osoba zgodziła się porozmawiać po angielsku. | Your language preference does not establish consent to data disclosure. / Preferowany język nie ustanawia zgody na ujawnienie danych. |
+| CF15 | Formularz używa słowa consent bez wskazania przedmiotu. | What exactly does this consent relate to? / Czego dokładnie dotyczy ta zgoda? |
+| CF16 | Niejednoznaczny zapis sugeruje zgodę wyraźną. | We cannot infer explicit consent from this note alone. / Nie możemy wywnioskować wyraźnej zgody z tej jedynej notatki. |
+| CF17 | Tłumaczenie myli tajemnicę zawodową z szyfrowaniem. | Professional secrecy and encryption are distinct safeguards. / Tajemnica zawodowa i szyfrowanie to odrębne zabezpieczenia. |
+| CF18 | Nie ustalono przesłanki prawnej. | Please ask the responsible data protection contact to clarify. / Proszę poprosić osobę odpowiedzialną za ochronę danych o wyjaśnienie. |
+
+### Stacja D2. Redakcja informacji zamiast rozpoznawania podstawy prawnej
+
+W 18 fikcyjnych komunikatach 14 precyzuje przedmiot zgody, 10 wskazuje odbiorcę, osiem oba. Oba: 44,4% (8/18); wyłącznie przedmiot: sześć; wyłącznie odbiorca: dwa; żadne: dwa. Wynik nie dowodzi ważności zgód. W parach przygotujcie dwie wersje zdania: potwierdzenie rozumienia i wskazanie niewiadomej. Oceniający sprawdza poprawność dwujęzyczną, rozdzielenie pojęć oraz to, czy odpowiedź nie deklaruje niepotwierdzonych uprawnień. Korzystajcie wyłącznie z kart modelowych; nie wprowadzajcie danych osobowych do tłumacza.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji), PL.
 2. EUR-Lex. [RODO, art. 5, 9 i 32](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL), PL, 2016. Odczyt obu 29.12.2026, autorskie dialogi; recenzja prawna otwarta.
 
 3. EUR-Lex. [RODO w wersji równoległej EN/PL](https://eur-lex.europa.eu/legal-content/EN-PL/TXT/?uri=CELEX%3A32016R0679), art. 5 i 32, odczyt 29.12.2026. Dialogi autorskie; niezależna weryfikacja prawna otwarta.
+
+4. EUR-Lex. [RODO, art. 9 ust. 1–3, wersja EN](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/), odczyt 29.12.2026; zestawienie PL/EN na podstawie [3]. Dialogi i obliczenia autorskie.
 
 Zastąpiono ogólny szablon zabiegowy materiałem adekwatnym do tytułu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
