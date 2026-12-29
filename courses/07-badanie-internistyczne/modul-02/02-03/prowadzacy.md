@@ -11,3 +11,5 @@ Stacje H–I: po dwa punkty za TK19–TK24, cztery za rachunek i cztery za rozr�
 Stacje J–K: po dwa punkty za TK25–TK30, cztery za rachunek i cztery za odróżnienie czytelności, zrozumiałości i możliwości działania. To autorska rubryka, nie PEMAT.
 
 Stacje L–M: po dwa punkty za TK31–TK36, cztery za rachunek, cztery za oddzielenie przekazania, dostępu i omówienia. Bez oceniania zdolności osób.
+
+Stacje N–O: po dwa punkty za TK37–TK42, cztery za obliczenia i cztery za ochronę poufności oraz rozróżnienie statusu korekty. Bez prowadzenia ankiet na osobach.

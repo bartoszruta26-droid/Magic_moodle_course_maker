@@ -99,3 +99,18 @@ Na 25 modelowych komunikatów 19 spełnia przyjęte kryterium zrozumiałości, 1
 ## Stacja M. Rachunek trzech statusów
 
 W 30 fikcyjnych rekordach 24 opisuje przekazanie materiału, 18 potwierdzony dostęp, 12 jego omówienie; w tym modelu etapy są zagnieżdżone. Dostęp wśród przekazanych: 75%; omówienie wśród dostępnych: 66,7%; omówienie wśród wszystkich: 40%. Liczby opisują modelowy przepływ informacji, nie rozumienie ani wynik opieki. Opracuj korektę dwóch zapisów bez pozyskiwania danych osób.
+
+## Stacja N. Uwaga i status korekty
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TK37 | Brak zwrotu ankiety uznano za pełne zadowolenie. | Zachować brak odpowiedzi. |
+| TK38 | Uwagę o nieczytelnej wersji A przypisano nowszej B. | Ustalić datę i wersję dokumentu. |
+| TK39 | Jedna relacja została nazwana reprezentatywną statystyką. | Rozdzielić doświadczenie i wnioski populacyjne. |
+| TK40 | Zmianę komunikatu uznano za dowód usunięcia bariery. | Oddzielić wprowadzenie zmiany od jej oceny. |
+| TK41 | Zgłoszenie trudności spowodowało ocenę kompetencji odbiorcy. | Oceniać materiał, nie osobę. |
+| TK42 | W zbiorczej informacji zachowano dane umożliwiające identyfikację. | Ustalić potrzebę i chronić poufność. |
+
+## Stacja O. Dwa mianowniki
+
+W 30 fikcyjnych zaproszeniach do oceny tekstu odnotowano 18 odpowiedzi, z czego sześć wskazuje tę samą trudność. Wskaźnik odpowiedzi: 60%; odsetek zgłoszeń tej trudności wśród odpowiedzi: 33,3%. Iloraz 6/30 = 20% odnosi się do zaproszeń, nie oszacowania częstości problemu u wszystkich. Nieznany status pozostałych kart zachowujemy odrębnie. Zaproponuj korektę fikcyjnego materiału i sposób jej oceny na przykładowych dokumentach, nie na rzeczywistych osobach.

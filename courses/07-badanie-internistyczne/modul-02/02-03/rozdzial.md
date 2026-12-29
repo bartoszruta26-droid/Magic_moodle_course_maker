@@ -71,6 +71,10 @@ Przykładowa karta organizacyjna zawiera cel, termin (lub informację, że jeszc
 
 AHRQ Tool 12 [8] zwraca uwagę na odrębność posiadania materiału edukacyjnego i rzeczywistego korzystania z niego. Sam odsyłacz nie jest dowodem, że osoba mogła otworzyć zasób, zapoznać się z nim i wyjaśnić wątpliwości. Zespół powinien uwzględniać preferowaną formę, dostęp do technologii i aktualność treści. Preferowana forma nie jest sztywną kategorią zdolności uczenia się i może zmieniać się przy kolejnych kontaktach. Istotne informacje medyczne wymagają omówienia przez właściwego profesjonalistę; materiały i narzędzia multimedialne nie zastępują rozmowy ani decyzji klinicznej. W [stacjach L–M](praktyka.md#stacja-l-status-materiału-i-dostęp) kontrolujemy fikcyjne zapisy o dostarczeniu i dostępności materiałów organizacyjnych.
 
+## 9. Informacja zwrotna o komunikacie jako element poprawy jakości
+
+AHRQ Tool 17 [9] opisuje wykorzystanie perspektywy pacjentów do rozpoznawania przeszkód organizacyjnych i informacyjnych. Należy odróżnić zebrane uwagi od reprezentatywnej oceny całej populacji oraz wybór rozwiązania od potwierdzenia jego wdrożenia. Dokument podkreśla dobrowolność przekazania opinii, ochronę poufności i zbiorcze wykorzystanie wyników. W praktyce dydaktycznej analizujemy wyłącznie syntetyczne notatki o materiałach organizacyjnych, bez ankietowania rzeczywistych osób. Brak odpowiedzi nie dowodzi ani zadowolenia, ani niezadowolenia. Uwaga dotycząca jednej wersji komunikatu powinna być powiązana z jej datą, aby po poprawie nie tworzyć pozoru zweryfikowanej skuteczności. [Stacje N–O](praktyka.md#stacja-n-uwaga-i-status-korekty) uczą takiego rozróżnienia.
+
 ## Źródła
 
 1. NICE. [CG138, komunikacja, 1.5.4–1.5.7](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429#page=16), EN.
@@ -86,5 +90,7 @@ AHRQ Tool 12 [8] zwraca uwagę na odrębność posiadania materiału edukacyjneg
 7. AHRQ. [Assess, Select, and Create Easy-to-Understand Materials, Tool 11](https://www.ahrq.gov/health-literacy/improve/precautions/tool11.html), 3rd ed., EN. Odczyt 29.12.2026; odsyłacz bez reprodukcji dokumentu.
 
 8. AHRQ. [Use Health Education Material Effectively: Tool 12](https://www.ahrq.gov/health-literacy/improve/precautions/tool12.html), 3rd ed., EN, przegląd 02.2024, odczyt 29.12.2026. Odsyłacz bez reprodukcji dokumentu.
+
+9. AHRQ. [Get Patient Feedback: Tool 17](https://www.ahrq.gov/health-literacy/improve/precautions/tool17.html), 3rd ed., EN, przegląd 05.2024, odczyt 29.12.2026; odsyłacz bez reprodukcji formularzy.
 
 Recenzja i Moodle otwarte.
