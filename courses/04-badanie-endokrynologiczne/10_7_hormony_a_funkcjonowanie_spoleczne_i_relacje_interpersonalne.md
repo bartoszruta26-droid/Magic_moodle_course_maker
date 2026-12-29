@@ -72,6 +72,23 @@ Przykładowa kontrola: jeżeli zaplanowano pięć spotkań, ale odbyły się trz
 
 Poprawność oceny dowodów 0–3, wieloczynnikowe rozumowanie 0–3, poszanowanie prywatności i brak stygmatyzacji 0–2, właściwa droga pomocy 0–2. Próg 8/10. Zalecanie manipulacji hormonalnej lub odstawienia leczenia, ignorowanie zagrożenia i deterministyczne osądy wymagają poprawy niezależnie od wyniku.
 
+## 7. Warsztat D – porównanie wyniku grupowego z narracją o hormonie
+
+Sikich i wsp. (2021) przedstawili randomizowane badanie kontrolowane placebo u dzieci i młodzieży autystycznej. Losowo przydzielono 290 osób: 146 do grupy interwencji i 144 do kontrolnej. Analiza głównego punktu końcowego (ABC-mSW) objęła odpowiednio 139 i 138 uczestników, którzy mieli pomiar wyjściowy i co najmniej jeden późniejszy. Po 24 tygodniach model oszacował zmiany −3,7 oraz −3,5 punktu; różnicę −0,2 (95% CI od −1,5 do 1,0; p=0,61) [9, tabela 2]. Wynik nie wykazał istotnej przewagi na tej mierze. Nie jest to ocena wartości, zdolności do tworzenia relacji ani potrzeb którejkolwiek osoby autystycznej.
+
+| Karta | Zadanie | Odpowiedź modelowa |
+|---|---|---|
+| D1 | Oblicz liczbę analizowanych osób. | 139 + 138 = 277; 13 przydzielonych nie weszło do tej analizy. |
+| D2 | Oszacuj udział populacji analizowanej w losowanej. | 277/290 = 95,5%; nie jest to odsetek odpowiedzi na interwencję. |
+| D3 | Odejmij zmiany grupowe. | −3,7 − (−3,5) = −0,2 punktu; nie używaj wartości bez wspólnej skali. |
+| D4 | Oceń przedział różnicy. | Obejmuje zero; brak wykazanej przewagi nie dowodzi dokładnej równoważności. |
+| D5 | Nagłówek ogłasza „hormon poprawia więzi”, ponieważ wynik jednej grupy zmienił się. | Zmiana wystąpiła również w kontroli; punkt końcowy nie mierzy trwałości więzi. |
+| D6 | Redaktor nazywa dodatkową skalę dowodem rozstrzygającym. | Sprawdź jej rolę i korektę wielokrotnych porównań; w tym badaniu nie zaplanowano takiej korekty dla wyników dodatkowych. |
+
+Stacja pierwsza: odtworzenie mianowników i wielkości efektu z tabeli publikacji. Stacja druga: redakcja nagłówka i krótkiego, niestygmatyzującego komunikatu z ograniczeniami. Ocena obejmuje liczby, rozróżnienie zmiany od porównania oraz uczciwy zakres wniosku. Nie stosuje się skali do badania uczestników kursu, nie przeprowadza interwencji hormonalnych ani nie zaleca leczenia.
+
+**Interakcja:** [Zmiana a różnica między grupami (.h5p)](h5p/10_07_zmiana_a_roznica.h5p). Cztery hotspoty, cztery slajdy, animacja GIF i trzy zadania z wyjaśnieniami. Autorski schemat numeryczny ponownie wykorzystany; alternatywa tekstowa zawiera wszystkie etapy. Renderowanie i dostępność pozostają do sprawdzenia w Moodle.
+
 ## Bibliografia
 
 1. The herding hormone: oxytocin stimulates in-group conformity. 2012. [PubMed PMID 22991128](https://pubmed.ncbi.nlm.nih.gov/22991128/).
@@ -83,4 +100,6 @@ Poprawność oceny dowodów 0–3, wieloczynnikowe rozumowanie 0–3, poszanowan
 7. ESHRE. Routine psychosocial care in infertility and medically assisted reproduction. [Wytyczne ESHRE](https://www.eshre.eu/guidelines-and-legal/guidelines/psychosocial-care-guideline.aspx).
 8. Pacjent.gov.pl. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
 
-Źródła sprawdzone 24.12.2026; konieczna niezależna recenzja endokrynologiczna i psychologiczna.
+9. Sikich L, Kolevzon A, King BH, et al. Intranasal Oxytocin in Children and Adolescents with Autism Spectrum Disorder. N Engl J Med. 2021;385(16):1462–1473. [DOI](https://doi.org/10.1056/NEJMoa2103583), [PMC9701092](https://pmc.ncbi.nlm.nih.gov/articles/PMC9701092/), tabela 2, EN. Odsyłacz do artykułu, sprawdzono 29.12.2026.
+
+Źródła sprawdzone 24.12.2026, uzupełnienie 29.12.2026; konieczna niezależna recenzja endokrynologiczna i psychologiczna.

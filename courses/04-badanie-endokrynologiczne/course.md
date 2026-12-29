@@ -1462,6 +1462,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Granice kompetencji i wskazania do psychoterapii specjalistycznej
 
 ### 10.7. Hormony a funkcjonowanie społeczne i relacje interpersonalne
+- [Rozdział i analiza wyników grupowych](10_7_hormony_a_funkcjonowanie_spoleczne_i_relacje_interpersonalne.md)
+- [H5P: zmiana a różnica między grupami](h5p/10_07_zmiana_a_roznica.h5p)
 - Hormonalne korelaty więzi i zachowań społecznych
 - Oksytocyna i wazopresyna
 - Testosteron, zachowania społeczne i kontekst sytuacyjny
