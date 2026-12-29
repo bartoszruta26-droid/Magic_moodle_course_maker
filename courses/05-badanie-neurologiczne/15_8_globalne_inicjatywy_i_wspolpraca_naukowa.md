@@ -1659,3 +1659,29 @@ Najważniejsze zasady praktyczne:
 - [AOTMiT – AGREE II](https://www.aotm.gov.pl/en/clinical-recommendations/tools/agree-ii/) – narzędzie oceny jakości wytycznych.
 
 **Uwaga dotycząca aktualizacji:** przed wykorzystaniem dokumentów do decyzji klinicznych, badawczych lub zakupowych należy sprawdzić aktualną wersję, datę obowiązywania, jurysdykcję i ewentualne komunikaty o zmianach. Szczególnie dotyczy to wytycznych klinicznych, list leków, zasad badań klinicznych i wdrażania EHDS.
+
+## 28. Pracownia przejrzystości współpracy badawczej
+
+WHO w wytycznej z 2024 r. dotyczącej dobrych praktyk badań klinicznych [37] omawia rejestrację, terminowe udostępnianie wyników niezależnie od kierunku oraz współudział społeczności i uczestników. Wspólne stanowisko dotyczące wzmacniania badań klinicznych [38] wskazuje dążenie do publikacji w ciągu 12 miesięcy od zakończenia głównej części badania, z informacjami umożliwiającymi identyfikację rejestru, analizę wyników i bezpieczną dostępność danych. Należy odróżniać zalecenie terminowego raportowania od obowiązków prawnych właściwych danej jurysdykcji. Wcześniejszy dokument WHO [39] rozróżnia zgłoszenie głównych wyników do publikacji i udostępnienie wyników w rejestrze. Uniwersalna przejrzystość nie oznacza prawa do otwartego publikowania danych osobowych.
+
+### Sześć kart fikcyjnych rejestrów
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| WB1 | Przed rekrutacją przygotowano projekt protokołu, ale brak identyfikatora rejestru. | Odróżnij przygotowanie od potwierdzonej rejestracji. |
+| WB2 | Zakończenie głównej części badania i zakończenie obserwacji późnej mają różne daty. | Zachowaj oba znaczenia i właściwą podstawę terminu. |
+| WB3 | Przyjęcie artykułu uznano za potwierdzenie wpisu w rejestrze. | Sprawdź odrębne ślady publikacji i rejestru. |
+| WB4 | Wynik niejednoznaczny pominięto z powodu interesu zespołu. | Wskaż zobowiązanie etyczne do rzetelnej dostępności wyników. |
+| WB5 | Deklarację dostępności danych uznano za zgodę na publikację dokumentów osób. | Odróżnij warunki udostępniania od prawa do ujawnienia danych. |
+| WB6 | Cel 12 miesięcy opisano jako identyczny ustawowy termin we wszystkich krajach. | Sprawdź status źródła, definicję daty i właściwą jurysdykcję. |
+
+W modelowym rejestrze 18 zakończonych projektów, 12 ma podsumowanie, 10 publikację lub jej potwierdzony status, osiem oba. Oba: 44,4%; tylko podsumowanie: 4; tylko publikacja/status: 2; brak obu: 4. To miernik kompletności dokumentacji, nie skuteczności badań. Nie rejestrujemy rzeczywistych badań ani nie udostępniamy danych.
+
+[H5P: cztery pola przejrzystości badań](h5p/15_08_cztery_pola_przejrzystosci_badan.h5p) — numerowana klikalna plansza, cztery etapy, GIF 3,2 s i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa: sześć kart WB1–WB6. Autorski wspólny szablon graficzny, pakiet content-only; renderowanie i Moodle otwarte.
+
+Źródła uzupełniające (29.12.2026):
+37. WHO. [Guidance for best practices for clinical trials](https://www.who.int/publications/i/item/9789240097711), 2024, [s. PDF 37](https://iris.who.int/bitstream/handle/10665/378782/9789240097711-eng.pdf#page=37), EN; CC BY-NC-SA 3.0 IGO, wyłącznie odsyłacz.
+38. WHO i partnerzy. [Joint statement on strengthening clinical trials](https://cdn.who.int/media/docs/default-source/research-for-health/joint-statement-on-strengthening-clinical-trials-2025.pdf#page=2), EN, publikacja wyników, identyfikator i zasady dostępności danych.
+39. WHO. [Statement on public disclosure of clinical trial results](https://cdn.who.int/media/docs/default-source/medicines/regulatory-updates/who_statement_results_reporting_clinical_trials.pdf#page=2), 2015, EN, odsyłacz bez reprodukcji dokumentu.
+
+Recenzja metodologiczna i prawna, pilotaż Moodle pozostają otwarte.
