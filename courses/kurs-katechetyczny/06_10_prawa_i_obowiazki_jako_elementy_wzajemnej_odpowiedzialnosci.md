@@ -97,6 +97,23 @@ Katechizm Kościoła Katolickiego w punktach 1929–1933 [6] wiąże sprawiedliw
 
 W modelowym sporze osoba A krytykuje niedostępną salę spotkania. Odpowiedź błędna: zakwestionowanie jej lojalności. Odpowiedź poprawna: uznanie zgłoszonej przeszkody, ustalenie możliwości naprawy i przekazanie informacji o dalszym kontakcie. Sformułuj własne dwa zdania bez przypisywania rozmówcy intencji. W 20 kartach 15 zawiera opis problemu, 13 możliwą odpowiedź, dziesięć oba pola; kompletność 50%. Nie ocenia to wiary, godności ani sumienia osoby. H5P pozostaje powiązany.
 
+## 8. Pracownia H. Równa godność i różne zadania we wspólnocie
+
+Katechizm w nr 1934–1938 [7] uzasadnia równą godność ludzi ich wspólnym pochodzeniem i powołaniem w Chrystusie. Jednocześnie rozpoznaje różnice wieku, możliwości, warunków życia i otrzymanych uzdolnień. Zróżnicowanie zdolności może stwarzać okazję do wzajemnej pomocy, ale nie usprawiedliwia dyskryminacji ani uznania nadmiernych nierówności za stan pożądany. W praktycznej pracy grupy należy odróżnić równe prawo do szacunku od przydzielenia identycznych obowiązków bez uwzględnienia możliwości. Rola powierzona osobie nie jest miarą jej godności. Oceniając sprawiedliwy podział zadań, uwzględniamy rzeczywiste potrzeby, kompetencje, bezpieczeństwo oraz zakres uzgodnionego zobowiązania. Nie rozstrzygamy indywidualnych spraw prawnych i nie wymagamy ujawnienia prywatnej sytuacji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| SO13 | Obowiązek dostarczenia materiałów w jednej formie uznano za równe traktowanie. | Sprawdź dostępność i równoważne formaty. |
+| SO14 | Najsprawniejszemu wolontariuszowi przypisano większą godność. | Odróżnij zdolność i wartość osoby. |
+| SO15 | Udział w zadaniu uzależniono od języka pochodzenia. | Rozpoznaj rzeczywiste kryteria zadania, unikaj arbitralnej dyskryminacji. |
+| SO16 | Pomoc nazwano obowiązkiem posłuszeństwa darczyńcy. | Nie utożsamiaj wsparcia z władzą nad osobą. |
+| SO17 | Z różnorodności uzdolnień wyprowadzono usprawiedliwienie każdej nierówności. | Rozdziel różnice od niesprawiedliwych warunków. |
+| SO18 | Nieuzgodnioną rolę wpisano jako wykonany obowiązek. | Zachowaj status i możliwość wyjaśnienia. |
+
+### Stacja I. Uzgodnienie zakresów
+
+W fikcyjnym modelu 20 kart zadań 14 wskazuje dobrowolny zakres, 13 dostępny sposób wykonania, dziewięć oba. Oba: 45%; tylko zakres: pięć; tylko sposób: cztery; żadne: dwie. Przygotuj dwie alternatywy organizacyjne uwzględniające możliwości osób; nie traktuj kompletności karty jako miary wiary lub moralności. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Katechizm Kościoła Katolickiego. Dobro wspólne, 1905–1912. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
@@ -108,4 +125,6 @@ W modelowym sporze osoba A krytykuje niedostępną salę spotkania. Odpowiedź b
 
 6. KKK 1929–1933. [Respect for the human person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), EN, odczyt 29.12.2026. Karty autorskie; niezależna recenzja teologiczna i prawna otwarta.
 
-Dostęp: 24.12.2026. Wymagane niezależna recenzja, dalsza rozbudowa do standardu pełnej lekcji i próba importu Moodle.
+7. KKK 1934–1938. [Equality and differences among men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html), EN; [LA](https://www.vatican.va/archive/catechism_lt/p3s1c2a3_lt.htm), odczyt 30.12.2026. Parafraza i karty autorskie.
+
+Dostęp: 24, 29 i 30.12.2026. Wymagane niezależna recenzja, dalsza rozbudowa do standardu pełnej lekcji i próba importu Moodle.
