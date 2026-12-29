@@ -52,6 +52,25 @@ W 16 kartach wymagań 12 wskazuje źródło, 10 datę sprawdzenia, osiem oba. Ob
 
 [H5P: cztery pola wymagań sanitarnych](01_02_07_cztery_pola_wymagan_sanitarnych.h5p) — numerowana klikalna plansza, cztery wybierane etapy, animacja GIF 3,2 s i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa: tabela i karty PS1–PS6. Wspólny ponumerowany autorski szablon, pakiet content-only; renderowanie i import otwarte.
 
+## 5. Pracownia D. Zakres wymagań dla zakładu rehabilitacji leczniczej
+
+W tekście jednolitym rozporządzenia [2] § 8 odsyła do załącznika nr 6 dla zakładu rehabilitacji leczniczej będącego zakładem leczniczym. Załącznik określa dostępność pomieszczeń, odrębność sali kinezyterapii oraz wymagania sanitarne. W pkt 4 rozróżnia pomieszczenie higieniczno-sanitarne dostępne dla osób z niepełnosprawnościami i dodatkowe wyposażenie w natrysk wymagane w przypadku świadczeń stacjonarnych i całodobowych. Nie przenosimy tej szczególnej przesłanki na każdy gabinet masażu. W § 25 ust. 1–2 przewidziano wydzielone miejsca dla czystej i brudnej bielizny oraz odpadów, przy czym wyjątek dotyczący praktyki zawodowej odnosi się do umiejscowienia tych wydzielonych miejsc, a nie do zniesienia całego obowiązku wydzielenia. § 30 ust. 3 zawiera wyjątki od określonych wymagań dla podłóg i połączeń ścian z podłogami, między innymi dla sal kinezyterapii. Nie są to zwolnienia z całości przepisów sanitarnych.
+
+### Stacja D1. Sześć dokumentów do klasyfikacji
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PS7 | Załącznik nr 6 zastosowano bez ustalenia statusu zakładu. | Najpierw sprawdzić podstawę § 8. |
+| PS8 | Wymóg natrysku z pkt 4 potraktowano jako bezwarunkowy dla usług ambulatoryjnych. | Rozpoznać wskazaną w przepisie przesłankę; sprawdzić inne właściwe przepisy. |
+| PS9 | Wyjątek dotyczący praktyki zawodowej odczytano jako brak potrzeby wydzielania miejsc. | Odróżnić § 25 ust. 1 i ust. 2. |
+| PS10 | Wyjątek dotyczący sali kinezyterapii uznano za całkowite zwolnienie z higieny. | Określić zakres § 30 ust. 3. |
+| PS11 | Plan pomieszczenia przyjęto jako dowód wykonania adaptacji. | Rozdzielić projekt, wykonanie i ocenę. |
+| PS12 | Uchylony tekst z 2012 r. wykorzystano zamiast rozporządzenia z 2019 r. | Sprawdzić § 43 i aktualny tekst. |
+
+### Stacja D2. Dowód spełnienia wymagania
+
+W modelowych kartach określ podmiot, jednostkę redakcyjną, warunek stosowania oraz dokument potwierdzający stan faktyczny. Nie projektujemy instalacji, nie mierzymy pomieszczeń i nie składamy wniosków. ELI dla aktu Dz.U. 2019 poz. 595 wskazuje jedną nowelizację, włączoną do tekstu jednolitego z 2022 r. [6]. Pełny audyt pozostałych przepisów wymaga niezależnej recenzji. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o działalności leczniczej, Dz.U. 2026 poz. 156, art. 22](https://eli.gov.pl/eli/DU/2026/156/ogl), PL, tekst jednolity; sprawdzić dalsze zmiany przed zastosowaniem.
@@ -59,6 +78,8 @@ W 16 kartach wymagań 12 wskazuje źródło, 10 datę sprawdzenia, osiem oba. Ob
 3. [Ustawa o zapobieganiu i zwalczaniu zakażeń, Dz.U. 2025 poz. 1675, art. 16 i 22](https://eli.gov.pl/api/acts/DU/2025/1675/text/O/D20251675.pdf), PL; sprawdzić dalsze zmiany.
 4. [Rozporządzenie z 17.02.2004, Dz.U. 2004 poz. 273 — akt nieobowiązujący](https://eli.gov.pl/eli/DU/2004/273/ogl), PL.
 5. [PSSE Kraków — najczęściej zadawane pytania](https://www.gov.pl/web/psse-krakow/iv---najczesciej-zadawane-pytania-dotyczace-wody-do-picia-basenow-zakladow-fryzjerskich-kosmetycznych-hoteli), PL, pomocnicza informacja urzędu.
+
+6. [ELI — rozporządzenie Dz.U. 2019 poz. 595](https://eli.gov.pl/eli/DU/2019/595/ogl), metryka aktu; [tekst jednolity, § 8, 25, 30, 43 i załącznik nr 6](https://eli.gov.pl/api/acts/DU/2022/402/text.html), PL, odczyt 29.12.2026. Odsyłacze do urzędowych tekstów.
 
 Odczyt 29.12.2026. Cel 2500–3500 słów; pełny audyt zmian przepisów, recenzja prawna i sanitarna oraz test Moodle pozostają otwarte.
 
