@@ -125,6 +125,29 @@ Art. 13 RODO [7] określa obowiązek informacyjny administratora w sytuacji, gdy
 
 W 20 fikcyjnych tekstach 15 wskazuje administratora, 14 określa cel, a 11 oba pola. Oba: 55%; tylko administrator: cztery; tylko cel: trzy; żadne: dwa. Wynik nie dowodzi kompletności obowiązku informacyjnego. Przygotuj dwie wersje językowe jednego fragmentu i zaznacz brakujące fakty. Nie wprowadzaj rzeczywistych danych do translatora. H5P pozostaje powiązany.
 
+## 10. Stacja H. Pochodzenie informacji i terminy komunikowania
+
+Artykuł 14 RODO [8] dotyczy informacji w sytuacji, w której danych nie pozyskano bezpośrednio od osoby. W ustępach 1–2 wymieniono m.in. odpowiednie informacje o kategoriach danych oraz ich źródle. Ustęp 3 określa okoliczności i czas przekazania informacji, a ustęp 5 wyjątki przewidziane prawem. W języku zawodowym wyrażenie *source of personal data* oznacza pochodzenie danych, niekoniecznie osobę, która później odczytała plik. *First communication* i *first disclosure* opisują różne zdarzenia. W ćwiczeniu nie tworzymy automatycznej reguły terminów dla każdej placówki; osoba odpowiedzialna ustala, które przepisy dotyczą danego przetwarzania. Nie deklarujemy posiadania uprawnienia na podstawie samego dostępu technicznego.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa EN / PL |
+|---|---|---|
+| CF37 | Dane pochodzą z innego dokumentu niż relacja osoby. | Record the source of the information. / Odnotuj źródło informacji. |
+| CF38 | Nie ustalono, jakie kategorie danych zebrano. | The categories of data need clarification. / Kategorie danych wymagają wyjaśnienia. |
+| CF39 | Datę uzyskania danych uznano za datę powiadomienia. | Acquisition and notification are distinct events. / Pozyskanie i powiadomienie to odrębne zdarzenia. |
+| CF40 | Zaplanowane ujawnienie nazwano już wykonanym. | Disclosure has not yet been confirmed. / Ujawnienie nie zostało jeszcze potwierdzone. |
+| CF41 | W tłumaczeniu pominięto warunek wyjątku. | Retain the condition and request legal clarification. / Zachowaj warunek i poproś o wyjaśnienie prawne. |
+| CF42 | Nieustalony odbiorca został nazwany uprawnionym. | The recipient's authority is not established. / Uprawnienie odbiorcy nie zostało ustalone. |
+
+### Stacja H2. Fikcyjna oś czasu
+
+Dane w modelu zapisano 4 marca, informację przygotowano 6 marca, przekazanie odnotowano 8 marca. Między przygotowaniem a odnotowanym przekazaniem upłynęły dwa dni. To rachunek organizacyjny, nie stwierdzenie prawidłowości terminu prawnego. W wersji EN użyj *prepared on* dla przygotowania, a *delivered on* wyłącznie jeżeli przekazanie potwierdzono. Dla każdej daty wskaż źródło, status i ewentualną niewiadomą.
+
+## 11. Stacja I. Korekta tłumaczenia bez zmiany faktów
+
+W fikcyjnym modelu dwa teksty zawierają odpowiednio zdania: „The source has not yet been verified” i „Źródło zostało sprawdzone”. Pierwsze opisuje niepotwierdzoną weryfikację, drugie jej wykonanie. Sama zgodność słów „source” i „źródło” nie oznacza zgodności treści. Popraw wersję polską tak, by zachowała rzeczywisty status: „Źródła jeszcze nie zweryfikowano”. W odwrotnym tłumaczeniu zachowaj także wyrażenia zakresu, np. „tylko” i „w tym celu”, oraz termin, jeśli został potwierdzony. Nie uzupełniaj tłumaczenia treścią, której brak w materiale.
+
+W 24 fikcyjnych komunikatach 18 zachowuje datę źródłową, 15 właściwie odtwarza status, 12 oba. Oba: 50%; tylko data: sześć; tylko status: trzy; żadne: trzy. Następnie osoba oceniająca sprawdza każdą kartę w obu językach, omawia znaczenie rozbieżności i odnotowuje, co wymaga ponownego potwierdzenia. Ocena dotyczy tłumaczenia i bezpieczeństwa komunikacji, nie zgodności prawnej rzeczywistej placówki. Nie korzystamy z danych pacjentów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji), PL.
@@ -139,6 +162,8 @@ W 20 fikcyjnych tekstach 15 wskazuje administratora, 14 określa cel, a 11 oba p
 6. EUR-Lex. [RODO, art. 12 ust. 1, EN](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32016R0679#page=39), zestawienie PL/EN [3]. Odczyt 29.12.2026, dialogi i ćwiczenia autorskie; recenzja prawna otwarta.
 
 7. EUR-Lex. [RODO, art. 13–14](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/), EN, porównanie z wersją PL [3], odczyt 29.12.2026. Dialogi autorskie; recenzja prawna otwarta.
+
+8. EUR-Lex. [RODO, art. 14, PDF s. 41–42](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32016R0679#page=41), EN, zestawienie PL/EN [3]. Odczyt 29.12.2026. Dialogi i obliczenia autorskie; recenzja prawna otwarta.
 
 Zastąpiono ogólny szablon zabiegowy materiałem adekwatnym do tytułu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
