@@ -69,6 +69,7 @@ Proponowany wymiar: 240 godzin (120 teorii, 120 praktyki).
 - [Materiał praktyczny](2_8_wywiad_zawodowy.md) · [H5P do pilotażu](h5p/02_08_cztery_pola_wywiadu_zawodowego.h5p)
 
 ### 2.9. Ekspozycja domowa
+- [Materiał praktyczny](2_9_ekspozycja_domowa.md) · [H5P do pilotażu](h5p/02_09_cztery_pola_ekspozycji_domowej.h5p)
 
 ### 2.10. Anafilaksja w wywiadzie
 
