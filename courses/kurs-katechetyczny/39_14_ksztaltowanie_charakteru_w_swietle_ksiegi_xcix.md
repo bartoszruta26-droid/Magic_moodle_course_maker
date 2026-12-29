@@ -155,6 +155,27 @@ Tytuł XII Księgi XCIX (postanowienia 865–867) zawiera tablicę odróżniają
 
 Przy każdej karcie wskaż dobro, konkretne działanie, niewiadomą i możliwy sposób poszanowania człowieka. Po jednym punkcie za każde pole, razem 28; wynik 21/28 to 75% kompletności zadania, nie ocena moralna. Wyjaśnij różnicę między projektem autora, treścią Katechizmu i własną interpretacją. Nie wymagamy zwierzeń, praktyk pokutnych, ograniczania odpoczynku, jedzenia ani ujawniania prywatnych danych. H5P pozostaje powiązany.
 
+## 9. Pracownia H. Odrębne klasyfikacje i wspólna orientacja na dobro
+
+W Tytule XV projektu Księgi XCIX (880–887) autor łączy rozpoznawanie czynów z tematyką Księgi XII. Postanowienie 882 ostrzega przed mechanicznym zestawianiem katalogu wad, cnót domowych, darów Ducha Świętego i charyzmatów. W 883–885 przedstawiono prawdę o zdarzeniu, właściwą miarę dobra, sprawiedliwość oraz miłość jako wzajemnie powiązane kryteria. Postanowienia 886–887 wskazują pomocnicze etapy porządkowania faktów i naprawy, z wyraźną granicą: nie zastępują one procedur ochronnych, medycznych ani prawnych. Są to założenia tekstu autora, nie normy katolickiego prawa kanonicznego.
+
+Odrębnie w KKK 1812–1813 opisano wiarę, nadzieję i miłość jako cnoty teologalne. KKK 1827 wiąże praktykę cnót z miłością, a 1830–1832 rozróżnia dary i owoce Ducha Świętego. Nie należy traktować tych klasyfikacji jako tabeli równoważnych nazw ani uznawać zachowania osoby za dowód szczególnego charyzmatu lub natchnienia.
+
+### Stacja H1. Porządkowanie pojęć
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| CH39 | Każdej wadzie przypisano jeden dar Ducha Świętego wyłącznie dlatego, że oba katalogi mają siedem pozycji. | Sprawdzić przedmiot i źródło klasyfikacji. |
+| CH40 | Jeden dobry uczynek uznano za dowód trwałej cnoty. | Odróżnić konkretny czyn oraz dyspozycję. |
+| CH41 | Wartość estetyczną fikcyjnego projektu potraktowano jako wystarczające uzasadnienie jego uczciwości. | Sprawdzić niezależnie skutki i prawa innych. |
+| CH42 | Z powodu deklarowanej miłości zaniechano ochrony pokrzywdzonego. | Miłość nie usprawiedliwia pozostawiania człowieka w zagrożeniu. |
+| CH43 | Projekt autora przedstawiono jako nowy przepis KPK. | Oznaczyć źródło i odrębny status dokumentu. |
+| CH44 | Dobrowolne zadanie zamieniono w test duchowej lojalności. | Zachować wolność, prywatność i neutralną metodę oceny. |
+
+### Stacja H2. Model trzech wymiarów
+
+Na papierowym przykładzie wspólnego projektu zapisz osobno potwierdzony fakt, dobro wymagające ochrony i sprawiedliwy sposób przyznania zasług. Uzasadnij wybór z perspektywy miłości, bez oceniania sumienia. W razie fikcyjnego zagrożenia wskaż właściwą pomoc zamiast proponowania kontaktu między stronami. Oceniane są pojęcia oraz granice wniosku. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Objawienie. [Księga XCIX, preambuła i postanowienia 975–978](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorski, odczyt 28.12.2026.
@@ -175,5 +196,8 @@ Przy każdej karcie wskaż dobro, konkretne działanie, niewiadomą i możliwy s
 
 12. Objawienie. [Księga XCIX, Tytuł XII, postanowienia 865–867](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autorstwa właściciela, odczyt 28.12.2026.
 13. KKK. [1865–1866 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_8/v_the_proliferation_of_sin.index.html), [ES](https://www.vatican.va/archive/catechism_sp/p3s1c1a8_sp.html); [1803–1804 EN](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7.index.html), odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów.
+
+14. Objawienie. [Księga XCIX, Tytuł XV, postanowienia 880–887](https://github.com/bartoszruta26-droid/Objawienie/blob/bf33f18f6af2c836c7404e1138727883b86224b5/codex/md/99_ksiega_XCIX_spektrum_siedmiu_wad_i_cn%C3%B3t.md), tekst autora, odczyt 29.12.2026.
+15. KKK. [1812–1827](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.html), [1830–1832](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/iii_the_gifts_and_fruits_of_the_holy_spirit.html), EN, [1810–1813 IT](https://press.vatican.va/archive/ccc_it/documents/2663cat473-668.PDF#page=30), odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
 Cel rozbudowy 2500–3500 słów. Teksty źródłowe odczytano 28.12.2026, odsyłacze bez reprodukcji dokumentów. Recenzja i Moodle otwarte.
