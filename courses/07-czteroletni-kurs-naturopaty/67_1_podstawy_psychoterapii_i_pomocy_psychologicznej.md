@@ -85,6 +85,23 @@ W 20 fikcyjnych kartach 14 ma określoną preferencję osoby, 12 potwierdzony do
 
 [H5P: cztery pola pomocy psychologicznej](h5p/67_01_cztery_pola_pomocy_psychologicznej.h5p) — cztery klikane pola, wybór etapów, animacja GIF, trzy decyzje i indywidualne objaśnienia. Alternatywa: karty PY1–PY6. Autorski pakiet content-only, renderowanie i Moodle do sprawdzenia.
 
+## 9. Pracownia E. Pierwsza pomoc psychologiczna i granice poufności
+
+Poradnik WHO dotyczący pierwszej pomocy psychologicznej [8] opisuje życzliwy, uczciwy sposób komunikowania się z osobą doświadczającą trudnego zdarzenia. Wymaga szacunku dla prywatności, dostosowania formy informacji, unikania nacisku na opowiadanie o przeżyciach oraz jawnego odróżniania tego, co wiadomo, od niewiadomych. Jest to podstawa refleksji nad bezpiecznym wsparciem, a nie program psychoterapii. Nie należy obiecywać absolutnej poufności niezależnie od obowiązków ochrony bezpieczeństwa. Nie narzucamy pomocy osobie, która jej nie chce, ani nie uzależniamy dalszego dostępu do wsparcia od wyjawienia osobistych historii. Pracownia dotyczy redakcji fikcyjnych komunikatów i nie obejmuje prób psychologicznych, wywoływania trudnych emocji ani rozmów z osobami w kryzysie.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PY7 | Prowadzący wymaga opisu traumatycznego doświadczenia. | Zapewnij równoważne zadanie fikcyjne; nie wymuszaj opowieści. |
+| PY8 | Nieznany termin konsultacji przedstawiono jako pewny. | Oznacz niewiadomą i potrzebę sprawdzenia. |
+| PY9 | Osoba chce zachować ciszę. | Nie utożsamiaj jej z odmową każdej formy pomocy. |
+| PY10 | Wsparcie wymaga publicznego ujawnienia diagnozy. | Nie żądaj zbędnych danych; zachowaj prywatność. |
+| PY11 | Osoba wspierająca obiecuje pełne wyleczenie. | Rozdziel pomoc od nieuzasadnionej gwarancji. |
+| PY12 | W modelu istnieje bezpośrednie zagrożenie życia. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112. |
+
+### Stacja F. Metryka neutralnego komunikatu
+
+W 16 modelowych kartach 12 wskazuje dobrowolność, 11 odróżnia fakt od niewiadomej, osiem oba. Oba: 50%; tylko dobrowolność: cztery; tylko rozróżnienie: trzy; żadne: jedna. Przeredaguj dwa komunikaty tak, by nie przypisywały diagnozy, nie wymuszały zwierzeń i nie składały niepotwierdzonych obietnic. Sprawdzamy jakość komunikatu, nie stan psychiczny ani gotowość osoby do terapii. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Brief structured psychological treatment for adults with depression. https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/depression/brief-structured-psychological-treatment
@@ -95,5 +112,7 @@ W 20 fikcyjnych kartach 14 ma określoną preferencję osoby, 12 potwierdzony do
 
 6. WHO. [Guidance on community mental health services: Promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025707), 2021, EN.
 7. WHO. [Peer support mental health services](https://www.who.int/publications/i/item/9789240025783), 2021, EN. Odczyt obu 29.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+8. WHO. [Psychological first aid: Guide for field workers, s. 15 — komunikacja](https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=22), EN, odczyt 29.12.2026. Odsyłacz do zasad komunikacyjnych, bez reprodukcji procedur terapeutycznych.
 
 Źródła sprawdzono 24 i 29.12.2026. Cel rozbudowy 2500–3500 słów. Opracowanie czteroletniego kursu, wymagające niezależnej recenzji psychologiczno-klinicznej i próbnego importu Moodle.
