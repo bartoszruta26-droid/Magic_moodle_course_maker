@@ -180,6 +180,21 @@ NICE NG71, punkty 1.9.1–1.9.3 [10], obejmuje organizowanie rozmów o dalszym p
 
 W 28 kartach syntetycznych 20 ma odnotowaną potrzebę informacyjną, 18 status rozmowy, a 14 oba pola. Oba: 50%; tylko potrzeba: sześć; tylko status: cztery; żadne: cztery. Oceniaj kompletność informacji, nie postawę osoby. Przygotuj dwa komunikaty: zaproszenie do rozmowy z właściwym zespołem i potwierdzenie, czego jeszcze nie ustalono. W razie rzeczywistego zagrożenia nie odracza się wezwania pomocy. Ćwiczenie nie dotyczy decyzji klinicznych. H5P pozostaje powiązany.
 
+## 13. Pracownia dziesiąta. Jakość życia i obciążenie opiekunów
+
+Kluger i wsp. [11] porównali zintegrowaną ambulatoryjną opiekę paliatywną ze standardową opieką u osób z chorobą Parkinsona lub zaburzeniami pokrewnymi. W badaniu uczestniczyło 210 pacjentów i 175 opiekunów. Dwa główne punkty końcowe po sześciu miesiącach dotyczyły jakości życia pacjenta i obciążenia opiekuna. Dla pierwszego podano oszacowanie efektu 1,87 punktu (95% CI 0,47–3,27), dla drugiego −1,62 (95% CI −3,32 do 0,09). Pierwszy przedział nie obejmuje zera, drugi obejmuje. Nie oznacza to, że każdy uczestnik doświadczył poprawy lub że potrzeby opiekuna są nieistotne. Próba dotyczyła zespołów z doświadczeniem w tej dziedzinie i miała ograniczenia reprezentatywności. Nie odtwarzamy programu opieki, skal ani działań terapeutycznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| MN31 | 210 pacjentów i 175 opiekunów nazwano 385 parami. | Rozdziel jednostki analizy i rzeczywiste powiązania. |
+| MN32 | Punkt końcowy pacjenta przypisano opiekunowi. | Zachowaj osobne konstrukty i źródła odpowiedzi. |
+| MN33 | Przedział obejmujący zero nazwano dowodem braku potrzeby pomocy. | Nie utożsamiaj niepewności efektu z brakiem potrzeb. |
+| MN34 | Dodatni efekt grupowy uznano za zapewnienie poprawy indywidualnej. | Wskaż ograniczenia uogólnienia. |
+| MN35 | Wynik po sześciu miesiącach opisano jako wynik w każdym terminie. | Zachowaj punkt czasowy. |
+| MN36 | Edukator powołuje się na badanie w celu samodzielnego prowadzenia świadczeń. | Nie zastępuje wymaganego przygotowania i kompetencji. |
+
+W fikcyjnym modelu 20 par 15 zawiera relację pacjenta, 14 relację opiekuna, 11 oba źródła. Oba: 55%; tylko pacjent: cztery; tylko opiekun: trzy; żadne: dwie. Przygotuj dwie karty z oznaczeniem perspektywy, zakresu i statusu. Nie oceniaj zdrowia ani obciążenia rzeczywistych osób. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. NICE. Stroke rehabilitation in adults. NG236. 2023. [Zalecenia](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations).
@@ -197,5 +212,7 @@ W 28 kartach syntetycznych 20 ma odnotowaną potrzebę informacyjną, 18 status 
 9. NICE. [NG71, 1.7.2–1.7.8, PDF s. 21](https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061#page=21), EN, odczyt 29.12.2026. Odsyłacz do ról specjalistycznych, bez instruktażu procedur.
 
 10. NICE. [NG71, 1.9.1–1.9.3, PDF s. 23–24](https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061#page=23), EN, odczyt 29.12.2026. Odsyłacz do zasad komunikacji, nie instrukcja postępowania.
+
+11. Kluger BM, Miyasaki J, Katz M, et al. Comparison of integrated outpatient palliative care with standard care in patients with Parkinson disease and related disorders: a randomized clinical trial. JAMA Neurol. 2020;77(5):551–560. [PMID 32040141](https://pubmed.ncbi.nlm.nih.gov/32040141/), doi:10.1001/jamaneurol.2019.4992, EN, abstrakt odczytano 29.12.2026.
 
 Źródła sprawdzone 23 i 29.12.2026. Symulacje i diagram autorskie. Recenzja neurologiczna i rehabilitacyjna oraz próba importu Moodle pozostają do wykonania.
