@@ -1150,6 +1150,21 @@ Dobra dokumentacja służy pacjentowi, zespołowi i prawdzie klinicznej. Jej cel
 
 ---
 
+## 25.1. Pracownia pochodzenia tekstu w dokumentacji elektronicznej
+
+Wang, Khanna i Najafi [28] analizowali pochodzenie znaków tekstu w 23 630 notatkach sporządzonych przez 460 klinicystów w jednym ośrodku. Typową notatkę charakteryzował udział około 18% tekstu wpisanego ręcznie, 46% skopiowanego i 36% importowanego. Nie oznacza to, że 82% informacji było błędnych; badanie dotyczyło pochodzenia danych, a nie odsetka klinicznych pomyłek. Autorzy nie mieli danych o pochodzeniu tekstu osobno dla każdej sekcji, więc nie przypisujemy tych proporcji szczegółowo części neurologicznej. W dokumentacji istotne jest odróżnienie pierwotnego źródła, momentu wprowadzenia, aktualnej weryfikacji i odpowiedzialności za zapis. Automatyczne przeniesienie wcześniejszego wyniku nie dowodzi jego aktualności. Nie tworzymy ani nie modyfikujemy rzeczywistych dokumentów medycznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| NT1 | Udział skopiowanego tekstu uznano za odsetek błędnych rozpoznań. | Rozdziel pochodzenie tekstu i jego jakość merytoryczną. |
+| NT2 | Poprzedni opis skopiowano z nowym znacznikiem czasu zapisu. | Oznacz czas źródłowy i aktualny status weryfikacji. |
+| NT3 | Brak nowej oceny wpisano jako wynik niezmieniony. | Zachowaj status nieocenione. |
+| NT4 | Importowany wpis przypisano osobie, która go nie sporządziła. | Zweryfikuj autorstwo i wersję. |
+| NT5 | Średni udział ręcznego tekstu przypisano każdej notatce neurologicznej. | Nie przenoś danych z całej próby na każdy fragment. |
+| NT6 | Zmianę opisu pomylono ze zmianą stanu zdrowia. | Rozdziel aktualizację dokumentu i zmianę kliniczną. |
+
+W syntetycznej notatce 1000 znaków 200 wpisano, 450 skopiowano, 350 importowano. Udziały to 20%, 45%, 35%. Nie oceniają one poprawności treści. Przygotuj dwa fikcyjne wpisy z metryką czasu, autorstwa, pochodzenia i statusu; drugi opisuje brak możliwości potwierdzenia aktualności źródła. Nie korzystaj z rzeczywistej dokumentacji. [H5P: mapa statusu](h5p/09_01_mapa_statusu.h5p) pozostaje powiązany.
+
 ## 26. Bibliografia
 
 1. Minister Zdrowia. **Rozporządzenie Ministra Zdrowia z dnia 6 kwietnia 2020 r. w sprawie rodzajów, zakresu i wzorów dokumentacji medycznej oraz sposobu jej przetwarzania – tekst jednolity ogłoszony obwieszczeniem z 4 września 2026 r.** Dz.U. 2026 poz. 1391. [Oficjalny tekst w ELI](https://eli.gov.pl/eli/DU/2026/1391/ogl); [tekst PDF w systemie ELI / Sejm](https://api.sejm.gov.pl/eli/acts/DU/2026/1391/text.pdf).
@@ -1180,6 +1195,8 @@ Dobra dokumentacja służy pacjentowi, zespołowi i prawdzie klinicznej. Jej cel
 
 26. Minister Zdrowia. Rozporządzenie z 25 listopada 2026 r., Dz.U. poz. 1573. [ELI](https://eli.gov.pl/eli/DU/2026/1573/ogl), pełny PDF odczytano 26.12.2026.
 27. AHRQ PSNet. Copy and Paste Notes and Autopopulated Text in the Electronic Health Records. [Źródło](https://psnet.ahrq.gov/web-mm/copy-and-paste-notes-and-autopopulated-text-electronic-health-record), EN, 26.12.2026.
+
+28. Wang MD, Khanna R, Najafi N. Characterizing the Source of Text in Electronic Health Record Progress Notes. JAMA Intern Med. 2017;177(8):1212–1213. [PMID 28558106](https://pubmed.ncbi.nlm.nih.gov/28558106/), [PMC5818790](https://pmc.ncbi.nlm.nih.gov/articles/PMC5818790/), EN, odczyt 29.12.2026. Badanie jednego ośrodka, odsyłacz bez reprodukcji rycin.
 
 ### Uwagi do bibliografii i aktualizacji
 
