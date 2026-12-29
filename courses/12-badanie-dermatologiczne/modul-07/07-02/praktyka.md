@@ -38,8 +38,25 @@ W retrospektywnym badaniu 90 osób z histologicznie potwierdzonym rakiem podstaw
 
 1,47 − 1,33 = 0,14 mm. To różnica podanych średnich, nie maksymalny błąd indywidualny ani granica zgodności. W fikcyjnym zbiorze trzy pary różnic mogą wynosić −0,20, +0,10 i +0,52 mm; ich średnia również wynosi 0,14 mm, mimo znacznego rozrzutu. Na tej podstawie nie wolno wyznaczać współczynnika korekcji dla raportów pacjentów. Uczestnik przygotowuje dwa zdania do przekazania zespołowi: pierwsze o źródle wyniku, drugie o ograniczeniu interpretacji. Oceniający przyznaje po punkcie za jednostkę, odróżnienie korelacji od zgodności, populację badania, zachowanie braków i powstrzymanie się od wnioskowania o rozpoznaniu.
 
+## Stacja E. Jednostka obserwacji w opisie ogniska
+
+W pilotażowym, retrospektywnym badaniu wieloośrodkowym Chauvel-Picard i wsp. [4] oceniono 117 ognisk raka podstawnokomórkowego u 93 osób. W opisie uwzględniono zarówno morfologię obrazu, np. granice i echogeniczność, jak i wymiary ogniska. Wśród 117 zmian 77 miało dobrze określone granice w badanym obrazie, a 80 cechę hipoechogeniczności. Opisana zgodność szacowania grubości metodą obrazową i histologiczną nie pozwala zastąpić oceny histologicznej dowolnym opisem granic. Nie jest to badanie reprezentatywne dla wszystkich rodzajów ognisk. Uczestnik rozpoznaje jednostkę analizy oraz to, że kilka ognisk jednej osoby może mieć wspólny kontekst i nie musi stanowić niezależnych obserwacji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OG13 | 117 ognisk opisano jako 117 osób. | Rozdziel liczbę osób i ognisk. |
+| OG14 | 77 dobrze określonych granic uznano za 77 rozpoznań łagodnych. | Granica w obrazie nie rozstrzyga etiologii. |
+| OG15 | Hipoechogeniczność przepisano jako ocenę konsystencji klinicznej. | Odróżnij cechę obrazu od spoistości. |
+| OG16 | Z danych o grubości wyprowadzono ruchomość ogniska. | Nie zastępuj nieznanego pola inną cechą. |
+| OG17 | Dwa odsetki cech zsumowano jako liczbę wszystkich ognisk z jakąkolwiek cechą. | Kategorie mogą się pokrywać, potrzebna część wspólna. |
+| OG18 | Wynik pilotażu potraktowano jako dowód stosowalności do wszystkich zmian. | Zachowaj dobór badanej populacji i metodę. |
+
+Rachunek: 77/117 ≈ 65,8% i 80/117 ≈ 68,4%; oba odsetki dotyczą ognisk, nie osób. W syntetycznej tabeli 20 kart opisano 12 ognisk o cechach kategorii A, 10 kategorii B, sześć obu; co najmniej jedna cecha w 16 kartach, czyli 80%. To nie są dane publikacji. Przygotuj krótką metrykę dwóch ognisk, z odrębnymi identyfikatorami, źródłem, metodą i ograniczeniem interpretacji. Bez badania, dotykania zmian ani rozpoznawania przyczyn.
+
 [Interaktywna plansza H5P](ocena_ogniska.h5p) — cztery klikalne pola, wybierane etapy, krótka animacja i trzy pytania decyzyjne. Alternatywa tekstowa: karta OG1–OG6 i tabela w teorii. Import i dostępność pozostają do sprawdzenia.
 
 ## Źródła
 
 3. [High-frequency ultrasound: an essential non-invasive tool for the pre-therapeutic assessment of basal cell carcinoma](https://pubmed.ncbi.nlm.nih.gov/35024743/), EN, abstrakt badania pierwotnego; odczyt 29.12.2026. Odsyłacz bez reprodukcji materiału klinicznego.
+
+4. Chauvel-Picard J, Tognetti L, Cinotti E, et al. Role of ultra-high-frequency ultrasound in the diagnosis and management of basal cell carcinoma: pilot study based on 117 cases. Clin Exp Dermatol. 2023;48(5):468–475. [PMID 36763772](https://pubmed.ncbi.nlm.nih.gov/36763772/), doi:10.1093/ced/llad001. EN, abstrakt badania pierwotnego odczytano 29.12.2026.
