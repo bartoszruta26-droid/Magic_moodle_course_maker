@@ -302,6 +302,25 @@ Sprawdzenie odnośników: **4 grudnia 2026 r.** Dla nagrań potwierdzono bezpoś
 | [Przykładowe zastosowania 4AT](https://www.the4at.com/4atcases), autorzy The 4AT, strona WWW | Angielski; opisy autorów do zestawienia różnic między warunkami badania | Nie przeklejaj scenariuszy i nie traktuj ich jako badań trafności; rozdziel, która informacja pochodzi od obserwatora, a która od innej osoby |
 | [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke), Pacjent.gov.pl, strona WWW | Polski; oficjalna informacja o nagłych zagrożeniach i numerach 112/999 | Nie zastępuje instrukcji placówki ani decyzji dyspozytora. Zadanie: zapisz, które informacje o czasie są pewne i wskaż, czego nie trzeba testować przed uruchomieniem pomocy |
 
+
+## Pracownia porównawcza: przepływ uczestników i trafność narzędzi
+
+W prospektywnym badaniu wieloośrodkowym [17] randomizowano 843 osoby w wieku co najmniej 70 lat, hospitalizowane w ostrych oddziałach medycznych lub oceniane w szpitalnych oddziałach ratunkowych. Analizowano 785 osób; 58 nie włączono do analizy z różnych przyczyn, w tym 32 z niejednoznacznym rozpoznaniem odniesienia. Każda osoba była oceniana w odniesieniu do standardu referencyjnego, a przydział do 4AT lub CAM oznaczał odrębne grupy, nie dwa wyniki u każdej osoby. Według abstraktu czułość 4AT wyniosła 76% (95% CI 61–87%), swoistość 94% (92–97%). Dane z publikacji nie zastępują oceny klinicznej ani nie upoważniają do stosowania narzędzia poza kompetencjami. Raport HTA [18] dotyczy tego samego projektu (ISRCTN53388093), a nie niezależnej próby.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PA1 | 843 nazwano liczbą analizowanych. | Oddziel przydzielonych i analizowanych. |
+| PA2 | Brak jednoznacznego standardu przyjęto jako brak majaczenia. | Niejednoznaczność nie jest wynikiem ujemnym. |
+| PA3 | Czułość 76% nazwano odsetkiem wszystkich prawidłowych odpowiedzi. | Odnosi się do osób ze stanem według standardu. |
+| PA4 | Swoistość 94% nazwano prawdopodobieństwem braku stanu po wyniku ujemnym. | To różne miary, o różnych mianownikach. |
+| PA5 | Dwie publikacje opisano jako 1570 osób. | Zachowaj powiązanie wspólnej próby. |
+| PA6 | Wynik zastosowano bezwarunkowo do każdej populacji. | Wskaż wiek, warunki i ograniczenia rekrutacji. |
+
+Rachunek: 58/843 ≈ 6,9% niewłączonych do analizy. To wskaźnik przepływu, nie błąd testu. Uczestnik przygotowuje neutralną metrykę wyniku z mianownikiem, standardem odniesienia, niepewnością i zakresem populacji. Nie wykonujemy testów na osobach.
+
+[H5P: mapa pomiaru i niepewności](h5p/16_10_mapa_pomiaru_i_niepewnosci.h5p) — cztery pola z animacją oraz trzema decyzjami. Alternatywa: karty PA1–PA6; import do Moodle i recenzja otwarte.
+
+
 ## Bibliografia
 
 1. National Institute for Health and Care Excellence. Delirium: prevention, diagnosis and management in hospital and long-term care. CG103, zalecenia 1.5–1.6 [Internet]. London: NICE; 2010 [aktualizacja 2023; dostęp 4 grudnia 2026]. [Zalecenia](https://www.nice.org.uk/guidance/cg103/chapter/Recommendations).
@@ -322,3 +341,6 @@ Sprawdzenie odnośników: **4 grudnia 2026 r.** Dla nagrań potwierdzono bezpoś
 14. Heart and Stroke Foundation of Canada. Canadian Stroke Best Practices: Inpatient Prevention and Management of Complications following Stroke [Internet]. [dostęp 4 grudnia 2026]. [Powikłania szpitalne i ryzyko cichej aspiracji](https://www.strokebestpractices.ca/recommendations/acute-stroke-management/inpatient-prevention-and-management-of-complications-following-stroke/).
 15. World Health Organization. International Classification of Functioning, Disability and Health (ICF) [Internet]. Geneva: WHO [dostęp 4 grudnia 2026]. [Opis klasyfikacji](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).
 16. Bellelli G, Morandi A, Davis DHJ, et al. Validation of the 4AT, a new instrument for rapid delirium screening: a study in 234 hospitalised older people. Age Ageing. 2014;43(4):496–502. doi:10.1093/ageing/afu021. [Pełny tekst EN](https://pmc.ncbi.nlm.nih.gov/articles/PMC4066613/). Odczyt 26 grudnia 2026.
+
+17. Delirium detection in older acute medical inpatients: a multicentre prospective comparative diagnostic test accuracy study of the 4AT and the confusion assessment method. [PMID 31337404](https://pubmed.ncbi.nlm.nih.gov/31337404/).
+18. The 4 'A's test for detecting delirium in acute medical patients: a diagnostic accuracy study. [PMID 31397263](https://pubmed.ncbi.nlm.nih.gov/31397263/). EN, abstrakty odczytano 29.12.2026; odsyłacze bez reprodukcji materiału klinicznego.
