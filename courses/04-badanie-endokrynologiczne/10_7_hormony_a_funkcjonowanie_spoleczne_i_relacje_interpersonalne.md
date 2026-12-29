@@ -89,6 +89,23 @@ Stacja pierwsza: odtworzenie mianowników i wielkości efektu z tabeli publikacj
 
 **Interakcja:** [Zmiana a różnica między grupami (.h5p)](h5p/10_07_zmiana_a_roznica.h5p). Cztery hotspoty, cztery slajdy, animacja GIF i trzy zadania z wyjaśnieniami. Autorski schemat numeryczny ponownie wykorzystany; alternatywa tekstowa zawiera wszystkie etapy. Renderowanie i dostępność pozostają do sprawdzenia w Moodle.
 
+## 8. Warsztat E – analiza podgrup i fazy wstępnej
+
+Guastella i wsp. [10] opisali odrębne randomizowane badanie 87 dzieci autystycznych w wieku 3–12 lat, z przydziałem 45 i 42 osób do grup. W badanym głównym wyniku ocenianym przez opiekunów nie wykazano ogólnego efektu między grupami (p=0,686). Odnotowano interakcję z wiekiem (p=0,028), wskazującą na potrzebę dalszych badań; inne miary nie wykazały dodatkowej korzyści w młodszej podgrupie. Nie jest to podstawa do zalecania hormonu ani do oceniania wartości i potrzeb osób autystycznych.
+
+Boulton i wsp. [11] w 2026 r. opisali fazę wstępną tego samego badania, przed randomizacją. Według przyjętego przez autorów kryterium odpowiedzi zmianę w ocenianym wyniku stwierdzono u 42 z 87 uczestników w fazie placebo. Nie oznacza to, że 42 osoby uzyskały efekt działania hormonu, ani że dodano kolejne 87 niezależnych uczestników. Warto rozróżnić obserwowaną zmianę podczas fazy wstępnej, efekt przypisywany konkretnej interwencji i porównanie losowanych grup. Nie próbujemy odtwarzać badań ani skal.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| E1 | Wtórną analizę fazy wstępnej uznano za drugie niezależne badanie 87 osób. | Sprawdzić pochodzenie próby i fazę. |
+| E2 | 42/87 określono jako odsetek odpowiedzi na hormon. | Dotyczy zdefiniowanej zmiany w fazie placebo. |
+| E3 | Interakcję z wiekiem uznano za powszechną skuteczność. | Ograniczyć wniosek do analizy, miary i niepewności. |
+| E4 | Ocenę opiekuna utożsamiono z oceną klinicysty. | Zachować odrębne konstrukty i źródła pomiaru. |
+| E5 | Wynik dodatkowy przedstawiono jako główny. | Sprawdzić plan analizy i z góry określone wyniki. |
+| E6 | Na podstawie podgrupy zaproponowano samodzielne stosowanie hormonu. | Nie zalecać interwencji; zachować granice wniosku. |
+
+Stacja E1: 42/87 ≈ 48,3% według definicji użytej w badaniu. Stacja E2: przygotuj metrykę fazy, jednostki i ograniczenia, bez szkolenia w stosowaniu hormonów, bez testowania dzieci. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. The herding hormone: oxytocin stimulates in-group conformity. 2012. [PubMed PMID 22991128](https://pubmed.ncbi.nlm.nih.gov/22991128/).
@@ -101,5 +118,8 @@ Stacja pierwsza: odtworzenie mianowników i wielkości efektu z tabeli publikacj
 8. Pacjent.gov.pl. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
 
 9. Sikich L, Kolevzon A, King BH, et al. Intranasal Oxytocin in Children and Adolescents with Autism Spectrum Disorder. N Engl J Med. 2021;385(16):1462–1473. [DOI](https://doi.org/10.1056/NEJMoa2103583), [PMC9701092](https://pmc.ncbi.nlm.nih.gov/articles/PMC9701092/), tabela 2, EN. Odsyłacz do artykułu, sprawdzono 29.12.2026.
+
+10. Guastella AJ, Boulton KA, Whitehouse AJO, et al. The effect of oxytocin nasal spray on social interaction in young children with autism: a randomized clinical trial. Mol Psychiatry. 2023;28(2):834–842. [PMID 36302965](https://pubmed.ncbi.nlm.nih.gov/36302965/), DOI 10.1038/s41380-022-01845-8.
+11. Boulton KA, Thapa R, Song YJ, et al. Evaluating placebo responses to intranasal oxytocin in autism: findings from the placebo lead-in phase of a randomised controlled trial. J Child Psychol Psychiatry. 2026;67(7):1085–1094. [PMID 41550040](https://pubmed.ncbi.nlm.nih.gov/41550040/), DOI 10.1111/jcpp.70116. EN, odczyt 29.12.2026; odsyłacze bez reprodukcji formularzy i procedur.
 
 Źródła sprawdzone 24.12.2026, uzupełnienie 29.12.2026; konieczna niezależna recenzja endokrynologiczna i psychologiczna.
