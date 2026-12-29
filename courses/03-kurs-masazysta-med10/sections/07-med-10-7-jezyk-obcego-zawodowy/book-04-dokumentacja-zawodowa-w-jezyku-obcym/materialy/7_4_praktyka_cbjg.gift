@@ -1,0 +1,71 @@
+::med10_7_4_cbjg_01::A marked X. Wybierz bierną wersję zachowującą wszystkie informacje. {
+~A was marked by X.#Role odwrócono.
+=X was marked by A.#Tak, zachowuje role i nazwę A.
+~X was marked.#Pominięto A.
+}
+
+::med10_7_4_cbjg_02::X was marked. Czy tekst wskazuje A? {
+=Nie, nie wymienia wykonawcy.#Brak nazwy nie oznacza braku czynności.
+~Tak, zawsze A.#Nie wynika z tekstu.
+~Nie, bo nie było wykonawcy.#To nie wynika z pominięcia.
+}
+
+::med10_7_4_cbjg_03::B copied Y. Którą rolę pełni Y? {
+~Wykonawca.#B wykonuje czynność.
+~Czasownik.#Copied jest czasownikiem.
+=Obiekt czynności.#Y jest dopełnieniem.
+}
+
+::med10_7_4_cbjg_04::Y was copied by B. Która litera jest podmiotem? {
+~B#B występuje po by.
+~Obie#Podmiot jest jednoznaczny.
+=Y#Y jest podmiotem biernym.
+}
+
+::med10_7_4_cbjg_05::A marked X and Y. Wybierz poprawny zapis bierny. {
+~X and Y was marked by A.#Was nie odpowiada dwóm symbolom.
+=X and Y were marked by A.#Dwa obiekty stają się podmiotem mnogim.
+~A were marked by X and Y.#Zamieniono role.
+}
+
+::med10_7_4_cbjg_06::W was named by D. Czy pominięto nazwę wykonawcy? {
+=Nie, wymieniono D.#By D wskazuje nazwę.
+~Tak, każda bierna pomija nazwę.#Nie każda bierna pomija wykonawcę.
+~Tak, ponieważ W jest podmiotem.#Podmiot nie rozstrzyga jawności.
+}
+
+::med10_7_4_cbjg_07::C moved Z i Z was moved by D. Jaka różnica? {
+~Wyłącznie zmiana strony.#Zmieniono również treść.
+~Zmiana obiektu na C.#Z pozostaje obiektem.
+=Zmiana nazwy wykonawcy.#C i D nie są tą samą nazwą.
+}
+
+::med10_7_4_cbjg_08::D named W i D was named by W. Co się stało? {
+~Zachowano wszystkie role.#Role są odwrócone.
+=Zamieniono role.#W drugiej wersji D jest obiektem nazwania.
+~Tylko pominięto wykonawcę.#Wykonawcę W zapisano jawnie.
+}
+
+::med10_7_4_cbjg_09::X was marked; legenda podaje A. Skąd wynika A? {
+=Z dodatkowej legendy.#Źródło jest jawnie odrębne.
+~Z samej strony biernej.#Strona bierna nie ustala A.
+~Z litery X.#X nie oznacza wykonawcy.
+}
+
+::med10_7_4_cbjg_10::Z was moved; legenda mówi B lub C. Co wiadomo? {
+~Na pewno B.#Kolejność liter nie rozstrzyga.
+=Dwie możliwe nazwy, brak rozstrzygnięcia.#Legenda zawęża zakres, nie wybiera.
+~Brak jakichkolwiek informacji.#Wiadomo o czynności i dwóch możliwościach.
+}
+
+::med10_7_4_cbjg_11::Czy poprawna forma bierna zawsze zachowuje wszystkie informacje? {
+=Nie, może pominąć nazwę.#Forma i jawność są odrębne.
+~Tak, zawsze.#Pominięcie jest możliwe.
+~Nie, na pewno zmienia czynność.#Czynność może pozostać ta sama.
+}
+
+::med10_7_4_cbjg_12::Dlaczego A marked X i B marked X mogą dać ten sam krótszy podpis? {
+~Bo A i B są tą samą nazwą.#A i B są w modelu odrębne.
+~Bo podmiot bierny znika.#X pozostaje podmiotem.
+=Po pominięciu nazw wykonawców pozostaje X was marked.#Ta sama treść częściowa może opisywać różne historie.
+}
