@@ -1,0 +1,26 @@
+flowchart TD
+    A["Brak cechy / obecność cechy — Dwie z góry zadane etykiety"]
+    B["Karta A: – / 0 — Brak przeszkadza, obecność neutralna"]
+    C["Karta B: – / + — Brak przeszkadza, obecność dodatnia"]
+    D["Karta C: 0 / + — Brak neutralny, obecność dodatnia"]
+    E["Podstawowa (must-be) — Wzorzec asymetryczny"]
+    F["Jednowymiarowa — Kierunek zmiany w obu stanach"]
+    G["Atrakcyjna — Inny wzorzec asymetryczny"]
+    H["To umowne pary, nie odpowiedzi ludzi — Nie badamy klientów ani usług"]
+    A --> B
+    A --> C
+    A --> D
+    B --> E
+    C --> F
+    D --> G
+    E --> H
+    F --> H
+    G --> H
+    style A fill:#dbeafe,stroke:#334155,color:#172f47
+    style B fill:#fef3c7,stroke:#334155,color:#172f47
+    style C fill:#d1fae5,stroke:#334155,color:#172f47
+    style D fill:#ede9fe,stroke:#334155,color:#172f47
+    style E fill:#fef3c7,stroke:#334155,color:#172f47
+    style F fill:#d1fae5,stroke:#334155,color:#172f47
+    style G fill:#ede9fe,stroke:#334155,color:#172f47
+    style H fill:#e2e8f0,stroke:#334155,color:#172f47
