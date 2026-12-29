@@ -51,12 +51,31 @@ W 20 syntetycznych kartach 16 określa język, 13 rolę tłumacza, 11 oba. Oba: 
 
 [H5P: cztery pola tłumacza](07_01_09_cztery_pola_tlumacza.h5p) — cztery klikalne pola, wybór etapów, animacja GIF i trzy zadania z indywidualnymi objaśnieniami. Alternatywa tekstowa: TL1–TL6 oraz stacje B–C. Pakiet content-only do pilotażu i testów dostępności.
 
+## 7. Stacja D. Błąd przekładu i jego możliwe konsekwencje
+
+Flores i wsp. [4] przeanalizowali nagrania 57 kontaktów w dwóch pediatrycznych oddziałach ratunkowych w Massachusetts (20 z profesjonalnym tłumaczem, 27 z tłumaczem doraźnym, dziesięć bez tłumacza). Zaobserwowano 1884 błędy przekładu; 18% zakwalifikowano jako błędy mogące mieć konsekwencje kliniczne. Udział takich błędów wśród błędów w poszczególnych grupach wynosił 12%, 22% i 20%. Nie są to odsetki pacjentów z doznaną szkodą. Projekt przekrojowy nie jest dowodem, że każdy profesjonalny tłumacz nie popełnia błędów, ani podstawą ustalenia wymogów prawnych w Polsce. Ćwiczenie wymaga rozpoznania niepełnego tłumaczenia i oznaczenia niewiadomej, a nie wykonywania rzeczywistej rozmowy medycznej. 
+
+| Karta | Modelowy komunikat EN | Wersja PL i cel |
+|---|---|---|
+| TL7 | Please translate the entire sentence, including the last part. | Proszę przetłumaczyć całe zdanie, również końcówkę. Zauważ pominięcie. |
+| TL8 | I heard a different date. Could we check it? | Usłyszałam inną datę. Czy możemy ją sprawdzić? Sprawdź rozbieżność. |
+| TL9 | I cannot confirm the meaning of this term yet. | Nie mogę jeszcze potwierdzić znaczenia tego terminu. Zapisz brak. |
+| TL10 | Please distinguish your comment from the person's words. | Proszę odróżnić swój komentarz od słów tej osoby. Zachowaj źródło. |
+| TL11 | We should not share this information outside the agreed conversation. | Nie powinniśmy udostępniać tej informacji poza uzgodnioną rozmową. Zachowaj poufność. |
+| TL12 | Let us ask the authorised professional to clarify. | Poprośmy uprawnionego profesjonalistę o wyjaśnienie. Nie podejmuj decyzji samodzielnie. |
+
+### Stacja E. Różne jednostki w raporcie
+
+20 + 27 + 10 = 57 kontaktów. W modelowym zbiorze 50 błędów przekładu osiem oznaczono jako potencjalnie istotne (16%). Nie oznacza to ośmiu poszkodowanych osób. Rozdziel liczbę rozmów, liczbę błędów i liczbę błędów potencjalnie istotnych. Ułóż dwujęzyczny raport na fikcyjnych danych, nie wykorzystując żadnej informacji medycznej o uczestnikach. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. RPP. [Pacjent obcojęzyczny](https://nawigatorpacjenta.rpp.gov.pl/nawigator/system-ochrony-zdrowia-w-polsce/pacjent-obcojezyczny/), PL.
 2. ELI. [Ustawa o prawach pacjenta, tekst jednolity Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL, art. 9, 20–22; przed zastosowaniem sprawdzić aktualne zmiany.
 3. RPP. [Prawo pacjenta do godności i intymności](https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi), PL.
 Odczyt 29.12.2026. Dialogi i grafika autorskie. Recenzja i Moodle otwarte.
+
+4. Flores G, Abreu M, Barone CP, Bachur R, Lin H. Errors of medical interpretation and their potential clinical consequences: a comparison of professional versus ad hoc versus no interpreters. Ann Emerg Med. 2012;60(5):545–553. [PMID 22424655](https://pubmed.ncbi.nlm.nih.gov/22424655/), doi:10.1016/j.annemergmed.2012.01.025, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez transkrypcji nagrań.
 
 Zastąpiono ogólny szablon zabiegowy treścią adekwatną do tematu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
