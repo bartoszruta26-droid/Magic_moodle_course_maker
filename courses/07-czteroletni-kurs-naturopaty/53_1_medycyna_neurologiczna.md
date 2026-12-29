@@ -133,6 +133,21 @@ NICE NG71, nr 1.1.5–1.1.6 oraz 1.7.1 [6], opisuje uzgodniony plan opieki w cho
 
 W modelu 20 kart 14 ma wskazany punkt kontaktu, 13 status odbioru zgłoszenia, dziewięć oba. Oba: 45%; tylko kontakt: 5; tylko status: 4; brak obu: 2. To kontrola dokumentacji. Uczestnik przygotowuje dwa fikcyjne komunikaty, jeden o potrzebie i drugi o stanie jej przekazania. Nie wysyła rzeczywistych wiadomości, nie wykonuje badań i nie ustala leczenia. H5P pozostaje powiązany.
 
+## 10. Pracownia szósta. Informacja przy zmiennych potrzebach komunikacyjnych
+
+NICE NG71, punkty 1.1.1–1.1.3 i 1.7.9 [7–8], zwraca uwagę na udział osoby z chorobą Parkinsona w wyborach dotyczących własnej opieki, realistyczną komunikację oraz potrzebę dostosowania formy informacji wraz ze zmianami sprawności. W niektórych sytuacjach właściwy zespół może rozważyć ocenę dostępnych narzędzi wspomagających komunikację. Edukator nie ocenia samodzielnie funkcji poznawczych, nie dobiera specjalistycznego sprzętu i nie przypisuje braku zrozumienia na podstawie szybkości mowy. Zadaniem pracowni jest poprawa modelowego przekazu i odróżnienie jego dostępności od potwierdzonego zrozumienia. Nie obiecujemy rezultatów leczenia, a wspierający język nie zastępuje rzetelnej informacji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| MN13 | Odpowiedź udzielona z opóźnieniem została wpisana jako brak zrozumienia. | Zachować opis komunikacji, nie stawiać rozpoznania. |
+| MN14 | Osoba prosi o krótką wersję pisaną. | Sprawdzić dostępność formy i zachować pełny sens informacji. |
+| MN15 | Dwa zespoły przekazały odmienne terminy kontaktu. | Wskazać rozbieżność i potrzebę uzgodnienia źródeł. |
+| MN16 | Edukator zapewnia o pewnej poprawie zdrowia, aby podnieść nastrój. | Rozdziel nadzieję, wsparcie i fakt; nie obiecywać efektu. |
+| MN17 | Opiekun zna poprzednią preferencję, a osoba zgłasza inną. | Zapisz aktualne życzenie i właściwy zakres udziału innych. |
+| MN18 | Brak odpowiedniej formy komunikacji nazwano brakiem chęci współpracy. | Rozpoznaj barierę bez stygmatyzacji. |
+
+W modelu 18 kart 14 ma odnotowaną preferencję, 12 potwierdzoną dostępność materiału, dziewięć oba. Oba: 50%; tylko preferencja: 5; tylko dostępność: 3; brak obu: 1. Uczestnik przygotowuje neutralny komunikat w dwóch formach i wskazuje, które elementy wymagają potwierdzenia przez właściwy zespół. Nie zbiera realnych danych, nie wykonuje badań i nie modyfikuje leczenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. NICE. Stroke rehabilitation in adults. NG236. 2023. [Zalecenia](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations).
@@ -144,4 +159,7 @@ W modelu 20 kart 14 ma wskazany punkt kontaktu, 13 status odbioru zgłoszenia, d
 
 6. NICE. [Parkinson’s disease in adults, NG71, 1.1.5–1.1.6 i 1.7.1](https://www.nice.org.uk/guidance/ng71/chapter/Recommendations), EN, odczyt 29.12.2026. Odsyłacz do organizacji specjalistycznej opieki.
 
-Źródła sprawdzone 23.12.2026. Symulacje i diagram autorskie. Recenzja neurologiczna i rehabilitacyjna oraz próba importu Moodle pozostają do wykonania.
+7. NICE. [NG71, 1.1.1–1.1.3, PDF s. 5](https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061#page=5), EN.
+8. NICE. [NG71, 1.7.9, PDF s. 22](https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061#page=22), EN. Odczyt obu 29.12.2026; odsyłacze do oficjalnych rekomendacji.
+
+Źródła sprawdzone 23 i 29.12.2026. Symulacje i diagram autorskie. Recenzja neurologiczna i rehabilitacyjna oraz próba importu Moodle pozostają do wykonania.
