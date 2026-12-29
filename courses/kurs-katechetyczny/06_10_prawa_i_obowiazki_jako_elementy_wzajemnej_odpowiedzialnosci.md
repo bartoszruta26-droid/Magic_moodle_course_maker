@@ -80,6 +80,23 @@ W fikcyjnym planie 24 uzgodnionych działań 18 ma wskazane zadanie, 16 osobę o
 
 [H5P: cztery pola solidarności](h5p/06_10_cztery_pola_solidarnosci.h5p). Cztery klikane pola, etapy, animacja GIF, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: SO1–SO6 i stacja E. Import, dostępność oraz działanie na Moodle wymagają testu.
 
+## 7. Pracownia F. Szacunek dla osoby także w sporze
+
+Katechizm Kościoła Katolickiego w punktach 1929–1933 [6] wiąże sprawiedliwość społeczną z godnością człowieka i wynikającymi z niej prawami. Troska o bliźniego obejmuje także ludzi odmiennie myślących lub postępujących. Chrześcijańskie wezwanie do przebaczenia nie oznacza obowiązku akceptowania krzywdzącego działania, rezygnacji z ochrony ani pozbawienia pokrzywdzonego możliwości dochodzenia sprawiedliwości. W praktyce wspólnotowej trzeba umieć oddzielić ocenę czynu od potępiania osoby, odpowiedzialność od upokorzenia oraz chrześcijańskie zobowiązanie moralne od kompetencji prawnej. Nie każda osoba wyznająca wspólne zasady ma uprawnienie do ich egzekwowania wobec wszystkich innych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| SO7 | Krytyka decyzji organizatora została nazwana atakiem na godność lidera. | Rozróżnij rzeczową ocenę działania i atak osobisty. |
+| SO8 | Osobie odmówiono wysłuchania z powodu różnicy poglądów. | Zachowaj szacunek i możliwość przedstawienia racji. |
+| SO9 | Zgłoszenie krzywdy uznano za brak przebaczenia. | Nie zastępuj ochrony presją moralną. |
+| SO10 | Pomoc dla potrzebującego zależy od publicznego przyznania racji. | Nie stosuj pomocy jako narzędzia nacisku. |
+| SO11 | Pomyłkę przypisano całej grupie religijnej. | Oceniaj konkretne działanie, nie zbiorową tożsamość. |
+| SO12 | Organizator chciał sam rozstrzygać skargę dotyczącą własnego postępowania. | Zapewnij niezależną drogę rozpatrzenia i ochrony. |
+
+### Stacja G. Dwie wersje odpowiedzi na spór
+
+W modelowym sporze osoba A krytykuje niedostępną salę spotkania. Odpowiedź błędna: zakwestionowanie jej lojalności. Odpowiedź poprawna: uznanie zgłoszonej przeszkody, ustalenie możliwości naprawy i przekazanie informacji o dalszym kontakcie. Sformułuj własne dwa zdania bez przypisywania rozmówcy intencji. W 20 kartach 15 zawiera opis problemu, 13 możliwą odpowiedź, dziesięć oba pola; kompletność 50%. Nie ocenia to wiary, godności ani sumienia osoby. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Katechizm Kościoła Katolickiego. Dobro wspólne, 1905–1912. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
@@ -88,5 +105,7 @@ W fikcyjnym planie 24 uzgodnionych działań 18 ma wskazane zadanie, 16 osobę o
 4. Konstytucja Rzeczypospolitej Polskiej z 2 kwietnia 1997 r., rozdział II. [Sejm RP](https://www.sejm.gov.pl/prawo/konst/polski/2.htm).
 
 5. KKK 1939–1942. [Human solidarity](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html), EN, odczyt 29.12.2026. Karty autorskie.
+
+6. KKK 1929–1933. [Respect for the human person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), EN, odczyt 29.12.2026. Karty autorskie; niezależna recenzja teologiczna i prawna otwarta.
 
 Dostęp: 24.12.2026. Wymagane niezależna recenzja, dalsza rozbudowa do standardu pełnej lekcji i próba importu Moodle.
