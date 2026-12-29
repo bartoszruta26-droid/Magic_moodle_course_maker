@@ -92,6 +92,25 @@ W § 40 uregulowano przeglądy i odpowiednie czynności dotyczące istniejącej 
 
 W 20 fikcyjnych kartach 15 podaje podstawę zakresu wymagania, 12 dokument potwierdzający, 10 oba. Oba: 50%; tylko podstawa: 5; tylko dowód: 2; brak obu: 3. Wskaźnik nie potwierdza zgodności lokalu. Zachowaj niewiadome i wskaż kompetentną osobę do ich wyjaśnienia. H5P pozostaje powiązany.
 
+## 7. Pracownia F. Kontrola nowelizacji i zakresu zmienionej jednostki
+
+Metryka ELI tekstu jednolitego ustawy o zapobieganiu i zwalczaniu zakażeń, Dz.U. 2025 poz. 1675, wskazuje cztery akty zmieniające po tekście jednolitym [8]. Odczytano ich przepisy zmieniające: Dz.U. 2026 poz. 26, art. 25, dotyczy art. 47 ust. 3b; poz. 791, art. 5, uchyla art. 21d–21f; poz. 1618, art. 2, dodaje art. 41 ust. 6; poz. 1591, art. 1, zmienia termin obowiązywania wykazu w ustawie nowelizującej z 2021 r. [9–12]. Żaden z tych sprawdzonych przepisów nie zmienia wprost analizowanych art. 16 i 22 ustawy podstawowej. Odrębnie trzeba ustalać terminy wejścia zmian w życie (np. art. 25 ustawy z poz. 26 wchodzi w życie 1.01.2027 r.) i późniejsze przepisy, w tym wykonawcze. Nie jest to kompleksowa ocena warunków lokalu.
+
+### Stacja F1. Czytanie nowelizacji
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PS19 | Po ogłoszeniu tekstu jednolitego nie sprawdzono wykazu zmian. | Odczytać metrykę i sprawdzić przepisy zmieniające. |
+| PS20 | Art. 25 aktu zmieniającego uznano za zmianę art. 25 ustawy podstawowej. | Rozpoznać jednostkę wskazaną w treści: art. 47 ust. 3b. |
+| PS21 | Uchylenie art. 21d–21f przedstawiono jako uchylenie art. 22. | Odróżnić wyraźnie wskazany zakres uchylenia. |
+| PS22 | Poz. 1591 potraktowano jako zmianę wszystkich przepisów sanitarnych. | Rozpoznać ustawę nowelizującą i konkretną zmianę terminu. |
+| PS23 | Datę publikacji przyjęto jako datę wejścia w życie art. 25. | Sprawdzić końcowy przepis i wyjątki. |
+| PS24 | Brak zmiany art. 16 i 22 uznano za pełne potwierdzenie zgodności gabinetu. | Oddzielić audyt wybranych przepisów od oceny stanu faktycznego. |
+
+### Stacja F2. Metryka dowodu prawnego
+
+Dla czterech aktów zapisz numer, zmienianą jednostkę, datę wejścia w życie oraz zakres znaczenia dla analizy. Nie dopisuj norm niewynikających z dokumentu. Nie kontaktujemy się z urzędami i nie wydajemy ocen zgodności konkretnych lokali. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Ustawa o działalności leczniczej, Dz.U. 2026 poz. 156, art. 22](https://eli.gov.pl/eli/DU/2026/156/ogl), PL, tekst jednolity; sprawdzić dalsze zmiany przed zastosowaniem.
@@ -103,6 +122,12 @@ W 20 fikcyjnych kartach 15 podaje podstawę zakresu wymagania, 12 dokument potwi
 6. [ELI — rozporządzenie Dz.U. 2019 poz. 595](https://eli.gov.pl/eli/DU/2019/595/ogl), metryka aktu; [tekst jednolity, § 8, 25, 30, 43 i załącznik nr 6](https://eli.gov.pl/api/acts/DU/2022/402/text.html), PL, odczyt 29.12.2026. Odsyłacze do urzędowych tekstów.
 
 7. [ELI, Dz.U. 2022 poz. 402, § 37–40, s. 6–7](https://eli.gov.pl/api/acts/DU/2022/402/text.pdf#page=6), [s. 7](https://eli.gov.pl/api/acts/DU/2022/402/text.pdf#page=7), PL. Sprawdzone 29.12.2026; urzędowe źródło, bez indywidualnej oceny zgodności.
+
+8. [ELI: Dz.U. 2025 poz. 1675, metryka, cztery zmiany](https://eli.gov.pl/eli/DU/2025/1675/ogl).
+9. [Dz.U. 2026 poz. 26, art. 25, s. 19](https://eli.gov.pl/api/acts/DU/2026/26/text/T/D20260026L.pdf#page=19) i [metryka terminów wejścia w życie](https://eli.gov.pl/eli/DU/2026/26/ogl).
+10. [Dz.U. 2026 poz. 791, art. 5, s. 6](https://eli.gov.pl/api/acts/DU/2026/791/text.pdf#page=6).
+11. [Dz.U. 2026 poz. 1618, art. 2](https://eli.gov.pl/api/acts/DU/2026/1618/text/T/D20261618L.pdf).
+12. [Dz.U. 2026 poz. 1591, art. 1](https://eli.gov.pl/api/acts/DU/2026/1591/text/T/D20261591L.pdf). PL, źródła urzędowe sprawdzone 29.12.2026. Audyt ograniczony do wpływu wskazanych nowelizacji na art. 16 i 22.
 
 Odczyt 29.12.2026. Cel 2500–3500 słów; pełny audyt zmian przepisów, recenzja prawna i sanitarna oraz test Moodle pozostają otwarte.
 
