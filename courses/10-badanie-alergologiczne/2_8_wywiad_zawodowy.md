@@ -117,6 +117,25 @@ W niezależnym przeglądzie Kongsupon i wsp. [8] spośród 17 504 zidentyfikowan
 
 Wartość 7/17 504 ≈ 0,040% opisuje relację liczby włączonych badań do zidentyfikowanych pozycji, a nie częstość astmy ani miarę jakości narzędzia. Sporządź zapis obejmujący cel, środowisko, liczebność i granicę zastosowania. Punktujemy rozróżnienie czterech pól oraz uzasadnienie kart. H5P pozostaje powiązany; żadnych testów, kontaktu z materiałami lub osobami.
 
+## 9. Pracownia G. Nadzór nad zdrowiem a źródło danych populacyjnych
+
+Brytyjski HSE [9] odróżnia powtarzaną obserwację zdrowia pracowników narażonych na zagrożenia zawodowe od ogólnych badań przesiewowych i działań promujących zdrowie. Jej celem jest również uzyskanie informacji potrzebnej do oceny zabezpieczeń. Natomiast amerykański CDC/NIOSH [10] opisuje systemy rejestrowania przypadków astmy związanej z pracą, w których wykorzystywane są między innymi dane z różnych instytucji i dokumentacji medycznej. Te dwa przykłady reprezentują inne jednostki analizy i inne cele. Nie stanowią instrukcji prawnej dla polskiego pracodawcy.
+
+### Stacja G1. Metryka informacji
+
+| Karta | Materiał fikcyjny | Rozwiązanie |
+|---|---|---|
+| WZ25 | Zakład przedstawia zbiorczą liczbę osób objętych nadzorem jako liczbę rozpoznanych chorób. | Ustalić rzeczywistą definicję licznika. |
+| WZ26 | Rejestr A obejmuje wyłącznie wnioski odszkodowawcze, a B również zgłoszenia szpitalne. | Różne kanały pozyskania danych mogą ograniczać porównywalność. |
+| WZ27 | Jeden przypadek pojawia się w dwóch źródłach. | Zaznaczyć możliwe nakładanie; nie sumować zgłoszeń jako unikalnych osób. |
+| WZ28 | Zbiorcza statystyka nie obejmuje pracowników zmieniających zatrudnienie. | Odnotować lukę pokrycia, bez domyślnego przypisywania stanu zdrowia. |
+| WZ29 | Z wyniku kontroli zabezpieczeń wywnioskowano indywidualne rozpoznanie alergii. | Oddzielić ocenę warunków od diagnozy klinicznej. |
+| WZ30 | Wzór z HSE potraktowano jako obowiązujący polski formularz. | Rozpoznać jurysdykcję i skierować kwestię prawną do właściwego specjalisty. |
+
+### Stacja G2. Deduplikacja na papierze
+
+Dwa fikcyjne zbiory zawierają 18 i 12 zgłoszeń; pięć oznaczonych kodami ćwiczeniowymi występuje w obu. Łącznie 25 unikalnych rekordów, w tym 13 tylko w A, siedem tylko w B, pięć wspólnych. Przy braku możliwości powiązania rekordów liczba unikalnych mieściłaby się między 18 a 30. Bez liczebności populacji i definicji przypadku nie obliczamy częstości choroby. W zadaniu nie korzystamy z rzeczywistych identyfikatorów, nie łączymy dokumentacji pracowników i nie wysyłamy zgłoszeń. Ocena (10 punktów): cztery za rachunek, trzy za metrykę źródła, trzy za granice wniosku. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC/NIOSH. [Diagnosing Work-related Asthma](https://www.cdc.gov/niosh/asthma/hcp/diagnosing/), EN, odczyt 28.12.2026.
@@ -130,5 +149,8 @@ Wartość 7/17 504 ≈ 0,040% opisuje relację liczby włączonych badań do zid
 
 7. EAACI Task Force. A Novel Questionnaire and Algorithm for Work-Related Asthma Screening and Surveillance: An EAACI Task Force Report. [PMID 40682334](https://pubmed.ncbi.nlm.nih.gov/40682334/), EN, odczyt 29.12.2026.
 8. Kongsupon N, Adab P, Jordan RE, et al. Screening tools for work-related asthma and their diagnostic accuracy: a systematic review. BMJ Open Respir Res. 2025;12:e003251. [PMID 40664435](https://pubmed.ncbi.nlm.nih.gov/40664435/), [DOI](https://doi.org/10.1136/bmjresp-2025-003251), EN, CC BY-NC; wyłącznie odsyłacz, odczyt 29.12.2026.
+
+9. Health and Safety Executive. [Health surveillance: overview](https://www.hse.gov.uk/health-surveillance/overview.htm). Aktualizacja 3.02.2026; EN, Open Government Licence v3.0 z wyjątkami; odsyłacz do źródła, odczyt 29.12.2026.
+10. CDC/NIOSH. [Work-related Asthma Surveillance](https://www.cdc.gov/niosh/surveillance/respiratorydisease/work-related-asthma.html). EN, strona opisująca program 2021–2026; odsyłacz bez reprodukcji mediów, odczyt 29.12.2026.
 
 Niezależna recenzja kliniczna, medycyny pracy oraz test Moodle pozostają otwarte.
