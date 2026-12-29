@@ -69,3 +69,20 @@ Soto G i wsp. [Transportation Walking Among US Adults With and Without Transport
 ## Stacja I. Modelowe mianowniki
 
 W 40 fikcyjnych rekordach 12 wskazuje trudność transportową, 18 opisuje marsz transportowy, sześć oba. Oba: 15%; tylko trudność: 6; tylko marsz: 12; brak obu: 16. Nie są to dane publikacji. Uczestnik przygotowuje neutralną metrykę dwóch kart i oddziela zgłoszenie od decyzji o organizacji pomocy. H5P pozostaje powiązany. Bez pozyskiwania rzeczywistych danych lub inicjowania kontaktu.
+
+## Stacja J. Dane populacyjne a potrzeba indywidualna
+
+Town M i wsp. [MMWR 2024;73(9):204–208](https://www.cdc.gov/mmwr/volumes/73/wr/mm7309a3.htm) analizowali dane BRFSS z 2022 r. Moduł dotyczący społecznych uwarunkowań zdrowia był dobrowolny dla jednostek terytorialnych; dane zebrano w 39 stanach, Dystrykcie Kolumbii i dwóch terytoriach USA. Oszacowania ważone wskazywały 31,9% dla połączonej kategorii izolacji społecznej lub samotności i 24,8% dla braku wsparcia społecznego i emocjonalnego. Osoby z brakującymi odpowiedziami dotyczącego danego obszaru nie były uwzględniane w odpowiadającej mu analizie. Odsetki mogą mieć różne mianowniki i odnosić się do nakładających się kategorii. Nie wolno ich sumować w celu ustalenia liczby osób z jakąkolwiek potrzebą. Różnice opisane w badaniu nie wyjaśniają potrzeb konkretnego pacjenta na podstawie kategorii demograficznej. Nie przenosimy bezpośrednio danych z USA na polską placówkę.
+
+| Karta | Modelowy materiał | Odpowiedź |
+|---|---|---|
+| DS25 | 31,9% nazwano odsetkiem osób mieszkających samotnie. | Zachować definicję połączonej kategorii. |
+| DS26 | Oszacowania 31,9% i 24,8% zsumowano jako liczbę osób z potrzebą. | Kategorie mogą się pokrywać, brak danych łącznych. |
+| DS27 | Wartość ważoną opisano jako prosty odsetek odpowiedzi. | Ustalić metodę oszacowania i mianownik. |
+| DS28 | Brak odpowiedzi uznano za brak potrzeby. | Zachować odrębny status. |
+| DS29 | Dane z grupy demograficznej przypisano osobie. | Zachować autonomię i własną relację. |
+| DS30 | Moduł wybranych jednostek administracyjnych nazwano pełnym spisem ludności. | Rozróżnij badanie ankietowe i zakres terytorialny. |
+
+## Stacja K. Zbiór syntetyczny
+
+W 40 kartach 16 ma opis pierwszej kategorii, 12 drugiej, siedem obie. Co najmniej jedna: 16+12−7 = 21 kart (52,5%); 19 nie ma żadnego z tych zapisów. Brak zapisu nie jest potwierdzeniem braku potrzeb. To wyłącznie model dokumentacji. W parach przygotuj neutralną notatkę z datą, źródłem i niewiadomą, bez przeprowadzania wywiadów na realnych osobach. H5P pozostaje powiązany.
