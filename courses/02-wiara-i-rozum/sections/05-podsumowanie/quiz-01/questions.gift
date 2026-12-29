@@ -183,29 +183,29 @@
 }
 
 ::WR05-25 Zakres korekty::Recenzent wykazuje błąd w jednym obliczeniu przyrodniczym użytym w pracy o relacji nauki do wiary. Co należy zrobić przed obroną? {
-~Poprawić obliczenie, pozostawiając wszystkie wnioski bez sprawdzenia#Korekta może zmieniać przesłankę wniosku.
-~Odrzucić całą argumentację filozoficzną na podstawie samego błędu liczbowego#Trzeba ustalić, które wnioski od niego zależą.
-=Poprawić rachunek i sprawdzić zależne od niego wnioski, osobno wskazując przesłanki niezależne#Zakres korekty wynika ze struktury argumentu.
-~Zamienić rachunek na cytat z dokumentu teologicznego#Cytat nie sprawdza poprawności obliczenia.
+~Poprawić obliczenie, pozostawiając wszystkie wnioski bez sprawdzenia#Rachunek jest częścią uzasadnienia, nie ozdobą. Po jego poprawieniu porównaj nową wartość z warunkiem, na którym oparto wniosek; jeśli warunek nie zachodzi, zmień zakres tezy.
+~Odrzucić całą argumentację filozoficzną na podstawie samego błędu liczbowego#Jedna pomyłka nie rozstrzyga wszystkich twierdzeń pracy. Narysuj zależności między przesłankami i zachowaj te argumenty, których poprawność nie wymaga błędnego wyniku.
+=Poprawić rachunek i sprawdzić zależne od niego wnioski, osobno wskazując przesłanki niezależne#Dobrze. Przykładowo poprawka z 20 do 12 jednostek może obalić zdanie o przekroczeniu progu 15, ale nie musi zmieniać niezależnego argumentu o znaczeniu samego pomiaru.
+~Zamienić rachunek na cytat z dokumentu teologicznego#Cytat teologiczny ma własną funkcję uzasadniającą. Nie weryfikuje działania arytmetycznego; sprawdź rachunek na danych, a następnie jego rolę w argumentacji.
 }
 
 ::WR05-26 Interpretacja przekładu::W dwóch przekładach terminu filozoficznego student znajduje różne polskie odpowiedniki. Buduje argument oparty na jednym z nich. Jak udokumentować wybór? {
-=Porównać kontekst i termin oryginalny, uzasadnić przyjęty odpowiednik i zastrzec granicę pewności#Właściwa atrybucja pomaga odróżnić interpretację od słów autora.
-~Zachować przekład częściej występujący w wyszukiwarce#Częstość nie przesądza sensu konkretnego fragmentu.
-~Uśrednić oba znaczenia i przypisać wynik autorowi#Nie jest to metoda ustalenia historycznego sensu.
-~Wybrać tłumaczenie zgodne z własną konkluzją bez omówienia alternatywy#Takie postępowanie ukrywa ważne założenie.
+=Porównać kontekst i termin oryginalny, uzasadnić przyjęty odpowiednik i zastrzec granicę pewności#Dobrze. W metryce zapisz oryginalny termin, dwa odpowiedniki, kontekst zdania i powód wyboru. Fides et ratio 84 podkreśla wagę interpretacji języka, nie redukując prawdy do samego przekładu.
+~Zachować przekład częściej występujący w wyszukiwarce#Popularność przekładu nie stanowi dowodu jego trafności. Porównaj konkretne wydanie, kontekst oraz sens terminu w innych miejscach tego samego tekstu.
+~Uśrednić oba znaczenia i przypisać wynik autorowi#Złożenie dwóch tłumaczeń może być propozycją interpretacyjną studenta, ale nie wolno przedstawiać jej jako wypowiedzi autora bez podstawy tekstowej.
+~Wybrać tłumaczenie zgodne z własną konkluzją bez omówienia alternatywy#Wybór tłumaczenia wyłącznie dlatego, że potwierdza wniosek, grozi błędnym kołem. Zbadaj, czy alternatywny przekład zmieniłby przesłankę i ujawnij wynik porównania.
 }
 
 ::WR05-27 Praktyka dialogu::W dyskusji uczestnik przyznaje, że nie potrafi ocenić jednego z technicznych argumentów, ale ma uzasadnioną uwagę metodologiczną. Jak odpowiedzieć? {
-~Uznać brak przygotowania technicznego za dowód błędności wszystkich jego uwag#Ocena kompetencji nie zastępuje odpowiedzi na argument.
-~Przyjąć uwagę bez sprawdzenia, aby utrzymać zgodę#Szacunek nie wymaga rezygnacji z oceny racji.
-~Odłożyć całą rozmowę do czasu poznania wszystkich dyscyplin#Można rozstrzygać jasno ograniczone pytania.
-=Rozdzielić pytanie techniczne od metodologicznego, zbadać uwagę i wskazać brakujące źródło#Uczciwy dialog respektuje zarówno wiedzę, jak i jej granice.
+~Uznać brak przygotowania technicznego za dowód błędności wszystkich jego uwag#Brak kompetencji w jednej metodzie nie przekreśla poprawnego pytania o inną metodę. Oceniaj treść uwagi, a nie osobę, i zaznacz, gdzie potrzebny jest ekspert.
+~Przyjąć uwagę bez sprawdzenia, aby utrzymać zgodę#Zgoda dla zachowania uprzejmości nie zastępuje uzasadnienia. Możesz potwierdzić, że pytanie jest ważne, pozostawiając jego odpowiedź do sprawdzenia.
+~Odłożyć całą rozmowę do czasu poznania wszystkich dyscyplin#Nie wszystkie pytania wymagają pełnej wiedzy ze wszystkich dyscyplin. Ustal, co można rozstrzygnąć teraz, a które twierdzenia pozostają warunkowe.
+=Rozdzielić pytanie techniczne od metodologicznego, zbadać uwagę i wskazać brakujące źródło#Dobrze. Fides et ratio 85 wskazuje wartość spójnego poznania. W praktyce nazwij osobno problem techniczny i metodologiczny oraz wskaż, jakiego dowodu brakuje.
 }
 
 ::WR05-28 Wersja końcowa::Po recenzji autor zmienił jedną przesłankę, zawęził tezę i zachował pierwotny kontrargument. Jak wykazać jakość poprawki? {
-~Podać wyłącznie liczbę zmienionych słów#Objętość nie pokazuje naprawy argumentu.
-=Wskazać pierwotny problem, poprawioną przesłankę, zmieniony wniosek i pozostającą trudność#Tak można ocenić, czy poprawka odpowiada recenzji.
-~Usunąć kontrargument, aby tekst był bardziej spójny#Ukrywa to trudność zamiast na nią odpowiedzieć.
-~Podkreślić nowe zdania bez wyjaśnienia ich funkcji#Formatowanie nie przedstawia zależności logicznej.
+~Podać wyłącznie liczbę zmienionych słów#Liczba nowych słów nie mierzy jakości uzasadnienia. Porównaj poprzednią zależność między przesłanką i tezą z zależnością po poprawce.
+=Wskazać pierwotny problem, poprawioną przesłankę, zmieniony wniosek i pozostającą trudność#Dobrze. Zachowaj ślad recenzji, przytocz własną zmienioną przesłankę, pokaż zakres wniosku i pozostaw jasno opisane pytanie, na które korekta jeszcze nie odpowiada.
+~Usunąć kontrargument, aby tekst był bardziej spójny#Usunięcie istotnego kontrargumentu nie rozwiązuje problemu. Zapisz, czy zmiana tezy osłabia kontrargument, czy nadal wymaga dodatkowego uzasadnienia.
+~Podkreślić nowe zdania bez wyjaśnienia ich funkcji#Zaznaczenie zmian pomaga lokalizować zdania, lecz nie ujawnia ich funkcji. Dodaj krótką tabelę problem, odpowiedź, zmieniony wniosek i ograniczenie.
 }
