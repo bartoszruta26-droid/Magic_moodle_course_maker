@@ -136,6 +136,21 @@ W parach jedna osoba otrzymuje G2, druga zapisuje komunikat. Nadawca celowo nie 
 
 **Praca z materiałem źródłowym:** porównaj oficjalną [wersję japońskojęzyczną wytycznej PPGL](https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/ja) [10] z wersją angielską. Zaznacz różnicę między powikłaniami w okresie okołooperacyjnym a dowodem, że dany mechanizm wystąpił u fikcyjnej osoby. Znajdź w [standardzie ADA dotyczącym urządzeń](https://diabetesjournals.org/care/article/50/Supplement_1/S172/173027/7-Diabetes-Technology-Standards-of-Care-in) [11] część o dokładności pomiaru; do karty dodaj własnymi słowami jedną przyczynę możliwej rozbieżności. Są to odsyłacze do wydawców, bez kopiowania grafik lub filmów. Uczestnik nie ćwiczy pomiarów na osobach, nie prowadzi leczenia i nie wyciąga wniosków o guzie na podstawie tych kart.
 
+## 9. Pracownia interpretacji serii przypadków przełomu PPGL
+
+Meijs i wsp. [12] przeanalizowali retrospektywnie dokumentację 199 osób operowanych z powodu PPGL w specjalistycznym ośrodku w Lejdzie w latach 2002–2020. Zidentyfikowano sześć przypadków przełomu, z których cztery opisano szczegółowo za zgodą uczestników. W uwzględnionych opisach występowała zagrażająca życiu niestabilność krążeniowa i dysfunkcja narządów. Mała seria z ośrodka referencyjnego nie pozwala określić częstości w populacji ogólnej, prawdopodobieństwa konkretnej etiologii ani skuteczności wybranej terapii. Nieodnotowanie szczegółów dwóch zdarzeń nie oznacza, że nie wystąpiły.
+
+| Karta | Modelowy materiał | Oczekiwana korekta |
+|---|---|---|
+| GU1 | Cztery szczegółowe opisy nazwano wszystkimi przypadkami przełomu. | Zachować sześć zidentyfikowanych i cztery opisane. |
+| GU2 | 199 osób operowanych uznano za losową próbę całej populacji. | Rozpoznać selekcję ośrodka i zakres badania. |
+| GU3 | Brak szczegółów dwóch zdarzeń zastąpiono ich ujemnym wynikiem. | Zachować brak informacji. |
+| GU4 | Dane z długiego okresu nazwano wynikiem jednego roku. | Ustalić rzeczywisty przedział rekrutacji. |
+| GU5 | Z opisu przełomu wyprowadzono pewną ocenę mechanizmu u kolejnej osoby. | Oddzielić dane historyczne od aktualnej właściwej oceny. |
+| GU6 | W fikcyjnej karcie wystąpiło ciężkie pogorszenie, lecz oczekuje się potwierdzenia guza. | W realnym zagrożeniu natychmiast uzyskać pomoc 112/999, nie odraczać dla etiologii. |
+
+Rachunek: 6/199 ≈ 3,0% w badanej serii, 4/6 ≈ 66,7% szczegółowo opisanych przypadków. Nie są to odsetki prawdopodobieństwa przełomu u pojedynczego pacjenta. Przygotuj krótką metrykę populacji, podgrupy, niewiadomych i granic wniosku. [H5P: cztery pola stanów nagłych](h5p/07_08_cztery_pola_stanow_naglych.h5p) — numerowana infografika, cztery etapy, animacja GIF, trzy decyzje; alternatywa: karty GU1–6. Autorski pakiet content-only, bez badań na osobach, dawkowania lub leczenia; renderowanie i recenzja otwarte.
+
 ## Materiały audiowizualne i źródła internetowe
 
 [Endocrine Society, Genes and Surveillance for Patients and Family With Familial Pheochromocytoma and Paraganglioma Syndromes](https://media.endocrine.org/Video/Genes_and_Surveillance_for_Patients_and_Family_With_Familial_Pheochromocytoma_and_Paraganglioma_Syndromes/3F700304-3E56-41BC-A163-BE01D8068C8F): strona wydawcy zweryfikowana 4.12.2026, nagranie specjalistyczne dotyczące dziedzicznych zespołów i nadzoru, EN według tytułu. Odtwarzanie, napisy, ewentualne wymagania dostępu i zasady ponownego użycia niepotwierdzone. Nie używamy materiału do decyzji ratunkowych. **Zadanie dostępne bez wideo:** w oparciu o kliniczne źródła [2,3] i §3 oddziel na karcie A informacje istotne do przekazu teraz od informacji o hospitalizacji, rodzinie lub genetyce do uzupełnienia w opiece dalszej.
@@ -157,6 +172,8 @@ W parach jedna osoba otrzymuje G2, druga zapisuje komunikat. Nadawca celowo nie 
 
 10. Japan Endocrine Society. Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025. Endocr J. 2026;73(1). doi:10.1507/endocrj.EJ25-0165. [Pełna wersja EN](https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/en), [JA](https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/ja); odczyt 26 gru 2026. Część I-4, powikłania okołooperacyjne.
 11. American Diabetes Association Professional Practice Committee. 7. Diabetes Technology: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). doi:10.2337/dc27-S007. [Część Device Accuracy](https://diabetesjournals.org/care/article/50/Supplement_1/S172/173027/7-Diabetes-Technology-Standards-of-Care-in); odczyt 26 gru 2026. Zakres: pomiar glukozy w opiece diabetologicznej, nie diagnostyka insulinoma.
+
+12. Meijs AC, Snel M, Corssmit EPM. Pheochromocytoma/paraganglioma crisis: case series from a tertiary referral center for pheochromocytomas and paragangliomas. Hormones (Athens). 2021;20(2):395–403. [PMID 33575936](https://pubmed.ncbi.nlm.nih.gov/33575936/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC8110488/), doi:10.1007/s42000-021-00274-6. EN, odczyt 29.12.2026; odsyłacz do serii przypadków bez reprodukcji procedur.
 
 **Stan:** rozdział roboczy. Niezależna recenzja kliniczna, lokalna redakcja dydaktyczna i próba importu do Moodle pozostają otwarte.
 
