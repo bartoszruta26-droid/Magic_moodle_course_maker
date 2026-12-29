@@ -1,0 +1,71 @@
+::med10_1_1_2_hosg_01::Karta ma tytuł Higiena, opis dotyczy pisowni. Jakie pole potwierdza tytuł? {
+~H#Opis nie wskazuje dyscypliny.
+=S#Potwierdza wystąpienie polskiego słowa.
+~O#Nie wskazano dziedziny pracy.
+}
+
+::med10_1_1_2_hosg_02::Opis jawnie wskazuje occupational hygiene. Według umownej relacji jakie znaczniki zakresu? {
+=H oraz O#H należy także do O.
+~Tylko S#Angielski termin nie jest polskim słowem.
+~Tylko O#Wskazano H.
+}
+
+::med10_1_1_2_hosg_03::Opis mówi o occupational health bez wskazania konkretnej dyscypliny. Co można ustalić? {
+~H musi występować#Nie wynika węższy zakres.
+~Nie ma O#O jest jawne.
+=O, H pozostaje nieustalone#Opis wskazuje szeroką dziedzinę.
+}
+
+::med10_1_1_2_hosg_04::Karty M1 i M2 mają ten sam tytuł, lecz różne opisy. Co wynika? {
+~Mają identyczny zakres#Różnica jest zapisana.
+~Obie mają H#Nie każda wskazuje H.
+=Tytuł sam nie wyznacza przedmiotu#Opisy rozróżniają temat.
+}
+
+::med10_1_1_2_hosg_05::Karta D ma słowo higiena, ale brak opisu. Co można podać? {
+~Na pewno H#Nie podano opisu.
+=S i nieustalony zakres#S jest widoczne, zakres nie.
+~Na pewno nie H#Brak danych nie jest negacją.
+}
+
+::med10_1_1_2_hosg_06::W modelu H należy do O. Czy O zawsze wskazuje H? {
+=Nie#O jest szerszą dziedziną.
+~Tak#Relacja nie jest równoważnością.
+~O i H to identyczne napisy#Nazwy i zakresy różnią się.
+}
+
+::med10_1_1_2_hosg_07::Zdanie mówi, że nie omawia higieny pracy. Jak traktować wystąpienie słowa? {
+~S nie istnieje#Napis jest wydrukowany.
+~S dowodzi H#Negacja nie jest potwierdzeniem.
+=S może być obecne mimo negacji H#Słowo może być przedmiotem negacji.
+}
+
+::med10_1_1_2_hosg_08::Opis wskazuje zakres occupational hygiene, lecz nie używa polskiego słowa. Co wynika? {
+~Brak H#Polskie słowo nie jest konieczne.
+=H mimo braku S#Zakres wynika z opisu.
+~Tylko S#S to dosłowne polskie wystąpienie.
+}
+
+::med10_1_1_2_hosg_09::L5 opisuje zarówno H jak i ergonomię w O. Co oznacza to dla zakresu? {
+=Może łączyć więcej niż jedną dyscyplinę#Nie przyjęto rozłączności.
+~Musi być wyłącznie H#Opis wymienia obie.
+~Musi nie mieć O#O jest jawne.
+}
+
+::med10_1_1_2_hosg_10::Na podstawie dostępnego tytułu można ocenić rzeczywiste bezpieczeństwo pracy? {
+~Tak, gdy jest słowo higiena#Słowo nie opisuje rzeczywistej sytuacji.
+=Nie#To analiza tekstu.
+~Tak, gdy jest H#H to zakres pojęcia.
+}
+
+::med10_1_1_2_hosg_11::Karta C dotyczy słowa, karta D nie ma opisu. Obie mają S. Co je różni? {
+=C ma jawny przedmiot językowy, D nie ma opisu#To różnica informacji.
+~Nie różnią się niczym#Zakres D nieustalony.
+~D musi mieć H#Brak podstaw.
+}
+
+::med10_1_1_2_hosg_12::Jaką funkcję ma pole G? {
+~Stanowi skalę ryzyka#Brak pomiarów i parametrów.
+~Wyznacza obowiązki zawodowe#Nie interpretujemy prawa.
+=Wskazuje granicę ustalenia na podstawie tekstu#To ograniczenie informacji.
+}
