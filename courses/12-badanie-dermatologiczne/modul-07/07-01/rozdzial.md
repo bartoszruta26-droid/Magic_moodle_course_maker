@@ -34,9 +34,17 @@ flowchart TD
 
 Opis alternatywny: rozdzielamy źródło, cechy, warunki i ograniczenia. Diagram dotyczy dokumentacji, nie ruchów wykonywanych na skórze. Przy bezpośrednim zagrożeniu zdrowia lub życia pomoc 112/999 ma pierwszeństwo. [Pracownia](praktyka.md) utrwala bezpieczny zakres opisu.
 
+## 7.1.4. Odtwarzalność opisu temperatury
+
+Zaproudina i wsp. [3] badali odtwarzalność termografii powierzchni skóry u 16 zdrowych młodych mężczyzn, dwóch obserwatorów, w dwóch kolejnych dniach. Średni współczynnik ICC między oceniającymi wyniósł 0,88, ale stabilność czasowa zależała od okolicy, a dla różnic między stronami odnotowano zmniejszenie zgodności w czasie. Badanie nie porównywało dotyku z termografią ani nie ustalało kryteriów chorób skóry. Wysoka odtwarzalność obserwatorów w danym modelu nie gwarantuje stabilności biologicznej, zgodności metod czy trafności rozpoznania.
+
+[Pracownia D–E](praktyka.md#stacja-d-zgodność-i-czas) polega na porównaniu metryk gotowych fikcyjnych raportów. ICC nie wyrażamy w stopniach ani jako procentu poprawnych rozpoznań. Nie wykonujemy żadnych pomiarów, ekspozycji termicznej lub badania dotykiem.
+
 ## Źródła
 
 1. DermNet. [Examination of the skin](https://dermnetnz.org/cme/principles/examination-of-the-skin), EN, opis zakresu cech i zgody; odsyłacz bez reprodukcji procedur.
 2. NICE. [Pressure ulcers: prevention and management, CG179](https://www.nice.org.uk/guidance/cg179/chapter/Recommendations), EN, pkt 1.1.5, zakres dorosłych z wysokim ryzykiem odleżyn. Odczyt 29.12.2026.
+
+3. Zaproudina N, Varmavuo V, Airaksinen O, Närhi M. Reproducibility of infrared thermography measurements in healthy individuals. Physiol Meas. 2008;29(4):515–524. [PMID 18401069](https://pubmed.ncbi.nlm.nih.gov/18401069/), DOI 10.1088/0967-3334/29/4/007. EN; odsyłacz do badania pierwotnego, odczyt 29.12.2026, bez reprodukcji procedury.
 
 Recenzja kliniczna i dydaktyczna oraz Moodle otwarte.
