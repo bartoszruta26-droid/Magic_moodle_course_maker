@@ -1449,6 +1449,21 @@ Wynik testu jest narzędziem dydaktycznym i nie stanowi oceny kompetencji zawodo
 
 ---
 
+## 23.1. Pracownia danych: białka transportowe i frakcja wolna
+
+Hamrahian i wsp. [9] porównali stężenia kortyzolu całkowitego i wolnego u 66 krytycznie chorych osób oraz 33 zdrowych ochotników. Grupę chorych podzielono na 36 osób z hipoproteinemią i 30 z albuminą bliską wartościom prawidłowym według definicji badania. Autorzy obserwowali niższe poziomy całkowitego kortyzolu w grupie z hipoproteinemią, przy podobnych średnich stężeniach wolnych w obu grupach chorych. Czternaście osób z hipoproteinemią miało w badaniu nieprawidłowo niski wynik całkowity po stymulacji według ówczesnego kryterium, podczas gdy frakcja wolna u tych osób nie wykazywała takiego obniżenia. To historyczne badanie konkretnego kontekstu intensywnej opieki, a nie aktualny protokół diagnostyczny ani wskazanie do terapii. Nie reprodukujemy testu dynamicznego i nie stosujemy jego progów. Zmiana białek transportowych jest jednym z możliwych uwarunkowań odczytu stężenia całkowitego, nie jedynym mechanizmem zaburzeń regulacji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| FH1 | 66 chorych i 33 ochotników uznano za 99 chorych. | Rozdziel populacje. |
+| FH2 | Kortyzol całkowity nazwano frakcją wolną. | Zachowaj definicję oznaczanej wielkości. |
+| FH3 | Podobne średnie przedstawiono jako identyczność każdego wyniku. | Średnia grupowa nie określa rozrzutu indywidualnego. |
+| FH4 | Historyczną klasyfikację zastosowano jako dzisiejszy próg leczenia. | Nie przenosimy kryterium bez aktualnej walidacji. |
+| FH5 | 14 osób odniesiono do mianownika 99. | W omawianej analizie to podgrupa 36 osób. |
+| FH6 | Raport bez danych o metodzie uznano za kompletny. | Zachowaj niewiadomą i potrzebę właściwej oceny. |
+
+14/36 ≈ 38,9% w określonej podgrupie; to nie odsetek wszystkich chorych ani współczesna częstość niewydolności nadnerczy. W abstrakcyjnym modelu 100 jednostek całkowitej wielkości składa się z 95 związanych i pięciu wolnych. Udział wolny wynosi 5%, ale nie jest to rzeczywista wartość hormonalna. Przygotuj metrykę zmiennej, populacji i granic wniosku. H5P pozostaje powiązany.
+
 ## 24. Bibliografia i źródła do dalszej nauki
 
 ### 1.4.80. Podstawowe źródła podręcznikowe i internetowe
@@ -1468,6 +1483,8 @@ Wynik testu jest narzędziem dydaktycznym i nie stanowi oceny kompetencji zawodo
 7. Boron Walter F, Boulpaep Emile L. Medical Physiology. 4th ed. Philadelphia: Elsevier; 2022. Fizjologia komórkowa, transport błonowy, sygnalizacja i integracja czynności narządów.
 
 8. NCBI Bookshelf. Signaling Molecules and Their Receptors. Rozdział dotyczący receptorów wewnątrzkomórkowych i steroidowej rodziny receptorów. Dostęp: [NCBI Bookshelf – NBK9924](https://www.ncbi.nlm.nih.gov/books/NBK9924/).
+
+9. Hamrahian AH, Oseni TS, Arafah BM. Measurements of serum free cortisol in critically ill patients. N Engl J Med. 2004;350:1629–1638. [PMID 15084695](https://pubmed.ncbi.nlm.nih.gov/15084695/), EN, abstrakt odczytano 29.12.2026. Bez odtwarzania procedury i kryteriów klinicznych.
 
 ### 1.4.81. Zasady korzystania ze źródeł
 
