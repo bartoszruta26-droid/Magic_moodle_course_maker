@@ -77,6 +77,8 @@ Proponowany wymiar: 240 godzin (120 teorii, 120 praktyki).
 
 ### 2.12. Kwestionariusze
 
+- [Opracowanie pojęciowe i pracownia papierowa 2.12](2_12_kwestionariusze.md) — do recenzji.
+
 ## Moduł 3. Badanie przedmiotowe
 
 ### 3.1. Stan ogólny
