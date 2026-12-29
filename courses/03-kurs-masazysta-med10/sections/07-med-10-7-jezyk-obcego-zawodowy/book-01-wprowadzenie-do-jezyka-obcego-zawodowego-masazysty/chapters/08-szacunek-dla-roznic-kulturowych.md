@@ -67,11 +67,39 @@ Każda para czyta kartę, formułuje dwa zdania po angielsku, tłumaczy je na po
 
 Prawda wymaga uczciwego przyznania braku zrozumienia; piękno wyraża się w życzliwej komunikacji; sprawiedliwość oznacza jednolity standard szacunku i bezpieczeństwa.
 
+## 6. Pracownia II. Pokora kulturowa i poprawianie własnych założeń
+
+AHRQ w narzędziu *Consider Culture* [4] wskazuje, że kompetencje międzykulturowe rozwijają się poprzez uczenie się od rozmówcy, refleksję nad własnymi założeniami i ograniczanie przewagi wynikającej z zawodowej roli. W zawodowym języku angielskim ważne są również intonacja, możliwość odmowy oraz odróżnienie prośby od polecenia. Nie wystarczy poprawna gramatyka, jeśli zdanie narzuca cudzą preferencję. Równocześnie szacunek nie obliguje do realizacji prośby, której nie można bezpiecznie wykonać w granicach kompetencji. Ćwiczymy wyłącznie język i organizację, nie sytuacje zabiegowe.
+
+### Stacja A. Zmień komunikat
+
+| Karta | Nieodpowiedni zwrot EN | Proponowana poprawa EN / PL |
+|---|---|---|
+| SC1 | You people always prefer this. | What would work best for you? / Co będzie dla Ciebie odpowiednie? |
+| SC2 | Your family will decide. | Who would you like to involve? / Kogo chcesz włączyć w rozmowę? |
+| SC3 | Everyone understands this form. | I can explain this part in another way. / Mogę wyjaśnić tę część inaczej. |
+| SC4 | You must explain your private reasons. | You can tell me only what is relevant. / Możesz podać tylko to, co jest istotne. |
+| SC5 | I know what you mean. | Let me check that I understood your request. / Sprawdzę, czy dobrze rozumiem Twoją prośbę. |
+| SC6 | We can do everything you ask. | Let me check what we can safely arrange. / Sprawdzę, co możemy bezpiecznie zorganizować. |
+
+### Stacja B. Modelowa rozmowa o dostępie
+
+**A:** I would prefer information in writing.  
+**B:** Of course. I can give you a short written summary. Would you like more time to read it?  
+**A:** Yes, please.  
+**B:** Let me know if any part is unclear.
+
+**Zadanie:** przetłumacz dialog i przygotuj wersję, w której materiał pisemny nie jest jeszcze dostępny. Odpowiedź powinna uczciwie wskazywać brak, możliwą alternatywę i status ustalenia. Przykład: *The written version is not ready yet. I can check when it will be available.* Zapisz: forma preferowana — pisemna, status — do sprawdzenia. Nie obiecuj terminu bez potwierdzenia.
+
+W fikcyjnym zbiorze 16 dialogów 12 zawiera neutralne pytanie, 11 proponuje alternatywę, osiem oba. Oba: 50%; tylko pytanie: 4; tylko alternatywa: 3; brak obu: 1. Mierzymy jakość modelowych zdań, nie kulturę ani zdolności uczestników. Dotychczasowe H5P pozostaje powiązane; nie zbieramy rzeczywistych danych.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji) (PL).
 2. Rzecznik Praw Pacjenta. [Prawo do godności i intymności](https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi) (PL).
 3. US HHS. [National CLAS Standards](https://thinkculturalhealth.hhs.gov/clas/standards), standardy 5–8 (EN).
+
+4. AHRQ. [Consider Culture: Tool 10](https://www.ahrq.gov/health-literacy/improve/precautions/tool10.html), 3rd ed., EN, przegląd 02.2024. Odczyt 29.12.2026, przykładowe dialogi autorskie.
 
 Odsyłacze zweryfikowano 29.12.2026. Zastąpiono ogólny szablon zabiegowy materiałem językowym adekwatnym do tytułu; poprzednia wersja pozostaje w historii Git. Nie zmieniono programu, kwalifikacji ani konfiguracji.
 
