@@ -55,6 +55,12 @@ AHRQ w narzędziu 9 [5] rozróżnia preferowaną formę języka ustnego i pisemn
 
 W fikcyjnej karcie zapisujemy osobno preferencję, sposób wsparcia, potwierdzony zakres oraz nierozwiązane pytanie. Nie należy traktować osoby towarzyszącej jako automatycznego tłumacza, uprawnionego odbiorcy informacji lub reprezentanta osoby chorej. [Stacja F–G](praktyka.md#stacja-f-wsparcie-językowe) ćwiczy organizację i odpowiedzialność, bez tłumaczenia rzeczywistych danych zdrowotnych.
 
+## 6. Indywidualne preferencje i pokora kulturowa
+
+AHRQ w narzędziu 10 [6] podkreśla, że przynależność do grupy nie pozwala przewidzieć preferencji konkretnego człowieka. W kontekście internistyki znaczenie może mieć sposób zwracania się do osoby, oczekiwany poziom szczegółowości wyjaśnienia i zakres udziału innych ludzi. Poznajemy potrzebę, nie przypisujemy jej z góry na podstawie wyglądu, języka lub wyznania. Zapis powinien obejmować tylko informacje istotne dla sprawy. Nie żądamy ujawnienia tożsamości, przekonań ani historii rodzinnej jako warunku uzyskania opieki.
+
+[Stacje H–I](praktyka.md#stacja-h-preferencja-a-założenie) dotyczą fikcyjnych komunikatów i organizacji dostępnego kontaktu, bez rzeczywistych wywiadów. Preferencja sposobu przekazu nie jest decyzją kliniczną, a odmowa podania zbędnej informacji nie dowodzi braku współpracy.
+
 ## Źródła
 
 1. NICE. [CG138, komunikacja, 1.5.4–1.5.7](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429#page=16), EN.
@@ -64,5 +70,7 @@ W fikcyjnej karcie zapisujemy osobno preferencję, sposób wsparcia, potwierdzon
 4. AHRQ. [Encourage Questions, Tool 14, 3rd ed.](https://www.ahrq.gov/health-literacy/improve/precautions/tool14.html), EN, odczyt 29.12.2026. Odsyłacz do oficjalnego opracowania; przykłady przygotowane samodzielnie.
 
 5. AHRQ. [Address Language Differences, Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), 3rd ed., EN, preferencje językowe i kwalifikowany tłumacz. Odczyt 29.12.2026; odsyłacz bez reprodukcji dokumentu.
+
+6. AHRQ. [Consider Culture, Tool 10](https://www.ahrq.gov/health-literacy/improve/precautions/tool10.html), 3rd ed., EN, przegląd 02.2024, odczyt 29.12.2026. Odsyłacz do oficjalnego opracowania, bez reprodukcji dokumentu.
 
 Recenzja i Moodle otwarte.

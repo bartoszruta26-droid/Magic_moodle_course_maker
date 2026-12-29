@@ -52,3 +52,18 @@ W 20 fikcyjnych notatkach 16 zawiera pytanie, 12 odpowiedź, dziesięć oba pola
 ## Stacja G. Status przekazu
 
 W 18 fikcyjnych rekordach 14 podaje preferowany język ustny, 11 pisemny, dziewięć oba. Oba: 50%; tylko ustny: 5; tylko pisemny: 2; brak obu: 2. Kontrolujemy kompletność organizacyjnego zapisu, nie rozumienie języka. Zespół poprawia przykładową notatkę, która myli ofertę tłumacza z wykonanym kontaktem. Nie prowadzi rzeczywistej rozmowy ani nie ustala leczenia.
+
+## Stacja H. Preferencja a założenie
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TK19 | Dwie osoby używają tego samego języka, ale oczekują różnych form informacji. | Zachować indywidualnie wskazane preferencje. |
+| TK20 | Osobie przypisano życzenie obecności rodziny na podstawie pochodzenia. | Nie zastępować własnej deklaracji stereotypem. |
+| TK21 | W notatce ogólną informację o kulturze zapisano jako konkretną decyzję. | Wyraźnie oddzielić kontekst od woli osoby. |
+| TK22 | Osoba chce najpierw otrzymać krótkie podsumowanie, a potem szczegóły. | Uzgodnić sposób przekazu, nie wnioskować o zdolnościach. |
+| TK23 | Organizator domaga się deklaracji religijnej, choć nie ma związku ze sprawą. | Ograniczyć zakres informacji do potrzeb kontaktu. |
+| TK24 | Informacja o zwyczaju została zapisana jako odmowa leczenia. | Nie przypisywać decyzji; pozostawić właściwej osobie wyjaśnienie. |
+
+## Stacja I. Kompletność i źródło zapisu
+
+W 16 modelowych kartach dziesięć zawiera wyrażoną preferencję, 12 jej źródło, osiem oba. Oba: 50%; tylko preferencja: 2; tylko źródło: 4; brak obu: 2. To wynik kontroli dokumentacji, nie charakterystyka kulturowa ludzi. Przepisz dwa fikcyjne zapisy bez przypisywania narodowości, wyznania ani intencji. Nie prowadzimy rzeczywistej rozmowy i nie rozstrzygamy leczenia.
