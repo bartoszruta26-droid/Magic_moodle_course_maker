@@ -126,6 +126,21 @@ Ekbom i wsp. [9] oceniali gotowość do przejścia do opieki dorosłych u młodz
 
 26/38 ≈ 68,4%; w odrębnym fikcyjnym modelu 20 kart obejmuje 12 deklaracji gotowości i 14 potwierdzeń odbycia wizyty, osiem obu. Oba: 40%; tylko deklaracja: cztery; tylko wizyta: sześć; żadne: dwa. To karty dydaktyczne, nie dane badania. Oznacz każde pole z osobnym źródłem i czasem, nie wymuszając deklaracji. H5P pozostaje powiązany.
 
+## 7.5. Pracownia H. Wiedza, praktyczne doświadczenie i możliwość samodzielnej rozmowy
+
+Van Alewijk i wsp. [10] zbadali przekrojowo 57 osób z rzadkimi zaburzeniami endokrynologicznymi, z medianą wieku 17 lat. Zastosowano internetowy kwestionariusz zawierający 54 pytania w siedmiu obszarach przed pierwszą wspólną wizytą u endokrynologów dziecięcych i dla dorosłych. W opisie wyników około jedna siódma osób nie znała nazwy swojego zaburzenia, ponad jedna piąta nie zamawiała samodzielnie kolejnych recept, a około dwie trzecie nie przeprowadziło dotąd indywidualnej rozmowy z lekarzem. Są to odrębne doświadczenia i umiejętności, a nie cechy moralne. Nie można dodawać odsetków bez danych o nakładaniu kategorii. Badanie nie dowodzi, że młoda osoba musi wykonywać wszystkie czynności bez pomocy, ani że udział opiekuna jest szkodliwy. W pracowni nie stosujemy kwestionariusza, nie oceniamy kompetencji dzieci i nie ustalamy planu leczenia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DM25 | Medianę 17 lat nazwano wiekiem każdego uczestnika. | Rozdziel miarę grupową i dane indywidualne. |
+| DM26 | 54 pytania nazwano liczbą uczestników. | To wielkość narzędzia. |
+| DM27 | Brak osobistej rozmowy nazwano brakiem chęci do rozmowy. | Rozdziel doświadczenie i preferencję. |
+| DM28 | Wsparcie opiekuna uznano za niepowodzenie młodej osoby. | Nie utożsamiaj wsparcia z oceną wartości. |
+| DM29 | Trzy udziały dodano jako sumę osób z trudnościami. | Brakuje danych o wspólnym występowaniu. |
+| DM30 | Wynik kwestionariusza wykorzystano do zmiany farmakoterapii. | Decyzja kliniczna pozostaje w zakresie kompetencji zespołu. |
+
+W modelowych 20 kartach 13 opisuje preferowany sposób przekazania informacji, 11 możliwość rozmowy na osobności, osiem oba. Oba: 40%; tylko preferencja: pięć; tylko możliwość: trzy; żadne: cztery. Nie jest to miara gotowości do samodzielnego leczenia. Przygotuj dwie neutralne metryki, zachowując możliwość wsparcia i wolny wybór osoby. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. American Thyroid Association. Hypothyroidism in Children and Adolescents. [Materiał](https://www.thyroid.org/hypothyroidism-children-adolescents/).
@@ -141,5 +156,7 @@ Ekbom i wsp. [9] oceniali gotowość do przejścia do opieki dorosłych u młodz
 8. [Transition from Paediatric to Adult Care in CAH: 20 Years of Experience at a Tertiary Referral Center](https://pubmed.ncbi.nlm.nih.gov/38171370/), PMID 38171370, EN, abstrakt odczytano 29.12.2026. Odsyłacz do analizy organizacji opieki, nie instrukcja kliniczna.
 
 9. Ekbom K, Lajic S, Falhammar H, Nordenström A. Transition Readiness in Adolescents and Young Adults Living With Congenital Adrenal Hyperplasia. Endocr Pract. 2023 Apr. [PMID 36693541](https://pubmed.ncbi.nlm.nih.gov/36693541/), doi:10.1016/j.eprac.2023.01.010, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji kwestionariuszy.
+
+10. van Alewijk L, Davidse K, Pellikaan K, et al. Transition readiness among adolescents with rare endocrine conditions. Endocr Connect. 2021;10(4):432–446. [PMID 33764888](https://pubmed.ncbi.nlm.nih.gov/33764888/), doi:10.1530/EC-20-0304, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariusza.
 
 Materiał dydaktyczny do niezależnej recenzji pediatrycznej, endokrynologicznej, psychologicznej i prawnej oraz próby importu Moodle.
