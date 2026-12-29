@@ -117,6 +117,25 @@ AHRQ w aktualnym trzecim wydaniu *Address Language Differences* [5] rozróżnia 
 
 Kursant tłumaczy dialog i przygotowuje neutralny zapis czterech pól: język rozmowy, język tekstu, odbiorca uprawniony do informacji, status dostępności. Nie obiecuje dostarczenia materiału, dopóki dostępność nie jest potwierdzona. W 20 modelowych kartach 16 ma język rozmowy, 12 język tekstu, 10 oba; tylko rozmowa: 6, tylko tekst: 2, żadne: 2. To kontrola kompletności, nie ocena kompetencji osób. Nie stosujemy rzeczywistych dokumentów ani translatorów zawierających dane osobowe. H5P pozostaje powiązany.
 
+## 8. Pracownia IV. Włączenie osoby towarzyszącej bez utraty prywatności
+
+AHRQ w narzędziu *Include Family and Friends* [6] wskazuje możliwość wspierania rozmówcy przez bliskich w przygotowaniu pytań, zapamiętywaniu informacji oraz wyrażaniu potrzeb. Jednocześnie osoba korzystająca z usług powinna mieć możliwość wypowiedzenia się bez dominacji osoby towarzyszącej oraz omówienia prywatnej sprawy bez świadków. Obecność bliskiej osoby nie jest równoznaczna z dowolnym upoważnieniem do uzyskiwania informacji. W warunkach polskich zakres upoważnienia i wyjątki ocenia się według właściwego prawa i rodzaju działalności. Ćwiczenie dotyczy komunikacji, nie rozstrzygania praw rodzinnych.
+
+### Stacja A. Sześć scenariuszy PL/EN
+
+| Karta | Modelowy problem | Neutralne zdanie |
+|---|---|---|
+| SC13 | Osoba towarzysząca odpowiada przed zainteresowanym. | I would like to hear your own preference first. / Najpierw chciałabym poznać Twoją preferencję. |
+| SC14 | Nie wiadomo, czy obecność bliskiego jest nadal pożądana. | Would you like your companion to stay for this part? / Czy chcesz, aby osoba towarzysząca została na tę część? |
+| SC15 | Rozmówca chce, aby znajomy robił notatki. | What information would you like your companion to note down? / Jaką informację ma zanotować osoba towarzysząca? |
+| SC16 | Wcześniejsza zgoda dotyczyła tylko organizacji terminu. | Let us check separately who may receive the other information. / Ustalmy osobno, kto może otrzymać pozostałe informacje. |
+| SC17 | Bliski oczekuje przekładu informacji poufnej. | We need to check access to qualified language support. / Musimy sprawdzić dostęp do kompetentnego wsparcia językowego. |
+| SC18 | Osoba woli zmienić ustaloną formę kontaktu. | Thank you for telling me. We can review your communication preference. / Dziękuję za informację. Możemy ponownie ustalić preferowaną formę kontaktu. |
+
+### Stacja B. Granice uzgodnienia
+
+W fikcyjnym modelu 18 kart 14 ma odnotowaną preferencję obecności bliskiej osoby, 12 określa zakres informacji, 10 ma oba pola. Oba: 55,6%; tylko obecność: 4; tylko zakres: 2; brak obu: 2. Sporządź po angielsku i polsku dwa różne komunikaty: zaproszenie osoby towarzyszącej i ustalenie zakresu upoważnienia. Rozróżnij propozycję, akceptację i stan wymagający właściwego potwierdzenia. Nie używamy danych rzeczywistych, nie wykonujemy zabiegów, nie składa się oświadczeń za inne osoby. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji) (PL).
@@ -126,6 +145,8 @@ Kursant tłumaczy dialog i przygotowuje neutralny zapis czterech pól: język ro
 4. AHRQ. [Consider Culture: Tool 10](https://www.ahrq.gov/health-literacy/improve/precautions/tool10.html), 3rd ed., EN, przegląd 02.2024. Odczyt 29.12.2026, przykładowe dialogi autorskie.
 
 5. AHRQ. [Address Language Differences: Tool 9](https://www.ahrq.gov/health-literacy/improve/precautions/tool9.html), 3rd ed., EN, odczyt 29.12.2026. Dialogi autorskie; odsyłacz do materiału instytucjonalnego.
+
+6. AHRQ. [Include Family and Friends: Tool 22](https://www.ahrq.gov/health-literacy/improve/precautions/tool22.html), 3rd ed., EN. Odczyt 29.12.2026; materiał organizacyjny, dialogi autorskie.
 
 Odsyłacze zweryfikowano 29.12.2026. Zastąpiono ogólny szablon zabiegowy materiałem językowym adekwatnym do tytułu; poprzednia wersja pozostaje w historii Git. Nie zmieniono programu, kwalifikacji ani konfiguracji.
 
