@@ -104,6 +104,23 @@ Sana i wsp. [6] przedstawili przekrojowe porównanie obrazowania u 134 osób z p
 
 W abstrakcyjnym modelu 20 kart metoda A ma 12 oznaczeń dodatnich, metoda B dziesięć. Osiem ma oba. Dla tej tabeli A względem B: 8/12 ≈ 66,7% dodatnich oznaczeń A pokrywa się z B, zaś 8/10 = 80% dodatnich oznaczeń B pokrywa się z A. To różne mianowniki i syntetyczne dane, nie wskaźniki medyczne. Opracuj metrykę jednostki, źródła i ograniczenia. H5P pozostaje powiązany.
 
+## 10. Stacja I. Jedna osoba, dwie strony i kilka struktur
+
+Alasaarela i Alasaarela [7] opisali 44 osoby z reumatoidalnym zapaleniem stawów (88 barków); osobną grupę 30 zdrowych ochotników (60 barków) wykorzystano do ujednolicenia metody. Wśród osób z RZS w 61 barkach u 35 osób odnotowano zapalenie kaletki podbarkowo-podnaramiennej, a w 51 barkach u 32 osób cechy zapalenia błony maziowej stawu ramiennego. Jedna osoba może mieć cechy w obu barkach oraz w kilku strukturach tego samego barku. Liczby nie są prostymi, rozłącznymi kategoriami; bez tabeli współwystępowania nie ustalimy, ile osób miało obie cechy. Wyniki dotyczą historycznego badania określonej grupy, a nie częstości wszystkich chorób barku. Nie wybieramy techniki obrazowania ani nie wyprowadzamy indywidualnego rozpoznania z proporcji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| KB25 | 61 badanych barków nazwano 61 osobami. | Rozdziel jednostki. |
+| KB26 | 35/44 przekazano jako udział barków. | To udział osób. |
+| KB27 | 61 + 51 opisano jako liczbę różnych barków. | Brak informacji o nakładaniu kategorii. |
+| KB28 | Grupę ochotników dodano do mianownika bez uzasadnienia. | Zachowaj osobne role grup. |
+| KB29 | Cechę kaletki utożsamiono z cechą stawu ramiennego. | Zachowaj nazwę struktury. |
+| KB30 | Wynik publikacji przypisano osobie zgłaszającej ból. | Nie zastępuje indywidualnej oceny. |
+
+### Stacja J. Sprawozdanie z dwiema jednostkami
+
+61/88 ≈ 69,3% barków oraz 35/44 ≈ 79,5% osób; 51/88 ≈ 58,0% barków oraz 32/44 ≈ 72,7% osób. Proporcje różnią się, ponieważ jednostki są powiązane wewnątrz osób. Sporządź metrykę dwóch rzędów tabeli, z osobną kolumną „liczba osób” i „liczba barków”. Następnie wpisz „współwystępowanie nieustalone” zamiast wyliczać je z samych sum. To analiza opublikowanego zestawienia i kart fikcyjnych, nie badanie kliniczne. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NHS. [Bursitis](https://www.nhs.uk/conditions/bursitis/), EN.
@@ -115,3 +132,5 @@ W abstrakcyjnym modelu 20 kart metoda A ma 12 oznaczeń dodatnich, metoda B dzie
 5. Daghir AA, Sookur PA, Shah S, Watson M. Dynamic ultrasound of the subacromial-subdeltoid bursa in patients with shoulder impingement: a comparison with normal volunteers. Skeletal Radiol. 2012;41(9):1047–1053. [PMID 21997670](https://pubmed.ncbi.nlm.nih.gov/21997670/), doi:10.1007/s00256-011-1295-z, EN, abstrakt odczytano 29.12.2026.
 
 6. Sana M, Arif J, Umair M, et al. Diagnostic accuracy of ultrasonography in the detection of subacromial bursitis using magnetic resonance imaging as the gold standard. Cureus. 2026. [PMID 42614970](https://pubmed.ncbi.nlm.nih.gov/42614970/), doi:10.7759/cureus.112955, EN, abstrakt odczytano 29.12.2026.
+
+7. Alasaarela EM, Alasaarela EL. Ultrasound evaluation of painful rheumatoid shoulders. J Rheumatol. 1994;21(9):1642–1648. [PMID 7799342](https://pubmed.ncbi.nlm.nih.gov/7799342/), EN, abstrakt odczytano 29.12.2026; odsyłacz bez reprodukcji rycin. Recenzja kliniczna otwarta.
