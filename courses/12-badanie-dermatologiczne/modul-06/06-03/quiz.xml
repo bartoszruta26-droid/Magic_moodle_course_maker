@@ -1,0 +1,245 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>6.3 • 1</text>
+    </name>
+    <questiontext>
+      <text>Co tworzy łuskę?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Łuska pochodzi z warstwy rogowej.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Oddzielające się warstwy korneocytów</text>
+      <feedback>
+        <text>Trafnie. Łuska pochodzi z warstwy rogowej.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0">
+      <text>Zaschnięta krew</text>
+      <feedback>
+        <text>Spróbuj ponownie. Łuska pochodzi z warstwy rogowej.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.3 • 2</text>
+    </name>
+    <questiontext>
+      <text>Co najlepiej opisuje zaschnięty wysięk?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Strup może zawierać surowicę i krew.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0">
+      <text>Blizna</text>
+      <feedback>
+        <text>Spróbuj ponownie. Strup może zawierać surowicę i krew.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100">
+      <text>Strup</text>
+      <feedback>
+        <text>Trafnie. Strup może zawierać surowicę i krew.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.3 • 3</text>
+    </name>
+    <questiontext>
+      <text>Ubytek ograniczony do naskórka to…</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Owrzodzenie sięga co najmniej skóry właściwej.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Nadżerka</text>
+      <feedback>
+        <text>Trafnie. Owrzodzenie sięga co najmniej skóry właściwej.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0">
+      <text>Owrzodzenie</text>
+      <feedback>
+        <text>Spróbuj ponownie. Owrzodzenie sięga co najmniej skóry właściwej.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.3 • 4</text>
+    </name>
+    <questiontext>
+      <text>Dno całkowicie zasłonięte. Jaki wpis jest uzasadniony?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Brak pomiaru nie jest wynikiem zerowym.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0">
+      <text>Głębokość 0 mm</text>
+      <feedback>
+        <text>Spróbuj ponownie. Brak pomiaru nie jest wynikiem zerowym.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100">
+      <text>Głębokość nieoceniona</text>
+      <feedback>
+        <text>Trafnie. Brak pomiaru nie jest wynikiem zerowym.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.3 • 5</text>
+    </name>
+    <questiontext>
+      <text>Wymiary 30 × 20 mm. Co oznacza 600 mm²?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Do oceny nieregularnego pola potrzebny jest obrys.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Pole prostokąta pomiarowego</text>
+      <feedback>
+        <text>Trafnie. Do oceny nieregularnego pola potrzebny jest obrys.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0">
+      <text>Dokładną powierzchnię nieregularnej rany</text>
+      <feedback>
+        <text>Spróbuj ponownie. Do oceny nieregularnego pola potrzebny jest obrys.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.3 • 6</text>
+    </name>
+    <questiontext>
+      <text>Czy dodatni wymaz z przewlekłego owrzodzenia goleni wystarcza do rozpoznania zakażenia?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Oceń kliniczne objawy zakażenia. Możliwa jest kolonizacja.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0">
+      <text>Tak</text>
+      <feedback>
+        <text>Spróbuj ponownie. Oceń kliniczne objawy zakażenia. Możliwa jest kolonizacja.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100">
+      <text>Nie</text>
+      <feedback>
+        <text>Trafnie. Oceń kliniczne objawy zakażenia. Możliwa jest kolonizacja.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.3 • 7</text>
+    </name>
+    <questiontext>
+      <text>Co przemawia za bliznowcem?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Porównaj obecny zasięg z pierwotnym uszkodzeniem.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Wzrost poza obrys rany</text>
+      <feedback>
+        <text>Trafnie. Porównaj obecny zasięg z pierwotnym uszkodzeniem.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0">
+      <text>Sam świąd</text>
+      <feedback>
+        <text>Spróbuj ponownie. Porównaj obecny zasięg z pierwotnym uszkodzeniem.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.3 • 8</text>
+    </name>
+    <questiontext>
+      <text>Po miesiącach drapania widoczna jest pogłębiona siatka bruzd. Jaki opis pasuje?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Pocieranie sprzyja pogrubieniu i uwydatnieniu linii skóry.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0">
+      <text>Blizna zanikowa</text>
+      <feedback>
+        <text>Spróbuj ponownie. Pocieranie sprzyja pogrubieniu i uwydatnieniu linii skóry.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100">
+      <text>Lichenizacja</text>
+      <feedback>
+        <text>Trafnie. Pocieranie sprzyja pogrubieniu i uwydatnieniu linii skóry.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>6.3 • 9</text>
+    </name>
+    <questiontext>
+      <text>W starej bliźnie rośnie krwawiący ubytek. Co robisz?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Należy wykluczyć zmianę nowotworową.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Pilna ocena lekarska</text>
+      <feedback>
+        <text>Trafnie. Należy wykluczyć zmianę nowotworową.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0">
+      <text>Rozcieranie blizny</text>
+      <feedback>
+        <text>Spróbuj ponownie. Należy wykluczyć zmianę nowotworową.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

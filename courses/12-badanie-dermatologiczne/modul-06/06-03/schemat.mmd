@@ -1,0 +1,16 @@
+flowchart TD
+ A{"Gwałtowne pogorszenie lub ból nieproporcjonalny?"} -->|Tak| B["Przerwij ćwiczenie. Natychmiastowa ocena"]
+ A -->|Nie| C{"Co pokrywa powierzchnię?"}
+ C -->|Płatki| D["Opisz łuskę"]
+ C -->|Zaschnięty wysięk| E["Opisz strup bez odrywania"]
+ C -->|Brak| F{"Czy widać ubytek?"}
+ D --> F
+ E --> F
+ F -->|Nie widać dna| G["Nie przypisuj głębokości"]
+ F -->|Tak| H["Oceń widoczne warstwy i brzegi"]
+ F -->|Nie| I["Porównaj bruzdy i granice dawnej rany"]
+ I --> J{"Rosnący krwawiący ubytek w wywiadzie?"}
+ H --> J
+ G --> J
+ J -->|Tak| K["Pilna ocena lekarska"]
+ J -->|Nie| L["Udokumentuj opis i ograniczenia"]
