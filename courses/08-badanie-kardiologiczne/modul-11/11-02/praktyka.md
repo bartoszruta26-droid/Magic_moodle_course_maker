@@ -87,3 +87,20 @@ Naito R i wsp., [badanie PURE, BMJ Global Health 2021;6:e004124](https://pmc.ncb
 ## Stacja K. Trzy pola porównania
 
 Zapisz osobno populację PURE i WHI, sposób określenia izolacji oraz punkt końcowy. Zaznacz, dlaczego odjęcie 1,08 od 1,15 nie jest różnicą skuteczności opieki. Przygotuj neutralne streszczenie z informacją o możliwości dobrowolnego wsparcia. Nie prowadź kontaktu z rzeczywistymi osobami ani nie wyznaczaj im ryzyka.
+
+## Stacja L. Dwie kohorty, jedno pytanie i różne konteksty
+
+Lee HH i wsp. [2025, International Journal of Epidemiology, 54(3):dyaf050](https://pmc.ncbi.nlm.nih.gov/articles/PMC12060715/) (EN, odczyt 29.12.2026) porównali dwie kohorty osób starszych: HRS w USA (13 073 osoby) oraz KLoSA w Korei Południowej (8311 osób). Samotność określano za pomocą pojedynczej pozycji skali CES-D; nowe CVD oparto na zgłoszeniach w kolejnych rundach lub informacjach o zgonie przekazywanych przez osoby bliskie. Skorygowane HR wynosiły 1,15 (95% CI 1,04–1,27) w HRS i 1,16 (1,00–1,34) w KLoSA. Dolna granica drugiego przedziału jest bliska wartości neutralnej; samo zaokrąglenie do 1,00 nie rozstrzyga dokładnej istotności. Podobieństwo oszacowań nie jest formalnym dowodem równoważności populacji. Analizy potencjalnych mediatorów zachowań zależą od założeń modelu i nie dowodzą skuteczności konkretnej interwencji.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| WP31 | Jedną pozycję CES-D nazwano pełnym rozpoznaniem depresji. | Zachować faktyczny zakres zmiennej. |
+| WP32 | Podobne HR uznano za dowód identyczności kontekstów kulturowych. | Odróżnij oszacowania od formalnego porównania. |
+| WP33 | Granicę CI 1,00 nazwano pewnym potwierdzeniem związku. | Zachować niepewność i zaokrąglenie. |
+| WP34 | Zgłoszenie CVD przedstawiono jako identyczny sposób potwierdzenia wszystkich zdarzeń. | Odczytać definicję i źródła danych. |
+| WP35 | Potencjalną mediację nazwano wynikiem próby leczenia. | Nie utożsamiać modeli obserwacyjnych z interwencją. |
+| WP36 | Narzucono osobie formę kontaktu na podstawie statystyki. | Zachować autonomię i pytanie o preferowaną pomoc. |
+
+## Stacja M. Jednostki i niepewność
+
+13 073 + 8311 = 21 384 uczestników obu analiz opisowych. Nie jest to wspólne oszacowanie HR. Wyjaśnij, dlaczego prosta średnia 1,155 nie jest metaanalizą ani ryzykiem jednostki. Zapisz populację, definicję samotności, punkt końcowy i ograniczenia. Nie zbieramy danych rzeczywistych ani nie oceniamy zdrowia uczestników. H5P pozostaje powiązany.
