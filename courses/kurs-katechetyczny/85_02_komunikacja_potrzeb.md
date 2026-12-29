@@ -196,6 +196,21 @@ Katechizm 2494–2495 [9] odnosi prawo do informacji i odpowiedzialność za kom
 
 W 20 fikcyjnych ogłoszeniach 13 ma datę weryfikacji, 15 określa zakres pomocy, dziewięć ma oba pola. Oba: 45%; tylko data: 4; tylko zakres: 6; żadnego: 1. Wskaźnik mierzy kompletność dokumentów, nie dobroć wspólnoty. Uczestnik poprawia jeden tekst i projektuje równoważny sposób dostępu. Nie publikujemy komunikatów ani nie kontaktujemy się z rzeczywistymi osobami. Dotychczasowy H5P pozostaje powiązany.
 
+## 12. Pracownia J. Czas na wysłuchanie i odpowiedź
+
+W *Fratelli tutti* 48–50 [10] Franciszek zwraca uwagę na cierpliwe słuchanie i ograniczenia pośpiesznej komunikacji cyfrowej. Zatrzymanie się przed odpowiedzią umożliwia rozpoznanie rzeczywistej potrzeby, lecz nie oznacza obowiązku ujawnienia prywatnej sprawy ani pozostawania w niebezpiecznym kontakcie. Szybkość odpowiedzi i jej trafność to odrębne właściwości.
+
+| Karta | Modelowy materiał | Klucz |
+|---|---|---|
+| KP49 | Rozmówca odpowiada przed poznaniem całej prośby. | Pozostaw czas na wypowiedź, potem sprawdź jej sens. |
+| KP50 | Automatyczne potwierdzenie uznano za zrozumienie. | Odróżnij status techniczny i rzeczywiste porozumienie. |
+| KP51 | Z dużej liczby wiadomości wyprowadzono pewność co do potrzeb grupy. | Zachowaj źródło i zakres informacji, sprawdź ich znaczenie. |
+| KP52 | Osoba prosi o czas do namysłu. | Uznaj wybór, bez wymuszania natychmiastowej decyzji. |
+| KP53 | Nieaktualną wiadomość potraktowano jako aktualne stanowisko. | Sprawdź datę i wersję, zachowaj możliwość korekty. |
+| KP54 | Zasady słuchania zastosowano jako powód odroczenia pomocy w sytuacji zagrożenia. | Bezpieczeństwo oraz właściwa pomoc mają pierwszeństwo. |
+
+Napisz dwie odpowiedzi: krótkie potwierdzenie otrzymania informacji i pełny komunikat po wyjaśnieniu potrzeby. Zaznacz różnicę między nimi oraz status proponowanego działania. H5P pozostaje powiązany; nie kontaktujemy się z rzeczywistymi osobami.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–141](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
@@ -214,5 +229,7 @@ W 20 fikcyjnych ogłoszeniach 13 ma datę weryfikacji, 15 określa zakres pomocy
 8. Franciszek. *Fratelli tutti* 222–224, [PL, s. 59](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=59), [EN, s. 56](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=56), [IT, s. 57](https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=57). Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 9. KKK 2494–2495. [The Use of the Social Communications Media, EN](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/v_the_use_of_the_social_communications_media.html) · [Ósme przykazanie, ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a8_sp.html). Oficjalne teksty, odczyt 29.12.2026.
+
+10. Franciszek. [Fratelli tutti, 48–50](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020, odczyt 29.12.2026; odsyłacz bez reprodukcji dokumentu.
 
 Odczyt 28–29.12.2026, odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja otwarta.
