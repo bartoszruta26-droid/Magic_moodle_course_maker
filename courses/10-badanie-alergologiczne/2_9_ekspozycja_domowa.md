@@ -75,11 +75,32 @@ Gent i wsp. [3] badali 1233 dzieci w wieku szkolnym z astmą w Connecticut i Mas
 
 W tabeli 1 liczby dotyczące palenia w domu wynoszą 1092 odpowiedzi przeczące i 123 twierdzące. Razem 1215, czyli o 18 mniej niż cała próba. Iloraz 123/1215 ≈ 10,1% dotyczy dostępnych odpowiedzi, a 123/1233 ≈ 10,0% całej liczebności. Nie uznajemy 18 braków za brak ekspozycji. Oblicz również 810/1233 ≈ 65,7% dla atopii. Zapisz miarę, źródło i niewiadome. Nie jest to ankieta własnego mieszkania ani ocena zdrowia uczestników. Dotychczasowy H5P pozostaje powiązany.
 
+## 7. Pracownia E. Sąsiedztwo, rekrutacja i stopniowe zawężanie próby
+
+W badaniu nowojorskich dzieci [4] 403 rodziców wypełniło ankietę przesiewową, 248 uczestniczyło w wizycie domowej, a analizę ekspozycji przeprowadzono u 239 dzieci. Dla 225 spośród nich dostępne były próbki do analiz IgE. W porównywanych obszarach o różnym rozpowszechnieniu astmy uwzględniono odpowiednio 119 i 120 dzieci. Autorzy odnotowali zależności między stężeniem wybranych alergenów w kurzu a uczuleniem, ale nie każda badana substancja wykazywała taką zależność. Nie stwierdzili istotnych różnic w średnich stężeniach badanych alergenów między grupami z astmą i bez astmy; brak istotności nie dowodzi równości. Badanie obserwacyjne nie pozwala zastąpić oceny indywidualnej. Nie odtwarzamy pomiarów ekspozycji, nie dokonujemy oceny mieszkań ani nie zalecamy celowej zmiany ekspozycji w ramach ćwiczenia.
+
+### Stacja E1. Etap badania i granica wnioskowania
+
+| Karta | Fikcyjny materiał | Rozwiązanie |
+|---|---|---|
+| ED13 | 403 rodziców opisano jako 403 dzieci z kompletnymi wynikami IgE. | Rozdziel etapy rekrutacji i analiz. |
+| ED14 | 225 osób przypisano do całej grupy środowiskowej. | Wskaż 239 w analizie ekspozycji i 225 w analizie IgE. |
+| ED15 | Brak jednej analizy laboratoryjnej zastąpiono jej ujemnym wynikiem. | Zachowaj brak informacji. |
+| ED16 | Różnicę między obszarami przypisano każdemu mieszkaniu. | Nie przenoś średniej grupowej na indywidualny lokal. |
+| ED17 | Zależność stężenia i uczulenia uznano za dowód przyczyny objawu. | Rozdziel trzy konstrukty i zakres obserwacji. |
+| ED18 | Brak istotności nazwano dowodem identyczności środowiska. | Zachowaj ograniczenie mocy i projektu. |
+
+### Stacja E2. Przepływ danych
+
+248/403 ≈ 61,5% dotyczy etapu wizyty względem ankiet; 239/248 ≈ 96,4% kompletności analizy ekspozycji wśród wizyt; 225/239 ≈ 94,1% dostępności próbek do analiz IgE w analizowanej podgrupie. Nie są to odsetki występowania uczulenia. Zapisz liczebność, jednostkę, przyczynę braku tylko gdy udokumentowana, oraz granicę wniosku. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Housing and health: health risks](https://www.who.int/teams/environment-climate-change-and-health/healthy-urban-environments/housing/health-risks) (EN, informacja instytucjonalna).
 2. Indoor allergens, asthma, and asthma-related symptoms among adolescents in Wuhan, China. 2004. [Pełny artykuł, EN](https://pmc.ncbi.nlm.nih.gov/articles/PMC1626161/) (badanie pierwotne z Chin).
 
 3. Gent JF, et al. Household mold and dust allergens: Exposure, sensitization and childhood asthma morbidity. [Pełny artykuł, tabela 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC3604733/), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji metod lub tabel.
+
+4. Neighborhood differences in exposure and sensitization to cockroach, mouse, dust mite, cat and dog allergens in New York City. [Pełny artykuł, Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC3271316/), EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji metod i tabel.
 
 Źródła zweryfikowano 29.12.2026. Odsyłacze, nie reprodukcje grafik ani kwestionariuszy. Do dalszej rozbudowy i recenzji.
