@@ -152,6 +152,28 @@ Katechizm 2477–2478 [7] przestrzega przed przypisywaniem bliźniemu moralnej w
 
 Oceniane są cztery pola: fakt, hipoteza, możliwe pytanie, granica bezpieczeństwa. Uczestnik poprawia dwa fikcyjne zdania bez ujawniania prywatnych historii. Sprawdza też, czy proponowana odpowiedź zostawia realną możliwość odmowy. Nie symulujemy krzywdy ani nie wydajemy orzeczeń moralnych. Istniejące H5P pozostaje powiązane.
 
+## 10. Pracownia H. Uprzejmość jako konkretna forma komunikowania potrzeb
+
+Franciszek w *Fratelli tutti* 222–224 [8] przedstawia uprzejmość jako praktyczną postawę, dzięki której człowiek zauważa potrzeby drugiego, ogranicza raniący sposób wypowiadania się i tworzy przestrzeń do słuchania. Nie chodzi wyłącznie o grzecznościową formułę ani rezygnację z własnego stanowiska. Można wyrazić stanowczą odmowę bez poniżania rozmówcy; można też przyjąć informację o czyjejś potrzebie, nie obiecując spełnienia każdej prośby. Uprzejmość nie wymaga pozostawania w kontakcie z osobą krzywdzącą. W ćwiczeniach analizujemy fikcyjne komunikaty związane ze zwykłymi uzgodnieniami, bez odgrywania przemocy.
+
+### Stacja H1. Odpowiedź na prośbę
+
+| Karta | Modelowa sytuacja | Klucz |
+|---|---|---|
+| KP37 | Organizator otrzymuje dwie sprzeczne prośby o termin. | Potwierdź otrzymanie obu; przedstaw realne możliwości bez obietnicy dla każdego. |
+| KP38 | Osoba prosi o odpowiedź w spokojniejszym kanale komunikacji. | Zaproponuj równoważny dostęp, jeżeli jest możliwy; nie żądaj osobistego uzasadnienia. |
+| KP39 | Prowadzący w pośpiechu odpowiada w sposób lekceważący. | Zaprojektuj sprostowanie uwzględniające konkretną treść prośby. |
+
+### Stacja H2. Uprzejmość i granice odpowiedzialności
+
+| Karta | Modelowa sytuacja | Klucz |
+|---|---|---|
+| KP40 | Fikcyjna osoba nie może zrealizować prośby w określonym czasie. | Uzasadnij ograniczenie i, jeśli istnieje, wskaż możliwą alternatywę. |
+| KP41 | Zespół uważa uprzejme sformułowanie za dowód wykonania obiecanej pomocy. | Sprawdź rzeczywisty wynik; styl nie zastępuje realizacji. |
+| KP42 | Ktoś domaga się dalszej rozmowy pomimo wyraźnej odmowy. | Uszanuj granicę oraz możliwość bezpiecznego zakończenia kontaktu. |
+
+Przygotuj dwie odpowiedzi na fikcyjną prośbę: potwierdzającą otrzymanie oraz informującą o ograniczeniu. Każdą oceń za jasność, szacunek, prawdziwość i wykonalność (0–2 pkt na pole). Maksimum 16 punktów odnosi się do projektu komunikatu, a nie osobistej wartości autora. Analogicznie sprawdź własność danych: czy w tekście znajduje się informacja niepotrzebna do rozwiązania problemu? Istniejący H5P pozostaje powiązany; nie prowadzimy rzeczywistej mediacji.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–141](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
@@ -166,5 +188,7 @@ Oceniane są cztery pola: fakt, hipoteza, możliwe pytanie, granica bezpieczeńs
 6. ONZ. Konwencja o prawach osób z niepełnosprawnościami, [art. 2 – definicje](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-2-definitions.html) i [art. 21 – swoboda wypowiedzi i dostęp do informacji](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-21-freedom-of-expression-and-opinion-and-access-to-information.html), EN. Oficjalne teksty do lektury, odczyt 28.12.2026; bez reprodukcji dokumentów i bez indywidualnej interpretacji prawnej.
 
 7. KKK 2477–2478. [Offenses Against Truth, EN](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), [Ósme przykazanie, ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a8_sp.html), oficjalne wersje Stolicy Apostolskiej. Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentów.
+
+8. Franciszek. *Fratelli tutti* 222–224, [PL, s. 59](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=59), [EN, s. 56](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=56), [IT, s. 57](https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=57). Odczyt 29.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 Odczyt 28–29.12.2026, odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja otwarta.
