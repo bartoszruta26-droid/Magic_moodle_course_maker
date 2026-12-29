@@ -1524,3 +1524,20 @@ Każdy z tych wymiarów dostarcza innego rodzaju informacji. Lokalizacja może p
 W neurologii szczególnie istotne jest odróżnienie nowej zmiany od stanu wyjściowego. Nagły deficyt, szybko narastające osłabienie, nowy bardzo silny ból głowy, zaburzenia świadomości, napad drgawkowy lub objawy sugerujące ucisk struktur nerwowych wymagają odpowiedniej pilności działania. Pełny wywiad jest ważny, lecz nigdy nie powinien opóźniać pomocy w stanie nagłym.
 
 Rzetelny opis jest wspólnym dziełem pacjenta i osoby prowadzącej rozmowę. Pacjent wnosi doświadczenie, język i wiedzę o własnym funkcjonowaniu; osoba badająca wnosi strukturę, umiejętność doprecyzowania i odpowiedzialność za bezpieczne przekazanie informacji. Dobra dokumentacja zachowuje oba te wymiary: nie odbiera pacjentowi głosu i nie przypisuje danym większej pewności, niż rzeczywiście mają.
+
+## 27.1. Pracownia danych: nasilenie dolegliwości a wpływ na funkcjonowanie
+
+Amtmann i wsp. [19] opracowali bank pozycji PROMIS dotyczących ograniczeń związanych z bólem. W projekcie początkowa pula 644 pozycji została zawężona do 56 kandydatów; 14 848 uczestników odpowiedziało na wszystkie lub część tych pozycji. Ostateczny bank obejmował 41 pozycji, dla których oceniano właściwości psychometryczne. To badanie konstrukcji i walidacji narzędzia, nie próba skuteczności leczenia bólu. Opis wpływu bólu na codzienne funkcjonowanie nie jest tym samym co jego nasilenie, a liczba pozycji nie oznacza liczby rozpoznawanych chorób. Wysoka rzetelność nie dowodzi, że narzędzie identyfikuje mechanizm bólu. Nie odtwarzamy pytań kwestionariusza, nie stosujemy jego punktacji na osobach i nie wyznaczamy wartości odcięcia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WP1 | 644 pozycje nazwano 644 uczestnikami. | Rozdziel liczbę pozycji i respondentów. |
+| WP2 | Każdy respondent miał rzekomo odpowiedzieć na wszystkie pytania. | Abstrakt wskazuje wszystkie lub część. |
+| WP3 | Zmianę udziału w codziennym życiu utożsamiono z identyczną zmianą natężenia bólu. | Rozdziel konstrukty. |
+| WP4 | Wysoką rzetelność uznano za potwierdzenie rozpoznania etiologicznego. | Nie wynikają z niej takie wnioski. |
+| WP5 | Nieodnotowaną trudność opisano jako jej brak. | Pozostaw odrębny status. |
+| WP6 | Wynik ćwiczenia nazwano podstawą zmiany leczenia. | Nie zastępuje odpowiedniej oceny klinicznej. |
+
+W modelu 20 fikcyjnych zapisów 14 zawiera opis doznania, 15 opis wpływu na aktywność, 11 oba. Oba: 55%; tylko doznanie: trzy; tylko aktywność: cztery; żadne: dwie. Wynik nie ocenia zdrowia ani sprawności. Uczestnik sporządza kartę metryki relacji i niedostępnych danych. [H5P: mapa opisu](h5p/02_02_mapa_opisu.h5p) pozostaje powiązany.
+
+19. Amtmann D, Cook KF, Jensen MP, et al. Development of a PROMIS item bank to measure pain interference. Pain. 2010;150(1):173–182. [PMID 20554116](https://pubmed.ncbi.nlm.nih.gov/20554116/), doi:10.1016/j.pain.2010.04.025. EN, abstrakt odczytano 29.12.2026.
