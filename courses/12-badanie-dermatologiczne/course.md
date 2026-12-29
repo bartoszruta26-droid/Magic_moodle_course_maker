@@ -142,6 +142,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 6.1.2. Grudka i blaszka
 - 6.1.3. Guzek i guz
 
+[Teoria](modul-06/06-01/rozdzial.md)
+
 ### 6.2. Zmiany z płynem i obrzęk
 
 - 6.2.1. Pęcherzyk i pęcherz
