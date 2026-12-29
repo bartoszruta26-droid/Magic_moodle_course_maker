@@ -155,6 +155,25 @@ Bohannon [7] w analizie wtórnej danych przekrojowych 107 osób hospitalizowanyc
 
 W abstrakcyjnym przykładzie 20 zapisów spełnia warunek odniesienia; 15 spośród nich spełnia warunek porównywany. Udział 15/20 = 75%. Wśród 30 zapisów niespełniających warunku odniesienia 24 poprawnie pozostają poza nim (24/30 = 80%). To sztuczne dane do nauki mianowników, nie wyniki publikacji ani progi kliniczne. Nie wykonujemy badań siły i nie rozpoznajemy chorób. H5P pozostaje powiązany.
 
+## 10. Warsztat: efekt sufitu i przedmiot pomiaru
+
+Bohannon i Corrigan [9] w retrospektywnej analizie siły prostowników kolana opisali rozpiętość wartości siły przypisanych maksymalnej kategorii oceny manualnej. Rozpiętość przekraczała 560 N i obejmowała ponad 86% zakresu mierzalnych sił. Nie jest to dolna granica siły odpowiadająca stopniowi 5 ani odsetek osób, które otrzymały tę kategorię. Wynik pokazuje ograniczoną zdolność różnicowania wielkości fizycznej w obrębie najwyższej kategorii. Gdy skala ma górną granicę, rzeczywista różnica mogąca mieć znaczenie nie musi być widoczna jako różnica punktów. Dane te nie pozwalają ustalać norm siły dla osób z chorobą reumatyczną ani nie uzasadniają samodzielnego wykonywania prób.
+
+### Stacja L. Rozpoznanie efektu sufitu
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| M31 | Rozpiętość >560 N wpisano jako minimalną siłę dla kategorii 5. | To zakres rozpiętości, nie próg kategorii. |
+| M32 | Wynik >86% nazwano częstością występowania kategorii 5. | Dotyczy zakresu mierzalnych sił, nie osób. |
+| M33 | Brak zmiany najwyższej oceny uznano za dowód braku zmiany siły. | Rozpoznać ograniczenie czułości skali. |
+| M34 | Wynik z jednego obszaru przeniesiono na dowolną grupę mięśniową. | Zachować konkretną populację, obszar i metodę. |
+| M35 | Retrospektywną analizę opisano jako randomizowany eksperyment. | Rozdzielić rodzaje projektów. |
+| M36 | Brak rozróżnienia w skali nazwano dowodem braku kompetencji badającego. | Odróżnić właściwość narzędzia od jakości wykonania. |
+
+### Stacja M. Model dwóch skal
+
+Abstrakcyjna skala porządkowa ma maksymalną etykietę C. W modelowych dokumentach A i B oba wyniki mają kategorię C, lecz niezależna wielkość liczbowa wynosi odpowiednio 10 i 15 jednostek umownych. Różnica wynosi pięć jednostek mimo identycznej etykiety. Nie jest to przelicznik MRC, wartość fizyczna ani norma kliniczna. Uczestnik wpisuje metodę, kategorię, niezależną wielkość i ograniczenie. Nie wykonujemy badań siły. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. UKRI/MRC. MRC Muscle Scale. Aktualizacja 16.06.2026. [Wydawca](https://www.ukri.org/councils/mrc/facilities-and-resources/find-an-mrc-facility-or-resource/mrc-muscle-scale/), EN, OGL.
@@ -169,5 +188,7 @@ W abstrakcyjnym przykładzie 20 zapisów spełnia warunek odniesienia; 15 spośr
 
 7. Bohannon RW. Manual muscle testing: does it meet the standards of an adequate screening test? Clin Rehabil. 2005;19(6):662–667. doi:10.1191/0269215505cr873oa. [PMID 16180603](https://pubmed.ncbi.nlm.nih.gov/16180603/). EN, badanie pierwotne.
 8. Saygin D, Gupta L, Talreja T, et al. Systematic Review of Measurement Properties of Outcome Measurement Instruments in Adult Idiopathic Inflammatory Myopathies. Arthritis Care Res. 2026 Dec 11, online ahead of print. doi:10.1002/acr.80220. [PMID 43170559](https://pubmed.ncbi.nlm.nih.gov/43170559/). EN, odczyt obu abstraktów 29.12.2026, bez reprodukcji procedur.
+
+9. Bohannon RW, Corrigan D. A broad range of forces is encompassed by the maximum manual muscle test grade of five. Percept Mot Skills. 2000;90(3 Pt 1):747–750. [PMID 10883753](https://pubmed.ncbi.nlm.nih.gov/10883753/), [DOI](https://doi.org/10.2466/pms.2000.90.3.747). EN, odczyt 29.12.2026, odsyłacz do abstraktu bez reprodukcji metod.
 
 Sprawdzono 29.12.2026. Recenzja kliniczna, dydaktyczna i pilotaż Moodle pozostają otwarte.

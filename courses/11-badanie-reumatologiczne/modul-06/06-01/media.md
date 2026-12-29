@@ -10,4 +10,6 @@
 | [Bohannon 2005](https://pubmed.ncbi.nlm.nih.gov/16180603/) | PubMed, EN, 29.12.2026; link do badania bez przedruku. | Czułość i swoistość w określonej populacji. |
 | [Saygin i wsp. 2026](https://pubmed.ncbi.nlm.nih.gov/43170559/) | PubMed, EN, 29.12.2026; link do przeglądu bez przedruku. | Warunkowe poparcie metod w określonej populacji. |
 
+| [Bohannon i Corrigan 2000](https://pubmed.ncbi.nlm.nih.gov/10883753/) | PubMed, EN, odczyt 29.12.2026, odsyłacz bez przedruku. | Efekt sufitu; stacje L–M. |
+
 Zawartość ZIP i ścieżki zweryfikowane. Nie przeprowadzono importu, renderowania ani testu czytnika ekranu. Nie pobierano innych materiałów chronionych prawem autorskim.
