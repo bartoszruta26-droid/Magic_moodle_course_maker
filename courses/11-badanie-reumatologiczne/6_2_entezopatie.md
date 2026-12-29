@@ -146,6 +146,25 @@ Badanie wartości odniesienia grubości entez [9] opisuje porównanie cechy obra
 196/960 ≈ 20,4%; 396/1200 = 33%; różnica 12,6 punktu procentowego. To opis grup badanych, nie indywidualne ryzyko. Uczestnik sporządza metrykę porównania z definicją cechy, jednostką obserwacji, metodą i ograniczeniem; nie bada osób i nie ustala rozpoznania. H5P pozostaje powiązany.
 
 
+
+## 6.2.12. Warsztat I. Czułość, swoistość i populacja przed klasyfikacją
+
+W japońskim badaniu Fujikawy i wsp. [10] oceniono kolejno 136 osób z objawami obwodowymi sugerującymi SpA. Określone rozpoznanie uzyskano u 111 uczestników, w tym 72 z rozpoznaniem SpA i 39 z innym rozpoznaniem. W analizie właściwości oznaczonej cechy PDUS autorzy podali czułość 87,5% i swoistość 82,1%. Te wartości odnoszą się do określonej definicji cechy i doboru pacjentów w jednym ośrodku. Nie oznaczają bezwzględnego prawdopodobieństwa choroby przy dowolnym wyniku. Nie wolno też automatycznie przypisać pozostałym 25 osobom ujemnego rozpoznania. Badanie uwzględniało łączenie cech obrazowych z kryteriami klasyfikacyjnymi. W ćwiczeniu nie odtwarzamy tych reguł jako algorytmu rozpoznania, ponieważ kryteria klasyfikacyjne używane w badaniach i rozpoznanie konkretnej osoby nie są pojęciami tożsamymi.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| EN43 | 136 ocenionych nazwano grupą o określonym rozpoznaniu. | Oddziel 111 od liczebności wyjściowej. |
+| EN44 | Pozostałych 25 opisano jako osoby bez SpA. | Brak określonego rozpoznania nie jest wynikiem ujemnym. |
+| EN45 | Czułość 87,5% określono jako odsetek wszystkich poprawnych klasyfikacji. | Czułość ma mianownik złożony z osób ze stanem według odniesienia. |
+| EN46 | Swoistość 82,1% nazwano prawdopodobieństwem braku SpA przy ujemnym wyniku. | Odróżnij swoistość od wartości predykcyjnej ujemnej. |
+| EN47 | Wyższą swoistość po połączeniu danych uznano za dowód wyższej czułości. | Wskaźniki zmieniają się odrębnie, sprawdź oba. |
+| EN48 | Wyniki z wybranego ośrodka zastosowano do całej populacji bez objawów. | Zachowaj dobór uczestników oraz zakres wnioskowania. |
+
+### Stacja I2. Mianowniki na papierze
+
+111/136 ≈ 81,6% uczestników uzyskało określone rozpoznanie w projekcie. 72/111 ≈ 64,9% wśród osób z określonym rozpoznaniem nie jest częstością SpA w populacji ogólnej. W odrębnym modelu syntetycznym 100 kart ma status odniesienia A, a 100 status B. W grupie A 80 kart ma wynik dodatni, w grupie B 15. Czułość modelowa to 80/100, swoistość 85/100. Uczestnik odróżnia definicję mianowników od ich wartości i wskazuje, że model nie zawiera żadnych progów klinicznych. Przygotowuje dwa zdania o rodzaju wskaźnika i granicy uogólnienia. Nie wykonuje badań ani klasyfikuje prawdziwych osób. Ocena po jednym punkcie za mianownik, nazwę miary, zakres populacji, status braków i powstrzymanie od indywidualnych zaleceń. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. NICE. Spondyloarthritis in over 16s: diagnosis and management, NG65. [Rekomendacje 1.1.10–1.1.12](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations). EN, odczyt 29.12.2026.
@@ -163,5 +182,7 @@ Badanie wartości odniesienia grubości entez [9] opisuje porównanie cechy obra
 8. Schreiner JK, et al. [Changes in ultrasound imaging of joints, entheses, bursae and tendons 24 and 48 h after adjusted weight training](https://pubmed.ncbi.nlm.nih.gov/35898563/). Ther Adv Musculoskelet Dis. 2022. EN; oba abstrakty badań pierwotnych sprawdzono 29.12.2026; bez odwzorowania procedur.
 
 9. Evaluation of Standard and Proposed Reference Values for Entheseal Thickening by Using Musculoskeletal Ultrasound. [PMID 36379580](https://pubmed.ncbi.nlm.nih.gov/36379580/). EN, abstrakt badania pierwotnego odczytano 29.12.2026; odsyłacz bez reprodukcji rycin.
+
+10. Fujikawa K, Kawashiri SY, Endo Y, et al. Diagnostic efficacy of ultrasound detection of enthesitis in peripheral spondyloarthritis. Mod Rheumatol. 2020. [PMID 31663417](https://pubmed.ncbi.nlm.nih.gov/31663417/), DOI 10.1080/14397595.2019.1687113. EN, abstrakt odczytano 29.12.2026.
 
 Recenzja kliniczna, lokalne procedury i import Moodle otwarte.
