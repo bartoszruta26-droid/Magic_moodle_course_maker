@@ -134,3 +134,20 @@ Gruß i wsp. [PMID 34535517](https://pubmed.ncbi.nlm.nih.gov/34535517/) analizow
 7807/32 865 ≈ 23,75% uczestników zgłosiło co najmniej jeden czynnik. W modelu 20 kart 12 opisuje trudność, osiem chęć pomocy, sześć oba; tylko trudność: 6, tylko chęć: 2, brak obu: 6. To odrębne dane syntetyczne. Uczestnik przygotowuje neutralną metrykę źródła, preferencji i statusu działania. Bez inicjowania rzeczywistej pomocy czy zbierania danych. H5P pozostaje powiązany.
 
 Źródło: Gruß I, Varga A, Brooks N, Gold R, Banegas MP. Patient Interest in Receiving Assistance with Self-Reported Social Risks. J Am Board Fam Med. 2021;34(5):914–924. EN, abstrakt odczytano 29.12.2026.
+
+## Stacja O. Dostęp do kontaktu a wykonanie wsparcia
+
+W analizie wtórnej danych 4608 osób z oddziału ratunkowego [PMID 38322000](https://pubmed.ncbi.nlm.nih.gov/38322000/) opisano odrębnie zgłoszenie potrzeby społecznej, prośbę o wsparcie i fakt skutecznego nawiązania kontaktu. Spośród 453 osób z co najmniej jedną zgłoszoną potrzebą, które chciały uzyskać pomoc, z 95 nawiązano kontakt (21,0%). Preferencje kanału komunikacji i trudności w dostępie do technologii były analizowane jako uwarunkowania kontaktu. Nie wiemy, czy każda z tych 95 osób otrzymała skuteczną pomoc ani czy pozostałe osoby jej już nie potrzebowały. Brak kontaktu nie jest równoważny odmowie. Liczebności i odsetki dotyczą tej konkretnej analizy amerykańskiej; nie określamy na ich podstawie prawdopodobieństwa kontaktu w Polsce.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DS49 | 95 kontaktów nazwano 95 rozwiązanymi problemami. | Rozdziel kontakt i rezultat wsparcia. |
+| DS50 | 21% zastosowano do całej próby 4608 osób. | Mianownikiem tego wyniku było 453. |
+| DS51 | Nieodebrane połączenie oznaczono jako odmowę. | Zapisz brak potwierdzonego kontaktu, nie przypisuj intencji. |
+| DS52 | Wysłano wiadomość, ale nie odnotowano odpowiedzi. | Wysłanie nie potwierdza odbioru. |
+| DS53 | Osoba zmieniła sposób kontaktu. | W modelu zaktualizuj preferencję, nie ujawniając danych. |
+| DS54 | Dostępność telefonu utożsamiono z dostępnością wsparcia. | Rozdziel kanał, odbiór i realizację. |
+
+W zbiorze 24 fikcyjnych kart 16 zawiera prośbę o wsparcie, 11 dokumentuje skuteczny kontakt, osiem oba. W tej grupie proszących kontakt potwierdzono w 8/16, czyli 50%; kontakt w całym zbiorze: 11/24 ≈ 45,8%. To dwa różne mianowniki. Z trzech pozostałych kart kontaktowych nie wnioskujemy automatycznie o prośbie. Sporządź metrykę etapu komunikacji, potwierdzenia i niewiadomej. Nie inicjuj rzeczywistego kontaktu ani przekazywania danych. H5P pozostaje powiązany.
+
+Źródło: [A Secondary Data Analysis of Technology Access as a Determinant of Health and Impediment in Social Needs Screening and Referral Processes](https://pubmed.ncbi.nlm.nih.gov/38322000/), PMID 38322000, EN, abstrakt odczytano 29.12.2026.
