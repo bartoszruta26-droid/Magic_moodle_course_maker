@@ -63,6 +63,29 @@ Karta przekazania: miejsce zdarzenia, czas zauważenia, reakcja i oddech, czas w
 | Osoba nieprzeszkolona obawia się oddechów | Uciski i instrukcje dyspozytora, bez opóźnienia. |
 | Uczestnik proponuje intubację w trakcie ćwiczenia na człowieku | Przerwać; takie czynności wymagają specjalistycznego szkolenia i wyposażenia. |
 
+## 6.1. Pracownia D. Rejestr zdarzeń i zgodność punktów czasowych
+
+Aktualizacja standardu raportowania Utstein 2024 [6] utrzymuje pięć obszarów danych: system ratowniczy, dyspozytornię, pacjenta, przebieg zdarzenia i wyniki. Doprecyzowano m.in. definicje zdarzeń z udziałem ratownictwa oraz zdarzeń, w których podjęto resuscytację, i znaczenie jednoznacznego określania punktów początkowych oraz końcowych przedziałów czasu. To standard sprawozdawczości i porównywania systemów, nie algorytm leczenia. W ćwiczeniu nie odtwarzamy procedur zaawansowanych, a wszystkie dane są fikcyjne. W realnym zdarzeniu sporządzanie zapisu nie może opóźniać wezwania pomocy i działań ratunkowych.
+
+### 6.1.1. Oś czasu i rozbieżności
+
+Fikcyjny rejestr zawiera trzy znaczniki: zauważenie zdarzenia 10:00, przyjęcie zgłoszenia 10:02 i przyjazd zespołu 10:09. Początek samego zatrzymania jest nieznany. Przedział od zauważenia do przyjazdu wynosi dziewięć minut, a od przyjęcia zgłoszenia do przyjazdu siedem minut. Żadna z tych wartości nie dowodzi czasu nieprzerwanego braku krążenia. Nie należy zamieniać momentu obserwacji w moment wystąpienia zdarzenia. W tabeli zachowaj źródło danego czasu, strefę czasową i status: dokładny, szacowany albo nieznany.
+
+| Karta | Fikcyjna niezgodność | Rozwiązanie |
+|---|---|---|
+| RK01 | Czas zauważenia uznano za potwierdzony czas zatrzymania krążenia. | Zachować oba pola i nieznany początek. |
+| RK02 | Przyjęcie zgłoszenia i przyjazd zespołu otrzymały identyczną etykietę. | Nazwać rzeczywiste zdarzenia. |
+| RK03 | Wszystkie zdarzenia obsłużone włączono do grupy z podjętą resuscytacją. | Oddzielić definicje grup. |
+| RK04 | Powrót krążenia uznano za przeżycie do wypisu. | To różne punkty końcowe. |
+| RK05 | Brak informacji o wyniku nazwano zgonem. | Zachować brak danych i nie dopowiadać. |
+| RK06 | Rejestr jednej populacji uznano za reprezentatywny dla całego kraju. | Wskazać zasięg, okres i definicję mianownika. |
+
+### 6.1.2. Dwa mianowniki i brak wyniku
+
+W abstrakcyjnym zestawie 120 zdarzeń obsłużonych przez system, 90 spełnia definicję podjętej resuscytacji. Wśród tych 90 kart 27 zawiera potwierdzony wynik A, 54 wynik B, a dziewięć jest niekompletnych. Wynik A stanowi 30% wszystkich 90 kart i 33,3% wśród 81 kart z określonym wynikiem. Nie wolno ich zestawiać bez jawnego mianownika. Liczby są wyłącznie modelem do nauki sprawozdawczości, nie częstościami klinicznymi. Uczestnik przygotowuje zdanie raportowe z obydwoma mianownikami i liczbą braków.
+
+**Interakcja do pilotażu:** [Cztery pola rejestru resuscytacji](h5p/08_12_cztery_pola_rejestru_resuscytacji.h5p) — cztery hotspoty, cztery etapy, animowana sekwencja i trzy pytania z objaśnieniami. Autorskie grafiki schematyczne, bez danych pacjentów; alternatywa tekstowa wewnątrz pakietu. Renderowanie i import do Moodle wymagają pilotażu.
+
 ## 7. Ocena i źródła
 
 Po 0–2 pkt za rozpoznanie zagrożenia, szybkie wezwanie, organizację BLS/AED, analizę danych i granice ALS. Próg 8/10; opóźnienie pomocy lub nieuprawnione czynności wymagają powtórzenia. Ocena praktyczna na fantomie pod nadzorem instruktora pozostaje odrębnym zadaniem.
@@ -72,5 +95,7 @@ Po 0–2 pkt za rozpoznanie zagrożenia, szybkie wezwanie, organizację BLS/AED,
 3. Resuscitation Council UK. Adult advanced life support guidelines. 2025. [Wytyczne](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines).
 4. Pacjent.gov.pl. Pogotowie i numer alarmowy. [Informacje dla Polski](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
 5. Resuscitation Council UK. Adult basic life support guidelines. 2025. [Wytyczne](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines).
+
+6. Bray JE, Grasner JT, Nolan JP, et al. Cardiac Arrest and Cardiopulmonary Resuscitation Outcome Reports: 2024 Update of the Utstein Out-of-Hospital Cardiac Arrest Registry Template. Circulation. 2024;150(9):e203–e223. [PMID 39045706](https://pubmed.ncbi.nlm.nih.gov/39045706/), doi:10.1161/CIR.0000000000001243. EN, odczyt 29.12.2026, odsyłacz do stanowiska ILCOR.
 
 Materiał do recenzji klinicznej, weryfikacji lokalnych procedur, zajęć nadzorowanych i próby importu Moodle.
