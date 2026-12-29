@@ -98,6 +98,25 @@ Rozdziel na plakacie trzy kolumny: rzeczywiste oceny, symulowane prezentacje i k
 
 Za każdy poprawny wybór przyznaj punkt, drugi za uzasadnienie odnoszące się do właściwego rodzaju danych. Uczestnik kończy stację krótkim komunikatem o niepewności i przekazuje rozbieżność do wyjaśnienia przez odpowiedzialny zespół.
 
+## 7. Warsztat: wersja skali i zgodność ocen
+
+Conde i wsp. (2023) [5] porównali kryteria oryginalnej skali MRC i zmodyfikowanej w oparciu o analizę Rascha u 60 osób z chorobami nerwowo-mięśniowymi. Trzej oceniający uzyskali dane dotyczące 40 grup mięśniowych kończyn. Dla grup górnych zakres średniego współczynnika zgodności AC2 Gweta wynosił 0,82–0,96 dla wersji zmodyfikowanej i 0,86–0,96 dla oryginalnej. W badaniu nie wykazano istotnej różnicy pomiędzy skalami. Nie oznacza to, że dowolny zapis z jednej wersji można przeliczyć na drugą, a podobna zgodność ocen nie stanowi formalnego dowodu równoważności klinicznej obu wersji. Badana populacja i wyszkolenie obserwatorów ograniczają uogólnienie na inne warunki.
+
+### Stacja F. Metryka narzędzia
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| M13 | Dwa raporty mają wspólną nazwę MRC, ale różne wersje skali. | Zapisać wersje oddzielnie i nie przeliczać bez uzasadnienia. |
+| M14 | Współczynnik AC2 odczytano jako zakres siły. | To miara zgodności ocen, nie pomiar siły w jednostkach fizycznych. |
+| M15 | 60 osób i 40 grup mięśniowych zsumowano jako liczbę osób. | Odróżnić jednostkę uczestnictwa od przedmiotu oceny. |
+| M16 | Brak istotnej różnicy nazwano dowodem zamienności we wszystkich warunkach. | Zachować projekt, populację i ograniczenia. |
+| M17 | Zgodność ocen wyszkolonych specjalistów przypisano osobom bez przeszkolenia. | Uwzględnić warunki i kompetencje oceniających. |
+| M18 | W modelu brak potwierdzenia wersji narzędzia. | Oznaczyć brak; nie wprowadzać hipotetycznej kategorii. |
+
+### Stacja G. Model danych porównawczych
+
+W 16 fikcyjnych rekordach 12 wskazuje wersję skali, 10 datę i osiem oba. Oba: 50%; tylko wersja: 4; tylko data: 2; brak obu: 2. To kompletność dokumentacji, nie współczynnik zgodności badania. Uczestnik opracowuje notatkę ze źródłem, miarą, wersją i ograniczeniem; nie wykonuje testów siły, prób oporowych ani przeliczeń klinicznych nieznanych skal. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. UKRI/MRC. MRC Muscle Scale. Aktualizacja 16.06.2026. [Wydawca](https://www.ukri.org/councils/mrc/facilities-and-resources/find-an-mrc-facility-or-resource/mrc-muscle-scale/), EN, OGL.
@@ -105,5 +124,7 @@ Za każdy poprawny wybór przyznaj punkt, drugi za uzasadnienie odnoszące się 
 3. Hermans G, Clerckx B, Vanhullebusch T, et al. Interobserver agreement of Medical Research Council sum-score and handgrip strength in the intensive care unit. Muscle Nerve. 2012;45(1):18–25. [PMID 22190301](https://pubmed.ncbi.nlm.nih.gov/22190301/), [DOI](https://doi.org/10.1002/mus.22219), EN.
 
 4. Connolly BA, Jones GD, Curtis AA, et al. Clinical predictive value of manual muscle strength testing during critical illness: an observational cohort study. Crit Care. 2013;17:R229. [PMID 24112540](https://pubmed.ncbi.nlm.nih.gov/24112540/), [DOI](https://doi.org/10.1186/cc13052), EN. Link do publikacji, bez kopiowania ilustracji.
+
+5. Conde RM, Pena LAP, Elias AHN, et al. Inter-rater reliability of the Rasch-modified medical research council scoring criteria for manual muscle testing in neuromuscular diseases. J Peripher Nerv Syst. 2023;28(1):119–124. [PMID 36721348](https://pubmed.ncbi.nlm.nih.gov/36721348/), DOI 10.1111/jns.12534. EN, odsyłacz bez reprodukcji protokołu badania.
 
 Sprawdzono 29.12.2026. Recenzja kliniczna, dydaktyczna i pilotaż Moodle pozostają otwarte.
