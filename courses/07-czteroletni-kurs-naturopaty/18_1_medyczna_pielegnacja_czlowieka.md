@@ -134,6 +134,21 @@ NG86, punkty 1.4.6–1.4.8 [8], zwraca uwagę na odpowiedzialność organizator�
 
 W 25 fikcyjnych kartach 19 zawiera aktualną preferencję, 14 wskazuje odpowiedzialnego pracownika, 11 oba. Oba: 44%; tylko preferencja: 8; tylko rola: 3; żadnego: 3. Wskaźnik dotyczy dokumentacji. Porównaj dwie wersje przekazania, wskaż brak i sposób jego wyjaśnienia, bez kontaktów z realnymi pracownikami i bez wykonywania czynności pielęgnacyjnych. H5P pozostaje powiązany.
 
+## 10. Pracownia F – priorytet dnia i potwierdzanie zmiany
+
+NICE NG86, pkt 1.4.4–1.4.5 oraz 1.3.11 [9], opisuje elastyczne reagowanie na codzienne priorytety osoby i uwzględnianie zmiennych preferencji w planie wsparcia. Szczególne wydarzenie, inny termin spotkania lub potrzeba odpoczynku mogą zmienić kolejność zwykłych czynności. To nie jest uprawnienie do pomijania obowiązków bezpieczeństwa ani samodzielnego zmieniania zaleceń klinicznych. Należy odróżnić prośbę, decyzję w granicach kompetencji, uzgodnienie z organizatorem i rzeczywisty wynik. Gdy pojawia się nowa potrzeba zdrowotna, właściwa rola zawodowa jest odrębnym polem. Celem zajęć jest analiza organizacji opieki, a nie wykonywanie czynności pielęgniarskich.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| P19 | W planie dzień wygląda identycznie mimo zgłoszonej zmiany preferencji. | Zapisać aktualny priorytet i potrzebę uzgodnienia. |
+| P20 | Zgłoszenie odpoczynku opisano jako brak współpracy. | Zachować neutralną relację osoby. |
+| P21 | Prośbę o przełożenie pomocy wpisano jako wykonanie nowego planu. | Rozdzielić propozycję, potwierdzenie i wykonanie. |
+| P22 | Zmianę kolejności czynności uznano za zgodę na pominięcie ważnych zaleceń. | Sprawdzić granice odpowiedzialności i bezpieczeństwa. |
+| P23 | Preferencję sprzed miesiąca przedstawiono jako niezmienną. | Ująć datę i aktualny wybór osoby. |
+| P24 | Zgłoszenie potrzeby zapisano bez odpowiedzialnego odbiorcy. | Wskazać właściwą rolę i status. |
+
+Na 30 fikcyjnych kartach 22 opisują aktualny priorytet, 18 uzgodnioną zmianę, 15 oba. Oba: 50%; tylko priorytet: 7; tylko uzgodnienie: 3; brak obu: 5. To wskaźnik dokumentacyjny, nie miara jakości opieki. W parach przygotuj neutralne streszczenie dwóch kart: co wybrała osoba, co wymaga potwierdzenia, co wykonano, a co pozostaje nieznane. Bez danych rzeczywistych, czynności pielęgnacyjnych i zmian leczenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. World Health Organization. Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care. 2nd ed. 2025. https://www.who.int/publications/i/item/9789240103726
@@ -147,5 +162,7 @@ W 25 fikcyjnych kartach 19 zawiera aktualną preferencję, 14 wskazuje odpowiedz
 7. NICE. [NG86, 1.4.11 i 1.4.13, s. 17](https://www.nice.org.uk/guidance/ng86/resources/peoples-experience-in-adult-social-care-services-improving-the-experience-of-care-and-support-for-people-using-adult-social-care-services-pdf-1837698053317#page=17), EN, odczyt 29.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 8. NICE. [NG86, pkt 1.4.6–1.4.8](https://www.nice.org.uk/guidance/ng86/chapter/Recommendations), EN, odczyt 29.12.2026; odsyłacz do oficjalnych rekomendacji dotyczących ciągłości pomocy.
+
+9. NICE. [NG86, 1.4.4–1.4.5 i 1.3.11](https://www.nice.org.uk/guidance/ng86/chapter/Recommendations), EN, odczyt 29.12.2026. Odsyłacz do oficjalnych rekomendacji dotyczących elastyczności wsparcia.
 
 Źródła sprawdzono 24 i 29.12.2026. **Status:** praktyczny materiał do niezależnej recenzji pielęgniarskiej i medycznej, sprawdzenia lokalnych procedur oraz próbnego importu Moodle.
