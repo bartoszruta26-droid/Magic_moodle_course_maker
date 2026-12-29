@@ -1,0 +1,7 @@
+# Media 2.3
+
+- [H5P](komunikacja.h5p), autorska abstrakcyjna infografika z hotspotami, cztery wybierane obrazy, GIF 3,2 s bez zapętlenia i trzy decyzje z indywidualnymi wyjaśnieniami. Wspólny ponumerowany schemat graficzny, opisy dla tematu. Alternatywa: [pracownia](praktyka.md). Pakiet content-only, renderowanie nieprzetestowane.
+- [NICE CG138](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429#page=16), [AHRQ Tool 4](https://www.ahrq.gov/health-literacy/improve/precautions/tool4a.html), [Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN, odsyłacze do wydawców, bez reprodukcji materiałów.
+- Autorski Mermaid w rozdziale z opisem alternatywnym. Renderowanie nieprzetestowane.
+
+Odczyt 29.12.2026.

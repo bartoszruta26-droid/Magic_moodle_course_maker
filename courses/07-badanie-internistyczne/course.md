@@ -88,6 +88,8 @@
 
 ### 2.3. Techniki komunikacji
 
+[Teoria 2.3](modul-02/02-03/rozdzial.md) · [Praktyka](modul-02/02-03/praktyka.md) · [Prowadzący](modul-02/02-03/prowadzacy.md) · [Multimedia i H5P](modul-02/02-03/media.md)
+
 - Pytania otwarte i zamknięte
 - Aktywne słuchanie
 - Budowanie zaufania
