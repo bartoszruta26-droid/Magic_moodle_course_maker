@@ -53,8 +53,27 @@ W fikcyjnych 20 rekordach 14 wskazuje okolicę, 12 źródło opisu, osiem oba. O
 
 [H5P: cztery pola informacji](modul-06/06-03/kaletki.h5p) — cztery klikalne pola, wybór etapów, animacja GIF z alternatywą tekstową, trzy pytania decyzyjne z indywidualnymi objaśnieniami. Alternatywa: karty KB1–KB6. Pakiet content-only; renderer, dostępność i import Moodle otwarte.
 
+## 7. Stacja D. Co naprawdę mówi porównanie stron?
+
+Blankstein i wsp. [4] opisali 34 osoby ze zgłoszonym obrzękiem okolicy wyrostka łokciowego. W badaniu porównywano stronę z objawami ze stroną bez objawów u tej samej osoby. U 20 uczestników odnotowano zwiększoną ilość płynu w kaletce, u pięciu rozrost błony maziowej. Abstrakt nie przedstawia pełnej tabeli nakładania się poszczególnych cech. Dlatego nie wolno sumować wszystkich wymienionych kategorii, aby uzyskać liczbę osób z nieprawidłowościami. Nie jest to także próba przesiewowa populacji bez objawów.
+
+| Karta | Zadanie na fikcyjnej karcie danych | Rozwiązanie |
+|---|---|---|
+| KB7 | Dokument zawiera opis okolicy łokcia, lecz nie stronę. | Oznacz stronę jako nieustaloną; nie uzupełniaj jej domysłem. |
+| KB8 | Dwa opisy dotyczą tej samej osoby i przeciwległych stron. | Zachowaj powiązanie rekordów; nie licz ich jako dwóch osób. |
+| KB9 | W opracowaniu 20/34 opisano jako częstość choroby w mieście. | To proporcja obserwacji w wybranej próbie (58,8%), nie częstość populacyjna. |
+| KB10 | Zapis pięciu przypadków rozrostu dodano do 20 przypadków płynu. | Nie wiadomo, czy grupy się pokrywają. Nie podawaj 25 różnych osób. |
+| KB11 | W raporcie obrazowym nie wymieniono cech infekcji. | Brak wzmianki nie wyklucza zakażenia; zachowaj niepewność. |
+| KB12 | W opisie kontrolnym zmieniono jedynie nazewnictwo. | Ustal źródło, datę i wersję; nie deklaruj poprawy stanu. |
+
+### Ćwiczenie z mianownikiem
+
+Dla fikcyjnego zbioru 30 osób przygotowano 60 kart stron ciała. Osiem osób ma dwie kompletne karty, dwanaście jedną kompletną, a dziesięć żadnej. Kompletność na poziomie kart wynosi (16 + 12)/60 = 46,7%; udział osób z obiema kompletnymi kartami to 8/30 = 26,7%. Obie wartości są prawidłowe, lecz odpowiadają na różne pytania. Zachowaj oba mianowniki w raporcie. To ćwiczenie z dokumentacji i metodologii, nie wskazanie do wykonywania obrazowania ani badania fizykalnego.
+
 ## Źródła
 
 1. NHS. [Bursitis](https://www.nhs.uk/conditions/bursitis/), EN.
 2. NHS. [Septic arthritis](https://www.nhs.uk/conditions/septic-arthritis/), EN.
 3. Draghi F, Corti R, Urciuoli L, et al. Knee bursitis: a sonographic evaluation. J Ultrasound. 2015;18(3):251–257. [PMID 26261475](https://pubmed.ncbi.nlm.nih.gov/26261475/), EN/IT, abstrakt. Odczyt wszystkich 29.12.2026, odsyłacze bez reprodukcji rycin. Recenzja kliniczna otwarta.
+
+4. Blankstein A, Ganel A, Givon U, Mirovski Y, Chechick A. Ultrasonographic findings in patients with olecranon bursitis. Ultraschall Med. 2006;27(6):568–571. [PMID 16596513](https://pubmed.ncbi.nlm.nih.gov/16596513/), abstrakt EN, odczyt 29.12.2026; link bez reprodukcji rycin.
