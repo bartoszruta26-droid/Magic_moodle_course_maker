@@ -75,11 +75,32 @@ NICE NG204, zalecenia 1.2.23–25 [2], podkreśla potrzebę dostosowania momentu
 
 W 12 fikcyjnych rekordach dziewięć podaje źródło dokumentu, osiem etap przekazu, sześć oba. Oba: 50%; tylko źródło: 3; tylko etap: 2; brak obu: 1. Kontrolujemy zapis, nie wiek rozwojowy ani zdrowie dzieci. Nie wykonujemy badań, nie kontaktujemy się z dziećmi i nie ustalamy pilności klinicznej. H5P pozostaje powiązany.
 
+## 1.9.5. Pracownia E. Przygotowanie informacji i uznanie doświadczenia dziecka
+
+NICE NG204 w pkt 1.6.2–1.6.3 [4] podkreśla rolę przygotowania informacyjnego, uczciwości dotyczącej możliwego bólu i uwzględniania jego doświadczenia przez dziecko. Rozróżnienie informacji przed kontaktem, rzeczywistej wypowiedzi dziecka oraz późniejszego zapisu pomaga ograniczyć błędy dokumentacji. Nie należy przedstawiać spodziewanego przebiegu jako gwarancji, a relacji dziecka jako niewiarygodnej tylko dlatego, że nie odpowiada oczekiwaniom dorosłych. Ocena bólu i decyzje dotyczące opieki należą do odpowiednio przygotowanego personelu. Nie wykonujemy ani nie demonstrujemy czynności klinicznych.
+
+### Stacja E1. Analiza fikcyjnych komunikatów
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| KB13 | W notatce zapewniono, że planowany kontakt na pewno nie wywoła dyskomfortu. | Odróżnij rzeczywistą informację od nieuzasadnionej gwarancji. |
+| KB14 | Dziecko zgłasza obawę inną niż przewidywano w planie. | Zachowaj jego własny opis jako osobne źródło. |
+| KB15 | Przedstawiono opis przygotowania jako potwierdzenie wykonanej czynności. | Rozdziel plan, informację i rzeczywisty status. |
+| KB16 | Dorosły kwestionuje odczucie wyłącznie na podstawie własnych oczekiwań. | Nie neguj zgłoszenia; zaznacz różnicę źródeł. |
+| KB17 | W modelowym formularzu brakuje możliwości wpisania pytania. | Dodaj pole nierozwiązanej sprawy i osobę odpowiedzialną za odpowiedź. |
+| KB18 | Fikcyjne dziecko nie chce omawiać sprawy przed całą grupą. | Zapewnij prywatność i właściwą osobę do kontaktu. |
+
+### Stacja E2. Rozróżnienie statusów
+
+W 20 modelowych wpisach 15 zawiera zgłoszoną obawę, 14 status odpowiedzi, 11 oba. Oba: 55%; tylko obawa: 4; tylko status: 3; brak obu: 2. Nie jest to wskaźnik występowania bólu ani ocena skuteczności opieki. Uczestnik poprawia dwa przykładowe komunikaty, wskazując źródło, status i granicę kompetencji. Nie gromadzimy realnych danych ani nie oceniamy zdolności dzieci do wyrażania zgody. H5P zachowuje dotychczasowy zakres.
+
 ## Źródła
 
 1. WHO. [Paediatric emergency triage, assessment and treatment: care of critically-ill children](https://www.who.int/publications/i/item/9789241510219), 2016, EN; przeznaczenie kliniczne dla właściwego personelu, odsyłacz bez reprodukcji procedur.
 2. NICE. [Babies, children and young people's experience of healthcare, NG204](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), 2021, EN, sekcje 1.2 i 1.6. Odsyłacz do wydawcy.
 
 3. WHO, ICRC, MSF. [Interagency Integrated Triage Tool](https://www.who.int/tools/triage), EN, zakres zastosowania i odrębne wersje wiekowe. Odsyłacz do oficjalnego źródła, bez reprodukcji procedur.
+
+4. NICE. [NG204, 1.6.2–1.6.3, s. 32](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=32), EN. Odczyt 29.12.2026, odsyłacz do źródła pierwotnego bez reprodukcji dokumentu.
 
 Odczyt 29.12.2026. Projekt wymaga recenzji pediatrycznej i dydaktycznej; pilotaż Moodle pozostaje otwarty.
