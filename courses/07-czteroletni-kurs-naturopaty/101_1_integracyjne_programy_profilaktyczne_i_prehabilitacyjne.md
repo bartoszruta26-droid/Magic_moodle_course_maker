@@ -136,6 +136,21 @@ W randomizowanej próbie Barberan-Garcia i wsp. [7] dotyczącej osób o podwyżs
 19/144 ≈ 13,2% uczestników wyłączonych; 125/144 ≈ 86,8% analizowanych. W dwóch grupach różnica między przydziałem a analizą wynosi odpowiednio 8 oraz 11. Sporządź metrykę wersji badania i zakresu analizy, nie dopowiadając nieznanych wyników. H5P pozostaje powiązany.
 
 
+## 6D. Laboratorium EBM: wykonalność a skuteczność
+
+Northgraves i wsp. [9] przeprowadzili randomizowane badanie wykonalności programu prehabilitacji przed planową operacją kolorektalną. Spośród 198 osób ocenianych pod kątem udziału u 84 brak odpowiedniego czasu przed operacją stanowił przeszkodę kwalifikacyjną. Z osób kwalifikujących się około 18% wyraziło zgodę na uczestnictwo. Randomizowano łącznie 22 osoby, po 11 w dwóch grupach. Badanie wykonalności umożliwia rozpoznawanie barier organizacyjnych, lecz mała próba nie rozstrzyga skuteczności klinicznej w całej populacji. Mediana pobytu szpitalnego wyniosła osiem dni w grupie kontrolnej i dziesięć w prehabilitacji; nie należy przypisywać tej różnicy interwencji bez odpowiedniej analizy i niepewności. Nie odtwarzamy ćwiczeń, nie wyznaczamy czasu ani zakresu aktywności pacjenta.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PB13 | 198 osób przesiewanych uznano za 198 randomizowanych. | Oddziel etap przesiewu i losowania. |
+| PB14 | 84 osoby z barierą czasu nazwano wszystkimi niekwalifikującymi się. | Nie uogólniaj jednej przyczyny na pełny przepływ. |
+| PB15 | Około 18% odniesiono do całej grupy ocenianej. | W abstrakcie dotyczy osób kwalifikujących się. |
+| PB16 | Mediany 8 i 10 nazwano średnimi. | Zachowaj miarę położenia i jednostkę. |
+| PB17 | Badanie wykonalności opisano jako rozstrzygający dowód skuteczności. | Rozpoznaj cel i ograniczoną próbę. |
+| PB18 | Barierę organizacyjną nazwano brakiem motywacji pacjenta. | Nie przypisuj intencji z danych rekrutacyjnych. |
+
+84/198 ≈ 42,4% ocenianych miało wskazaną barierę czasu; 22/198 ≈ 11,1% całej puli poddano randomizacji. Drugi odsetek nie jest odsetkiem zgody wśród kwalifikujących się. Wykonaj tabelę przepływu, wskazując brak pełnych mianowników dla poszczególnych etapów i pytanie o warunki organizacyjne. H5P pozostaje powiązany; żadnych rzeczywistych interwencji.
+
 ## 7. Bibliografia
 
 1. Pacjent.gov.pl. Program Moje Zdrowie [Internet; cyt. 24 XII 2026]. Dostępne: https://pacjent.gov.pl/program-moje-zdrowie/
@@ -149,5 +164,7 @@ W randomizowanej próbie Barberan-Garcia i wsp. [7] dotyczącej osób o podwyżs
 
 7. Barberan-Garcia A, Ubré M, Roca J, et al. Personalised Prehabilitation in High-risk Patients Undergoing Elective Major Abdominal Surgery: A Randomized Blinded Controlled Trial. Ann Surg. 2018;267(1):50–56. [PMID 28489682](https://pubmed.ncbi.nlm.nih.gov/28489682/).
 8. Post-discharge impact and cost-consequence analysis of prehabilitation in high-risk patients undergoing major abdominal surgery: secondary results from a randomised controlled trial. [PMID 31248644](https://pubmed.ncbi.nlm.nih.gov/31248644/). EN, abstrakty odczytano 29.12.2026.
+
+9. Northgraves MJ, Arunachalam L, Madden LA, et al. Feasibility of a novel exercise prehabilitation programme in patients scheduled for elective colorectal surgery: a feasibility randomised controlled trial. Support Care Cancer. 2020;28:3197–3206. [PMID 31712950](https://pubmed.ncbi.nlm.nih.gov/31712950/), EN, abstrakt odczytano 29.12.2026.
 
 Status: pierwsze praktyczne opracowanie podrozdziału 101.1; recenzja kliniczna i próba importu Moodle nadal wymagane.
