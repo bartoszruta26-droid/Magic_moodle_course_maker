@@ -160,6 +160,23 @@ W NICE NG204, zalecenia 1.2.18–1.2.20 [13], wskazano potrzebę uwzględnienia 
 
 W 25 fikcyjnych rekordach 18 zawiera preferencję, 14 potwierdzenie dostępności, 11 oba. Oba: 44%; tylko preferencja: siedem; tylko dostępność: trzy; żadne: cztery. Sporządź metrykę dwóch kart, nie deklarując nieustalonego uprawnienia. Nie zbieramy informacji o rzeczywistych dzieciach. H5P pozostaje powiązany.
 
+## 1.10.11. Pracownia K. Zmienna gotowość do udziału w rozmowie
+
+NICE NG204, punkty 1.3.2–1.3.3 [15], rozpatruje udział dzieci i młodzieży w podejmowaniu decyzji jako zmienny i zależny od potrzeb, okoliczności i dostępnego wsparcia. Za każdym razem warto odróżnić chęć udziału, preferowany sposób rozmowy i prawne uprawnienia. W fikcyjnej karcie zapisujemy, czy osoba chciała przedstawić pytanie samodzielnie, w obecności odpowiedniej osoby wspierającej lub w innej formie. Nie oznacza to automatycznego ustalenia zdolności do wyrażenia zgody ani zakresu dostępu do dokumentacji. Brytyjskie zalecenia stanowią tu źródło zasad komunikacyjnych, nie wykładnię polskiego prawa. Nie przeprowadzamy rzeczywistych rozmów z dziećmi.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PD49 | Poprzednią preferencję wpisano jako aktualną mimo zmiany. | Zachowaj daty i źródła obu informacji. |
+| PD50 | Młoda osoba chce przygotować pytanie pisemnie. | Odnotuj preferowaną formę, bez rozstrzygania zgody. |
+| PD51 | Dziecko nie chce w danym momencie rozmawiać. | Nie utożsamiaj odmowy z brakiem potrzeb. |
+| PD52 | Rodzic wyraził opinię, której dziecko nie potwierdziło. | Rozdziel relacje i ich autorów. |
+| PD53 | Przekazano informację niezrozumiałym językiem. | Wskaż potrzebę dostosowania przekazu, bez oceny osoby. |
+| PD54 | Wysłuchanie dziecka nazwano automatycznie zgodą prawną. | Rozdziel uczestnictwo, rozumienie i podstawę prawną. |
+
+### Stacja K2. Metryka zmiany preferencji
+
+W 16 modelowych kartach z dwóch terminów 12 ma wskazane źródło preferencji, 11 odnotowuje jej aktualność, osiem oba. Oba: 50%; tylko źródło: cztery; tylko aktualność: trzy; żadne: jeden. Wybierz dwie karty i przygotuj zapis z datą, statusem i obszarem do ponownego potwierdzenia. Ocena dotyczy dokumentu, nie kompetencji dziecka. Nie wprowadzaj rzeczywistych danych do systemu ani translatora. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo pacjenta do informacji](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia), PL.
@@ -182,5 +199,7 @@ W 25 fikcyjnych rekordach 18 zawiera preferencję, 14 potwierdzenie dostępnośc
 
 13. NICE. [NG204, 1.2.18–1.2.20](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
 14. NICE. [NG204, 1.4.11–1.4.14](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=24), EN. Odczyt obu 29.12.2026, odsyłacze do zasad komunikacyjnych i ochrony, nie interpretacja polskiego prawa.
+
+15. NICE. [NG204, 1.3.2–1.3.3, PDF s. 20](https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=20), EN, odczyt 29.12.2026. Odsyłacz do zasad komunikacyjnych; recenzja prawna i kliniczna otwarta.
 
 Recenzja i Moodle otwarte.
