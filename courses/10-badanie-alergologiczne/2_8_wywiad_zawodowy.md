@@ -75,6 +75,27 @@ W naszym ćwiczeniu nie reprodukujemy, nie podajemy i nie punktujemy tego narzę
 
 W 30 wymyślonych kartach 12 zawiera dodatkowy opis objawu, 18 dodatkowy opis warunków pracy, siedem oba. Oba: 7/30 ≈ 23,3%; tylko objaw: 5; tylko warunki: 11; brak obu: 7. To ćwiczenie logiczne, nie rzeczywiste dane [4]. Uczestnik zapisuje źródło, jednostkę, zakres i niewiadomą. Nie kontaktujemy się z pracownikami i nie przeprowadzamy żadnego badania lub prowokacji. H5P pozostaje powiązany.
 
+## 7. Pracownia E. Powtarzalność formularza i brak drugiej obserwacji
+
+W pracy Killorn i wsp. (2015) [6] nad przygotowaniem kwestionariusza wspierającego rozpoznawanie możliwej astmy związanej z pracą zrekrutowano 39 osób z astmą; 26 uczestników wypełniło narzędzie po raz drugi. Autorzy oceniali między innymi powtarzalność odpowiedzi, zrozumiałość i obciążenie respondenta. Opisali dobrą odtwarzalność elementów odnoszących się do ekspozycji zawodowej i zgodność elementów dotyczących relacji objawów do pracy. Te własności nie są równoznaczne z dokładnością rozpoznania ani z przyczynowym potwierdzeniem związku choroby z pracą.
+
+W nauce wywiadu warto odróżnić wynik pierwszego zapisu, wynik powtórny i zmianę okoliczności między nimi. Odmienna odpowiedź może odzwierciedlać zmianę warunków pracy, pamięć, różne definicje lub dostępność dokumentów. Nie wolno traktować różnicy jako dowodu niewiarygodności osoby.
+
+### Stacja E1. Zgodność i niepełność
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| WZ13 | Liczba pierwszych formularzy 39, powtórnych 26. | Zgodność analizować wśród osób z porównywalnymi danymi, nie przypisywać odpowiedzi pozostałym. |
+| WZ14 | Powtarzalne odpowiedzi uznano za potwierdzone rozpoznanie. | Rozróżnić rzetelność i trafność względem właściwego standardu. |
+| WZ15 | Drugi zapis wykonano po zmianie stanowiska. | Zachować kontekst zmiany, nie zakładać niezmienności narażenia. |
+| WZ16 | Brak powtórnego formularza wpisano jako brak objawów. | Oznaczyć brak obserwacji, nie odpowiedź przeczącą. |
+| WZ17 | Zrozumiałe pytanie uznano za gwarancję dokładności diagnostycznej. | Zrozumiałość pomaga komunikacji, nie zastępuje walidacji. |
+| WZ18 | Porównanie dwóch opisów służy wyjaśnieniu różnicy. | Odnotować źródła, daty i niewiadome, nie proponować ekspozycji. |
+
+### Stacja E2. Rachunek
+
+26/39 = 66,7% liczby zrekrutowanych osób; 13 nie wypełniło formularza drugi raz. Ten wskaźnik opisuje udział ponownej obserwacji, nie wartość zgodności, częstość astmy ani odsetek odpowiedzi poprawnych. Uczestnik przygotowuje neutralną notatkę. Nie podajemy kwestionariusza, nie przeprowadzamy testów na osobach i nie kontaktujemy się z rzeczywistym zakładem pracy. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC/NIOSH. [Diagnosing Work-related Asthma](https://www.cdc.gov/niosh/asthma/hcp/diagnosing/), EN, odczyt 28.12.2026.
@@ -83,5 +104,7 @@ W 30 wymyślonych kartach 12 zawiera dodatkowy opis objawu, 18 dodatkowy opis wa
 
 4. [The use of a work-related asthma screening questionnaire in a primary care asthma program: an intervention trial](https://pubmed.ncbi.nlm.nih.gov/25290815/), EN, abstrakt badania pierwotnego, odczyt 29.12.2026.
 5. [Implementation of a Work-Related Asthma Screening Questionnaire in Clinical Settings: Multimethods Study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9523520/), EN, badanie wdrożeniowe, odczyt 29.12.2026; odsyłacze bez reprodukcji formularzy.
+
+6. Killorn KR, Dostaler SM, Olajos-Clow J, et al. The development and test re-test reliability of a work-related asthma screening questionnaire. J Asthma. 2015;52(3):279–288. [PMID 25180965](https://pubmed.ncbi.nlm.nih.gov/25180965/), DOI 10.3109/02770903.2014.956892. EN, odczyt 29.12.2026; bez reprodukcji formularza.
 
 Niezależna recenzja kliniczna, medycyny pracy oraz test Moodle pozostają otwarte.
