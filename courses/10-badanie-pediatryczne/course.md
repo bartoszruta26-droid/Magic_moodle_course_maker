@@ -1310,6 +1310,7 @@
    - 30.12.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 30.12.3. Przypadek kliniczny, dokumentacja i samoocena
 30.13. Egzamin teoretyczny
+   - [Ćwiczenie edukacyjne niekliniczne: treść i forma pytań](30_13_egzamin_teoretyczny.md) · [H5P](h5p/30_13_kfrg.h5p), do recenzji
    - 30.13.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 30.13.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 30.13.3. Przypadek kliniczny, dokumentacja i samoocena
