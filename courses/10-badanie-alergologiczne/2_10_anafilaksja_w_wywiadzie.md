@@ -56,7 +56,26 @@ W zbiorze 24 modelowych kart 18 zawiera chronologię, 15 źródło informacji, 1
 
 Rubryka (po 0–2 pkt): chronologia, pochodzenie danych, język niewiadomej, zakres roli, bezpieczeństwo. Naruszenie bezpieczeństwa wymaga poprawy niezależnie od sumy. W szczególności nie traktujemy fikcyjnej oceny jako kwalifikacji do leczenia pacjentów.
 
+## 7. Stacja D. Okoliczności współwystępujące i podejrzany czynnik
+
+W analizie Worm i wsp. [3] danych European Anaphylaxis Registry obejmujących lata 2007–2024 odnotowano co najmniej jeden podejrzewany kofaktor w 8310 spośród 16 915 przypadków (około 49%). Udziały różniły się zależnie od wieku; wykazano również zależności między liczbą podejrzewanych kofaktorów a nasileniem reakcji. Kofaktor oznacza okoliczność potencjalnie modyfikującą przebieg, nie automatycznie rozpoznany czynnik wyzwalający. To obserwacja rejestrowa, oparta na zgłoszonych i ocenianych przypadkach, nie eksperyment potwierdzający zależność u konkretnego pacjenta. Raport ma status publikacji elektronicznej przed wydaniem numeru. Nie wywołujemy ponownie reakcji w celu sprawdzenia hipotezy ani nie ustalamy indywidualnych zaleceń na podstawie tych danych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AW7 | 8310 przypadków nazwano 8310 potwierdzonymi kofaktorami. | Zachowaj określenie podejrzewane i jednostkę przypadku. |
+| AW8 | 49% uznano za ryzyko anafilaksji w populacji ogólnej. | Mianownik dotyczy zarejestrowanych przypadków anafilaksji. |
+| AW9 | Różnicę między grupami wiekowymi przypisano osobie. | Wynik grupowy nie rozstrzyga indywidualnego zdarzenia. |
+| AW10 | Współwystępującą okoliczność nazwano jedyną udowodnioną przyczyną. | Rozdziel relację, hipotezę i wynik oceny. |
+| AW11 | Brak odnotowanej okoliczności wpisano jako jej wykluczenie. | Zachowaj brak informacji. |
+| AW12 | Fikcyjna karta sugeruje próbę ponownej ekspozycji. | Nie wykonujemy prób; w rzeczywistym zagrożeniu natychmiast wezwać pomoc. |
+
+### Stacja E. Weryfikacja mianownika
+
+8310/16 915 ≈ 49,13% zarejestrowanych przypadków. Pozostałe 8605 nie zostało ujęte w grupie z co najmniej jednym podejrzewanym kofaktorem; nie dowodzi to wykluczenia wszystkich okoliczności. W 25 fikcyjnych rekordach 16 ma opis okoliczności, 14 określa status ich potwierdzenia, 11 oba. Oba: 44%; tylko opis: pięć; tylko status: trzy; żadne: sześć. Sporządź metrykę przypuszczenia i niepewności bez danych osobowych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Cardona V i wsp. [World Allergy Organization Anaphylaxis Guidance 2020](https://www.worldallergyorganizationjournal.org/article/S1939-4551%2820%2930375-6/fulltext), WAO Journal, 2020, EN.
 2. NICE. [Anaphylaxis: assessment and referral after emergency treatment (NG258)](https://www.nice.org.uk/guidance/ng258/resources/anaphylaxis-assessment-and-referral-after-emergency-treatment-pdf-66144023784133#page=6), EN. Odczyt obu 29.12.2026. Odsyłacze bez reprodukcji; recenzja kliniczna otwarta.
+
+3. Worm M, Dölle-Bierke S, Pouessel G, et al. Cofactors in Anaphylaxis: Insights From the European Anaphylaxis Registry. Clin Exp Allergy. 2026 Oct 23, aheadofprint. [PMID 42920250](https://pubmed.ncbi.nlm.nih.gov/42920250/), doi:10.1111/cea.70457. EN, abstrakt odczytano 29.12.2026.
