@@ -175,6 +175,21 @@ Prowadzący ocenia pięć elementów po 0–2 punkty: rozpoznanie pilności, pod
 
 **Informacja dla uczestnika:** w razie trudności z czytaniem dokumentu prowadzący udostępnia jego dydaktyczny opis w powiększonym druku lub odczytuje treść karty. Nie pomija przy tym czasu, metody ani jednostki. Uczestnik może udzielić odpowiedzi ustnie, zachowując identyczne kryteria oceny. Nie wykorzystujemy prawdziwych wyników dzieci; wypełnione fikcyjne formularze przechowujemy jedynie na potrzeby sprawdzenia ćwiczenia. Nie zbieramy informacji o stanie zdrowia uczestników ani ich rodzin.
 
+## 7.10.15. Pracownia K. Epizod, dziecko i stan neurologiczny
+
+Kuppermann i wsp. [12] w wieloośrodkowym badaniu PECARN analizowali wyniki neurologiczne podczas leczenia cukrzycowej kwasicy ketonowej w specjalistycznych warunkach szpitalnych. Włączono 1389 odrębnych epizodów u 1255 dzieci; u części dzieci uwzględniono więcej niż jeden epizod. Do głównej analizy stanu świadomości zakwalifikowano 1361 epizodów spełniających określony warunek wyjściowy. W 48 z nich odnotowano spadek wyniku GCS poniżej wartości użytej w badaniu; autorzy opisali również odrębny punkt końcowy dotyczący klinicznie jawnego uszkodzenia mózgu. Brak istotnych różnic w analizach między porównywanymi grupami nie oznacza, że każdy możliwy sposób terapii jest bezpieczny, ani że nową zmianę świadomości można zignorować. Nie odtwarzamy protokołu, nie oceniamy GCS u uczestników i nie ustalamy płynów, dawek ani leczenia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| K1 | 1389 epizodów nazwano 1389 odrębnymi dziećmi. | Rozdziel jednostki i możliwość ponownego włączenia. |
+| K2 | Główną próbę opisano bez kryterium wyjściowego. | Zachowaj mianownik 1361 oraz zakres analizy. |
+| K3 | Wszystkie zmiany GCS nazwano potwierdzonym uszkodzeniem mózgu. | Zachowaj różne punkty końcowe. |
+| K4 | Brak istotnej różnicy uznano za dowód uniwersalnego bezpieczeństwa. | Ogranicz do konkretnego badania i warunków. |
+| K5 | Dawny prawidłowy stan świadomości nazwano dowodem obecnego bezpieczeństwa. | Zapisz czas i aktualną zmianę. |
+| K6 | Nowe pogorszenie kontaktu odkładano do uzupełnienia tabeli. | W realnym nagłym zagrożeniu natychmiast pomoc 112/999. |
+
+1389 − 1361 = 28 epizodów poza główną analizą; 48/1361 ≈ 3,5%. Są to dane projektu, nie ryzyko indywidualne. W fikcyjnym modelu opracuj zdania o stanie wyjściowym, czasie zmiany, źródle i statusie przekazania. Istniejący H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia. System Państwowe Ratownictwo Medyczne [Internet; cyt. 4 gru 2026]. [Informacje dotyczące Polski](https://www.gov.pl/web/zdrowie/system-panstwowe-ratownictwo-medyczne).
@@ -190,3 +205,5 @@ Prowadzący ocenia pięć elementów po 0–2 punkty: rozpoznanie pilności, pod
 
 10. ADA. [Children and Adolescents: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S334/173039/14-Children-and-Adolescents-Standards-of-Care-in). Diabetes Care, 2027;50(Suppl 1); opublikowano w grudniu 2026. EN, dostęp 26.12.2026.
 11. CDC. [Fasting Glucose in Plasma, NHANES 2013–2014, laboratory procedure](https://wwwn.cdc.gov/nchs/data/nhanes/public/2013/labmethods/GLU_H_MET.pdf#page=12). Współczynniki przeliczeniowe dla glukozy, EN, dostęp 26.12.2026.
+
+12. Kuppermann N, Ghetti S, Schunk JE, et al. Clinical Trial of Fluid Infusion Rates for Pediatric Diabetic Ketoacidosis. N Engl J Med. 2018;378:2275–2287. doi:10.1056/NEJMoa1716816. [Pełny artykuł](https://pmc.ncbi.nlm.nih.gov/articles/PMC6051773/), EN, odczyt 29.12.2026; odsyłacz do badania pierwotnego, bez reprodukcji procedur.
