@@ -1,0 +1,71 @@
+::KAT_FORM_28_06_01_poczatek::Który odsyłacz zawiera pytający początek argumentu Pawła? {
+~Rz 8,39#Nie, to zakończenie pewności.
+~KKK 221#Nie, katechizm jest odrębnym źródłem.
+=Rz 8,31#Tak, to pytanie otwierające rozważanie.
+}
+
+::KAT_FORM_28_06_02_oskarzenie::Gdzie pojawia się motyw oskarżenia? {
+=Rz 8,33#Tak, w tej części serii pytań.
+~Rz 8,37#Nie, tam pozostaje odpowiedź dotycząca zwycięstwa.
+~Rz 8,36#Nie, tam przywołano wcześniejszy tekst.
+}
+
+::KAT_FORM_28_06_03_dar::Jaką funkcję ma Rz 8,32 w naszym modelu? {
+~Samo końcowe W#Nie, końcowa pewność występuje później.
+=Odniesienie do daru jako części argumentu#Tak, to pole D, także powiązane z pytaniami.
+~Wynik badania odbiorców#Nie, tekst nie przedstawia danych empirycznych.
+}
+
+::KAT_FORM_28_06_04_dzielo::Z czym wiąże się pole D w 8,34? {
+~Z opisem cech konkretnej rodziny#Nie, nie ma tam takiego opisu.
+=Z odniesieniem do dzieła Chrystusa#Tak, wskazuje podstawę teologiczną argumentu.
+~Z dodatkową normą katalogu#Nie, to tekst Listu, nie autorska legenda.
+}
+
+::KAT_FORM_28_06_05_pytanie::W którym miejscu pojawia się pytanie o oddzielenie od miłości Chrystusa? {
+~Rz 8,32#Nie, ten werset wiąże się z darem.
+~KKK 218#Nie, to odrębne późniejsze nauczanie.
+=Rz 8,35#Tak, pytanie wprowadza przeciwności.
+}
+
+::KAT_FORM_28_06_06_psalm::Jaką funkcję pełni odniesienie w Rz 8,36? {
+=Przywołanie wcześniejszego tekstu#Tak, to część argumentacji autora.
+~Nowy pomiar dotyczący odbiorców#Nie, nie jest to obserwacja osób.
+~Przypisanie wszystkich słów współczesnemu komentatorowi#Nie, wcześniejsze źródło jest przytoczone w liście.
+}
+
+::KAT_FORM_28_06_07_wyliczenia::Czy wyliczenia w 8,35 i 8,38–39 mają identyczną funkcję? {
+~Tak, każda lista pełni identyczną rolę#Nie, forma zależy od kontekstu.
+~Tak, drugie usuwa pierwsze z tekstu#Nie, oba miejsca są zachowane.
+=Nie, pierwsze wiąże się z pytaniem, drugie z końcową pewnością#Tak, odsyłacze i funkcje są różne.
+}
+
+::KAT_FORM_28_06_08_pewnosc::Co jest przedmiotem końcowej pewności w 8,38–39? {
+~Przepowiednia wszystkich zdarzeń#Nie, kartki nie zawierają takich danych.
+=Relacja miłości Boga w Chrystusie#Tak, zachowujemy określony zakres tekstu.
+~Sprawdzian przekonań uczestnika#Nie, nie oceniamy wiary.
+}
+
+::KAT_FORM_28_06_09_mapa::Czym są oznaczenia P D O W? {
+=Autorską pomocą do lektury#Tak, nie są częścią kanonicznej numeracji.
+~Czterema etapami praktyki religijnej#Nie, model jest wyłącznie tekstowy.
+~Czterema wersetami zapisanymi przez Pawła#Nie, etykiety utworzono w pracowni.
+}
+
+::KAT_FORM_28_06_10_doktryna::Jak należy przypisać KKK 218–221? {
+=Odrębne późniejsze oficjalne nauczanie katolickie#Tak, nie utożsamiamy go z Listem do Rzymian.
+~Dodatkowe wersety Rz 8#Nie, to osobny dokument.
+~Prywatna legenda do rysunku#Nie, legenda P D O W jest pomocą autorską.
+}
+
+::KAT_FORM_28_06_11_granica::Który podpis nie rozszerza zakresu tekstu? {
+~Nie ma w tekście przeciwności#Nie, w 35–36 je odnotowano.
+~Tekst przewiduje wszystkie przyszłe sytuacje#Nie, tego nie uzasadnia struktura listu.
+=Paweł uwzględnia przeciwności i wyraża określoną pewność#Tak, zachowujemy oba człony.
+}
+
+::KAT_FORM_28_06_12_ocena::Co sprawdza ta pracownia? {
+~Poziom wiary czytelnika#Nie, przekonania pozostają poza oceną.
+=Wierność odsyłaczowi i funkcji wypowiedzi#Tak, wyłącznie kompetencję lektury.
+~Bezpieczeństwo rzeczywistych rodzin#Nie, brak realnych osób lub danych.
+}
