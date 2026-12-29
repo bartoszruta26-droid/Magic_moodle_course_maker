@@ -68,3 +68,18 @@ Dla czterech fikcyjnych liczb 2, 3, 5, 6 średnia wynosi 4, minimum 2, maksimum 
 ## Stacja I. Przykład liczbowy
 
 W modelu abstrakcyjnym A odnotowuje 1, 2, 3, 4, B odnotowuje 6, 7, 8, 9. Uporządkowanie jest identyczne, korelacja liniowa wynosi 1, lecz każda różnica B−A wynosi 5 jednostek umownych. Nie są to wyniki badania [6]. Zapisz miarę, jednostkę analizy, metodę i ograniczenie. Nie wykonujemy pomiarów ani badań skóry.
+
+## Stacja J. Zgodność klasyfikacji
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| BP25 | 95% zgodnych ocen odczytano jako trafność rozpoznania względem wzorca. | Odróżnić zgodność oceniających i trafność. |
+| BP26 | ICC 0,67 nazwano 67% identycznych ocen. | Rozpoznać odrębną miarę. |
+| BP27 | Przedział 0,61–0,73 przypisano wartościom wilgotności. | To niepewność oszacowania ICC. |
+| BP28 | Klasyfikację zmiany utożsamiono z instrumentalnym pomiarem wody w skórze. | Zachować przedmiot oceny. |
+| BP29 | Wyniki wyszkolonych pielęgniarek przeniesiono na osoby bez kwalifikacji. | Ustalić warunki badania. |
+| BP30 | Dwie rozbieżne notatki połączono w jedno pewne rozpoznanie. | Zachować rozbieżność i właściwy zakres wnioskowania. |
+
+## Stacja K. Prosta macierz
+
+W 20 abstrakcyjnych kartach 18 par ocen jest zgodnych; odsetek wynosi 90%. Nie obliczamy z tego ICC ani czułości rozpoznawania. Zaznacz, jaka dodatkowa informacja o kategoriach i wzorcu byłaby potrzebna do innych obliczeń. Nie są to dane publikacji ani wyniki badań skóry. H5P pozostaje powiązany.

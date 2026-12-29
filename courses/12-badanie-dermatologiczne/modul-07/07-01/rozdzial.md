@@ -52,6 +52,10 @@ Girasol i wsp. [6] analizowali pomiary trzech odrębnych cech skóry (tonacji, w
 
 Liczba próbek odzwierciedla ocenę obustronną, nie liczbę niezależnych uczestników; zależność między obserwacjami może mieć znaczenie dla analizy. Odsyłacz do [stacji H–I](praktyka.md#stacja-h-odrębne-jednostki-analizy) służy ćwiczeniu czytania dokumentów bez oceny rzeczywistego nawodnienia ani stanu skóry.
 
+## 7.1.7. Zgodność klasyfikacji zmian związanych z wilgotnością
+
+Kottner i Halfens [7] w badaniu obserwacyjnym uwzględnili 339 osób korzystających z opieki domowej, ocenianych niezależnie przez przeszkolone pielęgniarki. W klasyfikacji obecności zmian skórnych związanych z wilgotnością odsetek identycznych ocen wyniósł 95%, natomiast ICC(1,1) = 0,67 (95% CI 0,61–0,73). Miary opisują różne aspekty odtwarzalności. Duży odsetek zgodnych ocen może między innymi wynikać z przewagi jednej kategorii; nie dowodzi wysokiej trafności względem niezależnego wzorca. Wniosek dotyczy klasyfikacji, nie instrumentalnego pomiaru zawartości wody w skórze. Nie rozstrzygamy przyczyn rozbieżności w indywidualnym przypadku. [Stacje J–K](praktyka.md#stacja-j-zgodność-klasyfikacji) dotyczą wyłącznie modelowych zapisów, nie oceny zmian skórnych.
+
 ## Źródła
 
 1. DermNet. [Examination of the skin](https://dermnetnz.org/cme/principles/examination-of-the-skin), EN, opis zakresu cech i zgody; odsyłacz bez reprodukcji procedur.
@@ -63,5 +67,7 @@ Liczba próbek odzwierciedla ocenę obustronną, nie liczbę niezależnych uczes
 5. FDA. [Non-contact Infrared Thermometers](https://www.fda.gov/medical-devices/general-hospital-devices-and-supplies/non-contact-infrared-thermometers). EN, ograniczenia metody. Odczyt obu 29.12.2026; odsyłacze bez reprodukcji procedur.
 
 6. Girasol CE, Rangon FB, Borsari GC, et al. Intrareliability and Interreliability of Low-Cost Devices to Measure Skin Tone, Moisture, and Oiliness. Adv Skin Wound Care. 2023;36(7):1–6. [PMID 37338950](https://pubmed.ncbi.nlm.nih.gov/37338950/), [DOI](https://doi.org/10.1097/01.ASW.0000935992.43962.1f). EN, odczyt 29.12.2026, odsyłacz do abstraktu bez reprodukcji.
+
+7. Kottner J, Halfens R. Moisture lesions: interrater agreement and reliability. J Clin Nurs. 2010;19(5–6):716–720. [PMID 20500314](https://pubmed.ncbi.nlm.nih.gov/20500314/), [DOI](https://doi.org/10.1111/j.1365-2702.2009.03109.x). EN, odczyt 29.12.2026.
 
 Recenzja kliniczna i dydaktyczna oraz Moodle otwarte.

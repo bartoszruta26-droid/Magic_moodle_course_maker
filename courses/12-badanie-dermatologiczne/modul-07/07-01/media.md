@@ -9,3 +9,5 @@
 - [Da Silva i wsp. 2022](https://pubmed.ncbi.nlm.nih.gov/36462854/), EN, [FDA: termometry bezdotykowe](https://www.fda.gov/medical-devices/general-hospital-devices-and-supplies/non-contact-infrared-thermometers), EN, stacje F–G, odczyt 29.12.2026; odsyłacze bez reprodukcji obrazów ani procedur.
 
 - [Girasol i wsp. 2023](https://pubmed.ncbi.nlm.nih.gov/37338950/), EN, stacje H–I: odtwarzalność i porównywalność urządzeń, odczyt 29.12.2026, odsyłacz bez reprodukcji.
+
+- [Kottner i Halfens 2010](https://pubmed.ncbi.nlm.nih.gov/20500314/), EN, stacje J–K, odczyt 29.12.2026, odsyłacz bez reprodukcji obrazów, formularzy i procedur.
