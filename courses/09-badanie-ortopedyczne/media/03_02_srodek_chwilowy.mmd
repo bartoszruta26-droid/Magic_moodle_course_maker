@@ -1,0 +1,20 @@
+%% Oryginalny schemat relacji: nie obrazuje geometrii położenia na osi.
+flowchart TB
+ subgraph R["1 · Figura sztywna: dwa nierównoległe kierunki"]
+ C["C · v(C) = 0"] -.- A["A"]
+ C -.- B["B"]
+ A -->|wektor w górę| vA["vA"]
+ B -->|wektor w lewo| vB["vB"]
+ end
+ subgraph T["2 · Czyste przesunięcie: wektory P i Q identyczne i niezerowe"]
+ nP1["nP"] -.- P["P"]
+ P -.- nP2[" "]
+ nQ1["nQ"] -.- Q["Q"]
+ Q -.- nQ2[" "]
+ P -->|wektor w prawo| vP["vP"]
+ Q -->|wektor w prawo| vQ["vQ"]
+ end
+ classDef centrum fill:#fef3c7,stroke:#855700,color:#173047
+ classDef punkt fill:#dbeafe,stroke:#143f73,color:#173047
+ class C centrum
+ class A,B,P,Q punkt
