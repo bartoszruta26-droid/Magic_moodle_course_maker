@@ -123,3 +123,22 @@ Peltenburg i wsp. [7] analizowali 2243 kontakty w 182 praktykach podstawowej opi
 W fikcyjnym modelu 20 kontaktów sześć zawiera dodatkową sprawę A, pięć sprawę B, trzy obie. Liczba kontaktów z co najmniej jedną dodatkową sprawą: 6 + 5 − 3 = 8, czyli 40%. Nie jest to odsetek z badania [7]. Opracuj neutralny zapis dwóch modelowych kontaktów, oddzielając pierwotny cel od kolejno ujawnionych potrzeb i niepotwierdzonych ustaleń. Nie przeprowadzamy rzeczywistego wywiadu. H5P pozostaje powiązany.
 
 [7] Peltenburg M, Fischer JE, Bahrs O, et al. The unexpected in primary care: a multicenter study on the emergence of unvoiced patient agenda. Ann Fam Med. 2004;2(6):534–540. [PMID 15576537](https://pubmed.ncbi.nlm.nih.gov/15576537/), doi:10.1370/afm.241, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji kwestionariuszy i nagrań. Recenzja kliniczna otwarta.
+
+## Stacja O. Obawa, prośba i rzeczywista decyzja
+
+W analizie 181 nagranych kontaktów w holenderskiej podstawowej opiece [8] wyróżniano obawy dotyczące dolegliwości i leczenia. Bywały one wyrażane jako prośba o określone działanie albo jego odrzucenie. Badacze oceniali też dialog dotyczący wspólnego podejmowania decyzji za pomocą OPTION 5; na przeliczonej skali 100-punktowej średnie wynosiły 36,3 w kontaktach zawierających obawy oraz 31,1 w kontaktach bez takiego elementu. Podano niewielką wielkość efektu (d = 0,23). Nie jest to dowód, że pojawienie się obawy powoduje poprawę wspólnego podejmowania decyzji. Brak zaznaczonej obawy nie oznacza również, że osoba jej nie odczuwała. Nie stosujemy narzędzia oceny na uczestnikach ani nie oceniamy rzeczywistych decyzji medycznych. 
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ37 | Prośba nazwana automatycznie zgodą na czynność. | Rozdziel wyrażoną potrzebę i decyzję. |
+| PZ38 | Odmowa propozycji opisana jako odmowa całej opieki. | Zachowaj konkretny przedmiot wypowiedzi. |
+| PZ39 | 36,3/100 uznano za odsetek osób z poprawą zdrowia. | To średnia punktacja badawcza, nie wynik zdrowotny. |
+| PZ40 | Niewielką różnicę średnich nazwano skutkiem interwencji. | Wniosek przyczynowy nie wynika z tej analizy. |
+| PZ41 | Brak zakodowanej obawy zastosowano jako podstawę przypisania spokoju. | Nie zastępuj nieznanego stanu domysłem. |
+| PZ42 | Zakończenie wypełniania karty ma pierwszeństwo przed pomocą. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+## Stacja P. Odróżnienie jednostek miary
+
+36,3 − 31,1 = 5,2 punktu na skali wyniku, nie 5,2% pacjentów. W modelu 20 kart 12 zawiera prośbę, 14 odnotowaną obawę, dziewięć oba. Oba: 45%; tylko prośba: trzy; tylko obawa: pięć; żadne: trzy. To metryka dokumentacji fikcyjnej. Napisz dwa zdania oddzielające wypowiedź od jej interpretacji; nie ustalaj żadnego działania medycznego. H5P pozostaje powiązany.
+
+[8] ['There is no need to worry': How general practitioners integrate patient concerns into the shared decision-making dialogue](https://pubmed.ncbi.nlm.nih.gov/41855847/), PMID 41855847, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji narzędzi badawczych. Recenzja kliniczna i Moodle otwarte.
