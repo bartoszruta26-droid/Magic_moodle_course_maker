@@ -86,6 +86,21 @@ W ćwiczeniu z czterema fikcyjnymi zapisami dwie osoby zgłaszają poprawę orga
 
 [Interaktywna plansza H5P](materialy/10_09_obciazenie_i_dobrostan.h5p): cztery pola infografiki, animowane etapy i trzy pytania decyzyjne. Alternatywa tekstowa: powyższe karty. Niezależna recenzja i test renderowania otwarte.
 
+## 8. Warsztat E. Zmiana obciążenia w kolejnych terminach
+
+Lipscombe i wsp. [7] analizowali czteroletnie obserwacje 1135 kanadyjskich dorosłych w wieku 40–75 lat z cukrzycą typu 2. W modelu wyróżniono pięć grup przebiegów obciążenia związanego z cukrzycą: utrzymujący się niski poziom (61%), utrzymujący się niski, ale z ryzykiem zwiększenia (22%), malejący umiarkowany (7,5%), narastający umiarkowany (6,5%) i utrzymujący się wysoki (2,4%). Suma zaokrąglonych udziałów wynosi 99,4%, co nie uzasadnia dopisywania brakującej kategorii. To klasy modelu statystycznego w określonym projekcie i populacji, nie trwałe typy osobowości. Nie stosujemy ich do klasyfikowania indywidualnych uczestników kursu ani do rokowania w innych chorobach hormonalnych. Jednorazowy opis doświadczenia nie rozstrzyga o przyszłości.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| HT7 | 61% nazwano wynikiem trwałym dla konkretnego pacjenta. | Rozdziel opis grupy i niewiadomą indywidualną. |
+| HT8 | 99,4% uzupełniono dodatkową kategorią bez źródła. | Zachowaj podane zaokrąglone wartości, sprawdź oryginalną metodę. |
+| HT9 | Narastające obciążenie utożsamiono z rozpoznaną depresją. | To różne konstrukty, potrzebna odpowiednia ocena. |
+| HT10 | Wyniki z wieku 40–75 lat zastosowano do młodzieży. | Zapisz zakres zbadanej populacji. |
+| HT11 | Brak nowej informacji uznano za utrzymanie poprzedniego stanu. | Pozostaw brak i jego datę. |
+| HT12 | Z opisu trajektorii wyprowadzono polecenie zmiany dawki. | Nie dokonywać zmian leczenia, przekazać pytanie właściwemu klinicyście. |
+
+W fikcyjnym modelu 20 kart opisano w dwóch terminach; 14 ma oba zapisy, sześć niekompletnych. Kompletność wynosi 70%, nie świadczy o obciążeniu któregokolwiek pacjenta. Uczestnik sporządza metrykę dwóch kart i opisuje różnicę między własną relacją osoby, obserwacją a statystycznym przypisaniem do grupy. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. NICE. Medicines adherence: involving patients in decisions about prescribed medicines and supporting adherence. CG76. https://www.nice.org.uk/guidance/cg76
@@ -95,5 +110,7 @@ W ćwiczeniu z czterema fikcyjnymi zapisami dwie osoby zgłaszają poprawę orga
 5. Pacjent.gov.pl. Pomoc psychiatryczna i leczenie uzależnień. https://pacjent.gov.pl/pomoc-psychiatryczna-i-leczenie-uzaleznien
 
 6. Hessler D, Fisher L, Strycker LA, Arean PA, Bowyer V. Causal and bidirectional linkages over time between depression and diabetes regimen distress in adults with type 2 diabetes. Diabetes Res Clin Pract. 2015;108(2):360–366. [PMID 25819480](https://pubmed.ncbi.nlm.nih.gov/25819480/), doi:10.1016/j.diabres.2014.12.017. EN; abstrakt badania pierwotnego, odczyt 29.12.2026.
+
+7. Lipscombe C, Burns RJ, Schmitz N. Exploring trajectories of diabetes distress in adults with type 2 diabetes; a latent class growth modeling approach. J Affect Disord. 2015;188:160–166. [PMID 26363265](https://pubmed.ncbi.nlm.nih.gov/26363265/), doi:10.1016/j.jad.2015.08.003. EN; abstrakt badania pierwotnego odczytano 29.12.2026.
 
 Sprawdzenie źródeł: 24.12.2026, uzupełnienie 29.12.2026. Materiał do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
