@@ -12,3 +12,5 @@
 - [Leifheit-Limson i wsp., 2012](https://pubmed.ncbi.nlm.nih.gov/22691557/), [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3374926/), EN, stacje J–K: dwa terminy pomiaru i zaokrąglenia. Odsyłacz, odczyt 29.12.2026.
 
 - [Kähkönen i wsp., 2024](https://doi.org/10.1002/nop2.2087), [repozytorium uczelni](https://oulurepo.oulu.fi/handle/10024/47950), EN, CC BY; tabela 3, stacje L–M, odczyt 29.12.2026. Nie reprodukowano formularza ani tabeli.
+
+- [Bae i wsp., 2026](https://pubmed.ncbi.nlm.nih.gov/43150206/), EN, stacje N–O: odrębne trajektorie jakości życia, odczyt 29.12.2026. Odsyłacz do badania, bez reprodukcji skal.

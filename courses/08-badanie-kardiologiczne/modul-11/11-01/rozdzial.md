@@ -64,6 +64,12 @@ W praktyce opis wsparcia w chwili wypisu powinien pozostać oznaczony jako histo
 
 W fińskim badaniu Kähkönen i wsp. [9] zebrano informacje od 416 osób w 2013 r. oraz od 154 w 2019 r. W tabeli 3 autorzy przedstawiają zmiany od czwartego miesiąca do sześciu lat po PCI w trzech domenach postrzeganego wsparcia: informacyjnym, emocjonalnym i funkcjonalnym. Przeciętne wyniki ostatniej domeny wyniosły odpowiednio 4,25 i 3,75. Wartości te pochodzą z narzędzia badawczego, nie są pomiarem samodzielności ani siły mięśniowej. Mniejsza liczebność późniejszego pomiaru wymaga uwzględnienia możliwego błędu selekcji. Nie należy interpretować braku odpowiedzi jako pogorszenia, zgonu lub rezygnacji z leczenia. [Stacje L–M](praktyka.md#stacja-l-długi-okres-obserwacji) porządkują dokumentację i arytmetykę bez odtwarzania kwestionariusza.
 
+## 9. Zróżnicowane przebiegi jakości życia po PCI
+
+Bae i wsp. [10] opisali w 2026 r. wtórną analizę prospektywnej kohorty 139 osób z jednego ośrodka w Korei, obserwowanych przez sześć miesięcy po PCI. W modelu rozpoznali trzy trajektorie komponentu fizycznego jakości życia: stabilnie wysoką (87 osób), malejącą (29) i poprawiającą się (23). Dla komponentu psychicznego model wyodrębnił dwie trajektorie: stabilnie wysoką (126) i malejącą (13). Są to klasy statystyczne w obrębie tej samej próby, nie ustalone typy osób ani rozpoznania kliniczne. Autorzy wskazali, że cechy mierzone równocześnie z początkowym pomiarem jakości życia powinny być traktowane raczej jako markery początkowego stanu niż prognostyczne predyktory poprawy. Nie należy przenosić wyniku na los pojedynczej osoby ani traktować zależności obserwacyjnych jako efektu interwencji.
+
+W [stacjach N–O](praktyka.md#stacja-n-odrębne-trajektorie) rozróżniamy miarę, czas i klasy modelu. Nie przeprowadzamy kwestionariuszy klinicznych ani kwalifikacji do leczenia.
+
 ## Źródła
 
 1. ESC. [2025 Clinical Consensus Statement on mental health and cardiovascular disease](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/mental-health-and-cvd/), EN, 29.08.2025, doi:10.1093/eurheartj/ehaf191.
@@ -81,4 +87,6 @@ W fińskim badaniu Kähkönen i wsp. [9] zebrano informacje od 416 osób w 2013 
 
 9. Kähkönen O, Paukkonen L, Vähänikkilä H, Oikarinen A. Perceived social support among percutaneous coronary intervention patients over a long-term follow-up period. Nurs Open. 2024;11(2):e2087. [PMID 38332498](https://pubmed.ncbi.nlm.nih.gov/38332498/), [DOI](https://doi.org/10.1002/nop2.2087), [otwarta publikacja uczelni](https://oulurepo.oulu.fi/handle/10024/47950), EN, CC BY według repozytorium uczelni; odsyłacz bez reprodukcji narzędzia.
 
-Odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów. Cel 2500–3500 słów, niezależna recenzja i Moodle otwarte.
+10. Bae SH, Yoon MH, Lee AY. Trajectories of health-related quality of life and associated factors after percutaneous coronary intervention. BMC Cardiovasc Disord. 2026;26:1220. [PMID 43150206](https://pubmed.ncbi.nlm.nih.gov/43150206/), [DOI](https://doi.org/10.1186/s12872-026-06639-2), EN, odczyt 29.12.2026; odsyłacz bez reprodukcji formularzy.
+
+Odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów. Docelowy zakres 2500–3500 słów osiągnięty dla teorii, praktyki i karty prowadzącego; niezależna recenzja i Moodle otwarte.

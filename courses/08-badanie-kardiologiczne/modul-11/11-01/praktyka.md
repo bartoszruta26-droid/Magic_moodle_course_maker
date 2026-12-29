@@ -97,3 +97,18 @@ Zmiana kategorii w dwóch kierunkach daje w opublikowanych zaokrąglonych danych
 ## Stacja M. Mianownik obserwacji
 
 154/416 ≈ 37,0% to stosunek liczebności późniejszej i wcześniejszej próby. Różnica liczebności 262 nie oznacza 262 osób bez wsparcia. Uczestnik przygotowuje modelową notatkę, która oddziela zgłoszony rodzaj pomocy, datę, źródło, brak danych oraz zakres możliwego wniosku. Zapis nie stanowi oceny uczestnika, konsultacji ani planu leczenia.
+
+## Stacja N. Odrębne trajektorie
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| DC37 | Trzy klasy fizyczne uznano za trzy rodzaje choroby. | Odróżnić klasy modelu od diagnozy. |
+| DC38 | Dwie klasy psychiczne i trzy fizyczne potraktowano jako pięć rozłącznych grup osób. | To odrębne komponenty w tej samej kohorcie. |
+| DC39 | Uczestnika zaklasyfikowano na podstawie pojedynczej liczby bez dalszych danych. | Nie przenosić analizy grupowej na osobę. |
+| DC40 | Związek cechy i początkowego wyniku nazwano gwarancją przyszłej poprawy. | Uwzględnić równoczesność pomiaru i ograniczenia prognostyczne. |
+| DC41 | Wynik komponentu fizycznego przepisano jako zmianę parametrów krążenia. | Zachować definicję domeny. |
+| DC42 | Retrospektywną rejestrację badania nazwano rejestracją przed obserwacją. | Sprawdzić metrykę projektu i datę rejestracji. |
+
+## Stacja O. Rachunek zakresu
+
+87 + 29 + 23 = 139; 126 + 13 = 139. Sumowanie obu wyników daje 278 przynależności do klas w dwóch różnych domenach, nie 278 osób. Nie można ustalić przecięcia klas bez danych indywidualnych. Uczestnik sporządza neutralny opis badania, zachowując projekt, trzy punkty czasowe, mierzoną domenę i ograniczenia. H5P pozostaje powiązany; żadnych rzeczywistych testów lub porad.

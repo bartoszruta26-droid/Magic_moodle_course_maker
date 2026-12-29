@@ -11,3 +11,5 @@ Stacje H–I: po dwa punkty za DC19–DC24, cztery za obliczenia oraz ograniczen
 Stacje J–K: po dwa punkty za DC25–DC30 oraz cztery za rachunek i ograniczenia danych. Uczestnik uzasadnia datowanie i zakres wniosku, bez oceny osób.
 
 Stacje L–M: po dwa punkty za DC31–DC36 i cztery za poprawny mianownik, jednostkę miary oraz ograniczenia selekcji. Oceniaj lekturę danych, nie stan chorego.
+
+Stacje N–O: po dwa punkty za DC37–DC42 i cztery za obliczenia oraz rozróżnienie domen, klas i wniosku prognostycznego. Bez diagnozowania i oceniania uczestników.
