@@ -212,6 +212,21 @@ Pracuj z [łacińskim tekstem Corpus Thomisticum](https://www.corpusthomisticum.
 
 W parach sformułuj jedną tezę zgodną z tekstem i jedno możliwe zastrzeżenie filozoficzne. Następnie wskaż zdanie, które stanowi twoją interpretację, a nie twierdzenie Tomasza. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabela stanowi dostępne uzupełnienie. Nie zmieniamy oceny ani wymagań kursowych.
 
+## 14. Warsztat X. Dialog metod bez utraty autonomii
+
+![Dwie ścieżki: filozofia z jawnymi racjami i teologia z odczytaniem Objawienia; spotykają się w dialogu o prawdzie, nie przez utożsamienie metod.](dialog_metod.svg)
+
+Autorska ilustracja pojęć. W nr 79 encykliki [Fides et ratio](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) Jan Paweł II wskazuje, że Objawienie nie przekreśla właściwej autonomii rozumu, a rozum powinien zachować gotowość do krytycznego badania również własnych założeń. Porównaj [brzmienie łacińskie](https://www.vatican.va/content/john-paul-ii/la/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), nr 79. Nie traktujemy parafrazy jako dosłownego cytatu ani tekstu teologicznego jako eksperymentu przyrodniczego.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DM1 | Powołanie się na Objawienie zastępuje wszystkie przesłanki argumentu filozoficznego. | Wskaż jawnie metodę i racje argumentu. |
+| DM2 | Autonomia oznacza zakaz podejmowania pytań teologicznych przez filozofa. | Nie utożsamiaj samodzielności metody z zamknięciem na pytania. |
+| DM3 | Własną parafrazę uznano za cytat autora. | Oddziel tekst, parafrazę i interpretację. |
+| DM4 | Nieprzyjęcie przesłanki objawionej uznano za błąd logiczny. | Oceniaj strukturę rozumowania oraz podstawę przesłanki odrębnie. |
+
+Przygotuj dwie wypowiedzi dotyczące tej samej kwestii: jedną rekonstruującą argument filozoficzny, drugą stanowisko teologiczne. Wskaż wspólne pytanie, odmienne podstawy oraz granicę wnioskowania. Nie ocenia się osobistych przekonań. Tekst i grafika są równoważne dla wykonania zadania. Odsyłacze PL i LA zweryfikowano 29.12.2026; bez reprodukcji dokumentu, H5P i konfiguracja bez zmian.
+
 ## Bibliografia
 
 1. Thomas de Aquino. *Summa contra Gentiles*. Liber I, cap. 3–9. [Corpus Thomisticum, tekst łaciński](https://www.corpusthomisticum.org/scg1001.html).
