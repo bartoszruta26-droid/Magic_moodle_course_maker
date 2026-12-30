@@ -81,6 +81,21 @@ Adamczewska i wsp. [4] badali przez sześć miesięcy 83 pary złożone z osoby 
 
 **Ćwiczenie:** w fikcyjnych rejestrach 17/20 planowanych kart zwrócono; złożony rejestr zawiera 15 unikatowych zdarzeń, z których 12 odnotowano jedną metodą. Wyniki to 85% kompletności zwrotów i 80% pokrycia. Nie są miarą wystąpienia obrażenia. Nie odtwarzaj upadku ani nie badaj uczestników. H5P pozostaje powiązany.
 
+## Pracownia F — pamięć zdarzenia a sposób zadania pytania
+
+Sanders i wsp. [5] porównali roczną relację retrospektywną z bieżącymi kalendarzami u 2096 kobiet w wieku co najmniej 70 lat, ze zwiększonym ryzykiem upadku lub złamania. W kalendarzach upadki odnotowało 898 uczestniczek; spośród nich 692 przypomniały je sobie po upływie roku (77%). Dla uproszczonego podziału na osoby zgłaszające lub niezgłaszające upadku autorzy uzyskali czułość 77% i swoistość 94% względem zapisu kalendarzowego. Nie chodzi o trafność rozpoznawania urazu; badano zgodność deklaracji z rejestracją. Współczesny opis zdarzenia i późniejsze wspomnienie są różnymi źródłami informacji, których nie należy wartościować moralnie.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| A25 | 898 nazwano liczbą upadków. | To liczba uczestniczek z odnotowanym upadkiem. |
+| A26 | 77% odniesiono do wszystkich 2096 uczestniczek. | Mianownik stanowi 898. |
+| A27 | Zgodność deklaracji nazwano czułością badania złamania. | Rozdziel przedmiot pomiaru. |
+| A28 | Różnicę relacji uznano za dowód nieuczciwości. | Zapisz neutralnie źródła, okres i niepewność. |
+| A29 | Roczną relację i relację z tygodnia porównano bez dat. | Ujednolić ramy czasowe przed porównaniem. |
+| A30 | Rozbieżność fikcyjnego wpisu ma przesądzić o rozpoznaniu. | Nie; jest ćwiczeniem dokumentacyjnym. |
+
+**Ćwiczenie:** w modelu 20 osób z wpisem kalendarzowym 16 wspomniało zdarzenie po roku, a cztery nie. Udział zgodnych zgłoszeń wynosi 80%, lecz bez danych osób bez wpisu nie obliczamy swoistości. W protokole pozostaw oba źródła. Nie odtwarzaj upadku ani nie badaj uczestników. W realnym zagrożeniu natychmiast wezwij 112/999. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Mackenzie L, Byles J, D'Este C. Validation of self-reported fall events in intervention studies. Clin Rehabil. 2006;20(4):331–339. [PMID 16719031](https://pubmed.ncbi.nlm.nih.gov/16719031/), DOI 10.1191/0269215506cr947oa. EN, abstrakt sprawdzony 30.12.2026. Parafraza autorska; dane ćwiczenia fikcyjne.
@@ -90,5 +105,7 @@ Adamczewska i wsp. [4] badali przez sześć miesięcy 83 pary złożone z osoby 
 3. Zieschang T, Schwenk M, Becker C, Oster P, Hauer K. Feasibility and accuracy of fall reports in persons with dementia: a prospective observational study. Int Psychogeriatr. 2012;24(4):587–598. [PMID 22142666](https://pubmed.ncbi.nlm.nih.gov/22142666/), DOI 10.1017/S1041610211002122. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 4. Adamczewska N, Vassallo M, Thomas PW i wsp. Feasibility and Accuracy of Different Methods for Collecting Data on Falls Among Older People With Dementia. Alzheimer Dis Assoc Disord. 2020;34(4):362–365. [PMID 31789633](https://pubmed.ncbi.nlm.nih.gov/31789633/), DOI 10.1097/WAD.0000000000000364. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+5. Sanders KM, Stuart AL, Scott D i wsp. Validity of 12-Month Falls Recall in Community-Dwelling Older Women Participating in a Clinical Trial. Int J Endocrinol. 2015;2015:210527. [PMID 26273292](https://pubmed.ncbi.nlm.nih.gov/26273292/), DOI 10.1155/2015/210527. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Cel rozbudowy 2500–3500 słów dla pracowni; niezależna recenzja ortopedyczna i Moodle otwarte.
