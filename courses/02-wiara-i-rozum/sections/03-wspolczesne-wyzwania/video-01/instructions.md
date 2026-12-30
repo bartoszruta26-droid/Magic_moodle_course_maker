@@ -214,6 +214,24 @@ Czeska publikacja ESA [17] opisuje mapę mikrofalowego promieniowania tła przyg
 [17]: https://www.esa.int/Space_in_Member_States/Czechia/Observator_Planck_ukazala_temer_perfektni_vesmir
 [18]: https://www.esa.int/cs/media/planck-mission-animations-mapping-the-cosmic-microwave-background-with-planck-2008-version
 
+### Pracownia wielojęzyczna. Od obrazu obserwowanego do mapy wynikowej
+
+[Animacja ESA z 2013 r.][19] przedstawia kolejne etapy wyodrębniania mikrofalowego promieniowania tła z obserwacji Plancka. Opis wydawcy wskazuje potrzebę oddzielenia emisji pochodzącej z innych źródeł od sygnału badanego przez kosmologów. Nie jest to dowód, że każda widoczna struktura na pierwszej mapie należy do promieniowania tła. [Film o dziedzictwie Plancka][20] z 2018 r. ma inny cel komunikacyjny: przedstawia dorobek misji i pytania pozostające otwarte. Oba materiały są odsyłaczami do wydawcy, nie kopiami filmów; sprawdzono opisy, nie odtwarzanie ani licencję redystrybucyjną.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| PR1 | Wszystkie obserwowane emisje nazwano promieniowaniem tła. | Rozróżnij źródła sygnału. |
+| PR2 | Kolejne klatki nazwano osobnymi epokami Wszechświata. | To prezentacja etapów analizy. |
+| PR3 | Film z 2018 r. uznano za surowy zbiór danych. | Rozdziel prezentację i dane. |
+| PR4 | Opis modelu nazwano pozbawionym ograniczeń. | Wskaż nierozstrzygnięte pytania. |
+| PR5 | Datę publikacji zastąpiono datą obserwacji. | Zachowaj oba znaczniki. |
+| PR6 | Niedziałający odtwarzacz uznano za brak możliwości nauki. | Użyj alternatywy tekstowej wydawcy. |
+
+**Warsztat:** opracuj czteropolową metrykę obu źródeł: data, rodzaj materiału, cel i granica wniosku. Zapisz różnicę między wizualizacją danych oraz filozoficzną interpretacją znaczenia odkrycia. Nie ocenia się wyznania.
+
+[19]: https://www.esa.int/es/media/revealing-the-cosmic-microwave-background-with-planck
+[20]: https://www.esa.int/ESA_Multimedia/Videos/2018/07/The_legacy_of_Planck/%28lang%29/es
+
 ## 4. Zadanie końcowe
 
 Napisz 250–400 słów w trzech częściach: (1) co historyczny wywiad pozwala ustalić, (2) czego sam w sobie nie dowodzi, (3) jak można prowadzić rozmowę naukowca z filozofem lub teologiem bez przypisywania któremukolwiek poglądów, których nie wyraził. 
@@ -258,5 +276,8 @@ Wykonaj po lekturze [03.01 – Nauka, ewolucja i kosmologia](../page-01-nauka-ew
 
 17. ESA. [Observatoř Planck ukázala téměř perfektní vesmír][17], CS, 2013; odczyt 30.12.2026.
 18. ESA. [Planck Mission animations: Mapping the Cosmic Microwave Background with Planck][18], karta katalogowa CS/EN, odczyt 30.12.2026. Odsyłacz bez kopiowania pliku; licencji ponownego użycia i odtwarzania nie potwierdzono.
+
+19. ESA. [Revealing the cosmic microwave background with Planck][19], karta katalogowa ES/EN, 2013.
+20. ESA. [The legacy of Planck][20], karta katalogowa ES/EN, 2018. Odczyt opisów 30.12.2026; bez kopiowania filmów lub grafik.
 
 **Status:** karta edukacyjna do recenzji i konfiguracji Moodle; nie zawiera kopii filmu ani obietnicy dostępności zewnętrznej usługi.
