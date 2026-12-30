@@ -57,11 +57,28 @@ Obserwator przyznaje po jednym punkcie za rozpoznanie preferowanego języka, ucz
 
 [Pobierz pakiet H5P: cztery pola granic biegłości](07_01_10_cztery_pola_granic_bieglosci.h5p). Mapa ma cztery aktywne punkty, suwak etapów, krótką animację i trzy pytania z informacją zwrotną. Alternatywa tekstowa: język → zakres → pomoc → sprawdzenie. Zawartość pakietu wymaga testu importu, obsługi klawiaturą i dostępności w docelowym Moodle.
 
+## Pracownia II. Opinia rozmówcy, samoocena i potwierdzona kompetencja
+
+Diamond i wsp. [4] analizowali oceny znajomości języków innych niż angielski w grupie 323 pacjentów i 32 klinicystów podstawowej opieki zdrowotnej. Oszacowany współczynnik rzetelności pojedynczej oceny pacjenta wynosił 0,29, a dla średniej sześciu ocen 0,707. Autorzy wskazali, że samoocena klinicysty była silniej związana z zastosowanym w projekcie statusem weryfikacji, ale uzyskanie formalnego potwierdzenia kompetencji wymaga właściwego sprawdzianu standaryzowanego. Nie jest to badanie masażystów ani norma zawodowa w Polsce.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| G. „Klient mówi, że świetnie mówię po angielsku”. | Thank you; I still need to check my understanding. | Uprzejma opinia nie jest certyfikatem. |
+| H. „Potrafię prowadzić rozmowę o terminie”. | I can discuss appointment times. | Nazwij ograniczony zakres kompetencji. |
+| I. „Nie znam tego słowa”. | Could we clarify this term? | Oznacz niewiadomą zamiast zgadywać. |
+| J. „Sześć ocen uznano za sześć egzaminów”. | These are ratings, not certificates. | Odróżnij źródła i metody oceny. |
+| K. „Współczynnik 0,707 uznano za 70,7% poprawnych tłumaczeń”. | These are different measures. | Nie utożsamiaj rzetelności z trafnością tłumaczenia. |
+| L. „Ćwiczenie daje uprawnienia tłumacza”. | This is a practice exercise only. | Kurs nie potwierdza formalnych kwalifikacji. |
+
+**Zadanie:** zapisz w fikcyjnej karcie deklarowany zakres, sposób jego sprawdzenia oraz nierozstrzygnięte pojęcie. Nie przeprowadzamy rzeczywistej certyfikacji ani konsultacji medycznej. Istniejący H5P pozostaje powiązany.
+
 ## Źródła
 
 1. *Should I call an interpreter? How do physicians with second language skills decide?* [PubMed 23728026](https://pubmed.ncbi.nlm.nih.gov/23728026/). Badanie jakościowe; dostęp publiczny do opisu.
 2. AHRQ. [Improving Patient Safety Systems for Patients With Limited English Proficiency](https://www.ahrq.gov/sites/default/files/publications/files/lepguide.pdf). Przewodnik dotyczący organizacji komunikacji w ochronie zdrowia, USA; nie jest polskim aktem prawnym.
 3. AHRQ. [Teach-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html). Materiał szkoleniowy do sprawdzania jakości wyjaśnienia.
+
+4. Diamond LC i wsp. Reliability and Validity of Patient Ratings and Clinician Self-Report in the Assessment of Clinician Non-English Language Skills. J Gen Intern Med. 2026;41(11):3095–3101. [PMID 41975032](https://pubmed.ncbi.nlm.nih.gov/41975032/), DOI 10.1007/s11606-026-10399-2. EN, abstrakt odczytano 30.12.2026.
 
 Źródła odsyłaczowe, bez kopiowania cudzych grafik. Docelowo 2500–3500 słów, przynajmniej połowa praktyczna. Kurs prywatny nie zastępuje kwalifikacji państwowej ani certyfikacji językowej.
 
