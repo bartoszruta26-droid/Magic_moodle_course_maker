@@ -104,6 +104,21 @@ KKK 1928–1932 [5] odnosi sprawiedliwość społeczną do warunków umożliwiaj
 
 **Warsztat:** przygotuj modelowy plan szkolenia dostępny w dwóch formach. Wskaż jawne kryteria, możliwość uzyskania wyjaśnienia i sposób oceny barier. W fikcyjnej grupie 15 osób 12 otrzymało instrukcję, dziewięć potwierdziło możliwość odczytu. Nie mnożymy tych liczb ani nie utożsamiamy otrzymania z dostępnością. Oceniaj odpowiedzialność organizacyjną, nie godność osób. H5P pozostaje powiązany.
 
+## 9. Pracownia F. Równa godność i różnice w potrzebach
+
+KKK 1934–1938 [6] rozróżnia równą godność i podstawowe prawa osób od różnic wieku, zdolności, możliwości i warunków życia. W chrześcijańskiej perspektywie różnorodność darów stwarza zobowiązanie do wzajemnej pomocy; nie uzasadnia niesprawiedliwych nierówności ani pozbawienia kogokolwiek fundamentalnych praw. Praktyczne zastosowanie w szkole i pracy wymaga sprawiedliwych kryteriów, poszanowania prywatności oraz rozważenia równoważnych sposobów uczestnictwa. Można oceniać wykonanie zadania bez porównywania wartości ludzi. Nie przypisujemy człowiekowi niższej godności z powodu zdolności, pochodzenia, niepełnosprawności ani wyznania.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| SP31 | Uczestnika oceniono przez pryzmat języka ojczystego, nie wykonania zadania. | Stosuj adekwatne kryteria. |
+| SP32 | Różnicę umiejętności uznano za różnicę godności. | Oddziel zdolności od godności osoby. |
+| SP33 | Wszyscy mają otrzymać identyczną formę materiału mimo różnych barier. | Rozważ równoważny dostęp. |
+| SP34 | Pomoc uznano za upoważnienie do rozporządzania cudzym życiem. | Szanuj wolność i granice. |
+| SP35 | Uczestnik jest zmuszany ujawnić osobistą potrzebę grupie. | Zachowaj dobrowolność i prywatność. |
+| SP36 | Ogólną zasadę moralną przedstawiono jako wyrok prawny. | Rozdziel porządki i skorzystaj z właściwego wsparcia. |
+
+**Warsztat:** opracuj modelowe zadanie z dwiema równoważnymi formami wykonania, jednym wspólnym kryterium merytorycznym i dobrowolną możliwością uzyskania wyjaśnienia. Omów, które różnice są istotne dla celu, a które nie powinny wpływać na ocenę. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1807. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN, odczyt 30.12.2026.
@@ -114,3 +129,5 @@ KKK 1928–1932 [5] odnosi sprawiedliwość społeczną do warunków umożliwiaj
 4. KKK 2430–2433. [Economic activity and social justice](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/iv_economic_activity_and_social_justice.index.html), EN; [ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a7_sp.html), odczyt 30.12.2026. Parafraza autorska; recenzja prawna i teologiczna otwarta.
 
 5. KKK 1928–1932. [Social Justice](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/social_justice.html), [Respect for the Human Person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), EN, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+6. KKK 1934–1938. [Equality and Differences Among Men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html), [tekst łaciński](https://www.vatican.va/archive/catechism_lt/p3s1c2a3_lt.htm). EN/LA, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pedagogiczna otwarta.
