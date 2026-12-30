@@ -144,6 +144,21 @@ Wreesmann i wsp. [8] przeprowadzili syntezę badań jakościowych dotyczących r
 
 **Warsztat:** przygotuj cztery fikcyjne zdania: uznanie pytania opiekuna, streszczenie otrzymanej informacji, wskazanie niewiadomej i właściwego następnego kontaktu. Nie przedstawiaj instrukcji karmienia ani oceny zdrowia. H5P pozostaje powiązany.
 
+## 2.3.10. Pracownia doświadczeń rodziców w polskim ośrodku neonatologicznym
+
+Komisarek i wsp. [9] przedstawili pilotażowe badanie przekrojowe przeprowadzone w polskim ośrodku w 2021 r. Uczestniczyło 46 rodziców, a mianowniki poszczególnych pytań wynosiły od 32 do 46. Wysokie oceny materiałów edukacyjnych współwystępowały z obciążeniem emocjonalnym i potrzebami informacyjnymi po wypisie. Skala oceny materiałów miała inny zakres niż skala oceny komunikacji i stresu. Nie należy bezpośrednio porównywać tych wartości ani traktować pilotażu jako pełnej walidacji instrumentu. Rodzic może dobrze oceniać dokument i nadal potrzebować dodatkowego wyjaśnienia. Nie odtwarzamy kwestionariuszy badania ani nie udzielamy instrukcji leczenia lub pielęgnacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WN43 | 46 uczestników przyjęto jako mianownik każdego pytania. | Zapisz mianownik konkretnej odpowiedzi. |
+| WN44 | Dwie skale o różnych zakresach dodano bez uzasadnienia. | Zachowaj odrębne właściwości. |
+| WN45 | Wysoka ocena czytelności wyklucza dalsze pytania. | Umożliwiaj dialog mimo pozytywnej oceny. |
+| WN46 | Pilotaż jednego ośrodka nazwano normą krajową. | Uwzględnij ograniczenie próby. |
+| WN47 | Brak odpowiedzi uznano za brak obciążenia. | Zachowaj niewiadomą. |
+| WN48 | W realnym zagrożeniu oczekuje się na ankietę. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** 17/46 ≈ 37,0% uczestników opisało korzystanie z konsultacji specjalistycznej po wypisie. Nie jest to miara nieskuteczności wypisu. Sporządź fikcyjną metrykę: pytanie opiekuna, źródło, status wyjaśnienia i właściwy kontakt. H5P pozostaje powiązany.
+
 ## Interaktywne H5P
 
 Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty WN1–WN6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle pozostaje otwarta.
@@ -164,5 +179,7 @@ Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s b
 7. Urkin J, Grossman Z, Chapnick G, Landau D. Newborn discharge letter as a communication document for continuity of care. Harefuah. 2016;155(11):653–655. [PMID 28530068](https://pubmed.ncbi.nlm.nih.gov/28530068/), HE, abstrakt EN odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 8. Wreesmann WJW, Lorié ES, van Veenendaal NR i wsp. The functions of adequate communication in the neonatal care unit: A systematic review and meta-synthesis of qualitative research. Patient Educ Couns. 2021;104(7):1505–1517. [PMID 33341329](https://pubmed.ncbi.nlm.nih.gov/33341329/), DOI 10.1016/j.pec.2020.11.029. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. Komisarek O, Matthews-Kozanecka M, Wiecheć K i wsp. [Parent Experience in Neonatal Hospitalization in Poland: A Cross-Sectional Pilot Study Using NSS-8 and PEC Frameworks](https://pubmed.ncbi.nlm.nih.gov/41226882/). J Clin Med. 2025;14(21):7486. DOI: 10.3390/jcm14217486. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Źródła EN odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie; niezależna recenzja kliniczna i próba importu pozostają otwarte.
