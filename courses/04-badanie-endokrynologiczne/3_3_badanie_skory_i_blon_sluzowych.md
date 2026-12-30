@@ -1637,3 +1637,21 @@ Wykorzystaj dwie papierowe karty z umownymi kolorami tła: jasnym i ciemnym. Na 
 
 21. NICE. [NG243, Rationale and impact](https://www.nice.org.uk/guidance/ng243/chapter/Rationale-and-impact), EN.
 22. NHS. [Addison's disease](https://www.nhs.uk/conditions/addisons-disease/), EN. Publiczne źródła odczytano 27.12.2026; bez kopiowania grafik i bez samodzielnych procedur.
+
+
+## 34. Warsztat — fototyp, odcień i zgłoszona zmiana jako odrębne informacje
+
+Przegląd [23] zidentyfikował 17 systemów klasyfikacji skóry stosowanych w dermatologii. Uwzględniają one różne właściwości, między innymi reakcję na promieniowanie UV i stopień pigmentacji. Autorzy opisują ograniczenia najczęściej używanej klasyfikacji Fitzpatricka, w tym mylenie fototypu z kolorem skóry, pochodzeniem i przynależnością etniczną. Nie należy zamieniać tych pojęć ani przypisywać osoby do kategorii na podstawie fotografii. Rozróżnienie jest szczególnie ważne podczas porównywania opisu zmian w czasie, gdy nie ustalono stanu początkowego.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| EP7 | Fototyp wpisany na podstawie przypuszczenia o pochodzeniu. | Nie dokonuj takiej inferencji; status nieustalony. |
+| EP8 | Zapis o odcieniu naturalnym zastąpił informację o nowej zmianie. | Zachowaj niezależne pola. |
+| EP9 | Dwa kwestionariusze mierzą inne właściwości, lecz wynik przepisano do jednej kolumny. | Oznacz nazwę narzędzia i zakres. |
+| EP10 | Różnicę oświetlenia na dwóch abstrakcyjnych grafikach utożsamiono z przebarwieniem. | Różnica obrazu nie jest dowodem zmiany klinicznej. |
+| EP11 | 17 systemów potraktowano jako 17 zwalidowanych skal. | Przegląd opisuje systemy, nie jednakową jakość walidacji. |
+| EP12 | Brak widocznego kontrastu ma zastąpić pilną ocenę ogólnych objawów. | Nie opóźniaj właściwej pomocy. |
+
+**Ćwiczenie:** spośród 20 fikcyjnych rekordów 14 zawiera opis źródła, 11 udokumentowany czas, dziewięć oba. Oba: 45%; tylko źródło: pięć; tylko czas: dwie; żadne: cztery. Popraw zapis trzech brakujących metadanych, używając neutralnego określenia „nieustalone” tam, gdzie brakuje informacji. Nie odgaduj cech osoby i nie klasyfikuj obrazów klinicznych. H5P pozostaje powiązany.
+
+23. Integrating skin color assessments into clinical practice and research: A review of current approaches. [PMID 38342247](https://pubmed.ncbi.nlm.nih.gov/38342247/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna pozostaje otwarta.
