@@ -110,6 +110,21 @@ Kan. 94–95 CIC [6] rozróżniają statuty ustanawiane zgodnie z prawem dla okr
 
 [H5P — cztery pola opisu normy](h5p/06_11_cztery_pola_opisu_normy.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: metryka oraz karty SN1–SN6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
+## 6B. Pracownia urzędu, powierzenia zadania i zakresu władzy
+
+Kan. 145–148 CIC [7] omawiają pojęcie urzędu kościelnego i sposoby jego kanonicznego powierzenia. Kan. 131 [8] rozróżnia władzę zwyczajną, związaną z urzędem przez prawo, od delegowanej osobie niezależnie od urzędu. Przy rozpatrywaniu dokumentu trzeba zatem oddzielić samą nazwę funkcji, istnienie urzędu, akt powierzenia i właściwy zakres działania. Zasady te dotyczą prawa kanonicznego Kościoła łacińskiego. Nie rozstrzygamy statusu żadnej rzeczywistej osoby ani wspólnoty. Religijna motywacja lub osobiste doświadczenie powołania mogą być przedmiotem refleksji duchowej, lecz nie należy z nich samodzielnie wyprowadzać publicznej kompetencji kanonicznej albo cywilnej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SN7 | Prywatną nazwę posługi uznano za urząd ustanowiony przez władzę kościelną. | Rozdziel nazwę i podstawę prawną. |
+| SN8 | Przyjęcie zadania organizacyjnego utożsamiono z objęciem urzędu. | Ustal charakter powierzenia. |
+| SN9 | Jednorazowe upoważnienie rozciągnięto na wszystkie przyszłe czynności. | Sprawdź zakres. |
+| SN10 | Oznaczenie funkcji w dokumencie religijnym uznano za cywilne umocowanie. | Odróżnij porządki. |
+| SN11 | Kandydat otrzymał informację o wyborze, ale nie ustalono wymogu potwierdzenia. | Nie przesądzaj skutku; sprawdź przepis. |
+| SN12 | Pytanie o podstawę kompetencji uznano za brak szacunku. | Umożliwiaj spokojne i rzeczowe wyjaśnianie. |
+
+**Warsztat:** zestaw trzy fikcyjne metryki: zadanie wolontariusza, projekt powierzenia urzędu i dokument o ograniczonym zakresie upoważnienia. W każdej wskaż źródło, adresata, kompetencję, skutek i otwartą wątpliwość. Nie twórz rzeczywistych nominacji ani zaświadczeń. Oceniana jest poprawność rozróżnień, nie deklaracja wiary. H5P pozostaje powiązany.
+
 ## 7. Źródła
 
 1. Konstytucja Rzeczypospolitej Polskiej z 2 kwietnia 1997 r., art. 25, 53. [Tekst urzędowy](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19970780483/U/D19970483Lj.pdf).
@@ -119,5 +134,8 @@ Kan. 94–95 CIC [6] rozróżniają statuty ustanawiane zgodnie z prawem dla okr
 5. Codex Iuris Canonici. Liber II, can. 208–223. [Stolica Apostolska](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html).
 
 6. CIC. [Kan. 94–95, Statutes and rules of order](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann94-95_en.html). EN, odczyt 30.12.2026. Parafraza autorska; scenariusze fikcyjne.
+
+7. CIC. [Kan. 145–148, Ecclesiastical offices](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann145-196_en.html), EN; [łaciński tekst księgi I](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberI_la.html).
+8. CIC. [Kan. 129–144, Power of governance](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann129-144_en.html), zwłaszcza kan. 131. EN, odczyt 30.12.2026. Parafrazy autorskie; scenariusze fikcyjne, recenzja kanonistyczna otwarta.
 
 Źródła pierwotne sprawdzono 24.12.2026, uzupełnienie 30.12.2026. Następny punkt programu: 6.12. Zasady rozwiązywania konfliktów norm. Przed publikacją wymagane są recenzja merytoryczna i próba importu Moodle.
