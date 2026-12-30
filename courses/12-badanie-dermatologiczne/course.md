@@ -210,6 +210,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 8.3.2. Łożysko i wały
 - 8.3.3. Pasmo barwnikowe
 
+[Teoria](modul-08/08-03/rozdzial.md)
+
 ## Moduł 9. Błony śluzowe i okolice szczególne
 
 ### 9.1. Jama ustna
