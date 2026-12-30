@@ -135,6 +135,21 @@ Artykuł 16 Konwencji o prawach dziecka [9] dotyczy ochrony przed bezprawnym lub
 
 **Warsztat:** opracuj opis fikcyjnego wydarzenia w dwóch wersjach: publicznej, pozbawionej danych osobowych, i wewnętrznej metryki organizacyjnej. Zaznacz cel, zakres informacji i uprawnionych odbiorców. Wspólnie oceń, czy do realizacji celu wystarczy ogólna informacja bez rodzinnych szczegółów. Ochrona prywatności nie zwalnia z reagowania na rzeczywiste niebezpieczeństwo; w sytuacji zagrożenia życia lub zdrowia należy niezwłocznie wezwać pomoc 112. Recenzja prawna i pastoralna pozostają otwarte.
 
+### Stacja L. Opieka jako zapewnianie dostępu do zrozumiałej informacji
+
+Art. 13 i 17 Konwencji o prawach dziecka [10] dotyczą swobody wyrażania opinii, poszukiwania i otrzymywania informacji oraz dostępu do materiałów z różnych źródeł. Konwencja przewiduje także ochronę praw innych osób i dobro dziecka, a wskazane w niej ograniczenia mają podstawę prawną i określony cel. W praktyce wychowawczej można wspierać poznawanie źródeł, krytyczne pytania i dobór zrozumiałych materiałów bez karania za różnicę opinii. Nie oznacza to obowiązku nieograniczonego udostępniania treści ani prawa organizatora do wymuszania dostępu do każdej prywatnej informacji dziecka. W katechezie troskę łączymy z prawdą, bezpieczeństwem i szacunkiem dla jego rozwoju.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| OM37 | Dziecko prosi o inne wyjaśnienie pojęcia. | Zapewnić możliwość zrozumiałego objaśnienia. |
+| OM38 | Pytanie potraktowano jako obrazę wychowawcy. | Odróżnić pytanie od ataku; rzeczowo odpowiedzieć. |
+| OM39 | Jedną formę przekazu uznano za dostępną wszystkim. | Zaproponować odpowiednią alternatywę. |
+| OM40 | Dostęp do materiału wymaga publicznego ujawnienia sytuacji rodzinnej. | Zrezygnować ze zbędnych danych. |
+| OM41 | Prawo do informacji zinterpretowano jako brak jakiejkolwiek ochrony. | Uwzględnić dobro i bezpieczeństwo dziecka oraz właściwe prawo. |
+| OM42 | W zgłoszeniu krzywdy wymaga się od dziecka samodzielnego wykazania dowodów. | Nie przerzucać obowiązku ochrony; stosować właściwe procedury. |
+
+W modelowych 16 planach zajęć 12 ma czytelne informacje, 10 dopuszcza pytania, osiem oba. Oba: 50%; tylko informacja: cztery; tylko pytania: dwa; żadne: dwie. Przygotuj dwie alternatywy dla fikcyjnych materiałów, bez kontaktowania się z dziećmi i bez gromadzenia danych. Oceniana jest dostępność planu, nie miłość ani wiara dziecka. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 166, 170–172](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
@@ -150,3 +165,5 @@ Artykuł 16 Konwencji o prawach dziecka [9] dotyczy ochrony przed bezprawnym lub
 8. ELI. [Konwencja o prawach dziecka, Dz.U. 1991 poz. 526, art. 28–29](https://eli.gov.pl/api/acts/DU/1991/526/text/T/D19910526L.pdf#page=11), PL, [wersja OHCHR](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=8), EN. Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentu, recenzja prawna i pastoralna otwarta.
 
 9. ONZ/OHCHR. [Konwencja o prawach dziecka, art. 16](https://cambodia.ohchr.org/sites/default/files/Treaty/CRC-EN.pdf#page=21), EN, odczyt 30.12.2026. Odsyłacz do tekstu traktatu; przykłady własne.
+
+10. ONZ/OHCHR. Konwencja o prawach dziecka, [art. 13](https://www.ohchr.org/sites/default/files/crc.pdf#page=4) i [art. 17](https://www.ohchr.org/sites/default/files/crc.pdf#page=5), EN, odczyt 30.12.2026. Parafraza i karty autorskie; recenzja prawna i pastoralna pozostaje otwarta.
