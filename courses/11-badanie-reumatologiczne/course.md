@@ -102,6 +102,8 @@
 
 ### 6.4. Powięzi
 
+[Materiał i praktyka](6_4_powiezi.md) · [H5P](modul-06/06-04/powiezi.h5p)
+
 ### 6.5. Miopatie
 
 ### 6.6. Różnicowanie bólu
