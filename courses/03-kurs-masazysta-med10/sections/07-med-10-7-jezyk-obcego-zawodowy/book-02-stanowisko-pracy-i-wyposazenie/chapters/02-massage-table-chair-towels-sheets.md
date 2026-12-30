@@ -97,6 +97,23 @@ B: The repair has been scheduled, but I have no confirmation that it is complete
 
 **Warsztat:** przygotuj po polsku i angielsku trzy krótkie zapisy fikcyjnego przekazania dyżuru. Wskaż nazwę przedmiotu, źródło wiadomości, znany status i brakujące potwierdzenie. Nie manipulujemy sprzętem. H5P pozostaje powiązany.
 
+## 6. Pracownia tłumaczenia komunikatów serwisowych
+
+W słownictwie zawodowym *maintenance* oznacza utrzymanie wyposażenia w odpowiednim stanie, natomiast *repair* odnosi się do naprawy, a *inspection* do sprawdzenia lub kontroli. Cambridge Dictionary [6] i materiały HSE dotyczące utrzymania wyposażenia [7] pomagają rozpoznać różnice terminologiczne. Zdanie o planie czynności nie jest dowodem jej wykonania. Kursant nie powinien tłumaczyć statusów w sposób sugerujący dopuszczenie do pracy, kiedy dokument tego nie potwierdza.
+
+| English | Polski | Przykład autorski |
+|---|---|---|
+| maintenance due | termin konserwacji przypada | Maintenance is due this month. |
+| repair requested | zgłoszono potrzebę naprawy | A repair has been requested. |
+| service completed | serwis zakończony | The service is complete. |
+| status not verified | status niezweryfikowany | The status has not been verified. |
+| record updated | zapis zaktualizowany | The record was updated yesterday. |
+| follow-up required | wymagana dalsza weryfikacja | Further follow-up is required. |
+
+**Karty EQ19–24:** zaplanowane nie oznacza zakończone; zaktualizowany zapis nie musi potwierdzać usunięcia usterki; *maintenance* nie oznacza wyłącznie naprawy; *service completed* nie zastępuje odrębnego dopuszczenia, jeżeli jest wymagane; *not verified* nie znaczy niesprawny; *follow-up* wskazuje konieczność dalszej czynności, nie jej wynik.
+
+**Warsztat:** przygotuj dwujęzyczny komunikat przekazania fikcyjnego stanowiska. Partner sprawdza, czy formy *has been requested*, *is due* i *was completed* zostały odróżnione. Użyj neutralnej prośby: *Could you confirm the current status?* Nie wykonujemy rzeczywistej kontroli, naprawy ani czynności serwisowych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. HSE. [Provision and Use of Work Equipment Regulations 1998 — overview](https://www.hse.gov.uk/work-equipment-machinery/puwer-overview.htm). EN, odczyt 30.12.2026.
@@ -106,6 +123,9 @@ B: The repair has been scheduled, but I have no confirmation that it is complete
 4. Cambridge Dictionary. [Linen, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/linen), odczyt 30.12.2026. Odsyłacz; przykłady własne.
 
 5. HSE. [Inspection of work equipment](https://www.hse.gov.uk/work-equipment-machinery/inspection.htm). EN, odczyt 30.12.2026. Terminologia kontekstowa, nie polska procedura BHP.
+
+6. Cambridge Dictionary. [Maintenance, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/maintenance), odczyt 30.12.2026. Odsyłacz; przykłady własne.
+7. HSE. [Maintenance of work equipment](https://www.hse.gov.uk/work-equipment-machinery/maintenance.htm), EN, odczyt 30.12.2026. Terminologia kontekstowa, nie polska procedura BHP.
 
 Dialog, tabela i ćwiczenia autorskie; recenzja językowa i BHP pozostają otwarte. Wersja usuwa nieadekwatny ogólny szablon procedury klinicznej.
 
