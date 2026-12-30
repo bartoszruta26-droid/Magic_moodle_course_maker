@@ -71,6 +71,23 @@ CDC opisuje ryzyko zakażeń krwi związane z hemodializą oraz potrzebę zgłas
 
 Student tworzy kartę przypadku z sześcioma polami: fakt i jego źródło; zmiana względem stanu zwykłego; potrzeba pacjenta; działanie w zakresie roli; adresat przekazania; weryfikacja odpowiedzi. Obserwator przyznaje 0–2 pkt w każdym polu. Próg roboczy 10/12. Zignorowanie objawu alarmowego, naruszenie prywatności lub samodzielne zalecenie zmiany leków wymaga ponownego ćwiczenia niezależnie od punktów.
 
+## 7. Pracownia E — uzgodnienie informacji podczas przejścia między placówkami
+
+KDIGO 2024, punkt praktyczny 4.3.1, opisuje znaczenie okresowego przeglądu leków oraz ponownej oceny przy przejściach między zespołami opieki, a punkty 5.3.1–5.3.2 odnoszą się do dostępu do zespołu wielodyscyplinarnego i edukacji [7]. W dokumentacji należy odróżniać zalecenie od jego wykonania i od tego, co osoba zrozumiała. Gdy plan zawiera rozbieżności, zadaniem uczestnika jest zapisanie pytania do właściwego klinicysty lub farmaceuty, nie rozstrzyganie terapii. Nie należy samodzielnie rozpoczynać, wznawiać ani odstawiać leków.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| NE1 | Dwie wersje listy preparatów są rozbieżne. | Zachowaj daty, autorów i potrzebę uzgodnienia. |
+| NE2 | Planowana konsultacja została wpisana jako wykonana. | Przywróć rzeczywisty status. |
+| NE3 | Brak odpowiedzi osoby uznano za odmowę współpracy. | Nie przypisuj intencji. |
+| NE4 | Niezrozumiałe zalecenie przepisano bez wyjaśnienia. | Zorganizuj możliwość kontaktu z autorem. |
+| NE5 | Własną poradę uznano za zalecenie lekarza. | Rozdziel kompetencje i źródła. |
+| NE6 | Przy nagłym pogorszeniu oczekuje się na termin konsultacji. | Natychmiast wezwać 112/999 w realnym zagrożeniu. |
+
+**Warsztat:** przygotuj cztery fikcyjne pola raportu: plan, data, źródło, status. W 15 modelowych dokumentach 12 zawiera datę, dziewięć źródło i osiem oba. Oba: 53,3%; tylko data: cztery; tylko źródło: jedna; żadne: dwie. Liczby mówią o kompletności dokumentów, nie o bezpieczeństwie leczenia. Zapisz dwa pytania do zespołu bez wskazywania substancji ani dawek.
+
+[H5P — cztery pola ciągłości opieki](h5p/56_01_cztery_pola_opisu_raportu_nerkowego.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty NE1–NE6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+
 ## Bibliografia
 
 1. KDIGO. Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. 2024. https://kdigo.org/guidelines/ckd-evaluation-and-management/
@@ -80,4 +97,6 @@ Student tworzy kartę przypadku z sześcioma polami: fakt i jego źródło; zmia
 5. NICE. Acute kidney injury: prevention, detection and management. NG148. https://www.nice.org.uk/guidance/ng148/chapter/Recommendations
 6. Centers for Disease Control and Prevention. Infections and Patients on Dialysis. https://www.cdc.gov/dialysis-safety/about/
 
-Status: pierwsze praktyczne opracowanie podrozdziału 56.1, do recenzji klinicznej i próbnego importu Moodle.
+7. KDIGO. [Executive summary CKD 2024, punkty 4.3.1 i 5.3.1–5.3.2](https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf#page=15), EN, odczyt 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne.
+
+Status: rozwijane praktyczne opracowanie podrozdziału 56.1, do recenzji klinicznej i próbnego importu Moodle.

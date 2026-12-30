@@ -155,6 +155,7 @@
   - [55.1. Medycyna gastroenterologiczna i hepatologiczna – ciągłość opieki, edukacja i wsparcie funkcjonalne](55_1_medycyna_gastroenterologiczna_i_hepatologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 56:** Medycyna nefrologiczna i urologiczna
   - [56.1. Medycyna nefrologiczna i urologiczna – ciągłość opieki, samoopieka i bezpieczeństwo](56_1_medycyna_nefrologiczna_i_urologiczna.md) – opracowanie praktyczne do recenzji.
+    - [H5P do pilotażu](h5p/56_01_cztery_pola_opisu_raportu_nerkowego.h5p)
 - **Moduł 57:** Medycyna hematologiczna, immunologiczna i onkologiczna
   - [57.1. Medycyna hematologiczna, immunologiczna i onkologiczna – ciągłość opieki i rozpoznawanie zagrożeń](57_1_medycyna_hematologiczna_immunologiczna_i_onkologiczna.md) – opracowanie praktyczne do recenzji.
 - **Moduł 58:** Medycyna ortopedyczna, traumatologiczna i reumatologiczna
