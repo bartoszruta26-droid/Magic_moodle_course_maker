@@ -64,11 +64,28 @@ Jönsson i wsp. [3] porównali trzy sposoby wyliczania objętości kończyny dol
 
 Oblicz rozpiętość dwóch raportowanych przedziałów: 62 − (−117) = 179 ml; 132 − (−236) = 368 ml. Nie są to progi indywidualnej zmiany ani dowód skuteczności terapii. Przygotuj dwie fikcyjne metryki z jawnie różnymi metodami i nie łącz ich bez potwierdzenia. H5P pozostaje powiązany.
 
+## 7. Stacja D. Powtarzalność różnych cech a zakres populacji
+
+Jönsson i wsp. [4] badali powtarzalność oszacowań objętości kończyn dolnych oraz lokalnej zawartości wody w tkankach u 33 zdrowych kobiet i 28 zdrowych mężczyzn, ocenianych dwukrotnie. Dla objętości raportowano ICC 0,99 oraz względny błąd standardowy pomiaru (SEM%) 1,1–1,3%. Dla drugiej wielkości powtarzalność i błędy zależały od badanego obszaru. Wyniki dotyczą zdrowej grupy, określonych metod oraz warunków projektu. Nie należy przenosić ich wprost na osoby z chorobą ani uznawać SEM% za odsetek błędnie rozpoznanych przypadków. Powtarzalność nie jest tożsama z trafnością; wartości opisujące lokalną cechę tkanki i objętość całej kończyny są odrębne.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO13 | 61 zdrowych ochotników nazwano 61 osobami z obrzękiem. | Zachowaj populację badania. |
+| BO14 | 1,1% SEM nazwano odsetkiem błędnych rozpoznań. | To względny błąd pomiarowy. |
+| BO15 | Wysoki ICC uznano za potwierdzenie prawdziwej przyczyny zmiany. | Powtarzalność nie rozstrzyga etiologii. |
+| BO16 | Wynik lokalny uśredniono z objętością kończyny bez podstawy. | Zachowaj osobne wielkości i jednostki. |
+| BO17 | Różnicę między grupami przedstawiono jako normę każdego człowieka. | Nie wyznaczaj indywidualnych norm. |
+| BO18 | Analiza wartości ma opóźniać pilną pomoc. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+33 + 28 = 61. W fikcyjnym rejestrze oznacz populację, obszar, cechę i miarę niepewności. Nie wykonujemy żadnych pomiarów na uczestnikach ani nie symulujemy dobierania terapii. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Heroes AK i wsp. Reliability, concurrent validity, and clinical feasibility of measurement methods determining volume in patients with lower limb lymphedema and healthy controls. Disabil Rehabil. 2025. [PMID 38975645](https://pubmed.ncbi.nlm.nih.gov/38975645/), doi:10.1080/09638288.2024.2374482.
 2. Clinimetric properties of clinical objective measurement methods for screening, diagnosis, and/or evaluation of lower limb lymphoedema: a systematic review with narrative synthesis of results. [PMID 39949107](https://pubmed.ncbi.nlm.nih.gov/39949107/).
 
 3. Jönsson C i wsp. Circumferential Measurements to Calculate Lower Limb Volume in Persons with Lymphedema: What Segment Length Is to Be Recommended? Lymphat Res Biol. 2023;21(3):275–282. [PMID 36449394](https://pubmed.ncbi.nlm.nih.gov/36449394/), doi:10.1089/lrb.2022.0032.
+
+4. Jönsson C i wsp. Test-Retest Reliability of Volume and Local Tissue Water Measurements in Lower Limbs of Healthy Women and Men. Lymphat Res Biol. 2020;18(3):261–269. [PMID 31697608](https://pubmed.ncbi.nlm.nih.gov/31697608/), doi:10.1089/lrb.2019.0044. EN, abstrakt odczytano 30.12.2026.
 
 Streszczenia EN odczytano 30.12.2026; odsyłacze bez reprodukcji procedur i rycin. Recenzja kliniczna otwarta.
