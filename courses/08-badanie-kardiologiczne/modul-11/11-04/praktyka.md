@@ -98,6 +98,21 @@ Vanzella i wsp. [4] w przeglądzie systematycznym wybrali 13 badań z 7601 rekor
 
 W fikcyjnym rejestrze trzech publikacji odnotuj rodzaj adresata edukacji, jednostkę obserwacji, okres i definicję uczestnictwa. Oddziel wnioski o możliwości zapisu od ukończenia programu i skutków zdrowotnych. Nie udzielamy instrukcji wysiłkowych, nie rekrutujemy osób. H5P pozostaje powiązany.
 
+## 9. Stacja G. Aktualizacja Cochrane: trzy odrębne punkty końcowe
+
+Przegląd Long i wsp. [5] z lutego 2026 r. obejmuje 47 badań (58 porównań) i 10 803 uczestników. Łączna liczba osób nie jest mianownikiem każdego punktu końcowego. Analizowano odrębnie zapis do programu (27 prób, 7216 osób; RR 1,19, 95% CI 1,11–1,29, niska pewność dowodów), uczestnictwo mierzone w sposób ciągły (18 prób, 3024 osoby; SMD 0,32, CI 0,15–0,49, umiarkowana pewność) oraz ukończenie (19 prób, 5432 osoby; RR 1,22, CI 1,10–1,35, umiarkowana pewność). Autorzy wskazali znaczną niejednorodność badań. Przegląd nie zawierał prób z krajów o niskim lub średnim dochodzie. Wnioski dotyczą sposobów wspierania korzystania z programów, nie kwalifikacji do wysiłku ani indywidualnego leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WS25 | 58 porównań uznano za 58 odrębnych badań. | Rozróżnij liczbę badań i porównań. |
+| WS26 | RR 1,19 przedstawiono jako wzrost o 19 punktów procentowych. | To względna miara, zależna od wyjściowego udziału. |
+| WS27 | SMD 0,32 nazwano 32% ukończonych programów. | To standaryzowana różnica średnich, nie odsetek. |
+| WS28 | Wyniki wszystkich trzech analiz dodano do siebie. | Prób i uczestników nie wolno sumować bez sprawdzenia nakładania. |
+| WS29 | Niską pewność dowodów nazwano pewnością braku efektu. | Rozróżnij oszacowanie efektu i pewność jego oceny. |
+| WS30 | Wynik uznano za identyczny w każdym środowisku. | Wskaż ograniczenia przenoszenia wniosków. |
+
+W czysto hipotetycznym zadaniu wyjściowy udział zapisanych wynosi 40%; pomnożenie przez RR 1,19 daje 47,6% (różnica 7,6 p.p.). Nie jest to prognoza dla realnej placówki. Przygotuj krótką metrykę wyniku oraz ograniczeń; zachowaj istniejący H5P.
+
 ## Źródła
 
 1. [The evaluation of a brief motivational intervention to promote intention to participate in cardiac rehabilitation: A randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/30017536/), PMID 30017536, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji scenariuszy badania; ćwiczenia i grafika autorskie. Recenzja i Moodle otwarte.
@@ -107,3 +122,5 @@ W fikcyjnym rejestrze trzech publikacji odnotuj rodzaj adresata edukacji, jednos
 3. Britton B i wsp. Rehabilitation Support via Postcard (RSVP): A Randomised Controlled Trial of a Postcard to Promote Uptake of Cardiac Rehabilitation. Heart Lung Circ. 2023;32(8):1010–1016. [PMID 37302865](https://pubmed.ncbi.nlm.nih.gov/37302865/), doi:10.1016/j.hlc.2023.05.008. EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji pocztówki.
 
 4. Vanzella LM i wsp. A Systematic Review of Interventions With an Educational Component Aimed at Increasing Enrollment and Participation in Cardiac Rehabilitation. J Cardiopulm Rehabil Prev. 2024. [PMID 37820282](https://pubmed.ncbi.nlm.nih.gov/37820282/), doi:10.1097/HCR.0000000000000820, EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy metodologicznej.
+
+5. Long L, Lin CZ, Davies P, Wells V, Grace SL, Taylor RS. Interventions to promote patient utilisation of cardiac rehabilitation. Cochrane Database Syst Rev. 2026;2:CD007131. [PMID 41733114](https://pubmed.ncbi.nlm.nih.gov/41733114/), doi:10.1002/14651858.CD007131.pub5. EN, abstrakt odczytano 30.12.2026.
