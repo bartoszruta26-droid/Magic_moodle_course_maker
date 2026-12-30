@@ -1213,3 +1213,20 @@ Student przygotowuje trzyzdaniowy modelowy komunikat: czego dotyczy materiał, j
 ### 31.3. H5P i kontrola wiedzy
 
 [H5P: status wyniku w neuroinfekcji](h5p/11_06_status_wyniku_neuroinfekcja.h5p) — cztery aktywne obszary, obrazy porównawcze, autorski GIF 3,2 s i trzy pytania. Alternatywa tekstowa: tabele ZO1–6. Grafiki opracowane na potrzeby kursu 27.12.2026, bez danych pacjentów. Po 1 pkt za rozpoznanie błędu i uzasadnienie, maks. 12. Nie ocenia kwalifikacji klinicznych. Źródła WHO, NICE i CDC odczytano 27.12.2026; bez kopiowania grafik. Recenzja kliniczna i test H5P w Moodle pozostają otwarte.
+
+### 31.4. Stacja C — zakres panelu i rozbieżność wyniku
+
+Metaanaliza trafności testu diagnostycznego [źródło poniżej] objęła 13 badań z 3764 uczestnikami, z których osiem (3059 uczestników) włączono do syntezy ilościowej. Dla badanego panelu oszacowano czułość 90% (95% CI 86–93%) i swoistość 97% (95% CI 94–99%) względem zastosowanych metod odniesienia. Są to miary zbiorcze określonego projektu, a nie gwarancja prawidłowej interpretacji każdego wyniku. Nie oznaczają też, że zakres panelu obejmuje wszystkie możliwe przyczyny zaburzeń świadomości lub zakażeń OUN. W przypadku rzeczywistego podejrzenia neuroinfekcji pilna profesjonalna pomoc nie może zostać odroczona z powodu oczekiwania na dokument.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| ZO7 | 3764 osoby nazwano liczbą z metaanalizy. | Synteza ilościowa obejmowała 3059 osób. |
+| ZO8 | Czułość 90% nazwano pewnością braku zakażenia po ujemnym wyniku. | To różne miary; nie wykluczaj na tej podstawie choroby. |
+| ZO9 | Wynik panelu nazwano rezultatem wszystkich badań. | Sprawdź zakres informacji. |
+| ZO10 | Brak raportu przepisano jako wynik ujemny. | Oznacz status oczekiwany lub brak danych. |
+| ZO11 | Przedział ufności użyto jako indywidualnego rokowania. | Dotyczy oszacowania zbiorczego. |
+| ZO12 | W realnym nagłym zagrożeniu oczekuje się na wyjaśnienie rozbieżności. | Bezzwłocznie wezwać właściwą pomoc. |
+
+**Ćwiczenie:** sporządź metrykę trzech całkowicie fikcyjnych dokumentów: dostępny raport, oczekiwany raport i zapis o ograniczonym zakresie. Nie ustalaj etiologii, nie pobieraj materiału i nie wybieraj leczenia. Zachowaj istniejący H5P i tekstową alternatywę.
+
+**Źródło:** Tansarli GS, Chapin KC. Diagnostic test accuracy of the BioFire FilmArray meningitis/encephalitis panel: a systematic review and meta-analysis. Clin Microbiol Infect. 2020;26(3):281–290. [PMID 31760115](https://pubmed.ncbi.nlm.nih.gov/31760115/), DOI 10.1016/j.cmi.2019.11.016. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna i Moodle pozostają otwarte.
