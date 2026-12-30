@@ -123,6 +123,21 @@ Thompson i wsp. [7] opisali jakościowe badanie 32 kobiet afroamerykańskich w U
 
 **Ćwiczenie:** przygotuj cztery fikcyjne opisy relacji, w których osobno zapiszesz rolę społeczną, znane pokrewieństwo, źródło wiadomości i granicę dostępu do danych. Nie oczekuj ujawniania prywatnych informacji i nie oceniaj indywidualnego ryzyka. H5P pozostaje powiązany.
 
+## Stacja J. Wiedza, komunikacja i pewność odpowiedzi jako odrębne właściwości
+
+Krakow i wsp. [8] analizowali ankietę HINTS z 2018 r., obejmującą 3504 respondentów w USA. W opracowaniu wykorzystano ważenie danych ankietowych. W populacyjnych oszacowaniach 31,1% deklarowało bardzo dobrą znajomość historii nowotworów w rodzinie, 70% wcześniejszą rozmowę z co najmniej jednym biologicznym krewnym, a 39% rozmowę z personelem ochrony zdrowia. Są to odrębne miary, które mogą się nakładać. Nie są odsetkami rozpoznanych chorób ani potwierdzonych informacji w dokumentacji. Poczucie pewności przy wypełnianiu formularza również nie oznacza, że każdy wpis jest poprawny. Nie przenosimy oszacowań amerykańskiej ankiety na polską populację bez odpowiednich danych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FH43 | Odsetek rozmów nazwano odsetkiem potwierdzonych diagnoz. | Rozdziel miary. |
+| FH44 | Trzy odsetki dodano jako grupy rozłączne. | Sprawdź możliwe nakładanie. |
+| FH45 | Ważony odsetek pomnożono przez liczbę osób, by odtworzyć surową liczebność. | Nie utożsamiaj estymat ważonych z surowymi. |
+| FH46 | Pewność odpowiedzi zastąpiła dowód jej prawdziwości. | Zachowaj źródło i status. |
+| FH47 | Brak relacji nazwano brakiem troski. | Nie przypisuj intencji. |
+| FH48 | W zadaniu wymagano prawdziwych danych rodziny. | Zastosuj dane fikcyjne. |
+
+**Ćwiczenie:** w modelowych 20 kartach 12 zawiera odnotowaną rozmowę, osiem potwierdzenie źródła, sześć oba. Oba: 30%; co najmniej jedno: 70%. To kompletność fikcyjnych zapisów, nie ryzyko choroby. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC i MedlinePlus Genetics, odsyłacze w [rozdziale teoretycznym](rozdzial.md). Parafrazy, diagram i scenariusze autorskie.
@@ -138,3 +153,5 @@ Thompson i wsp. [7] opisali jakościowe badanie 32 kobiet afroamerykańskich w U
 6. Haga SB, Sadeghpour A, Orlando LA. [Family health history in context: how family structure, communication, and clinical relationships shape what patients know and share](https://pubmed.ncbi.nlm.nih.gov/43217610/). Per Med. 2026 Dec 20, online ahead of print. DOI: 10.1080/17410541.2026.2778004. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 7. Thompson T, Seo J, Griffith J i wsp. The context of collecting family health history: examining definitions of family and family communication about health among African American women. J Health Commun. 2015;20(4):416–423. [PMID 25730634](https://pubmed.ncbi.nlm.nih.gov/25730634/), DOI 10.1080/10810730.2014.977466. [Profil publikacji Washington University](https://profiles.wustl.edu/en/publications/the-context-of-collecting-family-health-history-examining-definit/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. Krakow M, Rising CJ, Trivedi N, Yoon DC, Vanderpool RC. Prevalence and Correlates of Family Cancer History Knowledge and Communication Among US Adults. Prev Chronic Dis. 2020;17:200257. [Artykuł w CDC](https://www.cdc.gov/pcd/issues/2020/20_0257.htm), DOI 10.5888/pcd17.200257. EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
