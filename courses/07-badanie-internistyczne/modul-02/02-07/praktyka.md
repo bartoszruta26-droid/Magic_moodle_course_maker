@@ -40,7 +40,7 @@ W modelu zgodność surowa wynosi (2+14)/20 = 0,80. Zgodność oczekiwana z rozk
 | PMH9 | Brak wzmianki w dokumencie wpisano jako „nieobecne”. | Kategoria nieobecności wymaga własnego potwierdzenia. |
 | PMH10 | Wartość kappa przeniesiono na każdą chorobę. | Zachowaj odrębne właściwości i populację. |
 | PMH11 | Rozbieżność nazwana dowodem kłamstwa. | Nie przypisuj intencji na podstawie różnicy zapisów. |
-| PMH12 | Prawdopodobne rozpoznanie wpisano jako potwierdzone. | Zachowaj status i wdrożenie przez właściwy zespół. |
+| PMH12 | Prawdopodobne rozpoznanie wpisano jako potwierdzone. | Zachowaj status i przekaż informację właściwemu zespołowi. |
 
 **Źródło [3]:** van den Akker M, van Steenkiste B, Krutwagen E, Metsemakers JFM. Disease or no disease? Disagreement on diagnoses between self-reports and medical records of adult patients. Eur J Gen Pract. 2015;21(1):45–51. [PMID 24830475](https://pubmed.ncbi.nlm.nih.gov/24830475/), DOI 10.3109/13814788.2014.907266. EN, abstrakt odczytano 30.12.2026.
 
@@ -63,6 +63,30 @@ Przegląd systematyczny i metaanaliza Lin i wsp. [4] obejmowały 24 kwalifikują
 **Ćwiczenie:** oblicz szerokości PU: 0,09; 0,06; 0,36. Własnymi słowami wyjaśnij różnicę między precyzją oszacowania a jakością dokumentu. Przy rozbieżności zachowaj źródła i zaznacz niewiadomą. Nie podejmuj decyzji klinicznych na podstawie wykresu.
 
 **Źródło [4]:** Lin CMA, Ng N, Orman A, Clement ND, Deehan DJ. Reliability of patient-reported comorbidities: a systematic review and meta-analysis. Postgrad Med J. 2023;99(1169):127–138. [PMID 37222068](https://pubmed.ncbi.nlm.nih.gov/37222068/). DOI 10.1136/postgradmedj-2021-140857. EN, abstrakt odczytano 30.12.2026. Grafika oryginalna na podstawie oszacowań z publikacji.
+
+## Stacja E. Zgodność swoista dla obecności i nieobecności
+
+De-loyde i wsp. [5] porównali trzy źródła danych o współchorobowości w grupie 756 osób leczonych chirurgicznie z powodu raka jelita grubego: samoopis, relację lekarza i dokumentację. Dla pary samoopis–dokumentacja raportowano zależnie od właściwości zakres zgodności dodatniej 0,36–0,80 oraz ujemnej 0,92–0,99. Oznacza to, że łączna miara zgodności może przesłaniać różnice dotyczące obecności i nieobecności informacji. Nie dowodzi to, że któreś ze źródeł jest bezbłędne ani że wynik pojedynczej karty pozwala rozpoznać chorobę.
+
+| Fikcyjne dane | Dokument: obecne | Dokument: nieobecne |
+|---|---:|---:|
+| Relacja: obecne | 2 | 3 |
+| Relacja: nieobecne | 1 | 14 |
+
+Dla tabeli ze stacji C zgodność dodatnia wynosi 2×2/(2×2+3+1) = 50%, ujemna 2×14/(2×14+3+1) = 87,5%. To symetryczne miary zgodności kategorii, nie czułość ani swoistość, ponieważ nie zakładamy bezbłędnej referencji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PMH19 | Zgodność ujemną nazwano odsetkiem zdrowych osób. | Dotyczy zgodności etykiet. |
+| PMH20 | Wysoki odsetek zgodnych braków oznacza trafną diagnozę. | Nie, rozdziel wynik porównania i stan kliniczny. |
+| PMH21 | Trzy źródła złączono bez metryki pochodzenia. | Zachowaj źródła. |
+| PMH22 | Brak wpisu uznano za potwierdzoną nieobecność. | Wymagana odrębna informacja. |
+| PMH23 | Zakres wyników skopiowano na inną populację. | Zachowaj kryteria doboru. |
+| PMH24 | Rozbieżność nazwana powodem zmiany leczenia. | Decyzja pozostaje po stronie właściwego zespołu. |
+
+**Ćwiczenie:** oblicz obie miary ponownie po zamianie wierszy i kolumn interpretowanych jako dwa źródła; wyniki pozostają takie same. Zapisz, dlaczego nie wybrano standardu odniesienia. Dane są syntetyczne, bez diagnozowania osób.
+
+**Źródło [5]:** De-loyde KJ, Harrison JD, Durcinoska I i wsp. Which information source is best? Concordance between patient report, clinician report and medical records of patient co-morbidity and adjuvant therapy health information. J Eval Clin Pract. 2015;21(2):339–346. [PMID 25645368](https://pubmed.ncbi.nlm.nih.gov/25645368/), DOI 10.1111/jep.12327. EN, abstrakt odczytano 30.12.2026.
 
 ## Interaktywny materiał
 
