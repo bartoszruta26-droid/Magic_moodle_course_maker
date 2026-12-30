@@ -177,3 +177,19 @@ W [ćwiczeniu H5P](przesuniecie_widma.h5p) poszerzono informację zwrotną dla d
 ## Pracownia X — warstwy świadectwa historycznego
 
 W [mapie świadectwa H5P](mapa_swiadectwa.h5p) poszerzono dziewięć informacji zwrotnych. Odróżnij francuską wypowiedź utrwaloną w 1964 r., jej transkrypcję, angielski przekład i współczesny komentarz. [Autorzy opracowania z 2023 r.](https://arxiv.org/abs/2301.07198) identyfikują trzy warstwy w publikacji: kontekst, przekład oraz tekst francuski. [Berkeley Lab](https://newscenter.lbl.gov/2023/01/26/georges-lemaitre-video-recovered/) wyjaśnia, że początkowego pytania nie zarejestrowano. [VRT – materiał archiwalny](https://www.vrt.be/nl/over-ons/nieuws-over-vrt/eindelijk-teruggevonden-het-historische-interview-over-de-oerknaltheorie) stanowi odrębny odsyłacz do źródła nadawcy, nie kopię nagrania. Dla każdej odpowiedzi zapisz rodzaj źródła, autorstwo, rok i granicę pewności. Jeżeli nie można odnaleźć fragmentu, wpisz brak potwierdzenia zamiast przypisywać komuś nieistniejący cytat. Odczyt odsyłaczy 29.12.2026; nie kopiowano materiału audiowizualnego ani nie potwierdzono licencji redystrybucji. Ocena i konfiguracja bez zmian; pilotaż otwarty.
+
+
+## Pracownia Y — dostępność informacji zwrotnej i widoczność fokusu
+
+W [WCAG 2.2, 4.1.3](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) opisano dostępność komunikatów o statusie czynności dla technologii wspomagających także wtedy, gdy komunikat nie otrzymuje fokusu. [Kryterium 2.4.7](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html) dotyczy widoczności fokusu klawiatury. Są to odrębne właściwości, których nie zweryfikuje samo odczytanie manifestu H5P. Nie zakładamy, że każdy komunikat jest komunikatem statusowym w rozumieniu kryterium: istotna jest funkcja i to, czy zmienił się kontekst.
+
+| Karta | Modelowy problem | Warunek odbioru |
+|---|---|---|
+| HP31 | Po sprawdzeniu odpowiedzi wynik zmienia się bez informacji dla czytnika ekranu. | Sprawdzić dostęp do statusu i objaśnienia. |
+| HP32 | Fokus jest niewidoczny po przejściu do następnego przycisku. | Zweryfikować trwały widoczny wskaźnik. |
+| HP33 | Wynik jest czytelny, ale nie wiadomo, dlaczego odpowiedź jest błędna. | Osobno ocenić dostępność i jakość wyjaśnienia. |
+| HP34 | Odczytano status tylko jednej odpowiedzi. | Zarejestrować zakres tej próby. |
+| HP35 | W modelu pojawia się nowe okno z fokusem. | Sprawdzić właściwości zmiany kontekstu oddzielnie. |
+| HP36 | Manifest poprawny, więc uznano czytnik ekranu za przetestowany. | Rozdziel kontrolę pliku od rzeczywistego odtwarzania. |
+
+**Symulacja matrycy:** trzy typy komunikatu w dwóch sposobach nawigacji dają sześć kontroli. Jeżeli wykonano tylko cztery, z czego trzy przeszły, zasięg wynosi 4/6, a odsetek spełnienia warunku wśród wykonanych to 3/4. Pozostałe oznacz jako niezweryfikowane. To wartości fikcyjne. Właściwy test Moodle jest nadal otwarty. Nie zmieniono pakietów, ocen ani konfiguracji. Źródła W3C WAI odczytano 30.12.2026.
