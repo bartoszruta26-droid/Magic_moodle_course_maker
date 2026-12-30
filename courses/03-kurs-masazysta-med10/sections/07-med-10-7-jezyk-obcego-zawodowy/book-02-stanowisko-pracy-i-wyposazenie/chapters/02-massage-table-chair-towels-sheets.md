@@ -74,6 +74,29 @@ B: The responsible person can check it.
 
 **Warsztat:** opracuj trzy fikcyjne etykiety, przetłumacz je w obu kierunkach, następnie zaznacz informacje wymagające weryfikacji. Nie przygotowuj rzeczywistych tekstyliów ani nie używaj środków chemicznych. H5P pozostaje powiązany.
 
+## 5. Pracownia anglojęzycznych oznaczeń wyposażenia
+
+HSE [5] przedstawia przykłady dokumentowania inspekcji, w tym raporty i oznaczenia sprzętu. Informacja na etykiecie powinna być odróżniona od rzeczywistego stanu i zakresu kontroli. W tym ćwiczeniu uczymy się odczytu językowego dokumentów fikcyjnych, a nie prawnych obowiązków polskiego pracodawcy.
+
+| English | Polski | Przykład użycia |
+|---|---|---|
+| inspection record | zapis kontroli | The inspection record is missing. |
+| label | etykieta, oznaczenie | The label is unreadable. |
+| reported defect | zgłoszona usterka | A defect has been reported. |
+| service history | historia serwisowania | We need the service history. |
+| replacement scheduled | zaplanowano wymianę | Replacement is scheduled for next week. |
+| awaiting confirmation | oczekuje na potwierdzenie | The status is awaiting confirmation. |
+
+**Dialog:**  
+A: The label on the chair is unreadable. Can you confirm the status?  
+B: Not yet. I will check the record with the responsible person.  
+A: Has the defect been repaired?  
+B: The repair has been scheduled, but I have no confirmation that it is complete.
+
+**Karty EQ13–18:** *reported* oznacza zgłoszone, nie zweryfikowane; *unreadable* oznacza nieczytelne, nie nieobecne; *scheduled* nie oznacza *completed*; *missing record* nie przesądza o wyniku; *check the record* oznacza sprawdzić zapis, nie naprawić sprzęt; *awaiting confirmation* należy odróżnić od *confirmed*.
+
+**Warsztat:** przygotuj po polsku i angielsku trzy krótkie zapisy fikcyjnego przekazania dyżuru. Wskaż nazwę przedmiotu, źródło wiadomości, znany status i brakujące potwierdzenie. Nie manipulujemy sprzętem. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. HSE. [Provision and Use of Work Equipment Regulations 1998 — overview](https://www.hse.gov.uk/work-equipment-machinery/puwer-overview.htm). EN, odczyt 30.12.2026.
@@ -81,6 +104,8 @@ B: The responsible person can check it.
 
 3. CDC. [Textiles and Laundry, II.K](https://www.cdc.gov/infection-control/hcp/isolation-precautions/prevention.html). EN, odczyt 30.12.2026. Terminologia kontekstowa, nie polska procedura BHP.
 4. Cambridge Dictionary. [Linen, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/linen), odczyt 30.12.2026. Odsyłacz; przykłady własne.
+
+5. HSE. [Inspection of work equipment](https://www.hse.gov.uk/work-equipment-machinery/inspection.htm). EN, odczyt 30.12.2026. Terminologia kontekstowa, nie polska procedura BHP.
 
 Dialog, tabela i ćwiczenia autorskie; recenzja językowa i BHP pozostają otwarte. Wersja usuwa nieadekwatny ogólny szablon procedury klinicznej.
 
