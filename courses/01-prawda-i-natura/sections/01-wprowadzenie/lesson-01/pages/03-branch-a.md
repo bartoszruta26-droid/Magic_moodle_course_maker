@@ -74,6 +74,21 @@ W [OpenStax, Introductory Statistics 2e, §1.2](https://openstax.org/books/intro
 
 **Pracownia:** dla A19 naszkicuj strzałki od pogody do obu obserwacji, a następnie porównaj je z hipotezą bezpośredniego wpływu zakupów na frekwencję. W A22 oblicz obie proporcje, podając mianowniki. Zapisz jedno zdanie obserwacyjne, jedno hipotetyczne i jedno pytanie o brakujący dowód. W ocenie uwzględnij poprawność rachunku, zakres danych oraz jawne oddzielenie faktu od wyjaśnienia. Przykłady są fikcyjne. [OpenStax §12.3](https://openstax.org/books/introductory-statistics-2e/pages/12-3-the-regression-equation) uzupełnia temat o interpretację współczynnika korelacji; źródła EN odczytano 30.12.2026.
 
+## Dodatkowy wybór E: od świadectwa do sprawdzonej informacji
+
+[OpenStax, Introduction to Philosophy, §7.3](https://openstax.org/books/introduction-philosophy/pages/7-3-justification) omawia uzasadnienie przekonań, również przez świadectwo innych ludzi. W praktyce warto odróżniać informację, którą otrzymaliśmy, powody jej przyjęcia oraz stopień, w jakim późniejszy dowód może zmienić naszą ocenę. Nie musimy osobiście sprawdzać każdego faktu, ale powinniśmy rozpoznawać ograniczenia źródła odpowiednio do znaczenia decyzji.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| A25 | Dwóch autorów powtarza tę samą notatkę. | Nie licz kopii jako dwóch niezależnych potwierdzeń. |
+| A26 | Autor jest kompetentny w innym obszarze. | Oceń zakres kompetencji dla tego twierdzenia. |
+| A27 | Wcześniejszy plik zawiera inną datę niż nowy. | Porównaj wersje, zakres i metrykę aktualizacji. |
+| A28 | Świadek nie pamięta części wydarzenia. | Nie zamieniaj niewiadomej w twierdzenie przeczące. |
+| A29 | Dowód przeczy lub osłabia przyjętą interpretację. | Oceń ponownie jej uzasadnienie. |
+| A30 | Zaufanie do osoby uznano za dowód każdego jej zdania. | Odróżnij relację z osobą od oceny konkretnej informacji. |
+
+**Warsztat:** przygotuj trzy modelowe notatki: pierwotny zapis, jego kopię i niezależną relację. Zaznacz, że są trzy dokumenty, lecz dwa niezależne źródła. Napisz wniosek ograniczony do tego, co uzasadnia materiał, oraz pytanie o brakujący dowód. W ocenie uwzględnij pochodzenie informacji, wierność przekazania i gotowość do korekty. Nie wymagaj ujawniania prywatnych poglądów ani danych. Źródło EN, odczyt 30.12.2026; parafraza autorska.
+
 Poprawna odpowiedź jest początkiem uzasadnienia, nie końcem refleksji. Przejdź do podsumowania przyciskiem przygotowanym w lekcji. Na podstawie plików źródłowych nie można jeszcze potwierdzić, że przycisk działa po imporcie.
 
 Dodatkowe źródło: [Tomasz z Akwinu, Summa theologiae, I, q. 16, a. 1](https://www.newadvent.org/summa/1016.htm), EN, odczyt 28.12.2026.
