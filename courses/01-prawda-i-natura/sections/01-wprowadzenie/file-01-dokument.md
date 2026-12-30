@@ -53,6 +53,23 @@ F. Przykład: „To prywatna sprawa, nie mam podstaw, by o niej opowiadać”. T
 
 Za każdą stację: 1 punkt za odróżnienie faktu i interpretacji, 1 za ustalenie brakującej informacji, 1 za proporcjonalny do dowodów wniosek. Dodatkowo po 1 punkcie w stacjach D–F za odpowiedzialność komunikacyjną. Maksimum 21 punktów; proponowany próg samokontroli 13/21. Wynik nie jest oficjalną oceną z kursu. Po omówieniu popraw przynajmniej jeden własny wniosek i wyjaśnij, jakie dane zmieniły twoje rozumowanie.
 
+## 6. Dodatkowy warsztat: przesłanka, wniosek i kontrprzykład
+
+W *Introduction to Philosophy* OpenStax (§5.3–5.4) odróżniono analizę prawdziwości przesłanek od analizy poprawności wnioskowania. Nawet zgodne z faktami przesłanki mogą nie wystarczać do danego wniosku. Gdy wniosek dedukcyjny ma wynikać z przesłanek, kontrprzykład pozwala pokazać, że możliwe jest przyjęcie przesłanek i odrzucenie wniosku. Nie oznacza to automatycznie, że sam wniosek jest fałszywy.
+
+| Karta | Modelowy argument | Korekta |
+|---|---|---|
+| AW1 | Dwa spotkania skrócono, zatem wszystkie spotkania są krótkie. | Zakres przesłanki nie obejmuje wszystkich spotkań. |
+| AW2 | Każdy element A jest niebieski; X jest elementem A. | Wniosek o barwie X wynika, jeśli obie przesłanki są prawdziwe. |
+| AW3 | Organizator powiedział kiedyś, że spotkania są regularne, więc dzisiejsze się odbędzie. | Sprawdź aktualność i zakres informacji. |
+| AW4 | Nie wykazano jeszcze twierdzenia, więc jest fałszywe. | Brak dowodu nie przesądza o fałszu. |
+| AW5 | Osoba wyraziła wątpliwość, więc jej argument jest błędny. | Oceń argument, nie osobę. |
+| AW6 | Wniosek okazał się prawdziwy, więc każde jego uzasadnienie jest poprawne. | Rozdziel prawdziwość wniosku i strukturę rozumowania. |
+
+**Samokontrola:** dla AW1 skonstruuj fikcyjny kontrprzykład z trzecim, dłuższym spotkaniem. Następnie zapisz, które twierdzenia wymagają niezależnej weryfikacji. Warsztat dodatkowy nie zmienia wcześniejszych kryteriów oceny ani konfiguracji kursu.
+
+Źródła: [OpenStax §5.3 Arguments](https://openstax.org/books/introduction-philosophy/pages/5-3-arguments), [§5.4 Types of Inferences](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences), EN, odczyt 30.12.2026. Parafraza autorska, przykłady własne.
+
 ## Źródła do dalszej lektury
 
 Katechizm Kościoła Katolickiego, nr 2465–2470 oraz 2488–2492 (prawda, uczciwość i granice ujawniania informacji). Jan Paweł II, Veritatis splendor, nr 32–34 (prawda i wolność). Teksty dokumentów Stolicy Apostolskiej zweryfikowano 24.12.2026: [KKK: życie w prawdzie](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.index.html), [KKK: szacunek dla prawdy](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), [Veritatis splendor](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html). Materiał autorski, omówienia i scenariusze nie są cytatami.
