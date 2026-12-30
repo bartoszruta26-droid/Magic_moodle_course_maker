@@ -172,6 +172,19 @@ Boyce i wsp. [9] przeanalizowali 500 powierzchni w 100 pomieszczeniach szpitalny
 
 378/500=75,6%; 384/500=76,8%; 225/500=45,0%. W fikcyjnej tablicy dziesięciu par, sześć kart ma kategorię A, sześć B, a cztery oba wyniki. Dwie karty mają tylko A, dwie tylko B, dwie żaden. Surowa zgodność wynosi 60% mimo identycznych odsetków marginalnych. Przygotuj drugi przykład o takich samych sumach, ale sześciu wspólnych dodatnich kategoriach. Wtedy wszystkie pary są zgodne. Recenzent sprawdza rachunek, poprawne nazwy pól i ograniczenia interpretacji. Wniosek nie dotyczy bezpieczeństwa konkretnego gabinetu. Wszelkie rzeczywiste kryteria oceny wymagają aktualnych zasad, właściwej odpowiedzialności zawodowej i recenzji BHP.
 
+### Stacja Q. Audyt edukacji przed i po zmianie organizacyjnej
+
+Dolev i wsp. [10] opisali projekt w placówkach szkoły stomatologicznej obejmujący 574 powierzchnie w początkowym okresie trzech miesięcy i 662 powierzchnie w kolejnym okresie po edukacji personelu. W badaniu odnotowano poprawę wyniku monitorowania. Zmiana liczebności obserwacji wymaga jednak zachowania odrębnych mianowników; nie można zakładać, że wszystkie powierzchnie były sparowane ani przypisywać samej edukacji wszystkich zmian. Ocena wskaźnika środowiskowego nie dowodzi bezpośrednio zmniejszenia zakażeń u pacjentów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PS49 | 662 − 574 = 88 opisano jako liczbę poprawionych powierzchni. | To różnica liczby obserwowanych powierzchni. |
+| PS50 | Wynik wskaźnika zastąpił liczbę zakażeń. | Rozdziel miarę procesu i zdarzenia zdrowotne. |
+| PS51 | Przed i po uznano za identyczną próbę bez sprawdzenia. | Potrzebne identyfikatory i dane o doborze. |
+| PS52 | Wynik szkoły stomatologicznej nazwano normą dla masażu. | Ustal kontekst oraz właściwe przepisy. |
+
+W fikcyjnym rejestrze projektu zapisz osobno okres, liczbę kart, miarę, sposób porównania i braki. Sprawdź, czy podsumowanie nie zamienia wskaźnika na gwarancję bezpieczeństwa. Jest to końcowa kontrola jakości dokumentu, nie audyt rzeczywistego gabinetu. Nie stosujemy substancji ani nie wykonujemy ocen środowiskowych.
+
 ## Źródła
 
 1. ELI. [Dz.U. 2022 poz. 402 — tekst jednolity rozporządzenia o pomieszczeniach i urządzeniach podmiotów leczniczych](https://eli.gov.pl/eli/DU/2022/402/ogl), PL, w szczególności rozdział wymagań ogólnych. Przed zastosowaniem sprawdzić aktualne zmiany i zakres.
@@ -190,6 +203,8 @@ Boyce i wsp. [9] przeanalizowali 500 powierzchni w 100 pomieszczeniach szpitalny
 8. Fattorini M i wsp. Use of a fluorescent marker for assessing hospital bathroom cleanliness. Am J Infect Control. 2016;44(9):1066–1068. [PMID 27179392](https://pubmed.ncbi.nlm.nih.gov/27179392/), doi:10.1016/j.ajic.2016.03.030, EN. Abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji procedur.
 
 9. Boyce JM i wsp. Comparison of fluorescent marker systems with 2 quantitative methods of assessing terminal cleaning practices. Infect Control Hosp Epidemiol. 2011;32(12):1187–1193. [PMID 22080657](https://pubmed.ncbi.nlm.nih.gov/22080657/), doi:10.1086/662626, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji procedur.
+
+10. Dolev E i wsp. Fluorescent Marker as a Tool to Improve Strategies to Control Contaminated Surfaces and Decrease Danger of Cross-Contamination in Dental Clinics, during and beyond the COVID-19 Pandemic. Int J Environ Res Public Health. 2023;20(6):5229. [PMID 36982137](https://pubmed.ncbi.nlm.nih.gov/36982137/), doi:10.3390/ijerph20065229. EN, abstrakt odczytano 30.12.2026; odsyłacz bez reprodukcji procedur.
 
 Usunięto ogólny szablon zabiegowy oraz nieuzasadnione stałe parametry. Poprzednia wersja pozostaje w historii Git. Zachowano indeks, ścieżkę i konfigurację kursu. Recenzja i Moodle otwarte.
 
