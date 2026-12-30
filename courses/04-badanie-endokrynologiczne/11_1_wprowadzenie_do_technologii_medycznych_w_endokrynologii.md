@@ -87,6 +87,21 @@ W wytycznej ETA 2026 dotyczącej interferencji w immunotestach tarczycowych [6] 
 
 [H5P — cztery pola opisu technologii](h5p/11_01_cztery_pola_opisu_technologii.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty TE1–TE6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
+## 7. Pracownia F — wyselekcjonowany zbiór rozbieżnych wyników
+
+Dahll i wsp. [8] opisali wyniki badań tarczycy zależne od metody oznaczenia w laboratorium w Oslo w okresie 2013–2018. Autorzy zidentyfikowali zbiór 93 przypadków z rozbieżnymi wynikami. Materiał 42 osób przekazano do dalszego wyjaśnienia przyczyny interferencji, a w 34 spośród nich wykazano udział przeciwciał przeciw streptawidynie. Ten odsetek dotyczy wybranej podgrupy, nie wszystkich osób badanych w laboratorium ani populacji ogólnej. W pracy laboratoryjnej nazwa analitu i jednostka nie wystarczają do potwierdzenia wymienności wyników różnych metod. W ćwiczeniu nie wykonuje się oznaczeń, nie podejmuje prób usuwania interferencji ani nie interpretuje wyników pacjentów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TE7 | 34/42 przedstawiono jako częstość w całej populacji. | Przywróć mianownik wybranej podgrupy. |
+| TE8 | 93 przypadki nazwano wszystkimi badanymi osobami. | Rozróżnij kryteria doboru. |
+| TE9 | Brak dalszego badania opisano jako brak interferencji. | Zachowaj status niewyjaśniony. |
+| TE10 | Dwa wyniki opisano bez metody. | Oznacz ograniczenie porównania. |
+| TE11 | Wyjaśnienie jednej rozbieżności przeniesiono na każdy analit. | Zachowaj zakres dowodów. |
+| TE12 | Fikcyjna karta ma rozstrzygać o zmianie terapii. | Decyzja należna kompetentnemu zespołowi. |
+
+**Ćwiczenie:** 34/42 to ok. 81%; 42/93 to ok. 45,2%. Pierwszy udział dotyczy określonej przyczyny w wyjaśnianej podgrupie; drugi zakresu pogłębionej analizy zbioru. Żaden nie jest odsetkiem chorych. Oznacz osobno status hipotezy, dowód i brak danych. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. Parlament Europejski i Rada. Rozporządzenie (UE) 2017/746, art. 56 i zał. XIII. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2017/746).
@@ -97,5 +112,7 @@ W wytycznej ETA 2026 dotyczącej interferencji w immunotestach tarczycowych [6] 
 
 6. 2026 ETA guideline on interference in immunoassay measurements used in assessment of thyroid function. [PMID 42466561](https://pubmed.ncbi.nlm.nih.gov/42466561/), DOI 10.1530/ETJ-26-0011. EN, abstrakt odczytano 30.12.2026.
 7. Paczkowska K, Otlewska A, Loska O i wsp. Laboratory interference in the thyroid function test. Endokrynol Pol. 2020;71(6):551–560. [PMID 33378071](https://pubmed.ncbi.nlm.nih.gov/33378071/), DOI 10.5603/EP.a2020.0079. EN, abstrakt odczytano 30.12.2026. Parafrazy, grafiki i ćwiczenia autorskie.
+
+8. Dahll LK, Haave EM, Dahl SR, Aas FE, Thorsby PM. [Endogenous anti-streptavidin antibodies causing erroneous laboratory results more common than anticipated](https://pubmed.ncbi.nlm.nih.gov/33502256/). Scand J Clin Lab Invest. 2021;81(2):92–103. DOI: 10.1080/00365513.2020.1858493. [Pełny tekst](https://www.tandfonline.com/doi/full/10.1080/00365513.2020.1858493), CC BY-NC-ND 4.0, wyłącznie odsyłacz. EN, odczyt 30.12.2026; parafraza autorska.
 
 Dostęp 24.12.2026 oraz 30.12.2026. Recenzja kliniczna, laboratoryjna i import Moodle pozostają otwarte.
