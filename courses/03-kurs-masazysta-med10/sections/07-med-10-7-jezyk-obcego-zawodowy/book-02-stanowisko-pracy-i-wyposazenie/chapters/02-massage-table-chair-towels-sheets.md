@@ -165,6 +165,23 @@ Słowniki Cambridge [14–16] rozróżniają część odłączalną (*detachable
 
 **Warsztat:** przygotuj dwujęzyczną informację o trzech fikcyjnych rekordach rejestru części: zapas, brak potwierdzenia kompatybilności i otrzymane zamówienie. Napisz uprzejme pytanie o dokumentację. Nie zamawiaj, nie demontuj ani nie wymieniaj rzeczywistych części. H5P pozostaje powiązany.
 
+## 10. Pracownia tłumaczenia wykazu i zapasów
+
+W języku zawodowym *inventory* może oznaczać spis przedmiotów lub stan zapasów, *stock* oznacza zapas dostępny w określonym kontekście, a *supplies* odnosi się do potrzebnych materiałów [18–20]. W praktyce trzeba wskazać, czy rozmówca mówi o wykazie wyposażenia, fizycznie dostępnych egzemplarzach czy materiałach zużywalnych. Wykaz nie dowodzi rzeczywistej obecności każdej pozycji, a dostępność nie dowodzi przydatności do bezpiecznego użycia. Przykłady są autorskie i służą wyłącznie nauce języka.
+
+| English | Polski | Przykład autorski |
+|---|---|---|
+| inventory record | wpis w wykazie | The inventory record is incomplete. |
+| stock level | poziom zapasów | The stock level has not been confirmed. |
+| cleaning supplies | materiały do sprzątania | Cleaning supplies are listed separately. |
+| in stock | dostępny w zapasie | The item is reported to be in stock. |
+| out of stock | brak w zapasie | This item is currently out of stock. |
+| stock discrepancy | rozbieżność stanu zapasów | A stock discrepancy has been reported. |
+
+**Karty EQ43–48:** *inventory* nie musi oznaczać fizycznego spisu z natury; *stock level* nie oznacza terminu dostawy; *supplies* nie oznacza wyposażenia trwałego; *reported in stock* nie jest potwierdzeniem aktualnej dostępności; *out of stock* nie znaczy przedmiot uszkodzony; *discrepancy* opisuje rozbieżność, nie wyjaśnioną przyczynę.
+
+**Warsztat:** przygotuj dwujęzyczny raport trzech fikcyjnych rekordów: pozycja w wykazie, zgłoszony brak zapasu oraz niepotwierdzona rozbieżność. Partner sprawdza poprawność statusów i odróżnienie liczby pojedynczej od mnogiej. Zakończ pytaniem: *Could you confirm the quantity in the record?* Nie zamawiamy materiałów, nie prowadzimy rzeczywistego spisu ani nie stosujemy preparatów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. HSE. [Provision and Use of Work Equipment Regulations 1998 — overview](https://www.hse.gov.uk/work-equipment-machinery/puwer-overview.htm). EN, odczyt 30.12.2026.
@@ -192,5 +209,9 @@ Słowniki Cambridge [14–16] rozróżniają część odłączalną (*detachable
 17. HSE. [Safe use of work equipment, L22, §74–75](https://www.hse.gov.uk/pubns/priced/l22.pdf#page=21). EN, odczyt 30.12.2026. Terminologia kontekstowa, nie polska procedura BHP; odsyłacze bez reprodukcji, przykłady własne.
 
 Dialog, tabela i ćwiczenia autorskie; recenzja językowa i BHP pozostają otwarte. Wersja usuwa nieadekwatny ogólny szablon procedury klinicznej.
+
+18. Cambridge Dictionary. [Inventory](https://dictionary.cambridge.org/dictionary/english/inventory).
+19. Cambridge Dictionary. [Stock](https://dictionary.cambridge.org/dictionary/english/stock).
+20. Cambridge Dictionary. [Supplies](https://dictionary.cambridge.org/dictionary/english/supplies). EN, odczyt 30.12.2026. Znaczenia kontekstowe w parafrazie polskiej, przykłady własne.
 
 <!-- subch-v2 -->
