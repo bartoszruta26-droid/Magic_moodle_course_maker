@@ -84,6 +84,21 @@ Campbell i wsp. [5] porównali 20 osób z idiopatycznymi miopatiami zapalnymi z 
 
 **Ćwiczenie:** na dziesięciu fikcyjnych kartach sześć zawiera odrębny zapis samoopisu, siedem opis funkcji dokumentowany przez zespół, pięć oba. Oba: 50%; tylko samoopis: jedna; tylko funkcja: dwie; żadne: dwie. Opisz kompletność bez interpretacji zdrowia. H5P pozostaje powiązany.
 
+## 8. Pracownia F — różne miary rzetelności i efekt pułapowy
+
+W międzynarodowym badaniu OMERACT [6] skierowano ankiety do 368 osób z idiopatycznymi miopatiami zapalnymi. Liczebność odpowiedzi na poszczególne kwestionariusze wynosiła od 65 do 263. Oceniano odrębne właściwości dotyczące wpływu bólu, zmęczenia i funkcji fizycznej. Spośród 13 wcześniej sformułowanych hipotez dotyczących trafności konstruktu spełniono dziesięć. Autorzy opisali silną powtarzalność i wysoką spójność wewnętrzną narzędzi, ale wskazali efekt pułapowy dla miary wpływu bólu. To przykład sytuacji, w której narzędzie może być rzetelne, lecz mieć ograniczoną zdolność różnicowania wyników w pewnej części zakresu. Nie stosujemy kwestionariuszy w kursie do rozpoznawania ani zmiany leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MI19 | 368 zaproszeń nazwano 368 kompletnymi ankietami. | Zachowaj mianownik każdej miary. |
+| MI20 | 10/13 nazwano odsetkiem osób z poprawą. | To udział spełnionych hipotez. |
+| MI21 | Wysoka spójność wewnętrzna gwarantuje brak efektu pułapowego. | Są to różne właściwości. |
+| MI22 | Dwa kwestionariusze mierzą odrębne aspekty funkcji, ale zsumowano ich wyniki. | Nie łącz miar bez uzasadnienia. |
+| MI23 | Brak odpowiedzi przeliczono na brak bólu. | Zachowaj status niewiadomy. |
+| MI24 | Rzetelny kwestionariusz zastępuje indywidualną ocenę lekarską. | Nie; służy określonemu celowi pomiarowemu. |
+
+**Ćwiczenie:** w fikcyjnej skali z maksymalną wartością 5, cztery spośród 10 kart osiągają maksimum. Odsetek 40% opisuje odpowiedzi w modelu. Nie wiadomo, czy rzeczywiste właściwości wszystkich czterech są jednakowe. H5P pozostaje powiązany; nie reprodukujemy treści PROMIS.
+
 ## Źródła
 
 1. NHS. [Myositis](https://www.nhs.uk/conditions/myositis/), EN, odczyt 30.12.2026.
@@ -93,5 +108,7 @@ Campbell i wsp. [5] porównali 20 osób z idiopatycznymi miopatiami zapalnymi z 
 4. Keret S, Lomanto Silva R, Chandra T i wsp. Patient-reported outcome for physical function in idiopathic inflammatory myopathy. Rheumatology (Oxford). 2025;64(2):763–770. [PMID 38321360](https://pubmed.ncbi.nlm.nih.gov/38321360/), DOI 10.1093/rheumatology/keae091. EN, abstrakt odczytano 30.12.2026.
 
 5. Campbell R, Gordon P, Ward K, Reilly C, Scott DL, Rafferty GF. Nonvolitional assessment of muscle endurance in idiopathic inflammatory myopathies: there is no relationship between patient-reported fatigue and muscle fatigability. Muscle Nerve. 2014. [PMID 24375237](https://pubmed.ncbi.nlm.nih.gov/24375237/), DOI 10.1002/mus.24148. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia fikcyjne.
+
+6. DiRenzo D, Saygin D, de Groot I i wsp. Reliability and validity of PROMIS physical function, pain interference, and fatigue as patient reported outcome measures in adult idiopathic inflammatory myopathies: International study from the OMERACT myositis working group. Semin Arthritis Rheum. 2023;58:152111. [PMID 36410180](https://pubmed.ncbi.nlm.nih.gov/36410180/), DOI 10.1016/j.semarthrit.2022.152111. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
 
 Odsyłacze bez reprodukcji narzędzi. Recenzja kliniczna i testy Moodle otwarte.
