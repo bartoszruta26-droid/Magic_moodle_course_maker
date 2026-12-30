@@ -156,6 +156,22 @@ W *Dignitas infinita* 27–28 [7] Dykasteria Nauki Wiary wskazuje na gotowość 
 
 Przygotuj fikcyjny plan wykorzystania wspólnych materiałów dydaktycznych z określeniem potrzeb, dostępności, właściwej odpowiedzialności oraz sposobu sprawdzenia efektu. Zaproponuj alternatywną rolę osobie, która nie może wykonać pracy fizycznej. Nie zmuszaj do udziału, nie przypisuj intencji i nie oceniaj sumienia. Wnioski organizacyjne należy odróżniać od treści doktrynalnej i poddać recenzji. H5P pozostaje powiązany.
 
+### Stacja J. Wolność chrześcijańska i rzeczywiste warunki korzystania z niej
+
+W nr 29–31 deklaracji *Dignitas infinita* [8] perspektywa teologiczna związana z wolnością człowieka i łaską łączy się z rozpoznaniem społecznych uwarunkowań wyboru. Dokument przywołuje wyzwolenie przez Chrystusa (Ga 5,1) i znaczenie usuwania niesprawiedliwości ograniczającej rzeczywisty udział ludzi w życiu wspólnoty. W katechezie nie oznacza to zastępowania osobistego wyboru katechizowanego wolą prowadzącego ani przypisywania braku wiary osobie, która potrzebuje pomocy. Wymaga rozróżnienia nauczania doktrynalnego, zasad organizacyjnych i odrębnych przepisów prawa.
+
+| Karta | Fikcyjna sytuacja | Kierunek rozwiązania |
+|---|---|---|
+| G43 | Spotkanie jest formalnie otwarte, ale jego sala niedostępna. | Rozpoznać barierę i zaproponować dostępny wariant. |
+| G44 | Zgodę na uczestnictwo uznano za zgodę na ujawnianie prywatnych spraw. | Zachować właściwy zakres zgody. |
+| G45 | Pytanie o sens pojęcia nazwano brakiem wiary. | Umożliwić pytania bez oceniania sumienia. |
+| G46 | Ubogiej osobie przypisano brak chęci uczestnictwa. | Nie zastępować rozpoznania przeszkody stereotypem. |
+| G47 | Zapewnienie dostępu uznano za obowiązek akceptacji każdego poglądu. | Rozróżnić szacunek dla osoby i ocenę argumentu. |
+| G48 | Powołanie się na łaskę przedstawiono jako prawo do presji. | Nie utożsamiać zaproszenia religijnego z przymusem. |
+
+**Warsztat:** rozpisz dwa fikcyjne warianty organizacji spotkania, uwzględniając dostęp, możliwość wypowiedzi, dobrowolność i właściwy zakres odpowiedzialności. Zaznacz różnicę między otwarciem udziału a jego rzeczywistym umożliwieniem. Oceniaj projekt, nie osobę ani jej życie duchowe. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego [1700](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one.html) i [1701–1715](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_1.html), EN, odsyłacze do nauczania.
@@ -170,5 +186,7 @@ Przygotuj fikcyjny plan wykorzystania wspólnych materiałów dydaktycznych z ok
 6. Dykasteria Nauki Wiary. [Dignitas infinita, 25–26](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 29.12.2026. Parafraza, autorskie ćwiczenia i karty.
 
 7. Dykasteria Nauki Wiary. [Dignitas infinita, 27–28](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 30.12.2026. Parafraza i autorskie przykłady.
+
+8. Dykasteria Nauki Wiary. [Dignitas infinita, 29–31](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024; odczyt 30.12.2026. Parafraza i autorskie przykłady.
 
 Odczyt 29 i 30.12.2026. Nie reprodukowano dokumentów. Recenzja i Moodle pozostają otwarte.
