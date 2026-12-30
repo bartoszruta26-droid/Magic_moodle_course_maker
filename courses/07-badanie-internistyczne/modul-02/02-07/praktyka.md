@@ -21,6 +21,30 @@ W dwudziestu modelowych kartach 16 ma wskazane źródło, 14 datę, 12 oba pola.
 
 **Przekazanie informacji:** napisz trzy zdania zawierające nazwę różniących się źródeł, informację o niewiadomej i zadanie jej wyjaśnienia przez odpowiednio uprawnioną osobę. W realnej sytuacji zagrożenia życia lub zdrowia wymagającej natychmiastowej pomocy kontakt 112/999, bez czekania na zebranie PMH.
 
+## Stacja C. Zgodność dwóch źródeł w populacji i w kartach
+
+Badanie van den Akker i wsp. [3] obejmowało kwestionariusze 2893 osób dotyczące 14 chorób przewlekłych i porównanie ich z dokumentacją lekarzy rodzinnych. Współczynniki kappa różniły się zależnie od analizowanego stanu, od 0,17 dla zapalnych chorób stawów i reumatoidalnego zapalenia stawów do 0,86 dla cukrzycy. Nie jest to prawdopodobieństwo, że konkretna osoba przekazuje nieprawdziwą informację. Zgodność źródeł i trafność rozpoznania są odrębnymi zagadnieniami.
+
+| Fikcyjne dane dotyczące tego samego pola | Dokument: obecne | Dokument: nieobecne | Razem |
+|---|---:|---:|---:|
+| Relacja: obecne | 2 | 3 | 5 |
+| Relacja: nieobecne | 1 | 14 | 15 |
+| Razem | 3 | 17 | 20 |
+
+W modelu zgodność surowa wynosi (2+14)/20 = 0,80. Zgodność oczekiwana z rozkładów brzegowych wynosi (5/20 × 3/20) + (15/20 × 17/20) = 0,675. Kappa = (0,80 − 0,675)/(1 − 0,675) ≈ 0,385. Wysoka zgodność surowa może więc współistnieć z inną wartością kappa. Niezależność rozkładów w rachunku jest elementem definicji, nie dowodem, że źródła są niezależne klinicznie.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PMH7 | 14 chorób nazwano liczbą uczestników. | Zachowaj jednostkę badania. |
+| PMH8 | Kappa 0,86 opisano jako 86% trafnych rozpoznań. | Rozdziel miary zgodności i trafności. |
+| PMH9 | Brak wzmianki w dokumencie wpisano jako „nieobecne”. | Kategoria nieobecności wymaga własnego potwierdzenia. |
+| PMH10 | Wartość kappa przeniesiono na każdą chorobę. | Zachowaj odrębne właściwości i populację. |
+| PMH11 | Rozbieżność nazwana dowodem kłamstwa. | Nie przypisuj intencji na podstawie różnicy zapisów. |
+| PMH12 | Prawdopodobne rozpoznanie wpisano jako potwierdzone. | Zachowaj status i wdrożenie przez właściwy zespół. |
+
+**Źródło [3]:** van den Akker M, van Steenkiste B, Krutwagen E, Metsemakers JFM. Disease or no disease? Disagreement on diagnoses between self-reports and medical records of adult patients. Eur J Gen Pract. 2015;21(1):45–51. [PMID 24830475](https://pubmed.ncbi.nlm.nih.gov/24830475/), DOI 10.3109/13814788.2014.907266. EN, abstrakt odczytano 30.12.2026.
+
+
 ## Interaktywny materiał
 
 Pakiet H5P zawiera cztery klikalne pola, wybór etapów infografiki, GIF o czterech klatkach (3,2 s), trzy pytania decyzyjne z objaśnieniami i tekstowy odpowiednik. Pakiet content-only wymaga bibliotek z manifestu; próba importu, dostępności i renderowania oraz niezależna recenzja kliniczna pozostają otwarte. Nie jest to egzamin potwierdzający kompetencje medyczne.
