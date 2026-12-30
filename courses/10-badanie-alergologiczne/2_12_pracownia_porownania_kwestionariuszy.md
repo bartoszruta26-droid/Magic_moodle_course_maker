@@ -106,6 +106,21 @@ Vieira i wsp. [5] uwzględnili 16 badań w przeglądzie właściwości pomiarowy
 
 **Ćwiczenie:** szerokość pierwszego przedziału wynosi 0,06, drugiego 0,34. Różnica obrazuje zakres niepewności oszacowań różnych właściwości, nie różnicę w skuteczności terapii. Przygotuj fikcyjną kartę z nazwą miary, okresem, przedziałem i ograniczeniem porównania. Nie reprodukujemy instrumentu, punktacji ani progów. H5P pozostaje powiązany.
 
+## 9. Stacja G — wersja pediatryczna i zakres walidacji
+
+El Didi i wsp. [6] uwzględnili dziewięć badań dotyczących właściwości CARATkids, przeznaczonego do oceny kontroli astmy i alergicznego nieżytu nosa u dzieci w wieku 6–12 lat z oboma schorzeniami. Oszacowanie spójności wewnętrznej wynosiło 0,81 (95% CI 0,79–0,83), a współczynnika korelacji wewnątrzklasowej 0,86 (95% CI 0,61–0,96). Jest to odrębna wersja od narzędzia opisanego w poprzedniej stacji. Nie można automatycznie przenosić wyników oceny narzędzia na inne grupy wieku lub niezweryfikowane tłumaczenia. W kontakcie edukacyjnym odróżniamy dostępność języka, rolę źródła odpowiedzi i oczekiwaną domenę pomiarową. Nie odtwarzamy pytań ani nie badamy dzieci.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KW31 | Dziewięć badań nazwano dziewięcioma dziećmi. | Rozdziel jednostki. |
+| KW32 | Wersję pediatryczną utożsamiono z wersją dla innych grup. | Oznacz zakres wieku. |
+| KW33 | Współczynnik 0,81 opisano jako rozpoznanie choroby. | Zachowaj nazwę właściwości. |
+| KW34 | Wnioski dla dwóch współwystępujących chorób uogólniono na wszystkie dolegliwości. | Sprawdź cel narzędzia. |
+| KW35 | Odpowiedź opiekuna zastąpiła źródłową bez oznaczenia. | Zachowaj rolę i pochodzenie. |
+| KW36 | Ankieta ma opóźniać pomoc w realnym zagrożeniu. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w modelowych kartach wpisz osobno wersję, zakres wieku, źródło odpowiedzi i status. Porównaj szerokości podanych przedziałów: 0,04 i 0,35. Nie są to miary ryzyka zdrowotnego. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Psychometric validation of the rhinitis control assessment test: a brief patient-completed instrument for evaluating rhinitis symptom control. [PMID 20306814](https://pubmed.ncbi.nlm.nih.gov/20306814/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne. Recenzja kliniczna otwarta.
@@ -117,3 +132,5 @@ Vieira i wsp. [5] uwzględnili 16 badań w przeglądzie właściwości pomiarowy
 4. Meltzer EO, Schatz M, Nathan R i wsp. Reliability, validity, and responsiveness of the Rhinitis Control Assessment Test in patients with rhinitis. J Allergy Clin Immunol. 2013;131(2):379–386. [PMID 23219170](https://pubmed.ncbi.nlm.nih.gov/23219170/), DOI 10.1016/j.jaci.2012.10.022. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 5. Vieira RJ, Sousa-Pinto B, Cardoso-Fernandes A i wsp. [Control of Allergic Rhinitis and Asthma Test: A systematic review of measurement properties and COSMIN analysis](https://pubmed.ncbi.nlm.nih.gov/36178185/). Clin Transl Allergy. 2022;12(9):e12194. DOI: 10.1002/clt2.12194. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja otwarta.
+
+6. El Didi HS, Pereira AM, Jácome C i wsp. [Control of Allergic Rhinitis and Asthma Test for Children (CARATkids): A systematic review and meta-analysis of its measurement properties](https://pubmed.ncbi.nlm.nih.gov/40898383/). Pediatr Allergy Immunol. 2025;36(9):e70191. DOI: 10.1111/pai.70191. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
