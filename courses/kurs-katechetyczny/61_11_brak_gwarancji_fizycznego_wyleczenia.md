@@ -51,10 +51,27 @@ Kryteria: rzetelność teologiczna, neutralny język, wolność, ciągłość op
 
 [Pakiet H5P](h5p/61_11_cztery_pola_nadziei_i_opieki.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty NW1–NW6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
+## 6. Pracownia C — modlitwa, troska i towarzyszenie w niepewności
+
+KKK 1508–1509 [4] łączy chrześcijańską modlitwę za chorych z realistycznym uznaniem, że także gorliwa modlitwa nie zawsze przynosi fizyczne uzdrowienie. Troska Kościoła o chorego obejmuje modlitwę i rzeczywistą pomoc. Nie jest konkurencją dla opieki medycznej. Katecheza może pomóc zrozumieć rozróżnienie między teologiczną nadzieją a empirycznym rokowaniem, a jednocześnie zostawić miejsce na trudne uczucia. Człowieka, który doświadcza bólu, obawy czy żalu, nie należy nakłaniać do ukrywania ich w celu złożenia pozytywnego świadectwa.
+
+| Karta | Modelowy komunikat | Odpowiedź wzorcowa |
+|---|---|---|
+| NW7 | Osoba boi się, że jej modlitwa była niewystarczająca. | Uznaj przeżycie; nie oceniaj ani nie mierz jej wiary. |
+| NW8 | Organizator zapowiada publiczne opowieści o wyleczeniu. | Nie wymagaj świadectw i nie przedstawiaj niepotwierdzonych twierdzeń jako faktów. |
+| NW9 | Osoba prosi tylko o rozmowę, nie o obrzęd. | Uszanuj zakres prośby. |
+| NW10 | Chory doświadcza duchowego wsparcia mimo utrzymywania się choroby. | Nie utożsamiaj wsparcia z wynikiem medycznym. |
+| NW11 | Rodzina interpretuje żal jako winę moralną. | Zaproponuj życzliwe wysłuchanie bez osądzania. |
+| NW12 | W rzeczywistym zagrożeniu zdrowia oczekuje się na modlitwę. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj po trzy krótkie zdania dla fikcyjnych osób, z których jedna chce wsparcia duchowego, druga nie wie, czego oczekuje, trzecia go nie chce. Każda odpowiedź powinna respektować wybór, ujmować granicę obietnicy i pozostawiać możliwość bezpiecznego kontaktu z właściwym zespołem. Nie wymuszamy rozmowy o diagnozie ani praktyki religijnej. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK. [Skutki sakramentu namaszczenia chorych, 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html). EN, odczyt 30.12.2026.
 2. KKK. [Namaszczenie chorych, 1532](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html). EN, odczyt 30.12.2026.
 3. Paweł VI. [Sacram unctionem infirmorum](https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19721130_sacram-unctionem.html), 30.11.1972. EN, odczyt 30.12.2026.
+
+4. KKK. [Namaszczenie chorych w ekonomii zbawienia, 1508–1509](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), EN, odczyt 30.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 Parafrazy, karty, diagram i scenariusz autorskie; recenzja teologiczna i pastoralna pozostaje otwarta.
