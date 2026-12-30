@@ -1,0 +1,12 @@
+flowchart TD
+ A["Wywiad i ocena stanu ogólnego"] --> B{"Zagrożenie oddechu lub krążenia?"}
+ B -->|Tak| C["Wezwij 112 lub 999"]
+ B -->|Nie| D{"Podejrzenie ciężkiej reakcji skórno-śluzówkowej?"}
+ D -->|Tak| E["Natychmiastowa ocena szpitalna"]
+ D -->|Nie| F{"Zgoda na oględziny?"}
+ F -->|Nie| G["Uszanuj odmowę i omów dalszy plan"]
+ F -->|Tak| H["Opisz oddzielnie skórę i śluzówki"]
+ H --> I["Porównaj z osią czasu leków i objawów"]
+ I --> J{"Nowe cechy alarmowe?"}
+ J -->|Tak| E
+ J -->|Nie| K["Przekaż opis i ustal kontrolę"]
