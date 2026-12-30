@@ -74,6 +74,21 @@ W projekcie opisanym w materiałach AMIA [4] wdrożono ustrukturyzowane raportow
 
 **Ćwiczenie:** 18/25=72%, czyli udział respondentów, a 14/18≈77,8% deklaracji zwiększonej efektywności wśród odpowiadających. Nie przypisuj odpowiedzi pozostałym siedmiu osobom. Przygotuj fikcyjną metrykę źródła, statusu i zakresu; nie analizuj obrazów klinicznych. H5P pozostaje powiązany.
 
+## 7. Stacja E — trzy warstwy raportu i odpowiedź na pytanie
+
+Huang i wsp. [5] zaproponowali w 2020 r. ustrukturyzowany szablon CMR dostosowany do warunków chińskich, łącząc zalecenia SCMR z doświadczeniem zawodowym zdobytym w Chinach i Niemczech. Jego części dotyczą metody i aparatury, ustaleń odnoszących się do budowy, funkcji oraz charakterystyki tkanki, a następnie podsumowania i wniosków. Opracowanie szablonu nie jest tożsame z empirycznym wykazaniem jego skuteczności w każdej placówce. Dla kursanta ważne jest rozróżnienie opisu źródłowego od podsumowania i ustalenie, czy podsumowanie odpowiada na postawione pytanie. Nie kopiujemy formularza ani nie analizujemy rzeczywistych obrazów.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| MR19 | Wnioski zawierają liczbę nieobecną w źródłowym opisie. | Wyjaśnij pochodzenie. |
+| MR20 | Metodę zapisano jako nieprawidłowość budowy. | Rozdziel warstwy raportu. |
+| MR21 | Pole charakterystyki tkanki jest puste. | Oznacz brak, nie wpisuj wyniku ujemnego. |
+| MR22 | Przyjęto, że lokalny szablon obowiązuje w każdej placówce. | Sprawdź kontekst i właściwy standard. |
+| MR23 | Zastosowanie formularza uznano za dowód skuteczności diagnostycznej. | Oddziel wdrożenie i walidację. |
+| MR24 | W realnym zagrożeniu oczekuje się na dopisanie podsumowania. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w dwunastu modelowych raportach dziesięć zawiera opis metody, osiem podsumowanie, siedem oba. Oba: 58,3%; tylko metoda: trzy; tylko podsumowanie: jeden; żadne: jeden. Wskaźnik nie wskazuje liczby prawidłowych rozpoznań. Przygotuj krótką notę o brakach i zakresie wniosków, bez podejmowania decyzji medycznej. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Schulz-Menger J i wsp. Standardized image interpretation and post-processing in cardiovascular magnetic resonance — 2020 update. J Cardiovasc Magn Reson. 2020;22:19. [PMID 32160925](https://pubmed.ncbi.nlm.nih.gov/32160925/), DOI 10.1186/s12968-020-00610-6.
@@ -84,3 +99,5 @@ W projekcie opisanym w materiałach AMIA [4] wdrożono ustrukturyzowane raportow
 4. [Impact of Automated Transfer of Semi-Automated Segmentation and Structured Report Rule Requirements on Cardiac MRI Report Quality, Standardization, and Efficiency](https://pmc.ncbi.nlm.nih.gov/articles/PMC12099410/). AMIA Annu Symp Proc. 2024:950–959. PMID 40417532. EN, odczyt abstraktu i części Results 30.12.2026. Odsyłacz do otwartego artykułu, parafraza autorska.
 
 EN, abstrakty odczytano 30.12.2026. Parafrazy, diagram, animacja i scenariusze autorskie; recenzja kliniczna otwarta.
+
+5. Huang Y, Zhou H, Feng Y i wsp. Structured reporting of cardiovascular magnetic resonance based on expert consensuses and guidelines. Aging Med (Milton). 2020;3(1):40–47. [PMID 32232191](https://pubmed.ncbi.nlm.nih.gov/32232191/), DOI 10.1002/agm2.12100. EN/Chiny, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
