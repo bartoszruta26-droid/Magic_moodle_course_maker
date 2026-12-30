@@ -48,6 +48,23 @@ Uczestnik otrzymuje trzy abstrakcyjne karty zawierające znaczniki, oznaczenie o
 
 **[H5P — cztery pola porównywalności](porownywalnosc_skory_glowy.h5p)**: klikalna infografika, cztery wybierane etapy, trzy decyzje z indywidualnymi objaśnieniami i GIF 4 klatki/3,2 s bez zapętlenia. Alternatywa tekstowa: metryka i sześć kart. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle nie została wykonana.
 
+## 5. Stacja C — zakres populacji, obszaru i zdolności detekcji
+
+Badanie przekrojowe Asfiyi i wsp. [2] objęło 120 mężczyzn bez zgłaszanych dolegliwości włosów i skóry głowy, rekrutowanych w indyjskim ośrodku szpitalnym. Średni wiek wynosił 24,6 lat. Porównywano cztery okolice, a autorzy odnotowali różnice między nimi w zakresie części analizowanych właściwości. Wskazali także ograniczenie oprogramowania, które nie wykrywało siwych włosów. Nie oznacza to nieobecności tych włosów ani możliwości ustalenia ich liczby z samego niepełnego wyniku. Badanie nie zapewnia uniwersalnych norm dla wszystkich osób.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| SG7 | Cztery okolice nazwano czterema osobami. | Rozdziel jednostki. |
+| SG8 | Średni wiek 24,6 lat przypisano każdemu uczestnikowi. | Dotyczy grupy. |
+| SG9 | Ograniczenie detektora nazwano potwierdzeniem braku obiektu. | Zapisz ograniczenie zdolności wykrycia. |
+| SG10 | Wartość z jednego obszaru przeniesiono na każdy obszar. | Zachowaj lokalizację. |
+| SG11 | Wąską populację referencyjną uznano za normę dla wszystkich. | Uwzględnij dobór. |
+| SG12 | Wynik syntetycznej karty ma przesądzić o rozpoznaniu. | Nie dokonuj diagnozy na podstawie ćwiczenia. |
+
+**Ćwiczenie:** w modelowych 20 kartach 16 ma określoną okolicę, 12 podaje ograniczenie detektora, 10 oba. Oba: 50%; tylko okolica: sześć; tylko ograniczenie: dwie; żadne: dwie. Przygotuj krótkie porównanie dostępnych informacji, bez analizy zdjęć skóry lub włosów osób. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Comparison Between Trichoscopic and Histopathological Evaluations of Hair Parameters. [PMID 35592733](https://pubmed.ncbi.nlm.nih.gov/35592733/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; przykłady i grafiki fikcyjne. Recenzja kliniczna otwarta.
+
+2. Asfiya A, Pinto M, Shenoy ML i wsp. Trichoscopic Analysis of Healthy Indian Males for Standardization of the Measurable Parameters: An Observational, Cross-sectional Study. Indian Dermatol Online J. 2025;16(1):81–86. [PMID 39850670](https://pubmed.ncbi.nlm.nih.gov/39850670/), DOI 10.4103/idoj.idoj_201_24. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
