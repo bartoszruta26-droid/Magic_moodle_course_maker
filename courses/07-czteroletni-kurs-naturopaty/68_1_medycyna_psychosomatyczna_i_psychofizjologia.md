@@ -149,6 +149,21 @@ Reyes del Paso i wsp. [9] przeanalizowali literaturę oraz ponownie opracowali w
 
 **Ćwiczenie:** dwie abstrakcyjne pary liczb A/B to 12/6 i 6/3. Oba ilorazy wynoszą dwa, jednak składniki są inne. Równość ilorazów nie gwarantuje identyczności obiektów ani warunków. Nie są to dane HRV. Przygotuj opis liczbowy i ograniczenie, bez pomiarów, wywoływania stresu czy interwencji. H5P pozostaje powiązany.
 
+## 11. Pracownia I. Porównywalność długich rejestracji i grup wieku
+
+Lackner i wsp. [10] przeanalizowali dane z 30-godzinnych rejestracji HRV 48 zdrowych dorosłych oraz 47 zdrowych małych dzieci. Rozważali różne definicje pasma wysokiej częstotliwości, w tym definicje dostosowane do częstości oddychania. Zwrócili uwagę na konieczność uwzględnienia wieku, aktywności, warunków rejestracji i właściwości algorytmu podczas interpretacji. Nie można automatycznie stosować identycznej metody interpretowania wartości u wszystkich grup. Samo zastosowanie urządzenia nie zapewnia porównywalności sygnałów. Materiał nie stanowi instrukcji pomiaru u dziecka ani metody wykrywania stresu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PF31 | 48 dorosłych i 47 dzieci opisano jako jednorodną grupę. | Zachowaj podział wieku i zakres próby. |
+| PF32 | 30 godzin opisano jako 30 uczestników. | Rozdziel czas i liczebność. |
+| PF33 | Dwa algorytmy mają odmienną definicję pasma. | Zachowaj metrykę przed porównaniem. |
+| PF34 | Różnicę warunków rejestracji pominięto. | Zapisz kontekst i ograniczenie. |
+| PF35 | Odczyt urządzenia uznano za dowód emocji. | Nie zastępuj samoopisu pomiarem. |
+| PF36 | Uczestnik ma przeprowadzić eksperyment na dziecku. | Nie; pracuj na abstrakcyjnych danych. |
+
+**Ćwiczenie:** dwa modelowe rejestry zawierają 15 i 18 umownych fragmentów; w obu dziewięć opisano jako porównywalne. Udziały wynoszą 60% i 50%, mimo tej samej liczby fragmentów. To wyłącznie statystyka kompletności. Sporządź metrykę, bez pomiarów, wywoływania emocji i ingerencji w zdrowie. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Stress. https://www.who.int/news-room/questions-and-answers/item/stress
@@ -165,5 +180,7 @@ Reyes del Paso i wsp. [9] przeanalizowali literaturę oraz ponownie opracowali w
 8. Kaczmarek ŁD, Behnke M, Enko J i wsp. Effects of emotions on heart rate asymmetry. Psychophysiology. 2019;56(4):e13318. [PMID 30653666](https://pubmed.ncbi.nlm.nih.gov/30653666/), DOI 10.1111/psyp.13318. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne.
 
 9. Reyes del Paso GA, Langewitz W, Mulder LJM, van Roon A, Duschek S. The utility of low frequency heart rate variability as an index of sympathetic cardiac tone: a review with emphasis on a reanalysis of previous studies. Psychophysiology. 2013;50(5):477–87. [PMID 23445494](https://pubmed.ncbi.nlm.nih.gov/23445494/), DOI 10.1111/psyp.12027. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia syntetyczne.
+
+10. Lackner HK, Eglmaier MTW, Hackl-Wimmer S i wsp. How to Use Heart Rate Variability: Quantification of Vagal Activity in Toddlers and Adults in Long-Term ECG. Sensors. 2020;20(20):5959. [PMID 33096844](https://pubmed.ncbi.nlm.nih.gov/33096844/), DOI 10.3390/s20205959. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Sprawdzenie źródeł: 24 i 30.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
