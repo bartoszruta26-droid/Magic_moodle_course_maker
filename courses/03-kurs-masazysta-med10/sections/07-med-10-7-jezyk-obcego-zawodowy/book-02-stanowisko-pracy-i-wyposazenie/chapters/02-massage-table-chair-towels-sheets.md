@@ -182,6 +182,23 @@ W języku zawodowym *inventory* może oznaczać spis przedmiotów lub stan zapas
 
 **Warsztat:** przygotuj dwujęzyczny raport trzech fikcyjnych rekordów: pozycja w wykazie, zgłoszony brak zapasu oraz niepotwierdzona rozbieżność. Partner sprawdza poprawność statusów i odróżnienie liczby pojedynczej od mnogiej. Zakończ pytaniem: *Could you confirm the quantity in the record?* Nie zamawiamy materiałów, nie prowadzimy rzeczywistego spisu ani nie stosujemy preparatów. H5P pozostaje powiązany.
 
+## 11. Pracownia tłumaczenia materiałów zużywalnych i oznaczeń przeznaczenia
+
+Cambridge Dictionary [21–23] rozróżnia *consumables* (materiały zużywalne), *disposable* (przeznaczony do wyrzucenia po użyciu) i *reusable* (wielokrotnego użytku). W języku zawodowym opis kategorii produktu nie jest samodzielną instrukcją jego użycia. Nie należy utożsamiać materiału zużywalnego z jednorazowym, ani przyjmować, że określenie *reusable* potwierdza przygotowanie danej sztuki do ponownego użycia. Decyduje dokumentacja i właściwy zakres obowiązków. Ćwiczenie dotyczy rozumienia etykiet, nie procedury higienicznej.
+
+| English | Polski | Przykład autorski |
+|---|---|---|
+| consumable item | materiał zużywalny | The consumable item is listed separately. |
+| disposable cover | pokrycie jednorazowe | This cover is labelled disposable. |
+| reusable textile | tekstylny wyrób wielokrotnego użytku | The textile is described as reusable. |
+| single-use item | przedmiot jednorazowego użytku | Check the label for the stated designation. |
+| unused item | nieużywany przedmiot | The record describes it as unused. |
+| status unknown | nieznany stan | The item's status is unknown. |
+
+**Karty EQ49–54:** *consumable* nie zawsze znaczy jednorazowy; *disposable* nie oznacza już wyrzucony; *reusable* nie potwierdza zakończonego przygotowania; *single-use* opisuje przeznaczenie, a nie aktualną historię egzemplarza; *unused* nie świadczy automatycznie o spełnieniu wymagań; *unknown* nie oznacza pozytywnego wyniku.
+
+**Warsztat:** przygotuj dwujęzyczny opis trzech fikcyjnych pozycji w wykazie materiałów. Podaj kategorię, treść etykiety, źródło i brakującą informację. Zakończ uprzejmym pytaniem: *Could you clarify the stated designation?* Nie stosuj, nie przetwarzaj ani nie klasyfikuj rzeczywistych materiałów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. HSE. [Provision and Use of Work Equipment Regulations 1998 — overview](https://www.hse.gov.uk/work-equipment-machinery/puwer-overview.htm). EN, odczyt 30.12.2026.
@@ -213,5 +230,9 @@ Dialog, tabela i ćwiczenia autorskie; recenzja językowa i BHP pozostają otwar
 18. Cambridge Dictionary. [Inventory](https://dictionary.cambridge.org/dictionary/english/inventory).
 19. Cambridge Dictionary. [Stock](https://dictionary.cambridge.org/dictionary/english/stock).
 20. Cambridge Dictionary. [Supplies](https://dictionary.cambridge.org/dictionary/english/supplies). EN, odczyt 30.12.2026. Znaczenia kontekstowe w parafrazie polskiej, przykłady własne.
+
+21. Cambridge Dictionary. [Consumable](https://dictionary.cambridge.org/dictionary/english/consumable).
+22. Cambridge Dictionary. [Disposable](https://dictionary.cambridge.org/dictionary/english/disposable).
+23. Cambridge Dictionary. [Reusable](https://dictionary.cambridge.org/dictionary/english/reusable?q=Reusable). EN, odczyt 31.12.2026. Znaczenia kontekstowe w parafrazie polskiej, przykłady własne.
 
 <!-- subch-v2 -->
