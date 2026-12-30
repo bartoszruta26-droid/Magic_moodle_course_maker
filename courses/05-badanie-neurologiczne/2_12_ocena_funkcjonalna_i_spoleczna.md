@@ -1300,6 +1300,22 @@ Wybierz osobę z wybranym zaburzeniem neurologicznym lub przygotowany opis przyp
 
 ---
 
+## 32.1. Pracownia perspektyw funkcjonalnych: samoopis i relacja osoby wspierającej
+
+Reimer i wsp. [18] przeanalizowali 15 badań dotyczących zgodności wyników zgłaszanych przez osoby po udarze z ocenami osób odpowiadających w ich imieniu. Autorzy odnotowali zróżnicowanie miar zgodności zależnie od właściwości narzędzia i domeny funkcjonowania. Wyniki w zakresie komunikacji oraz domen psychologicznych były bardziej zmienne niż w zakresie wielu obserwowalnych aspektów funkcji fizycznej. Relacja osoby bliskiej jest osobnym źródłem danych. Nie wolno przypisywać osoby jej własnych wypowiedzi, których faktycznie nie sformułowała, ani uznawać zastępczej odpowiedzi za dowód braku zdolności decyzyjnej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FS1 | Piętnaście badań nazwano piętnastoma uczestnikami. | Rozróżnij poziom syntezy i próbę badawczą. |
+| FS2 | Zgodność opisu funkcji fizycznej przypisano każdej domenie. | Zachowaj konkretną cechę i rodzaj narzędzia. |
+| FS3 | Relację osoby wspierającej wpisano jako samoopis. | Oznacz odrębne źródło. |
+| FS4 | Niezgodność uznano za dowód nieuczciwości. | Opisz różnicę i kontekst bez przypisywania intencji. |
+| FS5 | Nieudany kontakt w jednej formie uznano za brak możliwości wypowiedzi. | Zachowaj status i nie wyciągaj wniosków o kompetencjach. |
+| FS6 | Wynik syntetycznej karty nazwano formalnym orzeczeniem. | Odróżnij ćwiczenie od procesu klinicznego i prawnego. |
+
+Przygotuj dla fikcyjnej historii dwie metryki tego samego opisanego działania, rozdzielając autora informacji, okres odniesienia, środowisko i status. W pięciu modelowych parach wpisów trzy są zgodne; 3/5 = 60% opisuje jedynie zgodność w tej sztucznej próbce. Nie oceniamy funkcjonowania uczestników, nie kopiujemy skal ani nie podejmujemy decyzji dotyczących opieki. Zachowujemy istniejący H5P.
+
+
 ## 33. Bibliografia i źródła
 
 Poniższe pozycje stanowią podstawę merytoryczną rozdziału. Przed wykorzystaniem konkretnego formularza, skali lub algorytmu punktacji należy sprawdzić aktualną wersję, warunki licencji, adaptację językową i instrukcję stosowania.
@@ -1322,6 +1338,8 @@ Poniższe pozycje stanowią podstawę merytoryczną rozdziału. Przed wykorzysta
 16. Australian Government, Department of Health, Disability and Ageing. National Aged Care Mandatory Quality Indicator Program Manual 4.0, Part A. 2026. Załącznik dotyczący Barthel Index i zasad oceny wykonania: https://www.health.gov.au/sites/default/files/2026-10/national-aged-care-quality-indicator-program-manual-part-a.pdf
 
 17. WHO. Measuring Health and Disability: Manual for WHO Disability Assessment Schedule 2.0. Geneva: WHO; 2010. https://iris.who.int/bitstream/handle/10665/43974/9789241547598_eng.pdf#page=24 [dostęp 26.12.2026].
+
+18. Reimer C, Ali-Thompson S, Althawadi R i wsp. Reliability of proxy reports on patient reported outcomes measures in stroke: an updated systematic review. J Stroke Cerebrovasc Dis. 2024;33(6):107700. [PMID 38570060](https://pubmed.ncbi.nlm.nih.gov/38570060/), doi:10.1016/j.jstrokecerebrovasdis.2024.107700. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 ### Zasady korzystania ze źródeł
 
