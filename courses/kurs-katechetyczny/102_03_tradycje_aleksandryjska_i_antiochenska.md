@@ -75,6 +75,21 @@ Kanony 27–28 CCEO [5] rozróżniają wspólnotę wiernych zjednoczoną przez h
 **Warsztat:** przygotuj cztery osobne pola katalogowe: nazwa wspólnoty, tradycja, miejsce historyczne, właściwe źródło. Nie wypełniaj pola przynależności osoby domysłem. Oceniana jest zgodność terminologii ze źródłem, nie przekonania kursanta. H5P pozostaje powiązany.
 
 
+## 9. Pracownia E. Zachowanie dziedzictwa własnego Kościoła
+
+W *Orientalium Ecclesiarum* 5–6 [7] Sobór Watykański II podkreśla wartość duchowego i kościelnego dziedzictwa Wschodu dla całego Kościoła oraz potrzebę zachowywania własnej dyscypliny i pogłębiania znajomości tradycji. Obejmuje to również właściwą edukację osób, których zadania wiążą się z częstymi kontaktami z Kościołami Wschodnimi. W praktyce katechetycznej nie należy traktować liturgicznej różnorodności jako braku jedności ani narzucać form jednego obrządku jako miary innych. Wykład dotyczący historii nie zastępuje znajomości aktualnego prawa poszczególnych Kościołów.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| TA13 | Tradycję aleksandryjską opisano jako odstępstwo od form łacińskich. | Rozpoznaj odrębne dziedzictwo historyczne i liturgiczne. |
+| TA14 | Nazwę dziedzictwa antiocheńskiego uznano za pełny opis każdej wspólnoty. | Ustal konkretny Kościół i właściwe źródło. |
+| TA15 | Prowadzący ujednolica nazwy w celu uproszczenia lekcji. | Zachowaj różnice terminologiczne i objaśnij je. |
+| TA16 | Zgodę na poznawanie tradycji nazwano zgodą na zmianę przynależności. | Odróżnij edukację od skutku kanonicznego. |
+| TA17 | Zachowanie tradycji przedstawiono jako odmowę szacunku dla innych. | Rozróżnij własną tożsamość i życzliwe poznawanie innych. |
+| TA18 | Tekst soborowy zastępuje szczegółowe przepisy danej wspólnoty. | Sprawdź odrębne aktualne źródła i kompetencje. |
+
+**Warsztat:** przygotuj dwie karty edukacyjne z opisem dziedzictwa, źródłem i zakresem informacji. Wskaż jawnie nieustalone elementy. Nie formułuj indywidualnych zezwoleń sakramentalnych ani orzeczeń o przynależności osoby. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja generalna, 16 grudnia 2026](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), PL.
@@ -84,5 +99,7 @@ Kanony 27–28 CCEO [5] rozróżniają wspólnotę wiernych zjednoczoną przez h
 
 5. Jan Paweł II. [Codex Canonum Ecclesiarum Orientalium, kan. 27–28](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, 1990. Autorska parafraza; odczyt 30.12.2026.
 6. Benedykt XVI. [Ecclesia in Medio Oriente](https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20120914_ecclesia-in-medio-oriente.html), EN, 2012; odczyt 30.12.2026.
+
+7. Sobór Watykański II. [Orientalium Ecclesiarum, 5–6](https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_lt.html), LA; [wersja EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html), 1964, odczyt 30.12.2026. Parafraza autorska.
 
 Odczyt wszystkich 30.12.2026. Odsyłacze bez reprodukcji dokumentów. Tekst i zadania autorskie; porównanie z oryginalnym programem, recenzja i Moodle otwarte.
