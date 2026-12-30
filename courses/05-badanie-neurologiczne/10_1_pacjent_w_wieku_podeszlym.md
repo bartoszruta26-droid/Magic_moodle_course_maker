@@ -1095,6 +1095,27 @@ Najważniejsze zasady:
 9. Skale są narzędziami pomocniczymi, a nie substytutem rozumowania klinicznego.
 10. Celem opieki jest nie tylko rozpoznanie choroby, ale również ochrona bezpieczeństwa, autonomii, sprawności i jakości życia.
 
+### Pracownia informacji o stanie wyjściowym: źródło, czas i zakres
+
+W badaniu jakościowym [Emergency Clinicians' Perceptions of Communication Tools to Establish the Mental Baseline of Older Adults][33] przeprowadzono wywiady z 22 pracownikami opieki ratunkowej (12 lekarzami i 10 przedstawicielami zaawansowanej praktyki klinicznej). Uczestnicy omawiali uzyskiwanie informacji o wcześniejszej sprawności poznawczej i codziennym funkcjonowaniu z dokumentacji, od bliskich i personelu przekazującego pacjenta. To opis doświadczeń oraz postrzeganej użyteczności narzędzi, nie próba wykazująca trafność rozpoznawania przy pomocy filmu ani dowód skuteczności konkretnej aplikacji.
+
+#### Symulacja na fikcyjnej dokumentacji
+
+W zespole oznacz osobno: osobę i źródło relacji, datę obserwacji, zwykłe umiejętności oraz charakter aktualnej zmiany. Porównaj tylko informacje o tym samym obszarze funkcjonowania. Nie zamieniaj braku opisu w stwierdzenie prawidłowości. Dwie zgodne relacje mogą pochodzić z tej samej notatki; sama ich liczba nie gwarantuje niezależności.
+
+| Karta | Materiał ćwiczeniowy | Modelowa korekta |
+|---|---|---|
+| G01 | Opis sprzed roku przedstawiono jako wczorajszy stan. | Odnotować datę i niepewność aktualności. |
+| G02 | Bliski zna zwykły sposób komunikowania się, lecz nie widział ostatniego pogorszenia. | Oddzielić wiedzę o stanie wyjściowym od aktualnej obserwacji. |
+| G03 | Dokument mówi o samodzielności przy posiłkach; nie opisuje poruszania się. | Nie przenosić informacji na inną dziedzinę. |
+| G04 | Dwie relacje są sprzeczne. | Zachować obie wraz z ich pochodzeniem. |
+| G05 | W fikcyjnej sytuacji brakuje informacji od bliskich. | Nie opóźniać oceny zgłoszonej ostrej zmiany; zaznaczyć lukę. |
+| G06 | Uczestnik proponuje nagrywać prawdziwych pacjentów do ćwiczenia. | Zastosować wyłącznie fikcyjne materiały; chronić prywatność. |
+
+Ocenie podlega precyzja metryczki, nie rozpoznanie choroby. Wykorzystaj zachowane H5P o stanie wyjściowym; ćwiczenie nie zawiera danych żadnej rzeczywistej osoby ani dodatkowych zaleceń klinicznych.
+
+[33]: https://pubmed.ncbi.nlm.nih.gov/35103191/
+
 ## 26. Bibliografia i źródła
 
 Poniższe źródła dobrano z uwzględnieniem wytycznych organizacji międzynarodowych, instytucji publicznych, konsensusów naukowych i publikacji recenzowanych. Zalecenia zagraniczne służą jako materiał naukowy i dydaktyczny; nie zastępują polskich przepisów, lokalnych procedur ani indywidualnej decyzji klinicznej.
