@@ -136,6 +136,21 @@ Pakiet WHO dotyczący środowiskowych usług docierających do osób potrzebują
 
 W fikcyjnym modelu 20 kart zawiera 15 potwierdzeń otrzymania informacji i 12 potwierdzeń kontaktu, dziewięć oba. Oba: 45%; tylko informacja: sześć; tylko kontakt: trzy; żadne: dwie. Wpisz odrębne pola informacji, dostępu i faktycznie zrealizowanego świadczenia. Żaden wynik nie mierzy jakości życia ani skuteczności terapii. H5P pozostaje powiązany.
 
+### Stacja K. Pomoc kryzysowa, dostępność i prawa osoby
+
+WHO [11] opisuje organizację usług wspierających osoby doświadczające ostrego kryzysu psychicznego z poszanowaniem ich praw, godności i zdolności prawnej. Publikacja przedstawia modele pomocy oraz kierunek rozwoju usług, nie nadaje kompetencji absolwentom kursu naturopatii do prowadzenia interwencji klinicznych. Pomoc organizacyjna może polegać na przekazaniu sprawdzonej informacji o właściwym miejscu wsparcia, z uwzględnieniem potrzeby dostępnej komunikacji i prywatności. Nie należy wymuszać opowiadania o traumie, obiecywać samodzielnego rozwiązania problemu ani używać materiału jako alternatywy dla pomocy specjalistycznej. W bezpośrednim zagrożeniu zdrowia lub życia należy niezwłocznie wezwać 112.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PY25 | Ogłoszenie określa wsparcie jako dostępne tylko po ujawnieniu prywatnej historii. | Zaproponować neutralną informację bez wymogu osobistych wyznań. |
+| PY26 | Pomoc organizacyjną nazwano leczeniem kryzysu. | Rozdziel informację o dostępie i świadczenie kliniczne. |
+| PY27 | Wygodę organizatora postawiono ponad bezpieczeństwem osoby. | Priorytetem są bezpieczeństwo i prawa osoby. |
+| PY28 | Niepotwierdzoną dostępność usługi przedstawiono jako rezerwację. | Zapisz status niepotwierdzony. |
+| PY29 | Zagraniczny opis modelu uznano za przepis obowiązujący w Polsce. | Potrzebna odrębna weryfikacja prawna. |
+| PY30 | W sytuacji bezpośredniego zagrożenia proponuje się czekać na kurs. | Natychmiast wezwać odpowiednią pomoc. |
+
+Zredaguj dwa fikcyjne ogłoszenia: informujące o pomocy ogólnej i o drodze uzyskania pilnego wsparcia. Sprawdź, czy treść nie obiecuje niepotwierdzonego kontaktu, nie stygmatyzuje i nie uzależnia pomocy od przekonań. Nie kontaktujemy się z rzeczywistymi osobami, nie przeprowadzamy interwencji i nie sporządzamy ocen psychologicznych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Brief structured psychological treatment for adults with depression. https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/depression/brief-structured-psychological-treatment
@@ -152,5 +167,7 @@ W fikcyjnym modelu 20 kart zawiera 15 potwierdzeń otrzymania informacji i 12 po
 9. Pacjent.gov.pl. [Leczenie ambulatoryjne dorosłych](https://pacjent.gov.pl/leczenie-ambulatoryjne-doroslych) i [pomoc psychiatryczna i leczenie uzależnień](https://pacjent.gov.pl/pomoc-psychiatryczna-i-leczenie-uzaleznien), PL, odczyt 29.12.2026. Informację dotyczącą zapowiedzianych zmian sprawdzono także w [5]. Przed wykorzystaniem sprawdzić aktualną organizację usług.
 
 10. WHO. [Community outreach mental health services: Promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025806), 2021, EN, odczyt 30.12.2026. Odsyłacz do organizacji usług; autorskie przykłady, bez reprodukcji dokumentu.
+
+11. WHO. [Mental health crisis services: promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025721), 2021, EN, odczyt 30.12.2026. Odsyłacz do organizacji usług, przykłady własne.
 
 Źródła sprawdzono 24, 29 i 30.12.2026. Cel rozbudowy 2500–3500 słów. Opracowanie czteroletniego kursu, wymagające niezależnej recenzji psychologiczno-klinicznej i próbnego importu Moodle.
