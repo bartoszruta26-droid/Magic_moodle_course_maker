@@ -1408,3 +1408,21 @@ Modelowy zapis: o 8:00 świadek rozmawiał z osobą bez zauważonych nieprawidł
 
 13. [Pacjent.gov.pl – Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar), PL.
 14. [American Stroke Association – Hemorrhagic Stroke](https://www.stroke.org/en/about-stroke/types-of-stroke/hemorrhagic-strokes-bleeds), EN. Publiczne źródła odczytano 27.12.2026, bez powielania grafik; numer ratunkowy w Polsce 112/999, nie amerykański 911.
+
+
+## 29. Warsztat — obserwacja odległa a wielowymiarowy wynik funkcjonalny
+
+W pracy [15] analizowano relację pomiędzy klasyfikacją wyniku na podstawie zmodyfikowanej skali Rankina a samoopisem mobilności, funkcji poznawczych oraz satysfakcji z udziału w życiu społecznym po krwotoku śródmózgowym lub podpajęczynówkowym. Autorzy dysponowali danymi 114 osób po miesiącu, 62 po trzech i 58 po dwunastu miesiącach. Po miesiącu związek klasyfikacji z mobilnością wyrażony polem pod krzywą ROC (AUC 0,957) był większy niż dla ogólnych trudności poznawczych (0,819). Wynik grupowy nie pozwala zastąpić indywidualnej relacji oceną mobilności ani interpretować klasyfikacji jako wyłącznej miary dobrostanu. Nie stosujemy skal samodzielnie do podejmowania decyzji klinicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KH7 | Powrót możliwości poruszania się nazwano pełnym odzyskaniem jakości życia. | Zachowaj osobno obszary wyniku. |
+| KH8 | AUC 0,957 uznano za odsetek odzyskanej sprawności. | To miara rozróżniania kategorii w analizie. |
+| KH9 | Brak odległego wpisu oznacza brak trudności poznawczych. | Oznacz brak danych. |
+| KH10 | 58/114 potraktowano jako odsetek osób, które przeżyły. | To stosunek liczebności dostępnych obserwacji, nie wynik przeżycia. |
+| KH11 | Opis opiekuna wpisano jako samoopis. | Zachowaj pochodzenie relacji. |
+| KH12 | W razie rzeczywistej nagłej zmiany neurologicznej zaplanowano ankietę kontrolną. | Natychmiast wezwać 112/999, nie czekać na ocenę. |
+
+**Ćwiczenie:** w fikcyjnych 20 rekordach 16 ma opis mobilności, 12 opis udziału społecznego, 10 oba. Oba: 50%; tylko mobilność: sześć; tylko udział: dwie; żadne: dwie. Wnioski dotyczą wyłącznie dokumentacji. Nie badamy osób, nie prognozujemy powrotu do zdrowia i nie zmieniamy leczenia. H5P pozostaje powiązany.
+
+15. Dichotomous "Good Outcome" Indicates Mobility More Than Cognitive or Social Quality of Life. [PMID 25978337](https://pubmed.ncbi.nlm.nih.gov/25978337/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
