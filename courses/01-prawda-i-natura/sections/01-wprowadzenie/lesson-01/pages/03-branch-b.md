@@ -81,6 +81,21 @@ W podręczniku [OpenStax, Introduction to Philosophy, §5.5](https://openstax.or
 
 **Warsztat:** wybierz B19 i B20. Rozpisz przesłanki i wniosek, podaj alternatywę lub brakującą rację. Następnie zaproponuj krótką odpowiedź, która przyznaje rozmówcy możliwość korekty bez oskarżeń. Nie zmieniamy konfiguracji lekcji ani punktacji; dotychczasowe H5P pozostaje powiązane.
 
+## Dodatkowy wybór F: źródło pierwotne i kontekst wypowiedzi
+
+Podręcznik [OpenStax, Introduction to Philosophy, §2.4](https://openstax.org/books/introduction-philosophy/pages/2-4-gathering-information-evaluating-sources-and-understanding-evidence) przedstawia metodę krytycznego sprawdzania informacji, która zachęca między innymi do zbadania pochodzenia źródła i odnalezienia pierwotnego kontekstu twierdzenia. Wiarygodność autora nie przesądza o poprawności każdego streszczenia jego wypowiedzi; osobne znaczenie mają dokładność przytoczenia i zakres argumentu.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| B25 | Przypis prowadzi do tekstu, w którym nie ma cytowanej tezy. | Oznacz brak potwierdzenia. |
+| B26 | Pominięto zdanie warunkowe poprzedzające cytat. | Przywróć kontekst i zakres. |
+| B27 | Dwie strony powtarzają jeden tekst. | Nie licz kopii jako niezależnych źródeł. |
+| B28 | Wersję roboczą uznano za dokument zatwierdzony. | Sprawdź datę i status. |
+| B29 | Wniosek autora przypisano osobie, która go tylko omawia. | Rozdziel autora twierdzenia i komentatora. |
+| B30 | Brak odnalezionego źródła nazwano dowodem kłamstwa. | Zapisz niewiadomą bez oceny intencji. |
+
+**Warsztat:** przeanalizuj fikcyjny cytat „Plan będzie dostępny” z pominiętym warunkiem „jeżeli zakończy się sprawdzenie”. Odtwórz zakres zdania i sporządź dwa zapisy: jeden o twierdzeniu źródłowym, drugi o aktualnym statusie weryfikacji. Nie zmieniaj logiki ani punktacji lekcji. Dotychczasowy H5P pozostaje powiązany. Źródło EN, odczyt 30.12.2026; parafraza i ćwiczenia autorskie.
+
 W projekcie lekcji przewidziano powrót do pytania lub przejście dalej. Skorzystaj z przycisków dostępnych po wdrożeniu. Nie zmieniono zasad oceniania; ich rzeczywiste działanie wymaga pilotażu Moodle.
 
 Źródła odczytano 27.12.2026, 28.12.2026 i 29.12.2026 (Arystoteles, Metafizyka IV), EN; odsyłacze bez reprodukcji tekstów. Arystoteles, De interpretatione 6–7, wersje EN i grecka, odczyt 29.12.2026.
