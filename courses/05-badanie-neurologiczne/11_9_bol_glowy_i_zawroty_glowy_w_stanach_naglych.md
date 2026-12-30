@@ -1278,3 +1278,20 @@ Zajęcia dotyczą tylko analizy fikcyjnych zapisów, nie wykonywania prób przed
 **Stacja 1:** dla kart A–C uzupełnij oddzielne rubryki: początek, największe nasilenie, czas kontaktu, źródło i nieustalony element. W B różnica wynosi 3 minuty; nie stanowi samodzielnego rozpoznania. **Stacja 2:** dla D–F zaproponuj neutralne przekazanie niepewności bez samodzielnego wykonywania testów. W realnej nagłej sytuacji 112/999 ([Pacjent.gov.pl](https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko)); nie opóźniaj pomocy dla formularza.
 
 [H5P: cztery pola chronologii](h5p/11_09_poczatek_szczyt_zapis_alarm.h5p) — abstrakcyjna infografika, hotspoty, porównanie obrazów, autorski GIF i trzy zadania. Tekstowa alternatywa w tabeli. Publiczne źródła PL/EN sprawdzone 27.12.2026; bez reprodukcji dokumentów. Recenzja kliniczna i testy Moodle otwarte.
+
+## 33. Pracownia języka relacji i chronologii zawrotów
+
+Badanie przekrojowe z dwóch miejskich oddziałów ratunkowych [21] analizowało, jak osoby opisywały zawroty przy różnych formach pytań. Spośród 1342 osób objętych wstępną kwalifikacją 872 spełniały opisowy warunek dotyczący występowania zawrotów lub wcześniejszych dolegliwości. Autorzy odnotowali, że 62% wybrało więcej niż jeden rodzaj opisu przy możliwości wielu odpowiedzi. Przy ponownym wyborze pojedynczego określenia około sześć minut później 52% wybrało inną odpowiedź. Informacje o czasie trwania i wyzwalaczach były bardziej powtarzalne. Wynik nie oznacza, że relacja osoby jest niewiarygodna w całości; sposób pytania wpływa na formę uzyskiwanej informacji. Nie wykorzystujemy opisów jako samodzielnych kryteriów rozpoznania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BG1 | Jedno określenie zawrotów uznano za rozpoznanie. | Rozdziel opis i diagnozę. |
+| BG2 | Zmianę słowa uznano za zmianę rzeczywistego stanu. | Sprawdź sposób zadania pytania i czas. |
+| BG3 | Wielokrotny wybór zinterpretowano jako błędną odpowiedź. | Uwzględnij możliwość kilku równoczesnych odczuć. |
+| BG4 | Czas zgłoszenia przypisano początkowi objawu. | Zachowaj oba znaczniki. |
+| BG5 | Niejasny wyzwalacz dopisano z domysłu. | Zapisz nieustaloną informację. |
+| BG6 | Nagłe ciężkie objawy mają czekać na dalszą ankietę. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj neutralne przekazanie dwóch fikcyjnych relacji z różnymi określeniami objawu. Wskaż informacje o chronologii, zakres zgodności i elementy nieustalone. Nie wykonuj prób przedsionkowych ani nie prowokuj dolegliwości. H5P pozostaje powiązany.
+
+21. Imprecision in patient reports of dizziness symptom quality: a cross-sectional study conducted in an acute care setting. [PMID 17976352](https://pubmed.ncbi.nlm.nih.gov/17976352/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny. Niezależna recenzja kliniczna otwarta.
