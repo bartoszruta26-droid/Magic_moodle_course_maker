@@ -125,6 +125,23 @@ Miranda i wsp. [6] porównali informacje o dolegliwościach mięśniowo-szkielet
 
 **Źródło [6]:** Miranda H, Gold JE, Gore R, Punnett L. Recall of prior musculoskeletal pain. Scand J Work Environ Health. 2006;32(4):294–299. [PMID 16932827](https://pubmed.ncbi.nlm.nih.gov/16932827/), DOI 10.5271/sjweh.1013. EN, abstrakt odczytano 30.12.2026.
 
+## Stacja J. Trzy źródła historii zdrowotnej
+
+Weiskopf i wsp. [7] porównali trzy sposoby pozyskania danych dotyczących pięciu rozpoznań związanych z opieką kardiologiczną: ustrukturyzowaną listę problemów w elektronicznej dokumentacji, ręczną analizę dokumentacji oraz informacje samoopisowe. Dwa ostatnie źródła zawierały więcej rozpoznań niż sama lista problemów, jednak zakres ich informacji nie był jednakowy. Nie należy traktować liczby wpisów jako samodzielnej miary ich trafności. Brak etykiety w systemie nie dowodzi nieobecności choroby, a relacja osoby wymaga zachowania własnego statusu i źródła. Nie dokonujemy korekt rzeczywistych dokumentów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| HP43 | Listę problemów uznano za całość dokumentacji. | Rozpoznaj odrębne źródła. |
+| HP44 | Liczniejszy zbiór wpisów nazwano w pełni trafnym. | Kompletność i poprawność to odrębne cechy. |
+| HP45 | Ręczne odczytanie starej notatki nazwano bieżącym wywiadem. | Zachowaj datę i sposób pozyskania. |
+| HP46 | Samoopis przypisano rozpoznaniu potwierdzonemu przez lekarza. | Oznacz charakter informacji. |
+| HP47 | Pięć analizowanych rozpoznań uznano za całą internistykę. | Wskaż ograniczenia projektu. |
+| HP48 | Rozbieżność z listą problemów ma opóźniać pilną pomoc. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj trzy modelowe tabele dotyczące jednego fikcyjnego zdarzenia. W każdym polu zaznacz obecność, wyraźne zaprzeczenie albo nieustalony status. W zestawie 12 pól osiem odnotowano w źródle A, dziewięć w źródle B, siedem w obu. Oba: 58,3%; tylko A: jedno; tylko B: dwa; żadne: dwie. Miary dotyczą kompletności, nie zgodności wartości ani trafności klinicznej. Wskaż, które kwestie wymagają właściwego wyjaśnienia. H5P pozostaje powiązany.
+
+**Źródło [7]:** Weiskopf NG, Cohen AM, Hannan J, Jarmon T, Dorr DA. Towards augmenting structured EHR data: a comparison of manual chart review and patient self-report. AMIA Annu Symp Proc. 2019;2019:903–912. [PMID 32308887](https://pubmed.ncbi.nlm.nih.gov/32308887/). EN, abstrakt odczytano 30.12.2026.
+
 ## H5P i rubryka
 
 [Historia obecnej choroby — cztery pola](historia.h5p): klikalna infografika, cztery etapy wyboru, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: HP1–HP6 i stanowiska powyżej. Pakiet content-only wymaga weryfikacji bibliotek, pilotażu i testów dostępności Moodle.
