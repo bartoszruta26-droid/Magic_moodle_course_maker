@@ -129,6 +129,21 @@ Huisman i wsp. [7] analizowali informacje kierowane do pacjentów na stronach po
 
 **Ćwiczenie:** przygotuj neutralne objaśnienie dwóch fikcyjnych materiałów, w których słowo „remisja” ma wyraźnie odmienne zakresy. Zaznacz, że pytania o aktualny stan osoby należy skierować do właściwego zespołu. Nie ustalaj przyczyny objawów, nie proponuj leczenia ani odstawienia leków. H5P pozostaje powiązany.
 
+## Pracownia języka objawów i sposobu zbierania informacji
+
+W badaniu 45 osób skierowanych z podstawowej opieki zdrowotnej na badanie w kierunku H. pylori [8] analizowano zrozumienie terminów użytych w kwestionariuszu dotyczącym objawów przewodu pokarmowego. Dziewiętnaście osób (42%) poprawnie opisało wszystkie badane pojęcia, natomiast 17 (38%) nieprawidłowo wyjaśniło jedno. Autorzy odnotowali też różnice ocen nasilenia uzyskanych z rozmowy i formularza. Wynik pokazuje, że sposób pozyskania danych i znaczenie słów mogą wpływać na zapis. Nie jest to ocena wiarygodności osób ani potwierdzenie rozpoznania z samego kwestionariusza.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GH19 | 42% rozumiejących wszystkie pojęcia nazwano 42% osób zdrowych. | To odrębne właściwości. |
+| GH20 | Termin medyczny ma zastąpić opis osoby. | Zapisz opis i ewentualne wyjaśnienie. |
+| GH21 | Wynik formularza i rozmowy bez kontekstu uśredniono. | Zachowaj źródło i metodę. |
+| GH22 | Zrozumienie jednego pojęcia uznano za znajomość wszystkich. | Sprawdź zakres informacji. |
+| GH23 | Niejasne słowo zinterpretowano jako celowe wprowadzanie w błąd. | Nie przypisuj intencji. |
+| GH24 | Nagłe ciężkie pogorszenie ma czekać na uzupełnienie słownika. | Natychmiast wezwać właściwą pomoc. |
+
+**Ćwiczenie:** przygotuj dwa zdania modelowe: jedno przytaczające zgłoszoną dolegliwość, drugie zaznaczające, że znaczenie użytego słowa wymaga objaśnienia. Uczestnik nie dobiera diety, interwencji ani leków i nie diagnozuje osób. H5P pozostaje powiązany.
+
 ## 9. Źródła
 
 1. American Gastroenterological Association. C. diff infection: What patients with IBD should know [Internet]. 2026 [cyt. 24 XII 2026]. Dostępne: https://patient.gastro.org/c-diff-what-patients-with-ibd-should-know/
@@ -141,5 +156,7 @@ Huisman i wsp. [7] analizowali informacje kierowane do pacjentów na stronach po
 6. Concordance and Discordance Between Patient-reported Remission, Patient-reported Outcomes, and Physician Global Assessment. [PMID 36179129](https://pubmed.ncbi.nlm.nih.gov/36179129/). EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji skal.
 
 7. Huisman D, Burrows T, Sweeney L, Bannister K, Moss-Morris R. 'Symptom-free' when inflammatory bowel disease is in remission: Expectations raised by online resources. Patient Educ Couns. 2024;119:108034. [PMID 37952400](https://pubmed.ncbi.nlm.nih.gov/37952400/), DOI 10.1016/j.pec.2023.108034. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
+
+8. Evaluation of a gastrointestinal symptoms questionnaire. [PMID 16927133](https://pubmed.ncbi.nlm.nih.gov/16927133/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
 
 Status: rozbudowane opracowanie praktyczne podrozdziału 55.1. Do niezależnej recenzji klinicznej i próbnego importu Moodle.
