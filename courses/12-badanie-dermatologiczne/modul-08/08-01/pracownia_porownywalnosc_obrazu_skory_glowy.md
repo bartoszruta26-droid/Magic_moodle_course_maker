@@ -123,6 +123,21 @@ Birch i wsp. [6] analizowali 377 kobiet zgłaszających się do poradni dermatol
 
 **Ćwiczenie:** dwie fikcyjne serie A: 2, 4, 6 i B: 4, 6, 8 mają średnie 4 i 6, ale wspólne wartości 4 i 6. Z pojedynczej wartości 4 nie można bez dodatkowych informacji odtworzyć grupy. To abstrakcyjne dane, nie wartości kliniczne. H5P pozostaje powiązany.
 
+## 10. Stacja H — obszar obrazu i jednostka pomiaru
+
+Anaba i Sani [7] przeprowadziły przekrojowe badanie 401 kobiet w Nigerii. Porównywały gęstość włosów, ich średnicę i liczbę włosów przypadających na jednostkę włosowo-łojową w określonych obszarach skóry głowy. Wykazały różnice parametrów zależne od badanego obszaru i kategorii klinicznej w tym zbiorze. Gęstość odniesiona do powierzchni nie jest miarą średnicy ani liczbą struktur w jednostce włosowo-łojowej. Badanie przekrojowe porównujące grupy nie pozwala odtworzyć tempa zmian u konkretnej osoby. Nie wykorzystujemy podanych wartości jako uniwersalnych norm, kryteriów rozpoznania ani wskazań do leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SG37 | Dwa obszary opisano bez oznaczenia lokalizacji. | Oznacz ograniczenie porównania. |
+| SG38 | Gęstość na jednostkę powierzchni utożsamiono z liczbą struktur na jednostkę włosowo-łojową. | Zachowaj mianownik każdej miary. |
+| SG39 | Średnicę zapisano w jednostkach gęstości. | Skoryguj metrykę. |
+| SG40 | Przekrojowe porównanie grup nazwano obserwacją zmian jednej osoby. | Rozdziel projekt przekrojowy i obserwację podłużną. |
+| SG41 | Wynik badania jednej populacji uznano za normę każdego człowieka. | Zapisz zakres próby. |
+| SG42 | Zadanie wymaga zdjęć skóry głowy uczestników. | Użyj abstrakcyjnych figur. |
+
+**Ćwiczenie:** dwie modelowe figury o powierzchni 2 i 4 umownych jednostek zawierają odpowiednio 10 i 20 znaczników. W obu gęstość wynosi 5 na jednostkę powierzchni. Równa gęstość nie przesądza o geometrii znaczników. Dane nie przedstawiają włosów ani wartości klinicznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Comparison Between Trichoscopic and Histopathological Evaluations of Hair Parameters. [PMID 35592733](https://pubmed.ncbi.nlm.nih.gov/35592733/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; przykłady i grafiki fikcyjne. Recenzja kliniczna otwarta.
@@ -136,3 +151,5 @@ Birch i wsp. [6] analizowali 377 kobiet zgłaszających się do poradni dermatol
 5. İritaş SY, Özcan D. The Value of Trichoscopy in the Follow-up of Treatment Response in Patients With Androgenetic Alopecia. Dermatol Pract Concept. 2024;14(1). [PMID 38048259](https://pubmed.ncbi.nlm.nih.gov/38048259/), DOI 10.5826/dpc.1401a1. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne. Recenzja otwarta.
 
 6. Birch MP, Messenger JF, Messenger AG. Hair density, hair diameter and the prevalence of female pattern hair loss. Br J Dermatol. 2001;144(2):297–304. [PMID 11251562](https://pubmed.ncbi.nlm.nih.gov/11251562/), DOI 10.1046/j.1365-2133.2001.04018.x. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+7. Anaba EL, Sani H. A Comparative Cross-Sectional Study of Hair Density and Hair Shaft Diameter of Different Severities of Anterior Scalp Marginal Traction Alopecia in Women. Skin Appendage Disord. 2025;11(3):207–214. [PMID 40475102](https://pubmed.ncbi.nlm.nih.gov/40475102/), DOI 10.1159/000543221. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
