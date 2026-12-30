@@ -116,6 +116,21 @@ Hangaard i wsp. [6] w przeglądzie zakresowym 73 publikacji porządkowali potenc
 
 **Warsztat:** porównaj 36+15+13+10+8=82 z 73 publikacjami. Różnica dziewięciu nie oznacza dziewięciu błędnie rozpoznanych osób. W fikcyjnym rejestrze 12 dokumentów, w którym pięć ma brak oceny jakości, cztery niejasny etap badania, a trzy oba braki, co najmniej jeden z tych braków występuje w sześciu dokumentach (50%). Opracuj zwięzły komunikat z mianownikiem i ograniczeniem; nie wnioskuj o faktycznej częstości POChP.
 
+## 8. Pracownia kompletności rejestru i dostępności spirometrii
+
+W przekrojowym badaniu niemieckiej sieci praktyk podstawowej opieki zdrowotnej [7] zidentyfikowano 2568 osób z rozpoznaniem POChP w dokumentacji. U 54% nie znaleziono żadnego udokumentowanego badania spirometrycznego, a u 29% odnotowano spirometrię w czasie poprzedniego roku. Nieobecny zapis w badanym systemie nie dowodzi, że badania nigdy nie wykonano w innym miejscu. Z drugiej strony obecność raportu nie potwierdza automatycznie jego jakości ani aktualności. Badanie obserwacyjne z 2020 r. nie ustanawia aktualnej częstości wykonywania spirometrii w Polsce. W analizie dydaktycznej odróżniamy dokumentację, wykonanie badania i ocenę jakości wyniku; interpretację kliniczną pozostawiamy właściwemu zespołowi.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PC13 | Brak raportu uznano za niewykonanie badania kiedykolwiek. | Oznacz brak dokumentacji w określonym źródle. |
+| PC14 | 54% nazwano odsetkiem błędnych rozpoznań. | To miara dostępności zapisu. |
+| PC15 | Raport sprzed roku opisano jako wykonany dzisiaj. | Przywróć rzeczywistą datę. |
+| PC16 | Raport z innej placówki uznano za nieistniejący. | Zapisz granice sprawdzonego rejestru. |
+| PC17 | Dostępność raportu uznano za ocenę techniczną badania. | Rozdziel metryki. |
+| PC18 | W faktycznym nagłym zagrożeniu oczekuje się na stary wynik. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** w modelowych 40 kartach 16 ma udokumentowaną spirometrię, w tym 10 w ustalonym okresie. Udział raportów wynosi 40%, a raportów z tego okresu 25% (10/40) albo 62,5% wśród 16 kart z raportem. Wskaż mianownik każdej wartości. Nie wykonuj spirometrii ani nie rozstrzygaj leczenia.
+
 ### Interaktywna pracownia H5P
 
 [POChP — cztery pola opisu raportu](h5p/06_02_cztery_pola_opisu_pochp.h5p): klikalna infografika, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty PC1–PC6. Pakiet content-only wymaga odpowiednich bibliotek; import, renderowanie, dostępność oraz niezależna recenzja pozostają otwarte.
@@ -130,5 +145,7 @@ Hangaard i wsp. [6] w przeglądzie zakresowym 73 publikacji porządkowali potenc
 5. Undiagnosed and 'overdiagnosed' COPD using postbronchodilator spirometry in primary healthcare settings: a systematic review and meta-analysis. [PMID 37130651](https://pubmed.ncbi.nlm.nih.gov/37130651/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia i grafika syntetyczne.
 
 6. Hangaard S, Helle T, Nielsen C, Hejlesen OK. Causes of misdiagnosis of chronic obstructive pulmonary disease: A systematic scoping review. Respir Med. 2017;129:63–84. [PMID 28732838](https://pubmed.ncbi.nlm.nih.gov/28732838/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
+7. The quality of COPD care in German general practice—A cross-sectional study. [PMID 33272029](https://pubmed.ncbi.nlm.nih.gov/33272029/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Źródła pierwotnego opracowania sprawdzono 24.12.2026, uzupełnienia 30.12.2026. Wymagane pozostają niezależna recenzja pulmonologiczna i próba importu Moodle.
