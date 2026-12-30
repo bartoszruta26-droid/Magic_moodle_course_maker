@@ -89,6 +89,21 @@ W aktualizacji konsensusu dotyczącego reakcji kortyzolowej po przebudzeniu (CAR
 
 [H5P: cztery pola wiarygodności czasu](h5p/10_12_cztery_pola_opisu_badan_hormonalnych.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: PH1–PH6. Pakiet content-only wymaga bibliotek z manifestu, testów importu i dostępności Moodle. Cel dalszej rozbudowy 2500–3500 słów.
 
+## 7. Pracownia E — stężenie, przyrost i tempo zmian
+
+Klaas i wsp. [5] przeanalizowali pomiary wolnego kortyzolu w tkankach uzyskane w warunkach domowych u 201 zdrowych ochotników przy użyciu automatycznej mikrodializy. W zastosowanym modelu nie znaleziono dowodu zmiany tempa wzrostu stężenia w godzinie po przebudzeniu względem godziny poprzedzającej przebudzenie. Autorzy odnotowali dużą zmienność indywidualną stężeń i tempa zmian. Nie oznacza to braku wzrostu stężenia, braku zależności dobowej ani obalenia każdej interpretacji CAR. Rozróżnienie stężenia, różnicy i tempa zmiany ma znaczenie niezależnie od metody. Nie pobieramy próbek ani nie interpretujemy wartości osób.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PH7 | Brak dowodu zmiany tempa nazwano dowodem stałego stężenia. | Stężenie może się zmieniać przy tym samym tempie. |
+| PH8 | Pomiar tkankowy utożsamiono z pomiarem śliny. | Zachowaj metodę i rodzaj materiału. |
+| PH9 | 201 ochotników nazwano 201 niezależnymi obserwacjami. | Osoby i powtarzane dane nie są zamienne. |
+| PH10 | Wynik zdrowych ochotników przypisano osobie chorej. | Nie wykraczaj poza zakres. |
+| PH11 | Rejestr jednej godziny zastąpił pełną informację dobową. | Zachowaj granice okna obserwacji. |
+| PH12 | Związki czasowe uznano za dowód pojedynczego mechanizmu. | Wymaga odrębnych podstaw. |
+
+**Ćwiczenie:** na abstrakcyjnej osi wartości w chwili A, B i C wynoszą 2, 4 i 6 jednostek, a odstępy czasu są równe. Oba przyrosty wynoszą dwa, zmiana tempa zero. To model matematyczny bez danych hormonalnych i bez wartości referencyjnych. Zachowaj oznaczenie momentu obserwacji oraz opis metody. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. STROBE Initiative. [Checklists for observational studies](https://www.strobe-statement.org/checklists/).
@@ -96,5 +111,7 @@ W aktualizacji konsensusu dotyczącego reakcji kortyzolowej po przebudzeniu (CAR
 3. Stalder T, et al. Assessment of the cortisol awakening response: expert consensus guidelines. Psychoneuroendocrinology. 2016;63:414–432. doi:10.1016/j.psyneuen.2015.10.010. [PubMed](https://pubmed.ncbi.nlm.nih.gov/26563991/).
 
 4. Stalder T, Lupien SJ, Kudielka BM i wsp. Evaluation and update of the expert consensus guidelines for the assessment of the cortisol awakening response (CAR). Psychoneuroendocrinology. 2022. [PMID 36252387](https://pubmed.ncbi.nlm.nih.gov/36252387/), DOI 10.1016/j.psyneuen.2022.105946. EN, abstrakt odczytano 30.12.2026.
+
+5. Klaas S, Upton TJ, Zavala E i wsp. Awakening not associated with an increased rate of cortisol secretion. Proc Biol Sci. 2025;292(2038):20241844. [PMID 39809311](https://pubmed.ncbi.nlm.nih.gov/39809311/). EN, abstrakt odczytano 30.12.2026.
 
 Dostęp: 24 i 30.12.2026. Materiał do niezależnej recenzji i próby importu.
