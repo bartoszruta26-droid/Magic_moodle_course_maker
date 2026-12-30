@@ -63,11 +63,29 @@ Udziały udokumentowanych danych to 75% i około 67,3%; różnica 7,7 punktu pro
 **Zadanie:** ułóż fikcyjną kartę zawierającą dwa odrębne źródła informacji o przypadkowym upadku, zaznacz wspólne i różniące się elementy. Przygotuj neutralne podsumowanie bez rozpoznawania urazu. Oceniana jest wierność przekazaniu i prywatność. H5P pozostaje powiązany.
 
 
+## 4.2.5. Pracownia pytań i potwierdzania odbioru
+
+W analizie Javidan i wsp. [4] odnotowano 79 formalnych ustnych przekazań informacji w kanadyjskim ośrodku urazowym. Spośród zadanych pytań 35% dotyczyło informacji wcześniej przekazanej, natomiast równoległe rozmowy zespołu odnotowano w 61% obserwowanych przekazań. Autorzy opisali również różnice pomiędzy samooceną osoby przekazującej a oceną odbiorców. Nie oznacza to, że każde powtórzenie pytania jest błędem; czasem służy wyjaśnieniu informacji lub potwierdzeniu jej odbioru. Badanie obserwacyjne wskazuje obszary komunikacji wymagające uwagi, nie rozstrzyga o skutkach klinicznych dla każdej osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MU13 | 35% pytań przedstawiono jako odsetek pacjentów. | Zachowaj mianownik pytań. |
+| MU14 | Powtórzenie pytania utożsamiono z błędem. | Sprawdź jego cel i zakres. |
+| MU15 | Dwie różne oceny jakości nazwano dowodem złej woli. | Oznacz perspektywy bez przypisywania intencji. |
+| MU16 | Potwierdzono wysłanie informacji, ale nie jej odbiór. | Rozdziel przekazanie i potwierdzenie. |
+| MU17 | Wnioski z jednego ośrodka przypisano każdej placówce. | Zachowaj kontekst badania. |
+| MU18 | Formularz ma zostać zatwierdzony przed wezwaniem potrzebnej pomocy. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w fikcyjnej rozmowie o przypadkowym upadku osoba przekazująca podaje trzy ustalone informacje i jedną niewiadomą. Odbiorca zapisuje własnymi słowami treść oraz wskazuje brak do wyjaśnienia. Porównaj oba zapisy. Nie odgrywaj urazu, nie wykonuj badania, nie diagnozuj ani nie dobieraj leczenia. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. NICE. [Major trauma: assessment and initial management, NG39](https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285#page=16), EN, odczyt 30.12.2026.
 2. NICE. [Major trauma: service delivery, NG40, 1.3](https://www.nice.org.uk/guidance/NG40/chapter/Recommendations), EN, odczyt 30.12.2026.
 
 3. Assessing clinical handover between paramedics and the trauma team. [PMID 19735917](https://pubmed.ncbi.nlm.nih.gov/19735917/), EN, abstrakt odczytano 30.12.2026. Odsyłacz do badania procesu komunikacji.
+
+4. Javidan APJ, Nathens AB, Tien H, da Luz LT. Clinical handover from emergency medical services to the trauma team: A gap analysis. CJEM. 2020;22(S2):S21–S29. [PMID 33084560](https://pubmed.ncbi.nlm.nih.gov/33084560/), doi:10.1017/cem.2019.438. EN, abstrakt odczytano 30.12.2026.
 
 Cel rozbudowy 2500–3500 słów; niezależna recenzja kliniczna i Moodle otwarte. Odsyłacze bez reprodukcji procedur.
