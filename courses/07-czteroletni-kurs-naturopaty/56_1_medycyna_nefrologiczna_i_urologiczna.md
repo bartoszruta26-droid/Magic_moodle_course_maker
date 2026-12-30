@@ -88,6 +88,21 @@ KDIGO 2024, punkt praktyczny 4.3.1, opisuje znaczenie okresowego przeglądu lek�
 
 [H5P — cztery pola ciągłości opieki](h5p/56_01_cztery_pola_opisu_raportu_nerkowego.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty NE1–NE6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
+## 8. Pracownia F — zrozumienie informacji i ograniczenia dowodów
+
+W przeglądzie systematycznym dotyczącym metody teach-back w edukacji osób z przewlekłą chorobą nerek [8] uwzględniono sześć badań obejmujących łącznie 520 uczestników. Ze względu na różnorodność badań nie wykonano metaanalizy. Autorzy wskazali pewne dowody poprawy wiedzy, poczucia własnej skuteczności i samodzielnego radzenia sobie z chorobą, lecz dowody poprawy jakości życia i wyników psychologicznych były ograniczone. Nie można zatem przypisać metodzie stałej wielkości efektu ani uznać prawidłowej odpowiedzi za gwarancję realizacji całego planu leczenia. W dydaktyce stosujemy objaśnianie własnymi słowami jako sprawdzenie jakości przekazu, nie egzamin z wartości osoby. Nie dobieramy indywidualnych zaleceń medycznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| NE7 | Sześć badań nazwano sześcioma osobami. | Rozdziel jednostki. |
+| NE8 | Brak metaanalizy zastąpiono własnym wspólnym odsetkiem. | Nie twórz nieuzasadnionej estymaty. |
+| NE9 | Zrozumienie dokumentu uznano za wykonanie zaleceń. | Rozdziel statusy. |
+| NE10 | Prośbę o objaśnienie nazwano niechęcią do współpracy. | Dostosuj sposób komunikacji. |
+| NE11 | Wiedzę o chorobie utożsamiono z poprawą funkcji nerek. | Zachowaj różne miary. |
+| NE12 | W realnym zagrożeniu oczekuje się na ćwiczenie. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj trzy fikcyjne zdania: cel dokumentu, pytanie o zrozumienie i kontakt właściwego zespołu. Nie podawaj zaleceń dotyczących płynów, leków ani diety. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. KDIGO. Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. 2024. https://kdigo.org/guidelines/ckd-evaluation-and-management/
@@ -98,5 +113,7 @@ KDIGO 2024, punkt praktyczny 4.3.1, opisuje znaczenie okresowego przeglądu lek�
 6. Centers for Disease Control and Prevention. Infections and Patients on Dialysis. https://www.cdc.gov/dialysis-safety/about/
 
 7. KDIGO. [Executive summary CKD 2024, punkty 4.3.1 i 5.3.1–5.3.2](https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf#page=15), EN, odczyt 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne.
+
+8. [Effectiveness of teach-back for chronic kidney disease patient education: A systematic review](https://pubmed.ncbi.nlm.nih.gov/37010245/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja kliniczna otwarta.
 
 Status: rozwijane praktyczne opracowanie podrozdziału 56.1, do recenzji klinicznej i próbnego importu Moodle.
