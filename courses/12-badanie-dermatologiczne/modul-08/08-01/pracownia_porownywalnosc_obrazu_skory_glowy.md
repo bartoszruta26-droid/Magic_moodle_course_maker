@@ -93,6 +93,21 @@ Duong i wsp. [4] badali rozkład gęstości włosów po obu stronach w grupie os
 
 **Ćwiczenie:** dla trzech par figur różnice prawa minus lewa wynoszą −2, 0 i +2 jednostki. Średnia ze znakiem wynosi zero, średnia wartość bezwzględna 4/3. Zerowa średnia nie oznacza identycznych par. H5P pozostaje powiązany.
 
+## 8. Stacja F — zgodność oceniających i utrata obserwacji
+
+İritaş i Özcan [5] badali porównywalność odczytów obrazów trichoskopowych w grupie 95 osób z łysieniem androgenowym. Dane sprzed leczenia uzyskano u wszystkich, a obrazy po leczeniu u 61 osób. Dwaj lekarze o różnym doświadczeniu porównywali wyniki z analizą tego samego obszaru przez oprogramowanie. Zgodność różniła się w zależności od konkretnej cechy i oceniającego. Oprogramowania nie należy przez sam fakt porównania uznać za niezależny dowód prawdziwości rozpoznania. Brak kolejnego obrazu nie oznacza poprawy ani pogorszenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SG25 | 95 wpisów początkowych i 61 ponownych nazwano 156 osobami. | Rozdziel osoby i obserwacje. |
+| SG26 | Jedną miarę zgodności przeniesiono na wszystkie cechy. | Zachowaj konkretną właściwość. |
+| SG27 | Wynik programu nazwano rozpoznaniem niezależnym od źródła obrazu. | Ustal rolę wspólnego materiału. |
+| SG28 | Brak drugiej obserwacji zakodowano jako poprawę. | Oznacz brak danych. |
+| SG29 | Zgodność dwóch odczytów nazwano skutecznością terapii. | Oddziel zgodność i wynik zdrowotny. |
+| SG30 | Do ćwiczenia zażądano fotografii uczestnika. | Użyj abstrakcyjnych kart z oznaczeniami. |
+
+**Ćwiczenie:** 61/95 to około 64,2% osób z odnotowanym drugim obrazem; pozostałe 34 nie mają takiego obrazu w opisanym zbiorze. Nie jest to odsetek odpowiedzi na leczenie. W modelowym rejestrze oznacz brak danych kolejnych, zachowaj pary i rozróżnij cechy zliczane przez dwóch oceniających. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Comparison Between Trichoscopic and Histopathological Evaluations of Hair Parameters. [PMID 35592733](https://pubmed.ncbi.nlm.nih.gov/35592733/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; przykłady i grafiki fikcyjne. Recenzja kliniczna otwarta.
@@ -102,3 +117,5 @@ Duong i wsp. [4] badali rozkład gęstości włosów po obu stronach w grupie os
 3. Abdel Hay R, Sayed KS, Hegazi SA, Nada A, Amer MA. Trichoscopic features of hair and scalp in noncomplaining individuals: A descriptive study. J Cosmet Dermatol. 2022;21(9):3934–3942. [PMID 34932866](https://pubmed.ncbi.nlm.nih.gov/34932866/), DOI 10.1111/jocd.14694. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; modelowe ćwiczenie bez danych medycznych. Recenzja otwarta.
 
 4. Duong AN, Kincaid C, Phong C i wsp. Picking a Side: Preferential Laterality in Scalp Hair Density. [PMID 40177003](https://pubmed.ncbi.nlm.nih.gov/40177003/), DOI 10.1159/000541222. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne. Recenzja kliniczna otwarta.
+
+5. İritaş SY, Özcan D. The Value of Trichoscopy in the Follow-up of Treatment Response in Patients With Androgenetic Alopecia. Dermatol Pract Concept. 2024;14(1). [PMID 38048259](https://pubmed.ncbi.nlm.nih.gov/38048259/), DOI 10.5826/dpc.1401a1. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne. Recenzja otwarta.
