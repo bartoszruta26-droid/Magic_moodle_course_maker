@@ -21,6 +21,23 @@ W hipotetycznym materiale 20 kart ma pozycje czasu i źródła. W 15 odnotowano 
 
 Zapis „niepotwierdzone” nie oznacza negacji doznania. W parze kursantów jedna osoba sporządza opis na podstawie dostarczonych tekstów, druga zaznacza miejsca, gdzie dokumentacja zamienia relację na wniosek. Uzgodnijcie poprawkę bez usuwania pierwotnego zapisu. Nie wykorzystujcie własnych historii chorób i nie prowadźcie wywiadów na uczestnikach. Każde zadanie ma charakter dokumentacyjny.
 
+## Stacja D. Pamięć daty początku i kolejne wersje relacji
+
+Amjadi i wsp. [1] obserwowali 186 osób z wczesnym reumatoidalnym zapaleniem stawów, które okresowo opisywały zapamiętaną datę wystąpienia objawów. W 13. miesiącu od zgłaszanego początku 61% uczestników podało datę zgodną z pierwszym zapisem w granicach miesiąca; w 31. miesiącu było to 39%, a po 70 miesiącach 25%. Porównanie dotyczyło zgodności z pierwotną deklaracją, nie niezależnie potwierdzonego momentu początku choroby. Nie jest podstawą do przypisywania osobie niewiarygodności ani do ustalania okresu leczenia. W historii obecnej choroby należy zachować odrębne wersje relacji wraz z datami ich uzyskania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| HP7 | Pierwszą deklarację uznano za bezwzględnie pewną datę. | To punkt odniesienia badania, nie obiektywny dowód. |
+| HP8 | Odsetek zgodnych dat nazwano odsetkiem osób wyleczonych. | Miara dotyczy zgodności relacji. |
+| HP9 | Późniejszą różnicę w dacie nazwano kłamstwem. | Nie przypisuj intencji; opisz rozbieżność. |
+| HP10 | 186 uczestników założono w każdym kolejnym pomiarze. | Sprawdź liczebności każdej oceny przed odtwarzaniem liczników. |
+| HP11 | Zmianę relacji utożsamiono z nowym początkiem choroby. | Rozdziel czas zdarzenia i czas uzyskania relacji. |
+| HP12 | Przybliżoną datę zastąpiono dokładną bez podstawy. | Zachowaj pierwotną precyzję. |
+
+61 − 25 = 36 punktów procentowych różnicy w raportowanej zgodności z pierwszym zapisem pomiędzy wskazanymi okresami. W fikcyjnym formularzu odnotuj dwie wersje daty i sposób ich uzyskania. Nie wybieraj automatycznie wcześniejszej ani późniejszej. Wskaż, gdzie pozostaje potrzeba wyjaśnienia. H5P pozostaje powiązany.
+
+**Źródło:** Amjadi S i wsp. Dating the "window of therapeutic opportunity" in early rheumatoid arthritis: accuracy of patient recall of arthritis symptom onset. J Rheumatol. 2004;31(9):1686–1692. [PMID 15338485](https://pubmed.ncbi.nlm.nih.gov/15338485/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariusza.
+
 ## H5P i rubryka
 
 [Historia obecnej choroby — cztery pola](historia.h5p): klikalna infografika, cztery etapy wyboru, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: HP1–HP6 i stanowiska powyżej. Pakiet content-only wymaga weryfikacji bibliotek, pilotażu i testów dostępności Moodle.
