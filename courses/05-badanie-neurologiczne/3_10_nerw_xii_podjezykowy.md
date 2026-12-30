@@ -1185,3 +1185,20 @@ W modelu A osoba komunikuje wybór za pomocą karty, gdy rozmówca nie rozumie w
 21. NIDCD. [Dysarthria](https://www.nidcd.nih.gov/glossary/dysarthria), EN.
 22. ASHA. [Dysarthria in Adults](https://www.asha.org/practice-portal/clinical-topics/dysarthria-in-adults), EN.
 23. [Pacjent.gov.pl – Udar? Reaguj szybko](https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko), PL. Odsyłacze odczytano 27.12.2026; bez powielania materiałów zewnętrznych. Recenzja kliniczna otwarta.
+
+## Pracownia odbioru wypowiedzi a oceny osoby
+
+Connaghan i wsp. [24] badali wrażenia słuchaczy po wysłuchaniu wypowiedzi sześciu osób z dyzartrią o zróżnicowanej zrozumiałości mowy. Słuchacze z trzech grup zawodowych lub edukacyjnych (łącznie 38 osób) oceniali właściwości niezwiązane bezpośrednio z mową. Autorzy odnotowali zależność między mniejszą zrozumiałością wypowiedzi a mniej korzystnymi wrażeniami oraz większym wysiłkiem słuchania. Oceny słuchaczy nie są pomiarami zdolności poznawczych osoby mówiącej. To badanie wstępne, które podkreśla potrzebę rozróżnienia obserwacji komunikacyjnej od pochopnej oceny człowieka. Nie przypisujemy samej dyzartrii izolowanemu uszkodzeniu nerwu XII.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| XII-G | 38 słuchaczy nazwano 38 osobami z dyzartrią. | Rozdziel grupy uczestników. |
+| XII-H | Wysiłek słuchania potraktowano jako pomiar inteligencji. | Są to odrębne właściwości. |
+| XII-I | Wypowiedź niezrozumiałą dla odbiorcy uznano za pozbawioną treści. | Zapewnij dostępny sposób komunikacji. |
+| XII-J | Wynik jednej próby uogólniono na wszystkie osoby. | Zapisz zakres badania. |
+| XII-K | Brak odpowiedzi zinterpretowano jako odmowę bez potwierdzenia. | Oznacz niewiadomą i dostosuj kanał. |
+| XII-L | Nową nagłą zmianę mowy pozostawiono do późniejszego omówienia. | W realnym podejrzeniu udaru natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** przygotuj neutralną notatkę o fikcyjnej rozmowie, zaznaczając sposób komunikacji, potwierdzony odbiór i nieustalone elementy. Nie wykonuj prób języka, mowy ani połykania u uczestników. H5P pozostaje powiązany.
+
+24. Connaghan KP, Wertheim C, Laures-Gore JS i wsp. An exploratory study of student, speech-language pathologist and emergency worker impressions of speakers with dysarthria. Int J Speech Lang Pathol. 2021;23(3):265–274. [PMID 32664751](https://pubmed.ncbi.nlm.nih.gov/32664751/), DOI 10.1080/17549507.2020.1768286. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja neurologiczna, logopedyczna i Moodle otwarte.
