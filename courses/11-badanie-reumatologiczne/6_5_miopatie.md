@@ -99,6 +99,21 @@ W międzynarodowym badaniu OMERACT [6] skierowano ankiety do 368 osób z idiopat
 
 **Ćwiczenie:** w fikcyjnej skali z maksymalną wartością 5, cztery spośród 10 kart osiągają maksimum. Odsetek 40% opisuje odpowiedzi w modelu. Nie wiadomo, czy rzeczywiste właściwości wszystkich czterech są jednakowe. H5P pozostaje powiązany; nie reprodukujemy treści PROMIS.
 
+## Pracownia — treść narzędzia i odrębne domeny funkcjonowania
+
+Badanie OMERACT [7] analizowało siedem narzędzi raportowania wyników przez osoby ze schorzeniami z grupy idiopatycznych zapalnych miopatii. Dwudziestu pacjentów wzięło udział w wywiadach oceniających zrozumiałość i trafność treści. Większość (>70%) uznała poszczególne narzędzia za zrozumiałe i użyteczne w ich domenach. Autorzy wskazali potrzebę dalszych badań nad wyodrębnieniem objawów mięśniowych jako osobnej właściwości. Ocena zrozumiałości nie potwierdza automatycznie czułości na zmianę ani diagnostycznej trafności narzędzia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MI25 | Siedem instrumentów nazwano siedmioma uczestnikami. | Rozdziel jednostki. |
+| MI26 | Zrozumiałość uznano za dowód możliwości rozpoznawania choroby. | Rozróżnij właściwości pomiarowe. |
+| MI27 | Domena aktywności fizycznej utożsamiona z bólem. | Zachowaj odrębne konstrukty. |
+| MI28 | Brak odpowiedzi przeliczono na brak trudności. | Oznacz niewiadomą. |
+| MI29 | Reakcje grupy 20 osób uznano za uniwersalne. | Uwzględnij sposób doboru. |
+| MI30 | Wersję przetłumaczoną uznano za sprawdzoną bez walidacji. | Sprawdź wersję i zakres dowodów. |
+
+**Ćwiczenie:** dla 10 modelowych kart sześć zawiera zrozumiały opis funkcji, cztery opis bólu, trzy oba. Oba: 30%; tylko funkcja: trzy; tylko ból: jedna; żadne: trzy. To miara kompletności opisu, nie efekt zdrowotny. Zapisz ograniczenia, nie reprodukując pytań instrumentów ani nie badając osób. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NHS. [Myositis](https://www.nhs.uk/conditions/myositis/), EN, odczyt 30.12.2026.
@@ -110,5 +125,7 @@ W międzynarodowym badaniu OMERACT [6] skierowano ankiety do 368 osób z idiopat
 5. Campbell R, Gordon P, Ward K, Reilly C, Scott DL, Rafferty GF. Nonvolitional assessment of muscle endurance in idiopathic inflammatory myopathies: there is no relationship between patient-reported fatigue and muscle fatigability. Muscle Nerve. 2014. [PMID 24375237](https://pubmed.ncbi.nlm.nih.gov/24375237/), DOI 10.1002/mus.24148. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia fikcyjne.
 
 6. DiRenzo D, Saygin D, de Groot I i wsp. Reliability and validity of PROMIS physical function, pain interference, and fatigue as patient reported outcome measures in adult idiopathic inflammatory myopathies: International study from the OMERACT myositis working group. Semin Arthritis Rheum. 2023;58:152111. [PMID 36410180](https://pubmed.ncbi.nlm.nih.gov/36410180/), DOI 10.1016/j.semarthrit.2022.152111. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
+
+7. Assessing the content validity of patient-reported outcome measures in adult myositis: A report from the OMERACT myositis working group. [PMID 32906029](https://pubmed.ncbi.nlm.nih.gov/32906029/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne.
 
 Odsyłacze bez reprodukcji narzędzi. Recenzja kliniczna i testy Moodle otwarte.
