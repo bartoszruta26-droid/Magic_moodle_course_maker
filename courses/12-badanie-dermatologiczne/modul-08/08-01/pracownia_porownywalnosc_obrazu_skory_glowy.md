@@ -63,8 +63,25 @@ Badanie przekrojowe Asfiyi i wsp. [2] objęło 120 mężczyzn bez zgłaszanych d
 
 **Ćwiczenie:** w modelowych 20 kartach 16 ma określoną okolicę, 12 podaje ograniczenie detektora, 10 oba. Oba: 50%; tylko okolica: sześć; tylko ograniczenie: dwie; żadne: dwie. Przygotuj krótkie porównanie dostępnych informacji, bez analizy zdjęć skóry lub włosów osób. H5P pozostaje powiązany.
 
+## 6. Stacja D — zróżnicowanie populacji i zakresu obserwacji
+
+Abdel Hay i wsp. [3] przedstawili nielosowe badanie obserwacyjne 368 osób z Egiptu bez zgłoszonych dolegliwości włosów i skóry głowy. Autorzy opisali różnice wybranych właściwości pomiędzy okolicami i w zależności od cech uczestników, m.in. wieku. Badanie przypomina, że cechy populacji i miejsce obserwacji są istotne przy porównywaniu danych. Nie stanowi uniwersalnej normy ani eksperymentalnego dowodu przyczynowości obserwowanych zależności. W zapisach dydaktycznych stosujemy wyłącznie abstrakcyjne karty.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SG13 | 368 osób opisano jako 368 pomiarów każdej okolicy. | Ustal jednostkę i kompletność danych. |
+| SG14 | Wynik jednej grupy przypisano każdej populacji. | Zachowaj informacje o próbie. |
+| SG15 | Związek obserwacyjny nazwano jednoznaczną przyczyną. | Nie wykraczaj poza projekt badania. |
+| SG16 | Zestawiono odmienne okolice bez oznaczania miejsca. | Uściślij zakres porównania. |
+| SG17 | Różnicę w średnich uznano za normę indywidualną. | Rozdziel opis zbiorczy i ocenę osoby. |
+| SG18 | W modelowej karcie brak daty i wersji. | Nie dopisuj ich domysłem. |
+
+**Ćwiczenie:** dwie grupy fikcyjnych figur zawierają odpowiednio 30 i 50 oznaczeń; ich łączne powierzchnie wynoszą 5 i 10 jednostek kwadratowych. Gęstości wynoszą sześć i pięć oznaczeń na jednostkę. Porównanie zależy od wspólnej definicji oznaczeń. Nie analizuj zdjęć lub skóry uczestników. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Comparison Between Trichoscopic and Histopathological Evaluations of Hair Parameters. [PMID 35592733](https://pubmed.ncbi.nlm.nih.gov/35592733/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; przykłady i grafiki fikcyjne. Recenzja kliniczna otwarta.
 
 2. Asfiya A, Pinto M, Shenoy ML i wsp. Trichoscopic Analysis of Healthy Indian Males for Standardization of the Measurable Parameters: An Observational, Cross-sectional Study. Indian Dermatol Online J. 2025;16(1):81–86. [PMID 39850670](https://pubmed.ncbi.nlm.nih.gov/39850670/), DOI 10.4103/idoj.idoj_201_24. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
+
+3. Abdel Hay R, Sayed KS, Hegazi SA, Nada A, Amer MA. Trichoscopic features of hair and scalp in noncomplaining individuals: A descriptive study. J Cosmet Dermatol. 2022;21(9):3934–3942. [PMID 34932866](https://pubmed.ncbi.nlm.nih.gov/34932866/), DOI 10.1111/jocd.14694. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; modelowe ćwiczenie bez danych medycznych. Recenzja otwarta.
