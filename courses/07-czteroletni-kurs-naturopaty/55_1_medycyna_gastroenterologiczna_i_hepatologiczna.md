@@ -81,11 +81,31 @@ Nie wpisuj „infekcja wykluczona” na podstawie samej rozmowy, ani „pacjent 
 
 Obserwator ocenia sześć umiejętności od 0 do 2 punktów: zgoda i prywatność; rozdzielenie faktów od interpretacji; praktyczny plan dnia; prawidłowe granice kompetencji; dobór drogi pomocy; teach-back z dokumentacją. Maksimum 12 punktów, roboczy próg dydaktyczny 10/12. Błędne postępowanie w symulacji alarmowej lub polecenie odstawienia leczenia wymaga ponownego ćwiczenia niezależnie od sumy. Ocena dotyczy udziału w pracowni, nie kompetencji klinicznych do samodzielnego leczenia.
 
+## 8a. Pracownia porównania doświadczenia i informacji o aktywności choroby
+
+W analizie danych dotyczących wrzodziejącego zapalenia jelita grubego [5] uwzględniono 254 badania kolonoskopowe 179 różnych dorosłych osób. W 72 obserwacjach opisano remisję endoskopowo-histologiczną, a w 18 z tych 72 nadal odnotowano zgłaszane objawy przewodu pokarmowego. To przykład, w którym doświadczenie osoby i ustalenie dotyczące stanu zapalnego nie są tym samym. Nie oznacza to, że objawy są pozorne ani że ich przyczyna została ustalona. Jednocześnie brak zgłaszonych dolegliwości nie zastępuje odpowiedniej opieki medycznej. W pracy wspierającej najważniejsze jest poszanowanie zgłoszonej trudności i odnotowanie odrębnych informacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GH1 | 254 badania nazwano liczbą 254 różnych osób. | Odróżnij obserwacje i uczestników. |
+| GH2 | 18 obserwacji odniesiono do całej grupy jako 25%. | Mianownikiem było 72 obserwacji remisji. |
+| GH3 | Remisję w opisie badania utożsamiono z brakiem wszelkich dolegliwości. | Ustal odrębne właściwości, nie neguj relacji. |
+| GH4 | Uciążliwość codzienna ma dowodzić konkretnej przyczyny. | Zachowaj opis funkcjonalny i niepewność. |
+| GH5 | Brak aktualnej informacji zastąpiono dawnym wpisem. | Oznacz datę i ograniczenie. |
+| GH6 | Nagłe ciężkie pogorszenie ma czekać na uzupełnienie dzienniczka. | Przy realnym zagrożeniu natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** oblicz 18/72 = 25% oraz 72/254 ≈ 28,3%. Opisz każdą wartość z jej mianownikiem. W fikcyjnym planie dnia zachowaj relację, odrębną informację źródłową, ograniczenie funkcji i status. Nie wyznaczaj wskaźników aktywności, nie wykonuj badań i nie zmieniaj leczenia.
+
+**[Interaktywny H5P](h5p/55_01_cztery_pola_opisu_objawow.h5p):** cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: tabela GH1–GH6. Pakiet content-only wymaga bibliotek z manifestu, import i test dostępności Moodle pozostają otwarte. Docelowo 2500–3500 słów.
+
+
 ## 9. Źródła
 
 1. American Gastroenterological Association. C. diff infection: What patients with IBD should know [Internet]. 2026 [cyt. 24 XII 2026]. Dostępne: https://patient.gastro.org/c-diff-what-patients-with-ibd-should-know/
 2. British Society of Gastroenterology. The 2026 British Society of Gastroenterology guidelines on the diagnosis and management of adult coeliac disease. Gut. 2026. doi:10.1136/gutjnl-2025-337747. Dostępne: https://gut.bmj.com/content/early/2026/07/09/gutjnl-2025-337747
 3. European Association for the Study of the Liver, European Association for the Study of Diabetes, European Association for the Study of Obesity. Clinical Practice Guidelines on the management of MASLD. 2024 [cyt. 24 XII 2026]. Katalog wydawcy: https://easl.eu/publication_topic/metabolism-alcohol-toxicity/
 4. National Institute for Health and Care Excellence. Cirrhosis in over 16s: assessment and management. NG50 [Internet]. Aktualizacja 8 IX 2023 [cyt. 24 XII 2026]. Dostępne: https://www.nice.org.uk/guidance/NG50/chapter/Recommendations
+
+5. Correlations Between Gastrointestinal Symptoms and Endoscopic-Histologic Disease Activity in Adults with Ulcerative Colitis. [PMID 37268795](https://pubmed.ncbi.nlm.nih.gov/37268795/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji skali.
 
 Status: pierwsze opracowanie praktyczne podrozdziału 55.1. Do niezależnej recenzji klinicznej i próbnego importu Moodle.
