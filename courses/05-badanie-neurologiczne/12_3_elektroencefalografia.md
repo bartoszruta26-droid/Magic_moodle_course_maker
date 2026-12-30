@@ -1446,6 +1446,23 @@ W ćwiczeniu posługujemy się wyłącznie fikcyjnymi streszczeniami raportów, 
 
 Napisz zdanie, które zachowuje zakres raportu i pytanie do uprawnionego zespołu. Nie ustalaj typu napadu ani zmiany leczenia. [H5P — cztery pola opisu EEG](h5p/12_03_cztery_pola_opisu_EEG.h5p) zawiera klikaną infografikę, porównanie, animację i trzy pytania; alternatywa tekstowa powyżej. Źródła NICE i ACNS odczytano 27.12.2026. Recenzja neurofizjologiczna i test Moodle pozostają otwarte.
 
+## 28.1. Pracownia zgodności oceniających i jednostki analizy EEG
+
+Jing i wsp. [26] analizowali zgodność ocen specjalistów w dwóch etapach badania obejmującego 1051 EEG. W drugiej fazie ośmiu ekspertów oceniało 13262 wybrane kandydackie fragmenty zapisu. Średni odsetek zgodności dotyczącej pojedynczych fragmentów wynosił 72,4%, natomiast dla klasyfikacji całego EEG ze względu na obecność określonych wyładowań 80,9%. Są to miary zgodności oceniających dla różnych jednostek analizy, a nie odsetki prawidłowych rozpoznań padaczki. Próba fragmentów była wyselekcjonowana w ramach opisanego projektu. Nie przenosimy jej właściwości na dowolny zapis ani nie uczymy samodzielnego klasyfikowania fal EEG.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| EG1 | 13262 fragmenty nazwano 13262 osobami. | Rozdziel jednostki. |
+| EG2 | Zgodność całych zapisów utożsamiono ze zgodnością fragmentów. | Zachowaj poziom analizy. |
+| EG3 | 80,9% opisano jako trafność rozpoznania padaczki. | To miara zgodności oceniających. |
+| EG4 | Zbiór wyselekcjonowanych fragmentów nazwano losową populacją. | Określ konstrukcję próby. |
+| EG5 | Brak uzgodnienia zastąpiono pozorną pewnością. | Zachowaj status wymagający specjalistycznej oceny. |
+| EG6 | W realnym nagłym zagrożeniu oczekuje się na interpretację raportu. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w fikcyjnych 20 kartach obaj oceniający przypisali tę samą kategorię w 15; w pięciu kategoria była rozbieżna. Surowa zgodność wynosi 75%. Bez dalszych danych nie wyznaczamy miary skorygowanej o zgodność przypadkową ani trafności klinicznej. Przygotuj metrykę źródła, jednostki, statusu i granic wniosku. Nie interpretuj rzeczywistych zapisów EEG. H5P pozostaje powiązany.
+
+---
+
 ## 29. Materiały do dalszej nauki
 
 ### 29.1. Standardy i wytyczne
@@ -1509,6 +1526,8 @@ Napisz zdanie, które zachowuje zakres raportu i pytanie do uprawnionego zespoł
 23. Berry R.B., Quan S.F., Abreu A.R. i wsp. **The AASM Manual for the Scoring of Sleep and Associated Events: Rules, Terminology and Technical Specifications.** Version 2.6. American Academy of Sleep Medicine; 2020.
 24. World Health Organization. **Laboratory Quality Management System: Handbook.** WHO; 2011. [https://apps.who.int/iris/handle/10665/44665](https://apps.who.int/iris/handle/10665/44665).
 25. American Clinical Neurophysiology Society. **Guidelines and Consensus Statements.** [https://www.acns.org/practice/guidelines](https://www.acns.org/practice/guidelines).
+
+26. Jing J, Herlopian A, Karakis I i wsp. Interrater Reliability of Experts in Identifying Interictal Epileptiform Discharges in Electroencephalograms. JAMA Neurol. 2020;77(1):49–57. [PMID 31633742](https://pubmed.ncbi.nlm.nih.gov/31633742/), DOI 10.1001/jamaneurol.2019.3531. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kliniczna otwarta.
 
 ---
 
