@@ -126,6 +126,21 @@ W badaniu prospektywnym opublikowanym w *Polish Journal of Radiology* [7] porów
 
 **Ćwiczenie:** w 20 fikcyjnych parach dokumentów 17 ma zgodną etykietę główną, 14 zgodną etykietę dodatkową, 12 obie. Oba: 60%; tylko główna: pięć; tylko dodatkowa: dwie; żadne: jedna. Są to miary dokumentacyjne, nie rozpoznania. Nie interpretujemy obrazów ani nie wyznaczamy zwężeń. H5P pozostaje powiązany.
 
+## 10. Stacja I. Powtarzalność automatycznego tekstu a kompletność raportu
+
+Lorusso i wsp. [8] retrospektywnie analizowali 196 zanonimizowanych raportów CCTA i porównali tekstowe wyniki czterech modeli językowych z oceną specjalisty. W podbadaniu powtarzalności wielokrotnie przetwarzano sześć wybranych raportów; autorzy stwierdzili zgodność wewnątrz modelu równą kappa 1. Jednocześnie modele nie przypisywały poprawnie oznaczeń dodatkowych, a zgodność z oceną specjalisty nie była doskonała. Powtarzalność tego samego wyniku nie dowodzi jego kompletności ani poprawności. Jest to badanie generowania wniosków z istniejących opisów, nie potwierdzenie samodzielnej interpretacji obrazu przez model. Nie automatyzujemy rozpoznań, nie przesyłamy danych medycznych i nie generujemy zaleceń klinicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TK37 | Kappa 1 w powtarzanych tekstach oznacza pełną trafność rozpoznania. | Dotyczy zgodności wewnątrz modelu. |
+| TK38 | Sześć raportów powtarzanych wielokrotnie nazwano nowymi osobami. | Rozdziel raporty i wykonania. |
+| TK39 | Zgodna etykieta główna gwarantuje prawidłowe oznaczenia dodatkowe. | Sprawdź odrębne pola. |
+| TK40 | Krótszy czas generowania uznano za dowód bezpieczeństwa. | Wydajność nie zastępuje walidacji. |
+| TK41 | Tekst modelu ma zastąpić ocenę specjalisty. | Nie jest uprawnionym rozpoznaniem. |
+| TK42 | Dane nieznane zastąpiono domysłem modelu. | Zachowaj status niewiadomy. |
+
+**Ćwiczenie:** w fikcyjnych 12 dokumentach 10 ma zgodną etykietę organizacyjną, osiem wszystkie wymagane metadane, siedem oba. Oba: 58,3%; tylko etykieta: trzy; tylko metadane: jedna; żadne: jedna. Oceniana jest kompletność abstrakcyjnych kart, nie trafność medyczna. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. SCCT, ACC, ACR, NASCI. CAD-RADS 2.0, konsensus 2022. [PMID 36436841](https://pubmed.ncbi.nlm.nih.gov/36436841/), EN, odczyt 30.12.2026.
@@ -139,5 +154,7 @@ W badaniu prospektywnym opublikowanym w *Polish Journal of Radiology* [7] porów
 6. Rovetto C, Niemann T, Almeida G i wsp. Assessment of inter- and intrareader agreement among different stenosis quantification methods in coronary CT angiography. Eur J Radiol. 2025;186:112059. [PMID 40127592](https://pubmed.ncbi.nlm.nih.gov/40127592/), DOI 10.1016/j.ejrad.2025.112059. EN, abstrakt odczytano 30.12.2026.
 
 7. Abdel Razek AAK, Elrakhawy MM, Yossof MM, Nageb HM. Inter-observer agreement of the Coronary Artery Disease Reporting and Data System (CAD-RADS) in patients with stable chest pain. Pol J Radiol. 2018;83:e151–e159. [PMID 30038693](https://pubmed.ncbi.nlm.nih.gov/30038693/), DOI 10.5114/pjr.2018.75641. EN, abstrakt odczytano 30.12.2026; badanie wcześniejszej wersji systemu.
+
+8. Lorusso G, Ruscino G, Spitaleri A i wsp. Comparative evaluation of large language models for generating CAD-RADS 2.0-compliant diagnostic conclusions in cardiac CT reports. Insights Imaging. 2026;17:112. [PMID 42018072](https://pubmed.ncbi.nlm.nih.gov/42018072/), [pełny tekst](https://link.springer.com/article/10.1186/s13244-026-02285-6), DOI 10.1186/s13244-026-02285-6. EN, abstrakt i opis powtarzalności odczytano 30.12.2026. CC BY 4.0; odsyłacz, nie reprodukcja rycin.
 
 Cel 2500–3500 słów praktyki; niezależna recenzja kliniczna i Moodle otwarte. Odsyłacze bez reprodukcji tabel konsensusu.
