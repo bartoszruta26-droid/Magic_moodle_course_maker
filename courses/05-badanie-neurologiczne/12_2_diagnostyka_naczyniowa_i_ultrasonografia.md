@@ -1641,6 +1641,23 @@ Na modelowych kartach A i B zaznacz wspólne oraz nieporównywalne pola. NICE NG
 
 ---
 
+## 30.2. Pracownia: niepełna dostępność obrazu i mianownik badania
+
+W badaniu populacyjnym projektu Atahualpa [26] analizowano 65 starszych mieszkańców wiejskiej społeczności Ekwadoru. U 32 osób odnotowano jednostronną lub obustronną niedostępność okna skroniowego w TCD. Wynik dotyczy ograniczenia technicznego w tej konkretnej populacji, nie częstości niedrożności tętnic ani odsetka nieprawidłowych wyników u wszystkich osób poddawanych TCD. Autorzy opisali powiązania z właściwościami kości skroniowej. Dydaktycznie istotne jest odróżnienie przypadku bez dostępnego pomiaru od pomiaru z wynikiem ujemnym. Pracujemy na abstrakcyjnych raportach, nie odtwarzamy procedury obrazowania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| DN1 | 32 osoby z ograniczeniem nazwano 32 naczyniami. | Rozdziel jednostki. |
+| DN2 | Brak okna zapisano jako nieobecny przepływ. | Zachowaj status nieoceniony. |
+| DN3 | Jednostronne i obustronne ograniczenia połączono bez osobnych etykiet. | Zapisz zakres, stronę i segment. |
+| DN4 | Odsetek z jednej populacji uznano za normę wszystkich pacjentów. | Zachowaj kontekst doboru. |
+| DN5 | Związku z cechą kości użyto jako rozpoznania choroby naczyniowej. | Nie utożsamiaj ograniczenia technicznego z chorobą. |
+| DN6 | Nagły niedowład ma czekać na uzupełnienie raportu. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj tabelę fikcyjnych zapisów 20 raportów. W 15 oceniono oba umowne obszary, w trzech tylko jeden, w dwóch żaden. Pełny zakres dotyczy 75% raportów; co najmniej częściowy zakres 90%. Wskaż, dlaczego żaden z odsetków nie jest miarą występowania choroby. Wniosek i brakujące dane przekaż w sposób zrozumiały, bez uzupełniania domysłem i bez wykonywania badania. Istniejący H5P pozostaje powiązany.
+
+---
+
 ## 31. Bibliografia i źródła edukacyjne
 
 Poniższe pozycje dobrano z uwzględnieniem standardów technicznych, walidacji kryteriów, wytycznych i przeglądów naukowych. Linki prowadzą do publikacji lub stron instytucji. Przed zastosowaniem klinicznym należy sprawdzić aktualność lokalnych procedur i najnowszych aktualizacji.
@@ -1727,6 +1744,8 @@ Poniższe pozycje dobrano z uwzględnieniem standardów technicznych, walidacji 
 
 25. **National Library of Medicine – MedlinePlus.** Ultrasound imaging: general patient information.  
     https://medlineplus.gov/ultrasound.html
+
+26. Temporal bone thickness and texture are major determinants of the high rate of insonation failures of transcranial Doppler in Amerindians (the Atahualpa Project). [PMID 26178311](https://pubmed.ncbi.nlm.nih.gov/26178311/), DOI 10.1002/jcu.22284. EN/Ekwador, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja kliniczna otwarta.
 
 ---
 
