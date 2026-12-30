@@ -1,0 +1,12 @@
+flowchart TD
+ A["Wywiad i zgoda"] --> B{"Podejrzenie złamania lub nowego ciężkiego deficytu?"}
+ B -->|Tak| C["Przerwij i uruchom pilną pomoc"]
+ B -->|Nie| D{"Bezpieczny ruch i rozpoznawalne punkty?"}
+ D -->|Nie| E["Zapisz przyczynę odstąpienia"]
+ D -->|Tak| F{"Który odcinek?"}
+ F -->|Lędźwiowy| G["ASAS: lepszy przyrost z dwóch prób"]
+ F -->|Piersiowy| H["Ott: zgięcie i wyprost oddzielnie"]
+ G --> I{"Ta sama metoda co poprzednio?"}
+ H --> I
+ I -->|Tak| J["Porównaj także ból i funkcję"]
+ I -->|Nie| K["Ustal nowy punkt odniesienia"]
