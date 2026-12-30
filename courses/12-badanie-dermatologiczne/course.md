@@ -268,6 +268,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 11.1.2. Wywiad osobisty
 - 11.1.3. Immunosupresja
 
+[Teoria](modul-11/11-01/rozdzial.md)
+
 ### 11.2. Zmiany barwnikowe
 
 - 11.2.1. ABCDE
