@@ -50,8 +50,25 @@ Alternatywa tekstowa: liczba dni planowanych, status wpisu, źródło, data i br
 
 [H5P: cztery pola jakości dzienniczka](h5p/02_11_cztery_pola_jakosci_dzienniczka.h5p) — cztery klikalne pola, wybór czterech etapów, autorski GIF 4 klatki/3,2 s bez zapętlenia; trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabele i karty DA1–DA6. Po dwa punkty za poprawny mianownik, źródło, status, chronologię i neutralność opisu. Nie jest to test kliniczny. Pakiet content-only wymaga sprawdzenia bibliotek, importu, renderowania oraz dostępności w Moodle.
 
+## 6. Stacja D. Regularność zapisów a skuteczność leczenia
+
+W wieloośrodkowym badaniu obserwacyjnym @IT.2020 uwzględniono 815 osób (467 dorosłych i 348 dzieci) z sezonowym alergicznym nieżytem nosa w siedmiu krajach [2]. Średni planowany okres rejestracji wynosił 106 dni, a średni udział wypełnionych dni 75,2% (SD 21,2 punktu procentowego). Są to miary udziału w rejestracji, nie skuteczności leczenia. Wczesna regularność zapisu była związana z późniejszą regularnością; obserwacja nie dowodzi, że dowolne przypomnienie automatycznie poprawi wynik zdrowotny.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| DA7 | 467 dorosłych + 348 dzieci. | 815 uczestników; nie liczba dni. |
+| DA8 | 75,2% nazwano odsetkiem osób wyleczonych. | To średnia kompletność dzienniczka, nie wynik leczenia. |
+| DA9 | W fikcyjnym planie A: 9/10 wpisów; B: 30/60. | Średnia indywidualna (90% + 50%)/2 = 70%; łączny udział 39/70 ≈ 55,7%. Różne mianowniki. |
+| DA10 | W ciągu tygodnia przerwa w rejestracji zbiegła się z awarią telefonu. | Zachowaj informację o barierze; nie przypisuj braku motywacji. |
+| DA11 | Związek wczesnej i późniejszej kompletności nazwano dowodem skuteczności przypomnień. | Rozdziel obserwowane współwystępowanie od oceny interwencji. |
+| DA12 | Kursant chce uzupełnić brakujące dni automatyczną średnią. | Nie przedstawiaj imputacji jako obserwacji; zachowaj oryginalny status. |
+
+Ćwiczenie w parach: jedna osoba redaguje krótką metrykę jakości, druga sprawdza mianownik, okres obserwacji, udział braków, sposób agregacji i neutralność języka. Zamiast etykietować osobę jako niezdyscyplinowaną, zapisuje barierę techniczną, nieustaloną przyczynę albo jawny wybór rozmówcy. Nie przesyłamy danych identyfikujących do narzędzi demonstracyjnych. Weryfikacja jakości zapisu pozostaje odrębna od decyzji medycznej.
+
 ## Źródła
 
 1. Quality of patient-reported outcome data captured using paper and interactive voice response diaries in an allergic rhinitis study: is electronic data capture really better? [PMID 15049397](https://pubmed.ncbi.nlm.nih.gov/15049397/), EN, odsyłacz do abstraktu, odczyt 30.12.2026.
+
+2. Dramburg S i wsp. Early Detection of Lower Adherence to Long-Term e-Diary Recording. Clin Exp Allergy. 2026. [PMID 41578653](https://pubmed.ncbi.nlm.nih.gov/41578653/), DOI 10.1111/cea.70203, EN, opis publicznie dostępny, odczyt 30.12.2026.
 
 Niezależna recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów. Rozdział główny pozostaje nienaruszony.
