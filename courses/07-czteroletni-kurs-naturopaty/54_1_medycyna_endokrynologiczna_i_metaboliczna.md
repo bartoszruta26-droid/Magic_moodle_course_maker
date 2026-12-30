@@ -142,6 +142,21 @@ W randomizowanym badaniu [8] porównano pięć wariantów edukacji dotyczącej i
 
 Opracuj dwie wersje fikcyjnego komunikatu o porze konsultacji: krótki tekst oraz opis sekwencji graficznej. Zdefiniuj osobno kryterium zrozumiałości, satysfakcji i odroczonego przypomnienia. Porównaj znaczenie treści, nie testuj pacjentów i nie wykorzystuj schematów leczenia. H5P pozostaje powiązany; jego atrakcyjność nie stanowi dowodu jakości dydaktycznej bez pilotażu.
 
+### Stacja G. Analiza potrzeb edukacyjnych i zakres wdrożenia
+
+W badaniu *Optimising Health Literacy and Access of Service Provision to Community Dwelling Older People with Diabetes Receiving Home Nursing Support* [9] opisano analizę potrzeb 113 osób objętych domową opieką pielęgniarską i wdrożenie dostosowanej edukacji u 24 osób. Uwzględniano trudności ze znajdowaniem i oceną informacji zdrowotnych oraz preferowane formy nauki. Autorzy przedstawili pozytywne doświadczenia i korzyści odnotowane w projekcie. Nie przypisujemy wyników wdrożenia wszystkim 113 osobom, nie uogólniamy ich na skuteczność każdej metody i nie wnioskujemy o wyniku klinicznym konkretnej osoby. Ocena potrzeb i późniejsze przeprowadzenie programu są odrębnymi etapami.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| EM19 | Analizę 113 potrzeb nazwano edukacją 113 osób. | Odróżnij analizę potrzeb od 24 przypadków wdrożenia. |
+| EM20 | Pozytywną opinię uznano za dowód lepszego wyniku hormonalnego. | Rozdziel miary doświadczenia i stanu zdrowia. |
+| EM21 | Jedna preferowana forma nauki została narzucona wszystkim. | Zachowaj indywidualne potrzeby i dostępne alternatywy. |
+| EM22 | Nieznaną potrzebę nazwano brakiem motywacji. | Nie przypisuj intencji bez danych. |
+| EM23 | Dostosowany materiał uznano za upoważnienie do zmiany terapii. | Decyzje kliniczne pozostają w kompetencji właściwego zespołu. |
+| EM24 | Formularz opóźnia pomoc w aktualnym zagrożeniu. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+Przygotuj trzy fikcyjne metryki: preferencja, dostępna forma informacji, status sprawdzenia zrozumienia. Nie wykorzystujemy danych pacjentów ani nie testujemy procedur. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. American Diabetes Association Professional Practice Committee. 5. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S95. https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well
@@ -155,5 +170,7 @@ Opracuj dwie wersje fikcyjnego komunikatu o porze konsultacji: krótki tekst ora
 7. Hong YR i wsp. Patient-Provider communication with teach-back, patient-centered diabetes care, and diabetes care education. [PubMed PMID 32507589](https://pubmed.ncbi.nlm.nih.gov/32507589/). Streszczenie zweryfikowane 30.12.2026; link źródłowy, nie reprodukcja kwestionariusza.
 
 8. Computer-based programmed instruction did not improve the knowledge retention of medication instructions of individuals with type 2 diabetes mellitus. [PMID 24168837](https://pubmed.ncbi.nlm.nih.gov/24168837/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji instruktażu.
+
+9. Optimising Health Literacy and Access of Service Provision to Community Dwelling Older People with Diabetes Receiving Home Nursing Support. [PMID 27668261](https://pubmed.ncbi.nlm.nih.gov/27668261/), EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy edukacji.
 
 **Status:** opracowanie do niezależnej recenzji medycznej, weryfikacji lokalnych zakresów kompetencji i próbnego importu Moodle. Nie przeprowadzono żadnych świadczeń na pacjentach.
