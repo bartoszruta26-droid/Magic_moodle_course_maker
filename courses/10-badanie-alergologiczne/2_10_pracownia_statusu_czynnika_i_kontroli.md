@@ -141,6 +141,21 @@ Ehrhard i wsp. [9] opisali 531 osób w retrospektywnej analizie dokumentacji szw
 
 W fikcyjnej karcie użyj czterech pól: podejrzenie, pochodzenie relacji, status potwierdzenia i zakres nieustalony. Przygotuj dwie wersje przekazania tego samego opisu z jawnie oznaczonymi brakami. Nie uzupełniaj danych domysłem, nie rozstrzygaj przyczyny ani nie rekonstruuj liczebności z zaokrąglonych odsetków. H5P pozostaje powiązany.
 
+## Pracownia porównania danych lokalnych i zakresu wnioskowania
+
+Baran i wsp. [10] opisali retrospektywną analizę historii choroby 132 osób hospitalizowanych w jednym ośrodku akademickim w Bydgoszczy w latach 2005–2010; badana grupa obejmowała 70 mężczyzn i 62 kobiety w wieku 16–95 lat. Autorzy nie zaobserwowali regularnej zależności między obrazem klinicznym anafilaksji a czynnikiem ją wywołującym w rozpatrywanym materiale. Zwrócili uwagę na trudność przewidywania przebiegu reakcji jedynie na podstawie jej przyczyny. Nie jest to dowód, że czynnik nie ma znaczenia w ocenie specjalistycznej, ani bieżące oszacowanie częstości występowania anafilaksji w całym kraju. Próba szpitalna i okres obserwacji ograniczają przenoszenie wniosków na inne środowiska. W praktyce dydaktycznej odróżniamy opis przebiegu wcześniejszego zdarzenia od przyczyny i nie przewidujemy przebiegu kolejnego epizodu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AW73 | 132 hospitalizowane osoby nazwano wszystkimi przypadkami w Polsce. | Zachowaj ośrodek, czas i kryterium włączenia. |
+| AW74 | Proporcję płci uznano za ryzyko w populacji. | Potrzebny jest właściwy mianownik populacyjny. |
+| AW75 | Brak regularnego wzorca nazwano dowodem braku przyczyn. | Rozdziel zmienność przebiegu i identyfikację czynnika. |
+| AW76 | Zapis z lat 2005–2010 opisano jako aktualne dane z 2026 r. | Odróżnij okres badania i datę lektury. |
+| AW77 | Łagodniejszy poprzedni opis uznano za gwarancję przyszłego przebiegu. | Nie przewiduj indywidualnego epizodu z samego zapisu. |
+| AW78 | Uzupełnianie wywiadu opóźnia pomoc w aktualnym zagrożeniu. | Natychmiast wezwać 112/999. |
+
+70 + 62 = 132; udział pierwszej grupy w badanej próbie wynosi 70/132 ≈ 53,0%. Nie jest to częstość anafilaksji wśród mężczyzn w populacji. W drugim syntetycznym materiale porównaj dwa opisy tego samego fikcyjnego epizodu: pierwsza relacja o czasie i przebiegu, druga o możliwym czynniku. W obu kartach zaznacz osobno źródło, datę, status ustalenia i brak informacji. Zachowaj różnice bez przypisywania winy. Nie wykonujemy badań, nie ustalamy rozpoznań ani nie wprowadzamy zmian leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Emergency Management of Anaphylaxis Due to an Unknown Trigger: An 8-Year Follow-Up Study in Canada](https://pubmed.ncbi.nlm.nih.gov/30476682/), PMID 30476682, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez odtwarzania procedur; recenzja i Moodle otwarte.
@@ -160,3 +175,5 @@ W fikcyjnej karcie użyj czterech pól: podejrzenie, pochodzenie relacji, status
 8. Lee S i wsp. Rate of recurrent anaphylaxis and associated risk factors among Olmsted County, Minnesota, residents: A population-based study. Ann Allergy Asthma Immunol. 2016;117(6):655–660.e2. [PMID 27979023](https://pubmed.ncbi.nlm.nih.gov/27979023/), doi:10.1016/j.anai.2016.09.444. EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy metodologicznej.
 
 9. Ehrhard S i wsp. Anaphylaxis in a Swiss university emergency department: clinical characteristics and supposed triggers. Allergy Asthma Clin Immunol. 2024;20(1):35. [PMID 38822425](https://pubmed.ncbi.nlm.nih.gov/38822425/), EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy dokumentacji.
+
+10. Baran K, Pałgan K, Szortyka M, Bitner A, Bartuzi Z, Klawe JJ. Anaphylaxis as a cause of hospitalization--a single academic centre experience. Pneumonol Alergol Pol. 2015;83(3):188–192. [PMID 26050978](https://pubmed.ncbi.nlm.nih.gov/26050978/), doi:10.5603/PiAP.2015.0030. EN, abstrakt odczytano 30.12.2026. Badanie polskie – odsyłacz do analizy dokumentacji.
