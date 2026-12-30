@@ -129,6 +129,21 @@ Metaanaliza autorów związanych z Uniwersytetem Medycznym w Łodzi [6] porówny
 
 **Ćwiczenie:** w dwóch abstrakcyjnych grupach po 100 zapisów występuje 40 i 12 rozbieżności. RR = 12/40 = 0,30, różnica udziałów = 28 punktów procentowych. Są to fikcyjne dane o zapisach, nie oczekiwany efekt kliniczny. H5P pozostaje powiązany.
 
+## 6.3. Pracownia związku błędów z wynikami zdrowotnymi
+
+Usmani i wsp. [7] przeanalizowali literaturę z lat 2004–2016. Pierwsze wyszukiwanie obejmowało 114 publikacji i materiałów konferencyjnych, drugie, dotyczące obciążeń zdrowotnych i ekonomicznych, dziewięć badań. Zidentyfikowano 299 opisów błędów krytycznych, wskazując znaczące różnice między definicjami. Autorzy odnotowali związki między błędami i gorszymi wynikami zdrowotnymi. Związek obserwacyjny nie jest jednak ilościowym dowodem skuteczności konkretnej edukacji ani jej wpływu na każdego pacjenta. Ograniczenia i bariery należy omawiać bez zawstydzania osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| LI19 | 299 opisów nazwano 299 pacjentami. | Rozdziel jednostki. |
+| LI20 | Oba wyszukiwania połączono jak niezależne kohorty. | Zachowaj różne cele. |
+| LI21 | Różne definicje błędu opisano jako tożsame. | Oznacz definicje i urządzenie. |
+| LI22 | Związek z zaostrzeniami uznano za indywidualne rokowanie. | Nie przenoś wyniku grupowego. |
+| LI23 | Brak oceny techniki nazwano prawidłowym wynikiem. | Zapisz niewiadomą. |
+| LI24 | Realne ciężkie pogorszenie ma czekać na uzupełnienie karty. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** przygotuj neutralną notatkę o fikcyjnej rozmowie, w której oddzielisz zgłaszane trudności, wcześniej udokumentowaną edukację i aktualnie nieustalony status. Nie przedstawiaj instrukcji używania urządzeń, nie wyznaczaj leku ani dawki. H5P pozostaje powiązany.
+
 ## 7. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -140,5 +155,7 @@ Metaanaliza autorów związanych z Uniwersytetem Medycznym w Łodzi [6] porówny
 5. Misuse and/or treatment delivery failure of inhalers among patients with asthma or COPD: A review and recommendations for the conduct of future research. [PMID 28732842](https://pubmed.ncbi.nlm.nih.gov/28732842/), DOI 10.1016/j.rmed.2017.05.004. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
 
 6. Inhalation technique-related errors after education among asthma and COPD patients using different types of inhalers — systematic review and meta-analysis. [PMID 40102397](https://pubmed.ncbi.nlm.nih.gov/40102397/), DOI 10.1038/s41533-025-00422-0. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+7. Usmani OS, Lavorini F, Marshall J i wsp. Critical inhaler errors in asthma and COPD: a systematic review of impact on health outcomes. Respir Res. 2018;19(1):10. [PMID 29338792](https://pubmed.ncbi.nlm.nih.gov/29338792/), DOI 10.1186/s12931-017-0710-y. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Źródła sprawdzono 24 i 30.12.2026. Materiał do recenzji klinicznej i testu importu Moodle. Żadne rzeczywiste leki nie zostały podane.
