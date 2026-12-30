@@ -1134,6 +1134,22 @@ Przygotuj przekaz obejmujący cztery pola i źródło informacji. W modelu czter
 
 **[H5P — cztery pola opisu zmiany mimiki](h5p/03_06_cztery_pola_opisu_zmiany_mimiki.h5p)**: klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela NT1–6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze bez importu, testu odtwarzania i dostępności Moodle.
 
+### 25.2. Pracownia dokumentacyjna — ocena mimiki a doświadczenie osoby
+
+W badaniu kwestionariuszowym [20] uwzględniono 30 dorosłych osób z jednostronnym, stabilnym zaburzeniem funkcji nerwu twarzowego w ośrodku referencyjnym. Oceny funkcji wykonywane przez obserwatora były powiązane z samoopisem aspektów fizycznych, ale autorzy nie stwierdzili analogicznej korelacji dla podskal społecznych. Wyniku nie przenosi się na osoby z ostrym początkiem objawów ani na inne populacje. Uczymy się więc odczytywać oddzielnie dokumentowane właściwości ruchu, zgłoszone ograniczenia funkcjonalne i uczestnictwo w życiu społecznym. Nie zastępujemy wypowiedzi osoby oceną obserwatora.
+
+| Karta | Fikcyjna informacja | Wzorcowy zapis |
+|---|---|---|
+| NT7 | Obserwator odnotował poprawę ruchu, a osoba nadal zgłasza trudność w rozmowie. | Dwa odrębne wyniki; zachowaj oba bez uzgadniania na siłę. |
+| NT8 | Brak odpowiedzi na pytanie o kontakty społeczne. | Nieustalone; nie koduj jako braku ograniczeń. |
+| NT9 | Wynik skali społecznej zastąpiono oceną symetrii twarzy. | Miary dotyczą różnych właściwości. |
+| NT10 | Uczestnika oceniono na podstawie fotografii bez jego wypowiedzi. | Nie można wnioskować o jego doświadczeniu. |
+| NT11 | Wyniki grupy 30 osób potraktowano jako normę dla wszystkich. | Ograniczenia doboru badanych mają znaczenie. |
+| NT12 | Nagła zmiana mowy z nieznanym czasem początku ma zostać oceniona ankietą. | W sytuacji rzeczywistej natychmiast wezwać 112/999, nie czekać na ankietę. |
+
+**Ćwiczenie:** w 16 syntetycznych kartach 12 zawiera ocenę obserwatora, dziewięć samoopis funkcji, siedem oba. Oba: 43,75%; tylko obserwacja: pięć; tylko samoopis: dwie; żadne: dwie. Oceniana jest kompletność dokumentacji, nie stopień zaburzenia. Zapisz krótki neutralny przekaz, zaznaczając źródło, czas i nieustalone pola. Bez pomiarów, rozpoznawania przyczyn ani oceny zdjęć rzeczywistych osób. H5P pozostaje powiązany.
+
+
 ## 26. Bibliografia i źródła naukowe
 
 1. **Baugh RF, Basura GJ, Ishii LE, Schwartz SR, Drumheller CM, Burkholder R, et al.** Clinical Practice Guideline: Bell's Palsy. *Otolaryngology–Head and Neck Surgery*. 2013;149(3 Suppl):S1–S27.  
@@ -1189,6 +1205,8 @@ Przygotuj przekaz obejmujący cztery pola i źródło informacji. W modelu czter
 
 18. NICE. [NG127, Suspected neurological conditions, 1.7](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), EN, dostęp 27.12.2026.
 19. NHS. [Bell's palsy](https://www.nhs.uk/conditions/bells-palsy/) oraz [Symptoms of a stroke](https://www.nhs.uk/conditions/stroke/symptoms/), EN, dostęp 27.12.2026.
+
+20. Quality of life and functional assessment of facial palsy patients: A questionnaire study. [PMID 29787803](https://pubmed.ncbi.nlm.nih.gov/29787803/), EN, abstrakt odczytano 30.12.2026. Parafraza; karty i obliczenia autorskie; recenzja neurologiczna otwarta.
 
 ### Materiały edukacyjne
 
