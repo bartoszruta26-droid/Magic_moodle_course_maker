@@ -107,6 +107,22 @@ Fuhlbrigge i wsp. [6] przeanalizowali dane ankietowe 1288 osób w Stanach Zjedno
 
 Ułóż fikcyjną metrykę dwóch opisów: źródło oceny, okres, zastosowane narzędzie, skala i ograniczenia. Nie kopiujemy kwestionariusza ACT, nie przeprowadzamy diagnostyki ani nie wyliczamy indywidualnych decyzji. Zachowujemy istniejący H5P.
 
+### 7.3. Pracownia porównywania definicji kontroli astmy
+
+Canonica i wsp. [7] przeprowadzili dwuetapowe badanie Delphi z udziałem 82 ekspertów oraz ustrukturyzowany przegląd literatury, obejmujący 185 manuskryptów i 31 abstraktów. W obu częściach projektu zidentyfikowano łącznie 19 różnych złożonych definicji lub uznanych miar kontroli astmy. Zgodność ekspertów w kwestii znaczenia kontroli dla wyników zdrowotnych nie oznaczała jednolitego stanowiska wobec wszystkich składników i progów definicji. Badanie nie zastępuje aktualnych wytycznych i nie stanowi podstawy do wyboru leczenia konkretnej osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AS13 | 19 definicji uznano za 19 stopni nasilenia choroby. | Rozróżnij sposoby definiowania i kategorie oceny. |
+| AS14 | Ekspertom przypisano zgodę co do wszystkich progów. | Zachowaj rzeczywisty zakres konsensusu. |
+| AS15 | Liczbę publikacji dodano do liczby ekspertów. | Są to różne jednostki obserwacji. |
+| AS16 | Brak objawów w krótkim okresie uznano za pełny opis przyszłego ryzyka. | Oddziel okresy, zakresy i definicje miar. |
+| AS17 | Porównanie różnych skal nazwano pojedynczą skalą kliniczną. | Zachowaj nazwę, wersję i przeznaczenie narzędzia. |
+| AS18 | W realnym zagrożeniu oczekuje się na wybór definicji. | Niezwłocznie wezwać 112/999. |
+
+**Ćwiczenie:** w dwóch fikcyjnych rejestrach każdorazowo 20 kart opisano jako 70% i 80% zgodnych z kryterium, ale zastosowano różne definicje. Różnica wynosi 10 punktów procentowych opisowo; nie dowodzi przewagi jednego sposobu opieki. Wskaż, jakie informacje są konieczne do porównania. Zachowaj H5P; nie stosujemy skal wobec uczestników.
+
+
 ## 8. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026, Box 1-2, rozdziały 1, 7 i 9. https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -117,5 +133,7 @@ Ułóż fikcyjną metrykę dwóch opisów: źródło oceny, okres, zastosowane n
 5. Factors Associated with Physician-Patient Discordance in the Perception of Asthma Control. [PMID 31100555](https://pubmed.ncbi.nlm.nih.gov/31100555/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariusza.
 
 6. Fuhlbrigge A i wsp. Physician-Patient Concordance in the Assessment of Asthma Control. J Allergy Clin Immunol Pract. 2021;9(8):3080–3088.e1. [PMID 33872813](https://pubmed.ncbi.nlm.nih.gov/33872813/), doi:10.1016/j.jaip.2021.03.056. EN, abstrakt odczytano 30.12.2026.
+
+7. Canonica GW, Spanevello A, Pérez de Llano L i wsp. Is asthma control more than just an absence of symptoms? An expert consensus statement. Respir Med. 2022;202:106942. [PMID 36096072](https://pubmed.ncbi.nlm.nih.gov/36096072/), doi:10.1016/j.rmed.2022.106942. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Źródła sprawdzono 24 i 30.12.2026. Materiał do recenzji klinicznej i próby importu Moodle; nie wykonano żadnych rzeczywistych badań.
