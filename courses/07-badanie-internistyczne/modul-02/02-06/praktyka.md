@@ -90,6 +90,24 @@ Nagurney i wsp. [4] badali porównywalność danych pozyskiwanych prospektywnie 
 **Źródło [4]:** Nagurney JT, Brown DFM, Sane S i wsp. The accuracy and completeness of data collected by prospective and retrospective methods. Acad Emerg Med. 2005;12(9):884–895. [PMID 16141025](https://pubmed.ncbi.nlm.nih.gov/16141025/), doi:10.1197/j.aem.2005.04.021. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 
+## Stacja H. Zgodność wielu pól a ocena jakości źródła
+
+Raport Zozus, Walden i Pieper [5] przedstawia obserwacyjne porównanie danych samoopisowych z elektroniczną dokumentacją medyczną. W badaniu analizowano 45 elementów, dotyczących chorób, procedur, hospitalizacji i palenia. Wśród 5900 osób spełniających kryteria tylko u 5,5% nie odnotowano rozbieżności pomiędzy źródłami we wszystkich porównywanych elementach. Zgodność dla pojedynczych pól wahała się od 61,7% do 99,2%. Nie jest to dowód, że jedno źródło jest zawsze trafniejsze, ani odsetek błędnie leczonych osób. Oba rodzaje danych mogą zawierać różne luki, a cechy jakości poszczególnych informacji zależą od kontekstu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| HP31 | 5,5% opisano jako odsetek poprawnych pojedynczych wpisów. | Dotyczy braku rozbieżności w całym zestawie porównywanych pól. |
+| HP32 | Zgodność 99,2% przypisano każdej informacji. | Zachowaj konkretną miarę i zakres. |
+| HP33 | Niekompletna dokumentacja unieważnia każdą relację osoby. | Oceniaj konkretne informacje, nie całą osobę. |
+| HP34 | Dwa ośrodki nazwano identycznymi środowiskami. | Sprawdź warunki pozyskiwania danych i różnice. |
+| HP35 | Podobny status wpisu utożsamiono z rozpoznaniem. | To nie jest automatyczna ocena kliniczna. |
+| HP36 | W realnym zagrożeniu oczekuje się na wyjaśnienie rozbieżności. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w pięciu fikcyjnych rekordach z czterema polami uzgodniono 17 z 20 par, ale jedynie dwa rekordy mają zgodne wszystkie pola. Zgodność elementów wynosi 85%, kompletnych rekordów 40%; nie są to wskaźniki dokładności klinicznej. Zapisz oba mianowniki i status nieustalony. Nie pozyskujemy rzeczywistych danych medycznych. 
+
+**Źródło [5]:** Zozus MN, Walden A, Pieper CF. Comparing the accuracy of health record data and self-reported data. PCORI Final Research Reports. 2023. [PMID 40794923](https://pubmed.ncbi.nlm.nih.gov/40794923/), doi:10.25302/03.2023.ME.140922573. EN; odsyłacz do raportu, odczyt 30.12.2026.
+
+
 ## H5P i rubryka
 
 [Historia obecnej choroby — cztery pola](historia.h5p): klikalna infografika, cztery etapy wyboru, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: HP1–HP6 i stanowiska powyżej. Pakiet content-only wymaga weryfikacji bibliotek, pilotażu i testów dostępności Moodle.
