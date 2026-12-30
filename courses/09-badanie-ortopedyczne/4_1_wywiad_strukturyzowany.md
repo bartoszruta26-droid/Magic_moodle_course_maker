@@ -105,6 +105,21 @@ Van der Scheer-Horst i wsp. [5] przeprowadzili badanie mieszane, w którym po ro
 
 Na fikcyjnym formularzu zamień dwie trudne instrukcje organizacyjne na jasny język bez zmiany faktów. Recenzent sprawdza poprawność znaczenia i możliwość zadania pytania. Nie badamy uczestników, nie udzielamy instrukcji leczenia. H5P pozostaje powiązany.
 
+## 9. Pracownia H. Komunikowanie niewiadomych i statusu dalszego kontaktu
+
+Horler, Leydon i Roberts [6] zastosowali narzędzie kodowania komunikacji dotyczącej bezpieczeństwa i ponownego kontaktu do wtórnej analizy 79 konsultacji fizjoterapeutycznych (41 pierwszych i 38 kontrolnych), obejmujących 41 pacjentów i 12 fizjoterapeutów. W 53 konsultacjach (67%) odnotowano przejawy niepewności diagnostycznej, a w 19 (24,1%) autorzy wskazali możliwe niewykorzystane okazje do przekazania informacji o dalszym kontakcie. Są to wyniki analizy wypowiedzi, nie odsetki uszkodzeń ciała, szkód ani błędnych rozpoznań. Nie wyprowadzamy z nich instrukcji samodzielnego monitorowania objawów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WY25 | 79 konsultacji nazwano 79 pacjentami. | Rozdziel liczbę osób i kontaktów. |
+| WY26 | 67% niepewności nazwano 67% błędów rozpoznania. | Niewiadoma to nie potwierdzony błąd. |
+| WY27 | Potencjalnie pominięte okazje nazwano szkodami. | Analiza komunikacji nie mierzy wystąpienia szkody. |
+| WY28 | Propozycję kontaktu nazwano zrealizowaną konsultacją. | Zachowaj status i datę. |
+| WY29 | Brak wpisu oznaczono jako świadomą odmowę. | Przyczyna nieustalona. |
+| WY30 | Dokumentacja ma opóźniać pomoc w realnym zagrożeniu. | Natychmiast wezwij 112/999. |
+
+Na kartach fikcyjnych zapisz, które informacje pochodzą z relacji osoby, które są potwierdzonymi ustaleniami i jakie pytania pozostają do wyjaśnienia przez właściwy zespół. W 10 modelowych dokumentach siedem zawiera plan kontaktu, pięć potwierdzenie przekazania, cztery oba: 40%, trzy tylko plan, jeden tylko potwierdzenie, dwa bez obu. Nie jest to miara bezpieczeństwa klinicznego. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [What matters most to people in musculoskeletal physiotherapy consultations? A qualitative study](https://pubmed.ncbi.nlm.nih.gov/29550697/), PMID 29550697, EN, abstrakt odczytano 29.12.2026.
@@ -115,3 +130,5 @@ Na fikcyjnym formularzu zamień dwie trudne instrukcje organizacyjne na jasny j�
 4. The impact of documentation on communication during patient-physiotherapist interactions: A qualitative observational study. [PMID 29384422](https://pubmed.ncbi.nlm.nih.gov/29384422/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji i nagrań.
 
 5. van der Scheer-Horst E i wsp. Limited health literacy in primary care physiotherapy: Does a physiotherapist use techniques to improve communication? Patient Educ Couns. 2023;109:107624. [PMID 36657334](https://pubmed.ncbi.nlm.nih.gov/36657334/), doi:10.1016/j.pec.2023.107624. EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji nagrań.
+
+6. Horler C, Leydon G, Roberts L. Communicating safety-netting information in primary care physiotherapy consultations for people with low back pain. Musculoskelet Sci Pract. 2024;74:103192. [PMID 39307044](https://pubmed.ncbi.nlm.nih.gov/39307044/), doi:10.1016/j.msksp.2024.103192. EN, abstrakt odczytano 30.12.2026.
