@@ -142,6 +142,21 @@ Przegląd systematyczny Hietanen i wsp. objął 28 badań dotyczących uczestnic
 
 W parach dorosłych kursantów przeanalizujcie fikcyjną rozmowę o sposobie przedstawienia informacji. Ustalcie, jakie opcje komunikacji oferuje tekst, czy respektuje potrzebę ciszy i czy odróżnia wypowiedzi poszczególnych osób. Na koniec porównajcie zapis przed korektą i po niej, bez tworzenia ankiety diagnostycznej, kontaktu z dziećmi lub nagrań. Celem jest wrażliwa redakcja dokumentacji, nie rozpoznanie choroby.
 
+### Pracownia H. Drobne wybory i odmienne perspektywy
+
+Hietanen i wsp. [9] zastosowali metodologię Q do badania preferencji dzieci w wieku 3–5 lat. Uczestniczyło 12 dzieci, 14 rodziców i 12 profesjonalistów, którzy porządkowali 25 stwierdzeń dotyczących udziału dzieci w opiece. Analiza uwzględniająca wszystkie grupy oraz odrębna analiza wypowiedzi dzieci ujawniły różne perspektywy. Wśród nich pojawiały się znaczenie bezpośredniego kontaktu, drobnych wyborów i poczucia zaufania. Nie jest to badanie reprezentatywne pozwalające ustalać procent wszystkich dzieci preferujących daną formę udziału; nie odtwarzamy użytego zestawu stwierdzeń.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WY37 | 38 uczestników nazwano 38 dziećmi. | 12 dzieci, 14 rodziców, 12 profesjonalistów. |
+| WY38 | 25 stwierdzeń nazwano 25 odrębnymi pomiarami zdrowia. | To elementy porządkowania preferencji. |
+| WY39 | Trzy perspektywy opisano jako trzy stopnie rozwoju. | Są to wyodrębnione wzorce opinii, nie stadia rozwojowe. |
+| WY40 | Preferencję opiekuna przepisano jako zdanie dziecka. | Zapisz osobno autora i charakter źródła. |
+| WY41 | Wybór sposobu przekazania informacji utożsamiono z zgodą na leczenie. | Rozdziel wybór organizacyjny i podstawę prawną świadczenia. |
+| WY42 | Dziecko ma obowiązek wskazać preferencję. | Zapewnij możliwość niewybierania i późniejszej zmiany zdania. |
+
+W fikcyjnej karcie zapisano, że dziecko chciało słuchać spokojnego wyjaśnienia, opiekun wolał tekst, a profesjonalista proponował ilustrację. Zachowaj trzy odrębne wypowiedzi, następnie zapisz możliwość uzgodnienia formy informacji bez przymusu. Oceniający sprawdza poprawność pochodzenia informacji, nie zdolność dziecka do podejmowania decyzji medycznych. Warsztat wyłącznie dla dorosłych kursantów na syntetycznych kartach; H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [NG204, 1.2.3–1.2.5](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
@@ -157,3 +172,5 @@ W parach dorosłych kursantów przeanalizujcie fikcyjną rozmowę o sposobie prz
 7. van Woerden CS, Vroman H, Brand PLP. Child participation in triadic medical consultations: A scoping review and summary of promotive interventions. Patient Educ Couns. 2023;113:107749. [PMID 37126992](https://pubmed.ncbi.nlm.nih.gov/37126992/), doi:10.1016/j.pec.2023.107749, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji danych indywidualnych i narzędzi; recenzja pediatryczna otwarta.
 
 8. Hietanen M, Nahlén Bose C, Stålberg A, Raghothama J, Meijer S. A Systematic Review on Children's Participation in Healthcare From a Child's Perspective. Scand J Caring Sci. 2025;39(4):e70157. [PMID 41299201](https://pubmed.ncbi.nlm.nih.gov/41299201/), doi:10.1111/scs.70157. Abstrakt odczytano 30.12.2026; link bez reprodukcji materiału. Recenzja pediatryczna otwarta.
+
+9. Hietanen M i wsp. To Choose a Band-Aid: Children's Preferences for Participation in Health Care Situations: Q Methodology Study. JMIR Hum Factors. 2026;13:e89802. [PMID 42013468](https://pubmed.ncbi.nlm.nih.gov/42013468/), doi:10.2196/89802. Abstrakt odczytano 30.12.2026, EN; odsyłacz bez reprodukcji narzędzia. Recenzja pediatryczna otwarta.
