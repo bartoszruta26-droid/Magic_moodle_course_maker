@@ -141,6 +141,21 @@ Antcliff i wsp. [8] włączyli 58 osób mieszkających samodzielnie w Canberze. 
 
 **Ćwiczenie:** 55/58≈94,8% oznacza ukończenie obserwacji; 38/55≈69,1% osób z ukończoną obserwacją odnotowało zdarzenie. Nie wiadomo z tych wartości, ile było wszystkich upadków ani obrażeń. Przygotuj modelową metrykę źródła i czasu. Nie odtwarzaj upadku. H5P pozostaje powiązany.
 
+## Pracownia J — zapis automatyczny a relacja personelu
+
+W sześciomiesięcznym badaniu Lipsitza i wsp. [9] porównywano rejestr badanego urządzenia do wykrywania upadków z raportami personelu placówki opiekuńczej. W odniesieniu do przyjętego okna czasowego 17 spośród 89 zdarzeń raportowanych przez personel miało odpowiednik w zapisie urządzenia; jednocześnie 17 spośród 128 zapisów urządzenia było zgodnych z raportem personelu. To dwa różne mianowniki. Wyniki dotyczą konkretnego urządzenia, warunków i definicji, a raport personelu jest źródłem odniesienia, nie bezwzględnie nieomylną miarą każdego zdarzenia. Nie uogólniamy uzyskanej zgodności na wszystkie urządzenia. Nie przeprowadzamy prób upadku.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| A49 | Liczbę alarmów nazwano liczbą osób. | Rozdziel jednostki. |
+| A50 | 17/89 utożsamiono z 17/128. | Zachowaj odrębne mianowniki. |
+| A51 | Brak alarmu uznano za dowód braku urazu. | Nie wyciągaj takiego wniosku. |
+| A52 | Dwa wpisy z odmiennych okresów automatycznie połączono. | Ustal wspólne okno i źródło. |
+| A53 | Wynik jednego urządzenia przypisano każdej technologii. | Zachowaj zakres dowodów. |
+| A54 | W realnym zagrożeniu oczekuje się na alarm. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** 17/89≈19,1% oraz 17/128≈13,3%. Pierwszy udział dotyczy zdarzeń zarejestrowanych przez personel, drugi zapisów urządzenia. Przygotuj fikcyjną listę z czasem, źródłem i statusem uzgodnienia, bez usuwania rozbieżnych wpisów. Nie są to odsetki obrażeń ani kryteria rozpoznania. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Mackenzie L, Byles J, D'Este C. Validation of self-reported fall events in intervention studies. Clin Rehabil. 2006;20(4):331–339. [PMID 16719031](https://pubmed.ncbi.nlm.nih.gov/16719031/), DOI 10.1191/0269215506cr947oa. EN, abstrakt sprawdzony 30.12.2026. Parafraza autorska; dane ćwiczenia fikcyjne.
@@ -160,3 +175,5 @@ Antcliff i wsp. [8] włączyli 58 osób mieszkających samodzielnie w Canberze. 
 8. Antcliff SR, Witchalls JB, Wallwork SB i wsp. [Daily surveillance of falls is feasible and reveals a high incidence of falls among older adults](https://pubmed.ncbi.nlm.nih.gov/35235242/). Australas J Ageing. 2022;41(2):e201–e205. DOI: 10.1111/ajag.13058. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Cel rozbudowy 2500–3500 słów dla pracowni; niezależna recenzja ortopedyczna i Moodle otwarte.
+
+9. Lipsitz LA, Tchalla AE, Iloputaife I i wsp. Evaluation of an Automated Falls Detection Device in Nursing Home Residents. J Am Geriatr Soc. 2016;64(2):365–368. [PMID 26783046](https://pubmed.ncbi.nlm.nih.gov/26783046/), DOI 10.1111/jgs.13708. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kliniczna otwarta.
