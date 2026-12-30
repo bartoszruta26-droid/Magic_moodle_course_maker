@@ -238,6 +238,21 @@ Dla M–O zapisz przedmiot decyzji, kryterium, uzasadnione informacje, właściw
 
 W końcowej pracy odróżnij obowiązek wynikający z właściwego źródła od własnej propozycji organizacyjnej. Wskaż jedną sytuację, w której ochrona godności wymaga skorygowania środka działania, a nie rezygnacji z uzasadnionego celu. W drugim przebiegu poproś o wskazanie jednego faktu, którego brakuje do uzasadnionej decyzji. Nie wprowadzaj go jako domysłu; zapisz potrzebę weryfikacji. Jeśli zmieniła się przesłanka, popraw odpowiednią kartę i wyjaśnij zmianę bez oceniania wartości osoby. Zadanie M–O nie dodaje pytań do istniejącego H5P, nie zmienia nawigacji Lesson i nie ustanawia nowych ocen Moodle. 
 
+## 13. Trzy decyzje: dostęp do informacji i swoboda komunikacji
+
+Artykuł 21 Konwencji o prawach osób z niepełnosprawnościami [13] dotyczy swobody wypowiedzi i dostępu do informacji na równych zasadach, z wykorzystaniem odpowiednich form komunikacji. Państwa strony mają podejmować środki zapewniające dostępność informacji publicznych, a także wspierać różne formy wyrażania się. W ćwiczeniu nie rozstrzygamy indywidualnych obowiązków prawnych danej instytucji; analizujemy propozycje organizacyjne i sprawdzamy, czy nie ograniczają uczestnictwa.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| P1 | Informacja o zajęciach jest wyłącznie w niedostępnym nagraniu. | Zaproponuj równoważny opis tekstowy i zweryfikuj dostępność. |
+| P2 | Tekst alternatywny pomija warunek udziału. | Zapewnij równoważną informację, nie tylko skrót. |
+| Q1 | Formularz dopuszcza wyłącznie odpowiedź głosową. | Rozważ równoważną formę odpowiedzi. |
+| Q2 | Wybór innego formatu potraktowano jako brak chęci uczestnictwa. | Nie przypisuj intencji na podstawie formy komunikacji. |
+| R1 | Dostępność sprawdzono w jednym urządzeniu, wpisano zgodność ze wszystkimi standardami. | Zachowaj zakres testu i nie deklaruj niezweryfikowanej zgodności. |
+| R2 | Wymaga się ujawnienia diagnozy całej grupie, aby otrzymać dostępny materiał. | Ogranicz zakres informacji i chronić prywatność. |
+
+**Pracownia:** przygotuj dwie równoważne wersje fikcyjnego komunikatu o terminie i sposobie oddania zadania. Porównaj znaczenie informacji, nie wygląd. Zapisz sposób udostępnienia, status sprawdzenia i ewentualne braki. Karta jest dodatkiem tekstowym do Lesson, bez zmiany jego nawigacji, ocen lub H5P.
+
 ## Źródła do samodzielnego sprawdzenia
 
 1. Dykasteria Nauki Wiary. *Dignitas infinita*, 2024, nr 7–8. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
@@ -256,6 +271,8 @@ W końcowej pracy odróżnij obowiązek wynikający z właściwego źródła od 
 
 11. ONZ/OHCHR. [Convention on the Rights of Persons with Disabilities](https://www.ohchr.org/sites/default/files/Ch_IV_15.pdf#page=41), art. 9, EN.
 12. UNESCO. [Recommendation on the Ethics of Artificial Intelligence](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence), 2021, nr 37–42, EN.
+
+13. ONZ/OHCHR. [Convention on the Rights of Persons with Disabilities, art. 21](https://www.ohchr.org/Documents/HRBodies/CRPD/CRPD_ENG.pdf#page=12), EN, odczyt 30.12.2026. Odsyłacz do traktatu; autorskie przypadki.
 
 Źródła 1, 3–12 sprawdzono 26.12.2026.
 
