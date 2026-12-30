@@ -171,6 +171,21 @@ Badanie porównania CCTA i inwazyjnej koronarografii [10] obejmowało 214 osób.
 
 **Ćwiczenie:** w modelowych 30 obiektach 24 są ocenialne według umownego kryterium, sześć nie. Wśród 24 wynik porównania jest zgodny dla 21. Zgodność ocenialnych wynosi 87,5%, kompletność oceny 80%. Nie wyciągaj wniosków klinicznych. H5P pozostaje powiązany.
 
+## Pracownia jakości obrazu na poziomie segmentu i osoby
+
+Tetteroo i wsp. [11] retrospektywnie porównali dwie rekonstrukcje CCTA u 150 osób, obejmując analizą 1970 segmentów. Obserwatorzy oceniali subiektywną jakość i interpretowalność na różnych poziomach agregacji. Zgodność oceniających dla rekonstrukcji standardowej i kompensującej ruch wynosiła odpowiednio 0,80 i 0,77 (ważona kappa). Poprawa jakości była zależna od poziomu analizy i grupy. Ocena interpretowalności nie jest niezależnym potwierdzeniem rozpoznania ani bezpośrednią miarą klinicznego wyniku leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TK55 | 1970 segmentów przedstawiono jako 1970 pacjentów. | Zachowaj poziom agregacji. |
+| TK56 | Kappa 0,80 została opisana jako trafność 80%. | To miara zgodności. |
+| TK57 | Zwiększoną interpretowalność utożsamiono z niezależnym potwierdzeniem diagnozy. | Rozdziel właściwości wyników. |
+| TK58 | Ocenę segmentów przeniesiono na każdego pacjenta. | Uwzględnij powiązanie obserwacji w obrębie osoby. |
+| TK59 | Brak oceny jednego segmentu zastąpił wynik ujemny. | Oznacz brak. |
+| TK60 | Modelowy opis ma rozstrzygać o zmianie leczenia. | Nie; ćwiczenie dokumentacyjne. |
+
+**Ćwiczenie:** dwa fikcyjne obiekty mają po trzy elementy. W pierwszym oceniono trzy, w drugim dwa. Kompletność na poziomie elementów to 5/6, a udział obiektów ocenionych w całości to 1/2. Nie są to dane medyczne. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. SCCT, ACC, ACR, NASCI. CAD-RADS 2.0, konsensus 2022. [PMID 36436841](https://pubmed.ncbi.nlm.nih.gov/36436841/), EN, odczyt 30.12.2026.
@@ -190,5 +205,7 @@ Badanie porównania CCTA i inwazyjnej koronarografii [10] obejmowało 214 osób.
 9. Inter-observer agreement and image quality of model-based algorithm applied to the Coronary Artery Disease-Reporting and Data System score. [PMID 36399289](https://pubmed.ncbi.nlm.nih.gov/36399289/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne. Recenzja kliniczna otwarta.
 
 10. Comparison of coronary CT angiography and invasive coronary angiography results. [PMID 38965116](https://pubmed.ncbi.nlm.nih.gov/38965116/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Tetteroo PM, van der Werf NR, Bax I i wsp. Motion compensated reconstruction improves image quality and interpretability of dual-layer coronary CT angiography. Eur Radiol. 2026;36(3):1977–1988. [PMID 40900266](https://pubmed.ncbi.nlm.nih.gov/40900266/), DOI 10.1007/s00330-025-11946-x. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Cel 2500–3500 słów praktyki; niezależna recenzja kliniczna i Moodle otwarte. Odsyłacze bez reprodukcji tabel konsensusu.
