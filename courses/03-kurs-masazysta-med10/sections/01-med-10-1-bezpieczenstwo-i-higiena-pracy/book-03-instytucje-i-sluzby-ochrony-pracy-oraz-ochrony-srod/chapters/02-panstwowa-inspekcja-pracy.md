@@ -1,55 +1,77 @@
 # 1.3.1. Państwowa Inspekcja Pracy
 
-*Rozdział szczegółowy (podrozdział) tematu 1.3 — Instytucje i służby ochrony pracy oraz ochrony środowiska*
+*Podrozdział 1.3 — Instytucje i służby ochrony pracy oraz ochrony środowiska*
 
-## Dlaczego to ważne
+> Materiał edukacyjny, do niezależnego przeglądu prawnego i BHP. Nie jest poradą prawną ani potwierdzeniem kwalifikacji państwowej MED.10. Ćwiczenia fikcyjne, bez danych pracowników i klientów. Cel rozbudowy 2500–3500 słów.
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+## 1. Zadania PIP i odpowiedzialność organizatora pracy
 
-## Istota zagadnienia — ujęcie systematyczne
+Państwowa Inspekcja Pracy (PIP) sprawuje nadzór nad przestrzeganiem prawa pracy, w szczególności bezpieczeństwa i higieny pracy. Prowadzi działania kontrolne i prewencyjne oraz udostępnia informacje o uprawnieniach osób wykonujących pracę [1–2]. Nie jest organem oceniającym skuteczność masażu, nie kwalifikuje do zabiegu ani nie przyznaje tytułu technika masażysty. W gabinecie masażu przedmiotem zainteresowania jest środowisko pracy, sposób organizacji i warunki zatrudnienia, nie dobór technik terapeutycznych.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Właściciel gabinetu, pracodawca, kierownik oraz osoby wykonujące pracę mają odmienne role. Nie należy przenosić obowiązków pracodawcy na pracownika przez sam zapis w checkliście. Zakres obowiązków zależy od podstawy zatrudnienia i rzeczywistych warunków pracy. Nie zakłada się automatycznie, że każdy wykonawca usług ma identyczną sytuację prawną. W przypadku konkretnego sporu należy sprawdzić aktualną podstawę prawną i zasięgnąć właściwej porady.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+| Podmiot | Obszar | Czego nie należy mu przypisywać |
+|---|---|---|
+| PIP | Prawo pracy i BHP, działania kontrolne i prewencyjne | Diagnoza medyczna, dobór masażu |
+| Pracodawca | Organizacja bezpiecznych warunków, obowiązki wynikające z prawa pracy | Przeniesienie własnej odpowiedzialności przez podpis pracownika |
+| Służba BHP | Właściwe doradztwo i kontrola wewnętrzna w zakresie swoich zadań | Wszystkie uprawnienia inspektora PIP |
+| Pracownik | Przestrzeganie zasad i zgłaszanie zagrożeń | Samodzielne rozstrzyganie sporu prawnego |
+| Sąd pracy | Rozstrzyganie właściwych sporów | Bieżące zarządzanie gabinetem |
 
-## Metodyka postępowania — krok po kroku
+## 2. Kontrola i dokumentacja
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+Zakres działania PIP określa ustawa z 13 kwietnia 2007 r. [2], przy czym tekst jednolity z 2024 r. należy czytać razem z późniejszymi zmianami, w tym ustawą z 2026 r. [3]. Należy odróżniać informację edukacyjną od formalnego rozstrzygnięcia właściwego organu. Czytając przepisy, odnotuj datę aktualności i wersję. Nie przypisuj mocy prawnej nieaktualnemu wydrukowi. Przed zastosowaniem konkretnego trybu kontrolnego sprawdź obecny tekst i terminy jego obowiązywania.
 
-## Scenariusz sytuacyjny (studium przypadku)
+Przygotowanie dokumentacji służy wykazaniu rzeczywistego stanu, nie tworzeniu pozorów zgodności. Nie uzupełnia się rejestrów z fikcyjną datą ani nie oznacza zadania jako wykonanego, jeśli istnieje tylko plan. Jeśli dokumentacja jest niepełna, trzeba wyraźnie zapisać ten fakt. W ćwiczeniu nie przedstawiamy autentycznych dokumentów zatrudnienia ani danych osobowych.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+| Pole | Przykład fikcyjny | Granica wnioskowania |
+|---|---|---|
+| Zdarzenie | W modelowym raporcie odnotowano uszkodzenie wyposażenia | Opis nie potwierdza jeszcze przyczyny |
+| Źródło | Notatka pracownika, wersja 2 | Nie zastępuje niezależnej kontroli |
+| Odpowiedzialność | Wyznaczono osobę do sprawdzenia | Przydział nie potwierdza naprawy |
+| Wynik | Potwierdzono sprawdzenie przez uprawnioną osobę | Zapis musi dotyczyć właściwego zakresu |
+| Nieustalone | Brak informacji o zakończeniu | Nie domniemuj pozytywnego wyniku |
 
-## Najczęstsze błędy początkujących
+## 3. Skarga, poufność i droga pomocy
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+Oficjalny poradnik PIP [4] wyjaśnia zasady składania skarg pracowniczych, w tym zakres spraw, wymagane dane i ochronę informacji o skardze. Poufność nie jest tym samym co anonimowość. Nie należy obiecywać bezwarunkowej anonimowości ani gwarantowanego wyniku postępowania. W przypadkach, w których potrzebna jest pisemna zgoda na ujawnienie faktu złożenia skargi, poradnik wskazuje odrębne postępowanie. PIP może udzielić informacji na temat właściwego sposobu działania, a zainteresowany może korzystać także z drogi sądowej. Nie wysyłamy rzeczywistych skarg podczas zajęć.
 
-## Pytania utrwalające
+```mermaid
+flowchart TD
+ A[Fikcyjna informacja o BHP] --> B{Bezpośrednie zagrożenie?}
+ B -->|Tak| C[Właściwa reakcja i pomoc; nie czekać na ćwiczenie]
+ B -->|Nie| D[Opisz fakt i źródło]
+ D --> E[Sprawdź zakres właściwego podmiotu]
+ E --> F[Oznacz status wyjaśnienia]
+ F --> G[Sprawdź rzeczywisty wynik]
+```
 
-1. Omów mechanizmy leżące u podstaw: Państwowa Inspekcja Pracy. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+W realnym bezpośrednim zagrożeniu zdrowia lub życia pomoc należy wezwać niezwłocznie pod 112; zadanie edukacyjne nie zastępuje procedur zakładowych.
 
-## Słowniczek minimalny
+## 4. Pracownia A — zakres działania właściwego podmiotu
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+| Karta | Fikcyjna sytuacja | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| PIP1 | Kierownik powołuje się na PIP jako potwierdzenie skuteczności zabiegu. | To błędne przypisanie kompetencji. |
+| PIP2 | Plan usunięcia usterki zapisano jako wykonany. | Rozdziel plan, działanie i wynik. |
+| PIP3 | Pracownik zgłasza nieprawidłowości w czasie pracy. | Sprawdź aktualne zasady PIP dotyczące prawa pracy, bez przesądzania sporu. |
+| PIP4 | Formularz szkoleniowy zawiera prawdziwe dane klientów. | Zastąp danymi fikcyjnymi. |
+| PIP5 | Z notatki o zagrożeniu wyprowadzono pewną ocenę winy. | Zachowaj fakt i nieustaloną przyczynę. |
+| PIP6 | Publikacja skargi w sieci ma zastąpić właściwy tryb. | Nie publikuj danych; sprawdź oficjalne kanały i zasady poufności. |
 
----
+## 5. Pracownia B — kontrola wykonania działań
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+W modelowym rejestrze 18 uchybień organizacyjnych 13 ma zapis o podjęciu działania, a osiem posiada dodatkowo potwierdzenie sprawdzenia efektu. Udział działań podjętych wynosi 13/18 = 72,2%; udział zweryfikowanych efektów 8/18 = 44,4%. Pięć działań podjętych nadal oczekuje na potwierdzenie, kolejne pięć nie ma zapisu o działaniu. Nie można z tych liczb wnioskować o poziomie faktycznego bezpieczeństwa konkretnego gabinetu.
 
-<!-- subch-v2 -->
+Zadanie: przygotuj trzy modelowe pozycje rejestru, oznacz odpowiedzialność, status i brakujące dane. Następnie napisz krótkie neutralne podsumowanie, bez utożsamiania braku zgłoszeń z brakiem zagrożeń. Kryterium zaliczenia: poprawna klasyfikacja sześciu kart, oba mianowniki i brak nieuprawnionych wniosków. Oceniamy dokumentację, nie stan zdrowia uczestników.
+
+**[H5P — cztery pola dokumentowania BHP](01_03_01_cztery_pola_bhp_pip.h5p)**: klikalna infografika, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela pól i karty PIP1–6. Pakiet content-only wymaga bibliotek z manifestu; import i dostępność Moodle oraz recenzja prawna pozostają otwarte.
+
+## Źródła
+
+1. Państwowa Inspekcja Pracy. [Cele i zadania](https://www.pip.gov.pl/o-nas/cele-i-zadania).
+2. Ustawa o Państwowej Inspekcji Pracy. [Tekst jednolity Dz.U. 2024 poz. 1712](https://eli.gov.pl/api/acts/DU/2024/1712/text.html).
+3. [Ustawa zmieniająca, Dz.U. 2026 poz. 473](https://eli.gov.pl/api/acts/DU/2026/473/text/I/D20260473.pdf).
+4. PIP. [Jak złożyć skargę?](https://www.pip.gov.pl/dla-pracownikow/niezbednik-pracownika/jak-zlozyc-skarge).
+
+Źródła odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie. Nie jest to aktualna porada w indywidualnej sprawie.
