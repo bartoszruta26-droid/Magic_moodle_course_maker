@@ -99,6 +99,21 @@ Przegląd systematyczny Sanchisa i wsp. [4] obejmował 144 publikacje z lat 1975
 
 [H5P: cztery pola dokumentacji leku](h5p/09_02_cztery_pola_opisu_leku.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: LI1–LI6. Pakiet content-only wymaga bibliotek z manifestu, odtwarzanie i dostępność Moodle niezweryfikowane. Docelowo 2500–3500 słów.
 
+## 6b. Warsztat E — różne definicje błędu i granice porównania
+
+Przegląd [5] obejmował 38 badań dotyczących używania inhalatorów przez dorosłych z astmą lub POChP. Autorzy wskazali znaczną różnorodność urządzeń, interwencji i definicji nieprawidłowego użycia lub niepowodzenia dostarczenia leku. Nie można było na tej podstawie wiarygodnie rozstrzygnąć, które typy inhalatorów wiązały się z większą częstością nieprawidłowego użycia. Zestawienie różnych odsetków bez definicji ich mianowników i kryteriów może prowadzić do błędnego porównania. Nie wybieramy urządzenia dla konkretnej osoby, nie uczymy samodzielnych zmian leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| LI7 | 38 badań nazwano 38 pacjentami. | Rozdziel jednostki. |
+| LI8 | Jedno badanie liczy osoby, drugie wszystkie próby. | Nie porównuj udziałów bez zgodnego mianownika. |
+| LI9 | Dwa niejednakowe kryteria nazwano identycznymi. | Zachowaj definicje. |
+| LI10 | Brak dowodu różnicy pomiędzy urządzeniami nazwano dowodem ich równoważności. | Rozdziel brak rozstrzygnięcia i równoważność. |
+| LI11 | Dwa podobne opakowania uznano za ten sam lek. | Zweryfikuj nazwę i funkcję z właściwym personelem. |
+| LI12 | Realne ciężkie pogorszenie ma czekać na identyfikację urządzenia. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w abstrakcyjnym modelu z 20 kart ośmiu osobom przypisano co najmniej jedną rozbieżność dokumentacji, a spośród 40 zapisów 10 było rozbieżnych. Są to 40% osób i 25% zapisów, nie sprzeczne wyniki. Nie wolno ich uśredniać bez określenia celu. H5P pozostaje powiązany.
+
 ## 7. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -106,5 +121,7 @@ Przegląd systematyczny Sanchisa i wsp. [4] obejmował 144 publikacje z lat 1975
 3. BTS; NICE; SIGN. Asthma: diagnosis, monitoring and chronic asthma management. NG245. https://www.nice.org.uk/guidance/ng245/chapter/Recommendations
 
 4. Sanchis J, Gich I, Pedersen S; ADMIT. Systematic Review of Errors in Inhaler Use: Has Patient Technique Improved Over Time? Chest. 2016;150(2):394–406. [PMID 27060726](https://pubmed.ncbi.nlm.nih.gov/27060726/), DOI 10.1016/j.chest.2016.03.041. EN, abstrakt odczytano 30.12.2026.
+
+5. Misuse and/or treatment delivery failure of inhalers among patients with asthma or COPD: A review and recommendations for the conduct of future research. [PMID 28732842](https://pubmed.ncbi.nlm.nih.gov/28732842/), DOI 10.1016/j.rmed.2017.05.004. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
 
 Źródła sprawdzono 24 i 30.12.2026. Materiał do recenzji klinicznej i testu importu Moodle. Żadne rzeczywiste leki nie zostały podane.
