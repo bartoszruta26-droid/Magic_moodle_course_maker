@@ -108,6 +108,21 @@ Duong i wsp. [4] badali rozkład gęstości włosów po obu stronach w grupie os
 
 **Ćwiczenie:** 61/95 to około 64,2% osób z odnotowanym drugim obrazem; pozostałe 34 nie mają takiego obrazu w opisanym zbiorze. Nie jest to odsetek odpowiedzi na leczenie. W modelowym rejestrze oznacz brak danych kolejnych, zachowaj pary i rozróżnij cechy zliczane przez dwóch oceniających. H5P pozostaje powiązany.
 
+## 9. Stacja G — nakładanie się rozkładów i odrębne właściwości
+
+Birch i wsp. [6] analizowali 377 kobiet zgłaszających się do poradni dermatologicznej z powodów niezwiązanych z włosami oraz odrębną grupę 47 osób skierowanych z typowym łysieniem. W porównaniu miar gęstości i średnicy włosów zaobserwowano nakładanie się rozkładów gęstości między grupą bez łysienia a jedną z grup klasyfikowanych klinicznie jako łysienie. Różnice średnicy częściowo wyjaśniały to nakładanie. Wynik pokazuje, że wartość jednej cechy nie musi umożliwiać jednoznacznego przyporządkowania osoby do grupy. Badanie z 2001 r. w konkretnym ośrodku nie stanowi aktualnych uniwersalnych norm.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SG31 | 377 osób i 47 osób opisano jako tę samą próbę. | Zachowaj różne sposoby doboru. |
+| SG32 | Niższą średnią grupową uznano za wartość każdej osoby. | Uwzględnij rozkład i zmienność. |
+| SG33 | Gęstość utożsamiono ze średnicą. | Rozdziel właściwości i jednostki. |
+| SG34 | Nakładające się rozkłady uznano za nieistnienie różnic. | Nie wyciągaj takiego wniosku. |
+| SG35 | Wynik badania nazwano indywidualnym rozpoznaniem. | To analiza grupowa. |
+| SG36 | Zadanie wymaga rzeczywistych zdjęć uczestników. | Wykorzystaj wyłącznie abstrakcyjne karty. |
+
+**Ćwiczenie:** dwie fikcyjne serie A: 2, 4, 6 i B: 4, 6, 8 mają średnie 4 i 6, ale wspólne wartości 4 i 6. Z pojedynczej wartości 4 nie można bez dodatkowych informacji odtworzyć grupy. To abstrakcyjne dane, nie wartości kliniczne. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Comparison Between Trichoscopic and Histopathological Evaluations of Hair Parameters. [PMID 35592733](https://pubmed.ncbi.nlm.nih.gov/35592733/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; przykłady i grafiki fikcyjne. Recenzja kliniczna otwarta.
@@ -119,3 +134,5 @@ Duong i wsp. [4] badali rozkład gęstości włosów po obu stronach w grupie os
 4. Duong AN, Kincaid C, Phong C i wsp. Picking a Side: Preferential Laterality in Scalp Hair Density. [PMID 40177003](https://pubmed.ncbi.nlm.nih.gov/40177003/), DOI 10.1159/000541222. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne. Recenzja kliniczna otwarta.
 
 5. İritaş SY, Özcan D. The Value of Trichoscopy in the Follow-up of Treatment Response in Patients With Androgenetic Alopecia. Dermatol Pract Concept. 2024;14(1). [PMID 38048259](https://pubmed.ncbi.nlm.nih.gov/38048259/), DOI 10.5826/dpc.1401a1. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne. Recenzja otwarta.
+
+6. Birch MP, Messenger JF, Messenger AG. Hair density, hair diameter and the prevalence of female pattern hair loss. Br J Dermatol. 2001;144(2):297–304. [PMID 11251562](https://pubmed.ncbi.nlm.nih.gov/11251562/), DOI 10.1046/j.1365-2133.2001.04018.x. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
