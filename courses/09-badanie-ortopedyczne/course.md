@@ -87,7 +87,7 @@
    - 4.1.1. Podstawy teoretyczne i anatomia kliniczna
    - 4.1.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 4.1.3. Przypadek kliniczny, dokumentacja i samoocena
-4.2. Mechanizm urazu
+4.2. Mechanizm urazu — [materiał praktyczny](4_2_mechanizm_urazu.md), [H5P do pilotażu](h5p/04_02_cztery_pola_opisu_urazu.h5p)
    - 4.2.1. Podstawy teoretyczne i anatomia kliniczna
    - 4.2.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 4.2.3. Przypadek kliniczny, dokumentacja i samoocena
