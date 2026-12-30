@@ -1672,6 +1672,21 @@ Młody mężczyzna opisuje krótkie osłabienie mięśni twarzy i kolan podczas 
 
 [H5P: cztery pola wywiadu napadowego](h5p/02_07_chronologia_zdarzenia.h5p) — klikana infografika, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia), trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: przed zdarzeniem, w trakcie, po zdarzeniu, braki i źródła; tabela scenariuszy C1–C6. Content-only; sprawdzono strukturę archiwum, test Moodle i niezależna recenzja kliniczna pozostają otwarte. 
 
+### 26.1. Pracownia wiarygodności i kompletności relacji świadka
+
+Mannan i Wieshmann [15] przedstawili 20 dorosłym ochotnikom nagranie jednego napadu i poprosili o pisemny opis. Punktowano osiem charakterystycznych elementów oraz odejmowano punkty za błędne obserwacje. Średnia punktów za prawidłowe elementy wyniosła 3,5, średnia ujemna −0,8, a wynik łączny 2,7. Zauważono różnice w kompletności relacji i pomyłki dotyczące strony. Nie jest to dowód, że świadek jest niewiarygodny jako osoba; informacja może zależeć od warunków obserwacji, zapamiętania oraz sposobu zadania pytania. Projekt obejmował jeden materiał, nie pełen zakres zdarzeń klinicznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| NS1 | 20 obserwatorów nazwano 20 pacjentami. | Rozdziel liczbę osób opisujących od liczby zdarzeń. |
+| NS2 | Średnią 3,5 opisano jako czas epizodu. | To wynik dydaktycznej oceny kompletności. |
+| NS3 | Świadek podał stronę, lecz nie był jej pewien. | Zachowaj relację wraz z oznaczeniem niepewności. |
+| NS4 | Nie zauważono określonej cechy, wpisano, że na pewno nie wystąpiła. | Brak obserwacji nie jest potwierdzeniem nieobecności cechy. |
+| NS5 | Dwa niezgodne zapisy ujednolicono bez wskazania źródeł. | Zachowaj oba i status rozbieżności. |
+| NS6 | Dokumentowanie odsuwa wezwanie pomocy w rzeczywistym zagrożeniu. | Natychmiast wezwać 112/999; nie czekać na uzupełnienie historii. |
+
+**Ćwiczenie redakcyjne:** w całkowicie fikcyjnej karcie świadek A zna jedynie czas, w którym zauważył zdarzenie, a świadek B opisuje późniejszy okres. Nie ustalamy początku na podstawie pierwszej obserwacji; osobno zapisujemy relacje i brakujące dane. Nie odtwarzamy nagrań napadów, nie symulujemy zdarzeń na uczestnikach ani nie rozstrzygamy rozpoznania. Oceniana jest zgodność tekstu ze źródłem i zachowanie ścieżki wyjaśnienia. H5P pozostaje powiązany.
+
 ## 27. Pytania kontrolne
 
 1. Czym różni się świadomość od reaktywności?
@@ -1751,6 +1766,8 @@ Poniższe źródła stanowią podstawę merytoryczną rozdziału. Zalecenia nale
 
 13. International League Against Epilepsy. [Updated classification of epileptic seizures (2025)](https://www.ilae.org/guidelines/definition-and-classification/updated-classification-of-epileptic-seizures-2025). EN, dostęp 26.12.2026.
 14. ILAE. [Updated classification of epileptic seizures: position paper](https://www.ilae.org/files/dmfile/updated-classification-of-epileptic-seizures-2025.pdf), 2025, s. 5–7 i tabela 3. EN; odsyłacz do źródłowej grafiki bez reprodukcji.
+
+15. Mannan JB, Wieshmann UC. How accurate are witness descriptions of epileptic seizures? Seizure. 2003;12(7):444–447. [PMID 12967571](https://pubmed.ncbi.nlm.nih.gov/12967571/), doi:10.1016/S1059-1311(03)00052-9. EN, abstrakt odczytano 30.12.2026; odsyłacz bez reprodukcji nagrania i systemu oceny.
 
 ### Materiały do dalszej nauki
 
