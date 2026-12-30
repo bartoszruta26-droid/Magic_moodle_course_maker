@@ -167,6 +167,21 @@ O'Reilly i wsp. [9] przeanalizowali odpowiedzi 19 ortopedów z jednego ośrodka 
 16/19 ≈ 84,2% ankietowanych wskazało pierwszy rodzaj trudności. Nie jest to odsetek konsultacji. Przygotuj dwie fikcyjne metryki tego samego spotkania: z perspektywy rozmówcy i organizatora. Zaznacz różnicę w celu, niewiadomą i punkt wspólny bez rozstrzygania wskazań operacyjnych. H5P pozostaje powiązany.
 
 
+## 13. Pracownia L. Przygotowanie pytań przed konsultacją
+
+Claassen i wsp. [10] opisali używanie narzędzia edukacyjnego przez 144 osoby z ramienia interwencyjnego badania randomizowanego. Narzędzie uruchomiło co najmniej raz 116 osób, spośród nich 87 zaklasyfikowano jako użytkowników aktywnych. Średni wynik kwestionariusza użyteczności SUS wyniósł 64,8 na 100 (SD 16,0). Analiza dotyczyła sposobu korzystania z narzędzia, nie wykazania przewagi klinicznej w całym badaniu. Lista pytań może ułatwiać organizację rozmowy, ale sama obecność listy nie gwarantuje zrozumienia ani uzyskania odpowiedzi.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WY49 | 87/116 uznano za odsetek wszystkich 144 uczestników. | Mianownik dotyczy użytkowników; w całej grupie 87/144 ≈ 60,4%. |
+| WY50 | Samo otwarcie narzędzia nazwano aktywnym wykorzystaniem. | To różne kategorie zachowania. |
+| WY51 | Wynik SUS 64,8 uznano za odsetek poprawionych objawów. | SUS jest miarą użyteczności, nie objawów. |
+| WY52 | Osoba bez dostępu do aplikacji nie otrzymuje listy pytań. | Zaproponuj równoważną wersję papierową lub ustną. |
+| WY53 | Pytanie z formularza potraktowano jako uzgodniony plan. | Zachowaj status pytania do omówienia. |
+| WY54 | W systemie figuruje znacznik „otwarto”, lecz brak odpowiedzi. | Nie wnioskuj o zrozumieniu; odnotuj brak potwierdzenia. |
+
+**Warsztat:** przygotuj trzy modelowe pytania organizacyjne (kto odpowiada za informację, jaki dokument można przynieść, jak ustalić następny kontakt). Rozdziel przekazanie, odczytanie i uzyskanie odpowiedzi. Wybierz dostępny format bez wprowadzania danych osobowych do aplikacji demonstracyjnej. H5P pozostaje powiązany. Nie ustalamy wskazań do leczenia ani rzeczywistych procedur.
+
 ## Źródła
 
 1. [What matters most to people in musculoskeletal physiotherapy consultations? A qualitative study](https://pubmed.ncbi.nlm.nih.gov/29550697/), PMID 29550697, EN, abstrakt odczytano 29.12.2026.
@@ -185,3 +200,5 @@ O'Reilly i wsp. [9] przeanalizowali odpowiedzi 19 ortopedów z jednego ośrodka 
 8. Samsson KS, Bernhardsson S, Larsson MEH. “Take me seriously and do something!” — a qualitative study exploring patients' perceptions and expectations of an upcoming orthopaedic consultation. BMC Musculoskelet Disord. 2017;18:367. [PMID 28838326](https://pubmed.ncbi.nlm.nih.gov/28838326/), doi:10.1186/s12891-017-1719-6. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 9. O'Reilly OC, Shamrock AG, Rosenbaum M, Clark CR, Patterson BM. Physician-patient communication in the orthopedic clinic: surgeon-identified challenges. Iowa Orthop J. 2022;42(1):275–281. [PMID 35821951](https://pubmed.ncbi.nlm.nih.gov/35821951/). EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+10. Claassen AAOM i wsp. An Electronic Health Tool to Prepare for the First Orthopedic Consultation: Use and Usability Study. JMIR Form Res. 2019;3(4):e13577. [PMID 31778119](https://pubmed.ncbi.nlm.nih.gov/31778119/), DOI 10.2196/13577. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
