@@ -86,11 +86,32 @@ flowchart TD
 
 Ocena: po 0–4 punkty za jakość odczytu, poprawność obliczeń, rozdzielenie klasyfikacji, bezpieczeństwo i komunikację. Próg 16/20 po korekcie błędów krytycznych. 
 
+## 6. Pracownia porównania rozpoznania z dokumentacją
+
+Przegląd systematyczny badań w podstawowej opiece zdrowotnej [5] rozpatrywał rozbieżności między rozpoznaniami POChP a wynikami spirometrii po leku rozszerzającym oskrzela. W czterech odpowiednio licznych badaniach osób z rozpoznaniem zapisanym w dokumentacji od 50% do 75% badanych wykazywało obturację w pomiarze wykonanym w ramach badania. Jest to zakres między badaniami, nie indywidualne prawdopodobieństwo błędu i nie wspólny wynik dla całej populacji. Brak potwierdzenia w konkretnym zbiorze wymaga analizy jakości, kryterium, chronologii oraz kontekstu. Nie uzasadnia samodzielnego usunięcia rozpoznania albo leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PC1 | Zakres 50–75% potraktowano jako średnią. | Rozróżnij zakres między badaniami i estymatę łączną. |
+| PC2 | Brak dokumentu nazwano brakiem obturacji. | Zapisz status nieustalony. |
+| PC3 | Wyniki z poradni przeniesiono na wszystkich mieszkańców. | Zachowaj populację i kryteria. |
+| PC4 | Raport bez oznaczenia jakości uznano za rozstrzygający. | Oznacz ograniczenie i przekaż właściwemu zespołowi. |
+| PC5 | Zgodność wpisów uznano za dowód rozpoznania. | Rozdziel miarę zgodności i ocenę kliniczną. |
+| PC6 | W sytuacji faktycznego nagłego zagrożenia oczekuje się na dokument. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w modelowych 20 kartach z wcześniejszym wpisem 12 zawiera raport z odnotowaną obturacją, pięć nie zawiera jej w raporcie, trzy nie mają dostępnego raportu. Udział udokumentowanych potwierdzeń w całym zbiorze to 60%, a wśród 17 kart z raportem około 70,6%. Nie łącz kategorii „brak raportu” i „brak odnotowanej obturacji”. Przygotuj notatkę obejmującą oba mianowniki i potrzebę profesjonalnej weryfikacji.
+
+### Interaktywna pracownia H5P
+
+[POChP — cztery pola opisu raportu](h5p/06_02_cztery_pola_opisu_pochp.h5p): klikalna infografika, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty PC1–PC6. Pakiet content-only wymaga odpowiednich bibliotek; import, renderowanie, dostępność oraz niezależna recenzja pozostają otwarte.
+
 ## Bibliografia
 
 1. GOLD. *Global Strategy for Prevention, Diagnosis and Management of COPD. 2027 Report*, v1.1, 20.11.2026. [Rozdział 2, aktualna wersja](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf).
 2. GOLD. *2027 Pocket Guide*, v1.0, 15.11.2026. [ABE assessment tool](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.0-15Nov2026_WMV.pdf#page=21).
 3. American Thoracic Society. *Pulmonary Rehabilitation Earns Strong Recommendation in New Clinical Practice Guideline*. 2023. [Komunikat ATS](https://site.thoracic.org/about-us/news/pulmonary-rehabilitation-earns-strong-recommendation-in-new-clinical-practice-guideline).
 4. American Thoracic Society. *Oxygen Therapy*. [Informacje ATS](https://site.thoracic.org/advocacy-patients/patient-resources/oxygen-therapy).
+
+5. Undiagnosed and 'overdiagnosed' COPD using postbronchodilator spirometry in primary healthcare settings: a systematic review and meta-analysis. [PMID 37130651](https://pubmed.ncbi.nlm.nih.gov/37130651/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia i grafika syntetyczne.
 
 Źródła sprawdzono 24.12.2026. Wymagane pozostają niezależna recenzja pulmonologiczna i próba importu Moodle.
