@@ -43,6 +43,22 @@ Zapisz wniosek każdego argumentu oraz oddzielnie metrykę potwierdzającą prze
 
 **Ćwiczenie:** wybierz dwie nazwy i przekształć je w konkretne, sprawdzalne zdania. Następnie podaj przykład dowodu, który mógłby potwierdzić każde z nich, oraz jeden warunek, który zmieniałby interpretację. Wskaż też, gdzie trzeba zachować niewiadomą. Oceniamy precyzję uzasadnienia, nie osobę ani jej przekonania. Dotychczasowy H5P pozostaje powiązany, a zasady przejścia w lekcji nie zmienią się bez testu Moodle.
 
+## Dodatkowy wybór C: kontrprzykład i granice wniosku
+
+Rozróżnienie dedukcji, indukcji i abdukcji opisuje [OpenStax, 5.4 Types of Inferences](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences). W dedukcji poprawność logiczna wymaga, aby prawdziwość przesłanek wykluczała fałszywość wniosku. Indukcja opiera się na obserwowanych prawidłowościach, lecz może nie obejmować wszystkich przypadków; abdukcja proponuje wyjaśnienie, które trzeba porównać z alternatywami. W codziennym poszukiwaniu prawdy warto nazwać użyty sposób rozumowania, zamiast przedstawiać każdą hipotezę jako stwierdzony fakt.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| A13 | Jeśli kartę zatwierdzono, ma numer. Karta ma numer, więc ją zatwierdzono. | Nie wynika: numer mógł powstać wcześniej. |
+| A14 | W modelu każdy zatwierdzony wpis jest widoczny; wpis X zatwierdzono. | Wniosek o widoczności wynika z przyjętych przesłanek. |
+| A15 | Trzy sprawdzone kopie są kompletne, więc wszystkie kopie są kompletne. | Uogólnienie wykracza poza obserwacje. |
+| A16 | Nie ma wpisu w raporcie, więc urządzenie jest zepsute. | Hipoteza wymaga porównania z innymi wyjaśnieniami. |
+| A17 | Kontrprzykład ujawnia błąd logiczny. | Nie oznacza automatycznie, że zakończenie argumentu jest fałszywe w rzeczywistości. |
+| A18 | Zmianę opinii po uzyskaniu nowych danych uznano za nieuczciwość. | Uzasadniona korekta może być wyrazem rzetelności. |
+
+**Warsztat:** skonstruuj kontrprzykład do A13, następnie zapisz poprawioną wersję twierdzenia, w której nie przesądzasz o zatwierdzeniu. Dopisz po jednej alternatywie do A16 i jednym sposobie ich rozróżnienia. Rozwiązanie porównaj z powyższą tabelą. Istniejący H5P pozostaje powiązany; nie zmieniamy logiki przejść lekcji.
+
+
 Poprawna odpowiedź jest początkiem uzasadnienia, nie końcem refleksji. Przejdź do podsumowania przyciskiem przygotowanym w lekcji. Na podstawie plików źródłowych nie można jeszcze potwierdzić, że przycisk działa po imporcie.
 
 Dodatkowe źródło: [Tomasz z Akwinu, Summa theologiae, I, q. 16, a. 1](https://www.newadvent.org/summa/1016.htm), EN, odczyt 28.12.2026.
@@ -50,3 +66,5 @@ Dodatkowe źródło: [Tomasz z Akwinu, Summa theologiae, I, q. 16, a. 1](https:/
 Dalsza lektura: [Tomasz z Akwinu, Summa theologiae, I, q. 16, a. 2](https://www.newadvent.org/summa/1016.htm), EN, odczyt 29.12.2026.
 
 Źródła odczytano 27–29.12.2026, EN; odsyłacze bez reprodukcji tekstów.
+
+Dalsza lektura: [OpenStax, 5.4 Types of Inferences](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences), EN, odczyt 30.12.2026. Parafraza i autorskie przykłady.
