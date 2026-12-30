@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>10.1 / 1</text>
+    </name>
+    <questiontext>
+      <text>Gorączka, splątanie i szybko szerząca się plamica. Co robisz?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Podejrzenie ciężkiego zakażenia wymaga działania bez zwłoki.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0">
+      <text>Powtarzam ucisk po 10 minutach</text>
+    </answer>
+    <answer fraction="0">
+      <text>Zaczynam próbę tarcia</text>
+    </answer>
+    <answer fraction="100">
+      <text>Natychmiast wzywam pomoc</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>10.1 / 2</text>
+    </name>
+    <questiontext>
+      <text>Co oznacza zblednięcie pod uciskiem?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Ucisk może przemieścić krew wewnątrz naczyń.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0">
+      <text>Pewną alergię</text>
+    </answer>
+    <answer fraction="100">
+      <text>Udział krwi w drożnych naczyniach</text>
+    </answer>
+    <answer fraction="0">
+      <text>Wykluczenie sepsy</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>10.1 / 3</text>
+    </name>
+    <questiontext>
+      <text>Blednie tło, pozostają fioletowe punkty. Jak zapisać wynik?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Wynik częściowy zachowuje informację o punktach.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Opisać obie składowe oddzielnie</text>
+    </answer>
+    <answer fraction="0">
+      <text>Pełne zblednięcie</text>
+    </answer>
+    <answer fraction="0">
+      <text>Brak reakcji całego pola</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>10.1 / 4</text>
+    </name>
+    <questiontext>
+      <text>Po potarciu widać jedynie płaską linię. Co stwierdzasz?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Rumień nie dowodzi obrzęku.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0">
+      <text>Pewny objawowy dermografizm</text>
+    </answer>
+    <answer fraction="0">
+      <text>Alergię pokarmową</text>
+    </answer>
+    <answer fraction="100">
+      <text>Rumień bez uchwytnego bąbla</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>10.1 / 5</text>
+    </name>
+    <questiontext>
+      <text>Co ogranicza interpretację próby po leku H1?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Zapisz lek i porę przyjęcia.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0">
+      <text>Lek zawsze nasila świąd</text>
+    </answer>
+    <answer fraction="100">
+      <text>Możliwe osłabienie bąbla</text>
+    </answer>
+    <answer fraction="0">
+      <text>Lek potwierdza rozpoznanie</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>10.1 / 6</text>
+    </name>
+    <questiontext>
+      <text>Jak wykonać bodziec w próbie jakościowej?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Należy uniknąć urazu.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100">
+      <text>Gładkim tępym narzędziem po zdrowej skórze</text>
+    </answer>
+    <answer fraction="0">
+      <text>Paznokciem po nadżerce</text>
+    </answer>
+    <answer fraction="0">
+      <text>Igłą do wystąpienia bólu</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>10.1 / 7</text>
+    </name>
+    <questiontext>
+      <text>Jak ocenić liniowy bąbel po 10 minutach?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Istotna jest zgodność reakcji z objawami.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0">
+      <text>Ustalić konkretny alergen</text>
+    </answer>
+    <answer fraction="0">
+      <text>Rozpoznać zakażenie</text>
+    </answer>
+    <answer fraction="100">
+      <text>Zapytać o świąd i porównać z wywiadem</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>10.1 / 8</text>
+    </name>
+    <questiontext>
+      <text>Co zrobić przy duszności podczas ćwiczenia?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Zagrożenie oddechowe ma pierwszeństwo.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0">
+      <text>Poczekać na wysypkę</text>
+    </answer>
+    <answer fraction="100">
+      <text>Przerwać i uruchomić pomoc ratunkową</text>
+    </answer>
+    <answer fraction="0">
+      <text>Dokończyć pomiar</text>
+    </answer>
+  </question>
+</quiz>
