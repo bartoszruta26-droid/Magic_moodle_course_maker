@@ -127,6 +127,21 @@ W art. 31 ustawy o PIP [2–3] protokół dokumentuje ustalenia kontroli, a art.
 
 **Warsztat:** przygotuj tabelę czterech fikcyjnych dokumentów, w której zapiszesz typ, źródło, wersję, status i osobę odpowiedzialną za weryfikację. W dwóch wpisach brakuje potwierdzenia realizacji, więc nie zamykaj ich automatycznie. Wskaż, jakie informacje należy przekazać specjaliście BHP lub prawnikowi, bez odtwarzania urzędowych druków i bez rzeczywistych danych. Oceniaj poprawność klasyfikacji, nie skuteczność postępowania.
 
+## 10. Pracownia G — zgłoszenie zdarzenia i postępowanie powypadkowe
+
+PIP [8] opisuje obowiązki pracodawcy związane z wypadkami przy pracy, w tym odrębne zadania dotyczące zapewnienia pomocy, ograniczenia zagrożenia, zgłoszenia właściwym organom w przypadkach wskazanych w przepisach oraz ustalenia okoliczności i przyczyn. Art. 234 Kodeksu pracy przewiduje niezwłoczne zawiadomienie właściwego inspektora pracy i prokuratora w określonych sytuacjach, w tym wypadku śmiertelnego, ciężkiego lub zbiorowego. Obowiązki te nie są zastępowane notatką wewnętrzną. W konkretnym przypadku ustalenie kwalifikacji prawnej wymaga kompetentnej oceny i aktualnych przepisów. Nie odtwarzamy wypadków ani nie wykonujemy technicznych prób urządzeń.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PIP31 | Pracownik odnotował zdarzenie wewnętrznie. | Rozdziel zawiadomienie wewnętrzne i obowiązek powiadomienia właściwych organów. |
+| PIP32 | Uzupełnienie formularza ma opóźniać pomoc. | W realnym zagrożeniu natychmiast wezwać 112. |
+| PIP33 | Plan zapobiegania podobnym zdarzeniom uznano za wykonany. | Sprawdź rzeczywisty efekt. |
+| PIP34 | Przyczynę zdarzenia wpisano bez ustalenia faktów. | Oddziel obserwację i nieustaloną przyczynę. |
+| PIP35 | Dane poszkodowanego rozpowszechniono w grupie szkoleniowej. | Zapewnij prywatność; ćwiczenie syntetyczne. |
+| PIP36 | Notatkę szkoleniową przedstawiono jako protokół powypadkowy. | Rozróżnij rodzaje dokumentów. |
+
+**Warsztat:** przygotuj cztery fikcyjne etapy rejestru: zgłoszenie, właściwa reakcja, ustalenie okoliczności, potwierdzenie działań zapobiegawczych. Uwzględnij zakres roli organizatora i specjalisty BHP. Nie przesądzaj odpowiedzialności prawnej, nie wysyłaj żadnego rzeczywistego zgłoszenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Państwowa Inspekcja Pracy. [Cele i zadania](https://www.pip.gov.pl/o-nas/cele-i-zadania).
@@ -139,5 +154,7 @@ W art. 31 ustawy o PIP [2–3] protokół dokumentuje ustalenia kontroli, a art.
 6. PIP. [Odpowiedzialność i podstawowe obowiązki pracodawcy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/odpowiedzialnosc-i-podstawowe-obowiazki-pracodawcy?tmpl=pdf), omówienie art. 207 i 304. PL, odczyt 30.12.2026. Parafraza autorska; recenzja prawna otwarta.
 
 7. OIP Białystok. [Nowe obowiązki i uprawnienia organów PIP wynikające ze zmiany ustawy](https://bialystok.pip.gov.pl/aktualnosci/nowe-obowiazki-i-uprawnienia-organow-panstwowej-inspekcji-pracy-wynikajace-ze-zmiany-ustawy-o-pip), omówienie art. 26. PL, odczyt 30.12.2026. Parafraza autorska; recenzja prawna otwarta.
+
+8. PIP. [Wypadek przy pracy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy); OIP Bydgoszcz. [Zgłoś wypadek](https://bydgoszcz.pip.gov.pl/kontakt/uzyskaj-porade/zglos-wypadek?tmpl=pdf). PL, odczyt 30.12.2026; parafraza autorska, art. 234 KP. Niezależna recenzja prawna otwarta.
 
 Dla pracowni F zob. szczególnie art. 31–36 aktu [2] oraz art. 1 pkt 11–16 nowelizacji [3], s. 5–8. Źródła odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie. Nie jest to aktualna porada w indywidualnej sprawie.
