@@ -129,6 +129,21 @@ George i wsp. [8] w prospektywnym badaniu obserwacyjnym 50 osób z idiopatycznym
 
 **Ćwiczenie:** w 20 fikcyjnych parach zapisów 12 spełnia umowną definicję A, dziewięć B, siedem obie. Obie: 35%; tylko A: pięć; tylko B: dwie; żadna: sześć. Nie utożsamiaj z prawdziwymi skalami. H5P pozostaje powiązany.
 
+## Pracownia — hipotezy trafności konstruktu i granice populacji
+
+Romich i wsp. [9] analizowali wyniki trzech miar PROMIS u 135 dorosłych z idiopatycznymi miopatiami zapalnymi z pięciu państw, z wyłączeniem osób z wtrętowym zapaleniem mięśni. Potwierdzono odpowiednio 5 z 6, 4 z 5 i 3 z 4 hipotez dotyczących związku miar wpływu bólu, zmęczenia i funkcji fizycznej z innymi danymi. Wysoka spójność wewnętrzna nie likwidowała efektu pułapowego miary wpływu bólu. To dowody trafności określonych konstruktów w określonym zakresie, nie diagnostycznej trafności rozpoznawania miopatii ani pewności zastosowania do wyłączonych grup.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MI37 | Pięć krajów nazwano pięcioma niezależnymi próbami randomizowanymi. | Zachowaj rzeczywisty projekt. |
+| MI38 | Wyniki przeniesiono na wykluczoną podgrupę. | Sprawdź kryteria włączenia. |
+| MI39 | 5/6 hipotez opisano jako pięciu pacjentów z poprawą. | Jednostką są hipotezy. |
+| MI40 | Wysoki współczynnik spójności uznano za czułość diagnostyczną. | Rozróżnij właściwości pomiarowe. |
+| MI41 | Trzy domeny dodano do wspólnego wyniku bez walidacji. | Zachowaj oddzielne miary. |
+| MI42 | Dwie publikacje OMERACT automatycznie uznano za niezależne kohorty. | Ustal dobór, miejsca i ewentualne nakładanie się prób. |
+
+**Ćwiczenie:** oblicz 5/6 ≈ 83,3%, 4/5 = 80%, 3/4 = 75%. To udziały hipotez, nie odpowiedzi pacjentów. Nie reprodukujemy instrumentów i nie wykonujemy badań osób. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NHS. [Myositis](https://www.nhs.uk/conditions/myositis/), EN, odczyt 30.12.2026.
@@ -144,5 +159,7 @@ George i wsp. [8] w prospektywnym badaniu obserwacyjnym 50 osób z idiopatycznym
 7. Assessing the content validity of patient-reported outcome measures in adult myositis: A report from the OMERACT myositis working group. [PMID 32906029](https://pubmed.ncbi.nlm.nih.gov/32906029/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne.
 
 8. George TB, Keret S, Pillai AC i wsp. Fatigue is common in myositis and is associated with disease activity. Semin Arthritis Rheum. 2025;73:152730. [PMID 40273743](https://pubmed.ncbi.nlm.nih.gov/40273743/), DOI 10.1016/j.semarthrit.2025.152730. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. Romich E, Saygin D, DiRenzo D i wsp. Construct validity of PROMIS pain interference, fatigue, and physical function as patient-reported outcomes in adults with idiopathic inflammatory myopathies: An international study from the OMERACT myositis working group. Semin Arthritis Rheum. 2024;68:152534. [PMID 39159576](https://pubmed.ncbi.nlm.nih.gov/39159576/), DOI 10.1016/j.semarthrit.2024.152534. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; nie ustalono niezależności próby od pozostałych publikacji OMERACT.
 
 Odsyłacze bez reprodukcji narzędzi. Recenzja kliniczna i testy Moodle otwarte.
