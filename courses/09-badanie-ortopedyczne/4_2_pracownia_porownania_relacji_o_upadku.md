@@ -96,6 +96,21 @@ Sanders i wsp. [5] porównali roczną relację retrospektywną z bieżącymi kal
 
 **Ćwiczenie:** w modelu 20 osób z wpisem kalendarzowym 16 wspomniało zdarzenie po roku, a cztery nie. Udział zgodnych zgłoszeń wynosi 80%, lecz bez danych osób bez wpisu nie obliczamy swoistości. W protokole pozostaw oba źródła. Nie odtwarzaj upadku ani nie badaj uczestników. W realnym zagrożeniu natychmiast wezwij 112/999. H5P pozostaje powiązany.
 
+## Pracownia G — zgodność relacji w tym samym oknie czasowym
+
+Hannan i wsp. [6] porównali bieżące zapisy kalendarzowe z trzymiesięcznym wywiadem telefonicznym w podpróbie projektu MOBILIZE Boston. Z kohorty 765 osób wybrano losowo 218 uczestników. W abstrakcie podano, że spośród 36 osób z upadkiem odnotowanym w kalendarzu dziewięć nie zgłosiło zdarzenia w rozmowie telefonicznej. Współczynnik kappa wynosił 0,74 (95% CI 0,68–0,80). To miara zgodności klasyfikacji, nie odsetek poprawnych diagnoz urazu. Badanie porównywało ten sam przedział czasu. Nie należy traktować kalendarza jako nieomylnego zapisu wszystkich zdarzeń ani stygmatyzować osoby, która pamięta je inaczej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| A31 | 765 i 218 opisano jako dwie niezależne kohorty. | Zachowaj relację próby i podpróby. |
+| A32 | Dziewięć osób nazwano dziewięcioma zdarzeniami. | Rozdziel jednostki. |
+| A33 | Kappa 0,74 opisano jako 74% trafnych rozpoznań. | Rozdziel zgodność i trafność. |
+| A34 | Zestawiono relacje z różnych przedziałów czasu. | Ustal wspólne okno. |
+| A35 | Nieobecny wpis utożsamiono z brakiem urazu. | Zapisz status nieustalony. |
+| A36 | W realnym zagrożeniu oczekuje się na kalendarz. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** oblicz 27/36 = 75% i 9/36 = 25%. Wartości mówią o odtworzeniu informacji względem zapisu kalendarzowego, nie o częstości złamań. W modelowym raporcie określ źródła, okres, mianownik i ograniczenie. Nie odtwarzaj upadku ani nie badaj uczestników. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Mackenzie L, Byles J, D'Este C. Validation of self-reported fall events in intervention studies. Clin Rehabil. 2006;20(4):331–339. [PMID 16719031](https://pubmed.ncbi.nlm.nih.gov/16719031/), DOI 10.1191/0269215506cr947oa. EN, abstrakt sprawdzony 30.12.2026. Parafraza autorska; dane ćwiczenia fikcyjne.
@@ -107,5 +122,7 @@ Sanders i wsp. [5] porównali roczną relację retrospektywną z bieżącymi kal
 4. Adamczewska N, Vassallo M, Thomas PW i wsp. Feasibility and Accuracy of Different Methods for Collecting Data on Falls Among Older People With Dementia. Alzheimer Dis Assoc Disord. 2020;34(4):362–365. [PMID 31789633](https://pubmed.ncbi.nlm.nih.gov/31789633/), DOI 10.1097/WAD.0000000000000364. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 5. Sanders KM, Stuart AL, Scott D i wsp. Validity of 12-Month Falls Recall in Community-Dwelling Older Women Participating in a Clinical Trial. Int J Endocrinol. 2015;2015:210527. [PMID 26273292](https://pubmed.ncbi.nlm.nih.gov/26273292/), DOI 10.1155/2015/210527. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+6. Hannan MT, Gagnon MM, Aneja J i wsp. Optimizing the tracking of falls in studies of older participants: comparison of quarterly telephone recall with monthly falls calendars in the MOBILIZE Boston Study. Am J Epidemiol. 2010;171(9):1031–1036. [PMID 20360242](https://pubmed.ncbi.nlm.nih.gov/20360242/), DOI 10.1093/aje/kwq024. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Cel rozbudowy 2500–3500 słów dla pracowni; niezależna recenzja ortopedyczna i Moodle otwarte.
