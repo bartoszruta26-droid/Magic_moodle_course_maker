@@ -166,6 +166,21 @@ W przekrojowym badaniu Kumar i wsp. [10] w Indiach u 105 spośród 208 osób z r
 
 105/208 ≈ 50,5% próby zgłaszało ból, a 36/105 ≈ 34,3% podgrupy z bólem nie miało uchwytnej nieprawidłowości w zastosowanej metodzie. W fikcyjnej karcie zapisz osobno relację, wynik i ograniczony zakres interpretacji. Nie przeprowadzamy rzeczywistej oceny, badania obrazowego ani kwestionariusza. H5P pozostaje powiązany.
 
+## Pracownia: aktywność choroby, ból i obrazowanie
+
+W tureckim badaniu pilotażowym Akdeniz Leblebicier i wsp. [11] uwzględniono 60 barków u 30 kobiet z reumatoidalnym zapaleniem stawów. Częściej opisywano zmiany kaletki podnaramiennej w grupie umiarkowanej aktywności choroby niż w grupie niskiej aktywności; inny zestaw cech z obrazowania częściej występował w barkach z historią bólu. To dwa odmienne porównania. Aktywność choroby oceniana w skali oraz relacja dotycząca konkretnego barku nie stanowią jednej zmiennej. Próba pilotażowa nie przesądza o przyczynach bólu ani przydatności konkretnej terapii.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| KB49 | 60 barków nazwano 60 niezależnymi uczestniczkami. | 30 osób po dwa barki; obserwacje mogą być zależne. |
+| KB50 | 33/60 zmian dotyczących ścięgna uznano za 55% osób z zapaleniem kaletki. | To inna struktura i jednostka obserwacji. |
+| KB51 | Umiarkowaną aktywność choroby utożsamiono z bólem konkretnego barku. | Rozdziel zmienną dotyczącą osoby i relację lokalną. |
+| KB52 | Różnicę między grupami nazwano dowodem jednej przyczyny. | Badanie pilotażowe nie ustala związku przyczynowego. |
+| KB53 | Wynik u kobiet przeniesiono na wszystkie populacje. | Określ zakres doboru i potrzebę dalszych danych. |
+| KB54 | Wniosek naukowy zastąpił indywidualną ocenę. | Nie orzekaj o rozpoznaniu lub leczeniu na podstawie karty. |
+
+W fikcyjnym zbiorze czterech osób przypisano po dwa zapisy barków. U jednej osoby dwa zapisy zawierają tę samą cechę, u drugiej jeden, a u pozostałych żaden. Odsetek zapisów wynosi 3/8=37,5%, odsetek osób z przynajmniej jednym wpisem 2/4=50%. Porównaj mianowniki i zachowaj identyfikatory par. Pracownia bez badania uczestników, obrazowania lub rzeczywistych dokumentów; odpowiedzi pozostają materiałem do recenzji klinicznej.
+
 ## Źródła
 
 1. NHS. [Bursitis](https://www.nhs.uk/conditions/bursitis/), EN.
@@ -185,3 +200,5 @@ W przekrojowym badaniu Kumar i wsp. [10] w Indiach u 105 spośród 208 osób z r
 9. Eliason A, Harringe M, Engström B, Sunding K, Werner S. Bilateral ultrasound findings in patients with unilateral subacromial pain syndrome. Physiother Theory Pract. 2022;38(13):2568–2579. [PMID 34402715](https://pubmed.ncbi.nlm.nih.gov/34402715/), doi:10.1080/09593985.2021.1962462, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji procedur i rycin; recenzja kliniczna otwarta.
 
 10. Kumar G, Kumar R, Singh A, et al. Shoulder Pain in Rheumatoid Arthritis: Ultrasound Findings and Clinical Correlations. Cureus. 2025;17(5):e84228. [PMID 40525077](https://pubmed.ncbi.nlm.nih.gov/40525077/), doi:10.7759/cureus.84228, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji procedur, rycin i kwestionariuszy; recenzja kliniczna otwarta.
+
+11. Akdeniz Leblebicier M i wsp. Relationship between shoulder ultrasound findings and disease activity in patients with rheumatoid arthritis: A pilot study. Arch Rheumatol. 2022;37(1):77–84. [PMID 35949880](https://pubmed.ncbi.nlm.nih.gov/35949880/), doi:10.46497/ArchRheumatol.2022.8818, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji rycin i procedur.
