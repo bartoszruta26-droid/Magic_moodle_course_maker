@@ -1218,3 +1218,21 @@ Najważniejsze jest rozpoznanie zagrożenia, ochrona życia i zdrowia, szybkie w
 **Informacja zwrotna:** 2 min obserwacji nie stanowią dowodu dwuminutowego napadu. Powtarzające się drgawki bez odzyskania świadomości i pierwszy napad należą do sytuacji alarmowych; nie czekaj na komplet danych. Przy nagłym zagrożeniu wezwij 112/999 i stosuj się do poleceń dyspozytora. Źródło: [Pacjent.gov.pl](https://pacjent.gov.pl/aktualnosc/jak-reagowac-na-atak-epilepsji), [NICE NG217, rozdział 7](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures) (odsyłacze zweryfikowane 27.12.2026). Zasady dla różnych typów napadów nie są zamienne. 
 
 [H5P: cztery pola osi czasu](h5p/11_04_czas_napadu_i_powrot_kontaktu.h5p) — interaktywna infografika, etapy i animacja z tekstową alternatywą w tabeli, trzy pytania z objaśnieniami. Import i renderowanie pozostają do sprawdzenia. Ocena: po 1 pkt za rozpoznanie ograniczenia i neutralny zapis, maks. 12. Recenzja neurologiczna otwarta.
+
+
+## 30. Warsztat: pamięć świadka, pewność i zakres obserwacji
+
+W brytyjskim badaniu eksperymentalnym [23] uczestnicy oglądali nagranie zdarzenia napadowego, a później odpowiadali na 15 ujednoliconych pytań. Spośród 304 uczestników 295 obejrzało całe nagranie; 94,7% ukończyło obserwację uzupełniającą. Po dwóch tygodniach odsetek poprawnych odpowiedzi wynosił 54,4%. Deklarowana pewność słabo odpowiadała dokładności odpowiedzi, a pilotaż wskazał możliwą poprawę późniejszego przypominania po wcześniejszych ustrukturyzowanych pytaniach. To badanie warunków eksperymentalnych, nie sposób samodzielnego rozróżniania napadów ani reguła dla każdego świadka. Traktuj relację z szacunkiem, zaznacz jej zakres i nieustalone elementy.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| CP7 | Świadek jest całkowicie pewny, więc zapisano rozpoznanie. | Pewność relacji i trafność wniosku są różne. |
+| CP8 | 15 pytań przedstawiono jako 15 uczestników. | Rozdziel jednostki. |
+| CP9 | Niepamiętany fragment wpisano jako brak objawu. | Zachowaj status nieustalony. |
+| CP10 | Odsetek poprawnych odpowiedzi odniesiono do liczby diagnoz. | Dotyczy odpowiedzi w badaniu eksperymentalnym. |
+| CP11 | Pilotaż uznano za gotowy standard postępowania. | Uwzględnij ograniczenia i potrzebę dalszych badań. |
+| CP12 | W realnym nagłym zagrożeniu oczekuje się na odpowiedzi świadka. | Niezwłocznie wezwać 112/999. |
+
+**Ćwiczenie:** oblicz 295/304 ≈ 97,0%. To udział oglądających całe nagranie, nie zgodność rozpoznań. Przygotuj dwie neutralne relacje o całkowicie fikcyjnych zdarzeniach, rozdzielając obserwację i interpretację. Nie oglądamy rzeczywistych nagrań napadów, nie odtwarzamy drgawek, nie wykonujemy badania. H5P pozostaje powiązany.
+
+23. How accurate are witnesses of first suspected seizures in recalling semiology at clinically relevant timepoints? A UK experimental study with a pilot intervention. [PMID 40913485](https://pubmed.ncbi.nlm.nih.gov/40913485/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia fikcyjne, recenzja neurologiczna otwarta.
