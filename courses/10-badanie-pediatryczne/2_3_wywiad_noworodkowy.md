@@ -69,6 +69,21 @@ Techniczny dokument WHO dotyczący wskaźników rutynowych danych placówek [3] 
 
 **Warsztat:** rozpisz modelowy rejestr dziesięciu zaplanowanych kontaktów. Siedem potwierdzono, dwa nie mają ustalonego statusu, jeden odwołano. Potwierdzone wykonanie to 70%, a nie 90%, ponieważ niewiadome nie stanowią dowodu realizacji. Gdy grupa otrzymuje drugą tabelę z pięcioma notatkami dotyczącymi jednego kontaktu, należy opisać je jako jeden kontakt i pięć zapisów, o ile identyfikacja jest potwierdzona. Opracuj zrozumiałą informację o tym, czego nie ustalono, bez danych rzeczywistych rodzin.
 
+## 2.3.5. Pracownia skuteczności informacji po wypisie
+
+W projekcie poprawy jakości [4] dotyczącym edukacji przy wypisie zdrowych noworodków oceniano pamiętanie informacji przez matki w rozmowach kontrolnych. W początkowym okresie z udziałem 93 osób średni odsetek poprawnych odpowiedzi wynosił 69%. Po zmianie organizacji edukacji raportowano przesunięcia średniej do 83% i później 86%. To wynik projektu poprawy jakości w konkretnym systemie; nie dowód, że każde dziecko było bezpieczne, ani że każda matka zrozumiała każde zalecenie. Nie wolno obciążać rodziny odpowiedzialnością za niezrozumiałą informację.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WN13 | Odsetek poprawnych odpowiedzi nazwano odsetkiem zdrowych niemowląt. | Rozdziel miarę edukacyjną i zdrowotną. |
+| WN14 | 93 osoby opisano jako 93 odpowiedzi. | Zachowaj jednostkę analizy. |
+| WN15 | Przesunięcie średniej przypisano każdej rodzinie. | Wynik dotyczy grupy. |
+| WN16 | Wysłanie dokumentu oznacza jego zrozumienie. | Sprawdź odrębnie odbiór i zrozumienie. |
+| WN17 | Niezrozumienie instrukcji nazwano brakiem troski. | Użyj neutralnej komunikacji i jasnych objaśnień. |
+| WN18 | Rodzina ma czekać na test wiedzy przy realnym zagrożeniu. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj neutralną rozmowę o fikcyjnym dokumencie wypisu. Poproś odbiorcę o wyjaśnienie własnymi słowami, kogo należy powiadomić o problemie i gdzie uzyskać pomoc. Nie podawaj zaleceń klinicznych dotyczących karmienia ani leczenia. W modelowym zestawie 20 pytań poprawnie objaśniono 14, następnie 17. To wzrost z 70% do 85%, czyli o 15 punktów procentowych, nie miara redukcji ryzyka zdrowotnego.
+
 ## Interaktywne H5P
 
 Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty WN1–WN6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle pozostaje otwarta.
@@ -79,5 +94,7 @@ Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s b
 2. NICE. [Postnatal care, NG194, 1.4.7–1.4.9](https://www.nice.org.uk/guidance/ng194/resources/postnatal-care-pdf-66142082148037#page=25).
 
 3. WHO. [Routine health facility data indicators for maternal, newborn, child and adolescent health](https://cdn.who.int/media/docs/default-source/mca-documents/rmncah/guidance-for-mncah-managers/2_routine-health-facility-indicators-for-mncah.pdf#page=24), s. 24. EN, odczyt 30.12.2026. Parafraza autorska; modelowe rejestry nie są wskaźnikami WHO.
+
+4. Improving Guidance and Maternal Knowledge Retention After Well-Newborn Unit Discharge. [PMID 35075487](https://pubmed.ncbi.nlm.nih.gov/35075487/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i dane ćwiczenia syntetyczne.
 
 Źródła EN odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie; niezależna recenzja kliniczna i próba importu pozostają otwarte.
