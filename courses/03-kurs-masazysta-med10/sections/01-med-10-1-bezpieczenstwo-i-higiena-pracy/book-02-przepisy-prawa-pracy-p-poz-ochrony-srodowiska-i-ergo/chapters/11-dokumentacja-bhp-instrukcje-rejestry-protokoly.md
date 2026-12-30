@@ -131,6 +131,21 @@ W § 39a ust. 3 ogólnych przepisów BHP, wprowadzonym nowelizacją z 2007 r. [6
 
 Przygotuj kontrolę kompletności 10 fikcyjnych dokumentów: siedem zawiera opis stanowiska, osiem metrykę czasową, pięć oba. Oba: 50%; tylko opis: dwa; tylko metryka: trzy; żadne: zero. Jest to test zapisu, nie prawna certyfikacja ani pomiar ryzyka. H5P pozostaje powiązany.
 
+## 10. Pracownia H. Plan działania i sprawdzenie wykonania w OiRA
+
+EU-OSHA opisuje OiRA jako narzędzie wspierające małe organizacje w porządkowaniu oceny ryzyka oraz dokumentowaniu wyników i planu działań [8]. Wskazuje także potrzebę udziału pracowników, przekazywania informacji o wynikach, przeglądu dokumentacji oraz weryfikacji wymagań krajowych [9]. Automatycznie wygenerowany raport nie jest gwarancją, że wszystkie zagrożenia zostały rozpoznane i że działania wykonano. W ćwiczeniu nie tworzymy rzeczywistej oceny ryzyka; analizujemy obieg dokumentów i statusy.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BHP31 | Wygenerowany raport jest jedynym dowodem wdrożenia. | Rozdziel plan, potwierdzenie działania i kontrolę rezultatu. |
+| BHP32 | Pominięto zadania wykonywane po zakończeniu głównych godzin pracy. | Zachowaj pełny zakres opisywanych czynności do przeglądu. |
+| BHP33 | Użytkownik oznaczył wszystkie pozycje bez sprawdzenia. | Nie utożsamiaj zaznaczeń z obserwacjami. |
+| BHP34 | Pracownicy nie otrzymali informacji o ustaleniach. | Zaznacz brak komunikacji, wskaż odpowiedzialną rolę. |
+| BHP35 | Narzędzie europejskie opisano jako samodzielny polski akt prawny. | Sprawdź obowiązujące przepisy krajowe. |
+| BHP36 | Fikcyjna karta zawiera rzeczywiste dane pracowników. | Użyj danych syntetycznych. |
+
+W modelowym rejestrze 12 zadań dziewięć ma przypisaną rolę, osiem termin, sześć oba. Oba: 50%; tylko rola: trzy; tylko termin: dwie; żadne: jedna. Zaproponuj metrykę potwierdzenia wykonania, bez ingerencji w realne dokumenty. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ELI. [Ogólne przepisy bezpieczeństwa i higieny pracy, tekst jednolity](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), § 39 i § 41, PL. Przed zastosowaniem sprawdzić aktualne zmiany.
@@ -143,6 +158,9 @@ Przygotuj kontrolę kompletności 10 fikcyjnych dokumentów: siedem zawiera opis
 
 6. ELI. [Dz.U. 2007 poz. 330 – nowelizacja wprowadzająca § 39a](https://eli.gov.pl/api/acts/DU/2007/330/text.pdf#page=2), PL.
 7. ELI. [Dz.U. 2021 poz. 2088 – późniejsza nowelizacja ogólnych przepisów BHP](https://eli.gov.pl/api/acts/DU/2021/2088/text.html), PL; przed zastosowaniem sprawdzić pełny aktualny stan prawny.
+
+8. EU-OSHA. [OiRA: bezpłatne i proste narzędzia oceny ryzyka](https://osha.europa.eu/pl/tools-and-resources/oira), PL, odczyt 30.12.2026.
+9. EU-OSHA. [How to carry out a risk assessment](https://oira.osha.europa.eu/en/how-carry-out-risk-assessment), EN, odczyt 30.12.2026. Odsyłacze, nie potwierdzenie wykonania oceny.
 
 Odczyt 30.12.2026. Zastąpiono ogólny szablon zabiegowy treścią adekwatną do dokumentacji BHP; poprzednia wersja w historii Git. Recenzja prawna i BHP, Moodle otwarte.
 
