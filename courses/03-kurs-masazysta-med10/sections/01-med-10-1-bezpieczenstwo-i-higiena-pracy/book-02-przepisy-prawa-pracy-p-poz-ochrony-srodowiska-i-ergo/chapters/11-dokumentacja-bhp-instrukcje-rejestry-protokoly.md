@@ -1,55 +1,79 @@
 # 1.2.10. Dokumentacja BHP: instrukcje, rejestry, protokoły
 
-*Rozdział szczegółowy (podrozdział) tematu 1.2 — Przepisy prawa pracy, p.poż., ochrony środowiska i ergonomii*
+*Rozdział szczegółowy tematu 1.2 — przepisy prawa pracy, ochrony przeciwpożarowej, ochrony środowiska i ergonomii.*
 
-## Dlaczego to ważne
+> Materiał dydaktyczny do niezależnej recenzji BHP i prawnej. Wszystkie przykłady są fikcyjne. Nie jest to instrukcja zakładowa gotowa do zatwierdzenia, protokół powypadkowy ani dokumentacja medyczna. Nie przeprowadzamy zabiegów. Ukończenie tej pracowni nie nadaje kwalifikacji państwowej MED.10.
 
-Dokumentacja masażysty: karta pacjenta (wywiad, przeciwwskazania, kwalifikacja), karta zabiegowa (czas, techniki, reakcje), zgody (zabieg, RODO), skierowania i karty zdarzeń niepożądanych. Standard: wpisy niezwłoczne, czytelne, datowane, podpisane; przechowywanie zabezpieczone; prawo pacjenta do kopii (ustawa o prawach pacjenta). To nie formalność— to obrona dobra pacjenta i Ciebie samego.
+## 1. Cele i znaczenie dokumentacji
 
-## Istota zagadnienia — ujęcie systematyczne
+Uczestnik odróżnia instrukcję BHP, ocenę ryzyka zawodowego, zapis szkolenia, rejestr zdarzeń i dokument powypadkowy. Potrafi wskazać ich właściciela, odbiorcę, zakres, wersję i status. Wie, że podpisanie formularza nie zastępuje rzeczywistego zapewnienia bezpieczeństwa. W miejscu pracy dokumentacja powinna wspierać rozpoznawanie zagrożeń oraz realizację działań ochronnych, nie tylko wykazywać obecność papieru podczas kontroli.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Przepisy ogólne BHP, w szczególności § 39 i § 41 [1], oraz materiały Państwowej Inspekcji Pracy [2] wskazują znaczenie dokumentowania ryzyka i dostępności aktualnych instrukcji. Odpowiedzialność pracodawcy i rzeczywisty zakres dokumentów wynikają z aktualnego prawa oraz organizacji konkretnego stanowiska. W kursie nie rozstrzygamy indywidualnie, czy dana jednoosobowa praktyka podlega każdemu obowiązkowi pracodawcy.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+| Dokument | Funkcja | Czego sam dokument nie potwierdza |
+|---|---|---|
+| Ocena ryzyka | Identyfikacja zagrożeń i środków ochronnych dla stanowiska | Że wszystkie środki wdrożono |
+| Instrukcja BHP | Opis bezpiecznej organizacji pracy i reakcji awaryjnej | Że pracownik zna i rozumie aktualną wersję |
+| Zapis szkolenia | Potwierdzenie określonej czynności szkoleniowej | Że później nie wystąpiło zagrożenie |
+| Rejestr kontroli | Historia sprawdzeń i ustaleń | Że każdą usterkę usunięto |
+| Zapis incydentu | Zachowanie informacji o zdarzeniu i jego okolicznościach | Kwalifikacji prawnej wypadku ani winy osoby |
 
-## Metodyka postępowania — krok po kroku
+Dokumentacja BHP nie jest kartą pacjenta. Ochrona informacji dotyczy obu zbiorów, lecz ich cel, zakres dostępu, podstawy przechowywania i obowiązki różnią się. Właściwe zasady trzeba ustalić na podstawie przepisów i rodzaju działalności. Nie przenosimy danych zdrowotnych do ogólnego rejestru dla wygody.
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+## 2. Pracownia A: metryka instrukcji
 
-## Scenariusz sytuacyjny (studium przypadku)
+Przeanalizuj fikcyjną instrukcję stanowiska w gabinecie. W jej nagłówku zapisz nazwę i zakres, wersję, datę, odpowiedzialną rolę oraz status zatwierdzenia. Rozdziel czynności organizacyjne przed rozpoczęciem pracy, podczas niej, po jej zakończeniu i sposób zgłaszania awarii. § 41 [1] opisuje te obszary instrukcji; nie upoważnia do zastosowania dowolnego szablonu bez uwzględnienia zagrożeń danego stanowiska.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+| Pole | Modelowy zapis |
+|---|---|
+| Identyfikator | BHP-SYN-01 |
+| Wersja | Robocza 0.2 |
+| Zakres | Organizacja fikcyjnego stanowiska |
+| Odpowiedzialność | Rola wymagająca uzgodnienia |
+| Dostępność | Projekt do sprawdzenia z użytkownikami |
+| Następny krok | Recenzja BHP i zatwierdzenie przez właściwą osobę |
 
-## Najczęstsze błędy początkujących
+Porównaj z kopią bez daty i autora. Nie zmieniaj statusu na zatwierdzony na podstawie samej kompletności. Jeżeli w rzeczywistej pracy zachodzi bezpośrednie zagrożenie zdrowia lub życia, należy przerwać narażenie i zapewnić właściwą pomoc, w razie potrzeby 112/999, zamiast czekać na uzupełnienie formularza.
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+```mermaid
+flowchart TD
+ A[Projekt dokumentu] --> B[Zakres i wersja]
+ B --> C[Weryfikacja z właściwą osobą]
+ C --> D{Zatwierdzono?}
+ D -->|Nie| E[Projekt i wykaz braków]
+ D -->|Tak| F[Udostępnienie i przegląd]
+```
 
-## Pytania utrwalające
+Alternatywa tekstowa: projekt, metryka, właściwa recenzja, decyzja i kontrola aktualności. Schemat nie zastępuje procedury zakładowej.
 
-1. Omów mechanizmy leżące u podstaw: Dokumentacja BHP: instrukcje, rejestry, protokoły. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+## 3. Pracownia B: dokumentowanie nieprawidłowości
 
-## Słowniczek minimalny
+Karta szkoleniowa opisuje niedostępność instrukcji w fikcyjnym gabinecie. Wpisz datę obserwacji, źródło, zakres problemu, powiadomioną rolę i status. Odróżnij termin zgłoszenia od terminu usunięcia. W rejestrze nie wpisuj „zamknięte” przed potwierdzeniem rezultatu. Nie przypisuj winy i nie próbuj samodzielnie kwalifikować zdarzenia jako wypadku przy pracy. Obowiązki formalne ustala właściwa osoba zgodnie z prawem.
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BHP1 | Nieaktualna kopia ma nieznaną datę wydania. | Oznaczyć brak; ustalić wersję obowiązującą. |
+| BHP2 | Instrukcję sporządzono, ale nie zweryfikowano. | Zachować status projektu. |
+| BHP3 | Podpis pracownika uznano za dowód wdrożenia środków ochronnych. | Odróżnić potwierdzenie zapoznania od realizacji. |
+| BHP4 | Wpisano zbędne informacje zdrowotne o pracowniku. | Ograniczyć zakres do właściwego celu i dostępu. |
+| BHP5 | Usterka zgłoszona została oznaczona jako usunięta. | Potwierdzić rzeczywiste usunięcie przed zamknięciem. |
+| BHP6 | Wypełnienie formularza ma poprzedzać pomoc w zagrożeniu. | Pomoc ma pierwszeństwo. |
 
----
+## 4. Pracownia C: rachunek i kontrola wersji
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+W 16 fikcyjnych wpisach 12 zawiera datę, 11 odpowiedzialną rolę, osiem oba elementy. Oba: 50%; tylko data: cztery; tylko rola: trzy; żadne: jeden. W drugim zbiorze 10 zgłoszeń sześć ma potwierdzone zamknięcie. Wynik 60% to miara statusów w syntetycznych dokumentach, nie ocena poziomu bezpieczeństwa ani liczby unikniętych wypadków. Przygotuj zestawienie z dwoma osobnymi mianownikami.
+
+## 5. H5P i zaliczenie
+
+[H5P: cztery pola dokumentacji BHP](01_02_10_cztery_pola_dokumentacji_bhp.h5p) — klikalna infografika, wybór etapów, animacja GIF i trzy zadania z wyjaśnieniami. Alternatywa tekstowa: BHP1–BHP6, stacje A–C. Pakiet content-only; import, biblioteki i dostępność pozostają do sprawdzenia.
+
+Po dwa punkty za rozpoznanie celu dokumentu, rolę, status, rachunek i ochronę danych. Oceniana jest praca na fikcyjnych dokumentach. Nie wydajemy certyfikatu szkolenia BHP ani kwalifikacji zawodowej.
+
+## Źródła
+
+1. ELI. [Ogólne przepisy bezpieczeństwa i higieny pracy, tekst jednolity](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), § 39 i § 41, PL. Przed zastosowaniem sprawdzić aktualne zmiany.
+2. Państwowa Inspekcja Pracy. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), PL.
+
+Odczyt 30.12.2026. Zastąpiono ogólny szablon zabiegowy treścią adekwatną do dokumentacji BHP; poprzednia wersja w historii Git. Recenzja prawna i BHP, Moodle otwarte.
 
 <!-- subch-v2 -->
