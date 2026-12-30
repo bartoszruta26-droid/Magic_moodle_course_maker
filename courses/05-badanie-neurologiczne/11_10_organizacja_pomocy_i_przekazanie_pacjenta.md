@@ -1747,3 +1747,20 @@ Dobra organizacja pomocy nie jest dodatkiem do medycyny. Jest częścią leczeni
 **Stacja 1:** dla A–C przygotuj fikcyjną pętlę potwierdzenia komunikatu, wypisz status każdego kroku. **Stacja 2:** dla D–F odróżnij rodzaj dokumentu, potwierdzony odbiór, przejęcie i priorytet. Nie używaj rzeczywistych danych ani dokumentów.
 
 [H5P: wysłanie, odbiór, powtórzenie i przejęcie](h5p/11_10_wysylka_odbior_powtorzenie.h5p) — hotspoty, porównanie obrazów, autorski GIF, trzy zadania. Alternatywa tekstowa: sześć kart i dwie stacje. Źródła PL/EN sprawdzone 27.12.2026, bez reprodukcji dokumentów. Recenzja kliniczna, prawna i Moodle otwarte; pełny audyt zmian przepisów pozostaje otwarty.
+
+## 32. Warsztat: informacja przekazana a informacja zachowana w dokumentacji
+
+W projekcie Mastrogiovanniego i Moccia (2022) [21] analizowano wykonalność uporządkowanego przekazywania informacji z ratownictwa do oddziału ratunkowego. W ciągu 16 miesięcy uwzględniono 168 osób z podejrzeniem udaru; porównywano raportowanie przed i po zmianie organizacyjnej, z dodatkową grupą porównawczą. Odnotowano poprawę raportowania szeregu elementów, między innymi ostatniego znanego stanu, deficytów neurologicznych i wyjściowego funkcjonowania. Nie jest to dowód, że dowolny formularz samodzielnie poprawia wynik leczenia w każdej placówce. Ćwiczenie dotyczy jakości danych, nie wyboru terapii, procedury transportowej ani samodzielnego badania.
+
+| Karta | Fikcyjna rozbieżność | Rozwiązanie dydaktyczne |
+|---|---|---|
+| A1 | Zapis pierwotny ma określone źródło czasu, skrót już nie. | Zachowaj źródło i stopień pewności. |
+| A2 | Stan wyjściowy zastąpiło określenie aktualnej sprawności. | Rozdziel przeszłość i teraźniejszość. |
+| A3 | Jedno pole pozostawiono puste i odczytano jako ujemne. | Oznacz brak danych, nie wymyślaj wyniku. |
+| A4 | Wersję przekazaną ustnie uznano za identyczną z późniejszym wpisem. | Porównaj oba zapisy. |
+| A5 | Zgodność pól utożsamiono z rozpoznaniem choroby. | Zgodność dokumentacji nie potwierdza rozpoznania. |
+| A6 | Nagłe zagrożenie ma czekać na audyt dokumentacji. | Nie opóźniaj właściwej pomocy. |
+
+**Stacja zawodowa:** w czysto syntetycznym zbiorze 24 pól 19 przekazano i 17 zapisano, a 15 występuje w obu zestawach. Wspólne: 62,5%; tylko przekazane: cztery; tylko zapisane: dwa; żadne: trzy. To opis obiegu pól, nie trafności klinicznej. Uczestnik sporządza metrykę rozbieżności, identyfikując wersję i zakres, bez używania rzeczywistych danych. H5P z §31 pozostaje powiązany.
+
+21. Mastrogiovanni MJ, Moccia JM. [Optimizing handover in patients with stroke symptoms utilizing an organized protocol between emergency department providers and emergency medical personnel](https://pubmed.ncbi.nlm.nih.gov/35065390/). Int Emerg Nurs. 2022;61:101129. DOI: 10.1016/j.ienj.2021.101129. EN, odczyt streszczenia 30.12.2026. Parafraza autorska; recenzja kliniczna i import Moodle otwarte.
