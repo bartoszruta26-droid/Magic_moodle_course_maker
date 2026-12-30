@@ -82,10 +82,29 @@ Przykład 1: zaplanowano 14 wpisów w tygodniowym dzienniku, zapisano 10; udokum
 
 Ocena po 0–4 pkt w pięciu kategoriach: klasyfikacja, poprawność listy, odróżnienie astmy i POChP, dokumentacja, bezpieczeństwo. Minimum 16/20 bez błędu krytycznego – zalecenia zmiany dawki, ignorowania alarmu lub zrównania roli wszystkich inhalatorów.
 
+## 6a. Warsztat D — jednostka obserwacji i jakość instrukcji
+
+Przegląd systematyczny Sanchisa i wsp. [4] obejmował 144 publikacje z lat 1975–2014, opisujące 54 354 osoby i 59 584 obserwowane próby oceny techniki użycia inhalatorów. Liczba prób różni się od liczby osób, ponieważ obserwacje mogą być powtarzane. W metaanalizie oszacowano udział poprawnej techniki na 31% (95% PU 28–35%). Jest to zbiorczy wynik konkretnego korpusu badań, nie aktualna częstość błędów w polskiej poradni ani ocena umiejętności konkretnego pacjenta. Różne urządzenia mają różne wymagania; nie należy kopiować instrukcji jednego typu do innego.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| LI1 | 59 584 próby nazwano 59 584 unikatowymi osobami. | Rozdziel liczbę osób i obserwacji. |
+| LI2 | 31% uznano za aktualny udział w konkretnej placówce. | Wskaż okres i populację przeglądu. |
+| LI3 | Przedział 28–35% nazwano wynikiem każdego uczestnika. | Dotyczy niepewności oszacowania zbiorczego. |
+| LI4 | Wynik techniki użycia utożsamiono z efektem zdrowotnym. | Rozdziel właściwości. |
+| LI5 | Dwa urządzenia mają podobny wygląd. | Odczytaj rzeczywistą nazwę i funkcję; nie kopiuj instrukcji. |
+| LI6 | W realnym ciężkim pogorszeniu oczekuje się na wyjaśnienie listy. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w fikcyjnym rejestrze 12 osób zebrano 18 ocen techniki. Średnio to 1,5 oceny na osobę, lecz nie znamy rozkładu ani liczby powtórnych ocen u poszczególnych osób. Wskaż źródło, datę, rodzaj urządzenia i status uzgodnienia, bez ćwiczenia inhalacji i bez zmian leków.
+
+[H5P: cztery pola dokumentacji leku](h5p/09_02_cztery_pola_opisu_leku.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: LI1–LI6. Pakiet content-only wymaga bibliotek z manifestu, odtwarzanie i dostępność Moodle niezweryfikowane. Docelowo 2500–3500 słów.
+
 ## 7. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
 2. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for prevention, diagnosis and management of COPD. 2027, v1.1, 20.11.2026. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
 3. BTS; NICE; SIGN. Asthma: diagnosis, monitoring and chronic asthma management. NG245. https://www.nice.org.uk/guidance/ng245/chapter/Recommendations
 
-Źródła sprawdzono 24.12.2026. Materiał do recenzji klinicznej i testu importu Moodle. Żadne rzeczywiste leki nie zostały podane.
+4. Sanchis J, Gich I, Pedersen S; ADMIT. Systematic Review of Errors in Inhaler Use: Has Patient Technique Improved Over Time? Chest. 2016;150(2):394–406. [PMID 27060726](https://pubmed.ncbi.nlm.nih.gov/27060726/), DOI 10.1016/j.chest.2016.03.041. EN, abstrakt odczytano 30.12.2026.
+
+Źródła sprawdzono 24 i 30.12.2026. Materiał do recenzji klinicznej i testu importu Moodle. Żadne rzeczywiste leki nie zostały podane.
