@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>9.3 / 1</text>
+    </name>
+    <questiontext format="html">
+      <text>Osoba wskazuje pachwinę. Co najpierw ustalić?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Zakres zależy od wskazania.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Dokładną lokalizację i dynamikę</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Termin biopsji</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Rozmiar wziernika</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.3 / 2</text>
+    </name>
+    <questiontext format="html">
+      <text>Zgoda dotyczy tylko oglądania. Potrzebny jest dotyk. Co robisz?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Zmiana zakresu wymaga uzgodnienia.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Wyjaśniam cel i pytam o zgodę</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Dotykam przez rękawiczkę bez pytania</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zakładam zgodę na całość</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.3 / 3</text>
+    </name>
+    <questiontext format="html">
+      <text>Rozmówca odsuwa się i milczy. Jak reagujesz?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Milczenie nie potwierdza zgody.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Zatrzymuję czynność i pytam o potrzeby</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Przyspieszam badanie</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Proszę o zgodę obserwatora</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.3 / 4</text>
+    </name>
+    <questiontext format="html">
+      <text>Wycofano zgodę przed pomiarem. Co dalej?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Decyzję należy uszanować od razu.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Kończę i zapewniam prywatność</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Mierzę bez dotyku</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Fotografuję dla dokumentacji</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.3 / 5</text>
+    </name>
+    <questiontext format="html">
+      <text>Nie wykonano palpacji. Co zapisać?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Brak oceny nie jest wynikiem ujemnym.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Konsystencja nieoceniona</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Brzeg miękki</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Bez stwardnienia</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.3 / 6</text>
+    </name>
+    <questiontext format="html">
+      <text>Niewyjaśnione owrzodzenie sromu z krwawieniem. Co zalecisz?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Potrzebna jest diagnostyka także w kierunku nowotworu.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Pilną ocenę specjalistyczną</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Kontrolę roczną</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Oczekiwanie na kolejny epizod</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.3 / 7</text>
+    </name>
+    <questiontext format="html">
+      <text>Ból krocza gwałtownie narasta, pojawia się splątanie. Co najpierw?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Zmiany głębokie mogą wyprzedzać objawy skórne.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Wezwanie pomocy ratunkowej</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pomiar obrzęku</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Dokładny wywiad kosmetyczny</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.3 / 8</text>
+    </name>
+    <questiontext format="html">
+      <text>Osoba zgłasza guzek poza zakresem zgody. Jak go opisać?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Oddziel relację od obserwacji i ustal dalszą pomoc.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Z wywiadu, bez oględzin</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Jako potwierdzony guz lity</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pominąć w przekazaniu</text>
+    </answer>
+  </question>
+</quiz>

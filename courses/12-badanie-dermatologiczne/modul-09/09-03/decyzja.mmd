@@ -1,0 +1,14 @@
+flowchart TD
+ A["Wywiad i ocena ogólna"] --> B{"Podejrzenie stanu nagłego?"}
+ B -->|Tak| C["Natychmiast wezwij pomoc"]
+ B -->|Nie| D{"Uzgodniono zakres?"}
+ D -->|Tak| E["Oglądaj za zgodą"]
+ D -->|Nie| F["Uszanuj odmowę"]
+ E --> G{"Wycofanie zgody?"}
+ G -->|Tak| H["Zatrzymaj badanie i zapewnij prywatność"]
+ G -->|Nie| I["Zapisz wynik i ograniczenia"]
+ H --> I
+ F --> I
+ I --> J{"Niewyjaśnione owrzodzenie sromu?"}
+ J -->|Tak| K["Pilna diagnostyka specjalistyczna"]
+ J -->|Nie| L["Oceń inne wskazania i ustal dalszą opiekę"]
