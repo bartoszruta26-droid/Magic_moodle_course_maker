@@ -119,6 +119,21 @@ Przegląd systematyczny [7] analizował prospektywne badania z powtarzanymi samo
 
 **Ćwiczenie:** w całkowicie fikcyjnej syntezie 12 badań sześć raportuje powiązanie w określonym modelu, cztery nie wykazują związku, dwa nie podają porównywalnego wyniku. Oblicz 6/12 = 50% wszystkich badań oraz 6/10 = 60% badań z porównywalnym wynikiem. Nie obliczaj z tych udziałów odsetka osób. Wyjaśnij różnicę między zakresem dowodów i wynikiem indywidualnym. H5P pozostaje powiązany; bez pomiarów i interwencji.
 
+## Pracownia D — właściwość sygnału nie jest etykietą emocji
+
+Kaczmarek i wsp. [8] analizowali asymetrię rytmu serca w badaniu 30 kobiet. Porównanie różnych warunków eksperymentalnych wykazało różnice niektórych wskaźników asymetrii oraz związek jednego z nich z samooceną afektu. Wynik odnosi się do określonej próby i projektu. Nie dowodzi, że można na podstawie pojedynczego odczytu bezbłędnie zidentyfikować emocję ani stan psychiczny osoby. W ćwiczeniu nie indukujemy emocji, nie mierzymy sygnałów biologicznych i nie prowadzimy interwencji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PF19 | 30 uczestniczek nazwano reprezentacją całej populacji. | Zachowaj dobór i zakres próby. |
+| PF20 | Asymetrię i całkowitą zmienność opisano jako jeden wskaźnik. | Ustal definicję każdej miary. |
+| PF21 | Związek z samooceną uznano za bezbłędną klasyfikację emocji. | Nie utożsamiaj korelacji z dokładnością. |
+| PF22 | Odczyt urządzenia unieważnia zgłoszone odczucie. | Zachowaj oba źródła i godność osoby. |
+| PF23 | Nie podano wersji algorytmu, lecz porównano wartości. | Zapisz ograniczenie porównywalności. |
+| PF24 | Wyniki badania przedstawiono jako zalecenie terapii. | Rozróżnij badanie mechanizmu i skuteczność interwencji. |
+
+**Ćwiczenie:** modelowe serie A i B mają po pięć zdarzeń, ale trzy zdarzenia w A i jedno w B zaliczono według umownej klasyfikacji do kategorii X. Udziały wynoszą 60% i 20%. To abstrakcyjne liczby, nie parametry HRV. Zaznacz różnicę definicji, mianowników i ograniczenie interpretacji. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Stress. https://www.who.int/news-room/questions-and-answers/item/stress
@@ -131,5 +146,7 @@ Przegląd systematyczny [7] analizował prospektywne badania z powtarzanymi samo
 6. Kim J, Foo JC, Murata T, Togo F. Reduced heart rate variability is related to fluctuations in psychological stress levels in daily life. Stress Health. 2024. [PMID 39032150](https://pubmed.ncbi.nlm.nih.gov/39032150/), DOI 10.1002/smi.3447. EN, abstrakt odczytano 30.12.2026; afiliacje obejmują Japonię, Niemcy i Kanadę.
 
 7. Physiological reactions to acute stressors and subjective stress during daily life: A systematic review on ecological momentary assessment (EMA) studies. [PMID 35895674](https://pubmed.ncbi.nlm.nih.gov/35895674/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna i psychologiczna otwarta.
+
+8. Kaczmarek ŁD, Behnke M, Enko J i wsp. Effects of emotions on heart rate asymmetry. Psychophysiology. 2019;56(4):e13318. [PMID 30653666](https://pubmed.ncbi.nlm.nih.gov/30653666/), DOI 10.1111/psyp.13318. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne.
 
 Sprawdzenie źródeł: 24 i 30.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
