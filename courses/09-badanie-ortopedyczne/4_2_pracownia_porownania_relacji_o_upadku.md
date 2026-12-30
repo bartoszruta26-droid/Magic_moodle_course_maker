@@ -36,8 +36,25 @@ flowchart LR
 
 [Interaktywna pracownia H5P](h5p/04_02_cztery_pola_opisu_urazu.h5p) — zachowany pakiet z klikalnym diagramem, animacją i pytaniami. Alternatywa tekstowa: tabela A1–A6. Import i renderowanie w Moodle nieweryfikowane.
 
+## Pracownia C — liczebność osób, liczba zdarzeń i kompletność kalendarza
+
+W prospektywnym projekcie Stark i wsp. [2] obserwowano przez rok 125 uczestników próby dogodnościowej. Do badaczy zwrócono 1487 spośród 1500 oczekiwanych miesięcznych kart kalendarza (99,1%), a zgłoszonych upadków było 154. Liczba zdarzeń może być większa niż liczba osób, ponieważ osoba może zgłosić ich więcej niż jedno. Wysoka kompletność zwracania kart nie dowodzi kompletnego uchwycenia każdego zdarzenia. Projekt zawierał również zachętę za zwrócenie karty, co należy uwzględnić przy ocenie przenoszenia wyniku do innych środowisk.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| A7 | 154 zdarzenia nazwano 154 uczestnikami. | Rozdziel liczbę osób i zdarzeń. |
+| A8 | 99,1% zwrotów nazwano 99,1% wykrycia upadków. | To miara zwracania kart. |
+| A9 | Brak 13 miesięcznych kart uznano za 13 upadków. | Brak dokumentu nie przesądza o zdarzeniu. |
+| A10 | Próba dogodnościowa ma reprezentować wszystkie osoby. | Zapisz sposób doboru. |
+| A11 | Dwa wpisy o tym samym zdarzeniu policzono dwa razy. | Sprawdź tożsamość wpisów w modelu. |
+| A12 | W realnym zagrożeniu oczekuje się na kalendarz. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w fikcyjnej grupie 10 osób przez trzy miesiące oczekuje się 30 kart. Otrzymano 27, a wpisów o zdarzeniach jest 12. Kompletność zwrotu to 90%, lecz 12 wpisów nie pozwala obliczyć odsetka osób z upadkiem bez identyfikacji powtórzeń. Nie odtwarzaj urazu. Przygotuj raport z oboma mianownikami i informacją o nieznanym zakresie brakujących kart. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Mackenzie L, Byles J, D'Este C. Validation of self-reported fall events in intervention studies. Clin Rehabil. 2006;20(4):331–339. [PMID 16719031](https://pubmed.ncbi.nlm.nih.gov/16719031/), DOI 10.1191/0269215506cr947oa. EN, abstrakt sprawdzony 30.12.2026. Parafraza autorska; dane ćwiczenia fikcyjne.
+
+2. Stark SL, Silianoff TJ, Kim HL, Conte JW, Morris JC. Tailored Calendar Journals to Ascertain Falls Among Older Adults. OTJR. 2015;35(1):53–59. [PMID 25866488](https://pubmed.ncbi.nlm.nih.gov/25866488/), DOI 10.1177/1539449214561764. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne.
 
 Cel rozbudowy 2500–3500 słów dla pracowni; niezależna recenzja ortopedyczna i Moodle otwarte.
