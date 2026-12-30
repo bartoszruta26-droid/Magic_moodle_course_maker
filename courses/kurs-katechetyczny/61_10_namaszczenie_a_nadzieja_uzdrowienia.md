@@ -132,6 +132,22 @@ KKK 1523–1525 [8] zawiera refleksję o przygotowaniu do końca ziemskiej drogi
 
 Przygotuj dwa krótkie fikcyjne komunikaty: jeden uznający prośbę o rozmowę duszpasterską, drugi respektujący odmowę. Oddziel życzenie osoby, uzgodniony kontakt i potwierdzony rezultat. Oceniana jest poprawność rozróżnienia pojęć oraz szacunek, nie wiara ani stan zdrowia uczestników. H5P pozostaje powiązany.
 
+## 10. Pracownia J. Troska duszpasterska a granice odpowiedzialności
+
+Kanon 1001 Kodeksu Prawa Kanonicznego [9] odnosi się do troski duszpasterzy i bliskich o to, by chory otrzymał właściwe wsparcie sakramentalne w odpowiednim czasie. Należy odróżniać tę normę od medycznej decyzji o aktualnym stanie zdrowia. Nie nadaje ona każdemu członkowi wspólnoty uprawnienia do sprawowania sakramentu, ustalania dyspozycji konkretnej osoby ani zastępowania jej woli. Katecheza skupia się na rozumieniu odpowiedzialności i szacunku, a pytania o sakramentalne sytuacje szczegółowe pozostawia kompetentnemu duszpasterzowi. Nie przeciwstawiamy troski duchowej terminowej pomocy medycznej.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź wzorcowa |
+|---|---|---|
+| NU37 | Troskę bliskich przedstawiono jako nieograniczoną władzę nad osobą. | Zachowaj dobrowolność, prywatność i właściwy zakres roli. |
+| NU38 | Sam fakt rozmowy uznano za sprawowanie sakramentu. | Rozróżnij rodzaje wsparcia i kompetencje. |
+| NU39 | Kanon odczytano jako medyczne kryterium końca życia. | To norma kanoniczna, nie narzędzie medyczne. |
+| NU40 | Własną interpretację przedstawiono jako urzędowy tekst przepisu. | Oznacz parafrazę, wskaż źródło. |
+| NU41 | Niepotwierdzony rezultat modlitwy zapisano jako wyleczenie. | Rozdziel nadzieję i potwierdzony wynik kliniczny. |
+| NU42 | Zagrożenie zdrowia ma czekać na wydarzenie liturgiczne. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+**Warsztat:** rozpisz role w fikcyjnym przykładzie dotyczącym wsparcia chorego i odróżnij ich kompetencje od informacji nieustalonych. Oceniana jest poprawność pojęć oraz szacunek, nie stan zdrowia ani wiara uczestnika. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. KKK 1520–1523. [The Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN.
@@ -147,3 +163,5 @@ Przygotuj dwa krótkie fikcyjne komunikaty: jeden uznający prośbę o rozmowę 
 7. KKK 1521–1522. [The Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN; [IT](https://www.vatican.va/archive/ccc_it/documents/2663cat309-472.PDF#page=121), odczyt 30.12.2026. Parafraza i karty autorskie; recenzja teologiczna i pastoralna otwarta.
 
 8. KKK 1523–1525. [Skutki sakramentu](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html) oraz [Viaticum](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/v_viaticum_the_last_sacrament_of_the_christian.index.html), EN, odczyt 30.12.2026. Parafraza i karty autorskie; recenzja teologiczna i pastoralna pozostaje otwarta.
+
+9. Kodeks Prawa Kanonicznego, kan. 1001. [Tekst łaciński](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIV_la.html) · [ES, kan. 999–1002](https://www.vatican.va/archive/cod-iuris-canonici/esp/documents/cic_libro4_cann999-1002_sp.html). Odczyt 30.12.2026. Parafraza i karty autorskie; recenzja kanoniczna i pastoralna pozostaje otwarta.
