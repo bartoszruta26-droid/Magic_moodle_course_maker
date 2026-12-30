@@ -154,6 +154,21 @@ Schatz i wsp. [9] badali zależności między trzema narzędziami oceny wpływu 
 **Rachunek modelowy:** gdy fikcyjne ryzyko w grupie odniesienia wynosi 10%, iloraz 1,3 odpowiada 13%, czyli różnicy trzech punktów procentowych. To przykład arytmetyczny, nie oszacowanie dla uczestników badania ani pacjenta. H5P pozostaje powiązany.
 
 
+### Stacja F. Znaczenie opisu słownego w tworzeniu narzędzia pomiarowego
+
+Gater i wsp. [10] opisali badania jakościowe wspierające opracowanie dzienniczka objawów astmy ADSD dla młodzieży i dorosłych. Wykorzystano przegląd literatury oraz dwa typy wywiadów: 55 wywiadów ukierunkowanych na wydobycie pojęć związanych z doświadczeniem objawów oraz 65 wywiadów poznawczych, służących sprawdzeniu zrozumienia i adekwatności opracowanego narzędzia. Wyróżniono osiem głównych objawów z obszarów oddychania, odczuć w klatce piersiowej oraz kaszlu. Nie jest to lista warunków rozpoznania ani skala kwalifikacji do leczenia. Analiza jakościowa odpowiada na inne pytania niż ocena czułości narzędzia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AS31 | 55 i 65 nazwano 120 unikatowymi osobami. | Nie sumuj bez potwierdzenia rozłączności prób. |
+| AS32 | Wywiad poznawczy uznano za pomiar czynności płuc. | Jego celem jest ocena rozumienia treści narzędzia. |
+| AS33 | Osiem objawów nazwano ośmioma obowiązkowymi kryteriami choroby. | Rozdziel zakres treści i kryteria rozpoznania. |
+| AS34 | Uczestnik użył nietypowego opisu, więc go pominięto. | Zachowaj relację i nie dopisuj własnej interpretacji. |
+| AS35 | Adekwatność językową nazwano dowodem trafności prognostycznej. | To różne właściwości wymagające odrębnych badań. |
+| AS36 | Materiał edukacyjny uznano za narzędzie diagnostyczne. | Nie stosuj go do decyzji klinicznych. |
+
+**Ćwiczenie:** na trzech fikcyjnych opisach wypowiedzi zapisz treść słowami osoby, zakres czasowy, kontekst oraz informację nieustaloną. Wskaż, której informacji nie zawiera sam zapis. Nie reprodukujemy ADSD, nie przeprowadzamy wywiadów klinicznych. W realnym zagrożeniu natychmiast wezwać pomoc 112/999. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026, Box 1-2, rozdziały 1, 7 i 9. https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -170,5 +185,7 @@ Schatz i wsp. [9] badali zależności między trzema narzędziami oceny wpływu 
 8. The Asthma Impairment and Risk Questionnaire (AIRQ) Control Level Predicts Future Risk of Asthma Exacerbations. [PMID 35998877](https://pubmed.ncbi.nlm.nih.gov/35998877/), EN, abstrakt odczytano 30.12.2026.
 
 9. Schatz M, Zeiger RS, Yang SJ i wsp. The relationship of asthma impairment determined by psychometric tools to future asthma exacerbations. Chest. 2012;141(1):66–72. [PMID 21868465](https://pubmed.ncbi.nlm.nih.gov/21868465/), doi:10.1378/chest.11-0574. EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji narzędzi.
+
+10. Gater A, Nelsen L, Fleming S i wsp. Assessing Asthma Symptoms in Adolescents and Adults: Qualitative Research Supporting Development of the Asthma Daily Symptom Diary. Value Health. 2016;19(4):440–450. [PMID 27325336](https://pubmed.ncbi.nlm.nih.gov/27325336/), DOI 10.1016/j.jval.2016.01.007. EN, abstrakt odczytano 30.12.2026; bez reprodukcji narzędzia.
 
 Źródła sprawdzono 24 i 30.12.2026. Materiał do recenzji klinicznej i próby importu Moodle; nie wykonano żadnych rzeczywistych badań.
