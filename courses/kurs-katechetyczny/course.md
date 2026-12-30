@@ -3773,7 +3773,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 61.11. Brak gwarancji fizycznego wyleczenia
 - Plik: `61_11_brak_gwarancji_fizycznego_wyleczenia.md`
-- Status: do opracowania
+- Status: wersja robocza, 454 słów, sześć kart oraz animowany H5P; do rozbudowy i recenzji. [Materiał](61_11_brak_gwarancji_fizycznego_wyleczenia.md) · [H5P](h5p/61_11_cztery_pola_nadziei_i_opieki.h5p)
 
 #### 61.12. Namaszczenie a sakrament pokuty
 - Plik: `61_12_namaszczenie_a_sakrament_pokuty.md`

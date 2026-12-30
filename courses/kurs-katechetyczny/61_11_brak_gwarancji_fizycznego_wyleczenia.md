@@ -1,0 +1,60 @@
+# 61.11. Brak gwarancji fizycznego wyleczenia
+
+[Spis treści](course.md) · [H5P — cztery pola nadziei i opieki](h5p/61_11_cztery_pola_nadziei_i_opieki.h5p)
+
+> Materiał do niezależnego przeglądu teologicznego i pastoralnego. Wszystkie sytuacje są fikcyjne. Nie oceniamy wiary chorych, nie podejmujemy decyzji o leczeniu i nie przeprowadzamy rzeczywistych obrzędów. Cel 2500–3500 słów, z przewagą praktyki.
+
+## 1. Nadzieja bez obietnicy określonego wyniku
+
+Katechizm Kościoła Katolickiego [1–2] przedstawia namaszczenie chorych jako sakrament przynoszący łaskę umocnienia, pokoju, odwagi i zjednoczenia z Chrystusem w doświadczeniu choroby. Odzyskanie zdrowia fizycznego nie jest jego bezwarunkowo przewidywalnym skutkiem. Nie należy odczytywać tej nauki jako techniki medycznej albo gwarancji wyzdrowienia. W katolickim ujęciu modlitwa o zdrowie ma sens również wtedy, gdy droga chorego obejmuje długotrwałą opiekę, leczenie objawowe lub nieodwracalną chorobę. Brak poprawy fizycznej nie jest miarą wiary, godności ani ważności sakramentu.
+
+Paweł VI w konstytucji apostolskiej *Sacram unctionem infirmorum* [3] przedstawia sakrament w kontekście umocnienia cierpiących. Odróżniamy treść religijną od twierdzenia, które można zweryfikować jako rokowanie kliniczne. To drugie należy do właściwego zespołu medycznego. Katecheta nie obiecuje wyników, nie odradza konsultacji, nie sugeruje winy choremu.
+
+## 2. Stacja A — cztery pola odpowiedzialnej rozmowy
+
+| Pole | Modelowy komunikat | Granica |
+|---|---|---|
+| Nadzieja | Możemy modlić się i być z tobą. | Bez gwarancji zdrowia |
+| Wolność | Czy chciałbyś porozmawiać z duszpasterzem? | Bez nacisku |
+| Opieka | Zachowaj kontakt z właściwym zespołem. | Bez zmiany leczenia |
+| Obecność | Jesteśmy gotowi uszanować twoje pytania. | Bez oceniania wiary |
+
+~~~mermaid
+flowchart TD
+ A[Prośba o wsparcie] --> B[Wysłuchanie i wolność wyboru]
+ B --> C[Wsparcie duchowe jeśli pożądane]
+ B --> D[Właściwa opieka zdrowotna]
+ C --> E[Obecność bez gwarancji]
+ D --> E
+~~~
+
+Opis tekstowy: wysłuchanie i wolny wybór, odrębne ścieżki pomocy duchowej i zdrowotnej, następnie dalsze wsparcie bez obietnic.
+
+## 3. Stacja B — sześć kart korekty wypowiedzi
+
+| Karta | Modelowy komunikat | Odpowiedź wzorcowa |
+|---|---|---|
+| NW1 | Po sakramencie na pewno ustąpi każda choroba. | Nie składamy gwarancji zdrowotnych. |
+| NW2 | Brak poprawy dowodzi braku wiary. | Nie obciążamy chorego winą. |
+| NW3 | Po modlitwie nie trzeba się kontaktować z lekarzem. | Nie zastępuj opieki zdrowotnej posługą duchową. |
+| NW4 | Rodzina wymaga udziału w obrzędzie mimo sprzeciwu. | Uszanuj wolność i skieruj pytanie do duszpasterza. |
+| NW5 | Opis duchowej ulgi nazwano potwierdzeniem wyleczenia. | Rozdziel rodzaje informacji. |
+| NW6 | W sytuacji faktycznego zagrożenia życia trwa ćwiczenie. | Natychmiast wezwać 112/999. |
+
+## 4. Pracownia rozmowy i samoocena
+
+Fikcyjna osoba mówi, że boi się rozczarowania po otrzymaniu namaszczenia. Zaproponuj odpowiedź w trzech krokach: uznanie uczucia, wyjaśnienie granicy obietnicy, oferta wsparcia dostosowana do życzenia osoby. Nie wymuszaj świadectwa ani ujawnienia diagnozy. Zapytaj, czy chce kontaktu z duszpasterzem; nie podejmuj kontaktu w ramach ćwiczenia. Przykład: „Rozumiem, że to może budzić obawę. Namaszczenie nie gwarantuje fizycznego wyleczenia. Jeśli chcesz, możemy porozmawiać o nadziei i o tym, jak zapewnić ci odpowiednie wsparcie”.
+
+Kryteria: rzetelność teologiczna, neutralny język, wolność, ciągłość opieki; po 0–2 punkty. H5P stanowi pomoc edukacyjną, nie ocenę wiary ani zdrowia.
+
+## 5. Materiał interaktywny
+
+[Pakiet H5P](h5p/61_11_cztery_pola_nadziei_i_opieki.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty NW1–NW6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+
+## Źródła
+
+1. KKK. [Skutki sakramentu namaszczenia chorych, 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html). EN, odczyt 30.12.2026.
+2. KKK. [Namaszczenie chorych, 1532](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html). EN, odczyt 30.12.2026.
+3. Paweł VI. [Sacram unctionem infirmorum](https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19721130_sacram-unctionem.html), 30.11.1972. EN, odczyt 30.12.2026.
+
+Parafrazy, karty, diagram i scenariusz autorskie; recenzja teologiczna i pastoralna pozostaje otwarta.
