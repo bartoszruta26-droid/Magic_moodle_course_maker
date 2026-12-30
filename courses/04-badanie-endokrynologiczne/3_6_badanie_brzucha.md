@@ -1480,3 +1480,20 @@ Obwód talii i stosunek talii do wzrostu są informacjami pośrednimi, nie rozst
 [H5P: obwód brzucha — wynik, kontekst i granice](h5p/03_06_obwod_brzucha_kontekst.h5p): cztery interaktywne obszary, obrazy porównawcze, autorski GIF 3,2 s i trzy pytania. Alternatywa tekstowa: tabele EB1–6. Grafiki autorskie, 27.12.2026, bez danych pacjentów. Import i odtwarzanie Moodle otwarte.
 
 Punktacja: po 2 pkt za każdą kartę (poprawne obliczenie lub rozpoznanie luki oraz granica interpretacji), maksymalnie 12. Błędy dotyczące opóźniania pomocy wymagają korekty. Wynik kursu nie uprawnia do badania. Źródła NICE, ADA 2027 i aktualizacja Endocrine Society [22] odczytane 27.12.2026; publiczne odsyłacze bez reprodukcji materiału. Recenzja kliniczna otwarta.
+
+## 36. Pracownia powtarzalności i zgodności metody pomiarowej
+
+Badanie [Comparisons of waist circumferences measured at 4 sites](https://pubmed.ncbi.nlm.nih.gov/12540397/) obejmowało 49 mężczyzn i 62 kobiety, a w podgrupie 93 osób wykonano powtarzane pomiary. Autorzy odnotowali wysoką powtarzalność (współczynniki korelacji wewnątrzklasowej przekraczały 0,99), a jednocześnie różnice między wartościami uzyskanymi w odmiennych lokalizacjach. Te właściwości mogą współistnieć: metoda daje powtarzalne odczyty, lecz niekoniecznie zamienne z inną metodą. Zadanie nie służy wyznaczaniu progów ryzyka ani ocenie wyglądu ciała.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| EB7 | 0,99 nazwano 99% identycznych pomiarów. | Rozróżnij współczynnik rzetelności i udział identycznych wartości. |
+| EB8 | Podgrupę 93 osób nazwano całą próbą. | Zachowaj mianownik i zakres. |
+| EB9 | Wysoka powtarzalność ma gwarantować zamienność metod. | To różne właściwości. |
+| EB10 | Brak lokalizacji pomiarowej pominięto w porównaniu. | Oznacz niewiadomą i ograniczenie. |
+| EB11 | Różnicę arytmetyczną uznano za zmianę stanu zdrowia. | Potrzebna jest porównywalność i profesjonalna interpretacja. |
+| EB12 | Modelowe ćwiczenie ma ustalać rozpoznanie. | Nie; analizujemy wyłącznie dokumentację. |
+
+**Ćwiczenie:** dwa abstrakcyjne szeregi A: 80, 80, 81 i B: 85, 85, 86 mają rozstęp jednej jednostki. Średnie wynoszą 80,33 i 85,33. Niewielki rozstęp obu szeregów nie usuwa różnicy średnich pięciu jednostek. Nie przeprowadzamy rzeczywistych pomiarów na uczestnikach; H5P pozostaje powiązany.
+
+**Źródło:** PMID 12540397, EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i dane ćwiczenia syntetyczne. Recenzja kliniczna i Moodle otwarte.
