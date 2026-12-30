@@ -144,6 +144,21 @@ Romich i wsp. [9] analizowali wyniki trzech miar PROMIS u 135 dorosłych z idiop
 
 **Ćwiczenie:** oblicz 5/6 ≈ 83,3%, 4/5 = 80%, 3/4 = 75%. To udziały hipotez, nie odpowiedzi pacjentów. Nie reprodukujemy instrumentów i nie wykonujemy badań osób. H5P pozostaje powiązany.
 
+## Pracownia — miara złożona i odczuwana poprawa
+
+Saygin i wsp. [10] zbadali związek złożonej miary poprawy TIS oraz wyników skoncentrowanych na pacjencie u 50 dorosłych z miopatiami zapalnymi. Po sześciu miesiącach 21 uczestników spełniało kryteria poprawy TIS. Autorzy odnotowali większe zmiany w domenach m.in. bólu, zmęczenia i funkcjonowania u osób spełniających kryteria poprawy. Współwystępowanie zmian nie oznacza identyczności wszystkich domen, ani dowodu skuteczności konkretnej terapii. Publikacja [8] ma zbliżoną charakterystykę próby i współautorów; nie należy traktować tych dwóch publikacji jako niezależnych replikacji bez potwierdzenia ich pochodzenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MI43 | 21 z 50 opisano jako osoby wyleczone. | To udział spełniających określone kryteria. |
+| MI44 | Wynik złożony zastąpił informację o doświadczanym zmęczeniu. | Zachowaj obie właściwości. |
+| MI45 | Związek zmian nazwano dowodem ich identyczności. | Rozdziel miary i niepewność. |
+| MI46 | Dwie podobne publikacje zsumowano do 100 różnych osób. | Najpierw ustal niezależność prób. |
+| MI47 | Odnotowana poprawa uzasadnia samodzielną zmianę leku. | Decyzje należą do kompetentnego zespołu. |
+| MI48 | Brak kolejnego zapisu uznano za stabilny stan. | Oznacz niewiadomą. |
+
+**Ćwiczenie:** 21/50=42%, czyli udział osób spełniających kryteria w opisanej grupie. Porównaj umowne oceny A i B, określ ich cel i datę, bez obliczania rzeczywistego TIS i bez wykonywania prób fizycznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NHS. [Myositis](https://www.nhs.uk/conditions/myositis/), EN, odczyt 30.12.2026.
@@ -161,5 +176,7 @@ Romich i wsp. [9] analizowali wyniki trzech miar PROMIS u 135 dorosłych z idiop
 8. George TB, Keret S, Pillai AC i wsp. Fatigue is common in myositis and is associated with disease activity. Semin Arthritis Rheum. 2025;73:152730. [PMID 40273743](https://pubmed.ncbi.nlm.nih.gov/40273743/), DOI 10.1016/j.semarthrit.2025.152730. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. Romich E, Saygin D, DiRenzo D i wsp. Construct validity of PROMIS pain interference, fatigue, and physical function as patient-reported outcomes in adults with idiopathic inflammatory myopathies: An international study from the OMERACT myositis working group. Semin Arthritis Rheum. 2024;68:152534. [PMID 39159576](https://pubmed.ncbi.nlm.nih.gov/39159576/), DOI 10.1016/j.semarthrit.2024.152534. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; nie ustalono niezależności próby od pozostałych publikacji OMERACT.
+
+10. Saygin D, Pillai AC, Moghadam-Kia S i wsp. A patient-centred assessment of the 2016 ACR-EULAR Myositis Response Criteria: evaluating the meaningfulness of responses. Rheumatology (Oxford). 2025;64(3):1355–1361. [PMID 38460544](https://pubmed.ncbi.nlm.nih.gov/38460544/), DOI 10.1093/rheumatology/keae143. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Odsyłacze bez reprodukcji narzędzi. Recenzja kliniczna i testy Moodle otwarte.
