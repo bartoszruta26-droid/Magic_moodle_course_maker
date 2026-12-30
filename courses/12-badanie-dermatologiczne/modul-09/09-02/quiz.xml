@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>9.2 / 1</text>
+    </name>
+    <questiontext format="html">
+      <text>Po manicure swędzą obie powieki. O co dopytasz?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Alergen można przenieść pośrednio.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>O pocieranie oczu dłonią</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tylko o krem</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyłącznie o dietę</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.2 / 2</text>
+    </name>
+    <questiontext format="html">
+      <text>Co najlepiej dokumentuje widzenie?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Deklaracja nie zastępuje pomiaru.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Wynik dla każdego oka z podaniem korekcji</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Rozpoznaje twarz</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Nie skarży się</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.2 / 3</text>
+    </name>
+    <questiontext format="html">
+      <text>Czerwone oko u użytkownika soczewek bez innych alarmów. Kiedy ocena?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Trzeba ocenić rogówkę.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Pilnie dziś</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Za tydzień</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tylko przy ropie</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.2 / 4</text>
+    </name>
+    <questiontext format="html">
+      <text>Czerwone oko, światłowstręt i zamglenie. Co robisz?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Zaburzenie funkcji wymaga działania.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Natychmiastowa pomoc okulistyczna</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Obserwacja do rana</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Powrót do soczewek</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.2 / 5</text>
+    </name>
+    <questiontext format="html">
+      <text>Obrzęk powieki i dwojenie u dziecka. Co dalej?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Możliwe zajęcie oczodołu.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Natychmiast do szpitala</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czekać na gorączkę</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Planowy test płatkowy</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.2 / 6</text>
+    </name>
+    <questiontext format="html">
+      <text>Silna zasada w oku. Pierwsze działanie?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Liczy się czas kontaktu z substancją.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Od razu płukać wodą i wezwać pomoc</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Szukać etykiety przed płukaniem</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Najpierw pomiar widzenia</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.2 / 7</text>
+    </name>
+    <questiontext format="html">
+      <text>Tkwiący odłamek w oku. Jak postąpić?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Manipulacja może pogłębić uraz.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Bez ucisku i usuwania wezwać pomoc</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wypłukać odłamek</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyjąć pęsetą</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.2 / 8</text>
+    </name>
+    <questiontext format="html">
+      <text>Dziecko nie odczytało tablicy z powodu braku współpracy. Co zapisać?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Brak wyniku nie określa funkcji.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Nie oceniono, podać przyczynę</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wynik prawidłowy</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Brak widzenia</text>
+    </answer>
+  </question>
+</quiz>
