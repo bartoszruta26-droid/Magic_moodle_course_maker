@@ -45,6 +45,23 @@ Ocena formacyjna: po dwa punkty za poprawne rozróżnienie faktu i interpretacji
 
 [H5P — cztery pola opisu konfliktu](h5p/85_04_cztery_pola_opisu_konfliktu.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela i karty KF1–KF6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
+## 5. Stacja C — pozorna zgoda a sprawiedliwe rozwiązanie
+
+W *Fratelli tutti* 241 i 244–245 [2] Franciszek odróżnia przebaczenie od przyzwolenia na kontynuowanie krzywdy, a osiąganie jedności od ukrywania konfliktu lub narzucania dominacji. W sporze organizacyjnym można szukać rozwiązania uwzględniającego uprawnione potrzeby. W przypadku przemocy albo zastraszania pierwszeństwo należy do ochrony osoby pokrzywdzonej, a nie do zachowania pozorów jedności. Pojednanie, kontakt z drugą osobą, postępowanie właściwych organów i naprawienie krzywdy są odrębnymi zagadnieniami. Katecheza nie ustanawia obowiązku natychmiastowego przebaczenia w określonej formie ani kontaktowania się ze sprawcą; nie może też utrudniać korzystania z ochrony.
+
+| Karta | Scenariusz modelowy | Rozwiązanie |
+|---|---|---|
+| KF7 | Przerwano rozmowę bez ustalenia przyczyny sporu. | Oznacz sprawę otwartą. |
+| KF8 | Zgłoszenie problemu nazwano naruszeniem jedności grupy. | Odróżnij odpowiedzialne zgłoszenie od ataku. |
+| KF9 | Wymuszono publiczną deklarację zgody. | Nie utożsamiaj jej z dobrowolnością. |
+| KF10 | Wspólnota chce ukryć krzywdę dla ochrony reputacji. | Nie utrudniaj ochrony osoby i właściwego zgłoszenia. |
+| KF11 | Dwie strony bez zagrożenia mają odmienne cele organizacyjne. | Poszukaj możliwego uzgodnienia bez presji. |
+| KF12 | W rzeczywistym zagrożeniu oczekuje się na mediację. | Natychmiast wezwać właściwą pomoc. |
+
+**Warsztat:** opracuj fikcyjną kartę sporu dotyczącego harmonogramu oraz oddzielną kartę, w której rozmowa nie jest bezpieczna. Uzasadnij zastosowanie odmiennych dróg. Nie odgrywaj przemocy, nie wymagaj osobistych zwierzeń. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. *Fratelli tutti*, 226–229. 2020. [Tekst polski](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze, diagram i animacja własne.
+
+2. Franciszek. *Fratelli tutti*, 241, 244–245. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze fikcyjne, recenzja teologiczna i pedagogiczna otwarta.
