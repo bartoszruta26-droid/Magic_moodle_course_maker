@@ -146,6 +146,22 @@ EU-OSHA opisuje OiRA jako narzędzie wspierające małe organizacje w porządkow
 
 W modelowym rejestrze 12 zadań dziewięć ma przypisaną rolę, osiem termin, sześć oba. Oba: 50%; tylko rola: trzy; tylko termin: dwie; żadne: jedna. Zaproponuj metrykę potwierdzenia wykonania, bez ingerencji w realne dokumenty. H5P pozostaje powiązany.
 
+## Pracownia G. Czy instrukcja jest aktualna i dostępna?
+
+W tekście jednolitym rozporządzenia o ogólnych przepisach BHP § 41 ust. 1–2 [10] określa obowiązek zapewnienia pracownikom dostępu do aktualnych instrukcji oraz podstawowe elementy ich treści. Wskazuje na zrozumiałość informacji, opis przygotowania, wykonywania i zakończenia pracy, a także sytuacji awaryjnych. W przypadku substancji niebezpiecznych istotne jest uwzględnienie danych z kart charakterystyki. Państwowa Inspekcja Pracy omawia te wymagania w kontekście urządzeń [11]. Uczymy się kontroli kompletności fikcyjnych dokumentów, nie tworzymy instrukcji obsługi urządzenia ani oceny prawnej zakładu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BHP37 | Na stanowisku dostępny jest wyłącznie archiwalny dokument. | Zaznacz rozbieżność wersji i potrzebę aktualnej instrukcji. |
+| BHP38 | Treść zawiera skróty niezrozumiałe dla pracowników. | Zgłoś potrzebę jasnego języka. |
+| BHP39 | Uwzględniono jedynie rozpoczęcie i wykonywanie pracy. | Sprawdź również zakończenie oraz sytuacje awaryjne. |
+| BHP40 | Karta charakterystyki dotyczy innej substancji niż dokument. | Oznacz niezgodność, nie przepisuj danych. |
+| BHP41 | Podpisano potwierdzenie bez dostępu do treści. | Rozdziel potwierdzenie formalne od faktycznego udostępnienia. |
+| BHP42 | Autor uznał szablon szkoleniowy za gotową instrukcję zakładu. | Wymagana weryfikacja rzeczywistych warunków przez właściwą rolę. |
+
+**Ćwiczenie:** sporządź abstrakcyjną tabelę kontroli wersji: tytuł, zakres, data, status i osoba odpowiedzialna za aktualizację. Oceniaj kompletność i dostępność, nie obsługę urządzenia. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. ELI. [Ogólne przepisy bezpieczeństwa i higieny pracy, tekst jednolity](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), § 39 i § 41, PL. Przed zastosowaniem sprawdzić aktualne zmiany.
@@ -161,6 +177,9 @@ W modelowym rejestrze 12 zadań dziewięć ma przypisaną rolę, osiem termin, s
 
 8. EU-OSHA. [OiRA: bezpłatne i proste narzędzia oceny ryzyka](https://osha.europa.eu/pl/tools-and-resources/oira), PL, odczyt 30.12.2026.
 9. EU-OSHA. [How to carry out a risk assessment](https://oira.osha.europa.eu/en/how-carry-out-risk-assessment), EN, odczyt 30.12.2026. Odsyłacze, nie potwierdzenie wykonania oceny.
+
+10. ELI. [Ogólne przepisy BHP, § 41](https://eli.gov.pl/api/acts/DU/2003/1650/text.html) oraz [karta aktu z nowelizacjami](https://eli.gov.pl/eli/DU/1997/844/ogl), PL, odczyt 30.12.2026. Do sprawdzenia aktualnej wersji przed praktycznym użyciem.
+11. PIP. [Maszyny i inne urządzenia techniczne](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/maszyny-i-inne-urzadzenia-techniczne), PL, odczyt 30.12.2026.
 
 Odczyt 30.12.2026. Zastąpiono ogólny szablon zabiegowy treścią adekwatną do dokumentacji BHP; poprzednia wersja w historii Git. Recenzja prawna i BHP, Moodle otwarte.
 
