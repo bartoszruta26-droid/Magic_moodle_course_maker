@@ -851,6 +851,21 @@ W komunikacie przekazania podaj tylko zakres potwierdzonych danych: wcześniejsz
 **[H5P — zmiana, czas, funkcja, pilność](h5p/11_07_zmiana_czas_funkcja_pilnosc.h5p)**: autorska klikana infografika pojęciowa, cztery wybierane etapy, trzy decyzje z objaśnieniami oraz GIF, 4 klatki/3,2 s bez zapętlenia. Autor: opracowanie kursowe z pomocą ChatGPT, 27.12.2026; bez cudzych ilustracji, dźwięku i danych pacjentów; osobna publiczna licencja nieustalona. Alternatywa tekstowa: sześć kart i rachunki. Pakiet content-only, zależności w manifeście; test dostępności, animacji i importu w Moodle pozostaje otwarty. Nie jest testem kwalifikującym ani instrukcją badania.
 
 
+### 17.5. Pracownia wersji ścieżki i granic pojedynczego wyniku
+
+Aktualizacja brytyjskiej ścieżki GIRFT z marca 2026 r. [22, s. 6] podkreśla, że w podejrzeniu zespołu ogona końskiego brak jednego wzorca objawów jest istotnym ograniczeniem oceny. Ujemny wynik badania fizykalnego nie wyklucza tego zespołu, jeśli występują niepokojące objawy zgłaszane przez pacjenta. Jest to ścieżka organizacyjna NHS, a nie polski przepis ani instrukcja samodzielnego badania. W przypadku rzeczywistych nowych alarmowych objawów nie należy opóźniać pilnej pomocy dla wypełnienia karty. Nie przeprowadzamy testów intymnych, pomiarów ani prób funkcjonalnych na uczestnikach.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OR1 | W starej notatce opisano ujemny wynik, w nowej relacji zmianę funkcji. | Nie zastępuj późniejszej informacji wcześniejszym wynikiem. |
+| OR2 | Wpis nie zawiera informacji o danej funkcji. | Oznacz nieustalone zamiast prawidłowe. |
+| OR3 | W opisie pomylono relację osoby z wynikiem badania. | Określ źródło i czas. |
+| OR4 | Dokument z 2023 r. opisano jako najnowszą wersję GIRFT. | Zachowaj datę i sprawdź wersję z marca 2026 r. |
+| OR5 | Brytyjski model organizacyjny uznano za polską normę prawną. | Nie przenoś procedury bez lokalnej weryfikacji. |
+| OR6 | Realne nowe zaburzenia funkcji mają czekać na ćwiczenie. | Pilna profesjonalna ocena; przy bezpośrednim zagrożeniu 112/999. |
+
+**Warsztat:** przygotuj cztery pola przekazu z dwóch fikcyjnych notatek: zmiana, czas, źródło, nieustalone. W modelowych 10 kartach sześć zawiera datę i godzinę, osiem rozróżnia zgłoszenie od wyniku, pięć zawiera oba elementy. Wspólny komplet to 50%. Nie jest to miara trafności rozpoznania. Ocenie podlega dokładność informacji, nie wybór obrazowania, leczenia ani indywidualnej ścieżki.
+
 ## 18. Przykłady kliniczne
 
 ### Przypadek 1. Nowe zaburzenia mikcji i czucia siodłowego
@@ -1117,6 +1132,8 @@ Rzetelne badanie oznacza uczciwe dokumentowanie tego, co rzeczywiście stwierdzo
 20. National Institute for Health and Care Excellence. Low back pain and sciatica in over 16s: assessment and management. NICE guideline NG59. https://www.nice.org.uk/guidance/ng59
 
 21. NICE. [NG127, Recommendations for adults aged over 16: limb or facial weakness](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), 1.7.2–1.7.3, EN; odczyt 27.12.2026. Odsyłacz do zakresu i pilności właściwej oceny, bez reprodukowania procedur.
+
+22. GIRFT/NHS England. [National Suspected Cauda Equina Syndrome Pathway, March 2026](https://gettingitrightfirsttime.co.uk/wp-content/uploads/2026/04/National-Suspected-Cauda-Equina-Pathway-March-2026.pdf#page=6), s. 6. EN, odczyt 30.12.2026. Aktualizacja pozycji 5; pozostawiono ją jako źródło historyczne. Parafraza autorska; ćwiczenia syntetyczne. Pełny audyt kliniczny pozostałych fragmentów otwarty.
 
 ### Uwagi do korzystania z bibliografii
 
