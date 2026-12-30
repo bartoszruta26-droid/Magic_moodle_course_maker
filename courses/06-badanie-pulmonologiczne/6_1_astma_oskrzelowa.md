@@ -75,6 +75,23 @@ Opis: najpierw bezpieczeństwo, potem dokumentacja i obiektywna ocena przez upra
 
 Wpisz oznaczenie fikcyjnego raportu, wiek grupy, metodę i jednostki, informację o jakości, wybrany standard, obliczenia, ograniczenia i następny krok. Ocena 0–4 pkt w pięciu kryteriach: wywiad, rachunek, jakość danych, rozumienie ograniczeń, bezpieczeństwo i komunikacja. Próg 16/20 bez błędu krytycznego (przeoczenie alarmu, nieuprawniona zmiana leczenia, samodzielna próba prowokacyjna lub stwierdzenie diagnozy na podstawie pojedynczego wyniku). Ciężkie zaostrzenia astmy są stanami zagrażającymi życiu; pierwszeństwo ma właściwa opieka ostra [1].
 
+### 7.1. Pracownia różnic między oceną ogólną a wynikiem narzędzia
+
+W wieloośrodkowym badaniu przekrojowym [5] uwzględniono 1697 osób zgłaszających się na kontrolę astmy. W badaniu na podstawie ACQ u 52,2% osób określono dobrą kontrolę, natomiast lekarze oceniali ją jako dobrą u 79,6% osób, bez wglądu w odpowiedzi ACQ podczas porównania. Różnica udziałów wynosi 27,4 punktu procentowego, ale nie jest automatycznie odsetkiem niezgodnych par. Trzeba znać wspólną tablicę ocen. Rozbieżność wskazuje na potrzebę właściwego uzgodnienia źródeł informacji; nie pozwala samodzielnie ustalić rozpoznania ani zmienić leczenia. Kwestionariusza nie reprodukujemy i nie stosujemy go wobec uczestników.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AS1 | 52,2% i 79,6% nazwano pomiarem wykonanym tą samą metodą. | Oddziel wynik narzędzia od oceny ogólnej. |
+| AS2 | 27,4 p.p. nazwano odsetkiem niezgodnych par. | Potrzebne dane o wspólnych ocenach. |
+| AS3 | Rozbieżność nazwano dowodem kłamstwa jednej strony. | Nie przypisuj intencji; zachowaj źródło i warunki. |
+| AS4 | Brak wyniku narzędzia zastąpiono oceną „dobrze”. | Niepotwierdzony status pozostaje niepotwierdzony. |
+| AS5 | Badanie przekrojowe wykorzystano do przypisania przyczyny. | Związek nie dowodzi przyczynowości. |
+| AS6 | Fikcyjna karta ma kierować terapią. | Decyzję pozostaw właściwemu zespołowi. |
+
+W modelowym zestawie 20 rekordów 13 ma dodatnią kategorię A, 10 kategorię B, osiem oba. Zgodność kategorii wynosi 13/20=65% (osiem zgodnych dodatnich i pięć zgodnych ujemnych); siedem par jest niezgodnych. Jest to sztuczna tablica, niezwiązana z progami klinicznymi. Zachowaj źródło, datę, wersję i niepewność każdej oceny. Nie prowadzimy badań czynnościowych, nie udzielamy porad terapeutycznych.
+
+[H5P: cztery pola opisu astmy](h5p/06_01_cztery_pola_opisu_astmy.h5p) — cztery klikalne pola, wybór etapów i autorska animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: AS1–AS6. Pakiet content-only do pilotażu i testów dostępności.
+
 ## 8. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026, Box 1-2, rozdziały 1, 7 i 9. https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -82,4 +99,6 @@ Wpisz oznaczenie fikcyjnego raportu, wiek grupy, metodę i jednostki, informacj�
 3. Global Initiative for Asthma. World Asthma Day 2026. https://ginasthma.org/world-asthma-day-may-5-2026/
 4. Global Initiative for Asthma. Summary guide for asthma management and prevention. 2026. https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf
 
-Źródła sprawdzono 24.12.2026. Materiał do recenzji klinicznej i próby importu Moodle; nie wykonano żadnych rzeczywistych badań.
+5. Factors Associated with Physician-Patient Discordance in the Perception of Asthma Control. [PMID 31100555](https://pubmed.ncbi.nlm.nih.gov/31100555/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariusza.
+
+Źródła sprawdzono 24 i 30.12.2026. Materiał do recenzji klinicznej i próby importu Moodle; nie wykonano żadnych rzeczywistych badań.
