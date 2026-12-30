@@ -156,6 +156,21 @@ W sześciomiesięcznym badaniu Lipsitza i wsp. [9] porównywano rejestr badanego
 
 **Ćwiczenie:** 17/89≈19,1% oraz 17/128≈13,3%. Pierwszy udział dotyczy zdarzeń zarejestrowanych przez personel, drugi zapisów urządzenia. Przygotuj fikcyjną listę z czasem, źródłem i statusem uzgodnienia, bez usuwania rozbieżnych wpisów. Nie są to odsetki obrażeń ani kryteria rozpoznania. H5P pozostaje powiązany.
 
+## Pracownia K — definicja zdarzenia i zakres obserwacji
+
+Hauer i wsp. [10] w przeglądzie metodologicznym objęli 90 publikacji dotyczących oceny upadków w badaniach. W 44 publikacjach nie podano definicji upadku, a okresy raportowania różniły się znacząco. Autorzy wskazali, że niespójny sposób definiowania i zbierania danych utrudnia porównanie rezultatów. To historyczny przegląd metodologiczny, nie aktualna ocena częstości niekompletnej dokumentacji w Polsce. Przy analizie mechanizmu urazu istotne jest odróżnienie opisu samego zdarzenia od jego skutku, źródła relacji i ram czasowych. Nie przypisujemy przypadku do kategorii na podstawie domysłu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| A55 | Liczbę publikacji uznano za liczbę osób z upadkiem. | Rozdziel jednostki. |
+| A56 | Dwie odmienne definicje zdarzenia potraktowano jak identyczne. | Zachowaj zakres i kryterium. |
+| A57 | Tydzień i rok obserwacji zestawiono bez uwzględnienia czasu. | Ustal okres porównania. |
+| A58 | Brak definicji nazwano brakiem upadku. | Zachowaj odrębne statusy. |
+| A59 | Z opisu zdarzenia wyprowadzono pewność o rodzaju obrażenia. | To wymaga właściwej oceny. |
+| A60 | W realnym zagrożeniu oczekuje się na klasyfikację przypadku. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** 44/90 ≈ 48,9% publikacji nie zawierało definicji. To miara jakości raportowania, nie częstość upadków. W modelowym rejestrze oznacz opis zdarzenia, jego czas, źródło i nieustalone elementy. Nie odtwarzaj upadku ani nie badaj uczestników. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Mackenzie L, Byles J, D'Este C. Validation of self-reported fall events in intervention studies. Clin Rehabil. 2006;20(4):331–339. [PMID 16719031](https://pubmed.ncbi.nlm.nih.gov/16719031/), DOI 10.1191/0269215506cr947oa. EN, abstrakt sprawdzony 30.12.2026. Parafraza autorska; dane ćwiczenia fikcyjne.
@@ -177,3 +192,5 @@ W sześciomiesięcznym badaniu Lipsitza i wsp. [9] porównywano rejestr badanego
 Cel rozbudowy 2500–3500 słów dla pracowni; niezależna recenzja ortopedyczna i Moodle otwarte.
 
 9. Lipsitz LA, Tchalla AE, Iloputaife I i wsp. Evaluation of an Automated Falls Detection Device in Nursing Home Residents. J Am Geriatr Soc. 2016;64(2):365–368. [PMID 26783046](https://pubmed.ncbi.nlm.nih.gov/26783046/), DOI 10.1111/jgs.13708. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kliniczna otwarta.
+
+10. Hauer K, Lamb SE, Jorstad EC, Todd C, Becker C; PROFANE-Group. Systematic review of definitions and methods of measuring falls in randomised controlled fall prevention trials. Age Ageing. 2006;35(1):5–10. [PMID 16364930](https://pubmed.ncbi.nlm.nih.gov/16364930/), DOI 10.1093/ageing/afi218. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
