@@ -1406,6 +1406,21 @@ W przypadku F [GeneReviews — MEN1, ustanawianie rozpoznania](https://www.ncbi.
 
 [Interaktywna infografika H5P — cztery pola wywiadu rodzinnego](h5p/02_04_cztery_pola_wywiadu_rodzinnego.h5p): cztery hotspoty, cztery ręcznie wybierane etapy, autorski GIF 4 klatki/3,2 s i trzy pytania z objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet wymaga testu odtwarzania i dostępności w Moodle; materiał do recenzji klinicznej.
 
+### Pracownia porównania źródła odniesienia w wywiadzie rodzinnym
+
+Badanie Erasmus Rucphen Family [21] uwzględniało 1713 uczestników pochodzących z rozbudowanej kohorty rodzinnej w Niderlandach. Dla informacji o cukrzycy w rodzinie czułość zgłoszeń wynosiła 89,2% przy odniesieniu do samoopisu stanu zdrowia krewnych, a 70,8% przy odniesieniu do oceny ich stanu przez lekarza. Różnica wynosi 18,4 punktu procentowego. To miary trafności informacji przy dwóch odmiennych źródłach odniesienia, nie czułość badania genetycznego, ryzyko zachorowania ani ocena wiarygodności konkretnego człowieka. Odpowiedź krewnego może również zawierać luki. Nie przeliczamy odsetków na liczby osób bez sprawdzenia mianowników.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WR1 | Dwa odniesienia opisano jako tę samą metodę potwierdzenia. | Oddziel samoopis i ocenę lekarza. |
+| WR2 | 89,2% nazwano prawdopodobieństwem zachorowania potomka. | To miara trafności zgłoszenia względem odniesienia. |
+| WR3 | Niższą czułość uznano za dowód nieuczciwości rodziny. | Zachowaj neutralność i ograniczenia źródeł. |
+| WR4 | Nieznana historia krewnego została wpisana jako ujemna. | Oznacz brak danych. |
+| WR5 | Wielkość kohorty użyto jako mianownik każdego podzbioru. | Sprawdź liczebność dla danej definicji. |
+| WR6 | Dane krewnego chce się pozyskać bez uprawnienia. | Nie kontaktuj się z nim ani nie pozyskuj prywatnego dokumentu w ramach ćwiczenia. |
+
+Na dwóch fikcyjnych kartach zachowaj relację biologiczną, źródło, datę, rodzaj zdarzenia oraz status potwierdzenia. Nie zamieniaj wywiadu na rozpoznanie ani wskazanie do badań. Oceniana jest metryka, nie historia zdrowotna uczestnika. H5P pozostaje powiązany.
+
 ## 27. Bibliografia i źródła wiarygodne
 
 1. American Diabetes Association Professional Practice Committee for Diabetes. **2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026.** Diabetes Care. 2026;49(Suppl 1):S27–S49. DOI: https://doi.org/10.2337/dc26-S002. Dostęp: https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926/2-Diagnosis-and-Classification-of-Diabetes.
@@ -1447,6 +1462,8 @@ W przypadku F [GeneReviews — MEN1, ustanawianie rozpoznania](https://www.ncbi.
 19. National Institute for Health and Care Excellence. **Familial hypercholesterolaemia: identification and management. NICE guideline CG71.** London: NICE. Dostęp: https://www.nice.org.uk/guidance/cg71.
 
 20. American College of Medical Genetics and Genomics and Association for Molecular Pathology. **Standards and guidelines for the interpretation of sequence variants.** Genet Med. 2015;17(5):405–424. DOI: https://doi.org/10.1038/gim.2015.30.
+
+21. Accuracy of self-reported family history is strongly influenced by the accuracy of self-reported personal health status of relatives. [PMID 21889309](https://pubmed.ncbi.nlm.nih.gov/21889309/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji; recenzja kliniczna pozostaje otwarta.
 
 ### Uwagi do korzystania ze źródeł
 
