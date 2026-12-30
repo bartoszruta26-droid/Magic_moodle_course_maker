@@ -18,8 +18,8 @@ Witamy na forum dyskusyjnym naszej pierwszej sekcji. To miejsce, gdzie możesz p
 Zastanów się nad następującymi kwestiami:
 
 1. **Czy łatwo jest mówić prawdę w każdej sytuacji?** Podaj przykład fikcyjny lub dobrowolnie wybrany przykład z życia, bez danych prywatnych.
-2. **Jakie napotykasz trudności** w byciu wiernym prawdzie obiektywnej?
-3. **W jaki sposób prawda wpływa na Twoje relacje** z rodziną, przyjaciółmi, współpracownikami?
+2. **Jakie trudności może napotkać osoba** starająca się postępować zgodnie z prawdą?
+3. **W jaki sposób prawda może wpływać na relacje** w rodzinie, przyjaźni lub pracy?
 4. **Czy istnieje konflikt między prawdą a miłością?** Jak go rozwiązywać?
 
 ## Wymagania uczestnictwa
@@ -58,10 +58,28 @@ Wybierz kartę albo wymyśl własny bezpieczny przykład, bez rozpowszechniania 
 
 [H5P: cztery pola dialogu o prawdzie](h5p/cztery_pola_dialogu.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: PD1–PD6. To dobrowolny materiał przygotowawczy, nie dodatkowe kryterium zaliczenia. Pakiet content-only wymaga sprawdzenia bibliotek, renderowania oraz dostępności w Moodle.
 
+## Pracownia II: weryfikacja wiadomości i odpowiedzialna korekta
+
+W orędziu na Światowy Dzień Środków Społecznego Przekazu w 2018 r. [3] papież Franciszek rozważa problem dezinformacji, pozornie wiarygodnych doniesień oraz odpowiedzialności za przekazywanie wiadomości. W praktyce forum oznacza to sprawdzenie autorstwa, daty i kontekstu informacji, zanim wykorzystamy ją w argumentacji. Nie oceniamy wiarygodności twierdzenia na podstawie sympatii do autora, popularności posta ani tego, czy jego treść pasuje do naszych przekonań. Rozróżniamy pomyłkę, niewiadomą i świadome oszustwo; nie przypisujemy intencji bez dowodów.
+
+| Karta | Fikcyjna sytuacja | Kierunek analizy |
+|---|---|---|
+| PD7 | Zrzut wiadomości nie pokazuje daty publikacji. | Sprawdź pierwotny kontekst i zaznacz brak daty. |
+| PD8 | Dwa portale powtarzają to samo niezweryfikowane twierdzenie. | Ustal, czy są niezależnymi źródłami. |
+| PD9 | Nagłówek nie odpowiada treści artykułu. | Zacytuj sens ustalenia wraz z ograniczeniami. |
+| PD10 | Atrakcyjna grafika sugeruje wynik, lecz nie podaje danych. | Oddziel wizualizację od dowodu. |
+| PD11 | Autor poprawił błędny post po uzyskaniu nowych informacji. | Oceń poprawioną wersję i przejrzystość korekty. |
+| PD12 | Ktoś prosi o natychmiastowe udostępnienie plotki. | Powstrzymaj przekaz i sprawdź źródło bez eskalowania sporu. |
+
+**Przykład odpowiedzi:** „W przedstawionym przypadku źródło A nie wskazuje daty, a źródło B powtarza jego informację. Nie mamy jeszcze dwóch niezależnych potwierdzeń. Przed przekazaniem wiadomości sprawdziłbym pierwotny dokument. Jak ustalić datę i kontekst bez rozpowszechniania niepotwierdzonego zarzutu?” Wybierając taki przykład, nie trzeba opisywać osobistych doświadczeń. Uzasadnienie, neutralny ton i otwarte pytanie służą istniejącym kryteriom, nie tworzą nowych. Czytelnik może korzystać z zachowanego H5P lub tekstowych kart.
+
+
 ## Źródła
 
 1. KKK 2488–2492, [Respect for the Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), EN, odczyt 30.12.2026.
 2. [J 8,31–32, tekst biblijny](https://www.vatican.va/archive/ENG0839/_PXG.HTM), EN, odczyt 30.12.2026.
+
+3. Franciszek. [Orędzie na LII Światowy Dzień Środków Społecznego Przekazu](https://www.vatican.va/content/francesco/pl/messages/communications/documents/papa-francesco_20180124_messaggio-comunicazioni-sociali.html), 24.01.2018, PL; [wersja EN](https://www.vatican.va/content/francesco/en/messages/communications/documents/papa-francesco_20180124_messaggio-comunicazioni-sociali.html), odczyt 30.12.2026. Parafraza i autorskie przykłady.
 
 Karty autorskie; nie zmieniono terminów, minimum słów ani liczby komentarzy. Recenzja teologiczna i pedagogiczna oraz test Moodle pozostają otwarte.
 
