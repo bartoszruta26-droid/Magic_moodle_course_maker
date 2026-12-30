@@ -172,6 +172,27 @@ Gilljam i wsp. [10] opracowali narzędzie samoopisowe ChiPaC dotyczące doświad
 
 Przygotuj trzy fikcyjne opisy sytuacji komunikacyjnej: osoba otrzymała wyjaśnienie, osoba mogła wybrać formę informacji, osoba zgłosiła brak zrozumienia. Oznacz odrębnie znaczenie każdego zapisu oraz jego źródło. Zadanie nie jest nową skalą, nie korzysta z danych dzieci i nie służy do oceny ich zdrowia. H5P pozostaje powiązany.
 
+### Pracownia J. Rozumienie informacji i jej pochodzenia
+
+Van Boxtel i wsp. [11] przeprowadzili dziewięć rozmów grupowych z 46 dziećmi w wieku 9–12 lat z trzech szkół podstawowych w Niderlandach. Badanie jakościowe dotyczyło ich rozumienia zdrowia, sposobów uzyskiwania informacji i odbioru elementów kwestionariusza kompetencji zdrowotnych. Dzieci podkreślały znaczenie prostego języka, przydatności informacji i zaufania do źródeł. Niektóre pozycje narzędzia były dla uczestników niejasne. Wnioski nie określają odsetka wszystkich dzieci mających określoną kompetencję, nie zastępują oceny rozwoju ani ustalenia podstawy prawnej zgody na świadczenie.
+
+W historii aktualnych dolegliwości mogą pojawić się różne rodzaje wypowiedzi: własne doznanie dziecka, powtórzenie informacji od osoby bliskiej, treść obejrzana w mediach lub sformułowanie, którego znaczenia dziecko jeszcze nie rozumie. W fikcyjnym materiale zapisujemy je osobno, bez oceny wiarygodności na podstawie wieku. Nie zakładamy, że każda wypowiedź o chorobie opisuje własny objaw. Udział w rozmowie nie wymaga natomiast znajomości terminologii medycznej. Istotna jest możliwość uzyskania zrozumiałego wyjaśnienia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WY49 | 46 dzieci przedstawiono jako 46 grup dyskusyjnych. | Rozdziel uczestników i dziewięć grup. |
+| WY50 | Badanie jakościowe opisano jako reprezentatywną ankietę krajową. | Zachowaj kontekst trzech szkół. |
+| WY51 | Powtórzoną informację z filmu opisano jako doznanie dziecka. | Zapisz pochodzenie wypowiedzi. |
+| WY52 | Dziecko prosi o prostsze wyjaśnienie; uznano to za odmowę udziału. | Zapewnij dostosowaną informację. |
+| WY53 | Brak odpowiedzi na złożone pytanie oznaczono jako niewystępowanie objawu. | Zachowaj status niewiadomy. |
+| WY54 | Uzupełnianie karty ma opóźniać pomoc w realnym zagrożeniu. | Natychmiast wezwać 112/999. |
+
+### Stacja J2. Dwie wersje tego samego fikcyjnego opisu
+
+Jedna osoba otrzymuje zapis: „dziecko usłyszało nazwę dolegliwości w domu, ale nie wie, co znaczy”. Druga otrzymuje wersję: „dziecko własnymi słowami opisało doznanie; nazwa przytoczona przez opiekuna pozostaje odrębna”. W obu wersjach wskazuje źródło, czas uzyskania informacji, podmiot wypowiedzi i nierozstrzygnięte pojęcia. Następnie proponuje neutralną, krótką redakcję, która nie sugeruje odpowiedzi ani nie przypisuje przyczyny. W fikcyjnym zestawie 12 kart dziewięć zachowuje autorstwo, osiem precyzyjnie oznacza zakres wypowiedzi, sześć oba pola. Oba: 50%; tylko autorstwo: trzy; tylko zakres: dwa; żadne: jedna. Mierzymy kompletność tekstu, nie kompetencje zdrowotne dziecka.
+
+Nie kopiujemy kwestionariusza z publikacji, nie kontaktujemy się z dziećmi, nie gromadzimy danych ani nie prowadzimy rzeczywistej oceny. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [NG204, 1.2.3–1.2.5](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
@@ -191,3 +212,5 @@ Przygotuj trzy fikcyjne opisy sytuacji komunikacyjnej: osoba otrzymała wyjaśni
 9. Hietanen M i wsp. To Choose a Band-Aid: Children's Preferences for Participation in Health Care Situations: Q Methodology Study. JMIR Hum Factors. 2026;13:e89802. [PMID 42013468](https://pubmed.ncbi.nlm.nih.gov/42013468/), doi:10.2196/89802. Abstrakt odczytano 30.12.2026, EN; odsyłacz bez reprodukcji narzędzia. Recenzja pediatryczna otwarta.
 
 10. Gilljam BM, Arvidsson S, Nygren JM, Svedberg P. Child participation in health care (ChiPaC)-Development and psychometric evaluation of a self-report instrument for children's participation in health care. J Clin Nurs. 2020;29(1–2):107–118. [PMID 31531995](https://pubmed.ncbi.nlm.nih.gov/31531995/), doi:10.1111/jocn.15063. EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji narzędzia.
+
+11. Van Boxtel W, Chinapaw M, Jerković-Ćosić K. Health and health literacy from the child's perspective: a qualitative study in 9-12-year olds. Health Promot Int. 2025;40(1):daae208. [PMID 39932165](https://pubmed.ncbi.nlm.nih.gov/39932165/), doi:10.1093/heapro/daae208. EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji narzędzia; recenzja pediatryczna otwarta.
