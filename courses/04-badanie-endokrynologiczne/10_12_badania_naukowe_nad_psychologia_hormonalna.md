@@ -134,6 +134,21 @@ Petrowski i wsp. [7] porównali profile kortyzolu w warunkach laboratorium snu. 
 
 **Ćwiczenie:** dwa abstrakcyjne szeregi A: 2, 4, 6 i B: 5, 7, 9 mają identyczny przyrost końcowy (4), ale różne poziomy wyjściowe. Przy równych odstępach ich pola trapezowe wynoszą 8 i 14 jednostek × okres. To dane fikcyjne, nie stężenia hormonów. H5P pozostaje powiązany.
 
+## 10. Pracownia H — ekspozycja na stresory, odczuwany stres i model statystyczny
+
+Badanie dotyczące ekspozycji na ważne zdarzenia stresowe, odczuwanego stresu i objawów psychopatologicznych [8] analizowało ich odrębne związki z odpowiedzią kortyzolową. W opisanym modelu większa ekspozycja na stresory w okresie pięciu lat wiązała się z większą odpowiedzią, czego nie wykazano analogicznie dla odczuwanego stresu. Nie wynika z tego, że relacja osoby jest mniej wartościowa, ani że pomiar kortyzolu rozpoznaje jej przeżycia. Różne konstrukty i okna czasowe nie stanowią zamiennych wartości, a związek statystyczny nie daje podstaw do ingerencji w leczenie.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PH25 | Ekspozycję w pięciu latach nazwano dzisiejszym odczuciem. | Rozdziel przedmiot i okres. |
+| PH26 | Współczynnik modelu nazwano indywidualnym rozpoznaniem. | To różne cele. |
+| PH27 | Brak wykazanego związku utożsamiono z zerowym wpływem. | Uwzględnij niepewność i zakres. |
+| PH28 | Model nieliniowy opisano tylko średnim tempem. | Zachowaj definicję modelu i okno. |
+| PH29 | Odczyt hormonalny miał unieważnić relację osoby. | Zachowaj godność i odrębność informacji. |
+| PH30 | Wynik ćwiczenia nazwano wskazaniem do testu lub leczenia. | To analiza metodologiczna. |
+
+**Ćwiczenie:** w dwóch abstrakcyjnych zestawieniach liczby zdarzeń to 2 i 6, lecz liczba odpowiedzi w ankiecie wynosi odpowiednio 10 i 20. Nie obliczaj z nich stężenia ani ryzyka klinicznego. Opisz różne jednostki i okresy oraz zaproponuj właściwe oznaczenie niewiadomej. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. STROBE Initiative. [Checklists for observational studies](https://www.strobe-statement.org/checklists/).
@@ -147,5 +162,7 @@ Petrowski i wsp. [7] porównali profile kortyzolu w warunkach laboratorium snu. 
 6. Is the cortisol awakening response truly a response to awakening? Replication and extension using overnight sampling. [PMID 39751816](https://pubmed.ncbi.nlm.nih.gov/39751816/), DOI 10.1007/s00421-024-05676-z. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
 
 7. Petrowski K, Schmalbach B, Stalder T. Morning and evening type: The cortisol awakening response in a sleep laboratory. Psychoneuroendocrinology. 2020;112:104519. [PMID 31794949](https://pubmed.ncbi.nlm.nih.gov/31794949/), DOI 10.1016/j.psyneuen.2019.104519. EN, abstrakt i streszczenie wyników wydawcy odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
+
+8. Effects of Exposure to Life Stressors, Perceived Stress, and Psychopathological Symptoms on Cortisol Awakening Response: Individual Differences in Resilience. [PMID 40392433](https://pubmed.ncbi.nlm.nih.gov/40392433/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne. Recenzja kliniczna i metodologiczna otwarta.
 
 Dostęp: 24 i 30.12.2026. Materiał do niezależnej recenzji i próby importu.
