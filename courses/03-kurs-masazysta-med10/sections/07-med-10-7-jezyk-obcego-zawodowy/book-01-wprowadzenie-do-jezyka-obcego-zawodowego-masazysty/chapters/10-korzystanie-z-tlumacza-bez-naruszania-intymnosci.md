@@ -115,6 +115,21 @@ Hudelson i wsp. [7] opisali tygodniowy pilotaż w ośmiu jednostkach szpitalnych
 
 Porównaj dwie fikcyjne metryki językowe: jedna zawiera jedynie wpis z poprzedniej wizyty, druga aktualną preferencję oraz status dostępności tłumacza. Wskaż, które informacje wymagają potwierdzenia, i przygotuj krótkie neutralne sformułowanie w obu językach. Nie gromadzimy danych żywych osób ani nie kontaktujemy się z placówkami. H5P pozostaje powiązany.
 
+### Stacja J. Plan wsparcia językowego a rzeczywisty przebieg
+
+Murphy i wsp. [8] opisali pilotaż w dwóch placówkach podstawowej opieki zdrowotnej w USA, z ankietą personelu obejmującą także cztery placówki porównawcze. W analizie odnotowano znaczenie podziału ról, dostępności usług i wsparcia personelu; wdrażanie procedury nie było jednolite. Porównanie satysfakcji personelu nie jest pomiarem rozumienia konkretnego pacjenta ani dowodem, że każdy kontakt odbył się z zachowaniem poufności. W pracowni tłumaczymy fikcyjne zdania dotyczące organizacji rozmowy, nie zalecenia zabiegowe.
+
+| Karta | Modelowy komunikat EN | Wersja PL |
+|---|---|---|
+| TL31 | Who is responsible for arranging language support? | Kto odpowiada za zorganizowanie pomocy językowej? |
+| TL32 | The planned service was unavailable today. | Zaplanowana usługa była dziś niedostępna. |
+| TL33 | Please distinguish a request from a confirmed arrangement. | Proszę odróżnić prośbę od potwierdzonego ustalenia. |
+| TL34 | We need to check the person's preference before proceeding. | Przed dalszym działaniem musimy sprawdzić preferencję tej osoby. |
+| TL35 | Staff satisfaction is not proof of the person's understanding. | Zadowolenie personelu nie dowodzi zrozumienia przez tę osobę. |
+| TL36 | Please record the next step without disclosing private details. | Proszę zapisać kolejny krok bez ujawniania prywatnych szczegółów. |
+
+W symulacji dziesięciu zapisów wsparcia siedem zawiera uzgodnioną osobę odpowiedzialną, sześć potwierdzoną dostępność, pięć oba elementy. Oba: 50%; tylko odpowiedzialność: dwa; tylko dostępność: jeden; żadne: dwa. Sporządź metrykę PL/EN i wskaż brakujące potwierdzenia. Wybierz komunikat, który nie przypisuje winy osobie potrzebującej wsparcia. Nie kontaktujemy się z klinikami ani nie gromadzimy danych pacjentów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. RPP. [Pacjent obcojęzyczny](https://nawigatorpacjenta.rpp.gov.pl/nawigator/system-ochrony-zdrowia-w-polsce/pacjent-obcojezyczny/), PL.
@@ -129,6 +144,8 @@ Odczyt 29.12.2026. Dialogi i grafika autorskie. Recenzja i Moodle otwarte.
 6. Kothari U i wsp. Implementing system-wide digital medical interpretation: a framework for healthcare organizations. JAMIA Open. 2025;8(6):ooaf100. [PMID 41267856](https://pubmed.ncbi.nlm.nih.gov/41267856/), doi:10.1093/jamiaopen/ooaf100, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji.
 
 7. Hudelson P, Dominicé Dao M, Durieux-Paillard S. Quality in practice: integrating routine collection of patient language data into hospital practice. Int J Qual Health Care. 2013;25(4):437–442. [PMID 23696580](https://pubmed.ncbi.nlm.nih.gov/23696580/), doi:10.1093/intqhc/mzt035, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji.
+
+8. Murphy JE i wsp. Identifying and Addressing Language Needs in Primary Care: a Pilot Implementation Study. J Racial Ethn Health Disparities. 2019;6(3):505–516. [PMID 30511122](https://pubmed.ncbi.nlm.nih.gov/30511122/), doi:10.1007/s40615-018-00549-6, EN, abstrakt odczytano 30.12.2026.
 
 Zastąpiono ogólny szablon zabiegowy treścią adekwatną do tematu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
