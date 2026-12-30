@@ -141,6 +141,21 @@ W jednoośrodkowym prospektywnym badaniu węgierskim [9] uczestniczyło 101 osó
 
 W fikcyjnej tablicy 20 par kategorii, 15 jest zgodnych. Zgodność surowa 75% nie wystarcza do wyznaczenia κ, jeśli nie znamy rozkładów kategorii obu ocen. Zapisz brakujące informacje i pozostaw wynik nieobliczony. Pracownia dotyczy matematyki danych i metadanych, nie oceny obrazu rzeczywistej zmiany ani decyzji klinicznych. H5P pozostaje powiązany.
 
+## Pracownia średniej różnicy i granic zgodności
+
+Machet i wsp. [10] połączyli przegląd 14 badań z własnym projektem prospektywnym obejmującym 31 pacjentów. W przeglądzie współczynniki korelacji między metodami były przeważnie większe niż 0,9; w projekcie własnym średnie grubości wynosiły odpowiednio 1,96 oraz 1,95 mm. Mimo podobnych średnich autorzy opisali tylko umiarkowaną zgodność i granice zgodności od −1,4 do +1,8 mm. To przykład pokazujący, że podobna średnia grupowa nie gwarantuje bliskości pomiarów sparowanych. Przytoczone wartości są opisem historycznego badania, nie dopuszczalnymi klinicznie progami ani wskazaniem do zabiegu. Nie interpretujemy obrazów pacjentów i nie odtwarzamy procedur badawczych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OB43 | 14 badań i 31 pacjentów dodano jako 45 obserwacji. | To różne jednostki i części publikacji. |
+| OB44 | Średnie 1,96 i 1,95 nazwano identycznymi wynikami każdej osoby. | Wniosek dotyczy średniej grupy, nie par indywidualnych. |
+| OB45 | Korelację >0,9 utożsamiono z zerową różnicą. | Wysoka korelacja nie oznacza doskonałej zgodności. |
+| OB46 | Granice zgodności nazwano przedziałem ufności średniej. | Są to odrębne właściwości statystyczne. |
+| OB47 | Dane historyczne zastosowano jako współczesny próg postępowania. | Nie przenosimy wartości badawczych na decyzje kliniczne. |
+| OB48 | Brak porównywalnego pomiaru u konkretnej osoby zastąpiono średnią. | Zapisz brak zamiast imputować wynik kliniczny. |
+
+**Stanowisko rachunkowe.** W całkowicie abstrakcyjnych jednostkach metoda A ma wyniki 1, 4, 7, a B wyniki 2, 4, 6 dla tych samych trzech obiektów. Obie średnie to 4, lecz różnice A minus B wynoszą −1, 0, +1. Gdy B ma zamiast tego wyniki 1, 4, 7, średnie są nadal identyczne, ale wszystkie różnice są zerowe. Zapisz oba warianty, wskaż niezmienioną średnią i zmienioną zgodność par. W trakcie warsztatu nie wyznaczamy klinicznych granic tolerancji, nie badamy uczestników, nie oceniamy rzeczywistych zmian skórnych. Recenzent sprawdza poprawność jednostek i rachunku. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [From Ultrasound to Histopathology: Agreement Analysis and Depth Correction Model for Basal Cell Carcinoma Using a Portable 20 MHz High-Frequency Ultrasound Device](https://pubmed.ncbi.nlm.nih.gov/41975691/), PMID 41975691, EN, abstrakt odczytano 29.12.2026. Ćwiczenie autorskie; bez reprodukcji rycin.
@@ -160,3 +175,5 @@ W fikcyjnej tablicy 20 par kategorii, 15 jest zgodnych. Zgodność surowa 75% ni
 8. [Evaluation of the clinical usefulness of high-frequency ultrasonography in pre-operative evaluation of cutaneous melanoma - a prospective study](https://pubmed.ncbi.nlm.nih.gov/32489356/), PMID 32489356, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji rycin i procedur; recenzja kliniczna otwarta.
 
 9. Optically Guided High-Frequency Ultrasound Shows Superior Efficacy for Preoperative Estimation of Breslow Thickness in Comparison with Multispectral Imaging: A Single-Center Prospective Validation Study. [PMID 38201584](https://pubmed.ncbi.nlm.nih.gov/38201584/), EN, Cancers (Basel), 2023. Abstrakt odczytano 30.12.2026; odsyłacz bez reprodukcji rycin i procedur.
+
+10. Machet L i wsp. Preoperative measurement of thickness of cutaneous melanoma using high-resolution 20 MHz ultrasound imaging: A monocenter prospective study and systematic review of the literature. Ultrasound Med Biol. 2009;35(9):1411–1420. [PMID 19616369](https://pubmed.ncbi.nlm.nih.gov/19616369/), doi:10.1016/j.ultrasmedbio.2009.03.018, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez odtwarzania protokołu, rycin i zaleceń zabiegowych.
