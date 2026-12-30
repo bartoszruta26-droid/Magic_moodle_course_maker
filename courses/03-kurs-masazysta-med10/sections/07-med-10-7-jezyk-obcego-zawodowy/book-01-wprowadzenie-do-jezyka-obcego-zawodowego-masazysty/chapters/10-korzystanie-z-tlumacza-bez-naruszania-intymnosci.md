@@ -100,6 +100,21 @@ Kothari i wsp. [6] opisali wdrożenie cyfrowych usług tłumaczenia w amerykańs
 
 Przygotuj dwa fikcyjne rejestry: połączenia z tłumaczem i status zakończenia rozmowy. W 20 wpisach 17 odnotowuje nawiązanie połączenia, 12 potwierdza uzyskanie zrozumiałej informacji, a 11 oba zdarzenia. Wspólnych zapisów jest 55%; tylko nawiązanie: sześć, tylko potwierdzenie: jeden, brak obu: dwa. Ten ostatni przypadek nie oznacza odmowy. Wersje PL/EN sprawdzają dwie osoby; każda wskazuje możliwość uzupełnienia zapisu bez ujawniania prywatnych danych.
 
+### Stacja I. Preferowany język i wybór języka rozmowy
+
+Hudelson i wsp. [7] opisali tygodniowy pilotaż w ośmiu jednostkach szpitalnych w Genewie. Oceniano wykonalność zbierania informacji o języku podstawowym i innych językach, w których osoba czuje się swobodnie podczas kontaktu z lekarzem. Uzyskano pozytywną ocenę organizacyjną, a następnie dodano dwa pola do elektronicznej dokumentacji. Nie badano wówczas wpływu na faktyczne wykorzystanie tłumacza ani nie ustalono trafności pytań dla wszystkich populacji. Informacja o języku nie może być domysłem na podstawie nazwiska, wyglądu lub miejsca urodzenia. Nie oznacza automatycznie zgody na udostępnienie prywatnej historii.
+
+| Karta | Modelowy komunikat EN | Wersja PL |
+|---|---|---|
+| TL25 | Which language would you prefer for this explanation? | W jakim języku wolisz otrzymać to wyjaśnienie? |
+| TL26 | Your preferred language may differ from your first language. | Preferowany język może różnić się od pierwszego języka. |
+| TL27 | You may change your preference at any time. | Możesz zmienić swoją preferencję w dowolnym momencie. |
+| TL28 | Let us check whether appropriate language support is available. | Sprawdźmy dostępność odpowiedniego wsparcia językowego. |
+| TL29 | This information has not been confirmed for today's visit. | Ta informacja nie została potwierdzona na dzisiejszą wizytę. |
+| TL30 | We will only record what is needed for communication. | Zapiszemy tylko informacje potrzebne do komunikacji. |
+
+Porównaj dwie fikcyjne metryki językowe: jedna zawiera jedynie wpis z poprzedniej wizyty, druga aktualną preferencję oraz status dostępności tłumacza. Wskaż, które informacje wymagają potwierdzenia, i przygotuj krótkie neutralne sformułowanie w obu językach. Nie gromadzimy danych żywych osób ani nie kontaktujemy się z placówkami. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. RPP. [Pacjent obcojęzyczny](https://nawigatorpacjenta.rpp.gov.pl/nawigator/system-ochrony-zdrowia-w-polsce/pacjent-obcojezyczny/), PL.
@@ -112,6 +127,8 @@ Odczyt 29.12.2026. Dialogi i grafika autorskie. Recenzja i Moodle otwarte.
 5. [Electronic Health Record Data Collection Practices to Advance Standardization and Interoperability of Patient Preferences for Interpretation Services: Qualitative Study](https://pubmed.ncbi.nlm.nih.gov/39888652/), PMID 39888652, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji; recenzja językowa i prawna otwarta.
 
 6. Kothari U i wsp. Implementing system-wide digital medical interpretation: a framework for healthcare organizations. JAMIA Open. 2025;8(6):ooaf100. [PMID 41267856](https://pubmed.ncbi.nlm.nih.gov/41267856/), doi:10.1093/jamiaopen/ooaf100, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji.
+
+7. Hudelson P, Dominicé Dao M, Durieux-Paillard S. Quality in practice: integrating routine collection of patient language data into hospital practice. Int J Qual Health Care. 2013;25(4):437–442. [PMID 23696580](https://pubmed.ncbi.nlm.nih.gov/23696580/), doi:10.1093/intqhc/mzt035, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji.
 
 Zastąpiono ogólny szablon zabiegowy treścią adekwatną do tematu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
