@@ -232,6 +232,23 @@ Przy ocenie anonimowego, dobrowolnego formularza używamy wyłącznie danych syn
 
 Nie znamy poglądów ośmiu osób, które nie zwróciły formularza, ani trzech, które pominęły pytanie. Nie zakładamy, że były niezadowolone, neutralne lub zadowolone. W [planszy H5P](h5p/mapa_mianownikow.h5p) rozszerzono informację zwrotną dla dziewięciu odpowiedzi. Prowadzący ocenia jawność mianownika, poprawność obliczenia oraz szacunek dla dobrowolności; nie ocenia przekonań uczestników. Alternatywa tekstowa: tabela i opis powyżej.
 
+## 15. Pracownia odbioru dostępnej tabeli ewaluacyjnej
+
+W3C WAI [19] podkreśla, że nagłówki tabel powinny umożliwiać odtworzenie relacji między komórkami, a podpis ułatwia wyjaśnienie zakresu zestawienia. Sam wygląd nagłówka nie potwierdza obecności odpowiedniej semantyki. Po przyszłym eksporcie do Moodle, HTML lub PDF należy sprawdzić, czy struktura została zachowana. W raporcie kursowym nie ujawniamy indywidualnych odpowiedzi ani nie wykorzystujemy zbiorczych wyników do wnioskowania o osobistych przekonaniach. Pracownia dotyczy wyłącznie danych modelowych.
+
+### Stacja H. Próba odczytu bez kolorów
+
+| Karta | Modelowy problem | Kierunek poprawy |
+|---|---|---|
+| QF19 | Tabela nie ma tytułu ani określenia badanej grupy. | Dodaj opis tematu i zakresu; zachowaj mianowniki. |
+| QF20 | Kolor pomarańczowy oznacza brak, lecz brak legendy. | Użyj także jawnej etykiety tekstowej. |
+| QF21 | Nagłówki jedynie pogrubiono. | Sprawdź ich semantyczną rolę po renderowaniu. |
+| QF22 | Komórka zawiera 77,8% bez nazwy mianownika. | Podaj licznik, mianownik i znaczenie. |
+| QF23 | Obraz wykresu nie ma równoważnego opisu. | Zapewnij tekstowy odpowiednik danych. |
+| QF24 | Z eksportu usunięto część nagłówków. | Nie uznawaj źródłowej poprawności za dowód dostępności pliku docelowego. |
+
+**Warsztat:** przygotuj opis zestawienia z §14 w dwóch formach: prostej tabeli oraz tekstu zawierającego te same liczby i warunki. Druga osoba odtwarza znaczenie bez korzystania z kolorów. Przyszły test czytnikiem ekranu powinien objąć zachowanie kontekstu nagłówków. Nie deklarujemy tego testu jako wykonanego. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. MoodleDocs. [Survey activity](https://docs.moodle.org/403/en/Survey_activity).
@@ -260,4 +277,6 @@ Nie znamy poglądów ośmiu osób, które nie zwróciły formularza, ani trzech,
 17. [Rozporządzenie (UE) 2016/679, art. 5 i 9](https://eur-lex.europa.eu/legal-content/EN-PL/TXT/?uri=CELEX%3A32016R0679), PL–EN, odczyt 28.12.2026.
 18. EDPB. [Anonimizacja/pseudonimizacja](https://www.edpb.europa.eu/topics/ai-and-technology/anonymisation-pseudonymisation_pl), PL; [Anonymisation: How to assess the anonymity of data](https://www.edpb.europa.eu/system/files/2026-11/edpb-guidelines-at-a-glance-102026-anonymisation_en.pdf), EN, publikacja 2026. Odsyłacze bez reprodukcji dokumentów, odczyt 28.12.2026.
 
-Źródła sprawdzone 24–28.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
+19. W3C WAI. [Tables Tutorial](https://www.w3.org/WAI/tutorials/tables/) · [Caption & Summary](https://www.w3.org/WAI/tutorials/tables/caption-summary/), EN, odczyt 30.12.2026.
+
+Źródła sprawdzone 24–30.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
