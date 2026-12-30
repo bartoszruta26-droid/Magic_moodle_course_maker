@@ -117,6 +117,21 @@ Imamura i wsp. [9] w publikacji z 2026 r. przedstawili analizę badań funkcji t
 
 **Ćwiczenie:** w całkowicie modelowym zbiorze 100 osób pole A zapisano u 80, B u 60, oba u 50. Oba: 50%; co najmniej jedno: 90%; żadne: 10%. Nie są to dane medyczne ani odsetki interferencji. H5P pozostaje powiązany.
 
+## 9. Pracownia H — standardyzacja, harmonizacja i porównywalność
+
+Przegląd zamówiony przez American Thyroid Association [10] przedstawia stan oznaczania hormonów tarczycy i TSH oraz wysiłki dotyczące zwiększania porównywalności metod. Standardyzacja odnosi się do wspólnego systemu odniesienia, a harmonizacja do uzgadniania wyników, także gdy brakuje pełnej ścieżki odniesienia do jednostek SI [11]. Cel tych działań nie stanowi dowodu, że wszystkie obecne platformy są wymienne. Autorzy przeglądu wskazują na pozostałe ograniczenia metod i potrzebę współpracy laboratoryjno-klinicznej. W pracy dydaktycznej odróżniamy udokumentowaną porównywalność od podobieństwa nazwy i jednostki analitu. Nie wykonujemy badań ani nie zalecamy zmian leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TE19 | Zadeklarowaną harmonizację uznano za dowód identyczności wyników. | Sprawdź rzeczywiste dane porównawcze i zakres. |
+| TE20 | Jednostki są te same, ale metody niepodane. | Zachowaj ograniczenie. |
+| TE21 | Nową platformę nazwano automatycznie lepszą klinicznie. | Oddziel parametry analityczne i użyteczność kliniczną. |
+| TE22 | Zmianę metody pominięto w historii raportu. | Oznacz datę i wersję metody. |
+| TE23 | Brak rozbieżności w trzech przypadkach uznano za pełną walidację. | Określ zakres dowodów. |
+| TE24 | Modelowe obliczenie ma rozstrzygać o leczeniu. | Nie; przekaż pytanie kompetentnemu zespołowi. |
+
+**Ćwiczenie:** porównaj fikcyjne serie A: 10, 20, 30 i B: 12, 22, 32 jednostki umowne. Każda para różni się o dwie jednostki; względne różnice wynoszą odpowiednio 20%, 10% i około 6,7%. Równa różnica bezwzględna nie oznacza równej różnicy względnej. To dane matematyczne, nie laboratoryjne. Wypełnij cztery pola metryki, odnotuj niewiadome i zachowaj wyniki źródłowe. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. Parlament Europejski i Rada. Rozporządzenie (UE) 2017/746, art. 56 i zał. XIII. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2017/746).
@@ -133,3 +148,6 @@ Imamura i wsp. [9] w publikacji z 2026 r. przedstawili analizę badań funkcji t
 9. Imamura C, Nishihara E, Fukata S i wsp. [Interference in thyroid function tests using the electrochemiluminescence immunoassay](https://pubmed.ncbi.nlm.nih.gov/41871538/). Eur Thyroid J. 2026;15(2):ETJ250396. DOI: 10.1530/ETJ-25-0396. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Dostęp 24.12.2026 oraz 30.12.2026. Recenzja kliniczna, laboratoryjna i import Moodle pozostają otwarte.
+
+10. Van Uytfanghe K, Ehrenkranz J, Halsall D i wsp. Thyroid Stimulating Hormone and Thyroid Hormones (Triiodothyronine and Thyroxine): An American Thyroid Association-Commissioned Review of Current Clinical and Laboratory Status. Thyroid. 2023;33(9):1013–1028. [PMID 37655789](https://pubmed.ncbi.nlm.nih.gov/37655789/), DOI 10.1089/thy.2023.0169. EN, abstrakt odczytano 30.12.2026.
+11. ATA. [Standardization and Harmonization](https://www.thyroid.org/professionals/laboratory-services-library/standardization-and-harmonization/). EN, odczyt 30.12.2026. Parafrazy autorskie; scenariusz syntetyczny, recenzja kliniczna i laboratoryjna otwarta.
