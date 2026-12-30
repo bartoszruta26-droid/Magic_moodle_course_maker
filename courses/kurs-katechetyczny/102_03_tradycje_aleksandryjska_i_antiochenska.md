@@ -1,0 +1,69 @@
+# 102.3. Tradycje aleksandryjska i antiocheńska
+
+> Praktyczne opracowanie katechetyczne do niezależnej recenzji historycznej, liturgicznej i kanonicznej. Nie zastępuje norm prawa właściwego konkretnej wspólnocie ani nie określa uprawnień do posług sakramentalnych.
+
+## 1. Cel kształcenia
+
+Uczestnik rozpoznaje dwie wielkie tradycje chrześcijańskiego Wschodu, odróżnia ich kontekst historyczny od obecnego ustroju konkretnego Kościoła, rozumie różnorodność praktyk liturgicznych i potrafi przygotować rzetelną informację dla grupy katechetycznej. Szczególne znaczenie ma szacunek dla tożsamości wspólnot oraz unikanie upraszczania relacji między obrządkiem, językiem i przynależnością kościelną.
+
+## 2. Dziedzictwo Wschodu
+
+W katechezie z 16 grudnia 2026 r. Leon XIV [1] przypomniał pięć wielkich wschodnich tradycji, wskazując Aleksandrię w Egipcie i Antiochię Syryjską jako ważne ośrodki ich historycznego rozwoju. Nie są to nazwy wszystkich współczesnych Kościołów Wschodnich ani lista aktualnych diecezji. Dziedzictwo danej tradycji może być obecne w różnych wspólnotach, językach, regionach i szczegółowych formach liturgicznych. Kościoły katolickie i inne Kościoły chrześcijańskie o podobnym dziedzictwie nie są przez to automatycznie tożsame.
+
+Instrukcja dotycząca stosowania przepisów liturgicznych Kodeksu Kanonów Kościołów Wschodnich [2] wyjaśnia rozróżnienie Kościoła sui iuris i właściwego mu dziedzictwa obrządkowego. W omawianym kontekście obejmuje ono liturgię, teologię, duchowość i dyscyplinę. Samo odwołanie do tradycji aleksandryjskiej lub antiocheńskiej nie pozwala określić przynależności konkretnej osoby, kompetencji duchownego, ani tego, które przepisy szczegółowe mają zastosowanie. Należy odwołać się do właściwego Kościoła i aktualnych norm.
+
+| Aspekt | Tradycja aleksandryjska | Tradycja antiocheńska |
+|---|---|---|
+| Ośrodek historyczny | Aleksandria w Egipcie | Antiochia Syryjska |
+| Wskazówka źródłowa | Sprawdzić opis pochodzenia i konkretną wspólnotę | Rozróżnić szerokie dziedzictwo i jego poszczególne formy |
+| Liturgia | Korzystać z oficjalnych materiałów danej wspólnoty | Nie przyjmować jednej identycznej praktyki wszystkich wspólnot |
+| Język | Nie wyprowadzać przynależności wyłącznie z języka | Nie sprowadzać tradycji do jednego języka |
+| Prawo | Ustalić rzeczywisty zakres konkretnego Kościoła | W razie pytania kanonicznego sprawdzić właściwą normę |
+
+## 3. Jedność i różnorodność
+
+Sobór Watykański II w dekrecie *Orientalium Ecclesiarum* [3] wyraża szacunek dla wschodnich tradycji i podkreśla potrzebę zachowywania ich prawowitego dziedzictwa. Katechizm, nr 1203 [4], wskazuje różne tradycje liturgiczne i przypomina o ich godności. W praktyce katechetycznej różnica form nie jest podstawą do oceniania wartości osoby czy do przedstawiania obrządku łacińskiego jako jedynej normy całego Kościoła. Jednocześnie życzliwe poznawanie innych wspólnot nie uprawnia do samodzielnego decydowania o wspólnej celebracji lub przyjmowaniu sakramentów. Indywidualne pytania rozstrzyga właściwa władza kościelna według aktualnych norm.
+
+```mermaid
+flowchart TD
+ A[Źródło historyczne] --> B[Tradycja]
+ B --> C[Konkretny Kościół lub wspólnota]
+ C --> D[Właściwe źródło liturgiczne]
+ C --> E[Właściwe prawo]
+ D --> F[Informacja katechetyczna]
+ E --> F
+```
+
+Diagram służy wyłącznie uporządkowaniu pojęć.
+
+## 4. Pracownia A: sześć sytuacji
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| TA1 | Wszystkie wspólnoty wschodnie nazwano jedną jednostką administracyjną. | Rozdziel dziedzictwo historyczne i konkretny Kościół. |
+| TA2 | Uczestnika przypisano do obrządku na podstawie języka. | Nie wyprowadzaj przynależności z domysłu. |
+| TA3 | Film z liturgii opisano bez nazwy wspólnoty. | Ustal źródło, miejsce i kontekst, nie uogólniaj. |
+| TA4 | Odmienny śpiew uznano za dowód odmiennej godności wiernych. | Szanuj różnorodność form i równość godności. |
+| TA5 | Opis historyczny potraktowano jako pozwolenie sakramentalne. | Ustal aktualne przepisy i właściwą władzę. |
+| TA6 | Własną interpretację nazwano dosłowną treścią kanonu. | Oddziel tekst, parafrazę i wniosek. |
+
+## 5. Pracownia B: karta materiału edukacyjnego
+
+Wybierz jeden z podanych dokumentów i przygotuj kartę: autor, data, typ źródła, tradycja lub wspólnota, zakres twierdzenia, brakujące informacje. Następnie sformułuj krótkie neutralne objaśnienie dla osoby nieznającej Wschodu chrześcijańskiego. Nie oceniaj osobistej religijności uczestników ani nie wymuszaj deklaracji przynależności.
+
+## 6. Pracownia C: komentarz do fikcyjnego wydarzenia
+
+Organizator przedstawia fikcyjną prezentację o chrześcijaństwie w Egipcie i Syrii. Zaznacz, gdzie używa nazw historycznych, gdzie nazw instytucjonalnych, a gdzie własnych wniosków. Popraw dwie wypowiedzi mylące tradycję z aktualną strukturą kościelną. W przypadku nieznanej informacji oznacz ją jako wymagającą sprawdzenia. Ocena dotyczy wierności źródłu, rzetelnej terminologii i szacunku dla wspólnot.
+
+## 7. H5P
+
+[H5P: cztery pola tradycji](h5p/102_03_cztery_pola_tradycji.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: TA1–TA6. Pakiet content-only do pilotażu i testów dostępności Moodle; recenzja liturgiczna otwarta.
+
+## Źródła
+
+1. Leon XIV. [Audiencja generalna, 16 grudnia 2026](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), PL.
+2. Kongregacja dla Kościołów Wschodnich. [Instrukcja stosowania przepisów liturgicznych CCEO, s. 11](https://press.vatican.va/roman_curia/congregations/orientchurch/Istruzione/pdf/istruzionecongchieseorientali.pdf#page=11), IT, odniesienie do kan. 27–28.
+3. Sobór Watykański II. [Orientalium Ecclesiarum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html), nr 1–6, EN, 1964.
+4. [Catechism of the Catholic Church, 1203](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2.index.html), EN.
+
+Odczyt wszystkich 30.12.2026. Odsyłacze bez reprodukcji dokumentów. Tekst i zadania autorskie; porównanie z oryginalnym programem, recenzja i Moodle otwarte.

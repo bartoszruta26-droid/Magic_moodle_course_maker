@@ -5920,7 +5920,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 102.3. Tradycje aleksandryjska i antiocheńska
 - Plik: `102_03_tradycje_aleksandryjska_i_antiochenska.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne w toku; do porównania z oryginałem i recenzji
+- [H5P](h5p/102_03_cztery_pola_tradycji.h5p)
 
 #### 102.4. Tradycje ormiańska i chaldejska
 - Plik: `102_04_tradycje_ormianska_i_chaldejska.md`
