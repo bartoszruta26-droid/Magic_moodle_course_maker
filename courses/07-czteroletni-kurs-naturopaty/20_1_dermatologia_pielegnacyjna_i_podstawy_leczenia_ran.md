@@ -76,6 +76,25 @@ W symulacji użyj formatu SBAR: sytuacja, tło, obserwacja w granicach kompetenc
 
 Rubryka (0–4 punkty za każde kryterium): jakość opisu, rozpoznanie granicy kompetencji, pilność adekwatna do zagrożenia, bezpieczna komunikacja, weryfikowalne źródła. Błędem krytycznym jest odkładanie pomocy w zagrożeniu życia, wykonywanie nieuprawnionych zabiegów albo masowanie podejrzanej rany. Prowadzący omawia alternatywny bezpieczny krok po każdej błędnej odpowiedzi.
 
+## 7. Pracownia C. Odcień skóry a ograniczenia opisu wizualnego
+
+W badaniu obserwacyjnym [8] analizowano 417 mieszkańców 19 placówek opiekuńczych. Porównywano uporządkowany opis odcienia skóry z określeniami pochodzenia zapisanymi w dokumentacji. Zakresy wartości w grupach nakładały się. Wyniki wskazują, że tożsamość osoby nie jest zamiennikiem indywidualnej informacji o wyglądzie skóry. Różnice wyników zależały między innymi od obszaru ciała. Badanie nie uzasadnia przeniesienia skali barw na dowolną fotografię, automatycznego klasyfikowania urazu ani oceny człowieka według jego pochodzenia.
+
+Pracujemy na fikcyjnych opisach o zróżnicowanej i jawnie oznaczonej kompletności. Zapis „brak danych o zmianie” nie oznacza „brak zmiany”. Zadbaj o równoważny opis tekstowy dla osób, które nie mogą korzystać z obrazu. Nie korzystamy ze zdjęć pacjentów, nie oceniamy odcienia skóry kursantów i nie przeprowadzamy żadnych zabiegów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SK1 | Odcień skóry ustalono z nazwiska. | To nie jest wiarygodna obserwacja; zaznacz brak danych. |
+| SK2 | Na fotografii nie widać zmiany, więc wykluczono uszkodzenie. | Obraz i jego ograniczenia nie pozwalają wykluczyć problemu. |
+| SK3 | Dwa obszary opisano jako jeden. | Zachowaj lokalizację, datę i źródło. |
+| SK4 | Liczbę 417 przypisano każdej placówce. | To liczebność całej kohorty. |
+| SK5 | Z opisu wyglądu wyprowadzono pewność co do głębokości uszkodzenia. | Nie rozstrzygaj klinicznie na podstawie samego opisu. |
+| SK6 | Przekazanie do właściwej opieki odroczono do końca ćwiczenia. | W realnym zagrożeniu natychmiast wezwać pomoc 112/999. |
+
+Fikcyjna macierz 12 kart: dziewięć zawiera datę, osiem źródło, sześć oba. Oba: 50%; tylko data: trzy; tylko źródło: dwa; żadne: jedna. To kontrola kompletności dokumentacji, nie skuteczności oceny skóry.
+
+[H5P: cztery pola opisu skóry](h5p/20_01_cztery_pola_opisu_skory.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: SK1–SK6. Pakiet content-only wymaga sprawdzenia bibliotek, renderowania oraz dostępności w Moodle.
+
 ## Bibliografia
 
 1. American Academy of Dermatology. [Dermatologists' tips for dry skin](https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin).
@@ -86,4 +105,6 @@ Rubryka (0–4 punkty za każde kryterium): jakość opisu, rozpoznanie granicy 
 6. International Guideline. [Repositioning](https://www.internationalguideline.com/repositioning).
 7. American Academy of Dermatology. [ABCDEs of melanoma](https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma).
 
-Źródła sprawdzone 24.12.2026. Diagram, stacje i karty są autorskie. Niezależna recenzja, uzupełnienie całego modułu oraz test importu Moodle pozostają otwarte.
+8. Use of Munsell color charts to measure skin tone objectively in nursing home residents at risk for pressure ulcer development. [PMID 27062396](https://pubmed.ncbi.nlm.nih.gov/27062396/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji skali.
+
+Źródła sprawdzone 24 i 30.12.2026. Diagram, stacje i karty są autorskie. Niezależna recenzja, uzupełnienie całego modułu oraz test importu Moodle pozostają otwarte.
