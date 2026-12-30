@@ -1507,3 +1507,20 @@ Uczestnik:
 ### Stacja B. Rachunek statusów
 
 W zbiorze 24 modelowych korekt 18 ma datę wersji, 16 potwierdzenie przekazu, 13 oba pola. Oba: 13/24 = 54,2%; co najmniej jedno: 21/24 = 87,5%. Trzy karty bez obu. Jest to kompletność dokumentów, nie częstość błędów wyników i nie ocena kliniczna. [H5P: mapa statusu raportu](h5p/04_01_mapa_statusu_raportu.h5p): klikana infografika, krótki czteroklatkowy GIF bez zapętlenia, trzy zadania i alternatywa tekstowa LR1–6. Odczyt źródeł 27.12.2026, odsyłacze bez reprodukcji. Recenzja kliniczna i laboratoryjna oraz test Moodle otwarte.
+
+## 32. Warsztat: korekta wyniku a wskaźnik jakości procesu
+
+Kalt [21] analizował retrospektywnie wyniki laboratoryjne skorygowane w ciągu sześciu miesięcy w dużym ośrodku akademickim. Wśród 1278783 raportowalnych badań odnotowano 156 korekt. Wykryte problemy dotyczyły różnych etapów procesu, z przewagą fazy poanalitycznej. Odsetek zidentyfikowanych korekt nie informuje sam w sobie o wszystkich błędach, ponieważ część może pozostać niewykryta albo zostać rozwiązana przed wydaniem raportu. Ponadto liczba korekt nie jest liczbą poszkodowanych osób. Monitorowanie jakości obejmuje odrębną ocenę ustalenia przyczyny, wydania korekty, jej przekazania i potwierdzenia odbioru.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| LR7 | 156 korekt nazwano 156 pomylonymi diagnozami. | Rozdziel jednostki i skutki. |
+| LR8 | Wszystkie niewykryte błędy uznano za nieistniejące. | Wskaż granicę rejestru. |
+| LR9 | Wydano korektę, ale brak potwierdzenia przekazania. | Rozdziel statusy. |
+| LR10 | Poprawienie omyłki interpretowano jako zmianę biologiczną. | Zachowaj przyczynę korekty. |
+| LR11 | Wynik audytu jednego ośrodka nazwano normą każdego laboratorium. | Uwzględnij zakres. |
+| LR12 | Faktyczne zagrożenie ma czekać na uzupełnienie rejestru. | Nie opóźniaj właściwej pomocy. |
+
+**Ćwiczenie:** 156/1278783 × 100 ≈ 0,0122%. To liczba odnotowanych korekt odniesiona do raportowalnych badań w określonym projekcie, nie ryzyko szkody u pacjenta. Na syntetycznych kartach zapisz źródło, wersję, status przekazu i brakujące potwierdzenie. Nie autoryzujemy raportów i nie wykonujemy oznaczeń. H5P pozostaje powiązany.
+
+21. Kalt DA. [A Retrospective Analysis of Corrected Laboratory Results in a Large Academic Medical Center](https://pubmed.ncbi.nlm.nih.gov/30985883/). Am J Clin Pathol. 2019;152(2):200–206. DOI: 10.1093/ajcp/aqz036. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja kliniczna, laboratoryjna i Moodle otwarte.
