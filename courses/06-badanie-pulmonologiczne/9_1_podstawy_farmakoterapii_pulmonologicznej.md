@@ -104,6 +104,21 @@ Axtell i wsp. [4] w randomizowanym badaniu porównali cztery formy instruktażu 
 
 [H5P: cztery pola edukacji wziewnej](h5p/09_01_cztery_pola_edukacji_wziewnej.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z indywidualnymi objaśnieniami. Alternatywa tekstowa: FW1–FW6. Pakiet content-only do pilotażu i testów dostępności.
 
+## 8.2. Pracownia E. Porównanie nośników edukacji i czasu pomiaru
+
+Khan i wsp. [5] przeprowadzili randomizowane badanie w oddziale pediatrycznym, w którym 21 uczestników otrzymało edukację w formie DVD lub indywidualnie od fizjoterapeuty. Oceniano umiejętności, wiedzę i poczucie własnej skuteczności bezpośrednio po edukacji oraz po trzech miesiącach. Nie wykazano istotnych statystycznie różnic między grupami dla wymienionych miar. Mała próba i brak informacji o wyznaczonym marginesie równoważności w streszczeniu nie pozwalają samodzielnie stwierdzić, że dowolny materiał wideo zastępuje indywidualne szkolenie. Wyciągamy wnioski o projekcie badania, nie o wyborze urządzenia lub terapii.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| FW7 | 21 uczestników nazwano 21 osobami w każdej grupie. | Zachowaj liczebność całkowitą; podział nie wynika z tego zapisu. |
+| FW8 | Nie wykazano różnicy, więc metody są identyczne. | Brak wykazanej różnicy nie wystarcza do dowodu równoważności. |
+| FW9 | Wiedza po edukacji oznacza utrzymanie umiejętności przez trzy miesiące. | Wymagane są odrębne pomiary obu wyników i czasów. |
+| FW10 | Samoocenę utożsamiono z obserwacją umiejętności. | To różne konstrukty pomiarowe. |
+| FW11 | Badanie pediatryczne zastosowano bez ograniczeń w populacji dorosłych. | Uzasadnij przenoszalność niezależnymi danymi. |
+| FW12 | Film bez potwierdzonej wersji i języka uznano za wystarczającą dokumentację. | Zapisz identyfikator źródła, wersję, dostępność oraz status oceny. |
+
+Na stanowisku warsztatowym oceniajcie dwa fikcyjne opisy tego samego materiału edukacyjnego. Jeden zawiera wyłącznie potwierdzenie przekazania, drugi termin kontroli zrozumienia. Oznaczcie odrębnie treść, dostępność i czas pomiaru. Nie ćwiczcie z urządzeniami, nie podawajcie zaleceń i nie zastępujcie konsultacji. Wynik ćwiczenia to porównywalna metryka dokumentu, a nie ocena sprawności inhalacji.
+
 ## 9. Piśmiennictwo
 
 1. GINA. Global Strategy for Asthma Management and Prevention 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -112,4 +127,6 @@ Axtell i wsp. [4] w randomizowanym badaniu porównali cztery formy instruktażu 
 
 4. Axtell S, Haines S, Fairclough J. Effectiveness of Various Methods of Teaching Proper Inhaler Technique. J Pharm Pract. 2017;30. [PMID 26912531](https://pubmed.ncbi.nlm.nih.gov/26912531/), doi:10.1177/0897190016628961, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji procedur i nagrań.
 
-Dostęp 24 i 29.12.2026. Wymagana recenzja kliniczna, sprawdzenie instrukcji konkretnych urządzeń oraz próba importu Moodle.
+5. Khan R i wsp. DVD Versus Physiotherapist-Led Inhaler Education: A Randomised Controlled Trial. Ir Med J. 2018;111(2):694. [PMID 29952443](https://pubmed.ncbi.nlm.nih.gov/29952443/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji instruktażu.
+
+Dostęp 24, 29 i 30.12.2026. Wymagana recenzja kliniczna, sprawdzenie instrukcji konkretnych urządzeń oraz próba importu Moodle.
