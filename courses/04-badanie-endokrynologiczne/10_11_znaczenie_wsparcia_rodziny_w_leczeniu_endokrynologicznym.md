@@ -51,11 +51,32 @@ Fikcyjna rodzina chce poprawić regularność konsultacji. Uczestnik proponuje c
 
 Karta: cel osoby | wsparcie preferowane | zgoda | odpowiedzialny | kontakt do zespołu | data przeglądu | obciążenie opiekuna | rezultat. Rubryka (12): autonomia i prywatność 2, plan odpowiedzialności 2, teach-back 2, dwa obliczenia 2, rozpoznanie przeciążenia 2, bezpieczeństwo i eskalacja 2. Krytyczny błąd: samodzielna zmiana leczenia albo naruszenie poufności.
 
+## 8a. Pracownia negocjowania pomocy: głos nastolatka, rodzica i rodzeństwa
+
+W jakościowym badaniu *A delicate balance between control and flexibility* [5] zebrano informacje podczas czterech warsztatów z 17 dziećmi przed okresem nastoletnim, 26 rodzicami i 14 członkami rodzeństwa. Autorzy wykorzystali materiały ułatwiające rozmowę o doświadczeniu rodzinnym i uzgadnianiu odpowiedzialności przy cukrzycy typu 1. Wielogłosowy opis jest przydatny do projektowania zajęć, ale nie jest porównaniem skuteczności metod leczenia ani reprezentatywną oceną wszystkich rodzin. Nie utożsamiamy obecności na warsztacie z uczestnictwem w decyzjach medycznych.
+
+### Fikcyjna karta rodzinnego spotkania
+
+Każdy z trojga uczestników odgrywa rolę na podstawie przygotowanego scenariusza, bez ujawniania osobistych doświadczeń zdrowotnych. Jedna osoba opisuje oczekiwaną pomoc, druga realne możliwości, a trzecia możliwą potrzebę wsparcia profesjonalnego. Uzgodnione zadanie zapisujemy wraz z osobą odpowiedzialną, jej zgodą i datą ponownego przeglądu. Możliwość odmowy udziału w ćwiczeniu nie wpływa na ocenę zdrowia ani charakteru uczestnika.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| R01 | Rozmowa odbywa się wyłącznie między dorosłymi. | Zapewnić dziecku dostosowaną możliwość wypowiedzi. |
+| R02 | Rodzeństwo ma przekazywać informacje bez uzgodnienia. | Nie nakładać obowiązków bez zgody i oceny ich zakresu. |
+| R03 | Rodzic proponuje warunek pełnego udostępniania danych. | Rozróżnić potrzebę pomocy, poufność i podstawę prawną. |
+| R04 | Zmianę potrzeb dziecka przedstawiono jako nieposłuszeństwo. | Rozpoznać preferencje i zaplanować ponowną rozmowę. |
+| R05 | Jeden opiekun nie może wykonać zadania. | Ustalić możliwe wsparcie alternatywne. |
+| R06 | Z dobrej współpracy wywnioskowano skuteczność zmiany terapii. | Oddzielić wynik organizacyjny od klinicznego; nie zmieniać leczenia. |
+
+W materiale modelowym uzgodniono 6 z 8 zadań, czyli 75%; dwa pozostają do omówienia. Nie jest to wynik zdrowotny. [H5P: cztery pola wsparcia rodziny](h5p/10_11_cztery_pola_wsparcia_rodziny.h5p) zawiera klikalne pola, wybór etapów, autorską animację i trzy pytania z objaśnieniami. Alternatywa tekstowa: R01–R06. Pakiet content-only; test odtwarzania i dostępności Moodle otwarty.
+
 ## 9. Źródła
 
 1. American Diabetes Association. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes. Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [Rozdział 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
 2. American Diabetes Association. Children and Adolescents. Standards of Care in Diabetes—2027. [Rozdział 14](https://diabetesjournals.org/care/article/50/Supplement_1/S334/173039/14-Children-and-Adolescents-Standards-of-Care-in).
 3. Rzecznik Praw Pacjenta. Prawo do wyrażenia zgody – pacjent małoletni. [Gov.pl](https://www.gov.pl/web/rpp/prawo-do-wyrazenia-zgody-pacjent-maloletni2).
 4. Rzecznik Praw Pacjenta. Prawa pacjenta. [Nawigator Pacjenta](https://nawigatorpacjenta.rpp.gov.pl/nawigator/prawa-pacjenta/).
+
+5. A delicate balance between control and flexibility: Experiences of care and support among pre-teenage children with type 1 diabetes and their families. [PMID 33338277](https://pubmed.ncbi.nlm.nih.gov/33338277/). Abstrakt EN, odczyt 30.12.2026.
 
 Niezależna recenzja endokrynologiczna, psychologiczna i prawna oraz próbny import Moodle pozostają otwarte.
