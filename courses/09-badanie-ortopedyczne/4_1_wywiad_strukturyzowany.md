@@ -151,6 +151,22 @@ Samsson, Bernhardsson i Larsson [8] przeprowadzili wywiady częściowo ustruktur
 **Warsztat:** opracuj w fikcyjnej karcie zapis oczekiwanego celu, wyraźnie zadane pytanie, źródło potwierdzonego ustalenia i status następnego kroku. W parach porównaj dwa zapisy dotyczące tej samej sytuacji organizacyjnej; wskaż, w którym z nich bezpodstawnie przypisano osobie intencję lub obiecano wynik. Nie przeprowadzamy rzeczywistego wywiadu medycznego i nie planujemy procedur. H5P pozostaje powiązany.
 
 
+## 12. Pracownia K. Rozbieżne oczekiwania z perspektywy specjalisty
+
+O'Reilly i wsp. [9] przeanalizowali odpowiedzi 19 ortopedów z jednego ośrodka na pytania dotyczące trudności komunikacyjnych. Szesnaście osób wskazywało jako szczególnie trudną sytuację, w której oczekiwanie interwencji operacyjnej nie odpowiadało ocenie klinicznej specjalisty. Czternaście wskazywało rozmowę o oczekiwaniach pooperacyjnych, trzynaście komunikację z osobami niezadowolonymi z efektu. Wynik ankiety odzwierciedla perspektywę ankietowanych, nie mierzy występowania błędów ani poziomu zadowolenia pacjentów. Nie wolno na tej podstawie przypisywać rozmówcy nieuzasadnionych oczekiwań bez wysłuchania jego relacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WY43 | 16 odpowiedzi nazwano 16 pacjentami. | Respondentami byli specjaliści. |
+| WY44 | Opinie jednej grupy przypisano wszystkim rozmówcom. | Zapisz perspektywę i granice doboru. |
+| WY45 | Oczekiwanie informacji uznano za żądanie konkretnego leczenia. | Rozdziel pytanie, potrzebę i preferencję. |
+| WY46 | Ocena trudności rozmowy nazwano pomiarem szkody. | To różne punkty końcowe. |
+| WY47 | Liczby 16, 14 i 13 zsumowano jako niezależne osoby. | Wskazania tej samej osoby mogą się nakładać. |
+| WY48 | Brak uzgodnienia nazwano winą rozmówcy. | Zachowaj status otwarty i neutralny opis. |
+
+16/19 ≈ 84,2% ankietowanych wskazało pierwszy rodzaj trudności. Nie jest to odsetek konsultacji. Przygotuj dwie fikcyjne metryki tego samego spotkania: z perspektywy rozmówcy i organizatora. Zaznacz różnicę w celu, niewiadomą i punkt wspólny bez rozstrzygania wskazań operacyjnych. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. [What matters most to people in musculoskeletal physiotherapy consultations? A qualitative study](https://pubmed.ncbi.nlm.nih.gov/29550697/), PMID 29550697, EN, abstrakt odczytano 29.12.2026.
@@ -167,3 +183,5 @@ Samsson, Bernhardsson i Larsson [8] przeprowadzili wywiady częściowo ustruktur
 7. Dekkers T i wsp. Tailoring the orthopaedic consultation: How perceived patient characteristics influence surgeons' communication. Patient Educ Couns. 2018;101(3):428–438. [PMID 28911881](https://pubmed.ncbi.nlm.nih.gov/28911881/), doi:10.1016/j.pec.2017.08.018. EN, abstrakt odczytano 30.12.2026.
 
 8. Samsson KS, Bernhardsson S, Larsson MEH. “Take me seriously and do something!” — a qualitative study exploring patients' perceptions and expectations of an upcoming orthopaedic consultation. BMC Musculoskelet Disord. 2017;18:367. [PMID 28838326](https://pubmed.ncbi.nlm.nih.gov/28838326/), doi:10.1186/s12891-017-1719-6. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+9. O'Reilly OC, Shamrock AG, Rosenbaum M, Clark CR, Patterson BM. Physician-patient communication in the orthopedic clinic: surgeon-identified challenges. Iowa Orthop J. 2022;42(1):275–281. [PMID 35821951](https://pubmed.ncbi.nlm.nih.gov/35821951/). EN; odsyłacz do abstraktu, odczyt 30.12.2026.
