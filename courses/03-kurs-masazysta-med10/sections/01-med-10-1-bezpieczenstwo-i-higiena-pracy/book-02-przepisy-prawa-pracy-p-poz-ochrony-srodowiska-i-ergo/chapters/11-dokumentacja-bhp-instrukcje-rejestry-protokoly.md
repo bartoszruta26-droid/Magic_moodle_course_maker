@@ -193,6 +193,21 @@ W § 44 ust. 3–5 ogólnych przepisów BHP [13] rozdzielono wyznaczenie przeszk
 
 **Warsztat:** opracuj fikcyjny rejestr obejmujący cztery pola: wersję instrukcji, miejsce jej udostępnienia, zakres zmian i status potwierdzenia. Przy każdej niewiadomej wskaż rolę odpowiedzialną za weryfikację. Nie wprowadzaj rzeczywistych danych osobowych i nie wykonuj czynności ratunkowych w ramach tej pracowni. H5P pozostaje powiązany.
 
+## 14. Pracownia L. Zgłoszenie bezpieczeństwa i brak potwierdzenia
+
+W § 43 ust. 1 ogólnych przepisów BHP, w brzmieniu nadanym nowelizacją z 2021 r. [14], przewidziano ustalenie przez pracodawcę obowiązku zgłaszania się osoby pracującej samotnie w pomieszczeniu, gdy w sytuacji awaryjnej mogą wystąpić zagrożenia dla życia lub zdrowia. Ust. 2 odnosi się do określenia pomieszczeń objętych taką zasadą, formy zgłoszeń i postępowania w razie ich braku. Nie oznacza to identycznego obowiązku w każdym rodzaju pracy jednoosobowej bez uwzględnienia zagrożeń. Pracownia nie projektuje rzeczywistej procedury ratowniczej ani nie określa dopuszczenia stanowiska do pracy.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BHP55 | Wzór raportu wymienia wyłącznie godzinę planowaną. | Oddziel plan od rzeczywistego zgłoszenia i odbioru. |
+| BHP56 | Brak zgłoszenia zapisano jako potwierdzenie bezpieczeństwa. | To stan nieustalony; przewidziana reakcja wymaga właściwych ustaleń. |
+| BHP57 | Nie określono odpowiedzialnej roli przyjmującej zgłoszenia. | Wskaż lukę organizacyjną do oceny przez pracodawcę. |
+| BHP58 | Ogólny szablon przeniesiono bez zmian na wszystkie pomieszczenia. | Zachowaj zakres oceny zagrożeń. |
+| BHP59 | Symulowany wpis nazwano faktyczną kontrolą zakładu. | Oddziel ćwiczenie od realnej dokumentacji. |
+| BHP60 | W realnym zagrożeniu oczekuje się na termin kolejnego raportu. | Właściwa pomoc ma pierwszeństwo, w nagłym zagrożeniu 112/999. |
+
+**Warsztat:** rozpisz fikcyjne 12 zapisów: osiem potwierdzonych, dwa niepotwierdzone i dwa bez danych. Udział potwierdzonych wynosi 66,7%, ale nie rozstrzyga o faktycznym bezpieczeństwie osób. Na każdej karcie odnotuj źródło, czas, odbiór i niepewność. Nie używaj rzeczywistych danych osobowych. Wskaż różnicę między propozycją organizacyjną a zatwierdzonym przez właściwą rolę rozwiązaniem. Zasady zgłaszania i reakcji w praktyce powinny uwzględniać ocenę ryzyka i aktualne przepisy; sam kurs nie ustanawia ich dla zakładu. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ELI. [Ogólne przepisy bezpieczeństwa i higieny pracy, tekst jednolity](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), § 39 i § 41, PL. Przed zastosowaniem sprawdzić aktualne zmiany.
@@ -215,6 +230,8 @@ W § 44 ust. 3–5 ogólnych przepisów BHP [13] rozdzielono wyznaczenie przeszk
 12. ELI. [Ogólne przepisy BHP, § 40 i § 42](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL, odczyt 30.12.2026; [karta aktu](https://eli.gov.pl/eli/DU/1997/844/ogl). Przed praktycznym użyciem sprawdzić pełny aktualny stan prawny.
 
 13. ELI. [Ogólne przepisy BHP, § 44 ust. 2–5](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL, odczyt 30.12.2026, oraz [nowelizacja Dz.U. 2021 poz. 2088](https://eli.gov.pl/api/acts/DU/2021/2088/text.html). Przed zastosowaniem sprawdzić pełny aktualny stan prawny.
+
+14. ELI. [Nowelizacja Dz.U. 2021 poz. 2088, § 1 pkt 5](https://eli.gov.pl/api/acts/DU/2021/2088/text.html) oraz [tekst jednolity, § 43 ust. 2](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL, odczyt 30.12.2026. Przed zastosowaniem sprawdzić pełny aktualny stan prawny.
 
 Odczyt 30.12.2026. Zastąpiono ogólny szablon zabiegowy treścią adekwatną do dokumentacji BHP; poprzednia wersja w historii Git. Recenzja prawna i BHP, Moodle otwarte.
 
