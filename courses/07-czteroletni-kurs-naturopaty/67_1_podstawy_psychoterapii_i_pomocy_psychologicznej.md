@@ -151,6 +151,21 @@ WHO [11] opisuje organizację usług wspierających osoby doświadczające ostre
 
 Zredaguj dwa fikcyjne ogłoszenia: informujące o pomocy ogólnej i o drodze uzyskania pilnego wsparcia. Sprawdź, czy treść nie obiecuje niepotwierdzonego kontaktu, nie stygmatyzuje i nie uzależnia pomocy od przekonań. Nie kontaktujemy się z rzeczywistymi osobami, nie przeprowadzamy interwencji i nie sporządzamy ocen psychologicznych. H5P pozostaje powiązany.
 
+### Stacja L. Centrum zdrowia psychicznego jako element sieci wsparcia
+
+Pakiet WHO dotyczący środowiskowych centrów zdrowia psychicznego [12] przedstawia przykłady usług działających blisko miejsca życia osób, z uwzględnieniem godności, uczestnictwa społecznego i praw człowieka. Dokument omawia organizację usług, a nie kwalifikowanie konkretnej osoby do psychoterapii. W praktyce edukacyjnej warto rozpoznać różnicę między dostępnością określonej placówki, dostarczeniem informacji w odpowiedniej formie, potwierdzonym kontaktem i rzeczywistym świadczeniem. Nie każda placówka ma identyczny zakres usług, a zagraniczny przykład nie zastępuje polskich przepisów. Zachowujemy wybór osoby oraz jej prywatność.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PY31 | Informację o istnieniu centrum nazwano potwierdzonym terminem. | Oddziel istnienie usługi i rezerwację. |
+| PY32 | Brak dojazdu opisano jako brak chęci do pomocy. | Rozpoznaj przeszkodę organizacyjną bez przypisywania winy. |
+| PY33 | Każdy rodzaj wsparcia nazwano psychoterapią. | Wskaż rzeczywisty zakres usługi i kompetencje. |
+| PY34 | Osoba musi ujawnić historię, aby otrzymać ogólną informację. | Nie wymagaj zbędnych danych. |
+| PY35 | Model zagraniczny przedstawiono jako automatycznie obowiązujące prawo. | Wymagana odrębna weryfikacja miejscowych warunków. |
+| PY36 | W realnym zagrożeniu oczekuje się na termin zwykłej wizyty. | Natychmiast wezwij 112. |
+
+Przygotuj dwie fikcyjne metryki informacji o usługach: źródło, data, zakres, dostępność i niewiadome. Zapisz alternatywną formę kontaktu bez obietnicy uzyskania świadczenia. Nie kontaktujemy się z rzeczywistymi placówkami, nie oceniamy stanu psychicznego ani nie podejmujemy terapii. Zachowujemy H5P.
+
 ## Bibliografia
 
 1. WHO. Brief structured psychological treatment for adults with depression. https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/depression/brief-structured-psychological-treatment
@@ -169,5 +184,7 @@ Zredaguj dwa fikcyjne ogłoszenia: informujące o pomocy ogólnej i o drodze uzy
 10. WHO. [Community outreach mental health services: Promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025806), 2021, EN, odczyt 30.12.2026. Odsyłacz do organizacji usług; autorskie przykłady, bez reprodukcji dokumentu.
 
 11. WHO. [Mental health crisis services: promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025721), 2021, EN, odczyt 30.12.2026. Odsyłacz do organizacji usług, przykłady własne.
+
+12. WHO. [Community mental health centres: Promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025769), 2021, EN, odczyt 30.12.2026. Odsyłacz do organizacji usług; ćwiczenia autorskie.
 
 Źródła sprawdzono 24, 29 i 30.12.2026. Cel rozbudowy 2500–3500 słów. Opracowanie czteroletniego kursu, wymagające niezależnej recenzji psychologiczno-klinicznej i próbnego importu Moodle.
