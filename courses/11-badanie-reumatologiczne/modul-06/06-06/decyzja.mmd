@@ -1,0 +1,11 @@
+flowchart TD
+ A["Ból kończyny"] --> B{"Stan nagły lub podejrzenie zakażenia stawu?"}
+ B -->|Tak| C["Przerwij próby i zapewnij natychmiastową pomoc"]
+ B -->|Nie| D{"Bezpieczny ruch i zgoda?"}
+ D -->|Nie| E["Zapisz ograniczenia i ustal dalszą ocenę"]
+ D -->|Tak| F["Porównaj ruch czynny z biernym"]
+ F --> G{"Oba zakresy wyraźnie ograniczone?"}
+ G -->|Tak| H["Oceń udział stawu, torebki i obrony bólowej"]
+ G -->|Nie| I["Porównaj ból, siłę i objawy neurologiczne"]
+ H --> J["Opisz funkcję i zweryfikuj hipotezę"]
+ I --> J
