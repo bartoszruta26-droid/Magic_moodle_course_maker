@@ -1348,3 +1348,20 @@ Student przygotowuje cztery pola: źródło, czas, kontekst i brak. Nie stwierdz
 
 [H5P — cztery pola informacji o ekspozycji](h5p/02_08_cztery_pola_wywiadu_srodowiskowego.h5p): cztery hotspoty, cztery wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i opis. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle. Źródła odczytano 27.12.2026; materiał i pakiet do niezależnej recenzji klinicznej.
 
+
+## 30. Pracownia porównywania danych biomonitoringu z opisem środowiska
+
+CDC w materiale dotyczącym interpretacji krajowego raportu ekspozycji [26] rozróżnia pomiar substancji lub jej metabolitu w materiale biologicznym od ustalenia ryzyka zdrowotnego. Zapis stężenia może odzwierciedlać kontakt z różnych źródeł i różnymi drogami, lecz sam nie wskazuje konkretnego miejsca kontaktu. Nie jest również samodzielnym dowodem choroby. Raport populacyjny nie jest zbiorem indywidualnych progów bezpieczeństwa. Zależność właściwa dla określonej substancji nie przenosi się automatycznie na inne związki. Nie wyprowadzamy wskazań do badań laboratoryjnych ani metod usuwania substancji z organizmu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WS7 | Stężenie w fikcyjnym materiale biologicznym utożsamiono ze stężeniem w wodzie. | Odróżnij matrycę, jednostkę i źródło pomiaru. |
+| WS8 | Obecność substancji nazwano rozpoznaniem choroby hormonalnej. | Wniosek przekracza zakres pomiaru. |
+| WS9 | Wartość populacyjnego percentyla uznano za kliniczny próg bezpieczeństwa. | To różne miary; nie ustalaj indywidualnego ryzyka. |
+| WS10 | Wynik biomonitoringu przypisano konkretnemu produktowi bez innych danych. | Źródło pozostaje nieustalone. |
+| WS11 | Dokument ekspozycji i data pobrania próbki mają być jednym polem. | Zachowaj osobne daty oraz statusy. |
+| WS12 | W realnym zagrożeniu oczekuje się na wyjaśnienie źródła. | Niezwłocznie wezwać 112/999. |
+
+**Ćwiczenie:** w 20 fikcyjnych rekordach 16 ma jednostkę, 13 określoną matrycę, 11 oba. Oba: 55%; tylko jednostka: pięć; tylko matryca: dwie; żadne: dwie. Jest to kontrola jakości zapisu, nie ocena ekspozycji lub efektów zdrowotnych. Nie pobieramy próbek ani nie wykorzystujemy realnych danych. H5P pozostaje powiązany.
+
+26. CDC. [Interpretation of the Data — National Exposure Report](https://www.cdc.gov/environmental-exposure-report/interpretation-of-the-data/index.html), EN, odczyt 30.12.2026. Odsyłacz do materiału urzędowego. Recenzja kliniczna otwarta.
