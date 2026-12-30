@@ -53,6 +53,21 @@ Retrospektywne badanie Bonanno i wsp. [3] objęło 159 dorosłych z rozpoznaniem
 
 **Ćwiczenie:** odróżnij w badaniu 159 osób ogółem od 152 osób z określoną kategorią serologiczną (40+71+41). Dostępność kategorii wynosi 152/159, około 95,6%. Siedem osób niebadanych stanowi 4,4%, ale nie można określić ich biologicznego statusu. W fikcyjnym formularzu zaprojektuj odrębne pola na wynik, metodę, datę, status kompletności i wpływ na zgłaszane funkcjonowanie. H5P pozostaje powiązany.
 
+## 5. Stacja funkcjonowania i jakości życia
+
+Ponyi i wsp. [4] analizowali długoterminową obserwację 105 osób z miopatiami zapalnymi w ośrodku w Debreczynie. W ocenie funkcjonowania uczestniczyło 87 osób; jako odrębne domeny badano ograniczenia czynnościowe i jakość życia za pomocą nazwanych narzędzi. Wśród uczestników stwierdzono zróżnicowanie wyników. Nie wolno utożsamiać oceny funkcjonowania z pełną oceną jakości życia ani wnioskować o wszystkich osobach z kohorty wyłącznie na podstawie tych, które uczestniczyły w dalszych pomiarach. Badanie obejmowało rozpoznania z lat 1979–2000 według ówczesnych kryteriów; nie jest współczesnym źródłem uniwersalnych progów rozpoznania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MF19 | 105 osób uznano za mianownik każdej miary końcowej. | Zachowaj rzeczywistą liczebność dla danej oceny. |
+| MF20 | Ocenę jakości życia zastąpiono miarą siły. | Rozdziel domeny i źródła wiedzy. |
+| MF21 | Medianę przypisano każdej osobie. | Rozróżnij wynik zbiorczy i indywidualny. |
+| MF22 | Kryteria historyczne przedstawiono jako aktualne. | Zachowaj datę i wersję. |
+| MF23 | Brak istotnej różnicy nazwano równoważnością grup. | Nie wyciągaj takiego wniosku. |
+| MF24 | Fikcyjna karta ma rozstrzygać o leczeniu. | Wymagana właściwa ocena kliniczna. |
+
+**Ćwiczenie:** 87/105 ≈ 82,9% opisuje udział osób z kohorty uczestniczących w określonej ocenie, nie odsetek poprawy. W modelowym raporcie rozdziel wynik testu, opis czynności codziennych i relację osoby o jakości życia. Nie odtwarzaj kwestionariuszy ani nie przeprowadzaj prób fizycznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Jensen KY, Alcazar J, Aagaard P i wsp. [Premature ageing in myositis: Impairments in physical function, muscle power and body composition](https://pubmed.ncbi.nlm.nih.gov/42762544/). Semin Arthritis Rheum. 2026;81:153073. DOI: 10.1016/j.semarthrit.2026.153073. [Kopenhaski profil publikacji i pełny tekst CC BY](https://researchprofiles.ku.dk/en/publications/premature-ageing-in-myositis-impairments-in-physical-function-mus/). EN, odczyt 30.12.2026. Parafraza autorska; bez reprodukcji tabel i instrumentów.
@@ -62,3 +77,5 @@ Retrospektywne badanie Bonanno i wsp. [3] objęło 159 dorosłych z rozpoznaniem
 Recenzja kliniczna, pedagogiczna, uzgodnienie wersji rozdziału i import Moodle otwarte.
 
 3. Bonanno S, Salvi E, Cheli M i wsp. Immune-mediated necrotizing myopathies: clinico-serological features and treatment outcomes of a large Italian cohort of patients. J Neurol. 2026;273:557. [DOI 10.1007/s00415-026-14089-1](https://link.springer.com/article/10.1007/s00415-026-14089-1), [PMID 42671644](https://pubmed.ncbi.nlm.nih.gov/42671644/). EN/Włochy; publiczny abstrakt odczytano 30.12.2026; pełny tekst subskrypcyjny, bez reprodukcji grafik. Scenariusz syntetyczny, recenzja kliniczna otwarta.
+
+4. Ponyi A, Borgulya G, Constantin T i wsp. Functional outcome and quality of life in adult patients with idiopathic inflammatory myositis. Rheumatology (Oxford). 2005;44(1):83–88. [PMID 15381789](https://pubmed.ncbi.nlm.nih.gov/15381789/), DOI 10.1093/rheumatology/keh404. EN/Węgry, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
