@@ -980,6 +980,21 @@ Przygotuj jedno zdanie o zakresie danych i jedno pytanie do klinicysty. Nie obli
 [14]: https://www.asrm.org/practice-guidance/practice-committee-documents/testing-and-interpreting-measures-of-ovarian-reserve-a-committee-opinion-2020/
 [15]: https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/
 
+## 24.2. Pracownia AMH — korelacja i zgodność między metodami
+
+Badanie przekrojowe porównujące dwa oznaczenia AMH [21] obejmowało 168 kobiet przed menopauzą, które nie zgłaszały się w celu uzyskania opieki medycznej. Autorzy wykazali, że pomimo wysokiej korelacji między metodami kierunek i wielkość różnic zależały od zakresu stężeń. Nie można zatem wnioskować o wymienności dwóch metod wyłącznie na podstawie korelacji ani stosować zakresu referencyjnego jednej platformy do wyniku innej. W rozdziale odróżniamy analityczną porównywalność od przewidywania indywidualnych zdarzeń zdrowotnych. Nie wykonujemy oznaczeń, nie wyznaczamy progów ani nie interpretujemy wyników dotyczących płodności konkretnej osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AM7 | Wysoką korelację nazwano identycznością wyników. | Rozdziel zależność między wartościami i zgodność. |
+| AM8 | Wynik z jednej metody otrzymał zakres odniesienia z innej. | Zachowaj źródło zakresu i metrykę. |
+| AM9 | Różnicę w jednym przedziale uznano za stały przelicznik. | Nie stosuj niezweryfikowanej konwersji. |
+| AM10 | Badanie porównawcze nazwano próbą skuteczności terapii. | Ustal cel projektu. |
+| AM11 | Niewiadomą metodę zastąpiono domysłem. | Oznacz ograniczenie. |
+| AM12 | Uczestnika proszono o własne wyniki reprodukcyjne. | Użyj danych fikcyjnych i chroń prywatność. |
+
+**Ćwiczenie:** dla abstrakcyjnych par A=(2,4,6), B=(3,5,7) porządek jest identyczny, a różnica każdej pary wynosi jedną umowną jednostkę. Względne różnice względem A to 50%, 25% i około 16,7%. Nie są to dane hormonalne. Wypełnij pola celu, metody, kontekstu i statusu wniosku. H5P pozostaje powiązany.
+
 ## 25. Bibliografia i źródła zalecane
 
 1. Adler GK, Stowasser M, Correa RR, Khan N, Kline G, McGowan MJ, et al. Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2025;110(9):2453–2495. doi:10.1210/clinem/dgaf284. Dostęp: https://doi.org/10.1210/clinem/dgaf284
@@ -1002,6 +1017,8 @@ Przygotuj jedno zdanie o zakresie danych i jedno pytanie do klinicysty. Nie obli
 18. Clinical and Laboratory Standards Institute. Collection of Diagnostic Venous Blood Specimens. CLSI standard PRE02. 8th ed. Wayne, PA: CLSI; 2025. Dostęp: https://clsi.org/standards/products/general-laboratory/documents/pre02/
 19. Clinical and Laboratory Standards Institute. Liquid Chromatography-Mass Spectrometry Methods. CLSI standard C62. 3rd ed. Wayne, PA: CLSI; 2026. Dostęp: https://clsi.org/standards/products/clinical-chemistry/documents/c62/
 20. Mayo Clinic Laboratories. Test Catalog: Endocrinology and Hormone Testing. Aktualne instrukcje pobierania, materiału i interpretacji. Dostęp: https://www.mayocliniclabs.com/test-catalog/
+
+21. [Differing performance of two assays for the measurement of anti-Mullerian hormone in premenopausal women: A cross-sectional study](https://pubmed.ncbi.nlm.nih.gov/33705583/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kliniczna i laboratoryjna otwarta.
 
 ## 26. Wskazówki dla prowadzącego
 
