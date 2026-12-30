@@ -193,3 +193,18 @@ W [WCAG 2.2, 4.1.3](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.
 | HP36 | Manifest poprawny, więc uznano czytnik ekranu za przetestowany. | Rozdziel kontrolę pliku od rzeczywistego odtwarzania. |
 
 **Symulacja matrycy:** trzy typy komunikatu w dwóch sposobach nawigacji dają sześć kontroli. Jeżeli wykonano tylko cztery, z czego trzy przeszły, zasięg wynosi 4/6, a odsetek spełnienia warunku wśród wykonanych to 3/4. Pozostałe oznacz jako niezweryfikowane. To wartości fikcyjne. Właściwy test Moodle jest nadal otwarty. Nie zmieniono pakietów, ocen ani konfiguracji. Źródła W3C WAI odczytano 30.12.2026.
+
+## Pracownia Z — animacje dostępne bez utraty treści
+
+[W3C WAI, WCAG 2.2, 2.2.2](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html) rozróżnia ruch uruchamiany automatycznie, trwający ponad pięć sekund obok pozostałej treści, i automatyczną aktualizację informacji, dla której to ograniczenie czasowe nie obowiązuje. [Kryterium 2.3.3](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html) poziomu AAA dotyczy możliwości wyłączania zbędnego ruchu wywoływanego interakcją. Nie utożsamiamy atrakcyjności wizualnej z obowiązkowym ruchem: wykres, klatki statyczne i opis powinny przekazywać tę samą zależność pojęciową. To plan przyszłego odbioru, nie stwierdzenie zgodności z WCAG.
+
+| Karta | Modelowy problem | Warunek odbioru |
+|---|---|---|
+| HP37 | Animacja automatyczna zapętla się obok tekstu. | Ocenić możliwość jej zatrzymania albo ukrycia. |
+| HP38 | Krótka animacja zawiera jedyną informację o wyniku. | Zapewnić równoważny opis statyczny. |
+| HP39 | Wybór odpowiedzi uruchamia dekoracyjny ruch. | Sprawdzić możliwość wyłączenia przy zachowaniu funkcji. |
+| HP40 | Wyłączono ruch, ale zniknęły też wyjaśnienia. | Zachować pełną treść i wynik. |
+| HP41 | System preferuje ograniczenie ruchu. | Zweryfikować zachowanie odtwarzacza w tym wariancie. |
+| HP42 | Poprawny plik GIF uznano za dowód dostępności. | Oddziel walidację archiwum od testu interakcji. |
+
+**Warsztat:** przygotuj dwie równoważne ścieżki pokazujące zależność między długością fali a względną zmianą: sekwencję plansz i tabelę wartości z objaśnieniem. W fikcyjnej matrycy trzech pakietów i dwóch wariantów ruchu mamy sześć kontroli; cztery wykonane, trzy pozytywne, dwie niezweryfikowane. Zasięg 4/6, wynik wśród wykonanych 3/4. Sprawdzenie przeprowadza się dopiero w zatwierdzonym środowisku testowym. Pakiety, progi i konfiguracja niezmienione. Źródła odczytano 30.12.2026.
