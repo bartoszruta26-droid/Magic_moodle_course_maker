@@ -1386,3 +1386,20 @@ Poważne naruszenie bezpieczeństwa, zignorowanie sprzeciwu pacjenta, brak higie
 ---
 
 **Uwaga końcowa:** materiał służy kształceniu i porządkowaniu zasad przygotowania do badania. Nie stanowi samodzielnego upoważnienia do wykonywania świadczeń zdrowotnych. W praktyce należy stosować aktualne przepisy prawa polskiego, regulacje właściwe dla danego zawodu, procedury podmiotu, instrukcje producentów sprzętu oraz aktualne wytyczne kontroli zakażeń i bezpieczeństwa pacjenta.
+
+## 28. Pracownia informacji: zrozumienie, dobrowolność i ograniczenia dowodu
+
+W randomizowanym badaniu Finka i wsp. [16] uczestniczyło 575 osób planowanych do zabiegów w siedmiu ośrodkach Veterans Health Administration. Dodatkowe sprawdzenie zrozumienia metodą repeat-back wiązało się ze średnim wynikiem kwestionariusza 71,4% wobec 68,2% w grupie porównawczej oraz dłuższym czasem rozmowy średnio o 2,6 minuty. Badanie było niezaślepione i dotyczyło zgody na zabiegi, a nie skuteczności konkretnego schematu przygotowania endokrynologicznego. Wynik edukacyjny nie jest potwierdzeniem zdolności do wyrażenia zgody ani dowodem jej dobrowolności. Nie wolno zamieniać rozmowy w egzamin warunkujący poszanowanie praw pacjenta.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| BF1 | Osoba odtwarza słowa prowadzącego, nie rozumie celu. | Zmień sposób wyjaśnienia; nie uznawaj powtórzenia za pełne zrozumienie. |
+| BF2 | Różnicę 71,4−68,2 nazwano 3,2% względnej poprawy. | To 3,2 punktu procentowego. |
+| BF3 | Wydłużenie rozmowy o średnio 2,6 minuty uznano za stały wymagany czas. | Średnia nie określa czasu rozmowy każdej osoby. |
+| BF4 | Uczestnik korzysta z komunikacji wspomagającej. | Zapewnij dostępną formę wyjaśnienia; nie utożsamiaj bariery językowej z brakiem możliwości decyzji. |
+| BF5 | Osoba rozumie informację i nie chce kontynuować fikcyjnej czynności. | Szanuj odmowę; nie naciskaj na zmianę decyzji. |
+| BF6 | Wynik warsztatu uznano za prawo do samodzielnych badań. | Rozdziel kompetencje zawodowe i wyniki edukacyjne. |
+
+**Warsztat:** przygotuj neutralne objaśnienie fikcyjnej czynności z możliwością zadawania pytań i przerwania. Porównaj je z kartami BF1–BF6. Przećwicz wyłącznie dialog i dokumentację, nie badanie osoby. W realnej sytuacji alarmowej nie opóźniaj właściwej pomocy. [H5P: cztery pola gotowości do badania](h5p/03_01_cztery_pola_gotowosci_do_badania.h5p) — pozostaje powiązany; import i dostępność niezweryfikowane.
+
+16. Fink AS, Prochazka AV, Henderson WG i wsp. Enhancement of surgical informed consent by addition of repeat back: a multicenter, randomized controlled clinical trial. Ann Surg. 2010;252(1):27–36. [PMID 20562609](https://pubmed.ncbi.nlm.nih.gov/20562609/), DOI 10.1097/SLA.0b013e3181e3ec61. EN, abstrakt odczytano 30.12.2026. Recenzja kliniczna i prawna otwarte.
