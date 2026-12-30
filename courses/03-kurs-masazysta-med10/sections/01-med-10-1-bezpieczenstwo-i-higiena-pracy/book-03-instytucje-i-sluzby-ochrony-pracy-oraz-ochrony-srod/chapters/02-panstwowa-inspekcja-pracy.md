@@ -82,6 +82,21 @@ PIP w objaśnieniach art. 210 Kodeksu pracy [5] rozróżnia możliwość powstrz
 
 **Warsztat:** przygotuj neutralną notatkę o modelowym zagrożeniu: co zauważono, komu przekazano informację, jaki status ma działanie i czego jeszcze nie potwierdzono. Nie symuluj zagrożenia fizycznego ani nie podejmuj rzeczywistych czynności kontrolnych. Uczestnik ocenia poprawność obiegu informacji, nie wydaje orzeczeń prawnych. H5P pozostaje powiązany.
 
+## 7. Pracownia D — organizacja pracy i zakres odpowiedzialności
+
+PIP w omówieniu art. 207 i 304 Kodeksu pracy [6] wyjaśnia, że obowiązki organizowania bezpiecznej pracy nie ograniczają się wyłącznie do osób zatrudnionych na podstawie umowy o pracę. W określonych warunkach obejmują również osoby wykonujące pracę na innej podstawie lub działalność na własny rachunek w miejscu wyznaczonym przez organizatora. Nie oznacza to identyczności wszystkich uprawnień wynikających ze stosunku pracy i umów cywilnoprawnych. Dyspozycja zadania w modelowym gabinecie wymaga rozpoznania ról, miejsca i podstawy prawnej, a w indywidualnym przypadku zweryfikowania aktualnych przepisów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PIP13 | Każdy wykonawca ma identyczny status pracownika. | Ustal podstawę pracy zamiast odgadywać. |
+| PIP14 | Wyznaczono koordynatora i uznano, że inni pracodawcy nie mają już obowiązków. | Rozdziel koordynację i odpowiedzialność. |
+| PIP15 | Podpis instrukcji uznano za dowód usunięcia zagrożenia. | Zapisz etap i rzeczywiste potwierdzenie. |
+| PIP16 | Osoba spoza procesu pracy ma dostęp do stanowiska. | Uwzględnij zakres ochrony osób obecnych. |
+| PIP17 | Wewnętrzny formularz przedstawiono jako orzeczenie PIP. | Rozróżnij dokumenty i kompetencje. |
+| PIP18 | Przy braku danych wydano wiążącą opinię prawną. | Oznacz braki, skonsultuj właściwego specjalistę. |
+
+**Warsztat:** rozpisz fikcyjne role organizatora, pracownika i osoby wykonującej zadanie na innej podstawie. Dla każdej wskaż pytanie o warunki organizacyjne, dostęp do informacji BHP i status zgłoszenia. Nie wykonuj rzeczywistej kontroli ani nie przesądzaj odpowiedzialności prawnej osoby. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Państwowa Inspekcja Pracy. [Cele i zadania](https://www.pip.gov.pl/o-nas/cele-i-zadania).
@@ -90,5 +105,7 @@ PIP w objaśnieniach art. 210 Kodeksu pracy [5] rozróżnia możliwość powstrz
 4. PIP. [Jak złożyć skargę?](https://www.pip.gov.pl/dla-pracownikow/niezbednik-pracownika/jak-zlozyc-skarge).
 
 5. PIP. [Obowiązki i prawa pracownika w zakresie BHP](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/obowiazki-i-prawa-pracownika-w-zakresie-bezpieczenstwa-i-higieny-pracy), omówienie art. 210 i 211 Kodeksu pracy. PL, odczyt 30.12.2026. Parafraza autorska; recenzja prawna otwarta.
+
+6. PIP. [Odpowiedzialność i podstawowe obowiązki pracodawcy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/odpowiedzialnosc-i-podstawowe-obowiazki-pracodawcy?tmpl=pdf), omówienie art. 207 i 304. PL, odczyt 30.12.2026. Parafraza autorska; recenzja prawna otwarta.
 
 Źródła odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie. Nie jest to aktualna porada w indywidualnej sprawie.
