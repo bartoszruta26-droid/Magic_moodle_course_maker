@@ -1109,6 +1109,21 @@ W parach uczestnicy otrzymują wyłącznie powyższe dokumentacyjne modele. Jedn
 
 [Interaktywna infografika H5P](h5p/03_01_zakres_badania_nerwow_czaszkowych.h5p) zawiera cztery hotspoty, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet wymaga testu importu, odtwarzania i dostępności Moodle oraz niezależnej recenzji klinicznej.
 
+## 27.2. Laboratorium dokumentacji: domena a kompletność jej elementów
+
+W badaniu obserwacyjnym w trzech rodzajach oddziałów intensywnej terapii jednego ośrodka analizowano 1482 udokumentowane oceny dotyczące 120 pacjentów w ciągu tygodnia [18]. Autorzy wyróżnili siedem domen obejmujących 20 elementów; domenę uznawano za odnotowaną, gdy zapisano przynajmniej jeden z jej elementów. Funkcję nerwów czaszkowych dokumentowano w co najmniej 80% ocen, lecz nie oznacza to wykonania kompletu prób. Badano obecność zapisów, nie trafność rozpoznań ani ich pełną zgodność z rzeczywistym przebiegiem badania. Nie uogólniamy odsetków na ambulatoryjne badanie neurologiczne.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| NC7 | 1482 oceny nazwano 1482 różnymi osobami. | Rozdziel liczbę ocen i pacjentów. |
+| NC8 | Zapis jednego elementu uznano za pełną ocenę domeny. | Zachowaj rzeczywisty zakres. |
+| NC9 | Brak dokumentacji utożsamiono z prawidłowym wynikiem. | Wynik nieustalony; nie dopisuj faktów. |
+| NC10 | Częstość wpisów nazwano trafnością diagnostyczną. | To różne miary. |
+| NC11 | Jeden oddział potraktowano jako reprezentatywny dla wszystkich. | Oznacz miejsce, okres i ograniczenia doboru. |
+| NC12 | Zgłoszenie i wynik obserwacji zapisano jako jedno zdarzenie. | Rozdziel źródła oraz czasy. |
+
+**Ćwiczenie:** w fikcyjnej karcie zaplanowano cztery domeny po trzy pola. W pierwszej odnotowano trzy elementy, w drugiej dwa, w trzeciej jeden, w czwartej żaden. Obecność domen: 3/4 = 75%; obecność elementów: 6/12 = 50%. Nie są to wskaźniki sprawności neurologicznej. Wskaż jawnie ograniczenia i status niewiadomych. Analizujemy dokumenty syntetyczne, bez wykonywania prób na uczestnikach ani podejmowania decyzji klinicznych. H5P pozostaje powiązany.
+
 ## 28. Bibliografia i materiały źródłowe
 
 Poniższe pozycje dobrano z uwzględnieniem podręczników neuroanatomii klinicznej, recenzowanych publikacji, materiałów edukacyjnych i źródeł medycznych o charakterze referencyjnym. Linki prowadzą do stron wydawców, baz bibliograficznych lub instytucji udostępniających treść.
@@ -1131,6 +1146,8 @@ Poniższe pozycje dobrano z uwzględnieniem podręczników neuroanatomii klinicz
 
 16. NICE. [NG127 – Recommendations for adults aged over 16](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), EN, dostęp 26.12.2026.
 17. American College of Radiology. [Appropriateness Criteria: Cranial Neuropathy](https://acsearch.acr.org/docs/69509/Narrative/), EN, dostęp 26.12.2026. Odsyłacze bez reprodukcji.
+
+18. Original Research: Practice Variations in Documenting Neurologic Examinations in Non-Neuroscience ICUs. [PMID 36546384](https://pubmed.ncbi.nlm.nih.gov/36546384/), EN, abstrakt odczytano 30.12.2026. Odsyłacz; recenzja kliniczna pozostaje otwarta.
 
 ### Zalecane materiały do samokształcenia
 
