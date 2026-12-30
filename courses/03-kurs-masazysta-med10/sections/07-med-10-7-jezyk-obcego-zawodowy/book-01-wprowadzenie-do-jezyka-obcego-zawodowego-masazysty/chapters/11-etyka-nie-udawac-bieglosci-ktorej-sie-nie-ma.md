@@ -1,55 +1,68 @@
 # 7.1.10. Etyka: nie udawać biegłości, której się nie ma
 
-*Rozdział szczegółowy (podrozdział) tematu 7.1 — Wprowadzenie do języka obcego zawodowego masażysty*
+*Materiał edukacyjny MED.10, wersja robocza do niezależnego przeglądu językowego i zawodowego. Wszystkie sytuacje są fikcyjne. Ćwiczenia dotyczą komunikacji, nie wykonywania zabiegów.*
 
-## Dlaczego to ważne
+## Kompetencja językowa jako granica odpowiedzialności
 
-Granice kompetencji masażysty: oceniasz potrzeby zabiegowe, NIE rozpoznajesz chorób; rekomendujesz konsultację, NIE zmieniasz leczenia; dbasz o autonomię klienta (informowana zgoda, prawo przerwania zabiegu w każdej chwili, obecność osoby towarzyszącej gdy chce). Piękno zawodu: dotyk jako służba— czysty intencyjnie, profesjonalny technicznie, sprawiedliwie dostępny dla każdego niezależnie od ceny usługi.
+Biegłość w rozmowie codziennej nie musi oznaczać umiejętności poprawnego przekazywania specjalistycznych informacji. Umiejętność przedstawienia się, zapytania o termin lub odczytania imienia nie świadczy jeszcze o rozumieniu zaprzeczeń, niejednoznacznych określeń, ograniczeń ani warunków zgody. Rzetelny masażysta nie ukrywa trudności językowej i nie przedstawia własnej znajomości języka jako kwalifikacji tłumacza medycznego. Nie jest to brak uprzejmości, lecz poszanowanie autonomii osoby korzystającej z usługi.
 
-## Istota zagadnienia — ujęcie systematyczne
+W badaniu jakościowym przeprowadzono 25 pogłębionych wywiadów telefonicznych z lekarzami posługującymi się drugim językiem w pracy [1]. Uczestnicy brali pod uwagę między innymi własną biegłość, kompetencje językowe pacjenta i złożoność spotkania. Badanie nie porównywało skuteczności masażu i nie wyznaczyło progu językowego dla zawodu masażysty. W kursie wykorzystujemy je jako punkt wyjścia do analizy decyzji komunikacyjnych, nie jako instrukcję kliniczną. Przewodnik AHRQ [2] wskazuje potrzebę weryfikacji kompetencji osób dwujęzycznych oraz dostępu do kwalifikowanego tłumaczenia.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+| Obszar | Co można zaobserwować | Czego nie należy wnioskować |
+|---|---|---|
+| Rozmowa organizacyjna | Obie osoby poprawnie podają godzinę | Zrozumienie specjalistycznego formularza |
+| Rozumienie wypowiedzi | Rozmówca parafrazuje informację | Automatyczna zdolność tłumaczenia każdej treści |
+| Samoocena | Pracownik otwarcie ujawnia trudność | Potwierdzona kwalifikacja zawodowa |
+| Wsparcie językowe | Dostępność odpowiedniego tłumacza | Zgoda na ujawnienie danych osobie trzeciej |
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+## Pracownia: cztery pola odpowiedzialności
 
-## Metodyka postępowania — krok po kroku
+1. **Język:** ustal preferowany język rozmowy i pisma, bez zgadywania na podstawie nazwiska.
+2. **Zakres:** nazwij, którą część wypowiedzi potrafisz wyjaśnić, a której nie.
+3. **Pomoc:** uzgodnij dostępną formę wsparcia językowego, z poszanowaniem poufności.
+4. **Sprawdzenie:** poproś o przedstawienie uzgodnionych informacji własnymi słowami; jeśli wyjaśnienie jest niejasne, popraw komunikat zamiast oceniać rozmówcę [3].
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+```mermaid
+flowchart TD
+ A[Preferowany język] --> B[Zakres własnych kompetencji]
+ B --> C{Czy komunikacja jest wystarczająca?}
+ C -->|Nie lub niepewność| D[Uzgodnij właściwe wsparcie]
+ C -->|Tak| E[Sprawdź zrozumienie]
+ D --> E
+ E --> F{Czy rozbieżność pozostała?}
+ F -->|Tak| D
+ F -->|Nie| G[Zapisz zakres uzgodnienia]
+```
 
-## Scenariusz sytuacyjny (studium przypadku)
+Schemat dotyczy ustalania jakości komunikacji i nie zastępuje wymogów świadomej zgody. W szczególności nie stanowi pozwolenia na kontynuowanie świadczenia przy nierozwiązanej barierze.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+## Sześć kart warsztatowych (PL/EN)
 
-## Najczęstsze błędy początkujących
+Każda para uczestników otrzymuje tekst fikcyjny, bez danych osobowych. Jedna osoba odgrywa pracownika, druga rozmówcę. Po każdej scenie zamieniają się rolami. Zadaniem obserwatora jest wychwycenie różnicy między faktem, deklaracją biegłości i dowodem zrozumienia.
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+| Scena | Zwrot do przećwiczenia | Rozwiązanie i uzasadnienie |
+|---|---|---|
+| A. Pracownik zna jedynie podstawowy angielski, a rozmówca używa nieznanego wyrażenia | Nie jestem pewien znaczenia tego zwrotu. / I am not sure what this phrase means. | Zaznaczenie niepewności, bez samodzielnego dopisywania znaczenia. |
+| B. Rozmówca płynnie mówi po angielsku, ale formularz woli po polsku | W jakim języku woli Pan/Pani otrzymać informacje? / Which language do you prefer for written information? | Osobne ustalenie preferencji ustnej i pisemnej. |
+| C. Aplikacja tłumacząca proponuje dwa różne warianty jednego zdania | Potrzebuję sprawdzić, czy dobrze rozumiem tę informację. / I need to check my understanding of this information. | Zachowanie oryginału i skierowanie do właściwego wsparcia; żadnego wprowadzania danych w nieautoryzowanym serwisie. |
+| D. Osoba towarzysząca odpowiada zamiast rozmówcy | Czy chce Pan/Pani, aby ta osoba uczestniczyła w rozmowie? / Would you like this person to take part in the conversation? | Ustalenie preferencji bez wywierania nacisku; nie zakładać upoważnienia ani kompetencji tłumacza. |
+| E. Informacja została wyjaśniona, ale parafraza różni się od uzgodnienia | Chcę sprawdzić, czy wyjaśniłem to jasno. / I want to check whether I explained this clearly. | Zmienić sposób wyjaśnienia, nie przypisywać winy rozmówcy. |
+| F. Brak dostępnego wsparcia, a znaczenie kluczowej treści nadal nie jest jasne | Nie chcę zgadywać. Ustalmy, jak uzyskać pomoc językową. / I do not want to guess. Let us arrange language support. | Nie przedstawiać niepełnego porozumienia jako świadomej zgody. |
 
-## Pytania utrwalające
+### Ocena ćwiczenia
 
-1. Omów mechanizmy leżące u podstaw: Etyka: nie udawać biegłości, której się nie ma. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+Obserwator przyznaje po jednym punkcie za rozpoznanie preferowanego języka, uczciwe opisanie granicy umiejętności, uzgodnienie wsparcia i sprawdzenie zrozumienia. Maksimum wynosi 4 punkty na kartę, 24 na cały zestaw. Jeżeli grupa uzyska 18/24, to wynik ćwiczenia wynosi 75%, nie zaś potwierdzenie biegłości językowej ani uprawnienia do tłumaczenia. Przed kolejną próbą grupa wskazuje, które zachowania wymagają poprawy, np. nieujawnianie niepewności albo przekazanie danych bez uzgodnienia.
 
-## Słowniczek minimalny
+### Interaktywna infografika
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+[Pobierz pakiet H5P: cztery pola granic biegłości](07_01_10_cztery_pola_granic_bieglosci.h5p). Mapa ma cztery aktywne punkty, suwak etapów, krótką animację i trzy pytania z informacją zwrotną. Alternatywa tekstowa: język → zakres → pomoc → sprawdzenie. Zawartość pakietu wymaga testu importu, obsługi klawiaturą i dostępności w docelowym Moodle.
 
----
+## Źródła
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+1. *Should I call an interpreter? How do physicians with second language skills decide?* [PubMed 23728026](https://pubmed.ncbi.nlm.nih.gov/23728026/). Badanie jakościowe; dostęp publiczny do opisu.
+2. AHRQ. [Improving Patient Safety Systems for Patients With Limited English Proficiency](https://www.ahrq.gov/sites/default/files/publications/files/lepguide.pdf). Przewodnik dotyczący organizacji komunikacji w ochronie zdrowia, USA; nie jest polskim aktem prawnym.
+3. AHRQ. [Teach-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html). Materiał szkoleniowy do sprawdzania jakości wyjaśnienia.
+
+Źródła odsyłaczowe, bez kopiowania cudzych grafik. Docelowo 2500–3500 słów, przynajmniej połowa praktyczna. Kurs prywatny nie zastępuje kwalifikacji państwowej ani certyfikacji językowej.
 
 <!-- subch-v2 -->
