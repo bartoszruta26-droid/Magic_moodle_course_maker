@@ -66,6 +66,21 @@ Artykuł 12 Konwencji [3] przewiduje możliwość swobodnego wyrażania pogląd�
 
 **Warsztat:** opracuj dwie formy tej samej fikcyjnej aktywności: wypowiedź o postaci literackiej lub pisemną refleksję bez danych rodzinnych. Oceń, czy obie zapewniają równy dostęp do zadania. Nie wymagaj deklaracji przekonań ani historii życia. W prawdziwej sytuacji krzywdy postępuj zgodnie z właściwą procedurą ochrony dziecka. H5P pozostaje powiązany.
 
+## 6.2. Pracownia wychowania opartego na szacunku
+
+KKK 2223–2225 [4] łączy odpowiedzialność rodziców za wychowanie z tworzeniem domu, w którym rozwijają się cnoty, szacunek i służba, oraz z przekazywaniem wiary przez świadectwo. W rodzinnej katechezie znaczenie ma przykład, a nie wystawianie dziecka na publiczną ocenę jego historii. Odpowiedzialność rodzicielska nie oznacza, że katecheta otrzymuje nieograniczony dostęp do danych dziecka. Dziecko ma własną godność i może potrzebować rozmowy dostosowanej do wieku, w której pytania będą potraktowane poważnie. W sytuacji faktycznej krzywdy obowiązują odpowiednie zasady ochrony dziecka i nie należy utrudniać szukania pomocy.
+
+| Karta | Sytuacja modelowa | Rozwiązanie |
+|---|---|---|
+| TO13 | Rodzic uważa, że wychowanie wymaga ujawnienia historii dziecka grupie. | Rozdziel wychowanie od publikacji danych. |
+| TO14 | Dziecko zadaje pytanie o pochodzenie. | Uznaj pytanie i nie przypisuj mu winy. |
+| TO15 | Katecheta nie zna odpowiedzi. | Przyznaj niepewność, nie wymyślaj informacji. |
+| TO16 | Ocena pracy zależy od ujawnienia prywatnej historii. | Zapewnij równoważne zadanie fikcyjne. |
+| TO17 | Porównanie rodzin staje się konkursem wartości dzieci. | Odrzuć hierarchizację godności. |
+| TO18 | Zgłoszenie krzywdy nazwano brakiem szacunku. | Nie utrudniaj ochrony ani uzyskania pomocy. |
+
+**Warsztat:** opracuj modelową rozmowę rodzica i katechety o przygotowaniu zajęć z historii rodziny. Uzgodnij formę niewymagającą ujawniania dokumentów, wybór postaci fikcyjnej i możliwość zadawania pytań. Porównaj propozycję z KKK 2223–2225 oraz wcześniej wskazanymi art. 12 i 16 Konwencji. Nie oceniaj uczestników za ich sytuację rodzinną. H5P pozostaje powiązany.
+
 ## 7. H5P i kryteria oceny
 
 [H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO6. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
@@ -76,5 +91,7 @@ Artykuł 12 Konwencji [3] przewiduje możliwość swobodnego wyrażania pogląd�
 2. ONZ. [Convention on the Rights of the Child, art. 7–8](https://www.ohchr.org/sites/default/files/crc.pdf#page=3), EN.
 
 3. ONZ. Convention on the Rights of the Child, art. 12 i 16. [EN](https://www.ohchr.org/sites/default/files/crc.pdf) · [Rzecznik Praw Dziecka, PL](https://bip.brpd.gov.pl/biuro-rzecznika-praw-dziecka-akty-prawne/konwencja-o-prawach-dziecka/), odczyt 30.12.2026. Parafraza autorska; recenzja prawna otwarta.
+
+4. KKK 2223–2225. [The Duties of Family Members](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), EN, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Odczyt 30.12.2026. Parafrazy i karty autorskie; recenzja teologiczna, pedagogiczna, prawna i Moodle otwarte.
