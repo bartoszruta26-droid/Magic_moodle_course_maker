@@ -904,6 +904,21 @@ W WO1 procentowa zmiana wynosi (76−80)/80 × 100 = −5%. Wniosek nie określa
 
 [H5P — cztery pola historii masy ciała](h5p/02_03_cztery_pola_historii_masy.h5p): infografika z hotspotami, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie Moodle nie zostały sprawdzone. Recenzja kliniczna pozostaje otwarta.
 
+### 22.1. Pracownia długoterminowej relacji o masie ciała
+
+W szwedzkim badaniu SATSA [21] 646 osób odpowiedziało na pytania o aktualną masę ciała i jej wartość sprzed 20 lat. Dla 436 istniał wcześniejszy samoopis, a dla 134 spośród nich również wynik wcześniejszego pomiaru. Średnia różnica między retrospektywną relacją i wcześniejszym pomiarem wyniosła −1,89 kg przy odchyleniu standardowym 5,9 kg. W odniesieniu do wcześniejszego samoopisu średnia różnica wyniosła −0,55 kg. Są to odrębne punkty odniesienia i podgrupy. Nie należy korygować indywidualnej relacji o średnią różnicę z badania. Historia masy ciała ma być dokumentowana neutralnie, bez stygmatyzacji i bez samodzielnych decyzji o leczeniu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| HM1 | 646 osób opisano jako 646 osób z wcześniejszym pomiarem. | Dla 134 dostępny był tamten pomiar. |
+| HM2 | Wcześniejszy samoopis nazwano pomiarem obiektywnym. | Zachowaj źródło i rodzaj odniesienia. |
+| HM3 | Średnią −1,89 kg odjęto od każdej indywidualnej wartości. | Wynik grupowy nie uzasadnia takiej korekty. |
+| HM4 | Zmienność relacji utożsamiono z brakiem uczciwości. | Nie przypisuj intencji; zaznacz niepewność. |
+| HM5 | Brak wcześniejszej wartości zastąpiono średnią próby. | Pozostaw brak w indywidualnym zapisie. |
+| HM6 | Różnicę masy ciała przypisano automatycznie chorobie hormonalnej. | Ustalenie etiologii wymaga właściwej oceny. |
+
+W abstrakcyjnym modelu dwie karty mają różnice między wartościami −3 i +3 jednostki; średnia wynosi zero, lecz rozbieżności pozostają. Zapisz datę, wersję, źródło i status każdej wartości. Nie ważymy uczestników, nie oceniamy wyglądu ani nie sugerujemy zmian odżywiania lub farmakoterapii. H5P pozostaje powiązany.
+
 ## 23. Pytania kontrolne z odpowiedziami
 
 ### Pytanie 1
@@ -1250,6 +1265,8 @@ Poniższe źródła stanowią podstawę do dalszego pogłębiania zagadnień. Za
 18. NICE. Overweight and obesity management, NG246. Zob. 1.9.1–1.9.2, https://www.nice.org.uk/guidance/ng246/chapter/identifying-and-assessing-overweight-obesity-and-central-adiposity
 19. American Diabetes Association Professional Practice Committee for Diabetes. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes
 20. American Diabetes Association Professional Practice Committee for Diabetes. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S144–S171. https://doi.org/10.2337/dc27-S006
+
+21. Accuracy of recalled body weight--a study with 20-years of follow-up. [PMID 23913738](https://pubmed.ncbi.nlm.nih.gov/23913738/), EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy metodologicznej, bez reprodukcji dokumentacji.
 
 ### Uwagi bibliograficzne
 
