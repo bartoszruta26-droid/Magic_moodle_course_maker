@@ -46,10 +46,28 @@ W parach porównajcie propozycje według trzech kryteriów: poszanowanie osoby, 
 
 Choice służy do zebrania jednej odpowiedzi, a nie do automatycznej oceny moralnej uczestnika. Proponuje się pojedynczy wybór, bez limitów liczby głosów na daną odpowiedź, bez publicznej listy nazwisk i bez punktacji za wybranie opcji C. Uczestnicy powinni wiedzieć, kto ma dostęp do indywidualnych odpowiedzi. Moodle pozwala uprawnionym prowadzącym zobaczyć wyniki, dlatego nie obiecujemy pełnej anonimowości [3]. Przy bardzo małej grupie nawet zbiorcze odsetki mogą ujawniać odpowiedzi; wtedy nie publikować zestawienia. Prowadzący sprawdza dostępność klawiatury i czytnika ekranu podczas próby importu.
 
+## Pracownia II. Rozkład głosów nie rozstrzyga godności
+
+W modelowej grupie 12 osób głos oddało dziesięć. Pięć osób wybrało C, trzy E i dwie A. Udział głosujących wyniósł 10/12≈83,3%; udział odpowiedzi C w oddanych głosach wynosi 5/10=50%, zaś wśród wszystkich osób 5/12≈41,7%. To trzy różne wskaźniki. Żaden nie określa wartości człowieka ani moralności uczestników.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| GD1 | 50% opisano jako udział wszystkich osób. | Mianownikiem było dziesięć oddanych głosów. |
+| GD2 | Brak głosu nazwano sprzeciwem. | Nieustalona odpowiedź nie jest głosem przeciw. |
+| GD3 | Najczęstszą opcję uznano za dowód prawdziwości. | Oceniaj przesłanki, nie popularność. |
+| GD4 | Chce się ujawnić głos konkretnej osoby. | Nie publikuj indywidualnych wyborów. |
+| GD5 | W małej grupie jeden głos umożliwia identyfikację. | Nie publikuj takiego zestawienia. |
+| GD6 | Głosowanie ma zastąpić prywatną rozmowę z zainteresowaną osobą. | Zachowaj osobiste potrzeby i granice decyzji grupy. |
+
+Prowadzący może użyć wyłącznie powyższych syntetycznych liczebności do przećwiczenia rachunku. Dokumentacja Moodle 5.3 [4] rozróżnia możliwość oddania głosu, wgląd prowadzącego i ustawienia prezentacji wyników uczestnikom. Przed rzeczywistym użyciem należy sprawdzić role, dostęp oraz widoczność wyników. Nie zmieniamy konfiguracji, kryteriów ani terminów kursu. Dodatkowe dobrowolne ćwiczenie: [mapa godności i dostępności H5P](../h5p-01/mapa_godnosci_i_dostepnosci.h5p); dostępna również wersja tekstowa powyżej.
+
+
 ## Źródła
 
 1. Dykasteria Nauki Wiary. Dignitas infinita. 2024. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
 2. Katechizm Kościoła Katolickiego, 1954–1960. [Prawo naturalne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html).
 3. MoodleDocs 4.0.3. [Choice activity](https://docs.moodle.org/403/en/Choice_activity).
 
-Źródła sprawdzone 24.12.2026. Scenariusz i informacja zwrotna są autorskie. Konfiguracja i próba importu pozostają otwarte.
+4. MoodleDocs 5.3. [Choice activity](https://docs.moodle.org/503/en/mod/choice/index), EN; odczyt 30.12.2026. Odsyłacz do dokumentacji, nie potwierdzenie konfiguracji kursu.
+
+Źródła sprawdzone 24 i 30.12.2026. Scenariusz i informacja zwrotna są autorskie. Konfiguracja i próba importu pozostają otwarte.
