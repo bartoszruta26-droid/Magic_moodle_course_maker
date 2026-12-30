@@ -1060,6 +1060,21 @@ Najważniejsze jest ustalenie wzorca, chronologii, związku z czynnikami wyzwala
 
 Dobre badanie podmiotowe nie polega na przypisaniu pacjentowi etykiety diagnostycznej. Polega na uważnym zebraniu danych, rozpoznaniu zagrożeń, uczciwym określeniu niepewności i skierowaniu do właściwego postępowania. Szacunek dla pacjenta obejmuje również poszanowanie jego intymności, autonomii i prawa do zrozumiałej informacji.
 
+### Pracownia porównywania okresów odniesienia w kwestionariuszach autonomicznych
+
+Badanie pilotażowe dotyczące osób z utrzymującymi się objawami po łagodnym urazie mózgu [19] porównało pierwotny COMPASS-31, odnoszący się do poprzedniego roku, z wersją zmodyfikowaną, odnoszącą się do poprzedniego miesiąca. Uzyskano korelację tych wersji r = 0,72. Korelacja nie dowodzi identyczności wartości u każdej osoby ani tego, że można swobodnie zmieniać okres odniesienia kwestionariusza. Dwa dokumenty z odmiennymi oknami czasowymi mogą opisywać częściowo nakładające się doświadczenia. Badanie obserwacyjne w wybranej populacji nie stanowi podstawy do automatycznego rozpoznania dysautonomii ani nie potwierdza przydatności zmodyfikowanego narzędzia dla wszystkich pacjentów neurologicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AU1 | Wynik miesięczny zapisano jako wynik dotyczący roku. | Ujawnić różnicę okresów odniesienia. |
+| AU2 | Korelację 0,72 nazwano 72% identycznych odpowiedzi. | Korelacja nie oznacza odsetka zgodności. |
+| AU3 | Skrócenie okresu nazwano ustąpieniem objawów. | Rozdziel zmianę sposobu pomiaru od zmiany stanu. |
+| AU4 | Wynik pilotażu przeniesiono bez ograniczeń na osoby z innymi chorobami. | Zachować kontekst badanej populacji. |
+| AU5 | Brak odpowiedzi w jednej domenie uznano za brak dolegliwości. | Wskazać niepełność danych i regułę interpretacji narzędzia. |
+| AU6 | Wypełnienie formularza ma opóźniać pomoc w nagłej sytuacji. | Przy realnym zagrożeniu natychmiast wezwać 112/999. |
+
+Na dwóch fikcyjnych dokumentach zaznacz nazwę narzędzia, wersję, okres odniesienia, źródło wypełnienia oraz luki. Nie odtwarzaj pytań kwestionariusza, nie zmieniaj zasad punktowania i nie porównuj wyników osób. Wniosek ćwiczenia dotyczy jakości metadanych. Istniejący H5P pozostaje powiązany.
+
 ## 30. Pytania sprawdzające
 
 1. Jakie są podstawowe części autonomicznego układu nerwowego?
@@ -1099,6 +1114,8 @@ Dobre badanie podmiotowe nie polega na przypisaniu pacjentowi etykiety diagnosty
 17. National Institute for Health and Care Excellence. Suspected neurological conditions: recognition and referral (NG127). [https://www.nice.org.uk/guidance/ng127](https://www.nice.org.uk/guidance/ng127)
 
 18. NSW Agency for Clinical Innovation. [Autonomic dysreflexia: clinical resource](https://aci.health.nsw.gov.au/networks/spinal-cord-injury/resources/autonomic-dysreflexia), EN, dostęp 26.12.2026. Źródło 17 ponownie zweryfikowano 26.12.2026.
+
+19. Validation of a modified-composite autonomic symptom score (COMPASS-31) as an outcome measure for persistent autonomic symptoms post-concussion: an observational pilot study. [PMID 38766859](https://pubmed.ncbi.nlm.nih.gov/38766859/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariusza; recenzja neurologiczna otwarta.
 
 ### Materiały edukacyjne
 
