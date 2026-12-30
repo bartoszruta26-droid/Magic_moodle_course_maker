@@ -148,6 +148,22 @@ Kanon 1001 Kodeksu Prawa Kanonicznego [9] odnosi się do troski duszpasterzy i b
 **Warsztat:** rozpisz role w fikcyjnym przykładzie dotyczącym wsparcia chorego i odróżnij ich kompetencje od informacji nieustalonych. Oceniana jest poprawność pojęć oraz szacunek, nie stan zdrowia ani wiara uczestnika. H5P pozostaje powiązany.
 
 
+## 11. Pracownia K. Redakcja materiału dla wspólnoty
+
+Zespół przygotowuje fikcyjną ulotkę dla osób zainteresowanych wsparciem duszpasterskim. KKK 1527–1532 [10] pozwala odróżnić cel sakramentu, okoliczności jego przyjęcia, osobę szafarza i owoce łaski. Te cztery kategorie nie są wymienne. Zadanie nie polega na ustalaniu, czy określony chory spełnia warunki kanoniczne, lecz na kontroli rzetelności informacji przeznaczonej do nauczania.
+
+| Karta | Zdanie do korekty | Uzasadniona poprawka |
+|---|---|---|
+| NU43 | Sakrament ma jeden cel: poprawić wyniki badań. | Opisz szczególną łaskę w chorobie lub starości (1527), bez gwarancji klinicznej. |
+| NU44 | Namaszczenie można przyjąć tylko raz w życiu. | Rozróżnij kolejną poważną chorobę i pogorszenie istniejącej choroby (1529); sprawy indywidualne pozostaw duszpasterzowi. |
+| NU45 | Ulotka nie rozróżnia duchownych i świeckich. | Wyjaśnij zakres szafarstwa według 1530. |
+| NU46 | Informacja o odpuszczeniu grzechów pomija warunek. | Uwzględnij okoliczność niemożności uzyskania go w sakramencie pokuty wskazaną w 1532. |
+| NU47 | Brak powrotu do zdrowia ma dowodzić braku łaski. | Odrzuć utożsamienie rezultatu klinicznego z oceną duchową. |
+| NU48 | Opis nadziei pomija przygotowanie do życia wiecznego. | Uzupełnij wymiar eschatologiczny, bez przewidywania rokowania. |
+
+W parach oznaczcie numer KKK dla każdego poprawionego zdania i wzajemnie sprawdźcie zakres twierdzenia. Następnie przygotujcie wersję przystępną dla czytelnika, który nie zna słownictwa sakramentalnego: bez presji, oceniania konkretnej osoby i obietnic zdrowotnych. Wynikiem ćwiczenia jest poprawiony tekst, nie ocena osobistej religijności.
+
+
 ## Źródła
 
 1. KKK 1520–1523. [The Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN.
@@ -165,3 +181,5 @@ Kanon 1001 Kodeksu Prawa Kanonicznego [9] odnosi się do troski duszpasterzy i b
 8. KKK 1523–1525. [Skutki sakramentu](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html) oraz [Viaticum](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/v_viaticum_the_last_sacrament_of_the_christian.index.html), EN, odczyt 30.12.2026. Parafraza i karty autorskie; recenzja teologiczna i pastoralna pozostaje otwarta.
 
 9. Kodeks Prawa Kanonicznego, kan. 1001. [Tekst łaciński](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIV_la.html) · [ES, kan. 999–1002](https://www.vatican.va/archive/cod-iuris-canonici/esp/documents/cic_libro4_cann999-1002_sp.html). Odczyt 30.12.2026. Parafraza i karty autorskie; recenzja kanoniczna i pastoralna pozostaje otwarta.
+
+10. KKK 1527–1532. [In Brief](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html), odczyt 30.12.2026. Parafraza i autorskie przykłady, bez reprodukcji dokumentu; niezależna recenzja otwarta.
