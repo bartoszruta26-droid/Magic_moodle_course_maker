@@ -145,6 +145,21 @@ Katechizm Kościoła Katolickiego w nr 1901–1904 [9] rozróżnia moralne uzasa
 **Warsztat:** opracuj metrykę hipotetycznej decyzji organizacyjnej z polami cel, upoważnienie, środki i możliwość przeglądu. Wskazuj granice wiedzy, nie wymuszaj deklaracji sumienia i nie rozstrzygaj rzeczywistych spraw prawnych. H5P pozostaje powiązany.
 
 
+## Pracownia. Pomocniczość i odpowiedzialność za dobro wspólne
+
+KKK 1883–1885 [10] przedstawia zasadę pomocniczości: większa wspólnota powinna wspierać mniejszą, gdy jest to potrzebne dla dobra wspólnego, zamiast pozbawiać ją właściwej odpowiedzialności. Nie oznacza to odmowy pomocy ani zakazu wszelkiej koordynacji. Rozróżniamy możliwość samodzielnego działania, rzeczywistą potrzebę wsparcia i zakres odpowiedzialności instytucjonalnej. Wniosek moralny nie zastępuje odpowiedniej podstawy prawnej ani rzeczywistego upoważnienia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| SO31 | Lider przejmuje wszystkie zadania lokalnej grupy, choć może ona działać samodzielnie. | Rozważ wsparcie bez wyręczania. |
+| SO32 | Pomocniczość uznano za odmowę pomocy w każdej sytuacji. | Uwzględnij faktyczne potrzeby. |
+| SO33 | Zgłoszenie potrzeby nazwano zrzeczeniem się odpowiedzialności. | Rozdziel pomoc od trwałego przejęcia kompetencji. |
+| SO34 | Koordynator przypisuje sobie nieudzielone upoważnienie. | Sprawdź właściwą rolę i zakres. |
+| SO35 | Przepis doktrynalny przedstawiono jako konkretną decyzję administracyjną. | Odróżnij zasadę moralną i podstawę prawną. |
+| SO36 | Osobę potrzebującą wsparcia wykluczono z uzgadniania działania. | Zachowaj możliwość uczestnictwa i wyboru. |
+
+Przygotuj fikcyjny plan organizacyjny dla dwóch wspólnot o nierównych zasobach. Określ potrzebę, odpowiedzialną rolę, formę wsparcia i warunki jego przeglądu. Nie ingeruj w prawdziwe sprawy instytucjonalne i nie zbieraj prywatnych danych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Katechizm Kościoła Katolickiego. Dobro wspólne, 1905–1912. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
@@ -161,5 +176,7 @@ Katechizm Kościoła Katolickiego w nr 1901–1904 [9] rozróżnia moralne uzasa
 8. KKK 2238–2242. [The Authorities In Civil Society](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/v_the_authorities_in_civil_society.html), EN; [ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a4_sp.html), odczyt 30.12.2026. Parafraza i karty autorskie.
 
 9. KKK 1901–1904. [Authority](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/i-authority.index.html), EN; [ES](https://press.vatican.va/archive/catechism_sp/p3s1c2a2_sp.html), odczyt 30.12.2026. Parafraza i karty autorskie.
+
+10. KKK 1883–1885. [Wspólnotowy charakter powołania człowieka](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_1/i_human-vocation.index.html), EN; [ES](https://www.vatican.va/archive/catechism_sp/p3s1c2a1_sp.html), odczyt 30.12.2026. Parafraza autorska.
 
 Dostęp: 24, 29 i 30.12.2026. Wymagane niezależna recenzja, dalsza rozbudowa do standardu pełnej lekcji i próba importu Moodle.
