@@ -1299,3 +1299,22 @@ Przygotuj cztery pola: czas urazu, wcześniejsza informacja, aktualna zmiana, w�
 **[Interaktywny H5P do pilotażu](h5p/10_08_cztery_pola_chronologii_pourazowej.h5p)**: klikana infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela PU1–6. Content-only, zależności w manifeście; bez testu Moodle. Materiał do recenzji neurologa i lekarza medycyny ratunkowej.
 
 **Uwaga redakcyjna:** kryteria obrazowania przytoczono z NICE NG232 i NG41, standard ISNCSCI z oficjalnego arkusza ASIA–ISCoS, wydanie 9. z 2026 r., a zalecenia dotyczące ostrego urazu rdzenia z wytycznych AO Spine/Praxis. Różnice między systemami ochrony zdrowia, populacjami i lokalnymi protokołami należy uwzględnić przed zastosowaniem zaleceń w praktyce.
+
+### 23.2. Pracownia kontroli jakości informacji po wypisie
+
+Park i wsp. [PMID 39616079](https://pubmed.ncbi.nlm.nih.gov/39616079/) (Injury 2025; DOI 10.1016/j.injury.2024.112059) analizowali materiały pisemne z akademickich oddziałów ratunkowych w Korei Południowej. W abstrakcie podano 55 kontaktowanych oddziałów i 22 otrzymane instrukcje, oznaczone jako 44%. Rachunek 22/55 wynosi 40%; nie ustalono, czy w odsetku zastosowano inny mianownik. Średni wynik kompletności treści wyniósł 10,1 (SD 2,7) na 30 możliwych punktów według zastosowanego w badaniu kryterium. Nie oznacza to odsetka pacjentów, którzy nie zrozumieli wypisu, i nie pozwala ocenić polskiego oddziału. Nie reprodukujemy narzędzi oceniania ani wskazówek klinicznych.
+
+![Dwie liczebności w abstrakcie badania materiałów wypisowych](media/10_08_dokumenty_wypisowe.svg)
+
+**Wykres autorski**, na podstawie liczebności podanych w abstrakcie. Alternatywa: 55 kontaktowanych oddziałów, 22 instrukcje; iloraz 40% różni się od wydrukowanego 44%. Ustalenie właściwego mianownika wymaga dalszego odczytu metody.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PU7 | 22 instrukcje nazwano 22 pacjentami. | Zachowaj jednostkę dokumentu. |
+| PU8 | 44% podano jako wynik rachunku 22/55. | Sprawdź iloraz, oznacz nierozstrzygniętą rozbieżność. |
+| PU9 | Wynik kompletności 10,1/30 nazwano odsetkiem zrozumienia treści. | Rozdziel ocenę dokumentu od badania odbiorcy. |
+| PU10 | Niewysłanie dokumentu uznano za brak instrukcji w placówce. | Brak odpowiedzi nie potwierdza nieistnienia dokumentu. |
+| PU11 | Średnią z próby przypisano wszystkim placówkom. | Zachowaj zakres i dobór próby. |
+| PU12 | W realnym alarmie oczekuje się na wyjaśnienie dokumentacji. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** przygotuj krótkie porównanie dwóch fikcyjnych komunikatów pod kątem języka, źródła i potwierdzonego odbioru. Oceniana jest komunikacja, nie stan neurologiczny. H5P pozostaje powiązany. Źródło odczytano 30.12.2026; niezależna recenzja otwarta.
