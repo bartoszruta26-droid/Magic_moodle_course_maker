@@ -99,6 +99,21 @@ W analizie danych dotyczących wrzodziejącego zapalenia jelita grubego [5] uwzg
 **[Interaktywny H5P](h5p/55_01_cztery_pola_opisu_objawow.h5p):** cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: tabela GH1–GH6. Pakiet content-only wymaga bibliotek z manifestu, import i test dostępności Moodle pozostają otwarte. Docelowo 2500–3500 słów.
 
 
+## 8b. Pracownia porównywania definicji remisji
+
+Badanie dotyczące nieswoistych chorób zapalnych jelit [6] porównywało samoocenę remisji, wynik ustalony na podstawie wybranych miar zgłaszanych przez osoby oraz ogólną ocenę lekarza. Dla wrzodziejącego zapalenia jelita grubego raportowano zgodność samooceny z definicją PRO na poziomie 79%, z oceną lekarską 49%. W chorobie Leśniowskiego-Crohna odpowiednie wartości wynosiły 69% i 54%. Są to wyniki dla odrębnych porównań z wykorzystaniem zdefiniowanych w badaniu kryteriów, nie odsetki wyleczeń. Samoocena remisji i odpowiedni wynik skali nie muszą odzwierciedlać dokładnie tego samego aspektu doświadczenia choroby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GH7 | 79% opisano jako odsetek osób wyleczonych. | Dotyczy zgodności dwóch miar. |
+| GH8 | 79% i 49% uznano za wyniki tej samej pary ocen. | Zachowaj nazwy obu porównań. |
+| GH9 | Dane wrzodziejącego zapalenia jelita grubego przypisano każdej chorobie jelit. | Rozdziel populacje. |
+| GH10 | Rozbieżność nazwana dowodem błędu samooceny. | Nie oceniaj osoby; wyjaśnij różne znaczenie miar. |
+| GH11 | Wynik dawnego opisu zastąpił aktualny wywiad. | Zapisz datę i niepewność. |
+| GH12 | Realne ciężkie pogorszenie ma czekać na wypełnienie ankiety. | Natychmiast wezwać właściwą pomoc 112/999. |
+
+**Ćwiczenie:** różnica 79−49 wynosi 30 punktów procentowych dla dwóch miar zgodności. Nie opisuje efektu leczenia. Opracuj zwięzłe przekazanie fikcyjnego przypadku, rozdzielając relację, cytowaną informację medyczną, ograniczenie funkcji i uzgodniony kontakt. Nie reprodukujemy skal ani nie podejmujemy decyzji klinicznych. H5P pozostaje powiązany.
+
 ## 9. Źródła
 
 1. American Gastroenterological Association. C. diff infection: What patients with IBD should know [Internet]. 2026 [cyt. 24 XII 2026]. Dostępne: https://patient.gastro.org/c-diff-what-patients-with-ibd-should-know/
@@ -108,4 +123,6 @@ W analizie danych dotyczących wrzodziejącego zapalenia jelita grubego [5] uwzg
 
 5. Correlations Between Gastrointestinal Symptoms and Endoscopic-Histologic Disease Activity in Adults with Ulcerative Colitis. [PMID 37268795](https://pubmed.ncbi.nlm.nih.gov/37268795/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji skali.
 
-Status: pierwsze opracowanie praktyczne podrozdziału 55.1. Do niezależnej recenzji klinicznej i próbnego importu Moodle.
+6. Concordance and Discordance Between Patient-reported Remission, Patient-reported Outcomes, and Physician Global Assessment. [PMID 36179129](https://pubmed.ncbi.nlm.nih.gov/36179129/). EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji skal.
+
+Status: rozbudowane opracowanie praktyczne podrozdziału 55.1. Do niezależnej recenzji klinicznej i próbnego importu Moodle.
