@@ -168,6 +168,21 @@ Robbins i wsp. [9] porównywali gęstość i średnicę włosów u 1099 kobiet z
 
 **Ćwiczenie:** figury A i B mają po dziesięć znaczników na tej samej powierzchni. Znaczniki A są szersze od B. Ich gęstość jest równa, lecz inna cecha geometryczna je różnicuje. Nie są to dane medyczne. H5P pozostaje powiązany.
 
+## 13. Stacja K — różne urządzenia i kompletność metryki obrazu
+
+Kasumagić-Halilović [10] opisała badanie z Sarajewa obejmujące 104 osoby z łysieniem androgenowym oraz 80 osób zdrowych. W opracowaniu wykorzystano dwa rodzaje urządzeń obrazujących, a obserwacje dotyczyły kilku obszarów skóry głowy. Poszczególne cechy opisu miały odrębne jednostki i mianowniki. Związek cechy z przynależnością do grupy nie jest tożsamy z dowodem powtarzalności między urządzeniami. Nie zastępujemy oceny specjalisty pojedynczym opisem ani nie stosujemy kryteriów badania grupowego do rozpoznawania choroby u uczestników. Pracownia ma charakter dokumentacyjny.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SG55 | Liczbę struktur i odsetek struktur zapisano jako jedną miarę. | Rozdziel licznik i mianownik. |
+| SG56 | Nie zachowano informacji o rodzaju urządzenia. | Oznacz brak metryki. |
+| SG57 | Wynik jednej lokalizacji przypisano innej. | Zachowaj identyfikator obszaru. |
+| SG58 | Istotną statystycznie różnicę uznano za pełną zgodność urządzeń. | To różne pytania badawcze. |
+| SG59 | Do grupy odniesienia wpisano osoby z innego badania. | Nie mieszaj prób bez uzasadnienia. |
+| SG60 | Zażądano fotografii skóry uczestniczki. | Użyj wyłącznie abstrakcyjnych figur. |
+
+**Ćwiczenie:** dwa fikcyjne modele przestrzenne mają 20 i 40 znaczników; odpowiednio 5 i 10 posiadają umowną cechę koloru. W obu udział wynosi 25%, ale liczby bezwzględne są różne. Przy porównywaniu kart zapisz urządzenie modelowe, obszar, mianownik i status powtarzalności. Jeżeli jeden z tych elementów nie jest znany, nie obliczaj zastępczej miary na podstawie innej figury. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Comparison Between Trichoscopic and Histopathological Evaluations of Hair Parameters. [PMID 35592733](https://pubmed.ncbi.nlm.nih.gov/35592733/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; przykłady i grafiki fikcyjne. Recenzja kliniczna otwarta.
@@ -187,3 +202,5 @@ Robbins i wsp. [9] porównywali gęstość i średnicę włosów u 1099 kobiet z
 8. [A Clinico-Trichoscopic Analysis of Hair Density and Diameter Variability in Relation to Severity Grading of Female Pattern Hair Loss](https://pubmed.ncbi.nlm.nih.gov/36404884/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja otwarta.
 
 9. Robbins C, Mirmirani P, Messenger AG i wsp. [What women want - quantifying the perception of hair amount: an analysis of hair diameter and density changes with age in caucasian women](https://pubmed.ncbi.nlm.nih.gov/22524482/). Br J Dermatol. 2012;167(2):324–332. DOI: 10.1111/j.1365-2133.2012.11010.x. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. Kasumagić-Halilović E. Trichoscopic Findings in Androgenetic Alopecia. Med Arch. 2021;75(2):109–111. [PMID 34219869](https://pubmed.ncbi.nlm.nih.gov/34219869/), DOI 10.5455/medarh.2021.75.109-111. EN/Bośnia i Hercegowina; abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kliniczna otwarta.
