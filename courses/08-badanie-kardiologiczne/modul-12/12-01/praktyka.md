@@ -40,9 +40,35 @@ W rejestrze 18 fikcyjnych opisów 14 zawiera nazwę metody, 12 pełną nazwę mi
 
 [H5P: cztery pola opisu tomografii](tomografia.h5p) — cztery aktywne punkty, suwak etapów, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: metoda, zakres, miara, status oraz karty TK1–TK6. Po dwa punkty za poprawną identyfikację metody, zakresu, miary, statusu i prywatności. Pakiet content-only wymaga sprawdzenia bibliotek, importu, renderowania oraz dostępności w Moodle. 
 
+## 5. Stacja D. Opis anatomii nie jest opisem każdej właściwości
+
+Konsensus SCCT i NASCI [3] dotyczący obrazowania blaszek miażdżycowych w tomografii wieńcowej wskazuje na potrzebę odrębnego komunikowania informacji o zwężeniach, obecności i rozległości blaszek oraz innych cechach obrazowania. W opracowaniu aktualizacji CAD-RADS [4] podkreślono również wartość ujednolicenia słownika oraz informacji dodatkowych dotyczących m.in. stentów, pomostów, obciążenia blaszką i oceny niedokrwienia, jeśli przeprowadzono odpowiednią część badania. Nie wynika z tego, że wszystkie te informacje znajdują się w każdym raporcie. Wartość pojedynczej właściwości nie zastępuje wartości pozostałych.
+
+| Pole opisu | Pytanie do tekstu raportu | Niedopuszczalny skrót |
+|---|---|---|
+| Anatomia | Co opisano i w jakim zakresie? | Rozpoznanie na podstawie tytułu badania |
+| Blaszka | Jaką właściwość nazwał autor opisu? | Utożsamianie wszystkich cech blaszki ze zwężeniem |
+| Ocena funkcjonalna | Czy dokument zawiera informację, że ją wykonano? | Domyślanie się jej wyniku |
+| Informacja dodatkowa | Czy opis wspomina stent lub pomost? | Uznanie braku wzmianki za potwierdzenie ich braku |
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| TK7 | Opis zwężenia uznano za kompletną miarę obciążenia blaszką. | Zachowaj odrębne właściwości. |
+| TK8 | Raport bez wzmianki o ocenie niedokrwienia zapisano jako wykluczający niedokrwienie. | Nieprzedstawiony wynik nie jest wynikiem ujemnym. |
+| TK9 | Stary wpis o stencie automatycznie przypisano bieżącemu opisowi. | Zachowaj źródło i datę informacji. |
+| TK10 | Wspólny słownik obu dokumentów uznano za dowód identyczności protokołów. | Sprawdź metodę, zakres i czas. |
+| TK11 | Przegląd terminologii przedstawiono jako nową obserwację pacjenta. | Rozdziel opracowanie źródłowe od danych osoby. |
+| TK12 | Uczestnika poproszono o wybór leczenia na podstawie jednej kategorii. | Zadanie ogranicza się do kontroli zakresu opisu. |
+
+**Warsztat:** przygotuj cztery fikcyjne wiersze z różnymi nazwami właściwości. Dla każdej zapisz źródło, informację dostępną oraz niewiadomą. Przećwicz krótkie przekazanie tej informacji właściwemu specjaliście bez własnego wniosku diagnostycznego. Nie odtwarzaj tabel kategorii, nie stosuj progów, nie kwalifikuj do badań ani leczenia. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. SCCT, ACC, ACR, NASCI. CAD-RADS 2.0, konsensus 2022. [PMID 36436841](https://pubmed.ncbi.nlm.nih.gov/36436841/), EN, odczyt 30.12.2026.
 2. SCCT. CAC-DRS: Coronary Artery Calcium Data and Reporting System. [PMID 29793848](https://pubmed.ncbi.nlm.nih.gov/29793848/), EN, odczyt 30.12.2026.
+
+3. SCCT/NASCI. Expert Consensus Document on Coronary CT Imaging of Atherosclerotic Plaque. [PMID 33303383](https://pubmed.ncbi.nlm.nih.gov/33303383/), EN, abstrakt odczytano 30.12.2026.
+4. Canan A, Kay FU. Coronary Artery Disease Reporting and Data System Update. Radiol Clin North Am. 2025;63(4):669–680. [PMID 40409942](https://pubmed.ncbi.nlm.nih.gov/40409942/), doi:10.1016/j.rcl.2024.12.005. EN, abstrakt odczytano 30.12.2026.
 
 Cel 2500–3500 słów praktyki; niezależna recenzja kliniczna i Moodle otwarte. Odsyłacze bez reprodukcji tabel konsensusu.
