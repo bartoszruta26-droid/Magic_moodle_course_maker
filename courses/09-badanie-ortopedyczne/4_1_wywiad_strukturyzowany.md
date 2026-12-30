@@ -135,6 +135,22 @@ Dekkers i wsp. [7] analizowali 80 krótkich wywiadów przeprowadzonych wielokrot
 
 W fikcyjnej karcie zapisz odrębnie preferencję osoby, formę zaproponowanego komunikatu i potwierdzony odbiór. Przygotuj dwie wersje wyjaśnienia tego samego terminu organizacyjnego, nie zmieniając zakresu informacji. Nie odgrywamy rzeczywistej konsultacji ani nie oceniamy zdrowia uczestników. H5P pozostaje powiązany.
 
+## 11. Pracownia J. Oczekiwanie rozmówcy, cel konsultacji i zmiana statusu
+
+Samsson, Bernhardsson i Larsson [8] przeprowadzili wywiady częściowo ustrukturyzowane z 13 osobami skierowanymi na konsultację ortopedyczną, dobranymi celowo. Analiza jakościowa wskazała pięć obszarów oczekiwań, obejmujących między innymi potrzebę działania, szacunku, kompetencji i udziału w rozmowie. Nie są to pięć niezależnych wskaźników skuteczności ani rozkład opinii w całej populacji. Oczekiwanie określonego rozwiązania powinno być zapisane jako preferencja osoby, a nie jako potwierdzone wskazanie medyczne.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WY37 | Oczekiwanie szybkiego działania wpisano jako decyzję kliniczną. | Rozdziel preferencję, ustalenie i odpowiedzialność. |
+| WY38 | Chęć udziału w rozmowie uznano za odmowę kompetencji specjalisty. | Szacunek dla wiedzy i udział pacjenta mogą współistnieć. |
+| WY39 | Pięć tematów nazwano pięcioma poziomami satysfakcji. | To kategorie jakościowe, nie skala. |
+| WY40 | Niewielką próbę celową uznano za reprezentatywną dla wszystkich. | Wskaż metodę doboru i ograniczenia. |
+| WY41 | Niejasne pytanie zastąpiono domysłem o motywacji. | Pozostaw opis potrzeb do uzgodnienia. |
+| WY42 | Plan dalszego omówienia nazwano wykonanym świadczeniem. | Oznacz plan i wykonanie osobno. |
+
+**Warsztat:** opracuj w fikcyjnej karcie zapis oczekiwanego celu, wyraźnie zadane pytanie, źródło potwierdzonego ustalenia i status następnego kroku. W parach porównaj dwa zapisy dotyczące tej samej sytuacji organizacyjnej; wskaż, w którym z nich bezpodstawnie przypisano osobie intencję lub obiecano wynik. Nie przeprowadzamy rzeczywistego wywiadu medycznego i nie planujemy procedur. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. [What matters most to people in musculoskeletal physiotherapy consultations? A qualitative study](https://pubmed.ncbi.nlm.nih.gov/29550697/), PMID 29550697, EN, abstrakt odczytano 29.12.2026.
@@ -149,3 +165,5 @@ W fikcyjnej karcie zapisz odrębnie preferencję osoby, formę zaproponowanego k
 6. Horler C, Leydon G, Roberts L. Communicating safety-netting information in primary care physiotherapy consultations for people with low back pain. Musculoskelet Sci Pract. 2024;74:103192. [PMID 39307044](https://pubmed.ncbi.nlm.nih.gov/39307044/), doi:10.1016/j.msksp.2024.103192. EN, abstrakt odczytano 30.12.2026.
 
 7. Dekkers T i wsp. Tailoring the orthopaedic consultation: How perceived patient characteristics influence surgeons' communication. Patient Educ Couns. 2018;101(3):428–438. [PMID 28911881](https://pubmed.ncbi.nlm.nih.gov/28911881/), doi:10.1016/j.pec.2017.08.018. EN, abstrakt odczytano 30.12.2026.
+
+8. Samsson KS, Bernhardsson S, Larsson MEH. “Take me seriously and do something!” — a qualitative study exploring patients' perceptions and expectations of an upcoming orthopaedic consultation. BMC Musculoskelet Disord. 2017;18:367. [PMID 28838326](https://pubmed.ncbi.nlm.nih.gov/28838326/), doi:10.1186/s12891-017-1719-6. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
