@@ -67,11 +67,28 @@ Zadanie: przygotuj trzy modelowe pozycje rejestru, oznacz odpowiedzialność, st
 
 **[H5P — cztery pola dokumentowania BHP](01_03_01_cztery_pola_bhp_pip.h5p)**: klikalna infografika, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela pól i karty PIP1–6. Pakiet content-only wymaga bibliotek z manifestu; import i dostępność Moodle oraz recenzja prawna pozostają otwarte.
 
+## 6. Pracownia C — powstrzymanie od pracy a zgłoszenie zagrożenia
+
+PIP w objaśnieniach art. 210 Kodeksu pracy [5] rozróżnia możliwość powstrzymania się od wykonywania pracy, gdy niebezpieczne warunki stwarzają bezpośrednie zagrożenie dla zdrowia lub życia, od oddalenia się z miejsca, gdy zagrożenie utrzymuje się mimo przerwania pracy. W obu sytuacjach ważne jest odpowiednie zawiadomienie przełożonego. Przepis zawiera również odrębne uregulowanie dotyczące pracy wymagającej szczególnej sprawności psychofizycznej oraz wyjątek odnoszący się do określonych obowiązków ratowniczych. Nie rozszerzamy tej zasady automatycznie na wszystkie podstawy wykonywania pracy. W razie konkretnego sporu należy sprawdzić aktualną podstawę prawną, zakres obowiązków i uzyskać właściwą poradę.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| PIP7 | Niebezpieczny stan ma czekać na formalny raport. | W realnym zagrożeniu priorytet ma ochrona i właściwa pomoc. |
+| PIP8 | Zgłoszenie nazwano potwierdzeniem usunięcia zagrożenia. | To różne etapy. |
+| PIP9 | Powstrzymanie się od pracy i oddalenie opisano jako tożsame. | Rozróżnij przesłanki i zakres. |
+| PIP10 | Każdy rodzaj umowy podlega identycznym zasadom. | Sprawdź podstawę wykonywania pracy. |
+| PIP11 | Fikcyjna notatka zawiera niepotwierdzoną przyczynę zdarzenia. | Oddziel fakt i przypuszczenie. |
+| PIP12 | Rzeczywiste dokumenty pracownika mają być materiałem do ćwiczenia. | Wykorzystaj dane syntetyczne. |
+
+**Warsztat:** przygotuj neutralną notatkę o modelowym zagrożeniu: co zauważono, komu przekazano informację, jaki status ma działanie i czego jeszcze nie potwierdzono. Nie symuluj zagrożenia fizycznego ani nie podejmuj rzeczywistych czynności kontrolnych. Uczestnik ocenia poprawność obiegu informacji, nie wydaje orzeczeń prawnych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Państwowa Inspekcja Pracy. [Cele i zadania](https://www.pip.gov.pl/o-nas/cele-i-zadania).
 2. Ustawa o Państwowej Inspekcji Pracy. [Tekst jednolity Dz.U. 2024 poz. 1712](https://eli.gov.pl/api/acts/DU/2024/1712/text.html).
 3. [Ustawa zmieniająca, Dz.U. 2026 poz. 473](https://eli.gov.pl/api/acts/DU/2026/473/text/I/D20260473.pdf).
 4. PIP. [Jak złożyć skargę?](https://www.pip.gov.pl/dla-pracownikow/niezbednik-pracownika/jak-zlozyc-skarge).
+
+5. PIP. [Obowiązki i prawa pracownika w zakresie BHP](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/obowiazki-i-prawa-pracownika-w-zakresie-bezpieczenstwa-i-higieny-pracy), omówienie art. 210 i 211 Kodeksu pracy. PL, odczyt 30.12.2026. Parafraza autorska; recenzja prawna otwarta.
 
 Źródła odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie. Nie jest to aktualna porada w indywidualnej sprawie.
