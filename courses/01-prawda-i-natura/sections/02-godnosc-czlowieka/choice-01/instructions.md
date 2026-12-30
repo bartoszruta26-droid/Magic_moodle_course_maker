@@ -62,6 +62,21 @@ W modelowej grupie 12 osób głos oddało dziesięć. Pięć osób wybrało C, t
 Prowadzący może użyć wyłącznie powyższych syntetycznych liczebności do przećwiczenia rachunku. Dokumentacja Moodle 5.3 [4] rozróżnia możliwość oddania głosu, wgląd prowadzącego i ustawienia prezentacji wyników uczestnikom. Przed rzeczywistym użyciem należy sprawdzić role, dostęp oraz widoczność wyników. Nie zmieniamy konfiguracji, kryteriów ani terminów kursu. Dodatkowe dobrowolne ćwiczenie: [mapa godności i dostępności H5P](../h5p-01/mapa_godnosci_i_dostepnosci.h5p); dostępna również wersja tekstowa powyżej.
 
 
+## Pracownia III. Formalny wybór a rzeczywista dostępność
+
+Dignitas infinita 31 [5] wskazuje, że praktyczna możliwość korzystania z wolności zależy także od warunków społecznych i ekonomicznych. W zadaniu grupowym należy rozróżnić formalne udostępnienie wyboru od rzeczywistej możliwości skorzystania z niego. Nie oznacza to automatycznej rezygnacji z uzasadnionych wymagań. Warto ustalić równoważny sposób osiągnięcia celu, chroniąc prywatność osoby.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| GD7 | Każdy otrzymał ten sam plik, lecz część grupy nie może go odczytać. | Sprawdź równoważną, dostępną formę. |
+| GD8 | Odmowę głosowania nazwano biernością. | Uznaj wybór rezygnacji bez przypisywania motywów. |
+| GD9 | Dodatkowy czas uznano za obniżenie celu dydaktycznego. | Rozróżnij treść celu i warunki jego realizacji. |
+| GD10 | Uczestnika poproszono o publiczne wyjaśnianie bariery finansowej. | Nie żądaj zbędnych danych; zastosuj neutralny sposób wsparcia. |
+| GD11 | Wszyscy mogą oddać głos, ale nie mają równych możliwości zapoznania się z pytaniem. | Sprawdź dostępność informacji przed interpretacją wyniku. |
+| GD12 | Wsparcie potraktowano jako dowód mniejszej wartości osoby. | Godność nie zależy od potrzebnej pomocy. |
+
+W modelowych 20 kartach aktywności 15 zawiera czytelne instrukcje, 13 alternatywę i 11 oba elementy. Oba: 55%; tylko instrukcja: cztery; tylko alternatywa: dwie; żadne: trzy. Opracuj korektę fikcyjnego planu. Nie zmieniaj realnych ustawień Moodle, nie gromadź danych osobowych i nie oceniaj godności uczestników na podstawie ich wyboru.
+
 ## Źródła
 
 1. Dykasteria Nauki Wiary. Dignitas infinita. 2024. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
@@ -71,3 +86,5 @@ Prowadzący może użyć wyłącznie powyższych syntetycznych liczebności do p
 4. MoodleDocs 5.3. [Choice activity](https://docs.moodle.org/503/en/mod/choice/index), EN; odczyt 30.12.2026. Odsyłacz do dokumentacji, nie potwierdzenie konfiguracji kursu.
 
 Źródła sprawdzone 24 i 30.12.2026. Scenariusz i informacja zwrotna są autorskie. Konfiguracja i próba importu pozostają otwarte.
+
+5. Dykasteria Nauki Wiary. [Dignitas infinita, 31](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024. Odczyt 30.12.2026; parafraza i ćwiczenia autorskie.
