@@ -112,6 +112,21 @@ W fikcyjnej grupie 20 kart po lekcji 16 ma poprawną odpowiedź, po okresie kont
 
 [H5P: cztery pola edukacji metabolicznej](h5p/54_01_cztery_pola_edukacji_metabolicznej.h5p) — cztery aktywne pola, wybór etapów, animacja GIF, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: EM1–EM6. Pakiet content-only do pilotażu i testów dostępności.
 
+### Stacja E. Czy doświadczenie edukacji oznacza jej skuteczność?
+
+Hong i wsp. przeanalizowali dane ankietowe MEPS z USA z lat 2011–2016, obejmujące 2901 osób dorosłych z cukrzycą. Około jedna czwarta zgłaszała doświadczenie teach-back. Osoby te częściej deklarowały pewność samoopieki (75,7% wobec 70,3%). Badanie przekrojowe pokazuje związek między odpowiedziami respondentów, nie dowodzi przyczynowości ani zmiany wyników metabolicznych. Wyniki uwzględniały schemat badania ankietowego; procenty nie są prostymi liczebnościami uczestników.
+
+| Karta | Fikcyjna interpretacja | Korekta |
+|---|---|---|
+| EM7 | Jedna czwarta to dokładnie 725 osób. | To przybliżony odsetek; nie rekonstruujemy liczebności z ważonego wyniku. |
+| EM8 | 75,7% minus 70,3% wynosi 5,4%. | Różnica wynosi 5,4 punktu procentowego, nie względny wzrost o 5,4%. |
+| EM9 | Deklarowana pewność dowodzi wykonania zadania. | Samoocena i obserwacja wykonania są różnymi miarami. |
+| EM10 | Wyższy wynik dowodzi skuteczności konkretnej metody u każdej osoby. | Związek przekrojowy nie rozstrzyga o przyczynie; nie uogólniamy na jednostkę. |
+| EM11 | Respondent nie zgłosił teach-back, więc na pewno niczego nie zrozumiał. | Nie znamy jakości komunikacji w tej indywidualnej sytuacji. |
+| EM12 | Wynik ankiety daje podstawę do zmiany zalecenia medycznego. | Nie; dotyczy komunikacji i edukacji, nie uprawnienia do decyzji klinicznych. |
+
+**Warsztat oceny informacji.** Zespół opracowuje dwie hipotetyczne wersje organizacyjnego komunikatu o terminie konsultacji. Jedna osoba odczytuje komunikat, druga sprawdza jego jednoznaczność i dostępność na podstawie przygotowanej fikcyjnej odpowiedzi. Porównujemy jasność tekstu, nie rzeczywiste funkcjonowanie chorego. W arkuszu rozróżniamy: źródło odpowiedzi, rodzaj wyniku, ograniczenia i następne działanie redakcyjne. Nie stosujemy procedur medycznych ani porad terapeutycznych.
+
 ## Bibliografia
 
 1. American Diabetes Association Professional Practice Committee. 5. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S95. https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well
@@ -121,5 +136,7 @@ W fikcyjnej grupie 20 kart po lekcji 16 ma poprawną odpowiedź, po okresie kont
 5. Endocrine Society. Primary Adrenal Insufficiency Guideline Resources [Internet]. [dostęp 24.12.2026]. https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency
 
 6. [Literacy and retention of information after a multimedia diabetes education program and teach-back](https://pubmed.ncbi.nlm.nih.gov/21951245/), PMID 21951245, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji materiału i kwestionariuszy; recenzja edukacyjna i kliniczna otwarta.
+
+7. Hong YR i wsp. Patient-Provider communication with teach-back, patient-centered diabetes care, and diabetes care education. [PubMed PMID 32507589](https://pubmed.ncbi.nlm.nih.gov/32507589/). Streszczenie zweryfikowane 30.12.2026; link źródłowy, nie reprodukcja kwestionariusza.
 
 **Status:** opracowanie do niezależnej recenzji medycznej, weryfikacji lokalnych zakresów kompetencji i próbnego importu Moodle. Nie przeprowadzono żadnych świadczeń na pacjentach.
