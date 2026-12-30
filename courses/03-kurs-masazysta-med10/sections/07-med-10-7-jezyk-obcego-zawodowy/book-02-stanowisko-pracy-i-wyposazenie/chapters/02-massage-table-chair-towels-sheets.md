@@ -1,55 +1,61 @@
 # 7.2.1. Massage table, chair, towels, sheets
 
-*Rozdział szczegółowy (podrozdział) tematu 7.2 — Stanowisko pracy i wyposażenie*
+> Język obcy zawodowy. Materiał do recenzji językowej i BHP. Ćwiczenia wyłącznie na kartach tekstowych; nie regulujemy sprzętu, nie przenosimy osób ani nie wykonujemy masażu. Cel rozbudowy 2500–3500 słów. Kurs nie stanowi państwowej kwalifikacji MED.10.
 
-## Dlaczego to ważne
+## 1. Słownictwo i rozróżnienia
 
-Granice kompetencji masażysty: oceniasz potrzeby zabiegowe, NIE rozpoznajesz chorób; rekomendujesz konsultację, NIE zmieniasz leczenia; dbasz o autonomię klienta (informowana zgoda, prawo przerwania zabiegu w każdej chwili, obecność osoby towarzyszącej gdy chce). Piękno zawodu: dotyk jako służba— czysty intencyjnie, profesjonalny technicznie, sprawiedliwie dostępny dla każdego niezależnie od ceny usługi.
+Uczestnik odróżnia nazwy wyposażenia od opisów jego stanu. W komunikacji gabinetowej warto stosować krótkie zdania, nie zapewniać o sprawności bez jej potwierdzenia i nie zgadywać znaczenia ostrzeżeń. Angielskie określenie *table* może oznaczać stół albo tabelę danych; kontekst *massage table* wskazuje na stół do masażu. W tym rozdziale nie uczymy się wykonania techniki masażu, lecz dokładnego opisu i przekazania informacji.
 
-## Istota zagadnienia — ujęcie systematyczne
+| English | Polski | Przykład |
+|---|---|---|
+| massage table | stół do masażu | The massage table is not ready. |
+| chair | krzesło | This chair is available. |
+| towel | ręcznik | A clean towel is required. |
+| sheet | prześcieradło | The sheet needs replacing. |
+| linen | tekstylia / bielizna pościelowa | Clean linen is stored separately. |
+| out of service | wyłączone z użytkowania | This table is out of service. |
+| inspection pending | kontrola oczekuje na wykonanie | Inspection is pending. |
+| user manual | instrukcja użytkownika | Please check the user manual. |
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Odróżnij *clean* od *disinfected*: opis czystości nie jest samodzielnym potwierdzeniem dezynfekcji. *Available* mówi o dostępności, lecz nie gwarantuje dopuszczenia do użytkowania. W materiałach HSE [1,2] podkreśla się odpowiednie przeszkolenie, informacje i kontrolę wyposażenia. To źródła brytyjskie wykorzystane w nauce słownictwa; właściwe polskie wymogi i instrukcje danego wyrobu wymagają odrębnej weryfikacji.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+## 2. Pracownia językowa
 
-## Metodyka postępowania — krok po kroku
+| Karta | Modelowy komunikat | Odpowiedź wzorcowa |
+|---|---|---|
+| EQ1 | Clean sheet needed. | Potrzebne czyste prześcieradło. |
+| EQ2 | The table is out of service. | Stół jest wyłączony z użytkowania. |
+| EQ3 | Inspection pending. | Kontrola pozostaje do wykonania. |
+| EQ4 | The chair is available. | Krzesło jest dostępne; nie dopisuj statusu kontroli. |
+| EQ5 | I cannot confirm that. | Nie mogę tego potwierdzić. |
+| EQ6 | Please wait while I check. | Proszę poczekać, sprawdzę. |
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+**Dialog modelowy:**  
+A: Is the massage table ready?  
+B: I cannot confirm that. The inspection is pending.  
+A: Can I wait here?  
+B: Please wait while I check with the responsible person.
 
-## Scenariusz sytuacyjny (studium przypadku)
+**Omówienie:** wypowiedź B oddziela brak potwierdzenia od odmowy i wskazuje następny krok. Nie obiecuje wykonania naprawy ani bezpiecznego użytkowania sprzętu bez podstawy. Do ćwiczenia wystarczą karty; nie przeprowadzamy rzeczywistej kontroli.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+## 3. Metryka i samoocena
 
-## Najczęstsze błędy początkujących
+W fikcyjnym rejestrze 12 pozycji dziewięć ma oznaczenie urządzenia, siedem potwierdzenie kontroli, sześć oba. Oba: 50%; tylko nazwa: trzy; tylko kontrola: jedna; żadne: dwie. Liczby mówią o kompletności kart, nie o stanie technicznym wyposażenia. Wypełnij cztery pola: *item*, *status*, *source*, *pending action*. Oddziel zapis od domysłu.
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+```mermaid
+flowchart TD
+ A[Item - nazwa] --> B[Status - stan]
+ B --> C[Source - źródło]
+ C --> D[Pending action - następny krok]
+```
 
-## Pytania utrwalające
+[H5P — English practice](07_02_01_cztery_pola_opisu_wyposazenia.h5p): cztery klikalne pola, wybór etapów infografiki, animacja GIF 3,2 s i trzy pytania z objaśnieniami. Alternatywa tekstowa: tabela słów i karty EQ1–EQ6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
-1. Omów mechanizmy leżące u podstaw: Massage table, chair, towels, sheets. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+## Źródła
 
-## Słowniczek minimalny
+1. HSE. [Provision and Use of Work Equipment Regulations 1998 — overview](https://www.hse.gov.uk/work-equipment-machinery/puwer-overview.htm). EN, odczyt 30.12.2026.
+2. HSE. [Training and competence](https://www.hse.gov.uk/work-equipment-machinery/training-competence.htm). EN, odczyt 30.12.2026.
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
-
----
-
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+Dialog, tabela i ćwiczenia autorskie; recenzja językowa i BHP pozostają otwarte. Wersja usuwa nieadekwatny ogólny szablon procedury klinicznej.
 
 <!-- subch-v2 -->
