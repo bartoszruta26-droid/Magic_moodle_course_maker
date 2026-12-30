@@ -1408,6 +1408,21 @@ W oficjalnym [FAQ Glasgow Coma Scale](https://www.glasgowcomascale.org/faq/) [26
 
 Student przygotowuje neutralną notatkę o nieporównywalnym wyniku. Nie przekształca braku danych w wynik punktowy ani nie przyjmuje, że różnica punktów na skali porządkowej oznacza proporcjonalną zmianę funkcjonowania. Nie używa H5P jako kalkulatora klinicznego i nie przypisuje sobie kwalifikacji do stosowania narzędzi.
 
+### 25A. Pracownia porównania zgodności między oceniającymi
+
+Badanie dotyczące mRS z 2009 r. [28] obejmowało 100 sparowanych ocen. Zgodność między osobami oceniającymi wyniosła κ=0,57; zgodność powtórnej oceny tego samego oceniającego κ=0,72. W 49 ocenach wykorzystano ustrukturyzowany wywiad; autorzy nie wykazali istotnej różnicy w porównaniu ze standardowym podejściem. Wyniki te uzupełniają wcześniejsze doniesienia o korzyści ze standaryzacji [12], ale nie potwierdzają, że każdy ustrukturyzowany wywiad usunie rozbieżności. Weryfikujemy jakość informacji, nie przypisujemy ocen realnym pacjentom.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| SK1 | 100 par uznano za 200 niezależnych osób. | Para stanowi jednostkę porównania; nie rekonstruować liczby osób z samego wyniku. |
+| SK2 | κ=0,57 odczytano jako 57% poprawnych rozpoznań. | Współczynnik zgodności nie jest trafnością diagnostyczną. |
+| SK3 | κ=0,72 i κ=0,57 potraktowano jako pomiary tej samej właściwości. | Rozróżnić powtarzalność wewnątrz oceniającego i zgodność między oceniającymi. |
+| SK4 | Nie wykazano różnicy, więc metody uznano za równoważne. | Potrzebny projekt i margines równoważności. |
+| SK5 | Drugą ocenę uznano za zmianę stanu pacjenta. | Przy powtórnym kodowaniu nagrania analizowano zmienność oceny, nie nowy stan kliniczny. |
+| SK6 | Wniosek z mRS przypisano dowolnej innej skali. | Oddzielić instrument i warunki walidacji. |
+
+**Ocena warsztatu:** w fikcyjnej tablicy dziesięciu par oznaczeń A–C siedem par jest identycznych. Surowa zgodność to 70%; nie obliczamy κ bez sum brzegowych. Kursant zapisuje wersję narzędzia, warunki obserwacji, źródło oceny i status jej kompletności. Porównuje notatki dwóch recenzentów bez nadpisywania ich pierwotnych wpisów. Nie stosujemy mRS na uczestnikach; omówienie metodyczne wymaga recenzji klinicznej.
+
 ## 26. Słownik pojęć
 
 | Pojęcie | Definicja |
@@ -1487,6 +1502,8 @@ Student przygotowuje neutralną notatkę o nieporównywalnym wyniku. Nie przeksz
 
 26. Glasgow Coma Scale. [FAQ — Not Testable](https://www.glasgowcomascale.org/faq/), EN, dostęp 26.12.2026.
 27. International Parkinson and Movement Disorder Society. [MDS-UPDRS — informacje i zgody](https://www.movementdisorders.org/MDS/MDS-Rating-Scales/MDS-Unified-Parkinsons-Disease-Rating-Scale-MDS-UPDRS.htm), EN, dostęp 26.12.2026.
+
+28. Exploring the reliability of the modified rankin scale. [PubMed PMID 19131664](https://pubmed.ncbi.nlm.nih.gov/19131664/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji skali, wywiadu i nagrań.
 
 ## 29. Materiały edukacyjne i narzędzia do dalszej nauki
 
