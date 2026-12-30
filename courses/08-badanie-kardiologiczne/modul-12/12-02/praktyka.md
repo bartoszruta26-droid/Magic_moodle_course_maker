@@ -44,9 +44,26 @@ Przygotuj trzyzdaniową notę wskazującą cel, brak danych oraz źródło wymag
 
 [H5P — cztery pola opisu rezonansu](rezonans.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty MR1–MR6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
+## 5. Stacja C — zakres referencyjny a metoda opracowania obrazu
+
+W międzynarodowym badaniu Healthy Hearts Consortium [3] wykorzystano 9088 badań CMR osób uznanych za zdrowe. Analizowano odrębne metody segmentacji obrazu oraz wpływ cech aparatury i populacji na wartości referencyjne. Dane obejmowały dorosłych w wieku 18–83 lat; przeważały obrazy uzyskane przy natężeniu pola 1,5 T. Zakresy podano jako 95-procentowe przedziały predykcji, a nie przedziały ufności średniej. Nie można zatem wnioskować, że dwie liczby opatrzone taką samą jednostką zawsze odnoszą się do dokładnie tej samej definicji, ani że pojedyncza wartość poza zakresem automatycznie rozstrzyga o rozpoznaniu. W pracowni nie stosuje się rzeczywistych zakresów klinicznych.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| MR7 | Trzy metody segmentacji nazwano trzema niezależnymi grupami osób. | Rozdziel metody i jednostki obserwacji. |
+| MR8 | Zakres predykcji nazwano przedziałem ufności średniej. | Zachowaj różne cele statystyczne. |
+| MR9 | Zakres dla dorosłych przeniesiono na dzieci. | Oznacz granicę populacji. |
+| MR10 | Wyniki z kilku metod połączono bez metryki. | Zachowaj sposób analizy. |
+| MR11 | Liczba poza umownym przedziałem stała się rozpoznaniem. | To nie jest kryterium kliniczne. |
+| MR12 | W rzeczywistym zagrożeniu oczekuje się na obliczenia. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** 8779/9088 ≈ 96,6%, czyli udział obrazów z jednej kategorii aparatury w publikacji, nie odsetek zdrowych osób w populacji. W syntetycznym rejestrze oznacz osobno metodę, populację odniesienia, rodzaj przedziału i zakres porównania. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Schulz-Menger J i wsp. Standardized image interpretation and post-processing in cardiovascular magnetic resonance — 2020 update. J Cardiovasc Magn Reson. 2020;22:19. [PMID 32160925](https://pubmed.ncbi.nlm.nih.gov/32160925/), DOI 10.1186/s12968-020-00610-6.
 2. SCMR. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. [PMID 32089132](https://pubmed.ncbi.nlm.nih.gov/32089132/).
+
+3. Raisi-Estabragh Z, Szabo L, McCracken C i wsp. [Cardiovascular Magnetic Resonance Reference Ranges From the Healthy Hearts Consortium](https://pubmed.ncbi.nlm.nih.gov/38613554/). JACC Cardiovasc Imaging. 2024;17(7):746–762. DOI: 10.1016/j.jcmg.2024.01.009.
 
 EN, abstrakty odczytano 30.12.2026. Parafrazy, diagram, animacja i scenariusze autorskie; recenzja kliniczna otwarta.
