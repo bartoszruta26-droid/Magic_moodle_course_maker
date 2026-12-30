@@ -208,6 +208,21 @@ W *Fides et ratio* nr 84 [7] Jan Paweł II uznaje znaczenie badań nad językiem
 
 **Warsztat:** porównaj polską i angielską wersję nr 84. Zapisz własnymi słowami jedno twierdzenie dokumentu, określ jego typ i zaproponuj pytanie, które pozwoliłoby rozmówcy krytycznie odnieść się do argumentu. Oddziel ocenę wierności rekonstrukcji od własnego stanowiska. Dotychczasowy H5P pozostaje powiązany; nie zmieniamy logiki przejść lekcji.
 
+## Krok 13. Pracownia syntezy: tradycja a krytyczne formułowanie argumentu
+
+W *Fides et ratio* nr 85–86 [8] autor przedstawia postulat spójnego poznania, łącząc inspirację dziedzictwem filozoficznym z autonomią myślenia. Krytykuje też przypadkowe zestawianie tez z różnych systemów bez kontroli ich zgodności i historycznego kontekstu. Dla uczestnika kursu oznacza to zadanie rekonstrukcji: zanim połączysz dwa argumenty, wyjaśnij ich założenia, cel i zakres. Nie wystarczy, że dwa teksty korzystają z podobnie brzmiącego słowa. Akceptacja postulatu encykliki nie stanowi kryterium zaliczenia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| S1 | Dwie zgodne konkluzje mają inne przesłanki. | Nie utożsamiaj całych rozumowań. |
+| S2 | Starsze twierdzenie unieważniono wyłącznie datą. | Oceń argument, a nie sam wiek źródła. |
+| S3 | Nazwa pojęcia jest wspólna, lecz definicje różne. | Ustal znaczenia przed syntezą. |
+| S4 | Uczeń odtworzył stanowisko, ale ma uzasadnione zastrzeżenie. | Oceń jakość rekonstrukcji i argumentu. |
+| S5 | Nowy wniosek zawiera przesłankę spoza obu tekstów. | Jawnie wskaż dodane założenie. |
+| S6 | Oba źródła zostały przytoczone bez lokalizacji fragmentu. | Poproś o oznaczenia pozwalające odtworzyć odczyt. |
+
+**Warsztat:** przygotuj dwukolumnową notatkę z jedną tezą z nr 85 i własnym pytaniem krytycznym. Wskaż, czy pytanie dotyczy znaczenia, przesłanki, czy wynikania. Wybierz potem drugą kartę, uzupełnij źródło i sprawdź, czy korekta pozostawia pierwotny problem czy zmienia temat. H5P pozostaje powiązany; przejścia lekcji i ocena Moodle niezmienione.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa Theologiae I, q. 1, a. 8. [Tekst źródłowy w przekładzie angielskim](https://www.newadvent.org/summa/1001.htm).
@@ -221,5 +236,7 @@ W *Fides et ratio* nr 84 [7] Jan Paweł II uznaje znaczenie badań nad językiem
 6. OpenStax. [Contemporary Mathematics §2.7, Logical Arguments](https://openstax.org/books/contemporary-mathematics/pages/2-7-logical-arguments), EN; matematyczny materiał pomocniczy, odczyt 28.12.2026, odsyłacz bez reprodukcji.
 
 7. Jan Paweł II. *Fides et ratio*, nr 84. [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), odczyt 30.12.2026. Parafraza autorska.
+
+8. Jan Paweł II. *Fides et ratio*, nr 85–86. [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html). Odczyt 30.12.2026; parafraza autorska.
 
 Zadania, diagram i grafiki H5P autorskie. Źródła sprawdzone 24–26.12.2026. Niezależna recenzja filozoficzno-teologiczna, sprawdzenie renderu i konfiguracja Moodle Lesson pozostają otwarte.
