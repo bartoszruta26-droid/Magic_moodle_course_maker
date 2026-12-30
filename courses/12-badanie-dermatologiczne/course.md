@@ -250,6 +250,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 10.2.2. Fluorescencja
 - 10.2.3. Artefakty
 
+[Teoria](modul-10/10-02/rozdzial.md)
+
 ### 10.3. Dermatoskopia
 
 - 10.3.1. Tryby oświetlenia
