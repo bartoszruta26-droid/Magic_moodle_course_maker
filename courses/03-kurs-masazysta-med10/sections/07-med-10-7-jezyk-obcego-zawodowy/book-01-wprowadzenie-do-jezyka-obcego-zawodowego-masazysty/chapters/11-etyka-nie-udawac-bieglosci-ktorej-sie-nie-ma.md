@@ -87,6 +87,22 @@ Lie i wsp. [5] badali 58 studentów programu kształcenia physician assistants w
 
 **Warsztat:** przygotuj fikcyjne trzy oceny tej samej wypowiedzi organizacyjnej. Zapisz opis zachowania i obszar do dalszej nauki, bez rankingowania uczestników. Różnica 3,8 − 2,5 = 1,3 dotyczy średnich wyników w konkretnej skali badawczej, nie liczby błędów tłumaczenia ani procentu trafności. H5P pozostaje powiązany.
 
+## Pracownia IV. Wybór materiału do nauki a deklarowana biegłość
+
+Ortega i wsp. [6] przeanalizowali zasoby internetowe do nauczania medycznego języka hiszpańskiego. Z 465 zidentyfikowanych zasobów 127 poddano dalszej selekcji i osiem szczegółowej ocenie interdyscyplinarnej. Żaden z tych ośmiu zasobów nie spełniał wszystkich analizowanych kryteriów kompetencji lub elementów kulturowych, a tylko jeden był odpowiedni dla kompetencji samooceny. Wynik dotyczy ustalonego korpusu zasobów oraz kryteriów tego projektu, nie wszystkich materiałów językowych lub poziomów biegłości. Nie utożsamiamy korzystania z aplikacji z potwierdzeniem zdolności prowadzenia rozmowy zawodowej.
+
+| Karta | Zwrot PL/EN | Wniosek |
+|---|---|---|
+| S. „Ten materiał zawiera słownictwo”. | This resource includes vocabulary. | To nie dowód sprawności konwersacyjnej. |
+| T. „Nie sprawdzono mojej wymowy”. | My pronunciation has not been assessed. | Zaznacz zakres oceny. |
+| U. „Potrzebuję ćwiczeń z rozmowy”. | I need conversation practice. | Wskaż realną potrzebę kształcenia. |
+| V. „Źródło nie podaje kryteriów oceny”. | The resource does not state its assessment criteria. | Zachowaj status niewiadomy. |
+| W. „Potrafię przeczytać tekst, ale nie zawsze rozumiem mowę”. | I can read the text, but I do not always understand spoken language. | Rozdziel umiejętności. |
+| X. „Potrzebuję wsparcia wykwalifikowanego tłumacza”. | I need support from a qualified interpreter. | Nie zastępuj kompetencji zgadywaniem. |
+
+**Warsztat:** sporządź kryteria doboru trzech fikcyjnych materiałów: autor i cel, rozmowa, informacja zwrotna, dostępność oraz kultura komunikacji. Oblicz 8/127 ≈ 6,3%; to udział zasobów wybranych spośród dalej sprawdzanych, nie odsetek uczniów osiągających biegłość. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. *Should I call an interpreter? How do physicians with second language skills decide?* [PubMed 23728026](https://pubmed.ncbi.nlm.nih.gov/23728026/). Badanie jakościowe; dostęp publiczny do opisu.
@@ -96,6 +112,8 @@ Lie i wsp. [5] badali 58 studentów programu kształcenia physician assistants w
 4. Diamond LC i wsp. Reliability and Validity of Patient Ratings and Clinician Self-Report in the Assessment of Clinician Non-English Language Skills. J Gen Intern Med. 2026;41(11):3095–3101. [PMID 41975032](https://pubmed.ncbi.nlm.nih.gov/41975032/), DOI 10.1007/s11606-026-10399-2. EN, abstrakt odczytano 30.12.2026.
 
 5. Lie DA, Forest CP, Richter-Lagha R. Evaluating Medical Spanish Proficiency: A Comparison of Physician Assistant Student Self-Assessment to Standardized Patient and Expert Faculty Member Ratings. J Physician Assist Educ. 2018;29(3):162–166. [PMID 30086122](https://pubmed.ncbi.nlm.nih.gov/30086122/), DOI 10.1097/JPA.0000000000000211. EN, abstrakt odczytano 30.12.2026.
+
+6. Ortega P, Hardin K, Pérez-Cordón C i wsp. An Overview of Online Resources for Medical Spanish Education for Effective Communication with Spanish-Speaking Patients. Teach Learn Med. 2022;34(5):481–493. [PMID 34514918](https://pubmed.ncbi.nlm.nih.gov/34514918/), doi:10.1080/10401334.2021.1959335. EN, abstrakt odczytano 30.12.2026.
 
 Źródła odsyłaczowe, bez kopiowania cudzych grafik. Docelowo 2500–3500 słów, przynajmniej połowa praktyczna. Kurs prywatny nie zastępuje kwalifikacji państwowej ani certyfikacji językowej.
 
