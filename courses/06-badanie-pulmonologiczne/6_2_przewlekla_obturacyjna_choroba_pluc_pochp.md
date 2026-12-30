@@ -101,6 +101,21 @@ Przegląd systematyczny badań w podstawowej opiece zdrowotnej [5] rozpatrywał 
 
 **Ćwiczenie:** w modelowych 20 kartach z wcześniejszym wpisem 12 zawiera raport z odnotowaną obturacją, pięć nie zawiera jej w raporcie, trzy nie mają dostępnego raportu. Udział udokumentowanych potwierdzeń w całym zbiorze to 60%, a wśród 17 kart z raportem około 70,6%. Nie łącz kategorii „brak raportu” i „brak odnotowanej obturacji”. Przygotuj notatkę obejmującą oba mianowniki i potrzebę profesjonalnej weryfikacji.
 
+## 7. Pracownia wielokrotnej klasyfikacji źródeł błędu
+
+Hangaard i wsp. [6] w przeglądzie zakresowym 73 publikacji porządkowali potencjalne przyczyny nieprawidłowego rozpoznawania POChP. Wśród kategorii znalazły się progi definicyjne (36 publikacji), problemy w podstawowej opiece (15), błędy spirometryczne (13), diagnostyka różnicowa (10) i czynniki związane z pacjentem (8). Suma tych liczebności jest większa niż liczba publikacji. Nie można zinterpretować ich jako rozłącznych odsetków przypadków błędnego rozpoznania ani jako aktualnego rankingu ryzyka dla konkretnego chorego. Przegląd z 2017 r. nie zastępuje aktualnych kryteriów GOLD.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PC7 | Liczby publikacji nazwano liczbą nieprawidłowo rozpoznanych pacjentów. | Jednostką jest publikacja, nie pacjent. |
+| PC8 | Wszystkie kategorie zsumowano do 100% bez sprawdzenia zakresu. | Kategorie nie tworzą prostego podziału rozłącznego. |
+| PC9 | Raport bez danych o jakości zestawiono z ocenionym raportem. | Zapisz różnicę w dostępności metadanych. |
+| PC10 | Objawy przypisano jednemu rozpoznaniu wyłącznie na podstawie starego wpisu. | Ustal źródło i czas wpisu; wskaż potrzebę oceny klinicznej. |
+| PC11 | Próg z dawnej publikacji wstawiono bez daty do aktualnej instrukcji. | Sprawdź najnowszą wersję i zakres kryterium. |
+| PC12 | Fikcyjna karta została użyta jako rzeczywista kwalifikacja do leczenia. | To wyłącznie ćwiczenie; decyzje należą do właściwego zespołu. |
+
+**Warsztat:** porównaj 36+15+13+10+8=82 z 73 publikacjami. Różnica dziewięciu nie oznacza dziewięciu błędnie rozpoznanych osób. W fikcyjnym rejestrze 12 dokumentów, w którym pięć ma brak oceny jakości, cztery niejasny etap badania, a trzy oba braki, co najmniej jeden z tych braków występuje w sześciu dokumentach (50%). Opracuj zwięzły komunikat z mianownikiem i ograniczeniem; nie wnioskuj o faktycznej częstości POChP.
+
 ### Interaktywna pracownia H5P
 
 [POChP — cztery pola opisu raportu](h5p/06_02_cztery_pola_opisu_pochp.h5p): klikalna infografika, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty PC1–PC6. Pakiet content-only wymaga odpowiednich bibliotek; import, renderowanie, dostępność oraz niezależna recenzja pozostają otwarte.
@@ -114,4 +129,6 @@ Przegląd systematyczny badań w podstawowej opiece zdrowotnej [5] rozpatrywał 
 
 5. Undiagnosed and 'overdiagnosed' COPD using postbronchodilator spirometry in primary healthcare settings: a systematic review and meta-analysis. [PMID 37130651](https://pubmed.ncbi.nlm.nih.gov/37130651/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia i grafika syntetyczne.
 
-Źródła sprawdzono 24.12.2026. Wymagane pozostają niezależna recenzja pulmonologiczna i próba importu Moodle.
+6. Hangaard S, Helle T, Nielsen C, Hejlesen OK. Causes of misdiagnosis of chronic obstructive pulmonary disease: A systematic scoping review. Respir Med. 2017;129:63–84. [PMID 28732838](https://pubmed.ncbi.nlm.nih.gov/28732838/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
+Źródła pierwotnego opracowania sprawdzono 24.12.2026, uzupełnienia 30.12.2026. Wymagane pozostają niezależna recenzja pulmonologiczna i próba importu Moodle.
