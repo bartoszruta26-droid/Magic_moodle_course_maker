@@ -47,6 +47,21 @@ W plikach lekcji istnieją trzy odrębne ścieżki treści: pogłębienie, wyja�
 
 W dokumentacji próbnego importu sprawdź osobno informację zwrotną H5P i przejścia stron Lesson. Zgodnie z [MoodleDocs 5.3](https://docs.moodle.org/503/en/Lesson_module) przejścia zależą od ustawień aktywności, a nie od samego tekstu. Nie zmieniono ocen ani nawigacji.
 
+## Pracownia przed wyborem ścieżki: prawdziwość, zakres i prywatność
+
+Przed sformułowaniem odpowiedzi oddziel dwa pytania: czy informację można uzasadnić oraz czy należy ją przekazać określonemu odbiorcy. KKK 2488–2489 zwraca uwagę na ochronę prywatności, bezpieczeństwo osób oraz dobro wspólne. Prawdziwość informacji nie oznacza sama w sobie dowolnego prawa do jej rozpowszechniania. W ćwiczeniu nie rozpatrujemy autentycznych spraw ani danych uczestników; nie ograniczamy dostępu do właściwej pomocy. W sytuacji faktycznego zagrożenia nie należy czekać na rozstrzygnięcie zadania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| P1 | Zdjęcie fikcyjnego dokumentu jest dostępne w sieci. | Sprawdź źródło i odrębnie zakres udostępnienia. |
+| P2 | Brak potwierdzenia nazwano potwierdzeniem nieprawdy. | Zachowaj status niewiadomy. |
+| P3 | Opis zawiera prawdziwą, ale zbędną prywatną informację. | Nie rozpowszechniaj jej bez właściwej podstawy. |
+| P4 | Dwie wersje ogłoszenia mają różne daty. | Sprawdź aktualność i zakres, nie zgaduj. |
+| P5 | Własną opinię przedstawiono jako cytat z dokumentu. | Rozdziel parafrazę, interpretację i cytat. |
+| P6 | Zgłoszenie realnego zagrożenia ma być zablokowane przez zadanie. | Pierwszeństwo właściwej ochrony i pomocy. |
+
+Przygotuj jednozdaniowy komunikat dla fikcyjnej grupy, który przekazuje zweryfikowaną informację organizacyjną, ale nie ujawnia danych osobowych. Następnie wybierz ścieżkę lekcji. Oceniany jest sposób uzasadnienia, nie moralność uczestnika. Źródło: [KKK 2488–2489](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), EN, odczyt 30.12.2026. Parafraza autorska; H5P i konfiguracja bez zmian.
+
 ## Gotowy na początek?
 
 Prawda jest fundamentem, na którym budujemy nasze relacje z Bogiem i innymi ludźmi. Zrozumienie jej natury pomoże Ci lepiej odnaleźć się w świecie pełnym różnych opinii i przekonań.
