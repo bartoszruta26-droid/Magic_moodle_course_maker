@@ -1803,3 +1803,22 @@ Dokumentacja jest także wyrazem szacunku dla pacjenta: powinna być rzetelna, z
 - ujawnianie danych w celach dydaktycznych bez właściwych zabezpieczeń.
 
 **Koniec rozdziału 2.11.**
+
+## 28. Pracownia kontroli aktualności informacji w dokumentacji cyfrowej
+
+W badaniu przekrojowym z australijskiego szpitala [17] włączono 128 pacjentów oddziałów internistycznych; dla 97 dostępne były wpisy z obchodów z dwóch kolejnych dni. W ośmiu z tych 97 zapisów stwierdzono nieaktualną informację powieloną z poprzedniej wersji. Wszystkie osiem dotyczyło listy problemów. Nie oznacza to, że każdy fragment powtórzonego tekstu jest błędem ani że 8,3% wszystkich dokumentów medycznych zawiera błąd. Podobieństwo tekstu może wskazać potrzeby przeglądu, ale nie rozstrzyga o prawdziwości treści.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| DE1 | W nowej notatce znalazł się dawny wynik bez daty. | Zachowaj źródło i czas pomiaru, oznacz aktualność. |
+| DE2 | Powtórzone zdanie uznano automatycznie za błąd. | Sprawdź treść i dokumenty odniesienia. |
+| DE3 | Dwa nieidentyczne wpisy uznano za zawsze poprawne. | Różnica tekstu nie potwierdza prawdziwości. |
+| DE4 | 97 wpisów przypisano wszystkim 128 pacjentom. | Wskaż ograniczenie dostępności kolejnych wpisów. |
+| DE5 | Zmianę listy problemów wpisano bez źródła. | Zapisz wersję i podstawę korekty. |
+| DE6 | Uzupełnianie dokumentacji odracza pilną pomoc. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** oblicz 8/97 ≈ 8,25%, czyli 8,3% w przybliżeniu; nie stosuj jako oszacowania częstości w innych ośrodkach. W dwóch fikcyjnych zapisach rozdziel dane historyczne od nowych. Przygotuj tabelę czterech pól: źródło, czas, wersja, status. Nie edytuj rzeczywistych dokumentów ani nie zmieniaj decyzji medycznych.
+
+[Interaktywny H5P](h5p/02_11_cztery_pola_dokumentacji_endokrynologicznej.h5p) — cztery hotspoty, cztery wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela DE1–DE6. Pakiet content-only wymaga bibliotek z manifestu, weryfikacji importu, renderowania oraz dostępności w Moodle. Niezależna recenzja kliniczna i prawna otwarta.
+
+17. Copying in medical documentation: developing an evidence-based approach. Internal Medicine Journal. 2025;55:84–88. [PMID 39606941](https://pubmed.ncbi.nlm.nih.gov/39606941/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC11736092/), DOI 10.1111/imj.16590. EN, abstrakt i wyniki odczytano 30.12.2026.
