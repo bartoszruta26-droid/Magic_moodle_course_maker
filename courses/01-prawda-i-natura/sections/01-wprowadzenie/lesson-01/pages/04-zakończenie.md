@@ -72,6 +72,21 @@ W [KKK 2493–2497](https://www.vatican.va/content/catechism/en/part_three/secti
 
 **Warsztat:** przygotuj fikcyjną wiadomość o aktualizacji planu spotkań, jej nagłówek i krótką metrykę źródła. W drugiej wersji sprostuj jedną rozbieżność bez powiększania grona odbiorców. Oceń zgodność treści, uczciwość zakresu oraz szacunek. Nie zmieniamy konfiguracji lekcji, a dotychczasowe H5P pozostaje powiązane.
 
+## Pracownia końcowa IV. Sprostowanie i proporcjonalna naprawa
+
+[KKK 2487](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html) ujmuje naprawę naruszenia prawdy i sprawiedliwości jako obowiązek moralny, który nie znika automatycznie po przebaczeniu. W codziennej komunikacji oznacza to nie tylko poprawienie treści, ale także rozpoznanie, kto mógł otrzymać błędną informację i czego potrzebuje, by ją skorygować. Nie każda pomyłka jest kłamstwem; nie przypisuj intencji bez dowodu. Naprawa nie powinna polegać na powiększaniu szkody przez rozpowszechnianie niepotrzebnych danych.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| Z19 | Błędna informacja została poprawiona tylko w prywatnym szkicu. | Ustal, czy została wcześniej przekazana odbiorcom. |
+| Z20 | Pomyłkę automatycznie nazwano celowym oszustwem. | Oddziel fakt i ocenę intencji. |
+| Z21 | Sprostowanie zawiera nowe, niezwiązane dane osobowe. | Ogranicz jego treść do potrzeb wyjaśnienia. |
+| Z22 | Zapowiedź naprawy nazwano jej zakończeniem. | Zachowaj status wykonania. |
+| Z23 | Uznano, że przeprosiny wystarczają bez sprawdzenia szkody. | Rozważ proporcjonalne działanie naprawcze. |
+| Z24 | Wymuszono publiczną deklarację sumienia. | Oceniaj modelowy tekst, nie przekonania uczestnika. |
+
+**Warsztat:** opracuj sprostowanie fikcyjnego komunikatu, w którym podano nieprawidłową datę. Wskaż pierwotny zakres odbiorców, treść korekty i status potwierdzenia jej odbioru. Nie wysyłaj wiadomości ani nie ujawniaj rzeczywistych danych. Konfiguracja ocen i H5P pozostaje bez zmian. Źródło EN, odczyt 30.12.2026.
+
 Po zakończeniu użyj przewidzianego w lekcji przycisku kończącego. Samo odczytanie tej strony nie potwierdza uzyskania oceny, ukończenia kursu ani przyznania ECTS. Właściwe warunki poda organizator po weryfikacji konfiguracji.
 
 Źródła odczytano 27–30.12.2026, EN/ES; linki bez reprodukcji.
