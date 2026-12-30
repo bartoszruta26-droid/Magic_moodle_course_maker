@@ -90,6 +90,21 @@ W jakościowym badaniu obserwacyjnym [4] analizowano 113 interakcji pacjentów i
 
 Przygotuj dwie wersje fikcyjnego formularza: sztywna lista i lista z miejscem na swobodną relację. Porównaj je na podstawie tej samej syntetycznej wypowiedzi. Zapisz, które informacje zostały zachowane, które wymagają doprecyzowania i czy któraś wersja narzuca interpretację. Nie przeprowadzaj badania klinicznego ani nagrań. H5P pozostaje powiązany.
 
+## 8. Pracownia G. Zrozumiałość języka i odrębne miary komunikacji
+
+Van der Scheer-Horst i wsp. [5] przeprowadzili badanie mieszane, w którym po rozmowach grupowych zidentyfikowano cztery rodzaje komunikacji: wyjaśnianie terminów, podsumowywanie narracji, sprawdzanie zrozumienia i teach-back. W 50 nagraniach z podstawowej opieki fizjoterapeutycznej zidentyfikowano 2670 elementów wypowiedzi. Teach-back zaobserwowano w 2% konsultacji, a wyjaśnianie terminologii w 84%. Odsetki dotyczą występowania zachowania komunikacyjnego w konsultacjach, nie odsetka osób rozumiejących całość rozmowy. Autorzy nie wykazali zależności między niższym wykształceniem a stosowaniem tych technik w badanym modelu. Nie wolno oceniać umiejętności osoby na podstawie jej wykształcenia lub pochodzenia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WY19 | 2670 wypowiedzi nazwano 2670 uczestnikami. | Zachowaj jednostkę kodowania. |
+| WY20 | 84% konsultacji z objaśnieniem terminu nazwano 84% osób, które wszystko zrozumiały. | Zachowanie komunikacyjne to odrębny wynik. |
+| WY21 | Brak teach-back uznano za brak jakiegokolwiek wyjaśnienia. | Rozdziel metody i ich statusy. |
+| WY22 | Poziom edukacji uznano za gwarancję zrozumienia. | Nie zastępuj rzeczywistej informacji stereotypem. |
+| WY23 | Badanie komunikacji przypisano skuteczności ćwiczeń ruchowych. | To różne punkty końcowe. |
+| WY24 | Prosty język uznano za konieczność usunięcia ważnych informacji. | Zachowaj precyzję, upraszczaj sformułowanie. |
+
+Na fikcyjnym formularzu zamień dwie trudne instrukcje organizacyjne na jasny język bez zmiany faktów. Recenzent sprawdza poprawność znaczenia i możliwość zadania pytania. Nie badamy uczestników, nie udzielamy instrukcji leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [What matters most to people in musculoskeletal physiotherapy consultations? A qualitative study](https://pubmed.ncbi.nlm.nih.gov/29550697/), PMID 29550697, EN, abstrakt odczytano 29.12.2026.
@@ -98,3 +113,5 @@ Przygotuj dwie wersje fikcyjnego formularza: sztywna lista i lista z miejscem na
 3. Supp G, Schoch W, Baumstark MW, May S. Do patients with low back pain remember physiotherapists' advice? A mixed-methods study on patient-therapist communication. Physiother Res Int. 2020;25(4):e1868. [PMID 32776654](https://pubmed.ncbi.nlm.nih.gov/32776654/), doi:10.1002/pri.1868, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariuszy i zaleceń.
 
 4. The impact of documentation on communication during patient-physiotherapist interactions: A qualitative observational study. [PMID 29384422](https://pubmed.ncbi.nlm.nih.gov/29384422/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji i nagrań.
+
+5. van der Scheer-Horst E i wsp. Limited health literacy in primary care physiotherapy: Does a physiotherapist use techniques to improve communication? Patient Educ Couns. 2023;109:107624. [PMID 36657334](https://pubmed.ncbi.nlm.nih.gov/36657334/), doi:10.1016/j.pec.2023.107624. EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji nagrań.
