@@ -141,6 +141,21 @@ Lorusso i wsp. [8] retrospektywnie analizowali 196 zanonimizowanych raportów CC
 
 **Ćwiczenie:** w fikcyjnych 12 dokumentach 10 ma zgodną etykietę organizacyjną, osiem wszystkie wymagane metadane, siedem oba. Oba: 58,3%; tylko etykieta: trzy; tylko metadane: jedna; żadne: jedna. Oceniana jest kompletność abstrakcyjnych kart, nie trafność medyczna. H5P pozostaje powiązany.
 
+## Pracownia rekonstrukcji obrazu i porównania ocen
+
+W badaniu włoskim [9] obejmującym 160 pacjentów zestawiono obrazy CCTA rekonstruowane dwiema metodami i oceny dwóch czytelników przy użyciu terminologii CAD-RADS. Raportowano bardzo wysoką zgodność kategorii oraz różnice wskaźników jakości obrazu na korzyść jednej z metod rekonstrukcji. Badanie porównawcze w określonym środowisku nie dowodzi jednak zamienności wszystkich urządzeń i oprogramowania ani samodzielnej trafności klinicznej każdej etykiety. Odróżniamy jakość obrazu, zgodność oceniających i niezależną walidację rozpoznania. Nie interpretujemy obrazów pacjentów ani nie dobieramy parametrów badań.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TK43 | Dwie rekonstrukcje nazwano dwiema odrębnymi grupami. | Sprawdź sposób parowania danych. |
+| TK44 | Wysoki stosunek sygnału do szumu uznano za potwierdzenie rozpoznania. | Oddziel jakość techniczną od trafności. |
+| TK45 | Zgodność kategorii utożsamiono z zgodnością wszystkich szczegółów. | Zachowaj zakres analizy. |
+| TK46 | Wersję algorytmu pominięto przy porównaniu. | Ustal metrykę metody. |
+| TK47 | Grupowy wynik z jednego ośrodka przypisano każdemu urządzeniu. | Ogranicz uogólnienie. |
+| TK48 | Brak obrazu uznano za prawidłowy obraz. | Oznacz brak danych. |
+
+**Ćwiczenie:** w 12 fikcyjnych parach dokumentów osiem ma zgodną etykietę organizacyjną, a 10 porównywalną metrykę, siedem oba. Oba: 58,3%; tylko etykieta: jedna; tylko metryka: trzy; żadne: jedna. Dane uczą rozróżniania kompletności i zgodności. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. SCCT, ACC, ACR, NASCI. CAD-RADS 2.0, konsensus 2022. [PMID 36436841](https://pubmed.ncbi.nlm.nih.gov/36436841/), EN, odczyt 30.12.2026.
@@ -156,5 +171,7 @@ Lorusso i wsp. [8] retrospektywnie analizowali 196 zanonimizowanych raportów CC
 7. Abdel Razek AAK, Elrakhawy MM, Yossof MM, Nageb HM. Inter-observer agreement of the Coronary Artery Disease Reporting and Data System (CAD-RADS) in patients with stable chest pain. Pol J Radiol. 2018;83:e151–e159. [PMID 30038693](https://pubmed.ncbi.nlm.nih.gov/30038693/), DOI 10.5114/pjr.2018.75641. EN, abstrakt odczytano 30.12.2026; badanie wcześniejszej wersji systemu.
 
 8. Lorusso G, Ruscino G, Spitaleri A i wsp. Comparative evaluation of large language models for generating CAD-RADS 2.0-compliant diagnostic conclusions in cardiac CT reports. Insights Imaging. 2026;17:112. [PMID 42018072](https://pubmed.ncbi.nlm.nih.gov/42018072/), [pełny tekst](https://link.springer.com/article/10.1186/s13244-026-02285-6), DOI 10.1186/s13244-026-02285-6. EN, abstrakt i opis powtarzalności odczytano 30.12.2026. CC BY 4.0; odsyłacz, nie reprodukcja rycin.
+
+9. Inter-observer agreement and image quality of model-based algorithm applied to the Coronary Artery Disease-Reporting and Data System score. [PMID 36399289](https://pubmed.ncbi.nlm.nih.gov/36399289/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne. Recenzja kliniczna otwarta.
 
 Cel 2500–3500 słów praktyki; niezależna recenzja kliniczna i Moodle otwarte. Odsyłacze bez reprodukcji tabel konsensusu.
