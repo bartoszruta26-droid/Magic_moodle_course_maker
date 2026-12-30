@@ -138,6 +138,21 @@ Anaba i Sani [7] przeprowadziły przekrojowe badanie 401 kobiet w Nigerii. Poró
 
 **Ćwiczenie:** dwie modelowe figury o powierzchni 2 i 4 umownych jednostek zawierają odpowiednio 10 i 20 znaczników. W obu gęstość wynosi 5 na jednostkę powierzchni. Równa gęstość nie przesądza o geometrii znaczników. Dane nie przedstawiają włosów ani wartości klinicznych. H5P pozostaje powiązany.
 
+## 11. Stacja I — kategorie nasilenia a obserwacja podłużna
+
+W przekrojowym badaniu przeprowadzonym w Bangalore [8] uczestniczyło 90 dorosłych kobiet spełniających określone kryteria łysienia typu żeńskiego. Autorzy porównali parametry obrazu w okolicy czołowej i potylicznej pomiędzy kategoriami nasilenia. Wykazano związki wyższej kategorii z mniejszą gęstością i średnią średnicą włosów. Wyniki nie odtwarzają jednak kolejnych etapów u jednej osoby; do takich wniosków potrzebne są dane podłużne. Zależność grupowa nie stanowi też samodzielnego kryterium klinicznego. W ćwiczeniu nie wykonuje się trichoskopii ani analizy obrazów osób, a liczby przedstawiają umowne cechy figur.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SG43 | Trzy kategorie nasilenia uznano za trzy wizyty tej samej osoby. | Odróżnij grupy przekrojowe od pomiarów w czasie. |
+| SG44 | Kryterium włączenia połączono z wynikiem walidacji diagnostycznej. | Ustal sposób doboru. |
+| SG45 | Wynik z przodu głowy zastąpił wynik z tyłu. | Zapisz lokalizację odrębnie. |
+| SG46 | Dwie cechy zapisano w jednej jednostce. | Wskaż obie definicje. |
+| SG47 | Wartość p uznano za miarę wielkości zmiany. | Rozdziel dowody statystyczne i wielkość efektu. |
+| SG48 | Karta ma być uzupełniona zdjęciem uczestnika. | Użyj abstrakcyjnych figur. |
+
+**Ćwiczenie:** trzy niezależne fikcyjne grupy mają średnie 8, 6 i 4. Różnica pomiędzy skrajnymi średnimi to 4 jednostki. Nie wynika z niej tempo zmian żadnego obiektu. W razie braku porównywalnego pomiaru oznacz niewiadomą. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Comparison Between Trichoscopic and Histopathological Evaluations of Hair Parameters. [PMID 35592733](https://pubmed.ncbi.nlm.nih.gov/35592733/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; przykłady i grafiki fikcyjne. Recenzja kliniczna otwarta.
@@ -153,3 +168,5 @@ Anaba i Sani [7] przeprowadziły przekrojowe badanie 401 kobiet w Nigerii. Poró
 6. Birch MP, Messenger JF, Messenger AG. Hair density, hair diameter and the prevalence of female pattern hair loss. Br J Dermatol. 2001;144(2):297–304. [PMID 11251562](https://pubmed.ncbi.nlm.nih.gov/11251562/), DOI 10.1046/j.1365-2133.2001.04018.x. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 7. Anaba EL, Sani H. A Comparative Cross-Sectional Study of Hair Density and Hair Shaft Diameter of Different Severities of Anterior Scalp Marginal Traction Alopecia in Women. Skin Appendage Disord. 2025;11(3):207–214. [PMID 40475102](https://pubmed.ncbi.nlm.nih.gov/40475102/), DOI 10.1159/000543221. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. [A Clinico-Trichoscopic Analysis of Hair Density and Diameter Variability in Relation to Severity Grading of Female Pattern Hair Loss](https://pubmed.ncbi.nlm.nih.gov/36404884/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja otwarta.
