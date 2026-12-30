@@ -176,6 +176,21 @@ Katz i wsp. [9] analizowali przeszkody w uczestnictwie w rehabilitacji kardiolog
 68/103≈66,0%; 96/103≈93,2%. Różnica kompletności obu ocen nie mówi, które osoby odpowiedziały na oba pytania. Przygotuj fikcyjną kartę z deklarowaną potrzebą, barierą, uzgodnioną formą kontaktu i niepotwierdzonymi informacjami. Nie żądaj danych o sytuacji materialnej uczestników zajęć. H5P pozostaje powiązany.
 
 
+## 14. Stacja L. Ukończenie programu jako odrębny punkt końcowy
+
+Gaalema i wsp. [10] opisali wyniki badania randomizowanego, którego końcowa analiza objęła 192 osoby w czterech ramionach (NCT03759873). Wykorzystano próg ukończenia przynajmniej 30 sesji jako operacyjną definicję uczestnictwa. Osiągnęło go odpowiednio 4/36, 13/51, 22/53 i 32/52 uczestników. Raport dotyczy powiązanego badania omówionego w stacji K; nie traktujemy publikacji jako niezależnych kohort ani nie sumujemy uczestników. Ukończenie sesji jest innym punktem końcowym niż wynik zdrowotny, a użyty próg nie stanowi uniwersalnej instrukcji rehabilitacji. Nie projektujemy zachęt finansowych dla rzeczywistych pacjentów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WS55 | 30 sesji oznacza wszystkie świadczenia każdego programu. | To definicja przyjęta w konkretnym projekcie. |
+| WS56 | 192 osoby dodano do 103 z poprzedniej publikacji. | Sprawdź nakładanie próby; nie sumuj automatycznie. |
+| WS57 | Ukończenie programu nazwano wyleczeniem. | Rozdziel uczestnictwo i rezultat zdrowotny. |
+| WS58 | Wartość ilorazu szans potraktowano jako różnicę punktów procentowych. | Są to odmienne miary. |
+| WS59 | Rozwiązanie z innego systemu finansowania uznano za powszechnie dostępne. | Sprawdź lokalne warunki organizacyjne. |
+| WS60 | Brak uczestnictwa opisano jako świadomy wybór bez ustalenia barier. | Nie przypisuj intencji. |
+
+**Ćwiczenie:** 4/36 ≈ 11,1%; 32/52 ≈ 61,5%; różnica opisowa około 50,4 punktu procentowego. To udział osiągnięcia przyjętego punktu końcowego, nie indywidualna prognoza zdrowia. Przygotuj metrykę źródła, definicji, mianowników i ograniczeń. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [The evaluation of a brief motivational intervention to promote intention to participate in cardiac rehabilitation: A randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/30017536/), PMID 30017536, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji scenariuszy badania; ćwiczenia i grafika autorskie. Recenzja i Moodle otwarte.
@@ -195,3 +210,5 @@ Katz i wsp. [9] analizowali przeszkody w uczestnictwie w rehabilitacji kardiolog
 8. Koenders N, van Oorsouw R, Conijn D i wsp. Patient needs regarding cardiac rehabilitation: a systematic review and meta-ethnographic synthesis. J Am Heart Assoc. 2025;14(18):e040588. [PMID 40932109](https://pubmed.ncbi.nlm.nih.gov/40932109/), doi:10.1161/JAHA.124.040588. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 9. Katz BR, Khadanga S, Yant B i wsp. Barriers to cardiac rehabilitation participation faced by patients of lower socioeconomic status. J Cardiopulm Rehabil Prev. 2025;45(5):377–383. [PMID 40526404](https://pubmed.ncbi.nlm.nih.gov/40526404/), doi:10.1097/HCR.0000000000000967. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+10. Gaalema DE i wsp. Improving Cardiac Rehabilitation Adherence in Patients With Lower Socioeconomic Status: A Randomized Clinical Trial. JAMA Intern Med. 2024;184(9):1095–1104. [PMID 39037811](https://pubmed.ncbi.nlm.nih.gov/39037811/), DOI 10.1001/jamainternmed.2024.3338. EN, abstrakt odczytano 30.12.2026.
