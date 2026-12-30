@@ -242,6 +242,21 @@ W nr 84 encykliki [Fides et ratio](https://www.vatican.va/content/john-paul-ii/p
 
 Wybierz jedno pojęcie z fikcyjnego sporu i zapisz jego znaczenie w obu wypowiedziach. Określ, czy strony spierają się o słowa, o fakty, czy o możliwość uzasadnienia określonej tezy. Następnie zaproponuj neutralne pytanie, które pozwoli odróżnić te warianty. Nie oceniaj przekonań uczestników. Odsyłacz PL i [wersja EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), nr 84, sprawdzone 30.12.2026. H5P pozostaje powiązany.
 
+## Pracownia K — spójność pojęć i kontekst historyczny
+
+Jan Paweł II w *Fides et ratio* 86–87 rozważa ryzyko wynikające z łączenia pojęć zaczerpniętych z różnych tradycji bez uwzględnienia ich wzajemnej spójności i pierwotnego kontekstu. Odróżnia również uznanie historycznego uwarunkowania sformułowania od przekonania, że sama jego historyczna lokalizacja rozstrzyga o prawdzie. Nie oznacza to zakazu porównania różnych filozofii. Przeciwnie, porównanie wymaga ustalenia znaczeń, przesłanek i przedmiotu twierdzenia, zanim użyje się pojęcia w nowej argumentacji. Należy odróżnić ustawienie problemu przez dokument od samodzielnego uzasadnienia filozoficznego.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| K1 | Ten sam termin w dwóch tradycjach uznano za identyczny. | Sprawdź definicję i kontekst. |
+| K2 | Wnioski połączono bez przesłanek. | Odtwórz oba argumenty. |
+| K3 | Starszy tekst uznano z góry za fałszywy. | Oceń twierdzenie i racje, nie wyłącznie datę. |
+| K4 | Zbliżone przekłady uznano za gwarancję spójności pojęciowej. | Wróć do właściwych miejsc źródłowych. |
+| K5 | Krytykę metody przypisano całej osobie. | Rozdziel analizę i ocenę godności. |
+| K6 | Uczestnika nakłaniano do deklaracji wiary. | Oceniaj argument, szanuj wolność sumienia. |
+
+**Warsztat:** wybierz dwa fikcyjne opisy tego samego pojęcia i zaznacz trzy pola: definicja, przesłanki, granica wnioskowania. Jeżeli nie da się połączyć argumentów bez dodatkowego założenia, opisz je jasno. Porównaj [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) oraz [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), nr 86–87, odczyt 30.12.2026. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Thomas de Aquino. *Summa contra Gentiles*. Liber I, cap. 3–9. [Corpus Thomisticum, tekst łaciński](https://www.corpusthomisticum.org/scg1001.html).
