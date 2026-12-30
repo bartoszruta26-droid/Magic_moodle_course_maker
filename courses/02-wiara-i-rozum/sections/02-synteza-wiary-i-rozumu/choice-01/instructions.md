@@ -243,6 +243,21 @@ W *Fides et ratio*, nr 31–32 [13], Jan Paweł II opisuje ludzkie poznanie jako
 
 **Warsztat:** przygotuj pytanie o źródło twierdzenia i drugie o sens użytego pojęcia. Napisz dwa neutralne streszczenia odmiennych stanowisk oraz jedną wspólną niewiadomą. Oceniana jest wierność argumentom, nie wybór światopoglądu. Konfiguracja Choice i istniejące H5P pozostają bez zmian.
 
+## Pracownia języka i zakresu interpretacji
+
+W *Fides et ratio* 83–84 [15] Jan Paweł II podejmuje kwestię metafizycznego wymiaru poznania oraz możliwości wyrażenia prawdy w języku. Nie oznacza to zniesienia odrębności między pomiarem, jego interpretacją i twierdzeniem metafizycznym. Dobre pytanie na początku dyskusji powinno ustalić znaczenie użytego słowa: np. czy „przyczyna” jest pojęciem modelu fizycznego, określeniem zależności metafizycznej czy potocznym wyjaśnieniem zdarzenia. Wybór sposobu sformułowania pytania nie świadczy automatycznie o przekonaniach uczestnika.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| JI1 | Dwóch autorów używa słowa „początek” w różnych sensach. | Ustalić definicje przed porównaniem. |
+| JI2 | Metaforę nazwano wynikiem pomiaru. | Rozdziel funkcje językowe. |
+| JI3 | Stwierdzenie o przyczynowości uznano za opis chronologii. | Sprawdź rodzaj zależności. |
+| JI4 | Każde tłumaczenie nazwano dosłownym cytatem. | Wskaż język, wydanie i parafrazę. |
+| JI5 | Autor nie rozstrzyga kwestii, lecz czytelnik dopisuje mu wniosek. | Oznacz granicę interpretacji. |
+| JI6 | Głosowanie uczestników uznano za test wiary. | Oceniaj analizę argumentu, nie przekonania. |
+
+**Warsztat:** przygotuj dwa zdania posługujące się pojęciem „wyjaśnienie” w różnych znaczeniach. Zredaguj pytanie doprecyzowujące, które nie przemyca odpowiedzi. Porównaj je z opcjami A–E i uzasadnij wybór. Nie zmieniaj konfiguracji aktywności, punktacji ani H5P.
+
 ## Źródła
 
 1. Tomasz z Akwinu. *Summa theologiae*, I, q. 1, a. 1, 8. [Tekst źródłowy w przekładzie angielskim](https://www.newadvent.org/summa/1001.htm).
@@ -266,6 +281,8 @@ W *Fides et ratio*, nr 31–32 [13], Jan Paweł II opisuje ludzkie poznanie jako
 
 13. Jan Paweł II. [Fides et ratio, 31–32](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 1998.
 14. OpenStax. [Introduction to Philosophy, §7.5 Applied Epistemology](https://openstax.org/books/introduction-philosophy/pages/7-5-applied-epistemology), EN. Oba źródła odczytano 30.12.2026. Parafrazy i autorskie ćwiczenia.
+
+15. Jan Paweł II. [Fides et ratio, 83–84](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 1998; por. [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html). Odczyt 30.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 Status: treść do recenzji i wdrożenia; bez deklaracji istniejącej konfiguracji ani importu Moodle.
 
