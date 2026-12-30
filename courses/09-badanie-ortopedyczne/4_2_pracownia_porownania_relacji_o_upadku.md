@@ -51,10 +51,27 @@ W prospektywnym projekcie Stark i wsp. [2] obserwowano przez rok 125 uczestnikó
 
 **Ćwiczenie:** w fikcyjnej grupie 10 osób przez trzy miesiące oczekuje się 30 kart. Otrzymano 27, a wpisów o zdarzeniach jest 12. Kompletność zwrotu to 90%, lecz 12 wpisów nie pozwala obliczyć odsetka osób z upadkiem bez identyfikacji powtórzeń. Nie odtwarzaj urazu. Przygotuj raport z oboma mianownikami i informacją o nieznanym zakresie brakujących kart. H5P pozostaje powiązany.
 
+## Pracownia D — uzupełniające się relacje i identyfikacja powtórzeń
+
+Zieschang i wsp. [3] porównali siedem sposobów rejestrowania upadków w prospektywnym badaniu obserwacyjnym 110 osób z otępieniem. Jako przybliżony standard odniesienia przyjęli sumę zdarzeń zachowującą tylko unikatowe upadki. Połączenie informacji z kalendarza i rozmów telefonicznych pozwalało zidentyfikować 74% zdarzeń i 93% osób z odnotowanym upadkiem względem tego odniesienia. Są to dwa różne mianowniki. Złożony rejestr pozostaje przybliżeniem, nie nieomylnym pomiarem. Różnice pomiędzy relacjami nie upoważniają do podważania godności lub wiarygodności osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| A13 | 74% zdarzeń i 93% osób nazwano sprzecznymi wynikami. | Rozdziel jednostki. |
+| A14 | Dwa wpisy zidentyfikowane jako to samo zdarzenie zsumowano. | Zachowaj źródła, policz unikatowe zdarzenie. |
+| A15 | Brak relacji opiekuna oznaczono jako brak upadku. | Zachowaj niewiadomą. |
+| A16 | Przybliżony standard nazwano nieomylnym. | Uwzględnij ograniczenia metody. |
+| A17 | Modelowy wynik przeniesiono na każdą populację. | Zapisz zakres badania. |
+| A18 | W realnym zagrożeniu oczekuje się na dopasowanie wpisów. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w całkowicie fikcyjnych rejestrach znajduje się osiem i sześć zdarzeń; trzy pary wpisów potwierdzono jako powtórzenia. Łącznie 11 unikatowych zdarzeń w obu źródłach, nie 14. Nie odtwarzaj urazu ani nie badaj uczestników. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Mackenzie L, Byles J, D'Este C. Validation of self-reported fall events in intervention studies. Clin Rehabil. 2006;20(4):331–339. [PMID 16719031](https://pubmed.ncbi.nlm.nih.gov/16719031/), DOI 10.1191/0269215506cr947oa. EN, abstrakt sprawdzony 30.12.2026. Parafraza autorska; dane ćwiczenia fikcyjne.
 
 2. Stark SL, Silianoff TJ, Kim HL, Conte JW, Morris JC. Tailored Calendar Journals to Ascertain Falls Among Older Adults. OTJR. 2015;35(1):53–59. [PMID 25866488](https://pubmed.ncbi.nlm.nih.gov/25866488/), DOI 10.1177/1539449214561764. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne.
+
+3. Zieschang T, Schwenk M, Becker C, Oster P, Hauer K. Feasibility and accuracy of fall reports in persons with dementia: a prospective observational study. Int Psychogeriatr. 2012;24(4):587–598. [PMID 22142666](https://pubmed.ncbi.nlm.nih.gov/22142666/), DOI 10.1017/S1041610211002122. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Cel rozbudowy 2500–3500 słów dla pracowni; niezależna recenzja ortopedyczna i Moodle otwarte.
