@@ -111,6 +111,21 @@ Savage i wsp. [9] opisali pilotaż narzędzia do charakterystyki odcienia skóry
 **Ćwiczenie:** w modelowych 20 kartach dwóch oceniających wpisało zgodny status w 16 kartach, czyli 80%. Bez danych o rzeczywistym stanie i możliwej zgodności przypadkowej nie jest to miara trafności ani współczynnik kappa. Przygotuj krótką metrykę zakresu obserwacji i danych brakujących. H5P pozostaje powiązany.
 
 
+## 9. Pracownia E. Fotografia a informacja kliniczna
+
+Jesada i wsp. [10] porównali oceny 100 fotografii zmian u 69 pacjentów w dwóch szpitalach z ocenami specjalistycznymi dokonywanymi przy łóżku pacjenta. Dla całkowitego wyniku kwestionariusza BWAT współczynnik zgodności kappa był bardzo niski (0,01–0,05), a dla klasyfikacji stopnia odleżyn wynosił 0,39–0,58. Wynik pokazuje ograniczenia samej fotografii w tym badaniu; nie stanowi oceny każdej technologii obrazowania ani instrukcji klasyfikowania ran. W kursie nie interpretujemy obrazów rzeczywistych zmian, nie reprodukujemy narzędzia BWAT i nie wykonujemy zabiegów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SK13 | 100 fotografii opisano jako 100 pacjentów. | Jednostki obrazu i osoby są różne. |
+| SK14 | Wartość kappa 0,58 nazwano 58% poprawnych diagnoz. | Kappa opisuje zgodność skorygowaną o przypadek, nie odsetek trafnych rozpoznań. |
+| SK15 | Na podstawie jednego zdjęcia wykluczono problem niewidoczny na obrazie. | Zachowaj ograniczenia źródła i nie wykluczaj klinicznie. |
+| SK16 | Niedostępną treść zdjęcia zastąpiono przewidywanym opisem. | Oznacz brak wiarygodnej informacji. |
+| SK17 | Zdjęcie z dokumentacji przesłano do publicznego ćwiczenia. | Nie ujawniaj rzeczywistych danych; użyj materiałów syntetycznych. |
+| SK18 | W realnym zagrożeniu oczekuje się na analizę obrazu. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** zestaw fikcyjne metadane 12 obrazów. Dziewięć ma oznaczoną datę, siedem źródło, sześć oba. Oba: 50%; tylko data: trzy; tylko źródło: jedna; żadne: dwie. Oceniana jest kompletność dokumentacji, nie stan skóry ani skuteczność leczenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. American Academy of Dermatology. [Dermatologists' tips for dry skin](https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin).
@@ -124,5 +139,7 @@ Savage i wsp. [9] opisali pilotaż narzędzia do charakterystyki odcienia skóry
 8. Use of Munsell color charts to measure skin tone objectively in nursing home residents at risk for pressure ulcer development. [PMID 27062396](https://pubmed.ncbi.nlm.nih.gov/27062396/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji skali.
 
 9. Savage E, Delmore B, Bass B i wsp. Identification of skin injuries in patients with dark skin tones using a modified Robinson-Ho Skin Type Color Bar: a pilot study. Adv Skin Wound Care. 2026;39(1):23–30. [PMID 41537699](https://pubmed.ncbi.nlm.nih.gov/41537699/), doi:10.1097/ASW.0000000000000387. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+10. Jesada EC i wsp. Staging and defining characteristics of pressure ulcers using photographs by staff nurses in acute care settings. J Wound Ostomy Continence Nurs. 2013;40(2):150–156. [PMID 23466719](https://pubmed.ncbi.nlm.nih.gov/23466719/), DOI 10.1097/WON.0b013e31828093a4. EN, abstrakt odczytano 30.12.2026.
 
 Źródła sprawdzone 24 i 30.12.2026. Diagram, stacje i karty są autorskie. Niezależna recenzja, uzupełnienie całego modułu oraz test importu Moodle pozostają otwarte.
