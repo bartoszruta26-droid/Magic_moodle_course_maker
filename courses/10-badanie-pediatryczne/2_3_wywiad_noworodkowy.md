@@ -159,6 +159,21 @@ Komisarek i wsp. [9] przedstawili pilotażowe badanie przekrojowe przeprowadzone
 
 **Warsztat:** 17/46 ≈ 37,0% uczestników opisało korzystanie z konsultacji specjalistycznej po wypisie. Nie jest to miara nieskuteczności wypisu. Sporządź fikcyjną metrykę: pytanie opiekuna, źródło, status wyjaśnienia i właściwy kontakt. H5P pozostaje powiązany.
 
+## 2.3.11. Pracownia przygotowania rozmowy i dostępności przekazu
+
+Przegląd narracyjny z 2025 r. [10] objął 37 publikacji dotyczących bieżącej komunikacji w neonatologii. Autorzy uporządkowali materiał wokół umiejętności podstawowych, środków wspierających komunikację i sposobów uczenia się tych umiejętności. Wskazali m.in. przygotowanie rozmowy, uwzględnienie pytań rodziców, materiały pisemne i dostosowanie języka. Z zakresu przeglądu wyłączono m.in. komunikację dotyczącą złego rokowania i końca życia. Nie należy więc wykorzystywać jego wyników jako uniwersalnej procedury rozmów w tych szczególnych sytuacjach. Przegląd narracyjny nie pozwala obliczyć wspólnej wielkości efektu wszystkich opisywanych narzędzi.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WN49 | 37 publikacji nazwano 37 rodzinami. | Rozdziel jednostki. |
+| WN50 | Wnioski przeniesiono na temat wyłączony z przeglądu. | Zachowaj zakres. |
+| WN51 | Rodzic otrzymuje dokument w niezrozumiałym języku. | Zapewnij dostępną formę wyjaśnienia. |
+| WN52 | Brak pytań potraktowano jako pełne zrozumienie. | Umożliwiaj dialog bez presji. |
+| WN53 | Opis metody nauczania nazwano potwierdzeniem skuteczności klinicznej. | Odróżnij cele badań. |
+| WN54 | W realnym zagrożeniu oczekuje się na objaśnienie formularza. | Natychmiast wezwać właściwą pomoc. |
+
+**Warsztat:** opracuj modelową rozmowę z opiekunem fikcyjnej osoby. Zapisz pytanie, źródło dokumentu, preferowaną formę objaśnienia i niewiadomą wymagającą kontaktu z właściwym zespołem. Nie podawaj instrukcji pielęgnacji, karmienia ani leczenia. H5P pozostaje powiązany.
+
 ## Interaktywne H5P
 
 Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty WN1–WN6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle pozostaje otwarta.
@@ -181,5 +196,7 @@ Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s b
 8. Wreesmann WJW, Lorié ES, van Veenendaal NR i wsp. The functions of adequate communication in the neonatal care unit: A systematic review and meta-synthesis of qualitative research. Patient Educ Couns. 2021;104(7):1505–1517. [PMID 33341329](https://pubmed.ncbi.nlm.nih.gov/33341329/), DOI 10.1016/j.pec.2020.11.029. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. Komisarek O, Matthews-Kozanecka M, Wiecheć K i wsp. [Parent Experience in Neonatal Hospitalization in Poland: A Cross-Sectional Pilot Study Using NSS-8 and PEC Frameworks](https://pubmed.ncbi.nlm.nih.gov/41226882/). J Clin Med. 2025;14(21):7486. DOI: 10.3390/jcm14217486. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. [Existing Tools for Improving Day-to-Day Communication With Parents in Neonatology: A Narrative Review](https://pubmed.ncbi.nlm.nih.gov/40758092/). Acta Paediatr. 2025;114(12):3086–3095. DOI: 10.1111/apa.70264. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Źródła EN odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie; niezależna recenzja kliniczna i próba importu pozostają otwarte.
