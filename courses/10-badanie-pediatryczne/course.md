@@ -54,7 +54,7 @@
    - 2.1.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 2.1.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.1.3. Przypadek kliniczny, dokumentacja i samoocena
-2.2. Wywiad ciążowy i okołoporodowy
+2.2. [Wywiad ciążowy i okołoporodowy](2_2_wywiad_ciazowy_i_okoloporodowy.md) – robocze opracowanie praktyczne, do recenzji
    - 2.2.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 2.2.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.2.3. Przypadek kliniczny, dokumentacja i samoocena
