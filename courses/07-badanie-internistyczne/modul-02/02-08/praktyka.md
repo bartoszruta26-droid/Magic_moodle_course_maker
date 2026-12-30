@@ -93,6 +93,21 @@ Filoche i wsp. [5] przeprowadzili wtórną analizę jakościową 252 archiwalnyc
 
 **Ćwiczenie:** 46/58 ≈ 79,3% rozmów w opisanym podzbiorze zainicjowali lekarze. Nie jest to odsetek wszystkich 252 konsultacji. Przygotuj neutralną odpowiedź dla modelowej osoby, która nie zna historii rodziny: uznaj niepewność, zachowaj prywatność, nie wymagaj jej uzupełniania. H5P pozostaje powiązany.
 
+## Stacja H. Różnice w dostępie do informacji rodzinnych
+
+Haga i wsp. [6] w publikacji z grudnia 2026 r. opisali wywiady częściowo ustrukturyzowane z 20 dorosłymi osobami, które wcześniej uzupełniły historię rodzinną w cyfrowym narzędziu. W analizie jakościowej zwrócono uwagę na różnice w wiedzy wynikające m.in. z sytuacji rodzinnej, ograniczonego kontaktu, śmierci krewnych oraz selektywnego przekazywania informacji. Niepełność danych nie powinna automatycznie świadczyć o braku zainteresowania własnym zdrowiem. Badanie obejmuje osoby, które ukończyły konkretny proces cyfrowy, dlatego nie pozwala obliczyć odsetków tych trudności w całej populacji ani ocenić skuteczności narzędzia. W praktyce dydaktycznej odróżniamy gotowość do rozmowy, dostęp do informacji i ich udokumentowanie.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FH31 | Formularz ukończono, lecz część informacji pozostaje nieznana. | Rozdziel status formularza i treści. |
+| FH32 | Wywiad z 20 osobami nazwano badaniem rozpowszechnienia. | Zachowaj jakościowy projekt. |
+| FH33 | Brak kontaktu z krewnym uznano za niewłaściwe zachowanie. | Nie przypisuj intencji. |
+| FH34 | Historia społeczna rodziny zastąpiła informację o pokrewieństwie biologicznym. | Zachowaj odrębne znaczenia bez hierarchizacji rodzin. |
+| FH35 | Uczestnika zmuszono do ujawnienia poufnych danych. | Zapewnij równoważne zadanie fikcyjne. |
+| FH36 | Niepełny wywiad ma przesądzić o rozpoznaniu. | Oddziel dokumentację i indywidualną ocenę. |
+
+**Ćwiczenie:** przygotuj cztery fikcyjne statusy: informacja dostępna, źródło nieznane, brak dostępu oraz odpowiedź zastrzeżona przez osobę. Nie zastępuj żadnego z tych statusów domniemaniem. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC i MedlinePlus Genetics, odsyłacze w [rozdziale teoretycznym](rozdzial.md). Parafrazy, diagram i scenariusze autorskie.
@@ -104,3 +119,5 @@ Filoche i wsp. [5] przeprowadzili wtórną analizę jakościową 252 archiwalnyc
 4. Lin J, Marcum CS, Myers MF, Koehly LM. Put the Family Back in Family Health History: A Multiple-Informant Approach. Am J Prev Med. 2017;52(5):640–644. [PMID 28062275](https://pubmed.ncbi.nlm.nih.gov/28062275/), DOI 10.1016/j.amepre.2016.11.018. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 5. Filoche S, Stubbe MH, Grainger R i wsp. [How is family health history discussed in routine primary healthcare? A qualitative study of archived family doctor consultations](https://pubmed.ncbi.nlm.nih.gov/34610935/). BMJ Open. 2021;11(10):e049058. DOI: 10.1136/bmjopen-2021-049058. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja otwarta.
+
+6. Haga SB, Sadeghpour A, Orlando LA. [Family health history in context: how family structure, communication, and clinical relationships shape what patients know and share](https://pubmed.ncbi.nlm.nih.gov/43217610/). Per Med. 2026 Dec 20, online ahead of print. DOI: 10.1080/17410541.2026.2778004. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
