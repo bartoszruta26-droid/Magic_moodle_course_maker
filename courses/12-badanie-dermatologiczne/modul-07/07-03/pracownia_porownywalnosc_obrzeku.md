@@ -192,6 +192,21 @@ W dwurundowym zmodyfikowanym badaniu Delphi Sierla i wsp. [10] przedstawiono lis
 
 **Ćwiczenie:** oblicz redukcję liczby określeń: 22 pozycje, czyli około 52,4% pierwotnej listy. Zapisz sposób odróżniania wersji słownika od wersji rekordu. Dane są ćwiczeniowe; nie przeprowadzamy pomiarów, nie interpretujemy objawów osób i nie ustalamy leczenia. H5P pozostaje powiązany.
 
+## 15. Stacja L. Domena wyniku a metoda jego mierzenia
+
+Doubblestein i wsp. [11] opisali dwuetapowe uzgadnianie podstawowego zbioru domen wyników dotyczących obrzęku limfatycznego związanego z rakiem piersi. W pierwszej ankiecie uczestniczyło 78 ekspertów, w drugiej 33. W zbiorze końcowym znalazło się 12 domen, z uwzględnieniem ograniczeń czasu i zasobów. Obejmowały one odrębne właściwości, między innymi objętość, ból, funkcjonowanie i jakość życia zgłaszane przez osobę. Uzgodnienie zakresu tego, co warto obserwować, nie oznacza jeszcze walidacji każdej metody oraz nie potwierdza, że wszystkie osoby wymagają tych samych pomiarów. Nie przenosimy zestawu na obrzęki o innym pochodzeniu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO61 | 12 domen opisano jako 12 urządzeń pomiarowych. | Domena i instrument to różne pojęcia. |
+| BO62 | Liczby respondentów obu rund zsumowano jako niezależne osoby. | Wskaż potencjalne nakładanie się prób. |
+| BO63 | Konsensus ekspertów nazwano dowodem czułości metody. | Rozdziel uzgodnienie i walidację. |
+| BO64 | Objętością zastąpiono ocenę jakości życia. | Zachowaj odrębne właściwości. |
+| BO65 | Brak danych o zmęczeniu przyjęto jako brak zmęczenia. | Pozostaw niewiadomą. |
+| BO66 | Wybrany zestaw uznano za instrukcję samodzielnego leczenia. | To materiał o raportowaniu, nie terapia. |
+
+**Ćwiczenie:** zapisz 33/78 ≈ 42,3% jako stosunek liczebności rund, nie jako potwierdzony odsetek tych samych osób bez weryfikacji powiązania rekordów. Przygotuj tabelę fikcyjnych wyników: trzy domeny, źródło, jednostka lub forma opisu, czas i status dostępności. Nie wykonujemy badań osób, nie interpretujemy indywidualnych wartości. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Heroes AK i wsp. Reliability, concurrent validity, and clinical feasibility of measurement methods determining volume in patients with lower limb lymphedema and healthy controls. Disabil Rehabil. 2025. [PMID 38975645](https://pubmed.ncbi.nlm.nih.gov/38975645/), doi:10.1080/09638288.2024.2374482.
@@ -212,5 +227,7 @@ W dwurundowym zmodyfikowanym badaniu Delphi Sierla i wsp. [10] przedstawiono lis
 9. Sierla R, Dylke ES, Kilbreath S. A Systematic Review of the Outcomes Used to Assess Upper Body Lymphedema. Cancer Invest. 2018;36(8):458–473. [PMID 30289283](https://pubmed.ncbi.nlm.nih.gov/30289283/), doi:10.1080/07357907.2018.1517362. EN, abstrakt odczytano 30.12.2026.
 
 10. Sierla R, Dylke E, Poon S, Shaw T, Kilbreath S. Attaining consensus on a core dataset for upper limb lymphoedema using the Delphi method: A foundational step in creating a clinical support system. Health Inf Manag. 2025;54(1):64–72. [PMID 37653585](https://pubmed.ncbi.nlm.nih.gov/37653585/), DOI 10.1177/18333583231188396. EN, abstrakt odczytano 30.12.2026.
+
+11. Doubblestein D, Koehler L, Anderson E i wsp. Development of a core outcome set for breast cancer-related lymphedema: a Delphi study. Breast Cancer Res Treat. 2024;205(2):359–370. [PMID 38424364](https://pubmed.ncbi.nlm.nih.gov/38424364/), DOI 10.1007/s10549-024-07262-5. EN, abstrakt odczytano 30.12.2026.
 
 Streszczenia EN odczytano 30.12.2026; odsyłacze bez reprodukcji procedur i rycin. Recenzja kliniczna otwarta.
