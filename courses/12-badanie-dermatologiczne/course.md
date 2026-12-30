@@ -220,6 +220,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 9.1.2. Policzki i język
 - 9.1.3. Nadżerki
 
+[Teoria](modul-09/09-01/rozdzial.md)
+
 ### 9.2. Okolica oka
 
 - 9.2.1. Powieki
