@@ -1423,6 +1423,21 @@ Rzetelne badanie pediatryczne łączy wiedzę neuroanatomiczną, obserwację roz
 
 ---
 
+### Pracownia porównania obaw opiekuna i wyniku przesiewowego
+
+Sheldrick, Neger i Perrin [22] zrekrutowali do badania 465 rodziców dzieci w wieku 3–65 miesięcy w praktykach pediatrycznych w okolicy Bostonu; 451 dostarczyło kompletne dane. Co najmniej jedną obawę dotyczącą rozwoju, zachowania lub uczenia się zgłosiło 108 rodziców (24%). Wśród osób, które nie zgłosiły obaw, u 18% wyniki jednego lub obu narzędzi przesiewowych wskazywały na ryzyko. Jest to odsetek podgrupy, nie wynik całej próby. Niezgłoszona obawa nie jest przeciwieństwem dodatniego wyniku przesiewowego: narzędzia obejmują różne aspekty informacji. Badanie nie rozpoznawało samodzielnie choroby neurologicznej na podstawie tych odpowiedzi.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PR1 | 465 zrekrutowanych nazwano liczbą kompletnych rekordów. | Rozdziel rekrutację i analizę. |
+| PR2 | 18% przypisano wszystkim 451 osobom. | Ustal właściwy mianownik podgrupy. |
+| PR3 | Brak obawy nazwano potwierdzeniem prawidłowego rozwoju. | Zachowaj status relacji; nie wykluczaj trudności. |
+| PR4 | Wynik przesiewowy uznano za rozpoznanie choroby. | Są to odmienne cele i poziomy oceny. |
+| PR5 | Rozbieżność nazwana została dowodem złej opieki. | Nie przypisuj winy bez podstaw. |
+| PR6 | Nagłe pogorszenie ma czekać na uzupełnienie formularza. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+Na fikcyjnych kartach rozdziel rodzaj źródła, wiek, obszar rozwoju, datę i ograniczenie. Nie odtwarzaj kwestionariusza, nie oceniaj rzeczywistych dzieci i nie formułuj rozpoznań. Oceniana jest poprawność dokumentacji. H5P pozostaje powiązany.
+
 ## Bibliografia i materiały źródłowe
 
 1. Centers for Disease Control and Prevention. **Developmental Milestones. Learn the Signs. Act Early.** Aktualizowane materiały programu; przegląd 16 lutego 2026 r.  
@@ -1489,6 +1504,8 @@ Rzetelne badanie pediatryczne łączy wiedzę neuroanatomiczną, obserwację roz
     https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health
 
 21. CDC. **Key Points about CDC's Developmental Milestone Checklists.** Przegląd merytoryczny 15.12.2026. https://www.cdc.gov/act-early/milestones/key-points.html
+
+22. Sheldrick RC, Neger EN, Perrin EC. Concerns about development, behavior, and learning among parents seeking pediatric care. J Dev Behav Pediatr. 2012;33(2):156–160. [PMID 22183104](https://pubmed.ncbi.nlm.nih.gov/22183104/), doi:10.1097/DBP.0b013e3182420f4a. EN, abstrakt odczytano 30.12.2026; odsyłacz bez reprodukcji narzędzi. Recenzja pediatryczna i neurologiczna otwarta.
 
 ### Materiały wideo i demonstracje edukacyjne
 
