@@ -172,6 +172,21 @@ W nr 29–31 deklaracji *Dignitas infinita* [8] perspektywa teologiczna związan
 **Warsztat:** rozpisz dwa fikcyjne warianty organizacji spotkania, uwzględniając dostęp, możliwość wypowiedzi, dobrowolność i właściwy zakres odpowiedzialności. Zaznacz różnicę między otwarciem udziału a jego rzeczywistym umożliwieniem. Oceniaj projekt, nie osobę ani jej życie duchowe. H5P pozostaje powiązany.
 
 
+### Stacja K. Godność osoby wobec ubóstwa i nierówności
+
+W nr 36–37 deklaracji *Dignitas infinita* [9] Dykasteria Nauki Wiary opisuje ubóstwo jako jedno z poważnych zagrożeń dla poszanowania godności człowieka w życiu społecznym. Brak środków na podstawowe potrzeby nie odbiera człowiekowi godności ontologicznej; może natomiast utrudnić rzeczywiste korzystanie z praw i udział we wspólnocie. Odpowiedzialność chrześcijańska obejmuje zarówno troskę o konkretne potrzeby, jak i przeciwdziałanie obojętności. Nie jest to podstawa do przypisywania winy osobie potrzebującej ani do samodzielnego rozstrzygania uprawnień socjalnych.
+
+| Karta | Fikcyjna sytuacja | Kierunek rozwiązania |
+|---|---|---|
+| G49 | Osoba bez środków na bilet została uznana za nienależącą do wspólnoty. | Rozpoznaj przeszkodę, zaproponuj dostępny wariant. |
+| G50 | Darowizna ma wymagać publicznego opowiedzenia o trudnościach rodzinnych. | Szanuj prywatność i dobrowolność. |
+| G51 | Wysoki dochód nazwano większą wartością osoby. | Oddziel sytuację materialną od godności. |
+| G52 | Pomoc uzależniono od deklaracji religijnej. | Nie warunkuj podstawowego wsparcia przekonaniami. |
+| G53 | Podziękowanie przedstawiono jako obowiązek podporządkowania. | Dar nie ustanawia władzy nad obdarowanym. |
+| G54 | Ocenę projektu pomocy utożsamiono z oceną osób potrzebujących. | Weryfikuj organizację i nie oceniaj sumienia. |
+
+**Warsztat:** przygotuj dostępny, fikcyjny plan dystrybucji materiałów edukacyjnych z neutralnymi kryteriami i alternatywną drogą otrzymania pomocy. Wskaż odpowiedzialną rolę i sposób sprawdzenia wykonania, bez zbierania danych o rzeczywistych rodzinach. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego [1700](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one.html) i [1701–1715](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_1.html), EN, odsyłacze do nauczania.
@@ -188,5 +203,7 @@ W nr 29–31 deklaracji *Dignitas infinita* [8] perspektywa teologiczna związan
 7. Dykasteria Nauki Wiary. [Dignitas infinita, 27–28](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 30.12.2026. Parafraza i autorskie przykłady.
 
 8. Dykasteria Nauki Wiary. [Dignitas infinita, 29–31](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024; odczyt 30.12.2026. Parafraza i autorskie przykłady.
+
+9. Dykasteria Nauki Wiary. [Dignitas infinita, 36–37](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 30.12.2026. Parafraza i autorskie przykłady.
 
 Odczyt 29 i 30.12.2026. Nie reprodukowano dokumentów. Recenzja i Moodle pozostają otwarte.
