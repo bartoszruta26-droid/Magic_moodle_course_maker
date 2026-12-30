@@ -159,6 +159,21 @@ Badanie związane z Uniwersytetem Medycznym w Poznaniu [8] porównywało jakoś�
 
 **Warsztat:** przygotuj modelowy opis rozmowy zawierający czas, zakres instruktażu udzielonego przez uprawnioną osobę, niewiadome i sposób dalszego wyjaśnienia. Nie wykonuj rzeczywistych prób. H5P pozostaje powiązany.
 
+## 6.5. Pracownia projektu klastrowego i informacji zwrotnej
+
+Hiszpańskie badanie PROF-EPOC [9] objęło 286 osób z POChP, rekrutowanych w 27 praktykach lekarskich w siedmiu ośrodkach podstawowej opieki zdrowotnej w Maladze i Almerii. Losowanie dotyczyło klastrów, nie niezależnego losowania każdej osoby. Interwencja edukacyjna obejmowała personel i chorych, a główny wynik związany był z poprawnością używania urządzenia według kryteriów badaczy. To nie jest bezpośrednia miara przeżycia ani samodzielna podstawa wyboru leczenia. W tym ćwiczeniu analizujemy strukturę badania i jakość dokumentacji bez wykonywania prób inhalacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| LI31 | 27 praktyk nazwano 27 osobami. | Rozdziel jednostki organizacyjne i osoby. |
+| LI32 | Rekrutację kolejnych osób nazwano indywidualnym losowaniem. | Rozpoznaj odrębne etapy projektu. |
+| LI33 | Średnią placówki przypisano każdej osobie. | Zachowaj poziom agregacji. |
+| LI34 | Poprawność czynności utożsamiono z przeżyciem. | Oddziel punkty końcowe. |
+| LI35 | Osobie zgłaszającej trudność przypisano winę. | Zapewnij neutralne wyjaśnienie i wsparcie. |
+| LI36 | Wynik ćwiczenia ma zastąpić ocenę profesjonalisty. | Nie; zachowaj granice kompetencji. |
+
+**Warsztat:** porównaj fikcyjne praktyki A i B: A ma 8 uczestników i 4 kompletne zapisy, B ma 12 uczestników i 9 kompletnych zapisów. Udział kompletności wynosi odpowiednio 50% i 75%; łącznie 13/20 = 65%. Średnia dwóch odsetków bez ważenia to 62,5%. Wyjaśnij różnicę między tymi miarami i zapisz brakujące informacje. Nie wyciągaj wniosków o skuteczności leczenia. H5P pozostaje powiązany.
+
 ## 7. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -176,3 +191,5 @@ Badanie związane z Uniwersytetem Medycznym w Poznaniu [8] porównywało jakoś�
 8. The Influence of the Pharmacists' Training on the Quality and Comprehensiveness of Professional Advice Given in the Field of Inhalation Techniques in Community Pharmacies in Poland. [PMID 35206255](https://pubmed.ncbi.nlm.nih.gov/35206255/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Źródła sprawdzono 24 i 30.12.2026. Materiał do recenzji klinicznej i testu importu Moodle. Żadne rzeczywiste leki nie zostały podane.
+
+9. Vázquez-González N, Leiva-Fernández J, Cotta-Luque VM i wsp. Effectiveness of an educational intervention about inhalation technique in healthcare professionals in primary care: a cluster randomized trial. Front Pharmacol. 2023;14:1266095. [Artykuł CC BY](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2023.1266095/full), [PMID 37915412](https://pubmed.ncbi.nlm.nih.gov/37915412/). DOI 10.3389/fphar.2023.1266095. EN/Hiszpania, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
