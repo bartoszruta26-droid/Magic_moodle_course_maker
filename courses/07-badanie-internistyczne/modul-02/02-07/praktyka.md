@@ -45,6 +45,25 @@ W modelu zgodność surowa wynosi (2+14)/20 = 0,80. Zgodność oczekiwana z rozk
 **Źródło [3]:** van den Akker M, van Steenkiste B, Krutwagen E, Metsemakers JFM. Disease or no disease? Disagreement on diagnoses between self-reports and medical records of adult patients. Eur J Gen Pract. 2015;21(1):45–51. [PMID 24830475](https://pubmed.ncbi.nlm.nih.gov/24830475/), DOI 10.3109/13814788.2014.907266. EN, abstrakt odczytano 30.12.2026.
 
 
+## Stacja D. Niepewność oszacowań i porównywanie kategorii
+
+Przegląd systematyczny i metaanaliza Lin i wsp. [4] obejmowały 24 kwalifikujące się badania porównujące informacje o współchorobowości podawane przez pacjentów z dokumentacją lub oceną kliniczną. Dla kategorii endokrynologicznej autorzy raportowali kappa 0,81 (95% PU 0,76–0,85), dla cukrzycy 0,83 (0,80–0,86), a dla chorób tarczycy 0,68 (0,50–0,86). Są to oszacowania zbiorcze zgodności i ich niepewności, nie skala oceny prawdomówności ani trafności diagnozy konkretnej osoby.
+
+![Autorski diagram trzech oszacowań kappa z przedziałami ufności, opisane również w tekście.](porownanie_kappa.svg)
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PMH13 | Kappa 0,81 zapisana jako 81% trafności. | Miary mają różne znaczenie. |
+| PMH14 | Przedział 0,50–0,86 uznano za zakres wyników każdego pacjenta. | Dotyczy niepewności oszacowania, nie indywidualnych wyników. |
+| PMH15 | 24 badania opisano jako 24 pacjentów. | Jednostki nie są zamienne. |
+| PMH16 | Różnicę 0,83−0,68 = 0,15 nazwano dowodem istotności statystycznej. | Rachunek jest poprawny, interpretacja wymaga formalnego porównania. |
+| PMH17 | Kategorię zbiorczą uznano za niezależną od obu podkategorii. | Nie wolno zakładać niezależności bez danych. |
+| PMH18 | Wykształcenie użyto do ocenienia wiarygodności konkretnego człowieka. | Nie przenoś zależności grupowej na indywidualną ocenę. |
+
+**Ćwiczenie:** oblicz szerokości PU: 0,09; 0,06; 0,36. Własnymi słowami wyjaśnij różnicę między precyzją oszacowania a jakością dokumentu. Przy rozbieżności zachowaj źródła i zaznacz niewiadomą. Nie podejmuj decyzji klinicznych na podstawie wykresu.
+
+**Źródło [4]:** Lin CMA, Ng N, Orman A, Clement ND, Deehan DJ. Reliability of patient-reported comorbidities: a systematic review and meta-analysis. Postgrad Med J. 2023;99(1169):127–138. [PMID 37222068](https://pubmed.ncbi.nlm.nih.gov/37222068/). DOI 10.1136/postgradmedj-2021-140857. EN, abstrakt odczytano 30.12.2026. Grafika oryginalna na podstawie oszacowań z publikacji.
+
 ## Interaktywny materiał
 
 Pakiet H5P zawiera cztery klikalne pola, wybór etapów infografiki, GIF o czterech klatkach (3,2 s), trzy pytania decyzyjne z objaśnieniami i tekstowy odpowiednik. Pakiet content-only wymaga bibliotek z manifestu; próba importu, dostępności i renderowania oraz niezależna recenzja kliniczna pozostają otwarte. Nie jest to egzamin potwierdzający kompetencje medyczne.
