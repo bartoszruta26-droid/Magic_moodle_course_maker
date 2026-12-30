@@ -78,6 +78,21 @@ Abdel Hay i wsp. [3] przedstawili nielosowe badanie obserwacyjne 368 osób z Egi
 
 **Ćwiczenie:** dwie grupy fikcyjnych figur zawierają odpowiednio 30 i 50 oznaczeń; ich łączne powierzchnie wynoszą 5 i 10 jednostek kwadratowych. Gęstości wynoszą sześć i pięć oznaczeń na jednostkę. Porównanie zależy od wspólnej definicji oznaczeń. Nie analizuj zdjęć lub skóry uczestników. H5P pozostaje powiązany.
 
+## 7. Stacja E — średnie różnice a zgodność stron
+
+Duong i wsp. [4] badali rozkład gęstości włosów po obu stronach w grupie osób bez historii utraty włosów lub chorób skóry głowy. W całej badanej populacji nie wykazano ogólnej przewagi lewej ani prawej strony, choć u poszczególnych osób obserwowano różnice. Brak kierunku na poziomie grupowym nie oznacza zatem identyczności wszystkich par obserwacji. Nie można z pojedynczej różnicy ustalić rozpoznania ani wyznaczyć granicy normy dla każdej osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SG19 | Brak przewagi jednej strony nazwano brakiem wszystkich asymetrii. | Oddziel wynik grupowy i rozkład par. |
+| SG20 | Dwie strony jednej figury potraktowano jako dwa niezależne obiekty. | Zachowaj parowanie. |
+| SG21 | Obraz bez oznaczenia strony porównano z oznaczonym. | Status strony pozostaje nieznany. |
+| SG22 | Małą próbę referencyjną nazwano uniwersalną normą. | Uwzględnij zakres populacji. |
+| SG23 | Różnicę automatycznie nazwano chorobą. | Nie dokonuj diagnozy na podstawie modelu. |
+| SG24 | Porównanie ma wymagać zdjęć uczestników. | Zastosuj abstrakcyjne figury. |
+
+**Ćwiczenie:** dla trzech par figur różnice prawa minus lewa wynoszą −2, 0 i +2 jednostki. Średnia ze znakiem wynosi zero, średnia wartość bezwzględna 4/3. Zerowa średnia nie oznacza identycznych par. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Comparison Between Trichoscopic and Histopathological Evaluations of Hair Parameters. [PMID 35592733](https://pubmed.ncbi.nlm.nih.gov/35592733/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; przykłady i grafiki fikcyjne. Recenzja kliniczna otwarta.
@@ -85,3 +100,5 @@ Abdel Hay i wsp. [3] przedstawili nielosowe badanie obserwacyjne 368 osób z Egi
 2. Asfiya A, Pinto M, Shenoy ML i wsp. Trichoscopic Analysis of Healthy Indian Males for Standardization of the Measurable Parameters: An Observational, Cross-sectional Study. Indian Dermatol Online J. 2025;16(1):81–86. [PMID 39850670](https://pubmed.ncbi.nlm.nih.gov/39850670/), DOI 10.4103/idoj.idoj_201_24. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
 
 3. Abdel Hay R, Sayed KS, Hegazi SA, Nada A, Amer MA. Trichoscopic features of hair and scalp in noncomplaining individuals: A descriptive study. J Cosmet Dermatol. 2022;21(9):3934–3942. [PMID 34932866](https://pubmed.ncbi.nlm.nih.gov/34932866/), DOI 10.1111/jocd.14694. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; modelowe ćwiczenie bez danych medycznych. Recenzja otwarta.
+
+4. Duong AN, Kincaid C, Phong C i wsp. Picking a Side: Preferential Laterality in Scalp Hair Density. [PMID 40177003](https://pubmed.ncbi.nlm.nih.gov/40177003/), DOI 10.1159/000541222. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne. Recenzja kliniczna otwarta.
