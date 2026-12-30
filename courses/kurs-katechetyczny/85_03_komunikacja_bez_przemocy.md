@@ -162,6 +162,29 @@ W *Fratelli tutti* 246 [9] Franciszek odróżnia dobrowolne przebaczenie osoby o
 **Warsztat:** opracuj zwięzłe fikcyjne ogłoszenie zawierające uznanie granic, informację o dostępnej pomocy i odpowiedzialność organizatora. Bez odgrywania krzywdy i bez oceny wiary. Przy rzeczywistym bezpośrednim zagrożeniu 112. H5P pozostaje powiązany.
 
 
+## 13. Pracownia M. Pamięć, odpowiedzialność i przyszłość wspólnoty
+
+W punktach 249–250 encykliki *Fratelli tutti* [10] rozróżniono pamięć o krzywdzie od jej powtarzania oraz dobrowolne przebaczenie od zacierania przeszłości. Pamięć może służyć kształtowaniu odpowiedzialności przyszłych pokoleń; obejmuje także przykłady solidarności i przywracania godności. Wniosek pedagogiczny: uczymy się poprawiać dokumentację i publiczne komunikaty bez zmuszania kogokolwiek do ujawnienia osobistej historii. Nie ma obowiązku osiągnięcia emocjonalnej zgody przed udzieleniem pomocy.
+
+### Stacja M1. Redakcja informacji historycznej
+
+Grupa analizuje wyłącznie wymyślony protokół zebrania dotyczącego niedostępności zajęć dla części uczestników. W pierwszej wersji organizator stwierdził, że problem został rozwiązany; w drugiej opisano wprowadzone udogodnienie, ale nie odnotowano sprawdzenia jego działania. Trzecia wersja określa także termin weryfikacji i sposób zgłaszania trudności. Uczestnik wskazuje różnicę między deklaracją, rzeczywiście podjętym działaniem a potwierdzonym wynikiem. Nie przypisuje nikomu motywów ani doświadczeń.
+
+| Karta | Materiał do oceny | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| BP49 | Zmianę regulaminu nazwano dowodem naprawienia wszystkich szkód. | Zmiana zasad nie potwierdza jeszcze skutku; potrzebna ocena realizacji. |
+| BP50 | W podsumowaniu pominięto zidentyfikowane braki. | Zachowaj rzetelny opis i wskaż otwarte kwestie. |
+| BP51 | Wszystkie osoby nazwano zadowolonymi bez danych. | Nie zastępuj nieznanych odpowiedzi domysłami. |
+| BP52 | Wykaz dobrych praktyk zastąpił informację o błędach. | Można zachować oba zestawy informacji, bez zaciemniania problemu. |
+| BP53 | Obowiązkowy formularz wymaga wyznania uczuć. | Pozostaw odpowiedź dobrowolną; nie oceniaj sumienia. |
+| BP54 | Ogłoszenie zapowiada kontrolę, ale nie podaje jej wyniku. | Oznacz kontrolę jako planowaną, zamiast przedstawiać ją jako wykonaną. |
+
+### Stacja M2. Weryfikacja poprawionego komunikatu
+
+Z fikcyjnych 20 zgłoszeń dotyczących dostępności zajęć 15 ma udokumentowaną odpowiedź, pięć oczekuje na sprawdzenie. Spośród 15 odpowiedzi dziewięć zawiera potwierdzenie wdrożenia udogodnienia, sześć jedynie propozycję. Oblicz odsetek odpowiedzi (75%) oraz potwierdzonych wdrożeń w stosunku do wszystkich zgłoszeń (45%). Wyjaśnij, dlaczego żaden z tych wskaźników nie dowodzi zadowolenia uczestników. Brak odpowiedzi nie oznacza zgody ani sprzeciwu.
+
+**Kryteria oceny:** poprawne mianowniki, rozdzielenie faktu i interpretacji, neutralny komunikat z terminem następnej kontroli oraz zapewnienie możliwości niezależnego zgłoszenia problemu. Każde kryterium oceniane w skali 0–2; ocena dotyczy wyłącznie warsztatu redakcyjnego. Autorski przykład nie wymaga odgrywania krzywdy, ujawniania danych ani rozstrzygania prawdziwych konfliktów. Istniejące ćwiczenie H5P służy powtórzeniu czterech pól komunikatu.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–139](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016.
@@ -179,3 +202,5 @@ W *Fratelli tutti* 246 [9] Franciszek odróżnia dobrowolne przebaczenie osoby o
 8. Franciszek. [Fratelli tutti, 241–242](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=64), PL, 2020, odczyt 30.12.2026. Parafraza autorska; recenzja pastoralna otwarta.
 
 9. Franciszek. [Fratelli tutti, 246, PDF s. 65–66](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=65), PL, 2020, odczyt 30.12.2026. Parafraza autorska; recenzja pastoralna otwarta.
+
+10. Franciszek. [Fratelli tutti, 249–250, PDF s. 66–67](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=66), PL, 2020, odczyt 30.12.2026. Parafraza autorska; ćwiczenia i dane całkowicie fikcyjne. Recenzja pastoralna otwarta.
