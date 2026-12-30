@@ -70,6 +70,23 @@ flowchart LR
 
 Opis: wynik jest użyteczny w ramach adekwatnego pytania i udokumentowanej jakości. Po 0–2 pkt za cel, poprawne obliczenia, jakość, granice interpretacji i bezpieczeństwo. Minimum 8/10. Nieprawidłowa identyfikacja, zmiana leków na podstawie karty lub uznanie niezweryfikowanego urządzenia za diagnostyczne wymagają powtórzenia ćwiczenia.
 
+## 6. Pracownia E — rozbieżność laboratoryjna i ślad wyjaśnienia
+
+W wytycznej ETA 2026 dotyczącej interferencji w immunotestach tarczycowych [6] zwrócono uwagę na konieczność wyjaśnienia rozbieżności między wynikami i obrazem klinicznym we współpracy klinicysty z laboratorium. Możliwe przyczyny są zależne od konkretnej metody, dlatego nie wolno uznać każdej różnicy za potwierdzenie rzadkiego schorzenia ani automatycznie przypisywać jej błędowi analitycznemu. Gdy interferencja zostanie ustalona, istotna jest jasna informacja dla osoby i trwałe udokumentowanie ograniczenia. Polskie opracowanie z 2020 r. [7] również podkreśla potrzebę wyjaśniania niespójności. Nie wykonujemy badań w celu wykrywania interferencji ani nie zalecamy zmian leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TE1 | Dwa wpisy o różnych metodach odczytano jako identyczny pomiar. | Zachowaj nazwę metody i wersję. |
+| TE2 | Podejrzenie interferencji zapisano jako potwierdzony fakt. | Rozdziel hipotezę i ustalenie. |
+| TE3 | Brak informacji o jakości oznaczono jako wynik prawidłowy. | Zapisz status nieustalony. |
+| TE4 | Pacjent otrzymał informację bez potwierdzenia jej zrozumienia. | Zapewnij przystępne wyjaśnienie. |
+| TE5 | Nowa technologia jest reklamowana jako wolna od wszystkich ograniczeń. | Wymagaj dowodów dla konkretnego przeznaczenia. |
+| TE6 | Fikcyjna karta ma rozstrzygać o zmianie leku. | Przekaż problem kompetentnemu zespołowi. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki: cel, metoda, status i źródło. W 12 modelowych raportach osiem zawiera metodę, siedem status jakości, pięć oba. Oba: 41,7%; tylko metoda: trzy; tylko status: dwie; żadne: dwie. Liczby mówią o kompletności dokumentacji, nie częstości interferencji.
+
+[H5P — cztery pola opisu technologii](h5p/11_01_cztery_pola_opisu_technologii.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty TE1–TE6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+
 ## Literatura
 
 1. Parlament Europejski i Rada. Rozporządzenie (UE) 2017/746, art. 56 i zał. XIII. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2017/746).
@@ -78,4 +95,7 @@ Opis: wynik jest użyteczny w ramach adekwatnego pytania i udokumentowanej jako�
 4. CDC. [Waived Tests](https://www.cdc.gov/lab-quality/php/waived-tests/index.html).
 5. FDA. Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels. Safety Communication. 21.02.2024. [Komunikat](https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication).
 
-Dostęp 24.12.2026. Recenzja kliniczna, laboratoryjna i import Moodle pozostają otwarte.
+6. 2026 ETA guideline on interference in immunoassay measurements used in assessment of thyroid function. [PMID 42466561](https://pubmed.ncbi.nlm.nih.gov/42466561/), DOI 10.1530/ETJ-26-0011. EN, abstrakt odczytano 30.12.2026.
+7. Paczkowska K, Otlewska A, Loska O i wsp. Laboratory interference in the thyroid function test. Endokrynol Pol. 2020;71(6):551–560. [PMID 33378071](https://pubmed.ncbi.nlm.nih.gov/33378071/), DOI 10.5603/EP.a2020.0079. EN, abstrakt odczytano 30.12.2026. Parafrazy, grafiki i ćwiczenia autorskie.
+
+Dostęp 24.12.2026 oraz 30.12.2026. Recenzja kliniczna, laboratoryjna i import Moodle pozostają otwarte.

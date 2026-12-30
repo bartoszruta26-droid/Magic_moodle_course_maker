@@ -1532,6 +1532,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 ## Moduł 11. Nowoczesne technologie w diagnostyce endokrynologicznej
 
 ### 11.1. Wprowadzenie do technologii medycznych w endokrynologii
+
+- [H5P do pilotażu](h5p/11_01_cztery_pola_opisu_technologii.h5p)
 - Historia rozwoju technologii endokrynologicznych
 - Znaczenie innowacji w diagnostyce
 - Technologie punktu opieki (POCT)
