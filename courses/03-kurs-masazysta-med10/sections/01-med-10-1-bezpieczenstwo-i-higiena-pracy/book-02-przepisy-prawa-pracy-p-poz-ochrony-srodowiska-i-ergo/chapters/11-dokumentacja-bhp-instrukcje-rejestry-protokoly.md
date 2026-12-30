@@ -116,6 +116,21 @@ Państwowa Inspekcja Pracy [2] wskazuje, że ocena ryzyka zawodowego powinna uwz
 W fikcyjnym rejestrze 12 dokumentów dziewięć ma potwierdzoną aktualną wersję, osiem weryfikację środków, sześć oba elementy. Wspólny udział 50% opisuje kompletność zapisów, nie bezpieczeństwo stanowisk. Przygotuj listę braków i uzgodnionych ról, bez ustalania rzeczywistego ryzyka. H5P pozostaje powiązany.
 
 
+## 9. Pracownia G. Zakres dokumentu potwierdzającego ocenę ryzyka
+
+W § 39a ust. 3 ogólnych przepisów BHP, wprowadzonym nowelizacją z 2007 r. [6], określono elementy dokumentacji oceny ryzyka zawodowego: charakterystykę stanowiska i wykonywanych zadań, wyposażenie, czynniki środowiska pracy, osoby pracujące na stanowisku i środki ochrony. Odrębnie należy ujmować wyniki oceny dla czynników, niezbędne działania profilaktyczne, datę i osoby dokonujące oceny. Przed zastosowaniem rzeczywistym wymagana jest weryfikacja aktualnego brzmienia prawa [7], zakresu zatrudnienia i kompetencji. Wypełnienie formularza nie stanowi dowodu, że ocenę rzeczywiście przeprowadzono.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BHP25 | Dokument zawiera tylko nazwę stanowiska. | Sprawdź brakujące informacje o pracy, zadaniach i czynnikach. |
+| BHP26 | Wymieniono wyposażenie bez powiązania z oceną. | Odróżnij opis wyposażenia i wyniki oceny czynników. |
+| BHP27 | Planowany środek profilaktyczny nazwano zastosowanym. | Zapisz status wykonania oddzielnie. |
+| BHP28 | W dokumencie nie wskazano daty. | Brak metryki czasowej wymaga wyjaśnienia. |
+| BHP29 | Przygotowanie wzoru opisano jako przeprowadzenie oceny. | Formularz to narzędzie, nie dowód realizacji. |
+| BHP30 | Dane pracowników wprowadzono do publicznego ćwiczenia. | Stosuj wyłącznie fikcyjne identyfikatory. |
+
+Przygotuj kontrolę kompletności 10 fikcyjnych dokumentów: siedem zawiera opis stanowiska, osiem metrykę czasową, pięć oba. Oba: 50%; tylko opis: dwa; tylko metryka: trzy; żadne: zero. Jest to test zapisu, nie prawna certyfikacja ani pomiar ryzyka. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ELI. [Ogólne przepisy bezpieczeństwa i higieny pracy, tekst jednolity](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), § 39 i § 41, PL. Przed zastosowaniem sprawdzić aktualne zmiany.
@@ -125,6 +140,9 @@ W fikcyjnym rejestrze 12 dokumentów dziewięć ma potwierdzoną aktualną wersj
 
 4. ELI. [Dz.U. 2024 poz. 1327 – tekst jednolity rozporządzenia o szkoleniu BHP](https://eli.gov.pl/eli/DU/2024/1327/ogl), PL.
 5. ELI. [Dz.U. 2025 poz. 1640 – zmiana § 12](https://eli.gov.pl/eli/DU/2025/1640/ogl), PL; wejście w życie 12.12.2025, odczyt 30.12.2026.
+
+6. ELI. [Dz.U. 2007 poz. 330 – nowelizacja wprowadzająca § 39a](https://eli.gov.pl/api/acts/DU/2007/330/text.pdf#page=2), PL.
+7. ELI. [Dz.U. 2021 poz. 2088 – późniejsza nowelizacja ogólnych przepisów BHP](https://eli.gov.pl/api/acts/DU/2021/2088/text.html), PL; przed zastosowaniem sprawdzić pełny aktualny stan prawny.
 
 Odczyt 30.12.2026. Zastąpiono ogólny szablon zabiegowy treścią adekwatną do dokumentacji BHP; poprzednia wersja w historii Git. Recenzja prawna i BHP, Moodle otwarte.
 
