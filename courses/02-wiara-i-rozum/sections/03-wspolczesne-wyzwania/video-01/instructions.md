@@ -190,6 +190,30 @@ W podsumowaniu oddaj dwuzdaniowy wniosek: co potwierdza opis misji, a czego jesz
 [15]: https://science.nasa.gov/svs/wmap-hard-at-work/
 [16]: https://science.nasa.gov/mission/wmap/wmap-overview/
 
+### Pracownia wielojęzyczna. Planck: mapa, animacja i kolejność źródeł
+
+Czeska publikacja ESA [17] opisuje mapę mikrofalowego promieniowania tła przygotowaną z danych z pierwszych 15,5 miesięcy pracy obserwatorium Planck. Materiał pochodzi z 2013 r.; to historyczny etap misji, nie automatycznie najnowszy zestaw parametrów kosmologicznych. W katalogu ESA znajduje się także [animacja mapowania nieba (wersja 2008)][18]. Jej ruch przedstawia sposób obrazowania misji, a nie samodzielny zapis pomiarów. Opis wydawcy został sprawdzony; nie potwierdzono odtwarzania filmu i nie pobierano go. Do zadania wystarczy tekst.
+
+| Termin czeski | Polski odpowiednik | Rola w analizie |
+|---|---|---|
+| kosmické mikrovlnné pozadí | kosmiczne mikrofalowe promieniowanie tła | Przedmiot obserwacji |
+| observatoř | obserwatorium | Instytucja lub instrument obserwacyjny |
+| mapa | mapa | Reprezentacja danych |
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| CZ1 | Datę reliktowego zjawiska zastąpiono datą publikacji. | Rozdziel chronologię zjawiska i źródła. |
+| CZ2 | Animację nazwano nieprzetworzonym zapisem pomiarów. | Odróżnij wizualizację od danych. |
+| CZ3 | 15,5 miesiąca nazwano wiekiem Wszechświata. | To okres gromadzenia danych. |
+| CZ4 | Kolor mapy utożsamiono z kolorem widzialnego światła. | Sprawdź legendę i opisywaną wielkość. |
+| CZ5 | Historyczne ustalenia nazwano ostatnią edycją wyników. | Zachowaj datę i wersję publikacji. |
+| CZ6 | Wynik obserwatorium uznano za rozstrzygnięcie każdego pytania metafizycznego. | Zachowaj zakres wnioskowania. |
+
+**Warsztat:** zestaw źródło czeskie z wcześniej podanym opisem NASA; ustal instytucję, datę, rodzaj przekazu i granicę wniosku. Nie ocenia się znajomości czeskiego ani wyznania. 
+
+[17]: https://www.esa.int/Space_in_Member_States/Czechia/Observator_Planck_ukazala_temer_perfektni_vesmir
+[18]: https://www.esa.int/cs/media/planck-mission-animations-mapping-the-cosmic-microwave-background-with-planck-2008-version
+
 ## 4. Zadanie końcowe
 
 Napisz 250–400 słów w trzech częściach: (1) co historyczny wywiad pozwala ustalić, (2) czego sam w sobie nie dowodzi, (3) jak można prowadzić rozmowę naukowca z filozofem lub teologiem bez przypisywania któremukolwiek poglądów, których nie wyraził. 
@@ -231,5 +255,8 @@ Wykonaj po lekturze [03.01 – Nauka, ewolucja i kosmologia](../page-01-nauka-ew
 
 13. ESA. [The Cosmic Microwave Background: temperature and polarisation][13], 17.07.2018, EN, odsyłacz do ilustracji wydawcy.
 14. NASA Science. [Polarization of the Cosmic Microwave Background][14], EN. Odczyt 28.12.2026, odsyłacze bez reprodukcji.
+
+17. ESA. [Observatoř Planck ukázala téměř perfektní vesmír][17], CS, 2013; odczyt 30.12.2026.
+18. ESA. [Planck Mission animations: Mapping the Cosmic Microwave Background with Planck][18], karta katalogowa CS/EN, odczyt 30.12.2026. Odsyłacz bez kopiowania pliku; licencji ponownego użycia i odtwarzania nie potwierdzono.
 
 **Status:** karta edukacyjna do recenzji i konfiguracji Moodle; nie zawiera kopii filmu ani obietnicy dostępności zewnętrznej usługi.
