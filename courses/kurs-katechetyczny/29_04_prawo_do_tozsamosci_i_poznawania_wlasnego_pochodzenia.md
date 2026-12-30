@@ -1,0 +1,63 @@
+# 29.4. Prawo do tożsamości i poznawania własnego pochodzenia
+
+> Projekt katechezy do niezależnej recenzji teologicznej, pedagogicznej i prawnej. Nie jest poradą w sprawach rodzinnych ani upoważnieniem do uzyskiwania dokumentów. Wszystkie sytuacje są fikcyjne. Nie zbieramy informacji o pochodzeniu uczestników ani ich rodzin.
+
+## 1. Cel kształcenia
+
+Uczestnik rozpoznaje związek godności dziecka z poszanowaniem jego imienia i więzi rodzinnych, odróżnia prawo do tożsamości od możliwości dowolnego dostępu do informacji i rozumie znaczenie wrażliwej, dostosowanej do wieku komunikacji. Potrafi wyjaśnić różnicę między zasadą moralną, normą prawa a decyzją dotyczącą indywidualnej sprawy.
+
+## 2. Godność dziecka i jego historia
+
+W Katechizmie Kościoła Katolickiego nr 2221–2222 [1] odpowiedzialność rodziców obejmuje wychowanie moralne i duchowe oraz szacunek dla dziecka jako osoby. Katecheza o tożsamości nie może sprowadzać wartości człowieka do informacji genealogicznej, statusu rodziny lub posiadanych dokumentów. Dziecko ma własną, niezbywalną godność niezależnie od tego, jak wiele wie o swoim pochodzeniu. Miłość i odpowiedzialność wyrażają się między innymi w prawdomównej, życzliwej i wolnej od stygmatyzacji komunikacji. Jeżeli sytuacja rodzinna jest złożona, należy pozostawić przestrzeń na pytania i emocje, bez żądania wyjaśnienia ich przed grupą.
+
+## 3. Zakres prawa do tożsamości
+
+Konwencja o prawach dziecka, art. 7–8 [2], opisuje prawo do rejestracji po urodzeniu, imienia i uzyskania obywatelstwa, a w miarę możliwości do poznania rodziców i korzystania z ich opieki. Ochrona tożsamości obejmuje w szczególności imię, obywatelstwo i więzi rodzinne uznawane przez prawo. W razie bezprawnego pozbawienia elementów tożsamości konwencja przewiduje odpowiednią pomoc i ochronę przez państwo. Jest to zakres praw dziecka i obowiązków państw; nie wynika z niego dowolność udostępniania cudzych akt ani nieograniczone uprawnienie osoby prowadzącej katechezę. W indywidualnych sprawach znaczenie ma właściwe prawo, bezpieczeństwo i dobro dziecka, a także kompetencja odpowiednich osób i organów.
+
+| Obszar | Kierunek katechetyczny | Granica |
+|---|---|---|
+| Imię | Szacunek dla dziecka i używanie imienia zgodnie z kontekstem | Nie ujawniać danych w otwartej publikacji. |
+| Więzi | Rozumienie znaczenia relacji, troski i historii | Nie oceniać dziecka przez sytuację rodziny. |
+| Pochodzenie | Uczciwa informacja, z uwzględnieniem wieku i okoliczności | Nie prowadzić poszukiwań ani wydawać orzeczeń. |
+| Obywatelstwo | Rozróżnienie elementów tożsamości prawnej | Nie orzekać o obywatelstwie na podstawie domysłu. |
+| Prywatność | Możliwość bezpiecznego zadawania pytań | Nie wymuszać opowieści o historii rodzinnej. |
+
+~~~mermaid
+flowchart TD
+ A[Godność dziecka] --> B[Szacunek dla imienia]
+ A --> C[Ochrona tożsamości]
+ C --> D[Właściwy zakres informacji]
+ D --> E[Bezpieczna i dobrowolna rozmowa]
+~~~
+
+Opis: godność pozostaje podstawą; ochrona informacji i rozmowa powinny respektować zakres kompetencji.
+
+## 4. Pracownia A. Sześć sytuacji
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| TO1 | Grupa wymaga prawdziwego drzewa rodzinnego. | Zaproponuj równoważny fikcyjny przykład. |
+| TO2 | Dziecko nie zna części historii rodziny. | Nie oceniaj go, nie wymyślaj odpowiedzi. |
+| TO3 | Nauczyciel chce udostępnić akt z danymi dziecka. | Nie udostępniaj rzeczywistych dokumentów w ćwiczeniu. |
+| TO4 | Nazwisko uznano za dowód obywatelstwa. | Rozdziel informacje i właściwą podstawę prawną. |
+| TO5 | Adopcję przedstawiono jako zmniejszenie godności osoby. | Odrzuć stygmatyzację, odróżnij relacje i wartość dziecka. |
+| TO6 | Pytanie dziecka nazwano nielojalnością wobec opiekunów. | Uznaj potrzebę bezpiecznej rozmowy, bez przypisywania intencji. |
+
+## 5. Pracownia B. Rozmowa i granice
+
+Przygotuj trzy neutralne zdania dla fikcyjnej osoby, która pyta o swoją historię. Można odpowiedzieć: „To ważne pytanie”, „Nie znam wszystkich informacji” i „Możemy ustalić, z kim bezpiecznie o tym porozmawiać”. Nie obiecuj rezultatu ani dostępu do akt. W parach oceń, czy wypowiedź uznaje godność dziecka, nie wywiera presji i nie przypisuje kompetencji osobie, która ich nie ma. Nie odgrywamy rzeczywistych sytuacji krzywdy.
+
+## 6. Pracownia C. Źródło i znaczenie informacji
+
+W modelowym zestawie dziesięciu kart siedem zawiera oznaczenie źródła, sześć potwierdzony zakres informacji, cztery oba pola. Oba: 40%; tylko źródło: trzy; tylko zakres: dwie; żadne: jedna. To kontrola dokumentacji fikcyjnego ćwiczenia, nie miara tożsamości ani wartości osoby. Zaznacz niewiadome i właściwą rolę do ich wyjaśnienia.
+
+## 7. H5P i kryteria oceny
+
+[H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO6. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
+
+## Źródła
+
+1. KKK 2221–2222. [The Duties of Family Members](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), EN.
+2. ONZ. [Convention on the Rights of the Child, art. 7–8](https://www.ohchr.org/sites/default/files/crc.pdf#page=3), EN.
+
+Odczyt 30.12.2026. Parafrazy i karty autorskie; recenzja teologiczna, pedagogiczna, prawna i Moodle otwarte.

@@ -1770,8 +1770,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/29_03_cztery_pola_opieki.h5p)
 
 #### 29.4. Prawo do tożsamości i poznawania własnego pochodzenia
-- Plik: `29_04_prawo_do_tozsamosci_i_poznawania_wlasnego_pochodzenia.md`
-- Status: do opracowania
+- Plik: [29_04_prawo_do_tozsamosci_i_poznawania_wlasnego_pochodzenia.md](29_04_prawo_do_tozsamosci_i_poznawania_wlasnego_pochodzenia.md)
+- Status: projekt praktyczny, do rozbudowy i niezależnej recenzji
+- [H5P do pilotażu](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p)
 
 #### 29.5. Znaczenie imienia
 - Plik: `29_05_znaczenie_imienia.md`
