@@ -120,6 +120,21 @@ Artykuł 28 Konwencji o prawach dziecka [8] wiąże prawo do edukacji z równymi
 
 W modelowych 20 kartach 15 zawiera jasny cel dydaktyczny, 14 wskazuje dostępną drogę poprawy, dziesięć oba. Oba: 50%; tylko cel: pięć; tylko poprawa: cztery; żadne: jedna. Przygotuj krótkie zasady informacji zwrotnej dla fikcyjnych zajęć. Nie oceniaj rodzin i nie zbieraj danych dzieci. H5P pozostaje powiązany.
 
+### Stacja K. Prawo do prywatności i ochrona dobrego imienia dziecka
+
+Artykuł 16 Konwencji o prawach dziecka [9] dotyczy ochrony przed bezprawnym lub arbitralnym naruszaniem prywatności, życia rodzinnego, domu, korespondencji oraz dobrego imienia. Miłość wychowawcza obejmuje szacunek dla osobistych granic, także w życiu wspólnoty kościelnej. Nie jest jednak obietnicą bezwzględnej tajemnicy w sytuacji krzywdzenia: dorosły musi działać zgodnie z prawem i procedurami ochrony dziecka. Nie rozstrzygamy w ćwiczeniu konkretnych obowiązków prawnych; nie zbieramy informacji o rzeczywistych rodzinach.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| OM31 | Katecheta chce odczytać publicznie prywatny list. | Nie wykorzystywać osobistej korespondencji jako materiału bez właściwej podstawy. |
+| OM32 | Uczeń prosi o indywidualne wyjaśnienie problemu. | Zapewnić odpowiednią formę rozmowy w granicach zasad bezpieczeństwa. |
+| OM33 | Plotkę o rodzinie przekazano całej grupie. | Nie rozpowszechniać niezweryfikowanej informacji i chronić dobre imię. |
+| OM34 | Dziecko obawia się ujawnienia sytuacji krzywdzenia. | Wysłuchać, nie obiecywać tajemnicy bez wyjątków; działać zgodnie z obowiązującymi procedurami ochrony. |
+| OM35 | Fotografia z zajęć ma być udostępniona automatycznie. | Sprawdzić podstawę, zakres, odbiorców i obiektywne ryzyko, bez wymuszania zgody. |
+| OM36 | Troskę utożsamiono z prawem do pełnej kontroli osobistych informacji. | Rozróżnić odpowiedzialność wychowawczą, konieczność ochrony i poszanowanie granic. |
+
+**Warsztat:** opracuj opis fikcyjnego wydarzenia w dwóch wersjach: publicznej, pozbawionej danych osobowych, i wewnętrznej metryki organizacyjnej. Zaznacz cel, zakres informacji i uprawnionych odbiorców. Wspólnie oceń, czy do realizacji celu wystarczy ogólna informacja bez rodzinnych szczegółów. Ochrona prywatności nie zwalnia z reagowania na rzeczywiste niebezpieczeństwo; w sytuacji zagrożenia życia lub zdrowia należy niezwłocznie wezwać pomoc 112. Recenzja prawna i pastoralna pozostają otwarte.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 166, 170–172](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
@@ -133,3 +148,5 @@ W modelowych 20 kartach 15 zawiera jasny cel dydaktyczny, 14 wskazuje dostępną
 7. ONZ/OHCHR. [Konwencja o prawach dziecka, art. 23](https://cambodia.ohchr.org/sites/default/files/Treaty/CRC-EN.pdf#page=24), EN, odczyt 29.12.2026. Odsyłacz do tekstu traktatu; autorskie ćwiczenie, recenzja prawna i pastoralna otwarta.
 
 8. ELI. [Konwencja o prawach dziecka, Dz.U. 1991 poz. 526, art. 28–29](https://eli.gov.pl/api/acts/DU/1991/526/text/T/D19910526L.pdf#page=11), PL, [wersja OHCHR](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=8), EN. Odczyt 29.12.2026; odsyłacze bez reprodukcji dokumentu, recenzja prawna i pastoralna otwarta.
+
+9. ONZ/OHCHR. [Konwencja o prawach dziecka, art. 16](https://cambodia.ohchr.org/sites/default/files/Treaty/CRC-EN.pdf#page=21), EN, odczyt 30.12.2026. Odsyłacz do tekstu traktatu; przykłady własne.
