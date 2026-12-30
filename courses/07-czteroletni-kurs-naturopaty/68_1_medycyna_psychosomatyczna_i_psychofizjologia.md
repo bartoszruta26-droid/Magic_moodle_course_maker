@@ -164,6 +164,21 @@ Lackner i wsp. [10] przeanalizowali dane z 30-godzinnych rejestracji HRV 48 zdro
 
 **Ćwiczenie:** dwa modelowe rejestry zawierają 15 i 18 umownych fragmentów; w obu dziewięć opisano jako porównywalne. Udziały wynoszą 60% i 50%, mimo tej samej liczby fragmentów. To wyłącznie statystyka kompletności. Sporządź metrykę, bez pomiarów, wywoływania emocji i ingerencji w zdrowie. H5P pozostaje powiązany.
 
+## 12. Pracownia J. Różne źródła sygnału: PRV i HRV
+
+W badaniu 931 dorosłych [11] porównywano wskaźniki wyprowadzane z sygnału fotopletyzmograficznego (PRV) i elektrokardiograficznego (HRV). Autorzy odnotowali istotne rozbieżności dla badanych miar zmienności. PRV odzwierciedla odstępy związane z falą tętna, podczas gdy HRV w tym ujęciu opiera się na odstępach wyprowadzonych z aktywności elektrycznej serca. Współczesny przegląd metodologiczny [12] również wskazuje, że typ sygnału, długość i kontekst rejestracji oraz sposób analizy wpływają na interpretację. Nie oznacza to, że każdy czujnik optyczny jest bezużyteczny; wymienność konkretnej miary wymaga dowodów. W kursie nie wyciągamy wniosków o stanie psychicznym na podstawie tych danych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PF37 | Określenie HRV automatycznie przypisano każdemu sygnałowi tętna. | Zachowaj źródło i definicję. |
+| PF38 | Zgodną średnią częstotliwość uznano za zgodność zmienności. | Rozdziel właściwości. |
+| PF39 | Wynik z jednego urządzenia przeniesiono na każdy model. | Uwzględnij wersję i zakres dowodów. |
+| PF40 | Istotność statystyczną uznano za miarę klinicznej przydatności. | Zachowaj odrębne pytania. |
+| PF41 | Wniosek urządzenia miał unieważniać odczucia osoby. | Szanuj samoopis. |
+| PF42 | Nie zapisano warunków rejestracji. | Oznacz ograniczenie porównania. |
+
+**Ćwiczenie:** dwie abstrakcyjne serie A: 2, 4, 6 i B: 3, 4, 5 mają tę samą średnią 4, ale rozstępy odpowiednio 4 i 2. Nie są to dane psychofizjologiczne. Przygotuj metrykę źródła, definicji, jednostki i ograniczenia. Nie wykonujemy pomiarów ani interwencji. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Stress. https://www.who.int/news-room/questions-and-answers/item/stress
@@ -182,5 +197,8 @@ Lackner i wsp. [10] przeanalizowali dane z 30-godzinnych rejestracji HRV 48 zdro
 9. Reyes del Paso GA, Langewitz W, Mulder LJM, van Roon A, Duschek S. The utility of low frequency heart rate variability as an index of sympathetic cardiac tone: a review with emphasis on a reanalysis of previous studies. Psychophysiology. 2013;50(5):477–87. [PMID 23445494](https://pubmed.ncbi.nlm.nih.gov/23445494/), DOI 10.1111/psyp.12027. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia syntetyczne.
 
 10. Lackner HK, Eglmaier MTW, Hackl-Wimmer S i wsp. How to Use Heart Rate Variability: Quantification of Vagal Activity in Toddlers and Adults in Long-Term ECG. Sensors. 2020;20(20):5959. [PMID 33096844](https://pubmed.ncbi.nlm.nih.gov/33096844/), DOI 10.3390/s20205959. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. [Pulse rate variability is not the same as heart rate variability: findings from a large, diverse clinical population study](https://pubmed.ncbi.nlm.nih.gov/40809286/). EN, abstrakt odczytano 30.12.2026.
+12. Carter JR, Jenkins NDM, Bigalke JA i wsp. [Guidelines for rigor and reproducibility of heart rate variability within human cardiovascular research](https://pubmed.ncbi.nlm.nih.gov/42495990/). Am J Physiol Heart Circ Physiol. 2026. DOI: 10.1152/ajpheart.00041.2026. EN, abstrakt odczytano 30.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
 
 Sprawdzenie źródeł: 24 i 30.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
