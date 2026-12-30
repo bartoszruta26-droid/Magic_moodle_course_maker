@@ -54,6 +54,21 @@ W 16 modelowych kartach 12 zawiera udokumentowany termin, dziewięć ma potwierd
 
 Przygotuj trzyzdaniową neutralną notatkę o fikcyjnej karcie: co zostało zgłoszone, które źródło dokumentuje inną informację i czego nie ustalono. Następnie zredaguj krótkie objaśnienie dla opiekuna z informacją, gdzie można uzyskać profesjonalną pomoc. Nie wymagamy osobistych opowieści, dokumentów dzieci ani ujawniania informacji medycznych. Kryteria oceny: źródło, czas, neutralny język, niewiadome oraz granica kompetencji. Po 0–2 punkty za każde pole, bez błędu krytycznego polegającego na opóźnianiu pomocy.
 
+## 2.3.4. Pracownia wielokrotnego kontaktu i rzeczywistej realizacji
+
+Techniczny dokument WHO dotyczący wskaźników rutynowych danych placówek [3] odwołuje się do zalecenia co najmniej czterech kontaktów opieki poporodowej. Nie jest to liczba wszystkich badań, wyników laboratoryjnych ani odrębnych usług zrealizowanych podczas jednego kontaktu. Liczba kontaktów jest miarą procesu i nie wystarcza do samodzielnego stwierdzenia, że opieka była odpowiednia, a dziecko zdrowe. W ćwiczeniu nie ustalamy terminów konsultacji konkretnych dzieci. Uwzględniamy uzgodniony plan właściwego zespołu i rzeczywiste potwierdzenia jego wykonania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WN7 | Cztery wpisy dotyczą jednej rozmowy. | Oddziel liczbę notatek i kontaktów. |
+| WN8 | Telefon zaplanowano, lecz nie potwierdzono połączenia. | Zapisz status zaplanowany. |
+| WN9 | Kontakt odnotowano bez informacji, czy dotyczył dziecka. | Nie przypisuj zakresu bez sprawdzenia. |
+| WN10 | Odbiorca nie zrozumiał instrukcji i został oceniony negatywnie. | Zaproponuj prostsze objaśnienie. |
+| WN11 | Brak wpisu oznaczono jako potwierdzoną nieobecność kontaktu. | Rozróżnij niewiadomą i potwierdzony brak. |
+| WN12 | Dokumentacja ma pierwszeństwo przed pilną pomocą. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+**Warsztat:** rozpisz modelowy rejestr dziesięciu zaplanowanych kontaktów. Siedem potwierdzono, dwa nie mają ustalonego statusu, jeden odwołano. Potwierdzone wykonanie to 70%, a nie 90%, ponieważ niewiadome nie stanowią dowodu realizacji. Gdy grupa otrzymuje drugą tabelę z pięcioma notatkami dotyczącymi jednego kontaktu, należy opisać je jako jeden kontakt i pięć zapisów, o ile identyfikacja jest potwierdzona. Opracuj zrozumiałą informację o tym, czego nie ustalono, bez danych rzeczywistych rodzin.
+
 ## Interaktywne H5P
 
 Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty WN1–WN6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle pozostaje otwarta.
@@ -62,5 +77,7 @@ Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s b
 
 1. WHO. [Recommendations on maternal and newborn care for a positive postnatal experience](https://www.who.int/publications/i/item/9789240045989). Genewa, 2022.
 2. NICE. [Postnatal care, NG194, 1.4.7–1.4.9](https://www.nice.org.uk/guidance/ng194/resources/postnatal-care-pdf-66142082148037#page=25).
+
+3. WHO. [Routine health facility data indicators for maternal, newborn, child and adolescent health](https://cdn.who.int/media/docs/default-source/mca-documents/rmncah/guidance-for-mncah-managers/2_routine-health-facility-indicators-for-mncah.pdf#page=24), s. 24. EN, odczyt 30.12.2026. Parafraza autorska; modelowe rejestry nie są wskaźnikami WHO.
 
 Źródła EN odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie; niezależna recenzja kliniczna i próba importu pozostają otwarte.
