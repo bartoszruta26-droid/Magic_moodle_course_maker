@@ -97,6 +97,21 @@ PIP w omówieniu art. 207 i 304 Kodeksu pracy [6] wyjaśnia, że obowiązki orga
 
 **Warsztat:** rozpisz fikcyjne role organizatora, pracownika i osoby wykonującej zadanie na innej podstawie. Dla każdej wskaż pytanie o warunki organizacyjne, dostęp do informacji BHP i status zgłoszenia. Nie wykonuj rzeczywistej kontroli ani nie przesądzaj odpowiedzialności prawnej osoby. H5P pozostaje powiązany.
 
+## 8. Pracownia E — kontrola zdalna i status dokumentów
+
+Okręgowy Inspektorat Pracy w Białymstoku w objaśnieniu zmian ustawy PIP z 2026 r. [7] wskazuje, że w uzasadnionych przypadkach kontrola lub jej poszczególne czynności mogą odbywać się zdalnie, pod określonymi ustawowo warunkami. Zdalny tryb nie odbiera inspektorowi pozostałych uprawnień wynikających z ustawy. Zmiana trybu czynności nie przesądza o wyniku kontroli. W dokumentacji należy odróżnić zawiadomienie, czynność kontrolną, protokół, decyzję i potwierdzoną realizację obowiązku; nie każdy dokument ma ten sam skutek prawny.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PIP19 | Przesłanie plików nazwano zakończeniem kontroli. | Rozdziel przekazanie i formalny status. |
+| PIP20 | Tryb zdalny uznano za ograniczenie wszystkich uprawnień inspektora. | Sprawdź aktualne brzmienie i zakres ustawy. |
+| PIP21 | Projekt protokołu opisano jako wykonaną decyzję. | Odróżnij typ dokumentu. |
+| PIP22 | Niewysłany dokument nazwano odebranym. | Zachowaj potwierdzenie przekazania. |
+| PIP23 | Dane prawdziwej osoby dodano do materiału szkoleniowego. | Stosuj wyłącznie fikcyjne metryki. |
+| PIP24 | Niewiadomą w rejestrze oznaczono jako zgodność z prawem. | Oznacz brak ustalenia. |
+
+**Warsztat:** w modelowych 10 pozycjach rejestru siedem ma potwierdzenie przekazania, cztery potwierdzenie zakończenia i trzy oba pola. Oba: 30%; tylko przekazanie: cztery; tylko zakończenie: jedna; żadne: dwie. Liczby opisują stan dokumentacji, nie skuteczność kontroli ani bezpieczeństwo zakładu. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Państwowa Inspekcja Pracy. [Cele i zadania](https://www.pip.gov.pl/o-nas/cele-i-zadania).
@@ -107,5 +122,7 @@ PIP w omówieniu art. 207 i 304 Kodeksu pracy [6] wyjaśnia, że obowiązki orga
 5. PIP. [Obowiązki i prawa pracownika w zakresie BHP](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/obowiazki-i-prawa-pracownika-w-zakresie-bezpieczenstwa-i-higieny-pracy), omówienie art. 210 i 211 Kodeksu pracy. PL, odczyt 30.12.2026. Parafraza autorska; recenzja prawna otwarta.
 
 6. PIP. [Odpowiedzialność i podstawowe obowiązki pracodawcy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/odpowiedzialnosc-i-podstawowe-obowiazki-pracodawcy?tmpl=pdf), omówienie art. 207 i 304. PL, odczyt 30.12.2026. Parafraza autorska; recenzja prawna otwarta.
+
+7. OIP Białystok. [Nowe obowiązki i uprawnienia organów PIP wynikające ze zmiany ustawy](https://bialystok.pip.gov.pl/aktualnosci/nowe-obowiazki-i-uprawnienia-organow-panstwowej-inspekcji-pracy-wynikajace-ze-zmiany-ustawy-o-pip), omówienie art. 26. PL, odczyt 30.12.2026. Parafraza autorska; recenzja prawna otwarta.
 
 Źródła odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie. Nie jest to aktualna porada w indywidualnej sprawie.
