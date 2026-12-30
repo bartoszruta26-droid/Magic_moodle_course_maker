@@ -99,6 +99,21 @@ Arad i wsp. [5] porównali dwie grupy matek przed i po zmianie sposobu przekazyw
 
 **Warsztat:** przygotuj cztery pola modelowego wpisu: dokument otrzymany, wersja omówiona, zakres samodzielnie objaśniony przez odbiorcę, pytania pozostające otwarte. Różnica 82−58 wynosi 24 punkty procentowe; analogicznie różnica samooceny wynosi 15 punktów procentowych. Nie wolno odejmować tych miar od siebie jako miary bezpieczeństwa. Prowadzący ocenia poprawność rozróżnienia, nie zdolność uczestnika do udzielania porad medycznych. Przy rzeczywistym zagrożeniu pomoc ma pierwszeństwo przed dokumentacją.
 
+## 2.3.7. Pracownia wieloetapowego przepływu informacji
+
+Schimmel i wsp. [6] przeanalizowali 2000 wypisów noworodkowych, z których 319 zawierało szczególne zalecenia. W telefonicznej obserwacji po wypisie uczestniczyli rodzice 252 niemowląt z tej grupy; ich dokumenty zawierały 332 odrębne zalecenia. Wykonanie zalecenia, jego omówienie i dostępność usługi po wypisie to różne kwestie. Nie możemy z samych liczb ustalić, dlaczego określona rodzina nie zrealizowała kontaktu medycznego. Badanie w konkretnym ośrodku nie uzasadnia przeniesienia organizacji usług do polskiej praktyki ani obwiniania opiekunów za trudności napotkane w procesie.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WN25 | 332 zalecenia nazwano 332 niemowlętami. | Rozdziel liczbę zaleceń i dzieci. |
+| WN26 | 252 wywiady uznano za pełną grupę 319 dokumentów. | Zachowaj dobór i brakujące informacje. |
+| WN27 | Brak potwierdzonego kontaktu opisano jako świadomą odmowę. | Nie przypisuj intencji. |
+| WN28 | Wysłanie skierowania opisano jako zrealizowaną wizytę. | Rozdziel etapy. |
+| WN29 | Relację telefoniczną nazwano niezależnym dowodem wykonania wszystkich zaleceń. | Zapisz sposób pozyskania i ograniczenie. |
+| WN30 | W rzeczywistym zagrożeniu oczekuje się na potwierdzenie dokumentu. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** oblicz 319/2000 ≈ 16%, a następnie 252/319 ≈ 79%. Pierwsza wartość opisuje dokumenty, druga udział obserwowanych rodzin w określonym zbiorze. Nie są to odsetki zdrowych dzieci. Sporządź fikcyjną notatkę obejmującą informację przekazaną, status potwierdzenia, bariery organizacyjne i właściwą osobę do wyjaśnienia. H5P pozostaje powiązany.
+
 ## Interaktywne H5P
 
 Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty WN1–WN6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle pozostaje otwarta.
@@ -113,5 +128,7 @@ Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s b
 4. Improving Guidance and Maternal Knowledge Retention After Well-Newborn Unit Discharge. [PMID 35075487](https://pubmed.ncbi.nlm.nih.gov/35075487/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i dane ćwiczenia syntetyczne.
 
 5. Arad I, Netzer D, Haramati Z. The impact of nurses and mothers signing the discharge letter on maternal knowledge and satisfaction after discharge from a neonatal unit: a before and after study. Int J Nurs Stud. 2007;44(7):1102–8. [PMID 16844127](https://pubmed.ncbi.nlm.nih.gov/16844127/). EN, abstrakt odczytano 30.12.2026; parafraza, ćwiczenia autorskie.
+
+6. Schimmel MS, Wasserteil N, Perry ZH, Erlichman M. Parents' compliance with specific medical instructions in newborn discharge letters. Paediatr Child Health. 2010;15(10):649–653. [PMID 22131863](https://pubmed.ncbi.nlm.nih.gov/22131863/), DOI 10.1093/pch/15.10.649. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Źródła EN odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie; niezależna recenzja kliniczna i próba importu pozostają otwarte.
