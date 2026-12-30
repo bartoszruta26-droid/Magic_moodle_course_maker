@@ -1149,3 +1149,20 @@ Poniższe źródła stanowią podstawę do pogłębienia wiedzy. Kryteria diagno
 Badanie pacjenta z chorobą neurodegeneracyjną wymaga cierpliwości, powtarzalności i pokory diagnostycznej. Właściwa ocena nie polega na szybkim przypisaniu objawów do znanej nazwy choroby, lecz na uczciwym odróżnieniu tego, co zaobserwowano, od tego, co jest hipotezą. Szczególne znaczenie ma wychwycenie nowych objawów, które mogą świadczyć o współistniejącym stanie ostrym lub odwracalnym.
 
 W centrum postępowania pozostaje człowiek: jego godność, bezpieczeństwo, prawo do informacji, możliwość uczestniczenia w decyzjach i potrzeba wsparcia. Rzetelna dokumentacja, współpraca interdyscyplinarna oraz szacunek dla pacjenta i jego bliskich są równie ważne jak znajomość kryteriów diagnostycznych.
+
+## 26. Pracownia potrzeb opiekunów w kolejnych etapach opieki
+
+Merritt, Hotham i Schrag [25] wykorzystali wywiady częściowo ustrukturyzowane z 36 opiekunami osób z chorobą Parkinsona w 11 krajach europejskich. Z tej grupy 27 osób rekrutowano przez stowarzyszenia, dziewięć z wykorzystaniem poleceń uczestników. W relacjach zwracano uwagę na potrzeby informacji, możliwość uczestniczenia w kontaktach z zespołem oraz poczucie izolacji i brak czasu dla siebie w późniejszych etapach opieki. Badanie jakościowe opisuje doświadczenia i pomaga rozpoznawać ważne obszary, ale nie pozwala obliczyć częstości potrzeb w ogólnej populacji. Potrzeba wsparcia opiekuna i prawo osoby do własnej decyzji pozostają odrębnymi zagadnieniami.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| NO7 | 36 wywiadów w 11 krajach uznano za reprezentatywne badanie wszystkich opiekunów w Europie. | Zachowaj dobór i ograniczenia metody. |
+| NO8 | Relację opiekuna potraktowano jako wypowiedź pacjenta. | Oznacz odrębne źródła i uzyskaj właściwą zgodę. |
+| NO9 | Potrzeby informacyjne obu osób uznano za identyczne. | Sprawdź każdy zakres osobno. |
+| NO10 | Opiekun zgłasza brak czasu na odpoczynek, lecz plan opisuje tylko pacjenta. | Uznaj potrzebę wsparcia opiekuna, bez odbierania autonomii pacjentowi. |
+| NO11 | Wynik jakościowego badania nazwano odsetkiem skuteczności interwencji. | Rozdziel opis doświadczenia i badanie efektów. |
+| NO12 | Pilna sytuacja ma czekać na uzupełnienie karty potrzeb. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** oblicz 27/36 = 75% dla sposobu rekrutacji. Nie interpretuj jako udziału opiekunów wymagających pomocy. W fikcyjnym planie oddziel życzenia osoby, potrzeby opiekuna, uzgodnione wsparcie i status. Nie gromadzimy danych uczestników ani nie zmieniamy leczenia. H5P pozostaje powiązany.
+
+25. Merritt RK, Hotham S, Schrag A. Support Needs in Carers of People With Parkinson's From Early to Later Stages: A Qualitative Study With 36 Carers in 11 European Countries. J Geriatr Psychiatry Neurol. 2023;36(6):505–510. [PMID 37081815](https://pubmed.ncbi.nlm.nih.gov/37081815/) · [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC10578036/), doi:10.1177/08919887231168404. EN, abstrakt i metoda odczytane 30.12.2026. Odsyłacz, recenzja kliniczna otwarta.
