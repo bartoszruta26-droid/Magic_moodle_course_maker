@@ -176,6 +176,22 @@ Raport WHO/Europe z 2026 r. [10] dokumentuje pięciotygodniowy ustrukturyzowany 
 **Ćwiczenie ilościowe:** w fikcyjnej szkole z 25 kart 20 ma sprawdzone źródła, 17 uzyskało recenzję, a 15 spełnia oba wymagania. Wspólny odsetek to 60%, nie 80% ani 68%. Dwie karty przeszły tylko recenzję, pięć tylko kontrolę źródeł, trzy żadną. Napisz uzasadnienie, dlaczego kompletność obu pól nie zastępuje niezależnej oceny przydatności danej karty. Nie udostępniaj danych rzeczywistych osób.
 
 
+### Stacja J. Pochodzenie obrazu a wiarygodność treści
+
+Raport NIST AI 100-4 [11] omawia techniczne metody opisywania pochodzenia treści syntetycznych, między innymi metadane, podpisy cyfrowe i identyfikatory oparte na skrótach danych. Poprawne potwierdzenie integralności pliku wskazuje, że odpowiada on określonej wersji; nie dowodzi prawdziwości zawartych w nim twierdzeń ani tego, że plik ma ważną licencję. Podpis może potwierdzać przypisanie oświadczenia konkretnemu podpisującemu, lecz nie zastępuje niezależnej kontroli merytorycznej. W kursie nie tworzymy materiałów podszywających się pod dokumentację kliniczną.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AI37 | Zgodny skrót pliku uznano za dowód prawdziwości opisu. | Integralność i prawdziwość są odrębne. |
+| AI38 | Brak metadanych nazwano dowodem pochodzenia z AI. | Brak informacji nie ustala pochodzenia. |
+| AI39 | Oznaczenie grafiki jako syntetycznej pominięto w podpisie kursowym. | Zachowaj przejrzystą informację dla odbiorcy. |
+| AI40 | Licencję wywnioskowano z publicznej dostępności obrazu. | Sprawdź odrębne warunki użytkowania. |
+| AI41 | Odczyt metadanych nazwano niezależną recenzją naukową. | To różne procesy. |
+| AI42 | Autentyczną fotografię uznano za automatycznie zgodną z prywatnością. | Wymagana odrębna ocena podstawy i zakresu użycia. |
+
+Przygotuj dla dwóch fikcyjnych infografik metrykę: pochodzenie, wersja, zakres licencji, status weryfikacji merytorycznej i alternatywa tekstowa. Oceniaj kompletność każdego pola, nie estetykę jako zamiennik prawdziwości. Nie wykorzystujemy danych i zdjęć pacjentów. H5P pozostaje powiązany.
+
+
 ## Bibliografia
 
 1. WHO. Ethics and governance of artificial intelligence for health: Guidance on large multi-modal models. ISBN 9789240084759. https://www.who.int/publications/i/item/9789240084759
@@ -193,5 +209,7 @@ Raport WHO/Europe z 2026 r. [10] dokumentuje pięciotygodniowy ustrukturyzowany 
 9. WHO Regional Office for Europe. [Artificial intelligence is reshaping health systems: state of readiness across the WHO European Region](https://www.who.int/europe/publications/i/item/WHO-EURO-2025-12707-52481-81028). 19.11.2025, EN, odczyt 30.12.2026. Odsyłacz do raportu, ćwiczenie autorskie.
 
 10. WHO Regional Office for Europe. [Report of the Knowledge Community on responsible artificial intelligence in health](https://www.who.int/europe/publications/i/item/WHO-EURO-2026-13381-53155-83077). 2026, EN; odsyłacz do raportu, dostęp 30.12.2026. [Omówienie WHO/Europe z 1.09.2026](https://www.who.int/europe/news/item/01-09-2026-progress-on-ai-in-health-should-be-determined-by-strength-of-governance--who-forum-urges). Ćwiczenie autorskie.
+
+11. NIST. [Reducing Risks Posed by Synthetic Content: An Overview of Technical Approaches to Digital Content Transparency](https://www.nist.gov/publications/reducing-risks-posed-synthetic-content-overview-technical-approaches-digital-content). NIST AI 100-4, 2024, EN, doi:10.6028/NIST.AI.100-4; odczyt 30.12.2026. Odsyłacz do raportu, ćwiczenie własne.
 
 Status: praktyczny szkic do recenzji, aktualnej oceny prawnej i próbnego importu Moodle. Nie testowano na danych pacjentów i nie wdrażano oprogramowania.
