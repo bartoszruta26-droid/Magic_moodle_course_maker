@@ -157,6 +157,21 @@ Hietanen i wsp. [9] zastosowali metodologię Q do badania preferencji dzieci w w
 
 W fikcyjnej karcie zapisano, że dziecko chciało słuchać spokojnego wyjaśnienia, opiekun wolał tekst, a profesjonalista proponował ilustrację. Zachowaj trzy odrębne wypowiedzi, następnie zapisz możliwość uzgodnienia formy informacji bez przymusu. Oceniający sprawdza poprawność pochodzenia informacji, nie zdolność dziecka do podejmowania decyzji medycznych. Warsztat wyłącznie dla dorosłych kursantów na syntetycznych kartach; H5P pozostaje powiązany.
 
+### Pracownia I. Uczestnictwo jako wielowymiarowe doświadczenie
+
+Gilljam i wsp. [10] opracowali narzędzie samoopisowe ChiPaC dotyczące doświadczeń dzieci w wieku 6–12 lat związanych z uczestnictwem w opiece. W ocenie trafności treści uczestniczyło 14 zdrowych dzieci, dziewięć pielęgniarek pediatrycznych i osiem dzieci z różnymi chorobami. Analiza właściwości psychometrycznych objęła dane 138 dzieci odwiedzających poradnię pediatryczną. Autorzy wyróżnili cztery obszary: włączenie w kontakt, zaufanie do profesjonalistów, możliwość wpływu i rozumienie informacji. Wniosek dotyczy określonej grupy wiekowej i zastosowanego narzędzia. Nie jest to skala rozpoznawania zaburzeń rozwoju ani miara podstawy prawnej zgody na leczenie. Nie odtwarzamy arkusza ani instrukcji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WY43 | Ocenę treści i analizę psychometryczną połączono w jedną próbę bez sprawdzenia. | Zachowaj odrębne etapy badania. |
+| WY44 | 138 dzieci nazwano liczbą obserwacji każdego elementu w każdej grupie. | Zachowaj liczebność opisaną w źródle. |
+| WY45 | Cztery obszary uznano za cztery stopnie zgody na leczenie. | To różne aspekty doświadczenia uczestnictwa. |
+| WY46 | Jedną wersję wiekową zastosowano do dzieci przedszkolnych. | Wymagana odrębna walidacja, nie uogólniaj. |
+| WY47 | Dziecko ma obowiązek odpowiedzieć na wszystkie pytania. | Zapewnij możliwość odmowy bez negatywnej oceny. |
+| WY48 | Wynik użyto do oceny wartości i dojrzałości osoby. | Narzędzie ma określony cel, nie mierzy godności. |
+
+Przygotuj trzy fikcyjne opisy sytuacji komunikacyjnej: osoba otrzymała wyjaśnienie, osoba mogła wybrać formę informacji, osoba zgłosiła brak zrozumienia. Oznacz odrębnie znaczenie każdego zapisu oraz jego źródło. Zadanie nie jest nową skalą, nie korzysta z danych dzieci i nie służy do oceny ich zdrowia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [NG204, 1.2.3–1.2.5](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
@@ -174,3 +189,5 @@ W fikcyjnej karcie zapisano, że dziecko chciało słuchać spokojnego wyjaśnie
 8. Hietanen M, Nahlén Bose C, Stålberg A, Raghothama J, Meijer S. A Systematic Review on Children's Participation in Healthcare From a Child's Perspective. Scand J Caring Sci. 2025;39(4):e70157. [PMID 41299201](https://pubmed.ncbi.nlm.nih.gov/41299201/), doi:10.1111/scs.70157. Abstrakt odczytano 30.12.2026; link bez reprodukcji materiału. Recenzja pediatryczna otwarta.
 
 9. Hietanen M i wsp. To Choose a Band-Aid: Children's Preferences for Participation in Health Care Situations: Q Methodology Study. JMIR Hum Factors. 2026;13:e89802. [PMID 42013468](https://pubmed.ncbi.nlm.nih.gov/42013468/), doi:10.2196/89802. Abstrakt odczytano 30.12.2026, EN; odsyłacz bez reprodukcji narzędzia. Recenzja pediatryczna otwarta.
+
+10. Gilljam BM, Arvidsson S, Nygren JM, Svedberg P. Child participation in health care (ChiPaC)-Development and psychometric evaluation of a self-report instrument for children's participation in health care. J Clin Nurs. 2020;29(1–2):107–118. [PMID 31531995](https://pubmed.ncbi.nlm.nih.gov/31531995/), doi:10.1111/jocn.15063. EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji narzędzia.
