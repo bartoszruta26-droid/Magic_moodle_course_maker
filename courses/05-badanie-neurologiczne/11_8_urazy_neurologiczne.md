@@ -1171,6 +1171,24 @@ W zbiorze 24 kart 18 posiada datę poprzedniej oceny, 15 opis formy komunikatu, 
 [H5P — cztery pola informacji po urazie](h5p/11_08_cztery_pola_informacji_po_urazie.h5p): autorska infografika z hotspotami, czteroklatkowa animacja GIF bez zapętlenia, trzy zadania z decyzją. Alternatywa tekstowa: tabela UN1–6. Pakiet wymaga bibliotek z manifestu, renderowanie i import do Moodle nieprzetestowane. Niezależna recenzja neurologiczna i ratownicza pozostaje otwarta.
 
 
+## 26. Pracownia kompletności i zrozumiałości informacji wypisowej
+
+W badaniu Park i wsp. [21] analizowano 22 dokumenty wypisowe dotyczące łagodnego urazu mózgu, uzyskane z 55 zaproszonych oddziałów ratunkowych w Korei Południowej. Średnia punktacja kompletności według kryteriów badania wynosiła 10,1 z 30 (SD 2,7). Różne obszary dokumentów miały różne wyniki, a jakość informacji oceniano odrębnym narzędziem. Wyniki nie potwierdzają zrozumienia treści przez odbiorców ani nie określają stanu zdrowia osób. Nie można też przypisać ich oddziałom, które nie dostarczyły dokumentów. W realnej sytuacji nowego pogorszenia po urazie należy natychmiast uzyskać odpowiednią pomoc, nie czekać na uzupełnienie wypisu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UN7 | 22 dokumenty nazwano 22 osobami po urazie. | Rozdziel jednostki. |
+| UN8 | Średnią 10,1/30 opisano jako wynik bezpieczeństwa pacjenta. | To miara kompletności treści. |
+| UN9 | Brak odpowiedzi oddziału oznaczono jako brak instrukcji. | Zapisz niewiadomą. |
+| UN10 | Czytelny dokument uznano za dowód zrozumienia. | Odróżnij format i rzeczywiste zrozumienie. |
+| UN11 | Dane przeniesiono na każdy oddział w Polsce. | Zachowaj kontekst doboru. |
+| UN12 | W rzeczywistym zagrożeniu pomoc uzależniono od kompletności formularza. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** oblicz 22/55=40%. W abstrakcie raportowano 44%, co nie zgadza się z podanymi liczebnościami; różnica wymaga sprawdzenia pełnego tekstu. Nie zastępuj nieustalonego mianownika przypuszczeniem. Abstrakcyjna karta ma 10 z 30 umownych pól, co odpowiada 33,3% kompletności. Nie jest to prawdopodobieństwo powikłania. Zaproponuj neutralne objaśnienie i wskaż, co pozostało nieustalone, bez kwalifikowania rzeczywistej osoby do wypisu. H5P pozostaje powiązany.
+
+21. Park HA, Ahn KO, Yang JN, Park JO. Written discharge instruction evaluation for mild traumatic brain injury from emergency departments. Injury. 2025;112059. [PMID 39616079](https://pubmed.ncbi.nlm.nih.gov/39616079/), DOI 10.1016/j.injury.2024.112059. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+
 ---
 
 **Zasada końcowa:** po urazie najpierw zabezpiecz życie i perfuzję, następnie rozpoznaj lokalizację uszkodzenia, a potem konsekwentnie śledź dynamikę objawów. Prawidłowa ocena neurologiczna jest procesem powtarzalnym, zespołowym i opartym na rzetelnym zapisie – nie jednorazowym testem.
