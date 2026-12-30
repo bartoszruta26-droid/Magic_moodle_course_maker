@@ -85,6 +85,21 @@ Shenkin i wsp. [4] włączyli do syntezy jakościowej 40 badań obejmujących 78
 W abstrakcyjnym modelu różnice dwóch par wynoszą −100 i +100 g; średnia to zero, ale obie pary są różne. Przygotuj metrykę źródła i jednostki bez wnioskowania klinicznego. H5P pozostaje powiązany.
 
 
+### Stacja F. Wskaźniki zgodności dla różnych cech
+
+Adegboye i Heitmann [5] porównali relacje matek dzieci w wieku szkolnym z duńskim rejestrem urodzeń. Analizy trafności obejmowały 1271 matek w zakresie masy urodzeniowej oraz 678 w zakresie wieku ciążowego; odrębna próba oceny powtarzalności obejmowała 359 kobiet. Współczynniki korelacji wewnątrzklasowej (ICC) wyniosły odpowiednio 0,94 i 0,76 dla porównania masy oraz wieku ciążowego. W projekcie różnice kategorii masy dotyczyły 1,6%, wieku ciążowego 16,5%. Są to odrębne właściwości, nie wynik badania rozwoju dziecka. Nie ekstrapolujemy tych wartości na każdą rodzinę lub współczesny rejestr.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WC19 | 1271 + 678 + 359 nazwano liczbą unikatowych matek. | Nie sumuj prób bez informacji o nakładaniu. |
+| WC20 | ICC 0,94 nazwano odsetkiem identycznych zapisów. | To współczynnik zgodności, nie procent identyczności. |
+| WC21 | Różnicę kategorii wieku ciążowego przeniesiono na masę. | Rozdziel zmienne oraz mianowniki. |
+| WC22 | Dwie wartości w takiej samej kategorii uznano za identyczne. | Zachowaj wartości i jednostki, jeśli są dostępne. |
+| WC23 | Brak wpisu z rejestru opisano jako brak zdarzenia. | Oznacz status niewiadomy. |
+| WC24 | Rozbieżność uznano za dowód intencjonalnego wprowadzenia w błąd. | Nie przesądzaj przyczyny; zapisuj źródła neutralnie. |
+
+W modelowej tabeli 20 kart 18 ma zgodną kategorię, a 14 zgodną wartość. Odsetki wynoszą 90% i 70% (różnica 20 punktów procentowych). Przygotuj krótkie podsumowanie, w którym każda miara ma własny mianownik i jednostkę. Dane fikcyjne, bez rozpoznawania zaburzeń rozwoju. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Preterm and low birth weight](https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/preterm-and-low-birth-weight), EN, odczyt 30.12.2026.
@@ -93,5 +108,7 @@ W abstrakcyjnym modelu różnice dwóch par wynoszą −100 i +100 g; średnia t
 3. Petersen JM, Mitchell AA, Van Bennekom C. Validity of maternal recall of gestational age and weight at birth: comparison of structured interview and medical records. Pharmacoepidemiol Drug Saf. 2019. [PMID 30488571](https://pubmed.ncbi.nlm.nih.gov/30488571/), doi:10.1002/pds.4699. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 4. Shenkin SD, Zhang MG, Der G, Mathur S, Mina TH, Reynolds RM. Validity of recalled v. recorded birth weight: a systematic review and meta-analysis. J Dev Orig Health Dis. 2017;8(2):137–148. [PMID 27776565](https://pubmed.ncbi.nlm.nih.gov/27776565/), doi:10.1017/S2040174416000581. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+5. Adegboye ARA, Heitmann BL. Accuracy and correlates of maternal recall of birthweight and gestational age. BJOG. 2008;115(7):886–893. [PMID 18485168](https://pubmed.ncbi.nlm.nih.gov/18485168/), DOI 10.1111/j.1471-0528.2008.01717.x. EN, abstrakt odczytano 30.12.2026.
 
 Recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów.
