@@ -127,6 +127,21 @@ Van Woerden i wsp. [7] wykonali przegląd zakresu literatury dotyczącej udział
 
 22 + 14 + 3 = 39 publikacji; ilościowe stanowią 22/39 ≈ 56,4% włączonych prac. Nie jest to odsetek dzieci. Sporządź metrykę dwóch fikcyjnych artykułów, każdy z własną definicją uczestnictwa, jednostką pomiaru i granicą porównania. H5P pozostaje powiązany.
 
+### Pracownia G. Możliwość udziału a wypowiedź dziecka
+
+Przegląd systematyczny Hietanen i wsp. objął 28 badań dotyczących uczestnictwa w opiece z perspektywy dzieci w wieku 3–12 lat. Synteza jakościowa wyróżniła sześć obszarów, obejmujących m.in. odpowiednią informację, możliwość wyboru, komunikację z personelem, poczucie bezpieczeństwa i przeszkody otoczenia. Autorzy wskazali niedostatek wiedzy o preferencjach dzieci w wieku przedszkolnym. Nie określali obowiązkowego standardu liczby wypowiedzi dziecka. Wiek nie pozwala sam w sobie ustalić preferowanego przez konkretną osobę poziomu uczestnictwa.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź do omówienia |
+|---|---|---|
+| WY31 | Opiekun mówi, że dziecko woli milczeć; nie znamy opinii dziecka. | Nie utożsamiać relacji opiekuna z preferencją dziecka. |
+| WY32 | Dziecko wybiera rysunek zamiast opisu słownego. | Zachować wybraną formę komunikacji, nie interpretować rysunku diagnostycznie. |
+| WY33 | Dziecko chce chwilowo nie odpowiadać. | Uszanować to; nie traktować odmowy jako braku współpracy. |
+| WY34 | Student opisuje sześć tematów jako sześciostopniową skalę. | To kategorie syntezy, nie zwalidowany pomiar ilościowy. |
+| WY35 | Uczestnictwo mylone jest z autonomiczną zgodą na świadczenie. | Rozdzielić możliwość wyrażania preferencji od podstawy prawnej zgody. |
+| WY36 | Wniosek o dzieciach przedszkolnych uznano za równie kompletny jak dla pozostałych. | Wskazać lukę wymienioną przez autorów. |
+
+W parach dorosłych kursantów przeanalizujcie fikcyjną rozmowę o sposobie przedstawienia informacji. Ustalcie, jakie opcje komunikacji oferuje tekst, czy respektuje potrzebę ciszy i czy odróżnia wypowiedzi poszczególnych osób. Na koniec porównajcie zapis przed korektą i po niej, bez tworzenia ankiety diagnostycznej, kontaktu z dziećmi lub nagrań. Celem jest wrażliwa redakcja dokumentacji, nie rozpoznanie choroby.
+
 ## Źródła
 
 1. NICE. [NG204, 1.2.3–1.2.5](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
@@ -140,3 +155,5 @@ Van Woerden i wsp. [7] wykonali przegląd zakresu literatury dotyczącej udział
 6. [Unraveling triadic communication in hospital consultations with adolescents with chronic conditions: the added value of mixed methods research](https://pubmed.ncbi.nlm.nih.gov/21194872/), PMID 21194872, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji dokumentów, ankiet i nagrań. Recenzja pediatryczna otwarta.
 
 7. van Woerden CS, Vroman H, Brand PLP. Child participation in triadic medical consultations: A scoping review and summary of promotive interventions. Patient Educ Couns. 2023;113:107749. [PMID 37126992](https://pubmed.ncbi.nlm.nih.gov/37126992/), doi:10.1016/j.pec.2023.107749, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji danych indywidualnych i narzędzi; recenzja pediatryczna otwarta.
+
+8. Hietanen M, Nahlén Bose C, Stålberg A, Raghothama J, Meijer S. A Systematic Review on Children's Participation in Healthcare From a Child's Perspective. Scand J Caring Sci. 2025;39(4):e70157. [PMID 41299201](https://pubmed.ncbi.nlm.nih.gov/41299201/), doi:10.1111/scs.70157. Abstrakt odczytano 30.12.2026; link bez reprodukcji materiału. Recenzja pediatryczna otwarta.
