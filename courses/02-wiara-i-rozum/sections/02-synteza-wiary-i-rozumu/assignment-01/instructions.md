@@ -244,6 +244,22 @@ W geometrii euklidesowej, jeśli figura jest kwadratem, ma cztery boki. Nie wyni
 
 Wypełnij cztery pola: warunek, wniosek w jego zakresie, typ racji, niewiadoma. Następnie zapisz odrębnie kontrargument i odpowiedź autora. W autokontroli wskaż po jednej mocnej stronie oraz jednym ograniczeniu rekonstrukcji. Nie zmieniamy tematu obowiązkowego, limitu eseju, rubryki ani wagi; przykład jest pomocą do §8 i nie wymaga dodatkowego oddania pracy.
 
+## 15. Pracownia: analiza języka a uzasadnienie twierdzeń
+
+W *Fides et ratio*, nr 84 [10] Jan Paweł II odnosi się do hermeneutyki i analiz języka, uznając ich przydatność dla zrozumienia wiary. Jednocześnie wyraża sprzeciw wobec ograniczenia refleksji wyłącznie do sposobu wyrażania rzeczywistości. W eseju należy odróżnić analizę znaczenia słów od uzasadnienia twierdzenia, które za ich pomocą sformułowano. To rozróżnienie nie przesądza, czy argument danego autora jest poprawny; wymaga lektury jego kontekstu i kontroli przesłanek.
+
+| Karta | Modelowy zapis w eseju | Korekta |
+|---|---|---|
+| A35 | Znajomość definicji uznano za dowód istnienia opisywanego przedmiotu. | Odróżnij analizę pojęcia i twierdzenie o rzeczywistości. |
+| A36 | Przekład słowa uznano za identyczność każdego użycia. | Przytocz kontekst i rozróżnij znaczenia. |
+| A37 | Encyklikę opisano jako odrzucającą analizę języka. | Sprawdź nr 84 i zachowaj wskazaną przydatność tej metody. |
+| A38 | Własną interpretację podano jako cytat z autora. | Oddziel parafrazę, cytat i wniosek. |
+| A39 | Z poprawności językowej wyprowadzono prawdziwość wszystkich przesłanek. | Sprawdź uzasadnienie twierdzenia osobno. |
+| A40 | Krytykę argumentu uznano za ocenę osoby. | Wskaż przedmiot krytyki i szanuj rozmówcę. |
+
+W swoim fikcyjnym przykładzie rozpisz trzy poziomy: określenie znaczenia terminu, twierdzenie i podstawę przyjęcia tego twierdzenia. Następnie zapisz możliwe zastrzeżenie bez przypisywania autorowi cudzych poglądów. Wybierz dwie karty jako autokontrolę szkicu; nie zmieniamy limitu 1000 słów, rubryki ani wagi. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
@@ -260,5 +276,7 @@ Wypełnij cztery pola: warunek, wniosek w jego zakresie, typ racji, niewiadoma. 
 
 8. Tomasz z Akwinu. [Summa theologiae I, q. 19, a. 8, ad 1–3](https://www.corpusthomisticum.org/sth1015.html), LA, Corpus Thomisticum, odczyt 29.12.2026.
 9. Tomasz z Akwinu. [Summa theologiae I, q. 19, a. 8](https://www.newadvent.org/summa/1019.htm), EN, przekład, odczyt 29.12.2026. Odsyłacze bez reprodukcji.
+
+10. Jan Paweł II. [Fides et ratio, nr 84](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 30.12.2026. Parafraza i autorskie przykłady.
 
 **Status:** brak niezależnej recenzji i testu importu Moodle; diagram ma opis alternatywny.
