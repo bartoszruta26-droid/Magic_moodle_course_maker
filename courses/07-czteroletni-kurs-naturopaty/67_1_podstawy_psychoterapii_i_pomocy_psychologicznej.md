@@ -166,6 +166,22 @@ Pakiet WHO dotyczący środowiskowych centrów zdrowia psychicznego [12] przedst
 
 Przygotuj dwie fikcyjne metryki informacji o usługach: źródło, data, zakres, dostępność i niewiadome. Zapisz alternatywną formę kontaktu bez obietnicy uzyskania świadczenia. Nie kontaktujemy się z rzeczywistymi placówkami, nie oceniamy stanu psychicznego ani nie podejmujemy terapii. Zachowujemy H5P.
 
+### Stacja M. Współpraca usług i granice przekazywania informacji
+
+WHO w pakiecie dotyczącym kompleksowych sieci usług zdrowia psychicznego [13] przedstawia przykłady współpracy opieki zdrowotnej z obszarami edukacji, pracy i mieszkalnictwa. W takim ujęciu pomoc nie ogranicza się do świadczenia klinicznego, lecz uwzględnia rzeczywiste warunki życia. Nie oznacza to jednak, że każdy podmiot współpracujący ma dostęp do informacji o stanie zdrowia. Rzecznik Praw Pacjenta [14] przypomina o zrozumiałym przekazywaniu informacji w opiece i ochronie poufności. W warsztacie rozdzielamy informację o zakresie usług, właściwą rolę i zgodny z uprawnieniami kontakt; nie projektujemy indywidualnej terapii.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PY37 | Współpracę organizacji uznano za pełne uprawnienie do danych. | Wymagana odrębna podstawa i niezbędny zakres. |
+| PY38 | Informacja o pomocy mieszkaniowej została opisana jako diagnoza. | Rozróżnij potrzeby społeczne i ocenę kliniczną. |
+| PY39 | Zasób w katalogu nazwano potwierdzoną usługą. | Sprawdź aktualność i dostępność. |
+| PY40 | Prośbę o prostsze objaśnienie nazwano odmową. | Zadbaj o jasność i wybór osoby. |
+| PY41 | Brak odpowiedzi podmiotu uznano za zaplanowaną wizytę. | Zachowaj status oczekujący. |
+| PY42 | Pilne zagrożenie ma czekać na uzgodnienie sieci. | Niezwłocznie wezwij 112. |
+
+Przygotuj fikcyjną mapę usług zawierającą ich zakres, źródło publicznej informacji, dostępność oraz nierozstrzygnięte kwestie. Nie dodawaj danych osobowych, nie podejmuj kontaktów ani nie składaj obietnic uzyskania świadczenia. H5P pozostaje powiązany.
+
+
 ## Bibliografia
 
 1. WHO. Brief structured psychological treatment for adults with depression. https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/depression/brief-structured-psychological-treatment
@@ -186,5 +202,8 @@ Przygotuj dwie fikcyjne metryki informacji o usługach: źródło, data, zakres,
 11. WHO. [Mental health crisis services: promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025721), 2021, EN, odczyt 30.12.2026. Odsyłacz do organizacji usług, przykłady własne.
 
 12. WHO. [Community mental health centres: Promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025769), 2021, EN, odczyt 30.12.2026. Odsyłacz do organizacji usług; ćwiczenia autorskie.
+
+13. WHO. [Comprehensive mental health service networks: promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025844), 2021, EN; odsyłacz do dokumentu, odczyt 30.12.2026.
+14. Rzecznik Praw Pacjenta. [Poznaj prawa pacjenta – prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji), PL, odczyt 30.12.2026; przed realnym zastosowaniem sprawdzić aktualną podstawę prawną.
 
 Źródła sprawdzono 24, 29 i 30.12.2026. Cel rozbudowy 2500–3500 słów. Opracowanie czteroletniego kursu, wymagające niezależnej recenzji psychologiczno-klinicznej i próbnego importu Moodle.
