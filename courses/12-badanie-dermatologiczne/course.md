@@ -194,6 +194,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 8.1.2. Ujścia mieszków
 - 8.1.3. Łuszczenie
 
+[Teoria](modul-08/08-01/rozdzial.md)
+
 ### 8.2. Utrata włosów
 
 - 8.2.1. Rozkład
