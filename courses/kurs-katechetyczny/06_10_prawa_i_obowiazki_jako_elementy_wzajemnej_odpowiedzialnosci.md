@@ -114,6 +114,21 @@ Katechizm w nr 1934–1938 [7] uzasadnia równą godność ludzi ich wspólnym p
 
 W fikcyjnym modelu 20 kart zadań 14 wskazuje dobrowolny zakres, 13 dostępny sposób wykonania, dziewięć oba. Oba: 45%; tylko zakres: pięć; tylko sposób: cztery; żadne: dwie. Przygotuj dwie alternatywy organizacyjne uwzględniające możliwości osób; nie traktuj kompletności karty jako miary wiary lub moralności. H5P pozostaje powiązany.
 
+## 9. Pracownia J. Odpowiedzialność obywatelska i bezpieczna droga sprzeciwu
+
+KKK 2238–2242 [8] ujmuje odpowiedzialność wobec władz publicznych w związku z dobrem społecznym, uczciwością, sprawiedliwością i wolnością. Sumienie nie jest uzasadnieniem automatycznego odrzucenia każdego obowiązku; zarazem szacunek dla urzędu nie wyklucza rzeczowej krytyki decyzji ani obrony praw przed nadużyciem władzy. Katecheza przedstawia tu zasadę moralną, nie rozstrzyga obowiązywania konkretnych przepisów podatkowych, administracyjnych lub karnych. Ocena prawna konkretnej sprawy wymaga odrębnej kompetencji. W odniesieniu do wspólnoty religijnej analogicznie odróżniamy sprawowanie powierzonej funkcji od roszczenia do nieograniczonej kontroli nad osobą.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| SO19 | Szacunek dla urzędu utożsamiono z zakazem zgłaszania nieprawidłowości. | Rozdziel godność osoby, kompetencję i ocenę decyzji. |
+| SO20 | Prywatyzację korzyści nazwano dobrem wspólnym. | Zapytaj o rzeczywistych beneficjentów i sprawiedliwość działania. |
+| SO21 | Lider obiecuje zwolnić członka od obowiązku wynikającego z prawa cywilnego. | Nie przypisuj mu kompetencji bez właściwej podstawy. |
+| SO22 | Uczestnika zmuszono do ujawnienia przekonań jako warunku pomocy. | Ochrona godności i prywatności ma pierwszeństwo. |
+| SO23 | Skargę rozpatruje wyłącznie osoba, której ona dotyczy. | Zapewnij niezależną, bezpieczną drogę rozpoznania. |
+| SO24 | Samą obietnicę naprawy przedstawiono jako zakończenie sprawy. | Odróżnij deklarację i potwierdzony rezultat. |
+
+Przygotuj fikcyjną kartę decyzji: dobro chronione, źródło normy, adresat obowiązku, uprawnienie do działania oraz legalna droga wyjaśnienia. Przedstaw propozycję proporcjonalnej naprawy bez nacisku na sumienie drugiego człowieka. Ocenie podlega uzasadnienie, nie deklarowany światopogląd. Zachowujemy istniejący H5P.
+
 ## Bibliografia
 
 1. Katechizm Kościoła Katolickiego. Dobro wspólne, 1905–1912. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
@@ -126,5 +141,7 @@ W fikcyjnym modelu 20 kart zadań 14 wskazuje dobrowolny zakres, 13 dostępny sp
 6. KKK 1929–1933. [Respect for the human person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), EN, odczyt 29.12.2026. Karty autorskie; niezależna recenzja teologiczna i prawna otwarta.
 
 7. KKK 1934–1938. [Equality and differences among men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html), EN; [LA](https://www.vatican.va/archive/catechism_lt/p3s1c2a3_lt.htm), odczyt 30.12.2026. Parafraza i karty autorskie.
+
+8. KKK 2238–2242. [The Authorities In Civil Society](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/v_the_authorities_in_civil_society.html), EN; [ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a4_sp.html), odczyt 30.12.2026. Parafraza i karty autorskie.
 
 Dostęp: 24, 29 i 30.12.2026. Wymagane niezależna recenzja, dalsza rozbudowa do standardu pełnej lekcji i próba importu Moodle.
