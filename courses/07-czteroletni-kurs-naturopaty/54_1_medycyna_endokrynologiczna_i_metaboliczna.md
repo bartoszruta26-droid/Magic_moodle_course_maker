@@ -157,6 +157,22 @@ W badaniu *Optimising Health Literacy and Access of Service Provision to Communi
 
 Przygotuj trzy fikcyjne metryki: preferencja, dostępna forma informacji, status sprawdzenia zrozumienia. Nie wykorzystujemy danych pacjentów ani nie testujemy procedur. H5P pozostaje powiązany.
 
+### Stacja H. Ocena wiedzy po dwóch różnych okresach
+
+Koonce i wsp. [10] zbadali dostosowanie informacji edukacyjnych do potrzeb dorosłych osób z cukrzycą typu 2 w placówkach środowiskowych. Do badania randomizowanego włączono 160 osób: 81 w grupie interwencji i 79 w grupie kontrolnej. W grupie interwencji przyrost średniej liczby poprawnych odpowiedzi wynosił 2,66 po dwóch tygodniach i 2,46 po sześciu tygodniach. Są to wyniki konkretnego testu wiedzy; nie określają procentowej poprawy glikemii ani umiejętności każdej osoby. Nie należy też uznawać samej różnicy pomiędzy dwoma oszacowaniami za statystycznie potwierdzony spadek.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| EM25 | Przyrost 2,66 odpowiedzi nazwano poprawą stanu zdrowia o 2,66%. | Wskaż miarę wiedzy, nie wynik kliniczny. |
+| EM26 | 81 osób przypisano całej próbie. | Zachowaj podział grup 81 i 79. |
+| EM27 | Dwa okresy oceny uznano za dwóch niezależnych uczestników. | Rozróżnij osobę i powtórzenie pomiaru. |
+| EM28 | Różnicę 0,20 nazwano potwierdzoną utratą umiejętności. | Potrzebna analiza niepewności tego porównania. |
+| EM29 | Preferencję formy edukacji nazwano wrodzonym, niezmiennym typem ucznia. | Rozróżnij preferencje i dowody skuteczności metod. |
+| EM30 | Wynik testu uznano za uprawnienie do zmiany farmakoterapii. | Decyzja kliniczna pozostaje odrębna. |
+
+Przygotuj trzy fikcyjne warianty wyjaśnienia tego samego terminu organizacyjnego: tekst, infografikę z alternatywą i krótki dialog. Kryterium jest równoważność przekazu, nie przypisanie uczestnika do typu uczenia się. Nie wykorzystujemy danych pacjentów i nie projektujemy terapii. H5P pozostaje powiązany.
+
+
 ## Bibliografia
 
 1. American Diabetes Association Professional Practice Committee. 5. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S95. https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well
@@ -172,5 +188,7 @@ Przygotuj trzy fikcyjne metryki: preferencja, dostępna forma informacji, status
 8. Computer-based programmed instruction did not improve the knowledge retention of medication instructions of individuals with type 2 diabetes mellitus. [PMID 24168837](https://pubmed.ncbi.nlm.nih.gov/24168837/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji instruktażu.
 
 9. Optimising Health Literacy and Access of Service Provision to Community Dwelling Older People with Diabetes Receiving Home Nursing Support. [PMID 27668261](https://pubmed.ncbi.nlm.nih.gov/27668261/), EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy edukacji.
+
+10. Koonce TY, Giuse NB, Kusnoor SV, Hurley S, Ye F. A personalized approach to deliver health care information to diabetic patients in community care clinics. J Med Libr Assoc. 2015;103(3):123–130. [PMID 26213503](https://pubmed.ncbi.nlm.nih.gov/26213503/), doi:10.3163/1536-5050.103.3.004. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 **Status:** opracowanie do niezależnej recenzji medycznej, weryfikacji lokalnych zakresów kompetencji i próbnego importu Moodle. Nie przeprowadzono żadnych świadczeń na pacjentach.
