@@ -1171,6 +1171,21 @@ flowchart TD
 
 ---
 
+### Pracownia jakości zapisu wywiadu rodzinnego i zakresu potwierdzenia
+
+Badanie *Is inadequate family history a barrier to diagnosis in CADASIL?* [27] dotyczyło 40 osób z wcześniej potwierdzonym CADASIL, ocenianych w poradni neurogenetycznej. W początkowej dokumentacji u 30% badanych zapisano nieprawidłowo brak istotnej historii neurologicznej w rodzinie. Po ustrukturyzowanym wywiadzie ustalono informacje dotyczące m.in. 182 krewnych pierwszego i 242 drugiego stopnia. Nie jest to próba reprezentatywna dla wszystkich pacjentów neurologicznych; retrospektywna analiza w wybranej grupie z potwierdzoną chorobą nie pozwala obliczać indywidualnego prawdopodobieństwa rozpoznania na podstawie samego wywiadu. Wynik pokazuje potrzebę rozróżnienia niepełnego zapisu od potwierdzonego braku obciążenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| RF1 | 30% nazwano częstością CADASIL w poradniach neurologicznych. | To udział nieprawidłowych początkowych zapisów w wybranej próbie. |
+| RF2 | 182 i 242 krewnych nazwano 424 osobami badanymi genetycznie. | Liczby odnoszą się do zidentyfikowanych krewnych, nie potwierdzonych wyników. |
+| RF3 | Brak zapisu rodzinnego oznaczono jako ujemny wynik genetyczny. | Zachowaj status nieustalony. |
+| RF4 | Zbliżony opis objawu przypisano temu samemu rozpoznaniu. | Odróżnij relację od zweryfikowanej diagnozy. |
+| RF5 | Chce się pozyskać dokumentację krewnego bez uprawnienia. | Nie kontaktuj się z nim ani nie pozyskuj prywatnych danych w ćwiczeniu. |
+| RF6 | Formularz ma opóźniać pomoc w nagłym zagrożeniu. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+Na fikcyjnym rodowodzie zapisujemy wyłącznie powiązanie, relację, czas i status potwierdzenia. Rozdziel brak informacji i potwierdzoną nieobecność zdarzenia. Nie wykonujemy badań ani nie stawiamy rozpoznań. H5P pozostaje powiązany.
+
 ## 29. Podsumowanie
 
 Wywiad chorobowy, rodzinny i środowiskowy jest narzędziem porządkującym etiologiczne rozumowanie neurologiczne. Jego jakość zależy nie od liczby pytań, lecz od trafności, chronologii, weryfikacji i oddzielania faktów od hipotez.
@@ -1225,6 +1240,8 @@ Rzetelny wywiad pozwala spojrzeć na objawy jako na część historii człowieka
 
 25. CDC. [About Family Health History](https://www.cdc.gov/family-health-history/about/), EN, dostęp 26.12.2026.
 26. MedlinePlus Genetics. [What does it mean if a disorder seems to run in my family?](https://medlineplus.gov/genetics/understanding/inheritance/runsinfamily/), EN, dostęp 26.12.2026.
+
+27. Is inadequate family history a barrier to diagnosis in CADASIL? [PMID 16218915](https://pubmed.ncbi.nlm.nih.gov/16218915/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji; recenzja neurologiczna i genetyczna otwarta.
 
 ### Materiały edukacyjne
 
