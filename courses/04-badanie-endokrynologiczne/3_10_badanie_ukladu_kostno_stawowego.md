@@ -1342,4 +1342,21 @@ Przygotuj opis badania fikcyjnego pacjenta z bólem pleców, obniżeniem wzrostu
 
 [H5P: miejsce, skala, LSC, upadki](h5p/03_10_miejsce_skala_lsc_upadki.h5p) — hotspoty, porównanie obrazów, autorski GIF, trzy zadania. Alternatywa tekstowa: tabela i opis stacji. Pakiet do testu w Moodle, materiał do recenzji endokrynologicznej i rehabilitacyjnej. Źródła publiczne EN, sprawdzone 27.12.2026, odsyłacze bez kopiowania grafik.
 
+## 29. Warsztat: precyzja pomiaru a metryka pracowni
+
+Nelson i wsp. [26] analizowali precyzję densytometrii w zależności od miejsca pomiarowego i technika. Badanie obejmowało ośmiu techników, z których każdy przeprowadził ocenę precyzji w grupach po 30 osób. W obrębie wybranych obszarów bliższej części kości udowej wykazano różnice między technikami. Inaczej kształtowały się wyniki dla odcinka lędźwiowego i zależności od budowy ciała. Wyniki nie uzasadniają przyjmowania jednego uniwersalnego LSC dla wszystkich ośrodków. Pracownia powinna właściwie ustalić własną precyzję i warunki porównywania badań zgodnie z aktualnymi standardami; uczestnik nie wykonuje tych pomiarów ani nie wyznacza wskazań do obrazowania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KS1 | Wartość precyzji w jednym miejscu przeniesiono na inne. | Zachowaj lokalizację. |
+| KS2 | Ośmiu techników nazwano ośmioma pacjentami. | Rozdziel jednostki analizy. |
+| KS3 | Próg z jednego ośrodka zastosowano bez sprawdzenia do drugiego. | Oznacz ograniczenie i sprawdź właściwy dokument. |
+| KS4 | Zmianę statystyczną opisano jako gwarancję klinicznej poprawy. | Rozdziel wykrywalność zmiany i wynik zdrowotny. |
+| KS5 | Brak metryki porównania uznano za stabilny wynik. | Oznacz niewiadomą. |
+| KS6 | Modelowa karta ma rozstrzygać o zmianie leczenia. | Nie; właściwy zespół ocenia całokształt. |
+
+**Ćwiczenie:** dwie abstrakcyjne pracownie mają różne umowne wartości graniczne A=2 i B=4. Dla tej samej syntetycznej różnicy 3 wniosek o przekroczeniu danego progu jest odmienny. Nie są to dane BMD ani zalecane wartości LSC. Przygotuj opis metryki i ograniczenia bez wykonywania badań. H5P pozostaje powiązany.
+
+26. Nelson L, Gulenchyn KY, Atthey M, Webber CE. Is a fixed value for the least significant change appropriate? J Clin Densitom. 2010;13(1):18–23. [PMID 20171565](https://pubmed.ncbi.nlm.nih.gov/20171565/), DOI 10.1016/j.jocd.2009.10.001. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny. Recenzja kliniczna otwarta.
+
 *Koniec rozdziału 3.10. Następny punkt konspektu: 3.11. Dokumentacja wyników badania fizykalnego.*
