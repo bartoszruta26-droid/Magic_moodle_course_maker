@@ -140,6 +140,21 @@ W badaniu prospektywnym [7] porównano ocenę czystości powierzchni szpitalnych
 
 290/293 ≈ 99,0% powierzchni z ocenami wszystkimi czterema metodami. W modelowym zbiorze 20 kart 16 zawiera wynik A, 15 wynik B, 12 oba. Oba: 60%; tylko A: cztery; tylko B: trzy; żadne: jedna. Oceniający sprawdza poprawność tabeli i metrykę źródła, nie bezpieczeństwo rzeczywistej powierzchni. H5P pozostaje powiązany.
 
+### Stacja N. Wskaźnik wykonania czynności i niezależny wynik środowiskowy
+
+Fattorini i wsp. ocenili 218 powierzchni łazienek w szpitalu z użyciem wskaźnika fluorescencyjnego. Raportowali różnice między powierzchniami i oddziałami oraz brak widocznej korelacji między wynikiem usunięcia znacznika a zanieczyszczeniem mikrobiologicznym. Wskaźnik śladu może dawać informację o wykonaniu określonej czynności, ale nie jest samodzielnym dowodem bezpieczeństwa mikrobiologicznego. Badanie szpitalne nie wyznacza prawnej normy dla gabinetu masażu. W tej pracowni nie stosujemy znaczników, lamp, substancji ani badań mikrobiologicznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PS37 | 218 powierzchni nazwano 218 pomieszczeniami. | Zachowaj jednostkę obserwacji. |
+| PS38 | Zapis wykonania czynności nazwano ujemnym wynikiem mikrobiologii. | To różne źródła i miary. |
+| PS39 | Brak widocznej korelacji uznano za dowód braku jakiegokolwiek związku w każdym miejscu. | Wniosek ogranicz do projektu i jego metod. |
+| PS40 | Wynik jednego oddziału przeniesiono na każdy typ powierzchni. | Rozdziel miejsce, materiał, zakres i czas oceny. |
+| PS41 | Nie ma zapisu wyniku, więc wpisano „bezpieczna”. | Brak danych oznacza niepotwierdzony status. |
+| PS42 | Fikcyjna karta ma zastąpić ocenę uprawnionego personelu. | Dokument szkoleniowy nie jest decyzją sanitarną. |
+
+**Stanowisko dokumentacyjne.** Porównaj dwie fikcyjne tabele: w pierwszej 18 z 20 wierszy ma status wykonania czynności, w drugiej 12 z 20 ma odrębny wynik oceny; nie podano identyfikatorów łączących wiersze. Nie można obliczyć rzeczywistej zgodności obu zbiorów, tylko ich osobne udziały 90% i 60%. Wspólnie zaprojektuj metrykę identyfikacji powierzchni, rodzaju informacji i osoby odpowiedzialnej. Nie definiuj parametrów dezynfekcji ani nie dopuszczaj rzeczywistego stanowiska do pracy na podstawie ćwiczenia. Do recenzji BHP i sanitarnej.
+
 ## Źródła
 
 1. ELI. [Dz.U. 2022 poz. 402 — tekst jednolity rozporządzenia o pomieszczeniach i urządzeniach podmiotów leczniczych](https://eli.gov.pl/eli/DU/2022/402/ogl), PL, w szczególności rozdział wymagań ogólnych. Przed zastosowaniem sprawdzić aktualne zmiany i zakres.
@@ -154,6 +169,8 @@ W badaniu prospektywnym [7] porównano ocenę czystości powierzchni szpitalnych
 6. CDC. [Environmental Cleaning Procedures, § 4.8, tabele 29–30](https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html), EN, odczyt 29.12.2026. Odsyłacz do porównania metod i ograniczeń; materiał dydaktyczny nie jest instrukcją sanitarną.
 
 7. [Effectiveness of visual inspection compared with non-microbiologic methods to determine the thoroughness of post-discharge cleaning](https://pubmed.ncbi.nlm.nih.gov/24088298/), PMID 24088298, EN, abstrakt odczytano 30.12.2026. Odsyłacz, nie reprodukcja procedur; recenzja sanitarna otwarta.
+
+8. Fattorini M i wsp. Use of a fluorescent marker for assessing hospital bathroom cleanliness. Am J Infect Control. 2016;44(9):1066–1068. [PMID 27179392](https://pubmed.ncbi.nlm.nih.gov/27179392/), doi:10.1016/j.ajic.2016.03.030, EN. Abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji procedur.
 
 Usunięto ogólny szablon zabiegowy oraz nieuzasadnione stałe parametry. Poprzednia wersja pozostaje w historii Git. Zachowano indeks, ścieżkę i konfigurację kursu. Recenzja i Moodle otwarte.
 
