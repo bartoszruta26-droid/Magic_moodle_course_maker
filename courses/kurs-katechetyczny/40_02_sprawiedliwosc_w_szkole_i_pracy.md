@@ -59,7 +59,24 @@ W parach podziel fikcyjny komunikat nauczyciela na fakty, wymagania i uzasadnien
 
 Pakiet H5P obejmuje cztery hotspoty, cztery wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami oraz alternatywę tekstową. Oceniane są rzetelność uzasadnienia, granice wniosków i umiejętność przedstawienia stanowiska bez presji. Pakiet content-only wymaga bibliotek z manifestu, weryfikacji importu, renderowania oraz dostępności w Moodle. Nie zmieniamy konfiguracji ani ocen kursu.
 
+## 6. Pracownia C. Wynagrodzenie, umowa i godność pracy
+
+KKK 2434–2435 [3] przedstawia uczciwe wynagrodzenie jako moralny wymóg sprawiedliwości oraz omawia warunki moralnej dopuszczalności zbiorowego sprzeciwu w sprawach pracy. Sam fakt podpisania umowy nie wyczerpuje moralnej oceny wynagrodzenia. Nie wynika stąd jednak automatyczny sposób obliczenia stawki ani rozstrzygnięcie zgodności konkretnej umowy z prawem obowiązującym w Polsce. W katechezie odróżniamy trzy płaszczyzny: moralną ocenę postępowania, aktualne przepisy prawa oraz rzeczywisty stan faktyczny. Nie utożsamiamy też żądania sprawiedliwości z odwetem. Zasada godności obejmuje każdą osobę, niezależnie od jej roli zawodowej.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź wzorcowa |
+|---|---|---|
+| SP13 | Podpis wystarcza do uznania każdej płacy za moralnie sprawiedliwą. | KKK wskazuje, że potrzebna jest szersza ocena moralna. |
+| SP14 | Moralną zasadę przeliczono na konkretną stawkę godzinową. | Nie zastępuje ona przepisów i danych właściwej sprawy. |
+| SP15 | Wartość osoby utożsamiono z wydajnością. | Praca służy człowiekowi, godność nie jest wynikiem pomiaru. |
+| SP16 | Każdy sprzeciw uznano za przemoc. | Rozróżnij pokojowe dochodzenie praw od naruszania praw innych osób. |
+| SP17 | Brak odpowiedzi na zgłoszenie opisano jako rozstrzygnięcie. | Zapisz sprawę jako nierozstrzygniętą. |
+| SP18 | Pracownicy mają ujawnić wynagrodzenia na zajęciach. | Stosuj wyłącznie dane fikcyjne. |
+
+**Warsztat:** przygotuj neutralne objaśnienie dla fikcyjnego zespołu: co wiadomo, jaka zasada moralna ma zastosowanie, czego jeszcze brakuje i gdzie można uzyskać właściwą poradę. Nie ustalaj winy ani prawnego wyniku sprawy.
+
 ## Źródła
 
 1. KKK 1807. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN, odczyt 30.12.2026.
 2. Sobór Watykański II. [Gaudium et spes, 29–30](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), EN, 1965, odczyt 30.12.2026. Parafrazy i autorskie ćwiczenia. Recenzja i Moodle otwarte.
+
+3. KKK 2434–2435. [Economic activity and social justice](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/iv_economic_activity_and_social_justice.html), EN, odczyt 30.12.2026. Parafraza autorska; recenzja teologiczna i prawna otwarta.
