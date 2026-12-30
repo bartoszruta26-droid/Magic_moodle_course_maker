@@ -1,0 +1,57 @@
+# 7.3. Badanie otoczenia — pracownia porównywalności obrzęku
+
+> Uzupełnienie do istniejącego [rozdziału](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/0c0bf3ff7ef2df015cbfa73eb09dc13ff2108698/courses/12-badanie-dermatologiczne/modul-07/07-03/rozdzial.md) i [pracowni](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/0c0bf3ff7ef2df015cbfa73eb09dc13ff2108698/courses/12-badanie-dermatologiczne/modul-07/07-03/praktyka.md) na main. Nie zastępuje ich. Szkic dydaktyczny do recenzji klinicznej; pracujemy wyłącznie na fikcyjnych danych i opisach, bez badania uczestników.
+
+## 1. Cel
+
+W rozdziale należy odróżniać opis widocznej zmiany skóry, jej otoczenia, relację o dolegliwościach i dodatkowe wyniki pomiarowe. Kursant rozpoznaje, że porównanie wymaga zgodności rodzaju wielkości, obszaru, metody oraz czasu. Wielkość obwodu lub objętości nie jest automatycznie miarą ilości płynu chłonnego ani rozpoznaniem przyczyny obrzęku.
+
+## 2. Metody i granice danych
+
+Heroes i wsp. [1] oceniali właściwości metod pomiaru u 47 osób z obrzękiem limfatycznym kończyn dolnych oraz 30 zdrowych osób kontrolnych. Dwoje oceniających przeprowadziło wielokrotne pomiary, a 50 uczestników oceniono ponownie po dwóch tygodniach. Autorzy raportowali różną powtarzalność poszczególnych wielkości; całkowite objętości były w ich projekcie bardziej wiarygodne niż obliczane różnice między kończynami. Wynik nie stanowi dowodu, że jedna metoda jest najlepsza dla wszystkich populacji, ani podstawy do samodzielnego postępowania klinicznego.
+
+W przeglądzie systematycznym [2] uwzględniono 23 publikacje dotyczące właściwości różnych sposobów oceny obrzęku kończyn dolnych, w tym wielkości objętościowych i cech tkanek. Autorzy wskazali na ograniczoną ilość danych oraz potrzebę dalszych badań trafności, czułości na zmianę i wykonalności. W dokumentacji ważna jest zgodność pytania z rodzajem miary; nie można zastąpić jednej właściwości drugą tylko dlatego, że obie dotyczą obrzęku.
+
+| Pole | Co należy rozróżnić | Przykład braku |
+|---|---|---|
+| Obszar | Identyfikator regionu i strony | „Noga” bez wskazania okolicy |
+| Wielkość | Obwód, objętość, różnica lub inna miara | Wartość bez jednostki |
+| Źródło | Relacja, zapis pomiarowy i opis badania | Nieznane pochodzenie |
+| Czas i metoda | Data, warunki i definicja porównania | Brak informacji o sposobie uzyskania |
+
+```mermaid
+flowchart TD
+ A[Dwa zapisy] --> B[Obszar i wielkość]
+ B --> C[Źródło i czas]
+ C --> D{Porównywalne?}
+ D -->|Nieustalone| E[Zachowaj wyniki osobno]
+ D -->|Potwierdzone| F[Oblicz różnicę w modelu]
+ E --> G[Recenzja kliniczna]
+ F --> G
+```
+
+## 3. Stacja A. Praktyczne karty
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO1 | 47 osób z obrzękiem i 30 kontrolnych uznano za 77 osób z obrzękiem. | Zachowaj podgrupy. |
+| BO2 | 50 osób ponownie ocenionych nazwano całą próbą. | Rozróżnij etapy i liczebności. |
+| BO3 | Obwód i objętość połączono w jedną kolumnę. | Rozdziel wielkości i jednostki. |
+| BO4 | Równe objętości dwóch kończyn uznano za dowód braku problemu obustronnego. | Nie rozstrzygaj klinicznie na podstawie samej różnicy stron. |
+| BO5 | Brak wcześniejszej metody zastąpiono domysłem. | Pozostaw zakres porównania niepotwierdzony. |
+| BO6 | Formularz ma opóźniać pomoc przy realnym nagłym zagrożeniu. | Natychmiast wezwać 112/999. |
+
+## 4. Stacja B. Różnice przy zmianach obustronnych
+
+W abstrakcyjnym modelu A i B mają po 100 umownych jednostek w pierwszym zapisie, po 110 w drugim. Różnica między A i B nadal wynosi zero; każda wartość wzrosła o dziesięć. Nie jest to przykład danych pacjenta ani kliniczny próg. Porównaj drugi wariant, w którym A ma 110, B 100. Zmiana A jest taka sama, różnica stron już inna. Zapisz te wielkości osobno i uzasadnij, dlaczego samo porównanie stron nie informuje o wszystkich zmianach.
+
+## 5. H5P i rubryka
+
+[H5P: cztery pola porównywalności obrzęku](porownywalnosc_obrzeku.h5p) — klikalna infografika, wybór etapów, animacja GIF, trzy decyzje i indywidualne objaśnienia. Alternatywa tekstowa: BO1–BO6 i stacja B. Pakiet content-only wymaga sprawdzenia bibliotek, renderowania oraz dostępności w Moodle. Rubryka obejmuje jednostkę, zakres, źródło, rachunek i niepewność. Nie wykonujemy pomiarów, ucisków ani prób na uczestnikach; decyzja o realnym postępowaniu klinicznym należy do właściwych specjalistów.
+
+## Źródła
+
+1. Heroes AK i wsp. Reliability, concurrent validity, and clinical feasibility of measurement methods determining volume in patients with lower limb lymphedema and healthy controls. Disabil Rehabil. 2025. [PMID 38975645](https://pubmed.ncbi.nlm.nih.gov/38975645/), doi:10.1080/09638288.2024.2374482.
+2. Clinimetric properties of clinical objective measurement methods for screening, diagnosis, and/or evaluation of lower limb lymphoedema: a systematic review with narrative synthesis of results. [PMID 39949107](https://pubmed.ncbi.nlm.nih.gov/39949107/).
+
+Streszczenia EN odczytano 30.12.2026; odsyłacze bez reprodukcji procedur i rycin. Recenzja kliniczna otwarta.
