@@ -202,6 +202,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 8.2.2. Łamliwość
 - 8.2.3. Cechy bliznowacenia
 
+[Teoria](modul-08/08-02/rozdzial.md)
+
 ### 8.3. Aparat paznokciowy
 
 - 8.3.1. Płytka
