@@ -1219,3 +1219,20 @@ Rzetelne neuroobrazowanie służy pacjentowi wtedy, gdy jest wykonane we właśc
 **Stacja 1:** dla A–C uzupełnij źródło, identyfikator i status każdego opisanego wyrobu. **Stacja 2:** dla D–F zapisz niespełnione pola i adresata pytania, bez podawania parametrów. Przy pilnym zagrożeniu właściwa pomoc nie czeka na ukończenie ćwiczenia. 
 
 [H5P — model, źródło, warunki, pilność](h5p/12_01_model_zrodlo_warunki_pilnosc.h5p): cztery hotspoty, porównanie obrazów, autorski GIF oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela i opis stacji. Źródła FDA, EN, sprawdzone 27.12.2026; bez kopiowania dokumentów i oznakowań producentów. Recenzja radiologiczna i testy Moodle otwarte.
+
+## 32. Warsztat: ujemny opis obrazowania a niepewność kliniczna
+
+W metaanalizie Edlowa i wsp. [21] włączono 12 publikacji obejmujących 3236 osób z klinicznym rozpoznaniem ostrego udaru niedokrwiennego. Oszacowanie łącznego udziału ujemnych wyników DWI wyniosło 6,8% (95% CI 4,9–9,3%). W podzbiorze badań z informacją o obszarze unaczynienia (1023 osoby) ujemne DWI było związane z niedokrwieniem w krążeniu tylnym. Jest to wynik dotyczący osób z rozpoznaniem klinicznym, a nie prawdopodobieństwo udaru u każdej osoby z ujemnym badaniem. Odróżniamy wynik konkretnej sekwencji od całej oceny radiologicznej i klinicznej. W faktycznych nowych objawach sugerujących udar konieczna jest natychmiastowa pomoc medyczna, niezależnie od wcześniejszego wyniku obrazowania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| NI1 | 12 publikacji nazwano dwunastoma osobami. | Rozdziel jednostki. |
+| NI2 | 6,8% opisano jako ryzyko udaru po każdym ujemnym MR. | Zachowaj mianownik i kierunek warunkowania. |
+| NI3 | Podzbiór 1023 osób dodano do całego zbioru. | Uwzględnij zawieranie się grup. |
+| NI4 | Wynik jednej sekwencji utożsamiono z pełnym opisem wszystkich serii. | Wskaż zakres dokumentu. |
+| NI5 | Przedział ufności zastąpiono pojedynczą wartością. | Zachowaj niepewność. |
+| NI6 | Nowe objawy mają czekać na porównanie obrazów. | Natychmiast wezwać 112/999 w realnym zagrożeniu. |
+
+**Ćwiczenie:** w fikcyjnym modelu 100 kart należących do zbioru A siedem zawiera wynik X ujemny. Nie znamy częstości A w zbiorze wszystkich kart z wynikiem X ujemnym. Zapisz oba odmienne pytania, bez interpretacji obrazów pacjentów ani kwalifikowania do terapii. H5P pozostaje powiązany.
+
+21. Edlow BL, Hurwitz S, Edlow JA. [Diagnosis of DWI-negative acute ischemic stroke: A meta-analysis](https://pubmed.ncbi.nlm.nih.gov/28615423/). Neurology. 2017;89(3):256–262. DOI: 10.1212/WNL.0000000000004120. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja neurologiczna i radiologiczna oraz Moodle otwarte.
