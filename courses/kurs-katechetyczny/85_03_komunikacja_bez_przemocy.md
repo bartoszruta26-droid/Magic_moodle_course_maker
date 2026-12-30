@@ -101,6 +101,21 @@ W *Amoris laetitia* 103–105 [5] Franciszek odróżnia doświadczenie oburzenia
 
 W 16 modelowych komunikatach 12 opisuje konkretne zdarzenie, 10 wskazuje granicę, osiem oba. Oba: 50%; tylko zdarzenie: cztery; tylko granica: dwie; żadne: dwie. Opracuj dwa zdania dotyczące fikcyjnej różnicy organizacyjnej, zachowując możliwość odmowy i bez oceniania uczuć. Nie zmuszaj do rozmowy ani nie gromadź prywatnych danych. H5P pozostaje powiązany.
 
+## 9. Pracownia I. Równa godność i odpowiedzialność za krzywdę
+
+W *Amoris laetitia* 54 [6] Franciszek potępia przemoc wobec kobiet i w rodzinie, wskazuje sprzeczność przemocy z naturą małżeńskiej więzi oraz przypomina o jednakowej godności kobiet i mężczyzn. Dlatego komunikacji bez przemocy nie wolno przedstawiać jako obowiązku osoby krzywdzonej, aby odpowiednio dobrać słowa i w ten sposób powstrzymać sprawcę. Rozróżniamy zwykłą różnicę zdań w bezpiecznej relacji od sytuacji, w której jedna osoba stosuje groźby, kontrolę albo przymus. W drugim przypadku nie przeprowadzamy wspólnych ćwiczeń dialogowych ani nie żądamy spotkania. Najpierw należy zadbać o bezpieczeństwo i dostęp do odpowiedniej pomocy.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| BP25 | Obie strony uznano z góry za jednakowo odpowiedzialne za krzywdę. | Odpowiedzialność ponosi osoba wyrządzająca krzywdę. |
+| BP26 | Groźby nazwano zwykłą różnicą stylu rozmowy. | Nie bagatelizować zagrożenia i nie proponować mediacji. |
+| BP27 | Równa godność została uzależniona od posłuszeństwa. | Godność nie jest nagrodą za podporządkowanie. |
+| BP28 | Osobie odmawiającej kontaktu narzuca się rozmowę. | Szanuj granice i bezpieczeństwo. |
+| BP29 | Informacja o pomocy ma być dostępna tylko po deklaracji religijnej. | Nie warunkuj wsparcia przekonaniami. |
+| BP30 | Osoba zgłaszająca zagrożenie ma najpierw wykonać zadanie kursowe. | Przerwać ćwiczenie; w bezpośrednim zagrożeniu 112. |
+
+**Ćwiczenie redakcyjne:** porównaj dwa fikcyjne ogłoszenia o konsultacji organizacyjnej. Jedno obiecuje możliwość odmowy i dostęp do wsparcia, drugie nakłada obowiązek wspólnego spotkania niezależnie od sytuacji. Wskaż elementy ryzyka i zaproponuj bezpieczniejszą treść informacyjną. Nie odgrywamy przemocy, nie przypisujemy uczestnikom ról osób krzywdzonych i nie zbieramy świadectw. Nie jest to terapia ani poradnictwo indywidualne.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–139](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016.
@@ -110,3 +125,5 @@ W 16 modelowych komunikatach 12 opisuje konkretne zdarzenie, 10 wskazuje granic�
 4. Franciszek. [Amoris laetitia, 140–141](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016, odczyt 29.12.2026. Parafraza i przykłady autorskie; recenzja pastoralna otwarta.
 
 5. Franciszek. [Amoris laetitia, 103–105, PDF s. 32–33](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=33), PL, 2016, odczyt 29.12.2026. Parafraza i fikcyjne ćwiczenia, nie program terapii ani mediacji. Recenzja pastoralna otwarta.
+
+6. Franciszek. [Amoris laetitia, 54, PDF s. 18](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=18), PL, 2016, odczyt 30.12.2026. Parafraza i fikcyjne ćwiczenia; recenzja pastoralna otwarta.
