@@ -142,6 +142,21 @@ Przegląd zakresowy Kashetsky i wsp. [11] obejmował 33 prace dotyczące fotogra
 **Ćwiczenie:** przygotuj trzy fikcyjne metryki zasobów: autorski schemat, grafikę z potwierdzoną licencją oraz obraz o nieustalonych prawach. Podaj cel, źródło, zakres uprawnienia i decyzję o użyciu. Nie pobieraj ani nie przekazuj obrazów klinicznych. Ocena dotyczy dokumentacji, nie rozpoznania rany. H5P pozostaje powiązany.
 
 
+## 11. Pracownia G. Zmiana barwy obrazu a zmiana stanu skóry
+
+Przegląd literatury James i wsp. [12] omawia wpływ niejednolitych warunków fotografowania i odwzorowania barw na dokumentację ran. W analizowanych publikacjach standaryzacja i odniesienia barwne wiązały się z mniejszym błędem odwzorowania. Jest to zagadnienie jakości pomiaru, nie dowód, że skorygowana fotografia zastępuje ocenę kliniczną. Przegląd miał charakter narracyjnej syntezy i obejmował także dane konferencyjne traktowane jako pomocnicze. Nie podaje uniwersalnego progu, według którego można samodzielnie oceniać stan rany.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SK25 | Dwa syntetyczne obrazy różnią się balansem bieli. | Nie utożsamiaj różnicy widocznej barwy z rzeczywistą zmianą. |
+| SK26 | Wersję po korekcji przedstawiono jako oryginał. | Zachowaj identyfikację obu wersji. |
+| SK27 | Urządzenie wyświetla barwy inaczej niż inne. | Wskaż ograniczenie wyświetlania. |
+| SK28 | Wzorzec barw obecny, lecz nieudokumentowany. | Nie przypisuj potwierdzonej kalibracji bez dowodu. |
+| SK29 | Lepszą jakość obrazu nazwano dowodem lepszego leczenia. | Oddziel jakość dokumentacji od wyników klinicznych. |
+| SK30 | Średnia różnica barwy jest mała, ale pojedyncze odstępstwa duże. | Zapisz zakres, nie tylko średnią. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki obrazów oznaczonych A–D, w których odrębnie zapiszesz datę, wersję, warunki i ograniczenia. Porównaj je i wskaż, które pola pozwalają ocenić porównywalność. Na potrzeby zajęć używaj wyłącznie geometrycznych próbek barw, nie zdjęć skóry. Nie ustalaj progów rozpoznawania, nie wykonuj zabiegów. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. American Academy of Dermatology. [Dermatologists' tips for dry skin](https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin).
@@ -159,5 +174,7 @@ Przegląd zakresowy Kashetsky i wsp. [11] obejmował 33 prace dotyczące fotogra
 10. Jesada EC i wsp. Staging and defining characteristics of pressure ulcers using photographs by staff nurses in acute care settings. J Wound Ostomy Continence Nurs. 2013;40(2):150–156. [PMID 23466719](https://pubmed.ncbi.nlm.nih.gov/23466719/), DOI 10.1097/WON.0b013e31828093a4. EN, abstrakt odczytano 30.12.2026.
 
 11. Kashetsky N, Mar K, Liu C, Rivers JK, Mukovozov I. Photography in dermatology — a scoping review. J Dtsch Dermatol Ges. 2023. [PMID 37515311](https://pubmed.ncbi.nlm.nih.gov/37515311/), [DOI 10.1111/ddg.15129](https://doi.org/10.1111/ddg.15129). EN, abstrakt i strona wydawcy odczytane 30.12.2026. Odsyłacz bez kopiowania fotografii.
+
+12. James FG, Oropallo A, Woodworth J, Driver V, Pina C, Dotson P, Alvarez O. The importance of accurate color in wound photography and data. Wounds. 2026;38(4):90–96. [PMID 42060860](https://pubmed.ncbi.nlm.nih.gov/42060860/), DOI 10.25270/wnds/24145. EN, abstrakt odczytano 30.12.2026.
 
 Źródła sprawdzone 24 i 30.12.2026. Diagram, stacje i karty są autorskie. Niezależna recenzja, uzupełnienie całego modułu oraz test importu Moodle pozostają otwarte.
