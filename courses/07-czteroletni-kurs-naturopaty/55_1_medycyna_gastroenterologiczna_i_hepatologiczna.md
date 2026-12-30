@@ -144,6 +144,27 @@ W badaniu 45 osób skierowanych z podstawowej opieki zdrowotnej na badanie w kie
 
 **Ćwiczenie:** przygotuj dwa zdania modelowe: jedno przytaczające zgłoszoną dolegliwość, drugie zaznaczające, że znaczenie użytego słowa wymaga objaśnienia. Uczestnik nie dobiera diety, interwencji ani leków i nie diagnozuje osób. H5P pozostaje powiązany.
 
+## Pracownia jakości dowodów dotyczących kwestionariuszy
+
+Wang i wsp. [9] zebrali 30 artykułów dotyczących 24 narzędzi raportowania wyników przez osoby z dyspepsją czynnościową. W przeglądzie wykorzystano metodologię COSMIN do oceny właściwości pomiarowych i jakości dowodów. Autorzy wyróżnili jedno narzędzie ze względu na dowody dotyczące trafności treści i spójności wewnętrznej, jednocześnie wskazując brak oceny dwóch ważnych obszarów: równoważności międzykulturowej i błędu pomiaru. Nie oznacza to, że jego wynik można samodzielnie zastosować do diagnozy lub że wszystkie tłumaczenia zachowują te same właściwości. Wykorzystujemy publikację do nauki krytycznej oceny metody, nie do reprodukowania instrumentów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GH25 | 30 artykułów opisano jako 30 różnych kwestionariuszy. | Rozdziel publikacje i narzędzia. |
+| GH26 | Wysoka spójność ma dowodzić braku błędu pomiaru. | To różne właściwości. |
+| GH27 | Brak oceny równoważności międzykulturowej nazwano potwierdzeniem równoważności. | Zachowaj lukę dowodową. |
+| GH28 | Wersję tłumaczoną porównano bez oznaczenia języka. | Ustal wersję i zakres walidacji. |
+| GH29 | Rekomendację metodologiczną opisano jako zalecenie leczenia. | Rozdziel cele. |
+| GH30 | Wynik formularza ma unieważnić zgłaszane doświadczenie. | Uszanuj relację i nie dokonuj diagnozy. |
+
+**Ćwiczenie:** dla 12 fikcyjnych narzędzi osiem ma dowody dotyczące treści, siedem dotyczące powtarzalności, pięć oba. Oba: 41,7%; tylko treść: trzy; tylko powtarzalność: dwie; żadne: dwie. Opisz brak dowodów bez określania narzędzia jako nieskutecznego. H5P pozostaje powiązany.
+
+## Pracownia oddzielnych domen i rozmowy wspierającej
+
+Badania rozwojowe narzędzi raportowania objawów żołądkowo-jelitowych obejmują konsultacje z pacjentami i ocenę zrozumienia treści [10]. Nie wystarczy wyliczyć objawów; trzeba wyjaśnić zakres informacji, której się poszukuje. Rozpoznanie właściwego celu nie oznacza nabycia kompetencji do diagnozowania ani uprawnienia do pozyskiwania szczegółowych danych innych osób.
+
+W fikcyjnej karcie zapisano, że osoba ocenia ograniczenie aktywności, natomiast dodatkowe pole opisuje częstotliwość dolegliwości. Nie sumuj obu zapisów w arbitralny wskaźnik. Prowadzący prosi o neutralne podsumowanie, odróżnienie słów osoby i źródłowego dokumentu oraz zajęcie się potrzebami komunikacyjnymi. W rzeczywistej sytuacji alarmowej priorytetem jest natychmiastowa pomoc, a nie uzupełnianie karty. Nie proponujemy zmiany diety, leczenia ani interwencji.
+
 ## 9. Źródła
 
 1. American Gastroenterological Association. C. diff infection: What patients with IBD should know [Internet]. 2026 [cyt. 24 XII 2026]. Dostępne: https://patient.gastro.org/c-diff-what-patients-with-ibd-should-know/
@@ -158,5 +179,9 @@ W badaniu 45 osób skierowanych z podstawowej opieki zdrowotnej na badanie w kie
 7. Huisman D, Burrows T, Sweeney L, Bannister K, Moss-Morris R. 'Symptom-free' when inflammatory bowel disease is in remission: Expectations raised by online resources. Patient Educ Couns. 2024;119:108034. [PMID 37952400](https://pubmed.ncbi.nlm.nih.gov/37952400/), DOI 10.1016/j.pec.2023.108034. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
 
 8. Evaluation of a gastrointestinal symptoms questionnaire. [PMID 16927133](https://pubmed.ncbi.nlm.nih.gov/16927133/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
+
+9. Wang X, Fei Y, Li W i wsp. Patient-reported outcome measures in functional dyspepsia: a systematic review and COSMIN analysis. BMC Gastroenterol. 2023;23. [PMID 37726672](https://pubmed.ncbi.nlm.nih.gov/37726672/), DOI 10.1186/s12876-023-02935-9. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. Development of the NIH Patient-Reported Outcomes Measurement Information System (PROMIS) gastrointestinal symptom scales. [PMID 25199473](https://pubmed.ncbi.nlm.nih.gov/25199473/). EN, abstrakt odczytano 30.12.2026; bez reprodukcji narzędzi.
 
 Status: rozbudowane opracowanie praktyczne podrozdziału 55.1. Do niezależnej recenzji klinicznej i próbnego importu Moodle.
