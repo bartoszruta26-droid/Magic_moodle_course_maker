@@ -186,6 +186,23 @@ Tetteroo i wsp. [11] retrospektywnie porównali dwie rekonstrukcje CCTA u 150 os
 
 **Ćwiczenie:** dwa fikcyjne obiekty mają po trzy elementy. W pierwszym oceniono trzy, w drugim dwa. Kompletność na poziomie elementów to 5/6, a udział obiektów ocenionych w całości to 1/2. Nie są to dane medyczne. H5P pozostaje powiązany.
 
+## Pracownia porównań rozdzielczości i podzbiorów odniesienia
+
+Badanie porównawcze dwóch typów detektorów TK [12] zawierało odrębną analizę odniesienia opartą na ilościowej angiografii. W tym podzbiorze było 12 osób i 56 zmian. Autorzy podali różnicę średnią i granice zgodności dla procentowego zwężenia: odpowiednio 7,3 punktu procentowego oraz od −10,7 do 25,2 dla obrazowania o bardzo wysokiej rozdzielczości i 17,4 oraz od −6,9 do 41,7 dla drugiej metody. Różnica średnia nie opisuje rozrzutu wszystkich obserwacji, a granice zgodności nie są przedziałem ufności średniej. Nie przenosimy danych podzbioru na wszystkie badania ani na decyzję dotyczącą indywidualnej osoby.
+
+| Karta | Materiał wyłącznie modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TK61 | 56 zmian opisano jako 56 osób. | Skoryguj mianownik, zachowaj oba poziomy. |
+| TK62 | Porównanie całej grupy utożsamiono z analizą podzbioru. | Wskaż kryteria i źródło odniesienia. |
+| TK63 | Różnica średnia została nazwana maksymalnym odchyleniem. | Rozdziel średnią od zmienności. |
+| TK64 | Granice zgodności przedstawiono jako przedział ufności. | Przywróć nazwę miary. |
+| TK65 | Zmianę kategorii raportu utożsamiono z poprawą zdrowia. | Rozróżnij klasyfikację i wynik kliniczny. |
+| TK66 | W opisie brakuje wersji rekonstrukcji. | Nie zakładaj identyczności metod; poproś o uzupełnienie metryki. |
+
+**Warsztat rachunkowy:** w fikcyjnej ocenie pięciu par zapisów odchylenia w umownych jednostkach wynoszą −4, −2, 0, 2 i 4. Średnia różnica wynosi zero, lecz cztery pary nie są identyczne. Student podaje oddzielnie średnią, zakres od −4 do 4, liczebność oraz nazwę jednostki. Jest to demonstracja statystyczna, bez interpretacji medycznej.
+
+**Zadanie końcowe:** przygotuj krótką notę do recenzenta, która rozdziela populację badaną, podzbiór odniesienia, rodzaj obrazu i miarę niepewności. Kryterium zaliczenia stanowi zachowanie czterech rozróżnień bez zgadywania brakujących danych. Drugi student weryfikuje zapis z abstraktem; rozbieżności pozostają jawne. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. SCCT, ACC, ACR, NASCI. CAD-RADS 2.0, konsensus 2022. [PMID 36436841](https://pubmed.ncbi.nlm.nih.gov/36436841/), EN, odczyt 30.12.2026.
@@ -207,5 +224,7 @@ Tetteroo i wsp. [11] retrospektywnie porównali dwie rekonstrukcje CCTA u 150 os
 10. Comparison of coronary CT angiography and invasive coronary angiography results. [PMID 38965116](https://pubmed.ncbi.nlm.nih.gov/38965116/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 11. Tetteroo PM, van der Werf NR, Bax I i wsp. Motion compensated reconstruction improves image quality and interpretability of dual-layer coronary CT angiography. Eur Radiol. 2026;36(3):1977–1988. [PMID 40900266](https://pubmed.ncbi.nlm.nih.gov/40900266/), DOI 10.1007/s00330-025-11946-x. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+12. Intraindividual Comparison of Ultrahigh-Spatial-Resolution Photon-Counting Detector CT and Energy-Integrating Detector CT for Coronary Stenosis Measurement. [PMID 39328060](https://pubmed.ncbi.nlm.nih.gov/39328060/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Cel 2500–3500 słów praktyki; niezależna recenzja kliniczna i Moodle otwarte. Odsyłacze bez reprodukcji tabel konsensusu.
