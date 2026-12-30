@@ -95,6 +95,22 @@ Heroes i wsp. [5] badali dwie metody opisu lokalnej zawartości wody w tkankach 
 47 + 30 = 77, a 29 + 21 = 50; 50/77 ≈ 64,9% opisuje udział ponownie ocenionych osób. Nie jest to wskaźnik skuteczności metody. W fikcyjnym formularzu zachowaj osobne metryki obu metod bez ustalania progów lub planowania zabiegu. H5P pozostaje powiązany.
 
 
+## 9. Stacja F. Błąd pomiarowy w różnych jednostkach
+
+Salim i wsp. [6] porównali powtarzalność czterech metod nieobrazowych w grupie 51 osób dorosłych z obrzękiem limfatycznym kończyn dolnych, przy udziale dwóch fizjoterapeutów. Trzy metody uzyskały ICC(2,1) co najmniej 0,900, lecz wartości błędu bezwzględnego i jego jednostki nie były jednakowe. Dwie metody objętościowe opisano w mililitrach, inne metody w jednostkach indeksu lub jako udział określonej cechy tkanki. Wysoka względna powtarzalność nie pozwala zastąpić jednej wielkości drugą. Wartości SRD w tym projekcie dotyczą niepewności pomiaru, nie progu rozpoznania ani kryterium klinicznej poprawy u każdej osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO25 | Cztery metody nazwano czterema niezależnymi grupami osób. | Rozróżnij metody i uczestników. |
+| BO26 | ICC 0,900 uznano za 90% czułości rozpoznania. | To różne miary. |
+| BO27 | Błąd w ml zestawiono bezpośrednio z błędem indeksowym. | Zachowaj wymiar i zakres. |
+| BO28 | SRD przedstawiono jako kliniczny próg choroby. | Rozróżnij błąd pomiaru i ocenę zdrowia. |
+| BO29 | Średni wynik przypisano każdemu obszarowi ciała. | Wskaż lokalizację i warunki projektu. |
+| BO30 | W nagłym zagrożeniu oczekuje się na obliczenie wskaźnika. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w fikcyjnych danych 0,25 l odpowiada 250 ml; liczby wyrażonej w jednostkach indeksowych nie można automatycznie przeliczyć na objętość. Przygotuj metrykę rozróżniającą jednostkę, zakres i typ niepewności, bez przeprowadzania pomiaru. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Heroes AK i wsp. Reliability, concurrent validity, and clinical feasibility of measurement methods determining volume in patients with lower limb lymphedema and healthy controls. Disabil Rehabil. 2025. [PMID 38975645](https://pubmed.ncbi.nlm.nih.gov/38975645/), doi:10.1080/09638288.2024.2374482.
@@ -105,5 +121,7 @@ Heroes i wsp. [5] badali dwie metody opisu lokalnej zawartości wody w tkankach 
 4. Jönsson C i wsp. Test-Retest Reliability of Volume and Local Tissue Water Measurements in Lower Limbs of Healthy Women and Men. Lymphat Res Biol. 2020;18(3):261–269. [PMID 31697608](https://pubmed.ncbi.nlm.nih.gov/31697608/), doi:10.1089/lrb.2019.0044. EN, abstrakt odczytano 30.12.2026.
 
 5. Heroes AK, Devoogdt N, Damstra RJ i wsp. Reliability, concurrent validity and clinical feasibility of measurement methods determining local tissue water in patients with lower limb lymphedema and healthy controls. Disabil Rehabil. 2025;47(9):2399–2425. [PMID 39473191](https://pubmed.ncbi.nlm.nih.gov/39473191/), doi:10.1080/09638288.2024.2419958. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+6. Salim D, Bučan A, Wittenkamp MC i wsp. Lower limb lymphedema: reliability of four non-imaging measurement modalities. Disabil Rehabil. 2026; publikacja online. [PMID 42989851](https://pubmed.ncbi.nlm.nih.gov/42989851/), doi:10.1080/09638288.2026.2758361. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Streszczenia EN odczytano 30.12.2026; odsyłacze bez reprodukcji procedur i rycin. Recenzja kliniczna otwarta.
