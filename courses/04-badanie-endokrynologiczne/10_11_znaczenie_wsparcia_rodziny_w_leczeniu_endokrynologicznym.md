@@ -101,6 +101,22 @@ Przegląd systematyczny Leocadio i wsp. [7] uwzględnił 29 badań opublikowanyc
 **Warsztat:** przygotuj mapę fikcyjnej sieci wsparcia. Dla każdej roli wpisz wyłącznie uzgodniony zakres organizacyjny, dostępność, sposób kontaktu i datę przeglądu. Przy nieuzgodnionym zakresie zaznacz brak potwierdzenia. Uczestnicy omawiają mapę bez ujawniania osobistych informacji i bez projektowania zmian leczenia. Istniejący H5P stanowi uzupełnienie.
 
 
+## 8d. Pracownia rozmowy: uwarunkowania rodzinne i sytuacyjne
+
+Rawdon i wsp. [8] przeprowadzili wywiady z 32 rodzicami (24 matkami i ośmioma ojcami) nastolatków w wieku 11–17 lat żyjących z cukrzycą typu 1. Analiza wyodrębniła sześć obszarów, obejmujących między innymi sposób komunikacji, relacje, okoliczności podejmowania rozmów oraz kontekst rodziny i otoczenia. Jest to perspektywa rodziców z określonej próby, nie przedstawienie opinii każdego nastolatka. W ćwiczeniu nie utożsamiamy napięcia podczas rozmowy z brakiem troski ani nie wyprowadzamy z kategorii jakościowych indywidualnych zaleceń leczenia.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| R19 | Rodzic mówi o trudnościach, a notatkę przypisuje się nastolatkowi. | Zachowaj źródło wypowiedzi. |
+| R20 | Każdy temat analizy uznano za stopień konfliktu. | Kategorie jakościowe nie stanowią skali. |
+| R21 | Pytanie organizacyjne przerodziło się w obwinianie. | Wrócić do potrzeby i możliwego uzgodnienia. |
+| R22 | Brak odpowiedzi nazwano odmową współpracy. | Zaznaczyć nieustalony status. |
+| R23 | Proporcję respondentów przypisano wszystkim rodzinom. | Wskaż dobór i ograniczenia próby. |
+| R24 | Wspólne uzgodnienie nazwano uprawnieniem do modyfikacji leczenia. | Oddziel sprawy organizacyjne od decyzji medycznych. |
+
+24/32 = 75% respondentów stanowiły matki w tej grupie. To nie jest odsetek odpowiedzialności za opiekę. Przygotuj fikcyjną kartę rozmowy z osobnym polem na źródło, potrzebę, uzgodnienie i sprawę otwartą. Nie pytamy uczestników o ich prywatne doświadczenia. H5P pozostaje powiązany.
+
+
 ## 9. Źródła
 
 1. American Diabetes Association. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes. Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [Rozdział 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
@@ -113,5 +129,7 @@ Przegląd systematyczny Leocadio i wsp. [7] uwzględnił 29 badań opublikowanyc
 6. Tuohy E i wsp. Adolescent perspectives on negotiating self-management responsibilities for type 1 diabetes with their parents. Patient Educ Couns. 2023;109:107629. [PMID 36641999](https://pubmed.ncbi.nlm.nih.gov/36641999/), doi:10.1016/j.pec.2023.107629. EN, abstrakt odczytano 30.12.2026.
 
 7. Leocadio P, Kelleher C, Fernández E, Hawkes CP. Adolescents' experiences of transition to self-management of type 1 diabetes: systematic review and future directions. Sci Diabetes Self Manag Care. 2023;49(6):477–492. [PMID 37927049](https://pubmed.ncbi.nlm.nih.gov/37927049/), doi:10.1177/26350106231206779. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+8. Rawdon C, Kilcullen SM, Murphy N i wsp. Parents' perspectives of factors affecting parent-adolescent communication about type 1 diabetes and negotiation of self-management responsibilities. J Child Health Care. 2024;28(3):514–535. [PMID 36529483](https://pubmed.ncbi.nlm.nih.gov/36529483/), doi:10.1177/13674935221146009. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Niezależna recenzja endokrynologiczna, psychologiczna i prawna oraz próbny import Moodle pozostają otwarte.
