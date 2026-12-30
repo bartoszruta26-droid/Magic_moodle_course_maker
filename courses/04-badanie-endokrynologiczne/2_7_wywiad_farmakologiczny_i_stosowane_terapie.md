@@ -1331,3 +1331,20 @@ W [NICE NG5, §1.3](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations
 Uczestnik sporządza notatkę z czterech pól: źródło, czas, różnica i status. W kolejnej rundzie partner sprawdza, czy nie ma w niej rozstrzygnięcia dotyczącego stosowania, odstawienia lub zmiany leku. Nie wykorzystujemy danych osób, kont pacjentów ani rzeczywistych recept. W nagłym zagrożeniu właściwa pomoc nie może czekać na uzupełnienie listy. Zaliczenie wymaga rozpoznania niepewności i właściwej roli w zespole.
 
 [H5P: cztery pola uzgadniania informacji](h5p/02_07_cztery_pola_uzgadniania_informacji.h5p) — cztery hotspoty, cztery wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i opis. Pakiet content-only wymaga bibliotek z manifestu; import i test odtwarzania oraz dostępności w Moodle nie zostały wykonane. Źródła odczytano 27.12.2026; materiał i pakiet do niezależnej recenzji klinicznej i farmaceutycznej.
+
+## 38. Pracownia porównywania list — liczba rozbieżności a liczba osób
+
+Giannini i wsp. [26] przeprowadzili badanie prospektywne obejmujące 100 kolejnych przyjęć na oddział internistyczny w południowej Szwajcarii. Mediana liczby preparatów wyniosła osiem według standardowego wywiadu i jedenaście po systematycznym pozyskaniu historii przez farmaceutę. Wykryto 524 rozbieżności; u 47 osób co najmniej jedną oceniono jako klinicznie istotną. Sama różnica w liczbie pozycji nie dowodzi, że osoba stosowała wszystkie wymienione preparaty ani że każda rozbieżność powodowała szkodę. Jest to rezultat porównania źródeł i oceny ekspertów w określonym projekcie.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WF7 | 524 rozbieżności nazwano 524 osobami. | Rozdziel liczbę rozbieżności i uczestników. |
+| WF8 | 47 osób nazwano 47 zdarzeniami niepożądanymi. | Oceniono znaczenie rozbieżności, nie liczbę szkód. |
+| WF9 | Różnicę median uznano za rzeczywistą zmianę liczby leków u każdego. | To grupowe charakterystyki różnych źródeł. |
+| WF10 | Brak zapisu uznano za potwierdzenie odstawienia. | Zachowaj status nieustalony. |
+| WF11 | Wykrytą rozbieżność wpisano jako rozstrzygniętą. | Oddziel wykrycie, przekazanie i wyjaśnienie. |
+| WF12 | W realnym zagrożeniu oczekuje się na uzupełnienie listy. | Natychmiast wezwać 112/999. |
+
+524/100 = 5,24 rozbieżności na osobę średnio. Nie jest to liczba przypisana każdej osobie. W fikcyjnym formularzu porównaj listy oznaczone wyłącznie P1, P2 i P3, zapisując wersję, źródło i nierozstrzygnięty status. Nie ustalamy rzeczywistej farmakoterapii. H5P pozostaje powiązany.
+
+**Źródło [26]:** Giannini O, Rizza N, Pironi M i wsp. Prevalence, clinical relevance and predictive factors of medication discrepancies revealed by medication reconciliation at hospital admission: prospective study in a Swiss internal medicine ward. BMJ Open. 2019;9:e026259. [PMID 31133583](https://pubmed.ncbi.nlm.nih.gov/31133583/), doi:10.1136/bmjopen-2018-026259. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
