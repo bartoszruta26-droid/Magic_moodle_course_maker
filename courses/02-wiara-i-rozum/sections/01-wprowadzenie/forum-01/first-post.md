@@ -183,11 +183,26 @@ W *Fides et ratio* 95–96 [11] Jan Paweł II podejmuje problem relacji między 
 
 Uczestnik formułuje jedno pytanie porównawcze oraz propozycję poprawy atrybucji. Ocena dotyczy metryki, kontekstu, znaczenia i jawności granicy wniosku. Nie zmieniamy wymaganej liczby wypowiedzi, rubryki ani wagi forum. Zachowany H5P służy powtórzeniu mapy dialogu. Ćwiczenie pozostaje projektem, bez publikacji rzeczywistych wpisów.
 
-## 11. Powrót do mapy dialogu: sprawdzian jakości odpowiedzi
+## 12. Powrót do mapy dialogu: sprawdzian jakości odpowiedzi
 
 W *Fratelli tutti* 198–202 [12] rozróżniono dialog od równoległego wypowiadania opinii i podporządkowywania rozmowy własnej przewadze. Przed odpowiedzią na forum przejdź trzy decyzje w H5P: definicja, atrybucja, sprostowanie. Przeczytaj wyjaśnienia również wtedy, gdy odpowiedź była poprawna. Własnymi słowami odtwórz różnicę między dowodem formalnym i potwierdzaniem empirycznym. Następnie zapisz przykładową metrykę cytatu z komentarzem oraz wersję zdania przed korektą i po niej. Rozwiązanie powinno wskazywać, co zmieniło się w argumentacji, bez konieczności przyjęcia poglądu rozmówcy.
 
 Kryterium samokontroli: potrafię wskazać osobno znaczenie terminu, autora tezy, datę i kontekst wypowiedzi oraz treść sprostowania. Ćwiczenie nie zmienia zasad oceniania forum. W pakiecie zachowano animację, infografikę, trzy pytania i klucze; uzupełniono indywidualne informacje zwrotne dla dziewięciu odpowiedzi. Test renderowania nadal otwarty.
+
+## 13. Pracownia argumentacji — opis funkcji a pytanie o prawdę
+
+W *Fides et ratio* 97 [13] Jan Paweł II odróżnia interpretację źródeł teologicznych od namysłu nad treścią objawionej prawdy. Krytykuje redukcję twierdzeń wiary do samych reguł działania. W praktyce forum można odróżnić opis społecznej funkcji przekonania, rekonstrukcję jego znaczenia, argumentację filozoficzną i jego treść teologiczną. Rozpoznanie jednej z tych warstw nie przesądza o poprawności pozostałych. To przykład katolickiego podejścia do relacji filozofii i teologii, nie wymaganie przyjęcia określonej wiary przez uczestnika.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| A31 | Opis zwyczaju przedstawiono jako wyczerpującą analizę treści doktryny. | Rozdziel funkcję i znaczenie. |
+| A32 | Odnalezienie źródła uznano za rozwiązanie całego problemu filozoficznego. | Rozróżnij atrybucję i uzasadnienie. |
+| A33 | Tezę filozoficzną nazwano wynikiem pomiaru. | Rozpoznaj rodzaj argumentu. |
+| A34 | Użyteczność przekonania utożsamiono z dowodem prawdziwości. | Wskaż odrębne kryteria. |
+| A35 | Odmienne stanowisko nazwano brakiem rozumu bez analizy przesłanek. | Oceniaj argument, nie osobę. |
+| A36 | Prowadzący wymaga osobistego wyznania. | Oceniaj jakość rozumowania i źródeł. |
+
+**Warsztat:** przygotuj cztery krótkie zdania odnoszące się do fikcyjnego tekstu: opis jego funkcji, rekonstrukcję treści, pytanie o uzasadnienie i granicę wniosku. Następnie zaproponuj neutralne pytanie do rozmówcy. Nie zmieniaj reguł forum i nie publikuj rzeczywistych wpisów. H5P pozostaje powiązany.
 
 ## Źródła
 
@@ -210,3 +225,5 @@ Kryterium samokontroli: potrafię wskazać osobno znaczenie terminu, autora tezy
 12. Franciszek. [Fratelli tutti, 198–202](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 29.12.2026, odsyłacz bez reprodukcji.
 
 Odsyłacze [9–10] odczytano 27.12.2026. Źródła sprawdzono podczas opracowywania sekcji 01; Augustyna, Tomasza i audiencję Benedykta XVI sprawdzono ponownie 26.12.2026. Materiał forum wymaga jeszcze recenzji i próby importu.
+
+13. Jan Paweł II. [Fides et ratio, 97](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 1998, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
