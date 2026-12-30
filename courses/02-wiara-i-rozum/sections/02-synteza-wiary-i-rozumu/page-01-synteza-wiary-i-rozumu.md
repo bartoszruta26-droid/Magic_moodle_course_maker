@@ -227,6 +227,21 @@ Autorska ilustracja pojęć. W nr 79 encykliki [Fides et ratio](https://www.vati
 
 Przygotuj dwie wypowiedzi dotyczące tej samej kwestii: jedną rekonstruującą argument filozoficzny, drugą stanowisko teologiczne. Wskaż wspólne pytanie, odmienne podstawy oraz granicę wnioskowania. Nie ocenia się osobistych przekonań. Tekst i grafika są równoważne dla wykonania zadania. Odsyłacze PL i LA zweryfikowano 29.12.2026; bez reprodukcji dokumentu, H5P i konfiguracja bez zmian.
 
+## 15. Warsztat XI. Analiza języka, interpretacja i pytanie o prawdę
+
+W nr 84 encykliki [Fides et ratio](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) Jan Paweł II docenia badanie języka i interpretacji, a zarazem krytykuje ograniczanie filozofii do sposobów wyrażania rzeczywistości bez rozważenia możliwości poznania prawdy o niej. To konkretne stanowisko filozoficzno-teologiczne. Czytelnik może zrekonstruować jego uzasadnienie i postawić pytanie o granice tego uzasadnienia, nie utożsamiając interpretacji z dowodem empirycznym ani własnych słów z tekstem źródłowym.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| J1 | Różnicę przekładów uznano za rozstrzygnięcie prawdziwości tezy. | Najpierw zbadaj znaczenie i kontekst obu przekładów. |
+| J2 | Analizę znaczenia słowa utożsamiono z pełnym poznaniem rzeczywistości. | Rozdziel pytanie językowe i ontologiczne. |
+| J3 | Stanowisko autora nazwano poglądem wszystkich filozofów. | Zachowaj identyfikację autora i tradycji. |
+| J4 | Z istnienia wielu interpretacji wyprowadzono brak jakiejkolwiek prawdy. | Wniosek wymaga dodatkowego uzasadnienia. |
+| J5 | Uznano, że krytyka interpretacji jest odmową szacunku dla osoby. | Oceniaj pogląd na podstawie racji, nie godność człowieka. |
+| J6 | Parafraza ma być jedyną podstawą interpretacji. | Sprawdź tekst i wskaż fragment, na którym się opierasz. |
+
+Wybierz jedno pojęcie z fikcyjnego sporu i zapisz jego znaczenie w obu wypowiedziach. Określ, czy strony spierają się o słowa, o fakty, czy o możliwość uzasadnienia określonej tezy. Następnie zaproponuj neutralne pytanie, które pozwoli odróżnić te warianty. Nie oceniaj przekonań uczestników. Odsyłacz PL i [wersja EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), nr 84, sprawdzone 30.12.2026. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Thomas de Aquino. *Summa contra Gentiles*. Liber I, cap. 3–9. [Corpus Thomisticum, tekst łaciński](https://www.corpusthomisticum.org/scg1001.html).
