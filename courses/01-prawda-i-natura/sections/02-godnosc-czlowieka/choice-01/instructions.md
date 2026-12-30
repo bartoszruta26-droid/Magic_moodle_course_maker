@@ -92,6 +92,22 @@ W *Dignitas infinita* 32–33 [6] wskazano zarówno historyczny rozwój rozumien
 
 **Ćwiczenie:** w 15 fikcyjnych planach 12 zawiera cel równego traktowania, dziewięć opisuje sposób sprawdzenia wykonania, osiem oba. Oba: 53,3%; tylko cel: cztery; tylko sprawdzenie: jedna; żadne: dwie. Przygotuj poprawę jednego planu i wskaż, jak potwierdzić jej wdrożenie bez gromadzenia danych osobowych. Zachowane pozostają opcje Choice oraz dotychczasowe zasady ocen.
 
+## Pracownia V. Wzajemność praw i odpowiedzialności
+
+W deklaracji *Dignitas infinita* 25–27 [7] wolność człowieka przedstawiona jest w kontekście dobra i relacji z innymi ludźmi. W ćwiczeniu nie utożsamiamy więc każdego życzenia z prawem ani każdego zobowiązania z przymusem. Uczymy się uzasadniać decyzje organizacyjne i sprawdzać, czy nie przerzucają one całej odpowiedzialności na osobę, która potrzebuje pomocy. Wymagania powinny odnosić się do rzeczywistego celu zajęć.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| GD19 | Prowadzący odrzuca uwagę, ponieważ sam ustala zasady. | Poproś o uzasadnienie odnoszące się do celu, nie do pozycji osoby. |
+| GD20 | Uczestnik domaga się zaliczenia bez wykonania żadnego zadania. | Poszukaj równoważnej formy realizacji celu, nie automatycznego zaliczenia. |
+| GD21 | Grupa uzależnia szacunek od podjęcia dodatkowego obowiązku. | Odróżnij bezwarunkową godność od oceny konkretnej pracy. |
+| GD22 | Pomoc ma polegać na wykonaniu zadania za inną osobę. | Zaproponuj wsparcie umożliwiające samodzielny udział. |
+| GD23 | Uzgodniono dodatkowy termin, lecz nie wskazano odpowiedzialnego za przekazanie materiału. | Wskaż role obu stron i sposób potwierdzenia dostępności. |
+| GD24 | Inna osoba sprzeciwia się decyzji, podając rzeczowy argument. | Rozważ argument bez przypisywania jej złej intencji. |
+
+**Miniwarsztat:** zapisz w trzech kolumnach: uzasadniony cel, dopuszczalne formy realizacji i zobowiązania organizatora. Wymyśl dwa rozwiązania dla fikcyjnego przypadku głównego, porównaj ich konsekwencje dla grupy i osoby. Uzasadnij wybór C albo E, jeśli spełnia ustalone kryteria. Wynik głosowania nie zastępuje uzasadnienia i nie zmienia dotychczasowych ustawień Moodle.
+
+
 ## Źródła
 
 1. Dykasteria Nauki Wiary. Dignitas infinita. 2024. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
@@ -105,3 +121,5 @@ W *Dignitas infinita* 32–33 [6] wskazano zarówno historyczny rozwój rozumien
 5. Dykasteria Nauki Wiary. [Dignitas infinita, 31](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024. Odczyt 30.12.2026; parafraza i ćwiczenia autorskie.
 
 6. Dykasteria Nauki Wiary. [Dignitas infinita, 32–33](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 30.12.2026. Parafraza i ćwiczenia autorskie.
+
+7. Dykasteria Nauki Wiary. [Dignitas infinita, 25–27](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 30.12.2026. Parafraza i autorskie ćwiczenie.
