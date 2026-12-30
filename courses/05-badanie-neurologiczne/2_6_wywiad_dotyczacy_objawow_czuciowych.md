@@ -1528,6 +1528,25 @@ Przeczytaj fikcyjny wywiad i rozróżnij rodzaj doznania od przypuszczenia dotyc
 [Interaktywna mapa H5P](h5p/02_06_cztery_pola_wywiadu.h5p) (640065 B): klikana infografika, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: doznanie, bodziec, obszar i czas. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
 
 
+### 27.1. Pracownia języka doznań: porównywalność między kulturami
+
+Badanie fokusowe obejmowało 132 osoby w sześciu krajach (USA, Brazylii, Japonii, Chinach, Finlandii i Hiszpanii). Autorzy ocenili adekwatność treści kwestionariusza NPSI; zauważyli m.in. wymienne używanie określeń odpowiadających mrowieniu i drętwieniu. Jest to informacja o języku uczestników, nie dowód, że dwa opisy oznaczają ten sam deficyt ani że kwestionariusz rozpoznaje przyczynę dolegliwości. Nie badano w ten sposób polskiego przekładu.
+
+**Stanowisko: redakcja fikcyjnych zapisów.** Nie wywołujemy doznań, nie badamy uczestników warsztatu; pracujemy na opisach.
+
+| Karta | Materiał do analizy | Oczekiwany zapis |
+|---|---|---|
+| A | „Ręka jak z waty”, bez dalszych informacji | Cytat wierny relacji; brak potwierdzenia utraty czucia. |
+| B | Dwa określenia tej samej osoby: „mrowi” i „drętwieje” | Zachować oba; nie liczyć automatycznie jako dwóch niezależnych zdarzeń. |
+| C | Przekład „pins and needles” jako „nie czuję nic” | Zaznaczyć niepewność przekładu, nie zamieniać doznania dodatniego na ubytek. |
+| D | Dwa opisy: pierwszy z rozmowy, drugi z formularza | Rozdzielić źródła, daty i zakres informacji; nie uśredniać treści słownych. |
+| E | Identyczny termin u dwóch osób, inne ograniczenia codzienne | Oddzielić słownictwo od wpływu funkcjonalnego; nie wnioskować o jednakowym mechanizmie. |
+| F | Student uznaje reprezentację sześciu krajów za walidację polskiej wersji | Wskazać, że Polski nie było w próbie; potrzebna ocena językowa i psychometryczna właściwej wersji. |
+
+**Ocena pracy:** po jednym punkcie za zachowanie cytatu, wskazanie pochodzenia informacji, oznaczenie niewiadomej oraz oddzielenie opisu od interpretacji. Dwie osoby niezależnie oceniają tę samą dokumentację, następnie uzgadniają sporne fragmenty. Rozbieżność językowa nie powinna skutkować zmianą wyniku na podstawie domysłu.
+
+**Źródło:** Conceptual adequacy of the neuropathic pain symptom inventory in six countries. [PubMed PMID 18706109](https://pubmed.ncbi.nlm.nih.gov/18706109/). Streszczenie zweryfikowane 30.12.2026; odsyłacz do źródła, bez kopiowania kwestionariusza. Pracownia wymaga niezależnej recenzji klinicznej i językowej.
+
 ## 28. Pytania kontrolne
 
 1. Czym różni się parestezja od dysestezji?
