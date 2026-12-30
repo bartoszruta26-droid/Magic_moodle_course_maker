@@ -100,10 +100,26 @@ Tekst jednolity rozporządzenia o szkoleniu BHP ogłoszono w Dz.U. 2024 poz. 132
 Przygotuj schemat fikcyjnej kontroli powiązań karta–potwierdzenie–wersja–status. Nie sporządzaj rzeczywistych zaświadczeń i nie wykorzystuj akt osobowych. H5P pozostaje powiązany.
 
 
+## 8. Pracownia F. Aktualność oceny ryzyka po zmianie warunków pracy
+
+Państwowa Inspekcja Pracy [2] wskazuje, że ocena ryzyka zawodowego powinna uwzględniać rzeczywiście wykonywaną pracę, wyposażenie, warunki narażenia i organizację stanowiska. Ponowny przegląd jest potrzebny, gdy informacje stanowiące podstawę oceny tracą aktualność, zmieniają się warunki lub wymagania, bądź wykryto błędy w poprzedniej ocenie. Zapis o wcześniejszej ocenie ryzyka nie potwierdza jeszcze, że zastosowane środki odpowiadają aktualnej sytuacji. W warsztacie ćwiczymy wyłącznie dokumentowanie przesłanki do przeglądu, nie przeprowadzamy rzeczywistej oceny BHP.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BHP19 | Wprowadzono nowe wyposażenie, pozostawiając niezweryfikowaną starą dokumentację. | Oznaczyć zmianę i potrzebę właściwego przeglądu. |
+| BHP20 | Zmiana organizacji pracy została pominięta jako nieistotna. | Przekazać informację do oceny właściwemu podmiotowi. |
+| BHP21 | Zgłoszenie brakującej informacji nazwano nową oceną ryzyka. | Rozdziel przesłankę i wykonaną ocenę. |
+| BHP22 | Ustalenie środka ochronnego uznano za potwierdzenie wdrożenia. | Zachowaj osobny status wykonania. |
+| BHP23 | Potwierdzenie zapoznania się pracownika oznacza brak ryzyka. | To różne informacje. |
+| BHP24 | Zagrożenie ma czekać na aktualizację wersji dokumentu. | W sytuacji faktycznego zagrożenia właściwa pomoc ma pierwszeństwo. |
+
+W fikcyjnym rejestrze 12 dokumentów dziewięć ma potwierdzoną aktualną wersję, osiem weryfikację środków, sześć oba elementy. Wspólny udział 50% opisuje kompletność zapisów, nie bezpieczeństwo stanowisk. Przygotuj listę braków i uzgodnionych ról, bez ustalania rzeczywistego ryzyka. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. ELI. [Ogólne przepisy bezpieczeństwa i higieny pracy, tekst jednolity](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), § 39 i § 41, PL. Przed zastosowaniem sprawdzić aktualne zmiany.
-2. Państwowa Inspekcja Pracy. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), PL.
+2. Państwowa Inspekcja Pracy. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), PL; ponowny odczyt 30.12.2026 w zakresie przesłanek ponownej oceny i dokumentowania.
 
 3. Państwowa Inspekcja Pracy. [Wypadek przy pracy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy), PL, odczyt 30.12.2026. Informacja urzędowa, do sprawdzenia aktualnych podstaw prawnych przed realnym zastosowaniem.
 
