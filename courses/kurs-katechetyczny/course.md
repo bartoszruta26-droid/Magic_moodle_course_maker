@@ -2416,8 +2416,10 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: wersja robocza, 1111 słów treści, H5P; do dalszej rozbudowy do 2500–3500 słów, recenzji i pilotażu Moodle.
 
 #### 40.2. Sprawiedliwość w szkole i pracy
+
+[Opracowanie i pracownia](40_02_sprawiedliwosc_w_szkole_i_pracy.md) · [H5P](h5p/40_02_cztery_pola_sprawiedliwosci.h5p)
 - Plik: `40_02_sprawiedliwosc_w_szkole_i_pracy.md`
-- Status: do opracowania
+- Status: wersja robocza, 563 słów treści; do rozbudowy 2500–3500 słów, recenzji i pilotażu Moodle.
 
 #### 40.3. Prawa człowieka i prawa dziecka
 - Plik: `40_03_prawa_czlowieka_i_prawa_dziecka.md`

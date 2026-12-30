@@ -1,0 +1,65 @@
+# 40.2. Sprawiedliwość w szkole i pracy
+
+[Spis treści](course.md) · [Interaktywne H5P](h5p/40_02_cztery_pola_sprawiedliwosci.h5p)
+
+> Materiał roboczy przeznaczony do recenzji teologicznej, pedagogicznej i prawnej. Wszystkie sytuacje są fikcyjne. Nie oceniamy wiary, sumienia ani rzeczywistych relacji uczestników; nie wydajemy decyzji dotyczących prawa pracy, ocen szkolnych lub odpowiedzialności prawnej. Cel 2500–3500 słów, w tym przynajmniej połowa praktyki.
+
+## 1. Sprawiedliwość jako cnota i zadanie wspólnoty
+
+Katechizm Kościoła Katolickiego 1807 [1] przedstawia sprawiedliwość jako trwałą postawę uznawania tego, co należy się Bogu i bliźniemu. W relacjach społecznych oznacza ona między innymi respektowanie praw osoby i dążenie do ładu służącego dobru wspólnemu. Nie sprowadza się do jednolitej sankcji wobec każdego ani do sympatii względem wybranych. Obejmuje zarówno uczciwość jednostki, jak i warunki, w których można uczciwie postępować.
+
+Sobór Watykański II w *Gaudium et spes* 29–30 [2] wskazuje, że różnice możliwości i zdolności nie znoszą zasadniczej równości ludzkiej godności. Trzeba odróżniać uzasadnione różnice w sposobach realizacji obowiązków od nierównego traktowania, które pomija prawa osoby. W szkole i pracy ocena działania powinna dotyczyć określonego zadania oraz jawnych, adekwatnych kryteriów; nie może stanowić wyroku o wartości człowieka.
+
+## 2. Cztery pola sprawiedliwej decyzji
+
+| Pole | Pytanie do sytuacji | Czego unikać |
+|---|---|---|
+| Fakty | Co zostało ustalone i z jakiego źródła? | Domysłów i stereotypów |
+| Prawa | Czy osoby mogą zostać wysłuchane i korzystać z przysługujących im możliwości? | Upokorzenia lub ujawniania prywatnych informacji |
+| Kryteria | Czy wymagania są związane z celem zadania i znane wcześniej? | Dowolnego zmieniania reguł |
+| Decyzja | Czy można ją uzasadnić i w razie potrzeby zweryfikować? | Mylenia deklaracji z wykonaniem |
+
+~~~mermaid
+flowchart TD
+ A[Ustalenie faktów] --> B[Uwzględnienie praw osób]
+ B --> C[Jawne kryteria]
+ C --> D[Uzasadniona decyzja]
+ D --> E[Sprawdzenie wykonania]
+~~~
+
+Opis alternatywny: rozpoznanie dostępnych informacji, poszanowanie praw, ocena kryteriów, uzasadnienie oraz kontrola wykonania. To model moralno-dydaktyczny, nie procedura rozstrzygania sporów.
+
+## 3. Pracownia A. Sprawiedliwość w szkole
+
+| Karta | Fikcyjna sytuacja | Odpowiedź wzorcowa |
+|---|---|---|
+| SP1 | Uczeń otrzymał zadanie w niedostępnym formacie. | Zaproponuj równoważny sposób realizacji celu. |
+| SP2 | Kryterium zmieniono po złożeniu pracy. | Wyjaśnij różnicę między wymaganiem uprzednim i późniejszym. |
+| SP3 | Dwie osoby otrzymały odmienne wyniki, lecz nie podano uzasadnienia. | Sprawdź wspólne kryteria i rzeczywiste prace. |
+| SP4 | Rozwiązanie zadania przypisano osobie bez sprawdzenia autorstwa. | Weryfikuj fakt, bez publicznych oskarżeń. |
+| SP5 | Uczeń zadaje pytanie o ocenę. | Zapewnij możliwość rzeczowego wyjaśnienia. |
+| SP6 | Wartość osoby utożsamiono z oceną szkolną. | Oddziel ocenę pracy od godności osoby. |
+
+W parach podziel fikcyjny komunikat nauczyciela na fakty, wymagania i uzasadnienie. Zredaguj odpowiedź na pytanie o wynik, używając neutralnego języka. Nie podawaj prawdziwych danych uczniów i nie odtwarzaj konfliktu z własnego otoczenia.
+
+## 4. Pracownia B. Sprawiedliwość w pracy
+
+| Karta | Fikcyjna sytuacja | Odpowiedź wzorcowa |
+|---|---|---|
+| SP7 | Zadanie rozdzielono według osobistych sympatii. | Ustal przejrzyste kryteria związane z zakresem pracy. |
+| SP8 | Współpracownik nie może odczytać instrukcji. | Sprawdź dostępną formę przekazania. |
+| SP9 | Zgłoszenie problemu nazwano nieposłuszeństwem bez rozpatrzenia treści. | Oceniaj fakt, zachowaj dostęp do pomocy. |
+| SP10 | Poprawę błędu wpisano bez potwierdzenia rezultatu. | Rozdziel plan, działanie i wynik. |
+| SP11 | Prywatne dane użyto do publicznego porównania pracowników. | Ogranicz ujawnianie danych do właściwego celu. |
+| SP12 | Dobre intencje uznano za wystarczające uzasadnienie każdej decyzji. | Sprawdź kryteria i skutki. |
+
+**Ćwiczenie obliczeniowe:** w 20 fikcyjnych rozdziałach zadań 15 zawiera jawne kryterium, 12 sposób przeglądu, dziewięć oba elementy. Oba: 45%; tylko kryterium: sześć; tylko przegląd: trzy; żadne: dwie. Miara mówi o kompletności modelowego planu, nie o moralności ludzi.
+
+## 5. Samoocena i H5P
+
+Pakiet H5P obejmuje cztery hotspoty, cztery wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami oraz alternatywę tekstową. Oceniane są rzetelność uzasadnienia, granice wniosków i umiejętność przedstawienia stanowiska bez presji. Pakiet content-only wymaga bibliotek z manifestu, weryfikacji importu, renderowania oraz dostępności w Moodle. Nie zmieniamy konfiguracji ani ocen kursu.
+
+## Źródła
+
+1. KKK 1807. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN, odczyt 30.12.2026.
+2. Sobór Watykański II. [Gaudium et spes, 29–30](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), EN, 1965, odczyt 30.12.2026. Parafrazy i autorskie ćwiczenia. Recenzja i Moodle otwarte.
