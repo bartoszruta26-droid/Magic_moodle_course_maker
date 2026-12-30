@@ -180,6 +180,22 @@ Retrospektywny audyt [9] dotyczył kompletności oraz interpretowalności szpita
 
 **Ćwiczenie:** w 12 kartach fikcyjnych osiem ma wyraźnie oznaczony status, siedem źródło, pięć oba. Oba: 41,7%; tylko status: trzy; tylko źródło: dwie; żadne: dwie. Oceniana jest kompletność metryki, nie leczenie. H5P pozostaje powiązany.
 
+## 8.7. Pracownia J. Czy publikacja opisuje warunki edukacji?
+
+W przeglądzie Dekhuijzen i wsp. [10] z 1014 zidentyfikowanych prac wybrano 118 spełniających kryteria. Tylko 14 z nich (11,9%) zawierało dostępne informacje o ocenie techniki inhalacji w metodach, protokole lub materiałach dodatkowych. Wynik dotyczy dostępności opisu w publikacji. Nie można z niego ustalić, że wszyscy pozostali uczestnicy badań otrzymali nieprawidłową edukację albo że oceny w rzeczywistości nie przeprowadzono. W kursie nie reprodukujemy instruktażu ani list kontrolnych urządzeń.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FW37 | 1014 wyników wyszukiwania opisano jako 1014 badań zakwalifikowanych. | Oddziel etap wyszukania i selekcji. |
+| FW38 | 14 publikacji nazwano 14 uczestnikami. | Zachowaj jednostkę analizy. |
+| FW39 | Brak opisu szkolenia uznano za potwierdzenie jego braku. | Nieustalona informacja nie jest dowodem niewykonania. |
+| FW40 | Opis metody nazwano dowodem prawidłowej techniki wszystkich uczestników. | Rozdziel opis i wynik oceny. |
+| FW41 | Udział 14/118 uznano za wskaźnik skuteczności leczenia. | Dotyczy raportowania. |
+| FW42 | Z przeglądu wyprowadzono polecenie zmiany leku. | Zachowaj granice kompetencji. |
+
+**Ćwiczenie:** oblicz 14/118 ≈ 11,9%, a następnie zapisz osobno, co wiemy z dokumentu, czego nie wiemy i w jakim źródle można to zweryfikować. Nie szkolimy obsługi inhalatora ani nie wybieramy terapii. H5P pozostaje powiązany.
+
+
 ## 9. Piśmiennictwo
 
 1. GINA. Global Strategy for Asthma Management and Prevention 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -197,5 +213,7 @@ Retrospektywny audyt [9] dotyczył kompletności oraz interpretowalności szpita
 8. Normansell R, Kew KM, Mathioudakis AG. Interventions to improve inhaler technique for people with asthma. Cochrane Database Syst Rev. 2017;3:CD012286. [PMID 28288272](https://pubmed.ncbi.nlm.nih.gov/28288272/), doi:10.1002/14651858.CD012286.pub2. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 9. Completeness and Interpretability of Inpatient Pharmacist Documentation for Patients With Physician-Documented Asthma: A Retrospective Audit. [PMID 42788176](https://pubmed.ncbi.nlm.nih.gov/42788176/), EN, abstrakt odczytano 30.12.2026.
+
+10. Dekhuijzen PNR, Levy ML, Corrigan CJ i wsp. Is Inhaler Technique Adequately Assessed and Reported in Clinical Trials of Asthma and Chronic Obstructive Pulmonary Disease Therapy? A Systematic Review and Suggested Best Practice Checklist. J Allergy Clin Immunol Pract. 2022;10(7):1813–1824.e1. [PMID 35364340](https://pubmed.ncbi.nlm.nih.gov/35364340/), doi:10.1016/j.jaip.2022.03.013. EN, abstrakt odczytano 30.12.2026.
 
 Dostęp 24, 29 i 30.12.2026. Wymagana recenzja kliniczna, sprawdzenie instrukcji konkretnych urządzeń oraz próba importu Moodle.
