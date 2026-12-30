@@ -161,6 +161,21 @@ Buters i wsp. [9] analizowali przez trzy kolejne lata dzienne dane z dziesięciu
 
 **Ćwiczenie:** przygotuj opis trzech fikcyjnych rekordów środowiskowych, zachowując nazwę właściwości, jednostkę, miejsce i okres. Ustal, czy wartości są porównywalne; nie obliczaj ekspozycji osoby i nie sugeruj leczenia. H5P pozostaje powiązany.
 
+## 13. Stacja K. Trzy rejestry i regionalny kontekst
+
+W opracowaniu [10] zestawiono dane o ziarnach pyłku, oznaczeniach dwóch alergenów (Bet v 1 i Phl p 5) oraz relacjach o objawach z czterech regionów europejskich w latach 2009–2011. Autorzy opisali regionalnie zróżnicowane związki pomiędzy ilością alergenu i obciążeniem objawami. Układ danych o pyłku i alergenach nie odtwarzał bezpośrednio całego układu zgłaszanych objawów. Wyniki nie pozwalają przypisać konkretnej osobie dawki, wywołać ekspozycji ani określić rozpoznania z dzienniczka. W pracowni zapisujemy wyłącznie powiązania między fikcyjnymi rekordami.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| DA49 | Cztery regiony wzięto za cztery osoby. | To jednostki przestrzenne. |
+| DA50 | Dwa alergeny nazwano dwoma wszystkimi możliwymi czynnikami. | Zachowaj ograniczony zakres oznaczeń. |
+| DA51 | Regionalny związek przedstawiono jako pewną przyczynę objawu jednostki. | Nie przenoś korelacji grupowej na indywidualne rozpoznanie. |
+| DA52 | Rekord z innego roku wpisano jako współczesny pomiar. | Zachowaj datę i okres. |
+| DA53 | Brak wpisu w dzienniczku nazwano zerowym obciążeniem. | Niewiadoma nie jest zerem. |
+| DA54 | Zbieżność rejestrów ma wystarczyć do zmiany leków. | Decyzja kliniczna wymaga właściwej oceny. |
+
+**Ćwiczenie:** w fikcyjnych 24 dniach 18 ma rejestr środowiskowy, 16 relację, 12 oba. Oba: 50%; tylko rejestr: sześć; tylko relacja: cztery; żadne: dwie. Określ, które dane są dostępne, bez szacowania indywidualnej ekspozycji. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Quality of patient-reported outcome data captured using paper and interactive voice response diaries in an allergic rhinitis study: is electronic data capture really better? [PMID 15049397](https://pubmed.ncbi.nlm.nih.gov/15049397/), EN, odsyłacz do abstraktu, odczyt 30.12.2026.
@@ -179,5 +194,7 @@ Buters i wsp. [9] analizowali przez trzy kolejne lata dzienne dane z dziesięciu
 8. Myszkowska D, Kubik-Komar A, Piotrowicz K i wsp. Possible implications of the variability of the most allergenic plant pollen seasons in Poland. Sci Rep. 2026;16(1):6182. [PMID 41688478](https://pubmed.ncbi.nlm.nih.gov/41688478/), DOI 10.1038/s41598-026-36159-0. EN, abstrakt odczytano 30.12.2026.
 
 9. Buters J, Prank M, Sofiev M i wsp. Variation of the group 5 grass pollen allergen content of airborne pollen in relation to geographic location and time in season. J Allergy Clin Immunol. 2015;136(1):87–95.e6. [PMID 25956508](https://pubmed.ncbi.nlm.nih.gov/25956508/), DOI 10.1016/j.jaci.2015.01.049. EN, abstrakt odczytano 30.12.2026.
+
+10. First comparison of symptom data with allergen content (Bet v 1 and Phl p 5 measurements) and pollen data from four European regions during 2009–2011. Sci Total Environ. 2016;548–549:229–235. [PMID 26802351](https://pubmed.ncbi.nlm.nih.gov/26802351/), DOI 10.1016/j.scitotenv.2016.01.014. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia fikcyjne.
 
 Niezależna recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów. Rozdział główny pozostaje nienaruszony.
