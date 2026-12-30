@@ -1629,5 +1629,22 @@ W 20 fikcyjnych notatkach 16 zawiera czas zmiany, 13 źródło relacji, a 11 oba
 
 ---
 
+## 29. Pracownia informacji o rozpoznaniu a samoświadomość osoby
+
+W populacyjnym badaniu KORA F4 [26] analizowano 1100 uczestników w wieku 61–82 lat. Autorzy opisali kliniczną polineuropatię dystalną czuciowo-ruchową u 154 osób, spośród których 140 nie pamiętało otrzymania od lekarza informacji o takim rozpoznaniu (zgodnie z operacyjną definicją zastosowaną w badaniu). To informacja o deklarowanej świadomości rozpoznania, nie dowód braku objawów ani dowód, że personel nigdy nie udzielił informacji. Dane pochodzą z określonego badania w Niemczech i nie powinny być traktowane jako aktualna częstość w każdej populacji. W ćwiczeniu nie wykonuje się żadnych badań neurologicznych ani nie modyfikuje leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| EN7 | 140 osób niepamiętających informacji uznano za osoby bez objawów. | Rozdziel świadomość rozpoznania i relację objawową. |
+| EN8 | Wynik odniesiono do wszystkich 1100 osób, bez wskazania podzbioru. | Wskaż 154 osoby jako mianownik tej miary. |
+| EN9 | Brak wspomnienia rozmowy uznano za dowód błędu personelu. | Zachowaj neutralność i ograniczenie źródła. |
+| EN10 | Opis objawów i wynik wcześniejszej oceny uznano za to samo. | Rozdziel metryki, daty i źródła. |
+| EN11 | Wynik badania populacyjnego wykorzystano do rozpoznania u jednostki. | Nie wyprowadzaj indywidualnej diagnozy. |
+| EN12 | W rzeczywistym nagłym zagrożeniu oczekuje się na wyjaśnienie dokumentacji. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj tabelę fikcyjnych danych, oddzielając źródło oceny od informacji zapamiętanej przez osobę. Oblicz 140/154 ≈ 90,9% w badanej podgrupie; wyjaśnij dlaczego nie jest to odsetek osób nieodczuwających objawów. Przyjmij formę neutralnego przekazania bez obwiniania. H5P pozostaje powiązany.
+
+26. Older subjects with diabetes and prediabetes are frequently unaware of having distal sensorimotor polyneuropathy: the KORA F4 study. [PMID 23275355](https://pubmed.ncbi.nlm.nih.gov/23275355/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny. Niezależna recenzja kliniczna otwarta.
+
 **Koniec rozdziału 3.9.**  
 Następny rozdział należy wyznaczyć dopiero po ponownym odczytaniu aktualnego konspektu i drzewa plików, aby zachować kolejność i nie tworzyć duplikatów.
