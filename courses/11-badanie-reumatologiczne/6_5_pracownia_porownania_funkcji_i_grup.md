@@ -38,6 +38,21 @@ Shukla i Gaur [2] opisali 40 osób z miopatiami zapalnymi obserwowanych w ośrod
 
 **Ćwiczenie:** przy założeniu, że obie grupy wyników są podzbiorami 40 osób, co najmniej 29+35−40=24 uczestników ma oba rodzaje wyników. Dokładne przecięcie nie jest znane z samych liczebności. Oblicz odsetek dostępności każdej miary, 72,5% i 87,5%, i zapisz ograniczenie. H5P pozostaje powiązany.
 
+## 4. Stacja rozbieżności pomiędzy biomarkerem i funkcjonowaniem
+
+Retrospektywne badanie Bonanno i wsp. [3] objęło 159 dorosłych z rozpoznaniem immunologicznie zależnej miopatii martwiczej w 14 włoskich ośrodkach. Autorzy odróżniali wyniki serologiczne, zmiany laboratoryjne, przebieg choroby i funkcjonowanie. Dla związku zmiany aktywności kinazy kreatynowej (CK) z oceną funkcjonalną po leczeniu przytoczono współczynnik korelacji R = 0,19. Nawet przy statystycznej istotności taki związek nie oznacza, że pomiar laboratoryjny zastępuje ocenę funkcji lub wyjaśnia wszystkie trudności danej osoby. W badaniu retrospektywnym nie można bez dodatkowych przesłanek przypisać związku przyczynowego. W ćwiczeniu nie interpretujemy indywidualnych wyników CK ani nie modyfikujemy leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MF13 | Siedem osób bez badania serologicznego uznano za seronegatywne. | Zachowaj status niebadany. |
+| MF14 | 14 ośrodków nazwano 14 uczestnikami. | Rozdziel jednostki projektu. |
+| MF15 | Korelację 0,19 nazwano poprawą o 19%. | Nie utożsamiaj współczynnika z odsetkiem. |
+| MF16 | Zmianę biomarkera opisano jako pełną poprawę funkcji. | Zapisz odrębne wyniki. |
+| MF17 | Zależność retrospektywną przedstawiono jako dowód przyczynowości. | Wskaż granice projektu. |
+| MF18 | Karta ma rozstrzygać o leczeniu osoby. | Wymagana właściwa ocena kliniczna. |
+
+**Ćwiczenie:** odróżnij w badaniu 159 osób ogółem od 152 osób z określoną kategorią serologiczną (40+71+41). Dostępność kategorii wynosi 152/159, około 95,6%. Siedem osób niebadanych stanowi 4,4%, ale nie można określić ich biologicznego statusu. W fikcyjnym formularzu zaprojektuj odrębne pola na wynik, metodę, datę, status kompletności i wpływ na zgłaszane funkcjonowanie. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Jensen KY, Alcazar J, Aagaard P i wsp. [Premature ageing in myositis: Impairments in physical function, muscle power and body composition](https://pubmed.ncbi.nlm.nih.gov/42762544/). Semin Arthritis Rheum. 2026;81:153073. DOI: 10.1016/j.semarthrit.2026.153073. [Kopenhaski profil publikacji i pełny tekst CC BY](https://researchprofiles.ku.dk/en/publications/premature-ageing-in-myositis-impairments-in-physical-function-mus/). EN, odczyt 30.12.2026. Parafraza autorska; bez reprodukcji tabel i instrumentów.
@@ -45,3 +60,5 @@ Shukla i Gaur [2] opisali 40 osób z miopatiami zapalnymi obserwowanych w ośrod
 2. Shukla A, Gaur P. [Observational longitudinal study to assess the outcome of patients with idiopathic inflammatory myositis using validated tools](https://pubmed.ncbi.nlm.nih.gov/37681396/). Int J Rheum Dis. 2023;26(11):2163–2169. DOI: 10.1111/1756-185X.14903. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; wskazana rozbieżność liczbowa wymaga weryfikacji pełnego tekstu.
 
 Recenzja kliniczna, pedagogiczna, uzgodnienie wersji rozdziału i import Moodle otwarte.
+
+3. Bonanno S, Salvi E, Cheli M i wsp. Immune-mediated necrotizing myopathies: clinico-serological features and treatment outcomes of a large Italian cohort of patients. J Neurol. 2026;273:557. [DOI 10.1007/s00415-026-14089-1](https://link.springer.com/article/10.1007/s00415-026-14089-1), [PMID 42671644](https://pubmed.ncbi.nlm.nih.gov/42671644/). EN/Włochy; publiczny abstrakt odczytano 30.12.2026; pełny tekst subskrypcyjny, bez reprodukcji grafik. Scenariusz syntetyczny, recenzja kliniczna otwarta.
