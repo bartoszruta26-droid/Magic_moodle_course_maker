@@ -77,6 +77,21 @@ Dignitas infinita 31 [5] wskazuje, że praktyczna możliwość korzystania z wol
 
 W modelowych 20 kartach aktywności 15 zawiera czytelne instrukcje, 13 alternatywę i 11 oba elementy. Oba: 55%; tylko instrukcja: cztery; tylko alternatywa: dwie; żadne: trzy. Opracuj korektę fikcyjnego planu. Nie zmieniaj realnych ustawień Moodle, nie gromadź danych osobowych i nie oceniaj godności uczestników na podstawie ich wyboru.
 
+## Pracownia IV. Odróżnianie deklaracji równości od jej urzeczywistnienia
+
+W *Dignitas infinita* 32–33 [6] wskazano zarówno historyczny rozwój rozumienia godności, jak i potrzebę dalszego przeciwdziałania jej naruszeniom. Deklaracja równego traktowania nie gwarantuje jeszcze, że zasady są stosowane jednakowo wobec wszystkich. W fikcyjnym zadaniu uczestnik rozpatruje konkretne warunki organizacyjne, nie rozstrzyga o wartości osób.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| GD13 | Regulamin deklaruje dostępność, ale instrukcja jest nieczytelna. | Zweryfikuj realny dostęp, nie samą deklarację. |
+| GD14 | Obecność na zajęciach utożsamiono z pełnym uczestnictwem. | Sprawdź możliwość rozumienia i działania. |
+| GD15 | Wniosek o poprawę materiału nazwano brakiem szacunku. | Oceniaj treść uwagi, nie osobę. |
+| GD16 | Wykonaną zmianę wpisano do planu bez potwierdzenia rezultatu. | Rozdziel plan, działanie i wynik. |
+| GD17 | Jedną trudność organizacyjną przypisano całej grupie społecznej. | Nie zastępuj faktów stereotypem. |
+| GD18 | Od uczestnika oczekuje się ujawnienia prywatnej sytuacji. | Zastosuj neutralny sposób rozpoznania barier. |
+
+**Ćwiczenie:** w 15 fikcyjnych planach 12 zawiera cel równego traktowania, dziewięć opisuje sposób sprawdzenia wykonania, osiem oba. Oba: 53,3%; tylko cel: cztery; tylko sprawdzenie: jedna; żadne: dwie. Przygotuj poprawę jednego planu i wskaż, jak potwierdzić jej wdrożenie bez gromadzenia danych osobowych. Zachowane pozostają opcje Choice oraz dotychczasowe zasady ocen.
+
 ## Źródła
 
 1. Dykasteria Nauki Wiary. Dignitas infinita. 2024. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
@@ -88,3 +103,5 @@ W modelowych 20 kartach aktywności 15 zawiera czytelne instrukcje, 13 alternaty
 Źródła sprawdzone 24 i 30.12.2026. Scenariusz i informacja zwrotna są autorskie. Konfiguracja i próba importu pozostają otwarte.
 
 5. Dykasteria Nauki Wiary. [Dignitas infinita, 31](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024. Odczyt 30.12.2026; parafraza i ćwiczenia autorskie.
+
+6. Dykasteria Nauki Wiary. [Dignitas infinita, 32–33](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 30.12.2026. Parafraza i ćwiczenia autorskie.
