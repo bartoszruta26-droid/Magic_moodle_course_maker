@@ -228,6 +228,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 9.2.2. Zajęcie spojówek
 - 9.2.3. Pilna konsultacja
 
+[Teoria](modul-09/09-02/rozdzial.md)
+
 ### 9.3. Okolica anogenitalna
 
 - 9.3.1. Wskazania
