@@ -61,11 +61,41 @@ Fikcyjna osoba słyszała, że ból „jest tylko w głowie”. Uczestnik opraco
 
 20 punktów za rozróżnienie mechanizmów, zapis danych, obliczenia, krytyczną ocenę dowodów i bezpieczeństwo (po 4). Minimum 15/20 oraz brak błędu krytycznego: zignorowania stanu alarmowego, obarczenia osoby winą za chorobę, diagnozowania bez kwalifikacji lub nakazania zmiany leczenia. Wynik lekcji nie jest oceną zdrowia psychicznego uczestnika.
 
+## 6. Pracownia D. Współzmienność samoopisu i wskaźnika z urządzenia
+
+W badaniu podłużnym dotyczącym pracowników informacyjnych [5] analizowano 657 uczestników i 14 695 odpowiedzi uzyskanych metodą EMA (ecological momentary assessment), czyli powtarzanych samoocen w codziennym kontekście. Po około roku w badaniu uzupełniającym uczestniczyło 327 osób z tej grupy i zebrano 1373 samooceny. Modele oparte na cechach HRV dla analizowanych okien czasu wyjaśniały średnio około 1% zmienności (marginalne R²). To wynik konkretnego badania i użytych urządzeń, nie wyrok o użyteczności każdego biofeedbacku ani miara prawdziwości doświadczeń osoby.
+
+~~~mermaid
+flowchart TD
+ A[Samoopis] --> C[Porównanie z metryką czasu]
+ B[Wskaźnik urządzenia] --> C
+ C --> D[Uwzględnienie warunków]
+ D --> E[Opis z ograniczeniami]
+~~~
+
+Opis alternatywny: dwa odrębne źródła, porównanie kontekstu i opis ograniczeń, bez automatycznej diagnozy.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PF1 | 14 695 samoocen nazwano 14 695 uczestnikami. | Zapisy są powtarzane, liczba osób jest odrębna. |
+| PF2 | 327 osób potraktowano jako nową niezależną kohortę. | To część pierwotnej grupy. |
+| PF3 | R² 1% opisano jako 1% osób ze stresem. | Wskaźnik modelu nie jest odsetkiem osób. |
+| PF4 | Brak związku w danej chwili uznano za nieprawdę samoopisu. | Nie oceniaj wiarygodności osoby na tej podstawie. |
+| PF5 | Nie podano metody ani jednostki wskaźnika. | Oznacz ograniczenia; nie interpretuj liczby samodzielnie. |
+| PF6 | Nagłe ciężkie pogorszenie ma czekać na odczyt urządzenia. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** oblicz 327/657 ≈ 49,8%. To udział uczestników obserwacji uzupełniającej, nie efekt zdrowotny. W fikcyjnym rejestrze 12 osób złożyło po cztery zapisy, z których 40 jest dostępnych. Kompletność wpisów wynosi 40/48 ≈ 83,3%; nie wiadomo, ile osób ma komplet. Opisz różnice między rejestrem reakcji fizjologicznych i relacją samopoczucia. Nie wykonujemy pomiarów, nie wywołujemy stresu ani nie zmieniamy leczenia.
+
+**[Interaktywny H5P](h5p/68_01_cztery_pola_opisu_psychofizjologicznego.h5p):** cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela PF1–PF6. Pakiet content-only wymaga bibliotek z manifestu, import i test dostępności pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+
+
 ## Bibliografia
 
 1. WHO. Stress. https://www.who.int/news-room/questions-and-answers/item/stress
 2. NICE. Chronic pain (primary and secondary) in over 16s: assessment and management. NG193. https://www.nice.org.uk/guidance/ng193
 3. NCCIH. Mind and Body Approaches for Stress and Anxiety: What the Science Says. https://www.nccih.nih.gov/health/providers/digest/mind-and-body-approaches-for-stress-science
 4. National Institute of Mental Health. I'm So Stressed Out! https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet
+
+5. Alignment Between Heart Rate Variability From Fitness Trackers and Perceived Stress: Perspectives From a Large-Scale In Situ Longitudinal Study of Information Workers. [PMID 35925662](https://pubmed.ncbi.nlm.nih.gov/35925662/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji narzędzi.
 
 Sprawdzenie źródeł: 24.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
