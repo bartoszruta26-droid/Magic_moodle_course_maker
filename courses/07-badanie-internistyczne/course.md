@@ -108,6 +108,8 @@
 
 ### 2.6. Historia obecnej choroby (HPI)
 
+[Materiał](modul-02/02-06/rozdzial.md) · [Praktyka](modul-02/02-06/praktyka.md) · [H5P](modul-02/02-06/historia.h5p)
+
 - Początek, charakter i przebieg dolegliwości
 - Czynniki nasilające i łagodzące
 - Objawy towarzyszące i ich zmienność
