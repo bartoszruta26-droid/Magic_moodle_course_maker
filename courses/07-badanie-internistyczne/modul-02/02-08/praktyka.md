@@ -108,6 +108,21 @@ Haga i wsp. [6] w publikacji z grudnia 2026 r. opisali wywiady częściowo ustru
 
 **Ćwiczenie:** przygotuj cztery fikcyjne statusy: informacja dostępna, źródło nieznane, brak dostępu oraz odpowiedź zastrzeżona przez osobę. Nie zastępuj żadnego z tych statusów domniemaniem. H5P pozostaje powiązany.
 
+## Stacja I. Znaczenie słowa rodzina i ochrona prywatności
+
+Thompson i wsp. [7] opisali jakościowe badanie 32 kobiet afroamerykańskich w USA, w tym 16 z historią choroby nowotworowej. W wypowiedziach uczestniczek pojęcie rodziny obejmowało zarówno biologiczne pokrewieństwo, jak i społecznie istotne więzi, bliskość oraz wzajemną pomoc. Rozmowy o zdrowiu zależały od relacji, zaufania i potrzeby ochrony prywatności. Wynik nie pozwala określić rozpowszechnienia tych cech w całej populacji ani przypisać ich każdej osobie z danej grupy. W dokumentacji dydaktycznej odróżniamy biologiczne pokrewieństwo istotne dla określonych pytań o dziedziczność od więzi społecznych i wspólnego środowiska; żadnego rodzaju rodziny nie wartościujemy.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FH37 | Osobę bliską automatycznie uznano za biologicznego krewnego. | Zachowaj znaczenie relacji. |
+| FH38 | Informację o wspólnym domu nazwano dowodem dziedziczności. | Rozdziel środowisko i pokrewieństwo. |
+| FH39 | Zaufanie do informatora opisano jako potwierdzenie diagnozy. | Zachowaj pochodzenie danych. |
+| FH40 | Wynik jakościowego badania przypisano wszystkim członkom populacji. | Nie uogólniaj ponad zakres. |
+| FH41 | Uczestnika proszono o prawdziwe dane bliskich. | Użyj wyłącznie fikcyjnej karty. |
+| FH42 | Odmowę odpowiedzi uznano za brak choroby. | Rozdziel statusy. |
+
+**Ćwiczenie:** przygotuj cztery fikcyjne opisy relacji, w których osobno zapiszesz rolę społeczną, znane pokrewieństwo, źródło wiadomości i granicę dostępu do danych. Nie oczekuj ujawniania prywatnych informacji i nie oceniaj indywidualnego ryzyka. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC i MedlinePlus Genetics, odsyłacze w [rozdziale teoretycznym](rozdzial.md). Parafrazy, diagram i scenariusze autorskie.
@@ -121,3 +136,5 @@ Haga i wsp. [6] w publikacji z grudnia 2026 r. opisali wywiady częściowo ustru
 5. Filoche S, Stubbe MH, Grainger R i wsp. [How is family health history discussed in routine primary healthcare? A qualitative study of archived family doctor consultations](https://pubmed.ncbi.nlm.nih.gov/34610935/). BMJ Open. 2021;11(10):e049058. DOI: 10.1136/bmjopen-2021-049058. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja otwarta.
 
 6. Haga SB, Sadeghpour A, Orlando LA. [Family health history in context: how family structure, communication, and clinical relationships shape what patients know and share](https://pubmed.ncbi.nlm.nih.gov/43217610/). Per Med. 2026 Dec 20, online ahead of print. DOI: 10.1080/17410541.2026.2778004. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+7. Thompson T, Seo J, Griffith J i wsp. The context of collecting family health history: examining definitions of family and family communication about health among African American women. J Health Commun. 2015;20(4):416–423. [PMID 25730634](https://pubmed.ncbi.nlm.nih.gov/25730634/), DOI 10.1080/10810730.2014.977466. [Profil publikacji Washington University](https://profiles.wustl.edu/en/publications/the-context-of-collecting-family-health-history-examining-definit/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
