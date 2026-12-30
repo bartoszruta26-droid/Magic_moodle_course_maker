@@ -125,6 +125,21 @@ Art. 63 ust. 3–6 ustawy o wyrobach medycznych w opublikowanym tekście jednoli
 **Ćwiczenie:** na fikcyjnej karcie porównaj datę zakupu, datę serwisu i datę zaprzestania używania. Zaznacz właściwe zdarzenie odniesienia do okresu zachowania dokumentów, bez planowania ich usunięcia. H5P pozostaje powiązany.
 
 
+## 8. Pracownia F — wskaźnik terminowości i stan konkretnego egzemplarza
+
+W opracowaniu WHO z 2025 r. [8, s. 54] omówiono różne wskaźniki zarządzania aparaturą i raporty o zadaniach obsługowych. Terminowość działań planowych jest odrębną miarą od czasu braku dostępności aparatury, kosztów obsługi czy liczby napraw nieplanowych. Żaden zbiorczy wskaźnik nie zastępuje udokumentowanej oceny konkretnego egzemplarza przez uprawniony personel. Nie stosujemy tych pojęć do ustalania częstotliwości serwisowania urządzeń ani zmiany ich parametrów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AP13 | 20 zaplanowanych czynności nazwano 20 urządzeniami. | Rozdziel czynności i egzemplarze. |
+| AP14 | Zadanie wykonane po terminie wpisano jako wykonane terminowo. | Zachowaj rzeczywiste czasy. |
+| AP15 | Brak raportu o awarii uznano za pełną dostępność. | Oznacz nieustalony zakres obserwacji. |
+| AP16 | Koszt naprawy nazwano wskaźnikiem bezpieczeństwa. | Oddziel miarę finansową i techniczną ocenę. |
+| AP17 | Wysoki odsetek wykonania planu pozwala użyć niezweryfikowanego egzemplarza. | Wymagana jest odrębna właściwa ocena. |
+| AP18 | W realnym zagrożeniu oczekuje się na obliczenie wskaźnika. | Nie opóźniaj właściwej pomocy. |
+
+**Ćwiczenie:** w fikcyjnym planie 20 zadań, 14 wykonano terminowo i trzy z opóźnieniem, trzy pozostają niezakończone. Terminowość wynosi 70%, ogólne wykonanie 85%. Są to udziały zadań, nie odsetki bezpiecznych urządzeń. Podaj okres, mianownik i status dowodu wykonania. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. [Inventory and maintenance management information system for medical devices](https://www.who.int/publications/i/item/9789240111257). 2025.
@@ -136,5 +151,7 @@ Art. 63 ust. 3–6 ustawy o wyrobach medycznych w opublikowanym tekście jednoli
 6. WHO. [Inventory and maintenance management information systems for medical devices, s. 32 PDF](https://iris.who.int/bitstream/handle/10665/381579/9789240111257-eng.pdf?sequence=1#page=32), 2025, EN, odczyt 30.12.2026. Licencja CC BY-NC-SA 3.0 IGO; odsyłacz, nie reprodukcja.
 
 7. ELI. [Ustawa o wyrobach medycznych, art. 63 ust. 3–6, Dz.U. 2024 poz. 1620](https://eli.gov.pl/api/acts/DU/2024/1620/text.html), PL, odczyt 30.12.2026. Przed zastosowaniem sprawdzić aktualne zmiany i przepisy szczególne.
+
+8. WHO. [Inventory and maintenance management information systems for medical devices, s. 54 (s. 70 PDF)](https://iris.who.int/bitstream/handle/10665/381579/9789240111257-eng.pdf?sequence=1#page=70), 2025, EN, odczyt 30.12.2026. Parafraza autorska; odsyłacz do źródła CC BY-NC-SA 3.0 IGO, bez reprodukcji dokumentu.
 
 Źródła sprawdzono 24 i 30.12.2026. Karta, schemat i przykłady autorskie, nie zastępują instrukcji konkretnych urządzeń. Przed wdrożeniem sprawdzić aktualne przepisy i wszystkie wymagania stanowiskowe. Recenzja, rozwinięcie modułu i import Moodle pozostają otwarte.
