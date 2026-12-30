@@ -146,6 +146,21 @@ W portugalskim badaniu przekrojowym z 2026 r. [8] analizowano 1817 osób z wpisa
 
 **Ćwiczenie:** w całkowicie fikcyjnych 25 kartach 15 ma metrykę spirometrii, 12 metrykę wywiadu, dziewięć obie. Obie: 36%; tylko spirometria: sześć; tylko wywiad: trzy; żadne: siedem. To kompletność pól, nie częstość POChP. H5P pozostaje powiązany.
 
+## 10. Pracownia danych szpitalnych — hospitalizacja a osoba
+
+Habteslassie i wsp. [9] przeanalizowali retrospektywnie dokumentację jednego australijskiego ośrodka z lat 2016–2018. W zbiorze 1469 osób z wpisanym rozpoznaniem POChP odnotowano 2239 zakończonych hospitalizacji. Wynik spirometrii nie był dostępny w dokumentacji 641 osób, natomiast u 289 odnotowano wynik, który nie potwierdzał utrwalonej obturacji. Są to osobne kategorie i nie stanowią dowodu, że każdy brak raportu oznacza nieprawidłowe rozpoznanie. Współczesna ocena wymaga właściwego kontekstu klinicznego i jakości danych; nie modyfikujemy rozpoznania ani leczenia na podstawie statystyki z tego ośrodka.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PC25 | 2239 hospitalizacji nazwano 2239 unikatowymi osobami. | Rozdziel jednostki. |
+| PC26 | Brak raportu uznano za wynik niezgodny. | Zachowaj osobne statusy. |
+| PC27 | Wynik z czasu przyjęcia przedstawiono jako nową ocenę. | Zachowaj chronologię. |
+| PC28 | Odsetki jednego ośrodka uogólniono na wszystkie szpitale. | Zapisz zakres badania. |
+| PC29 | Brak raportu stał się wskazaniem do zmiany terapii. | Decyzja należy do właściwego zespołu. |
+| PC30 | W realnym zagrożeniu oczekuje się na dokumentację. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** 2239/1469 ≈ 1,52 hospitalizacji na osobę. Średnia nie oznacza, że każda osoba była hospitalizowana tyle razy. W odrębnym zestawieniu dostępność i zgodność wyników opisuj według liczby osób, nie liczby pobytów. Przygotuj fikcyjną notę o źródle, dacie i ograniczeniach, bez wykonywania badania ani podejmowania decyzji klinicznych. H5P pozostaje powiązany.
+
 ### Interaktywna pracownia H5P
 
 [POChP — cztery pola opisu raportu](h5p/06_02_cztery_pola_opisu_pochp.h5p): klikalna infografika, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty PC1–PC6. Pakiet content-only wymaga odpowiednich bibliotek; import, renderowanie, dostępność oraz niezależna recenzja pozostają otwarte.
@@ -166,3 +181,5 @@ W portugalskim badaniu przekrojowym z 2026 r. [8] analizowano 1817 osób z wpisa
 8. Rodrigues da Fonte APG i wsp. [Diagnostic adequacy of COPD in primary care: a population-based analysis of spirometry use and risk-factor documentation](https://pubmed.ncbi.nlm.nih.gov/42409785/). NPJ Prim Care Respir Med. 2026;36:73. DOI: 10.1038/s41533-026-00525-2. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Źródła pierwotnego opracowania sprawdzono 24.12.2026, uzupełnienia 30.12.2026. Wymagane pozostają niezależna recenzja pulmonologiczna i próba importu Moodle.
+
+9. Habteslassie D, Khorramnia S, Muruganandan S i wsp. Missed diagnosis or misdiagnosis: how often do hospitalised patients with a diagnosis of chronic obstructive pulmonary disease have spirometry that supports the diagnosis? Intern Med J. 2023;53(4):510–516. [PMID 34719093](https://pubmed.ncbi.nlm.nih.gov/34719093/), DOI 10.1111/imj.15607. EN/Australia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
