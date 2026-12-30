@@ -163,6 +163,22 @@ Iskander i wsp. [11] analizowali przez trzy lata komunikację rodzinną w grupie
 
 **Warsztat:** opracuj dwie fikcyjne metryki tego samego uzgodnienia: pierwszą i późniejszą. Wyróżnij źródło, preferencję, zmianę oraz niewiadomą. Nie modyfikuj leczenia i nie zbieraj danych rodzin. H5P pozostaje powiązany.
 
+## 8h. Pracownia częstotliwości rozmów i ich odbioru
+
+W badaniu DeBoer i wsp. [12] 110 młodych osób z cukrzycą typu 1 i ich rodzice wypełniali kwestionariusze dotyczące komunikacji rodzinnej. Autorzy odnotowali, że sama zgłaszana częstotliwość rozmów nie wykazywała zależności z HbA1c, natomiast rozbieżności ocen częstotliwości i ton komunikacji były związane z wybranymi wynikami. Nie oznacza to, że częstsze lub rzadsze rozmowy są przyczyną określonego wyniku ani że można oceniać rodzinę przez HbA1c. W zadaniu nie reprodukujemy kwestionariusza FCI, nie zmieniamy leczenia i nie gromadzimy danych rzeczywistych rodzin.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WR43 | Liczbę członków rodziny utożsamiono z liczbą niezależnych par. | Zachowaj jednostkę porównania. |
+| WR44 | Rodzic deklaruje częste rozmowy, młoda osoba rzadsze. | Zapisz obie perspektywy bez zarzutu nieprawdy. |
+| WR45 | Częstotliwość rozmów uznano za miarę ich jakości. | Rozdziel liczbę, ton i odbiór. |
+| WR46 | Niższy wynik HbA1c przypisano wyłącznie lepszemu tonowi. | Związek obserwacyjny nie jest dowodem przyczynowym. |
+| WR47 | Chce się zmusić młodą osobę do ujawnienia sytuacji rodzinnej. | Zapewnij właściwe granice i prywatność. |
+| WR48 | Rozmowa ma zastąpić pilną ocenę zdrowia. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** przeformułuj dwa fikcyjne komunikaty oceniające zachowanie na neutralne pytania o potrzeby oraz uzgodnioną pomoc. Nie ustalaj zasad terapii ani obowiązków prawnych na podstawie tych kart. H5P pozostaje powiązany.
+
+
 ## 9. Źródła
 
 1. American Diabetes Association. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes. Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [Rozdział 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
@@ -183,5 +199,7 @@ Iskander i wsp. [11] analizowali przez trzy lata komunikację rodzinną w grupie
 10. Benson A, Rawdon C, Tuohy E i wsp. Relationship between parent-adolescent communication and parent involvement in adolescent Type 1 diabetes management, parent/family wellbeing and glycaemic control. Chronic Illn. 2024;20(4):669–683. [PMID 37386763](https://pubmed.ncbi.nlm.nih.gov/37386763/), DOI 10.1177/17423953231184423. EN, abstrakt odczytano 30.12.2026.
 
 11. Iskander JM, Rohan JM, Pendley JS i wsp. A 3-year prospective study of parent-child communication in early adolescents with type 1 diabetes: relationship to adherence and glycemic control. J Pediatr Psychol. 2015;40(1):109–120. [PMID 24839292](https://pubmed.ncbi.nlm.nih.gov/24839292/), DOI 10.1093/jpepsy/jsu027. EN; abstrakt odczytano 30.12.2026.
+
+12. DeBoer MD, Valdez R, Chernavvsky DR i wsp. The Impact of Frequency and Tone of Parent-Youth Communication on Type 1 Diabetes Management. Diabetes Ther. 2017;8(3):625–636. [PMID 28405895](https://pubmed.ncbi.nlm.nih.gov/28405895/), doi:10.1007/s13300-017-0259-2. EN, abstrakt odczytano 30.12.2026.
 
 Niezależna recenzja endokrynologiczna, psychologiczna i prawna oraz próbny import Moodle pozostają otwarte.
