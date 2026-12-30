@@ -132,6 +132,21 @@ Przegląd zamówiony przez American Thyroid Association [10] przedstawia stan oz
 
 **Ćwiczenie:** porównaj fikcyjne serie A: 10, 20, 30 i B: 12, 22, 32 jednostki umowne. Każda para różni się o dwie jednostki; względne różnice wynoszą odpowiednio 20%, 10% i około 6,7%. Równa różnica bezwzględna nie oznacza równej różnicy względnej. To dane matematyczne, nie laboratoryjne. Wypełnij cztery pola metryki, odnotuj niewiadome i zachowaj wyniki źródłowe. H5P pozostaje powiązany.
 
+## 10. Pracownia I — różne miary odchylenia analitycznego
+
+Ursem i wsp. [12] porównali trzy metody oznaczania TSH, wykorzystując 60 celowo dobranych próbek obejmujących różne zakresy stężeń. Odrębnie użyto 20 próbek do oceny nieprecyzyjności pomiarów. Autorzy opisali różnice systematyczne między metodami i nieprecyzyjność, wskazując na znaczenie ostrożności przy interpretacji wyników bliskich granicom decyzji. Nieprecyzyjność opisuje rozrzut powtarzanych pomiarów, podczas gdy odchylenie systematyczne odnosi się do kierunkowej różnicy względem przyjętego odniesienia. Nie są to zamienne wielkości. Celowy dobór próbek nie stanowi losowego przekroju populacji. Nie wykonujemy badań ani nie przekładamy oszacowań publikacji na progi indywidualnego leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TE25 | 60 próbek nazwano 60 niezależnymi grupami. | Rozdziel jednostki. |
+| TE26 | Rozrzut powtórzeń nazwano odchyleniem systematycznym. | Zachowaj definicje. |
+| TE27 | Zgodność jednej części zakresu uogólniono na wszystkie wartości. | Zapisz zakres dowodów. |
+| TE28 | Zmianę platformy pominięto w metryce. | Oznacz ograniczenie. |
+| TE29 | Celowo dobraną próbę uznano za reprezentację populacji. | Rozpoznaj cel porównania. |
+| TE30 | Wynik ćwiczenia stał się zaleceniem zmiany dawki. | Nie; potrzebna ocena właściwego zespołu. |
+
+**Ćwiczenie:** dwie abstrakcyjne serie A=(9,10,11) i B=(12,13,14) mają taki sam rozstęp 2, ale różne średnie 10 i 13. Różnica średnich nie jest miarą rozrzutu. Liczby nie są wynikami hormonalnymi. Sporządź metrykę metody i odniesienia, odnotuj niewiadome oraz granice wniosku. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. Parlament Europejski i Rada. Rozporządzenie (UE) 2017/746, art. 56 i zał. XIII. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2017/746).
@@ -151,3 +166,5 @@ Dostęp 24.12.2026 oraz 30.12.2026. Recenzja kliniczna, laboratoryjna i import M
 
 10. Van Uytfanghe K, Ehrenkranz J, Halsall D i wsp. Thyroid Stimulating Hormone and Thyroid Hormones (Triiodothyronine and Thyroxine): An American Thyroid Association-Commissioned Review of Current Clinical and Laboratory Status. Thyroid. 2023;33(9):1013–1028. [PMID 37655789](https://pubmed.ncbi.nlm.nih.gov/37655789/), DOI 10.1089/thy.2023.0169. EN, abstrakt odczytano 30.12.2026.
 11. ATA. [Standardization and Harmonization](https://www.thyroid.org/professionals/laboratory-services-library/standardization-and-harmonization/). EN, odczyt 30.12.2026. Parafrazy autorskie; scenariusz syntetyczny, recenzja kliniczna i laboratoryjna otwarta.
+
+12. Ursem SR, Boelen A, Hillebrand JJ i wsp. How low can we (reliably) go? A method comparison of thyroid-stimulating hormone assays with a focus on low concentrations. Eur Thyroid J. 2023;12(5):e230123. [PMID 37552779](https://pubmed.ncbi.nlm.nih.gov/37552779/), DOI 10.1530/ETJ-23-0123. EN/Holandia; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
