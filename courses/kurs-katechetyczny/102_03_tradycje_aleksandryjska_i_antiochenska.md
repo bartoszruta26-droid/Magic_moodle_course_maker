@@ -59,11 +59,30 @@ Organizator przedstawia fikcyjną prezentację o chrześcijaństwie w Egipcie i 
 
 [H5P: cztery pola tradycji](h5p/102_03_cztery_pola_tradycji.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: TA1–TA6. Pakiet content-only do pilotażu i testów dostępności Moodle; recenzja liturgiczna otwarta.
 
+## 8. Pracownia D. Terminologia kanoniczna i nazwy historyczne
+
+Kanony 27–28 CCEO [5] rozróżniają wspólnotę wiernych zjednoczoną przez hierarchię i uznaną w odpowiedni sposób przez najwyższą władzę Kościoła od jej dziedzictwa obrządkowego. Kan. 28 § 2 wymienia tradycje aleksandryjską, antiocheńską, ormiańską, chaldejską i konstantynopolitańską. Jest to zakres terminologii kodeksu; nie jest to wykaz pięciu współczesnych Kościołów sui iuris. W *Ecclesia in Medio Oriente* Benedykt XVI [6] wymienia m.in. patriarchalne Kościoły koptyjski, syryjski i maronicki. Sama historyczna nazwa siedziby patriarchy nie wyznacza jednak automatycznie tradycji liturgicznej danego Kościoła. Przy analizie konkretnej wspólnoty należy ustalić jej nazwę, właściwe źródło oraz kontekst.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| TA7 | Pięć tradycji opisano jako pięć jednostek administracyjnych. | Oddziel wyliczenie dziedzictwa od ustroju. |
+| TA8 | Kan. 27 uznano za definicję języka liturgii. | Dotyczy Kościoła sui iuris, nie pojedynczej cechy językowej. |
+| TA9 | Z tytułu patriarchy wywnioskowano identyczność obrządków. | Sprawdź dziedzictwo konkretnego Kościoła. |
+| TA10 | Wszystkie normy liturgiczne wywiedziono z dwóch kanonów definicyjnych. | Potrzebne właściwe przepisy szczegółowe. |
+| TA11 | Wspólnota opisana w dokumencie historycznym uznana za dowód aktualnej jurysdykcji. | Zachowaj datę i rodzaj dokumentu, sprawdź stan aktualny. |
+| TA12 | Parafrazę opisano jako wiążący przekład urzędowy. | Oznacz autorskie wyjaśnienie i wskaż łaciński tekst źródłowy. |
+
+**Warsztat:** przygotuj cztery osobne pola katalogowe: nazwa wspólnoty, tradycja, miejsce historyczne, właściwe źródło. Nie wypełniaj pola przynależności osoby domysłem. Oceniana jest zgodność terminologii ze źródłem, nie przekonania kursanta. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Leon XIV. [Audiencja generalna, 16 grudnia 2026](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), PL.
 2. Kongregacja dla Kościołów Wschodnich. [Instrukcja stosowania przepisów liturgicznych CCEO, s. 11](https://press.vatican.va/roman_curia/congregations/orientchurch/Istruzione/pdf/istruzionecongchieseorientali.pdf#page=11), IT, odniesienie do kan. 27–28.
 3. Sobór Watykański II. [Orientalium Ecclesiarum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html), nr 1–6, EN, 1964.
 4. [Catechism of the Catholic Church, 1203](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2.index.html), EN.
+
+5. Jan Paweł II. [Codex Canonum Ecclesiarum Orientalium, kan. 27–28](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, 1990. Autorska parafraza; odczyt 30.12.2026.
+6. Benedykt XVI. [Ecclesia in Medio Oriente](https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20120914_ecclesia-in-medio-oriente.html), EN, 2012; odczyt 30.12.2026.
 
 Odczyt wszystkich 30.12.2026. Odsyłacze bez reprodukcji dokumentów. Tekst i zadania autorskie; porównanie z oryginalnym programem, recenzja i Moodle otwarte.
