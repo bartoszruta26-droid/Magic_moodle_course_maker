@@ -161,6 +161,22 @@ Shin i wsp. [10] opracowali 25-minutowy moduł samokształceniowy o współpracy
 Wskaźnik odpowiedzi wynosi 60/64 = 93,75%; dla czterech niewypełnionych ankiet brak danych o opinii. W fikcyjnym scenariuszu kursant tłumaczy krótki komunikat o rezerwacji terminu, następnie zaznacza stadium „potwierdzono” albo „nie ustalono”. Nie rejestrujemy danych osobowych, nie przeprowadzamy połączeń z pacjentami. Oceniający sprawdza poprawność znaczenia, neutralność, wyraźne oznaczenie niepewności i ochronę prywatności. H5P pozostaje powiązany.
 
 
+### Stacja M. Tłumaczenie zdalne: dostępność, wykorzystanie i potwierdzona jakość
+
+Fiedler i wsp. [11] opisali badanie pilotażowe w 13 niemieckich placówkach podstawowej opieki zdrowotnej. Porównywano tłumaczenie zdalne telefoniczne, wideo i grupę kontrolną. Zarejestrowano 183 połączenia; w ankietach odnotowywano doświadczenia lekarzy i pacjentów osobno. Autorzy zauważyli mniejsze od oczekiwanego wykorzystanie narzędzi, a z powodu rozmiaru próby zalecili ostrożność w interpretacji. Sam fakt dostępności kanału zdalnego nie dowodzi jego użycia, sprawności ani zachowania prywatności każdej rozmowy. W ćwiczeniu nie odtwarzamy rzeczywistych nagrań.
+
+| Karta | Modelowy komunikat EN | Wersja PL |
+|---|---|---|
+| TL49 | The service is available, but we have not used it yet. | Usługa jest dostępna, ale jeszcze z niej nie skorzystaliśmy. |
+| TL50 | Please confirm whether the interpreter has joined. | Proszę potwierdzić, czy tłumacz dołączył. |
+| TL51 | The audio connection has been interrupted. | Połączenie dźwiękowe zostało przerwane. |
+| TL52 | The number of calls is not the number of people. | Liczba połączeń nie jest liczbą osób. |
+| TL53 | We do not have a confirmed result. | Nie mamy potwierdzonego wyniku. |
+| TL54 | Please protect the person's privacy during the conversation. | Proszę chronić prywatność tej osoby podczas rozmowy. |
+
+W fikcyjnym rejestrze 12 rozmów planowano tłumaczenie w dziewięciu, połączenie potwierdzono w sześciu, a jego zakończenie w pięciu. Udziały 75%, 50% i 41,7% dotyczą różnych etapów i nie dowodzą jakości językowej. Przygotuj krótką metrykę PL/EN z oznaczeniem statusu, następnie korektę komunikatu, który błędnie obiecuje zakończenie połączenia. Nie wykonujemy połączeń, nie korzystamy z dokumentacji pacjentów. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. RPP. [Pacjent obcojęzyczny](https://nawigatorpacjenta.rpp.gov.pl/nawigator/system-ochrony-zdrowia-w-polsce/pacjent-obcojezyczny/), PL.
@@ -181,6 +197,8 @@ Odczyt 29.12.2026. Dialogi i grafika autorskie. Recenzja i Moodle otwarte.
 9. Guizado de Nathan G, Shaw LK, Doolen J. Social Determinants of Health: A Multilingual Standardized Patient Case to Practice Interpreter Use in a Telehealth Visit. MedEdPORTAL. 2023;19:11364. [PMID 38028958](https://pubmed.ncbi.nlm.nih.gov/38028958/), doi:10.15766/mep_2374-8265.11364, EN, abstrakt odczytano 30.12.2026.
 
 10. Shin TM, Dodenhoff KA, Pardy M i wsp. Providing equitable care for patients with non-English language preference in telemedicine: training on working with interpreters in telehealth. MedEdPORTAL. 2023;19:11367. [PMID 38098759](https://pubmed.ncbi.nlm.nih.gov/38098759/), doi:10.15766/mep_2374-8265.11367. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+11. Fiedler J, Pruskil S, Wiessner C, Zimmermann T, Scherer M. Remote interpreting in primary care settings: a feasibility trial in Germany. BMC Health Serv Res. 2022;22(1):99. [PMID 35073890](https://pubmed.ncbi.nlm.nih.gov/35073890/), doi:10.1186/s12913-021-07372-6. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Zastąpiono ogólny szablon zabiegowy treścią adekwatną do tematu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
