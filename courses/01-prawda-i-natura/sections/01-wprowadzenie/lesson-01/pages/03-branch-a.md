@@ -59,6 +59,21 @@ Rozróżnienie dedukcji, indukcji i abdukcji opisuje [OpenStax, 5.4 Types of Inf
 **Warsztat:** skonstruuj kontrprzykład do A13, następnie zapisz poprawioną wersję twierdzenia, w której nie przesądzasz o zatwierdzeniu. Dopisz po jednej alternatywie do A16 i jednym sposobie ich rozróżnienia. Rozwiązanie porównaj z powyższą tabelą. Istniejący H5P pozostaje powiązany; nie zmieniamy logiki przejść lekcji.
 
 
+## Dodatkowy wybór D: współzmienność nie rozstrzyga o przyczynie
+
+W [OpenStax, Introductory Statistics 2e, §1.2](https://openstax.org/books/introductory-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling) przedstawiono problem mylenia zależności obserwacyjnej z przyczynowością, zwłaszcza gdy na obie cechy oddziałuje inny czynnik. Uczciwy opis danych nie wymaga odrzucenia zaobserwowanego związku, lecz ograniczenia wniosku do tego, co uzasadnia materiał.
+
+| Karta | Dane modelowe | Wniosek do obrony |
+|---|---|---|
+| A19 | W cieplejsze dni rośnie sprzedaż lodów i liczba odwiedzin parku. | Ciepło może wpływać na obie zmienne; nie dowiedziono, że lody powodują odwiedziny. |
+| A20 | Osoby zapisujące notatki częściej kończą ćwiczenie. | Możliwe różnice w przygotowaniu i motywacji; kierunek zależności nieustalony. |
+| A21 | W tygodniu po zmianie planu wzrósł udział obecnych. | Następstwo czasowe nie wyklucza zmian niezależnych od planu. |
+| A22 | W grupie A uczestniczyło 12/20 osób, w B 18/30. | Obie grupy mają udział 60%; różne liczebności nie wystarczają do przypisania różnicy. |
+| A23 | Wykres przedstawia tylko trzy udane dni. | Ustalenie zakresu i brakujących obserwacji poprzedza uogólnienie. |
+| A24 | Dwie cechy nie wykazują związku liniowego. | Możliwy jest związek nieliniowy; nie ogłaszaj braku jakiejkolwiek zależności. |
+
+**Pracownia:** dla A19 naszkicuj strzałki od pogody do obu obserwacji, a następnie porównaj je z hipotezą bezpośredniego wpływu zakupów na frekwencję. W A22 oblicz obie proporcje, podając mianowniki. Zapisz jedno zdanie obserwacyjne, jedno hipotetyczne i jedno pytanie o brakujący dowód. W ocenie uwzględnij poprawność rachunku, zakres danych oraz jawne oddzielenie faktu od wyjaśnienia. Przykłady są fikcyjne. [OpenStax §12.3](https://openstax.org/books/introductory-statistics-2e/pages/12-3-the-regression-equation) uzupełnia temat o interpretację współczynnika korelacji; źródła EN odczytano 30.12.2026.
+
 Poprawna odpowiedź jest początkiem uzasadnienia, nie końcem refleksji. Przejdź do podsumowania przyciskiem przygotowanym w lekcji. Na podstawie plików źródłowych nie można jeszcze potwierdzić, że przycisk działa po imporcie.
 
 Dodatkowe źródło: [Tomasz z Akwinu, Summa theologiae, I, q. 16, a. 1](https://www.newadvent.org/summa/1016.htm), EN, odczyt 28.12.2026.
