@@ -145,6 +145,22 @@ Alternatywa tekstowa: A określa objętość zewnętrzną całego fikcyjnego obs
 
 Opracuj nowy opis z jawnie rozdzielonymi nazwami i jednostkami. Nie wykonujemy pomiarów, nie interpretujemy realnych wartości ani nie dobieramy terapii. H5P pozostaje powiązany.
 
+## 12. Stacja I. Narzędzie badane a metoda odniesienia
+
+Przegląd systematyczny Buitenhuis i wsp. [8] obejmował 44 publikacje dotyczące oceny obrzęku tkanek miękkich. Wyróżniono 14 narzędzi badanych i dziewięć rodzajów narzędzi lub kryteriów pełniących funkcję odniesienia. Autorzy ocenili trafność i jakość dowodów, a nie tylko wartości poszczególnych wskaźników. Nie wskazali jednej uniwersalnej metody referencyjnej. Różnice w sposobach odniesienia utrudniają proste zestawienie rezultatów badań i nie można z nich wyprowadzić samodzielnej kwalifikacji pacjenta do leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO43 | 44 prace nazwano 44 osobami. | Publikacja nie jest jednostką obserwacji pacjenta. |
+| BO44 | 14 metod badanych i dziewięć referencji dodano jako 23 unikalne metody. | Nieustalony stopień nakładania kategorii. |
+| BO45 | Bardzo wysoki wskaźnik trafności uznano za wysoką pewność dowodów. | Rozdziel wartość wskaźnika i ocenę jakości badań. |
+| BO46 | Jedną referencję potraktowano jako bezbłędną we wszystkich kontekstach. | Sprawdź zakres i ograniczenia odniesienia. |
+| BO47 | Wynik trafności utożsamiono z powtarzalnością. | Inne właściwości pomiarowe. |
+| BO48 | Wynik opublikowanej analizy uznano za podstawę samodzielnej terapii. | To omówienie metodyki, nie zalecenie. |
+
+**Ćwiczenie:** przygotuj tabelę trzech fikcyjnych artykułów: właściwość badana, narzędzie, metoda odniesienia i ograniczenie. Wskaż parę artykułów, której nie można bezpośrednio porównać, i uzasadnij dlaczego. Nie wykonujemy pomiarów, nie interpretujemy wyników osób ani nie ustalamy progów. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Heroes AK i wsp. Reliability, concurrent validity, and clinical feasibility of measurement methods determining volume in patients with lower limb lymphedema and healthy controls. Disabil Rehabil. 2025. [PMID 38975645](https://pubmed.ncbi.nlm.nih.gov/38975645/), doi:10.1080/09638288.2024.2374482.
@@ -159,5 +175,7 @@ Opracuj nowy opis z jawnie rozdzielonymi nazwami i jednostkami. Nie wykonujemy p
 6. Salim D, Bučan A, Wittenkamp MC i wsp. Lower limb lymphedema: reliability of four non-imaging measurement modalities. Disabil Rehabil. 2026; publikacja online. [PMID 42989851](https://pubmed.ncbi.nlm.nih.gov/42989851/), doi:10.1080/09638288.2026.2758361. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 7. A Focused Narrative Review of Objective Limb Volume Assessment in Lymphedema. [PMID 43192851](https://pubmed.ncbi.nlm.nih.gov/43192851/), EN, abstrakt odczytano 30.12.2026.
+
+8. Buitenhuis MB, Gane EM, Hidding JT i wsp. The diagnostic accuracy of soft tissue oedema measurements: a systematic review and best-evidence synthesis. Support Care Cancer. 2026;34(3). [PMID 41781791](https://pubmed.ncbi.nlm.nih.gov/41781791/), doi:10.1007/s00520-026-10373-y. EN, abstrakt odczytano 30.12.2026.
 
 Streszczenia EN odczytano 30.12.2026; odsyłacze bez reprodukcji procedur i rycin. Recenzja kliniczna otwarta.
