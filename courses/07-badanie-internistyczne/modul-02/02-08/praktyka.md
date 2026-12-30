@@ -63,6 +63,21 @@ Janssens i wsp. [3] badali zgodność zgłaszanego wywiadu rodzinnego z dwoma sp
 
 **Ćwiczenie:** w modelowych 20 zestawach porównań z odniesieniem A zgodnych jest 16, z B 12. Udziały to 80% i 60%; różnica 20 punktów procentowych dotyczy porównania zapisów, nie ryzyka zdrowotnego. Zapisz oba odniesienia i granice wnioskowania. Nie zbieraj danych prawdziwych rodzin. H5P pozostaje powiązany.
 
+## Stacja F. Wiele relacji o tym samym członku rodziny
+
+Lin i wsp. [4] badali historie zdrowotne zgłaszane przez 127 dorosłych z 45 rodzin w rejonie Cincinnati. Porównywali relacje poszczególnych osób o wspólnych biologicznych krewnych; zgodność wynosiła 54% dla chorób serca, 61% dla cukrzycy typu 2, 43% dla podwyższonego cholesterolu i 41% dla nadciśnienia. Wartości te opisują zgodność relacji w konkretnym projekcie, nie odsetki występowania chorób. Wspólne pochodzenie relacji sprawia, że nie wszystkie wpisy są od siebie niezależne. Autorzy użyli samoopisu rozpoznania jako kryterium oceny modelu, co należy uwzględnić przed przenoszeniem wniosków. Nie nakłaniamy uczestników do kontaktowania się z krewnymi ani pozyskiwania ich prywatnych danych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FH19 | 127 informatorów opisano jako 127 rodzin. | Zachowaj strukturę danych. |
+| FH20 | 54% zgodności nazwano częstością choroby serca. | Rozdziel miarę zgodności i rozpowszechnienie. |
+| FH21 | Trzy wpisy o jednym krewnym uznano za trzy odrębne osoby. | Zachowaj wspólny identyfikator fikcyjny. |
+| FH22 | Zgodność relacji uznano za nieomylną diagnozę. | Ustal źródło odniesienia i ograniczenie. |
+| FH23 | Brak odpowiedzi uznano za sprzeczną odpowiedź. | Rozróżnij statusy. |
+| FH24 | Uczestnika proszono o prawdziwe dane rodziny. | Zastosuj wyłącznie fikcyjną kartę. |
+
+**Ćwiczenie:** w modelowych 10 parach wpisów sześć jest zgodnych, dwie rozbieżne, w dwóch brak jednej relacji. Oblicz 60% zgodności wszystkich par i 75% wśród par z kompletem relacji. W raporcie pozostaw oba mianowniki. To ćwiczenie dokumentacyjne, nie ocena ryzyka. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC i MedlinePlus Genetics, odsyłacze w [rozdziale teoretycznym](rozdzial.md). Parafrazy, diagram i scenariusze autorskie.
@@ -70,3 +85,5 @@ Janssens i wsp. [3] badali zgodność zgłaszanego wywiadu rodzinnego z dwoma sp
 2. Powell KP, Christianson CA, Hahn SE i wsp. Collection of family health history for assessment of chronic disease risk in primary care. N C Med J. 2013;74(4):279–286. [PMID 24044144](https://pubmed.ncbi.nlm.nih.gov/24044144/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 3. Janssens ACJW, Henneman L, Detmar SB i wsp. Accuracy of self-reported family history is strongly influenced by the accuracy of self-reported personal health status of relatives. J Clin Epidemiol. 2012;65(1):82–89. [PMID 21889309](https://pubmed.ncbi.nlm.nih.gov/21889309/), DOI 10.1016/j.jclinepi.2011.05.003. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+4. Lin J, Marcum CS, Myers MF, Koehly LM. Put the Family Back in Family Health History: A Multiple-Informant Approach. Am J Prev Med. 2017;52(5):640–644. [PMID 28062275](https://pubmed.ncbi.nlm.nih.gov/28062275/), DOI 10.1016/j.amepre.2016.11.018. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
