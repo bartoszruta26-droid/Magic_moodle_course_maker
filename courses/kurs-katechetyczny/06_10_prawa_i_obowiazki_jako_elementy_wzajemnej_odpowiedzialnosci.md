@@ -160,6 +160,21 @@ KKK 1883–1885 [10] przedstawia zasadę pomocniczości: większa wspólnota pow
 
 Przygotuj fikcyjny plan organizacyjny dla dwóch wspólnot o nierównych zasobach. Określ potrzebę, odpowiedzialną rolę, formę wsparcia i warunki jego przeglądu. Nie ingeruj w prawdziwe sprawy instytucjonalne i nie zbieraj prywatnych danych. H5P pozostaje powiązany.
 
+## Pracownia. Środki, cele i naprawa warunków społecznych
+
+W KKK 1886–1889 [11] życie społeczne jest rozpatrywane w odniesieniu do wartości duchowych i moralnych, praw i obowiązków oraz sprawiedliwości. Katechizm odróżnia służące osobie środki od celu, wskazując na niebezpieczeństwo traktowania człowieka jako instrumentu. Podkreśla też, że wezwanie do wewnętrznej przemiany nie zwalnia z odpowiedzialności za poprawę niesprawiedliwych warunków życia. Nie oznacza to, że prywatne przekonanie o niesprawiedliwości samo nadaje kompetencję do zmiany prawa. W pracy katechetycznej analizujemy cele, użyte środki i właściwe role.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| SO37 | Liczbę uczestników programu uznano za ważniejszą od ich dobra. | Sprawdź, czy wskaźnik służy osobom, a nie odwrotnie. |
+| SO38 | Obietnicę poprawy przedstawiono jako potwierdzoną naprawę. | Oddziel deklarację i wynik. |
+| SO39 | Odpowiedzialnością osobistą usprawiedliwiono brak dostępności. | Uwzględnij także warunki organizacyjne. |
+| SO40 | Dobre intencje uznano za usprawiedliwienie każdego środka. | Oceń środki oraz ich konsekwencje. |
+| SO41 | Korektę niesprawiedliwych zasad nazwano odrzuceniem wszelkich obowiązków. | Rozróżnij naprawę i zanegowanie odpowiedzialności. |
+| SO42 | Własną opinię przedstawiono jako obowiązujący wyrok. | Zachowaj granicę kompetencji. |
+
+**Warsztat:** opracuj fikcyjny plan poprawy dostępności zajęć. Określ osobę, której sprawa dotyczy, oczekiwany cel, dopuszczalne środki oraz dowód wykonania. Nie wymuszaj deklaracji przekonań i nie rozstrzygaj realnych sporów. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Katechizm Kościoła Katolickiego. Dobro wspólne, 1905–1912. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
@@ -178,5 +193,7 @@ Przygotuj fikcyjny plan organizacyjny dla dwóch wspólnot o nierównych zasobac
 9. KKK 1901–1904. [Authority](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/i-authority.index.html), EN; [ES](https://press.vatican.va/archive/catechism_sp/p3s1c2a2_sp.html), odczyt 30.12.2026. Parafraza i karty autorskie.
 
 10. KKK 1883–1885. [Wspólnotowy charakter powołania człowieka](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_1/i_human-vocation.index.html), EN; [ES](https://www.vatican.va/archive/catechism_sp/p3s1c2a1_sp.html), odczyt 30.12.2026. Parafraza autorska.
+
+11. KKK 1886–1889. [Conversion and Society](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_1/ii_conversion_and_society.html), EN; [IT](https://www.vatican.va/archive/catechism_it/p3s1c2a1_it.htm), odczyt 30.12.2026. Parafraza autorska.
 
 Dostęp: 24, 29 i 30.12.2026. Wymagane niezależna recenzja, dalsza rozbudowa do standardu pełnej lekcji i próba importu Moodle.
