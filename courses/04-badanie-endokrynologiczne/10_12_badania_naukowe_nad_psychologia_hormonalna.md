@@ -119,6 +119,21 @@ Badanie [6] analizowało, czy tempo wzrostu stężenia kortyzolu po przebudzeniu
 
 **Ćwiczenie:** dla abstrakcyjnego szeregu 1, 2, 4, 6 w równych odstępach czasu średnie tempo od pierwszej do trzeciej chwili to 1,5, a od trzeciej do czwartej 2 jednostki na okres. Zmiana wyboru okna może zmienić kontrast. To matematyczna ilustracja, nie dane hormonalne. H5P pozostaje powiązany.
 
+## 9. Pracownia G — poziom wyjściowy i przyrost jako różne właściwości
+
+Petrowski i wsp. [7] porównali profile kortyzolu w warunkach laboratorium snu. Badano 103 młodych mężczyzn, wśród których 12 sklasyfikowano jako typ wieczorny, a 20 jako poranny. Autorzy odnotowali związek preferencji porannej z poziomem kortyzolu w chwili przebudzenia i całkowitą miarą pola pod krzywą, ale nie stwierdzili analogicznego związku z odpowiedzią po przebudzeniu rozumianą jako sam przyrost. Porównanie poziomu wyjściowego i przyrostu wymaga zachowania definicji obu miar. Nie można z tych wyników wyprowadzać indywidualnych norm, wskazań do zmiany rytmu snu ani rozpoznania zaburzeń hormonalnych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PH19 | 32 osoby z dwóch skrajnych grup nazwano całą próbą. | W projekcie było 103 uczestników. |
+| PH20 | Wyższy poziom wyjściowy utożsamiono z większym przyrostem. | To różne miary. |
+| PH21 | Pola pod krzywą względem zera i przyrostu uznano za tożsame. | Zachowaj punkt odniesienia. |
+| PH22 | Ustalenie grupy porannej nazwano rozpoznaniem choroby. | Rozdziel klasyfikację badawczą i rozpoznanie. |
+| PH23 | Wyniki młodych mężczyzn uogólniono bez sprawdzenia na wszystkie osoby. | Uwzględnij dobór. |
+| PH24 | Wynik ćwiczenia ma zmienić leczenie lub rytm snu. | To model analityczny, nie wskazanie medyczne. |
+
+**Ćwiczenie:** dwa abstrakcyjne szeregi A: 2, 4, 6 i B: 5, 7, 9 mają identyczny przyrost końcowy (4), ale różne poziomy wyjściowe. Przy równych odstępach ich pola trapezowe wynoszą 8 i 14 jednostek × okres. To dane fikcyjne, nie stężenia hormonów. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. STROBE Initiative. [Checklists for observational studies](https://www.strobe-statement.org/checklists/).
@@ -130,5 +145,7 @@ Badanie [6] analizowało, czy tempo wzrostu stężenia kortyzolu po przebudzeniu
 5. Klaas S, Upton TJ, Zavala E i wsp. Awakening not associated with an increased rate of cortisol secretion. Proc Biol Sci. 2025;292(2038):20241844. [PMID 39809311](https://pubmed.ncbi.nlm.nih.gov/39809311/). EN, abstrakt odczytano 30.12.2026.
 
 6. Is the cortisol awakening response truly a response to awakening? Replication and extension using overnight sampling. [PMID 39751816](https://pubmed.ncbi.nlm.nih.gov/39751816/), DOI 10.1007/s00421-024-05676-z. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
+
+7. Petrowski K, Schmalbach B, Stalder T. Morning and evening type: The cortisol awakening response in a sleep laboratory. Psychoneuroendocrinology. 2020;112:104519. [PMID 31794949](https://pubmed.ncbi.nlm.nih.gov/31794949/), DOI 10.1016/j.psyneuen.2019.104519. EN, abstrakt i streszczenie wyników wydawcy odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
 
 Dostęp: 24 i 30.12.2026. Materiał do niezależnej recenzji i próby importu.
