@@ -75,9 +75,26 @@ Supp i wsp. [3] badali komunikację pomiędzy osobami z bólem dolnego odcinka k
 
 W 24 modelowych kartach 17 dokumentuje przekazanie informacji, 15 zawiera jej potwierdzony odbiór, 12 oba. Oba: 50%; tylko przekazanie: pięć; tylko odbiór: trzy; żadne: cztery. Nie przypisujemy brakującej informacji do którejkolwiek osoby. Przygotuj krótkie neutralne streszczenie z polami „przekazano”, „odnotowano odpowiedź” i „niepotwierdzone”. H5P pozostaje powiązany.
 
+## 7. Pracownia F. Formularz wspierający rozmowę, a nie zastępujący słuchanie
+
+W jakościowym badaniu obserwacyjnym [4] analizowano 113 interakcji pacjentów i fizjoterapeutów w Szwajcarii i Australii. Badacze zaobserwowali, że dokumentowanie wpływało na kolejność pytań, przerwy w rozmowie i sposób komunikowania się. Wskazali możliwe ograniczenie udziału pacjenta przez sztywne podporządkowanie rozmowy formularzowi. Nie oznacza to, że dokumentacja jest zbędna, ani że każda przerwa oznacza złe porozumienie. Strukturę wywiadu warto traktować jako sposób porządkowania zebranych informacji, a nie wymóg udzielenia odpowiedzi w jednej kolejności.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| WY13 | Formularz nie przewiduje miejsca na oczekiwanie osoby. | Dodaj przestrzeń na własną relację bez zmiany jej sensu. |
+| WY14 | Milczenie podczas zapisu uznano za odmowę odpowiedzi. | Nie przypisuj intencji; zaznacz brak potwierdzenia. |
+| WY15 | Uczestnik opisał najpierw cel funkcjonalny, potem datę. | Zapisz obie informacje, nie wymuszaj kolejności narracji. |
+| WY16 | Student uzupełnił puste pole na podstawie domysłu. | Pozostaw brak i wskaż potrzebę doprecyzowania. |
+| WY17 | 113 interakcji nazwano 113 niezależnymi terapeutami. | Zachowaj jednostkę obserwacji. |
+| WY18 | Obserwacje z dwóch krajów uznano za dowód skuteczności konkretnej terapii. | To jakościowe badanie komunikacji, nie skuteczności leczenia. |
+
+Przygotuj dwie wersje fikcyjnego formularza: sztywna lista i lista z miejscem na swobodną relację. Porównaj je na podstawie tej samej syntetycznej wypowiedzi. Zapisz, które informacje zostały zachowane, które wymagają doprecyzowania i czy któraś wersja narzuca interpretację. Nie przeprowadzaj badania klinicznego ani nagrań. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [What matters most to people in musculoskeletal physiotherapy consultations? A qualitative study](https://pubmed.ncbi.nlm.nih.gov/29550697/), PMID 29550697, EN, abstrakt odczytano 29.12.2026.
 2. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN, odczyt 29.12.2026. Odsyłacze bez reprodukcji dokumentów, dane i grafiki autorskie.
 
 3. Supp G, Schoch W, Baumstark MW, May S. Do patients with low back pain remember physiotherapists' advice? A mixed-methods study on patient-therapist communication. Physiother Res Int. 2020;25(4):e1868. [PMID 32776654](https://pubmed.ncbi.nlm.nih.gov/32776654/), doi:10.1002/pri.1868, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariuszy i zaleceń.
+
+4. The impact of documentation on communication during patient-physiotherapist interactions: A qualitative observational study. [PMID 29384422](https://pubmed.ncbi.nlm.nih.gov/29384422/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji i nagrań.
