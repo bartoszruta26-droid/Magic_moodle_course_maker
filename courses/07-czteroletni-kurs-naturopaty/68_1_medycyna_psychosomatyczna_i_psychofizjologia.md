@@ -104,6 +104,21 @@ Kim i wsp. [6] analizowali u 34 uczestników związki czasowe między samooceną
 
 **Ćwiczenie:** przy pełnym abstrakcyjnym planie 34 × 14 × 6 = 2856 zaplanowanych samoocen. Nie jest to podana liczba zebranych odpowiedzi. Przy dwóch oknach modelowych zaznacz kierunek względem chwili samoopisu i porównaj wyłącznie ich metadane. Nie wywołujemy stresu ani nie dokonujemy pomiarów u uczestników. H5P pozostaje powiązany.
 
+## 8. Pracownia F. Zróżnicowanie zależności w syntezie badań
+
+Przegląd systematyczny [7] analizował prospektywne badania z powtarzanymi samoocenami w naturalnych warunkach, wyszukane w trzech bazach do 29 listopada 2021 r. Związek między codziennym ostrym stresem a reakcjami fizjologicznymi stwierdzano bezpośrednio w około połowie uwzględnionych badań. Wskazywano również cechy mogące modyfikować obserwowane związki, m.in. aktywność fizyczną i stan zdrowia. Nie jest to dowód, że druga połowa uczestników nie doświadczała stresu, ani ocena skuteczności interwencji. Przegląd badania obserwacyjnego nie zastępuje walidacji indywidualnego narzędzia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PF13 | Około połowy badań nazwano połową osób. | Rozdziel jednostki analizy. |
+| PF14 | Brak wykrytego związku nazwano dowodem jego nieistnienia. | Uwzględnij niepewność, metody i zakres. |
+| PF15 | Każdy związek ma ten sam kierunek i rozmiar. | Sprawdź odrębne wyniki. |
+| PF16 | Wpływ aktywności pominięto w interpretacji różnic. | Zapisz możliwy kontekst. |
+| PF17 | Datę ostatniego wyszukiwania utożsamiono z aktualnością na zawsze. | Oznacz przedział czasowy przeglądu. |
+| PF18 | Wskazanie urządzenia ma potwierdzać lub unieważniać emocję. | Nie oceniaj osoby na podstawie urządzenia. |
+
+**Ćwiczenie:** w całkowicie fikcyjnej syntezie 12 badań sześć raportuje powiązanie w określonym modelu, cztery nie wykazują związku, dwa nie podają porównywalnego wyniku. Oblicz 6/12 = 50% wszystkich badań oraz 6/10 = 60% badań z porównywalnym wynikiem. Nie obliczaj z tych udziałów odsetka osób. Wyjaśnij różnicę między zakresem dowodów i wynikiem indywidualnym. H5P pozostaje powiązany; bez pomiarów i interwencji.
+
 ## Bibliografia
 
 1. WHO. Stress. https://www.who.int/news-room/questions-and-answers/item/stress
@@ -114,5 +129,7 @@ Kim i wsp. [6] analizowali u 34 uczestników związki czasowe między samooceną
 5. Alignment Between Heart Rate Variability From Fitness Trackers and Perceived Stress: Perspectives From a Large-Scale In Situ Longitudinal Study of Information Workers. [PMID 35925662](https://pubmed.ncbi.nlm.nih.gov/35925662/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji narzędzi.
 
 6. Kim J, Foo JC, Murata T, Togo F. Reduced heart rate variability is related to fluctuations in psychological stress levels in daily life. Stress Health. 2024. [PMID 39032150](https://pubmed.ncbi.nlm.nih.gov/39032150/), DOI 10.1002/smi.3447. EN, abstrakt odczytano 30.12.2026; afiliacje obejmują Japonię, Niemcy i Kanadę.
+
+7. Physiological reactions to acute stressors and subjective stress during daily life: A systematic review on ecological momentary assessment (EMA) studies. [PMID 35895674](https://pubmed.ncbi.nlm.nih.gov/35895674/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna i psychologiczna otwarta.
 
 Sprawdzenie źródeł: 24 i 30.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
