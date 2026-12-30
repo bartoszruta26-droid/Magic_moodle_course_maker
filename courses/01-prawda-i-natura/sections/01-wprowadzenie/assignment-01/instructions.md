@@ -227,6 +227,21 @@ W [interaktywnej mapie przygotowania eseju](h5p/przygotowanie_eseju.h5p) rozszer
 
 Uczestnik przygotowuje jedną kartę autokorekty: zdanie pierwotne, wersja poprawiona, powód korekty. Dołącza źródło tylko tam, gdzie jest wymagane, i nie wpisuje danych osób rzeczywistych. Karta jest opcjonalną pomocą, nie nowym warunkiem zaliczenia. Tabela stanowi alternatywę tekstową dla interakcji. Renderowanie pozostaje do sprawdzenia.
 
+## Pracownia VI – rozpoznanie własnych założeń
+
+W [OpenStax §2.3 Developing Good Habits of Mind](https://openstax.org/books/introduction-philosophy/pages/2-3-developing-good-habits-of-mind) przedstawiono potrzebę świadomego rozważania stanowisk odmiennych od własnego i refleksji nad wpływem emocji oraz skrótów poznawczych. Uczucia nie są powodem do dyskwalifikowania argumentu człowieka, ale mogą skłaniać do przyjrzenia się kryteriom, według których oceniamy źródła. W tym ćwiczeniu nie diagnozujemy uczestników i nie wymagamy osobistych deklaracji. Analizujemy jedynie fikcyjny proces argumentacji.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| EE25 | Źródło znajomego przyjęto bez kontroli, a obcego odrzucono przed lekturą. | Zastosować te same kryteria identyfikacji i jakości obu źródeł. |
+| EE26 | Silne oburzenie nazwano dowodem fałszywości tezy. | Oddzielić reakcję od sprawdzalnych racji. |
+| EE27 | Przeczytano wyłącznie materiały zgadzające się z tezą. | Poszukać wiarygodnego materiału, który mógłby jej przeczyć. |
+| EE28 | Zmianę poglądu uznano za przegraną. | Ocenić, czy nowe racje uzasadniają korektę. |
+| EE29 | Krytykę jednego argumentu nazwano potępieniem całej osoby. | Wskazać konkretną przesłankę i zakres zarzutu. |
+| EE30 | Własną pewność utożsamiono z wysoką jakością dowodu. | Wymagać identyfikowalnych racji niezależnie od deklarowanej pewności. |
+
+**Wariant pisemny:** wybierz fikcyjne twierdzenie o działaniu wspólnoty i przygotuj trzy pola: założenie, dowód, możliwość rewizji. Następnie zapisz, jaka informacja byłaby wystarczająca, by skorygować stanowisko. Nie przyznajemy dodatkowych punktów za deklarację gotowości do zmiany poglądów; karta pozostaje opcjonalna. Odsyłacz do podręcznika odczytano 30.12.2026, EN; przykłady własne. Bez zmian wag lub wymagań pracy.
+
 ## Uzgodnienia dla prowadzącego (przed publikacją)
 
 | Pole | Rozbieżność lub status | Wymagane uzgodnienie |
