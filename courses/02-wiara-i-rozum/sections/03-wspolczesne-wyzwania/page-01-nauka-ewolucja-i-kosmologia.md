@@ -235,6 +235,21 @@ Ilustracja autorska; litery nie oznaczają rzeczywistych gatunków. Zadanie rozs
 
 Zapisz w dwóch zdaniach, czym różni się poprawienie rysunku od zmiany hipotezy. Następnie uzasadnij, dlaczego żaden z modeli nie daje podstaw do hierarchii godności ludzi. Kryterium oceny: wskazanie węzła, rozpoznanie zakresu danych, oddzielenie faktu i wniosku normatywnego. Czytelnik może wykonać zadanie bez grafiki na podstawie jej opisu i tabeli. Nie zmieniono istniejących pakietów H5P.
 
+## 15. Warsztat J. Niezależne sposoby oszacowania ekspansji
+
+[NASA — Hubble Constant and Tension](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/) objaśnia różnice między oszacowaniami ekspansji na podstawie odległości astronomicznych i wnioskowaniem z mikrofalowego promieniowania tła przy użyciu modelu kosmologicznego. Obie drogi wymagają jawnych założeń i oszacowania niepewności. Rozbieżność nie nakazuje wyboru między nauką a religią; jest pytaniem o dane, procedury oraz zakres modelu. Nie należy ogłaszać nowej teorii na podstawie samej różnicy dwóch liczb.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| TE1 | Z dwóch oszacowań wybrano większe, bo brzmi przekonująco. | Ustal metodę i niepewność. |
+| TE2 | Modelowy parametr nazwano bezpośrednią fotografią historii wszechświata. | Rozdziel obserwację i wnioskowanie. |
+| TE3 | Wartości porównano w różnych jednostkach. | Najpierw uzgodnij jednostki. |
+| TE4 | Rozbieżność uznano za dowód fałszu całej astronomii. | Ustal konkretny przedmiot niezgodności. |
+| TE5 | Dwa przedziały nakładają się, więc wartości muszą być identyczne. | Zakresy niepewności nie gwarantują równości. |
+| TE6 | Wynik pomiaru utożsamiono z rozstrzygnięciem metafizycznym. | Wskaż odrębną przesłankę filozoficzną. |
+
+**Ćwiczenie:** dwa fikcyjne oszacowania wynoszą 12 ± 2 i 15 ± 2 w umownych jednostkach. Przedziały 10–14 i 13–17 częściowo się pokrywają. Nie są to dane astronomiczne ani test istotności. Zaproponuj dwa pytania o metodę i jedną granicę wniosku. Materiał źródłowy EN odczytano 30.12.2026; parafraza bez reprodukcji grafik. Istniejące H5P pozostaje powiązane.
+
 ## Bibliografia
 
 1. Jan Paweł II. Fides et ratio. Encyklika; 14 IX 1998, nr 34 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
