@@ -119,6 +119,21 @@ Khan i wsp. [5] przeprowadzili randomizowane badanie w oddziale pediatrycznym, w
 
 Na stanowisku warsztatowym oceniajcie dwa fikcyjne opisy tego samego materiału edukacyjnego. Jeden zawiera wyłącznie potwierdzenie przekazania, drugi termin kontroli zrozumienia. Oznaczcie odrębnie treść, dostępność i czas pomiaru. Nie ćwiczcie z urządzeniami, nie podawajcie zaleceń i nie zastępujcie konsultacji. Wynik ćwiczenia to porównywalna metryka dokumentu, a nie ocena sprawności inhalacji.
 
+## 8.3. Pracownia F. Rozdzielenie wyników wiedzy i umiejętności
+
+Vitacca i wsp. [6] opisali badanie pilotażowe 134 osób przyjmowanych na rehabilitację pulmonologiczną. Przed edukacją średnie wyniki wiedzy i umiejętności wyniosły odpowiednio 73% i 58%. Autorzy odnotowali poprawę obu miar po wsparciu edukacyjnym. Wyniki są średnimi punktacji w określonym projekcie, nie odsetkiem osób, które opanowały każdą czynność. Zmiana wyników w schemacie przed i po nie pozwala samodzielnie ustalić skutku edukacji niezależnie od innych elementów rehabilitacji. Nie odtwarzamy kwestionariusza, techniki użycia urządzeń ani zaleceń terapeutycznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| FW13 | Średni wynik 73% nazwano 73% osób z pełną wiedzą. | Średnia punktacja to inna miara niż odsetek osób. |
+| FW14 | Wiedzę 73% i umiejętności 58% zsumowano do 131%. | Odrębne konstrukty i skale; nie sumować bez metody. |
+| FW15 | Poprawę wyników utożsamiono z wyleczeniem. | To miary edukacyjne, nie rozpoznanie ani efekt kliniczny. |
+| FW16 | Pomiar po edukacji nazwano odległą kontrolą po roku. | Zachowaj rzeczywisty moment: wypis. |
+| FW17 | Różnicę między grupami przedstawiono jako ocenę konkretnej osoby. | Wyniki grupowe nie zastępują indywidualnej oceny. |
+| FW18 | Wynik warsztatu wykorzystano do zmiany urządzenia. | Decyzję pozostaw uprawnionemu zespołowi. |
+
+W dwóch fikcyjnych arkuszach przedstaw osobno punktację zrozumienia i status potwierdzonego wykonania abstrakcyjnego zadania organizacyjnego. Jeżeli istnieje tylko jeden wynik, drugi jest nieustalony. Porównaj zakres, moment pomiaru i sposób raportowania; nie wykonuj czynności związanych z lekami lub inhalatorami. H5P pozostaje powiązany.
+
 ## 9. Piśmiennictwo
 
 1. GINA. Global Strategy for Asthma Management and Prevention 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -128,5 +143,7 @@ Na stanowisku warsztatowym oceniajcie dwa fikcyjne opisy tego samego materiału 
 4. Axtell S, Haines S, Fairclough J. Effectiveness of Various Methods of Teaching Proper Inhaler Technique. J Pharm Pract. 2017;30. [PMID 26912531](https://pubmed.ncbi.nlm.nih.gov/26912531/), doi:10.1177/0897190016628961, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji procedur i nagrań.
 
 5. Khan R i wsp. DVD Versus Physiotherapist-Led Inhaler Education: A Randomised Controlled Trial. Ir Med J. 2018;111(2):694. [PMID 29952443](https://pubmed.ncbi.nlm.nih.gov/29952443/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji instruktażu.
+
+6. Vitacca M i wsp. Inhaler technique knowledge and skills before and after an educational program in obstructive respiratory disease patients: A real-life pilot study. Pulmonology. 2023;29(2):130–137. [PMID 33268032](https://pubmed.ncbi.nlm.nih.gov/33268032/), doi:10.1016/j.pulmoe.2020.04.010. EN, abstrakt odczytano 30.12.2026; bez reprodukcji kwestionariusza i instruktażu.
 
 Dostęp 24, 29 i 30.12.2026. Wymagana recenzja kliniczna, sprawdzenie instrukcji konkretnych urządzeń oraz próba importu Moodle.
