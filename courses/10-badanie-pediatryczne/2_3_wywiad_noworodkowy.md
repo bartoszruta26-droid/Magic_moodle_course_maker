@@ -129,6 +129,21 @@ Urkin i wsp. [7] porównali zawartość dokumentów wypisowych z 19 ośrodków z
 
 **Warsztat:** porównaj dwa fikcyjne formularze z różnymi nazwami pól. Zapisz, które dane są porównywalne, które wymagają wyjaśnienia i które są nieobecne. Nie uzupełniaj wyników ani zaleceń klinicznych. Przygotuj krótkie przekazanie do właściwego zespołu. H5P pozostaje powiązany.
 
+## 2.3.9. Pracownia celów komunikacji z rodziną
+
+Wreesmann i wsp. [8] przeprowadzili syntezę badań jakościowych dotyczących rozmów rodziców z personelem opieki neonatologicznej. Włączyli 43 publikacje i wyróżnili cztery funkcje komunikacji: budowanie relacji, wymianę informacji, współudział w podejmowaniu decyzji oraz wspieranie samodzielności opiekunów w zakresie uzgodnionego planu. Znaczenie mają także sposób, miejsce i cel przekazu. Synteza jakościowa nie wyznacza procentowej skuteczności poszczególnych form rozmowy ani nie potwierdza, że ten sam sposób odpowiada wszystkim rodzinom. W zadaniu nie udzielamy instrukcji leczenia ani pielęgnacji noworodka.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WN37 | 43 publikacje opisano jako 43 rodziny. | Zachowaj jednostkę analizy. |
+| WN38 | Dokument wręczono, ale nie zapewniono możliwości zadania pytania. | Rozdziel przekaz i komunikację dwustronną. |
+| WN39 | Rodzic prosi o inną formę wyjaśnienia. | Zapewnij dostępną formę bez obwiniania. |
+| WN40 | Udział w rozmowie nazwano zgodą na każdą przyszłą decyzję. | Zachowaj zakres ustaleń. |
+| WN41 | Wspieranie samodzielności uznano za zastąpienie personelu medycznego. | Rozróżnij role i granice. |
+| WN42 | W realnym nagłym zagrożeniu oczekuje się na objaśnienie dokumentu. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj cztery fikcyjne zdania: uznanie pytania opiekuna, streszczenie otrzymanej informacji, wskazanie niewiadomej i właściwego następnego kontaktu. Nie przedstawiaj instrukcji karmienia ani oceny zdrowia. H5P pozostaje powiązany.
+
 ## Interaktywne H5P
 
 Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty WN1–WN6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle pozostaje otwarta.
@@ -147,5 +162,7 @@ Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s b
 6. Schimmel MS, Wasserteil N, Perry ZH, Erlichman M. Parents' compliance with specific medical instructions in newborn discharge letters. Paediatr Child Health. 2010;15(10):649–653. [PMID 22131863](https://pubmed.ncbi.nlm.nih.gov/22131863/), DOI 10.1093/pch/15.10.649. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 7. Urkin J, Grossman Z, Chapnick G, Landau D. Newborn discharge letter as a communication document for continuity of care. Harefuah. 2016;155(11):653–655. [PMID 28530068](https://pubmed.ncbi.nlm.nih.gov/28530068/), HE, abstrakt EN odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. Wreesmann WJW, Lorié ES, van Veenendaal NR i wsp. The functions of adequate communication in the neonatal care unit: A systematic review and meta-synthesis of qualitative research. Patient Educ Couns. 2021;104(7):1505–1517. [PMID 33341329](https://pubmed.ncbi.nlm.nih.gov/33341329/), DOI 10.1016/j.pec.2020.11.029. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Źródła EN odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie; niezależna recenzja kliniczna i próba importu pozostają otwarte.
