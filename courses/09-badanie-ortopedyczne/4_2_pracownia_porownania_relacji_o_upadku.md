@@ -111,6 +111,21 @@ Hannan i wsp. [6] porównali bieżące zapisy kalendarzowe z trzymiesięcznym wy
 
 **Ćwiczenie:** oblicz 27/36 = 75% i 9/36 = 25%. Wartości mówią o odtworzeniu informacji względem zapisu kalendarzowego, nie o częstości złamań. W modelowym raporcie określ źródła, okres, mianownik i ograniczenie. Nie odtwarzaj upadku ani nie badaj uczestników. H5P pozostaje powiązany.
 
+## Pracownia H — miejsce zdarzenia i wspólne pochodzenie danych
+
+Kelsey i wsp. [7] analizowali 765 uczestników projektu MOBILIZE Boston, rejestrując upadki na bieżąco i uzupełniając informację o okolicznościach w wywiadach telefonicznych. W okresie obserwacji o medianie 21,7 miesiąca zgłoszono 598 zdarzeń wewnątrz budynków i 524 na zewnątrz. Związki między cechami uczestnika a występowaniem zdarzeń różniły się zależnie od miejsca. Nie jest to dowód określonej przyczyny każdego upadku. Ponieważ badanie [6] pochodzi z tego samego projektu i wykorzystuje podpróbę kohorty, nie traktujemy obu publikacji jako niezależnych replikacji ani nie dodajemy liczebności uczestników.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| A37 | 598 zdarzeń nazwano 598 odrębnymi osobami. | Rozdziel jednostki. |
+| A38 | Dwie publikacje jednego projektu zsumowano jako niezależne kohorty. | Zachowaj pochodzenie danych. |
+| A39 | Medianę obserwacji przypisano każdej osobie. | Rozróżnij statystykę zbiorczą i indywidualny czas. |
+| A40 | Brak informacji o miejscu zakodowano jako zdarzenie w domu. | Zapisz niewiadomą. |
+| A41 | Związek obserwacyjny przesądza o przyczynie konkretnego urazu. | Nie wykraczaj poza zakres badania. |
+| A42 | W realnym zagrożeniu oczekuje się na klasyfikację miejsca. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** wśród 1122 zdarzeń z dwiema wymienionymi kategoriami 598/1122 ≈ 53,3% ma kategorię wewnętrzną. Udział nie jest ryzykiem upadku w pomieszczeniu, ponieważ nie uwzględnia czasu przebywania w środowisku. Nie odtwarzaj upadku. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Mackenzie L, Byles J, D'Este C. Validation of self-reported fall events in intervention studies. Clin Rehabil. 2006;20(4):331–339. [PMID 16719031](https://pubmed.ncbi.nlm.nih.gov/16719031/), DOI 10.1191/0269215506cr947oa. EN, abstrakt sprawdzony 30.12.2026. Parafraza autorska; dane ćwiczenia fikcyjne.
@@ -124,5 +139,7 @@ Hannan i wsp. [6] porównali bieżące zapisy kalendarzowe z trzymiesięcznym wy
 5. Sanders KM, Stuart AL, Scott D i wsp. Validity of 12-Month Falls Recall in Community-Dwelling Older Women Participating in a Clinical Trial. Int J Endocrinol. 2015;2015:210527. [PMID 26273292](https://pubmed.ncbi.nlm.nih.gov/26273292/), DOI 10.1155/2015/210527. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 6. Hannan MT, Gagnon MM, Aneja J i wsp. Optimizing the tracking of falls in studies of older participants: comparison of quarterly telephone recall with monthly falls calendars in the MOBILIZE Boston Study. Am J Epidemiol. 2010;171(9):1031–1036. [PMID 20360242](https://pubmed.ncbi.nlm.nih.gov/20360242/), DOI 10.1093/aje/kwq024. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+7. Kelsey JL, Berry SD, Procter-Gray E i wsp. [Indoor and outdoor falls in older adults are different: the maintenance of balance, independent living, intellect, and Zest in the Elderly of Boston Study](https://pubmed.ncbi.nlm.nih.gov/20831726/). J Am Geriatr Soc. 2010;58(11):2135–2141. DOI: 10.1111/j.1532-5415.2010.03062.x. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Cel rozbudowy 2500–3500 słów dla pracowni; niezależna recenzja ortopedyczna i Moodle otwarte.
