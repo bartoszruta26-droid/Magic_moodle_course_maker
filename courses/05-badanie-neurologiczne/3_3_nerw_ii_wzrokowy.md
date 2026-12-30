@@ -1052,3 +1052,24 @@ Student zaznacza cztery pola: czas, stronę, zgłoszoną zmianę oraz dane braku
 [H5P: cztery pola opisu zmiany widzenia](h5p/03_03_cztery_pola_opisu_widzenia.h5p) — cztery hotspoty, cztery ręcznie wybierane etapy infografiki, autorski GIF (4 klatki, 3,2 s, bez zapętlenia), trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i opis powyżej. Pakiet content-only wymaga bibliotek z manifestu; import, odtwarzanie i test dostępności Moodle nie zostały wykonane. Źródła sprawdzono 27.12.2026; odsyłacze bez reprodukcji. Opracowanie i pakiet do niezależnej recenzji klinicznej i dydaktycznej.
 
 **Stan opracowania:** 26 listopada 2026 r.
+
+## 27. Pracownia odróżniania zgłoszenia i możliwości jego przekazania
+
+W badaniu epidemiologicznym [16] uwzględniono 1500 przyjęć z powodu udaru; 1204 osoby otrzymały ocenę wzroku, u 867 stwierdzono co najmniej jedno zaburzenie funkcji wzrokowych. W podgrupie 703 osób z nowo stwierdzonym zaburzeniem 47,1% zgłaszało objawy wzrokowe, 38,4% ich nie zgłaszało, a 14,5% nie mogło ich zgłosić. Brak relacji i niedostępność relacji są różnymi kategoriami informacji. Zdolność do zgłoszenia objawu nie stanowi wartości osoby. Badanie nie jest miarą trafności rozpoznawania przyczyny zaburzenia przez uczestnika kursu.
+
+![Trzy kategorie zgłaszania objawów w podgrupie 703 osób](media/03_03_zgloszenie_i_ocena.svg)
+
+**Wykres autorski**, na podstawie abstraktu [16]. Alternatywa: zgłoszenie 47,1%, brak zgłoszenia 38,4%, niemożność zgłoszenia 14,5%. Są to udziały w określonej podgrupie, nie wszystkie przyjęcia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| NW7 | 1500 przyjęć opisano jako 1500 ocen wzroku. | Odróżnij rekrutację i wykonanie oceny. |
+| NW8 | 47,1% odniesiono do wszystkich przyjęć. | Mianownikiem była podgrupa 703 osób. |
+| NW9 | Niemożność zgłoszenia nazwano potwierdzonym brakiem objawów. | Oznacz odrębny status. |
+| NW10 | Brak zgłoszenia potwierdza prawidłowe widzenie. | Nie utożsamiaj źródeł informacji. |
+| NW11 | Dane grupowe potraktowano jako ocenę konkretnej osoby. | Zaznacz zakres i ograniczenia. |
+| NW12 | Nagła zmiana widzenia ma czekać na uzupełnienie karty. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** oblicz 38,4% + 14,5% = 52,9%; zachowaj jednak odrębne przyczyny braku zgłoszenia. Przygotuj trzy fikcyjne metryki relacji, wyniku i niewiadomej. Nie wykonujemy badań oka ani nie rozpoznajemy chorób na podstawie ćwiczenia. H5P pozostaje powiązany.
+
+16. "Eye" Don't See: An Analysis of Visual Symptom Reporting by Stroke Survivors from a Large Epidemiology Study. [PMID 33813079](https://pubmed.ncbi.nlm.nih.gov/33813079/), EN, abstrakt odczytano 30.12.2026. Odsyłacz; recenzja neurologiczna i okulistyczna otwarta.
