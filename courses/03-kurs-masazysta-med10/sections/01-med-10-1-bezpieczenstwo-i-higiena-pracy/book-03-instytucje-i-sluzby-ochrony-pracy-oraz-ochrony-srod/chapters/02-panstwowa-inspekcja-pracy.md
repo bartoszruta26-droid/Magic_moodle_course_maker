@@ -187,6 +187,21 @@ PIP [11] wyjaśnia związane z art. 226 Kodeksu pracy zadania pracodawcy dotycz�
 
 **Warsztat:** przygotuj cztery fikcyjne pola: stanowisko, obserwacja, źródło oceny i potwierdzony status działań ochronnych. Nie wykonuj rzeczywistych kontroli ani zgłoszeń. H5P pozostaje powiązany.
 
+## 14. Pracownia K — szkolenie a przygotowanie do konkretnego stanowiska
+
+Materiały PIP [12] rozróżniają szkolenia wstępne i okresowe, a w obrębie szkolenia wstępnego instruktaż ogólny i stanowiskowy. Zmiana wyposażenia lub organizacji stanowiska może wymagać przygotowania do zmienionych warunków. W dokumentacji dydaktycznej trzeba odróżnić zakres szkolenia, rzeczywiste warunki pracy, potwierdzenie uczestnictwa oraz sprawdzenie wiadomości i umiejętności. Samo obejrzenie filmu edukacyjnego nie zastępuje wymaganego szkolenia. Szczegółowe obowiązki i dopuszczalne formy szkolenia zależą od stanowiska oraz aktualnych przepisów; nie przyjmujemy jednakowej ważności wszystkich szkoleń.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PIP55 | Potwierdzono instruktaż ogólny, lecz brak informacji o stanowiskowym. | Zapisz brak, nie uznawaj kompletności. |
+| PIP56 | Zmieniono wyposażenie pracowni. | Ustal z właściwą osobą potrzebę przygotowania do nowych warunków. |
+| PIP57 | Kursant obejrzał film, ale nie odbył formalnego szkolenia. | Rozdziel edukację uzupełniającą i szkolenie wymagane prawem. |
+| PIP58 | W rejestrze są wyłącznie daty. | Uzupełnij zakres i status potwierdzenia. |
+| PIP59 | Szkolenie jednej grupy przypisano innej grupie. | Sprawdź zgodność stanowiska i programu. |
+| PIP60 | Wynik H5P nazwano zezwoleniem na pracę. | Wynik dydaktyczny nie jest dopuszczeniem do pracy. |
+
+**Warsztat:** przeanalizuj fikcyjny rejestr dziesięciu osób: osiem ma odnotowany instruktaż ogólny, sześć stanowiskowy, pięć oba. Oba wpisy: 50%; tylko ogólny: trzy; tylko stanowiskowy: jedna; brak obu: jedna. To ćwiczenie kompletności danych, a nie prawna kwalifikacja osób. Na podstawie macierzy przygotuj pytania do specjalisty BHP, bez wystawiania dokumentów, bez prawdziwych danych i bez przeprowadzania instruktażu. W razie rzeczywistego zagrożenia nie czekaj na uzupełnienie rejestru. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Państwowa Inspekcja Pracy. [Cele i zadania](https://www.pip.gov.pl/o-nas/cele-i-zadania).
@@ -209,3 +224,5 @@ PIP [11] wyjaśnia związane z art. 226 Kodeksu pracy zadania pracodawcy dotycz�
 11. PIP. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), omówienie art. 226 KP. PL, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja prawna i BHP otwarta.
 
 Dla pracowni F zob. szczególnie art. 31–36 aktu [2] oraz art. 1 pkt 11–16 nowelizacji [3], s. 5–8. Źródła odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie. Nie jest to aktualna porada w indywidualnej sprawie.
+
+12. PIP. [Szkolenia bhp](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/szkolenia-w-dziedzinie-bezpieczenstwa-i-higieny-pracy?tmpl=pdf). PL, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja prawna i BHP otwarta.
