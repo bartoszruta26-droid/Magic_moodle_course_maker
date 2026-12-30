@@ -111,6 +111,21 @@ De Sordi i wsp. [7] ocenili 416 kwalifikujących się rekordów niemieckiego szp
 
 Różnica PPV wynosi 14,6 p.p., a czułości −33,8 p.p. przy przejściu od zestawu podstawowego do restrykcyjnego. W fikcyjnym rejestrze zaznacz wersję kryteriów, źródło potwierdzenia oraz status brakujących danych; nie modyfikuj realnych rekordów. Oceniający sprawdza poprawność mianowników, nie rozpoznanie choroby. H5P pozostaje powiązany.
 
+## Pracownia powtarzających się zdarzeń i jednostek czasu
+
+Lee i wsp. [8] w badaniu kohortowym korzystającym z powiązanych rejestrów medycznych w Olmsted County przeanalizowali 611 osób z anafilaksją. W dziesięcioletnim okresie badania 50 osób miało łącznie 60 nawrotów. Raportowana częstość wyniosła 2,6 nawrotu na 100 osobolat. Rozróżnienie osób, epizodów i czasu obserwacji jest konieczne: 50/611≈8,2% osób z odnotowanym nawrotem nie jest rocznym ryzykiem każdego uczestnika, a 60/611 nie stanowi odsetka osób. Długość obserwacji poszczególnych osób może być różna. Nie obliczamy prawdopodobieństwa nawrotu u konkretnej osoby ani nie podejmujemy decyzji klinicznych na podstawie tych danych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AW61 | 60 epizodów nazwano 60 osobami. | 50 osób miało łącznie 60 nawrotów. |
+| AW62 | 2,6 na 100 osobolat nazwano rocznym odsetkiem dla każdego uczestnika. | To miara częstości zdarzeń względem czasu obserwacji. |
+| AW63 | Dziesięcioletni okres badania przypisano dokładnie każdej osobie. | Indywidualne czasy mogą się różnić. |
+| AW64 | Brak zapisu nawrotu uznano za pewność jego niewystąpienia. | Ograniczenia rejestru pozostają istotne. |
+| AW65 | Wynik kohorty uznano za indywidualny plan postępowania. | Potrzebna właściwa ocena specjalistyczna. |
+| AW66 | Zapis historii ma poprzedzać pilną pomoc przy realnym zagrożeniu. | Natychmiast wezwać 112/999. |
+
+W fikcyjnym modelu 20 osób obserwowano po roku, trzy osoby miały łącznie pięć zdarzeń. Udział osób to 15%, częstość zdarzeń 25 na 100 osobolat. To wyłącznie ilustracja mianowników, nie oszacowanie kliniczne. Zachowaj identyfikator epizodu, czas obserwacji i źródło dokumentu bez rzeczywistych danych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Emergency Management of Anaphylaxis Due to an Unknown Trigger: An 8-Year Follow-Up Study in Canada](https://pubmed.ncbi.nlm.nih.gov/30476682/), PMID 30476682, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez odtwarzania procedur; recenzja i Moodle otwarte.
@@ -126,3 +141,5 @@ Różnica PPV wynosi 14,6 p.p., a czułości −33,8 p.p. przy przejściu od zes
 6. Bann MA, Carrell DS, Gruber S, et al. Identification and Validation of Anaphylaxis Using Electronic Health Data in a Population-based Setting. Epidemiology. 2021;32(3):439–443. [PMID 33591057](https://pubmed.ncbi.nlm.nih.gov/33591057/), doi:10.1097/EDE.0000000000001330, EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy metodologicznej, nie instrukcja kliniczna.
 
 7. de Sordi D i wsp. Validity of hospital ICD-10-GM codes to identify anaphylaxis. Pharmacoepidemiol Drug Saf. 2021;30(12):1643–1652. [PMID 34418227](https://pubmed.ncbi.nlm.nih.gov/34418227/), doi:10.1002/pds.5348, EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy metodologicznej.
+
+8. Lee S i wsp. Rate of recurrent anaphylaxis and associated risk factors among Olmsted County, Minnesota, residents: A population-based study. Ann Allergy Asthma Immunol. 2016;117(6):655–660.e2. [PMID 27979023](https://pubmed.ncbi.nlm.nih.gov/27979023/), doi:10.1016/j.anai.2016.09.444. EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy metodologicznej.
