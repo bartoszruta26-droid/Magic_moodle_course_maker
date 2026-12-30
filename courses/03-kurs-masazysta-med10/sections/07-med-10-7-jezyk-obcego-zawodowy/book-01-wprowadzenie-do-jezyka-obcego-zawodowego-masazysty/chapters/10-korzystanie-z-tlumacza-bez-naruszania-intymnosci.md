@@ -130,6 +130,21 @@ Murphy i wsp. [8] opisali pilotaż w dwóch placówkach podstawowej opieki zdrow
 
 W symulacji dziesięciu zapisów wsparcia siedem zawiera uzgodnioną osobę odpowiedzialną, sześć potwierdzoną dostępność, pięć oba elementy. Oba: 50%; tylko odpowiedzialność: dwa; tylko dostępność: jeden; żadne: dwa. Sporządź metrykę PL/EN i wskaż brakujące potwierdzenia. Wybierz komunikat, który nie przypisuje winy osobie potrzebującej wsparcia. Nie kontaktujemy się z klinikami ani nie gromadzimy danych pacjentów. H5P pozostaje powiązany.
 
+### Stacja K. Symulacja komunikacji z tłumaczem bez danych pacjenta
+
+Guizado de Nathan i wsp. [9] opisali zajęcia symulacyjne dla dwóch grup po 60 studentów pierwszego roku medycyny. W pilotażu stosowano dziewięć zespołów z udziałem osoby odgrywającej rolę pacjenta i tłumacza w rozmowie zdalnej. Ewaluacja wskazywała na uczenie się krótszych, spokojniejszych wypowiedzi i zwracania się bezpośrednio do rozmówcy. Opinie studentów oraz wypełnienie rubryki dokumentacyjnej nie dowodzą poprawy zdrowia pacjentów ani skuteczności każdej rozmowy. Nie reprodukujemy scenariusza badaczy; tworzymy własne ćwiczenie wyłącznie dotyczące jasności informacji organizacyjnych.
+
+| Karta | Modelowy komunikat EN | Wersja PL |
+|---|---|---|
+| TL37 | I will speak directly to you. | Będę zwracać się bezpośrednio do Pana/Pani. |
+| TL38 | Let us pause for interpretation. | Zróbmy przerwę na tłumaczenie. |
+| TL39 | Please let me know if any part is unclear. | Proszę powiedzieć, jeśli coś jest niejasne. |
+| TL40 | We can use a shorter sentence without changing its meaning. | Możemy użyć krótszego zdania bez zmiany jego znaczenia. |
+| TL41 | The training exercise uses fictional information only. | Ćwiczenie szkoleniowe wykorzystuje wyłącznie fikcyjne informacje. |
+| TL42 | A training result is not proof of clinical effectiveness. | Wynik szkolenia nie jest dowodem skuteczności klinicznej. |
+
+W trzyosobowej grupie dorosłych kursantów użyj wyłącznie fikcyjnej rozmowy o terminie spotkania. Jedna osoba odgrywa rolę odbiorcy, druga przekazuje krótkie komunikaty, trzecia porównuje ich znaczenie z wersją tekstową. Nie udzielamy porad zabiegowych ani nie nagrywamy rozmów. Oceniający sprawdza poprawność językową, bezpośrednie zwracanie się do osoby i ochronę prywatności. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. RPP. [Pacjent obcojęzyczny](https://nawigatorpacjenta.rpp.gov.pl/nawigator/system-ochrony-zdrowia-w-polsce/pacjent-obcojezyczny/), PL.
@@ -146,6 +161,8 @@ Odczyt 29.12.2026. Dialogi i grafika autorskie. Recenzja i Moodle otwarte.
 7. Hudelson P, Dominicé Dao M, Durieux-Paillard S. Quality in practice: integrating routine collection of patient language data into hospital practice. Int J Qual Health Care. 2013;25(4):437–442. [PMID 23696580](https://pubmed.ncbi.nlm.nih.gov/23696580/), doi:10.1093/intqhc/mzt035, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji.
 
 8. Murphy JE i wsp. Identifying and Addressing Language Needs in Primary Care: a Pilot Implementation Study. J Racial Ethn Health Disparities. 2019;6(3):505–516. [PMID 30511122](https://pubmed.ncbi.nlm.nih.gov/30511122/), doi:10.1007/s40615-018-00549-6, EN, abstrakt odczytano 30.12.2026.
+
+9. Guizado de Nathan G, Shaw LK, Doolen J. Social Determinants of Health: A Multilingual Standardized Patient Case to Practice Interpreter Use in a Telehealth Visit. MedEdPORTAL. 2023;19:11364. [PMID 38028958](https://pubmed.ncbi.nlm.nih.gov/38028958/), doi:10.15766/mep_2374-8265.11364, EN, abstrakt odczytano 30.12.2026.
 
 Zastąpiono ogólny szablon zabiegowy treścią adekwatną do tematu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
