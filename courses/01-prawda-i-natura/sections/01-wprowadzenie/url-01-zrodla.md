@@ -56,3 +56,18 @@ W [KKK 2488–2492](https://www.vatican.va/content/catechism/en/part_three/secti
 **Warsztat:** przygotuj dwie wersje krótkiej odpowiedzi na fikcyjne pytanie o cudzą sprawę: jedną dla osoby bez uprawnienia do danych, drugą dla właściwego odbiorcy. Wyjaśnij różnicę w zakresie informacji bez wymyślania faktów. Następnie odnieś każdą decyzję do konkretnego paragrafu. Nie przedstawiaj ćwiczenia jako porady prawnej ani rozstrzygnięcia obowiązków poufności w realnej sprawie.
 
 Powiązane materiały: [Czym jest prawda?](page-01-czym-jest-prawda.md), [Prawo naturalne](page-02-prawo-naturalne.md), [arkusz analizy twierdzeń](file-01-dokument.md).
+
+## 6. Pracownia porównawcza: sąd, reputacja i naprawienie krzywdy
+
+[KKK 2477–2479 i 2487](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html) rozróżnia pochopne osądzanie, nieuzasadnione ujawnianie cudzych uchybień oraz szkodzenie reputacji twierdzeniami niezgodnymi z prawdą. Wskazuje także na obowiązek naprawienia krzywdy po wykroczeniu przeciw prawdzie i sprawiedliwości. Nie są to automatycznie tożsame kwalifikacje prawa państwowego. W praktyce czytania źródeł należy rozróżnić ustalony fakt, ocenę, przesłanki oceny oraz uprawniony zakres przekazywania informacji. Troska o reputację nie oznacza zakazu zgłaszania przemocy, nieprawidłowości lub zagrożenia właściwym osobom.
+
+| Fikcyjna sytuacja | Rozwiązanie do dyskusji |
+|---|---|
+| Plotkę nazwano potwierdzonym faktem. | Oznaczyć źródło i status, nie powtarzać oskarżenia. |
+| Prawdziwą prywatną informację ujawniono bez właściwej potrzeby. | Rozważyć zakres uprawnienia odbiorcy. |
+| Wypowiedź niesłusznie przypisano innej osobie. | Sprawdzić metrykę i sprostować. |
+| Zgłoszenie zagrożenia nazwano naruszeniem reputacji. | Nie utrudniać właściwego zgłoszenia i pomocy. |
+| Przeprosiny uznano za dowód naprawienia każdego skutku. | Rozdziel uznanie błędu i jego następstwa. |
+| Uczestnika proszono o przedstawienie własnej krzywdy. | Stosować wyłącznie fikcyjne przypadki. |
+
+**Warsztat:** przygotuj cztery krótkie noty o modelowym zdarzeniu: obserwację, niepotwierdzoną relację, sprostowanie oraz uzasadnione przekazanie do właściwej osoby. Oznacz sposób ochrony prywatności i granicę wniosku. Źródło [łacińskie](https://www.vatican.va/archive/catechism_lt/p3s2c2a8_lt.htm) i angielskie odczytano 31.12.2026. Parafraza autorska; ocena formacyjna, konfiguracja kursu niezmieniona.
