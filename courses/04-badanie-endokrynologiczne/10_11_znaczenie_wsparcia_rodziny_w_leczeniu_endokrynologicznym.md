@@ -133,6 +133,21 @@ Tuohy i wsp. [9] przeanalizowali ankiety przekrojowe 113 nastolatków w wieku 11
 W fikcyjnej karcie zapisano poczucie gotowości do wykonania zadania organizacyjnego, potwierdzony zakres pomocy i sprawę wymagającą uzgodnienia. Współbieżność tych informacji nie jest dowodem, że jedna powoduje drugą. W parach opracuj neutralne objaśnienie ograniczeń badania; nie gromadzimy danych pacjentów. H5P pozostaje powiązany.
 
 
+## 8f. Pracownia perspektywy opiekuna i dobrowolności komunikacji
+
+Benson i wsp. [10] zebrali ankiety przekrojowe od 146 rodziców lub opiekunów nastolatków w wieku 11–17 lat żyjących z cukrzycą typu 1; wśród respondentów było 121 matek. Wyższa otwartość komunikacji w relacjach opiekunów współwystępowała między innymi z dobrowolnym przekazywaniem informacji przez nastolatków i niższym obciążeniem emocjonalnym opiekunów. Projekt nie dowodzi, że wymuszenie ujawniania informacji poprawi stan zdrowia. Nie przypisujemy perspektywy jednego respondenta wszystkim członkom rodziny. Decyzje medyczne i prawne wymagają odrębnej kompetencji.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| R31 | 146 opiekunów nazwano 146 wypowiedziami nastolatków. | Rozdziel respondentów i osoby opisywane. |
+| R32 | Dobrowolne przekazywanie informacji nazwano obowiązkiem ujawnienia wszystkiego. | Zachowaj dobrowolność i prywatność. |
+| R33 | Powiązanie statystyczne potraktowano jako skuteczność interwencji. | Projekt przekrojowy nie rozstrzyga przyczynowości. |
+| R34 | Brak określonej relacji zastąpiono opinią innego członka rodziny. | Zachowaj status niewiadomy. |
+| R35 | Proporcję matek uznano za podział obowiązków w populacji. | To skład badanej próby. |
+| R36 | Informację o potrzebach uznano za upoważnienie do zmiany terapii. | Decyzję pozostaw uprawnionemu zespołowi. |
+
+121/146 ≈ 82,9% opisuje udział matek w badanej grupie. Przygotuj fikcyjną metrykę dobrowolnie uzgodnionego zakresu pomocy, źródła i kwestii otwartych. H5P pozostaje powiązany; nie zbieramy wywiadów ani nie ustalamy leczenia.
+
 ## 9. Źródła
 
 1. American Diabetes Association. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes. Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [Rozdział 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
@@ -149,5 +164,7 @@ W fikcyjnej karcie zapisano poczucie gotowości do wykonania zadania organizacyj
 8. Rawdon C, Kilcullen SM, Murphy N i wsp. Parents' perspectives of factors affecting parent-adolescent communication about type 1 diabetes and negotiation of self-management responsibilities. J Child Health Care. 2024;28(3):514–535. [PMID 36529483](https://pubmed.ncbi.nlm.nih.gov/36529483/), doi:10.1177/13674935221146009. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 9. Tuohy E, Gallagher P, Rawdon C i wsp. Parent-adolescent communication, self-efficacy, and self-management of type 1 diabetes in adolescents. Sci Diabetes Self Manag Care. 2025;51(1):73–84. [PMID 39791522](https://pubmed.ncbi.nlm.nih.gov/39791522/), doi:10.1177/26350106241304424. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+10. Benson A, Rawdon C, Tuohy E i wsp. Relationship between parent-adolescent communication and parent involvement in adolescent Type 1 diabetes management, parent/family wellbeing and glycaemic control. Chronic Illn. 2024;20(4):669–683. [PMID 37386763](https://pubmed.ncbi.nlm.nih.gov/37386763/), DOI 10.1177/17423953231184423. EN, abstrakt odczytano 30.12.2026.
 
 Niezależna recenzja endokrynologiczna, psychologiczna i prawna oraz próbny import Moodle pozostają otwarte.
