@@ -131,6 +131,21 @@ W *Amoris laetitia* 241–242 [7] Franciszek wskazuje, że ochrona godności ma�
 
 Przygotuj krótki neutralny komunikat informacyjny o dostępnym wsparciu, który nie zawiera zachęty do konfrontacji i nie uzależnia pomocy od deklaracji religijnej. Nie ustalamy indywidualnych rozwiązań dla rzeczywistych rodzin. H5P pozostaje powiązany.
 
+## 11. Pracownia K. Przebaczenie i dochodzenie sprawiedliwości
+
+W *Fratelli tutti* 241–242 [8] Franciszek odróżnia przebaczenie od godzenia się na dalszą krzywdę. Ochrona praw i zapobieganie kolejnym naruszeniom pozostają uzasadnione; nie należy mylić ich z odwetem. W katechezie ważne jest rozdzielenie czterech rzeczy: uznania zaistniałej szkody, odpowiedzialności za działanie, zapewnienia ochrony i osobistej drogi przebaczenia. Nie da się ocenić tej ostatniej na podstawie wyników ćwiczeń ani zachowania pozorów zgody. Nie wymaga się od nikogo kontaktu ze sprawcą lub rezygnacji z odpowiedniej pomocy.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| BP37 | Zgłoszenie naruszenia nazwano brakiem przebaczenia. | Rozdziel ochronę praw od osobistego przebaczenia. |
+| BP38 | Przeprosiny uznano za wystarczający dowód ustania krzywdy. | Nie utożsamiaj deklaracji z faktycznym bezpieczeństwem. |
+| BP39 | Prowadzący chce publicznie mierzyć stopień przebaczenia. | Nie oceniaj sumienia ani prywatnych przeżyć. |
+| BP40 | Naprawę szkody utożsamiono z publicznym upokorzeniem sprawcy. | Odróżnij odpowiedzialność od zemsty. |
+| BP41 | Osoba odmawia kolejnego kontaktu. | Szanuj granice; nie wymuszaj pojednania. |
+| BP42 | Pomoc uzależniono od deklaracji religijnej. | Zapewnij dostępną pomoc niezależnie od deklaracji. |
+
+**Warsztat:** rozpisz fikcyjne ogłoszenie o zasadach bezpiecznej komunikacji na fakty, zakres odpowiedzialności, możliwość odmowy i dostęp do pomocy. Wskaż zdania wymuszające zgodę i zamień je na neutralne. Nie symulujemy krzywdzenia ani konfrontacji. Przy realnym bezpośrednim zagrożeniu należy wezwać 112. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–139](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016.
@@ -144,3 +159,5 @@ Przygotuj krótki neutralny komunikat informacyjny o dostępnym wsparciu, który
 6. Franciszek. [Amoris laetitia, 54, PDF s. 18](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=18), PL, 2016, odczyt 30.12.2026. Parafraza i fikcyjne ćwiczenia; recenzja pastoralna otwarta.
 
 7. Franciszek. [Amoris laetitia 241–242](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=75), PL, 2016, odczyt 30.12.2026. Parafraza autorska; recenzja pastoralna i prawna otwarta.
+
+8. Franciszek. [Fratelli tutti, 241–242](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=64), PL, 2020, odczyt 30.12.2026. Parafraza autorska; recenzja pastoralna otwarta.
