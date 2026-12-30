@@ -94,6 +94,21 @@ Przegląd systematyczny, metaanaliza i wytyczna Appelbaum i wsp. [5] obejmowały
 
 **Ćwiczenie:** w fikcyjnej karcie przypadkowego upadku przygotuj cztery pola opisu; potem zaznacz, gdzie odbiorca potwierdził przyjęcie informacji. W modelowym zbiorze 12 kart dziewięć ma potwierdzony odbiór, czyli 75%; to miara procesu, nie efekt zdrowotny. Nie odtwarzaj urazu, nie oceniaj stanu osób. H5P pozostaje powiązany.
 
+## 4.2.7. Pracownia pamięci o zdarzeniu i zapisu bieżącego
+
+Badanie MOBILIZE Boston [6] porównywało retrospektywną relację telefoniczną i prospektywny kalendarz upadków odnoszące się do tego samego trzymiesięcznego okresu. Spośród losowo wybranych 218 osób w obu źródłach odnotowano upadek u 27 oraz brak upadku u 164. Spośród 36 osób z upadkiem zapisanym w kalendarzu dziewięć nie zgłosiło zdarzenia w rozmowie telefonicznej. Jest to porównanie sposobów rejestrowania zdarzeń w określonej kohorcie starszych osób, nie ocena indywidualnej wiarygodności ani rozpoznanie obrażenia. Nie zakładamy, że kalendarz jest bezbłędny w każdej sytuacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MU25 | 27 zgodnych odpowiedzi dodatnich uznano za wszystkie upadki. | To liczba osób z zgodnym zapisem, nie liczba zdarzeń. |
+| MU26 | 9/36 = 25% odniesiono do ogółu 218 osób. | Mianownikiem były osoby z wpisem o upadku w kalendarzu. |
+| MU27 | Odmienne relacje uznano za dowód kłamstwa. | Nie przypisuj intencji, zachowaj źródła. |
+| MU28 | Kalendarz opisano jako rozpoznanie urazu. | Jest rejestrem zdarzeń, nie diagnozą. |
+| MU29 | Relację z innego okresu uznano za sprzeczną z kalendarzem. | Sprawdź okres i zakres. |
+| MU30 | Osoba w realnym zagrożeniu ma najpierw uzupełnić zapis. | Niezwłocznie wezwać właściwą pomoc. |
+
+**Ćwiczenie:** oblicz 27/36 = 75% zgodnych dodatnich relacji względem osób z odnotowanym upadkiem w kalendarzu. Przygotuj dwa neutralne opisy dla fikcyjnych danych o przypadkowym upadku: bieżący zapis oraz późniejszą relację. Porównaj ich zakres, nie odtwarzaj urazu i nie badaj uczestników. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Major trauma: assessment and initial management, NG39](https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285#page=16), EN, odczyt 30.12.2026.
@@ -104,5 +119,7 @@ Przegląd systematyczny, metaanaliza i wytyczna Appelbaum i wsp. [5] obejmowały
 4. Javidan APJ, Nathens AB, Tien H, da Luz LT. Clinical handover from emergency medical services to the trauma team: A gap analysis. CJEM. 2020;22(S2):S21–S29. [PMID 33084560](https://pubmed.ncbi.nlm.nih.gov/33084560/), doi:10.1017/cem.2019.438. EN, abstrakt odczytano 30.12.2026.
 
 5. Appelbaum RD, Puzio TJ, Bauman Z i wsp. Handoffs and transitions of care: A systematic review, meta-analysis, and practice management guideline from the Eastern Association for the Surgery of Trauma. J Trauma Acute Care Surg. 2024;97(2):305–314. [PMID 38407300](https://pubmed.ncbi.nlm.nih.gov/38407300/), DOI 10.1097/TA.0000000000004285. EN, abstrakt odczytano 30.12.2026.
+
+6. Optimizing the tracking of falls in studies of older participants: comparison of quarterly telephone recall with monthly falls calendars in the MOBILIZE Boston Study. [PMID 20360242](https://pubmed.ncbi.nlm.nih.gov/20360242/). EN, abstrakt odczytano 30.12.2026.
 
 Cel rozbudowy 2500–3500 słów; niezależna recenzja kliniczna i Moodle otwarte. Odsyłacze bez reprodukcji procedur.
