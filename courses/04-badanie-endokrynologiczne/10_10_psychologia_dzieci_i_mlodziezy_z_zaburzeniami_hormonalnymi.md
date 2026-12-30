@@ -141,6 +141,21 @@ Van Alewijk i wsp. [10] zbadali przekrojowo 57 osób z rzadkimi zaburzeniami end
 
 W modelowych 20 kartach 13 opisuje preferowany sposób przekazania informacji, 11 możliwość rozmowy na osobności, osiem oba. Oba: 40%; tylko preferencja: pięć; tylko możliwość: trzy; żadne: cztery. Nie jest to miara gotowości do samodzielnego leczenia. Przygotuj dwie neutralne metryki, zachowując możliwość wsparcia i wolny wybór osoby. H5P pozostaje powiązany.
 
+## 7.6. Pracownia organizacji wsparcia podczas przejścia do opieki dorosłych
+
+Badanie przekrojowe grupy Endo-ERN [11] objęło 111 odpowiedzi z 80 ośrodków w 21 krajach europejskich; ankieta z 2025 r. zawierała 31 pozycji w dziesięciu obszarach. Autorzy opisali różnorodność organizacji przejścia do opieki dla dorosłych, dostępności wsparcia psychologicznego i działań następczych. Około połowy ośrodków zgłaszało wspólne wizyty pediatryczno-dorosłe, a ponad jedna trzecia brak strategii dalszego kontaktu. Zebrane deklaracje dotyczą organizacji świadczeń, nie indywidualnych wyników zdrowotnych. Nie wolno traktować respondentów jako 111 młodych pacjentów.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DM31 | 111 odpowiedzi nazwano 111 niezależnymi ośrodkami. | Rozdziel liczbę odpowiedzi od 80 ośrodków. |
+| DM32 | Dostępność psychologa utożsamiono z uzyskaniem wsparcia przez każdą osobę. | Dostęp, wykorzystanie i doświadczenie to odmienne wyniki. |
+| DM33 | Około połowy zamieniono na dokładnie 40 ośrodków. | Nie odtwarzaj dokładnego licznika z przybliżenia bez tabeli. |
+| DM34 | Różnorodność praktyk uznano za dowód naruszenia prawa konkretnej placówki. | Ankieta nie rozstrzyga indywidualnej zgodności prawnej. |
+| DM35 | Brak strategii nazwano niechęcią młodej osoby do dalszego kontaktu. | Rozdziel czynniki organizacyjne i osobiste preferencje. |
+| DM36 | Samo przekazanie dokumentu oznacza zakończenie przejścia. | Potrzebne potwierdzenie odbioru i ustalenie odpowiedzialności. |
+
+**Warsztat:** opracuj fikcyjną kartę przejścia zawierającą preferowany kanał kontaktu, potwierdzenie przekazania informacji, wskazanie osoby odpowiedzialnej i status kolejnego kontaktu. W tabeli rozdziel dane potwierdzone od oczekujących; nie wpisuj wrażliwych danych ani planów leczenia. Dwie osoby niezależnie oceniają, czy tekst zapewnia miejsce na wsparcie bez nacisku i czy jasno opisuje zakres odpowiedzialności. Weryfikacja rzeczywistych zasad organizacyjnych i prawnych należy do właściwych specjalistów.
+
 ## 8. Bibliografia (Vancouver)
 
 1. American Thyroid Association. Hypothyroidism in Children and Adolescents. [Materiał](https://www.thyroid.org/hypothyroidism-children-adolescents/).
@@ -158,5 +173,7 @@ W modelowych 20 kartach 13 opisuje preferowany sposób przekazania informacji, 1
 9. Ekbom K, Lajic S, Falhammar H, Nordenström A. Transition Readiness in Adolescents and Young Adults Living With Congenital Adrenal Hyperplasia. Endocr Pract. 2023 Apr. [PMID 36693541](https://pubmed.ncbi.nlm.nih.gov/36693541/), doi:10.1016/j.eprac.2023.01.010, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji kwestionariuszy.
 
 10. van Alewijk L, Davidse K, Pellikaan K, et al. Transition readiness among adolescents with rare endocrine conditions. Endocr Connect. 2021;10(4):432–446. [PMID 33764888](https://pubmed.ncbi.nlm.nih.gov/33764888/), doi:10.1530/EC-20-0304, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariusza.
+
+11. Mapping transition of care for rare endocrine conditions: findings from a cross-sectional survey by the Endo-ERN ToC Working Group. Endocr Connect. 2026;15(4). [PMID 41961009](https://pubmed.ncbi.nlm.nih.gov/41961009/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariusza.
 
 Materiał dydaktyczny do niezależnej recenzji pediatrycznej, endokrynologicznej, psychologicznej i prawnej oraz próby importu Moodle.
