@@ -1149,6 +1149,21 @@ Zadanie: zredaguj krótkie komunikaty do kart UA1 i UA3, nie odgrywając rozmowy
 
 ---
 
+### 21.2. Pracownia jakości rejestru a wnioskowanie kliniczne
+
+W analizie powiązanych rejestrów ratownictwa i udaru w Michigan [13] uwzględniono 5707 przypadków udaru transportowanych przez służby ratunkowe w ciągu 18 miesięcy. Autorzy ocenili sześć wskaźników procesu i odnotowali zróżnicowanie kompletności dokumentowania: dla czasu ostatniego potwierdzonego stanu wyjściowego 24%, dla oceny glikemii 82%. Na odnotowywanie różnych informacji wpływały także cechy organizacyjne. Różnice dotyczą danych z konkretnego systemu i okresu, nie odsetka osób z daną chorobą, a samo potwierdzenie wpisu nie gwarantuje prawidłowości jego treści. Nie wykorzystujemy tych liczb do decyzji o leczeniu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| UA7 | Brak wpisu o czasie nazwano dowodem późnego początku. | Zachowaj status nieustalony. |
+| UA8 | 82% udokumentowanych ocen nazwano odsetkiem osób z prawidłowym wynikiem. | To różne wskaźniki. |
+| UA9 | 5707 przypadków przedstawiono jako liczbę placówek. | Zachowaj jednostkę danych. |
+| UA10 | Różnicę 82−24 przypisano stanowi zdrowia osób. | To 58 punktów procentowych różnicy w dokumentacji. |
+| UA11 | Zbiorczy udział uznano za ocenę pracy konkretnego ratownika. | Nie wnioskuj indywidualnie z danych grupowych. |
+| UA12 | W realnym podejrzeniu udaru ustąpienie objawu uznano za powód odroczenia pomocy. | Nie zwlekaj z pilną pomocą medyczną, w nagłym zagrożeniu 112/999. |
+
+**Ćwiczenie:** przygotuj tabelę 20 fikcyjnych rekordów z liczbą zapisanych pól, bez wymyślania brakujących wartości. Wyjaśnij różnicę między odnotowaniem wyniku i jego interpretacją. Nie przeprowadzamy rzeczywistych badań ani nie kwalifikujemy do terapii. H5P pozostaje powiązany.
+
 ## 22. Materiały edukacyjne i źródła do nauki
 
 1. [SChN PTN 2026 – leczenie trombolityczne](https://udar.edu.pl/wytyczne/leczenie-trombolityczne/) – aktualne polskie zalecenia dotyczące kwalifikacji, leków, okien czasowych i sytuacji szczególnych.
@@ -1180,6 +1195,8 @@ Zadanie: zredaguj krótkie komunikaty do kart UA1 i UA3, nie odgrywając rozmowy
 12. European Stroke Organisation. Wytyczne i materiały edukacyjne dotyczące udaru mózgu. [ESO](https://eso-stroke.org/).
 
 ---
+
+13. Emergency Medical Services Stroke Care Performance Variability in Michigan: Analysis of a Statewide Linked Stroke Registry. [PMID 36537345](https://pubmed.ncbi.nlm.nih.gov/36537345/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
 
 ## 24. Uwagi końcowe dla prowadzącego szkolenie
 
