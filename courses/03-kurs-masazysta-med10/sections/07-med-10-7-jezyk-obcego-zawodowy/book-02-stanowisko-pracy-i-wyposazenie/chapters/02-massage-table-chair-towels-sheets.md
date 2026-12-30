@@ -131,6 +131,23 @@ W anglojęzycznych opracowaniach HSE [8] opis wyposażenia do pracy siedzącej o
 
 **Warsztat:** przygotuj opis dwóch fikcyjnych krzeseł po angielsku. Jedno ma udokumentowaną nazwę części, drugie niekompletne oznaczenia. W każdym podaj informację znaną, brakującą i neutralne pytanie do odpowiedzialnej osoby. Nie wykonuj rzeczywistych prób. H5P pozostaje powiązany.
 
+## 8. Pracownia tłumaczenia instrukcji i opisu przenośnego wyposażenia
+
+Cambridge Dictionary [10–12] pozwala odróżnić wyposażenie składane (*collapsible*) od przenośnego (*portable*) oraz pokrowiec (*cover*) od samego przedmiotu. W materiałach HSE [13] instrukcje pisemne, tabliczki informacyjne i ostrzeżenia są odrębnymi nośnikami danych. Kursant tłumaczy nazwy i statusy bez zastępowania instrukcji producenta własnym opisem. Informacja o możliwości przenoszenia nie stanowi potwierdzenia, że konkretny sposób transportu jest bezpieczny.
+
+| English | Polski | Przykład autorski |
+|---|---|---|
+| portable massage table | przenośny stół do masażu | The portable table is listed in the inventory. |
+| collapsible chair | składane krzesło | The chair is described as collapsible. |
+| protective cover | pokrowiec ochronny | The protective cover is missing. |
+| instruction sheet | karta instrukcji | The instruction sheet is not available. |
+| warning label | etykieta ostrzegawcza | The warning label is unreadable. |
+| current manual | aktualna instrukcja | Could you confirm the current manual? |
+
+**Karty EQ31–36:** *portable* nie znaczy automatycznie *collapsible*; *cover* nie jest potwierdzeniem czystości; *missing* nie oznacza zniszczony; *unreadable* nie znaczy usunięty; *current manual* nie potwierdza szkolenia; *confirm the manual* nie oznacza przeprowadzić naprawę.
+
+**Warsztat:** przygotuj dwujęzyczną informację dla fikcyjnego pracownika: nazwa wyposażenia, dokument dostępny, informacja brakująca i uprzejme pytanie. Partner sprawdza poprawność tłumaczenia i statusów. Nie składamy, nie przenosimy ani nie używamy wyposażenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. HSE. [Provision and Use of Work Equipment Regulations 1998 — overview](https://www.hse.gov.uk/work-equipment-machinery/puwer-overview.htm). EN, odczyt 30.12.2026.
@@ -146,6 +163,11 @@ W anglojęzycznych opracowaniach HSE [8] opis wyposażenia do pracy siedzącej o
 
 8. HSE. [Seating at work, HSG57](https://www.hse.gov.uk/pubns/priced/hsg57.pdf#page=10), EN, odczyt 30.12.2026. Terminologia kontekstowa, nie polska procedura BHP.
 9. Cambridge Dictionary. [Stable, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/stable), odczyt 30.12.2026. Odsyłacz; przykłady własne.
+
+10. Cambridge Dictionary. [Collapsible, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/collapsible).
+11. Cambridge Dictionary. [Portable, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/portable).
+12. Cambridge Dictionary. [Cover, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/cover).
+13. HSE. [Safe use of work equipment, L22, §115–116](https://www.hse.gov.uk/pubns/priced/l22.pdf#page=30). EN, odczyt 30.12.2026. Terminologia kontekstowa, nie polska procedura BHP; odsyłacze, przykłady własne.
 
 Dialog, tabela i ćwiczenia autorskie; recenzja językowa i BHP pozostają otwarte. Wersja usuwa nieadekwatny ogólny szablon procedury klinicznej.
 
