@@ -178,6 +178,21 @@ W § 40 rozporządzenia o ogólnych przepisach BHP [12] wskazano obowiązek syst
 **Warsztat:** rozpisz 10 fikcyjnych ustaleń na trzy rozłączne statusy: trzy zamknięte z potwierdzeniem, cztery w toku, trzy oczekujące na ocenę. Zamkniętych jest 30%, lecz to nie miara braku zagrożeń. Określ dowód wymagany przed zmianą statusu. H5P pozostaje powiązany.
 
 
+## 13. Pracownia K. Dostępność informacji o pierwszej pomocy
+
+W § 44 ust. 3–5 ogólnych przepisów BHP [13] rozdzielono wyznaczenie przeszkolonych pracowników do obsługi punktów pierwszej pomocy i apteczek na zmianach, widoczność instrukcji i wykazów osób oraz oznakowanie i dostępność miejsc. W § 44 ust. 2 przewidziano ustalenie rozmieszczenia i wyposażenia z udziałem lekarza sprawującego profilaktyczną opiekę zdrowotną. Nowelizacja z 2021 r. zmieniała ust. 1 pkt 1 [7]. Poniższe zadanie nie ustala wyposażenia apteczki, nie zastępuje szkolenia i nie jest kontrolą zgodności realnego miejsca pracy.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BHP49 | Instrukcja istnieje w archiwum, ale nie jest widoczna przy fikcyjnej apteczce. | Rozdziel posiadanie dokumentu i jego dostępność. |
+| BHP50 | Wykaz pochodzi sprzed zmiany organizacji. | Zaznacz potrzebę potwierdzenia aktualności. |
+| BHP51 | Wykaz obejmuje tylko jedną zmianę. | Sprawdź zakres organizacyjny i obsadę pozostałych zmian. |
+| BHP52 | Oznaczenie miejsca istnieje, lecz dostęp nie został sprawdzony. | Nie utożsamiaj oznakowania z dostępnością. |
+| BHP53 | Samo wyznaczenie osoby opisano jako ukończenie szkolenia. | Zachowaj odrębne potwierdzenia. |
+| BHP54 | W realnym zagrożeniu poszukuje się kopii dokumentacji zamiast pomocy. | Nie opóźniaj właściwej pomocy; w nagłym zagrożeniu 112/999. |
+
+**Warsztat:** opracuj fikcyjny rejestr obejmujący cztery pola: wersję instrukcji, miejsce jej udostępnienia, zakres zmian i status potwierdzenia. Przy każdej niewiadomej wskaż rolę odpowiedzialną za weryfikację. Nie wprowadzaj rzeczywistych danych osobowych i nie wykonuj czynności ratunkowych w ramach tej pracowni. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ELI. [Ogólne przepisy bezpieczeństwa i higieny pracy, tekst jednolity](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), § 39 i § 41, PL. Przed zastosowaniem sprawdzić aktualne zmiany.
@@ -198,6 +213,8 @@ W § 40 rozporządzenia o ogólnych przepisach BHP [12] wskazano obowiązek syst
 11. PIP. [Maszyny i inne urządzenia techniczne](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/maszyny-i-inne-urzadzenia-techniczne), PL, odczyt 30.12.2026.
 
 12. ELI. [Ogólne przepisy BHP, § 40 i § 42](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL, odczyt 30.12.2026; [karta aktu](https://eli.gov.pl/eli/DU/1997/844/ogl). Przed praktycznym użyciem sprawdzić pełny aktualny stan prawny.
+
+13. ELI. [Ogólne przepisy BHP, § 44 ust. 2–5](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL, odczyt 30.12.2026, oraz [nowelizacja Dz.U. 2021 poz. 2088](https://eli.gov.pl/api/acts/DU/2021/2088/text.html). Przed zastosowaniem sprawdzić pełny aktualny stan prawny.
 
 Odczyt 30.12.2026. Zastąpiono ogólny szablon zabiegowy treścią adekwatną do dokumentacji BHP; poprzednia wersja w historii Git. Recenzja prawna i BHP, Moodle otwarte.
 
