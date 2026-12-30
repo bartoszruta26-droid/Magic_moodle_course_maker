@@ -78,6 +78,21 @@ Lin i wsp. [4] badali historie zdrowotne zgłaszane przez 127 dorosłych z 45 ro
 
 **Ćwiczenie:** w modelowych 10 parach wpisów sześć jest zgodnych, dwie rozbieżne, w dwóch brak jednej relacji. Oblicz 60% zgodności wszystkich par i 75% wśród par z kompletem relacji. W raporcie pozostaw oba mianowniki. To ćwiczenie dokumentacyjne, nie ocena ryzyka. H5P pozostaje powiązany.
 
+## Stacja G. Dostępność wiedzy rodzinnej i kontekst rozmowy
+
+Filoche i wsp. [5] przeprowadzili wtórną analizę jakościową 252 archiwalnych konsultacji podstawowej opieki zdrowotnej. Rozmowy dotyczące wywiadu rodzinnego zidentyfikowano w 58 konsultacjach; 46 z nich zainicjowali lekarze. W odpowiedziach osób pojawiały się wyjaśnienia, że relacje rodzinne i okoliczności życia ograniczają dostęp do wiedzy. Krótka odpowiedź przecząca na ogólne pytanie może mieć inny zakres niż brak wiedzy o konkretnej chorobie w rodzinie. Badanie jakościowe opisuje wzorce komunikacji, nie wykazuje skuteczności konkretnej metody diagnostycznej. Nie oczekujemy udostępniania cudzych informacji ani kontaktowania się z krewnymi.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FH25 | 58 rozmów nazwano 58 całymi zbiorami konsultacji. | Zachowaj podzbiór i mianownik. |
+| FH26 | Brak kontaktu z krewnymi potraktowano jako brak chorób. | Zapisz zakres dostępnej wiedzy. |
+| FH27 | Odmowę odpowiedzi nazwano negatywnym wynikiem. | Oddziel statusy. |
+| FH28 | Odpowiedź na szerokie pytanie przeniesiono na każdy konkretny stan. | Zachowaj zakres pytania. |
+| FH29 | Ograniczony dostęp do informacji uznano za brak troski. | Nie oceniaj osoby ani intencji. |
+| FH30 | Kursant ma odszukać dokumenty rodziny. | Zastąp je fikcyjną metryką. |
+
+**Ćwiczenie:** 46/58 ≈ 79,3% rozmów w opisanym podzbiorze zainicjowali lekarze. Nie jest to odsetek wszystkich 252 konsultacji. Przygotuj neutralną odpowiedź dla modelowej osoby, która nie zna historii rodziny: uznaj niepewność, zachowaj prywatność, nie wymagaj jej uzupełniania. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC i MedlinePlus Genetics, odsyłacze w [rozdziale teoretycznym](rozdzial.md). Parafrazy, diagram i scenariusze autorskie.
@@ -87,3 +102,5 @@ Lin i wsp. [4] badali historie zdrowotne zgłaszane przez 127 dorosłych z 45 ro
 3. Janssens ACJW, Henneman L, Detmar SB i wsp. Accuracy of self-reported family history is strongly influenced by the accuracy of self-reported personal health status of relatives. J Clin Epidemiol. 2012;65(1):82–89. [PMID 21889309](https://pubmed.ncbi.nlm.nih.gov/21889309/), DOI 10.1016/j.jclinepi.2011.05.003. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 4. Lin J, Marcum CS, Myers MF, Koehly LM. Put the Family Back in Family Health History: A Multiple-Informant Approach. Am J Prev Med. 2017;52(5):640–644. [PMID 28062275](https://pubmed.ncbi.nlm.nih.gov/28062275/), DOI 10.1016/j.amepre.2016.11.018. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+5. Filoche S, Stubbe MH, Grainger R i wsp. [How is family health history discussed in routine primary healthcare? A qualitative study of archived family doctor consultations](https://pubmed.ncbi.nlm.nih.gov/34610935/). BMJ Open. 2021;11(10):e049058. DOI: 10.1136/bmjopen-2021-049058. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja otwarta.
