@@ -152,6 +152,25 @@ Komentarz komisji nomenklaturowej Fascia Research Society [9] rozróżnia trzy p
 
 **Warsztat:** opracuj trzy odrębne etykiety abstrakcyjnego schematu: struktura, połączenie, funkcja. Dodaj do każdej warunek, po którego spełnieniu można byłoby uzasadnić dany opis. Nie wykonujemy zabiegów ani pomiarów, nie oceniamy rzeczywistych osób. H5P pozostaje powiązany.
 
+## 14. Pracownia J. Odczytywanie wykresu Bland–Altmana
+
+**Źródło wizualne:** [Pirri i wsp., ryc. 3](https://www.mdpi.com/2075-4418/12/9/2195#fig_body_display_diagnostics-12-02195-f003) [7] (artykuł CC BY 4.0, odsyłacz do ryciny wydawcy). Podpis ryciny dotyczy dwóch sesji tej samej osoby oceniającej R1, a nie porównania dwóch oceniających. Zatem nie można bezpośrednio przypisać temu wykresowi wcześniejszego ICC między oceniającymi dla obszaru Ant 1. Nie reprodukujemy fotografii USG w ryc. 1–2, oznaczonych osobną zgodą na przedruk.
+
+![Wykres syntetyczny: średnia różnica zero, orientacyjne granice od −0,31 do +0,31 mm](modul-06/06-04/wykres_roznic_syntetyczny.svg)
+
+**Rycina autorska:** pięć fikcyjnych par, średnie par 1,0; 1,2; 1,4; 1,6; 1,8 mm i odpowiadające różnice −0,2; +0,1; 0; +0,2; −0,1 mm. Średnia różnica wynosi 0, odchylenie standardowe próbki około 0,158, a ilustracyjne granice średnia ± 1,96 SD około ±0,31 mm. Nie stanowią normy klinicznej; zbiór jest mały i nie służy wyznaczaniu progów.
+
+| Karta | Pytanie | Klucz |
+|---|---|---|
+| PW43 | Co pokazuje czerwona linia w ryc. 3? | Średnią różnicę. |
+| PW44 | Co oznaczają linie przerywane? | Granice zgodności, nie przedział ufności ICC. |
+| PW45 | Czy ryc. 3 porównuje dwóch oceniających? | Nie, dwie sesje R1. |
+| PW46 | Czy średnia zero dowodzi identyczności wszystkich par? | Nie, punkty są rozproszone. |
+| PW47 | Czy granice wykresu syntetycznego są normą dla pacjentów? | Nie, to ilustracja matematyczna. |
+| PW48 | Czy rycina potwierdza skuteczność terapii? | Nie, dotyczy oceny pomiarów. |
+
+**Źródło czeskie:** [Přehled fascií, Uniwersytet Karola](https://anatomie.lf2.cuni.cz/sites/anatomie/files/page/files/2026/predpitevni_prednaska_4_fascie.pdf), s. 5 PDF. Dopasuj terminy *povrchová fascie* — powięź powierzchowna — *fascia superficialis* oraz *hluboká fascie* — powięź głęboka — *fascia profunda*. Nie kopiujemy slajdów, warunki ponownego użycia niepotwierdzone. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Adstrum S i wsp. Defining the fascial system. J Bodyw Mov Ther. 2017;21(1):173–177. [PMID 28167173](https://pubmed.ncbi.nlm.nih.gov/28167173/), doi:10.1016/j.jbmt.2016.11.003.
@@ -169,5 +188,7 @@ Komentarz komisji nomenklaturowej Fascia Research Society [9] rozróżnia trzy p
 8. Štěpánková T, Quittková A, Čech Z, Machač S. Sonographic measurement of deep fascia parameters — interrater reliability. Surg Radiol Anat. 2024;46(9):1481–1489. [PMID 39014213](https://pubmed.ncbi.nlm.nih.gov/39014213/), doi:10.1007/s00276-024-03423-9. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 9. Fascia Across Scales: A Multidisciplinary Perspective From the Fascia Research Society. [PMID 43209364](https://pubmed.ncbi.nlm.nih.gov/43209364/), EN, abstrakt odczytano 30.12.2026. Komentarz, odsyłacz bez reprodukcji rycin.
+
+Rycina 3: Pirri i wsp. [pełny artykuł i podpis ryciny](https://www.mdpi.com/2075-4418/12/9/2195), DOI 10.3390/diagnostics12092195, CC BY 4.0. Źródło czeskie: Uniwersytet Karola, [Přehled fascií](https://anatomie.lf2.cuni.cz/sites/anatomie/files/page/files/2026/predpitevni_prednaska_4_fascie.pdf). Odczyt 30.12.2026, odsyłacze bez reprodukcji.
 
 Abstrakty EN odczytano 30.12.2026; odsyłacze bez reprodukcji rycin. Recenzja anatomiczna i kliniczna otwarta.
