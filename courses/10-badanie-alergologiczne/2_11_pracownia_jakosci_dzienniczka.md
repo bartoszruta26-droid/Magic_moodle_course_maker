@@ -80,6 +80,21 @@ W badaniu MASK [3] zebrano informacje z aplikacji od 9122 użytkowników z 22 kr
 
 **Ćwiczenie:** trzy fikcyjne osoby zapisały odpowiednio 2, 8 i 20 dni. Razem jest 30 dni obserwacji, średnio 10 na osobę. Jedna osoba dostarcza 20/30 = 66,7% dni, ale stanowi jedną trzecią uczestników. Wyjaśnij różne mianowniki. H5P pozostaje powiązany. Nie analizujemy danych rzeczywistych.
 
+## 8. Stacja F. Dostępność danych a ocena doświadczenia użytkownika
+
+Kvedarienė i wsp. [4] badali wdrożenie aplikacji MASK-air wśród 149 dorosłych osób na Litwie. Dane były dostępne dla 102 uczestników (68,4%), a 42 osoby wyraziły zgodę na podzielenie się opinią o aplikacji. Mediana czasu korzystania wynosiła 54 dni, przy odnotowanym zakresie 1–680 dni. Długość korzystania nie musi oznaczać, że wszystkie dni zawierają pełny wpis. Opinia o aplikacji nie jest automatycznie dowodem skuteczności leczenia. Autorzy opisują konkretne warunki organizacyjne, których nie należy bez sprawdzenia przenosić na inne populacje.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| DA19 | 149 osób uznano za osoby z kompletem danych. | Dane dostępne były dla 102. |
+| DA20 | 42 opinie przypisano wszystkim użytkownikom. | Zachowaj podgrupę respondentów. |
+| DA21 | Medianę 54 dni nazwano średnią arytmetyczną. | Rozróżnij statystyki. |
+| DA22 | Okres używania utożsamiono z codziennymi wpisami. | Zachowaj miarę i zakres. |
+| DA23 | Brak odpowiedzi nazwano negatywną oceną aplikacji. | Oznacz brak opinii. |
+| DA24 | Wrażenia użytkownika uznano za zweryfikowaną poprawę kliniczną. | Rozdziel doświadczenie i stan zdrowia. |
+
+**Ćwiczenie:** 102/149 ≈ 68,5%; 42/102 ≈ 41,2%. Różnice względem zaokrąglonych wartości w publikacji nie uzasadniają zmiany źródłowych liczebności. Wskaż osobno mianownik rekrutacji, dostępności danych i respondentów. Nie gromadzimy informacji rzeczywistych, H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Quality of patient-reported outcome data captured using paper and interactive voice response diaries in an allergic rhinitis study: is electronic data capture really better? [PMID 15049397](https://pubmed.ncbi.nlm.nih.gov/15049397/), EN, odsyłacz do abstraktu, odczyt 30.12.2026.
@@ -87,5 +102,7 @@ W badaniu MASK [3] zebrano informacje z aplikacji od 9122 użytkowników z 22 kr
 2. Dramburg S i wsp. Early Detection of Lower Adherence to Long-Term e-Diary Recording. Clin Exp Allergy. 2026. [PMID 41578653](https://pubmed.ncbi.nlm.nih.gov/41578653/), DOI 10.1111/cea.70203, EN, opis publicznie dostępny, odczyt 30.12.2026.
 
 3. Bédard A i wsp. Mobile technology offers novel insights into the control and treatment of allergic rhinitis: The MASK study. J Allergy Clin Immunol. 2019;144(1):135–143.e6. [PMID 30951790](https://pubmed.ncbi.nlm.nih.gov/30951790/), DOI 10.1016/j.jaci.2019.01.053. EN, abstrakt odczytano 30.12.2026.
+
+4. Kvedarienė V i wsp. Mobile health app for monitoring allergic rhinitis and asthma in real life in Lithuanian MASK-air users. Clin Transl Allergy. 2022;12(9):e12192. [PMID 36178186](https://pubmed.ncbi.nlm.nih.gov/36178186/), DOI 10.1002/clt2.12192. EN, abstrakt odczytano 30.12.2026.
 
 Niezależna recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów. Rozdział główny pozostaje nienaruszony.
