@@ -1265,3 +1265,21 @@ Student przygotowuje cztery pola przekazania: czas, opis, zmiana, priorytet pomo
 
 [H5P — cztery pola opisu diplopii](h5p/03_04_cztery_pola_opisu_diplopii.h5p): cztery hotspoty, cztery wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i opis. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, sprawdzenia odtwarzania i dostępności Moodle. Źródła odczytano 27.12.2026; materiał i pakiet do niezależnej recenzji klinicznej.
 
+## 31. Pracownia krytycznego odczytu danych — mianowniki podgrup
+
+W prospektywnym badaniu [Acute binocular diplopia: peripheral or central? (PMID 32797299)](https://pubmed.ncbi.nlm.nih.gov/32797299/) uwzględniono 56 niekolejno rekrutowanych osób zgłaszających ostrą diplopię obuoczną w oddziale ratunkowym. U 46 rozpoznano porażenie nerwów gałkoruchowych. Spośród nich 21 przypadków miało pochodzenie obwodowe, 23 ośrodkowe, a w dwóch etiologia nie została ustalona. Wynik dotyczy tej wybranej grupy, a nie wszystkich osób zgłaszających podwójne widzenie. Nie wyznacza prawdopodobieństwa konkretnej przyczyny u pojedynczego pacjenta ani nie uzasadnia odraczania pilnej oceny.
+
+![Autorski diagram dwóch mianowników badania: 56 ogółem, 46 w podgrupie; 21, 23 i 2.](media/03_04_mianowniki_diplopii.svg)
+
+| Karta | Modelowe pytanie | Rozwiązanie |
+|---|---|---|
+| GO7 | Jaki odsetek całej grupy miał rozpoznane porażenie nerwów? | 46/56 = 82,1%. |
+| GO8 | Jaki odsetek podgrupy 46 miał pochodzenie ośrodkowe? | 23/46 = 50,0%. |
+| GO9 | Czy 23/56 jest tym samym wynikiem? | Nie, to 41,1% całej próby. |
+| GO10 | Czy 2 przypadki o nieznanej etiologii należą do obwodowych? | Nie można tak ich zaklasyfikować. |
+| GO11 | Czy pozostałe 10 osób oznacza 10 przypadków pochodzenia obwodowego? | Nie: nie należą do opisanej podgrupy porażeń. |
+| GO12 | Czy dane oddziału można bezpośrednio uogólnić na populację? | Nie, znaczenie mają dobór, miejsce rekrutacji i kryteria. |
+
+**Warsztat:** odtwórz rachunki z widocznych liczników i mianowników, zaokrąglając do jednego miejsca dziesiętnego. Następnie zapisz dwa różne zdania o udziale przypadków ośrodkowych, każde z określonym mianownikiem. Nie wykonujemy badań osób ani nie wyznaczamy na podstawie tych odsetków progów decyzji klinicznej. W realnej nagłej diplopii należy zapewnić pilną ocenę lekarską, a w sytuacji alarmowej natychmiastową pomoc. H5P z pracowni 30 pozostaje powiązany.
+
+Źródło: publikacja pierwotna, EN, PMID 32797299, odczyt 30.12.2026; autorska grafika na podstawie liczebności, bez kopiowania oryginalnej ryciny. Recenzja kliniczna i testy Moodle otwarte.
