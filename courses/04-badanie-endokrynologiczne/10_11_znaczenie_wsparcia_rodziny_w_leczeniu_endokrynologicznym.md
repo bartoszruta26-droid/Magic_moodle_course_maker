@@ -117,6 +117,22 @@ Rawdon i wsp. [8] przeprowadzili wywiady z 32 rodzicami (24 matkami i ośmioma o
 24/32 = 75% respondentów stanowiły matki w tej grupie. To nie jest odsetek odpowiedzialności za opiekę. Przygotuj fikcyjną kartę rozmowy z osobnym polem na źródło, potrzebę, uzgodnienie i sprawę otwartą. Nie pytamy uczestników o ich prywatne doświadczenia. H5P pozostaje powiązany.
 
 
+## 8e. Pracownia odróżniania samooceny od przyczynowości
+
+Tuohy i wsp. [9] przeanalizowali ankiety przekrojowe 113 nastolatków w wieku 11–17 lat żyjących z cukrzycą typu 1. Analiza regresji dotyczyła relacji między komunikacją rodzinną, poczuciem własnej skuteczności i różnymi wymiarami samoorganizacji. Autorzy odnotowali powiązania, których zakres różnił się zależnie od analizowanej podskali. Badanie przekrojowe nie rozstrzyga kierunku zależności przyczynowej. Nie można z tych wyników wyprowadzać indywidualnych decyzji medycznych ani oceny charakteru osoby lub rodziny.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| R25 | Powiązanie w modelu nazwano dowodem bezpośredniej przyczyny. | Rozróżnij zależność statystyczną i przyczynową. |
+| R26 | Wynik podskali przypisano wszystkim obszarom funkcjonowania. | Zachowaj konkretną miarę. |
+| R27 | Samoocenę utożsamiono z oceną kliniczną. | Rozdziel perspektywę i rodzaj informacji. |
+| R28 | Opis współpracy nazwano oceną moralną rodziny. | Nie przypisuj winy na podstawie kwestionariusza. |
+| R29 | 113 respondentów uznano za 113 różnych placówek. | Jednostką jest osoba. |
+| R30 | Z wyniku ankiety wyprowadzono zmianę leczenia. | Pozostawić decyzję kompetentnemu zespołowi. |
+
+W fikcyjnej karcie zapisano poczucie gotowości do wykonania zadania organizacyjnego, potwierdzony zakres pomocy i sprawę wymagającą uzgodnienia. Współbieżność tych informacji nie jest dowodem, że jedna powoduje drugą. W parach opracuj neutralne objaśnienie ograniczeń badania; nie gromadzimy danych pacjentów. H5P pozostaje powiązany.
+
+
 ## 9. Źródła
 
 1. American Diabetes Association. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes. Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [Rozdział 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
@@ -131,5 +147,7 @@ Rawdon i wsp. [8] przeprowadzili wywiady z 32 rodzicami (24 matkami i ośmioma o
 7. Leocadio P, Kelleher C, Fernández E, Hawkes CP. Adolescents' experiences of transition to self-management of type 1 diabetes: systematic review and future directions. Sci Diabetes Self Manag Care. 2023;49(6):477–492. [PMID 37927049](https://pubmed.ncbi.nlm.nih.gov/37927049/), doi:10.1177/26350106231206779. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 8. Rawdon C, Kilcullen SM, Murphy N i wsp. Parents' perspectives of factors affecting parent-adolescent communication about type 1 diabetes and negotiation of self-management responsibilities. J Child Health Care. 2024;28(3):514–535. [PMID 36529483](https://pubmed.ncbi.nlm.nih.gov/36529483/), doi:10.1177/13674935221146009. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+9. Tuohy E, Gallagher P, Rawdon C i wsp. Parent-adolescent communication, self-efficacy, and self-management of type 1 diabetes in adolescents. Sci Diabetes Self Manag Care. 2025;51(1):73–84. [PMID 39791522](https://pubmed.ncbi.nlm.nih.gov/39791522/), doi:10.1177/26350106241304424. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Niezależna recenzja endokrynologiczna, psychologiczna i prawna oraz próbny import Moodle pozostają otwarte.
