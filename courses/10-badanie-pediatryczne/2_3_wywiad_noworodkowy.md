@@ -174,6 +174,21 @@ Przegląd narracyjny z 2025 r. [10] objął 37 publikacji dotyczących bieżące
 
 **Warsztat:** opracuj modelową rozmowę z opiekunem fikcyjnej osoby. Zapisz pytanie, źródło dokumentu, preferowaną formę objaśnienia i niewiadomą wymagającą kontaktu z właściwym zespołem. Nie podawaj instrukcji pielęgnacji, karmienia ani leczenia. H5P pozostaje powiązany.
 
+## 2.3.12. Pracownia gotowości do wypisu i odrębnych potrzeb informacyjnych
+
+Berman i wsp. [11] przeprowadzili wywiady z 15 rodzicami, których doświadczenia hospitalizacji neonatologicznej dotyczyły 18 niemowląt. Analiza jakościowa wskazała pięć obszarów potrzeb zmieniających się wraz z przejściem ze szpitala do domu: komunikację, jasność roli opiekuna, wsparcie emocjonalne, źródła wiedzy i zasoby finansowe. Gotowość do wypisu nie sprowadza się zatem do wręczenia dokumentu. Badanie nie określa częstości każdej potrzeby w całej populacji ani nie ustanawia kryterium klinicznego gotowości konkretnego noworodka do wypisu. Rozmowa powinna uwzględniać pytania opiekunów bez obwiniania czy wymuszania ujawniania prywatnych okoliczności.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WN55 | 15 rodziców i 18 niemowląt nazwano identyczną liczbą osób. | Rozdziel jednostki. |
+| WN56 | Otrzymanie dokumentu uznano za pełną gotowość. | Oddziel przekaz i potwierdzony zakres przygotowania. |
+| WN57 | Pytanie o zasoby materialne zadano publicznie. | Chroń prywatność i dobrowolność. |
+| WN58 | Potrzeby sprzed wypisu przeniesiono bez zmian na późniejszy okres. | Zachowaj etap i chronologię. |
+| WN59 | Pięć tematów uznano za pięć wymogów prawnych. | Rozpoznaj jakościowy charakter badania. |
+| WN60 | W realnym zagrożeniu oczekuje się na rozmowę organizacyjną. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** opracuj modelową metrykę rozmowy obejmującą pytanie, źródło dokumentu, preferowaną formę wyjaśnienia, etap opieki i właściwy kontakt. Nie przypisuj rodzicowi potrzeb na podstawie domysłu; nie udzielaj instrukcji karmienia, leczenia ani pielęgnacji. H5P pozostaje powiązany.
+
 ## Interaktywne H5P
 
 Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty WN1–WN6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle pozostaje otwarta.
@@ -200,3 +215,5 @@ Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s b
 10. [Existing Tools for Improving Day-to-Day Communication With Parents in Neonatology: A Narrative Review](https://pubmed.ncbi.nlm.nih.gov/40758092/). Acta Paediatr. 2025;114(12):3086–3095. DOI: 10.1111/apa.70264. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Źródła EN odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie; niezależna recenzja kliniczna i próba importu pozostają otwarte.
+
+11. Berman L, Raval MV, Ottosen M i wsp. Parent Perspectives on Readiness for Discharge Home after Neonatal Intensive Care Unit Admission. J Pediatr. 2019;205:98–104.e4. [PMID 30291021](https://pubmed.ncbi.nlm.nih.gov/30291021/), DOI 10.1016/j.jpeds.2018.08.086. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja pediatryczna otwarta.
