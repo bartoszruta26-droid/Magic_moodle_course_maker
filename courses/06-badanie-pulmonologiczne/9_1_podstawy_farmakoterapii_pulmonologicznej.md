@@ -134,6 +134,21 @@ Vitacca i wsp. [6] opisali badanie pilotażowe 134 osób przyjmowanych na rehabi
 
 W dwóch fikcyjnych arkuszach przedstaw osobno punktację zrozumienia i status potwierdzonego wykonania abstrakcyjnego zadania organizacyjnego. Jeżeli istnieje tylko jeden wynik, drugi jest nieustalony. Porównaj zakres, moment pomiaru i sposób raportowania; nie wykonuj czynności związanych z lekami lub inhalatorami. H5P pozostaje powiązany.
 
+## 8.4. Pracownia G. Różne reguły punktacji i porównywalność wyników
+
+De Vos i wsp. [7] wykonali przegląd metod oceniania techniki inhalacji stosowanych w badaniach. Spośród 172 przesiewanych publikacji uwzględniono 77; w 59 stosowano punktację przyznającą punkt za każdy element listy ocenianej w danej pracy. Zawartość list, liczebność elementów i sposoby interpretacji wyniku różniły się. Jedynie cztery z 77 miar przeszły podstawowe etapy rozwoju skali opisane przez autorów. Nie oznacza to, że tylko cztery urządzenia lub cztery metody edukacji działają. Przegląd dotyczył metod oceny, a nie skuteczności konkretnej terapii. Nie reprodukujemy list ani nie instruujemy, jak stosować leki lub urządzenia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| FW19 | 172 publikacje uznano za 172 włączone badania. | Odróżnij etap przesiewu i włączenia. |
+| FW20 | 59/77 nazwano odsetkiem pacjentów z prawidłową techniką. | To udział publikacji z określoną metodą punktacji. |
+| FW21 | Identyczna punktacja z różnych list oznacza identyczne umiejętności. | Sprawdź konstrukcję, zakres i walidację miary. |
+| FW22 | Brak opisu walidacji uznano za dowód nieskuteczności leczenia. | To różne zagadnienia. |
+| FW23 | Wynik warsztatu ma zmieniać urządzenie pacjenta. | Decyzja kliniczna należy do właściwego zespołu. |
+| FW24 | Formularz opóźnia pomoc przy realnym ciężkim pogorszeniu. | Natychmiast wezwać 112/999. |
+
+59/77 ≈ 76,6% publikacji, nie osób. W fikcyjnym modelu porównaj arkusz oceny ogólnego zadania organizacyjnego z pięcioma elementami oraz arkusz z dziesięcioma. Same procenty nie ustalają porównywalności. H5P pozostaje powiązany.
+
 ## 9. Piśmiennictwo
 
 1. GINA. Global Strategy for Asthma Management and Prevention 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -145,5 +160,7 @@ W dwóch fikcyjnych arkuszach przedstaw osobno punktację zrozumienia i status p
 5. Khan R i wsp. DVD Versus Physiotherapist-Led Inhaler Education: A Randomised Controlled Trial. Ir Med J. 2018;111(2):694. [PMID 29952443](https://pubmed.ncbi.nlm.nih.gov/29952443/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji instruktażu.
 
 6. Vitacca M i wsp. Inhaler technique knowledge and skills before and after an educational program in obstructive respiratory disease patients: A real-life pilot study. Pulmonology. 2023;29(2):130–137. [PMID 33268032](https://pubmed.ncbi.nlm.nih.gov/33268032/), doi:10.1016/j.pulmoe.2020.04.010. EN, abstrakt odczytano 30.12.2026; bez reprodukcji kwestionariusza i instruktażu.
+
+7. De Vos R i wsp. A systematic review of methods of scoring inhaler technique. Respir Med. 2023;219:107430. [PMID 37890639](https://pubmed.ncbi.nlm.nih.gov/37890639/), doi:10.1016/j.rmed.2023.107430. EN, abstrakt odczytano 30.12.2026.
 
 Dostęp 24, 29 i 30.12.2026. Wymagana recenzja kliniczna, sprawdzenie instrukcji konkretnych urządzeń oraz próba importu Moodle.
