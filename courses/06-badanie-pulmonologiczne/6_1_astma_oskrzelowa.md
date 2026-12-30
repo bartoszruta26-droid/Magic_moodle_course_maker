@@ -92,6 +92,21 @@ W modelowym zestawie 20 rekordów 13 ma dodatnią kategorię A, 10 kategorię B,
 
 [H5P: cztery pola opisu astmy](h5p/06_01_cztery_pola_opisu_astmy.h5p) — cztery klikalne pola, wybór etapów i autorska animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: AS1–AS6. Pakiet content-only do pilotażu i testów dostępności.
 
+### 7.2. Pracownia porównania ocen: zgodność, korelacja i okres odniesienia
+
+Fuhlbrigge i wsp. [6] przeanalizowali dane ankietowe 1288 osób w Stanach Zjednoczonych. Porównano między innymi postrzeganie kontroli astmy przez lekarzy i pacjentów w poprzednich czterech tygodniach (ważona κ = 0,4951) oraz związek ogólnej oceny lekarza z wynikiem ACT (ρ Spearmana = 0,5450). Są to odmienne statystyki. Korelacja rang nie jest miarą identyczności kategorii, a współczynnik κ uwzględnia zgodność odniesioną do modelu zgodności przypadkowej. W badaniu jedynie 21,8% osób deklarujących dobrą kontrolę spełniało zastosowane w projekcie kryteria objawowe GINA. Mianownikiem jest podgrupa z określoną samooceną, nie wszyscy 1288 uczestnicy. Wynik nie dowodzi świadomego zniekształcenia informacji przez pacjenta i nie ustala aktualnego leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AS7 | Współczynnik κ nazwano odsetkiem identycznych odpowiedzi. | To odrębna miara zgodności. |
+| AS8 | ρ = 0,5450 uznano za 54,5% prawidłowych rozpoznań. | Korelacja nie mierzy trafności rozpoznania. |
+| AS9 | Wynik podgrupy przypisano całej próbie. | Zachowaj prawidłowy mianownik. |
+| AS10 | Dane z wcześniejszych lat nazwano aktualną walidacją GINA 2026. | Zachowaj okres ankiety i wersję kryteriów. |
+| AS11 | Niezgodność uznano za podstawę samodzielnej zmiany leczenia. | Wymagana odpowiednia ocena przez uprawniony zespół. |
+| AS12 | Aktualne ciężkie pogorszenie ma czekać na uzupełnienie danych. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+Ułóż fikcyjną metrykę dwóch opisów: źródło oceny, okres, zastosowane narzędzie, skala i ograniczenia. Nie kopiujemy kwestionariusza ACT, nie przeprowadzamy diagnostyki ani nie wyliczamy indywidualnych decyzji. Zachowujemy istniejący H5P.
+
 ## 8. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026, Box 1-2, rozdziały 1, 7 i 9. https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -100,5 +115,7 @@ W modelowym zestawie 20 rekordów 13 ma dodatnią kategorię A, 10 kategorię B,
 4. Global Initiative for Asthma. Summary guide for asthma management and prevention. 2026. https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf
 
 5. Factors Associated with Physician-Patient Discordance in the Perception of Asthma Control. [PMID 31100555](https://pubmed.ncbi.nlm.nih.gov/31100555/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariusza.
+
+6. Fuhlbrigge A i wsp. Physician-Patient Concordance in the Assessment of Asthma Control. J Allergy Clin Immunol Pract. 2021;9(8):3080–3088.e1. [PMID 33872813](https://pubmed.ncbi.nlm.nih.gov/33872813/), doi:10.1016/j.jaip.2021.03.056. EN, abstrakt odczytano 30.12.2026.
 
 Źródła sprawdzono 24 i 30.12.2026. Materiał do recenzji klinicznej i próby importu Moodle; nie wykonano żadnych rzeczywistych badań.
