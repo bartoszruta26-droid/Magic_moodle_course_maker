@@ -55,10 +55,31 @@ Fikcyjna karta zawiera zdanie „uczucie napięcia w okolicy X”. Wersja popraw
 
 [H5P: cztery pola opisu powięzi](modul-06/06-04/powiezi.h5p) — cztery klikalne pola, wybór etapów i autorska animacja GIF, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: PW1–PW6. Pakiet content-only wymaga testu importu, dostępności i bibliotek Moodle. Oceniane są źródło, precyzja pojęć, rachunek, neutralność oraz granice wnioskowania. Nie ocenia się zdrowia lub sprawności uczestnika.
 
+## 8. Pracownia D: skala obserwacji i różnice regionalne
+
+W badaniu *In Vivo Analysis of the Superficial and Deep Fascia* [4] analizowano 730 obrazów ultrasonograficznych pochodzących od 10 ochotników, z 73 punktów w 11 okolicach ciała. Autorzy przedstawili zróżnicowanie cech warstw powierzchownych, głębokich i skóry właściwej pomiędzy okolicami. Liczba obrazów nie jest liczbą niezależnych osób; pomiary z jednego ciała mogą być powiązane. Dane z tej niewielkiej grupy nie stanowią uniwersalnych norm dla pacjentów reumatologicznych, a różnica pomiędzy okolicami nie dowodzi choroby. W ćwiczeniu nie wykonujemy obrazowania, nie wskazujemy miejsc pomiaru u uczestników i nie interpretujemy obrazów pacjentów.
+
+### Porównanie jednostek obserwacji
+
+Przygotuj trzy metryki tego samego artykułu: osobową (10 uczestników), obrazową (730 obrazów) i regionalną (11 okolic). Zapisz, którą jednostkę opisuje dany licznik; nie zamieniaj ich miejscami. Prosty iloraz 730/10 daje średnio 73 obrazy na osobę, ale sam iloraz nie informuje o zależnościach statystycznych ani reprezentatywności próby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PW7 | Stwierdzono, że badano 730 osób. | To liczba obrazów, uczestników było 10. |
+| PW8 | Właściwość jednej warstwy przypisano innej. | Odtworzyć zakres obserwacji i nazewnictwo. |
+| PW9 | Różnicę regionalną uznano za patologię. | Badanie opisuje zmienność cech; nie rozpoznaje choroby przez samą różnicę. |
+| PW10 | Powtórzone obrazy uznano za niezależne osoby. | Wskazać powiązanie obserwacji z uczestnikiem. |
+| PW11 | Wartość średnią przyjęto za zakres referencyjny. | Średnia i norma kliniczna nie są tożsame. |
+| PW12 | Z opisu anatomii wywnioskowano skuteczność konkretnego zabiegu. | Wymagane odrębne dowody kliniczne. |
+
+Kursant wskazuje jedno uzasadnione zdanie o badaniu oraz jedno przekraczające jego zakres. H5P pozostaje powiązany; recenzja anatomii i statystyki nadal konieczna.
+
 ## Źródła
 
 1. Adstrum S i wsp. Defining the fascial system. J Bodyw Mov Ther. 2017;21(1):173–177. [PMID 28167173](https://pubmed.ncbi.nlm.nih.gov/28167173/), doi:10.1016/j.jbmt.2016.11.003.
 2. Stecco C i wsp. Towards a comprehensive definition of the human fascial system. J Anat. 2025;246(6):1084–1098. [PMID 39814456](https://pubmed.ncbi.nlm.nih.gov/39814456/), doi:10.1111/joa.14212.
 3. Sharkey J. Fascia Is Not a System: A Critical Appraisal of Terminological Drift in Anatomical Literature. Clin Anat. 2026. [PMID 42458875](https://pubmed.ncbi.nlm.nih.gov/42458875/), doi:10.1002/ca.70175.
+
+4. In Vivo Analysis of the Superficial and Deep Fascia. [PMID 35994352](https://pubmed.ncbi.nlm.nih.gov/35994352/). Abstrakt EN, odczyt 30.12.2026.
 
 Abstrakty EN odczytano 30.12.2026; odsyłacze bez reprodukcji rycin. Recenzja anatomiczna i kliniczna otwarta.
