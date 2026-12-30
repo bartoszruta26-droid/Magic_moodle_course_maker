@@ -164,6 +164,21 @@ Zespół przygotowuje fikcyjną ulotkę dla osób zainteresowanych wsparciem dus
 W parach oznaczcie numer KKK dla każdego poprawionego zdania i wzajemnie sprawdźcie zakres twierdzenia. Następnie przygotujcie wersję przystępną dla czytelnika, który nie zna słownictwa sakramentalnego: bez presji, oceniania konkretnej osoby i obietnic zdrowotnych. Wynikiem ćwiczenia jest poprawiony tekst, nie ocena osobistej religijności.
 
 
+## 12. Pracownia L. Wspólnota i odpowiednio dobrane wsparcie
+
+KKK 1516–1517 [11] ujmuje odpowiedzialność duszpasterzy za wyjaśnianie znaczenia sakramentu oraz rolę wspólnoty w modlitwie i braterskiej trosce o osoby chore. Namaszczenie ma charakter liturgiczny i wspólnotowy również wtedy, gdy dotyczy jednej osoby. Nie należy utożsamiać tego wymiaru z obowiązkiem publicznego ujawniania choroby, obecnością wszystkich bliskich czy wyrażaniem zgody pod wpływem presji. Pomoc duszpasterska oraz codzienne wsparcie mogą zachować odrębne zadania i granice. Zajęcia dotyczą treści nauczania Kościoła i komunikacji, nie przygotowywania konkretnych osób do obrzędu.
+
+| Karta | Zdanie do korekty | Uzasadniona poprawka |
+|---|---|---|
+| NU49 | Wymiar wspólnotowy wymaga publicznego ogłaszania choroby. | Szanuj prywatność osoby; wspólnotowość nie oznacza publiczności. |
+| NU50 | Wspólnota może narzucać formę pomocy. | Rozróżnij troskę i uzgodniony zakres. |
+| NU51 | Pomoc świeckiej osoby przedstawiono jako posługę sakramentalną. | Odróżnij role i kompetencje. |
+| NU52 | Osoba odmawia rozmowy, więc pominięto jej pozostałe potrzeby. | Szanuj decyzję, nie odmawiaj zwykłej troski. |
+| NU53 | Wynik wsparcia uznano za miarę religijności. | Nie oceniaj stanu duchowego na podstawie zachowania. |
+| NU54 | W realnym zagrożeniu oczekuje się na przybycie duszpasterza. | Natychmiast wezwać odpowiednią pomoc 112/999. |
+
+**Warsztat:** przygotuj dwa fikcyjne opisy: życzenie rozmowy o duchowości i życzenie zachowania prywatności. Dla każdego oddziel prośbę osoby, dostępne wsparcie i kompetencje właściwych osób. Nie wykonujemy obrzędów, nie oceniamy wiary ani zdrowia. Dotychczasowy H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1520–1523. [The Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN.
@@ -183,3 +198,5 @@ W parach oznaczcie numer KKK dla każdego poprawionego zdania i wzajemnie sprawd
 9. Kodeks Prawa Kanonicznego, kan. 1001. [Tekst łaciński](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIV_la.html) · [ES, kan. 999–1002](https://www.vatican.va/archive/cod-iuris-canonici/esp/documents/cic_libro4_cann999-1002_sp.html). Odczyt 30.12.2026. Parafraza i karty autorskie; recenzja kanoniczna i pastoralna pozostaje otwarta.
 
 10. KKK 1527–1532. [In Brief](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html), odczyt 30.12.2026. Parafraza i autorskie przykłady, bez reprodukcji dokumentu; niezależna recenzja otwarta.
+
+11. KKK 1516–1517. [Kto przyjmuje i kto udziela sakramentu, 1516](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html) · [Wymiar wspólnotowy, 1517](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html), EN, odczyt 30.12.2026. Parafraza autorska; recenzja teologiczna i pastoralna pozostaje otwarta.
