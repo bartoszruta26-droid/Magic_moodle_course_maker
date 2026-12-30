@@ -124,6 +124,9 @@
 
 ### 2.8. Wywiad rodzinny (FH)
 
+- [Rozdział](modul-02/02-08/rozdzial.md) · [Praktyka](modul-02/02-08/praktyka.md) · [H5P](modul-02/02-08/fh.h5p)
+
+
 - Choroby genetyczne i dziedziczne
 - Choroby występujące u bliskich krewnych
 
