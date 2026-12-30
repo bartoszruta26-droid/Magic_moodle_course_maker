@@ -121,6 +121,21 @@ El Didi i wsp. [6] uwzględnili dziewięć badań dotyczących właściwości CA
 
 **Ćwiczenie:** w modelowych kartach wpisz osobno wersję, zakres wieku, źródło odpowiedzi i status. Porównaj szerokości podanych przedziałów: 0,04 i 0,35. Nie są to miary ryzyka zdrowotnego. H5P pozostaje powiązany.
 
+## 10. Stacja H — tworzenie narzędzia a późniejsza ocena pomiarowa
+
+Portugalskie opracowanie Nogueira-Silva i wsp. [7] opisuje proces projektowania CARAT. W formalnym uzgadnianiu treści uczestniczyło 111 ekspertów i 60 pacjentów; na końcowym spotkaniu pracowało 25 lekarzy, a jakościowa ocena wykonalności obejmowała 31 pacjentów. Celem poszczególnych etapów było rozpoznanie ważnych zagadnień, uzgodnienie treści i jej zrozumiałości. Projektowanie pytań nie zastępuje późniejszego badania rzetelności, trafności i zdolności wykrywania zmian. Nie dodajemy automatycznie liczebności etapów jako liczby unikatowych osób, gdy nie ustalono ich wzajemnych relacji. W pracowni nie reprodukujemy instrumentu ani jego punktacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KW37 | Etap ekspercki nazwano badaniem skuteczności terapii. | Rozpoznaj cel projektu. |
+| KW38 | Liczebności etapów zsumowano bez kontroli nakładania. | Ustal jednostkę i możliwe przecięcie. |
+| KW39 | Uzgodnienie pytania nazwano potwierdzeniem powtarzalności. | Rozdziel właściwości. |
+| KW40 | Zrozumiałość formularza uznano za dowód rozpoznania choroby. | Oddziel trafność treści od diagnozy. |
+| KW41 | Ustalenie własnej punktacji nazwano oryginalnym instrumentem. | Zachowaj identyfikację wersji. |
+| KW42 | Oczekiwanie na wypełnienie ankiety opóźnia pomoc. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** ułóż fikcyjną ścieżkę projektowania narzędzia edukacyjnego: określenie domeny, konsultacje treści, sprawdzenie zrozumiałości, odrębna walidacja. Wskaż oczekiwane dowody dla każdego etapu i granice jego interpretacji. Nie przeprowadzaj ankiet na uczestnikach ani nie oceniaj stanu zdrowia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Psychometric validation of the rhinitis control assessment test: a brief patient-completed instrument for evaluating rhinitis symptom control. [PMID 20306814](https://pubmed.ncbi.nlm.nih.gov/20306814/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne. Recenzja kliniczna otwarta.
@@ -134,3 +149,5 @@ El Didi i wsp. [6] uwzględnili dziewięć badań dotyczących właściwości CA
 5. Vieira RJ, Sousa-Pinto B, Cardoso-Fernandes A i wsp. [Control of Allergic Rhinitis and Asthma Test: A systematic review of measurement properties and COSMIN analysis](https://pubmed.ncbi.nlm.nih.gov/36178185/). Clin Transl Allergy. 2022;12(9):e12194. DOI: 10.1002/clt2.12194. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja otwarta.
 
 6. El Didi HS, Pereira AM, Jácome C i wsp. [Control of Allergic Rhinitis and Asthma Test for Children (CARATkids): A systematic review and meta-analysis of its measurement properties](https://pubmed.ncbi.nlm.nih.gov/40898383/). Pediatr Allergy Immunol. 2025;36(9):e70191. DOI: 10.1111/pai.70191. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+7. Nogueira-Silva L, Martins SV, Cruz-Correia R i wsp. Control of allergic rhinitis and asthma test—a formal approach to the development of a measuring tool. Respir Res. 2009;10:52. [PMID 19534774](https://pubmed.ncbi.nlm.nih.gov/19534774/), DOI 10.1186/1465-9921-10-52. EN/Portugalia, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja otwarta.
