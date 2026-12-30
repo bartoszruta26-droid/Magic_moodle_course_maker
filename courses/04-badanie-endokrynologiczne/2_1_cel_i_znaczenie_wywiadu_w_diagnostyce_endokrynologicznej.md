@@ -827,6 +827,21 @@ W parze rozdzielcie karty na trzy kolumny: co zgłoszono, co potwierdza dokument
 
 [H5P: cztery pola uzgadniania listy](h5p/02_01_cztery_pola_listy_lekow.h5p) — klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela i opis powyżej. Pakiet content-only wymaga bibliotek z manifestu; import i renderowanie w Moodle pozostają otwarte. Materiał do recenzji klinicznej.
 
+### 21A.1. Pracownia porównania list: liczba rozbieżności a liczba osób
+
+Bülow i wsp. porównali duński elektroniczny rejestr leków z listą uzgodnioną przez farmaceutów podczas przyjęcia do szpitala. Wśród 412 osób odnotowano 1004 różnice; 101 osób nie miało rozbieżności. Oznacza to, że 311 osób miało przynajmniej jedną różnicę w tym badaniu. Średnia 2,4 różnicy na osobę nie jest odsetkiem osób ani miarą ryzyka powikłań. Wynik dotyczący konkretnego rejestru nie pozwala szacować częstości tych zdarzeń w Polsce lub w poradni endokrynologicznej.
+
+| Karta | Modelowy materiał | Oczekiwana korekta |
+|---|---|---|
+| U7 | 1004 różnice opisano jako 1004 pacjentów. | Jednostki zdarzeń i osób są odrębne. |
+| U8 | 101 spośród 412 osób bez różnic. | 311/412 ≈ 75,5% z co najmniej jedną różnicą. |
+| U9 | Średnią 2,4 przypisano każdej indywidualnej osobie. | Rozkład nie jest jednakowy; średnia nie opisuje jednostki. |
+| U10 | Brak wpisu w rejestrze oznacza, że preparat nigdy nie był używany. | Status niepotwierdzony; potrzebna weryfikacja przez właściwy zespół. |
+| U11 | Każdą różnicę nazwano działaniem niepożądanym. | Rozbieżność dokumentacyjna nie jest dowodem szkody. |
+| U12 | Wynik w Danii przeniesiono na wszystkie poradnie w Polsce. | Wymaga odrębnych danych, populacji i definicji. |
+
+**Ćwiczenie redakcyjne.** Przygotuj wyłącznie fikcyjne listy z oznaczeniami A–D oraz datami zamiast rzeczywistych nazw produktów. Zaznacz różnice i rozdziel je na wpisy niezgodne, brakujące informacje oraz pozycje zgodne; pozostaw decyzję o interpretacji właściwemu specjaliście. Druga osoba sprawdza rachunek i zgodność dat, nie rozstrzyga o stosowaniu preparatów. Oceniaj jakość dokumentacji na podstawie poprawności źródła, oznaczenia niewiadomej i ścieżki wyjaśnienia. Pracownia nie służy do ustalania leczenia.
+
 ## 22. Literatura i źródła do dalszej nauki
 
 1. Bickley LS. *Bates' Guide to Physical Examination and History Taking*. Wolters Kluwer. Aktualne wydanie.
@@ -849,6 +864,8 @@ W parze rozdzielcie karty na trzy kolumny: co zgłoszono, co potwierdza dokument
 18. European Society of Paediatric Endocrinology. Materiały dotyczące endokrynologii dziecięcej. https://www.eurospe.org/
 
 19. NICE. Medicines optimisation. NG5, §1.3. [Recommendations](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations#medicines-reconciliation), EN, odczyt 26.12.2026.
+
+20. Bülow C i wsp. Discrepancies Between the Medication List in Electronic Prescribing Systems and Patients' Actual Use of Medicines. Sr Care Pharm. 2019;34(5):317–324. [PubMed PMID 31054590](https://pubmed.ncbi.nlm.nih.gov/31054590/), EN, abstrakt zweryfikowano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji.
 
 **Uwaga bibliograficzna:** przed formalnym wykorzystaniem materiału w programie szkoleniowym należy sprawdzić aktualne wydania podręczników, daty aktualizacji wytycznych i zgodność z polskimi przepisami. Wytyczne dotyczące stanów nagłych powinny być stosowane w wersji aktualnej i zgodnej z lokalnymi procedurami.
 
