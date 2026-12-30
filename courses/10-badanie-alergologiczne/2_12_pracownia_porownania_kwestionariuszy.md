@@ -1,0 +1,51 @@
+# 2.12 — Pracownia porównania kwestionariuszy alergologicznych
+
+[Oryginalny rozdział 2.12 (main)](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/bd1619f4a7e08f7d06c058c9730d487098c59ed6/courses/10-badanie-alergologiczne/2_12_kwestionariusze.md) pozostaje zachowany. Materiał dodatkowy do niezależnego przeglądu alergologicznego i metodologicznego. Ćwiczenia dotyczą wyłącznie fikcyjnej dokumentacji, nie badań osób ani wyboru terapii. Cel rozbudowy 2500–3500 słów.
+
+## 1. Cel narzędzia i właściwości pomiarowe
+
+Kwestionariusz opisujący kontrolę objawów alergicznego nieżytu nosa nie jest tożsamy z narzędziem mierzącym jakość życia, doświadczenie osoby podczas stosowania leczenia ani testem diagnostycznym. Sam fakt posiadania liczbowego wyniku nie pozwala interpretować go bez znajomości zakresu, instrukcji, wersji i populacji, dla której uzyskano dowody walidacyjne. Odpowiedź nieobecna nie oznacza braku objawu. Nie modyfikuj zasad punktowania instrumentu, a niejasność zaznacz w metryce.
+
+W badaniu projektu RCAT [1] 410 osób z alergicznym nieżytem nosa wypełniało rozwojową wersję narzędzia oraz inną miarę objawów. Wyniki porównywano również z oceną lekarską. Autorzy opisali trafność zbieżną wyniku skróconej wersji względem odrębnej miary, przy korelacji przekraczającej 0,70. Korelacja nie oznacza idealnej zamienności skal, a wyniku grupowego nie stosujemy jako samodzielnego rozpoznania. Nie reprodukujemy treści instrumentu ani jego klucza.
+
+## 2. Stacja A — metryka kwestionariusza
+
+| Pole | Modelowy zapis | Co pomaga sprawdzić |
+|---|---|---|
+| Cel | Ocena określonej domeny | Czy nie przypisano innego celu |
+| Wersja | Oznaczenie języka i edycji | Czy wersje są porównywalne |
+| Okres | Ustalony zakres retrospekcji | Czy obserwacje odnoszą się do tego samego czasu |
+| Status | Odpowiedź, niepełna odpowiedź, brak | Czy nie dopisano wyniku domysłem |
+
+```mermaid
+flowchart TD
+ A[Kwestionariusz] --> B[Cel i wersja]
+ B --> C[Okres odpowiedzi]
+ C --> D[Status kompletnosci]
+ D --> E[Metryka porownania]
+```
+
+Alternatywa tekstowa: ustal cel i wersję, okres, status oraz ograniczenie porównania. To obieg informacji edukacyjnej, nie algorytm decyzji klinicznych.
+
+## 3. Stacja B — sześć kart korekty
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| KW1 | 410 uczestników opisano jako 410 wersji kwestionariusza. | Zachowaj jednostkę analizy. |
+| KW2 | Wynik korelacji 0,70 nazwano 70% trafnych diagnoz. | Oddziel miarę zależności od trafności. |
+| KW3 | Tłumaczenie bez walidacji uznano za równoważne. | Oznacz wersję i zakres dowodów. |
+| KW4 | Brak odpowiedzi przeliczono na brak objawu. | Zachowaj niewiadomą. |
+| KW5 | Kwestionariusz kontroli uznano za potwierdzenie rozpoznania. | Rozdziel cele pomiarowe. |
+| KW6 | W sytuacji faktycznego zagrożenia oczekuje się na ankietę. | Natychmiast wezwać 112/999. |
+
+## 4. Pracownia rachunkowa i informacja zwrotna
+
+W zestawie 20 całkowicie fikcyjnych kart 16 zawiera jednoznaczne oznaczenie wersji instrumentu, 13 podaje okres, 11 oba. Oba: 55%; tylko wersja: pięć; tylko okres: dwie; żadne: dwie. Liczby opisują kompletność metryki, a nie nasilenie objawów. Wskaż informacje, które należy wyjaśnić. Nie przeliczaj brakujących odpowiedzi, jeżeli nie ustalono zasad instrumentu.
+
+Napisz trzyzdaniowe modelowe przekazanie: jaki rodzaj informacji otrzymano, czego nie ustalono i kto może to wyjaśnić. Ocena (0–2 punkty za pole): cel, wersja, okres i status. Brak krytycznego opóźniania pomocy jest warunkiem ćwiczenia. Nie proś o prywatne doświadczenia uczestników i nie stosuj rzeczywistych kwestionariuszy.
+
+[H5P — cztery pola opisu kwestionariusza](h5p/02_12_cztery_pola_opisu_kwestionariusza.h5p): cztery klikalne punkty, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty KW1–KW6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle nie została wykonana.
+
+## Źródła
+
+1. Psychometric validation of the rhinitis control assessment test: a brief patient-completed instrument for evaluating rhinitis symptom control. [PMID 20306814](https://pubmed.ncbi.nlm.nih.gov/20306814/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne. Recenzja kliniczna otwarta.
