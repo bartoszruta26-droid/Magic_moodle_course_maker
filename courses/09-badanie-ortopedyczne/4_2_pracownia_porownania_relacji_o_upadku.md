@@ -66,6 +66,21 @@ Zieschang i wsp. [3] porównali siedem sposobów rejestrowania upadków w prospe
 
 **Ćwiczenie:** w całkowicie fikcyjnych rejestrach znajduje się osiem i sześć zdarzeń; trzy pary wpisów potwierdzono jako powtórzenia. Łącznie 11 unikatowych zdarzeń w obu źródłach, nie 14. Nie odtwarzaj urazu ani nie badaj uczestników. H5P pozostaje powiązany.
 
+## Pracownia E — wykonalność rejestracji a pokrycie zdarzeń
+
+Adamczewska i wsp. [4] badali przez sześć miesięcy 83 pary złożone z osoby żyjącej z otępieniem w środowisku domowym oraz nieformalnego opiekuna. Porównywano kalendarze i wywiady z różnymi odstępami czasowymi. Najwyższa wykonalność dotyczyła cotygodniowych rozmów telefonicznych (84%), natomiast największe pokrycie względem złożonego rejestru uzyskano przy połączeniu tych rozmów z kalendarzami (96%). Nie są to dwa pomiary tej samej właściwości, nie można ich odejmować jako miary poprawy stanu zdrowia. Rejestr łączny nie jest nieomylnym standardem. Nie obciążamy osoby odpowiedzialnością za niekompletność danych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| A19 | 83 pary opisano jako 83 osoby łącznie. | Zachowaj strukturę uczestników. |
+| A20 | Wykonalność nazwano pokryciem zdarzeń. | Rozróżnij mianowniki. |
+| A21 | 96% nazwano odsetkiem osób bez upadków. | To nie miara zdrowia. |
+| A22 | Brak wpisu uznano za świadome ukrywanie. | Zachowaj neutralność. |
+| A23 | Relację opiekuna automatycznie uznano za bezbłędną. | Zapisz źródło i ograniczenie. |
+| A24 | W rzeczywistym zagrożeniu oczekuje się na wywiad. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w fikcyjnych rejestrach 17/20 planowanych kart zwrócono; złożony rejestr zawiera 15 unikatowych zdarzeń, z których 12 odnotowano jedną metodą. Wyniki to 85% kompletności zwrotów i 80% pokrycia. Nie są miarą wystąpienia obrażenia. Nie odtwarzaj upadku ani nie badaj uczestników. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Mackenzie L, Byles J, D'Este C. Validation of self-reported fall events in intervention studies. Clin Rehabil. 2006;20(4):331–339. [PMID 16719031](https://pubmed.ncbi.nlm.nih.gov/16719031/), DOI 10.1191/0269215506cr947oa. EN, abstrakt sprawdzony 30.12.2026. Parafraza autorska; dane ćwiczenia fikcyjne.
@@ -73,5 +88,7 @@ Zieschang i wsp. [3] porównali siedem sposobów rejestrowania upadków w prospe
 2. Stark SL, Silianoff TJ, Kim HL, Conte JW, Morris JC. Tailored Calendar Journals to Ascertain Falls Among Older Adults. OTJR. 2015;35(1):53–59. [PMID 25866488](https://pubmed.ncbi.nlm.nih.gov/25866488/), DOI 10.1177/1539449214561764. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne.
 
 3. Zieschang T, Schwenk M, Becker C, Oster P, Hauer K. Feasibility and accuracy of fall reports in persons with dementia: a prospective observational study. Int Psychogeriatr. 2012;24(4):587–598. [PMID 22142666](https://pubmed.ncbi.nlm.nih.gov/22142666/), DOI 10.1017/S1041610211002122. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+4. Adamczewska N, Vassallo M, Thomas PW i wsp. Feasibility and Accuracy of Different Methods for Collecting Data on Falls Among Older People With Dementia. Alzheimer Dis Assoc Disord. 2020;34(4):362–365. [PMID 31789633](https://pubmed.ncbi.nlm.nih.gov/31789633/), DOI 10.1097/WAD.0000000000000364. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Cel rozbudowy 2500–3500 słów dla pracowni; niezależna recenzja ortopedyczna i Moodle otwarte.
