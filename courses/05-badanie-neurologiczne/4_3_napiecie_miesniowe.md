@@ -1075,3 +1075,20 @@ Materiał wyłącznie do analizy przygotowanych kart, bez wykonywania prób na u
 2. **Audyt funkcji i braków:** karty C, D i F należy przepisać w trzech kolumnach: wynik pomiaru, funkcja opisana przez osobę, ograniczenia wnioskowania. Nie wolno dopisywać wyników ani rekomendacji terapii.
 
 [Interaktywna infografika H5P: porównywalność napięcia](h5p/04_03_porownywalnosc_napiecia.h5p) — cztery hotspoty, porównanie obrazów, autorski GIF oraz trzy zadania z odpowiedziami. Alternatywa tekstowa: sześć kart i dwie stacje powyżej. Pakiet wymaga testu renderowania Moodle i recenzji klinicznej.
+
+## 30. Warsztat: powtarzalność oceny napięcia a lokalizacja i obserwator
+
+W badaniu 30 osób po udarze [29] oceniano rzetelność wyników zmodyfikowanej skali Ashwortha dla 13 grup mięśniowych. Współczynniki kappa ważonej w ocenach tego samego obserwatora obejmowały zakres 0,71–0,94 dla kończyny górnej, a w porównaniach różnych obserwatorów 0,25–0,66. Dla kończyny dolnej analogiczne zakresy wynosiły 0,55–0,97 i 0,41–0,54. Są to miary rzetelności w opisanym projekcie, nie odsetki prawidłowych rozpoznań. Sam fakt użycia tej samej skali nie zapewnia jednakowej porównywalności dla każdej grupy mięśniowej i każdego oceniającego. Rzetelność pomiaru różni się od trafności konstruktu oraz od zdolności rozpoznawania zmiany funkcji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| NT1 | 13 grup mięśniowych nazwano 13 uczestnikami. | Rozdziel jednostki. |
+| NT2 | Zakres współczynników nazwano jednym przedziałem ufności. | Zachowaj znaczenie zakresu wyników. |
+| NT3 | Ocenę tego samego obserwatora utożsamiono z ocenami różnych osób. | Odróżnij powtarzalność i zgodność międzyoceniających. |
+| NT4 | Rzetelność jednej grupy przeniesiono na wszystkie kończyny. | Zachowaj lokalizację. |
+| NT5 | Zgodność kategorii nazwano dowodem poprawy funkcji. | Oddziel miary. |
+| NT6 | Z powodu braku wyniku wpisano kategorię zerową. | Zachowaj status nieoceniony. |
+
+**Ćwiczenie:** w 12 fikcyjnych parach dokumentów osiem ma zgodną kategorię, dwie rozbieżną, w dwóch brak jednej oceny. Surowa zgodność wśród kompletnych par to 80%; nie jest to współczynnik kappa ani diagnoza. Sporządź metrykę wersji, grupy mięśniowej, obserwatora i ograniczenia. Nie wykonujemy prób biernych ani jakichkolwiek badań osób. H5P z §29 pozostaje powiązany.
+
+29. [Reliability of the Modified Ashworth Scale After Stroke for 13 Muscle Groups](https://pubmed.ncbi.nlm.nih.gov/37121531/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja neurologiczna, fizjoterapeutyczna i Moodle otwarte.
