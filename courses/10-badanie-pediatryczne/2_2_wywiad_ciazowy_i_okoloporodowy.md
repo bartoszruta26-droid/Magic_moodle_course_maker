@@ -49,11 +49,31 @@ W 16 syntetycznych kartach 12 zawiera jednostkę masy, 11 źródło wieku ciąż
 
 ### Samoocena
 
-Po dwa punkty za poprawne źródło, chronologię, jednostkę, niepewność i ochronę prywatności. Nie ocenia się zdrowia uczestników ani dzieci. Wersja tekstowa stanowi podstawę pod kolejne interaktywne H5P; pakiet nie został jeszcze utworzony.
+Po dwa punkty za poprawne źródło, chronologię, jednostkę, niepewność i ochronę prywatności. Nie ocenia się zdrowia uczestników ani dzieci. Wersja tekstowa jest równoważną alternatywą dla interaktywnego H5P.
+
+### Stacja D. Porównanie relacji z dokumentem w odrębnych próbach
+
+Petersen, Mitchell i Van Bennekom [3] badali zgodność informacji o wieku ciążowym i masie urodzeniowej z dokumentacją. Próby walidacyjne obejmowały odpowiednio 3122 i 4760 kobiet. Wywiady prowadzone były przez przeszkolony personel w ciągu pół roku od porodu. Autorzy opisali wysokie wartości predykcyjne porównywanych kategorii w tym projekcie. Wynik nie dowodzi, że każda wartość zapamiętana po wielu latach jest identyczna z zapisem ani że dokument jest zawsze wolny od błędów. To również nie jest test aktualnego rozwoju dziecka.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WC7 | 3122 i 4760 dodano do siebie jako liczbę różnych kobiet. | Próby mogą się nakładać; nie znamy liczby unikatowych osób z samego zestawienia. |
+| WC8 | Zgodność kategorii nazwano identycznością wszystkich gramów. | Rozróżnij kategorię i wartość ilościową. |
+| WC9 | Wywiad w ciągu pół roku uogólniono na wszystkie okresy pamięci. | Zachowaj kontekst badania. |
+| WC10 | Dokument uznano za nieomylny z samej nazwy. | To odniesienie projektu, nie absolutna gwarancja. |
+| WC11 | Wiek ciążowy i masę zapisano w jednym polu. | Rozdziel miary i jednostki. |
+| WC12 | Dane uznano za indywidualną prognozę rozwoju. | Wniosek przekracza zakres badania. |
+
+W dwóch fikcyjnych zestawach po 20 kart odpowiednio 18 zawiera zgodność kategorii, 12 identyczność wartości. Otrzymujemy 90% i 60%; różnica 30 punktów procentowych nie stanowi miary trafności klinicznej. Omów, których danych brakuje do uzasadnionego porównania. 
+
+[H5P: cztery pola wywiadu okołoporodowego](h5p/02_02_cztery_pola_wywiadu_okoloporodowego.h5p) — cztery hotspoty, cztery ręcznie wybierane etapy infografiki, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) i trzy pytania decyzyjne z indywidualnymi objaśnieniami. Alternatywa tekstowa: WC1–WC12 i stacje powyżej. Pakiet content-only; weryfikacja bibliotek, importu, renderowania oraz dostępności w Moodle pozostaje otwarta.
+
 
 ## Źródła
 
 1. WHO. [Preterm and low birth weight](https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/preterm-and-low-birth-weight), EN, odczyt 30.12.2026.
 2. Seidman DS i wsp. Accuracy of mothers' recall of birthweight and gestational age. Br J Obstet Gynaecol. 1987;94(8):731–735. [PMID 3663531](https://pubmed.ncbi.nlm.nih.gov/3663531/), doi:10.1111/j.1471-0528.1987.tb03717.x. EN, abstrakt odczytano 30.12.2026.
+
+3. Petersen JM, Mitchell AA, Van Bennekom C. Validity of maternal recall of gestational age and weight at birth: comparison of structured interview and medical records. Pharmacoepidemiol Drug Saf. 2019. [PMID 30488571](https://pubmed.ncbi.nlm.nih.gov/30488571/), doi:10.1002/pds.4699. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów.
