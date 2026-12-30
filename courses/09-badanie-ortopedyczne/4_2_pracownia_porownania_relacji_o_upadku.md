@@ -126,6 +126,21 @@ Kelsey i wsp. [7] analizowali 765 uczestników projektu MOBILIZE Boston, rejestr
 
 **Ćwiczenie:** wśród 1122 zdarzeń z dwiema wymienionymi kategoriami 598/1122 ≈ 53,3% ma kategorię wewnętrzną. Udział nie jest ryzykiem upadku w pomieszczeniu, ponieważ nie uwzględnia czasu przebywania w środowisku. Nie odtwarzaj upadku. H5P pozostaje powiązany.
 
+## Pracownia I — ukończenie obserwacji a odsetek osób ze zdarzeniem
+
+Antcliff i wsp. [8] włączyli 58 osób mieszkających samodzielnie w Canberze. W codziennym kontakcie drogą elektroniczną pytano o wystąpienie upadków, a po okresie obserwacji porównywano relacje bieżące z późniejszym wspomnieniem. Pełny dwunastomiesięczny okres ukończyło 55 osób; 38 z nich odnotowało co najmniej jeden upadek. Badanie opisuje wykonalność przyjętego sposobu zbierania danych w konkretnej grupie. Nie przesądza o tym, że ta sama forma kontaktu jest dostępna dla wszystkich ani że odnotowano każde zdarzenie. Liczba osób z co najmniej jednym upadkiem nie jest liczbą upadków.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| A43 | 58 osób nazwano liczbą osób z pełną obserwacją. | Rozdziel włączenie i ukończenie. |
+| A44 | 38 osób opisano jako 38 zdarzeń. | Zachowaj jednostkę. |
+| A45 | Brak odpowiedzi uznano za brak upadku. | Oznacz niewiadomą. |
+| A46 | Kontakty elektroniczne uznano za dostępne dla wszystkich. | Rozpoznaj ograniczenie dostępności. |
+| A47 | Rozbieżność późniejszej relacji nazwano wprowadzeniem w błąd. | Nie przypisuj intencji. |
+| A48 | W rzeczywistym zagrożeniu oczekuje się na odpowiedź ankietową. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** 55/58≈94,8% oznacza ukończenie obserwacji; 38/55≈69,1% osób z ukończoną obserwacją odnotowało zdarzenie. Nie wiadomo z tych wartości, ile było wszystkich upadków ani obrażeń. Przygotuj modelową metrykę źródła i czasu. Nie odtwarzaj upadku. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Mackenzie L, Byles J, D'Este C. Validation of self-reported fall events in intervention studies. Clin Rehabil. 2006;20(4):331–339. [PMID 16719031](https://pubmed.ncbi.nlm.nih.gov/16719031/), DOI 10.1191/0269215506cr947oa. EN, abstrakt sprawdzony 30.12.2026. Parafraza autorska; dane ćwiczenia fikcyjne.
@@ -141,5 +156,7 @@ Kelsey i wsp. [7] analizowali 765 uczestników projektu MOBILIZE Boston, rejestr
 6. Hannan MT, Gagnon MM, Aneja J i wsp. Optimizing the tracking of falls in studies of older participants: comparison of quarterly telephone recall with monthly falls calendars in the MOBILIZE Boston Study. Am J Epidemiol. 2010;171(9):1031–1036. [PMID 20360242](https://pubmed.ncbi.nlm.nih.gov/20360242/), DOI 10.1093/aje/kwq024. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 7. Kelsey JL, Berry SD, Procter-Gray E i wsp. [Indoor and outdoor falls in older adults are different: the maintenance of balance, independent living, intellect, and Zest in the Elderly of Boston Study](https://pubmed.ncbi.nlm.nih.gov/20831726/). J Am Geriatr Soc. 2010;58(11):2135–2141. DOI: 10.1111/j.1532-5415.2010.03062.x. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. Antcliff SR, Witchalls JB, Wallwork SB i wsp. [Daily surveillance of falls is feasible and reveals a high incidence of falls among older adults](https://pubmed.ncbi.nlm.nih.gov/35235242/). Australas J Ageing. 2022;41(2):e201–e205. DOI: 10.1111/ajag.13058. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Cel rozbudowy 2500–3500 słów dla pracowni; niezależna recenzja ortopedyczna i Moodle otwarte.
