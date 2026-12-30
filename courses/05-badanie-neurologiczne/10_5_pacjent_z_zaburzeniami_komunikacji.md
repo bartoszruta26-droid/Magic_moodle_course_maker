@@ -1427,6 +1427,22 @@ Student zapisuje cztery pola: potrzeba, kanał preferowany, wsparcie dostępne o
 
 ---
 
+## 29.1. Pracownia celów rozmowy i perspektywy obu rozmówców
+
+Rotherham i wsp. [30] przeprowadzili osiem grup fokusowych online z 20 osobami z afazją oraz 19 ich głównymi partnerami rozmowy. Łącznie 39 uczestników sformułowało 190 elementów dotyczących udanej rozmowy. Wyłoniono pięć obszarów, obejmujących między innymi współpracę, cierpliwość, znajomość rozmówcy, otoczenie i nastawienie. Są to jakościowo opracowane priorytety, stanowiące podstawę dalszych prac nad narzędziem zgłaszanych wyników. Nie są gotową skalą, wynikiem walidacji diagnostycznej ani podstawą do oceniania konkretnej osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KOM1 | 190 elementów nazwano 190 uczestnikami. | Rozdziel jednostki analizy i osoby. |
+| KOM2 | Pięć tematów uznano za pięć stopni afazji. | To kategorie jakościowe, nie skala ciężkości. |
+| KOM3 | Wypowiedź partnera przypisano osobie z afazją. | Zapisz rzeczywiste źródło. |
+| KOM4 | Wolniejszą wypowiedź nazwano dowodem niezrozumienia. | Nie zastępuj rzeczywistej informacji domysłem. |
+| KOM5 | Z preferencji rozmówców wyprowadzono gotowy protokół terapii. | Rozróżnij badanie potrzeb i skuteczność interwencji. |
+| KOM6 | Wypełnienie formularza ma opóźniać pomoc w realnym zagrożeniu. | Natychmiast wezwać 112/999. |
+
+W fikcyjnej karcie zapisano dwa cele komunikacyjne, jeden wskazany przez osobę i drugi przez partnera. Przygotuj dwie metryki zachowujące autorstwo, uzgodniony zakres i niewiadome; nie wybieraj celu za osobę. 20 + 19 = 39, a liczba wygenerowanych elementów nie oznacza liczby niezależnych obserwacji. Nie odgrywamy zaburzeń komunikacji, nie przeprowadzamy diagnostyki ani terapii. H5P pozostaje powiązany.
+
+
 ## 30. Bibliografia i źródła
 
 Poniższe źródła dobrano z uwzględnieniem wytycznych klinicznych, dokumentów urzędowych, standardów zawodowych i opracowań naukowych. Zalecenia zagraniczne są materiałem porównawczym i dydaktycznym; nie zastępują polskich przepisów ani lokalnych procedur.
@@ -1524,6 +1540,8 @@ Poniższe źródła dobrano z uwzględnieniem wytycznych klinicznych, dokumentó
     https://aphasia-institute.s3.amazonaws.com/uploads/2022/04/Supported-Conversation-for-Adults-with-Aphasia-SUPPLEMENT-VF.pdf
 
 29. NHS England. [Accessible Information Standard – implementation guidance](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/), EN, odczyt 26.12.2026. Ponownie odczytano [1] §1.12; odsyłacze bez reprodukcji.
+
+30. Rotherham A, Shrubsole K, Croteau C, Hilari K, Wallace SJ. Successful conversations from the perspective of people with aphasia and their primary conversation partners. Disabil Rehabil. 2026;48(7):2034–2050. [PMID 40851341](https://pubmed.ncbi.nlm.nih.gov/40851341/), doi:10.1080/09638288.2025.2546077. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 ### 30.5. Uwagi dotyczące korzystania ze źródeł
 
