@@ -95,6 +95,22 @@ Fikcyjna macierz 12 kart: dziewięć zawiera datę, osiem źródło, sześć oba
 
 [H5P: cztery pola opisu skóry](h5p/20_01_cztery_pola_opisu_skory.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: SK1–SK6. Pakiet content-only wymaga sprawdzenia bibliotek, renderowania oraz dostępności w Moodle.
 
+## 8. Pracownia D. Zgodność oceniających a możliwość wykrywania zmiany
+
+Savage i wsp. [9] opisali pilotaż narzędzia do charakterystyki odcienia skóry w grupie dorosłych hospitalizowanych. W projekcie wystąpiły dwa uszkodzenia skóry, lecz nie zaobserwowano odpowiednich subtelnych zmian barwy, na których wykrywanie miało być ukierunkowane narzędzie. Autorzy opisali umiarkowaną zgodność pomiędzy oceniającymi. Wynik zgodności nie dowodzi więc skuteczności narzędzia we wczesnym wykrywaniu uszkodzeń. W pracowni nie reprodukujemy skali, nie badamy skóry uczestników i nie ustalamy progów rozpoznawania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SK7 | Umiarkowaną zgodność opisano jako doskonałą trafność. | Rozdziel zgodność ocen i trafność względem odrębnego odniesienia. |
+| SK8 | Dwa przypadki uznano za dostateczną liczbę do ustalenia czułości populacyjnej. | Wskaż ograniczenia pilotażu i brak odpowiednich zdarzeń do oceny celu. |
+| SK9 | Brak subtelnej zmiany barwy uznano za dowód braku uszkodzenia. | Nie wykluczaj problemu na podstawie pojedynczego pola. |
+| SK10 | Pochodzenie osoby zastąpiło indywidualny opis. | Nie przypisuj cech na podstawie tożsamości. |
+| SK11 | Wynik pilotażu uznano za zgodę na samodzielne leczenie ran. | Nie wyprowadzaj uprawnień z badania. |
+| SK12 | W realnym zagrożeniu oczekuje się na zakończenie obserwacji. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w modelowych 20 kartach dwóch oceniających wpisało zgodny status w 16 kartach, czyli 80%. Bez danych o rzeczywistym stanie i możliwej zgodności przypadkowej nie jest to miara trafności ani współczynnik kappa. Przygotuj krótką metrykę zakresu obserwacji i danych brakujących. H5P pozostaje powiązany.
+
+
 ## Bibliografia
 
 1. American Academy of Dermatology. [Dermatologists' tips for dry skin](https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin).
@@ -106,5 +122,7 @@ Fikcyjna macierz 12 kart: dziewięć zawiera datę, osiem źródło, sześć oba
 7. American Academy of Dermatology. [ABCDEs of melanoma](https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma).
 
 8. Use of Munsell color charts to measure skin tone objectively in nursing home residents at risk for pressure ulcer development. [PMID 27062396](https://pubmed.ncbi.nlm.nih.gov/27062396/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji skali.
+
+9. Savage E, Delmore B, Bass B i wsp. Identification of skin injuries in patients with dark skin tones using a modified Robinson-Ho Skin Type Color Bar: a pilot study. Adv Skin Wound Care. 2026;39(1):23–30. [PMID 41537699](https://pubmed.ncbi.nlm.nih.gov/41537699/), doi:10.1097/ASW.0000000000000387. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Źródła sprawdzone 24 i 30.12.2026. Diagram, stacje i karty są autorskie. Niezależna recenzja, uzupełnienie całego modułu oraz test importu Moodle pozostają otwarte.
