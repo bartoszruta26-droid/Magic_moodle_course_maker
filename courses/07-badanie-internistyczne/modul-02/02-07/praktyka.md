@@ -152,6 +152,27 @@ Vigen i wsp. [8] analizowali zgodność samoopisu współchorobowości z dokumen
 
 **Źródło [8]:** Vigen C, Kwan ML, John EM i wsp. Validation of self-reported comorbidity status of breast cancer patients with medical records: the California Breast Cancer Survivorship Consortium (CBCSC). Cancer Causes Control. 2016;27(3):391–401. [PMID 26797455](https://pubmed.ncbi.nlm.nih.gov/26797455/), [tabela 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC5792190/), DOI 10.1007/s10552-016-0715-8. EN, odczyt 30.12.2026. Zadanie fikcyjne.
 
+## Stacja I. Zgodność źródeł a przydatność modeli badawczych
+
+Olomu i wsp. [9] porównali dwie metody określania współchorobowości w badaniu 525 osób hospitalizowanych z powodu ostrego zespołu wieńcowego. Wskaźnik SCQ uzyskano z relacji pacjenta, a CCI na podstawie przeglądu dokumentacji. W analizie przydatności modeli dla jakości życia raportowano R² wynoszące odpowiednio 0,265 i 0,245, przy czym wyniki dotyczące istotności ocenianych zależności były różne. Autorzy zwrócili uwagę na ograniczoną wielkość R² oraz zbliżoną przydatność obu wskaźników w analizowaniu funkcjonowania fizycznego. Nie oznacza to, że każdy zapis kwestionariusza i każdy wpis w dokumentacji są zamienne. Współczynnik determinacji dotyczy modelu i jego danych; nie jest prawdopodobieństwem trafnego przewidzenia indywidualnego wyniku ani prawdopodobieństwem choroby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PMH43 | R² 0,265 nazwano 26,5% prawidłowych rozpoznań. | Rozdziel miarę modelu regresji i trafność klasyfikacji. |
+| PMH44 | Różnicę 0,020 nazwano zmniejszeniem ryzyka choroby o 2%. | To różnica miar dopasowania, nie ryzyka. |
+| PMH45 | Dwa wskaźniki mają podobny R², więc wszystkie dane źródłowe są identyczne. | Podobieństwo wyniku modelu nie dowodzi zgodności wpisów. |
+| PMH46 | Jedna zależność jest istotna statystycznie, druga nie, więc różnica pomiędzy nimi została udowodniona. | Potrzebny jest odrębny test różnicy lub właściwy przedział niepewności. |
+| PMH47 | Wynik uzyskany w określonym środowisku przeniesiono na każdy oddział. | Uwzględnij kryteria rekrutacji i walidację zewnętrzną. |
+| PMH48 | Model ma automatycznie rozstrzygać o leczeniu osoby. | To analiza metodologiczna, nie narzędzie decyzji klinicznych. |
+
+### Pracownia obliczeniowa na wartościach abstrakcyjnych
+
+W dwóch fikcyjnych modelach suma kwadratów odchyleń od średniej wynosi 100 jednostek kwadratowych. Suma kwadratów reszt modelu A wynosi 70, modelu B 75. Przy typowym modelu regresji z wyrazem wolnym R² wynosi odpowiednio 1−70/100=0,30 i 1−75/100=0,25. Różnica to 0,05, czyli pięć punktów procentowych udziału wyjaśnianej zmienności w tych danych. Nie obliczaj z takiego wyniku liczby trafnych diagnoz ani nie dobieraj leczenia.
+
+**Zadanie:** zapisz, które informacje były pochodnymi dokumentacji, które relacji i jakie są ograniczenia obu źródeł. Przygotuj neutralne objaśnienie dla odbiorcy nieznającego statystyki. Nie wprowadzaj rzeczywistych danych medycznych. Kryterium: poprawny mianownik, opis modelu, odróżnienie zgodności od predykcji i brak nieuprawnionych wniosków.
+
+**Źródło [9]:** Olomu AB, Corser WD, Stommel M, Xie Y, Holmes-Rovner M. Do self-report and medical record comorbidity data predict longitudinal functional capacity and quality of life health outcomes similarly? BMC Health Serv Res. 2012;12:398. [PMID 23151237](https://pubmed.ncbi.nlm.nih.gov/23151237/), DOI 10.1186/1472-6963-12-398. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; obliczenia syntetyczne.
+
 ## Interaktywny materiał
 
 Pakiet H5P zawiera cztery klikalne pola, wybór etapów infografiki, GIF o czterech klatkach (3,2 s), trzy pytania decyzyjne z objaśnieniami i tekstowy odpowiednik. Pakiet content-only wymaga bibliotek z manifestu; próba importu, dostępności i renderowania oraz niezależna recenzja kliniczna pozostają otwarte. Nie jest to egzamin potwierdzający kompetencje medyczne.
