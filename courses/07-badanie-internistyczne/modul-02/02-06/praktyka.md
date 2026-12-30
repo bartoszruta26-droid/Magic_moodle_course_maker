@@ -55,6 +55,23 @@ Ellingwood i wsp. [2] porównali zapisy czasu pojawienia się objawów zgłaszan
 
 **Źródło [2]:** Ellingwood L i wsp. A quarter of patients time their early rheumatoid arthritis onset differently than physicians. RMD Open. 2019;5(2):e000931. [PMID 31803498](https://pubmed.ncbi.nlm.nih.gov/31803498/), doi:10.1136/rmdopen-2019-000931, EN, odczyt 30.12.2026. Odsyłacz bez reprodukcji tabel; publikacja CC BY-NC.
 
+## Stacja F. Dostępność różnych źródeł informacji
+
+Lindner i wsp. [3] analizowali kompletność oraz czas uzyskania podstawowego wywiadu u osób powyżej 75 lat w oddziale ratunkowym. Dane obejmowały 104 osoby. W 26 przypadkach (25%) nie uzyskano kompletnego wywiadu podstawowego, a wśród pozostałych 78 jedynie 16 osób samodzielnie przekazało wszystkie wymagane informacje. Pozyskiwanie dodatkowych źródeł wydłużało w tym projekcie czas gromadzenia danych. Badanie nie dowodzi, że osoby starsze są niewiarygodne, ani nie uzasadnia opóźniania pilnej pomocy dla uzyskania kompletnego formularza. Dostępność informacji zależy od sytuacji, warunków komunikacji i źródeł dokumentacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| HP19 | 26 niekompletnych wywiadów nazwano 26 błędnymi diagnozami. | Mierzono kompletność danych, nie trafność rozpoznania. |
+| HP20 | 16 osób uznano za całą grupę z kompletnym wywiadem. | To część 78 kompletnych przypadków. |
+| HP21 | Wiek uznano za dowód braku wiarygodności. | Nie przypisuj cech na podstawie wieku. |
+| HP22 | Dodatkowy dokument uznano za aktualny bez sprawdzania daty. | Zachowaj źródło, datę i niepewność. |
+| HP23 | Kontakt z krewnym ma nastąpić bez właściwego uprawnienia. | Nie pozyskuj prywatnych danych w ćwiczeniu. |
+| HP24 | Brak dokumentu ma opóźniać pomoc w nagłym zagrożeniu. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+104 − 26 = 78; 16/78 ≈ 20,5% kompletnych wywiadów uzyskano wyłącznie od osoby badanej. To inny mianownik niż 16/104 ≈ 15,4%. Stwórz dwie metryki tego samego fikcyjnego zdarzenia z perspektywy osoby oraz wcześniejszego dokumentu. Zaznacz, gdzie informacje się uzupełniają, a gdzie pozostają rozbieżne. Nie kontaktujemy się z rzeczywistymi osobami. H5P pozostaje powiązany.
+
+**Źródło [3]:** Lindner T i wsp. Medical History of Elderly Patients in the Emergency Setting: Not an Easy Point-of-Care Diagnostic Marker. Emerg Med Int. 2015;2015:490947. [PMID 26421190](https://pubmed.ncbi.nlm.nih.gov/26421190/), doi:10.1155/2015/490947, EN, odczyt 30.12.2026.
+
 ## H5P i rubryka
 
 [Historia obecnej choroby — cztery pola](historia.h5p): klikalna infografika, cztery etapy wyboru, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: HP1–HP6 i stanowiska powyżej. Pakiet content-only wymaga weryfikacji bibliotek, pilotażu i testów dostępności Moodle.
