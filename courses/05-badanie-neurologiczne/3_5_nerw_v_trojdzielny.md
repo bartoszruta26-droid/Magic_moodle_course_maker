@@ -1280,6 +1280,21 @@ Przygotuj czteropolową notatkę: lokalizacja, chronologia, objawy między napad
 
 **[Interaktywny H5P do pilotażu](h5p/03_05_cztery_pola_opisu_bolu_twarzy.h5p)**: klikane pola infografiki, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela NT1–6. Content-only, wymaga bibliotek z manifestu; jeszcze bez importu i testu Moodle. Materiał do recenzji neurologa.
 
+### 26.2. Pracownia danych historycznych: kod i udokumentowane objawy
+
+Badanie dokumentacji pięciu brytyjskich praktyk podstawowej opieki zdrowotnej z lat 2019–2020 [16] uwzględniało 157 osób, spośród których 54 miały kod bólu twarzy, a 103 kod neuralgii trójdzielnej. W analizowanym zbiorze nie stwierdzono różnicy w udokumentowanych objawach między grupami, a autorzy wskazali, że istotne informacje nie zawsze były zapisywane. Nie oznacza to identyczności objawów osób, równoważności rozpoznań ani samodzielnej możliwości weryfikacji rozpoznania z kodu. Wynik dotyczy dokumentacji konkretnych ośrodków i nie daje podstaw do zmiany leczenia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| NT7 | Kod bólu twarzy uznano za pełny opis lokalizacji dolegliwości. | Zachowaj odrębne pola, zaznacz brak lokalizacji. |
+| NT8 | 103 osoby z określonym kodem nazwano 103 osobami z niezależnie zweryfikowanym rozpoznaniem. | To grupa wydzielona według zapisu. |
+| NT9 | Brak różnicy udokumentowanych objawów uznano za dowód identyczności obrazu klinicznego. | Rozdziel treść zapisów i rzeczywisty stan. |
+| NT10 | Brak informacji o drętwieniu utożsamiono z jego nieobecnością. | Zachowaj niewiadomą. |
+| NT11 | Dane z pięciu praktyk uogólniono na wszystkie placówki. | Wskaż ograniczenia doboru. |
+| NT12 | Nagły ubytek czucia ma czekać na uzupełnienie historii. | W realnym zagrożeniu natychmiast wezwać pomoc 112/999. |
+
+**Ćwiczenie:** oblicz 103/157 ≈ 65,6%; to udział rekordów z określonym kodem w badanej próbie, nie częstość neuralgii w populacji. Opracuj neutralny opis fikcyjnej karty z polami kod, źródło, czas, potwierdzony zakres oraz brakujące informacje. Nie wykonujemy badań osób, nie prowokujemy bólu. H5P pozostaje powiązany.
+
 ## 27. Bibliografia i materiały edukacyjne
 
 Poniższe źródła wykorzystano do opracowania anatomii, badania klinicznego, diagnostyki neuralgii i neuropatii trójdzielnej. Wskazówki kliniczne należy stosować z uwzględnieniem aktualizacji wytycznych, lokalnych procedur i kompetencji zawodowych.
@@ -1328,6 +1343,8 @@ Poniższe źródła wykorzystano do opracowania anatomii, badania klinicznego, d
 
 15. **MSD Manual Professional Edition.** Neurologic examination and cranial nerve assessment.  
     https://www.msdmanuals.com/professional
+
+16. **Management of trigeminal neuralgia: A multi-centre case study in general practice.** [PMID 37974634](https://pubmed.ncbi.nlm.nih.gov/37974634/), EN, abstrakt odczytano 30.12.2026. Badanie dokumentacji, nie instrukcja kliniczna.
 
 ### Materiały edukacyjne
 
