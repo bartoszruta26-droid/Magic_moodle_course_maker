@@ -142,6 +142,21 @@ PIP [8] opisuje obowiązki pracodawcy związane z wypadkami przy pracy, w tym od
 
 **Warsztat:** przygotuj cztery fikcyjne etapy rejestru: zgłoszenie, właściwa reakcja, ustalenie okoliczności, potwierdzenie działań zapobiegawczych. Uwzględnij zakres roli organizatora i specjalisty BHP. Nie przesądzaj odpowiedzialności prawnej, nie wysyłaj żadnego rzeczywistego zgłoszenia. H5P pozostaje powiązany.
 
+## 11. Pracownia H — porada prawna, prewencja i kontrola
+
+Państwowa Inspekcja Pracy [9] udostępnia informacje o bezpłatnych poradach dotyczących prawa pracy, legalności zatrudnienia i bezpieczeństwa pracy oraz prowadzi działania profilaktyczne. Uzyskanie informacji lub udział w szkoleniu nie jest tożsamy z kontrolą, formalną decyzją ani potwierdzeniem spełnienia wszystkich wymagań BHP. Przy przygotowywaniu pytania należy określić jego temat i zakres, a w indywidualnych sprawach korzystać z aktualnego oficjalnego kanału. Nie zakładamy, że osoba udzielająca ogólnej informacji zna wszystkie okoliczności zakładu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PIP37 | Otrzymano ogólną informację o BHP. | Nie opisuj jej jako decyzji pokontrolnej. |
+| PIP38 | Udział w szkoleniu nazwano przeglądem sprzętu. | Rozdziel edukację i rzeczywisty stan wyposażenia. |
+| PIP39 | W pytaniu nie podano rodzaju relacji zatrudnienia. | Oznacz ograniczenie i potrzebę doprecyzowania. |
+| PIP40 | Nie sprawdzono aktualnej drogi kontaktu. | Skorzystaj z oficjalnej bieżącej informacji. |
+| PIP41 | Do ćwiczenia włączono prawdziwe dane pracowników. | Użyj wyłącznie fikcyjnych danych. |
+| PIP42 | Porada ma zastąpić pilną reakcję w razie zagrożenia. | Bezpieczeństwo i właściwa pomoc mają pierwszeństwo. |
+
+**Warsztat:** przygotuj modelowe pytanie do specjalisty o zakres obowiązków i odrębne pytanie o sposób udokumentowania szkolenia. Ustal, czy potrzebna jest porada, działanie organizacyjne czy formalna ocena. Nie wysyłaj żadnej rzeczywistej korespondencji. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Państwowa Inspekcja Pracy. [Cele i zadania](https://www.pip.gov.pl/o-nas/cele-i-zadania).
@@ -156,5 +171,7 @@ PIP [8] opisuje obowiązki pracodawcy związane z wypadkami przy pracy, w tym od
 7. OIP Białystok. [Nowe obowiązki i uprawnienia organów PIP wynikające ze zmiany ustawy](https://bialystok.pip.gov.pl/aktualnosci/nowe-obowiazki-i-uprawnienia-organow-panstwowej-inspekcji-pracy-wynikajace-ze-zmiany-ustawy-o-pip), omówienie art. 26. PL, odczyt 30.12.2026. Parafraza autorska; recenzja prawna otwarta.
 
 8. PIP. [Wypadek przy pracy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy); OIP Bydgoszcz. [Zgłoś wypadek](https://bydgoszcz.pip.gov.pl/kontakt/uzyskaj-porade/zglos-wypadek?tmpl=pdf). PL, odczyt 30.12.2026; parafraza autorska, art. 234 KP. Niezależna recenzja prawna otwarta.
+
+9. PIP. [Informacja o Państwowej Inspekcji Pracy](https://budownictwo.pip.gov.pl/images/info_pip.pdf#page=2) oraz [Pytania i odpowiedzi](https://www.pip.gov.pl/dla-pracodawcow/pytania-i-odpowiedzi). PL, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja prawna otwarta.
 
 Dla pracowni F zob. szczególnie art. 31–36 aktu [2] oraz art. 1 pkt 11–16 nowelizacji [3], s. 5–8. Źródła odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie. Nie jest to aktualna porada w indywidualnej sprawie.
