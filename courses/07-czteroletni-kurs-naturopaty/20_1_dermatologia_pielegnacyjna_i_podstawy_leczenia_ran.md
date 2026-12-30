@@ -157,6 +157,31 @@ Przegląd literatury James i wsp. [12] omawia wpływ niejednolitych warunków fo
 
 **Warsztat:** przygotuj cztery fikcyjne metryki obrazów oznaczonych A–D, w których odrębnie zapiszesz datę, wersję, warunki i ograniczenia. Porównaj je i wskaż, które pola pozwalają ocenić porównywalność. Na potrzeby zajęć używaj wyłącznie geometrycznych próbek barw, nie zdjęć skóry. Nie ustalaj progów rozpoznawania, nie wykonuj zabiegów. H5P pozostaje powiązany.
 
+## 12. Pracownia H. Rozdzielenie różnicy pomiaru i rzeczywistej zmiany
+
+W retrospektywnym badaniu [13] obejmującym 30 osób autorzy oceniali metodę analizy zdjęć z odniesieniem barwnym. W abstrakcie raportowali zakres błędu pomiaru powierzchni od −3,39% do +3,05%. Jest to wynik konkretnego badania, nie gwarancja dokładności dowolnego urządzenia ani dopuszczalny błąd w każdej sytuacji. Poniższe ćwiczenie dotyczy jedynie geometrycznych figur w plikach edukacyjnych, bez pomiarów skóry i wniosków klinicznych.
+
+![Autorska infografika: identyczna powierzchnia geometryczna, dwa niejednakowe odczyty syntetyczne.](media/20_01_powierzchnia_modelowa.svg)
+
+| Model | Wartość odniesienia | Odczyt | Różnica względna |
+|---|---:|---:|---:|
+| A | 100 jednostek | 97 | −3% |
+| B | 100 jednostek | 103 | +3% |
+| C | 100 jednostek | 100 | 0% |
+
+Średni błąd ze znakiem wynosi zero, średni błąd bezwzględny wynosi 2%. Pierwszy rachunek może maskować rozbieżności o przeciwnych znakach. Przy przejściu od 97 do 103 różnica wynosi 6 jednostek, choć figura pozostała niezmieniona. Nie interpretujemy tego wyniku jako zmiany stanu rany.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SK31 | Średni błąd zero nazwano brakiem błędów. | Oblicz też rozkład i średnią bezwzględną. |
+| SK32 | Wartość względną zapisano bez mianownika. | Podaj odniesienie. |
+| SK33 | Różne rozmiary obrazów uznano za różne rozmiary figur. | Rozdziel wyświetlanie od jednostki. |
+| SK34 | Wynik z 30 osób nazwano uniwersalną dokładnością. | Zachowaj zakres badania. |
+| SK35 | Wersję przeliczoną podano bez oznaczenia. | Zapisz wersję i metodę. |
+| SK36 | Wynik ćwiczenia zmienia sposób leczenia. | Nie; ćwiczenie uczy interpretacji dokumentacji. |
+
+**Zadanie końcowe:** przygotuj opis trzech odczytów, w którym odróżnisz wartość odniesienia, odczyt, jednostkę, niepewność i status weryfikacji. Wykorzystaj tekstowy odpowiednik infografiki, jeżeli grafika jest niedostępna. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. American Academy of Dermatology. [Dermatologists' tips for dry skin](https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin).
@@ -176,5 +201,7 @@ Przegląd literatury James i wsp. [12] omawia wpływ niejednolitych warunków fo
 11. Kashetsky N, Mar K, Liu C, Rivers JK, Mukovozov I. Photography in dermatology — a scoping review. J Dtsch Dermatol Ges. 2023. [PMID 37515311](https://pubmed.ncbi.nlm.nih.gov/37515311/), [DOI 10.1111/ddg.15129](https://doi.org/10.1111/ddg.15129). EN, abstrakt i strona wydawcy odczytane 30.12.2026. Odsyłacz bez kopiowania fotografii.
 
 12. James FG, Oropallo A, Woodworth J, Driver V, Pina C, Dotson P, Alvarez O. The importance of accurate color in wound photography and data. Wounds. 2026;38(4):90–96. [PMID 42060860](https://pubmed.ncbi.nlm.nih.gov/42060860/), DOI 10.25270/wnds/24145. EN, abstrakt odczytano 30.12.2026.
+
+13. Sequential Change of Wound Calculated by Image Analysis Using a Color Patch Method during a Secondary Intention Healing. PLoS One. 2016. [PMID 27648569](https://pubmed.ncbi.nlm.nih.gov/27648569/), DOI 10.1371/journal.pone.0163092. EN, abstrakt odczytano 30.12.2026. Odsyłacz; dane ćwiczenia i ilustracja są autorskie.
 
 Źródła sprawdzone 24 i 30.12.2026. Diagram, stacje i karty są autorskie. Niezależna recenzja, uzupełnienie całego modułu oraz test importu Moodle pozostają otwarte.
