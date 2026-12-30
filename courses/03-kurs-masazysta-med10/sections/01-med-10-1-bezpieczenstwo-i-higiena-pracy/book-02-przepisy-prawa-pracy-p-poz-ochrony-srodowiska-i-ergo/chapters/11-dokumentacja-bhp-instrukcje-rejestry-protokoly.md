@@ -84,12 +84,31 @@ Państwowa Inspekcja Pracy [3] przedstawia postępowanie powypadkowe w odniesien
 
 Przygotuj trzy fikcyjne metryki tego samego zdarzenia: pierwsze zgłoszenie, niewyjaśnione okoliczności oraz później potwierdzony status działania naprawczego. Nie sporządzamy oficjalnego protokołu, nie kontaktujemy się z osobami ani organami. Oceniane są rzetelność i kompletność zapisu. H5P pozostaje powiązany.
 
+## 7. Pracownia E. Dokumentacja szkolenia po zmianie przepisów
+
+Tekst jednolity rozporządzenia o szkoleniu BHP ogłoszono w Dz.U. 2024 poz. 1327 [4]. Nowelizacja z 24 listopada 2025 r. [5], obowiązująca od 12 grudnia 2025 r., zmieniła zasady dokumentowania instruktażu w § 12. Przewidziano potwierdzenia papierowe lub elektroniczne; przy formie elektronicznej pracodawca odnotowuje fakt w karcie szkolenia wstępnego i wiąże ją z odpowiednim dokumentem lub jego odwzorowaniem. Karta i załączniki pozostają elementami akt osobowych. Nie wystarczy sam plik szkoleniowy ani deklaracja uczestnictwa w Moodle. Przed zastosowaniem w zakładzie należy sprawdzić aktualny stan prawa i właściwy rodzaj stanowiska. Poniższe zadanie nie jest szkoleniem wymaganym przez przepisy.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BHP13 | Link do materiałów uznano za potwierdzenie instruktażu. | Rozdziel udostępnienie treści i rzeczywiste potwierdzenie. |
+| BHP14 | Elektroniczne potwierdzenie nie ma powiązania z kartą. | Wskaż lukę dokumentacyjną do sprawdzenia. |
+| BHP15 | Szablon z 2024 r. uznano za kompletny stan prawny. | Sprawdź również nowelizację i późniejsze zmiany. |
+| BHP16 | Wpis o szkoleniu przedstawiono jako potwierdzenie każdej kompetencji. | Nie rozszerzaj zakresu dokumentu. |
+| BHP17 | Akta osobowe umieszczono w ogólnodostępnym folderze. | Ustal ograniczenia dostępu z właściwą rolą. |
+| BHP18 | Kurs Moodle wydaje zaświadczenia o szkoleniu ustawowym. | Nie przyznawaj takiego statusu na podstawie zadania dydaktycznego. |
+
+Przygotuj schemat fikcyjnej kontroli powiązań karta–potwierdzenie–wersja–status. Nie sporządzaj rzeczywistych zaświadczeń i nie wykorzystuj akt osobowych. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. ELI. [Ogólne przepisy bezpieczeństwa i higieny pracy, tekst jednolity](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), § 39 i § 41, PL. Przed zastosowaniem sprawdzić aktualne zmiany.
 2. Państwowa Inspekcja Pracy. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), PL.
 
 3. Państwowa Inspekcja Pracy. [Wypadek przy pracy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy), PL, odczyt 30.12.2026. Informacja urzędowa, do sprawdzenia aktualnych podstaw prawnych przed realnym zastosowaniem.
+
+4. ELI. [Dz.U. 2024 poz. 1327 – tekst jednolity rozporządzenia o szkoleniu BHP](https://eli.gov.pl/eli/DU/2024/1327/ogl), PL.
+5. ELI. [Dz.U. 2025 poz. 1640 – zmiana § 12](https://eli.gov.pl/eli/DU/2025/1640/ogl), PL; wejście w życie 12.12.2025, odczyt 30.12.2026.
 
 Odczyt 30.12.2026. Zastąpiono ogólny szablon zabiegowy treścią adekwatną do dokumentacji BHP; poprzednia wersja w historii Git. Recenzja prawna i BHP, Moodle otwarte.
 
