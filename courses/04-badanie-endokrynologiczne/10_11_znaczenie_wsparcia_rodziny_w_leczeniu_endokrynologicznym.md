@@ -70,6 +70,21 @@ Każdy z trojga uczestników odgrywa rolę na podstawie przygotowanego scenarius
 
 W materiale modelowym uzgodniono 6 z 8 zadań, czyli 75%; dwa pozostają do omówienia. Nie jest to wynik zdrowotny. [H5P: cztery pola wsparcia rodziny](h5p/10_11_cztery_pola_wsparcia_rodziny.h5p) zawiera klikalne pola, wybór etapów, autorską animację i trzy pytania z objaśnieniami. Alternatywa tekstowa: R01–R06. Pakiet content-only; test odtwarzania i dostępności Moodle otwarty.
 
+## 8b. Pracownia zmieniających się ról i terminów przeglądu
+
+Tuohy i wsp. [6] przeprowadzili wywiady częściowo ustrukturyzowane z 28 nastolatkami w wieku 11–17 lat żyjącymi z cukrzycą typu 1. Analiza tematyczna ukazała zmianę zakresu udziału w codziennym postępowaniu i zmieniający się sposób komunikowania się z rodzicami. Uczestnicy opisywali znaczenie współdzielenia odpowiedzialności oraz możliwości uzyskania informacji zwrotnej. Dwa główne obszary i pięć podtematów są elementami analizy jakościowej, nie pięciostopniową skalą dojrzałości. Nie ustanawiają wieku, w którym każda osoba powinna samodzielnie podejmować określone decyzje medyczne.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| R07 | Zmianę preferencji po miesiącu nazwano porażką. | Ponownie uzgodnić potrzebę i zakres wsparcia. |
+| R08 | Wiek jest jedynym kryterium przydziału wszystkich obowiązków. | Uwzględnić potrzeby, kompetencje i uzgodnienia z zespołem. |
+| R09 | Prośbę o informację zwrotną nazwano brakiem samodzielności. | Wsparcie i autonomia mogą współistnieć. |
+| R10 | Tematy badania przedstawiono jako kolejne poziomy rozwoju. | Rozdziel analizę jakościową i pomiar indywidualny. |
+| R11 | Przyjęcie pomocy organizacyjnej nazwano zgodą na zmianę leczenia. | To różne zakresy decyzji. |
+| R12 | W razie pilnego zagrożenia czeka się na spotkanie rodzinne. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+Przygotuj fikcyjną kartę z trzema polami: dotychczasowe uzgodnienie, nowa preferencja i data następnego przeglądu. Zapisz, która informacja jest potwierdzona, a które zadanie wymaga konsultacji. Nie narzucaj osobie odpowiedzialności bez uzgodnienia, nie sugeruj zmiany terapii. H5P pozostaje powiązany.
+
 ## 9. Źródła
 
 1. American Diabetes Association. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes. Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [Rozdział 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
@@ -78,5 +93,7 @@ W materiale modelowym uzgodniono 6 z 8 zadań, czyli 75%; dwa pozostają do omó
 4. Rzecznik Praw Pacjenta. Prawa pacjenta. [Nawigator Pacjenta](https://nawigatorpacjenta.rpp.gov.pl/nawigator/prawa-pacjenta/).
 
 5. A delicate balance between control and flexibility: Experiences of care and support among pre-teenage children with type 1 diabetes and their families. [PMID 33338277](https://pubmed.ncbi.nlm.nih.gov/33338277/). Abstrakt EN, odczyt 30.12.2026.
+
+6. Tuohy E i wsp. Adolescent perspectives on negotiating self-management responsibilities for type 1 diabetes with their parents. Patient Educ Couns. 2023;109:107629. [PMID 36641999](https://pubmed.ncbi.nlm.nih.gov/36641999/), doi:10.1016/j.pec.2023.107629. EN, abstrakt odczytano 30.12.2026.
 
 Niezależna recenzja endokrynologiczna, psychologiczna i prawna oraz próbny import Moodle pozostają otwarte.
