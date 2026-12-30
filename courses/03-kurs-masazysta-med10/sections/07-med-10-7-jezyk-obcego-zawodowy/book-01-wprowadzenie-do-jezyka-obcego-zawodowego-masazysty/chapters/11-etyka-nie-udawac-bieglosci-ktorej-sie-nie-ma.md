@@ -119,6 +119,21 @@ Diamond i wsp. [7] porównali samoocenę językową z oceną ustną 98 pracownik
 **Ćwiczenie:** porównaj w parach dwie fikcyjne wypowiedzi dotyczące organizacji wizyty i oznacz fragment z nieznanym terminem. Opracuj uczciwą informację o granicy rozumienia. H5P pozostaje powiązany.
 
 
+## Pracownia VI. Zgłoszenie języka a weryfikacja kompetencji
+
+Ogbuefi i wsp. [8] opisali wdrożenie programu kompetencji dwujęzycznych w amerykańskim ośrodku onkologicznym. Wśród 935 pracowników zgromadzono 1087 unikatowych wpisów językowych odnoszących się do 67 języków. Zgodnie z przyjętymi zasadami programu 721 wpisów otrzymało potwierdzony status: 641 na podstawie samooceny i przewidzianego oświadczenia, 80 na podstawie testu formalnego. Metody te nie są tożsame. Zestawienie obejmuje wpisy językowe, nie unikatowe osoby. Nie jest ono polską normą kwalifikacji ani certyfikacją tłumaczy medycznych.
+
+| Karta | Zwrot PL/EN | Wniosek |
+|---|---|---|
+| AE. „Zgłaszam, że znam ten język”. | I am reporting my language skills. | Deklaracja to nie egzamin. |
+| AF. „Mój zakres nie został jeszcze sprawdzony”. | My level has not been verified yet. | Ujawnij status. |
+| AG. „Potrafię rozmawiać o grafiku wizyt”. | I can discuss appointment schedules. | Określ zakres kompetencji. |
+| AH. „Wpis językowy nie oznacza odrębnego pracownika”. | A language entry does not represent a separate employee. | Zachowaj jednostki. |
+| AI. „To program konkretnej organizacji”. | This is an organisation-specific programme. | Nie utożsamiaj z prawem polskim. |
+| AJ. „Potrzebuję wsparcia przy tłumaczeniu”. | I need help from a qualified interpreter. | Nie deklaruj umiejętności, których nie posiadasz. |
+
+**Ćwiczenie:** oblicz 721/1087 ≈ 66,3% oraz 80/721 ≈ 11,1%. Pierwszy odsetek dotyczy wpisów z określonym statusem, drugi metody formalnego potwierdzenia w tej podgrupie. Nie są to odsetki pracowników mających określone uprawnienia. Przećwicz neutralny dialog o terminie wizyty. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. *Should I call an interpreter? How do physicians with second language skills decide?* [PubMed 23728026](https://pubmed.ncbi.nlm.nih.gov/23728026/). Badanie jakościowe; dostęp publiczny do opisu.
@@ -132,6 +147,8 @@ Diamond i wsp. [7] porównali samoocenę językową z oceną ustną 98 pracownik
 6. Ortega P, Hardin K, Pérez-Cordón C i wsp. An Overview of Online Resources for Medical Spanish Education for Effective Communication with Spanish-Speaking Patients. Teach Learn Med. 2022;34(5):481–493. [PMID 34514918](https://pubmed.ncbi.nlm.nih.gov/34514918/), doi:10.1080/10401334.2021.1959335. EN, abstrakt odczytano 30.12.2026.
 
 7. Diamond L, Toro Bejarano M, Chung S i wsp. Factors Associated With Accuracy of Self-Assessment Compared With Tested Non-English Language Proficiency Among Primary Care Providers. Med Care. 2019;57(5):385–390. [PMID 30844905](https://pubmed.ncbi.nlm.nih.gov/30844905/), doi:10.1097/MLR.0000000000001105. EN, abstrakt odczytano 30.12.2026.
+
+8. Ogbuefi N, Forauer A, Kovalchuk M i wsp. Language-Concordant Health Care: Implementation of a Bilingual Competency Program. Jt Comm J Qual Patient Saf. 2025;51(9):526–533. [PMID 40670214](https://pubmed.ncbi.nlm.nih.gov/40670214/), DOI 10.1016/j.jcjq.2025.06.004. EN, abstrakt odczytano 30.12.2026.
 
 Źródła odsyłaczowe, bez kopiowania cudzych grafik. Docelowo 2500–3500 słów, przynajmniej połowa praktyczna. Kurs prywatny nie zastępuje kwalifikacji państwowej ani certyfikacji językowej.
 
