@@ -128,6 +128,22 @@ Przegląd Jansson i wsp. [6] dotyczył dorosłych w wieku 18–50 lat uczestnicz
 
 W dwóch fikcyjnych rejestrach po 20 osób status ukończenia ma 12 i 14 osób, ale w pierwszym zdefiniowano go jako potwierdzenie zamknięcia dokumentacji, w drugim jako spełnienie warunku frekwencji. Udziały 60% i 70% nie dowodzą przewagi organizacji. Przygotuj metrykę definicji, mianowników i ograniczeń bez przepisywania rzeczywistych programów. H5P pozostaje powiązany.
 
+## 11. Stacja I. Odnotowana rozmowa a zachowana informacja
+
+DeJong i wsp. [7] przeprowadzili wywiady z 18 osobami z niewydolnością serca: pięcioma uczestniczącymi w rehabilitacji kardiologicznej, dziewięcioma skierowanymi podczas hospitalizacji oraz czterema skierowanymi w poradni. Pięć osób uczestniczyło w wywiadzie uzupełniającym. Badanie jakościowe wskazało między innymi trudności z przypomnieniem sobie rozmowy w szpitalu oraz niepewność co do przeznaczenia programu. Zapis przekazania informacji nie dowodzi, że osoba ją zapamiętała lub rozumiała. Nie wolno jednak na podstawie tych wywiadów określać odsetka takich trudności w całej populacji ani możliwości bezpiecznego uczestnictwa konkretnej osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WS37 | Zapis skierowania uznano za potwierdzenie uczestnictwa. | Rozdziel skierowanie, zapis i obecność. |
+| WS38 | Brak pamięci o rozmowie uznano za świadomą odmowę. | Nie przypisuj intencji; zaznacz brak potwierdzenia. |
+| WS39 | Pięć wywiadów uzupełniających dodano do liczby uczestników. | To dalsze rozmowy z częścią tej samej grupy. |
+| WS40 | Obawę o bezpieczeństwo nazwano przeciwwskazaniem medycznym. | Zapisz zgłoszoną obawę, nie rozstrzygaj kwalifikacji. |
+| WS41 | Przypomnienie informacji uznano za bezwarunkową zgodę. | Zrozumienie i decyzja to odrębne kwestie. |
+| WS42 | Dane jakościowe przedstawiono jako odsetki populacji. | Zachowaj kontekst doboru i rodzaju badania. |
+
+W parach przygotuj neutralne pytania o zapamiętane informacje i brakujące wyjaśnienia dla fikcyjnej osoby. Zapisz sposób dalszego kontaktu z właściwym zespołem, bez presji ani zalecania wysiłku. Nie wykorzystujemy danych rzeczywistych pacjentów. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. [The evaluation of a brief motivational intervention to promote intention to participate in cardiac rehabilitation: A randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/30017536/), PMID 30017536, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji scenariuszy badania; ćwiczenia i grafika autorskie. Recenzja i Moodle otwarte.
@@ -141,3 +157,5 @@ W dwóch fikcyjnych rejestrach po 20 osób status ukończenia ma 12 i 14 osób, 
 5. Long L, Lin CZ, Davies P, Wells V, Grace SL, Taylor RS. Interventions to promote patient utilisation of cardiac rehabilitation. Cochrane Database Syst Rev. 2026;2:CD007131. [PMID 41733114](https://pubmed.ncbi.nlm.nih.gov/41733114/), doi:10.1002/14651858.CD007131.pub5. EN, abstrakt odczytano 30.12.2026.
 
 6. Jansson AK i wsp. A Systematic Review of the Completion of Cardiac Rehabilitation Programs for Adults Aged 18-50 Years. J Cardiopulm Rehabil Prev. 2024;44(5):E30–E51. [PMID 39185913](https://pubmed.ncbi.nlm.nih.gov/39185913/), doi:10.1097/HCR.0000000000000881. EN, abstrakt odczytano 30.12.2026.
+
+7. DeJong C, Haywood C, Erban J i wsp. “It Was a Blur”: a qualitative study of barriers to participation in cardiac rehabilitation among patients with heart failure. J Cardiopulm Rehabil Prev. 2026;46(5):355–365. [PMID 41949423](https://pubmed.ncbi.nlm.nih.gov/41949423/), doi:10.1097/HCR.0000000000001029. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
