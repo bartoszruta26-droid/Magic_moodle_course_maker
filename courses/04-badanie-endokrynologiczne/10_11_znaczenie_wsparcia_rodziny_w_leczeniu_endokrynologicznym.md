@@ -148,6 +148,21 @@ Benson i wsp. [10] zebrali ankiety przekrojowe od 146 rodziców lub opiekunów n
 
 121/146 ≈ 82,9% opisuje udział matek w badanej grupie. Przygotuj fikcyjną metrykę dobrowolnie uzgodnionego zakresu pomocy, źródła i kwestii otwartych. H5P pozostaje powiązany; nie zbieramy wywiadów ani nie ustalamy leczenia.
 
+## 8g. Pracownia obserwacji podłużnej i zmiany w czasie
+
+Iskander i wsp. [11] analizowali przez trzy lata komunikację rodzinną w grupie 217 młodych osób z cukrzycą typu 1 (w wieku 9–11 lat na początku obserwacji) oraz ich rodzin. Wcześniejsza pozytywna komunikacja dziecka i matki była związana z późniejszymi wynikami w zakresie przestrzegania zaleceń. Zmiany komunikacji nie przewidywały jednak zmian glikemii ani przestrzegania zaleceń w tym badaniu. Rozdzielamy zatem związek wartości wyjściowej z późniejszym wynikiem od związku dwóch zmian w czasie. Obserwacja nie wyznacza indywidualnej terapii i nie uzasadnia oceniania moralnego rodziny.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| R37 | Wiek wyjściowy przypisano wszystkim kolejnym wizytom. | Zachowaj datę i moment obserwacji. |
+| R38 | Wynik początkowy zamieniono w zmianę w czasie. | Rozdziel wartość początkową i różnicę. |
+| R39 | Związek prognostyczny nazwano skutecznością konkretnej interwencji. | Nie zastępuj projektu interwencyjnego obserwacją. |
+| R40 | Brak przewidywania zmian uznano za brak wartości rodzinnego wsparcia. | Wniosek przekracza zakres badania. |
+| R41 | Każdy punkt czasowy nazwano inną osobą. | Pamiętaj o powtarzanych obserwacjach. |
+| R42 | Wcześniejsze ustalenie uznano za aktualne bez rozmowy. | Zapisz datę i potrzebę właściwego przeglądu. |
+
+**Warsztat:** opracuj dwie fikcyjne metryki tego samego uzgodnienia: pierwszą i późniejszą. Wyróżnij źródło, preferencję, zmianę oraz niewiadomą. Nie modyfikuj leczenia i nie zbieraj danych rodzin. H5P pozostaje powiązany.
+
 ## 9. Źródła
 
 1. American Diabetes Association. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes. Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [Rozdział 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
@@ -166,5 +181,7 @@ Benson i wsp. [10] zebrali ankiety przekrojowe od 146 rodziców lub opiekunów n
 9. Tuohy E, Gallagher P, Rawdon C i wsp. Parent-adolescent communication, self-efficacy, and self-management of type 1 diabetes in adolescents. Sci Diabetes Self Manag Care. 2025;51(1):73–84. [PMID 39791522](https://pubmed.ncbi.nlm.nih.gov/39791522/), doi:10.1177/26350106241304424. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 10. Benson A, Rawdon C, Tuohy E i wsp. Relationship between parent-adolescent communication and parent involvement in adolescent Type 1 diabetes management, parent/family wellbeing and glycaemic control. Chronic Illn. 2024;20(4):669–683. [PMID 37386763](https://pubmed.ncbi.nlm.nih.gov/37386763/), DOI 10.1177/17423953231184423. EN, abstrakt odczytano 30.12.2026.
+
+11. Iskander JM, Rohan JM, Pendley JS i wsp. A 3-year prospective study of parent-child communication in early adolescents with type 1 diabetes: relationship to adherence and glycemic control. J Pediatr Psychol. 2015;40(1):109–120. [PMID 24839292](https://pubmed.ncbi.nlm.nih.gov/24839292/), DOI 10.1093/jpepsy/jsu027. EN; abstrakt odczytano 30.12.2026.
 
 Niezależna recenzja endokrynologiczna, psychologiczna i prawna oraz próbny import Moodle pozostają otwarte.
