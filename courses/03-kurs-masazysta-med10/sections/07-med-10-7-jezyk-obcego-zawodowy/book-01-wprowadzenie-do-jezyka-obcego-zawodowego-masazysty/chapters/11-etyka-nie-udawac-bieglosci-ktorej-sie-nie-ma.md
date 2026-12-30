@@ -149,6 +149,21 @@ Biswas i wsp. [9] opisali ocenę wielojęzycznych umiejętności ustnych student
 
 **Ćwiczenie:** oblicz 81/92 ≈ 88,0%, nie 81/102, jeżeli pytanie dotyczy osób zaliczających co najmniej jeden test. Następnie przećwicz neutralny dialog o przekazaniu organizacyjnego komunikatu, bez tłumaczenia treści medycznej. H5P pozostaje powiązany.
 
+## Pracownia VIII. Ćwiczenie jasności wypowiedzi zamiast mnożenia żargonu
+
+Ortega i wsp. [10] opracowali zajęcia języka hiszpańskiego medycznego wykorzystujące materiał graficzny, nagrane wypowiedzi oraz ich analizę. W cyklu dziesięciu zajęć uczestniczyło 29 studentów ostatniego roku medycyny w USA. W analizowanych wypowiedziach malało użycie niewyjaśnionych terminów, natomiast spadek wszystkich terminów w zadaniu dotyczącym dalszej opieki nie osiągnął istotności statystycznej. Projekt nie dowodzi uzyskania uprawnień tłumacza ani bezpieczeństwa samodzielnej rozmowy medycznej w innym języku. W tym kursie ćwiczymy wyłącznie prostą komunikację organizacyjną PL/EN na autorskich przykładach.
+
+| Karta | Zwrot PL | Zwrot EN i cel |
+|---|---|---|
+| AQ | „Czy termin jest potwierdzony?” | Is the appointment confirmed? — odróżnienie planu i potwierdzenia. |
+| AR | „Nie rozumiem tego skrótu”. | I do not understand this abbreviation. — nie zgaduj. |
+| AS | „Mogę wyjaśnić organizację wizyty”. | I can explain how the appointment is organised. — określ zakres. |
+| AT | „Proszę powtórzyć wolniej”. | Could you repeat that more slowly, please? — uprzejma prośba. |
+| AU | „Potrzebujemy sprawdzonego tłumaczenia”. | We need a verified translation. — zachowaj granicę. |
+| AV | „Czy moja informacja była jasna?” | Was my explanation clear? — sprawdzenie własnego komunikatu. |
+
+**Ćwiczenie:** uczestnik przygotowuje fikcyjne ogłoszenie o godzinie wizyty, następnie usuwa niezrozumiałe skróty i sprawdza jego neutralność. W 20 modelowych komunikatach 14 ma prosty zapis, 12 zawiera potwierdzenie terminu, 10 oba: 50%. Liczba nie dowodzi biegłości językowej. Oceniana jest jasność i wskazanie ograniczeń, bez przekazywania dokumentacji klinicznej. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. *Should I call an interpreter? How do physicians with second language skills decide?* [PubMed 23728026](https://pubmed.ncbi.nlm.nih.gov/23728026/). Badanie jakościowe; dostęp publiczny do opisu.
@@ -166,6 +181,8 @@ Biswas i wsp. [9] opisali ocenę wielojęzycznych umiejętności ustnych student
 8. Ogbuefi N, Forauer A, Kovalchuk M i wsp. Language-Concordant Health Care: Implementation of a Bilingual Competency Program. Jt Comm J Qual Patient Saf. 2025;51(9):526–533. [PMID 40670214](https://pubmed.ncbi.nlm.nih.gov/40670214/), DOI 10.1016/j.jcjq.2025.06.004. EN, abstrakt odczytano 30.12.2026.
 
 9. Biswas N, Warner G, Naumowicz M i wsp. A Qualified Multilingual Assessment for Medical Students: A Cohort Study. Cureus. 2026;18(2):e103433. [PMID 41835698](https://pubmed.ncbi.nlm.nih.gov/41835698/), DOI 10.7759/cureus.103433. EN, abstrakt odczytano 30.12.2026.
+
+10. Ortega P, Cisneros R, Park YS. Medical Spanish Graphic Activity: A MeGA Deliberate Practice Approach to Reducing Jargon Use With Spanish-Speaking Acute Care Patients. MedEdPORTAL. 2024;20:11377. [PMID 38173698](https://pubmed.ncbi.nlm.nih.gov/38173698/), DOI 10.15766/mep_2374-8265.11377. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia PL/EN odrębne od materiałów źródłowych.
 
 Źródła odsyłaczowe, bez kopiowania cudzych grafik. Docelowo 2500–3500 słów, przynajmniej połowa praktyczna. Kurs prywatny nie zastępuje kwalifikacji państwowej ani certyfikacji językowej.
 
