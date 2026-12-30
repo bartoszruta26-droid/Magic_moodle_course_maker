@@ -88,6 +88,23 @@ Opis: każda próba wyjaśnienia przyczyny następuje bez narażania ratującego
 
 Oddaj kartę audytu prewencji i symulowany raport przekazania. Oceń pięć obszarów (0–4): identyfikacja zagrożenia, profilaktyka, prawidłowe wezwanie pomocy, dokładność informacji oraz granice kompetencji. Próg 16/20; czekanie na ciężkie objawy przy podejrzeniu zatrucia, wejście w niebezpieczne środowisko lub próba domowego odtruwania wymagają powtórzenia ćwiczenia. Nie kontaktujemy się z prawdziwymi numerami alarmowymi podczas odgrywania scenariuszy.
 
+## Pracownia informacji i pierwszeństwa pomocy
+
+Portal Pacjent.gov.pl [6] zaleca natychmiastowy kontakt z pomocą medyczną w przypadku podejrzenia zatrucia. Nie należy czekać na ciężkie objawy ani samodzielnie wywoływać wymiotów. W toku komunikacji ważne jest przekazywanie dostępnych informacji bez podejmowania ryzyka dla siebie i innych; nie odkładamy wezwania pomocy w celu uzyskania nieznanych danych. Nie próbujemy identyfikować substancji przez dotykanie, wąchanie ani smakowanie. W kursie nie wykorzystujemy realnych produktów, nie symulujemy narażenia i nie przygotowujemy instrukcji leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TZ1 | Oczekuje się na komplet danych przed wezwaniem pomocy. | W sytuacji faktycznej natychmiast wezwać 112. |
+| TZ2 | Nieznaną informację wpisano jako potwierdzoną. | Zapisz niewiadomą. |
+| TZ3 | Proponuje się samodzielne eksperymentowanie z substancją. | Zaniechaj, dbaj o bezpieczeństwo. |
+| TZ4 | Brak objawów uznano za dowód bezpieczeństwa. | Nie opóźniaj profesjonalnej pomocy. |
+| TZ5 | Zaproponowano domowe odtruwanie. | Nie stosuj; postępuj zgodnie z poleceniami dyspozytora. |
+| TZ6 | Symulacja ma wymagać zadzwonienia na numer alarmowy. | Użyj fikcyjnej rozmowy bez rzeczywistego połączenia. |
+
+**Warsztat:** przygotuj cztery fikcyjne pola raportu: pomoc, źródło, czas, status informacji. Oceniaj brak zwłoki, poprawne odnotowanie niewiadomej i bezpieczeństwo. Nie ustalaj typu, dawki ani skutków konkretnej substancji, nie przygotowuj odtrutek.
+
+[H5P — pomoc i przekaz informacji](h5p/22_01_cztery_pola_opisu_podejrzenia_zatrucia.h5p): cztery klikalne punkty, wybór etapów infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty TZ1–TZ6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+
 ## Piśmiennictwo
 
 1. World Health Organization. Guidelines for establishing a poison centre [Internet]. 2020 [cyt. 24.12.2026]. https://www.who.int/publications/i/item/9789240009523
@@ -95,5 +112,7 @@ Oddaj kartę audytu prewencji i symulowany raport przekazania. Oceń pięć obsz
 3. European Resuscitation Council. Guidelines 2025, First Aid [Internet]. [cyt. 24.12.2026]. https://www.erc.edu/science-research/guidelines/guidelines-2025
 4. Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych. Adresy ośrodków informacji toksykologicznej [Internet]. [cyt. 24.12.2026]. https://www.gov.pl/web/urpl/adresy-osrodkow-informacji-toksykologicznej
 5. Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych. Zgłaszanie zatrucia produktem biobójczym [Internet]. [cyt. 24.12.2026]. https://www.gov.pl/web/urpl/zglos-zatrucie-produktem-biobojczym
+
+6. Pacjent.gov.pl. [Co robić w przypadku zatrucia?](https://pacjent.gov.pl/co-robic-w-przypadku-zatrucia). PL, odczyt 30.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 **Status:** opracowanie szkoleniowe do niezależnej recenzji toksykologicznej i testu importu Moodle.
