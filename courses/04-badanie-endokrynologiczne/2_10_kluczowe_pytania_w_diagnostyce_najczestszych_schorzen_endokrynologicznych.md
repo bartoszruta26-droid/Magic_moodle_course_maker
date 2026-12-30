@@ -1172,3 +1172,20 @@ Poniższe źródła służą do pogłębiania wiedzy i aktualizacji praktyki. Wy
 Wywiad ukierunkowany w endokrynologii powinien łączyć precyzję kliniczną z uważnością na doświadczenie pacjenta. Najważniejsze nie jest samo rozpoznanie listy objawów, ale ustalenie ich chronologii, nasilenia, współwystępowania, czynników modyfikujących i możliwych przyczyn pozahormonalnych. W każdej grupie chorób należy aktywnie poszukiwać objawów alarmowych, dokładnie weryfikować leki i suplementy oraz pamiętać, że wyniki badań hormonalnych są zależne od metody, czasu pobrania i kontekstu fizjologicznego.
 
 Dobry wywiad nie kończy się stwierdzeniem „podejrzenie choroby”. Kończy się rzetelnym podsumowaniem problemu, wskazaniem niepewności, określeniem pilności, przekazaniem informacji właściwej osobie i zaplanowaniem dalszej oceny w granicach kompetencji. Tak prowadzona rozmowa wzmacnia bezpieczeństwo pacjenta, jakość dokumentacji i współpracę terapeutyczną.
+
+## 25. Pracownia porównania kontekstu badania z metodą oznaczenia
+
+W prospektywnym badaniu Ylli i wsp. [16] uczestniczyło 13 dorosłych. Autorzy porównali oznaczenia związane z czynnością tarczycy wykonywane na czterech platformach analitycznych. Stwierdzili, że przy ekspozycji na biotynę różnice wyników zależały od oznaczanego analitu i zastosowanej metody. Nie można zatem opisać laboratoryjnej interferencji jako jednej cechy wszystkich wyników hormonalnych. Badanie ma małą próbę i dotyczy określonych warunków oraz platform; nie jest indywidualnym zaleceniem dawkowania suplementów, ich odstawienia ani wykonywania badań.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| EW7 | Porównanie czterech platform nazwano badaniem 52 osób. | Jednostką rekrutacji było 13 dorosłych. |
+| EW8 | Wynik określonej metody uogólniono na wszystkie metody. | Oznacz nazwę analitu i platformę, jeśli znana. |
+| EW9 | Rozbieżność wyniku automatycznie przypisano działaniu biotyny. | Uwzględnij hipotezę i jej niepewność, nie rozstrzygaj etiologii. |
+| EW10 | Zapis suplementu zastąpiono wpisem o pewnym rozpoznaniu. | Oddziel relację osoby od wniosku klinicznego. |
+| EW11 | Brak informacji o metodzie uznano za potwierdzenie jej odporności na interferencję. | Oznacz nieustaloną metodę i zakres wnioskowania. |
+| EW12 | Nagłe ciężkie pogorszenie ma czekać na porównanie wyników. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+**Warsztat:** zestaw trzy fikcyjne opisy: nazwę zgłaszanego suplementu, metrykę wyniku laboratoryjnego i informacje o metodzie. W 20 kartach 16 ma wskazany analit, 12 metodę, 10 oba. Oba: 50%; tylko analit: sześć; tylko metoda: dwie; żadne: dwie. Jest to kompletność, nie prawdopodobieństwo interferencji ani choroby. Przekaż niepewność kompetentnemu zespołowi. Nie wykonujemy badań ani nie zmieniamy terapii. H5P pozostaje powiązany.
+
+16. Ylli D, Soldin SJ, Stolze B i wsp. Biotin Interference in Assays for Thyroid Hormones, Thyrotropin and Thyroglobulin. Thyroid. 2021;31(8):1160–1170. [PMID 34042535](https://pubmed.ncbi.nlm.nih.gov/34042535/), doi:10.1089/thy.2020.0866. EN, abstrakt odczytano 30.12.2026. Odsyłacz; recenzja kliniczna otwarta.
