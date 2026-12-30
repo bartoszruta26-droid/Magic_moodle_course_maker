@@ -179,6 +179,21 @@ Bowles i wsp. [10] analizowali odpowiedź kortyzolową w dwóch wielodniowych pr
 
 **Ćwiczenie:** dwie abstrakcyjne osie mają jednakowy odstęp A–B, ale inny punkt odniesienia. Narysuj je równolegle, zaznacz wspólny odstęp, a nie wspólny początek. To model porównania metadanych, bez rzeczywistych pomiarów, manipulacji snem i interpretacji hormonalnej. H5P pozostaje powiązany.
 
+## 13. Pracownia K — model funkcjonalny a wyniki konkurujących badań
+
+Stalder i wsp. [11] zaproponowali w przeglądzie zintegrowany model regulacji odpowiedzi kortyzolowej związanej z przebudzeniem, uwzględniający procesy okołodobowe, środowiskowe oraz poznawcze. W modelu zaproponowano funkcje przygotowania organizmu na wymagania dnia i regulowania następstw wcześniejszych doświadczeń emocjonalnych. Wcześniejsze części rozdziału przytaczają również badania [5–6, 10], które różnie operacjonalizują wzrost stężenia i jego zależność od przebudzenia. Hipotezę funkcjonalną należy oznaczać jako proponowaną interpretację i rozróżniać od bezpośrednio obserwowanego stężenia. Nie jest to podstawa indywidualnych zaleceń dotyczących stresu, snu ani hormonów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PH43 | Propozycję modelu nazwano ostatecznym dowodem mechanizmu. | Oznacz hipotezę. |
+| PH44 | Wzrost wartości utożsamiono z przyspieszeniem wzrostu. | Rozdziel kontrasty. |
+| PH45 | Funkcjonalne wyjaśnienie nazwano wynikiem pomiarowym. | Zachowaj poziom wnioskowania. |
+| PH46 | Dwa badania o różnych oknach uznano za bezpośrednio porównywalne. | Sprawdź operacjonalizację. |
+| PH47 | Niepewny wynik zaprezentowano jako diagnozę osoby. | Ogranicz do zakresu badania. |
+| PH48 | Komentarz do publikacji uznano za nową niezależną kohortę. | Sprawdź rodzaj źródła i pochodzenie danych. |
+
+**Ćwiczenie:** narysuj modelowe szeregi A: 1, 3, 5 i B: 1, 2, 5 dla równych odstępów. Oba mają ten sam przyrost całkowity, ale inne przyrosty częściowe. Opisz, dlaczego samo porównanie początku i końca nie rozstrzyga dynamiki pomiędzy nimi. Są to abstrakcyjne liczby, nie dane hormonalne. Ustal, co w modelowym opisie jest obserwacją, interpretacją i hipotezą. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. STROBE Initiative. [Checklists for observational studies](https://www.strobe-statement.org/checklists/).
@@ -198,5 +213,7 @@ Bowles i wsp. [10] analizowali odpowiedź kortyzolową w dwóch wielodniowych pr
 9. Ramachandran N, Smyth N, Joban S i wsp. Experiences of participating in cortisol awakening response research. Compr Psychoneuroendocrinol. 2024;20:100276. [PMID 39801533](https://pubmed.ncbi.nlm.nih.gov/39801533/), DOI 10.1016/j.cpnec.2024.100276. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 10. Bowles NP, Thosar SS, Butler MP i wsp. The circadian system modulates the cortisol awakening response in humans. Front Neurosci. 2022;16:995452. [PMID 36408390](https://pubmed.ncbi.nlm.nih.gov/36408390/), DOI 10.3389/fnins.2022.995452. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Stalder T, Oster H, Abelson JL i wsp. The Cortisol Awakening Response: Regulation and Functional Significance. Endocr Rev. 2025;46(1):43–59. [PMID 39177247](https://pubmed.ncbi.nlm.nih.gov/39177247/), DOI 10.1210/endrev/bnae024. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Dostęp: 24 i 30.12.2026. Materiał do niezależnej recenzji i próby importu.
