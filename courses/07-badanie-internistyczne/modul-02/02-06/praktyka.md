@@ -108,6 +108,23 @@ Raport Zozus, Walden i Pieper [5] przedstawia obserwacyjne porównanie danych sa
 **Źródło [5]:** Zozus MN, Walden A, Pieper CF. Comparing the accuracy of health record data and self-reported data. PCORI Final Research Reports. 2023. [PMID 40794923](https://pubmed.ncbi.nlm.nih.gov/40794923/), doi:10.25302/03.2023.ME.140922573. EN; odsyłacz do raportu, odczyt 30.12.2026.
 
 
+## Stacja I. Pamięć zdarzeń i źródło odniesienia
+
+Miranda i wsp. [6] porównali informacje o dolegliwościach mięśniowo-szkieletowych zapisane na początku obserwacji w kohorcie 464 pracowników przemysłu samochodowego z później odtwarzaną pamięcią tych zdarzeń. W podgrupie, która początkowo zgłosiła dolegliwości kończyn górnych, 72% osób nie przypomniało ich po sześciu latach. Autorzy odnotowali zależność między aktualnymi dolegliwościami a odtwarzaniem wcześniejszych informacji. Nie jest to odsetek wszystkich pacjentów internistycznych ani dowód świadomego podawania nieprawdy. Badanie prowadzone było w konkretnym środowisku pracy i dotyczyło określonych objawów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| HP37 | 72% przypisano wszystkim 464 pracownikom. | Odsetek dotyczy podgrupy z określoną relacją początkową. |
+| HP38 | Niepamięć nazwano udowodnionym zatajeniem. | Nie przypisuj intencji na podstawie rozbieżności. |
+| HP39 | Wcześniejszy wpis potraktowano jako obiektywną prawdę o każdej okoliczności. | To wcześniejsze źródło, nie gwarancja bezbłędności. |
+| HP40 | Data dzisiejszego zgłoszenia zastąpiła datę zdarzenia. | Oznacz oddzielnie czas zdarzenia i relacji. |
+| HP41 | Wynik po sześciu latach zastosowano do przypominania zdarzeń sprzed godziny. | Zachowaj rzeczywisty odstęp czasowy. |
+| HP42 | Niejasność dawnego zapisu ma wstrzymać pomoc w nagłym zagrożeniu. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+**Warsztat:** zestaw trzy fikcyjne relacje o tej samej historii. Pierwsza opisuje zdarzenie z dnia jego wystąpienia, druga odtwarza je po dłuższym czasie, trzecia ma nieustaloną datę. W tabeli rozdziel zakres zgodnych informacji, rozbieżność i status niewiadomy. W syntetycznych 12 parach wpisów zgodnych jest osiem, niezgodnych dwie, nieustalonych dwie. Wśród wszystkich zaplanowanych par zgodne stanowią 66,7%, a wśród dziesięciu rozstrzygniętych 80%. Nie usuwaj niewiadomych bez opisania mianownika. Nie pozyskujemy danych rzeczywistych.
+
+**Źródło [6]:** Miranda H, Gold JE, Gore R, Punnett L. Recall of prior musculoskeletal pain. Scand J Work Environ Health. 2006;32(4):294–299. [PMID 16932827](https://pubmed.ncbi.nlm.nih.gov/16932827/), DOI 10.5271/sjweh.1013. EN, abstrakt odczytano 30.12.2026.
+
 ## H5P i rubryka
 
 [Historia obecnej choroby — cztery pola](historia.h5p): klikalna infografika, cztery etapy wyboru, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: HP1–HP6 i stanowiska powyżej. Pakiet content-only wymaga weryfikacji bibliotek, pilotażu i testów dostępności Moodle.
