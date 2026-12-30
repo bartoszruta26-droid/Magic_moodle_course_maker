@@ -148,6 +148,23 @@ Cambridge Dictionary [10–12] pozwala odróżnić wyposażenie składane (*coll
 
 **Warsztat:** przygotuj dwujęzyczną informację dla fikcyjnego pracownika: nazwa wyposażenia, dokument dostępny, informacja brakująca i uprzejme pytanie. Partner sprawdza poprawność tłumaczenia i statusów. Nie składamy, nie przenosimy ani nie używamy wyposażenia. H5P pozostaje powiązany.
 
+## 9. Pracownia tłumaczenia części wymiennych i statusów zamówienia
+
+Słowniki Cambridge [14–16] rozróżniają część odłączalną (*detachable*), część zapasową (*spare part*) oraz wymianę (*replacement*). Materiał HSE [17] przypomina znaczenie informacji producenta przy utrzymaniu wyposażenia. W kursie ćwiczymy język zawodowy, nie dobieramy zamienników ani nie sprawdzamy kompatybilności rzeczywistego sprzętu. Informacja o zapasie nie jest potwierdzeniem przydatności części do konkretnego modelu.
+
+| English | Polski | Przykład autorski |
+|---|---|---|
+| detachable headrest | odłączalny zagłówek | This model has a detachable headrest. |
+| spare part | część zapasowa | The spare part is listed in the inventory. |
+| replacement part | część zamienna | The replacement part is awaiting verification. |
+| part number | numer części | Could you confirm the part number? |
+| compatibility unknown | nieznana kompatybilność | Compatibility has not been confirmed. |
+| order received | zamówienie otrzymane | The order has been received. |
+
+**Karty EQ37–42:** *detachable* nie oznacza zdemontowany; *spare* nie potwierdza zgodności; *replacement* nie oznacza zakończenia wymiany; *part number* jest identyfikatorem części, nie dowodem dopuszczenia; *unknown* nie oznacza niekompatybilny; *order received* nie potwierdza montażu.
+
+**Warsztat:** przygotuj dwujęzyczną informację o trzech fikcyjnych rekordach rejestru części: zapas, brak potwierdzenia kompatybilności i otrzymane zamówienie. Napisz uprzejme pytanie o dokumentację. Nie zamawiaj, nie demontuj ani nie wymieniaj rzeczywistych części. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. HSE. [Provision and Use of Work Equipment Regulations 1998 — overview](https://www.hse.gov.uk/work-equipment-machinery/puwer-overview.htm). EN, odczyt 30.12.2026.
@@ -168,6 +185,11 @@ Cambridge Dictionary [10–12] pozwala odróżnić wyposażenie składane (*coll
 11. Cambridge Dictionary. [Portable, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/portable).
 12. Cambridge Dictionary. [Cover, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/cover).
 13. HSE. [Safe use of work equipment, L22, §115–116](https://www.hse.gov.uk/pubns/priced/l22.pdf#page=30). EN, odczyt 30.12.2026. Terminologia kontekstowa, nie polska procedura BHP; odsyłacze, przykłady własne.
+
+14. Cambridge Dictionary. [Detachable, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/detachable).
+15. Cambridge Dictionary. [Spare part, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/spare-part).
+16. Cambridge Dictionary. [Replacement, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/replacement).
+17. HSE. [Safe use of work equipment, L22, §74–75](https://www.hse.gov.uk/pubns/priced/l22.pdf#page=21). EN, odczyt 30.12.2026. Terminologia kontekstowa, nie polska procedura BHP; odsyłacze bez reprodukcji, przykłady własne.
 
 Dialog, tabela i ćwiczenia autorskie; recenzja językowa i BHP pozostają otwarte. Wersja usuwa nieadekwatny ogólny szablon procedury klinicznej.
 
