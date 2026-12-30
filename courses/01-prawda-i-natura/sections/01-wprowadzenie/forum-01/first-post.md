@@ -74,12 +74,29 @@ W orędziu na Światowy Dzień Środków Społecznego Przekazu w 2018 r. [3] pap
 **Przykład odpowiedzi:** „W przedstawionym przypadku źródło A nie wskazuje daty, a źródło B powtarza jego informację. Nie mamy jeszcze dwóch niezależnych potwierdzeń. Przed przekazaniem wiadomości sprawdziłbym pierwotny dokument. Jak ustalić datę i kontekst bez rozpowszechniania niepotwierdzonego zarzutu?” Wybierając taki przykład, nie trzeba opisywać osobistych doświadczeń. Uzasadnienie, neutralny ton i otwarte pytanie służą istniejącym kryteriom, nie tworzą nowych. Czytelnik może korzystać z zachowanego H5P lub tekstowych kart.
 
 
+## Pracownia III: dialog, różnica zdań i wspólne dobro
+
+W *Fratelli tutti* 198–203 [4] Franciszek przedstawia dialog jako praktykę słuchania, rozumienia odmiennych perspektyw i poszukiwania punktów współpracy. Uczciwość nie wymaga ukrywania własnych poglądów w celu uzyskania pozornej zgody. Równocześnie różnica przekonań nie uzasadnia ataku na osobę. W nauce argumentacji przyjmujemy, że trzeba odróżnić ustalenie faktu, wartościowanie, możliwe rozwiązanie i zakres wspólnego działania. W grupie można nie dojść do identycznego wniosku, a jednak poprawić rzetelność rozumowania lub współpracować w określonym zadaniu.
+
+| Karta | Fikcyjna sytuacja | Kierunek analizy |
+|---|---|---|
+| PD13 | Rozmówcę uznano za przeciwnika, zanim wyjaśnił stanowisko. | Najpierw odtwórz argument. |
+| PD14 | Wszystkie różnice nazwano nieuczciwością. | Oddziel fakt, ocenę i intencję. |
+| PD15 | Dwie osoby zgadzają się co do celu, nie co do środka. | Zapisz oba poziomy. |
+| PD16 | Zgoda większości zastępuje źródło twierdzenia. | Weryfikuj przesłanki. |
+| PD17 | Uczestnika zmuszono do ujawnienia osobistej deklaracji. | Zapewnij równoważny przypadek fikcyjny. |
+| PD18 | Rozbieżność utrzymuje się po wymianie argumentów. | Wskaż kwestię otwartą i możliwy zakres współpracy. |
+
+**Próba odpowiedzi:** „Zgadzamy się, że nie wolno wprowadzać ludzi w błąd. Różnimy się w ocenie proponowanego sposobu sprawdzenia informacji. Czy możemy najpierw ustalić źródło i dopiero potem porównać rozwiązania?” Zastanów się, jak zachować własne stanowisko bez przypisywania rozmówcy złej woli. Ćwiczenie jest przygotowaniem do istniejącego zadania forum, nie zmienia terminów ani ocen. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 2488–2492, [Respect for the Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), EN, odczyt 30.12.2026.
 2. [J 8,31–32, tekst biblijny](https://www.vatican.va/archive/ENG0839/_PXG.HTM), EN, odczyt 30.12.2026.
 
 3. Franciszek. [Orędzie na LII Światowy Dzień Środków Społecznego Przekazu](https://www.vatican.va/content/francesco/pl/messages/communications/documents/papa-francesco_20180124_messaggio-comunicazioni-sociali.html), 24.01.2018, PL; [wersja EN](https://www.vatican.va/content/francesco/en/messages/communications/documents/papa-francesco_20180124_messaggio-comunicazioni-sociali.html), odczyt 30.12.2026. Parafraza i autorskie przykłady.
+
+4. Franciszek. *Fratelli tutti*, nr 198–203. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 Karty autorskie; nie zmieniono terminów, minimum słów ani liczby komentarzy. Recenzja teologiczna i pedagogiczna oraz test Moodle pozostają otwarte.
 
