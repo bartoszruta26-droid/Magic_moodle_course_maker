@@ -91,6 +91,21 @@ Meltzer i wsp. [4] oceniali właściwości RCAT w nieinterwencyjnym badaniu 402 
 
 **Ćwiczenie:** dla dwóch abstrakcyjnych instrumentów zapisz trzy odrębne zadania: sprawdzenie zrozumiałości, porównanie odpowiedzi przy ponownym pomiarze i ocena zdolności wykrywania zmiany. Wskaż, jak różnią się cele tych zadań, bez przeprowadzania ankiet na uczestnikach. H5P pozostaje powiązany.
 
+## 8. Stacja F — metaanaliza właściwości pomiarowych i heterogeniczność
+
+Vieira i wsp. [5] uwzględnili 16 badań w przeglądzie właściwości pomiarowych CARAT, narzędzia oceniającego kontrolę astmy i alergicznego nieżytu nosa w okresie czterech tygodni. Oszacowanie spójności wewnętrznej wynosiło 0,83 (95% CI 0,80–0,86), natomiast współczynnika korelacji wewnątrzklasowej 0,91 (95% CI 0,64–0,98). Autorzy odnotowali heterogeniczność, szczególnie w drugim zestawieniu. Nie należy traktować punktowego oszacowania jako gwarancji identycznej rzetelności w każdym badaniu, języku ani zastosowaniu. Ocena dwóch domen zdrowia nie jest rozpoznaniem dwóch chorób.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KW25 | 16 badań opisano jako 16 uczestników. | Rozdziel jednostki. |
+| KW26 | 0,91 nazwano 91% trafnych diagnoz. | To współczynnik rzetelności. |
+| KW27 | Przedział ufności zastąpiono pojedynczą wartością. | Zachowaj niepewność oszacowania. |
+| KW28 | Niejednorodność badań pominięto w opisie. | Uwzględnij różnice dowodów. |
+| KW29 | Okres czterech tygodni skrócono bez uzasadnienia. | Zachowaj metrykę wersji. |
+| KW30 | Formularz uznano za zastępstwo indywidualnej oceny. | Zachowaj ograniczenia celu. |
+
+**Ćwiczenie:** szerokość pierwszego przedziału wynosi 0,06, drugiego 0,34. Różnica obrazuje zakres niepewności oszacowań różnych właściwości, nie różnicę w skuteczności terapii. Przygotuj fikcyjną kartę z nazwą miary, okresem, przedziałem i ograniczeniem porównania. Nie reprodukujemy instrumentu, punktacji ani progów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Psychometric validation of the rhinitis control assessment test: a brief patient-completed instrument for evaluating rhinitis symptom control. [PMID 20306814](https://pubmed.ncbi.nlm.nih.gov/20306814/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne. Recenzja kliniczna otwarta.
@@ -100,3 +115,5 @@ Meltzer i wsp. [4] oceniali właściwości RCAT w nieinterwencyjnym badaniu 402 
 3. Fernandes PH, Matsumoto F, Solé D, Wandalsen GF. Translation into Portuguese and validation of the Rhinitis Control Assessment Test (RCAT) questionnaire. Braz J Otorhinolaryngol. 2016;82(6):674–679. [PMID 27117891](https://pubmed.ncbi.nlm.nih.gov/27117891/), DOI 10.1016/j.bjorl.2015.12.011. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 4. Meltzer EO, Schatz M, Nathan R i wsp. Reliability, validity, and responsiveness of the Rhinitis Control Assessment Test in patients with rhinitis. J Allergy Clin Immunol. 2013;131(2):379–386. [PMID 23219170](https://pubmed.ncbi.nlm.nih.gov/23219170/), DOI 10.1016/j.jaci.2012.10.022. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+5. Vieira RJ, Sousa-Pinto B, Cardoso-Fernandes A i wsp. [Control of Allergic Rhinitis and Asthma Test: A systematic review of measurement properties and COSMIN analysis](https://pubmed.ncbi.nlm.nih.gov/36178185/). Clin Transl Allergy. 2022;12(9):e12194. DOI: 10.1002/clt2.12194. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja otwarta.
