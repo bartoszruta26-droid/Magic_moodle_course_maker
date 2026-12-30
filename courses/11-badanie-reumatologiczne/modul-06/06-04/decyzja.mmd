@@ -1,0 +1,11 @@
+flowchart TD
+ A["Ustal tempo zmian i stan ogólny"] --> B{"Podejrzenie martwiczego zakażenia?"}
+ B -->|Tak| C["Natychmiast wezwij 112 lub 999"]
+ B -->|Nie| D{"Postępujące stwardnienie i utrata ruchu?"}
+ D -->|Tak| E["Szybka ocena lekarska i diagnostyka układowa"]
+ D -->|Nie| G{"Miejscowy ból pod piętą bez alarmów?"}
+ G -->|Tak| H["Porównaj strony i zbadaj funkcję"]
+ H --> I{"Obraz typowy dla bólu rozcięgna?"}
+ I -->|Tak| J["Ustal plan i termin ponownej oceny"]
+ I -->|Nie| K["Poszerz diagnostykę według objawów"]
+ G -->|Nie| K
