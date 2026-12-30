@@ -136,6 +136,21 @@ Portugalskie opracowanie Nogueira-Silva i wsp. [7] opisuje proces projektowania 
 
 **Ćwiczenie:** ułóż fikcyjną ścieżkę projektowania narzędzia edukacyjnego: określenie domeny, konsultacje treści, sprawdzenie zrozumiałości, odrębna walidacja. Wskaż oczekiwane dowody dla każdego etapu i granice jego interpretacji. Nie przeprowadzaj ankiet na uczestnikach ani nie oceniaj stanu zdrowia. H5P pozostaje powiązany.
 
+## 11. Stacja I — struktura wielowymiarowa i wynik łączny
+
+Werner i wsp. [8] ocenili niemiecką wersję CARAT10 w trzech praktykach pulmonologicznych. Analizowano dane 213 osób z astmą, w tym 101 ze współistniejącym alergicznym nieżytem nosa. Współczynnik spójności wewnętrznej wynosił 0,87 dla wyniku łącznego i 0,84 dla każdej z dwóch części. Analiza struktury narzędzia wskazała lepsze dopasowanie modelu dwuczynnikowego niż jednoczynnikowego. Nie znaczy to, że dwa wyniki częściowe są automatycznie wymienne, ani że spójność wewnętrzna stanowi potwierdzenie rozpoznania. Dowody dotyczą niemieckiej wersji i badanej populacji, nie wszystkich możliwych zastosowań. Nie reprodukujemy pytań, punktacji ani progów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KW43 | 101 osób nazwano wszystkimi uczestnikami. | Rozpoznaj podgrupę. |
+| KW44 | Dwie części formularza nazwano identyczną domeną. | Zachowaj strukturę narzędzia. |
+| KW45 | Alfa 0,87 została nazwana trafnością rozpoznania. | Rozdziel właściwości pomiarowe. |
+| KW46 | Lepsze dopasowanie modelu uznano za skuteczność leczenia. | To inne zadanie badawcze. |
+| KW47 | Niemiecką walidację przypisano dowolnemu przekładowi. | Ustal wersję językową i dowody. |
+| KW48 | W realnym zagrożeniu oczekuje się na wypełnienie formularza. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** 101/213 ≈ 47,4% określa udział współistniejącego schorzenia w tej próbie, a nie częstość w populacji ogólnej. Na fikcyjnych danych zapisz dwie domeny, wersję, źródło oceny i status kompletności. Nie przeprowadzaj ankiet na uczestnikach. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Psychometric validation of the rhinitis control assessment test: a brief patient-completed instrument for evaluating rhinitis symptom control. [PMID 20306814](https://pubmed.ncbi.nlm.nih.gov/20306814/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne. Recenzja kliniczna otwarta.
@@ -151,3 +166,5 @@ Portugalskie opracowanie Nogueira-Silva i wsp. [7] opisuje proces projektowania 
 6. El Didi HS, Pereira AM, Jácome C i wsp. [Control of Allergic Rhinitis and Asthma Test for Children (CARATkids): A systematic review and meta-analysis of its measurement properties](https://pubmed.ncbi.nlm.nih.gov/40898383/). Pediatr Allergy Immunol. 2025;36(9):e70191. DOI: 10.1111/pai.70191. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 7. Nogueira-Silva L, Martins SV, Cruz-Correia R i wsp. Control of allergic rhinitis and asthma test—a formal approach to the development of a measuring tool. Respir Res. 2009;10:52. [PMID 19534774](https://pubmed.ncbi.nlm.nih.gov/19534774/), DOI 10.1186/1465-9921-10-52. EN/Portugalia, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja otwarta.
+
+8. Werner CU, Koch L, Linde K i wsp. Prospective observational study validating the German version of the Control of Allergic Rhinitis and Asthma Test (CARAT10). NPJ Prim Care Respir Med. 2018;28(1):45. [PMID 30514843](https://pubmed.ncbi.nlm.nih.gov/30514843/), DOI 10.1038/s41533-018-0112-8. EN/Niemcy, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
