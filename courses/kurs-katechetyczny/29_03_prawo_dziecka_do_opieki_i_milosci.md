@@ -150,6 +150,21 @@ Art. 13 i 17 Konwencji o prawach dziecka [10] dotyczą swobody wyrażania opinii
 
 W modelowych 16 planach zajęć 12 ma czytelne informacje, 10 dopuszcza pytania, osiem oba. Oba: 50%; tylko informacja: cztery; tylko pytania: dwa; żadne: dwie. Przygotuj dwie alternatywy dla fikcyjnych materiałów, bez kontaktowania się z dziećmi i bez gromadzenia danych. Oceniana jest dostępność planu, nie miłość ani wiara dziecka. H5P pozostaje powiązany.
 
+### Stacja M. Miłość bez dyskryminacji ze względu na sytuację rodziny
+
+Artykuł 2 Konwencji o prawach dziecka [11] nakłada na państwa strony obowiązek zapewnienia praw wynikających z traktatu bez dyskryminacji oraz ochrony dziecka przed karaniem z powodu między innymi poglądów, działań czy statusu rodziców i opiekunów. W praktyce katechetycznej odróżniamy nauczanie określonej tradycji religijnej od oceny godności dziecka. Dziecko nie jest odpowiedzialne za spory, wybory ani trudności dorosłych. Równa troska nie wymaga identycznych metod dydaktycznych: dobór wsparcia powinien uwzględniać rzeczywiste potrzeby i warunki udziału. Rozmowa o przekonaniach nie jest przesłuchaniem rodziny.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| OM43 | Dziecko pominięto przy zajęciach z powodu opinii politycznej rodzica. | Oddziel prawa i godność dziecka od przekonań dorosłego. |
+| OM44 | Trudność finansową rodziny nazwano niedostatecznym zaangażowaniem. | Rozpoznaj rzeczywistą barierę, bez publicznego oceniania. |
+| OM45 | Informację przekazano wyłącznie w języku niedostępnym części rodzin. | Zaproponuj zrozumiałą alternatywę i sprawdź jej dostępność. |
+| OM46 | Dziecko z innej tradycji religijnej poproszono o publiczne uzasadnianie wyborów rodziców. | Nie przerzucaj na dziecko odpowiedzialności za poglądy rodziny. |
+| OM47 | Niezależnie od potrzeb wszystkim przydzielono identyczny sposób uczestnictwa. | Dobierz równoważną formę, zachowując jasny cel dydaktyczny. |
+| OM48 | Naruszenie zasad przez dorosłego ma skutkować odmową troski o dziecko. | Rozdziel odpowiedzialność dorosłego oraz obowiązek ochrony dziecka. |
+
+Warsztat: spośród 18 fikcyjnych planów 13 zawiera neutralne kryteria uczestnictwa, 12 przewiduje alternatywę przy barierze, dziewięć oba. Oba: 50%; tylko kryteria: cztery; tylko alternatywa: trzy; żadne: dwie. Przygotuj krótką korektę jednego planu bez zbierania danych o rodzinach. Wnioski dotyczą jakości organizacji, nie wartości ani wiary osób. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 166, 170–172](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
@@ -167,3 +182,5 @@ W modelowych 16 planach zajęć 12 ma czytelne informacje, 10 dopuszcza pytania,
 9. ONZ/OHCHR. [Konwencja o prawach dziecka, art. 16](https://cambodia.ohchr.org/sites/default/files/Treaty/CRC-EN.pdf#page=21), EN, odczyt 30.12.2026. Odsyłacz do tekstu traktatu; przykłady własne.
 
 10. ONZ/OHCHR. Konwencja o prawach dziecka, [art. 13](https://www.ohchr.org/sites/default/files/crc.pdf#page=4) i [art. 17](https://www.ohchr.org/sites/default/files/crc.pdf#page=5), EN, odczyt 30.12.2026. Parafraza i karty autorskie; recenzja prawna i pastoralna pozostaje otwarta.
+
+11. ONZ/OHCHR. [Konwencja o prawach dziecka, art. 2](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=2), EN, odczyt 30.12.2026. Parafraza i karty autorskie; recenzja prawna i pastoralna pozostaje otwarta.
