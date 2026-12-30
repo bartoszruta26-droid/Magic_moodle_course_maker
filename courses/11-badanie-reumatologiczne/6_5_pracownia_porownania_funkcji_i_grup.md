@@ -23,8 +23,25 @@ Na fikcyjnych kartach opisz zakres odrębnych wyników: A — funkcjonowanie, B 
 
 [Interaktywne H5P: cztery pola opisu miopatii](h5p/06_05_cztery_pola_opisu_miopatii.h5p) — zachowany istniejący materiał; alternatywa tekstowa: karty MF1–MF6. Nie przeprowadzamy żadnych prób fizycznych na osobach.
 
+## 3. Stacja porównania dostępności wyników w obserwacji podłużnej
+
+Shukla i Gaur [2] opisali 40 osób z miopatiami zapalnymi obserwowanych w ośrodku reumatologicznym; średni czas obserwacji wynosił 43,8 miesiąca. W abstrakcie wynik końcowej oceny siły mięśniowej oparto na 29 osobach, a wynik odrębnej miary aktywności choroby na 35. Nie są to dwa pomiary uzyskane automatycznie u wszystkich 40 uczestników. W publikacji podano również udział 22/35 obok wartości procentowej 73%; zwykłe obliczenie daje około 62,9%. Przed wykorzystaniem tego konkretnego wyniku trzeba wyjaśnić niezgodność z pełnym tekstem lub autorami. Nie rozwiązujemy jej poprzez arbitralną zmianę mianownika. W pracy dydaktycznej analizujemy kompletność i pochodzenie danych, nie stan zdrowia osób ani strategie leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MF7 | 29 i 35 wyników uznano za pełną grupę dla obu miar. | Sprawdź odrębne mianowniki. |
+| MF8 | Średni czas obserwacji przypisano każdej osobie. | Zachowaj statystykę zbiorczą. |
+| MF9 | Procent sprzeczny z ilorazem przepisano bez uwagi. | Oznacz rozbieżność źródła i potrzebę wyjaśnienia. |
+| MF10 | Brak kolejnego pomiaru uznano za niezmieniony stan. | Zachowaj niewiadomą. |
+| MF11 | Dwa wyniki odmiennych skal zsumowano. | Rozdziel miary i jednostki. |
+| MF12 | Fikcyjna karta ma rozstrzygać o zmianie terapii. | Decyzja należy do właściwego zespołu. |
+
+**Ćwiczenie:** przy założeniu, że obie grupy wyników są podzbiorami 40 osób, co najmniej 29+35−40=24 uczestników ma oba rodzaje wyników. Dokładne przecięcie nie jest znane z samych liczebności. Oblicz odsetek dostępności każdej miary, 72,5% i 87,5%, i zapisz ograniczenie. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Jensen KY, Alcazar J, Aagaard P i wsp. [Premature ageing in myositis: Impairments in physical function, muscle power and body composition](https://pubmed.ncbi.nlm.nih.gov/42762544/). Semin Arthritis Rheum. 2026;81:153073. DOI: 10.1016/j.semarthrit.2026.153073. [Kopenhaski profil publikacji i pełny tekst CC BY](https://researchprofiles.ku.dk/en/publications/premature-ageing-in-myositis-impairments-in-physical-function-mus/). EN, odczyt 30.12.2026. Parafraza autorska; bez reprodukcji tabel i instrumentów.
+
+2. Shukla A, Gaur P. [Observational longitudinal study to assess the outcome of patients with idiopathic inflammatory myositis using validated tools](https://pubmed.ncbi.nlm.nih.gov/37681396/). Int J Rheum Dis. 2023;26(11):2163–2169. DOI: 10.1111/1756-185X.14903. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; wskazana rozbieżność liczbowa wymaga weryfikacji pełnego tekstu.
 
 Recenzja kliniczna, pedagogiczna, uzgodnienie wersji rozdziału i import Moodle otwarte.
