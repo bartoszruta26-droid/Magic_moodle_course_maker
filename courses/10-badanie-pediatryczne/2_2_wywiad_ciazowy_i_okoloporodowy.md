@@ -135,6 +135,26 @@ Unisa i wsp. [7] porównali trzy zbiory badań ankietowych oraz statystyki admin
 Zadanie: w fikcyjnej bazie 40 kart 30 ma wartość, a sześć z tych 30 powtarza tę samą liczbę. Braki to 25% wszystkich, powtórzenia to 20% zapisanych; nie wolno dodawać tych udziałów. Bez rzeczywistych danych dziecka. H5P pozostaje powiązany.
 
 
+### Stacja I. Zbiór referencyjny a rekord indywidualny
+
+Genowska i wsp. [8] analizowali polskie dane o urodzeniach z lat 2010–2019. Z 3 849 388 rekordów wyłączono 104 035 niespełniających kryteriów (m.in. porody mnogie, wiek ciążowy poza zakresem lub braki informacji) oraz 114 wartości odstających. Zbiór do analizy liczył 3 745 239 żywo urodzonych dzieci z ciąż pojedynczych. Wygładzone centyle w publikacji dotyczą zakresu 23–42 tygodni wieku ciążowego; autorzy przedstawili porównanie krajowych danych referencyjnych z międzynarodowymi standardami. W ćwiczeniu nie wyznaczamy centyla dziecka, nie stosujemy progów i nie interpretujemy indywidualnej masy.
+
+![Polski zbiór: od rejestru do zbioru analizy](media/02_02_polska_kohorta.svg)
+
+*Wykres autorski, dane z §2.3 publikacji [8].* Alternatywa: 3 849 388 − 104 035 − 114 = 3 745 239. [Ryciny źródłowe w publikacji](https://www.mdpi.com/2077-0383/12/17/5736), odsyłacz bez kopiowania wykresów klinicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WC37 | Liczbę wejściową nazwano liczebnością zbioru analitycznego. | Zachowaj obie liczby i kryteria. |
+| WC38 | Wszystkie wyłączenia uznano za braki masy. | Grupa wyłączeń ma kilka przyczyn. |
+| WC39 | Centyle krajowe utożsamiono z międzynarodowymi standardami. | Rozdziel populacje i metody odniesienia. |
+| WC40 | Średnia grupy zastępuje brak konkretnego zapisu. | Nie imputuj wartości w indywidualnej dokumentacji. |
+| WC41 | Wynik analizy przypisano dzieciom z ciąż mnogich. | Nie wykraczaj poza kryteria doboru. |
+| WC42 | Uznano wartości odstające za niemożliwe u wszystkich dzieci. | To kryterium modelowania zbioru, nie osąd osoby. |
+
+**Ćwiczenie:** oblicz udział 3 745 239/3 849 388, około 97,3%. Jest to udział rekordów objętych analizą, nie kompletność dokumentacji jednego dziecka. Przygotuj krótką metrykę okresu, populacji i źródła. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. WHO. [Preterm and low birth weight](https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/preterm-and-low-birth-weight), EN, odczyt 30.12.2026.
@@ -149,5 +169,7 @@ Zadanie: w fikcyjnej bazie 40 kart 30 ma wartość, a sześć z tych 30 powtarza
 6. Swaminathan A, Thomas T, Corsi DJ i wsp. Validity of Maternal Report of Birthweight in a Cohort Study and Its Implication on Low Birthweight Rate Using Simulations. Indian Pediatr. 2019;56(11):923–928. [PMID 31729322](https://pubmed.ncbi.nlm.nih.gov/31729322/), EN, abstrakt odczytano 30.12.2026.
 
 7. Unisa S, Dhillon P, Anand E, Sahoo H, Agarwal PK. Data quality of birthweight reporting in India: Evidence from cross-sectional surveys and service statistics. SSM Popul Health. 2022;19:101220. [PMID 36160303](https://pubmed.ncbi.nlm.nih.gov/36160303/) · [pełny tekst, tabela 2](https://www.sciencedirect.com/science/article/pii/S2352827322001999). Abstrakt i tabela 2 odczytane 30.12.2026. Wykres autorski na podstawie danych, nie reprodukcja ryciny.
+
+8. Genowska A, Strukcinskiene B, Bochenko-Łuczyńska J i wsp. Reference Values for Birth Weight in Relation to Gestational Age in Poland and Comparison with the Global Percentile Standards. J Clin Med. 2023;12(17):5736. [PMID 37685803](https://pubmed.ncbi.nlm.nih.gov/37685803/) · [pełny tekst §2.3](https://www.mdpi.com/2077-0383/12/17/5736). Odczyt 30.12.2026. Wykres autorski; odsyłacze bez reprodukcji rycin klinicznych.
 
 Recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów.
