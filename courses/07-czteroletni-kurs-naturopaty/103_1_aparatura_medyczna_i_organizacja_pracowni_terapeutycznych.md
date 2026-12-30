@@ -140,6 +140,21 @@ W opracowaniu WHO z 2025 r. [8, s. 54] omówiono różne wskaźniki zarządzania
 
 **Ćwiczenie:** w fikcyjnym planie 20 zadań, 14 wykonano terminowo i trzy z opóźnieniem, trzy pozostają niezakończone. Terminowość wynosi 70%, ogólne wykonanie 85%. Są to udziały zadań, nie odsetki bezpiecznych urządzeń. Podaj okres, mianownik i status dowodu wykonania. H5P pozostaje powiązany.
 
+## 9. Pracownia G — identyfikacja egzemplarza a historia obsługi
+
+Publikacja WHO dotycząca komputerowych systemów zarządzania obsługą techniczną (CMMS) [9] rozróżnia ewidencję aparatury, historię jej obsługi, działania planowe i wskaźniki. Nowsze opracowanie z 2025 r. [1] osadza te informacje w całym cyklu życia urządzenia. Rejestr elektroniczny może wspomagać organizację, lecz nie gwarantuje prawidłowości wprowadzonych danych. W pracowni analizujemy tylko fikcyjne identyfikatory i statusy rejestru. Nie dotykamy rzeczywistej aparatury, nie zmieniamy konfiguracji, nie projektujemy samodzielnych procedur serwisowych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AP19 | Dwa egzemplarze mają wspólną nazwę modelu. | Rozróżnij identyfikatory egzemplarzy. |
+| AP20 | Dokument jednego urządzenia przypisano drugiemu. | Sprawdź powiązanie i pochodzenie. |
+| AP21 | Termin planowany zastąpił datę rzeczywistego wykonania. | Zachowaj osobne pola. |
+| AP22 | System zamknął zlecenie bez dowodu technicznego wyniku. | Status administracyjny nie jest potwierdzeniem sprawności. |
+| AP23 | Raport kosztów uznano za protokół techniczny. | To różne dokumenty. |
+| AP24 | W realnym zagrożeniu oczekuje się na zakończenie wpisu. | Nie opóźniaj właściwego działania ochronnego. |
+
+**Ćwiczenie:** w abstrakcyjnym rejestrze 12 zleceń dziewięć ma oznaczenie egzemplarza, osiem podany status, siedem oba. Oba: 58,3%; tylko identyfikator: dwie; tylko status: jedna; żadne: dwie. Miara dotyczy metadanych zlecenia. Zapisz przykładową korektę bez usuwania historii i bez dopuszczania sprzętu do użycia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. [Inventory and maintenance management information system for medical devices](https://www.who.int/publications/i/item/9789240111257). 2025.
@@ -153,5 +168,7 @@ W opracowaniu WHO z 2025 r. [8, s. 54] omówiono różne wskaźniki zarządzania
 7. ELI. [Ustawa o wyrobach medycznych, art. 63 ust. 3–6, Dz.U. 2024 poz. 1620](https://eli.gov.pl/api/acts/DU/2024/1620/text.html), PL, odczyt 30.12.2026. Przed zastosowaniem sprawdzić aktualne zmiany i przepisy szczególne.
 
 8. WHO. [Inventory and maintenance management information systems for medical devices, s. 54 (s. 70 PDF)](https://iris.who.int/bitstream/handle/10665/381579/9789240111257-eng.pdf?sequence=1#page=70), 2025, EN, odczyt 30.12.2026. Parafraza autorska; odsyłacz do źródła CC BY-NC-SA 3.0 IGO, bez reprodukcji dokumentu.
+
+9. WHO. [Computerized maintenance management system](https://www.who.int/publications/i/item/9789241501415), seria techniczna, 2012. EN; odsyłacz do [nowszej publikacji WHO 2025](https://www.who.int/publications/b/74278). Odczyt 30.12.2026; parafraza autorska, bez reprodukcji dokumentów.
 
 Źródła sprawdzono 24 i 30.12.2026. Karta, schemat i przykłady autorskie, nie zastępują instrukcji konkretnych urządzeń. Przed wdrożeniem sprawdzić aktualne przepisy i wszystkie wymagania stanowiskowe. Recenzja, rozwinięcie modułu i import Moodle pozostają otwarte.
