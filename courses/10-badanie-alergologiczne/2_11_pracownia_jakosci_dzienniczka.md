@@ -1,0 +1,57 @@
+# 2.11. Dzienniczki — pracownia jakości danych
+
+> Uzupełnienie praktyczne [rozdziału 2.11 w repozytorium (wersja odniesienia)](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/32727703831704257f733b68b715bdf921feafd3/courses/10-badanie-alergologiczne/2_11_dzienniczki.md). Nie zastępuje jego treści. Materiał do recenzji alergologicznej; przykłady całkowicie fikcyjne. Nie stosujemy testów, nie prowokujemy ekspozycji i nie ustalamy leczenia.
+
+## 1. Cel ćwiczenia i zakres
+
+Dzienniczek pozwala uporządkować zgłaszane informacje w czasie, jednak forma rejestru nie gwarantuje prawdziwości ani kompletności jego pól. W praktycznym warsztacie kursant rozdziela dzień obserwacji, moment wprowadzenia danych, źródło oraz status wpisu. Nie interpretujemy stopnia nasilenia objawów ani wskazań do badań u rzeczywistej osoby. W razie nagłego zagrożenia życia lub zdrowia należy natychmiast wezwać odpowiednią pomoc (112/999), nie czekać na uzupełnienie dzienniczka ani na odpowiedź aplikacji.
+
+## 2. Stacja A. Dni planowane i dni z odnotowanym wpisem
+
+| Dzień | Status wpisu | Czas zapisania | Wniosek |
+|---|---|---|---|
+| 1 | Wypełniono | Tego samego dnia | Dane obecne, nie oceniono trafności |
+| 2 | Brak zapisu | Nieustalony | Brak danych, nie wynik zerowy |
+| 3 | Wypełniono | Następnego dnia | Zapis późniejszy, jawna chronologia |
+| 4 | Częściowy | Tego samego dnia | Nie wszystkie pola potwierdzone |
+| 5 | Wypełniono | Tego samego dnia | Dane obecne |
+
+Trzy wpisy są kompletne (3/5 = 60%); wraz z częściowym cztery zawierają jakąś informację (4/5 = 80%). Pierwszy wskaźnik mierzy kompletność pełnych wpisów, drugi ich obecność. Żaden nie jest odsetkiem dni bez dolegliwości. Kursant zapisuje brakujące dane jawnie i nie uzupełnia ich przewidywaną wartością.
+
+## 3. Stacja B. Wybór formy rejestru
+
+W badaniu 87 dorosłych z alergicznym nieżytem nosa [1] porównano dzienniczki papierowe i elektroniczny system telefoniczny w układzie naprzemiennym; 72 osoby spełniły kryteria przebiegu zgodnego z protokołem. W analizie 10 080 sparowanych elementów informacji 94,44% było identycznych. Autorzy odnotowali różne udziały braków (papier 0,45%, system telefoniczny 4,12%). Wynik konkretnego rozwiązania z 2004 r. nie oznacza przewagi papieru nad każdą współczesną aplikacją. Użyteczność zależy od sposobu projektu, dostępności, przyjętej miary i warunków rejestrowania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DA1 | 10 080 sparowanych zapisów nazwano 10 080 uczestnikami. | Rozdziel jednostki danych i osoby. |
+| DA2 | 94,44% nazwano odsetkiem prawidłowych rozpoznań. | To zgodność informacji w parach. |
+| DA3 | Papierowy wpis bez godziny nazwano potwierdzonym wpisem terminowym. | Zachowaj status nieustalony. |
+| DA4 | Brak zapisu zastąpiono zerem. | Brak danych nie jest wynikiem. |
+| DA5 | Wynik systemu z 2004 r. przypisano każdej nowej aplikacji. | Sprawdź zgodność warunków i technologii. |
+| DA6 | Niedostępny formularz uznano za odmowę współpracy. | Rozpoznaj barierę, zaproponuj właściwą alternatywę. |
+
+## 4. Stacja C. Metryka i samoocena
+
+W zbiorze 14 syntetycznych planowanych dni dziesięć zawiera wpis, osiem podaje źródło, a siedem oba elementy. Policz odrębne udziały: 10/14≈71,4%, 8/14≈57,1%, 7/14=50%. Oba pola nie gwarantują poprawności treści. Ustal sposób neutralnego zaznaczenia niewiadomych.
+
+```mermaid
+flowchart TD
+ A[Planowane dni] --> B[Status wpisu]
+ B --> C[Źródło i czas]
+ B --> D[Brak danych]
+ C --> E[Metryka ograniczeń]
+ D --> E
+```
+
+Alternatywa tekstowa: liczba dni planowanych, status wpisu, źródło, data i brakujące informacje. Schemat porządkuje dane, nie jest algorytmem klinicznym.
+
+## 5. H5P
+
+[H5P: cztery pola jakości dzienniczka](h5p/02_11_cztery_pola_jakosci_dzienniczka.h5p) — cztery klikalne pola, wybór czterech etapów, autorski GIF 4 klatki/3,2 s bez zapętlenia; trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabele i karty DA1–DA6. Po dwa punkty za poprawny mianownik, źródło, status, chronologię i neutralność opisu. Nie jest to test kliniczny. Pakiet content-only wymaga sprawdzenia bibliotek, importu, renderowania oraz dostępności w Moodle.
+
+## Źródła
+
+1. Quality of patient-reported outcome data captured using paper and interactive voice response diaries in an allergic rhinitis study: is electronic data capture really better? [PMID 15049397](https://pubmed.ncbi.nlm.nih.gov/15049397/), EN, odsyłacz do abstraktu, odczyt 30.12.2026.
+
+Niezależna recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów. Rozdział główny pozostaje nienaruszony.
