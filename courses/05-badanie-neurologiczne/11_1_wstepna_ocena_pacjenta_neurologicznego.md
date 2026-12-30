@@ -1139,3 +1139,20 @@ Rzetelna pierwsza ocena nie polega na tym, aby w kilka minut nazwać każdą cho
 ---
 
 **Zasada nadrzędna:** szybka, uporządkowana i powtarzana ocena ma chronić życie, ograniczać wtórne uszkodzenie układu nerwowego oraz zapewniać sprawne przekazanie pacjenta do właściwego poziomu opieki.
+
+## 29. Pracownia porównywania znaczników czasu z dwóch źródeł
+
+Badanie prospektywne dotyczące zgodności czasu LKN zgłaszanego przez ratownictwo i ustalanego przez neurologa [PMID 24643409](https://pubmed.ncbi.nlm.nih.gov/24643409/) obejmowało 251 osób z podejrzeniem ostrego udaru, w tym 86 z rozpoznanym udarem. Średnia bezwzględna różnica między zapisami wynosiła 28 minut, mediana zero. Wynik pokazuje, że typowy zapis może być zgodny, chociaż część rozbieżności pozostaje istotna dla opieki. Wartości zbiorcze nie rozstrzygają, który konkretny zapis jest poprawny, ani nie stanowią podstawy do kwalifikacji do leczenia. Nie zamieniaj daty ostatniego potwierdzonego stanu wyjściowego na czas pierwszego zauważenia objawu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| CZ1 | Mediana zero oznacza według autora brak rozbieżności w całej próbie. | Mediana nie opisuje każdej pary. |
+| CZ2 | 251 osób z podejrzeniem nazwano 251 rozpoznanymi udarami. | Rozdziel całą próbę i podgrupę 86. |
+| CZ3 | Godzina obserwacji została automatycznie zapisana jako początek objawu. | Zachowaj osobne znaczenia i niepewność. |
+| CZ4 | Zmieniono zapis bez pozostawienia źródła. | Dokumentuj wersję i podstawę korekty. |
+| CZ5 | Brak godziny zastąpiła średnia z badania. | Pozostaw czas nieustalony. |
+| CZ6 | W realnym nagłym zagrożeniu oczekuje się na zgodną dokumentację. | Niezwłocznie wezwać właściwą pomoc 112/999. |
+
+**Ćwiczenie:** dla abstrakcyjnych różnic w pięciu kartach: 0, 0, 0, 10 i 40 minut, mediana wynosi 0, średnia 10 minut. Zapisz oba wyniki oraz jednostkę. Przygotuj krótkie przekazanie wskazujące, które znaczniki pochodzą z relacji, a które z dokumentu, bez ustalania etiologii lub kwalifikacji terapeutycznej.
+
+[H5P — cztery pola chronologii objawów](h5p/11_01_cztery_pola_chronologii_objawow.h5p) zachowany do pilotażu. Źródło: *Accuracy of emergency medical services-reported last known normal times in patients suspected with acute stroke*, PMID 24643409, EN, abstrakt odczytano 30.12.2026. Recenzja kliniczna i import Moodle otwarte.
