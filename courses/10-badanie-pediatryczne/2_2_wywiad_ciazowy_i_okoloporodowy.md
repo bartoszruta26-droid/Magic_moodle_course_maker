@@ -185,6 +185,23 @@ Hoftiezer i wsp. [10] wykorzystali dane dotyczące 2 712 301 dzieci urodzonych w
 
 **Ćwiczenie:** odtwórz oba odejmowania i zaznacz niezgodność bez przedstawiania przypuszczalnej przyczyny jako faktu. Nie wyznaczamy centyli ani progów klinicznych. H5P pozostaje powiązany.
 
+### Stacja L. Zgodność liczb ciągłych i kategorii
+
+Badanie [11] porównało dane z wywiadów 151 matek z dokumentacją okołoporodową; rozmowy odbywały się, gdy ich córki miały średnio około sześciu lat. Raportowano ICC 0,85 dla masy urodzeniowej i 0,68 dla wieku ciążowego, natomiast kappa dla dwóch kategorii wyprowadzonych z tych zmiennych wynosiła odpowiednio 0,67 i 0,44. ICC i kappa są różnymi miarami zgodności, a zakres badania nie pozwala zastąpić dokumentacji samoopisem w każdej sytuacji. Nie odtwarzamy klinicznych granic podziału, tylko pokazujemy skutek kategoryzacji na abstrakcyjnych liczbach.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WC55 | ICC 0,85 opisano jako 85% identycznych wartości. | ICC nie jest prostym odsetkiem identyczności. |
+| WC56 | Kappa 0,44 uznana za odsetek błędnych rozpoznań. | Jest miarą zgodności kategorii. |
+| WC57 | 151 wywiadów nazwano próbą wszystkich rodzin. | Zachowaj populację badaną. |
+| WC58 | Brak wpisu zmieniono na kategorię ujemną. | Niewiadoma pozostaje odrębna. |
+| WC59 | Średni czas od urodzenia przypisano każdej rodzinie. | Wynik dotyczy grupy. |
+| WC60 | Niewielką różnicę liczbową uznano za gwarancję identycznej kategorii. | Blisko granicy klasyfikacja może się zmienić. |
+
+W fikcyjnym modelu laboratoryjnym, niezwiązanym ze zdrowiem, granica klasy A/B wynosi 50 jednostek. Para 49/51 różni się o dwie jednostki i ma różne etykiety, natomiast para 30/45 różni się o 15, ale ma tę samą etykietę. Opisz różnicę między zgodnością liczbową i kategorialną, nie przenosząc granicy na dane medyczne.
+
+**Kontrola poprzedniego źródła:** wydawca i repozytorium [Amsterdam UMC](https://pure.amsterdamumc.nl/en/publications/from-population-reference-to-national-standard-new-and-improved-b/) powtarzają liczebności z abstraktu [10]. Dostępny opis nie wyjaśnia obu różnic arytmetycznych; przyczyny pozostają otwarte. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Preterm and low birth weight](https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/preterm-and-low-birth-weight), EN, odczyt 30.12.2026.
@@ -205,5 +222,7 @@ Hoftiezer i wsp. [10] wykorzystali dane dotyczące 2 712 301 dzieci urodzonych w
 9. Birthweight data completeness and quality in population-based surveys: EN-INDEPTH study. [PMID 33557859](https://pubmed.ncbi.nlm.nih.gov/33557859/). EN, abstrakt odczytano 30.12.2026.
 
 10. Hoftiezer L, Hof MHP, Dijs-Elsinga J i wsp. From population reference to national standard: new and improved birthweight charts. Am J Obstet Gynecol. 2019;220(4):383.e1–383.e17. [PMID 30576661](https://pubmed.ncbi.nlm.nih.gov/30576661/), DOI 10.1016/j.ajog.2018.12.023. EN, abstrakt odczytano 30.12.2026.
+
+11. Concordance between maternal recall of birth complications and data from obstetrical records. [PMID 28095344](https://pubmed.ncbi.nlm.nih.gov/28095344/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne.
 
 Recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów.
