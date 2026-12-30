@@ -173,6 +173,21 @@ Koonce i wsp. [10] zbadali dostosowanie informacji edukacyjnych do potrzeb doros
 Przygotuj trzy fikcyjne warianty wyjaśnienia tego samego terminu organizacyjnego: tekst, infografikę z alternatywą i krótki dialog. Kryterium jest równoważność przekazu, nie przypisanie uczestnika do typu uczenia się. Nie wykorzystujemy danych pacjentów i nie projektujemy terapii. H5P pozostaje powiązany.
 
 
+### Stacja I. Zbiorcze wyniki edukacji i różnorodność badań
+
+Shiferaw i wsp. [11] włączyli do przeglądu 19 badań randomizowanych z 2708 uczestnikami. Zbiorcza standaryzowana różnica średnich dla wiedzy wyniosła 1,16 (95% CI 0,71–1,60), przy znacznej niejednorodności (I² = 93%). Standaryzowana różnica średnich nie oznacza liczby punktów w jednej skali ani procentu osób, które opanowały materiał. Wynik zbiorczy nie gwarantuje identycznego efektu każdej metody i nie stanowi podstawy do indywidualnych decyzji klinicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| EM31 | 19 badań opisano jako 19 uczestników. | Rozdziel analizowane jednostki. |
+| EM32 | SMD 1,16 nazwano wzrostem o 1,16%. | To bezwymiarowa różnica standaryzowana. |
+| EM33 | I² = 93% nazwano odsetkiem osób z lepszą wiedzą. | Dotyczy zróżnicowania wyników badań. |
+| EM34 | Przedział ufności zastąpił zakres wyników wszystkich uczestników. | Określa niepewność oszacowania zbiorczego. |
+| EM35 | Wynik edukacyjny uznano za potwierdzenie uprawnień klinicznych. | Wiedza i kompetencje zawodowe są różnymi celami. |
+| EM36 | Efekt jednej metody przypisano każdej formie edukacji. | Sprawdź warunki i ograniczenia badań. |
+
+**Warsztat:** przygotuj neutralne objaśnienie dwóch odmiennych skal wiedzy. Rozdziel miarę, jednostkę, niepewność i zróżnicowanie. Nie prowadzimy rzeczywistej edukacji terapeutycznej ani nie modyfikujemy leczenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. American Diabetes Association Professional Practice Committee. 5. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S95. https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well
@@ -190,5 +205,7 @@ Przygotuj trzy fikcyjne warianty wyjaśnienia tego samego terminu organizacyjneg
 9. Optimising Health Literacy and Access of Service Provision to Community Dwelling Older People with Diabetes Receiving Home Nursing Support. [PMID 27668261](https://pubmed.ncbi.nlm.nih.gov/27668261/), EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy edukacji.
 
 10. Koonce TY, Giuse NB, Kusnoor SV, Hurley S, Ye F. A personalized approach to deliver health care information to diabetic patients in community care clinics. J Med Libr Assoc. 2015;103(3):123–130. [PMID 26213503](https://pubmed.ncbi.nlm.nih.gov/26213503/), doi:10.3163/1536-5050.103.3.004. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+11. Shiferaw WS i wsp. Effect of educational interventions on knowledge of the disease and glycaemic control in patients with type 2 diabetes mellitus: a systematic review and meta-analysis of randomised controlled trials. BMJ Open. 2021;11:e049806. [PMID 34887271](https://pubmed.ncbi.nlm.nih.gov/34887271/), DOI 10.1136/bmjopen-2021-049806. EN, abstrakt odczytano 30.12.2026.
 
 **Status:** opracowanie do niezależnej recenzji medycznej, weryfikacji lokalnych zakresów kompetencji i próbnego importu Moodle. Nie przeprowadzono żadnych świadczeń na pacjentach.
