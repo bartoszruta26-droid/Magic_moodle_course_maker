@@ -106,6 +106,8 @@
 
 ### 6.5. Miopatie
 
+[Materiał i pracownia](6_5_miopatie.md) · [H5P](h5p/06_05_cztery_pola_opisu_miopatii.h5p)
+
 ### 6.6. Różnicowanie bólu
 
 ## Moduł 7. Badanie wielonarządowe
