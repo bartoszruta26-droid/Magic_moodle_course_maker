@@ -1357,6 +1357,22 @@ Student przygotowuje neutralną informację o celu pytania, warunkach prywatnoś
 
 [Interaktywny H5P do pilotażu](h5p/02_06_cztery_pola_wywiadu_rozrodczego.h5p): cztery hotspoty, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela PRW1–PRW6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle. Recenzja kliniczna i prawna otwarte.
 
+## 33.1. Pracownia porównywania deklarowanej i obliczonej długości cyklu
+
+Bates-Fraser i wsp. [27] zestawili deklarowane kategorie typowej długości cyklu z długością obliczoną na podstawie prospektywnie zgłaszanych dat początku miesiączek. W badaniu kohortowym uczestniczyło 55 458 osób w wieku 19–54 lat. Zgodność kategorii wyniosła 44,9%; przy zastosowaniu przyjętej przez badaczy granicy ±7 dni wzrosła do 82,2%. Współczynnik kappa zwiększył się z 0,15 do 0,33. Zmiana kryterium zgodności wpływa na wynik porównania; nie jest to dowód poprawy trafności rozpoznania. Granica stosowana w analizie epidemiologicznej nie stanowi uniwersalnej normy klinicznej ani kryterium oceny konkretnej osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PR1 | 82,2% opisano jako dokładną zgodność kategorii. | Zachowaj przyjęty zakres tolerancji. |
+| PR2 | Współczynnik kappa 0,33 przedstawiono jako odsetek poprawnych diagnoz. | To miara zgodności z korektą na zgodność przypadkową. |
+| PR3 | Zmianę kryterium przypisano zmianie biologicznej u uczestników. | Porównano sposób liczenia wyniku. |
+| PR4 | Wynik kohorty uznano za wiarygodną ocenę każdej osoby. | Wskaż granice uogólnienia. |
+| PR5 | Brak daty zastąpiono przewidywaną datą bez oznaczenia. | Zachowaj niewiadomą i precyzję źródła. |
+| PR6 | Kursant ma ujawnić informacje o swoim zdrowiu reprodukcyjnym. | Stosuj wyłącznie fikcyjne dane, szanuj intymność. |
+
+82,2 − 44,9 = 37,3 punktu procentowego różnicy raportowanej zgodności przy dwóch kryteriach. Przygotuj dwie fikcyjne metryki tego samego opisu: jedna dla deklaracji, druga dla obliczeń z zapisanych dat. Oznacz rodzaj danych, okres, brakujące informacje i status porównania. Nie przewidujemy przebiegu cyklu ani nie podejmujemy decyzji klinicznych. H5P pozostaje powiązany.
+
+
 ## 34. Bibliografia i źródła
 
 Poniższe źródła stanowią podstawę aktualizacji treści. Zalecenia należy stosować z uwzględnieniem populacji, daty publikacji, lokalnych procedur i aktualnych zmian. Dostęp do stron sprawdzono 25 listopada 2026 r.
@@ -1414,6 +1430,8 @@ Poniższe źródła stanowią podstawę aktualizacji treści. Zalecenia należy 
 ---
 
 26. Rzecznik Praw Pacjenta. [Prawo pacjenta do godności i intymności](https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi), PL; dostęp 26.12.2026. Ponownie odczytano [22], art. 5 i 9, odsyłacze bez reprodukcji.
+
+27. Bates-Fraser LC, Wong M, Gaudet MM i wsp. Validity of self-reported menstrual cycle length. Ann Epidemiol. 2026;122:110259. [PMID 42580566](https://pubmed.ncbi.nlm.nih.gov/42580566/), doi:10.1016/j.annepidem.2026.110259. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 ## 35. Nota o aktualizacji i wykorzystaniu materiału
 
