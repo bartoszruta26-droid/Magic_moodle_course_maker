@@ -194,6 +194,26 @@ W parach porównaj przekład polski i [angielski][11] tego samego ustępu. Zapis
 [10]: https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 [11]: https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 
+## 14. Pracownia I. Dwa znaczenia autonomii
+
+W konstytucji duszpasterskiej *Gaudium et spes* 36 [12] rozróżniono uzasadnioną samodzielność praw i metod dotyczących rzeczywistości doczesnej od twierdzenia, że stworzenie jest całkowicie niezależne od Boga. Dokument afirmuje pierwsze znaczenie, drugie odrzuca w przyjętej perspektywie teologicznej. W analizie filozoficznej rozpoznanie różnicy między regułą metody a twierdzeniem ontologicznym pozwala zauważyć ekwiwokację: to samo słowo może mieć różny zakres.
+
+![Dwa znaczenia autonomii według Gaudium et spes 36](media/dwa_znaczenia_autonomii.svg)
+
+Schemat autorski. Wersja tekstowa: A dotyczy właściwych metod dyscypliny i rzetelności badania; B dotyczy metafizycznej niezależności stworzenia od Stwórcy. To rozróżnienie treści dokumentu, nie uzasadnienie empiryczne jednej z metafizyk.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AR7 | Samodzielność metody nazwana zaprzeczeniem Stwórcy. | Odróżnij znaczenia A i B. |
+| AR8 | Tezę teologiczną przedstawiono jako zmierzoną wielkość. | Rozpoznaj odmienny typ uzasadnienia. |
+| AR9 | Rzetelne badanie uznano za zbędne, jeśli autor ma przekonania religijne. | Zachowaj normy właściwe metodzie. |
+| AR10 | Metodologiczną niezależność utożsamiono z dowolnością moralną. | Dokument uwzględnia wymiar odpowiedzialności. |
+| AR11 | Dwa sensy słowa połączono w jednym sylogizmie. | Sprawdź zmianę znaczenia przesłanki. |
+| AR12 | Uczestnika oceniono za osobiste wyznanie zamiast analizy tekstu. | Oceń poprawność argumentacji, nie deklarację. |
+
+**Warsztat:** przygotuj dwa zdania używające słowa autonomia w różnych znaczeniach. Zamień je na precyzyjne parafrazy i sprawdź, czy pierwotna pozorna sprzeczność pozostaje. Przedstaw różnicę w parach, bez obowiązku ujawniania osobistych przekonań. Interaktywny H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. KKK [155–165, The Characteristics of Faith](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html).
@@ -206,5 +226,7 @@ W parach porównaj przekład polski i [angielski][11] tego samego ustępu. Zapis
 7. Sobór Watykański I. [Katalog dokumentów, Dei Filius](https://www.vatican.va/archive/hist_councils/i-vatican-council/index.htm), 1870.
 8. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2.
 9. Rafael. [Szkoła ateńska, domena publiczna](https://commons.wikimedia.org/wiki/File:Escola_de_Atenas.jpg).
+
+12. Sobór Watykański II. [Gaudium et spes, 36](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), EN, 1965. Odczyt 30.12.2026; parafraza i autorski schemat.
 
 Dostęp 26.12.2026. Usunięto niezweryfikowany cytat przypisany Akwinacie i uproszczone etykiety stanowisk; zachowano cztery modele oraz perspektywę tomistyczną. Materiał do niezależnej recenzji; pakiet H5P zapisano, a test jego działania i import Moodle pozostają otwarte.
