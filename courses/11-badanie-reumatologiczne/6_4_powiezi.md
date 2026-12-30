@@ -137,6 +137,21 @@ Rozpiętość dwóch raportowanych przedziałów wynosi 0,17 i 0,09. Nie są to 
 W abstrakcyjnym modelu różnica współczynników wynosi 0,189. Nie jest to różnica grubości ani samodzielny test statystyczny. Przygotuj dwie metryki uwzględniające model, grupę, strukturę i fazę. Nie wykonujemy pomiarów ani procedur. H5P pozostaje powiązany.
 
 
+## 13. Pracownia I. Ciągłość tkankowa, tożsamość anatomiczna i integracja funkcji
+
+Komentarz komisji nomenklaturowej Fascia Research Society [9] rozróżnia trzy powiązane, ale niewymienne pojęcia: tożsamość anatomiczną, ciągłość tkanki łącznej oraz współdziałanie funkcjonalne. Opis połączenia dwóch struktur nie wykazuje automatycznie, że są tą samą strukturą. Zależność funkcjonalna także nie stanowi samodzielnego argumentu za klasyfikacją określonej grupy tkanek jako jednego układu anatomicznego. Jest to propozycja uporządkowania terminologii w komentarzu eksperckim, nie ustalenie trafności diagnostycznej ani skuteczności terapii. W praktycznym materiale dydaktycznym podajemy poziom organizacji, nazwę struktury i rodzaj dowodu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PW37 | Dwie tkanki są połączone, więc nazwano je jedną strukturą. | Rozdziel ciągłość od tożsamości. |
+| PW38 | Współdziałanie oznacza jedną formalną jednostkę anatomiczną. | Ustal przyjęty zakres terminologii. |
+| PW39 | Opis histologiczny potraktowano jako pomiar działania całej kończyny. | Rozdziel poziomy organizacji. |
+| PW40 | Komentarz nazwano badaniem randomizowanym. | Zachowaj typ publikacji. |
+| PW41 | Z połączenia tkanek wyprowadzono pewność co do przyczyny bólu. | Taki wniosek wymaga oddzielnych danych. |
+| PW42 | Terminologię przedstawiono jako potwierdzenie skuteczności zabiegu. | Nie zastępuj badań wynikowych definicją. |
+
+**Warsztat:** opracuj trzy odrębne etykiety abstrakcyjnego schematu: struktura, połączenie, funkcja. Dodaj do każdej warunek, po którego spełnieniu można byłoby uzasadnić dany opis. Nie wykonujemy zabiegów ani pomiarów, nie oceniamy rzeczywistych osób. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Adstrum S i wsp. Defining the fascial system. J Bodyw Mov Ther. 2017;21(1):173–177. [PMID 28167173](https://pubmed.ncbi.nlm.nih.gov/28167173/), doi:10.1016/j.jbmt.2016.11.003.
@@ -152,5 +167,7 @@ W abstrakcyjnym modelu różnica współczynników wynosi 0,189. Nie jest to ró
 7. Pirri C, Pirri N, Porzionato A, Boscolo-Berto R, De Caro R, Stecco C. Inter- and intra-rater reliability of ultrasound measurements of superficial and deep fasciae thickness in upper limb. Diagnostics (Basel). 2022;12(9):2195. [PMID 36140596](https://pubmed.ncbi.nlm.nih.gov/36140596/), doi:10.3390/diagnostics12092195. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 8. Štěpánková T, Quittková A, Čech Z, Machač S. Sonographic measurement of deep fascia parameters — interrater reliability. Surg Radiol Anat. 2024;46(9):1481–1489. [PMID 39014213](https://pubmed.ncbi.nlm.nih.gov/39014213/), doi:10.1007/s00276-024-03423-9. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+9. Fascia Across Scales: A Multidisciplinary Perspective From the Fascia Research Society. [PMID 43209364](https://pubmed.ncbi.nlm.nih.gov/43209364/), EN, abstrakt odczytano 30.12.2026. Komentarz, odsyłacz bez reprodukcji rycin.
 
 Abstrakty EN odczytano 30.12.2026; odsyłacze bez reprodukcji rycin. Recenzja anatomiczna i kliniczna otwarta.
