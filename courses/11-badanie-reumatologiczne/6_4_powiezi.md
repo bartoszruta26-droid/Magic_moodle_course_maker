@@ -105,6 +105,22 @@ Pirri i wsp. [6] opisali połączenia pomiędzy powięzią głęboką a mięśni
 **Zadanie z jednostek:** kwadrat o boku 2 µm ma pole 4 µm²; 1 mm² odpowiada milionowi µm². Przeliczenia dotyczą wyłącznie geometrii abstrakcyjnej. Kursant zapisuje w metryce źródła: materiał, metodę, jednostkę, zakres i niewykazany wniosek. W parach przedstawia poprawne zdanie o wyniku i krytykuje zdanie przekraczające jego zakres. Nie używamy preparatów, obrazowania ani danych pacjentów.
 
 
+## 11. Pracownia G. Ocena powtarzalności i wpływ zakresu badania
+
+Pirri i wsp. [7] porównali oceny grubości powięzi powierzchownej i głębokiej kończyny górnej dokonywane przez dwóch oceniających. Dla przykładowego obszaru autorzy raportowali ICC(2,2) 0,95 (95% CI 0,81–0,98) dla powięzi głębokiej oraz 0,85 (95% CI 0,79–0,88) dla powierzchownej. Wyniki powinny być interpretowane w kontekście sposobu analizy, przygotowania oceniających i obszaru anatomii. Wysoka względna powtarzalność nie informuje bezpośrednio o wielkości błędu w jednostkach długości, nie stanowi dowodu, że metody są zamienne, i nie rozstrzyga o przyczynie dolegliwości.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PW25 | ICC 0,95 nazwano 95% poprawnych rozpoznań. | Rozróżnij powtarzalność i trafność diagnostyczną. |
+| PW26 | Przedział ufności zastąpił zakres typowych grubości tkanki. | To niepewność oszacowania statystyki. |
+| PW27 | Wynik jednej warstwy przypisano innej. | Zachowaj zakres i nazwę struktury. |
+| PW28 | Dwie osoby oceniające nazwano dwiema niezależnymi próbami pacjentów. | Odróżnij role i jednostki obserwacji. |
+| PW29 | Wynik z ramienia uogólniono na wszystkie obszary. | Wskaż ograniczenia lokalizacji. |
+| PW30 | Powtarzalność przedstawiono jako dowód skuteczności zabiegu. | Wymagane są odrębne wyniki kliniczne. |
+
+Rozpiętość dwóch raportowanych przedziałów wynosi 0,17 i 0,09. Nie są to wielkości błędu w milimetrach ani samodzielny test różnicy ICC. W metryce fikcyjnej tabeli zapisz model współczynnika, ocenianą cechę i jednostkę wyniku. Nie wykonujemy obrazowania ani zabiegów. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Adstrum S i wsp. Defining the fascial system. J Bodyw Mov Ther. 2017;21(1):173–177. [PMID 28167173](https://pubmed.ncbi.nlm.nih.gov/28167173/), doi:10.1016/j.jbmt.2016.11.003.
@@ -116,5 +132,7 @@ Pirri i wsp. [6] opisali połączenia pomiędzy powięzią głęboką a mięśni
 5. Pirri C i wsp. An anatomical comparison of the fasciae of the thigh: A macroscopic, microscopic and ultrasound imaging study. J Anat. 2021;238(4):999–1009. [PMID 33219512](https://pubmed.ncbi.nlm.nih.gov/33219512/), doi:10.1111/joa.13360. EN, abstrakt odczytano 30.12.2026.
 
 6. Pirri C, Petrelli L, Guidolin D i wsp. Myofascial junction: emerging insights into the connection between deep/muscular fascia and muscle. Clin Anat. 2024;37(5):534–545. [PMID 38476005](https://pubmed.ncbi.nlm.nih.gov/38476005/), doi:10.1002/ca.24148. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+7. Pirri C, Pirri N, Porzionato A, Boscolo-Berto R, De Caro R, Stecco C. Inter- and intra-rater reliability of ultrasound measurements of superficial and deep fasciae thickness in upper limb. Diagnostics (Basel). 2022;12(9):2195. [PMID 36140596](https://pubmed.ncbi.nlm.nih.gov/36140596/), doi:10.3390/diagnostics12092195. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Abstrakty EN odczytano 30.12.2026; odsyłacze bez reprodukcji rycin. Recenzja anatomiczna i kliniczna otwarta.
