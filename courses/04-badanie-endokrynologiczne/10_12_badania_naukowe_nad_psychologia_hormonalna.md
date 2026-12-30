@@ -164,6 +164,21 @@ Ramachandran i wsp. [9] przeprowadzili wywiady jakościowe z 20 osobami w wieku 
 
 **Ćwiczenie:** dla pięciu fikcyjnych rekordów dwa zawierają czas potwierdzony, dwa przybliżony i jeden nieustalony. Nie uśredniaj czasów nieznanych z potwierdzonymi. Sporządź neutralny opis ograniczeń, bez danych biologicznych i interwencji. H5P pozostaje powiązany.
 
+## 12. Pracownia J — faza okołodobowa a czas od przebudzenia
+
+Bowles i wsp. [10] analizowali odpowiedź kortyzolową w dwóch wielodniowych projektach laboratoryjnych obejmujących łącznie 34 dorosłych. W obu projektach obserwowano zależność miary przyrostu kortyzolu od fazy okołodobowej, utrzymującą się po uwzględnieniu wcześniejszego snu. Faza rytmu biologicznego, wskazanie zegara i czas od przebudzenia to trzy odrębne osie opisu. Badanie nie określa optymalnej godziny snu u jednostki, nie rozstrzyga wszystkich sporów o mechanizm CAR i nie jest instrukcją samodzielnego badania. Porównując [5–6] i [10], trzeba uwzględnić różny materiał biologiczny oraz definicję badanego kontrastu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PH37 | Fazę rytmu utożsamiono z godziną na zegarze. | Określ obie osie niezależnie. |
+| PH38 | 34 osoby opisano jako 34 pojedyncze obserwacje. | Dane są powtarzane. |
+| PH39 | Dwa projekty nazwano dwiema niezależnymi populacjami po 34 osoby. | Zachowaj podaną łączną liczebność. |
+| PH40 | Wynik po uwzględnieniu snu nazwano wykluczeniem wszystkich czynników zakłócających. | Uwzględnij ograniczenia modelu. |
+| PH41 | Związek fazy i przyrostu nazwano wskazaniem do zmiany pory snu. | Rozdziel analizę i poradę kliniczną. |
+| PH42 | Brak danych fazy zastąpiono godziną przebudzenia. | Zapisz brak i metodę. |
+
+**Ćwiczenie:** dwie abstrakcyjne osie mają jednakowy odstęp A–B, ale inny punkt odniesienia. Narysuj je równolegle, zaznacz wspólny odstęp, a nie wspólny początek. To model porównania metadanych, bez rzeczywistych pomiarów, manipulacji snem i interpretacji hormonalnej. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. STROBE Initiative. [Checklists for observational studies](https://www.strobe-statement.org/checklists/).
@@ -181,5 +196,7 @@ Ramachandran i wsp. [9] przeprowadzili wywiady jakościowe z 20 osobami w wieku 
 8. Effects of Exposure to Life Stressors, Perceived Stress, and Psychopathological Symptoms on Cortisol Awakening Response: Individual Differences in Resilience. [PMID 40392433](https://pubmed.ncbi.nlm.nih.gov/40392433/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne. Recenzja kliniczna i metodologiczna otwarta.
 
 9. Ramachandran N, Smyth N, Joban S i wsp. Experiences of participating in cortisol awakening response research. Compr Psychoneuroendocrinol. 2024;20:100276. [PMID 39801533](https://pubmed.ncbi.nlm.nih.gov/39801533/), DOI 10.1016/j.cpnec.2024.100276. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. Bowles NP, Thosar SS, Butler MP i wsp. The circadian system modulates the cortisol awakening response in humans. Front Neurosci. 2022;16:995452. [PMID 36408390](https://pubmed.ncbi.nlm.nih.gov/36408390/), DOI 10.3389/fnins.2022.995452. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Dostęp: 24 i 30.12.2026. Materiał do niezależnej recenzji i próby importu.
