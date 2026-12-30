@@ -183,6 +183,21 @@ Kasumagić-Halilović [10] opisała badanie z Sarajewa obejmujące 104 osoby z �
 
 **Ćwiczenie:** dwa fikcyjne modele przestrzenne mają 20 i 40 znaczników; odpowiednio 5 i 10 posiadają umowną cechę koloru. W obu udział wynosi 25%, ale liczby bezwzględne są różne. Przy porównywaniu kart zapisz urządzenie modelowe, obszar, mianownik i status powtarzalności. Jeżeli jeden z tych elementów nie jest znany, nie obliczaj zastępczej miary na podstawie innej figury. H5P pozostaje powiązany.
 
+## 14. Stacja L — wskaźnik pochodny i zakres jego walidacji
+
+Kasprzak, Sicińska i Sinclair [11] zaproponowali w 2019 r. miarę wyprowadzoną z ilościowego opisu obrazów trichoskopowych, porównując ją z oceną wizualną w skali Sinclaira. Opisali silny związek między wynikiem tradycyjnej oceny a wielkością złożoną uwzględniającą grubość włosów. Wynik pochodny ma odrębną definicję od bezpośrednio odnotowanej oceny wizualnej. Opracowanie zależności w danym zbiorze nie jest dowodem, że każdy przyszły przypadek zostanie jednakowo sklasyfikowany przez obie metody. Nie odtwarzamy wzoru źródłowego ani skali i nie wykonujemy trichoskopii.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SG61 | Wynik pochodny nazwano bezpośrednią obserwacją. | Zachowaj metodę i pochodzenie. |
+| SG62 | Korelację utożsamiono z identycznością każdej wartości. | Rozróżnij zależność i zgodność. |
+| SG63 | Wskaźnik złożony zastąpił wszystkie cechy obrazu. | Zachowaj dane składowe. |
+| SG64 | Opracowanie miary uznano za walidację we wszystkich populacjach. | Zapisz zakres dowodów. |
+| SG65 | Wynik skali opisano jako wartość człowieka. | Nie utożsamiaj godności z pomiarem. |
+| SG66 | Uczestnika proszono o prawdziwe zdjęcie skóry głowy. | Użyj abstrakcyjnych figur. |
+
+**Ćwiczenie:** dwa fikcyjne modele opisują figury A=(2,6) i B=(3,4). Iloczyn liczb jest jednakowy, wynosi 12. Składniki są różne. To przykład wyłącznie matematyczny, nie wzór skali i nie wartości kliniczne. Przygotuj tabelę zawierającą źródło, nazwę właściwości, sposób jej odnotowania i status porównywalności. Wskaż, której informacji brakuje do uzasadnienia wymienności dwóch opisów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Comparison Between Trichoscopic and Histopathological Evaluations of Hair Parameters. [PMID 35592733](https://pubmed.ncbi.nlm.nih.gov/35592733/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; przykłady i grafiki fikcyjne. Recenzja kliniczna otwarta.
@@ -204,3 +219,5 @@ Kasumagić-Halilović [10] opisała badanie z Sarajewa obejmujące 104 osoby z �
 9. Robbins C, Mirmirani P, Messenger AG i wsp. [What women want - quantifying the perception of hair amount: an analysis of hair diameter and density changes with age in caucasian women](https://pubmed.ncbi.nlm.nih.gov/22524482/). Br J Dermatol. 2012;167(2):324–332. DOI: 10.1111/j.1365-2133.2012.11010.x. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 10. Kasumagić-Halilović E. Trichoscopic Findings in Androgenetic Alopecia. Med Arch. 2021;75(2):109–111. [PMID 34219869](https://pubmed.ncbi.nlm.nih.gov/34219869/), DOI 10.5455/medarh.2021.75.109-111. EN/Bośnia i Hercegowina; abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kliniczna otwarta.
+
+11. Kasprzak M, Sicińska J, Sinclair R. The Trichoscopy Derived Sinclair Scale: Enhancing visual assessment through quantitative trichoscopy. Australas J Dermatol. 2019;60(2):134–136. [PMID 30565210](https://pubmed.ncbi.nlm.nih.gov/30565210/), DOI 10.1111/ajd.12964. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kliniczna otwarta.
