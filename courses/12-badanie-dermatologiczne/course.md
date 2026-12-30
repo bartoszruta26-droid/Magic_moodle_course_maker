@@ -258,6 +258,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 10.3.2. Struktury i kolory
 - 10.3.3. Granice kompetencji
 
+[Teoria](modul-10/10-03/rozdzial.md)
+
 ## Moduł 11. Zmiany nowotworowe
 
 ### 11.1. Ocena ryzyka
