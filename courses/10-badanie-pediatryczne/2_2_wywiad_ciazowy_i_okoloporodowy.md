@@ -155,6 +155,21 @@ Genowska i wsp. [8] analizowali polskie dane o urodzeniach z lat 2010–2019. Z 
 **Ćwiczenie:** oblicz udział 3 745 239/3 849 388, około 97,3%. Jest to udział rekordów objętych analizą, nie kompletność dokumentacji jednego dziecka. Przygotuj krótką metrykę okresu, populacji i źródła. H5P pozostaje powiązany.
 
 
+### Stacja J. Kiedy wykonany pomiar nie staje się dostępną informacją
+
+W badaniu EN-INDEPTH [9] rozróżniono fakt ważenia noworodka, zgłoszenie wartości w ankiecie i dostępność karty zdrowia zawierającej wynik. W całej analizowanej grupie raportowano odpowiednio 62,4%, 53,8% i 21,1%. Występowały różnice między ośrodkami; miejsca porodu i inne okoliczności wiązały się z dostępnością pomiaru i informacji. Autorzy odnotowali zagęszczenie zapisów na wielokrotnościach 500 g. Nie oznacza to, że każda wartość okrągła jest nieprawdziwa ani że dokładny pomiar powinien być zastępowany przypuszczeniem. Nie można też z samych trzech odsetków odtworzyć pełnej tabeli nakładania się kategorii.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WC43 | Fakt ważenia uznano za udokumentowaną wartość. | Oddziel zdarzenie od wyniku i dostępności zapisu. |
+| WC44 | 53,8% potraktowano jako udział wśród 62,4% bez sprawdzenia mianownika. | Obie miary raportowano względem całej grupy dzieci. |
+| WC45 | Brak karty nazwano dowodem braku pomiaru. | Wniosek nie wynika z informacji. |
+| WC46 | Różnicę 62,4−53,8 nazwano liczbą dzieci. | To 8,6 punktu procentowego. |
+| WC47 | Zależność grupową przypisano konkretnej rodzinie. | Zachowaj indywidualny status niepewności. |
+| WC48 | Dostępność dokumentu pomylono z jego kompletnością. | Osobno zaznacz dostęp i zawartość. |
+
+**Ćwiczenie:** w fikcyjnej bazie 100 kart 70 zawiera potwierdzenie pomiaru, 60 zgłoszoną wartość i 25 dokument źródłowy. Bez danych o przecięciach oblicz wyłącznie trzy udziały brzegowe. Nie ustalaj, ile konkretnych kart łączy wszystkie trzy cechy. Przygotuj krótkie neutralne objaśnienie dla opiekuna. Nie używamy danych dzieci ani nie wyznaczamy parametrów klinicznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Preterm and low birth weight](https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/preterm-and-low-birth-weight), EN, odczyt 30.12.2026.
@@ -171,5 +186,7 @@ Genowska i wsp. [8] analizowali polskie dane o urodzeniach z lat 2010–2019. Z 
 7. Unisa S, Dhillon P, Anand E, Sahoo H, Agarwal PK. Data quality of birthweight reporting in India: Evidence from cross-sectional surveys and service statistics. SSM Popul Health. 2022;19:101220. [PMID 36160303](https://pubmed.ncbi.nlm.nih.gov/36160303/) · [pełny tekst, tabela 2](https://www.sciencedirect.com/science/article/pii/S2352827322001999). Abstrakt i tabela 2 odczytane 30.12.2026. Wykres autorski na podstawie danych, nie reprodukcja ryciny.
 
 8. Genowska A, Strukcinskiene B, Bochenko-Łuczyńska J i wsp. Reference Values for Birth Weight in Relation to Gestational Age in Poland and Comparison with the Global Percentile Standards. J Clin Med. 2023;12(17):5736. [PMID 37685803](https://pubmed.ncbi.nlm.nih.gov/37685803/) · [pełny tekst §2.3](https://www.mdpi.com/2077-0383/12/17/5736). Odczyt 30.12.2026. Wykres autorski; odsyłacze bez reprodukcji rycin klinicznych.
+
+9. Birthweight data completeness and quality in population-based surveys: EN-INDEPTH study. [PMID 33557859](https://pubmed.ncbi.nlm.nih.gov/33557859/). EN, abstrakt odczytano 30.12.2026.
 
 Recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów.
