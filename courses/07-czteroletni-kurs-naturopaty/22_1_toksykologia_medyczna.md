@@ -135,6 +135,21 @@ Portal Pacjent.gov.pl [8] oraz Ministerstwo Zdrowia [9] podkreślają znaczenie 
 
 **Warsztat:** opracuj krótką, czytelną kartę profilaktyczną z czterema polami: zasada, źródło, odpowiedzialna osoba i status. W 10 fikcyjnych kartach sześć zawiera źródło i cztery potwierdzoną informację o przekazaniu zasad. Liczby opisują dokumenty, nie ryzyko zatrucia. Nie testujemy zabezpieczeń na dzieciach. H5P pozostaje powiązany.
 
+## Pracownia jasnego wezwania pomocy i dostępności komunikatu
+
+Oficjalne informacje systemu numeru alarmowego 112 [10] podkreślają znaczenie współpracy z operatorem, wskazania miejsca zdarzenia i przekazania istotnych informacji. Przy podejrzeniu zatrucia wezwania pomocy nie odkłada się do czasu wyjaśnienia wszystkich okoliczności. Nie wchodzi się do niebezpiecznego miejsca w celu pozyskania danych i nie podejmuje prób samodzielnego leczenia. W sytuacji faktycznej należy postępować zgodnie z poleceniami operatora lub dyspozytora medycznego. W ćwiczeniu posługujemy się wyłącznie fikcyjnymi zapisami, nie wykonujemy żadnych rzeczywistych połączeń alarmowych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TZ19 | Nieznane szczegóły mają opóźniać wezwanie pomocy. | W realnym podejrzeniu zatrucia natychmiast wezwij 112. |
+| TZ20 | W raporcie pominięto miejsce zdarzenia. | Podaj dostępne informacje pozwalające je zlokalizować. |
+| TZ21 | Zgłaszający chce wrócić do niebezpiecznego miejsca. | Zachowaj bezpieczeństwo i stosuj polecenia służb. |
+| TZ22 | Niewiadomą uzupełniono przypuszczeniem. | Powiedz, czego nie wiadomo. |
+| TZ23 | Symulacja ma wymagać realnego połączenia. | Użyj fikcyjnej rozmowy bez telefonu alarmowego. |
+| TZ24 | Zakończenie rozmowy utożsamiono z zakończeniem zagrożenia. | Stosuj polecenia służb; nie wyciągaj takiego wniosku. |
+
+**Warsztat:** przygotuj dostępny tekstowo model karty zgłoszenia: miejsce, ogólny charakter zdarzenia, dostępne informacje o stanie osoby, status wezwania pomocy. Partner sprawdza czytelność, brak niepotwierdzonych danych i zachowanie pierwszeństwa pomocy. Nie omawiamy substancji, ilości, mechanizmów zatruć ani metod leczenia. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. World Health Organization. Guidelines for establishing a poison centre [Internet]. 2020 [cyt. 24.12.2026]. https://www.who.int/publications/i/item/9789240009523
@@ -149,5 +164,7 @@ Portal Pacjent.gov.pl [8] oraz Ministerstwo Zdrowia [9] podkreślają znaczenie 
 
 8. Pacjent.gov.pl. [Jak przechowywać leki](https://pacjent.gov.pl/jak-przechowywac-leki). PL, odczyt 30.12.2026.
 9. Ministerstwo Zdrowia. [Przechowywanie i utylizacja leków](https://www.gov.pl/web/zdrowie/przechowywanie-i-utylizacja-lekow). PL, odczyt 30.12.2026. Parafrazy autorskie; scenariusz profilaktyczny.
+
+10. Numer alarmowy 112. [Jak zgłaszać?](https://www.gov.pl/web/numer-alarmowy-112/jak-zglaszac). PL, odczyt 31.12.2026. Parafraza autorska; scenariusz profilaktyczno-edukacyjny.
 
 **Status:** opracowanie szkoleniowe do niezależnej recenzji toksykologicznej i testu importu Moodle.
