@@ -33,6 +33,23 @@ W zbiorze 12 syntetycznych pozycji dziewięć zawiera relację rodzinną, siedem
 
 H5P: cztery klikalne pola, wybór etapów infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: powyższe karty. Nie przeprowadzamy rzeczywistych testów ani wywiadów rodzinnych. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle i niezależna recenzja kliniczna pozostają otwarte.
 
+## Stacja D. Obecność informacji nie oznacza wystarczającej kompletności
+
+Powell i wsp. [2] przeanalizowali 390 papierowych kart medycznych w podstawowej opiece zdrowotnej w jednym regionie. Ponad 99% zawierało pewne informacje dotyczące wywiadu rodzinnego, lecz mniej niż 4% uznano za dostatecznie szczegółowe do oceny ryzyka badanych chorób przewlekłych. Często brakowało wieku wystąpienia choroby, strony rodziny i informacji o dalszych krewnych. Wynik nie może być przeniesiony bezpośrednio na aktualne elektroniczne rejestry innych placówek. Wskazuje na potrzebę odróżniania obecności pola od kompletności jego treści. Nie jest podstawą ustalania indywidualnego ryzyka.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FH7 | Pole wywiadu zawiera tylko słowo „odnotowano”. | Nie uznawaj automatycznie za kompletną historię. |
+| FH8 | 390 kart potraktowano jako liczbę krewnych. | Zachowaj jednostkę analizy. |
+| FH9 | Brak wieku zdarzenia zastąpiono wiekiem wpisu. | Rozdziel obie informacje. |
+| FH10 | Nie ustalono strony rodziny, lecz wpisano przypuszczenie. | Oznacz brak. |
+| FH11 | Mniej niż 4% uznano za odsetek osób z chorobą. | To miara kompletności w konkretnym audycie. |
+| FH12 | Relację rodzinną wykorzystano do oceny zdrowia bez konsultacji. | Ogranicz zadanie do dokumentowania. |
+
+**Ćwiczenie:** w 25 fikcyjnych kartach 24 zawierają dowolny zapis o rodzinie i siedem komplet wymaganych w scenariuszu metadanych. Udziały to 96% i 28% wszystkich kart, nie oszacowania ryzyka. Przygotuj komunikat dla zespołu wskazujący obie miary i niewiadome. Nie zbieraj danych prawdziwych rodzin. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC i MedlinePlus Genetics, odsyłacze w [rozdziale teoretycznym](rozdzial.md). Parafrazy, diagram i scenariusze autorskie.
+
+2. Powell KP, Christianson CA, Hahn SE i wsp. Collection of family health history for assessment of chronic disease risk in primary care. N C Med J. 2013;74(4):279–286. [PMID 24044144](https://pubmed.ncbi.nlm.nih.gov/24044144/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
