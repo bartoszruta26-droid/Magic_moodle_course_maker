@@ -149,6 +149,21 @@ Badanie dotyczące ekspozycji na ważne zdarzenia stresowe, odczuwanego stresu i
 
 **Ćwiczenie:** w dwóch abstrakcyjnych zestawieniach liczby zdarzeń to 2 i 6, lecz liczba odpowiedzi w ankiecie wynosi odpowiednio 10 i 20. Nie obliczaj z nich stężenia ani ryzyka klinicznego. Opisz różne jednostki i okresy oraz zaproponuj właściwe oznaczenie niewiadomej. H5P pozostaje powiązany.
 
+## 11. Pracownia I — obciążenie uczestnika i trafność ekologiczna
+
+Ramachandran i wsp. [9] przeprowadzili wywiady jakościowe z 20 osobami w wieku 46–82 lat po udziale w badaniu CAR prowadzonym w warunkach domowych. W relacjach uczestników pojawiało się obciążenie związane z procedurą, zmiany zwykłych porannych czynności i niepewność co do ustalenia momentu przebudzenia. To obserwacje jakościowe, które pomagają rozpoznać ograniczenia projektu, lecz nie mierzą częstości tych doświadczeń w całej populacji ani nie określają skutku ilościowego dla stężenia kortyzolu. Nie wykonujemy pobierania próbek ani manipulacji snem.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PH31 | Wywiady z 20 osobami nazwano reprezentatywnym pomiarem populacyjnym. | Zachowaj rodzaj i zakres badania. |
+| PH32 | Relację o trudności utożsamiono z ilościowym wynikiem hormonalnym. | Rozdziel metody i jednostki. |
+| PH33 | Niepewny czas wpisano jako dokładny. | Oznacz przedział lub brak potwierdzenia. |
+| PH34 | Uczestnika obwiniono za niejasność definicji. | Zapisz ograniczenie instrukcji bez wartościowania osoby. |
+| PH35 | Zmianę codziennej rutyny pominięto w metryce. | Zachowaj kontekst badania. |
+| PH36 | Wynik jakościowy ma wyznaczyć indywidualne leczenie. | To analiza metodologiczna. |
+
+**Ćwiczenie:** dla pięciu fikcyjnych rekordów dwa zawierają czas potwierdzony, dwa przybliżony i jeden nieustalony. Nie uśredniaj czasów nieznanych z potwierdzonymi. Sporządź neutralny opis ograniczeń, bez danych biologicznych i interwencji. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. STROBE Initiative. [Checklists for observational studies](https://www.strobe-statement.org/checklists/).
@@ -164,5 +179,7 @@ Badanie dotyczące ekspozycji na ważne zdarzenia stresowe, odczuwanego stresu i
 7. Petrowski K, Schmalbach B, Stalder T. Morning and evening type: The cortisol awakening response in a sleep laboratory. Psychoneuroendocrinology. 2020;112:104519. [PMID 31794949](https://pubmed.ncbi.nlm.nih.gov/31794949/), DOI 10.1016/j.psyneuen.2019.104519. EN, abstrakt i streszczenie wyników wydawcy odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
 
 8. Effects of Exposure to Life Stressors, Perceived Stress, and Psychopathological Symptoms on Cortisol Awakening Response: Individual Differences in Resilience. [PMID 40392433](https://pubmed.ncbi.nlm.nih.gov/40392433/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne. Recenzja kliniczna i metodologiczna otwarta.
+
+9. Ramachandran N, Smyth N, Joban S i wsp. Experiences of participating in cortisol awakening response research. Compr Psychoneuroendocrinol. 2024;20:100276. [PMID 39801533](https://pubmed.ncbi.nlm.nih.gov/39801533/), DOI 10.1016/j.cpnec.2024.100276. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Dostęp: 24 i 30.12.2026. Materiał do niezależnej recenzji i próby importu.
