@@ -150,6 +150,21 @@ CCEO kan. 192 §1 i 193 §1–3 [12] opisują zakres troski biskupa eparchialneg
 
 **Warsztat:** opracuj neutralną notę o potrzebach fikcyjnej wspólnoty i źródłach wymagających konsultacji. Wskaż kompetentną rolę bez ustanawiania urzędów ani przypisywania konkretnej osobie władzy. H5P pozostaje powiązany.
 
+## Pracownia współpracy eparchii i ochrony życia liturgicznego
+
+CCEO kan. 199 §1–3 [14] określa odpowiedzialność biskupa eparchialnego za życie liturgiczne powierzonej mu eparchii, z uwzględnieniem przepisów i prawowitych zwyczajów własnego Kościoła sui iuris. Kanon 202 dotyczy współpracy biskupów eparchialnych różnych Kościołów sui iuris sprawujących władzę na tym samym terytorium. Przewiduje okresowe uzgadnianie działań służących wspólnym celom kościelnym. Dla katechezy o tradycjach aleksandryjskiej i antiocheńskiej ważne jest rozróżnienie troski o własne dziedzictwo od współpracy pomiędzy wspólnotami. Nie oznacza to automatycznego zjednoczenia ich struktur ani możliwości samodzielnego stanowienia norm przez prowadzącego zajęcia. Konkretne kompetencje ocenia się według właściwego prawa.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| TA43 | Wspólne spotkanie biskupów nazwano połączeniem eparchii. | Oddziel współpracę i zmianę struktury kanonicznej. |
+| TA44 | Własny zwyczaj liturgiczny uznano za normę każdego Kościoła. | Zidentyfikuj zakres i podstawę prawną. |
+| TA45 | Opis kanonu przedstawiono jako osobistą nominację. | Rozdziel normę i akt właściwej władzy. |
+| TA46 | Troskę o życie liturgiczne nazwano wyłącznie funkcją ceremonialną. | Uwzględnij odpowiedzialność określoną w kan. 199. |
+| TA47 | Współpracę utożsamiono z narzuceniem jednego obrządku. | Zachowaj odrębność dziedzictwa. |
+| TA48 | Fikcyjna karta ma rozstrzygać rzeczywiste uprawnienia. | Potrzebna właściwa konsultacja kanonistyczna. |
+
+**Warsztat:** przygotuj modelowy opis wspólnego spotkania edukacyjnego dwóch eparchii. Odróżnij cel, kompetencje organizatorów, źródło normy oraz zakres wniosku. Nie ustanawiaj urzędów, nie przypisuj władzy uczestnikom i nie wykonuj obrzędów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja generalna, 16 grudnia 2026](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), PL.
@@ -173,3 +188,5 @@ CCEO kan. 192 §1 i 193 §1–3 [12] opisują zakres troski biskupa eparchialneg
 13. Franciszek. [De concordia inter Codices](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2016/09/15/0646/01457.html), IT, 2016. Odczyt 30.12.2026. Parafrazy autorskie; recenzja kanonistyczna otwarta.
 
 Odczyt wszystkich 30.12.2026. Odsyłacze bez reprodukcji dokumentów. Tekst i zadania autorskie; porównanie z oryginalnym programem, recenzja i Moodle otwarte.
+
+14. Jan Paweł II. [CCEO, kan. 199 i 202](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, 1990; odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
