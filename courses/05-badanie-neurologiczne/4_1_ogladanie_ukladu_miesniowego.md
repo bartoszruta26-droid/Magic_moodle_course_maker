@@ -840,4 +840,21 @@ W zbiorze 18 fikcyjnych notatek 12 zawiera stronę, 10 opis warunków, a 8 oba p
 
 ---
 
+## 30. Warsztat: różne miary wielkości mięśnia i ich porównywalność
+
+W analizie danych z trzech wcześniejszych badań 67 młodych mężczyzn [16] porównano zmiany obwodu ramienia ze zmianą grubości mięśni ocenianą ultrasonograficznie. Obie miary wykazały zmianę grupową, odpowiednio +4,9% i +3,9%. W analizie par nie stwierdzono statystycznie istotnej różnicy tych zmian, jednak nie wykazano ich równoważności. Brak istotnej różnicy nie jest dowodem równoważności. Obwód kończyny obejmuje także tkanki inne niż mięsień, a grubość mięśnia nie jest tożsama z jego objętością ani funkcją. Badanie w konkretnej próbie nie ustanawia wartości referencyjnych dla osób z chorobami neurologicznymi. Nie przeprowadzamy rzeczywistych pomiarów ani treningu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| M07 | Obwód przepisano jako grubość mięśnia. | Zachowaj nazwę miary. |
+| M08 | Brak istotnej różnicy nazwano równoważnością. | Rozdziel oba wnioski. |
+| M09 | 67 uczestników nazwano 67 obserwacjami sparowanymi bez potwierdzenia. | Zachowaj liczebność osób i status par. |
+| M10 | Procent zmiany opisano w jednostkach długości. | Przywróć jednostkę. |
+| M11 | Wynik zdrowej próby uznano za normę kliniczną. | Ogranicz zakres uogólnienia. |
+| M12 | Wielkość mięśnia z fikcyjnego raportu ma przesądzić o jego sile. | Rozróżnij cechę morfologiczną i funkcję. |
+
+**Ćwiczenie:** dwie abstrakcyjne serie rozpoczynają się od 20 i 40 jednostek, a kończą odpowiednio na 22 i 44. W obu względna zmiana to 10%, lecz zmiany bezwzględne wynoszą 2 i 4. To dane matematyczne, nie pomiar mięśnia. Przygotuj opis metryki bez wykonywania badania. H5P pozostaje powiązany.
+
+16. Evaluating the results of resistance training using ultrasound or flexed arm circumference: A case for keeping it simple? [PMID 33426361](https://pubmed.ncbi.nlm.nih.gov/33426361/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny. Recenzja kliniczna otwarta.
+
 **Powiązanie z kolejnym rozdziałem:** rozdział 4.1 opisuje oglądanie i dokumentowanie widocznych cech układu mięśniowego. Następny rozdział 4.2 powinien rozwijać obiektywną ocenę siły mięśniowej, w tym skalę Lovetta/MRC, badanie proksymalne i dystalne, próby przeciw grawitacji, opór, męczliwość oraz ograniczenia wynikające z bólu i zaburzeń współpracy.
