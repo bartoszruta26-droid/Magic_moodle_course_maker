@@ -116,6 +116,21 @@ W *Amoris laetitia* 54 [6] Franciszek potępia przemoc wobec kobiet i w rodzinie
 
 **Ćwiczenie redakcyjne:** porównaj dwa fikcyjne ogłoszenia o konsultacji organizacyjnej. Jedno obiecuje możliwość odmowy i dostęp do wsparcia, drugie nakłada obowiązek wspólnego spotkania niezależnie od sytuacji. Wskaż elementy ryzyka i zaproponuj bezpieczniejszą treść informacyjną. Nie odgrywamy przemocy, nie przypisujemy uczestnikom ról osób krzywdzonych i nie zbieramy świadectw. Nie jest to terapia ani poradnictwo indywidualne.
 
+## 10. Pracownia J. Granica między dialogiem a obowiązkiem ochrony
+
+W *Amoris laetitia* 241–242 [7] Franciszek wskazuje, że ochrona godności małżonka i dobra dzieci może wymagać zdecydowanego przeciwstawienia się przemocy i krzywdzeniu, a w określonych sytuacjach również oddzielenia się w celu zapewnienia bezpieczeństwa. Nauczanie to nie jest instrukcją rozstrzygania indywidualnych spraw małżeńskich ani zastępstwem dla pomocy prawnej, medycznej i specjalistycznej. W kursie odróżniamy zwykły spór organizacyjny od sytuacji przemocy. W niebezpiecznej relacji nie oczekujemy od osoby krzywdzonej podjęcia rozmowy, uzyskania zgody sprawcy lub wykonania ćwiczeń pojednawczych. Nie nakładamy na dzieci roli pośredników.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| BP31 | Odmowę niebezpiecznego kontaktu przedstawiono jako brak miłości. | Ochrona godności i bezpieczeństwa jest uzasadniona. |
+| BP32 | Dziecko ma przekazywać wiadomości między skonfliktowanymi dorosłymi. | Nie przerzucaj na dziecko odpowiedzialności za konflikt. |
+| BP33 | Pomoc ma zależeć od zgody osoby krzywdzącej. | Zapewnij niezależną drogę właściwej pomocy. |
+| BP34 | Fragment dokumentu religijnego przedstawiono jako zakaz korzystania z ochrony prawnej. | Odczytaj zakres nauczania; nie ograniczaj praw osoby. |
+| BP35 | Uczestnika proszono o odegranie doświadczenia przemocy. | Nie odgrywać; stosować neutralne fikcyjne materiały. |
+| BP36 | W realnym zagrożeniu oczekuje się na rozstrzygnięcie grupy. | Natychmiast wezwać 112. |
+
+Przygotuj krótki neutralny komunikat informacyjny o dostępnym wsparciu, który nie zawiera zachęty do konfrontacji i nie uzależnia pomocy od deklaracji religijnej. Nie ustalamy indywidualnych rozwiązań dla rzeczywistych rodzin. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–139](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016.
@@ -127,3 +142,5 @@ W *Amoris laetitia* 54 [6] Franciszek potępia przemoc wobec kobiet i w rodzinie
 5. Franciszek. [Amoris laetitia, 103–105, PDF s. 32–33](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=33), PL, 2016, odczyt 29.12.2026. Parafraza i fikcyjne ćwiczenia, nie program terapii ani mediacji. Recenzja pastoralna otwarta.
 
 6. Franciszek. [Amoris laetitia, 54, PDF s. 18](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=18), PL, 2016, odczyt 30.12.2026. Parafraza i fikcyjne ćwiczenia; recenzja pastoralna otwarta.
+
+7. Franciszek. [Amoris laetitia 241–242](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=75), PL, 2016, odczyt 30.12.2026. Parafraza autorska; recenzja pastoralna i prawna otwarta.
