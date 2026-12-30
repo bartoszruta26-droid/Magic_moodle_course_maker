@@ -166,6 +166,21 @@ Art. 13–14 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta w tekście jedn
 
 W 24 fikcyjnych rekordach 16 ma wskazany cel, 15 potwierdzony zakres niezbędnych pól, 11 oba. Oba: 45,8%; tylko cel: pięć; tylko zakres: cztery; żadne: cztery. Dane nie dowodzą legalności przekazania. Dla każdej z dwóch przykładowych kart przygotuj minimalny zestaw sztucznych informacji, zaznacz odbiorcę i brakujące potwierdzenia. Jeżeli nie ma podstawy do ujawnienia, nie wykonujemy transferu. Nie kontaktujemy się z rzeczywistymi osobami. H5P pozostaje powiązany.
 
+### Pracownia informacji przystępnej i granic kompetencji
+
+Artykuł 9 ustawy o prawach pacjenta oraz omówienie Rzecznika Praw Pacjenta [12] wiążą przystępność informacji o stanie zdrowia z uprawnieniami osoby wykonującej zawód medyczny i zakresem udzielanych przez nią świadczeń. Udzielenie pomocy w zrozumieniu informacji organizacyjnej nie jest uprawnieniem do interpretowania rozpoznania lub proponowania leczenia. W organizacji opieki należy oddzielić potrzebę uzyskania wyjaśnienia od decyzji o tym, kto może je przekazać. Przepis ma zastosowanie w swoim ustawowym zakresie; przed wykorzystaniem materiału trzeba sprawdzić aktualny tekst i zawodowe uprawnienia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OI1 | Opis terminu wizyty utożsamiono z poradą kliniczną. | Rozdziel informację organizacyjną od medycznej. |
+| OI2 | Nieznane znaczenie wyniku zastąpiono własnym wyjaśnieniem. | Zapisz potrzebę kontaktu z uprawnioną osobą, nie zgaduj. |
+| OI3 | Osoba prosi o prostsze sformułowanie. | Przekaż jej potrzebę bez stereotypów i obwiniania. |
+| OI4 | Przystępna informacja oznacza automatycznie zgodę na świadczenie. | Rozdziel informowanie, zrozumienie i zgodę. |
+| OI5 | Prośba osoby bliskiej jest jedyną przesłanką ujawnienia danych. | Sprawdź uprawnienie i zakres; nie ujawniaj bez podstawy. |
+| OI6 | Kurs prywatny uznano za źródło nowych uprawnień medycznych. | Ustalenie kwalifikacji wymaga odrębnej podstawy prawnej. |
+
+W dwóch fikcyjnych komunikatach zmień niejasne terminy organizacyjne na prosty język, zachowując dokładność dat i możliwość dodatkowego wyjaśnienia. Oceniający sprawdza, czy nie dodano informacji klinicznych, czy komunikat wskazuje właściwego odbiorcę, oraz czy pozostawiono miejsce na pytania. Nie kontaktujemy się z rzeczywistymi osobami, nie używamy ich dokumentacji i nie przejmujemy roli specjalisty.
+
 ## Bibliografia
 
 1. Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. w sprawie szczegółowego wykazu czynności zawodowych osób wykonujących niektóre zawody medyczne. Dz.U. 2025 poz. 626, zał. 5. https://eli.gov.pl/eli/DU/2025/626/ogl
@@ -185,4 +200,6 @@ W 24 fikcyjnych rekordach 16 ma wskazany cel, 15 potwierdzony zakres niezbędnyc
 
 11. ELI. [Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, Dz.U. 2024 poz. 581, art. 13–14](https://eli.gov.pl/api/acts/DU/2024/581/text.pdf#page=6), PL; RPP [omówienie prawa do tajemnicy](https://www.gov.pl/web/rpp/seniorze-poznaj-prawa-pacjenta--prawo-do-tajemnicy-informacji). Odczyt 30.12.2026. Odsyłacze bez reprodukcji dokumentów; aktualność i zakres prawny do niezależnego przeglądu.
 
-Status: pierwsze praktyczne opracowanie podrozdziału 19.1; dalsze tematy procedur tylko w granicach kwalifikacji. Do niezależnej recenzji kliniczno-prawnej i próbnego importu Moodle.
+12. ELI. [Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, Dz.U. 2024 poz. 581, art. 9](https://api.sejm.gov.pl/eli/acts/DU/2024/581/text.html); RPP, [Poznaj prawa pacjenta – prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji). PL, odczyt 30.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja prawna otwarta.
+
+Status: praktyczne opracowanie podrozdziału 19.1; dalsze tematy procedur tylko w granicach kwalifikacji. Do niezależnej recenzji kliniczno-prawnej i próbnego importu Moodle.
