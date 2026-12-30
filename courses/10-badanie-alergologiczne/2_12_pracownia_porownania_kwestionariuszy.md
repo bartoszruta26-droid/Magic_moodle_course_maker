@@ -76,6 +76,21 @@ Fernandes i wsp. [3] badali brazylijską wersję portugalską RCAT. Przygotowani
 
 **Ćwiczenie:** przygotuj trzy modelowe metryki tego samego fikcyjnego narzędzia dla różnych języków. Zaznacz, gdzie istnieje dokumentacja tłumaczenia, gdzie dowody walidacyjne, a gdzie brak informacji. Nie kopiuj pytań RCAT, nie przeliczaj punktacji ani nie oceniaj stanu zdrowia. H5P pozostaje powiązany.
 
+## 7. Stacja E — trafność treści, powtarzalność i zmiana wyniku
+
+Meltzer i wsp. [4] oceniali właściwości RCAT w nieinterwencyjnym badaniu 402 osób w wieku co najmniej 12 lat z nieżytem nosa alergicznym lub niealergicznym. Zbierano dane początkowe i po dwóch tygodniach, natomiast ocenę trafności treści oparto dodatkowo na wywiadach z odrębną grupą 58 dorosłych. Spójność wewnętrzna i powtarzalność wynosiły odpowiednio 0,77 i 0,78. Podobieństwo liczbowych wartości nie oznacza, że dotyczą tej samej właściwości. Trafność treści wymaga rozpoznania, czy pytania odpowiadają zamierzonej domenie i są zrozumiałe; nie zostaje potwierdzona wyłącznie powtarzalnością. Ocena zdolności wykrywania zmian jest odrębnym zadaniem. Nie odtwarzamy kwestionariusza, jego klucza ani progów klinicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KW19 | 402 i 58 osób opisano jako jedną grupę o identycznym zadaniu. | Rozdziel projekty oceny. |
+| KW20 | Spójność 0,77 i powtarzalność 0,78 uznano za zamienne. | Zachowaj nazwy właściwości. |
+| KW21 | Dwie daty pomiaru nie zostały zapisane. | Przywróć chronologię. |
+| KW22 | Zrozumiałość pytań nazwano diagnozą choroby. | Rozdziel trafność treści i rozpoznanie. |
+| KW23 | Obserwacyjne badanie nazwano próbą skuteczności terapii. | Zachowaj projekt badania. |
+| KW24 | Nieznaną odpowiedź uzupełniono przypuszczeniem. | Oznacz brak. |
+
+**Ćwiczenie:** dla dwóch abstrakcyjnych instrumentów zapisz trzy odrębne zadania: sprawdzenie zrozumiałości, porównanie odpowiedzi przy ponownym pomiarze i ocena zdolności wykrywania zmiany. Wskaż, jak różnią się cele tych zadań, bez przeprowadzania ankiet na uczestnikach. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Psychometric validation of the rhinitis control assessment test: a brief patient-completed instrument for evaluating rhinitis symptom control. [PMID 20306814](https://pubmed.ncbi.nlm.nih.gov/20306814/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne. Recenzja kliniczna otwarta.
@@ -83,3 +98,5 @@ Fernandes i wsp. [3] badali brazylijską wersję portugalską RCAT. Przygotowani
 2. Del Cuvillo A, Sastre J, Colás C, Navarro AM, Mullol J, Valero A. Adaptation to Spanish and Validation of the Rhinitis Control Assessment Test questionnaire. J Investig Allergol Clin Immunol. 2020;30(3):175–181. [PMID 31135377](https://pubmed.ncbi.nlm.nih.gov/31135377/), DOI 10.18176/jiaci.0420. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 3. Fernandes PH, Matsumoto F, Solé D, Wandalsen GF. Translation into Portuguese and validation of the Rhinitis Control Assessment Test (RCAT) questionnaire. Braz J Otorhinolaryngol. 2016;82(6):674–679. [PMID 27117891](https://pubmed.ncbi.nlm.nih.gov/27117891/), DOI 10.1016/j.bjorl.2015.12.011. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+4. Meltzer EO, Schatz M, Nathan R i wsp. Reliability, validity, and responsiveness of the Rhinitis Control Assessment Test in patients with rhinitis. J Allergy Clin Immunol. 2013;131(2):379–386. [PMID 23219170](https://pubmed.ncbi.nlm.nih.gov/23219170/), DOI 10.1016/j.jaci.2012.10.022. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
