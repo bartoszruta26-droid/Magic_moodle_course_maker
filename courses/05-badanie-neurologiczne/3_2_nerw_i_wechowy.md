@@ -1322,3 +1322,20 @@ Uczestnik powinien umieć:
 - przekazać pacjentowi praktyczne wskazówki dotyczące bezpieczeństwa.
 
 **Najważniejszy wniosek:** wiarygodne badanie nerwu I wymaga rozdzielenia drożności nosa, wykrywania zapachu, jego identyfikacji i przetwarzania poznawczego. Dopiero połączenie tych informacji z pełnym obrazem klinicznym pozwala racjonalnie lokalizować zaburzenie i planować dalszą diagnostykę.
+
+## 28. Pracownia porównania relacji i wyników oceny węchu
+
+W analizie NHANES 2013–2014 [20] uwzględniono osoby w wieku co najmniej 40 lat; liczebności analiz dotyczących samoopisu i oceny wynosiły 3510 dla węchu i 3089 dla smaku. Autorzy opisali zgodną klasyfikację stanu węchu u 73,7% (95% CI 71,2–76,1), a smaku u 78,3% (95% CI 75,6–80,7). Są to miary porównania określonych źródeł informacji i zastosowanych metod, a nie odsetki prawidłowych rozpoznań choroby neurologicznej. Wiek i niektóre okoliczności zdrowotne wiązały się z rozbieżnościami. Rozbieżność nie uzasadnia przypisania osobie intencjonalnego błędu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| NW7 | 3510 i 3089 nazwano rozłącznymi grupami osób. | Nie sumuj liczebności bez informacji o nakładaniu. |
+| NW8 | Odsetek zgodnych klasyfikacji węchu nazwano dokładnością rozpoznawania przyczyny. | Rozdziel zgodność i etiologię. |
+| NW9 | Wynik smaku wpisano jako wynik węchu. | Zachowaj odrębne właściwości i źródła. |
+| NW10 | Relację osoby unieważniono na podstawie pojedynczej rozbieżności. | Zachowaj obie informacje i ograniczenia. |
+| NW11 | Przedział ufności uznano za zakres wszystkich indywidualnych wyników. | Opisuje niepewność oszacowania grupowego. |
+| NW12 | Pilną sytuację odroczono w oczekiwaniu na uzupełnienie danych węchowych. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w dwudziestu fikcyjnych rekordach 15 zawiera relację, 12 odrębny wynik oceny, dziewięć oba. Oba: 45%; tylko relacja: sześć; tylko wynik: trzy; żadne: dwie. Jest to kompletność, nie miara sprawności węchu. Przygotuj metrykę źródła, daty, metody i niewiadomych; nie stosujemy bodźców zapachowych ani testów u uczestników. H5P pozostaje powiązany.
+
+20. Discordance Between Subjective and Objective Measures of Smell and Taste in US Adults. [PMID 34154442](https://pubmed.ncbi.nlm.nih.gov/34154442/), EN, abstrakt odczytano 30.12.2026. Odsyłacz; recenzja kliniczna otwarta.
