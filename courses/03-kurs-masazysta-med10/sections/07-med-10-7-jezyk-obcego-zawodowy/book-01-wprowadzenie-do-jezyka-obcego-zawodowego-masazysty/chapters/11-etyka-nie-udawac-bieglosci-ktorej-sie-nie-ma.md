@@ -72,6 +72,21 @@ Diamond i wsp. [4] analizowali oceny znajomości języków innych niż angielski
 
 **Zadanie:** zapisz w fikcyjnej karcie deklarowany zakres, sposób jego sprawdzenia oraz nierozstrzygnięte pojęcie. Nie przeprowadzamy rzeczywistej certyfikacji ani konsultacji medycznej. Istniejący H5P pozostaje powiązany.
 
+## Pracownia III. Różne oceny jednego zadania językowego
+
+Lie i wsp. [5] badali 58 studentów programu kształcenia physician assistants w trakcie kursu medycznego języka hiszpańskiego. W symulowanym egzaminie OSCE wyniki były oceniane przez studentów, osoby odgrywające pacjentów oraz eksperta. Średnie wyniki w skali użytej w projekcie wynosiły odpowiednio 3,0; 3,8 i 2,5. Dodatnia korelacja rang między ocenami nie oznaczała identyczności wartości. Projekt nie dotyczył kompetencji masażystów w Polsce; własna karta ćwiczeniowa nie jest reprodukcją skali ILR.
+
+| Karta | Zwrot PL/EN | Wniosek |
+|---|---|---|
+| M. „Rozumiem część informacji”. | I understand part of the message. | Podaj zakres, nie deklaruj pełnej biegłości. |
+| N. „Proszę powtórzyć wolniej”. | Could you repeat that more slowly, please? | Sprawdź odbiór bez udawania. |
+| O. „Nie potrafię tego przetłumaczyć”. | I cannot translate this accurately. | Ujawnij granicę. |
+| P. „Oceny są różne”. | The ratings differ. | Zachowaj źródło oceny. |
+| Q. „Te wyniki są powiązane”. | The scores are correlated. | Nie utożsamiaj korelacji z identycznością. |
+| R. „Potrzebne jest potwierdzenie”. | Independent verification is needed. | Ćwiczenie nie zastępuje formalnej weryfikacji. |
+
+**Warsztat:** przygotuj fikcyjne trzy oceny tej samej wypowiedzi organizacyjnej. Zapisz opis zachowania i obszar do dalszej nauki, bez rankingowania uczestników. Różnica 3,8 − 2,5 = 1,3 dotyczy średnich wyników w konkretnej skali badawczej, nie liczby błędów tłumaczenia ani procentu trafności. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. *Should I call an interpreter? How do physicians with second language skills decide?* [PubMed 23728026](https://pubmed.ncbi.nlm.nih.gov/23728026/). Badanie jakościowe; dostęp publiczny do opisu.
@@ -79,6 +94,8 @@ Diamond i wsp. [4] analizowali oceny znajomości języków innych niż angielski
 3. AHRQ. [Teach-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html). Materiał szkoleniowy do sprawdzania jakości wyjaśnienia.
 
 4. Diamond LC i wsp. Reliability and Validity of Patient Ratings and Clinician Self-Report in the Assessment of Clinician Non-English Language Skills. J Gen Intern Med. 2026;41(11):3095–3101. [PMID 41975032](https://pubmed.ncbi.nlm.nih.gov/41975032/), DOI 10.1007/s11606-026-10399-2. EN, abstrakt odczytano 30.12.2026.
+
+5. Lie DA, Forest CP, Richter-Lagha R. Evaluating Medical Spanish Proficiency: A Comparison of Physician Assistant Student Self-Assessment to Standardized Patient and Expert Faculty Member Ratings. J Physician Assist Educ. 2018;29(3):162–166. [PMID 30086122](https://pubmed.ncbi.nlm.nih.gov/30086122/), DOI 10.1097/JPA.0000000000000211. EN, abstrakt odczytano 30.12.2026.
 
 Źródła odsyłaczowe, bez kopiowania cudzych grafik. Docelowo 2500–3500 słów, przynajmniej połowa praktyczna. Kurs prywatny nie zastępuje kwalifikacji państwowej ani certyfikacji językowej.
 
