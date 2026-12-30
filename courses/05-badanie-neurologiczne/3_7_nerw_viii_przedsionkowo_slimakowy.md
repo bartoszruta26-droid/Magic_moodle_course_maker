@@ -1679,3 +1679,28 @@ Poniższe źródła dobrano z uwzględnieniem literatury neuroanatomicznej, wyty
 12. W materiałach dla pacjenta należy unikać stwierdzeń, że prawidłowy wynik pojedynczej próby wyklucza udar, niedosłuch lub inną istotną chorobę.
 
 **Najważniejsza zasada dydaktyczna:** uczestnik ma nie tylko umieć wykonać próbę, ale przede wszystkim rozumieć, co dana próba mierzy, czego nie mierzy, kiedy wynik jest wiarygodny i kiedy bezpieczeństwo wymaga pilnego przekazania pacjenta do dalszej diagnostyki.
+
+
+## 29. Pracownia dokumentacyjna — podobna częstość nie oznacza zgodności indywidualnej
+
+W badaniu 1558 dorosłych osób [21] porównano samoopis trudności słuchowych z wynikami audiometrii, wykorzystując zdefiniowane w projekcie kryteria. Częstość wyników odpowiadających niedosłuchowi według audiometrii wynosiła 49,0%, a zgłaszanych trudności 48,8%. Bliskość tych dwóch odsetków grupowych nie oznacza, że wyniki były zgodne u każdej osoby. Autorzy odnotowali również zróżnicowanie miar zgodności w badanych grupach. Nie wolno używać przynależności do grupy demograficznej do oceny prawdziwości wypowiedzi konkretnej osoby. Nie stosujemy kwestionariusza do samodzielnego rozpoznania ani nie wykonujemy prób słuchowych.
+
+| Fikcyjne dane | Dokument: obecne | Dokument: nieobecne |
+|---|---:|---:|
+| Relacja: obecne | 6 | 4 |
+| Relacja: nieobecne | 4 | 6 |
+
+Oba źródła dają w tej abstrakcyjnej tabeli po 10/20 = 50% odpowiedzi dodatnich, lecz zgodność surowa wynosi 12/20 = 60%. Wniosek: identyczne udziały brzegowe nie wystarczają do określenia zgodności.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| NS1 | 49,0% i 48,8% oznacza zgodność 99,8%. | Nie; brak tabeli par odpowiedzi. |
+| NS2 | Brak zgłoszenia uznano za potwierdzenie prawidłowego słuchu. | Rozdziel relację i wynik właściwego badania. |
+| NS3 | Średni wynik grupy przypisano osobie. | Zachowaj indywidualny zakres dokumentacji. |
+| NS4 | Sama trudność w rozmowie przesądza o przyczynie. | Nie rozpoznawaj przyczyny. |
+| NS5 | Różnicę zapisów nazwano kłamstwem. | Nie przypisuj intencji. |
+| NS6 | Nagła znaczna zmiana słuchu ma czekać na ćwiczenie. | Zapewnij pilną profesjonalną ocenę; przy realnym bezpośrednim zagrożeniu 112/999. |
+
+H5P pozostaje powiązany. Zadanie końcowe: opisz cztery pola kontekstu i niepewności bez wnioskowania klinicznego.
+
+21. Agreement between audiometric hearing loss and self-reported hearing difficulty on the Revised Hearing Handicap Inventory differs by demographic factors. [PMID 38760153](https://pubmed.ncbi.nlm.nih.gov/38760153/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; tabela syntetyczna, recenzja kliniczna otwarta.
