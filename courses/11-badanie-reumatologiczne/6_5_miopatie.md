@@ -114,6 +114,21 @@ Badanie OMERACT [7] analizowało siedem narzędzi raportowania wyników przez os
 
 **Ćwiczenie:** dla 10 modelowych kart sześć zawiera zrozumiały opis funkcji, cztery opis bólu, trzy oba. Oba: 30%; tylko funkcja: trzy; tylko ból: jedna; żadne: trzy. To miara kompletności opisu, nie efekt zdrowotny. Zapisz ograniczenia, nie reprodukując pytań instrumentów ani nie badając osób. H5P pozostaje powiązany.
 
+## Pracownia porównania miar zmęczenia i ich zmiany
+
+George i wsp. [8] w prospektywnym badaniu obserwacyjnym 50 osób z idiopatycznymi miopatiami zapalnymi oceniali zmęczenie przy użyciu dwóch narzędzi. Umiarkowane lub ciężkie zmęczenie odnotowano u 67% według skali VAS oraz u 52% według wyniku składowej energii i zmęczenia SF-36. Obie miary wykazywały dobrą powtarzalność. Różne oszacowania nie oznaczają automatycznie, że jedno źródło opisuje doświadczenie osoby nieprawdziwie. Zależą od konstrukcji narzędzia i definicji kategorii. Związki obserwacyjne z aktywnością choroby nie zastępują indywidualnej oceny ani nie dowodzą skuteczności konkretnej terapii.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MI31 | 67% i 52% potraktowano jako dwa okresy tej samej skali. | Rozdziel narzędzia i definicje. |
+| MI32 | Różnicę 15 p.p. nazwano zmianą stanu zdrowia. | Dotyczy różnych oszacowań. |
+| MI33 | Powtarzalność nazwano dowodem bezbłędnej diagnozy. | Odróżnij właściwości pomiarowe. |
+| MI34 | Związek obserwacyjny przedstawiono jako efekt konkretnego leczenia. | Uwzględnij projekt i zakres. |
+| MI35 | Wynik bez daty dopisano do aktualnej obserwacji. | Oznacz brak metryki czasowej. |
+| MI36 | Zgłoszenie zmęczenia unieważniono innym wynikiem. | Zachowaj relację i właściwą ocenę. |
+
+**Ćwiczenie:** w 20 fikcyjnych parach zapisów 12 spełnia umowną definicję A, dziewięć B, siedem obie. Obie: 35%; tylko A: pięć; tylko B: dwie; żadna: sześć. Nie utożsamiaj z prawdziwymi skalami. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NHS. [Myositis](https://www.nhs.uk/conditions/myositis/), EN, odczyt 30.12.2026.
@@ -127,5 +142,7 @@ Badanie OMERACT [7] analizowało siedem narzędzi raportowania wyników przez os
 6. DiRenzo D, Saygin D, de Groot I i wsp. Reliability and validity of PROMIS physical function, pain interference, and fatigue as patient reported outcome measures in adult idiopathic inflammatory myopathies: International study from the OMERACT myositis working group. Semin Arthritis Rheum. 2023;58:152111. [PMID 36410180](https://pubmed.ncbi.nlm.nih.gov/36410180/), DOI 10.1016/j.semarthrit.2022.152111. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
 
 7. Assessing the content validity of patient-reported outcome measures in adult myositis: A report from the OMERACT myositis working group. [PMID 32906029](https://pubmed.ncbi.nlm.nih.gov/32906029/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne.
+
+8. George TB, Keret S, Pillai AC i wsp. Fatigue is common in myositis and is associated with disease activity. Semin Arthritis Rheum. 2025;73:152730. [PMID 40273743](https://pubmed.ncbi.nlm.nih.gov/40273743/), DOI 10.1016/j.semarthrit.2025.152730. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Odsyłacze bez reprodukcji narzędzi. Recenzja kliniczna i testy Moodle otwarte.
