@@ -100,6 +100,21 @@ Adegboye i Heitmann [5] porównali relacje matek dzieci w wieku szkolnym z duńs
 
 W modelowej tabeli 20 kart 18 ma zgodną kategorię, a 14 zgodną wartość. Odsetki wynoszą 90% i 70% (różnica 20 punktów procentowych). Przygotuj krótkie podsumowanie, w którym każda miara ma własny mianownik i jednostkę. Dane fikcyjne, bez rozpoznawania zaburzeń rozwoju. H5P pozostaje powiązany.
 
+### Stacja G. Przedziały zgodności i wpływ rozkładu danych
+
+Swaminathan i wsp. [6] przeanalizowali dane 200 par matka–dziecko z południowych Indii. W zestawieniu wcześniejszych pomiarów i późniejszych relacji 55% mieściło się w granicach różnicy 50 g, 78,5% w granicach 250 g, a 93% w granicach 500 g. Współczynnik korelacji wynosił 0,80. Różnice kategorii masy urodzeniowej dotyczyły 7,5% dzieci. Autorzy przeprowadzili również symulacje zależne od rozkładu wartości w kohorcie. Nie jest to dowód, że rzeczywiste wartości zmieniły się podczas symulacji ani wskazówka dotycząca leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WC25 | Trzy udziały zgodności zsumowano do jednego odsetka. | Przedziały tolerancji się zawierają, nie są rozłączne. |
+| WC26 | 200 par nazwano 400 niezależnymi pomiarami. | Zachowaj jednostkę pary porównywanych wartości. |
+| WC27 | Korelację 0,80 uznano za 80% identycznych wpisów. | Rozdziel współzmienność i identyczność. |
+| WC28 | Modelową zmianę danych nazwano rzeczywistą zmianą masy. | Odróżnij symulację i obserwację. |
+| WC29 | Wynik populacji Indii przypisano każdej rodzinie. | Zachowaj miejsce, dobór i ograniczenia. |
+| WC30 | Brak zapisu urodzeniowego zastąpiła przewidywana wartość. | Pozostaw status niewiadomy. |
+
+W modelowym zestawie 20 par odnotowano osiem różnic w mniejszym przedziale i 15 w większym, obejmującym pierwsze osiem. Siedem par należy tylko do szerszego przedziału, pięć do żadnego. To rachunek abstrakcyjny, nie definicja wyniku klinicznego. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Preterm and low birth weight](https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/preterm-and-low-birth-weight), EN, odczyt 30.12.2026.
@@ -110,5 +125,7 @@ W modelowej tabeli 20 kart 18 ma zgodną kategorię, a 14 zgodną wartość. Ods
 4. Shenkin SD, Zhang MG, Der G, Mathur S, Mina TH, Reynolds RM. Validity of recalled v. recorded birth weight: a systematic review and meta-analysis. J Dev Orig Health Dis. 2017;8(2):137–148. [PMID 27776565](https://pubmed.ncbi.nlm.nih.gov/27776565/), doi:10.1017/S2040174416000581. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 5. Adegboye ARA, Heitmann BL. Accuracy and correlates of maternal recall of birthweight and gestational age. BJOG. 2008;115(7):886–893. [PMID 18485168](https://pubmed.ncbi.nlm.nih.gov/18485168/), DOI 10.1111/j.1471-0528.2008.01717.x. EN, abstrakt odczytano 30.12.2026.
+
+6. Swaminathan A, Thomas T, Corsi DJ i wsp. Validity of Maternal Report of Birthweight in a Cohort Study and Its Implication on Low Birthweight Rate Using Simulations. Indian Pediatr. 2019;56(11):923–928. [PMID 31729322](https://pubmed.ncbi.nlm.nih.gov/31729322/), EN, abstrakt odczytano 30.12.2026.
 
 Recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów.
