@@ -155,6 +155,21 @@ Publikacja WHO dotycząca komputerowych systemów zarządzania obsługą technic
 
 **Ćwiczenie:** w abstrakcyjnym rejestrze 12 zleceń dziewięć ma oznaczenie egzemplarza, osiem podany status, siedem oba. Oba: 58,3%; tylko identyfikator: dwie; tylko status: jedna; żadne: dwie. Miara dotyczy metadanych zlecenia. Zapisz przykładową korektę bez usuwania historii i bez dopuszczania sprzętu do użycia. H5P pozostaje powiązany.
 
+## Pracownia E — kompetencje użytkowników i dokumentacja szkolenia
+
+Publikacja WHO z 2025 r. [10] opisuje szkolenie personelu jako odrębny element cyklu zarządzania wyrobem medycznym, obok inwentaryzacji i utrzymania technicznego. Sam fakt obecności urządzenia w wykazie nie potwierdza przygotowania osób do jego używania. Podobnie udział w szkoleniu nie jest dowodem wykonania serwisu ani potwierdzeniem aktualnej sprawności urządzenia. W fikcyjnej pracowni rozróżniamy status szkolenia, upoważnienia i dokumentacji technicznej, nie ustanawiając samodzielnych wymogów dla konkretnych stanowisk.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AP25 | Podpis obecności nazwano samodzielnym potwierdzeniem wszystkich kompetencji. | Sprawdź zakres i kryteria. |
+| AP26 | Upoważnienie do jednego modelu przeniesiono na każdy model. | Zachowaj identyfikator i zakres. |
+| AP27 | Szkolenie serwisanta utożsamiono z przeszkoleniem użytkownika. | Rozdziel role. |
+| AP28 | Zaplanowane szkolenie zarejestrowano jako wykonane. | Popraw status bez usuwania historii. |
+| AP29 | Ukończenie szkolenia ma zastąpić wymagany przegląd. | Są to odrębne zadania. |
+| AP30 | W realnym zagrożeniu oczekuje się na potwierdzenie uczestnictwa. | Nie opóźniaj właściwego działania ochronnego. |
+
+**Ćwiczenie:** w modelowych 15 kartach 12 zawiera zakres szkolenia, dziewięć status realizacji, osiem oba. Oba: 53,3%; tylko zakres: cztery; tylko status: jedna; żadne: dwie. Przygotuj metrykę brakujących informacji, bez dopuszczania aparatury do użytkowania. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. [Inventory and maintenance management information system for medical devices](https://www.who.int/publications/i/item/9789240111257). 2025.
@@ -170,5 +185,7 @@ Publikacja WHO dotycząca komputerowych systemów zarządzania obsługą technic
 8. WHO. [Inventory and maintenance management information systems for medical devices, s. 54 (s. 70 PDF)](https://iris.who.int/bitstream/handle/10665/381579/9789240111257-eng.pdf?sequence=1#page=70), 2025, EN, odczyt 30.12.2026. Parafraza autorska; odsyłacz do źródła CC BY-NC-SA 3.0 IGO, bez reprodukcji dokumentu.
 
 9. WHO. [Computerized maintenance management system](https://www.who.int/publications/i/item/9789241501415), seria techniczna, 2012. EN; odsyłacz do [nowszej publikacji WHO 2025](https://www.who.int/publications/b/74278). Odczyt 30.12.2026; parafraza autorska, bez reprodukcji dokumentów.
+
+10. WHO. [Inventory and maintenance management information systems for medical devices, s. 26 PDF](https://iris.who.int/bitstream/handle/10665/381579/9789240111257-eng.pdf?sequence=1#page=26), 2025, EN, odczyt 30.12.2026. Parafraza autorska; odsyłacz do dokumentu CC BY-NC-SA 3.0 IGO.
 
 Źródła sprawdzono 24 i 30.12.2026. Karta, schemat i przykłady autorskie, nie zastępują instrukcji konkretnych urządzeń. Przed wdrożeniem sprawdzić aktualne przepisy i wszystkie wymagania stanowiskowe. Recenzja, rozwinięcie modułu i import Moodle pozostają otwarte.
