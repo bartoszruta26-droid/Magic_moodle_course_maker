@@ -104,6 +104,21 @@ Klaas i wsp. [5] przeanalizowali pomiary wolnego kortyzolu w tkankach uzyskane w
 
 **Ćwiczenie:** na abstrakcyjnej osi wartości w chwili A, B i C wynoszą 2, 4 i 6 jednostek, a odstępy czasu są równe. Oba przyrosty wynoszą dwa, zmiana tempa zero. To model matematyczny bez danych hormonalnych i bez wartości referencyjnych. Zachowaj oznaczenie momentu obserwacji oraz opis metody. H5P pozostaje powiązany.
 
+## 8. Pracownia F — zależność wniosku od wybranego okna porównania
+
+Badanie [6] analizowało, czy tempo wzrostu stężenia kortyzolu po przebudzeniu różni się od tempa wzrostu w różnych przedziałach poprzedzających przebudzenie. Autorzy dysponowali 802 próbkami surowicy; nie jest to liczba uczestników. W zastosowanym modelu różnica osiągnęła istotność statystyczną przy porównaniach wykorzystujących cztery lub pięć godzin przed przebudzeniem (β = 1,79; 95% PU 0,49–3,09). W innych rozpatrywanych przedziałach nie wykazano analogicznego odstępstwa. Wnioski zależą od definicji porównania; nie stanowią protokołu pobierania próbek ani podstawy interpretacji pojedynczych wyników. Odróżniamy wynik badania [6] od modelu pomiaru tkankowego w [5].
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PH13 | 802 próbki uznano za 802 osoby. | To różne jednostki. |
+| PH14 | Współczynnik 1,79 nazwano zmianą stężenia każdego uczestnika. | To oszacowanie modelowe. |
+| PH15 | Odmienne okna porównania przedstawiono jako identyczny kontrast. | Zachowaj definicje. |
+| PH16 | Brak istotności nazwano pewnym brakiem różnicy. | Nie utożsamiaj braku dowodu z dowodem braku. |
+| PH17 | Przedział ufności zastąpił rozkład wartości indywidualnych. | Przedział opisuje niepewność oszacowania. |
+| PH18 | Dwa badania porównano bez uwzględnienia rodzaju materiału. | Rozdziel metody i zakres. |
+
+**Ćwiczenie:** dla abstrakcyjnego szeregu 1, 2, 4, 6 w równych odstępach czasu średnie tempo od pierwszej do trzeciej chwili to 1,5, a od trzeciej do czwartej 2 jednostki na okres. Zmiana wyboru okna może zmienić kontrast. To matematyczna ilustracja, nie dane hormonalne. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. STROBE Initiative. [Checklists for observational studies](https://www.strobe-statement.org/checklists/).
@@ -113,5 +128,7 @@ Klaas i wsp. [5] przeanalizowali pomiary wolnego kortyzolu w tkankach uzyskane w
 4. Stalder T, Lupien SJ, Kudielka BM i wsp. Evaluation and update of the expert consensus guidelines for the assessment of the cortisol awakening response (CAR). Psychoneuroendocrinology. 2022. [PMID 36252387](https://pubmed.ncbi.nlm.nih.gov/36252387/), DOI 10.1016/j.psyneuen.2022.105946. EN, abstrakt odczytano 30.12.2026.
 
 5. Klaas S, Upton TJ, Zavala E i wsp. Awakening not associated with an increased rate of cortisol secretion. Proc Biol Sci. 2025;292(2038):20241844. [PMID 39809311](https://pubmed.ncbi.nlm.nih.gov/39809311/). EN, abstrakt odczytano 30.12.2026.
+
+6. Is the cortisol awakening response truly a response to awakening? Replication and extension using overnight sampling. [PMID 39751816](https://pubmed.ncbi.nlm.nih.gov/39751816/), DOI 10.1007/s00421-024-05676-z. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
 
 Dostęp: 24 i 30.12.2026. Materiał do niezależnej recenzji i próby importu.
