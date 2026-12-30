@@ -111,6 +111,21 @@ Rovetto i wsp. [6] przeanalizowali retrospektywnie badania TK wieńcowej 61 osó
 
 **Warsztat:** przygotuj tekstowy opis diagramu, tak aby osoba bez dostępu do grafiki mogła odtworzyć wszystkie sześć wartości i ich zakres. Nie przeliczaj współczynnika na odsetek diagnoz, nie interpretuj obrazów klinicznych. H5P pozostaje powiązany.
 
+## 9. Stacja H. Zgodność kategorii głównej i oznaczeń dodatkowych
+
+W badaniu prospektywnym opublikowanym w *Polish Journal of Radiology* [7] porównano opisy dwóch oceniających u 96 osób z chorobą wieńcową. Dla wcześniejszej wersji CAD-RADS uzyskano zgodność surową 88,5% i kappa 0,862. Poszczególne oznaczenia dodatkowe cechowała różna zgodność: dla N (niediagnostyczne) kappa wyniosła 0,79, a dla ówczesnego V 0,59. Oznaczenia i oszacowania dotyczą wersji z okresu badania, nie należy przenosić ich znaczenia na aktualny leksykon bez weryfikacji. Wysoka łączna zgodność nie gwarantuje zgodności każdego pola i nie oznacza poprawności rozpoznania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TK31 | Kappa 0,862 jest identyczna ze zgodnością 88,5%. | To odrębne miary. |
+| TK32 | Każdy element opisu ma kappa 0,862. | Poszczególne elementy oceniano osobno. |
+| TK33 | Starsze oznaczenie V wpisano do nowej wersji bez sprawdzenia. | Zachowaj wersję słownika. |
+| TK34 | N uznano za nieobecność zmian. | Niediagnostyczność nie oznacza ujemnego wyniku. |
+| TK35 | Dwie oceny nazwano dwoma niezależnymi badaniami obrazowymi. | Rozróżnij badanie i odczyt. |
+| TK36 | 96 osób ze specjalnie dobranej grupy reprezentuje wszystkich. | Ogranicz uogólnienie zgodnie z doborem. |
+
+**Ćwiczenie:** w 20 fikcyjnych parach dokumentów 17 ma zgodną etykietę główną, 14 zgodną etykietę dodatkową, 12 obie. Oba: 60%; tylko główna: pięć; tylko dodatkowa: dwie; żadne: jedna. Są to miary dokumentacyjne, nie rozpoznania. Nie interpretujemy obrazów ani nie wyznaczamy zwężeń. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. SCCT, ACC, ACR, NASCI. CAD-RADS 2.0, konsensus 2022. [PMID 36436841](https://pubmed.ncbi.nlm.nih.gov/36436841/), EN, odczyt 30.12.2026.
@@ -122,5 +137,7 @@ Rovetto i wsp. [6] przeanalizowali retrospektywnie badania TK wieńcowej 61 osó
 5. Coronary artery disease reporting and data system (CAD-RADS): Inter-observer agreement for assessment categories and modifiers. [PMID 29217341](https://pubmed.ncbi.nlm.nih.gov/29217341/), EN, abstrakt odczytano 30.12.2026. Odsyłacz do badania wcześniejszej wersji systemu.
 
 6. Rovetto C, Niemann T, Almeida G i wsp. Assessment of inter- and intrareader agreement among different stenosis quantification methods in coronary CT angiography. Eur J Radiol. 2025;186:112059. [PMID 40127592](https://pubmed.ncbi.nlm.nih.gov/40127592/), DOI 10.1016/j.ejrad.2025.112059. EN, abstrakt odczytano 30.12.2026.
+
+7. Abdel Razek AAK, Elrakhawy MM, Yossof MM, Nageb HM. Inter-observer agreement of the Coronary Artery Disease Reporting and Data System (CAD-RADS) in patients with stable chest pain. Pol J Radiol. 2018;83:e151–e159. [PMID 30038693](https://pubmed.ncbi.nlm.nih.gov/30038693/), DOI 10.5114/pjr.2018.75641. EN, abstrakt odczytano 30.12.2026; badanie wcześniejszej wersji systemu.
 
 Cel 2500–3500 słów praktyki; niezależna recenzja kliniczna i Moodle otwarte. Odsyłacze bez reprodukcji tabel konsensusu.
