@@ -1546,3 +1546,20 @@ Karty zawierają wyłącznie fikcyjne opisy. Nie wykonujemy badań na uczestnika
 | CZ6 | Nie ustalono strony objawu w jednej z relacji. | Nie dopisywać strony pasującej do hipotezy lokalizacyjnej. |
 
 Prowadzący ocenia wierność danym, jawne ograniczenie i właściwy priorytet, po dwa punkty za każdy element. Odpowiedź nie wymaga wskazania konkretnej etiologii. [H5P: cztery poziomy rozumowania](h5p/03_11_wzorzec_i_niepewnosc.h5p) — klikana infografika, cztery etapy i autorska animacja, trzy pytania; alternatywa tekstowa w tabeli. Odsyłacze odczytano 27.12.2026. Recenzja kliniczna, import i odtwarzanie Moodle pozostają otwarte.
+
+## 26. Pracownia informacji nieobjętych prostym schematem rozpoznawania
+
+W retrospektywnym badaniu australijskiego ośrodka udarowego [21] wśród 164 niedokrwiennych udarów potwierdzonych w MRI odnotowano 46 udarów krążenia tylnego. W tej grupie 27 przypadków miało dodatni FAST, a 45 dodatni BE-FAST. Wynik pokazuje ograniczenie zakresu krótszego schematu rozpoznawania objawów. Autorzy jednocześnie raportowali niższą swoistość rozszerzonego schematu w badanym zbiorze. Nie należy traktować żadnej z tych metod jako samodzielnego wykluczenia udaru, lokalizacji nerwu czaszkowego ani automatycznego rozpoznania. W rzeczywistej sytuacji nowych nagłych objawów sugerujących udar natychmiast wezwij 112/999, nie czekając na pełny zestaw objawów lub wynik ćwiczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| CZ7 | Krótszy schemat jest ujemny mimo nagłej zmiany widzenia. | Nie wykluczaj udaru; w realnej sytuacji pilna pomoc. |
+| CZ8 | 46 przypadków nazwano całą próbą. | Zachowaj podgrupę i mianownik. |
+| CZ9 | Dodatni schemat utożsamiono z potwierdzoną lokalizacją. | Rozdziel sygnał alarmowy i rozpoznanie. |
+| CZ10 | Wyższą czułość uznano za lepszą swoistość. | Oddziel miary. |
+| CZ11 | Dane jednego ośrodka opisano jako uniwersalną dokładność. | Oznacz dobór i projekt. |
+| CZ12 | Brak odnotowania objawu uznano za wynik ujemny. | Zachowaj status nieustalony. |
+
+**Ćwiczenie:** oblicz 27/46 ≈ 58,7% i 45/46 ≈ 97,8%. To udziały wyników w określonej grupie z potwierdzonym udarem, nie indywidualne prawdopodobieństwo po dodatnim wyniku. Nie wykonujemy testów na uczestnikach ani nie opóźniamy pomocy. H5P pozostaje powiązany.
+
+21. Enhancing Stroke Recognition: A Comparative Analysis of Balance and Eyes-Face, Arms, Speech, Time (BE-FAST) and Face, Arms, Speech, Time (FAST) in Identifying Posterior Circulation Strokes. [PMID 39407971](https://pubmed.ncbi.nlm.nih.gov/39407971/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
