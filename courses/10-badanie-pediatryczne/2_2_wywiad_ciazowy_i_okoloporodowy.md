@@ -69,11 +69,29 @@ W dwóch fikcyjnych zestawach po 20 kart odpowiednio 18 zawiera zgodność kateg
 [H5P: cztery pola wywiadu okołoporodowego](h5p/02_02_cztery_pola_wywiadu_okoloporodowego.h5p) — cztery hotspoty, cztery ręcznie wybierane etapy infografiki, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) i trzy pytania decyzyjne z indywidualnymi objaśnieniami. Alternatywa tekstowa: WC1–WC12 i stacje powyżej. Pakiet content-only; weryfikacja bibliotek, importu, renderowania oraz dostępności w Moodle pozostaje otwarta.
 
 
+### Stacja E. Korelacja i średnia różnica w przeglądach danych o urodzeniu
+
+Shenkin i wsp. [4] włączyli do syntezy jakościowej 40 badań obejmujących 78 997 urodzeń i 78 196 rodziców. W metaanalizie korelacji wykorzystano 23 próby z 19 badań (7406 obserwacji), uzyskując zbiorczy współczynnik r = 0,90 (95% CI 0,87–0,93). W odrębnej metaanalizie różnic (29 prób z 26 badań, 29 293 obserwacje) oszacowano średnią różnicę 1,4 g (95% CI od −4,0 do 6,9 g). Korelacja opisuje współzmienność wartości, nie ich identyczność. Niewielka średnia różnica nie wyklucza większej różnicy u konkretnej osoby. Badania populacji klinicznych były wyłączone z tego przeglądu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WC13 | 78 997 urodzeń nazwano liczbą rodziców. | Jednostki i liczebności są odrębne. |
+| WC14 | 7406 i 29 293 dodano jako niezależne próby. | Nie sumuj analiz bez sprawdzenia nakładania. |
+| WC15 | Korelację 0,90 nazwano 90% identycznych zapisów. | To nie odsetek identycznych par. |
+| WC16 | Średnią różnicę 1,4 g uznano za maksymalny błąd. | Średnia nie opisuje skrajnych różnic. |
+| WC17 | Przedział ufności uznano za zakres wszystkich mas urodzeniowych. | Dotyczy niepewności zbiorczego oszacowania. |
+| WC18 | Wynik populacyjny zamieniono w ocenę aktualnego rozwoju dziecka. | Nie wykraczaj poza zakres badania. |
+
+W abstrakcyjnym modelu różnice dwóch par wynoszą −100 i +100 g; średnia to zero, ale obie pary są różne. Przygotuj metrykę źródła i jednostki bez wnioskowania klinicznego. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. WHO. [Preterm and low birth weight](https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/preterm-and-low-birth-weight), EN, odczyt 30.12.2026.
 2. Seidman DS i wsp. Accuracy of mothers' recall of birthweight and gestational age. Br J Obstet Gynaecol. 1987;94(8):731–735. [PMID 3663531](https://pubmed.ncbi.nlm.nih.gov/3663531/), doi:10.1111/j.1471-0528.1987.tb03717.x. EN, abstrakt odczytano 30.12.2026.
 
 3. Petersen JM, Mitchell AA, Van Bennekom C. Validity of maternal recall of gestational age and weight at birth: comparison of structured interview and medical records. Pharmacoepidemiol Drug Saf. 2019. [PMID 30488571](https://pubmed.ncbi.nlm.nih.gov/30488571/), doi:10.1002/pds.4699. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+4. Shenkin SD, Zhang MG, Der G, Mathur S, Mina TH, Reynolds RM. Validity of recalled v. recorded birth weight: a systematic review and meta-analysis. J Dev Orig Health Dis. 2017;8(2):137–148. [PMID 27776565](https://pubmed.ncbi.nlm.nih.gov/27776565/), doi:10.1017/S2040174416000581. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów.
