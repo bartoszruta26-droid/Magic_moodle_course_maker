@@ -81,6 +81,21 @@ KKK 2223–2225 [4] łączy odpowiedzialność rodziców za wychowanie z tworzen
 
 **Warsztat:** opracuj modelową rozmowę rodzica i katechety o przygotowaniu zajęć z historii rodziny. Uzgodnij formę niewymagającą ujawniania dokumentów, wybór postaci fikcyjnej i możliwość zadawania pytań. Porównaj propozycję z KKK 2223–2225 oraz wcześniej wskazanymi art. 12 i 16 Konwencji. Nie oceniaj uczestników za ich sytuację rodzinną. H5P pozostaje powiązany.
 
+## 6.3. Pracownia dorastania i odpowiedzialnego towarzyszenia
+
+Artykuł 5 Konwencji o prawach dziecka [5] uwzględnia odpowiedzialność, prawa i obowiązki rodziców lub innych właściwych opiekunów w udzielaniu dziecku wskazówek odpowiednio do jego rozwijających się zdolności. W oświadczeniu Komitetu Praw Dziecka z 11 października 2023 r. [6] podkreślono wspierający charakter tej roli. Nie jest to dowolne uprawnienie do kontrolowania każdej wypowiedzi dziecka; zarazem wzrastająca samodzielność nie znosi potrzeb ochrony oraz opieki. W katechezie o tożsamości należy odpowiednio dobrać język, sposób udziału i możliwość zadawania pytań. Nie rozstrzygamy indywidualnych kwestii władzy rodzicielskiej ani dostępu do dokumentów.
+
+| Karta | Sytuacja modelowa | Rozwiązanie |
+|---|---|---|
+| TO19 | Dziecko prosi o prostsze objaśnienie pojęcia pochodzenia. | Dostosuj język, nie umniejszaj pytania. |
+| TO20 | Wszystkim narzucono identyczną formę osobistej wypowiedzi. | Zapewnij równoważne bezpieczne warianty. |
+| TO21 | Opiekun uważa wysłuchanie pytania za utratę swojej roli. | Odróżnij słuchanie od rozstrzygnięcia. |
+| TO22 | Prowadzący obiecuje dostęp do akt. | Nie przypisuj sobie kompetencji. |
+| TO23 | Znajomość pochodzenia uznano za warunek godności. | Szanuj dziecko niezależnie od historii. |
+| TO24 | Wychowanie ma uniemożliwiać uzyskanie pomocy w razie krzywdy. | Nie utrudniaj ochrony. |
+
+**Warsztat:** opracuj dwa bezpieczne warianty ćwiczenia o tożsamości dla fikcyjnych grup w różnym wieku. Zaznacz, gdzie potrzebne są dodatkowe objaśnienia, wybór formy odpowiedzi i wsparcie opiekuna. Nie używaj rzeczywistych dokumentów ani nie wymagaj deklaracji wiary. H5P pozostaje powiązany.
+
 ## 7. H5P i kryteria oceny
 
 [H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO6. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
@@ -93,5 +108,8 @@ KKK 2223–2225 [4] łączy odpowiedzialność rodziców za wychowanie z tworzen
 3. ONZ. Convention on the Rights of the Child, art. 12 i 16. [EN](https://www.ohchr.org/sites/default/files/crc.pdf) · [Rzecznik Praw Dziecka, PL](https://bip.brpd.gov.pl/biuro-rzecznika-praw-dziecka-akty-prawne/konwencja-o-prawach-dziecka/), odczyt 30.12.2026. Parafraza autorska; recenzja prawna otwarta.
 
 4. KKK 2223–2225. [The Duties of Family Members](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), EN, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+5. ONZ. Convention on the Rights of the Child, art. 5. [EN](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=2), [RPD, PL](https://bip.brpd.gov.pl/biuro-rzecznika-praw-dziecka-akty-prawne/konwencja-o-prawach-dziecka/).
+6. Komitet Praw Dziecka ONZ. [Statement on article 5, 11.10.2023](https://www.ohchr.org/sites/default/files/documents/hrbodies/crc/statements/CRC-Article-5-statement.pdf#page=3), EN. Parafrazy autorskie; recenzja prawna i pedagogiczna otwarta.
 
 Odczyt 30.12.2026. Parafrazy i karty autorskie; recenzja teologiczna, pedagogiczna, prawna i Moodle otwarte.
