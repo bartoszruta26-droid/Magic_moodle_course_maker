@@ -69,6 +69,21 @@ W wieloośrodkowym prospektywnym badaniu obserwacyjnym My PACER [4] dotyczącym 
 
 **Ćwiczenie:** oblicz 82/120 ≈ 68,3% oraz 38/120 ≈ 31,7%. To udział sposobów rekrutacji, nie udział kompletnych obserwacji i nie skuteczność opieki. Przygotuj metrykę dwóch fikcyjnych rekordów z odrębnymi informacjami o źródle, terminie i zakresie. Nie reprodukujemy PROMIS, nie przeprowadzamy testów fizycznych. H5P pozostaje powiązany.
 
+## 7. Pracownia E — zmęczenie odczuwane a właściwości mięśnia
+
+Campbell i wsp. [5] porównali 20 osób z idiopatycznymi miopatiami zapalnymi z dopasowaną grupą kontrolną. W badaniu uzyskano niższe wartości miar siły oraz większe odczuwane zmęczenie w grupie pacjentów, natomiast nie wykazano różnicy między grupami dla zastosowanej miary wytrzymałości. Nie stwierdzono też zależności między odczuwanym zmęczeniem a tą miarą. Wyniki nie dowodzą, że zmęczenie jest pozorne ani że każda forma wytrzymałości pozostaje niezmieniona. Nie przenosimy specjalistycznego protokołu badawczego na kurs i nie wykonujemy prób wysiłkowych ani stymulacji na uczestnikach.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MI13 | Odczuwane zmęczenie wpisano w kolumnę wyniku siły. | To różne właściwości. |
+| MI14 | Brak wykazanej różnicy w wytrzymałości nazwano dowodem równości. | Rozróżnij wynik testu i dowód równoważności. |
+| MI15 | Rozbieżność nazwana nieprawdziwą relacją osoby. | Nie oceniaj wiarygodności na podstawie różnicy miar. |
+| MI16 | Model z jednego obszaru ciała przeniesiono na całe funkcjonowanie. | Zachowaj zakres. |
+| MI17 | 20 osób nazwano 20 pomiarami. | Rozróżnij uczestników i obserwacje. |
+| MI18 | Nagłe osłabienie z problemami oddechowymi ma czekać na test. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** na dziesięciu fikcyjnych kartach sześć zawiera odrębny zapis samoopisu, siedem opis funkcji dokumentowany przez zespół, pięć oba. Oba: 50%; tylko samoopis: jedna; tylko funkcja: dwie; żadne: dwie. Opisz kompletność bez interpretacji zdrowia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NHS. [Myositis](https://www.nhs.uk/conditions/myositis/), EN, odczyt 30.12.2026.
@@ -76,5 +91,7 @@ W wieloośrodkowym prospektywnym badaniu obserwacyjnym My PACER [4] dotyczącym 
 3. Discordance between patient- and physician-reported disease activity in adult idiopathic inflammatory myopathy. [PMID 37348555](https://pubmed.ncbi.nlm.nih.gov/37348555/). EN, abstrakt odczytano 30.12.2026.
 
 4. Keret S, Lomanto Silva R, Chandra T i wsp. Patient-reported outcome for physical function in idiopathic inflammatory myopathy. Rheumatology (Oxford). 2025;64(2):763–770. [PMID 38321360](https://pubmed.ncbi.nlm.nih.gov/38321360/), DOI 10.1093/rheumatology/keae091. EN, abstrakt odczytano 30.12.2026.
+
+5. Campbell R, Gordon P, Ward K, Reilly C, Scott DL, Rafferty GF. Nonvolitional assessment of muscle endurance in idiopathic inflammatory myopathies: there is no relationship between patient-reported fatigue and muscle fatigability. Muscle Nerve. 2014. [PMID 24375237](https://pubmed.ncbi.nlm.nih.gov/24375237/), DOI 10.1002/mus.24148. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia fikcyjne.
 
 Odsyłacze bez reprodukcji narzędzi. Recenzja kliniczna i testy Moodle otwarte.
