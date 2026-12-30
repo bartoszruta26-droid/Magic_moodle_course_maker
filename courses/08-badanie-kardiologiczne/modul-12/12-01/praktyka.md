@@ -94,6 +94,23 @@ Rovetto i wsp. [6] przeanalizowali retrospektywnie badania TK wieńcowej 61 osó
 
 **Ćwiczenie:** różnica 0,67−0,42 wynosi 0,25 jednostki współczynnika, nie jest to poprawa rozpoznawania o 25 punktów procentowych. Porównaj znaczenie obu oszacowań, opisując ich źródło i zakres. Nie wyznaczamy zwężeń i nie oceniamy rzeczywistych badań. H5P pozostaje powiązany.
 
+## 8. Stacja G. Odczyt wykresu zgodności bez wniosku o trafności
+
+![Zgodność między i wewnątrz oceniających dla trzech metod](zgodnosc_ocen.svg)
+
+*Diagram autorski, dane liczbowe z abstraktu [6]; nie reprodukuje ryciny publikacji.* Alternatywa tekstowa: ocena wizualna 0,42 między oceniającymi i 0,67 w powtórnej ocenie jednego specjalisty; średnica 0,46 i 0,57; pole 0,41 i 0,53. Porównania odnoszą się do różnych projektów oceny. Nie są to odsetki prawidłowych rozpoznań. Oś wykresu przedstawia dodatnie wartości w zakresie 0–1, choć współczynnik alfa może przyjmować również wartości ujemne.
+
+| Karta | Pytanie do diagramu | Rozwiązanie |
+|---|---|---|
+| TK25 | Jaka jest różnica liczb dla metody średnicy? | 0,57 − 0,46 = 0,11 jednostki współczynnika. |
+| TK26 | Czy powtórna ocena obejmuje pięciu specjalistów? | Nie, w projekcie obejmowała jednego. |
+| TK27 | Czy wyższy słupek oznacza trafniejszą diagnozę? | Nie, to miara zgodności. |
+| TK28 | Czy sama wysokość słupków rozstrzyga istotność? | Nie, wymagana właściwa analiza niepewności. |
+| TK29 | Czy różnica dla średnicy oznacza zmianę zwężenia? | Nie, dotyczy wskaźnika zgodności. |
+| TK30 | Czy wykres pokazuje dane indywidualnego pacjenta? | Nie, to zbiorcze oszacowania badawcze. |
+
+**Warsztat:** przygotuj tekstowy opis diagramu, tak aby osoba bez dostępu do grafiki mogła odtworzyć wszystkie sześć wartości i ich zakres. Nie przeliczaj współczynnika na odsetek diagnoz, nie interpretuj obrazów klinicznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. SCCT, ACC, ACR, NASCI. CAD-RADS 2.0, konsensus 2022. [PMID 36436841](https://pubmed.ncbi.nlm.nih.gov/36436841/), EN, odczyt 30.12.2026.
