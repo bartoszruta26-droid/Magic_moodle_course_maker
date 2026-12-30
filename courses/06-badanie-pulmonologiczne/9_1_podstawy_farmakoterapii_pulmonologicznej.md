@@ -165,6 +165,21 @@ W przeglądzie Cochrane Normansell i wsp. [8] uwzględniono 29 badań randomizow
 Przygotuj trzy rubryki dla fikcyjnego materiału: dostępność, zrozumienie i późniejsza ocena, z możliwością zaznaczenia braku danych. Nie przeprowadzamy instruktażu lekowego, nie stosujemy urządzeń ani nie formułujemy zaleceń leczenia. H5P pozostaje powiązany.
 
 
+### Pracownia. Status dokumentacji farmakologicznej i brak oceny
+
+Retrospektywny audyt [9] dotyczył kompletności oraz interpretowalności szpitalnych zapisów farmaceutów odnoszących się do osób z udokumentowaną przez lekarza astmą. Autorzy zachowali najwcześniejszy kwalifikujący się rekord każdego numeru szpitalnego, otrzymując zbiór 27 osób. Taki dobór odróżnia liczbę osób od wszystkich możliwych wpisów. Zapis o leku, brak wpisu oraz jawna informacja, że danej cechy nie stwierdzono, mają różne znaczenie. Badanie nie dowodzi jakości całej opieki ani nie upoważnia do zmieniania terapii.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FW31 | 27 osób nazwano wszystkimi wpisami z hospitalizacji. | Zachowaj regułę wyboru rekordów. |
+| FW32 | Brak zapisu o leku oznaczono jako potwierdzenie, że go nie stosowano. | Nieustalony status nie jest zaprzeczeniem. |
+| FW33 | Opis wcześniejszej terapii potraktowano jako aktualną listę. | Rozdziel daty i zakres. |
+| FW34 | Obecność pola nazwano dowodem prawidłowej farmakoterapii. | Oceniano dokumentację, nie skuteczność. |
+| FW35 | Fikcyjna karta ma służyć zmianie przyjmowanego leku. | Decyzja należy do właściwego zespołu. |
+| FW36 | Pilna sytuacja ma czekać na uzupełnienie historii. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w 12 kartach fikcyjnych osiem ma wyraźnie oznaczony status, siedem źródło, pięć oba. Oba: 41,7%; tylko status: trzy; tylko źródło: dwie; żadne: dwie. Oceniana jest kompletność metryki, nie leczenie. H5P pozostaje powiązany.
+
 ## 9. Piśmiennictwo
 
 1. GINA. Global Strategy for Asthma Management and Prevention 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -180,5 +195,7 @@ Przygotuj trzy rubryki dla fikcyjnego materiału: dostępność, zrozumienie i p
 7. De Vos R i wsp. A systematic review of methods of scoring inhaler technique. Respir Med. 2023;219:107430. [PMID 37890639](https://pubmed.ncbi.nlm.nih.gov/37890639/), doi:10.1016/j.rmed.2023.107430. EN, abstrakt odczytano 30.12.2026.
 
 8. Normansell R, Kew KM, Mathioudakis AG. Interventions to improve inhaler technique for people with asthma. Cochrane Database Syst Rev. 2017;3:CD012286. [PMID 28288272](https://pubmed.ncbi.nlm.nih.gov/28288272/), doi:10.1002/14651858.CD012286.pub2. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+9. Completeness and Interpretability of Inpatient Pharmacist Documentation for Patients With Physician-Documented Asthma: A Retrospective Audit. [PMID 42788176](https://pubmed.ncbi.nlm.nih.gov/42788176/), EN, abstrakt odczytano 30.12.2026.
 
 Dostęp 24, 29 i 30.12.2026. Wymagana recenzja kliniczna, sprawdzenie instrukcji konkretnych urządzeń oraz próba importu Moodle.
