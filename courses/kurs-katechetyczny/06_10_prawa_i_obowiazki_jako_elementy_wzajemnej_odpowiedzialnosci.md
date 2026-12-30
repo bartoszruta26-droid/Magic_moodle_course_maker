@@ -129,6 +129,22 @@ KKK 2238–2242 [8] ujmuje odpowiedzialność wobec władz publicznych w związk
 
 Przygotuj fikcyjną kartę decyzji: dobro chronione, źródło normy, adresat obowiązku, uprawnienie do działania oraz legalna droga wyjaśnienia. Przedstaw propozycję proporcjonalnej naprawy bez nacisku na sumienie drugiego człowieka. Ocenie podlega uzasadnienie, nie deklarowany światopogląd. Zachowujemy istniejący H5P.
 
+## 10. Pracownia K. Władza, dobro wspólne i granice kompetencji
+
+Katechizm Kościoła Katolickiego w nr 1901–1904 [9] rozróżnia moralne uzasadnienie władzy od arbitralnego żądania posłuszeństwa. Sprawowanie władzy jest odniesione do dobra wspólnego i środków zgodnych z moralnością; dokument wskazuje również znaczenie ograniczania władzy przez inne odpowiedzialności i prawo. Jest to nauczanie moralne dotyczące życia społecznego. Nie stwierdza bez dodatkowej analizy, która decyzja w indywidualnej sprawie jest prawnie ważna, ani nie daje osobie prywatnej prawa do uzurpowania kompetencji urzędu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| SO25 | Decyzję lidera uznano za moralnie słuszną wyłącznie dlatego, że ją ogłosił. | Rozważ cel i sposób działania. |
+| SO26 | Dobro wspólne zamieniono w interes jednej osoby. | Wskaż beneficjentów i możliwe szkody. |
+| SO27 | Własną opinię przedstawiono jako decyzję właściwego organu. | Rozdziel przekonanie, źródło i kompetencję. |
+| SO28 | Możliwość kontroli decyzji nazwano atakiem na godność urzędu. | Rozróżnij godność i odpowiedzialność instytucjonalną. |
+| SO29 | Zasady moralne użyto jako automatycznego zwolnienia z obowiązku prawnego. | Wymagana odrębna ocena właściwego prawa. |
+| SO30 | Zadanie wymaga ujawnienia prywatnej historii. | Użyj fikcyjnego przykładu bez presji. |
+
+**Warsztat:** opracuj metrykę hipotetycznej decyzji organizacyjnej z polami cel, upoważnienie, środki i możliwość przeglądu. Wskazuj granice wiedzy, nie wymuszaj deklaracji sumienia i nie rozstrzygaj rzeczywistych spraw prawnych. H5P pozostaje powiązany.
+
+
 ## Bibliografia
 
 1. Katechizm Kościoła Katolickiego. Dobro wspólne, 1905–1912. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
@@ -143,5 +159,7 @@ Przygotuj fikcyjną kartę decyzji: dobro chronione, źródło normy, adresat ob
 7. KKK 1934–1938. [Equality and differences among men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html), EN; [LA](https://www.vatican.va/archive/catechism_lt/p3s1c2a3_lt.htm), odczyt 30.12.2026. Parafraza i karty autorskie.
 
 8. KKK 2238–2242. [The Authorities In Civil Society](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/v_the_authorities_in_civil_society.html), EN; [ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a4_sp.html), odczyt 30.12.2026. Parafraza i karty autorskie.
+
+9. KKK 1901–1904. [Authority](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/i-authority.index.html), EN; [ES](https://press.vatican.va/archive/catechism_sp/p3s1c2a2_sp.html), odczyt 30.12.2026. Parafraza i karty autorskie.
 
 Dostęp: 24, 29 i 30.12.2026. Wymagane niezależna recenzja, dalsza rozbudowa do standardu pełnej lekcji i próba importu Moodle.
