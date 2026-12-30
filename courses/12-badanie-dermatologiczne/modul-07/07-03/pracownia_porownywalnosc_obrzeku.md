@@ -161,6 +161,22 @@ Przegląd systematyczny Buitenhuis i wsp. [8] obejmował 44 publikacje dotycząc
 **Ćwiczenie:** przygotuj tabelę trzech fikcyjnych artykułów: właściwość badana, narzędzie, metoda odniesienia i ograniczenie. Wskaż parę artykułów, której nie można bezpośrednio porównać, i uzasadnij dlaczego. Nie wykonujemy pomiarów, nie interpretujemy wyników osób ani nie ustalamy progów. H5P pozostaje powiązany.
 
 
+## 13. Stacja J. Definicja zmiany ustalona przed analizą
+
+W przeglądzie Sierla, Dylke i Kilbreath [9] dotyczącym oceny obrzęku limfatycznego górnej części ciała wybrano 55 prac. W 21 z nich próg zmiany został zdefiniowany przed analizą, a w tej grupie opisano 20 różnych progów. Autorzy wskazali na niejednorodne sposoby pomiaru, analizy oraz raportowania i potrzebę badań dotyczących minimalnej istotnej różnicy. Nie istnieje więc podstawa, by z samej liczby opublikowanych progów wyprowadzać jeden obowiązujący indywidualnie próg działania. W ćwiczeniu nie przytaczamy ani nie stosujemy progów klinicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO49 | 55 prac opisano jako 55 osób. | Odróżnij jednostkę przeglądu od uczestnika. |
+| BO50 | 20 progów nazwano 20 niezależnymi badaniami. | Zachowaj jednostkę wartości progu. |
+| BO51 | Brak informacji o ustaleniu progu uznano za dowód braku zmiany. | Nieustalona metoda analizy nie rozstrzyga stanu zdrowia. |
+| BO52 | Kryterium wybrane po poznaniu wyników opisano jako ustalone z góry. | Rozróżnij czas zdefiniowania i czas analizy. |
+| BO53 | Zmianę przekraczającą błąd pomiaru uznano za korzyść ważną dla osoby. | To różne pojęcia. |
+| BO54 | Wyniki dla górnej części ciała przeniesiono bezpośrednio na kończyny dolne. | Zachowaj zakres populacji i badania. |
+
+**Ćwiczenie:** 21/55 ≈ 38,2%; to udział prac, w których opisano ustalone z góry kryterium, nie wynik terapii. Przygotuj metrykę trzech abstrakcyjnych badań: właściwość, jednostka, kryterium analizy i czas jego ustalenia. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Heroes AK i wsp. Reliability, concurrent validity, and clinical feasibility of measurement methods determining volume in patients with lower limb lymphedema and healthy controls. Disabil Rehabil. 2025. [PMID 38975645](https://pubmed.ncbi.nlm.nih.gov/38975645/), doi:10.1080/09638288.2024.2374482.
@@ -177,5 +193,7 @@ Przegląd systematyczny Buitenhuis i wsp. [8] obejmował 44 publikacje dotycząc
 7. A Focused Narrative Review of Objective Limb Volume Assessment in Lymphedema. [PMID 43192851](https://pubmed.ncbi.nlm.nih.gov/43192851/), EN, abstrakt odczytano 30.12.2026.
 
 8. Buitenhuis MB, Gane EM, Hidding JT i wsp. The diagnostic accuracy of soft tissue oedema measurements: a systematic review and best-evidence synthesis. Support Care Cancer. 2026;34(3). [PMID 41781791](https://pubmed.ncbi.nlm.nih.gov/41781791/), doi:10.1007/s00520-026-10373-y. EN, abstrakt odczytano 30.12.2026.
+
+9. Sierla R, Dylke ES, Kilbreath S. A Systematic Review of the Outcomes Used to Assess Upper Body Lymphedema. Cancer Invest. 2018;36(8):458–473. [PMID 30289283](https://pubmed.ncbi.nlm.nih.gov/30289283/), doi:10.1080/07357907.2018.1517362. EN, abstrakt odczytano 30.12.2026.
 
 Streszczenia EN odczytano 30.12.2026; odsyłacze bez reprodukcji procedur i rycin. Recenzja kliniczna otwarta.
