@@ -170,6 +170,21 @@ W badaniu EN-INDEPTH [9] rozróżniono fakt ważenia noworodka, zgłoszenie wart
 
 **Ćwiczenie:** w fikcyjnej bazie 100 kart 70 zawiera potwierdzenie pomiaru, 60 zgłoszoną wartość i 25 dokument źródłowy. Bez danych o przecięciach oblicz wyłącznie trzy udziały brzegowe. Nie ustalaj, ile konkretnych kart łączy wszystkie trzy cechy. Przygotuj krótkie neutralne objaśnienie dla opiekuna. Nie używamy danych dzieci ani nie wyznaczamy parametrów klinicznych. H5P pozostaje powiązany.
 
+### Stacja K. Dobór populacji do tworzenia tabel odniesienia
+
+Hoftiezer i wsp. [10] wykorzystali dane dotyczące 2 712 301 dzieci urodzonych w Niderlandach w latach 2000–2014. Po pierwszym etapie wyłączeń (111 621 rekordów z kilku przyczyn) pozostawało 2 600 680 według prostego odejmowania, jednak autorzy podają 2 599 640 potencjalnie kwalifikujących się dzieci. Nie należy samodzielnie korygować liczebności publikacji ani przypisywać tej różnicy konkretnej przyczyny bez analizy pełnego tekstu. W dalszym etapie 969 552 dzieci miało co najmniej jeden uwzględniony czynnik ryzyka i zostało wyłączonych, a końcowa grupa niskiego ryzyka obejmowała 1 629 776 dzieci. Również różnica 312 pomiędzy prostym odejmowaniem i liczebnością końcową wymaga sprawdzenia pełnej metodyki. Zachowujemy wszystkie wartości zgodnie z abstraktem. Dobór populacji odniesienia nie jest kwalifikacją indywidualnego dziecka.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WC49 | Zbiór wejściowy nazwano zbiorem końcowym. | Zachowaj osobne liczebności. |
+| WC50 | Prostą różnicę 1040 rekordów automatycznie przypisano brakowi masy. | Nieustalona przyczyna wymaga weryfikacji. |
+| WC51 | Wszystkie wyłączenia uznano za błędne zapisy. | Rozdziel kryteria doboru i jakość danych. |
+| WC52 | Wyłączenie z grupy niskiego ryzyka uznano za rozpoznanie choroby. | Kryterium badania nie zastępuje indywidualnej oceny. |
+| WC53 | Krzywą z jednego kraju przeniesiono bezpośrednio na inną populację. | Sprawdź sposób konstrukcji i zastosowanie. |
+| WC54 | Średnia grupy zastępuje brak w karcie. | Zachowaj niewiadomą. |
+
+**Ćwiczenie:** odtwórz oba odejmowania i zaznacz niezgodność bez przedstawiania przypuszczalnej przyczyny jako faktu. Nie wyznaczamy centyli ani progów klinicznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. WHO. [Preterm and low birth weight](https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/preterm-and-low-birth-weight), EN, odczyt 30.12.2026.
@@ -188,5 +203,7 @@ W badaniu EN-INDEPTH [9] rozróżniono fakt ważenia noworodka, zgłoszenie wart
 8. Genowska A, Strukcinskiene B, Bochenko-Łuczyńska J i wsp. Reference Values for Birth Weight in Relation to Gestational Age in Poland and Comparison with the Global Percentile Standards. J Clin Med. 2023;12(17):5736. [PMID 37685803](https://pubmed.ncbi.nlm.nih.gov/37685803/) · [pełny tekst §2.3](https://www.mdpi.com/2077-0383/12/17/5736). Odczyt 30.12.2026. Wykres autorski; odsyłacze bez reprodukcji rycin klinicznych.
 
 9. Birthweight data completeness and quality in population-based surveys: EN-INDEPTH study. [PMID 33557859](https://pubmed.ncbi.nlm.nih.gov/33557859/). EN, abstrakt odczytano 30.12.2026.
+
+10. Hoftiezer L, Hof MHP, Dijs-Elsinga J i wsp. From population reference to national standard: new and improved birthweight charts. Am J Obstet Gynecol. 2019;220(4):383.e1–383.e17. [PMID 30576661](https://pubmed.ncbi.nlm.nih.gov/30576661/), DOI 10.1016/j.ajog.2018.12.023. EN, abstrakt odczytano 30.12.2026.
 
 Recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów.
