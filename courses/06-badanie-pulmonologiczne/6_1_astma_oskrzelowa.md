@@ -138,6 +138,22 @@ W badaniu prognostycznym narzędzia AIRQ [8] włączono 1112 osób, spośród kt
 
 Fikcyjny rejestr obejmuje 12 miesięcy i pięć kart, w których zapisano 48 z 60 planowanych odpowiedzi. Kompletność wpisów to 80%, lecz nie wiadomo, ile osób ma pełną obserwację. Przygotuj metrykę mianownika, okresu i niewiadomych. H5P pozostaje powiązany.
 
+### Stacja E. Nakładające się informacje w różnych kwestionariuszach
+
+Schatz i wsp. [9] badali zależności między trzema narzędziami oceny wpływu astmy na codzienność i późniejszymi zaostrzeniami u 2680 pacjentów z przewlekłą astmą. Uwzględniano także zdarzenia z poprzednich 12 miesięcy. Poszczególne kwestionariusze były związane z późniejszym ryzykiem, jednak dostarczały częściowo nakładających się informacji: w opisywanym modelu uwzględniającym wcześniejsze zaostrzenia pozostawał mAQLQ (RR 1,3; 95% CI 1,1–1,5). Analiza czynnikowa wskazywała ograniczenia aktywności jako odrębny czynnik związany z ryzykiem. Nie jest to podstawa do stosowania kwestionariuszy w kursie, prognozowania indywidualnego ani modyfikowania leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AS25 | Trzy kwestionariusze nazwano trzema niezależnymi grupami osób. | Narzędzia zastosowano u uczestników tej samej analizy. |
+| AS26 | Trzy powiązane wyniki uznano za potrójne potwierdzenie. | Uwzględnij nakładanie się informacji. |
+| AS27 | RR 1,3 odczytano jako 30 punktów procentowych. | To relacja ryzyk, nie bezwzględna różnica. |
+| AS28 | Wynik zbiorczy przedstawiono jako prognozę dla konkretnej osoby. | Zaznacz zakres i ograniczenia oszacowania. |
+| AS29 | Ograniczenia aktywności utożsamiono z przyczyną biologiczną. | Rozdziel opis funkcjonalny i etiologię. |
+| AS30 | W nagłym ciężkim pogorszeniu oczekuje się na ankietę. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+**Rachunek modelowy:** gdy fikcyjne ryzyko w grupie odniesienia wynosi 10%, iloraz 1,3 odpowiada 13%, czyli różnicy trzech punktów procentowych. To przykład arytmetyczny, nie oszacowanie dla uczestników badania ani pacjenta. H5P pozostaje powiązany.
+
+
 ## 8. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026, Box 1-2, rozdziały 1, 7 i 9. https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -152,5 +168,7 @@ Fikcyjny rejestr obejmuje 12 miesięcy i pięć kart, w których zapisano 48 z 6
 7. Canonica GW, Spanevello A, Pérez de Llano L i wsp. Is asthma control more than just an absence of symptoms? An expert consensus statement. Respir Med. 2022;202:106942. [PMID 36096072](https://pubmed.ncbi.nlm.nih.gov/36096072/), doi:10.1016/j.rmed.2022.106942. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 8. The Asthma Impairment and Risk Questionnaire (AIRQ) Control Level Predicts Future Risk of Asthma Exacerbations. [PMID 35998877](https://pubmed.ncbi.nlm.nih.gov/35998877/), EN, abstrakt odczytano 30.12.2026.
+
+9. Schatz M, Zeiger RS, Yang SJ i wsp. The relationship of asthma impairment determined by psychometric tools to future asthma exacerbations. Chest. 2012;141(1):66–72. [PMID 21868465](https://pubmed.ncbi.nlm.nih.gov/21868465/), doi:10.1378/chest.11-0574. EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji narzędzi.
 
 Źródła sprawdzono 24 i 30.12.2026. Materiał do recenzji klinicznej i próby importu Moodle; nie wykonano żadnych rzeczywistych badań.
