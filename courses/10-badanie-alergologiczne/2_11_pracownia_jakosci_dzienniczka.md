@@ -176,6 +176,27 @@ W opracowaniu [10] zestawiono dane o ziarnach pyłku, oznaczeniach dwóch alerge
 
 **Ćwiczenie:** w fikcyjnych 24 dniach 18 ma rejestr środowiskowy, 16 relację, 12 oba. Oba: 50%; tylko rejestr: sześć; tylko relacja: cztery; żadne: dwie. Określ, które dane są dostępne, bez szacowania indywidualnej ekspozycji. H5P pozostaje powiązany.
 
+## 14. Stacja L. Okres sezonu a definicja operacyjna
+
+Stanowisko EAACI z 2017 r. [11] zaproponowało definicje okresów ekspozycji na pyłek dla badań klinicznych immunoterapii alergenowej: sezon, okres szczytowy i wyodrębnione dni wysokiego pylenia. Autorzy wskazali, że trafność tych definicji jako standardów wymaga dalszego sprawdzania. W późniejszym opracowaniu [12] porównano różne sposoby określania sezonów, między innymi oparte na procentowym udziale zarejestrowanych wartości i na stężeniach. Pierwsze mogą służyć analizie retrospektywnej, gdy dostępne są dane z całego okresu, drugie mogą być przydatne w projektach prospektywnych. Wybór definicji zależy od celu, nie od dowolnego wypełnienia rubryki. Nie wyznaczamy klinicznych progów ekspozycji ani indywidualnych zaleceń.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| DA55 | Skonsultowaną definicję badawczą uznano za w pełni zwalidowaną normę kliniczną. | Rozdziel konsensus i sprawdzanie jego trafności. |
+| DA56 | Analizę retrospektywną nazwano rzeczywistą prognozą. | Zachowaj dostępność danych w chwili analizy. |
+| DA57 | Dwie definicje sezonu mają różne momenty początku. | Podaj metodę każdej, nie uśredniaj automatycznie. |
+| DA58 | Cały sezon i wybrany podokres potraktowano jako tożsame. | Rozróżnij zakresy. |
+| DA59 | Zmianę definicji w trakcie analizy pominięto w raporcie. | Zapisz wersję i datę zmiany. |
+| DA60 | Indywidualny objaw nazwano wystarczającym dowodem początku sezonu w regionie. | Rozdziel relację osoby, rejestr oraz kryteria badania. |
+
+### Stacja M. Dwa abstrakcyjne okresy porównania
+
+Na potrzeby ćwiczenia przyjmujemy całkowicie fikcyjny rejestr liczby punktów w grze, niezwiązanej z pyleniem, zdrowiem ani ekspozycją. Plan A obejmuje osiem kolejnych dni, plan B cztery dni stanowiące część planu A. W planie A zebrano sześć wpisów, a w planie B wszystkie cztery. Stopień kompletności wynosi 75% i 100%. To nie oznacza, że wszystkie dni mają jednakowe zachowanie albo że w krótszym planie zebrano więcej danych ogółem.
+
+Następnie na dwóch kartach metryki zachowaj cel, definicję okresu, wersję danych, dostępność wpisów i sposób raportowania braków. Porównaj możliwość obliczenia wskaźnika przed zakończeniem okresu oraz po jego zakończeniu. Wskazanie właściwej definicji wymaga znajomości celu badania i nie powinno być po cichu zmieniane po uzyskaniu wyniku.
+
+**Kryteria oceny:** poprawne mianowniki, odrębne oznaczenia planu i faktycznych danych, zachowana chronologia oraz brak nieuprawnionego wniosku klinicznego. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Quality of patient-reported outcome data captured using paper and interactive voice response diaries in an allergic rhinitis study: is electronic data capture really better? [PMID 15049397](https://pubmed.ncbi.nlm.nih.gov/15049397/), EN, odsyłacz do abstraktu, odczyt 30.12.2026.
@@ -196,5 +217,8 @@ W opracowaniu [10] zestawiono dane o ziarnach pyłku, oznaczeniach dwóch alerge
 9. Buters J, Prank M, Sofiev M i wsp. Variation of the group 5 grass pollen allergen content of airborne pollen in relation to geographic location and time in season. J Allergy Clin Immunol. 2015;136(1):87–95.e6. [PMID 25956508](https://pubmed.ncbi.nlm.nih.gov/25956508/), DOI 10.1016/j.jaci.2015.01.049. EN, abstrakt odczytano 30.12.2026.
 
 10. First comparison of symptom data with allergen content (Bet v 1 and Phl p 5 measurements) and pollen data from four European regions during 2009–2011. Sci Total Environ. 2016;548–549:229–235. [PMID 26802351](https://pubmed.ncbi.nlm.nih.gov/26802351/), DOI 10.1016/j.scitotenv.2016.01.014. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia fikcyjne.
+
+11. Pfaar O, Bastl K, Berger U i wsp. Defining pollen exposure times for clinical trials of allergen immunotherapy for pollen-induced rhinoconjunctivitis — an EAACI position paper. Allergy. 2017;72(5):713–722. [PMID 27874202](https://pubmed.ncbi.nlm.nih.gov/27874202/), DOI 10.1111/all.13092. EN, abstrakt odczytano 30.12.2026.
+12. Defining Pollen Seasons: Background and Recommendations. [PMID 30374908](https://pubmed.ncbi.nlm.nih.gov/30374908/) · [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC6209030/). EN, abstrakt i dyskusja odczytane 30.12.2026. Parafrazy i autorskie ćwiczenie bez progów klinicznych.
 
 Niezależna recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów. Rozdział główny pozostaje nienaruszony.
