@@ -100,6 +100,23 @@ KKK 1514–1515 [6] wyjaśniają, że namaszczenie chorych nie jest zastrzeżone
 
 W fikcyjnym modelu 20 kart 14 opisuje preferencję osoby, 13 uzgodniony kontakt, dziewięć oba. Oba: 45%; tylko preferencja: pięć; tylko kontakt: cztery; żadne: dwa. Sporządź komunikat, który nie sugeruje rozpoznania ani nie rozstrzyga warunków przyjęcia sakramentu. Prowadzący sprawdza poprawność odwołania do KKK, poszanowanie odmowy i uczciwość obietnic. Nie ocenia wiary osoby. H5P pozostaje powiązany.
 
+## 8. Pracownia G. Wymiar wspólnotowy nadziei i wolność osoby
+
+KKK 1521–1522 [7] opisuje zjednoczenie osoby chorej z męką Chrystusa i eklezjalny wymiar łaski sakramentu. W nauczaniu katolickim wspólnota wstawia się za osobą cierpiącą; jej własny udział w życiu Kościoła nie jest redukowany do sprawności fizycznej. Ważne jest dobrowolne odniesienie cierpienia do wiary, a nie wymaganie określonej interpretacji ze strony otoczenia. Nie wynika z tego, że należy rezygnować z łagodzenia dolegliwości, opieki medycznej lub ochrony przed krzywdą. Nie próbujemy oceniać duchowego owocu sakramentu, ustalać znaczenia konkretnej choroby ani rozstrzygać o tym, czego Bóg oczekuje od określonej osoby. W ćwiczeniu różnicujemy treść dokumentu, proponowaną pomoc i rzeczywiste życzenie rozmówcy, bez odtwarzania obrzędów.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź wzorcowa |
+|---|---|---|
+| NU25 | Chorego oceniono jako mniej ważnego dla wspólnoty z powodu ograniczeń. | Nie utożsamiaj godności i udziału duchowego ze sprawnością. |
+| NU26 | Z teologicznego sensu cierpienia wyprowadzono zakaz opieki medycznej. | Nie przeciwstawiaj nadziei trosce o zdrowie. |
+| NU27 | Osobę przymusza się do określonego rozumienia swojej choroby. | Zachowaj dobrowolność i szacunek. |
+| NU28 | Wspólnota uznaje, że zna owoc sakramentu w konkretnym przypadku. | Nie przypisuj sobie takiej kompetencji. |
+| NU29 | Modlitwę wspólnoty nazwano potwierdzeniem zmiany klinicznej. | Rozdziel wymiar duchowy i medyczny. |
+| NU30 | Pomoc w nagłym pogorszeniu ma czekać na wydarzenie religijne. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+### Stacja H. Opis dobrowolnej pomocy
+
+W 16 modelowych kartach 12 określa preferencję osoby, 10 zakres uzgodnionego wsparcia, osiem oba. Oba: 50%; tylko preferencja: cztery; tylko zakres: dwa; żadne: dwie. Przygotuj dwie karty z oznaczeniem granic, nie dopisując oczekiwań duchowych. Wynik nie mierzy łaski ani wiary. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1520–1523. [The Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN.
@@ -111,3 +128,5 @@ W fikcyjnym modelu 20 kart 14 opisuje preferencję osoby, 13 uzgodniony kontakt,
 5. Kongregacja Nauki Wiary. [Instruction on Prayers for Healing](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20001123_istruzione_en.html), 2000, wprowadzenie i art. 1–2, EN, odczyt 29.12.2026. Odsyłacz do dokumentu, bez reprodukcji obrzędów.
 
 6. KKK 1514–1515. [Who receives and who administers this sacrament?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji obrzędów; recenzja teologiczna i pastoralna otwarta.
+
+7. KKK 1521–1522. [The Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN; [IT](https://www.vatican.va/archive/ccc_it/documents/2663cat309-472.PDF#page=121), odczyt 30.12.2026. Parafraza i karty autorskie; recenzja teologiczna i pastoralna otwarta.
