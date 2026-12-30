@@ -145,6 +145,22 @@ Guizado de Nathan i wsp. [9] opisali zajęcia symulacyjne dla dwóch grup po 60 
 
 W trzyosobowej grupie dorosłych kursantów użyj wyłącznie fikcyjnej rozmowy o terminie spotkania. Jedna osoba odgrywa rolę odbiorcy, druga przekazuje krótkie komunikaty, trzecia porównuje ich znaczenie z wersją tekstową. Nie udzielamy porad zabiegowych ani nie nagrywamy rozmów. Oceniający sprawdza poprawność językową, bezpośrednie zwracanie się do osoby i ochronę prywatności. H5P pozostaje powiązany.
 
+### Stacja L. Ewaluacja nauki komunikacji a bezpieczeństwo praktyki
+
+Shin i wsp. [10] opracowali 25-minutowy moduł samokształceniowy o współpracy z tłumaczami w telemedycynie. Wzięło w nim udział 64 studentów medycyny trzeciego roku, a 60 wypełniło ankietę po zajęciach. Autorzy opisali pozytywne oceny modułu oraz deklarowanych odczuć studentów. Taka ewaluacja jest informacją o doświadczeniu edukacyjnym, nie potwierdzeniem kompetencji wszystkich kursantów ani dowodem bezpieczeństwa rzeczywistych spotkań. Zastosuj własny zestaw ćwiczeń językowych poniżej.
+
+| Karta | Modelowy komunikat EN | Wersja PL |
+|---|---|---|
+| TL43 | The interpreter can hear us, but the sound is unclear. | Tłumacz nas słyszy, ale dźwięk jest niewyraźny. |
+| TL44 | Let us check whether the connection is private. | Sprawdźmy, czy połączenie zapewnia prywatność. |
+| TL45 | The person's preferred language has not been confirmed. | Preferowany język tej osoby nie został potwierdzony. |
+| TL46 | A positive course rating is not a skills certificate. | Pozytywna ocena kursu nie jest świadectwem umiejętności. |
+| TL47 | There are four missing survey responses. | Brakuje czterech odpowiedzi ankietowych. |
+| TL48 | Please explain the next step in plain language. | Proszę wyjaśnić następny krok prostym językiem. |
+
+Wskaźnik odpowiedzi wynosi 60/64 = 93,75%; dla czterech niewypełnionych ankiet brak danych o opinii. W fikcyjnym scenariuszu kursant tłumaczy krótki komunikat o rezerwacji terminu, następnie zaznacza stadium „potwierdzono” albo „nie ustalono”. Nie rejestrujemy danych osobowych, nie przeprowadzamy połączeń z pacjentami. Oceniający sprawdza poprawność znaczenia, neutralność, wyraźne oznaczenie niepewności i ochronę prywatności. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. RPP. [Pacjent obcojęzyczny](https://nawigatorpacjenta.rpp.gov.pl/nawigator/system-ochrony-zdrowia-w-polsce/pacjent-obcojezyczny/), PL.
@@ -163,6 +179,8 @@ Odczyt 29.12.2026. Dialogi i grafika autorskie. Recenzja i Moodle otwarte.
 8. Murphy JE i wsp. Identifying and Addressing Language Needs in Primary Care: a Pilot Implementation Study. J Racial Ethn Health Disparities. 2019;6(3):505–516. [PMID 30511122](https://pubmed.ncbi.nlm.nih.gov/30511122/), doi:10.1007/s40615-018-00549-6, EN, abstrakt odczytano 30.12.2026.
 
 9. Guizado de Nathan G, Shaw LK, Doolen J. Social Determinants of Health: A Multilingual Standardized Patient Case to Practice Interpreter Use in a Telehealth Visit. MedEdPORTAL. 2023;19:11364. [PMID 38028958](https://pubmed.ncbi.nlm.nih.gov/38028958/), doi:10.15766/mep_2374-8265.11364, EN, abstrakt odczytano 30.12.2026.
+
+10. Shin TM, Dodenhoff KA, Pardy M i wsp. Providing equitable care for patients with non-English language preference in telemedicine: training on working with interpreters in telehealth. MedEdPORTAL. 2023;19:11367. [PMID 38098759](https://pubmed.ncbi.nlm.nih.gov/38098759/), doi:10.15766/mep_2374-8265.11367. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Zastąpiono ogólny szablon zabiegowy treścią adekwatną do tematu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
