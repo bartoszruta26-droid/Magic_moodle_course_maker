@@ -109,6 +109,21 @@ Badanie MOBILIZE Boston [6] porównywało retrospektywną relację telefoniczną
 
 **Ćwiczenie:** oblicz 27/36 = 75% zgodnych dodatnich relacji względem osób z odnotowanym upadkiem w kalendarzu. Przygotuj dwa neutralne opisy dla fikcyjnych danych o przypadkowym upadku: bieżący zapis oraz późniejszą relację. Porównaj ich zakres, nie odtwarzaj urazu i nie badaj uczestników. H5P pozostaje powiązany.
 
+## 4.2.8. Pracownia porównania dwóch kohort i sposobu zbierania danych
+
+Romli i wsp. [7] wykonali wtórną analizę dwóch odrębnych projektów obejmujących osoby starsze mieszkające w społeczności. W grupie dzienniczka uczestniczyło 268 osób, a w grupie kalendarza 280. Retrospektywne informacje odnosiły się do poprzednich 12 miesięcy. Autorzy wskazali, że przydatność sposobu rejestrowania zależy między innymi od charakterystyki populacji i projektu. Nie było to bezpośrednie porównanie dwóch metod u wszystkich tych samych uczestników. Nie można z różnicy pomiędzy kohortami wyciągać prostego wniosku o wyższości narzędzia. Nie interpretujemy zgłoszonego upadku jako samodzielnego rozpoznania obrażenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MU31 | Dwie kohorty nazwano jedną próbą z pomiarem parami. | Zachowaj strukturę projektu. |
+| MU32 | 268 osób zapisano jako 268 upadków. | Rozdziel liczby osób i zdarzeń. |
+| MU33 | Podobny odsetek wpisów utożsamiono z identyczną zgodnością. | Potrzebne dane o nakładaniu kategorii. |
+| MU34 | Brak odpowiedzi przypisano osobie jako ukrywanie zdarzenia. | Nie oceniaj intencji, oznacz niewiadomą. |
+| MU35 | Wynik kohorty uznano za rozpoznanie obrażenia. | To różne cele. |
+| MU36 | W realnym zagrożeniu oczekuje się na kalendarz. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w modelowych dwóch oddzielnych grupach po 20 kart, 12 i 10 zawiera informację o zdarzeniu. To odpowiednio 60% i 50% kart, ale brak par odpowiadających tym samym osobom uniemożliwia obliczenie ich zgodności. Przygotuj opis źródła, okresu i zakresu; bez odtwarzania urazu ani badań klinicznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Major trauma: assessment and initial management, NG39](https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285#page=16), EN, odczyt 30.12.2026.
@@ -121,5 +136,7 @@ Badanie MOBILIZE Boston [6] porównywało retrospektywną relację telefoniczną
 5. Appelbaum RD, Puzio TJ, Bauman Z i wsp. Handoffs and transitions of care: A systematic review, meta-analysis, and practice management guideline from the Eastern Association for the Surgery of Trauma. J Trauma Acute Care Surg. 2024;97(2):305–314. [PMID 38407300](https://pubmed.ncbi.nlm.nih.gov/38407300/), DOI 10.1097/TA.0000000000004285. EN, abstrakt odczytano 30.12.2026.
 
 6. Optimizing the tracking of falls in studies of older participants: comparison of quarterly telephone recall with monthly falls calendars in the MOBILIZE Boston Study. [PMID 20360242](https://pubmed.ncbi.nlm.nih.gov/20360242/). EN, abstrakt odczytano 30.12.2026.
+
+7. Romli MH, Mackenzie L, Tan PJ i wsp. Comparison of Retrospective and Prospective Falls Reporting Among Community-Dwelling Older People: Findings From Two Cohort Studies. Front Public Health. 2021;9:612663. [PMID 33777881](https://pubmed.ncbi.nlm.nih.gov/33777881/), DOI 10.3389/fpubh.2021.612663. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia fikcyjne.
 
 Cel rozbudowy 2500–3500 słów; niezależna recenzja kliniczna i Moodle otwarte. Odsyłacze bez reprodukcji procedur.
