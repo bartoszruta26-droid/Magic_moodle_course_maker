@@ -185,6 +185,21 @@ URPL [11–12] rozróżnia zgłoszenie dotyczące wyrobu medycznego od raportu p
 
 **Ćwiczenie:** przygotuj cztery fikcyjne metryki: oznaczenie wyrobu, źródło obserwacji, status dokumentu i otwarte wyjaśnienie. Nie wysyłaj zgłoszeń, nie podejmuj czynności technicznych i nie ustalaj samodzielnie kwalifikacji prawnej zdarzenia. H5P pozostaje powiązany.
 
+## 12. Pracownia J — komunikat bezpieczeństwa i zakres działania korygującego
+
+URPL [13] rozróżnia FSCA, czyli działanie producenta ograniczające ryzyko poważnego incydentu, od FSN, czyli informacji przekazywanej odbiorcom w związku z takim działaniem. Nie każdy komunikat oznacza identyczne działanie dla każdego egzemplarza. Zakres określa właściwa dokumentacja producenta; nazwa handlowa sama nie wystarcza do ustalenia, czy konkretna sztuka jest objęta powiadomieniem. W tej pracowni ćwiczymy wyłącznie czytanie syntetycznych metadanych i przekazanie informacji odpowiedzialnej osobie, bez jakichkolwiek czynności technicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AP37 | W rejestrze odnotowano datę publikacji komunikatu jako datę wykonania działania. | Odróżnij informację i potwierdzony rezultat. |
+| AP38 | Wspólna nazwa modelu posłużyła do objęcia wszystkich egzemplarzy jedną oceną. | Zachowaj zakres wskazany w dokumentacji. |
+| AP39 | Powiadomienie przekazano właściwej osobie, lecz wynik pozostaje nieznany. | Oznacz przekazanie i otwartą sprawę osobno. |
+| AP40 | Brak odpowiedzi automatycznie uznano za brak zagrożenia. | Nie wyciągaj takiego wniosku. |
+| AP41 | Kopia komunikatu zastąpiła nowszą wersję bez śladu. | Zachowaj historię wersji. |
+| AP42 | Rzeczywiste zagrożenie ma czekać na uzupełnienie rejestru. | Nie opóźniaj właściwego działania ochronnego. |
+
+**Ćwiczenie:** na dziesięciu fikcyjnych rekordach siedem zawiera wersję komunikatu, sześć potwierdzenie przekazania, pięć oba. Oba: 50%; tylko wersja: dwa; tylko potwierdzenie: jeden; żadne: dwa. Wynik opisuje kompletność rejestru, nie zakończenie działania korygującego. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. [Inventory and maintenance management information system for medical devices](https://www.who.int/publications/i/item/9789240111257). 2025.
@@ -205,5 +220,7 @@ URPL [11–12] rozróżnia zgłoszenie dotyczące wyrobu medycznego od raportu p
 
 11. URPL. [Zgłoś incydent medyczny](https://www.gov.pl/web/urpl/zgloszenie-incydentu-medycznego), PL, odczyt 30.12.2026.
 12. URPL. [Raport poważnego incydentu medycznego](https://www.gov.pl/web/urpl/raport-powaznego-incydentu-medycznego), PL, odczyt 30.12.2026. Parafrazy autorskie; recenzja prawna i techniczna otwarta.
+
+13. URPL. [Zewnętrzne działania korygujące dotyczące bezpieczeństwa (FSCA)](https://www.gov.pl/web/urpl/zewnetrzne-dzialania-korygujace-dotyczace-bezpieczenstwa-fsca), PL, odczyt 30.12.2026. Parafraza autorska; recenzja prawna i techniczna otwarta.
 
 Źródła sprawdzono 24 i 30.12.2026. Karta, schemat i przykłady autorskie, nie zastępują instrukcji konkretnych urządzeń. Przed wdrożeniem sprawdzić aktualne przepisy i wszystkie wymagania stanowiskowe. Recenzja, rozwinięcie modułu i import Moodle pozostają otwarte.
