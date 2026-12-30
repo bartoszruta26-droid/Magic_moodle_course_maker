@@ -253,6 +253,22 @@ W grupach przygotujcie trzy krótkie fikcyjne argumenty, po jednym dla każdego 
 
 Wiersz drugi pokazuje kontrmodel potwierdzania następnika. Własnymi słowami wyjaśnij różnicę między błędem formy, niejednoznacznością terminu a niepotwierdzonym cytatem. Oceniane są argumenty, nie przekonania autora. Odczyt źródła 29.12.2026; tabela autorska. Nie zmieniono ocen ani klucza H5P.
 
+## 15. Pracownia K. Gatunek tekstu a zakres twierdzenia
+
+Konstytucja *Dei Verbum* 12 [9] w katolickiej interpretacji Pisma Świętego wskazuje potrzebę rozpoznania sposobu wypowiedzi, intencji autorów, kontekstu historycznego oraz jedności Pisma i żywej Tradycji. Odczytanie gatunku nie oznacza dowolności interpretacji. Uczestnik uczy się odróżniać wypowiedź poetycką, argument i zapis obserwacji, a następnie uzasadniać, jaki wniosek dany rodzaj tekstu może wspierać. W poniższych fikcyjnych przykładach nie interpretujemy poszczególnych fragmentów Pisma ani nie rozstrzygamy osobistej wiary.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| FG1 | Wiersz mówi: „otworzył się dzień”; uznano to za techniczny opis zjawiska. | Najpierw rozpoznaj figurę wypowiedzi. |
+| FG2 | Tekst dokumentuje pomiar, a odbiorca traktuje liczbę wyłącznie jako symbol. | Uwzględnij intencję, jednostkę i warunki pomiaru. |
+| FG3 | Autor tekstu argumentuje, lecz pominięto przesłanki. | Odtwórz rozumowanie, nie samą konkluzję. |
+| FG4 | Dowolną metaforę przedstawiono jako własny dowód empiryczny. | Rozdziel gatunek, argument i obserwację. |
+| FG5 | Własną interpretację przypisano bezpośrednio autorowi źródła. | Oznacz parafrazę, kontekst i wniosek autorski. |
+| FG6 | Wniosek teologiczny użyto do oceny osobistej godności rozmówcy. | Oceniaj rozumowanie, nie osobę. |
+
+**Warsztat:** wybierz dwie karty. Napisz precyzyjnie, co mówi wypowiedź, z jakiego rodzaju tekstu pochodzi i jaka dodatkowa przesłanka byłaby niezbędna do sformułowania szerszego twierdzenia. Wymień się uzasadnieniem z drugą osobą, bez wymogu deklaracji światopoglądowej. Dotychczasowy H5P i zasady ocen pozostają bez zmian.
+
+
 ## Bibliografia
 
 1. Jan Paweł II. Fides et ratio. 14.09.1998, zwłaszcza części II, IV i V. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
@@ -266,5 +282,7 @@ Wiersz drugi pokazuje kontrmodel potwierdzania następnika. Własnymi słowami w
 7. OpenStax. [Introduction to Philosophy, 5.4 Types of Inferences](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences), EN; odsyłacz odczytano 26.12.2026. Własne przykłady i tabela, nie kopiowano rycin wydawcy.
 
 8. Jan Paweł II. [Fides et ratio, nr 75–76][8], PL, odczyt 27.12.2026.
+
+9. Sobór Watykański II. [Dei Verbum, nr 12](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html), EN, 1965, ponowny odczyt 30.12.2026. Parafraza i przykłady autorskie.
 
 Dostęp do źródeł 23–26.12.2026. Materiał do niezależnej recenzji filozoficznej i teologicznej oraz próbnego importu Moodle. Dodano zweryfikowany odsyłacz do grafiki historycznej; nie dodano niezweryfikowanego nagrania.
