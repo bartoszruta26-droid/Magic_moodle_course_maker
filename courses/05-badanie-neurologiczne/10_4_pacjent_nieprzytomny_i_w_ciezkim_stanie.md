@@ -1244,6 +1244,22 @@ W modelu A czas obserwacji opisano w dwóch raportach, lecz tylko jeden zawiera 
 
 [H5P — cztery pola wiarygodności obserwacji](h5p/10_04_cztery_pola_stanu_ciezkiego.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet wymaga testu importu, odtwarzania i dostępności w Moodle oraz niezależnej recenzji klinicznej.
 
+## 27.1. Pracownia jakości dokumentacji stanu świadomości
+
+Ollaranta i wsp. [24] przeanalizowali dokumentację 1379 przyjęć dorosłych na oddział intensywnej terapii w Finlandii w 2019 r. W 19,7% przypadków opis świadomości w notatce lekarskiej był kompletny według przyjętej definicji, w 49,1% niekompletny, w 31,2% nieobecny. Wśród kompletnych opisów porównanych z zapisem systemowym identyczność wyniku wystąpiła w 61,8% przypadków, a ważona κ wyniosła 0,88 (95% CI 0,83–0,93). Wysoki ważony współczynnik zgodności nie oznacza identyczności wszystkich ocen. Nie rozstrzyga też, która konkretna notatka była poprawna. Wyniki opisują dokumentację jednego ośrodka, nie aktualny stan osoby ani rokowanie indywidualne.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SC1 | Brak opisu świadomości nazwano potwierdzeniem prawidłowej świadomości. | Nieustalony status nie oznacza wyniku prawidłowego. |
+| SC2 | 61,8% przypisano wszystkim 1379 przyjęciom. | Dotyczy porównania kompletnych opisów. |
+| SC3 | Ważoną κ utożsamiono z odsetkiem identycznych zapisów. | Są to dwie różne miary. |
+| SC4 | Dwie wartości zapisano bez godziny i kontekstu. | Zachowaj źródło, czas i warunki każdego zapisu. |
+| SC5 | Brakujący składnik skali zastąpiono domysłem. | Nie dopisuj wyniku obserwacji bez podstawy. |
+| SC6 | Uzupełnienie pola ma poprzedzać pomoc przy aktualnym zagrożeniu. | Natychmiast wezwać właściwą pomoc, w razie potrzeby 112/999. |
+
+19,7 + 49,1 + 31,2 = 100% po zaokrągleniu. Nie odtwarzaj dokładnych liczników wyłącznie z zaokrąglonych udziałów. W dwóch fikcyjnych notatkach zaznacz brakujące pola oraz granicę porównania. Nie badamy świadomości uczestników, nie odtwarzamy procedur i nie wyliczamy indywidualnego rokowania. H5P pozostaje powiązany.
+
+
 ## 28. Bibliografia i źródła
 
 Poniższe źródła stanowią podstawę merytoryczną opracowania. Wytyczne i protokoły należy sprawdzać w najnowszej wersji oraz stosować zgodnie z lokalnymi procedurami.
@@ -1316,6 +1332,8 @@ Poniższe źródła stanowią podstawę merytoryczną opracowania. Wytyczne i pr
 
 23. European Resuscitation Council. **Guidelines 2025.**  
     https://www.erc.edu/science-research/guidelines
+
+24. Ollaranta R, Järvinen E, Reinikainen M, Bendel S, Pölkki A. Glasgow coma scale assessment at intensive care unit admission: how consistently is it documented? Crit Care Sci. 2026;38:e20260186. [PMID 43130235](https://pubmed.ncbi.nlm.nih.gov/43130235/), doi:10.62675/2965-2774.20260186. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Ponowny przegląd [3] i [7] dnia 26.12.2026; odsyłacze bez reprodukcji skali, algorytmu lub grafiki.
 
