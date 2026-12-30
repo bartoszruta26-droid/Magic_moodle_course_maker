@@ -156,6 +156,21 @@ Badanie przekrojowe grupy Endo-ERN [11] objęło 111 odpowiedzi z 80 ośrodków 
 
 **Warsztat:** opracuj fikcyjną kartę przejścia zawierającą preferowany kanał kontaktu, potwierdzenie przekazania informacji, wskazanie osoby odpowiedzialnej i status kolejnego kontaktu. W tabeli rozdziel dane potwierdzone od oczekujących; nie wpisuj wrażliwych danych ani planów leczenia. Dwie osoby niezależnie oceniają, czy tekst zapewnia miejsce na wsparcie bez nacisku i czy jasno opisuje zakres odpowiedzialności. Weryfikacja rzeczywistych zasad organizacyjnych i prawnych należy do właściwych specjalistów.
 
+## 7.7. Pracownia jakości narzędzi do oceny gotowości do przejścia
+
+Killackey i wsp. [12] przeanalizowali 22 publikacje dotyczące 21 narzędzi oceny gotowości młodzieży i młodych dorosłych z chorobami przewlekłymi do przejścia do opieki dorosłych. Wyszukiwanie obejmowało lata 2018–2022 i populację w wieku 12–26 lat. Dziewięć badań dotyczyło nowych narzędzi, a 13 adaptacji, modyfikacji lub tłumaczenia wcześniej istniejących. Autorzy wskazali luki w ocenie właściwości psychometrycznych, m.in. brak badań spełniających wskazane kryteria trafności międzykulturowej oraz brak oceny błędu pomiaru i trafności kryterialnej w włączonych badaniach. Nie dowodzi to bezużyteczności każdego narzędzia; uzasadnia ostrożność w interpretacji wyniku.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DM37 | 22 publikacje nazwano 22 odrębnymi narzędziami. | Publikacja i instrument to różne jednostki. |
+| DM38 | Samo tłumaczenie nazwano walidacją międzykulturową. | Potrzebne właściwe dane i metody walidacji. |
+| DM39 | Brak oceny błędu pomiaru oznaczono jako błąd równy zero. | Nieustalona właściwość nie ma wartości domyślnej. |
+| DM40 | Wysoki wynik gotowości zastąpił indywidualny plan wsparcia. | Narzędzie nie rozstrzyga o stanie zdrowia i potrzebach. |
+| DM41 | Wynik młodej osoby nazwano oceną moralną. | Oddziel miarę, warunki badania i godność człowieka. |
+| DM42 | Dane z chorób przewlekłych przypisano całej endokrynologii. | Zachowaj zakres i potrzebę niezależnej walidacji. |
+
+9 + 13 = 22 badań. W fikcyjnym rejestrze oznacz odrębnie wersję językową, cel pomiaru, populację walidacyjną oraz zakres potwierdzonych właściwości. Druga osoba sprawdza, czy dane pozwalają porównywać dwa wyniki; jeśli nie, pozostawia status nieustalony. Nie reprodukujemy kwestionariuszy, nie oceniamy młodzieży ani nie podejmujemy decyzji dotyczących opieki. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. American Thyroid Association. Hypothyroidism in Children and Adolescents. [Materiał](https://www.thyroid.org/hypothyroidism-children-adolescents/).
@@ -175,5 +190,7 @@ Badanie przekrojowe grupy Endo-ERN [11] objęło 111 odpowiedzi z 80 ośrodków 
 10. van Alewijk L, Davidse K, Pellikaan K, et al. Transition readiness among adolescents with rare endocrine conditions. Endocr Connect. 2021;10(4):432–446. [PMID 33764888](https://pubmed.ncbi.nlm.nih.gov/33764888/), doi:10.1530/EC-20-0304, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariusza.
 
 11. Mapping transition of care for rare endocrine conditions: findings from a cross-sectional survey by the Endo-ERN ToC Working Group. Endocr Connect. 2026;15(4). [PMID 41961009](https://pubmed.ncbi.nlm.nih.gov/41961009/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariusza.
+
+12. Killackey T i wsp. Transition readiness measures for adolescents with chronic illness: A scoping review of new measures. Health Care Transit. 2023;1:100022. [PMID 39713005](https://pubmed.ncbi.nlm.nih.gov/39713005/), doi:10.1016/j.hctj.2023.100022, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji narzędzi.
 
 Materiał dydaktyczny do niezależnej recenzji pediatrycznej, endokrynologicznej, psychologicznej i prawnej oraz próby importu Moodle.
