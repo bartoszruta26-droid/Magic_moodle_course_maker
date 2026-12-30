@@ -63,6 +63,22 @@ Konsensus SCCT i NASCI [3] dotyczący obrazowania blaszek miażdżycowych w tomo
 **Warsztat:** przygotuj cztery fikcyjne wiersze z różnymi nazwami właściwości. Dla każdej zapisz źródło, informację dostępną oraz niewiadomą. Przećwicz krótkie przekazanie tej informacji właściwemu specjaliście bez własnego wniosku diagnostycznego. Nie odtwarzaj tabel kategorii, nie stosuj progów, nie kwalifikuj do badań ani leczenia. H5P pozostaje powiązany.
 
 
+## 6. Stacja E. Zgodność oceniających a poprawność rozpoznania
+
+W badaniu dotyczących wcześniejszej wersji systemu CAD-RADS [5] ośmiu oceniających (czterech na początku kariery i czterech doświadczonych) niezależnie analizowało 50 badań angiografii wieńcowej TK. Dla kategorii oceny odnotowano ICC 0,958 (95% CI 0,938–0,974). Dla części oznaczeń dodatkowych zastosowano współczynnik kappa, a wyniki nie były jednakowe. Jakość obrazu wiązała się z różnicami w zgodności oceniających. Wyniki odnoszą się do konkretnego projektu i wersji leksykonu poprzedzającej CAD-RADS 2.0; nie potwierdzają identycznej rzetelności każdego rodzaju raportu. W badaniu analizowano powtarzalność, nie zdolność słuchacza do rozpoznania choroby.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| TK13 | 50 badań i ośmiu oceniających opisano jako 400 pacjentów. | Rozróżnij badania, oceniających i odczyty. |
+| TK14 | ICC 0,958 przedstawiono jako 95,8% trafnych rozpoznań. | Rozdziel miarę rzetelności i trafność. |
+| TK15 | Każdy element raportu ma mieć identyczną zgodność. | Wskaźniki odnoszą się do określonych elementów. |
+| TK16 | Dane sprzed aktualizacji uznano za bezpośrednią walidację wersji 2.0. | Zachowaj wersję narzędzia. |
+| TK17 | Brak danych o jakości obrazu nazwano dowodem jej wysokiej wartości. | Zachowaj status niewiadomy. |
+| TK18 | Przedział ufności zastosowano do rozpoznania konkretnej osoby. | Dotyczy oszacowania statystycznego. |
+
+**Ćwiczenie:** w modelowych 20 parach opisów 16 zawiera tę samą kategorię słowną. Zgodność surowa wynosi 80%, lecz bez danych o rozkładach i przyjętej metodzie nie jest to współczynnik kappa ani dokładność kliniczna. Opisz różne źródła i ograniczenia bez interpretowania obrazów czy kwalifikowania do terapii. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. SCCT, ACC, ACR, NASCI. CAD-RADS 2.0, konsensus 2022. [PMID 36436841](https://pubmed.ncbi.nlm.nih.gov/36436841/), EN, odczyt 30.12.2026.
@@ -70,5 +86,7 @@ Konsensus SCCT i NASCI [3] dotyczący obrazowania blaszek miażdżycowych w tomo
 
 3. SCCT/NASCI. Expert Consensus Document on Coronary CT Imaging of Atherosclerotic Plaque. [PMID 33303383](https://pubmed.ncbi.nlm.nih.gov/33303383/), EN, abstrakt odczytano 30.12.2026.
 4. Canan A, Kay FU. Coronary Artery Disease Reporting and Data System Update. Radiol Clin North Am. 2025;63(4):669–680. [PMID 40409942](https://pubmed.ncbi.nlm.nih.gov/40409942/), doi:10.1016/j.rcl.2024.12.005. EN, abstrakt odczytano 30.12.2026.
+
+5. Coronary artery disease reporting and data system (CAD-RADS): Inter-observer agreement for assessment categories and modifiers. [PMID 29217341](https://pubmed.ncbi.nlm.nih.gov/29217341/), EN, abstrakt odczytano 30.12.2026. Odsyłacz do badania wcześniejszej wersji systemu.
 
 Cel 2500–3500 słów praktyki; niezależna recenzja kliniczna i Moodle otwarte. Odsyłacze bez reprodukcji tabel konsensusu.
