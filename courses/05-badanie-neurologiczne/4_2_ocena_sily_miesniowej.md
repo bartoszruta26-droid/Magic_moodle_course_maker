@@ -1436,3 +1436,20 @@ W 16 modelowych kartach siły 12 zawiera stronę, 10 warunki oceny, a 8 obydwie 
 ---
 
 **Najważniejszy wniosek:** stopień MRC ma znaczenie tylko wtedy, gdy wiadomo, jaki ruch zbadano, w jakiej pozycji, przy jakim zakresie, z jaką stabilizacją i z jakim oporem. Precyzyjny opis ograniczeń jest równie ważny jak sama punktacja.
+
+## 30. Warsztat: korelacja nie oznacza rozróżnienia wszystkich poziomów siły
+
+Bohannon (2001) [21] analizował 256 obserwacji dotyczących kolan 128 osób z oddziału rehabilitacji ostrej. Porównano manualną ocenę siły prostowników kolana z wynikiem dynamometrii. Użyto rozszerzonego kodowania kategorii oceny manualnej; korelacja liniowa wynosiła 0,768, a uwzględnienie nieliniowego związku dało silniejsze dopasowanie. Jednocześnie wyniki siły przypisane niektórym wyższym kategoriom nie różniły się statystycznie. Takie dane wspierają związek między miarami, ale nie oznaczają dowodu ich wymienności. Dwa kolana jednej osoby nie są dwiema niezależnymi osobami. Badanie nie uzasadnia automatycznego przelicznika stopnia MRC na jednostkę siły ani pojedynczego rozpoznania neurologicznego.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MS7 | 256 obserwacji nazwano 256 uczestnikami. | Zachowaj strukturę danych. |
+| MS8 | Korelację 0,768 nazwano odsetkiem trafnych diagnoz. | Rozdziel miary. |
+| MS9 | Wyższy stopień przeliczono na stałą liczbę niutonów. | Nie tworzyć liniowego przelicznika. |
+| MS10 | Brak różnicy statystycznej uznano za udowodnioną równość. | Rozróżnij wynik analizy i równoważność. |
+| MS11 | Rozszerzone kodowanie przypisano standardowej skali bez opisu. | Zapisz wersję metody. |
+| MS12 | W sytuacji faktycznego nagłego niedowładu czekano na obliczenia. | Natychmiast wezwać pomoc 112/999. |
+
+**Ćwiczenie:** w całkowicie abstrakcyjnym modelu dwa poziomy porządkowe mają przypisane zbiory pomiarów A: 8, 10, 12 i B: 10, 12, 14. Średnie wynoszą 10 i 12, a rozkłady częściowo się pokrywają. Nie są to wyniki siły ani zakresy kliniczne. Zapisz uwagę dotyczącą ograniczeń porównania, bez wykonywania prób oporowych na osobach. H5P z §29 pozostaje powiązany.
+
+21. Bohannon RW. [Measuring knee extensor muscle strength](https://pubmed.ncbi.nlm.nih.gov/11138949/). Am J Phys Med Rehabil. 2001;80(1):13–18. DOI: 10.1097/00002060-200101000-00004. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja neurologiczna i fizjoterapeutyczna otwarta.
