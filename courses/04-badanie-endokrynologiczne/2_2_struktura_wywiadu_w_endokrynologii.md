@@ -1086,6 +1086,21 @@ W trzyosobowej grupie pierwsza osoba porządkuje informacje, druga sprawdza popr
 
 [H5P: cztery pola podsumowania wywiadu](h5p/02_02_cztery_pola_podsumowania_wywiadu.h5p) — klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet content-only wymaga bibliotek z manifestu; recenzja kliniczna, import i działanie w Moodle pozostają otwarte.
 
+### 23.1. Pracownia kompletności faz rozmowy i podsumowania
+
+Manalastas i wsp. [19] przeanalizowali transkrypcje 78 symulowanych konsultacji egzaminacyjnych, przyporządkowując wypowiedzi do sześciu faz komunikacji. Wszystkie fazy odnotowano w 23 konsultacjach; często brakowało podsumowania i zamknięcia rozmowy. W 40 z 78 konsultacji fazy nie układały się w przewidywanej kolejności. Wynik pokazuje różnorodność przebiegu rozmowy w symulacji, nie skuteczność konkretnego leczenia ani obowiązek identycznej kolejności w każdej rzeczywistej sytuacji. W wywiadzie endokrynologicznym przydatna jest możliwość powrotu do wcześniejszych wątków i wyraźnego oznaczenia, czego nie udało się potwierdzić.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| SW1 | 78 konsultacji nazwano 78 odrębnymi lekarzami. | Zachowaj jednostkę obserwacji. |
+| SW2 | 23 konsultacje z kompletem faz uznano za 23 trafne rozpoznania. | Kompletność struktury nie mierzy trafności klinicznej. |
+| SW3 | Zmianę kolejności faz uznano za automatyczny błąd. | Oceń kontekst i kompletność, nie wyłącznie porządek. |
+| SW4 | Brak podsumowania nazwano potwierdzeniem zrozumienia. | Oznacz brak potwierdzenia. |
+| SW5 | Student zastosował wynik z symulacji do każdej poradni. | Do uogólnienia potrzebne właściwe dane. |
+| SW6 | Wypełnienie formularza ma opóźniać pomoc w sytuacji alarmowej. | Nie opóźniaj pilnej pomocy. |
+
+23/78 ≈ 29,5% konsultacji z wszystkimi fazami. Przygotuj krótkie streszczenie fikcyjnej rozmowy: wskazany cel, informacje od osoby, rozbieżności oraz niewiadome. Recenzent sprawdza poprawność odwołania do każdej wypowiedzi, nie stan zdrowia. Nie przypisujemy prawdziwym osobom wyników ani nie podejmujemy decyzji o leczeniu. H5P pozostaje powiązany.
+
 ## 24. Lista kontrolna kompletności wywiadu
 
 Przed zakończeniem rozmowy można sprawdzić, czy zebrano informacje odpowiednie do celu konsultacji.
@@ -1390,6 +1405,8 @@ D. Przeniesienie odpowiedzialności za komunikację na pacjenta.
 17. Polskie Towarzystwo Diabetologiczne. **Zalecenia kliniczne.** https://ptdiab.pl/
 
 18. AHRQ. [Health Literacy Universal Precautions Toolkit, 3rd Edition](https://www.ahrq.gov/health-literacy/improve/precautions/toolkit.html), Tool 5, EN, dostęp 26.12.2026.
+
+19. Manalastas G, Noble LM, Viney R, Griffin AE. What does the structure of a medical consultation look like? A new method for visualising doctor-patient communication. Patient Educ Couns. 2021;104(6):1387–1397. [PMID 33272747](https://pubmed.ncbi.nlm.nih.gov/33272747/), doi:10.1016/j.pec.2020.11.026. EN, abstrakt odczytano 30.12.2026; odsyłacz bez reprodukcji transkrypcji i diagramów.
 
 **Uwaga dotycząca aktualności:** wytyczne i przepisy należy sprawdzać w wersji obowiązującej w dniu wykorzystania materiału. W szczególności należy uwzględniać zmiany prawa polskiego po publikacji tekstu jednolitego ustawy, a także aktualizacje zaleceń towarzystw naukowych. Materiał ma charakter dydaktyczny i nie zastępuje lokalnych procedur, konsultacji specjalistycznej ani indywidualnej oceny pacjenta.
 
