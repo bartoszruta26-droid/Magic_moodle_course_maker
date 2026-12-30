@@ -127,6 +127,21 @@ Hong i wsp. przeanalizowali dane ankietowe MEPS z USA z lat 2011–2016, obejmuj
 
 **Warsztat oceny informacji.** Zespół opracowuje dwie hipotetyczne wersje organizacyjnego komunikatu o terminie konsultacji. Jedna osoba odczytuje komunikat, druga sprawdza jego jednoznaczność i dostępność na podstawie przygotowanej fikcyjnej odpowiedzi. Porównujemy jasność tekstu, nie rzeczywiste funkcjonowanie chorego. W arkuszu rozróżniamy: źródło odpowiedzi, rodzaj wyniku, ograniczenia i następne działanie redakcyjne. Nie stosujemy procedur medycznych ani porad terapeutycznych.
 
+### Stacja F. Atrakcyjność multimediów a utrzymanie wiedzy
+
+W randomizowanym badaniu [8] porównano pięć wariantów edukacji dotyczącej informacji o lekach wśród 150 osób z cukrzycą typu 2, po 30 w każdej grupie. Warianty obejmowały tekst oraz różne formy instruktażu komputerowego, w tym z animowaną postacią. Po dwóch tygodniach nie wykazano istotnych różnic w wyniku zapamiętania informacji (p=0,95), natomiast autorzy raportowali wyższą satysfakcję w przypadku instruktażu komputerowego. Nowoczesność formy i satysfakcja nie są tożsame z lepszym wynikiem uczenia się. Nie oznacza to także udowodnionej równoważności dowolnych materiałów. Badanie nie służy do wyboru farmakoterapii.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| EM13 | 150 osób nazwano liczebnością każdej grupy. | Pięć grup po 30. |
+| EM14 | Wyższą satysfakcję uznano za lepszą retencję wiedzy. | Rozdziel miary doświadczenia i uczenia się. |
+| EM15 | p=0,95 nazwano 95% prawdopodobieństwem identyczności metod. | Wartość p nie jest takim prawdopodobieństwem. |
+| EM16 | Brak wykazanej różnicy utożsamiono z dowodem równoważności. | Potrzebny odpowiedni projekt i margines. |
+| EM17 | Interaktywny materiał uznano za automatycznie dostępny. | Wymaga odrębnej kontroli dostępności. |
+| EM18 | Wynik ćwiczenia nazwano potwierdzeniem zdolności do zmiany leczenia. | Nie zastępuje indywidualnej oceny i decyzji klinicznych. |
+
+Opracuj dwie wersje fikcyjnego komunikatu o porze konsultacji: krótki tekst oraz opis sekwencji graficznej. Zdefiniuj osobno kryterium zrozumiałości, satysfakcji i odroczonego przypomnienia. Porównaj znaczenie treści, nie testuj pacjentów i nie wykorzystuj schematów leczenia. H5P pozostaje powiązany; jego atrakcyjność nie stanowi dowodu jakości dydaktycznej bez pilotażu.
+
 ## Bibliografia
 
 1. American Diabetes Association Professional Practice Committee. 5. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S95. https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well
@@ -138,5 +153,7 @@ Hong i wsp. przeanalizowali dane ankietowe MEPS z USA z lat 2011–2016, obejmuj
 6. [Literacy and retention of information after a multimedia diabetes education program and teach-back](https://pubmed.ncbi.nlm.nih.gov/21951245/), PMID 21951245, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji materiału i kwestionariuszy; recenzja edukacyjna i kliniczna otwarta.
 
 7. Hong YR i wsp. Patient-Provider communication with teach-back, patient-centered diabetes care, and diabetes care education. [PubMed PMID 32507589](https://pubmed.ncbi.nlm.nih.gov/32507589/). Streszczenie zweryfikowane 30.12.2026; link źródłowy, nie reprodukcja kwestionariusza.
+
+8. Computer-based programmed instruction did not improve the knowledge retention of medication instructions of individuals with type 2 diabetes mellitus. [PMID 24168837](https://pubmed.ncbi.nlm.nih.gov/24168837/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji instruktażu.
 
 **Status:** opracowanie do niezależnej recenzji medycznej, weryfikacji lokalnych zakresów kompetencji i próbnego importu Moodle. Nie przeprowadzono żadnych świadczeń na pacjentach.
