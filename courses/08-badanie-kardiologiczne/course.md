@@ -326,6 +326,8 @@
 
 ### 12.2. Rezonans serca
 
+- [Pracownia praktyczna i H5P](modul-12/12-02/praktyka.md)
+
 - Objętości i funkcja
 - Charakterystyka tkanek
 - Bezpieczeństwo implantów
