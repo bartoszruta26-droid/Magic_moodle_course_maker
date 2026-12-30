@@ -176,6 +176,24 @@ Zadanie dla dwóch osób: pierwszy uczestnik analizuje §43 encykliki [Fides et 
 Porównanie kończymy zaznaczeniem jednego twierdzenia wspólnego i jednego pytania, którego teksty wprost nie rozstrzygają. Prowadzący nie wymaga przyjęcia określonej wiary i nie ocenia osobistych przekonań. Przy zastrzeżeniach do interpretacji student wskazuje konkretne miejsce w źródle, a nie cechę rozmówcy. Karta jest zaliczona, jeżeli przesłanki można odnaleźć w tekście, wnioski mają odpowiedni zakres, a stanowisko drugiej osoby przedstawiono uczciwie.
 
 
+## 13. Pracownia H. Autonomia metody i zakres ocen doktrynalnych
+
+W numerach 49–50 encykliki [Fides et ratio][10] Jan Paweł II przedstawia odrębność metody filozoficznej także wtedy, gdy filozofia wchodzi w relację z teologią. W katolickim ujęciu Magisterium ma zadanie rozeznawania zgodności określonych założeń i wniosków z nauczaniem wiary; nie jest to równoznaczne z ustanowieniem jednej obowiązkowej szkoły filozoficznej ani z zastąpieniem argumentacji własnym autorytetem. Uczestnik rozpoznaje gatunek tekstu oraz zakres wypowiedzi. Nie wymaga się od niego przyjęcia stanowiska doktrynalnego, lecz uczciwego przedstawienia źródła.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AR1 | Z nauczania o autonomii wyprowadzono zakaz dialogu z teologią. | Autonomia metod nie oznacza zakazu rozmowy. |
+| AR2 | Autorytet doktrynalny potraktowano jako wystarczający dowód formalnego wniosku. | Odtwórz przesłanki i sprawdź relację logiczną. |
+| AR3 | Jedno stanowisko filozoficzne uznano za jedyne dopuszczalne w każdym problemie. | Sprawdź rzeczywisty zakres wypowiedzi źródłowej. |
+| AR4 | Odmienny wynik analizy nazwano brakiem moralności rozmówcy. | Oceniaj argument, nie godność osoby. |
+| AR5 | Tłumaczenie pojęcia uznano za osobny pogląd autora. | Porównaj znaczenie w kontekście i oznacz interpretację. |
+| AR6 | Osoba musi przyjąć określoną doktrynę, aby zaliczyć ćwiczenie logiczne. | Oddziel rozumienie źródła od deklaracji wiary. |
+
+W parach porównaj przekład polski i [angielski][11] tego samego ustępu. Zapisz tezę, typ uzasadnienia, granicę wniosku i możliwe pytanie. Nie wymagamy dosłownego cytatu: ważna jest trafna parafraza. Recenzent sprawdza argument historiozoficzny i zgodność z zakresem źródła, bez zmieniania ocen kursu. Zachowujemy istniejący H5P.
+
+[10]: https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+[11]: https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+
 ## Źródła
 
 1. KKK [155–165, The Characteristics of Faith](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html).
