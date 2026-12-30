@@ -69,10 +69,27 @@ W 16 fikcyjnych wpisach 12 zawiera datę, 11 odpowiedzialną rolę, osiem oba el
 
 Po dwa punkty za rozpoznanie celu dokumentu, rolę, status, rachunek i ochronę danych. Oceniana jest praca na fikcyjnych dokumentach. Nie wydajemy certyfikatu szkolenia BHP ani kwalifikacji zawodowej.
 
+## 6. Pracownia D. Zgłoszenie zdarzenia a protokół powypadkowy
+
+Państwowa Inspekcja Pracy [3] przedstawia postępowanie powypadkowe w odniesieniu do zatrudnienia pracowniczego, w tym obowiązki pracodawcy, zadania zespołu powypadkowego oraz dokumentowanie wypadku i działania zapobiegawcze. W innych formach zatrudnienia odpowiednia dokumentacja może przyjąć postać karty wypadku; właściwa podstawa i podmiot zależą od okoliczności i stosunku prawnego. Zgłoszenie incydentu nie jest równoznaczne z zatwierdzonym protokołem ani oceną winy. W modelowej dokumentacji najpierw zachowujemy fakty, czas i pochodzenie informacji. Nie rozstrzygamy formalnego statusu zdarzenia i nie zmieniamy ani nie usuwamy rzeczywistych dokumentów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BHP7 | Wstępny opis zdarzenia nazwano zatwierdzonym protokołem. | Zachowaj status i właściwą rolę. |
+| BHP8 | Wspólny typ formularza przypisano wszystkim formom zatrudnienia. | Ustalić podstawę prawną i właściwy dokument. |
+| BHP9 | Zgłoszenie usterki utożsamiono z usunięciem jej przyczyny. | Odnotuj wykonanie i potwierdzony rezultat osobno. |
+| BHP10 | Relację świadka przepisano jako fakt ustalony przez zespół. | Zachowaj pochodzenie i status weryfikacji. |
+| BHP11 | Zaplanowane działanie profilaktyczne nazwano zrealizowanym. | Wymagana informacja o rzeczywistym wykonaniu. |
+| BHP12 | W realnym zagrożeniu oczekuje się na sporządzenie dokumentu. | Właściwa pomoc ma pierwszeństwo, w razie potrzeby 112/999. |
+
+Przygotuj trzy fikcyjne metryki tego samego zdarzenia: pierwsze zgłoszenie, niewyjaśnione okoliczności oraz później potwierdzony status działania naprawczego. Nie sporządzamy oficjalnego protokołu, nie kontaktujemy się z osobami ani organami. Oceniane są rzetelność i kompletność zapisu. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. ELI. [Ogólne przepisy bezpieczeństwa i higieny pracy, tekst jednolity](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), § 39 i § 41, PL. Przed zastosowaniem sprawdzić aktualne zmiany.
 2. Państwowa Inspekcja Pracy. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), PL.
+
+3. Państwowa Inspekcja Pracy. [Wypadek przy pracy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy), PL, odczyt 30.12.2026. Informacja urzędowa, do sprawdzenia aktualnych podstaw prawnych przed realnym zastosowaniem.
 
 Odczyt 30.12.2026. Zastąpiono ogólny szablon zabiegowy treścią adekwatną do dokumentacji BHP; poprzednia wersja w historii Git. Recenzja prawna i BHP, Moodle otwarte.
 
