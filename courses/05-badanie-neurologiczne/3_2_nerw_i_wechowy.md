@@ -174,6 +174,15 @@ Nie istnieje jeden prosty test przyłóżkowy, który jednoznacznie rozdziela ws
 
 ---
 
+### Czytanie ilustracji źródłowej
+
+[Oryginalny schemat nabłonka węchowego – Joanna Kośmider, 2012, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Olfact_epithelium.svg) [21]. Licencja [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); odsyłacz do niezmienionego oryginału, nie lokalna kopia. Porównaj z autorskim schematem pojęciowym:
+
+![Trzy poziomy drogi węchowej: nabłonek, włókna i opuszka](media/03_02_nablonek_wechowy.svg)
+
+**Rycina autorska:** układ pojęciowy (nie preparat histologiczny, nie w skali). Alternatywa tekstowa: nabłonek zawiera komórki receptorowe, podporowe i podstawne; aksony receptorów tworzą włókna przechodzące przez blaszkę sitową do opuszki. Zależność przestrzenna nie określa przyczyny zaburzenia u konkretnej osoby.
+
+
 ## 4. Podstawy neurofizjologiczne węchu
 
 ### 4.1. Transdukcja bodźca zapachowego
@@ -1339,3 +1348,28 @@ W analizie NHANES 2013–2014 [20] uwzględniono osoby w wieku co najmniej 40 la
 **Ćwiczenie:** w dwudziestu fikcyjnych rekordach 15 zawiera relację, 12 odrębny wynik oceny, dziewięć oba. Oba: 45%; tylko relacja: sześć; tylko wynik: trzy; żadne: dwie. Jest to kompletność, nie miara sprawności węchu. Przygotuj metrykę źródła, daty, metody i niewiadomych; nie stosujemy bodźców zapachowych ani testów u uczestników. H5P pozostaje powiązany.
 
 20. Discordance Between Subjective and Objective Measures of Smell and Taste in US Adults. [PMID 34154442](https://pubmed.ncbi.nlm.nih.gov/34154442/), EN, abstrakt odczytano 30.12.2026. Odsyłacz; recenzja kliniczna otwarta.
+
+## 29. Pracownia anatomii porównawczej CZ–PL–LA
+
+W materiałach dydaktycznych 2. Wydziału Lekarskiego Uniwersytetu Karola [22] omówiono narząd węchu (s. 28 PDF), komórki nabłonka i włókna (s. 30–34) oraz opuszkę i dalszą drogę (s. 37–38). Rozdziel nazwy struktury od nazwy funkcji. Ilustracja histologiczna i schemat kierunku informacji uzupełniają się, lecz nie zastępują danych klinicznych.
+
+| CZ | PL | LA |
+|---|---|---|
+| čichový epitel | nabłonek węchowy | epithelium olfactorium |
+| čichové buňky | komórki receptorowe węchu | epitheliocyti neurosensorii olfactorii |
+| čichová vlákna | włókna węchowe | fila olfactoria |
+| čichová dráha | droga węchowa | via olfactoria |
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| NW13 | Podpis czeski oznacza nabłonek, a tłumaczenie opuszkę. | Sprawdź równoważność terminów. |
+| NW14 | Komórka podporowa opisana jako neuron receptorowy. | Rozróżnij kategorie komórek. |
+| NW15 | Strzałkę na autorskim schemacie uznano za wynik badania osoby. | To relacja pojęciowa, nie wynik pacjenta. |
+| NW16 | Opis atlasu uznano za dowód umiejscowienia uszkodzenia. | Oddziel anatomię od wnioskowania klinicznego. |
+| NW17 | W podpisie pominięto autora i licencję oryginału. | Uzupełnij atrybucję; nie sugeruj autorstwa własnego. |
+| NW18 | Stronę PDF zredukowano do pojedynczej ryciny bez kontekstu. | Sprawdź podpis, zakres i sąsiedni tekst. |
+
+**Zadanie:** zestaw dwa podpisy rycin, a następnie przedstaw ich znaczenie po polsku osobie nieznającej łaciny. Wskaż jedną informację, której żadna ilustracja nie dostarcza (np. bieżący stan zdrowia). Oceniaj terminologię i poprawność źródła, nie sprawność węchu uczestnika. H5P pozostaje powiązany; nie przeprowadzamy rzeczywistych prób.
+
+21. Joanna Kośmider. [Olfact epithelium.svg](https://commons.wikimedia.org/wiki/File:Olfact_epithelium.svg), 4.02.2012, Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Odczyt metadanych i licencji 30.12.2026. Odsyłacz do oryginału, bez modyfikacji i bez lokalnej kopii.
+22. Anatomický ústav 2. LF UK. [Jiné smysly](https://anatomie.lf2.cuni.cz/sites/anatomie/files/page/files/2020/smysly_ostatni.pdf#page=28), CZ/LA, s. 28–38 PDF, odczyt 30.12.2026. Odsyłacz do wykładu, bez kopiowania slajdów. Recenzja kliniczna otwarta.

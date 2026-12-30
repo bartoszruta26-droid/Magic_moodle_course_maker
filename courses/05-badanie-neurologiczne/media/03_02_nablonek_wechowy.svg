@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" role="img" aria-labelledby="title desc">
+<title id="title">Nabłonek i droga węchowa: schemat pojęciowy</title>
+<desc id="desc">Trzy poziomy organizacji: nabłonek z komórkami receptorowymi, podporowymi i podstawnymi; włókna nerwu przechodzące przez blaszkę sitową; opuszka węchowa. Schemat nie jest preparatem ani badaniem pacjenta.</desc>
+<rect width="920" height="420" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#16293a"><text x="40" y="46" font-size="24" font-weight="bold">Droga węchowa: od struktury do połączenia</text>
+<rect x="35" y="80" width="290" height="255" rx="18" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<text x="55" y="112" font-size="21" font-weight="bold">1. Nabłonek</text><text x="55" y="139" font-size="16">Epithelium olfactorium</text>
+<rect x="56" y="160" width="248" height="43" rx="8" fill="#fff"/><text x="67" y="187" font-size="17">Komórki receptorowe</text>
+<rect x="56" y="212" width="248" height="43" rx="8" fill="#fff"/><text x="67" y="239" font-size="17">Komórki podporowe</text>
+<rect x="56" y="264" width="248" height="43" rx="8" fill="#fff"/><text x="67" y="291" font-size="17">Komórki podstawne</text>
+<rect x="380" y="113" width="210" height="185" rx="18" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="400" y="147" font-size="21" font-weight="bold">2. Włókna</text><text x="400" y="175" font-size="17">Fila olfactoria</text><path d="M412 199H558 M412 209H558 M412 219H558" stroke="#92400e" stroke-width="3"/><text x="400" y="254" font-size="17">Blaszka sitowa</text><text x="400" y="278" font-size="15">Lamina cribrosa</text>
+<rect x="645" y="113" width="240" height="185" rx="18" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="665" y="147" font-size="21" font-weight="bold">3. Opuszka</text><text x="665" y="175" font-size="17">Bulbus olfactorius</text><circle cx="702" cy="218" r="20" fill="#fff" stroke="#166534" stroke-width="2"/><circle cx="765" cy="218" r="20" fill="#fff" stroke="#166534" stroke-width="2"/><circle cx="828" cy="218" r="20" fill="#fff" stroke="#166534" stroke-width="2"/><text x="665" y="272" font-size="17">Połączenia synaptyczne</text>
+<g stroke="#16293a" stroke-width="4" fill="none"><path d="M325 205H372M360 195L372 205L360 215"/><path d="M590 205H637M625 195L637 205L625 215"/></g>
+<text x="40" y="378" font-size="17" font-weight="bold">Schemat autorski, nie w skali; nie wskazuje miejsca uszkodzenia.</text><text x="40" y="400" font-size="14">Do ćwiczeń terminologicznych. Źródło pojęć: Jiné smysly, 2. LF UK, s. 28–38 PDF.</text></g></svg>
