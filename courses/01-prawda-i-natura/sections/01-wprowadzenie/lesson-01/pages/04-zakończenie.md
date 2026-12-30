@@ -57,6 +57,21 @@ Przed zakończeniem wybierz jedną kartę i w trzech zdaniach wyjaśnij: czego d
 
 Zadanie końcowe: przeredaguj jedną kartę na dwa zdania, pierwsze weryfikowalne, drugie określające niewiadomą albo właściwy krok. Nie twórz komunikatu o realnej osobie i nie rozsyłaj go. To samoocena, bez nowych punktów. H5P pozostaje powiązany.
 
+## Pracownia końcowa III. Rzetelna wiadomość i jej zakres
+
+W [KKK 2493–2497](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/v_the_use_of_the_social_communications_media.html) przedstawiono odpowiedzialność mediów i odbiorców za prawdziwość, sprawiedliwość oraz poszanowanie godności. Rzetelność nie polega na publikowaniu wszystkich dostępnych informacji bez uwzględnienia celu i praw innych osób. Jednocześnie wybiórcze przedstawienie faktów może zmienić znaczenie przekazu mimo formalnej poprawności poszczególnych zdań. W pracowni nie publikujemy żadnej wiadomości ani nie ujawniamy faktów z życia uczestników.
+
+| Karta | Modelowy komunikat | Proponowana korekta |
+|---|---|---|
+| Z13 | Fragment dawnego dokumentu pokazano jako aktualną wiadomość. | Dodaj datę i oznacz status. |
+| Z14 | Nagłówek wykracza poza to, co potwierdza tekst. | Dopasuj nagłówek do weryfikowalnego zakresu. |
+| Z15 | Wielokrotne udostępnienia nazwano wieloma niezależnymi źródłami. | Sprawdź wspólne pochodzenie przekazów. |
+| Z16 | Zestawienie zawiera tylko wyniki pasujące do tezy. | Oznacz sposób doboru i ograniczenia. |
+| Z17 | W celu korekty rozesłano dane niezwiązane z błędem. | Ogranicz treść do potrzeb wyjaśnienia. |
+| Z18 | Błąd poprawiono w tekście, ale nie oznaczono zmiany. | Ustal czytelny ślad sprostowania. |
+
+**Warsztat:** przygotuj fikcyjną wiadomość o aktualizacji planu spotkań, jej nagłówek i krótką metrykę źródła. W drugiej wersji sprostuj jedną rozbieżność bez powiększania grona odbiorców. Oceń zgodność treści, uczciwość zakresu oraz szacunek. Nie zmieniamy konfiguracji lekcji, a dotychczasowe H5P pozostaje powiązane.
+
 Po zakończeniu użyj przewidzianego w lekcji przycisku kończącego. Samo odczytanie tej strony nie potwierdza uzyskania oceny, ukończenia kursu ani przyznania ECTS. Właściwe warunki poda organizator po weryfikacji konfiguracji.
 
-Źródła odczytano 27–29.12.2026, EN/ES; linki bez reprodukcji.
+Źródła odczytano 27–30.12.2026, EN/ES; linki bez reprodukcji.
