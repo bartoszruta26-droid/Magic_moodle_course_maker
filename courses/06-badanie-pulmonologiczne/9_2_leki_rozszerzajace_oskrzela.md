@@ -114,6 +114,21 @@ Przegląd [5] obejmował 38 badań dotyczących używania inhalatorów przez dor
 
 **Ćwiczenie:** w abstrakcyjnym modelu z 20 kart ośmiu osobom przypisano co najmniej jedną rozbieżność dokumentacji, a spośród 40 zapisów 10 było rozbieżnych. Są to 40% osób i 25% zapisów, nie sprzeczne wyniki. Nie wolno ich uśredniać bez określenia celu. H5P pozostaje powiązany.
 
+## 6.2. Pracownia efektu edukacyjnego i miary względnej
+
+Metaanaliza autorów związanych z Uniwersytetem Medycznym w Łodzi [6] porównywała błędy stosowania inhalatorów przed edukacją i po edukacji. Dla błędów krytycznych w inhalatorach proszkowych raportowano RR 0,28 (95% CI 0,17–0,47). Wynik odnosi się do zdefiniowanych w badaniach zdarzeń i grup, nie do bezpośrednio wykazanej redukcji ryzyka hospitalizacji. Wskaźniki odnoszące się do błędów, przestrzegania planu leczenia oraz stanu zdrowia należy analizować osobno. Nie omawiamy techniki konkretnych urządzeń ani nie dokonujemy zmian w leczeniu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| LI13 | RR 0,28 nazwano 28% bezwzględnego ryzyka. | To miara względna. |
+| LI14 | Redukcję błędów nazwano redukcją hospitalizacji. | Oddziel punkty końcowe. |
+| LI15 | Przedział ufności zastosowano do pojedynczej osoby. | Dotyczy oszacowania badawczego. |
+| LI16 | Edukację jednego urządzenia przeniesiono na inne bez sprawdzenia. | Zachowaj typ i metrykę. |
+| LI17 | Brak oceny po edukacji uznano za poprawę. | Status pozostaje nieustalony. |
+| LI18 | Zły wynik oznacza konieczność zmiany leku przez kursanta. | Właściwa ocena należy do uprawnionego personelu. |
+
+**Ćwiczenie:** w dwóch abstrakcyjnych grupach po 100 zapisów występuje 40 i 12 rozbieżności. RR = 12/40 = 0,30, różnica udziałów = 28 punktów procentowych. Są to fikcyjne dane o zapisach, nie oczekiwany efekt kliniczny. H5P pozostaje powiązany.
+
 ## 7. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -123,5 +138,7 @@ Przegląd [5] obejmował 38 badań dotyczących używania inhalatorów przez dor
 4. Sanchis J, Gich I, Pedersen S; ADMIT. Systematic Review of Errors in Inhaler Use: Has Patient Technique Improved Over Time? Chest. 2016;150(2):394–406. [PMID 27060726](https://pubmed.ncbi.nlm.nih.gov/27060726/), DOI 10.1016/j.chest.2016.03.041. EN, abstrakt odczytano 30.12.2026.
 
 5. Misuse and/or treatment delivery failure of inhalers among patients with asthma or COPD: A review and recommendations for the conduct of future research. [PMID 28732842](https://pubmed.ncbi.nlm.nih.gov/28732842/), DOI 10.1016/j.rmed.2017.05.004. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
+
+6. Inhalation technique-related errors after education among asthma and COPD patients using different types of inhalers — systematic review and meta-analysis. [PMID 40102397](https://pubmed.ncbi.nlm.nih.gov/40102397/), DOI 10.1038/s41533-025-00422-0. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Źródła sprawdzono 24 i 30.12.2026. Materiał do recenzji klinicznej i testu importu Moodle. Żadne rzeczywiste leki nie zostały podane.
