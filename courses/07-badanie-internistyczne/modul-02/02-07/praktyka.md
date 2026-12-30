@@ -114,6 +114,27 @@ Corser i wsp. [6] porównali wywiady ankietowe i dokumentację szpitalną 525 os
 
 **Źródło [6]:** Corser W, Sikorskii A, Olomu A, Stommel M, Proden C, Holmes-Rovner M. Concordance between comorbidity data from patient self-report interviews and medical record documentation. BMC Health Serv Res. 2008;8:85. [PMID 18416841](https://pubmed.ncbi.nlm.nih.gov/18416841/), [pełny artykuł PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2346463/), DOI 10.1186/1472-6963-8-85. EN, abstrakt i dyskusja odczytane 30.12.2026. Tabela i karty autorskie; recenzja kliniczna otwarta.
 
+## Stacja G. Zakres rejestru i dobór populacji
+
+Ho i wsp. [7] porównali samoopis dziewięciu współchorobowości z danymi szwedzkiego rejestru opieki szpitalnej w kohorcie KARMA. Autorzy zaprosili 210 233 kobiety, włączyli 70 877, kwestionariusz ukończyło 65 231, a analizę wykonano dla 64 961. W ostatnim przejściu odjęto 270 odpowiedzi „nie wiem/odmawiam”. Diagnostyczne wpisy rejestrowe dokonane po dniu kwestionariusza były wyłączone. Zasięg rejestru nie jest identyczny z pełną historią kontaktów z ochroną zdrowia, a brak wpisu nie potwierdza samodzielnie nieobecności choroby.
+
+![Autorski diagram czterech liczebności kohorty KARMA](kohorta_karma.svg)
+
+Tekstowy odpowiednik: zaproszono 210 233, włączono 70 877, kwestionariusz ukończyło 65 231, analizowano 64 961. Udział włączonych wśród zaproszonych to około 33,7%, a udział analizowanych wśród kończących kwestionariusz to około 99,6%. Są to odmienne mianowniki; żadna z miar nie informuje o dokładności wywiadu u pojedynczego pacjenta.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PMH31 | Liczbę zaproszonych nazwano liczbą analizowanych. | Zachowaj etap doboru. |
+| PMH32 | Brak odpowiedzi wymuszająco sklasyfikowano jako „nie”. | Rozdziel odmowę i potwierdzony brak. |
+| PMH33 | Dane późniejsze niż ankieta uznano za informację z jej dnia. | Zachowaj datę i wersję. |
+| PMH34 | Liczba chorób w rejestrze oznacza bezbłędną historię osoby. | Uwzględnij zakres rejestru. |
+| PMH35 | Udział analizowanych wśród odpowiadających przedstawiono jako odsetek wszystkich zaproszonych. | Sprawdź mianownik. |
+| PMH36 | Wynik z kohorty mammograficznej przeniesiono na całą populację. | Uwzględnij kryteria rekrutacji. |
+
+**Ćwiczenie:** przygotuj cztery modelowe pozycje metryki danych: data ankiety, okres rejestrowy, zakres źródła i status odpowiedzi. Porównaj je, bez rozpoznawania choroby ani zmieniania leczenia.
+
+**Źródło [7]:** Ho PJ, Tan CS, Shawon SR i wsp. Comparison of self-reported and register-based hospital medical data on comorbidities in women. Sci Rep. 2019;9:3527. [PMID 30837593](https://pubmed.ncbi.nlm.nih.gov/30837593/) · [pełny tekst, metody](https://pmc.ncbi.nlm.nih.gov/articles/PMC6400937/), DOI 10.1038/s41598-019-40072-0. EN, odczyt 30.12.2026. Grafika autorska na podstawie liczebności, nie reprodukcja ryciny.
+
 ## Interaktywny materiał
 
 Pakiet H5P zawiera cztery klikalne pola, wybór etapów infografiki, GIF o czterech klatkach (3,2 s), trzy pytania decyzyjne z objaśnieniami i tekstowy odpowiednik. Pakiet content-only wymaga bibliotek z manifestu; próba importu, dostępności i renderowania oraz niezależna recenzja kliniczna pozostają otwarte. Nie jest to egzamin potwierdzający kompetencje medyczne.
