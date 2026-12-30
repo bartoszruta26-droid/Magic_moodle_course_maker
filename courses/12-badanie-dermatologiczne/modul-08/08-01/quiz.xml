@@ -1,0 +1,243 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>8.1 / 1 Co zrobić, jeśli sploty zasłaniają </text>
+    </name>
+    <questiontext format="html">
+      <text>Co zrobić, jeśli sploty zasłaniają okolicę objawową?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Uzgodnić dalsze odsłonięcie lub zapisać ograniczenie</text>
+      <feedback format="html">
+        <text>Trafnie. Zakres badania zależy od zgody i rzeczywistej widoczności.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Rozciąć sploty bez pytania</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Zakres badania zależy od zgody i rzeczywistej widoczności.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wpisać brak zmian</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Zakres badania zależy od zgody i rzeczywistej widoczności.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.1 / 2 Jak ograniczyć przeoczenia przy gęs</text>
+    </name>
+    <questiontext format="html">
+      <text>Jak ograniczyć przeoczenia przy gęstych włosach?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Tworzyć sąsiednie wąskie przedziałki</text>
+      <feedback format="html">
+        <text>Trafnie. Oglądanie obu brzegów kolejnych pasm ogranicza martwe pola.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Sprawdzić tylko środek</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Oglądanie obu brzegów kolejnych pasm ogranicza martwe pola.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Silnie napiąć włosy</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Oglądanie obu brzegów kolejnych pasm ogranicza martwe pola.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.1 / 3 Łuska zasłania środek ogniska. Jak </text>
+    </name>
+    <questiontext format="html">
+      <text>Łuska zasłania środek ogniska. Jak opisać ujścia?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Nieocenialne w centrum</text>
+      <feedback format="html">
+        <text>Trafnie. Zasłonięcie nie pozwala przesądzić o obecności ujść.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zanikłe</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Zasłonięcie nie pozwala przesądzić o obecności ujść.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Prawidłowe</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Zasłonięcie nie pozwala przesądzić o obecności ujść.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.1 / 4 Gdzie szukać aktywności wokół włosó</text>
+    </name>
+    <questiontext format="html">
+      <text>Gdzie szukać aktywności wokół włosów przy gładkim centrum?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Na brzegu z zachowanymi włosami</text>
+      <feedback format="html">
+        <text>Trafnie. Na obwodzie mogą pozostać cechy czynnego zapalenia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tylko w centrum</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Na obwodzie mogą pozostać cechy czynnego zapalenia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyłącznie na zdrowej skórze</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Na obwodzie mogą pozostać cechy czynnego zapalenia.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.1 / 5 Ognisko łuszczenia z połamanymi wło</text>
+    </name>
+    <questiontext format="html">
+      <text>Ognisko łuszczenia z połamanymi włosami. Co rozważyć?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Badanie mykologiczne włosów i łuski</text>
+      <feedback format="html">
+        <text>Trafnie. Warto wykluczyć grzybicę skóry głowy.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Rozpoznanie łupieżu bez dalszej oceny</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Warto wykluczyć grzybicę skóry głowy.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyłącznie pomiar szerokości przedziałka</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Warto wykluczyć grzybicę skóry głowy.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.1 / 6 Co oznacza łuska sklejająca pęczki </text>
+    </name>
+    <questiontext format="html">
+      <text>Co oznacza łuska sklejająca pęczki włosów?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Wzorzec wymagający ustalenia przyczyny</text>
+      <feedback format="html">
+        <text>Trafnie. Taki obraz występuje w różnych dermatozach.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pewną łuszczycę</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Taki obraz występuje w różnych dermatozach.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Dowód braku higieny</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Taki obraz występuje w różnych dermatozach.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.1 / 7 Bolesny rozmiękły guz z krostami i </text>
+    </name>
+    <questiontext format="html">
+      <text>Bolesny rozmiękły guz z krostami i luźnymi włosami bez gorączki. Co dalej?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Ocena lekarska dziś</text>
+      <feedback format="html">
+        <text>Trafnie. Możliwy kerion wymaga szybkiej oceny nawet bez gorączki.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyciskanie</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Możliwy kerion wymaga szybkiej oceny nawet bez gorączki.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czekanie miesiąc</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Możliwy kerion wymaga szybkiej oceny nawet bez gorączki.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.1 / 8 Co uzasadnia przyspieszoną konsulta</text>
+    </name>
+    <questiontext format="html">
+      <text>Co uzasadnia przyspieszoną konsultację dermatologiczną?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Powiększające się pole bez widocznych ujść i pieczenie na brzegu</text>
+      <feedback format="html">
+        <text>Trafnie. Przy dobrej widoczności taki obraz sugeruje możliwe bliznowacenie.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Naturalny wir bez objawów</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Przy dobrej widoczności taki obraz sugeruje możliwe bliznowacenie.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Widoczna linia nowego przedziałka</text>
+      <feedback format="html">
+        <text>Sprawdź rozumowanie. Przy dobrej widoczności taki obraz sugeruje możliwe bliznowacenie.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
