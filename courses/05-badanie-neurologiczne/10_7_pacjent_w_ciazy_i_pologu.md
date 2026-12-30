@@ -1096,3 +1096,20 @@ Poniższe źródła dobrano z uwzględnieniem wytycznych krajowych i międzynaro
 ---
 
 **Uwaga redakcyjna:** Zalecenia dotyczące trombolizy w ciąży i połogu przytoczono z wydania SChN PTN 2026, dostępnego w dniu opracowania. Jest to obszar ograniczonych danych, a decyzje muszą być podejmowane przez zespół udarowy z udziałem położnika. Materiał nie zastępuje pełnego tekstu wytycznych ani lokalnych procedur.
+
+## Pracownia uzupełniająca. Informowanie o kontekście ciąży i okresu po porodzie
+
+Kampania CDC Hear Her [31] zwraca uwagę na objawy wymagające niezwłocznej pomocy w ciąży i w ciągu roku od porodu. Obejmuje między innymi utrzymujące się lub nasilające bóle głowy, nagłe ciężkie zaburzenia widzenia oraz utratę przytomności. Podany okres jest zakresem programu informacyjnego i nie oznacza, że wszystkie możliwe powikłania mają identyczny rozkład czasu. Materiał nie jest lokalnym protokołem klinicznym i nie zastępuje konsultacji. W rzeczywistym nagłym zagrożeniu zdrowia lub życia w Polsce należy natychmiast wezwać pomoc 112/999, nie oczekując na skompletowanie formularza.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| CP7 | W notatce podano tylko datę zgłoszenia. | Zapisz osobno czas wystąpienia objawu i relacji. |
+| CP8 | Informację o przebytym porodzie pominięto jako nieistotną. | Zachowaj zgłoszony kontekst czasowy. |
+| CP9 | Utrzymujący się ciężki nowy objaw przypisano zmęczeniu bez oceny. | Nie bagatelizuj; zapewnij właściwą pilną pomoc. |
+| CP10 | Zakres kampanii nazwano definicją każdego powikłania. | Odróżnij cel materiału i zakres poszczególnych rozpoznań. |
+| CP11 | Informację od rozmówcy zapisano jako potwierdzone rozpoznanie. | Rozdziel relację i wynik oceny. |
+| CP12 | W realnym zagrożeniu oczekuje się na wyjaśnienie braków formularza. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w 12 fikcyjnych notatkach dziewięć zawiera chronologię, osiem źródło, sześć oba. Oba: 50%; tylko chronologia: trzy; tylko źródło: dwie; żadne: jedna. Wskaźniki odnoszą się do metryki, nie ryzyka zdrowotnego. Nie zbieramy wywiadów rzeczywistych, nie prowadzimy badań ani nie dobieramy terapii. H5P pozostaje powiązany.
+
+31. CDC. [Urgent Maternal Warning Signs and Symptoms – Hear Her](https://www.cdc.gov/hearher/maternal-warning-signs/), EN, odczyt 30.12.2026. Odsyłacz do materiału edukacyjnego; recenzja neurologiczna i położnicza otwarta.
