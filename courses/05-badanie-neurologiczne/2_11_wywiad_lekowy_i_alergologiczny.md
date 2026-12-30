@@ -1197,6 +1197,22 @@ Najważniejsze zasady praktyczne:
 14. Jak dokumentować niepewny status alergologiczny?
 15. Dlaczego podejrzenie związku czasowego nie jest równoznaczne z udowodnioną przyczynowością?
 
+## 29.1. Pracownia porównania relacji i rejestru reakcji na leki
+
+Kabakov, Rhodes i Wenzel [16] porównali informacje podane podczas wywiadów ze stanem elektronicznej dokumentacji na dwóch oddziałach jednego szpitala w Chicago. Wśród 270 osób było 216 pacjentów oddziału ogólnomedycznego oraz 54 oddziału zajmującego się bólami głowy. Autorzy odnotowali 31 pominiętych i 57 niepoprawnie zapisanych zgłoszeń reakcji. Zgodność źródeł wynosiła 80,9% w analizowanych zapisach. Wynik nie stanowi odsetka prawidłowych rozpoznań alergii ani oceny bezpieczeństwa każdego preparatu. Rozbieżność należy rozpatrywać z uwzględnieniem źródła, rodzaju reakcji i czasu uzyskania informacji, bez automatycznego usuwania ostrzeżenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WL1 | 31 pominiętych reakcji nazwano 31 osobami. | Rozdziel liczbę zapisów i liczbę uczestników. |
+| WL2 | Zgodność źródeł oznaczono jako potwierdzenie rozpoznania. | Zgodność nie jest niezależną walidacją kliniczną. |
+| WL3 | Rejestr i relacja różnią się co do opisu. | Zachowaj oba źródła i status wyjaśnienia. |
+| WL4 | Brak wpisu nazwano brakiem reakcji. | To różne informacje; zaznacz brak danych. |
+| WL5 | Różnicę w liście preparatów uznano za pozwolenie na zmianę leczenia. | Przekazać rozbieżność właściwemu specjaliście, bez samodzielnych zmian. |
+| WL6 | Wypełnienie formularza ma opóźniać pomoc w nagłym zagrożeniu. | Natychmiast wezwać 112/999. |
+
+216 + 54 = 270, a udział grupy oddziału bólów głowy to 54/270 = 20%. Nie jest to odsetek reakcji alergicznych. Przygotuj dwie fikcyjne metryki tego samego zgłoszenia i odnotuj rozbieżność, potrzebę wyjaśnienia oraz zakres nieustalony. Nie prowadzimy wywiadów z pacjentami, nie rozstrzygamy przyczyn i nie modyfikujemy farmakoterapii. Istniejący H5P pozostaje powiązany.
+
+
 ## 30. Bibliografia i źródła
 
 ### 30.1. Wytyczne i dokumenty organizacji międzynarodowych
@@ -1251,6 +1267,8 @@ Najważniejsze zasady praktyczne:
 
 15. Drug-Induced Myoclonus: A Systematic Review. 2025.  
     https://pubmed.ncbi.nlm.nih.gov/39859113/
+
+16. Kabakov A, Rhodes NJ, Wenzel R. Discrepancies between patient self-reported and electronic health record documentation of medication allergies and adverse reactions in the acute care setting: room for improvement. J Pharm Technol. 2019;35(4):139–145. [PMID 34861033](https://pubmed.ncbi.nlm.nih.gov/34861033/), doi:10.1177/8755122519840700. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 ### 30.5. Zasady korzystania ze źródeł
 
