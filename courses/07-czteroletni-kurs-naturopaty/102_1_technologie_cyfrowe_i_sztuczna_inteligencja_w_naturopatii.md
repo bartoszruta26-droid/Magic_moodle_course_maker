@@ -160,6 +160,22 @@ Przygotuj dla fikcyjnej szkoły matrycę gotowości do użycia narzędzia pomaga
 
 Porównaj dwie fikcyjne szkoły: pierwsza potwierdziła 3 z 4 warstw, druga 2 z 4. Wskaźniki 75% i 50% opisują kompletność sprawdzeń, nie prawdopodobieństwo bezpieczeństwa. Wypisz brakujące dowody bez przyznawania automatycznej zgody na wdrożenie. Zachowaj istniejący H5P jako uzupełnienie tekstu. 
 
+### Stacja I. Od konsultacji społeczności ekspertów do sprawdzalnej decyzji szkoły
+
+Raport WHO/Europe z 2026 r. [10] dokumentuje pięciotygodniowy ustrukturyzowany dialog z końca 2025 r. z udziałem specjalistów ze 105 krajów. Wyrażone w nim potrzeby dotyczą między innymi jakości danych, odpowiedzialności i kompetencji. Jest to materiał do rozważań nad zarządzaniem, a nie badanie skuteczności klinicznej ani reprezentatywna ankieta wszystkich krajów. Zbuduj kartę decyzji o wykorzystaniu AI wyłącznie do przygotowania fikcyjnych zadań edukacyjnych.
+
+| Przykład | Co należy rozróżnić? |
+|---|---|
+| AI31. Współpraca ekspertów z 105 krajów uznana za zgodę wszystkich rządów. | Udział uczestników nie oznacza mandatu ani formalnej decyzji państw. |
+| AI32. Wygenerowany obraz nazwano fotografią z badania. | Określ pochodzenie grafiki; nie przypisuj jej nieistniejącej historii. |
+| AI33. Brak podmiotu odpowiedzialnego za korektę. | Przypisz recenzenta oraz ścieżkę zgłoszenia błędu. |
+| AI34. Publikacja materiału bez kontroli cytowań. | Sprawdź każdy odsyłacz i ograniczenia licencji. |
+| AI35. Wskaźnik liczby wygenerowanych kart uznano za wskaźnik jakości. | Oddziel ilość od poprawności i wartości dydaktycznej. |
+| AI36. Jeden korzystny test zamieniono w dowód bezpieczeństwa zastosowań klinicznych. | Zachowaj granice zastosowania i nie przenoś wyników poza test. |
+
+**Ćwiczenie ilościowe:** w fikcyjnej szkole z 25 kart 20 ma sprawdzone źródła, 17 uzyskało recenzję, a 15 spełnia oba wymagania. Wspólny odsetek to 60%, nie 80% ani 68%. Dwie karty przeszły tylko recenzję, pięć tylko kontrolę źródeł, trzy żadną. Napisz uzasadnienie, dlaczego kompletność obu pól nie zastępuje niezależnej oceny przydatności danej karty. Nie udostępniaj danych rzeczywistych osób.
+
+
 ## Bibliografia
 
 1. WHO. Ethics and governance of artificial intelligence for health: Guidance on large multi-modal models. ISBN 9789240084759. https://www.who.int/publications/i/item/9789240084759
@@ -175,5 +191,7 @@ Porównaj dwie fikcyjne szkoły: pierwsza potwierdziła 3 z 4 warstw, druga 2 z 
 8. WHO. [WHO releases AI ethics and governance guidance for large multi-modal models](https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models), 18.01.2024, EN, odczyt 30.12.2026. Odsyłacz do komunikatu; ćwiczenie autorskie.
 
 9. WHO Regional Office for Europe. [Artificial intelligence is reshaping health systems: state of readiness across the WHO European Region](https://www.who.int/europe/publications/i/item/WHO-EURO-2025-12707-52481-81028). 19.11.2025, EN, odczyt 30.12.2026. Odsyłacz do raportu, ćwiczenie autorskie.
+
+10. WHO Regional Office for Europe. [Report of the Knowledge Community on responsible artificial intelligence in health](https://www.who.int/europe/publications/i/item/WHO-EURO-2026-13381-53155-83077). 2026, EN; odsyłacz do raportu, dostęp 30.12.2026. [Omówienie WHO/Europe z 1.09.2026](https://www.who.int/europe/news/item/01-09-2026-progress-on-ai-in-health-should-be-determined-by-strength-of-governance--who-forum-urges). Ćwiczenie autorskie.
 
 Status: praktyczny szkic do recenzji, aktualnej oceny prawnej i próbnego importu Moodle. Nie testowano na danych pacjentów i nie wdrażano oprogramowania.
