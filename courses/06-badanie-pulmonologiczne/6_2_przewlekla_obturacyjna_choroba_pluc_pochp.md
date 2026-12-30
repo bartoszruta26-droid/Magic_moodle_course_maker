@@ -131,6 +131,21 @@ W przekrojowym badaniu niemieckiej sieci praktyk podstawowej opieki zdrowotnej [
 
 **Warsztat:** w modelowych 40 kartach 16 ma udokumentowaną spirometrię, w tym 10 w ustalonym okresie. Udział raportów wynosi 40%, a raportów z tego okresu 25% (10/40) albo 62,5% wśród 16 kart z raportem. Wskaż mianownik każdej wartości. Nie wykonuj spirometrii ani nie rozstrzygaj leczenia.
 
+## 9. Pracownia niezależnej klasyfikacji dwóch rodzajów dokumentacji
+
+W portugalskim badaniu przekrojowym z 2026 r. [8] analizowano 1817 osób z wpisanym rozpoznaniem POChP w sieci 17 jednostek podstawowej opieki. Autorzy oceniali niezależnie zgodność dokumentacji spirometrycznej i informacji o czynnikach ryzyka z założonymi kryteriami. W chwili rozpoznania 3,63% zapisów spełniało oba kryteria pełnej zgodności, natomiast 24,05% sklasyfikowano jako niezgodne. Pozostałe zapisy miały różne ograniczenia; nie wolno utożsamiać wszystkich zapisów poza kategorią pełnej zgodności z błędnym rozpoznaniem. Projekt analizował dokumentację, a nie kontrolowane ponowne rozpoznanie u wszystkich uczestników. Nie ustalamy decyzji o leczeniu ani nie kwestionujemy indywidualnych rozpoznań na podstawie tych odsetków.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PC19 | 17 jednostek nazwano liczbą osób. | Rozdziel jednostki. |
+| PC20 | Niepełny wpis utożsamiono z niezgodnym wynikiem. | Zachowaj odrębne kategorie. |
+| PC21 | Brak zapisu czynnika ryzyka oznaczono jako jego nieobecność. | Wskaż niewiadomą. |
+| PC22 | Wyniki z chwili rozpoznania i najnowszego raportu połączono. | Ustal chronologię. |
+| PC23 | Proporcję dla sieci przeniesiono na każdy kraj. | Zachowaj zakres próby. |
+| PC24 | W realnym nagłym zagrożeniu oczekuje się na wyjaśnienie dokumentów. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w całkowicie fikcyjnych 25 kartach 15 ma metrykę spirometrii, 12 metrykę wywiadu, dziewięć obie. Obie: 36%; tylko spirometria: sześć; tylko wywiad: trzy; żadne: siedem. To kompletność pól, nie częstość POChP. H5P pozostaje powiązany.
+
 ### Interaktywna pracownia H5P
 
 [POChP — cztery pola opisu raportu](h5p/06_02_cztery_pola_opisu_pochp.h5p): klikalna infografika, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty PC1–PC6. Pakiet content-only wymaga odpowiednich bibliotek; import, renderowanie, dostępność oraz niezależna recenzja pozostają otwarte.
@@ -147,5 +162,7 @@ W przekrojowym badaniu niemieckiej sieci praktyk podstawowej opieki zdrowotnej [
 6. Hangaard S, Helle T, Nielsen C, Hejlesen OK. Causes of misdiagnosis of chronic obstructive pulmonary disease: A systematic scoping review. Respir Med. 2017;129:63–84. [PMID 28732838](https://pubmed.ncbi.nlm.nih.gov/28732838/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 7. The quality of COPD care in German general practice—A cross-sectional study. [PMID 33272029](https://pubmed.ncbi.nlm.nih.gov/33272029/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. Rodrigues da Fonte APG i wsp. [Diagnostic adequacy of COPD in primary care: a population-based analysis of spirometry use and risk-factor documentation](https://pubmed.ncbi.nlm.nih.gov/42409785/). NPJ Prim Care Respir Med. 2026;36:73. DOI: 10.1038/s41533-026-00525-2. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Źródła pierwotnego opracowania sprawdzono 24.12.2026, uzupełnienia 30.12.2026. Wymagane pozostają niezależna recenzja pulmonologiczna i próba importu Moodle.
