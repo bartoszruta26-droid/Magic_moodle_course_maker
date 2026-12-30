@@ -177,6 +177,21 @@ W przeglądzie Sierla, Dylke i Kilbreath [9] dotyczącym oceny obrzęku limfatyc
 **Ćwiczenie:** 21/55 ≈ 38,2%; to udział prac, w których opisano ustalone z góry kryterium, nie wynik terapii. Przygotuj metrykę trzech abstrakcyjnych badań: właściwość, jednostka, kryterium analizy i czas jego ustalenia. H5P pozostaje powiązany.
 
 
+## 14. Stacja K. Wspólny zbiór danych i jego wersja
+
+W dwurundowym zmodyfikowanym badaniu Delphi Sierla i wsp. [10] przedstawiono listę potencjalnych elementów wspólnego zbioru danych do oceny obrzęku limfatycznego kończyny górnej grupie 70 ekspertów. Po drugiej rundzie potwierdzono zestaw podstawowy, a liczba określeń zmian obserwowanych i wyczuwanych palpacyjnie została ograniczona z 42 do 20. Preferencje ekspertów dotyczące wykresów obejmowały objętość kończyny oraz procentową różnicę między kończynami. Nie oznacza to, że zbiór został zwalidowany jako uniwersalny algorytm diagnostyczny ani że można go bezpośrednio przenieść na obrzęk o dowolnym pochodzeniu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO55 | Liczbę zaproszonych ekspertów uznano za liczbę odpowiedzi w każdej rundzie. | Zachowaj rzeczywiste mianowniki. |
+| BO56 | Zmianę 42→20 nazwano poprawą stanu zdrowia. | Dotyczy słownika opisu, nie efektu opieki. |
+| BO57 | Preferowany wykres uznano za zwalidowaną metodę diagnozy. | Rozdziel prezentację, pomiar i trafność. |
+| BO58 | Dane o kończynie górnej przeniesiono na każdy obszar. | Zachowaj zakres konsensusu. |
+| BO59 | Zmianę wersji nazewnictwa zapisano jako zmianę tkanki. | Odróżnij zmiany słownika i obserwacji. |
+| BO60 | Brak wartości nazwano brakiem obrzęku. | Zachowaj niewiadomą. |
+
+**Ćwiczenie:** oblicz redukcję liczby określeń: 22 pozycje, czyli około 52,4% pierwotnej listy. Zapisz sposób odróżniania wersji słownika od wersji rekordu. Dane są ćwiczeniowe; nie przeprowadzamy pomiarów, nie interpretujemy objawów osób i nie ustalamy leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Heroes AK i wsp. Reliability, concurrent validity, and clinical feasibility of measurement methods determining volume in patients with lower limb lymphedema and healthy controls. Disabil Rehabil. 2025. [PMID 38975645](https://pubmed.ncbi.nlm.nih.gov/38975645/), doi:10.1080/09638288.2024.2374482.
@@ -195,5 +210,7 @@ W przeglądzie Sierla, Dylke i Kilbreath [9] dotyczącym oceny obrzęku limfatyc
 8. Buitenhuis MB, Gane EM, Hidding JT i wsp. The diagnostic accuracy of soft tissue oedema measurements: a systematic review and best-evidence synthesis. Support Care Cancer. 2026;34(3). [PMID 41781791](https://pubmed.ncbi.nlm.nih.gov/41781791/), doi:10.1007/s00520-026-10373-y. EN, abstrakt odczytano 30.12.2026.
 
 9. Sierla R, Dylke ES, Kilbreath S. A Systematic Review of the Outcomes Used to Assess Upper Body Lymphedema. Cancer Invest. 2018;36(8):458–473. [PMID 30289283](https://pubmed.ncbi.nlm.nih.gov/30289283/), doi:10.1080/07357907.2018.1517362. EN, abstrakt odczytano 30.12.2026.
+
+10. Sierla R, Dylke E, Poon S, Shaw T, Kilbreath S. Attaining consensus on a core dataset for upper limb lymphoedema using the Delphi method: A foundational step in creating a clinical support system. Health Inf Manag. 2025;54(1):64–72. [PMID 37653585](https://pubmed.ncbi.nlm.nih.gov/37653585/), DOI 10.1177/18333583231188396. EN, abstrakt odczytano 30.12.2026.
 
 Streszczenia EN odczytano 30.12.2026; odsyłacze bez reprodukcji procedur i rycin. Recenzja kliniczna otwarta.
