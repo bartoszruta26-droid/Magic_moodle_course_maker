@@ -88,6 +88,32 @@ Dla tabeli ze stacji C zgodność dodatnia wynosi 2×2/(2×2+3+1) = 50%, ujemna 
 
 **Źródło [5]:** De-loyde KJ, Harrison JD, Durcinoska I i wsp. Which information source is best? Concordance between patient report, clinician report and medical records of patient co-morbidity and adjuvant therapy health information. J Eval Clin Pract. 2015;21(2):339–346. [PMID 25645368](https://pubmed.ncbi.nlm.nih.gov/25645368/), DOI 10.1111/jep.12327. EN, abstrakt odczytano 30.12.2026.
 
+## Stacja F. Dwa podsumowania liczby przebytych chorób
+
+Corser i wsp. [6] porównali wywiady ankietowe i dokumentację szpitalną 525 osób hospitalizowanych z ostrym zespołem wieńcowym. Średnia liczba współchorobowości wynosiła odpowiednio 1,78 (SD 1,99) i 1,27 (SD 1,43). Autorzy podkreślili brak bezbłędnego standardu odniesienia; sama większa liczba pozycji w relacji nie świadczy o większej kompletności ani o nadrozpoznawaniu. Wskaźniki odnoszą się do badanej populacji, nie do wszystkich pacjentów internistycznych.
+
+| Fikcyjna karta | Liczba pozycji: wywiad | Liczba pozycji: dokument | Różnica |
+|---|---:|---:|---:|
+| A | 3 | 1 | +2 |
+| B | 1 | 2 | −1 |
+| C | 2 | 2 | 0 |
+| D | 0 | 1 | −1 |
+| E | 4 | 2 | +2 |
+| Razem | 10 | 8 | +2 |
+
+**Pracownia:** średnie wynoszą 2,0 i 1,6; średnia różnic 0,4. Cztery karty mają różne liczby, tylko jedna ma równe liczby. Równa liczba nie gwarantuje jednak tożsamości pozycji. Średnia bezwzględnych różnic wynosi (2+1+0+1+2)/5 = 1,2. Wyjaśnij różnicę między kierunkiem rozbieżności a jej rozmiarem.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PMH25 | Średnią 1,78 przypisano każdej osobie. | Wynik dotyczy grupy. |
+| PMH26 | Odchylenie standardowe nazwano przedziałem ufności średniej. | To różne miary. |
+| PMH27 | Średnia różnica 0,51 uznana za liczbę błędów dokumentacji. | Nie wskazuje bezbłędnego źródła. |
+| PMH28 | Równe liczby potraktowano jako identyczne rozpoznania. | Porównaj znaczenie i status każdej pozycji. |
+| PMH29 | Ujemna różnica dwóch liczników oznacza ukrywanie choroby. | Nie przypisuj intencji. |
+| PMH30 | Wykorzystano różnicę do decyzji o leczeniu. | To ćwiczenie rachunkowe, nie decyzja kliniczna. |
+
+**Źródło [6]:** Corser W, Sikorskii A, Olomu A, Stommel M, Proden C, Holmes-Rovner M. Concordance between comorbidity data from patient self-report interviews and medical record documentation. BMC Health Serv Res. 2008;8:85. [PMID 18416841](https://pubmed.ncbi.nlm.nih.gov/18416841/), [pełny artykuł PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2346463/), DOI 10.1186/1472-6963-8-85. EN, abstrakt i dyskusja odczytane 30.12.2026. Tabela i karty autorskie; recenzja kliniczna otwarta.
+
 ## Interaktywny materiał
 
 Pakiet H5P zawiera cztery klikalne pola, wybór etapów infografiki, GIF o czterech klatkach (3,2 s), trzy pytania decyzyjne z objaśnieniami i tekstowy odpowiednik. Pakiet content-only wymaga bibliotek z manifestu; próba importu, dostępności i renderowania oraz niezależna recenzja kliniczna pozostają otwarte. Nie jest to egzamin potwierdzający kompetencje medyczne.
