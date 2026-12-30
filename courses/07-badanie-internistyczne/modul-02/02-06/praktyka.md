@@ -72,6 +72,24 @@ Lindner i wsp. [3] analizowali kompletność oraz czas uzyskania podstawowego wy
 
 **Źródło [3]:** Lindner T i wsp. Medical History of Elderly Patients in the Emergency Setting: Not an Easy Point-of-Care Diagnostic Marker. Emerg Med Int. 2015;2015:490947. [PMID 26421190](https://pubmed.ncbi.nlm.nih.gov/26421190/), doi:10.1155/2015/490947, EN, odczyt 30.12.2026.
 
+## Stacja G. Przepływ informacji od relacji do dokumentacji i wtórnej analizy
+
+Nagurney i wsp. [4] badali porównywalność danych pozyskiwanych prospektywnie i retrospektywnie w grupie 104 osób przyjętych z bólem w klatce piersiowej. Wywiad badawczy był w tym projekcie punktem odniesienia do oceny zapisów medycznych. Spośród 88 uczestników, którzy opisali określoną lokalizację dolegliwości (zamostkową lub lewą stronę klatki piersiowej), odpowiadający opis znaleziono w dokumentacji u 44%. Autorzy zwrócili uwagę na trudności z odtworzeniem informacji o czasie dolegliwości. Nie jest to miara trafności rozpoznania ani dowód, że wywiad badawczy jest zawsze obiektywnym punktem odniesienia. Wykorzystujemy wyłącznie informacje o pochodzeniu danych i ich kompletności.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| HP25 | 44% przypisano wszystkim 104 badanym. | Mianownikiem tego wyniku było 88 osób. |
+| HP26 | Brak opisu w karcie oznaczono jako zaprzeczenie. | Brak dokumentacji nie jest informacją o nieobecności cechy. |
+| HP27 | Dane retrospektywne nazwano niezależnym wywiadem. | Odtworzenie zapisu i nowa relacja to różne źródła. |
+| HP28 | Wartość z zaokrąglonego odsetka uznano za dokładny licznik. | Nie odtwarzaj dokładnej liczebności bez danych. |
+| HP29 | Różnicę w zapisach przypisano automatycznie błędowi pacjenta. | Nie rozstrzygaj przyczyny bez weryfikacji. |
+| HP30 | Uzupełnianie starej karty opóźnia pomoc w aktualnym zagrożeniu. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj trzy odrębne zapisy o całkowicie fikcyjnej historii: relację osoby, notatkę organizacyjną oraz wtórną analizę dokumentu. Oznacz datę powstania, zakres informacji i niepewność. Porównanie sprawdza poprawność odwzorowania faktów; nie przeprowadzamy rzeczywistych wywiadów, nie interpretujemy bólu ani nie ustalamy rozpoznania.
+
+**Źródło [4]:** Nagurney JT, Brown DFM, Sane S i wsp. The accuracy and completeness of data collected by prospective and retrospective methods. Acad Emerg Med. 2005;12(9):884–895. [PMID 16141025](https://pubmed.ncbi.nlm.nih.gov/16141025/), doi:10.1197/j.aem.2005.04.021. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+
 ## H5P i rubryka
 
 [Historia obecnej choroby — cztery pola](historia.h5p): klikalna infografika, cztery etapy wyboru, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: HP1–HP6 i stanowiska powyżej. Pakiet content-only wymaga weryfikacji bibliotek, pilotażu i testów dostępności Moodle.
