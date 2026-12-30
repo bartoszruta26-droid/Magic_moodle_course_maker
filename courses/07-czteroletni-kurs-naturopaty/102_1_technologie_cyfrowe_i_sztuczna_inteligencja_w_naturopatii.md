@@ -128,6 +128,21 @@ Profil generatywnej AI NIST [7] w działaniu MS-2.5-003 zaleca sprawdzanie cytow
 
 W 30 fikcyjnych kartach wersja A ma 24 poprawne odpowiedzi, wersja B 26, wspólnych poprawnych jest 22. Cztery karty poprawiono, dwie uległy regresji, dwie nadal są niepoprawne. Zapisz wzrost samego udziału poprawności z 80% do 86,7%, ale także dwie regresje. Przed decyzją o przydatności dydaktycznej przeanalizuj rodzaj tych regresji, nie tylko średnią. Nie jest to walidacja kliniczna AI. H5P pozostaje powiązany.
 
+### Stacja G. Niezależny audyt po wdrożeniu i analiza grup
+
+W zaleceniach WHO dotyczących modeli wielomodalnych [1] oraz komunikacie z 18 stycznia 2024 r. [8] wskazano potrzebę niezależnej kontroli po wdrożeniu na dużą skalę, obejmującej ochronę danych i prawa człowieka. Raportowanie może wymagać rozróżnienia grup użytkowników, aby nierówności nie zostały ukryte przez średni wynik. Są to rekomendacje dla zarządzania ryzykiem i polityki publicznej, a nie automatyczne dopuszczenie konkretnego modelu w danym państwie. W ćwiczeniu projektujemy wyłącznie hipotetyczną kontrolę narzędzia edukacyjnego.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AI19 | Samo zapewnienie twórcy nazwano niezależnym audytem. | Odrębnie wskaż podmiot oceny i potencjalny konflikt interesów. |
+| AI20 | Poprawny wynik średni uznano za brak nierówności. | Zbadaj wyniki odrębnych grup bez ujawniania osób. |
+| AI21 | Zmianę wersji pominięto, bo nazwa modelu nie uległa zmianie. | Zachowaj identyfikator wersji i datę oceny. |
+| AI22 | Audyt z dnia wdrożenia uznano za dowód braku przyszłych błędów. | Określ warunki przeglądu po zmianach. |
+| AI23 | Raport miał ujawnić przykłady rzeczywistych danych pacjenta. | Stosuj syntetyczne przykłady i publikuj wyłącznie bezpieczne wyniki zbiorcze. |
+| AI24 | Dobrze ocenione zadania tekstowe uznano za walidację zastosowania medycznego. | Zachowaj pierwotny zakres zastosowania. |
+
+W dwóch fikcyjnych grupach testów A i B poprawność wynosi 90/100 i 6/10. Łącznie 96/110≈87,3%, lecz różnica udziałów to 30 punktów procentowych. Niewielka liczebność B wymaga ostrożności; wynik nie pozwala wnioskować o rzeczywistych grupach osób. Uzupełnij metrykę źródła, ograniczeń, rodzaju niepowodzenia i odpowiedzialności za jego przegląd. Nie uruchamiamy modelu z danymi medycznymi ani nie wydajemy decyzji dotyczących opieki.
+
 ## Bibliografia
 
 1. WHO. Ethics and governance of artificial intelligence for health: Guidance on large multi-modal models. ISBN 9789240084759. https://www.who.int/publications/i/item/9789240084759
@@ -139,5 +154,7 @@ W 30 fikcyjnych kartach wersja A ma 24 poprawne odpowiedzi, wersja B 26, wspóln
 6. WHO Regional Office for Europe. [Health data governance in the age of artificial intelligence: policy imperatives for the WHO European Region](https://www.who.int/europe/publications/i/item/WHO-EURO-2025-11462-51234-78079). 20.03.2025, EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji rycin; ćwiczenia i grafika autorskie.
 
 7. NIST. [Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=35), NIST AI 600-1, 2024, §2.8 i MS-2.5-003, EN, doi:10.6028/NIST.AI.600-1. Odczyt 29.12.2026; odsyłacz, nie reprodukcja tabel.
+
+8. WHO. [WHO releases AI ethics and governance guidance for large multi-modal models](https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models), 18.01.2024, EN, odczyt 30.12.2026. Odsyłacz do komunikatu; ćwiczenie autorskie.
 
 Status: praktyczny szkic do recenzji, aktualnej oceny prawnej i próbnego importu Moodle. Nie testowano na danych pacjentów i nie wdrażano oprogramowania.
