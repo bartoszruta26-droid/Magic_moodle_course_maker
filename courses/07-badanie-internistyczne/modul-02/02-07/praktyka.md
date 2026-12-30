@@ -135,6 +135,23 @@ Tekstowy odpowiednik: zaproszono 210 233, włączono 70 877, kwestionariusz uko�
 
 **Źródło [7]:** Ho PJ, Tan CS, Shawon SR i wsp. Comparison of self-reported and register-based hospital medical data on comorbidities in women. Sci Rep. 2019;9:3527. [PMID 30837593](https://pubmed.ncbi.nlm.nih.gov/30837593/) · [pełny tekst, metody](https://pmc.ncbi.nlm.nih.gov/articles/PMC6400937/), DOI 10.1038/s41598-019-40072-0. EN, odczyt 30.12.2026. Grafika autorska na podstawie liczebności, nie reprodukcja ryciny.
 
+## Stacja H. Zgodność zależna od kategorii danych
+
+Vigen i wsp. [8] analizowali zgodność samoopisu współchorobowości z dokumentacją w kohorcie 1936 kobiet z rakiem piersi w Kalifornii. W tabeli 6 autorzy przedstawili współczynnik kappa 0,87 dla cukrzycy, 0,81 dla nadciśnienia, 0,66 dla zawału serca i 0,50 dla pozostałych chorób serca. Wartości odnoszą się do porównania konkretnych kategorii w danej populacji, a nie do prawdopodobieństwa rozpoznania u uczestnika. Kappa uwzględnia zgodność oczekiwaną na podstawie rozkładów brzegowych. Nie jest tożsama z odsetkiem zgodnych zapisów ani z czułością badania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PMH37 | Kappa 0,87 opisana jako 87% poprawnych diagnoz. | Oddziel miarę zgodności od trafności. |
+| PMH38 | Wynik jednej kategorii przeniesiono na wszystkie choroby. | Zachowaj kategorię i zakres. |
+| PMH39 | Dokumentację przyjęto za nieomylną. | Oznacz źródło i jego ograniczenia. |
+| PMH40 | Różnicę 0,37 opisano jako zmianę ryzyka zachorowania. | To różnica współczynników zgodności. |
+| PMH41 | Wniosek z jednej kohorty przypisano każdej populacji. | Sprawdź sposób doboru i kontekst. |
+| PMH42 | Brak wpisu potraktowano jako podstawę zmiany terapii. | To ćwiczenie dokumentacyjne, nie decyzja kliniczna. |
+
+**Ćwiczenie:** dla 100 fikcyjnych par zapisów przyjmij 20 zgodnych dodatnich, 60 zgodnych ujemnych oraz po 10 rozbieżnych w obu kierunkach. Zgodność obserwowana = 0,80; obie sumy dodatnie wynoszą 30, obie ujemne 70. Zgodność oczekiwana = 0,3²+0,7²=0,58. Kappa = (0,80−0,58)/(1−0,58) ≈ 0,524. Napisz jedno zdanie o zgodności i jedno o ograniczeniach porównania, bez decyzji zdrowotnych.
+
+**Źródło [8]:** Vigen C, Kwan ML, John EM i wsp. Validation of self-reported comorbidity status of breast cancer patients with medical records: the California Breast Cancer Survivorship Consortium (CBCSC). Cancer Causes Control. 2016;27(3):391–401. [PMID 26797455](https://pubmed.ncbi.nlm.nih.gov/26797455/), [tabela 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC5792190/), DOI 10.1007/s10552-016-0715-8. EN, odczyt 30.12.2026. Zadanie fikcyjne.
+
 ## Interaktywny materiał
 
 Pakiet H5P zawiera cztery klikalne pola, wybór etapów infografiki, GIF o czterech klatkach (3,2 s), trzy pytania decyzyjne z objaśnieniami i tekstowy odpowiednik. Pakiet content-only wymaga bibliotek z manifestu; próba importu, dostępności i renderowania oraz niezależna recenzja kliniczna pozostają otwarte. Nie jest to egzamin potwierdzający kompetencje medyczne.
