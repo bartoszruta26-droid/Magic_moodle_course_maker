@@ -89,6 +89,21 @@ Opis alternatywny: dwa odrębne źródła, porównanie kontekstu i opis ogranicz
 **[Interaktywny H5P](h5p/68_01_cztery_pola_opisu_psychofizjologicznego.h5p):** cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela PF1–PF6. Pakiet content-only wymaga bibliotek z manifestu, import i test dostępności pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 
+## 7. Pracownia E. Czas samooceny a okno danych fizjologicznych
+
+Kim i wsp. [6] analizowali u 34 uczestników związki czasowe między samooceną stresu a wskaźnikami zmienności rytmu serca w codziennym życiu. Zaplanowano sześć samoocen dziennie przez dwa tygodnie; w modelach wielopoziomowych uwzględniano aktywność fizyczną i dane z okien poprzedzających oraz następujących po samoocenie. Zaobserwowane zależności zależały od rodzaju wskaźnika i okna czasowego. Nie ustalono uniwersalnej wartości rozpoznawczej stresu, a kolejność czasowa nie jest sama w sobie dowodem przyczynowości. Różnice względem badania [5] wymagają uwzględnienia urządzeń, próby, skali i projektu, nie prostego przeciwstawiania sobie wyników.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PF7 | 34 osoby opisano jako 34 rejestracje. | Samooceny są powtarzane, liczba osób pozostaje odrębna. |
+| PF8 | Okno przed odpowiedzią połączono z oknem po odpowiedzią. | Zapisz kierunek i relację czasową. |
+| PF9 | Wzorzec grupowy opisano jako diagnozę pojedynczej osoby. | Nie przenoś związku obserwacyjnego na rozpoznanie. |
+| PF10 | Wszystkie różnice przypisano emocjom, mimo zmiany ruchu. | Uwzględnij kontekst i niewiadome. |
+| PF11 | Plan sześciu zapisów dziennie uznano za pełną realizację. | Rozdziel liczbę planowaną i faktycznie dostępną. |
+| PF12 | Samoocenę uznano za mniej wiarygodną, bo urządzenie pokazuje inną tendencję. | Nie unieważniaj doświadczenia osoby. |
+
+**Ćwiczenie:** przy pełnym abstrakcyjnym planie 34 × 14 × 6 = 2856 zaplanowanych samoocen. Nie jest to podana liczba zebranych odpowiedzi. Przy dwóch oknach modelowych zaznacz kierunek względem chwili samoopisu i porównaj wyłącznie ich metadane. Nie wywołujemy stresu ani nie dokonujemy pomiarów u uczestników. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Stress. https://www.who.int/news-room/questions-and-answers/item/stress
@@ -98,4 +113,6 @@ Opis alternatywny: dwa odrębne źródła, porównanie kontekstu i opis ogranicz
 
 5. Alignment Between Heart Rate Variability From Fitness Trackers and Perceived Stress: Perspectives From a Large-Scale In Situ Longitudinal Study of Information Workers. [PMID 35925662](https://pubmed.ncbi.nlm.nih.gov/35925662/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji narzędzi.
 
-Sprawdzenie źródeł: 24.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
+6. Kim J, Foo JC, Murata T, Togo F. Reduced heart rate variability is related to fluctuations in psychological stress levels in daily life. Stress Health. 2024. [PMID 39032150](https://pubmed.ncbi.nlm.nih.gov/39032150/), DOI 10.1002/smi.3447. EN, abstrakt odczytano 30.12.2026; afiliacje obejmują Japonię, Niemcy i Kanadę.
+
+Sprawdzenie źródeł: 24 i 30.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
