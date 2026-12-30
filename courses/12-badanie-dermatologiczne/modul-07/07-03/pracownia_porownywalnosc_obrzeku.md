@@ -79,6 +79,22 @@ Jönsson i wsp. [4] badali powtarzalność oszacowań objętości kończyn dolny
 
 33 + 28 = 61. W fikcyjnym rejestrze oznacz populację, obszar, cechę i miarę niepewności. Nie wykonujemy żadnych pomiarów na uczestnikach ani nie symulujemy dobierania terapii. H5P pozostaje powiązany.
 
+## 8. Stacja E. Uzupełniające się dane nie muszą być zamienne
+
+Heroes i wsp. [5] badali dwie metody opisu lokalnej zawartości wody w tkankach u 47 osób z obrzękiem limfatycznym kończyn dolnych oraz 30 zdrowych osób kontrolnych. Ponowną oceną objęto odpowiednio 29 i 21 osób. W badaniu cechy powtarzalności zależały od metody, obszaru i rodzaju porównania. Związek między dwiema metodami w analizowanych warunkach wahał się od zerowego do umiarkowanego; autorzy nie rekomendowali ich zamiennego stosowania. Nie oznacza to, że jeden zapis zawsze jest poprawny, drugi zaś błędny. Każdy zachowuje właściwy zakres informacji i ograniczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO19 | 29 i 21 ponownie ocenionych nazwano dodatkowymi uczestnikami. | To część wyjściowych grup. |
+| BO20 | Wyniki dwóch różnych metod wpisano do jednej kolumny. | Zachowaj nazwy metod i skale. |
+| BO21 | Słaby związek uznano za dowód braku problemu zdrowotnego. | Statystyka porównania nie określa stanu konkretnej osoby. |
+| BO22 | Wartość lokalną potraktowano jako pomiar całej kończyny. | Rozdziel zakres i jednostkę obserwacji. |
+| BO23 | Powtarzalność zastąpiła dowód trafności klinicznej. | To odrębne właściwości pomiarowe. |
+| BO24 | W realnym zagrożeniu oczekuje się na wyjaśnienie rozbieżności. | Natychmiast wezwać 112/999. |
+
+47 + 30 = 77, a 29 + 21 = 50; 50/77 ≈ 64,9% opisuje udział ponownie ocenionych osób. Nie jest to wskaźnik skuteczności metody. W fikcyjnym formularzu zachowaj osobne metryki obu metod bez ustalania progów lub planowania zabiegu. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Heroes AK i wsp. Reliability, concurrent validity, and clinical feasibility of measurement methods determining volume in patients with lower limb lymphedema and healthy controls. Disabil Rehabil. 2025. [PMID 38975645](https://pubmed.ncbi.nlm.nih.gov/38975645/), doi:10.1080/09638288.2024.2374482.
@@ -87,5 +103,7 @@ Jönsson i wsp. [4] badali powtarzalność oszacowań objętości kończyn dolny
 3. Jönsson C i wsp. Circumferential Measurements to Calculate Lower Limb Volume in Persons with Lymphedema: What Segment Length Is to Be Recommended? Lymphat Res Biol. 2023;21(3):275–282. [PMID 36449394](https://pubmed.ncbi.nlm.nih.gov/36449394/), doi:10.1089/lrb.2022.0032.
 
 4. Jönsson C i wsp. Test-Retest Reliability of Volume and Local Tissue Water Measurements in Lower Limbs of Healthy Women and Men. Lymphat Res Biol. 2020;18(3):261–269. [PMID 31697608](https://pubmed.ncbi.nlm.nih.gov/31697608/), doi:10.1089/lrb.2019.0044. EN, abstrakt odczytano 30.12.2026.
+
+5. Heroes AK, Devoogdt N, Damstra RJ i wsp. Reliability, concurrent validity and clinical feasibility of measurement methods determining local tissue water in patients with lower limb lymphedema and healthy controls. Disabil Rehabil. 2025;47(9):2399–2425. [PMID 39473191](https://pubmed.ncbi.nlm.nih.gov/39473191/), doi:10.1080/09638288.2024.2419958. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Streszczenia EN odczytano 30.12.2026; odsyłacze bez reprodukcji procedur i rycin. Recenzja kliniczna otwarta.
