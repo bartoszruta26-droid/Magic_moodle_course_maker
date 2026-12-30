@@ -120,6 +120,21 @@ Horler, Leydon i Roberts [6] zastosowali narzędzie kodowania komunikacji dotycz
 
 Na kartach fikcyjnych zapisz, które informacje pochodzą z relacji osoby, które są potwierdzonymi ustaleniami i jakie pytania pozostają do wyjaśnienia przez właściwy zespół. W 10 modelowych dokumentach siedem zawiera plan kontaktu, pięć potwierdzenie przekazania, cztery oba: 40%, trzy tylko plan, jeden tylko potwierdzenie, dwa bez obu. Nie jest to miara bezpieczeństwa klinicznego. H5P pozostaje powiązany.
 
+## 10. Pracownia I. Dostosowanie rozmowy bez stereotypów
+
+Dekkers i wsp. [7] analizowali 80 krótkich wywiadów przeprowadzonych wielokrotnie z siedmioma ortopedami. Badano, w jaki sposób postrzegane cechy rozmówców wpływały na deklarowane sposobności dostosowania komunikacji. Autorzy wskazali, że lekarze deklarowali zmianę sposobu rozmowy w około dwóch trzecich konsultacji, a zarazem pozostawili otwarte pytanie o trafność i skuteczność tych intuicyjnych strategii. Jest to relacja specjalistów o ich praktyce, nie niezależny pomiar rozumienia informacji przez pacjentów. Subiektywne wrażenie co do kompetencji osoby nie powinno być zastępnikiem jej rzeczywiście wyrażonych potrzeb.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WY31 | 80 wywiadów nazwano 80 ortopedami. | W badaniu brało udział siedmiu powtarzanych respondentów. |
+| WY32 | Deklarację dostosowania rozmowy uznano za pomiar skuteczności. | Rozdziel opis zachowania i jego rezultat. |
+| WY33 | Osobie małomównej przypisano brak kompetencji. | Nie wnioskuj ze stylu wypowiedzi o zdolnościach. |
+| WY34 | Preferencję krótkiego wyjaśnienia uznano za rezygnację z pełnej informacji. | Zachowaj możliwość doprecyzowania bez pomijania istotnych faktów. |
+| WY35 | Wniosek jakościowy nazwano obowiązującą procedurą. | Wymagana odrębna ocena i walidacja. |
+| WY36 | Ocenę preferencji językowej zastąpiono domysłem. | Pozostaw niewiadomą i zaproponuj neutralne pytanie. |
+
+W fikcyjnej karcie zapisz odrębnie preferencję osoby, formę zaproponowanego komunikatu i potwierdzony odbiór. Przygotuj dwie wersje wyjaśnienia tego samego terminu organizacyjnego, nie zmieniając zakresu informacji. Nie odgrywamy rzeczywistej konsultacji ani nie oceniamy zdrowia uczestników. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [What matters most to people in musculoskeletal physiotherapy consultations? A qualitative study](https://pubmed.ncbi.nlm.nih.gov/29550697/), PMID 29550697, EN, abstrakt odczytano 29.12.2026.
@@ -132,3 +147,5 @@ Na kartach fikcyjnych zapisz, które informacje pochodzą z relacji osoby, któr
 5. van der Scheer-Horst E i wsp. Limited health literacy in primary care physiotherapy: Does a physiotherapist use techniques to improve communication? Patient Educ Couns. 2023;109:107624. [PMID 36657334](https://pubmed.ncbi.nlm.nih.gov/36657334/), doi:10.1016/j.pec.2023.107624. EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji nagrań.
 
 6. Horler C, Leydon G, Roberts L. Communicating safety-netting information in primary care physiotherapy consultations for people with low back pain. Musculoskelet Sci Pract. 2024;74:103192. [PMID 39307044](https://pubmed.ncbi.nlm.nih.gov/39307044/), doi:10.1016/j.msksp.2024.103192. EN, abstrakt odczytano 30.12.2026.
+
+7. Dekkers T i wsp. Tailoring the orthopaedic consultation: How perceived patient characteristics influence surgeons' communication. Patient Educ Couns. 2018;101(3):428–438. [PMID 28911881](https://pubmed.ncbi.nlm.nih.gov/28911881/), doi:10.1016/j.pec.2017.08.018. EN, abstrakt odczytano 30.12.2026.
