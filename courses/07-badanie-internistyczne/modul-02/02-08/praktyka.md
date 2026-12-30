@@ -48,8 +48,25 @@ Powell i wsp. [2] przeanalizowali 390 papierowych kart medycznych w podstawowej 
 
 **Ćwiczenie:** w 25 fikcyjnych kartach 24 zawierają dowolny zapis o rodzinie i siedem komplet wymaganych w scenariuszu metadanych. Udziały to 96% i 28% wszystkich kart, nie oszacowania ryzyka. Przygotuj komunikat dla zespołu wskazujący obie miary i niewiadome. Nie zbieraj danych prawdziwych rodzin. H5P pozostaje powiązany.
 
+## Stacja E. Wybór odniesienia i rozbieżności relacji rodzinnych
+
+Janssens i wsp. [3] badali zgodność zgłaszanego wywiadu rodzinnego z dwoma sposobami ustalenia stanu zdrowia krewnych w holenderskim projekcie obejmującym 1713 uczestników. W przypadku cukrzycy czułość zgłaszanego wywiadu wyniosła 89,2% względem samoopisu krewnych, ale 70,8% względem ich stanu ocenionego przez lekarza. Wyniki dotyczą różnych odniesień w tym samym badaniu; nie stanowią dwóch oszacowań ryzyka choroby u konkretnej osoby. Przy analizie relacji rodzinnej istotne jest odróżnienie tego, co ktoś pamięta, od tego, co rzeczywiście potwierdzono w określonym źródle. Nie oczekujemy dostępu do cudzych danych ani dokumentów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FH13 | 89,2% opisano jako prawdopodobieństwo choroby u uczestnika. | To miara porównania informacji. |
+| FH14 | Dwa odniesienia nazwano identycznymi. | Zachowaj źródło oceny. |
+| FH15 | Rozbieżność przypisano świadomemu wprowadzaniu w błąd. | Nie oceniaj intencji bez podstawy. |
+| FH16 | Brak informacji u krewnego oznaczono jako brak choroby. | Zachowaj odrębny status. |
+| FH17 | Wnioski badania przeniesiono na wszystkie populacje. | Opisz zakres próby. |
+| FH18 | Fikcyjna relacja ma wyznaczać postępowanie lecznicze. | Ogranicz ćwiczenie do dokumentacji. |
+
+**Ćwiczenie:** w modelowych 20 zestawach porównań z odniesieniem A zgodnych jest 16, z B 12. Udziały to 80% i 60%; różnica 20 punktów procentowych dotyczy porównania zapisów, nie ryzyka zdrowotnego. Zapisz oba odniesienia i granice wnioskowania. Nie zbieraj danych prawdziwych rodzin. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC i MedlinePlus Genetics, odsyłacze w [rozdziale teoretycznym](rozdzial.md). Parafrazy, diagram i scenariusze autorskie.
 
 2. Powell KP, Christianson CA, Hahn SE i wsp. Collection of family health history for assessment of chronic disease risk in primary care. N C Med J. 2013;74(4):279–286. [PMID 24044144](https://pubmed.ncbi.nlm.nih.gov/24044144/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+3. Janssens ACJW, Henneman L, Detmar SB i wsp. Accuracy of self-reported family history is strongly influenced by the accuracy of self-reported personal health status of relatives. J Clin Epidemiol. 2012;65(1):82–89. [PMID 21889309](https://pubmed.ncbi.nlm.nih.gov/21889309/), DOI 10.1016/j.jclinepi.2011.05.003. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
