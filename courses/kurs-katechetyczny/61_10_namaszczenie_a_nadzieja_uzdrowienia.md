@@ -179,6 +179,21 @@ KKK 1516–1517 [11] ujmuje odpowiedzialność duszpasterzy za wyjaśnianie znac
 
 **Warsztat:** przygotuj dwa fikcyjne opisy: życzenie rozmowy o duchowości i życzenie zachowania prywatności. Dla każdego oddziel prośbę osoby, dostępne wsparcie i kompetencje właściwych osób. Nie wykonujemy obrzędów, nie oceniamy wiary ani zdrowia. Dotychczasowy H5P pozostaje powiązany.
 
+## Pracownia nadziei i towarzyszenia bez obietnic wyniku
+
+KKK 1506–1509 [12] ukazuje związek misji uczniów Chrystusa z troską o chorych, a jednocześnie wskazuje, że nawet najbardziej gorliwa modlitwa nie oznacza pewnego fizycznego powrotu do zdrowia. W katechezie trzeba zatem oddzielić nadzieję chrześcijańską od przewidywania przebiegu choroby. Troska duchowa i opieka nad osobą nie konkurują ze sobą. Nikt nie powinien przypisywać utrzymywania się choroby niewystarczającej wierze ani żądać od osoby cierpiącej określonej reakcji emocjonalnej.
+
+| Karta | Sytuacja modelowa | Rozwiązanie |
+|---|---|---|
+| NU55 | Katecheta zapewnia o fizycznym wyzdrowieniu po modlitwie. | Nie obiecuj wyniku, przedstaw sens nadziei. |
+| NU56 | Choroba trwa, więc oceniono wiarę osoby. | Odrzuć takie przypisywanie winy. |
+| NU57 | Osoba chce porozmawiać, lecz nie chce publicznego wymieniania choroby. | Uszanuj zakres zgody i prywatność. |
+| NU58 | Troskę pielęgniarską przeciwstawiono modlitwie. | Rozróżnij wzajemnie uzupełniające się role. |
+| NU59 | Osoba wyraziła smutek i nazwano ją pozbawioną nadziei. | Uznaj przeżycia bez oceny wiary. |
+| NU60 | W sytuacji nagłego zagrożenia ktoś proponuje czekać na rozmowę duszpasterską. | Bezzwłocznie wezwać 112/999. |
+
+**Warsztat:** przygotuj dwa zdania wsparcia dla fikcyjnej osoby, która obawia się dalszego przebiegu choroby. Pierwsze ma uznać jej uczucia, drugie wskazać możliwość dobrowolnego kontaktu z duszpasterzem. Następnie zapisz, które informacje mogą być przekazane wyłącznie za zgodą osoby. Nie obiecuj efektu i nie stosuj ćwiczenia jako zastępstwa profesjonalnej pomocy. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1520–1523. [The Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN.
@@ -200,3 +215,5 @@ KKK 1516–1517 [11] ujmuje odpowiedzialność duszpasterzy za wyjaśnianie znac
 10. KKK 1527–1532. [In Brief](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html), odczyt 30.12.2026. Parafraza i autorskie przykłady, bez reprodukcji dokumentu; niezależna recenzja otwarta.
 
 11. KKK 1516–1517. [Kto przyjmuje i kto udziela sakramentu, 1516](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html) · [Wymiar wspólnotowy, 1517](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html), EN, odczyt 30.12.2026. Parafraza autorska; recenzja teologiczna i pastoralna pozostaje otwarta.
+
+12. KKK 1506–1509. [Podstawy w ekonomii zbawienia](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.index.html), EN; [IT, s. 118](https://www.vatican.va/archive/ccc_it/documents/2663cat309-472.PDF#page=118). Odczyt 30.12.2026. Parafraza autorska; recenzja teologiczna i pastoralna pozostaje otwarta.
