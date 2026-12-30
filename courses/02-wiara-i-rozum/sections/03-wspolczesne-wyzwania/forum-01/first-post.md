@@ -195,3 +195,18 @@ Wybierz kartę K1–K6, wskaż porównywaną cechę, następnie zapisz zdanie, k
 ## 12. Runda dodatkowa — metryka obserwacji i granica wniosku
 
 [Mapa twierdzenia: nauka i wiara](h5p/mapa_twierdzenia_nauka_wiara.h5p) zachowuje cztery pola, animację i trzy pytania; rozwinięto dziewięć indywidualnych objaśnień. Wariant tekstowy: w modelowej tabeli częstość wariantu zmienia się z 20% na 35%; rozdziel różnicę 15 punktów procentowych od względnego wzrostu o 75%. Porównaj następnie dwa opisy instrumentów [NASA COBE](https://science.nasa.gov/mission/cobe/spacecraft-2/): FIRAS dotyczył widma, DMR mapowania anizotropii. Określ różne zmienne i pytania, nie traktuj ich jako sprzecznych stwierdzeń. W trzeciej karcie oddziel osobiste przekonanie od sprawdzalności wyniku. Nie zmieniono klucza ani wymagań forum. Autorska alternatywa tekstowa, odsyłacz NASA sprawdzony 29.12.2026. Import, dostępność i renderer Moodle otwarte.
+
+## 13. Runda — poszukiwanie danych niezgodnych z hipotezą
+
+[OpenStax §2.2](https://openstax.org/books/introduction-philosophy/pages/2-2-overcoming-cognitive-biases-and-engaging-in-critical-reflection) przedstawia błąd potwierdzenia, polegający na faworyzowaniu materiału zgodnego z wcześniej przyjętym przekonaniem. Dotyczy to różnych uczestników dyskusji, nie tylko osób o określonym światopoglądzie. Krytyczna refleksja polega na sprawdzeniu, jakie dane rzeczywiście wspierają wniosek, jakie go osłabiają i jakie pozostają nierozstrzygające.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| L1 | Z 10 obserwacji wybrano wyłącznie trzy zgodne z tezą. | Przedstaw zakres całego zestawu. |
+| L2 | Niepasujący wynik odrzucono bez wyjaśnienia. | Zastosuj uprzednio określone kryteria. |
+| L3 | Autor zmienił wniosek po sprawdzeniu źródła. | Zmiana może świadczyć o rzetelnej korekcie. |
+| L4 | Uznano, że każda różnica zdań dowodzi błędu poznawczego. | Oceniaj argument, nie przypisuj cech osobie. |
+| L5 | Wyjaśnienie empiryczne ma zastąpić pytanie normatywne. | Zachowaj odrębne zakresy. |
+| L6 | Wynik głosowania nazwano dowodem naukowym. | Zbadaj przesłanki i metodę niezależnie od popularności. |
+
+**Warsztat:** opracuj modelowy wpis na forum: hipoteza, obserwacja zgodna, potencjalny kontrprzykład, niewiadoma. Następnie zaproponuj zmianę treści hipotezy albo wyjaśnij, dlaczego dane nadal jej nie rozstrzygają. Nie oceniaj przekonań uczestników. Waga, konfiguracja forum i multimedia bez zmian. Źródło EN, odczyt 30.12.2026; parafrazy i fikcyjne ćwiczenia. Recenzja i Moodle otwarte.
