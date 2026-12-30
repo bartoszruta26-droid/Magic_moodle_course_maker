@@ -102,6 +102,21 @@ Dahll i wsp. [8] opisali wyniki badań tarczycy zależne od metody oznaczenia w 
 
 **Ćwiczenie:** 34/42 to ok. 81%; 42/93 to ok. 45,2%. Pierwszy udział dotyczy określonej przyczyny w wyjaśnianej podgrupie; drugi zakresu pogłębionej analizy zbioru. Żaden nie jest odsetkiem chorych. Oznacz osobno status hipotezy, dowód i brak danych. H5P pozostaje powiązany.
 
+## 8. Pracownia G — różne mianowniki poszczególnych oznaczeń
+
+Imamura i wsp. [9] w publikacji z 2026 r. przedstawili analizę badań funkcji tarczycy wykonywanych w latach 2019–2023. Zbiór obejmował 124615 osób, ale liczebności podane dla TSH, FT4 i FT3 różniły się: odpowiednio 124609, 116012 i 83044. Nie można dodawać tych liczebności jako odrębnych osób, ponieważ poszczególne oznaczenia mogą dotyczyć tych samych uczestników. Autorzy opisali występowanie potwierdzonych interferencji w odniesieniu do określonych metod i analitów. Nie należy przenosić ich oszacowań na każde urządzenie ani traktować braku potwierdzenia interferencji jako dowodu jej nieobecności w każdych warunkach. Nie wykonujemy badań laboratoryjnych ani nie interpretujemy indywidualnych wyników.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TE13 | Liczebności trzech oznaczeń zsumowano jako liczbę osób. | Rozdziel jednostki i nakładanie się grup. |
+| TE14 | FT3 i FT4 uznano za tę samą właściwość. | Zachowaj identyfikację analitu. |
+| TE15 | Udział potwierdzonych przypadków uznano za uniwersalną częstość każdego błędu. | Wskaż konstrukcję i ograniczenia zbioru. |
+| TE16 | Brak informacji o zastosowanej metodzie pominięto. | Oznacz ograniczenie porównania. |
+| TE17 | Podejrzenie i potwierdzony wynik nazwano jednym statusem. | Zachowaj odrębne ustalenia. |
+| TE18 | Na podstawie fikcyjnej karty proponuje się zmianę leczenia. | Decyzja należy do właściwego zespołu. |
+
+**Ćwiczenie:** w całkowicie modelowym zbiorze 100 osób pole A zapisano u 80, B u 60, oba u 50. Oba: 50%; co najmniej jedno: 90%; żadne: 10%. Nie są to dane medyczne ani odsetki interferencji. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. Parlament Europejski i Rada. Rozporządzenie (UE) 2017/746, art. 56 i zał. XIII. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2017/746).
@@ -114,5 +129,7 @@ Dahll i wsp. [8] opisali wyniki badań tarczycy zależne od metody oznaczenia w 
 7. Paczkowska K, Otlewska A, Loska O i wsp. Laboratory interference in the thyroid function test. Endokrynol Pol. 2020;71(6):551–560. [PMID 33378071](https://pubmed.ncbi.nlm.nih.gov/33378071/), DOI 10.5603/EP.a2020.0079. EN, abstrakt odczytano 30.12.2026. Parafrazy, grafiki i ćwiczenia autorskie.
 
 8. Dahll LK, Haave EM, Dahl SR, Aas FE, Thorsby PM. [Endogenous anti-streptavidin antibodies causing erroneous laboratory results more common than anticipated](https://pubmed.ncbi.nlm.nih.gov/33502256/). Scand J Clin Lab Invest. 2021;81(2):92–103. DOI: 10.1080/00365513.2020.1858493. [Pełny tekst](https://www.tandfonline.com/doi/full/10.1080/00365513.2020.1858493), CC BY-NC-ND 4.0, wyłącznie odsyłacz. EN, odczyt 30.12.2026; parafraza autorska.
+
+9. Imamura C, Nishihara E, Fukata S i wsp. [Interference in thyroid function tests using the electrochemiluminescence immunoassay](https://pubmed.ncbi.nlm.nih.gov/41871538/). Eur Thyroid J. 2026;15(2):ETJ250396. DOI: 10.1530/ETJ-25-0396. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Dostęp 24.12.2026 oraz 30.12.2026. Recenzja kliniczna, laboratoryjna i import Moodle pozostają otwarte.
