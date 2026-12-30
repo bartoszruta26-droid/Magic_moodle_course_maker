@@ -228,6 +228,21 @@ W *Fides et ratio* 48–49 [12] Jan Paweł II opowiada się za współpracą wia
 
 **Warsztat:** przygotuj dwa zdania przedstawiające ten sam temat, jedno jako pytanie empiryczne, drugie jako pytanie filozoficzne. Oznacz rodzaj danych potrzebnych do rozważenia każdego z nich i jedną granicę wniosku. Nie pytaj o prywatne przekonania uczestników. Istniejące opcje Choice, punktacja i H5P pozostają bez zmian.
 
+## Pracownia świadectwa i różnicy zdań
+
+W *Fides et ratio*, nr 31–32 [13], Jan Paweł II opisuje ludzkie poznanie jako zależne również od zaufania innym osobom. Nie jest to nakaz bezkrytycznego przyjmowania każdego zdania. W epistemologii społecznej [14] rozważa się sytuacje, w których różnica ocen powinna skłonić do ponownego zbadania podstaw przekonania. W dialogu odróżniamy treść wypowiedzi, kompetencje źródła, dostępny argument i relację z rozmówcą. Nie próbujemy ustalić prywatnej wiary uczestnika.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| SD1 | Rozmówca cytuje uznanego autora bez podania kontekstu. | Poproś o tekst i miejsce cytatu. |
+| SD2 | Dwóch rozmówców ocenia ten sam argument inaczej. | Porównaj przesłanki i dostęp do informacji. |
+| SD3 | Autorytet w fizyce rozstrzyga spór teologiczny wyłącznie swym tytułem. | Oddziel kompetencje i rodzaj uzasadnienia. |
+| SD4 | Przyznanie niewiedzy uznano za przegraną. | Dostrzeż uczciwość epistemiczną. |
+| SD5 | Ocena argumentu została utożsamiona z oceną osoby. | Zredaguj odpowiedź dotyczącą twierdzenia. |
+| SD6 | Wynik głosowania nazwano potwierdzeniem prawdziwości przesłanki. | Nie zastępuj dowodu popularnością. |
+
+**Warsztat:** przygotuj pytanie o źródło twierdzenia i drugie o sens użytego pojęcia. Napisz dwa neutralne streszczenia odmiennych stanowisk oraz jedną wspólną niewiadomą. Oceniana jest wierność argumentom, nie wybór światopoglądu. Konfiguracja Choice i istniejące H5P pozostają bez zmian.
+
 ## Źródła
 
 1. Tomasz z Akwinu. *Summa theologiae*, I, q. 1, a. 1, 8. [Tekst źródłowy w przekładzie angielskim](https://www.newadvent.org/summa/1001.htm).
@@ -248,6 +263,9 @@ W *Fides et ratio* 48–49 [12] Jan Paweł II opowiada się za współpracą wia
 11. OpenStax. [Introductory Statistics 2e, §3.4 Contingency Tables](https://openstax.org/books/introductory-statistics-2e/pages/3-4-contingency-tables), EN, odczyt 28.12.2026; odsyłacz do podstaw matematycznych, macierze własne.
 
 12. Jan Paweł II. [Fides et ratio, 48–49](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 1998; odczyt 30.12.2026. Parafraza i ćwiczenia autorskie.
+
+13. Jan Paweł II. [Fides et ratio, 31–32](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 1998.
+14. OpenStax. [Introduction to Philosophy, §7.5 Applied Epistemology](https://openstax.org/books/introduction-philosophy/pages/7-5-applied-epistemology), EN. Oba źródła odczytano 30.12.2026. Parafrazy i autorskie ćwiczenia.
 
 Status: treść do recenzji i wdrożenia; bez deklaracji istniejącej konfiguracji ani importu Moodle.
 
