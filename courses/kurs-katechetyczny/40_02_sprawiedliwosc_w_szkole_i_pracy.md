@@ -74,9 +74,26 @@ KKK 2434–2435 [3] przedstawia uczciwe wynagrodzenie jako moralny wymóg sprawi
 
 **Warsztat:** przygotuj neutralne objaśnienie dla fikcyjnego zespołu: co wiadomo, jaka zasada moralna ma zastosowanie, czego jeszcze brakuje i gdzie można uzyskać właściwą poradę. Nie ustalaj winy ani prawnego wyniku sprawy.
 
+## 7. Pracownia D. Dostęp do pracy i odpowiedzialność społeczna
+
+KKK 2430–2433 [4] omawia różnice interesów w życiu gospodarczym, potrzebę rozmowy respektującej prawa i obowiązki stron oraz odpowiedzialność osób kierujących przedsiębiorstwami za społeczne i środowiskowe następstwa działań. Podkreśla także niedopuszczalność niesprawiedliwej dyskryminacji w dostępie do pracy. W katechezie rozważamy moralny kierunek działania, nie wydajemy orzeczenia o tym, czy konkretna decyzja spełnia prawne przesłanki dyskryminacji. Uwzględniamy rzeczywiste wymagania stanowiska oraz godność osoby.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| SP19 | O udziału w zajęciach decyduje osobista sympatia prowadzącego. | Ustal przejrzyste i związane z celem kryteria. |
+| SP20 | Każdy warunek kwalifikacji nazwano niesprawiedliwością. | Odróżnij uzasadniony wymóg od dyskryminacji. |
+| SP21 | Rozmowa odbywa się bez osób, których dotyczy decyzja. | Uwzględnij ich możliwość wypowiedzi. |
+| SP22 | Odpowiedzialność społeczną utożsamiono z wyłącznie wynikiem finansowym. | Uwzględnij skutki społeczne i środowiskowe. |
+| SP23 | Brak odpowiedzi przedstawiono jako aprobatę. | Zachowaj status nierozstrzygnięty. |
+| SP24 | Uczestnika proszono o przedstawienie prawdziwego sporu w pracy. | Użyj fikcyjnego przypadku i chroń prywatność. |
+
+**Warsztat:** opracuj modelowy regulamin dostępu do szkolenia. Podaj dwa obiektywne kryteria, możliwość uzyskania wyjaśnienia i alternatywną drogę zgłoszenia trudności. Nie przesądzaj realnych sporów ani odpowiedzialności prawnej. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1807. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN, odczyt 30.12.2026.
 2. Sobór Watykański II. [Gaudium et spes, 29–30](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), EN, 1965, odczyt 30.12.2026. Parafrazy i autorskie ćwiczenia. Recenzja i Moodle otwarte.
 
 3. KKK 2434–2435. [Economic activity and social justice](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/iv_economic_activity_and_social_justice.html), EN, odczyt 30.12.2026. Parafraza autorska; recenzja teologiczna i prawna otwarta.
+
+4. KKK 2430–2433. [Economic activity and social justice](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/iv_economic_activity_and_social_justice.index.html), EN; [ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a7_sp.html), odczyt 30.12.2026. Parafraza autorska; recenzja prawna i teologiczna otwarta.
