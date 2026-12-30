@@ -146,6 +146,22 @@ W *Fratelli tutti* 241–242 [8] Franciszek odróżnia przebaczenie od godzenia 
 
 **Warsztat:** rozpisz fikcyjne ogłoszenie o zasadach bezpiecznej komunikacji na fakty, zakres odpowiedzialności, możliwość odmowy i dostęp do pomocy. Wskaż zdania wymuszające zgodę i zamień je na neutralne. Nie symulujemy krzywdzenia ani konfrontacji. Przy realnym bezpośrednim zagrożeniu należy wezwać 112. H5P pozostaje powiązany.
 
+## 12. Pracownia L. Pamięć a komunikat instytucjonalny
+
+W *Fratelli tutti* 246 [9] Franciszek odróżnia dobrowolne przebaczenie osoby od publicznej odpowiedzialności za sprawiedliwość. Pojednania nie da się ustanowić decyzją administracyjną ani narzucić osobie doznającej krzywdy. Nie należy żądać zapomnienia o wyrządzonej niesprawiedliwości. W praktycznym ćwiczeniu katechetycznym uczymy się redagować komunikat wspólnoty tak, aby nie wypowiadać się za pokrzywdzonych i nie ukrywać odpowiedzialności. Nie ustalamy winy w rzeczywistych sprawach, nie prowadzimy mediacji, nie wymagamy osobistych świadectw.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| BP43 | Wspólnota ogłasza, że wszyscy już przebaczyli. | Nie przypisuj innym decyzji sumienia. |
+| BP44 | Z dokumentacji usuwa się zgłoszenia, aby ogłosić nowy początek. | Nie utożsamiaj pamięci z zemstą; zachowaj prawidłowy obieg informacji. |
+| BP45 | Zgłoszenie naruszenia nazwano przeszkodą dla jedności. | Rozróżnij deklarowaną jedność i ochronę osoby. |
+| BP46 | Publiczny komunikat ujawnia prywatne szczegóły. | Chroń dane, nie zastępuj właściwego postępowania publiczną debatą. |
+| BP47 | Bliscy wypowiadają się w imieniu osoby bez jej decyzji. | Nie przypisuj zgody ani przebaczenia. |
+| BP48 | Udział w rozmowie został uczyniony warunkiem pomocy. | Zrezygnuj z przymusu; dostęp do ochrony ma pierwszeństwo. |
+
+**Warsztat:** opracuj zwięzłe fikcyjne ogłoszenie zawierające uznanie granic, informację o dostępnej pomocy i odpowiedzialność organizatora. Bez odgrywania krzywdy i bez oceny wiary. Przy rzeczywistym bezpośrednim zagrożeniu 112. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–139](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016.
@@ -161,3 +177,5 @@ W *Fratelli tutti* 241–242 [8] Franciszek odróżnia przebaczenie od godzenia 
 7. Franciszek. [Amoris laetitia 241–242](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=75), PL, 2016, odczyt 30.12.2026. Parafraza autorska; recenzja pastoralna i prawna otwarta.
 
 8. Franciszek. [Fratelli tutti, 241–242](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=64), PL, 2020, odczyt 30.12.2026. Parafraza autorska; recenzja pastoralna otwarta.
+
+9. Franciszek. [Fratelli tutti, 246, PDF s. 65–66](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=65), PL, 2020, odczyt 30.12.2026. Parafraza autorska; recenzja pastoralna otwarta.
