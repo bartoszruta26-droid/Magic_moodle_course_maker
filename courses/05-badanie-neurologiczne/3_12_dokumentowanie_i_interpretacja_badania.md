@@ -1421,6 +1421,21 @@ W fikcyjnych dokumentach dotyczących nerwów czaszkowych szczególne znaczenie 
 
 Punktacja: po 1 pkt za rozpoznanie rozbieżności lub statusu i 1 za uzasadnienie granicy wniosku, maksymalnie 12. Nie oceniamy kompetencji klinicznych. Źródła [7], [14] i [20] odczytano 27.12.2026, odsyłacze bez reprodukcji materiału zewnętrznego.
 
+## 30. Warsztat: ponowne użycie tekstu a aktualność obserwacji
+
+Przegląd systematyczny dotyczący ponownego używania tekstu w elektronicznej dokumentacji [21] obejmował 51 publikacji; zespół uwzględnił też 12 zgłoszeń zdarzeń związanych z bezpieczeństwem oraz opinie ekspertów. Autorzy zwrócili uwagę na ryzyko utrwalania nieprawidłowości i potrzebę rozpoznawania skopiowanych zapisów oraz ich pochodzenia. Liczba publikacji nie jest liczbą pacjentów, a zgłoszenia zdarzeń nie stanowią mianownika pozwalającego wyznaczyć częstość błędów. W dokumentacji badania neurologicznego wpis dotyczący strony, czasu lub zakresu obserwacji wymaga szczególnego rozróżnienia między zachowanym zapisem historycznym i nowym potwierdzeniem. Nie wolno przedstawiać odtworzonego tekstu jako nowego badania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SD7 | Wpis z poniedziałku skopiowano do wtorkowej karty bez oznaczenia. | Rozdziel datę źródła i datę nowego zapisu. |
+| SD8 | Zgodna treść dwóch kart oznacza rzekomo dwa badania. | Sprawdź pochodzenie; identyczność tekstu nie potwierdza dwóch pomiarów. |
+| SD9 | 51 publikacji opisano jako 51 przypadków klinicznych. | Zachowaj jednostkę analizy. |
+| SD10 | W szablonie pozostała niepotwierdzona stronność. | Nie zastępuj nieznanej strony domysłem. |
+| SD11 | Wygenerowany tekst uzyskał status sprawdzonego bez recenzji. | Odróżnij przygotowanie od weryfikacji. |
+| SD12 | W realnym zagrożeniu oczekuje się na edycję formularza. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w fikcyjnych 18 wpisach sześć posiada oznaczenie źródła i daty, pięć wyłącznie źródło, cztery tylko datę, trzy żadnego. Oba pola uzupełniono w 33,3% wpisów. Nie jest to miara błędów klinicznych. Studenci opisują ograniczenie i proponują ślad sprostowania bez ingerencji w rzeczywistą dokumentację. H5P pozostaje powiązany.
+
 ## Bibliografia i źródła
 
 ### A. Podręczniki i opracowania neurologiczne
@@ -1451,6 +1466,8 @@ Punktacja: po 1 pkt za rozpoznanie rozbieżności lub statusu i 1 za uzasadnieni
 18. National Institutes of Health. **NIH Stroke Scale – materiały szkoleniowe i informacje o ocenie udaru.** https://www.ninds.nih.gov/health-information/disorders/stroke
 19. Glasgow Coma Scale. **Official GCS resources and assessment guidance.** https://www.glasgowcomascale.org/
 20. Agency for Healthcare Research and Quality. [Tool: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN, odczyt 27.12.2026.
+
+21. Safe Practices for Copy and Paste in the EHR. Systematic Review, Recommendations, and Novel Model for Health IT Collaboration. [PMID 28074211](https://pubmed.ncbi.nlm.nih.gov/28074211/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 ### D. Uwagi dotyczące korzystania ze źródeł
 
