@@ -51,10 +51,36 @@ flowchart TD
 
 [H5P — English practice](07_02_01_cztery_pola_opisu_wyposazenia.h5p): cztery klikalne pola, wybór etapów infografiki, animacja GIF 3,2 s i trzy pytania z objaśnieniami. Alternatywa tekstowa: tabela słów i karty EQ1–EQ6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
+## 4. Pracownia słownictwa — tekstylia i status obiegu
+
+W anglojęzycznych materiałach CDC [3] tekstylia w placówkach ochrony zdrowia opisywane są m.in. według ich stanu i etapu obiegu. *Linen* w tym kontekście może oznaczać zestaw tekstyliów, niezależnie od tego, czy wykonano je z lnu [4]. Uczymy się rozumieć oznaczenia, nie opracowujemy procedur prania, dezynfekcji ani użytkowania konkretnego wyposażenia.
+
+| English | Polski | Przykład użycia |
+|---|---|---|
+| clean linen | czyste tekstylia | The clean linen is in the cupboard. |
+| used towel | używany ręcznik | This towel has already been used. |
+| soiled linen | zabrudzone tekstylia | The soiled linen has been labelled. |
+| designated container | wyznaczony pojemnik | Where is the designated container? |
+| processing status unknown | nieznany status obiegu | The processing status is unknown. |
+| replacement required | wymagana wymiana | Replacement is required. |
+
+**Dialog:**  
+A: Are these sheets clean?  
+B: I cannot confirm their processing status.  
+A: Who can check the record?  
+B: The responsible person can check it.
+
+**Karty:** EQ7: *used* nie oznacza *sterile*; EQ8: *clean* i *unused* nie są identyczne; EQ9: *linen* nie musi oznaczać materiału lnianego; EQ10: brak potwierdzenia nie oznacza pozytywnego wyniku; EQ11: wymóg wymiany nie jest potwierdzeniem jej wykonania; EQ12: nazwa pojemnika nie zastępuje instrukcji stanowiskowej.
+
+**Warsztat:** opracuj trzy fikcyjne etykiety, przetłumacz je w obu kierunkach, następnie zaznacz informacje wymagające weryfikacji. Nie przygotowuj rzeczywistych tekstyliów ani nie używaj środków chemicznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. HSE. [Provision and Use of Work Equipment Regulations 1998 — overview](https://www.hse.gov.uk/work-equipment-machinery/puwer-overview.htm). EN, odczyt 30.12.2026.
 2. HSE. [Training and competence](https://www.hse.gov.uk/work-equipment-machinery/training-competence.htm). EN, odczyt 30.12.2026.
+
+3. CDC. [Textiles and Laundry, II.K](https://www.cdc.gov/infection-control/hcp/isolation-precautions/prevention.html). EN, odczyt 30.12.2026. Terminologia kontekstowa, nie polska procedura BHP.
+4. Cambridge Dictionary. [Linen, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/linen), odczyt 30.12.2026. Odsyłacz; przykłady własne.
 
 Dialog, tabela i ćwiczenia autorskie; recenzja językowa i BHP pozostają otwarte. Wersja usuwa nieadekwatny ogólny szablon procedury klinicznej.
 
