@@ -229,6 +229,21 @@ Wersja tekstowa: wybierz obraz światła, przykład sporu o przesłankę i jeden
 
 Alternatywa tekstowa: wybierz dwa przykłady, zapisz przesłanki, wniosek i proponowaną korektę. Objaśnij ograniczenie zmiany. Ocenie podlega rozumowanie, nie przekonanie uczestnika. Zachowano klucze i pozostałe zasoby pakietu; pilotaż renderowania otwarty.
 
+## Krok 16. Pracownia: trzy sposoby uzasadniania i granice wniosku
+
+Rozróżniamy konieczność logiczną, uogólnienie na podstawie przypadków oraz propozycję wyjaśnienia obserwowanych faktów. Uczestnik powinien potrafić nazwać rodzaj rozumowania, zanim oceni siłę jego wniosku. Materiał do samodzielnego pogłębienia pojęć: [OpenStax 5.4](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences) [8]. Własne przykłady przygotowujemy bez kopiowania podręcznika.
+
+| Karta | Argument do analizy | Odpowiedź wzorcowa |
+|---|---|---|
+| R7 | Każdy element fikcyjnej klasy C jest oznaczony. Element X należy do C. | X jest oznaczony, jeśli przesłanki są prawdziwe; to wnioskowanie dedukcyjne. |
+| R8 | W 19 modelowych dyskusjach zgłaszano potrzebę definicji, więc w kolejnej zapewne również. | To prognoza indukcyjna, nie konieczność. |
+| R9 | Tłumaczenie ma dwie niespójne definicje; możliwe, że połączono dwie wersje tekstu. | To hipoteza wyjaśniająca; wymaga kontroli wersji. |
+| R10 | Wspólny wniosek dwóch argumentów oznacza identyczność ich przesłanek. | Nie; porównaj przesłanki niezależnie. |
+| R11 | Hipoteza wyjaśnia jeden przykład, więc wyklucza wszystkie inne hipotezy. | Sprawdź konkurencyjne wyjaśnienia. |
+| R12 | Prawdopodobną prognozę użyto jako przesłankę pewnego twierdzenia. | Oznacz granicę niepewności. |
+
+**Warsztat:** przygotuj trzy odrębne argumenty dotyczące fikcyjnej biblioteki: poprawną implikację, ostrożne uogólnienie i hipotezę o pochodzeniu dwóch wersji katalogu. Zaznacz, jakiego dodatkowego materiału potrzebujesz do oceny każdego z nich. Następnie rozwiąż zadanie o formie argumentu w istniejącym H5P. Oceniana jest poprawność rozumowania, nie zgodność religijna.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa Theologiae I, q. 1, a. 8. https://www.newadvent.org/summa/1001.htm
@@ -244,3 +259,5 @@ Alternatywa tekstowa: wybierz dwa przykłady, zapisz przesłanki, wniosek i prop
 6. Arystoteles. [Analityki pierwsze, księga II](https://classics.mit.edu/Aristotle/prior.2.ii.html), EN, MIT Internet Classics Archive, dostęp 26.12.2026. Źródła [3–5] ponownie zweryfikowano 26.12.2026.
 
 7. OpenStax. [Introduction to Philosophy, 5.5 Informal Fallacies](https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies), EN, odczyt 28.12.2026.
+
+8. OpenStax. [Introduction to Philosophy, 5.4 Types of Inferences](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences), EN, odczyt 30.12.2026. Odsyłacz do źródła; bez reprodukcji tekstu, ilustracji ani ćwiczeń.
