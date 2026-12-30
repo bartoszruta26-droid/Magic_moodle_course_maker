@@ -1,0 +1,11 @@
+flowchart TD
+ A{"Nagły obrzęk języka lub gardła?"} -->|Tak| B["112 lub 999"]
+ A -->|Nie| C{"Gorączka, bolesna osutka i nadżerki wielu śluzówek?"}
+ C -->|Tak| D["Natychmiastowa pomoc szpitalna"]
+ C -->|Nie| E["Ustal miejsce, dynamikę i pełne gojenie"]
+ E --> G{"Stwardnienie, wzrost lub podejrzana plama czerwono-biała?"}
+ G -->|Tak| H["Pilna ocena specjalistyczna"]
+ G -->|Nie| I{"Niewyjaśnione owrzodzenie ponad 3 tygodnie?"}
+ I -->|Tak| H
+ I -->|Nie| J["Ocena przyczyny i ustalona kontrola"]
+ J -->|Progresja| H

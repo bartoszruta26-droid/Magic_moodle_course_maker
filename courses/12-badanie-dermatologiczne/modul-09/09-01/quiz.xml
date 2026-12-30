@@ -1,0 +1,170 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>9.1 / 1</text>
+    </name>
+    <questiontext>
+      <text>W trakcie rozmowy narasta obrzęk języka i zmienia się głos. Co robisz najpierw?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Drożność dróg oddechowych ma pierwszeństwo.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Przerywam badanie i wzywam 112 lub 999.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Mierzę obrzęk.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Proszę o wypicie wody.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.1 / 2</text>
+    </name>
+    <questiontext>
+      <text>Jak udokumentować zmianę wargi?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Stały punkt odniesienia pozwala powtórzyć obserwację.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Strona, powierzchnia, odległość od kąta ust i dwa wymiary w mm.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyłącznie kolor.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyłącznie przypuszczalna przyczyna.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.1 / 3</text>
+    </name>
+    <questiontext>
+      <text>Boczny brzeg języka przesłonięty. Jaki wpis jest rzetelny?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Niewidoczna okolica pozostaje niezbadana.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Obszaru nie oceniono, podano przyczynę i plan uzupełnienia.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Brak zmian.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Palpacja prawidłowa.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.1 / 4</text>
+    </name>
+    <questiontext>
+      <text>Niewyjaśnione owrzodzenie tego samego miejsca trwa cztery tygodnie. Co zalecisz?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>NICE NG12 wskazuje czas ponad trzech tygodni. Nie trzeba czekać przy cechach alarmowych.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Pilną diagnostykę w kierunku nowotworu.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Kolejny miesiąc obserwacji.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wykluczenie raka z powodu braku bólu.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.1 / 5</text>
+    </name>
+    <questiontext>
+      <text>Co odróżnia owrzodzenie od nadżerki?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Decyduje głębokość. Sam nalot jej nie wyznacza.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Ubytek sięga tkanki łącznej pod nabłonkiem.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zawsze jest bezbolesne.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Musi mieć żółty kolor.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.1 / 6</text>
+    </name>
+    <questiontext>
+      <text>Po nowym leku pojawiły się gorączka, nadżerki ust, ból oczu i rozległa bolesna osutka. Jaki plan?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Podejrzewaj ciężką reakcję śluzówkowo-skórną.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Natychmiastowa pomoc szpitalna.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Planowa kontrola stomatologiczna.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Oczekiwanie na pęcherze.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>9.1 / 7</text>
+    </name>
+    <questiontext>
+      <text>Co pozwala odróżnić nawrót od niegojącej się zmiany?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Zmniejszenie bólu nie dowodzi odtworzenia nabłonka.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Pytanie o pełne wygojenie między epizodami i położenie zmian.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Sam wiek.</text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Nasilenie pieczenia dziś.</text>
+    </answer>
+  </question>
+</quiz>
