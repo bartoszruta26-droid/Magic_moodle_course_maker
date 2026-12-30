@@ -146,7 +146,7 @@ EU-OSHA opisuje OiRA jako narzędzie wspierające małe organizacje w porządkow
 
 W modelowym rejestrze 12 zadań dziewięć ma przypisaną rolę, osiem termin, sześć oba. Oba: 50%; tylko rola: trzy; tylko termin: dwie; żadne: jedna. Zaproponuj metrykę potwierdzenia wykonania, bez ingerencji w realne dokumenty. H5P pozostaje powiązany.
 
-## Pracownia G. Czy instrukcja jest aktualna i dostępna?
+## 11. Pracownia I. Czy instrukcja jest aktualna i dostępna?
 
 W tekście jednolitym rozporządzenia o ogólnych przepisach BHP § 41 ust. 1–2 [10] określa obowiązek zapewnienia pracownikom dostępu do aktualnych instrukcji oraz podstawowe elementy ich treści. Wskazuje na zrozumiałość informacji, opis przygotowania, wykonywania i zakończenia pracy, a także sytuacji awaryjnych. W przypadku substancji niebezpiecznych istotne jest uwzględnienie danych z kart charakterystyki. Państwowa Inspekcja Pracy omawia te wymagania w kontekście urządzeń [11]. Uczymy się kontroli kompletności fikcyjnych dokumentów, nie tworzymy instrukcji obsługi urządzenia ani oceny prawnej zakładu.
 
@@ -160,6 +160,22 @@ W tekście jednolitym rozporządzenia o ogólnych przepisach BHP § 41 ust. 1–
 | BHP42 | Autor uznał szablon szkoleniowy za gotową instrukcję zakładu. | Wymagana weryfikacja rzeczywistych warunków przez właściwą rolę. |
 
 **Ćwiczenie:** sporządź abstrakcyjną tabelę kontroli wersji: tytuł, zakres, data, status i osoba odpowiedzialna za aktualizację. Oceniaj kompletność i dostępność, nie obsługę urządzenia. H5P pozostaje powiązany.
+
+
+## 12. Pracownia J. Kontrola, ustalenie i potwierdzony rezultat
+
+W § 40 rozporządzenia o ogólnych przepisach BHP [12] wskazano obowiązek systematycznej kontroli bezpieczeństwa pracy oraz ustalenia sposobu ewidencjonowania i usuwania nieprawidłowości. W przypadku bezpośredniego zagrożenia osoba kierująca pracownikami ma niezwłocznie wstrzymać prace i podjąć działania usuwające zagrożenie. W § 42 przewidziano ocenę bezpieczeństwa poprzedzającą określone zmiany techniczne lub organizacyjne. Dokument szkoleniowy nie jest decyzją dopuszczającą do użytkowania stanowiska. Zadanie dotyczy rozumienia obiegu informacji, nie kontroli rzeczywistych instalacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BHP43 | Kontrola jednego elementu została opisana jako kontrola całego stanowiska. | Zachowaj rzeczywisty zakres. |
+| BHP44 | Zaplanowaną kontrolę wpisano jako wykonaną. | Rozdziel plan i realizację. |
+| BHP45 | Wystąpiła niezgodność, lecz nie wskazano dalszej odpowiedzialności. | Oznacz brak ustalenia odpowiedzialnej roli. |
+| BHP46 | Bezpośrednie zagrożenie ma czekać na sporządzenie protokołu. | Pierwszeństwo ma wstrzymanie narażenia i właściwa pomoc. |
+| BHP47 | Plan zmiany pomieszczenia ma zastąpić ocenę bezpieczeństwa. | Rozdziel projekt i ocenę. |
+| BHP48 | Sam wpis o korekcie nazwano dowodem bezpiecznego stanu. | Potrzebne jest potwierdzenie przez właściwą rolę. |
+
+**Warsztat:** rozpisz 10 fikcyjnych ustaleń na trzy rozłączne statusy: trzy zamknięte z potwierdzeniem, cztery w toku, trzy oczekujące na ocenę. Zamkniętych jest 30%, lecz to nie miara braku zagrożeń. Określ dowód wymagany przed zmianą statusu. H5P pozostaje powiązany.
 
 
 ## Źródła
@@ -180,6 +196,8 @@ W tekście jednolitym rozporządzenia o ogólnych przepisach BHP § 41 ust. 1–
 
 10. ELI. [Ogólne przepisy BHP, § 41](https://eli.gov.pl/api/acts/DU/2003/1650/text.html) oraz [karta aktu z nowelizacjami](https://eli.gov.pl/eli/DU/1997/844/ogl), PL, odczyt 30.12.2026. Do sprawdzenia aktualnej wersji przed praktycznym użyciem.
 11. PIP. [Maszyny i inne urządzenia techniczne](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/maszyny-i-inne-urzadzenia-techniczne), PL, odczyt 30.12.2026.
+
+12. ELI. [Ogólne przepisy BHP, § 40 i § 42](https://eli.gov.pl/api/acts/DU/2003/1650/text.html), PL, odczyt 30.12.2026; [karta aktu](https://eli.gov.pl/eli/DU/1997/844/ogl). Przed praktycznym użyciem sprawdzić pełny aktualny stan prawny.
 
 Odczyt 30.12.2026. Zastąpiono ogólny szablon zabiegowy treścią adekwatną do dokumentacji BHP; poprzednia wersja w historii Git. Recenzja prawna i BHP, Moodle otwarte.
 
