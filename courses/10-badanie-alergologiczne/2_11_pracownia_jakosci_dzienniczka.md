@@ -197,6 +197,22 @@ Następnie na dwóch kartach metryki zachowaj cel, definicję okresu, wersję da
 
 **Kryteria oceny:** poprawne mianowniki, odrębne oznaczenia planu i faktycznych danych, zachowana chronologia oraz brak nieuprawnionego wniosku klinicznego. H5P pozostaje powiązany.
 
+## Pracownia walidacji definicji sezonu w określonym regionie
+
+Karatzas i wsp. [13] zestawili dane z czterech stanowisk monitorowania pyłków w Berlinie i Brandenburgii w latach 2014–2016 z zapisami dzienniczkowymi dotyczącymi objawów i stosowania leków. Autorzy stwierdzili związek między okresami zdefiniowanymi według kryteriów EAACI a obciążeniem objawami zgłaszanymi dla brzozy i traw. To ocena przydatności definicji sezonu w określonym kontekście, nie dowód przyczyny objawu u konkretnej osoby. Nie należy traktować czterech stanowisk jako czterech niezależnych populacji klinicznych ani wyznaczać indywidualnych zaleceń na podstawie samego kalendarza.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| JD1 | Cztery stanowiska nazwano czterema pacjentami. | Rozdziel jednostki. |
+| JD2 | Trzy lata badania utożsamiono z aktualnym sezonem. | Zachowaj okres danych. |
+| JD3 | Dziennik i stację uznano za tę samą właściwość. | Oddziel relację i pomiar środowiskowy. |
+| JD4 | Korelację nazwano indywidualnym rozpoznaniem alergii. | Ogranicz wniosek do zakresu analizy. |
+| JD5 | Dane regionalne przeniesiono na wszystkie miejsca. | Sprawdź reprezentatywność. |
+| JD6 | Brak wpisu oznaczono jako brak objawów. | Zachowaj niewiadomą. |
+
+**Ćwiczenie:** w 12 modelowych obserwacjach osiem ma oznaczenie stacji, 10 datę i siedem oba. Oba: 58,3%; tylko stacja: jedna; tylko data: trzy; żadne: jedna. Przygotuj notatkę o kompletności, nie szacując narażenia osoby. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Quality of patient-reported outcome data captured using paper and interactive voice response diaries in an allergic rhinitis study: is electronic data capture really better? [PMID 15049397](https://pubmed.ncbi.nlm.nih.gov/15049397/), EN, odsyłacz do abstraktu, odczyt 30.12.2026.
@@ -220,5 +236,7 @@ Następnie na dwóch kartach metryki zachowaj cel, definicję okresu, wersję da
 
 11. Pfaar O, Bastl K, Berger U i wsp. Defining pollen exposure times for clinical trials of allergen immunotherapy for pollen-induced rhinoconjunctivitis — an EAACI position paper. Allergy. 2017;72(5):713–722. [PMID 27874202](https://pubmed.ncbi.nlm.nih.gov/27874202/), DOI 10.1111/all.13092. EN, abstrakt odczytano 30.12.2026.
 12. Defining Pollen Seasons: Background and Recommendations. [PMID 30374908](https://pubmed.ncbi.nlm.nih.gov/30374908/) · [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC6209030/). EN, abstrakt i dyskusja odczytane 30.12.2026. Parafrazy i autorskie ćwiczenie bez progów klinicznych.
+
+13. Karatzas K, Katsifarakis N, Riga M i wsp. New European Academy of Allergy and Clinical Immunology definition on pollen season mirrors symptom load for grass and birch pollen-induced allergic rhinitis. Allergy. 2018;73(9):1851–1859. [PMID 29791010](https://pubmed.ncbi.nlm.nih.gov/29791010/), DOI 10.1111/all.13487. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Niezależna recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów. Rozdział główny pozostaje nienaruszony.
