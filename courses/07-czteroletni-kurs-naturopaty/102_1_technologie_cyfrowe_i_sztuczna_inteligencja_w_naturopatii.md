@@ -143,6 +143,23 @@ W zaleceniach WHO dotyczących modeli wielomodalnych [1] oraz komunikacie z 18 s
 
 W dwóch fikcyjnych grupach testów A i B poprawność wynosi 90/100 i 6/10. Łącznie 96/110≈87,3%, lecz różnica udziałów to 30 punktów procentowych. Niewielka liczebność B wymaga ostrożności; wynik nie pozwala wnioskować o rzeczywistych grupach osób. Uzupełnij metrykę źródła, ograniczeń, rodzaju niepowodzenia i odpowiedzialności za jego przegląd. Nie uruchamiamy modelu z danymi medycznymi ani nie wydajemy decyzji dotyczących opieki.
 
+### Stacja H. Gotowość instytucjonalna a rzeczywista sprawność narzędzia
+
+Raport WHO/Europe z 19 listopada 2025 r. [9], oparty na ankiecie z lat 2024–2025 i informacjach z 50 państw członkowskich, omawia m.in. strategię, ramy zarządzania, gotowość kadry, nadzór nad danymi i upowszechnienie zastosowań AI. Jest to ocena kontekstu systemowego; nie zastępuje testu konkretnego produktu ani nie upoważnia do korzystania z niego w indywidualnej opiece. W pracowni rozdzielamy cztery niezależne warstwy gotowości: organizację pracy, udokumentowaną odpowiedzialność, kompetencje użytkowników oraz sprawdzoną jakość konkretnej funkcji.
+
+Przygotuj dla fikcyjnej szkoły matrycę gotowości do użycia narzędzia pomagającego redagować materiały dydaktyczne. Wpisz przy każdej warstwie dowód, status i brak do uzupełnienia. Nie podawaj nazw ani danych podmiotów rzeczywistych.
+
+| Karta | Dowód w scenariuszu | Wniosek |
+|---|---|---|
+| AI25 | Istnieje strategia, lecz nie wybrano funkcji do oceny. | Strategia nie jest wynikiem walidacji. |
+| AI26 | Zidentyfikowano recenzenta, ale nie przekazano mu materiału. | Odpowiedzialność przypisana, kontrola nadal otwarta. |
+| AI27 | Użytkownicy znają interfejs, lecz nie rozpoznają błędnych cytowań. | Potrzebują ćwiczeń w ocenie źródeł. |
+| AI28 | Narzędzie działa poprawnie w sztucznym teście, ale brak zasad postępowania po błędzie. | Gotowość organizacyjna niepotwierdzona. |
+| AI29 | Raport krajowy uznano za certyfikat danego programu. | Oddziel ocenę systemu od oceny produktu. |
+| AI30 | Materiał edukacyjny opisano jako poradę dla konkretnej osoby. | Wstrzymaj zmianę przeznaczenia i zapisz ograniczenia. |
+
+Porównaj dwie fikcyjne szkoły: pierwsza potwierdziła 3 z 4 warstw, druga 2 z 4. Wskaźniki 75% i 50% opisują kompletność sprawdzeń, nie prawdopodobieństwo bezpieczeństwa. Wypisz brakujące dowody bez przyznawania automatycznej zgody na wdrożenie. Zachowaj istniejący H5P jako uzupełnienie tekstu. 
+
 ## Bibliografia
 
 1. WHO. Ethics and governance of artificial intelligence for health: Guidance on large multi-modal models. ISBN 9789240084759. https://www.who.int/publications/i/item/9789240084759
@@ -156,5 +173,7 @@ W dwóch fikcyjnych grupach testów A i B poprawność wynosi 90/100 i 6/10. Ł�
 7. NIST. [Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=35), NIST AI 600-1, 2024, §2.8 i MS-2.5-003, EN, doi:10.6028/NIST.AI.600-1. Odczyt 29.12.2026; odsyłacz, nie reprodukcja tabel.
 
 8. WHO. [WHO releases AI ethics and governance guidance for large multi-modal models](https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models), 18.01.2024, EN, odczyt 30.12.2026. Odsyłacz do komunikatu; ćwiczenie autorskie.
+
+9. WHO Regional Office for Europe. [Artificial intelligence is reshaping health systems: state of readiness across the WHO European Region](https://www.who.int/europe/publications/i/item/WHO-EURO-2025-12707-52481-81028). 19.11.2025, EN, odczyt 30.12.2026. Odsyłacz do raportu, ćwiczenie autorskie.
 
 Status: praktyczny szkic do recenzji, aktualnej oceny prawnej i próbnego importu Moodle. Nie testowano na danych pacjentów i nie wdrażano oprogramowania.
