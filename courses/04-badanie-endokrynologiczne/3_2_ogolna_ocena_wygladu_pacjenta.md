@@ -1156,6 +1156,21 @@ Zadanie: opracuj neutralne zdanie dla OW1, OW4 i OW6, w którym wskazujesz fakt,
 
 [H5P — cztery pola opisu wyglądu](h5p/03_02_cztery_pola_opisu_wygladu.h5p): autorska klikana infografika, cztery wybierane etapy pojęciowe, animacja GIF cztery klatki/3,2 s bez zapętlenia oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela OW1–6. Pakiet content-only, wymaga bibliotek z manifestu; próba importu, obsługi klawiaturą i odtwarzania Moodle pozostaje otwarta. Źródła sprawdzono 27.12.2026, bez powielania grafiki. Niezależna recenzja kliniczna otwarta.
 
+### 26.2. Pracownia porównania metod antropometrycznych
+
+Duńska kohorta obejmująca 39 514 dorosłych uczestników [16] służyła porównaniu antropometrii zgłaszanej i mierzonej oraz ich powiązań z markerami kardiometabolicznymi. W średnich różnicach samoopis względem pomiaru wynosił +1,07 cm dla wzrostu, −0,32 kg dla masy, −0,42 kg/m² dla BMI i −0,2 cm dla obwodu talii. Każda cecha ma inny wymiar i wymaga zachowania jednostki. Średnia różnica nie opisuje błędu każdego rekordu i nie powinna służyć do automatycznego korygowania wartości podanych przez konkretną osobę. Nie oceniamy wiarygodności osób na podstawie ich wyglądu ani nie wyznaczamy masy docelowej.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OW7 | +1,07 cm przypisano każdej osobie w kohorcie. | To różnica średnia, nie wartość indywidualna. |
+| OW8 | Cztery średnie różnice zsumowano do jednego błędu. | Jednostki i właściwości są różne. |
+| OW9 | Wartość zgłoszoną automatycznie skorygowano o średnią. | Nie zastępuj rzeczywistej informacji oszacowaniem grupowym. |
+| OW10 | Dwa pomiary w różnych dniach nazwano porównaniem metod w tej samej chwili. | Zachowaj czas i kontekst. |
+| OW11 | Rozbieżność nazwana dowodem świadomego fałszu. | Nie przypisuj intencji bez podstawy. |
+| OW12 | Odmowę pomiaru zastąpiono oszacowaniem z wyglądu. | Uszanuj decyzję, zaznacz brak. |
+
+**Ćwiczenie:** dla dwóch abstrakcyjnych par różnice wynoszą −1 i +1 jednostkę tego samego wymiaru. Średnia wynosi zero, średnia wartość bezwzględna różnicy jeden. Nie podstawiamy danych osobowych ani nie oceniamy ciała uczestników. Wyjaśnij różnicę między średnim przesunięciem a rozbieżnością poszczególnych zapisów. H5P pozostaje powiązany.
+
 ## 27. Bibliografia i źródła
 
 1. World Health Organization. **Obesity and overweight.** Fact sheet. Geneva: WHO; 7 October 2026. Dostęp: https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight
@@ -1173,6 +1188,8 @@ Zadanie: opracuj neutralne zdanie dla OW1, OW4 i OW6, w którym wskazujesz fakt,
 13. World Health Organization. **Waist circumference and waist-hip ratio: report of a WHO expert consultation.** Geneva: WHO; 2008. Dostęp: https://www.who.int/publications/i/item/9789241501491
 14. National Health and Nutrition Examination Survey. **Anthropometry Procedures Manual.** Centers for Disease Control and Prevention. Dokumentacja technik pomiarowych i standaryzacji antropometrii. Dostęp: https://www.cdc.gov/nchs/nhanes/
 15. Endocrine Society. **Acromegaly. Endocrine Library.** Dostęp: https://www.endocrine.org/patient-engagement/endocrine-library/acromegaly
+
+16. Self-reported and measured anthropometric variables in association with cardiometabolic markers: A Danish cohort study. [PMID 37498855](https://pubmed.ncbi.nlm.nih.gov/37498855/), DOI 10.1371/journal.pone.0279795. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
 
 ---
 
