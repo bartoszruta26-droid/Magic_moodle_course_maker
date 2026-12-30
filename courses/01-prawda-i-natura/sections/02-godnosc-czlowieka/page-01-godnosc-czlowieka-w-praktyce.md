@@ -206,6 +206,21 @@ W fikcyjnym zestawie ośmiu kontroli wykonano pięć, cztery przeszły. Zasięg:
 
 **Kontrola pliku (29.12.2026):** odczytano pakiet i zasób `content/images/etapy.gif` (GIF89a, 132 666 bajtów). Cztery bloki sterowania klatkami wskazują po 800 ms, razem 3,2 s; nie znaleziono identyfikatora pętli NETSCAPE2.0. Nie jest to kontrola działania animacji po imporcie ani zgodności WCAG. Każdy punkt tabeli ma status „test Moodle do wykonania”. W modelowym raporcie nie wolno zamienić statycznej kontroli pliku na pozytywny wynik testu uczestnika. H5P, klucz i konfigurację zachowano.
 
+## Pracownia — godność osoby a równoważne formy udziału w edukacji
+
+Artykuł 24 Konwencji o prawach osób niepełnosprawnych [6] przedstawia prawo do edukacji w powiązaniu z równymi szansami, włączeniem społecznym, odpowiednimi dostosowaniami oraz rozwojem możliwości osoby. W projektowaniu zajęć należy rozdzielić cel dydaktyczny od konkretnego środka jego osiągnięcia. Zdolność do odczytania animacji, użycia myszy lub głośnego wystąpienia nie musi być przedmiotem oceniania, gdy ćwiczenie dotyczy rozumienia pojęcia godności. Równoważna wersja tekstowa powinna umożliwiać osiągnięcie tego samego celu, nie automatycznie podawać rozwiązanie ani obniżać wymagań merytorycznych. Konkretne obowiązki organizatora wymagają uwzględnienia właściwych polskich przepisów.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| GE1 | Jedyny materiał dydaktyczny jest animacją bez opisu. | Dodaj równoważny opis tekstowy. |
+| GE2 | Zadanie wymaga myszy, choć nie ocenia umiejętności jej obsługi. | Zaplanuj alternatywną formę udziału. |
+| GE3 | Uczestnika oceniono za samą potrzebę dostosowania. | Oceniaj osiągnięcie celu merytorycznego. |
+| GE4 | Wersja alternatywna ujawnia wszystkie odpowiedzi. | Zapewnij równoważny poziom zadania. |
+| GE5 | Dostępność uznano za potwierdzoną na podstawie samego pliku. | Odróżnij przygotowanie i test działania. |
+| GE6 | Wymaga się publicznego ujawnienia przyczyny dostosowania. | Chroń prywatność. |
+
+**Warsztat:** opracuj dwie formy fikcyjnej aktywności, jedną graficzną i jedną tekstową. Porównaj cel, zakres informacji, możliwą odpowiedź oraz sposób sprawdzenia. H5P pozostaje powiązany; nie zmieniamy konfiguracji ani ocen.
+
 ## Bibliografia i zakres wykorzystania źródeł
 
 1. Dykasteria Nauki Wiary. Deklaracja *Dignitas infinita* o godności człowieka. 2 kwietnia 2024; zwłaszcza nr 7–8. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
@@ -214,5 +229,7 @@ W fikcyjnym zestawie ośmiu kontroli wykonano pięć, cztery przeszły. Zasięg:
 
 4. ONZ. Convention on the Rights of Persons with Disabilities, art. 9, dostępność. [Oficjalny tekst EN](https://www.un.org/disabilities/documents/convention/convention_accessible_pdf.pdf#page=8).
 5. ONZ. Convention on the Rights of Persons with Disabilities, art. 21, komunikacja i informacja. [Oficjalny tekst EN](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-21-freedom-of-expression-and-opinion-and-access-to-information.html).
+
+6. ONZ. Convention on the Rights of Persons with Disabilities, art. 24. [Tekst EN, s. 14–15](https://www.un.org/disabilities/documents/convention/convention_accessible_pdf.pdf#page=14). Odczyt 30.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 Źródła 1–3 sprawdzono 23 grudnia 2026 r., źródła 1, 4–5 ponownie lub po raz pierwszy 26 grudnia 2026 r. Odsyłacze prowadzą do tekstów urzędowych; nie pobierano materiałów zewnętrznych. Przykłady, schemat, rubryka i karta pracy są autorskim opracowaniem dydaktycznym, a nie fragmentem dokumentów kościelnych. Materiał wymaga niezależnego przeglądu merytorycznego i sprawdzenia wyświetlania przy imporcie do Moodle przed publikacją.
