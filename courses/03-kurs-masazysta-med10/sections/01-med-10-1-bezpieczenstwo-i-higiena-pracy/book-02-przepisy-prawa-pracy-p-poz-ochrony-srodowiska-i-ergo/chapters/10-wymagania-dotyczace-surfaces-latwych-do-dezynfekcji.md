@@ -155,6 +155,23 @@ Fattorini i wsp. ocenili 218 powierzchni łazienek w szpitalu z użyciem wskaźn
 
 **Stanowisko dokumentacyjne.** Porównaj dwie fikcyjne tabele: w pierwszej 18 z 20 wierszy ma status wykonania czynności, w drugiej 12 z 20 ma odrębny wynik oceny; nie podano identyfikatorów łączących wiersze. Nie można obliczyć rzeczywistej zgodności obu zbiorów, tylko ich osobne udziały 90% i 60%. Wspólnie zaprojektuj metrykę identyfikacji powierzchni, rodzaju informacji i osoby odpowiedzialnej. Nie definiuj parametrów dezynfekcji ani nie dopuszczaj rzeczywistego stanowiska do pracy na podstawie ćwiczenia. Do recenzji BHP i sanitarnej.
 
+### Stacja O. Różne klasyfikacje tych samych powierzchni
+
+Boyce i wsp. [9] przeanalizowali 500 powierzchni w 100 pomieszczeniach szpitalnych w badaniu prospektywnym. Według kryterium znacznika fluorescencyjnego 378 powierzchni sklasyfikowano jako oczyszczone, według kryterium liczebności kolonii aerobowych 384, a według kryterium ATP 225. Wyniki odnoszą się do określonych kryteriów i do próby dogodnościowej, nie do wszystkich pomieszczeń medycznych. Podobne odsetki nie oznaczają zgodności klasyfikacji konkretnych powierzchni. Równocześnie różne metody nie muszą mierzyć identycznego zjawiska. Nie przenosimy kryteriów z badania do instrukcji pracy ani nie wykonujemy pomiarów środowiskowych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PS43 | 378 i 384 uznano za dokładnie te same powierzchnie. | Potrzebne powiązanie indywidualnych zapisów. |
+| PS44 | 500 powierzchni nazwano 500 niezależnymi pomieszczeniami. | Pięć powierzchni na pomieszczenie; możliwa zależność wyników. |
+| PS45 | Różnicę 159 między dwiema liczebnościami nazwano liczbą niezgodnych par. | To różnica sum, nie liczba par niezgodnych. |
+| PS46 | Najwyższy udział uznano za automatycznie najlepszą metodę. | Potrzebne kryterium oceny i cel pomiaru. |
+| PS47 | Wynik uzyskany w szpitalu opisano jako normę ustawową. | Publikacja naukowa nie jest przepisem prawa. |
+| PS48 | Wymagano od kursanta rozstrzygnięcia stanu rzeczywistej powierzchni na podstawie tabeli. | Tabela dydaktyczna nie jest podstawą dopuszczenia stanowiska. |
+
+### Stacja P. Odsetki marginalne i indywidualne rekordy
+
+378/500=75,6%; 384/500=76,8%; 225/500=45,0%. W fikcyjnej tablicy dziesięciu par, sześć kart ma kategorię A, sześć B, a cztery oba wyniki. Dwie karty mają tylko A, dwie tylko B, dwie żaden. Surowa zgodność wynosi 60% mimo identycznych odsetków marginalnych. Przygotuj drugi przykład o takich samych sumach, ale sześciu wspólnych dodatnich kategoriach. Wtedy wszystkie pary są zgodne. Recenzent sprawdza rachunek, poprawne nazwy pól i ograniczenia interpretacji. Wniosek nie dotyczy bezpieczeństwa konkretnego gabinetu. Wszelkie rzeczywiste kryteria oceny wymagają aktualnych zasad, właściwej odpowiedzialności zawodowej i recenzji BHP.
+
 ## Źródła
 
 1. ELI. [Dz.U. 2022 poz. 402 — tekst jednolity rozporządzenia o pomieszczeniach i urządzeniach podmiotów leczniczych](https://eli.gov.pl/eli/DU/2022/402/ogl), PL, w szczególności rozdział wymagań ogólnych. Przed zastosowaniem sprawdzić aktualne zmiany i zakres.
@@ -171,6 +188,8 @@ Fattorini i wsp. ocenili 218 powierzchni łazienek w szpitalu z użyciem wskaźn
 7. [Effectiveness of visual inspection compared with non-microbiologic methods to determine the thoroughness of post-discharge cleaning](https://pubmed.ncbi.nlm.nih.gov/24088298/), PMID 24088298, EN, abstrakt odczytano 30.12.2026. Odsyłacz, nie reprodukcja procedur; recenzja sanitarna otwarta.
 
 8. Fattorini M i wsp. Use of a fluorescent marker for assessing hospital bathroom cleanliness. Am J Infect Control. 2016;44(9):1066–1068. [PMID 27179392](https://pubmed.ncbi.nlm.nih.gov/27179392/), doi:10.1016/j.ajic.2016.03.030, EN. Abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji procedur.
+
+9. Boyce JM i wsp. Comparison of fluorescent marker systems with 2 quantitative methods of assessing terminal cleaning practices. Infect Control Hosp Epidemiol. 2011;32(12):1187–1193. [PMID 22080657](https://pubmed.ncbi.nlm.nih.gov/22080657/), doi:10.1086/662626, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji procedur.
 
 Usunięto ogólny szablon zabiegowy oraz nieuzasadnione stałe parametry. Poprzednia wersja pozostaje w historii Git. Zachowano indeks, ścieżkę i konfigurację kursu. Recenzja i Moodle otwarte.
 
