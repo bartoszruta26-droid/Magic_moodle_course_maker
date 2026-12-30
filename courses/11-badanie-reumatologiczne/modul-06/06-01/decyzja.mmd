@@ -1,0 +1,16 @@
+flowchart TD
+  A0["Czy próbę można bezpiecznie ocenić?"]
+  A1["przerwij i zapisz powód"]
+  A2["pełny ruch przeciw grawitacji?"]
+  A3["sprawdź ruch w odciążeniu"]
+  A4["czy pokonuje dodatkowy opór?"]
+  A5["MRC 3"]
+  A6["odróżnij MRC 4 od 5"]
+  A0 -->|Nie| A1
+  A0 -->|Tak| A2
+  A2 -->|Nie| A3
+  A2 -->|Tak| A4
+  A4 -->|Nie| A5
+  A4 -->|Tak| A6
+%% Used with the permission of the Medical Research Council
+%% Polska adaptacja dydaktyczna • skrót skali MRC • Open Government Licence
