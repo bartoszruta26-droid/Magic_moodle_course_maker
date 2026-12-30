@@ -213,6 +213,21 @@ Treść jest przygotowana jako jedna aktywność Choice z pięcioma opcjami. Prz
 W [mapie analizy](h5p/mapa_analizy.h5p) poszerzono dziewięć informacji zwrotnych. Uczestnik rozdziela znaczenie pojęcia, odtwarzalność cytatu i mianownik odsetka. Na przykład 6/18 = 33,3% odpowiadających, 6/24 = 25% zaproszonych, natomiast 18/24 = 75% to wskaźnik odpowiedzi. Każda liczba odpowiada innemu pytaniu. Nie wyprowadzamy wniosków o przekonaniach osób, które nie odpowiedziały. [MoodleDocs 5.3: Choice settings](https://docs.moodle.org/503/en/mod/choice/mod) opisuje odrębne ustawienia widoczności wyników, osób bez odpowiedzi i uwzględnienia użytkowników nieaktywnych. W modelu instruktor wskazuje mianownik oraz zakres widoczności przed omówieniem danych; nie tworzy rzeczywistej ankiety. Ustawień, punktacji i odpowiedzi nie zmieniono. Źródło odczytano 29.12.2026; pilotaż renderowania i weryfikacja rzeczywistych uprawnień pozostają otwarte.
 
 
+## Pracownia autonomii metod i uczciwego sporu
+
+W *Fides et ratio* 48–49 [12] Jan Paweł II opowiada się za współpracą wiary i filozofii przy zachowaniu autonomii ich metod. W zadaniu nie oznacza to, że każda wypowiedź religijna jest argumentem filozoficznym ani że każdy wynik pomiaru rozstrzyga problem metafizyczny. Argument filozoficzny wymaga jawnych przesłanek i właściwego wnioskowania także wtedy, gdy jest stosowany w teologii. Uczestnik nie jest oceniany za przyjęcie określonej konfesji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AM1 | Odwołanie do autorytetu uznano automatycznie za dowód empiryczny. | Rozpoznaj rodzaj uzasadnienia. |
+| AM2 | Ustalenie empiryczne potraktowano jako wyczerpującą odpowiedź na każde pytanie filozoficzne. | Wskaż dokładny zakres twierdzenia. |
+| AM3 | Autonomię metod nazwano zakazem wszelkiego dialogu. | Rozróżnij odrębność i izolację. |
+| AM4 | Niejasne pojęcie zastąpiono etykietą światopoglądu rozmówcy. | Wyjaśnij pojęcie bez przypisywania motywacji. |
+| AM5 | Teologiczną przesłankę przedstawiono jako powszechnie przyjęty aksjomat filozoficzny. | Oznacz pochodzenie i status przesłanki. |
+| AM6 | Wynik głosowania uznano za rozstrzygnięcie prawdy. | Porównuj przesłanki, nie popularność. |
+
+**Warsztat:** przygotuj dwa zdania przedstawiające ten sam temat, jedno jako pytanie empiryczne, drugie jako pytanie filozoficzne. Oznacz rodzaj danych potrzebnych do rozważenia każdego z nich i jedną granicę wniosku. Nie pytaj o prywatne przekonania uczestników. Istniejące opcje Choice, punktacja i H5P pozostają bez zmian.
+
 ## Źródła
 
 1. Tomasz z Akwinu. *Summa theologiae*, I, q. 1, a. 1, 8. [Tekst źródłowy w przekładzie angielskim](https://www.newadvent.org/summa/1001.htm).
@@ -231,6 +246,8 @@ W [mapie analizy](h5p/mapa_analizy.h5p) poszerzono dziewięć informacji zwrotny
 10. Tomasz z Akwinu. [Summa theologiae I, q. 45, a. 1](https://www.newadvent.org/summa/1045.htm), EN; porównano LA [5], dostęp 27.12.2026.
 
 11. OpenStax. [Introductory Statistics 2e, §3.4 Contingency Tables](https://openstax.org/books/introductory-statistics-2e/pages/3-4-contingency-tables), EN, odczyt 28.12.2026; odsyłacz do podstaw matematycznych, macierze własne.
+
+12. Jan Paweł II. [Fides et ratio, 48–49](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 1998; odczyt 30.12.2026. Parafraza i ćwiczenia autorskie.
 
 Status: treść do recenzji i wdrożenia; bez deklaracji istniejącej konfiguracji ani importu Moodle.
 
