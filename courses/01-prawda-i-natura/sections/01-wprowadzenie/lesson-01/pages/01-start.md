@@ -62,6 +62,21 @@ Przed sformułowaniem odpowiedzi oddziel dwa pytania: czy informację można uza
 
 Przygotuj jednozdaniowy komunikat dla fikcyjnej grupy, który przekazuje zweryfikowaną informację organizacyjną, ale nie ujawnia danych osobowych. Następnie wybierz ścieżkę lekcji. Oceniany jest sposób uzasadnienia, nie moralność uczestnika. Źródło: [KKK 2488–2489](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), EN, odczyt 30.12.2026. Parafraza autorska; H5P i konfiguracja bez zmian.
 
+## Pracownia przed wyborem ścieżki: przesłanka i wniosek
+
+Wprowadzenie do argumentacji w podręczniku [OpenStax, Introduction to Philosophy, §5.3](https://openstax.org/books/introduction-philosophy/pages/5-3-arguments) rozróżnia racje przedstawiane na poparcie wniosku od tego, czy rzeczywiście stanowią jego uzasadnienie. Przed przejściem do dalszej części lekcji wyodrębnij trzy elementy: informację źródłową, przyjęte założenie i wniosek. Uzasadniona korekta nie oznacza potępienia rozmówcy. Można wskazać lukę w argumentacji, nie przesądzając, czy sama konkluzja jest fałszywa.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| P7 | Trzy osoby powtórzyły tę samą wiadomość z jednego źródła. | Nie licz tego jako trzech niezależnych potwierdzeń. |
+| P8 | Jedno ogłoszenie zawiera dwa różne terminy. | Zapisz rozbieżność i sprawdź wersję. |
+| P9 | Z prawdziwej przesłanki wyciągnięto niezwiązany wniosek. | Sprawdź wynikanie. |
+| P10 | Wniosek jest prawdopodobny, ale brak jego uzasadnienia. | Oznacz brak podstawy. |
+| P11 | Rozmówca zmienił zdanie po korekcie. | Oceń poprawioną argumentację. |
+| P12 | Krytykę twierdzenia zastąpiono oceną osoby. | Wróć do przesłanek i wniosku. |
+
+**Ćwiczenie:** zapisz neutralny komunikat o fikcyjnej zmianie terminu spotkania, wskazując źródło, zakres i niewiadomą. Podkreśl fragment będący wnioskiem. Następnie zaproponuj jedno pytanie wyjaśniające. Źródło odczytano 30.12.2026; parafraza i ćwiczenia autorskie. Nie zmieniono przejść lekcji, konfiguracji H5P ani ocen.
+
 ## Gotowy na początek?
 
 Prawda jest fundamentem, na którym budujemy nasze relacje z Bogiem i innymi ludźmi. Zrozumienie jej natury pomoże Ci lepiej odnaleźć się w świecie pełnym różnych opinii i przekonań.
