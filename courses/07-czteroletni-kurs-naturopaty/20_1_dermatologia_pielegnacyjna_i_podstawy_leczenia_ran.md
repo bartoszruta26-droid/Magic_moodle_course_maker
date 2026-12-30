@@ -182,6 +182,21 @@ W retrospektywnym badaniu [13] obejmującym 30 osób autorzy oceniali metodę an
 
 **Zadanie końcowe:** przygotuj opis trzech odczytów, w którym odróżnisz wartość odniesienia, odczyt, jednostkę, niepewność i status weryfikacji. Wykorzystaj tekstowy odpowiednik infografiki, jeżeli grafika jest niedostępna. H5P pozostaje powiązany.
 
+## Pracownia jakości metryki obrazu i ograniczeń źródła
+
+Tekst redakcyjny Queen i Harding [14] zwraca uwagę na wpływ zmiennych warunków obrazowania na porównywalność dokumentacji. Jest to artykuł redakcyjny, nie niezależne badanie walidacyjne konkretnego urządzenia. W kursie rozpatrujemy wyłącznie fikcyjne fotografie figur geometrycznych, a nie obrazy pacjentów; nie wyznaczamy na ich podstawie stanu zdrowia ani sposobu leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SK37 | Dwa obrazy tego samego modelu różnią się oświetleniem. | Oznacz ograniczenie porównania. |
+| SK38 | Zapis bez metryki przedstawiono jako pomiar. | Rozdziel obraz i udokumentowany odczyt. |
+| SK39 | Artykuł redakcyjny nazwano badaniem walidacyjnym. | Popraw oznaczenie rodzaju źródła. |
+| SK40 | Zmieniono rozdzielczość i uznano zmianę pikseli za zmianę powierzchni. | Sprawdź jednostkę i przeliczenie. |
+| SK41 | Zapis z nieznaną datą przypisano do aktualnej obserwacji. | Zachowaj niewiadomą. |
+| SK42 | Materiał dydaktyczny zawiera identyfikowalną fotografię. | Użyj autorskiego modelu syntetycznego. |
+
+**Ćwiczenie:** porównaj dwa fikcyjne obrazy tej samej figury o odczytach 80 i 100 jednostek. 20 jednostek stanowi 25% pierwszego odczytu, ale 20% drugiego. Zapisz mianownik i ograniczenie; nie można na tej podstawie ustalić zmiany rzeczywistej powierzchni, jeżeli nie udokumentowano porównywalności. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. American Academy of Dermatology. [Dermatologists' tips for dry skin](https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin).
@@ -203,5 +218,7 @@ W retrospektywnym badaniu [13] obejmującym 30 osób autorzy oceniali metodę an
 12. James FG, Oropallo A, Woodworth J, Driver V, Pina C, Dotson P, Alvarez O. The importance of accurate color in wound photography and data. Wounds. 2026;38(4):90–96. [PMID 42060860](https://pubmed.ncbi.nlm.nih.gov/42060860/), DOI 10.25270/wnds/24145. EN, abstrakt odczytano 30.12.2026.
 
 13. Sequential Change of Wound Calculated by Image Analysis Using a Color Patch Method during a Secondary Intention Healing. PLoS One. 2016. [PMID 27648569](https://pubmed.ncbi.nlm.nih.gov/27648569/), DOI 10.1371/journal.pone.0163092. EN, abstrakt odczytano 30.12.2026. Odsyłacz; dane ćwiczenia i ilustracja są autorskie.
+
+14. Queen D, Harding K. Is wound photography becoming sloppy? Int Wound J. 2020;17(1):5–6. [PMC7948905](https://pmc.ncbi.nlm.nih.gov/articles/PMC7948905/), DOI 10.1111/iwj.13302. EN, artykuł redakcyjny odczytany 30.12.2026. Parafraza autorska.
 
 Źródła sprawdzone 24 i 30.12.2026. Diagram, stacje i karty są autorskie. Niezależna recenzja, uzupełnienie całego modułu oraz test importu Moodle pozostają otwarte.
