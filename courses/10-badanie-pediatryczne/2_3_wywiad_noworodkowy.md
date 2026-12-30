@@ -84,6 +84,21 @@ W projekcie poprawy jakości [4] dotyczącym edukacji przy wypisie zdrowych nowo
 
 **Warsztat:** przygotuj neutralną rozmowę o fikcyjnym dokumencie wypisu. Poproś odbiorcę o wyjaśnienie własnymi słowami, kogo należy powiadomić o problemie i gdzie uzyskać pomoc. Nie podawaj zaleceń klinicznych dotyczących karmienia ani leczenia. W modelowym zestawie 20 pytań poprawnie objaśniono 14, następnie 17. To wzrost z 70% do 85%, czyli o 15 punktów procentowych, nie miara redukcji ryzyka zdrowotnego.
 
+## 2.3.6. Pracownia potwierdzania odbioru i zrozumienia
+
+Arad i wsp. [5] porównali dwie grupy matek przed i po zmianie sposobu przekazywania dokumentu wypisowego. W wywiadzie telefonicznym 2–3 tygodnie po wypisie odtworzenie konkretnych informacji zweryfikowanych z dokumentacją uzyskano u 82% grupy podpisującej dokument (109 osób) i u 58% grupy wcześniejszej (110 osób). Samoocena zrozumienia wyniosła odpowiednio 88% i 73%. Badanie przed–po nie rozstrzyga przyczynowości; autorzy wskazali konieczność dalszej kontrolowanej oceny. Podpis nie jest testem zrozumienia ani zgodą na wszelkie przyszłe działania. Nie należy z tych wyników wyprowadzać obowiązku podpisywania dokumentów w polskim systemie.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WN19 | Podpis opiekuna faktycznie widnieje na formularzu. | Potwierdzono podpis, nie zakres zrozumienia. |
+| WN20 | Odbiorca prosi o tłumaczenie po otrzymaniu dokumentu. | Zapewnij dostępne objaśnienie; nie uznawaj prośby za odmowę. |
+| WN21 | Odpowiedź z pamięci porównano z inną wersją wypisu. | Ustal wersję dokumentu i datę rozmowy. |
+| WN22 | 82% i 58% opisano jako wyniki kliniczne dzieci. | To odsetki odtworzenia informacji przez matki. |
+| WN23 | Porównanie przed–po nazwano randomizacją. | Zachowaj rzeczywisty typ badania. |
+| WN24 | Z podpisu wywnioskowano brak potrzeby dalszego wyjaśnienia. | Oddziel odbiór, objaśnienie i nieustalone pytania. |
+
+**Warsztat:** przygotuj cztery pola modelowego wpisu: dokument otrzymany, wersja omówiona, zakres samodzielnie objaśniony przez odbiorcę, pytania pozostające otwarte. Różnica 82−58 wynosi 24 punkty procentowe; analogicznie różnica samooceny wynosi 15 punktów procentowych. Nie wolno odejmować tych miar od siebie jako miary bezpieczeństwa. Prowadzący ocenia poprawność rozróżnienia, nie zdolność uczestnika do udzielania porad medycznych. Przy rzeczywistym zagrożeniu pomoc ma pierwszeństwo przed dokumentacją.
+
 ## Interaktywne H5P
 
 Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty WN1–WN6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle pozostaje otwarta.
@@ -96,5 +111,7 @@ Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s b
 3. WHO. [Routine health facility data indicators for maternal, newborn, child and adolescent health](https://cdn.who.int/media/docs/default-source/mca-documents/rmncah/guidance-for-mncah-managers/2_routine-health-facility-indicators-for-mncah.pdf#page=24), s. 24. EN, odczyt 30.12.2026. Parafraza autorska; modelowe rejestry nie są wskaźnikami WHO.
 
 4. Improving Guidance and Maternal Knowledge Retention After Well-Newborn Unit Discharge. [PMID 35075487](https://pubmed.ncbi.nlm.nih.gov/35075487/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i dane ćwiczenia syntetyczne.
+
+5. Arad I, Netzer D, Haramati Z. The impact of nurses and mothers signing the discharge letter on maternal knowledge and satisfaction after discharge from a neonatal unit: a before and after study. Int J Nurs Stud. 2007;44(7):1102–8. [PMID 16844127](https://pubmed.ncbi.nlm.nih.gov/16844127/). EN, abstrakt odczytano 30.12.2026; parafraza, ćwiczenia autorskie.
 
 Źródła EN odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie; niezależna recenzja kliniczna i próba importu pozostają otwarte.
