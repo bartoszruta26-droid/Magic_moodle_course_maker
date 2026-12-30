@@ -61,8 +61,25 @@ Del Cuvillo i wsp. [2] przeprowadzili adaptację hiszpańskiej wersji RCAT i jej
 
 **Ćwiczenie:** dla dwóch abstrakcyjnych skal modele A: 1, 2, 3 i B: 3, 2, 1 porządek jest przeciwny (korelacja −1). Nie oznacza to błędnego pomiaru, jeśli skale mają różne kierunki. Dane nie są wynikami RCAT ani miarami zdrowia. Opisz kierunek, wersję i zakres, nie wykonując ankiet na uczestnikach. H5P pozostaje powiązany.
 
+## 6. Stacja D — adaptacja kulturowa u młodzieży
+
+Fernandes i wsp. [3] badali brazylijską wersję portugalską RCAT. Przygotowanie językowe obejmowało dwóch tłumaczy i tłumaczenie wsteczne na angielski, a ocena właściwości pomiarowych dotyczyła 141 nastolatków z alergicznym nieżytem nosa. Odnotowano spójność wewnętrzną 0,73 oraz korelacje −0,73 i −0,58 z dwiema miarami objawów, a 0,52 z odrębną miarą przepływu nosowego. Nie są to wartości progowe rozpoznania. Tłumaczenie wsteczne jest elementem procesu adaptacji, lecz samo nie wykazuje, że wszystkie grupy rozumieją pytania tak samo. Dowody uzyskane w grupie młodzieży nie potwierdzają automatycznie właściwości narzędzia u dorosłych lub dzieci w innych przedziałach wieku.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KW13 | Walidację brazylijską opisano jako walidację polską. | Zapisz język i kontekst adaptacji. |
+| KW14 | 141 nastolatków uznano za reprezentację wszystkich grup wieku. | Zachowaj zakres próby. |
+| KW15 | Wsteczne tłumaczenie uznano za pełną walidację. | Rozdziel proces językowy od oceny pomiaru. |
+| KW16 | Spójność wewnętrzną 0,73 nazwano odsetkiem trafnych rozpoznań. | Popraw nazwę miary. |
+| KW17 | Znak minus usunięto z korelacji podczas przepisywania. | Zachowaj kierunek. |
+| KW18 | Uczestnika proszono o ujawnienie osobistych objawów. | Użyj danych fikcyjnych i chroń prywatność. |
+
+**Ćwiczenie:** przygotuj trzy modelowe metryki tego samego fikcyjnego narzędzia dla różnych języków. Zaznacz, gdzie istnieje dokumentacja tłumaczenia, gdzie dowody walidacyjne, a gdzie brak informacji. Nie kopiuj pytań RCAT, nie przeliczaj punktacji ani nie oceniaj stanu zdrowia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Psychometric validation of the rhinitis control assessment test: a brief patient-completed instrument for evaluating rhinitis symptom control. [PMID 20306814](https://pubmed.ncbi.nlm.nih.gov/20306814/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne. Recenzja kliniczna otwarta.
 
 2. Del Cuvillo A, Sastre J, Colás C, Navarro AM, Mullol J, Valero A. Adaptation to Spanish and Validation of the Rhinitis Control Assessment Test questionnaire. J Investig Allergol Clin Immunol. 2020;30(3):175–181. [PMID 31135377](https://pubmed.ncbi.nlm.nih.gov/31135377/), DOI 10.18176/jiaci.0420. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+3. Fernandes PH, Matsumoto F, Solé D, Wandalsen GF. Translation into Portuguese and validation of the Rhinitis Control Assessment Test (RCAT) questionnaire. Braz J Otorhinolaryngol. 2016;82(6):674–679. [PMID 27117891](https://pubmed.ncbi.nlm.nih.gov/27117891/), DOI 10.1016/j.bjorl.2015.12.011. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
