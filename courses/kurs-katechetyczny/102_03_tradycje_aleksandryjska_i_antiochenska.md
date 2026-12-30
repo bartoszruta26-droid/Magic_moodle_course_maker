@@ -90,6 +90,21 @@ W *Orientalium Ecclesiarum* 5–6 [7] Sobór Watykański II podkreśla wartość
 
 **Warsztat:** przygotuj dwie karty edukacyjne z opisem dziedzictwa, źródłem i zakresem informacji. Wskaż jawnie nieustalone elementy. Nie formułuj indywidualnych zezwoleń sakramentalnych ani orzeczeń o przynależności osoby. H5P pozostaje powiązany.
 
+## 10. Pracownia F. Ochrona żywego dziedzictwa w diasporze
+
+Instrukcja dotycząca stosowania przepisów liturgicznych CCEO, nr 10 [8], zwraca uwagę na zachowanie dziedzictwa wschodnich wiernych żyjących poza ich tradycyjnymi obszarami. Odpowiedzialność za szacunek dla tego dziedzictwa nie ogranicza się do duszpasterzy wschodnich. Jan Paweł II w liście *Orientale Lumen* [9] zachęca do poznawania liturgii i duchowości Wschodu oraz przygotowania osób kompetentnych w tej dziedzinie. W praktyce oznacza to tworzenie warunków do poznawania tradycji bez zastępowania ich uproszczoną wersją, bez nacisku na zmianę przynależności i bez utożsamiania gościnności z udzieleniem indywidualnych uprawnień kanonicznych.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| TA19 | Materiały dla rodziny w diasporze dostępne są tylko w obcym jej języku. | Zaproponuj dostępne objaśnienia, zachowując nazwy i znaczenia właściwe tradycji. |
+| TA20 | Prowadzący myli pomoc w znalezieniu wspólnoty z decyzją o przynależności. | Rozdziel pomoc informacyjną od czynności kanonicznej. |
+| TA21 | Film opisuje jedną celebrację koptyjską jako wzór wszystkich wschodnich liturgii. | Uściślij podpis: wspólnota, miejsce, data i zakres. |
+| TA22 | Nieznany zwyczaj syryjski uznano za niepoprawny. | Nie oceniaj go według samej znajomości obrządku łacińskiego. |
+| TA23 | Wspólnota prosi o materiały dotyczące własnych ojców Kościoła. | Zidentyfikuj autorów, kontekst i wydania źródłowe. |
+| TA24 | Uczestnika nakłania się do ujawnienia praktyk rodzinnych. | Pozostaw mu dobrowolność i prywatność. |
+
+**Warsztat:** opracuj krótkie zaproszenie na spotkanie edukacyjne o Wschodzie. Wskaż nazwę konkretnej tradycji, dokument źródłowy, dostępność materiału i granice zakresu. Porównaj je z kartami TA19–TA24; popraw każde nieuzasadnione uogólnienie. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja generalna, 16 grudnia 2026](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), PL.
@@ -101,5 +116,8 @@ W *Orientalium Ecclesiarum* 5–6 [7] Sobór Watykański II podkreśla wartość
 6. Benedykt XVI. [Ecclesia in Medio Oriente](https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20120914_ecclesia-in-medio-oriente.html), EN, 2012; odczyt 30.12.2026.
 
 7. Sobór Watykański II. [Orientalium Ecclesiarum, 5–6](https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_lt.html), LA; [wersja EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html), 1964, odczyt 30.12.2026. Parafraza autorska.
+
+8. Kongregacja dla Kościołów Wschodnich. [Instrukcja stosowania przepisów liturgicznych CCEO, nr 10](https://www.vatican.va/roman_curia/congregations/orientchurch/Istruzione/pdf/istruzione_inglese.pdf#page=12), EN; odczyt 30.12.2026.
+9. Jan Paweł II. [Orientale Lumen](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html), EN, 1995; odczyt 30.12.2026.
 
 Odczyt wszystkich 30.12.2026. Odsyłacze bez reprodukcji dokumentów. Tekst i zadania autorskie; porównanie z oryginalnym programem, recenzja i Moodle otwarte.
