@@ -105,6 +105,21 @@ Instrukcja dotycząca stosowania przepisów liturgicznych CCEO, nr 10 [8], zwrac
 
 **Warsztat:** opracuj krótkie zaproszenie na spotkanie edukacyjne o Wschodzie. Wskaż nazwę konkretnej tradycji, dokument źródłowy, dostępność materiału i granice zakresu. Porównaj je z kartami TA19–TA24; popraw każde nieuzasadnione uogólnienie. H5P pozostaje powiązany.
 
+## 11. Pracownia G. Tradycje zachodniosyryjska i wschodniosyryjska w opisie wydarzenia
+
+Oficjalny komunikat dotyczący Jubileuszu Kościołów Wschodnich w maju 2025 r. [10] odróżniał celebrację w tradycji wschodniosyryjskiej (Kościół chaldejski i syromalabarski) od nabożeństwa w tradycji zachodniosyryjskiej (Kościoły syryjski katolicki, maronicki i syromalankarski). To przykład konkretnego programu wydarzenia, nie pełny wykaz wspólnot ani norm liturgicznych. Zwróć uwagę, że podobieństwo określeń syromalabarski i syromalankarski nie czyni ich jednym Kościołem. Nazwę tradycji i Kościoła zapisujemy oddzielnie. Audiencja Leona XIV [1] opisuje również odrębność tradycji syryjskiej związanej z Antiochią od tradycji syroorientalnej.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| TA25 | Kościoły syromalabarski i syromalankarski uznano za identyczne na podstawie nazwy. | Zachowaj odrębne nazwy i dziedzictwo. |
+| TA26 | Program jednego jubileuszu uznano za pełny wykaz Kościołów wschodnich. | Ogranicz wniosek do wydarzenia. |
+| TA27 | Opis wspólnego nabożeństwa zastąpił ustalenie przynależności osoby. | Nie wyprowadzaj skutku kanonicznego z udziału. |
+| TA28 | Obrządek wschodniosyryjski utożsamiono z zachodniosyryjskim. | Zastosuj rozróżnienie ze źródła. |
+| TA29 | Tradycję aleksandryjską pominięto, bo nie wystąpiła w wybranym fragmencie programu. | Brak w części dokumentu nie oznacza nieistnienia. |
+| TA30 | Wydarzenie z 2025 r. potraktowano jako aktualny kalendarz. | Zachowaj datę i zweryfikuj aktualny program osobno. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki opisów wydarzeń. Oznacz nazwę Kościoła, tradycję, rodzaj dokumentu, datę i zakres wniosku. Nie wyprowadzaj z programu indywidualnych uprawnień kanonicznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja generalna, 16 grudnia 2026](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), PL.
@@ -119,5 +134,7 @@ Instrukcja dotycząca stosowania przepisów liturgicznych CCEO, nr 10 [8], zwrac
 
 8. Kongregacja dla Kościołów Wschodnich. [Instrukcja stosowania przepisów liturgicznych CCEO, nr 10](https://www.vatican.va/roman_curia/congregations/orientchurch/Istruzione/pdf/istruzione_inglese.pdf#page=12), EN; odczyt 30.12.2026.
 9. Jan Paweł II. [Orientale Lumen](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html), EN, 1995; odczyt 30.12.2026.
+
+10. Dykasteria ds. Ewangelizacji. [Jubileusz Kościołów Wschodnich, komunikat z 12 maja 2025](https://press.vatican.va/content/salastampa/en/info/2025/05/12/250512a.html), EN, odczyt 30.12.2026. Parafraza autorska; recenzja specjalisty od liturgii wschodnich i prawa kanonicznego otwarta.
 
 Odczyt wszystkich 30.12.2026. Odsyłacze bez reprodukcji dokumentów. Tekst i zadania autorskie; porównanie z oryginalnym programem, recenzja i Moodle otwarte.
