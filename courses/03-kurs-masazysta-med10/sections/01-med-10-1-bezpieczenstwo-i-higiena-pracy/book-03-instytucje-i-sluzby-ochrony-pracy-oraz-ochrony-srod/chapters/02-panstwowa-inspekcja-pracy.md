@@ -157,6 +157,21 @@ Państwowa Inspekcja Pracy [9] udostępnia informacje o bezpłatnych poradach do
 
 **Warsztat:** przygotuj modelowe pytanie do specjalisty o zakres obowiązków i odrębne pytanie o sposób udokumentowania szkolenia. Ustal, czy potrzebna jest porada, działanie organizacyjne czy formalna ocena. Nie wysyłaj żadnej rzeczywistej korespondencji. H5P pozostaje powiązany.
 
+## 12. Pracownia I — samokontrola i potwierdzanie działań naprawczych
+
+Program prewencyjny „Zdobądź Dyplom PIP” [10] stanowi przykład wsparcia pracodawców w identyfikowaniu problemów, określaniu sposobów i terminów ich rozwiązywania oraz sprawdzaniu efektów. W komunikacie OIP Opole dotyczącym edycji 2026 wskazano, że pozytywny wynik kontroli sprawdzającej jest warunkiem otrzymania dyplomu. Samo przystąpienie do programu, uczestnictwo w szkoleniu czy przygotowanie listy nieprawidłowości nie oznacza otrzymania dyplomu. Nie należy też przedstawiać go jako gwarancji bezpieczeństwa niezależnej od późniejszych warunków pracy. Kursant poznaje model kontroli dokumentacyjnej, nie wykonuje urzędowego audytu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PIP43 | Wniosek uczestnictwa przedstawiono jako przyznany dyplom. | Rozdziel statusy. |
+| PIP44 | Lista problemów jest gotowa, ale działania niepotwierdzone. | Zachowaj status oczekujący. |
+| PIP45 | Wpisano planowany termin, lecz nie datę realizacji. | Rozpoznaj brak. |
+| PIP46 | Samokontrolę opisano jako formalną kontrolę właściwego organu. | Rozróżnij rodzaje czynności. |
+| PIP47 | Wynik szkolenia przeniesiono na stan wszystkich stanowisk. | Zachowaj zakres dowodów. |
+| PIP48 | Prawdziwe zagrożenie ma czekać na program prewencyjny. | Nie opóźniaj właściwej reakcji. |
+
+**Warsztat:** przygotuj modelowy rejestr dwunastu zadań. Osiem posiada termin, siedem potwierdzenie realizacji, pięć oba. Oba: 41,7%; tylko termin: trzy; tylko potwierdzenie: dwie; żadne: dwie. Liczby mówią o kompletności dokumentacji, nie o stanie BHP. Nie przesyłaj wniosku do PIP. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Państwowa Inspekcja Pracy. [Cele i zadania](https://www.pip.gov.pl/o-nas/cele-i-zadania).
@@ -173,5 +188,7 @@ Państwowa Inspekcja Pracy [9] udostępnia informacje o bezpłatnych poradach do
 8. PIP. [Wypadek przy pracy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy); OIP Bydgoszcz. [Zgłoś wypadek](https://bydgoszcz.pip.gov.pl/kontakt/uzyskaj-porade/zglos-wypadek?tmpl=pdf). PL, odczyt 30.12.2026; parafraza autorska, art. 234 KP. Niezależna recenzja prawna otwarta.
 
 9. PIP. [Informacja o Państwowej Inspekcji Pracy](https://budownictwo.pip.gov.pl/images/info_pip.pdf#page=2) oraz [Pytania i odpowiedzi](https://www.pip.gov.pl/dla-pracodawcow/pytania-i-odpowiedzi). PL, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja prawna otwarta.
+
+10. PIP. [Program Zdobądź Dyplom PIP](https://www.pip.gov.pl/nasza-oferta/dla-pracodawcow/program-zdobadz-dyplom-pip?tmpl=pdf); OIP Opole. [Edycja 2026](https://opole.pip.gov.pl/aktualnosci/pracodawco-zdobadz-dyplom-pip-2026). PL, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Dla pracowni F zob. szczególnie art. 31–36 aktu [2] oraz art. 1 pkt 11–16 nowelizacji [3], s. 5–8. Źródła odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie. Nie jest to aktualna porada w indywidualnej sprawie.
