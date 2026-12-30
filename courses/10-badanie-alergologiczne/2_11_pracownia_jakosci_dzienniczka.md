@@ -131,6 +131,21 @@ Badanie aerobiologiczne w Lublinie [6] opierało się na pomiarach pyłku bylicy
 **Ćwiczenie:** zestaw trzy fikcyjne dni dzienniczka z abstrakcyjnym rejestrem środowiskowym. Oznacz zgodność daty, dostępność informacji i niewiadome. Nie odtwarzaj rzekomych aktualnych poziomów pyłku i nie stosuj progów klinicznych. H5P pozostaje powiązany.
 
 
+## 11. Stacja I. Zmienność przestrzenna i okres obserwacji
+
+Myszkowska i wsp. [8] analizowali sezony pylenia pięciu grup roślin (olsza, leszczyna, brzoza, trawy, bylica) w ośmiu lokalizacjach w Polsce w latach 2001–2020. Do oceny trendów temperaturowych użyto również dłuższego okresu 1961–2020. Autorzy opisali zmienność sezonów w przestrzeni i czasie oraz ich związki z warunkami meteorologicznymi. Nie jest to prognoza dla dzisiejszego dnia ani pomiar indywidualnej ekspozycji osoby prowadzącej dzienniczek. W analizie dokumentacyjnej ważne jest rozdzielenie okresu i zakresu obu zbiorów.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| DA37 | 60-letni zbiór temperatur opisano jako 60-letni zbiór pyłku. | Zachowaj osobne okresy obserwacji. |
+| DA38 | Osiem lokalizacji nazwano ośmioma osobami. | Rozdziel miejsce pomiaru i uczestnika. |
+| DA39 | Pomiar jednego taksonu przeniesiono na pozostałe. | Zachowaj grupę roślin. |
+| DA40 | Związek z temperaturą nazwano pewną przyczyną objawu. | Rozdziel dane środowiskowe, relację i wniosek kliniczny. |
+| DA41 | Historyczny trend przedstawiono jako aktualny odczyt stacji. | Nie zastępuj rzeczywistego odczytu danymi historycznymi. |
+| DA42 | Brak danych z jednej stacji wypełniono nieoznaczoną średnią. | Oznacz brak oraz ewentualną metodę estymacji, nie twórz faktu. |
+
+**Ćwiczenie:** w abstrakcyjnym modelu 8 lokalizacji × 5 grup × 20 sezonów daje 800 planowanych kombinacji, lecz nie jest to podana liczba kompletnych obserwacji badania. Przygotuj metrykę dwóch fikcyjnych rekordów obejmującą miejsce, datę, nazwę zmiennej i status dostępności. Nie wyznaczamy ekspozycji ani indywidualnych zaleceń. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Quality of patient-reported outcome data captured using paper and interactive voice response diaries in an allergic rhinitis study: is electronic data capture really better? [PMID 15049397](https://pubmed.ncbi.nlm.nih.gov/15049397/), EN, odsyłacz do abstraktu, odczyt 30.12.2026.
@@ -145,5 +160,7 @@ Badanie aerobiologiczne w Lublinie [6] opierało się na pomiarach pyłku bylicy
 
 6. Global warming contributes to reduction in the intensity of Artemisia pollen seasons in Lublin, central-eastern Poland. [PMID 38940101](https://pubmed.ncbi.nlm.nih.gov/38940101/), EN, abstrakt odczytano 30.12.2026.
 7. Types of Artemisia pollen season depending on the weather conditions in Wrocław (Poland), 2002–2011. [PMID 24503945](https://pubmed.ncbi.nlm.nih.gov/24503945/), EN, abstrakt odczytano 30.12.2026.
+
+8. Myszkowska D, Kubik-Komar A, Piotrowicz K i wsp. Possible implications of the variability of the most allergenic plant pollen seasons in Poland. Sci Rep. 2026;16(1):6182. [PMID 41688478](https://pubmed.ncbi.nlm.nih.gov/41688478/), DOI 10.1038/s41598-026-36159-0. EN, abstrakt odczytano 30.12.2026.
 
 Niezależna recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów. Rozdział główny pozostaje nienaruszony.
