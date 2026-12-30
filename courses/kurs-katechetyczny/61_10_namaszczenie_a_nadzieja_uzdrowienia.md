@@ -117,6 +117,21 @@ KKK 1521–1522 [7] opisuje zjednoczenie osoby chorej z męką Chrystusa i eklez
 
 W 16 modelowych kartach 12 określa preferencję osoby, 10 zakres uzgodnionego wsparcia, osiem oba. Oba: 50%; tylko preferencja: cztery; tylko zakres: dwa; żadne: dwie. Przygotuj dwie karty z oznaczeniem granic, nie dopisując oczekiwań duchowych. Wynik nie mierzy łaski ani wiary. H5P pozostaje powiązany.
 
+## 9. Pracownia I. Nadzieja życia wiecznego i rozróżnienie wiatyku
+
+KKK 1523–1525 [8] zawiera refleksję o przygotowaniu do końca ziemskiej drogi. Namaszczenie chorych pozostaje odrębnym sakramentem; wiatyk oznacza Eucharystię przyjmowaną przez wiernych, którzy znajdują się u kresu życia. W katolickim nauczaniu pokuta, namaszczenie i Eucharystia jako wiatyk mogą tworzyć duchowe przygotowanie do przejścia ku życiu wiecznemu. Nie oznacza to, że każdy uczestnik rozmowy potrafi sam ustalić właściwy czas, dyspozycję lub możliwość przyjęcia poszczególnych sakramentów. Pytanie o potrzebę kontaktu duszpasterskiego można postawić z szacunkiem bez formułowania prognozy medycznej. Osoba może mieć inne życzenia dotyczące rozmowy i rodzaju wsparcia niż jej bliscy.
+
+| Karta | Fikcyjna sytuacja | Odpowiedź wzorcowa |
+|---|---|---|
+| NU31 | Namaszczenie i wiatyk nazwano jednym obrzędem. | Rozróżnij sakramenty zgodnie z KKK. |
+| NU32 | Sam kontakt z duszpasterzem uznano za rozpoznanie kresu życia. | Nie wyprowadzaj prognozy zdrowotnej z decyzji duszpasterskiej. |
+| NU33 | Bliscy chcą uczestniczyć w każdej rozmowie wbrew woli osoby. | Uszanuj prywatność i właściwy zakres udziału. |
+| NU34 | Osoba wyraża niepokój przed śmiercią. | Wysłuchaj bez nacisku i obietnicy określonej reakcji duchowej. |
+| NU35 | Organizator samodzielnie przesądza o możliwości przyjęcia sakramentów. | Skieruj sprawę do właściwego duszpasterza. |
+| NU36 | W faktycznym zagrożeniu zdrowia oczekuje się na obrzęd. | Natychmiast wezwij 112/999; nie odraczaj pomocy. |
+
+Przygotuj dwa krótkie fikcyjne komunikaty: jeden uznający prośbę o rozmowę duszpasterską, drugi respektujący odmowę. Oddziel życzenie osoby, uzgodniony kontakt i potwierdzony rezultat. Oceniana jest poprawność rozróżnienia pojęć oraz szacunek, nie wiara ani stan zdrowia uczestników. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1520–1523. [The Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN.
@@ -130,3 +145,5 @@ W 16 modelowych kartach 12 określa preferencję osoby, 10 zakres uzgodnionego w
 6. KKK 1514–1515. [Who receives and who administers this sacrament?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html), EN, odczyt 29.12.2026. Odsyłacz bez reprodukcji obrzędów; recenzja teologiczna i pastoralna otwarta.
 
 7. KKK 1521–1522. [The Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN; [IT](https://www.vatican.va/archive/ccc_it/documents/2663cat309-472.PDF#page=121), odczyt 30.12.2026. Parafraza i karty autorskie; recenzja teologiczna i pastoralna otwarta.
+
+8. KKK 1523–1525. [Skutki sakramentu](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html) oraz [Viaticum](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/v_viaticum_the_last_sacrament_of_the_christian.index.html), EN, odczyt 30.12.2026. Parafraza i karty autorskie; recenzja teologiczna i pastoralna pozostaje otwarta.
