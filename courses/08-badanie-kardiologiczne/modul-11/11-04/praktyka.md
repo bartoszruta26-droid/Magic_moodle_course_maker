@@ -160,6 +160,22 @@ Koenders i wsp. [8] zsyntetyzowali doświadczenia dotyczące rehabilitacji kardi
 **Warsztat:** opracuj fikcyjną mapę potrzeb organizacyjnych z osobnymi polami dla perspektywy uczestnika, osoby wspierającej i profesjonalisty. Zaznacz zakres uzgodniony oraz sprawy otwarte. Nie ustalamy kwalifikacji do rehabilitacji ani sposobu treningu. H5P pozostaje powiązany.
 
 
+## 13. Stacja K. Potrzeba zgłaszana a bariera uczestnictwa
+
+Katz i wsp. [9] analizowali przeszkody w uczestnictwie w rehabilitacji kardiologicznej u osób o niższym statusie społeczno-ekonomicznym. Z 192 uczestników badania randomizowanego do analizowanej grupy opieki koordynowanej należały 103 osoby. Pytanie o główną obawę po wypisie wypełniło 68 osób, a ocenę wielu potencjalnych barier 96. W analizie barier często wskazywano finanse, zatrudnienie i transport; główna obawa nie musi być tożsama z przeszkodą organizacyjną. Wynik nie opisuje wszystkich osób uprawnionych do rehabilitacji ani nie rozstrzyga o kwalifikacji klinicznej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WS49 | 192 osoby przedstawiono jako respondentów obu ocen. | Zachowaj liczebność grupy i osobne mianowniki. |
+| WS50 | 68 odpowiedzi i 96 odpowiedzi dodano jako różnych uczestników. | Te same osoby mogły uczestniczyć w obu ocenach. |
+| WS51 | Brak dojazdu nazwano brakiem motywacji. | Rozpoznaj przeszkodę bez przypisywania intencji. |
+| WS52 | Główną obawę przedstawiono jako jedyną przeszkodę. | Rozróżnij treść i sposób zadania pytania. |
+| WS53 | Wskazane bariery nazwano automatycznym wykluczeniem z opieki. | Nie zastępuj indywidualnej oceny i dostępnych możliwości. |
+| WS54 | Opis potrzeby organizacyjnej zastępuje instrukcję kliniczną. | Rozdziel pomoc organizacyjną i medyczną. |
+
+68/103≈66,0%; 96/103≈93,2%. Różnica kompletności obu ocen nie mówi, które osoby odpowiedziały na oba pytania. Przygotuj fikcyjną kartę z deklarowaną potrzebą, barierą, uzgodnioną formą kontaktu i niepotwierdzonymi informacjami. Nie żądaj danych o sytuacji materialnej uczestników zajęć. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. [The evaluation of a brief motivational intervention to promote intention to participate in cardiac rehabilitation: A randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/30017536/), PMID 30017536, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji scenariuszy badania; ćwiczenia i grafika autorskie. Recenzja i Moodle otwarte.
@@ -177,3 +193,5 @@ Koenders i wsp. [8] zsyntetyzowali doświadczenia dotyczące rehabilitacji kardi
 7. DeJong C, Haywood C, Erban J i wsp. “It Was a Blur”: a qualitative study of barriers to participation in cardiac rehabilitation among patients with heart failure. J Cardiopulm Rehabil Prev. 2026;46(5):355–365. [PMID 41949423](https://pubmed.ncbi.nlm.nih.gov/41949423/), doi:10.1097/HCR.0000000000001029. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 8. Koenders N, van Oorsouw R, Conijn D i wsp. Patient needs regarding cardiac rehabilitation: a systematic review and meta-ethnographic synthesis. J Am Heart Assoc. 2025;14(18):e040588. [PMID 40932109](https://pubmed.ncbi.nlm.nih.gov/40932109/), doi:10.1161/JAHA.124.040588. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+9. Katz BR, Khadanga S, Yant B i wsp. Barriers to cardiac rehabilitation participation faced by patients of lower socioeconomic status. J Cardiopulm Rehabil Prev. 2025;45(5):377–383. [PMID 40526404](https://pubmed.ncbi.nlm.nih.gov/40526404/), doi:10.1097/HCR.0000000000000967. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
