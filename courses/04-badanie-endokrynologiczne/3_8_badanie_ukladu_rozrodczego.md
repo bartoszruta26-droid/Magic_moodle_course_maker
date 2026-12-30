@@ -995,6 +995,21 @@ W modelowym zbiorze 15 kart 12 zawiera zakres decyzji, a wśród tych 12 tylko 9
 
 ---
 
+### 18.7. Pracownia dorosłych — obecność osoby bliskiej a odrębne role
+
+Rzecznik Praw Pacjenta w objaśnieniach [27, 29] rozróżnia prawo do obecności wskazanej osoby bliskiej od obowiązku zapewnienia intymności. Zgodnie z art. 21 ustawy o prawach pacjenta odmowa obecności osoby bliskiej może wynikać z określonych przesłanek bezpieczeństwa zdrowotnego lub zagrożenia epidemicznego i podlega odnotowaniu. Nie jest to dowolne uprawnienie organizacyjne. Rola osoby bliskiej różni się również od udziału profesjonalnej osoby asystującej i od obecności osoby uczącej się. Nie rozstrzygamy indywidualnych spraw prawnych; wymagają one sprawdzenia aktualnego przepisu i właściwej konsultacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PR1 | Dorosły pacjent chce obecności wskazanej osoby. | Zapisz życzenie i odrębnie jej rolę. |
+| PR2 | Obecność bliskiego uznano za zgodę na wszystkie czynności. | To różne decyzje. |
+| PR3 | Regulamin nazwano automatycznym uzasadnieniem odmowy. | Sprawdź przesłankę i obowiązek dokumentowania. |
+| PR4 | Osoba ucząca się została wpisana jako bliska. | Nie utożsamiaj ról. |
+| PR5 | Zmianę życzenia pacjenta zastąpiono wcześniejszą decyzją. | Zapisz aktualne stanowisko. |
+| PR6 | Formularz szkoleniowy zawiera autentyczne dane pacjenta. | Użyj wyłącznie fikcyjnego materiału. |
+
+**Warsztat:** przygotuj cztery pola neutralnej notatki dla fikcyjnej rozmowy z dorosłą osobą: życzenie, rola, decyzja i zakres informacji do wyjaśnienia. W pięciu kartach trzy mają opis roli, cztery aktualną decyzję, dwie oba pola. Oba: 40%; tylko rola: jedna; tylko decyzja: dwie. Liczby mówią o metadanych. Nie przeprowadzamy żadnego badania, nie prosimy o informacje intymne ani nie symulujemy naruszania granic. H5P pozostaje powiązany.
+
 ## 19. Przypadki kliniczne
 
 ### Przypadek 1. Brak rozwoju piersi u trzynastolatki
@@ -1549,6 +1564,8 @@ Wynik testu nie potwierdza praktycznej umiejętności wykonywania badania intymn
 26. RPP. [Prawo pacjenta do godności i intymności](https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi), PL.
 27. RPP. [Prawo do poszanowania intymności i godności](https://www.gov.pl/web/rpp/prawo-do-poszanowania-intymnosci-i-godnosci), PL.
 28. General Medical Council. [Intimate examinations and chaperones](https://www.gmc-uk.org/professional-standards/the-professional-standards/intimate-examinations-and-chaperones/intimate-examinations-and-chaperones), EN, standard zawodowy Wielkiej Brytanii. Odczytano 27.12.2026, do porównania zakresów i zasad ochrony; nie stanowi polskiego prawa.
+
+29. RPP. [Naruszenie prawa pacjenta do obecności osoby bliskiej podczas udzielania świadczeń zdrowotnych](https://www.gov.pl/web/rpp/naruszenie-prawa-pacjenta-do-obecnosci-osoby-bliskiej-podczas-udzielania-swiadczen-zdrowotnych); [ustawa, Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html), art. 20–22. PL, odczyt 30.12.2026, do niezależnego przeglądu aktualności prawnej. Nie jest poradą indywidualną.
 
 **Uwaga bibliograficzna:** wytyczne i akty prawne mogą być aktualizowane. Przed zastosowaniem w praktyce należy sprawdzić najnowszą wersję dokumentu, datę obowiązywania i lokalne procedury. W szczególności należy weryfikować aktualny stan prawny w oficjalnych publikatorach.
 
