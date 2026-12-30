@@ -108,6 +108,21 @@ W deklaracji *Dignitas infinita* 25–27 [7] wolność człowieka przedstawiona 
 **Miniwarsztat:** zapisz w trzech kolumnach: uzasadniony cel, dopuszczalne formy realizacji i zobowiązania organizatora. Wymyśl dwa rozwiązania dla fikcyjnego przypadku głównego, porównaj ich konsekwencje dla grupy i osoby. Uzasadnij wybór C albo E, jeśli spełnia ustalone kryteria. Wynik głosowania nie zastępuje uzasadnienia i nie zmienia dotychczasowych ustawień Moodle.
 
 
+## Pracownia VI. Warunki materialne a dostęp do uczestnictwa
+
+W *Dignitas infinita* 36 [8] skrajne ubóstwo przedstawiono jako poważne naruszenie warunków godnego życia, związane z nierównym podziałem zasobów. Godność osoby nie zależy od jej majątku. W fikcyjnym warsztacie trzeba odróżnić posiadanie formalnego prawa udziału od możliwości poniesienia kosztów, uzyskania materiału i przeznaczenia czasu. Nie należy żądać publicznych wyjaśnień dotyczących sytuacji materialnej uczestnika. Odpowiedzialność organizatora polega na poszukiwaniu realnego dostępu i zachowaniu celu dydaktycznego, a nie na przypisywaniu motywów osobom, których okoliczności nie znamy.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| GD25 | Bezpłatne zajęcia wymagają kosztownego wyposażenia. | Uwzględnij także koszty pośrednie. |
+| GD26 | Brak urządzenia nazwano niechęcią do nauki. | Nie przypisuj intencji bez faktów. |
+| GD27 | Pomoc uzależniono od publicznego ujawnienia sytuacji. | Zaproponuj poufny sposób kontaktu. |
+| GD28 | Wsparcie wymaga rezygnacji z uczestnictwa w ocenie wspólnej. | Poszukaj równoważnej formy realizacji celu. |
+| GD29 | Plan pomocy uznano za wykonany bez sprawdzenia. | Oddziel zobowiązanie i rezultat. |
+| GD30 | Głosowanie ma rozstrzygać o godności osoby potrzebującej. | Godność nie podlega decyzji większości. |
+
+**Ćwiczenie:** w modelowych dwunastu planach zajęć osiem przewiduje bezpłatną alternatywę materiału, siedem możliwość poufnego kontaktu, pięć oba elementy. Oba: 41,7%; tylko alternatywa: trzy; tylko kontakt: dwa; żadne: dwa. Zaproponuj jedno usprawnienie organizacyjne bez zbierania danych o dochodach i bez zmiany ustawień Choice.
+
 ## Źródła
 
 1. Dykasteria Nauki Wiary. Dignitas infinita. 2024. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
@@ -123,3 +138,5 @@ W deklaracji *Dignitas infinita* 25–27 [7] wolność człowieka przedstawiona 
 6. Dykasteria Nauki Wiary. [Dignitas infinita, 32–33](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 30.12.2026. Parafraza i ćwiczenia autorskie.
 
 7. Dykasteria Nauki Wiary. [Dignitas infinita, 25–27](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 30.12.2026. Parafraza i autorskie ćwiczenie.
+
+8. Dykasteria Nauki Wiary. [Dignitas infinita, 36](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
