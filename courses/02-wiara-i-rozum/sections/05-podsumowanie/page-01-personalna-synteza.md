@@ -258,6 +258,24 @@ Przejdź sześć pytań w [przeglądzie H5P](h5p/przeglad_syntezy.h5p), a po udz
 
 **Zadanie praktyczne.** Fikcyjna kronika zawiera datę otwarcia biblioteki. Dwa portale przepisały tę datę z kroniki. Trzeci portal powołuje się na niezależny list dotyczący tego samego wydarzenia, ale podaje inną datę. Wypisz cztery dostępne teksty, połącz zależne w jedną rodzinę źródeł, a rozbieżność oznacz jako otwartą. Ustal, czy list mówi o otwarciu, czy jedynie o planowanym otwarciu. Zapisz dwa zdania do eseju: pierwsze o tym, co stwierdzają dostępne źródła, drugie o warunku rozstrzygnięcia rozbieżności. Nie wybieraj daty na podstawie liczby portali. Wzorcowy wynik pracy to przejrzysta mapa pochodzenia i jawne ograniczenie wniosku, a nie arbitralne procentowe oszacowanie pewności. Nie zmieniono ocen, pytań H5P ani warunków zaliczenia.
 
+## 18. Pracownia L: historyczne uwarunkowanie języka a sens wypowiedzi
+
+W nr 94–95 encykliki [Fides et ratio][12] Jan Paweł II podejmuje filozoficzny problem związku faktu, znaczenia i historycznego języka. Z perspektywy katolickiej prawda, którą tekst ma przekazywać, nie zostaje ograniczona do okoliczności powstania jego sformułowań. Jednocześnie rozpoznanie tych okoliczności jest istotne dla interpretacji. W analizie eseju należy odróżniać wypowiedź źródłową, jej kontekst historyczny oraz współczesne zastosowanie. Sam fakt, że słowa można przetłumaczyć na inny język, nie dowodzi poprawności konkretnej interpretacji. Nie mylimy też uzasadnienia filozoficznego z eksperymentalną weryfikacją faktu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| L1 | Nowe sformułowanie automatycznie uznano za nowy pogląd. | Porównaj znaczenia, nie same słowa. |
+| L2 | Z kontekstu historycznego wyprowadzono dowód nieprawdziwości każdego twierdzenia. | Potrzebne jest uzasadnienie odnoszące się do treści. |
+| L3 | Własną interpretację przedstawiono jako dosłowne stanowisko autora. | Jawnie oddziel parafrazę, interpretację i wniosek. |
+| L4 | Gatunek wypowiedzi uznano za dowolność znaczenia. | Sprawdź kontekst i uzasadnienie odczytania. |
+| L5 | Przekład przedstawiono jako niezależne świadectwo zdarzenia. | To wersja językowa tego samego źródła. |
+| L6 | Ocenę eseju uzależniono od wyznania studenta. | Oceniaj pracę źródłową i argument, nie przekonanie. |
+
+Wybierz dwie karty. Napisz dwa krótkie akapity porównujące wersję [polską][12] i [łacińską][13] wskazanego ustępu; można skorzystać z przekładu i słownika, nie wymagamy znajomości łaciny. Wskaż jedną możliwą rozbieżność interpretacji i warunek jej wyjaśnienia. H5P, rubryka i zasady zaliczenia pozostają bez zmian.
+
+[12]: https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+[13]: https://www.vatican.va/content/john-paul-ii/la/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+
 ## Bibliografia
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 158–159. https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
