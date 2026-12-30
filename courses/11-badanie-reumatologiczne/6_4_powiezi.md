@@ -171,7 +171,7 @@ Komentarz komisji nomenklaturowej Fascia Research Society [9] rozróżnia trzy p
 
 **Źródło czeskie:** [Přehled fascií, Uniwersytet Karola](https://anatomie.lf2.cuni.cz/sites/anatomie/files/page/files/2026/predpitevni_prednaska_4_fascie.pdf), s. 5 PDF. Dopasuj terminy *povrchová fascie* — powięź powierzchowna — *fascia superficialis* oraz *hluboká fascie* — powięź głęboka — *fascia profunda*. Nie kopiujemy slajdów, warunki ponownego użycia niepotwierdzone. H5P pozostaje powiązany.
 
-## 13. Stacja I. Powtarzalność w innym obszarze anatomicznym
+## 15. Pracownia K. Powtarzalność w innym obszarze anatomicznym
 
 Park i wsp. [10] objęli przeglądem systematycznym 11 prac dotyczących powtarzalności oceny grubości powięzi podeszwowej za pomocą ultrasonografii (238 zdrowych uczestników i 68 osób z patologią stopy). W siedmiu pracach oceniono ryzyko błędu systematycznego jako niskie. W większości badań współczynniki ICC były dobre lub bardzo dobre, lecz nie we wszystkich; standardowy błąd pomiaru zwykle wynosił mniej niż 5%, a w przeglądzie nie przekraczał 7%. Wyniki dotyczą wskazanego obszaru i warunków badań, nie wszystkich powięzi, metod ani zastosowań. Ocena powtarzalności nie ustala skuteczności terapii i nie dowodzi rozpoznania choroby.
 
@@ -185,6 +185,22 @@ Park i wsp. [10] objęli przeglądem systematycznym 11 prac dotyczących powtarz
 | PW54 | Powtarzalność uznano za dowód skuteczności leczenia. | Nie jest to analiza efektów terapii. |
 
 W modelowym raporcie wyodrębnij trzy pola: badana struktura, typ wskaźnika i ograniczenie uogólnienia. Przelicz 7/11 na około 63,6%; to udział prac, nie uczestników. Wskaźniki z różnych obszarów nie stanowią jednej wspólnej normy. Nie wykonujemy badań ani zabiegów. H5P pozostaje powiązany.
+
+
+## 16. Pracownia L. Obserwacja mechanizmu a dowód kliniczny
+
+Przegląd zakresowy Ajimsha i wsp. [11] dotyczył badań przenoszenia siły przez struktury mięśniowo-powięziowe u żywych ludzi. Z 247 wyników wyszukiwania wybrano 20 prac obejmujących 405 uczestników; obejmowały one różne projekty, od badań randomizowanych do opisów przypadków. Autorzy wskazali znaczną niejednorodność metod i ograniczenia jakości, wspierając ostrożnie hipotezę występowania zjawiska. Nie oznacza to potwierdzenia jednej uniwersalnej sieci przyczynowej wszystkich dolegliwości ani wykazania skuteczności konkretnej terapii. W praktycznym czytaniu publikacji należy oddzielić charakter dowodu anatomicznego, mechanicznego i klinicznego.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PW55 | 247 rezultatów wyszukiwania nazwano liczbą uwzględnionych badań. | Rozdziel identyfikację i selekcję. |
+| PW56 | 405 uczestników opisano jako 405 niezależnych eksperymentów. | Jednostki analizy są odrębne. |
+| PW57 | Wszystkie 20 prac nazwano randomizowanymi próbami. | Zachowaj różnorodność projektów. |
+| PW58 | Opis mechaniki przedstawiono jako potwierdzenie skuteczności terapii. | Inny typ pytania i wyniku. |
+| PW59 | Obserwacje z różnych okolic połączono w uniwersalny model bez ograniczeń. | Zachowaj zakres anatomiczny i warunki. |
+| PW60 | Brak jednoznacznego rozstrzygnięcia potraktowano jako brak zjawiska. | Odróżnij niepewność od wyniku ujemnego. |
+
+**Ćwiczenie:** oblicz 20/247 ≈ 8,1%, udział prac w syntezie względem podanej liczby wyszukanych. Nie jest to odsetek osób, u których wystąpiło zjawisko. Wybierz trzy fikcyjne zdania i przypisz do opisu struktury, hipotezy mechanicznej albo wniosku klinicznego, wskazując brakujący typ dowodu. Bez rzeczywistych badań, prowokacji i zabiegów. H5P pozostaje powiązany.
 
 
 ## Źródła
@@ -208,5 +224,7 @@ W modelowym raporcie wyodrębnij trzy pola: badana struktura, typ wskaźnika i o
 Rycina 3: Pirri i wsp. [pełny artykuł i podpis ryciny](https://www.mdpi.com/2075-4418/12/9/2195), DOI 10.3390/diagnostics12092195, CC BY 4.0. Źródło czeskie: Uniwersytet Karola, [Přehled fascií](https://anatomie.lf2.cuni.cz/sites/anatomie/files/page/files/2026/predpitevni_prednaska_4_fascie.pdf). Odczyt 30.12.2026, odsyłacze bez reprodukcji.
 
 10. Park YH, Kim HJ, Kim W, Choi JW. Reliability of Ultrasound Measurement of Plantar Fascia Thickness: A Systematic Review. J Am Podiatr Med Assoc. 2023;113(4):21-024. [PMID 37715979](https://pubmed.ncbi.nlm.nih.gov/37715979/), doi:10.7547/21-024. EN, abstrakt odczytano 30.12.2026.
+
+11. Ajimsha MS, Shenoy PD, Surendran PJ, Jacob P, Bilal MJ. Evidence of in-vivo myofascial force transfer in humans — a systematic scoping review. J Bodyw Mov Ther. 2022;32:183–195. [PMID 36180147](https://pubmed.ncbi.nlm.nih.gov/36180147/), doi:10.1016/j.jbmt.2022.05.006. EN, abstrakt odczytano 30.12.2026.
 
 Abstrakty EN odczytano 30.12.2026; odsyłacze bez reprodukcji rycin. Recenzja anatomiczna i kliniczna otwarta.
