@@ -120,6 +120,21 @@ Materiały edukacyjne Państwowej Inspekcji Sanitarnej [7] podkreślają stosowa
 
 **Warsztat:** przygotuj modelowy plakat dla opiekunów, obejmujący zachowanie etykiety, niedostępność dla dzieci, niewykonywanie eksperymentów i pierwszeństwo uzyskania pomocy. Partner sprawdza czytelność i poprawność komunikatu. Nie wykonuj rzeczywistej kontroli produktów. H5P pozostaje powiązany.
 
+## Pracownia informacji o bezpiecznym przechowywaniu i utylizacji
+
+Portal Pacjent.gov.pl [8] oraz Ministerstwo Zdrowia [9] podkreślają znaczenie zachowania oryginalnego opakowania, przestrzegania warunków określonych przez producenta i zabezpieczania produktów leczniczych przed dostępem dzieci. Informacja o zasadach przechowywania powinna być zrozumiała także dla osób, które okresowo opiekują się dzieckiem lub innym domownikiem. Nieaktualne lub nieczytelne oznaczenia należy wyjaśnić z farmaceutą; zbędne leki przekazuje się do właściwego punktu zbiórki zgodnie z zasadami lokalnymi. Nie przygotowujemy demonstracji z rzeczywistymi produktami i nie klasyfikujemy preparatów według szkodliwości.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TZ13 | Fikcyjna instrukcja jest nieczytelna. | Uzyskaj dostępne, wiarygodne wyjaśnienie. |
+| TZ14 | Informację przekazano tylko jednej osobie pełniącej opiekę. | Zaplanuj jasne przekazanie zasad właściwym dorosłym. |
+| TZ15 | Brak informacji o miejscu bezpiecznej zbiórki. | Sprawdź oficjalne zasady gminy lub zapytaj farmaceutę. |
+| TZ16 | Znajomość zasad utożsamiono z wykonaniem zabezpieczenia. | Oddziel informację i potwierdzony stan. |
+| TZ17 | W rzeczywistym podejrzeniu zatrucia oczekuje się na sporządzenie listy. | Natychmiast wezwij 112. |
+| TZ18 | Do ćwiczenia proponuje się przynieść realne produkty. | Użyj wyłącznie fikcyjnych kart. |
+
+**Warsztat:** opracuj krótką, czytelną kartę profilaktyczną z czterema polami: zasada, źródło, odpowiedzialna osoba i status. W 10 fikcyjnych kartach sześć zawiera źródło i cztery potwierdzoną informację o przekazaniu zasad. Liczby opisują dokumenty, nie ryzyko zatrucia. Nie testujemy zabezpieczeń na dzieciach. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. World Health Organization. Guidelines for establishing a poison centre [Internet]. 2020 [cyt. 24.12.2026]. https://www.who.int/publications/i/item/9789240009523
@@ -131,5 +146,8 @@ Materiały edukacyjne Państwowej Inspekcji Sanitarnej [7] podkreślają stosowa
 6. Pacjent.gov.pl. [Co robić w przypadku zatrucia?](https://pacjent.gov.pl/co-robic-w-przypadku-zatrucia). PL, odczyt 30.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 7. Państwowa Inspekcja Sanitarna, PSSE w Obornikach. [Świąteczne porządki? Sprzątaj bezpiecznie](https://www.gov.pl/web/psse-oborniki/swiateczne-porzadki-sprzataj-bezpiecznie). PL, odczyt 30.12.2026. Parafraza autorska; scenariusz edukacyjny.
+
+8. Pacjent.gov.pl. [Jak przechowywać leki](https://pacjent.gov.pl/jak-przechowywac-leki). PL, odczyt 30.12.2026.
+9. Ministerstwo Zdrowia. [Przechowywanie i utylizacja leków](https://www.gov.pl/web/zdrowie/przechowywanie-i-utylizacja-lekow). PL, odczyt 30.12.2026. Parafrazy autorskie; scenariusz profilaktyczny.
 
 **Status:** opracowanie szkoleniowe do niezależnej recenzji toksykologicznej i testu importu Moodle.
