@@ -114,6 +114,21 @@ Badanie dotyczące nieswoistych chorób zapalnych jelit [6] porównywało samooc
 
 **Ćwiczenie:** różnica 79−49 wynosi 30 punktów procentowych dla dwóch miar zgodności. Nie opisuje efektu leczenia. Opracuj zwięzłe przekazanie fikcyjnego przypadku, rozdzielając relację, cytowaną informację medyczną, ograniczenie funkcji i uzgodniony kontakt. Nie reprodukujemy skal ani nie podejmujemy decyzji klinicznych. H5P pozostaje powiązany.
 
+## 8c. Pracownia jasności informacji o remisji
+
+Huisman i wsp. [7] analizowali informacje kierowane do pacjentów na stronach poświęconych nieswoistym chorobom zapalnym jelit. W opisie wyników 55,6% analizowanych stron definiowało remisję wyłącznie w odniesieniu do kontroli objawów, a 44,4% uwzględniało również kontrolę zapalenia. Utrzymywanie się objawów w remisji omawiano na 21,7% stron. Są to odsetki zasobów informacyjnych, nie częstość występowania dolegliwości wśród pacjentów. Nie wolno też automatycznie przypisywać utrzymujących się objawów jednemu mechanizmowi. Materiał do zajęć umożliwia krytyczną ocenę języka informacyjnego bez udzielania porad medycznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GH13 | Odsetek stron potraktowano jako odsetek chorych. | Zachowaj jednostkę analizy. |
+| GH14 | Definicję remisji na stronie utożsamiono z aktualnym wynikiem osoby. | To ogólna treść, nie indywidualna ocena. |
+| GH15 | Dwie strony zawierają różne definicje; wybrano dowolnie jedną. | Zapisz zakres, źródło i datę. |
+| GH16 | Utrzymująca się dolegliwość nazwana dowodem nieprawdziwej relacji. | Nie neguj doświadczenia. |
+| GH17 | Wnioski badania treści stron przeniesiono na skuteczność leczenia. | To badanie informacji, nie efektu terapeutycznego. |
+| GH18 | Nagłe ciężkie pogorszenie ma czekać na porównanie artykułów. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** przygotuj neutralne objaśnienie dwóch fikcyjnych materiałów, w których słowo „remisja” ma wyraźnie odmienne zakresy. Zaznacz, że pytania o aktualny stan osoby należy skierować do właściwego zespołu. Nie ustalaj przyczyny objawów, nie proponuj leczenia ani odstawienia leków. H5P pozostaje powiązany.
+
 ## 9. Źródła
 
 1. American Gastroenterological Association. C. diff infection: What patients with IBD should know [Internet]. 2026 [cyt. 24 XII 2026]. Dostępne: https://patient.gastro.org/c-diff-what-patients-with-ibd-should-know/
@@ -124,5 +139,7 @@ Badanie dotyczące nieswoistych chorób zapalnych jelit [6] porównywało samooc
 5. Correlations Between Gastrointestinal Symptoms and Endoscopic-Histologic Disease Activity in Adults with Ulcerative Colitis. [PMID 37268795](https://pubmed.ncbi.nlm.nih.gov/37268795/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji skali.
 
 6. Concordance and Discordance Between Patient-reported Remission, Patient-reported Outcomes, and Physician Global Assessment. [PMID 36179129](https://pubmed.ncbi.nlm.nih.gov/36179129/). EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji skal.
+
+7. Huisman D, Burrows T, Sweeney L, Bannister K, Moss-Morris R. 'Symptom-free' when inflammatory bowel disease is in remission: Expectations raised by online resources. Patient Educ Couns. 2024;119:108034. [PMID 37952400](https://pubmed.ncbi.nlm.nih.gov/37952400/), DOI 10.1016/j.pec.2023.108034. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna otwarta.
 
 Status: rozbudowane opracowanie praktyczne podrozdziału 55.1. Do niezależnej recenzji klinicznej i próbnego importu Moodle.
