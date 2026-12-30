@@ -59,6 +59,7 @@
    - 2.2.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.2.3. Przypadek kliniczny, dokumentacja i samoocena
 2.3. Wywiad noworodkowy
+   - [Materiał praktyczny](2_3_wywiad_noworodkowy.md) · [H5P](h5p/02_03_cztery_pola_wywiadu_noworodkowego.h5p)
    - 2.3.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 2.3.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.3.3. Przypadek kliniczny, dokumentacja i samoocena
