@@ -115,6 +115,22 @@ Polscy badacze Szylling i wsp. [5] zaprosili do badania aplikacji 198 dorosłych
 **Ćwiczenie:** 131/198 ≈ 66,2%, 163/198 ≈ 82,3%; to miary odmiennych zdarzeń. Nie odejmuj ich jako odsetka rezygnacji z leczenia. Wybierz neutralny sposób opisu brakujących informacji. H5P pozostaje powiązany.
 
 
+## 10. Stacja H. Kontekst sezonowy i odrębne źródła danych
+
+Badanie aerobiologiczne w Lublinie [6] opierało się na pomiarach pyłku bylicy z lat 2001–2022, z analizą zależności między parametrami sezonu a warunkami meteorologicznymi. W odrębnym opracowaniu z Wrocławia [7] analizowano sezony bylicy z lat 2002–2011, a moment ich rozpoczęcia zależał od roku oraz przyjętej metody wyznaczenia sezonu. Dane te opisują pomiary środowiskowe w określonych miejscach i okresach. Nie są indywidualnym pomiarem narażenia osoby prowadzącej dzienniczek. Kalendarz pylenia sam nie potwierdza przyczyny objawu ani wskazania do zmiany leczenia.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| DA31 | Lokalny pomiar w Lublinie przypisano osobie przebywającej w innej miejscowości. | Zachowaj zakres przestrzenny. |
+| DA32 | Średni początek sezonu uznano za datę obowiązującą w każdym roku. | Rozdziel średnią i poszczególne lata. |
+| DA33 | Rejestr objawów utożsamiono z pomiarem pyłku. | Są to odrębne źródła. |
+| DA34 | Brak odczytu stacji zapisano jako zerową ekspozycję. | Oznacz brak pomiaru, nie wartość zerową. |
+| DA35 | Sezon jednego rodzaju pyłku przypisano wszystkim roślinom. | Zachowaj nazwę badanej grupy. |
+| DA36 | Zbieżność dat dwóch wpisów nazwano dowodem alergii. | Wniosek przyczynowy wymaga właściwej oceny. |
+
+**Ćwiczenie:** zestaw trzy fikcyjne dni dzienniczka z abstrakcyjnym rejestrem środowiskowym. Oznacz zgodność daty, dostępność informacji i niewiadome. Nie odtwarzaj rzekomych aktualnych poziomów pyłku i nie stosuj progów klinicznych. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Quality of patient-reported outcome data captured using paper and interactive voice response diaries in an allergic rhinitis study: is electronic data capture really better? [PMID 15049397](https://pubmed.ncbi.nlm.nih.gov/15049397/), EN, odsyłacz do abstraktu, odczyt 30.12.2026.
@@ -126,5 +142,8 @@ Polscy badacze Szylling i wsp. [5] zaprosili do badania aplikacji 198 dorosłych
 4. Kvedarienė V i wsp. Mobile health app for monitoring allergic rhinitis and asthma in real life in Lithuanian MASK-air users. Clin Transl Allergy. 2022;12(9):e12192. [PMID 36178186](https://pubmed.ncbi.nlm.nih.gov/36178186/), DOI 10.1002/clt2.12192. EN, abstrakt odczytano 30.12.2026.
 
 5. Szylling A, Samoliński B, Raciborski F i wsp. Factors that influence user adherence of the Mask-air® application. Clin Transl Allergy. 2025;15(4):e70054. [PMID 40229918](https://pubmed.ncbi.nlm.nih.gov/40229918/), DOI 10.1002/clt2.70054. EN, abstrakt odczytano 30.12.2026.
+
+6. Global warming contributes to reduction in the intensity of Artemisia pollen seasons in Lublin, central-eastern Poland. [PMID 38940101](https://pubmed.ncbi.nlm.nih.gov/38940101/), EN, abstrakt odczytano 30.12.2026.
+7. Types of Artemisia pollen season depending on the weather conditions in Wrocław (Poland), 2002–2011. [PMID 24503945](https://pubmed.ncbi.nlm.nih.gov/24503945/), EN, abstrakt odczytano 30.12.2026.
 
 Niezależna recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów. Rozdział główny pozostaje nienaruszony.
