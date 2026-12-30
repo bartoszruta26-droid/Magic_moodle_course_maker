@@ -175,6 +175,21 @@ W KKK 1886–1889 [11] życie społeczne jest rozpatrywane w odniesieniu do wart
 
 **Warsztat:** opracuj fikcyjny plan poprawy dostępności zajęć. Określ osobę, której sprawa dotyczy, oczekiwany cel, dopuszczalne środki oraz dowód wykonania. Nie wymuszaj deklaracji przekonań i nie rozstrzygaj realnych sporów. H5P pozostaje powiązany.
 
+## Pracownia uczestnictwa: głos, dostępność i współodpowiedzialność
+
+Kompendium nauki społecznej Kościoła, nr 189–191 [12], łączy uczestnictwo z pomocniczością. Udział we wspólnocie nie sprowadza się do obecności przy podejmowaniu decyzji; obejmuje też możliwość wnoszenia własnego wkładu oraz ograniczanie przeszkód dla osób pomijanych. W praktyce nie wystarczy uznać, że każdy formalnie otrzymał zaproszenie. Trzeba jeszcze sprawdzić, czy informacja jest dla uczestników zrozumiała, sposób zgłaszania uwag dostępny i czy decyzja uwzględnia rzeczywiste potrzeby. Uczestnictwo ma respektować wolność osoby, nie może służyć wymuszaniu deklaracji światopoglądowych.
+
+| Karta | Sytuacja modelowa | Rozwiązanie |
+|---|---|---|
+| SO43 | Zaproszenie umieszczono w formie niedostępnej dla części grupy. | Udostępnij równorzędną formę tekstową. |
+| SO44 | Pojedynczą obecność uznano za poparcie każdej decyzji. | Rozróżnij obecność i wyrażone stanowisko. |
+| SO45 | Jedna osoba odpowiada za wszystkie decyzje grupy. | Wyjaśnij role, granice i sposób konsultacji. |
+| SO46 | Zgłoszenie trudności nazwano uchylaniem się od obowiązku. | Rozpoznaj przeszkodę bez oceniania intencji. |
+| SO47 | Zgodę na zajęcia połączono z obowiązkową deklaracją przekonań. | Rozdziel uczestnictwo i dobrowolność deklaracji. |
+| SO48 | Propozycję odrzucono bez wyjaśnienia. | Przekaż rzeczowe uzasadnienie i możliwość dialogu. |
+
+**Warsztat:** przygotuj schemat konsultacji fikcyjnego harmonogramu zajęć. Spośród 20 modelowych osób 16 dostało zrozumiałe zaproszenie, a 12 przesłało odpowiedź. To odpowiednio 80% i 60% całej grupy, ale odpowiedź nie musi oznaczać aprobaty. Zaproponuj alternatywną, dostępną drogę udziału i sposób dokumentowania zgłoszeń bez danych wrażliwych. Oceniaj przejrzystość decyzji, a nie osobiste przekonania uczących się. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Katechizm Kościoła Katolickiego. Dobro wspólne, 1905–1912. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.index.html).
@@ -195,5 +210,7 @@ W KKK 1886–1889 [11] życie społeczne jest rozpatrywane w odniesieniu do wart
 10. KKK 1883–1885. [Wspólnotowy charakter powołania człowieka](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_1/i_human-vocation.index.html), EN; [ES](https://www.vatican.va/archive/catechism_sp/p3s1c2a1_sp.html), odczyt 30.12.2026. Parafraza autorska.
 
 11. KKK 1886–1889. [Conversion and Society](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_1/ii_conversion_and_society.html), EN; [IT](https://www.vatican.va/archive/catechism_it/p3s1c2a1_it.htm), odczyt 30.12.2026. Parafraza autorska.
+
+12. Papieska Rada Iustitia et Pax. Kompendium nauki społecznej Kościoła, 189–191. [PL](https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_pl.html), [ES](https://www.vatican.va/content/dam/wss/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_sp.html), odczyt 30.12.2026. Parafraza autorska.
 
 Dostęp: 24, 29 i 30.12.2026. Wymagane niezależna recenzja, dalsza rozbudowa do standardu pełnej lekcji i próba importu Moodle.
