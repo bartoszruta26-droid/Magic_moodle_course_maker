@@ -1,0 +1,243 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>7.3 / 1 Nagła duszność przy nowym jednostro</text>
+    </name>
+    <questiontext format="html">
+      <text>Nagła duszność przy nowym jednostronnym obrzęku nogi poza placówką. Co robisz najpierw?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Przerywam badanie i wzywam 112</text>
+      <feedback format="html">
+        <text>Trafnie. Możliwa zatorowość wymaga natychmiastowej pomocy.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Mierzę obie łydki</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Możliwa zatorowość wymaga natychmiastowej pomocy.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Masuję łydkę</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Możliwa zatorowość wymaga natychmiastowej pomocy.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.3 / 2 Po ucisku pozostał dołek. Co wynika</text>
+    </name>
+    <questiontext format="html">
+      <text>Po ucisku pozostał dołek. Co wynika z próby?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>W tym miejscu występuje obrzęk dołkowy</text>
+      <feedback format="html">
+        <text>Trafnie. Dołek opisuje reakcję tkanek. Może wystąpić także we wczesnym obrzęku limfatycznym.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wykluczono obrzęk limfatyczny</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Dołek opisuje reakcję tkanek. Może wystąpić także we wczesnym obrzęku limfatycznym.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Potwierdzono niewydolność serca</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Dołek opisuje reakcję tkanek. Może wystąpić także we wczesnym obrzęku limfatycznym.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.3 / 3 Jak porównać obwody na dwóch wizyta</text>
+    </name>
+    <questiontext format="html">
+      <text>Jak porównać obwody na dwóch wizytach?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Powtórzyć pozycję i odległość od punktu kostnego</text>
+      <feedback format="html">
+        <text>Trafnie. Zmiana poziomu lub napięcia taśmy może naśladować zmianę obrzęku.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wybrać dowolny poziom</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Zmiana poziomu lub napięcia taśmy może naśladować zmianę obrzęku.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Mocniej napiąć taśmę przy drugim pomiarze</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Zmiana poziomu lub napięcia taśmy może naśladować zmianę obrzęku.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.3 / 4 Czy brak chełbotania wyklucza ropie</text>
+    </name>
+    <questiontext format="html">
+      <text>Czy brak chełbotania wyklucza ropień?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Nie, zbiornik może leżeć głęboko</text>
+      <feedback format="html">
+        <text>Trafnie. Przy wątpliwościach klinicysta może wykorzystać USG.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tak, zawsze</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Przy wątpliwościach klinicysta może wykorzystać USG.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Tak, jeśli skóra jest ciepła</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Przy wątpliwościach klinicysta może wykorzystać USG.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.3 / 5 Jak opisać rumień 2 cm ze stwardnie</text>
+    </name>
+    <questiontext format="html">
+      <text>Jak opisać rumień 2 cm ze stwardnieniem 4 cm?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Zapisać oba wymiary oddzielnie</text>
+      <feedback format="html">
+        <text>Trafnie. Granice widoczne i wyczuwalne mogą się różnić.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Podać średnią 3 cm</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Granice widoczne i wyczuwalne mogą się różnić.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Opisać tylko barwę</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Granice widoczne i wyczuwalne mogą się różnić.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.3 / 6 Badany odmawia badania pachwiny. Ja</text>
+    </name>
+    <questiontext format="html">
+      <text>Badany odmawia badania pachwiny. Jak postąpić?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Uszanować decyzję i zapisać brak oceny</text>
+      <feedback format="html">
+        <text>Trafnie. Zgoda dotyczy konkretnego zakresu i może zostać cofnięta.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wpisać wynik prawidłowy</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Zgoda dotyczy konkretnego zakresu i może zostać cofnięta.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Kontynuować przez ubranie</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Zgoda dotyczy konkretnego zakresu i może zostać cofnięta.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.3 / 7 Tkliwy węzeł przy ranie dłoni. Jaki</text>
+    </name>
+    <questiontext format="html">
+      <text>Tkliwy węzeł przy ranie dłoni. Jaki wniosek jest uzasadniony?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Możliwy odczyn regionalny wymagający oceny</text>
+      <feedback format="html">
+        <text>Trafnie. Tkliwość jest nieswoista. Ważne są też lokalizacja i przebieg.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pewne zakażenie bakteryjne</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Tkliwość jest nieswoista. Ważne są też lokalizacja i przebieg.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Nowotwór wykluczony</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Tkliwość jest nieswoista. Ważne są też lokalizacja i przebieg.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>7.3 / 8 Ból szybko narasta daleko poza wido</text>
+    </name>
+    <questiontext format="html">
+      <text>Ból szybko narasta daleko poza widoczne ognisko, stan ogólny się pogarsza. Co dalej?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Natychmiastowa pomoc ratunkowa</text>
+      <feedback format="html">
+        <text>Trafnie. Podejrzenie głębokiego zakażenia wymaga działania przed pojawieniem się późnych zmian.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Kontrola za tydzień</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Podejrzenie głębokiego zakażenia wymaga działania przed pojawieniem się późnych zmian.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czekanie na martwicę</text>
+      <feedback format="html">
+        <text>Wróć do uzasadnienia. Podejrzenie głębokiego zakażenia wymaga działania przed pojawieniem się późnych zmian.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
