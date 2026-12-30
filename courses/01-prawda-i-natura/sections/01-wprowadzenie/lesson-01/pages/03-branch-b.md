@@ -66,6 +66,23 @@ W *Hermeneutyce* (De interpretatione), rozdziały 6–7, Arystoteles rozróżnia
 
 Narysuj pięć prostokątów, zaznacz trzy. Zapisz cztery zdania o obecności i braku oznaczenia, następnie nadaj im wartości logiczne dla tego modelu. Zmień jedną kartę i sprawdź, które zdania zmieniły wartość. Wyjaśnij koledze, dlaczego nie każdy spór o regułę ogólną wymaga przedstawiania przeciwnej reguły ogólnej. Nie zmieniaj punktacji lekcji i nie używaj przykładów dotyczących wartości osób. Żadna z kart nie zastępuje uzasadnienia źródłowego.
 
+## Dodatkowy wybór E: nieuzasadnione założenie i pozorne możliwości
+
+W podręczniku [OpenStax, Introduction to Philosophy, §5.5](https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies) przedstawiono błędy nieformalne, których rozpoznanie wymaga uwzględnienia znaczenia wypowiedzi i związku argumentów z problemem. Fałszywy dylemat pojawia się, gdy bez wystarczającej podstawy ograniczamy zakres możliwych odpowiedzi. Przyjęcie spornej tezy za przesłankę nie stanowi jej niezależnego uzasadnienia. Korekta argumentu służy wyjaśnieniu, a nie poniżaniu osoby.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| B19 | Zajęcia trzeba albo odwołać, albo przeprowadzić dokładnie według dawnego planu. | Rozważ inne dostępne możliwości, np. zmianę planu. |
+| B20 | Regulamin jest sprawiedliwy, ponieważ zawiera sprawiedliwe zasady. | Potrzebne jest niezależne uzasadnienie oceny zasad. |
+| B21 | Autor argumentu nie zna jednego terminu, więc wszystkie jego twierdzenia są fałszywe. | Sprawdź konkretne przesłanki i wnioski. |
+| B22 | Podczas dyskusji o dostępności materiału zmieniono temat na jego kolor. | Wróć do właściwego pytania. |
+| B23 | Skoro nie wykazaliśmy winy, musimy znać pełną przyczynę zdarzenia. | Nieustalona przyczyna pozostaje niewiadomą. |
+| B24 | Dwie propozycje są różne, więc jedna musi być nieuczciwa. | Różnica propozycji nie przesądza o intencjach. |
+
+**Warsztat:** wybierz B19 i B20. Rozpisz przesłanki i wniosek, podaj alternatywę lub brakującą rację. Następnie zaproponuj krótką odpowiedź, która przyznaje rozmówcy możliwość korekty bez oskarżeń. Nie zmieniamy konfiguracji lekcji ani punktacji; dotychczasowe H5P pozostaje powiązane.
+
 W projekcie lekcji przewidziano powrót do pytania lub przejście dalej. Skorzystaj z przycisków dostępnych po wdrożeniu. Nie zmieniono zasad oceniania; ich rzeczywiste działanie wymaga pilotażu Moodle.
 
 Źródła odczytano 27.12.2026, 28.12.2026 i 29.12.2026 (Arystoteles, Metafizyka IV), EN; odsyłacze bez reprodukcji tekstów. Arystoteles, De interpretatione 6–7, wersje EN i grecka, odczyt 29.12.2026.
+
+Dalsza lektura: [OpenStax, §5.5 Informal Fallacies](https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies), EN, odczyt 30.12.2026; parafraza i przykłady autorskie.
