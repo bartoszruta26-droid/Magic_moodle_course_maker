@@ -89,6 +89,21 @@ KKK 2430–2433 [4] omawia różnice interesów w życiu gospodarczym, potrzebę
 
 **Warsztat:** opracuj modelowy regulamin dostępu do szkolenia. Podaj dwa obiektywne kryteria, możliwość uzyskania wyjaśnienia i alternatywną drogę zgłoszenia trudności. Nie przesądzaj realnych sporów ani odpowiedzialności prawnej. H5P pozostaje powiązany.
 
+## 8. Pracownia E. Sprawiedliwość społeczna jako warunki rzeczywistego udziału
+
+KKK 1928–1932 [5] odnosi sprawiedliwość społeczną do warunków umożliwiających osobom uzyskanie tego, co im się należy, oraz do szacunku dla godności człowieka i jego praw. W szkole i pracy nie wystarczy ogłosić zasad, jeżeli istotne bariery utrudniają uczestnikom korzystanie z nich. Troska o dobro wspólne oznacza także uwagę skierowaną ku osobom potrzebującym wsparcia. Nie należy jednak zastępować ich głosu domysłami ani automatycznie rozstrzygać sporów prawnych na podstawie ogólnej zasady moralnej.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| SP25 | Regulamin jest dostępny wyłącznie w niedostępnej formie. | Rozważ równoważny sposób przekazania. |
+| SP26 | Potrzeby uczestnika określono bez wysłuchania go. | Pozwól mu opisać barierę dobrowolnie. |
+| SP27 | Zasady rozdziału zadań nie są jawne. | Ustal i komunikuj kryteria. |
+| SP28 | Sprawdzono tylko formalny dostęp, nie możliwość udziału. | Rozróżnij deklarację i praktykę. |
+| SP29 | Pomoc osobie uznano za podstawę jej niższej wartości. | Zachowaj równą godność. |
+| SP30 | Grupa domaga się ujawnienia prywatnej sytuacji. | Zaproponuj dane fikcyjne i ochronę prywatności. |
+
+**Warsztat:** przygotuj modelowy plan szkolenia dostępny w dwóch formach. Wskaż jawne kryteria, możliwość uzyskania wyjaśnienia i sposób oceny barier. W fikcyjnej grupie 15 osób 12 otrzymało instrukcję, dziewięć potwierdziło możliwość odczytu. Nie mnożymy tych liczb ani nie utożsamiamy otrzymania z dostępnością. Oceniaj odpowiedzialność organizacyjną, nie godność osób. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1807. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN, odczyt 30.12.2026.
@@ -97,3 +112,5 @@ KKK 2430–2433 [4] omawia różnice interesów w życiu gospodarczym, potrzebę
 3. KKK 2434–2435. [Economic activity and social justice](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/iv_economic_activity_and_social_justice.html), EN, odczyt 30.12.2026. Parafraza autorska; recenzja teologiczna i prawna otwarta.
 
 4. KKK 2430–2433. [Economic activity and social justice](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/iv_economic_activity_and_social_justice.index.html), EN; [ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a7_sp.html), odczyt 30.12.2026. Parafraza autorska; recenzja prawna i teologiczna otwarta.
+
+5. KKK 1928–1932. [Social Justice](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/social_justice.html), [Respect for the Human Person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), EN, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
