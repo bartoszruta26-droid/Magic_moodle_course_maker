@@ -169,6 +169,21 @@ Gater i wsp. [10] opisali badania jakościowe wspierające opracowanie dziennicz
 
 **Ćwiczenie:** na trzech fikcyjnych opisach wypowiedzi zapisz treść słowami osoby, zakres czasowy, kontekst oraz informację nieustaloną. Wskaż, której informacji nie zawiera sam zapis. Nie reprodukujemy ADSD, nie przeprowadzamy wywiadów klinicznych. W realnym zagrożeniu natychmiast wezwać pomoc 112/999. H5P pozostaje powiązany.
 
+### Stacja G. Nasilenie objawu a kategoria zdarzenia w badaniu
+
+Tabberer i wsp. [11] przeprowadzili jakościowe wywiady z 28 dorosłymi osobami z astmą (20 w USA i osiem w Niemczech) oraz sześcioma lekarzami. Badano doświadczenie zdarzeń określanych w protokole jako umiarkowane zaostrzenia. Uczestnicy relacjonowali znaczne ograniczenia funkcjonowania, w tym w obszarze aktywności, codziennych obowiązków i samopoczucia. Określenie kategorii w metodyce badania nie jest równoznaczne z nasileniem pojedynczego odczucia. Nie oznacza też, że zaostrzenie nie wymaga profesjonalnej pomocy. W kursie porównujemy wyłącznie fikcyjne opisy i zapisujemy niepewność, nie klasyfikujemy klinicznie objawów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AS37 | 28 wywiadów osób i sześć wywiadów lekarzy nazwano 34 pacjentami. | Rozdziel typy uczestników. |
+| AS38 | Kategoria zdarzenia przesądza odczucie każdego uczestnika. | Zachowaj osobisty opis niezależnie od kategorii. |
+| AS39 | Dane z wywiadów potraktowano jako estymację częstości w populacji. | To jakościowe badanie doświadczenia. |
+| AS40 | Brak opisu obowiązków oznacza pełną sprawność. | Status pozostaje nieustalony. |
+| AS41 | Ocenę wpływu na codzienność utożsamiono z pomiarem czynności płuc. | Oddziel relację i wynik pomiaru. |
+| AS42 | Nagłe poważne trudności oddechowe mają czekać na wypełnienie formularza. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w modelowych 20 kartach 16 ma opis doświadczenia, 12 opis wpływu na codzienne obowiązki, dziesięć oba. Oba: 50%; tylko doświadczenie: sześć; tylko obowiązki: dwie; żadne: dwie. Opisz różnicę między kompletnością zapisu i nasileniem dolegliwości. Nie stosujemy danych do leczenia. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026, Box 1-2, rozdziały 1, 7 i 9. https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -187,5 +202,7 @@ Gater i wsp. [10] opisali badania jakościowe wspierające opracowanie dziennicz
 9. Schatz M, Zeiger RS, Yang SJ i wsp. The relationship of asthma impairment determined by psychometric tools to future asthma exacerbations. Chest. 2012;141(1):66–72. [PMID 21868465](https://pubmed.ncbi.nlm.nih.gov/21868465/), doi:10.1378/chest.11-0574. EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji narzędzi.
 
 10. Gater A, Nelsen L, Fleming S i wsp. Assessing Asthma Symptoms in Adolescents and Adults: Qualitative Research Supporting Development of the Asthma Daily Symptom Diary. Value Health. 2016;19(4):440–450. [PMID 27325336](https://pubmed.ncbi.nlm.nih.gov/27325336/), DOI 10.1016/j.jval.2016.01.007. EN, abstrakt odczytano 30.12.2026; bez reprodukcji narzędzia.
+
+11. Tabberer M, Wells JR, Chandler D i wsp. Patient experience of moderate asthma attacks: qualitative research in the USA and Germany. J Patient Rep Outcomes. 2022;6(1):117. [PMID 36414789](https://pubmed.ncbi.nlm.nih.gov/36414789/), DOI 10.1186/s41687-022-00506-2. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia fikcyjne.
 
 Źródła sprawdzono 24 i 30.12.2026. Materiał do recenzji klinicznej i próby importu Moodle; nie wykonano żadnych rzeczywistych badań.
