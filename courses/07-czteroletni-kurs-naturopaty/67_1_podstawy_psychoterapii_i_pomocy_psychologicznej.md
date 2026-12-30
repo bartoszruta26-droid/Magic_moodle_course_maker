@@ -182,6 +182,21 @@ WHO w pakiecie dotyczącym kompleksowych sieci usług zdrowia psychicznego [13] 
 Przygotuj fikcyjną mapę usług zawierającą ich zakres, źródło publicznej informacji, dostępność oraz nierozstrzygnięte kwestie. Nie dodawaj danych osobowych, nie podejmuj kontaktów ani nie składaj obietnic uzyskania świadczenia. H5P pozostaje powiązany.
 
 
+### Stacja N. Ciągłość wsparcia po pobycie w szpitalu
+
+Pakiet WHO dotyczący szpitalnych usług zdrowia psychicznego [15] przedstawia modele organizacji opieki w ramach ogólnego systemu zdrowotnego oraz powiązań ze społecznością. Podkreśla znaczenie praw osoby, jej uczestnictwa oraz powrotu do życia codziennego. Nie jest to instrukcja decydowania o przyjęciu, wypisie lub terapii. W ćwiczeniu sprawdzamy jedynie jakość informacji przekazanej między fikcyjnymi rolami.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PY43 | Zapis o możliwości kontaktu uznano za potwierdzoną wizytę. | Rozdziel dostępność i umówienie. |
+| PY44 | Wypis nazwano zakończeniem wszelkiego wsparcia. | Nie wyprowadzaj takiego wniosku bez odpowiednich informacji. |
+| PY45 | Dane o leczeniu mają być dostępne całej grupie. | Zachowaj poufność i uprawniony zakres. |
+| PY46 | Forma informacji jest niedostępna dla odbiorcy. | Zaproponuj równoważny sposób przekazu. |
+| PY47 | Niepotwierdzony kontakt opisano jako zrealizowany. | Zachowaj status oczekujący. |
+| PY48 | Realne zagrożenie ma czekać na spotkanie planowe. | Natychmiast wezwij 112. |
+
+Stwórz fikcyjną metrykę zawierającą zakres informacji, odpowiedzialną rolę, czas i status potwierdzenia. Nie zbieramy wywiadów, nie kontaktujemy się z placówkami i nie planujemy indywidualnych świadczeń. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Brief structured psychological treatment for adults with depression. https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/depression/brief-structured-psychological-treatment
@@ -205,5 +220,7 @@ Przygotuj fikcyjną mapę usług zawierającą ich zakres, źródło publicznej 
 
 13. WHO. [Comprehensive mental health service networks: promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025844), 2021, EN; odsyłacz do dokumentu, odczyt 30.12.2026.
 14. Rzecznik Praw Pacjenta. [Poznaj prawa pacjenta – prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji), PL, odczyt 30.12.2026; przed realnym zastosowaniem sprawdzić aktualną podstawę prawną.
+
+15. WHO. [Hospital-based mental health services: Promoting person-centred and rights-based approaches](https://www.who.int/publications/i/item/9789240025745), 2021, EN, odczyt 30.12.2026. Licencja publikacji CC BY-NC-SA 3.0 IGO; wyłącznie odsyłacz i własne ćwiczenia.
 
 Źródła sprawdzono 24, 29 i 30.12.2026. Cel rozbudowy 2500–3500 słów. Opracowanie czteroletniego kursu, wymagające niezależnej recenzji psychologiczno-klinicznej i próbnego importu Moodle.
