@@ -144,6 +144,21 @@ Usmani i wsp. [7] przeanalizowali literaturę z lat 2004–2016. Pierwsze wyszuk
 
 **Ćwiczenie:** przygotuj neutralną notatkę o fikcyjnej rozmowie, w której oddzielisz zgłaszane trudności, wcześniej udokumentowaną edukację i aktualnie nieustalony status. Nie przedstawiaj instrukcji używania urządzeń, nie wyznaczaj leku ani dawki. H5P pozostaje powiązany.
 
+## 6.4. Pracownia jakości informacji i przygotowania osoby edukującej
+
+Badanie związane z Uniwersytetem Medycznym w Poznaniu [8] porównywało jakość porad o stosowaniu inhalatorów udzielanych przez farmaceutów po szkoleniu i bez szkolenia. W badanym zbiorze średni czas rozmowy wynosił odpowiednio 5,5 i 3,0 minuty, a średnia ocena jakości porady 7,6 i 3,5 punktu. Nie są to miary skuteczności klinicznej leku ani dowód, że dłuższa rozmowa jest zawsze lepsza. Ocena przygotowania personelu, zakresu przekazanej informacji i rozumienia jej przez osobę to odrębne zadania. Uczymy się rozpoznawać potrzebę właściwego przeszkolenia zawodowego, nie techniki używania danego urządzenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| LI25 | Czas rozmowy uznano za pełną miarę jakości. | Zachowaj odrębne kryteria. |
+| LI26 | Wyniki punktowe przedstawiono jako minuty. | Popraw jednostki. |
+| LI27 | Średnią przypisano każdemu farmaceucie. | Rozróżnij grupę i jednostkę. |
+| LI28 | Opis porady nazwano potwierdzeniem zrozumienia. | Oznacz odrębny status. |
+| LI29 | Uczestnika oceniono za zgłoszenie trudności. | Zapewnij neutralną komunikację. |
+| LI30 | Fikcyjna karta ma rozstrzygać o zmianie leku. | Nie; skieruj pytanie do właściwego zespołu. |
+
+**Warsztat:** przygotuj modelowy opis rozmowy zawierający czas, zakres instruktażu udzielonego przez uprawnioną osobę, niewiadome i sposób dalszego wyjaśnienia. Nie wykonuj rzeczywistych prób. H5P pozostaje powiązany.
+
 ## 7. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -157,5 +172,7 @@ Usmani i wsp. [7] przeanalizowali literaturę z lat 2004–2016. Pierwsze wyszuk
 6. Inhalation technique-related errors after education among asthma and COPD patients using different types of inhalers — systematic review and meta-analysis. [PMID 40102397](https://pubmed.ncbi.nlm.nih.gov/40102397/), DOI 10.1038/s41533-025-00422-0. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 7. Usmani OS, Lavorini F, Marshall J i wsp. Critical inhaler errors in asthma and COPD: a systematic review of impact on health outcomes. Respir Res. 2018;19(1):10. [PMID 29338792](https://pubmed.ncbi.nlm.nih.gov/29338792/), DOI 10.1186/s12931-017-0710-y. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. The Influence of the Pharmacists' Training on the Quality and Comprehensiveness of Professional Advice Given in the Field of Inhalation Techniques in Community Pharmacies in Poland. [PMID 35206255](https://pubmed.ncbi.nlm.nih.gov/35206255/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Źródła sprawdzono 24 i 30.12.2026. Materiał do recenzji klinicznej i testu importu Moodle. Żadne rzeczywiste leki nie zostały podane.
