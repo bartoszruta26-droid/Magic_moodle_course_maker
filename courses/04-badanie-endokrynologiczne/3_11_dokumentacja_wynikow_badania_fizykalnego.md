@@ -1561,4 +1561,21 @@ W oparciu o [Dz.U. 2026 poz. 1391, § 4](https://eli.gov.pl/api/acts/DU/2026/139
 [H5P: wpis, korekta, karta, opis](h5p/03_11_wpis_korekta_karta_opis.h5p) — hotspoty, porównanie obrazów, autorski GIF i trzy zadania. Alternatywa tekstowa: tabela i dwie stacje. Źródła PL zweryfikowane 27.12.2026. Recenzja kliniczna, prawna i testy Moodle otwarte; pełny audyt wszystkich aktualizacji prawnych i klinicznych rozdziału pozostaje otwarty.
 
 
+## 34. Warsztat: brak wpisu a wpis niezgodny z obserwacją
+
+W retrospektywnym badaniu porównującym dokumentację papierową i nowo wdrożony elektroniczny system dokumentacji [26] przeanalizowano 500 początkowych notatek szpitalnych dla pięciu wybranych rozpoznań. Autorzy opisali więcej wpisów niezgodnych z oczekiwanymi obserwacjami w dokumentacji elektronicznej (24,4% wobec 4,4%) i więcej pominięć w dokumentacji papierowej (41,2% wobec 17,6%). Nie należy traktować tego porównania jednego ośrodka z określonego okresu wdrożenia jako oceny wszystkich współczesnych systemów. Wynik pokazuje, że kompletność i trafność dokumentacji są odrębnymi wymiarami; dłuższa notatka niekoniecznie jest lepsza.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| DF1 | Brak opisu cechy zamieniono na zapis prawidłowy. | Zachowaj status nieoceniony. |
+| DF2 | Szablon dopisał wynik niewykonanego badania. | Nie potwierdzaj nieprzeprowadzonej czynności. |
+| DF3 | Dwie wartości procentowe dotyczą odrębnych rodzajów niezgodności. | Nie łącz ich bez właściwych mianowników. |
+| DF4 | Wynik jednego wdrożenia uogólniono na wszystkie systemy. | Zachowaj zakres projektu. |
+| DF5 | Starszy opis skopiowano bez oznaczenia daty. | Odróżnij źródło historyczne od aktualnej obserwacji. |
+| DF6 | W sytuacji faktycznego zagrożenia oczekuje się na korektę szablonu. | Nie opóźniaj właściwej pomocy. |
+
+**Ćwiczenie:** różnica odsetków wpisów niezgodnych wynosi 20 punktów procentowych, a różnica pominięć, na korzyść dokumentacji elektronicznej w badanym zbiorze, 23,6 punktu procentowego. Nie są to odsetki błędów rozpoznania ani miary bezpieczeństwa wszystkich pacjentów. Przygotuj syntetyczne metryki: wpis, źródło, czas, status i ewentualna korekta. H5P z §33 pozostaje powiązany.
+
+26. [Comparison of accuracy of physical examination findings in initial progress notes between paper charts and a newly implemented electronic health record](https://pubmed.ncbi.nlm.nih.gov/27357831/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny. Recenzja kliniczna, prawna i Moodle otwarte.
+
 *Koniec rozdziału 3.11. Następny punkt konspektu: 4.1. Wprowadzenie do diagnostyki laboratoryjnej.*
