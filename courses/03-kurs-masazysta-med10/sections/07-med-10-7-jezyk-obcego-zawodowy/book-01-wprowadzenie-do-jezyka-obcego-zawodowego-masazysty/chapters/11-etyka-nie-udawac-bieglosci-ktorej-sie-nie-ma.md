@@ -164,6 +164,27 @@ Ortega i wsp. [10] opracowali zajęcia języka hiszpańskiego medycznego wykorzy
 
 **Ćwiczenie:** uczestnik przygotowuje fikcyjne ogłoszenie o godzinie wizyty, następnie usuwa niezrozumiałe skróty i sprawdza jego neutralność. W 20 modelowych komunikatach 14 ma prosty zapis, 12 zawiera potwierdzenie terminu, 10 oba: 50%. Liczba nie dowodzi biegłości językowej. Oceniana jest jasność i wskazanie ograniczeń, bez przekazywania dokumentacji klinicznej. H5P pozostaje powiązany.
 
+## Pracownia IX. Konsensus organizacyjny i odpowiedzialność w rozmowie
+
+Molina i wsp. [11] opisali proces Delphi dotyczący polityki kwalifikowanej oceny wielojęzycznej (QMA) dla studentów medycyny w USA. Projekt rozdzielał kwestie organizacji samego egzaminu od zagadnień wdrażania w placówkach szkoleniowych, w tym dostępności językowej, obowiązków osób nadzorujących, ograniczania uprzedzeń i monitorowania możliwości uczenia się. Dwie rundy ankiet doprowadziły do konsensusu we wszystkich rozpatrywanych obszarach według przyjętego progu 80%. Jest to uzgodnienie eksperckie, nie dowód skuteczności klinicznej ani polskie uprawnienie zawodowe. W naszej pracowni nie przeprowadzamy QMA ani egzaminu tłumaczy. Ćwiczymy uczciwe wskazanie granic komunikacji organizacyjnej.
+
+| Karta | Zwrot PL | Zwrot EN i cel |
+|---|---|---|
+| AW | „Mam sprawdzony zakres umiejętności organizacyjnych”. | My organisational communication skills have been assessed. — nazwij zakres. |
+| AX | „Nie mogę potwierdzić znaczenia tego dokumentu”. | I cannot confirm the meaning of this document. — nie zgaduj. |
+| AY | „Sprawdzę, kto może udzielić odpowiedzi”. | I will check who can answer this question. — właściwa osoba. |
+| AZ | „To ćwiczenie, a nie egzamin zawodowy”. | This is an exercise, not a professional qualification assessment. — granice. |
+| BA | „Wolę wyjaśnienie w innym języku”. | I prefer an explanation in another language. — uszanuj preferencję. |
+| BB | „Nie zakładam, że wszyscy mają tę samą biegłość”. | I do not assume everyone has the same proficiency. — unikaj uogólnienia. |
+
+### Stacja dialogowa: trzy wersje odpowiedzi
+
+Fikcyjna osoba prosi o potwierdzenie terminu, następnie zadaje pytanie dotyczące znaczenia niezrozumiałego załącznika. Wersja pierwsza odpowiedzi jest zbyt pewna, choć treść załącznika nie została zweryfikowana. Wersja druga odmawia jakiejkolwiek pomocy mimo dostępności odpowiednio wykwalifikowanej osoby. Wersja trzecia potwierdza uzgodniony termin, jawnie oznacza niewiadomą i wskazuje możliwość uzyskania właściwego wsparcia.
+
+Opracuj wersję trzecią w obu językach, przykładowo: „Termin wizyty jest potwierdzony. Nie mogę jednak zagwarantować poprawności interpretacji załącznika. Ustalmy, kto może udzielić właściwego wyjaśnienia”. EN: “The appointment is confirmed. However, I cannot guarantee that I have interpreted the attachment correctly. Let's find the appropriate person to explain it.”
+
+W fikcyjnej ankiecie 10 ekspertów osiem poparło propozycję: 8/10 = 80%. Nie oznacza to 80% skuteczności tej propozycji ani umiejętności osoby rozwiązującej zadanie. Kryterium zaliczenia: wskazanie zakresu, neutralny ton, odrębne oznaczenie niewiadomej i dostępnej drogi wyjaśnienia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. *Should I call an interpreter? How do physicians with second language skills decide?* [PubMed 23728026](https://pubmed.ncbi.nlm.nih.gov/23728026/). Badanie jakościowe; dostęp publiczny do opisu.
@@ -183,6 +204,8 @@ Ortega i wsp. [10] opracowali zajęcia języka hiszpańskiego medycznego wykorzy
 9. Biswas N, Warner G, Naumowicz M i wsp. A Qualified Multilingual Assessment for Medical Students: A Cohort Study. Cureus. 2026;18(2):e103433. [PMID 41835698](https://pubmed.ncbi.nlm.nih.gov/41835698/), DOI 10.7759/cureus.103433. EN, abstrakt odczytano 30.12.2026.
 
 10. Ortega P, Cisneros R, Park YS. Medical Spanish Graphic Activity: A MeGA Deliberate Practice Approach to Reducing Jargon Use With Spanish-Speaking Acute Care Patients. MedEdPORTAL. 2024;20:11377. [PMID 38173698](https://pubmed.ncbi.nlm.nih.gov/38173698/), DOI 10.15766/mep_2374-8265.11377. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia PL/EN odrębne od materiałów źródłowych.
+
+11. Molina RL, Bazan M, Martinez J, Diamond LC, Ortega P. Qualified Multilingual Assessment Policy for US Medical Students: A National Delphi Consensus Study. Teach Learn Med. 2026;38(3):382–390. [PMID 40819310](https://pubmed.ncbi.nlm.nih.gov/40819310/), DOI 10.1080/10401334.2025.2545906. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia PL/EN nie są testem QMA.
 
 Źródła odsyłaczowe, bez kopiowania cudzych grafik. Docelowo 2500–3500 słów, przynajmniej połowa praktyczna. Kurs prywatny nie zastępuje kwalifikacji państwowej ani certyfikacji językowej.
 
