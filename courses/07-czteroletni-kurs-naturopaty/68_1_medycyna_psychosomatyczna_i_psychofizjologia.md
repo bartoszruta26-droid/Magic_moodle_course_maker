@@ -179,6 +179,21 @@ W badaniu 931 dorosłych [11] porównywano wskaźniki wyprowadzane z sygnału fo
 
 **Ćwiczenie:** dwie abstrakcyjne serie A: 2, 4, 6 i B: 3, 4, 5 mają tę samą średnią 4, ale rozstępy odpowiednio 4 i 2. Nie są to dane psychofizjologiczne. Przygotuj metrykę źródła, definicji, jednostki i ograniczenia. Nie wykonujemy pomiarów ani interwencji. H5P pozostaje powiązany.
 
+## 13. Pracownia K. Miejsce rejestracji a różne właściwości sygnału
+
+W małym badaniu porównawczym z 2020 r. [13] analizowano jednoczesne zapisy fal tętna z czterech lokalizacji i odniesienie do EKG u pięciu zdrowych uczestników. Autorzy zauważyli, że niektóre miary PRV różniły się między miejscami rejestracji, pomimo niewielkich różnic średnich odstępów. Jest to przykład zależności porównywalności od rodzaju parametru i metryki urządzenia. Próba pięciu osób nie pozwala określić uniwersalnej skali różnic dla populacji. Nie można z niej wywnioskować, że dana lokalizacja pozwala wiarygodnie rozpoznać emocje lub chorobę psychiczną. Nie prowadzimy pomiarów, nie zmieniamy konfiguracji urządzeń ani nie wywołujemy stresu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PF43 | Cztery lokalizacje nazwano czterema niezależnymi osobami. | Zachowaj strukturę danych. |
+| PF44 | Zgodną średnią odstępów utożsamiono ze zgodnością wszystkich miar. | Rozdziel właściwości. |
+| PF45 | Pomiary z różnych miejsc połączono bez metryki. | Zapisz ograniczenie porównania. |
+| PF46 | Wynik małej próby uznano za normę całej populacji. | Określ zakres dowodów. |
+| PF47 | Wniosek urządzenia zastąpił samoopis emocji. | Nie dokonuj takiej zamiany. |
+| PF48 | Uczestnika proszono o eksperyment na sobie. | Wykorzystaj wyłącznie dane syntetyczne. |
+
+**Ćwiczenie:** dwa fikcyjne zestawy A: 1, 4, 7 i B: 3, 4, 5 mają tę samą średnią 4, lecz różne rozstępy, odpowiednio 6 i 2. Zapisz osobno charakterystykę średniej, zmienności i źródła danych. Liczby nie są parametrami HRV ani PRV. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Stress. https://www.who.int/news-room/questions-and-answers/item/stress
@@ -202,3 +217,5 @@ W badaniu 931 dorosłych [11] porównywano wskaźniki wyprowadzane z sygnału fo
 12. Carter JR, Jenkins NDM, Bigalke JA i wsp. [Guidelines for rigor and reproducibility of heart rate variability within human cardiovascular research](https://pubmed.ncbi.nlm.nih.gov/42495990/). Am J Physiol Heart Circ Physiol. 2026. DOI: 10.1152/ajpheart.00041.2026. EN, abstrakt odczytano 30.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
 
 Sprawdzenie źródeł: 24 i 30.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
+
+13. [Differences in pulse rate variability with measurement site](https://pubmed.ncbi.nlm.nih.gov/32085811/). J Physiol Anthropol. 2020;39(1):4. DOI 10.1186/s40101-020-0214-1. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja kliniczna i psychologiczna otwarta.
