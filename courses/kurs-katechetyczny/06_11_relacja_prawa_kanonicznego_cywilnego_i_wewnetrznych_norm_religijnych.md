@@ -93,6 +93,23 @@ Rozróżnij zapis faktów od oceny. Jeżeli autor proponuje formułę teologiczn
 
 Rubryka: źródła 4 pkt, zakres i adresat 4 pkt, rozróżnienie skutków 4 pkt, właściwość organu 4 pkt, ochrona godności 4 pkt. Minimum 16/20 w symulacji, bez błędu krytycznego polegającego na wymuszaniu praktyk religijnych, ukrywaniu krzywdy lub sugerowaniu nieistniejącego urzędu. Zaliczenie nie skutkuje nadaniem kompetencji prawnej ani kanonicznej.
 
+## 6A. Pracownia statutów i regulaminów
+
+Kan. 94–95 CIC [6] rozróżniają statuty ustanawiane zgodnie z prawem dla określonych zbiorowości, od reguł organizujących obrady, spotkania i celebracje. Krąg adresatów nie wynika wyłącznie z nazwy dokumentu; należy ustalić członkostwo, rolę, uczestnictwo oraz właściwy sposób ustanowienia normy. W katechezie nie zakładamy, że każdy uczestnik spotkania stał się członkiem danej organizacji. Regulamin nie zastępuje wymogów prawa państwowego ani kompetencji władzy kościelnej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SN1 | Ulotkę organizacyjną nazwano statutem kanonicznym. | Sprawdź sposób ustanowienia i podstawę prawną. |
+| SN2 | Gość staje się automatycznie członkiem wspólnoty. | Odróżnij uczestnictwo i członkostwo. |
+| SN3 | Regulamin spotkania uznano za przepis państwowy. | Zachowaj porządek i zakres. |
+| SN4 | Autor prywatnej propozycji występuje jako ustawodawca. | Ustal kompetencję, nie sam tytuł. |
+| SN5 | Wewnętrzny zapis zabrania poszukiwania pomocy. | Nie ograniczaj ochrony ani dostępu do właściwych organów. |
+| SN6 | Dwa dokumenty mają tę samą nazwę, ale inne wersje. | Ustal datę, źródło i zakres każdego. |
+
+**Warsztat:** opracuj cztery pola fikcyjnej metryki normy: źródło, adresat, kompetencja, skutek. Przedstaw dwóm grupom dokument oznaczony jako projekt i dokument oznaczony jako przyjęty regulamin. Nie przypisuj projektowi skutku obowiązującego prawa. W razie wątpliwości nazwij ją i określ, kto mógłby jej wyjaśnić. Kryterium oceny to poprawność klasyfikacji, nie deklaracja wiary.
+
+[H5P — cztery pola opisu normy](h5p/06_11_cztery_pola_opisu_normy.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: metryka oraz karty SN1–SN6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+
 ## 7. Źródła
 
 1. Konstytucja Rzeczypospolitej Polskiej z 2 kwietnia 1997 r., art. 25, 53. [Tekst urzędowy](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19970780483/U/D19970483Lj.pdf).
@@ -101,4 +118,6 @@ Rubryka: źródła 4 pkt, zakres i adresat 4 pkt, rozróżnienie skutków 4 pkt,
 4. Codex Iuris Canonici. Liber I, can. 7–22. [Stolica Apostolska](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html).
 5. Codex Iuris Canonici. Liber II, can. 208–223. [Stolica Apostolska](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html).
 
-Źródła sprawdzono 24.12.2026. Następny punkt programu: 6.12. Zasady rozwiązywania konfliktów norm. Przed publikacją wymagane są recenzja merytoryczna i próba importu Moodle.
+6. CIC. [Kan. 94–95, Statutes and rules of order](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann94-95_en.html). EN, odczyt 30.12.2026. Parafraza autorska; scenariusze fikcyjne.
+
+Źródła pierwotne sprawdzono 24.12.2026, uzupełnienie 30.12.2026. Następny punkt programu: 6.12. Zasady rozwiązywania konfliktów norm. Przed publikacją wymagane są recenzja merytoryczna i próba importu Moodle.
