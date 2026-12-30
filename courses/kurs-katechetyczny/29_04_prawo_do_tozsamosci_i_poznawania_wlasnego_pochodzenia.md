@@ -51,6 +51,21 @@ Przygotuj trzy neutralne zdania dla fikcyjnej osoby, która pyta o swoją histor
 
 W modelowym zestawie dziesięciu kart siedem zawiera oznaczenie źródła, sześć potwierdzony zakres informacji, cztery oba pola. Oba: 40%; tylko źródło: trzy; tylko zakres: dwie; żadne: jedna. To kontrola dokumentacji fikcyjnego ćwiczenia, nie miara tożsamości ani wartości osoby. Zaznacz niewiadome i właściwą rolę do ich wyjaśnienia.
 
+## 6.1. Pracownia głosu dziecka i ochrony prywatności
+
+Artykuł 12 Konwencji [3] przewiduje możliwość swobodnego wyrażania poglądów w sprawach dotyczących dziecka i uwzględniania ich w stopniu odpowiednim do wieku i dojrzałości. Artykuł 16 dotyczy ochrony przed bezprawną lub arbitralną ingerencją w prywatność, życie rodzinne, mieszkanie i korespondencję oraz bezprawnym naruszaniem czci. Udział w rozmowie nie oznacza obowiązku ujawniania osobistych informacji. Stosowanie konwencji w Polsce oraz zakres praw i obowiązków rodzicielskich wymagają rozważenia aktualnego prawa; RPD publikuje tekst i informacje o deklaracjach. Nie rozstrzygamy spraw indywidualnych.
+
+| Karta | Sytuacja modelowa | Rozwiązanie |
+|---|---|---|
+| TO7 | Dziecko wybiera fikcyjny przykład zamiast własnej historii. | Uznaj równoważną możliwość udziału. |
+| TO8 | Milczenie uznano za zgodę na publikację. | Nie wyprowadzaj zgody z milczenia. |
+| TO9 | Podano publicznie szczegóły rodzinne dla celów dyskusji. | Ogranicz materiał do fikcyjnego opisu. |
+| TO10 | Pogląd dziecka potraktowano jako wyrok w sprawie prawnej. | Rozdziel wysłuchanie i uprawnioną decyzję. |
+| TO11 | Pytanie osobiste zadano w sposób wymagający odpowiedzi przed grupą. | Zaproponuj neutralne zadanie bez ujawniania danych. |
+| TO12 | Obiecano absolutną poufność niezależnie od zagrożenia. | Wyjaśnij granice poufności i bezpieczną pomoc. |
+
+**Warsztat:** opracuj dwie formy tej samej fikcyjnej aktywności: wypowiedź o postaci literackiej lub pisemną refleksję bez danych rodzinnych. Oceń, czy obie zapewniają równy dostęp do zadania. Nie wymagaj deklaracji przekonań ani historii życia. W prawdziwej sytuacji krzywdy postępuj zgodnie z właściwą procedurą ochrony dziecka. H5P pozostaje powiązany.
+
 ## 7. H5P i kryteria oceny
 
 [H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO6. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
@@ -59,5 +74,7 @@ W modelowym zestawie dziesięciu kart siedem zawiera oznaczenie źródła, sześ
 
 1. KKK 2221–2222. [The Duties of Family Members](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), EN.
 2. ONZ. [Convention on the Rights of the Child, art. 7–8](https://www.ohchr.org/sites/default/files/crc.pdf#page=3), EN.
+
+3. ONZ. Convention on the Rights of the Child, art. 12 i 16. [EN](https://www.ohchr.org/sites/default/files/crc.pdf) · [Rzecznik Praw Dziecka, PL](https://bip.brpd.gov.pl/biuro-rzecznika-praw-dziecka-akty-prawne/konwencja-o-prawach-dziecka/), odczyt 30.12.2026. Parafraza autorska; recenzja prawna otwarta.
 
 Odczyt 30.12.2026. Parafrazy i karty autorskie; recenzja teologiczna, pedagogiczna, prawna i Moodle otwarte.
