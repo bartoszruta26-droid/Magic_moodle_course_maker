@@ -153,6 +153,21 @@ W przekrojowym badaniu przeprowadzonym w Bangalore [8] uczestniczyło 90 dorosł
 
 **Ćwiczenie:** trzy niezależne fikcyjne grupy mają średnie 8, 6 i 4. Różnica pomiędzy skrajnymi średnimi to 4 jednostki. Nie wynika z niej tempo zmian żadnego obiektu. W razie braku porównywalnego pomiaru oznacz niewiadomą. H5P pozostaje powiązany.
 
+## 12. Stacja J — postrzegana ilość a różne parametry geometryczne
+
+Robbins i wsp. [9] porównywali gęstość i średnicę włosów u 1099 kobiet zgłaszających subiektywną utratę włosów oraz 315 kobiet bez takiego zgłoszenia. Projekt obejmował zróżnicowane przedziały wieku w obu grupach i rozpatrywał znaczenie obu właściwości dla postrzeganej ilości włosów. Wyniki wskazywały, że same zmiany gęstości lub średnicy nie wyjaśniają w pełni obserwowanego doświadczenia. Proponowana miara złożona nie jest automatycznie uniwersalnym wskaźnikiem klinicznym dla wszystkich populacji. Wzajemne zależności między wiekiem a parametrami w badanym zbiorze nie pozwalają odtworzyć przyszłej zmiany u indywidualnej osoby. Nie oceniamy wyglądu ani nie wykonujemy zdjęć uczestników.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SG49 | Obie grupy opisano jako osoby o tej samej deklaracji. | Zachowaj kryterium grupowania. |
+| SG50 | Gęstość utożsamiono z grubością struktury. | Rozdziel właściwości. |
+| SG51 | Wynik złożony uznano za pełny opis doświadczenia osoby. | Zachowaj relację i odrębne pomiary. |
+| SG52 | Różnicę wieku w grupach nazwano obserwacją jednej osoby. | Rozdziel porównanie i zmianę podłużną. |
+| SG53 | Miara geometryczna stała się oceną wartości człowieka. | Nie utożsamiaj zdrowia ani wyglądu z godnością. |
+| SG54 | Wymagano fotografii uczestnika. | Zastosuj abstrakcyjne figury. |
+
+**Ćwiczenie:** figury A i B mają po dziesięć znaczników na tej samej powierzchni. Znaczniki A są szersze od B. Ich gęstość jest równa, lecz inna cecha geometryczna je różnicuje. Nie są to dane medyczne. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Comparison Between Trichoscopic and Histopathological Evaluations of Hair Parameters. [PMID 35592733](https://pubmed.ncbi.nlm.nih.gov/35592733/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; przykłady i grafiki fikcyjne. Recenzja kliniczna otwarta.
@@ -170,3 +185,5 @@ W przekrojowym badaniu przeprowadzonym w Bangalore [8] uczestniczyło 90 dorosł
 7. Anaba EL, Sani H. A Comparative Cross-Sectional Study of Hair Density and Hair Shaft Diameter of Different Severities of Anterior Scalp Marginal Traction Alopecia in Women. Skin Appendage Disord. 2025;11(3):207–214. [PMID 40475102](https://pubmed.ncbi.nlm.nih.gov/40475102/), DOI 10.1159/000543221. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 8. [A Clinico-Trichoscopic Analysis of Hair Density and Diameter Variability in Relation to Severity Grading of Female Pattern Hair Loss](https://pubmed.ncbi.nlm.nih.gov/36404884/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja otwarta.
+
+9. Robbins C, Mirmirani P, Messenger AG i wsp. [What women want - quantifying the perception of hair amount: an analysis of hair diameter and density changes with age in caucasian women](https://pubmed.ncbi.nlm.nih.gov/22524482/). Br J Dermatol. 2012;167(2):324–332. DOI: 10.1111/j.1365-2133.2012.11010.x. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
