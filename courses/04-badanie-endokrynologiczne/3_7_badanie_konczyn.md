@@ -800,6 +800,21 @@ W ramach zaliczenia uczestnik poprawia każdą kartę poprzez zapisanie źródł
 **[H5P — wynik, strona, metoda, brak](h5p/03_07_wynik_strona_metoda_brak.h5p)**: własna klikana infografika, cztery wybierane etapy pojęciowe, trzy decyzje z objaśnieniami i GIF 4 klatki/3,2 s bez zapętlenia. Autor: opracowanie kursowe z pomocą ChatGPT, 27.12.2026; bez cudzych ilustracji, dźwięku i danych pacjentów; nie ustalono osobnej licencji publicznej. Alternatywa tekstowa: sześć kart i obliczenia. Pakiet content-only, zależności w manifeście; test wykonania, dostępności i importu w Moodle otwarty.
 
 
+### 23.5. Pracownia rozróżniania celu badania i trafności diagnostycznej
+
+W norweskim badaniu wieloośrodkowym Dunker i wsp. [23] ocenili trafność monofilamentu wśród 506 osób z cukrzycą skierowanych do poradni neurologicznych w związku z oceną polineuropatii. Odniesieniem były kryteria konsensusu Toronto. Czułość wynosiła 0,60 (95% CI 0,55–0,66), swoistość 0,82 (0,75–0,87). Wyniki dotyczą tej populacji i tego celu, nie wszystkich możliwych zastosowań oceny czucia ochronnego. Różnice między podgrupami nie pozwalają wyznaczyć indywidualnego rozpoznania. Nie należy traktować prawidłowej odpowiedzi w pojedynczym badaniu jako wykluczenia polineuropatii, ani przenosić tej trafności na przewidywanie ryzyka owrzodzenia.
+
+| Karta | Materiał fikcyjny | Odpowiedź wzorcowa |
+|---|---|---|
+| K1 | Wynik opisano bez wskazania celu oceny. | Ustal, czy dokument dotyczył czucia ochronnego, czy diagnostyki polineuropatii. |
+| K2 | W opracowaniu pomylono czułość ze swoistością. | Ustal odpowiednie mianowniki względem standardu odniesienia. |
+| K3 | Badanie poradni specjalistycznej nazwano badaniem przesiewowym całej populacji. | Zachowaj kontekst skierowania i doboru osób. |
+| K4 | Brak wyniku drugiej strony określono jako wynik prawidłowy. | Zapisz stronę i niewiadomą osobno. |
+| K5 | Wynikowi przypisano rozpoznanie bez oceny specjalistycznej. | Oddziel obserwację od interpretacji klinicznej. |
+| K6 | Czułość testu nazwano prawdopodobieństwem choroby po wyniku ujemnym. | To różne miary zależne od innych mianowników. |
+
+**Warsztat rachunkowy:** dla syntetycznych 100 osób ze stanem według odniesienia i 100 osób bez niego, modelowe 60 wyników prawdziwie dodatnich i 82 prawdziwie ujemne oznaczają czułość 60%, swoistość 82%. Pozostałe wartości to 40 fałszywie ujemnych i 18 fałszywie dodatnich. To ilustracja rachunku, nie rekonstrukcja danych publikacji ani narzędzie diagnostyczne. Uczestnik klasyfikuje wyłącznie fikcyjne opisy; nie wykonuje testów na osobach ani nie formułuje zaleceń klinicznych.
+
 ## 24. Przypadki kliniczne
 
 ### Przypadek 1. Osłabienie mięśni proksymalnych
@@ -1224,6 +1239,8 @@ D. Wyłącznie wynik glikemii
 
 21. ADA Professional Practice Committee. [12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2027](https://doi.org/10.2337/dc27-S012). *Diabetes Care*. 50(Suppl 1):S296–S310. EN.
 22. ADA. [Summary of Revisions: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article-split/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes). EN. Odczyt metadanych i streszczenia zmian 27.12.2026; poprawiono DOI pozycji 2 według wydawcy. Nie przeprowadzono pełnej walidacji wszystkich zaleceń klinicznych rozdziału.
+
+23. Dunker Ø, Uglem M, Kvaløy MB, et al. Diagnostic accuracy of the 5.07 monofilament test for diabetes polyneuropathy: influence of age, sex, neuropathic pain and neuropathy severity. BMJ Open Diabetes Res Care. 2023;11(6):e003545. [PMID 37989346](https://pubmed.ncbi.nlm.nih.gov/37989346/). EN, abstrakt odczytano 30.12.2026; parafraza i ćwiczenia autorskie.
 
 ## 30. Wskazówki dla prowadzącego
 
