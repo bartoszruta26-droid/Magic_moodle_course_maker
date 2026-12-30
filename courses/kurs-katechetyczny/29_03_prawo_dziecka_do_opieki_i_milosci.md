@@ -165,6 +165,22 @@ Artykuł 2 Konwencji o prawach dziecka [11] nakłada na państwa strony obowiąz
 
 Warsztat: spośród 18 fikcyjnych planów 13 zawiera neutralne kryteria uczestnictwa, 12 przewiduje alternatywę przy barierze, dziewięć oba. Oba: 50%; tylko kryteria: cztery; tylko alternatywa: trzy; żadne: dwie. Przygotuj krótką korektę jednego planu bez zbierania danych o rodzinach. Wnioski dotyczą jakości organizacji, nie wartości ani wiary osób. H5P pozostaje powiązany.
 
+## 10. Pracownia K. Wsparcie dostosowane do rozwoju dziecka
+
+Artykuł 5 Konwencji o prawach dziecka [12] odnosi się do odpowiedzialności rodziców i innych właściwych opiekunów za ukierunkowanie dziecka przy korzystaniu z praw w sposób uwzględniający rozwój jego zdolności. Artykuł 14 ust. 2 odnosi tę zasadę również do wolności myśli, sumienia i wyznania. W katechezie można z tego wyprowadzić zadanie uwzględniania wieku, dojrzałości i potrzeb dziecka oraz unikania nacisku. Nie oznacza to automatycznego przenoszenia odpowiedzialności osoby dorosłej na małoletniego ani ustalania indywidualnych kompetencji prawnych w ćwiczeniu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OM49 | Dorosły odpowiada za dziecko, więc nie chce go wysłuchać. | Rozróżnij odpowiedzialność od prawa do wyrażania poglądu. |
+| OM50 | Samodzielność uznano za obowiązek podejmowania wszystkich decyzji. | Dostosuj wsparcie do rozwoju i zakresu odpowiedzialności. |
+| OM51 | Dziecko ma pytania o treść nauczania. | Wyjaśniaj z szacunkiem, bez wymuszania deklaracji. |
+| OM52 | Własną kategorię wieku przedstawiono jako treść Konwencji. | Sprawdź źródło, nie dopisuj normy. |
+| OM53 | Głos dziecka ma być ujawniony publicznie. | Chroń prywatność. |
+| OM54 | Wątpliwość dotycząca bezpieczeństwa została zignorowana. | Uznaj potrzebę ochrony i odpowiedniej pomocy. |
+
+**Ćwiczenie:** przygotuj dwie formy wyjaśnienia tego samego fikcyjnego zadania, dla młodszego i starszego uczestnika. Zachowaj wspólny cel, różnicując język oraz zakres wsparcia. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 166, 170–172](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, PL.
@@ -184,3 +200,5 @@ Warsztat: spośród 18 fikcyjnych planów 13 zawiera neutralne kryteria uczestni
 10. ONZ/OHCHR. Konwencja o prawach dziecka, [art. 13](https://www.ohchr.org/sites/default/files/crc.pdf#page=4) i [art. 17](https://www.ohchr.org/sites/default/files/crc.pdf#page=5), EN, odczyt 30.12.2026. Parafraza i karty autorskie; recenzja prawna i pastoralna pozostaje otwarta.
 
 11. ONZ/OHCHR. [Konwencja o prawach dziecka, art. 2](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=2), EN, odczyt 30.12.2026. Parafraza i karty autorskie; recenzja prawna i pastoralna pozostaje otwarta.
+
+12. ELI. [Konwencja o prawach dziecka, art. 5 i 14 ust. 2, Dz.U. 1991 poz. 526](https://eli.gov.pl/api/acts/DU/1991/526/text/T/D19910526L.pdf#page=3), PL, odczyt 30.12.2026. Parafraza i karty autorskie; recenzja prawna i pastoralna pozostaje otwarta.
