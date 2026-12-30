@@ -135,6 +135,21 @@ Kanony 39–41 CCEO [11] odnoszą się do zachowania i rozwijania obrządków Ko
 
 **Warsztat:** przygotuj neutralne objaśnienie dla fikcyjnej grupy, wskazując źródło kanoniczne, historyczne znaczenie tradycji oraz pytanie wymagające konsultacji specjalisty. Nie wykonuj obrzędów. H5P pozostaje powiązany.
 
+## Pracownia troski duszpasterskiej o wiernych innego Kościoła sui iuris
+
+CCEO kan. 192 §1 i 193 §1–3 [12] opisują zakres troski biskupa eparchialnego o powierzonych jego opiece wiernych, także należących do innego Kościoła sui iuris. Szczególne znaczenie ma stworzenie warunków zachowania ich własnego obrządku oraz relacji z właściwą hierarchią. Kanon 193 wskazuje również możliwość odpowiedniego zapewnienia opieki przez duchownych tego samego Kościoła, jeśli jest to możliwe, oraz określa zasady współpracy z patriarchami w przewidzianych sytuacjach. *De concordia inter Codices* [13] podkreśla potrzebę harmonijnego uwzględniania tradycji łacińskiej i wschodnich. Nie oznacza to automatycznej zmiany przynależności, ustanowienia parafii ani nabycia uprawnień przez uczestnika katechezy. Konkretne decyzje należą do kompetentnej władzy kościelnej.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| TA37 | Wierny zachowuje tradycję aleksandryjską poza rodzinnym krajem. | Nie utożsamiaj miejsca zamieszkania ze zmianą obrządku. |
+| TA38 | Współpraca duszpasterska ma oznaczać zanik tradycji antiocheńskiej. | Rozróżnij współpracę i zachowanie dziedzictwa. |
+| TA39 | Katecheta ogłasza utworzenie parafii na podstawie lektury kanonu. | Oddziel omówienie od aktu właściwej władzy. |
+| TA40 | Wypowiedź o trosce duszpasterskiej nazwano decyzją personalną. | Sprawdź rodzaj i zakres dokumentu. |
+| TA41 | Przynależność osoby ustalono z miejsca celebracji. | Nie wyprowadzaj takiego wniosku. |
+| TA42 | Uczestnika proszono o ujawnienie prywatnej historii kanonicznej. | Zastosuj przypadek fikcyjny. |
+
+**Warsztat:** opracuj neutralną notę o potrzebach fikcyjnej wspólnoty i źródłach wymagających konsultacji. Wskaż kompetentną rolę bez ustanawiania urzędów ani przypisywania konkretnej osobie władzy. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja generalna, 16 grudnia 2026](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), PL.
@@ -153,5 +168,8 @@ Kanony 39–41 CCEO [11] odnoszą się do zachowania i rozwijania obrządków Ko
 10. Dykasteria ds. Ewangelizacji. [Jubileusz Kościołów Wschodnich, komunikat z 12 maja 2025](https://press.vatican.va/content/salastampa/en/info/2025/05/12/250512a.html), EN, odczyt 30.12.2026. Parafraza autorska; recenzja specjalisty od liturgii wschodnich i prawa kanonicznego otwarta.
 
 11. Jan Paweł II. [Codex Canonum Ecclesiarum Orientalium, kan. 39–41](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, 1990; odczyt 30.12.2026. Parafraza autorska; przed zastosowaniem sprawdzić aktualne prawo i kompetencje.
+
+12. Jan Paweł II. [CCEO, kan. 192–193](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, 1990.
+13. Franciszek. [De concordia inter Codices](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2016/09/15/0646/01457.html), IT, 2016. Odczyt 30.12.2026. Parafrazy autorskie; recenzja kanonistyczna otwarta.
 
 Odczyt wszystkich 30.12.2026. Odsyłacze bez reprodukcji dokumentów. Tekst i zadania autorskie; porównanie z oryginalnym programem, recenzja i Moodle otwarte.
