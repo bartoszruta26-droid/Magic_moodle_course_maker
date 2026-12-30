@@ -85,6 +85,21 @@ W opracowaniu jakościowym [5] połączono przegląd literatury oraz rozmowy z o
 
 W 20 fikcyjnych rekordach 16 ma zapis języka, 12 ma preferencję tłumacza, dziewięć oba. Oba: 45%; tylko język: siedem; tylko preferencja: trzy; żadne: jedna. Nawet przy dwóch kompletnych polach status dostępności tłumacza może być nieznany. Przygotuj dwie dwujęzyczne metryki bez danych rzeczywistych osób i bez komunikacji z placówkami. H5P pozostaje powiązany.
 
+### Stacja H. Dostęp do tłumacza a potwierdzony rezultat rozmowy
+
+Kothari i wsp. [6] opisali wdrożenie cyfrowych usług tłumaczenia w amerykańskim systemie ochrony zdrowia. Średnia miesięczna liczba połączeń w 2022 r. wynosiła około 9700; pod koniec 2024 r. przekraczała 68 176. Zwiększenie liczby połączeń informuje o korzystaniu z usługi, ale nie jest samo w sobie wynikiem zdrowotnym. Autorzy zapowiadali dopiero ocenę wpływu na wyniki pacjentów. Dostępność cyfrowa nie znosi obowiązku poszanowania prywatności ani konieczności ustalenia preferencji językowej. Nie wdrażamy narzędzi, nie wysyłamy danych i nie wykonujemy rozmów z rzeczywistymi pacjentami.
+
+| Karta | Modelowy komunikat EN | Wersja PL i cel |
+|---|---|---|
+| TL19 | The number of calls is not the number of people. | Liczba połączeń nie jest liczbą osób. |
+| TL20 | The interpreter has been requested, but the connection is not confirmed. | Zamówiono tłumacza, ale połączenia nie potwierdzono. |
+| TL21 | Please confirm whether you can hear the interpreter. | Proszę potwierdzić, czy słychać tłumacza. |
+| TL22 | We can pause if you need more privacy. | Możemy przerwać, jeśli potrzebujesz większej prywatności. |
+| TL23 | The explanation has not yet been confirmed as understood. | Zrozumienie wyjaśnienia nie zostało jeszcze potwierdzone. |
+| TL24 | We cannot infer a clinical outcome from this service record. | Z tego zapisu usługi nie można wywnioskować rezultatu klinicznego. |
+
+Przygotuj dwa fikcyjne rejestry: połączenia z tłumaczem i status zakończenia rozmowy. W 20 wpisach 17 odnotowuje nawiązanie połączenia, 12 potwierdza uzyskanie zrozumiałej informacji, a 11 oba zdarzenia. Wspólnych zapisów jest 55%; tylko nawiązanie: sześć, tylko potwierdzenie: jeden, brak obu: dwa. Ten ostatni przypadek nie oznacza odmowy. Wersje PL/EN sprawdzają dwie osoby; każda wskazuje możliwość uzupełnienia zapisu bez ujawniania prywatnych danych.
+
 ## Źródła
 
 1. RPP. [Pacjent obcojęzyczny](https://nawigatorpacjenta.rpp.gov.pl/nawigator/system-ochrony-zdrowia-w-polsce/pacjent-obcojezyczny/), PL.
@@ -95,6 +110,8 @@ Odczyt 29.12.2026. Dialogi i grafika autorskie. Recenzja i Moodle otwarte.
 4. Flores G, Abreu M, Barone CP, Bachur R, Lin H. Errors of medical interpretation and their potential clinical consequences: a comparison of professional versus ad hoc versus no interpreters. Ann Emerg Med. 2012;60(5):545–553. [PMID 22424655](https://pubmed.ncbi.nlm.nih.gov/22424655/), doi:10.1016/j.annemergmed.2012.01.025, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez transkrypcji nagrań.
 
 5. [Electronic Health Record Data Collection Practices to Advance Standardization and Interoperability of Patient Preferences for Interpretation Services: Qualitative Study](https://pubmed.ncbi.nlm.nih.gov/39888652/), PMID 39888652, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji; recenzja językowa i prawna otwarta.
+
+6. Kothari U i wsp. Implementing system-wide digital medical interpretation: a framework for healthcare organizations. JAMIA Open. 2025;8(6):ooaf100. [PMID 41267856](https://pubmed.ncbi.nlm.nih.gov/41267856/), doi:10.1093/jamiaopen/ooaf100, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji dokumentacji.
 
 Zastąpiono ogólny szablon zabiegowy treścią adekwatną do tematu. Poprzednia wersja pozostaje w historii Git. Nie zmieniono programu ani konfiguracji.
 
