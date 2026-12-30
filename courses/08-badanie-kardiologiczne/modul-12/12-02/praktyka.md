@@ -59,11 +59,28 @@ W międzynarodowym badaniu Healthy Hearts Consortium [3] wykorzystano 9088 bada�
 
 **Ćwiczenie:** 8779/9088 ≈ 96,6%, czyli udział obrazów z jednej kategorii aparatury w publikacji, nie odsetek zdrowych osób w populacji. W syntetycznym rejestrze oznacz osobno metodę, populację odniesienia, rodzaj przedziału i zakres porównania. H5P pozostaje powiązany.
 
+## 6. Stacja D — ustrukturyzowany raport i oddzielna kontrola jakości
+
+W projekcie opisanym w materiałach AMIA [4] wdrożono ustrukturyzowane raportowanie CMR z przekazywaniem danych z oprogramowania wspomagającego segmentację. Lekarz oceniający obrazy nadal weryfikował i w razie potrzeby korygował segmentację. Autorzy ocenili m.in. kompletność parametrów, ujednolicenie raportów i deklarowaną efektywność pracy. W ankiecie odpowiedziało 18 spośród 25 zaproszonych lekarzy i osób szkolących się; 14 z 18 respondentów zgłaszało zwiększoną efektywność raportowania. Nie jest to odsetek poprawnych diagnoz ani bezpośrednio zmierzona korzyść kliniczna dla pacjentów. Automatyczne przeniesienie danych nie zastępuje odpowiedzialnego sprawdzenia ich źródła i poprawności.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| MR13 | 18 respondentów nazwano 18 pacjentami. | Rozdziel jednostki. |
+| MR14 | 14/18 uznano za odsetek prawidłowych rozpoznań. | To deklaracja efektywności pracy. |
+| MR15 | Automatyczne wypełnienie pola uznano za wynik zweryfikowany. | Rozdziel transfer i ocenę. |
+| MR16 | Brak źródła metryki zastąpiono przypuszczeniem. | Oznacz niewiadomą. |
+| MR17 | Poprawę kompletności utożsamiono z wynikiem zdrowotnym. | Oddziel miary. |
+| MR18 | W faktycznym zagrożeniu oczekuje się na formalne zakończenie raportu. | Natychmiast wezwać właściwą pomoc. |
+
+**Ćwiczenie:** 18/25=72%, czyli udział respondentów, a 14/18≈77,8% deklaracji zwiększonej efektywności wśród odpowiadających. Nie przypisuj odpowiedzi pozostałym siedmiu osobom. Przygotuj fikcyjną metrykę źródła, statusu i zakresu; nie analizuj obrazów klinicznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Schulz-Menger J i wsp. Standardized image interpretation and post-processing in cardiovascular magnetic resonance — 2020 update. J Cardiovasc Magn Reson. 2020;22:19. [PMID 32160925](https://pubmed.ncbi.nlm.nih.gov/32160925/), DOI 10.1186/s12968-020-00610-6.
 2. SCMR. Standardized cardiovascular magnetic resonance imaging (CMR) protocols: 2020 update. [PMID 32089132](https://pubmed.ncbi.nlm.nih.gov/32089132/).
 
 3. Raisi-Estabragh Z, Szabo L, McCracken C i wsp. [Cardiovascular Magnetic Resonance Reference Ranges From the Healthy Hearts Consortium](https://pubmed.ncbi.nlm.nih.gov/38613554/). JACC Cardiovasc Imaging. 2024;17(7):746–762. DOI: 10.1016/j.jcmg.2024.01.009.
+
+4. [Impact of Automated Transfer of Semi-Automated Segmentation and Structured Report Rule Requirements on Cardiac MRI Report Quality, Standardization, and Efficiency](https://pmc.ncbi.nlm.nih.gov/articles/PMC12099410/). AMIA Annu Symp Proc. 2024:950–959. PMID 40417532. EN, odczyt abstraktu i części Results 30.12.2026. Odsyłacz do otwartego artykułu, parafraza autorska.
 
 EN, abstrakty odczytano 30.12.2026. Parafrazy, diagram, animacja i scenariusze autorskie; recenzja kliniczna otwarta.
