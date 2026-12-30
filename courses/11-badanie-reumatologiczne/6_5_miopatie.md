@@ -159,6 +159,21 @@ Saygin i wsp. [10] zbadali związek złożonej miary poprawy TIS oraz wyników s
 
 **Ćwiczenie:** 21/50=42%, czyli udział osób spełniających kryteria w opisanej grupie. Porównaj umowne oceny A i B, określ ich cel i datę, bez obliczania rzeczywistego TIS i bez wykonywania prób fizycznych. H5P pozostaje powiązany.
 
+## Pracownia — wynik złożony a zróżnicowanie populacji
+
+Leclair i wsp. [11] analizowali w kanadyjskiej kohorcie 65 dorosłych z aktywnymi autoimmunologicznymi miopatiami zapalnymi, którzy odbyli roczną wizytę kontrolną i u których można było obliczyć TIS. Autorzy opisali 40% bez poprawy według tej miary, 34% z poprawą minimalną i 26% z umiarkowaną. W analizie skorygowanej wzrost TIS był związany ze zmianą niektórych miar bólu, zmęczenia i funkcjonowania, jednak stwierdzono również ograniczenia związane m.in. z wiekiem i czasem trwania choroby. Wyniki dotyczą określonej grupy z dostępną obserwacją i nie potwierdzają identyczności doświadczeń wszystkich osób. Nie utożsamiamy wyniku złożonego z wyleczeniem ani z dowodem skuteczności konkretnej terapii.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MI49 | 65 nazwano liczebnością całej kohorty przy włączeniu. | Zachowaj kryterium dostępności obserwacji i TIS. |
+| MI50 | Kategorię umiarkowanej poprawy nazwano wyleczeniem. | Przywróć znaczenie miary. |
+| MI51 | Średni związek przeniesiono na każdego uczestnika. | Uwzględnij zakres i zróżnicowanie. |
+| MI52 | Wnioski porównano bez uwzględnienia różnej długości obserwacji. | Zapisz horyzont czasowy. |
+| MI53 | Wynik złożony zastąpił osobny opis bólu. | Zachowaj odrębne domeny. |
+| MI54 | Fikcyjna ocena ma wyznaczać zmianę leczenia. | Nie; analizujemy dokumentację. |
+
+**Ćwiczenie:** sprawdź, czy podane zaokrąglone udziały sumują się do 100%. Nie wyznaczaj z nich dokładnych liczebności bez danych źródłowych. Porównaj zakres kohorty z wcześniejszym badaniem [10], bez założenia identyczności populacji i bez obliczania TIS. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NHS. [Myositis](https://www.nhs.uk/conditions/myositis/), EN, odczyt 30.12.2026.
@@ -178,5 +193,7 @@ Saygin i wsp. [10] zbadali związek złożonej miary poprawy TIS oraz wyników s
 9. Romich E, Saygin D, DiRenzo D i wsp. Construct validity of PROMIS pain interference, fatigue, and physical function as patient-reported outcomes in adults with idiopathic inflammatory myopathies: An international study from the OMERACT myositis working group. Semin Arthritis Rheum. 2024;68:152534. [PMID 39159576](https://pubmed.ncbi.nlm.nih.gov/39159576/), DOI 10.1016/j.semarthrit.2024.152534. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; nie ustalono niezależności próby od pozostałych publikacji OMERACT.
 
 10. Saygin D, Pillai AC, Moghadam-Kia S i wsp. A patient-centred assessment of the 2016 ACR-EULAR Myositis Response Criteria: evaluating the meaningfulness of responses. Rheumatology (Oxford). 2025;64(3):1355–1361. [PMID 38460544](https://pubmed.ncbi.nlm.nih.gov/38460544/), DOI 10.1093/rheumatology/keae143. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Leclair V, Berger C, Bouchard-Marmen M i wsp. Does the ACR/EULAR Total Improvement Score Reflect How Individuals With Autoimmune Inflammatory Myopathies Feel and Function? J Rheumatol. 2026, ahead of print według PubMed. [PMID 42297433](https://pubmed.ncbi.nlm.nih.gov/42297433/), DOI 10.3899/jrheum.2026-0046. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Odsyłacze bez reprodukcji narzędzi. Recenzja kliniczna i testy Moodle otwarte.
