@@ -1100,3 +1100,20 @@ Rubryka (0–2 pkt za pole): poprawny punkt odniesienia, odrębny opis nowej zmi
 - [NHS — Sudden confusion](https://www.nhs.uk/symptoms/confusion/) (EN, odczyt 27.12.2026): nagłe splątanie wymaga pilnej pomocy; informacje dla społeczeństwa, nie algorytm diagnostyczny.
 
 Źródła publicznie dostępne jako odsyłacze, nie stwierdzono licencji pozwalającej na ich kopiowanie. Materiał wymaga recenzji klinicznej i testu Moodle.
+
+### 25.5. Stacja C — dostępność relacji i mianownik próby
+
+Badanie dotyczące relacji informatorów w irlandzkim szpitalnym oddziale ratunkowym [źródło poniżej] obejmowało osoby w wieku co najmniej 70 lat, dobierane w sposób dogodnościowy. W 66 ze 108 sytuacji, w których chciano pozyskać relację dodatkową, udało się ją uzyskać (61,1%). Wśród 66 uzyskanych relacji autorzy wskazali w 26 wzorzec poznawczy sugerujący wcześniej nierozpoznane otępienie. Wynik przesiewowy nie stanowi formalnego rozpoznania ani wyjaśnienia przyczyny ostrej zmiany świadomości. Nie wolno z tej próby szacować prawdopodobieństwa otępienia u konkretnej osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| C1 | 66 relacji nazwano liczbą wszystkich pacjentów placówki. | Zachowaj mianownik 108 sytuacji, w których relacji poszukiwano. |
+| C2 | Nie udało się skontaktować z opiekunem, więc zapisano brak zmian. | Oznacz brak dodatkowego źródła. |
+| C3 | Wzorzec przesiewowy nazwano rozpoznaniem. | Rozdziel status informacji i właściwą ocenę. |
+| C4 | Udział 26/66 przedstawiono jako odsetek wszystkich osób. | Mianownikiem są uzyskane relacje. |
+| C5 | Wyniki próby dogodnościowej przeniesiono na wszystkie populacje. | Opisz dobór i ograniczenia. |
+| C6 | Nagła zmiana świadomości ma czekać na relację. | Pilna pomoc ma pierwszeństwo. |
+
+**Warsztat:** przygotuj modelowy rejestr 12 prób uzyskania relacji. Osiem relacji uzyskano, jedna jest niepełna, trzy są niedostępne. Ustalenie statusu nie może prowadzić do dopisywania treści. Opisz mianownik, źródło i czas. Nie wykonuj badania, nie oceniaj stanu osób. H5P pozostaje powiązany.
+
+**Źródło:** Cognitive assessment of older adults at the acute care interface: the informant history. [PMID 26787918](https://pubmed.ncbi.nlm.nih.gov/26787918/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne. Niezależna recenzja neurologiczna i import Moodle otwarte.
