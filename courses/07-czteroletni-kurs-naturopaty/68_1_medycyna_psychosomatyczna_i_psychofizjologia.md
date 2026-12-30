@@ -119,7 +119,7 @@ Przegląd systematyczny [7] analizował prospektywne badania z powtarzanymi samo
 
 **Ćwiczenie:** w całkowicie fikcyjnej syntezie 12 badań sześć raportuje powiązanie w określonym modelu, cztery nie wykazują związku, dwa nie podają porównywalnego wyniku. Oblicz 6/12 = 50% wszystkich badań oraz 6/10 = 60% badań z porównywalnym wynikiem. Nie obliczaj z tych udziałów odsetka osób. Wyjaśnij różnicę między zakresem dowodów i wynikiem indywidualnym. H5P pozostaje powiązany; bez pomiarów i interwencji.
 
-## Pracownia D — właściwość sygnału nie jest etykietą emocji
+## 9. Pracownia G — właściwość sygnału nie jest etykietą emocji
 
 Kaczmarek i wsp. [8] analizowali asymetrię rytmu serca w badaniu 30 kobiet. Porównanie różnych warunków eksperymentalnych wykazało różnice niektórych wskaźników asymetrii oraz związek jednego z nich z samooceną afektu. Wynik odnosi się do określonej próby i projektu. Nie dowodzi, że można na podstawie pojedynczego odczytu bezbłędnie zidentyfikować emocję ani stan psychiczny osoby. W ćwiczeniu nie indukujemy emocji, nie mierzymy sygnałów biologicznych i nie prowadzimy interwencji.
 
@@ -133,6 +133,21 @@ Kaczmarek i wsp. [8] analizowali asymetrię rytmu serca w badaniu 30 kobiet. Por
 | PF24 | Wyniki badania przedstawiono jako zalecenie terapii. | Rozróżnij badanie mechanizmu i skuteczność interwencji. |
 
 **Ćwiczenie:** modelowe serie A i B mają po pięć zdarzeń, ale trzy zdarzenia w A i jedno w B zaliczono według umownej klasyfikacji do kategorii X. Udziały wynoszą 60% i 20%. To abstrakcyjne liczby, nie parametry HRV. Zaznacz różnicę definicji, mianowników i ograniczenie interpretacji. H5P pozostaje powiązany.
+
+## 10. Pracownia H. Zakres częstotliwości a interpretacja autonomiczna
+
+Reyes del Paso i wsp. [9] przeanalizowali literaturę oraz ponownie opracowali wybrane dane dotyczące zmienności rytmu serca. Autorzy zakwestionowali uproszczone traktowanie składowej LF jako bezpośredniej miary aktywności współczulnej oraz ilorazu LF/HF jako prostego wskaźnika równowagi autonomicznej. Są to właściwości sygnału zależne od wielu czynników, m.in. warunków rejestracji i regulacji krążenia. Nie oznaczają bezpośredniego pomiaru odczuwanego stresu. Nie przedstawiamy wartości granicznych jako diagnozy ani nakazu zmiany zachowania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PF25 | LF nazwano bezpośrednim odczytem aktywności nerwu. | Oddziel miarę sygnału od wniosku fizjologicznego. |
+| PF26 | Wysoki iloraz utożsamiono z wysokim stresem. | Nie wyprowadzaj etykiety emocji. |
+| PF27 | Porównano dwa ilorazy bez określenia składników. | Zachowaj licznik, mianownik i jednostki. |
+| PF28 | Opis zależności fizjologicznej nazwano dowodem skuteczności terapii. | Rozróżnij rodzaje badań. |
+| PF29 | Uczestnika oceniono na podstawie wartości urządzenia. | Nie dokonuj diagnozy i nie unieważniaj samoopisu. |
+| PF30 | Brak danych składowej HF zastąpiono zerem. | Oznacz brak, nie obliczaj ilorazu. |
+
+**Ćwiczenie:** dwie abstrakcyjne pary liczb A/B to 12/6 i 6/3. Oba ilorazy wynoszą dwa, jednak składniki są inne. Równość ilorazów nie gwarantuje identyczności obiektów ani warunków. Nie są to dane HRV. Przygotuj opis liczbowy i ograniczenie, bez pomiarów, wywoływania stresu czy interwencji. H5P pozostaje powiązany.
 
 ## Bibliografia
 
@@ -148,5 +163,7 @@ Kaczmarek i wsp. [8] analizowali asymetrię rytmu serca w badaniu 30 kobiet. Por
 7. Physiological reactions to acute stressors and subjective stress during daily life: A systematic review on ecological momentary assessment (EMA) studies. [PMID 35895674](https://pubmed.ncbi.nlm.nih.gov/35895674/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; recenzja kliniczna i psychologiczna otwarta.
 
 8. Kaczmarek ŁD, Behnke M, Enko J i wsp. Effects of emotions on heart rate asymmetry. Psychophysiology. 2019;56(4):e13318. [PMID 30653666](https://pubmed.ncbi.nlm.nih.gov/30653666/), DOI 10.1111/psyp.13318. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne.
+
+9. Reyes del Paso GA, Langewitz W, Mulder LJM, van Roon A, Duschek S. The utility of low frequency heart rate variability as an index of sympathetic cardiac tone: a review with emphasis on a reanalysis of previous studies. Psychophysiology. 2013;50(5):477–87. [PMID 23445494](https://pubmed.ncbi.nlm.nih.gov/23445494/), DOI 10.1111/psyp.12027. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia syntetyczne.
 
 Sprawdzenie źródeł: 24 i 30.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
