@@ -1318,6 +1318,21 @@ W parach porównaj WS1, WS2 i WS3. Odejmowanie czasu zasypiania i czuwania ma po
 
 [H5P — cztery pola dziennika snu](h5p/02_05_cztery_pola_dziennika_snu.h5p): klikalna infografika, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet wymaga testu importu, odtwarzania i dostępności Moodle oraz niezależnej recenzji klinicznej.
 
+### 28.2. Pracownia porównywania szacunków snu i metody obserwacji
+
+W badaniu dotyczącym 53 osób z cukrzycą typu 2 w wieku 50–76 lat [28] zestawiono dane pochodzące z aktygrafii i dzienników snu, gromadzone przez osiem dni. Autorzy odnotowali szerokie granice zgodności czasu snu (−139,3 do 116,7 minut) oraz zróżnicowanie zgodności dla poszczególnych wielkości. Średnia różnica między metodami nie mówi, jak duża była różnica u każdej osoby. Granice zgodności nie są zalecanym czasem snu, a pomiar ruchu i relacja osoby mogą opisywać częściowo odmienne zjawiska. Próba dobrana z dostępnych osób nie ustanawia powszechnego standardu dla wszystkich pacjentów endokrynologicznych. Nie ustalamy indywidualnego planu snu, nie stawiamy rozpoznania i nie zmieniamy leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WS7 | 53 osoby nazwano 53 niezależnymi nocami. | Rozdziel uczestników i powtarzane obserwacje. |
+| WS8 | Granice zgodności uznano za zakres prawidłowej długości snu. | To różnice pomiędzy metodami. |
+| WS9 | Małą średnią różnicę uznano za identyczność wszystkich danych. | Uwzględnij rozrzut i zakres porównania. |
+| WS10 | Wynik aktygrafii utożsamiono z rozpoznaniem zaburzenia hormonalnego. | To odrębne ustalenia. |
+| WS11 | Brak wpisu w dzienniku zastąpiono zerem. | Zapisz brak i nie mieszaj jednostek. |
+| WS12 | Obliczenie ma opóźniać pomoc w realnym zagrożeniu. | Natychmiast wezwać 112/999. |
+
+Oblicz rozpiętość raportowanych granic: 116,7 − (−139,3) = 256 minut. Nie jest to kliniczny próg różnicy. W dwóch fikcyjnych rekordach zapisz metodę, datę, okres i rodzaj miary. Wskaż, czy można je porównać, a nie która metoda ma zawsze rację. H5P pozostaje powiązany.
+
 ## 29. Bibliografia i źródła
 
 Poniższe źródła stanowią podstawę edukacyjną. Przed wykorzystaniem zaleceń w praktyce należy sprawdzić aktualne wersje dokumentów, lokalne procedury i wskazania dotyczące konkretnego pacjenta.
@@ -1350,6 +1365,8 @@ Poniższe źródła stanowią podstawę edukacyjną. Przed wykorzystaniem zalece
 
 26. NHLBI. [Sleep Deprivation and Deficiency – Diagnosis](https://www.nhlbi.nih.gov/health/sleep-deprivation/diagnosis-treatment), EN, dostęp 26.12.2026.
 27. NHLBI. [Sleep Diary](https://www.nhlbi.nih.gov/resources/sleep-diary), 2019, EN, dostęp 26.12.2026. Odsyłacz bez reprodukcji.
+
+28. Sleep assessment in aging adults with type 2 diabetes: agreement between actigraphy and sleep diaries. [PMID 29773217](https://pubmed.ncbi.nlm.nih.gov/29773217/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji procedur; recenzja kliniczna otwarta.
 
 **Data przeglądu odnośników internetowych:** 25 listopada 2026 r.  
 **Uwaga bibliograficzna:** strony internetowe i materiały instytucjonalne mogą być aktualizowane. W dokumentacji kursu należy okresowo weryfikować dostępność i wersję wskazanych publikacji.
