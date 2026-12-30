@@ -156,6 +156,21 @@ W badaniu włoskim [9] obejmującym 160 pacjentów zestawiono obrazy CCTA rekons
 
 **Ćwiczenie:** w 12 fikcyjnych parach dokumentów osiem ma zgodną etykietę organizacyjną, a 10 porównywalną metrykę, siedem oba. Oba: 58,3%; tylko etykieta: jedna; tylko metryka: trzy; żadne: jedna. Dane uczą rozróżniania kompletności i zgodności. H5P pozostaje powiązany.
 
+## Pracownia wyłączeń z analizy i zakresu wyniku
+
+Badanie porównania CCTA i inwazyjnej koronarografii [10] obejmowało 214 osób. Autorzy odnotowali wyłączenie 32 pacjentów oraz 128 naczyń ze względu na artefakty obrazowania, pozostawiając 586 ocenianych naczyń. Wyłączenie materiału z analizy jest ważnym elementem interpretacji wyniku. Nie wolno przenosić miar diagnostycznych dotyczących ocenianego zbioru bezpośrednio na obrazy nieocenialne ani zastępować braków wynikiem ujemnym. Dane dotyczące naczyń i osób mają odmienne mianowniki; zachowujemy je w metryce.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TK49 | 586 naczyń nazwano 586 osobami. | Zachowaj jednostkę analizy. |
+| TK50 | Materiał nieocenialny przepisano jako prawidłowy. | Zapisz odrębny status. |
+| TK51 | Wynik w ocenianym zbiorze przypisano wyłączonym przypadkom. | Uwzględnij zakres i dobór. |
+| TK52 | W dwóch raportach brak metryki metody. | Nie orzekaj o zamienności. |
+| TK53 | Rozbieżność nazwana błędem bez weryfikacji. | Zachowaj oba źródła i ograniczenie. |
+| TK54 | Fikcyjna karta ma rozstrzygać o procedurze leczniczej. | Nie; analizujemy dokumentację. |
+
+**Ćwiczenie:** w modelowych 30 obiektach 24 są ocenialne według umownego kryterium, sześć nie. Wśród 24 wynik porównania jest zgodny dla 21. Zgodność ocenialnych wynosi 87,5%, kompletność oceny 80%. Nie wyciągaj wniosków klinicznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. SCCT, ACC, ACR, NASCI. CAD-RADS 2.0, konsensus 2022. [PMID 36436841](https://pubmed.ncbi.nlm.nih.gov/36436841/), EN, odczyt 30.12.2026.
@@ -173,5 +188,7 @@ W badaniu włoskim [9] obejmującym 160 pacjentów zestawiono obrazy CCTA rekons
 8. Lorusso G, Ruscino G, Spitaleri A i wsp. Comparative evaluation of large language models for generating CAD-RADS 2.0-compliant diagnostic conclusions in cardiac CT reports. Insights Imaging. 2026;17:112. [PMID 42018072](https://pubmed.ncbi.nlm.nih.gov/42018072/), [pełny tekst](https://link.springer.com/article/10.1186/s13244-026-02285-6), DOI 10.1186/s13244-026-02285-6. EN, abstrakt i opis powtarzalności odczytano 30.12.2026. CC BY 4.0; odsyłacz, nie reprodukcja rycin.
 
 9. Inter-observer agreement and image quality of model-based algorithm applied to the Coronary Artery Disease-Reporting and Data System score. [PMID 36399289](https://pubmed.ncbi.nlm.nih.gov/36399289/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenie syntetyczne. Recenzja kliniczna otwarta.
+
+10. Comparison of coronary CT angiography and invasive coronary angiography results. [PMID 38965116](https://pubmed.ncbi.nlm.nih.gov/38965116/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Cel 2500–3500 słów praktyki; niezależna recenzja kliniczna i Moodle otwarte. Odsyłacze bez reprodukcji tabel konsensusu.
