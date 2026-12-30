@@ -79,6 +79,21 @@ W analizie Javidan i wsp. [4] odnotowano 79 formalnych ustnych przekazań inform
 **Ćwiczenie:** w fikcyjnej rozmowie o przypadkowym upadku osoba przekazująca podaje trzy ustalone informacje i jedną niewiadomą. Odbiorca zapisuje własnymi słowami treść oraz wskazuje brak do wyjaśnienia. Porównaj oba zapisy. Nie odgrywaj urazu, nie wykonuj badania, nie diagnozuj ani nie dobieraj leczenia. H5P pozostaje powiązany.
 
 
+## 4.2.6. Pracownia standaryzacji i granic dowodu
+
+Przegląd systematyczny, metaanaliza i wytyczna Appelbaum i wsp. [5] obejmowały 10 badań nad przekazaniem opieki w różnych kontekstach chirurgii ostrej, w których zestawiono 5113 osób w grupie standaryzowanego przekazania i 5293 w grupie dotychczasowego procesu. W części kontekstów raportowano zmniejszenie określonych błędów przekazywania lub zdarzeń niepożądanych, lecz brakowało dostatecznych danych pozwalających ocenić powikłania i błędy medyczne. Zalecenie standaryzacji ma charakter warunkowy. Nie należy przenosić wyniku wszystkich kontekstów na jeden typ zdarzenia ortopedycznego ani utożsamiać kompletności karty z wynikiem zdrowotnym.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MU19 | 10 prac nazwano 10 pacjentami. | Rozdziel jednostki analizy. |
+| MU20 | 5113 osób opisano jako liczbę wszystkich uczestników. | Zachowaj obie grupy i zakres. |
+| MU21 | Zalecenie warunkowe przedstawiono jako niezmienny nakaz. | Uwzględnij poziom dowodów i kontekst. |
+| MU22 | Brak danych o powikłaniach nazwano brakiem powikłań. | Nie utożsamiaj niewiadomej z wynikiem zerowym. |
+| MU23 | Kompletność przekazania uznano za potwierdzenie rozpoznania. | Są to odrębne właściwości. |
+| MU24 | W realnym zagrożeniu oczekuje się na wypełnienie formularza. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w fikcyjnej karcie przypadkowego upadku przygotuj cztery pola opisu; potem zaznacz, gdzie odbiorca potwierdził przyjęcie informacji. W modelowym zbiorze 12 kart dziewięć ma potwierdzony odbiór, czyli 75%; to miara procesu, nie efekt zdrowotny. Nie odtwarzaj urazu, nie oceniaj stanu osób. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NICE. [Major trauma: assessment and initial management, NG39](https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285#page=16), EN, odczyt 30.12.2026.
@@ -87,5 +102,7 @@ W analizie Javidan i wsp. [4] odnotowano 79 formalnych ustnych przekazań inform
 3. Assessing clinical handover between paramedics and the trauma team. [PMID 19735917](https://pubmed.ncbi.nlm.nih.gov/19735917/), EN, abstrakt odczytano 30.12.2026. Odsyłacz do badania procesu komunikacji.
 
 4. Javidan APJ, Nathens AB, Tien H, da Luz LT. Clinical handover from emergency medical services to the trauma team: A gap analysis. CJEM. 2020;22(S2):S21–S29. [PMID 33084560](https://pubmed.ncbi.nlm.nih.gov/33084560/), doi:10.1017/cem.2019.438. EN, abstrakt odczytano 30.12.2026.
+
+5. Appelbaum RD, Puzio TJ, Bauman Z i wsp. Handoffs and transitions of care: A systematic review, meta-analysis, and practice management guideline from the Eastern Association for the Surgery of Trauma. J Trauma Acute Care Surg. 2024;97(2):305–314. [PMID 38407300](https://pubmed.ncbi.nlm.nih.gov/38407300/), DOI 10.1097/TA.0000000000004285. EN, abstrakt odczytano 30.12.2026.
 
 Cel rozbudowy 2500–3500 słów; niezależna recenzja kliniczna i Moodle otwarte. Odsyłacze bez reprodukcji procedur.
