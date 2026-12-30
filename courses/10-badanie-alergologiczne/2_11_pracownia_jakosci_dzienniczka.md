@@ -146,6 +146,21 @@ Myszkowska i wsp. [8] analizowali sezony pylenia pięciu grup roślin (olsza, le
 
 **Ćwiczenie:** w abstrakcyjnym modelu 8 lokalizacji × 5 grup × 20 sezonów daje 800 planowanych kombinacji, lecz nie jest to podana liczba kompletnych obserwacji badania. Przygotuj metrykę dwóch fikcyjnych rekordów obejmującą miejsce, datę, nazwę zmiennej i status dostępności. Nie wyznaczamy ekspozycji ani indywidualnych zaleceń. H5P pozostaje powiązany.
 
+## 12. Stacja J. Liczba ziaren pyłku a ilość alergenu
+
+Buters i wsp. [9] analizowali przez trzy kolejne lata dzienne dane z dziesięciu lokalizacji europejskich, zestawiając pomiary ziaren pyłku traw z ilością alergenu grupy 5. W badaniu średnie uwalnianie Phl p 5 wynosiło 2,3 pg na ziarno, a rozkład był zmienny (od mniej niż 1 do 9 pg między piątym a 95. centylem). Liczba ziaren i masa określonego alergenu mają odmienne znaczenie i jednostki. Autorzy wskazali zmienność zależną od miejsca, czasu i warunków środowiskowych; z samego odczytu stacji nie można odtworzyć rzeczywistej indywidualnej ekspozycji czy rozpoznania osoby. W ćwiczeniu nie obliczamy progów narażenia klinicznego.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| DA43 | Liczbę ziaren nazwano masą alergenu. | Oddziel wielkości z odmiennymi jednostkami. |
+| DA44 | Średnią 2,3 pg przypisano każdemu ziarnu. | To wartość zbiorcza. |
+| DA45 | Granice centylowe nazwano minimum i maksimum całej próby. | Nie są to te same miary rozkładu. |
+| DA46 | Pomiar jednego alergenu uznano za pomiar wszystkich alergenów. | Zachowaj nazwę oznaczonej substancji. |
+| DA47 | Dziesięć lokalizacji utożsamiono z dziesięcioma osobami. | Rozdziel jednostki. |
+| DA48 | Wartość środowiskową przypisano indywidualnej dawce. | Nie wnioskuj o indywidualnej ekspozycji z samego pomiaru stacji. |
+
+**Ćwiczenie:** przygotuj opis trzech fikcyjnych rekordów środowiskowych, zachowując nazwę właściwości, jednostkę, miejsce i okres. Ustal, czy wartości są porównywalne; nie obliczaj ekspozycji osoby i nie sugeruj leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Quality of patient-reported outcome data captured using paper and interactive voice response diaries in an allergic rhinitis study: is electronic data capture really better? [PMID 15049397](https://pubmed.ncbi.nlm.nih.gov/15049397/), EN, odsyłacz do abstraktu, odczyt 30.12.2026.
@@ -162,5 +177,7 @@ Myszkowska i wsp. [8] analizowali sezony pylenia pięciu grup roślin (olsza, le
 7. Types of Artemisia pollen season depending on the weather conditions in Wrocław (Poland), 2002–2011. [PMID 24503945](https://pubmed.ncbi.nlm.nih.gov/24503945/), EN, abstrakt odczytano 30.12.2026.
 
 8. Myszkowska D, Kubik-Komar A, Piotrowicz K i wsp. Possible implications of the variability of the most allergenic plant pollen seasons in Poland. Sci Rep. 2026;16(1):6182. [PMID 41688478](https://pubmed.ncbi.nlm.nih.gov/41688478/), DOI 10.1038/s41598-026-36159-0. EN, abstrakt odczytano 30.12.2026.
+
+9. Buters J, Prank M, Sofiev M i wsp. Variation of the group 5 grass pollen allergen content of airborne pollen in relation to geographic location and time in season. J Allergy Clin Immunol. 2015;136(1):87–95.e6. [PMID 25956508](https://pubmed.ncbi.nlm.nih.gov/25956508/), DOI 10.1016/j.jaci.2015.01.049. EN, abstrakt odczytano 30.12.2026.
 
 Niezależna recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów. Rozdział główny pozostaje nienaruszony.
