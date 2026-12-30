@@ -156,6 +156,22 @@ Baran i wsp. [10] opisali retrospektywną analizę historii choroby 132 osób ho
 
 70 + 62 = 132; udział pierwszej grupy w badanej próbie wynosi 70/132 ≈ 53,0%. Nie jest to częstość anafilaksji wśród mężczyzn w populacji. W drugim syntetycznym materiale porównaj dwa opisy tego samego fikcyjnego epizodu: pierwsza relacja o czasie i przebiegu, druga o możliwym czynniku. W obu kartach zaznacz osobno źródło, datę, status ustalenia i brak informacji. Zachowaj różnice bez przypisywania winy. Nie wykonujemy badań, nie ustalamy rozpoznań ani nie wprowadzamy zmian leczenia. H5P pozostaje powiązany.
 
+## Pracownia kryteriów włączenia do rejestru regionalnego
+
+Poziomkowska-Gęsicka i Kurek [11] przedstawili analizę 382 przypadków w rejestrze zachodniopomorskim, obejmującym osoby zgłaszające się do kliniki alergologii w Szczecinie w latach 2006–2015. Uwzględniano przypadki od stopnia II w skali Ring i Messmer; nie obejmowano stopnia I. W zbiorze ponad jedna piąta osób nie miała objawów skórnych. Wyniku nie można traktować jako odsetka wszystkich zdarzeń alergicznych w kraju, ponieważ rejestr ma określone kryteria i źródło danych. Brak zapisu o skórze nie jest podstawą do wykluczenia poważnej reakcji. W razie rzeczywistego pilnego zagrożenia nie odkładamy wezwania pomocy (112/999) w celu uzupełnienia formularza.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AW79 | 382 wpisy uznano za wszystkie zdarzenia w województwie. | Wskaż placówkę i kryteria rejestru. |
+| AW80 | Do opisu włączono stopień I jako przypadki z badania. | Zachowaj granice włączenia przyjęte przez autorów. |
+| AW81 | Sformułowanie „ponad 20%” uzupełniono dokładnym licznikiem. | Nie odtwarzaj dokładnej liczby z przybliżenia. |
+| AW82 | Brak objawów skórnych nazwano wykluczeniem zdarzenia. | Nie rozstrzygaj na podstawie pojedynczego pola. |
+| AW83 | Retrospektywny rejestr opisano jako próbę terapii. | Rozróżnij analizę obserwacyjną i eksperyment. |
+| AW84 | Zmianę kryteriów nazwano wzrostem liczby rzeczywistych zdarzeń. | Najpierw porównaj zasady rejestrowania. |
+
+**Ćwiczenie:** dwa fikcyjne rejestry zawierają 100 i 80 wpisów; drugi pomija pewną kategorię zdarzeń, której pierwszy nie wyklucza. Bez wspólnego mianownika i kryteriów nie należy obliczać względnej częstości w populacji. Kursant zapisuje ramy rejestru i okres, grupę objętą analizą, niezgodność kryteriów oraz zakres nieustalony. Nie prowadzimy testów alergologicznych ani nie rozstrzygamy indywidualnych przyczyn. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. [Emergency Management of Anaphylaxis Due to an Unknown Trigger: An 8-Year Follow-Up Study in Canada](https://pubmed.ncbi.nlm.nih.gov/30476682/), PMID 30476682, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez odtwarzania procedur; recenzja i Moodle otwarte.
@@ -177,3 +193,5 @@ Baran i wsp. [10] opisali retrospektywną analizę historii choroby 132 osób ho
 9. Ehrhard S i wsp. Anaphylaxis in a Swiss university emergency department: clinical characteristics and supposed triggers. Allergy Asthma Clin Immunol. 2024;20(1):35. [PMID 38822425](https://pubmed.ncbi.nlm.nih.gov/38822425/), EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy dokumentacji.
 
 10. Baran K, Pałgan K, Szortyka M, Bitner A, Bartuzi Z, Klawe JJ. Anaphylaxis as a cause of hospitalization--a single academic centre experience. Pneumonol Alergol Pol. 2015;83(3):188–192. [PMID 26050978](https://pubmed.ncbi.nlm.nih.gov/26050978/), doi:10.5603/PiAP.2015.0030. EN, abstrakt odczytano 30.12.2026. Badanie polskie – odsyłacz do analizy dokumentacji.
+
+11. Poziomkowska-Gęsicka I, Kurek M. Clinical manifestations and causes of anaphylaxis. Analysis of 382 cases from the Anaphylaxis Registry in West Pomerania Province in Poland. Int J Environ Res Public Health. 2020;17(8):2787. [PMID 32316622](https://pubmed.ncbi.nlm.nih.gov/32316622/), doi:10.3390/ijerph17082787. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
