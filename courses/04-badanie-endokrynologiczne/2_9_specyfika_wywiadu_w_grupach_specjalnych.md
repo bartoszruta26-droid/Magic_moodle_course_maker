@@ -579,3 +579,20 @@ Przygotuj cztery pola modelowego wywiadu: głos osoby, informacja od opiekuna lu
 **Uwaga bibliograficzna:** przed wykorzystaniem w procedurze klinicznej należy sprawdzić aktualne wersje wytycznych, lokalne zakresy referencyjne i obowiązujące przepisy. Wskazane źródła stanowią punkt wyjścia do nauki; nie zastępują pełnych dokumentów ani decyzji osoby uprawnionej.
 
 ---
+
+## 21. Pracownia poufności: odmienne mianowniki w opisie doświadczeń młodzieży
+
+Wtórna analiza niereprezentatywnego badania konsultacyjnego WHO [31] obejmowała 406 osób w wieku 10–24 lat z 64 państw. Spośród 390 osób, które odpowiedziały na pytanie o wizytę w poprzednich dwóch latach, 309 zgłosiło taką wizytę. Na pytanie dotyczące rozmowy bez innych osób odpowiedziało 270 z tych 309; 198 wskazało, że miało taką możliwość. Odpowiedzi odnoszą się do doświadczeń uczestników, nie do prawnej oceny indywidualnych wizyt. Nie należy za ich pomocą rozstrzygać wymogów zgody czy poufności w Polsce; wymagają one sprawdzenia aktualnej podstawy prawnej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GS7 | 198/270 przypisano wszystkim 406 respondentom. | Zachowaj mianownik konkretnego pytania. |
+| GS8 | 39 braków potraktowano jako odpowiedzi negatywne. | Oznacz brakujące dane. |
+| GS9 | Badanie z 64 krajów uznano za reprezentatywne dla każdego. | Dobór był niereprezentatywny. |
+| GS10 | Preferencję rozmowy uznano za automatyczne uprawnienie do indywidualnej decyzji medycznej. | Odróżnij potrzeby, kompetencje i prawo. |
+| GS11 | Brak odpowiedzi uznano za zgodę na ujawnienie danych. | Nie zastępuj zgodą milczenia. |
+| GS12 | Nagła ciężka zmiana ma czekać na uzupełnienie danych. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** 309/390≈79,2%; 198/270≈73,3%. Każda liczba odpowiada innemu pytaniu, więc nie należy odejmować ich jako porównywalnych wskaźników. Przygotuj fikcyjną metrykę źródła, preferencji i statusu odpowiedzi. Nie zbieramy informacji prywatnych uczestników; H5P pozostaje powiązany.
+
+31. Time Alone During Health Visits for Adolescents and Young Adults: Secondary Analysis of a Nonrepresentative Global Youth Consultation. [PMID 42429696](https://pubmed.ncbi.nlm.nih.gov/42429696/), EN, abstrakt odczytano 30.12.2026. Odsyłacz; recenzja kliniczna i prawna otwarta.
