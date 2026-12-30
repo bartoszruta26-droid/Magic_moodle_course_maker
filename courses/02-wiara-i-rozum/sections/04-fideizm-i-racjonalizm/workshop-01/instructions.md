@@ -274,6 +274,22 @@ OpenStax (§2.5) proponuje w lekturze filozoficznej szukać możliwie racjonalne
 
 W komentarzu do fikcyjnego zgłoszenia użyj trzech pól: co tekst twierdzi, jak można to uzasadnić na podstawie tekstu, co pozostaje sporne. Porównaj komentarze pod kątem wierności źródłu. Nie zmieniaj kryteriów punktowych Workshop ani nie oceniaj osobistej religijności uczestnika.
 
+## Etap 14. Recenzja błędu rozumowania bez etykietowania autora
+
+OpenStax (§5.5) porządkuje błędy nieformalne według rodzaju problemu: związku racji z wnioskiem, siły uogólnienia, niewykazanych założeń i odwracania uwagi. Nazwanie błędu powinno prowadzić do wskazania konkretnego fragmentu i uzasadnienia, nie do zakończenia dyskusji. Uczestnik może wykazać, że argument nie wspiera wniosku, a zarazem pozostawić otwartą kwestię prawdziwości samego wniosku. Nie ocenia się wiedzy ani godności osoby na podstawie jej pojedynczej wypowiedzi.
+
+| Karta | Fikcyjna recenzja | Uczciwa korekta |
+|---|---|---|
+| WI13 | Autor jest niedoświadczony, więc teza jest fałszywa. | Sprawdź argument zamiast cechy autora. |
+| WI14 | Dwa przykłady potwierdzają wszystkie przypadki. | Uzasadnij zakres uogólnienia. |
+| WI15 | Po wydarzeniu A nastąpiło B, więc A jest przyczyną. | Wskaż brak uzasadnienia przyczynowego. |
+| WI16 | Mamy tylko dwa wyjaśnienia, choć nie uzasadniono wyczerpania możliwości. | Sprawdź alternatywy. |
+| WI17 | W przesłance przyjęto to, co miało być dopiero wykazane. | Ustal brakujące niezależne uzasadnienie. |
+| WI18 | Recenzent osłabia stanowisko autora, aby je łatwiej obalić. | Odtwórz rzeczywistą tezę przed krytyką. |
+
+**Warsztat:** wybierz dwie karty. Napisz zwięzły komentarz z czterech elementów: fragment, rodzaj problemu, powód i propozycja naprawy. Uzasadnij, czego korekta jeszcze nie dowodzi. Nie zmieniamy skali, wag ani progów aktywności Workshop. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio, nr 52–55. 1998. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
@@ -293,5 +309,7 @@ W komentarzu do fikcyjnego zgłoszenia użyj trzech pól: co tekst twierdzi, jak
 10. OpenStax. [Introduction to Philosophy, §5.4 Types of Inferences](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences), EN, odczyt 28.12.2026. Odsyłacz do podręcznika, przykłady własne.
 
 11. OpenStax. [Introduction to Philosophy, §2.5 Reading Philosophy](https://openstax.org/books/introduction-philosophy/pages/2-5-reading-philosophy), EN, odczyt 30.12.2026. Odsyłacz do podręcznika; przykłady własne.
+
+12. OpenStax. [Introduction to Philosophy, §5.5 Informal Fallacies](https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies), EN, odczyt 30.12.2026. Odsyłacz do podręcznika, przykłady autorskie.
 
 Źródła sprawdzono 24, 26, 27, 28 i 30.12.2026. Scenariusze, rubryki i przykłady są autorskie. Konieczne: niezależna recenzja filozoficzna, konfiguracja Workshop oraz import i pilotaż z fikcyjnymi kontami. Nie wykonano żadnego z tych etapów technicznych.
