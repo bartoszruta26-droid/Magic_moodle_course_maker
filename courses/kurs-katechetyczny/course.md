@@ -5066,7 +5066,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/85_03_cztery_pola_dialogu.h5p)
 
 #### 85.4. Rozpoznawanie źródeł konfliktu
-- Plik: `85_04_rozpoznawanie_zrodel_konfliktu.md`
+- Plik: [85_04_rozpoznawanie_zrodel_konfliktu.md](85_04_rozpoznawanie_zrodel_konfliktu.md)
+- [H5P do pilotażu](h5p/85_04_cztery_pola_opisu_konfliktu.h5p)
 - Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 #### 85.5. Negocjacje
