@@ -257,6 +257,23 @@ Zadanie końcowe: przeredaguj jeden komentarz tak, by nazywał rodzaj wnioskowan
 
 **Wariant tekstowy:** przygotuj dwa fikcyjne zapisy recenzji o tej samej sumie punktów, lecz różnym uzasadnieniu. Wskaż pole wymagające wyjaśnienia i sformułuj pytanie do recenzenta. Odrębnie opisz ocenę zgłoszenia i ocenę jakości recenzji. Nie zmieniamy wag, progów, kluczy odpowiedzi ani ustawień Workshop. Grafiki i animacja pozostają zachowane, a odtwarzanie i dostępność wymagają pilotażu.
 
+## Etap 13. Życzliwa rekonstrukcja argumentu i uczciwa krytyka
+
+OpenStax (§2.5) proponuje w lekturze filozoficznej szukać możliwie racjonalnego odczytania stanowiska autora, zanim poddamy je krytyce. Nie oznacza to dopisywania za autora nieistniejących przesłanek ani obowiązku zgody z jego tezą. W dialogu dotyczącym fideizmu i racjonalizmu szczególnie ważne jest odróżnianie poglądu referowanego przez autora od jego własnego stanowiska.
+
+**Ćwiczenie w parach.** Pierwsza osoba rekonstruuje fikcyjne zdanie: „Rozum nie może odpowiedzieć na wszystkie pytania człowieka”. Druga wskazuje dwie interpretacje: ograniczenie zakresu określonej metody albo odrzucenie wszelkiej racjonalnej argumentacji. Bez dalszego kontekstu nie można przypisać autorowi tej drugiej tezy. Obie osoby wskazują zdanie, które pozwoliłoby rozstrzygnąć niejasność.
+
+| Karta | Nierzetelna recenzja | Uczciwa korekta |
+|---|---|---|
+| WI7 | Autor przytacza zarzut, więc musi go popierać. | Sprawdzić funkcję cytatu w tekście. |
+| WI8 | Krytyka jednej metody oznacza odrzucenie nauki. | Ustalić zakres krytyki. |
+| WI9 | Brak przesłanki dopisałem sam i uznałem za słowa autora. | Oddzielić rekonstrukcję od własnej hipotezy. |
+| WI10 | Tekst religijny trzeba przyjąć bez analizy. | Rozróżnić szacunek i ocenę argumentacji. |
+| WI11 | Odmienny światopogląd uznałem za wadę logiczną. | Wskazać rzeczywiste przejście inferencyjne i jego ograniczenia. |
+| WI12 | Po uczciwej rekonstrukcji nie wolno już krytykować. | Nadal można wskazać uzasadnione zastrzeżenia. |
+
+W komentarzu do fikcyjnego zgłoszenia użyj trzech pól: co tekst twierdzi, jak można to uzasadnić na podstawie tekstu, co pozostaje sporne. Porównaj komentarze pod kątem wierności źródłu. Nie zmieniaj kryteriów punktowych Workshop ani nie oceniaj osobistej religijności uczestnika.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio, nr 52–55. 1998. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
@@ -275,4 +292,6 @@ Zadanie końcowe: przeredaguj jeden komentarz tak, by nazywał rodzaj wnioskowan
 
 10. OpenStax. [Introduction to Philosophy, §5.4 Types of Inferences](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences), EN, odczyt 28.12.2026. Odsyłacz do podręcznika, przykłady własne.
 
-Źródła sprawdzono 24, 26, 27 i 28.12.2026. Scenariusze, rubryki i przykłady są autorskie. Konieczne: niezależna recenzja filozoficzna, konfiguracja Workshop oraz import i pilotaż z fikcyjnymi kontami. Nie wykonano żadnego z tych etapów technicznych.
+11. OpenStax. [Introduction to Philosophy, §2.5 Reading Philosophy](https://openstax.org/books/introduction-philosophy/pages/2-5-reading-philosophy), EN, odczyt 30.12.2026. Odsyłacz do podręcznika; przykłady własne.
+
+Źródła sprawdzono 24, 26, 27, 28 i 30.12.2026. Scenariusze, rubryki i przykłady są autorskie. Konieczne: niezależna recenzja filozoficzna, konfiguracja Workshop oraz import i pilotaż z fikcyjnymi kontami. Nie wykonano żadnego z tych etapów technicznych.
