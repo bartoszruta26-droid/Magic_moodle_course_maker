@@ -1414,3 +1414,20 @@ Zapisz jedno zdanie o obserwacji, jedno o danych nieznanych i jedno o tym, czego
 Źródła uzupełniające (EN, odczyt 27.12.2026):
 16. Cambridge University Hospitals. [Neck dissection – patient information](https://www.cuh.nhs.uk/patient-information/neck-dissection/). Publiczny odsyłacz do opisu funkcji, nie instrukcja do samodzielnej rehabilitacji.
 17. [Spinal accessory nerve neuropathy following neck dissection](https://pmc.ncbi.nlm.nih.gov/articles/PMC9450798/). Badanie pierwotne; interpretować w granicach populacji i metod. Nie kopiowano grafik.
+
+## 30. Pracownia porównania jednostek analizy i funkcji barku
+
+Badanie prospektywne Imai i wsp. [18] objęło 66 pacjentów i 85 operowanych stron szyi w jednym ośrodku. Łączono kwestionariusz dotyczący jakości życia związanej z funkcją barku z oceną ruchu. Liczba ocenianych stron nie jest liczbą osób; dwustronne obserwacje nie są automatycznie niezależne. Kwestionariusz i pomiar funkcjonalny dotyczą powiązanych, lecz odrębnych właściwości. Należy zachować zakres, jednostkę, moment obserwacji i pochodzenie informacji. Nie przenosimy oszacowań grupowych na indywidualne rokowanie, nie wykonujemy prób ani rehabilitacji w ramach tego warsztatu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| XI-G | 85 stron nazwano 85 pacjentami. | Zachowaj mianownik odpowiedni do analizy. |
+| XI-H | Dwie strony jednej osoby uznano bezwarunkowo za niezależne. | Uwzględnij powiązanie danych. |
+| XI-I | Trudność przy ubieraniu zastąpiono liczbą z pomiaru ruchu. | Rozdziel relację i pomiar. |
+| XI-J | Nie podano daty obserwacji, lecz opisano poprawę. | Oznacz brak porównywalnego punktu czasowego. |
+| XI-K | Dane z jednego ośrodka przypisano wszystkim operowanym. | Zachowaj zakres projektu. |
+| XI-L | Nowe narastające osłabienie po zabiegu ma czekać na ćwiczenie. | Pilna profesjonalna ocena ma pierwszeństwo. |
+
+**Ćwiczenie:** w modelowych pięciu rekordach dwóch zawiera dane z obu stron, a pozostałe trzy z jednej. Łącznie siedem zapisów stron dotyczących pięciu fikcyjnych osób. Udział dwustronnych rekordów wśród osób to 40%, nie 2/7. Przygotuj opis metryki bez badania uczestników i przypisywania przyczyn. H5P pozostaje powiązany.
+
+18. Imai T, Sato Y, Abe J i wsp. Shoulder function after neck dissection: Assessment via a shoulder-specific quality-of-life questionnaire and active shoulder abduction. Auris Nasus Larynx. 2021;48(1):138–147. [PMID 32709371](https://pubmed.ncbi.nlm.nih.gov/32709371/), DOI 10.1016/j.anl.2020.06.013. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna i Moodle otwarte.
