@@ -172,6 +172,21 @@ Program prewencyjny „Zdobądź Dyplom PIP” [10] stanowi przykład wsparcia p
 
 **Warsztat:** przygotuj modelowy rejestr dwunastu zadań. Osiem posiada termin, siedem potwierdzenie realizacji, pięć oba. Oba: 41,7%; tylko termin: trzy; tylko potwierdzenie: dwie; żadne: dwie. Liczby mówią o kompletności dokumentacji, nie o stanie BHP. Nie przesyłaj wniosku do PIP. H5P pozostaje powiązany.
 
+## 13. Pracownia J — ocena ryzyka a przekazywanie informacji pracownikom
+
+PIP [11] wyjaśnia związane z art. 226 Kodeksu pracy zadania pracodawcy dotyczące oceny i dokumentowania ryzyka zawodowego, profilaktyki oraz informowania pracowników. Ocena powinna uwzględniać rzeczywiste warunki stanowiska; zmiany organizacji pracy i wykrycie braków w poprzedniej ocenie mogą wymagać jej ponownego rozpatrzenia. Sam podpis pod informacją nie potwierdza automatycznie wykonania środków ochronnych. Włączenie pracowników w rozpoznawanie problemów jest ważnym źródłem wiedzy o wykonywanej pracy. Modelowa karta edukacyjna nie zastępuje formalnej oceny ani konsultacji specjalisty.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PIP49 | Dokument z innego stanowiska uznano za aktualny dla każdego pracownika. | Sprawdź zakres. |
+| PIP50 | Podpis przy informacji opisano jako wykonanie zabezpieczenia. | Rozdziel statusy. |
+| PIP51 | Zmianę organizacji pracy pominięto w metryce. | Wskaż potrzebę właściwej weryfikacji. |
+| PIP52 | Opinię pracownika bez podstawy odrzucono jako niemerytoryczną. | Uwzględnij informacje o rzeczywistej pracy. |
+| PIP53 | Szkoleniową kartę nazwano urzędową oceną. | Zachowaj jej dydaktyczny status. |
+| PIP54 | Realne zagrożenie ma czekać na uzupełnienie formularza. | Nie opóźniaj właściwej reakcji. |
+
+**Warsztat:** przygotuj cztery fikcyjne pola: stanowisko, obserwacja, źródło oceny i potwierdzony status działań ochronnych. Nie wykonuj rzeczywistych kontroli ani zgłoszeń. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Państwowa Inspekcja Pracy. [Cele i zadania](https://www.pip.gov.pl/o-nas/cele-i-zadania).
@@ -190,5 +205,7 @@ Program prewencyjny „Zdobądź Dyplom PIP” [10] stanowi przykład wsparcia p
 9. PIP. [Informacja o Państwowej Inspekcji Pracy](https://budownictwo.pip.gov.pl/images/info_pip.pdf#page=2) oraz [Pytania i odpowiedzi](https://www.pip.gov.pl/dla-pracodawcow/pytania-i-odpowiedzi). PL, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja prawna otwarta.
 
 10. PIP. [Program Zdobądź Dyplom PIP](https://www.pip.gov.pl/nasza-oferta/dla-pracodawcow/program-zdobadz-dyplom-pip?tmpl=pdf); OIP Opole. [Edycja 2026](https://opole.pip.gov.pl/aktualnosci/pracodawco-zdobadz-dyplom-pip-2026). PL, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. PIP. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), omówienie art. 226 KP. PL, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja prawna i BHP otwarta.
 
 Dla pracowni F zob. szczególnie art. 31–36 aktu [2] oraz art. 1 pkt 11–16 nowelizacji [3], s. 5–8. Źródła odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie. Nie jest to aktualna porada w indywidualnej sprawie.
