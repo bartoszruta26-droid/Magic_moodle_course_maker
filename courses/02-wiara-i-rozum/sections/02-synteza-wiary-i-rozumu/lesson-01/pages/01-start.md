@@ -193,6 +193,21 @@ W argumentacji warto odróżniać warunek wystarczający od koniecznego. Gdy obo
 
 Wybierz kartę J3 albo J4, podaj prosty kontrprzykład geometryczny i wyjaśnij różnicę między obaleniem wadliwego rozumowania a udowodnieniem tezy przeciwnej. Nie zmieniamy przejść lekcji, konfiguracji H5P ani formalnej oceny. Dotychczasowy sprawdzian H5P pozostaje powiązany.
 
+## Krok 12. Pracownia hermeneutyczna: tekst, interpretacja i odniesienie
+
+W *Fides et ratio* nr 84 [7] Jan Paweł II uznaje znaczenie badań nad językiem i interpretacją dla rozumienia wiary, a zarazem przedstawia stanowisko, według którego poznanie nie może zatrzymywać się wyłącznie na kolejnych interpretacjach tekstu. Pojęcie odniesienia do rzeczywistości stanowi w tym dokumencie istotny element argumentacji filozoficzno-teologicznej. W ćwiczeniu rozróżniamy trzy zadania: ustalenie, co zawiera tekst; przedstawienie uzasadnionej interpretacji; ocenę twierdzenia, którego interpretacja dotyczy. Nie traktujemy przyjęcia stanowiska encykliki jako warunku zaliczenia.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| H1 | Dwa przekłady używają różnych określeń. | Sprawdź kontekst, źródło i znaczenie, nie zakładaj automatycznej sprzeczności. |
+| H2 | Komentarz przypisuje autorowi własną ocenę. | Oddziel stanowiska i źródła. |
+| H3 | Opis interpretacji nazwano weryfikacją stanu rzeczy. | Wyjaśnienie sensu i ocena prawdziwości to odrębne zadania. |
+| H4 | Wniosek opiera się wyłącznie na wielokrotnym powtórzeniu zdania. | Powtórzenie nie dostarcza nowego uzasadnienia. |
+| H5 | Krytyka przedstawia stanowisko, którego autor nie głosił. | Najpierw odtwórz argument w jego rzeczywistym zakresie. |
+| H6 | Rozmówca nie przyjmuje przesłanki metafizycznej. | Nazwij spór, nie wnioskuj o motywacji lub godności osoby. |
+
+**Warsztat:** porównaj polską i angielską wersję nr 84. Zapisz własnymi słowami jedno twierdzenie dokumentu, określ jego typ i zaproponuj pytanie, które pozwoliłoby rozmówcy krytycznie odnieść się do argumentu. Oddziel ocenę wierności rekonstrukcji od własnego stanowiska. Dotychczasowy H5P pozostaje powiązany; nie zmieniamy logiki przejść lekcji.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa Theologiae I, q. 1, a. 8. [Tekst źródłowy w przekładzie angielskim](https://www.newadvent.org/summa/1001.htm).
@@ -204,5 +219,7 @@ Wybierz kartę J3 albo J4, podaj prosty kontrprzykład geometryczny i wyjaśnij 
 5. Tomasz z Akwinu. [Summa Theologiae I, q. 1, a. 8, Corpus Thomisticum](https://www.corpusthomisticum.org/sth1001.html), LA, dostęp 26.12.2026.
 
 6. OpenStax. [Contemporary Mathematics §2.7, Logical Arguments](https://openstax.org/books/contemporary-mathematics/pages/2-7-logical-arguments), EN; matematyczny materiał pomocniczy, odczyt 28.12.2026, odsyłacz bez reprodukcji.
+
+7. Jan Paweł II. *Fides et ratio*, nr 84. [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), odczyt 30.12.2026. Parafraza autorska.
 
 Zadania, diagram i grafiki H5P autorskie. Źródła sprawdzone 24–26.12.2026. Niezależna recenzja filozoficzno-teologiczna, sprawdzenie renderu i konfiguracja Moodle Lesson pozostają otwarte.
