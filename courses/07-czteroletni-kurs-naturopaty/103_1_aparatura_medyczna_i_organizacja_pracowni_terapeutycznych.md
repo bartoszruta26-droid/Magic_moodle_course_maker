@@ -200,6 +200,21 @@ URPL [13] rozróżnia FSCA, czyli działanie producenta ograniczające ryzyko po
 
 **Ćwiczenie:** na dziesięciu fikcyjnych rekordach siedem zawiera wersję komunikatu, sześć potwierdzenie przekazania, pięć oba. Oba: 50%; tylko wersja: dwa; tylko potwierdzenie: jeden; żadne: dwa. Wynik opisuje kompletność rejestru, nie zakończenie działania korygującego. H5P pozostaje powiązany.
 
+## 13. Pracownia K — publiczne komunikaty i śledzenie zakresu informacji
+
+Publiczny wykaz URPL [14] zawiera komunikaty dotyczące wyrobów medycznych. Opisy odnoszą się do określonych produktów, modeli, partii lub okresów produkcji, a nie do dowolnego wyrobu o podobnej nazwie. Sam wpis w wykazie nie potwierdza jeszcze, że określony egzemplarz znajduje się w pracowni ani że działanie korygujące zostało wykonane. Z kolei brak odnalezienia komunikatu podczas pojedynczego wyszukiwania nie stanowi gwarancji bezpieczeństwa. Prowadzący uczy odczytywania zakresu informacji, wersji i statusu weryfikacji; nie instruuje samodzielnego serwisowania urządzeń.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AP43 | Nazwa produktu jest zgodna, identyfikator partii pozostaje nieznany. | Oznacz sprawę do właściwego wyjaśnienia. |
+| AP44 | Odsyłacz do komunikatu jest zapisany, ale brak daty odczytu. | Uzupełnij metrykę źródła. |
+| AP45 | Kopię historyczną przedstawiono jako aktualne zalecenie. | Sprawdź wersję i zakres. |
+| AP46 | Brak trafienia w wyszukiwaniu nazwano gwarancją sprawności. | Rozdziel wynik wyszukiwania i potwierdzony stan. |
+| AP47 | Przekazanie informacji zastąpiło dowód wykonania działania. | Zachowaj osobne statusy. |
+| AP48 | Pilne zagrożenie ma czekać na rejestr. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj fikcyjną listę dwunastu komunikatów i egzemplarzy oznaczonych literami. Dziewięć ma potwierdzony identyfikator, osiem aktualną wersję komunikatu, sześć oba. Oba: 50%; tylko identyfikator: trzy; tylko wersja: dwa; żadne: jedno. To opis kompletności metadanych. Wskaż rolę osoby odpowiedzialnej za weryfikację, zachowaj historię i status otwarty. Nie podejmuj żadnej rzeczywistej czynności technicznej, nie wysyłaj zgłoszenia i nie dopuszczaj urządzenia do użycia na podstawie ćwiczenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. [Inventory and maintenance management information system for medical devices](https://www.who.int/publications/i/item/9789240111257). 2025.
@@ -224,3 +239,5 @@ URPL [13] rozróżnia FSCA, czyli działanie producenta ograniczające ryzyko po
 13. URPL. [Zewnętrzne działania korygujące dotyczące bezpieczeństwa (FSCA)](https://www.gov.pl/web/urpl/zewnetrzne-dzialania-korygujace-dotyczace-bezpieczenstwa-fsca), PL, odczyt 30.12.2026. Parafraza autorska; recenzja prawna i techniczna otwarta.
 
 Źródła sprawdzono 24 i 30.12.2026. Karta, schemat i przykłady autorskie, nie zastępują instrukcji konkretnych urządzeń. Przed wdrożeniem sprawdzić aktualne przepisy i wszystkie wymagania stanowiskowe. Recenzja, rozwinięcie modułu i import Moodle pozostają otwarte.
+
+14. URPL. [Komunikaty dot. wyrobów medycznych](https://www.gov.pl/web/urpl/komunikaty-dot-wyrobow-medycznych). PL, odczyt 30.12.2026. Parafraza autorska; scenariusz fikcyjny, recenzja prawna i techniczna otwarta.
