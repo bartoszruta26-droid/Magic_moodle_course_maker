@@ -1596,3 +1596,21 @@ W modelu A zapisano, że we wcześniejszej konsultacji opisano guzek, nie ma jed
 
 16. NICE. [NG145 Thyroid disease: assessment and management](https://www.nice.org.uk/guidance/ng145/chapter/recommendations), EN.
 17. NHS. [Goitre](https://www.nhs.uk/conditions/goitre/), EN. Odsyłacze odczytano 27.12.2026; bez kopiowania grafik.
+
+
+## 31. Warsztat — zgodność opisu różnych elementów obrazu
+
+Przegląd systematyczny i metaanaliza [18] objęły 13 badań z 5238 guzkami tarczycy, dotyczących zgodności czytających opisy i obrazy w systemie ACR TI-RADS. Raportowane zbiorcze współczynniki kappa dla wybranych właściwości różniły się: skład 0,58 (95% PU 0,53–0,63), kształt 0,57 (0,41–0,72), a granice 0,34 (0,24–0,44). Te wartości opisują rzetelność określonych ocen, nie odsetki prawidłowych rozpoznań ani prawdopodobieństwo nowotworu. Liczba guzków nie jest automatycznie liczbą osób. W pracowni nie dokonujemy oceny obrazów, klasyfikacji ryzyka ani wyboru procedur medycznych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| ES7 | 5238 guzków nazwano 5238 osobami. | Zachowaj jednostkę analizy. |
+| ES8 | Kappa 0,58 to 58% prawidłowych rozpoznań. | Rozdziel miarę zgodności od trafności. |
+| ES9 | Wynik jednego pola przypisano całemu opisowi. | Zachowaj element, którego dotyczy oszacowanie. |
+| ES10 | Przedział ufności użyto jako zakres indywidualnych ocen. | Dotyczy niepewności oszacowania. |
+| ES11 | Różnica między dwoma opisami przesądza o zmianie anatomicznej. | Nie wnioskuj bez właściwej oceny porównawczej. |
+| ES12 | W realnym zagrożeniu oddychania oczekuje się na odczyt raportu. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** oblicz szerokości PU: 0,10; 0,31; 0,20. Wyjaśnij różnicę między zakresem niepewności i wartością oszacowania. Przygotuj abstrakcyjne metryki dwóch opisów, oddzielając źródło, datę, nazwę właściwości i niewiadomą. Nie przenoś wartości do diagnozowania osób. H5P pozostaje powiązany.
+
+18. Systematic Review and Meta-Analysis of American College of Radiology TI-RADS Inter-Reader Reliability for Risk Stratification of Thyroid Nodules. [PMID 35646667](https://pubmed.ncbi.nlm.nih.gov/35646667/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; ćwiczenia fikcyjne, recenzja kliniczna otwarta.
