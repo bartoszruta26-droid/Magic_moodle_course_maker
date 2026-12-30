@@ -113,6 +113,21 @@ Przegląd Long i wsp. [5] z lutego 2026 r. obejmuje 47 badań (58 porównań) i 
 
 W czysto hipotetycznym zadaniu wyjściowy udział zapisanych wynosi 40%; pomnożenie przez RR 1,19 daje 47,6% (różnica 7,6 p.p.). Nie jest to prognoza dla realnej placówki. Przygotuj krótką metrykę wyniku oraz ograniczeń; zachowaj istniejący H5P.
 
+## 10. Stacja H. Definicja ukończenia programu i porównywalność
+
+Przegląd Jansson i wsp. [6] dotyczył dorosłych w wieku 18–50 lat uczestniczących w rehabilitacji kardiologicznej. Włączono 33 raporty odnoszące się do 31 niezależnych badań oraz 1958 pacjentów w określonym zakresie wieku. Raportowane wskaźniki ukończenia wynosiły od 64% do 100%, ale tylko pięć badań podało definicję ukończenia. Autorzy wskazali, że wyniki mogą nadmiernie optymistycznie przedstawiać rzeczywistą realizację programów. Czas trwania programu i opis jego składników również różniły się. Przed zestawieniem wskaźników należy jasno określić, czy ukończenie oznacza określoną frekwencję, potwierdzony etap końcowy czy jeszcze inną definicję. Nie ustalamy wymogów wobec konkretnej osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WS31 | 33 raporty nazwano 33 niezależnymi próbami. | Rozdziel raport i badanie. |
+| WS32 | Zakres 64–100% nazwano wynikiem zbiorczym. | To rozpiętość raportowanych wartości. |
+| WS33 | Brak definicji ukończenia zastąpiono własnym kryterium. | Zachowaj status nieustalony. |
+| WS34 | Wyniki młodszych dorosłych przypisano osobom w każdym wieku. | Wskaż granice populacji. |
+| WS35 | Zakończenie programu nazwano wyleczeniem choroby. | Rozdziel wskaźnik uczestnictwa i wynik kliniczny. |
+| WS36 | Brak potwierdzonego ukończenia nazwano odmową wsparcia. | Przyczyna pozostaje nieznana. |
+
+W dwóch fikcyjnych rejestrach po 20 osób status ukończenia ma 12 i 14 osób, ale w pierwszym zdefiniowano go jako potwierdzenie zamknięcia dokumentacji, w drugim jako spełnienie warunku frekwencji. Udziały 60% i 70% nie dowodzą przewagi organizacji. Przygotuj metrykę definicji, mianowników i ograniczeń bez przepisywania rzeczywistych programów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [The evaluation of a brief motivational intervention to promote intention to participate in cardiac rehabilitation: A randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/30017536/), PMID 30017536, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji scenariuszy badania; ćwiczenia i grafika autorskie. Recenzja i Moodle otwarte.
@@ -124,3 +139,5 @@ W czysto hipotetycznym zadaniu wyjściowy udział zapisanych wynosi 40%; pomnoż
 4. Vanzella LM i wsp. A Systematic Review of Interventions With an Educational Component Aimed at Increasing Enrollment and Participation in Cardiac Rehabilitation. J Cardiopulm Rehabil Prev. 2024. [PMID 37820282](https://pubmed.ncbi.nlm.nih.gov/37820282/), doi:10.1097/HCR.0000000000000820, EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy metodologicznej.
 
 5. Long L, Lin CZ, Davies P, Wells V, Grace SL, Taylor RS. Interventions to promote patient utilisation of cardiac rehabilitation. Cochrane Database Syst Rev. 2026;2:CD007131. [PMID 41733114](https://pubmed.ncbi.nlm.nih.gov/41733114/), doi:10.1002/14651858.CD007131.pub5. EN, abstrakt odczytano 30.12.2026.
+
+6. Jansson AK i wsp. A Systematic Review of the Completion of Cardiac Rehabilitation Programs for Adults Aged 18-50 Years. J Cardiopulm Rehabil Prev. 2024;44(5):E30–E51. [PMID 39185913](https://pubmed.ncbi.nlm.nih.gov/39185913/), doi:10.1097/HCR.0000000000000881. EN, abstrakt odczytano 30.12.2026.
