@@ -1238,3 +1238,20 @@ Rzetelne badanie nie polega na mnożeniu testów, lecz na dobraniu właściwej p
 **Stacja 1:** dla kart A–D przygotuj tabelę wersji, części i braków. **Stacja 2:** dla E–F sformułuj przekaz bez wnioskowania o przyczynie i bez przypisywania wyniku klinicznego. W 20 kartach, gdzie 15 ma wersję i 12 warunki, w tym 10 obydwa pola, komplet obu to 50%, co najmniej jednego 85%; nie jest to pomiar zdrowia.
 
 [H5P: cztery pola dokumentacji ruchowej](h5p/04_04_wersja_zakres_brak_funkcja.h5p) — hotspoty, porównanie obrazów, autorski GIF i trzy zadania. Alternatywa tekstowa: tabela i dwie stacje. Źródła odczytano 27.12.2026; bez kopiowania formularzy. Recenzja kliniczna i testy Moodle otwarte.
+
+## 28. Warsztat: rzetelność i wielkość błędu pomiarowego
+
+Badanie podłużne dotyczące biernego zakresu ruchu kończyny górnej po udarze [17] objęło 48 osób w fazie podostrej. Autorzy analizowali wyniki siedmiu ruchów w czterech punktach obserwacji, a współczynniki rzetelności między oceniającymi mieściły się w zakresie 0,89–0,97. Mimo wysokich współczynników część zmienności pozostawała związana z błędem pomiaru; wielkość najmniejszej wykrywalnej różnicy zależała od ocenianego ruchu. Rzetelność względna nie jest miarą wielkości błędu w jednostce oryginalnego pomiaru ani gwarancją, że każda odnotowana różnica odzwierciedla rzeczywistą zmianę. Nie przenosimy oszacowań jednej procedury na inny protokół ani nie traktujemy minimalnej wykrywalnej zmiany jako automatycznego dowodu jej znaczenia dla życia codziennego.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RR1 | 48 osób i cztery terminy nazwano 192 niezależnymi uczestnikami. | Zachowaj strukturę danych podłużnych. |
+| RR2 | ICC 0,97 nazwano błędem 3 stopni. | Rozdziel współczynnik i jednostkę. |
+| RR3 | Dwie metody uznano za wymienne dzięki wysokiej rzetelności każdej. | Potrzebne jest odrębne porównanie. |
+| RR4 | Wykrywalną zmianę utożsamiono z ważnym efektem funkcjonalnym. | Rozróżnij właściwości pomiarowe i znaczenie dla osoby. |
+| RR5 | Brak danych zastąpiono zerem. | Zachowaj status nieoceniony. |
+| RR6 | Nagły deficyt ma czekać na powtórzenie pomiaru. | W sytuacji faktycznej natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** na fikcyjnych danych liczbowych A: 10, 12, 14 i B: 12, 14, 16 różnica każdej pary wynosi dwie jednostki. Porządek wartości pozostaje ten sam, ale istnieje systematyczna różnica. Podaj metrykę, czas, metodę i ograniczenie porównania. Nie są to dane medyczne ani kryteria zmiany klinicznej. Nie wykonujemy prób ruchowych na uczestnikach. H5P pozostaje powiązany.
+
+17. [Repeated measurements of arm joint passive range of motion after stroke: interobserver reliability and sources of variation](https://pubmed.ncbi.nlm.nih.gov/22577062/). Phys Ther. 2012;92(8):1027 i nast. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja kliniczna otwarta.
