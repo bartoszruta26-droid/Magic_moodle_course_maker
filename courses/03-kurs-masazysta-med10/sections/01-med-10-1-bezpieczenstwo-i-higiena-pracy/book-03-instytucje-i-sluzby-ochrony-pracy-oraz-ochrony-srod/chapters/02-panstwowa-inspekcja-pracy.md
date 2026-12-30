@@ -112,6 +112,21 @@ Okręgowy Inspektorat Pracy w Białymstoku w objaśnieniu zmian ustawy PIP z 202
 
 **Warsztat:** w modelowych 10 pozycjach rejestru siedem ma potwierdzenie przekazania, cztery potwierdzenie zakończenia i trzy oba pola. Oba: 30%; tylko przekazanie: cztery; tylko zakończenie: jedna; żadne: dwie. Liczby opisują stan dokumentacji, nie skuteczność kontroli ani bezpieczeństwo zakładu. H5P pozostaje powiązany.
 
+## 9. Pracownia F — protokół, decyzja i wystąpienie
+
+W art. 31 ustawy o PIP [2–3] protokół dokumentuje ustalenia kontroli, a art. 33 i 36 regulują odrębne środki pokontrolne, w tym decyzje, polecenia i wystąpienia. W nowelizacji z 2026 r. przewidziano m.in. dokumenty w postaci papierowej lub elektronicznej i zmiany w katalogu środków. Uczestnik powinien umieć wskazać konkretny rodzaj dokumentu, jego podstawę prawną, osoby odpowiedzialne za obsługę i rzeczywisty stan realizacji. Protokół nie jest sam przez się dowodem wykonania wszystkich obowiązków. Przy rozpatrywaniu konkretnej sprawy konieczna jest weryfikacja aktualnego przepisu, pouczenia i terminu obowiązywania zmian.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PIP25 | W protokole odnotowano usterkę wyposażenia. | Zapisz ustalenie i sprawdź odrębnie treść środka pokontrolnego. |
+| PIP26 | Zapisano plan uzupełnienia dokumentacji bez potwierdzenia. | Pozostaw status zaplanowany. |
+| PIP27 | Wystąpienie zamieniono w rejestrze na decyzję. | Przywróć rzeczywisty rodzaj dokumentu. |
+| PIP28 | Wersję elektroniczną uznano za nieważną wyłącznie z powodu formatu. | Sprawdź podstawę prawną i wymagania dokumentu. |
+| PIP29 | Wniosek o wyjaśnienie nazwano odwołaniem od decyzji. | Nie utożsamiaj różnych trybów; sprawdź pouczenie. |
+| PIP30 | Raport wykonania zawiera tylko obietnicę zakupu wyposażenia. | Oddziel zobowiązanie od potwierdzenia wykonania. |
+
+**Warsztat:** przygotuj tabelę czterech fikcyjnych dokumentów, w której zapiszesz typ, źródło, wersję, status i osobę odpowiedzialną za weryfikację. W dwóch wpisach brakuje potwierdzenia realizacji, więc nie zamykaj ich automatycznie. Wskaż, jakie informacje należy przekazać specjaliście BHP lub prawnikowi, bez odtwarzania urzędowych druków i bez rzeczywistych danych. Oceniaj poprawność klasyfikacji, nie skuteczność postępowania.
+
 ## Źródła
 
 1. Państwowa Inspekcja Pracy. [Cele i zadania](https://www.pip.gov.pl/o-nas/cele-i-zadania).
@@ -125,4 +140,4 @@ Okręgowy Inspektorat Pracy w Białymstoku w objaśnieniu zmian ustawy PIP z 202
 
 7. OIP Białystok. [Nowe obowiązki i uprawnienia organów PIP wynikające ze zmiany ustawy](https://bialystok.pip.gov.pl/aktualnosci/nowe-obowiazki-i-uprawnienia-organow-panstwowej-inspekcji-pracy-wynikajace-ze-zmiany-ustawy-o-pip), omówienie art. 26. PL, odczyt 30.12.2026. Parafraza autorska; recenzja prawna otwarta.
 
-Źródła odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie. Nie jest to aktualna porada w indywidualnej sprawie.
+Dla pracowni F zob. szczególnie art. 31–36 aktu [2] oraz art. 1 pkt 11–16 nowelizacji [3], s. 5–8. Źródła odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie. Nie jest to aktualna porada w indywidualnej sprawie.
