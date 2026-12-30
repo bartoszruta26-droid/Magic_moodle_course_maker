@@ -46,6 +46,23 @@ Napisz trzyzdaniowe modelowe przekazanie: jaki rodzaj informacji otrzymano, czeg
 
 [H5P — cztery pola opisu kwestionariusza](h5p/02_12_cztery_pola_opisu_kwestionariusza.h5p): cztery klikalne punkty, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty KW1–KW6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle nie została wykonana.
 
+## 5. Stacja C — adaptacja językowa i odrębne właściwości pomiarowe
+
+Del Cuvillo i wsp. [2] przeprowadzili adaptację hiszpańskiej wersji RCAT i jej ocenę w badaniu wieloośrodkowym obejmującym 252 osoby z alergicznym nieżytem nosa w 27 oddziałach. Odnotowali korelacje −0,79 i −0,77 z dwoma innymi narzędziami, dobrą spójność wewnętrzną (alfa 0,84) oraz umiarkowaną powtarzalność. Znak korelacji powinien być odczytany wraz z kierunkiem skal. Silna korelacja ujemna nie jest dowodem sprzeczności wyników. Sama adaptacja w jednym języku nie potwierdza równoważności kolejnych tłumaczeń. Nie reprodukujemy instrumentu, jego punktacji ani algorytmu klinicznego.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KW7 | Korelację −0,79 nazwano 79% błędnych rozpoznań. | Rozdziel miarę zależności i trafność diagnostyczną. |
+| KW8 | Dwie skale mają przeciwny kierunek, więc uznano je za sprzeczne. | Ustal znaczenie wyższej wartości każdej skali. |
+| KW9 | Alfa 0,84 została nazwana powtarzalnością. | Rozdziel spójność wewnętrzną i powtarzalność. |
+| KW10 | Hiszpańską walidację zastosowano do niezweryfikowanej wersji polskiej. | Sprawdź dowody dla wersji. |
+| KW11 | 27 oddziałów oznacza 27 osób. | Rozdziel jednostki. |
+| KW12 | Puste odpowiedzi przypisano brakowi trudności. | Zachowaj status nieustalony. |
+
+**Ćwiczenie:** dla dwóch abstrakcyjnych skal modele A: 1, 2, 3 i B: 3, 2, 1 porządek jest przeciwny (korelacja −1). Nie oznacza to błędnego pomiaru, jeśli skale mają różne kierunki. Dane nie są wynikami RCAT ani miarami zdrowia. Opisz kierunek, wersję i zakres, nie wykonując ankiet na uczestnikach. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Psychometric validation of the rhinitis control assessment test: a brief patient-completed instrument for evaluating rhinitis symptom control. [PMID 20306814](https://pubmed.ncbi.nlm.nih.gov/20306814/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne. Recenzja kliniczna otwarta.
+
+2. Del Cuvillo A, Sastre J, Colás C, Navarro AM, Mullol J, Valero A. Adaptation to Spanish and Validation of the Rhinitis Control Assessment Test questionnaire. J Investig Allergol Clin Immunol. 2020;30(3):175–181. [PMID 31135377](https://pubmed.ncbi.nlm.nih.gov/31135377/), DOI 10.18176/jiaci.0420. EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
