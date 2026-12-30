@@ -105,6 +105,21 @@ Portal Pacjent.gov.pl [6] zaleca natychmiastowy kontakt z pomocą medyczną w pr
 
 [H5P — pomoc i przekaz informacji](h5p/22_01_cztery_pola_opisu_podejrzenia_zatrucia.h5p): cztery klikalne punkty, wybór etapów infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty TZ1–TZ6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
+## Pracownia profilaktyki przypadkowych zatruć w domu
+
+Materiały edukacyjne Państwowej Inspekcji Sanitarnej [7] podkreślają stosowanie się do instrukcji na etykietach, przechowywanie produktów w oryginalnym oznaczonym opakowaniu i niedopuszczanie dzieci do niebezpiecznych preparatów. Zabezpieczenia stanowią element profilaktyki, nie gwarancję braku zdarzenia. W pracy edukacyjnej warto uwzględnić czytelność informacji, obowiązki dorosłych podczas opieki i regularną kontrolę przyjętych zasad. Nie przygotowujemy list substancji ani porównań ich szkodliwości; celem jest wyłącznie zapobieganie przypadkowemu narażeniu i właściwe uzyskanie pomocy.
+
+| Karta | Modelowy zapis w audycie | Odpowiedź wzorcowa |
+|---|---|---|
+| TZ7 | Na fikcyjnej karcie brak oznakowania produktu. | Zapisz brak i zleć właściwe wyjaśnienie; nie identyfikuj eksperymentalnie. |
+| TZ8 | Brak potwierdzenia zabezpieczenia przed dostępem dzieci. | Oznacz potrzebę bezpiecznej weryfikacji. |
+| TZ9 | Dziecko ma samodzielnie ocenić bezpieczeństwo opakowania. | Odpowiedzialność spoczywa na dorosłych. |
+| TZ10 | Materiał edukacyjny wywołuje strach i przypisuje winę rodzinie. | Stosuj spokojną, nieobwiniającą komunikację. |
+| TZ11 | Zgłoszenie podejrzenia ma czekać na zakończenie audytu. | Natychmiast wezwać 112 w rzeczywistej sytuacji podejrzenia zatrucia. |
+| TZ12 | Uczestnik chce użyć realnego preparatu w demonstracji. | Zastąp go pustą fikcyjną kartą bez substancji. |
+
+**Warsztat:** przygotuj modelowy plakat dla opiekunów, obejmujący zachowanie etykiety, niedostępność dla dzieci, niewykonywanie eksperymentów i pierwszeństwo uzyskania pomocy. Partner sprawdza czytelność i poprawność komunikatu. Nie wykonuj rzeczywistej kontroli produktów. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. World Health Organization. Guidelines for establishing a poison centre [Internet]. 2020 [cyt. 24.12.2026]. https://www.who.int/publications/i/item/9789240009523
@@ -114,5 +129,7 @@ Portal Pacjent.gov.pl [6] zaleca natychmiastowy kontakt z pomocą medyczną w pr
 5. Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych. Zgłaszanie zatrucia produktem biobójczym [Internet]. [cyt. 24.12.2026]. https://www.gov.pl/web/urpl/zglos-zatrucie-produktem-biobojczym
 
 6. Pacjent.gov.pl. [Co robić w przypadku zatrucia?](https://pacjent.gov.pl/co-robic-w-przypadku-zatrucia). PL, odczyt 30.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
+7. Państwowa Inspekcja Sanitarna, PSSE w Obornikach. [Świąteczne porządki? Sprzątaj bezpiecznie](https://www.gov.pl/web/psse-oborniki/swiateczne-porzadki-sprzataj-bezpiecznie). PL, odczyt 30.12.2026. Parafraza autorska; scenariusz edukacyjny.
 
 **Status:** opracowanie szkoleniowe do niezależnej recenzji toksykologicznej i testu importu Moodle.
