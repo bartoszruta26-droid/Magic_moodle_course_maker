@@ -155,7 +155,7 @@ Publikacja WHO dotycząca komputerowych systemów zarządzania obsługą technic
 
 **Ćwiczenie:** w abstrakcyjnym rejestrze 12 zleceń dziewięć ma oznaczenie egzemplarza, osiem podany status, siedem oba. Oba: 58,3%; tylko identyfikator: dwie; tylko status: jedna; żadne: dwie. Miara dotyczy metadanych zlecenia. Zapisz przykładową korektę bez usuwania historii i bez dopuszczania sprzętu do użycia. H5P pozostaje powiązany.
 
-## Pracownia E — kompetencje użytkowników i dokumentacja szkolenia
+## 10. Pracownia H — kompetencje użytkowników i dokumentacja szkolenia
 
 Publikacja WHO z 2025 r. [10] opisuje szkolenie personelu jako odrębny element cyklu zarządzania wyrobem medycznym, obok inwentaryzacji i utrzymania technicznego. Sam fakt obecności urządzenia w wykazie nie potwierdza przygotowania osób do jego używania. Podobnie udział w szkoleniu nie jest dowodem wykonania serwisu ani potwierdzeniem aktualnej sprawności urządzenia. W fikcyjnej pracowni rozróżniamy status szkolenia, upoważnienia i dokumentacji technicznej, nie ustanawiając samodzielnych wymogów dla konkretnych stanowisk.
 
@@ -169,6 +169,21 @@ Publikacja WHO z 2025 r. [10] opisuje szkolenie personelu jako odrębny element 
 | AP30 | W realnym zagrożeniu oczekuje się na potwierdzenie uczestnictwa. | Nie opóźniaj właściwego działania ochronnego. |
 
 **Ćwiczenie:** w modelowych 15 kartach 12 zawiera zakres szkolenia, dziewięć status realizacji, osiem oba. Oba: 53,3%; tylko zakres: cztery; tylko status: jedna; żadne: dwie. Przygotuj metrykę brakujących informacji, bez dopuszczania aparatury do użytkowania. H5P pozostaje powiązany.
+
+## 11. Pracownia I — zgłoszenie incydentu i raport producenta
+
+URPL [11–12] rozróżnia zgłoszenie dotyczące wyrobu medycznego od raportu poważnego incydentu składanego przez producenta zgodnie z MDR. Identyfikacja konkretnego wyrobu jest jednym z elementów informacji potrzebnych do wyjaśnienia zdarzenia. Wewnętrzny wpis, przekazane zgłoszenie, wszczęcie analizy i rzeczywiste działania korygujące nie są tożsamymi statusami. Nie należy samodzielnie przesądzać przyczyny ani dopuszczać aparatury do użytkowania tylko dlatego, że zakończono obieg formularza. W przypadku rzeczywistego zdarzenia odpowiedzialne osoby ustalają właściwy tryb, zgodnie z aktualnymi przepisami i bezpieczeństwem.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AP31 | Nazwę modelu uznano za pełną identyfikację egzemplarza. | Odróżnij model i numer serii. |
+| AP32 | Wysłano zgłoszenie i oznaczono jako wykonane działanie naprawcze. | Rozdziel statusy. |
+| AP33 | Wewnętrzna notatka ma zastąpić wymagany raport producenta. | Różne role i obowiązki. |
+| AP34 | Domniemaną przyczynę wpisano jako udowodnioną. | Zachowaj status nieustalony. |
+| AP35 | Do materiału szkoleniowego skopiowano dane pacjenta. | Użyj danych syntetycznych. |
+| AP36 | Realne zagrożenie ma czekać na zamknięcie zgłoszenia. | Nie opóźniaj właściwej pomocy. |
+
+**Ćwiczenie:** przygotuj cztery fikcyjne metryki: oznaczenie wyrobu, źródło obserwacji, status dokumentu i otwarte wyjaśnienie. Nie wysyłaj zgłoszeń, nie podejmuj czynności technicznych i nie ustalaj samodzielnie kwalifikacji prawnej zdarzenia. H5P pozostaje powiązany.
 
 ## Bibliografia
 
@@ -187,5 +202,8 @@ Publikacja WHO z 2025 r. [10] opisuje szkolenie personelu jako odrębny element 
 9. WHO. [Computerized maintenance management system](https://www.who.int/publications/i/item/9789241501415), seria techniczna, 2012. EN; odsyłacz do [nowszej publikacji WHO 2025](https://www.who.int/publications/b/74278). Odczyt 30.12.2026; parafraza autorska, bez reprodukcji dokumentów.
 
 10. WHO. [Inventory and maintenance management information systems for medical devices, s. 26 PDF](https://iris.who.int/bitstream/handle/10665/381579/9789240111257-eng.pdf?sequence=1#page=26), 2025, EN, odczyt 30.12.2026. Parafraza autorska; odsyłacz do dokumentu CC BY-NC-SA 3.0 IGO.
+
+11. URPL. [Zgłoś incydent medyczny](https://www.gov.pl/web/urpl/zgloszenie-incydentu-medycznego), PL, odczyt 30.12.2026.
+12. URPL. [Raport poważnego incydentu medycznego](https://www.gov.pl/web/urpl/raport-powaznego-incydentu-medycznego), PL, odczyt 30.12.2026. Parafrazy autorskie; recenzja prawna i techniczna otwarta.
 
 Źródła sprawdzono 24 i 30.12.2026. Karta, schemat i przykłady autorskie, nie zastępują instrukcji konkretnych urządzeń. Przed wdrożeniem sprawdzić aktualne przepisy i wszystkie wymagania stanowiskowe. Recenzja, rozwinięcie modułu i import Moodle pozostają otwarte.
