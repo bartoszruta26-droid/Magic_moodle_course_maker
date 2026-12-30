@@ -1,0 +1,200 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>8.2 Rozkład</text>
+    </name>
+    <questiontext format="html">
+      <text>Przerzedzenie na szczycie. Jaki opis pozwoli porównać obszary?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Wewnętrzne porównanie wymaga stałych punktów i oświetlenia.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Przedziałki w tych samych punktach na szczycie i potylicy</text>
+      <feedback>
+        <text>Trafnie. Wewnętrzne porównanie wymaga stałych punktów i oświetlenia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Jedno zdjęcie szczytu</text>
+      <feedback>
+        <text>Wróć do przesłanek. Wewnętrzne porównanie wymaga stałych punktów i oświetlenia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Liczba włosów na szczotce</text>
+      <feedback>
+        <text>Wróć do przesłanek. Wewnętrzne porównanie wymaga stałych punktów i oświetlenia.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.2 Łodyga</text>
+    </name>
+    <questiontext format="html">
+      <text>Co oznaczają krótkie włosy różnej długości?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Sama długość nie odróżnia złamania od odrostu.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Potrzebna jest ocena końców i otoczenia</text>
+      <feedback>
+        <text>Trafnie. Sama długość nie odróżnia złamania od odrostu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zawsze łamanie</text>
+      <feedback>
+        <text>Wróć do przesłanek. Sama długość nie odróżnia złamania od odrostu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zawsze odrost</text>
+      <feedback>
+        <text>Wróć do przesłanek. Sama długość nie odróżnia złamania od odrostu.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.2 Ujścia</text>
+    </name>
+    <questiontext format="html">
+      <text>Łuska zasłania ujścia. Co zapisać?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Brak widoczności nie dowodzi zaniku.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Ocena ujść ograniczona przez łuskę</text>
+      <feedback>
+        <text>Trafnie. Brak widoczności nie dowodzi zaniku.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Potwierdzone bliznowacenie</text>
+      <feedback>
+        <text>Wróć do przesłanek. Brak widoczności nie dowodzi zaniku.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Prawidłowe ujścia</text>
+      <feedback>
+        <text>Wróć do przesłanek. Brak widoczności nie dowodzi zaniku.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.2 Brzeg</text>
+    </name>
+    <questiontext format="html">
+      <text>Gładkie centrum bez widocznych ujść, łuska okołomieszkowa i pieczenie na brzegu. Co dalej?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Możliwy aktywny proces bliznowaciejący grozi trwałą utratą włosów.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Pilna konsultacja dermatologiczna</text>
+      <feedback>
+        <text>Trafnie. Możliwy aktywny proces bliznowaciejący grozi trwałą utratą włosów.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Obserwacja przez rok</text>
+      <feedback>
+        <text>Wróć do przesłanek. Możliwy aktywny proces bliznowaciejący grozi trwałą utratą włosów.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Intensywny masaż</text>
+      <feedback>
+        <text>Wróć do przesłanek. Możliwy aktywny proces bliznowaciejący grozi trwałą utratą włosów.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.2 Kerion</text>
+    </name>
+    <questiontext format="html">
+      <text>Bolesny rozmiękły guz z krostami i utratą włosów. Co zrobić na zajęciach?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Uwzględnij silnie zapalną grzybicę i zakażenie bakteryjne.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Przerwać i zapewnić ocenę lekarską dziś</text>
+      <feedback>
+        <text>Trafnie. Uwzględnij silnie zapalną grzybicę i zakażenie bakteryjne.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wycisnąć zawartość</text>
+      <feedback>
+        <text>Wróć do przesłanek. Uwzględnij silnie zapalną grzybicę i zakażenie bakteryjne.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wykonać próbę pociągania</text>
+      <feedback>
+        <text>Wróć do przesłanek. Uwzględnij silnie zapalną grzybicę i zakażenie bakteryjne.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.2 Zgoda</text>
+    </name>
+    <questiontext format="html">
+      <text>Osoba cofa zgodę na oglądanie potylicy. Jak postąpić?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Zgoda jest odwołalna. Zdjęcie wymaga osobnego uzgodnienia.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Przerwać i opisać ograniczenie</text>
+      <feedback>
+        <text>Trafnie. Zgoda jest odwołalna. Zdjęcie wymaga osobnego uzgodnienia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Dokończyć szybko</text>
+      <feedback>
+        <text>Wróć do przesłanek. Zgoda jest odwołalna. Zdjęcie wymaga osobnego uzgodnienia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zrobić zdjęcie zamiast badania</text>
+      <feedback>
+        <text>Wróć do przesłanek. Zgoda jest odwołalna. Zdjęcie wymaga osobnego uzgodnienia.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
