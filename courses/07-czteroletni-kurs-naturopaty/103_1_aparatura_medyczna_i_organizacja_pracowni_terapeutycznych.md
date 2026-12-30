@@ -109,6 +109,22 @@ Publikacja WHO z 2025 r. [1,6] łączy zarządzanie inwentarzem z cyfrowymi narz
 
 [H5P: cztery pola dokumentacji aparatury](h5p/103_01_cztery_pola_dokumentacji_aparatury.h5p) — cztery aktywne punkty, suwak etapów, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: identyfikator, termin, dowód, status. Pakiet content-only do pilotażu, testu bibliotek, importu i dostępności. Nie wykorzystujemy rzeczywistej aparatury ani danych pacjentów.
 
+## 7. Pracownia E — zakończenie użytkowania a archiwum dokumentacji
+
+Art. 63 ust. 3–6 ustawy o wyrobach medycznych w opublikowanym tekście jednolitym [7] rozróżnia dokumentację czynności wykonanych, dokumentację terminów kolejnych czynności oraz okres zachowania tych dokumentów. Ustawowe minimum przechowywania wskazanych kategorii wynosi pięć lat od zaprzestania używania wyrobu, nie od daty pierwszego zakupu ani ostatniej pojedynczej czynności. To informacja o zakresie przepisu przywołanego w ćwiczeniu, a nie samodzielna decyzja o usunięciu dokumentacji. W konkretnej działalności należy sprawdzić aktualny stan prawny, inne obowiązki oraz właściwą rolę odpowiedzialną za archiwum.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AP7 | Zakup i zakończenie użytkowania mają różne daty. | Zachowaj osobne zdarzenia. |
+| AP8 | Termin przyszłej kontroli wpisano jako wykonanie. | Rozdziel plan i dowód wykonania. |
+| AP9 | System wycofał urządzenie z listy aktywnych; usunięto historię. | Status aktywności nie uzasadnia automatycznego kasowania. |
+| AP10 | Nie wiadomo, kiedy zaprzestano użytkowania. | Nie wyznaczaj daty z domysłu. |
+| AP11 | Wniosek o dostęp pochodzi od nieustalonego odbiorcy. | Weryfikuj właściwość i uprawnienie do wglądu. |
+| AP12 | Przechowywanie protokołu uznano za potwierdzenie sprawności technicznej. | Odróżnij historię dokumentacyjną od bieżącej oceny. |
+
+**Ćwiczenie:** na fikcyjnej karcie porównaj datę zakupu, datę serwisu i datę zaprzestania używania. Zaznacz właściwe zdarzenie odniesienia do okresu zachowania dokumentów, bez planowania ich usunięcia. H5P pozostaje powiązany.
+
+
 ## Bibliografia
 
 1. WHO. [Inventory and maintenance management information system for medical devices](https://www.who.int/publications/i/item/9789240111257). 2025.
@@ -118,5 +134,7 @@ Publikacja WHO z 2025 r. [1,6] łączy zarządzanie inwentarzem z cyfrowymi narz
 5. URPL. [Zgłoś incydent medyczny](https://www.gov.pl/web/urpl/zgloszenie-incydentu-medycznego).
 
 6. WHO. [Inventory and maintenance management information systems for medical devices, s. 32 PDF](https://iris.who.int/bitstream/handle/10665/381579/9789240111257-eng.pdf?sequence=1#page=32), 2025, EN, odczyt 30.12.2026. Licencja CC BY-NC-SA 3.0 IGO; odsyłacz, nie reprodukcja.
+
+7. ELI. [Ustawa o wyrobach medycznych, art. 63 ust. 3–6, Dz.U. 2024 poz. 1620](https://eli.gov.pl/api/acts/DU/2024/1620/text.html), PL, odczyt 30.12.2026. Przed zastosowaniem sprawdzić aktualne zmiany i przepisy szczególne.
 
 Źródła sprawdzono 24 i 30.12.2026. Karta, schemat i przykłady autorskie, nie zastępują instrukcji konkretnych urządzeń. Przed wdrożeniem sprawdzić aktualne przepisy i wszystkie wymagania stanowiskowe. Recenzja, rozwinięcie modułu i import Moodle pozostają otwarte.
