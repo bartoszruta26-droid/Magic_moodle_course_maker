@@ -89,6 +89,22 @@ Pirri i wsp. [5] zestawili dane anatomiczne i histologiczne z trzech dawców cia
 
 Ćwiczenie na abstrakcyjnych liczbach: 250 µm = 0,25 mm, 0,60 mm = 600 µm. Poprawna arytmetyka nie wystarcza do ustalenia zgodności wyników. Zapisz metrykę jednostki, warstwy i metody dla dwóch fikcyjnych danych. Nie korzystamy z obrazów pacjentów i nie wykonujemy pomiarów. H5P pozostaje powiązany.
 
+## 10. Pracownia F. Połączenie mięśniowo-powięziowe: anatomia i granice ekstrapolacji
+
+Pirri i wsp. [6] opisali połączenia pomiędzy powięzią głęboką a mięśniami na podstawie materiału anatomicznego ludzkiego oraz mysiego. W badanych strukturach wykazano obecność składników macierzy zewnątrzkomórkowej, między innymi kolagenu typu I i III. Autorzy przedstawili także parametry morfometryczne połączeń. Rozpoznanie struktury na poziomie mikroskopowym jest innym wynikiem niż pomiar funkcji całego układu ruchu. Obecność połączenia nie określa indywidualnej przyczyny bólu, zakresu ruchomości ani skuteczności manipulacji.
+
+| Karta | Modelowy błąd interpretacyjny | Odpowiedź wzorcowa |
+|---|---|---|
+| PW19 | Wyniki z myszy bez rozróżnienia przypisano ludziom. | W dokumentacji wyodrębnij gatunek i materiał. |
+| PW20 | Opis preparatu uznano za pomiar aktywnego ruchu. | Rozróżnij obserwację strukturalną i funkcjonalną. |
+| PW21 | Obecność kolagenu uznano za dowód zapalenia u pacjenta. | Sama identyfikacja składnika nie stanowi rozpoznania. |
+| PW22 | Pole powierzchni porównano bezpośrednio z długością. | Uzgodnij wymiar fizyczny; µm² nie oznacza µm. |
+| PW23 | Średnie grupowe przypisano każdemu osobnikowi. | Wskaż zmienność i granice uogólnienia. |
+| PW24 | Wynik morfologiczny opisano jako próbę terapii. | Skuteczność wymaga odrębnych danych wynikowych. |
+
+**Zadanie z jednostek:** kwadrat o boku 2 µm ma pole 4 µm²; 1 mm² odpowiada milionowi µm². Przeliczenia dotyczą wyłącznie geometrii abstrakcyjnej. Kursant zapisuje w metryce źródła: materiał, metodę, jednostkę, zakres i niewykazany wniosek. W parach przedstawia poprawne zdanie o wyniku i krytykuje zdanie przekraczające jego zakres. Nie używamy preparatów, obrazowania ani danych pacjentów.
+
+
 ## Źródła
 
 1. Adstrum S i wsp. Defining the fascial system. J Bodyw Mov Ther. 2017;21(1):173–177. [PMID 28167173](https://pubmed.ncbi.nlm.nih.gov/28167173/), doi:10.1016/j.jbmt.2016.11.003.
@@ -98,5 +114,7 @@ Pirri i wsp. [5] zestawili dane anatomiczne i histologiczne z trzech dawców cia
 4. In Vivo Analysis of the Superficial and Deep Fascia. [PMID 35994352](https://pubmed.ncbi.nlm.nih.gov/35994352/). Abstrakt EN, odczyt 30.12.2026.
 
 5. Pirri C i wsp. An anatomical comparison of the fasciae of the thigh: A macroscopic, microscopic and ultrasound imaging study. J Anat. 2021;238(4):999–1009. [PMID 33219512](https://pubmed.ncbi.nlm.nih.gov/33219512/), doi:10.1111/joa.13360. EN, abstrakt odczytano 30.12.2026.
+
+6. Pirri C, Petrelli L, Guidolin D i wsp. Myofascial junction: emerging insights into the connection between deep/muscular fascia and muscle. Clin Anat. 2024;37(5):534–545. [PMID 38476005](https://pubmed.ncbi.nlm.nih.gov/38476005/), doi:10.1002/ca.24148. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Abstrakty EN odczytano 30.12.2026; odsyłacze bez reprodukcji rycin. Recenzja anatomiczna i kliniczna otwarta.
