@@ -144,6 +144,22 @@ DeJong i wsp. [7] przeprowadzili wywiady z 18 osobami z niewydolnością serca: 
 W parach przygotuj neutralne pytania o zapamiętane informacje i brakujące wyjaśnienia dla fikcyjnej osoby. Zapisz sposób dalszego kontaktu z właściwym zespołem, bez presji ani zalecania wysiłku. Nie wykorzystujemy danych rzeczywistych pacjentów. H5P pozostaje powiązany.
 
 
+## 12. Stacja J. Potrzeby uczestników i różne perspektywy
+
+Koenders i wsp. [8] zsyntetyzowali doświadczenia dotyczące rehabilitacji kardiologicznej z 94 badań jakościowych, obejmujących dane 1731 pacjentów, 185 osób bliskich i 105 specjalistów. Autorzy wyróżnili pięć obszarów potrzeb, między innymi poczucie bezpieczeństwa bez nadmiernej ochrony, udział osób bliskich, indywidualizację opieki oraz możliwość powrotu do znaczących aktywności życiowych. Pewność syntezy jakościowej oceniano z wykorzystaniem GRADE-CERQual. Nie jest to zestaw pięciu punktów skali ani ocena skuteczności konkretnej procedury klinicznej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WS43 | 185 osób bliskich włączono do liczby pacjentów. | Rozdziel perspektywy uczestników. |
+| WS44 | Pięć obszarów nazwano pięcioma poziomami kontroli choroby. | Są to wyniki syntezy jakościowej. |
+| WS45 | Udział osoby bliskiej uznano za nieograniczony dostęp do danych. | Sprawdź preferencję, zgodę i właściwy zakres informacji. |
+| WS46 | Potrzebę bezpieczeństwa utożsamiono z ograniczeniem każdego wyboru. | Rozróżnij wsparcie i nadmierną ochronę. |
+| WS47 | Umiarkowaną pewność syntezy uznano za odsetek poprawy. | Określa zaufanie do wniosku jakościowego, nie wielkość efektu. |
+| WS48 | Potrzebę powrotu do aktywności zamieniono w instrukcję wysiłkową. | Nie zastępuj indywidualnej oceny zespołu. |
+
+**Warsztat:** opracuj fikcyjną mapę potrzeb organizacyjnych z osobnymi polami dla perspektywy uczestnika, osoby wspierającej i profesjonalisty. Zaznacz zakres uzgodniony oraz sprawy otwarte. Nie ustalamy kwalifikacji do rehabilitacji ani sposobu treningu. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. [The evaluation of a brief motivational intervention to promote intention to participate in cardiac rehabilitation: A randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/30017536/), PMID 30017536, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji scenariuszy badania; ćwiczenia i grafika autorskie. Recenzja i Moodle otwarte.
@@ -159,3 +175,5 @@ W parach przygotuj neutralne pytania o zapamiętane informacje i brakujące wyja
 6. Jansson AK i wsp. A Systematic Review of the Completion of Cardiac Rehabilitation Programs for Adults Aged 18-50 Years. J Cardiopulm Rehabil Prev. 2024;44(5):E30–E51. [PMID 39185913](https://pubmed.ncbi.nlm.nih.gov/39185913/), doi:10.1097/HCR.0000000000000881. EN, abstrakt odczytano 30.12.2026.
 
 7. DeJong C, Haywood C, Erban J i wsp. “It Was a Blur”: a qualitative study of barriers to participation in cardiac rehabilitation among patients with heart failure. J Cardiopulm Rehabil Prev. 2026;46(5):355–365. [PMID 41949423](https://pubmed.ncbi.nlm.nih.gov/41949423/), doi:10.1097/HCR.0000000000001029. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+8. Koenders N, van Oorsouw R, Conijn D i wsp. Patient needs regarding cardiac rehabilitation: a systematic review and meta-ethnographic synthesis. J Am Heart Assoc. 2025;14(18):e040588. [PMID 40932109](https://pubmed.ncbi.nlm.nih.gov/40932109/), doi:10.1161/JAHA.124.040588. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
