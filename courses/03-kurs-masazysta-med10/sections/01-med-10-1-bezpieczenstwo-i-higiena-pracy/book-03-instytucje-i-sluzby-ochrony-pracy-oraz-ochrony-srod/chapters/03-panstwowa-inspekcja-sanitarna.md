@@ -1,55 +1,78 @@
 # 1.3.2. Państwowa Inspekcja Sanitarna
 
-*Rozdział szczegółowy (podrozdział) tematu 1.3 — Instytucje i służby ochrony pracy oraz ochrony środowiska*
+> MED.10, temat 1.3. Materiał dydaktyczny do recenzji prawnej i specjalisty BHP. Nie zastępuje indywidualnej oceny wymagań dla konkretnego lokalu, decyzji urzędowej ani kwalifikacji zawodowej. Pracujemy na fikcyjnych dokumentach, nie prowadzimy rzeczywistej kontroli.
 
-## Dlaczego to ważne
+## 1. Znaczenie Państwowej Inspekcji Sanitarnej
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Państwowa Inspekcja Sanitarna (PIS) realizuje zadania zdrowia publicznego. W ustawie [1] określono między innymi nadzór dotyczący higieny środowiska, pracy, nauczania, rekreacji, żywności i kosmetyków oraz warunków świadczeń zdrowotnych. Art. 2 rozróżnia nadzór zapobiegawczy i bieżący, działalność przeciwepidemiczną oraz edukację zdrowotną. Zadania te dotyczą ochrony zdrowia zbiorowego; nie są rodzajem zabiegu masażu. W kursie chodzi o umiejętność rozpoznawania kompetencji instytucji i przygotowania rzetelnej dokumentacji stanowiska.
 
-## Istota zagadnienia — ujęcie systematyczne
+Główny Inspektor Sanitarny jest organem administracji publicznej, natomiast Główny Inspektorat Sanitarny jest urzędem obsługującym ten organ [2]. GIS wyraźnie wskazuje, że sam urząd centralny nie prowadzi kontroli obiektów [3]. W typowej sprawie dotyczącej określonej placówki znaczenie ma właściwość miejscowa i rzeczowa konkretnego organu. Nie każda informacja opublikowana przez GIS jest indywidualną decyzją administracyjną dotyczącą gabinetu.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Zależnie od rzeczywistej działalności wymogi sanitarne mogą różnić się między placówką udzielającą świadczeń zdrowotnych a lokalem usługowym. Sam szyld, nazwa stanowiska, tytuł zawodowy czy nazwa usługi nie rozstrzyga wszystkich obowiązków. Przy projektowaniu lokalu mogą mieć znaczenie także warunki techniczno-budowlane. Materiały PSSE dotyczące usług odnowy biologicznej, w tym masażu [4], stanowią punkt wyjścia do konsultacji, nie uniwersalną decyzję o zgodności każdego gabinetu. Przed zastosowaniem sprawdź aktualny tekst przepisów i wymagania właściwego organu.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+## 2. Cztery pola dokumentowania informacji
 
-## Metodyka postępowania — krok po kroku
+| Pole | Co należy rozróżnić | Typowy błąd |
+|---|---|---|
+| Źródło | akt prawny, informacja ogólna, dokument konkretnej sprawy | traktowanie materiału edukacyjnego jako decyzji |
+| Zakres | działalność, lokal, przedmiot informacji i organ | przeniesienie wymogu z innego rodzaju działalności |
+| Data | wersja, data dokumentu, czas ustalenia | wykorzystanie nieaktualnego dokumentu bez sprawdzenia |
+| Status | potwierdzone ustalenie, brak danych, plan lub wynik | utożsamianie zamiaru z wykonaniem |
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+```mermaid
+flowchart TD
+ A[Wlasciwy rodzaj dzialalnosci] --> B[Zrodlo informacji]
+ B --> C[Zakres i data]
+ C --> D[Status ustalenia]
+ D --> E[Wyjasnienie przez wlasciwa osobe]
+```
 
-## Scenariusz sytuacyjny (studium przypadku)
+Alternatywa tekstowa: najpierw ustal rodzaj działalności i źródło dokumentu, następnie jego zakres, datę i status. W razie niejasności skorzystaj z właściwego specjalisty. Nie jest to algorytm urzędowy.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+## 3. Pracownia A — kompetencje inspekcji i dokumenty
 
-## Najczęstsze błędy początkujących
+W trakcie przygotowania do pracy masażysta powinien umieć rozróżnić informację o wymaganiach od zapisu rzeczywistego stanu stanowiska. Przykładowa notatka wewnętrzna może wskazywać zauważoną nieprawidłowość, jeszcze nie wyjaśnioną przyczynę i osobę odpowiedzialną za poprawę. Nie zastępuje dokumentu urzędowego. Oficjalne informacje GIS o kontroli [5] rozróżniają m.in. czynności kontrolne, dokumentowanie ustaleń i upoważnienia. W konkretnym przypadku obowiązują właściwe przepisy i tryb; nie ćwiczymy przeprowadzania kontroli w imieniu organu.
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PS1 | Materiał edukacyjny uznano za decyzję dotyczącą lokalu. | Rozdziel typy dokumentów. |
+| PS2 | Kontakt do urzędu centralnego zastąpił ustalenie właściwego organu. | Sprawdź właściwość. |
+| PS3 | Zalecenie z innego rodzaju działalności przeniesiono bez analizy. | Oznacz granicę wniosku. |
+| PS4 | Data publikacji wytycznych została wpisana jako data wykonania czynności. | Zachowaj osobne daty. |
+| PS5 | Brak odpowiedzi nazwano zgodą. | Zapisz status nieustalony. |
+| PS6 | Ukończenie ćwiczenia nazwano upoważnieniem do kontroli. | Nie; to zadanie szkoleniowe. |
 
-## Pytania utrwalające
+**Warsztat:** przygotuj cztery fikcyjne metryki: informacja ogólna, wewnętrzna notatka, plan wyjaśnienia i potwierdzony wynik. Partner wskazuje, czy nazwa, źródło, data i status odpowiadają treści dokumentu. Nie odtwarzaj urzędowych druków, nie wysyłaj żadnych zgłoszeń.
 
-1. Omów mechanizmy leżące u podstaw: Państwowa Inspekcja Sanitarna. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+## 4. Pracownia B — odpowiedzialność i kompletność dokumentacji
 
-## Słowniczek minimalny
+W modelowym gabinecie rozdzielamy dokumentację stanowiska, odnotowanie stanu wyposażenia, instrukcje i ustalenia organizacyjne. Prowadzący nie uczy tutaj samodzielnego doboru preparatów, dezynfekcji, sterylizacji ani wykonania zabiegów. Zwraca uwagę na przejrzystość odpowiedzialności i konieczność rzeczywistego potwierdzenia wykonania działań przez odpowiednie osoby. Jeżeli w realnej sytuacji występuje pilne zagrożenie dla zdrowia, nie czeka się na zamknięcie formularza; należy zapewnić bezpieczeństwo i uzyskać właściwą pomoc.
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PS7 | Plan szkolenia uznano za potwierdzenie jego wykonania. | Zapisz rzeczywisty status. |
+| PS8 | Instrukcję dla jednego modelu przypisano innemu. | Rozdziel zakres dokumentu. |
+| PS9 | Nieczytelny wpis nazwano brakiem zagrożenia. | Zachowaj niewiadomą. |
+| PS10 | Brak dokumentacji uzupełniono z pamięci bez oznaczenia. | Zapisz pochodzenie i datę korekty. |
+| PS11 | Prawdziwe dane klientów włączono do zadania. | Użyj danych syntetycznych. |
+| PS12 | Pilne zagrożenie ma czekać na sporządzenie notatki. | Nie opóźniaj właściwej pomocy. |
 
----
+**Ćwiczenie rachunkowe:** w dwunastu modelowych kartach dziewięć zawiera datę, osiem źródło, siedem oba. Oba: 58,3%; tylko data: dwie; tylko źródło: jedna; żadne: dwie. Miara dotyczy kompletności dokumentów, nie odsetka bezpiecznych stanowisk. Zaproponuj sposób wyjaśnienia braków bez przypisywania odpowiedzialności osobom na podstawie domysłu.
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+## 5. H5P i samoocena
+
+[H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS6. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
+
+Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompetencji. Błąd polegający na przypisaniu sobie władzy urzędowej lub opóźnianiu pomocy wymaga ponownego omówienia. Docelowo 2500–3500 słów, minimum połowa poświęcona praktyce dokumentacyjnej. Materiał nie nadaje kwalifikacji państwowej ani nie zastępuje rzeczywistego szkolenia BHP.
+
+## Źródła
+
+1. Ustawa o Państwowej Inspekcji Sanitarnej, art. 1–2. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html). Przed praktycznym zastosowaniem sprawdzić zmiany.
+2. GIS. [Podstawowe informacje](https://www.gov.pl/web/gis/podstawowe-informacje).
+3. GIS. [Główne dane kontaktowe i zakres właściwości](https://www.gov.pl/web/gis/glowne-dane-kontaktowe-gis).
+4. PSSE Drawsko Pomorskie. [Informacja o wymaganiach sanitarno-higienicznych dla zakładów, w tym odnowy biologicznej](https://www.gov.pl/web/psse-drawsko-pomorskie/wymagania-sanitarno-higieniczne-jakie-powinny-byc-spelnione-przy-otwieraniu-nowego-zakladu-fryzjerskiego-kosmetycznego-tatuazu-i-odnowy-biologicznej).
+5. GIS. [Kontrola Państwowej Inspekcji Sanitarnej — informacje](https://www.gov.pl/web/gis/kontrola-panstwowej-inspekcji-sanitarnej-sprawdz-zasady).
+
+PL, odczyt 31.12.2026. Parafrazy, przykłady, grafiki i diagram autorskie. Usunięto nieadekwatny ogólny szablon techniki masażu. Recenzja BHP i prawna otwarte.
 
 <!-- subch-v2 -->
