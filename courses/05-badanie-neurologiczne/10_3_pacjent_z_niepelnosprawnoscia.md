@@ -1210,6 +1210,29 @@ W modelu dziesięciu zapisów osiem zawiera wybraną formę kontaktu, lecz tylko
 
 [H5P — dostępna komunikacja](h5p/10_03_dostepna_komunikacja.h5p): cztery hotspoty, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i opis powyżej. Test odtwarzania i dostępności w Moodle oraz niezależna recenzja kliniczna pozostają otwarte.
 
+## 24.2. Pracownia krytycznego odczytu danych — dostępność rozmowy a dobór uczestników
+
+W badaniu prospektywnym Shand i wsp. [28] na dwóch oddziałach rehabilitacji podostrej personel przesiewowo ocenił komunikację u 70 osób. U 45 odnotowano trudności, a następnie z 15 spośród tych 45 przeprowadzono specjalistyczny wywiad. Autorzy opisali poprawę komunikacji z wykorzystaniem odpowiednio dobranych ułatwień w ramach tych wywiadów. Wyniku nie można utożsamiać ze skutecznością wszystkich ułatwień u wszystkich chorych ani z oceną zdolności decyzyjnej.
+
+| Etap | Licznik/mianownik | Znaczenie |
+|---|---:|---|
+| Zgłoszenie trudności | 45/70 ≈ 64,3% | Odsetek w badanej grupie |
+| Wywiad specjalistyczny wśród osób z trudnościami | 15/45 ≈ 33,3% | Zasięg kolejnego etapu |
+| Wywiad w całej grupie | 15/70 ≈ 21,4% | Inny mianownik, inny wskaźnik |
+
+### Stanowisko warsztatowe: sześć fikcyjnych zapisów do korekty
+
+| Zapis błędny | Poprawa i uzasadnienie |
+|---|---|
+| „45 osób nie potrafi decydować” | Zarejestrowano trudność komunikacyjną, nie wynik oceny zdolności decyzyjnej. |
+| „Wszystkie 70 osób przeszło wywiad specjalistyczny” | Przesiew i wywiad to odrębne etapy. |
+| „30 osób nie skorzystało z pomocy” | Brakuje danych o skutkach u osób bez opisanego wywiadu; nie dopisujemy przyczyny. |
+| „100% poprawy w całej populacji” | Opis dotyczy kontekstu wywiadów 15 osób, nie populacji. |
+| „Osoba mówi wolniej, zatem nie rozumie” | Tempo wypowiedzi nie stanowi samodzielnego dowodu rozumienia. |
+| „Osoba wspierająca zgodziła się zamiast pacjenta” | Rozróżnić rolę osoby wspierającej, wypowiedź pacjenta i odrębne podstawy reprezentacji. |
+
+**Zadanie:** kursant wyjaśnia partnerowi różnicę między brakiem danych, odnotowaną trudnością i rezultatem obserwacji w określonym kontekście. Punktacja 0–3: poprawny mianownik, neutralny język oraz wskazanie ograniczenia wnioskowania. Nie odgrywamy niepełnosprawności ani nie bada się innych uczestników.
+
 ## 25. Bibliografia i źródła
 
 ### 25.1. Klasyfikacje i dokumenty międzynarodowe
@@ -1299,6 +1322,8 @@ W modelu dziesięciu zapisów osiem zawiera wybraną formę kontaktu, lecz tylko
 
 26. NHS England. [Accessible Information Standard – implementation guidance](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/), DAPB1605, EN; dostęp 26.12.2026.
 27. ONZ. [CRPD art. 21](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-21-freedom-of-expression-and-opinion-and-access-to-information.html), EN; dostęp 26.12.2026.
+ 
+28. Shand R, Foster A, Baker C, O'Halloran R. Identifying communication difficulty and context-specific communication supports for patient-provider communication in a sub-acute setting: a prospective mixed methods study. Int J Speech Lang Pathol. 2025;27(1):23–42. doi:10.1080/17549507.2023.2289350. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38425157/) (EN; dostęp 30.12.2026; odsyłacz do abstraktu).
 
 ### 25.6. Uwagi do korzystania ze źródeł
 
