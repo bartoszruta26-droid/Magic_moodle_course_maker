@@ -1469,3 +1469,20 @@ W [GMC – Intimate examinations and chaperones](https://www.gmc-uk.org/professi
 | KT6 | W scenariuszu pojawia się ciężka duszność i ból w klatce piersiowej. | W realnym zagrożeniu natychmiast wezwać 112/999, nie kontynuować rutynowej oceny. |
 
 Oceniaj rozróżnienie źródła, zgody, niepewności i pilności. [H5P: cztery pola bezpiecznego opisu](h5p/03_05_cztery_pola_opisu_tulowia.h5p) — klikana infografika z animacją i trzema pytaniami. Alternatywa tekstowa: tabela. Źródła odczytano 27.12.2026. Import i recenzja kliniczna pozostają otwarte.
+
+## 34. Pracownia — doświadczenie osoby a ocena wyglądu
+
+Przegląd systematyczny dotyczący treści i czytelności kwestionariuszy zgłaszanych przez osoby z ginekomastią [źródło poniżej] opisuje braki w zakresie ujmowania funkcjonowania społecznego i jakości życia. Narzędzie dotyczące zadowolenia z wyglądu nie jest tożsame z miarą funkcjonowania emocjonalnego, a żaden z takich wyników nie potwierdza samodzielnie przyczyny endokrynologicznej. W pracy edukacyjnej stosujemy wyłącznie dokumenty syntetyczne. Nie oceniamy wyglądu uczestników, nie fotografujemy ani nie prowadzimy badań intymnych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KT7 | Zgłoszenie niezadowolenia z wyglądu wpisano jako rozpoznanie hormonalne. | Zachowaj relację i status rozpoznania oddzielnie. |
+| KT8 | Dwa kwestionariusze obejmują różne domeny. | Nie utożsamiaj ich wyników. |
+| KT9 | Brak odpowiedzi przedstawiono jako pełny brak trudności. | Oznacz brak danych zgodnie z narzędziem. |
+| KT10 | Uczestnika proszono o ujawnienie osobistych doświadczeń. | Zastąp pytanie scenariuszem syntetycznym. |
+| KT11 | Wersję tłumaczoną uznano automatycznie za równoważną. | Sprawdź walidację, zakres i dostępność. |
+| KT12 | Wynik ankiety potraktowano jako podstawę wyboru terapii. | Decyzja kliniczna wymaga kompetentnej oceny. |
+
+**Warsztat:** przygotuj trzy modelowe pola informacji: zgłoszone doświadczenie, wpływ na codzienne funkcjonowanie i rodzaj dokumentu. Wśród 12 fikcyjnych rekordów dziewięć ma oznaczenie domeny kwestionariusza, a sześć także datę. Udział pełnych metryk wynosi 50%; opisuje kompletność zapisów, nie częstość dolegliwości. Nie formułuj rozpoznania ani zaleceń. Istniejący H5P pozostaje powiązany.
+
+**Źródło:** Content and Readability Analysis of Patient-Reported Outcome Measures for Gynecomastia: A Systematic Review. [PMID 41263895](https://pubmed.ncbi.nlm.nih.gov/41263895/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; niezależna recenzja kliniczna, pedagogiczna i Moodle otwarte.
