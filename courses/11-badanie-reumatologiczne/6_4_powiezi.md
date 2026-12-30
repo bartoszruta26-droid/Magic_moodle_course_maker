@@ -74,6 +74,21 @@ Przygotuj trzy metryki tego samego artykułu: osobową (10 uczestników), obrazo
 
 Kursant wskazuje jedno uzasadnione zdanie o badaniu oraz jedno przekraczające jego zakres. H5P pozostaje powiązany; recenzja anatomii i statystyki nadal konieczna.
 
+## 9. Pracownia E. Porównanie preparatu histologicznego i obrazu in vivo
+
+Pirri i wsp. [5] zestawili dane anatomiczne i histologiczne z trzech dawców ciał z obrazami ultrasonograficznymi 20 zdrowych ochotników. Analizowano warstwy tkanek uda. W badaniu oszacowania grubości uzyskane w obrazowaniu były większe od wartości histologicznych; autorzy wskazali kurczenie się materiału podczas przygotowania preparatu jako prawdopodobne wyjaśnienie. Właściwości obrazu, stan tkanki i metoda przygotowania mają znaczenie dla porównywalności. Nie wynika z tego, że każdą wartość można skorygować jednakowym mnożnikiem. Dane pochodziły z różnych grup, nie są pomiarami przed i po zabiegu u tej samej osoby ani progami rozpoznawania reumatologicznego.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PW13 | Trzech dawców i 20 ochotników nazwano 23 osobami badanymi każdą metodą. | Odróżnij grupy i rodzaje danych. |
+| PW14 | Mikroskopową grubość utożsamiono wprost z wartością z obrazowania. | Zachowaj metodę i stan materiału. |
+| PW15 | Prawdopodobne kurczenie preparatu nazwano potwierdzonym mechanizmem każdej różnicy. | Nie zamieniaj hipotezy w uniwersalny fakt. |
+| PW16 | Wartość w µm porównano bezpośrednio z liczbą w mm. | Ujednolić jednostki, następnie ocenić porównywalność metody. |
+| PW17 | Różnica metod została uznana za wynik leczenia. | To nie badanie skuteczności terapii. |
+| PW18 | Niejasne nazwy dwóch warstw zastąpiono pojedynczym terminem. | Zachowaj oryginalny zakres i oznacz niepewność. |
+
+Ćwiczenie na abstrakcyjnych liczbach: 250 µm = 0,25 mm, 0,60 mm = 600 µm. Poprawna arytmetyka nie wystarcza do ustalenia zgodności wyników. Zapisz metrykę jednostki, warstwy i metody dla dwóch fikcyjnych danych. Nie korzystamy z obrazów pacjentów i nie wykonujemy pomiarów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Adstrum S i wsp. Defining the fascial system. J Bodyw Mov Ther. 2017;21(1):173–177. [PMID 28167173](https://pubmed.ncbi.nlm.nih.gov/28167173/), doi:10.1016/j.jbmt.2016.11.003.
@@ -81,5 +96,7 @@ Kursant wskazuje jedno uzasadnione zdanie o badaniu oraz jedno przekraczające j
 3. Sharkey J. Fascia Is Not a System: A Critical Appraisal of Terminological Drift in Anatomical Literature. Clin Anat. 2026. [PMID 42458875](https://pubmed.ncbi.nlm.nih.gov/42458875/), doi:10.1002/ca.70175.
 
 4. In Vivo Analysis of the Superficial and Deep Fascia. [PMID 35994352](https://pubmed.ncbi.nlm.nih.gov/35994352/). Abstrakt EN, odczyt 30.12.2026.
+
+5. Pirri C i wsp. An anatomical comparison of the fasciae of the thigh: A macroscopic, microscopic and ultrasound imaging study. J Anat. 2021;238(4):999–1009. [PMID 33219512](https://pubmed.ncbi.nlm.nih.gov/33219512/), doi:10.1111/joa.13360. EN, abstrakt odczytano 30.12.2026.
 
 Abstrakty EN odczytano 30.12.2026; odsyłacze bez reprodukcji rycin. Recenzja anatomiczna i kliniczna otwarta.
