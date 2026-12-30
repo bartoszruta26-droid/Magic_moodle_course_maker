@@ -126,6 +126,21 @@ Lee i wsp. [8] w badaniu kohortowym korzystającym z powiązanych rejestrów med
 
 W fikcyjnym modelu 20 osób obserwowano po roku, trzy osoby miały łącznie pięć zdarzeń. Udział osób to 15%, częstość zdarzeń 25 na 100 osobolat. To wyłącznie ilustracja mianowników, nie oszacowanie kliniczne. Zachowaj identyfikator epizodu, czas obserwacji i źródło dokumentu bez rzeczywistych danych. H5P pozostaje powiązany.
 
+## Pracownia podejrzewanego czynnika w danych retrospektywnych
+
+Ehrhard i wsp. [9] opisali 531 osób w retrospektywnej analizie dokumentacji szwajcarskiego oddziału ratunkowego z lat 2013–2018. Autorzy podali trzy najczęściej podejrzewane kategorie czynników: leki (31,8%), żywność (25,6%) i użądlenia owadów (17,1%). Sformułowanie „podejrzewane” jest tu istotne: odsetki nie oznaczają odsetków potwierdzonych alergii ani rozkładu wszystkich reakcji w populacji. Próba dotyczyła osób powyżej 16 lat z określonym zakresem ciężkości reakcji. Różnice względem innego ośrodka mogą wynikać z populacji, sposobu rejestrowania i doboru zdarzeń. Nie zmieniamy klasyfikacji klinicznej ani nie proponujemy prób samodzielnego kontaktu z podejrzewanym czynnikiem.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AW67 | Podejrzewany czynnik nazwano potwierdzonym alergenem. | Zachowaj status i źródło informacji. |
+| AW68 | Rozkład ze szpitala przypisano wszystkim mieszkańcom kraju. | Wskaż kryteria doboru próby. |
+| AW69 | Dane osób powyżej 16 lat przypisano małym dzieciom. | Zachowaj granice wieku. |
+| AW70 | 31,8% uznano za indywidualne prawdopodobieństwo przyczyny. | To udział w wybranym zbiorze opisanych zdarzeń. |
+| AW71 | Brak ostatecznego potwierdzenia nazwano brakiem zagrożenia. | Nie wykluczaj zdarzenia na podstawie luki. |
+| AW72 | Rejestr odtworzono przed wezwaniem pomocy. | W realnym zagrożeniu zdrowia lub życia pomoc natychmiast: 112/999. |
+
+W fikcyjnej karcie użyj czterech pól: podejrzenie, pochodzenie relacji, status potwierdzenia i zakres nieustalony. Przygotuj dwie wersje przekazania tego samego opisu z jawnie oznaczonymi brakami. Nie uzupełniaj danych domysłem, nie rozstrzygaj przyczyny ani nie rekonstruuj liczebności z zaokrąglonych odsetków. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Emergency Management of Anaphylaxis Due to an Unknown Trigger: An 8-Year Follow-Up Study in Canada](https://pubmed.ncbi.nlm.nih.gov/30476682/), PMID 30476682, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez odtwarzania procedur; recenzja i Moodle otwarte.
@@ -143,3 +158,5 @@ W fikcyjnym modelu 20 osób obserwowano po roku, trzy osoby miały łącznie pi�
 7. de Sordi D i wsp. Validity of hospital ICD-10-GM codes to identify anaphylaxis. Pharmacoepidemiol Drug Saf. 2021;30(12):1643–1652. [PMID 34418227](https://pubmed.ncbi.nlm.nih.gov/34418227/), doi:10.1002/pds.5348, EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy metodologicznej.
 
 8. Lee S i wsp. Rate of recurrent anaphylaxis and associated risk factors among Olmsted County, Minnesota, residents: A population-based study. Ann Allergy Asthma Immunol. 2016;117(6):655–660.e2. [PMID 27979023](https://pubmed.ncbi.nlm.nih.gov/27979023/), doi:10.1016/j.anai.2016.09.444. EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy metodologicznej.
+
+9. Ehrhard S i wsp. Anaphylaxis in a Swiss university emergency department: clinical characteristics and supposed triggers. Allergy Asthma Clin Immunol. 2024;20(1):35. [PMID 38822425](https://pubmed.ncbi.nlm.nih.gov/38822425/), EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy dokumentacji.
