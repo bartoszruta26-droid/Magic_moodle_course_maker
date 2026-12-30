@@ -1,0 +1,11 @@
+flowchart TD
+ A["Ból przyczepu Achillesa"] --> B{"Podejrzenie zerwania?"}
+ B -->|Tak| C["Przerwij próby i skieruj pilnie"]
+ B -->|Nie| D{"Wyraźny związek z obciążeniem?"}
+ D -->|Tak| E["Oceń funkcję i zaplanuj kontrolę"]
+ D -->|Nie| F{"Podejrzenie zapalenia przyczepu?"}
+ F -->|Tak| G{"Utrzymywanie się, wiele miejsc lub cechy towarzyszące?"}
+ G -->|Tak| H["Skieruj do reumatologa"]
+ G -->|Nie| I["Ponowna ocena kliniczna"]
+ F -->|Nie| I
+ E -->|Brak poprawy| I
