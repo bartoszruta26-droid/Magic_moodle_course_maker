@@ -40,4 +40,19 @@ Pytania: co różni cytat od parafrazy? Dlaczego dokument Magisterium i argument
 
 Rubryka pomocnicza: po 0–2 za prawidłową lokalizację źródła, wierne objaśnienie, odróżnienie wniosku, zastosowanie do przypadku i uczciwe wskazanie niepewności (10 pkt). Wynik ma charakter formacyjny i nie zmienia ocen kursu. W przypadku niedostępności strony korzystaj z innego zweryfikowanego wydania za zgodą prowadzącego. Nie cytuj niezweryfikowanej treści.
 
+## 5. Pracownia porównawcza: prawda i dyskrecja
+
+W [KKK 2488–2492](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html) (tekst angielski, odczyt 30.12.2026) określono granice uprawnienia do otrzymywania informacji oraz znaczenie prywatności, bezpieczeństwa i dobra wspólnego. Lektura uzupełnia KKK 2469. Rozróżnij treść prawdziwą, uprawnienie odbiorcy i sposób jej przekazania. Tajemnica sakramentalna ma odrębny charakter od innych obowiązków poufności; nie wolno przenosić zasad dotyczących jednego rodzaju tajemnicy na drugi.
+
+| Fikcyjna sytuacja | Rozwiązanie do dyskusji |
+|---|---|
+| Uczestnik chce opublikować cudze dane, bo są prawdziwe. | Sprawdzić zakres uprawnień, chronić prywatność. |
+| Autor powołuje się na KKK 2490 dla wszystkich dokumentów. | Rozpoznać szczególny przedmiot tego paragrafu. |
+| Grupa pomija pół zdania źródła, zmieniając jego sens. | Odtworzyć kontekst bez przepisywania całego dokumentu. |
+| Student nie chce opowiadać osobistej historii. | Zaproponować równoważne zadanie fikcyjne. |
+| Ktoś żąda ukrycia przemocy pod pozorem dyskrecji. | Nie utrudniać bezpiecznego uzyskania pomocy i właściwego zgłoszenia. |
+| Tłumaczenie i własna refleksja mają wspólną etykietę. | Rozdzielić oba rodzaje tekstu. |
+
+**Warsztat:** przygotuj dwie wersje krótkiej odpowiedzi na fikcyjne pytanie o cudzą sprawę: jedną dla osoby bez uprawnienia do danych, drugą dla właściwego odbiorcy. Wyjaśnij różnicę w zakresie informacji bez wymyślania faktów. Następnie odnieś każdą decyzję do konkretnego paragrafu. Nie przedstawiaj ćwiczenia jako porady prawnej ani rozstrzygnięcia obowiązków poufności w realnej sprawie.
+
 Powiązane materiały: [Czym jest prawda?](page-01-czym-jest-prawda.md), [Prawo naturalne](page-02-prawo-naturalne.md), [arkusz analizy twierdzeń](file-01-dokument.md).
