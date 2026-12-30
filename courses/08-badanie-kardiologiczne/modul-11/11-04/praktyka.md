@@ -68,8 +68,25 @@ Mosleh i wsp. [2] przeprowadzili randomizowane badanie w schemacie czynnikowym 2
 
 Różnica raportowanych odsetków wynosi około 10 p.p. (84 − 74). Nie rekonstruujemy skorygowanego ilorazu szans z samych zaokrąglonych odsetków. W syntetycznym zestawie 20 kart 14 ma odnotowaną propozycję kontaktu, 13 potwierdzenie uczestnictwa, dziewięć oba. Oba: 45%; tylko propozycja: pięć; tylko uczestnictwo: cztery; żadne: dwie. Przygotuj dwie karty z oznaczeniem brakujących danych; nie wysyłamy zaproszeń rzeczywistym osobom. H5P pozostaje powiązany.
 
+## 7. Stacja E. Komunikat pomocniczy i ostrożna interpretacja prób
+
+W australijskim badaniu RSVP [3] losowo przydzielono 430 osób, 216 do grupy dodatkowej pocztówki i 214 do grupy porównawczej. Oceniano uczestnictwo w rehabilitacji ambulatoryjnej w pierwszych 30 dniach po wypisie. Raportowano 54% i 46% uczestnictwa, iloraz szans 1,4, 95% CI 0,9–2,0 i p=0,11. Różnica opisowa wyniosła osiem punktów procentowych, jednak wynik główny nie osiągnął istotności statystycznej. Analiza podgrup miała charakter eksploracyjny po zakończeniu głównej analizy; nie daje podstaw do automatycznego kierowania zaproszeń tylko do jednej grupy.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WS13 | 54% i 46% zapisano jako różnicę względną 8%. | To osiem punktów procentowych różnicy opisowej. |
+| WS14 | Przedział 0,9–2,0 nazwano zakresem odsetków obecności. | To przedział oszacowania OR, obejmuje 1. |
+| WS15 | Wynik dotyczył pełnego programu. | Punkt końcowy dotyczył udziału w okresie 30 dni. |
+| WS16 | Wynik podgrupy po analizie uznano za rozstrzygnięcie dla wszystkich. | Oznaczyć eksploracyjność i potrzebę niezależnego potwierdzenia. |
+| WS17 | Brak wykazanego efektu nazwano dowodem szkodliwości pocztówki. | Taki wniosek nie wynika z danych. |
+| WS18 | Nieobecność uznano za odmowę pomocy. | Zapisz status niepotwierdzony i zachowaj wybór osoby. |
+
+Przygotuj trzy fikcyjne metryki: sposób zaoferowania informacji, dostępność odpowiedzi i potwierdzony status kontaktu. Odnotuj daty, ale nie odtwarzaj zaproszeń z badania, nie wysyłaj ich pacjentom ani nie sugeruj programu wysiłku. Oceniamy wyłącznie czytelność zapisów i uczciwość interpretacji wyników, nie motywację osoby.
+
 ## Źródła
 
 1. [The evaluation of a brief motivational intervention to promote intention to participate in cardiac rehabilitation: A randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/30017536/), PMID 30017536, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji scenariuszy badania; ćwiczenia i grafika autorskie. Recenzja i Moodle otwarte.
 
 2. Mosleh SM, Bond CM, Lee AJ, Kiger A, Campbell NC. Effectiveness of theory-based invitations to improve attendance at cardiac rehabilitation: a randomized controlled trial. Eur J Cardiovasc Nurs. 2014;13(3):201–210. [PMID 23733348](https://pubmed.ncbi.nlm.nih.gov/23733348/), doi:10.1177/1474515113491348, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji zaproszeń i ulotek.
+
+3. Britton B i wsp. Rehabilitation Support via Postcard (RSVP): A Randomised Controlled Trial of a Postcard to Promote Uptake of Cardiac Rehabilitation. Heart Lung Circ. 2023;32(8):1010–1016. [PMID 37302865](https://pubmed.ncbi.nlm.nih.gov/37302865/), doi:10.1016/j.hlc.2023.05.008. EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji pocztówki.
