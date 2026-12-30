@@ -134,6 +134,21 @@ Ogbuefi i wsp. [8] opisali wdrożenie programu kompetencji dwujęzycznych w amer
 
 **Ćwiczenie:** oblicz 721/1087 ≈ 66,3% oraz 80/721 ≈ 11,1%. Pierwszy odsetek dotyczy wpisów z określonym statusem, drugi metody formalnego potwierdzenia w tej podgrupie. Nie są to odsetki pracowników mających określone uprawnienia. Przećwicz neutralny dialog o terminie wizyty. H5P pozostaje powiązany.
 
+## Pracownia VII. Rozmowa bezpośrednia i tłumaczenie to odrębne zadania
+
+Biswas i wsp. [9] opisali ocenę wielojęzycznych umiejętności ustnych studentów medycyny w USA. W projekcie 92 studentów przystąpiło łącznie do 102 egzaminów, a 81 zaliczyło co najmniej jeden sprawdzian. Wśród 24 osób, które ukończyły praktyki kliniczne, 66,7% proszono o tłumaczenie. Autorzy wskazali, że potrzebne są dalsze badania odróżniające bezpośrednią komunikację w języku pacjenta od tłumaczenia pomiędzy uczestnikami rozmowy. Zaliczenie sprawdzianu w jednym zakresie nie nadaje automatycznie kwalifikacji w drugim. Nie przenosimy wyniku projektu na polskie wymagania ani na zawód masażysty.
+
+| Karta | Zwrot PL/EN | Wniosek |
+|---|---|---|
+| AK. „Potrafię rozmawiać bezpośrednio”. | I can communicate directly. | Nie jest to deklaracja umiejętności tłumaczenia. |
+| AL. „Nie mogę zagwarantować dokładności tłumaczenia”. | I cannot guarantee the accuracy of this translation. | Zaznacz granicę. |
+| AM. „Proszę o wykwalifikowane wsparcie językowe”. | Please arrange qualified language support. | Wybierz właściwą rolę. |
+| AN. „Zdałam co najmniej jeden test”. | I passed at least one test. | Nie oznacza to zaliczenia wszystkich. |
+| AO. „Prośba o tłumaczenie nie jest kwalifikacją”. | A request to interpret is not a qualification. | Zachowaj różnicę między prośbą i uprawnieniem. |
+| AP. „Nie jestem pewna tego słowa”. | I am not sure what this word means. | Nie zgaduj. |
+
+**Ćwiczenie:** oblicz 81/92 ≈ 88,0%, nie 81/102, jeżeli pytanie dotyczy osób zaliczających co najmniej jeden test. Następnie przećwicz neutralny dialog o przekazaniu organizacyjnego komunikatu, bez tłumaczenia treści medycznej. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. *Should I call an interpreter? How do physicians with second language skills decide?* [PubMed 23728026](https://pubmed.ncbi.nlm.nih.gov/23728026/). Badanie jakościowe; dostęp publiczny do opisu.
@@ -149,6 +164,8 @@ Ogbuefi i wsp. [8] opisali wdrożenie programu kompetencji dwujęzycznych w amer
 7. Diamond L, Toro Bejarano M, Chung S i wsp. Factors Associated With Accuracy of Self-Assessment Compared With Tested Non-English Language Proficiency Among Primary Care Providers. Med Care. 2019;57(5):385–390. [PMID 30844905](https://pubmed.ncbi.nlm.nih.gov/30844905/), doi:10.1097/MLR.0000000000001105. EN, abstrakt odczytano 30.12.2026.
 
 8. Ogbuefi N, Forauer A, Kovalchuk M i wsp. Language-Concordant Health Care: Implementation of a Bilingual Competency Program. Jt Comm J Qual Patient Saf. 2025;51(9):526–533. [PMID 40670214](https://pubmed.ncbi.nlm.nih.gov/40670214/), DOI 10.1016/j.jcjq.2025.06.004. EN, abstrakt odczytano 30.12.2026.
+
+9. Biswas N, Warner G, Naumowicz M i wsp. A Qualified Multilingual Assessment for Medical Students: A Cohort Study. Cureus. 2026;18(2):e103433. [PMID 41835698](https://pubmed.ncbi.nlm.nih.gov/41835698/), DOI 10.7759/cureus.103433. EN, abstrakt odczytano 30.12.2026.
 
 Źródła odsyłaczowe, bez kopiowania cudzych grafik. Docelowo 2500–3500 słów, przynajmniej połowa praktyczna. Kurs prywatny nie zastępuje kwalifikacji państwowej ani certyfikacji językowej.
 
