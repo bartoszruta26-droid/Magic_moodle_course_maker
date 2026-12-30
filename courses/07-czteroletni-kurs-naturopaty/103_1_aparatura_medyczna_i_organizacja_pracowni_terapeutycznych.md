@@ -92,6 +92,23 @@ Na fikcyjnym spisie 24 wyrobów 21 ma kompletną kartę: 21/24 = 87,5%. Spośró
 
 Po 0–4 punkty za kompletność rejestru, granice kontroli, decyzję o wycofaniu, rachunki i plan bezpiecznej organizacji. Błędy krytyczne: uruchomienie wyrobu z potencjalnie niebezpieczną wadą, fałszowanie przeglądu, testowanie na pacjencie bez właściwej kwalifikacji, ignorowanie zagrożenia dla zdrowia.
 
+## 6. Pracownia D — elektroniczna ewidencja i dowody wykonania
+
+Publikacja WHO z 2025 r. [1,6] łączy zarządzanie inwentarzem z cyfrowymi narzędziami planowania i utrzymania aparatury. Elektroniczne powiadomienia pomagają porządkować terminy, ale samo przypomnienie nie potwierdza przeprowadzenia czynności. Również zamknięcie zadania w systemie nie jest równoznaczne z technicznym dopuszczeniem urządzenia. W fikcyjnym rejestrze przechowujemy osobno identyfikator egzemplarza, termin, dowód i status; nie wymyślamy uniwersalnych okresów obsługi ani procedur serwisowych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AP1 | Dokument dotyczy innego numeru seryjnego. | Nie przypisuj go danemu egzemplarzowi. |
+| AP2 | Alert wysłano w dniu przeglądu. | Potwierdzono wysłanie informacji, nie przegląd. |
+| AP3 | Rekord zamknięto, ale brak wyniku właściwej oceny. | Zachowaj status niepotwierdzony. |
+| AP4 | Aktualizacja instrukcji została wgrana bez sprawdzenia wersji. | Oznacz źródło dokumentu, wersję i zakres. |
+| AP5 | Czynność przeprowadzono na podstawie fikcyjnego formularza kursowego. | Ćwiczenie nie jest protokołem serwisowym. |
+| AP6 | Realne zagrożenie ma czekać na zamknięcie rekordu. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** na 20 syntetycznych kartach 15 ma jednoznaczny identyfikator, 12 potwierdzony termin, dziewięć oba. Oba: 45%; tylko identyfikator: sześć; tylko termin: trzy; żadne: dwie. Wskazuje to kompletność dokumentacji, nie sprawność techniczną.
+
+[H5P: cztery pola dokumentacji aparatury](h5p/103_01_cztery_pola_dokumentacji_aparatury.h5p) — cztery aktywne punkty, suwak etapów, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: identyfikator, termin, dowód, status. Pakiet content-only do pilotażu, testu bibliotek, importu i dostępności. Nie wykorzystujemy rzeczywistej aparatury ani danych pacjentów.
+
 ## Bibliografia
 
 1. WHO. [Inventory and maintenance management information system for medical devices](https://www.who.int/publications/i/item/9789240111257). 2025.
@@ -100,4 +117,6 @@ Po 0–4 punkty za kompletność rejestru, granice kontroli, decyzję o wycofani
 4. Ustawa z 7.04.2022 o wyrobach medycznych, art. 63. [ELI – akt i tekst ujednolicony](https://eli.gov.pl/eli/DU/2022/974/ogl).
 5. URPL. [Zgłoś incydent medyczny](https://www.gov.pl/web/urpl/zgloszenie-incydentu-medycznego).
 
-Źródła sprawdzono 24.12.2026. Karta, schemat i przykłady autorskie, nie zastępują instrukcji konkretnych urządzeń. Przed wdrożeniem sprawdzić aktualne przepisy i wszystkie wymagania stanowiskowe. Recenzja, rozwinięcie modułu i import Moodle pozostają otwarte.
+6. WHO. [Inventory and maintenance management information systems for medical devices, s. 32 PDF](https://iris.who.int/bitstream/handle/10665/381579/9789240111257-eng.pdf?sequence=1#page=32), 2025, EN, odczyt 30.12.2026. Licencja CC BY-NC-SA 3.0 IGO; odsyłacz, nie reprodukcja.
+
+Źródła sprawdzono 24 i 30.12.2026. Karta, schemat i przykłady autorskie, nie zastępują instrukcji konkretnych urządzeń. Przed wdrożeniem sprawdzić aktualne przepisy i wszystkie wymagania stanowiskowe. Recenzja, rozwinięcie modułu i import Moodle pozostają otwarte.
