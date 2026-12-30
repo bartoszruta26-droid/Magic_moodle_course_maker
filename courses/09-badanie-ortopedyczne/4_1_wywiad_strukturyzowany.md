@@ -182,6 +182,21 @@ Claassen i wsp. [10] opisali używanie narzędzia edukacyjnego przez 144 osoby z
 
 **Warsztat:** przygotuj trzy modelowe pytania organizacyjne (kto odpowiada za informację, jaki dokument można przynieść, jak ustalić następny kontakt). Rozdziel przekazanie, odczytanie i uzyskanie odpowiedzi. Wybierz dostępny format bez wprowadzania danych osobowych do aplikacji demonstracyjnej. H5P pozostaje powiązany. Nie ustalamy wskazań do leczenia ani rzeczywistych procedur.
 
+## 14. Pracownia M. Zrozumienie języka ortopedycznego
+
+Cosic i wsp. [11] porównali rozumienie określeń ortopedycznych w dwóch grupach po 150 osób: pacjentów oddziału ratunkowego oraz pacjentów hospitalizowanych z izolowanymi urazami ortopedycznymi. Średnie wyniki wyniosły 5,01 oraz 5,45 na 11 ocenianych odpowiedzi. Samoocena pełnego zrozumienia (57% uczestników) nie stanowiła wiarygodnego zamiennika rezultatu kwestionariusza. Badanie w jednym ośrodku nie określa poziomu rozumienia każdej osoby ani nie uzasadnia oceniania wartości rozmówcy. W ćwiczeniu nie reprodukujemy kwestionariusza, lecz porównujemy wyjaśnienia pojęć.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WY55 | Próbę 300 osób opisano jako 300 ośrodków. | Jednostka obserwacji to osoba. |
+| WY56 | Średni wynik uznano za wynik każdego uczestnika. | To statystyka grupowa. |
+| WY57 | Deklarację zrozumienia nazwano sprawdzianem wiedzy. | Rozdziel samoocenę i pomiar. |
+| WY58 | Nieznany termin wyjaśniono kolejnym specjalistycznym skrótem. | Użyj prostego opisu i sprawdź jego odbiór. |
+| WY59 | Milczenie oznacza pełne zrozumienie. | Nie zakładaj; pozwól na pytanie. |
+| WY60 | Nieporozumienie potraktowano jako uprawnienie do zmiany decyzji klinicznej. | Rozpoznaj barierę komunikacyjną, decyzję pozostaw właściwemu zespołowi. |
+
+**Warsztat:** opracuj dwie wersje fikcyjnego komunikatu o terminie konsultacji, prostą i specjalistyczną. Oceniaj ich równoważność informacyjną, nie zdrowie osoby. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [What matters most to people in musculoskeletal physiotherapy consultations? A qualitative study](https://pubmed.ncbi.nlm.nih.gov/29550697/), PMID 29550697, EN, abstrakt odczytano 29.12.2026.
@@ -202,3 +217,5 @@ Claassen i wsp. [10] opisali używanie narzędzia edukacyjnego przez 144 osoby z
 9. O'Reilly OC, Shamrock AG, Rosenbaum M, Clark CR, Patterson BM. Physician-patient communication in the orthopedic clinic: surgeon-identified challenges. Iowa Orthop J. 2022;42(1):275–281. [PMID 35821951](https://pubmed.ncbi.nlm.nih.gov/35821951/). EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 10. Claassen AAOM i wsp. An Electronic Health Tool to Prepare for the First Orthopedic Consultation: Use and Usability Study. JMIR Form Res. 2019;3(4):e13577. [PMID 31778119](https://pubmed.ncbi.nlm.nih.gov/31778119/), DOI 10.2196/13577. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+11. Cosic F, Kimmel L, Edwards E. Patient Comprehension of Common Orthopedic Terminology. Health Lit Res Pract. 2019;3(3):e187–e193. [PMID 31428736](https://pubmed.ncbi.nlm.nih.gov/31428736/), DOI 10.3928/24748307-20190624-04. EN, abstrakt odczytano 30.12.2026.
