@@ -1469,6 +1469,21 @@ Zgodnie z [NICE NG236, 1.12.15](https://www.nice.org.uk/guidance/ng236/chapter/R
 
 ---
 
+### 26.1. Pracownia informacji zwrotnej między miejscami opieki
+
+W badaniu jakościowym [22] przeprowadzono wywiady z 45 pracownikami trzech oddziałów ratunkowych przekazujących pacjentów z ostrym udarem niedokrwiennym do innych placówek. Zidentyfikowano cztery obszary organizacyjne: procesy, wcześniejsze doświadczenia, komunikację i zasoby. Personel wskazywał między innymi brak informacji zwrotnej o przebiegu przekazania jako utraconą możliwość poprawy współpracy i doskonalenia procesu. Są to deklaracje uczestników, nie pomiar efektu określonej interwencji na stan zdrowia pacjentów. Projekt nie narzuca lokalnego protokołu transportu, a ćwiczenie nie dotyczy rzeczywistych czynności ratunkowych.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| PR1 | 45 wywiadów nazwano 45 analizowanymi przypadkami udaru. | Badano pracowników; nie są to jednostki kliniczne. |
+| PR2 | Cztery tematy przedstawiono jako cztery zwalidowane skale ryzyka. | To obszary analizy jakościowej. |
+| PR3 | Potwierdzenie odbioru dokumentu uznano za informację o wyniku klinicznym. | Oddziel odbiór od późniejszej informacji zwrotnej. |
+| PR4 | Brak odpowiedzi placówki utożsamiono z nieudzieleniem pomocy. | Zapisz brak potwierdzenia, nie rozstrzygaj faktycznego świadczenia. |
+| PR5 | Wnioski trzech placówek nazwano obowiązującym polskim standardem. | Zweryfikuj właściwe procedury i uprawnienia. |
+| PR6 | Wypełnienie formularza ma opóźniać pilną pomoc przy realnym zagrożeniu. | Niezwłocznie wezwij 112/999; nie czekaj na zapis. |
+
+Stwórz dwie wersje fikcyjnego rejestru przekazania: jedna dokumentuje wysłanie informacji, druga także potwierdzenie odbioru i status odpowiedzi. Porównaj możliwość późniejszego audytu oraz niejasne pola. Nie używaj prawdziwych danych, nie komunikuj się z rzeczywistymi placówkami i nie planuj transportu. H5P pozostaje powiązany.
+
 ## 27. Pytania kontrolne z odpowiedziami
 
 ### Pytanie 1
@@ -1636,6 +1651,8 @@ Poniższe źródła służą jako podstawa do dalszej nauki i projektowania proc
 ---
 
 21. AHRQ. [Tool: Check-Back (or Repeat-Back)](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN, zweryfikowano 26.12.2026.
+
+22. Tales from the Trips: A Qualitative Study of Timely Recognition, Treatment, and Transfer of Emergency Department Patients with Acute Ischemic Stroke. [PMID 30745000](https://pubmed.ncbi.nlm.nih.gov/30745000/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji wywiadów i procedur.
 
 ## 30. Materiały edukacyjne do wykorzystania w kursie
 
