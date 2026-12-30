@@ -54,10 +54,27 @@ W pierwszej fikcyjnej karcie zapisano relację o trudniejszym wykonywaniu czynno
 
 [H5P: cztery pola opisu funkcjonalnego](h5p/06_05_cztery_pola_opisu_miopatii.h5p) — cztery hotspoty, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: MI1–MI6. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność pozostają niezweryfikowane. Oceniamy rozdzielenie źródeł, jednostek, kompletności i niepewności, nie kompetencje kliniczne.
 
+## 6. Pracownia D — dobór kohorty i zakres miary funkcjonalnej
+
+W wieloośrodkowym prospektywnym badaniu obserwacyjnym My PACER [4] dotyczącym idiopatycznych miopatii zapalnych włączono 120 osób, w tym 82 rekrutowane zdalnie i 38 w ośrodkach. W grupie ośrodkowej przeprowadzono dodatkowy losowy podział na obserwację lokalną i zdalną. Wyniki dotyczące funkcjonowania zgłaszane przez uczestników zbierano co miesiąc przez sześć miesięcy, a oceny klinicystów uzyskano na początku i po sześciu miesiącach. Autorzy ocenili właściwości psychometryczne PROMIS PF-20 i uzyskali obiecujące wyniki w zakresie rzetelności, trafności i reaktywności. Nie wszystkie miary kliniczne były powiązane z wynikiem tej skali. Badanie nie dowodzi zamienności każdej oceny zdalnej i stacjonarnej oraz nie stanowi upoważnienia do prowadzenia diagnostyki zdalnej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MI7 | 82 osoby rekrutowane zdalnie opisano jako wszystkie osoby obserwowane zdalnie. | Rozróżnij rekrutację i sposób dalszej obserwacji. |
+| MI8 | Cały projekt nazwano próbą randomizowaną. | Randomizacja dotyczyła podgrupy. |
+| MI9 | Comiesięczne wyniki samoopisu przypisano klinicystom. | Zachowaj źródło i częstotliwość. |
+| MI10 | Silną rzetelność uznano za dowód rozpoznania miopatii. | Rozdziel właściwości narzędzia i diagnozę. |
+| MI11 | Brak wartości pomiarowej zastąpiono samooceną. | Zachowaj odrębne właściwości i niewiadomą. |
+| MI12 | W realnym nagłym pogorszeniu oczekuje się na ankietę. | Natychmiast zapewnij właściwą pomoc. |
+
+**Ćwiczenie:** oblicz 82/120 ≈ 68,3% oraz 38/120 ≈ 31,7%. To udział sposobów rekrutacji, nie udział kompletnych obserwacji i nie skuteczność opieki. Przygotuj metrykę dwóch fikcyjnych rekordów z odrębnymi informacjami o źródle, terminie i zakresie. Nie reprodukujemy PROMIS, nie przeprowadzamy testów fizycznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. NHS. [Myositis](https://www.nhs.uk/conditions/myositis/), EN, odczyt 30.12.2026.
 2. NHS. [Paralysis — sytuacje wymagające natychmiastowej pomocy](https://www.nhs.uk/symptoms/paralysis/), EN, odczyt 30.12.2026. Informacja brytyjska, w Polsce numery 112/999.
 3. Discordance between patient- and physician-reported disease activity in adult idiopathic inflammatory myopathy. [PMID 37348555](https://pubmed.ncbi.nlm.nih.gov/37348555/). EN, abstrakt odczytano 30.12.2026.
+
+4. Keret S, Lomanto Silva R, Chandra T i wsp. Patient-reported outcome for physical function in idiopathic inflammatory myopathy. Rheumatology (Oxford). 2025;64(2):763–770. [PMID 38321360](https://pubmed.ncbi.nlm.nih.gov/38321360/), DOI 10.1093/rheumatology/keae091. EN, abstrakt odczytano 30.12.2026.
 
 Odsyłacze bez reprodukcji narzędzi. Recenzja kliniczna i testy Moodle otwarte.
