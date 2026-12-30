@@ -126,6 +126,22 @@ Jesada i wsp. [10] porównali oceny 100 fotografii zmian u 69 pacjentów w dwóc
 
 **Warsztat:** zestaw fikcyjne metadane 12 obrazów. Dziewięć ma oznaczoną datę, siedem źródło, sześć oba. Oba: 50%; tylko data: trzy; tylko źródło: jedna; żadne: dwie. Oceniana jest kompletność dokumentacji, nie stan skóry ani skuteczność leczenia. H5P pozostaje powiązany.
 
+## 10. Pracownia F. Rozdzielenie celu obrazu i uprawnienia do jego użycia
+
+Przegląd zakresowy Kashetsky i wsp. [11] obejmował 33 prace dotyczące fotografii dermatologicznej, w tym reprezentacji różnych odcieni skóry, preferencji pacjentów i zagadnień prywatności. Autorzy zwrócili uwagę na niejednorodność reprezentacji oraz na potrzebę właściwego określenia zgody i zakresu dalszego udostępniania. Wniosek nie ustanawia polskiego standardu prawnego i nie oznacza, że każdy pacjent chce być fotografowany. Zgoda na określony cel kliniczny nie powinna być automatycznie interpretowana jako upoważnienie do publicznego wykorzystania materiału.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SK19 | Przegląd 33 prac nazwano badaniem 33 osób. | Jednostką syntezy były publikacje, nie uczestnicy. |
+| SK20 | W dokumentacji wymieniono cel opieki, a zdjęcie ma trafić na otwartą platformę. | Rozróżnij cele i uprawnienia; nie udostępniaj rzeczywistej fotografii. |
+| SK21 | Brak reprezentacji danego odcienia skóry uznano za nieobecność określonych zmian. | Nie wyciągaj wniosków z braku reprezentacji. |
+| SK22 | Usunięto nazwisko, ale pozostały wyróżniające cechy obrazu. | Sam brak nazwiska nie gwarantuje anonimowości. |
+| SK23 | Uogólniono preferencję większości na wszystkie osoby. | Indywidualna wola nie wynika z preferencji grupowej. |
+| SK24 | Brak potwierdzenia pochodzenia fotografii opisano jako licencję otwartą. | Nie publikuj bez udokumentowanych praw. |
+
+**Ćwiczenie:** przygotuj trzy fikcyjne metryki zasobów: autorski schemat, grafikę z potwierdzoną licencją oraz obraz o nieustalonych prawach. Podaj cel, źródło, zakres uprawnienia i decyzję o użyciu. Nie pobieraj ani nie przekazuj obrazów klinicznych. Ocena dotyczy dokumentacji, nie rozpoznania rany. H5P pozostaje powiązany.
+
+
 ## Bibliografia
 
 1. American Academy of Dermatology. [Dermatologists' tips for dry skin](https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin).
@@ -141,5 +157,7 @@ Jesada i wsp. [10] porównali oceny 100 fotografii zmian u 69 pacjentów w dwóc
 9. Savage E, Delmore B, Bass B i wsp. Identification of skin injuries in patients with dark skin tones using a modified Robinson-Ho Skin Type Color Bar: a pilot study. Adv Skin Wound Care. 2026;39(1):23–30. [PMID 41537699](https://pubmed.ncbi.nlm.nih.gov/41537699/), doi:10.1097/ASW.0000000000000387. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 10. Jesada EC i wsp. Staging and defining characteristics of pressure ulcers using photographs by staff nurses in acute care settings. J Wound Ostomy Continence Nurs. 2013;40(2):150–156. [PMID 23466719](https://pubmed.ncbi.nlm.nih.gov/23466719/), DOI 10.1097/WON.0b013e31828093a4. EN, abstrakt odczytano 30.12.2026.
+
+11. Kashetsky N, Mar K, Liu C, Rivers JK, Mukovozov I. Photography in dermatology — a scoping review. J Dtsch Dermatol Ges. 2023. [PMID 37515311](https://pubmed.ncbi.nlm.nih.gov/37515311/), [DOI 10.1111/ddg.15129](https://doi.org/10.1111/ddg.15129). EN, abstrakt i strona wydawcy odczytane 30.12.2026. Odsyłacz bez kopiowania fotografii.
 
 Źródła sprawdzone 24 i 30.12.2026. Diagram, stacje i karty są autorskie. Niezależna recenzja, uzupełnienie całego modułu oraz test importu Moodle pozostają otwarte.
