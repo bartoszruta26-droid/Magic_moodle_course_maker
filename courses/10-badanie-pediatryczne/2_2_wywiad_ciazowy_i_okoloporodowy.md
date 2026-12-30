@@ -115,6 +115,26 @@ Swaminathan i wsp. [6] przeanalizowali dane 200 par matka–dziecko z południow
 
 W modelowym zestawie 20 par odnotowano osiem różnic w mniejszym przedziale i 15 w większym, obejmującym pierwsze osiem. Siedem par należy tylko do szerszego przedziału, pięć do żadnego. To rachunek abstrakcyjny, nie definicja wyniku klinicznego. H5P pozostaje powiązany.
 
+### Stacja H. Brak danych, zagęszczenie wartości i mianownik
+
+Unisa i wsp. [7] porównali trzy zbiory badań ankietowych oraz statystyki administracyjne w Indiach. W NFHS-3 brakowało informacji o masie urodzeniowej dla około 66% noworodków, w NFHS-4 dla 22%, w CNNS dla 30%. W tabeli 2 częstość zapisów dokładnie 2500 g wynosiła odpowiednio 17,4%, 20,7% i 17,2%. Zagęszczenie przy liczbach okrągłych odnotowano także w dokumentach, nie tylko we wspomnieniach rodziców. Nie daje to podstaw do uznania konkretnego zapisu za błędny ani do poprawiania go o domyślną wartość.
+
+![Dwie miary jakości danych dla trzech badań w Indiach](media/02_02_powtorzenia_i_braki.svg)
+
+**Wykres autorski**, na podstawie abstraktu i tabeli 2 publikacji [7]. Alternatywa tekstowa: NFHS-3 66% braków i 17,4% zapisów 2500 g; NFHS-4 22% i 20,7%; CNNS 30% i 17,2%. Mianowniki nie są takie same, dlatego słupków nie sumujemy.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WC31 | 22% braków dodano do 20,7% powtórzeń. | Nie sumuj miar o różnych mianownikach. |
+| WC32 | Powtórzenie liczby okrągłej nazwano fałszem. | To sygnał możliwego zagęszczenia, nie dowód błędu jednostkowego. |
+| WC33 | Dane z niepełnego zbioru nazwano danymi wszystkich urodzeń. | Określ pokrycie i niewiadome. |
+| WC34 | Braki zastąpiono zerem. | Brak wartości nie jest pomiarem zerowym. |
+| WC35 | Różnicę 66% do 22% opisano jako 44% względnej redukcji. | To 44 punkty procentowe. |
+| WC36 | Wynik badania populacyjnego wykorzystano do rozpoznania u dziecka. | Nie wnioskuj indywidualnie z miary jakości zbioru. |
+
+Zadanie: w fikcyjnej bazie 40 kart 30 ma wartość, a sześć z tych 30 powtarza tę samą liczbę. Braki to 25% wszystkich, powtórzenia to 20% zapisanych; nie wolno dodawać tych udziałów. Bez rzeczywistych danych dziecka. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. WHO. [Preterm and low birth weight](https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/preterm-and-low-birth-weight), EN, odczyt 30.12.2026.
@@ -127,5 +147,7 @@ W modelowym zestawie 20 par odnotowano osiem różnic w mniejszym przedziale i 1
 5. Adegboye ARA, Heitmann BL. Accuracy and correlates of maternal recall of birthweight and gestational age. BJOG. 2008;115(7):886–893. [PMID 18485168](https://pubmed.ncbi.nlm.nih.gov/18485168/), DOI 10.1111/j.1471-0528.2008.01717.x. EN, abstrakt odczytano 30.12.2026.
 
 6. Swaminathan A, Thomas T, Corsi DJ i wsp. Validity of Maternal Report of Birthweight in a Cohort Study and Its Implication on Low Birthweight Rate Using Simulations. Indian Pediatr. 2019;56(11):923–928. [PMID 31729322](https://pubmed.ncbi.nlm.nih.gov/31729322/), EN, abstrakt odczytano 30.12.2026.
+
+7. Unisa S, Dhillon P, Anand E, Sahoo H, Agarwal PK. Data quality of birthweight reporting in India: Evidence from cross-sectional surveys and service statistics. SSM Popul Health. 2022;19:101220. [PMID 36160303](https://pubmed.ncbi.nlm.nih.gov/36160303/) · [pełny tekst, tabela 2](https://www.sciencedirect.com/science/article/pii/S2352827322001999). Abstrakt i tabela 2 odczytane 30.12.2026. Wykres autorski na podstawie danych, nie reprodukcja ryciny.
 
 Recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów.
