@@ -85,6 +85,22 @@ Tuohy i wsp. [6] przeprowadzili wywiady częściowo ustrukturyzowane z 28 nastol
 
 Przygotuj fikcyjną kartę z trzema polami: dotychczasowe uzgodnienie, nowa preferencja i data następnego przeglądu. Zapisz, która informacja jest potwierdzona, a które zadanie wymaga konsultacji. Nie narzucaj osobie odpowiedzialności bez uzgodnienia, nie sugeruj zmiany terapii. H5P pozostaje powiązany.
 
+## 8c. Pracownia sieci wsparcia: rodzina, szkoła i rówieśnicy
+
+Przegląd systematyczny Leocadio i wsp. [7] uwzględnił 29 badań opublikowanych w latach 2010–2021. Autorzy analizowali doświadczenia związane ze stopniowym przejmowaniem przez młodzież odpowiedzialności w cukrzycy typu 1. Opisują znaczenie sieci osób wspierających oraz zmienność zakresu samodzielności. Włączenie szkoły czy rówieśników do rozważań nie ustanawia ich prawa do informacji zdrowotnych. Przegląd doświadczeń nie jest jednorodną próbą kliniczną mierzącą skuteczność konkretnego modelu opieki.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| R13 | Zespół ma poinformować całą klasę o stanie zdrowia. | Rozróżnij uzasadniony zakres informacji, preferencje i poufność. |
+| R14 | Nastolatek preferuje pomoc innej osoby w zadaniu organizacyjnym. | Zapisać tę preferencję, nie zastępować nią decyzji klinicznych. |
+| R15 | Rodzina uznaje powrót do pomocy za utratę postępu. | Dopuszczać zmianę potrzeb; samodzielność nie musi rosnąć liniowo. |
+| R16 | 29 badań opisano jako 29 osób. | Jednostką jest publikowane badanie, nie uczestnik. |
+| R17 | Obecność rówieśnika uznano za potwierdzenie przeszkolenia. | Oddziel dostępność osoby, zgodę i kompetencje. |
+| R18 | Brak danych o wsparciu nazwano brakiem chęci współpracy. | Zapisać „nie ustalono”; nie przypisywać motywacji. |
+
+**Warsztat:** przygotuj mapę fikcyjnej sieci wsparcia. Dla każdej roli wpisz wyłącznie uzgodniony zakres organizacyjny, dostępność, sposób kontaktu i datę przeglądu. Przy nieuzgodnionym zakresie zaznacz brak potwierdzenia. Uczestnicy omawiają mapę bez ujawniania osobistych informacji i bez projektowania zmian leczenia. Istniejący H5P stanowi uzupełnienie.
+
+
 ## 9. Źródła
 
 1. American Diabetes Association. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes. Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [Rozdział 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
@@ -95,5 +111,7 @@ Przygotuj fikcyjną kartę z trzema polami: dotychczasowe uzgodnienie, nowa pref
 5. A delicate balance between control and flexibility: Experiences of care and support among pre-teenage children with type 1 diabetes and their families. [PMID 33338277](https://pubmed.ncbi.nlm.nih.gov/33338277/). Abstrakt EN, odczyt 30.12.2026.
 
 6. Tuohy E i wsp. Adolescent perspectives on negotiating self-management responsibilities for type 1 diabetes with their parents. Patient Educ Couns. 2023;109:107629. [PMID 36641999](https://pubmed.ncbi.nlm.nih.gov/36641999/), doi:10.1016/j.pec.2023.107629. EN, abstrakt odczytano 30.12.2026.
+
+7. Leocadio P, Kelleher C, Fernández E, Hawkes CP. Adolescents' experiences of transition to self-management of type 1 diabetes: systematic review and future directions. Sci Diabetes Self Manag Care. 2023;49(6):477–492. [PMID 37927049](https://pubmed.ncbi.nlm.nih.gov/37927049/), doi:10.1177/26350106231206779. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Niezależna recenzja endokrynologiczna, psychologiczna i prawna oraz próbny import Moodle pozostają otwarte.
