@@ -185,6 +185,21 @@ Z fikcyjnych 20 zgłoszeń dotyczących dostępności zajęć 15 ma udokumentowa
 
 **Kryteria oceny:** poprawne mianowniki, rozdzielenie faktu i interpretacji, neutralny komunikat z terminem następnej kontroli oraz zapewnienie możliwości niezależnego zgłoszenia problemu. Każde kryterium oceniane w skali 0–2; ocena dotyczy wyłącznie warsztatu redakcyjnego. Autorski przykład nie wymaga odgrywania krzywdy, ujawniania danych ani rozstrzygania prawdziwych konfliktów. Istniejące ćwiczenie H5P służy powtórzeniu czterech pól komunikatu.
 
+## Pracownia N — kultura spotkania i realna możliwość udziału
+
+W *Fratelli tutti*, nr 215–216 [11], Franciszek opisuje wspólnotę, w której różnorodne perspektywy mogą wzajemnie się uzupełniać, również wtedy, gdy pozostają różnice stanowisk. W praktyce komunikacja bez przemocy nie wymaga usuwania różnic ani wymuszania porozumienia. Włączenie osób pomijanych nie może oznaczać zmuszania do spotkań z osobą krzywdzącą. Rozmowa wymaga dobrowolności i odpowiednich warunków bezpieczeństwa.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| BP55 | Jeden uczestnik decyduje, kto ma prawo mówić. | Ustal przejrzyste i dostępne reguły wypowiedzi. |
+| BP56 | Różnicę stanowisk uznano za niepowodzenie dialogu. | Rozróżnij wzajemne wysłuchanie i zgodność ocen. |
+| BP57 | Osobę pominiętą dopisano do listy obecności bez jej udziału. | Nie utożsamiaj wpisu z uczestnictwem. |
+| BP58 | Żądano spotkania mimo realnej obawy o bezpieczeństwo. | Nie wymuszaj kontaktu; bezpieczeństwo ma pierwszeństwo. |
+| BP59 | Cichą odpowiedź uznano za zgodę na publikację. | Uzyskaj właściwą zgodę; respektuj odmowę. |
+| BP60 | Nieznane poglądy przypisano całej grupie. | Zachowaj status niewiadomy. |
+
+**Warsztat:** przygotuj neutralne ogłoszenie o fikcyjnej konsultacji z możliwością przekazania uwag również pisemnie oraz bez udziału w spotkaniu. Nie obiecuj wyniku, którego nie potwierdzono. Oceniaj dostępność, prywatność, jasność zasad i dobrowolność. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia, 136–139](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL, 2016.
@@ -204,3 +219,5 @@ Z fikcyjnych 20 zgłoszeń dotyczących dostępności zajęć 15 ma udokumentowa
 9. Franciszek. [Fratelli tutti, 246, PDF s. 65–66](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=65), PL, 2020, odczyt 30.12.2026. Parafraza autorska; recenzja pastoralna otwarta.
 
 10. Franciszek. [Fratelli tutti, 249–250, PDF s. 66–67](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.pdf#page=66), PL, 2020, odczyt 30.12.2026. Parafraza autorska; ćwiczenia i dane całkowicie fikcyjne. Recenzja pastoralna otwarta.
+
+11. Franciszek. [Fratelli tutti, 215–216](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 30.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja pastoralna otwarta.
