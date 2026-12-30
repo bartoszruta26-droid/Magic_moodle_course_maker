@@ -1179,3 +1179,20 @@ Student opisuje stan wyjściowy, nową zmianę, priorytet osoby i odpowiedzialn�
 
 [H5P — cztery pola przekazania informacji](h5p/10_06_cztery_pola_wielochorobowosci.h5p): cztery hotspoty, cztery wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i opis. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, sprawdzenia odtwarzania i dostępności Moodle. Źródła odczytano 27.12.2026. Materiał do niezależnej recenzji klinicznej.
 
+
+## 31. Pracownia celów osoby i zespołu przy wielochorobowości
+
+Przegląd systematyczny badań mieszanych [31] obejmował 24 prace dotyczące priorytetów zdrowotnych i leczniczych osób z wielochorobowością lub klinicystów: 12 ilościowych, 10 jakościowych i dwie łączące oba podejścia. Autorzy opisali możliwe rozbieżności między priorytetami osób i specjalistów. Wynik nie wyznacza uniwersalnej kolejności problemów zdrowotnych, nie upoważnia do zmieniania zaleceń i nie jest badaniem wyłącznie neurologicznym. W dokumentacji należy odróżniać zgłoszony cel osoby od celu klinicznego i zobowiązań organizacyjnych, bez zakładania, że każda różnica jest konfliktem.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WC7 | 24 publikacje opisano jako 24 pacjentów. | Jednostką jest badanie. |
+| WC8 | Różnicę priorytetów uznano za odmowę współpracy. | Zachowaj neutralny opis, ustal zakres rozmowy. |
+| WC9 | Cel rehabilitacji zapisano jako preferencję osoby bez potwierdzenia. | Oddziel źródła celów. |
+| WC10 | Wspólny cel nazwano wykonanym zadaniem. | Rozdziel uzgodnienie i rezultat. |
+| WC11 | Poprzedni priorytet potraktowano jako aktualny bez weryfikacji. | Zapisz datę i status. |
+| WC12 | Nagły nowy deficyt ma czekać na uzgodnienie planu przewlekłego. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w 16 kartach syntetycznych 12 ma cel osoby, dziewięć cel zespołu, siedem oba. Oba: 43,75%; tylko cel osoby: pięć; tylko cel zespołu: dwa; żadne: dwie. Wynik opisuje kompletność zapisu, nie skuteczność opieki. Wskaż jawne braki i odpowiedzialną rolę bez kontaktowania się z rzeczywistymi pacjentami. H5P pozostaje powiązany.
+
+31. Priorities of patients with multimorbidity and of clinicians regarding treatment and health outcomes: a systematic mixed studies review. [PMID 32051314](https://pubmed.ncbi.nlm.nih.gov/32051314/), EN, abstrakt odczytano 30.12.2026. Odsyłacz do publikacji, niezależna recenzja kliniczna pozostaje otwarta.
