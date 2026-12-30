@@ -103,6 +103,22 @@ Ortega i wsp. [6] przeanalizowali zasoby internetowe do nauczania medycznego ję
 **Warsztat:** sporządź kryteria doboru trzech fikcyjnych materiałów: autor i cel, rozmowa, informacja zwrotna, dostępność oraz kultura komunikacji. Oblicz 8/127 ≈ 6,3%; to udział zasobów wybranych spośród dalej sprawdzanych, nie odsetek uczniów osiągających biegłość. H5P pozostaje powiązany.
 
 
+## Pracownia V. Średni wynik a potwierdzenie umiejętności
+
+Diamond i wsp. [7] porównali samoocenę językową z oceną ustną 98 pracowników podstawowej opieki zdrowotnej w USA. Średni wynik testu CCLA wynosił 78/100, a odsetek osób zaliczających test około 70%. Korelacja samooceny i wyniku wynosiła 0,512, z większym zróżnicowaniem wyników w pośrednich kategoriach samooceny. Średnia punktów nie jest odsetkiem zaliczających. Badanie nie uzasadnia przeniesienia skali CCLA ani progów na masażystów lub inne systemy kwalifikacji. Kursowa karta uczy rozpoznawania zakresu własnej kompetencji, nie stanowi formalnej certyfikacji.
+
+| Karta | Zwrot PL/EN | Wniosek |
+|---|---|---|
+| Y. „To mój wynik próbny”. | This is my practice score. | Nie przedstawiaj wyniku ćwiczenia jako uprawnienia. |
+| Z. „Nie sprawdzono mojej zdolności prowadzenia rozmowy”. | My conversational ability has not been assessed. | Zaznacz konkretny brak. |
+| AA. „Średni wynik różni się od odsetka zaliczających”. | The mean score differs from the pass rate. | Dwie odrębne miary. |
+| AB. „Samoocena nie zawsze odpowiada ocenie zewnętrznej”. | Self-assessment does not always match external assessment. | Zachowaj źródło oceny. |
+| AC. „Rozumiem pytanie ogólne, ale nie znam specjalistycznego terminu”. | I understand the general question, but I do not know the technical term. | Nie zgaduj znaczenia. |
+| AD. „Potrzebuję potwierdzenia tłumaczenia”. | I need the translation to be verified. | Skorzystaj z właściwego wsparcia. |
+
+**Ćwiczenie:** porównaj w parach dwie fikcyjne wypowiedzi dotyczące organizacji wizyty i oznacz fragment z nieznanym terminem. Opracuj uczciwą informację o granicy rozumienia. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. *Should I call an interpreter? How do physicians with second language skills decide?* [PubMed 23728026](https://pubmed.ncbi.nlm.nih.gov/23728026/). Badanie jakościowe; dostęp publiczny do opisu.
@@ -114,6 +130,8 @@ Ortega i wsp. [6] przeanalizowali zasoby internetowe do nauczania medycznego ję
 5. Lie DA, Forest CP, Richter-Lagha R. Evaluating Medical Spanish Proficiency: A Comparison of Physician Assistant Student Self-Assessment to Standardized Patient and Expert Faculty Member Ratings. J Physician Assist Educ. 2018;29(3):162–166. [PMID 30086122](https://pubmed.ncbi.nlm.nih.gov/30086122/), DOI 10.1097/JPA.0000000000000211. EN, abstrakt odczytano 30.12.2026.
 
 6. Ortega P, Hardin K, Pérez-Cordón C i wsp. An Overview of Online Resources for Medical Spanish Education for Effective Communication with Spanish-Speaking Patients. Teach Learn Med. 2022;34(5):481–493. [PMID 34514918](https://pubmed.ncbi.nlm.nih.gov/34514918/), doi:10.1080/10401334.2021.1959335. EN, abstrakt odczytano 30.12.2026.
+
+7. Diamond L, Toro Bejarano M, Chung S i wsp. Factors Associated With Accuracy of Self-Assessment Compared With Tested Non-English Language Proficiency Among Primary Care Providers. Med Care. 2019;57(5):385–390. [PMID 30844905](https://pubmed.ncbi.nlm.nih.gov/30844905/), doi:10.1097/MLR.0000000000001105. EN, abstrakt odczytano 30.12.2026.
 
 Źródła odsyłaczowe, bez kopiowania cudzych grafik. Docelowo 2500–3500 słów, przynajmniej połowa praktyczna. Kurs prywatny nie zastępuje kwalifikacji państwowej ani certyfikacji językowej.
 
