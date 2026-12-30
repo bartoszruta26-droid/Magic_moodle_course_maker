@@ -179,6 +179,22 @@ W badaniu DeBoer i wsp. [12] 110 młodych osób z cukrzycą typu 1 i ich rodzice
 **Ćwiczenie:** przeformułuj dwa fikcyjne komunikaty oceniające zachowanie na neutralne pytania o potrzeby oraz uzgodnioną pomoc. Nie ustalaj zasad terapii ani obowiązków prawnych na podstawie tych kart. H5P pozostaje powiązany.
 
 
+## 8i. Pracownia informacji zwrotnej o komunikacji
+
+W pilotażowym badaniu May i wsp. [13] uczestniczyło 79 par rodzic–nastolatek z cukrzycą typu 1. Rodziców losowo przydzielono do krótkiej sesji z indywidualną informacją zwrotną albo sesji edukacyjnej. Oceniano zachowania komunikacyjne i odczucia bliskości oraz empatii. Autorzy odnotowali wstępną poprawę wybranych umiejętności komunikacyjnych w grupie informacji zwrotnej. Nie oznacza to dowodu poprawy glikemii, długoterminowej jakości życia każdego uczestnika ani podstawy do prowadzenia przez słuchacza terapii rodzinnej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WR49 | 79 par opisano jako 79 indywidualnych osób. | Odróżnij jednostkę rekrutacji. |
+| WR50 | Wstępny wynik pilotażu nazwano uniwersalną skutecznością. | Zachowaj zakres i ograniczenia. |
+| WR51 | Wzrost ocen empatii opisano jako zmianę HbA1c. | To różne wyniki. |
+| WR52 | Informacja zwrotna zawiera ocenę charakteru rodzica. | Odnoś się do konkretnej wypowiedzi, nie do wartości osoby. |
+| WR53 | Nastolatek ma ujawnić nagranie prywatnej rozmowy. | Użyj fikcyjnych komunikatów i zachowaj prywatność. |
+| WR54 | Wsparcie wymaga przyjęcia proponowanego rozwiązania. | Uwzględnij zgodę, granice i właściwą rolę. |
+
+**Warsztat:** przygotuj dwa komunikaty organizacyjne, jeden zawierający ocenne uogólnienie, drugi konkretne pytanie o trudność. Wskaż, jak zmienia się zakres i możliwość odpowiedzi. Nie odgrywaj terapii, nie dokonuj zmian w leczeniu. Przy realnym zagrożeniu natychmiast wezwać 112/999. H5P pozostaje powiązany.
+
+
 ## 9. Źródła
 
 1. American Diabetes Association. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes. Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [Rozdział 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well).
@@ -201,5 +217,7 @@ W badaniu DeBoer i wsp. [12] 110 młodych osób z cukrzycą typu 1 i ich rodzice
 11. Iskander JM, Rohan JM, Pendley JS i wsp. A 3-year prospective study of parent-child communication in early adolescents with type 1 diabetes: relationship to adherence and glycemic control. J Pediatr Psychol. 2015;40(1):109–120. [PMID 24839292](https://pubmed.ncbi.nlm.nih.gov/24839292/), DOI 10.1093/jpepsy/jsu027. EN; abstrakt odczytano 30.12.2026.
 
 12. DeBoer MD, Valdez R, Chernavvsky DR i wsp. The Impact of Frequency and Tone of Parent-Youth Communication on Type 1 Diabetes Management. Diabetes Ther. 2017;8(3):625–636. [PMID 28405895](https://pubmed.ncbi.nlm.nih.gov/28405895/), doi:10.1007/s13300-017-0259-2. EN, abstrakt odczytano 30.12.2026.
+
+13. May DKK, Ellis DA, Cano A, Dekelbab B. Improving Diabetes-Related Parent-Adolescent Communication With Individualized Feedback. J Pediatr Psychol. 2017;42(10):1114–1122. [PMID 28387846](https://pubmed.ncbi.nlm.nih.gov/28387846/), doi:10.1093/jpepsy/jsx070. EN, abstrakt odczytano 30.12.2026.
 
 Niezależna recenzja endokrynologiczna, psychologiczna i prawna oraz próbny import Moodle pozostają otwarte.
