@@ -123,6 +123,21 @@ Canonica i wsp. [7] przeprowadzili dwuetapowe badanie Delphi z udziałem 82 eksp
 **Ćwiczenie:** w dwóch fikcyjnych rejestrach każdorazowo 20 kart opisano jako 70% i 80% zgodnych z kryterium, ale zastosowano różne definicje. Różnica wynosi 10 punktów procentowych opisowo; nie dowodzi przewagi jednego sposobu opieki. Wskaż, jakie informacje są konieczne do porównania. Zachowaj H5P; nie stosujemy skal wobec uczestników.
 
 
+### 7.4. Pracownia przyszłego ryzyka i okresu obserwacji
+
+W badaniu prognostycznym narzędzia AIRQ [8] włączono 1112 osób, spośród których 1070 wypełniło przynajmniej jedną ankietę w dwunastomiesięcznym okresie obserwacji. Wynik początkowej oceny zestawiono z późniejszymi zgłaszanymi zdarzeniami. Średnia długość obserwacji ankietowej wynosiła 10,5 miesiąca (SD 2,8). Wypełnienie przynajmniej jednej ankiety nie oznacza kompletnego zapisu wszystkich miesięcy. Badanie prognostyczne nie ustala przyczynowości i nie zastępuje indywidualnej oceny lekarskiej; w pracowni nie reprodukujemy AIRQ ani nie stosujemy jego progów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AS19 | 1070 nazwano liczbą osób z kompletem 12 ankiet. | Co najmniej jedna ankieta nie jest pełną obserwacją. |
+| AS20 | Średnią 10,5 miesiąca przypisano każdej osobie. | To wartość zbiorcza. |
+| AS21 | Początkową ocenę utożsamiono z późniejszym zdarzeniem. | Rozdziel punkt wyjścia i wynik obserwacji. |
+| AS22 | Brak odpowiedzi po trzecim miesiącu przyjęto jako brak zdarzeń. | Oznacz nieustalony status. |
+| AS23 | Wynik prognostyczny nazwano efektem leczenia. | To odmienne cele analizy. |
+| AS24 | Nagłe poważne pogorszenie ma czekać na wypełnienie skali. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999. |
+
+Fikcyjny rejestr obejmuje 12 miesięcy i pięć kart, w których zapisano 48 z 60 planowanych odpowiedzi. Kompletność wpisów to 80%, lecz nie wiadomo, ile osób ma pełną obserwację. Przygotuj metrykę mianownika, okresu i niewiadomych. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026, Box 1-2, rozdziały 1, 7 i 9. https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -135,5 +150,7 @@ Canonica i wsp. [7] przeprowadzili dwuetapowe badanie Delphi z udziałem 82 eksp
 6. Fuhlbrigge A i wsp. Physician-Patient Concordance in the Assessment of Asthma Control. J Allergy Clin Immunol Pract. 2021;9(8):3080–3088.e1. [PMID 33872813](https://pubmed.ncbi.nlm.nih.gov/33872813/), doi:10.1016/j.jaip.2021.03.056. EN, abstrakt odczytano 30.12.2026.
 
 7. Canonica GW, Spanevello A, Pérez de Llano L i wsp. Is asthma control more than just an absence of symptoms? An expert consensus statement. Respir Med. 2022;202:106942. [PMID 36096072](https://pubmed.ncbi.nlm.nih.gov/36096072/), doi:10.1016/j.rmed.2022.106942. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+8. The Asthma Impairment and Risk Questionnaire (AIRQ) Control Level Predicts Future Risk of Asthma Exacerbations. [PMID 35998877](https://pubmed.ncbi.nlm.nih.gov/35998877/), EN, abstrakt odczytano 30.12.2026.
 
 Źródła sprawdzono 24 i 30.12.2026. Materiał do recenzji klinicznej i próby importu Moodle; nie wykonano żadnych rzeczywistych badań.
