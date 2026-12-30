@@ -1545,6 +1545,21 @@ W tej stacji pracujemy wyłącznie na fikcyjnych notatkach. [NICE NG97, zaleceni
 
 W podsumowaniu uczestnik zapisuje trzy odrębne zdania: relację osoby, informację dodatkową i zakres niepewności. Nagłe zmiany wymagają pilnego przekazania do właściwej pomocy; ćwiczenie nie zastępuje konsultacji, nie dotyczy prawdziwego pacjenta i nie ustala rozpoznania ani leczenia.
 
+### 25.1. Pracownia odrębnych perspektyw w opisie pamięci
+
+W podanalizie projektu FINGER [20] uwzględniono 303 osoby w wieku 60–80 lat z grupy kontrolnej i 261 informatorów. Porównywano deklarowane trudności pamięciowe z późniejszymi zmianami wyników poznawczych w okresie dwóch lat. Większa liczba skarg zgłaszanych osobiście wiązała się z mniejszą poprawą wybranych wyników poznawczych, natomiast nie wykazano takiego związku dla relacji informatorów. Projekt dotyczył określonej populacji osób bez zaburzeń poznawczych, lecz obciążonych ryzykiem otępienia. Nie ustanawia uniwersalnej przewagi samoopisu ani relacji informatora we wszystkich populacjach; nie pozwala diagnozować konkretnej osoby.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| FP1 | 303 uczestników i 261 informatorów uznano za 564 pacjentów. | Rozdziel funkcje grup; nie zakładaj kompletności wszystkich par. |
+| FP2 | Subiektywną skargę nazwano wynikiem pomiaru pamięci. | Zachowaj odrębne źródła i miary. |
+| FP3 | Mniejszą poprawę grupową nazwano pogorszeniem każdej osoby. | Wynik analizy grupowej nie opisuje indywidualnej trajektorii. |
+| FP4 | Brak wykazanego związku dla informatorów uznano za dowód bezużyteczności relacji. | Ogranicz wniosek do populacji i metody. |
+| FP5 | Rozbieżne relacje ujednolicono przez wybranie jednej bez wyjaśnienia. | Zapisz obie wraz z autorstwem i kontekstem. |
+| FP6 | Wynik kwestionariusza uznano za samodzielną podstawę oceny zdolności decyzyjnej. | Wymagana odrębna właściwa ocena; nie orzekaj w ćwiczeniu. |
+
+W fikcyjnej karcie zapisz osobno doświadczenie osoby, obserwację informatora, daty i zakres obu relacji. Jeśli informator nie jest dostępny lub osoba nie zgadza się na kontakt, nie wymyślaj odpowiedzi. Porównaj tekst z dwoma źródłowymi opisami, zachowując obie perspektywy. Nie wykonujemy testów poznawczych, nie kontaktujemy się z rzeczywistymi osobami i nie oceniamy ich zdrowia. H5P pozostaje powiązany.
+
 ## 26. Najczęstsze błędy i sposoby ich unikania
 
 ### 26.1. Skupienie wyłącznie na pamięci
@@ -1721,6 +1736,8 @@ Poniższe źródła stanowią podstawę do pogłębienia zagadnień. Zalecenia n
 
 19. WHO ICF Browser. **b167 – Mental functions of language**.  
     https://apps.who.int/classifications/icfbrowser/Browse.aspx?code=b167
+
+20. Self and Informant Memory Reports in FINGER: Associations with Two-Year Cognitive Change. [PMID 31424391](https://pubmed.ncbi.nlm.nih.gov/31424391/), EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji kwestionariusza i baterii testów.
 
 ### 29.5. Uwagi do korzystania z bibliografii
 
