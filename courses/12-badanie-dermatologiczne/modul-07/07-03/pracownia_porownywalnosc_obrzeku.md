@@ -111,6 +111,21 @@ Salim i wsp. [6] porównali powtarzalność czterech metod nieobrazowych w grupi
 **Ćwiczenie:** w fikcyjnych danych 0,25 l odpowiada 250 ml; liczby wyrażonej w jednostkach indeksowych nie można automatycznie przeliczyć na objętość. Przygotuj metrykę rozróżniającą jednostkę, zakres i typ niepewności, bez przeprowadzania pomiaru. H5P pozostaje powiązany.
 
 
+## 10. Stacja G. Nazwa wielkości objętościowej i jej odniesienie
+
+W przeglądzie narracyjnym [7] rozróżniono objętość zewnętrzną kończyny, różnicę między kończynami, względną różnicę, objętość segmentu i zmianę w czasie. Autorzy wskazali konieczność jawnych granic anatomicznych i wartości odniesienia; przegląd nie obejmował metaanalizy ani formalnej oceny ryzyka błędu poszczególnych badań. Zewnętrzna objętość kończyny nie jest bezpośrednio objętością płynu limfatycznego ani pomiarem funkcji układu limfatycznego. W kursie ćwiczymy jedynie nazywanie już przedstawionych wielkości, bez dokonywania pomiarów i interpretowania stanu zdrowia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO31 | Objętość segmentu nazwano objętością całej kończyny. | Zachowaj granice opisanego obszaru. |
+| BO32 | Względną różnicę zapisano w mililitrach. | Zachowaj definicję i właściwą jednostkę. |
+| BO33 | Zewnętrzną objętość utożsamiono z ilością limfy. | Są to odrębne właściwości. |
+| BO34 | Przegląd narracyjny nazwano metaanalizą. | Sprawdź sposób syntezy i ograniczenia. |
+| BO35 | Dwie wartości mają różne obszary odniesienia, lecz zestawiono je jako trend. | Nie wnioskuj o zmianie bez porównywalności. |
+| BO36 | W realnym zagrożeniu oczekuje się na ustalenie jednostki. | Niezwłocznie wezwać 112/999. |
+
+**Warsztat:** opracuj metrykę fikcyjnych danych: nazwa wielkości, obszar odniesienia, jednostka, data i informacja o błędzie. Nie zamieniaj indeksu na objętość, nie wyznaczaj progów rozpoznania. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Heroes AK i wsp. Reliability, concurrent validity, and clinical feasibility of measurement methods determining volume in patients with lower limb lymphedema and healthy controls. Disabil Rehabil. 2025. [PMID 38975645](https://pubmed.ncbi.nlm.nih.gov/38975645/), doi:10.1080/09638288.2024.2374482.
@@ -123,5 +138,7 @@ Salim i wsp. [6] porównali powtarzalność czterech metod nieobrazowych w grupi
 5. Heroes AK, Devoogdt N, Damstra RJ i wsp. Reliability, concurrent validity and clinical feasibility of measurement methods determining local tissue water in patients with lower limb lymphedema and healthy controls. Disabil Rehabil. 2025;47(9):2399–2425. [PMID 39473191](https://pubmed.ncbi.nlm.nih.gov/39473191/), doi:10.1080/09638288.2024.2419958. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 6. Salim D, Bučan A, Wittenkamp MC i wsp. Lower limb lymphedema: reliability of four non-imaging measurement modalities. Disabil Rehabil. 2026; publikacja online. [PMID 42989851](https://pubmed.ncbi.nlm.nih.gov/42989851/), doi:10.1080/09638288.2026.2758361. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+7. A Focused Narrative Review of Objective Limb Volume Assessment in Lymphedema. [PMID 43192851](https://pubmed.ncbi.nlm.nih.gov/43192851/), EN, abstrakt odczytano 30.12.2026.
 
 Streszczenia EN odczytano 30.12.2026; odsyłacze bez reprodukcji procedur i rycin. Recenzja kliniczna otwarta.
