@@ -114,6 +114,23 @@ W słownictwie zawodowym *maintenance* oznacza utrzymanie wyposażenia w odpowie
 
 **Warsztat:** przygotuj dwujęzyczny komunikat przekazania fikcyjnego stanowiska. Partner sprawdza, czy formy *has been requested*, *is due* i *was completed* zostały odróżnione. Użyj neutralnej prośby: *Could you confirm the current status?* Nie wykonujemy rzeczywistej kontroli, naprawy ani czynności serwisowych. H5P pozostaje powiązany.
 
+## 7. Pracownia terminologii części wyposażenia i ergonomii
+
+W anglojęzycznych opracowaniach HSE [8] opis wyposażenia do pracy siedzącej obejmuje m.in. siedzisko, oparcie, elementy regulacyjne i właściwości powierzchni. Słowo *stable* w odniesieniu do wyposażenia opisuje stabilność [9], a nie potwierdzenie wszystkich wymagań bezpieczeństwa. Poniższe przykłady służą wyłącznie nauce języka; nie są instrukcją konfiguracji stołu do masażu ani przeprowadzania kontroli technicznej.
+
+| English | Polski | Przykład autorski |
+|---|---|---|
+| seat height | wysokość siedziska | The seat height is listed in the manual. |
+| adjustable backrest | regulowane oparcie | This model has an adjustable backrest. |
+| upholstery | tapicerka | The upholstery needs to be assessed. |
+| adjustment control | element sterujący regulacją | The adjustment control is labelled. |
+| stability | stabilność | Stability has not been verified. |
+| intended use | przewidziane zastosowanie | Check the stated intended use. |
+
+**Karty EQ25–30:** *adjustable* oznacza możliwość regulacji, nie jej właściwe ustawienie; *upholstery* nie oznacza prześcieradła; *labelled* nie dowodzi sprawności; *stable* nie potwierdza pełnej oceny technicznej; *listed in the manual* nie potwierdza wykonania czynności; *intended use* trzeba odróżnić od faktycznego zastosowania.
+
+**Warsztat:** przygotuj opis dwóch fikcyjnych krzeseł po angielsku. Jedno ma udokumentowaną nazwę części, drugie niekompletne oznaczenia. W każdym podaj informację znaną, brakującą i neutralne pytanie do odpowiedzialnej osoby. Nie wykonuj rzeczywistych prób. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. HSE. [Provision and Use of Work Equipment Regulations 1998 — overview](https://www.hse.gov.uk/work-equipment-machinery/puwer-overview.htm). EN, odczyt 30.12.2026.
@@ -126,6 +143,9 @@ W słownictwie zawodowym *maintenance* oznacza utrzymanie wyposażenia w odpowie
 
 6. Cambridge Dictionary. [Maintenance, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/maintenance), odczyt 30.12.2026. Odsyłacz; przykłady własne.
 7. HSE. [Maintenance of work equipment](https://www.hse.gov.uk/work-equipment-machinery/maintenance.htm), EN, odczyt 30.12.2026. Terminologia kontekstowa, nie polska procedura BHP.
+
+8. HSE. [Seating at work, HSG57](https://www.hse.gov.uk/pubns/priced/hsg57.pdf#page=10), EN, odczyt 30.12.2026. Terminologia kontekstowa, nie polska procedura BHP.
+9. Cambridge Dictionary. [Stable, EN–PL](https://dictionary.cambridge.org/dictionary/english-polish/stable), odczyt 30.12.2026. Odsyłacz; przykłady własne.
 
 Dialog, tabela i ćwiczenia autorskie; recenzja językowa i BHP pozostają otwarte. Wersja usuwa nieadekwatny ogólny szablon procedury klinicznej.
 
