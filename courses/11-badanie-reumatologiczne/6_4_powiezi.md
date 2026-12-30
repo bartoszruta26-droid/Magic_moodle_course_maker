@@ -171,6 +171,22 @@ Komentarz komisji nomenklaturowej Fascia Research Society [9] rozróżnia trzy p
 
 **Źródło czeskie:** [Přehled fascií, Uniwersytet Karola](https://anatomie.lf2.cuni.cz/sites/anatomie/files/page/files/2026/predpitevni_prednaska_4_fascie.pdf), s. 5 PDF. Dopasuj terminy *povrchová fascie* — powięź powierzchowna — *fascia superficialis* oraz *hluboká fascie* — powięź głęboka — *fascia profunda*. Nie kopiujemy slajdów, warunki ponownego użycia niepotwierdzone. H5P pozostaje powiązany.
 
+## 13. Stacja I. Powtarzalność w innym obszarze anatomicznym
+
+Park i wsp. [10] objęli przeglądem systematycznym 11 prac dotyczących powtarzalności oceny grubości powięzi podeszwowej za pomocą ultrasonografii (238 zdrowych uczestników i 68 osób z patologią stopy). W siedmiu pracach oceniono ryzyko błędu systematycznego jako niskie. W większości badań współczynniki ICC były dobre lub bardzo dobre, lecz nie we wszystkich; standardowy błąd pomiaru zwykle wynosił mniej niż 5%, a w przeglądzie nie przekraczał 7%. Wyniki dotyczą wskazanego obszaru i warunków badań, nie wszystkich powięzi, metod ani zastosowań. Ocena powtarzalności nie ustala skuteczności terapii i nie dowodzi rozpoznania choroby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PW49 | 11 prac opisano jako 11 uczestników. | Rozróżnij badania i osoby. |
+| PW50 | Współczynnik ICC 0,98 nazwano 98% dokładności rozpoznania. | ICC to wskaźnik rzetelności względnej. |
+| PW51 | Błąd pomiaru utożsamiono z odsetkiem chorych. | Odrębne właściwości i mianowniki. |
+| PW52 | Wyniki dla powięzi podeszwowej uogólniono na wszystkie powięzi. | Zachowaj odrębność obszarów i metod. |
+| PW53 | Siedem prac o niskim ryzyku błędu uznano za wszystkie 11. | Opisz rzeczywistą liczebność i pozostałe niewiadome. |
+| PW54 | Powtarzalność uznano za dowód skuteczności leczenia. | Nie jest to analiza efektów terapii. |
+
+W modelowym raporcie wyodrębnij trzy pola: badana struktura, typ wskaźnika i ograniczenie uogólnienia. Przelicz 7/11 na około 63,6%; to udział prac, nie uczestników. Wskaźniki z różnych obszarów nie stanowią jednej wspólnej normy. Nie wykonujemy badań ani zabiegów. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Adstrum S i wsp. Defining the fascial system. J Bodyw Mov Ther. 2017;21(1):173–177. [PMID 28167173](https://pubmed.ncbi.nlm.nih.gov/28167173/), doi:10.1016/j.jbmt.2016.11.003.
@@ -190,5 +206,7 @@ Komentarz komisji nomenklaturowej Fascia Research Society [9] rozróżnia trzy p
 9. Fascia Across Scales: A Multidisciplinary Perspective From the Fascia Research Society. [PMID 43209364](https://pubmed.ncbi.nlm.nih.gov/43209364/), EN, abstrakt odczytano 30.12.2026. Komentarz, odsyłacz bez reprodukcji rycin.
 
 Rycina 3: Pirri i wsp. [pełny artykuł i podpis ryciny](https://www.mdpi.com/2075-4418/12/9/2195), DOI 10.3390/diagnostics12092195, CC BY 4.0. Źródło czeskie: Uniwersytet Karola, [Přehled fascií](https://anatomie.lf2.cuni.cz/sites/anatomie/files/page/files/2026/predpitevni_prednaska_4_fascie.pdf). Odczyt 30.12.2026, odsyłacze bez reprodukcji.
+
+10. Park YH, Kim HJ, Kim W, Choi JW. Reliability of Ultrasound Measurement of Plantar Fascia Thickness: A Systematic Review. J Am Podiatr Med Assoc. 2023;113(4):21-024. [PMID 37715979](https://pubmed.ncbi.nlm.nih.gov/37715979/), doi:10.7547/21-024. EN, abstrakt odczytano 30.12.2026.
 
 Abstrakty EN odczytano 30.12.2026; odsyłacze bez reprodukcji rycin. Recenzja anatomiczna i kliniczna otwarta.
