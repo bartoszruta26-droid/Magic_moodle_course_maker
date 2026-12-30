@@ -65,7 +65,7 @@ Konsensus SCCT i NASCI [3] dotyczący obrazowania blaszek miażdżycowych w tomo
 
 ## 6. Stacja E. Zgodność oceniających a poprawność rozpoznania
 
-W badaniu dotyczących wcześniejszej wersji systemu CAD-RADS [5] ośmiu oceniających (czterech na początku kariery i czterech doświadczonych) niezależnie analizowało 50 badań angiografii wieńcowej TK. Dla kategorii oceny odnotowano ICC 0,958 (95% CI 0,938–0,974). Dla części oznaczeń dodatkowych zastosowano współczynnik kappa, a wyniki nie były jednakowe. Jakość obrazu wiązała się z różnicami w zgodności oceniających. Wyniki odnoszą się do konkretnego projektu i wersji leksykonu poprzedzającej CAD-RADS 2.0; nie potwierdzają identycznej rzetelności każdego rodzaju raportu. W badaniu analizowano powtarzalność, nie zdolność słuchacza do rozpoznania choroby.
+W badaniu dotyczącym wcześniejszej wersji systemu CAD-RADS [5] ośmiu oceniających (czterech na początku kariery i czterech doświadczonych) niezależnie analizowało 50 badań angiografii wieńcowej TK. Dla kategorii oceny odnotowano ICC 0,958 (95% CI 0,938–0,974). Dla części oznaczeń dodatkowych zastosowano współczynnik kappa, a wyniki nie były jednakowe. Jakość obrazu wiązała się z różnicami w zgodności oceniających. Wyniki odnoszą się do konkretnego projektu i wersji leksykonu poprzedzającej CAD-RADS 2.0; nie potwierdzają identycznej rzetelności każdego rodzaju raportu. W badaniu analizowano powtarzalność, nie zdolność słuchacza do rozpoznania choroby.
 
 | Karta | Modelowy materiał | Odpowiedź wzorcowa |
 |---|---|---|
@@ -79,6 +79,21 @@ W badaniu dotyczących wcześniejszej wersji systemu CAD-RADS [5] ośmiu oceniaj
 **Ćwiczenie:** w modelowych 20 parach opisów 16 zawiera tę samą kategorię słowną. Zgodność surowa wynosi 80%, lecz bez danych o rozkładach i przyjętej metodzie nie jest to współczynnik kappa ani dokładność kliniczna. Opisz różne źródła i ograniczenia bez interpretowania obrazów czy kwalifikowania do terapii. H5P pozostaje powiązany.
 
 
+## 7. Stacja F. Zgodność między oceniającymi i powtarzalność tej samej osoby
+
+Rovetto i wsp. [6] przeanalizowali retrospektywnie badania TK wieńcowej 61 osób z wybranymi kategoriami CAD-RADS 2.0. Pięciu radiologów niezależnie porównywało trzy sposoby określania zwężenia. Współczynniki alfa Krippendorffa w ocenie między osobami wynosiły odpowiednio 0,42 dla oceny wizualnej, 0,46 dla średnicy i 0,41 dla pola powierzchni. W powtórnej ocenie jednego specjalisty raportowano odpowiednio 0,67, 0,57 i 0,53. Różnice pomiędzy metodami w ocenie między osobami nie były istotne statystycznie. Wynik nie dowodzi równoważności metod i nie jest bezpośrednio porównywalny z wcześniejszymi wynikami ICC dla kategorii raportu [5].
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TK19 | Pięciu radiologów opisano jako pięć niezależnych kohort. | Zachowaj rozróżnienie osób ocenianych i oceniających. |
+| TK20 | Wszystkim radiologom przypisano powtórne odczyty. | Ocena wewnątrz jednego oceniającego dotyczyła jednego specjalisty. |
+| TK21 | Alfa 0,42 zapisana jako 42% poprawnych rozpoznań. | Rozdziel miarę zgodności i trafność. |
+| TK22 | Brak istotnej różnicy uznano za dowód tożsamości metod. | Nie wykazano tym samym równoważności. |
+| TK23 | Pole i średnicę uznano za tę samą właściwość. | Zachowaj definicję i metodę. |
+| TK24 | Wynik wybranej kohorty przypisano wszystkim badaniom TK. | Zachowaj kryteria doboru. |
+
+**Ćwiczenie:** różnica 0,67−0,42 wynosi 0,25 jednostki współczynnika, nie jest to poprawa rozpoznawania o 25 punktów procentowych. Porównaj znaczenie obu oszacowań, opisując ich źródło i zakres. Nie wyznaczamy zwężeń i nie oceniamy rzeczywistych badań. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. SCCT, ACC, ACR, NASCI. CAD-RADS 2.0, konsensus 2022. [PMID 36436841](https://pubmed.ncbi.nlm.nih.gov/36436841/), EN, odczyt 30.12.2026.
@@ -88,5 +103,7 @@ W badaniu dotyczących wcześniejszej wersji systemu CAD-RADS [5] ośmiu oceniaj
 4. Canan A, Kay FU. Coronary Artery Disease Reporting and Data System Update. Radiol Clin North Am. 2025;63(4):669–680. [PMID 40409942](https://pubmed.ncbi.nlm.nih.gov/40409942/), doi:10.1016/j.rcl.2024.12.005. EN, abstrakt odczytano 30.12.2026.
 
 5. Coronary artery disease reporting and data system (CAD-RADS): Inter-observer agreement for assessment categories and modifiers. [PMID 29217341](https://pubmed.ncbi.nlm.nih.gov/29217341/), EN, abstrakt odczytano 30.12.2026. Odsyłacz do badania wcześniejszej wersji systemu.
+
+6. Rovetto C, Niemann T, Almeida G i wsp. Assessment of inter- and intrareader agreement among different stenosis quantification methods in coronary CT angiography. Eur J Radiol. 2025;186:112059. [PMID 40127592](https://pubmed.ncbi.nlm.nih.gov/40127592/), DOI 10.1016/j.ejrad.2025.112059. EN, abstrakt odczytano 30.12.2026.
 
 Cel 2500–3500 słów praktyki; niezależna recenzja kliniczna i Moodle otwarte. Odsyłacze bez reprodukcji tabel konsensusu.
