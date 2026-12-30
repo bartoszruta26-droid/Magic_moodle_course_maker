@@ -125,6 +125,21 @@ Kan. 145–148 CIC [7] omawiają pojęcie urzędu kościelnego i sposoby jego ka
 
 **Warsztat:** zestaw trzy fikcyjne metryki: zadanie wolontariusza, projekt powierzenia urzędu i dokument o ograniczonym zakresie upoważnienia. W każdej wskaż źródło, adresata, kompetencję, skutek i otwartą wątpliwość. Nie twórz rzeczywistych nominacji ani zaświadczeń. Oceniana jest poprawność rozróżnień, nie deklaracja wiary. H5P pozostaje powiązany.
 
+## 6C. Pracownia zakresu delegowania i ustania umocowania
+
+W CIC kan. 131 §3, 133 oraz 137–142 [9] rozróżnia się dowód delegowania, granice mandatu, zasady dalszego delegowania oraz okoliczności ustania władzy delegowanej. Zakres podmiotowy i przedmiotowy mandatu nie wynika wyłącznie z nazwy nadanej osobie. Kan. 135 odróżnia ponadto władzę ustawodawczą, wykonawczą i sądowniczą, których delegowanie podlega różnym normom. Prawo przewiduje również szczególne sytuacje i wyjątki, dlatego nie stosujemy uproszczonego schematu jako podstawy rozstrzygnięcia rzeczywistych przypadków. Wewnętrzny regulamin organizacji religijnej nie nadaje sam przez się władzy kanonicznej ani państwowej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SN13 | Osoba powołuje się na mandat, którego zakres nie został ustalony. | Zapisz podstawę wymagającą weryfikacji. |
+| SN14 | Delegowanie jednej czynności utożsamiono z pełną władzą. | Rozróżnij zakresy. |
+| SN15 | Podobny tytuł funkcji uznano za dowód tej samej kompetencji. | Sprawdź konkretne źródło. |
+| SN16 | Wewnętrzną decyzję przedstawiono jako cywilne umocowanie. | Zachowaj odrębne porządki. |
+| SN17 | Przyjęto, że każdy mandat jest bezterminowy. | Ustal warunki i status; nie pomijaj wyjątków. |
+| SN18 | Wątpliwość uczestnika nazwano nieposłuszeństwem. | Umożliwiaj rzeczowe wyjaśnienie i dostęp do pomocy. |
+
+**Warsztat:** porównaj trzy fikcyjne opisy: zadanie jednorazowe, funkcję organizacyjną i dokument o niezidentyfikowanej podstawie. Oddziel adresata, przedmiot, czas, źródło i niewiadomą. Nie wystawiaj nominacji, pełnomocnictw ani zaświadczeń; nie rozstrzygaj indywidualnych kompetencji. H5P pozostaje powiązany.
+
 ## 7. Źródła
 
 1. Konstytucja Rzeczypospolitej Polskiej z 2 kwietnia 1997 r., art. 25, 53. [Tekst urzędowy](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19970780483/U/D19970483Lj.pdf).
@@ -139,3 +154,5 @@ Kan. 145–148 CIC [7] omawiają pojęcie urzędu kościelnego i sposoby jego ka
 8. CIC. [Kan. 129–144, Power of governance](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann129-144_en.html), zwłaszcza kan. 131. EN, odczyt 30.12.2026. Parafrazy autorskie; scenariusze fikcyjne, recenzja kanonistyczna otwarta.
 
 Źródła pierwotne sprawdzono 24.12.2026, uzupełnienie 30.12.2026. Następny punkt programu: 6.12. Zasady rozwiązywania konfliktów norm. Przed publikacją wymagane są recenzja merytoryczna i próba importu Moodle.
+
+9. CIC. [Kan. 131, 133, 135, 137–142](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann129-144_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
