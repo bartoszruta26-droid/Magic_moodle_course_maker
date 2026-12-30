@@ -149,6 +149,22 @@ De Vos i wsp. [7] wykonali przegląd metod oceniania techniki inhalacji stosowan
 
 59/77 ≈ 76,6% publikacji, nie osób. W fikcyjnym modelu porównaj arkusz oceny ogólnego zadania organizacyjnego z pięcioma elementami oraz arkusz z dziesięcioma. Same procenty nie ustalają porównywalności. H5P pozostaje powiązany.
 
+## 8.5. Pracownia H. Wynik edukacyjny, wynik zdrowotny i brak danych
+
+W przeglądzie Cochrane Normansell i wsp. [8] uwzględniono 29 badań randomizowanych równoległych z 2210 uczestnikami. Zróżnicowanie sposobów nauczania, grup i metod oceny ograniczało syntezę ilościową. Autorzy odnotowali poprawę umiejętności w wielu badaniach, lecz nie znaleźli spójnego, istotnego klinicznie potwierdzenia korzyści zdrowotnych w większości analizowanych prac. Informacje o szkodach były niedostępne. Nie można utożsamiać braku danych z dowodem bezpieczeństwa. Opracowanie pochodzi z 2017 r. i nie zastępuje aktualnych wytycznych ani instrukcji konkretnego produktu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| FW25 | 2210 uczestników nazwano liczebnością każdej metaanalizy. | Poszczególne wyniki mogą korzystać z części badań. |
+| FW26 | Poprawa punktacji edukacyjnej oznacza wyleczenie. | Rozdziel miary umiejętności i stanu zdrowia. |
+| FW27 | Brak danych o szkodach nazwano ich nieobecnością. | Zachowaj status nieustalony. |
+| FW28 | Zróżnicowanie metod opisano jako identyczny program. | Rozpoznaj różnice treści, miary i okresu. |
+| FW29 | Wynik przeglądu uznano za pozwolenie na zmianę leczenia. | Nie zastępuje decyzji właściwego zespołu. |
+| FW30 | Wynik natychmiastowy utożsamiono z trwałym efektem. | Wskaż rzeczywisty moment oceny. |
+
+Przygotuj trzy rubryki dla fikcyjnego materiału: dostępność, zrozumienie i późniejsza ocena, z możliwością zaznaczenia braku danych. Nie przeprowadzamy instruktażu lekowego, nie stosujemy urządzeń ani nie formułujemy zaleceń leczenia. H5P pozostaje powiązany.
+
+
 ## 9. Piśmiennictwo
 
 1. GINA. Global Strategy for Asthma Management and Prevention 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -162,5 +178,7 @@ De Vos i wsp. [7] wykonali przegląd metod oceniania techniki inhalacji stosowan
 6. Vitacca M i wsp. Inhaler technique knowledge and skills before and after an educational program in obstructive respiratory disease patients: A real-life pilot study. Pulmonology. 2023;29(2):130–137. [PMID 33268032](https://pubmed.ncbi.nlm.nih.gov/33268032/), doi:10.1016/j.pulmoe.2020.04.010. EN, abstrakt odczytano 30.12.2026; bez reprodukcji kwestionariusza i instruktażu.
 
 7. De Vos R i wsp. A systematic review of methods of scoring inhaler technique. Respir Med. 2023;219:107430. [PMID 37890639](https://pubmed.ncbi.nlm.nih.gov/37890639/), doi:10.1016/j.rmed.2023.107430. EN, abstrakt odczytano 30.12.2026.
+
+8. Normansell R, Kew KM, Mathioudakis AG. Interventions to improve inhaler technique for people with asthma. Cochrane Database Syst Rev. 2017;3:CD012286. [PMID 28288272](https://pubmed.ncbi.nlm.nih.gov/28288272/), doi:10.1002/14651858.CD012286.pub2. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Dostęp 24, 29 i 30.12.2026. Wymagana recenzja kliniczna, sprawdzenie instrukcji konkretnych urządzeń oraz próba importu Moodle.
