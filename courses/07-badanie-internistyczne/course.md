@@ -116,6 +116,8 @@
 
 ### 2.7. Przebyte choroby i leczenie (PMH)
 
+[Materiał](modul-02/02-07/rozdzial.md) · [Praktyka](modul-02/02-07/praktyka.md) · [H5P](modul-02/02-07/pmh.h5p)
+
 - Wcześniejsze rozpoznania i terapie
 - Operacje, hospitalizacje i urazy
 - Zakażenia, choroby przewlekłe i alergie
