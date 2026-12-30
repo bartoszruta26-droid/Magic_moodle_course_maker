@@ -95,6 +95,26 @@ Kvedarienė i wsp. [4] badali wdrożenie aplikacji MASK-air wśród 149 dorosły
 
 **Ćwiczenie:** 102/149 ≈ 68,5%; 42/102 ≈ 41,2%. Różnice względem zaokrąglonych wartości w publikacji nie uzasadniają zmiany źródłowych liczebności. Wskaż osobno mianownik rekrutacji, dostępności danych i respondentów. Nie gromadzimy informacji rzeczywistych, H5P pozostaje powiązany.
 
+## 9. Stacja G. Rekrutacja, użytkowanie i obserwacja
+
+Polscy badacze Szylling i wsp. [5] zaprosili do badania aplikacji 198 dorosłych osób w wieku 20–44 lat z alergicznym nieżytem nosa. W abstrakcie podano 131 użytkowników, 67 osób, które zrezygnowały z używania aplikacji na etapie przyjęcia propozycji, oraz 163 wizyty kontrolne (liczba osób w obserwacji kontrolnej). Z samych tych liczebności nie można określić, ile użytkowników znalazło się na wizycie kontrolnej. Autorzy nie odnotowali wyróżniających cech użytkowników w analizowanej próbie; nie oznacza to identycznej dostępności aplikacji dla każdej osoby.
+
+![Liczebności rekrutacji, użytkowania i wizyty kontrolnej](media/02_11_osoby_i_dni.svg)
+
+*Wykres autorski, dane z abstraktu [5].* Alternatywa: 198 zaproszonych = 131 użytkowników + 67 odmów; 163 osoby na wizycie kontrolnej, nieustalone w tym zestawieniu nakładanie się z grupą użytkowników.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| DA25 | 163 nazwano liczbą użytkowników z pełnym dzienniczkiem. | Wizyta kontrolna nie oznacza kompletności dzienniczka. |
+| DA26 | 131 osób nazwano 131 dniami obserwacji. | Rozdziel jednostki. |
+| DA27 | 198 i 163 zsumowano jako niezależne osoby. | Wizyta dotyczy obserwacji tej samej rekrutacji. |
+| DA28 | Brak wyróżniających cech uznano za dowód uniwersalnej dostępności. | Zachowaj zakres próby i niepewność. |
+| DA29 | Opinię o aplikacji przedstawiono jako potwierdzone wyleczenie. | Rozdziel zadowolenie i wyniki kliniczne. |
+| DA30 | Osobie bez wpisów automatycznie przypisano brak objawów. | Brak wpisu oznacz jako nieustalony. |
+
+**Ćwiczenie:** 131/198 ≈ 66,2%, 163/198 ≈ 82,3%; to miary odmiennych zdarzeń. Nie odejmuj ich jako odsetka rezygnacji z leczenia. Wybierz neutralny sposób opisu brakujących informacji. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Quality of patient-reported outcome data captured using paper and interactive voice response diaries in an allergic rhinitis study: is electronic data capture really better? [PMID 15049397](https://pubmed.ncbi.nlm.nih.gov/15049397/), EN, odsyłacz do abstraktu, odczyt 30.12.2026.
@@ -104,5 +124,7 @@ Kvedarienė i wsp. [4] badali wdrożenie aplikacji MASK-air wśród 149 dorosły
 3. Bédard A i wsp. Mobile technology offers novel insights into the control and treatment of allergic rhinitis: The MASK study. J Allergy Clin Immunol. 2019;144(1):135–143.e6. [PMID 30951790](https://pubmed.ncbi.nlm.nih.gov/30951790/), DOI 10.1016/j.jaci.2019.01.053. EN, abstrakt odczytano 30.12.2026.
 
 4. Kvedarienė V i wsp. Mobile health app for monitoring allergic rhinitis and asthma in real life in Lithuanian MASK-air users. Clin Transl Allergy. 2022;12(9):e12192. [PMID 36178186](https://pubmed.ncbi.nlm.nih.gov/36178186/), DOI 10.1002/clt2.12192. EN, abstrakt odczytano 30.12.2026.
+
+5. Szylling A, Samoliński B, Raciborski F i wsp. Factors that influence user adherence of the Mask-air® application. Clin Transl Allergy. 2025;15(4):e70054. [PMID 40229918](https://pubmed.ncbi.nlm.nih.gov/40229918/), DOI 10.1002/clt2.70054. EN, abstrakt odczytano 30.12.2026.
 
 Niezależna recenzja i Moodle otwarte; cel rozbudowy 2500–3500 słów. Rozdział główny pozostaje nienaruszony.
