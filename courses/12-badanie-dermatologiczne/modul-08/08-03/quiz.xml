@@ -1,0 +1,200 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>8.3 Płytka</text>
+    </name>
+    <questiontext format="html">
+      <text>Dołeczki płytki każą ocenić przede wszystkim funkcję której struktury?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Ogniskowe zaburzenie rogowacenia macierzy może pozostawić dołeczki.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Macierzy</text>
+      <feedback>
+        <text>Trafnie. Ogniskowe zaburzenie rogowacenia macierzy może pozostawić dołeczki.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Opuszki</text>
+      <feedback>
+        <text>Sprawdź ponownie. Ogniskowe zaburzenie rogowacenia macierzy może pozostawić dołeczki.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyłącznie łożyska</text>
+      <feedback>
+        <text>Sprawdź ponownie. Ogniskowe zaburzenie rogowacenia macierzy może pozostawić dołeczki.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.3 Onycholiza</text>
+    </name>
+    <questiontext format="html">
+      <text>Po przycięciu odwarstwionego brzegu białe pole zmalało. Co porównać?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Przycięcie zmienia mianownik bez poprawy przylegania.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Długość części przylegającej od wału w tej samej osi</text>
+      <feedback>
+        <text>Trafnie. Przycięcie zmienia mianownik bez poprawy przylegania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyłącznie odsetek bieli</text>
+      <feedback>
+        <text>Sprawdź ponownie. Przycięcie zmienia mianownik bez poprawy przylegania.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Długość obciętego fragmentu</text>
+      <feedback>
+        <text>Sprawdź ponownie. Przycięcie zmienia mianownik bez poprawy przylegania.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.3 Wał</text>
+    </name>
+    <questiontext format="html">
+      <text>Ból wału, narastający obrzęk i gorączka. Co zrobić?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Możliwe szerzenie zakażenia. Przy ciężkim stanie pomoc natychmiast.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Pilna ocena lekarska dziś</text>
+      <feedback>
+        <text>Trafnie. Możliwe szerzenie zakażenia. Przy ciężkim stanie pomoc natychmiast.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wycisnąć wydzielinę</text>
+      <feedback>
+        <text>Sprawdź ponownie. Możliwe szerzenie zakażenia. Przy ciężkim stanie pomoc natychmiast.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Poczekać tydzień</text>
+      <feedback>
+        <text>Sprawdź ponownie. Możliwe szerzenie zakażenia. Przy ciężkim stanie pomoc natychmiast.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.3 Pasmo</text>
+    </name>
+    <questiontext format="html">
+      <text>Nowe pasmo u dorosłego poszerza się i płytka pęka. Co dalej?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Ewolucja i dystrofia wymagają wyjaśnienia niezależnie od szerokości.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Pilna ocena dermatologiczna</text>
+      <feedback>
+        <text>Trafnie. Ewolucja i dystrofia wymagają wyjaśnienia niezależnie od szerokości.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czekać na ból</text>
+      <feedback>
+        <text>Sprawdź ponownie. Ewolucja i dystrofia wymagają wyjaśnienia niezależnie od szerokości.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Obserwować do szerokości 5 mm</text>
+      <feedback>
+        <text>Sprawdź ponownie. Ewolucja i dystrofia wymagają wyjaśnienia niezależnie od szerokości.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.3 Uraz</text>
+    </name>
+    <questiontext format="html">
+      <text>Co wspiera hipotezę wynaczynienia?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Odrost wspiera hipotezę, lecz sam uraz nie wyklucza nowotworu.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Przesunięcie plamy dystalnie i odrost czystej płytki</text>
+      <feedback>
+        <text>Trafnie. Odrost wspiera hipotezę, lecz sam uraz nie wyklucza nowotworu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Narastający guz</text>
+      <feedback>
+        <text>Sprawdź ponownie. Odrost wspiera hipotezę, lecz sam uraz nie wyklucza nowotworu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Nawracające krwawienie w tym samym punkcie</text>
+      <feedback>
+        <text>Sprawdź ponownie. Odrost wspiera hipotezę, lecz sam uraz nie wyklucza nowotworu.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>8.3 Guz</text>
+    </name>
+    <questiontext format="html">
+      <text>Różowy guzek krwawi i rośnie mimo ustąpienia zapalenia. Jak postąpić?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Zmiana nowotworowa może być bezbarwnikowa.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Pilna diagnostyka specjalistyczna</text>
+      <feedback>
+        <text>Trafnie. Zmiana nowotworowa może być bezbarwnikowa.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wykluczyć nowotwór z powodu braku pigmentu</text>
+      <feedback>
+        <text>Sprawdź ponownie. Zmiana nowotworowa może być bezbarwnikowa.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Usunąć mechanicznie na zajęciach</text>
+      <feedback>
+        <text>Sprawdź ponownie. Zmiana nowotworowa może być bezbarwnikowa.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
