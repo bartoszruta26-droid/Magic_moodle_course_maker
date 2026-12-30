@@ -72,10 +72,29 @@ Z każdej karty przygotuj trzyzdaniowe podsumowanie: obserwacja, ograniczenie i 
 
 W formularzu zapisz: pytanie, projekt, populację, wynik główny, moment pomiaru, czynnik zakłócający, sposób obsługi braków, miarę efektu z niepewnością (jeśli podana), ograniczenie uogólnienia i zdanie o zastosowaniu. Wspólne omówienie powinno rozdzielać obserwację od hipotezy. Po 0–2 punkty za każde z pięciu kryteriów: projekt, jakość pomiaru, obliczenia, krytyka oraz granice praktyczne. Dla zaliczenia przykładowo 8/10, bez błędu przyczynowego i bez propozycji samodzielnego leczenia. Badania z udziałem ludzi wymagają właściwych procedur etycznych, ochrony danych i uprawnionego zespołu; kurs ich nie zastępuje.
 
+## 6. Pracownia D — kontrola wykonania protokołu i aktualizacja standardu
+
+W aktualizacji konsensusu dotyczącego reakcji kortyzolowej po przebudzeniu (CAR) z 2022 r. [4] zespół Staldera porównał jakość metodologiczną publikacji w *Psychoneuroendocrinology* z okresów 2013–2015 i 2018–2020. Autorzy odnotowali ograniczoną poprawę w stosowaniu kluczowych elementów wcześniejszego konsensusu, zwłaszcza w zakresie niezależnego potwierdzania czasu. Zaproponowali uaktualnioną, uproszczoną wersję wytycznych i większą przejrzystość raportowania. Publikacja zalecenia i jego udokumentowane wykonanie to dwie różne rzeczy. Nie ustalamy harmonogramu pobierania próbek u osób ani nie interpretujemy indywidualnych stężeń.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PH1 | Rok publikacji nazwano rokiem wykonania pomiaru. | Rozdziel metryki czasowe. |
+| PH2 | Zapis planowanego terminu uznano za potwierdzenie wykonania. | Zapisz plan i wykonanie osobno. |
+| PH3 | Nowsza publikacja przywołuje zalecenie. | Samo cytowanie nie potwierdza jego stosowania. |
+| PH4 | Brak śladu czasu uzupełniono średnią z grupy. | Zachowaj status niewiadomy. |
+| PH5 | Publikacja z jednego czasopisma reprezentuje całe badania hormonalne. | Ogranicz wniosek do zakresu analizy. |
+| PH6 | Niekompletna metryka ma służyć rozpoznaniu. | Nie dokonuj interpretacji klinicznej. |
+
+**Ćwiczenie:** w 20 fikcyjnych rekordach 16 ma plan, 11 odrębne potwierdzenie czasu, 10 oba pola. Oba: 50%; tylko plan: sześć; tylko potwierdzenie: jedna; żadne: trzy. To kontrola zapisu, nie ocena odpowiedzi biologicznej. Zapisz ograniczenia i możliwy sposób raportowania braków w pracy naukowej.
+
+[H5P: cztery pola wiarygodności czasu](h5p/10_12_cztery_pola_opisu_badan_hormonalnych.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: PH1–PH6. Pakiet content-only wymaga bibliotek z manifestu, testów importu i dostępności Moodle. Cel dalszej rozbudowy 2500–3500 słów.
+
 ## Literatura
 
 1. STROBE Initiative. [Checklists for observational studies](https://www.strobe-statement.org/checklists/).
 2. CONSORT Group. CONSORT 2025 statement: updated guideline for reporting randomised trials. BMJ. 2025;389:e081123. [Publikacja](https://www.bmj.com/content/389/bmj-2024-081123).
 3. Stalder T, et al. Assessment of the cortisol awakening response: expert consensus guidelines. Psychoneuroendocrinology. 2016;63:414–432. doi:10.1016/j.psyneuen.2015.10.010. [PubMed](https://pubmed.ncbi.nlm.nih.gov/26563991/).
 
-Dostęp: 24.12.2026. Materiał do niezależnej recenzji i próby importu.
+4. Stalder T, Lupien SJ, Kudielka BM i wsp. Evaluation and update of the expert consensus guidelines for the assessment of the cortisol awakening response (CAR). Psychoneuroendocrinology. 2022. [PMID 36252387](https://pubmed.ncbi.nlm.nih.gov/36252387/), DOI 10.1016/j.psyneuen.2022.105946. EN, abstrakt odczytano 30.12.2026.
+
+Dostęp: 24 i 30.12.2026. Materiał do niezależnej recenzji i próby importu.
