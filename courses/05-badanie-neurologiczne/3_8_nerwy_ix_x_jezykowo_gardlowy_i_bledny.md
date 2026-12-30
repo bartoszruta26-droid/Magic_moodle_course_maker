@@ -1457,6 +1457,23 @@ Zadanie: sporządź dwa krótkie zapisy, każdy z czterema polami, na podstawie 
 
 ---
 
+## 26.2. Pracownia danych zgłaszanych przez pacjenta i zakresu interpretacji
+
+Przegląd systematyczny dotyczący miar zgłaszanych przez osoby z dysfagią [21] objął 34 narzędzia wyłonione po przeglądzie 4950 abstraktów. Autorzy oceniali między innymi sposób opracowania treści, rzetelność, interpretowalność wyniku i dostępność narzędzia. Zidentyfikowali zróżnicowanie jakości metodologicznej oraz braki dotyczące udziału pacjentów w opracowaniu pytań, interpretowania brakujących odpowiedzi i oceny czytelności. Opis odczuwanej trudności w połykaniu jest odrębnym źródłem informacji od obserwacji funkcjonalnej, oceny anatomii i czynności nerwów czaszkowych. Nie rozstrzyga o bezpieczeństwie połykania ani o lokalizacji uszkodzenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| IX-X7 | 34 narzędzia nazwano 34 uczestnikami. | Rozróżnij jednostki analizy. |
+| IX-X8 | Osoba zgłasza trudność, a wcześniejszy opis jej nie wymienia. | Zachowaj oba źródła i daty. |
+| IX-X9 | Brak odpowiedzi w ankiecie automatycznie zapisano jako „nie”. | Oznacz brak, sprawdź zasady instrumentu. |
+| IX-X10 | Wynik kwestionariusza uznano za potwierdzenie lokalizacji uszkodzenia. | Nie wykraczaj poza zakres miary. |
+| IX-X11 | Wersję językową bez walidacji uznano za równoważną. | Sprawdź wersję i populację odniesienia. |
+| IX-X12 | W realnym nagłym zagrożeniu oczekuje się na wypełnienie ankiety. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w zbiorze 12 fikcyjnych rekordów osiem ma pełną metrykę wersji instrumentu, trzy mają metrykę częściową, a jeden jej nie ma. Udział pełnych metryk wynosi 8/12 = 66,7%; nie jest to miara klinicznej sprawności połykania. Sporządź neutralny opis zakresu i niewiadomych. Nie podawaj pokarmu ani płynu, nie wykonuj prób na osobach, nie udzielaj indywidualnych zaleceń. Istniejący interaktywny H5P pozostaje powiązany.
+
+**Źródło [21]:** Patient-reported outcome measures in dysphagia: a systematic review of instrument development and validation. [PMID 28375450](https://pubmed.ncbi.nlm.nih.gov/28375450/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze syntetyczne. Niezależna recenzja neurologiczna, logopedyczna i Moodle otwarte.
+
 ## 27. Bibliografia i materiały edukacyjne
 
 Poniższe źródła dobrano ze względu na ich przydatność anatomiczną, kliniczną i praktyczną. Opracowanie rozdziału jest parafrazą i syntezą wiedzy; nie reprodukuje obszernych fragmentów materiałów źródłowych.
