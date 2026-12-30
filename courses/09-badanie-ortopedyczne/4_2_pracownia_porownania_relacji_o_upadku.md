@@ -1,0 +1,43 @@
+# 4.2 — Pracownia porównywania relacji o przypadkowym upadku
+
+Materiał dodatkowy do [rozdziału 4.2 w main](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/8d3df2d10c4e90e2f603143da5fd68d43277630d/courses/09-badanie-ortopedyczne/4_2_mechanizm_urazu.md) i [wersji pracowni na gałęzi kursu](4_2_mechanizm_urazu.md). Obie wersje powstały niezależnie i pozostają zachowane. Ćwiczenie dokumentacyjne, nie procedura kliniczna. Nie odtwarzamy zdarzenia ani nie badamy uczestników.
+
+## Pracownia A — zgodność ogólna a wykrywanie wpisów
+
+Mackenzie, Byles i D'Este [1] analizowali grupę 264 losowo wybranych uczestników badania osób po 70. roku życia w Australii. Porównano półroczny kalendarz upadków z relacją retrospektywną. Zgodność wyniosła 84%, natomiast czułość relacji względem kalendarza 56% (95% CI 44,1–67,5%). To nie jest oszacowanie zdolności rozpoznania urazu. Badacze traktowali kalendarz jako odniesienie w tym projekcie; nie oznacza to jego nieomylności w innym kontekście.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| A1 | 84% zgodności nazwano 84% czułości. | Wskaźniki mają różne mianowniki. |
+| A2 | Kalendarz opisano jako diagnozę. | Rejestr zdarzeń to nie rozpoznanie obrażenia. |
+| A3 | Przedział 44,1–67,5% przypisano konkretnej osobie. | Dotyczy oszacowania grupowego. |
+| A4 | Rozbieżność uznano za celowe ukrywanie. | Zachowaj neutralność i oznacz status. |
+| A5 | Porównano relacje o niepokrywających się okresach. | Brak podstaw do bezpośredniego porównania. |
+| A6 | Uzupełnienie karty poprzedza wezwanie pomocy. | W realnym zagrożeniu niezwłocznie wezwać 112/999. |
+
+## Pracownia B — obliczenia i raport
+
+W fikcyjnym zbiorze 100 kart 20 ma odnotowany upadek w kalendarzu. Spośród nich 12 potwierdza go w relacji, a wśród pozostałych 80 kart 76 zawiera zgodne odpowiedzi ujemne.
+
+| | Relacja: tak | Relacja: nie |
+|---|---:|---:|
+| Kalendarz: tak | 12 | 8 |
+| Kalendarz: nie | 4 | 76 |
+
+Zgodność ogólna: (12+76)/100=88%. Czułość względem kalendarza: 12/20=60%. Różnica wskaźników wynika z ich konstrukcji; nie świadczy o indywidualnym prawdopodobieństwie obrażenia. Napisz dwa zdania raportu, podaj mianowniki i zaznacz umowność odniesienia. Następnie zapisz źródło, okres i niewiadome, nie dopisując brakujących informacji do dokumentacji.
+
+```mermaid
+flowchart LR
+ A[Kalendarz] --> C[Porównaj zakres]
+ B[Relacja] --> C
+ C --> D[Wspólne i różne zapisy]
+ D --> E[Metryka z ograniczeniem]
+```
+
+[Interaktywna pracownia H5P](h5p/04_02_cztery_pola_opisu_urazu.h5p) — zachowany pakiet z klikalnym diagramem, animacją i pytaniami. Alternatywa tekstowa: tabela A1–A6. Import i renderowanie w Moodle nieweryfikowane.
+
+## Źródła
+
+1. Mackenzie L, Byles J, D'Este C. Validation of self-reported fall events in intervention studies. Clin Rehabil. 2006;20(4):331–339. [PMID 16719031](https://pubmed.ncbi.nlm.nih.gov/16719031/), DOI 10.1191/0269215506cr947oa. EN, abstrakt sprawdzony 30.12.2026. Parafraza autorska; dane ćwiczenia fikcyjne.
+
+Cel rozbudowy 2500–3500 słów dla pracowni; niezależna recenzja ortopedyczna i Moodle otwarte.
