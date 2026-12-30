@@ -49,9 +49,26 @@ W abstrakcyjnym modelu A i B mają po 100 umownych jednostek w pierwszym zapisie
 
 [H5P: cztery pola porównywalności obrzęku](porownywalnosc_obrzeku.h5p) — klikalna infografika, wybór etapów, animacja GIF, trzy decyzje i indywidualne objaśnienia. Alternatywa tekstowa: BO1–BO6 i stacja B. Pakiet content-only wymaga sprawdzenia bibliotek, renderowania oraz dostępności w Moodle. Rubryka obejmuje jednostkę, zakres, źródło, rachunek i niepewność. Nie wykonujemy pomiarów, ucisków ani prób na uczestnikach; decyzja o realnym postępowaniu klinicznym należy do właściwych specjalistów.
 
+## 6. Stacja C. Wysoka zgodność statystyczna a różnica pomiędzy zapisami
+
+Jönsson i wsp. [3] porównali trzy sposoby wyliczania objętości kończyny dolnej u 42 osób z jednostronnym lub obustronnym obrzękiem limfatycznym. Oceny powtórzono po dwóch tygodniach. W dwóch porównaniach metod współczynnik ICC był bardzo wysoki (0,999 i 0,998), lecz granice zgodności wynosiły odpowiednio od −117 do 62 ml oraz od −236 do 132 ml. Współczynniki bliskie sobie nie wyrażają identyczności wartości pomiarowych. Szerokość przedziału granic zgodności i kierunek różnicy pomagają zrozumieć rozbieżności, ale ich kliniczne znaczenie wymaga oceny stosownej do celu, populacji i metody. Nie stosujemy podanych liczb do decyzji o leczeniu i nie odtwarzamy protokołu pomiarowego.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO7 | ICC 0,999 nazwano identycznością wszystkich par. | Wysoki ICC nie wyklucza różnic liczbowych. |
+| BO8 | Granice zgodności nazwano zakresem prawidłowej objętości. | To zakres różnic między metodami w badaniu. |
+| BO9 | 42 osoby nazwano 42 niezależnymi jednostkami w każdym porównaniu bez sprawdzenia. | Zachowaj strukturę powtórzeń i jednostki. |
+| BO10 | Dwa tygodnie uznano za zalecany termin kontroli u każdej osoby. | To odstęp badawczy, nie zalecenie. |
+| BO11 | Metody zmieniono bez oznaczenia w historii dokumentacji. | Zapisz metodę, wersję i ograniczenie porównania. |
+| BO12 | Uzupełnianie danych opóźnia pomoc w nagłym zagrożeniu. | Natychmiast wezwać 112/999. |
+
+Oblicz rozpiętość dwóch raportowanych przedziałów: 62 − (−117) = 179 ml; 132 − (−236) = 368 ml. Nie są to progi indywidualnej zmiany ani dowód skuteczności terapii. Przygotuj dwie fikcyjne metryki z jawnie różnymi metodami i nie łącz ich bez potwierdzenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Heroes AK i wsp. Reliability, concurrent validity, and clinical feasibility of measurement methods determining volume in patients with lower limb lymphedema and healthy controls. Disabil Rehabil. 2025. [PMID 38975645](https://pubmed.ncbi.nlm.nih.gov/38975645/), doi:10.1080/09638288.2024.2374482.
 2. Clinimetric properties of clinical objective measurement methods for screening, diagnosis, and/or evaluation of lower limb lymphoedema: a systematic review with narrative synthesis of results. [PMID 39949107](https://pubmed.ncbi.nlm.nih.gov/39949107/).
+
+3. Jönsson C i wsp. Circumferential Measurements to Calculate Lower Limb Volume in Persons with Lymphedema: What Segment Length Is to Be Recommended? Lymphat Res Biol. 2023;21(3):275–282. [PMID 36449394](https://pubmed.ncbi.nlm.nih.gov/36449394/), doi:10.1089/lrb.2022.0032.
 
 Streszczenia EN odczytano 30.12.2026; odsyłacze bez reprodukcji procedur i rycin. Recenzja kliniczna otwarta.
