@@ -126,6 +126,21 @@ W prospektywnym badaniu [8] czerniaka potwierdzono histopatologicznie u 19 spoś
 
 19/72 ≈ 26,4% badanych osób znalazło się w opisywanej analizie potwierdzonych zmian. W modelu A ma dwa wyniki 2 i 6, B dwa wyniki 3 i 5 w umownych jednostkach. Obie średnie to 4, lecz różnice sparowane wynoszą −1 i +1 dla A minus B. Sporządź metrykę jednostek, doboru i ograniczeń. H5P pozostaje powiązany.
 
+## Pracownia porównania zgodności kategorii i precyzji oszacowania
+
+W jednoośrodkowym prospektywnym badaniu węgierskim [9] uczestniczyło 101 osób z histologicznie potwierdzonym pierwotnym czerniakiem. Autorzy porównali dwie metody obrazowania pod względem szacowania kategorii grubości. Dla obrazowania wielospektralnego raportowano współczynnik κ 0,440 (przedział 0,298–0,583), a dla ultrasonografii z prowadzeniem optycznym 0,858 (0,763–0,952). κ opisuje zgodność kategorii z uwzględnieniem zgodności oczekiwanej przypadkowo; nie jest bezpośrednio procentem zgodności, błędem pomiaru grubości ani miarą przeżycia. Badanie wybranej populacji nie ustanawia samodzielnego narzędzia przesiewowego.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OB37 | κ 0,858 przedstawiono jako 85,8% trafnych rozpoznań u wszystkich badanych przesiewowo. | Nie utożsamiać κ z procentem trafień ani przenosić populacji. |
+| OB38 | Zgodność kategorii nazwano identyczną grubością w jednostkach długości. | Wyniki ciągłe i kategorie to odrębne właściwości. |
+| OB39 | Przedział 0,763–0,952 nazwano zakresem grubości zmian. | To przedział oszacowania współczynnika. |
+| OB40 | Różnicę dwóch wartości κ nazwano redukcją śmiertelności. | Taki wynik nie wynika z porównania metod. |
+| OB41 | 101 pacjentów opisano jako 101 niezależnych par obrazów bez sprawdzenia. | Jednostki i sposób parowania wymagają ustalenia. |
+| OB42 | Wynik jednego ośrodka użyto jako rozstrzygnięcie dla każdej placówki. | Potrzebna odrębna walidacja i recenzja. |
+
+W fikcyjnej tablicy 20 par kategorii, 15 jest zgodnych. Zgodność surowa 75% nie wystarcza do wyznaczenia κ, jeśli nie znamy rozkładów kategorii obu ocen. Zapisz brakujące informacje i pozostaw wynik nieobliczony. Pracownia dotyczy matematyki danych i metadanych, nie oceny obrazu rzeczywistej zmiany ani decyzji klinicznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [From Ultrasound to Histopathology: Agreement Analysis and Depth Correction Model for Basal Cell Carcinoma Using a Portable 20 MHz High-Frequency Ultrasound Device](https://pubmed.ncbi.nlm.nih.gov/41975691/), PMID 41975691, EN, abstrakt odczytano 29.12.2026. Ćwiczenie autorskie; bez reprodukcji rycin.
@@ -143,3 +158,5 @@ W prospektywnym badaniu [8] czerniaka potwierdzono histopatologicznie u 19 spoś
 7. Oranges T, Janowska A, Scatena C, et al. Ultra-High Frequency Ultrasound in Melanoma Management: A New Combined Ultrasonographic-Histopathological Approach. J Ultrasound Med. 2023;42(1):99–108. [PMID 36117417](https://pubmed.ncbi.nlm.nih.gov/36117417/), doi:10.1002/jum.16096, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji obrazów i protokołu.
 
 8. [Evaluation of the clinical usefulness of high-frequency ultrasonography in pre-operative evaluation of cutaneous melanoma - a prospective study](https://pubmed.ncbi.nlm.nih.gov/32489356/), PMID 32489356, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji rycin i procedur; recenzja kliniczna otwarta.
+
+9. Optically Guided High-Frequency Ultrasound Shows Superior Efficacy for Preoperative Estimation of Breslow Thickness in Comparison with Multispectral Imaging: A Single-Center Prospective Validation Study. [PMID 38201584](https://pubmed.ncbi.nlm.nih.gov/38201584/), EN, Cancers (Basel), 2023. Abstrakt odczytano 30.12.2026; odsyłacz bez reprodukcji rycin i procedur.
