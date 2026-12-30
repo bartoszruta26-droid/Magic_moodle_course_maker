@@ -96,6 +96,21 @@ Bann i wsp. [6] przeprowadzili badanie walidacyjne danych elektronicznych z syst
 
 95 − 58 = 37 p.p. różnicy oszacowanej czułości identyfikacji. Nie jest to odsetek dodatkowo wyleczonych osób. W fikcyjnym formularzu zapisz osobno kod, źródło dokumentu, status weryfikacji i brak danych. Nie modyfikuj realnej dokumentacji. H5P pozostaje powiązany.
 
+## Pracownia porównania kryteriów wyszukiwania dokumentów
+
+De Sordi i wsp. [7] ocenili 416 kwalifikujących się rekordów niemieckiego szpitala akademickiego, dotyczących osób dorosłych. Porównali sposoby identyfikowania anafilaksji na podstawie kodów ICD-10-GM z weryfikacją historii choroby. Dla podstawowego zestawu reguł raportowali PPV 62,8%, czułość 66,2%, swoistość 91,5%; dla najbardziej restrykcyjnego odpowiednio 77,4%, 32,4% i 98,0%. Zaostrzenie warunków zmniejszyło liczbę wykrywanych potwierdzonych przypadków, mimo zwiększenia odsetka potwierdzeń wśród rekordów oznaczonych. Nie kopiujemy konkretnych reguł klasyfikacyjnych; to badanie baz danych, nie sposób rozpoznania stanu nagłego.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AW55 | Wyższe PPV uznano za wyższą czułość. | Miary mają odmienne mianowniki. |
+| AW56 | 98,0% swoistości nazwano gwarancją braku pominiętych zdarzeń. | Pominięcia wśród potwierdzonych opisuje czułość. |
+| AW57 | Dane niemieckie przypisano wszystkim systemom kodowania. | Zachowaj określenie ICD-10-GM, miejsce i okres. |
+| AW58 | Rekord nieuwzględniony przez regułę uznano za brak reakcji. | Zapisz status nieidentyfikowany, nie rozstrzygaj klinicznie. |
+| AW59 | Lepszą klasyfikację dokumentów nazwano lepszym leczeniem. | To inne zmienne. |
+| AW60 | Weryfikacja dokumentu ma opóźniać pomoc w realnym zagrożeniu. | Natychmiast wezwij 112/999; nie czekaj na kod. |
+
+Różnica PPV wynosi 14,6 p.p., a czułości −33,8 p.p. przy przejściu od zestawu podstawowego do restrykcyjnego. W fikcyjnym rejestrze zaznacz wersję kryteriów, źródło potwierdzenia oraz status brakujących danych; nie modyfikuj realnych rekordów. Oceniający sprawdza poprawność mianowników, nie rozpoznanie choroby. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [Emergency Management of Anaphylaxis Due to an Unknown Trigger: An 8-Year Follow-Up Study in Canada](https://pubmed.ncbi.nlm.nih.gov/30476682/), PMID 30476682, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez odtwarzania procedur; recenzja i Moodle otwarte.
@@ -109,3 +124,5 @@ Bann i wsp. [6] przeprowadzili badanie walidacyjne danych elektronicznych z syst
 5. [Discrepancies and Quality of Medication Allergy Documentation Between Primary Care and Hospital Information Systems: A Retrospective Cohort Study](https://pubmed.ncbi.nlm.nih.gov/42653755/), PMID 42653755, EN, abstrakt odczytano 29.12.2026. Odsyłacz do analizy dokumentacji, nie instrukcja kliniczna.
 
 6. Bann MA, Carrell DS, Gruber S, et al. Identification and Validation of Anaphylaxis Using Electronic Health Data in a Population-based Setting. Epidemiology. 2021;32(3):439–443. [PMID 33591057](https://pubmed.ncbi.nlm.nih.gov/33591057/), doi:10.1097/EDE.0000000000001330, EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy metodologicznej, nie instrukcja kliniczna.
+
+7. de Sordi D i wsp. Validity of hospital ICD-10-GM codes to identify anaphylaxis. Pharmacoepidemiol Drug Saf. 2021;30(12):1643–1652. [PMID 34418227](https://pubmed.ncbi.nlm.nih.gov/34418227/), doi:10.1002/pds.5348, EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy metodologicznej.
