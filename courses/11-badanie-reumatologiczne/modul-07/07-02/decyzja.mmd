@@ -1,0 +1,12 @@
+flowchart TD
+ A["Ustal początek i stronę objawów"] --> B{"Nagła utrata widzenia, także przemijająca?"}
+ B -->|Tak| C["Natychmiastowa pomoc w trybie nagłym"]
+ B -->|Nie| D{"Nowy ból głowy po 50. roku życia z bólem żuchwy przy żuciu?"}
+ D -->|Tak| E["Pilna ocena lekarska dziś pod kątem zapalenia tętnic"]
+ E -->|Objawy wzrokowe| C
+ D -->|Nie| F{"Bolesne czerwone oko lub światłowstręt?"}
+ F -->|Tak| G["Skieruj od razu do okulisty na dziś"]
+ F -->|Nie| H["Oceń każde oko i pozostałe objawy alarmowe"]
+ H --> I{"Nagłe pogorszenie lub objawy neurologiczne?"}
+ I -->|Tak| C
+ I -->|Nie| J["Uzgodnij dalszą ocenę i zasady powrotu"]
