@@ -120,6 +120,21 @@ Oficjalny komunikat dotyczący Jubileuszu Kościołów Wschodnich w maju 2025 r.
 
 **Warsztat:** przygotuj cztery fikcyjne metryki opisów wydarzeń. Oznacz nazwę Kościoła, tradycję, rodzaj dokumentu, datę i zakres wniosku. Nie wyprowadzaj z programu indywidualnych uprawnień kanonicznych. H5P pozostaje powiązany.
 
+## Pracownia zachowania dziedzictwa i przygotowania do posługi
+
+Kanony 39–41 CCEO [11] odnoszą się do zachowania i rozwijania obrządków Kościołów wschodnich. Kanon 39 przedstawia je jako dziedzictwo całego Kościoła Chrystusowego. Kanon 41 zwraca uwagę na przygotowanie wiernych, którzy ze względu na swoją funkcję utrzymują częste relacje z wiernymi innego Kościoła sui iuris, odpowiednio do pełnionej posługi. Poznawanie tradycji aleksandryjskiej i antiocheńskiej nie sprowadza się więc do rozpoznawania wyglądu szat czy języka. Obejmuje szacunek dla dziedzictwa, właściwego zakresu odpowiedzialności oraz odrębności tradycji. Nie wyprowadzamy z tych kanonów uprawnień do samodzielnych zmian liturgicznych ani decyzji o przynależności kanonicznej.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| TA1 | Wszystkie obrządki wschodnie nazwano jedną tradycją. | Rozróżnij dziedzictwo i konkretne wspólnoty. |
+| TA2 | Udział w katechezie nazwano uprawnieniem do sprawowania liturgii. | Oddziel wiedzę od kompetencji. |
+| TA3 | Język celebracji uznano za dowód przynależności kanonicznej. | Nie orzekaj bez odpowiednich danych. |
+| TA4 | Zachowanie tradycji nazwano odrzuceniem jedności. | Rozróżnij wspólne dziedzictwo i różnorodność. |
+| TA5 | Opis zwyczaju przedstawiono jako powszechnie obowiązujący kanon. | Sprawdź rodzaj źródła i zakres. |
+| TA6 | Uczestnika oceniono za przynależność do wspólnoty. | Oceniaj jedynie wiedzę i rzetelność źródłową. |
+
+**Warsztat:** przygotuj neutralne objaśnienie dla fikcyjnej grupy, wskazując źródło kanoniczne, historyczne znaczenie tradycji oraz pytanie wymagające konsultacji specjalisty. Nie wykonuj obrzędów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja generalna, 16 grudnia 2026](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), PL.
@@ -136,5 +151,7 @@ Oficjalny komunikat dotyczący Jubileuszu Kościołów Wschodnich w maju 2025 r.
 9. Jan Paweł II. [Orientale Lumen](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19950502_orientale-lumen.html), EN, 1995; odczyt 30.12.2026.
 
 10. Dykasteria ds. Ewangelizacji. [Jubileusz Kościołów Wschodnich, komunikat z 12 maja 2025](https://press.vatican.va/content/salastampa/en/info/2025/05/12/250512a.html), EN, odczyt 30.12.2026. Parafraza autorska; recenzja specjalisty od liturgii wschodnich i prawa kanonicznego otwarta.
+
+11. Jan Paweł II. [Codex Canonum Ecclesiarum Orientalium, kan. 39–41](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, 1990; odczyt 30.12.2026. Parafraza autorska; przed zastosowaniem sprawdzić aktualne prawo i kompetencje.
 
 Odczyt wszystkich 30.12.2026. Odsyłacze bez reprodukcji dokumentów. Tekst i zadania autorskie; porównanie z oryginalnym programem, recenzja i Moodle otwarte.
