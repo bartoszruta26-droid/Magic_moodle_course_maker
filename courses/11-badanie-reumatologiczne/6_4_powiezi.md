@@ -121,6 +121,22 @@ Pirri i wsp. [7] porównali oceny grubości powięzi powierzchownej i głębokie
 Rozpiętość dwóch raportowanych przedziałów wynosi 0,17 i 0,09. Nie są to wielkości błędu w milimetrach ani samodzielny test różnicy ICC. W metryce fikcyjnej tabeli zapisz model współczynnika, ocenianą cechę i jednostkę wyniku. Nie wykonujemy obrazowania ani zabiegów. H5P pozostaje powiązany.
 
 
+## 12. Pracownia H. Niejednolita powtarzalność między oceniającymi
+
+Štěpánková i wsp. [8] badali parametry powięzi głębokiej u 20 zdrowych osób, z udziałem trzech oceniających. Projekt obejmował dwie fazy rozdzielone konsultacją dotyczącą sposobu oceny. W pierwszej fazie uzyskano ICC(3,1) = 0,454 dla grubości powięzi głębokiej oraz 0,265 dla luźnej tkanki łącznej. Te wyniki wskazywały na trudności w uzyskaniu jednolitych ocen w konkretnym projekcie. Nie przeczą automatycznie wynikom innych badań na innych warstwach, w odmiennych obszarach i z innymi modelami ICC. Bez porównania metod oraz populacji nie wolno zestawiać samych liczb jako rankingu dokładności.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PW31 | 20 zdrowych osób nazwano grupą reumatologiczną. | Zachowaj rzeczywistą populację. |
+| PW32 | ICC(3,1) i ICC(2,2) uznano za identyczny model. | Sprawdź sposób oszacowania. |
+| PW33 | Dwa wyniki przypisano jednej warstwie. | Rozdziel podane struktury. |
+| PW34 | Z konsultacji zespołu wyprowadzono automatyczną walidację kliniczną. | Rozróżnij uzgodnienie i rezultat badania. |
+| PW35 | Niską zgodność nazwano dowodem braku określonej tkanki. | Nie wnioskuj o anatomii z samej miary rzetelności. |
+| PW36 | Wynik uznano za upoważnienie do zmiany terapii. | Decyzje należą do właściwego zespołu. |
+
+W abstrakcyjnym modelu różnica współczynników wynosi 0,189. Nie jest to różnica grubości ani samodzielny test statystyczny. Przygotuj dwie metryki uwzględniające model, grupę, strukturę i fazę. Nie wykonujemy pomiarów ani procedur. H5P pozostaje powiązany.
+
+
 ## Źródła
 
 1. Adstrum S i wsp. Defining the fascial system. J Bodyw Mov Ther. 2017;21(1):173–177. [PMID 28167173](https://pubmed.ncbi.nlm.nih.gov/28167173/), doi:10.1016/j.jbmt.2016.11.003.
@@ -134,5 +150,7 @@ Rozpiętość dwóch raportowanych przedziałów wynosi 0,17 i 0,09. Nie są to 
 6. Pirri C, Petrelli L, Guidolin D i wsp. Myofascial junction: emerging insights into the connection between deep/muscular fascia and muscle. Clin Anat. 2024;37(5):534–545. [PMID 38476005](https://pubmed.ncbi.nlm.nih.gov/38476005/), doi:10.1002/ca.24148. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 7. Pirri C, Pirri N, Porzionato A, Boscolo-Berto R, De Caro R, Stecco C. Inter- and intra-rater reliability of ultrasound measurements of superficial and deep fasciae thickness in upper limb. Diagnostics (Basel). 2022;12(9):2195. [PMID 36140596](https://pubmed.ncbi.nlm.nih.gov/36140596/), doi:10.3390/diagnostics12092195. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
+
+8. Štěpánková T, Quittková A, Čech Z, Machač S. Sonographic measurement of deep fascia parameters — interrater reliability. Surg Radiol Anat. 2024;46(9):1481–1489. [PMID 39014213](https://pubmed.ncbi.nlm.nih.gov/39014213/), doi:10.1007/s00276-024-03423-9. EN; odsyłacz do abstraktu, odczyt 30.12.2026.
 
 Abstrakty EN odczytano 30.12.2026; odsyłacze bez reprodukcji rycin. Recenzja anatomiczna i kliniczna otwarta.
