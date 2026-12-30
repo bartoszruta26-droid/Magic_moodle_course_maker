@@ -170,6 +170,26 @@ Każdy uczestnik wskazuje jedną informację potwierdzoną przez metrykę źród
 [13]: https://www.esa.int/media/about-us/directorates/science/planck/the-cosmic-microwave-background-temperature-and-polarisation-en-229136
 [14]: https://science.nasa.gov/photojournal/polarization-of-the-cosmic-microwave-background/
 
+### Pracownia porównawcza: animowana wizualizacja misji a wywiad archiwalny
+
+[NASA Scientific Visualization Studio, WMAP Hard at Work][15] jest materiałem o misji satelitarnej, a nie nagraniem z epoki Lemaître'a. Opis wydawcy wskazuje na animację obracającego się obserwatorium, po której prezentowane są zebrane dane. Uzupełnij ją opisem [WMAP Overview][16]. Oba źródła udostępniono w języku angielskim. Porównanie pozwala rozdzielić animowaną reprezentację pracy urządzenia od wizualizacji danych i od wnioskowania za pomocą modelu kosmologicznego.
+
+W parach przygotujcie dwie karty metryczki: dla wywiadu i dla animacji. Dla każdej wskażcie autora lub instytucję, rodzaj przekazu, opisywane zjawisko oraz możliwy błąd interpretacyjny. Jeżeli nie można odtworzyć materiału, wystarczy opis wydawcy. Nie trzeba rozpoznawać ruchu ani kolorów. Kolejna osoba ocenia, czy z metryczki można odtworzyć drogę od źródła do wniosku.
+
+| Karta | Sytuacja | Rozwiązanie |
+|---|---|---|
+| M01 | Animowany satelita został uznany za zdjęcie jego rzeczywistego lotu. | Rozpoznać rekonstrukcję wizualną. |
+| M02 | Dane z WMAP przypisano bezpośrednio wypowiedzi z 1964 r. | Oddzielić datę wywiadu od późniejszych pomiarów. |
+| M03 | Z samej animacji wyprowadzono wiek Wszechświata. | Wskazać potrzebę danych i modelu, a nie samych klatek filmu. |
+| M04 | Różnice temperatury utożsamiono z kolorem widzialnego światła. | Zastosować legendę i opis wielkości mierzonej. |
+| M05 | Wynik fizyczny uznano za rozstrzygnięcie pytania o ostateczny sens istnienia. | Rozdzielić zakres wniosku empirycznego i filozoficznego. |
+| M06 | Uczestnik bez dostępu do odtwarzacza nie może wykonać zadania. | Zapewnić równoważną kartę opartą na opisie. |
+
+W podsumowaniu oddaj dwuzdaniowy wniosek: co potwierdza opis misji, a czego jeszcze nie uzasadnia. Odsyłacze pozostają u wydawcy; nie przenosimy nagrania ani grafiki, nie zmieniamy oceny końcowej. Nie potwierdzono odtwarzania w Moodle.
+
+[15]: https://science.nasa.gov/svs/wmap-hard-at-work/
+[16]: https://science.nasa.gov/mission/wmap/wmap-overview/
+
 ## 4. Zadanie końcowe
 
 Napisz 250–400 słów w trzech częściach: (1) co historyczny wywiad pozwala ustalić, (2) czego sam w sobie nie dowodzi, (3) jak można prowadzić rozmowę naukowca z filozofem lub teologiem bez przypisywania któremukolwiek poglądów, których nie wyraził. 
