@@ -126,6 +126,25 @@ W przeglądzie narracyjnym [7] rozróżniono objętość zewnętrzną kończyny,
 
 **Warsztat:** opracuj metrykę fikcyjnych danych: nazwa wielkości, obszar odniesienia, jednostka, data i informacja o błędzie. Nie zamieniaj indeksu na objętość, nie wyznaczaj progów rozpoznania. H5P pozostaje powiązany.
 
+## 11. Stacja H. Infografika: trzy różne zakresy
+
+![Trzy karty fikcyjnych danych: całość 2,4 l, segment 0,7 l i indeks 5](porownywalnosc_zakresow.svg)
+
+*Rycina autorska, wartości całkowicie syntetyczne. Inspiracja pojęć: przegląd [7], bez reprodukcji rycin publikacji.*
+
+Alternatywa tekstowa: A określa objętość zewnętrzną całego fikcyjnego obszaru, B objętość jego segmentu, C wartość indeksową bez jednostki objętości. Układ kart nie stanowi osi czasu. Wartości A i B można wyrazić w ml, lecz nie wolno obliczać między nimi zmiany w czasie. C nie jest objętością.
+
+| Karta | Pytanie | Odpowiedź wzorcowa |
+|---|---|---|
+| BO37 | Ile ml oznacza 2,4 l? | 2400 ml. |
+| BO38 | Ile ml oznacza 0,7 l? | 700 ml. |
+| BO39 | Czy A i B wykazują zmniejszenie obrzęku? | Nie, opisują inne granice obszaru. |
+| BO40 | Czy indeks 5 można zapisać jako 5 ml? | Nie, bezpodstawna zmiana jednostki. |
+| BO41 | Czy rysunek przedstawia kliniczny pomiar anatomii? | Nie, jest schematem pojęciowym. |
+| BO42 | Czy z A można wnioskować o objętości limfy? | Nie, to inna właściwość. |
+
+Opracuj nowy opis z jawnie rozdzielonymi nazwami i jednostkami. Nie wykonujemy pomiarów, nie interpretujemy realnych wartości ani nie dobieramy terapii. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Heroes AK i wsp. Reliability, concurrent validity, and clinical feasibility of measurement methods determining volume in patients with lower limb lymphedema and healthy controls. Disabil Rehabil. 2025. [PMID 38975645](https://pubmed.ncbi.nlm.nih.gov/38975645/), doi:10.1080/09638288.2024.2374482.
