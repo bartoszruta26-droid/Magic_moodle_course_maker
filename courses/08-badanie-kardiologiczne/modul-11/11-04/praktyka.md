@@ -83,6 +83,21 @@ W australijskim badaniu RSVP [3] losowo przydzielono 430 osób, 216 do grupy dod
 
 Przygotuj trzy fikcyjne metryki: sposób zaoferowania informacji, dostępność odpowiedzi i potwierdzony status kontaktu. Odnotuj daty, ale nie odtwarzaj zaproszeń z badania, nie wysyłaj ich pacjentom ani nie sugeruj programu wysiłku. Oceniamy wyłącznie czytelność zapisów i uczciwość interpretacji wyników, nie motywację osoby.
 
+## 8. Stacja F. Synteza badań bez uśredniania niejednorodnych wyników
+
+Vanzella i wsp. [4] w przeglądzie systematycznym wybrali 13 badań z 7601 rekordów, w tym sześć badań randomizowanych. W dwóch oceniano działania edukacyjne skierowane do profesjonalistów, w jedenastu do pacjentów (2678 uczestników). Autorzy zastosowali syntezę bez metaanalizy; jedenaście z 12 prac raportujących wskazany wynik opisywało większą skłonność do zapisania się lub uczestnictwa w rehabilitacji. Nie można zatem wnioskować, że 11/12 uczestników podjęło rehabilitację, ani traktować tego udziału jako pojedynczej miary efektu. Różne formy wsparcia i definicje uczestnictwa wymagają odrębnego rozważenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WS19 | 7601 rekordów nazwano 7601 badaniami włączonymi. | Rozdziel wyszukiwanie i ostateczne włączenie. |
+| WS20 | Sześć badań randomizowanych nazwano całą próbą. | W przeglądzie uwzględniono także inne projekty. |
+| WS21 | 11/12 prac opisano jako 91,7% pacjentów. | Jednostką jest publikacja, nie osoba. |
+| WS22 | Syntezie przypisano jeden wspólny iloraz ryzyka. | Nie wykonano tu metaanalizy. |
+| WS23 | Wspólny cel edukacji uznano za identyczność wszystkich interwencji. | Sprawdź adresata, sposób dostarczenia i definicję wyniku. |
+| WS24 | Rekomendację badawczą zamieniono w obowiązek uczestnictwa konkretnej osoby. | Respektuj dobrowolność i kompetencje zespołu. |
+
+W fikcyjnym rejestrze trzech publikacji odnotuj rodzaj adresata edukacji, jednostkę obserwacji, okres i definicję uczestnictwa. Oddziel wnioski o możliwości zapisu od ukończenia programu i skutków zdrowotnych. Nie udzielamy instrukcji wysiłkowych, nie rekrutujemy osób. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. [The evaluation of a brief motivational intervention to promote intention to participate in cardiac rehabilitation: A randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/30017536/), PMID 30017536, EN, abstrakt odczytano 29.12.2026. Odsyłacz bez reprodukcji scenariuszy badania; ćwiczenia i grafika autorskie. Recenzja i Moodle otwarte.
@@ -90,3 +105,5 @@ Przygotuj trzy fikcyjne metryki: sposób zaoferowania informacji, dostępność 
 2. Mosleh SM, Bond CM, Lee AJ, Kiger A, Campbell NC. Effectiveness of theory-based invitations to improve attendance at cardiac rehabilitation: a randomized controlled trial. Eur J Cardiovasc Nurs. 2014;13(3):201–210. [PMID 23733348](https://pubmed.ncbi.nlm.nih.gov/23733348/), doi:10.1177/1474515113491348, EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji zaproszeń i ulotek.
 
 3. Britton B i wsp. Rehabilitation Support via Postcard (RSVP): A Randomised Controlled Trial of a Postcard to Promote Uptake of Cardiac Rehabilitation. Heart Lung Circ. 2023;32(8):1010–1016. [PMID 37302865](https://pubmed.ncbi.nlm.nih.gov/37302865/), doi:10.1016/j.hlc.2023.05.008. EN, abstrakt odczytano 30.12.2026. Odsyłacz bez reprodukcji pocztówki.
+
+4. Vanzella LM i wsp. A Systematic Review of Interventions With an Educational Component Aimed at Increasing Enrollment and Participation in Cardiac Rehabilitation. J Cardiopulm Rehabil Prev. 2024. [PMID 37820282](https://pubmed.ncbi.nlm.nih.gov/37820282/), doi:10.1097/HCR.0000000000000820, EN, abstrakt odczytano 30.12.2026. Odsyłacz do analizy metodologicznej.
