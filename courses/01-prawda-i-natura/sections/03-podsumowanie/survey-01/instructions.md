@@ -192,6 +192,23 @@ Na papierowej karcie V1 znajduje się pytanie o czytelność wykładu. Karta V2 
 
 W 30 fikcyjnych rekordach pytanie pokazano 18 osobom, odpowiedziało 15, z czego 9 wybrało „tak”. Udział odpowiedzi „tak” wśród ważnych odpowiedzi wynosi 9/15 = 60%, a kompletność wśród osób, którym pokazano pytanie, 15/18 ≈ 83,3%. Pozostałych 12 rekordów nie oznacza odpowiedzi przeczących. To modelowy audyt, nie wynik rzeczywistej ankiety. W autoryzowanym pilotażu należy sprawdzić warunki, role i zachowanie historii na fikcyjnych danych. Nie dokonujemy zmian konfiguracji, ocen ani progów.
 
+## Warsztat F. Grupowanie pól a jednoznaczność odpowiedzi
+
+[W3C WAI – Grouping Controls][15] omawia ułatwienie rozumienia formularzy poprzez logiczne grupowanie powiązanych pól, zarówno wizualnie, jak i semantycznie. W HTML służą temu między innymi `fieldset` i `legend`. To wskazówki dla projektowania formularzy, nie potwierdzenie zgodności konkretnego motywu Moodle. Rozważmy dwie karty makiety: w pierwszej identyczne odpowiedzi odnoszą się do dwóch różnych pytań, ale brak nagłówków grup; w drugiej każda grupa ma krótkie jednoznaczne pytanie i czytelne etykiety. Uczestnik powinien móc zidentyfikować znaczenie odpowiedzi bez odgadywania położenia na ekranie.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AN25 | Dwa zestawy „tak/nie” nie mają osobnych opisów. | Jednoznacznie opisać każdą grupę. |
+| AN26 | Przynależność do grupy zależy wyłącznie od koloru. | Zapewnić również znaczenie tekstowe i semantyczne. |
+| AN27 | Sama etykieta „opcja 1” nie informuje o treści. | Nadać zrozumiałą nazwę odpowiedzi. |
+| AN28 | Rozbudowana legenda przesłania sens pytania. | Skrócić ją bez zmiany znaczenia. |
+| AN29 | Makietę uznano za przetestowaną przez czytnik ekranu. | Potrzebny oddzielny test w zatwierdzonej instalacji. |
+| AN30 | Brak odpowiedzi wskutek bariery zapisano jako niezgodę. | Rozróżnić brak odpowiedzi od treści opinii. |
+
+W fikcyjnym teście papierowym dziewięć z 12 grup ma jednoznaczne nagłówki, osiem zrozumiałe etykiety, siedem oba elementy. Wspólny wynik: 7/12 ≈ 58,3%; dwie grupy mają tylko nagłówek, jedna tylko etykiety, dwie żadnego. To miara projektu makiety. W przyszłym pilotażu należy sprawdzić klawiaturę, kolejność fokusu i odczyt grup, bez modyfikowania działającej ankiety. Nie dodajemy punktów do oceny uczestnika.
+
+[15]: https://www.w3.org/WAI/tutorials/forms/grouping/
+
 ## Źródła techniczne
 
 1. MoodleDocs. Survey activity (Moodle 4.3) [Internet]. [cyt. 24.12.2026]. https://docs.moodle.org/403/en/Survey_activity
