@@ -89,6 +89,21 @@ Huang i wsp. [5] zaproponowali w 2020 r. ustrukturyzowany szablon CMR dostosowan
 
 **Ćwiczenie:** w dwunastu modelowych raportach dziesięć zawiera opis metody, osiem podsumowanie, siedem oba. Oba: 58,3%; tylko metoda: trzy; tylko podsumowanie: jeden; żadne: jeden. Wskaźnik nie wskazuje liczby prawidłowych rozpoznań. Przygotuj krótką notę o brakach i zakresie wniosków, bez podejmowania decyzji medycznej. H5P pozostaje powiązany.
 
+## 8. Stacja F — powtarzalność globalna i regionalna
+
+Böttcher i wsp. [6] ocenili powtarzalność mapowania T1 i T2 w badaniu 50 zdrowych ochotników, u których uzyskano po dwa badania CMR. Analizowano zarówno wartości ogólne, jak i regionalne. Współczynniki ICC dla miar globalnych wynosiły 0,88 i 0,91, a dla niektórych obszarów były odmienne. Autorzy wykazali, że powtarzalność zależała od rozpatrywanej lokalizacji i właściwości pomiarowej. Nie można zatem wnioskować o każdym segmencie na podstawie rzetelności miary globalnej. Współczynnik ICC nie oznacza również błędu bezwzględnego ani odsetka prawidłowych rozpoznań. Badanie zdrowych ochotników nie zastępuje walidacji w określonych grupach klinicznych.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| MR25 | Dwa badania każdej osoby nazwano dwiema niezależnymi grupami. | Zachowaj pary i identyfikatory. |
+| MR26 | Miary T1 i T2 opisano jako jedną właściwość. | Rozdziel nazwy. |
+| MR27 | Współczynnik 0,91 nazwano 91% trafnych diagnoz. | To miara rzetelności. |
+| MR28 | Powtarzalność globalną przypisano każdemu segmentowi. | Zachowaj zakres przestrzenny. |
+| MR29 | Wyniki zdrowych uczestników zastosowano bezpośrednio u wszystkich chorych. | Oznacz granicę populacji. |
+| MR30 | W realnym zagrożeniu oczekuje się na obliczenie. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w fikcyjnych czterech regionach wartości to 2, 4, 6 i 8; średnia wynosi 5. Z samej średniej nie można odtworzyć pojedynczego regionu. Przygotuj opis metody, obszaru, czasu i statusu wyniku, bez analizowania klinicznych obrazów ani wyznaczania progów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Schulz-Menger J i wsp. Standardized image interpretation and post-processing in cardiovascular magnetic resonance — 2020 update. J Cardiovasc Magn Reson. 2020;22:19. [PMID 32160925](https://pubmed.ncbi.nlm.nih.gov/32160925/), DOI 10.1186/s12968-020-00610-6.
@@ -101,3 +116,5 @@ Huang i wsp. [5] zaproponowali w 2020 r. ustrukturyzowany szablon CMR dostosowan
 EN, abstrakty odczytano 30.12.2026. Parafrazy, diagram, animacja i scenariusze autorskie; recenzja kliniczna otwarta.
 
 5. Huang Y, Zhou H, Feng Y i wsp. Structured reporting of cardiovascular magnetic resonance based on expert consensuses and guidelines. Aging Med (Milton). 2020;3(1):40–47. [PMID 32232191](https://pubmed.ncbi.nlm.nih.gov/32232191/), DOI 10.1002/agm2.12100. EN/Chiny, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+6. Böttcher B, Lorbeer R, Stöcklein S i wsp. Global and Regional Test-Retest Reproducibility of Native T1 and T2 Mapping in Cardiac Magnetic Resonance Imaging. J Magn Reson Imaging. 2021;54(6):1763–1772. [PMID 34075646](https://pubmed.ncbi.nlm.nih.gov/34075646/), DOI 10.1002/jmri.27755. EN/Niemcy, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
