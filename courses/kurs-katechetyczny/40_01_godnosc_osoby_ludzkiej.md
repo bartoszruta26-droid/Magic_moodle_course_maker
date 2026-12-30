@@ -141,6 +141,21 @@ W deklaracji *Dignitas infinita* nr 25–26 [6] katolicką refleksję o godnośc
 
 W modelowych 20 kartach 15 wskazuje dobrowolne przyjęcie określonej roli, 14 określa jej zakres, 11 oba. Oba: 55%; tylko przyjęcie roli: cztery; tylko zakres: trzy; żadne: dwie. Oceniana jest kompletność dokumentacji, nie wartość moralna osoby. Wybierz dwie karty i przedstaw neutralną korektę, która nie rozszerza zobowiązania ponad treść deklaracji. Uzasadnij ją w odniesieniu do nr 25–26, pozostawiając wolność odpowiedzi. H5P pozostaje powiązany.
 
+### Stacja I. Godność, zobowiązania i odpowiedzialność za stworzenie
+
+W *Dignitas infinita* 27–28 [7] Dykasteria Nauki Wiary wskazuje na gotowość człowieka do podejmowania odpowiedzialności wobec innych oraz na własną wartość stworzeń powierzonych jego trosce. Godność człowieka nie oznacza prawa do nieograniczonego korzystania z zasobów świata. W ujęciu dokumentu troska o środowisko jest powiązana z odpowiedzialnością za ludzi i warunki ich życia. Nie wyprowadzamy z tego tekstu szczegółowych norm technicznych, prawnych ani pomiarów wpływu konkretnego przedsięwzięcia; wymagają one odrębnych źródeł.
+
+| Karta | Fikcyjna sytuacja | Kierunek rozwiązania |
+|---|---|---|
+| G37 | Wspólnota wyrzuca przydatne materiały, ponieważ są już niemodne. | Rozważyć odpowiedzialne wykorzystanie, bezpieczeństwo i potrzeby innych. |
+| G38 | Ochrona przyrody ma usprawiedliwiać pogardę dla osób ubogich. | Nie przeciwstawiać godności ludzi trosce o środowisko. |
+| G39 | Organizator przydziela każdemu taką samą pracę fizyczną. | Uwzględnić zróżnicowane możliwości i dobrowolny udział. |
+| G40 | Pobożność przedstawiono jako wystarczający pomiar wpływu na środowisko. | Oddziel motywację moralną od danych środowiskowych. |
+| G41 | Korzystną zmianę organizacyjną przypisano każdej osobie bez sprawdzenia. | Ustalić rzeczywisty zakres odpowiedzialności. |
+| G42 | Nieuczestniczenie w akcji nazwano utratą godności. | Godność osoby nie zależy od wyniku zadania. |
+
+Przygotuj fikcyjny plan wykorzystania wspólnych materiałów dydaktycznych z określeniem potrzeb, dostępności, właściwej odpowiedzialności oraz sposobu sprawdzenia efektu. Zaproponuj alternatywną rolę osobie, która nie może wykonać pracy fizycznej. Nie zmuszaj do udziału, nie przypisuj intencji i nie oceniaj sumienia. Wnioski organizacyjne należy odróżniać od treści doktrynalnej i poddać recenzji. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego [1700](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one.html) i [1701–1715](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_1.html), EN, odsyłacze do nauczania.
@@ -154,4 +169,6 @@ W modelowych 20 kartach 15 wskazuje dobrowolne przyjęcie określonej roli, 14 o
 
 6. Dykasteria Nauki Wiary. [Dignitas infinita, 25–26](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 29.12.2026. Parafraza, autorskie ćwiczenia i karty.
 
-Odczyt 29.12.2026. Nie reprodukowano dokumentów. Recenzja i Moodle pozostają otwarte.
+7. Dykasteria Nauki Wiary. [Dignitas infinita, 27–28](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2024, odczyt 30.12.2026. Parafraza i autorskie przykłady.
+
+Odczyt 29 i 30.12.2026. Nie reprodukowano dokumentów. Recenzja i Moodle pozostają otwarte.
