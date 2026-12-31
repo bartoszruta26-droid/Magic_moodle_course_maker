@@ -104,6 +104,21 @@ W [OpenStax, Introductory Statistics 2e, §1.2](https://openstax.org/books/intro
 
 **Warsztat:** wybierz dwie karty. Zapisz tezę, przesłanki, brakujące uzasadnienie i możliwy kontrprzykład. Oceniaj tekst fikcyjny, nie przekonania uczestnika. H5P pozostaje powiązany; logiki lekcji i punktacji nie zmieniono. Źródło odczytano 31.12.2026.
 
+## Dodatkowy wybór G: prawdomówność a prawo do informacji
+
+[KKK 2488–2489](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html) ujmuje przekazywanie prawdy w związku z odpowiedzialnością za dobro innych, bezpieczeństwo i prywatność. W tym ćwiczeniu rozróżniamy trzy pytania: czy zdanie jest prawdziwe, czy mamy wystarczające podstawy, by je wypowiedzieć, oraz czy określony odbiorca powinien otrzymać daną informację. Dyskrecja nie oznacza zmyślania faktów ani ukrywania zagrożenia przed właściwą pomocą. W razie wątpliwości o zakresie ujawnienia potrzebne jest odpowiedzialne ustalenie kontekstu, bez automatycznego rozstrzygania realnych obowiązków prawnych.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| A37 | Pytanie dotyczy prywatnego adresu innej osoby. | Nie ujawniaj bez właściwej podstawy. |
+| A38 | Nie można przekazać poufnej informacji, więc wymyślono inną. | Odpowiedz zgodnie z prawdą o granicy dostępu. |
+| A39 | Prośbę o ogólny wynik zestawiono z indywidualnymi danymi. | Dobierz zakres informacji do celu. |
+| A40 | Niejasne uprawnienie uznano za potwierdzone. | Zachowaj niewiadomą i wyjaśnij zakres. |
+| A41 | Prawdziwy fakt oderwano od kontekstu. | Uzupełnij znaczenie, bez zbędnych danych. |
+| A42 | Pomyłkę poprawiono, zachowując ślad wcześniejszej wersji. | Rozpoznaj odpowiedzialną korektę. |
+
+**Warsztat:** opracuj dwie neutralne odpowiedzi do fikcyjnej prośby o informację: jedną przekazującą dane ogólne, drugą wyjaśniającą ograniczenie ujawnienia. Podaj powód bez powtarzania treści poufnej. Nie zbieramy rzeczywistych danych uczestników. Źródło odczytano 31.12.2026. H5P pozostaje powiązany, bez zmiany przejść lekcji i punktacji.
+
 Poprawna odpowiedź jest początkiem uzasadnienia, nie końcem refleksji. Przejdź do podsumowania przyciskiem przygotowanym w lekcji. Na podstawie plików źródłowych nie można jeszcze potwierdzić, że przycisk działa po imporcie.
 
 Dodatkowe źródło: [Tomasz z Akwinu, Summa theologiae, I, q. 16, a. 1](https://www.newadvent.org/summa/1016.htm), EN, odczyt 28.12.2026.
