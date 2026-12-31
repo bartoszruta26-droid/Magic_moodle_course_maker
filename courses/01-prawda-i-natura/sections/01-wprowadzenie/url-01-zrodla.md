@@ -101,3 +101,18 @@ Powiązane materiały: [Czym jest prawda?](page-01-czym-jest-prawda.md), [Prawo 
 | Nie sprawdzono praw do reprodukcji ilustracji. | Użyj zweryfikowanego odsyłacza lub własnej ilustracji. |
 
 **Warsztat:** opracuj cztery pola podpisu fikcyjnej ilustracji: twórca lub status autorstwa, typ obrazu, jego przedmiot i granica interpretacji. Następnie zapisz odrębne zdanie odwołujące się do KKK 2500–2503. Nie kopiuj rzeczywistych dzieł ani nie oceniaj osobistej wiary uczestników. Pracownia nie rozstrzyga o dopuszczeniu dzieła do liturgii. Źródło EN, odczyt 31.12.2026; parafraza autorska. H5P i konfiguracja oceniania bez zmian.
+
+## 9. Pracownia porównawcza: forma literacka a sens wypowiedzi
+
+W [Dei verbum 12](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) Sobór Watykański II wskazuje na konieczność uwzględnienia historycznego i kulturowego kontekstu tekstów biblijnych, ich form literackich oraz właściwej perspektywy teologicznej. W katolickim odczytaniu Pisma znaczenie ma również jedność całego Pisma, Tradycja i analogia wiary. Nie wolno upraszczać tych zasad do przekonania, że każda osobista interpretacja jest równie uzasadniona. Zarazem argument teologiczny, ustalenie filologiczne i hipotezę dotyczącą wydarzenia historycznego trzeba przedstawiać z uwzględnieniem ich odmiennych podstaw.
+
+| Fikcyjna sytuacja | Rozwiązanie do dyskusji |
+|---|---|
+| Metaforę z ćwiczenia potraktowano jako definicję techniczną. | Ustal formę wypowiedzi. |
+| Wybrano jedno zdanie bez otaczającego je wywodu. | Przywróć kontekst. |
+| Własny wniosek przypisano autorowi. | Oddziel odczytany tekst i interpretację. |
+| Dwa tłumaczenia uznano za dwa niezależne świadectwa historyczne. | Rozpoznaj wspólne źródło. |
+| Rozbieżność językową nazwano sprzecznością doktrynalną. | Sprawdź treść, zakres i kompetentne objaśnienia. |
+| Technikę odczytu zastosowano w celu osądzenia osoby. | Oceniaj argumentację, nie osobistą wiarę. |
+
+**Warsztat:** opracuj cztery pola metryki fragmentu: rodzaj wypowiedzi, miejsce w dokumencie, sens uzasadniony kontekstem i zakres własnego wniosku. Zastosuj schemat do krótkiego fikcyjnego tekstu opisowego oraz metafory stworzonej przez prowadzącego. Nie cytuj niezweryfikowanego tłumaczenia. Praca nie zastępuje egzegezy ani recenzji teologicznej. Źródło EN, odczyt 31.12.2026; parafraza autorska; H5P i konfiguracja oceniania bez zmian.
