@@ -1451,3 +1451,22 @@ W 25 fikcyjnych opisach 19 wskazuje formę przekazu, 16 warunki odpowiedzi, 12 o
 
 15. NHS England. [Accessible Information Standard – implementation guidance](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/), EN.
 16. NICE. [Stroke rehabilitation in adults, NG236, §1.12](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations), EN. Odczyt 28.12.2026.
+
+## 31. Pracownia jakości opisu — metoda standaryzowana a opis obserwacji
+
+Hoh i współautorzy [17] przeprowadzili przekrojową ankietę wśród 431 specjalistów zajmujących się rehabilitacją osób po udarze. Respondenci zgłaszali częstsze korzystanie z niestandaryzowanych ocen somatosensorycznych niż ze standaryzowanych oraz rzadsze ocenianie czucia niż funkcji ruchowej. Ankieta opisuje deklarowaną praktykę i bariery wdrożenia, a nie trafność rozpoznań u konkretnych pacjentów. Nie dowodzi, że każda metoda nieformalna jest błędna ani że każdy wynik standaryzowany jest wiarygodny. Porównanie wymaga zgodności konstruktu, warunków oraz wersji narzędzia.
+
+### 31.1. Sześć kart dokumentacyjnych
+
+| Karta | Modelowy opis | Uzasadnienie |
+|---|---|---|
+| PC7 | Wpis „czucie OK” bez modalności i źródła. | Zbyt wąska informacja do porównania z formalnym wynikiem. |
+| PC8 | Dwóch autorów użyło różnych skal. | Oddziel wyniki; nie przeliczaj bez podstawy. |
+| PC9 | Zmieniono formę odpowiedzi z powodu bariery komunikacyjnej. | Oznacz dostępność oraz zakres odstępstwa. |
+| PC10 | Ankietę pracowników przedstawiono jako pomiar wyników pacjentów. | Rozpoznaj odmienną jednostkę obserwacji. |
+| PC11 | Brak zapisu utożsamiono z wynikiem prawidłowym. | Zachowaj status nieustalony. |
+| PC12 | Jedna karta zawiera ocenę czucia, druga funkcji ruchowej. | Nie zastępuj jednego konstruktu drugim. |
+
+**Zadanie liczbowe:** w 32 syntetycznych formularzach 21 posiada identyfikator metody, 19 opisuje warunki, 14 zawiera oba pola. Oba: 43,75%; tylko metoda: siedem; tylko warunki: pięć; żadne: sześć. Nie są to dane badania [17]. Opracuj zwięzły opis jakości dokumentacji i wskaż, czego nie wolno wnioskować o osobach na jego podstawie. Wyłącznie fikcyjne materiały, bez wykonywania prób na ludziach. Istniejące H5P pozostaje powiązane; niezależna recenzja kliniczna i import Moodle otwarte.
+
+17. Hoh JE, Borich MR, Kesar TM, Reisman DS, Semrau JA. Limitations in utilization and prioritization of standardized somatosensory assessments after stroke: a cross-sectional survey of neurorehabilitation clinicians. Top Stroke Rehabil. 2024;31(1):29–43. [PMID 37061928](https://pubmed.ncbi.nlm.nih.gov/37061928/); [repozytorium University of Delaware, zaakceptowany manuskrypt](https://udspace.udel.edu/items/2c3df31d-7cf7-4c1d-9e80-d227b1fe9dc4). Odczyt 31.12.2026; odsyłacz bez reprodukcji, karty autorskie.
