@@ -83,9 +83,24 @@ W badaniu walidacyjnym w stanie Waszyngton [4] porównano kody rozpoznania anafi
 
 **Ćwiczenie:** w 25 fikcyjnych rekordach 16 ma kod, 14 źródło oceny, 10 obydwa. Kompletność obu pól wynosi 40%; co najmniej jedno — 80%. To miara dokumentacyjna, nie trafność rozpoznania. Określ, które pola potrzebują wyjaśnienia, bez podejmowania decyzji medycznej.
 
+## 5.1. Stacja E — punkt odniesienia i różne mianowniki oceny
+
+Loprinzi Brauer i wsp. [5] w prospektywnym badaniu oddziału ratunkowego uwzględnili 174 osoby, spośród których 91 spełniało badane kryteria kliniczne, a 61 uzyskało rozpoznanie anafilaksji po ocenie przez alergologów i immunologów stanowiącej punkt odniesienia projektu. Wspólna część tych zbiorów obejmowała 58 osób. Czułość względem przyjętego odniesienia wynosiła 58/61 ≈ 95,1%, a dodatnia wartość predykcyjna 58/91 ≈ 63,7%. Wyniki zależą od doboru grupy, metody i definicji odniesienia. Nie są oceną indywidualnego zagrożenia. Nie reprodukujemy kryteriów ani nie próbujemy wykluczać anafilaksji na podstawie ćwiczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SO25 | Do obu odsetków użyto mianownika 174. | Rozróżnij populację odniesienia każdej miary. |
+| SO26 | Wynik kryteriów nazwano ostatecznym rozpoznaniem. | Zachowaj odrębne etapy i źródła. |
+| SO27 | 58/61 nazwano indywidualną pewnością rozpoznania. | Nie przenoś miary grupowej na osobę. |
+| SO28 | Niepełny zapis wprowadzono jako wynik ujemny. | Oznacz brak danych. |
+| SO29 | Zgodność oceniających uznano za pełny dowód trafności. | Rozdziel właściwości pomiarowe. |
+| SO30 | W realnym zagrożeniu oczekuje się na spełnienie kryteriów. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przedstaw dwa mianowniki i zakres każdego wniosku w krótkiej notatce. Nie wykonuj prób, nie rozpoznawaj stanu klinicznego ani nie zmieniaj leczenia. H5P pozostaje powiązany.
+
 ## 6. Samoocena H5P
 
-[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
+[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
 
 ## Źródła
 
@@ -95,5 +110,7 @@ W badaniu walidacyjnym w stanie Waszyngton [4] porównano kody rozpoznania anafi
 3. Ruiz Oropeza A, Lassen A, Halken S, Bindslev-Jensen C, Mortz CG. Anaphylaxis in an emergency care setting: a one year prospective study in children and adults. Scand J Trauma Resusc Emerg Med. 2017;25:111. [PMID 29166906](https://pubmed.ncbi.nlm.nih.gov/29166906/), EN, odczyt 31.12.2026.
 
 4. Identification and Validation of Anaphylaxis Using Electronic Health Data in a Population-based Setting. [PMID 33591057](https://pubmed.ncbi.nlm.nih.gov/33591057/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+5. Loprinzi Brauer CE, Motosue MS, Li JT i wsp. Prospective Validation of the NIAID/FAAN Criteria for Emergency Department Diagnosis of Anaphylaxis. J Allergy Clin Immunol Pract. 2016;4(6):1220–1226. [PMID 27406968](https://pubmed.ncbi.nlm.nih.gov/27406968/), DOI 10.1016/j.jaip.2016.06.003. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Parafrazy, diagram, karty i grafiki autorskie. Main i oryginalny rozdział niezmienione. Recenzja kliniczna i pedagogiczna, import Moodle otwarte.
