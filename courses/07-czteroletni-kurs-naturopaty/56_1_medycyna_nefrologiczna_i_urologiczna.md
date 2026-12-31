@@ -120,6 +120,21 @@ W japońskim badaniu materiałów internetowych dla osób z przewlekłą chorob�
 
 **Ocena:** w dwóch wersjach ulotki sprawdź cztery pola organizacyjne; zapisz brak informacji zamiast przypisywać odbiorcy niekompetencję. Porównaj wyniki dla tej samej fikcyjnej karty, nie uogólniaj ich na populację.
 
+## 10. Pracownia H — ocena materiału filmowego przed użyciem w kursie
+
+Furukawa i wsp. [10] ocenili 54 filmy po wyszukaniu 200 materiałów na japońskim YouTube we wrześniu 2021 r. Średnie wyniki zrozumiałości i użyteczności wyniosły odpowiednio 57,6% i 53,7% w zastosowanej skali. Autorzy zauważyli problemy z językiem, podsumowaniami i czytelnym przedstawieniem kolejności działań. Są to oceny materiałów, nie pomiar poprawy czynności nerek ani dowód skuteczności zaleceń. Przed włączeniem filmu do kursu niezależnie oceniamy wiarygodność merytoryczną, aktualność, licencję i dostępność. Nie kopiujemy bez zgody filmu ani jego ścieżki audio. W przypadku niezrozumiałego materiału proponujemy autorskie, neutralne objaśnienie organizacyjne, podlegające recenzji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| NE19 | Wszystkie 200 znalezionych filmów uznano za ocenione. | Rozdziel wyszukiwanie i próbę końcową. |
+| NE20 | Wynik skali zrozumiałości nazwano odsetkiem zdrowiejących osób. | Rozdziel miary. |
+| NE21 | Popularny film nie podaje źródła zaleceń. | Sprawdź wiarygodność niezależnie od popularności. |
+| NE22 | Film nie zawiera napisów ani transkryptu. | Zapewnij równoważny opis autorski. |
+| NE23 | Publiczna dostępność filmu uznana za licencję na kopiowanie. | Zweryfikuj licencję; w razie braku prawa użyj odsyłacza. |
+| NE24 | Osoba w realnym zagrożeniu ma najpierw obejrzeć film. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** opracuj kartę oceny fikcyjnego filmu organizacyjnego: tytuł, autor, data aktualizacji, dostępność, licencja, wynik weryfikacji. 54/200 = 27% to udział filmów ocenionych w tym badaniu, a nie odsetek filmów skutecznych klinicznie. Nie twórz zaleceń indywidualnych, diet ani dawkowania. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. KDIGO. Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. 2024. https://kdigo.org/guidelines/ckd-evaluation-and-management/
@@ -136,3 +151,5 @@ W japońskim badaniu materiałów internetowych dla osób z przewlekłą chorob�
 9. [Evaluating the understandability and actionability of online CKD educational materials](https://pubmed.ncbi.nlm.nih.gov/37715844/). Badanie japońskie, abstrakt EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne, bez reprodukcji materiałów źródłowych.
 
 Status: rozwijane praktyczne opracowanie podrozdziału 56.1, do recenzji klinicznej i próbnego importu Moodle.
+
+10. Furukawa E, Okuhara T, Okada H i wsp. Evaluating the understandability and actionability of online educational videos on pre-dialysis chronic kidney disease. Nephrology (Carlton). 2023;28(11):620–628. [PMID 37591493](https://pubmed.ncbi.nlm.nih.gov/37591493/), DOI 10.1111/nep.14226. EN, Japonia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
