@@ -107,6 +107,21 @@ Kan. 16 CIC [7] rozróżnia interpretację autentyczną dokonywaną przez ustawo
 
 **Warsztat:** przygotuj cztery fikcyjne metryki, rozróżniając autora, rodzaj dokumentu, zakres i datę. Wskaż w każdej, czego należy dowieść, zanim uzna się tekst za wiążący. Nie przesądzaj statusu rzeczywistych urzędów, osób ani wspólnot. H5P pozostaje powiązany.
 
+## 6.2. Laboratorium F: wyjaśnienie normy, interpretacja autentyczna i propozycja zmiany prawa
+
+Konstytucja apostolska *Praedicate Evangelium* w art. 175–178 [8] opisuje zadania Dykasterii ds. Tekstów Prawnych. Należy odróżniać pomoc w stosowaniu prawa od przygotowania autentycznej wykładni, której zatwierdzenie należy do Biskupa Rzymu w określonej formie. Art. 177 przewiduje wyjaśnianie wątpliwości niewymagających interpretacji autentycznej, natomiast art. 178 dotyczy rozpoznawania ewentualnych luk prawnych i przedstawiania propozycji ich usunięcia. Propozycja zmiany prawa nie jest zmianą już obowiązującą. Dokument należy odczytać w kontekście całego porządku kanonicznego, kompetencji i właściwej formy.
+
+| Karta | Materiał fikcyjny | Wzorcowy wynik |
+|---|---|---|
+| F1 | Opinię szkoleniową nazwano interpretacją autentyczną. | Sprawdź kompetencję, formę i zatwierdzenie. |
+| F2 | Propozycję uzupełnienia regulacji nazwano obowiązującym prawem. | Rozdziel propozycję i akt. |
+| F3 | Wyjaśnienie wątpliwości utożsamiono z nową ustawą. | Ustal charakter dokumentu. |
+| F4 | Brak normy opisano jako prawo dowolnego karania. | Nie przypisuj nieistniejących kompetencji. |
+| F5 | Konsultację specjalisty nazwano prawomocnym orzeczeniem. | Odróżnij role i skutki. |
+| F6 | Powołując się na projekt, nakazano ukryć krzywdę. | Zapewnij właściwą ochronę; nie uzasadniaj krzywdy projektem. |
+
+**Warsztat:** opracuj tabelę czterech abstrakcyjnych dokumentów: komentarz, wyjaśnienie, propozycja i akt prawny. Opisz autora, status, zakres i źródło potwierdzenia. Porównaj art. 176–178 z kan. 16 i uzasadnij jedną różnicę w języku dostępnym dla odbiorcy bez przygotowania prawniczego. Nie dokonuj wiążącej wykładni ani nie rozstrzygaj indywidualnych spraw.
+
 ## 7. Bibliografia
 
 1. Katechizm Kościoła Katolickiego, 1786–1789. [Wybór zgodny z sumieniem](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html).
@@ -118,5 +133,7 @@ Kan. 16 CIC [7] rozróżnia interpretację autentyczną dokonywaną przez ustawo
 6. Codex Iuris Canonici. Liber I, can. 23–28. [Zwyczaj](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann23-28_en.html), zweryfikowano 31.12.2026.
 
 7. Codex Iuris Canonici. Liber I, can. 16. [Ecclesiastical Laws](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja kanoniczna otwarta.
+
+8. Franciszek. Konstytucja apostolska *Praedicate Evangelium*, 19.03.2022, art. 175–178. [Tekst polski](https://www.vatican.va/content/francesco/pl/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Recenzja kanoniczna otwarta.
 
 Źródła 1–5 sprawdzono 24.12.2026. Materiał wymaga niezależnej recenzji teologicznej i prawnej oraz próby importu Moodle. Kolejny temat: 7.1. Człowiek jako osoba, a nie przedmiot władzy.
