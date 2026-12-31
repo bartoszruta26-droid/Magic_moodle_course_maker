@@ -90,7 +90,7 @@ Artykuły 7 i 9 rozporządzenia UE 1169/2011 [6] rozróżniają rzetelność inf
 
 **Ćwiczenie:** w 12 modelowych rekordach osiem zawiera opis składu, dziewięć warunki przechowywania, sześć oba pola. Kompletność obu: 6/12 = 50%; przynajmniej jedno: 11/12 ≈ 91,7%. To jakość dokumentacji, nie bezpieczeństwo produktu. Przygotuj krótkie, neutralne przekazanie braków bez zalecania określonej diety.
 
-[H5P — cztery pola etykiety](h5p/23_01_cztery_pola_opisu_etykiety.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz animowaną infografikę czterech numerowanych etapów (3,2 s bez zapętlenia). Alternatywa tekstowa: karty DZ1–DZ24 i opis czterech pól. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
+[H5P — cztery pola etykiety](h5p/23_01_cztery_pola_opisu_etykiety.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz animowaną infografikę czterech numerowanych etapów (3,2 s bez zapętlenia). Alternatywa tekstowa: karty DZ1–DZ36 i opis czterech pól. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
 ## 8.2. Pracownia E — oznaczanie alergenów i brak informacji
 
@@ -152,6 +152,21 @@ Artykuł 13 rozporządzenia UE 1169/2011 [11] określa zasady prezentowania obow
 
 **Warsztat:** przygotuj cztery fikcyjne etykiety w różnych wersjach tekstowych. Oznacz, które pola zachowano, które są nieczytelne i których nie udokumentowano. W 16 modelowych kartach 12 ma czytelny identyfikator, 10 czytelną datę, a 8 oba pola. Oblicz kompletność obu pól (50%). Nie oceniaj rzeczywistych produktów, nie ustalaj diety i nie prowadź degustacji.
 
+## 8.6. Pracownia I — informacja przed zakupem i w momencie dostawy
+
+Artykuł 14 rozporządzenia UE 1169/2011 [12] określa zasady dostępu do informacji przy sprzedaży żywności na odległość. W przypadku wskazanej w tym przepisie żywności opakowanej odróżnia etap poprzedzający zakup, dla którego przewidziano wyjątek dotyczący danych o dacie z art. 9 ust. 1 lit. f, od momentu dostawy, w którym obowiązkowe dane mają być dostępne. Wymogi dla określonych form sprzedaży należy czytać wraz z wyjątkami. Kopia strony produktu nie jest automatycznie potwierdzeniem treści etykiety dostarczonego egzemplarza. W ćwiczeniu nie dokonujemy rzeczywistych zakupów ani oceny bezpieczeństwa żywności.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| DZ31 | Strona produktu i etykieta mają różne daty aktualizacji. | Zachowaj źródła i wersje. |
+| DZ32 | Brak daty trwałości przed zakupem uznano bezwarunkowo za naruszenie. | Sprawdź zakres wyjątku w przepisie. |
+| DZ33 | Informację ze strony innego produktu potraktowano jako właściwą. | Ustal identyfikator. |
+| DZ34 | Dane o składzie nie zostały potwierdzone. | Zachowaj niewiadomą; nie zapewniaj o bezpieczeństwie. |
+| DZ35 | Opis przed zakupem uznano za dowód dostarczenia pełnych danych. | Rozdziel etapy. |
+| DZ36 | Próbę spożycia zaproponowano jako metodę sprawdzenia informacji. | Poprzestań na fikcyjnej karcie. |
+
+**Warsztat:** w modelowych 20 zestawach dokumentów 14 zawiera opis przed zakupem, 12 opis przy dostawie, dziewięć oba. Oba: 9/20 = 45%, co najmniej jedno: 17/20 = 85%. Są to wskaźniki dostępności zapisów, a nie prawnej zgodności produktu lub jego bezpieczeństwa. Oznacz etap, źródło, identyfikator i brak. Nie dokonuj zakupów, degustacji, oceny rzeczywistych produktów ani zaleceń żywieniowych.
+
 ## 9. Piśmiennictwo
 
 1. WHO. Healthy diet. https://www.who.int/news-room/fact-sheets/detail/healthy-diet
@@ -170,5 +185,7 @@ Artykuł 13 rozporządzenia UE 1169/2011 [11] określa zasady prezentowania obow
 10. UE. [Rozporządzenie 1169/2011, art. 25, tekst skonsolidowany 1.04.2025](https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng/pdf#page=18), EN, odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualną wersję.
 
 11. UE. [Rozporządzenie 1169/2011, art. 13, tekst skonsolidowany 1.04.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A02011R1169-20250401), PL, odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualną wersję. Parafraza autorska; scenariusze syntetyczne.
+
+12. UE. [Rozporządzenie 1169/2011, art. 14, wersja skonsolidowana 1.04.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A02011R1169-20250401), PL, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Sprawdzić aktualną wersję przed zastosowaniem.
 
 Dostęp 24.12.2026 i 31.12.2026. Przed publikacją niezależna recenzja kliniczna i walidacja Moodle.
