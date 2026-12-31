@@ -77,6 +77,21 @@ Wprowadzenie do argumentacji w podręczniku [OpenStax, Introduction to Philosoph
 
 **Ćwiczenie:** zapisz neutralny komunikat o fikcyjnej zmianie terminu spotkania, wskazując źródło, zakres i niewiadomą. Podkreśl fragment będący wnioskiem. Następnie zaproponuj jedno pytanie wyjaśniające. Źródło odczytano 30.12.2026; parafraza i ćwiczenia autorskie. Nie zmieniono przejść lekcji, konfiguracji H5P ani ocen.
 
+## Pracownia przed wyborem ścieżki: pozorna alternatywa i zmiana tematu
+
+[OpenStax, §5.5](https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies) omawia błędy argumentacyjne, w których problem tkwi w treści przesłanek i ich związku z wnioskiem. Przykładem jest pozorna alternatywa: przedstawienie dwóch opcji tak, jakby wyczerpywały wszystkie możliwości, choć istnieją inne. Inny błąd polega na zmianie przedmiotu dyskusji zamiast odpowiedzi na pytanie. Nie każda zmiana tematu jest manipulacją; czasem służy wyjaśnieniu kontekstu. Rozpoznaj rzeczywisty związek argumentu z pytaniem, zanim przypiszesz komukolwiek motyw.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| P13 | Wszyscy muszą wybrać poranne lub wieczorne spotkanie, choć istnieje termin południowy. | Rozpoznaj niewyczerpującą alternatywę. |
+| P14 | Ktoś pyta o datę dokumentu, a otrzymuje ocenę wyglądu strony. | Wróć do właściwego pytania. |
+| P15 | Brak odpowiedzi przedstawiono jako potwierdzenie tezy. | Zachowaj niewiadomą. |
+| P16 | Popularność komunikatu uznano za sprawdzenie jego źródła. | Zbadaj rzeczywiste pochodzenie. |
+| P17 | Przeciwnikowi przypisano twierdzenie, którego nie wypowiedział. | Odtwórz jego stanowisko rzetelnie. |
+| P18 | Każdy błąd argumentu uznano za świadome oszustwo. | Odróżnij błąd od nieustalonego zamiaru. |
+
+**Ćwiczenie:** zapisz alternatywną, niewymuszającą odpowiedź wobec P13. Wskaż kryterium wyboru i źródło informacji o dostępności terminu. Nie przesądzaj cudzych motywów ani nie używaj rzeczywistych danych. Źródło EN, odczyt 31.12.2026; parafrazy i scenariusze autorskie. Nie zmieniono przejść lekcji, konfiguracji H5P ani ocen.
+
 ## Gotowy na początek?
 
 Prawda jest fundamentem, na którym budujemy nasze relacje z Bogiem i innymi ludźmi. Zrozumienie jej natury pomoże Ci lepiej odnaleźć się w świecie pełnym różnych opinii i przekonań.
