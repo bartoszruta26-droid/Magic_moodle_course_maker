@@ -46,13 +46,31 @@ W archiwum ćwiczeniowym znajduje się 20 anonimowych, sztucznych kart. Czterna�
 
 **Kryterium zaliczenia:** poprawne mianowniki, brak podwójnego liczenia, wskazanie ograniczenia badanej zbiorowości, zachowanie pierwszego opisu przy korekcie.
 
+## 3.1. Stacja C. Kryterium opisowe a mechanizm i rozpoznanie
+
+Publikacja Kosek i wsp. [3] przedstawia kryteria kliniczne i stopniowanie przewlekłego bólu nocyplastycznego dotyczącego układu mięśniowo-szkieletowego. W osobnym artykule Nijs i wsp. [4] omówiono relację nowych propozycji do wcześniejszych kryteriów związanych z sensytyzacją ośrodkową oraz potrzebę dalszych badań ich właściwości pomiarowych. Pojęcia mechanizmu fizjologicznego, opisu klinicznego i rozpoznania choroby nie są zamienne. Nie traktujemy jednego wyniku obrazowania, wyrażenia użytego przez pacjenta ani czasu trwania dolegliwości jako samodzielnego potwierdzenia określonej kategorii. Kryteria mają określony zakres i podlegają dalszej ocenie.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| MB07 | Opis przewlekłej dolegliwości nazwano dowodem mechanizmu. | Oddziel czas od etiologii. |
+| MB08 | Zmienioną nocycepcję utożsamiono z rozpoznaniem pojedynczej choroby. | Rozróżnij poziomy opisu. |
+| MB09 | Brak widocznej zmiany strukturalnej uznano za dowód określonego mechanizmu. | Zachowaj granicę wniosku. |
+| MB10 | Propozycję kryteriów z 2021 r. nazwano ostatecznym testem laboratoryjnym. | Rozpoznaj rodzaj publikacji. |
+| MB11 | Wyniki dla układu ruchu rozszerzono na każdą przyczynę bólu. | Uwzględnij zakres. |
+| MB12 | Niepewną klasyfikację wykorzystano do podważenia doświadczenia osoby. | Szanuj relację i zachowaj niewiadomą. |
+
+**Warsztat:** przygotuj trzy modelowe zdania: relacja osoby, hipoteza mechanizmu i zakres potrzebnego potwierdzenia. Oceniający sprawdza, czy nie wprowadzono rozpoznania, którego karta nie dokumentuje. Nie wykonuj prób na osobach, nie wywołuj bólu ani nie wybieraj sposobu leczenia. Cel dalszej rozbudowy 2500–3500 słów; H5P pozostaje powiązany.
+
 ## 4. Ćwiczenie interaktywne H5P
 
-[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą jest tabela ze stacji A. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
+[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A i C. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
 
 ## Źródła
 
 1. International Association for the Study of Pain. [Terminology](https://www.iasp-pain.org/resources/terminology/). EN, odczyt 31.12.2026. Terminologia przywołana w parafrazie.
 2. Finnerup NB, Haroutounian S, Kamerman P, et al. Neuropathic pain: an updated grading system for research and clinical practice. Pain. 2016;157(8):1599–1606. [PMID 27115670](https://pubmed.ncbi.nlm.nih.gov/27115670/), [DOI](https://doi.org/10.1097/j.pain.0000000000000492). Odczyt 31.12.2026. Praca przeglądowa: nie jest badaniem częstości bólu ani walidacją niniejszych kart.
+
+3. Kosek E, Clauw D, Nijs J i wsp. Chronic nociplastic pain affecting the musculoskeletal system: clinical criteria and grading system. Pain. 2021;162(11):2629–2634. [PMID 33974577](https://pubmed.ncbi.nlm.nih.gov/33974577/), DOI 10.1097/j.pain.0000000000002324. Odczyt 31.12.2026.
+4. Nociplastic Pain Criteria or Recognition of Central Sensitization? Pain Phenotyping in the Past, Present and Future. [PMID 34361986](https://pubmed.ncbi.nlm.nih.gov/34361986/), DOI 10.3390/jcm10153203. Odczyt 31.12.2026.
 
 Wymagana niezależna recenzja kliniczna i pedagogiczna. Grafika i przypadki autorskie; nie wykorzystują danych pacjentów.
