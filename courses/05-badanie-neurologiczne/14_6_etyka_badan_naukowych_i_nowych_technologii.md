@@ -1622,3 +1622,24 @@ W fikcyjnym rejestrze 12 dokumentów dziewięć ma oznaczoną wersję, osiem dat
 Dodatkowe źródła: [EMA, ICH E6(R3) – skonsolidowana wersja, metryka dokumentu](https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e6r3-guideline-good-clinical-practice-step-5_en.pdf#page=1), EN, publikacja 15.07.2026; [WMA, aktualna Deklaracja Helsińska](https://www.wma.net/policies-post/wma-declaration-of-helsinki/), EN, 2024. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 > Projekt do niezależnego przeglądu klinicznego, bioetycznego, metodologicznego i prawnego oraz pilotażu Moodle.
+
+## 28. Pracownia sprawiedliwego dostępu do badań
+
+W [Deklaracji Helsińskiej WMA z 2024 r., pkt 19–20](https://www.wma.net/policies-post/wma-declaration-of-helsinki/) podatność na krzywdę zależy również od sytuacji uczestnika. Ocena projektu powinna uwzględniać zarówno konsekwencje uczestnictwa, jak i wykluczenia określonej populacji. W neurologii bariera komunikacyjna może wynikać z afazji, zmęczenia lub niedostępnego formatu dokumentu; sama jej obecność nie rozstrzyga zdolności do podjęcia decyzji. Ocenę warunków udziału i zabezpieczeń należy pozostawić właściwemu zespołowi i komisji etycznej.
+
+### Warsztat: popraw projekt opisu
+
+Sześć fikcyjnych kart protokołu, bez rekrutowania ludzi, prób urządzeń ani zbierania danych medycznych. W parach zaproponuj neutralne pytanie do autora i wskaż, czego brakuje do oceny.
+
+| Karta | Fragment projektu | Modelowa uwaga |
+|---|---|---|
+| SD1 | Wyłączono wszystkich użytkowników komunikacji wspomagającej. | Czy uzasadniono wykluczenie i sprawdzono dostępność informacji? |
+| SD2 | Uczestnictwo ma być obowiązkowe dla pacjentów oddziału. | Wskaż problem dobrowolności; oddziel opiekę od udziału. |
+| SD3 | Jedyny formularz ma bardzo mały druk. | Poproś o opis dostępnych form informacji. |
+| SD4 | Uznano brak odpowiedzi ustnej za odmowę. | Opisz ograniczenie kanału komunikacji, nie przypisuj intencji. |
+| SD5 | Autor obiecuje korzyść każdemu uczestnikowi. | Oddziel spodziewaną wiedzę od niepewnej korzyści osobistej. |
+| SD6 | Nie opisano skutków wykluczenia osób z ograniczoną mobilnością. | Zapytaj o reprezentatywność i uzasadnienie kryteriów. |
+
+**Rachunek dokumentacyjny:** z 24 fikcyjnych formularzy 18 ma opis dostępności, 15 uzasadnienie kryteriów, 12 oba pola. Co najmniej jedno ma 21 (87,5%), oba 12 (50%), żadnego 3 (12,5%). Nie są to dane uczestników ani miara etycznego dopuszczenia projektu. Oceniaj kompletność wraz z treścią uzasadnień.
+
+Źródło: WMA, Deklaracja Helsińska 2024, pkt 13, 19–20, 23 (EN, odczyt 31.12.2026), odsyłacz do tekstu oficjalnego, bez kopiowania. Materiał do niezależnego audytu bioetycznego i pilotażu Moodle.
