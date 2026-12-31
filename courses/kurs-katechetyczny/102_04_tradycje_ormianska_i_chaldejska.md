@@ -81,9 +81,24 @@ W *Orientalium Ecclesiarum*, 7–9 [8], Sobór Watykański II przypomina staroż
 
 **Warsztat:** opracuj porównawcze noty w czterech polach, wskazując źródło, datę, nazwę urzędu oraz granicę wniosku. Wyjaśnij różnicę między godnością i porządkiem pierwszeństwa, bez przypisywania kompetencji poszczególnym osobom. Nie odtwarzaj obrzędów ani nie ustanawiaj norm. H5P pozostaje powiązany.
 
+## 4.3. Pracownia D — współczesna katecheza o dziedzictwie Wschodu
+
+W katechezie z 16 grudnia 2026 r. [9] Leon XIV omówił dekret *Orientalium Ecclesiarum*, przypominając wartość odrębnych tradycji katolickich Kościołów wschodnich. Wskazał różne formy ich organizacji, w tym Kościoły patriarchalne, arcybiskupie większe i metropolitalne sui iuris. W programie kursu rozróżniamy współczesne omówienie dokumentu soborowego od tekstu dekretu i kodeksu. Żadna z tych form organizacji nie stanowi skali wartości duchowej wiernych. Nauka o dziedzictwie ma budować wzajemne poznanie i szacunek, szczególnie gdy uczestnicy w swoim otoczeniu spotykają osoby z różnych tradycji.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| OT19 | Katechezę papieską nazwano nowym kodeksem prawa. | Określ rodzaj dokumentu. |
+| OT20 | Różne formy organizacji utożsamiono z różną godnością. | Rozdziel strukturę i godność. |
+| OT21 | Nazwę tradycji uznano za pełną nazwę Kościoła. | Zweryfikuj konkretną wspólnotę. |
+| OT22 | Odmienny ryt uznano za brak jedności w każdej dziedzinie. | Rozważ zakres różnic i jedności. |
+| OT23 | Współczesną wypowiedź przypisano Soborowi z 1964 r. | Zachowaj datę i autora. |
+| OT24 | O członku wspólnoty wnioskuje się na podstawie narodowości. | Nie dokonuj takiej kwalifikacji. |
+
+**Warsztat:** przygotuj cztery krótkie adnotacje: autor dekretu, data dekretu, autor katechezy i data katechezy. Każda zawiera jedno zdanie wyjaśniające funkcję źródła. Następnie zaproponuj dwa pytania do rzetelnej lektury materiałów dotyczących tradycji ormiańskiej i chaldejskiej. Nie sprawuj obrzędów, nie wydawaj rozstrzygnięć kanonicznych, nie oceniaj wiary uczestników. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola tradycji](h5p/102_04_cztery_pola_tradycji.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: tabela pojęć i karty OT1–OT18. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola tradycji](h5p/102_04_cztery_pola_tradycji.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: tabela pojęć i karty OT1–OT24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawną nazwę, rozróżnienie tradycji, wskazanie źródła i zachowanie granic interpretacji. Ocenia się argumentację, nie przynależność wyznaniową. Cel 2500–3500 słów, minimum połowa praktyki; niezależna recenzja teologiczna i kanoniczna.
 
@@ -99,5 +114,7 @@ Po dwa punkty za poprawną nazwę, rozróżnienie tradycji, wskazanie źródła 
 7. Sobór Watykański II. *Orientalium Ecclesiarum*, 5–6, 21.11.1964. [EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). Odczyt 31.12.2026.
 
 8. Sobór Watykański II. *Orientalium Ecclesiarum*, 7–9, 21.11.1964. [EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). Odczyt 31.12.2026. Parafraza autorska; recenzja kanoniczna otwarta.
+
+9. Leon XIV. [Audiencja generalna: Orientalium Ecclesiarum](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html), 16.12.2026, EN; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i kanoniczna otwarta.
 
 LA/EN/IT, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukcji dokumentów lub tekstów liturgicznych.
