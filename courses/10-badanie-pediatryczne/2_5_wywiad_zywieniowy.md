@@ -174,9 +174,24 @@ Przegląd Gomez Diaz Barreiro i wsp. [11] z 2026 r. obejmuje 66 publikacji walid
 
 **Warsztat:** 44/66 ≈ 66,7% publikacji miało wskazany rodzaj metody odniesienia. Nie jest to odsetek błędnych relacji. Porównaj trzy fikcyjne metryki uwzględniające osoby odpowiadające, okresy, metodę oraz wspólne ograniczenia. Nie odtwarzaj kwestionariuszy, nie przeliczaj spożycia i nie zbieraj danych dzieci.
 
+### Pracownia porównawcza: zastosowanie grupowe a wnioskowanie indywidualne
+
+Magarey i wsp. [12] oceniali właściwości kwestionariusza rodzicielskiego w pięciu próbach badawczych obejmujących łącznie 706 dzieci w wieku 4–16 lat. Właściwości pomiarowe różniły się między podskalami. Autorzy wskazali, że trafność względna wspierała wykorzystanie wskaźników w analizach grupowych, ale nie pozwalała na takie samo wnioskowanie o poszczególnych osobach. Zdolność do rozróżniania grup nie jest równoważna wiarygodnemu zaklasyfikowaniu każdego dziecka. Narzędzie powstało w kontekście australijskich zaleceń i nie jest automatycznie równoważne narzędziom opracowanym dla Polski.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| AW | Pięć prób badawczych nazwano pięcioma powtórzeniami każdej osoby. | Rozdziel próbę i powtórzenie. |
+| AX | Wynik jednej podskali przypisano wszystkim pozostałym. | Zachowaj właściwości każdej podskali. |
+| AY | Różnicę grupową nazwano pewną klasyfikacją jednostki. | Rozróżnij poziomy wnioskowania. |
+| AZ | Narzędzie z jednego kraju zastosowano bez oceny w innym. | Zachowaj kontekst powstania. |
+| BA | Relację rodzica nazwano bezpośrednim pomiarem. | Wskaż metodę i źródło. |
+| BB | Wskaźnik użyto jako podstawę indywidualnych zaleceń. | Rozpoznaj ograniczenie i nie formułuj zaleceń. |
+
+**Warsztat:** dwie sztuczne grupy kart mają wyniki kompletności A = 2, 4, 6 i B = 4, 6, 8. Średnie wynoszą odpowiednio 4 i 6, ale dwie wartości występują w obu grupach. Nie można z pojedynczego wyniku 4 lub 6 jednoznacznie odtworzyć grupy. To abstrakcyjne punkty dokumentacji, nie miary odżywienia. Nie wykorzystujemy rzeczywistych danych dzieci, nie odtwarzamy kwestionariusza, nie przeliczamy spożycia ani nie ustalamy diety.
+
 ### Interaktywna samoocena
 
-[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–AV powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
+[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–BB powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
 
 **Cel redakcyjny:** 2500–3500 słów. Kolejne rozszerzenia: porównanie narzędzi ankietowych, różnice między raportem jednodniowym a opisem rutyny, dostępność i uwarunkowania społeczne, bez wykonywania wywiadów na rzeczywistych dzieciach.
 
@@ -200,5 +215,7 @@ Przegląd Gomez Diaz Barreiro i wsp. [11] z 2026 r. obejmuje 66 publikacji walid
 10. Sawicki M, Kowalkowska J, Weker H, Wadolowska L. Reproducibility of an 85-item Child Food Frequency Questionnaire (85-item Child-FFQ) and diet quality scores among Polish children: The cross-sectional PITNUTS 2024 study. BMC Pediatr. 2026;26:949. [PMID 42420938](https://pubmed.ncbi.nlm.nih.gov/42420938/), DOI 10.1186/s12887-026-07222-6. Odczyt 31.12.2026; parafraza bez reprodukcji formularza.
 
 11. Gomez Diaz Barreiro R, Chehadeh F, Alderson B i wsp. The validity of parent-report dietary assessment tools for estimating young children's intake of macronutrients and micronutrients: A systematic review. Nutr Res Rev. 2026;epub ahead of print. [PMID 42138026](https://pubmed.ncbi.nlm.nih.gov/42138026/), DOI 10.1017/S0954422426100456. Odczyt 31.12.2026; parafraza bez reprodukcji formularzy. Przed łączeniem z innymi przeglądami sprawdzić pokrywanie danych.
+
+12. Magarey A, Golley R, Spurrier N, Goodwin E, Ong F. Reliability and validity of the Children's Dietary Questionnaire; a new tool to measure children's dietary patterns. Int J Pediatr Obes. 2009;4(4):257–265. [PMID 19922040](https://pubmed.ncbi.nlm.nih.gov/19922040/), DOI 10.3109/17477160902846161. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji formularza.
 
 Źródła zweryfikowano 31.12.2026. Grafika SVG i karty są autorskie; GIF stanowi wspólny szablon edukacyjny. Recenzja specjalistyczna i pilotaż Moodle pozostają otwarte.
