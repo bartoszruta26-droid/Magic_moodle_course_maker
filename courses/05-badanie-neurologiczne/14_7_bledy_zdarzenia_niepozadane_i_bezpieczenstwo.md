@@ -1589,3 +1589,20 @@ Zdarzenie niepożądane nie jest automatycznie dowodem winy. Jego analiza powinn
 Pacjent ma prawo do rzetelnej informacji, szacunku i udziału w decyzjach w zakresie przewidzianym prawem. Otwarta rozmowa po zdarzeniu nie oznacza spekulowania ani przedwczesnego rozstrzygania odpowiedzialności. Oznacza uczciwe przedstawienie faktów, uznanie doświadczenia pacjenta, wyjaśnienie niepewności i zapewnienie dalszego kontaktu.
 
 **Najważniejsza reguła praktyczna:** każde zagrożenie należy potraktować jako okazję do ochrony konkretnego pacjenta, a każde zdarzenie – jako możliwe źródło wiedzy o tym, jak uczynić cały proces opieki bezpieczniejszym. Nie wystarczy ustalić, co się wydarzyło. Trzeba jeszcze sprawdzić, czy po analizie rzeczywiście zmienił się sposób pracy.
+
+## 27. Pracownia porównania źródeł identyfikacji zdarzeń
+
+Sari i wsp. w badaniu retrospektywnym w angielskim szpitalu NHS (2007) porównali przegląd zapisów medycznych i rutynowy system zgłaszania na materiale dotyczącym 1006 przyjęć. Z 324 zdarzeń zidentyfikowanych obiema metodami łącznie 270 ujawnił wyłącznie przegląd zapisów, 21 jedynie system zgłoszeń, a 33 wykryły oba źródła. Wynik pokazuje potrzebę ostrożnej oceny kompletności każdego źródła. Nie jest to aktualne oszacowanie częstości zdarzeń w neurologii w Polsce, nie oznacza również, że suma źródeł stanowi pełny wykaz wszystkich zdarzeń. W pracowni nie przetwarzamy rzeczywistych dokumentów ani zgłoszeń.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| ZB1 | Dwa źródła opisują to samo zdarzenie. | Rozpoznaj część wspólną, nie podwajaj wyniku. |
+| ZB2 | Mniejsza liczba zgłoszeń automatycznie świadczy o większym bezpieczeństwie. | Oceń sposób identyfikacji i kompletność. |
+| ZB3 | Zdarzenie nazwano liczbą osób. | Rozróżnij jednostki analizy. |
+| ZB4 | Wynik historyczny z jednego szpitala przeniesiono na każdy oddział. | Zachowaj ograniczenia miejsca i czasu. |
+| ZB5 | Brak wpisu uznano za dowód braku problemu. | Oznacz granicę danych. |
+| ZB6 | W sytuacji nagłego zagrożenia odroczono pomoc do końca analizy. | Nie opóźniaj właściwej pomocy. |
+
+**Rachunek:** w badaniu 270 + 33 = 303 zdarzenia pojawiły się w przeglądzie zapisów, 21 + 33 = 54 w systemie zgłoszeń. Łącznie 303 + 54 − 33 = 324 zdarzenia. Wniosek dotyczy ustalonej sumy wykrytych zdarzeń, nie pełnej rzeczywistej liczby. Nie ustalamy odpowiedzialności prawnej ani klinicznej w konkretnym przypadku.
+
+Źródło: Sari ABA, Sheldon TA, Cracknell A, Turnbull A. [Sensitivity of routine system for reporting patient safety incidents in an NHS hospital: retrospective patient case note review](https://pubmed.ncbi.nlm.nih.gov/17175566/). BMJ. 2007. DOI 10.1136/bmj.39031.507153.AE. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Niezależna recenzja neurologiczna, prawna i pilotaż Moodle otwarte.
