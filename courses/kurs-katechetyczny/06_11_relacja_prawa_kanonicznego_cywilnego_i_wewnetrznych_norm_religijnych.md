@@ -200,6 +200,21 @@ Kanony 7–9 CIC [13] rozróżniają ustanowienie prawa przez promulgację od ch
 
 **Warsztat:** przygotuj trzy fikcyjne metryki dokumentów: data podpisania, promulgacja, przewidziany termin obowiązywania i adresaci. Nie wyliczaj wiążących terminów rzeczywistych spraw bez aktualnego dokumentu i recenzji kompetentnej osoby. H5P pozostaje powiązany.
 
+## 6H. Pracownia adresatów normy i skutków nieważności
+
+Kanony 10–11 CIC [14] pomagają odróżnić obowiązywanie normy od skutków jej naruszenia. Kan. 10 wymaga wyraźnego ustanowienia skutku nieważności aktu lub niezdolności osoby, aby przypisać ustawie taki charakter. Sam zakaz nie przesądza więc automatycznie nieważności. Kan. 11 określa ogólny zakres podmiotowy ustaw czysto kościelnych, odnosząc się do chrztu w Kościele katolickim lub przyjęcia do niego, właściwego używania rozumu i ukończenia siedmiu lat, chyba że przepis przewiduje inaczej. Są to zagadnienia prawa Kościoła łacińskiego. Nie przenosimy ich bezpośrednio na regulacje państwowe ani na wszystkie normy religijne. Nie oceniamy statusu rzeczywistych osób.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SN43 | Każdy zakaz nazwano normą unieważniającą. | Sprawdź wyraźnie określony skutek. |
+| SN44 | Z wewnętrznej normy wyprowadzono automatyczny skutek cywilny. | Rozróżnij porządki prawne. |
+| SN45 | Zakres adresatów przyjęto bez odczytania przepisu. | Ustal adresata i ewentualne wyjątki. |
+| SN46 | Wymagania jednego porządku przeniesiono na każdy Kościół. | Zachowaj zakres kodeksu. |
+| SN47 | Własną opinię przedstawiono jako decyzję kompetentnej władzy. | Oznacz rodzaj źródła i granicę roli. |
+| SN48 | Uczestnika proszono o ujawnienie danych religijnych. | Korzystaj z fikcyjnych opisów bez danych osobowych. |
+
+**Warsztat:** przygotuj trzy modelowe metryki norm, wskazując adresata, źródło, wyraźnie opisany skutek i niewiadomą. Nie rozstrzygaj realnych aktów prawnych ani statusu osób. H5P pozostaje powiązany.
+
 ## 7. Źródła
 
 1. Konstytucja Rzeczypospolitej Polskiej z 2 kwietnia 1997 r., art. 25, 53. [Tekst urzędowy](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19970780483/U/D19970483Lj.pdf).
@@ -224,3 +239,5 @@ Kanony 7–9 CIC [13] rozróżniają ustanowienie prawa przez promulgację od ch
 12. CIC. [Kan. 16 §1–3, Ecclesiastical laws](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
 
 13. CIC. [Kan. 7–9, Ecclesiastical laws](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
+
+14. CIC. [Kan. 10–11, Ecclesiastical laws](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
