@@ -92,6 +92,21 @@ Singh i wsp. [4] w metaanalizie z 2024 r. uwzględnili 23 badania pulsoksymetryc
 
 **Warsztat:** przygotuj cztery fikcyjne metryki: oznacz parametr, jednostkę, metodę odniesienia i model urządzenia. Wyjaśnij, dlaczego 23 i cztery to liczby badań dotyczących różnych pytań. Nie wykonuj rzeczywistych pomiarów, nie oceniaj pigmentacji i nie testuj dokładności urządzeń na osobach.
 
+## Stanowisko F. Model urządzenia i zakres badania
+
+Leeb i współautorzy [5] porównali 11 pulsoksymetrów napalcowych w badaniu 34 zdrowych ochotników z różnorodną pigmentacją skóry. W publikacji oceniano działanie konkretnych urządzeń wobec pomiaru odniesienia. Już sama konstrukcja badania wskazuje, że określenie „pulsoksymetr napalcowy” nie opisuje jednoznacznie właściwości pomiarowych każdego modelu. Wynik uzyskany dla grupy zdrowych uczestników w warunkach badawczych nie stanowi gwarancji zgodności dla każdej osoby w dowolnych okolicznościach. Nie odtwarzamy eksperymentu, nie zmieniamy odczytów i nie testujemy urządzeń na ludziach.
+
+| Karta | Fikcyjna interpretacja do skorygowania | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ25 | Badanie 11 modeli nazwano badaniem 11 osób. | Rozdziel liczbę modeli i uczestników. |
+| PZ26 | Wynik jednego modelu przypisano wszystkim urządzeniom napalcowym. | Zachowaj identyfikację modelu. |
+| PZ27 | Uczestników zdrowych utożsamiono z pacjentami w nagłym zagrożeniu. | Wskaż ograniczenie populacji. |
+| PZ28 | Nowszą wersję urządzenia uznano za identyczną z badaną. | Sprawdź zgodność wersji, nie zgaduj. |
+| PZ29 | Opis metody odniesienia pominięto. | Uzupełnij metrykę publikacji. |
+| PZ30 | Brak danych o modelu nazwano dowodem braku błędu. | Zaznacz niewiadomą. |
+
+**Warsztat:** zestaw trzy fikcyjne metryki artykułów: A – model X, 34 uczestników; B – model X, 34 uczestników, ta sama publikacja; C – model Y, liczba uczestników niepodana. Zlicz unikatowe opisane modele (dwa) i nie sumuj liczebności A oraz B. Nie można wyznaczyć łącznej liczby osób z tych danych. Wprowadzaj identyfikator publikacji i modelu jako oddzielne kolumny. Ocena dotyczy jakości interpretacji literatury, a nie doboru sprzętu ani oszacowania stanu zdrowia.
+
 ## Interaktywna powtórka
 
 [Pobierz pakiet H5P](h5p/03_02_cztery_pola_opisu_parametrow_zyciowych.h5p): trzy pytania decyzyjne z informacją zwrotną oraz animacja porządku czterech pól. Alternatywą tekstową są tabele i karty powyżej. Weryfikacja importu w Moodle pozostaje do wykonania.
@@ -105,3 +120,5 @@ Singh i wsp. [4] w metaanalizie z 2024 r. uwzględnili 23 badania pulsoksymetryc
 3. Shi C, Goodall M, Dumville J i wsp. The accuracy of pulse oximetry in measuring oxygen saturation by levels of skin pigmentation: a systematic review and meta-analysis. BMC Med. 2022;20:267. [PMID 35971142](https://pubmed.ncbi.nlm.nih.gov/35971142/), DOI 10.1186/s12916-022-02452-8. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
 
 4. Singh S, Bennett MR, Chen C i wsp. Impact of Skin Pigmentation on Pulse Oximetry Blood Oxygenation and Wearable Pulse Rate Accuracy: Systematic Review and Meta-Analysis. J Med Internet Res. 2024;26:e62769. [PMID 39388258](https://pubmed.ncbi.nlm.nih.gov/39388258/), DOI 10.2196/62769. Odczyt 31.12.2026; parafraza autorska, scenariusze syntetyczne. Recenzja kliniczna otwarta.
+
+5. Leeb G, Auchus I, Law T i wsp. The performance of 11 fingertip pulse oximeters during hypoxemia in healthy human participants with varied, quantified skin pigment. EBioMedicine. 2024;102:105051. [PMID 38458110](https://pubmed.ncbi.nlm.nih.gov/38458110/), DOI 10.1016/j.ebiom.2024.105051. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
