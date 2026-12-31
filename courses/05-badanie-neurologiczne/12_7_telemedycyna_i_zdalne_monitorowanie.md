@@ -1566,3 +1566,21 @@ Prowadzący daje fikcyjne opisy połączeń, bez uruchamiania rzeczywistych usł
 34. WHO; ITU. Implementation toolkit for accessible telehealth services. 2024. [EN][34].
 
 Odczyt 27.12.2026. Odsyłacze bez reprodukcji dokumentów, niezależna recenzja neurologiczna, prawna i dostępności otwarta.
+
+
+## 31. Pracownia dostępności w różnych warunkach organizacyjnych
+
+Asukile i wsp. [35] opisali wdrażanie poradni teleneurologicznej w Lusace w Zambii w okresie pandemii COVID-19. Spośród 323 osób objętych próbą kontaktu telefonicznego udało się dotrzeć do 195. Spośród 179 osiągalnych osób żyjących 133 zgodziły się na telewizytę. Należy odróżnić możliwość nawiązania kontaktu, akceptację formy konsultacji i faktyczne wykonanie odpowiedniego zakresu opieki. Wysoka satysfakcja respondentów nie dowodzi dostępności dla osób, do których nie udało się dotrzeć. Nie przenosimy wykorzystanych w tym projekcie kanałów komunikacji do polskiego systemu bez odrębnej oceny prawnej, bezpieczeństwa i przydatności klinicznej.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| TZ7 | 195 osób osiągalnych nazwano ukończonymi wizytami. | Rozróżnij etapy kontaktu. |
+| TZ8 | Brak połączenia uznano za odmowę. | Zachowaj status nieustalony. |
+| TZ9 | Akceptację formy kontaktu nazwano skutecznością leczenia. | Oddziel punkty końcowe. |
+| TZ10 | Wyniki respondentów przypisano osobom nieosiągalnym. | Ogranicz do rzeczywistej próby. |
+| TZ11 | Narzędzie z innego systemu nazwano automatycznie zgodnym z RODO. | Sprawdź aktualne wymagania. |
+| TZ12 | W realnym zagrożeniu oczekuje się na kolejną próbę kontaktu zdalnego. | Natychmiast wezwać właściwą pomoc 112/999. |
+
+**Warsztat:** 195/323 ≈ 60,4% oznacza osiągalność, a 133/179 ≈ 74,3% akceptację w określonej podgrupie. Przygotuj fikcyjny rejestr statusów i ograniczeń bez użycia prawdziwych danych, nagrań czy połączeń. H5P pozostaje powiązany.
+
+[35] Asukile M, Chishimba L, Chomba M i wsp. Implementation of a Teleneurology Clinic in Zambia during the COVID-19 Pandemic. Ann Neurol. 2022;91(4):445–454. [PMID 35150000](https://pubmed.ncbi.nlm.nih.gov/35150000/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9082463/), DOI 10.1002/ana.26323. EN/Zambia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja neurologiczna otwarta.
