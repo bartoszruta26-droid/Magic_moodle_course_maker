@@ -118,11 +118,36 @@ B: Not yet. The information is unverified. — Jeszcze nie. Informacja nie zosta
 
 **Warsztat:** przygotuj cztery fikcyjne zdania opisujące liczbę opakowań oraz dwa opisujące nieznaną ilość substancji. Partner sprawdza poprawność liczby i zgodności czasownika. Nie używaj prawdziwych produktów ani nie zalecaj ich zastosowania.
 
+### Stacja E — some, any i no: ilość a pewność informacji
+
+Cambridge English Grammar Today [5, 6] opisuje użycie some przede wszystkim w zdaniach twierdzących, a any w pytaniach i przeczeniach. Some może też wystąpić w pytaniu, gdy spodziewamy się odpowiedzi twierdzącej. Any samo nie jest przeczeniem, natomiast no przed rzeczownikiem może wyrazić brak. W dokumentacji stanowiska trzeba jeszcze rozróżnić brak wpisu od potwierdzonego braku produktu. There is no information about the ingredients nie znaczy The product contains no ingredients. Z kolei There are some bottles on the list mówi o wykazie, nie o fizycznej obecności przedmiotów. 
+
+| Karta | Materiał do uzupełnienia (fikcyjny) | Odpowiedź wzorcowa |
+|---|---|---|
+| OP25 | We have ___ empty containers. | some — mamy kilka pustych pojemników. |
+| OP26 | Are there ___ readable labels? | any — czy są jakiekolwiek czytelne etykiety? |
+| OP27 | We do not have ___ confirmed information. | any — nie mamy potwierdzonych informacji. |
+| OP28 | There are ___ batch numbers on this list. | no — na tym wykazie nie ma numerów partii. |
+| OP29 | Could you provide ___ information, please? | some — uprzejma prośba o pewną ilość informacji. |
+| OP30 | No information about ingredients = no ingredients. | Nie; pierwsze zdanie dotyczy informacji, drugie składu. |
+
+**Dialog modelowy (EN/PL):**
+
+A: Is there any information about the cream on the list? — Czy w wykazie są jakiekolwiek informacje o kremie?
+
+B: There is some information about the container, but no readable batch number. — Są pewne informacje o opakowaniu, ale brak czytelnego numeru partii.
+
+A: Can we confirm the ingredients? — Czy możemy potwierdzić składniki?
+
+B: Not from this list. — Nie na podstawie tego wykazu.
+
+**Warsztat:** przygotuj trzy opisy tego samego syntetycznego rejestru: twierdzenie o tym, co odczytano, pytanie o brakujący wpis i przeczenie ograniczone do dostępnego źródła. Partner wskazuje, czy każde zdanie opisuje dokument, przedmiot czy ocenę. Nie oceniaj przydatności produktów wyłącznie na podstawie gramatyki.
+
 ## 4. Zadanie końcowe
 
 W fikcyjnym rejestrze 12 opakowań dziewięć ma potwierdzoną czytelność etykiety, sześć potwierdzony numer partii, pięć oba pola. Oblicz udział kompletnych rekordów: 5/12 × 100% ≈ 41,7%. To miara kompletności zapisu, nie bezpieczeństwa produktów. Przygotuj dwujęzyczny raport czterech pól: nazwa, opakowanie, informacje źródłowe, status. Wpisz pytanie wyjaśniające brak. Nie wykorzystuj realnych danych klientów.
 
-[H5P — Oil, lotion, cream, powder](07_02_02_cztery_pola_opisu_produktu.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela słownictwa i karty OP1–OP24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — Oil, lotion, cream, powder](07_02_02_cztery_pola_opisu_produktu.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela słownictwa i karty OP1–OP30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne słownictwo, gramatykę, rozróżnienie źródła, status i neutralne wyjaśnienie. Nie podawaj zaleceń stosowania, dawek ani technik zabiegowych. Zaliczenie tego ćwiczenia nie nadaje kwalifikacji państwowej. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki językowej.
 
@@ -134,6 +159,9 @@ Po dwa punkty za poprawne słownictwo, gramatykę, rozróżnienie źródła, sta
 3. Cambridge Dictionary. [Requests](https://dictionary.cambridge.org/grammar/british-grammar/requests), EN, odczyt 31.12.2026. Parafraza autorska; dialog i przykłady syntetyczne.
 
 4. Cambridge Dictionary. [Nouns: countable and uncountable](https://dictionary.cambridge.org/uk/grammar/british-grammar/countable-uncountable), EN, odczyt 31.12.2026. Parafraza autorska; dialog i przykłady syntetyczne.
+
+5. Cambridge Dictionary. [Some and any](https://dictionary.cambridge.org/grammar/british-grammar/some-and-any), EN, odczyt 31.12.2026.
+6. Cambridge Dictionary. [Any, część Not any and no](https://dictionary.cambridge.org/grammar/british-grammar/any), EN, odczyt 31.12.2026. Parafrazy autorskie; przykłady syntetyczne.
 
 Parafrazy, przykłady, karty, diagram i grafiki autorskie. Zastąpiono nieadekwatny ogólny szablon masażu treścią językową. Recenzja językowa, BHP i prawna otwarte.
 
