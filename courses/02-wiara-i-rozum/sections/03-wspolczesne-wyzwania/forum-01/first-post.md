@@ -210,3 +210,18 @@ Wybierz kartę K1–K6, wskaż porównywaną cechę, następnie zapisz zdanie, k
 | L6 | Wynik głosowania nazwano dowodem naukowym. | Zbadaj przesłanki i metodę niezależnie od popularności. |
 
 **Warsztat:** opracuj modelowy wpis na forum: hipoteza, obserwacja zgodna, potencjalny kontrprzykład, niewiadoma. Następnie zaproponuj zmianę treści hipotezy albo wyjaśnij, dlaczego dane nadal jej nie rozstrzygają. Nie oceniaj przekonań uczestników. Waga, konfiguracja forum i multimedia bez zmian. Źródło EN, odczyt 30.12.2026; parafrazy i fikcyjne ćwiczenia. Recenzja i Moodle otwarte.
+
+## 14. Runda — warunek konieczny i wystarczający
+
+W [OpenStax Introduction to Philosophy, §5.2](https://openstax.org/books/introduction-philosophy/pages/5-2-logical-statements) oraz [§5.4](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences) omówiono związki warunkowe i ocenę dedukcji. Przy zdaniu „jeżeli A, to B” zachodzenie A wystarcza do B, a B jest warunkiem koniecznym A. Nie wynika z tego, że B wystarcza do A. W nauce trzeba dodatkowo ustalić, czy przesłanka warunkowa jest wiarygodna empirycznie; poprawna forma wnioskowania nie gwarantuje prawdziwości przesłanek.
+
+| Karta | Modelowy argument | Korekta |
+|---|---|---|
+| M1 | Każdy materiał spełniający kryterium X ma datę. Materiał ma datę, więc spełnia X. | Potwierdzanie następnika; mogą istnieć inne materiały z datą. |
+| M2 | Jeśli plik ma wymaganą metrykę, można rozpocząć jej ocenę. Plik jej nie ma, więc nie da się go w żaden sposób ocenić. | Negowanie poprzednika; możliwe inne metody oceny. |
+| M3 | Pojedyncze zgodne przewidywanie uznano za dedukcyjny dowód hipotezy. | Rozdziel przewidywanie i przesłankę o wyłączności wyjaśnienia. |
+| M4 | Prawidłową strukturę argumentu uznano za dowód prawdziwości każdej przesłanki. | Sprawdź również fakty. |
+| M5 | Wniosek faktograficzny ma sam rozstrzygać moralną odpowiedzialność. | Wskaż brak przesłanki normatywnej. |
+| M6 | Błąd logiczny rozmówcy uznano za dowód niższej wartości osoby. | Oceniaj rozumowanie, nie godność. |
+
+**Ćwiczenie:** wybierz M1 albo M2; narysuj dwie kategorie, wskaż ich możliwe przecięcie i zapisz przykład, w którym przesłanki są prawdziwe, a wniosek fałszywy. Następnie zaproponuj brakującą przesłankę, nie przyjmując jej automatycznie za fakt. Zachowaj różnicę między krytyką wniosku a szacunkiem dla jego autora. Źródła EN, odczyt 31.12.2026; karty autorskie. Waga, konfiguracja forum oraz [animowana mapa](h5p/mapa_twierdzenia_nauka_wiara.h5p) bez zmian. Recenzja i Moodle otwarte.
