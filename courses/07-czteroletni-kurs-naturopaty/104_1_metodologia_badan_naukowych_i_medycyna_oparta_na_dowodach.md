@@ -107,7 +107,7 @@ CONSORT 2025, punkt 14 [5], wymaga opisania wcześniej określonych wyników gł
 
 **Ćwiczenie:** fikcyjne pary wyników A: (2,4), (5,6), (7,7). Średnia wartości końcowych wynosi 17/3 ≈ 5,67, natomiast średnia zmian 3/3 = 1. Obliczenia mają różne znaczenie. Przygotuj cztery pola metryki wyniku, wskaż dane brakujące i zapisz zakres wniosku.
 
-[H5P — cztery pola opisu badania](h5p/104_01_cztery_pola_opisu_badania.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: karty EB1–EB24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola opisu badania](h5p/104_01_cztery_pola_opisu_badania.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: karty EB1–EB30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 ## 9. Pracownia E — ślad zmian protokołu i analizy
 
@@ -154,6 +154,21 @@ Punkt 4 CONSORT 2025 [9] dotyczy informacji o możliwości dostępu do danych in
 
 **Warsztat:** z 12 fikcyjnych dossier siedem zawiera słownik, osiem kod, pięć oba. Oba: 41,7%, przynajmniej jedno: 83,3%. To kompletność materiałów, nie wskaźnik poprawności analiz. Ustal sposób dostępu, wersję, warunki i ograniczenia, bez prób dostępu do rzeczywistych danych. H5P pozostaje powiązany.
 
+## 12. Pracownia H — źródła finansowania i faktyczna rola finansującego
+
+CONSORT 2025, punkt 5a [11], wskazuje potrzebę ujawnienia finansowania i innych form wsparcia oraz udziału finansującego w kolejnych elementach badania. Analogicznie SPIRIT 2025, punkt 3c [12], odnosi się do zaplanowanych ról sponsora i finansujących, ich uprawnień decyzyjnych i mechanizmów ograniczania wpływu. Sama informacja o przekazaniu środków nie wyjaśnia, kto analizował dane, interpretował wyniki lub podejmował decyzję o publikacji. W audycie zapisujemy osobno źródło, formę wsparcia, zakres decyzji oraz niejasności. Nie przypisujemy autorowi błędu tylko ze względu na źródło finansowania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| EB25 | Wsparcie rzeczowe pominięto, bo nie było transferu pieniędzy. | Uwzględnij rodzaj wsparcia. |
+| EB26 | Ujawnienie sponsora nazwano opisem jego roli. | Sprawdź odrębne informacje o decyzjach. |
+| EB27 | Plan niezależnej analizy uznano za potwierdzenie wykonania. | Porównaj protokół z raportem. |
+| EB28 | Finansowanie publiczne uznano za gwarancję braku błędów. | Oceń metody i dowody niezależnie. |
+| EB29 | Brak informacji o publikacji nazwano brakiem ograniczeń. | Zachowaj status nieustalony. |
+| EB30 | Z samej nazwy finansującego wyprowadzono wniosek o skuteczności. | Rozdziel przejrzystość i wynik badania. |
+
+**Warsztat:** w dziewięciu fikcyjnych dossier siedem zawiera nazwę finansującego, pięć opisuje jego rolę, cztery oba pola. Kompletność obu: 4/9 ≈ 44,4%, co najmniej jednego: 8/9 ≈ 88,9%. Nie jest to odsetek wiarygodnych wyników. Opracuj porównanie dwóch metryk i wskaż jedno pytanie do wyjaśnienia. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. SPIRIT–CONSORT. SPIRIT 2025 and CONSORT 2025 Statements [Internet]. [cyt. 24.12.2026]. https://www.consort-spirit.org/published-statements
@@ -170,5 +185,8 @@ Punkt 4 CONSORT 2025 [9] dotyczy informacji o możliwości dostępu do danych in
 
 9. CONSORT 2025. [Item 4: Data sharing](https://www.consort-spirit.org/item4-datasharing); [lista kontrolna CONSORT 2025](https://www.bmj.com/content/389/bmj-2024-081123).
 10. SPIRIT 2025. [Item 6: Data sharing](https://www.consort-spirit.org/item6-datasharing). EN, odczyt 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny. Uściślono w pracowni F numer punktu CONSORT według oficjalnej listy.
+
+11. CONSORT 2025. [Item 5a: Sources and roles](https://www.consort-spirit.org/item5a-sourcesoffunding).
+12. SPIRIT 2025. [Item 3c: Role of sponsor and funders](https://www.consort-spirit.org/item3c-roleofsponsorandfunders). EN, odczyt 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
 
 **Status:** opracowanie praktyczne do niezależnego audytu metodologicznego i importu Moodle.
