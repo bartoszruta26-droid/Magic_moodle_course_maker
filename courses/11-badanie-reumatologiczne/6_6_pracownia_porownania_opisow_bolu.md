@@ -150,9 +150,24 @@ Portenoy [9] przedstawił w 2006 r. opracowanie narzędzia przesiewowego ID Pain
 
 **Warsztat:** przygotuj schemat etapów opracowania narzędzia i oceny w kolejnej grupie. Różnica wskaźników 0,73 − 0,69 = 0,04 nie jest różnicą odsetka chorób. Wskaż ograniczenia porównania. Bez ustalania progów, testów na osobach lub decyzji terapeutycznych. H5P pozostaje powiązany.
 
+## 3.7. Stacja I — polska wersja pełna i skrócona
+
+Dwie polskie publikacje walidacyjne [10,11] dotyczą pełnej wersji NPQ-PL i skróconej NPQ-SF-PL. W abstraktach obu opisano 140 osób z bólem przewlekłym, w tym 90 w grupie neuropatycznej i 50 w grupie porównawczej, z identycznym średnim wiekiem. Ta zgodność wskazuje na możliwość wykorzystania tej samej lub pokrywającej się kohorty; nie traktujemy obu prób jako 280 niezależnych osób. Wartości AUC podane dla wersji pełnej i skróconej wynoszą odpowiednio 0,97 i 0,94, natomiast ICC dla powtarzalności 0,635 i 0,631. Są to odrębne właściwości pomiarowe i odrębne wersje narzędzia. Wynik nie jest indywidualnym rozpoznaniem, nie uzasadnia automatycznego wyboru wersji ani ustalania progów w pracowni.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| RB49 | Zsumowano obie liczebności jako odrębne osoby. | Sprawdź możliwość pokrywania kohort. |
+| RB50 | Skróconą i pełną wersję nazwano identycznym narzędziem. | Zachowaj dokładną wersję. |
+| RB51 | AUC nazwano odsetkiem chorych. | Odróżnij miarę klasyfikacji od rozpowszechnienia. |
+| RB52 | Wysoki AUC uznano za wysoką powtarzalność. | Rozdziel AUC i ICC. |
+| RB53 | Wartość punktową z publikacji uznano za zalecenie terapii. | Zachowaj właściwy zakres dowodu. |
+| RB54 | Formularz ma zostać zastosowany do wszystkich kursantów. | Posługuj się jedynie fikcyjną metryką. |
+
+**Warsztat:** różnica AUC wynosi 0,03, a różnica ICC 0,004. Samo odjęcie nie pozwala stwierdzić istotności statystycznej ani równoważności obu wersji. Wymień populację, miarę, wersję i potrzebne dane porównawcze. Nie odtwarzaj chronionych pozycji ani nie testuj osób. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB48. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
+[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB54. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
 
 Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpiecznego przekazania. Uczestnik poprawia błędny opis zamiast dopisywać diagnozę. Docelowy zakres pracowni: 2500–3500 słów; co najmniej połowa praktyki. Niezależna recenzja reumatologiczna i dydaktyczna przed publikacją.
 
@@ -173,5 +188,8 @@ Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpieczne
 8. Mesaroli G, Perruccio AV, Davidge KM, Stinson J. Maintaining validity of neuropathic pain screening tools over time: challenges and opportunities. J Patient Rep Outcomes. 2026;10:139. [PMID 42243582](https://pubmed.ncbi.nlm.nih.gov/42243582/). Odczyt 31.12.2026.
 
 9. Portenoy R. Development and testing of a neuropathic pain screening questionnaire: ID Pain. Curr Med Res Opin. 2006;22(8):1555–1565. [PMID 16870080](https://pubmed.ncbi.nlm.nih.gov/16870080/), DOI 10.1185/030079906X115702. Odczyt 31.12.2026.
+
+10. Translation and cross-cultural adaptation of Polish version of Neuropathic Pain Questionnaire (NPQ-PL) and its comparisons with different questionnaires. [PMID 38175147](https://pubmed.ncbi.nlm.nih.gov/38175147/). Odczyt 31.12.2026.
+11. Szewczyk AK, Jamroz-Wiśniewska A, Rejdak K. Validation analysis of Polish version of Neuropathic Pain Questionnaire - Short Form (NPQ-SF-PL) and assessment of quality of life in patients with chronic neuropathic pain. Neurol Neurochir Pol. 2025;59(1):33–40. [PMID 39530324](https://pubmed.ncbi.nlm.nih.gov/39530324/). Odczyt 31.12.2026.
 
 Parafrazy, siatki, karty, grafiki i animacja autorskie; bez reprodukcji skal i materiałów pacjentów.
