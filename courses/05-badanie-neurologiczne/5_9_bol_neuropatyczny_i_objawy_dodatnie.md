@@ -1339,6 +1339,21 @@ IASP rozróżnia allodynię i hiperalgezję jako zjawiska kliniczne, które same
 
 Z dziesięciu modelowych raportów siedem opisuje bodziec, pięć opisuje odczucie, cztery oba: 40% z oboma, 80% z co najmniej jednym. To kompletność dokumentacji, nie częstość rozpoznania. [H5P: cztery pola opisu bólu](h5p/05_09_cztery_pola_opisu_bolu.h5p) łączy hotspoty, cztery obrazy, autorski GIF i trzy zadania z wyjaśnieniami. Alternatywa: powyższa tabela. Pakiet content-only, renderowanie i import otwarte.
 
+## 20b. Pracownia dokumentacyjna: wersja językowa i trafność narzędzia
+
+Szewczyk i wsp. [26] badali polską adaptację skróconego kwestionariusza NPQ-SF-PL w grupie 140 osób z bólem przewlekłym (90 w grupie bólu neuropatycznego, 50 w grupie porównawczej). Autorzy podali czułość 90% i swoistość 88% w analizowanej próbie oraz ICC 0,631 dla powtarzalności między pomiarami. Trafność klasyfikacji i powtarzalność nie są jednak tym samym. Wyniki odnoszą się do badanej wersji językowej i populacji, a nie do każdej wersji narzędzia i wszystkich osób z dolegliwościami bólowymi. Nie kopiujemy pytań kwestionariusza ani nie przeprowadzamy rzeczywistych badań.
+
+| Karta | Modelowy opis dokumentu | Wniosek |
+|---|---|---|
+| B7 | Wynik polskiej wersji przypisano innej wersji językowej. | Zachowaj dokładną wersję narzędzia. |
+| B8 | Czułość 90% przedstawiono jako prawdopodobieństwo rozpoznania u każdej osoby z dodatnim wynikiem. | Rozróżnij czułość i wartość predykcyjną. |
+| B9 | Wysoki wynik trafności uznano za doskonałą powtarzalność. | Oceń odrębne właściwości pomiarowe. |
+| B10 | Uczestnika proszono o wypełnienie formularza dotyczącego jego bólu. | Użyj wyłącznie fikcyjnej dokumentacji. |
+| B11 | Grupę wybraną do walidacji uznano za reprezentatywną populację Polski. | Uwzględnij sposób doboru. |
+| B12 | Wniosek przesiewowy przedstawiono jako rozpoznanie etiologiczne. | Zachowaj granice interpretacji i kompetencji. |
+
+**Warsztat rachunkowy:** w tej grupie 90/140 ≈ 64,3% osób zaklasyfikowano do grupy neuropatycznej według podziału przyjętego przez autorów. To proporcja w próbie walidacyjnej, nie oszacowanie rozpowszechnienia w populacji. Wskaż nazwę wersji, grupę badaną, dwie różne właściwości pomiarowe i granicę wniosku. Nie wykorzystuj obliczeń do oceny konkretnej osoby. H5P pozostaje powiązany.
+
 ## 21. Bibliografia
 
 1. International Association for the Study of Pain. **Identifying Neuropathic Pain in the Clinic: A Guide for Clinicians.** IASP Global Year 2026; opublikowano 6 kwietnia 2026. Dostęp: https://www.iasp-pain.org/resources/fact-sheets/identifying-neuropathic-pain-in-the-clinic-a-guide-for-clinicians/
@@ -1390,6 +1405,8 @@ Z dziesięciu modelowych raportów siedem opisuje bodziec, pięć opisuje odczuc
 24. Bouhassira D, Attal N. Response to Andrea Truini: Diagnosing a Lesion or Diagnosing Neuropathic Pain? *Eur J Pain.* 2026;30(10):e70435. doi:10.1002/ejp.70435. Dostęp: https://pubmed.ncbi.nlm.nih.gov/42902819/
 
 25. IASP. [Allodynia and Hyperalgesia in Neuropathic Pain](https://www.iasp-pain.org/resources/fact-sheets/allodynia-and-hyperalgesia-in-neuropathic-pain/) oraz [Terminology](https://www.iasp-pain.org/resources/terminology/), EN, odczyt 28.12.2026. Odsyłacze bez reprodukcji.
+
+26. Szewczyk AK, Jamroz-Wiśniewska A, Rejdak K. Validation analysis of Polish version of Neuropathic Pain Questionnaire - Short Form (NPQ-SF-PL) and assessment of quality of life in patients with chronic neuropathic pain. *Neurol Neurochir Pol.* 2025;59(1):33–40. [PMID 39530324](https://pubmed.ncbi.nlm.nih.gov/39530324/), doi:10.5603/pjnns.101185. Odczyt abstraktu 31.12.2026.
 
 ### Uwagi do bibliografii i stosowania narzędzi
 
