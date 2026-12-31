@@ -119,9 +119,24 @@ W materiale informacyjnym GIS z 25.10.2024 [5] rozróżniono dokumenty potwierdz
 
 **Symulacja:** uporządkuj trzy fikcyjne opisy dokumentów według czasu, rodzaju, źródła i zakresu; przygotuj pytanie do osoby właściwej. Nie używaj prawdziwych danych ani dokumentów urzędowych. H5P pozostaje powiązany.
 
+## 4.5. Pracownia G — zakres kompetencji i identyfikacja dokumentu
+
+Artykuł 25 ustawy o PIS w tekście jednolitym z 2024 r. [11] opisuje uprawnienia inspektora związane z prowadzeniem kontroli, w tym dostęp do wymienionych obiektów oraz uzyskiwanie informacji. Artykuł 26 osobno odnosi się do dostępu do mieszkań w określonych ustawowo okolicznościach. Z tego rozróżnienia nie wynika dowolne uprawnienie osoby prowadzącej szkolenie do wejścia do prywatnych pomieszczeń ani pozyskiwania dokumentów. W sprawie rzeczywistej należy sprawdzić aktualne przepisy, ich zastosowanie i właściwość organu, zamiast stosować scenariusz dydaktyczny jako poradę prawną.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PS37 | Uprawnienia inspektora przypisano kursantowi. | Oddziel rolę ustawową od edukacyjnej. |
+| PS38 | Przepisy o zakładzie zastosowano bez analizy do mieszkania. | Zachowaj odrębny zakres i zweryfikuj podstawę. |
+| PS39 | Żądanie informacji pomylono z potwierdzeniem wykonania kontroli. | Rozróżnij rodzaje czynności. |
+| PS40 | Wersję ustawy oznaczono datą odczytu zamiast publikacji. | Zapisz obie daty i sprawdź późniejsze zmiany. |
+| PS41 | Dane osobowe z rzeczywistego dokumentu mają zostać użyte w zadaniu. | Wybierz fikcyjny opis. |
+| PS42 | Pilne zagrożenie ma czekać na wyjaśnienie właściwości. | Nie opóźniaj właściwej pomocy. |
+
+**Symulacja:** uporządkuj trzy abstrakcyjne karty według zakresu obiektu, rodzaju informacji i osoby uprawnionej do jej wyjaśnienia. Zaznacz różnicę między ustawą a dokumentem konkretnej sprawy. Nie wchodź do żadnych pomieszczeń ani nie występuj w imieniu organu. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS6. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
+[H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS42. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
 
 Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompetencji. Błąd polegający na przypisaniu sobie władzy urzędowej lub opóźnianiu pomocy wymaga ponownego omówienia. Docelowo 2500–3500 słów, minimum połowa poświęcona praktyce dokumentacyjnej. Materiał nie nadaje kwalifikacji państwowej ani nie zastępuje rzeczywistego szkolenia BHP.
 
@@ -141,6 +156,8 @@ Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompeten
 9. Ustawa o PIS, art. 29a, 30 i 31. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany. Parafraza autorska; scenariusz syntetyczny.
 
 10. GIS. [Kontrola Państwowej Inspekcji Sanitarnej? Sprawdź zasady!](https://www.gov.pl/web/gis/kontrola-panstwowej-inspekcji-sanitarnej-sprawdz-zasady), 25.10.2024, PL; aktualny odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Ustawa o PIS, art. 25–26. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text/T/D20240416L.pdf#page=15), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany. Parafraza autorska; scenariusz syntetyczny.
 
 PL, odczyt 31.12.2026. Parafrazy, przykłady, grafiki i diagram autorskie. Usunięto nieadekwatny ogólny szablon techniki masażu. Recenzja BHP i prawna otwarte.
 
