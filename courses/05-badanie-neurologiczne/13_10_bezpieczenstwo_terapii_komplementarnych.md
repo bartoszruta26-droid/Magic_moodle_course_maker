@@ -1221,6 +1221,8 @@ Poniższe źródła dobrano z uwzględnieniem regulatorów, instytucji państwow
 
 29. EMA. [Reporting suspected side effects](https://www.ema.europa.eu/en/about-us/what-we-do/safety-medicines/reporting-suspected-side-effects), EN, odczyt 28.12.2026.
 30. EMA. [EudraVigilance web report user guide, EMA/198270/2026](https://www.ema.europa.eu/system/files/documents/regulatory-procedural-guideline/adr_web-report-user-guide-en_2026_v22-en.pdf#page=4), EN; [polski poradnik interpretacji zgłoszeń](https://www.adrreports.eu/docs/Guide_Interpretation%20of%20spontaneous%20ICSRs_PL.pdf). Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
+ 
+31. Geller AI, Shehab N, Weidle NJ i wsp. Emergency Department Visits for Adverse Events Related to Dietary Supplements. N Engl J Med. 2015;373(16):1531–1540. [PMID 26465986](https://pubmed.ncbi.nlm.nih.gov/26465986/), DOI 10.1056/NEJMsa1504267. Odczyt 31.12.2026.
 
 ---
 
@@ -1266,3 +1268,19 @@ W modelu A trzy fikcyjne przypadki obejmują odpowiednio dwa, jeden i trzy rodza
 | BT6 | Karta opisuje nagłe ciężkie pogorszenie przed zgłoszeniem. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999. |
 
 [H5P: cztery pola zgłoszenia](h5p/13_10_cztery_pola_zgloszenia.h5p) — klikalna plansza, etapy, animacja i trzy pytania decyzyjne z indywidualnymi objaśnieniami. Alternatywa: tabela. Nie wprowadzamy prawdziwych danych, nie wysyłamy zgłoszeń i nie zmieniamy leczenia. Pakiet content-only, renderowanie i recenzja otwarte.
+
+## 29.1. Pracownia porównawcza: obserwacja szpitalna a estymacja populacyjna
+
+Geller i wsp. [31] wykorzystali dane nadzoru z 63 amerykańskich oddziałów ratunkowych w latach 2004–2013. Na podstawie 3667 zarejestrowanych przypadków oszacowali roczną liczbę wizyt przypisywanych zdarzeniom związanym z suplementami diety na 23 005 (95% CI 18 611–27 398). Jest to historyczne oszacowanie ważone dla określonego systemu i populacji, nie bezpośrednia liczba wszystkich zarejestrowanych przypadków ani prawdopodobieństwo szkody u użytkownika danego suplementu. Nie przenosimy wyniku na Polskę ani na obecny rok bez odpowiednich danych. W dydaktyce nie ustalamy dawkowania, nie testujemy preparatów i nie oceniamy indywidualnych interakcji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| BT7 | Liczbę zarejestrowanych przypadków utożsamiono z oszacowaniem krajowym. | Zachowaj odrębne jednostki i metody. |
+| BT8 | Roczną estymację nazwano liczbą z jednej placówki. | Sprawdź zasięg i okres. |
+| BT9 | Przedział ufności nazwano zakresem ryzyka każdej osoby. | Rozróżnij niepewność estymacji i ryzyko indywidualne. |
+| BT10 | Dawne dane uznano za aktualny stan w Polsce. | Zachowaj miejsce i czas. |
+| BT11 | Oszacowanie wykorzystano do uzasadnienia samodzielnej zmiany leczenia. | Pozostaw decyzję właściwemu lekarzowi. |
+| BT12 | W faktycznym nagłym zagrożeniu oczekuje się na obliczenie wskaźnika. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** rozpisz metrykę źródła, okresu, obserwowanej liczebności i ważonej estymacji. Wskaż, dlaczego samo dzielenie estymacji przez liczbę suplementów na rynku nie daje indywidualnego ryzyka. Wszystkie karty pozostają syntetyczne. Nie wysyłamy zgłoszeń i nie wykonujemy prób na osobach. H5P pozostaje powiązany.
+
