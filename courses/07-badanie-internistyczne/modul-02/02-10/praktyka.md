@@ -28,6 +28,23 @@
 
 W modelowym zestawie 30 kart 21 zawiera okres zatrudnienia, 18 opis czynności, 15 oba pola. Oblicz odsetek kart z każdym polem (70% i 60%) oraz z oboma (50%). Ile kart zawiera co najmniej jedno z pól? 21 + 18 − 15 = 24, czyli 80%. Pozostałe sześć nie zawiera żadnego. To miara kompletności zapisów, a nie częstość narażenia lub choroby.
 
-**Samoocena:** [H5P cztery pola](wywiad_zawodowy.h5p), trzy pytania i czterostopniowa animacja. Alternatywa tekstowa: karty WZ1–WZ12. Po dwa punkty za poprawne źródło, czas, czynność i opis braku. Nie zmieniamy konfiguracji kursu ani nie orzekamy o zdrowiu uczestników.
+## Stacja C. Zawód, branża i najdłużej wykonywana praca
+
+Model Occupational Data for Health (ODH) NIOSH [4] rozróżnia zajęcie wykonywane przez człowieka i rodzaj działalności organizacji, w której pracuje. Uwzględnia odrębne informacje o konkretnym stanowisku oraz pracy wykonywanej przez najdłuższy okres. Aktualny zawód nie musi być tożsamy z zawodem wykonywanym najdłużej. Również status zatrudnienia jest odrębnym polem. Te pojęcia pomagają uporządkować metrykę jego historii zawodowej, lecz system klasyfikacji amerykański nie zastępuje polskich przepisów i nie potwierdza indywidualnego narażenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WZ13 | W opisie podano branżę, ale pominięto wykonywane zadanie. | Rozdziel sektor i czynność. |
+| WZ14 | Obecne stanowisko nazwano najdłużej wykonywanym bez danych. | Sprawdź okresy. |
+| WZ15 | Dwie równoległe aktywności zawodowe scalono w jeden wpis. | Zachowaj odrębne konteksty. |
+| WZ16 | Osoba obecnie niepracująca została oznaczona jako bez historii pracy. | Oddziel aktualny status od przeszłych danych. |
+| WZ17 | Opis zawodu zastąpiono domysłem o ekspozycji. | Zachowaj źródło i niewiadomą. |
+| WZ18 | Wersję amerykańskiego standardu uznano za akt prawny w Polsce. | Rozróżnij standard informatyczny i prawo. |
+
+**Warsztat:** w modelowej metryce A zajęcie trwało sześć lat, B cztery lata, a C dwa lata i nadal trwa. Najdłużej wykonywana praca to A, aktualna to C. Nie sumuj równoległych okresów bez kontroli ich pokrywania. Przygotuj tabelę z datą, zawodem, branżą i statusem. Nie ustalaj szkodliwości warunków, nie testuj narażenia i nie wydawaj orzeczeń.
+
+**Samoocena:** [H5P cztery pola](wywiad_zawodowy.h5p), trzy pytania i czterostopniowa animacja. Alternatywa tekstowa: karty WZ1–WZ18. Po dwa punkty za poprawne źródło, czas, czynność i opis braku. Nie zmieniamy konfiguracji kursu ani nie orzekamy o zdrowiu uczestników.
 
 Źródła i ograniczenia: [rozdział teoretyczny](rozdzial.md). Cel 2500–3500 słów łącznie, minimum połowa praktyki; dalsze uzupełnienie i niezależna recenzja. H5P wymaga bibliotek z manifestu, import i renderowanie w Moodle niezweryfikowane.
+
+4. NIOSH. [Occupational Data for Health](https://www.cdc.gov/niosh/ehr/odh/), aktualizacja 28.10.2026, EN; odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
