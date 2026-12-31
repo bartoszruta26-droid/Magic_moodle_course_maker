@@ -158,9 +158,24 @@ Worm i wsp. [9] opisali pilotaż europejskiego rejestru ciężkich reakcji alerg
 
 **Warsztat:** przygotuj modelowy opis dwóch rejestrów o odmiennym zasięgu, podając czas, źródło, jednostkę analizy i ograniczenie wyboru przypadków. Nie przeliczaj zaokrąglonego odsetka na dokładną liczbę osób ani nie wykonuj prób alergologicznych. H5P pozostaje powiązany.
 
+## 5.6. Stacja J — rozwój rejestru a zmiana częstości zdarzeń
+
+W publikacji z 2025 r. autorzy rejestru europejskiego [10] podali, że do marca 2024 r. zarejestrowano 16 988 przypadków; około jednej trzeciej stanowiły dzieci. Opisano różnice manifestacji między grupami wieku, w tym reakcje bez objawów skórnych. Jest to późniejszy stan rejestru omawianego w [9], a nie dodatkowa, niezależna kohorta. Wzrost liczby zgłoszeń może zależeć od czasu działania, liczby ośrodków, kryteriów i kompletności zbieranych danych; nie jest sam w sobie dowodem wzrostu zachorowalności. W sytuacji faktycznego zagrożenia życia nie wolno czekać na pojawienie się zmian skórnych lub potwierdzenie rejestrowe.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SO55 | Liczbę z 2014 r. dodano do późniejszego stanu rejestru. | Sprawdź pokrywanie danych; nie sumuj bez podstaw. |
+| SO56 | Liczbę zgłoszeń utożsamiono z zachorowalnością. | Potrzebny mianownik populacji i okres. |
+| SO57 | „Około jednej trzeciej” zamieniono na dokładny licznik. | Zachowaj przybliżony charakter informacji. |
+| SO58 | Datę graniczną rejestru zastąpiono datą publikacji. | Rozdziel oba znaczniki. |
+| SO59 | Brak objawu skórnego uznano za wykluczenie zagrożenia. | Nie opóźniaj właściwej pomocy. |
+| SO60 | Dane z rejestru użyto do ustalenia rozpoznania uczestnika. | Nie oceniaj osób w pracowni. |
+
+**Warsztat:** przygotuj dwie metryki tego samego rejestru z różnymi datami granicznymi. Ustal, czy liczby są skumulowane, jaki jest zakres i jakie informacje są potrzebne do porównania. Bez prowokacji, prób diagnostycznych lub ustalania leczenia. H5P pozostaje powiązany.
+
 ## 6. Samoocena H5P
 
-[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO54. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
+[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO60. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
 
 ## Źródła
 
@@ -180,5 +195,7 @@ Worm i wsp. [9] opisali pilotaż europejskiego rejestru ciężkich reakcji alerg
 8. Gudichsen JH, Bækdal EA, Jessen FB i wsp. Anaphylaxis: first clinical presentation, subsequent referral practise, and suspected elicitor-an observational study. Intern Emerg Med. 2024;19(7):2047–2056. [PMID 38598086](https://pubmed.ncbi.nlm.nih.gov/38598086/). DOI 10.1007/s11739-024-03589-5. Dania, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. Worm M, Moneret-Vautrin A, Scherer K i wsp. First European data from the network of severe allergic reactions (NORA). Allergy. 2014;69(10):1397–1404. [PMID 24989080](https://pubmed.ncbi.nlm.nih.gov/24989080/). DOI 10.1111/all.12475. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. Worm M, Dölle-Bierke S, Faust L, Höfer V. Recent findings from the anaphylaxis registry: Where are we, where do we want to go? Allergol Select. 2025;9:21–27. [PMID 40103666](https://pubmed.ncbi.nlm.nih.gov/40103666/). Odczyt 31.12.2026.
 
 Parafrazy, diagram, karty i grafiki autorskie. Main i oryginalny rozdział niezmienione. Recenzja kliniczna i pedagogiczna, import Moodle otwarte.
