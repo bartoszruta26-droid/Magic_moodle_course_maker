@@ -106,9 +106,24 @@ Przegląd systematyczny metod różnicowania kategorii mechanistycznych bólu mi
 
 **Warsztat:** skonstruuj tabelę trzech umownych kategorii A, B i C. Raport pierwszy dotyczy A i B, drugi B i C; żaden nie bada wprost relacji A i C. Wskaż dwa pokryte pytania i jedno nieustalone. Nie przyznawaj etykiet klinicznych, nie wykonuj badań uczestników i nie dobieraj leczenia.
 
+## 3.5. Stacja G. Konsensus ekspercki a potwierdzenie w badaniu klinicznym
+
+W badaniu Delphi Shraim i wsp. [8] uczestniczyło 49 międzynarodowych ekspertów. Osiągnięto uzgodnienie dotyczące 196 spośród 292 analizowanych cech, w tym wielu cech wspólnych dla dwóch kategorii mechanistycznych. Celem było wyłonienie potencjalnie użytecznych elementów różnicowania w sytuacji braku niezależnego złotego standardu. Uzgodnienie opinii panelu nie oznacza potwierdzenia określonej czułości lub swoistości w populacji klinicznej. Wniosek o przydatności wymaga późniejszego badania adekwatnego do zamierzonego zastosowania. Nie odtwarzamy listy cech ani nie wykorzystujemy ich jako samodzielnych kryteriów rozpoznania.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| MB31 | 49 ekspertów nazwano 49 pacjentami. | Rozdziel uczestników panelu i populację kliniczną. |
+| MB32 | 196 uzgodnionych cech nazwano 196 potwierdzonymi rozpoznaniami. | Zachowaj przedmiot badania. |
+| MB33 | Konsensus został przedstawiony jako czułość. | Nie utożsamiaj rodzaju dowodu z miarą diagnostyczną. |
+| MB34 | Cechę wspólną nazwano swoistą dla jednej kategorii. | Uwzględnij zakres uzgodnienia. |
+| MB35 | Przegląd [7] i Delphi dodano do jednej populacji. | Sprawdź związki źródeł i różne jednostki. |
+| MB36 | Uczestnika zaklasyfikowano na podstawie listy panelu. | Poprzestań na ćwiczeniu dokumentacyjnym. |
+
+**Warsztat:** 196/292 ≈ 67,1% cech osiągnęło konsensus według metody badania. Pozostałe 96 nie oznacza liczby błędów klinicznych. Przygotuj metrykę zawierającą rodzaj źródła, przedmiot uzgodnienia, wynik i wymagane dalsze potwierdzenie. Nie wykonuj prób, nie wywołuj bólu i nie dobieraj leczenia.
+
 ## 4. Ćwiczenie interaktywne H5P
 
-[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D, E i F. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
+[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D, E, F i G. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
 
 ## Źródła
 
@@ -123,5 +138,7 @@ Przegląd systematyczny metod różnicowania kategorii mechanistycznych bólu mi
 6. Häuser W, Kosek E. Nociplastic Pain: Facts, Controversies and Future Tasks. Eur J Pain. 2026;30(1):e70175. [PMID 41294344](https://pubmed.ncbi.nlm.nih.gov/41294344/), DOI 10.1002/ejp.70175. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 7. Methods to discriminate between mechanism-based categories of pain experienced in the musculoskeletal system: a systematic review. [PMID 33136983](https://pubmed.ncbi.nlm.nih.gov/33136983/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi walidacji niniejszych kart.
+
+8. Shraim MA, Sluka KA, Sterling M i wsp. Features and methods to discriminate between mechanism-based categories of pain experienced in the musculoskeletal system: a Delphi expert consensus study. Pain. 2022;163(9):1812–1828. [PMID 35319501](https://pubmed.ncbi.nlm.nih.gov/35319501/), DOI 10.1097/j.pain.0000000000002577. Odczyt 31.12.2026; parafraza bez reprodukcji listy cech.
 
 Wymagana niezależna recenzja kliniczna i pedagogiczna. Grafika i przypadki autorskie; nie wykorzystują danych pacjentów.
