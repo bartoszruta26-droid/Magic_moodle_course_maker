@@ -60,8 +60,25 @@ W *Fratelli tutti* 241 i 244–245 [2] Franciszek odróżnia przebaczenie od prz
 
 **Warsztat:** opracuj fikcyjną kartę sporu dotyczącego harmonogramu oraz oddzielną kartę, w której rozmowa nie jest bezpieczna. Uzasadnij zastosowanie odmiennych dróg. Nie odgrywaj przemocy, nie wymagaj osobistych zwierzeń. H5P pozostaje powiązany.
 
+## 6. Stacja D — pamięć, naprawienie krzywdy i rezygnacja z odwetu
+
+W *Fratelli tutti* 250–251 [3] Franciszek ukazuje możliwość przebaczenia przy zachowaniu pamięci o krzywdach i odrzuceniu logiki zemsty. W formacji istotne jest odróżnienie przebaczenia od zapomnienia, od zwolnienia sprawcy z odpowiedzialności oraz od obowiązkowego przywracania relacji. Nie można domagać się od osoby dotkniętej przemocą, aby szybko deklarowała przebaczenie, spotykała się ze sprawcą lub rezygnowała z ochrony. Dobrowolne poszukiwanie pokoju nie wyklucza sprawiedliwej oceny czynów przez właściwe instytucje. W przypadku zwykłego konfliktu organizacyjnego można natomiast uzgadniać sposób naprawienia błędu bez upokarzania rozmówców.
+
+| Karta | Scenariusz modelowy | Rozwiązanie |
+|---|---|---|
+| KF13 | Poproszono o usunięcie rzetelnej informacji o szkodzie. | Nie utożsamiaj przebaczenia z wymazaniem faktów. |
+| KF14 | Jedyną formą pojednania ma być kontakt ze sprawcą. | Nie narzucaj kontaktu; bezpieczeństwo jest priorytetem. |
+| KF15 | Spór o termin przemienił się w żądanie upokorzenia. | Szukaj proporcjonalnej naprawy, nie odwetu. |
+| KF16 | Odpowiedzialność uznano za sprzeczną z miłosierdziem. | Rozdziel ochronę, naprawę i osobiste przebaczenie. |
+| KF17 | Uczestnika oceniono za niewyrażenie gotowości do rozmowy. | Szanuj odmowę i granice. |
+| KF18 | Realne zagrożenie ma czekać na deklarację pokoju. | Natychmiast uzyskaj właściwą pomoc. |
+
+**Warsztat:** przygotuj modelowe sprostowanie błędnego komunikatu, które zachowuje fakty i nie piętnuje osoby. Oddziel ten przypadek od sytuacji przemocy, której nie odgrywamy. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. *Fratelli tutti*, 226–229. 2020. [Tekst polski](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze, diagram i animacja własne.
 
 2. Franciszek. *Fratelli tutti*, 241, 244–245. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze fikcyjne, recenzja teologiczna i pedagogiczna otwarta.
+
+3. Franciszek. *Fratelli tutti*, 250–251. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja otwarta.
