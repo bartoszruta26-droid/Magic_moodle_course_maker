@@ -143,9 +143,24 @@ Gudichsen i wsp. [8] przeanalizowali retrospektywnie dokumentację osób skierow
 
 **Warsztat:** 226/444 ≈ 50,9%; odsetek dotyczy skierowanej grupy, nie wszystkich zdarzeń alergicznych. Przygotuj notę z czasem pierwszego kontaktu, źródłem następnego dokumentu oraz statusem dalszej oceny. Nie odtwarzaj kryteriów ani nie wykonuj prób na osobach. H5P pozostaje powiązany.
 
+## 5.5. Stacja I — wieloośrodkowy rejestr i różne grupy wieku
+
+Worm i wsp. [9] opisali pilotaż europejskiego rejestru ciężkich reakcji alergicznych z lat 2011–2014. Pięćdziesiąt dziewięć ośrodków z dziesięciu krajów zgłosiło 3333 przypadki; 26,7% dotyczyło osób poniżej 18 lat. W pracy analizowano również różnice między grupami wieku i rodzajami zgłaszanych czynników. Dane dotyczą przypadków kierowanych do uczestniczących specjalistycznych ośrodków, nie wszystkich zdarzeń w tych krajach. Zestawienie nie jest aktualną instrukcją leczenia ani źródłem indywidualnej oceny ryzyka. Przy porównywaniu rejestrów należy zachować okres, definicję przypadku i zakres obserwacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SO49 | 3333 zgłoszenia przeliczono na zdarzenia w całej Europie. | Zachowaj dobór rejestru. |
+| SO50 | 26,7% nazwano częstością reakcji wśród wszystkich dzieci. | Mianownikiem są zgłoszone przypadki. |
+| SO51 | 59 ośrodków nazwano 59 krajami. | Rozdziel jednostki. |
+| SO52 | Dane historyczne opisano jako bieżące. | Wskaż okres. |
+| SO53 | Różnicę grupową wykorzystano do rozpoznania przyczyny u osoby. | Nie przenoś wniosku na przypadek indywidualny. |
+| SO54 | Nagłe rzeczywiste zagrożenie ma czekać na identyfikację czynnika. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj modelowy opis dwóch rejestrów o odmiennym zasięgu, podając czas, źródło, jednostkę analizy i ograniczenie wyboru przypadków. Nie przeliczaj zaokrąglonego odsetka na dokładną liczbę osób ani nie wykonuj prób alergologicznych. H5P pozostaje powiązany.
+
 ## 6. Samoocena H5P
 
-[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO48. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
+[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO54. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
 
 ## Źródła
 
@@ -163,5 +178,7 @@ Gudichsen i wsp. [8] przeanalizowali retrospektywnie dokumentację osób skierow
 7. Clinical Manifestations and Causes of Anaphylaxis. Analysis of 382 Cases from the Anaphylaxis Registry in West Pomerania Province in Poland. [PMID 32316622](https://pubmed.ncbi.nlm.nih.gov/32316622/). Polska, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 8. Gudichsen JH, Bækdal EA, Jessen FB i wsp. Anaphylaxis: first clinical presentation, subsequent referral practise, and suspected elicitor-an observational study. Intern Emerg Med. 2024;19(7):2047–2056. [PMID 38598086](https://pubmed.ncbi.nlm.nih.gov/38598086/). DOI 10.1007/s11739-024-03589-5. Dania, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. Worm M, Moneret-Vautrin A, Scherer K i wsp. First European data from the network of severe allergic reactions (NORA). Allergy. 2014;69(10):1397–1404. [PMID 24989080](https://pubmed.ncbi.nlm.nih.gov/24989080/). DOI 10.1111/all.12475. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Parafrazy, diagram, karty i grafiki autorskie. Main i oryginalny rozdział niezmienione. Recenzja kliniczna i pedagogiczna, import Moodle otwarte.
