@@ -129,9 +129,24 @@ Southerst i wsp. [8] w przeglądzie systematycznym przeanalizowali dziesięć ba
 
 **Warsztat:** 6/10 = 60% przeglądanych badań włączono do wskazanej syntezy; to cecha doboru publikacji, nie miara trafności. Przygotuj modelowy zapis rozróżniający powtórną relację i powtórne kodowanie. Nie wykonuj pomiarów u osób ani nie wnioskuj o rozpoznaniu. H5P pozostaje powiązany.
 
+## 7.2. Pracownia H — jednostka analizy cyfrowych map
+
+Murphy i wsp. [9] w przeglądzie rozpoznawczym z 2025 r. uwzględnili 92 badania stosujące cyfrowe schematy bólu. W 87 badaniach podano przynajmniej jedną miarę pojedynczego rysunku, najczęściej jego rozległość (53 prace), lokalizację (28) lub rozsianie bólu (21). Autorzy odnotowali dużą różnorodność metod. Kategorie nie muszą być rozłączne, a podobne nazwy miar nie dowodzą identyczności definicji. Mapa zbiorcza wielu rysunków nie jest mapą jednej osoby i nie rozstrzyga o przyczynie dolegliwości.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO43 | 92 badania nazwano liczbą osób. | Rozdziel jednostki. |
+| BO44 | 53, 28 i 21 zsumowano jako wyłączne kategorie. | Uwzględnij możliwe nakładanie. |
+| BO45 | Identyczna nazwa miary dowodzi zgodności obliczeń. | Sprawdź operacyjną definicję. |
+| BO46 | Zbiorczą mapę nazwano rysunkiem pojedynczego pacjenta. | Zachowaj poziom agregacji. |
+| BO47 | Brak wersji schematu zastąpiono domysłem. | Zapisz ograniczenie porównania. |
+| BO48 | W rzeczywistym zagrożeniu oczekuje się na analizę obrazu. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** 87/92 ≈ 94,6% badań raportowało przynajmniej jedną miarę pojedynczego rysunku. To częstość raportowania w przeglądzie, nie trafność rozpoznania. Opisz dwie fikcyjne metody agregacji, zaznacz źródło, jednostkę i niewiadome. Nie wykonuj pomiarów na uczestnikach. H5P pozostaje powiązany.
+
 ## 8. Samoocena H5P
 
-[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO48. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakresu interpretacji. Nie wykonuje się rzeczywistych badań ani nie wyznacza progów, diagnozy czy leczenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
@@ -150,5 +165,7 @@ Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakres
 7. Bernhoff G, Landén Ludvigsson M, Peterson G i wsp. The pain drawing as an instrument for identifying cervical spine nerve involvement in chronic whiplash-associated disorders. J Pain Res. 2016;9:397–404. [PMID 27358576](https://pubmed.ncbi.nlm.nih.gov/27358576/), DOI 10.2147/JPR.S104747. EN, abstrakt odczytano 31.12.2026.
 
 8. Southerst D, Côté P, Stupar M, Stern P, Mior S. The reliability of body pain diagrams in the quantitative measurement of pain distribution and location in patients with musculoskeletal pain: a systematic review. J Manipulative Physiol Ther. 2013;36(7):450–459. [PMID 23845196](https://pubmed.ncbi.nlm.nih.gov/23845196/), DOI 10.1016/j.jmpt.2013.05.021. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. Murphy DA, Ali SM, Boudreau SA i wsp. Summary and Analysis of Digital Pain Manikin Data in Adults With Pain Experience: Scoping Review. J Med Internet Res. 2025;27:e69360. [PMID 40844827](https://pubmed.ncbi.nlm.nih.gov/40844827/), DOI 10.2196/69360. Wielka Brytania/Dania, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Parafrazy, przykłady, diagram i grafiki autorskie; bez reprodukcji map klinicznych. Main i rozdział oryginalny niezmienione. Recenzja kliniczna i test Moodle otwarte.
