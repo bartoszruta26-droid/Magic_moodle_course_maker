@@ -185,6 +185,21 @@ W kan. 16 CIC [12] uprawnienie do autentycznej wykładni prawa przypisano prawod
 
 **Warsztat:** zestaw trzy fikcyjne metryki: komentarz dydaktyczny, interpretacja o nieustalonej podstawie i opis indywidualnego aktu. Wskaż adresata, źródło, kompetencję i zakres skutku. Nie sporządzaj aktów urzędowych i nie wydawaj orzeczeń. H5P pozostaje powiązany.
 
+## 6G. Pracownia promulgacji, wejścia w życie i zakresu czasowego
+
+Kanony 7–9 CIC [13] rozróżniają ustanowienie prawa przez promulgację od chwili, w której zaczyna ono obowiązywać. Kan. 8 przewiduje co do zasady publikację ustaw powszechnych w *Acta Apostolicae Sedis* i trzymiesięczną vacatio legis, z określonymi wyjątkami; dla ustaw partykularnych sposób publikacji ustala prawodawca, a termin domyślny wynosi miesiąc po promulgacji, jeżeli nie wskazano innego. Kan. 9 odnosi prawo do przyszłości, chyba że wyraźnie postanowiono inaczej. Datę podpisania, publikacji i obowiązywania trzeba zachować osobno. Nie przenosimy tych zasad automatycznie na polskie prawo cywilne, prawo wschodnie lub regulamin prywatnego stowarzyszenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SN37 | Datę podpisania nazwano datą promulgacji. | Sprawdź sposób i datę publikacji. |
+| SN38 | Publikację utożsamiono w każdej sytuacji z natychmiastowym obowiązywaniem. | Ustal zasady wejścia w życie. |
+| SN39 | Termin domyślny ustawy powszechnej przypisano partykularnej. | Rozróżnij rodzaje norm. |
+| SN40 | Przyjęto działanie wstecz bez podstawy. | Zachowaj zasadę kan. 9 i wyjątki. |
+| SN41 | Prywatny dokument uznano za promulgowaną ustawę. | Ustal prawodawcę i rodzaj aktu. |
+| SN42 | Pytanie o datę uznano za podważanie wiary. | Umożliw rzeczowe wyjaśnienie. |
+
+**Warsztat:** przygotuj trzy fikcyjne metryki dokumentów: data podpisania, promulgacja, przewidziany termin obowiązywania i adresaci. Nie wyliczaj wiążących terminów rzeczywistych spraw bez aktualnego dokumentu i recenzji kompetentnej osoby. H5P pozostaje powiązany.
+
 ## 7. Źródła
 
 1. Konstytucja Rzeczypospolitej Polskiej z 2 kwietnia 1997 r., art. 25, 53. [Tekst urzędowy](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19970780483/U/D19970483Lj.pdf).
@@ -207,3 +222,5 @@ W kan. 16 CIC [12] uprawnienie do autentycznej wykładni prawa przypisano prawod
 11. CIC. [Kan. 20–22, Ecclesiastical laws](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
 
 12. CIC. [Kan. 16 §1–3, Ecclesiastical laws](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
+
+13. CIC. [Kan. 7–9, Ecclesiastical laws](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
