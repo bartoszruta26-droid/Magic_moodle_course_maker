@@ -181,9 +181,24 @@ Hodges i wsp. [12] analizowali dane 350 osób z przewlekłym bólem mięśniowo-
 
 **Warsztat:** przygotuj 20 kart abstrakcyjnych figur, opisanych neutralnymi kategoriami A, B i C przez dwa zespoły. Załóż 16 zgodnych par (80%). Sprawdź, czy same 80% określa zgodność osobno dla każdej kategorii — odpowiedź: nie, potrzebna jest tabela przypisań. Nie jest to analiza bólu ani dane kliniczne. Nie wykonuj prób i nie dobieraj leczenia.
 
+## 3.10. Stacja L. Powtarzalność pomiaru a stabilność grupowania
+
+Verra i wsp. [13] oceniali 204 osoby z przewlekłym bólem mięśniowo-szkieletowym, głównie nieswoistym bólem pleców. Porównano wyniki wielowymiarowego kwestionariusza MPI oraz przypisania do podgrup w dwóch momentach przed rozpoczęciem programu leczenia. Wiarygodność skal oceniano przy pomocy ICC, a stabilność przypisania kategorii za pomocą współczynnika kappa. To odrębne właściwości pomiarowe. MPI nie jest tym samym co klasyfikacja mechanizmów bólu IASP: badanie przywołujemy wyłącznie jako przykład metodologii. Zmiana przypisania może mieć wiele przyczyn i nie dowodzi sama w sobie zmiany biologicznego mechanizmu.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| MB61 | Powtarzalność skali nazwano stabilnością każdej kategorii. | Rozdziel miary. |
+| MB62 | MPI nazwano klasyfikacją mechanistyczną IASP. | Zachowaj odrębne narzędzia. |
+| MB63 | Zmianę kategorii uznano za dowód zmiany mechanizmu. | Sprawdź ograniczenia danych. |
+| MB64 | Wynik jednego okresu przeniesiono na każdy odstęp czasu. | Wskaż warunki porównania. |
+| MB65 | Zgodność przypisania utożsamiono z trafnością. | Potrzeba odrębnych dowodów. |
+| MB66 | Uczestnika oceniono za pomocą narzędzia z artykułu. | Zastąp ocenę fikcyjną kartą. |
+
+**Warsztat:** rozważ 20 kart abstrakcyjnych figur przypisywanych do kategorii A i B w dwóch momentach. W 15 zachowano kategorię (75%). Bez liczebności poszczególnych kategorii nie wyznaczamy kappa. Nie są to dane bólu ani wyniki MPI. Przygotuj metrykę przedmiotu pomiaru, rodzaju powtórzenia, miary i ograniczenia. Nie wykonuj prób na ludziach ani nie ustalaj leczenia.
+
 ## 4. Ćwiczenie interaktywne H5P
 
-[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D, E, F, G, H, I, J i K. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
+[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D, E, F, G, H, I, J, K i L. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
 
 ## Źródła
 
@@ -208,5 +223,7 @@ Hodges i wsp. [12] analizowali dane 350 osób z przewlekłym bólem mięśniowo-
 11. Shraim MA i wsp. Towards a tool to discriminate between pain mechanistic descriptors: expert ranking of clinical features and allocation of weights using a forced choice paradigm. Pain. 2026;167(7):1669–1682. [PMID 42048572](https://pubmed.ncbi.nlm.nih.gov/42048572/), DOI 10.1097/j.pain.0000000000003979. EN, odczyt 31.12.2026. Parafraza autorska; bez reprodukcji kryteriów i wag.
 
 12. Hodges PW i wsp. Toward Validation of Clinical Measures to Discriminate Between Nociceptive, Neuropathic, and Nociplastic Pain: Cluster Analysis of a Cohort With Chronic Musculoskeletal Pain. Clin J Pain. 2025;41:e1281. [PMID 40035192](https://pubmed.ncbi.nlm.nih.gov/40035192/), DOI 10.1097/AJP.0000000000001281. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji kryteriów.
+
+13. Verra ML, Angst F, Staal JB i wsp. Reliability of the Multidimensional Pain Inventory and stability of the MPI classification system in chronic back pain. BMC Musculoskelet Disord. 2012;13:155. [PMID 22916687](https://pubmed.ncbi.nlm.nih.gov/22916687/), DOI 10.1186/1471-2474-13-155. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji skali.
 
 Wymagana niezależna recenzja kliniczna i pedagogiczna. Grafika i przypadki autorskie; nie wykorzystują danych pacjentów.
