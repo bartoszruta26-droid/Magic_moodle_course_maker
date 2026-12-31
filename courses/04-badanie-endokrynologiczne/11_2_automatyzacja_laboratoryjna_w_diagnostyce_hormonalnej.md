@@ -96,7 +96,7 @@ CDC w materiałach programu HoSt [7] rozróżnia średnią różnicę wyników m
 
 **Ćwiczenie:** dla dwóch fikcyjnych różnic w jednostkach symbolicznych −8 i +8 średnia podpisana wynosi 0, średnia różnic bezwzględnych 8. Dla pary −2 i +2 średnia podpisana również wynosi 0, ale średnia różnic bezwzględnych 2. Żadna wartość nie jest progiem klinicznym. Zapisz analit, metodę, datę i ograniczenie raportu.
 
-[H5P — cztery pola opisu automatyzacji](h5p/11_02_cztery_pola_opisu_automatyzacji.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa: AL1–AL30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[H5P — cztery pola opisu automatyzacji](h5p/11_02_cztery_pola_opisu_automatyzacji.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa: AL1–AL36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## 8. Pracownia E — podejrzenie interferencji a jej potwierdzenie
 
@@ -158,6 +158,21 @@ Imamura i wsp. [13] opisali wyniki badań tarczycy w japońskim ośrodku w latac
 
 **Ćwiczenie:** oblicz ilorazy 53/83 044 × 100% ≈ 0,064% oraz 6/116 012 × 100% ≈ 0,005%. Opisz każdą wartość osobno, z analitem, mianownikiem i źródłem. Nie wyprowadzaj z nich rozpoznania ani kryteriów zatwierdzania wyniku; nie wykonuj badań na osobach. H5P pozostaje powiązany.
 
+## 12. Pracownia I — szybkość raportowania i przewidywalność procesu
+
+W ocenie ekonomicznej automatyzacji laboratorium szpitalnego [14] porównano badania chemii klinicznej i immunochemii wykonane w grudniu 2018 r. (1 151 501 oznaczeń) z grudniem 2019 r. (1 182 419 oznaczeń). Średni czas realizacji (TAT) zmniejszył się o 6,1%, 99. percentyl o 13,3%, a współczynnik zmienności TAT o 70%. Odsetki te opisują różne cechy procesu raportowania, nie potwierdzają redukcji liczby błędnych rozpoznań ani jednakowej poprawy wszystkich analitów. Porównanie dwóch okresów nie eliminuje wpływu innych zmian organizacyjnych. W ćwiczeniu nie ustalamy czasu oczekiwania dla realnego pacjenta i nie zmieniamy konfiguracji analizatorów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AL31 | Liczbę oznaczeń nazwano liczbą pacjentów. | Rozdziel jednostki. |
+| AL32 | Średni TAT utożsamiono z 99. percentylem. | Zachowaj odrębne właściwości rozkładu. |
+| AL33 | Spadek zmienności nazwano spadkiem liczby błędów. | Ogranicz do rzeczywistej miary. |
+| AL34 | Wspólny wynik przypisano każdemu oznaczeniu hormonalnemu. | Sprawdź zakres grupowania. |
+| AL35 | Wzrost szybkości uznano za dowód skuteczniejszego leczenia. | Rozdziel proces i wynik zdrowotny. |
+| AL36 | W rzeczywistym zagrożeniu oczekuje się na wskaźnik czasu. | Nie opóźniaj właściwej pomocy. |
+
+**Ćwiczenie:** w dwóch fikcyjnych seriach średnia czasu wynosi 50 i 45 jednostek umownych, a 99. percentyl 120 i 90. Spadki względne wynoszą odpowiednio 10% oraz 25%. Nie są to dane z publikacji ani progi kliniczne. Udokumentuj metrykę, zakres oraz brak informacji o bezpieczeństwie. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. [Laboratory Quality Stepwise Implementation: Quality Management](https://extranet.who.int/lqsi/content/quality-management).
@@ -178,5 +193,7 @@ Imamura i wsp. [13] opisali wyniki badań tarczycy w japońskim ośrodku w latac
 12. Paczkowska K, Otlewska A, Loska O i wsp. Laboratory interference in the thyroid function test. Endokrynol Pol. 2020;71(6):551–560. [PMID 33378071](https://pubmed.ncbi.nlm.nih.gov/33378071/), DOI 10.5603/EP.a2020.0079. Polska, EN. Abstrakty odczytano 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
 
 13. Imamura C, Nishihara E, Fukata S i wsp. Interference in thyroid function tests using the electrochemiluminescence immunoassay. Eur Thyroid J. 2026;15(2):ETJ250396. [PMID 41871538](https://pubmed.ncbi.nlm.nih.gov/41871538/), DOI 10.1530/ETJ-25-0396. Japonia, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
+14. Economic Evaluation of Total Laboratory Automation in the Clinical Laboratory of a Tertiary Care Hospital. [PMID 34374353](https://pubmed.ncbi.nlm.nih.gov/34374353/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 *Przed publikacją wymagana niezależna recenzja laboratoryjna i kliniczna oraz próba importu Moodle.*
