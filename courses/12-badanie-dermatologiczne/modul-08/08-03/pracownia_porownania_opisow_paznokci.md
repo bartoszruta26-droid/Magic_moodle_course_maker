@@ -62,9 +62,24 @@ Vadali i wsp. [2] uwzględnili w metaanalizie 23 badania obejmujące 4404 osoby 
 
 **Warsztat:** różnica punktowa oszacowań czułości to 0,11, czyli 11 punktów procentowych. Samo odjęcie nie określa precyzji różnicy i nie daje podstawy do obliczenia wartości predykcyjnej. Opracuj zwięzłe streszczenie projektu z zaznaczeniem nieobliczalnej swoistości. Nie wykonuj badań, nie pobieraj materiału i nie wybieraj leczenia. H5P pozostaje powiązany.
 
+## 3.2. Stacja D — próba kierowana do pracowni a populacja ogólna
+
+Walling i Sniezek [3] retrospektywnie ocenili materiały od 311 osób przekazane do zakładu patologii w ciągu pięciu lat. W 150 przypadkach odnotowano dodatni wynik histologiczny w kierunku grzybicy paznokci. Nie były to losowo wybrane osoby z populacji ogólnej, lecz grupa z materiałami skierowanymi do określonej pracowni. Nie dysponowano wynikami hodowli i KOH do porównania z histologią. Raportowano związki z rozkładem zmian, lecz nie należy używać ich jako samodzielnych kryteriów rozpoznania ani wyboru terapii.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| PN13 | Udział dodatnich wyników w pracowni nazwano częstością wśród wszystkich mieszkańców. | Zachowaj rzeczywisty mianownik i dobór. |
+| PN14 | Brak danych z hodowli nazwano serią wyników ujemnych. | Nie zastępuj nieznanych wyników zerem. |
+| PN15 | W publikacji oceniono materiały z pięciu lat, opisano jeden dzień. | Rozróżnij datę badania i okres zbierania danych. |
+| PN16 | Rozkład zmian w publikacji nazwano rozpoznaniem pojedynczej osoby. | Zaznacz różnicę między związkiem zbiorczym a decyzją kliniczną. |
+| PN17 | Dane z tego badania dodano do przeglądu bez sprawdzenia pokrywania próby. | Nie zakładaj niezależności źródeł. |
+| PN18 | Fikcyjna karta wymaga pobrania realnej próbki. | Poprzestań na opisach syntetycznych. |
+
+**Rachunek:** 150/311 × 100 = 48,2% dodatnich wyników w opisanej serii. To nie jest oszacowanie rozpowszechnienia grzybicy w populacji. Kursant zapisuje źródło, dobór osób, metodę oraz brakujące porównania. Oceniający sprawdza poprawność mianownika i granic wniosku. Bez wykonywania badań na uczestnikach.
+
 ## 4. Samoocena
 
-[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN12. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
+[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN18. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
 
 Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie granic wnioskowania. Nie ocenia się wyglądu ani zdrowia uczestników. Docelowo 2500–3500 słów, co najmniej połowa praktyki; niezależna recenzja dermatologiczna pozostaje wymagana.
 
@@ -73,3 +88,5 @@ Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie gra
 1. Barzilai A, Greenbaum H, Huszar M i wsp. The Role of Histological Examination of Nail Clipping in the Diagnosis of Onychomycosis. Isr Med Assoc J. 2023;25(2):117–121. [PMID 36841980](https://pubmed.ncbi.nlm.nih.gov/36841980/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz i grafika autorskie.
 
 2. Vadali MV, Gener MA, Fraga GR. Histochemistry Testing for Cutaneous Fungal Infections: A Meta-Analysis. J Cutan Pathol. 2025. [PMID 40464442](https://pubmed.ncbi.nlm.nih.gov/40464442/). DOI 10.1111/cup.14826. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+3. Walling HW, Sniezek PJ. Distribution of toenail dystrophy predicts histologic diagnosis of onychomycosis. J Am Acad Dermatol. 2007;56(6):945–8. [PMID 17368630](https://pubmed.ncbi.nlm.nih.gov/17368630/). Odczyt 31.12.2026.
