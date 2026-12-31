@@ -128,6 +128,21 @@ W zbiorze I kontrast różnic wynosi 10 − 10 = 0 punktów, w II 20 − 0 = 20 
 
 Zaliczenie: dwa poprawne kontrasty, sześć uwag i jedno zdanie o ograniczeniach. Żadnego wniosku o indywidualnym leczeniu, rozpoznaniu lub przydatności rzeczywistego panelu.
 
+## 7. Stacja G. Liczba osób, liczba guzków i wersja testu
+
+W badaniu randomizowanym porównującym techniki molekularne dla niejednoznacznych cytologicznie guzków tarczycy [8] z 2368 osób ocenianych pod kątem udziału 397 spełniło kryteria związane z cytologią, a 346 przydzielono losowo do jednej z dwóch metod. W całej kohorcie kwalifikacyjnej oceniono 3140 guzków, z czego 427 miało niejednoznaczny wynik cytologiczny. Liczba guzków nie jest liczbą osób. Autorzy nie stwierdzili istotnej statystycznie różnicy między porównywanymi wersjami testów w zakresie raportowanej swoistości i PPV. Nie jest to dowód równoważności wszystkich paneli i wszystkich ich wersji. Wyniki nie przesądzają o stanie zdrowia indywidualnej osoby ani o postępowaniu.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| GW1 | 3140 guzków opisano jako 3140 pacjentów. | Rozdziel jednostki. |
+| GW2 | 397 zakwalifikowanych uznano za liczbę randomizowanych. | Zachowaj etapy. |
+| GW3 | Brak istotności statystycznej nazwano dowodem identyczności testów. | Sprawdź projekt i niepewność. |
+| GW4 | Wynik dotyczy wersji testu, ale opisano go jako wynik każdej wersji. | Zachowaj identyfikację metody. |
+| GW5 | PPV przepisano jako odsetek wszystkich osób z chorobą. | Ustal znaczenie mianownika. |
+| GW6 | Ćwiczenie ma posłużyć wyborowi leczenia dla konkretnej osoby. | Poprzestań na analizie źródła. |
+
+**Warsztat:** 346/397 ≈ 87,2% osób spełniających wskazane kryteria przydzielono losowo, natomiast 427/3140 ≈ 13,6% guzków miało w całej kohorcie kwalifikacyjnej niejednoznaczny opis cytologii. Żadna z tych proporcji nie opisuje indywidualnego ryzyka. Przygotuj metrykę etapu, jednostki, wersji testu i ograniczenia. Nie wykonuj badań, nie pobieraj materiału i nie dobieraj postępowania.
+
 ## Bibliografia
 
 1. FDA/NIH Biomarker Working Group. [BEST: Validation](https://www.ncbi.nlm.nih.gov/books/NBK464453/).
@@ -139,5 +154,7 @@ Zaliczenie: dwa poprawne kontrasty, sześć uwag i jedno zdanie o ograniczeniach
 6. FDA/NIH Biomarker Working Group. [BEST: Validated Surrogate Endpoint](https://www.ncbi.nlm.nih.gov/books/NBK453484/). EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 7. FDA/NIH Biomarker Working Group. [BEST: Understanding Prognostic versus Predictive Biomarkers](https://www.ncbi.nlm.nih.gov/books/NBK402284/). EN, odczyt 31.12.2026, odsyłacz do źródła i autorskie liczby.
+
+8. Effectiveness of Molecular Testing Techniques for Diagnosis of Indeterminate Thyroid Nodules: A Randomized Clinical Trial. [PMID 33300952](https://pubmed.ncbi.nlm.nih.gov/33300952/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi rekomendacji testu.
 
 Dostęp 25.12.2026. Do recenzji klinicznej i próby importu Moodle.
