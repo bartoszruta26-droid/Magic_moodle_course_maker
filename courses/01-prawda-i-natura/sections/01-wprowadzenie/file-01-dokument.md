@@ -85,6 +85,21 @@ W [KKK 2488–2492](https://www.vatican.va/content/catechism/en/part_three/secti
 
 **Samokontrola:** przygotuj trzy fikcyjne odpowiedzi: uprzejmą odmowę, prośbę o potwierdzenie uprawnienia do informacji i neutralne skierowanie do osoby odpowiedzialnej. Nie publikuj scenariuszy z rzeczywistymi danymi. Omów różnicę między uczciwością a nieograniczoną jawnością. Nie zmieniono oceny ani konfiguracji kursu. Źródło odczytano 31.12.2026; parafraza i ćwiczenia autorskie.
 
+## 8. Dodatkowy warsztat: niepełna alternatywa i pozorne przyczyny
+
+Podręcznik [OpenStax §5.5 Informal Fallacies](https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies) opisuje m.in. błędy nieuzasadnionego ograniczenia wyboru i przypisywania przyczyn na podstawie zbieżności. Nie każda alternatywa z dwiema możliwościami jest wadliwa: problem pojawia się, gdy bez podstaw wykluczono inne rozwiązania. Podobnie współwystępowanie zdarzeń może być wskazówką do dalszego badania, nie wystarczającym dowodem związku przyczynowego. W ocenie argumentu pytaj, jaka informacja umożliwiłaby sprawdzenie wniosku.
+
+| Karta | Modelowy argument | Kierunek korekty |
+|---|---|---|
+| AW13 | Albo zaakceptujesz każdy punkt programu, albo odrzucasz całość. | Rozważ częściową akceptację i uzasadnione zastrzeżenia. |
+| AW14 | Po zmianie godziny spotkania wzrosła frekwencja, więc tylko godzina była przyczyną. | Rozważ inne czynniki i potrzebę porównania. |
+| AW15 | Dwa niepełne formularze świadczą o wszystkich uczestnikach. | Ogranicz zakres wniosku. |
+| AW16 | Dokument jest wiarygodny, bo autor nazwał go wiarygodnym. | Poszukaj niezależnego uzasadnienia. |
+| AW17 | Brak odpowiedzi potraktowano jako sprzeciw. | Zachowaj status nieustalony. |
+| AW18 | Krytykę tezy zastąpiono oceną osoby. | Odnieś się do treści argumentu. |
+
+**Samokontrola:** dla AW13 zaproponuj trzecią możliwość, a dla AW14 sporządź listę dwóch alternatywnych wyjaśnień. Wskaż, które dane pozwoliłyby je zweryfikować. Nie rozsyłaj wiadomości, nie używaj osobistych danych. Ćwiczenie dobrowolne; nie zmienia kryteriów oceny ani ustawień Moodle. Źródło EN, odczyt 31.12.2026, parafrazy i karty autorskie.
+
 ## Źródła do dalszej lektury
 
 Katechizm Kościoła Katolickiego, nr 2465–2470 oraz 2488–2492 (prawda, uczciwość i granice ujawniania informacji). Jan Paweł II, Veritatis splendor, nr 32–34 (prawda i wolność). Teksty dokumentów Stolicy Apostolskiej zweryfikowano 24.12.2026: [KKK: życie w prawdzie](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.index.html), [KKK: szacunek dla prawdy](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), [Veritatis splendor](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html). Materiał autorski, omówienia i scenariusze nie są cytatami.
