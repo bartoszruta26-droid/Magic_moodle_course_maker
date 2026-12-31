@@ -188,6 +188,21 @@ Tseng i wsp. [15] porównali okresy przed i po konsolidacji pracy oraz automatyz
 
 **Ćwiczenie:** 32,8% − 11,9% = 20,9 punktu procentowego różnicy raportowanych spadków względnych. Bez wartości początkowych nie wyliczymy różnicy w minutach. Opracuj metrykę dwóch fikcyjnych grup, bez ustawiania analizatorów, zatwierdzania raportów lub ingerencji w leczenie. H5P pozostaje powiązany.
 
+## 14. Pracownia K — automatyczna weryfikacja i odrębne jednostki pracy
+
+Çinpolat [16] opisała wdrożenie autoweryfikacji badań chemicznych i immunochemicznych w laboratorium szpitalnym w Turcji. Automatycznie zweryfikowano 71% wyników oznaczeń oraz 21% wyników rozliczanych na poziomie probówek. Odsetek wyników przekraczających ustalony czas zmniejszył się z 6,4% do 5,8%. To odrębne mianowniki i mierniki procesu. Wynik automatycznej weryfikacji nie jest niezależnym potwierdzeniem trafności rozpoznania ani dowodem bezpieczeństwa każdej reguły w odmiennym systemie. Autorzy opisują walidację algorytmów w określonym środowisku. Nie odtwarzamy reguł zatwierdzania ani nie przenosimy ich na rzeczywiste oznaczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AL43 | 71% wyników nazwano 71% wszystkich probówek. | Rozdziel jednostki. |
+| AL44 | Czas przekroczenia granicy nazwano liczbą błędów diagnostycznych. | Przywróć znaczenie wskaźnika. |
+| AL45 | Walidację konkretnego systemu przypisano każdemu wdrożeniu. | Zachowaj kontekst i wersję. |
+| AL46 | Brak zapisu weryfikacji uznano za potwierdzenie prawidłowości. | Oznacz nieustalony status. |
+| AL47 | Automatyczne wydanie wyniku utożsamiono z decyzją kliniczną. | Rozdziel role. |
+| AL48 | Rzeczywiste zagrożenie ma czekać na zmianę reguł. | Nie opóźniaj właściwej pomocy. |
+
+**Ćwiczenie:** różnica 6,4% − 5,8% to 0,6 punktu procentowego; względna redukcja to około 9,4%. Nie obliczamy odsetka prawidłowych rozpoznań. Przygotuj syntetyczny raport z mianownikiem, wersją systemu, okresem oraz niewiadomymi. Nie ustawiaj reguł ani nie zatwierdzaj wyników. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. [Laboratory Quality Stepwise Implementation: Quality Management](https://extranet.who.int/lqsi/content/quality-management).
@@ -212,5 +227,7 @@ Tseng i wsp. [15] porównali okresy przed i po konsolidacji pracy oraz automatyz
 14. Economic Evaluation of Total Laboratory Automation in the Clinical Laboratory of a Tertiary Care Hospital. [PMID 34374353](https://pubmed.ncbi.nlm.nih.gov/34374353/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 15. Tseng CW, Li YC, Lee HS, Tseng YM. Laboratory testing consolidation and total laboratory automation improves service efficiency and effectiveness: a study of a medical center in Taiwan. Lab Med. 2024;55(6):677–685. [PMID 38884132](https://pubmed.ncbi.nlm.nih.gov/38884132/). DOI 10.1093/labmed/lmae044. EN/Tajwan, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+16. Çinpolat HY. The effect of auto-verification on turnaround time for clinical chemistry and immunoassay tests. J Med Biochem. 2026;45(6):1342–1353. [PMID 42781653](https://pubmed.ncbi.nlm.nih.gov/42781653/). DOI 10.5937/jomb0-61380. EN/Turcja, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 *Przed publikacją wymagana niezależna recenzja laboratoryjna i kliniczna oraz próba importu Moodle.*
