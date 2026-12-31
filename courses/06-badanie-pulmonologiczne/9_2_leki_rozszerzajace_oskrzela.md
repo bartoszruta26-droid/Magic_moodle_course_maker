@@ -189,6 +189,21 @@ Mahler i wsp. [10] w wieloośrodkowym prospektywnym badaniu kohortowym 503 stabi
 
 **Warsztat:** przygotuj fikcyjną notatkę o dostępności szkolenia: preferowany format, odnotowana trudność, potwierdzony zakres wyjaśnienia i pytanie do uprawnionego zespołu. Wskaż, dlaczego 71% jest zaokrąglonym odsetkiem i nie należy na jego podstawie podawać dokładnej liczebności bez tabeli źródłowej. H5P pozostaje powiązany.
 
+## 6.7. Pracownia dostępności filmu edukacyjnego i ciągłości kontaktu
+
+Zhu, Qin i Wu [11] opisali prospektywne badanie w Chinach, obejmujące 96 osób w grupie porównawczej oraz 93 w grupie edukacji filmowej udostępnianej poprzez kod QR. Program trwał od hospitalizacji do sześciu miesięcy po wypisie. Porównywano między innymi wyniki oceny techniki korzystania z inhalatorów, kwestionariusze i zadowolenie. Samo otwarcie filmu nie oznacza potwierdzenia umiejętności, a wynik kwestionariusza nie jest niezależnym dowodem skuteczności konkretnego leku. Nie należy przenosić wyniku na każdą populację ani zastępować konsultacji wyłącznie odsyłaczem.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| LI43 | Skan kodu QR uznano za ukończenie szkolenia. | Rozdziel dostęp i potwierdzony zakres edukacji. |
+| LI44 | Brak smartfona nazwano odmową współpracy. | Zapewnij równoważny sposób uzyskania informacji. |
+| LI45 | Poziom satysfakcji opisano jako skuteczność konkretnego preparatu. | Rozdziel punkty końcowe. |
+| LI46 | Okres sześciu miesięcy uznano za gwarantowany efekt. | Zachowaj zakres obserwacji i niepewność. |
+| LI47 | Film nie zawiera autora ani daty. | Skieruj do weryfikacji przed użyciem. |
+| LI48 | Przy realnej ciężkiej duszności należy najpierw obejrzeć film. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj cztery fikcyjne pola zapisu: sposób dostępu, wersja zasobu, status uzgodnienia i kontakt do zespołu. Nie wykonuj inhalacji, nie dobieraj urządzeń ani preparatów. H5P pozostaje powiązany.
+
 ## 7. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -210,3 +225,5 @@ Mahler i wsp. [10] w wieloośrodkowym prospektywnym badaniu kohortowym 503 stabi
 9. Vázquez-González N, Leiva-Fernández J, Cotta-Luque VM i wsp. Effectiveness of an educational intervention about inhalation technique in healthcare professionals in primary care: a cluster randomized trial. Front Pharmacol. 2023;14:1266095. [Artykuł CC BY](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2023.1266095/full), [PMID 37915412](https://pubmed.ncbi.nlm.nih.gov/37915412/). DOI 10.3389/fphar.2023.1266095. EN/Hiszpania, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 10. Mahler DA, Martinez S, Siler TM i wsp. Inhaler Technique in Chronic Obstructive Pulmonary Disease: Patient Impairments and Bronchodilation. Ann Am Thorac Soc. 2026. [PMID 42203682](https://pubmed.ncbi.nlm.nih.gov/42203682/), DOI 10.1093/annalsats/aaoag140. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja kliniczna otwarta.
+
+11. Zhu H, Qin S, Wu M. Video Education Program for Proper use of Inhalation Devices in Elderly COPD Patients. Clin Invest Med. 2023;46(2):E7–17. [PMID 37379166](https://pubmed.ncbi.nlm.nih.gov/37379166/), DOI 10.25011/cim.v46i2.40272. EN/Chiny, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
