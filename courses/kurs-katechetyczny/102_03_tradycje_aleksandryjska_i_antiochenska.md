@@ -180,6 +180,21 @@ W CCEO kan. 203 §1–3 [15] troska biskupa eparchialnego obejmuje wspieranie i 
 
 **Warsztat:** przygotuj czteropolową notę o fikcyjnym projekcie pomocy rodzinom: potrzeba, zakres współpracy, właściwe źródło, granice wniosku. Zapisz, które decyzje wymagają właściwej władzy. Nie ustanawiaj urzędów ani nie przeprowadzaj obrzędów. H5P pozostaje powiązany.
 
+## Pracownia odpowiedzialności za przepowiadanie i katechezę
+
+CCEO kan. 196 §1 [16] określa odpowiedzialność biskupa eparchialnego za przekaz wiary i jej odniesienie do życia moralnego, a także za przestrzeganie prawa dotyczącego posługi słowa, homilii i katechezy. W poznawaniu tradycji aleksandryjskiej i antiocheńskiej warto odróżniać treść nauczania chrześcijańskiego, formę jej objaśniania i odpowiedzialność właściwych osób. Wierność dziedzictwu nie sprowadza się do powtarzania obcojęzycznych formuł bez rozumienia ich znaczenia. Uczestnictwo w warsztacie nie jest powierzeniem urzędu ani upoważnieniem do wykonywania funkcji liturgicznych. Konkretne kompetencje wymagają właściwego aktu i prawa.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| TA55 | Materiał katechetyczny przedstawiono jako nominację kościelną. | Rozdziel edukację i akt prawny. |
+| TA56 | Opis homilii przypisano wszystkim tradycjom jednakowo. | Sprawdź kontekst i właściwe prawo. |
+| TA57 | Znajomość języka uznano za wystarczający dowód kompetencji. | Rozróżnij umiejętność i uprawnienie. |
+| TA58 | Uczestnik nie rozumie określenia liturgicznego. | Zapewnij objaśnienie i źródło bez nacisku. |
+| TA59 | Przekaz tradycji nazwano obowiązkiem zmiany przynależności osoby. | Odróżnij poznanie dziedzictwa od czynności kanonicznej. |
+| TA60 | W ćwiczeniu ujawniono prywatną historię religijną. | Użyj fikcyjnej postaci. |
+
+**Warsztat:** przygotuj cztery pola opisu modelowej katechezy: cel, źródło nauczania, forma objaśnienia i granice kompetencji. Zaproponuj równoważny materiał tekstowy dla osoby, która nie zna języka źródłowego. Nie ustanawiaj urzędów, nie wykonuj obrzędów ani nie oceniaj osobistej wiary. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja generalna, 16 grudnia 2026](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), PL.
@@ -207,3 +222,5 @@ Odczyt wszystkich 30.12.2026. Odsyłacze bez reprodukcji dokumentów. Tekst i za
 14. Jan Paweł II. [CCEO, kan. 199 i 202](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, 1990; odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
 
 15. Jan Paweł II. [CCEO, kan. 203 i 207](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, 1990; odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
+
+16. Jan Paweł II. [CCEO, kan. 196 §1, tekst łaciński](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.pdf#page=40), LA, 1990; odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
