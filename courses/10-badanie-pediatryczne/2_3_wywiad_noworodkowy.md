@@ -189,6 +189,21 @@ Berman i wsp. [11] przeprowadzili wywiady z 15 rodzicami, których doświadczeni
 
 **Warsztat:** opracuj modelową metrykę rozmowy obejmującą pytanie, źródło dokumentu, preferowaną formę wyjaśnienia, etap opieki i właściwy kontakt. Nie przypisuj rodzicowi potrzeb na podstawie domysłu; nie udzielaj instrukcji karmienia, leczenia ani pielęgnacji. H5P pozostaje powiązany.
 
+## 2.3.13. Pracownia interakcji codziennych i rozdzielenia wyników
+
+Labrie i wsp. [12] w przeglądzie systematycznym wybrali 77 publikacji spośród 5586 rekordów. Zestawione badania dotyczyły 6960 rodziców, 693 członków personelu i 300 oddziałów neonatologicznych. Synteza jakościowa i opisowa obejmowała m.in. radzenie sobie rodziców z sytuacją, rozumienie informacji, uczestnictwo, rolę rodzica i ocenę opieki. Autorzy wskazali znaczenie codziennych kontaktów, nie tylko zaplanowanych rozmów. Nie oznacza to, że konkretny komunikat zapewnia określoną poprawę zdrowia niemowlęcia ani że udział rodzica jest obowiązkiem niezależnym od okoliczności.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WN61 | 77 publikacji zapisano jako liczbę oddziałów. | Rozdziel jednostki i etap selekcji. |
+| WN62 | Zadowolenie z rozmowy uznano za wynik leczenia. | Oddziel miarę doświadczenia od stanu klinicznego. |
+| WN63 | Rodzic nie może przybyć na spotkanie. | Uzgodnij dostępną formę kontaktu bez oceny osoby. |
+| WN64 | Dwie relacje rodziców różnią się. | Zachowaj źródło i czas każdej, nie wybieraj przez domysł. |
+| WN65 | Rozmowa odbyła się, ale pytanie pozostaje otwarte. | Odnotuj pytanie i właściwego adresata. |
+| WN66 | W realnym zagrożeniu oczekuje się na odpowiedź administracji. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** opracuj modelowy rejestr trzech kontaktów w różnych dniach, z rozróżnieniem informacji przekazanej, pytania rodzica, uzgodnionego sposobu kontaktu i rzeczywiście potwierdzonej odpowiedzi. Porównaj liczebność publikacji i rekordów (77/5586 około 1,38%); to udział rekordów zakwalifikowanych, nie efekt komunikacji. Wszystkie dane kart są fikcyjne. Nie stosuj ćwiczenia jako instrukcji pielęgnacyjnej ani podstawy oceny rodziców.
+
 ## Interaktywne H5P
 
 Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty WN1–WN6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle pozostaje otwarta.
@@ -217,3 +232,5 @@ Cztery klikalne pola, wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s b
 Źródła EN odczytano 30.12.2026. Parafrazy, diagram i ćwiczenia autorskie; niezależna recenzja kliniczna i próba importu pozostają otwarte.
 
 11. Berman L, Raval MV, Ottosen M i wsp. Parent Perspectives on Readiness for Discharge Home after Neonatal Intensive Care Unit Admission. J Pediatr. 2019;205:98–104.e4. [PMID 30291021](https://pubmed.ncbi.nlm.nih.gov/30291021/), DOI 10.1016/j.jpeds.2018.08.086. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja pediatryczna otwarta.
+
+12. Labrie NHM, van Veenendaal NR, Ludolph RA i wsp. Effects of parent-provider communication during infant hospitalization in the NICU on parents: A systematic review with meta-synthesis and narrative synthesis. Patient Educ Couns. 2021;104(7):1526–1552. [PMID 33994019](https://pubmed.ncbi.nlm.nih.gov/33994019/), DOI 10.1016/j.pec.2021.04.023. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; recenzja pediatryczna otwarta.
