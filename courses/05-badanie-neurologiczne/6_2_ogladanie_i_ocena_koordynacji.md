@@ -1173,6 +1173,23 @@ W modelu A punkt startuje w 0 i osiąga cel 10 w dwóch etapach: 0→5→10. Mod
 
 **Ocena:** rozróżnienie czterech pól i rachunek drogi. [H5P — cztery pola opisu koordynacji](h5p/06_02_cztery_pola_opisu_koordynacji.h5p): numerowana klikalna plansza, etapy, animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela. Pakiet content-only, pilotaż i renderer Moodle otwarte.
 
+## 29. Warsztat: znaczenie zadania i kierunku ruchu w metryce
+
+W badaniu wykorzystującym czujniki ubieralne [17] uczestniczyło 70 osób z ataksją i 27 osób z grupy kontrolnej. Analizowano właściwości podskładowych ruchu w kilku różnych zadaniach. Autorzy wskazali, że uzyskiwane parametry zależą nie tylko od nasilenia zaburzeń, lecz także od rodzaju zadania i kierunku ruchu. Powiązanie modelu z ocenami klinicystów nie świadczy automatycznie o równoważności obu metod lub ich przydatności do rozpoznawania przyczyny zaburzeń. W pracowni nie reprodukujemy procedur badania i nie wykorzystujemy pomiarów rzeczywistych osób.
+
+| Karta | Materiał modelowy | Kierunek rozwiązania |
+|---|---|---|
+| KO7 | Dwie wartości zapisano bez nazwy zadania. | Oznacz ograniczenie porównania. |
+| KO8 | Parametry różnych kierunków uśredniono bez metryki. | Zachowaj warunki i definicje. |
+| KO9 | Korelację z oceną klinicysty nazwano zgodnością indywidualną. | Rozdziel właściwości pomiarowe. |
+| KO10 | Liczbę zadań pomnożono przez osoby i nazwano niezależnymi uczestnikami. | Rozpoznaj powtarzane dane. |
+| KO11 | Wynik modelu uznano za rozpoznanie etiologii. | Zachowaj granice dowodu. |
+| KO12 | Nagłe zaburzenie koordynacji ma czekać na zapis z czujnika. | W sytuacji faktycznej nie opóźniaj pilnej pomocy. |
+
+**Warsztat:** zestaw umowne sekwencje A: 2, 4, 6 oraz B: 6, 4, 2. Mają równą średnią (4), lecz odwrotny przebieg. Nie wiadomo, czy dotyczą tego samego parametru ani warunku, dopóki nie sprawdzimy metryki. Uczestnik opisuje strukturę danych i podaje warunek porównania. Liczby są autorskie, nie określają ataksji ani normy. H5P pozostaje powiązany.
+
+17. Submovements Derived from Wearable Sensors Capture Ataxia Severity and Differ Across Motor Tasks and Directions of Motion. [PMID 40956472](https://pubmed.ncbi.nlm.nih.gov/40956472/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
 ## Uwagi redakcyjne i kliniczne
 
 - Szczegółowe procedury prób kończyn górnych znajdują się w rozdziale 6.3, a kończyn dolnych w rozdziale 6.4. W tym rozdziale celowo nie powielano pełnych instrukcji tych prób.
