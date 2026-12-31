@@ -72,6 +72,25 @@ Wsparcie oddechowe, antybiotykoterapia, płyny i leczenie powikłań wymagają k
 
 Przygotuj SBAR: sytuacja z godziną, istotne tło, aktualna obserwacja (dane i ich ograniczenia), prośba o określony następny krok. Punktacja 0–2 za kontekst i objawy, poprawność skal, poprawny odczyt badań, granice uprawnień oraz adekwatną reakcję alarmową. Próg 8/10; pominięcie zagrożenia wymaga powtórzenia stacji bez względu na wynik. Zaliczenie nie daje uprawnień klinicznych.
 
+## 7. Stacja E — różne perspektywy przebiegu
+
+Bruns i wsp. [6] obserwowali 119 hospitalizowanych osób z pozaszpitalnym zapaleniem płuc o łagodnym lub umiarkowanie ciężkim przebiegu. Porównali osobno ustępowanie nieprawidłowości obrazowych, ocenę poprawy przez lekarza i normalizację wyniku zgłaszanego przez pacjenta. Wyniki tych punktów końcowych różniły się w obserwacji. Dane nie uzasadniają wnioskowania o stanie konkretnej osoby na podstawie jednego z nich ani ustalania terminu powrotu do zdrowia. Nie traktujemy dawnego badania jako aktualnej instrukcji wykonywania obrazowania.
+
+![Trzy perspektywy: opis obrazowania, ocena kliniczna i relacja osoby; każda wymaga daty, źródła, wyniku i ograniczenia.](media/06_03_trzy_perspektywy.svg)
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| ZP1 | Opis RTG pochodzi z wcześniejszej wizyty. | Zachowaj datę, nie przypisuj mu aktualności. |
+| ZP2 | Poprawę jednej miary utożsamiono z ustąpieniem wszystkich trudności. | Rozdziel punkty końcowe. |
+| ZP3 | Relację o zmęczeniu oznaczono jako wynik radiologiczny. | Popraw źródło oraz rodzaj informacji. |
+| ZP4 | Brak późniejszego raportu oznaczono jako wynik prawidłowy. | Zachowaj niewiadomą. |
+| ZP5 | Wynik grupowy przedstawiono jako gwarancję poprawy. | Ogranicz uogólnienie do badanego zbioru. |
+| ZP6 | W rzeczywistym nagłym zagrożeniu oczekuje się na raport. | Nie opóźniaj wezwania 112/999. |
+
+**Warsztat:** w 25 fikcyjnych raportach 18 wskazuje datę, 17 źródło, 13 obie informacje; kompletność obu pól: 52%, tylko data: pięć, tylko źródło: cztery, żadne: trzy. Nie są to dane z badania [6]. Opracuj krótką notę z trzema perspektywami i ograniczeniami porównania. Nie badaj osób, nie interpretuj indywidualnych wyników klinicznych, nie zmieniaj leczenia.
+
+[H5P — cztery pola opisu przebiegu](h5p/06_03_cztery_pola_przebiegu_zapalenia_pluc.h5p): trzy pytania z objaśnieniami i autorska czteroklatkowa infografika GIF (3,2 s, bez pętli). Alternatywa tekstowa: data, źródło, wynik i ograniczenie; karty ZP1–ZP6. Pakiet content-only, wymaga bibliotek z manifestu. Import i dostępność w Moodle pozostają do sprawdzenia. Grafika SVG własna.
+
 ## Bibliografia
 
 1. CDC. About Pneumonia. Aktualizacja 2026. [Źródło](https://www.cdc.gov/pneumonia/about/).
@@ -81,3 +100,5 @@ Przygotuj SBAR: sytuacja z godziną, istotne tło, aktualna obserwacja (dane i i
 5. NICE. Pneumonia: diagnosis and management, QS110, Quality statement 4: Information about community-acquired pneumonia. [Źródło](https://www.nice.org.uk/guidance/qs110/chapter/Quality-statement-4-Information-about-community-acquired-pneumonia).
 
 Dostęp: 24.12.2026. Do niezależnej recenzji pulmonologicznej i próby importu Moodle.
+
+6. Bruns AHW, Oosterheert JJ, El Moussaoui R, Opmeer BC, Hoepelman AIM, Prins JM. Pneumonia recovery; discrepancies in perspectives of the radiologist, physician and patient. J Gen Intern Med. 2010;25(3):203–206. [PMID 19967464](https://pubmed.ncbi.nlm.nih.gov/19967464/); [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2839328/). DOI 10.1007/s11606-009-1182-7. Odczyt 31.12.2026; odsyłacz bez reprodukcji, autorskie ćwiczenia.
