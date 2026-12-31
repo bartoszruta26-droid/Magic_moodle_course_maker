@@ -107,7 +107,7 @@ CONSORT 2025, punkt 14 [5], wymaga opisania wcześniej określonych wyników gł
 
 **Ćwiczenie:** fikcyjne pary wyników A: (2,4), (5,6), (7,7). Średnia wartości końcowych wynosi 17/3 ≈ 5,67, natomiast średnia zmian 3/3 = 1. Obliczenia mają różne znaczenie. Przygotuj cztery pola metryki wyniku, wskaż dane brakujące i zapisz zakres wniosku.
 
-[H5P — cztery pola opisu badania](h5p/104_01_cztery_pola_opisu_badania.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: karty EB1–EB36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola opisu badania](h5p/104_01_cztery_pola_opisu_badania.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: karty EB1–EB42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 ## 9. Pracownia E — ślad zmian protokołu i analizy
 
@@ -184,6 +184,23 @@ CONSORT 2025, punkt 5b [13], dotyczy ujawniania konfliktów interesów autorów 
 
 **Warsztat:** w 16 syntetycznych raportach 10 zawiera wyraźne deklaracje wszystkich autorów, sześć opis zabezpieczeń, cztery oba pola. Kompletność obu pól to 25%, a co najmniej jednego 75%. To cechy dokumentacji, nie odsetek uczciwych autorów ani badań bez błędu. Zapisz zakres, datę, wersję i nieustalone elementy, bez pozyskiwania danych osobowych. H5P pozostaje powiązany.
 
+## 14. Pracownia J — przepływ uczestników, wyłączenia i utrata obserwacji
+
+CONSORT 2025, punkty 22a i 22b [15,16], wymagają przejrzystego przedstawienia liczby uczestników przydzielonych do poszczególnych grup, faktycznie objętych zaplanowaną interwencją oraz uwzględnionych w analizie wyniku głównego. Należy również ujawnić straty i wyłączenia po randomizacji oraz ich powody. Diagram przepływu ułatwia ocenę, lecz sam nie wykazuje, że braki nie obciążają wyniku. Nie wolno traktować osoby, która przerwała interwencję, jako automatycznie utraconej z obserwacji. Uczestnik może nadal dostarczyć dane o wyniku, jeśli jest to zgodne z planem i jego zgodą.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| EB37 | Liczbę przydzielonych utożsamiono z liczbą, która rozpoczęła interwencję. | Rozdziel etapy. |
+| EB38 | Przerwanie interwencji nazwano utratą każdej obserwacji. | Sprawdź dostępność wyników. |
+| EB39 | Z diagramu usunięto osoby wyłączone po przydziale. | Zachowaj ich liczbę i odnotowane powody. |
+| EB40 | Mianownik analizy głównej użyto dla każdego wyniku dodatkowego. | Sprawdź odrębne liczebności. |
+| EB41 | Brak powodu wyłączenia nazwano potwierdzeniem braku szkód. | Zapisz niewiadomą. |
+| EB42 | Kompletny diagram uznano za dowód skuteczności. | Oddziel jakość raportowania od wyniku i ryzyka błędu. |
+
+**Warsztat rachunkowy:** w fikcyjnej grupie 50 osób przydzielono do interwencji, 45 ją rozpoczęło, 42 ukończyły, a dane o wyniku głównym uzyskano od 46 osób. Zgodnie z założeniem modelowym analizę wykonano dla 46 dostępnych wyników. Kompletność wyniku wynosi 46/50 = 92%, a rozpoczęcie interwencji 45/50 = 90%. Cztery osoby nie mają danych o wyniku, natomiast pięć nie rozpoczęło interwencji. Nie zakładaj, że to te same osoby – potrzebna jest informacja o nakładaniu się grup. 
+
+W notatce zapisz liczebności, termin oceny, powód wyłączeń i dostępność danych. Narysuj diagram z osobnymi strzałkami dla przerwania interwencji oraz utraty obserwacji; zaznacz, gdzie w dossier brakuje informacji. Oceniający sprawdza rachunki i umiejętność wskazania niewiadomych, nie ocenia realnego leczenia. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. SPIRIT–CONSORT. SPIRIT 2025 and CONSORT 2025 Statements [Internet]. [cyt. 24.12.2026]. https://www.consort-spirit.org/published-statements
@@ -206,5 +223,8 @@ CONSORT 2025, punkt 5b [13], dotyczy ujawniania konfliktów interesów autorów 
 
 13. CONSORT 2025. [Item 5b: Conflicts of interest](https://www.consort-spirit.org/item5b-manuscriptauthors).
 14. SPIRIT 2025. [Item 7b: Conflicts of interest](https://www.consort-spirit.org/item7b-conflictsofinterest). EN, odczyt 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
+
+15. CONSORT 2025. [Item 22a: Numbers included](https://www.consort-spirit.org/item-22a-randomized).
+16. CONSORT 2025. [Item 22b: Losses and exclusions](https://www.consort-spirit.org/item22b-lossesandexclusions). Odczyt 31.12.2026. Parafrazy i dane syntetyczne autorskie.
 
 **Status:** opracowanie praktyczne do niezależnego audytu metodologicznego i importu Moodle.
