@@ -86,7 +86,7 @@ KDIGO 2024, punkt praktyczny 4.3.1, opisuje znaczenie okresowego przeglądu lek�
 
 **Warsztat:** przygotuj cztery fikcyjne pola raportu: plan, data, źródło, status. W 15 modelowych dokumentach 12 zawiera datę, dziewięć źródło i osiem oba. Oba: 53,3%; tylko data: cztery; tylko źródło: jedna; żadne: dwie. Liczby mówią o kompletności dokumentów, nie o bezpieczeństwie leczenia. Zapisz dwa pytania do zespołu bez wskazywania substancji ani dawek.
 
-[H5P — cztery pola ciągłości opieki](h5p/56_01_cztery_pola_opisu_raportu_nerkowego.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty NE1–NE6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+[H5P — cztery pola ciągłości opieki](h5p/56_01_cztery_pola_opisu_raportu_nerkowego.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty NE1–NE30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
 ## 8. Pracownia F — zrozumienie informacji i ograniczenia dowodów
 
@@ -135,6 +135,21 @@ Furukawa i wsp. [10] ocenili 54 filmy po wyszukaniu 200 materiałów na japońsk
 
 **Warsztat:** opracuj kartę oceny fikcyjnego filmu organizacyjnego: tytuł, autor, data aktualizacji, dostępność, licencja, wynik weryfikacji. 54/200 = 27% to udział filmów ocenionych w tym badaniu, a nie odsetek filmów skutecznych klinicznie. Nie twórz zaleceń indywidualnych, diet ani dawkowania. H5P pozostaje powiązany.
 
+## 11. Pracownia I — ocena informacji wygenerowanej automatycznie
+
+Japońskie badanie Furukawy i wsp. [11] porównało 180 odpowiedzi modeli AI i 88 materiałów przygotowanych przez ekspertów. Średni wynik zrozumiałości był zbliżony (67,2% i 63,4%), przy wartości p=0,06. Taki wynik nie dowodzi równoważności. W ocenie użyteczności w podejmowaniu działań materiały ekspertów otrzymały 37,1%, odpowiedzi AI 27,9%. Różnica wynosi 9,2 punktu procentowego. Badanie oceniało teksty przy użyciu japońskiego PEMAT, a nie skuteczność terapii ani trafność porady w konkretnym przypadku. Nie należy przenosić wyniku na inne języki, wersje modeli lub późniejsze systemy bez odrębnej weryfikacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| NE25 | Nieznamienna różnica nazwana równoważnością. | Odróżnij brak dowodu różnicy od dowodu równoważności. |
+| NE26 | Zsumowano odsetki dwóch grup w celu oceny leczenia. | Wyniki odnoszą się do jakości materiałów. |
+| NE27 | Zrozumiałe zdanie pozbawione źródła uznano za zweryfikowane. | Sprawdź źródło niezależnie od prostoty języka. |
+| NE28 | Ocena wersji modelu została przeniesiona na wszystkie wersje. | Zachowaj datę i warunki badania. |
+| NE29 | Narzędzie generuje indywidualne zalecenia bez kontroli. | Nie dystrybuuj ich jako zweryfikowanego planu. |
+| NE30 | Pilna sytuacja ma czekać na odpowiedź AI. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+**Warsztat:** porównaj dwa fikcyjne, niekliniczne komunikaty o terminie konsultacji. W każdym wskaż cel, źródło, datę, sposób kontaktu i niejasności. Nie generuj rzeczywistych zaleceń dotyczących płynów, leków ani diety. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. KDIGO. Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. 2024. https://kdigo.org/guidelines/ckd-evaluation-and-management/
@@ -153,3 +168,5 @@ Furukawa i wsp. [10] ocenili 54 filmy po wyszukaniu 200 materiałów na japońsk
 Status: rozwijane praktyczne opracowanie podrozdziału 56.1, do recenzji klinicznej i próbnego importu Moodle.
 
 10. Furukawa E, Okuhara T, Okada H i wsp. Evaluating the understandability and actionability of online educational videos on pre-dialysis chronic kidney disease. Nephrology (Carlton). 2023;28(11):620–628. [PMID 37591493](https://pubmed.ncbi.nlm.nih.gov/37591493/), DOI 10.1111/nep.14226. EN, Japonia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Furukawa E, Okuhara T, Suzuki-Chiba H i wsp. The understandability and actionability of AI-generated information for patients with chronic kidney disease. Patient Educ Couns. 2026;147:109546. [PMID 41707517](https://pubmed.ncbi.nlm.nih.gov/41707517/), DOI 10.1016/j.pec.2026.109546. Japonia, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
