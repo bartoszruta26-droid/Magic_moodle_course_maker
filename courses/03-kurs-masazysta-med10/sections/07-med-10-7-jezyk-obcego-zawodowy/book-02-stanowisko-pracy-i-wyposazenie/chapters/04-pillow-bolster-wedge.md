@@ -214,11 +214,35 @@ W angielskiej mowie zależnej przekazujemy treść wypowiedzi, często dostosowu
 
 **Dialog:** „Has the cover been identified?” — „The supplier said that the model was listed, but we have not independently verified it.” — „Could we check the current document?” Przetłumacz i przygotuj zapis pytania w mowie zależnej. Ćwiczenie dotyczy tylko fikcyjnego katalogu; nie sprawdzaj rzeczywistego sprzętu ani nie stosuj go u pacjentów.
 
+## 4.7. Pracownia I — zdania warunkowe i granice deklaracji
+
+Konstrukcje warunkowe pozwalają przedstawić warunek oraz możliwy rezultat [16,17]. W pierwszym okresie warunkowym typowo używa się czasu teraźniejszego w części z *if*, a w części głównej konstrukcji odnoszącej się do przyszłości. *Unless* można rozumieć jako „jeżeli nie” lub „chyba że”. Warunek nie jest potwierdzeniem zdarzenia. W języku zawodowym ćwiczymy wskazywanie, jakie dokumenty będą potrzebne do wyjaśnienia statusu, ale nie wydajemy instrukcji używania sprzętu.
+
+| Autorski przykład EN | PL |
+|---|---|
+| If the label is unclear, we will ask for clarification. | Jeżeli etykieta jest nieczytelna, poprosimy o wyjaśnienie. |
+| If the catalogue changes, we will update the entry. | Jeżeli katalog się zmieni, zaktualizujemy wpis. |
+| Unless the model is confirmed, its status remains unknown. | Dopóki model nie zostanie potwierdzony, jego status pozostaje nieustalony. |
+| If we receive the current document, we can compare the descriptions. | Po otrzymaniu aktualnego dokumentu możemy porównać opisy. |
+| If the two reports differ, we will record the difference. | Jeżeli raporty się różnią, zapiszemy rozbieżność. |
+| If the source is missing, we cannot confirm the information. | Jeżeli nie ma źródła, nie możemy potwierdzić informacji. |
+
+| Karta | Materiał do poprawy | Odpowiedź wzorcowa |
+|---|---|---|
+| PB43 | If the label will change, we will update the entry. | If the label changes, we will update the entry. |
+| PB44 | Unless if the model is confirmed... | Unless the model is confirmed... |
+| PB45 | Warunkową zapowiedź odczytano jako wykonaną czynność. | Zachowaj status warunkowy. |
+| PB46 | Brak źródła nazwano potwierdzeniem. | If the source is missing, the information is unconfirmed. |
+| PB47 | Z notatki wyprowadzono pewność bezpieczeństwa. | Nie rozszerzaj zakresu wniosku. |
+| PB48 | Osobę zmuszono do zgody na zadanie. | Zapewnij równorzędną formę ćwiczenia. |
+
+**Dialog:** „What will you do if the description is incomplete?” — „We will ask for the relevant document.” Przetłumacz i zapisz wersję z *unless*. Zachowaj różnicę między uzyskaniem dokumentu i potwierdzonym wynikiem jego oceny.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB42. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
+[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB48. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
 
-Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów. Dalszy cel 2500–3500 słów, co najmniej połowa ćwiczeń. Nie należy traktować tego kursu jako państwowego potwierdzenia kwalifikacji.
+Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów. Cel 2500–3500 słów, co najmniej połowa ćwiczeń. Nie należy traktować tego kursu jako państwowego potwierdzenia kwalifikacji.
 
 ## Źródła
 
@@ -243,6 +267,9 @@ Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów
 
 14. Cambridge English Grammar Today. [Reported speech: indirect speech](https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech).
 15. Cambridge English Grammar Today. [Reported speech: reporting verbs](https://dictionary.cambridge.org/grammar/british-grammar/reporting-verbs).
+
+16. Cambridge English Grammar Today. [Conditionals](https://dictionary.cambridge.org/grammar/british-grammar/conditional-sentences).
+17. Cambridge English Grammar Today. [Conditionals: other expressions](https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other).
 
 EN, odczyt 31.12.2026. Parafrazy, tłumaczenia, przykłady, karty i dialogi autorskie. Nieadekwatny ogólny szablon masażu zastąpiono specjalistycznym materiałem językowym. 
 
