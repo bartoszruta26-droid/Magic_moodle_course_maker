@@ -1224,6 +1224,21 @@ W dwunastu modelowych kartach dziesięć podaje wersję, osiem stronę, siedem o
 
 [H5P: cztery pola porównywalności](h5p/06_03_cztery_pola_porownywalnosci_fep.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z opisowym feedbackiem. Wspólny autorski szablon graficzny, tekstowa alternatywa w tabeli. Pakiet content-only do pilotażu w Moodle; nie potwierdzono renderowania ani importu.
 
+## 29. Pracownia porównywania miar cyfrowych i wyników zgłaszanych przez pacjenta
+
+Badanie podłużne opisane w [PMID 40888004](https://pubmed.ncbi.nlm.nih.gov/40888004/) (Movement Disorders, 2025) oceniało ilościowe miary ruchu kończyny górnej, ich powtarzalność oraz związki z wynikami zgłaszanymi przez osoby z ataksją. Analiza obejmowała także ocenę zmiany w czasie. Związek statystyczny między miarą ruchową i doświadczeniem osoby nie oznacza, że obie informacje są wymienne. Wysoka powtarzalność nie dowodzi, że dowolny wynik uzyskany innym urządzeniem lub w zmienionych warunkach ma tę samą interpretację. Badawcza czułość na zmianę nie stanowi samodzielnego kryterium leczenia konkretnej osoby.
+
+| Karta | Fikcyjna dokumentacja | Odpowiedź wzorcowa |
+|---|---|---|
+| CG1 | W raporcie zmieniła się miara płynności toru, ale nie opisano funkcjonowania. | Rozdziel obserwację ruchową od doświadczenia osoby. |
+| CG2 | Dwa urządzenia raportują różne jednostki pod podobną nazwą. | Nie porównuj liczb bez weryfikacji definicji. |
+| CG3 | Skala wykazywała dobrą powtarzalność w określonym badaniu. | Nie generalizuj jej na wszystkie zadania i grupy. |
+| CG4 | Związek statystyczny nazwano identycznością dwóch wyników. | Odróżnij korelację od zgodności. |
+| CG5 | Zmianę zaobserwowano w danych grupowych. | Nie traktuj jej jako pewnej zmiany klinicznej konkretnej osoby. |
+| CG6 | W karcie kolejnej wizyty zmienił się wariant zadania. | Zapisz różnicę warunków i ogranicz wnioskowanie. |
+
+**Warsztat:** w dwunastu syntetycznych raportach dziewięć podaje definicję miary cyfrowej, osiem podaje źródło oceny funkcjonowania, sześć oba. Obie informacje zawiera 50%, co najmniej jedną 11/12; jedna karta pozostaje bez obu. To audyt dokumentacji, nie parametr diagnostyczny. H5P z poprzedniej sekcji pozostaje powiązany. Nie wykonujemy prób na uczestnikach ani nie podejmujemy decyzji klinicznych. Źródło EN, odczyt 31.12.2026; parafraza autorska; recenzja neurologiczna otwarta.
+
 ## Uwagi redakcyjne i kliniczne
 
 - Rozdział 6.3 rozwija próby koordynacyjne kończyn górnych. Ogólna obserwacja płynności, dysmetrii, dekompozycji i drżenia została omówiona w rozdziale 6.2.
