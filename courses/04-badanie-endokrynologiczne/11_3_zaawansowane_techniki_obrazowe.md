@@ -78,7 +78,7 @@ W pracy Whybra i wsp. [8] w ramach IBSI porównywano implementacje filtrów stos
 
 **Rachunek:** w abstrakcyjnym modelu 12 konfiguracji ma udokumentowaną wersję algorytmu, 10 ma opis metody wstępnego przetwarzania, osiem oba pola. Przy 16 konfiguracjach kompletność obu pól wynosi 50%; co najmniej jednego 14/16 = 87,5%. Nie oznacza to odsetka klinicznie poprawnych wyników. Uczestnik przygotowuje czteropolową metrykę: metoda, warunki, jednostka, granica wnioskowania. Nie obsługujemy obrazów pacjentów ani nie skanujemy uczestników.
 
-**Samoocena:** [H5P — cztery pola opisu obrazowania](h5p/11_03_cztery_pola_opisu_obrazowania.h5p), trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana 3,2 s. Karty OB1–OB12 stanowią alternatywę tekstową. Import, działanie bibliotek H5P i dostępność pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów.
+**Samoocena:** [H5P — cztery pola opisu obrazowania](h5p/11_03_cztery_pola_opisu_obrazowania.h5p), trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana 3,2 s. Karty OB1–OB18 stanowią alternatywę tekstową. Import, działanie bibliotek H5P i dostępność pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## 7. Pracownia E — zgodność implementacji a zamienność wyników
 
@@ -95,6 +95,21 @@ Lei i wsp. [9] porównali sześć publicznie dostępnych programów radiomicznyc
 
 **Ćwiczenie:** w modelowych dwóch narzędziach pierwsze obsługuje osiem cech, drugie sześć, pięć jest wspólnych; razem dostępnych jest dziewięć różnych cech. Nie wynika z tego zgodność wartości pięciu wspólnych cech. Zapisz nazwę, wersję, status implementacji i ograniczenie. Nie uruchamiaj oprogramowania na danych pacjentów i nie wykonuj badań obrazowych. H5P pozostaje powiązany.
 
+## 8. Pracownia F — zgodność z normą a zgodność w nowych danych
+
+Paquier i wsp. [10] porównali trzy platformy radiomiczne, wykorzystując cyfrowy fantom IBSI oraz dwa zbiory obrazów klinicznych (TK i MRI z odrębnych populacji onkologicznych). Spośród wielu cech trzy narzędzia miały 41 wspólnych; stosowano jednak niejednolite nazewnictwo. Zgodność wyników różniła się między rodzajami cech i modalnościami. W publikacji podkreślono potrzebę ponownej kontroli jakości przy zmianie wersji programu lub dodawaniu modalności. Nie jest to dowód trafności diagnostycznej cechy obrazu dla konkretnej choroby endokrynologicznej. W pracowni ćwiczymy jedynie porównywanie metryk i raportów, bez przetwarzania danych pacjentów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OB13 | Zgodność z fantomem przeniesiono na każdy obraz kliniczny. | Zachowaj warunki walidacji. |
+| OB14 | 41 wspólnych cech nazwano 41 identycznymi wynikami. | Rozdziel dostępność cechy i zgodność wartości. |
+| OB15 | Wynik z TK zastosowano do MRI bez weryfikacji. | Sprawdź modalność. |
+| OB16 | Aktualizację programu uznano za dowód zachowania zgodności. | Zapisz potrzebę ponownej kontroli. |
+| OB17 | Wysoki ICC nazwano czułością diagnostyczną. | Rozróżnij miary. |
+| OB18 | Rezultat techniczny użyto do indywidualnej decyzji klinicznej. | Pozostaw decyzję właściwemu zespołowi. |
+
+**Warsztat:** w fikcyjnej karcie 12 cech jest dostępnych w obu narzędziach, a osiem spełnia założone kryterium zgodności. To 8/12 ≈ 66,7% cech, nie odsetek prawidłowych rozpoznań. Przygotuj opis modalności, wersji, definicji cechy i ograniczeń wyniku. Nie wykonuj rzeczywistych pomiarów obrazowych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. ETA. [Clinical Practice Guidelines for thyroid nodule management](https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/). 2023.
@@ -108,5 +123,7 @@ Lei i wsp. [9] porównali sześć publicznie dostępnych programów radiomicznyc
 8. Whybra P, et al. The Image Biomarker Standardization Initiative: Standardized Convolutional Filters for Reproducible Radiomics and Enhanced Clinical Insights. Radiology. 2024;310(2):e231319. [PMID 38319168](https://pubmed.ncbi.nlm.nih.gov/38319168/). Odczyt 31.12.2026. Parafraza autorska; grafika i karty syntetyczne, animacja ze wspólnego szablonu edukacyjnego.
 
 9. Lei M, et al. Benchmarking Various Radiomic Toolkit Features While Applying the Image Biomarker Standardization Initiative toward Clinical Translation of Radiomic Analysis. J Digit Imaging. 2021;34(5):1156–1170. [PMID 34545475](https://pubmed.ncbi.nlm.nih.gov/34545475/). Odczyt 31.12.2026.
+
+10. Paquier Z, Chao SL, Acquisto A i wsp. Radiomics software comparison using digital phantom and patient data: IBSI-compliance does not guarantee concordance of feature values. Biomed Phys Eng Express. 2022;8(6). [PMID 36049399](https://pubmed.ncbi.nlm.nih.gov/36049399/), DOI 10.1088/2057-1976/ac8e6f. Odczyt 31.12.2026.
 
 *Przed publikacją: niezależna recenzja kliniczna i radiologiczna oraz próba importu Moodle.*
