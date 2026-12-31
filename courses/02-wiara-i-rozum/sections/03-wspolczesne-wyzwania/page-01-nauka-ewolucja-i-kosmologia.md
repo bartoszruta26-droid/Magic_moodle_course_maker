@@ -265,6 +265,21 @@ Zapisz w dwóch zdaniach, czym różni się poprawienie rysunku od zmiany hipote
 
 **Ćwiczenie:** w fikcyjnej karcie zapisano cztery obrazy A1–A4 przypisane jednemu źródłu A oraz dwa obrazy B1–B2 przypisane źródłu B. Liczba obrazów wynosi sześć, liczba modelowych źródeł dwa. Narysuj tabelę przyporządkowania i wskaż, co się zmieni, jeżeli identyfikacja jednego obrazu pozostanie niepewna. To abstrakcyjny przykład, nie dane z teleskopu. Materiał NASA EN odczytano 31.12.2026, odsyłacz bez kopiowania zdjęcia. H5P pozostaje powiązany.
 
+## 17. Warsztat L. Tranzyt planety — obserwacja pośrednia i granice modelu
+
+[NASA — How do you find and confirm a planet?](https://science.nasa.gov/universe/exoplanets/how-do-you-find-and-confirm-a-planet-10-things-about-the-search-for-exoplanets/) opisuje sposób poszukiwania planet przez analizę zmian jasności gwiazdy. Powtarzające się osłabienie sygnału może wskazywać na przejście planety przed tarczą gwiazdy, ale rozważenia wymagają także inne wyjaśnienia. Metoda ma ograniczenia związane m.in. z geometrią obserwacji. Brak zauważonego tranzytu nie oznacza zatem braku planet. W filozofii nauki jest to przykład odróżnienia rejestrowanego zjawiska, hipotezy o jego przyczynie i danych sprawdzających hipotezę. Nie jest to pomiar sensu istnienia świata.
+
+| Karta | Modelowy argument | Korekta |
+|---|---|---|
+| TR1 | Każdy spadek jasności nazwano odkrytą planetą. | Oddziel kandydata od potwierdzonego wniosku. |
+| TR2 | Nie widać spadku jasności, więc planeta nie istnieje. | Uwzględnij geometrię i ograniczenia metody. |
+| TR3 | Zmianę jasności nazwano fotografią planety. | Rozróżnij obserwację bezpośrednią i pośrednią. |
+| TR4 | Dwa przypadki z różnymi okresami uznano za powtórzenie tego samego zjawiska. | Porównaj metrykę czasową. |
+| TR5 | Hipoteza wyjaśniająca uzyskała nazwę pewnego faktu bez dalszych danych. | Zachowaj status i plan weryfikacji. |
+| TR6 | Wniosek fizyczny nazwano odpowiedzią na każde pytanie filozoficzne. | Wskaż odrębne przesłanki. |
+
+**Ćwiczenie:** na fikcyjnej osi czasu sygnał osłabia się w dniach 4, 10 i 16. Odstępy wynoszą sześć dni, co podpowiada hipotezę okresowości, nie dowodzi istnienia planety. Naszkicuj tabelę obserwacji i zapisz dwa pytania o niezależną weryfikację. To dane autorskie, nie pomiar astronomiczny. Źródło EN, odczyt 31.12.2026; bez kopiowania grafik. Istniejące H5P i zasady oceniania bez zmian.
+
 ## Bibliografia
 
 1. Jan Paweł II. Fides et ratio. Encyklika; 14 IX 1998, nr 34 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
