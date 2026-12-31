@@ -49,7 +49,7 @@ Kryteria: rzetelność teologiczna, neutralny język, wolność, ciągłość op
 
 ## 5. Materiał interaktywny
 
-[Pakiet H5P](h5p/61_11_cztery_pola_nadziei_i_opieki.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty NW1–NW6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+[Pakiet H5P](h5p/61_11_cztery_pola_nadziei_i_opieki.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty NW1–NW30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
 ## 6. Pracownia C — modlitwa, troska i towarzyszenie w niepewności
 
@@ -96,6 +96,21 @@ KKK 1517–1519 [6] przedstawia namaszczenie chorych jako sakramentalną celebra
 
 **Warsztat:** przygotuj neutralne objaśnienie dla fikcyjnej osoby, która pyta o możliwość kontaktu z duszpasterzem. Oddziel prośbę, zakres prywatności i troskę medyczną. Nie organizuj rzeczywistych obrzędów, nie kontaktuj się z nikim i nie obiecuj wyleczenia. H5P pozostaje powiązany.
 
+## 9. Pracownia F — wiatyk oraz nadzieja u kresu życia
+
+KKK 1524–1525 [7] przedstawia Eucharystię przyjmowaną jako wiatyk w kontekście przejścia z życia ziemskiego do życia wiecznego. W nauczaniu katolickim pokuta, namaszczenie chorych i Eucharystia jako wiatyk mają znaczenie przygotowania do kresu ziemskiej drogi. Wiatyk nie jest nazwą namaszczenia ani prognozą medyczną. Teologiczna nadzieja na życie wieczne nie oznacza obietnicy, że choroba ustąpi, śmierć zostanie odroczona lub osoba przestanie odczuwać lęk. Duszpasterz może wyjaśnić znaczenie posługi, a właściwy zespół opieki zdrowotnej jej warunki związane ze stanem chorego. Katecheta nie rozstrzyga tych kwestii samodzielnie.
+
+| Karta | Modelowy komunikat | Odpowiedź wzorcowa |
+|---|---|---|
+| NW25 | Wiatyk i namaszczenie uznano za identyczny sakrament. | Rozróżnij znaczenie pojęć. |
+| NW26 | Przyjęcie wiatyku nazwano gwarancją fizycznego wyzdrowienia. | Wyjaśnij różnicę między nadzieją a rokowaniem. |
+| NW27 | Osobę pytano o publiczną deklarację gotowości na śmierć. | Nie wymuszaj osobistego świadectwa. |
+| NW28 | Wsparcie duchowe ma zastąpić opiekę zdrowotną. | Zachowaj odrębne role i ciągłość troski. |
+| NW29 | Osoba chce tylko obecności bliskiej osoby. | Uszanuj prośbę i nie narzucaj obrzędu. |
+| NW30 | W rzeczywistym zagrożeniu oczekuje się na wyjaśnienie pojęcia. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj krótkie objaśnienie znaczenia wiatyku dla fikcyjnej rodziny. Ustal granice informacji, dobrowolność wsparcia i właściwe osoby do dalszej konsultacji. Nie przeprowadzaj rzeczywistych obrzędów, nie wydawaj rokowań. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK. [Skutki sakramentu namaszczenia chorych, 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html). EN, odczyt 30.12.2026.
@@ -109,3 +124,5 @@ Parafrazy, karty, diagram i scenariusz autorskie; recenzja teologiczna i pastora
 5. KKK. [Who receives and who administers this sacrament, 1514–1516](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
 
 6. KKK. [How is this sacrament celebrated?, 1517–1519](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
+
+7. KKK. [Viaticum, the last sacrament of the Christian, 1524–1525](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/v_viaticum_the_last_sacrament_of_the_christian.index.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
