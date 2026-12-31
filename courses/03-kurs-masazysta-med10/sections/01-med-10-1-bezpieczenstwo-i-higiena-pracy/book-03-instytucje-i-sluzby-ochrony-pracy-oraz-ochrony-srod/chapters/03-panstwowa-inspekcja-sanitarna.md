@@ -134,9 +134,24 @@ Artykuł 25 ustawy o PIS w tekście jednolitym z 2024 r. [11] opisuje uprawnieni
 
 **Symulacja:** uporządkuj trzy abstrakcyjne karty według zakresu obiektu, rodzaju informacji i osoby uprawnionej do jej wyjaśnienia. Zaznacz różnicę między ustawą a dokumentem konkretnej sprawy. Nie wchodź do żadnych pomieszczeń ani nie występuj w imieniu organu. H5P pozostaje powiązany.
 
+## 4.6. Pracownia H — tekst obowiązujący i historyczna wersja przepisu
+
+W tekście jednolitym ustawy o PIS z 2024 r. [12] art. 23 odnosi się do kontroli zgodności budowanych obiektów z wymaganiami higienicznymi i zdrowotnymi. W tym samym fragmencie art. 24 oznaczony jest jako uchylony. Czytelnik może natomiast odnaleźć wcześniejszą wersję zawierającą treść art. 24, przykładowo w tekście z 1998 r. [13]. Publikacja dokumentu w oficjalnym źródle nie oznacza, że wszystkie historyczne przepisy w nim zawarte mają nadal moc. W ćwiczeniu nie oceniamy konkretnego lokalu ani nie orzekamy o dopuszczeniu do działalności.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PS43 | Artykuł 24 z dawnej wersji przedstawiono bez daty. | Ustal wersję i status jednostki redakcyjnej. |
+| PS44 | Uchylenie przepisu uznano za uchylenie całej ustawy. | Rozróżnij jednostkę i akt. |
+| PS45 | Wymagania budowlane uznano za pełny wykaz obowiązków placówki. | Zachowaj granice źródła. |
+| PS46 | Data pobrania pliku zastąpiła datę aktu. | Zapisz różne zdarzenia. |
+| PS47 | Kursant ma potwierdzić zgodność rzeczywistego lokalu na podstawie tabeli. | Nie zastępuj właściwej oceny. |
+| PS48 | Bezpośrednie zagrożenie ma czekać na znalezienie dawnej ustawy. | Nie opóźniaj właściwej pomocy. |
+
+**Symulacja:** porównaj dwie fikcyjne metryki aktów prawnych. Wskaż nazwę, datę, wersję, status wskazanego artykułu i elementy wymagające weryfikacji. Nie przygotowuj rozstrzygnięcia administracyjnego, nie wykorzystuj realnych danych. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS42. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
+[H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS48. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
 
 Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompetencji. Błąd polegający na przypisaniu sobie władzy urzędowej lub opóźnianiu pomocy wymaga ponownego omówienia. Docelowo 2500–3500 słów, minimum połowa poświęcona praktyce dokumentacyjnej. Materiał nie nadaje kwalifikacji państwowej ani nie zastępuje rzeczywistego szkolenia BHP.
 
@@ -158,6 +173,9 @@ Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompeten
 10. GIS. [Kontrola Państwowej Inspekcji Sanitarnej? Sprawdź zasady!](https://www.gov.pl/web/gis/kontrola-panstwowej-inspekcji-sanitarnej-sprawdz-zasady), 25.10.2024, PL; aktualny odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 11. Ustawa o PIS, art. 25–26. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text/T/D20240416L.pdf#page=15), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany. Parafraza autorska; scenariusz syntetyczny.
+
+12. Ustawa o PIS, art. 23–24. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text/T/D20240416L.pdf#page=14), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany.
+13. Ustawa o PIS, [historyczny tekst Dz.U. 1998 poz. 575](https://eli.gov.pl/api/acts/DU/1998/575/text.html), odczyt 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
 
 PL, odczyt 31.12.2026. Parafrazy, przykłady, grafiki i diagram autorskie. Usunięto nieadekwatny ogólny szablon techniki masażu. Recenzja BHP i prawna otwarte.
 
