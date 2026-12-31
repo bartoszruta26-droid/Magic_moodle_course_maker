@@ -180,9 +180,24 @@ Searle, Bennett i Tennant [12] przeprowadzili analizę Rascha danych LANSS z wcz
 
 **Warsztat:** opracuj modelową tabelę metryk dwóch narzędzi: pierwotny cel, analizowana populacja, poziom wnioskowania oraz źródło dowodów. Wskaż, której informacji brakuje do uzasadnienia nowego zastosowania. Nie odtwarzaj pozycji kwestionariusza, nie ustalaj progów ani nie oceniaj stanu zdrowia. H5P pozostaje powiązany.
 
+## 3.9. Stacja K — zmodyfikowana wersja narzędzia i odrębna walidacja
+
+Packham i wsp. [13] wykorzystali dane przekrojowe 624 osób z różnymi postaciami bólu neuropatycznego do oceny właściwości pomiarowych painDETECT w modelu Rascha. Opisane dopasowanie uzyskano po modyfikacjach skali, a autorzy wskazali konieczność dalszej weryfikacji trafności i zdolności do wykrywania zmian w warunkach klinicznych. Wyniku dla zmodyfikowanej wersji nie wolno przenosić automatycznie na pierwotny kwestionariusz ani na wszystkie populacje reumatologiczne. Analiza przekrojowa nie dostarcza samodzielnie dowodu przewidywania odpowiedzi na leczenie. W ćwiczeniu nie reprodukujemy chronionych pozycji, modyfikacji punktacji ani progów klasyfikacji.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| RB61 | Wynik wersji zmodyfikowanej przypisano oryginałowi. | Zachowaj wersję narzędzia. |
+| RB62 | Dane przekrojowe nazwano obserwacją zmian po terapii. | Ustal typ badania. |
+| RB63 | Dopasowanie modelu uznano za dowód indywidualnej diagnozy. | Rozróżnij właściwości pomiarowe i rozpoznanie. |
+| RB64 | Własną zmianę formularza uznano za zwalidowaną. | Nie przenoś automatycznie właściwości. |
+| RB65 | Wszystkie grupy chorobowe uznano za identyczne. | Zachowaj zakres populacji. |
+| RB66 | W ćwiczeniu proponuje się samodzielny dobór progu. | Nie ustalaj progów ani nie testuj osób. |
+
+**Warsztat:** przygotuj metrykę dwóch fikcyjnych wersji narzędzia opisujących tę samą cechę. Jednej przypisz wyłącznie badanie przekrojowe, drugiej brak odniesienia do wersji. Wymień, jakie informacje są potrzebne, aby porównać wyniki. Nie twórz rzeczywistych skal ani nie interpretuj objawów uczestników. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB60. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
+[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB66. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
 
 Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpiecznego przekazania. Uczestnik poprawia błędny opis zamiast dopisywać diagnozę. Docelowy zakres pracowni: 2500–3500 słów; co najmniej połowa praktyki. Niezależna recenzja reumatologiczna i dydaktyczna przed publikacją.
 
@@ -208,5 +223,7 @@ Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpieczne
 11. Szewczyk AK, Jamroz-Wiśniewska A, Rejdak K. Validation analysis of Polish version of Neuropathic Pain Questionnaire - Short Form (NPQ-SF-PL) and assessment of quality of life in patients with chronic neuropathic pain. Neurol Neurochir Pol. 2025;59(1):33–40. [PMID 39530324](https://pubmed.ncbi.nlm.nih.gov/39530324/). Odczyt 31.12.2026.
 
 12. Searle RD, Bennett MI, Tennant A. Can neuropathic screening tools be used as outcome measures? Pain Med. 2011;12(2):276–281. [PMID 21223498](https://pubmed.ncbi.nlm.nih.gov/21223498/), DOI 10.1111/j.1526-4637.2010.01037.x. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
+13. Packham TL, Cappelleri JC, Sadosky A, MacDermid JC, Brunner F. Measurement properties of painDETECT: Rasch analysis of responses from community-dwelling adults with neuropathic pain. BMC Neurol. 2017;17:48. [PMID 28259159](https://pubmed.ncbi.nlm.nih.gov/28259159/), DOI 10.1186/s12883-017-0825-2. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 Parafrazy, siatki, karty, grafiki i animacja autorskie; bez reprodukcji skal i materiałów pacjentów.
