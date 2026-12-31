@@ -181,6 +181,21 @@ W wytycznej raportowania CONSORT Harms 2022 [13] podkreślono potrzebę przejrzy
 
 **Warsztat:** w modelowych kartach grupy A 6 z 20 zawiera zgłoszenie co najmniej jednego zdarzenia, a 3 nie mają informacji. Ustal odsetek kart z potwierdzonym zgłoszeniem (30%) i odsetek braków (15%). Nie uznawaj pozostałych danych za dowód bezpieczeństwa ani nie wyliczaj efektu interwencji. Nie wykonuj praktyk ani nie testuj uczestników. H5P pozostaje powiązany.
 
+## 7.9. Pracownia L — grupa porównawcza i odpowiedzi w późniejszym okresie
+
+W analizie badania LAMP [15] porównywano zgłaszane pogorszenie psychologiczne i fizyczne między grupami randomizowanego projektu dotyczącego osób z przewlekłym bólem. Analiza obejmowała 708 uczestników, którzy wypełnili ankietę kontrolną po dziesięciu tygodniach. W grupie zwykłej opieki niektóre rodzaje pogorszenia zgłaszano częściej niż w grupach badanych programów. Nie jest to dowód, że każda forma praktyki ma identyczny profil bezpieczeństwa ani że każde zgłoszone zdarzenie zostało wywołane konkretną interwencją. Osoby odpowiadające w ankiecie kontrolnej należy odróżniać od całej pierwotnej próby. Nie lekceważymy relacji o dyskomforcie i nie wymuszamy kontynuacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| RE49 | Liczbę odpowiedzi kontrolnych nazwano pełną liczebnością randomizowaną. | Zachowaj rzeczywisty mianownik. |
+| RE50 | Zdarzenia w grupie porównawczej pominięto. | Uwzględnij wszystkie raportowane grupy. |
+| RE51 | Wynik jednego programu rozszerzono na każdą praktykę. | Ogranicz zakres wniosku. |
+| RE52 | Różnicę grupową nazwano gwarancją indywidualnego bezpieczeństwa. | Oddziel oba poziomy wnioskowania. |
+| RE53 | Brak odpowiedzi osoby uznano za brak dolegliwości. | Zapisz niewiadomą. |
+| RE54 | Odmowę udziału przedstawiono jako niepowodzenie uczestnika. | Zachowaj dobrowolność bez oceniania. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki relacji zawierające nazwę grupy, okres, status odpowiedzi i granicę wniosku. Nie obliczaj różnicy ryzyka bez kompletnych mianowników, nie wykonuj praktyk ani nie odtwarzaj trudnych doświadczeń. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. NCCIH. Relaxation Techniques: What You Need To Know. [Informacje](https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know).
@@ -205,5 +220,7 @@ W wytycznej raportowania CONSORT Harms 2022 [13] podkreślono potrzebę przejrzy
 
 13. Junqueira DR i wsp. CONSORT Harms 2022 statement, explanation, and elaboration: updated guideline for the reporting of harms in randomized trials. J Clin Epidemiol. 2023;158:149–165. [PMID 37100738](https://pubmed.ncbi.nlm.nih.gov/37100738/).
 14. CONSORT 2025 statement: Updated guideline for reporting randomised trials. [PMID 40228477](https://pubmed.ncbi.nlm.nih.gov/40228477/). Odczyt obu źródeł 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
+15. Do mindfulness interventions cause harm? Findings from the Learning to Apply Mindfulness to Pain (LAMP) Pragmatic Clinical Trial. [PMID 39514882](https://pubmed.ncbi.nlm.nih.gov/39514882/), 2024. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne, bez zaleceń indywidualnych.
 
 Materiał programu czteroletniego do niezależnej recenzji i próby importu Moodle.
