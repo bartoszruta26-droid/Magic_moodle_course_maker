@@ -83,6 +83,21 @@ W badaniu Feldon i wsp. [5] z rejestru Myovision uwzględniono 1715 osób z idio
 
 **Warsztat:** opracuj zapis fikcyjnego przypadku obejmujący relację o pracy, funkcjonowaniu domowym, dobrostanie i ograniczeniu porównania. Zachowaj źródło każdej informacji; nie reprodukuj kwestionariusza, nie stosuj progów diagnostycznych ani zaleceń leczniczych. H5P pozostaje powiązany.
 
+## 7. Stacja właściwości pomiarowych i zmiany w czasie
+
+Keret i wsp. [6] ocenili właściwości pomiarowe SF-36 u 105 osób z idiopatycznymi miopatiami zapalnymi, rekrutowanych z dwóch prób klinicznych i jednego badania obserwacyjnego. Analizowano między innymi dane z początku obserwacji, trzeciego i szóstego miesiąca. Zmiany w MMT-8 wiązały się ze zmianami domen fizycznych SF-36. Autorzy przedstawili wstępne oszacowania klinicznie istotnej różnicy. Nie są one równoznaczne z uniwersalną regułą interpretacji każdej domeny, populacji lub jednostki. Rzetelność powtórnego pomiaru, trafność konstruktu i zdolność do wykrywania zmiany odpowiadają na różne pytania. Nie reprodukujemy instrumentów ani nie przeprowadzamy rzeczywistych badań.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MF31 | Trzy projekty uznano za trzy osoby. | Rozdziel jednostki. |
+| MF32 | Wyniki z trzech terminów dodano jako unikatowych uczestników. | Zachowaj powtarzalność pomiarów. |
+| MF33 | Korelację zmian uznano za pełną zgodność jednostek. | Rozdziel skalę i właściwość. |
+| MF34 | Wstępne oszacowanie nazwano uniwersalnym progiem. | Zachowaj zakres i niepewność. |
+| MF35 | Ocenę domeny fizycznej utożsamiono z pełną jakością życia. | Zachowaj odrębne domeny. |
+| MF36 | Fikcyjna karta ma rozstrzygać o leczeniu. | Nie; skieruj pytanie właściwemu zespołowi. |
+
+**Ćwiczenie:** dwie modelowe serie A=(2,4,6) i B=(2,5,7) różnią się przy drugim i trzecim zapisie. Wskaż daty, źródło i jednostkę; liczby umowne nie są wynikami SF-36. Nie ustalaj progów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Jensen KY, Alcazar J, Aagaard P i wsp. [Premature ageing in myositis: Impairments in physical function, muscle power and body composition](https://pubmed.ncbi.nlm.nih.gov/42762544/). Semin Arthritis Rheum. 2026;81:153073. DOI: 10.1016/j.semarthrit.2026.153073. [Kopenhaski profil publikacji i pełny tekst CC BY](https://researchprofiles.ku.dk/en/publications/premature-ageing-in-myositis-impairments-in-physical-function-mus/). EN, odczyt 30.12.2026. Parafraza autorska; bez reprodukcji tabel i instrumentów.
@@ -96,3 +111,5 @@ Recenzja kliniczna, pedagogiczna, uzgodnienie wersji rozdziału i import Moodle 
 4. Ponyi A, Borgulya G, Constantin T i wsp. Functional outcome and quality of life in adult patients with idiopathic inflammatory myositis. Rheumatology (Oxford). 2005;44(1):83–88. [PMID 15381789](https://pubmed.ncbi.nlm.nih.gov/15381789/), DOI 10.1093/rheumatology/keh404. EN/Węgry, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 5. Feldon M, Noroozi Farhadi P, Brunner HI i wsp. Predictors of Reduced Health-Related Quality of Life in Adult Patients With Idiopathic Inflammatory Myopathies. Arthritis Care Res (Hoboken). 2017;69(11):1743–1750. [PMID 28118525](https://pubmed.ncbi.nlm.nih.gov/28118525/), DOI 10.1002/acr.23198. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+6. Keret S, Aggarwal A, Almackenzie M i wsp. Short Form-36 psychometric properties in idiopathic inflammatory myopathies: reliability, validity and responsiveness. Rheumatology (Oxford). 2025;64(8):4695–4702. [PMID 40279268](https://pubmed.ncbi.nlm.nih.gov/40279268/), DOI 10.1093/rheumatology/keaf219. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
