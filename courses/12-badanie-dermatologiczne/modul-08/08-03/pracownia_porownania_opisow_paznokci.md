@@ -77,9 +77,24 @@ Walling i Sniezek [3] retrospektywnie ocenili materiały od 311 osób przekazane
 
 **Rachunek:** 150/311 × 100 = 48,2% dodatnich wyników w opisanej serii. To nie jest oszacowanie rozpowszechnienia grzybicy w populacji. Kursant zapisuje źródło, dobór osób, metodę oraz brakujące porównania. Oceniający sprawdza poprawność mianownika i granic wniosku. Bez wykonywania badań na uczestnikach.
 
+## 3.3. Stacja E — wyniki konwencjonalne i molekularne w wybranej grupie próbek
+
+W retrospektywnym porównaniu metod [4] podsumowano wyniki 16 094 kolejnych próbek paznokci z klinicznym podejrzeniem grzybicy. Badania molekularne wykonano dla materiałów, w których klasyczna diagnostyka pozostawała niejednoznaczna. Zgodność wyników różniła się między grupami drobnoustrojów. Dobór próbek do dodatkowego badania zależał zatem od wcześniejszego wyniku, co ogranicza proste wnioskowanie o zgodności wszystkich metod w całej grupie. Wykrycie materiału genetycznego, wykazanie wzrostu drobnoustroju oraz opis struktury tkanki są różnymi typami informacji. Nie rozstrzygamy na podstawie tych kart, która metoda ma być stosowana u konkretnej osoby.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| PN19 | 16 094 próbek nazwano 16 094 niezależnymi osobami. | Rozróżnij jednostki analizy. |
+| PN20 | Kryterium kierowania do dodatkowego badania pominięto. | Zapisz sposób doboru. |
+| PN21 | Wykrycie materiału genetycznego utożsamiono z potwierdzoną żywotnością. | Rozdziel rodzaje informacji. |
+| PN22 | Wartość zgodności jednej grupy przypisano wszystkim drobnoustrojom. | Zachowaj zakres porównania. |
+| PN23 | Brak wyniku kolejnego badania opisano jako ujemny. | Oznacz brak danych. |
+| PN24 | Wynik warsztatu uznano za wskazanie do terapii. | Decyzję pozostaw właściwemu specjaliście. |
+
+**Ćwiczenie:** w modelowych 20 dokumentach pięć skierowano do dodatkowej analizy. Jest to 25% dokumentów, nie 25% osób z chorobą. Opracuj zwięzły opis metody, źródła, doboru i ograniczenia. Nie pobieraj ani nie przetwarzaj realnych próbek. H5P pozostaje powiązany.
+
 ## 4. Samoocena
 
-[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN18. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
+[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN24. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
 
 Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie granic wnioskowania. Nie ocenia się wyglądu ani zdrowia uczestników. Docelowo 2500–3500 słów, co najmniej połowa praktyki; niezależna recenzja dermatologiczna pozostaje wymagana.
 
@@ -90,3 +105,5 @@ Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie gra
 2. Vadali MV, Gener MA, Fraga GR. Histochemistry Testing for Cutaneous Fungal Infections: A Meta-Analysis. J Cutan Pathol. 2025. [PMID 40464442](https://pubmed.ncbi.nlm.nih.gov/40464442/). DOI 10.1111/cup.14826. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 3. Walling HW, Sniezek PJ. Distribution of toenail dystrophy predicts histologic diagnosis of onychomycosis. J Am Acad Dermatol. 2007;56(6):945–8. [PMID 17368630](https://pubmed.ncbi.nlm.nih.gov/17368630/). Odczyt 31.12.2026.
+
+4. Identification of Dermatophyte and Non-Dermatophyte Agents in Onychomycosis by PCR and DNA Sequencing-A Retrospective Comparison of Diagnostic Tools. [PMID 36294584](https://pubmed.ncbi.nlm.nih.gov/36294584/). Odczyt 31.12.2026.
