@@ -151,6 +151,21 @@ Werner i wsp. [8] ocenili niemiecką wersję CARAT10 w trzech praktykach pulmono
 
 **Ćwiczenie:** 101/213 ≈ 47,4% określa udział współistniejącego schorzenia w tej próbie, a nie częstość w populacji ogólnej. Na fikcyjnych danych zapisz dwie domeny, wersję, źródło oceny i status kompletności. Nie przeprowadzaj ankiet na uczestnikach. H5P pozostaje powiązany.
 
+## 12. Stacja J — obserwacja podłużna i niekompletne pomiary
+
+Emons i wsp. [9] przeprowadzili prospektywne badanie holenderskiej wersji CARATkids wśród 111 osób w wieku 6–18 lat z astmą, w tym z współistniejącym alergicznym nieżytem nosa. Kwestionariusze podczas drugiej i trzeciej wizyty wypełniło odpowiednio 86% i 79% uczestników. Właściwości pomiarowe oceniano w kontekście konkretnego przekładu i populacji, uwzględniając rzetelność, trafność i reagowanie na zmianę. Nie utożsamiamy odsetka wypełnienia z odsetkiem poprawy zdrowia. Nie przypisujemy osobom z brakującymi danymi wyniku zerowego ani stanu niezmienionego. Wnioski o zmianie dotyczą osób z odpowiednimi danymi, zgodnie z analizą badaczy. Nie odtwarzamy formularza, jego punktacji ani progów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KW49 | 79% nazwano poprawą kliniczną. | To udział wypełnienia przy trzeciej wizycie. |
+| KW50 | Trzy wizyty zsumowano jako liczbę osób. | Rozdziel pomiary i uczestników. |
+| KW51 | Brak odpowiedzi nazwano brakiem objawów. | Zachowaj status nieustalony. |
+| KW52 | Walidację holenderską przypisano dowolnej wersji językowej. | Sprawdź dowody dla wersji. |
+| KW53 | Wynik zbiorczy zastąpił opis indywidualnych trudności. | Zachowaj różne poziomy danych. |
+| KW54 | W realnym zagrożeniu oczekuje się na ankietę. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** różnica 86% i 79% wynosi siedem punktów procentowych; nie dowodzi, że dokładnie te same osoby opuściły jeden etap i drugi. Sporządź fikcyjną tabelę statusu trzech wizyt z rozróżnieniem braku, odpowiedzi i wersji formularza. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Psychometric validation of the rhinitis control assessment test: a brief patient-completed instrument for evaluating rhinitis symptom control. [PMID 20306814](https://pubmed.ncbi.nlm.nih.gov/20306814/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne. Recenzja kliniczna otwarta.
@@ -168,3 +183,5 @@ Werner i wsp. [8] ocenili niemiecką wersję CARAT10 w trzech praktykach pulmono
 7. Nogueira-Silva L, Martins SV, Cruz-Correia R i wsp. Control of allergic rhinitis and asthma test—a formal approach to the development of a measuring tool. Respir Res. 2009;10:52. [PMID 19534774](https://pubmed.ncbi.nlm.nih.gov/19534774/), DOI 10.1186/1465-9921-10-52. EN/Portugalia, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja otwarta.
 
 8. Werner CU, Koch L, Linde K i wsp. Prospective observational study validating the German version of the Control of Allergic Rhinitis and Asthma Test (CARAT10). NPJ Prim Care Respir Med. 2018;28(1):45. [PMID 30514843](https://pubmed.ncbi.nlm.nih.gov/30514843/), DOI 10.1038/s41533-018-0112-8. EN/Niemcy, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. Emons JAM, Flokstra BMJ, de Jong C i wsp. Use of the Control of Allergic Rhinitis and Asthma Test (CARATkids) in children and adolescents: Validation in Dutch. Pediatr Allergy Immunol. 2017;28(2):185–190. [PMID 27801950](https://pubmed.ncbi.nlm.nih.gov/27801950/), DOI 10.1111/pai.12678. EN/Holandia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
