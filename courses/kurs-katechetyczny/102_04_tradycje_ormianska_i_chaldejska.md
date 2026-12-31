@@ -66,9 +66,24 @@ Sobór Watykański II w dekrecie *Orientalium Ecclesiarum*, 5–6 [7], podkreśl
 
 **Warsztat:** przygotuj dwa teksty informacyjne dla grupy odwiedzającej fikcyjne centrum dziedzictwa, po jednym dla tradycji ormiańskiej i chaldejskiej. W każdym wskaż odrębną nazwę, rodzaj źródła, aspekt wspólny dla obu i szczegół wymagający potwierdzenia. Ocena dotyczy precyzji i szacunku, nie wiary uczestników. Nie odtwarzaj obrzędów ani nie ustanawiaj norm. H5P pozostaje powiązany.
 
+## 4.2. Pracownia C — patriarchat, godność i zakres prawa
+
+W *Orientalium Ecclesiarum*, 7–9 [8], Sobór Watykański II przypomina starożytność instytucji patriarchatu oraz równość godności patriarchalnej przy zachowaniu prawowitego porządku pierwszeństwa. Opisuje patriarchę jako biskupa sprawującego władzę zgodnie z prawem kanonicznym w ramach własnego Kościoła, z zachowaniem prymatu Biskupa Rzymu. W katechezie o Kościołach ormiańskokatolickim i chaldejskim warto odróżniać urząd, dziedzictwo liturgiczne, historyczną kolejność i konkretne uprawnienia. Sam tytuł nie jest źródłem dowolnych kompetencji. Dekret z 1964 r. stanowi ważny dokument soborowy, a szczegółowe współczesne rozstrzygnięcia wymagają sprawdzenia aktualnego CCEO oraz innych właściwych norm. Nie oceniamy statusu żadnej rzeczywistej osoby.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| OT13 | Starszą tradycję nazwano dowodem większej godności jej wiernych. | Rozróżnij historię i godność. |
+| OT14 | Pierwszeństwo honorowe utożsamiono z nieograniczoną jurysdykcją. | Sprawdź rodzaj i zakres uprawnienia. |
+| OT15 | Jeden tytuł zastosowano bez rozróżnienia Kościołów. | Ustal podmiot i źródło nazwy. |
+| OT16 | Dekret z 1964 r. uznano za pełny aktualny kodeks. | Odróżnij dokument soborowy od szczegółowych norm. |
+| OT17 | Miejsce zamieszkania uznano za jedyny wyznacznik przynależności. | Nie dokonuj takiej kwalifikacji bez danych i kompetencji. |
+| OT18 | W ramach kursu wydano rozstrzygnięcie o uprawnieniach hierarchy. | Przekaż rzeczywiste pytanie właściwemu kanoniście. |
+
+**Warsztat:** opracuj porównawcze noty w czterech polach, wskazując źródło, datę, nazwę urzędu oraz granicę wniosku. Wyjaśnij różnicę między godnością i porządkiem pierwszeństwa, bez przypisywania kompetencji poszczególnym osobom. Nie odtwarzaj obrzędów ani nie ustanawiaj norm. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola tradycji](h5p/102_04_cztery_pola_tradycji.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: tabela pojęć i karty OT1–OT12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola tradycji](h5p/102_04_cztery_pola_tradycji.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: tabela pojęć i karty OT1–OT18. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawną nazwę, rozróżnienie tradycji, wskazanie źródła i zachowanie granic interpretacji. Ocenia się argumentację, nie przynależność wyznaniową. Cel 2500–3500 słów, minimum połowa praktyki; niezależna recenzja teologiczna i kanoniczna.
 
@@ -82,5 +97,7 @@ Po dwa punkty za poprawną nazwę, rozróżnienie tradycji, wskazanie źródła 
 6. Stolica Apostolska, 25.10.2001. [Disposizioni fra la Chiesa Caldea e la Chiesa Assira dell’Oriente](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2001/10/25/0586/01717.html).
 
 7. Sobór Watykański II. *Orientalium Ecclesiarum*, 5–6, 21.11.1964. [EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). Odczyt 31.12.2026.
+
+8. Sobór Watykański II. *Orientalium Ecclesiarum*, 7–9, 21.11.1964. [EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). Odczyt 31.12.2026. Parafraza autorska; recenzja kanoniczna otwarta.
 
 LA/EN/IT, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukcji dokumentów lub tekstów liturgicznych.
