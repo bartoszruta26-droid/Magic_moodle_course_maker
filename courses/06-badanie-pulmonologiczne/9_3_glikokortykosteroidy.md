@@ -105,7 +105,7 @@ flowchart TD
  D --> E[Uzgodnienie z wlasciwym zespolem]
 ~~~
 
-[H5P — cztery pola opisu glikokortykosteroidów](h5p/09_03_cztery_pola_opisu_glikokortykosteroidow.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty GK1–GK30. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna otwarta.
+[H5P — cztery pola opisu glikokortykosteroidów](h5p/09_03_cztery_pola_opisu_glikokortykosteroidow.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty GK1–GK36. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna otwarta.
 
 ## 8. Pracownia E — częstość stosowania a udział w łącznej ekspozycji
 
@@ -167,6 +167,21 @@ Badanie obserwacyjne von Bülow i wsp. [9] obejmowało 529 203 dorosłych z astm
 
 **Rachunek:** rozpiętość raportowanego przedziału 1,72 − 1,58 = 0,14. Nie jest to przedział bezwzględnej częstości zdarzeń. Zapisz rodzaj miary, grupę odniesienia oraz ograniczenie przyczynowości. Bez kalkulacji dawek i oceny stanu zdrowia uczestników.
 
+## 12. Pracownia I — przyczyna udokumentowanego zastosowania i mianownik
+
+Watanabe i wsp. [10] retrospektywnie przeanalizowali dokumentację 568 dorosłych z astmą w szpitalu uniwersyteckim w Jokohamie w latach 2010–2019. Wśród 326 osób, u których odnotowano stosowanie glikokortykosteroidów ogólnoustrojowych, 120 miało udokumentowane zastosowanie z powodów uznanych przez autorów za prawdopodobnie inne niż astma. Wynik 36,8% odnosi się do 326 osób, nie do całej grupy 568. Retrospektywna klasyfikacja przyczyn ma ograniczenia i nie stanowi indywidualnej oceny wskazań. W pracowni uczymy się zachowywania różnych źródeł dokumentacji bez dokonywania zmian farmakoterapii.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GK31 | Każdy zapis stosowania przypisano astmie. | Zachowaj rzeczywisty lub nieustalony powód. |
+| GK32 | 36,8% przypisano wszystkim 568 uczestnikom. | Sprawdź mianownik podgrupy. |
+| GK33 | Przyczynę prawdopodobną nazwano pewną. | Odnotuj stopień pewności. |
+| GK34 | Dane pojedynczej placówki nazwano reprezentacją całej Japonii. | Uwzględnij dobór populacji. |
+| GK35 | Dokument od specjalisty pominięto, bo dotyczy innego narządu. | Zachowaj potrzebną informację i źródło. |
+| GK36 | W realnym nagłym zagrożeniu oczekuje się na wyjaśnienie recepty. | Natychmiast wezwać właściwą pomoc. |
+
+**Warsztat:** porównaj 120/326 ≈ 36,8% z 120/568 ≈ 21,1%. Te wskaźniki odpowiadają różnym pytaniom i nie można ich stosować zamiennie. Sporządź metrykę źródła, okresu, powodu oraz stopnia pewności. Bez obliczania dawek, ustalania przyczyn choroby, odstawiania preparatów lub prowadzenia rzeczywistej oceny pacjenta. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. GINA. *Summary Guide for Asthma Management and Prevention*. 2026. [Przewodnik](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf).
@@ -185,3 +200,5 @@ Badanie obserwacyjne von Bülow i wsp. [9] obejmowało 529 203 dorosłych z astm
 8. Ahlroth Pind C, Ställberg B, Lisspers K i wsp. Pharmacological treatment of asthma in Sweden from 2005 to 2015. J Asthma. 2024;61(4):313–321. [PMID 37910450](https://pubmed.ncbi.nlm.nih.gov/37910450/). DOI 10.1080/02770903.2023.2272798. EN/Szwecja, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. von Bülow A, et al. Use of High-Dose Inhaled Corticosteroids and Risk of Corticosteroid-Related Adverse Events in Asthma Findings From the NORDSTAR Cohort. J Allergy Clin Immunol Pract. 2025;13(7):1609–1619.e5. [PMID 39900241](https://pubmed.ncbi.nlm.nih.gov/39900241/). Odczyt 31.12.2026.
+
+10. Watanabe K, Horita N, Hara Y, Kobayashi N, Kaneko T. Use of Systemic Corticosteroids for Reasons Other than Asthma in Subjects with Asthma. Respiration. 2022;101(2):109–115. [PMID 34515214](https://pubmed.ncbi.nlm.nih.gov/34515214/), DOI 10.1159/000518461. Japonia, EN; odczyt 31.12.2026.
