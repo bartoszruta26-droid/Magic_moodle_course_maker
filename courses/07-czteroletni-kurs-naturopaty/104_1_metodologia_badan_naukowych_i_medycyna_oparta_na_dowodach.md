@@ -107,7 +107,7 @@ CONSORT 2025, punkt 14 [5], wymaga opisania wcześniej określonych wyników gł
 
 **Ćwiczenie:** fikcyjne pary wyników A: (2,4), (5,6), (7,7). Średnia wartości końcowych wynosi 17/3 ≈ 5,67, natomiast średnia zmian 3/3 = 1. Obliczenia mają różne znaczenie. Przygotuj cztery pola metryki wyniku, wskaż dane brakujące i zapisz zakres wniosku.
 
-[H5P — cztery pola opisu badania](h5p/104_01_cztery_pola_opisu_badania.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: karty EB1–EB6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola opisu badania](h5p/104_01_cztery_pola_opisu_badania.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: karty EB1–EB18. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 ## 9. Pracownia E — ślad zmian protokołu i analizy
 
@@ -124,6 +124,21 @@ CONSORT 2025, punkt 10 [7], wymaga opisania istotnych zmian w badaniu po jego ro
 
 **Warsztat:** przygotuj tabelę czterech fikcyjnych zmian z datą, wersją, powodem i informacją o dostępie do wyników. Jeśli dwie z czterech zmian mają udokumentowany powód, kompletność tego pola to 50%. Nie jest to udział wiarygodnych wyników. H5P pozostaje powiązany.
 
+## 10. Pracownia F — dostęp do protokołu i planu analizy statystycznej
+
+Punkt 5 CONSORT 2025 [8] dotyczy wskazania miejsca, w którym czytelnik może uzyskać protokół badania oraz plan analizy statystycznej. Plan może stanowić odrębny dokument albo część protokołu. Dostęp do publikacji wyników nie zawsze zapewnia dostęp do tych dokumentów. W audycie należy porównać zakres, datę, wersję i sposób udostępnienia, odróżniając rejestrację badania od pełnego protokołu. Sam fakt opublikowania dokumentów nie dowodzi, że metody były właściwe ani że plan nie był później zmieniany.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| EB13 | Numer rejestru nazwano pełnym planem analizy. | Sprawdź, jakie informacje faktycznie są dostępne. |
+| EB14 | Odsyłacz prowadzi do streszczenia wyników. | Oznacz brak dostępu do planu. |
+| EB15 | Dostępna jest wyłącznie wersja po zmianach. | Zapisz datę oraz brak wcześniejszej wersji. |
+| EB16 | Plan stanowi rozdział protokołu, więc uznano go za nieistniejący. | Sprawdź treść, nie samą nazwę pliku. |
+| EB17 | Udostępnienie protokołu ogłoszono dowodem skuteczności. | Rozdziel przejrzystość i wynik badania. |
+| EB18 | Uczestnika proszono o rzeczywiste dane pacjentów do audytu. | Użyj wyłącznie syntetycznych dokumentów. |
+
+**Warsztat:** przygotuj cztery fikcyjne dossier. W trzech dostępny jest protokół, w dwóch plan analizy, a w jednym oba. Kompletność obu dokumentów wynosi 25%; dostępność przynajmniej jednego wynosi 100%. Nie są to odsetki prawidłowych metod. Zadbaj o identyfikator dokumentu, datę, wersję oraz status dostępu. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. SPIRIT–CONSORT. SPIRIT 2025 and CONSORT 2025 Statements [Internet]. [cyt. 24.12.2026]. https://www.consort-spirit.org/published-statements
@@ -135,5 +150,7 @@ CONSORT 2025, punkt 10 [7], wymaga opisania istotnych zmian w badaniu po jego ro
 6. CONSORT 2025. [Item 26: Numbers analysed](https://www.consort-spirit.org/item-26-numbers-analysed). EN, odczyt 31.12.2026. Parafrazy, dane, grafiki i ćwiczenia autorskie.
 
 7. CONSORT 2025. [Item 10: Changes to trial protocol](https://www.consort-spirit.org/item10-changestotrialprotocol). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. CONSORT 2025. [Item 5: Access to protocol](https://www.consort-spirit.org/item5-accesstoprotocol). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 **Status:** opracowanie praktyczne do niezależnego audytu metodologicznego i importu Moodle.
