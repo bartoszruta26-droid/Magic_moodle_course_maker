@@ -105,7 +105,7 @@ flowchart TD
  D --> E[Uzgodnienie z wlasciwym zespolem]
 ~~~
 
-[H5P — cztery pola opisu glikokortykosteroidów](h5p/09_03_cztery_pola_opisu_glikokortykosteroidow.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty GK1–GK18. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna otwarta.
+[H5P — cztery pola opisu glikokortykosteroidów](h5p/09_03_cztery_pola_opisu_glikokortykosteroidow.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty GK1–GK24. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna otwarta.
 
 ## 8. Pracownia E — częstość stosowania a udział w łącznej ekspozycji
 
@@ -137,6 +137,21 @@ Lehtimäki i wsp. [7] analizowali rejestry wydawania leków w Danii, Finlandii i
 
 **Ćwiczenie:** różnica 19% − 15% to cztery punkty procentowe. Nie jest to różnica skuteczności terapii. Opracuj modelową metrykę źródła, okresu, populacji i ograniczeń bez przeliczania dawek lub proponowania leczenia. H5P pozostaje powiązany.
 
+## 10. Pracownia G — porównanie odrębnych kohort i źródeł informacji
+
+Ahlroth Pind i wsp. [8] porównali dwie odrębne grupy dorosłych z rozpoznaną astmą w Szwecji: 1182 osoby w 2005 r. i 1225 w 2015 r., dobrane z 14 szpitali oraz 56 placówek podstawowej opieki. Dane o leczeniu i objawach uzyskiwano z kwestionariuszy. Odsetek deklarowanego regularnego stosowania ICS wynosił odpowiednio 54,2% i 57,2% (p=0,14). Zmiana wzorca populacyjnego nie jest śledzeniem zmian tych samych osób przez dekadę. Brak istotności statystycznej nie dowodzi identyczności proporcji, a odpowiedzi ankietowe nie potwierdzają wszystkich zdarzeń związanych z przyjmowaniem leków.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GK19 | Dwie odrębne kohorty nazwano obserwacją tych samych osób. | Zachowaj rzeczywisty projekt. |
+| GK20 | Deklarację stosowania uznano za obiektywny zapis każdej dawki. | Rozróżnij źródła i ograniczenia. |
+| GK21 | Wartość p=0,14 nazwano dowodem braku różnicy. | Nie utożsamiaj niewykazania różnicy z równoważnością. |
+| GK22 | Wyniki z 2015 r. nazwano aktualnym stanem Szwecji. | Podaj okres badania. |
+| GK23 | Różnicę populacyjną przypisano pojedynczej osobie. | Zachowaj poziom wnioskowania. |
+| GK24 | Rzeczywiste nagłe zagrożenie ma czekać na ankietę. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** 57,2% − 54,2% = 3 punkty procentowe. Przy różnych mianownikach nie odejmujemy liczby osób jako zmiany indywidualnej. Opracuj zwięzły opis obu grup z datą, źródłem i ograniczeniem wniosku. Nie proponuj modyfikacji leków, dawek ani odstawienia na podstawie tych danych. Ćwiczenie dotyczy dokumentacji, nie kwalifikacji do leczenia.
+
 ## Bibliografia
 
 1. GINA. *Summary Guide for Asthma Management and Prevention*. 2026. [Przewodnik](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf).
@@ -151,3 +166,5 @@ Lehtimäki i wsp. [7] analizowali rejestry wydawania leków w Danii, Finlandii i
 6. Skov IR, Henriksen DP, Madsen H, Pottegård A, Davidsen JR. Changes in oral corticosteroid use in asthma treatment-A 20-year Danish nationwide drug utilisation study. Basic Clin Pharmacol Toxicol. 2022;130(1):122–131. [PMID 34709724](https://pubmed.ncbi.nlm.nih.gov/34709724/), DOI 10.1111/bcpt.13680. EN/Dania, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 7. Lehtimäki L, Arvidsson M, Erdemli B i wsp. Regional variation in intensity of inhaled asthma medication and oral corticosteroid use in Denmark, Finland, and Sweden. Eur Clin Respir J. 2022;9(1):2066815. [PMID 35529252](https://pubmed.ncbi.nlm.nih.gov/35529252/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9067971/), DOI 10.1080/20018525.2022.2066815. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. Ahlroth Pind C, Ställberg B, Lisspers K i wsp. Pharmacological treatment of asthma in Sweden from 2005 to 2015. J Asthma. 2024;61(4):313–321. [PMID 37910450](https://pubmed.ncbi.nlm.nih.gov/37910450/). DOI 10.1080/02770903.2023.2272798. EN/Szwecja, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
