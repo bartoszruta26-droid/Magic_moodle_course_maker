@@ -189,9 +189,24 @@ Magarey i wsp. [12] oceniali właściwości kwestionariusza rodzicielskiego w pi
 
 **Warsztat:** dwie sztuczne grupy kart mają wyniki kompletności A = 2, 4, 6 i B = 4, 6, 8. Średnie wynoszą odpowiednio 4 i 6, ale dwie wartości występują w obu grupach. Nie można z pojedynczego wyniku 4 lub 6 jednoznacznie odtworzyć grupy. To abstrakcyjne punkty dokumentacji, nie miary odżywienia. Nie wykorzystujemy rzeczywistych danych dzieci, nie odtwarzamy kwestionariusza, nie przeliczamy spożycia ani nie ustalamy diety.
 
+### Pracownia porównawcza: powtórzenie tej samej osoby i różni respondenci
+
+Kowalkowska i wsp. [13] oceniali powtarzalność formularza w grupie 437 dzieci w wieku 6–10 lat i 630 nastolatków w wieku 11–15 lat z Polski. W projekcie odróżniono powtórzenie odpowiedzi udzielanej przez rodzica dla młodszego dziecka, dwukrotne samodzielne odpowiedzi nastolatka oraz osobne porównanie jego odpowiedzi z relacją rodzica. To różne rodzaje porównań: powtarzalność przy tym samym źródle nie jest identyczna ze zgodnością pomiędzy respondentami. Zmiana grupy wiekowej i sposobu zbierania danych ogranicza bezpośredniość porównania. Różnice wyników nie pozwalają automatycznie przypisać konkretnej osobie złej woli lub nieprawidłowego zachowania.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| BC | Dwa formularze tego samego rodzica nazwano niezależnymi źródłami. | Zachowaj powiązanie powtórzeń. |
+| BD | Relację nastolatka i rodzica połączono bez oznaczenia pochodzenia. | Rozdziel respondentów. |
+| BE | Wynik ze starszej grupy zastosowano bezpośrednio u młodszej. | Zachowaj zakres wieku i metody. |
+| BF | Słabą zgodność przypisano intencji rozmówcy. | Odróżnij właściwości pomiarowe od oceny osoby. |
+| BG | Powtarzalność zadeklarowano jako niezależną walidację zewnętrzną. | Rozpoznaj rodzaj dowodu. |
+| BH | Zapis szkoleniowy ma służyć indywidualnej ocenie zdrowia. | Ogranicz go do fikcyjnej dokumentacji. |
+
+**Warsztat:** przygotuj trzy modelowe tabele o neutralnym zadaniu szkolnym: dwie odpowiedzi jednej osoby, dwie odpowiedzi innej osoby oraz parę odpowiedzi dwóch różnych osób. Zaznacz, która para pozwala rozważać powtarzalność, a która zgodność między źródłami. Nie zbieraj danych dzieci, nie stosuj kwestionariuszy i nie dokonuj indywidualnej oceny żywieniowej.
+
 ### Interaktywna samoocena
 
-[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–BB powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
+[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–BH powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
 
 **Cel redakcyjny:** 2500–3500 słów. Kolejne rozszerzenia: porównanie narzędzi ankietowych, różnice między raportem jednodniowym a opisem rutyny, dostępność i uwarunkowania społeczne, bez wykonywania wywiadów na rzeczywistych dzieciach.
 
@@ -217,5 +232,7 @@ Magarey i wsp. [12] oceniali właściwości kwestionariusza rodzicielskiego w pi
 11. Gomez Diaz Barreiro R, Chehadeh F, Alderson B i wsp. The validity of parent-report dietary assessment tools for estimating young children's intake of macronutrients and micronutrients: A systematic review. Nutr Res Rev. 2026;epub ahead of print. [PMID 42138026](https://pubmed.ncbi.nlm.nih.gov/42138026/), DOI 10.1017/S0954422426100456. Odczyt 31.12.2026; parafraza bez reprodukcji formularzy. Przed łączeniem z innymi przeglądami sprawdzić pokrywanie danych.
 
 12. Magarey A, Golley R, Spurrier N, Goodwin E, Ong F. Reliability and validity of the Children's Dietary Questionnaire; a new tool to measure children's dietary patterns. Int J Pediatr Obes. 2009;4(4):257–265. [PMID 19922040](https://pubmed.ncbi.nlm.nih.gov/19922040/), DOI 10.3109/17477160902846161. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji formularza.
+
+13. Kowalkowska J i wsp. Reproducibility of a Short-Form, Multicomponent Dietary Questionnaire to Assess Food Frequency Consumption, Nutrition Knowledge, and Lifestyle (SF-FFQ4PolishChildren) in Polish Children and Adolescents. Nutrients. 2019;11(12):2929. [PMID 31816859](https://pubmed.ncbi.nlm.nih.gov/31816859/), DOI 10.3390/nu11122929. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji formularza.
 
 Źródła zweryfikowano 31.12.2026. Grafika SVG i karty są autorskie; GIF stanowi wspólny szablon edukacyjny. Recenzja specjalistyczna i pilotaż Moodle pozostają otwarte.
