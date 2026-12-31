@@ -174,9 +174,24 @@ Ali i wsp. [11] oceniali wykonalność oraz akceptowalność codziennych cyfrowy
 
 **Ćwiczenie:** 89/96 ≈ 92,7%, a 89/104 ≈ 85,6%. Pierwsza wartość opisuje odpowiedzi końcowe, druga udokumentowane wskazanie łatwości w całej analizowanej grupie. Nie wiadomo, jak oceniłyby narzędzie osoby bez końcowej odpowiedzi. Osobno opisz kompletność, użyteczność i ograniczenie danych. H5P pozostaje powiązany.
 
+## 7.5. Pracownia K — perspektywa personelu i komunikacja z osobą
+
+Ali i wsp. [12] przeprowadzili wywiady jakościowe z 15 osobami wykonującymi zawody medyczne w różnych obszarach brytyjskiej opieki nad osobami z bólem mięśniowo-szkieletowym. Omawiano potencjalne zastosowanie cyfrowych rysunków bólu, w tym łączenie ich z informacjami o funkcjonowaniu, śnie i doświadczeniach osoby. Wśród możliwych korzyści wskazano usprawnienie komunikacji przy barierze językowej. Jest to opis perspektyw personelu, nie badanie skuteczności wdrożenia ani pomiar poprawy klinicznej. Graficzny opis może wspierać rozmowę, ale nie powinien zastępować wysłuchania osoby i nie należy wymagać korzystania z interfejsu bez dostępnej alternatywy.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO61 | Piętnastu pracowników nazwano próbą pacjentów. | Zachowaj rzeczywistą grupę. |
+| BO62 | Potencjalną korzyść nazwano udokumentowaną poprawą zdrowia. | Rozróżnij projekt i wynik. |
+| BO63 | Rysunek uznano za pełną informację o śnie. | Zachowaj odrębne domeny. |
+| BO64 | Osobie odmówiono prawa do opisu słownego. | Uwzględnij dostępność i preferencję. |
+| BO65 | Barierę językową nazwano brakiem współpracy. | Nie przypisuj intencji. |
+| BO66 | Wniosek jakościowy przedstawiono jako odsetek wszystkich chorych. | Ogranicz do charakteru źródła. |
+
+**Warsztat:** opracuj fikcyjny dialog w dwóch wariantach: opis tekstowy i kartę schematu. Zaznacz, gdzie obie formy przekazują podobne informacje, a gdzie każda wymaga wyjaśnienia. Nie twórz rzeczywistych map bólu, nie przeprowadzaj badania ani nie wnioskuj o rozpoznaniu. H5P pozostaje powiązany.
+
 ## 8. Samoocena H5P
 
-[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO60. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO66. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakresu interpretacji. Nie wykonuje się rzeczywistych badań ani nie wyznacza progów, diagnozy czy leczenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
@@ -201,5 +216,7 @@ Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakres
 10. van der Veer SN, Ali SM, Yu Z i wsp. Reliability, validity, and responsiveness of a smartphone-based manikin to support pain self-reporting. Pain Rep. 2024;9(2):e1131. [PMID 38375091](https://pubmed.ncbi.nlm.nih.gov/38375091/), DOI 10.1097/PR9.0000000000001131. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 11. Ali SM, Selby DA, Bourke D i wsp. Feasibility and acceptability to use a smartphone-based manikin for daily longitudinal self-reporting of chronic pain. Digit Health. 2023;9:20552076231194544. [PMID 37599898](https://pubmed.ncbi.nlm.nih.gov/37599898/). DOI 10.1177/20552076231194544. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+12. Ali SM, Elsayed S, Lee RR i wsp. Clinical utility of digital pain drawings captured by people living with musculoskeletal pain conditions: a qualitative study. Br J Pain. 2025;19(5):326–336. [PMID 40386250](https://pubmed.ncbi.nlm.nih.gov/40386250/). DOI 10.1177/20494637251343227. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Parafrazy, przykłady, diagram i grafiki autorskie; bez reprodukcji map klinicznych. Main i rozdział oryginalny niezmienione. Recenzja kliniczna i test Moodle otwarte.
