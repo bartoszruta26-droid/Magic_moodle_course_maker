@@ -72,6 +72,25 @@ Tworzymy kartę źródła: tytuł aktu, numer Dziennika Ustaw, data ogłoszenia,
 
 Fikcyjny identyfikator sprawy, pytanie, zakres kompetencji, wersja aktu i artykuł, dane niezbędne, ryzyko, właściwy odbiorca, następny krok. Punktacja 0–2 pkt za poprawność źródła, poszanowanie zgody, ochronę danych, rozróżnienie kompetencji i komunikację. Zaliczenie 8/10 bez krytycznego naruszenia praw, bezpieczeństwa lub prywatności.
 
+## 8.1. Pracownia D — dostępna informacja, zakres i właściwy odbiorca
+
+Rzecznik Praw Pacjenta [6] wyjaśnia znaczenie informacji przekazywanej w sposób zrozumiały dla pacjenta. Odpowiednia forma przekazu może wymagać prostego języka lub wsparcia graficznego. W ramach kursu nie udzielamy pacjentom informacji o rozpoznaniu lub metodach leczenia w miejsce osoby uprawnionej. Przygotowujemy jedynie fikcyjne materiały edukacyjne oraz rozpoznajemy, kiedy pytanie należy skierować do właściwego członka zespołu. Zrozumienie komunikatu nie jest automatycznie zgodą na świadczenie.
+
+![Cztery pola informacji: odbiorca, zakres, źródło i status](media/105_01_cztery_pola_opisu_uprawnien.svg)
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PM1 | Ulotka zawiera termin, którego odbiorca nie rozumie. | Zaproponuj przystępną formę wyjaśnienia w granicach roli. |
+| PM2 | Zapoznanie się z broszurą nazwano zgodą na zabieg. | Rozdziel przekazanie informacji i zgodę. |
+| PM3 | Osoba bez właściwych kwalifikacji ma wyjaśnić wyniki diagnostyczne. | Skieruj sprawę do uprawnionej osoby. |
+| PM4 | Dane o stanie zdrowia mają zostać udostępnione dowolnemu rozmówcy. | Zachowaj poufność i zweryfikuj uprawniony zakres. |
+| PM5 | Aktualność poradnika przyjęto bez daty. | Oznacz datę i zweryfikuj źródło. |
+| PM6 | Ocenę prawną realnej placówki oparto na jednej fikcyjnej karcie. | Rozdziel ćwiczenie i rozstrzygnięcie prawne. |
+
+**Warsztat:** opracuj modelową instrukcję organizacyjną dotyczącą kontaktu z właściwym punktem opieki w dwóch formach: tekstowej i graficznej. Zapisz odbiorcę, zakres, źródło i potwierdzony status. Ćwiczenie nie dotyczy prawdziwych danych medycznych ani oceny zdolności pacjentów do wyrażania zgody.
+
+[H5P — cztery pola informacji](h5p/105_01_cztery_pola_opisu_uprawnien.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana. Alternatywa tekstowa: karty PM1–PM6. Pakiet content-only wymaga bibliotek z manifestu, import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
+
 ## 9. Źródła
 
 1. Ustawa o działalności leczniczej, tekst jednolity Dz.U. 2026 poz. 156. https://eli.gov.pl/eli/DU/2026/156
@@ -79,5 +98,7 @@ Fikcyjny identyfikator sprawy, pytanie, zakres kompetencji, wersja aktu i artyku
 3. Rozporządzenie (UE) 2016/679 (RODO), art. 5, 6 i 9. https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=celex%3A32016R0679
 4. Portal Pacjent.gov.pl. Szpitalny oddział ratunkowy. https://pacjent.gov.pl/szpitalny-oddzial-ratunkowy-sor
 5. Ustawa z 22.10.2026 r. o zmianie ustawy o działalności leczniczej oraz ustawy o systemie informacji w ochronie zdrowia, Dz.U. 2026 poz. 1607. https://eli.gov.pl/eli/DU/2026/1607
+
+6. Rzecznik Praw Pacjenta. [Prawo pacjenta do informacji – fundament świadomego leczenia](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia). PL, odczyt 31.12.2026. Parafraza autorska; grafika poniżej jest autorska, nie reprodukuje materiału RPP.
 
 Przed publikacją konieczne sprawdzenie aktualności przepisów, recenzja prawna i walidacja importu Moodle.
