@@ -126,6 +126,21 @@ KKK 1500–1501 [8] opisuje różnorodne następstwa doświadczenia choroby, w t
 
 **Warsztat:** przygotuj trzy alternatywne odpowiedzi dla fikcyjnej osoby pragnącej rozmowy, osoby milczącej i osoby odmawiającej kontaktu duchowego. Wskaż odpowiedzialną formę obecności bez nakłaniania do obrzędu i bez zmiany planu leczenia. H5P pozostaje powiązany.
 
+## 11. Pracownia H — współczucie Chrystusa i znaczenie znaków
+
+KKK 1503–1505 [9] przedstawia uzdrowienia dokonane przez Jezusa jako wyraz współczucia oraz znak nadejścia Królestwa Bożego. Katechizm przy tym wyraźnie wskazuje, że nie wszyscy chorzy zostali fizycznie uzdrowieni. W perspektywie katolickiej odkupienie obejmuje głębszy wymiar zwycięstwa nad grzechem i śmiercią; nie jest to prognoza zdrowotna dla konkretnej osoby. Z ujęcia teologicznego nie wynika, że chorego należy obwiniać za jego cierpienie, brak poprawy lub trudności z modlitwą. Praktyczna troska o osobę obejmuje jej bezpieczeństwo, dobrowolny kontakt duchowy i zachowanie opieki medycznej.
+
+| Karta | Modelowy komunikat | Odpowiedź wzorcowa |
+|---|---|---|
+| NW37 | Z opisu ewangelicznego wyprowadzono obietnicę wyzdrowienia każdej osoby. | Rozróżnij znak teologiczny i indywidualne rokowanie. |
+| NW38 | Utrzymywanie się choroby nazwano dowodem braku wiary. | Nie przypisuj winy i nie oceniaj sumienia. |
+| NW39 | Osobie narzucono rozmowę o cierpieniu. | Szanuj możliwość odmowy. |
+| NW40 | Modlitwa ma zastąpić decyzję medyczną. | Zachowaj odrębne role. |
+| NW41 | Rodzina oczekuje publicznego świadectwa bez zgody chorego. | Chroń prywatność. |
+| NW42 | W realnym zagrożeniu oczekuje się na obrzęd. | Natychmiast wezwać właściwą pomoc 112/999. |
+
+**Warsztat:** opracuj jeden fikcyjny komunikat o nadziei, który nie zawiera prognozy ani gwarancji. Następnie zapisz sposób okazania troski osobie, która nie życzy sobie rozmowy duchowej. Nie organizuj obrzędów, nie oceniaj realnego chorego i nie modyfikuj leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK. [Skutki sakramentu namaszczenia chorych, 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html). EN, odczyt 30.12.2026.
@@ -143,3 +158,5 @@ Parafrazy, karty, diagram i scenariusz autorskie; recenzja teologiczna i pastora
 7. KKK. [Viaticum, the last sacrament of the Christian, 1524–1525](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/v_viaticum_the_last_sacrament_of_the_christian.index.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
 
 8. KKK. [Article 5, nr 1499](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5.index.html) i [podstawy, nr 1500–1501](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
+
+9. KKK. [Christ the physician, nr 1503–1505](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
