@@ -171,9 +171,24 @@ Artykuł 20 Konwencji [11] odnosi się do szczególnej ochrony przez państwo or
 
 **Warsztat:** opracuj modelową aktywność o ciągłości historii bohatera literackiego, uwzględniając jego język, relacje i tradycje. Zaproponuj równorzędną wersję tekstową i graficzną. Oceniaj rozumienie pojęć, nie pochodzenie uczestników ani ich przekonania. Nie rozstrzygaj indywidualnych spraw rodzinnych.
 
+## 6.9. Pracownia języka, kultury i przynależności
+
+Artykuł 30 Konwencji [12] chroni możliwość uczestnictwa dziecka należącego do mniejszości etnicznej, religijnej lub językowej albo społeczności rdzennej w życiu kulturowym własnej grupy, korzystania z jej języka oraz praktykowania religii. Nie jest to nakaz publicznego określania swojej przynależności. W pracy katechetycznej można rozróżnić wiedzę o katolickiej tradycji i prawo uczestnika do zachowania prywatności własnej tożsamości. Wyjaśnienie pojęcia religijnego nie wymaga przy tym ustalenia wyznania rodziców. Prowadzący nie rozstrzyga, czy dana osoba prawnie należy do mniejszości. W ćwiczeniu nie pytamy o pochodzenie rzeczywistych uczniów i nie przypisujemy im cech na podstawie imion ani akcentu.
+
+| Karta | Sytuacja modelowa | Rozwiązanie |
+|---|---|---|
+| TO55 | Bohater literacki posługuje się dwoma językami. | Nie przedstawiaj wielojęzyczności jako braku tożsamości. |
+| TO56 | Uczestnika proszono o reprezentowanie całej mniejszości. | Nie przenoś obowiązku objaśniania grupy na jedną osobę. |
+| TO57 | Uczeń chce odpowiedzieć pisemnie. | Zaproponuj równorzędną formę zadania. |
+| TO58 | Znajomość terminu religijnego utożsamiono z osobistym wyznaniem wiary. | Oddziel wiedzę od deklaracji sumienia. |
+| TO59 | Przykład językowy uznano za dowód pochodzenia. | Nie wyciągaj wniosków bez danych. |
+| TO60 | W ćwiczeniu wymagano nazwiska rodzinnego. | Skorzystaj z postaci fikcyjnej. |
+
+**Warsztat:** przygotuj dwa modelowe opisy fikcyjnego bohatera, w którym język domowy i język szkoły nie są identyczne. W pierwszym odróżnij jego doświadczenie kulturowe od opinii narratora; w drugim zaproponuj dostępne objaśnienie pojęcia katechetycznego. Oceń ścisłość, szacunek i brak domysłów. Nie twórz rejestru przynależności uczestników.
+
 ## 7. H5P i kryteria oceny
 
-[H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO54. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
+[H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO60. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
 
 ## Źródła
 
@@ -198,3 +213,5 @@ Odczyt 30.12.2026. Parafrazy i karty autorskie; recenzja teologiczna, pedagogicz
 10. UNICEF. [Convention on the Rights of the Child, art. 14](https://www.unicef.org/child-rights-convention/convention-text), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne, recenzja prawna i pedagogiczna otwarta.
 
 11. UNICEF. [Convention on the Rights of the Child, art. 20](https://www.unicef.org/child-rights-convention/convention-text). Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja prawna i pedagogiczna otwarta.
+
+12. UNICEF. [Convention on the Rights of the Child, art. 30](https://www.unicef.org/child-rights-convention/convention-text). Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja prawna i pedagogiczna otwarta.
