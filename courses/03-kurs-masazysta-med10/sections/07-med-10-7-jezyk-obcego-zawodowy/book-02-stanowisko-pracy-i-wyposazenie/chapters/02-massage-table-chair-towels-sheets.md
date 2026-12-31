@@ -216,6 +216,23 @@ W angielszczyźnie zawodowej *equipment* to rzeczownik niepoliczalny [24–25]. 
 
 **Warsztat:** przygotuj trzy modelowe wpisy. *The equipment list is available. Two chairs are recorded. The number of unused covers has not been confirmed.* Przetłumacz je na polski: wykaz jest dostępny; odnotowano dwa krzesła; liczba nieużywanych pokryć nie została potwierdzona. Następnie zapytaj: *Could you confirm the number of items?* Partner sprawdza poprawność językową i zgodność zakresu informacji. Nie zamawiamy materiałów, nie oceniamy rzeczywistych stanowisk. H5P pozostaje powiązany.
 
+## 13. Pracownia językowa — obecność, liczebność i potwierdzenie stanu
+
+W konstrukcji *there is / there are* [26] czasownik zgadza się z liczbą opisywanego rzeczownika. W formalnym raporcie wybieramy *there are two towels*, a dla rzeczownika niepoliczalnego *there is some equipment*. Konstrukcja opisuje obecność; nie przesądza, czy przedmiot jest gotowy do użycia. Pytanie *how many* dotyczy liczby sztuk, *how much* ilości niepoliczalnej [27]. W dokumentacji zawodowej warto także odróżnić *there is no record* (brak zapisu) od *there is no item* (brak przedmiotu). Nie tłumaczymy braku danych jako wyniku kontroli.
+
+| English | Polski | Komentarz |
+|---|---|---|
+| There are two sheets on the list. | Na liście są dwa prześcieradła. | Zapis, nie potwierdzenie fizycznego stanu. |
+| There is one chair in the room. | W pomieszczeniu jest jedno krzesło. | Obserwacja konkretnej sztuki. |
+| How many towels are recorded? | Ile ręczników odnotowano? | Pytanie o liczbę zapisów. |
+| How much equipment is documented? | Ile wyposażenia udokumentowano? | Ogólna ilość wyposażenia. |
+| There is no confirmation. | Nie ma potwierdzenia. | Nieoznaczony stan rzeczywisty. |
+| Are the items available? | Czy pozycje są dostępne? | Pytanie, nie stwierdzenie. |
+
+**Karty EQ61–66:** wybierz właściwy czasownik w zdaniu o kilku przedmiotach; rozpoznaj niepoliczalny rzeczownik; dobierz *many* do sztuk; dobierz *much* do ilości; odróżnij brak potwierdzenia od braku przedmiotu; przekształć stwierdzenie w pytanie. Przykłady autorskie.
+
+**Warsztat:** przygotuj dwujęzyczną metrykę trzech fikcyjnych pozycji, dla jednej znając liczbę zapisów, dla drugiej zgłoszony brak, dla trzeciej nieznany stan. Partner odczytuje zdania i wskazuje, które są potwierdzone. Nie wykonujemy rzeczywistej kontroli, nie zamawiamy materiałów, nie stosujemy procedur higienicznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. HSE. [Provision and Use of Work Equipment Regulations 1998 — overview](https://www.hse.gov.uk/work-equipment-machinery/puwer-overview.htm). EN, odczyt 30.12.2026.
@@ -254,5 +271,8 @@ Dialog, tabela i ćwiczenia autorskie; recenzja językowa i BHP pozostają otwar
 
 24. Cambridge Dictionary, English Grammar Today. [Equipment](https://dictionary.cambridge.org/grammar/british-grammar/equipment).
 25. Cambridge Dictionary. [Piece words and group words](https://dictionary.cambridge.org/us/grammar/british-grammar/piece-words-and-group-words). EN, odczyt 31.12.2026. Parafrazy, przykłady własne.
+
+26. Cambridge Dictionary, English Grammar Today. [There is, there’s and there are](https://dictionary.cambridge.org/us/grammar/british-grammar/there-is-there-s-and-there-are).
+27. Cambridge Dictionary. [Much, many, a lot of, lots of](https://dictionary.cambridge.org/us/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers). EN, odczyt 31.12.2026. Parafrazy, przykłady własne.
 
 <!-- subch-v2 -->
