@@ -51,9 +51,24 @@ flowchart TD
 
 Alternatywa tekstowa: najpierw ustalamy nazwę wspólnoty, następnie dziedzictwo, źródło i zakres informacji.
 
+## 4.1. Pracownia B — zachowanie i poznawanie dziedzictwa
+
+Sobór Watykański II w dekrecie *Orientalium Ecclesiarum*, 5–6 [7], podkreślił wartość własnej dyscypliny Kościołów wschodnich oraz potrzebę zachowania ich prawowitych tradycji. Zachęcił także do pogłębiania ich znajomości przez osoby, które posługują wśród wiernych tych Kościołów. To istotny punkt odniesienia dla katechezy o tradycjach ormiańskiej i chaldejskiej: nie przedstawiamy ich jako mniej rozwiniętych odmian obrządku łacińskiego. Uczymy się rozpoznawać własny charakter dziedzictwa obu Kościołów, bez upraszczania go do języka czy wyglądu świątyni.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| OT7 | Zachowanie tradycji nazwano przeszkodą dla jedności. | Rozważ jedność i różnorodność zgodnie z dekretem. |
+| OT8 | Wszystkie wschodnie wspólnoty opisano jednym zestawem zwyczajów. | Rozróżnij odrębne dziedzictwa. |
+| OT9 | Jedno zdjęcie nazwano normą liturgiczną. | Ustal charakter źródła i granicę wniosku. |
+| OT10 | Historyczny zwyczaj utożsamiono z aktualnym obowiązkiem. | Sprawdź datę i kompetencję autora. |
+| OT11 | Katecheta proponuje zmianę obrzędu bez właściwej kompetencji. | Nie rozstrzygaj w ramach ćwiczenia. |
+| OT12 | Od ucznia żąda się ujawnienia prywatnej praktyki religijnej. | Zapewnij fikcyjny materiał i dobrowolność. |
+
+**Warsztat:** przygotuj dwa teksty informacyjne dla grupy odwiedzającej fikcyjne centrum dziedzictwa, po jednym dla tradycji ormiańskiej i chaldejskiej. W każdym wskaż odrębną nazwę, rodzaj źródła, aspekt wspólny dla obu i szczegół wymagający potwierdzenia. Ocena dotyczy precyzji i szacunku, nie wiary uczestników. Nie odtwarzaj obrzędów ani nie ustanawiaj norm. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola tradycji](h5p/102_04_cztery_pola_tradycji.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: tabela pojęć i karty OT1–OT6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola tradycji](h5p/102_04_cztery_pola_tradycji.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: tabela pojęć i karty OT1–OT12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawną nazwę, rozróżnienie tradycji, wskazanie źródła i zachowanie granic interpretacji. Ocenia się argumentację, nie przynależność wyznaniową. Cel 2500–3500 słów, minimum połowa praktyki; niezależna recenzja teologiczna i kanoniczna.
 
@@ -65,5 +80,7 @@ Po dwa punkty za poprawną nazwę, rozróżnienie tradycji, wskazanie źródła 
 4. Jan Paweł II i Karekin II, 9.11.2000. [Joint communiqué](https://www.vatican.va/content/john-paul-ii/en/speeches/2000/oct-dec/documents/hf_jp-ii_spe_20001109_john-paul-ii-karekin-ii.html).
 5. Franciszek, 19.11.2022. [Przemówienie do patriarchy Asyryjskiego Kościoła Wschodu](https://www.vatican.va/content/francesco/en/speeches/2022/november/documents/20221119-patriarca-chiesa-assira.html).
 6. Stolica Apostolska, 25.10.2001. [Disposizioni fra la Chiesa Caldea e la Chiesa Assira dell’Oriente](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2001/10/25/0586/01717.html).
+
+7. Sobór Watykański II. *Orientalium Ecclesiarum*, 5–6, 21.11.1964. [EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). Odczyt 31.12.2026.
 
 LA/EN/IT, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukcji dokumentów lub tekstów liturgicznych.
