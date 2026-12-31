@@ -166,6 +166,21 @@ Emons i wsp. [9] przeprowadzili prospektywne badanie holenderskiej wersji CARATk
 
 **Ćwiczenie:** różnica 86% i 79% wynosi siedem punktów procentowych; nie dowodzi, że dokładnie te same osoby opuściły jeden etap i drugi. Sporządź fikcyjną tabelę statusu trzech wizyt z rozróżnieniem braku, odpowiedzi i wersji formularza. H5P pozostaje powiązany.
 
+## 13. Stacja K — wersja papierowa i elektroniczna
+
+Abreu da Mata i wsp. [10] porównali wersje papierową i mobilną CARATKids w badaniu przekrojowym 51 dzieci wraz z ich opiekunami w portugalskiej placówce. Kolejność wykorzystania obu wersji była losowana. Współczynnik ICC wynosił 0,95 (95% CI 0,91–0,97); oceniano również spójność wewnętrzną, zgodność i preferencje uczestników. Wysoka zgodność w określonym projekcie nie dowodzi, że dowolna aplikacja, przekład czy zmienione brzmienie formularza są równoważne. Preferencja formatu jest czym innym niż trafność pomiarowa czy skuteczność leczenia. Zachowujemy rozdzielenie relacji dziecka i opiekuna oraz ochronę danych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KW55 | 51 dzieci opisano jako 51 wszystkich respondentów. | Rozdziel dzieci i opiekunów. |
+| KW56 | Losową kolejność formularzy uznano za badanie skuteczności terapii. | Ustal rzeczywisty cel projektu. |
+| KW57 | ICC 0,95 nazwano 95% poprawnych rozpoznań. | Rozpoznaj miarę zgodności. |
+| KW58 | Oryginalną aplikację utożsamiono z dowolnym przekładem. | Sprawdź wersję i zakres dowodów. |
+| KW59 | Preferencję aplikacji uznano za obowiązek używania jej przez rodzinę. | Zapewnij równoważny dostęp. |
+| KW60 | W realnym zagrożeniu oczekuje się na odpowiedź aplikacji. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** rozpiętość przedziału ICC wynosi 0,06. Przygotuj fikcyjną metrykę wersji, formatu, źródła odpowiedzi i statusu. Nie reprodukuj formularza ani jego punktacji, nie zbieraj danych dzieci. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Psychometric validation of the rhinitis control assessment test: a brief patient-completed instrument for evaluating rhinitis symptom control. [PMID 20306814](https://pubmed.ncbi.nlm.nih.gov/20306814/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne. Recenzja kliniczna otwarta.
@@ -185,3 +200,5 @@ Emons i wsp. [9] przeprowadzili prospektywne badanie holenderskiej wersji CARATk
 8. Werner CU, Koch L, Linde K i wsp. Prospective observational study validating the German version of the Control of Allergic Rhinitis and Asthma Test (CARAT10). NPJ Prim Care Respir Med. 2018;28(1):45. [PMID 30514843](https://pubmed.ncbi.nlm.nih.gov/30514843/), DOI 10.1038/s41533-018-0112-8. EN/Niemcy, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. Emons JAM, Flokstra BMJ, de Jong C i wsp. Use of the Control of Allergic Rhinitis and Asthma Test (CARATkids) in children and adolescents: Validation in Dutch. Pediatr Allergy Immunol. 2017;28(2):185–190. [PMID 27801950](https://pubmed.ncbi.nlm.nih.gov/27801950/), DOI 10.1111/pai.12678. EN/Holandia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. Abreu da Mata D, Pais-Cunha I, Ferraz SC i wsp. Validation and Acceptability of the Mobile App Version of the Control of Allergic Rhinitis and Asthma Test for Children (CARATKids): Cross-Sectional Study. JMIR Pediatr Parent. 2025;8:e73531. [PMID 40743508](https://pubmed.ncbi.nlm.nih.gov/40743508/), DOI 10.2196/73531. EN/Portugalia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
