@@ -47,10 +47,27 @@ Na dwóch sztucznych kartach odczyt jest identyczny. Na jednej opisano warunki i
 5. **Różny kontekst.** W jednej karcie odnotowano dodatkowy kontekst, w drugiej nie. Odpowiedź: nie ujednolicać wpisów na siłę; porównywać tylko ustalone informacje.
 6. **Korekta transkrypcji.** Pierwotny zapis „96%” zmieniono na „98%” po odczytaniu wydruku. Odpowiedź: zachować przejrzysty ślad korekty, źródło i czas zmiany.
 
+## Stanowisko C. Pary odczytów a liczba uczestników
+
+W przeglądzie systematycznym dotyczącym wpływu koloru skóry na dokładność pulsoksymetrii [2] uwzględniono 44 badania i co najmniej 222 644 uczestników. Raportowano znacznie większą liczbę par wyników: 733 722. Autorzy dostrzegli zróżnicowanie projektów i miar, a wysokie ryzyko błędu systematycznego stwierdzili w 64% badań. Tylko 11 prac zawierało bezpośrednią ocenę koloru skóry. Nie wolno utożsamiać deklarowanego pochodzenia etnicznego z pomiarem pigmentacji ani przenosić wyniku średniego na pojedynczą osobę. W ćwiczeniu nie wykonujemy pomiarów, nie oceniamy wyglądu skóry uczestników i nie stosujemy indywidualnych korekt wskazań.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ7 | 733 722 pary nazwano liczbą osób. | Rozdziel jednostki. |
+| PZ8 | Dwa pomiary od jednej osoby uznano za niezależnych uczestników. | Zachowaj strukturę danych. |
+| PZ9 | Kategorię demograficzną utożsamiono z pomiarem pigmentacji. | Rozdziel rodzaje informacji. |
+| PZ10 | Wysokie ryzyko błędu w badaniach nazwano odsetkiem błędnych pomiarów. | Ustal przedmiot oceny. |
+| PZ11 | Wynik przeglądu zastosowano jako stałą poprawkę indywidualną. | Nie modyfikuj wyniku na tej podstawie. |
+| PZ12 | Niepokojące objawy pominięto z powodu wskazania urządzenia. | W sytuacji faktycznej nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** 11/44 × 100 = 25% badań bezpośrednio oceniało kolor skóry. Nie jest to odsetek osób z błędnym pomiarem. Dla każdej modelowej karty określ jednostkę, metodę, populację oraz zakres niepewności. Nie zbieraj danych uczestników, nie odtwarzaj eksperymentów i nie podejmuj decyzji klinicznych.
+
 ## Interaktywna powtórka
 
-[Pobierz pakiet H5P](h5p/03_02_cztery_pola_opisu_parametrow_zyciowych.h5p): trzy pytania decyzyjne z informacją zwrotną oraz animacja porządku czterech pól. Alternatywą tekstową jest tabela powyżej. Weryfikacja importu w Moodle pozostaje do wykonania.
+[Pobierz pakiet H5P](h5p/03_02_cztery_pola_opisu_parametrow_zyciowych.h5p): trzy pytania decyzyjne z informacją zwrotną oraz animacja porządku czterech pól. Alternatywą tekstową są tabele i karty powyżej. Weryfikacja importu w Moodle pozostaje do wykonania.
 
 ## Źródła
 
 1. US Food and Drug Administration. Pulse Oximeters [Internet]. [cyt. 2026-12-31]. Dostęp: https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters. Odsyłacz do informacji FDA, bez kopiowania ilustracji. Wspomniane tam zalecenia ze stycznia 2025 r. są opisane jako projekt, nie jako ostateczna norma.
+
+2. Effect of skin tone on the accuracy of the estimation of arterial oxygen saturation by pulse oximetry: a systematic review. [PMID 38368234](https://pubmed.ncbi.nlm.nih.gov/38368234/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
