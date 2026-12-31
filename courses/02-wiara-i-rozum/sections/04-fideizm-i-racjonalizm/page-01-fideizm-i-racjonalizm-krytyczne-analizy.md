@@ -269,6 +269,21 @@ Konstytucja *Dei Verbum* 12 [9] w katolickiej interpretacji Pisma Świętego wsk
 **Warsztat:** wybierz dwie karty. Napisz precyzyjnie, co mówi wypowiedź, z jakiego rodzaju tekstu pochodzi i jaka dodatkowa przesłanka byłaby niezbędna do sformułowania szerszego twierdzenia. Wymień się uzasadnieniem z drugą osobą, bez wymogu deklaracji światopoglądowej. Dotychczasowy H5P i zasady ocen pozostają bez zmian.
 
 
+## 16. Pracownia L. Współpraca filozofii i teologii bez utożsamiania metod
+
+W *Fides et ratio* 77 [10] Jan Paweł II opisuje filozofię jako ważne wsparcie dla krytycznej refleksji teologicznej, przy zachowaniu autonomii jej metody. Filozoficzne pojęcia i argumenty mogą pomagać w wyjaśnianiu treści teologicznych, ale nie każda wypowiedź teologiczna jest z tego powodu dedukcją filozoficzną. W seminarium uczymy się nazywać rodzaj racji, sprawdzać sens zastosowanych pojęć i odróżniać stanowisko omawianego autora od własnej oceny. Nie sprowadzamy dialogu do nakazu przyjęcia określonej interpretacji ani nie oceniamy wiary studentów.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| FG7 | Sam autorytet źródła ma zastąpić analizę argumentu filozoficznego. | Rozpoznaj rodzaj uzasadnienia. |
+| FG8 | Pojęcie filozoficzne zastosowano bez określenia znaczenia. | Wyjaśnij użycie i zakres. |
+| FG9 | Historyczną współpracę dyscyplin nazwano ich tożsamością. | Zachowaj różnice metod. |
+| FG10 | Rozbieżność interpretacji uznano za dowód złej wiary. | Oddziel argument od intencji. |
+| FG11 | Własną ocenę przypisano encyklice. | Oznacz parafrazę, źródło i wniosek autorski. |
+| FG12 | Zadanie wymaga ujawnienia prywatnej deklaracji religijnej. | Oceniaj analizę fikcyjnej wypowiedzi. |
+
+**Warsztat:** przygotuj dwie krótkie noty o tym samym pojęciu, jedną rekonstruującą argument filozoficzny, drugą objaśniającą jego zastosowanie w stanowisku teologicznym. Podaj wspólne założenie, jedno ograniczenie i pytanie, które należy jeszcze wyjaśnić. Zachowaj dotychczasowe zasady oceniania, konfigurację i H5P.
+
 ## Bibliografia
 
 1. Jan Paweł II. Fides et ratio. 14.09.1998, zwłaszcza części II, IV i V. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
@@ -284,5 +299,7 @@ Konstytucja *Dei Verbum* 12 [9] w katolickiej interpretacji Pisma Świętego wsk
 8. Jan Paweł II. [Fides et ratio, nr 75–76][8], PL, odczyt 27.12.2026.
 
 9. Sobór Watykański II. [Dei Verbum, nr 12](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html), EN, 1965, ponowny odczyt 30.12.2026. Parafraza i przykłady autorskie.
+
+10. Jan Paweł II. [Fides et ratio, nr 77](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 1998, odczyt 31.12.2026. Parafraza autorska.
 
 Dostęp do źródeł 23–26.12.2026. Materiał do niezależnej recenzji filozoficznej i teologicznej oraz próbnego importu Moodle. Dodano zweryfikowany odsyłacz do grafiki historycznej; nie dodano niezweryfikowanego nagrania.
