@@ -59,6 +59,21 @@ W modelowym gabinecie rozdzielamy dokumentację stanowiska, odnotowanie stanu wy
 
 **Ćwiczenie rachunkowe:** w dwunastu modelowych kartach dziewięć zawiera datę, osiem źródło, siedem oba. Oba: 58,3%; tylko data: dwie; tylko źródło: jedna; żadne: dwie. Miara dotyczy kompletności dokumentów, nie odsetka bezpiecznych stanowisk. Zaproponuj sposób wyjaśnienia braków bez przypisywania odpowiedzialności osobom na podstawie domysłu.
 
+## 4.1. Pracownia C — właściwość organu i dokumentacja zakresu sprawy
+
+Artykuły 10 i 12 ustawy o PIS [1,6] rozróżniają poziom centralny, wojewódzki, powiatowy i graniczny. W ujęciu postępowania administracyjnego zwykle chodzi o organ powiatowy lub graniczny, z wyjątkami przewidzianymi ustawą; przykładem odrębnej właściwości wojewódzkiej jest higiena radiacyjna. Art. 12 ust. 2 odróżnia ponadto organ właściwy od organu wyższego stopnia. Nie należy dobierać adresata jedynie według odległości od gabinetu. Zakres terytorialny może obejmować więcej niż jeden powiat. Oficjalna strona WSSE w Poznaniu [7] przedstawia ustawowy podział kompetencji; nie jest indywidualnym rozstrzygnięciem dla fikcyjnego stanowiska. Przed rzeczywistym zastosowaniem należy zweryfikować obowiązujące przepisy i właściwość w konkretnej sprawie.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PS13 | Dwie stacje mają podobną nazwę. | Sprawdź obszar działania i zakres sprawy. |
+| PS14 | Poziom centralny utożsamiono z każdą kontrolą miejscową. | Rozdziel funkcje i właściwość. |
+| PS15 | Informację z innego powiatu nazwano decyzją dotyczącą gabinetu. | Sprawdź autora, adresata i charakter pisma. |
+| PS16 | Organ wyższego stopnia nazwano automatycznie organem pierwszej instancji. | Zachowaj różne role. |
+| PS17 | Brak danych o przedmiocie sprawy ukryto przez uzupełnienie nazwy organu. | Zapisz brak i pytanie do wyjaśnienia. |
+| PS18 | W realnym bezpośrednim zagrożeniu oczekuje się na odpowiedź administracji. | Nie opóźniaj właściwej pomocy. |
+
+**Symulacja:** opracuj kartę trzech fikcyjnych spraw z odrębnymi polami: lokalizacja, przedmiot, typ dokumentu, źródło podstawy prawnej, status właściwości. W dwóch wpisach brakuje przedmiotu, w jednym informacji o obszarze; nie zgaduj adresata. Napisz pytanie wyjaśniające bez danych klientów. Nie wysyłaj dokumentów ani nie występuj w imieniu organu. Po zakończeniu wskazać, które informacje są pewne, a które wymagają recenzji prawnej.
+
 ## 5. H5P i samoocena
 
 [H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS6. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
@@ -72,6 +87,9 @@ Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompeten
 3. GIS. [Główne dane kontaktowe i zakres właściwości](https://www.gov.pl/web/gis/glowne-dane-kontaktowe-gis).
 4. PSSE Drawsko Pomorskie. [Informacja o wymaganiach sanitarno-higienicznych dla zakładów, w tym odnowy biologicznej](https://www.gov.pl/web/psse-drawsko-pomorskie/wymagania-sanitarno-higieniczne-jakie-powinny-byc-spelnione-przy-otwieraniu-nowego-zakladu-fryzjerskiego-kosmetycznego-tatuazu-i-odnowy-biologicznej).
 5. GIS. [Kontrola Państwowej Inspekcji Sanitarnej — informacje](https://www.gov.pl/web/gis/kontrola-panstwowej-inspekcji-sanitarnej-sprawdz-zasady).
+
+6. Ustawa o PIS, art. 10 i 12. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html), z uwzględnieniem potrzeby weryfikacji późniejszych zmian.
+7. WSSE Poznań. [Zadania i kompetencje](https://www.gov.pl/web/wsse-poznan/zadania-i-kompetencje). PL, odczyt 31.12.2026.
 
 PL, odczyt 31.12.2026. Parafrazy, przykłady, grafiki i diagram autorskie. Usunięto nieadekwatny ogólny szablon techniki masażu. Recenzja BHP i prawna otwarte.
 
