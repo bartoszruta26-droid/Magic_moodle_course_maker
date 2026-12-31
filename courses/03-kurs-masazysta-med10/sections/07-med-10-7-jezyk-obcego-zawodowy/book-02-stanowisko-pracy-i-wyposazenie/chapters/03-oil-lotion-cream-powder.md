@@ -168,11 +168,36 @@ B: Not yet. We need clarification. — Jeszcze nie. Potrzebujemy wyjaśnienia.
 
 **Warsztat:** przygotuj trzy opisy fikcyjnych opakowań: pierwsze stwierdzenie potwierdzone, drugie możliwe, trzecie nieustalone. Partner wskazuje, które informacje pochodzą ze źródła, a które są hipotezą. Nie stosuj preparatów i nie obiecuj efektów zdrowotnych.
 
+### Stacja G — active and passive: czynność, wykonawca oraz status
+
+Cambridge English Grammar Today [8, 9] opisuje stronę bierną jako sposób zmiany punktu ciężkości wypowiedzi: na przedmiot czynności zamiast wykonawcy. Typowa konstrukcja zawiera odpowiednią formę be i imiesłów bierny. W rejestrze stanowiska The label was checked pozwala opisać czynność, lecz nie wskazuje automatycznie, kto ją wykonał. Jeśli wykonawca jest istotny, można go wskazać konstrukcją by + osoba. Nie dopisuj nazwiska ani daty, jeśli ich nie potwierdzono. Wyrażenie The label must be checked oznacza potrzebę sprawdzenia, nie potwierdzenie przeprowadzenia kontroli.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OP37 | The assistant checked the label. | Asystent sprawdził etykietę — strona czynna. |
+| OP38 | The label was checked. | Etykieta została sprawdzona — wykonawca niewskazany. |
+| OP39 | The containers were counted by the team. | Zespół policzył pojemniki. |
+| OP40 | The record was update. | The record was updated — rejestr został zaktualizowany. |
+| OP41 | The label must be checked. | Etykieta wymaga sprawdzenia — status jeszcze niepotwierdzony. |
+| OP42 | The ingredients are verified, but no source is given. | Składniki są opisane jako zweryfikowane, ale nie podano źródła. |
+
+**Dialog modelowy (EN/PL):**
+
+A: Was the batch number recorded? — Czy numer partii został zapisany?
+
+B: Yes, but the source is not identified. — Tak, ale źródło nie zostało wskazane.
+
+A: Who recorded it? — Kto go zapisał?
+
+B: That information is not in the record. — Tej informacji nie ma w rejestrze.
+
+**Warsztat:** wybierz trzy zdania i przekształć je ze strony czynnej na bierną, zachowując czas, zakres i wykonawcę, jeśli był podany. Przygotuj także jeden zapis o planowanej, ale jeszcze niepotwierdzonej czynności. Nie opisuj rzeczywistych produktów i nie formułuj zapewnień o bezpieczeństwie. Partner sprawdza, czy zmiana składni nie zmieniła znaczenia. H5P pozostaje powiązany.
+
 ## 4. Zadanie końcowe
 
 W fikcyjnym rejestrze 12 opakowań dziewięć ma potwierdzoną czytelność etykiety, sześć potwierdzony numer partii, pięć oba pola. Oblicz udział kompletnych rekordów: 5/12 × 100% ≈ 41,7%. To miara kompletności zapisu, nie bezpieczeństwa produktów. Przygotuj dwujęzyczny raport czterech pól: nazwa, opakowanie, informacje źródłowe, status. Wpisz pytanie wyjaśniające brak. Nie wykorzystuj realnych danych klientów.
 
-[H5P — Oil, lotion, cream, powder](07_02_02_cztery_pola_opisu_produktu.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela słownictwa i karty OP1–OP36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — Oil, lotion, cream, powder](07_02_02_cztery_pola_opisu_produktu.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela słownictwa i karty OP1–OP42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne słownictwo, gramatykę, rozróżnienie źródła, status i neutralne wyjaśnienie. Nie podawaj zaleceń stosowania, dawek ani technik zabiegowych. Zaliczenie tego ćwiczenia nie nadaje kwalifikacji państwowej. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki językowej.
 
@@ -189,6 +214,9 @@ Po dwa punkty za poprawne słownictwo, gramatykę, rozróżnienie źródła, sta
 6. Cambridge Dictionary. [Any, część Not any and no](https://dictionary.cambridge.org/grammar/british-grammar/any), EN, odczyt 31.12.2026. Parafrazy autorskie; przykłady syntetyczne.
 
 7. Cambridge Dictionary. [Could, may and might](https://dictionary.cambridge.org/grammar/british-grammar/could-may-and-might) oraz [Modality: forms](https://dictionary.cambridge.org/grammar/british-grammar/modality-forms). EN, odczyt 31.12.2026. Parafrazy autorskie; przykłady syntetyczne.
+
+8. Cambridge Dictionary. [Passive voice](https://dictionary.cambridge.org/grammar/british-grammar/passive-voice), EN, odczyt 31.12.2026.
+9. Cambridge Dictionary. [Passive: forms](https://dictionary.cambridge.org/grammar/british-grammar/passive-forms), EN, odczyt 31.12.2026. Parafrazy, dialog i przykłady autorskie.
 
 Parafrazy, przykłady, karty, diagram i grafiki autorskie. Zastąpiono nieadekwatny ogólny szablon masażu treścią językową. Recenzja językowa, BHP i prawna otwarte.
 
