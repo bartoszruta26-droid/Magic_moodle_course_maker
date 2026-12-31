@@ -152,6 +152,21 @@ W badaniu prospektywnym w japońskim oddziale intensywnej terapii [8] porównano
 
 **Warsztat:** dwa sztuczne zestawy różnic w jednostkach umownych: A −2, 0, 2; B −4, 0, 4. Średnie są równe zero, ale zakres A wynosi 4 jednostki, B 8. Wyjaśnij różnicę między odchyleniem średnim a zmiennością. Nie są to dane temperatury; nie wykonuj badań, nie koryguj odczytów i nie dobieraj postępowania.
 
+## Stanowisko J. Zgodność metod a kryterium zdarzenia
+
+Bijur i wsp. [9] opisali badanie porównawcze pomiarów temperatury u 987 dorosłych osób w szpitalnym oddziale ratunkowym. Oceniali zgodność odczytów z przyjętym pomiarem odniesienia oraz charakterystykę wykrywania zdarzenia określonego w projekcie. Są to dwa odrębne pytania badawcze: jak bliskie są wyniki liczbowe i jak działa klasyfikacja oparta na określonej definicji. Wysoka zgodność kategorii nie gwarantuje identyczności wartości pomiarowych; odwrotnie, mała przeciętna różnica nie przesądza o poprawności każdego przypisania. Nie przenosimy wyników na inne urządzenia ani na ocenę reakcji alergicznej. Nie wykonujemy żadnej procedury pomiarowej.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ49 | Zgodność kategorii utożsamiono z identycznością liczb. | Rozdziel pytania badawcze. |
+| PZ50 | Próg przyjęty w badaniu nazwano uniwersalnym. | Zachowaj kontekst definicji. |
+| PZ51 | Grupę dorosłych z SOR utożsamiono z dziećmi. | Wskaż ograniczenie populacji. |
+| PZ52 | Pomiar odniesienia uznano za nieomylny. | Opisz przyjętą metodę i jej ograniczenia. |
+| PZ53 | Brak odczytu zamieniono na kategorię ujemną. | Zapisz brak danych. |
+| PZ54 | Średnie różnice wykorzystano do automatycznej zmiany indywidualnego wyniku. | Nie dokonuj takiej korekty. |
+
+**Warsztat:** dwa sztuczne zbiory po 20 kart opisują odrębne, abstrakcyjne metody oceny cechy X. W pierwszym zgodne kategorie ma 18 par, w drugim 16; odpowiednio 90% i 80%. Nie znamy różnic liczbowych, dlatego nie wyznaczamy z tych proporcji błędu pomiaru. Zapisz odniesienie, jednostkę, kompletność i ograniczenie. Przykład nie dotyczy temperatury ciała, nie służy do ustalania progów ani do rzeczywistych badań. W nagłym zagrożeniu zdrowia nie opóźniaj właściwej pomocy.
+
 ## Interaktywna powtórka
 
 [Pobierz pakiet H5P](h5p/03_02_cztery_pola_opisu_parametrow_zyciowych.h5p): trzy pytania decyzyjne z informacją zwrotną oraz animacja porządku czterech pól. Alternatywą tekstową są tabele i karty powyżej. Weryfikacja importu w Moodle pozostaje do wykonania.
@@ -173,3 +188,5 @@ W badaniu prospektywnym w japońskim oddziale intensywnej terapii [8] porównano
 7. Khanna AK, Beard J, Lamminmäki S i wsp. Assessment of skin pigmentation-related bias in pulse oximetry readings among adults. J Clin Monit Comput. 2024;38:113–120. [PMID 37882880](https://pubmed.ncbi.nlm.nih.gov/37882880/), DOI 10.1007/s10877-023-01095-1. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Niezależna recenzja otwarta.
 
 8. Accuracy of recorded body temperature of critically ill patients related to measurement site: a prospective observational study. [PMID 22934864](https://pubmed.ncbi.nlm.nih.gov/22934864/). EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi instrukcji pomiarowej, niezależna recenzja kliniczna otwarta.
+
+9. Bijur PE, Shah PD, Esses D. Temperature measurement in the adult emergency department: oral, tympanic membrane and temporal artery temperatures versus rectal temperature. Emerg Med J. 2016;33(12):843–847. [PMID 27334759](https://pubmed.ncbi.nlm.nih.gov/27334759/), DOI 10.1136/emermed-2015-205122. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez instrukcji pomiarowej.
