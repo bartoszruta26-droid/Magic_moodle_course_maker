@@ -70,6 +70,21 @@ W *Introduction to Philosophy* OpenStax (§5.3–5.4) odróżniono analizę praw
 
 Źródła: [OpenStax §5.3 Arguments](https://openstax.org/books/introduction-philosophy/pages/5-3-arguments), [§5.4 Types of Inferences](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences), EN, odczyt 30.12.2026. Parafraza autorska, przykłady własne.
 
+## 7. Dodatkowy warsztat: dyskrecja, bezpieczeństwo i zakres informacji
+
+W [KKK 2488–2492](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html) szacunek dla prawdy łączy się z ochroną prywatności, bezpieczeństwa osób i dobra wspólnego. Dyskrecja nie polega na wymyślaniu fałszywej informacji. Uzasadniona odmowa odpowiedzi odróżnia się od celowego wprowadzania w błąd. W sytuacji zagrożenia nie należy obiecywać bezwarunkowej poufności zwykłej rozmowy; trzeba korzystać z właściwych procedur ochrony i pomocy. KKK 2490 osobno ujmuje tajemnicę sakramentalną, której nie wolno utożsamiać ze zwykłą rozmową ani tajemnicą zawodową. Zadania nie stanowią instrukcji prawnej lub kanonicznej dla konkretnej sytuacji.
+
+| Karta | Modelowy problem | Kierunek odpowiedzi |
+|---|---|---|
+| AW7 | Osoba żąda prywatnej informacji bez uzasadnienia. | Odmów rzeczowo, nie twórz fałszywego wyjaśnienia. |
+| AW8 | Niepewną pogłoskę wpisano do publicznego dokumentu. | Sprawdź źródło i zakres uprawnionego dostępu. |
+| AW9 | Uczestnik prosi o rozmowę o bezpieczeństwie. | Wysłuchaj i wskaż właściwy sposób uzyskania pomocy bez obietnicy absolutnej tajemnicy. |
+| AW10 | Każdy rodzaj poufności uznano za identyczny. | Rozróżnij konteksty i właściwe zasady. |
+| AW11 | Potrzebę ochrony uznano za zgodę na publikację wszystkich szczegółów. | Ogranicz przekaz do potrzeb i uprawnionych adresatów. |
+| AW12 | Bezpośrednie zagrożenie ma czekać na ocenę zadania. | Natychmiast uzyskaj właściwą pomoc. |
+
+**Samokontrola:** przygotuj trzy fikcyjne odpowiedzi: uprzejmą odmowę, prośbę o potwierdzenie uprawnienia do informacji i neutralne skierowanie do osoby odpowiedzialnej. Nie publikuj scenariuszy z rzeczywistymi danymi. Omów różnicę między uczciwością a nieograniczoną jawnością. Nie zmieniono oceny ani konfiguracji kursu. Źródło odczytano 31.12.2026; parafraza i ćwiczenia autorskie.
+
 ## Źródła do dalszej lektury
 
 Katechizm Kościoła Katolickiego, nr 2465–2470 oraz 2488–2492 (prawda, uczciwość i granice ujawniania informacji). Jan Paweł II, Veritatis splendor, nr 32–34 (prawda i wolność). Teksty dokumentów Stolicy Apostolskiej zweryfikowano 24.12.2026: [KKK: życie w prawdzie](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.index.html), [KKK: szacunek dla prawdy](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), [Veritatis splendor](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html). Materiał autorski, omówienia i scenariusze nie są cytatami.
