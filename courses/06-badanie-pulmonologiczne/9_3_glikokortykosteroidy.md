@@ -105,7 +105,22 @@ flowchart TD
  D --> E[Uzgodnienie z wlasciwym zespolem]
 ~~~
 
-[H5P — cztery pola opisu glikokortykosteroidów](h5p/09_03_cztery_pola_opisu_glikokortykosteroidow.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty GK1–GK6. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna otwarta.
+[H5P — cztery pola opisu glikokortykosteroidów](h5p/09_03_cztery_pola_opisu_glikokortykosteroidow.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty GK1–GK12. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna otwarta.
+
+## 8. Pracownia E — częstość stosowania a udział w łącznej ekspozycji
+
+Skov i wsp. [6] przeanalizowali duńskie rejestry dotyczące 318 950 osób w wieku 18–45 lat, identyfikowanych na podstawie odbioru leków stosowanych w astmie w okresie 1999–2018. Autorzy przedstawili stabilną roczną częstość użytkowników doustnych glikokortykosteroidów, przy jednoczesnych zmianach rozkładu ekspozycji. Około 10% użytkowników odpowiadało za niemal połowę łącznego wykorzystania OCS w tej analizie. To różne mianowniki: osoby, okresy obserwacji i łączna ilość wykorzystania. Nie wynika z nich dawka właściwa dla konkretnego chorego ani przyczynowy wpływ określonej interwencji. Dane rejestrowe nie potwierdzają samodzielnie rzeczywistego przyjęcia każdego odebranego preparatu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GK7 | 10% użytkowników nazwano 10% wszystkich mieszkańców. | Zachowaj mianownik badania. |
+| GK8 | Niemal połowę wykorzystania nazwano odsetkiem chorych. | Odróżnij ilość i liczbę osób. |
+| GK9 | Zmianę rozkładu uznano za dowód skuteczności konkretnej terapii. | Ustal projekt i granice wnioskowania. |
+| GK10 | Odbiór preparatu uznano za potwierdzenie każdej przyjętej dawki. | Zachowaj odrębne statusy. |
+| GK11 | Nieznany okres stosowania zastąpiono zerem. | Zapisz brak informacji. |
+| GK12 | Nagłe rzeczywiste zagrożenie ma czekać na uzgodnienie rejestru. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w abstrakcyjnym modelu 20 użytkowników wygenerowało 100 jednostek liczby zdarzeń; dwie osoby odpowiadają za 45 jednostek. To 10% użytkowników i 45% zdarzeń. Dane syntetyczne nie są ilością leku, dawką ani wynikiem zdrowotnym. H5P pozostaje powiązany.
 
 ## Bibliografia
 
@@ -117,3 +132,5 @@ flowchart TD
 Źródła sprawdzono 24.12.2026. Wymagane pozostają niezależna recenzja kliniczna i próba importu Moodle.
 
 5. Longitudinal patterns of intermittent oral corticosteroid therapy for asthma in the United Kingdom. [PMID 38524787](https://pubmed.ncbi.nlm.nih.gov/38524787/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+6. Skov IR, Henriksen DP, Madsen H, Pottegård A, Davidsen JR. Changes in oral corticosteroid use in asthma treatment-A 20-year Danish nationwide drug utilisation study. Basic Clin Pharmacol Toxicol. 2022;130(1):122–131. [PMID 34709724](https://pubmed.ncbi.nlm.nih.gov/34709724/), DOI 10.1111/bcpt.13680. EN/Dania, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
