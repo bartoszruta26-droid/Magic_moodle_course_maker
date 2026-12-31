@@ -72,7 +72,22 @@ W randomizowanej próbie Schönenberga i wsp. [4] 118 dorosłych z ADHD przydzie
 
 **Warsztat:** 113/118 ≈ 95,8% osób przydzielonych do grup uwzględniono w analizie zdefiniowanej w publikacji. Nie jest to odsetek poprawy. W modelowym zadaniu edukacyjnym dwie grupy zwiększają średni wynik kompletności kart o trzy punkty. Poprawa zachodzi w obu; sama zmiana nie dowodzi przewagi jednego sposobu pracy. Sporządź metrykę populacji, punktu końcowego, rodzaju porównania i niewiadomej. Nie stosuj klinicznego EEG, nie oceniaj stanu zdrowia uczestników i nie modyfikuj terapii.
 
-[Interaktywny H5P](h5p/70_01_cztery_pola_opisu_biofeedbacku.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Odpowiednik tekstowy: BF1–BF6. Pakiet content-only do pilotażu w Moodle; cel rozbudowy 2500–3500 słów.
+[Interaktywny H5P](h5p/70_01_cztery_pola_opisu_biofeedbacku.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Odpowiednik tekstowy: BF1–BF12. Pakiet content-only do pilotażu w Moodle; cel rozbudowy 2500–3500 słów.
+
+## 6.2. Pracownia V — obserwacja po zakończeniu interwencji
+
+W publikacji dotyczącej obserwacji po 25 miesiącach w badaniu dzieci z ADHD [5] uwzględniono 120 spośród 142 uczestników pierwotnego porównania. W obu grupach odnotowano znaczącą zmianę objawów względem stanu wyjściowego, lecz w głównym ocenianym wyniku dotyczącym uwagi nie wykazano istotnej przewagi neurofeedbacku nad warunkiem kontrolnym. Autorzy wskazali znaczenie nieswoistych składników interwencji. Nie oznacza to, że każdy uczestnik uzyskał identyczny wynik ani że wszelkie techniki biofeedbacku oceniono w tym badaniu. Nie odtwarzamy protokołów, nie wykorzystujemy procedury pozorowanej i nie podejmujemy decyzji dotyczących leczenia.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| BF7 | Publikację dalszej obserwacji nazwano odrębną niezależną kohortą. | Sprawdź związek z wcześniejszym badaniem. |
+| BF8 | 120 osób opisano jako liczbę osób z poprawą. | Określ właściwy etap i miarę. |
+| BF9 | Zmianę wewnątrz grupy uznano za efekt swoisty. | Zachowaj porównanie kontrolne. |
+| BF10 | Brak przewagi uznano za formalną równoważność. | Rozróżnij hipotezy. |
+| BF11 | Wynik dzieci w badaniu rozszerzono na wszystkie populacje i techniki. | Wskaż granice uogólnienia. |
+| BF12 | Ćwiczenie ma posłużyć zmianie terapii dziecka. | Nie dokonuj takiej zmiany. |
+
+**Warsztat:** 120/142 ≈ 84,5%, pozostałych 22 uczestników nie miało opisanego wyniku tej obserwacji. Nie można uznać ich za osoby bez poprawy ani z poprawą. Przygotuj modelową metrykę etapu, mianownika, rodzaju porównania i ograniczenia. Nie zbieraj danych dzieci, nie stosuj treningu EEG i nie oceniaj stanu zdrowia uczestników.
 
 ## 7. Karta wyników i ocena
 
@@ -84,5 +99,7 @@ Data | sygnał i jednostka | jakość | powód nieinterpretowania | kontekst | c
 2. NCCIH. ADHD and Complementary Health Approaches: What the Science Says. [NIH](https://www.nccih.nih.gov/health/providers/digest/adhd-and-complementary-health-approaches-science).
 3. Neurofeedback for Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-Analysis. [PubMed PMID 39661381](https://pubmed.ncbi.nlm.nih.gov/39661381/).
 4. Schönenberg M i wsp. Neurofeedback, sham neurofeedback, and cognitive-behavioural group therapy in adults with attention deficit hyperactivity disorder: a triple-blind, randomised, controlled trial. [PubMed PMID 28803030](https://pubmed.ncbi.nlm.nih.gov/28803030/), DOI 10.1016/S2215-0366(17)30291-2. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
+5. Neurofeedback for Attention-Deficit/Hyperactivity Disorder: 25-Month Follow-up of Double-Blind Randomized Controlled Trial. [PMID 36521694](https://pubmed.ncbi.nlm.nih.gov/36521694/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Nie stanowi rekomendacji terapii.
 
 Recenzja kliniczna i próbny import Moodle pozostają otwarte.
