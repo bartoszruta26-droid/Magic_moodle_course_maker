@@ -1,0 +1,56 @@
+# 7.1. Pracownia porównania opisów skóry i błon śluzowych
+
+**Status:** uzupełnienie [rozdziału 7.1 z main](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/96239602865d49b2f7f143d12100cf5a7e04d2dc/courses/11-badanie-reumatologiczne/7_1_skora_i_blony_sluzowe.md). Materiał ćwiczeniowy do niezależnej recenzji klinicznej. Pracujemy na fikcyjnych zapisach, nie oglądamy ciała uczestników, nie wykonujemy prób i nie kwalifikujemy do leczenia.
+
+## 1. Cel i metryka
+
+Zmiany skórne i dolegliwości błon śluzowych mogą być opisywane na wiele sposobów. Istotna jest różnica między informacją zgłaszaną przez osobę, zapisem obserwacji klinicznej, wynikiem badania i hipotezą dotyczącą przyczyny. Nie należy łączyć ich w jedną pewną tezę, gdy materiał tego nie pozwala. Różnice języka, czasu i kontekstu mogą wpływać na to, czy dwa dokumenty rzeczywiście odnoszą się do tego samego zjawiska. Zachowanie źródła i ograniczeń pomaga uniknąć fałszywej pewności.
+
+![Cztery pola opisu zmian skóry i śluzówek](media/07_01_cztery_pola_skory_i_blony_sluzowej.svg)
+
+| Pole | Pytanie do dokumentu | Modelowy zapis |
+|---|---|---|
+| Obserwacja | Co faktycznie zapisano? | Relacja o okresowej suchości |
+| Czas | Kiedy powstała informacja? | Zgłoszenie poniedziałkowe, okres nieustalony |
+| Dowód | Skąd wiadomo, że informacja jest prawdziwa w określonym zakresie? | Wypowiedź osoby, brak wyniku pomiaru |
+| Granica | Jakie pytanie pozostaje otwarte? | Przyczyna nieustalona, potrzebna właściwa ocena |
+
+~~~mermaid
+flowchart TD
+ A[Opis] --> B[Czas i zrodlo]
+ B --> C[Rodzaj informacji]
+ C --> D[Granica wniosku]
+~~~
+
+Opis alternatywny: po ustaleniu opisu należy wyjaśnić czas i źródło, rodzaj dowodu oraz ograniczenie. Nie jest to algorytm diagnozy.
+
+## 2. Stacja A. Relacja o suchości nie jest wynikiem pomiaru
+
+W dokumentacji można spotkać opis subiektywnej suchości, opis funkcjonowania oraz wynik określonej metody pomiarowej. Zdarzenia te mogą się wiązać, lecz nie są identycznymi danymi. Gdy w opisie występuje jedynie wypowiedź osoby, nie trzeba jej umniejszać ani zastępować domysłem o przyczynie. W warsztacie kursant tworzy dwa zdania: jedno zachowujące relację, drugie identyfikujące brak informacji. Nie rozstrzyga etiologii zmian.
+
+## 3. Stacja B. Kryteria klasyfikacyjne a indywidualne rozpoznanie
+
+Publikacja Shiboski i wsp. [1] przedstawia międzynarodowe kryteria klasyfikacyjne ACR/EULAR dotyczące pierwotnego zespołu Sjögrena. Zostały opracowane i ocenione w określonej populacji osób z obrazem sugerującym chorobę, z wykorzystaniem oceny ekspertów w przygotowaniu i walidacji. Autorzy wskazali ich przydatność dla kwalifikowania do badań klinicznych. Nie oznacza to, że pojedyncza cecha śluzówki stanowi rozpoznanie. Współczesną indywidualną ocenę pozostawia się uprawnionemu zespołowi, który uwzględnia aktualne zalecenia i pełny kontekst pacjenta.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SM1 | W opisie zgłaszanej suchości nie podano daty. | Zachowaj relację i status nieznanego czasu. |
+| SM2 | Zgłoszenie suchości przepisano jako potwierdzone nieprawidłowe wydzielanie. | Rozróżnij opis i wynik pomiaru. |
+| SM3 | Kryterium badawcze nazwano pewnym rozpoznaniem każdego przypadku. | Sprawdź cel i populację zastosowania. |
+| SM4 | Brak odnotowanej zmiany skórnej uznano za pewny brak zmian. | Zachowaj status nieudokumentowany. |
+| SM5 | Obserwację z innego okresu dopisano jako aktualną. | Oddziel daty i oceny. |
+| SM6 | W sytuacji faktycznego nagłego zagrożenia ktoś chce ukończyć analizę karty. | Nie opóźniaj właściwej pomocy. |
+
+## 4. Stacja C. Kompletność i odpowiedzialna komunikacja
+
+W grupie dwudziestu fikcyjnych kart trzynaście zawiera opis śluzówki, jedenaście wskazuje źródło, siedem oba pola. Oblicz kompletność obu pól: 7/20 = 35%; co najmniej jedno: 13 + 11 − 7 = 17, czyli 85%. Trzy karty nie mają żadnego z tych pól. To audyt zapisów, nie ocena częstości choroby lub trafności rozpoznania.
+
+Przygotuj trzy zwięzłe noty: pierwszą zawierającą jedynie zgłoszone doświadczenie, drugą wynik obserwacji z innego źródła, trzecią pytanie do osoby uprawnionej do dalszej oceny. Nie wykorzystuj prawdziwych danych, zdjęć ani informacji o zdrowiu uczestników. W razie rzeczywistego zagrożenia zdrowia lub życia natychmiast uzyskaj właściwą pomoc. Nie wykonuj obserwacji klinicznych w ramach pracowni.
+
+## 5. H5P i samoocena
+
+[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM6. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
+
+## Źródła
+
+1. Shiboski CH, Shiboski SC, Seror R i wsp. 2016 American College of Rheumatology/European League Against Rheumatism classification criteria for primary Sjögren's syndrome: A consensus and data-driven methodology involving three international patient cohorts. Ann Rheum Dis. 2017;76(1):9–16. [PMID 27789466](https://pubmed.ncbi.nlm.nih.gov/27789466/), DOI 10.1136/annrheumdis-2016-210571. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze i grafika autorskie, bez reprodukcji skali, punktacji ani kryteriów kwalifikacyjnych.
