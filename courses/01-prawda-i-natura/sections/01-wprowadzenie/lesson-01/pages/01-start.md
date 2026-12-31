@@ -107,6 +107,21 @@ W [KKK 2477–2478](https://www.vatican.va/content/catechism/en/part_three/secti
 
 **Ćwiczenie:** przygotuj odpowiedź na fikcyjne ogłoszenie zawierające dwie sprzeczne daty. Wskaż rozbieżność, źródło oraz jedno neutralne pytanie do autora. Nie przypisuj mu zamiaru. Oceniana jest poprawność uzasadnienia, nie deklaracja światopoglądowa. Źródło EN, odczyt 31.12.2026; parafrazy i scenariusze autorskie. Przejścia, H5P i ocenianie pozostają bez zmian.
 
+## Pracownia przed wyborem ścieżki: trzy rodzaje wnioskowania
+
+Podręcznik [OpenStax, Introduction to Philosophy, §5.4](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences) rozróżnia dedukcję, indukcję i abdukcję. W poprawnej dedukcji prawdziwość przesłanek zapewnia prawdziwość wniosku. Indukcja wykorzystuje obserwacje do uzasadniania uogólnień, a abdukcja poszukuje wyjaśnienia dostępnych danych. Dwa ostatnie rodzaje wnioskowania pozostawiają możliwość rewizji, gdy pojawią się nowe informacje. Żadna etykieta logiczna nie zwalnia z oceny źródeł i treści przesłanek.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| P25 | Wszystkie fikcyjne spotkania w spisie są w sali A; X jest na tej liście. | Wniosek wynika przy prawdziwości przesłanek. |
+| P26 | Trzy spotkania odbyły się rano, więc każde kolejne musi tak wyglądać. | Indukcja nie gwarantuje następnego przypadku. |
+| P27 | Brak dokumentu nazwano dowodem jednej wybranej przyczyny. | Rozważ inne wyjaśnienia. |
+| P28 | Poprawną strukturę argumentu uznano za dowód prawdziwości przesłanek. | Sprawdź przesłanki odrębnie. |
+| P29 | Najlepsze obecne wyjaśnienie nazwano niepodważalnym. | Zachowaj możliwość korekty. |
+| P30 | Ocenę argumentu zastąpiono osądem osoby. | Wróć do wniosku i racji. |
+
+**Ćwiczenie:** ułóż po jednym neutralnym przykładzie każdego rodzaju wnioskowania na fikcyjnych danych o terminach spotkań. Wskaż, które wnioski wymagają dalszego sprawdzenia. Nie używaj rzeczywistych danych ani nie oceniaj światopoglądu. Źródło EN, odczyt 31.12.2026; parafraza i przykłady własne. Przejścia, H5P i ocenianie pozostają bez zmian.
+
 ## Gotowy na początek?
 
 Prawda jest fundamentem, na którym budujemy nasze relacje z Bogiem i innymi ludźmi. Zrozumienie jej natury pomoże Ci lepiej odnaleźć się w świecie pełnym różnych opinii i przekonań.
