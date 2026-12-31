@@ -149,9 +149,24 @@ W §6 rozporządzenia w sprawie ochrony przeciwpożarowej budynków, innych obie
 
 **Warsztat:** przygotuj modelowy rejestr trzech wersji instrukcji z datami, statusem, zakresem oraz osobą odpowiedzialną za wyjaśnienie. Nie określaj parametrów rzeczywistego obiektu i nie uruchamiaj wyposażenia; nie wykonuj testowych połączeń ani prób alarmowych. Ćwiczenie nie stanowi przeglądu technicznego lub prawnego. H5P pozostaje powiązany.
 
+## 4.7. Pracownia I — sprawdzenie organizacji ewakuacji i jego dokumentacja
+
+Paragraf 17 rozporządzenia [10] rozróżnia przypadek obiektów przeznaczonych dla określonej liczby stałych użytkowników, z wyłączeniem kategorii ZL IV, oraz przypadek obiektów z cykliczną wymianą większych grup. W określonych kategoriach obiektów przewidziano także uzgodnienie zakresu z właściwym komendantem PSP. Nie należy mechanicznie stosować jednego terminu do każdego miejsca pracy ani przyjmować, że sama karta szkoleniowa potwierdza wypełnienie obowiązku. Prowadzący zajęcia językowo i organizacyjnie rozróżnia plan, zawiadomienie, rzeczywiście wykonane sprawdzenie i udokumentowany wynik. Nie klasyfikuje prawnie gabinetu na podstawie krótkiego opisu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SP49 | Obiekt ma nieustaloną kategorię, a wpisano uniwersalny termin. | Wskaż potrzebę ustalenia zakresu przepisu. |
+| SP50 | Plan sprawdzenia nazwano wykonanym sprawdzeniem. | Rozdziel statusy. |
+| SP51 | Kopię dokumentu innego obiektu uznano za lokalne potwierdzenie. | Zweryfikuj właściwy zakres. |
+| SP52 | Wysłanie zawiadomienia przedstawiono jako ocenę rezultatu. | Rozróżnij rodzaje czynności. |
+| SP53 | Fikcyjna karta ma zastąpić ocenę uprawnionego specjalisty. | Zachowaj granice kompetencji. |
+| SP54 | W realnym zagrożeniu oczekuje się na dokument. | Pomoc i bezpieczeństwo mają pierwszeństwo. |
+
+**Warsztat:** przygotuj papierowy rejestr przykładowego planu, statusu zawiadomienia i daty potwierdzonego wykonania. Posługuj się fikcyjnymi informacjami. Nie organizuj rzeczywistych prób, nie uruchamiaj alarmów, nie wysyłaj zawiadomień do PSP ani nie wykonuj połączeń testowych. Przed zastosowaniem przepisu należy ustalić aktualny stan prawny i klasyfikację obiektu. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP48. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP54. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeństwa i dostępności. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę przeznaczyć na praktykę. Zaliczenie ćwiczeń nie nadaje kwalifikacji państwowej ani nie zastępuje szkolenia przeciwpożarowego.
 
@@ -172,6 +187,8 @@ Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeńst
 8. Ustawa o ochronie przeciwpożarowej, art. 9. [Tekst ujednolicony Dz.U. 2025 poz. 188, stan pliku 07.07.2026](https://eli.gov.pl/api/acts/DU/2025/188/text/U/D20250188Lj.pdf#page=15), odczyt 31.12.2026; sprawdzić aktualne zmiany przed zastosowaniem.
 
 9. MSWiA. Rozporządzenie w sprawie ochrony przeciwpożarowej budynków, innych obiektów budowlanych i terenów, §6, [tekst jednolity Dz.U. 2023 poz. 822](https://eli.gov.pl/api/acts/DU/2023/822/text.pdf#page=7). Odczyt 31.12.2026; przed zastosowaniem sprawdzić późniejsze zmiany.
+
+10. MSWiA. Rozporządzenie w sprawie ochrony przeciwpożarowej budynków, innych obiektów budowlanych i terenów, §17, [tekst jednolity Dz.U. 2023 poz. 822](https://eli.gov.pl/api/acts/DU/2023/822/text.html). Odczyt 31.12.2026; sprawdzić późniejsze zmiany przed zastosowaniem.
 
 PL, odczyt 31.12.2026. Parafrazy, karty, diagram i scenariusze autorskie; przed rzeczywistym zastosowaniem sprawdzić aktualne przepisy i instrukcje. Usunięto nieadekwatny ogólny szablon technik masażu. Recenzja BHP i prawna otwarte.
 
