@@ -194,6 +194,21 @@ Suinesiaputra i wsp. [12] zlecili siedmiu niezależnym ekspertom z siedmiu labor
 
 **Ćwiczenie:** trzy fikcyjne zespoły otrzymują cztery abstrakcyjne rekordy każdy. Łącznie powstaje 12 opinii, lecz tylko cztery rekordy źródłowe. Zatrzymaj identyfikatory rekordów i zespołów; rozdziel niezgodność, brak danych oraz ustaloną wspólną wersję. Nie analizuj realnych obrazów. H5P pozostaje powiązany.
 
+## 15. Stacja M — szkolenie wstępne a potwierdzona kompetencja
+
+Hedström i wsp. [13] porównali oceny danych CMR pochodzących od 15 pacjentów, wykonane przez pięć osób o różnym doświadczeniu: dwóch całkowicie początkujących, jedną osobę z pewnym doświadczeniem i dwóch ekspertów. Po wstępnym szkoleniu poprawiła się dokładność części pomiarów początkujących, lecz pozostały problemy z obciążeniem wyniku i precyzją. Jest to argument na rzecz rozróżnienia szkolenia, obiektywnych dowodów umiejętności i dalszego nadzoru. Nie oznacza, że sam udział w kursie nadaje uprawnienia do interpretacji obrazowania serca. W tym warsztacie nie wykonujemy analizy realnych danych CMR.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| MR67 | Pięciu oceniających uznano za pięciu badanych pacjentów. | Rozdziel role i jednostki. |
+| MR68 | Poprawę średniej dokładności uznano za brak błędów każdego odczytu. | Zachowaj rozkład i ograniczenia. |
+| MR69 | Listę obecności uznano za potwierdzenie kompetencji. | Rozdziel uczestnictwo i ocenę. |
+| MR70 | Wynik początkujących przypisano wszystkim grupom doświadczenia. | Zachowaj zakres porównania. |
+| MR71 | Nie uwzględniono informacji o sprostowaniu publikacji. | Sprawdź aktualną wersję źródła. |
+| MR72 | Realne zagrożenie ma czekać na ćwiczenie. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w dwunastu modelowych ocenach dziewięć ma potwierdzone wykonanie zadania, siedem opis informacji zwrotnej, sześć oba. Oba: 50%; co najmniej jedno: 83,3%. To kompletność dokumentacji szkolenia, nie skuteczność kliniczna. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Schulz-Menger J i wsp. Standardized image interpretation and post-processing in cardiovascular magnetic resonance — 2020 update. J Cardiovasc Magn Reson. 2020;22:19. [PMID 32160925](https://pubmed.ncbi.nlm.nih.gov/32160925/), DOI 10.1186/s12968-020-00610-6.
@@ -220,3 +235,5 @@ EN, abstrakty odczytano 30.12.2026. Parafrazy, diagram, animacja i scenariusze a
 11. Bhuva A, Bai W, Lau C i wsp. A Multicenter, Scan-Rescan, Human and Machine Learning CMR Study to Test Generalizability and Precision in Imaging Biomarker Analysis. Circ Cardiovasc Imaging. 2019;12(10):e009214. [PMID 31547689](https://pubmed.ncbi.nlm.nih.gov/31547689/), DOI 10.1161/CIRCIMAGING.119.009214. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 12. Suinesiaputra A, Bluemke DA, Cowan BR i wsp. Quantification of LV function and mass by cardiovascular magnetic resonance: multi-center variability and consensus contours. J Cardiovasc Magn Reson. 2015;17:63. [PMID 26215273](https://pubmed.ncbi.nlm.nih.gov/26215273/), [pełny tekst](https://link.springer.com/article/10.1186/s12968-015-0170-9), CC BY według [repozytorium KCL](https://kclpure.kcl.ac.uk/portal/en/publications/quantification-of-lv-function-and-mass-by-cardiovascular-magnetic/), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+13. Hedström E, Ishida M, Sepúlveda-Martínez A i wsp. The effect of initial teaching on evaluation of left ventricular volumes by cardiovascular magnetic resonance imaging: comparison between complete and intermediate beginners and experienced observers. BMC Med Imaging. 2017;17:33. [PMID 28514940](https://pubmed.ncbi.nlm.nih.gov/28514940/), DOI 10.1186/s12880-017-0197-5; [sprostowanie PMID 35272612](https://pubmed.ncbi.nlm.nih.gov/35272612/). EN, abstrakt i informacja o sprostowaniu odczytane 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
