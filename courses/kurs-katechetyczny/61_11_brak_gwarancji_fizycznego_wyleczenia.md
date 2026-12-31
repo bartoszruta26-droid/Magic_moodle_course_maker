@@ -81,6 +81,21 @@ KKK 1514–1516 [5] wyjaśnia, że namaszczenie chorych nie jest przeznaczone wy
 
 **Warsztat:** przygotuj trzy modelowe odpowiedzi: na pytanie o możliwość rozmowy z duszpasterzem, na obawę przed obrzędem i na prośbę o pozostawienie w spokoju. Zachowaj szacunek, żadnych obietnic zdrowotnych, żadnego nacisku ani rzeczywistego kontaktowania się z osobami. H5P pozostaje powiązany.
 
+## 8. Pracownia E — wymiar wspólnotowy a prywatność osoby chorej
+
+KKK 1517–1519 [6] przedstawia namaszczenie chorych jako sakramentalną celebrację Kościoła, możliwą w różnych miejscach i okolicznościach. W jego teologicznym znaczeniu wspólnota uczestniczy w trosce o chorego, a słowo i sakrament są ze sobą powiązane. Wymiar wspólnotowy nie oznacza obowiązku ujawnienia diagnozy, upubliczniania przeżyć ani organizowania publicznego wydarzenia wbrew życzeniu osoby. Nie należy też traktować miejsca celebracji jako czynnika gwarantującego poprawę stanu zdrowia. Katecheta wyjaśnia terminologię i zachęca do życzliwej pomocy; sprawy konkretnego sakramentu pozostawia właściwemu duszpasterzowi.
+
+| Karta | Modelowy komunikat | Odpowiedź wzorcowa |
+|---|---|---|
+| NW19 | Wspólnotowy charakter posługi ma wymagać publicznej relacji o chorobie. | Szanuj prywatność i zakres życzenia osoby. |
+| NW20 | Miejsce celebracji przedstawiono jako gwarancję uzdrowienia. | Odróżnij znaczenie sakramentalne od prognozy zdrowotnej. |
+| NW21 | Katecheta przypisuje sobie funkcję szafarza. | Wskaż granice roli i właściwego duszpasterza. |
+| NW22 | Osoba chce spokojnej rozmowy bez udziału innych. | Uszanuj dobrowolny wybór. |
+| NW23 | Brak publicznego świadectwa nazwano brakiem wdzięczności. | Nie oceniaj przeżyć osoby. |
+| NW24 | W realnym zagrożeniu oczekuje się na obrzęd. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj neutralne objaśnienie dla fikcyjnej osoby, która pyta o możliwość kontaktu z duszpasterzem. Oddziel prośbę, zakres prywatności i troskę medyczną. Nie organizuj rzeczywistych obrzędów, nie kontaktuj się z nikim i nie obiecuj wyleczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK. [Skutki sakramentu namaszczenia chorych, 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html). EN, odczyt 30.12.2026.
@@ -92,3 +107,5 @@ KKK 1514–1516 [5] wyjaśnia, że namaszczenie chorych nie jest przeznaczone wy
 Parafrazy, karty, diagram i scenariusz autorskie; recenzja teologiczna i pastoralna pozostaje otwarta.
 
 5. KKK. [Who receives and who administers this sacrament, 1514–1516](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
+
+6. KKK. [How is this sacrament celebrated?, 1517–1519](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
