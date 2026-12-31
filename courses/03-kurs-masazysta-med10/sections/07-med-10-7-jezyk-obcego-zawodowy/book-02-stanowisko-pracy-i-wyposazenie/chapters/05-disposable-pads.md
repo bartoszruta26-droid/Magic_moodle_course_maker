@@ -156,9 +156,26 @@ W angielskiej mowie zależnej pytania rozstrzygnięcia można wprowadzić przy p
 
 **Ćwiczenie B – trzy etapy komunikacji.** W fikcyjnej karcie zapisano: A zadał pytanie o liczbę opakowań, B odpowiedział „I need to check”, C nie udzielił odpowiedzi. Sporządź trzy neutralne zdania, np. *A asked how many packs were listed. B said the entry needed checking. No answer from C was recorded.* Porównaj z odpowiedziami kolegi bez oceniania rzeczywistych dokumentów lub sprzętu. Oceniaj szyk, źródło i zachowanie niewiadomego statusu.
 
+## 6E. Pracownia językowa: przeszłość zamknięta i stan do tej chwili
+
+W angielskim *past simple* służy między innymi do opisu zdarzeń umieszczonych w zakończonym okresie przeszłości, a *present perfect* pozwala powiązać zdarzenie przeszłe ze stanem aktualnym [9]. Zdanie *The supplier sent the order yesterday* mówi o wysłaniu wczoraj, nie zaś o dostarczeniu. Zdanie *We have not received confirmation yet* informuje o braku potwierdzenia do chwili wypowiedzi. W dokumentacji należy określić czas sporządzenia komunikatu, gdy istotne jest odtworzenie stanu informacji. Nie wprowadzaj pewności o dostawie na podstawie samego czasu gramatycznego.
+
+| Karta | Fikcyjna informacja | Wzorcowy komunikat |
+|---|---|---|
+| T1 | Wysłano zamówienie wczoraj. | The order was sent yesterday. |
+| T2 | Do tej chwili brak potwierdzenia. | We have not received confirmation yet. |
+| T3 | W poniedziałek zapisano trzy paczki. | Three packs were recorded on Monday. |
+| T4 | Dzisiaj odnotowano dotąd dwie pozycje. | We have recorded two entries today so far. |
+| T5 | W poprzednim tygodniu uzupełniono opis. | The description was updated last week. |
+| T6 | Nadal nie wyjaśniono rozbieżności. | The discrepancy has not been clarified yet. |
+
+**Ćwiczenie A – oś czasu.** Wygeneruj fikcyjną tabelę z trzema znacznikami: poniedziałek, środa i chwila sporządzenia karty w czwartek. Zamówiono sześć paczek w poniedziałek, trzy odnotowano w środę, a w czwartek nie ma nowego potwierdzenia. Napisz trzy zdania z właściwymi czasami. Nie myl zamówienia z dostawą.
+
+**Ćwiczenie B – przekazanie niepełnego zapisu.** Zapytaj partnera *Have we received confirmation yet?* Następnie ustal *When was the order sent?* Oceń odpowiedzi oddzielnie za poprawność czasu, zachowanie źródła i zgodność z osią czasu. Nie wykonujemy rzeczywistej inwentaryzacji ani kontroli wyposażenia.
+
 ## 7. H5P i samoocena
 
-[Otwórz interaktywny H5P](07_02_04_cztery_pola_opisu_podkladu.h5p): trzy pytania w języku angielskim z wyjaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: słowniczek, tabele A–C oraz karty DP1–DP6, Q1–Q6, P1–P6, M1–M6 i R1–R6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta.
+[Otwórz interaktywny H5P](07_02_04_cztery_pola_opisu_podkladu.h5p): trzy pytania w języku angielskim z wyjaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: słowniczek, tabele A–C oraz karty DP1–DP6, Q1–Q6, P1–P6, M1–M6, R1–R6 i T1–T6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta.
 
 Po dwa punkty za poprawną nazwę, rozróżnienie właściwości, rzeczywisty stan, przejrzyste pytanie i neutralny komunikat. Nie przeprowadzamy rzeczywistych kontroli sanitarnych i nie potwierdzamy przydatności wyrobów. Cel 2500–3500 słów; dalsza rozbudowa i niezależna recenzja pozostają otwarte. Ukończenie prywatnego kursu nie zastępuje państwowej kwalifikacji MED.10.
 
@@ -176,6 +193,8 @@ Po dwa punkty za poprawną nazwę, rozróżnienie właściwości, rzeczywisty st
 7. Cambridge English Grammar Today. [Modality: meanings and uses](https://dictionary.cambridge.org/grammar/british-grammar/modality-meanings-and-uses), [Must](https://dictionary.cambridge.org/grammar/british-grammar/must), EN, odczyt 31.12.2026. Parafraza autorska; przykłady własne.
 
 8. Cambridge English Grammar Today. [Reported speech: indirect speech](https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech), [If or whether?](https://dictionary.cambridge.org/grammar/british-grammar/if-or-whether), EN, odczyt 31.12.2026. Parafraza autorska; przykłady własne.
+
+9. Cambridge English Grammar Today. [Past simple or present perfect?](https://dictionary.cambridge.org/pl/grammar/british-grammar/past-simple-present-perfect), EN, odczyt 01.01.2027. Parafraza autorska; przykłady własne.
 
 Parafrazy, przykłady, karty i grafika autorskie; bez reprodukcji definicji lub etykiet producentów. Źródła CDC dotyczą kontekstu amerykańskiego i nie stanowią wykładni polskich przepisów.
 
