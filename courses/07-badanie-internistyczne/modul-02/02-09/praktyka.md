@@ -103,9 +103,24 @@ Davis i wsp. [7] przedstawili w 2025 r. jakościową analizę perspektyw 195 os�
 
 **Warsztat:** porównaj fikcyjny wpis źródłowy i jego automatyczne streszczenie. Oznacz zgodne zdania, nieuprawnione wnioski, braki i status wyjaśnienia. Pracuj bez przesyłania danych rzeczywistych.
 
+## Stacja H — pomiar kompletności procesu a rezultat pomocy
+
+Projekt usprawnienia organizacyjnego opisany przez Angah i wsp. [8] integrował kwestionariusze potrzeb społecznych z dokumentacją elektroniczną oraz przebiegiem pracy personelu. W badanej sieci roczny odsetek objęcia przesiewem ambulatoryjnym wzrósł z 0,4% do 15,9%. Różnica wynosi 15,5 punktu procentowego. Jest to wskaźnik procesu, nie dowód zaspokojenia potrzeb ani poprawy zdrowia. Nie przenosimy bezpośrednio wartości z amerykańskiej organizacji do polskich placówek.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SH43 | Przyrost 0,4% → 15,9% nazwano 15,5% wzrostu względnego. | Różnica to 15,5 punktu procentowego. |
+| SH44 | Liczbę formularzy uznano za liczbę osób, które otrzymały pomoc. | Zachowaj osobne liczniki. |
+| SH45 | Brak odpowiedzi oznaczono jako brak potrzeby. | Status pozostaje nieustalony. |
+| SH46 | Odsetek lokalny nazwano normą dla Polski. | Uwzględnij kontekst organizacyjny. |
+| SH47 | Zadanie skierowano bez ustalenia odpowiedzialnego odbiorcy. | Oznacz niepotwierdzony odbiór. |
+| SH48 | Realne zagrożenie ma czekać na zamknięcie ankiety. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** dla fikcyjnych 200 osób, 80 zakończonych ankiet i 12 potwierdzonych realizacji pomocy oblicz odpowiednio 40% kompletności ankiet i 6% osób z potwierdzoną realizacją. Nie wyprowadzaj z tych liczb wskaźnika skuteczności pomocy: nie znamy liczby osób uprawnionych do konkretnego świadczenia. Proponowany zapis ma zawierać także okres i definicję mianownika. Nie używaj rzeczywistej dokumentacji.
+
 ## Samoocena
 
-[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH42. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
+[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH48. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
 
 Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatności, rozróżnienie mianowników oraz wskazanie ograniczenia wniosku. Oceniane są syntetyczne zapisy, nie historia życiowa uczestnika. Wykorzystaj źródła z [rozdziału](rozdzial.md). Dalsza rozbudowa i niezależna recenzja otwarte.
 
@@ -120,3 +135,5 @@ Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatno�
 6. Switzer-Rodriguez A, Qiang J, Gill B i wsp. Perspectives on standardized screening for social needs in primary care: a qualitative study. Prim Health Care Res Dev. 2026;27:e109. [PMID 42805785](https://pubmed.ncbi.nlm.nih.gov/42805785/), DOI 10.1017/S1463423626101467. Kanada, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 7. Davis VH, Qiang JR, MacCarthy IA i wsp. Perspectives on Using Artificial Intelligence to Derive Social Determinants of Health Data From Medical Records in Canada: Large Multijurisdictional Qualitative Study. J Med Internet Res. 2025;27:e52244. [PMID 40053728](https://pubmed.ncbi.nlm.nih.gov/40053728/). Kanada, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. Angah N, Meedzan B, Pruzinsky N i wsp. Leveraging Technology and Workflow Optimization for Health-Related Social Needs Screening: An Improvement Project at a Large Health System. Jt Comm J Qual Patient Saf. 2024;50(1):24–33. [PMID 38087722](https://pubmed.ncbi.nlm.nih.gov/38087722/). DOI 10.1016/j.jcjq.2023.11.001. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
