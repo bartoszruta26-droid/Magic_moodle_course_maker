@@ -173,9 +173,24 @@ W publikacji z 2025 r. autorzy rejestru europejskiego [10] podali, że do marca 
 
 **Warsztat:** przygotuj dwie metryki tego samego rejestru z różnymi datami granicznymi. Ustal, czy liczby są skumulowane, jaki jest zakres i jakie informacje są potrzebne do porównania. Bez prowokacji, prób diagnostycznych lub ustalania leczenia. H5P pozostaje powiązany.
 
+## 5.7. Stacja K — dokumentacja dzieci w ośrodku specjalistycznym
+
+Tarczoń i wsp. [11] opisali 114 dzieci w wieku od pięciu miesięcy do 17 lat w ośrodku pediatrycznym, wykorzystując ustrukturyzowany formularz w ramach współpracy z europejskim rejestrem anafilaksji. Analizowano odrębne etapy pomocy oraz informacje związane z dalszą opieką. Grupa z jednego ośrodka referencyjnego nie reprezentuje wszystkich dzieci ani wszystkich miejsc udzielania pomocy. W pracowni interesuje nas jakość przekazywania dokumentacji, nie odtwarzanie interwencji. Przy zestawianiu z publikacjami europejskimi trzeba uwzględnić możliwość pokrywania się danych; nie traktujemy liczebności jako niezależnych bez potwierdzenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SO61 | 114 dzieci przedstawiono jako wszystkie dzieci z alergią w Polsce. | Wskaż selekcję ośrodka. |
+| SO62 | Dokładną liczbę osób wyprowadzono z zaokrąglonego odsetka. | Sprawdź licznik i dostępność danych. |
+| SO63 | Pierwszy zapis złączono z późniejszym bez daty. | Zachowaj chronologię i autorstwo. |
+| SO64 | Ankietę dotyczącą przebiegu nazwano badaniem skuteczności leczenia. | Rozróżnij projekt obserwacyjny od próby porównawczej. |
+| SO65 | Dwa raporty rejestru potraktowano jako niezależne. | Sprawdź możliwość nakładania się kohort. |
+| SO66 | W rzeczywistym zagrożeniu oczekuje się na ankietę. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** opracuj fikcyjną kartę przekazania informacji opiekunowi i zespołowi. Rozdziel relację opiekuna, dokument z pierwszego kontaktu, późniejsze ustalenia i brakujące informacje. W modelowym zbiorze 24 kart 18 ma datę kontaktu, 12 ma źródło dokumentu, a 9 zawiera oba pola. Oblicz kompletność obu pól (9/24 = 37,5%) oraz wskaż, że nie jest to miara skuteczności pomocy. Nie wykorzystuj danych rzeczywistych dzieci. H5P pozostaje powiązany.
+
 ## 6. Samoocena H5P
 
-[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO60. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
+[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO66. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
 
 ## Źródła
 
@@ -197,5 +212,7 @@ W publikacji z 2025 r. autorzy rejestru europejskiego [10] podali, że do marca 
 9. Worm M, Moneret-Vautrin A, Scherer K i wsp. First European data from the network of severe allergic reactions (NORA). Allergy. 2014;69(10):1397–1404. [PMID 24989080](https://pubmed.ncbi.nlm.nih.gov/24989080/). DOI 10.1111/all.12475. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 10. Worm M, Dölle-Bierke S, Faust L, Höfer V. Recent findings from the anaphylaxis registry: Where are we, where do we want to go? Allergol Select. 2025;9:21–27. [PMID 40103666](https://pubmed.ncbi.nlm.nih.gov/40103666/). Odczyt 31.12.2026.
+
+11. Tarczoń I, Jedynak-Wąsowicz U, Lis G i wsp. Intervention in anaphylaxis: the experience of one paediatric centre based on NORA reports. Postepy Dermatol Alergol. 2021;38(2):235–243. [PMID 36751538](https://pubmed.ncbi.nlm.nih.gov/36751538/), DOI 10.5114/ada.2019.89715. Odczyt 31.12.2026.
 
 Parafrazy, diagram, karty i grafiki autorskie. Main i oryginalny rozdział niezmienione. Recenzja kliniczna i pedagogiczna, import Moodle otwarte.
