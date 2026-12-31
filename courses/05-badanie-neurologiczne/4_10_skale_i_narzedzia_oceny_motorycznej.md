@@ -1177,3 +1177,21 @@ Po dwa punkty za każdą kartę, dodatkowe cztery za uzasadnienie różnicy mię
 [17]: https://www.movementdisorders.org/MDS/MDS-Rating-Scales/MDS-Unified-Parkinsons-Disease-Rating-Scale-MDS-UPDRS.htm
 
 Odczyt 27.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja neurologiczna i metodologiczna pozostaje otwarta.
+
+
+## 26. Pracownia różnic pomiędzy wynikiem sumarycznym i pozycjami narzędzia
+
+W projekcie kontroli jakości w ramach badania ESTREL [18] oceniano rzetelność między oceniającymi w przypadku Fugl-Meyer Motor Assessment. Raportowano ICC 0,98 dla wyniku całkowitego oraz wyniku dotyczącego kończyny górnej, a 0,85 dla wyniku kończyny dolnej. Dla poszczególnych pozycji odsetki zgodności były zróżnicowane. Dobre właściwości pomiarowe sumy w konkretnej próbie nie oznaczają identycznego poziomu zgodności każdej pozycji. Nie wykonujemy skali, nie reprodukujemy formularza i nie ustalamy progów klinicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SN7 | ICC 0,98 opisano jako 98% trafnych diagnoz. | Oddziel rzetelność od trafności. |
+| SN8 | Wynik sumaryczny przypisano każdej pozycji. | Zachowaj poziom agregacji. |
+| SN9 | Właściwości jednej domeny przeniesiono na drugą. | Rozdziel miary i zakres. |
+| SN10 | Dwóch oceniających uznano za dwóch nowych uczestników. | Rozróżnij role i jednostki. |
+| SN11 | Brak pozycji zastąpiono zerem. | Zachowaj brak informacji. |
+| SN12 | Nagłe rzeczywiste pogorszenie ma czekać na skalę. | Natychmiast wezwać pomoc 112/999. |
+
+**Ćwiczenie:** dwaj fikcyjni recenzenci przypisali trzem pozycjom symboliczne wartości: A=(2,4,6), B=(3,4,5). Sumy wynoszą po 12, lecz identyczna jest tylko wartość środkowa. To przykład abstrakcyjny, nie punktacja Fugl-Meyer. Wyjaśnij różnicę między zgodnością sum i składników. H5P pozostaje powiązany; niezależna recenzja neurologiczna i test Moodle otwarte.
+
+18. Interrater reliability of the Fugl-Meyer Motor assessment in stroke patients: a quality management project within the ESTREL study. [PMID 38651097](https://pubmed.ncbi.nlm.nih.gov/38651097/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
