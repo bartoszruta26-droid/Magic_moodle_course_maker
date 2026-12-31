@@ -119,6 +119,21 @@ KKK 1934–1938 [6] rozróżnia równą godność i podstawowe prawa osób od r�
 
 **Warsztat:** opracuj modelowe zadanie z dwiema równoważnymi formami wykonania, jednym wspólnym kryterium merytorycznym i dobrowolną możliwością uzyskania wyjaśnienia. Omów, które różnice są istotne dla celu, a które nie powinny wpływać na ocenę. H5P pozostaje powiązany.
 
+## 10. Pracownia G. Solidarność jako odpowiedzialność między ludźmi
+
+KKK 1939–1942 [7] wskazuje solidarność jako konsekwencję ludzkiego i chrześcijańskiego braterstwa. Obejmuje ona relacje pracowników między sobą oraz między pracownikami i pracodawcami, sprawiedliwy porządek społeczny i wzajemną pomoc. W szkolnej i zawodowej praktyce nie zastępujemy sprawiedliwych warunków samym gestem życzliwości. Pomoc powinna szanować wolność osoby, nie wymuszać wdzięczności ani odsłaniania prywatnych spraw. Solidarność nie oznacza również obowiązku milczenia w obliczu krzywdy. Rozróżniamy nauczanie moralne i indywidualne rozstrzygnięcia prawne, które należą do właściwych osób.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| SP37 | Drobna pomoc ma usprawiedliwić niesprawiedliwy podział obowiązków. | Rozważ również sprawiedliwość organizacji. |
+| SP38 | Uczeń otrzymuje wsparcie wyłącznie pod warunkiem osobistych zwierzeń. | Chroń prywatność i dobrowolność. |
+| SP39 | Pracownicy mają ukrywać problem w imię solidarności. | Nie utrudniaj odpowiedzialnego zgłoszenia. |
+| SP40 | Wzajemną pomoc uznano za prawo do decydowania za drugą osobę. | Zachowaj autonomię. |
+| SP41 | Pomoc świadczoną jednej osobie opisano jako rozwiązanie wszystkich barier. | Oceń rzeczywisty zakres. |
+| SP42 | Ocenę zadania uzależniono od deklaracji religijnej. | Oceniaj rozumienie i praktyczne uzasadnienie. |
+
+**Warsztat:** opracuj modelowy plan pomocy grupowej, wskazując wspólne kryterium, równoważne formy wsparcia i możliwość odmowy. Ustal sposób zgłoszenia bariery bez ujawniania danych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1807. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN, odczyt 30.12.2026.
@@ -131,3 +146,5 @@ KKK 1934–1938 [6] rozróżnia równą godność i podstawowe prawa osób od r�
 5. KKK 1928–1932. [Social Justice](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/social_justice.html), [Respect for the Human Person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), EN, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 6. KKK 1934–1938. [Equality and Differences Among Men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html), [tekst łaciński](https://www.vatican.va/archive/catechism_lt/p3s1c2a3_lt.htm). EN/LA, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pedagogiczna otwarta.
+
+7. KKK 1939–1942. [Human Solidarity](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html), [ES](https://www.vatican.va/archive/catechism_sp/p3s1c2a3_sp.html). EN/ES, odczyt 31.12.2026. Parafrazy, scenariusze autorskie; recenzja teologiczna i pedagogiczna otwarta.
