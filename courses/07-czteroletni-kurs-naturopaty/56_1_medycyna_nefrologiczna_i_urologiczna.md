@@ -86,7 +86,7 @@ KDIGO 2024, punkt praktyczny 4.3.1, opisuje znaczenie okresowego przeglądu lek�
 
 **Warsztat:** przygotuj cztery fikcyjne pola raportu: plan, data, źródło, status. W 15 modelowych dokumentach 12 zawiera datę, dziewięć źródło i osiem oba. Oba: 53,3%; tylko data: cztery; tylko źródło: jedna; żadne: dwie. Liczby mówią o kompletności dokumentów, nie o bezpieczeństwie leczenia. Zapisz dwa pytania do zespołu bez wskazywania substancji ani dawek.
 
-[H5P — cztery pola ciągłości opieki](h5p/56_01_cztery_pola_opisu_raportu_nerkowego.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty NE1–NE36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+[H5P — cztery pola ciągłości opieki](h5p/56_01_cztery_pola_opisu_raportu_nerkowego.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty NE1–NE42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
 ## 8. Pracownia F — zrozumienie informacji i ograniczenia dowodów
 
@@ -165,6 +165,21 @@ Jabeen i Saji [12] porównali materiały otrzymane po podaniu ujednoliconych zap
 
 **Warsztat:** rozpisz dwa fikcyjne zaproszenia na konsultację, jedno wygenerowane automatycznie, drugie ręcznie. Porównaj czytelność, sprawdzalność źródła, ograniczenia i status uzgodnienia. Nie generuj porad dotyczących dawkowania, diet, płynów ani leczenia. Zachowaj wyłącznie potwierdzone informacje i odsyłacz do właściwego zespołu.
 
+## 13. Pracownia K — animacja edukacyjna a wynik zdrowotny
+
+Johnson i wsp. [13] w jednym ośrodku wstępnie ocenili dwie animacje dotyczące przeszczepienia nerki. W badaniu przed i po obejmującym 22 osoby po przeszczepieniu średni wynik wiedzy wzrósł z 7,82 do 8,59 punktu. Dodatkowo przeprowadzono 12 indywidualnych wywiadów z osobami przed przeszczepieniem. Wynik wiedzy nie jest miarą funkcjonowania przeszczepionego narządu ani dowodem poprawy wyników zdrowotnych. Brak grupy kontrolnej w części przed i po ogranicza wnioskowanie przyczynowe. W ćwiczeniu oceniamy autorskie, fikcyjne animacje organizacyjne, nie reprodukujemy materiałów klinicznych i nie tworzymy instrukcji terapii.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| NE37 | Zmianę wyniku wiedzy nazwano poprawą czynności nerek. | Oddziel punkty końcowe. |
+| NE38 | Wywiady i pomiary w jednej grupie nazwano dwiema próbami randomizowanymi. | Zachowaj odrębny projekt części badania. |
+| NE39 | Pozytywną opinię o animacji uznano za dowód bezpieczeństwa każdej jej treści. | Sprawdź źródła, zakres i recenzję. |
+| NE40 | Materiał nie ma napisów ani alternatywy tekstowej. | Zapewnij równoważną ścieżkę dostępu. |
+| NE41 | Obejrzenie animacji nazwano wykonaną konsultacją. | Rozdziel aktywność edukacyjną i kliniczną. |
+| NE42 | W rzeczywistym nagłym zagrożeniu osoba ma obejrzeć animację. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** 8,59 − 7,82 = 0,77 punktu; względem wartości wyjściowej to około 9,8%. Nie przypisuj tej zmiany leczeniu ani nie uogólniaj na dowolny film. Opracuj scenopis fikcyjnej animacji o potwierdzaniu terminu konsultacji, z napisami i neutralnym objaśnieniem. Nie podawaj porad dotyczących leków, płynów lub diety. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. KDIGO. Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. 2024. https://kdigo.org/guidelines/ckd-evaluation-and-management/
@@ -187,3 +202,5 @@ Status: rozwijane praktyczne opracowanie podrozdziału 56.1, do recenzji klinicz
 11. Furukawa E, Okuhara T, Suzuki-Chiba H i wsp. The understandability and actionability of AI-generated information for patients with chronic kidney disease. Patient Educ Couns. 2026;147:109546. [PMID 41707517](https://pubmed.ncbi.nlm.nih.gov/41707517/), DOI 10.1016/j.pec.2026.109546. Japonia, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 12. Jabeen J, Saji JG. Evaluating AI-Generated Patient Education Guides: A Comparative Study of ChatGPT and Deepseek. Cureus. 2025;17(6):e85277. [PMID 40612853](https://pubmed.ncbi.nlm.nih.gov/40612853/), DOI 10.7759/cureus.85277. Indie/Wielka Brytania, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+13. Johnson S, Solbu A, Cadzow R, Feeley TH, Keller M, Kayler LK. Preliminary Evaluation of 2 Patient-Centered Educational Animations About Kidney Transplant Complications. Ann Transplant. 2024;29:e942611. [PMID 38258289](https://pubmed.ncbi.nlm.nih.gov/38258289/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10823755/), DOI 10.12659/AOT.942611. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
