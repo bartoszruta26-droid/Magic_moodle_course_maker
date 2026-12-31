@@ -258,6 +258,21 @@ W *Fides et ratio* 83–84 [15] Jan Paweł II podejmuje kwestię metafizycznego 
 
 **Warsztat:** przygotuj dwa zdania posługujące się pojęciem „wyjaśnienie” w różnych znaczeniach. Zredaguj pytanie doprecyzowujące, które nie przemyca odpowiedzi. Porównaj je z opcjami A–E i uzasadnij wybór. Nie zmieniaj konfiguracji aktywności, punktacji ani H5P.
 
+## Pracownia pojęcia stworzenia i relacji zależności
+
+W *Summa theologiae* I, q. 45, a. 2–3 [16] Tomasz z Akwinu omawia różnicę między przemianą istniejącego już podmiotu a stworzeniem rozumianym jako uzależnienie bytu od pierwszej przyczyny. W artykule trzecim charakteryzuje stworzenie od strony stworzonej rzeczy jako relację do Stwórcy. Rozumowanie odbywa się w porządku metafizycznym; nie jest konkurencyjnym opisem pomiarów kosmologicznych. Czytelnik może oceniać argument niezależnie od deklaracji religijnej. Należy odróżniać zarzuty podane na początku artykułu od odpowiedzi autora.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| RZ1 | Stworzenie utożsamiono z przeobrażeniem wcześniejszego materiału. | Sprawdź rozróżnienie autora. |
+| RZ2 | Metafizyczną relację nazwano odległością fizyczną. | Rozdziel użyte pojęcia. |
+| RZ3 | Przytoczony zarzut uznano za wniosek Akwinaty. | Odczytaj strukturę artykułu. |
+| RZ4 | Wynik pomiaru przedstawiono jako całe uzasadnienie metafizyczne. | Wskaż zakres i brakującą przesłankę. |
+| RZ5 | Uczestnika oceniono za przyznanie, że nie rozumie terminu. | Pozwól doprecyzować pojęcie. |
+| RZ6 | Głosowanie ma rozstrzygać prawdę o stworzeniu. | Oceniaj argumentację, nie liczbę głosów. |
+
+**Warsztat:** przygotuj jedno pytanie o warunki fizycznego opisu i jedno o rozumienie zależności w przytoczonym tekście. Uzasadnij wybór spośród istniejących opcji A–E; alternatywnie wskaż brakujące pojęcie. Nie zmieniaj konfiguracji aktywności, ocen ani H5P.
+
 ## Źródła
 
 1. Tomasz z Akwinu. *Summa theologiae*, I, q. 1, a. 1, 8. [Tekst źródłowy w przekładzie angielskim](https://www.newadvent.org/summa/1001.htm).
@@ -283,6 +298,8 @@ W *Fides et ratio* 83–84 [15] Jan Paweł II podejmuje kwestię metafizycznego 
 14. OpenStax. [Introduction to Philosophy, §7.5 Applied Epistemology](https://openstax.org/books/introduction-philosophy/pages/7-5-applied-epistemology), EN. Oba źródła odczytano 30.12.2026. Parafrazy i autorskie ćwiczenia.
 
 15. Jan Paweł II. [Fides et ratio, 83–84](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 1998; por. [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html). Odczyt 30.12.2026. Parafraza autorska; scenariusze fikcyjne.
+
+16. Tomasz z Akwinu. [Summa theologiae I, q. 45, a. 2–3](https://www.newadvent.org/summa/1045.htm), przekład EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Status: treść do recenzji i wdrożenia; bez deklaracji istniejącej konfiguracji ani importu Moodle.
 
