@@ -81,6 +81,25 @@ Opis alternatywny: interpretację poprzedza sprawdzenie pytania, metody, walidac
 
 Ocena: po 5 pkt za klasyfikację, walidację, poprawność obliczeń i komunikację. Samodzielne rozpoznanie lub zalecenie leczenia z panelu jest błędem wymagającym powtórzenia zadania.
 
+## 5. Stacja E. Marker odpowiedzi i zastępczy punkt końcowy
+
+W zasobie FDA/NIH BEST [6] wyjaśniono, że potwierdzenie biomarkera jako zwalidowanego zastępczego punktu końcowego wymaga odpowiednich danych pokazujących, że efekt dotyczący markera przewiduje konkretną korzyść kliniczną w określonym zastosowaniu. Sama korelacja pomiędzy biomarkerem a wynikiem zdrowotnym na poziomie indywidualnym nie jest wystarczająca do potwierdzenia takiego związku na poziomie efektów interwencji. Nie przenosimy automatycznie oceny na inne terapie, populacje i wskazania. Nie jest to propozycja stosowania panelu w rzeczywistym badaniu.
+
+![Cztery pola opisu biomarkera](media/11_04_cztery_pola_opisu_biomarkera.svg)
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| BM1 | Korelację wyników uznano za walidację punktu zastępczego. | Sprawdź rodzaj i zakres dowodu. |
+| BM2 | Właściwości analityczne nazwano dowodem korzyści zdrowotnej. | Rozdziel jakość pomiaru i wynik kliniczny. |
+| BM3 | Walidację w jednej populacji rozszerzono na każdą inną. | Zachowaj zamierzone zastosowanie. |
+| BM4 | Zmianę markera przedstawiono jako gwarancję poprawy funkcjonowania. | Rozdziel mierzone wielkości. |
+| BM5 | Opis eksperymentalnego narzędzia nazwano dowodem dopuszczenia klinicznego. | Zweryfikuj status i źródło. |
+| BM6 | Brak danych zastąpiono domysłem o zdrowiu osoby. | Oznacz niewiadomą. |
+
+**Warsztat:** dwa modelowe projekty edukacyjne opisują zmianę abstrakcyjnego wskaźnika X, tylko jeden mierzy bezpośrednio osiągnięcie celu Y. Nie można z samego wyniku X wywnioskować poprawy Y w obu projektach. Przygotuj cztery pola metryki: cel, metoda, dowód i granica. Nie wykorzystuj realnych danych genetycznych ani indywidualnych wyników badań.
+
+[H5P: cztery pola biomarkera](h5p/11_04_cztery_pola_opisu_biomarkera.h5p) — trzy pytania decyzyjne z objaśnieniami i animacja czterech etapów. Odpowiednik tekstowy: BM1–BM6. Pakiet content-only wymaga bibliotek z manifestu; import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+
 ## Bibliografia
 
 1. FDA/NIH Biomarker Working Group. [BEST: Validation](https://www.ncbi.nlm.nih.gov/books/NBK464453/).
@@ -88,5 +107,7 @@ Ocena: po 5 pkt za klasyfikację, walidację, poprawność obliczeń i komunikac
 3. ETA. [2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management](https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/).
 4. ADA. [Diagnosis and Classification of Diabetes: Standards of Care in Diabetes 2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes).
 5. ENETS. [Guidelines and Standards of Care](https://www.enets.org/guidelines.html).
+
+6. FDA/NIH Biomarker Working Group. [BEST: Validated Surrogate Endpoint](https://www.ncbi.nlm.nih.gov/books/NBK453484/). EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 Dostęp 25.12.2026. Do recenzji klinicznej i próby importu Moodle.
