@@ -109,9 +109,24 @@ Art. 19 ust. 1 ustawy o dozorze technicznym [6] nakłada na eksploatującego urz
 
 **Warsztat:** przygotuj cztery fikcyjne wiersze z czasem, źródłem, odbiorcą i statusem zgłoszenia. Zaznacz różnicę między zapisami wewnętrznymi a informacją przekazaną właściwemu organowi. Nie uznawaj kompletnej karty za dowód wykonania obowiązku i nie testuj sprzętu. Przed zastosowaniem wymagań należy sprawdzić aktualną wersję przepisów i właściwe procedury placówki.
 
+## 5D. Stanowisko G — zmiana podmiotu eksploatującego
+
+Art. 15a ustawy o dozorze technicznym [7] przewiduje przejście wynikających z określonej decyzji praw i obowiązków na nowego eksploatującego pod warunkiem spełnienia wymagań wskazanych w przepisie. Dotyczy między innymi ustalenia zmian eksploatacyjnych od ostatniego badania oraz odpowiedniego oświadczenia i poinformowania organu. Ustęp drugi określa wyłączenie dotyczące urządzeń podlegających przepisom przewozu towarów niebezpiecznych. Nie należy traktować samej zmiany właściciela, przekazania faktury lub wydania kluczy jako dowodu spełnienia wszystkich warunków. W kursie nie ustalamy statusu konkretnego sprzętu, nie dokonujemy zgłoszeń i nie tworzymy oświadczeń przeznaczonych do użycia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UD25 | Zmianę osoby odpowiedzialnej uznano za automatyczne spełnienie warunków. | Sprawdź przedmiot i zakres przepisu. |
+| UD26 | W karcie brak wiadomości o zmianach po badaniu. | Oznacz brak ustalenia. |
+| UD27 | Zamiar złożenia oświadczenia nazwano potwierdzonym złożeniem. | Rozdziel plan i wykonanie. |
+| UD28 | Dokument sprzedaży opisano jako decyzję dozoru. | Rozpoznaj rodzaj dokumentu. |
+| UD29 | Pominięto ustawowe wyłączenie. | Zachowaj zakres zastosowania. |
+| UD30 | Kursant ma samodzielnie sprawdzić urządzenie w ruchu. | Nie wykonuj rzeczywistej próby. |
+
+**Warsztat:** opracuj modelową metrykę przekazania fikcyjnego przedmiotu X: identyfikacja, źródło dokumentu, status informacji o zmianie i odpowiedzialny odbiorca. Gdy w jednym polu brakuje potwierdzenia, zapisz niewiadomą zamiast rozstrzygnięcia. Nie uruchamiaj urządzeń, nie sporządzaj dokumentów naśladujących decyzje urzędowe i nie oceniaj rzeczywistych uprawnień.
+
 ## 6. H5P i samoocena
 
-[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD24. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
+[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD30. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
 
 Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz odpowiedzialnego odbiorcy przyznaj po dwa punkty. Wynik ćwiczenia nie uprawnia do obsługi ani napraw urządzeń i nie zastępuje państwowej kwalifikacji MED.10. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
@@ -126,6 +141,8 @@ Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz
 5. Ustawa o dozorze technicznym, art. 18. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text/U/D20241194Lj.pdf#page=11), odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję prawa.
 
 6. Ustawa o dozorze technicznym, art. 19 ust. 1–2. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text.html), odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Niezależny przegląd prawny i BHP otwarty.
+
+7. Ustawa o dozorze technicznym, art. 15a ust. 1–2. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text.html), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
 
 Parafrazy, karty, diagram i grafika autorskie; przed publikacją wymagana recenzja BHP i prawna.
 
