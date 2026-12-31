@@ -121,6 +121,21 @@ W badaniu wykorzystującym wielokrotne zapisy doświadczeń w ciągu dnia [9] uc
 
 **Warsztat:** przygotuj modelowy formularz dwóch różnych okresów, zachowując źródło i wpływ na funkcję. Wymień dwa brakujące pola, których nie wolno zastępować domysłem. Nie przeprowadzaj rzeczywistych ćwiczeń ani nie wywołuj dyskomfortu. H5P pozostaje powiązany.
 
+## 7.5. Pracownia H — różne miary pogorszenia i własna relacja
+
+Baer i wsp. [10] analizowali dwie niekliniczne grupy: 84 nauczycieli i 74 studentów, uczestniczących w adaptacji programu opartego na uważności. Badania nie miały grup kontrolnych. Osobno oceniano doświadczenie szkody zgłaszane przez uczestników oraz wiarygodne pogorszenie w kwestionariuszach objawów. Odsetki pierwszej miary wynosiły 3–7%, drugiej 2–7%; tylko jedna osoba znalazła się w obu podgrupach. Nie oznacza to, że jedna miara automatycznie jest prawidłowa, a druga nie. W próbach bez kontroli nie można na tej podstawie przypisać przyczyny każdemu doświadczeniu ani uogólniać ryzyka na populacje kliniczne.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| RE25 | 84 i 74 uczestników nazwano grupami randomizowanymi. | Zachowaj rzeczywisty projekt. |
+| RE26 | Relację osoby utożsamiono z wynikiem kwestionariusza. | Oznacz odrębne punkty końcowe. |
+| RE27 | Zakres 3–7% nazwano przedziałem ufności. | Rozróżnij rodzaje informacji. |
+| RE28 | Brak zgłoszenia przypisano brakom motywacji. | Nie oceniaj osoby ani nie przypisuj intencji. |
+| RE29 | Nieprzyjemne doświadczenie uznano za konieczny etap poprawy. | Nie bagatelizuj zgłoszenia ani nie wywieraj nacisku. |
+| RE30 | Realne zagrożenie ma czekać na wypełnienie ankiety. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj dwa fikcyjne wiersze z odrębnymi polami relacji osoby, wyniku kwestionariusza, czasu i statusu wyjaśnienia. Brak zgodności odnotuj bez rozstrzygania przyczyn. Nie odtwarzaj praktyk ani skal, nie wywołuj dyskomfortu i nie zalecaj terapii. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. NCCIH. Relaxation Techniques: What You Need To Know. [Informacje](https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know).
@@ -136,5 +151,7 @@ W badaniu wykorzystującym wielokrotne zapisy doświadczeń w ciągu dnia [9] uc
 8. Goldberg SB, Riordan KM, Sun S, Davidson RJ. The Empirical Status of Mindfulness-Based Interventions: A Systematic Review of 44 Meta-Analyses of Randomized Controlled Trials. Perspect Psychol Sci. 2022;17(1):108–130. [PMID 33593124](https://pubmed.ncbi.nlm.nih.gov/33593124/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8364929/), DOI 10.1177/1745691620968771. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. First, do no harm: An intensive experience sampling study of adverse effects to mindfulness training. [PMID 34385088](https://pubmed.ncbi.nlm.nih.gov/34385088/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. Baer R, Crane C, Montero-Marin J i wsp. Frequency of Self-reported Unpleasant Events and Harm in a Mindfulness-Based Program in Two General Population Samples. Mindfulness (N Y). 2021;12(3):763–774. [PMID 33747251](https://pubmed.ncbi.nlm.nih.gov/33747251/). DOI 10.1007/s12671-020-01547-8. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Materiał programu czteroletniego do niezależnej recenzji i próby importu Moodle.
