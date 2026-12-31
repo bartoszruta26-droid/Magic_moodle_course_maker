@@ -1,55 +1,81 @@
 # 1.3.4. Urząd Dozoru Technicznego — w zakresie urządzeń
 
-*Rozdział szczegółowy (podrozdział) tematu 1.3 — Instytucje i służby ochrony pracy oraz ochrony środowiska*
+*Bezpieczeństwo i higiena pracy, instytucje ochrony pracy. Materiał do recenzji BHP i prawnej. Nie jest instrukcją obsługi, naprawy ani kontroli urządzeń i nie nadaje kwalifikacji zawodowych.*
 
-## Dlaczego to ważne
+## 1. Cel i zakres
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Uczestnik rozpoznaje rolę dozoru technicznego w zapewnianiu bezpieczeństwa oraz potrafi odróżnić obowiązki eksploatującego od kompetencji jednostki dozoru i osób uprawnionych do wykonywania określonych czynności. Na podstawie fikcyjnych dokumentów ustala, jaka informacja jest potwierdzona, czego brakuje i do kogo należy skierować pytanie. Nie uruchamia sprzętu, nie dokonuje prób obciążeniowych, nie dokonuje konserwacji ani kwalifikacji prawnej rzeczywistego urządzenia.
 
-## Istota zagadnienia — ujęcie systematyczne
+Pracownik masażu może korzystać z rozmaitego wyposażenia, od zwykłych akcesoriów po sprzęt znajdujący się w obiektach, w których część urządzeń jest objęta dozorem technicznym. Sama obecność napędu elektrycznego, hydrauliki czy ruchomych elementów nie rozstrzyga, czy wyposażenie podlega UDT. Zależy to od rodzaju urządzenia i właściwych regulacji. Obowiązki BHP, instrukcje producenta i ewentualne inne przepisy pozostają istotne także wtedy, gdy wymagania formalnego dozoru technicznego nie mają zastosowania.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+## 2. Czym jest dozór i jakie są jego granice
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+Ustawa o dozorze technicznym [1] ustanawia ramy dozoru nad określonymi urządzeniami technicznymi. UDT publikuje wykazy grup urządzeń [2], m.in. odpowiednich urządzeń transportu bliskiego, w tym dźwigów i urządzeń do przemieszczania osób z niepełnosprawnościami. Wymaga to ustalenia rzeczywistego typu technicznego; nie każda rzecz nazwana potocznie „podnośnikiem” ma identyczną klasyfikację. Nie przesądzamy statusu stołu do masażu lub sprzętu rehabilitacyjnego na podstawie ogólnego opisu.
 
-## Metodyka postępowania — krok po kroku
+W art. 14 ustawy przewidziano decyzję właściwej jednostki zezwalającą na eksploatację urządzenia objętego dozorem, z wyjątkami określonymi w art. 15. Dlatego wpis w ewidencji, instrukcja obsługi, protokół badania i decyzja nie są dokumentami równoważnymi. Trzeba ustalić zakres regulacji i stan aktualnych dokumentów dla danego urządzenia przy udziale odpowiedzialnej osoby. UDT opisuje również formalności związane z badaniami technicznymi [3].
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+![Cztery pola metryki sprzętu](01_03_04_cztery_pola_opisu_udt.svg)
 
-## Scenariusz sytuacyjny (studium przypadku)
+| Pole | Co ustalić w fikcyjnej karcie? | Czego unikać? |
+|---|---|---|
+| Urządzenie | Typ, identyfikator, przeznaczenie. | Domniemywania na podstawie samej nazwy. |
+| Zakres | Informacja o właściwej klasyfikacji i trybie. | Przenoszenia wymagań z innej kategorii. |
+| Dokument | Rodzaj, źródło, data, zakres. | Mylenia zgłoszenia i decyzji. |
+| Status | Potwierdzony wynik, luka, odpowiedzialny odbiorca. | Uznawania niewiadomej za zgodność. |
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+## 3. Stanowisko A — rozpoznawanie źródeł i osób odpowiedzialnych
 
-## Najczęstsze błędy początkujących
+Instruktor rozdaje trzy neutralne karty. Nie mają symboli urzędowych, numerów rzeczywistych urządzeń ani podpisów. Uczestnik przygotowuje zestawienie pytań do osoby odpowiedzialnej za wyposażenie.
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+| Karta | Materiał modelowy | Oczekiwany opis |
+|---|---|---|
+| A1 | Karta wyposażenia określa przedmiot jako „stół regulowany”. | Znamy nazwę potoczną, nie ustaliliśmy kategorii prawnej. |
+| A2 | Karta urządzenia transportu bliskiego zawiera datę zgłoszenia. | Data zgłoszenia nie potwierdza wyniku postępowania. |
+| A3 | Karta opisuje urządzenie z nieznanym identyfikatorem. | Dokumentu nie da się wiarygodnie przypisać do urządzenia. |
 
-## Pytania utrwalające
+Odpowiedzialność organizacyjna za wyjaśnienie statusu sprzętu nie oznacza osobistego uprawnienia do wykonania badań technicznych. W każdym przypadku uczymy się zadawania pytań bez sugerowania odpowiedzi.
 
-1. Omów mechanizmy leżące u podstaw: Urząd Dozoru Technicznego — w zakresie urządzeń. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+## 4. Stanowisko B — dokumenty i ich statusy
 
-## Słowniczek minimalny
+Zgłoszenie, przeprowadzenie badania, sporządzenie protokołu, wydanie decyzji oraz wykonanie zaleceń stanowią odrębne etapy. Uczeń może odczytać z modelowej karty informację o etapie, lecz nie tworzy dokumentu urzędowego. Nie wystarczy, że dokument ma pozornie formalny wygląd. Potrzebne jest ustalenie prawdziwego źródła i zakresu.
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| UD1 | Dokument innego urządzenia znalazł się w bieżącym zestawieniu. | Sprawdź identyfikator; nie przypisuj go automatycznie. |
+| UD2 | Wysłano wniosek, brak informacji o decyzji. | Zapisz rzeczywisty etap. |
+| UD3 | Własną notatkę nazwano protokołem UDT. | Zachowaj prawdziwe autorstwo. |
+| UD4 | Nieznany tryb dozoru zastąpiono domysłem. | Skieruj sprawę do właściwego odbiorcy. |
+| UD5 | Projekt naprawy został zapisany jako wykonany. | Oddziel propozycję i potwierdzony wynik. |
+| UD6 | W sytuacji faktycznego zagrożenia ktoś proponuje kontynuację pracy. | Przerwij niebezpieczną czynność, zadbaj o bezpieczeństwo i uzyskaj właściwą pomoc. |
 
----
+## 5. Stanowisko C — komunikacja i kompletność zapisu
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+W fikcyjnym archiwum 20 kart wyposażenia 14 zawiera identyfikator, 12 datę dokumentu, a dziewięć oba pola. Kompletność obu wynosi 9/20 = 45%. Co najmniej jedno pole jest obecne w 14 + 12 − 9 = 17 kartach (85%). Trzy karty nie zawierają żadnego z tych pól. Nie jest to miara bezpieczeństwa urządzeń ani potwierdzenie zgodności z przepisami. Niekompletność dokumentacji ogranicza możliwość weryfikacji.
+
+Przygotuj trzy neutralne komunikaty: do osoby odpowiedzialnej za wyposażenie, do prowadzącego zajęcia oraz do fikcyjnego klienta informowanego o zmianie organizacji. W każdym zachowaj wyłącznie potwierdzone informacje. Nie zgłaszaj fikcyjnych problemów do rzeczywistego UDT, nie próbuj sprzętu i nie udawaj inspektora. W rzeczywistym zagrożeniu zdrowia lub życia pomoc alarmowa ma pierwszeństwo przed uzupełnianiem kart.
+
+~~~mermaid
+flowchart TD
+ A[Identyfikacja urządzenia] --> B[Zakres i źródło wymagań]
+ B --> C[Rodzaj i status dokumentu]
+ C --> D[Braki i właściwy odbiorca]
+ D --> E[Uprawniona weryfikacja]
+~~~
+
+Opis alternatywny: identyfikacja urządzenia, ustalenie zakresu, opis dokumentu, przekazanie braków właściwej osobie. Nie jest to procedura przeprowadzania badania technicznego.
+
+## 6. H5P i samoocena
+
+[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
+
+Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz odpowiedzialnego odbiorcy przyznaj po dwa punkty. Wynik ćwiczenia nie uprawnia do obsługi ani napraw urządzeń i nie zastępuje państwowej kwalifikacji MED.10. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
+
+## Źródła
+
+1. Ustawa o dozorze technicznym, art. 14–15. [Dz.U. 2024 poz. 1194](https://eli.gov.pl/api/acts/DU/2024/1194/text.html). Odczyt 31.12.2026; przed zastosowaniem sprawdzić aktualny stan prawny.
+2. UDT. [Urządzenia podlegające dozorowi technicznemu](https://www.udt.gov.pl/uslugi-udt/dozor-techniczny/urzadzenia-podlegajace-dozorowi-technicznemu). Odczyt 31.12.2026.
+3. UDT. [Badania techniczne urządzeń](https://www.udt.gov.pl/uslugi-udt/dozor-techniczny/badania-techniczne-urzadzen). Odczyt 31.12.2026.
+
+Parafrazy, karty, diagram i grafika autorskie; przed publikacją wymagana recenzja BHP i prawna.
 
 <!-- subch-v2 -->
