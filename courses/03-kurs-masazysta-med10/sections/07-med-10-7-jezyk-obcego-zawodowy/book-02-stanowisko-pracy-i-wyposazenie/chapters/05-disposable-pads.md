@@ -122,9 +122,26 @@ Strona czynna w angielskim eksponuje wykonawcę, a bierna pozwala przenieść uw
 
 **Ćwiczenie B – przekazanie w parach.** Osoba A odczytuje trzy fikcyjne wiersze archiwum: *Five packs were ordered; three packs are recorded as delivered; the remaining delivery status is unknown*. Osoba B zadaje pytanie *Who confirmed the delivery?*. Wzorcowa odpowiedź: *The record does not identify the person*. Oblicz różnicę między zapisami (dwa opakowania), ale nie nazywaj jej potwierdzonym brakiem fizycznym. Uczymy się języka i źródeł informacji, nie sprawdzamy rzeczywistego sprzętu ani nie wydajemy instrukcji higienicznych.
 
+## 6C. Pracownia językowa: obowiązek, sugestia i możliwość
+
+W angielskim czasowniki modalne pozwalają wyrazić zarówno stosunek do faktu, jak i wymaganie dotyczące działania [7]. W fikcyjnym formularzu *must* może oznaczać konieczność, *should* sugestię, a *may* możliwość lub formalne przyzwolenie. Nie wolno jednak wyprowadzać uprawnień, zakazów ani zasad higienicznych wyłącznie z użytego słowa: trzeba znać kontekst i autorstwo dokumentu. Szczególnie istotne jest rozróżnienie *must not* (zakaz) oraz *do not have to* (brak obowiązku). Zadania dotyczą wyłącznie języka.
+
+| Karta | Modelowy zapis w ćwiczeniu | Znaczenie |
+|---|---|---|
+| M1 | You must enter the fictional order number. | Wymóg tej karty szkoleniowej. |
+| M2 | You should use a clearer heading. | Sugestia redakcyjna. |
+| M3 | You may choose either practice sheet. | Dopuszczono wybór arkusza. |
+| M4 | The entry may be incomplete. | Możliwość, nie potwierdzenie. |
+| M5 | You must not invent a number. | Zakaz wymyślania danych w ćwiczeniu. |
+| M6 | You do not have to translate the heading. | Tłumaczenie nie jest wymagane. |
+
+**Ćwiczenie A – korekta siły komunikatu.** Prowadzący odczytuje M2, M4 i M6. Uczestnik tłumaczy je na polski: „warto użyć czytelniejszego nagłówka”, „wpis może być niepełny”, „nie trzeba tłumaczyć nagłówka”. Następnie wyjaśnia, dlaczego zastąpienie wszystkich trzech słowem „musisz” zmieniłoby treść.
+
+**Ćwiczenie B – dialog dokumentacyjny.** A: *May I leave this field blank in the practice sheet?* B: *The instructions do not say. Let's ask the tutor.* Następnie zamień pytanie na *Must I complete all the fields?* i zaproponuj odpowiedź uzależnioną od odczytania wyłącznie fikcyjnej instrukcji. Oceniaj dwa aspekty: poprawność gramatyczną i zachowanie statusu ustalenia. W rzeczywistej pracy wymagania wynikają z właściwych procedur i przepisów, a nie z tego ćwiczenia.
+
 ## 7. H5P i samoocena
 
-[Otwórz interaktywny H5P](07_02_04_cztery_pola_opisu_podkladu.h5p): trzy pytania w języku angielskim z wyjaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: słowniczek, tabele A–C oraz karty DP1–DP6, Q1–Q6 i P1–P6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta.
+[Otwórz interaktywny H5P](07_02_04_cztery_pola_opisu_podkladu.h5p): trzy pytania w języku angielskim z wyjaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: słowniczek, tabele A–C oraz karty DP1–DP6, Q1–Q6, P1–P6 i M1–M6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta.
 
 Po dwa punkty za poprawną nazwę, rozróżnienie właściwości, rzeczywisty stan, przejrzyste pytanie i neutralny komunikat. Nie przeprowadzamy rzeczywistych kontroli sanitarnych i nie potwierdzamy przydatności wyrobów. Cel 2500–3500 słów; dalsza rozbudowa i niezależna recenzja pozostają otwarte. Ukończenie prywatnego kursu nie zastępuje państwowej kwalifikacji MED.10.
 
@@ -138,6 +155,8 @@ Po dwa punkty za poprawną nazwę, rozróżnienie właściwości, rzeczywisty st
 5. Cambridge English Grammar Today. [Nouns: countable and uncountable](https://dictionary.cambridge.org/grammar/british-grammar/nouns-uncountable-and-countable), EN, odczyt 31.12.2026.
 
 6. Cambridge English Grammar Today. [Passive voice](https://dictionary.cambridge.org/pl/grammar/british-grammar/passive-voice) i [Passives with and without an agent](https://dictionary.cambridge.org/grammar/british-grammar/passives), EN, odczyt 31.12.2026. Parafraza autorska; przykłady własne.
+
+7. Cambridge English Grammar Today. [Modality: meanings and uses](https://dictionary.cambridge.org/grammar/british-grammar/modality-meanings-and-uses), [Must](https://dictionary.cambridge.org/grammar/british-grammar/must), EN, odczyt 31.12.2026. Parafraza autorska; przykłady własne.
 
 Parafrazy, przykłady, karty i grafika autorskie; bez reprodukcji definicji lub etykiet producentów. Źródła CDC dotyczą kontekstu amerykańskiego i nie stanowią wykładni polskich przepisów.
 
