@@ -55,6 +55,21 @@ Model A jest relacją opiekuna o zauważonych zmianach. Model B to wypełniona l
 | WR11 | Rodzinę oceniono za zgłoszenie obaw. | Zapewnij neutralne, dostępne wyjaśnienie. |
 | WR12 | W rzeczywistym nagłym zagrożeniu oczekuje się na ankietę. | Natychmiast wezwać 112/999. |
 
+### Stacja C — wspólne rozumienie ustalonego planu
+
+Schlichte-Seaberg i wsp. [6] analizowali zgodność relacji rodziców z dokumentacją wizyty w grupie 512 rodzin dzieci w wieku 12–42 miesięcy. Odnotowano 94 rozbieżności dotyczące obaw rozwojowych i 43 dotyczące skierowania (odpowiednio około 18% i 8%). Rozbieżności mogą wynikać z różnych sposobów komunikowania, pamiętania lub dokumentowania rozmowy. Nie można jednostronnie przypisać winy rodzinie albo personelowi bez dodatkowych informacji. Wynik badania nie określa częstości zaburzeń rozwoju i nie służy wyznaczaniu progów przesiewowych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WR13 | Rodzic pamięta rozmowę, ale nie ma jej w notatce. | Zapisz oba źródła i potrzebę doprecyzowania. |
+| WR14 | Skierowanie widnieje w dokumentacji, brak potwierdzenia otrzymania. | Oddziel wystawienie i przekazanie. |
+| WR15 | Dwie rozbieżności dodano jako rozłączne rodziny. | Sprawdź możliwość nakładania. |
+| WR16 | Odsetek rozbieżności nazwano częstością choroby. | Popraw punkt końcowy. |
+| WR17 | Trudność językową nazwano brakiem chęci współpracy. | Dostosuj kontakt i wyjaśnij. |
+| WR18 | W sytuacji nagłego zagrożenia oczekuje się na wyjaśnienie notatki. | W sytuacji faktycznej natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj dwie fikcyjne wersje zapisu wizyty i czteropolową notę uzgodnienia: źródło, data, treść, status. Dołącz pytanie o zrozumienie dalszego kontaktu. Nie oceniaj dziecka, nie wyznaczaj ścieżki diagnostycznej ani nie żądaj prawdziwych danych. H5P pozostaje powiązany.
+
 ## 2.4.3. Przypadek i samoocena
 
 **Ćwiczenie:** w 16 fikcyjnych kartach 12 zawiera czas, 10 źródło i osiem oba. Obie informacje: 50%; co najmniej jedna: 87,5%. Dwie karty nie zawierają żadnej. Jest to miara kompletności dokumentacji, nie odsetek dzieci z zaburzeniami rozwoju. W kolejnej karcie opisz pytanie o kontekst, preferowaną formę rozmowy i właściwego adresata pytania. Nie przeprowadzaj zadań rozwojowych na osobach.
@@ -72,3 +87,5 @@ Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Nie ocenia
 5. CDC. [Concerned About Your Child's Development?](https://www.cdc.gov/act-early/families/concerned.html).
 
 EN, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukcji instrumentów przesiewowych.
+
+6. Schlichte-Seaberg L, Vangala S, Porras-Javier L i wsp. Shared Understanding Between Parents and Clinicians Regarding Developmental Screening and Referrals. Acad Pediatr. 2026;26(2):103121. [PMID 40789368](https://pubmed.ncbi.nlm.nih.gov/40789368/), DOI 10.1016/j.acap.2025.103121. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
