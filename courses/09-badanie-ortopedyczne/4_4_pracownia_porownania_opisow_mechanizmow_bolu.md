@@ -1,0 +1,58 @@
+# 4.4. Pracownia porównania opisów mechanizmów bólu
+
+**Status:** materiał dydaktyczny do recenzji klinicznej, nie protokół badania ani samodzielna kwalifikacja do leczenia. Wszystkie karty są fikcyjne. Pracujemy na opisach, bez wywoływania bólu u uczestników.
+
+**Powiązanie:** [rozdział teoretyczny 4.4, wersja z main](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/0f83a2a9ce16630079f1cf7359af72aadacc86d4/courses/09-badanie-ortopedyczne/4_4_bol_nocyceptywny_neuropatyczny_i_nocyplastyczny.md). Niniejsza pracownia uzupełnia ten rozdział; nie zastępuje jego zawartości.
+
+## 1. Cztery pola dokumentacji
+
+W terminologii IASP [1] ból i nocycepcja nie są tożsame. Pierwsze pojęcie odnosi się do doświadczenia człowieka, drugie do procesów kodowania bodźców potencjalnie szkodliwych. Mechanizmy mogą współwystępować, a nazwy mechanizmów nie są automatycznie rozpoznaniami chorób. Dysponując samym opisem, nie przypisujemy osobie kategorii klinicznej.
+
+![Cztery pola opisu: doświadczenie, kontekst, dowody i granica wniosku](media/04_04_cztery_pola_mechanizmow_bolu.svg)
+
+| Pole | Co zapisujemy? | Błąd do wykrycia |
+|---|---|---|
+| Doświadczenie | Wypowiedź osoby, zakres, zmienność, wpływ na codzienne zajęcia. | Zamiana relacji na ustaloną przyczynę. |
+| Kontekst | Czas, źródło dokumentu, okoliczności i cel opisu. | Łączenie różnych pomiarów jak jednego wyniku. |
+| Dowody | Dane przemawiające za hipotezą oraz dane brakujące. | Wniosek oparty na jednym wyrażeniu. |
+| Granica | Stopień pewności, nierozstrzygnięte kwestie i odpowiedzialność uprawnionego zespołu. | Przedstawianie hipotezy jako pewnego rozpoznania. |
+
+~~~mermaid
+flowchart TD
+ A[Opis doświadczenia] --> B[Kontekst informacji]
+ B --> C[Dowody i rzeczywiste braki]
+ C --> D[Granica wniosku]
+ D --> E[Dokument do przeglądu przez kompetentnego klinicystę]
+~~~
+
+## 2. Stacja A. Opis słowny i mechanizm
+
+**Cel:** sporządzić dwa zdania, które przekazują informację bez nieuprawnionej interpretacji. Finnerup i wsp. [2] przedstawili stopniowany system klasyfikacji bólu neuropatycznego. Ważna jest zgodność danych dotyczących choroby lub uszkodzenia dróg czuciowych z rozmieszczeniem objawów oraz dowodami klinicznymi. Nie jest to lista przymiotników, której użycie automatycznie nadaje rozpoznanie.
+
+| Karta | Materiał do oceny | Model rozwiązania |
+|---|---|---|
+| MB01 | W dokumencie zapisano wyłącznie określenie „pali”. | Zachowujemy opis; brak danych uzasadniających pewną klasyfikację. |
+| MB02 | Opis zawiera wynik skali i nie zawiera informacji o lokalizacji. | Oddzielamy natężenie od mechanizmu; lokalizacja nieudokumentowana. |
+| MB03 | W dwóch raportach zapisano odmienne hipotezy. | Zachowujemy autorów i daty, nie rozstrzygamy sporu na podstawie kolejności. |
+| MB04 | Brak odnotowanej patologii w raporcie obrazowym. | Nie utożsamiamy wyniku dokumentu z brakiem przyczyny. |
+| MB05 | Opis ma dwie odrębne lokalizacje i dwa różne konteksty. | Rozdzielamy obie relacje; nie narzucamy jednej etykiety. |
+| MB06 | W streszczeniu „hipoteza” została zastąpiona słowem „potwierdzono”. | Przywracamy rzeczywisty stopień pewności. |
+
+**Zadanie:** uczestnik dostaje karty MB01–MB06 i tworzy tabelę czterech pól. W rubrykach bez danych zapisuje „nieudokumentowane”, a nie „nie występuje”. Prowadzący ocenia poprawność rozdzielenia relacji, źródła, dowodu i granicy. Nie ocenia zdolności rozpoznawania prawdziwych chorób.
+
+## 3. Stacja B. Liczby opisują dokumenty, nie osoby
+
+W archiwum ćwiczeniowym znajduje się 20 anonimowych, sztucznych kart. Czternaście zawiera opis lokalizacji, 9 zawiera datę i źródło, a 7 spełnia oba warunki. Wyznacz odsetek kart z każdym rodzajem danych: 70%, 45% i 35%. Policz liczbę kart z przynajmniej jednym polem: 14 + 9 − 7 = 16, czyli 80%. Pozostałe cztery nie mają żadnego z tych dwóch pól. Taka kalkulacja ocenia kompletność kart, nie częstość mechanizmów bólu ani trafność klinicznych rozpoznań.
+
+**Kryterium zaliczenia:** poprawne mianowniki, brak podwójnego liczenia, wskazanie ograniczenia badanej zbiorowości, zachowanie pierwszego opisu przy korekcie.
+
+## 4. Ćwiczenie interaktywne H5P
+
+[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą jest tabela ze stacji A. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
+
+## Źródła
+
+1. International Association for the Study of Pain. [Terminology](https://www.iasp-pain.org/resources/terminology/). EN, odczyt 31.12.2026. Terminologia przywołana w parafrazie.
+2. Finnerup NB, Haroutounian S, Kamerman P, et al. Neuropathic pain: an updated grading system for research and clinical practice. Pain. 2016;157(8):1599–1606. [PMID 27115670](https://pubmed.ncbi.nlm.nih.gov/27115670/), [DOI](https://doi.org/10.1097/j.pain.0000000000000492). Odczyt 31.12.2026. Praca przeglądowa: nie jest badaniem częstości bólu ani walidacją niniejszych kart.
+
+Wymagana niezależna recenzja kliniczna i pedagogiczna. Grafika i przypadki autorskie; nie wykorzystują danych pacjentów.
