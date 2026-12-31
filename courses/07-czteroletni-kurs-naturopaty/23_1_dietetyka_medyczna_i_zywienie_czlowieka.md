@@ -167,6 +167,21 @@ Artykuł 14 rozporządzenia UE 1169/2011 [12] określa zasady dostępu do inform
 
 **Warsztat:** w modelowych 20 zestawach dokumentów 14 zawiera opis przed zakupem, 12 opis przy dostawie, dziewięć oba. Oba: 9/20 = 45%, co najmniej jedno: 17/20 = 85%. Są to wskaźniki dostępności zapisów, a nie prawnej zgodności produktu lub jego bezpieczeństwa. Oznacz etap, źródło, identyfikator i brak. Nie dokonuj zakupów, degustacji, oceny rzeczywistych produktów ani zaleceń żywieniowych.
 
+## 8.7. Pracownia J — wymogi językowe i odpowiedzialne tłumaczenie
+
+Artykuł 15 rozporządzenia UE 1169/2011 [13] dotyczy języka obowiązkowych informacji o żywności. Uwzględnia zrozumiałość dla konsumentów na rynku, a także możliwość określenia przez państwa członkowskie wymagań dotyczących języków urzędowych. Nie wyklucza oznaczeń wielojęzycznych. W zadaniu szkoleniowym odróżniamy treść oryginalną, tłumaczenie, jego źródło oraz rozstrzygnięcie dotyczące zgodności prawnej. Nie każde tłumaczenie wykonane automatycznie jest kompletne albo wierne. Szczególnej uwagi wymagają oznaczenia dotyczące składników, alergenów i warunków przechowywania. Nie potwierdzamy bezpieczeństwa produktu na podstawie maszyny tłumaczącej ani fragmentu etykiety.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| DZ37 | Tłumaczenie pomija jedno z pól oryginału. | Zaznacz różnicę i nie dopisuj domysłu. |
+| DZ38 | Dwie wersje językowe mają inne identyfikatory produktu. | Nie traktuj ich jako równoważnych. |
+| DZ39 | Zrozumiałość dla pojedynczej osoby uznano za dowód zgodności prawnej. | Rozdziel indywidualny odczyt i wymagania rynku. |
+| DZ40 | Nieznane słowo nazywa się bezpiecznym składnikiem. | Zachowaj niewiadomą. |
+| DZ41 | Przepis unijny przedstawiono jako całe prawo krajowe. | Sprawdź aktualne wymagania właściwego rynku. |
+| DZ42 | Próba spożycia ma wyjaśnić znaczenie etykiety. | Poprzestań na analizie dokumentu. |
+
+**Warsztat:** przygotuj cztery fikcyjne pary tekstów, w których oznacz symbole A, B i C zamiast rzeczywistych składników. W jednej parze brak odpowiednika C. Wskaż lukę, utrzymaj obie wersje i zapisz pytanie wyjaśniające. Nie dokonuj zakupów, nie proponuj diet i nie oceniaj bezpieczeństwa produktów. H5P pozostaje powiązany.
+
 ## 9. Piśmiennictwo
 
 1. WHO. Healthy diet. https://www.who.int/news-room/fact-sheets/detail/healthy-diet
@@ -187,5 +202,7 @@ Artykuł 14 rozporządzenia UE 1169/2011 [12] określa zasady dostępu do inform
 11. UE. [Rozporządzenie 1169/2011, art. 13, tekst skonsolidowany 1.04.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A02011R1169-20250401), PL, odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualną wersję. Parafraza autorska; scenariusze syntetyczne.
 
 12. UE. [Rozporządzenie 1169/2011, art. 14, wersja skonsolidowana 1.04.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A02011R1169-20250401), PL, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Sprawdzić aktualną wersję przed zastosowaniem.
+
+13. UE. [Rozporządzenie 1169/2011, art. 15, tekst skonsolidowany 1.04.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/PDF/?uri=consolidation%3A2011R1169%2F20250401_0040010#page=13), PL, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Sprawdzić aktualną wersję i właściwe przepisy przed zastosowaniem.
 
 Dostęp 24.12.2026 i 31.12.2026. Przed publikacją niezależna recenzja kliniczna i walidacja Moodle.
