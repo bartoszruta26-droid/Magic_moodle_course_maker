@@ -1152,3 +1152,18 @@ Pacjent ma podostre zaburzenia pamięci, napady padaczkowe i objawy psychiatrycz
 Interpretacja PMR wymaga połączenia neuroanatomii, neurofizjologii, mikrobiologii, immunologii, biochemii i medycyny laboratoryjnej. Szczególnie ważne jest rozróżnienie między markerem obecności procesu biologicznego a testem, który pozwala ustalić przyczynę objawów i podjąć konkretną decyzję kliniczną.
 
 Najwyższą wartość ma diagnostyka zaplanowana wokół jasno określonego pytania klinicznego, przeprowadzona bezpiecznie, z zachowaniem jakości materiału i z uczciwym przedstawieniem ograniczeń. W pracy z pacjentem pierwszeństwo mają ochrona życia, godność człowieka, rzetelność informacji i odpowiedzialność zawodowa.
+
+## 30. Pracownia danych odniesienia i kompletności par oznaczeń
+
+Leen i wsp. [PMID 22880096](https://pubmed.ncbi.nlm.nih.gov/22880096/) przeanalizowali 9036 wyselekcjonowanych próbek płynu mózgowo-rdzeniowego z bazy laboratoryjnej w Nijmegen. Dane dotyczące glukozy PMR były dostępne dla 8871 próbek, ilorazu PMR/osocze dla 4516, a mleczanów dla 7614. Zakresy odniesienia definiowano według wieku na podstawie percentyli, z zastosowaniem określonych kryteriów kwalifikacji. Nie można przyjmować, że każda z tych trzech liczebności dotyczy rozłącznej grupy osób. Wynik historycznego badania referencyjnego nie zastępuje aktualnej metody, oceny klinicznej ani zasad laboratoryjnych. W szczególności nie stanowi dowodu, że prawidłowy pojedynczy parametr wyklucza chorobę.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PR7 | 9036 próbek nazwano unikatowymi osobami. | Rozdziel jednostki. |
+| PR8 | Wynik glukozy PMR bez pary opisano jako obliczony iloraz. | Zapisz brak drugiej wartości. |
+| PR9 | Trzy liczebności dodano jako rozłączne grupy. | Ustal ich rzeczywisty zakres. |
+| PR10 | Przedział odniesienia nazwano progiem rozpoznania zakażenia. | Zachowaj różne zastosowania. |
+| PR11 | Wynik z innego wieku przeniesiono bez uzasadnienia. | Wskaż populację i wersję metody. |
+| PR12 | Realne podejrzenie ciężkiego zakażenia ma czekać na rachunek. | Natychmiast uzyskaj właściwą pomoc. |
+
+**Ćwiczenie:** 4516/9036 ≈ 50,0% opisuje dostępność określonego ilorazu w wybranych próbkach, nie częstość patologii. W fikcyjnym raporcie oznacz próbkę, datę, jednostkę, zakres wieku i status powiązania. Nie pobieramy próbek ani nie dokonujemy oceny rozpoznań. [H5P — glukoza PMR i krwi](h5p/12_05_glukoza_pmr_i_krwi.h5p) zachowany. Źródło EN, abstrakt odczytano 31.12.2026; recenzja neurologiczna, laboratoryjna i Moodle otwarte.
