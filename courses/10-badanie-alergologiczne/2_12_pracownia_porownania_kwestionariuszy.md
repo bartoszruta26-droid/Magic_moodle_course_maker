@@ -181,6 +181,21 @@ Abreu da Mata i wsp. [10] porównali wersje papierową i mobilną CARATKids w ba
 
 **Ćwiczenie:** rozpiętość przedziału ICC wynosi 0,06. Przygotuj fikcyjną metrykę wersji, formatu, źródła odpowiedzi i statusu. Nie reprodukuj formularza ani jego punktacji, nie zbieraj danych dzieci. H5P pozostaje powiązany.
 
+## 14. Stacja L — zrozumiałość formularza oraz głos dziecka
+
+Borrego i wsp. [11] podczas opracowywania CARATKids przeprowadzili wywiady dotyczące zrozumiałości narzędzia z 29 dziećmi w wieku 4–12 lat oraz ich opiekunami. U młodszych dzieci wystąpiły trudności z samodzielnymi odpowiedziami; ilustracje były oceniane jako pomocne. Zgodność odpowiedzi dzieci i opiekunów w tym etapie wynosiła 61%. Było to opracowanie wstępnej wersji, poprzedzające właściwe badania jej charakterystyk pomiarowych. Nie odtwarzamy pytań, punktacji ani progów. Nie traktujemy preferencji opiekuna jako zastępstwa głosu dziecka, nie wnioskujemy z braku odpowiedzi o braku objawów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KW61 | Wstępny formularz uznano za ostateczną wersję zwalidowaną. | Rozdziel etapy rozwoju narzędzia. |
+| KW62 | Dziecko nie rozumie określenia; dopisano odpowiedź. | Zapisz ograniczenie i nie sugeruj odpowiedzi. |
+| KW63 | Zgodność 61% nazwano czułością diagnostyczną. | Popraw rodzaj miary. |
+| KW64 | Własny przekład uznano za równoważny bez dowodów. | Zachowaj wersję i potrzebę weryfikacji. |
+| KW65 | Opiekun oraz dziecko opisują inne doświadczenia. | Zachowaj odrębne źródła. |
+| KW66 | Realne zagrożenie ma czekać na uzupełnienie formularza. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w modelowych 20 parach relacji 12 jest zgodnych, sześć różni się treścią, dwie są niekompletne. Zgodność wśród kompletnych par to 12/18, nie 12/20. Jawnie określ mianownik i ograniczenie takiego porównania. Wszystkie dane fikcyjne. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Psychometric validation of the rhinitis control assessment test: a brief patient-completed instrument for evaluating rhinitis symptom control. [PMID 20306814](https://pubmed.ncbi.nlm.nih.gov/20306814/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne. Recenzja kliniczna otwarta.
@@ -202,3 +217,5 @@ Abreu da Mata i wsp. [10] porównali wersje papierową i mobilną CARATKids w ba
 9. Emons JAM, Flokstra BMJ, de Jong C i wsp. Use of the Control of Allergic Rhinitis and Asthma Test (CARATkids) in children and adolescents: Validation in Dutch. Pediatr Allergy Immunol. 2017;28(2):185–190. [PMID 27801950](https://pubmed.ncbi.nlm.nih.gov/27801950/), DOI 10.1111/pai.12678. EN/Holandia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 10. Abreu da Mata D, Pais-Cunha I, Ferraz SC i wsp. Validation and Acceptability of the Mobile App Version of the Control of Allergic Rhinitis and Asthma Test for Children (CARATKids): Cross-Sectional Study. JMIR Pediatr Parent. 2025;8:e73531. [PMID 40743508](https://pubmed.ncbi.nlm.nih.gov/40743508/), DOI 10.2196/73531. EN/Portugalia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Borrego LM, Fonseca JA, Pereira AM i wsp. Development process and cognitive testing of CARATkids — Control of Allergic Rhinitis and Asthma Test for children. BMC Pediatr. 2014;14:34. [PMID 24502226](https://pubmed.ncbi.nlm.nih.gov/24502226/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3922506/), DOI 10.1186/1471-2431-14-34. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
