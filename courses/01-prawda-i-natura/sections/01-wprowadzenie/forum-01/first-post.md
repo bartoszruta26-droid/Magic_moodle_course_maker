@@ -119,6 +119,21 @@ KKK 2477–2478 [6] wskazuje moralny problem osądzania winy bliźniego bez wyst
 
 **Próba odpowiedzi:** „W twoim przykładzie dostrzegam dwie różne daty. Czy pierwsza dotyczy zdarzenia, a druga publikacji? Jeżeli tak, możemy poprawić wniosek bez zmiany twojej głównej argumentacji”. Kursant dopisuje alternatywną wersję pytania i wskazuje, które fakty są jeszcze nieustalone. Nie wprowadzamy nowych wymogów zaliczenia.
 
+## Pracownia VI: kultura spotkania i uwzględnienie niedostrzeganych głosów
+
+We *Fratelli tutti* 215–217 [7] Franciszek odróżnia budowanie wspólnoty uwzględniającej różnorodne perspektywy od powierzchownego usuwania różnic. W kursowej dyskusji nie chodzi o zdobycie jednomyślności za wszelką cenę. Warto rozpoznać, czy głos pominięty z przyczyn organizacyjnych wnosi nowe wiadomości, a następnie odnieść się do przedstawionych przesłanek. Uwzględnienie odmiennych perspektyw nie oznacza rezygnacji z kryteriów prawdy i nie stanowi wymogu kontaktu z osobą krzywdzącą.
+
+| Karta | Fikcyjna sytuacja | Kierunek analizy |
+|---|---|---|
+| PD31 | Uwagi osób nieobecnych uznano za nieistotne. | Sprawdź równoważne sposoby udziału. |
+| PD32 | Duża liczba poparć zastąpiła argument. | Zachowaj możliwość weryfikacji przesłanek. |
+| PD33 | Zgoda na wspólny cel ukrywa różnicę w ocenie środka. | Zapisz oba poziomy. |
+| PD34 | Ciszę po zakazie pytań nazwano porozumieniem. | Oddziel milczenie od dobrowolnej zgody. |
+| PD35 | Uczestnika oceniono za brak ujawnienia prywatnej opinii. | Korzystaj z równoważnej fikcyjnej karty. |
+| PD36 | Zgłoszenie krzywdy potraktowano jako przeszkodę w integracji grupy. | Nie utrudniaj ochrony i właściwej pomocy. |
+
+**Próba odpowiedzi:** „Mamy dwa sposoby rozwiązania modelowej trudności. Ustalmy, jakie przesłanki nas łączą i czy ktoś miał utrudniony dostęp do materiału. To, na co się nie zgadzamy, zapiszmy jako pytanie otwarte”. Przygotuj drugi wariant wyraźnie wskazujący granicę współpracy. Nie zmieniamy wymogów forum, nie prowadzimy realnej mediacji i nie wymagamy deklaracji poglądów.
+
 ## Źródła
 
 1. KKK 2488–2492, [Respect for the Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), EN, odczyt 30.12.2026.
@@ -131,6 +146,8 @@ KKK 2477–2478 [6] wskazuje moralny problem osądzania winy bliźniego bez wyst
 5. Franciszek. [Fratelli tutti, nr 206–208](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 6. KKK 2477–2478. [Offenses Against Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), EN; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
+
+7. Franciszek. [Fratelli tutti, 215–217](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 Karty autorskie; nie zmieniono terminów, minimum słów ani liczby komentarzy. Recenzja teologiczna i pedagogiczna oraz test Moodle pozostają otwarte.
 
