@@ -117,6 +117,21 @@ W [Fides et ratio, 31–32](https://www.vatican.va/content/john-paul-ii/en/encyc
 
 **Warsztat:** przygotuj tabelę trzech syntetycznych źródeł o terminie wydarzenia. Dla każdego podaj autora instytucjonalnego, datę, podstawę i granicę wniosku. Narysuj strzałki zależności między źródłami, aby pokazać powtórzenia. Oceniaj jakość argumentacji, nie osobiste deklaracje wiary. Nie zmieniaj konfiguracji ocen. H5P pozostaje powiązany. Źródło odczytano 31.12.2026.
 
+## Pracownia końcowa VII. Prawda o godności i odpowiedzialność za przekaz
+
+W [Fratelli tutti, 207](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html) Franciszek wiąże poszukiwanie prawdy z poszanowaniem godności człowieka i uznaniem podstawowych zasad moralnych. W kursie przekładamy tę perspektywę na praktykę uczciwego rozmawiania o błędzie: ocena jakości zdania nie jest oceną wartości osoby, która je wypowiedziała. Odpowiedzialne sprostowanie wymaga wskazania konkretu i podstawy, bez pogardy lub rozszerzania zarzutu na inne sprawy. Uczestnik może przedstawić krytyczne pytanie bez deklarowania własnego światopoglądu.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| Z37 | Niepoprawny zapis utożsamiono z niższą godnością autora. | Oddziel jakość zapisu i godność osoby. |
+| Z38 | Potwierdzono tylko część zarzutu. | Ogranicz korektę do udokumentowanych faktów. |
+| Z39 | Społeczna zgoda zastępuje źródło twierdzenia empirycznego. | Zachowaj rozróżnienie opinii i dowodu. |
+| Z40 | Wypowiedź skorygowano przez publiczne ujawnienie prywatnej sprawy. | Uwzględnij proporcjonalność i prywatność. |
+| Z41 | Uczestnik prosi o wyjaśnienie pojęcia. | Odpowiedz rzeczowo zamiast oceniać intencję. |
+| Z42 | Ocena zadania zależy od deklaracji religijnej. | Oceniaj wykonanie i argumentację. |
+
+**Warsztat:** opracuj modelową korektę fikcyjnej tablicy ogłoszeń, wskazując fakt, źródło, zakres i sposób naprawy. Porównaj ją z nieproporcjonalnym komunikatem zawierającym ocenę osoby. Nie wysyłaj żadnych rzeczywistych wiadomości. H5P i konfiguracja ocen pozostają bez zmian. Źródło PL, odczyt 31.12.2026.
+
 Po zakończeniu użyj przewidzianego w lekcji przycisku kończącego. Samo odczytanie tej strony nie potwierdza uzyskania oceny, ukończenia kursu ani przyznania ECTS. Właściwe warunki poda organizator po weryfikacji konfiguracji.
 
 Źródła odczytano 27–30.12.2026, EN/ES; linki bez reprodukcji.
