@@ -276,6 +276,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 11.2.2. Odmienność od innych znamion
 - 11.2.3. Ewolucja zmian akralnych
 
+[Teoria](modul-11/11-02/rozdzial.md)
+
 ### 11.3. Zmiany bezbarwnikowe
 
 - 11.3.1. Guzek niegojący się
