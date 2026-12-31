@@ -96,7 +96,7 @@ CDC w materiałach programu HoSt [7] rozróżnia średnią różnicę wyników m
 
 **Ćwiczenie:** dla dwóch fikcyjnych różnic w jednostkach symbolicznych −8 i +8 średnia podpisana wynosi 0, średnia różnic bezwzględnych 8. Dla pary −2 i +2 średnia podpisana również wynosi 0, ale średnia różnic bezwzględnych 2. Żadna wartość nie jest progiem klinicznym. Zapisz analit, metodę, datę i ograniczenie raportu.
 
-[H5P — cztery pola opisu automatyzacji](h5p/11_02_cztery_pola_opisu_automatyzacji.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa: AL1–AL24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[H5P — cztery pola opisu automatyzacji](h5p/11_02_cztery_pola_opisu_automatyzacji.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa: AL1–AL30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## 8. Pracownia E — podejrzenie interferencji a jej potwierdzenie
 
@@ -143,6 +143,21 @@ Beel i wsp. [11] w przeglądzie z grudnia 2026 r. wskazują, że rozbieżności 
 
 **Ćwiczenie:** przygotuj modelowy rejestr 24 syntetycznych raportów. W 17 jest status weryfikacji, w 14 data sprostowania, w 10 obie informacje. Kompletność obu pól to 41,7%, nie częstość interferencji. Wskaż ograniczenia, właściwe źródło i dalszy adresat pytania. H5P pozostaje powiązany.
 
+## 11. Pracownia H — mianownik i rozpoznawanie sygnału niezgodności
+
+Imamura i wsp. [13] opisali wyniki badań tarczycy w japońskim ośrodku w latach 2019–2023. W abstrakcie przedstawili 124 615 osób poddanych badaniom, osobno 283 przypadki podejrzenia interferencji i osobne liczby poszczególnych oznaczeń. Dla FT3 wymieniono 53 potwierdzone interferencje na 83 044 oznaczenia; dla FT4 sześć na 116 012. W pracy zwrócono uwagę na rozbieżności hormonalne jako sygnał wymagający wyjaśnienia. Nie należy traktować częstości wykrytej w konkretnym systemie i ośrodku jako uniwersalnego ryzyka każdego testu. Nie sumujemy danych z różnych analitów ani nie rekonstruujemy liczby osób z liczby oznaczeń.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AL25 | Liczbę oznaczeń FT3 nazwano liczbą wszystkich pacjentów. | Rozdziel jednostki i mianowniki. |
+| AL26 | Podejrzenie interferencji nazwano potwierdzeniem. | Zachowaj status sprawy. |
+| AL27 | Częstość z jednego ośrodka przypisano każdej metodzie. | Ogranicz do badanej technologii i populacji. |
+| AL28 | Rozbieżność hormonalną uznano za rozpoznanie choroby. | Zapisz hipotezę i skieruj pytanie do laboratorium. |
+| AL29 | Pominięto datę zmiany metody. | Zachowaj metrykę wersji. |
+| AL30 | Realne zagrożenie ma czekać na potwierdzenie błędu. | Nie opóźniaj właściwej pomocy. |
+
+**Ćwiczenie:** oblicz ilorazy 53/83 044 × 100% ≈ 0,064% oraz 6/116 012 × 100% ≈ 0,005%. Opisz każdą wartość osobno, z analitem, mianownikiem i źródłem. Nie wyprowadzaj z nich rozpoznania ani kryteriów zatwierdzania wyniku; nie wykonuj badań na osobach. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. [Laboratory Quality Stepwise Implementation: Quality Management](https://extranet.who.int/lqsi/content/quality-management).
@@ -161,5 +176,7 @@ Beel i wsp. [11] w przeglądzie z grudnia 2026 r. wskazują, że rozbieżności 
 
 11. Beel A, Constantinescu SM, Maiter D, Gruson D. False endocrine diagnoses due to biochemical pitfalls: Recognition, investigation and prevention. Best Pract Res Clin Endocrinol Metab. 2026;102195, ahead of print. [PMID 43199304](https://pubmed.ncbi.nlm.nih.gov/43199304/), DOI 10.1016/j.beem.2026.102195.
 12. Paczkowska K, Otlewska A, Loska O i wsp. Laboratory interference in the thyroid function test. Endokrynol Pol. 2020;71(6):551–560. [PMID 33378071](https://pubmed.ncbi.nlm.nih.gov/33378071/), DOI 10.5603/EP.a2020.0079. Polska, EN. Abstrakty odczytano 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
+
+13. Imamura C, Nishihara E, Fukata S i wsp. Interference in thyroid function tests using the electrochemiluminescence immunoassay. Eur Thyroid J. 2026;15(2):ETJ250396. [PMID 41871538](https://pubmed.ncbi.nlm.nih.gov/41871538/), DOI 10.1530/ETJ-25-0396. Japonia, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 *Przed publikacją wymagana niezależna recenzja laboratoryjna i kliniczna oraz próba importu Moodle.*
