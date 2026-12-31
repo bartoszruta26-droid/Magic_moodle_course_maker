@@ -59,6 +59,23 @@ W analizie publikacji zapytaj o badaną populację, metodę, czas obserwacji, gr
 
 Po 0–2 pkt za rozróżnienie metod, autonomię i zgodę, rozpoznanie zagrożenia, poprawny dziennik i krytyczną ocenę dowodów. Próg 8/10; ryzykowna technika oddechowa, wymuszanie udziału lub odradzanie leczenia wymagają powtórzenia ćwiczenia niezależnie od punktów.
 
+## 7.1. Pracownia D — zdarzenie niepożądane, odczucie i wpływ na funkcjonowanie
+
+Britton i wsp. [6] analizowali doświadczenia 96 uczestników trzech wariantów programu uważności. Niezależna osoba prowadząca wywiady oceniała m.in. zgłaszane doświadczenia, ich czas oraz wpływ na funkcjonowanie. W tej próbie 58% zgłaszało doświadczenia o negatywnym charakterze, a 37% doświadczenia o negatywnym wpływie na funkcjonowanie, zgodnie z definicjami badaczy. To odrębne miary, które mogą się nakładać. Nie są uniwersalnymi odsetkami dla każdej praktyki medytacyjnej, ani podstawą do rozpoznania zaburzenia u osoby. W dydaktyce uznajemy prawo do przerwania i zgłoszenia dyskomfortu; nie nazywamy trudnego doświadczenia dowodem skuteczności.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| RE1 | Dwa odsetki dodano jako rozłączne grupy. | Zachowaj możliwość nakładania. |
+| RE2 | Brak zgłoszenia nazwano potwierdzeniem braku szkód. | Ustal sposób zbierania danych. |
+| RE3 | Zgłoszenie dyskomfortu uznano za powód wymuszenia dalszego udziału. | Przerwij na życzenie i nie wywieraj nacisku. |
+| RE4 | Autor obiecuje wyleczenie z każdej trudności. | Odrzuć nieuzasadnioną obietnicę. |
+| RE5 | Wyniki jednego programu przypisano dowolnym ćwiczeniom. | Zachowaj zakres i kontekst dowodów. |
+| RE6 | W realnym nagłym zagrożeniu oczekuje się na zakończenie ćwiczenia. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj cztery fikcyjne pola zapisu: cel, dobrowolny wybór, odnotowany status, właściwa pomoc. Odróżnij zgłoszony dyskomfort od wpływu na funkcjonowanie i od braku danych. Nie przeprowadzaj ćwiczeń oddechowych ani medytacyjnych podczas tej stacji, nie dobieraj leczenia.
+
+[H5P — relaksacja, cel, wybór, status i pomoc](h5p/69_01_cztery_pola_opisu_relaksacji.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty RE1–RE6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Docelowo 2500–3500 słów.
+
 ## 8. Bibliografia (Vancouver)
 
 1. NCCIH. Relaxation Techniques: What You Need To Know. [Informacje](https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know).
@@ -66,5 +83,7 @@ Po 0–2 pkt za rozróżnienie metod, autonomię i zgodę, rozpoznanie zagrożen
 3. WHO. Doing What Matters in Times of Stress. 2020. [Poradnik](https://www.who.int/publications/i/item/9789240003927).
 4. NHS. Breathing exercises for stress. [Materiał edukacyjny](https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/).
 5. NCCIH. Anxiety and Complementary Health Approaches. [Zestawienie dowodów](https://www.nccih.nih.gov/health/anxiety-and-complementary-health-approaches).
+
+6. Britton WB, Lindahl JR, Cooper DJ i wsp. Defining and measuring meditation-related adverse effects in mindfulness-based programs. Clin Psychol Sci. 2021;9(6):1185–1204. [PMID 35174010](https://pubmed.ncbi.nlm.nih.gov/35174010/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8845498/), DOI 10.1177/2167702621996340. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Materiał programu czteroletniego do niezależnej recenzji i próby importu Moodle.
