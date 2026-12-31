@@ -2002,3 +2002,18 @@ W praktyce należy zachować następującą kolejność:
 9. skierować wynik do osoby uprawnionej do decyzji diagnostycznych i terapeutycznych.
 
 Najważniejszą zasadą bezpieczeństwa jest unikanie nadinterpretacji pojedynczych wartości. Prawidłowo wykonane badanie, właściwie dobrane do pytania klinicznego i ostrożnie zinterpretowane, stanowi podstawę rzetelnej diagnostyki endokrynologicznej.
+
+## 26. Pracownia porównania markerów glikacji w PChN
+
+Zelnick i wsp. [PMID 32788282](https://pubmed.ncbi.nlm.nih.gov/32788282/) w prospektywnej kohorcie 104 osób z cukrzycą typu 2 uwzględnili 80 osób z eGFR poniżej 60 ml/min/1,73 m² nieleczonych dializami oraz 24 osoby z wyższym eGFR. Porównywano wyniki HbA1c, albuminy glikowanej i fruktozaminy z danymi CGM z dwóch sześciodniowych okresów. Markery białkowe miały dodatkowe uwarunkowania związane między innymi z albuminurią i parametrami gospodarki żelazowej. Żaden marker nie odzwierciedlał w pełni zmienności średniej glukozy u tej samej osoby. Nie należy przenosić wyniku na dializowanych ani zakładać, że alternatywny marker jest zawsze dokładniejszy. Praca z 2025 r. [PMID 40289332](https://pubmed.ncbi.nlm.nih.gov/40289332/) również nie wykazała jednoznacznej przewagi zamiany HbA1c na markery glikowanych białek w badanej populacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GA1 | 80 osób przedstawiono jako dializowane. | Przywróć kryteria kohorty. |
+| GA2 | Dwa okresy sześciodniowe nazwano ciągłym okresem 12 dni. | Rozdziel czas pomiarów i przerwę. |
+| GA3 | Fruktozamina ma być pozbawiona wszelkich ograniczeń białkowych. | Uwzględnij opisane źródła odchylenia. |
+| GA4 | Podobna korelacja uzasadnia wymianę jednostek. | Nie utożsamiaj skali ani metody. |
+| GA5 | Nieznana jakość zapisu CGM została zastąpiona wynikiem z laboratorium. | Zachowaj brak metadanych. |
+| GA6 | Przy realnym nagłym zagrożeniu oczekuje się na obliczenia. | Natychmiast wezwać właściwą pomoc. |
+
+**Ćwiczenie:** 80/104 = 76,9%; 24/104 = 23,1%. To udział podgrup w badaniu, nie miara częstości PChN w populacji. W fikcyjnym raporcie opisz metodę, okno czasowe, uwarunkowanie i pytanie do klinicysty. Nie wyliczaj klinicznych progów, nie proponuj badań lub leczenia konkretnej osoby. [H5P: cztery pola glikowanych białek](h5p/04_03_cztery_pola_glikowanych_bialek.h5p) zachowany. Źródła EN, odczyt abstraktów 31.12.2026; scenariusze autorskie, recenzja kliniczna i Moodle otwarte.
