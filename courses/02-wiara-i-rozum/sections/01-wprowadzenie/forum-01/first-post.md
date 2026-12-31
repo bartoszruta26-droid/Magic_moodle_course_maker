@@ -204,6 +204,21 @@ W *Fides et ratio* 97 [13] Jan Paweł II odróżnia interpretację źródeł teo
 
 **Warsztat:** przygotuj cztery krótkie zdania odnoszące się do fikcyjnego tekstu: opis jego funkcji, rekonstrukcję treści, pytanie o uzasadnienie i granicę wniosku. Następnie zaproponuj neutralne pytanie do rozmówcy. Nie zmieniaj reguł forum i nie publikuj rzeczywistych wpisów. H5P pozostaje powiązany.
 
+## 14. Pracownia jasności języka a wierności treści
+
+W *Fides et ratio* 99 [14] Jan Paweł II zwraca uwagę na rolę refleksji filozoficznej w katechezie, szczególnie w wyjaśnianiu związku treści doktrynalnej z życiem wierzących i zrozumiałym językiem. W analizie wypowiedzi forum odróżniamy uproszczenie słownictwa od zmiany znaczenia. Można objaśnić cudze stanowisko bez konieczności przyjęcia go. W zadaniu oceniana jest precyzja rekonstrukcji argumentu, nie osobiste wyznanie wiary.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| A37 | Termin techniczny zastąpiono słowem o szerszym znaczeniu. | Sprawdź, czy nie zmieniono tezy. |
+| A38 | Objaśnienie przykładu uznano za pełną definicję. | Zachowaj granice analogii. |
+| A39 | Dyskusję o znaczeniu zamieniono w pytanie o poglądy autora postu. | Wróć do właściwego zagadnienia. |
+| A40 | Nieznane pojęcie pominięto bez oznaczenia. | Zapisz pytanie i odsyłacz do źródła. |
+| A41 | Interpretację nazwano cytatem źródłowym. | Rozdziel parafrazę, cytat i komentarz. |
+| A42 | Prowadzący uzależnia ocenę od osobistej deklaracji. | Oceniaj argumentację i rzetelność źródeł. |
+
+**Warsztat:** przygotuj dwa modelowe objaśnienia jednego terminu: pierwsze specjalistyczne, drugie przystępne. Wskaż zachowany sens i jedno ograniczenie objaśnienia. H5P pozostaje powiązany; nie zmieniamy liczby wymaganych postów, punktacji ani konfiguracji forum.
+
 ## Źródła
 
 1. Augustyn z Hippony. De doctrina christiana, II, 40. https://www.newadvent.org/fathers/12022.htm
@@ -227,3 +242,5 @@ W *Fides et ratio* 97 [13] Jan Paweł II odróżnia interpretację źródeł teo
 Odsyłacze [9–10] odczytano 27.12.2026. Źródła sprawdzono podczas opracowywania sekcji 01; Augustyna, Tomasza i audiencję Benedykta XVI sprawdzono ponownie 26.12.2026. Materiał forum wymaga jeszcze recenzji i próby importu.
 
 13. Jan Paweł II. [Fides et ratio, 97](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 1998, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+14. Jan Paweł II. *Fides et ratio*, 99. [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), [FR](https://www.vatican.va/content/john-paul-ii/fr/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), 1998, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
