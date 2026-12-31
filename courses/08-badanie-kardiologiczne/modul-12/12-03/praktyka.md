@@ -178,6 +178,21 @@ W prospektywnym jednoośrodkowym badaniu ReASSESS [10] porównano FFR wyprowadzo
 
 **Warsztat:** różnice punktowe przedstawionych czułości i swoistości wynoszą odpowiednio 50 i 31 punktów procentowych (w przeciwnych kierunkach). Nie wyznaczaj indywidualnego ryzyka ani nie rekonstruuj tabeli sparowanych obserwacji z zaokrąglonych wskaźników. Przygotuj metrykę źródła, populacji, miary i ograniczeń. H5P pozostaje powiązany.
 
+## Stacja L — wzrost AUC a przydatność kliniczna
+
+W wieloośrodkowym prospektywnym badaniu Kitagawa i wsp. [11] siedem ośrodków włączyło 174 osoby; pełny protokół ukończyło 157. Wśród ukończonych obserwacji autorzy opisali zmiany istotne hemodynamicznie u 76 osób oraz w 112 spośród 442 analizowanych naczyń. Połączenie informacji anatomicznej z perfuzją zwiększyło pole pod krzywą ROC (AUC) na poziomie osoby z 0,65 do 0,74. Autorzy podkreślili jednocześnie potrzebę dalszych badań nad znaczeniem klinicznym tej strategii, także rokowaniem. AUC nie jest bezpośrednio odsetkiem osób z poprawą zdrowia i nie zastępuje indywidualnej oceny. Publikacja ujawnia finansowanie i powiązania autorskie; uwzględniamy je przy ocenie metodyki, bez automatycznego odrzucania wyników.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| OC61 | AUC 0,74 przepisano jako 74% osób wyleczonych. | Oddziel dyskryminację i wynik leczenia. |
+| OC62 | 442 naczynia nazwano 442 uczestnikami. | Rozróżnij jednostki. |
+| OC63 | 17 przypadków nieukończonych oznaczono jako ujemne. | Zachowaj brak danych. |
+| OC64 | Wzrost AUC nazwano dowodem poprawy rokowania. | Wskaż odmienny punkt końcowy. |
+| OC65 | Pominięto ujawnione źródło finansowania. | Uzupełnij metrykę publikacji. |
+| OC66 | Wynik grupowy wykorzystano do samodzielnego doboru badania. | Decyzję pozostaw uprawnionemu zespołowi. |
+
+**Warsztat:** 157/174 ≈ 90,2% uczestników ukończyło protokół, natomiast 0,74 − 0,65 = 0,09 to różnica AUC. Wyjaśnij różne znaczenie mianownika i skali. Odróżnij statystyczną właściwość metody od efektu klinicznego i od wygody wdrożenia. Bez wykonywania badań, wyboru parametrów lub leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Danad I, Raijmakers PG, Driessen RS i wsp. Comparison of coronary CT angiography, SPECT, PET, and hybrid imaging for diagnosis of ischemic heart disease determined by fractional flow reserve. JAMA Cardiol. 2017;2(10):1100–1107. [PMID 28813561](https://pubmed.ncbi.nlm.nih.gov/28813561/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5710451/), DOI 10.1001/jamacardio.2017.2471. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze i animacja własne, bez reprodukcji obrazowania.
@@ -198,5 +213,7 @@ W prospektywnym jednoośrodkowym badaniu ReASSESS [10] porównano FFR wyprowadzo
 9. Nous FMA, Geisler T, Kruk MBP i wsp. Dynamic Myocardial Perfusion CT for the Detection of Hemodynamically Significant Coronary Artery Disease. JACC Cardiovasc Imaging. 2022;15(1):75–87. [PMID 34538630](https://pubmed.ncbi.nlm.nih.gov/34538630/), DOI 10.1016/j.jcmg.2021.07.021. Odczyt 31.12.2026.
 
 10. Sand NPR, Veien KT, Nielsen SS i wsp. Prospective Comparison of FFR Derived From Coronary CT Angiography With SPECT Perfusion Imaging in Stable Coronary Artery Disease: The ReASSESS Study. JACC Cardiovasc Imaging. 2018;11(11):1640–1650. [PMID 29909103](https://pubmed.ncbi.nlm.nih.gov/29909103/), DOI 10.1016/j.jcmg.2018.05.004. Odczyt 31.12.2026.
+
+11. Kitagawa K, Nakamura S, Ota H i wsp. Diagnostic Performance of Dynamic Myocardial Perfusion Imaging Using Dual-Source Computed Tomography. J Am Coll Cardiol. 2021;78(20):1937–1949. [PMID 34763770](https://pubmed.ncbi.nlm.nih.gov/34763770/), DOI 10.1016/j.jacc.2021.08.067. Odczyt 31.12.2026. Parafraza autorska; ocena właściwości diagnostycznych, nie efektu leczenia.
 
 Niezależna recenzja kardiologiczna i pedagogiczna, uzgodnienie wersji oraz import Moodle otwarte.
