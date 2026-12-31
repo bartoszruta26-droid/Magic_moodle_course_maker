@@ -86,3 +86,18 @@ Powiązane materiały: [Czym jest prawda?](page-01-czym-jest-prawda.md), [Prawo 
 | Grupa odmawia sprostowania błędu. | Przygotować uczciwą korektę ze źródłem. |
 
 **Warsztat:** opracuj dwie fikcyjne wersje krótkiej wiadomości: pierwszą jako materiał niepotwierdzony, drugą po udokumentowanym wyjaśnieniu. Partner zaznacza źródło, datę, zakres i zmianę statusu. Nie publikuj prawdziwych danych ani nie wysyłaj wiadomości. Wybierz [mapę weryfikacji H5P](h5p-01/mapa-weryfikacji.h5p) do powtórzenia odróżniania twierdzeń od dowodów; nie zmieniamy konfiguracji oceniania. Tekst oficjalny EN odczytano 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
+
+## 8. Pracownia porównawcza: prawda i piękno w odczytywaniu dzieł
+
+[KKK 2500–2503](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/vi_truth_beauty_and_sacred_art.index.html) przedstawia w katolickiej perspektywie piękno jako możliwą formę wyrażenia prawdy, w tym znaczenia duchowego sztuki sakralnej. Interpretacja dzieła wymaga odróżnienia jego tematu, artystycznego sposobu przedstawienia i pytania teologicznego. Piękno obrazu nie stanowi jednak dowodu historycznej autentyczności każdej przedstawionej sceny. Nie należy też utożsamiać reprodukcji, interpretacji i oryginału. Odpowiedzialne korzystanie z ilustracji obejmuje właściwy podpis i ustalenie praw do wykorzystania.
+
+| Fikcyjna sytuacja | Rozwiązanie do dyskusji |
+|---|---|
+| Atrakcyjną wizualizację nazwano fotografią historycznego wydarzenia. | Podaj faktyczny rodzaj materiału. |
+| Autorstwo grafiki pozostaje nieznane. | Zachowaj niewiadomą; nie przypisuj autorstwa z domysłu. |
+| Komentarz nauczyciela przedstawiono jako cytat z Katechizmu. | Oddziel tekst oficjalny i interpretację. |
+| Symbol artystyczny uznano za dosłowny opis wszystkich szczegółów wydarzenia. | Uwzględnij rodzaj przedstawienia. |
+| Uczestnik nie może odczytać obrazu. | Zapewnij równoważny opis tekstowy. |
+| Nie sprawdzono praw do reprodukcji ilustracji. | Użyj zweryfikowanego odsyłacza lub własnej ilustracji. |
+
+**Warsztat:** opracuj cztery pola podpisu fikcyjnej ilustracji: twórca lub status autorstwa, typ obrazu, jego przedmiot i granica interpretacji. Następnie zapisz odrębne zdanie odwołujące się do KKK 2500–2503. Nie kopiuj rzeczywistych dzieł ani nie oceniaj osobistej wiary uczestników. Pracownia nie rozstrzyga o dopuszczeniu dzieła do liturgii. Źródło EN, odczyt 31.12.2026; parafraza autorska. H5P i konfiguracja oceniania bez zmian.
