@@ -56,7 +56,7 @@ Katechizm Kościoła Katolickiego w nr 2488–2492 [1] odróżnia szacunek dla p
 
 Wybierz kartę albo wymyśl własny bezpieczny przykład, bez rozpowszechniania danych innych osób. W co najmniej 150 słowach przedstaw sytuację, własne rozumowanie, uzasadnienie oraz jedno pytanie otwarte. W dwóch komentarzach wskaż, co rozumiesz z argumentu rozmówcy, z czym się zgadzasz lub nie zgadzasz i dlaczego. Nie przypisuj mu poglądów, których nie wyraził. W przypadku niepewności co do faktu poproś o źródło. Nie wymagamy osobistych zwierzeń, ujawniania historii rodzinnej, zdrowotnej ani przekonań religijnych. Forum nie jest z definicji publiczne: dostęp zależy od konfiguracji i ról Moodle.
 
-[H5P: cztery pola dialogu o prawdzie](h5p/cztery_pola_dialogu.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: PD1–PD24. To dobrowolny materiał przygotowawczy, nie dodatkowe kryterium zaliczenia. Pakiet content-only wymaga sprawdzenia bibliotek, renderowania oraz dostępności w Moodle.
+[H5P: cztery pola dialogu o prawdzie](h5p/cztery_pola_dialogu.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: PD1–PD30. To dobrowolny materiał przygotowawczy, nie dodatkowe kryterium zaliczenia. Pakiet content-only wymaga sprawdzenia bibliotek, renderowania oraz dostępności w Moodle.
 
 ## Pracownia II: weryfikacja wiadomości i odpowiedzialna korekta
 
@@ -104,6 +104,21 @@ W *Fratelli tutti* 206–208 [5] Franciszek wiąże poszukiwanie trwałych podst
 
 **Próba odpowiedzi:** wskaż w fikcyjnym sporze jeden fakt do sprawdzenia, jedną zasadę moralną i jedno możliwe wspólne działanie. Dopisz życzliwe pytanie, które nie zakłada intencji rozmówcy. Karty są materiałem przygotowawczym, nie nowym warunkiem zaliczenia forum.
 
+## Pracownia V: korekta argumentu bez niesprawiedliwego osądu
+
+KKK 2477–2478 [6] wskazuje moralny problem osądzania winy bliźniego bez wystarczających podstaw oraz nieuzasadnionego ujawniania jego uchybień i rozpowszechniania nieprawdziwych zarzutów. W dyskusji jest zatem ważne odróżnienie treści wypowiedzi od domniemanej intencji autora. Życzliwa interpretacja nie oznacza bezkrytycznej akceptacji twierdzenia, obowiązku zaufania osobie krzywdzącej ani rezygnacji z odpowiedzialnej reakcji na zagrożenie. Możemy stanowczo sprostować nieścisłość, prosząc o uzasadnienie i zachowując szacunek. Nie przeprowadzamy ocen moralnej winy rzeczywistych uczestników.
+
+| Karta | Fikcyjna sytuacja | Kierunek analizy |
+|---|---|---|
+| PD25 | Uczestnik pomylił dwie daty i poprawił swój wpis. | Zauważ korektę; nie orzekaj o intencji. |
+| PD26 | Wypowiedź ma dwa możliwe znaczenia. | Poproś o doprecyzowanie. |
+| PD27 | Dyskusja przenosi się z argumentu na życie prywatne. | Wróć do tezy, chroń prywatność. |
+| PD28 | Błędne twierdzenie przedstawiono bez źródła. | Zakwestionuj przesłankę z uzasadnieniem. |
+| PD29 | Sprostowanie uznano za atak na osobę. | Oddziel treść korekty od oceny godności. |
+| PD30 | Wezwanie do dyskrecji ma opóźniać właściwą pomoc. | Nie utożsamiaj dyskrecji z ukrywaniem zagrożenia. |
+
+**Próba odpowiedzi:** „W twoim przykładzie dostrzegam dwie różne daty. Czy pierwsza dotyczy zdarzenia, a druga publikacji? Jeżeli tak, możemy poprawić wniosek bez zmiany twojej głównej argumentacji”. Kursant dopisuje alternatywną wersję pytania i wskazuje, które fakty są jeszcze nieustalone. Nie wprowadzamy nowych wymogów zaliczenia.
+
 ## Źródła
 
 1. KKK 2488–2492, [Respect for the Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), EN, odczyt 30.12.2026.
@@ -114,6 +129,8 @@ W *Fratelli tutti* 206–208 [5] Franciszek wiąże poszukiwanie trwałych podst
 4. Franciszek. *Fratelli tutti*, nr 198–203. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 5. Franciszek. [Fratelli tutti, nr 206–208](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
+
+6. KKK 2477–2478. [Offenses Against Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), EN; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 Karty autorskie; nie zmieniono terminów, minimum słów ani liczby komentarzy. Recenzja teologiczna i pedagogiczna oraz test Moodle pozostają otwarte.
 
