@@ -196,6 +196,21 @@ Borrego i wsp. [11] podczas opracowywania CARATKids przeprowadzili wywiady dotyc
 
 **Ćwiczenie:** w modelowych 20 parach relacji 12 jest zgodnych, sześć różni się treścią, dwie są niekompletne. Zgodność wśród kompletnych par to 12/18, nie 12/20. Jawnie określ mianownik i ograniczenie takiego porównania. Wszystkie dane fikcyjne. H5P pozostaje powiązany.
 
+## 15. Stacja M — kompletność obserwacji i wersja językowa
+
+Amaral i wsp. [12] oceniali brazylijską wersję językową CARATKids w grupie 102 dzieci. Obie wizyty ukończyło 50 dzieci. Badacze analizowali m.in. rzetelność i zdolność narzędzia do wykrywania zmiany. Należy odróżnić wynik oceny właściwości pomiarowych od udziału dzieci, dla których dostępne są dane z dwóch terminów. Brak kolejnego zapisu nie przesądza o stanie zdrowia ani o przyczynie przerwania obserwacji. Nie przenosimy wyników walidacji na dowolny przekład, nie odtwarzamy pytań, punktacji ani progów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KW67 | 102 dzieci nazwano pełną próbą dwóch wizyt. | Oddziel rekrutację i kompletność. |
+| KW68 | Przerwanie obserwacji opisano jako brak poprawy. | Zachowaj status nieznany. |
+| KW69 | Rzetelność nazwano skutecznością terapii. | Oddziel właściwości i punkt końcowy. |
+| KW70 | Walidację brazylijską przypisano dowolnemu tłumaczeniu. | Zachowaj język i wersję. |
+| KW71 | Dziecku automatycznie przypisano wynik opiekuna. | Rozdziel źródła odpowiedzi. |
+| KW72 | W realnym zagrożeniu oczekuje się na kolejny formularz. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** 50/102 ≈ 49,0% to udział ukończenia obu wizyt w tej próbie. Nie jest to odsetek poprawy zdrowia. Przygotuj fikcyjną tabelę statusu danych, dat i wersji językowych. Nie zbieraj danych dzieci ani nie stosuj progów klinicznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Psychometric validation of the rhinitis control assessment test: a brief patient-completed instrument for evaluating rhinitis symptom control. [PMID 20306814](https://pubmed.ncbi.nlm.nih.gov/20306814/), EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne. Recenzja kliniczna otwarta.
@@ -219,3 +234,5 @@ Borrego i wsp. [11] podczas opracowywania CARATKids przeprowadzili wywiady dotyc
 10. Abreu da Mata D, Pais-Cunha I, Ferraz SC i wsp. Validation and Acceptability of the Mobile App Version of the Control of Allergic Rhinitis and Asthma Test for Children (CARATKids): Cross-Sectional Study. JMIR Pediatr Parent. 2025;8:e73531. [PMID 40743508](https://pubmed.ncbi.nlm.nih.gov/40743508/), DOI 10.2196/73531. EN/Portugalia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 11. Borrego LM, Fonseca JA, Pereira AM i wsp. Development process and cognitive testing of CARATkids — Control of Allergic Rhinitis and Asthma Test for children. BMC Pediatr. 2014;14:34. [PMID 24502226](https://pubmed.ncbi.nlm.nih.gov/24502226/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3922506/), DOI 10.1186/1471-2431-14-34. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+12. Amaral R, Carneiro AC, Wandalsen G i wsp. Control of Allergic Rhinitis and Asthma Test for Children (CARATKids): Validation in Brazil and cutoff values. Ann Allergy Asthma Immunol. 2017;118(5):551–556.e2. [PMID 28366584](https://pubmed.ncbi.nlm.nih.gov/28366584/), DOI 10.1016/j.anai.2017.02.007. EN/Brazylia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
