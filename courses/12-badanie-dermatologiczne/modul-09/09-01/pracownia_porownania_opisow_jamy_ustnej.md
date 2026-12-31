@@ -44,12 +44,29 @@ Opis alternatywny: od metryki dokumentu do ustalenia granic wniosku. Schemat nie
 
 W sztucznym archiwum 24 kart, 18 posiada opis lokalizacji, 15 zawiera datę, a 12 obie informacje. Kompletność obu pól wynosi 50%; przynajmniej jedno pole jest obecne w 21/24 kart, czyli 87,5%. Nie są to dane o częstości zmian ani o jakości klinicznych rozpoznań. Przygotuj krótkie przekazanie zawierające nazwę pola, źródło, datę i lukę. Nie oceniaj stanu zdrowia uczestników.
 
+## Stanowisko D. Porównanie obrazów z różnych momentów i zgodność oceniających
+
+Zadik i wsp. [2] przeprowadzili badanie z udziałem dziesięciu specjalistów medycyny jamy ustnej oraz dziesięciu innych specjalistów stomatologicznych. Oceniano pary obrazów z dwóch momentów dla 17 przypadków. Badacze porównywali zgodność obserwatorów oraz wpływ dodatkowego znacznika odniesienia na ocenę. Wyniki wskazały ograniczoną zgodność i jej poprawę przy wykorzystaniu znacznika, lecz nie gwarantowały identycznej interpretacji. Samo odtworzenie warunków dokumentacji nie potwierdza rozpoznania ani przyczyny zmiany. W pracowni nie wykonujemy zdjęć ludzi ani nie odtwarzamy procedur badania klinicznego.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| JU7 | 17 przypadków uznano za liczbę obrazów. | Rozdziel przypadek, obraz i parę. |
+| JU8 | Dwie oceny jednej osoby nazwano zgodnością między ekspertami. | Rozróżnij rodzaje zgodności. |
+| JU9 | Znacznik odniesienia uznano za dowód rozpoznania. | Określ jego ograniczoną rolę. |
+| JU10 | Obrazy różnych miejsc potraktowano jako zmianę w czasie. | Sprawdź identyfikację i chronologię. |
+| JU11 | Brak odnotowanej jakości obrazu nazwano wysoką jakością. | Zapisz brak informacji. |
+| JU12 | Obraz szkoleniowy wykorzystano do oceny realnego chorego. | Poprzestań na fikcyjnej karcie. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki obrazów geometrycznych z oznaczonymi wersjami: dwie dotyczą tego samego symbolu, trzecia ma odmienny identyfikator, czwarta nie ma daty. Ustal, czy zachowano udokumentowaną możliwość porównania, nie wykonując żadnej oceny zdrowotnej. Nie fotografuj uczestników, nie pozyskuj danych osób i nie ustalaj leczenia.
+
 ## H5P
 
-[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU6. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU12. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
 1. **The morbidity of oral mucosal lesions in an adult Swedish population.** [PMID 23792308](https://pubmed.ncbi.nlm.nih.gov/23792308/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi walidacji kart ani instrukcji badania.
+
+2. Zadik Y, Orbach H, Panzok A, Smith Y, Czerninski R. Evaluation of oral mucosal diseases: inter- and intra-observer analyses. J Oral Pathol Med. 2012;41(1):68–72. [PMID 21883487](https://pubmed.ncbi.nlm.nih.gov/21883487/), DOI 10.1111/j.1600-0714.2011.01070.x. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji fotografii.
 
 Oryginalny rozdział i pliki głównej gałęzi zachowano. Grafika i przypadki autorskie; recenzja kliniczna pozostaje otwarta.
