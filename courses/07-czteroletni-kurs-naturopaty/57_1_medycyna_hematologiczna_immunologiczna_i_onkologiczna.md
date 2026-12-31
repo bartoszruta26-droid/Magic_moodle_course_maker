@@ -103,6 +103,25 @@ Uczestnik przygotowuje czteropolową notatkę: źródło, czas, brak danych, odp
 
 **Interakcja:** [pakiet H5P — cztery pola opisu objawów](h5p/57_01_cztery_pola_opisu_objawow.h5p), trzy pytania z informacją zwrotną i animowaną sekwencją; import i renderowanie w Moodle wymagają sprawdzenia.
 
+## 8. Pracownia D — dwa źródła opisu, nie dwa rozpoznania
+
+Badanie porównawcze Bascha i współpracowników z 2006 r. obejmowało 400 kompletnych par ankiet spośród 435 zaproszonych par pacjent–klinicysta. W dwóch poradniach onkologicznych porównywano odpowiedzi dotyczące 11 objawów. Opisy bardziej subiektywnych dolegliwości, takich jak zmęczenie, wykazywały mniejszą zgodność niż opisy zdarzeń łatwiej obserwowalnych; pacjenci częściej wskazywali większe nasilenie [9]. To badanie zgodności źródeł informacji, a nie próba skuteczności leczenia. Nie wskazuje, które źródło jest zawsze prawdziwe.
+
+### Stanowisko analizy dokumentów (20 minut)
+
+Każda para kursantów dostaje sześć fikcyjnych kart z dwiema relacjami. Zadaniem jest zachowanie obu relacji wraz z datą, wskazanie braków i napisanie neutralnego pytania do osoby uprawnionej do dalszej oceny. Nie odtwarzamy klinicznych stopni CTCAE ani nie uśredniamy ich.
+
+| Karta | Dane do analizy | Oczekiwane rozwiązanie |
+|---|---|---|
+| D1 | „Brak wpisu” w karcie, zmęczenie zgłoszone ustnie | Nie zamieniać braku wpisu na zaprzeczenie. |
+| D2 | Dwie relacje dotyczą innych dni | Oznaczyć przedziały czasowe. |
+| D3 | Opiekun relacjonuje obserwację, osoba opisuje własne doświadczenie | Zachować odrębne źródła. |
+| D4 | W jednej wypowiedzi wymieniono częstość, w drugiej nasilenie | Nie porównywać różnych cech bez uzgodnienia znaczenia. |
+| D5 | W formularzu są dwa sprzeczne wpisy | Zachować wersje i wskazać potrzebę wyjaśnienia. |
+| D6 | Materiał źródłowy dotyczył poradni nowotworowych, nie populacji ogólnej | Ograniczyć zakres wniosku. |
+
+**Rachunek kompletności:** 400 ÷ 435 × 100 = 91,95% kompletnych par (po zaokrągleniu 92%). Pozostałe 35 par nie jest zbiorem obserwacji zgodnych ani niezgodnych. W arkuszu odnotuj mianownik przed obliczeniem wskaźnika. Instruktor przyznaje punkt za każde poprawne rozróżnienie źródła, czasu i rodzaju danych oraz jeden za uczciwe opisanie granicy wnioskowania. Nie ocenia się stanu zdrowia uczestników.
+
 ## Bibliografia
 
 1. NCI. [Anemia and Cancer Treatment](https://www.cancer.gov/about-cancer/treatment/side-effects/anemia).
@@ -114,5 +133,7 @@ Uczestnik przygotowuje czteropolową notatkę: źródło, czas, brak danych, odp
 7. ASCO. Palliative Care for Patients With Cancer: Guideline Update. 2024. [Dokument](https://ascopubs.org/doi/10.1200/JCO.24.00542).
 
 8. Basch E, et al. Symptom monitoring with electronic patient-reported outcomes during cancer treatment: final results of the PRO-TECT cluster-randomized trial. 2025. [PubMed PMID 39920394](https://pubmed.ncbi.nlm.nih.gov/39920394/). Dostęp 31.12.2026.
+
+9. Basch E, et al. Patient versus clinician symptom reporting using the National Cancer Institute Common Terminology Criteria for Adverse Events: results of a questionnaire-based study. Lancet Oncol. 2006;7(11):903–9. [PMID 17081915](https://pubmed.ncbi.nlm.nih.gov/17081915/). Dostęp 31.12.2026.
 
 Źródła odszukano 24.12.2026. Diagram, scenariusze i karty autorskie. Niezależna recenzja, dalsze rozwinięcie modułu i import Moodle pozostają otwarte.
