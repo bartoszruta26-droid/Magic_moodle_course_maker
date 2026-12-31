@@ -57,7 +57,7 @@ Organizator przedstawia fikcyjną prezentację o chrześcijaństwie w Egipcie i 
 
 ## 7. H5P
 
-[H5P: cztery pola tradycji](h5p/102_03_cztery_pola_tradycji.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: TA1–TA6. Pakiet content-only do pilotażu i testów dostępności Moodle; recenzja liturgiczna otwarta.
+[H5P: cztery pola tradycji](h5p/102_03_cztery_pola_tradycji.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: TA1–TA66. Pakiet content-only do pilotażu i testów dostępności Moodle; recenzja liturgiczna otwarta.
 
 ## 8. Pracownia D. Terminologia kanoniczna i nazwy historyczne
 
@@ -126,12 +126,12 @@ Kanony 39–41 CCEO [11] odnoszą się do zachowania i rozwijania obrządków Ko
 
 | Karta | Modelowy materiał | Odpowiedź wzorcowa |
 |---|---|---|
-| TA1 | Wszystkie obrządki wschodnie nazwano jedną tradycją. | Rozróżnij dziedzictwo i konkretne wspólnoty. |
-| TA2 | Udział w katechezie nazwano uprawnieniem do sprawowania liturgii. | Oddziel wiedzę od kompetencji. |
-| TA3 | Język celebracji uznano za dowód przynależności kanonicznej. | Nie orzekaj bez odpowiednich danych. |
-| TA4 | Zachowanie tradycji nazwano odrzuceniem jedności. | Rozróżnij wspólne dziedzictwo i różnorodność. |
-| TA5 | Opis zwyczaju przedstawiono jako powszechnie obowiązujący kanon. | Sprawdź rodzaj źródła i zakres. |
-| TA6 | Uczestnika oceniono za przynależność do wspólnoty. | Oceniaj jedynie wiedzę i rzetelność źródłową. |
+| TA31 | Wszystkie obrządki wschodnie nazwano jedną tradycją. | Rozróżnij dziedzictwo i konkretne wspólnoty. |
+| TA32 | Udział w katechezie nazwano uprawnieniem do sprawowania liturgii. | Oddziel wiedzę od kompetencji. |
+| TA33 | Język celebracji uznano za dowód przynależności kanonicznej. | Nie orzekaj bez odpowiednich danych. |
+| TA34 | Zachowanie tradycji nazwano odrzuceniem jedności. | Rozróżnij wspólne dziedzictwo i różnorodność. |
+| TA35 | Opis zwyczaju przedstawiono jako powszechnie obowiązujący kanon. | Sprawdź rodzaj źródła i zakres. |
+| TA36 | Uczestnika oceniono za przynależność do wspólnoty. | Oceniaj jedynie wiedzę i rzetelność źródłową. |
 
 **Warsztat:** przygotuj neutralne objaśnienie dla fikcyjnej grupy, wskazując źródło kanoniczne, historyczne znaczenie tradycji oraz pytanie wymagające konsultacji specjalisty. Nie wykonuj obrzędów. H5P pozostaje powiązany.
 
@@ -195,6 +195,21 @@ CCEO kan. 196 §1 [16] określa odpowiedzialność biskupa eparchialnego za prze
 
 **Warsztat:** przygotuj cztery pola opisu modelowej katechezy: cel, źródło nauczania, forma objaśnienia i granice kompetencji. Zaproponuj równoważny materiał tekstowy dla osoby, która nie zna języka źródłowego. Nie ustanawiaj urzędów, nie wykonuj obrzędów ani nie oceniaj osobistej wiary. H5P pozostaje powiązany.
 
+## Pracownia przykładu życia i troski o powołanie
+
+Kanon 197 CCEO [17] wskazuje duchową odpowiedzialność biskupa eparchialnego: osobisty przykład miłości, pokory i prostoty życia oraz wspieranie wiernych w rozwoju odpowiadającym ich powołaniu. Odnosi tę odpowiedzialność także do życia sakramentalnego powierzonych wiernych. W katechezie o Wschodzie chrześcijańskim odróżniamy wymiar świadectwa życia, troskę duszpasterską i konkretne kompetencje kanoniczne. Wiedza o tradycjach aleksandryjskiej i antiocheńskiej służy rozumieniu dziedzictwa, nie nadawaniu urzędów ani osobistych uprawnień. Nie utożsamiamy też jakości przyswojenia materiału z oceną świętości osoby.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| TA61 | Wykonanie zadania katechetycznego nazwano powierzeniem urzędu. | Rozdziel świadectwo, edukację i akt kanoniczny. |
+| TA62 | Przykład prostoty życia uznano za jedyną przesłankę kompetencji. | Rozróżnij cnoty i właściwe normy. |
+| TA63 | Udział w prezentacji o obrządku uznano za zmianę przynależności. | Nie wyprowadzaj skutku kanonicznego z udziału. |
+| TA64 | Osoba nie zna języka tradycji. | Zapewnij rzetelne objaśnienie bez nacisku. |
+| TA65 | Rozwój duchowy przedstawiono jako obowiązek ujawnienia przeżyć. | Szanuj prywatność i dobrowolność. |
+| TA66 | Prowadzący sam rozstrzyga rzeczywiste uprawnienia liturgiczne. | Skieruj pytanie do właściwej władzy kościelnej. |
+
+**Warsztat:** opracuj metrykę fikcyjnego spotkania: cel edukacyjny, źródło normy, rola osoby odpowiedzialnej i granice wniosku. Nie wykonuj obrzędów ani nie oceniaj przekonań. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja generalna, 16 grudnia 2026](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), PL.
@@ -224,3 +239,5 @@ Odczyt wszystkich 30.12.2026. Odsyłacze bez reprodukcji dokumentów. Tekst i za
 15. Jan Paweł II. [CCEO, kan. 203 i 207](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, 1990; odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
 
 16. Jan Paweł II. [CCEO, kan. 196 §1, tekst łaciński](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.pdf#page=40), LA, 1990; odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
+
+17. Jan Paweł II. [CCEO, kan. 197, tekst łaciński](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
