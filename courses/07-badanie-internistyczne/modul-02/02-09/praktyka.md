@@ -58,9 +58,24 @@ Brown i wsp. [4] zidentyfikowali 16 artykułów dotyczących perspektywy pacjent
 
 **Ćwiczenie:** przy założeniu, że wszystkie 16 artykułów należało przynajmniej do jednej kategorii, 13 + 9 − 16 = 6 artykułów należało do obu. To liczba publikacji, nie liczba osób. Opracuj zwięzłe streszczenie projektu, zachowując obawy uczestników i ograniczenia uogólnienia.
 
+## Stacja E — przejrzystość i odpowiedzialność organizacyjna
+
+W badaniu jakościowym [5] obejmującym 32 osoby z amerykańskich populacji Black i Latine uczestnicy wskazywali między innymi potrzebę komunikacji dwukierunkowej, spójności procesu oraz ograniczania barier organizacyjnych. To doświadczenia celowo dobranej grupy, nie miara częstości potrzeb wśród wszystkich osób ani potwierdzenie skuteczności konkretnej procedury w Polsce. Pracownia skupia się na rozróżnieniu potrzeb, możliwości organizacyjnych i wykonanych działań. Ocena informacji nie może zastępować wysłuchania osoby.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SH25 | Osoba zgłasza trudność, lecz nie otrzymuje wyjaśnienia celu zapisu. | Wyjaśnij zakres i sposób wykorzystania informacji. |
+| SH26 | Zarejestrowano potrzebę, ale brak dalszej odpowiedzi instytucji. | Nie oznaczaj pomocy jako wykonanej. |
+| SH27 | Brak personelu nazwano odmową pacjenta. | Rozdziel barierę organizacji i decyzję osoby. |
+| SH28 | Wyniki 32 wywiadów uogólniono na wszystkie populacje. | Określ próbę i ograniczenia projektu. |
+| SH29 | Różnicę językową zastąpiono domysłem o potrzebach. | Zachowaj status nieustalony; przewiduj dostępny przekaz. |
+| SH30 | W realnym zagrożeniu oczekuje się na odpowiedź administracji. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** opracuj modelową mapę odpowiedzialności z czterema polami: zgłoszona potrzeba, źródło, możliwe wsparcie, status. Wskaż, które informacje wymagają potwierdzenia, bez obiecywania świadczenia. Nie zbieraj danych osobowych.
+
 ## Samoocena
 
-[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH24. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
+[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH30. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
 
 Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatności, rozróżnienie mianowników oraz wskazanie ograniczenia wniosku. Oceniane są syntetyczne zapisy, nie historia życiowa uczestnika. Wykorzystaj źródła z [rozdziału](rozdzial.md). Dalsza rozbudowa i niezależna recenzja otwarte.
 
@@ -69,3 +84,5 @@ Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatno�
 3. Hare AJ, Honig K, Cronholm PF i wsp. Patient perspectives on technology-based approaches to social needs screening. Am J Manag Care. 2023;29(1):e18–e23. [PMID 36716160](https://pubmed.ncbi.nlm.nih.gov/36716160/), DOI 10.37765/ajmc.2023.89309. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 4. Brown EM, Loomba V, De Marchis E, Aceves B, Molina M, Gottlieb LM. Patient and Patient Caregiver Perspectives on Social Screening: A Review of the Literature. J Am Board Fam Med. 2023;36(1):66–78. [PMID 36759136](https://pubmed.ncbi.nlm.nih.gov/36759136/), DOI 10.3122/jabfm.2022.220211R1. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+5. Perspectives on Health-Related Social Needs Screening in Primary Care Among Black and Latine Patients. [PMID 40875229](https://pubmed.ncbi.nlm.nih.gov/40875229/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
