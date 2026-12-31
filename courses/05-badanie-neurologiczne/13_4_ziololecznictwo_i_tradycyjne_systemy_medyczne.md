@@ -1257,6 +1257,21 @@ Prowadzący przekazuje fikcyjne opisy produktów i wyniki dwóch badań jakości
 W ćwiczeniu 16/20 = 80% dotyczy udziału analizowanych pozycji w zidentyfikowanych wpisach, nie częstości niezgodności na rynku. Każda karta jest fikcyjna; nie stosujemy preparatów, nie proponujemy dawek, nie zmieniamy leczenia. Po dwa punkty za kartę i cztery za wskazanie ograniczenia badania.
 
 
+### Stacja 6. Zgłoszenie bezpieczeństwa a liczba produktów i zdarzeń
+
+Van Hunsel i wsp. [40] opisali 789 zgłoszeń dotyczących roślinnych produktów leczniczych oraz suplementów przyjętych przez holenderski ośrodek Lareb od 1991 r. do lutego 2021 r. W zgłoszeniach wskazano 823 podejrzewane produkty i 1727 działań niepożądanych. Spośród 823 pozycji 229 dotyczyło produktów zarejestrowanych jako leki, 594 suplementów roślinnych. Takie dane służą rozpoznawaniu sygnałów bezpieczeństwa, ale nie określają populacji narażonej. Nie można z nich wyprowadzić częstości działania niepożądanego po zastosowaniu konkretnego produktu ani potwierdzić przyczyny u pojedynczej osoby. Holenderska klasyfikacja opisana w pracy nie stanowi polskiego statusu prawnego każdego produktu.
+
+| Karta | Materiał fikcyjny | Właściwe rozwiązanie |
+|---|---|---|
+| ZR7 | 1727 zdarzeń nazwano liczbą osób. | Rozdziel jednostki. |
+| ZR8 | 594 suplementy podzielono przez 789 zgłoszeń jako udział wszystkich produktów. | Użyj właściwego mianownika 823. |
+| ZR9 | Podejrzenie związku uznano za potwierdzoną przyczynę. | Zachowaj status i ograniczenie. |
+| ZR10 | Brak zgłoszeń nazwano gwarancją bezpieczeństwa. | Uwzględnij brak mianownika i ograniczenia rejestru. |
+| ZR11 | Kategorię regulacyjną przypisano innej wersji produktu. | Sprawdź źródło, datę i tożsamość. |
+| ZR12 | W realnym zagrożeniu oczekuje się na weryfikację dokumentów. | Natychmiast wezwać właściwą pomoc. |
+
+**Ćwiczenie:** oblicz 229/823 ≈ 27,8% oraz 594/823 ≈ 72,2%. Te udziały odnoszą się do podejrzewanych produktów w analizie, nie do użytkowników ani ryzyka klinicznego. Opracuj zwięzłe przekazanie z czterech pól: tożsamość, źródło, status oraz niewiadome. Nie wykonuj prób ekspozycji, nie zalecaj produktów ani nie zmieniaj leczenia.
+
 ## 22. Pytania kontrolne z odpowiedziami
 
 ### Pytanie 1
@@ -1530,6 +1545,8 @@ Najważniejszą kompetencją nie jest znajomość jak największej liczby nazw r
 37. Soumyanath A, Denne T, Hiller A, Ramachandran S, Shinto L. Analysis of levodopa content in commercial Mucuna pruriens products. J Altern Complement Med. 2018;24(2). doi:10.1089/acm.2017.0054. https://pubmed.ncbi.nlm.nih.gov/28922612/ — EN.
 38. Cohen PA, Avula B, Katragunta K, Khan I. Levodopa content of Mucuna pruriens supplements in the NIH Dietary Supplement Label Database. JAMA Neurol. 2022;79(10):1085–1086. doi:10.1001/jamaneurol.2022.2184. https://pmc.ncbi.nlm.nih.gov/articles/PMC9361182/ — EN.
 39. EMA. Herbal medicinal products: questions and answers, R15. https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/herbal-medicinal-products-questions-answers — EN; nowe źródła odczytano 28.12.2026, linki bez kopiowania grafik lub publikacji.
+
+40. van Hunsel FPAM, van der Kooi D, van de Koppel S, Kroes BH, Woerdenbag HJ. Analysis of Reports on Adverse Drug Reactions Related to Herbal Medicinal Products and Herbal Supplements in the Netherlands Received by the National Pharmacovigilance Centre Lareb. Drug Saf. 2022;45(6):651–661. [PMID 35608783](https://pubmed.ncbi.nlm.nih.gov/35608783/), DOI 10.1007/s40264-022-01180-5. Holandia, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 ## 26. Nota redakcyjna i aktualizacja
 
