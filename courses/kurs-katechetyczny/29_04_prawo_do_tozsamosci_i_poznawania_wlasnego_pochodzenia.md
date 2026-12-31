@@ -111,9 +111,24 @@ Artykuł 3 Konwencji o prawach dziecka [7] nakazuje uwzględniać najlepsze inte
 
 **Warsztat:** przygotuj dwa warianty zajęć o tożsamości i porównaj je według dostępności, ochrony informacji oraz możliwości zadawania pytań. Oceniaj pracę, nie osobiste pochodzenie ani przekonania ucznia. H5P pozostaje powiązany.
 
+## 6.5. Pracownia równej godności niezależnie od historii rodziny
+
+Artykuł 2 Konwencji [8] wymaga od państw ochrony praw dziecka bez dyskryminacji, także niezależnie od sytuacji, działalności, poglądów lub przekonań jego rodziny. W katechezie o pochodzeniu warto uwzględnić, że dziecko nie odpowiada za wybory dorosłych. Ćwiczenie o godności nie powinno premiować określonej historii rodzinnej, obywatelstwa ani znajomości genealogii. Rozróżnijmy obowiązki wynikające z konwencji od kompetencji prowadzącego zajęcia; nie oznacza ona automatycznego prawa do uzyskiwania cudzych danych.
+
+| Karta | Modelowy problem | Odpowiedź dydaktyczna |
+|---|---|---|
+| TO31 | Dziecko otrzymało niższą ocenę za brak informacji o przodkach. | Oceniaj umiejętność rozumienia pojęć, nie dostęp do informacji. |
+| TO32 | Sytuacją opiekuna uzasadniono wykluczenie z ćwiczenia. | Oddziel zachowania dorosłych od godności i udziału dziecka. |
+| TO33 | Wszyscy mają opisać konkretne wyznanie swojej rodziny. | Zastąp wymaganie opisem fikcyjnej postaci. |
+| TO34 | Wymaga się dokumentu potwierdzającego pochodzenie. | Pracuj wyłącznie na syntetycznej karcie. |
+| TO35 | Dziecko odmówiło osobistej wypowiedzi. | Zapewnij równorzędny wariant bez ujawniania danych. |
+| TO36 | Skargę na wyśmiewanie historii rodzinnej uznano za przeszkodę organizacyjną. | Potraktuj ją poważnie i zapewnij właściwe wsparcie. |
+
+**Warsztat:** przygotuj wspólną rubrykę oceny dwóch fikcyjnych zadań. Przyznaj po jednym punkcie za rozróżnienie godności i informacji, wskazanie znaczenia prywatności, rozpoznanie stygmatyzacji i podanie neutralnego uzasadnienia. Maksimum cztery punkty w obu wariantach. Nie oceniaj deklaracji religijnych, informacji o rodzinie ani decyzji o nieujawnianiu danych. Po zakończeniu sprawdź, czy obie formy rzeczywiście umożliwiają osiągnięcie tych samych celów.
+
 ## 7. H5P i kryteria oceny
 
-[H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO6. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
+[H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO36. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
 
 ## Źródła
 
@@ -130,3 +145,5 @@ Artykuł 3 Konwencji o prawach dziecka [7] nakazuje uwzględniać najlepsze inte
 Odczyt 30.12.2026. Parafrazy i karty autorskie; recenzja teologiczna, pedagogiczna, prawna i Moodle otwarte.
 
 7. ONZ. Convention on the Rights of the Child, art. 3 i 8. [Tekst EN](https://www.ohchr.org/sites/default/files/crc.pdf#page=2), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja prawna i pedagogiczna otwarta.
+
+8. ONZ. Convention on the Rights of the Child, art. 2. [Tekst EN](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=2), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
