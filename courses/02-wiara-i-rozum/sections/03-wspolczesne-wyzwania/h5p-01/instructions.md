@@ -208,3 +208,19 @@ W [WCAG 2.2, 4.1.3](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.
 | HP42 | Poprawny plik GIF uznano za dowód dostępności. | Oddziel walidację archiwum od testu interakcji. |
 
 **Warsztat:** przygotuj dwie równoważne ścieżki pokazujące zależność między długością fali a względną zmianą: sekwencję plansz i tabelę wartości z objaśnieniem. W fikcyjnej matrycy trzech pakietów i dwóch wariantów ruchu mamy sześć kontroli; cztery wykonane, trzy pozytywne, dwie niezweryfikowane. Zasięg 4/6, wynik wśród wykonanych 3/4. Sprawdzenie przeprowadza się dopiero w zatwierdzonym środowisku testowym. Pakiety, progi i konfiguracja niezmienione. Źródła odczytano 30.12.2026.
+
+
+## Pracownia AA — kolor, etykiety i kontrast infografiki
+
+[WCAG 2.2, 1.4.1](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html) rozróżnia wykorzystanie koloru od sytuacji, w której kolor jest jedynym nośnikiem znaczenia. [Kryterium 1.4.11](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) wymaga kontrastu co najmniej 3:1 dla istotnych elementów graficznych oraz informacji umożliwiającej rozpoznanie aktywnych kontrolek i ich stanów względem sąsiednich barw, z przewidzianymi wyjątkami. To odrębne wymagania: wysoki kontrast czerwieni i zieleni nie wystarcza, gdy od rozpoznania barwy zależy ustalenie, czy odpowiedź jest poprawna. W infografice historycznej można połączyć kolor z numerami etapów, tekstem i kształtem. Nie zmieniamy naukowego znaczenia przedstawianych zjawisk, np. nie utożsamiamy astronomicznego przesunięcia widma z dekoracyjnym kolorem przycisku.
+
+| Karta | Modelowy problem | Warunek odbioru |
+|---|---|---|
+| HP43 | Poprawną odpowiedź wyróżnia tylko zieleń. | Dodaj widoczne słowo i symbol. |
+| HP44 | Stan aktywny etapu oznaczono wyłącznie kolorem. | Zapewnij odrębne, widoczne oznaczenie stanu. |
+| HP45 | Kontrast elementu wynosi 2,99:1. | Nie zaokrąglaj wyniku do progu. |
+| HP46 | Widoczność przycisku uznano za dowód dostępności czytnika. | Zweryfikuj właściwości oddzielnie. |
+| HP47 | Zmieniono barwy, ale zaginęły jednostki wykresu. | Zachowaj znaczenie i etykiety. |
+| HP48 | Poprawny obraz uznano za przetestowane H5P. | Wymagana próba renderowania i obsługi. |
+
+**Warsztat:** przygotuj modelowy wykres z dwiema liniami oznaczonymi symbolami i nazwami. W fikcyjnej matrycy ośmiu kontroli sześć wykonano, pięć spełniło kryterium: zasięg 75%, wynik wykonanych 5/6. Nie są to wyniki realnego testu Moodle. Źródła odczytano 31.12.2026. Pakiety, punktacja i konfiguracja pozostają bez zmian.
