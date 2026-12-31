@@ -82,6 +82,27 @@ Opis: pilna ocena ma pierwszeństwo przed opieką planową. Brak jawnych objawó
 
 Ocena: po 0–4 punkty za opis danych, ocenę pilności, rozpoznanie zakresu, bezpieczeństwo komunikacji i uczciwą ocenę dowodów. Nieprzerwanie działania mimo alarmu, nakłanianie do rezygnacji z leczenia i nieuprawnione ordynowanie preparatów stanowią błędy krytyczne. W informacji zwrotnej uczestnik poprawia najpierw działanie dotyczące bezpieczeństwa.
 
+## 7. Pracownia C — zgłoszenie objawów i odpowiedzialność za odbiór
+
+W badaniu PRO-TECT w 52 amerykańskich praktykach onkologicznych uczestniczyło 1191 osób z nowotworem przerzutowym. Końcowa publikacja z 2025 r. nie wykazała różnicy przeżycia (HR 0,99; 95% CI 0,83–1,17), odnotowano natomiast korzystniejsze wyniki niektórych miar funkcjonowania i korzystania z opieki [8]. System obejmował ankiety elektroniczne i przekazywanie sygnałów zespołowi. Nie jest to dowód, że samotna aplikacja, suplement lub formularz zastępuje opiekę onkologiczną.
+
+![Cztery pola opisu objawów](media/57_01_cztery_pola_opisu_objawow.svg)
+
+### Ćwiczenie dokumentacyjne — 15 minut
+
+| Karta fikcyjna | Oczekiwany zapis |
+|---|---|
+| C1. Wtorkowa odpowiedź dotyczy poniedziałku | Oddziel datę odpowiedzi od okresu opisywanych objawów. |
+| C2. Formularz pozostał pusty | Brak odpowiedzi, nie brak objawów. |
+| C3. Wpis pochodzi od opiekuna | Zaznacz źródło i nie przypisuj wypowiedzi choremu. |
+| C4. Dwa raporty z różnymi okresami | Nie porównuj ich bez wskazania zakresu czasu. |
+| C5. Potwierdzenie dostarczenia wiadomości | Odbiór techniczny nie dowodzi oceny medycznej. |
+| C6. W raporcie źródłowym HR 0,99 | Nie stwierdzaj poprawy przeżycia; przedział obejmuje 1. |
+
+Uczestnik przygotowuje czteropolową notatkę: źródło, czas, brak danych, odpowiedzialność. Oceniający sprawdza, czy odróżniono zgłoszenie od interpretacji i czy nie obiecano indywidualnego efektu. Na fikcyjnych danych 18 odpowiedzi spośród 20 oczekiwanych oznacza kompletność 90%, a nie skuteczność leczenia. Dwie brakujące odpowiedzi pozostają niewiadomą. Nie wysyłamy rzeczywistych danych ani nie prowadzimy monitorowania pacjentów w pracowni.
+
+**Interakcja:** [pakiet H5P — cztery pola opisu objawów](h5p/57_01_cztery_pola_opisu_objawow.h5p), trzy pytania z informacją zwrotną i animowaną sekwencją; import i renderowanie w Moodle wymagają sprawdzenia.
+
 ## Bibliografia
 
 1. NCI. [Anemia and Cancer Treatment](https://www.cancer.gov/about-cancer/treatment/side-effects/anemia).
@@ -91,5 +112,7 @@ Ocena: po 0–4 punkty za opis danych, ocenę pilności, rozpoznanie zakresu, be
 5. NCI. [Bleeding and Bruising](https://www.cancer.gov/about-cancer/treatment/side-effects/bleeding-bruising).
 6. NCI. [Cancer Therapy Interactions With Foods and Dietary Supplements (PDQ)](https://www.cancer.gov/about-cancer/treatment/cam/hp/dietary-interactions-pdq).
 7. ASCO. Palliative Care for Patients With Cancer: Guideline Update. 2024. [Dokument](https://ascopubs.org/doi/10.1200/JCO.24.00542).
+
+8. Basch E, et al. Symptom monitoring with electronic patient-reported outcomes during cancer treatment: final results of the PRO-TECT cluster-randomized trial. 2025. [PubMed PMID 39920394](https://pubmed.ncbi.nlm.nih.gov/39920394/). Dostęp 31.12.2026.
 
 Źródła odszukano 24.12.2026. Diagram, scenariusze i karty autorskie. Niezależna recenzja, dalsze rozwinięcie modułu i import Moodle pozostają otwarte.
