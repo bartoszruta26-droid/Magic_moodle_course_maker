@@ -103,6 +103,23 @@ W przeglądzie systematycznym dotyczącym metody teach-back w edukacji osób z p
 
 **Warsztat:** przygotuj trzy fikcyjne zdania: cel dokumentu, pytanie o zrozumienie i kontakt właściwego zespołu. Nie podawaj zaleceń dotyczących płynów, leków ani diety. H5P pozostaje powiązany.
 
+## 9. Pracownia G — czytelność i użyteczność internetowej edukacji nerkowej
+
+W japońskim badaniu materiałów internetowych dla osób z przewlekłą chorobą nerek [9] po wstępnym wyszukaniu 538 stron oceniono 186 materiałów. Średnia ocena zrozumiałości według japońskiej wersji PEMAT wyniosła 61,5%, a użyteczności w podejmowaniu działań 38,7%. Są to wyniki oceny materiałów, nie odsetki pacjentów przestrzegających zaleceń. Różnica między średnimi to 22,8 punktu procentowego. Nie dowodzi ona skuteczności konkretnej diety ani nie upoważnia do tłumaczenia norm językowych z Japonii na polski bez sprawdzenia.
+
+**Stanowisko dydaktyczne:** student otrzymuje fikcyjną ulotkę organizacyjną dotyczącą uzgodnionej konsultacji. Ocenia odrębnie, czy czytelnik rozumie jej cel, potrafi znaleźć kontakt, odróżnia termin planowany od potwierdzonego i wie, gdzie szukać wyjaśnień. Wprowadza wyłącznie poprawki redakcyjne, bez tworzenia nowych zaleceń klinicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| NE13 | 538 stron nazwano końcową próbą. | Odróżnij wyszukiwanie od analizy 186 materiałów. |
+| NE14 | 38,7% utożsamiono z odsetkiem chorych wykonujących zalecenia. | To wynik skali oceny zasobów. |
+| NE15 | Użytkownik rozumie tytuł, lecz nie znajduje kontaktu. | Popraw nawigację niezależnie od prostoty języka. |
+| NE16 | Tekst ma ilustrację bez opisu. | Dodaj równoważny opis tekstowy. |
+| NE17 | Tłumaczenie dosłowne zawiera niezrozumiałe skróty. | Uzgodnij terminologię z autorem i odbiorcą. |
+| NE18 | Pilna sytuacja jest sprowadzana do lektury strony. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+**Ocena:** w dwóch wersjach ulotki sprawdź cztery pola organizacyjne; zapisz brak informacji zamiast przypisywać odbiorcy niekompetencję. Porównaj wyniki dla tej samej fikcyjnej karty, nie uogólniaj ich na populację.
+
 ## Bibliografia
 
 1. KDIGO. Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. 2024. https://kdigo.org/guidelines/ckd-evaluation-and-management/
@@ -115,5 +132,7 @@ W przeglądzie systematycznym dotyczącym metody teach-back w edukacji osób z p
 7. KDIGO. [Executive summary CKD 2024, punkty 4.3.1 i 5.3.1–5.3.2](https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf#page=15), EN, odczyt 30.12.2026. Parafraza autorska; scenariusze i grafiki syntetyczne.
 
 8. [Effectiveness of teach-back for chronic kidney disease patient education: A systematic review](https://pubmed.ncbi.nlm.nih.gov/37010245/). EN, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja kliniczna otwarta.
+
+9. [Evaluating the understandability and actionability of online CKD educational materials](https://pubmed.ncbi.nlm.nih.gov/37715844/). Badanie japońskie, abstrakt EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne, bez reprodukcji materiałów źródłowych.
 
 Status: rozwijane praktyczne opracowanie podrozdziału 56.1, do recenzji klinicznej i próbnego importu Moodle.
