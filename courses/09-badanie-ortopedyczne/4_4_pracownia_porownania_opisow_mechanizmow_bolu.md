@@ -136,9 +136,24 @@ W badaniu systemu klasyfikacji mechanizmów bólu w praktyce fizjoterapeutycznej
 
 **Warsztat:** dwa fikcyjne zespoły opisujące materiał o nieklinicznych kategoriach A, B i C uzgodniły 18 spośród 24 etykiet. Zgodność bezwzględna wynosi 75%. Gdyby część odpowiedzi została uzgodniona przypadkowo, do oszacowania zgodności ponad przypadek potrzeba pełnej tabeli przypisań. Bez niezależnego punktu odniesienia nie możemy ocenić trafności etykiet. Zachowaj odrębne wyniki obu zespołów; nie przeprowadzaj badania uczestników ani nie ustalaj rozpoznania.
 
+## 3.7. Stacja I. Winiety kliniczne i granice przenoszenia wyniku
+
+Bilika i wsp. [10] przeprowadzili badanie wstępne wykorzystujące 32 winiety dotyczące przewlekłych dolegliwości mięśniowo-szkieletowych. Dwie osoby z doświadczeniem klinicznym oceniały scenariusze niezależnie; analizowano również ponowną ocenę po upływie miesiąca. Punktem odniesienia były przygotowane winiety. Autorzy wskazali konieczność dalszej weryfikacji zastosowania w rzeczywistych warunkach klinicznych oraz wśród szerszego grona oceniających. Wynik odnoszący się do ujednoliconych opisów nie jest automatycznie wynikiem badania u pacjenta i nie ustala etiologii u konkretnej osoby. Dydaktyczna korzyść winiet polega na możliwości porównania rozumowania bez wykonywania prób na ludziach.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| MB43 | 32 winiety nazwano 32 nowo zbadanymi osobami. | Rozdziel opis i udział kliniczny. |
+| MB44 | Powtórzenie przez tę samą osobę uznano za ocenę niezależnego eksperta. | Rozróżnij rodzaje powtarzalności. |
+| MB45 | Wynik wstępny nazwano pełną walidacją w każdej placówce. | Wskaż ograniczenia przenoszenia wyników. |
+| MB46 | Wysoki wynik w jednej analizie zastępuje ocenę pozostałych miar. | Zachowaj każdą miarę i jej kontekst. |
+| MB47 | Opis winiety potraktowano jako niezależne potwierdzenie biologiczne. | Ustal istotę punktu odniesienia. |
+| MB48 | Osobiste dolegliwości kursanta wykorzystano jako materiał testowy. | Zastąp je fikcyjną kartą. |
+
+**Warsztat:** przygotuj cztery fikcyjne opisy neutralnych sytuacji. Każdy z dwóch oceniających wskazuje, czy opis zawiera źródło i czas. Następnie odróżnij zgodność między oceniającymi od powtórzenia tej samej oceny. Nie wykorzystuj skali klinicznej, nie wywołuj bólu i nie podejmuj decyzji terapeutycznych.
+
 ## 4. Ćwiczenie interaktywne H5P
 
-[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D, E, F, G i H. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
+[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D, E, F, G, H i I. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
 
 ## Źródła
 
@@ -157,5 +172,7 @@ W badaniu systemu klasyfikacji mechanizmów bólu w praktyce fizjoterapeutycznej
 8. Shraim MA, Sluka KA, Sterling M i wsp. Features and methods to discriminate between mechanism-based categories of pain experienced in the musculoskeletal system: a Delphi expert consensus study. Pain. 2022;163(9):1812–1828. [PMID 35319501](https://pubmed.ncbi.nlm.nih.gov/35319501/), DOI 10.1097/j.pain.0000000000002577. Odczyt 31.12.2026; parafraza bez reprodukcji listy cech.
 
 9. Validation of a pain mechanism classification system (PMCS) in physical therapy practice. [PMID 27582618](https://pubmed.ncbi.nlm.nih.gov/27582618/). Odczyt abstraktu 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi walidacji tych scenariuszy.
+
+10. Bilika P, Nijs J, Billis E i wsp. Applying Nociplastic Pain Criteria in Chronic Musculoskeletal Conditions: A Vignette Study. J Clin Med. 2025;14(4):1179. [PMID 40004711](https://pubmed.ncbi.nlm.nih.gov/40004711/), DOI 10.3390/jcm14041179. Odczyt 31.12.2026; parafraza bez reprodukcji winiet lub kryteriów.
 
 Wymagana niezależna recenzja kliniczna i pedagogiczna. Grafika i przypadki autorskie; nie wykorzystują danych pacjentów.
