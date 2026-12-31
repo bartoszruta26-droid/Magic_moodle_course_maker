@@ -104,9 +104,24 @@ Artykuł 3 ustawy o ochronie przeciwpożarowej [6] obejmuje obowiązek zabezpiec
 
 **Ćwiczenie:** na fikcyjnej tablicy zgłoszeń odnotuj datę, źródło, odpowiedzialnego odbiorcę, ustalony status i niewiadomą. Na 20 kartach 15 ma potwierdzenie przekazania, 12 potwierdzenie rozwiązania, w tym 10 oba pola. Oba pola: 10/20 = 50%; samo przekazanie: 5/20 = 25%. Nie ustalaj na tej podstawie poziomu bezpieczeństwa obiektu. Nie przeprowadzaj rzeczywistych kontroli lub testów alarmów; ocenie podlega komunikacja, kompletność zapisu oraz właściwe rozróżnienie kompetencji.
 
+## 4.4. Pracownia F — dostępność i przewidywalna organizacja ewakuacji
+
+W materiałach prewencyjnych KG PSP [7] zwrócono uwagę na konieczność dostosowania warunków ewakuacji do liczby i sprawności osób przebywających w budynku oraz właściwości obiektu. FAQ wskazuje również szczególne zasady uzgadniania praktycznych sprawdzeń w obiektach przeznaczonych głównie dla osób o ograniczonej mobilności. Nie wynika z tego, że każdy gabinet ma identyczną klasyfikację lub obowiązki. Weryfikacja rzeczywistej sytuacji należy do właściwych osób. W dydaktyce rozpoznajemy potrzebę dostosowania komunikatów i wyjaśnienia zakresu planu, nie ustalamy tras ani nie przeprowadzamy rzeczywistych ćwiczeń.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SP31 | Założono, że każdy użytkownik samodzielnie odczyta komunikat głosowy. | Zgłoś potrzebę równoważnego sposobu przekazu. |
+| SP32 | Plan dotyczy innego budynku. | Nie przenoś go bez właściwej oceny. |
+| SP33 | Wykonanie ćwiczenia zadeklarowano bez dokumentacji. | Rozdziel plan i potwierdzony wynik. |
+| SP34 | Potrzebę pomocy ruchowej uznano za przeszkodę w udziale klienta. | Uwzględnij godność i organizację bezpiecznego wsparcia. |
+| SP35 | Kursant ma samodzielnie uzgodnić specjalistyczną procedurę. | Zachowaj granice roli. |
+| SP36 | W realnym zagrożeniu oczekuje się na wyjaśnienie dokumentacji. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj tabelę fikcyjnych komunikatów dostępnych w różnych formach. Wskaż adresata, źródło, datę, ograniczenie oraz właściwą rolę do wyjaśnienia. Nie wykonuj transferów, prób alarmowych, blokowania przejść ani rzeczywistych zgłoszeń. Oceniana jest poprawność dokumentacji i rozpoznawanie barier, nie gotowość obiektu do ewakuacji.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeństwa i dostępności. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę przeznaczyć na praktykę. Zaliczenie ćwiczeń nie nadaje kwalifikacji państwowej ani nie zastępuje szkolenia przeciwpożarowego.
 
@@ -121,6 +136,8 @@ Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeńst
 5. Ustawa o ochronie przeciwpożarowej, art. 4 ust. 1, 1a i 2. [Tekst ujednolicony, Dz.U. 2025 poz. 188, stan pliku 07.07.2026](https://eli.gov.pl/api/acts/DU/2025/188/text/U/D20250188Lj.pdf#page=3), odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualne zmiany.
 
 6. Ustawa o ochronie przeciwpożarowej, art. 3. [Dz.U. 2025 poz. 188, tekst jednolity](https://eli.gov.pl/api/acts/DU/2025/188/text/T/D20250188L.pdf#page=3), odczyt 31.12.2026. Przed zastosowaniem sprawdzić późniejsze zmiany w ELI.
+
+7. KG PSP. [FAQ — prewencja przeciwpożarowa](https://www.gov.pl/web/kgpsp/prewencja-faq), odczyt 31.12.2026. Przy rzeczywistym zastosowaniu sprawdzić aktualne przepisy i dokumentację obiektu.
 
 PL, odczyt 31.12.2026. Parafrazy, karty, diagram i scenariusze autorskie; przed rzeczywistym zastosowaniem sprawdzić aktualne przepisy i instrukcje. Usunięto nieadekwatny ogólny szablon technik masażu. Recenzja BHP i prawna otwarte.
 
