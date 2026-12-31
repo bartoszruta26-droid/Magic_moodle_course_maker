@@ -1,0 +1,56 @@
+# 3.2. Pracownia porównania opisów parametrów życiowych
+
+> Materiał dodatkowy do [rozdziału 3.2](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/9df83696d705abc45dd79ecb74039d5a1215207c/courses/10-badanie-alergologiczne/3_2_parametry_zyciowe.md). Wersja robocza, wyłącznie analiza fikcyjnych zapisów. Nie zastępuje procedur ratunkowych ani oceny klinicznej; nie obejmuje prób na uczestnikach.
+
+## Cel praktyczny
+
+W często spotykanej sytuacji dwa zapisy dotyczą jednego wskaźnika, ale powstały w różnych warunkach. Zadaniem kursanta jest odtworzenie warunków powstania danych, a nie mechaniczne uznanie jednego wyniku za lepszy. W przypadku saturacji wyświetlana liczba jest oszacowaniem, a nie bezpośrednim pomiarem laboratoryjnym. FDA zwraca uwagę na ograniczenia pulsoksymetrów, między innymi związane z cechami skóry, ukrwieniem i temperaturą, oraz przestrzega przed poleganiem wyłącznie na wskazaniu urządzenia [1]. Odczyt i relacja o samopoczuciu to różne źródła wiadomości. W ćwiczeniu nie wolno ignorować jednego na rzecz drugiego.
+
+![Cztery pola opisu danych](media/03_02_cztery_pola_parametrow_zyciowych.svg)
+
+## Porządek zapisu
+
+| Pole | Pytanie do dokumentacji | Przykład fikcyjny |
+|---|---|---|
+| Wynik | Co zapisano oraz w jakiej jednostce? | SpO₂ 97% |
+| Czas | Kiedy dane powstały, a kiedy je przepisano? | Czas odczytu nieznany; wpis 10:20 |
+| Kontekst | Jakie wiadomości o urządzeniu i sytuacji są dostępne? | Model niepodany, sygnał nieopisany |
+| Granica | Czego z zapisu nie można ustalić? | Nie wiadomo, czy liczba jest porównywalna z poprzednią |
+
+Brak danych nie jest ani zerem, ani potwierdzeniem prawidłowości. Gdy źródło opisuje tylko wyświetlacz, nie należy zamieniać tego w potwierdzony stan zdrowia. W ćwiczeniu zawierającym niepokojące objawy priorytetem jest przekazanie ich uprawnionemu personelowi bez czekania na uzupełnienie karty. Nie podejmujemy samodzielnych decyzji terapeutycznych.
+
+```mermaid
+flowchart TD
+ A[Odczytaj fikcyjny zapis] --> B[Oddziel źródła informacji]
+ B --> C[Oznacz jednostkę i czas]
+ C --> D[Wypisz kontekst i brakujące dane]
+ D --> E[Wyjaśnij granice porównania]
+ E --> F[Przekaż pełny zapis do dyskusji]
+```
+
+## Stanowisko A. Dwa zegary
+
+Prowadzący przekazuje papierowe karty: A — „10:00, SpO₂ 96%, wydruk”; B — „10:15, SpO₂ 96%, przepisane z rozmowy telefonicznej”. W drugim przypadku nie podano godziny odczytu. Kursant narysuje dwie osie: czas zdarzenia i czas wpisu. Umieści pierwszy pomiar na osi zdarzeń, a drugi wpis na osi dokumentacji. Nie umieści drugiego pomiaru na osi zdarzeń bez dodatkowej informacji.
+
+**Rozwiązanie:** równość wartości nie oznacza potwierdzonej stabilności przez piętnaście minut. O czasie drugiego odczytu nic nie wiemy. Oceniamy wyłącznie logiczną poprawność opisu, nie stan osoby.
+
+## Stanowisko B. Sygnał i obserwacja
+
+Na dwóch sztucznych kartach odczyt jest identyczny. Na jednej opisano warunki i wydruk wskaźnika jakości; na drugiej tego nie zrobiono. Uczestnik przygotuje krótką notę: „Wartości numeryczne są takie same, lecz kompletność danych różna. Porównywalność nie została potwierdzona”. Nie należy określać pierwszej karty jako bezbłędnej tylko dlatego, że zawiera więcej pól.
+
+## Sześć kart do pracy zespołowej
+
+1. **Brak jednostki.** Wpis „96” bez nazwy pola. Odpowiedź: nie przypisywać samodzielnie saturacji ani tętna; zaznaczyć nieoznaczony parametr.
+2. **Dwa różne źródła.** Dokumentacja zawiera wartość z urządzenia i oddzielną relację o duszności. Odpowiedź: zachować obie informacje, nie zamieniać relacji w liczbę ani nie usuwać jej z powodu wskazania urządzenia.
+3. **Nieznany model.** Dwa wyniki pochodzą z urządzeń o nieopisanym przeznaczeniu. Odpowiedź: nie deklarować równoważności sprzętu.
+4. **Nieznana jakość.** Pole jakości sygnału jest puste. Odpowiedź: oznaczyć brak; pusty formularz nie stanowi dowodu dobrej jakości.
+5. **Różny kontekst.** W jednej karcie odnotowano dodatkowy kontekst, w drugiej nie. Odpowiedź: nie ujednolicać wpisów na siłę; porównywać tylko ustalone informacje.
+6. **Korekta transkrypcji.** Pierwotny zapis „96%” zmieniono na „98%” po odczytaniu wydruku. Odpowiedź: zachować przejrzysty ślad korekty, źródło i czas zmiany.
+
+## Interaktywna powtórka
+
+[Pobierz pakiet H5P](h5p/03_02_cztery_pola_opisu_parametrow_zyciowych.h5p): trzy pytania decyzyjne z informacją zwrotną oraz animacja porządku czterech pól. Alternatywą tekstową jest tabela powyżej. Weryfikacja importu w Moodle pozostaje do wykonania.
+
+## Źródła
+
+1. US Food and Drug Administration. Pulse Oximeters [Internet]. [cyt. 2026-12-31]. Dostęp: https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters. Odsyłacz do informacji FDA, bez kopiowania ilustracji. Wspomniane tam zalecenia ze stycznia 2025 r. są opisane jako projekt, nie jako ostateczna norma.
