@@ -960,3 +960,19 @@ Każdy wniosek powinien spełniać cztery warunki:
 - uwzględniać ograniczenia metody i przyjęte kryteria;
 - odpowiadać na pytanie kliniczne, bez przypisywania badaniu większej mocy diagnostycznej niż rzeczywiście posiada;
 - prowadzić do adekwatnego, proporcjonalnego i udokumentowanego dalszego postępowania.
+
+## 25. Pracownia danych — wskaźnik przepływu a wynik pracy badawczej
+
+Metaanaliza [A meta-analysis: elucidating diagnostic thresholds of peak systolic flow velocities in thyroid arteries for the discrimination of Graves' disease and destructive thyrotoxicosis](https://pubmed.ncbi.nlm.nih.gov/38911037/) (2024, PMID 38911037, abstrakt odczytano 31.12.2026) objęła 18 badań, 1276 osób z chorobą Gravesa-Basedowa, 564 z destrukcyjną tyreotoksykozą oraz 544 osoby kontrolne. Autorzy podali pole pod zbiorczą krzywą ROC równe 0,91, a oszacowaną czułość 0,842 (95% CI 0,772–0,866). Wyniki odnoszą się do określonych porównań badawczych, nie gwarantują rozpoznania przy pojedynczej wartości przepływu. AUC opisuje zdolność rozróżniania w analizowanym zakresie, nie indywidualne prawdopodobieństwo diagnozy ani skuteczność leczenia.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| D7 | AUC 0,91 nazwano 91% pewnością indywidualnego rozpoznania. | Rozdziel miarę grupową i ocenę osoby. |
+| D8 | Czułość nazwano swoistością. | Zachowaj definicje i odpowiednie mianowniki. |
+| D9 | Liczebność grup kontrolnych dodano do liczby chorych. | Zachowaj odrębne grupy. |
+| D10 | Wynik obrazu zastąpił wszystkie dane biochemiczne. | Rozdziel źródła i zakresy informacji. |
+| D11 | Nieczytelny zapis prędkości nazwano wynikiem normalnym. | Zapisz nieocenialność. |
+| D12 | Nagłe rzeczywiste zagrożenie ma czekać na obliczenie wskaźnika. | Nie opóźniaj właściwej pomocy; 112/999. |
+
+**Ćwiczenie:** dla syntetycznych 100 rekordów z przyjętym stanem odniesienia i 100 bez niego, modelowa wykrywalność 84% w pierwszej grupie daje 84 wyniki dodatnie i 16 niewykrytych. Bez danych o drugiej grupie nie można policzyć swoistości ani dodatniej wartości predykcyjnej. To rachunek poglądowy, nie odtworzenie metaanalizy, nie próg badania. Nie wykonujemy USG ani nie ustalamy rozpoznania lub leczenia. Recenzja kliniczna otwarta.
+
