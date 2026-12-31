@@ -1,0 +1,140 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>12.1 / 1</text>
+    </name>
+    <questiontext>
+      <text>Co najlepiej opisuje dynamikę pokrzywki?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Kolejne bąble mogą pojawiać się przez wiele dni.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Czas obecności jednego bąbla</text>
+    </answer>
+    <answer fraction="0">
+      <text>Czas całej choroby</text>
+    </answer>
+    <answer fraction="0">
+      <text>Liczba zmian rano</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.1 / 2</text>
+    </name>
+    <questiontext>
+      <text>Pojawia się chrypka i duszność po ekspozycji na alergen. Co robisz najpierw?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Anafilaksja może przebiegać bez wysypki.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Przerywam badanie i uruchamiam pomoc ratunkową</text>
+    </answer>
+    <answer fraction="0">
+      <text>Mierzę średnicę bąbla</text>
+    </answer>
+    <answer fraction="0">
+      <text>Czekam na wysiew zmian</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.1 / 3</text>
+    </name>
+    <questiontext>
+      <text>Co przemawia za grzybicą skóry gładkiej?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Przy podejrzeniu grzybicy materiał pobiera się z aktywnego brzegu.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Powiększający się łuszczący brzeg i jaśniejszy środek</text>
+    </answer>
+    <answer fraction="0">
+      <text>Bąbel znikający w godzinę</text>
+    </answer>
+    <answer fraction="0">
+      <text>Sama suchość skóry</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.1 / 4</text>
+    </name>
+    <questiontext>
+      <text>O co zapytasz przy wyprysku dłoni?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Porównaj ekspozycję w pracy i podczas urlopu.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>O detergenty, rękawice i czas pracy na mokro</text>
+    </answer>
+    <answer fraction="0">
+      <text>Wyłącznie o dietę</text>
+    </answer>
+    <answer fraction="0">
+      <text>Wyłącznie o alergie rodziców</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.1 / 5</text>
+    </name>
+    <questiontext>
+      <text>Bolesna zmiana utrzymuje się 36 godzin i zostawia siny ślad. Co dalej?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Ból, trwałość i plamica są nietypowe dla zwykłego bąbla.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Ocena lekarska pod kątem zapalenia naczyń</text>
+    </answer>
+    <answer fraction="0">
+      <text>Rozpoznanie typowej pokrzywki bez dalszej oceny</text>
+    </answer>
+    <answer fraction="0">
+      <text>Rozpoznanie grzybicy na podstawie czasu</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.1 / 6</text>
+    </name>
+    <questiontext>
+      <text>Co wspiera podejrzenie łuszczycy blaszkowatej?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Oceń także kolana, skórę głowy i objawy stawowe.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Symetryczne blaszki na łokciach i naparstkowanie paznokci</text>
+    </answer>
+    <answer fraction="0">
+      <text>Przemijające bąble</text>
+    </answer>
+    <answer fraction="0">
+      <text>Wyłącznie świąd po myciu</text>
+    </answer>
+  </question>
+</quiz>

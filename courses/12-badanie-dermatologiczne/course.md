@@ -294,7 +294,7 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 12.1.2. Blaszki łuszczące się
 - 12.1.3. Pokrzywka
 
-[Teoria](modul-12/12-01/rozdzial.md)
+[Teoria](modul-12/12-01/rozdzial.md) · [Praktyka](modul-12/12-01/praktyka.md) · [Media](modul-12/12-01/media.md) · [Quiz XML](modul-12/12-01/quiz.xml) · [Schemat SVG](modul-12/12-01/schemat.svg) · [Animacja H5P](modul-12/12-01/animacja.h5p) · [Infografika H5P](modul-12/12-01/infografika.h5p)
 
 ### 12.2. Podejrzenie zakażenia
 
