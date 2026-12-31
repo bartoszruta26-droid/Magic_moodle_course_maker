@@ -150,6 +150,21 @@ Oficjalne informacje systemu numeru alarmowego 112 [10] podkreślają znaczenie 
 
 **Warsztat:** przygotuj dostępny tekstowo model karty zgłoszenia: miejsce, ogólny charakter zdarzenia, dostępne informacje o stanie osoby, status wezwania pomocy. Partner sprawdza czytelność, brak niepotwierdzonych danych i zachowanie pierwszeństwa pomocy. Nie omawiamy substancji, ilości, mechanizmów zatruć ani metod leczenia. H5P pozostaje powiązany.
 
+## Pracownia dostępności pomocy alarmowej
+
+Oficjalny serwis numeru alarmowego 112 [11] informuje o aplikacji Alarm112, przeznaczonej m.in. dla osób głuchych i niedosłyszących, które nie mogą wykonać połączenia głosowego. Przekazywanie zgłoszeń za pomocą aplikacji wymaga wcześniejszego pobrania i rejestracji. W edukacji profilaktycznej warto uwzględnić różne możliwości komunikacji, zanim pojawi się zagrożenie. Nie zakładamy, że każdy ma odpowiedni telefon, łączność lub zarejestrowaną aplikację. W razie rzeczywistego podejrzenia zatrucia nie należy opóźniać wezwania pomocy w celu instalacji aplikacji; trzeba korzystać z dostępnego sposobu wezwania służb lub pomocy bezpiecznie obecnej osoby. Nie wchodzimy w miejsce zagrożenia i wykonujemy polecenia służb.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TZ25 | Plakat przewiduje wyłącznie rozmowę głosową. | Uwzględnij dostępne oficjalne sposoby komunikacji. |
+| TZ26 | Aplikacja niezarejestrowana została uznana za gotową. | Rozdziel dostępność aplikacji i przygotowanie. |
+| TZ27 | Brak urządzenia nazwano brakiem odpowiedzialności. | Rozpoznaj barierę bez obwiniania. |
+| TZ28 | Kartę edukacyjną uznano za skuteczne wezwanie pomocy. | Nie utożsamiaj przygotowania z działaniem. |
+| TZ29 | Uczestnik proponuje próbne rzeczywiste zgłoszenie. | Nie uruchamiaj służb dla symulacji. |
+| TZ30 | W realnym zagrożeniu oczekuje się na pobranie aplikacji. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** opracuj w fikcyjnej karcie dostępności dwa warianty wezwania pomocy, wskaż ich warunki i ograniczenia. Nie wykonuj połączenia ani nie aktywuj aplikacji. Bez materiałów niebezpiecznych i eksperymentów. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. World Health Organization. Guidelines for establishing a poison centre [Internet]. 2020 [cyt. 24.12.2026]. https://www.who.int/publications/i/item/9789240009523
@@ -166,5 +181,7 @@ Oficjalne informacje systemu numeru alarmowego 112 [10] podkreślają znaczenie 
 9. Ministerstwo Zdrowia. [Przechowywanie i utylizacja leków](https://www.gov.pl/web/zdrowie/przechowywanie-i-utylizacja-lekow). PL, odczyt 30.12.2026. Parafrazy autorskie; scenariusz profilaktyczny.
 
 10. Numer alarmowy 112. [Jak zgłaszać?](https://www.gov.pl/web/numer-alarmowy-112/jak-zglaszac). PL, odczyt 31.12.2026. Parafraza autorska; scenariusz profilaktyczno-edukacyjny.
+
+11. Numer alarmowy 112. [Aplikacja mobilna Alarm112](https://www.gov.pl/web/numer-alarmowy-112/aplikacja-moblina-alarm112), PL, odczyt 31.12.2026. Parafraza autorska; scenariusz profilaktyczno-edukacyjny.
 
 **Status:** opracowanie szkoleniowe do niezależnej recenzji toksykologicznej i testu importu Moodle.
