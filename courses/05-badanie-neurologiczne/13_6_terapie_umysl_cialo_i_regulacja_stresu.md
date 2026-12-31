@@ -1434,3 +1434,19 @@ Uczestnik otrzymuje fikcyjne wiersze z odrębnymi polami: zgłoszenie trudności
 Po dwa punkty za kartę i cztery za wskazanie ograniczeń mianownika i interpretacji. [H5P — cztery pola tolerancji](h5p/13_06_cztery_pola_oceny_tolerancji.h5p): klikalna plansza, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia, trzy zadania i indywidualne objaśnienia. Alternatywa: tabela. Pakiet content-only, render i import Moodle otwarte.
 
 Źródła dodatkowe, EN, odczyt 28.12.2026: Farias M i wsp. [pełny abstrakt](https://pubmed.ncbi.nlm.nih.gov/32820538/), 2020; [publikacja](https://doi.org/10.1111/acps.13225), CC BY-NC-ND, tylko odsyłacz; NCCIH [Meditation and Mindfulness: Effectiveness and Safety](https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety/). Bez reprodukcji dokumentów.
+
+## 28. Pracownia danych — różne definicje zdarzeń i źródła zgłoszeń
+
+Badanie [Defining and measuring meditation-related adverse effects in mindfulness-based programs](https://pubmed.ncbi.nlm.nih.gov/35174010/) (PMID 35174010, abstrakt odczytano 31.12.2026) dotyczyło 96 uczestników trzech wariantów programu. Autorzy zastosowali ustrukturyzowany wywiad prowadzony przez niezależnego oceniającego. Wśród uczestników 83% zgłosiło co najmniej jeden efekt związany z praktyką, natomiast 58% zgłosiło efekty o negatywnym zabarwieniu, a 37% efekty o negatywnym wpływie na funkcjonowanie. Są to odrębne definicje w ramach tej próby; nie sumuje się odsetków jako rozłącznych kategorii ani nie uznaje ich za uniwersalne prawdopodobieństwo szkody u osób z chorobą neurologiczną. Nie odtwarzamy wywiadu ani nie wykonujemy praktyk.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| UC7 | Wszystkie zgłoszone efekty nazwano ciężkimi szkodami. | Zachowaj rzeczywistą definicję. |
+| UC8 | Wartości 58% i 37% zsumowano jako niezależne osoby. | Uwzględnij możliwe nakładanie. |
+| UC9 | Obserwacja badawcza została uznana za dowód przyczyny każdego zdarzenia. | Oddziel zgłoszenie od ustalenia przyczynowości. |
+| UC10 | Brak odpowiedzi w wywiadzie opisano jako brak trudności. | Zachowaj niewiadomą. |
+| UC11 | Osoba zgłasza pogorszenie i prosi o zakończenie. | Respektuj rezygnację i potrzebę właściwej pomocy. |
+| UC12 | Rzeczywiste nagłe zagrożenie ma czekać na ocenę formularza. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** na 20 syntetycznych kartach osiem zawiera zgłoszenie dyskomfortu, sześć opis wpływu na funkcjonowanie, cztery oba pola. Oba: 20%, przynajmniej jedno: 50%. Nie są to dane z badania ani miara przyczynowości. Zapisz datę, źródło, charakter zgłoszenia i status kontaktu, bez zbierania rzeczywistych danych o zdrowiu. Recenzja kliniczna pozostaje otwarta.
+
