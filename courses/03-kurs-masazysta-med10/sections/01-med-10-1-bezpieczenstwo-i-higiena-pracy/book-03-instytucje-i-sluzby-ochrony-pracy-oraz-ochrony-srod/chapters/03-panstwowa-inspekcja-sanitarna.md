@@ -179,9 +179,24 @@ Artykuł 6 ustawy o PIS w tekście jednolitym z 2024 r. [15] odnosi się do dzia
 
 **Symulacja:** opracuj modelową kartę materiału informacyjnego: tytuł, autor instytucjonalny, data, adresaci, cel, status weryfikacji. Druga osoba otrzymuje celowo niekompletną kopię i wskazuje niewiadome. Ułóż dwa krótkie neutralne pytania do odpowiedniej instytucji, których nie wysyłamy w ramach ćwiczenia. W 15 fikcyjnych dokumentach dziewięć zawiera datę, 11 źródło, siedem obydwa. Kompletność obu pól to 7/15 ≈ 46,7%; tylko data: dwa, tylko źródło: cztery, żadne: dwa. Jest to wskaźnik jakości dokumentacji, nie wynik kontroli. Nie używaj realnych danych, nie wystawiaj zaświadczeń ani decyzji. H5P pozostaje powiązany.
 
+## 4.9. Pracownia K — analiza epidemiologiczna i granice wnioskowania
+
+Art. 5 ust. 1 pkt 1–2 ustawy o PIS [16] przypisuje inspekcji ocenę sytuacji epidemiologicznej oraz opracowywanie i nadzorowanie programów przeciwepidemicznych. Punkt 4a odrębnie odnosi się do rozstrzygnięć w sprawie choroby zawodowej. Wewnętrzny rejestr zdarzeń w pracowni nie jest żadnym z tych rozstrzygnięć. Jego przydatność polega na zachowaniu sprawdzalnych informacji, które można przedstawić właściwym osobom w ramach ich uprawnień. Nie przesądza o przyczynach zachorowania ani o zakaźności osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PS61 | Dwie wzmianki o tym samym zdarzeniu policzono jako dwa przypadki. | Odróżnij wpis od zdarzenia. |
+| PS62 | Liczbę powiadomień nazwano liczbą potwierdzonych zachorowań. | Sprawdź definicję i źródło danych. |
+| PS63 | Plan profilaktyczny przedstawiono jako sprawozdanie z realizacji. | Rozdziel zamiar od wykonania. |
+| PS64 | Ocena związku z pracą została zastąpiona domysłem kursanta. | Właściwe rozstrzygnięcie należy do uprawnionych osób i organów. |
+| PS65 | Anonimowy wykres pozwala zidentyfikować pojedynczego klienta. | Nie publikuj danych; zastosuj fikcyjne liczby. |
+| PS66 | Pilne zagrożenie ma poczekać na uzupełnienie statystyki. | Nie opóźniaj właściwej pomocy. |
+
+**Zadanie porównawcze:** w dwóch fikcyjnych tygodniach zapisano odpowiednio 12 i 18 zgłoszeń. Liczba kontaktów wynosiła 60 i 120. Oblicz odsetek zgłoszeń względem kontaktów: 20% oraz 15%. Mimo większej liczby zgłoszeń w drugim tygodniu odsetek jest mniejszy. Nie interpretuj go jako zapadalności: nie wiemy, czy zgłoszenia dotyczą różnych osób, czy definicje są jednakowe ani czy rejestry są kompletne. Podaj dwa pytania o porównywalność danych. Uczestnik sporządza krótką metrykę źródła, okresu, mianownika i ograniczeń; partner sprawdza poprawność obliczeń oraz języka. Nie przeprowadzamy rzeczywistego dochodzenia epidemiologicznego.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS60. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
+[H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS66. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
 
 Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompetencji. Błąd polegający na przypisaniu sobie władzy urzędowej lub opóźnianiu pomocy wymaga ponownego omówienia. Docelowo 2500–3500 słów, minimum połowa poświęcona praktyce dokumentacyjnej. Materiał nie nadaje kwalifikacji państwowej ani nie zastępuje rzeczywistego szkolenia BHP.
 
@@ -210,6 +225,8 @@ Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompeten
 14. Ustawa o PIS, art. 3–4. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany. Parafraza autorska; scenariusz syntetyczny.
 
 15. Ustawa o PIS, art. 6. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany. Parafraza autorska; scenariusz syntetyczny.
+
+16. Ustawa o PIS, art. 5 ust. 1 pkt 1–2, 4a. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany. Przykłady i obliczenia syntetyczne.
 
 PL, odczyt 31.12.2026. Parafrazy, przykłady, grafiki i diagram autorskie. Usunięto nieadekwatny ogólny szablon techniki masażu. Recenzja BHP i prawna otwarte.
 
