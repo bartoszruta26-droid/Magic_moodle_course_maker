@@ -96,7 +96,7 @@ CDC w materiałach programu HoSt [7] rozróżnia średnią różnicę wyników m
 
 **Ćwiczenie:** dla dwóch fikcyjnych różnic w jednostkach symbolicznych −8 i +8 średnia podpisana wynosi 0, średnia różnic bezwzględnych 8. Dla pary −2 i +2 średnia podpisana również wynosi 0, ale średnia różnic bezwzględnych 2. Żadna wartość nie jest progiem klinicznym. Zapisz analit, metodę, datę i ograniczenie raportu.
 
-[H5P — cztery pola opisu automatyzacji](h5p/11_02_cztery_pola_opisu_automatyzacji.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa: AL1–AL12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[H5P — cztery pola opisu automatyzacji](h5p/11_02_cztery_pola_opisu_automatyzacji.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa: AL1–AL18. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## 8. Pracownia E — podejrzenie interferencji a jej potwierdzenie
 
@@ -113,6 +113,21 @@ Przegląd Ghazala i wsp. [8] dotyczący zakłóceń oznaczeń immunochemicznych 
 
 **Ćwiczenie:** w 16 fikcyjnych rekordach 11 ma udokumentowaną metodę, dziewięć status konsultacji, siedem oba. Kompletność obu pól to 43,75%; nie jest to częstość interferencji. Zapisz pytanie wyjaśniające brak, nie koryguj samodzielnie wyników. H5P pozostaje powiązany.
 
+## 9. Pracownia F — porównywalność oznaczeń w różnych populacjach
+
+W badaniu przekrojowym z północnej Danii [9] porównano automatyczne oznaczenia hormonalne na próbkach od 192 dawców krwi oraz 86 kobiet w ciąży bez znanej choroby tarczycy. Autorzy uznali wyniki różnych testów immunochemicznych za niezamienne w badanych grupach. Europejskie Towarzystwo Tarczycowe w wytycznej z 2026 r. [10] podkreśla dodatkowo znaczenie współpracy laboratorium z klinicystą i dokumentowania potwierdzonych interferencji. W ćwiczeniu nie wykonujemy pomiarów, nie porównujemy osoby do progu diagnostycznego i nie rozstrzygamy, która metoda jest właściwa dla konkretnego przypadku. Zmiana systemu pomiarowego wymaga zachowania źródła i metryki metody, nie automatycznego uznania różnicy za zmianę zdrowia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AL13 | Wynik jednej grupy przypisano wszystkim populacjom. | Zachowaj kontekst i zakres. |
+| AL14 | Zgodną jednostkę uznano za pełną zamienność metod. | Sprawdź dowód porównawczy dla danego analitu. |
+| AL15 | Porównanie trzech systemów nazwano trzema niezależnymi grupami osób. | Rozdziel metody i uczestników. |
+| AL16 | Zmienioną metodę ukryto w wersji raportu. | Zachowaj metrykę oraz datę. |
+| AL17 | Podejrzenie interferencji uznano za ostateczne rozpoznanie. | Zapisz status i właściwe źródło potwierdzenia. |
+| AL18 | Realne zagrożenie ma czekać na porównanie wyniku. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w 18 fikcyjnych rekordach 12 zawiera wersję metody, 10 kontekst i osiem oba. Oba: 44,4%, co najmniej jedno: 77,8%. To kompletność dokumentacji, nie trafność laboratoryjna. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. [Laboratory Quality Stepwise Implementation: Quality Management](https://extranet.who.int/lqsi/content/quality-management).
@@ -125,5 +140,8 @@ Przegląd Ghazala i wsp. [8] dotyczący zakłóceń oznaczeń immunochemicznych 
 7. CDC. [HoSt FAQs — mean bias and sample bias](https://www.cdc.gov/clinical-standardization-programs/php/hormones/host-faqs.html). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 8. Ghazal K, Brabant S, Prie D, Piketty ML. Hormone Immunoassay Interference: A 2021 Update. Ann Lab Med. 2022;42(1):3–23. [PMID 34374345](https://pubmed.ncbi.nlm.nih.gov/34374345/), DOI 10.3343/alm.2022.42.1.3. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. Agreement between routinely used immunoassays for thyroid function testing in non-pregnant and pregnant adults. Clin Endocrinol (Oxf). [PMID 38630936](https://pubmed.ncbi.nlm.nih.gov/38630936/), DOI 10.1111/cen.15062.
+10. 2026 ETA guideline on interference in immunoassay measurements used in assessment of thyroid function. [PMID 42466561](https://pubmed.ncbi.nlm.nih.gov/42466561/), DOI 10.1530/ETJ-26-0011. EN, abstrakty odczytano 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
 
 *Przed publikacją wymagana niezależna recenzja laboratoryjna i kliniczna oraz próba importu Moodle.*
