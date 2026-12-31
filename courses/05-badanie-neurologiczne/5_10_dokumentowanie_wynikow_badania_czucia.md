@@ -1076,6 +1076,21 @@ Rozporządzenie dotyczące dokumentacji medycznej (tekst jednolity Dz.U. 2026 po
 
 W 16 modelowych kartach 12 zawiera czas zdarzenia, 10 identyfikator autora, 8 oba pola. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt metadanych, nie ocena prawidłowości badania. Nie tworzymy prawdziwych dokumentów medycznych. [H5P: cztery pola korekty zapisu](h5p/05_10_cztery_pola_korekty_zapisu.h5p) — hotspoty, cztery wybierane obrazy, autorski GIF 3,2 s i trzy pytania z objaśnieniami. Alternatywa: tabela. Pakiet content-only; render i Moodle otwarte.
 
+## 23b. Pracownia dokumentacyjna: pochodzenie treści skopiowanej
+
+W przeglądzie Tsou i wsp. [22] dotyczącym ponownego używania tekstu w elektronicznej dokumentacji uwzględniono 51 publikacji oraz odrębnie analizowano 12 zgłoszonych zdarzeń związanych z bezpieczeństwem. Autorzy opisali zagrożenia wynikające z przenoszenia nieaktualnych danych, narastania sprzeczności oraz umieszczania informacji w niewłaściwej kartotece. Podkreślili potrzebę rozpoznawalności kopiowanych fragmentów i możliwości ustalenia ich pochodzenia. Jednocześnie dowody dotyczące bezpośredniego wpływu na bezpieczeństwo miały ograniczenia. Nie oznacza to, że każda ponownie użyta informacja jest błędna ani że potwierdzenie kopiowania stanowi ocenę poprawności badania czucia.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| CZ7 | W nowym raporcie pozostawiono dawny opis czucia bez daty. | Oznacz źródło historyczne. |
+| CZ8 | Skopiowany opis strony ciała uznano za nową obserwację. | Oddziel wcześniejsze i aktualne dane. |
+| CZ9 | W raporcie pojawiły się dwie różne lokalizacje. | Zachowaj rozbieżność do wyjaśnienia. |
+| CZ10 | Liczbę publikacji nazwano liczbą zdarzeń klinicznych. | Rozdziel jednostki. |
+| CZ11 | Kopię uznano za niezależne potwierdzenie. | Zachowaj pochodzenie informacji. |
+| CZ12 | Formularz ma zostać uzupełniony przed wezwaniem pomocy w nagłym zagrożeniu. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** porównaj dwa fikcyjne raporty dotyczące tego samego identyfikatora dydaktycznego. W 15 fragmentach osiem ma wyraźnie wskazane historyczne źródło; stanowi to 53,3% fragmentów, nie odsetek poprawnych badań. Oznacz kopię, datę, wersję, rozbieżność i element wymagający wyjaśnienia przez odpowiedzialną osobę. Nie korzystamy z rzeczywistych kartotek ani nie zmieniamy zapisów medycznych. H5P pozostaje powiązany.
+
 ## 24. Bibliografia i źródła
 
 Poniższe źródła dobrano z uwzględnieniem standardów międzynarodowych, organizacji medycznych, instytucji państwowych i literatury naukowej. Linki prowadzą do źródeł pierwotnych lub oficjalnych stron organizacji. Przed wykorzystaniem formularza, skali lub przepisu w praktyce należy sprawdzić aktualne wydanie i warunki licencyjne.
@@ -1102,6 +1117,8 @@ Poniższe źródła dobrano z uwzględnieniem standardów międzynarodowych, org
 
 20. Minister Zdrowia. [Dz.U. 2026 poz. 1391, §4, str. 6](https://eli.gov.pl/api/acts/DU/2026/1391/text/O/D20261391.pdf#page=6), PL; odczyt 28.12.2026.
 21. GMC. [Good medical practice, Domain 3, nr 69–71](https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-3-colleagues-culture-and-safety), EN; odsyłacz do standardu brytyjskiego.
+
+22. Tsou AY, Lehmann CU, Michel J i wsp. Safe Practices for Copy and Paste in the EHR. Systematic Review, Recommendations, and Novel Model for Health IT Collaboration. Appl Clin Inform. 2017;8(1):12–34. [PMID 28074211](https://pubmed.ncbi.nlm.nih.gov/28074211/), DOI 10.4338/ACI-2016-09-R-0150. Odczyt 31.12.2026.
 
 ### Materiały edukacyjne uzupełniające
 
