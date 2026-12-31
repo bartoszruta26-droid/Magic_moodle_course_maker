@@ -188,9 +188,24 @@ Tarczoń i wsp. [11] opisali 114 dzieci w wieku od pięciu miesięcy do 17 lat w
 
 **Warsztat:** opracuj fikcyjną kartę przekazania informacji opiekunowi i zespołowi. Rozdziel relację opiekuna, dokument z pierwszego kontaktu, późniejsze ustalenia i brakujące informacje. W modelowym zbiorze 24 kart 18 ma datę kontaktu, 12 ma źródło dokumentu, a 9 zawiera oba pola. Oblicz kompletność obu pól (9/24 = 37,5%) oraz wskaż, że nie jest to miara skuteczności pomocy. Nie wykorzystuj danych rzeczywistych dzieci. H5P pozostaje powiązany.
 
+## 5.8. Stacja L — data wytycznej i historyczny okres obserwacji
+
+Biela-Mazur i wsp. [12] przeanalizowali retrospektywnie dokumentację oddziału alergologii i pulmonologii w Rabce-Zdroju z lat 2020–2023. Z 615 analizowanych zdarzeń 260 spełniło kryteria włączenia. Oceniano działania na etapach opieki, odnosząc je do rekomendacji Polskiego Towarzystwa Pediatrycznego z 2024 r. Ważne jest oddzielenie okresu zbierania danych od późniejszego standardu służącego ocenie. Takie porównanie może wskazywać potrzeby edukacyjne, ale nie jest pomiarem skutków wdrożenia zaleceń po 2024 r. ani indywidualnym rozstrzygnięciem odpowiedzialności zawodowej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SO67 | Rok publikacji 2026 uznano za rok leczenia wszystkich dzieci. | Zachowaj rzeczywisty okres. |
+| SO68 | 260 zdarzeń nazwano liczbą wszystkich dzieci w Polsce. | Rozróżnij jednostki i dobór. |
+| SO69 | Właściwość oceny retrospektywnej nazwano efektem wdrożenia wytycznej. | Odróżnij cele i chronologię. |
+| SO70 | Brak zapisu działania uznano za potwierdzenie jego niewykonania. | Zachowaj status nieudokumentowany. |
+| SO71 | Z różnicy praktyk wyprowadzono indywidualną ocenę winy. | Nie orzekaj bez pełnych danych i kompetencji. |
+| SO72 | W realnym zagrożeniu oczekuje się na weryfikację dokumentów. | Natychmiast wezwać właściwą pomoc. |
+
+**Warsztat:** 260/615 ≈ 42,3% analizowanych zdarzeń spełniało kryteria włączenia; nie jest to oszacowanie częstości anafilaksji. Zapisz datę wytycznej, datę zbierania dokumentów, kryterium grupy i ograniczenie wniosku. Bez odtwarzania interwencji, podawania leków lub testów na osobach. H5P pozostaje powiązany.
+
 ## 6. Samoocena H5P
 
-[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO66. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
+[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO72. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
 
 ## Źródła
 
@@ -214,5 +229,7 @@ Tarczoń i wsp. [11] opisali 114 dzieci w wieku od pięciu miesięcy do 17 lat w
 10. Worm M, Dölle-Bierke S, Faust L, Höfer V. Recent findings from the anaphylaxis registry: Where are we, where do we want to go? Allergol Select. 2025;9:21–27. [PMID 40103666](https://pubmed.ncbi.nlm.nih.gov/40103666/). Odczyt 31.12.2026.
 
 11. Tarczoń I, Jedynak-Wąsowicz U, Lis G i wsp. Intervention in anaphylaxis: the experience of one paediatric centre based on NORA reports. Postepy Dermatol Alergol. 2021;38(2):235–243. [PMID 36751538](https://pubmed.ncbi.nlm.nih.gov/36751538/), DOI 10.5114/ada.2019.89715. Odczyt 31.12.2026.
+
+12. Biela-Mazur J, Danecka-Baran K, Żola M i wsp. Management of paediatric anaphylaxis: evaluation of clinical practice according to the 2024 Polish Paediatric Society guidelines. Postepy Dermatol Alergol. 2026;43(3):253–259. [PMID 42621409](https://pubmed.ncbi.nlm.nih.gov/42621409/). Odczyt 31.12.2026.
 
 Parafrazy, diagram, karty i grafiki autorskie. Main i oryginalny rozdział niezmienione. Recenzja kliniczna i pedagogiczna, import Moodle otwarte.
