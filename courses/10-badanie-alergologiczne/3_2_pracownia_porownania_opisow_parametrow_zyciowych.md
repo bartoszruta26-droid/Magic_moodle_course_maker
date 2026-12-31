@@ -107,6 +107,21 @@ Leeb i współautorzy [5] porównali 11 pulsoksymetrów napalcowych w badaniu 34
 
 **Warsztat:** zestaw trzy fikcyjne metryki artykułów: A – model X, 34 uczestników; B – model X, 34 uczestników, ta sama publikacja; C – model Y, liczba uczestników niepodana. Zlicz unikatowe opisane modele (dwa) i nie sumuj liczebności A oraz B. Nie można wyznaczyć łącznej liczby osób z tych danych. Wprowadzaj identyfikator publikacji i modelu jako oddzielne kolumny. Ocena dotyczy jakości interpretacji literatury, a nie doboru sprzętu ani oszacowania stanu zdrowia.
 
+## Stanowisko G. Wynik oceny technicznej a wersja kryteriów
+
+Badanie porównawcze 34 pulsoksymetrów [6] analizowało, jak ta sama grupa urządzeń wypada przy zastosowaniu różnych ram oceny opartych na istniejących oraz przewidywanych kryteriach regulacyjnych. W przytoczonej analizie 28 modeli spełniało kryterium przyjęte z normy ISO z 2017 r., a 22 wymaganie wskazane w wytycznej FDA z 2013 r. Autorzy rozważali również projektowane wymagania. Wniosek o spełnieniu określonej reguły badawczej nie jest tym samym co potwierdzenie dopuszczenia konkretnego urządzenia do obrotu ani jego bezbłędności w rzeczywistych warunkach klinicznych. Daty dokumentów i status projektowanych zmian trzeba zachować jawnie. Nie testujemy urządzeń, nie wywołujemy zmian saturacji i nie wykorzystujemy wyników jako poprawek indywidualnych.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ31 | Projektowane kryterium nazwano obowiązującą normą. | Sprawdź status i datę dokumentu. |
+| PZ32 | Wynik porównania norm nazwano decyzją dopuszczającą do obrotu. | Rozdziel analizę badawczą i decyzję regulacyjną. |
+| PZ33 | Liczbę modeli uznano za liczbę osób. | Zachowaj jednostkę. |
+| PZ34 | Spełnienie kryterium przypisano każdej wersji produktu. | Wskaż granice analizy. |
+| PZ35 | Wynik techniczny wykorzystano do korekty indywidualnego odczytu. | Nie dokonuj takiej korekty. |
+| PZ36 | Rzeczywiste nagłe objawy mają czekać na sprawdzenie norm. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** 28/34 ≈ 82,4%, 22/34 ≈ 64,7%. Są to proporcje modeli według dwóch określonych kryteriów w badaniu, nie odsetki prawidłowych wskazań pojedynczego urządzenia. Przygotuj tabelę wersji wymagań, jednostek i ograniczeń wniosku. Nie oceniaj zdrowia uczestników ani ich pigmentacji.
+
 ## Interaktywna powtórka
 
 [Pobierz pakiet H5P](h5p/03_02_cztery_pola_opisu_parametrow_zyciowych.h5p): trzy pytania decyzyjne z informacją zwrotną oraz animacja porządku czterech pól. Alternatywą tekstową są tabele i karty powyżej. Weryfikacja importu w Moodle pozostaje do wykonania.
@@ -122,3 +137,5 @@ Leeb i współautorzy [5] porównali 11 pulsoksymetrów napalcowych w badaniu 34
 4. Singh S, Bennett MR, Chen C i wsp. Impact of Skin Pigmentation on Pulse Oximetry Blood Oxygenation and Wearable Pulse Rate Accuracy: Systematic Review and Meta-Analysis. J Med Internet Res. 2024;26:e62769. [PMID 39388258](https://pubmed.ncbi.nlm.nih.gov/39388258/), DOI 10.2196/62769. Odczyt 31.12.2026; parafraza autorska, scenariusze syntetyczne. Recenzja kliniczna otwarta.
 
 5. Leeb G, Auchus I, Law T i wsp. The performance of 11 fingertip pulse oximeters during hypoxemia in healthy human participants with varied, quantified skin pigment. EBioMedicine. 2024;102:105051. [PMID 38458110](https://pubmed.ncbi.nlm.nih.gov/38458110/), DOI 10.1016/j.ebiom.2024.105051. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
+
+6. **Pulse Oximeter Performance and Skin Pigment: Comparison of 34 Oximeters Using Current and Emerging Regulatory Frameworks.** [PMID 42012940](https://pubmed.ncbi.nlm.nih.gov/42012940/), odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Kryteria przedstawiono w kontekście publikacji, nie jako aktualną wykładnię prawną. Niezależna recenzja otwarta.
