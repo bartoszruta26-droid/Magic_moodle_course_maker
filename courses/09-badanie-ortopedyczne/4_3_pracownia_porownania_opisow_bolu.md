@@ -114,9 +114,24 @@ Bernhoff i wsp. [7] analizowali dane 216 osób z przewlekłymi dolegliwościami 
 
 **Ćwiczenie:** w dwóch abstrakcyjnych zestawieniach po 20 rekordów porównanie A wykazało zgodność w 15, a B w dziewięciu. Wyniki 75% i 45% nie pozwalają obliczyć kappa bez rozkładów kategorii. Zapisz rodzaj porównania, źródło i ograniczenie. H5P pozostaje powiązany.
 
+## 7.1. Pracownia G — powtórny opis a ocena tej samej dokumentacji
+
+Southerst i wsp. [8] w przeglądzie systematycznym przeanalizowali dziesięć badań, z których sześć weszło do syntezy najlepszych dowodów. Rzetelność powtórnych pomiarów rozkładu bólu różniła się między scenariuszami, a dla lokalizacji zależała między innymi od obszaru ciała. Ocena powtórna tej samej osoby nie jest tym samym co powtórna interpretacja pojedynczej mapy przez recenzenta. Nie wolno utożsamiać tych miar z trafnością rozpoznania. Zachowujemy rozróżnienie między zmianą doświadczenia, zmianą warunków zapisu i różnicą w sposobie kodowania dokumentacji.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| BO37 | Sześć badań nazwano sześcioma osobami. | Zachowaj jednostkę syntezy. |
+| BO38 | Powtórne kodowanie jednej mapy nazwano dwiema relacjami osoby. | Oddziel typ porównania. |
+| BO39 | Współczynnik lokalizacji przypisano każdemu obszarowi. | Ogranicz wniosek do porównania. |
+| BO40 | Rozbieżność map uznano za dowód niewiarygodności osoby. | Nie przypisuj intencji. |
+| BO41 | Brak daty odczytano jako brak zmiany. | Oznacz niewiadomą. |
+| BO42 | W realnym zagrożeniu oczekuje się na porównanie map. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** 6/10 = 60% przeglądanych badań włączono do wskazanej syntezy; to cecha doboru publikacji, nie miara trafności. Przygotuj modelowy zapis rozróżniający powtórną relację i powtórne kodowanie. Nie wykonuj pomiarów u osób ani nie wnioskuj o rozpoznaniu. H5P pozostaje powiązany.
+
 ## 8. Samoocena H5P
 
-[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakresu interpretacji. Nie wykonuje się rzeczywistych badań ani nie wyznacza progów, diagnozy czy leczenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
@@ -133,5 +148,7 @@ Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakres
 6. Exploring the association between patient-drawn pain diagrams and psychological and physical health variables: A large-scale study of patients with low back pain. Eur J Pain. [PMID 39113466](https://pubmed.ncbi.nlm.nih.gov/39113466/), DOI 10.1002/ejp.4711. EN/Dania, abstrakt odczytano 31.12.2026.
 
 7. Bernhoff G, Landén Ludvigsson M, Peterson G i wsp. The pain drawing as an instrument for identifying cervical spine nerve involvement in chronic whiplash-associated disorders. J Pain Res. 2016;9:397–404. [PMID 27358576](https://pubmed.ncbi.nlm.nih.gov/27358576/), DOI 10.2147/JPR.S104747. EN, abstrakt odczytano 31.12.2026.
+
+8. Southerst D, Côté P, Stupar M, Stern P, Mior S. The reliability of body pain diagrams in the quantitative measurement of pain distribution and location in patients with musculoskeletal pain: a systematic review. J Manipulative Physiol Ther. 2013;36(7):450–459. [PMID 23845196](https://pubmed.ncbi.nlm.nih.gov/23845196/), DOI 10.1016/j.jmpt.2013.05.021. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Parafrazy, przykłady, diagram i grafiki autorskie; bez reprodukcji map klinicznych. Main i rozdział oryginalny niezmienione. Recenzja kliniczna i test Moodle otwarte.
