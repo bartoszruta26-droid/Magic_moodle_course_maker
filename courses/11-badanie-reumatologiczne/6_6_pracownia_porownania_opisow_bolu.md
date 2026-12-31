@@ -105,9 +105,24 @@ Migliore i wsp. [5] badali włoskie adaptacje LANSS i painDETECT w grupie 100 pa
 
 **Warsztat:** zestaw dwa fikcyjne opisy codziennej trudności w odmiennych językach, bez używania kwestionariuszy. Wskaż podobne znaczenie, różnice i nieustaloną interpretację. Nie oceniaj osób z powodu różnic językowych; nie ustalaj progów. H5P pozostaje powiązany.
 
+## 3.4. Stacja F — przegląd właściwości pomiarowych i późniejsza wytyczna
+
+Mathieson i wsp. [6] uwzględnili 37 badań w przeglądzie właściwości kwestionariuszy przesiewowych dotyczących bólu neuropatycznego. Wiele prób pochodziło z poradni bólu, a dla adaptacji językowych zebrano zasadniczo mniej dowodów niż dla oryginalnych wersji. Poszczególne właściwości, takie jak rzetelność i trafność względem kryterium, oceniano odrębnie. W późniejszej wytycznej EAN, EFIC i NeuPSIG [7] oceniono przydatność narzędzi w ścieżce diagnostycznej, a siła rekomendacji różniła się zależnie od narzędzia. Przegląd z 2015 r. i wytyczna z 2023 r. mają inne cele, kryteria oraz moment wyszukiwania. Nie wyprowadzamy z ich porównania rankingu leczenia ani rozpoznań u konkretnych osób.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| RB31 | 37 badań nazwano 37 pacjentami. | Zachowaj jednostkę analizy. |
+| RB32 | Rzetelność zastąpiła ocenę trafności. | Rozdziel właściwości pomiarowe. |
+| RB33 | Z wyników wersji oryginalnej wyprowadzono pewność dla dowolnego przekładu. | Sprawdź dowody danej wersji. |
+| RB34 | Zalecenie dotyczące ścieżki diagnostycznej nazwano samodzielnym rozpoznaniem. | Zachowaj zakres zalecenia. |
+| RB35 | Różnica między starszym przeglądem i wytyczną uznana za sprzeczność bez porównania pytań. | Sprawdź cel, populację i datę. |
+| RB36 | Kwestionariusz ma zastąpić ocenę specjalistyczną. | Nie zastępuj kompleksowej oceny. |
+
+**Warsztat:** przygotuj dwie metryki źródeł z datą, rodzajem dokumentu, zakresem oraz ograniczeniem. Bez odtwarzania kwestionariuszy, ustalania progów lub testowania uczestników. Nie sumuj liczebności przeglądów i zawartych w nich badań pierwotnych. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB30. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
+[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB36. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
 
 Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpiecznego przekazania. Uczestnik poprawia błędny opis zamiast dopisywać diagnozę. Docelowy zakres pracowni: 2500–3500 słów; co najmniej połowa praktyki. Niezależna recenzja reumatologiczna i dydaktyczna przed publikacją.
 
@@ -121,5 +136,8 @@ Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpieczne
 4. Moreton BJ, Tew V, das Nair R i wsp. Pain phenotype in patients with knee osteoarthritis: classification and measurement properties of painDETECT and self-report Leeds assessment of neuropathic symptoms and signs scale in a cross-sectional study. Arthritis Care Res (Hoboken). 2015;67(4):519–528. [PMID 25155472](https://pubmed.ncbi.nlm.nih.gov/25155472/). DOI 10.1002/acr.22431. EN, abstrakt odczytano 31.12.2026.
 
 5. Migliore A, Gigliucci G, Moretti A i wsp. Cross Cultural Adaptation and Validation of Italian Version of the Leeds Assessment of Neuropathic Symptoms and Signs Scale and Pain DETECT Questionnaire for the Distinction between Nociceptive and Neuropathic Pain. Pain Res Manag. 2021;2021:6623651. [PMID 34012496](https://pubmed.ncbi.nlm.nih.gov/34012496/). DOI 10.1155/2021/6623651. Włochy, EN; abstrakt odczytano 31.12.2026.
+
+6. Mathieson S, et al. Neuropathic pain screening questionnaires have limited measurement properties. A systematic review. J Clin Epidemiol. 2015;68(8):957–66. [PMID 25895961](https://pubmed.ncbi.nlm.nih.gov/25895961/).
+7. Joint European Academy of Neurology-European Pain Federation-Neuropathic Pain Special Interest Group of the International Association for the Study of Pain guidelines on neuropathic pain assessment. 2023. [PMID 37253688](https://pubmed.ncbi.nlm.nih.gov/37253688/). Odczyt obu źródeł 31.12.2026.
 
 Parafrazy, siatki, karty, grafiki i animacja autorskie; bez reprodukcji skal i materiałów pacjentów.
