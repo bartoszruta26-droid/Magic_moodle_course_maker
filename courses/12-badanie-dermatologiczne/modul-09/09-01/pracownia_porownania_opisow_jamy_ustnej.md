@@ -59,14 +59,31 @@ Zadik i wsp. [2] przeprowadzili badanie z udziałem dziesięciu specjalistów me
 
 **Warsztat:** przygotuj cztery fikcyjne metryki obrazów geometrycznych z oznaczonymi wersjami: dwie dotyczą tego samego symbolu, trzecia ma odmienny identyfikator, czwarta nie ma daty. Ustal, czy zachowano udokumentowaną możliwość porównania, nie wykonując żadnej oceny zdrowotnej. Nie fotografuj uczestników, nie pozyskuj danych osób i nie ustalaj leczenia.
 
+## Stanowisko E. Dokument kliniczny a raport histopatologiczny
+
+Patel i wsp. [3] przeanalizowali w Nowej Zelandii wcześniejsze skierowania dotyczące zmian tkanek miękkich jamy ustnej wraz z odpowiadającymi im raportami histopatologicznymi. Ogólna zgodność w analizowanej grupie wynosiła 50,6%. Badanie obejmowało określony zbiór zmian poddanych biopsji, a nie wszystkie osoby z dolegliwościami jamy ustnej. Ogólny wskaźnik zgodności nie jest czułością dla każdej kategorii zmian. W praktyce dokumentacyjnej istotne jest zachowanie odrębności wstępnego opisu i raportu specjalisty oraz ustalenie, czy rzeczywiście dotyczą tego samego przypadku. Nie oceniamy ani nie odtwarzamy procedur klinicznych.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| JU13 | Wcześniejszy opis nazwano ostatecznym raportem. | Rozdziel etapy i autorów. |
+| JU14 | Raport bez identyfikatora połączono z innym przypadkiem. | Oznacz brak wiarygodnego powiązania. |
+| JU15 | Ogólną zgodność nazwano czułością każdej kategorii. | Sprawdź definicję miary. |
+| JU16 | Grupę przypadków kierowanych do badania utożsamiono z populacją ogólną. | Zachowaj ograniczenie doboru. |
+| JU17 | Rozbieżność samodzielnie rozstrzygnął kursant. | Przekaż ją właściwemu specjaliście. |
+| JU18 | Brak raportu nazwano potwierdzeniem prawidłowego wyniku. | Oznacz dane nieustalone. |
+
+**Warsztat:** w 20 fikcyjnych parach dokumentów neutralnych symboli zgodność zapisów wynosi 13/20 = 65%. Nie jest to wynik badań medycznych. Podaj licznik, mianownik, kryterium oraz ograniczenie. Nie oglądaj jamy ustnej uczestników, nie pobieraj materiału i nie wybieraj leczenia.
+
 ## H5P
 
-[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU12. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU18. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
 1. **The morbidity of oral mucosal lesions in an adult Swedish population.** [PMID 23792308](https://pubmed.ncbi.nlm.nih.gov/23792308/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi walidacji kart ani instrukcji badania.
 
 2. Zadik Y, Orbach H, Panzok A, Smith Y, Czerninski R. Evaluation of oral mucosal diseases: inter- and intra-observer analyses. J Oral Pathol Med. 2012;41(1):68–72. [PMID 21883487](https://pubmed.ncbi.nlm.nih.gov/21883487/), DOI 10.1111/j.1600-0714.2011.01070.x. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji fotografii.
+
+3. Patel KJ, De Silva HL, Tong DC, Love RM. Concordance between clinical and histopathologic diagnoses of oral mucosal lesions. J Oral Maxillofac Surg. 2011;69:125–133. [PMID 20971541](https://pubmed.ncbi.nlm.nih.gov/20971541/), DOI 10.1016/j.joms.2010.07.075. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 Oryginalny rozdział i pliki głównej gałęzi zachowano. Grafika i przypadki autorskie; recenzja kliniczna pozostaje otwarta.
