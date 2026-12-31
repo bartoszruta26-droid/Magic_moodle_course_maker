@@ -88,9 +88,24 @@ Switzer-Rodriguez i wsp. [6] przeprowadzili wywiady jakościowe z 195 osobami do
 
 **Warsztat:** opracuj fikcyjny komunikat o celu zbierania informacji, możliwości zadawania pytań i alternatywnym sposobie udziału. Oddziel status odpowiedzi od ewentualnej potrzeby. Nie zbieraj rzeczywistych danych o sytuacji życiowej.
 
+## Stacja G — automatyczne wydobywanie informacji i zgoda osoby
+
+Davis i wsp. [7] przedstawili w 2025 r. jakościową analizę perspektyw 195 osób dobranych celowo w czterech prowincjach Kanady. Pytano o wykorzystanie sztucznej inteligencji do pozyskiwania informacji o społecznych uwarunkowaniach zdrowia z dokumentacji medycznej. Obok dostrzeganych korzyści uczestnicy wskazywali obawy dotyczące szkód, zaufania, ochrony danych i utraty relacji z człowiekiem. Publikacja [6] korzysta z podobnie opisanej grupy oraz regionów; bez ustalenia powiązań nie sumujemy liczebności jako 390 niezależnych osób. W pracowni nie przetwarzamy realnych rekordów medycznych. Automatycznie wydobyte twierdzenie wymaga sprawdzenia źródła i nie może zastępować własnej relacji osoby.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SH37 | Wygenerowany opis nazwano potwierdzoną relacją osoby. | Zapisz sposób powstania i status weryfikacji. |
+| SH38 | Dwie podobne próby dodano bez sprawdzenia powiązań. | Nie zakładaj niezależności. |
+| SH39 | Dostrzegana korzyść została uznana za wynik badania skuteczności narzędzia. | Rozróżnij perspektywę i pomiar efektu. |
+| SH40 | Zgoda na rozmowę oznacza zgodę na dowolną analizę automatyczną. | Wyjaśnij zakres i cel. |
+| SH41 | Niepotwierdzoną cechę przypisano osobie na podstawie adresu. | Nie wnioskuj z pośrednich danych bez podstawy. |
+| SH42 | Realne zagrożenie ma czekać na przetworzenie formularza. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** porównaj fikcyjny wpis źródłowy i jego automatyczne streszczenie. Oznacz zgodne zdania, nieuprawnione wnioski, braki i status wyjaśnienia. Pracuj bez przesyłania danych rzeczywistych.
+
 ## Samoocena
 
-[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH36. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
+[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH42. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
 
 Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatności, rozróżnienie mianowników oraz wskazanie ograniczenia wniosku. Oceniane są syntetyczne zapisy, nie historia życiowa uczestnika. Wykorzystaj źródła z [rozdziału](rozdzial.md). Dalsza rozbudowa i niezależna recenzja otwarte.
 
@@ -103,3 +118,5 @@ Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatno�
 5. Perspectives on Health-Related Social Needs Screening in Primary Care Among Black and Latine Patients. [PMID 40875229](https://pubmed.ncbi.nlm.nih.gov/40875229/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 6. Switzer-Rodriguez A, Qiang J, Gill B i wsp. Perspectives on standardized screening for social needs in primary care: a qualitative study. Prim Health Care Res Dev. 2026;27:e109. [PMID 42805785](https://pubmed.ncbi.nlm.nih.gov/42805785/), DOI 10.1017/S1463423626101467. Kanada, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+7. Davis VH, Qiang JR, MacCarthy IA i wsp. Perspectives on Using Artificial Intelligence to Derive Social Determinants of Health Data From Medical Records in Canada: Large Multijurisdictional Qualitative Study. J Med Internet Res. 2025;27:e52244. [PMID 40053728](https://pubmed.ncbi.nlm.nih.gov/40053728/). Kanada, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
