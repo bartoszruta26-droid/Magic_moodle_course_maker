@@ -167,11 +167,26 @@ Bao i wsp. [9] przeanalizowali 204 próbki kliniczne z podejrzeniem grzybicy paz
 
 **Warsztat:** w abstrakcyjnym modelu 20 kart siedem ma etykietę A, dziewięć B, pięć obie. Reguła „A lub B” obejmuje 7 + 9 − 5 = 11 kart, „A oraz B” obejmuje pięć. To model operacji na zbiorach, nie raport kliniczny. Nie pobieraj ani nie przetwarzaj próbek. H5P pozostaje powiązany.
 
+## 3.9. Stacja K — program wspierający analizę obrazów a zakres jego oceny
+
+W badaniu *Deep Learning Assisted Diagnosis of Onychomycosis on Whole-Slide Images* [10] wykorzystano 664 cyfrowe obrazy preparatów histologicznych pochodzących z czterech laboratoriów. Autorzy porównali model wykrywający elementy grzybicze z oceną jedenastu dermatopatologów. Raportowana czułość wynosiła 90,5% dla modelu i 89,2% dla ekspertów. Wyniki dotyczą określonego projektu, materiału histologicznego i sposobu oceny. Nie oznaczają sprawdzenia działania modelu na zwykłych fotografiach paznokci ze smartfona. Różnica oszacowań punktowych nie potwierdza automatycznie przewagi, równoważności ani bezpieczeństwa samodzielnego stosowania. Narzędzia tego typu wymagają właściwego nadzoru i dalszej oceny przed przyjęciem innego zastosowania.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| PN55 | Cyfrowe preparaty histologiczne nazwano zdjęciami telefonicznymi. | Rozróżnij rodzaje danych wejściowych. |
+| PN56 | 664 obrazy zapisano jako liczbę niezależnych osób. | Zachowaj rzeczywistą jednostkę analizy. |
+| PN57 | Wartość czułości nazwano udziałem wszystkich poprawnych rozpoznań. | Rozdziel miary. |
+| PN58 | Różnicę dwóch wartości punktowych uznano za dowód statystycznej przewagi. | Potrzebne są właściwe dane porównawcze i niepewność oszacowań. |
+| PN59 | Wynik modelu zastąpił w dokumencie wszystkie inne informacje. | Zachowaj źródło, status i właściwe granice wnioskowania. |
+| PN60 | Kursant ma przesłać zdjęcie prawdziwego paznokcia do usługi AI. | Stosuj wyłącznie fikcyjne opisy. |
+
+**Warsztat:** różnica podanych wartości czułości to 1,3 punktu procentowego. Nie mamy na tej podstawie rozstrzygnięcia przewagi modelu. Przygotuj tabelę trzech umownych źródeł: opis wyglądu, wynik analizy preparatu oraz wynik programu. Dla każdej pozycji oznacz rodzaj danych, metodę, populację odniesienia i niewiadomą. Następnie zapisz, które informacje mogą być przedmiotem porównania, a których nie należy łączyć bez dodatkowego uzasadnienia. Przegląd źródłowy, kontrola danych i niezależna ocena specjalistyczna pozostają odrębnymi etapami. Nie przetwarzamy obrazów pacjentów, nie pobieramy materiału i nie wybieramy leczenia. H5P pozostaje powiązany.
+
 ## 4. Samoocena
 
-[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN54. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
+[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN60. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
 
-Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie granic wnioskowania. Nie ocenia się wyglądu ani zdrowia uczestników. Docelowo 2500–3500 słów, co najmniej połowa praktyki; niezależna recenzja dermatologiczna pozostaje wymagana.
+Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie granic wnioskowania. Nie ocenia się wyglądu ani zdrowia uczestników. Cel objętości 2500–3500 słów osiągnięty, co najmniej połowa praktyki; niezależna recenzja dermatologiczna pozostaje wymagana.
 
 ## Bibliografia
 
@@ -192,3 +207,5 @@ Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie gra
 8. Litz CE, Cavagnolo RZ. Polymerase chain reaction in the diagnosis of onychomycosis: a large, single-institute study. Br J Dermatol. 2010;163(3):511–514. [PMID 20491764](https://pubmed.ncbi.nlm.nih.gov/20491764/), DOI 10.1111/j.1365-2133.2010.09852.x. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
 
 9. Bao F, Fan Y, Sun L i wsp. Comparison of fungal fluorescent staining and ITS rDNA PCR-based sequencing with conventional methods for the diagnosis of onychomycosis. J Eur Acad Dermatol Venereol. 2018;32(6):1017–1021. [PMID 29405481](https://pubmed.ncbi.nlm.nih.gov/29405481/), DOI 10.1111/jdv.14843. Chiny, EN; odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne, bez wskazań indywidualnych.
+
+10. Deep Learning Assisted Diagnosis of Onychomycosis on Whole-Slide Images. J Fungi (Basel). 2022;8(9):912. [PMID 36135637](https://pubmed.ncbi.nlm.nih.gov/36135637/), DOI 10.3390/jof8090912. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
