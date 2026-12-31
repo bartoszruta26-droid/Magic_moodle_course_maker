@@ -165,6 +165,21 @@ Oficjalny serwis numeru alarmowego 112 [11] informuje o aplikacji Alarm112, prze
 
 **Warsztat:** opracuj w fikcyjnej karcie dostępności dwa warianty wezwania pomocy, wskaż ich warunki i ograniczenia. Nie wykonuj połączenia ani nie aktywuj aplikacji. Bez materiałów niebezpiecznych i eksperymentów. H5P pozostaje powiązany.
 
+## Pracownia organizacji informacji i pierwszeństwa pomocy
+
+Urzędowy wykaz ośrodków informacji toksykologicznej [12] zawiera dane kontaktowe i opis określonej właściwości regionalnej. W przygotowaniu profilaktycznym sprawdzamy aktualność oficjalnego odsyłacza oraz zakres informacji. Nie kopiujemy bez sprawdzenia dawnych numerów z ulotek ani nie traktujemy wykazu jako zastępstwa ratownictwa medycznego. W razie rzeczywistego podejrzenia zatrucia lub bezpośredniego zagrożenia wzywamy pomoc 112/999 bez zwłoki, nie próbujemy samodzielnie ustalać przyczyny ani prowadzić działań narażających inne osoby. Informacje specjalistyczne służą wsparciu właściwego postępowania, a nie eksperymentowaniu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TZ31 | W materiale pozostał niezweryfikowany numer z dawnego wydruku. | Sprawdź aktualne oficjalne źródło przed użyciem profilaktycznym. |
+| TZ32 | Wykaz kontaktów nazwano gwarancją natychmiastowej dostępności. | Oddziel istnienie wykazu od potwierdzenia połączenia. |
+| TZ33 | Oczekiwanie na odpowiedź administracji ma zastąpić wezwanie ratowników. | Nie opóźniaj właściwej pomocy. |
+| TZ34 | Fikcyjna karta zawiera prywatne dane rzeczywistej osoby. | Zastąp je danymi syntetycznymi. |
+| TZ35 | Potwierdzenie otrzymania wiadomości nazwano zakończeniem zagrożenia. | Zachowaj status i postępuj według poleceń służb. |
+| TZ36 | W ramach kursu proponowano próbne prawdziwe zgłoszenie. | Symuluj tekstowo, nie angażuj służb. |
+
+**Warsztat:** przygotuj modelowy rejestr odsyłaczy z datą aktualizacji, źródłem, zakresem informacji i statusem kontroli. Nie wykonuj zgłoszeń, eksperymentów ani nie omawiaj substancji, mechanizmów czy metod leczenia. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. World Health Organization. Guidelines for establishing a poison centre [Internet]. 2020 [cyt. 24.12.2026]. https://www.who.int/publications/i/item/9789240009523
@@ -183,5 +198,7 @@ Oficjalny serwis numeru alarmowego 112 [11] informuje o aplikacji Alarm112, prze
 10. Numer alarmowy 112. [Jak zgłaszać?](https://www.gov.pl/web/numer-alarmowy-112/jak-zglaszac). PL, odczyt 31.12.2026. Parafraza autorska; scenariusz profilaktyczno-edukacyjny.
 
 11. Numer alarmowy 112. [Aplikacja mobilna Alarm112](https://www.gov.pl/web/numer-alarmowy-112/aplikacja-moblina-alarm112), PL, odczyt 31.12.2026. Parafraza autorska; scenariusz profilaktyczno-edukacyjny.
+
+12. URPL. [Adresy ośrodków informacji toksykologicznej](https://www.gov.pl/web/urpl/adresy-osrodkow-informacji-toksykologicznej). PL, aktualny odczyt 31.12.2026. Parafraza autorska; scenariusz profilaktyczno-edukacyjny.
 
 **Status:** opracowanie szkoleniowe do niezależnej recenzji toksykologicznej i testu importu Moodle.
