@@ -43,7 +43,7 @@ Dwóch studentów analizuje przypadek konfliktu przy planowaniu fikcyjnego wydar
 
 Ocena formacyjna: po dwa punkty za poprawne rozróżnienie faktu i interpretacji, uwzględnienie obu celów, rozpoznanie ograniczeń zgody i bezpieczny następny krok. Nie ocenia się osobistych przekonań ani historii uczestnika.
 
-[H5P — cztery pola opisu konfliktu](h5p/85_04_cztery_pola_opisu_konfliktu.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela i karty KF1–KF6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+[H5P — cztery pola opisu konfliktu](h5p/85_04_cztery_pola_opisu_konfliktu.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela i karty KF1–KF24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
 ## 5. Stacja C — pozorna zgoda a sprawiedliwe rozwiązanie
 
@@ -75,6 +75,21 @@ W *Fratelli tutti* 250–251 [3] Franciszek ukazuje możliwość przebaczenia pr
 
 **Warsztat:** przygotuj modelowe sprostowanie błędnego komunikatu, które zachowuje fakty i nie piętnuje osoby. Oddziel ten przypadek od sytuacji przemocy, której nie odgrywamy. H5P pozostaje powiązany.
 
+## 7. Stacja E — sprawiedliwość jako cel, nie narzędzie odwetu
+
+W punkcie 252 encykliki [4] Franciszek łączy dążenie do sprawiedliwości z troską o poszkodowanych, zapobieganiem kolejnym krzywdom i dobrem wspólnym. Sprawiedliwość nie powinna służyć wyładowywaniu gniewu. W punkcie 254 wskazuje perspektywę spotkania pomimo różnic. Rozważajmy te zasady bez uproszczenia, że każda forma konfliktu wymaga negocjacji. Ochrona, odpowiedzialność, naprawienie szkody i dobrowolne przebaczenie to różne kwestie. Nie zastępujemy postępowania właściwych organów ani nie organizujemy kontaktu z osobą krzywdzącą.
+
+| Karta | Scenariusz modelowy | Rozwiązanie |
+|---|---|---|
+| KF19 | Za błąd w grafiku zaproponowano publiczne poniżenie organizatora. | Zmień komunikat i napraw błąd bez upokarzania. |
+| KF20 | Osoba żąda ochrony przed kolejną krzywdą. | Nie przedstawiaj ochrony jako odwetu. |
+| KF21 | Różnica języka utrudnia uzgodnienie terminu. | Zapewnij zrozumiałe informacje i równy dostęp. |
+| KF22 | W opinii grupy przebaczenie ma oznaczać wycofanie zgłoszenia. | Oddziel osobistą decyzję od właściwego postępowania. |
+| KF23 | Przeprosiny uznano za dowód naprawienia wszystkich szkód. | Rozróżnij deklarację i potwierdzony rezultat. |
+| KF24 | Zgłoszenie przemocy ma zostać poddane głosowaniu grupy. | Nie zastępuj właściwej pomocy decyzją uczestników. |
+
+**Warsztat:** przygotuj dwa modelowe komunikaty dotyczące pomyłki organizacyjnej. Pierwszy wyjaśnia, co się stało, drugi opisuje naprawę i sposób zapobieżenia powtórzeniu. Oceń je w trzech kategoriach: sprawdzalność, szacunek i adekwatność działania. Nie używaj rzeczywistych danych ani nie wymagaj deklaracji przebaczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. *Fratelli tutti*, 226–229. 2020. [Tekst polski](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze, diagram i animacja własne.
@@ -82,3 +97,5 @@ W *Fratelli tutti* 250–251 [3] Franciszek ukazuje możliwość przebaczenia pr
 2. Franciszek. *Fratelli tutti*, 241, 244–245. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze fikcyjne, recenzja teologiczna i pedagogiczna otwarta.
 
 3. Franciszek. *Fratelli tutti*, 250–251. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja otwarta.
+
+4. Franciszek. *Fratelli tutti*, 252–254. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
