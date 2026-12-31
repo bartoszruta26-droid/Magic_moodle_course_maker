@@ -92,9 +92,24 @@ W retrospektywnym porównaniu metod [4] podsumowano wyniki 16 094 kolejnych pró
 
 **Ćwiczenie:** w modelowych 20 dokumentach pięć skierowano do dodatkowej analizy. Jest to 25% dokumentów, nie 25% osób z chorobą. Opracuj zwięzły opis metody, źródła, doboru i ograniczenia. Nie pobieraj ani nie przetwarzaj realnych próbek. H5P pozostaje powiązany.
 
+## 3.4. Stacja F — zgodność metod i wielokrotne obserwacje
+
+Gupta i Nakrieko [5] porównali wyniki hodowli i PCR na materiałach dotyczących podejrzenia grzybicy paznokci. W analizie występowały pojedyncze próbki od 167 osób oraz serie powtarzanych próbek od 43 osób. Dla identyfikacji wszystkich analizowanych organizmów współczynnik kappa wynosił odpowiednio 0,32 i 0,38. Kappa jest miarą zgodności skorygowaną o zgodność oczekiwaną na podstawie rozkładów wyników, a nie odsetkiem dodatnich przypadków ani czułością wobec niezależnego wzorca. Porównanie wyników pojedynczych i powtarzanych próbek wymaga uwzględnienia struktury danych; nie da się z samych tych wartości wywnioskować, że określone badanie jest właściwe dla każdej osoby.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| PN25 | Kappa 0,32 została zapisana jako 32% chorych. | Odróżnij zgodność od częstości choroby. |
+| PN26 | Kilka próbek od jednej osoby uznano za kilka niezależnych osób. | Zachowaj strukturę danych. |
+| PN27 | Wzrost kappa nazwano dowodem skuteczności terapii. | Badanie dotyczy zgodności metod. |
+| PN28 | Rozbieżny wynik jednej metody usunięto z dokumentu. | Zachowaj obie informacje. |
+| PN29 | Wyniki dla różnych grup drobnoustrojów uśredniono bez danych. | Sprawdź zakres i strukturę analizy. |
+| PN30 | W ramach ćwiczenia uczestnik ma pobrać próbkę. | Korzystaj wyłącznie z fikcyjnego opisu. |
+
+**Warsztat:** różnica współczynników 0,38 − 0,32 = 0,06. Nie jest różnicą punktów procentowych częstości choroby. Przygotuj metrykę badania zawierającą jednostkę analizy, sposób powtarzania, miarę zgodności oraz ograniczenie wniosku. Pakiet H5P pozostaje powiązany.
+
 ## 4. Samoocena
 
-[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN24. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
+[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN30. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
 
 Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie granic wnioskowania. Nie ocenia się wyglądu ani zdrowia uczestników. Docelowo 2500–3500 słów, co najmniej połowa praktyki; niezależna recenzja dermatologiczna pozostaje wymagana.
 
@@ -107,3 +122,5 @@ Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie gra
 3. Walling HW, Sniezek PJ. Distribution of toenail dystrophy predicts histologic diagnosis of onychomycosis. J Am Acad Dermatol. 2007;56(6):945–8. [PMID 17368630](https://pubmed.ncbi.nlm.nih.gov/17368630/). Odczyt 31.12.2026.
 
 4. Identification of Dermatophyte and Non-Dermatophyte Agents in Onychomycosis by PCR and DNA Sequencing-A Retrospective Comparison of Diagnostic Tools. [PMID 36294584](https://pubmed.ncbi.nlm.nih.gov/36294584/). Odczyt 31.12.2026.
+
+5. Gupta AK, Nakrieko KA. Onychomycosis Infections: Do Polymerase Chain Reaction and Culture Reports Agree? J Am Podiatr Med Assoc. 2017;107(4):280–286. [PMID 28880601](https://pubmed.ncbi.nlm.nih.gov/28880601/), DOI 10.7547/15-136. Odczyt 31.12.2026.
