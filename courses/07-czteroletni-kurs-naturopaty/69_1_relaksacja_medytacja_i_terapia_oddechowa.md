@@ -74,7 +74,7 @@ Britton i wsp. [6] analizowali doświadczenia 96 uczestników trzech wariantów 
 
 **Warsztat:** przygotuj cztery fikcyjne pola zapisu: cel, dobrowolny wybór, odnotowany status, właściwa pomoc. Odróżnij zgłoszony dyskomfort od wpływu na funkcjonowanie i od braku danych. Nie przeprowadzaj ćwiczeń oddechowych ani medytacyjnych podczas tej stacji, nie dobieraj leczenia.
 
-[H5P — relaksacja, cel, wybór, status i pomoc](h5p/69_01_cztery_pola_opisu_relaksacji.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty RE1–RE24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Docelowo 2500–3500 słów.
+[H5P — relaksacja, cel, wybór, status i pomoc](h5p/69_01_cztery_pola_opisu_relaksacji.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty RE1–RE36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Docelowo 2500–3500 słów.
 
 ## 7.2. Pracownia E — raportowanie szkód w przeglądach badań
 
@@ -136,6 +136,21 @@ Baer i wsp. [10] analizowali dwie niekliniczne grupy: 84 nauczycieli i 74 studen
 
 **Warsztat:** przygotuj dwa fikcyjne wiersze z odrębnymi polami relacji osoby, wyniku kwestionariusza, czasu i statusu wyjaśnienia. Brak zgodności odnotuj bez rozstrzygania przyczyn. Nie odtwarzaj praktyk ani skal, nie wywołuj dyskomfortu i nie zalecaj terapii. H5P pozostaje powiązany.
 
+## 7.6. Pracownia I — zdarzenie podczas programu a związek przyczynowy
+
+Analiza dwóch randomizowanych prób cyfrowego programu medytacyjnego [11] opisała zgłaszane doświadczenia niepożądane. W pierwszej próbie raportowano je u 88 spośród 315 uczestników, a w drugiej u 40 spośród 396. Autorzy wskazali, że doświadczenia pojawiały się również w grupach bez praktyki medytacyjnej, z porównywalną częstością. Należy oddzielić wystąpienie zdarzenia w danym okresie od dowodu jego wywołania przez praktykę. Nie jest to jednak gwarancja bezpieczeństwa dowolnego programu ani podstawa do lekceważenia zgłaszanych trudności. Uczestnika nie wolno nakłaniać do kontynuacji mimo dyskomfortu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| RE31 | 88/315 przypisano drugiej próbie. | Zachowaj właściwe mianowniki. |
+| RE32 | Następstwo czasowe uznano za dowód przyczyny. | Rozróżnij zdarzenie i związek przyczynowy. |
+| RE33 | Porównywalną częstość uznano za gwarancję braku szkód. | Ogranicz wniosek do badania. |
+| RE34 | Brak odpowiedzi przepisano jako brak dolegliwości. | Zapisz niewiadomą. |
+| RE35 | Uczestnik odmawia dalszego udziału i otrzymuje negatywną ocenę. | Szanuj możliwość odmowy bez presji. |
+| RE36 | W realnym zagrożeniu oczekuje się na zakończenie sesji. | Natychmiast wezwać właściwą pomoc. |
+
+**Ćwiczenie:** oblicz 88/315 ≈ 27,9% i 40/396 ≈ 10,1%. To odsetki w dwóch odrębnych próbach, a nie oszacowanie efektu między grupami losowymi. Zapisz źródło, czas, definicję zdarzenia i ograniczenie. Nie wykonuj rzeczywistych praktyk, nie wywołuj dyskomfortu ani nie dobieraj leczenia.
+
 ## 8. Bibliografia (Vancouver)
 
 1. NCCIH. Relaxation Techniques: What You Need To Know. [Informacje](https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know).
@@ -153,5 +168,7 @@ Baer i wsp. [10] analizowali dwie niekliniczne grupy: 84 nauczycieli i 74 studen
 9. First, do no harm: An intensive experience sampling study of adverse effects to mindfulness training. [PMID 34385088](https://pubmed.ncbi.nlm.nih.gov/34385088/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 10. Baer R, Crane C, Montero-Marin J i wsp. Frequency of Self-reported Unpleasant Events and Harm in a Mindfulness-Based Program in Two General Population Samples. Mindfulness (N Y). 2021;12(3):763–774. [PMID 33747251](https://pubmed.ncbi.nlm.nih.gov/33747251/). DOI 10.1007/s12671-020-01547-8. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Prevalence and Predictors of Self-Reported Adverse Experiences in Digital Meditation Training: 2 Randomized Controlled Trials. [PMID 42284591](https://pubmed.ncbi.nlm.nih.gov/42284591/). Odczyt 31.12.2026.
 
 Materiał programu czteroletniego do niezależnej recenzji i próby importu Moodle.
