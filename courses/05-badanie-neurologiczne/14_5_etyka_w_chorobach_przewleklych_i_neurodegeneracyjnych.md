@@ -1256,3 +1256,20 @@ Na stanowisku uczestnik analizuje wyłącznie fikcyjną dokumentację, w tym dwi
 W 20 fikcyjnych rekordach 16 dokumentuje ofertę rozmowy, a 11 z tych 16 zawiera rzeczywisty zapis jej przebiegu. Udział zarejestrowanych ofert: 80%, zapis rozmowy wśród ofert: 68,75%, w całym zbiorze: 55%. To procesowe miary dokumentacji, nie ocena woli ani skuteczności opieki. Brak zapisu nie oznacza odmowy. [H5P: cztery pola planowania opieki](h5p/14_05_cztery_pola_planowania_opieki.h5p) — numerowana klikalna plansza, cztery wybierane obrazy, autorski GIF 3,2 s i trzy pytania; abstrakcyjna infografika, alternatywa tekstowa: tabela EP1–EP6. Pakiet content-only, renderowanie i import otwarte.
 
 Źródła uzupełniające: [NICE QS184, s. 17](https://www.nice.org.uk/guidance/qs184/resources/dementia-pdf-75545721373381#page=17) oraz [NICE NG97, s. 11](https://www.nice.org.uk/guidance/ng97/resources/dementia-assessment-management-and-support-for-people-living-withdementia-and-their-carers-pdf-1837760199109#page=11), EN, odczyt 28.12.2026, zwykłe odsyłacze bez reprodukcji dokumentów. Niezależna recenzja neurologiczna, prawna i etyczna oraz Moodle otwarte.
+
+## 31. Pracownia dokumentacyjna: forma wsparcia i możliwość korekty zapisu
+
+NICE NG108, zalecenia 1.1.16–1.1.21 oraz 1.1.28 [26], omawia dostosowaną komunikację i dokumentowanie procesu wspieranego podejmowania decyzji. Szczególne znaczenie ma możliwość odniesienia się przez osobę do sporządzonej notatki. Samo przekazanie dokumentu nie potwierdza, że był on dostępny lub że wyrażono zgodę. Warto rozróżnić informacje udostępnione, preferencje dotyczące wsparcia, wypowiedź osoby i późniejszą korektę. Dokumentacja powinna odpowiadać zakresowi konkretnej decyzji; nie zastępuje indywidualnej oceny ani nie uprawnia do rozstrzygania sytuacji prawnych. Zalecenia NICE osadzone są w odmiennym systemie prawnym.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| EP7 | Dokument przesłano, lecz nie odnotowano formy dostępnej dla osoby. | Zapisz brak informacji o dostępności. |
+| EP8 | Zapisano sugestię opiekuna jako własną decyzję osoby. | Rozdziel źródła i umożliw wypowiedź. |
+| EP9 | W notatce znalazła się tylko jedna możliwość. | Zachowaj neutralność i zakres dostępnych informacji. |
+| EP10 | Ktoś uznał trudność mówienia za brak zdolności decyzyjnej. | Rozdziel komunikację i właściwą ocenę. |
+| EP11 | Osoba wyjaśniła, że poprzedni zapis jej nie odpowiada. | Zachowaj sprostowanie oraz pochodzenie obu wersji. |
+| EP12 | Dokumentację szkoleniową wykorzystano jako oświadczenie prawne. | Ogranicz ćwiczenie do fikcyjnej metryki. |
+
+**Warsztat:** zestaw 12 fikcyjnych rekordów: dziewięć dokumentuje przekazanie materiału, sześć z tych dziewięciu zawiera możliwość skomentowania zapisu. Udział zapisów z obiema informacjami wynosi 50% całego zbioru. Nie jest to odsetek osób rozumiejących informację, wyrażających zgodę lub mających określoną zdolność do decyzji. Ustal oddzielne pola dla formy wsparcia, wypowiedzi, rewizji i braków. Nie dokonujemy oceny uczestników ani nie rozstrzygamy rzeczywistych decyzji.
+
+26. NICE. [Decision-making and mental capacity, NG108, zalecenia 1.1.16–1.1.21 oraz 1.1.28](https://www.nice.org.uk/guidance/ng108/chapter/recommendations), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja kliniczna, prawna i etyczna pozostaje otwarta.
