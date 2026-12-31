@@ -105,9 +105,26 @@ W angielskim rzeczowniki policzalne, takie jak *pad* i *pack*, można łączyć 
 
 Karty są fikcyjnymi zapisami do nauki języka, nie oceną stanu wyposażenia ani zaleceniem jego użycia.
 
+## 6B. Pracownia językowa: strona czynna i bierna w przekazaniu stanowiska
+
+Strona czynna w angielskim eksponuje wykonawcę, a bierna pozwala przenieść uwagę na przedmiot czynności [6]. W dokumentacji wyposażenia obie formy mogą być przydatne, ale nie powinny zmieniać statusu informacji. Zdanie *The supplier delivered the packages* wskazuje wykonawcę, natomiast *The packages were delivered* opisuje dostawę bez podawania wykonawcy. Jeśli nie potwierdzono dostawy, żadna forma nie może służyć do stwierdzenia, że miała miejsce. W przekazaniu odpowiedzialności wskazanie osoby lub funkcji może mieć istotne znaczenie.
+
+| Karta | Modelowy komunikat | Ćwiczenie i rozwiązanie |
+|---|---|---|
+| P1 | The supplier delivered four packs. | Four packs were delivered by the supplier. |
+| P2 | Someone removed the old label. | The old label was removed; the person is not identified. |
+| P3 | We have not recorded the batch number. | The batch number has not been recorded. |
+| P4 | The coordinator will review the discrepancy. | The discrepancy will be reviewed by the coordinator. |
+| P5 | The record does not confirm delivery. | Delivery is not confirmed by the record. |
+| P6 | The item needs a separate review. | A separate review is needed; completion is not documented. |
+
+**Ćwiczenie A – sprawca i czas.** Wskaż, które zdania odnoszą się do zdarzenia zakończonego, które do brakującego potwierdzenia, a które do przyszłego działania. Szczególnej uwagi wymaga P4: zamiana *will be reviewed* na *was reviewed* zmienia fakt, a nie tylko gramatykę. W P2 nie dopisuj wykonawcy z domysłu.
+
+**Ćwiczenie B – przekazanie w parach.** Osoba A odczytuje trzy fikcyjne wiersze archiwum: *Five packs were ordered; three packs are recorded as delivered; the remaining delivery status is unknown*. Osoba B zadaje pytanie *Who confirmed the delivery?*. Wzorcowa odpowiedź: *The record does not identify the person*. Oblicz różnicę między zapisami (dwa opakowania), ale nie nazywaj jej potwierdzonym brakiem fizycznym. Uczymy się języka i źródeł informacji, nie sprawdzamy rzeczywistego sprzętu ani nie wydajemy instrukcji higienicznych.
+
 ## 7. H5P i samoocena
 
-[Otwórz interaktywny H5P](07_02_04_cztery_pola_opisu_podkladu.h5p): trzy pytania w języku angielskim z wyjaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: słowniczek, tabele A–C oraz karty DP1–DP6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta.
+[Otwórz interaktywny H5P](07_02_04_cztery_pola_opisu_podkladu.h5p): trzy pytania w języku angielskim z wyjaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: słowniczek, tabele A–C oraz karty DP1–DP6, Q1–Q6 i P1–P6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta.
 
 Po dwa punkty za poprawną nazwę, rozróżnienie właściwości, rzeczywisty stan, przejrzyste pytanie i neutralny komunikat. Nie przeprowadzamy rzeczywistych kontroli sanitarnych i nie potwierdzamy przydatności wyrobów. Cel 2500–3500 słów; dalsza rozbudowa i niezależna recenzja pozostają otwarte. Ukończenie prywatnego kursu nie zastępuje państwowej kwalifikacji MED.10.
 
@@ -119,6 +136,8 @@ Po dwa punkty za poprawną nazwę, rozróżnienie właściwości, rzeczywisty st
 4. CDC. [Recommendations for Environmental Infection Control](https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html), EN, odczyt 31.12.2026.
 
 5. Cambridge English Grammar Today. [Nouns: countable and uncountable](https://dictionary.cambridge.org/grammar/british-grammar/nouns-uncountable-and-countable), EN, odczyt 31.12.2026.
+
+6. Cambridge English Grammar Today. [Passive voice](https://dictionary.cambridge.org/pl/grammar/british-grammar/passive-voice) i [Passives with and without an agent](https://dictionary.cambridge.org/grammar/british-grammar/passives), EN, odczyt 31.12.2026. Parafraza autorska; przykłady własne.
 
 Parafrazy, przykłady, karty i grafika autorskie; bez reprodukcji definicji lub etykiet producentów. Źródła CDC dotyczą kontekstu amerykańskiego i nie stanowią wykładni polskich przepisów.
 
