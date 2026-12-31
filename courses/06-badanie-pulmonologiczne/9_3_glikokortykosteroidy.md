@@ -182,6 +182,21 @@ Watanabe i wsp. [10] retrospektywnie przeanalizowali dokumentację 568 dorosłyc
 
 **Warsztat:** porównaj 120/326 ≈ 36,8% z 120/568 ≈ 21,1%. Te wskaźniki odpowiadają różnym pytaniom i nie można ich stosować zamiennie. Sporządź metrykę źródła, okresu, powodu oraz stopnia pewności. Bez obliczania dawek, ustalania przyczyn choroby, odstawiania preparatów lub prowadzenia rzeczywistej oceny pacjenta. H5P pozostaje powiązany.
 
+## 13. Pracownia J — brak badań nie jest brakiem zdarzeń
+
+Patel i wsp. [11] w przeglądzie systematycznym dotyczącym potencjalnych ogólnoustrojowych działań niepożądanych wziewnych glikokortykosteroidów w astmie uwzględnili 13 badań, w tym 2 próby i 11 badań obserwacyjnych. Poszczególne punkty końcowe miały różną bazę dowodową; w przypadku cukrzycy nie znaleziono wówczas badań spełniających kryteria. Autorzy opisali sprzeczne wyniki dotyczące BMD oraz ograniczenia badań, w tym potencjalne zakłócenia wynikające z innych terapii. Nie jest to dowód nieobecności ryzyka ani ocena aktualnej, pełnej literatury. W szczególności nie przekładamy wyniku na indywidualne zalecenie odstawienia lub zmiany leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GK37 | Brak zakwalifikowanych badań uznano za zerową częstość zdarzeń. | Rozróżnij lukę dowodową i wynik zerowy. |
+| GK38 | Dwie próby i jedenaście badań obserwacyjnych nazwano trzynastoma RCT. | Zachowaj rzeczywisty typ badań. |
+| GK39 | Sprzeczne wyniki BMD uznano za rozstrzygnięte. | Wskaż niepewność i ograniczenia. |
+| GK40 | Przegląd z 2020 r. nazwano aktualnym stanem wszystkich dowodów. | Oznacz datę i zakres wyszukiwania. |
+| GK41 | Wynik grupowy przeniesiono na konkretną osobę. | Nie orzekaj indywidualnego ryzyka. |
+| GK42 | Zmieniono farmakoterapię na podstawie karty. | Nie podejmuj takich decyzji w ćwiczeniu. |
+
+**Warsztat:** 2/13 ≈ 15,4% badań to próby, 11/13 ≈ 84,6% to badania obserwacyjne. Wskaźniki odnoszą się do publikacji, a nie liczby osób czy zdarzeń. Zapisz osobno brak badań, różnice wyników i możliwe zakłócenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. GINA. *Summary Guide for Asthma Management and Prevention*. 2026. [Przewodnik](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf).
@@ -202,3 +217,5 @@ Watanabe i wsp. [10] retrospektywnie przeanalizowali dokumentację 568 dorosłyc
 9. von Bülow A, et al. Use of High-Dose Inhaled Corticosteroids and Risk of Corticosteroid-Related Adverse Events in Asthma Findings From the NORDSTAR Cohort. J Allergy Clin Immunol Pract. 2025;13(7):1609–1619.e5. [PMID 39900241](https://pubmed.ncbi.nlm.nih.gov/39900241/). Odczyt 31.12.2026.
 
 10. Watanabe K, Horita N, Hara Y, Kobayashi N, Kaneko T. Use of Systemic Corticosteroids for Reasons Other than Asthma in Subjects with Asthma. Respiration. 2022;101(2):109–115. [PMID 34515214](https://pubmed.ncbi.nlm.nih.gov/34515214/), DOI 10.1159/000518461. Japonia, EN; odczyt 31.12.2026.
+
+11. Patel R, Naqvi SA, Griffiths C, Bloom CI. Systemic adverse effects from inhaled corticosteroid use in asthma: a systematic review. BMJ Open Respir Res. 2020;7:e000756. [PMID 33268342](https://pubmed.ncbi.nlm.nih.gov/33268342/), DOI 10.1136/bmjresp-2020-000756, [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC7713222/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
