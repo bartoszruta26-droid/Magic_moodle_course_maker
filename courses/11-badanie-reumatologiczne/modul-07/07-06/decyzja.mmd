@@ -1,0 +1,16 @@
+flowchart TD
+    N0["Zagrożenie życia lub nagły deficyt, nawet przemijający?"]
+    N1["Wezwij 112 lub 999"]
+    N2["Podejrzenie zespołu ogona końskiego?"]
+    N3["Oceń oddech i udziel pomocy"]
+    N4["Natychmiast do szpitala"]
+    N5["Nowy narastający niedowład?"]
+    N6["Pilna ocena dziś"]
+    N7["Badanie i dalszy plan"]
+    N0 -->|Tak| N1
+    N0 -->|Nie| N2
+    N1 --> N3
+    N2 -->|Tak| N4
+    N2 -->|Nie| N5
+    N5 -->|Tak| N6
+    N5 -->|Nie| N7
