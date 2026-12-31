@@ -284,6 +284,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 11.3.2. Krwawienie
 - 11.3.3. Ścieżka konsultacji
 
+[Teoria](modul-11/11-03/rozdzial.md)
+
 ## Moduł 12. Zapalenia i zakażenia
 
 ### 12.1. Wzorce zapalne
