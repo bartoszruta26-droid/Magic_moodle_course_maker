@@ -568,6 +568,21 @@ W scenariuszu przyjmujemy fikcyjne liczby 4, 5, 6, 8, 12 w arbitralnej jednostce
 [H5P — cztery pola optymalizacji](h5p/05_01_cztery_pola_optymalizacji.h5p): numerowana mapa z czterema hotspotami, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia i trzy pytania decyzyjne. Szablon kursowy; tabela jest alternatywą tekstową. Nie jest to narzędzie dozymetrii. Renderowanie, dostępność i recenzja kliniczna otwarte.
 
 
+### Ćwiczenie 10. Ustalenie statusu komunikacji znaleziska przypadkowego
+
+W prospektywnym projekcie poprawy jakości [18] oceniono wdrożenie ujednoliconego formatu opisu przypadkowo wykrytych zmian nadnerczy. Spośród 4995 badań obrazowych w 200 odnotowano nowe takie znalezisko. Odsetek dalszej oceny w podstawowej opiece zdrowotnej był wyższy w grupie z zastosowanym formatem raportu (53,7%) niż bez niego (36,3%). Badanie dotyczyło określonego programu wieloelementowego, a nie samodzielnego efektu formularza na stan zdrowia. Nie można z różnicy odsetków wyprowadzać indywidualnej prognozy ani dobierać badań dla uczestników. W ćwiczeniu analizujemy wyłącznie fikcyjne opisy: wynik, adresata, przekazanie i potwierdzony status dalszego kontaktu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| OB7 | 4995 badań nazwano liczbą nowych znalezisk. | Zachowaj właściwą jednostkę i liczebność. |
+| OB8 | Zapis zalecenia uznano za wykonanie konsultacji. | Rozdziel plan, przekazanie i wykonanie. |
+| OB9 | Różnicę 17,4 punktu procentowego uznano za poprawę zdrowia. | Przywróć rzeczywisty punkt końcowy. |
+| OB10 | Wynik projektu przypisano każdej placówce i metodzie. | Zapisz zakres badania. |
+| OB11 | Brak odpowiedzi osoby uznano za odmowę. | Oznacz niewiadomą, nie przypisuj intencji. |
+| OB12 | W realnym nagłym zagrożeniu oczekuje się na potwierdzenie raportu. | Natychmiast wezwać właściwą pomoc. |
+
+**Rachunek:** 200/4995 ≈ 4,0% badań ze wskazanym nowym znaleziskiem. 53,7 − 36,3 = 17,4 punktu procentowego różnicy raportowanego wskaźnika dalszego kontaktu. Nie są to dane o rozpowszechnieniu choroby w populacji ani o skuteczności terapii. Zachowaj dokładną metrykę źródła i ograniczenie. H5P pozostaje powiązany.
+
 ## 20. Pytania kontrolne
 
 1. Jaka jest różnica między obrazowaniem anatomicznym a czynnościowym?
@@ -866,6 +881,8 @@ Wynik testu nie potwierdza uprawnień do wykonywania ani interpretowania badań 
 
 16. ICRP. [Diagnostic Reference Levels in Medical Imaging, Publication 135](https://www.icrp.org/publication.asp?id=ICRP+Publication+135), 2017, EN, pkt 358, 362, 419.
 17. IAEA. [Radiation Protection and Safety in Medical Uses of Ionizing Radiation, SSG-46](https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf#page=28), 2018, EN, pkt 2.18–2.19. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów.
+
+18. A Standardized Radiology Template Improves Incidental Adrenal Mass Follow-Up: A Prospective Effectiveness and Implementation Study. [PMID 36521629](https://pubmed.ncbi.nlm.nih.gov/36521629/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja kliniczna otwarta.
 
 **Uwaga bibliograficzna:** przed wykorzystaniem zaleceń w praktyce należy sprawdzić najnowszą wersję dokumentu, lokalne procedury, aktualną rejestrację preparatów i przepisy krajowe. Daty aktualizacji strony internetowej nie muszą być datą wydania wszystkich rozdziałów danego podręcznika.
 
