@@ -1308,3 +1308,21 @@ Wyłącznie fikcyjne metryki, bez pobierania próbek, zmiany leczenia lub samodz
 | CA6 | Fikcyjna karta opisuje ciężkie nagłe pogorszenie i zaburzenia świadomości. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
 
 W 25 fikcyjnych raportach 18 określa rodzaj wyniku, 16 warunki pomiaru, 13 oba pola. Oba: 52%; co najmniej jedno: 84%; cztery bez żadnego. To audyt metryki, nie ocena poziomu wapnia. Po dwa punkty za kartę i cztery za obliczenia oraz ograniczenie. [H5P: cztery pola metryki wapnia](h5p/04_07_cztery_pola_metryki_wapnia.h5p) — cztery hotspoty, cztery obrazy, autorski GIF 3,2 s bez zapętlenia, trzy pytania i objaśnienia. Alternatywa: tabela. Test Moodle i przegląd kliniczny otwarte.
+
+
+## 29. Pracownia porównywania miar zgodności wyników w geriatrii
+
+W holenderskim badaniu obserwacyjnym obejmującym 876 pacjentów geriatrycznych [22] porównano kategorie uzyskane na podstawie wapnia zjonizowanego i wapnia całkowitego przeliczanego względem albuminy. Współczynnik korelacji Pearsona wynosił 0,743, natomiast kappa Cohena 0,213. Pierwsza miara opisuje siłę związku liniowego wartości, druga zgodność kategorii z uwzględnieniem zgodności oczekiwanej przypadkowo. Nie są zamienne. W badaniu rozbieżności były częstsze w niektórych podgrupach. Nie wolno przenosić ich wielkości na wszystkich pacjentów ani na inne metody laboratoryjne. W warsztacie nie wyznaczamy kategorii dla rzeczywistych osób.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| CA7 | Korelacja 0,743 została nazwana zgodnością 74,3% wyników. | Rozdziel korelację i odsetek zgodności. |
+| CA8 | Kappa 0,213 została przedstawiona jako odsetek poprawnych wyników. | Kappa uwzględnia zgodność oczekiwaną przypadkowo. |
+| CA9 | Dane geriatryczne przeniesiono na dzieci. | Zachowaj populację odniesienia i ograniczenia. |
+| CA10 | Dwa pomiary nazwano jedną metodą. | Zapisz rodzaj wyniku i jego metrykę. |
+| CA11 | Brak albuminy zastąpiono domysłem. | Nie twórz niepotwierdzonego wyniku. |
+| CA12 | W realnym zagrożeniu oczekuje się na obliczenie. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w fikcyjnej tablicy dwóch kategorii 18 z 24 par oznaczeń ma identyczną kategorię. Zgodność surowa wynosi 75%; bez liczebności brzegowych nie da się ustalić kappa. To ćwiczenie rachunkowe na symbolach A i B, nie ocena gospodarki wapniowej. H5P pozostaje powiązany; niezależna recenzja kliniczna i test Moodle otwarte.
+
+22. Suryapranata AS i wsp. Discrepancies in corrected calcium versus ionised calcium in a geriatric population: an observational study. Age Ageing. 2024;53(4):afae072. [PMID 38610061](https://pubmed.ncbi.nlm.nih.gov/38610061/), DOI 10.1093/ageing/afae072, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
