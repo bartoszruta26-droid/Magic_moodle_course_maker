@@ -164,6 +164,21 @@ W *Fratelli tutti* 118–120 [9] Franciszek rozwija nauczanie o równej godnośc
 
 **Warsztat:** opracuj plan korzystania z fikcyjnej biblioteki materiałów szkoleniowych. Wskaż wspólny cel, jawne kryteria, zasady korzystania i osobę odpowiedzialną za wyjaśnienie trudności. Nie stosuj danych rzeczywistych ani nie wymuszaj deklaracji wiary. H5P pozostaje powiązany.
 
+## 13. Pracownia J. Rozwój i sprawiedliwość ponad granicami
+
+W *Fratelli tutti* 121–123 [10] Franciszek akcentuje niezbywalną godność osób niezależnie od miejsca pochodzenia i płci. Rozwój gospodarczy ma służyć człowiekowi oraz uwzględniać środowisko, a przedsiębiorczość powinna otwierać możliwości rozwoju również innym osobom. W zadaniach szkolnych i zawodowych omawiamy tę perspektywę poprzez przejrzyste kryteria dostępu do szkolenia, wsparcia i uczenia się. Jest to nauczanie moralne, nie samodzielny przepis rozstrzygający warunki zatrudnienia lub odpowiedzialność prawną. Nie wykorzystujemy osobistych doświadczeń uczestników bez ich zgody.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| SP55 | Dostęp do materiału uzależniono od miejsca urodzenia. | Oceń sprawiedliwość kryterium i usuń nieuzasadnioną barierę. |
+| SP56 | Wynik szkolenia powiązano z płcią, nie wykonaniem zadania. | Stosuj adekwatne kryteria. |
+| SP57 | Wzrost przychodów uznano za jedyny cel rozwoju. | Rozważ również godność ludzi i środowisko. |
+| SP58 | Ogólne nauczanie moralne nazwano decyzją sądu. | Rozdziel porządki i kompetencje. |
+| SP59 | Pracownika zmuszono do ujawnienia prywatnej sytuacji. | Chroń dobrowolność i prywatność. |
+| SP60 | Zapowiedź szkolenia uznano za potwierdzenie dostępu. | Zachowaj odrębne etapy. |
+
+**Warsztat:** opracuj modelowy plan dostępu do szkolenia dla zróżnicowanej grupy, wskazując cel, kryteria, formę wyjaśnienia i sposób potwierdzenia rezultatu. Nie przypisuj ludziom potrzeb na podstawie pochodzenia ani nie oceniaj ich wiary. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1807. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN, odczyt 30.12.2026.
@@ -182,3 +197,5 @@ W *Fratelli tutti* 118–120 [9] Franciszek rozwija nauczanie o równej godnośc
 8. Franciszek. *Fratelli tutti*, 114–117. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. Franciszek. *Fratelli tutti*, 118–120. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. Franciszek. *Fratelli tutti*, 121–123. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
