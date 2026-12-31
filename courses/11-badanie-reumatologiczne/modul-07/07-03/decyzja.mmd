@@ -1,0 +1,10 @@
+flowchart TD
+ A["Wizyta reumatologiczna"] --> B{"Nowy ucisk z dusznością i zimnym potem?"}
+ B -->|Tak| C["Przerwij badanie i wezwij pomoc"]
+ C --> D{"Brak reakcji i brak prawidłowego oddechu?"}
+ D -->|Tak| E["RKO i AED zgodnie z poleceniami"]
+ D -->|Nie| F["Obserwuj reakcję i oddech do przyjazdu pomocy"]
+ F -->|Pogorszenie| D
+ B -->|Nie| G{"Inne objawy alarmowe?"}
+ G -->|Tak| C
+ G -->|Nie| H["Badanie układu krążenia i ocena ryzyka"]
