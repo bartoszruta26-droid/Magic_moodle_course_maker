@@ -125,6 +125,21 @@ Kocak i wsp. [11] analizowali retrospektywnie trzy zbiory obrazowe obejmujące p
 
 **Warsztat:** opracuj metrykę trzech fikcyjnych segmentacji tego samego obiektu; oznacz wersję, autorstwo, modalność i sposób porównania. Nie wykonuj segmentacji danych pacjentów i nie dobieraj czynności klinicznych. H5P pozostaje powiązany.
 
+## 10. Pracownia H — kompletność raportowania i zewnętrzna walidacja
+
+Won i wsp. [12] przeanalizowali jakość raportowania dwudziestu badań radiomicznych dotyczących gruczolaków przysadki, wykorzystując RQS i TRIPOD. Zewnętrzną walidację przeprowadzono w dwóch badaniach. Autorzy odnotowali także luki dotyczące udostępniania kodu i danych oraz oceny powtarzalności i użyteczności klinicznej. Przegląd z 2022 r. opisuje zestaw prac w danym okresie, nie wszystkie późniejsze publikacje. Kompletność raportowania nie jest miarą trafności klinicznego rozpoznania. Brak dokumentacji danego etapu może ograniczać możliwość niezależnej weryfikacji, ale nie zawsze dowodzi, że etap nie został wykonany.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OB25 | 2/20 badań z walidacją nazwano 10% trafnych rozpoznań. | Rozdziel jednostki i rodzaje miar. |
+| OB26 | Podział jednego zbioru na trening i test uznano automatycznie za walidację zewnętrzną. | Ustal pochodzenie zestawu. |
+| OB27 | Brak opisu kodu nazwano dowodem braku oprogramowania. | Rozróżnij brak raportu i brak czynności. |
+| OB28 | Wskaźnik RQS utożsamiono z czułością. | Wskaż przedmiot oceny. |
+| OB29 | Przegląd z 2022 r. nazwano aktualnym stanem całej literatury. | Zachowaj datę i zakres. |
+| OB30 | Wynik audytu wykorzystano do kwalifikacji pacjenta do leczenia. | Pozostaw decyzję właściwemu zespołowi. |
+
+**Warsztat:** 2/20 × 100 = 10% publikacji z odnotowaną walidacją zewnętrzną. Opracuj metrykę fikcyjnego raportu: populacja, pochodzenie danych, wersja narzędzia i możliwość niezależnego sprawdzenia. Nie wykonuj analizy obrazów pacjentów ani nie dobieraj procedur medycznych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. ETA. [Clinical Practice Guidelines for thyroid nodule management](https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/). 2023.
@@ -142,5 +157,7 @@ Kocak i wsp. [11] analizowali retrospektywnie trzy zbiory obrazowe obejmujące p
 10. Paquier Z, Chao SL, Acquisto A i wsp. Radiomics software comparison using digital phantom and patient data: IBSI-compliance does not guarantee concordance of feature values. Biomed Phys Eng Express. 2022;8(6). [PMID 36049399](https://pubmed.ncbi.nlm.nih.gov/36049399/), DOI 10.1088/2057-1976/ac8e6f. Odczyt 31.12.2026.
 
 11. Kocak B, Yardimci AH, Nazli MA i wsp. REliability of consensus-based segMentatIoN in raDiomic feature reproducibility (REMIND): A word of caution. Eur J Radiol. 2023;165:110893. [PMID 37285646](https://pubmed.ncbi.nlm.nih.gov/37285646/), DOI 10.1016/j.ejrad.2023.110893. Odczyt 31.12.2026.
+
+12. Won SY, Lee N, Park YW i wsp. Quality reporting of radiomics analysis in pituitary adenomas: promoting clinical translation. Br J Radiol. 2022;95(1139):20220401. [PMID 36018049](https://pubmed.ncbi.nlm.nih.gov/36018049/), DOI 10.1259/bjr.20220401. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 *Przed publikacją: niezależna recenzja kliniczna i radiologiczna oraz próba importu Moodle.*
