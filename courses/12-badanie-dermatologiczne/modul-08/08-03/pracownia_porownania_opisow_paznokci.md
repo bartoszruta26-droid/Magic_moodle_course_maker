@@ -122,9 +122,24 @@ Bigge i Bigge [6] w przeglądzie z 2026 r. uwzględnili 97 raportów, z których
 
 **Warsztat:** 16,6 − 16,2 = 0,4 punktu procentowego różnicy przedstawionych median. To nie jest efekt kliniczny ani miara poprawy zdrowia. Przygotuj metrykę źródła, jednostki, zakresu i ograniczeń. Nie pobieraj ani nie przetwarzaj próbek. H5P pozostaje powiązany.
 
+## 3.6. Stacja H — konsensus ekspertów a miary wyników
+
+Projekt CONSONANCE [7] wykorzystał ankietę wśród członków European Nail Society do przygotowania rekomendacji dotyczących oceny dystalnej i bocznej grzybicy podpaznokciowej w warunkach niespecjalistycznych oraz kierowania do specjalisty. Wnioski odróżniają ocenę wyglądu paznokcia od informacji mykologicznych; za istotne uznano oba rodzaje informacji przy określaniu wyleczenia. Ankieta ekspertów nie jest randomizowaną próbą skuteczności terapii. Nie wszystkie stany powodujące zmianę wyglądu paznokcia są infekcjami, a sam opis nie rozstrzyga ich etiologii. W kursie analizujemy wyłącznie dokumenty modelowe.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| PN37 | Konsensus oparty na ankiecie nazwano próbą randomizowaną. | Wskaż rodzaj źródła. |
+| PN38 | Zmianę wyglądu utożsamiono z wynikiem mykologicznym. | Zachowaj osobne rodzaje danych. |
+| PN39 | Zalecenia dotyczące jednej postaci choroby rozszerzono na każdą zmianę paznokcia. | Uwzględnij zakres. |
+| PN40 | Brak kontroli wyniku laboratoryjnego uznano za potwierdzenie wyleczenia. | Zapisz brak danych. |
+| PN41 | Harmonogram szkoleniowy ma zastąpić ocenę specjalisty. | Zachowaj granice kompetencji. |
+| PN42 | Na podstawie wyglądu kursant ma wybrać lek. | Nie dokonuj takiej oceny ani wyboru terapii. |
+
+**Warsztat:** przygotuj modelowy opis dokumentu, w którym odnotowano zmianę wyglądu, ale nie ma danych mykologicznych. Zapisz osobno informację, brak oraz pytanie do osoby uprawnionej do dalszej oceny. Nie pobieraj ani nie przetwarzaj próbek. H5P pozostaje powiązany.
+
 ## 4. Samoocena
 
-[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN36. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
+[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN42. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
 
 Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie granic wnioskowania. Nie ocenia się wyglądu ani zdrowia uczestników. Docelowo 2500–3500 słów, co najmniej połowa praktyki; niezależna recenzja dermatologiczna pozostaje wymagana.
 
@@ -141,3 +156,5 @@ Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie gra
 5. Gupta AK, Nakrieko KA. Onychomycosis Infections: Do Polymerase Chain Reaction and Culture Reports Agree? J Am Podiatr Med Assoc. 2017;107(4):280–286. [PMID 28880601](https://pubmed.ncbi.nlm.nih.gov/28880601/), DOI 10.7547/15-136. Odczyt 31.12.2026.
 
 6. Bigge S, Bigge B. Molecular and Conventional Tests in Onychomycosis: A Systematic Review of Paired Diagnostic Discordance and Clinical Interpretation. Cureus. 2026;18(9):e117135. [PMID 42959638](https://pubmed.ncbi.nlm.nih.gov/42959638/). Odczyt 31.12.2026.
+
+7. Piraccini BM, Starace M, Rubin AI i wsp. Onychomycosis: Recommendations for Diagnosis, Assessment of Treatment Efficacy, and Specialist Referral. The CONSONANCE Consensus Project. Dermatol Ther (Heidelb). 2022;12(4):885–898. [PMID 35262878](https://pubmed.ncbi.nlm.nih.gov/35262878/), DOI 10.1007/s13555-022-00698-x. Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne, niezależna recenzja otwarta.
