@@ -275,6 +275,21 @@ W *Fides et ratio*, nr 87 [11], Jan Paweł II rozróżnia potrzebę odczytania d
 
 **Autokontrola:** wybierz jedno zdanie ze szkicu i dopisz jego metrykę, kontekst, parafrazę oraz podstawę oceny. Zaznacz, czego sam kontekst nie rozstrzyga. Nie modyfikujemy limitu 1000 słów, wagi ani rubryki; dodatkowy warsztat nie wymaga odrębnego oddania pracy.
 
+## 17. Pracownia: wykonalność techniczna i moralna ocena działania
+
+W *Fides et ratio*, nr 88 [12] Jan Paweł II krytykuje scjentyzm jako stanowisko odmawiające wartości innym rodzajom poznania niż nauki ścisłe. Wskazuje także problem utożsamiania możliwości działania z jego dopuszczalnością moralną. Nie wynika z tego odrzucenie badań naukowych lub techniki, lecz potrzeba rozpoznania właściwego zakresu metody i odrębnych przesłanek etycznych. W eseju należy jasno oddzielić empiryczne ustalenie możliwości od oceny normatywnej. Żadna ogólna teza nie zastępuje odpowiedzialnej analizy konkretnego działania.
+
+| Karta | Modelowy zapis w eseju | Korekta |
+|---|---|---|
+| A47 | Możliwość skopiowania danych nazwano prawem do ujawnienia. | Odróżnij wykonalność od uprawnienia. |
+| A48 | Krytykę scjentyzmu uznano za krytykę każdej nauki. | Zachowaj przedmiot krytyki źródła. |
+| A49 | Brak pomiaru uznano za wystarczający argument moralny. | Podaj adekwatne uzasadnienie. |
+| A50 | Skuteczność techniczną nazwano dowodem etycznej słuszności. | Rozdziel przesłanki. |
+| A51 | Własną ocenę przedstawiono jako bezpośrednią wypowiedź encykliki. | Oznacz interpretację. |
+| A52 | Ocena pracy ma zależeć od zgody z autorem. | Oceniaj rekonstrukcję i uzasadnienie. |
+
+**Autokontrola:** przygotuj neutralny przykład, np. możliwość udostępnienia pliku i odrębne pytanie o zgodę jego autora. Ustal, z czego wynika twierdzenie o możliwości, a z czego ocena dopuszczalności. Nie wykorzystuj realnych danych. Nie modyfikujemy rubryki, limitu 1000 słów ani wagi; warsztat jest pomocą, nie dodatkowym obowiązkiem. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
@@ -295,5 +310,7 @@ W *Fides et ratio*, nr 87 [11], Jan Paweł II rozróżnia potrzebę odczytania d
 10. Jan Paweł II. [Fides et ratio, nr 84](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 30.12.2026. Parafraza i autorskie przykłady.
 
 11. Jan Paweł II. [Fides et ratio, nr 87](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 31.12.2026. Parafraza i autorskie przykłady.
+
+12. Jan Paweł II. [Fides et ratio, nr 88](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 **Status:** brak niezależnej recenzji i testu importu Moodle; diagram ma opis alternatywny.
