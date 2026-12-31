@@ -138,6 +138,21 @@ Krakow i wsp. [8] analizowali ankietę HINTS z 2018 r., obejmującą 3504 respon
 
 **Ćwiczenie:** w modelowych 20 kartach 12 zawiera odnotowaną rozmowę, osiem potwierdzenie źródła, sześć oba. Oba: 30%; co najmniej jedno: 70%. To kompletność fikcyjnych zapisów, nie ryzyko choroby. H5P pozostaje powiązany.
 
+## Stacja K. Elektroniczny wpis a potwierdzona informacja
+
+W pilotażowym badaniu porównano trzy sposoby elektronicznego zebrania historii rodzinnej w placówkach podstawowej opieki zdrowotnej [9]: system telefoniczny, komputer w poczekalni i bezpieczny portal. W trzech ramionach interwencji uczestniczyły 663 osoby, a w placówce porównawczej 296. Odsetki nowego zapisu w kodowanym polu dokumentacji wyniosły 7,5%, 20,3% oraz 23,1%, wobec 1,7% w placówce porównawczej. Przydział sposobu rejestracji następował według placówki, która mogła różnić się od pozostałych własnymi cechami. Nie porównujemy automatycznie tych odsetków jako dowodów klinicznej wyższości portalu. Nowy zapis nie jest tożsamy z potwierdzonym rozpoznaniem, nawet gdy przeszedł techniczną walidację.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FH49 | Zapis automatyczny opisano jako zatwierdzoną diagnozę. | Rozdziel transfer, źródło i ocenę. |
+| FH50 | Odsetek wpisów utożsamiono z odsetkiem chorób. | Zachowaj rzeczywisty punkt końcowy. |
+| FH51 | Różnice placówek pominięto przy porównaniu. | Oznacz ograniczenie projektu. |
+| FH52 | Brak dostępu do portalu uznano za odmowę odpowiedzi. | Zapewnij równoważny sposób komunikacji. |
+| FH53 | Zgłoszenie rodzinne nadpisało potwierdzony wpis. | Zachowaj pochodzenie obu wersji. |
+| FH54 | Wymagano danych prawdziwych bliskich w ćwiczeniu. | Stosuj wyłącznie fikcyjne informacje. |
+
+**Ćwiczenie:** różnica 23,1% i 1,7% wynosi 21,4 punktu procentowego i dotyczy raportowania. Przygotuj fikcyjną metrykę źródła, daty, autorstwa i statusu weryfikacji. Nie interpretuj indywidualnego ryzyka. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC i MedlinePlus Genetics, odsyłacze w [rozdziale teoretycznym](rozdzial.md). Parafrazy, diagram i scenariusze autorskie.
@@ -155,3 +170,5 @@ Krakow i wsp. [8] analizowali ankietę HINTS z 2018 r., obejmującą 3504 respon
 7. Thompson T, Seo J, Griffith J i wsp. The context of collecting family health history: examining definitions of family and family communication about health among African American women. J Health Commun. 2015;20(4):416–423. [PMID 25730634](https://pubmed.ncbi.nlm.nih.gov/25730634/), DOI 10.1080/10810730.2014.977466. [Profil publikacji Washington University](https://profiles.wustl.edu/en/publications/the-context-of-collecting-family-health-history-examining-definit/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 8. Krakow M, Rising CJ, Trivedi N, Yoon DC, Vanderpool RC. Prevalence and Correlates of Family Cancer History Knowledge and Communication Among US Adults. Prev Chronic Dis. 2020;17:200257. [Artykuł w CDC](https://www.cdc.gov/pcd/issues/2020/20_0257.htm), DOI 10.5888/pcd17.200257. EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. Comparing electronic health record portals to obtain patient-entered family health history in primary care. [PMID 23588670](https://pubmed.ncbi.nlm.nih.gov/23588670/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja kliniczna otwarta.
