@@ -179,6 +179,21 @@ W *Fratelli tutti* 121–123 [10] Franciszek akcentuje niezbywalną godność os
 
 **Warsztat:** opracuj modelowy plan dostępu do szkolenia dla zróżnicowanej grupy, wskazując cel, kryteria, formę wyjaśnienia i sposób potwierdzenia rezultatu. Nie przypisuj ludziom potrzeb na podstawie pochodzenia ani nie oceniaj ich wiary. H5P pozostaje powiązany.
 
+## 14. Pracownia K. Współodpowiedzialność za dostęp do nauki
+
+W *Fratelli tutti* 124–125 [11] godność człowieka i wspólne przeznaczenie zasobów stanowią podstawę refleksji nad współpracą ponad granicami państw i pomiędzy regionami. Franciszek zwraca uwagę na możliwość wspierania rozwoju w miejscu pochodzenia oraz na odpowiedzialność za niewykorzystywanie słabszych społeczności. Przełóżmy tę zasadę na fikcyjny projekt współpracy dwóch szkół zawodowych: jedna dysponuje rozbudowaną biblioteką, druga ma ograniczony dostęp do materiałów. Żadna grupa nie musi rezygnować ze swojej tożsamości, aby uczestniczyć w projekcie. Warunki dostępu nie mogą wynikać z arbitralnej oceny wartości ludzi.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| SP61 | Szkoła partnerska ma otrzymać wyłącznie nieaktualne podręczniki. | Ustal wspólne kryterium przydatności i aktualności. |
+| SP62 | Materiał udostępniono bez licencji na kopiowanie. | Zweryfikuj licencję albo udostępnij legalny odsyłacz. |
+| SP63 | Partnerów zaproszono dopiero po ustaleniu wszystkich zasad. | Zaplanuj wcześniejszą konsultację. |
+| SP64 | Liczbę wysłanych plików przyjęto za liczbę osób przeszkolonych. | Oddziel dostępność zasobów od rezultatów nauki. |
+| SP65 | Różnicę wyposażenia potraktowano jako różnicę wartości osób. | Odróżnij warunki materialne od godności. |
+| SP66 | Wsparcie wymaga publicznego opisu sytuacji rodzinnej. | Zaproponuj alternatywę bez prywatnych danych. |
+
+**Warsztat:** dwa fikcyjne ośrodki planują wspólne zajęcia dla 24 osób. Materiały odebrało 18, a wykonanie zadania potwierdziło 12. Oblicz odsetek odbioru (18/24 = 75%) i wykonania (12/24 = 50%). Wyjaśnij, dlaczego dane nie dowodzą przyczyny różnicy. Zaproponuj jedno wspólne kryterium merytoryczne, dostępny sposób przekazu i dobrowolny kanał informacji zwrotnej. Nie stosuj tych zasad jako samodzielnego rozstrzygnięcia prawnego. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1807. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN, odczyt 30.12.2026.
@@ -199,3 +214,5 @@ W *Fratelli tutti* 121–123 [10] Franciszek akcentuje niezbywalną godność os
 9. Franciszek. *Fratelli tutti*, 118–120. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 10. Franciszek. *Fratelli tutti*, 121–123. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Franciszek. *Fratelli tutti*, 124–125. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusze i liczby fikcyjne.
