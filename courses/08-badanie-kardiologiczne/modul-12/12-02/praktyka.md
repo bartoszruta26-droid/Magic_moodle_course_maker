@@ -119,6 +119,21 @@ Jang i wsp. [7] oceniali powtarzalność cech radiomicznych mięśnia sercowego 
 
 **Ćwiczenie:** w fikcyjnej tabeli 20 cech osiem spełnia warunek A, 12 warunek B i sześć oba. Oba: 30%; co najmniej jeden: 14/20 = 70%. Dane abstrakcyjne opisują kryteria techniczne, nie stan serca. W metryce wskaż rodzaj sekwencji, obszar, oceniającego, kryterium i ograniczenie. H5P pozostaje powiązany.
 
+## 10. Stacja H — zgodność między aparatami a powtórzenie analizy
+
+Yamlome i Jordan [8] analizowali retrospektywnie 45 par map T1 uzyskanych u 15 zdrowych ochotników przy użyciu aparatów o różnej indukcji pola magnetycznego. Wyodrębniono 1023 cechy radiomiczne. W badaniu odróżniono powtórne wyznaczanie obszaru przy tym samym polu od porównania między aparatami. Wśród cech analizowanych pomiędzy aparatami tylko 7% wykazywało dobrą odtwarzalność według przyjętej klasyfikacji. Nie jest to odsetek poprawnych obrazów ani prawidłowych rozpoznań. Wynik dotyczy określonej analizy i zdrowych uczestników. Nie pozwala orzekać o stanie serca na podstawie samego współczynnika zgodności.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| MR37 | 45 par map uznano za 45 unikatowych osób. | Rozdziel jednostki projektu. |
+| MR38 | Powtarzalność segmentacji przeniesiono na każdy aparat. | Zachowaj odrębne warunki porównania. |
+| MR39 | 7% nazwano czułością diagnostyczną. | To udział cech w kategorii odtwarzalności. |
+| MR40 | Zmianę aparatu pominięto w metryce. | Oznacz źródło i warunki. |
+| MR41 | Zgodność cech uznano za dowód skutecznej terapii. | Oddziel miary techniczne od klinicznych. |
+| MR42 | W realnym zagrożeniu oczekuje się na obliczenie. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** modelowych 15 par opisano czterema polami: urządzenie, wersja analizy, zakres obszaru i status porównania. Ustal, których brak, nie wykonując segmentacji. Nie przenoś niepotwierdzonych danych do raportu. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Schulz-Menger J i wsp. Standardized image interpretation and post-processing in cardiovascular magnetic resonance — 2020 update. J Cardiovasc Magn Reson. 2020;22:19. [PMID 32160925](https://pubmed.ncbi.nlm.nih.gov/32160925/), DOI 10.1186/s12968-020-00610-6.
@@ -135,3 +150,5 @@ EN, abstrakty odczytano 30.12.2026. Parafrazy, diagram, animacja i scenariusze a
 6. Böttcher B, Lorbeer R, Stöcklein S i wsp. Global and Regional Test-Retest Reproducibility of Native T1 and T2 Mapping in Cardiac Magnetic Resonance Imaging. J Magn Reson Imaging. 2021;54(6):1763–1772. [PMID 34075646](https://pubmed.ncbi.nlm.nih.gov/34075646/), DOI 10.1002/jmri.27755. EN/Niemcy, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 7. Jang J, Ngo LH, Mancio J i wsp. Reproducibility of Segmentation-based Myocardial Radiomic Features with Cardiac MRI. Radiol Cardiothorac Imaging. 2020;2(3):e190216. [PMID 32734275](https://pubmed.ncbi.nlm.nih.gov/32734275/), DOI 10.1148/ryct.2020190216. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. Yamlome P, Jordan JH. Effect of magnetic field strength and segmentation variability on the reproducibility and repeatability of radiomic texture features in cardiovascular magnetic resonance parametric mapping. Int J Cardiovasc Imaging. 2025;41(2):325–337. [PMID 39776324](https://pubmed.ncbi.nlm.nih.gov/39776324/), DOI 10.1007/s10554-024-03312-7. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
