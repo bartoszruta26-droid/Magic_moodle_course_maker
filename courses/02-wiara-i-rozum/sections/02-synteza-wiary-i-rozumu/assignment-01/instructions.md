@@ -290,6 +290,21 @@ W *Fides et ratio*, nr 88 [12] Jan Paweł II krytykuje scjentyzm jako stanowisko
 
 **Autokontrola:** przygotuj neutralny przykład, np. możliwość udostępnienia pliku i odrębne pytanie o zgodę jego autora. Ustal, z czego wynika twierdzenie o możliwości, a z czego ocena dopuszczalności. Nie wykorzystuj realnych danych. Nie modyfikujemy rubryki, limitu 1000 słów ani wagi; warsztat jest pomocą, nie dodatkowym obowiązkiem. H5P pozostaje powiązany.
 
+## 18. Pracownia: decyzja większości a uzasadnienie normatywne
+
+W *Fides et ratio*, nr 89 [13], Jan Paweł II krytykuje redukcję wyborów do doraźnej skuteczności i pomijanie refleksji etycznej. Wskazuje w tym kontekście problem utożsamiania decyzji większości z moralną dopuszczalnością konkretnego działania. Nie jest to odrzucenie każdego głosowania lub procedury demokratycznej. W eseju należy rozróżnić opis tego, co zostało przyjęte zgodnie z regułą głosowania, od oceny moralnej treści decyzji. Obie racje wymagają właściwych przesłanek i respektowania osób, których dotyczą.
+
+| Karta | Modelowy zapis w eseju | Korekta |
+|---|---|---|
+| A53 | Większość poparła propozycję, więc uznano ją za moralnie słuszną. | Uzasadnij ocenę etyczną odrębnie. |
+| A54 | Brak jednomyślności nazwano sprzecznością logiczną. | Rozróżnij różnicę opinii i formę argumentów. |
+| A55 | Krytykę redukcji etyki nazwano negacją każdej demokracji. | Zachowaj przedmiot krytyki źródła. |
+| A56 | Z wyniku głosowania wyprowadzono ocenę godności mniejszości. | Nie utożsamiaj wyboru z wartością człowieka. |
+| A57 | Własną ocenę nazwano bezpośrednim cytatem. | Oznacz autorską interpretację. |
+| A58 | Ocena eseju zależy od deklaracji religijnej. | Oceniaj jakość argumentacji. |
+
+**Autokontrola:** w fikcyjnej grupie 12 osób osiem wybiera propozycję A. Wynik wynosi 66,7% głosów; nie rozstrzyga samodzielnie moralnej wartości działania. Zapisz osobno regułę proceduralną, opis wyniku i przesłankę normatywną, której należałoby bronić. Nie zmieniaj limitu 1000 słów, rubryki ani wagi zadania. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
@@ -312,5 +327,7 @@ W *Fides et ratio*, nr 88 [12] Jan Paweł II krytykuje scjentyzm jako stanowisko
 11. Jan Paweł II. [Fides et ratio, nr 87](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 31.12.2026. Parafraza i autorskie przykłady.
 
 12. Jan Paweł II. [Fides et ratio, nr 88](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+13. Jan Paweł II. [Fides et ratio, nr 89](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 **Status:** brak niezależnej recenzji i testu importu Moodle; diagram ma opis alternatywny.
