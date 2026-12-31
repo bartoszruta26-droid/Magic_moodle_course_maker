@@ -159,9 +159,24 @@ Van der Veer i wsp. [10] zrekrutowali 131 osób z wybranymi chorobami mięśniow
 
 **Ćwiczenie:** 104/131 ≈ 79,4% osób znalazło się w pełnej próbie. Na jedną osobę w tej próbie przypadało średnio około 21 rysunków (2185/104). Nie są to dane o intensywności bólu ani dowód kompletności każdego uczestnika. W fikcyjnym raporcie oznacz czas, wersję, jednostkę i ograniczenie. H5P pozostaje powiązany.
 
+## 7.4. Pracownia J — akceptowalność zapisu a właściwości pomiarowe
+
+Ali i wsp. [11] oceniali wykonalność oraz akceptowalność codziennych cyfrowych opisów bólu przez 30 dni. W grupie 104 osób średnia liczba wypełnionych zapisów wynosiła około 21. Spośród 96 osób, które odpowiedziały na końcowy kwestionariusz, 89 wskazało łatwość sporządzania rysunku. Zbliżona próba, narzędzie i powiązanie publikacji [10,11] wskazują na tę samą lub pokrywającą się grupę, więc nie sumujemy ich jako 208 niezależnych uczestników. Łatwość użycia jest odrębną własnością od trafności pomiaru, a brak formularza nie oznacza braku dolegliwości. Nie wykorzystujemy opisanych narzędzi do oceny uczestników.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO55 | 89 odpowiedzi nazwano 93% wszystkich zrekrutowanych osób. | Mianownikiem kwestionariusza końcowego jest 96. |
+| BO56 | Łatwość użycia nazwano potwierdzeniem trafności klinicznej. | Oddziel akceptowalność i właściwości pomiarowe. |
+| BO57 | Dwie powiązane próby dodano bez sprawdzenia. | Nie zakładaj niezależności. |
+| BO58 | Brak wpisu nazwano dniem bez bólu. | Zachowaj status nieustalony. |
+| BO59 | Zależność grupową przypisano osobistej motywacji konkretnej osoby. | Nie przypisuj intencji. |
+| BO60 | Wynik ankiety uznano za wskazanie do terapii. | Decyzję pozostaw uprawnionemu zespołowi. |
+
+**Ćwiczenie:** 89/96 ≈ 92,7%, a 89/104 ≈ 85,6%. Pierwsza wartość opisuje odpowiedzi końcowe, druga udokumentowane wskazanie łatwości w całej analizowanej grupie. Nie wiadomo, jak oceniłyby narzędzie osoby bez końcowej odpowiedzi. Osobno opisz kompletność, użyteczność i ograniczenie danych. H5P pozostaje powiązany.
+
 ## 8. Samoocena H5P
 
-[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO54. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO60. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakresu interpretacji. Nie wykonuje się rzeczywistych badań ani nie wyznacza progów, diagnozy czy leczenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
@@ -184,5 +199,7 @@ Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakres
 9. Murphy DA, Ali SM, Boudreau SA i wsp. Summary and Analysis of Digital Pain Manikin Data in Adults With Pain Experience: Scoping Review. J Med Internet Res. 2025;27:e69360. [PMID 40844827](https://pubmed.ncbi.nlm.nih.gov/40844827/), DOI 10.2196/69360. Wielka Brytania/Dania, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 10. van der Veer SN, Ali SM, Yu Z i wsp. Reliability, validity, and responsiveness of a smartphone-based manikin to support pain self-reporting. Pain Rep. 2024;9(2):e1131. [PMID 38375091](https://pubmed.ncbi.nlm.nih.gov/38375091/), DOI 10.1097/PR9.0000000000001131. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Ali SM, Selby DA, Bourke D i wsp. Feasibility and acceptability to use a smartphone-based manikin for daily longitudinal self-reporting of chronic pain. Digit Health. 2023;9:20552076231194544. [PMID 37599898](https://pubmed.ncbi.nlm.nih.gov/37599898/). DOI 10.1177/20552076231194544. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Parafrazy, przykłady, diagram i grafiki autorskie; bez reprodukcji map klinicznych. Main i rozdział oryginalny niezmienione. Recenzja kliniczna i test Moodle otwarte.
