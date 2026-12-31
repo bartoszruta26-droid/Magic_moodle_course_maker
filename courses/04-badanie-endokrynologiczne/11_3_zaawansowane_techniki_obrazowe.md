@@ -78,7 +78,7 @@ W pracy Whybra i wsp. [8] w ramach IBSI porównywano implementacje filtrów stos
 
 **Rachunek:** w abstrakcyjnym modelu 12 konfiguracji ma udokumentowaną wersję algorytmu, 10 ma opis metody wstępnego przetwarzania, osiem oba pola. Przy 16 konfiguracjach kompletność obu pól wynosi 50%; co najmniej jednego 14/16 = 87,5%. Nie oznacza to odsetka klinicznie poprawnych wyników. Uczestnik przygotowuje czteropolową metrykę: metoda, warunki, jednostka, granica wnioskowania. Nie obsługujemy obrazów pacjentów ani nie skanujemy uczestników.
 
-**Samoocena:** [H5P — cztery pola opisu obrazowania](h5p/11_03_cztery_pola_opisu_obrazowania.h5p), trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana 3,2 s. Karty OB1–OB42 stanowią alternatywę tekstową. Import, działanie bibliotek H5P i dostępność pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów.
+**Samoocena:** [H5P — cztery pola opisu obrazowania](h5p/11_03_cztery_pola_opisu_obrazowania.h5p), trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana 3,2 s. Karty OB1–OB48 stanowią alternatywę tekstową. Import, działanie bibliotek H5P i dostępność pozostają do sprawdzenia. Cel objętości 2500–3500 słów osiągnięty; recenzja otwarta.
 
 ## 7. Pracownia E — zgodność implementacji a zamienność wyników
 
@@ -170,6 +170,21 @@ W retrospektywnym badaniu Sathya i wsp. [14] wykorzystano obrazy MRI 222 osób z
 
 **Warsztat:** 73/222 ≈ 32,9% przypadków w zbiorze testowym; 149/222 ≈ 67,1% w treningowym. Proporcje podziału danych nie są wskaźnikami trafności modelu. Przygotuj metrykę zakresu pytania, pochodzenia danych, miary i niewiadomej. H5P pozostaje powiązany; nie przetwarzamy obrazów pacjentów i nie dokonujemy decyzji klinicznych.
 
+## 13. Pracownia K — zbiorcze oszacowanie a zmienność między badaniami
+
+Fusco i wsp. [15] w metaanalizie z 2026 r. uwzględnili 14 prac poświęconych predykcji konsystencji gruczolaków przysadki metodami radiomiki MRI. Zbiorcze AUC wynosiło 0,86 (95% CI 0,76–0,92), a I² wynosiło 92,45%. Wysoka heterogeniczność wskazuje na istotną zmienność między wynikami analizowanych prac; nie jest odsetkiem nieprawidłowych rozpoznań. Autorzy wskazali ponadto ograniczoną walidację zewnętrzną i możliwość wpływu małych badań. Wartość zbiorcza nie gwarantuje identycznego działania w każdym ośrodku ani przy każdym ustawieniu metody. Przeglądy [13,15] mogą obejmować wspólne badania, dlatego nie sumujemy ich liczebności. Analizowany punkt końcowy dotyczył konsystencji guza, a nie wszystkich cech klinicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OB43 | AUC 0,86 zapisano jako 86% pewności rozpoznania jednej osoby. | Rozróżnij miarę zbiorczą i indywidualny wynik. |
+| OB44 | I² 92,45% nazwano częstością błędów. | Rozpoznaj miarę heterogeniczności. |
+| OB45 | Przedział ufności uznano za zakres działania każdego modelu. | Wskaż przedmiot estymacji. |
+| OB46 | Dane z konsystencji guza przypisano predykcji wszystkich innych cech. | Zachowaj właściwe pytanie. |
+| OB47 | Wysoki wynik zbiorczy uznano za dowód gotowości do wdrożenia. | Uwzględnij ograniczenia walidacji. |
+| OB48 | Przeglądy z możliwym nakładaniem danych dodano do jednego mianownika. | Sprawdź wspólne publikacje. |
+
+**Warsztat:** rozpiętość raportowanego przedziału AUC to 0,92 − 0,76 = 0,16. Nie jest różnicą skuteczności leczenia. Przygotuj schemat porównania czterech modelowych prac z odrębnymi polami populacji, definicji punktu końcowego, źródła walidacji, miary i niepewności. Wyjaśnij, dlaczego samo uśrednienie wartości nie wystarcza do ustalenia przydatności w nowym ośrodku z inną populacją i odmiennym protokołem obrazowania. Nie przetwarzamy rzeczywistych obrazów, nie projektujemy decyzji klinicznych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. ETA. [Clinical Practice Guidelines for thyroid nodule management](https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/). 2023.
@@ -193,5 +208,7 @@ W retrospektywnym badaniu Sathya i wsp. [14] wykorzystano obrazy MRI 222 osób z
 13. Agosti E, Mangili M, Panciani PP i wsp. Radiomics in Pituitary Adenomas: A Systematic Review of Clinical Applications and Predictive Models. J Clin Med. 2025;14(18):6595. [PMID 41010799](https://pubmed.ncbi.nlm.nih.gov/41010799/), DOI 10.3390/jcm14186595. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 14. Sathya A, Goyal-Honavar A, Chacko AG i wsp. Is radiomics a useful addition to magnetic resonance imaging in the preoperative classification of PitNETs? Acta Neurochir (Wien). 2024;166:91. [PMID 38376544](https://pubmed.ncbi.nlm.nih.gov/38376544/), DOI 10.1007/s00701-024-05977-4. Indie, EN; odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
+15. Fusco G, Caiazza C, Cuocolo R i wsp. Radiomics-based prediction of pituitary adenoma consistency: a systematic review and meta-analysis. Radiol Med. 2026;131:1841–1851. [PMID 42758236](https://pubmed.ncbi.nlm.nih.gov/42758236/), DOI 10.1007/s11547-026-02281-2. Włochy, EN; odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 *Przed publikacją: niezależna recenzja kliniczna i radiologiczna oraz próba importu Moodle.*
