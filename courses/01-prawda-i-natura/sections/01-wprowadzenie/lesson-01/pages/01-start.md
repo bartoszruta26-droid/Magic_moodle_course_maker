@@ -122,6 +122,21 @@ Podręcznik [OpenStax, Introduction to Philosophy, §5.4](https://openstax.org/b
 
 **Ćwiczenie:** ułóż po jednym neutralnym przykładzie każdego rodzaju wnioskowania na fikcyjnych danych o terminach spotkań. Wskaż, które wnioski wymagają dalszego sprawdzenia. Nie używaj rzeczywistych danych ani nie oceniaj światopoglądu. Źródło EN, odczyt 31.12.2026; parafraza i przykłady własne. Przejścia, H5P i ocenianie pozostają bez zmian.
 
+## Pracownia przed wyborem ścieżki: sprzeczność i zakres twierdzenia
+
+W [OpenStax, §5.1](https://openstax.org/books/introduction-philosophy/pages/5-1-philosophical-methods-for-discovering-truth) omówiono zasadę niesprzeczności: nie można prawdziwie przypisać i zarazem zaprzeczyć temu samemu w tym samym znaczeniu i czasie. W codziennym rozumowaniu pozorna sprzeczność bywa skutkiem zmiany daty, przedmiotu lub definicji. Wyjaśnienie tych różnic jest pierwszym krokiem. Nie należy jednak usuwać rzeczywistej niezgodności przez dowolną zmianę znaczenia słów po fakcie. Przykładowo dwa różne terminy w różnych wersjach harmonogramu mogą być zgodne z historią zmian, lecz różne terminy w tej samej aktualnej wersji wymagają wyjaśnienia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| P31 | „Sala A jest otwarta” o 9:00, „zamknięta” o 19:00. | Różnica czasu; nie musi istnieć sprzeczność. |
+| P32 | „Sala A jest dostępna i niedostępna” w tym samym czasie i sensie. | Rozpoznaj rzeczywistą niezgodność, nie wybieraj bez dowodu. |
+| P33 | Jeden autor mówi o dostępności dla gości, drugi o dostępności dla personelu. | Ustal zakres określenia. |
+| P34 | Dwie wersje ogłoszenia mają różne daty. | Zachowaj wersje i ustal chronologię. |
+| P35 | Wszystkie twierdzenia rozmówcy odrzucono z powodu jednego błędu. | Nie uogólniaj ponad dowody. |
+| P36 | Nie znamy wersji dokumentu, ale nazwano go fałszywym. | Jawnie zapisz brak informacji. |
+
+**Ćwiczenie:** sporządź dwa zdania o fikcyjnej sali: jedną parę pozornie sprzeczną z powodu odmiennych godzin i jedną parę rzeczywiście sprzeczną. Wskaż przedmiot, czas i znaczenie w każdym przykładzie, a potem przygotuj neutralne pytanie wyjaśniające. Źródło EN, odczyt 31.12.2026; parafrazy i przykłady własne. Bez zmian przejść lekcji, H5P ani ocen.
+
 ## Gotowy na początek?
 
 Prawda jest fundamentem, na którym budujemy nasze relacje z Bogiem i innymi ludźmi. Zrozumienie jej natury pomoże Ci lepiej odnaleźć się w świecie pełnym różnych opinii i przekonań.
