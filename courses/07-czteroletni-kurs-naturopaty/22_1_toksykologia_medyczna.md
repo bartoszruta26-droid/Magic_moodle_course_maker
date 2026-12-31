@@ -103,7 +103,7 @@ Portal Pacjent.gov.pl [6] zaleca natychmiastowy kontakt z pomocą medyczną w pr
 
 **Warsztat:** przygotuj cztery fikcyjne pola raportu: pomoc, źródło, czas, status informacji. Oceniaj brak zwłoki, poprawne odnotowanie niewiadomej i bezpieczeństwo. Nie ustalaj typu, dawki ani skutków konkretnej substancji, nie przygotowuj odtrutek.
 
-[H5P — pomoc i przekaz informacji](h5p/22_01_cztery_pola_opisu_podejrzenia_zatrucia.h5p): cztery klikalne punkty, wybór etapów infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty TZ1–TZ6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+[H5P — pomoc i przekaz informacji](h5p/22_01_cztery_pola_opisu_podejrzenia_zatrucia.h5p): cztery klikalne punkty, wybór etapów infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty TZ1–TZ48. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
 ## Pracownia profilaktyki przypadkowych zatruć w domu
 
@@ -195,6 +195,21 @@ WHO [13] podkreśla rolę ośrodków toksykologicznych nie tylko we wspieraniu s
 
 **Warsztat:** opracuj modelowy rejestr dziesięciu hipotetycznych materiałów profilaktycznych. Siedem ma datę aktualizacji, sześć zweryfikowane źródło, pięć oba pola; kompletność wynosi 50%. Nie są to dane dotyczące zatruć ani skuteczności interwencji. Wypisz dwie możliwości poprawienia dostępności komunikatu. Nie omawiaj substancji, ilości, mechanizmów ani czynności leczniczych. H5P pozostaje powiązany.
 
+## Pracownia przejrzystego komunikatu zapobiegawczego
+
+WHO zaleca umieszczanie najważniejszej informacji na początku przekazu i posługiwanie się językiem odpowiednim dla odbiorcy [14]. W profilaktyce zatruć plakat powinien jednoznacznie odróżniać zapobieganie od działania w rzeczywistym zagrożeniu. Nie ukrywamy wskazania do wezwania pomocy pod rozbudowanym wyjaśnieniem. Nie zakładamy, że odbiorca ma dostęp do internetu ani że zna specjalistyczną terminologię. W realnym podejrzeniu zatrucia natychmiast wezwij 112/999, dbaj o bezpieczeństwo i wykonuj polecenia służb.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TZ43 | Najważniejszy komunikat znajduje się na końcu długiej ulotki. | Przenieś go na początek. |
+| TZ44 | Plakat odsyła wyłącznie do kodu QR. | Zachowaj czytelną wersję tekstową. |
+| TZ45 | Znaczenie koloru nie zostało wyjaśnione. | Dodaj jednoznaczny podpis. |
+| TZ46 | Informacja profilaktyczna została nazwana poradą indywidualną. | Rozdziel edukację i profesjonalną pomoc. |
+| TZ47 | Na fikcyjnej karcie pominięto język odbiorców. | Zaplanuj dostępne tłumaczenie. |
+| TZ48 | W sytuacji faktycznego zagrożenia trwa ocena materiału. | Natychmiast wezwij pomoc. |
+
+**Warsztat:** przygotuj dwie wersje fikcyjnego komunikatu, tekstową i graficzną. W obu zachowaj tę samą kolejność: najważniejsze działanie, zakres informacji profilaktycznej, źródło i data kontroli. Porównaj ich czytelność, kompletność i brak zbędnych danych. Nie testuj na rzeczywistych zdarzeniach. Nie identyfikuj substancji ani nie omawiaj metod leczenia. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. World Health Organization. Guidelines for establishing a poison centre [Internet]. 2020 [cyt. 24.12.2026]. https://www.who.int/publications/i/item/9789240009523
@@ -217,5 +232,7 @@ WHO [13] podkreśla rolę ośrodków toksykologicznych nie tylko we wspieraniu s
 12. URPL. [Adresy ośrodków informacji toksykologicznej](https://www.gov.pl/web/urpl/adresy-osrodkow-informacji-toksykologicznej). PL, aktualny odczyt 31.12.2026. Parafraza autorska; scenariusz profilaktyczno-edukacyjny.
 
 13. WHO Europe. [Preventing and reducing poisoning](https://www.who.int/europe/activities/preventing-and-reducing-poisoning), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz profilaktyczno-edukacyjny.
+
+14. WHO. [Use plain language](https://www.who.int/about/communications/understandable/plain-language), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz profilaktyczno-edukacyjny.
 
 **Status:** opracowanie szkoleniowe do niezależnej recenzji toksykologicznej i testu importu Moodle.
