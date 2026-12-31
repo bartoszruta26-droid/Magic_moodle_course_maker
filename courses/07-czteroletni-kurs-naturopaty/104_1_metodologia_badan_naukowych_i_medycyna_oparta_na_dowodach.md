@@ -109,6 +109,21 @@ CONSORT 2025, punkt 14 [5], wymaga opisania wcześniej określonych wyników gł
 
 [H5P — cztery pola opisu badania](h5p/104_01_cztery_pola_opisu_badania.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: karty EB1–EB6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
+## 9. Pracownia E — ślad zmian protokołu i analizy
+
+CONSORT 2025, punkt 10 [7], wymaga opisania istotnych zmian w badaniu po jego rozpoczęciu, w tym wyników lub analiz, których wcześniej nie zaplanowano, wraz z przyczyną. Ważny jest moment zmiany względem dostępu do wyników i odślepienia. Nie każda zmiana świadczy o manipulacji: wcześniejsze zaplanowane reguły adaptacyjne należy odróżnić od nieprzewidzianych modyfikacji, a ich wpływ na wiarygodność oceniać w kontekście projektu. Przejrzystość raportowania pomaga ocenić ryzyko błędu, ale sama w sobie nie usuwa ryzyka. Student nie podejmuje decyzji o rzeczywistej terapii na podstawie tych kart.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| EB7 | Plan przewidywał określoną zmianę pod warunkiem sprawdzenia ustalonego kryterium. | Rozróżnij zaplanowaną regułę od zmiany nieprzewidzianej. |
+| EB8 | Po zapoznaniu się z wynikami dodano nową analizę. | Oznacz analizę jako nieplanowaną i ustal chronologię. |
+| EB9 | Powód zmiany pominięto w raporcie. | Zapisz brak uzasadnienia i potrzebę doprecyzowania. |
+| EB10 | Wersję protokołu zastąpiono nowszą bez zachowania poprzedniej. | Porównaj obie wersje i daty. |
+| EB11 | Sama dostępność protokołu ma dowodzić braku błędów. | Oddziel przejrzystość i ocenę ryzyka błędu. |
+| EB12 | Wynik analizy eksploracyjnej nazwano potwierdzeniem hipotezy pierwotnej. | Ogranicz wniosek do rzeczywistego statusu analizy. |
+
+**Warsztat:** przygotuj tabelę czterech fikcyjnych zmian z datą, wersją, powodem i informacją o dostępie do wyników. Jeśli dwie z czterech zmian mają udokumentowany powód, kompletność tego pola to 50%. Nie jest to udział wiarygodnych wyników. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. SPIRIT–CONSORT. SPIRIT 2025 and CONSORT 2025 Statements [Internet]. [cyt. 24.12.2026]. https://www.consort-spirit.org/published-statements
@@ -118,5 +133,7 @@ CONSORT 2025, punkt 14 [5], wymaga opisania wcześniej określonych wyników gł
 
 5. CONSORT 2025. [Item 14: Outcomes](https://www.consort-spirit.org/item14-outcomes).
 6. CONSORT 2025. [Item 26: Numbers analysed](https://www.consort-spirit.org/item-26-numbers-analysed). EN, odczyt 31.12.2026. Parafrazy, dane, grafiki i ćwiczenia autorskie.
+
+7. CONSORT 2025. [Item 10: Changes to trial protocol](https://www.consort-spirit.org/item10-changestotrialprotocol). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 **Status:** opracowanie praktyczne do niezależnego audytu metodologicznego i importu Moodle.
