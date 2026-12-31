@@ -144,9 +144,24 @@ Sobaś i wsp. [9] w 2026 r. ocenili powtarzalność narzędzia ankietowego w gru
 
 **Warsztat:** dwa fikcyjne odczyty kompletności formularza dają średnio po osiem punktów, ale odrębne wyniki w poszczególnych parach. Wskaż, jakie dane pozwolą ocenić różnice i czy istnieje niezależny punkt odniesienia. Nie wykorzystuj realnych danych dzieci, nie stosuj kwestionariusza do osób ani nie oceniaj żywienia. H5P pozostaje powiązany.
 
+### Pracownia porównawcza: osoba odpowiadająca w imieniu dziecka
+
+Sawicki i wsp. [10] opisali badanie PITNUTS 2024 dotyczące powtarzalności polskiego narzędzia dla dzieci w wieku 13–72 miesięcy. Spośród 700 dzieci z dwóch przedziałów wieku wylosowano do części badającej powtarzalność po 100 z każdego przedziału. Ten sam rodzic odpowiadał dwukrotnie w imieniu dziecka. Nie jest to więc badanie samodzielnych relacji małych dzieci. Wynik dotyczący zgodności przy powtórzeniu nie potwierdza jeszcze czułości narzędzia na zmianę w czasie; autorzy wskazali potrzebę badań podłużnych. Publikacja [9] dotyczy innego wieku i narzędzia, a nie automatycznie tego samego zestawu pytań.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| AK | 700 dzieci opisano jako grupę poddaną dwukrotnemu pomiarowi. | Oddziel próbę przekrojową i podpróbę powtarzalności. |
+| AL | Wypowiedź rodzica zapisano jako cytat dziecka. | Zaznacz pośrednie źródło relacji. |
+| AM | Dwie odpowiedzi tego samego opiekuna potraktowano jako dwa niezależne źródła. | Zachowaj powiązanie powtórzeń. |
+| AN | Wynik powtarzalności utożsamiono z obserwacją zmian w dłuższym czasie. | Rozróżnij cele badań. |
+| AO | Dwie wersje formularza dla różnych grup wieku nazwano tożsamymi. | Sprawdź metrykę wersji. |
+| AP | Brak odpowiedzi zinterpretowano jako rozstrzygnięcie o praktykach rodzinnych. | Zapisz niepewność bez oceniania. |
+
+**Warsztat:** 200 dzieci wybranych do części dotyczącej powtarzalności spośród 700 to 28,6% pierwotnej próby. Wynik przedstawia proporcję wybranej podpróby, a nie odsetek poprawnych odpowiedzi. Każdy zapis powinien wskazywać źródło, wiek grupy, cel pomiaru i status braków. Nie odtwarzaj pozycji formularza, nie oceniaj rzeczywistych dzieci i nie formułuj zaleceń żywieniowych.
+
 ### Interaktywna samoocena
 
-[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–AJ powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
+[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–AP powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
 
 **Cel redakcyjny:** 2500–3500 słów. Kolejne rozszerzenia: porównanie narzędzi ankietowych, różnice między raportem jednodniowym a opisem rutyny, dostępność i uwarunkowania społeczne, bez wykonywania wywiadów na rzeczywistych dzieciach.
 
@@ -166,5 +181,7 @@ Sobaś i wsp. [9] w 2026 r. ocenili powtarzalność narzędzia ankietowego w gru
 8. Merson B, Pezdek K, Saywitz K. A meta-analysis of children's self-reports of dietary intake. Psychol Health. 2017;32(2):186–203. [PMID 27804317](https://pubmed.ncbi.nlm.nih.gov/27804317/), DOI 10.1080/08870446.2016.1250274. Odczyt 31.12.2026. Wynik grupowy, nie narzędzie do indywidualnej oceny.
 
 9. Sobaś K, Kowalkowska J, Suliga E, Wadolowska L. Reproducibility of a 69-Item School Children's Food Frequency Questionnaire (69-Item SCh-FFQ) and Diet Quality Scores Among Polish Children Aged 7-9 Years. Nutrients. 2026;18(16):2712. [PMID 42654292](https://pubmed.ncbi.nlm.nih.gov/42654292/), DOI 10.3390/nu18162712. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne, bez reprodukcji formularza.
+
+10. Sawicki M, Kowalkowska J, Weker H, Wadolowska L. Reproducibility of an 85-item Child Food Frequency Questionnaire (85-item Child-FFQ) and diet quality scores among Polish children: The cross-sectional PITNUTS 2024 study. BMC Pediatr. 2026;26:949. [PMID 42420938](https://pubmed.ncbi.nlm.nih.gov/42420938/), DOI 10.1186/s12887-026-07222-6. Odczyt 31.12.2026; parafraza bez reprodukcji formularza.
 
 Źródła zweryfikowano 31.12.2026. Grafika SVG i karty są autorskie; GIF stanowi wspólny szablon edukacyjny. Recenzja specjalistyczna i pilotaż Moodle pozostają otwarte.
