@@ -49,7 +49,7 @@ Kryteria: rzetelność teologiczna, neutralny język, wolność, ciągłość op
 
 ## 5. Materiał interaktywny
 
-[Pakiet H5P](h5p/61_11_cztery_pola_nadziei_i_opieki.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty NW1–NW30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+[Pakiet H5P](h5p/61_11_cztery_pola_nadziei_i_opieki.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty NW1–NW36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
 ## 6. Pracownia C — modlitwa, troska i towarzyszenie w niepewności
 
@@ -111,6 +111,21 @@ KKK 1524–1525 [7] przedstawia Eucharystię przyjmowaną jako wiatyk w kontekś
 
 **Warsztat:** przygotuj krótkie objaśnienie znaczenia wiatyku dla fikcyjnej rodziny. Ustal granice informacji, dobrowolność wsparcia i właściwe osoby do dalszej konsultacji. Nie przeprowadzaj rzeczywistych obrzędów, nie wydawaj rokowań. H5P pozostaje powiązany.
 
+## 10. Pracownia G — doświadczenie choroby i wolność w przeżywaniu nadziei
+
+KKK 1500–1501 [8] opisuje różnorodne następstwa doświadczenia choroby, w tym poczucie ograniczeń, lęk, rozpacz, a także możliwość dojrzewania i poszukiwania Boga. W połączeniu z KKK 1499 pomaga to rozumieć katolicką nadzieję oraz dobrowolny wymiar duchowego zjednoczenia z Chrystusem. Nie wynika stąd obowiązek przeżywania choroby w jeden określony sposób ani przypisywanie osobie odpowiedzialności za jej stan zdrowia. Rzeczywista pomoc obejmuje wysłuchanie i poszanowanie godności. Katecheta nie interpretuje lęku jako rozpoznania klinicznego lub dowodu winy duchowej.
+
+| Karta | Modelowy komunikat | Odpowiedź wzorcowa |
+|---|---|---|
+| NW31 | Osobie odmawia się prawa do odczuwania żalu. | Uznaj przeżycie bez moralnego osądu. |
+| NW32 | Dojrzewanie duchowe nazwano koniecznym skutkiem każdej choroby. | Rozróżnij możliwość i gwarancję. |
+| NW33 | Odmowę rozmowy uznano za odrzucenie wszelkiej pomocy. | Uszanuj zakres decyzji. |
+| NW34 | Rodzinę zapewniono o fizycznym uzdrowieniu. | Nie obiecuj wyniku medycznego. |
+| NW35 | Osobie narzucono publiczne świadectwo. | Zachowaj prywatność i dobrowolność. |
+| NW36 | W realnym zagrożeniu oczekuje się na odpowiedź duszpasterza. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj trzy alternatywne odpowiedzi dla fikcyjnej osoby pragnącej rozmowy, osoby milczącej i osoby odmawiającej kontaktu duchowego. Wskaż odpowiedzialną formę obecności bez nakłaniania do obrzędu i bez zmiany planu leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK. [Skutki sakramentu namaszczenia chorych, 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html). EN, odczyt 30.12.2026.
@@ -126,3 +141,5 @@ Parafrazy, karty, diagram i scenariusz autorskie; recenzja teologiczna i pastora
 6. KKK. [How is this sacrament celebrated?, 1517–1519](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iii_how_is_this_sacrament_celebrated.html). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
 
 7. KKK. [Viaticum, the last sacrament of the Christian, 1524–1525](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/v_viaticum_the_last_sacrament_of_the_christian.index.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
+
+8. KKK. [Article 5, nr 1499](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5.index.html) i [podstawy, nr 1500–1501](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
