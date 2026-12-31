@@ -103,7 +103,22 @@ Międzynarodowa Organizacja Pracy [8] opisuje ISCO-08 jako klasyfikację zawodó
 
 **Warsztat:** przygotuj cztery fikcyjne opisy dwóch różnych grup zawodowych, po dwa w każdej. W trzech opisach odnotowano dodatkową czynność, a w jednym jej status pozostaje nieznany. Kompletność pola wynosi 3/4 = 75%. Nie jest to odsetek osób wykonujących określoną pracę ani miara narażenia. Sporządź tabelę rozdzielającą konkretne zadanie, szerszą kategorię, wersję schematu oraz niewiadomą. Nie wykorzystuj realnych danych pracowników ani nie wydawaj orzeczeń.
 
-**Samoocena:** [H5P cztery pola](wywiad_zawodowy.h5p), trzy pytania i czterostopniowa animacja. Alternatywa tekstowa: karty WZ1–WZ42. Po dwa punkty za poprawne źródło, czas, czynność i opis braku. Nie zmieniamy konfiguracji kursu ani nie orzekamy o zdrowiu uczestników.
+## Stacja H. Status zatrudnienia i dwa porządki klasyfikacji
+
+ILO [9] przedstawia ICSE-18 jako klasyfikację statystyczną miejsc pracy według zakresu samodzielności i rodzaju ryzyka ekonomicznego. Te same szczegółowe kategorie można uporządkować według dwóch różnych osi. Zależni wykonawcy są przykładem kategorii, która w grupowaniu według uprawnień jest zaliczana do pracujących zależnych, a według ryzyka ekonomicznego do pracy na rzecz zysku. Nie oznacza to sprzeczności: obydwa podziały odpowiadają na różne pytania. Nie rozstrzygamy na tej podstawie statusu prawnego zatrudnienia w Polsce, prawa do świadczeń ani warunków pracy danej osoby. W wywiadzie odróżniamy nazwę zawodu, rodzaj aktywności, status zatrudnienia oraz dane brakujące.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WZ43 | Grupę zawodową uznano za rodzaj umowy. | Rozdziel zawód i status zatrudnienia. |
+| WZ44 | Wyniki dwóch różnych grupowań dodano do siebie. | Sprawdź oś klasyfikacji i pokrywanie danych. |
+| WZ45 | Kategorię z klasyfikacji statystycznej uznano za orzeczenie prawne. | Zachowaj granice zastosowania. |
+| WZ46 | Osoba ma dwa równoległe zajęcia. | Opisz każde oddzielnie. |
+| WZ47 | Statusu nie udokumentowano. | Nie przypisuj kategorii przez domysł. |
+| WZ48 | Ryzyko ekonomiczne utożsamiono z zagrożeniem zdrowotnym. | Rozdziel charakterystykę stosunku pracy i narażenie. |
+
+**Warsztat:** zestaw modelowy zawiera 20 rekordów miejsc pracy; 15 opisano w obu osiach klasyfikacji, trzy tylko w jednej, a dwa w żadnej. Pełność dwuwymiarowego zapisu wynosi 75%, dostępność przynajmniej jednej osi 90%. To odsetki rekordów, nie osób, ponieważ jedna osoba może mieć więcej niż jedno zajęcie. Sporządź metrykę źródła, wersji klasyfikacji i jednostki analizy. Nie zbieraj prywatnych danych o zatrudnieniu i nie dokonuj oceny prawnej ani medycznej.
+
+**Samoocena:** [H5P cztery pola](wywiad_zawodowy.h5p), trzy pytania i czterostopniowa animacja. Alternatywa tekstowa: karty WZ1–WZ48. Po dwa punkty za poprawne źródło, czas, czynność i opis braku. Nie zmieniamy konfiguracji kursu ani nie orzekamy o zdrowiu uczestników.
 
 Źródła i ograniczenia: [rozdział teoretyczny](rozdzial.md). Cel 2500–3500 słów łącznie, minimum połowa praktyki; dalsze uzupełnienie i niezależna recenzja. H5P wymaga bibliotek z manifestu, import i renderowanie w Moodle niezweryfikowane.
 
@@ -116,3 +131,5 @@ Międzynarodowa Organizacja Pracy [8] opisuje ISCO-08 jako klasyfikację zawodó
 7. NIOSH. [Coding Data](https://www.cdc.gov/niosh/occupation-industry-data/about-data/coding/index.html), 4.12.2024, EN; odczyt 31.12.2026. Parafraza autorska, przypadki fikcyjne; standardy amerykańskie nie zastępują polskiej klasyfikacji ani regulacji.
 
 8. International Labour Organization. [International Standard Classification of Occupations (ISCO)](https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Klasyfikacja statystyczna nie zastępuje wymogów prawnych ani oceny medycyny pracy.
+
+9. International Labour Organization. [International Classifications of Status at Work and Status in Employment (ICSE and ICSaW)](https://ilostat.ilo.org/methods/concepts-and-definitions/classification-status-at-work/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Klasyfikacja statystyczna nie rozstrzyga obowiązków prawnych ani medycznych.
