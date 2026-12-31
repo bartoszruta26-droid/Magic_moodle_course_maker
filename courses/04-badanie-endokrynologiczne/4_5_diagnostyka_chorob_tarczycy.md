@@ -1367,3 +1367,21 @@ FT4 i FT3 uzupełniają ocenę czynności, a hormony całkowite pomagają w wybr
 Wyniki należy interpretować z uwzględnieniem wieku, ciąży, leków, suplementów, pory pobrania, metody laboratoryjnej i możliwych interferencji. Szczególnie istotna jest zasada, że niezgodność wyniku z obrazem klinicznym wymaga weryfikacji, a nie automatycznego rozpoznania rzadkiej choroby.
 
 Najważniejszym efektem uczenia się jest umiejętność bezpiecznego rozpoznawania wzorców laboratoryjnych, określania ich ograniczeń, prawidłowego dokumentowania oraz przekazywania wyników osobom uprawnionym do podejmowania decyzji diagnostycznych i terapeutycznych.
+
+
+## Pracownia porównywalności oznaczeń tyreoglobuliny i anty-Tg
+
+W trzyośrodkowej ocenie analitycznej [29] zbadano 447 rutynowych próbek, uwzględniając obecność przeciwciał anty-Tg. W badaniu stwierdzono wysoką korelację pomiarów między analizowanymi metodami, ale dobrą zgodność wartości bezwzględnych opisano tylko dla jednej z porównywanych par. Korelacja informuje o zależności wartości, nie gwarantuje ich zamienności. Wynik poniżej granicy oznaczalności nie jest synonimem stężenia równego zeru. W szczególności nie należy przeliczać wyniku z jednego systemu na drugi własnym współczynnikiem ani interpretować zmiany metody jako dowodu rzeczywistej progresji choroby. Wymaga to oceny przez właściwe laboratorium i zespół kliniczny.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TG7 | Wysoka korelacja uznana za zgodność każdej liczby. | Oddziel korelację i zgodność. |
+| TG8 | 447 próbek przedstawiono jako 447 różnych osób. | Zachowaj rzeczywistą jednostkę analizy. |
+| TG9 | Wynik poniżej granicy oznaczalności zapisano jako zero. | Zachowaj oryginalny znak i informację o metodzie. |
+| TG10 | Inne urządzenie potraktowano jak zmianę stanu pacjenta. | Oznacz zmianę metody i potrzebę uzgodnienia. |
+| TG11 | Brak informacji o anty-Tg uznano za wynik ujemny. | Oznacz brak danych. |
+| TG12 | W scenariuszu nagłe ciężkie pogorszenie odkłada się do odczytu raportu. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+**Warsztat:** zestaw dwa fikcyjne wydruki: data, metoda, dokładna jednostka, adnotacja dotycząca anty-Tg. W scenariuszu 20 par wydruków 16 ma pełny opis metody; udział kompletnych opisów to 80%, a nie zgodność pomiarowa. Nie zalecaj badań ani leczenia. H5P pozostaje powiązany.
+
+[29] Multi-center evaluation of the highly sensitive Abbott ARCHITECT and Alinity thyroglobulin chemiluminescent microparticle immunoassay. [PMID 35837992](https://pubmed.ncbi.nlm.nih.gov/35837992/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja laboratoryjna i kliniczna otwarta.
