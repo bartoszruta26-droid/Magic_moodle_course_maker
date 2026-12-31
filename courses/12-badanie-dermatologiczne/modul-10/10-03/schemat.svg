@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" role="img" aria-labelledby="t d">
+<title id="t">Jak nacisk zmienia obraz naczyń?</title><desc id="d">Po lewej naczynia otwarte, po prawej spłaszczone przez płytkę.</desc>
+<rect width="900" height="410" rx="20" fill="#102938"/>
+<g font-family="sans-serif" fill="white" text-anchor="middle">
+<text x="450" y="52" font-size="29">10.3   /   Nacisk płytki a widoczność naczyń</text>
+<g font-size="22" fill="#73e8cd"><text x="225" y="108">Minimalny nacisk</text><text x="675" y="108">Silniejszy nacisk</text></g>
+<path fill="#f2bd99" d="M35 175h380v125H35zM485 220h380v80H485z"/>
+<path fill="#a2ddee" d="M60 145h330v30H60zM510 190h330v30H510z"/>
+<g fill="#a32945"><circle cx="140" cy="250" r="22"/><circle cx="225" cy="250" r="22"/><circle cx="310" cy="250" r="22"/><ellipse cx="590" cy="250" rx="27" ry="4"/><ellipse cx="675" cy="250" rx="27" ry="4"/><ellipse cx="760" cy="250" rx="27" ry="4"/></g>
+<text x="450" y="351" font-size="23">Gdy naczynia bledną, odciąż pole i powtórz ocenę.</text>
+<text x="450" y="384" font-size="17">Model przekroju • bez skali anatomicznej</text></g></svg>
