@@ -1173,3 +1173,20 @@ Dwa punkty za kartę i cztery za uzasadnienie różnicy mianowników i ogranicze
 [H5P — cztery pola wzorca czucia](h5p/05_08_cztery_pola_wzorca_czucia.h5p): klikalna plansza, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Tekstowa alternatywa: tabela. Pakiet content-only; pilotaż i renderowanie w Moodle pozostają otwarte.
 
 Źródła dodatkowe, EN, odczyt 28.12.2026: Nielsen G i wsp. [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC12909258/), 2026; NICE [NG127, recommendations for adults](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16). Odsyłacze bez reprodukcji dokumentów.
+
+## 27. Pracownia dokumentacyjna: zgłoszenie połowiczych zaburzeń czucia a wynik późniejszej oceny
+
+Retrospektywne badanie Koh i wsp. [18] objęło 79 hospitalizowanych osób z połowiczymi zaburzeniami czucia, u których podczas pobytu wykonano MRI mózgu. W 18 przypadkach zidentyfikowano ostry udar niedokrwienny zgodnie z definicją obrazową autorów. Wynik dotyczy dobranej grupy szpitalnej, nie stanowi prawdopodobieństwa udaru dla dowolnej osoby zgłaszającej drętwienie. Nie wolno używać niepełnego wywiadu, młodego wieku lub braku niedowładu jako podstawy do odroczenia pomocy. W realnej sytuacji nowo powstały nagły jednostronny objaw wymaga pilnej oceny, a przy zagrożeniu życia lub zdrowia należy natychmiast wezwać 112/999.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WC7 | 18/79 nazwano odsetkiem wszystkich osób z dowolnymi zaburzeniami czucia. | Przywróć kryteria włączenia. |
+| WC8 | Wynik późniejszego obrazu zapisano jako znany przed konsultacją. | Zachowaj chronologię. |
+| WC9 | Brak opisu jednej modalności zastąpiono prawidłowym wynikiem. | Oznacz niewiadomą. |
+| WC10 | Zachowana siła uznana za podstawę do wykluczenia udaru. | Nie wykluczaj na tej podstawie; nie opóźniaj właściwej pomocy. |
+| WC11 | Związek statystyczny nazwano jednoznacznym mechanizmem. | Rozróżnij projekt obserwacyjny i wniosek przyczynowy. |
+| WC12 | Dydaktyczny rachunek ma zastąpić ocenę osoby. | Pozostaw decyzję właściwemu zespołowi. |
+
+**Rachunek:** 18/79 ≈ 22,8% w opisanej grupie. Opracuj zapis jednostki, źródła, momentu oceny i ograniczenia. Nie wykonuj badań neurologicznych na uczestnikach ani nie stosuj publikacji jako reguły indywidualnej kwalifikacji. H5P pozostaje powiązany.
+
+18. Koh PX, Ti J, Saffari SE, Lim ZYIC, Tu T. Hemisensory syndrome: Hyperacute symptom onset and age differentiates ischemic stroke from other aetiologies. BMC Neurol. 2021;21:194. [PMID 33906637](https://pubmed.ncbi.nlm.nih.gov/33906637/). Odczyt 31.12.2026.
