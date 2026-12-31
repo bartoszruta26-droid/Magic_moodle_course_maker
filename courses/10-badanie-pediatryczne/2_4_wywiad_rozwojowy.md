@@ -145,11 +145,26 @@ Jensen i wsp. [11] w 2009 r. ocenili wykonalność pomiaru jakości przesiewu ro
 
 **Warsztat:** w 24 fikcyjnych wpisach 18 zawiera zapis planu, 12 potwierdzenie kontaktu, dziewięć oba pola. Kompletność dwóch pól to 37,5%; tylko plan: dziewięć; tylko kontakt: trzy; żadnego: trzy. To audyt rekordów, nie miara rozwoju dziecka. Nie badaj osób ani nie kopiuj narzędzi. H5P pozostaje powiązany.
 
+### Stacja I — dostępność językowa i ocena procesu
+
+Brown i wsp. [12] opisali projekt poprawy jakości w sieci 12 amerykańskich ośrodków pediatrycznej opieki podstawowej. Analizowano 31 461 wizyt, wśród których 7500 wymagało tłumacza. Po zmianie procesu odsetek zakończonych przesiewów w tej grupie wzrósł z 86% do 93%, a w grupie niewymagającej tłumacza pozostawał na poziomie 92%. To miara wykonania czynności w określonych wizytach, nie wskaźnik poprawy stanu zdrowia ani dowód trafności każdego wyniku. Wnioski nie zastępują polskich przepisów i lokalnych procedur. Rozpoznawanie barier językowych służy wspieraniu dostępu, nie ocenianiu dziecka lub rodziny.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WR49 | Liczbę wizyt nazwano liczbą odrębnych dzieci. | Zachowaj jednostkę analizy. |
+| WR50 | 7 punktów procentowych nazwano 7% zmianą względną. | Rozdziel miary. |
+| WR51 | Ukończenie formularza uznano za potwierdzenie prawidłowego rozwoju. | Rozróżnij proces i ocenę. |
+| WR52 | Różnicę języka uznano za niechęć rodziny. | Zapisz barierę bez przypisywania intencji. |
+| WR53 | Osiągnięcie celu organizacyjnego nazwano pełną równością opieki. | Ogranicz wniosek do ocenianego wskaźnika. |
+| WR54 | Realne zagrożenie ma czekać na dokumentację. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** (93−86)/86 ≈ 8,1% zmiany względnej; różnica bezwzględna wynosi siedem punktów procentowych. W fikcyjnym opisie zaproponuj dostępny sposób komunikacji i zaznacz status potwierdzenia. Nie badaj osób ani nie odtwarzaj przesiewu. H5P pozostaje powiązany.
+
 ## 2.4.3. Przypadek i samoocena
 
 **Ćwiczenie:** w 16 fikcyjnych kartach 12 zawiera czas, 10 źródło i osiem oba. Obie informacje: 50%; co najmniej jedna: 87,5%. Dwie karty nie zawierają żadnej. Jest to miara kompletności dokumentacji, nie odsetek dzieci z zaburzeniami rozwoju. W kolejnej karcie opisz pytanie o kontekst, preferowaną formę rozmowy i właściwego adresata pytania. Nie przeprowadzaj zadań rozwojowych na osobach.
 
-[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR48. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR54. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Nie ocenia się osób ani rodziny; oceniamy wyłącznie fikcyjną dokumentację. Docelowo 2500–3500 słów, minimum połowa praktyki. Recenzja pediatryczna otwarta.
 
@@ -174,3 +189,5 @@ EN, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukc
 10. Han G, Lambert JO, Bethell CD i wsp. Pediatric Quality Measures in Developmental Screening and Follow-Up. Pediatrics. 2026;157(6):e2025075334. [PMID 42161368](https://pubmed.ncbi.nlm.nih.gov/42161368/), DOI 10.1542/peds.2025-075334. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 11. Jensen RE, Chan KS, Weiner JP, Fowles JB, Neale SM. Implementing electronic health record-based quality measures for developmental screening. Pediatrics. 2009;124(4):e648–e654. [PMID 19786425](https://pubmed.ncbi.nlm.nih.gov/19786425/), DOI 10.1542/peds.2008-3091. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+12. Brown CM, Dillon B, Toth C i wsp. Quality Improvement to Eliminate Disparities in Developmental Screening for Patients Needing Interpreters. Pediatr Qual Saf. 2023;8(4):e679. [PMID 37551260](https://pubmed.ncbi.nlm.nih.gov/37551260/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10402961/), DOI 10.1097/pq9.0000000000000679. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
