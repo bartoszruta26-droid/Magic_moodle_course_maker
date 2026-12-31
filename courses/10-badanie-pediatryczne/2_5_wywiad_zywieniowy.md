@@ -129,9 +129,24 @@ Metaanaliza Merson, Pezdek i Saywitz [8] obejmowała 32 próby z 23 badań nad r
 
 **Warsztat:** dwie autorskie serie punktów kompletności fikcyjnych formularzy to A = 1, 2, 3, 4 oraz B = 2, 3, 4, 5. Korelacja jest idealnie dodatnia, lecz w każdym przypadku B przewyższa A o jeden punkt. Wniosek: współzmienność nie wystarcza do ustalenia zgodności. Nie są to dane o posiłkach, masie ciała ani potrzebach żywieniowych. H5P pozostaje powiązany.
 
+### Pracownia porównawcza: powtarzalność formularza i niezależna walidacja
+
+Sobaś i wsp. [9] w 2026 r. ocenili powtarzalność narzędzia ankietowego w grupie 77 polskich dzieci w wieku 7–9 lat. Kwestionariusz zastosowano dwukrotnie. Autorzy analizowali między innymi zgodność klasyfikacji, kappa, współczynnik korelacji wewnątrzklasowej i rozkład różnic. Wskazali potrzebę dalszych badań z odpowiednią metodą odniesienia. Odtworzenie wyniku przy powtórzeniu narzędzia nie jest bowiem tym samym co jego prawidłowość względem niezależnego pomiaru. Nie oznacza też, że narzędzie można stosować bez ograniczeń w innej populacji, do diagnozy lub do ustalania indywidualnych zaleceń.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| AE | Dwukrotne badanie 77 osób nazwano 154 niezależnymi uczestnikami. | Zachowaj strukturę danych. |
+| AF | Wysoką powtarzalność uznano za pełną walidację zewnętrzną. | Rozróżnij rodzaje dowodów. |
+| AG | Brak istotnej różnicy średnich nazwano identycznością wszystkich odpowiedzi. | Sprawdź rozkład różnic. |
+| AH | Wersję dla dzieci 7–9 lat rozszerzono na niemowlęta. | Zachowaj zakres wieku i metodyki. |
+| AI | Zgodność kategorii nazwano skutecznością interwencji. | Wskaż przedmiot analizy. |
+| AJ | Pytania oryginalnego formularza mają zostać skopiowane. | Użyj wyłącznie autorskich kart metryki. |
+
+**Warsztat:** dwa fikcyjne odczyty kompletności formularza dają średnio po osiem punktów, ale odrębne wyniki w poszczególnych parach. Wskaż, jakie dane pozwolą ocenić różnice i czy istnieje niezależny punkt odniesienia. Nie wykorzystuj realnych danych dzieci, nie stosuj kwestionariusza do osób ani nie oceniaj żywienia. H5P pozostaje powiązany.
+
 ### Interaktywna samoocena
 
-[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–AD powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
+[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–AJ powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
 
 **Cel redakcyjny:** 2500–3500 słów. Kolejne rozszerzenia: porównanie narzędzi ankietowych, różnice między raportem jednodniowym a opisem rutyny, dostępność i uwarunkowania społeczne, bez wykonywania wywiadów na rzeczywistych dzieciach.
 
@@ -149,5 +164,7 @@ Metaanaliza Merson, Pezdek i Saywitz [8] obejmowała 32 próby z 23 badań nad r
 7. Sharman SJ, Skouteris H, Powell MB, Watson B. Factors Related to the Accuracy of Self-Reported Dietary Intake of Children Aged 6 to 12 Years Elicited with Interviews: A Systematic Review. J Acad Nutr Diet. 2016;116(1):76–114. [PMID 26482094](https://pubmed.ncbi.nlm.nih.gov/26482094/), DOI 10.1016/j.jand.2015.08.024. Odczyt 31.12.2026.
 
 8. Merson B, Pezdek K, Saywitz K. A meta-analysis of children's self-reports of dietary intake. Psychol Health. 2017;32(2):186–203. [PMID 27804317](https://pubmed.ncbi.nlm.nih.gov/27804317/), DOI 10.1080/08870446.2016.1250274. Odczyt 31.12.2026. Wynik grupowy, nie narzędzie do indywidualnej oceny.
+
+9. Sobaś K, Kowalkowska J, Suliga E, Wadolowska L. Reproducibility of a 69-Item School Children's Food Frequency Questionnaire (69-Item SCh-FFQ) and Diet Quality Scores Among Polish Children Aged 7-9 Years. Nutrients. 2026;18(16):2712. [PMID 42654292](https://pubmed.ncbi.nlm.nih.gov/42654292/), DOI 10.3390/nu18162712. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne, bez reprodukcji formularza.
 
 Źródła zweryfikowano 31.12.2026. Grafika SVG i karty są autorskie; GIF stanowi wspólny szablon edukacyjny. Recenzja specjalistyczna i pilotaż Moodle pozostają otwarte.
