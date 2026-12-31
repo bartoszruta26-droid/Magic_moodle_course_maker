@@ -53,13 +53,30 @@ W badaniu pacjentów ocenianych w oddziale ratunkowym i następnie w poradni ale
 
 **Rachunek:** 45% z 60 to 27; wynik opisuje rozbieżność ustaleń w grupie z dalszą oceną. W fikcyjnym rejestrze 12 kart dziewięć ma czas i siedem źródło, sześć oba: kompletność obu pól 50%. Nie są to dane o chorobie. Uzupełnij opis ograniczenia bez zgadywania przyczyny.
 
-## 4. Samoocena H5P
+## 4. Stacja C — czy wygląd osoby opisuje wszystkie objawy?
 
-[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
+Przeczytaj streszczenie prospektywnego badania z Odense [3]. W latach 2013–2014 zidentyfikowano 180 pacjentów z anafilaksją. Autorzy podali, że u 7% dorosłych przypadków nie wystąpiły objawy skórne. To obserwacja w zdefiniowanej grupie, nie reguła rozpoznawania poszczególnych osób. Brak widocznej zmiany skóry nie wyklucza stanu zagrożenia życia. Badanie uwzględniało osoby, które zgodziły się na udział; inni pacjenci mogli trafić do odmiennych placówek. Wniosek do warsztatu: dokładność zapisu wymaga rozróżnienia między brakiem obserwowanej cechy, nieznanym stanem i brakiem oceny.
+
+| Karta | Fikcyjna notatka | Korekta i uzasadnienie |
+|---|---|---|
+| SO13 | „Skóra bez zmian, więc brak zagrożenia”. | Nie wyciągaj wniosku o całym stanie z jednego pola. |
+| SO14 | „Nie oceniłem skóry” przepisano jako „bez zmian”. | Zachowaj brak oceny. |
+| SO15 | 7% pomnożono przez 180. | Mianownik dotyczy dorosłych, nie całej próby. |
+| SO16 | Dane jednego szpitala nazwano krajową częstością. | Wskaż lokalizację, okres i dobór grupy. |
+| SO17 | W relacji i karcie są odmienne czasy. | Zachowaj obie informacje oraz ich źródła. |
+| SO18 | W rzeczywistym zagrożeniu proponuje się dodatkowy quiz. | Natychmiast wezwać pomoc 112/999. |
+
+**Ćwiczenie liczbowe:** w syntetycznych 20 kartach 12 zawiera wynik obserwacji, pięć zapis o nieprzeprowadzonej ocenie, trzy nie zawierają żadnego zapisu. Udział kart z wynikiem to 60%, nie odsetek osób bez objawów. Samoocena: poprawnie nazwij mianownik oraz trzy odmienne statusy, a następnie uzasadnij bez odgadywania rozpoznania.
+
+## 5. Samoocena H5P
+
+[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO18. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
 
 ## Źródła
 
 1. Resuscitation Council UK. [The ABCDE Approach](https://www.resus.org.uk/library/abcde-approach), EN, odczyt 31.12.2026.
 2. Anaphylaxis in Adolescent/Adult Patients Treated in the Emergency Department: Differences Between Initial Impressions and the Definitive Diagnosis. [PMID 26310044](https://pubmed.ncbi.nlm.nih.gov/26310044/), EN, abstrakt odczytano 31.12.2026.
+
+3. Ruiz Oropeza A, Lassen A, Halken S, Bindslev-Jensen C, Mortz CG. Anaphylaxis in an emergency care setting: a one year prospective study in children and adults. Scand J Trauma Resusc Emerg Med. 2017;25:111. [PMID 29166906](https://pubmed.ncbi.nlm.nih.gov/29166906/), EN, odczyt 31.12.2026.
 
 Parafrazy, diagram, karty i grafiki autorskie. Main i oryginalny rozdział niezmienione. Recenzja kliniczna i pedagogiczna, import Moodle otwarte.
