@@ -1358,3 +1358,22 @@ W 25 fikcyjnych wpisach 18 określa pytanie predykcyjne, 17 metodę, 13 oba pola
 [12]: https://www.nice.org.uk/guidance/ng257/chapter/Investigation-of-fertility-problems-and-management-strategies
 
 Odczyt 28.12.2026.
+
+
+## 32. Pracownia porównania punktów końcowych w badaniach AMH
+
+Przegląd systematyczny dotyczący predykcji spontanicznej ciąży [13] uwzględnił 11 badań z 4388 kobietami. Jego wyniki wskazują na ograniczoną wartość AMH dla tego pytania. Nie jest to dowód, że biomarker nie ma żadnego znaczenia w innych kontekstach. W szczególności przegląd 42 badań [14] dotyczył odrębnego punktu końcowego: odpowiedzi jajników na stymulację w kontekście IVF. Autorzy wskazali, że stosowane wartości graniczne stanowiły istotne źródło heterogeniczności. Nie porównujemy ich z indywidualnymi wynikami laboratoryjnymi, nie dobieramy procedur i nie formułujemy prognozy reprodukcyjnej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| P87 | 11 badań nazwano 11 osobami. | Rozdziel jednostki projektu. |
+| P88 | Pytanie o odpowiedź jajników utożsamiono z pytaniem o spontaniczne poczęcie. | Zachowaj różne punkty końcowe. |
+| P89 | Różne wartości graniczne nazwano uniwersalną miarą. | Zapisz heterogeniczność oraz warunki badania. |
+| P90 | Uśredniony wynik przypisano konkretnej osobie. | Zachowaj zakres wnioskowania populacyjnego. |
+| P91 | Pojedynczy biomarker nazwano miarą wartości osoby. | Zdecydowanie oddziel zdrowie, dane i godność. |
+| P92 | Fikcyjna karta ma rozstrzygać o wyborze leczenia. | Nie; właściwy zespół kliniczny. |
+
+**Warsztat:** opracuj dwie abstrakcyjne metryki publikacji: populacja, metoda, punkt końcowy, okres obserwacji. Nie łącz wyników tylko dlatego, że oba dotyczą AMH. Wskaż, czego brakuje do uzasadnienia porównania. H5P pozostaje powiązany; niezależna recenzja kliniczna i test Moodle otwarte.
+
+13. The Value of Anti-Müllerian Hormone in the Prediction of Spontaneous Pregnancy: A Systematic Review and Meta-Analysis. [PMID 34721287](https://pubmed.ncbi.nlm.nih.gov/34721287/), EN, abstrakt odczytano 31.12.2026.
+14. Comparison of anti-Müllerian hormone and antral follicle count in the prediction of ovarian response: a systematic review and meta-analysis. [PMID 37370145](https://pubmed.ncbi.nlm.nih.gov/37370145/), EN, abstrakt odczytano 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
