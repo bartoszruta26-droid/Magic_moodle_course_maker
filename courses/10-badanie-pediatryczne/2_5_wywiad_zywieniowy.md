@@ -159,9 +159,24 @@ Sawicki i wsp. [10] opisali badanie PITNUTS 2024 dotyczące powtarzalności pols
 
 **Warsztat:** 200 dzieci wybranych do części dotyczącej powtarzalności spośród 700 to 28,6% pierwotnej próby. Wynik przedstawia proporcję wybranej podpróby, a nie odsetek poprawnych odpowiedzi. Każdy zapis powinien wskazywać źródło, wiek grupy, cel pomiaru i status braków. Nie odtwarzaj pozycji formularza, nie oceniaj rzeczywistych dzieci i nie formułuj zaleceń żywieniowych.
 
+### Pracownia porównawcza: metoda odniesienia i wspólne źródło błędu
+
+Przegląd Gomez Diaz Barreiro i wsp. [11] z 2026 r. obejmuje 66 publikacji walidacyjnych dotyczących relacji żywieniowych dzieci w wieku 1–10 lat uzyskiwanych od rodziców. W 44 pracach jako metodę odniesienia wykorzystywano inne narzędzie również oparte na relacji rodzica. Autorzy zwrócili uwagę na ograniczenia porównania metod mogących podlegać podobnym błędom oraz na różnice zakresów ocenianych danych. Zgodność dwóch relacji nie gwarantuje prawidłowości względem niezależnej obserwacji. Nie wynika z tego, że relacja opiekuna jest bezwartościowa lub że rozbieżność wskazuje na nieuczciwość. W pracowni nie zbieramy danych żywieniowych ani nie oceniamy indywidualnych potrzeb.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| AQ | Dwa kwestionariusze wypełnia ta sama osoba, ale nazwano je całkowicie niezależnymi. | Uwzględnij wspólne źródło informacji. |
+| AR | Jednodniowy opis porównano z opisem nawyku bez sprawdzenia zakresu. | Rozdziel przedziały czasowe. |
+| AS | 66 publikacji nazwano liczbą przebadanych dzieci. | Zachowaj jednostkę analizy. |
+| AT | Wysoki współczynnik korelacji uznano za identyczność wartości. | Rozróżnij współzmienność i zgodność. |
+| AU | Wynik walidacji uznano za ocenę opiekuna. | Nie przypisuj intencji ani winy. |
+| AV | Wynik grupowy wykorzystano do ustalenia diety pojedynczego dziecka. | Nie formułuj indywidualnych zaleceń. |
+
+**Warsztat:** 44/66 ≈ 66,7% publikacji miało wskazany rodzaj metody odniesienia. Nie jest to odsetek błędnych relacji. Porównaj trzy fikcyjne metryki uwzględniające osoby odpowiadające, okresy, metodę oraz wspólne ograniczenia. Nie odtwarzaj kwestionariuszy, nie przeliczaj spożycia i nie zbieraj danych dzieci.
+
 ### Interaktywna samoocena
 
-[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–AP powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
+[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–AV powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
 
 **Cel redakcyjny:** 2500–3500 słów. Kolejne rozszerzenia: porównanie narzędzi ankietowych, różnice między raportem jednodniowym a opisem rutyny, dostępność i uwarunkowania społeczne, bez wykonywania wywiadów na rzeczywistych dzieciach.
 
@@ -183,5 +198,7 @@ Sawicki i wsp. [10] opisali badanie PITNUTS 2024 dotyczące powtarzalności pols
 9. Sobaś K, Kowalkowska J, Suliga E, Wadolowska L. Reproducibility of a 69-Item School Children's Food Frequency Questionnaire (69-Item SCh-FFQ) and Diet Quality Scores Among Polish Children Aged 7-9 Years. Nutrients. 2026;18(16):2712. [PMID 42654292](https://pubmed.ncbi.nlm.nih.gov/42654292/), DOI 10.3390/nu18162712. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne, bez reprodukcji formularza.
 
 10. Sawicki M, Kowalkowska J, Weker H, Wadolowska L. Reproducibility of an 85-item Child Food Frequency Questionnaire (85-item Child-FFQ) and diet quality scores among Polish children: The cross-sectional PITNUTS 2024 study. BMC Pediatr. 2026;26:949. [PMID 42420938](https://pubmed.ncbi.nlm.nih.gov/42420938/), DOI 10.1186/s12887-026-07222-6. Odczyt 31.12.2026; parafraza bez reprodukcji formularza.
+
+11. Gomez Diaz Barreiro R, Chehadeh F, Alderson B i wsp. The validity of parent-report dietary assessment tools for estimating young children's intake of macronutrients and micronutrients: A systematic review. Nutr Res Rev. 2026;epub ahead of print. [PMID 42138026](https://pubmed.ncbi.nlm.nih.gov/42138026/), DOI 10.1017/S0954422426100456. Odczyt 31.12.2026; parafraza bez reprodukcji formularzy. Przed łączeniem z innymi przeglądami sprawdzić pokrywanie danych.
 
 Źródła zweryfikowano 31.12.2026. Grafika SVG i karty są autorskie; GIF stanowi wspólny szablon edukacyjny. Recenzja specjalistyczna i pilotaż Moodle pozostają otwarte.
