@@ -1556,3 +1556,17 @@ W modelowym zbiorze 20 kart obie informacje są porównywalne w 16 przypadkach; 
 
 **Dodatkowe źródła:** Endocrine Society. [Primary Aldosteronism 2025, zalecenie 6](https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2) i [publikacja pełnej wytycznej](https://academic.oup.com/jcem/article/110/9/2453/8196671?login=false), EN; [Discordance Between Imaging and Adrenal Vein Sampling in Primary Aldosteronism](https://academic.oup.com/jcem/article/104/6/1900/5257817), EN. Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. Niezależna recenzja kliniczna i pedagogiczna pozostaje otwarta.
 
+## 27. Pracownia dokumentacyjna: porównanie strategii diagnostycznych a wynik kliniczny
+
+Randomizowane badanie SPARTACUS (Dekkers i wsp., 2016, [PMID 27325147](https://pubmed.ncbi.nlm.nih.gov/27325147/)) porównywało dwie strategie postępowania oparte odpowiednio na informacji z TK lub AVS. Spośród 200 uczestników 184 ukończyło obserwację. Główny punkt końcowy dotyczył intensywności leczenia farmakologicznego nadciśnienia po roku. Nie wykazano istotnej różnicy w tym punkcie. Porównanie rezultatów strategii nie jest tym samym co porównanie zgodności klasyfikacji anatomicznej i czynnościowej. Brak istotnej różnicy w jednym punkcie końcowym nie ustanawia identyczności wszystkich wyników, nie zastępuje aktualnej wytycznej z 2025 r. i nie daje podstaw do samodzielnej kwalifikacji do procedury.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AP7 | Randomizowano strategię, lecz opisano badanie jako zwykłą analizę zgodności. | Ustal cel projektu i punkt końcowy. |
+| AP8 | Wynik po roku nazwano wynikiem po dowolnym okresie obserwacji. | Zachowaj horyzont czasowy. |
+| AP9 | Brak istotności statystycznej nazwano identycznością wszystkich miar. | Rozróżnij brak wykazanej różnicy i równoważność. |
+| AP10 | Liczebność zrekrutowanych wpisano jako liczbę osób kończących obserwację. | Oddziel oba mianowniki. |
+| AP11 | Na podstawie starego badania pominięto zakres aktualnej wytycznej. | Zestaw pytania badawcze i aktualne zalecenie. |
+| AP12 | Przykład ma posłużyć do indywidualnej decyzji o zabiegu. | Zachowaj edukacyjny zakres, pozostaw decyzję właściwemu zespołowi. |
+
+**Warsztat:** 184/200 = 92% osób ukończyło obserwację w opisanym badaniu. Pozostałe 16 osób nie stanowi dowodu żadnego konkretnego wyniku klinicznego. Oznacz odrębnie populację, strategię, horyzont i punkt końcowy. Nie wykonujemy badań inwazyjnych, nie analizujemy rzeczywistych wyników hormonalnych ani nie wybieramy leczenia. Zachowano powiązany H5P. Źródło EN, odczyt 31.12.2026; parafraza bez reprodukcji. Recenzja kliniczna otwarta.
