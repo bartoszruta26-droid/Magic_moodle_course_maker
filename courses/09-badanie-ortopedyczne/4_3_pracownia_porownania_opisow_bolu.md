@@ -69,9 +69,24 @@ Hassett i współautorzy [4] badali papierową oraz elektroniczną wersję Michi
 
 **Ćwiczenie kontrolne:** z fikcyjnych 20 rekordów cztery zawierają brak odpowiedzi, a trzy mają nieznaną wersję mapy. Nie dodawaj tych liczebności jako siedmiu odrębnych osób, jeśli nie wiadomo, czy grupy się pokrywają. Jeśli dwa rekordy należą do obu kategorii, łączna liczba rekordów z co najmniej jedną z tych cech wynosi 5. Wynik dotyczy jakości danych, nie zdrowia osób. Zapisz, które pola wymagają wyjaśnienia. 
 
-## 5. Samoocena H5P
+## 5. Pracownia D — zgodność recenzentów i zgodność metod
 
-[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO18. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+Southerst i wsp. [5] badali dwa formaty map bólu u 80 osób z ostrymi dolegliwościami po urazie typu whiplash. Dla pary recenzentów ICC wynosił 0,925 w wersji papierowej oraz 0,997 w elektronicznej, natomiast zgodność pomiędzy metodami zależała od rozpatrywanej cechy. Współczynniki kappa dla poszczególnych lokalizacji miały różne wartości. Zgodność oceniających nie oznacza zatem identyczności wszystkich zaznaczeń między formatami. Nie wyprowadzamy z tych danych rozpoznania przyczyny bólu ani reguły zamienności dla wszystkich narzędzi.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO19 | ICC 0,997 nazwano 99,7% potwierdzonych diagnoz. | Oddziel rzetelność od trafności. |
+| BO20 | Wynik pary recenzentów przeniesiono na zgodność formatów. | Rozróżnij rodzaje porównań. |
+| BO21 | Współczynnik dla jednej lokalizacji przypisano całemu schematowi. | Zachowaj zakres przestrzenny. |
+| BO22 | 80 uczestników opisano jako 80 niezależnych urządzeń. | Rozdziel jednostki projektu. |
+| BO23 | Nieustaloną wersję mapy zastąpiono domysłem. | Zapisz brak i ograniczenie. |
+| BO24 | W realnym zagrożeniu oczekuje się na weryfikację mapy. | Natychmiast wezwać 112/999. |
+
+**Rachunek:** w dwóch abstrakcyjnych zestawieniach po 20 kart zgodność surowa wynosi 18/20 = 90% i 12/20 = 60%. Różnica wynosi 30 punktów procentowych. Do obliczenia kappa potrzebne są dodatkowe dane dotyczące rozkładów kategorii. Nie jest to miara kliniczna. Zapisz rodzaj porównania, źródło, datę i ograniczenie, bez wykonywania badań osób.
+
+## 6. Samoocena H5P
+
+[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakresu interpretacji. Nie wykonuje się rzeczywistych badań ani nie wyznacza progów, diagnozy czy leczenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
@@ -82,5 +97,7 @@ Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakres
 3. Comparing what the clinician draws on a digital pain map to that of persons who have greater trochanteric pain syndrome. [PMID 35119798](https://pubmed.ncbi.nlm.nih.gov/35119798/), EN, abstrakt odczytano 31.12.2026.
 
 4. Hassett AL et al. Initial validation of the electronic form of the Michigan Body Map. [PMID 31857372](https://pubmed.ncbi.nlm.nih.gov/31857372/), EN, abstrakt odczytano 31.12.2026.
+
+5. Southerst D, Stupar M, Côté P, Mior S, Stern P. The reliability of measuring pain distribution and location using body pain diagrams in patients with acute whiplash-associated disorders. J Manipulative Physiol Ther. 2013;36(7):395–402. [PMID 23891480](https://pubmed.ncbi.nlm.nih.gov/23891480/), DOI 10.1016/j.jmpt.2013.05.023. EN, abstrakt odczytano 31.12.2026.
 
 Parafrazy, przykłady, diagram i grafiki autorskie; bez reprodukcji map klinicznych. Main i rozdział oryginalny niezmienione. Recenzja kliniczna i test Moodle otwarte.
