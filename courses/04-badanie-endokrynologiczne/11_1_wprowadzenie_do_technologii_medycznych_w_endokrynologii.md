@@ -192,6 +192,21 @@ Clark i Rao [16] przeanalizowali retrospektywnie 40 503 zapisy oznaczeń HbA1c u
 
 **Ćwiczenie:** modelowo z 20 rekordów 12 tworzy sześć par, osiem pozostaje bez dopasowania. Oddziel 12/20 zapisów dopasowanych od 6 par. Nie przeprowadzaj badań ani nie dobieraj progów. H5P pozostaje powiązany.
 
+## 14. Pracownia M — identyfikowalność partii i ciągła kontrola jakości
+
+Kenealy i wsp. [17] opisali proces zapewniania jakości POCT HbA1c w programie w Nowej Zelandii. Początkowa ocena była zadowalająca, lecz później pojawiły się rozbieżności związane z kolejnymi partiami materiałów. Problemy doprowadziły do wycofania wadliwych partii oraz zawieszenia części działań do czasu sprawdzenia poprawionych materiałów. Jest to przykład znaczenia ciągłego monitorowania i identyfikowalności źródła, nie podstawa do samodzielnego wyznaczenia poprawki dla konkretnego wyniku. Nie wolno przenosić informacji o historycznej partii na wszystkie obecne urządzenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TE49 | Początkowe potwierdzenie jakości uznano za bezterminowe. | Rozdziel ocenę wstępną i bieżącą. |
+| TE50 | Zmianę partii pominięto w metryce. | Zapisz identyfikowalność źródła. |
+| TE51 | Historyczny problem przypisano wszystkim obecnym materiałom. | Ustal zakres i datę. |
+| TE52 | Własną poprawkę liczbową wpisano do wyniku. | Nie modyfikuj danych bez właściwej procedury. |
+| TE53 | Zawieszenie procesu nazwano zakończoną naprawą. | Zachowaj status i potwierdzenie. |
+| TE54 | Fikcyjna karta ma rozstrzygać o leczeniu. | Nie, potrzebna właściwa ocena. |
+
+**Ćwiczenie:** przygotuj modelowy rejestr wersji metody, źródła materiału, daty kontroli i statusu. Oznacz braki, nie wykonuj badań i nie ustalaj progów diagnostycznych ani terapii. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. Parlament Europejski i Rada. Rozporządzenie (UE) 2017/746, art. 56 i zał. XIII. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2017/746).
@@ -220,3 +235,5 @@ Dostęp 24.12.2026 oraz 30.12.2026. Recenzja kliniczna, laboratoryjna i import M
 15. Correction to: Challenges in Hb A1c Point-of-Care Testing. Clin Chem. 2025;71(8):922. [Errata wydawcy](https://academic.oup.com/clinchem/article/71/8/922/8182654), DOI 10.1093/clinchem/hvaf075. EN, odczyt 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
 
 16. Clark JL, Rao LV. Retrospective Analysis of Point-of-Care and Laboratory-Based Hemoglobin A1c Testing. J Appl Lab Med. 2017;1(5):502–509. [PMID 33379795](https://pubmed.ncbi.nlm.nih.gov/33379795/), DOI 10.1373/jalm.2016.021493. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+17. Kenealy T, Herd G, Musaad S, Wells S. HbA1c screening in the community: Lessons for safety and quality management of a point of care programme. Prim Care Diabetes. 2019;13(2):170–175. [PMID 30545795](https://pubmed.ncbi.nlm.nih.gov/30545795/), DOI 10.1016/j.pcd.2018.11.008. EN/Nowa Zelandia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
