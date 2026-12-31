@@ -164,6 +164,21 @@ Raisi-Estabragh i wsp. [10] analizowali 54 pary badań CMR test–retest z wielo
 
 **Ćwiczenie:** w dwóch fikcyjnych kategoriach po 10 cech w pierwszej osiem, a w drugiej trzy spełniają umowny warunek jakości. Łącznie 11/20 = 55%. Nie jest to trafność diagnostyczna. Zachowaj osobne kategorie i statusy. H5P pozostaje powiązany.
 
+## 13. Stacja K — precyzja powtórnego pomiaru a czas analizy
+
+Bhuva i wsp. [11] porównali precyzję obliczeń z powtórnych badań CMR u 110 osób z pięciu kategorii chorób, pięciu instytucji i systemów dwóch producentów. Model uczono na 599 niezależnych przypadkach. Autorzy odnotowali zbliżoną precyzję określonych miar u człowieka i w analizie automatycznej oraz różnicę w czasie tej analizy (0,07 wobec 13 minut). Czas tej czynności nie jest czasem całego badania, wizyty ani uzyskania rozpoznania. Brak znamiennej różnicy nie dowodzi równoważności wszystkich metod w każdym zastosowaniu.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| MR55 | 599 przypadków nazwano kohortą powtórnego pomiaru. | Rozdziel dane rozwoju i oceny. |
+| MR56 | Czas analizy nazwano czasem całej procedury. | Zachowaj rzeczywisty zakres pomiaru. |
+| MR57 | Współczynnik zmienności nazwano trafnością diagnostyczną. | Rozdziel właściwości pomiarowe. |
+| MR58 | Pięć instytucji utożsamiono z wszystkimi możliwymi ośrodkami. | Zapisz granice uogólnienia. |
+| MR59 | Brak znamiennej różnicy nazwano gwarancją równoważności. | Uwzględnij projekt i niepewność. |
+| MR60 | Nagłe realne zagrożenie ma czekać na model. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w abstrakcyjnym zadaniu czynność A trwa dwie minuty zamiast dziesięciu, lecz czas innych etapów nie jest znany. Skrócenie wynosi 80% dla czynności A, niekoniecznie dla całości. Wskaż nazwę mierzonego etapu, zakres, wersję metody i ograniczenie. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Schulz-Menger J i wsp. Standardized image interpretation and post-processing in cardiovascular magnetic resonance — 2020 update. J Cardiovasc Magn Reson. 2020;22:19. [PMID 32160925](https://pubmed.ncbi.nlm.nih.gov/32160925/), DOI 10.1186/s12968-020-00610-6.
@@ -186,3 +201,5 @@ EN, abstrakty odczytano 30.12.2026. Parafrazy, diagram, animacja i scenariusze a
 9. Heiberg E, Engblom H, Carlsson M i wsp. Infarct quantification with cardiovascular magnetic resonance using "standard deviation from remote" is unreliable: validation in multi-centre multi-vendor data. J Cardiovasc Magn Reson. 2022;24(1):53. [PMID 36336693](https://pubmed.ncbi.nlm.nih.gov/36336693/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9639305/), DOI 10.1186/s12968-022-00888-8. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 10. Raisi-Estabragh Z, Gkontra P, Jaggi A i wsp. Repeatability of Cardiac Magnetic Resonance Radiomics: A Multi-Centre Multi-Vendor Test-Retest Study. Front Cardiovasc Med. 2020;7:586236. [PMID 33344517](https://pubmed.ncbi.nlm.nih.gov/33344517/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7738466/), DOI 10.3389/fcvm.2020.586236. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Bhuva A, Bai W, Lau C i wsp. A Multicenter, Scan-Rescan, Human and Machine Learning CMR Study to Test Generalizability and Precision in Imaging Biomarker Analysis. Circ Cardiovasc Imaging. 2019;12(10):e009214. [PMID 31547689](https://pubmed.ncbi.nlm.nih.gov/31547689/), DOI 10.1161/CIRCIMAGING.119.009214. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
