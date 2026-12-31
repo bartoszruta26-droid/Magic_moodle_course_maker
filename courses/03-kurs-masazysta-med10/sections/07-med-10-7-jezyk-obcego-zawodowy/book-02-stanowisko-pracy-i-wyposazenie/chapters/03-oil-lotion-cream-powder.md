@@ -1,55 +1,88 @@
 # 7.2.2. Oil, lotion, cream, powder
 
-*Rozdział szczegółowy (podrozdział) tematu 7.2 — Stanowisko pracy i wyposażenie*
+*Rozdział szczegółowy tematu 7.2 — Stanowisko pracy i wyposażenie; język obcy zawodowy. Materiał dydaktyczny, nie instrukcja stosowania produktów.*
 
-## Dlaczego to ważne
+## 1. Cele językowe
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Po zajęciach uczestnik odróżnia cztery podstawowe określenia postaci produktów, rozpoznaje informacje na fikcyjnej etykiecie, potrafi zapytać o liczbę opakowań i ich dostępność oraz przekazać niezrozumiałą informację do wyjaśnienia. Nie dokonuje na podstawie samej nazwy kwalifikacji do zabiegu, nie przypisuje produktowi właściwości leczniczych ani nie testuje preparatów na osobach. Zdolność przeczytania etykiety jest odrębną kompetencją od oceny bezpieczeństwa produktu i jego zastosowania.
 
-## Istota zagadnienia — ujęcie systematyczne
+## 2. Słownictwo i gramatyka
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+| English | Polski odpowiednik | Kontekst językowy |
+|---|---|---|
+| oil | olej, oliwka | oil bottle — butelka oleju |
+| lotion | balsam, emulsja | a bottle of lotion — butelka balsamu |
+| cream | krem | a jar of cream — słoiczek kremu |
+| powder | puder, proszek | a container of powder — pojemnik proszku |
+| ingredient list | wykaz składników | the list is incomplete — lista niepełna |
+| batch number | numer partii | the batch number is readable — numer czytelny |
+| precautions | środki ostrożności | precautions are on the label — na etykiecie |
+| unreadable label | nieczytelna etykieta | do not guess — nie zgaduj |
+| unopened | nieotwarte | a status, not proof of suitability — status, nie dowód przydatności |
+| verification pending | weryfikacja oczekuje | do not mark as verified — nie oznaczaj jako zweryfikowanego |
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+Tłumaczenie zależy od kontekstu: lotion nie jest nazwą jednego składu, a cream nie oznacza automatycznie leku. Nazwa handlowa, opis konsystencji, funkcja deklarowana na etykiecie i wykaz składników to różne informacje. W formularzu dwujęzycznym pozostaw przy wątpliwości oryginał razem z adnotacją „translation pending”.
 
-## Metodyka postępowania — krok po kroku
+Cambridge Grammar [1] rozróżnia użycie much w odniesieniu do rzeczowników niepoliczalnych i many przy policzalnych. Oil jako substancja jest zwykle opisywany jako niepoliczalny; liczyć można butelki, pojemniki i rodzaje. Przykłady autorskie:
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+- How much lotion is left? — Ile balsamu zostało?
+- How many bottles are there? — Ile jest butelek?
+- There are two unopened jars. — Są dwa nieotwarte słoiki.
+- There is no readable batch number. — Nie ma czytelnego numeru partii.
+- I cannot confirm the ingredients from this label. — Nie mogę potwierdzić składników na podstawie tej etykiety.
 
-## Scenariusz sytuacyjny (studium przypadku)
+## 3. Praktyka — odczyt informacji
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+Artykuł 19 rozporządzenia (WE) nr 1223/2009 [2] wymienia elementy oznakowania kosmetyków, z przewidzianymi wyjątkami dla poszczególnych sytuacji. W warsztacie językowym nie ocenia się zgodności konkretnego produktu z prawem. Odróżniamy opis informacji od potwierdzenia jej aktualności lub oceny przydatności.
 
-## Najczęstsze błędy początkujących
+```mermaid
+flowchart TD
+ A[Nazwa na fikcyjnej etykiecie] --> B[Postac produktu]
+ B --> C[Opakowanie i ilosc]
+ C --> D[Zakres czytelnych informacji]
+ D --> E[Status weryfikacji]
+ E --> F[Pytanie do uprawnionej osoby]
+```
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+Alternatywa: najpierw ustal nazwę, następnie postać, informację o opakowaniu i status; nie domyślaj się braków.
 
-## Pytania utrwalające
+### Stacja A — dopasuj termin do opisu
 
-1. Omów mechanizmy leżące u podstaw: Oil, lotion, cream, powder. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OP1 | A bottle of oil. | Butelka oleju. |
+| OP2 | A jar of cream. | Słoiczek kremu. |
+| OP3 | The lotion is in a bottle. | Balsam lub emulsja jest w butelce. |
+| OP4 | The powder container is sealed. | Pojemnik pudru jest zamknięty. |
+| OP5 | Two jars are missing. | Brakuje dwóch słoiczków. |
+| OP6 | Ingredients unknown. | Składniki nieznane. |
 
-## Słowniczek minimalny
+### Stacja B — komunikowanie niewiadomej
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+W modelowym spisie dwie etykiety są kompletne, jedna częściowo czytelna, a czwarta ma brak numeru partii. Uczestnik przygotowuje notę bez uzupełniania fikcyjnych numerów. Sam fakt, że opakowanie wygląda na nieotwarte, nie pozwala obiecać bezpieczeństwa stosowania.
 
----
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OP7 | How many bottles? | Pytanie o liczbę butelek. |
+| OP8 | How much oil? | Pytanie o ilość oleju. |
+| OP9 | The label is unreadable. | Etykieta nieczytelna. |
+| OP10 | Verification pending. | Nie potwierdzono weryfikacji. |
+| OP11 | It is safe for everyone. | Nie składaj nieuzasadnionej obietnicy. |
+| OP12 | Could you clarify the ingredients? | Uprzejme pytanie o wyjaśnienie składu. |
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+## 4. Zadanie końcowe
+
+W fikcyjnym rejestrze 12 opakowań dziewięć ma potwierdzoną czytelność etykiety, sześć potwierdzony numer partii, pięć oba pola. Oblicz udział kompletnych rekordów: 5/12 × 100% ≈ 41,7%. To miara kompletności zapisu, nie bezpieczeństwa produktów. Przygotuj dwujęzyczny raport czterech pola: nazwa, opakowanie, informacje źródłowe, status. Wpisz pytanie wyjaśniające brak. Nie wykorzystuj realnych danych klientów.
+
+[H5P — Oil, lotion, cream, powder](07_02_02_cztery_pola_opisu_produktu.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela słownictwa i karty OP1–OP12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+
+Po dwa punkty za poprawne słownictwo, gramatykę, rozróżnienie źródła, status i neutralne wyjaśnienie. Nie podawaj zaleceń stosowania, dawek ani technik zabiegowych. Zaliczenie tego ćwiczenia nie nadaje kwalifikacji państwowej. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki językowej.
+
+## Źródła
+
+1. Cambridge Dictionary. [Much, many, a lot of, lots of](https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers). EN, odczyt 31.12.2026.
+2. Parlament Europejski i Rada. [Rozporządzenie (WE) nr 1223/2009 dotyczące produktów kosmetycznych, art. 19](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex%3A32009R1223). EN, odczyt 31.12.2026; przed zastosowaniem sprawdzić aktualną wersję skonsolidowaną i właściwe przepisy.
+
+Parafrazy, przykłady, karty, diagram i grafiki autorskie. Zastąpiono nieadekwatny ogólny szablon masażu treścią językową. Recenzja językowa, BHP i prawna otwarte.
 
 <!-- subch-v2 -->
