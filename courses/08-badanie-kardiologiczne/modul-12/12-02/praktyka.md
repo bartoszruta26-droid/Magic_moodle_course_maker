@@ -134,6 +134,21 @@ Yamlome i Jordan [8] analizowali retrospektywnie 45 par map T1 uzyskanych u 15 z
 
 **Ćwiczenie:** modelowych 15 par opisano czterema polami: urządzenie, wersja analizy, zakres obszaru i status porównania. Ustal, których brak, nie wykonując segmentacji. Nie przenoś niepotwierdzonych danych do raportu. H5P pozostaje powiązany.
 
+## 11. Stacja I — zmienność metody i niezależne odniesienie
+
+Heiberg i wsp. [9] analizowali dane 214 pacjentów z dwóch wieloośrodkowych prób, oceniając zmienność oszacowania obszaru zawału w obrazowaniu CMR. Badanie wykazało znaczną zależność wyników konkretnej metody analizy od położenia i rozmiaru obszaru odniesienia oraz przyjętych ustawień analitycznych. Zgodność z niezależnym wyznaczeniem obszaru przez laboratorium centralne była ograniczona. Nie jest to dowód, że każde obrazowanie CMR jest niewiarygodne. W dokumentacji dydaktycznej odróżniamy akwizycję obrazu, zastosowany sposób analizy, źródło odniesienia i interpretację kliniczną. Nie podajemy instrukcji segmentacji ani progów medycznych.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| MR43 | Dane dwóch prób nazwano dwiema osobami. | Rozdziel jednostki projektu. |
+| MR44 | Zmienność jednego algorytmu przypisano wszystkim obrazowaniom CMR. | Ogranicz wniosek do metody. |
+| MR45 | Brak nazwy metody zastąpiono domysłem. | Oznacz niewiadomą. |
+| MR46 | Wynik analizy uznano za niezależną walidację tej samej analizy. | Sprawdź źródło odniesienia. |
+| MR47 | Wynik techniczny utożsamiono z oceną stanu zdrowia. | Oddziel miary. |
+| MR48 | W realnym zagrożeniu oczekuje się na obliczenia. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** porównaj dwa fikcyjne raporty opisowe, z których jeden nie podaje wersji algorytmu. Oznacz zakres porównania, brakujące metadane i pytanie do właściwego specjalisty. Nie analizuj rzeczywistych obrazów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Schulz-Menger J i wsp. Standardized image interpretation and post-processing in cardiovascular magnetic resonance — 2020 update. J Cardiovasc Magn Reson. 2020;22:19. [PMID 32160925](https://pubmed.ncbi.nlm.nih.gov/32160925/), DOI 10.1186/s12968-020-00610-6.
@@ -152,3 +167,5 @@ EN, abstrakty odczytano 30.12.2026. Parafrazy, diagram, animacja i scenariusze a
 7. Jang J, Ngo LH, Mancio J i wsp. Reproducibility of Segmentation-based Myocardial Radiomic Features with Cardiac MRI. Radiol Cardiothorac Imaging. 2020;2(3):e190216. [PMID 32734275](https://pubmed.ncbi.nlm.nih.gov/32734275/), DOI 10.1148/ryct.2020190216. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 8. Yamlome P, Jordan JH. Effect of magnetic field strength and segmentation variability on the reproducibility and repeatability of radiomic texture features in cardiovascular magnetic resonance parametric mapping. Int J Cardiovasc Imaging. 2025;41(2):325–337. [PMID 39776324](https://pubmed.ncbi.nlm.nih.gov/39776324/), DOI 10.1007/s10554-024-03312-7. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. Heiberg E, Engblom H, Carlsson M i wsp. Infarct quantification with cardiovascular magnetic resonance using "standard deviation from remote" is unreliable: validation in multi-centre multi-vendor data. J Cardiovasc Magn Reson. 2022;24(1):53. [PMID 36336693](https://pubmed.ncbi.nlm.nih.gov/36336693/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9639305/), DOI 10.1186/s12968-022-00888-8. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
