@@ -74,9 +74,24 @@ W scenariuszu papierowym jeden uczestnik odczytuje opis sytuacji, drugi porównu
 
 Zadanie porównawcze: uzupełnij fikcyjny dialog tak, aby rozróżniał fakty, brak danych oraz dalsze pytania. Po ćwiczeniu sprawdź, czy tekst jest zwięzły i czy nie stwarza fałszywego poczucia bezpieczeństwa. Ocenie podlega zrozumiałość informacji, nie symulowana sprawność ratownicza.
 
+## 4.2. Pracownia D — role i obowiązki ochrony przeciwpożarowej
+
+Artykuł 4 ustawy o ochronie przeciwpożarowej [5] obejmuje obowiązki związane z wymaganiami technicznymi, wyposażeniem i utrzymaniem środków ochrony, ewakuacją, przygotowaniem obiektu, informowaniem pracowników oraz ustalaniem zasad reagowania. Ustęp 1a określa przejmowanie odpowiedzialności przez zarządcę lub użytkownika w zakresie wynikającym z powierzonych zadań i właściwej umowy; w razie braku takiej umowy wskazuje faktycznie władającego obiektem. Nie można więc przypisać wszystkich obowiązków wyłącznie osobie posiadającej określony tytuł zawodowy. Czynności wymagające kwalifikacji pozostają w zakresie osób uprawnionych. W ćwiczeniu nie rozstrzygamy odpowiedzialności prawnej w realnym obiekcie.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SP19 | Pracownik ma samodzielnie poświadczyć sprawność urządzeń. | Przekaż sprawę osobie właściwej i nie wystawiaj fikcyjnego potwierdzenia. |
+| SP20 | Umowa nie określa zakresu powierzonych zadań. | Oznacz niejasność i potrzebę właściwego ustalenia. |
+| SP21 | Zaplanowany przegląd nazwano wykonanym. | Rozdziel plan, potwierdzenie i wynik. |
+| SP22 | Odczyt instrukcji uznano za kwalifikację do czynności specjalistycznych. | Zachowaj granice kompetencji. |
+| SP23 | Niejasny sposób ewakuacji pominięto z powodu braku odpowiedzi. | Zgłoś potrzebę wyjaśnienia organizatorowi. |
+| SP24 | Realne zagrożenie ma czekać na spór o odpowiedzialność. | Natychmiast wezwać właściwą pomoc. |
+
+**Warsztat:** opracuj modelową mapę trzech kategorii: zadanie, odpowiedzialny odbiorca i potwierdzony status. Zaznacz, gdzie potrzebny jest aktualny dokument lub ustalenie właściwego specjalisty. Nie wchodź do rzeczywistych pomieszczeń technicznych, nie dotykaj urządzeń i nie wykonuj czynności kontrolnych. Oceniana jest poprawność rozpoznania ról, nie zgodność prawna rzeczywistego obiektu.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP18. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeństwa i dostępności. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę przeznaczyć na praktykę. Zaliczenie ćwiczeń nie nadaje kwalifikacji państwowej ani nie zastępuje szkolenia przeciwpożarowego.
 
@@ -87,6 +102,8 @@ Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeńst
 3. KG PSP. [Bezpieczna ewakuacja](https://www.gov.pl/web/kgpsp/bezpieczna-ewakuacja-).
 
 4. MSWiA, Numer alarmowy 112. [Jak zgłaszać?](https://www.gov.pl/web/numer-alarmowy-112/jak-zglaszac). Odczyt 31.12.2026.
+
+5. Ustawa o ochronie przeciwpożarowej, art. 4 ust. 1, 1a i 2. [Tekst ujednolicony, Dz.U. 2025 poz. 188, stan pliku 07.07.2026](https://eli.gov.pl/api/acts/DU/2025/188/text/U/D20250188Lj.pdf#page=3), odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualne zmiany.
 
 PL, odczyt 31.12.2026. Parafrazy, karty, diagram i scenariusze autorskie; przed rzeczywistym zastosowaniem sprawdzić aktualne przepisy i instrukcje. Usunięto nieadekwatny ogólny szablon technik masażu. Recenzja BHP i prawna otwarte.
 
