@@ -1159,7 +1159,7 @@ Poniższe źródła obejmują wytyczne, konsensusy, przeglądy kliniczne, publik
 11. GeneReviews®. Friedreich Ataxia. University of Washington, Seattle. [https://www.ncbi.nlm.nih.gov/books/NBK1281/](https://www.ncbi.nlm.nih.gov/books/NBK1281/).
 12. Cortese A, Curro R, Kaski D, Birring S, Reilly MM, Houlden H. RFC1-Related Disorders. In: GeneReviews® [Internet]. Seattle (WA): University of Washington, Seattle; 2020 Nov 25 [updated 2026 Sep 22]. [https://www.ncbi.nlm.nih.gov/books/NBK564656/](https://www.ncbi.nlm.nih.gov/books/NBK564656/).
 13. Cortese A, Simone R, Sullivan R, et al. Biallelic expansion of an intronic repeat in RFC1 is a common cause of late-onset ataxia. *Nature Genetics*. 2019;51:649–658. DOI: [10.1038/s41588-019-0372-4](https://doi.org/10.1038/s41588-019-0372-4).
-14. Traschütz A, Cortese A, Reich S, et al. Natural history, phenotypic spectrum and discriminative features of multisystemic RFC1 disease. *Brain*. 2021. [PubMed – wyszukiwanie publikacji](https://pubmed.ncbi.nlm.nih.gov/?term=RFC1+multisystemic+natural+history+phenotypic+spectrum).
+14. Traschütz A, Cortese A, Reich S, et al. Natural History, Phenotypic Spectrum, and Discriminative Features of Multisystemic RFC1 Disease. *Neurology*. 2021. DOI: [10.1212/WNL.0000000000011528](https://doi.org/10.1212/WNL.0000000000011528). [PubMed 33495376](https://pubmed.ncbi.nlm.nih.gov/33495376/).
 15. National Health Service (NHS). Ataxia – diagnosis. [https://www.nhs.uk/conditions/ataxia/diagnosis/](https://www.nhs.uk/conditions/ataxia/diagnosis/).
 16. American Academy of Neurology. Clinical resources and practice guidance concerning ataxia and neurological assessment. [https://www.aan.com/](https://www.aan.com/).
 17. National Institute of Neurological Disorders and Stroke (NINDS). Ataxia information and research resources. [https://www.ninds.nih.gov/health-information/disorders/ataxia](https://www.ninds.nih.gov/health-information/disorders/ataxia).
@@ -1205,3 +1205,20 @@ Uczestnik otrzymuje gotowe dokumenty fikcyjne. W każdej karcie odróżnia czas,
 W 15 umownych kartach 12 określa chronologię, 10 źródło, osiem oba: 8/15 = 53,3%; co najmniej jedno 14/15; żadnego 1/15. To miara kompletności zapisu, nie ryzyka nowotworu, udaru ani trafności lokalizacji. [H5P: cztery pola chronologii ataksji](h5p/06_08_cztery_pola_chronologii_ataksji.h5p) — numerowana plansza z hotspotami, cztery wybierane obrazy, autorski GIF 3,2 s i trzy pytania; abstrakcyjna infografika, alternatywa tekstowa: tabela AT1–AT6. Pakiet content-only, renderowanie i import otwarte.
 
 19. NICE. [NG127, §1.4, s. 15](https://www.nice.org.uk/guidance/ng127/resources/suspected-neurological-conditions-recognition-and-referral-pdf-66141663923653#page=15), EN; [pełne zalecenia dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), EN, odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Niezależna recenzja neurologiczna i test Moodle otwarte.
+
+## 29. Pracownia porównawcza: dobór kohorty i fenotyp mieszany
+
+Traschütz i wsp. [14] porównali kohortę europejską obejmującą 70 rodzin dobranych według określonych cech klinicznych oraz kohortę turecką obejmującą 105 rodzin z ataksją późnego początku, bez takiego dodatkowego doboru. Raportowany udział choroby związanej z RFC1 wynosił odpowiednio 67% i 14%. Wskaźniki odnoszą się do dwóch różnych sposobów rekrutacji. Nie opisują rozpowszechnienia choroby w krajach uczestniczących w badaniu. Autorzy przedstawili także różnorodność i współwystępowanie cech w badanym spektrum oraz różne tempo progresji. Wnioski zbiorowe nie pozwalają przewidzieć indywidualnego przebiegu ani ustalić rozpoznania z pojedynczego objawu.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| AT7 | Dwie kohorty mają odmienny dobór, ale wyniki opisano jako bezpośrednio porównywalne. | Zachowaj zasady rekrutacji. |
+| AT8 | Liczbę rodzin utożsamiono z liczbą niezależnych osób. | Rozróżnij jednostki analizy. |
+| AT9 | Różnicę odsetków przedstawiono jako różnicę między krajami. | Wskaż ograniczenia badanej populacji. |
+| AT10 | Przeciętne tempo progresji nazwano pewnym przebiegiem każdego przypadku. | Rozdziel opis zbiorowy i indywidualny. |
+| AT11 | Obraz mieszany uznano za sprzeczność źródeł. | Uwzględnij możliwość współwystępowania cech. |
+| AT12 | Fikcyjna karta ma zastąpić ocenę genetyczną. | Poprzestań na analizie źródła. |
+
+**Warsztat:** 67 − 14 = 53 punkty procentowe. Jest to arytmetyczna różnica dwóch opublikowanych, zaokrąglonych oszacowań, nie dowód wpływu kraju lub innego pojedynczego czynnika. Ustal metrykę doboru, jednostkę, moment obserwacji i granicę wniosku. Nie wykorzystuj realnych danych genetycznych, nie wykonuj badań i nie dobieraj leczenia. W przypadku rzeczywistego nagłego pogorszenia uzyskaj natychmiast właściwą pomoc. H5P pozostaje powiązany.
+
+Źródło: Traschütz A i wsp. [Natural History, Phenotypic Spectrum, and Discriminative Features of Multisystemic RFC1 Disease](https://pubmed.ncbi.nlm.nih.gov/33495376/). Neurology. 2021. DOI 10.1212/WNL.0000000000011528. EN, odczyt 01.01.2027, parafraza autorska; scenariusze syntetyczne. Poprawiono również odsyłacz bibliograficzny [14]. Niezależna recenzja neurologiczna, genetyczna i Moodle otwarte.
