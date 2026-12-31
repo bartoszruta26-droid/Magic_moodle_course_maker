@@ -135,6 +135,21 @@ W *Fratelli tutti* 233–235 [7] Franciszek ukazuje budowanie pokoju w związku 
 
 **Warsztat:** opracuj modelowy opis zmiany organizacyjnej z trzema polami: bariera, zgłoszona potrzeba i możliwa korekta. Sprawdź, czy rozwiązanie szanuje prawo odmowy i nie wymaga prywatnych zwierzeń. Nie prowadź realnej mediacji. Oceniaj adekwatność rozwiązania, nie osobiste przekonania uczestnika. H5P pozostaje powiązany.
 
+## 11. Stacja I — pozorny pokój a rzeczywista naprawa
+
+We *Fratelli tutti* 236–237 [8] Franciszek przedstawia niebezpieczeństwo sprowadzania pojednania do podporządkowania albo ukrywania niesprawiedliwości. Zwraca uwagę także na skutki nieadekwatnego rozumienia przekonań religijnych. W modelowym sporze organizacyjnym należy odróżnić ustanie publicznej dyskusji, załatwienie rzeczywistego problemu i dobrowolne odbudowanie relacji. Te trzy zdarzenia nie muszą następować równocześnie. Poszanowanie chrześcijańskiej wartości przebaczenia nie uprawnia prowadzącego do wymuszania kontaktu, do rezygnacji z ochrony ani do oceniania osobistego sumienia.
+
+| Karta | Modelowa sytuacja | Rozwiązanie |
+|---|---|---|
+| KF43 | Po zakazie pytań nikt już nie zgłasza uwag. | Cisza nie dowodzi rozwiązania problemu. |
+| KF44 | Poprawiono rozkład zajęć, ale strony nie chcą wspólnego spotkania. | Uznaj rezultat organizacyjny i dobrowolność kontaktu. |
+| KF45 | Odmowę rozmowy nazwano automatycznie brakiem przebaczenia. | Nie oceniaj sumienia na podstawie zachowania. |
+| KF46 | Wymuszono wspólne zdjęcie jako znak porozumienia. | Nie utożsamiaj publicznego wizerunku z rzeczywistą zgodą. |
+| KF47 | Bezpieczeństwo uzależniono od deklaracji pojednania. | Ochrona nie jest nagrodą za deklarację. |
+| KF48 | Zamiar działania naprawczego przepisano jako wykonane zadanie. | Oddziel plan od zweryfikowanego rezultatu. |
+
+**Warsztat:** opracuj modelową kartę zwykłej pomyłki organizacyjnej z trzema niezależnymi rubrykami: ustalone zdarzenie, proponowana korekta, sprawdzenie rezultatu. Zaproponuj neutralne objaśnienie pojęcia przebaczenia bez wymogu osobistych zwierzeń. Nie prowadź realnej mediacji ani nie inscenizuj krzywdy. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. *Fratelli tutti*, 226–229. 2020. [Tekst polski](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze, diagram i animacja własne.
@@ -150,3 +165,5 @@ W *Fratelli tutti* 233–235 [7] Franciszek ukazuje budowanie pokoju w związku 
 6. Franciszek. [Fratelli tutti, 231–232](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusz fikcyjny, recenzja teologiczna i pedagogiczna otwarta.
 
 7. Franciszek. [Fratelli tutti, 233–235](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i pedagogiczna otwarta.
+
+8. Franciszek. [Fratelli tutti, 236–237](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i pedagogiczna otwarta.
