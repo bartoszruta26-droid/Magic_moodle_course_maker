@@ -825,3 +825,22 @@ W modelowej tabeli badań 8 z 10 osób z daną chorobą ma wynik dodatni, a 18 z
 [H5P: cztery pola opisu przedsionkowego](h5p/06_07_cztery_pola_opisu_przedsionkowego.h5p) — numerowana klikalna plansza, cztery wybierane ilustracje, autorski GIF 3,2 s i trzy pytania z objaśnieniami. Ilustracje abstrakcyjne, bez prezentowania ruchów pacjenta; alternatywa tekstowa: tabela VP1–VP6. Pakiet content-only, renderowanie i Moodle otwarte.
 
 Źródło uzupełniające: [NICE NG127, pełna wytyczna, s. 62](https://www.nice.org.uk/guidance/ng127/evidence/full-guideline-pdf-6775582573#page=62), EN; [aktualne zalecenia dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), EN; [SAEM GRACE-3](https://www.saem.org/publications/grace/grace-3), EN. Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Niezależna recenzja neurologiczna i test Moodle pozostają otwarte.
+
+## 23. Pracownia oceny szkolenia i kompetencji
+
+W badaniu szkoleniowym z wykorzystaniem symulatora VR i manekina (PMID 38249749) analizowano umiejętności lekarzy medycyny ratunkowej po określonym szkoleniu, porównując wyniki grup w ocenie na symulatorze po miesiącu. Jest to odrębne pytanie od skuteczności rozpoznawania przyczyn zawrotów w populacji klinicznej. Wynik w środowisku symulowanym nie przesądza o kompetencjach każdego uczestnika ani o bezpieczeństwie samodzielnych prób po przeczytaniu tekstu. Do rzeczywistych badań potrzebne są właściwe umiejętności, nadzór szkoleniowy oraz uwzględnienie konkretnej sytuacji klinicznej.
+
+### Warsztat: przeczytaj metrykę badania szkoleniowego
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| VP7 | Wynik symulatora nazwano wynikiem badania pacjentów. | Rozdziel środowiska oceny. |
+| VP8 | Zaliczenie ćwiczeń uznano za uprawnienie do samodzielnej pracy. | Zachowaj granice kompetencji. |
+| VP9 | Ocenę po miesiącu przedstawiono jako nieograniczoną trwałość umiejętności. | Oznacz rzeczywisty moment obserwacji. |
+| VP10 | Różnicę grup szkoleniowych przypisano każdej pojedynczej osobie. | Rozróżnij wynik grupowy i indywidualny. |
+| VP11 | Brak oceny opisano jako prawidłowy wynik. | Oznacz brak danych. |
+| VP12 | Zgłoszenie nagłego zagrożenia ma czekać na test szkoleniowy. | Nie opóźniaj właściwej pomocy. |
+
+**Rachunek dokumentacyjny:** w fikcyjnych grupach ocenianych na podstawie neutralnych opisów 8/10 i 6/10 kart spełnia wymogi kompletności (80% i 60%; różnica 20 punktów procentowych). To nie jest miara dokładności HINTS ani rzeczywisty rezultat publikacji. Uczestnik wskazuje przedmiot, populację, czas oceny i brakujące potwierdzenie. Nie wykonuje się manewrów, ruchów głowy, prowokacji objawów ani testów chodu.
+
+Źródło: [Virtual-reality-enhanced mannequin to train emergency physicians to examine dizzy patients using the HINTS method](https://pubmed.ncbi.nlm.nih.gov/38249749/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Niezależna recenzja neurologiczna, pedagogiczna i pilotaż Moodle otwarte.
