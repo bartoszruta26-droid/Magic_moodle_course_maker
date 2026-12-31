@@ -173,6 +173,21 @@ W ocenie ekonomicznej automatyzacji laboratorium szpitalnego [14] porównano bad
 
 **Ćwiczenie:** w dwóch fikcyjnych seriach średnia czasu wynosi 50 i 45 jednostek umownych, a 99. percentyl 120 i 90. Spadki względne wynoszą odpowiednio 10% oraz 25%. Nie są to dane z publikacji ani progi kliniczne. Udokumentuj metrykę, zakres oraz brak informacji o bezpieczeństwie. H5P pozostaje powiązany.
 
+## 13. Pracownia J — automatyzacja a różne granice czasu procesu
+
+Tseng i wsp. [15] porównali okresy przed i po konsolidacji pracy oraz automatyzacji laboratorium w ośrodku na Tajwanie. Analizowano pięć badań pilnych i siedem rutynowych. Dla pilnych badań chemicznych średni czas od etapu wewnątrzlaboratoryjnego do raportu zmniejszył się o 32,8% w grupie hospitalizowanej i o 11,9% w ambulatoryjnej. Autorzy oceniali również wskaźniki pracy personelu. To retrospektywne porównanie określonej organizacji; usprawnienie obejmowało kilka zmian, więc nie można przypisać całego efektu pojedynczej regule ani uogólniać go na wszystkie oznaczenia hormonalne. Wewnętrzny czas procesu nie obejmuje automatycznie okresu oczekiwania od zgłoszenia potrzeby badania do decyzji klinicznej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AL37 | Czas wewnątrzlaboratoryjny nazwano pełnym czasem opieki. | Zdefiniuj początek i koniec pomiaru. |
+| AL38 | Wynik badań pilnych przypisano każdemu oznaczeniu. | Zachowaj kategorię i zakres. |
+| AL39 | Wyniki dwóch grup uśredniono bez informacji o liczebności. | Nie twórz wspólnego wskaźnika bez mianowników. |
+| AL40 | Wszystkie zmiany przypisano jednemu elementowi automatyzacji. | Uwzględnij wieloskładnikowy charakter projektu. |
+| AL41 | Większą wydajność uznano za dowód mniejszej śmiertelności. | Oddziel proces i wynik kliniczny. |
+| AL42 | Realne zagrożenie ma czekać na raport wydajności. | Nie opóźniaj właściwej pomocy. |
+
+**Ćwiczenie:** 32,8% − 11,9% = 20,9 punktu procentowego różnicy raportowanych spadków względnych. Bez wartości początkowych nie wyliczymy różnicy w minutach. Opracuj metrykę dwóch fikcyjnych grup, bez ustawiania analizatorów, zatwierdzania raportów lub ingerencji w leczenie. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. [Laboratory Quality Stepwise Implementation: Quality Management](https://extranet.who.int/lqsi/content/quality-management).
@@ -195,5 +210,7 @@ W ocenie ekonomicznej automatyzacji laboratorium szpitalnego [14] porównano bad
 13. Imamura C, Nishihara E, Fukata S i wsp. Interference in thyroid function tests using the electrochemiluminescence immunoassay. Eur Thyroid J. 2026;15(2):ETJ250396. [PMID 41871538](https://pubmed.ncbi.nlm.nih.gov/41871538/), DOI 10.1530/ETJ-25-0396. Japonia, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 14. Economic Evaluation of Total Laboratory Automation in the Clinical Laboratory of a Tertiary Care Hospital. [PMID 34374353](https://pubmed.ncbi.nlm.nih.gov/34374353/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
+15. Tseng CW, Li YC, Lee HS, Tseng YM. Laboratory testing consolidation and total laboratory automation improves service efficiency and effectiveness: a study of a medical center in Taiwan. Lab Med. 2024;55(6):677–685. [PMID 38884132](https://pubmed.ncbi.nlm.nih.gov/38884132/). DOI 10.1093/labmed/lmae044. EN/Tajwan, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 *Przed publikacją wymagana niezależna recenzja laboratoryjna i kliniczna oraz próba importu Moodle.*
