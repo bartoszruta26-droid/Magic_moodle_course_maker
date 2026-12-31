@@ -199,6 +199,23 @@ Cambridge Dictionary [21–23] rozróżnia *consumables* (materiały zużywalne)
 
 **Warsztat:** przygotuj dwujęzyczny opis trzech fikcyjnych pozycji w wykazie materiałów. Podaj kategorię, treść etykiety, źródło i brakującą informację. Zakończ uprzejmym pytaniem: *Could you clarify the stated designation?* Nie stosuj, nie przetwarzaj ani nie klasyfikuj rzeczywistych materiałów. H5P pozostaje powiązany.
 
+## 12. Pracownia gramatyczna — ilość wyposażenia a liczba przedmiotów
+
+W angielszczyźnie zawodowej *equipment* to rzeczownik niepoliczalny [24–25]. Przy opisie pojedynczego elementu stosujemy *a piece of equipment* lub *an item of equipment*. Można również nazwać rzecz konkretnie, np. *a chair*, *two chairs*. Podobnie ogólne *information* i *furniture* nie przyjmują zwykłej liczby mnogiej. Zgodność gramatyczna nie oznacza potwierdzenia rzeczywistej ilości wyposażenia; liczby i jednostki muszą pochodzić z dokumentacji.
+
+| Model błędu | Poprawa | Polski sens |
+|---|---|---|
+| three equipments | three items of equipment | trzy elementy wyposażenia |
+| an equipment | a piece of equipment | element wyposażenia |
+| the furniture are listed | the furniture is listed | meble są ujęte w wykazie |
+| two informations | two pieces of information | dwie informacje |
+| two chair | two chairs | dwa krzesła |
+| equipment is missing | one chair is missing | w drugim zdaniu wskazano konkretny przedmiot, czego pierwsze nie rozstrzyga |
+
+**Karty EQ55–60:** popraw błędną liczbę mnogą wyposażenia; odróżnij ogólny zbiór od sztuki; dopasuj czasownik do rzeczownika niepoliczalnego; zachowaj znaczenie informacji; popraw nazwę policzalnego przedmiotu; nie dopisuj liczby brakujących sztuk. Nie zastępuj nieznanego stanu poprawną gramatycznie, lecz niepotwierdzoną deklaracją.
+
+**Warsztat:** przygotuj trzy modelowe wpisy. *The equipment list is available. Two chairs are recorded. The number of unused covers has not been confirmed.* Przetłumacz je na polski: wykaz jest dostępny; odnotowano dwa krzesła; liczba nieużywanych pokryć nie została potwierdzona. Następnie zapytaj: *Could you confirm the number of items?* Partner sprawdza poprawność językową i zgodność zakresu informacji. Nie zamawiamy materiałów, nie oceniamy rzeczywistych stanowisk. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. HSE. [Provision and Use of Work Equipment Regulations 1998 — overview](https://www.hse.gov.uk/work-equipment-machinery/puwer-overview.htm). EN, odczyt 30.12.2026.
@@ -234,5 +251,8 @@ Dialog, tabela i ćwiczenia autorskie; recenzja językowa i BHP pozostają otwar
 21. Cambridge Dictionary. [Consumable](https://dictionary.cambridge.org/dictionary/english/consumable).
 22. Cambridge Dictionary. [Disposable](https://dictionary.cambridge.org/dictionary/english/disposable).
 23. Cambridge Dictionary. [Reusable](https://dictionary.cambridge.org/dictionary/english/reusable?q=Reusable). EN, odczyt 31.12.2026. Znaczenia kontekstowe w parafrazie polskiej, przykłady własne.
+
+24. Cambridge Dictionary, English Grammar Today. [Equipment](https://dictionary.cambridge.org/grammar/british-grammar/equipment).
+25. Cambridge Dictionary. [Piece words and group words](https://dictionary.cambridge.org/us/grammar/british-grammar/piece-words-and-group-words). EN, odczyt 31.12.2026. Parafrazy, przykłady własne.
 
 <!-- subch-v2 -->
