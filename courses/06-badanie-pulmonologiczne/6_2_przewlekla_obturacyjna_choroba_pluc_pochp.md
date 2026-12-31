@@ -161,6 +161,21 @@ Habteslassie i wsp. [9] przeanalizowali retrospektywnie dokumentację jednego au
 
 **Ćwiczenie:** 2239/1469 ≈ 1,52 hospitalizacji na osobę. Średnia nie oznacza, że każda osoba była hospitalizowana tyle razy. W odrębnym zestawieniu dostępność i zgodność wyników opisuj według liczby osób, nie liczby pobytów. Przygotuj fikcyjną notę o źródle, dacie i ograniczeniach, bez wykonywania badania ani podejmowania decyzji klinicznych. H5P pozostaje powiązany.
 
+## 11. Pracownia chronologii rozpoznania i dostępności zapisu
+
+Arne i wsp. [10] analizowali wyniki z dokumentacji pacjentów w szwedzkim regionie, obejmującym rejestry 56 placówek podstawowej opieki i 14 poradni szpitalnych. Spośród 1114 badanych osób wyodrębniono 533 z nowym wpisem rozpoznania POChP w okresie badania. U 316 znaleziono dane spirometrii w związku z rozpoznaniem, zaś u 241 dostępny był określony wynik po podaniu leku rozszerzającego oskrzela. Autorzy ocenili także ograniczenia techniczne dokumentacji. Jest to historyczny projekt, który wykorzystał iloraz FEV1/VC; nie należy automatycznie utożsamiać go ze współczesnym FEV1/FVC ani interpretować według nowych standardów bez weryfikacji. Nie ustalamy rozpoznania ani leczenia na podstawie tych danych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PC31 | 533 nowych wpisów nazwano wszystkimi uczestnikami. | Rozpoznaj podgrupę. |
+| PC32 | 316 raportów uznano za 316 kompletnych wyników wszystkich miar. | Sprawdź dostępność poszczególnych pól. |
+| PC33 | Stare i aktualne oznaczenia VC oraz FVC potraktowano jak identyczne. | Zachowaj rzeczywistą metrykę. |
+| PC34 | Zapis z innego okresu przypisano rozpoznaniu. | Sprawdź datę i okno badania. |
+| PC35 | Brak danych uznano za potwierdzenie lub wykluczenie choroby. | Zachowaj odrębny status. |
+| PC36 | W realnym zagrożeniu oczekuje się na znalezienie raportu. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** 316/533≈59,3%, 241/533≈45,2%. Są to udziały dostępności odmiennych informacji w podgrupie, nie odsetki prawidłowych rozpoznań. Przygotuj fikcyjną metrykę źródła, zakresu, jednostki i czasu, nie wykonując prób oddechowych. H5P pozostaje powiązany.
+
 ### Interaktywna pracownia H5P
 
 [POChP — cztery pola opisu raportu](h5p/06_02_cztery_pola_opisu_pochp.h5p): klikalna infografika, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty PC1–PC6. Pakiet content-only wymaga odpowiednich bibliotek; import, renderowanie, dostępność oraz niezależna recenzja pozostają otwarte.
@@ -183,3 +198,5 @@ Habteslassie i wsp. [9] przeanalizowali retrospektywnie dokumentację jednego au
 Źródła pierwotnego opracowania sprawdzono 24.12.2026, uzupełnienia 30.12.2026. Wymagane pozostają niezależna recenzja pulmonologiczna i próba importu Moodle.
 
 9. Habteslassie D, Khorramnia S, Muruganandan S i wsp. Missed diagnosis or misdiagnosis: how often do hospitalised patients with a diagnosis of chronic obstructive pulmonary disease have spirometry that supports the diagnosis? Intern Med J. 2023;53(4):510–516. [PMID 34719093](https://pubmed.ncbi.nlm.nih.gov/34719093/), DOI 10.1111/imj.15607. EN/Australia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. Arne M, Lisspers K, Ställberg B i wsp. How often is diagnosis of COPD confirmed with spirometry? Respir Med. 2010;104(4):550–556. [PMID 19931443](https://pubmed.ncbi.nlm.nih.gov/19931443/), DOI 10.1016/j.rmed.2009.10.023. EN/Szwecja, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
