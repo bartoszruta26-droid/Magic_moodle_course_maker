@@ -1,55 +1,88 @@
 # 7.2.3. Pillow, bolster, wedge
 
-*Rozdział szczegółowy (podrozdział) tematu 7.2 — Stanowisko pracy i wyposażenie*
+> Język obcy zawodowy. Materiał do niezależnego przeglądu językowego i zawodowego. Pracujemy na fikcyjnych etykietach, kartach i schematach wyposażenia, bez układania osób w pozycjach, nie wybieramy podpór klinicznych, nie wykonujemy masażu. Zaliczenie materiału nie jest państwową kwalifikacją.
 
-## Dlaczego to ważne
+## 1. Słownictwo i znaczenie w kontekście
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+W języku angielskim **pillow** oznacza poduszkę, **bolster** to podłużna poduszka lub wałek, a **wedge** to klin lub przedmiot o zwężającym się przekroju [1–3]. Żadne z tych słów nie jest samo w sobie wskazaniem do określonego ułożenia człowieka. Nazwa handlowa może różnić się od opisu kształtu: nazwa „support cushion” nie oznacza automatycznie, że producent przeznaczył ją do każdej sytuacji. W ćwiczeniu uczymy się odróżniać nazwę, kształt, stan dokumentacji i preferencję osoby.
 
-## Istota zagadnienia — ujęcie systematyczne
+| English | Polski | Autorski przykład |
+|---|---|---|
+| a pillow | poduszka | There is a pillow on the shelf. |
+| a bolster | wałek, podłużna poduszka | This bolster has a washable cover. |
+| a wedge | klin | The wedge is shown in the catalogue. |
+| a support cushion | poduszka podpierająca | The support cushion has a label. |
+| removable cover | zdejmowany pokrowiec | Is the cover removable? |
+| firm / soft | twardawy / miękki | The description says it is firm. |
+| missing instructions | brak instrukcji | The instructions are missing. |
+| damaged cover | uszkodzone poszycie | The cover appears damaged. |
+| preference | preferencja | Please tell me your preference. |
+| to decline | odmówić | The client may decline. |
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Uwaga językowa: **bolster** może również być czasownikiem oznaczającym wzmacnianie. W zdaniu „The report bolsters the argument” nie chodzi o wyposażenie gabinetu. Uczestnik rozpoznaje znaczenie poprzez składnię i kontekst zdania. W zapisie sprzętu można używać angielskich rzeczowników z przymiotnikiem, np. „a firm bolster” lub „a triangular cushion”, nie dopisując cech, których nie ustalono.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+## 2. Uprzejma prośba, zgoda i informacja
 
-## Metodyka postępowania — krok po kroku
+Cambridge English Grammar Today [4] omawia użycie czasowników modalnych w prośbach. Forma „Could you…?” jest zwykle prośbą o działanie, natomiast „May I…?” służy m.in. pytaniu o pozwolenie. Samo pytanie nie oznacza uzyskania zgody. Równie ważna jest możliwość odmowy bez presji. Poniższe dialogi są autorskie i odbywają się na kartach, nie w ramach rzeczywistego zabiegu.
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+- **Could you tell me which item you mean?** — Czy możesz powiedzieć, o który przedmiot chodzi?
+- **May I read the label aloud?** — Czy mogę odczytać etykietę na głos?
+- **Would you prefer a different item?** — Czy wolisz inny przedmiot?
+- **The instructions are not available.** — Instrukcja jest niedostępna.
+- **I cannot confirm its suitability.** — Nie mogę potwierdzić jego przydatności.
+- **You may decline.** — Możesz odmówić.
 
-## Scenariusz sytuacyjny (studium przypadku)
+Nie należy tłumaczyć „could you” jako „musisz”. W rozmowie językowej uprzejmość nie zastępuje czytelnej informacji o niewiadomej. Przy trudności komunikacyjnej warto zaproponować prostsze zdanie lub pisemny opis, a nie zakładać, że rozmówca zrozumiał wypowiedź.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+## 3. Pracownia A — opis przedmiotu bez domysłu
 
-## Najczęstsze błędy początkujących
+W trzech fikcyjnych kartach katalogowych nazwy to Pillow A, Bolster B i Wedge C. Pierwsza opisuje kolor, druga zawiera informację o pokrowcu, trzecia ma brak instrukcji. Uczestnik przygotowuje krótką notę w dwóch językach. Nie wymyśla cech ani danych producenta.
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PB1 | The cushion is labelled “bolster”. | Podłużna poduszka według etykiety; kształt wymaga odrębnego potwierdzenia. |
+| PB2 | The cover is damaged. | Poszycie jest uszkodzone; zgłoś stan. |
+| PB3 | The instructions are unavailable. | Nie potwierdzono zasad użycia. |
+| PB4 | The customer says “No, thank you.” | Uszanuj odmowę. |
+| PB5 | „Could you describe it?” przetłumaczono jako rozkaz. | Zamień na uprzejmą prośbę. |
+| PB6 | Brak etykiety utożsamiono z bezpieczeństwem. | Zachowaj status nieustalony. |
 
-## Pytania utrwalające
+**Ćwiczenie:** na dziesięciu syntetycznych kartach sześć zawiera nazwę, pięć opis pokrowca, cztery oba pola. Kompletność obu: 40%, przynajmniej jednego: 70%. Nie jest to wskaźnik bezpieczeństwa sprzętu.
 
-1. Omów mechanizmy leżące u podstaw: Pillow, bolster, wedge. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+## 4. Pracownia B — krótki dialog zawodowy
 
-## Słowniczek minimalny
+**Person A:** Could you read the label on the wedge?
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+**Person B:** The label says “Wedge C”. The instructions are missing.
 
----
+**Person A:** Thank you. Can we check the current product information?
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+**Person B:** Yes. Suitability is not confirmed.
+
+Po polsku: pracownik prosi o odczytanie etykiety, otrzymuje nazwę i informację o braku instrukcji, a następnie proponuje sprawdzenie danych. Nie podejmuje decyzji o wykorzystaniu sprzętu. Zadaniem kursanta jest odtworzenie dialogu w obu językach, zmiana nazwy produktu oraz zachowanie informacji o ograniczeniu. Drugi uczestnik korzysta z przygotowanej odpowiedzi, bez realnego układania wyposażenia pod ciałem.
+
+~~~mermaid
+flowchart TD
+ A[Name / nazwa] --> B[Shape / ksztalt]
+ B --> C[Condition / stan]
+ C --> D[Preference / preferencja]
+~~~
+
+Alternatywa tekstowa: najpierw ustal nazwę, potem opis, stan informacji i preferencję. Schemat nie jest instrukcją użycia.
+
+## 5. H5P i samoocena
+
+[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB6. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
+
+Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów. Dalszy cel 2500–3500 słów, co najmniej połowa ćwiczeń. Nie należy traktować tego kursu jako państwowego potwierdzenia kwalifikacji.
+
+## Źródła
+
+1. Cambridge Dictionary. [Pillow](https://dictionary.cambridge.org/dictionary/english/pillow).
+2. Cambridge Dictionary. [Bolster](https://dictionary.cambridge.org/dictionary/english/bolster).
+3. Cambridge Dictionary. [Wedge](https://dictionary.cambridge.org/dictionary/english/wedge).
+4. Cambridge English Grammar Today. [Requests](https://dictionary.cambridge.org/grammar/british-grammar/requests).
+
+EN, odczyt 31.12.2026. Parafrazy, tłumaczenia, przykłady, karty i dialogi autorskie. Nieadekwatny ogólny szablon masażu zastąpiono specjalistycznym materiałem językowym. 
 
 <!-- subch-v2 -->
