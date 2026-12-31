@@ -153,6 +153,21 @@ W pilotażowym badaniu porównano trzy sposoby elektronicznego zebrania historii
 
 **Ćwiczenie:** różnica 23,1% i 1,7% wynosi 21,4 punktu procentowego i dotyczy raportowania. Przygotuj fikcyjną metrykę źródła, daty, autorstwa i statusu weryfikacji. Nie interpretuj indywidualnego ryzyka. H5P pozostaje powiązany.
 
+## Stacja L. Szczegółowość danych a trafność wniosku
+
+Wu i wsp. [10] porównali formularz papierowy z interaktywną platformą internetową w nierandomizowanym badaniu w Singapurze (882 uczestników, odpowiednio 481 i 401). Grupa internetowa częściej zgłaszała wiek wystąpienia choroby oraz więcej schorzeń przypadających na opisanego krewnego. To różnice w pozyskanych informacjach, nie dowód, że osoby korzystające z jednej metody miały rzeczywiście więcej chorób w rodzinie. Brak randomizacji ogranicza wnioskowanie przyczynowe. W modelowym wywiadzie należy osobno zapisywać kompletność, status potwierdzenia, źródło oraz sposób zebrania informacji. Dla osób niemogących skorzystać z formularza cyfrowego istotne jest zapewnienie dostępnego sposobu komunikacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FH55 | Więcej szczegółów uznano za więcej rzeczywistych zachorowań. | Rozdziel jakość zapisu i częstość choroby. |
+| FH56 | Badanie nierandomizowane nazwano losowym przydziałem. | Popraw opis projektu. |
+| FH57 | Zgłoszenie wieku zachorowania uznano za jego weryfikację. | Zachowaj źródło i status. |
+| FH58 | Brak pola w papierowym formularzu uznano za brak choroby. | Oznacz brak danych. |
+| FH59 | Uczestnika bez internetu wykluczono z ćwiczenia. | Udostępnij równorzędny wariant. |
+| FH60 | Poproszono o realny rodowód rodziny. | Zastosuj dane fikcyjne. |
+
+**Ćwiczenie:** w modelowych dwóch grupach po 20 kart wiek pojawienia się choroby zapisano w 11 i 16. Różnica kompletności wynosi 25 punktów procentowych. Nie określa prawdziwości tych wpisów. Uporządkuj rekord według źródła, daty, treści i stanu weryfikacji. Nie interpretuj indywidualnego ryzyka. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC i MedlinePlus Genetics, odsyłacze w [rozdziale teoretycznym](rozdzial.md). Parafrazy, diagram i scenariusze autorskie.
@@ -172,3 +187,5 @@ W pilotażowym badaniu porównano trzy sposoby elektronicznego zebrania historii
 8. Krakow M, Rising CJ, Trivedi N, Yoon DC, Vanderpool RC. Prevalence and Correlates of Family Cancer History Knowledge and Communication Among US Adults. Prev Chronic Dis. 2020;17:200257. [Artykuł w CDC](https://www.cdc.gov/pcd/issues/2020/20_0257.htm), DOI 10.5888/pcd17.200257. EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. Comparing electronic health record portals to obtain patient-entered family health history in primary care. [PMID 23588670](https://pubmed.ncbi.nlm.nih.gov/23588670/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja kliniczna otwarta.
+
+10. Wu RR, Sultana R, Bylstra Y i wsp. Evaluation of family health history collection methods impact on data and risk assessment outcomes. Prev Med Rep. 2020;18:101072. [PMID 32181122](https://pubmed.ncbi.nlm.nih.gov/32181122/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7066218/), DOI 10.1016/j.pmedr.2020.101072. EN, Singapur; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
