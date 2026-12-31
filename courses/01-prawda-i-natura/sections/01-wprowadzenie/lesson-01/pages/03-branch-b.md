@@ -126,6 +126,21 @@ Podręcznik [OpenStax, Introduction to Philosophy, §2.4](https://openstax.org/b
 
 **Warsztat:** rozpisz kartę B37 w dwóch wersjach: najpierw dosłowny sens, następnie hipotetyczne dodatkowe założenie o kryteriach zmiany harmonogramu. Wskaż różnicę między tymi wersjami, podaj przykład sytuacji, w której terminowość nie wystarcza do uzasadnienia wniosku, i zaproponuj pytanie wyjaśniające. Konfiguracja, oceny i H5P pozostają bez zmian. Źródło EN, odczyt 31.12.2026; parafraza i ćwiczenia autorskie.
 
+## Dodatkowy wybór I: uczciwa próba obalenia własnego twierdzenia
+
+[OpenStax, Introduction to Philosophy, §2.3](https://openstax.org/books/introduction-philosophy/pages/2-3-developing-good-habits-of-mind) proponuje ćwiczenie szukania kontrprzykładów oraz uczciwego wzmacniania rozważanego argumentu przed jego oceną. Uczestnik może zmienić własne uzasadnienie, nie tracąc przez to godności ani prawa do dalszej rozmowy. Warto ustalić z góry, jakie dane pozwoliłyby zakwestionować dane twierdzenie. Kontrprzykład powinien dotyczyć dokładnie zakresu tezy, a nie podobnej sytuacji spoza tego zakresu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| B43 | Każdy materiał w folderze A zawiera ilustrację; odnaleziono dokument A bez ilustracji. | Sprawdź przynależność do folderu i brak ilustracji; to potencjalny kontrprzykład. |
+| B44 | Przykład bez ilustracji pochodzi z folderu B. | Nie podważa bezpośrednio tezy o folderze A. |
+| B45 | Po każdym wyjątku ktoś zmienia znaczenie słowa „ilustracja”, ale nie ujawnia zmiany. | Ustal wspólną definicję i jawnie odnotuj ewentualną korektę tezy. |
+| B46 | Uczestnik nie zgadza się z argumentem; przedstawia jego słabszą wersję. | Przywróć rzeczywiste przesłanki przed oceną. |
+| B47 | Nie odnaleziono kontrprzykładu mimo sprawdzenia dwóch kart. | Nie uznawaj ograniczonej próby za dowód uniwersalny. |
+| B48 | Rozmówca zmienił zdanie po ujawnieniu wyjątku. | Zachowaj szacunek i odnotuj rację korekty. |
+
+**Warsztat:** przygotuj cztery fikcyjne dokumenty z jednoznacznymi oznaczeniami. Sformułuj twierdzenie ogólne, wskaż kartę, która mogłaby je obalić, i określ, dlaczego karta spoza zbioru nie wystarczy. Następnie poproś o przedstawienie najmocniejszej wersji argumentu drugiej osoby. Dopiero potem dokonaj oceny. Nie zmieniamy konfiguracji, punktacji ani H5P. Źródło EN, odczyt 31.12.2026; parafraza i ćwiczenia autorskie.
+
 W projekcie lekcji przewidziano powrót do pytania lub przejście dalej. Skorzystaj z przycisków dostępnych po wdrożeniu. Nie zmieniono zasad oceniania; ich rzeczywiste działanie wymaga pilotażu Moodle.
 
 Źródła odczytano 27.12.2026, 28.12.2026 i 29.12.2026 (Arystoteles, Metafizyka IV), EN; odsyłacze bez reprodukcji tekstów. Arystoteles, De interpretatione 6–7, wersje EN i grecka, odczyt 29.12.2026.
