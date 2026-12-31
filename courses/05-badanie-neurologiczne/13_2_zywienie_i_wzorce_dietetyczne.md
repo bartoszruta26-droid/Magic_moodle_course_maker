@@ -1072,3 +1072,20 @@ Po dwa punkty za kartę i cztery za rachunek i interpretację. Wyłącznie fikcy
 [29]: https://aspenjournals.onlinelibrary.wiley.com/doi/full/10.1002/jpen.2756
 
 Odczyt 28.12.2026, EN, odsyłacz do źródła bez reprodukcji tabel.
+
+## 24. Pracownia porównawcza — stan odżywienia, sprawność i jakość życia
+
+Lee i Chiu [30] w przekrojowym badaniu 82 osób po udarze niedokrwiennym porównali pełną i krótką wersję MNA z miarami czynności dnia codziennego i jakości życia. Związki statystyczne zależały od wersji narzędzia i badanego punktu końcowego. Przykładowo pełna MNA była związana z wynikiem pomiaru jakości życia (rho = 0,30), podczas gdy w przypadku MNA-SF wykazano związek z miarą sprawności w czynnościach dnia codziennego. Dane przekrojowe nie rozstrzygają przyczyny ani kolejności zmian. Nie oznaczają także, że pełną i skróconą skalę można zamieniać lub stosować jako indywidualne prognozy.
+
+| Karta | Modelowy zapis | Właściwa interpretacja |
+|---|---|---|
+| ŻN7 | Dwie wersje narzędzia zapisano pod tą samą nazwą. | Oznacz wersję i zakres pomiaru. |
+| ŻN8 | Współczynnik 0,30 nazwano procentem poprawy jakości życia. | Rozróżnij korelację i odsetek. |
+| ŻN9 | Przekrojową zależność nazwano skutkiem interwencji. | Nie przypisuj przyczynowości. |
+| ŻN10 | Relację osoby o codziennym funkcjonowaniu zastąpiono pojedynczym pomiarem masy. | Zachowaj odrębne informacje. |
+| ŻN11 | Brak danych o jakości życia oznaczono jako wynik prawidłowy. | Zapisz brak informacji. |
+| ŻN12 | W realnym nagłym zagrożeniu oczekuje się na wypełnienie formularza. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** opracuj modelową tabelę trzech źródeł: wynik narzędzia żywieniowego, opis czynności oraz relacja o jakości życia. W 24 fikcyjnych rekordach 16 ma wskazaną wersję narzędzia, 15 datę, 10 obydwa pola. Kompletność wynosi 10/24 ≈ 41,7%. To audyt zapisów, nie wyniki badania [30]. Nie odtwarzaj kwestionariuszy, nie badaj uczestników ani nie opracowuj zaleceń dietetycznych. H5P pozostaje powiązany; recenzja kliniczna i import Moodle otwarte.
+
+30. Lee YC, Chiu EC. Nutritional status as a predictor of comprehensive activities of daily living function and quality of life in patients with stroke. NeuroRehabilitation. 2021;48(3):337–343. [PMID 33814468](https://pubmed.ncbi.nlm.nih.gov/33814468/), DOI 10.3233/NRE-201540. Tajwan, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
