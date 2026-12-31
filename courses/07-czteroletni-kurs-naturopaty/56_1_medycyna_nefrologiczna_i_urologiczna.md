@@ -86,7 +86,7 @@ KDIGO 2024, punkt praktyczny 4.3.1, opisuje znaczenie okresowego przeglądu lek�
 
 **Warsztat:** przygotuj cztery fikcyjne pola raportu: plan, data, źródło, status. W 15 modelowych dokumentach 12 zawiera datę, dziewięć źródło i osiem oba. Oba: 53,3%; tylko data: cztery; tylko źródło: jedna; żadne: dwie. Liczby mówią o kompletności dokumentów, nie o bezpieczeństwie leczenia. Zapisz dwa pytania do zespołu bez wskazywania substancji ani dawek.
 
-[H5P — cztery pola ciągłości opieki](h5p/56_01_cztery_pola_opisu_raportu_nerkowego.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty NE1–NE30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+[H5P — cztery pola ciągłości opieki](h5p/56_01_cztery_pola_opisu_raportu_nerkowego.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty NE1–NE36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
 ## 8. Pracownia F — zrozumienie informacji i ograniczenia dowodów
 
@@ -150,6 +150,21 @@ Japońskie badanie Furukawy i wsp. [11] porównało 180 odpowiedzi modeli AI i 8
 
 **Warsztat:** porównaj dwa fikcyjne, niekliniczne komunikaty o terminie konsultacji. W każdym wskaż cel, źródło, datę, sposób kontaktu i niejasności. Nie generuj rzeczywistych zaleceń dotyczących płynów, leków ani diety. H5P pozostaje powiązany.
 
+## 12. Pracownia J — ocena tekstów edukacyjnych z różnych modeli
+
+Jabeen i Saji [12] porównali materiały otrzymane po podaniu ujednoliconych zapytań dwóm modelom AI dla czterech chorób przewlekłych, w tym przewlekłej choroby nerek. Oceniano czytelność, oryginalność, wiarygodność i przydatność dla odbiorcy. W obu grupach czytelność była niezadowalająca względem zalecanego poziomu materiałów dla pacjentów, a wskaźniki przydatności do działania były niewystarczające. Nie badano pacjentów ani skuteczności którejkolwiek terapii. Wynik należy rozpatrywać w odniesieniu do konkretnych wersji modeli, zapytań i metod oceny. W kursie przygotowujemy wyłącznie przykłady organizacyjne podlegające autorskiej i specjalistycznej weryfikacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| NE31 | Porównanie tekstów nazwano próbą kliniczną. | Rozdziel analizę materiału i wynik zdrowotny. |
+| NE32 | Podobny wynik dwóch modeli nazwano dowodem ich bezpieczeństwa. | Sprawdź każdy wymiar jakości niezależnie. |
+| NE33 | Czytelny tekst nie podaje daty źródła. | Zweryfikuj źródło i aktualność. |
+| NE34 | Współczynnik podobieństwa utożsamiono z dowodem plagiatu. | Sprawdź rzeczywiste podobieństwa i atrybucję. |
+| NE35 | Brak terminu konsultacji uzupełniono domysłem AI. | Zapisz niewiadomą i właściwy kontakt. |
+| NE36 | W realnym zagrożeniu oczekuje się na odpowiedź modelu. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** rozpisz dwa fikcyjne zaproszenia na konsultację, jedno wygenerowane automatycznie, drugie ręcznie. Porównaj czytelność, sprawdzalność źródła, ograniczenia i status uzgodnienia. Nie generuj porad dotyczących dawkowania, diet, płynów ani leczenia. Zachowaj wyłącznie potwierdzone informacje i odsyłacz do właściwego zespołu.
+
 ## Bibliografia
 
 1. KDIGO. Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. 2024. https://kdigo.org/guidelines/ckd-evaluation-and-management/
@@ -170,3 +185,5 @@ Status: rozwijane praktyczne opracowanie podrozdziału 56.1, do recenzji klinicz
 10. Furukawa E, Okuhara T, Okada H i wsp. Evaluating the understandability and actionability of online educational videos on pre-dialysis chronic kidney disease. Nephrology (Carlton). 2023;28(11):620–628. [PMID 37591493](https://pubmed.ncbi.nlm.nih.gov/37591493/), DOI 10.1111/nep.14226. EN, Japonia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 11. Furukawa E, Okuhara T, Suzuki-Chiba H i wsp. The understandability and actionability of AI-generated information for patients with chronic kidney disease. Patient Educ Couns. 2026;147:109546. [PMID 41707517](https://pubmed.ncbi.nlm.nih.gov/41707517/), DOI 10.1016/j.pec.2026.109546. Japonia, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+12. Jabeen J, Saji JG. Evaluating AI-Generated Patient Education Guides: A Comparative Study of ChatGPT and Deepseek. Cureus. 2025;17(6):e85277. [PMID 40612853](https://pubmed.ncbi.nlm.nih.gov/40612853/), DOI 10.7759/cureus.85277. Indie/Wielka Brytania, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
