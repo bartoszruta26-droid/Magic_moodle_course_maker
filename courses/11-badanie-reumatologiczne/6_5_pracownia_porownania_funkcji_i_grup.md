@@ -113,6 +113,21 @@ Keret i wsp. [7] w przekrojowej analizie 50 osób z idiopatycznymi miopatiami za
 
 **Warsztat:** przygotuj notę dla fikcyjnego przypadku: odczuwana trudność, zakres profesjonalnej oceny, źródło rozbieżności, pytanie do uzgodnienia. W badanej próbie 30% z 50 to 15 osób; nie przenoś tej liczby na indywidualne ryzyko. Nie odtwarzaj skal, nie wykonuj badań i nie zalecaj terapii. H5P pozostaje powiązany.
 
+## 9. Stacja — priorytety domen i skład grupy respondentów
+
+W międzynarodowym badaniu OMERACT [8] 638 respondentów z 48 krajów obejmowało 510 pacjentów, 101 pracowników ochrony zdrowia i 27 opiekunów. Zarówno pacjenci, jak i pracownicy ochrony zdrowia wysoko oceniali znaczenie objawów mięśniowych, ale priorytety pozostałych domen różniły się między grupami. Wśród pacjentów wyżej oceniano m.in. zmęczenie oraz wpływ na funkcje poznawcze i sen. Ranking ważności domen nie jest pomiarem ich nasilenia, częstości występowania ani dowodem, że dana osoba ma określoną dolegliwość. Zachowanie perspektywy poszczególnych grup pomaga ustalić, jakie pytania wymagają wyjaśnienia, bez zastępowania oceny klinicznej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MF43 | Wszystkich 638 respondentów opisano jako pacjentów. | Rozdziel trzy grupy. |
+| MF44 | Wysoki ranking nazwano wysokim nasileniem objawu. | Oddziel priorytet i pomiar. |
+| MF45 | 48 krajów utożsamiono z reprezentatywnością świata. | Określ zakres doboru próby. |
+| MF46 | Odpowiedzi opiekuna zastąpiły głos osoby. | Zachowaj źródła i preferencje. |
+| MF47 | Nieobecny w rankingu aspekt uznano za nieistotny u każdego. | Nie przenoś zbiorczego wniosku na osobę. |
+| MF48 | Fikcyjna karta ma rozstrzygać o leczeniu. | Nie; właściwy zespół kliniczny. |
+
+**Warsztat:** 510 + 101 + 27 = 638. Udział pacjentów to około 79,9% respondentów, nie odsetek osób z konkretnym objawem. W modelowym zapisie wskaż, kto określił dany priorytet, oraz co jest nadal nieustalone. Nie odtwarzaj kwestionariusza. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Jensen KY, Alcazar J, Aagaard P i wsp. [Premature ageing in myositis: Impairments in physical function, muscle power and body composition](https://pubmed.ncbi.nlm.nih.gov/42762544/). Semin Arthritis Rheum. 2026;81:153073. DOI: 10.1016/j.semarthrit.2026.153073. [Kopenhaski profil publikacji i pełny tekst CC BY](https://researchprofiles.ku.dk/en/publications/premature-ageing-in-myositis-impairments-in-physical-function-mus/). EN, odczyt 30.12.2026. Parafraza autorska; bez reprodukcji tabel i instrumentów.
@@ -130,3 +145,5 @@ Recenzja kliniczna, pedagogiczna, uzgodnienie wersji rozdziału i import Moodle 
 6. Keret S, Aggarwal A, Almackenzie M i wsp. Short Form-36 psychometric properties in idiopathic inflammatory myopathies: reliability, validity and responsiveness. Rheumatology (Oxford). 2025;64(8):4695–4702. [PMID 40279268](https://pubmed.ncbi.nlm.nih.gov/40279268/), DOI 10.1093/rheumatology/keaf219. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 7. Keret S, Saygin D, Moghadam-Kia S i wsp. Discordance between patient- and physician-reported disease activity in adult idiopathic inflammatory myopathy. Rheumatology (Oxford). 2023;62(12):3957–3961. [PMID 37348555](https://pubmed.ncbi.nlm.nih.gov/37348555/), DOI 10.1093/rheumatology/kead316. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. Mecoli CA, Park JK, Alexanderson H i wsp. Perceptions of Patients, Caregivers, and Healthcare Providers of Idiopathic Inflammatory Myopathies: An International OMERACT Study. J Rheumatol. 2019;46(1):106–111. [PMID 30219767](https://pubmed.ncbi.nlm.nih.gov/30219767/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7497902/), DOI 10.3899/jrheum.180353. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
