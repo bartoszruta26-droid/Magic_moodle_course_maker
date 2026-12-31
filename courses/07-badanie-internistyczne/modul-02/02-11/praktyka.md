@@ -40,6 +40,23 @@ Otrzymujesz 16 fikcyjnych rekordów o neutralnej czynności. Dwanaście zawiera 
 
 Źródło: WHO, [The World Health Organization-Five Well-Being Index (WHO-5), 2.10.2024](https://www.who.int/publications/m/item/who-ucn-msd-mhe-2024.01), EN, publikacja na CC BY-NC-SA 3.0; odczyt 01.01.2027, odsyłacz bez reprodukcji formularza. Niezależna recenzja kliniczna i pedagogiczna otwarta.
 
+## Stanowisko E. Funkcjonowanie w kontekście środowiska
+
+WHO w klasyfikacji ICF porządkuje informacje dotyczące funkcjonowania, włączając znaczenie otoczenia. Trudność w wykonaniu określonej czynności może wynikać z różnych czynników i pozostawać zależna od warunków, w jakich dana czynność jest wykonywana. Opis funkcjonowania nie stanowi samodzielnego rozpoznania. Zamiast określać człowieka etykietą, warto przekazać precyzyjnie, co zostało zgłoszone, w jakiej sytuacji i jakie wsparcie według relacji zmienia dostępność działania. Nie przypisujemy kodów ICF ani kwalifikatorów uczestnikom.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| ZP13 | Osoba zgłosiła trudność w rozmowie w hałasie, ale pominięto miejsce. | Zachowaj kontekst środowiskowy. |
+| ZP14 | Brak udziału w zajęciu nazwano brakiem chęci. | Ustal źródło i warunki. |
+| ZP15 | Opis jednej czynności uogólniono na wszystkie zadania. | Zachowaj zakres relacji. |
+| ZP16 | Wsparcie było planowane; zapisano, że zostało zapewnione. | Rozróżnij plan i działanie. |
+| ZP17 | Wskazany czynnik otoczenia nazwano potwierdzoną przyczyną choroby. | Rozdziel funkcjonowanie i rozpoznanie. |
+| ZP18 | Uczestnika proszono o ocenę własnego stanu psychicznego. | Stosuj wyłącznie fikcyjne materiały. |
+
+**Warsztat:** rozpisz dwa fikcyjne opisy tej samej czynności w odmiennych warunkach: spokojne pomieszczenie i miejsce z zakłóceniami. Nie wyprowadzaj przyczyny z samej różnicy. Zapisz doświadczenie, warunki, źródło obserwacji i granicę wniosku. Przy rzeczywistym zagrożeniu zdrowia lub życia nie opóźniaj właściwej pomocy. Nie przeprowadzaj wywiadu klinicznego i nie diagnozuj.
+
+Źródło: WHO, [International Classification of Functioning, Disability and Health](https://www.who.int/classifications/international-classification-of-functioning-disability-and-health), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania klasyfikacji i kodowania osób.
+
 ## Powtórzenie i ocena
 
-[H5P: cztery pola](zdrowie_psychiczne.h5p) – animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty ZP1–ZP12. Pakiet content-only, zależności w manifeście, render i dostępność w Moodle niezweryfikowane. Po 2 punkty za zachowanie źródła, chronologii, konkretnego wpływu na funkcjonowanie, granicy wniosku i bezpiecznego przekazania. Punktacja ocenia wykonanie ćwiczenia, nie zdrowie osoby. Bez prób na ludziach, danych własnych i osobistych historii. Cel 2500–3500 słów w temacie; dalsze uzupełnienie oraz recenzja kliniczna otwarte.
+[H5P: cztery pola](zdrowie_psychiczne.h5p) – animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty ZP1–ZP18. Pakiet content-only, zależności w manifeście, render i dostępność w Moodle niezweryfikowane. Po 2 punkty za zachowanie źródła, chronologii, konkretnego wpływu na funkcjonowanie, granicy wniosku i bezpiecznego przekazania. Punktacja ocenia wykonanie ćwiczenia, nie zdrowie osoby. Bez prób na ludziach, danych własnych i osobistych historii. Cel 2500–3500 słów w temacie; dalsze uzupełnienie oraz recenzja kliniczna otwarte.
