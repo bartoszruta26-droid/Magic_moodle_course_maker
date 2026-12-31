@@ -89,6 +89,21 @@ W [OpenStax, Introductory Statistics 2e, §1.2](https://openstax.org/books/intro
 
 **Warsztat:** przygotuj trzy modelowe notatki: pierwotny zapis, jego kopię i niezależną relację. Zaznacz, że są trzy dokumenty, lecz dwa niezależne źródła. Napisz wniosek ograniczony do tego, co uzasadnia materiał, oraz pytanie o brakujący dowód. W ocenie uwzględnij pochodzenie informacji, wierność przekazania i gotowość do korekty. Nie wymagaj ujawniania prywatnych poglądów ani danych. Źródło EN, odczyt 30.12.2026; parafraza autorska.
 
+## Dodatkowy wybór F: założenia wymagające uzasadnienia
+
+[OpenStax, Introduction to Philosophy, §5.5](https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies) omawia błędy rozumowania, w których przesłanki nie wystarczają do uzasadnienia wniosku albo do dyskusji wprowadza się nieistotne informacje. W praktyce nie wystarczy nazwać argumentu błędnym. Trzeba określić konkretny problem i zaproponować poprawkę, która pozostawia rozmówcy przestrzeń do odpowiedzi. Samo wykrycie wadliwego uzasadnienia nie oznacza, że wniosek jest z konieczności fałszywy.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| A31 | Z dwóch możliwości wybrano jedną, choć istnieje trzecia. | Wskaż pominiętą alternatywę. |
+| A32 | Wniosek oparto na tym samym twierdzeniu zapisanym inaczej. | Poszukaj niezależnej przesłanki. |
+| A33 | Brak dowodu potraktowano jak dowód przeciwieństwa. | Zachowaj status nieustalony. |
+| A34 | Argument oceniono według osobistej sympatii do autora. | Wróć do przesłanek. |
+| A35 | Z jednego przypadku wyprowadzono twierdzenie o każdej sytuacji. | Sprawdź zakres i podstawę uogólnienia. |
+| A36 | Pytanie rzeczowe zastąpiono niepowiązanym zarzutem. | Powróć do właściwego zagadnienia. |
+
+**Warsztat:** wybierz dwie karty. Zapisz tezę, przesłanki, brakujące uzasadnienie i możliwy kontrprzykład. Oceniaj tekst fikcyjny, nie przekonania uczestnika. H5P pozostaje powiązany; logiki lekcji i punktacji nie zmieniono. Źródło odczytano 31.12.2026.
+
 Poprawna odpowiedź jest początkiem uzasadnienia, nie końcem refleksji. Przejdź do podsumowania przyciskiem przygotowanym w lekcji. Na podstawie plików źródłowych nie można jeszcze potwierdzić, że przycisk działa po imporcie.
 
 Dodatkowe źródło: [Tomasz z Akwinu, Summa theologiae, I, q. 16, a. 1](https://www.newadvent.org/summa/1016.htm), EN, odczyt 28.12.2026.
