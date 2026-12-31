@@ -104,6 +104,21 @@ Böttcher i wsp. [6] ocenili powtarzalność mapowania T1 i T2 w badaniu 50 zdro
 
 **Ćwiczenie:** w fikcyjnych czterech regionach wartości to 2, 4, 6 i 8; średnia wynosi 5. Z samej średniej nie można odtworzyć pojedynczego regionu. Przygotuj opis metody, obszaru, czasu i statusu wyniku, bez analizowania klinicznych obrazów ani wyznaczania progów. H5P pozostaje powiązany.
 
+## 9. Stacja G — od cechy radiomicznej do zakresu dowodu
+
+Jang i wsp. [7] oceniali powtarzalność cech radiomicznych mięśnia sercowego w różnych sekwencjach CMR, uwzględniając eksperyment fantomowy, 10 zdrowych uczestników i 51 pacjentów z powtórnym obrazowaniem w tej samej sesji. Trzech oceniających niezależnie wyznaczało obszar mięśnia sercowego. W analizie uwzględniono 1023 cechy; w zależności od sekwencji odsetek cech spełniających przyjęte kryterium powtarzalności między oceniającymi wynosił 32–47%, a wewnątrzoceniającego 61–73%. To odsetki cech, nie osób, u których uzyskano prawidłowe rozpoznanie. Wysoka powtarzalność pojedynczej cechy nie dowodzi jej klinicznej przydatności. Nie analizujemy obrazów pacjentów i nie tworzymy klinicznego klasyfikatora.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| MR31 | 1023 cechy nazwano uczestnikami. | Rozdziel liczebności. |
+| MR32 | 47% uznano za czułość diagnostyczną. | To udział cech spełniających kryterium powtarzalności. |
+| MR33 | Powtarzalność u tego samego oceniającego przypisano różnym osobom. | Rozróżnij rodzaje zgodności. |
+| MR34 | Cechę z jednej sekwencji uogólniono na wszystkie. | Sprawdź sposób uzyskania danych. |
+| MR35 | Brak opisu granic obszaru zastąpiono domysłem. | Zachowaj niewiadomą. |
+| MR36 | W realnym zagrożeniu oczekuje się na obliczenie. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w fikcyjnej tabeli 20 cech osiem spełnia warunek A, 12 warunek B i sześć oba. Oba: 30%; co najmniej jeden: 14/20 = 70%. Dane abstrakcyjne opisują kryteria techniczne, nie stan serca. W metryce wskaż rodzaj sekwencji, obszar, oceniającego, kryterium i ograniczenie. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Schulz-Menger J i wsp. Standardized image interpretation and post-processing in cardiovascular magnetic resonance — 2020 update. J Cardiovasc Magn Reson. 2020;22:19. [PMID 32160925](https://pubmed.ncbi.nlm.nih.gov/32160925/), DOI 10.1186/s12968-020-00610-6.
@@ -118,3 +133,5 @@ EN, abstrakty odczytano 30.12.2026. Parafrazy, diagram, animacja i scenariusze a
 5. Huang Y, Zhou H, Feng Y i wsp. Structured reporting of cardiovascular magnetic resonance based on expert consensuses and guidelines. Aging Med (Milton). 2020;3(1):40–47. [PMID 32232191](https://pubmed.ncbi.nlm.nih.gov/32232191/), DOI 10.1002/agm2.12100. EN/Chiny, abstrakt odczytano 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 6. Böttcher B, Lorbeer R, Stöcklein S i wsp. Global and Regional Test-Retest Reproducibility of Native T1 and T2 Mapping in Cardiac Magnetic Resonance Imaging. J Magn Reson Imaging. 2021;54(6):1763–1772. [PMID 34075646](https://pubmed.ncbi.nlm.nih.gov/34075646/), DOI 10.1002/jmri.27755. EN/Niemcy, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+7. Jang J, Ngo LH, Mancio J i wsp. Reproducibility of Segmentation-based Myocardial Radiomic Features with Cardiac MRI. Radiol Cardiothorac Imaging. 2020;2(3):e190216. [PMID 32734275](https://pubmed.ncbi.nlm.nih.gov/32734275/), DOI 10.1148/ryct.2020190216. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
