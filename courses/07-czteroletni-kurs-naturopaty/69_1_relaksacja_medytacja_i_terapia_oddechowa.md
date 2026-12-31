@@ -74,7 +74,7 @@ Britton i wsp. [6] analizowali doświadczenia 96 uczestników trzech wariantów 
 
 **Warsztat:** przygotuj cztery fikcyjne pola zapisu: cel, dobrowolny wybór, odnotowany status, właściwa pomoc. Odróżnij zgłoszony dyskomfort od wpływu na funkcjonowanie i od braku danych. Nie przeprowadzaj ćwiczeń oddechowych ani medytacyjnych podczas tej stacji, nie dobieraj leczenia.
 
-[H5P — relaksacja, cel, wybór, status i pomoc](h5p/69_01_cztery_pola_opisu_relaksacji.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty RE1–RE12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Docelowo 2500–3500 słów.
+[H5P — relaksacja, cel, wybór, status i pomoc](h5p/69_01_cztery_pola_opisu_relaksacji.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty RE1–RE18. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Docelowo 2500–3500 słów.
 
 ## 7.2. Pracownia E — raportowanie szkód w przeglądach badań
 
@@ -91,6 +91,21 @@ Farias i wsp. [7] uwzględnili 83 publikacje obejmujące 6703 uczestników prakt
 
 **Warsztat:** 55/83 ≈ 66,3% to udział prac zawierających wskazany rodzaj raportowania. W fikcyjnym formularzu zaprojektuj odrębne pola na status zgłoszenia, źródło, ograniczenie i dostępność pomocy. Nie przeprowadzaj praktyk medytacyjnych, ćwiczeń oddechowych ani prób wywoływania dyskomfortu. H5P pozostaje powiązany.
 
+## 7.3. Pracownia F — dobór grupy porównawczej oraz odrębna ocena bezpieczeństwa
+
+Goldberg i wsp. [8] zestawili 44 metaanalizy badań randomizowanych dotyczących interwencji opartych na uważności, obejmujących 336 prób i 30 483 uczestników. Wnioski zależały między innymi od rodzaju porównania: efekty były zwykle mniejsze w zestawieniu z aktywnymi niż z biernymi grupami kontrolnymi. Raportowanie doświadczeń niepożądanych było niespójne. Obiecujący wynik określonej miary nie dowodzi braku szkód, a brak istotnej różnicy statystycznej nie jest dowodem równoważności. Nie wnioskujemy o skuteczności dowolnej praktyki, nie modyfikujemy leczenia i nie wywieramy nacisku na udział.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| RE13 | 44 metaanalizy nazwano liczbą pojedynczych prób. | Rozdziel poziomy syntezy. |
+| RE14 | Efekt względem biernego porównania przypisano aktywnemu. | Oznacz rodzaj grupy odniesienia. |
+| RE15 | Pomiar korzyści uznano za pomiar bezpieczeństwa. | Zachowaj osobne punkty końcowe. |
+| RE16 | Brak opisu zdarzeń nazwano potwierdzeniem ich braku. | Zapisz ograniczenie raportowania. |
+| RE17 | Odmowę uczestnictwa uznano za brak zaangażowania. | Uszanuj dobrowolność bez oceniania. |
+| RE18 | W realnym nagłym zagrożeniu oczekuje się na zakończenie sesji. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** opracuj modelową tabelę dwóch syntetycznych publikacji, określając populację, porównanie, miernik korzyści i sposób raportowania szkód. Przy brakującym polu wpisz „nieustalone”, nie zero. Nie wykonuj rzeczywistych ćwiczeń, nie wywołuj dyskomfortu i nie zalecaj terapii. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. NCCIH. Relaxation Techniques: What You Need To Know. [Informacje](https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know).
@@ -102,5 +117,7 @@ Farias i wsp. [7] uwzględnili 83 publikacje obejmujące 6703 uczestników prakt
 6. Britton WB, Lindahl JR, Cooper DJ i wsp. Defining and measuring meditation-related adverse effects in mindfulness-based programs. Clin Psychol Sci. 2021;9(6):1185–1204. [PMID 35174010](https://pubmed.ncbi.nlm.nih.gov/35174010/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8845498/), DOI 10.1177/2167702621996340. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 7. Farias M, Maraldi E, Wallenkampf KC, Lucchetti G. Adverse events in meditation practices and meditation-based therapies: a systematic review. Acta Psychiatr Scand. 2020;142(5):374–393. [PMID 32820538](https://pubmed.ncbi.nlm.nih.gov/32820538/), DOI 10.1111/acps.13225. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. Goldberg SB, Riordan KM, Sun S, Davidson RJ. The Empirical Status of Mindfulness-Based Interventions: A Systematic Review of 44 Meta-Analyses of Randomized Controlled Trials. Perspect Psychol Sci. 2022;17(1):108–130. [PMID 33593124](https://pubmed.ncbi.nlm.nih.gov/33593124/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8364929/), DOI 10.1177/1745691620968771. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Materiał programu czteroletniego do niezależnej recenzji i próby importu Moodle.
