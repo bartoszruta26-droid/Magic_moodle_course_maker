@@ -249,6 +249,21 @@ W3C WAI [19] podkreśla, że nagłówki tabel powinny umożliwiać odtworzenie r
 
 **Warsztat:** przygotuj opis zestawienia z §14 w dwóch formach: prostej tabeli oraz tekstu zawierającego te same liczby i warunki. Druga osoba odtwarza znaczenie bez korzystania z kolorów. Przyszły test czytnikiem ekranu powinien objąć zachowanie kontekstu nagłówków. Nie deklarujemy tego testu jako wykonanego. H5P pozostaje powiązany.
 
+## 16. Stacja I — dostępne informacje o błędzie
+
+WCAG 2.2, kryteria 3.3.1 i 3.3.3 [20], odróżniają identyfikowanie błędu danych od przedstawienia znanej możliwości jego poprawienia. Tekst powinien pozwolić użytkownikowi ustalić problem; sugestia poprawy jest potrzebna, gdy jest znana i nie narusza celu lub bezpieczeństwa treści. Nie oznacza to obowiązku wymuszania odpowiedzi na dobrowolne pytania. W projekcie ankiety kursowej trzeba odróżnić faktyczny błąd formatu od świadomej decyzji o pominięciu pozycji. Komentarz o metodzie uczenia nie jest podstawą do żądania ujawnienia przekonań.
+
+| Karta | Modelowy problem | Kierunek poprawy |
+|---|---|---|
+| QF25 | Kolor sygnalizuje błąd, lecz brak opisu tekstowego. | Dodać zrozumiałą informację. |
+| QF26 | Komunikat „nieprawidłowo” nie wskazuje pola. | Zidentyfikować pozycję i problem. |
+| QF27 | Pominięcie pytania dobrowolnego pokazuje błąd. | Zachować możliwość nieudzielenia odpowiedzi. |
+| QF28 | Znany format nie jest wyjaśniony. | Podać neutralny przykład poprawnego formatu. |
+| QF29 | System po błędzie zastępuje odpowiedź bez powiadomienia. | Zaplanować jawną informację o zmianie. |
+| QF30 | Tekst dokumentacji uznano za dowód dostępności formularza. | Przewidzieć późniejszy test renderowania i obsługi klawiaturą. |
+
+**Warsztat:** opracuj modelową treść dwóch komunikatów, jednego o rzeczywistym błędzie formatu i drugiego potwierdzającego dobrowolne pominięcie. Sprawdź, czy nie wymuszają danych osobowych i czy różnią się znaczeniem bez używania kolorów. Nie zmieniaj konfiguracji ankiety, ocen ani reguł zaliczenia; próba importu i test z technologiami wspomagającymi pozostają otwarte. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. MoodleDocs. [Survey activity](https://docs.moodle.org/403/en/Survey_activity).
@@ -278,5 +293,7 @@ W3C WAI [19] podkreśla, że nagłówki tabel powinny umożliwiać odtworzenie r
 18. EDPB. [Anonimizacja/pseudonimizacja](https://www.edpb.europa.eu/topics/ai-and-technology/anonymisation-pseudonymisation_pl), PL; [Anonymisation: How to assess the anonymity of data](https://www.edpb.europa.eu/system/files/2026-11/edpb-guidelines-at-a-glance-102026-anonymisation_en.pdf), EN, publikacja 2026. Odsyłacze bez reprodukcji dokumentów, odczyt 28.12.2026.
 
 19. W3C WAI. [Tables Tutorial](https://www.w3.org/WAI/tutorials/tables/) · [Caption & Summary](https://www.w3.org/WAI/tutorials/tables/caption-summary/), EN, odczyt 30.12.2026.
+
+20. W3C WAI. [Understanding SC 3.3.1](https://www.w3.org/WAI/WCAG22/Understanding/error-identification) oraz [Understanding SC 3.3.3](https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Źródła sprawdzone 24–30.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
