@@ -1340,6 +1340,21 @@ W podręczniku ACR dotyczącym kontrastu rozdziela się ocenę objawów i ich na
 
 W 16 modelowych kartach 12 określa chronologię, 10 odpowiedzialną rolę, osiem oba pola. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. To audyt dokumentacji, nie ocena ryzyka wynaczynienia. [H5P: cztery pola opisu zdarzenia po kontraście](h5p/05_04_cztery_pola_opisu_kontrastu.h5p) — hotspoty, cztery wybierane obrazy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Zoptymalizowano bezstratnie pięć PNG, bez zmiany pikseli i pozostałych zasobów. Pakiet content-only; render i import Moodle otwarte.
 
+## 26b. Pracownia krytycznego czytania: liczba zmian a liczba osób w badaniu TK
+
+W retrospektywnym badaniu Corwina i współpracowników z sześciu ośrodków analizowano 336 przypadkowo znalezionych jednorodnych zmian nadnerczy u 299 osób bez znanego nowotworu i bez podejrzenia hormonalnie czynnego guza. Weryfikacja obejmowała badanie patologiczne 54 zmian, obserwację obrazową 269 i obserwację kliniczną 13 [16]. Autorzy opisali ograniczoną użyteczność parametrów wypłukiwania w tej wyselekcjonowanej grupie. Nie wolno utożsamiać parametrów obrazowych z czynnością hormonalną ani ekstrapolować częstości zmian z tej kohorty na osoby z rozpoznanym nowotworem.
+
+| Karta | Problem interpretacyjny | Odpowiedź wzorcowa |
+|---|---|---|
+| A | 336 zmian nazwano 336 pacjentami | Skorygować jednostki analizy: 336 zmian u 299 osób. |
+| B | Dla wszystkich zmian wpisano weryfikację histologiczną | Rozdzielić trzy metody weryfikacji. |
+| C | Dwa ogniska jednej osoby traktowano jako niezależne wyniki | Zaznaczyć możliwą zależność wewnątrzosobniczą. |
+| D | Wniosek z kohorty przeniesiono na osoby z rozpoznanym nowotworem | Wskazać odmienne kryteria włączenia. |
+| E | Brak znamiennej różnicy opisano jako równoważność | Nie utożsamiać braku wykazanej różnicy z dowodem równoważności. |
+| F | Parametr TK nazwano wynikiem pomiaru hormonu | Rozdzielić informację strukturalną od biochemicznej. |
+
+W ćwiczeniu arytmetycznym 54 + 269 + 13 = 336 zmian, a 54/336 = 16,1% zmian zweryfikowanych metodą patologiczną. Odsetek nie odnosi się do osób ani do trafności rozpoznania. Kursant zapisuje jednostkę analizy, kryteria włączenia, metodę odniesienia i ograniczenie wniosku. Zajęcia bez badań obrazowych, podawania kontrastu, decyzji diagnostycznych lub terapeutycznych. Indywidualne wyniki wymagają oceny specjalistycznej.
+
 ## 27. Bibliografia i źródła
 
 1. Fassnacht M, Tsagarakis S, Terzolo M, Tabarin A, Sahdev A, Newell-Price J, et al. European Society of Endocrinology clinical practice guidelines on the management of adrenal incidentalomas, in collaboration with the European Network for the Study of Adrenal Tumors. *Eur J Endocrinol*. 2023;189(1):G1–G42. DOI: [10.1093/ejendo/lvad066](https://doi.org/10.1093/ejendo/lvad066).
@@ -1357,6 +1372,8 @@ W 16 modelowych kartach 12 określa chronologię, 10 odpowiedzialną rolę, osie
 13. U.S. Food and Drug Administration. What are the Radiation Risks from CT? [https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/what-are-radiation-risks-ct](https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/what-are-radiation-risks-ct).
 14. American College of Radiology. ACR Appropriateness Criteria® – wytyczne doboru badań obrazowych w zależności od scenariusza klinicznego. [https://acsearch.acr.org](https://acsearch.acr.org).
 15. European Society of Endocrinology / European Network for the Study of Adrenal Tumors. Materiały edukacyjne i zalecenia dotyczące diagnostyki guzów nadnerczy. [https://www.ensat.org](https://www.ensat.org).
+
+16. Corwin MT, et al. Incidental Adrenal Nodules in Patients Without Known Malignancy: Prevalence of Malignancy and Utility of Washout CT for Characterization-A Multiinstitutional Study. AJR Am J Roentgenol. 2022;219(5):804–12. [PMID 35731098](https://pubmed.ncbi.nlm.nih.gov/35731098/). Odczyt 31.12.2026.
 
 **Uwaga bibliograficzna:** zalecenia i progi mogą ulegać aktualizacji. Przed zastosowaniem w praktyce należy sprawdzić aktualną wersję wytycznych, charakterystykę produktu kontrastowego, lokalne procedury radiologiczne i zakres kompetencji zawodowych.
 
