@@ -143,6 +143,21 @@ W badaniu randomizowanym porównującym techniki molekularne dla niejednoznaczny
 
 **Warsztat:** 346/397 ≈ 87,2% osób spełniających wskazane kryteria przydzielono losowo, natomiast 427/3140 ≈ 13,6% guzków miało w całej kohorcie kwalifikacyjnej niejednoznaczny opis cytologii. Żadna z tych proporcji nie opisuje indywidualnego ryzyka. Przygotuj metrykę etapu, jednostki, wersji testu i ograniczenia. Nie wykonuj badań, nie pobieraj materiału i nie dobieraj postępowania.
 
+## 8. Stacja H. Wynik nieinformatywny a wynik ujemny
+
+Steward i wsp. [9] w prospektywnym, zaślepionym badaniu przeprowadzonym w dziesięciu ośrodkach rozpatrywali 782 osoby i 1013 guzków tarczycy. Kryteria udziału spełniło 256 osób z 286 guzkami. Analiza molekularna była informatywna dla 257 spośród 286 guzków; autorzy raportowali parametry dokładności w określonych kategoriach cytologicznych. Nieinformatywny wynik nie jest ujemnym wynikiem oznaczenia. Przedział ufności wyznacza niepewność estymacji przy założeniach modelu, a nie zakres indywidualnego ryzyka. Przy porównywaniu badań nie wolno pomijać różnych definicji kategorii odniesienia, uczestników oraz wersji testu.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| MH1 | Wszystkie 286 guzków nazwano informatywnymi. | Rozdziel kompletność i wynik. |
+| MH2 | 29 nieinformatywnych wyników oznaczono jako ujemne. | Zachowaj odrębny status. |
+| MH3 | 1013 guzków przypisano 1013 osobom. | Ustal jednostkę obserwacji. |
+| MH4 | Przedział ufności dla czułości nazwano zakresem ryzyka każdej osoby. | Wskaż przedmiot estymacji. |
+| MH5 | Wartość PPV przeniesiono bez zmian do dowolnej populacji. | Sprawdź kontekst i odniesienie. |
+| MH6 | Danych użyto do wyboru zabiegu dla kursanta. | Ogranicz ćwiczenie do oceny publikacji. |
+
+**Warsztat:** 257/286 ≈ 89,9% opisów molekularnych było informatywnych w odpowiednio dobranej grupie. Pozostałe 29 opisów, czyli około 10,1%, nie należą automatycznie do kategorii ujemnej. Uczestnik sporządza metrykę etapu kwalifikacji, jednostki obserwacji, kompletności i niepewności. Nie pobiera próbek, nie interpretuje rzeczywistych danych genomowych i nie podejmuje decyzji klinicznych.
+
 ## Bibliografia
 
 1. FDA/NIH Biomarker Working Group. [BEST: Validation](https://www.ncbi.nlm.nih.gov/books/NBK464453/).
@@ -156,5 +171,7 @@ W badaniu randomizowanym porównującym techniki molekularne dla niejednoznaczny
 7. FDA/NIH Biomarker Working Group. [BEST: Understanding Prognostic versus Predictive Biomarkers](https://www.ncbi.nlm.nih.gov/books/NBK402284/). EN, odczyt 31.12.2026, odsyłacz do źródła i autorskie liczby.
 
 8. Effectiveness of Molecular Testing Techniques for Diagnosis of Indeterminate Thyroid Nodules: A Randomized Clinical Trial. [PMID 33300952](https://pubmed.ncbi.nlm.nih.gov/33300952/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi rekomendacji testu.
+
+9. Steward DL, Carty SE, Sippel RS i wsp. Performance of a Multigene Genomic Classifier in Thyroid Nodules With Indeterminate Cytology: A Prospective Blinded Multicenter Study. JAMA Oncol. 2019;5(2):204–212. [PMID 30419129](https://pubmed.ncbi.nlm.nih.gov/30419129/), DOI 10.1001/jamaoncol.2018.4616. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez rekomendowania testu.
 
 Dostęp 25.12.2026. Do recenzji klinicznej i próby importu Moodle.
