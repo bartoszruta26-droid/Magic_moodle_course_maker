@@ -1522,3 +1522,21 @@ W modelu z 20 planowanych okresów 15 ma prawidłowy zapis, 3 brak zapisu, 2 zap
 [36]: https://www.fda.gov/medical-devices/digital-health-center-excellence/key-considerations-development-and-use-digitally-derived-measures-clinical-investigations-fda-paper
 
 Źródła 35–36: FDA, EN; odczyt 27.12.2026. Odsyłacze bez reprodukcji dokumentów. Wymagana niezależna recenzja neurologiczna i metodologiczna.
+
+
+## 28. Pracownia separacji powtarzalności i błędu oszacowania kroków
+
+Alvarenga i wsp. [37] porównali oszacowania kroków dwóch konkretnych monitorów aktywności z obserwacją zapisu ruchu u 50 osób po udarze. W badanej próbie współczynniki korelacji rang wynosiły odpowiednio 0,41 i 0,83, a procentowe błędy bezwzględne 39% i 12%. Wyniki różniły się zależnie od prędkości chodu. Nie oznacza to uniwersalnej przewagi wszystkich modeli jednej marki, nie jest dowodem poprawy zdrowia ani zaleceniem kupna urządzenia. Różne wersje sprzętu, oprogramowania i warunki obserwacji mogą dawać inne wyniki.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| TR7 | Korelację 0,83 przedstawiono jako 83% dokładności. | Rozdziel współczynnik korelacji i miarę błędu. |
+| TR8 | Bezwzględny błąd opisano jako zaniżenie we wszystkich przypadkach. | Błąd bezwzględny nie ma znaku. |
+| TR9 | Wynik krótkiej obserwacji przeniesiono na całodobową aktywność. | Zachowaj zakres walidacji. |
+| TR10 | Wynik konkretnego modelu przypisano całej marce. | Zapisz model i wersję. |
+| TR11 | Brak informacji o prędkości pominięto przy porównaniu. | Oznacz ograniczenie warunków. |
+| TR12 | W realnym zagrożeniu czeka się na synchronizację danych. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** w fikcyjnej karcie zapis odniesienia wynosi 100 zdarzeń, oszacowanie A 88, B 112. Oba mają względny błąd bezwzględny 12%, choć znaki odchylenia są przeciwne. Uporządkuj pola: urządzenie, wersja, warunki obserwacji i miara błędu. Nie wykonuj rzeczywistych prób ani nie obliczaj klinicznej poprawy. H5P pozostaje powiązany.
+
+[37] Alvarenga MTM, Tenório RA, Ada L i wsp. Criterion validity and accuracy of actigraph and Xiaomi Smart Band to count steps after stroke. Disabil Rehabil. 2025;47(13):3441–3444. [PMID 39468962](https://pubmed.ncbi.nlm.nih.gov/39468962/), DOI 10.1080/09638288.2024.2420840. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja neurologiczna otwarta.
