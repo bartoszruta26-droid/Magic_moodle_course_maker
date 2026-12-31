@@ -179,6 +179,21 @@ Bhuva i wsp. [11] porównali precyzję obliczeń z powtórnych badań CMR u 110 
 
 **Ćwiczenie:** w abstrakcyjnym zadaniu czynność A trwa dwie minuty zamiast dziesięciu, lecz czas innych etapów nie jest znany. Skrócenie wynosi 80% dla czynności A, niekoniecznie dla całości. Wskaż nazwę mierzonego etapu, zakres, wersję metody i ograniczenie. H5P pozostaje powiązany.
 
+## 14. Stacja L — zgodność ekspertów i odniesienie konsensusowe
+
+Suinesiaputra i wsp. [12] zlecili siedmiu niezależnym ekspertom z siedmiu laboratoriów analizę tych samych piętnastu zestawów CMR. Utworzono odniesienie konsensusowe. Zgodność ekspertów z konsensusem była większa niż zgodność pomiędzy ekspertami. Wynik pokazuje, że powtarzalność wewnątrz jednego ośrodka nie przesądza o zgodności między ośrodkami. Konsensus jest zbudowany z ocen ekspertów, nie stanowi niezależnego pomiaru rzeczywistej wartości anatomicznej. Badanie nie dowodzi też, że zgodność uzyskana w określonym projekcie występuje w każdej populacji.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| MR61 | 105 odczytów uznano za 105 niezależnych osób. | To wielokrotne oceny piętnastu zestawów. |
+| MR62 | Wynik jednego laboratorium nazwano wynikiem wszystkich. | Zachowaj źródło oceny. |
+| MR63 | Konsensus nazwano niezależną prawdą anatomiczną. | Określ, jak powstało odniesienie. |
+| MR64 | Zgodność wewnętrzną utożsamiono z międzyośrodkową. | Rozdziel zakres porównania. |
+| MR65 | Nie podano wersji raportu. | Zapisz brak i poproś o wyjaśnienie. |
+| MR66 | Opis realnego zagrożenia ma czekać na konsensus. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** trzy fikcyjne zespoły otrzymują cztery abstrakcyjne rekordy każdy. Łącznie powstaje 12 opinii, lecz tylko cztery rekordy źródłowe. Zatrzymaj identyfikatory rekordów i zespołów; rozdziel niezgodność, brak danych oraz ustaloną wspólną wersję. Nie analizuj realnych obrazów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Schulz-Menger J i wsp. Standardized image interpretation and post-processing in cardiovascular magnetic resonance — 2020 update. J Cardiovasc Magn Reson. 2020;22:19. [PMID 32160925](https://pubmed.ncbi.nlm.nih.gov/32160925/), DOI 10.1186/s12968-020-00610-6.
@@ -203,3 +218,5 @@ EN, abstrakty odczytano 30.12.2026. Parafrazy, diagram, animacja i scenariusze a
 10. Raisi-Estabragh Z, Gkontra P, Jaggi A i wsp. Repeatability of Cardiac Magnetic Resonance Radiomics: A Multi-Centre Multi-Vendor Test-Retest Study. Front Cardiovasc Med. 2020;7:586236. [PMID 33344517](https://pubmed.ncbi.nlm.nih.gov/33344517/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7738466/), DOI 10.3389/fcvm.2020.586236. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 11. Bhuva A, Bai W, Lau C i wsp. A Multicenter, Scan-Rescan, Human and Machine Learning CMR Study to Test Generalizability and Precision in Imaging Biomarker Analysis. Circ Cardiovasc Imaging. 2019;12(10):e009214. [PMID 31547689](https://pubmed.ncbi.nlm.nih.gov/31547689/), DOI 10.1161/CIRCIMAGING.119.009214. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+12. Suinesiaputra A, Bluemke DA, Cowan BR i wsp. Quantification of LV function and mass by cardiovascular magnetic resonance: multi-center variability and consensus contours. J Cardiovasc Magn Reson. 2015;17:63. [PMID 26215273](https://pubmed.ncbi.nlm.nih.gov/26215273/), [pełny tekst](https://link.springer.com/article/10.1186/s12968-015-0170-9), CC BY według [repozytorium KCL](https://kclpure.kcl.ac.uk/portal/en/publications/quantification-of-lv-function-and-mass-by-cardiovascular-magnetic/), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
