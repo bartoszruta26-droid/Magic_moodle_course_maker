@@ -66,6 +66,21 @@ KKK 1508–1509 [4] łączy chrześcijańską modlitwę za chorych z realistyczn
 
 **Warsztat:** przygotuj po trzy krótkie zdania dla fikcyjnych osób, z których jedna chce wsparcia duchowego, druga nie wie, czego oczekuje, trzecia go nie chce. Każda odpowiedź powinna respektować wybór, ujmować granicę obietnicy i pozostawiać możliwość bezpiecznego kontaktu z właściwym zespołem. Nie wymuszamy rozmowy o diagnozie ani praktyki religijnej. H5P pozostaje powiązany.
 
+## 7. Pracownia D — czas sakramentu a ciągłość troski
+
+KKK 1514–1516 [5] wyjaśnia, że namaszczenie chorych nie jest przeznaczone wyłącznie dla osób u kresu życia. W określonych okolicznościach możliwe jest przyjęcie go ponownie. Katechizm opisuje również rolę kapłanów i wspólnoty w przygotowaniu i wspieraniu chorego. Nie wynika z tego, że liczba przyjętych sakramentów pozwala przewidzieć rezultat leczenia ani że katecheta ma samodzielnie kwalifikować osobę do sakramentu. Konkretne pytania o sakramentalną posługę kierujemy do właściwego duszpasterza, a pytania o zdrowie do zespołu medycznego. Pomoc duchowa powinna odpowiadać dobrowolnej prośbie osoby i szanować jej prywatność.
+
+| Karta | Modelowy komunikat | Odpowiedź wzorcowa |
+|---|---|---|
+| NW13 | Rozmowa o namaszczeniu jest możliwa tylko w ostatnich chwilach. | Wyjaśnij katolicką naukę bez rozstrzygania indywidualnej sprawy. |
+| NW14 | Większą liczbę namaszczeń uznano za gwarancję poprawy zdrowia. | Nie utożsamiaj sakramentu z prognozą kliniczną. |
+| NW15 | Katecheta ogłasza indywidualną kwalifikację sakramentalną. | Skieruj pytanie do kompetentnego duszpasterza. |
+| NW16 | Opiekun interpretuje odmowę rozmowy jako brak godności. | Szanuj wybór i osobę. |
+| NW17 | Wizyta duszpasterska ma zastąpić zaplanowaną opiekę zdrowotną. | Zachowaj odrębne role. |
+| NW18 | W realnym zagrożeniu oczekuje się na przybycie duszpasterza. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj trzy modelowe odpowiedzi: na pytanie o możliwość rozmowy z duszpasterzem, na obawę przed obrzędem i na prośbę o pozostawienie w spokoju. Zachowaj szacunek, żadnych obietnic zdrowotnych, żadnego nacisku ani rzeczywistego kontaktowania się z osobami. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK. [Skutki sakramentu namaszczenia chorych, 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html). EN, odczyt 30.12.2026.
@@ -75,3 +90,5 @@ KKK 1508–1509 [4] łączy chrześcijańską modlitwę za chorych z realistyczn
 4. KKK. [Namaszczenie chorych w ekonomii zbawienia, 1508–1509](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), EN, odczyt 30.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 Parafrazy, karty, diagram i scenariusz autorskie; recenzja teologiczna i pastoralna pozostaje otwarta.
+
+5. KKK. [Who receives and who administers this sacrament, 1514–1516](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
