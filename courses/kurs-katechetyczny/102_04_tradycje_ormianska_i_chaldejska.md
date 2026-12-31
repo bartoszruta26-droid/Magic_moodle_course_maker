@@ -96,9 +96,24 @@ W katechezie z 16 grudnia 2026 r. [9] Leon XIV omówił dekret *Orientalium Eccl
 
 **Warsztat:** przygotuj cztery krótkie adnotacje: autor dekretu, data dekretu, autor katechezy i data katechezy. Każda zawiera jedno zdanie wyjaśniające funkcję źródła. Następnie zaproponuj dwa pytania do rzetelnej lektury materiałów dotyczących tradycji ormiańskiej i chaldejskiej. Nie sprawuj obrzędów, nie wydawaj rozstrzygnięć kanonicznych, nie oceniaj wiary uczestników. H5P pozostaje powiązany.
 
+## 4.4. Pracownia E — jedność, różnorodność i współpraca
+
+Dekret *Orientalium Ecclesiarum*, 2–4 [10], przedstawia różnorodne tradycje w ramach jedności katolickiej oraz podkreśla równą godność Kościołów wschodnich i zachodniego. Wskazuje również potrzebę współpracy odpowiednich hierarchów na wspólnym terytorium. W poznawaniu tradycji ormiańskokatolickiej i chaldejskiej trzeba zatem oddzielić wspólne zadania duszpasterskie od właściwych odrębnych struktur i norm. Pojęcia zastosowane w dokumencie soborowym odczytujemy w kontekście historycznym i w zestawieniu z późniejszym CCEO. Nie ustanawiamy nowych norm, nie wydajemy decyzji dotyczących jurysdykcji i nie utożsamiamy odrębności tradycji z brakiem godności.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| OT25 | Wspólny teren oznacza identyczność wszystkich struktur. | Rozróżnij terytorium i podmiot kościelny. |
+| OT26 | Współpracę nazwano przejęciem jurysdykcji. | Zachowaj granicę kompetencji. |
+| OT27 | Różnice liturgiczne uznano za różnice godności. | Odróżnij dziedzictwo i wartość osoby. |
+| OT28 | Pojedynczy zwyczaj uznano za powszechnie obowiązujące prawo. | Sprawdź rodzaj i zakres źródła. |
+| OT29 | Historyczną terminologię przeniesiono bez kontekstu do współczesnego kodeksu. | Sprawdź datę i aktualne definicje. |
+| OT30 | Fikcyjna karta ma rozstrzygać przynależność rzeczywistej osoby. | Wskaż właściwego duszpasterza lub kanonistę. |
+
+**Warsztat:** opracuj porównawcze noty dla fikcyjnego wydarzenia edukacyjnego poświęconego obu tradycjom. W jednej wymień możliwy wspólny cel informacyjny, w drugiej dwa obszary wymagające zachowania właściwej terminologii. Rozróżnienie nie wymaga odgrywania obrzędów, osobistych deklaracji wiary ani tworzenia rozstrzygnięć kanonicznych. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola tradycji](h5p/102_04_cztery_pola_tradycji.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: tabela pojęć i karty OT1–OT24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola tradycji](h5p/102_04_cztery_pola_tradycji.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: tabela pojęć i karty OT1–OT30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawną nazwę, rozróżnienie tradycji, wskazanie źródła i zachowanie granic interpretacji. Ocenia się argumentację, nie przynależność wyznaniową. Cel 2500–3500 słów, minimum połowa praktyki; niezależna recenzja teologiczna i kanoniczna.
 
@@ -116,5 +131,7 @@ Po dwa punkty za poprawną nazwę, rozróżnienie tradycji, wskazanie źródła 
 8. Sobór Watykański II. *Orientalium Ecclesiarum*, 7–9, 21.11.1964. [EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). Odczyt 31.12.2026. Parafraza autorska; recenzja kanoniczna otwarta.
 
 9. Leon XIV. [Audiencja generalna: Orientalium Ecclesiarum](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html), 16.12.2026, EN; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i kanoniczna otwarta.
+
+10. Sobór Watykański II. *Orientalium Ecclesiarum*, 2–4, 21.11.1964. [EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja kanoniczna otwarta.
 
 LA/EN/IT, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukcji dokumentów lub tekstów liturgicznych.
