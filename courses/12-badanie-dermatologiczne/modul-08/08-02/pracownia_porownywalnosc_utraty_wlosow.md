@@ -178,9 +178,24 @@ W badaniu jakościowym przeprowadzonym w Japonii [10] uczestniczyło 15 dorosły
 
 **Ćwiczenie:** przygotuj dwie wersje neutralnego opisu fikcyjnego raportu: pierwszą dla specjalisty, drugą w prostym języku. W każdej zachowaj identyczny zakres, datę, źródło i ograniczenie. Partner wskazuje, czy znaczenie pozostało takie samo. Nie tłumaczymy ani nie kopiujemy chronionych formularzy, nie oceniamy stanu zdrowia uczestników. H5P pozostaje powiązany.
 
+## 3.9. Stacja K — zrozumiałość języka i zmiana wersji narzędzia
+
+Wyrwich i wsp. [11] opisali opracowanie narzędzia przeznaczonego do samoopisu utraty włosów przez osoby z łysieniem plackowatym. Po konsultacjach z dziesięcioma ekspertami przeprowadzono dwie rundy wywiadów jakościowych w Ameryce Północnej. W pierwszej uczestniczyło 25 dorosłych i pięciu nastolatków, w drugiej 15 dorosłych. W wyniku początkowych różnic rozumienia pojęcia pomiarowego doprecyzowano jego treść. Weryfikacja zrozumiałości nie jest tym samym co wykazanie pełnej trafności klinicznej w każdej populacji. Zmienione narzędzie ma własną wersję, której nie należy utożsamiać z wcześniejszą. W ćwiczeniu nie reprodukujemy pytań, progów ani fotografii z publikacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UW61 | Dziesięciu ekspertów ujęto jako osoby z chorobą. | Rozdziel role uczestników. |
+| UW62 | Wyniki dwóch rund nazwano wynikami identycznej wersji instrumentu. | Sprawdź przebieg zmian. |
+| UW63 | Wyjaśnienie pojęcia uznano za potwierdzenie rozpoznania. | Rozróżnij zrozumiałość i trafność kliniczną. |
+| UW64 | Wniosek dotyczący badanej grupy przypisano wszystkim dzieciom. | Zachowaj granice wieku i populacji. |
+| UW65 | Ocenę osoby zastąpiono jej wyglądem na obrazie. | Zachowaj relację i źródło oceny osobno. |
+| UW66 | W kursie skopiowano chronioną skalę. | Użyj autorskich przykładów i odsyłacza. |
+
+**Ćwiczenie:** w dwóch fikcyjnych formularzach użyto różnych określeń dotyczących wyglądu włosów. Poproś partnera o wyjaśnienie, jak rozumie treść w kontekście abstrakcyjnych kart, nie własnego ciała. Zapisz dwa możliwe znaczenia, wersję opisu i nierozstrzygnięte pytanie. Nie zmieniaj rzeczywistego instrumentu klinicznego i nie oceniaj stanu zdrowia uczestników. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW60. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW66. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Prowadzący przyznaje po dwa punkty za poprawną identyfikację pola, wskazanie ograniczenia, zachowanie jednostki, neutralne przekazanie i ochronę prywatności. Uczeń poprawia błędną interpretację w tym samym fikcyjnym raporcie. Nie dołącza prawdziwych danych medycznych. Rozdział uzupełniający rozwijamy do 2500–3500 słów, minimum połowę przeznaczając na praktykę. Niezależna recenzja dermatologiczna pozostaje otwarta.
 
@@ -206,3 +221,5 @@ EN, odczyt abstraktów 31.12.2026. Parafrazy, karty, diagram i animacja autorski
 9. Darchini-Maragheh E, Tang GT, Sinclair R. Outcome measure instruments for the assessment and treatment of androgenetic alopecia: a scoping review. Clin Exp Dermatol. 2026;51(12):2227–2232. [PMID 42335872](https://pubmed.ncbi.nlm.nih.gov/42335872/), DOI 10.1093/ced/llag267. Australia, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 10. Dermatologist and Patient Perceptions of Treatment Success in Alopecia Areata and Evaluation of Clinical Outcome Assessments in Japan. [PMID 33464474](https://pubmed.ncbi.nlm.nih.gov/33464474/). Japonia, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Wyrwich KW, Kitchen H, Knight S i wsp. Development of the Scalp Hair Assessment PRO measure for alopecia areata. Br J Dermatol. 2020;183(6):1065–1072. [PMID 32163589](https://pubmed.ncbi.nlm.nih.gov/32163589/), DOI 10.1111/bjd.19024. Ameryka Północna, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
