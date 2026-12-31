@@ -94,9 +94,33 @@ Cambridge English Grammar Today [5,6] rozróżnia rzeczowniki policzalne i niepo
 
 **Dialog:** „Are there any instructions for the bolster?” — „The list contains no information about the instructions.” — „Thank you. We need to check the source.” Przetłumacz wypowiedzi i wskaż, w której wypowiedzi rozpoznano brak informacji, a nie brak instrukcji. Opracuj listę trzech fikcyjnych przedmiotów z liczbą, opisem i statusem danych. Nie kontroluj fizycznie wyposażenia ani nie dobieraj go do osoby.
 
+## 4.2. Pracownia D — wskazanie przedmiotu i doprecyzowanie miejsca
+
+W języku angielskim **this** i **that** stosujemy z liczbą pojedynczą, a **these** i **those** z mnogą [7]. Wskazanie często zależy od perspektywy rozmówcy: bliskość lub oddalenie nie musi opisywać położenia fizycznego; może dotyczyć też omawianej właśnie informacji. Przyimki **at**, **in** i **on** [8] pomagają odróżnić miejsce jako punkt, wnętrze oraz powierzchnię. W dokumentowaniu wyposażenia podajemy identyfikator, jeśli samo wskazanie jest niejednoznaczne.
+
+| Autorski przykład EN | PL |
+|---|---|
+| This pillow is listed as P1. | Ta poduszka figuruje jako P1. |
+| That wedge is shown in the photo. | Tamten klin jest pokazany na zdjęciu. |
+| These bolsters are in the fictional catalogue. | Te wałki są w fikcyjnym katalogu. |
+| Those labels are on the second page. | Tamte etykiety są na drugiej stronie. |
+| Is the item in the cabinet or on the shelf? | Czy przedmiot jest w szafce, czy na półce? |
+| The note is at the top of the page. | Notatka jest u góry strony. |
+
+| Karta | Materiał do poprawy | Odpowiedź wzorcowa |
+|---|---|---|
+| PB13 | These pillow is labelled P1. | This pillow is labelled P1. |
+| PB14 | That bolsters are in the catalogue. | Those bolsters are in the catalogue. |
+| PB15 | The label is in the page. | The label is on the page. |
+| PB16 | The pillow is on the closed cabinet (wewnątrz). | The pillow is in the cabinet. |
+| PB17 | „That one” przy dwóch możliwych oznaczeniach. | Which item do you mean, P1 or P2? |
+| PB18 | Identyfikację przedmiotu uznano za potwierdzenie przydatności. | Identification does not confirm suitability. |
+
+**Dialog:** „Do you mean this wedge or that one?” — „I mean Wedge C in the catalogue.” — „Thank you. The instructions are not available.” Zmień liczbę przedmiotów i dostosuj zaimki, zachowując uprzejmą formę oraz informację o braku danych. Korzystaj wyłącznie z kart modelowych; nie manipuluj wyposażeniem używanym przez pacjentów.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB12. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
+[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB18. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
 
 Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów. Dalszy cel 2500–3500 słów, co najmniej połowa ćwiczeń. Nie należy traktować tego kursu jako państwowego potwierdzenia kwalifikacji.
 
@@ -109,6 +133,9 @@ Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów
 
 5. Cambridge English Grammar Today. [There is, there’s and there are](https://dictionary.cambridge.org/grammar/british-grammar/is-and-are).
 6. Cambridge English Grammar Today. [Nouns: countable and uncountable](https://dictionary.cambridge.org/grammar/british-grammar/nouns-uncountable-and-countable).
+
+7. Cambridge English Grammar Today. [This, that, these, those](https://dictionary.cambridge.org/grammar/british-grammar/this-that-these-those).
+8. Cambridge English Grammar Today. [At, on and in (place)](https://dictionary.cambridge.org/grammar/british-grammar/at-in-on-place).
 
 EN, odczyt 31.12.2026. Parafrazy, tłumaczenia, przykłady, karty i dialogi autorskie. Nieadekwatny ogólny szablon masażu zastąpiono specjalistycznym materiałem językowym. 
 
