@@ -175,11 +175,26 @@ Amerykańskie badanie przekrojowe wykorzystujące National Survey of Children's 
 
 **Warsztat:** przygotuj dwa zdania do fikcyjnego raportu: jedno dotyczące bariery organizacyjnej, drugie niewiadomego statusu kontaktu. Nie przypisuj cech dziecku na podstawie grupy. H5P pozostaje powiązany.
 
+### Stacja K — wskaźnik zastępczy i dalsza opieka
+
+Matsuura i wsp. [14] opisali projekt poprawy jakości u dzieci w wieku 8–33 miesięcy w amerykańskiej poradni. Odsetek wykorzystania SWYC osiągnął 50% w ciągu czterech miesięcy, a odsetek skierowań do pracownika socjalnego wzrósł o 2,9 punktu procentowego. Autorzy wyraźnie zaznaczyli, że takie skierowanie stanowiło niedoskonały wskaźnik zastępczy skierowania do wczesnej interwencji. Nie przesądzało o rozpoczęciu wsparcia, jego wyniku ani rozwoju dziecka. Nie stwierdzono istotnych różnic w analizowanych wskaźnikach między grupami językowymi; nie stanowi to dowodu równoważności. 
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WR61 | Skierowanie do pracownika socjalnego nazwano rozpoczęciem terapii. | Rozdziel etapy procesu. |
+| WR62 | Wzrost o 2,9 punktu procentowego nazwano zmianą względną. | Zachowaj miarę bezwzględną. |
+| WR63 | Brak istotnej różnicy nazwano dowodem równości. | Zachowaj ograniczenia wnioskowania. |
+| WR64 | Wynik lokalnego projektu uznano za polską normę. | Opisz miejsce i zakres. |
+| WR65 | Brak potwierdzenia kontaktu uznano za odmowę rodziny. | Zapisz nieustalony status. |
+| WR66 | Realne zagrożenie ma czekać na skierowanie. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj cztery fikcyjne etapy: zgłoszone obawy, udokumentowany plan, potwierdzony kontakt, odnotowany rezultat. Przy 30 kartach z planem i 12 potwierdzonych kontaktach kompletność kontaktu wynosi 40% pośród kart z planem. Nie wynika z niej skuteczność interwencji. Nie przetwarzaj danych dzieci ani nie przeprowadzaj zadań przesiewowych. 
+
 ## 2.4.3. Przypadek i samoocena
 
 **Ćwiczenie:** w 16 fikcyjnych kartach 12 zawiera czas, 10 źródło i osiem oba. Obie informacje: 50%; co najmniej jedna: 87,5%. Dwie karty nie zawierają żadnej. Jest to miara kompletności dokumentacji, nie odsetek dzieci z zaburzeniami rozwoju. W kolejnej karcie opisz pytanie o kontekst, preferowaną formę rozmowy i właściwego adresata pytania. Nie przeprowadzaj zadań rozwojowych na osobach.
 
-[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR60. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR66. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Nie ocenia się osób ani rodziny; oceniamy wyłącznie fikcyjną dokumentację. Docelowo 2500–3500 słów, minimum połowa praktyki. Recenzja pediatryczna otwarta.
 
@@ -208,3 +223,5 @@ EN, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukc
 12. Brown CM, Dillon B, Toth C i wsp. Quality Improvement to Eliminate Disparities in Developmental Screening for Patients Needing Interpreters. Pediatr Qual Saf. 2023;8(4):e679. [PMID 37551260](https://pubmed.ncbi.nlm.nih.gov/37551260/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10402961/), DOI 10.1097/pq9.0000000000000679. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 13. Prevalence and Variation of Developmental Screening and Surveillance in Early Childhood. [PMID 29987317](https://pubmed.ncbi.nlm.nih.gov/29987317/). USA, EN; abstrakt z indeksu odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+14. Matsuura Y, Richter F, Block G, Rosen C, Katz C. Survey of Well-being of Young Children: Implementation and Impact on Care Quality. Pediatr Qual Saf. 2025;10(5):e843. [PMID 40880776](https://pubmed.ncbi.nlm.nih.gov/40880776/). DOI 10.1097/pq9.0000000000000843. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
