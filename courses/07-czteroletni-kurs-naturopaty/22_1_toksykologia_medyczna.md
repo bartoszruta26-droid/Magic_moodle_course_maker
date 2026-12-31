@@ -180,6 +180,21 @@ Urzędowy wykaz ośrodków informacji toksykologicznej [12] zawiera dane kontakt
 
 **Warsztat:** przygotuj modelowy rejestr odsyłaczy z datą aktualizacji, źródłem, zakresem informacji i statusem kontroli. Nie wykonuj zgłoszeń, eksperymentów ani nie omawiaj substancji, mechanizmów czy metod leczenia. H5P pozostaje powiązany.
 
+## Pracownia informacji profilaktycznej i oceny jej dostępności
+
+WHO [13] podkreśla rolę ośrodków toksykologicznych nie tylko we wspieraniu specjalistów, lecz także w zapobieganiu zatruciom, edukacji i zdrowiu publicznym. Materiał profilaktyczny powinien rozróżniać informację ogólną i indywidualną pomoc medyczną. Przy rzeczywistym podejrzeniu zatrucia nie czekamy na ocenę ulotki: natychmiast wzywamy 112/999, dbamy o własne bezpieczeństwo i wykonujemy polecenia służb. Prowadzący nie organizuje eksperymentów ani rzeczywistych prób zgłaszania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TZ37 | Stary plakat nie ma wskazanego autora. | Ustal oficjalne źródło przed użyciem. |
+| TZ38 | Ulotka zawiera instrukcję wyłącznie w niezrozumiałym języku. | Przygotuj dostępny komunikat profilaktyczny. |
+| TZ39 | Samą liczbę rozdanych ulotek nazwano liczbą zapobiegniętych zatruć. | Rozdziel miarę dystrybucji od efektu zdrowotnego. |
+| TZ40 | Odbiorca nie potwierdził możliwości odczytu. | Oznacz niewiadomą, nie przypisuj mu winy. |
+| TZ41 | Prawdziwe zgłoszenie ma zostać użyte jako przykład w grupie. | Zastąp fikcyjną kartą. |
+| TZ42 | W realnym zagrożeniu oczekuje się na potwierdzenie przyjęcia ulotki. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** opracuj modelowy rejestr dziesięciu hipotetycznych materiałów profilaktycznych. Siedem ma datę aktualizacji, sześć zweryfikowane źródło, pięć oba pola; kompletność wynosi 50%. Nie są to dane dotyczące zatruć ani skuteczności interwencji. Wypisz dwie możliwości poprawienia dostępności komunikatu. Nie omawiaj substancji, ilości, mechanizmów ani czynności leczniczych. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. World Health Organization. Guidelines for establishing a poison centre [Internet]. 2020 [cyt. 24.12.2026]. https://www.who.int/publications/i/item/9789240009523
@@ -200,5 +215,7 @@ Urzędowy wykaz ośrodków informacji toksykologicznej [12] zawiera dane kontakt
 11. Numer alarmowy 112. [Aplikacja mobilna Alarm112](https://www.gov.pl/web/numer-alarmowy-112/aplikacja-moblina-alarm112), PL, odczyt 31.12.2026. Parafraza autorska; scenariusz profilaktyczno-edukacyjny.
 
 12. URPL. [Adresy ośrodków informacji toksykologicznej](https://www.gov.pl/web/urpl/adresy-osrodkow-informacji-toksykologicznej). PL, aktualny odczyt 31.12.2026. Parafraza autorska; scenariusz profilaktyczno-edukacyjny.
+
+13. WHO Europe. [Preventing and reducing poisoning](https://www.who.int/europe/activities/preventing-and-reducing-poisoning), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz profilaktyczno-edukacyjny.
 
 **Status:** opracowanie szkoleniowe do niezależnej recenzji toksykologicznej i testu importu Moodle.
