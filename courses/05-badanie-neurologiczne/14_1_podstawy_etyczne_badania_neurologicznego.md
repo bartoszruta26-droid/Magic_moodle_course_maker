@@ -1118,6 +1118,23 @@ W dwunastu modelowych kartach dziesięć wskazuje kanał komunikacji, osiem źr�
 
 [H5P: cztery pola dostępnego udziału](h5p/14_01_cztery_pola_dostepnego_udzialu.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, GIF 3,2 s bez zapętlenia i trzy decyzje z indywidualnym feedbackiem; wspólny autorski schemat graficzny. Tabela stanowi alternatywę tekstową. Pakiet content-only do pilotażu w Moodle, bez potwierdzenia renderowania i importu.
 
+## 21b. Pracownia etyczna: udzielona informacja a preferencja dotycząca informacji
+
+Artykuł 9 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta obejmuje prawo do przystępnego objaśnienia informacji zdrowotnych, a także możliwość wyrażenia przez pacjenta żądania, aby nie udzielano mu informacji określonych w tym przepisie. W praktycznej analizie dokumentu rozróżniamy utrudnienie porozumiewania się, brak odpowiedzi, świadomie wyrażoną preferencję oraz uprawnioną decyzję dotyczącą dalszego postępowania. Sam brak wypowiedzi nie stanowi żądania nieudzielania informacji. Prawo do informacji nie jest też równoznaczne z obowiązkiem przedstawiania osobistych danych na forum kursu. Nie wydajemy orzeczeń o zdolności decyzyjnej i nie rozstrzygamy indywidualnych przypadków prawnych.
+
+| Karta | Materiał modelowy | Kierunek rozwiązania |
+|---|---|---|
+| ET7 | Formularz wysłano, nie odnotowano możliwości jego odczytania. | Oddziel dostarczenie od dostępności treści. |
+| ET8 | Osoba wyraziła preferencję w innej formie niż mowa. | Zapisz sposób komunikacji oraz zakres wypowiedzi. |
+| ET9 | Ciszę uznano za żądanie nieudzielania informacji. | Nie przypisuj wyboru przy braku podstaw. |
+| ET10 | Żądanie dotyczące jednego tematu rozszerzono na wszystkie inne. | Zachowaj rzeczywisty zakres. |
+| ET11 | Osoba trzecia przedstawia własną preferencję jako decyzję pacjenta. | Rozróżnij źródła i właściwe uprawnienia. |
+| ET12 | Realne nagłe zagrożenie ma czekać na uzupełnienie karty. | Nie opóźniaj pilnej pomocy. |
+
+**Warsztat:** przygotuj cztery osobne pola dla fikcyjnych dokumentów: treść przekazana, dostępna forma, odnotowana preferencja, kwestia wymagająca wyjaśnienia przez właściwego specjalistę. Uczestnik nie musi ujawniać własnego stanu zdrowia. Nie prowadzimy faktycznej oceny zdolności do zgody.
+
+Źródła: [ELI, Dz.U. 2024 poz. 581, art. 9](https://eli.gov.pl/api/acts/DU/2024/581/text.html), [Rzecznik Praw Pacjenta: prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji). Odczyt 31.12.2026. Parafraza autorska; przed zastosowaniem sprawdzić aktualne zmiany w ELI i właściwą procedurę. H5P pozostaje powiązany.
+
 ## 22. Bibliografia i źródła
 
 ### 22.1. Akty prawne i dokumenty normatywne
