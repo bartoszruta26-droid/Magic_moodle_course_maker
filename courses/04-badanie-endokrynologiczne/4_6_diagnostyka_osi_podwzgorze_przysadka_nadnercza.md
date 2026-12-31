@@ -1334,4 +1334,22 @@ W fikcyjnym modelu X raport dotyczy podejrzenia niewydolności nadnerczy, w Y oc
 
 Odczyt 27.12.2026. Odsyłacze bez reprodukcji dokumentów.
 
+
+## 34. Pracownia porównywalności między laboratoriami
+
+Hillebrand i wsp. [30] porównali oznaczenia kortyzolu w surowicy z 45 osób, analizując kilka metod immunologicznych oraz LC-MS/MS w wielu laboratoriach. Badacze rozdzielili zgodność między metodami od odtwarzalności wyników pomiędzy laboratoriami stosującymi tę samą metodę. W jednej z ocenianych metod stosunkowo dobra zgodność regresji z metodą odniesienia współwystępowała z gorszą odtwarzalnością między placówkami. Próbki reprezentowały przede wszystkim zakres stężeń podstawowych, dlatego nie wolno automatycznie uogólniać tej oceny na każdy kontekst testu dynamicznego. W dokumentacji przechowujemy metodę, laboratorium, cel badania i datę, bez wprowadzania własnych poprawek do wyników.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| HPA7 | 45 próbek oznaczonych wielokrotnie nazwano liczbą nowych uczestników. | Rozdziel próbki, osoby i oznaczenia. |
+| HPA8 | Dobrą regresję przyjęto za dowód odtwarzalności w każdym laboratorium. | Oddziel właściwości pomiarowe. |
+| HPA9 | W zmianie laboratorium pominięto metadane. | Zachowaj źródło i warunki odniesienia. |
+| HPA10 | Walidację głównie stężeń podstawowych przypisano każdemu testowi dynamicznemu. | Ogranicz do zakresu dowodu. |
+| HPA11 | Nieznaną metodę zastąpiono domysłem. | Oznacz brak danych. |
+| HPA12 | W rzeczywistym zagrożeniu oczekuje się na kolejny wynik. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj modelowy opis trzech raportów z dwóch laboratoriów, zaznacz brak metody w jednym z nich. Nie ustalaj progów diagnostycznych, nie wykonuj badań lub testów dynamicznych, nie zmieniaj leków. H5P pozostaje powiązany.
+
+30. Hillebrand JJH, Bons JAP, van den Berg SAA i wsp. National comparability and inter-laboratory performance of cortisol immunoassays and LC-MS/MS methods. Clin Chem Lab Med. 2026;64(11):2442–2451. [PMID 42329901](https://pubmed.ncbi.nlm.nih.gov/42329901/), [artykuł](https://www.degruyterbrill.com/document/doi/10.1515/cclm-2026-0136/html), DOI 10.1515/cclm-2026-0136. EN, odczyt abstraktu i opisu wyników 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja laboratoryjna i kliniczna otwarta.
+
 **Koniec rozdziału 4.6. Diagnostyka osi podwzgórze–przysadka–nadnercza.**
