@@ -144,9 +144,24 @@ Murphy i wsp. [9] w przeglądzie rozpoznawczym z 2025 r. uwzględnili 92 badania
 
 **Ćwiczenie:** 87/92 ≈ 94,6% badań raportowało przynajmniej jedną miarę pojedynczego rysunku. To częstość raportowania w przeglądzie, nie trafność rozpoznania. Opisz dwie fikcyjne metody agregacji, zaznacz źródło, jednostkę i niewiadome. Nie wykonuj pomiarów na uczestnikach. H5P pozostaje powiązany.
 
+## 7.3. Pracownia I — rzetelność a zdolność wykrywania zmiany
+
+Van der Veer i wsp. [10] zrekrutowali 131 osób z wybranymi chorobami mięśniowo-szkieletowymi; w pełnej analizowanej próbie znalazły się 104 osoby, które dostarczyły 2185 odrębnych rysunków bólu. Dla rozległości oznaczeń raportowano rzetelność powtórnego pomiaru ICC 0,94 i umiarkowaną trafność zbieżną (rho 0,46). Zdolność do wykrywania zmian w czasie była słaba. Wysoka rzetelność nie może więc być podstawą do przypisywania narzędziu dobrej reaktywności ani trafności klinicznej w każdej populacji. W ćwiczeniu nie wykonujemy cyfrowego wywiadu na osobach i nie wykorzystujemy narzędzia do podejmowania decyzji klinicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO49 | 2185 rysunków nazwano 2185 osobami. | Rozdziel jednostki. |
+| BO50 | 131 osób uznano za pełną próbę analizy. | Zachowaj liczebność 104. |
+| BO51 | ICC 0,94 nazwano 94% wykrytych zmian klinicznych. | Odróżnij rzetelność od reaktywności. |
+| BO52 | Korelację utożsamiono z identycznością dwóch pomiarów. | Zachowaj definicję miary. |
+| BO53 | Brak mapy cyfrowej oznaczono jako brak bólu. | Zapisz niewiadomą. |
+| BO54 | Wyniki próby przedstawiono jako test rozpoznania choroby. | Pozostaw interpretację kliniczną właściwemu specjaliście. |
+
+**Ćwiczenie:** 104/131 ≈ 79,4% osób znalazło się w pełnej próbie. Na jedną osobę w tej próbie przypadało średnio około 21 rysunków (2185/104). Nie są to dane o intensywności bólu ani dowód kompletności każdego uczestnika. W fikcyjnym raporcie oznacz czas, wersję, jednostkę i ograniczenie. H5P pozostaje powiązany.
+
 ## 8. Samoocena H5P
 
-[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO48. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO54. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakresu interpretacji. Nie wykonuje się rzeczywistych badań ani nie wyznacza progów, diagnozy czy leczenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
@@ -167,5 +182,7 @@ Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakres
 8. Southerst D, Côté P, Stupar M, Stern P, Mior S. The reliability of body pain diagrams in the quantitative measurement of pain distribution and location in patients with musculoskeletal pain: a systematic review. J Manipulative Physiol Ther. 2013;36(7):450–459. [PMID 23845196](https://pubmed.ncbi.nlm.nih.gov/23845196/), DOI 10.1016/j.jmpt.2013.05.021. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. Murphy DA, Ali SM, Boudreau SA i wsp. Summary and Analysis of Digital Pain Manikin Data in Adults With Pain Experience: Scoping Review. J Med Internet Res. 2025;27:e69360. [PMID 40844827](https://pubmed.ncbi.nlm.nih.gov/40844827/), DOI 10.2196/69360. Wielka Brytania/Dania, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. van der Veer SN, Ali SM, Yu Z i wsp. Reliability, validity, and responsiveness of a smartphone-based manikin to support pain self-reporting. Pain Rep. 2024;9(2):e1131. [PMID 38375091](https://pubmed.ncbi.nlm.nih.gov/38375091/), DOI 10.1097/PR9.0000000000001131. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Parafrazy, przykłady, diagram i grafiki autorskie; bez reprodukcji map klinicznych. Main i rozdział oryginalny niezmienione. Recenzja kliniczna i test Moodle otwarte.
