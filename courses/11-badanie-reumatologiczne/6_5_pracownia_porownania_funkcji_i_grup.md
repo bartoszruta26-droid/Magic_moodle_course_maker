@@ -128,6 +128,21 @@ W międzynarodowym badaniu OMERACT [8] 638 respondentów z 48 krajów obejmował
 
 **Warsztat:** 510 + 101 + 27 = 638. Udział pacjentów to około 79,9% respondentów, nie odsetek osób z konkretnym objawem. W modelowym zapisie wskaż, kto określił dany priorytet, oraz co jest nadal nieustalone. Nie odtwarzaj kwestionariusza. H5P pozostaje powiązany.
 
+## 10. Stacja — domena wyniku a liczba zastosowanych miar
+
+W przeglądzie Kelly i wsp. [9] uwzględniono 20 randomizowanych badań dotyczących zapalenia skórno-mięśniowego, w tym postaci młodzieńczej. Autorzy zidentyfikowali 743 miary wyniku, pogrupowane w 34 domeny: 17 klinicznych, 13 zastępczych lub biochemicznych i cztery zgłaszane przez pacjentów. Duża różnorodność ograniczała możliwość zestawiania wyników. Liczba domen nie jest liczbą przebadanych pacjentów, a częstotliwość raportowania nie rozstrzyga o znaczeniu domeny dla konkretnej osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MF49 | 743 miary nazwano 743 uczestnikami. | Rozdziel jednostki. |
+| MF50 | Cztery domeny zgłaszane przez pacjentów uznano za cztery osoby. | Przywróć znaczenie kategorii. |
+| MF51 | Dwie miary o podobnej nazwie uznano za równoważne. | Sprawdź konstrukt, jednostkę i termin pomiaru. |
+| MF52 | Częstotliwość raportowania nazwano częstością objawu. | Rozróżnij cechę raportu i zdrowia. |
+| MF53 | Brak domeny uznano za brak trudności u uczestników. | Zachowaj brak informacji. |
+| MF54 | Przegląd ma samodzielnie ustalić terapię. | Nie; decyzja wymaga właściwej oceny klinicznej. |
+
+**Ćwiczenie:** 17+13+4=34 domeny. Cztery domeny wyników zgłaszanych przez osoby to około 11,8% domen, nie odsetek pacjentów. W fikcyjnym zestawieniu odróżnij nazwę domeny, konkretne narzędzie, datę i źródło oceny. Nie odtwarzaj kwestionariuszy ani nie przeprowadzaj badań osób. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Jensen KY, Alcazar J, Aagaard P i wsp. [Premature ageing in myositis: Impairments in physical function, muscle power and body composition](https://pubmed.ncbi.nlm.nih.gov/42762544/). Semin Arthritis Rheum. 2026;81:153073. DOI: 10.1016/j.semarthrit.2026.153073. [Kopenhaski profil publikacji i pełny tekst CC BY](https://researchprofiles.ku.dk/en/publications/premature-ageing-in-myositis-impairments-in-physical-function-mus/). EN, odczyt 30.12.2026. Parafraza autorska; bez reprodukcji tabel i instrumentów.
@@ -147,3 +162,5 @@ Recenzja kliniczna, pedagogiczna, uzgodnienie wersji rozdziału i import Moodle 
 7. Keret S, Saygin D, Moghadam-Kia S i wsp. Discordance between patient- and physician-reported disease activity in adult idiopathic inflammatory myopathy. Rheumatology (Oxford). 2023;62(12):3957–3961. [PMID 37348555](https://pubmed.ncbi.nlm.nih.gov/37348555/), DOI 10.1093/rheumatology/kead316. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 8. Mecoli CA, Park JK, Alexanderson H i wsp. Perceptions of Patients, Caregivers, and Healthcare Providers of Idiopathic Inflammatory Myopathies: An International OMERACT Study. J Rheumatol. 2019;46(1):106–111. [PMID 30219767](https://pubmed.ncbi.nlm.nih.gov/30219767/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7497902/), DOI 10.3899/jrheum.180353. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. Kelly AH, Singh-Grewal D, Sumpton D i wsp. Range and consistency of outcome measures reported in randomised trials in dermatomyositis: a systematic review. Clin Exp Rheumatol. 2022. [PMID 35225217](https://pubmed.ncbi.nlm.nih.gov/35225217/), DOI 10.55563/clinexprheumatol/3izscd. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
