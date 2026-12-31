@@ -118,9 +118,24 @@ Ma i wsp. [6] opracowali atlas utraty włosów na podstawie obrazów 400 zdrowyc
 
 **Ćwiczenie:** w fikcyjnej tablicy ocen dwóch recenzentów oba ciągi rosną, ale drugi ma każdą wartość większą o jeden. Związek liniowy może być doskonały mimo rozbieżności ocen. Użyj wyłącznie symbolicznych punktów, nie skali klinicznej. Zapisz ograniczenia, wersję i źródło dokumentu. H5P pozostaje powiązany.
 
+## 3.5. Stacja G — liczba obrazów i sprawdzanie zdolności wykrywania zmiany
+
+He i wsp. [7] opisali opracowanie nowej skali ogólnej gęstości włosów na podstawie 6644 obrazów. Badano zgodność między oceniającymi, powtarzalność ocen tej samej osoby i związki z ilościowymi cechami obrazu. Zdolność do wykrywania zmiany sprawdzono w jednej próbie modelowej. Liczba obrazów nie musi odpowiadać liczbie unikatowych osób, a wstępna ocena zmiany nie przesądza o przydatności skali dla każdego kontekstu klinicznego. Nie odtwarzamy skali ani procedur i nie przypisujemy diagnoz na podstawie fotografii.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UW37 | 6644 obrazy nazwano 6644 niezależnymi uczestnikami. | Rozdziel jednostki. |
+| UW38 | Zgodność ocen uznano za wystarczający dowód zdolności wykrywania zmian. | Zachowaj odrębne właściwości pomiarowe. |
+| UW39 | Wynik jednej próby uogólniono na wszystkie terapie. | Ogranicz do konkretnego projektu. |
+| UW40 | Wskaźnik obrazu utożsamiono z doświadczeniem osoby. | Zachowaj odrębne źródła i domeny. |
+| UW41 | Fragment opisu został użyty jako instrukcja kliniczna. | Nie zastępuj właściwej oceny. |
+| UW42 | Obraz bez sprawdzonej licencji dołączono do kursu. | Wybierz autorski schemat lub odsyłacz. |
+
+**Ćwiczenie:** w modelowym zbiorze 24 obrazów po trzy odnoszą się do każdej z ośmiu fikcyjnych postaci. Liczba obrazów wynosi 24, liczba postaci osiem. Porównując dane, zachowaj powiązania i informację o wersji. Nie analizuj fotografii rzeczywistych osób ani nie wyznaczaj progów. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Prowadzący przyznaje po dwa punkty za poprawną identyfikację pola, wskazanie ograniczenia, zachowanie jednostki, neutralne przekazanie i ochronę prywatności. Uczeń poprawia błędną interpretację w tym samym fikcyjnym raporcie. Nie dołącza prawdziwych danych medycznych. Rozdział uzupełniający rozwijamy do 2500–3500 słów, minimum połowę przeznaczając na praktykę. Niezależna recenzja dermatologiczna pozostaje otwarta.
 
@@ -138,3 +153,5 @@ EN, odczyt abstraktów 31.12.2026. Parafrazy, karty, diagram i animacja autorski
 5. Ashique KT, Kaliyadan F. Clinical photography for trichology practice: tips and tricks. Int J Trichology. 2011;3(1):7–13. [PMID 21769229](https://pubmed.ncbi.nlm.nih.gov/21769229/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3129132/), DOI 10.4103/0974-7753.82118. EN/Indie, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 6. Ma R, Ni C, Lin J i wsp. Establishment and validation of a hair fall atlas for Chinese men based on trichoscopy. Int J Cosmet Sci. 2026;48(3):657–666. [PMID 41447192](https://pubmed.ncbi.nlm.nih.gov/41447192/), DOI 10.1111/ics.70043. Chiny, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+7. He W, Tang J, Pan J i wsp. Development of a New Grading Scale for Evaluating Overall Hair Density. J Cosmet Dermatol. 2026;25(2):e70710. [PMID 41652813](https://pubmed.ncbi.nlm.nih.gov/41652813/), DOI 10.1111/jocd.70710. Chiny, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
