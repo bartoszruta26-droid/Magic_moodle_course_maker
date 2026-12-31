@@ -142,9 +142,33 @@ Stopień wyższy przymiotnika wyraża porównanie określonej cechy, a najwyższ
 
 **Dialog:** „Is Wedge C longer than Wedge D according to the catalogue?” — „The catalogue gives different dimensions, but it does not confirm suitability.” Zmień porównywaną cechę na czytelność etykiety, zachowując wskazanie dokumentu i brak nieuprawnionych zapewnień. Nie porównuj realnego sprzętu pod obciążeniem lub z udziałem pacjentów.
 
+## 4.4. Pracownia F — możliwość, obowiązek i potwierdzony fakt
+
+Angielskie czasowniki modalne pozwalają wyrażać między innymi możliwość, konieczność oraz stopień pewności [10,11]. W zapisie zawodowym **may** lub **might** nie oznaczają potwierdzonego zdarzenia. **Must** może wskazywać obowiązek, lecz w odpowiednim kontekście wyraża również wniosek mówiącego. Nie należy zamieniać przypuszczenia dotyczącego sprzętu w potwierdzenie bezpieczeństwa. Po czasownikach modalnych stosujemy podstawową formę czasownika, np. *might be*, nie *might to be*. W ćwiczeniach korzystamy z opisów modelowych.
+
+| Autorski przykład EN | PL |
+|---|---|
+| The label might be outdated. | Etykieta może być nieaktualna. |
+| The instructions may be in the archive. | Instrukcje mogą znajdować się w archiwum. |
+| We must check the current document. | Musimy sprawdzić aktualny dokument. |
+| The cover could be a different model. | Pokrowiec może być innego modelu. |
+| We cannot confirm suitability from this note. | Nie możemy potwierdzić przydatności na podstawie tej notatki. |
+| The equipment has not been verified. | Wyposażenie nie zostało zweryfikowane. |
+
+| Karta | Materiał do poprawy | Odpowiedź wzorcowa |
+|---|---|---|
+| PB25 | It might to be a bolster. | It might be a bolster. |
+| PB26 | The label may old. | The label may be old. |
+| PB27 | We must to check the list. | We must check the list. |
+| PB28 | „Could be” przetłumaczono jako „na pewno jest”. | Zachowaj możliwość, nie pewność. |
+| PB29 | Brak danych zamieniono na gwarancję. | We cannot confirm the condition. |
+| PB30 | Osobie odmówiono możliwości zadania pytania. | Could we clarify the information? |
+
+**Dialog:** „The description might be outdated.” — „Could we check its date?” — „Yes. The item's suitability is not confirmed.” Przetłumacz dialog i ułóż jego wariant z obowiązkiem sprawdzenia aktualnej instrukcji. Bez rzeczywistej kontroli wyposażenia, wyboru podpory lub układania jej pod ciałem. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB24. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
+[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB30. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
 
 Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów. Dalszy cel 2500–3500 słów, co najmniej połowa ćwiczeń. Nie należy traktować tego kursu jako państwowego potwierdzenia kwalifikacji.
 
@@ -162,6 +186,9 @@ Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów
 8. Cambridge English Grammar Today. [At, on and in (place)](https://dictionary.cambridge.org/grammar/british-grammar/at-in-on-place).
 
 9. Cambridge English Grammar Today. [Comparison: adjectives](https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-i).
+
+10. Cambridge English Grammar Today. [Modality: meanings and uses](https://dictionary.cambridge.org/grammar/british-grammar/modality-meanings-and-uses).
+11. Cambridge English Grammar Today. [Modality: forms](https://dictionary.cambridge.org/grammar/british-grammar/modality-forms).
 
 EN, odczyt 31.12.2026. Parafrazy, tłumaczenia, przykłady, karty i dialogi autorskie. Nieadekwatny ogólny szablon masażu zastąpiono specjalistycznym materiałem językowym. 
 
