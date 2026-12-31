@@ -165,6 +165,21 @@ CCEO kan. 199 §1–3 [14] określa odpowiedzialność biskupa eparchialnego za 
 
 **Warsztat:** przygotuj modelowy opis wspólnego spotkania edukacyjnego dwóch eparchii. Odróżnij cel, kompetencje organizatorów, źródło normy oraz zakres wniosku. Nie ustanawiaj urzędów, nie przypisuj władzy uczestnikom i nie wykonuj obrzędów. H5P pozostaje powiązany.
 
+## Pracownia apostolatu i potrzeb wspólnot powierzonych opiece
+
+W CCEO kan. 203 §1–3 [15] troska biskupa eparchialnego obejmuje wspieranie i koordynowanie różnych form apostolatu, z poszanowaniem cech właściwych poszczególnym dziełom. Wierni uczestniczą w nim stosownie do własnego stanu i możliwości. Kanon 207 przewiduje, że w ramach pięcioletniego sprawozdania biskup eparchialny informuje Stolicę Apostolską również o sytuacji i potrzebach wiernych innych Kościołów sui iuris powierzonych jego opiece. Opis tych potrzeb nie jest aktem zmieniającym ich przynależność ani delegującym władzę. W katechezie o dziedzictwie aleksandryjskim i antiocheńskim pozwala to odróżnić koordynację wspólnych przedsięwzięć od ujednolicania tradycji.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| TA49 | Wspólne dzieło charytatywne przedstawiono jako nowy Kościół sui iuris. | Odróżnij przedsięwzięcie od struktury kościelnej. |
+| TA50 | Wspólny cel podano jako podstawę likwidacji własnych zwyczajów. | Poszanuj odrębność dzieł i właściwe prawo. |
+| TA51 | Opis potrzeb wiernych uznano za akt ich przeniesienia do innego Kościoła. | Oddziel informację od skutku kanonicznego. |
+| TA52 | Prowadzący zajęcia przypisuje sobie kompetencje biskupie. | Rozróżnij edukację i urząd. |
+| TA53 | Zaproszenie do wolontariatu wyklucza możliwość odmowy. | Szanuj możliwości i dobrowolność konkretnych zadań. |
+| TA54 | W ćwiczeniu ujawniono dane rzeczywistej rodziny. | Zastąp je fikcyjnym opisem. |
+
+**Warsztat:** przygotuj czteropolową notę o fikcyjnym projekcie pomocy rodzinom: potrzeba, zakres współpracy, właściwe źródło, granice wniosku. Zapisz, które decyzje wymagają właściwej władzy. Nie ustanawiaj urzędów ani nie przeprowadzaj obrzędów. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Leon XIV. [Audiencja generalna, 16 grudnia 2026](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20261216-udienza-generale.html), PL.
@@ -190,3 +205,5 @@ CCEO kan. 199 §1–3 [14] określa odpowiedzialność biskupa eparchialnego za 
 Odczyt wszystkich 30.12.2026. Odsyłacze bez reprodukcji dokumentów. Tekst i zadania autorskie; porównanie z oryginalnym programem, recenzja i Moodle otwarte.
 
 14. Jan Paweł II. [CCEO, kan. 199 i 202](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, 1990; odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
+
+15. Jan Paweł II. [CCEO, kan. 203 i 207](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, 1990; odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
