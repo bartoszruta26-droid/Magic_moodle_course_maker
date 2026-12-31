@@ -90,7 +90,7 @@ Artykuły 7 i 9 rozporządzenia UE 1169/2011 [6] rozróżniają rzetelność inf
 
 **Ćwiczenie:** w 12 modelowych rekordach osiem zawiera opis składu, dziewięć warunki przechowywania, sześć oba pola. Kompletność obu: 6/12 = 50%; przynajmniej jedno: 11/12 ≈ 91,7%. To jakość dokumentacji, nie bezpieczeństwo produktu. Przygotuj krótkie, neutralne przekazanie braków bez zalecania określonej diety.
 
-[H5P — cztery pola etykiety](h5p/23_01_cztery_pola_opisu_etykiety.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz animowaną infografikę czterech numerowanych etapów (3,2 s bez zapętlenia). Alternatywa tekstowa: karty DZ1–DZ12 i opis czterech pól. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
+[H5P — cztery pola etykiety](h5p/23_01_cztery_pola_opisu_etykiety.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz animowaną infografikę czterech numerowanych etapów (3,2 s bez zapętlenia). Alternatywa tekstowa: karty DZ1–DZ18 i opis czterech pól. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
 ## 8.2. Pracownia E — oznaczanie alergenów i brak informacji
 
@@ -107,6 +107,21 @@ Artykuł 21 rozporządzenia UE 1169/2011 [7] określa sposób wskazywania substa
 
 **Warsztat:** przygotuj modelowy opis trzech fikcyjnych opakowań: jedno z czytelnym wykazem, drugie z częściowo nieczytelnym oznaczeniem i trzecie z brakiem danych. Dla każdej karty zapisz źródło, datę, status informacji i pytanie do właściwego odbiorcy. Nie planuj diety, nie przeliczaj kalorii i nie prowadź degustacji. H5P pozostaje powiązany.
 
+## 8.3. Pracownia F — data minimalnej trwałości i termin przydatności
+
+Artykuł 24 rozporządzenia UE 1169/2011 [8] rozróżnia datę minimalnej trwałości oraz termin przydatności do spożycia stosowany w przypadku produktów szybko psujących się mikrobiologicznie. EFSA [9] wyjaśnia, że oznaczenie terminu przydatności odnosi się do bezpieczeństwa, natomiast data minimalnej trwałości przede wszystkim do jakości przy prawidłowych warunkach przechowywania. Nie należy spożywać produktu po terminie przydatności, nawet jeżeli wygląda prawidłowo. W pracowni nie oceniamy rzeczywistych produktów, nie próbujemy żywności i nie przedłużamy terminów. Brak danych o przechowywaniu uniemożliwia potwierdzenie warunków przyjętych w oznakowaniu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| DZ13 | W dwóch opisach podano datę, lecz pominięto jej rodzaj. | Zachowaj kategorię oznaczenia. |
+| DZ14 | Poprawny wygląd uznano za dowód bezpieczeństwa po terminie przydatności. | Nie testuj ani nie spożywaj produktu. |
+| DZ15 | Nieczytelne oznaczenie zastąpiono domyślną datą. | Zapisz brak informacji. |
+| DZ16 | Kopia etykiety należy do innej partii. | Sprawdź identyfikator i wersję. |
+| DZ17 | Data minimalnej trwałości uznana za gwarancję niezależną od przechowywania. | Uwzględnij opisane warunki. |
+| DZ18 | W ramach ćwiczenia proponuje się degustację produktów. | Poprzestań na fikcyjnych kartach. |
+
+**Warsztat:** przygotuj tabelę czterech fikcyjnych etykiet, odnotuj rodzaj daty, warunki przechowywania, źródło i niewiadome. W ocenie rozdziel poprawność odczytu od oceny bezpieczeństwa produktu. Nie ustalaj dodatkowych terminów, nie proponuj diet ani prób spożycia. H5P pozostaje powiązany.
+
 ## 9. Piśmiennictwo
 
 1. WHO. Healthy diet. https://www.who.int/news-room/fact-sheets/detail/healthy-diet
@@ -118,5 +133,8 @@ Artykuł 21 rozporządzenia UE 1169/2011 [7] określa sposób wskazywania substa
 6. Parlament Europejski i Rada. [Rozporządzenie (UE) nr 1169/2011, art. 7 i 9](https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=pl), PL; odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualną wersję skonsolidowaną. Parafraza autorska; scenariusz syntetyczny.
 
 7. Parlament Europejski i Rada. [Rozporządzenie (UE) nr 1169/2011, art. 21, wersja skonsolidowana 1.04.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A02011R1169-20250401), PL, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny. Przed zastosowaniem sprawdzić aktualną wersję.
+
+8. UE. [Rozporządzenie 1169/2011, art. 24, tekst skonsolidowany 1.04.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/PDF/?uri=CELEX%3A02011R1169-20250401#page=18). Przed zastosowaniem sprawdzić aktualną wersję.
+9. EFSA. [Data ważności żywności](https://www.efsa.europa.eu/pl/safe2eat/food-date-labelling). Odczyt 31.12.2026.
 
 Dostęp 24.12.2026 i 31.12.2026. Przed publikacją niezależna recenzja kliniczna i walidacja Moodle.
