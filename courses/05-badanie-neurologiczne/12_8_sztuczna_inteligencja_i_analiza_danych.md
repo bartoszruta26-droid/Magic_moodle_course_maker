@@ -1476,3 +1476,21 @@ Zalecany przebieg warsztatu:
 Ocena uczestnika powinna premiować krytyczne myślenie, bezpieczeństwo pacjenta, umiejętność komunikowania niepewności i ochronę danych. Nie należy oceniać kompetencji wyłącznie na podstawie zapamiętania nazw algorytmów lub architektur sieci.
 
 Technologia jest narzędziem służącym człowiekowi. Jej właściwe użycie wymaga rzetelności, pokory wobec niepewności, odpowiedzialności i szacunku dla godności pacjenta.
+
+
+## 35. Pracownia porównania zbioru referencyjnego i niezależnej kohorty
+
+Badanie odtwarzające pięć modeli AI analizujących EEG w zadaniu rozpoznawania padaczki [32] porównało wyniki na zbiorze referencyjnym oraz w zewnętrznej kohorcie 30 osób. Raportowana dokładność co najmniej 94% w zbiorze odniesienia spadła do 42–53% przy przeniesieniu modeli bez zmian na niezależny zbiór. Dopuszczenie części wspólnych danych tych samych uczestników między rozwojem i oceną zawyżało oszacowania. Nie oznacza to, że każdy model neurologiczny osiąga takie same wyniki, ani że wartość dokładności wystarcza do oceny przydatności klinicznej. W warsztacie nie trenujemy modeli na danych osób i nie ustalamy rozpoznania z EEG.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AI7 | Wynik ze zbioru referencyjnego opisano jako wynik zewnętrzny. | Zachowaj identyfikację populacji i etapu. |
+| AI8 | 30 uczestników nazwano 30 niezależnymi ośrodkami. | Rozdziel jednostki. |
+| AI9 | Część wspólną uczestników pominięto w raporcie. | Oznacz ryzyko przecieku i zakres oceny. |
+| AI10 | Dokładność utożsamiono z czułością. | Rozróżnij mianowniki i definicje. |
+| AI11 | Wynik eksperymentalny nazwano potwierdzeniem skuteczności klinicznej. | Wskaż odrębną potrzebę badań i nadzoru. |
+| AI12 | Realne zagrożenie ma czekać na wynik modelu. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w dwóch abstrakcyjnych zbiorach 100 rekordów jest po 90 i 50 poprawnych klasyfikacji symbolu A/B. Różnica dokładności wynosi 40 punktów procentowych, nie 40% względnej zmiany. Nie są to dane EEG, a zbiór 100 rekordów nie oznacza 100 niezależnych osób. Zapisz pytanie o pochodzenie i rozłączność rekordów. H5P pozostaje powiązany; niezależna recenzja kliniczna i sprawdzenie Moodle otwarte.
+
+32. Evaluating the clinical readiness of artificial intelligence in EEG-based epilepsy diagnosis. [PMID 41330046](https://pubmed.ncbi.nlm.nih.gov/41330046/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
