@@ -302,6 +302,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 12.2.2. Zmiany pęcherzykowe
 - 12.2.3. Ogniska obrączkowate
 
+[Teoria](modul-12/12-02/rozdzial.md)
+
 ### 12.3. Świąd grupowy
 
 - 12.3.1. Domownicy
