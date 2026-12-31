@@ -194,6 +194,21 @@ W małym badaniu porównawczym z 2020 r. [13] analizowano jednoczesne zapisy fal
 
 **Ćwiczenie:** dwa fikcyjne zestawy A: 1, 4, 7 i B: 3, 4, 5 mają tę samą średnią 4, lecz różne rozstępy, odpowiednio 6 i 2. Zapisz osobno charakterystykę średniej, zmienności i źródła danych. Liczby nie są parametrami HRV ani PRV. H5P pozostaje powiązany.
 
+## 14. Pracownia L. Synteza dowodów i warunki rejestracji
+
+W metaanalizie z 2026 r. [14] dotyczącej porównania PRV z PPG i HRV z EKG uwzględniono 43 badania w syntezie jakościowej, 33 w opisie narracyjnym oraz 10 unikatowych badań dostarczających danych do syntezy ilościowej. W każdej z dwóch analiz RMSSD i SDNN uczestniczyło osiem badań. Zbiorcze standaryzowane błędy bezwzględne i ich przedziały ufności opisują określone właściwości pomiarowe, a nie stopień stresu czy chorobę konkretnej osoby. Autorzy zwracają uwagę na przewagę warunków spoczynkowych lub kontrolowanych w analizowanych danych. Wyniku nie należy przenosić automatycznie na sen, wysiłek, stres ani codzienną aktywność. Nie wywołujemy żadnego z tych stanów ani nie prowadzimy rejestracji w ćwiczeniu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PF49 | 43 badania nazwano liczbą osób. | Rozdziel jednostki. |
+| PF50 | Dwie analizy po osiem badań uznano za 16 unikatowych badań. | Sprawdź nakładanie zbiorów. |
+| PF51 | Standaryzowany błąd nazwano oceną emocji. | Zachowaj rzeczywistą miarę. |
+| PF52 | Wynik spoczynkowy zastosowano bezpośrednio do dowolnej aktywności. | Zapisz zakres warunków. |
+| PF53 | Dwie miary o podobnej nazwie uznano za wymienne. | Wymagaj danych o zgodności. |
+| PF54 | Student ma wykonywać eksperyment na sobie. | Wykorzystaj wyłącznie raport syntetyczny. |
+
+**Ćwiczenie:** przy założeniu, że oba zbiory ośmiu badań należą do zbioru dziesięciu, co najmniej sześć badań występuje w obu. Nie wyznaczaj ich tożsamości z samych liczebności. Zapisz metrykę sygnału, warunków, wyniku i ograniczenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. Stress. https://www.who.int/news-room/questions-and-answers/item/stress
@@ -219,3 +234,5 @@ W małym badaniu porównawczym z 2020 r. [13] analizowano jednoczesne zapisy fal
 Sprawdzenie źródeł: 24 i 30.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i psychologicznej oraz próbnego importu Moodle.
 
 13. [Differences in pulse rate variability with measurement site](https://pubmed.ncbi.nlm.nih.gov/32085811/). J Physiol Anthropol. 2020;39(1):4. DOI 10.1186/s40101-020-0214-1. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja kliniczna i psychologiczna otwarta.
+
+14. Accuracy of Photoplethysmography-Derived Pulse Rate Variability Compared with Electrocardiography-Derived Heart Rate Variability: A Systematic Review and Meta-Analysis. [PMID 42655500](https://pubmed.ncbi.nlm.nih.gov/42655500/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja otwarta.
