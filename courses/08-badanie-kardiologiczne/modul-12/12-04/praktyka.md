@@ -41,12 +41,29 @@ flowchart TD
 | DS5 | Zapowiedzianą ponowną interpretację zapisano jako wykonaną. | Zapisz stan rzeczywisty. |
 | DS6 | W nagłym realnym zagrożeniu oczekuje się na wynik planowej konsultacji. | Natychmiast wezwij właściwą pomoc. |
 
+## Stanowisko C. Fenotyp, wynik genetyczny i zakres badania rodzinnego
+
+Wytyczne ESC z 2023 r. dotyczące kardiomiopatii [2] rozróżniają ocenę fenotypu, ustalanie etiologii genetycznej i badanie krewnych. Nie każde rozpoznanie kardiomiopatii musi mieć potwierdzoną przyczynę monogenową. Brak wykrycia patogennego lub prawdopodobnie patogennego wariantu nie jest tym samym co wykluczenie choroby. Wariant VUS nie stanowi podstawy do predykcyjnego badania kaskadowego członków rodziny; w wybranych sytuacjach specjalistyczny zespół może rozważać analizę segregacji w celu wyjaśnienia znaczenia wariantu. W pracowni nie dokonujemy takiej kwalifikacji. Dla każdej fikcyjnej karty najpierw ustalamy pytanie, źródło wiadomości, jej status i ograniczenia.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| DS7 | Brak wykrytego wariantu sprawczego uznano za wykluczenie kardiomiopatii. | Rozróżnij wynik genetyczny i ocenę fenotypu. |
+| DS8 | Raport VUS nazwano potwierdzoną przyczyną rodzinną. | Zachowaj kategorię niepewności. |
+| DS9 | Wzmianka o przyszłej ocenie rodzinnej została zapisana jako przeprowadzony test. | Rozdziel plan i wynik. |
+| DS10 | Raport udostępniono rodzinie bez sprawdzenia podstawy. | Zachowaj prywatność i właściwy zakres informacji. |
+| DS11 | Wynik uzyskany dla jednej osoby przypisano wszystkim jej krewnym. | Zachowaj odrębne źródła i ograniczenie wniosku. |
+| DS12 | Nieznaną interpretację wariantu wykorzystano do ustalenia leczenia. | Pozostaw decyzję właściwemu zespołowi. |
+
+**Warsztat:** przygotuj trzy modelowe metryki bez nazwisk, sekwencji DNA i danych rodzinnych. W pierwszej odnotowano jedynie fenotyp, w drugiej nieustalone znaczenie wariantu, w trzeciej plan konsultacji. Wskaż, której informacji brakuje i kto jest kompetentny do jej rozstrzygnięcia. Nie interpretuj rzeczywistych badań ani nie proponuj testowania osób, procedur czy terapii.
+
 ## Warsztat podsumowujący
 
 W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz kompletność obu pól (37,5%) i liczbę kart z przynajmniej jednym polem (12). Nie jest to miara trafności klinicznej ani wynik badania pacjentów. Przygotuj notę dla fikcyjnego zespołu zawierającą pytanie, źródło, wynik i ograniczenie. Nie wykorzystuj prawdziwych danych medycznych, genetycznych ani rodzinnych.
 
-[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS6. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
+[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS12. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
 1. Richards S, Aziz N, Bale S i wsp. Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the ACMG and AMP. Genet Med. 2015;17(5):405–424. [PMID 25741868](https://pubmed.ncbi.nlm.nih.gov/25741868/), DOI 10.1038/gim.2015.30. Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Przy rzeczywistym zastosowaniu sprawdzić aktualne specyfikacje i właściwe wytyczne; niezależna recenzja kliniczna otwarta.
+
+2. Arbelo E i wsp. 2023 ESC Guidelines for the management of cardiomyopathies. Eur Heart J. 2023;44:3503–3626. [Wytyczne, rozdział 6.8](https://academic.oup.com/eurheartj/article/44/37/3503/7246608), DOI 10.1093/eurheartj/ehad194. Odczyt 31.12.2026, EN; parafraza autorska; scenariusze syntetyczne. Sprawdzić aktualizacje przed użyciem.
