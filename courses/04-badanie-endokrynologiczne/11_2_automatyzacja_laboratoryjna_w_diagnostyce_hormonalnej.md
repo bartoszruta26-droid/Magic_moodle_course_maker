@@ -81,6 +81,23 @@ W rzeczywistej opiece nie należy opóźniać pomocy osobie w nagłym stanie zag
 
 Karta zdarzenia: identyfikator syntetyczny, etap procesu, obserwacja, potencjalny wpływ, osoba odpowiedzialna, proponowana weryfikacja, status. Nie zawiera danych pacjenta. Ocena 0–2 pkt za: identyfikację etapów, obliczenia, rozróżnienie metod, rozpoznanie interferencji, prawidłową eskalację i zabezpieczenie danych. Próg 10/12 z zaliczonym bezpieczeństwem. Nie zastępuje szkolenia stanowiskowego ani uprawnień laboratoryjnych.
 
+## 7. Pracownia D — średni błąd a pojedynczy wynik
+
+CDC w materiałach programu HoSt [7] rozróżnia średnią różnicę wyników metody względem metody odniesienia od różnicy dla pojedynczej próbki. Dobrze skalibrowana metoda może nadal dać nieprawidłowy pojedynczy wynik. Lista certyfikowanych analizatorów nie jest gwarancją, że każda próbka albo każda wersja testu spełnia określone wymagania. Weryfikacji podlega zakres, data, analit i udokumentowane kryteria. W ćwiczeniu nie zatwierdzamy wyników ani nie ustalamy progów laboratoryjnych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AL1 | Średnie odchylenie wynosi zero, więc uznano każdy wynik za identyczny. | Sprawdź rozkład odchyleń. |
+| AL2 | Certyfikat jednego analitu przeniesiono na drugi. | Zachowaj zakres certyfikacji. |
+| AL3 | Datę publikacji listy nazwano datą pomiaru. | Rozdziel metryki czasowe. |
+| AL4 | Brak flagi technicznej uznano za potwierdzenie prawidłowości. | Nie zastępuj autoryzacji flagą. |
+| AL5 | Stary raport przypisano innej wersji analizatora. | Zapisz wersję i ograniczenie. |
+| AL6 | W realnym zagrożeniu oczekuje się na ocenę raportu. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** dla dwóch fikcyjnych różnic w jednostkach symbolicznych −8 i +8 średnia podpisana wynosi 0, średnia różnic bezwzględnych 8. Dla pary −2 i +2 średnia podpisana również wynosi 0, ale średnia różnic bezwzględnych 2. Żadna wartość nie jest progiem klinicznym. Zapisz analit, metodę, datę i ograniczenie raportu.
+
+[H5P — cztery pola opisu automatyzacji](h5p/11_02_cztery_pola_opisu_automatyzacji.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa: AL1–AL6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+
 ## Bibliografia
 
 1. WHO. [Laboratory Quality Stepwise Implementation: Quality Management](https://extranet.who.int/lqsi/content/quality-management).
@@ -89,5 +106,7 @@ Karta zdarzenia: identyfikator syntetyczny, etap procesu, obserwacja, potencjaln
 4. CDC. [Steroid Hormones Standardization Programs](https://www.cdc.gov/clinical-standardization-programs/php/hormones/index.html). 2024.
 5. CDC. [Hormones Reference Laboratory](https://www.cdc.gov/clinical-standardization-programs/php/hormones/hormone-reference-laboratory.html). 2024.
 6. WHO. [Formulate and start monitoring internal quality controls](https://extranet.who.int/lqsi/content/formulate-and-start-monitoring-internal-quality-controls).
+
+7. CDC. [HoSt FAQs — mean bias and sample bias](https://www.cdc.gov/clinical-standardization-programs/php/hormones/host-faqs.html). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 *Przed publikacją wymagana niezależna recenzja laboratoryjna i kliniczna oraz próba importu Moodle.*
