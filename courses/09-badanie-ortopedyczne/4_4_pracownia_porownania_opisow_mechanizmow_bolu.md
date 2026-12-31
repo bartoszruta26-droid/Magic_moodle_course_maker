@@ -151,9 +151,24 @@ Bilika i wsp. [10] przeprowadzili badanie wstępne wykorzystujące 32 winiety do
 
 **Warsztat:** przygotuj cztery fikcyjne opisy neutralnych sytuacji. Każdy z dwóch oceniających wskazuje, czy opis zawiera źródło i czas. Następnie odróżnij zgodność między oceniającymi od powtórzenia tej samej oceny. Nie wykorzystuj skali klinicznej, nie wywołuj bólu i nie podejmuj decyzji terapeutycznych.
 
+## 3.8. Stacja J. Wagi cech i granice konsensusu
+
+Shraim i wsp. [11] uporządkowali wcześniej uzgodnione cechy i wykorzystali porównania parami do ustalenia ich względnych wag. W pracy uczestniczyli członkowie zespołu terminologicznego oraz panel ekspertów. Opracowanie wskazuje dalszy kierunek konstrukcji narzędzia, a nie gotową skalę o udowodnionej skuteczności klinicznej. Wagi uzyskane na podstawie odpowiedzi ekspertów nie są częstością występowania cech u pacjentów ani prawdopodobieństwem przyczyny ich dolegliwości. Nie odtwarzamy rzeczywistych wag ani klinicznych scenariuszy.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| MB49 | Ranking cech opisano jako częstość choroby. | Zachowaj przedmiot porównania. |
+| MB50 | Uzgodnioną wagę nazwano kliniczną czułością. | Oddziel metodę wyboru od walidacji. |
+| MB51 | Podobne pozycje połączono i zapisano jako dwa niezależne wyniki. | Sprawdź sposób redukcji listy. |
+| MB52 | Element wspólny dla dwóch kategorii nazwano rozstrzygającym dla jednej. | Zachowaj zakres przypisania. |
+| MB53 | Plan przyszłej walidacji zapisano jako ukończone badanie. | Rozróżnij etapy prac. |
+| MB54 | Uczestnika oceniono na podstawie rankingu. | Nie zastępuj właściwej oceny klinicznej. |
+
+**Warsztat:** wybierz spośród neutralnych opisów dokumentów A, B i C ten, który zawiera lepsze wskazanie pochodzenia informacji. W fikcyjnych parach A/B, A/C, B/C dwóch oceniających uzgodniło odpowiednio trzy i dwa rozstrzygnięcia zgodne z wzorcową kartą (3/3 oraz 2/3). Ustal, że trzy pytania i dwóch oceniających oznaczają sześć odpowiedzi, ale tylko trzy porównywane pary. Zgodność ocen nie jest trafnością kliniczną. Nie przeprowadzaj badania, nie wywołuj bólu i nie dobieraj leczenia.
+
 ## 4. Ćwiczenie interaktywne H5P
 
-[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D, E, F, G, H i I. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
+[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D, E, F, G, H, I i J. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
 
 ## Źródła
 
@@ -174,5 +189,7 @@ Bilika i wsp. [10] przeprowadzili badanie wstępne wykorzystujące 32 winiety do
 9. Validation of a pain mechanism classification system (PMCS) in physical therapy practice. [PMID 27582618](https://pubmed.ncbi.nlm.nih.gov/27582618/). Odczyt abstraktu 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi walidacji tych scenariuszy.
 
 10. Bilika P, Nijs J, Billis E i wsp. Applying Nociplastic Pain Criteria in Chronic Musculoskeletal Conditions: A Vignette Study. J Clin Med. 2025;14(4):1179. [PMID 40004711](https://pubmed.ncbi.nlm.nih.gov/40004711/), DOI 10.3390/jcm14041179. Odczyt 31.12.2026; parafraza bez reprodukcji winiet lub kryteriów.
+
+11. Shraim MA i wsp. Towards a tool to discriminate between pain mechanistic descriptors: expert ranking of clinical features and allocation of weights using a forced choice paradigm. Pain. 2026;167(7):1669–1682. [PMID 42048572](https://pubmed.ncbi.nlm.nih.gov/42048572/), DOI 10.1097/j.pain.0000000000003979. EN, odczyt 31.12.2026. Parafraza autorska; bez reprodukcji kryteriów i wag.
 
 Wymagana niezależna recenzja kliniczna i pedagogiczna. Grafika i przypadki autorskie; nie wykorzystują danych pacjentów.
