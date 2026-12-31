@@ -302,7 +302,7 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 12.2.2. Zmiany pęcherzykowe
 - 12.2.3. Ogniska obrączkowate
 
-[Teoria](modul-12/12-02/rozdzial.md)
+[Teoria](modul-12/12-02/rozdzial.md) · [Praktyka](modul-12/12-02/praktyka.md) · [Media](modul-12/12-02/media.md) · [Quiz XML](modul-12/12-02/quiz.xml) · [Schemat SVG](modul-12/12-02/schemat.svg) · [Animacja H5P](modul-12/12-02/animacja.h5p) · [Infografika H5P](modul-12/12-02/infografika.h5p)
 
 ### 12.3. Świąd grupowy
 

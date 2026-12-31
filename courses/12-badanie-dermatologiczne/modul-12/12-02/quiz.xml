@@ -1,0 +1,163 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>12.2 / 1</text>
+    </name>
+    <questiontext>
+      <text>Obrzęk szerzy się szybko, chory jest splątany. Co robisz?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Splątanie i pogorszenie mogą oznaczać zagrożenie życia.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Wzywam natychmiast pomoc i oceniam ABCDE</text>
+    </answer>
+    <answer fraction="0">
+      <text>Czekam na wynik posiewu</text>
+    </answer>
+    <answer fraction="0">
+      <text>Wyznaczam kontrolę za tydzień</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.2 / 2</text>
+    </name>
+    <questiontext>
+      <text>Jak interpretować ból niewspółmierny do zmian przy szybko postępującym zapaleniu?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Widoczna powierzchnia może nie oddawać głębokości procesu.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Pilnie wykluczyć zakażenie martwicze w szpitalu</text>
+    </answer>
+    <answer fraction="0">
+      <text>Obserwować do pojawienia się ropy</text>
+    </answer>
+    <answer fraction="0">
+      <text>Uznać za cechę wyprysku</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.2 / 3</text>
+    </name>
+    <questiontext>
+      <text>Bolesne skupione pęcherzyki na palcu. Czego unikać przy podejrzeniu opryszczki?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Opryszczkowego zapalenia palca nie należy nacinać.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Nacinania zmiany</text>
+    </answer>
+    <answer fraction="0">
+      <text>Pytania o pieczenie</text>
+    </answer>
+    <answer fraction="0">
+      <text>Oceny czasu początku</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.2 / 4</text>
+    </name>
+    <questiontext>
+      <text>Jednostronne pęcherzyki czoła i gorsze widzenie. Co teraz?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Możliwe zajęcie oka zagraża widzeniu.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Natychmiastowa ocena okulistyczna</text>
+    </answer>
+    <answer fraction="0">
+      <text>Kontrola po odpadnięciu strupów</text>
+    </answer>
+    <answer fraction="0">
+      <text>Obserwacja do przekroczenia linii środkowej</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.2 / 5</text>
+    </name>
+    <questiontext>
+      <text>Co wspiera podejrzenie grzybicy skóry gładkiej?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Oceń też środek i dynamikę ogniska.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Aktywny łuszczący się brzeg</text>
+    </answer>
+    <answer fraction="0">
+      <text>Sam okrągły kształt</text>
+    </answer>
+    <answer fraction="0">
+      <text>Wyłącznie ból oka</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.2 / 6</text>
+    </name>
+    <questiontext>
+      <text>Czy rumień wędrujący musi mieć jasny środek?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Znaczenie ma powiększanie się ogniska i kontekst ekspozycji.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Nie, może być jednolity</text>
+    </answer>
+    <answer fraction="0">
+      <text>Tak, zawsze</text>
+    </answer>
+    <answer fraction="0">
+      <text>Tak, jeśli nie ma gorączki</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.2 / 7</text>
+    </name>
+    <questiontext>
+      <text>Co wynika z przekroczenia początkowej granicy rumienia?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Dynamika zmiany nie określa samodzielnie przyczyny.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Zasięg wzrósł, trzeba ponownie ocenić stan</text>
+    </answer>
+    <answer fraction="0">
+      <text>Ustalono gatunek bakterii</text>
+    </answer>
+    <answer fraction="0">
+      <text>Potwierdzono grzybicę</text>
+    </answer>
+  </question>
+</quiz>
