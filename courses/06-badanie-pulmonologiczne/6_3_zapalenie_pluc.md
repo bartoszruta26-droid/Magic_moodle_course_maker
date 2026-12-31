@@ -166,6 +166,21 @@ Mathioudakis i wsp. [11] w przeglądzie 280 randomizowanych prób dotyczących p
 
 **Warsztat:** różnica częstości raportowania dwóch domen wynosi 97,5 − 11,8 = 85,7 punktu procentowego. Nie jest różnicą efektów leczenia. Przygotuj tabelę fikcyjnych raportów z nazwą domeny, definicją, momentem i narzędziem. Nie odtwarzaj kwestionariuszy i nie oceniaj stanu osób. H5P pozostaje powiązany.
 
+## 7.6. Stacja K — przegląd przeglądów i definicja wyniku
+
+Cao i wsp. [12] w pracy opublikowanej w 2026 r. przeanalizowali 97 przeglądów systematycznych dotyczących leczenia przeciwdrobnoustrojowego zapalenia płuc u dorosłych. Wyszukiwanie obejmowało również chińskie bazy bibliograficzne. Zidentyfikowano 21 odrębnych głównych punktów końcowych; sposób definiowania i czas ich oceny różniły się między publikacjami. Przegląd przeglądów nie jest nową próbą kliniczną. Nie wolno dodawać liczby jego publikacji do liczby badań pierwotnych z [11] jako niezależnych osób; źródło [12] przytacza [11]. Uczymy się rozpoznawania zakresu syntezy, nie wyboru leków ani oceny indywidualnej rekonwalescencji.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| ZP37 | 97 przeglądów nazwano 97 próbami randomizowanymi. | Wskaż poziom syntezy. |
+| ZP38 | 21 punktów końcowych nazwano liczbą osób. | Rozdziel jednostki. |
+| ZP39 | Dwie publikacje opisują sukces kliniczny, lecz nie mają wspólnej definicji. | Nie utożsamiaj samych etykiet. |
+| ZP40 | Wynik po różnych okresach potraktowano jako tożsamy. | Zachowaj horyzont obserwacji. |
+| ZP41 | Przeglądy zawierające wspólne badania zsumowano bez kontroli. | Sprawdź pokrywanie danych. |
+| ZP42 | Wniosek metodologiczny zamieniono w zalecenie antybiotykoterapii. | Decyzję pozostaw uprawnionemu zespołowi. |
+
+**Warsztat:** przygotuj cztery fikcyjne streszczenia wyników. W każdym zapisz definicję, horyzont, populację i rodzaj dokumentu, a następnie znajdź dwie nieporównywalne informacje. Nie wyznaczaj leczenia, nie oceniaj stanu osób ani nie odtwarzaj narzędzi klinicznych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. CDC. About Pneumonia. Aktualizacja 2026. [Źródło](https://www.cdc.gov/pneumonia/about/).
@@ -187,3 +202,5 @@ Dostęp: 24.12.2026. Do niezależnej recenzji pulmonologicznej i próby importu 
 10. Lloyd M, Callander E, Karahalios A i wsp. Patient-reported outcome measures in community-acquired pneumonia: a systematic review of application and content validity. BMJ Open Respir Res. 2019;6(1):e000398. [PMID 31258915](https://pubmed.ncbi.nlm.nih.gov/31258915/), DOI 10.1136/bmjresp-2018-000398. Odczyt 31.12.2026.
 
 11. Mathioudakis AG, Fally M, Hansel J i wsp. Clinical trials of pneumonia management assess heterogeneous outcomes and measurement instruments. J Clin Epidemiol. 2023;164:88–95. [PMID 37898460](https://pubmed.ncbi.nlm.nih.gov/37898460/), DOI 10.1016/j.jclinepi.2023.10.011. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
+
+12. Cao H, Tan S, Zhang R i wsp. Toward standardized outcome reporting in pneumonia: an overview of systematic reviews of antimicrobial therapy. Int J Clin Pharm. 2026;48:39–50. [PMID 41284209](https://pubmed.ncbi.nlm.nih.gov/41284209/), DOI 10.1007/s11096-025-02050-7. Odczyt 31.12.2026; parafraza autorska, scenariusze syntetyczne. Recenzja kliniczna otwarta.
