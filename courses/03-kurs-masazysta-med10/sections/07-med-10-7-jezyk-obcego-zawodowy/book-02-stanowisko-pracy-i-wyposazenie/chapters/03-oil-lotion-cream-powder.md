@@ -218,11 +218,36 @@ B: Two entries, both relating to jars of cream. — Dwa wpisy, oba dotyczą sło
 
 **Warsztat:** przygotuj cztery fikcyjne zapisy: zdarzenie z datą, czynność zakończoną bez określonej daty, czynność jeszcze niewykonaną i aktualny brak potwierdzenia. Partner wskazuje, czy użyty czas zachowuje sens raportu. Nie zastępuj nieznanych informacji twierdzeniem w czasie dokonanym. Nie wykonuj rzeczywistych kontroli i nie oceniaj przydatności preparatów. H5P pozostaje powiązany.
 
+### Stacja I — must, have to, mustn't i don't have to
+
+Cambridge English Grammar Today [11] odróżnia obowiązek od zakazu i braku obowiązku. W kontekście dokumentów i wyposażenia must not wyraża zakaz, a don't have to brak konieczności; nie wolno tłumaczyć obu identycznie. Must i have to mogą wyrażać wymaganie, lecz jego rzeczywiste źródło należy ustalić osobno. Samo użycie zwrotu w ćwiczeniu nie tworzy obowiązku prawnego ani nie upoważnia do zastosowania preparatu. W modelowym raporcie uczestnik wskazuje, czy wypowiedź dotyczy wymogu, możliwości albo dokonanego sprawdzenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OP49 | You must record the source. | Musisz zapisać źródło — wymóg modelowego zadania. |
+| OP50 | You must not invent a batch number. | Nie wolno wymyślać numeru partii. |
+| OP51 | You don't have to translate the brand name. | Nie musisz tłumaczyć nazwy marki. |
+| OP52 | She must to check the list. | She must check the list — forma podstawowa bez to. |
+| OP53 | We had to update the fictional record yesterday. | Wczoraj musieliśmy zaktualizować fikcyjny rejestr. |
+| OP54 | We must check the list, therefore it has been checked. | Wymóg nie dowodzi wykonania. |
+
+**Dialog modelowy (EN/PL):**
+
+A: Do we have to translate every word? — Czy musimy tłumaczyć każde słowo?
+
+B: No, but we must preserve the original source. — Nie, ale musimy zachować oryginalne źródło.
+
+A: Can we invent a missing number? — Czy możemy wymyślić brakujący numer?
+
+B: No. We must not invent information. — Nie wolno wymyślać informacji.
+
+**Warsztat:** opracuj cztery fikcyjne zdania: wymóg szkoleniowy, zakaz, brak konieczności oraz niepotwierdzoną czynność. Partner sprawdza poprawność tłumaczenia i źródło wymagania. Wskaż, czy zmiana angielskiej formy zmieniłaby znaczenie. Nie wykorzystuj rzeczywistych produktów i nie podawaj zaleceń stosowania. H5P pozostaje powiązany.
+
 ## 4. Zadanie końcowe
 
 W fikcyjnym rejestrze 12 opakowań dziewięć ma potwierdzoną czytelność etykiety, sześć potwierdzony numer partii, pięć oba pola. Oblicz udział kompletnych rekordów: 5/12 × 100% ≈ 41,7%. To miara kompletności zapisu, nie bezpieczeństwa produktów. Przygotuj dwujęzyczny raport czterech pól: nazwa, opakowanie, informacje źródłowe, status. Wpisz pytanie wyjaśniające brak. Nie wykorzystuj realnych danych klientów.
 
-[H5P — Oil, lotion, cream, powder](07_02_02_cztery_pola_opisu_produktu.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela słownictwa i karty OP1–OP48. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — Oil, lotion, cream, powder](07_02_02_cztery_pola_opisu_produktu.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela słownictwa i karty OP1–OP54. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne słownictwo, gramatykę, rozróżnienie źródła, status i neutralne wyjaśnienie. Nie podawaj zaleceń stosowania, dawek ani technik zabiegowych. Zaliczenie tego ćwiczenia nie nadaje kwalifikacji państwowej. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki językowej.
 
@@ -244,6 +269,8 @@ Po dwa punkty za poprawne słownictwo, gramatykę, rozróżnienie źródła, sta
 9. Cambridge Dictionary. [Passive: forms](https://dictionary.cambridge.org/grammar/british-grammar/passive-forms), EN, odczyt 31.12.2026. Parafrazy, dialog i przykłady autorskie.
 
 10. Cambridge Dictionary. [Past simple or present perfect?](https://dictionary.cambridge.org/pl/grammar/british-grammar/past-simple-present-perfect), EN, odczyt 31.12.2026. Parafraza autorska; dialog i przykłady syntetyczne.
+
+11. Cambridge Dictionary. [Must: obligations](https://dictionary.cambridge.org/pl/grammar/british-grammar/have-to-and-must), EN, odczyt 31.12.2026. Parafraza autorska; dialog i przykłady syntetyczne.
 
 Parafrazy, przykłady, karty, diagram i grafiki autorskie. Zastąpiono nieadekwatny ogólny szablon masażu treścią językową. Recenzja językowa, BHP i prawna otwarte.
 
