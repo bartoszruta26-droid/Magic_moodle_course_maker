@@ -167,6 +167,21 @@ Badanie dotyczące trafności treści zestawów pozycji PRO-CTCAE w radioterapii
 
 **Warsztat:** w modelowych osiemnastu rekordach czternaście zawiera zgodne z opisem przyporządkowanie, dwa wyłącznie swobodny opis, dwa są puste. Kompletność przyporządkowania wynosi 14/18 = 77,8%; obecność informacji opisowej lub kategorialnej 16/18 = 88,9%. Nie jest to trafność kliniczna ani częstość objawów. Zapisz źródło, zakres, wersję i luki. Nie odtwarzaj pozycji narzędzia, nie monitoruj realnych pacjentów; H5P pozostaje powiązany.
 
+## 12. Pracownia H — zrozumiałość pytania i dopasowanie odpowiedzi
+
+W badaniu rozwoju narzędzia PRO-CTCAE [13] zastosowano wywiady poznawcze z osobami w trakcie leczenia onkologicznego. Sprawdzano, jak rozumiano pytania, przywoływano informacje z pamięci oraz dopasowywano doświadczenie do możliwości odpowiedzi. Problemy z interpretacją były podstawą modyfikacji i dalszych sprawdzeń pozycji. To inny rodzaj oceny niż badanie skuteczności terapii. Nawet prawidłowo zapisany wynik nie jest jednoznaczny, jeśli respondent i autor formularza przypisują temu samemu pytaniu różne znaczenie. Nie odtwarzamy pytań narzędzia ani procedury wywiadu klinicznego.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| H1 | Dwa fikcyjne opisy odnoszą się do różnych przedziałów czasu. | Ustal znaczenie okresu odniesienia. |
+| H2 | Odpowiedź została przypisana do niepasującej kategorii. | Zachowaj pierwotny opis i zgłoś lukę. |
+| H3 | Osoba wyjaśniła, że nie zrozumiała sformułowania. | Oznacz problem z interpretacją. |
+| H4 | Zrozumiałość uznano za dowód skuteczności leczenia. | Rozdziel właściwości pomiarowe i efekt terapii. |
+| H5 | Zmieniono pytanie bez oznaczenia wersji. | Zachowaj historię i datę zmiany. |
+| H6 | Brak odpowiedzi przepisano jako brak dolegliwości. | Nie zastępuj nieznanego wyniku zerem. |
+
+**Warsztat:** przygotuj cztery fikcyjne zapisy dotyczące neutralnych zadań edukacyjnych. W dwóch jednoznacznie określono przedział czasu, w trzecim są dwie interpretacje, w czwartym brak opisu czasu. Uzupełnienie pola bez wyjaśnienia nie zwiększa jakości informacji; kompletność jednoznacznych zapisów wynosi 2/4 = 50%. Zapisz, jak można wyjaśnić znaczenie bez sugerowania odpowiedzi. Nie dotyczy to pacjentów ani oceny zdrowia; nie prowadzimy rzeczywistego monitorowania i nie zmieniamy leczenia.
+
 ## Bibliografia
 
 1. NCI. [Anemia and Cancer Treatment](https://www.cancer.gov/about-cancer/treatment/side-effects/anemia).
@@ -186,5 +201,7 @@ Badanie dotyczące trafności treści zestawów pozycji PRO-CTCAE w radioterapii
 11. Dueck AC i wsp. Validity and Reliability of the US National Cancer Institute's Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE). [PMID 26270597](https://pubmed.ncbi.nlm.nih.gov/26270597/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC4857599/). Odczyt 31.12.2026. Badanie właściwości pomiarowych; bez reprodukcji pozycji.
 
 12. Content Validity of Anatomic Site-Specific Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE) Item Sets for Assessment of Acute Symptomatic Toxicities in Radiation Oncology. [PMID 30102201](https://pubmed.ncbi.nlm.nih.gov/30102201/), 2018. Odczyt 31.12.2026; parafraza bez reprodukcji pozycji.
+
+13. Cognitive interviewing of the US National Cancer Institute's Patient-Reported Outcomes version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE). [PMID 23868457](https://pubmed.ncbi.nlm.nih.gov/23868457/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji pozycji.
 
 Źródła odszukano 24.12.2026. Diagram, scenariusze i karty autorskie. Niezależna recenzja, dalsze rozwinięcie modułu i import Moodle pozostają otwarte.
