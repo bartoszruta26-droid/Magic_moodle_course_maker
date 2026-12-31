@@ -1,0 +1,65 @@
+# 12.3. Pracownia porównania raportów obrazowania czynnościowego
+
+> Materiał uzupełniający do [istniejącego rozdziału 12.3 (wersja main)](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/31d825e0817de62482419173db9e68ea651188b7/courses/08-badanie-kardiologiczne/modul-12/12-03/rozdzial.md). Oryginał zachowany. Wyłącznie fikcyjne przypadki i odczyt dokumentacji; nie przeprowadzamy prób obciążeniowych, nie podajemy leków, nie interpretujemy rzeczywistych badań ani nie kwalifikujemy do terapii. Docelowo 2500–3500 słów.
+
+## Cel i cztery pola
+
+Obrazowanie czynnościowe może dostarczać informacji o różnych aspektach pracy serca. W opisie należy rozróżnić metodę, etap badania, jakość materiału oraz zakres wniosku. Raport anatomiczny i czynnościowy nie są prostymi zamiennikami: struktura naczynia, względna perfuzja i opis ruchu ściany odpowiadają na różne pytania. Nieczytelny fragment nie jest dowodem wyniku prawidłowego. W ćwiczeniu nie dobieramy metod dla rzeczywistych osób.
+
+| Pole | Pytanie do raportu | Przykład dokumentacyjny |
+|---|---|---|
+| Metoda | Co było przedmiotem opisu? | Raport perfuzji, nie opis anatomiczny. |
+| Etap | Kiedy uzyskano informację? | Zapis oznaczony jako spoczynkowy. |
+| Jakość | Jaki zakres był ocenialny? | Jeden fragment oznaczono jako nieczytelny. |
+| Wniosek | Jakie ograniczenia wskazała pracownia? | Interpretacja obejmuje wyłącznie określony zakres danych. |
+
+~~~mermaid
+flowchart TD
+ A[Metoda i zrodlo] --> B[Etap i czas]
+ B --> C[Jakosc i ograniczenia]
+ C --> D[Zakres wniosku]
+~~~
+
+Opis alternatywny: przechodzimy przez cztery pola, zachowując wszystkie niewiadome. Schemat nie jest procedurą kliniczną.
+
+## Stacja A — dwa różne raporty
+
+Osoba A posiada dwa fikcyjne dokumenty: w pierwszym opisano lokalizację zmiany anatomicznej, drugi odnosi się do perfuzji i posiada adnotację o ograniczeniu technicznym. Student przygotowuje neutralną tabelę porównawczą bez ustalania etiologii, rozpoznania ani leczenia. Najpierw zapisuje daty i zakresy obydwu informacji, następnie zaznacza pytanie, które należy przekazać uprawnionemu zespołowi. Nie zakłada, że jedno badanie automatycznie rozstrzyga drugie. W przypadku rzeczywistego nagłego zagrożenia życia lub zdrowia nie czeka na uzupełnienie danych, lecz wzywa pomoc 112/999.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| OC1 | Opis anatomii nazwano pomiarem perfuzji. | Rozdziel metody i konstrukty. |
+| OC2 | Zapis spoczynkowy nazwano zapisem pod obciążeniem. | Popraw oznaczenie etapu. |
+| OC3 | Nieczytelny obszar zapisano jako prawidłowy. | Zapisz ograniczenie jakości. |
+| OC4 | Dwa dokumenty z różnych dat uznano za jednoczesne. | Zachowaj chronologię. |
+| OC5 | Wniosek pracowni rozszerzono na nieoceniane obszary. | Ogranicz go do potwierdzonego zakresu. |
+| OC6 | W realnym nagłym zagrożeniu oczekuje się na drugi raport. | Natychmiast wezwać pomoc 112/999. |
+
+## Stacja B — badanie porównawcze i zakres uogólnienia
+
+Danad i wsp. [1] przedstawili prospektywne porównanie obrazowania CCTA, SPECT i PET z wykorzystaniem FFR jako standardu odniesienia. W badaniu uczestniczyło 208 osób. Raportowana trafność klasyfikacji wynosiła 74% dla CCTA, 77% dla SPECT i 85% dla PET. Odsetki te opisują wyniki porównania w określonym projekcie. Nie oznaczają indywidualnego prawdopodobieństwa rozpoznania dla osoby z dowolnymi objawami ani automatycznego wyboru metody. Różnice organizacji pracowni, populacji i jakości obrazowania mogą ograniczać przenoszenie wyników. Odczytujemy wyłącznie publikację, bez wykonywania procedur.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| OC7 | 208 osób pomnożono przez trzy metody jako niezależne osoby. | Uwzględnij powiązanie porównań. |
+| OC8 | 85% trafności nazwano 85% pewnością diagnozy u każdej osoby. | Rozdziel miarę grupową i indywidualny wniosek. |
+| OC9 | Trafność utożsamiono z czułością. | Sprawdź definicję i mianownik. |
+| OC10 | Standard odniesienia pominięto w opisie pracy. | Zachowaj metodę porównania. |
+| OC11 | Różnicę 11 punktów procentowych nazwano zmianą względną o 11%. | Odróżnij dwie miary. |
+| OC12 | Wybrany artykuł ma ustalić postępowanie konkretnej osoby. | Nie; właściwy zespół kliniczny. |
+
+**Rachunek:** 85% − 74% = 11 punktów procentowych. Względna różnica względem 74% wynosi około 14,9%. Wartości zaokrąglono w źródle; nie odtwarzaj liczebności na podstawie tych odsetków bez danych o uczestnikach i brakujących wynikach. Rachunek nie jest oceną klinicznej korzyści.
+
+## Stacja C — audyt dokumentacji i informacja zwrotna
+
+W modelowych 30 parach raportów 21 posiada oznaczenie metody, 19 etapu, a 15 obydwa pola. Kompletność obu pól wynosi 50%; tylko metoda: sześć, tylko etap: cztery, żadne: pięć. Nie są to dane z badania [1]. Przygotuj krótką notę: które informacje są pewne, co pozostaje nieznane, czego dotyczy ograniczenie oraz do kogo należy skierować pytanie. Nie używaj rzeczywistych danych medycznych. 
+   
+Pracę w parach ocenia się za poprawność oznaczenia źródła, chronologii, jakości i granic wnioskowania oraz bezpieczne przekazanie niepewności. Po jednym punkcie za każde z pięciu kryteriów; druga próba polega na poprawieniu własnego zapisu. Nie jest to kwalifikacja zawodowa ani wynik medyczny.
+
+[H5P — cztery pola raportu](cztery_pola_opisu.h5p): trzy interaktywne pytania z objaśnieniami oraz autorska animacja czterech numerowanych pól, 3,2 s bez pętli. Alternatywa tekstowa: tabela pól i karty OC1–OC12. Pakiet content-only wymaga bibliotek z manifestu; próba importu i renderowania w Moodle otwarta.
+
+## Źródła
+
+1. Danad I, Raijmakers PG, Driessen RS i wsp. Comparison of coronary CT angiography, SPECT, PET, and hybrid imaging for diagnosis of ischemic heart disease determined by fractional flow reserve. JAMA Cardiol. 2017;2(10):1100–1107. [PMID 28813561](https://pubmed.ncbi.nlm.nih.gov/28813561/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5710451/), DOI 10.1001/jamacardio.2017.2471. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze i animacja własne, bez reprodukcji obrazowania.
+
+Niezależna recenzja kardiologiczna i pedagogiczna, uzgodnienie wersji oraz import Moodle otwarte.
