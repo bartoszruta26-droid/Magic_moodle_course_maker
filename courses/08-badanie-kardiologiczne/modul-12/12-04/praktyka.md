@@ -86,11 +86,26 @@ W Apple Heart Study [4] zrekrutowano 419 297 uczestników, z których 2161 otrzy
 
 **Warsztat:** 2161/419297 ≈ 0,52% uczestników otrzymało alert, natomiast 450/2161 ≈ 20,8% powiadomionych dostarczyło analizowalny późniejszy zapis. To dwa odmienne wskaźniki procesu, nie czułość diagnostyczna. Sporządź metrykę etapu, mianownika, źródła i ograniczeń wniosku. Nie wykorzystuj realnych danych urządzeń, nie wykonuj badań i nie dobieraj leczenia.
 
+## Stanowisko F. Równoczesne potwierdzenie a dalsza obserwacja
+
+W Fitbit Heart Study [5] powiadomienia otrzymało 4728 z 455 699 uczestników. Wśród 1057 osób z powiadomieniem i późniejszym analizowalnym zapisem EKG było 340 potwierdzeń AF. Natomiast w podgrupie 225 osób, u których podczas tej rejestracji wystąpił kolejny alert, 221 miało równoczesne potwierdzenie AF. Te liczby opisują odmienne etapy projektu. Publikacja podaje dla tego ostatniego porównania PPV 98,2% (95% CI 95,5–99,5%). Nie jest to odsetek wszystkich uczestników z AF ani czułość urządzenia.
+
+| Karta | Materiał modelowy | Odpowiedź |
+|---|---|---|
+| DS25 | 221 podzielono przez wszystkich zarejestrowanych. | Określ właściwe pytanie i mianownik. |
+| DS26 | 98,2% nazwano prawdopodobieństwem rozpoznania po dowolnym alercie. | Zachowaj warunek równoczesnej obserwacji. |
+| DS27 | Brak zwróconego urządzenia opisano jako wynik ujemny. | Oznacz brak możliwej oceny. |
+| DS28 | Podgrupę z drugim alertem nazwano całą kohortą. | Zachowaj kryterium włączenia. |
+| DS29 | Przedział ufności zastąpiono gwarancją dla jednej osoby. | Rozróżnij oszacowanie zbiorowe i indywidualny wynik. |
+| DS30 | Zestawiono Apple i Fitbit bez opisu różnic projektowych. | Porównaj definicje, okresy obserwacji i dobór grup. |
+
+**Zadanie:** uzupełnij tabelę mianowników: 4728/455699 ≈ 1,04%; 340/1057 ≈ 32,2%; 221/225 ≈ 98,2%. Dopisz do każdej liczby jedno zdanie określające jej populację. Nie interpretuj własnych zapisów, nie testuj urządzeń i nie wybieraj metody diagnostycznej. Wyniki badań nie zastępują oceny klinicznej.
+
 ## Warsztat podsumowujący
 
 W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz kompletność obu pól (37,5%) i liczbę kart z przynajmniej jednym polem (12). Nie jest to miara trafności klinicznej ani wynik badania pacjentów. Przygotuj notę dla fikcyjnego zespołu zawierającą pytanie, źródło, wynik i ograniczenie. Nie wykorzystuj prawdziwych danych medycznych, genetycznych ani rodzinnych.
 
-[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS24. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
+[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS30. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
@@ -101,3 +116,5 @@ W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz komplet
 3. Van Gelder IC, Rienstra M, Bunting KV i wsp. 2024 ESC Guidelines for the management of atrial fibrillation developed in collaboration with EACTS. Eur Heart J. 2024;45:3314–3414. [Wytyczne, rozdziały 3.2 i 10](https://academic.oup.com/eurheartj/article/45/36/3314/7738779), DOI 10.1093/eurheartj/ehae176. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Sprawdzić aktualizacje przed użyciem.
 
 4. Perez MV, Mahaffey KW, Hedlin H i wsp. Large-Scale Assessment of a Smartwatch to Identify Atrial Fibrillation. N Engl J Med. 2019;381:1909–1917. [PMID 31722151](https://pubmed.ncbi.nlm.nih.gov/31722151/), DOI 10.1056/NEJMoa1901183. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
+
+5. Lubitz SA i wsp. Detection of Atrial Fibrillation in a Large Population Using Wearable Devices: The Fitbit Heart Study. Circulation. 2022;146:1415–1424. [PMID 36148649](https://pubmed.ncbi.nlm.nih.gov/36148649/). EN, odczyt 31.12.2026. Parafraza autorska; ćwiczenia dokumentacyjne, nie instrukcja kliniczna.
