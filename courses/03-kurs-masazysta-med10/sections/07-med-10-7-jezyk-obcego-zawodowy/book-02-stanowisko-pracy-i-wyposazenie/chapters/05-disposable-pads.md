@@ -1,55 +1,104 @@
-# 7.2.4. Disposable pads
+# 7.2.4. Disposable pads — podkłady jednorazowe
 
-*Rozdział szczegółowy (podrozdział) tematu 7.2 — Stanowisko pracy i wyposażenie*
+*Język obcy zawodowy — stanowisko pracy i wyposażenie. Materiał dydaktyczny do recenzji językowej i BHP; nie stanowi instrukcji medycznej ani potwierdzenia kwalifikacji państwowej.*
 
-## Dlaczego to ważne
+## 1. Cel i znaczenie w pracy zawodowej
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Celem tematu jest poprawna komunikacja w języku angielskim dotycząca podkładów wykorzystywanych w wyposażeniu stanowiska. Uczestnik rozpoznaje nazwy produktów, odczytuje opis właściwości, formułuje pytania o instrukcję oraz przekazuje neutralną informację o stanie opakowania i dostępności wyposażenia. Nie kwalifikuje wyrobu na podstawie samego słowa w nazwie.
 
-## Istota zagadnienia — ujęcie systematyczne
+W języku angielskim słowo *pad* ma wiele znaczeń [1]. W kontekście wyposażenia gabinetu warto wskazać przedmiot pełniejszą nazwą, np. *disposable underpad* (podkład jednorazowy), zamiast niejednoznacznego *pad*. *Single-use* odnosi się do przeznaczenia do jednego użycia [2]. Nie oznacza automatycznie sterylności, nieprzemakalności, konkretnego składu ani przeznaczenia medycznego. Każda z tych właściwości potrzebuje odrębnego potwierdzenia. Rozpoznanie nazwy jest początkiem pracy z dokumentem, a nie wystarczającym sprawdzeniem bezpieczeństwa.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+## 2. Słownictwo i kontrasty
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+| English | Polski | Przykład zdania (EN) |
+|---|---|---|
+| disposable underpad | podkład jednorazowy | The disposable underpads are in the storage cabinet. |
+| absorbent | chłonny | The label describes this product as absorbent. |
+| backing | warstwa spodnia | The backing material is not specified. |
+| water-resistant | odporny na wodę | Check whether the label specifies water resistance. |
+| waterproof | nieprzemakalny | The packaging does not state that it is waterproof. |
+| single-use | do jednokrotnego użycia | This product is labelled single-use. |
+| reusable | wielokrotnego użytku | That cover is marked as reusable. |
+| unopened package | nieotwarte opakowanie | The package appears unopened. |
+| torn packaging | uszkodzone opakowanie | The outer packaging is torn. |
+| manufacturer's instructions | instrukcje producenta | Please check the manufacturer's instructions. |
+| waste container | pojemnik na odpady | Follow the applicable disposal instructions. |
+| stock level | stan zapasu | There are twelve unopened packs in stock. |
 
-## Metodyka postępowania — krok po kroku
+Sformułowanie *looks clean* opisuje wygląd. Nie zastępuje określeń *unused*, *cleaned* lub *sterile*, które dotyczą odmiennych stanów. Nie należy traktować jednorazowego podkładu jako automatycznego zamiennika zasad higieny powierzchni. CDC omawia odrębne zadania w zakresie higieny otoczenia i wyposażenia w placówkach zdrowotnych [3,4]; rzeczywiste wymagania w Polsce zależą od typu działalności, instrukcji producenta i właściwych procedur. Ćwiczymy wyłącznie czytanie oraz komunikację, bez używania środków chemicznych lub materiału biologicznego.
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+![Cztery pola opisu podkładu: produkt, przeznaczenie, stan, przekazanie](07_02_04_cztery_pola_opisu_podkladu.svg)
 
-## Scenariusz sytuacyjny (studium przypadku)
+## 3. Stanowisko A — odczyt modelowych etykiet
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+Prowadzący rozkłada trzy karty opisowe, bez opakowań medycznych i logo producentów. Każdy uczestnik zaznacza słowa opisujące produkt, potwierdzone właściwości i dane nieznane.
 
-## Najczęstsze błędy początkujących
+| Karta | Fikcyjna etykieta | Wzorcowy opis po angielsku |
+|---|---|---|
+| A | Disposable underpad, absorbent, 20 per pack. | The label states that the pad is disposable and absorbent. |
+| B | Reusable cover; see separate care instructions. | This is a reusable cover. The care instructions are separate. |
+| C | Protective pad, type not specified. | The intended use is not clear from this label. |
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+Pytanie kontrolne: czy karta A potwierdza sterylność? Nie. Czy karta B mówi, jak przeprowadzić czyszczenie? Nie, jedynie odsyła do instrukcji. Czy karta C może być potraktowana jako przeznaczona do dowolnego celu? Nie, trzeba wyjaśnić znaczenie opisu. Uczestnik przygotowuje zdanie w rodzaju *The information is not available on this label*. Pozostawienie jawnej niewiadomej jest poprawną odpowiedzią.
 
-## Pytania utrwalające
+## 4. Stanowisko B — rozmowa przy przekazaniu stanowiska
 
-1. Omów mechanizmy leżące u podstaw: Disposable pads. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+Pracujemy w parach wyłącznie na fikcyjnej rozmowie. Osoba A przekazuje stan zapasu, osoba B powtarza kluczową informację i zadaje jedno pytanie.
 
-## Słowniczek minimalny
+**Dialog modelowy (EN)**
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+A: There are two unopened packs in the cabinet. One outer package is torn.
 
----
+B: Do the labels specify single-use?
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+A: Yes, both intact packs are marked single-use. The damaged package needs checking.
+
+B: Understood. I will refer the damaged package to the responsible person.
+
+**Komentarz:** rozmówca nie ogłasza, że zawartość uszkodzonego opakowania jest skażona albo sterylna. Zachowuje fakt wyglądu i status sprawdzenia. W drugim dialogu zamień *two* na *three*, a *torn* na *missing label*. Zapisz, które informacje po zmianie nadal są potwierdzone.
+
+## 5. Stanowisko C — sześć kart korekty
+
+| Karta | Błędne zdanie | Proponowana korekta |
+|---|---|---|
+| DP1 | All disposable items are sterile. | Sterility must be confirmed separately. |
+| DP2 | This absorbent pad is definitely waterproof. | The label states absorbency; waterproofing is not confirmed. |
+| DP3 | The pad looks unused, so it has never been used. | Its previous use is not known. |
+| DP4 | The pad replaces all cleaning procedures. | A pad does not replace applicable hygiene procedures. |
+| DP5 | We ordered ten packs, so ten packs are here. | Ten packs were ordered; delivery has not been confirmed. |
+| DP6 | The label is missing, but the product is the same. | The product identity needs to be checked. |
+
+Uzasadnij korektę po polsku i sformułuj równoważne zdanie po angielsku. Oceniana jest zgodność wypowiedzi z dostępnymi danymi, nie domyślanie się przeznaczenia produktu.
+
+## 6. Stanowisko D — inwentaryzacja i informacja zwrotna
+
+W modelowym magazynie zapisano 12 opakowań po 20 sztuk, z czego dwa opakowania mają status do wyjaśnienia. Ile sztuk znajduje się w dziesięciu pozostałych opakowaniach według etykiety? 10 × 20 = 200. Nie jest to dowód, że wszystkie są właściwe do użycia: to rachunek deklarowanego zapasu.
+
+Napisz zdanie: *The inventory lists twelve packs. Ten packs, each labelled as containing twenty items, are not flagged for review. Two packs require clarification.* Nie wymyślaj przyczyny flagi. Dodatkowo rozróżnij *ordered*, *delivered*, *counted* i *checked* (zamówione, dostarczone, policzone, sprawdzone). Każdy opis oznacza odrębny etap.
+
+~~~mermaid
+flowchart TD
+ A[Product name] --> B[Label and intended use]
+ B --> C[Observed status]
+ C --> D[Confirmed fact or information gap]
+ D --> E[Clear handover]
+~~~
+
+Opis alternatywny: nazwa produktu, etykieta i przeznaczenie, obserwowany stan, fakt lub brak informacji, przekazanie odpowiedzialnej osobie.
+
+## 7. H5P i samoocena
+
+[Otwórz interaktywny H5P](07_02_04_cztery_pola_opisu_podkladu.h5p): trzy pytania w języku angielskim z wyjaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: słowniczek, tabele A–C oraz karty DP1–DP6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta.
+
+Po dwa punkty za poprawną nazwę, rozróżnienie właściwości, rzeczywisty stan, przejrzyste pytanie i neutralny komunikat. Nie przeprowadzamy rzeczywistych kontroli sanitarnych i nie potwierdzamy przydatności wyrobów. Cel 2500–3500 słów; dalsza rozbudowa i niezależna recenzja pozostają otwarte. Ukończenie prywatnego kursu nie zastępuje państwowej kwalifikacji MED.10.
+
+## Źródła
+
+1. Cambridge Dictionary. [Pad](https://dictionary.cambridge.org/dictionary/english/pad), EN, odczyt 31.12.2026.
+2. Cambridge Dictionary. [Single-use](https://dictionary.cambridge.org/dictionary/english/single-use), [disposable](https://dictionary.cambridge.org/dictionary/english/disposable), EN, odczyt 31.12.2026.
+3. CDC. [Core Infection Prevention and Control Practices](https://www.cdc.gov/infection-control/hcp/core-practices/index.html), EN, odczyt 31.12.2026.
+4. CDC. [Recommendations for Environmental Infection Control](https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html), EN, odczyt 31.12.2026.
+
+Parafrazy, przykłady, karty i grafika autorskie; bez reprodukcji definicji lub etykiet producentów. Źródła CDC dotyczą kontekstu amerykańskiego i nie stanowią wykładni polskich przepisów.
 
 <!-- subch-v2 -->
