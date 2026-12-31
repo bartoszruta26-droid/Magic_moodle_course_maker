@@ -68,6 +68,21 @@ Ponyi i wsp. [4] analizowali długoterminową obserwację 105 osób z miopatiami
 
 **Ćwiczenie:** 87/105 ≈ 82,9% opisuje udział osób z kohorty uczestniczących w określonej ocenie, nie odsetek poprawy. W modelowym raporcie rozdziel wynik testu, opis czynności codziennych i relację osoby o jakości życia. Nie odtwarzaj kwestionariuszy ani nie przeprowadzaj prób fizycznych. H5P pozostaje powiązany.
 
+## 6. Stacja interpretacji relacji osoby i porównań z populacją
+
+W badaniu Feldon i wsp. [5] z rejestru Myovision uwzględniono 1715 osób z idiopatycznymi miopatiami zapalnymi. Analizowano odrębne podsumowania domeny fizycznej i psychicznej kwestionariusza SF-12. W analizie statystycznej niższa jakość życia w domenie fizycznej wiązała się z wieloma cechami, między innymi zajęciem płuc i stawów oraz zgłaszanym negatywnym wpływem choroby na pracę. W domenie psychicznej odnotowano związki z zajęciem stawów i wpływem choroby na pracę. Są to powiązania w badanej populacji, nie deterministyczne prognozy dla jednostki. Uczestnika nie należy oceniać moralnie na podstawie jego wyniku ani ustalać stanu psychicznego z samego wyniku siły mięśniowej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MF25 | 1715 osób uznano za reprezentatywną próbę świata. | Określ źródło rejestru i granice uogólnienia. |
+| MF26 | Dwie domeny jakości życia nazwano jednym pomiarem siły. | Zachowaj domeny i ich znaczenie. |
+| MF27 | Związek z pracą uznano za dowód przyczynowości. | Nie wnioskuj ponad projekt. |
+| MF28 | Średni wynik grupy przypisano osobie. | Zachowaj poziom agregacji. |
+| MF29 | Nieobecność w pracy nazwano brakiem motywacji. | Nie przypisuj intencji; opisz relację i kontekst. |
+| MF30 | Wynik ćwiczenia ma zastąpić ocenę kliniczną. | Nie; skieruj pytanie do właściwego zespołu. |
+
+**Warsztat:** opracuj zapis fikcyjnego przypadku obejmujący relację o pracy, funkcjonowaniu domowym, dobrostanie i ograniczeniu porównania. Zachowaj źródło każdej informacji; nie reprodukuj kwestionariusza, nie stosuj progów diagnostycznych ani zaleceń leczniczych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Jensen KY, Alcazar J, Aagaard P i wsp. [Premature ageing in myositis: Impairments in physical function, muscle power and body composition](https://pubmed.ncbi.nlm.nih.gov/42762544/). Semin Arthritis Rheum. 2026;81:153073. DOI: 10.1016/j.semarthrit.2026.153073. [Kopenhaski profil publikacji i pełny tekst CC BY](https://researchprofiles.ku.dk/en/publications/premature-ageing-in-myositis-impairments-in-physical-function-mus/). EN, odczyt 30.12.2026. Parafraza autorska; bez reprodukcji tabel i instrumentów.
@@ -79,3 +94,5 @@ Recenzja kliniczna, pedagogiczna, uzgodnienie wersji rozdziału i import Moodle 
 3. Bonanno S, Salvi E, Cheli M i wsp. Immune-mediated necrotizing myopathies: clinico-serological features and treatment outcomes of a large Italian cohort of patients. J Neurol. 2026;273:557. [DOI 10.1007/s00415-026-14089-1](https://link.springer.com/article/10.1007/s00415-026-14089-1), [PMID 42671644](https://pubmed.ncbi.nlm.nih.gov/42671644/). EN/Włochy; publiczny abstrakt odczytano 30.12.2026; pełny tekst subskrypcyjny, bez reprodukcji grafik. Scenariusz syntetyczny, recenzja kliniczna otwarta.
 
 4. Ponyi A, Borgulya G, Constantin T i wsp. Functional outcome and quality of life in adult patients with idiopathic inflammatory myositis. Rheumatology (Oxford). 2005;44(1):83–88. [PMID 15381789](https://pubmed.ncbi.nlm.nih.gov/15381789/), DOI 10.1093/rheumatology/keh404. EN/Węgry, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+5. Feldon M, Noroozi Farhadi P, Brunner HI i wsp. Predictors of Reduced Health-Related Quality of Life in Adult Patients With Idiopathic Inflammatory Myopathies. Arthritis Care Res (Hoboken). 2017;69(11):1743–1750. [PMID 28118525](https://pubmed.ncbi.nlm.nih.gov/28118525/), DOI 10.1002/acr.23198. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
