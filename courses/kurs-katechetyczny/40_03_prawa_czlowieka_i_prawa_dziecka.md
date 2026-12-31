@@ -58,11 +58,30 @@ W przypadku rzeczywistego zagrożenia nie odraczamy kontaktu z odpowiedzialną o
 
 [Interaktywna pracownia H5P](h5p/40_03_cztery_pola_opisu_praw_dziecka.h5p) zawiera animowane wprowadzenie i trzy pytania decyzyjne z informacją zwrotną. Alternatywą tekstową są tabele i karty powyżej. Pakiet wymaga testu importu, obsługi klawiaturą i dostępności w docelowym Moodle. Ocena obejmuje poprawność rozróżnienia źródeł, ochronę godności, rozpoznanie zakresu odpowiedzialności i bezpieczne postępowanie. Cel dalszej rozbudowy 2500–3500 słów.
 
+## 8. Stanowisko D. Prywatność i ochrona przed przemocą
+
+Artykuły 16 i 19 Konwencji o prawach dziecka [5] obejmują odpowiednio ochronę prywatności oraz obowiązek państwa podejmowania środków chroniących dzieci przed przemocą, krzywdzeniem i zaniedbaniem. W praktyce wychowawczej obie zasady mają znaczenie równocześnie. Prywatność nie oznacza konieczności samotnego znoszenia krzywdy, a właściwa reakcja ochronna nie uzasadnia rozpowszechniania historii dziecka wśród przypadkowych odbiorców. Nie należy wymagać od dziecka samodzielnego udowodnienia krzywdy ani konfrontowania go z osobą, której się obawia. Dorośli stosują obowiązujące standardy ochrony i korzystają z właściwych ścieżek pomocy.
+
+### Sześć kart do nauki bez ujawniania osobistych doświadczeń
+
+| Karta | Modelowa sytuacja | Kierunek reakcji |
+|---|---|---|
+| PD7 | Dziecko chce rozmawiać w bezpieczniejszym miejscu. | Wysłuchaj potrzeb i zapewnij właściwe wsparcie. |
+| PD8 | Grupa domaga się publicznego powtórzenia poufnej wiadomości. | Nie wymuszaj ujawniania. |
+| PD9 | Ktoś uzależnia pomoc od okazania dowodów przez dziecko. | Nie przerzucaj na dziecko odpowiedzialności za ochronę. |
+| PD10 | Dorosły proponuje tajemnicę uniemożliwiającą zgłoszenie zagrożenia. | Wyjaśnij granice poufności i zapewnij pomoc. |
+| PD11 | Zgłoszenie ma zostać omówione w całej grupie. | Zachowaj niezbędny zakres informacji i właściwego odbiorcę. |
+| PD12 | Realne zagrożenie ma czekać na zakończenie zajęć. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj trzy modelowe komunikaty dorosłego: potwierdzenie wysłuchania, wyjaśnienie możliwości uzyskania pomocy i wskazanie ochrony prywatności. Nie odgrywaj przemocy, nie zbieraj historii dzieci i nie obiecuj absolutnej tajemnicy. [Wersja Konwencji dla dzieci przygotowana przez UNICEF](https://www.unicef.org/child-rights-convention/convention-text-childrens-version) może służyć jako uzupełniająca lektura. Oceniaj znajomość zasad i bezpieczny sposób komunikacji, nie osobiste przeżycia lub deklaracje wiary.
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego, 1929–1933. [Respect for the human person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html). Odczyt 31.12.2026.
 2. Katechizm Kościoła Katolickiego, 1934–1938. [Equality and differences among men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html). Odczyt 31.12.2026.
 3. ONZ. [Convention on the Rights of the Child](https://www.ohchr.org/sites/default/files/crc.pdf), art. 1–3, 5, 12. Odczyt 31.12.2026.
 4. Rzecznik Praw Dziecka. [Zmiany w telefonie zaufania](https://brpd.gov.pl/2024/04/02/zmiany-w-telefonie-zaufania-numer-800-12-12-12-teraz-tylko-dla-dzieci-i-nastolatkow/). Odczyt 31.12.2026.
+
+5. ONZ. Convention on the Rights of the Child, art. 16 i 19. [Tekst udostępniony przez UNICEF](https://www.unicef.org/child-rights-convention/convention-text), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Niezależna weryfikacja pedagogiczna i prawna otwarta.
 
 Parafrazy, fikcyjne przypadki i grafika autorskie; bez danych osobowych. Niezależna recenzja i testy Moodle pozostają otwarte.
