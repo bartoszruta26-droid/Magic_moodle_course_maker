@@ -171,6 +171,21 @@ Kan. 1001 CIC [11] nakłada na duszpasterzy i osoby bliskie choremu troskę o za
 
 **Warsztat:** opracuj model organizacji informacji o dostępności dobrowolnego wsparcia duszpasterskiego: komu zadać pytanie, jaki zakres informacji jest potrzebny, jak odnotować życzenie osoby i jak uniknąć zastępowania opieki zdrowotnej. Nie nawiązuj rzeczywistych kontaktów, nie przeprowadzaj obrzędów, nie oceniaj stanu chorego. H5P pozostaje powiązany.
 
+## 14. Pracownia K — świadectwo apostolskie i rozwój tradycji
+
+KKK 1510–1513 [12] omawia świadectwo Listu św. Jakuba, rozumienie namaszczenia chorych jako sakramentu oraz rozwój jego praktyki liturgicznej. W katechezie można rozróżnić tekst biblijny, jego interpretację w nauczaniu Kościoła oraz historyczne przemiany form celebracji. Nie należy przenosić wypowiedzi o zbawieniu i umocnieniu na język gwarantowanego wyniku medycznego. Z samej zmiany terminologii historycznej nie wynika, że sakrament jest zarezerwowany wyłącznie dla chwili śmierci. W indywidualnych okolicznościach właściwy duszpasterz wyjaśnia znaczenie i warunki posługi. Osoba chora może oczekiwać zwykłej życzliwej obecności również wtedy, gdy nie prosi o rozmowę duchową.
+
+| Karta | Modelowy komunikat | Odpowiedź wzorcowa |
+|---|---|---|
+| NW55 | Objaśnienie tekstu apostolskiego nazwano prognozą zdrowotną. | Rozróżnij sens teologiczny i medyczny. |
+| NW56 | Historyczną nazwę uznano za jedyny współczesny warunek posługi. | Uwzględnij obecny kontekst nauczania. |
+| NW57 | Osobie narzucono interpretację jej doświadczenia choroby. | Wysłuchaj bez presji. |
+| NW58 | Brak fizycznej poprawy uznano za dowód braku łaski. | Nie przypisuj pewnych sądów o sumieniu lub łasce. |
+| NW59 | Spotkanie edukacyjne nazwano rzeczywistą celebracją. | Zachowaj granice roli katechety. |
+| NW60 | W realnym zagrożeniu oczekuje się na interpretację religijną. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj trzy modelowe objaśnienia: o źródle biblijnym, znaczeniu posługi w nauczaniu katolickim i granicy prognozowania zdrowia. Każde ma pozostawić osobie swobodę wyboru rozmowy. Nie organizuj obrzędów, nie oceniaj choroby i nie zmieniaj leczenia.
+
 ## Źródła
 
 1. KKK. [Skutki sakramentu namaszczenia chorych, 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html). EN, odczyt 30.12.2026.
@@ -194,3 +209,5 @@ Parafrazy, karty, diagram i scenariusz autorskie; recenzja teologiczna i pastora
 10. KKK. [Namaszczenie chorych w ekonomii zbawienia, nr 1506–1507](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne, recenzja teologiczna i pastoralna otwarta.
 
 11. CIC. [Kan. 1001, 1003 i 1006](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kanonistyczna i pastoralna otwarta.
+
+12. KKK. [Namaszczenie chorych w ekonomii zbawienia, nr 1510–1513](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.index.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja teologiczna i pastoralna pozostaje otwarta.
