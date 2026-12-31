@@ -1456,6 +1456,8 @@ Progi są propozycją dydaktyczną, a nie formalnym standardem certyfikacji.
 
 18. NICE. [Hyperparathyroidism (primary): diagnosis, assessment and initial management, NG132, §1.4.1–1.4.4](https://www.nice.org.uk/guidance/ng132/chapter/Recommendations), EN, odczyt 28.12.2026; odsyłacz do wytycznych bez reprodukcji dokumentu.
 
+19. Diagnostic Performances of 18F-Fluorocholine PET/CT as First-Line Functional Imaging Method for Localization of Hyperfunctioning Parathyroid Tissue in Primary Hyperparathyroidism. [PMID 39455347](https://pubmed.ncbi.nlm.nih.gov/39455347/). EN, abstrakt odczyt 31.12.2026.
+
 **Uwaga bibliograficzna:** przed wykorzystaniem w procedurze klinicznej należy sprawdzić aktualność wersji wytycznych, charakterystykę konkretnego radiofarmaceutyku, krajowe przepisy i procedury lokalnej pracowni. Rozdział ma charakter edukacyjny i nie zastępuje aktualnych standardów wykonywania badań w medycynie nuklearnej.
 
 ## 24. Warsztat: cel lokalizacji i rozbieżne wyniki
@@ -1479,4 +1481,19 @@ Wytyczne NICE NG132, §1.4.1–1.4.4, odróżniają przedoperacyjne obrazowanie 
 | SI6 | Karta opisuje faktyczne ciężkie nagłe pogorszenie przed planową konsultacją. | Natychmiast wezwać właściwą pomoc 112/999 w rzeczywistym zagrożeniu. |
 
 [H5P: cztery pola opisu lokalizacji](h5p/05_06_cztery_pola_opisu_lokalizacji.h5p) — klikalna plansza, wybierane etapy, animacja i trzy decyzje z objaśnieniami. Alternatywa: tabela. Ćwiczenie dotyczy fikcyjnych danych i nie dobiera badań ani leczenia. Pakiet content-only; Moodle i recenzja kliniczna otwarte.
+
+## 24.1. Pracownia: jednostka analizy i niezweryfikowane ogniska
+
+W badaniu retrospektywnym [19] dotyczącym lokalizacji nadczynnej tkanki przytarczyc analizowano 80 osób. W porównaniu na poziomie zmian siedmiu ognisk dodatnich w PET nie można było zestawić z histopatologią. Autorzy przedstawili analizę z pominięciem tych ognisk oraz wariant traktujący je jako fałszywie dodatnie, uzyskując odpowiednio PPV 91% i 84%. Obydwie liczby mają odmienne założenia dotyczące danych brakujących. Nie dowodzą, że wszystkie niezweryfikowane ogniska były rzeczywiście błędne. W analizie na poziomie osoby prawidłowe wskazanie wszystkich patologicznych gruczołów odnotowano u 56/80 (70%). Tego odsetka nie należy porównywać bezpośrednio z PPV na poziomie zmiany.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SI7 | 91% PPV nazwano odsetkiem osób z pełną lokalizacją. | Rozdziel jednostki i definicje wyniku. |
+| SI8 | Ognisko bez histopatologii zapisano jako potwierdzone. | Zachowaj status nieweryfikowalny. |
+| SI9 | Wariant niekorzystny nazwano rzeczywistym wynikiem histopatologii. | Odróżnij analizę założeń od obserwacji. |
+| SI10 | Liczbę ognisk utożsamiono z liczbą osób. | Zapisz odrębne mianowniki. |
+| SI11 | Całą kohortę potraktowano jako populację przesiewową. | Uwzględnij wybraną grupę i cel lokalizacji. |
+| SI12 | Wniosek naukowy wykorzystano do samodzielnej kwalifikacji do zabiegu. | Pozostaw decyzję kompetentnemu zespołowi. |
+
+**Warsztat:** oblicz różnicę między raportowanymi PPV (91 − 84 = 7 punktów procentowych). Wyjaśnij różnicę między analizą kompletnego przypadku i analizą przy założeniu niekorzystnym. Przygotuj metrykę źródła, jednostki analizy, standardu odniesienia i niewiadomych. Ćwiczenie nie dobiera badań, nie obejmuje ekspozycji, radiofarmaceutyków ani rzeczywistych danych medycznych. H5P pozostaje powiązany.
 
