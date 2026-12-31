@@ -135,9 +135,24 @@ Mesaroli i wsp. [8] w przeglądzie narracyjnym z systematycznym wyszukiwaniem zi
 
 **Warsztat:** przygotuj tabelę wersji narzędzia, standardu odniesienia, populacji i daty. Nie kopiuj pytań, nie przeprowadzaj badań osób ani nie wyznaczaj leczenia. H5P pozostaje powiązany.
 
+## 3.6. Stacja H — opracowanie narzędzia i późniejsza ocena jego właściwości
+
+Portenoy [9] przedstawił w 2006 r. opracowanie narzędzia przesiewowego ID Pain. W pierwszej wieloośrodkowej grupie 586 osób z bólem przewlekłym innym niż ból głowy analizowano redukcję pozycji i budowanie modelu; kolejne badanie wieloośrodkowe obejmowało 308 osób leczonych przez specjalistów bólu i dotyczyło rzetelności oraz trafności. Autor raportował wskaźniki zgodności predykcyjnej c równe 0,73 i 0,69. Późniejszy przegląd [6] uwzględniał różne właściwości pomiarowe i wykazał ograniczenia dowodów. Opracowanie, ocena w kolejnej grupie i niezależna ocena piśmiennictwa stanowią odrębne etapy. Nie odtwarzamy pozycji narzędzia i nie stosujemy go do klasyfikacji kursantów.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| RB43 | Grupę tworzenia narzędzia nazwano niezależną walidacją. | Rozróżnij etapy projektu. |
+| RB44 | Wskaźnik c 0,73 nazwano 73% rozpoznanych chorób. | Ustal znaczenie raportowanej miary. |
+| RB45 | Wynik uzyskany w poradniach bólu uznano za reprezentatywny dla wszystkich ludzi. | Zachowaj dobór i populację. |
+| RB46 | Przegląd i badanie pierwotne dodano do jednej liczby osób. | Sprawdź możliwość pokrywania danych. |
+| RB47 | Różnicę c przypisano zmianie stanu zdrowia. | Dotyczy charakterystyki modelu, nie efektu klinicznego. |
+| RB48 | W ćwiczeniu przepisuje się chronione pytania. | Posługuj się abstrakcyjną metryką i odsyłaczem. |
+
+**Warsztat:** przygotuj schemat etapów opracowania narzędzia i oceny w kolejnej grupie. Różnica wskaźników 0,73 − 0,69 = 0,04 nie jest różnicą odsetka chorób. Wskaż ograniczenia porównania. Bez ustalania progów, testów na osobach lub decyzji terapeutycznych. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB42. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
+[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB48. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
 
 Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpiecznego przekazania. Uczestnik poprawia błędny opis zamiast dopisywać diagnozę. Docelowy zakres pracowni: 2500–3500 słów; co najmniej połowa praktyki. Niezależna recenzja reumatologiczna i dydaktyczna przed publikacją.
 
@@ -156,5 +171,7 @@ Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpieczne
 7. Joint European Academy of Neurology-European Pain Federation-Neuropathic Pain Special Interest Group of the International Association for the Study of Pain guidelines on neuropathic pain assessment. 2023. [PMID 37253688](https://pubmed.ncbi.nlm.nih.gov/37253688/). Odczyt obu źródeł 31.12.2026.
 
 8. Mesaroli G, Perruccio AV, Davidge KM, Stinson J. Maintaining validity of neuropathic pain screening tools over time: challenges and opportunities. J Patient Rep Outcomes. 2026;10:139. [PMID 42243582](https://pubmed.ncbi.nlm.nih.gov/42243582/). Odczyt 31.12.2026.
+
+9. Portenoy R. Development and testing of a neuropathic pain screening questionnaire: ID Pain. Curr Med Res Opin. 2006;22(8):1555–1565. [PMID 16870080](https://pubmed.ncbi.nlm.nih.gov/16870080/), DOI 10.1185/030079906X115702. Odczyt 31.12.2026.
 
 Parafrazy, siatki, karty, grafiki i animacja autorskie; bez reprodukcji skal i materiałów pacjentów.
