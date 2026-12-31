@@ -100,11 +100,26 @@ Przegląd systematyczny dotyczący narzędzi identyfikowania trudności rozwojow
 
 **Warsztat:** opracuj tabelę porównawczą dwóch wymyślonych formularzy: wersja, zakres językowy, cel, podstawa i nieustalone elementy. 52/2078 ≈ 2,5% to udział włączonych artykułów w zapisach wyszukiwania tego przeglądu, nie skuteczność przesiewu. Nie reprodukuj żadnego narzędzia. H5P pozostaje powiązany.
 
+### Stacja F — rozróżnienie badań, narzędzi i punktów końcowych
+
+Rah i wsp. [9] w przeglądzie z metaanalizą uwzględnili 56 badań, 17 narzędzi przesiewowych i 61 wyników. Zbiorcze oszacowania czułości i swoistości wynosiły odpowiednio 0,75 i 0,76, lecz badania znacznie różniły się między sobą. Czułość dotyczy osób spełniających określony warunek odniesienia, swoistość osób niespełniających tego warunku; żadna z nich nie jest prawdopodobieństwem diagnozy u konkretnego dziecka. Nie przenosimy zbiorczego oszacowania na dowolną wersję narzędzia lub populację.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WR31 | 61 wyników nazwano 61 dziećmi. | Rozdziel jednostki projektu. |
+| WR32 | Czułość 0,75 przypisano każdemu narzędziu. | Zachowaj poziom agregacji i heterogeniczność. |
+| WR33 | Swoistość nazwano prawdopodobieństwem rozpoznania u osoby. | Rozróżnij mianowniki. |
+| WR34 | Ustalenie obaw opiekuna zastąpiło ocenę specjalisty. | Zachowaj odrębne informacje. |
+| WR35 | Zbiorczy wynik przeglądu użyto do klasyfikacji fikcyjnego dziecka. | Nie stosuj go jako progu. |
+| WR36 | Realne zagrożenie ma czekać na uzupełnienie rekordu. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj cztery pola porównania dwóch wymyślonych publikacji: narzędzie, populacja, porównanie i wynik. Jedna publikacja opisuje 10 miar z pięciu badań; druga pięć miar z trzech badań. Nie dodawaj ich bez sprawdzenia nakładania się źródeł. Nie reprodukuj skal, nie oceniaj rzeczywistych dzieci. H5P pozostaje powiązany.
+
 ## 2.4.3. Przypadek i samoocena
 
 **Ćwiczenie:** w 16 fikcyjnych kartach 12 zawiera czas, 10 źródło i osiem oba. Obie informacje: 50%; co najmniej jedna: 87,5%. Dwie karty nie zawierają żadnej. Jest to miara kompletności dokumentacji, nie odsetek dzieci z zaburzeniami rozwoju. W kolejnej karcie opisz pytanie o kontekst, preferowaną formę rozmowy i właściwego adresata pytania. Nie przeprowadzaj zadań rozwojowych na osobach.
 
-[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Nie ocenia się osób ani rodziny; oceniamy wyłącznie fikcyjną dokumentację. Docelowo 2500–3500 słów, minimum połowa praktyki. Recenzja pediatryczna otwarta.
 
@@ -123,3 +138,5 @@ EN, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukc
 7. Sheldrick RC, Neger EN, Perrin EC. Concerns about development, behavior, and learning among parents seeking pediatric care. J Dev Behav Pediatr. 2012;33(2):156–160. [PMID 22183104](https://pubmed.ncbi.nlm.nih.gov/22183104/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3272101/), DOI 10.1097/DBP.0b013e3182420f4a. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 8. Developmental screening tools for identification of children with developmental difficulties in high-income countries: a systematic review. [PMID 39816889](https://pubmed.ncbi.nlm.nih.gov/39816889/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. Rah SS, Jung M, Lee K i wsp. Systematic Review and Meta-analysis: Real-World Accuracy of Children's Developmental Screening Tests. J Am Acad Child Adolesc Psychiatry. 2023;62(10):1095–1109. [PMID 36592715](https://pubmed.ncbi.nlm.nih.gov/36592715/), DOI 10.1016/j.jaac.2022.12.014. Korea Południowa, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
