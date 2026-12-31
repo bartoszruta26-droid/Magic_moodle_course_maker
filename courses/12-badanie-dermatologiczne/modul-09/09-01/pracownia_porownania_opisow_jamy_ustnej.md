@@ -74,9 +74,24 @@ Patel i wsp. [3] przeanalizowali w Nowej Zelandii wcześniejsze skierowania doty
 
 **Warsztat:** w 20 fikcyjnych parach dokumentów neutralnych symboli zgodność zapisów wynosi 13/20 = 65%. Nie jest to wynik badań medycznych. Podaj licznik, mianownik, kryterium oraz ograniczenie. Nie oglądaj jamy ustnej uczestników, nie pobieraj materiału i nie wybieraj leczenia.
 
+## Stanowisko F. Kompletność skierowania a zgodność rozpoznań
+
+W brazylijskim badaniu Mendez i wsp. [4] odszukano dane dotyczące 8168 materiałów przekazanych do badania histopatologicznego, a po zastosowaniu zasad włączenia analizowano 5368 przypadków. Autorzy ocenili zgodność kategorii rozpoznania oraz kompletność formularzy, raportując zróżnicowanie między kategoriami zmian. Opis tych dwóch miar wymaga zachowania ich osobnych mianowników. Kompletność formularza nie potwierdza automatycznie poprawności rozpoznania, a niekompletny formularz nie dowodzi określonej etiologii zmiany. Wyniki nie stanowią instrukcji pobierania materiału ani kwalifikacji do badania.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| JU19 | Wszystkie odnalezione rekordy uznano za analizowane przypadki. | Rozdziel etapy włączenia. |
+| JU20 | Liczba materiałów została nazwana liczbą osób. | Ustal jednostkę. |
+| JU21 | Pełny formularz uznano za dowód rozpoznania. | Oddziel kompletność i trafność. |
+| JU22 | Dane dla jednej kategorii przeniesiono na wszystkie zmiany. | Zachowaj zakres. |
+| JU23 | Brak lokalizacji uzupełniono domysłem. | Oznacz niewiadomą. |
+| JU24 | W ramach kursu proponuje się pobranie materiału. | Poprzestań na fikcyjnych dokumentach. |
+
+**Warsztat:** 5368/8168 ≈ 65,7% liczbowego stosunku włączonych przypadków do zebranych rekordów materiału; nie jest to odsetek poprawnych diagnoz ani osób z określoną zmianą. Zapisz jednostki, zakres selekcji i rodzaj porównania. Nie wykonuj oględzin, nie fotografuj uczestników i nie dobieraj leczenia.
+
 ## H5P
 
-[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU18. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU24. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
@@ -85,5 +100,7 @@ Patel i wsp. [3] przeanalizowali w Nowej Zelandii wcześniejsze skierowania doty
 2. Zadik Y, Orbach H, Panzok A, Smith Y, Czerninski R. Evaluation of oral mucosal diseases: inter- and intra-observer analyses. J Oral Pathol Med. 2012;41(1):68–72. [PMID 21883487](https://pubmed.ncbi.nlm.nih.gov/21883487/), DOI 10.1111/j.1600-0714.2011.01070.x. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji fotografii.
 
 3. Patel KJ, De Silva HL, Tong DC, Love RM. Concordance between clinical and histopathologic diagnoses of oral mucosal lesions. J Oral Maxillofac Surg. 2011;69:125–133. [PMID 20971541](https://pubmed.ncbi.nlm.nih.gov/20971541/), DOI 10.1016/j.joms.2010.07.075. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
+4. Mendez M, Haas AN, Rados PV, Sant'ana Filho M, Carrard VC. Agreement between clinical and histopathologic diagnoses and completeness of oral biopsy forms. Braz Oral Res. 2016;30:e94. [PMID 27556681](https://pubmed.ncbi.nlm.nih.gov/27556681/), DOI 10.1590/1807-3107BOR-2016.vol30.0094. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
 
 Oryginalny rozdział i pliki głównej gałęzi zachowano. Grafika i przypadki autorskie; recenzja kliniczna pozostaje otwarta.
