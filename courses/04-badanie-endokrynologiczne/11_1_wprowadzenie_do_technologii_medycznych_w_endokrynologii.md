@@ -162,6 +162,21 @@ W niezależnej ocenie 19 urządzeń POCT do oznaczania HbA1c [13] pięć spełni
 
 **Ćwiczenie:** oblicz odsetki 5/19, 5/19 i 9/19, odpowiednio około 26,3%, 26,3% i 47,4%. Suma zaokrąglonych do całkowitych odsetków może wynosić 99%, mimo pełnego zestawu. Uzupełnij fikcyjną metrykę: model, wersja, zakres rzeczywistej oceny i status dowodu. Nie przeprowadzaj pomiarów. H5P pozostaje powiązany.
 
+## 12. Pracownia K — odchylenie zmienne w czasie i wersja źródła
+
+Paknikar i wsp. [14] przez trzy lata porównywali cztery metody HbA1c, w tym dwie metody POCT i dwie laboratoryjne. Mimo wysokich korelacji między metodami autorzy odnotowali różnice, których kierunek lub wielkość zmieniały się w czasie. Korelacja nie dowodzi wymienności wyników, a porównanie z jednym punktem odniesienia nie daje gwarancji utrzymania tej samej zgodności przez lata. W dokumentacji należy zachować rzeczywistą historię źródła. Równie ważna jest aktualność publikacji: errata do opracowania [13,15] skorygowała m.in. zdanie wynikowe i tytuł; w poprzedniej pracowni wykorzystano już poprawione liczebności. Nie stosujemy obliczeń do korekty indywidualnych wyników klinicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TE37 | Cztery metody opisano jako cztery osoby. | Rozdziel jednostki. |
+| TE38 | Wysoką korelację uznano za pełną zgodność. | Uwzględnij różnice i zakres. |
+| TE39 | Jednorazowe porównanie uznano za trwałą gwarancję. | Zachowaj datę i warunki odniesienia. |
+| TE40 | Erratę pominięto w metryce źródła. | Zapisz poprawioną wersję i datę. |
+| TE41 | Nieznaną metodę zastąpiono domysłem. | Oznacz brak. |
+| TE42 | Modelowa różnica ma ustalić dawkę leku. | Wymagana ocena uprawnionego zespołu. |
+
+**Ćwiczenie:** w fikcyjnych seriach z dwóch okresów odchylenia wynoszą +2 i −2 jednostki umowne. Średnia różnica jest zerowa, lecz odchylenia nie są zerowe. Nie wyznaczaj klinicznych poprawek. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. Parlament Europejski i Rada. Rozporządzenie (UE) 2017/746, art. 56 i zał. XIII. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2017/746).
@@ -185,3 +200,6 @@ Dostęp 24.12.2026 oraz 30.12.2026. Recenzja kliniczna, laboratoryjna i import M
 12. Ursem SR, Boelen A, Hillebrand JJ i wsp. How low can we (reliably) go? A method comparison of thyroid-stimulating hormone assays with a focus on low concentrations. Eur Thyroid J. 2023;12(5):e230123. [PMID 37552779](https://pubmed.ncbi.nlm.nih.gov/37552779/), DOI 10.1530/ETJ-23-0123. EN/Holandia; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 13. Challenges in Hb A1c Point-of-Care Testing: Only 5 of 19 Hb A1c Point-of-Care Devices Meet IFCC and NGSP Certification Criteria on Independent Evaluation. [PMID 40415568](https://pubmed.ncbi.nlm.nih.gov/40415568/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja laboratoryjna otwarta.
+
+14. Paknikar S, Sarmah R, Sivaganeshan L i wsp. Long-Term Performance of Point-of-Care Hemoglobin A1c Assays. J Diabetes Sci Technol. 2016;10(6):1308–1315. [PMID 27113451](https://pubmed.ncbi.nlm.nih.gov/27113451/), DOI 10.1177/1932296816645362.
+15. Correction to: Challenges in Hb A1c Point-of-Care Testing. Clin Chem. 2025;71(8):922. [Errata wydawcy](https://academic.oup.com/clinchem/article/71/8/922/8182654), DOI 10.1093/clinchem/hvaf075. EN, odczyt 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
