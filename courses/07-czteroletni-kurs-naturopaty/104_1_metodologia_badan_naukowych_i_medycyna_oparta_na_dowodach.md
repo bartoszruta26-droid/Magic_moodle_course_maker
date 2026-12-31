@@ -107,7 +107,7 @@ CONSORT 2025, punkt 14 [5], wymaga opisania wcześniej określonych wyników gł
 
 **Ćwiczenie:** fikcyjne pary wyników A: (2,4), (5,6), (7,7). Średnia wartości końcowych wynosi 17/3 ≈ 5,67, natomiast średnia zmian 3/3 = 1. Obliczenia mają różne znaczenie. Przygotuj cztery pola metryki wyniku, wskaż dane brakujące i zapisz zakres wniosku.
 
-[H5P — cztery pola opisu badania](h5p/104_01_cztery_pola_opisu_badania.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: karty EB1–EB30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola opisu badania](h5p/104_01_cztery_pola_opisu_badania.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: karty EB1–EB36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 ## 9. Pracownia E — ślad zmian protokołu i analizy
 
@@ -169,6 +169,21 @@ CONSORT 2025, punkt 5a [11], wskazuje potrzebę ujawnienia finansowania i innych
 
 **Warsztat:** w dziewięciu fikcyjnych dossier siedem zawiera nazwę finansującego, pięć opisuje jego rolę, cztery oba pola. Kompletność obu: 4/9 ≈ 44,4%, co najmniej jednego: 8/9 ≈ 88,9%. Nie jest to odsetek wiarygodnych wyników. Opracuj porównanie dwóch metryk i wskaż jedno pytanie do wyjaśnienia. H5P pozostaje powiązany.
 
+## 13. Pracownia I — konflikty interesów, zakres i ograniczenia ujawnienia
+
+CONSORT 2025, punkt 5b [13], dotyczy ujawniania konfliktów interesów autorów publikacji oraz sposobów ograniczania wpływu tych okoliczności na badanie. SPIRIT 2025, punkt 7b [14], odnosi się do planowania badania, głównych badaczy i członków odpowiednich komitetów. Konflikt oznacza ryzyko niepożądanego wpływu interesu pobocznego, a nie dowód popełnionego nadużycia. Ujawnienie może dotyczyć powiązań finansowych i pozafinansowych; nie jest tożsamością z finansowaniem samego projektu. Ocena metod powinna nadal opierać się na dowodach, a nie na przypisywaniu autorom motywów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| EB31 | Informację o finansowaniu projektu uznano za pełne deklaracje autorów. | Sprawdź odrębne zakresy ujawnień. |
+| EB32 | Brak sekcji deklaracji opisano jako „brak konfliktu”. | Rozdziel brak informacji i wyraźną deklarację. |
+| EB33 | Ujawnione powiązanie nazwano dowodem sfałszowania danych. | Rozróżnij ryzyko i udokumentowane działanie. |
+| EB34 | Zaplanowane ograniczenie wpływu uznano za potwierdzone wykonanie. | Porównaj protokół i raport. |
+| EB35 | Powiązania pozafinansowe z góry pominięto. | Oceń zakres ujawnienia i znaczenie w kontekście. |
+| EB36 | Z deklaracji wyprowadzono wniosek o skuteczności terapii. | Zachowaj niezależną ocenę metod i wyniku. |
+
+**Warsztat:** w 16 syntetycznych raportach 10 zawiera wyraźne deklaracje wszystkich autorów, sześć opis zabezpieczeń, cztery oba pola. Kompletność obu pól to 25%, a co najmniej jednego 75%. To cechy dokumentacji, nie odsetek uczciwych autorów ani badań bez błędu. Zapisz zakres, datę, wersję i nieustalone elementy, bez pozyskiwania danych osobowych. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. SPIRIT–CONSORT. SPIRIT 2025 and CONSORT 2025 Statements [Internet]. [cyt. 24.12.2026]. https://www.consort-spirit.org/published-statements
@@ -188,5 +203,8 @@ CONSORT 2025, punkt 5a [11], wskazuje potrzebę ujawnienia finansowania i innych
 
 11. CONSORT 2025. [Item 5a: Sources and roles](https://www.consort-spirit.org/item5a-sourcesoffunding).
 12. SPIRIT 2025. [Item 3c: Role of sponsor and funders](https://www.consort-spirit.org/item3c-roleofsponsorandfunders). EN, odczyt 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
+
+13. CONSORT 2025. [Item 5b: Conflicts of interest](https://www.consort-spirit.org/item5b-manuscriptauthors).
+14. SPIRIT 2025. [Item 7b: Conflicts of interest](https://www.consort-spirit.org/item7b-conflictsofinterest). EN, odczyt 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
 
 **Status:** opracowanie praktyczne do niezależnego audytu metodologicznego i importu Moodle.
