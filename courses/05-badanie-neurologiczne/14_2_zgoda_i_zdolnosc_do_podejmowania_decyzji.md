@@ -1314,6 +1314,23 @@ Dobra praktyka łączy ochronę pacjenta przed szkodą z poszanowaniem jego auto
 
 ---
 
+## 24a. Pracownia danych: zakres dowodów o wspieraniu decyzji
+
+Stipinovich, Tönsing i Dada [19] przeprowadzili przegląd mapujący strategii wspierania podejmowania decyzji przez osoby z afazją po udarze. Z początkowej puli 955 publikacji włączyli 16 artykułów dotyczących lat 1998–2021. Autorzy odnotowali, że badania koncentrowały się przede wszystkim na określonych rodzajach decyzji, związanych między innymi z planowaniem wypisu i zgodą na udział w badaniu naukowym. Wskazali potrzebę dalszych badań skuteczności różnych sposobów wsparcia i ich zastosowania w szerszym zakresie decyzji. Nie należy traktować częstości omawiania strategii jako dowodu jej skuteczności ani rozstrzygać zdolności konkretnej osoby na podstawie samego rozpoznania afazji.
+
+| Karta | Materiał modelowy | Kierunek rozwiązania |
+|---|---|---|
+| ZD7 | 955 znalezionych artykułów nazwano 955 badaniami włączonymi. | Rozdziel etapy selekcji. |
+| ZD8 | Przegląd mapujący przedstawiono jako metaanalizę efektów. | Rozpoznaj cel i metodę publikacji. |
+| ZD9 | Najczęściej opisaną strategię uznano za najskuteczniejszą. | Odróżnij częstość raportowania od efektu. |
+| ZD10 | Wsparcie komunikacji nazwano zastąpieniem decyzji osoby. | Rozróżnij role i autorstwo wyboru. |
+| ZD11 | Wyniki dotyczące wypisu przeniesiono na każdy rodzaj zgody. | Uwzględnij zakres decyzji. |
+| ZD12 | W realnym nagłym zagrożeniu oczekuje się na wypełnienie karty. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki: decyzja, rodzaj dostępnego wsparcia, autor wypowiedzi i pozostająca niewiadoma. Uzasadnij odrębność tych pól. Nie przeprowadzaj badania zdolności do decyzji u uczestników i nie ustalaj progów. H5P pozostaje powiązany.
+
+Źródło: [Stipinovich i wsp., PMID 37408384](https://pubmed.ncbi.nlm.nih.gov/37408384/), odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie zastępuje polskiego prawa i właściwego postępowania klinicznego.
+
 ## 25. Bibliografia i źródła
 
 ### 25.1. Akty prawne i źródła urzędowe
