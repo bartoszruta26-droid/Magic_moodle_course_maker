@@ -1184,6 +1184,21 @@ Pracujemy na syntetycznej metryce raportu i dwóch już zapisanych obserwacjach.
 
 [H5P: cztery pola porównywalności równowagi](h5p/06_05_cztery_pola_porownywalnosci_rownowagi.h5p) — numerowana plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. [Abstrakt badania](https://pubmed.ncbi.nlm.nih.gov/14966723/) odczytano 28.12.2026. Pakiet content-only do pilotażu, recenzja kliniczna i renderer pozostają otwarte.
 
+### Stacja 6. Wykrywalna zmiana i zakres powtarzalności
+
+W badaniu metodologicznym instrumentowanej wersji mCTSIB [21] analizowano powtarzalność pomiaru, błąd standardowy i minimalną wykrywalną zmianę u 20 zdrowych osób starszych. Dwa pomiary przeprowadzono w obrębie jednej sesji, a oszacowania zależały od badanego warunku. Nie dowodzi to identycznej powtarzalności po miesiącu, w innej populacji, na innym urządzeniu ani w odmiennym protokole. Minimalna wykrywalna zmiana dotyczy niepewności pomiaru w określonym badaniu, a nie automatycznie zmiany ważnej dla osoby lub rozpoznania przyczyny zaburzenia. Pracujemy na fikcyjnych zapisach, bez wykonywania prób i bez stosowania progów do indywidualnej oceny.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| RS7 | Powtórzenie w jednej sesji utożsamiono z obserwacją po miesiącu. | Rozdziel odstępy czasu. |
+| RS8 | Miary błędu jednego warunku przeniesiono na wszystkie pozostałe. | Zachowaj warunek i urządzenie. |
+| RS9 | Wykrywalną zmianę nazwano zmianą ważną klinicznie. | Rozdziel właściwości pomiarowe i znaczenie dla osoby. |
+| RS10 | Wyniki zdrowych osób starszych rozszerzono na każdą populację. | Wskaż ograniczenie populacji. |
+| RS11 | Rozrzutu pomiarów nie opisano, lecz ogłoszono poprawę. | Zaznacz brak danych. |
+| RS12 | Nagłe rzeczywiste pogorszenie ma czekać na porównanie dokumentów. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki wyników: A i B dla tego samego warunku i urządzenia, C dla innej wersji urządzenia, D bez daty. Wskaż parę z najlepiej udokumentowanym kontekstem, nie przypisując jej automatycznie zgodności lub poprawy. W tabeli osobno zapisz protokół, punkt czasowy, źródło oceny błędu i granicę wniosku. Nie testuj uczestników, nie wykonuj prób prowokacyjnych i nie oceniaj indywidualnego ryzyka upadku.
+
 ## 23. Pytania kontrolne z odpowiedziami
 
 ### Pytanie 1
@@ -1370,6 +1385,8 @@ W przypadku nagłej niestabilności, nowych objawów ogniskowych, zaburzeń świ
 
 20. American Physical Therapy Association, Academy of Neurologic Physical Therapy. **Vestibular EDGE Taskforce: recommendations for use of the Clinical Test of Sensory Interaction and Balance.**  
     https://www.neuropt.org/practice-resources/anpt-clinical-practice-guidelines
+
+21. **Test-Retest Reliability and Minimal Detectable Change of the Instrumented Modified Clinical Test of Sensory Interaction on Balance in Healthy, Older Adults.** [PMID 32618856](https://pubmed.ncbi.nlm.nih.gov/32618856/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
 
 ### Uwagi do korzystania ze źródeł
 
