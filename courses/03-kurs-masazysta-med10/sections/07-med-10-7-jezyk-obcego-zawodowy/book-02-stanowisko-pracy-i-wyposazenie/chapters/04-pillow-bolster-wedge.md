@@ -70,9 +70,33 @@ flowchart TD
 
 Alternatywa tekstowa: najpierw ustal nazwę, potem opis, stan informacji i preferencję. Schemat nie jest instrukcją użycia.
 
+## 4.1. Pracownia C — inwentaryzacja i informacja niepoliczalna
+
+Cambridge English Grammar Today [5,6] rozróżnia rzeczowniki policzalne i niepoliczalne oraz konstrukcje opisujące obecność przedmiotu. W angielskim gabinetowym **a pillow, two pillows** oznacza policzalne egzemplarze, natomiast **equipment** i **information** występują zwykle jako rzeczowniki niepoliczalne. W formalnym opisie używamy „there is” przy jednym egzemplarzu i „there are” przy liczbie mnogiej. Nie należy jednak utożsamiać braku informacji z brakiem sprzętu lub potwierdzeniem jego stanu.
+
+| Autorski przykład EN | PL |
+|---|---|
+| There is a wedge in the catalogue. | W katalogu jest klin. |
+| There are two bolsters on the list. | Na liście są dwa wałki. |
+| There is no information about the cover. | Brakuje informacji o pokrowcu. |
+| There are three items in the inventory. | W spisie są trzy przedmioty. |
+| Are there any instructions? | Czy są jakieś instrukcje? |
+| Is the information current? | Czy informacja jest aktualna? |
+
+| Karta | Materiał do poprawy | Odpowiedź wzorcowa |
+|---|---|---|
+| PB7 | There are a pillow. | There is a pillow. |
+| PB8 | There is two bolsters. | There are two bolsters. |
+| PB9 | Two informations. | Two pieces of information. |
+| PB10 | An equipment. | A piece of equipment. |
+| PB11 | No information means no damage. | Missing information does not confirm the condition. |
+| PB12 | The list proves suitability. | The list does not confirm suitability. |
+
+**Dialog:** „Are there any instructions for the bolster?” — „The list contains no information about the instructions.” — „Thank you. We need to check the source.” Przetłumacz wypowiedzi i wskaż, w której wypowiedzi rozpoznano brak informacji, a nie brak instrukcji. Opracuj listę trzech fikcyjnych przedmiotów z liczbą, opisem i statusem danych. Nie kontroluj fizycznie wyposażenia ani nie dobieraj go do osoby.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB6. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
+[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB12. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
 
 Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów. Dalszy cel 2500–3500 słów, co najmniej połowa ćwiczeń. Nie należy traktować tego kursu jako państwowego potwierdzenia kwalifikacji.
 
@@ -82,6 +106,9 @@ Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów
 2. Cambridge Dictionary. [Bolster](https://dictionary.cambridge.org/dictionary/english/bolster).
 3. Cambridge Dictionary. [Wedge](https://dictionary.cambridge.org/dictionary/english/wedge).
 4. Cambridge English Grammar Today. [Requests](https://dictionary.cambridge.org/grammar/british-grammar/requests).
+
+5. Cambridge English Grammar Today. [There is, there’s and there are](https://dictionary.cambridge.org/grammar/british-grammar/is-and-are).
+6. Cambridge English Grammar Today. [Nouns: countable and uncountable](https://dictionary.cambridge.org/grammar/british-grammar/nouns-uncountable-and-countable).
 
 EN, odczyt 31.12.2026. Parafrazy, tłumaczenia, przykłady, karty i dialogi autorskie. Nieadekwatny ogólny szablon masażu zastąpiono specjalistycznym materiałem językowym. 
 
