@@ -141,6 +141,21 @@ KKK 1503–1505 [9] przedstawia uzdrowienia dokonane przez Jezusa jako wyraz wsp
 
 **Warsztat:** opracuj jeden fikcyjny komunikat o nadziei, który nie zawiera prognozy ani gwarancji. Następnie zapisz sposób okazania troski osobie, która nie życzy sobie rozmowy duchowej. Nie organizuj obrzędów, nie oceniaj realnego chorego i nie modyfikuj leczenia. H5P pozostaje powiązany.
 
+## 12. Pracownia I — współczucie i służba wobec osoby chorej
+
+KKK 1506–1507 [10] opisuje udział uczniów Chrystusa w Jego posłudze współczucia oraz kontynuację tej misji w życiu Kościoła. W świetle kolejnych numerów Katechizmu nie stanowi to obietnicy ustąpienia każdej choroby. W katechezie warto przedstawiać duchową troskę jako służbę osobie, a nie mechanizm gwarantujący wynik zdrowotny. Służba obejmuje gotowość wysłuchania, poszanowanie wyboru i współpracę z właściwymi osobami. Nie oceniamy wiary pacjenta na podstawie zmiany jego objawów ani nie przypisujemy katechecie kompetencji do diagnozy lub leczenia.
+
+| Karta | Modelowy komunikat | Odpowiedź wzorcowa |
+|---|---|---|
+| NW43 | Obecność przy chorej osobie nazwano niewystarczającą bez publicznego świadectwa. | Zachowaj dobrowolność i prywatność. |
+| NW44 | Misję uczniów utożsamiono z gwarancją uzdrowienia ciała. | Rozróżnij naukę teologiczną i rokowanie. |
+| NW45 | Osoba odmawia rozmowy duchowej, lecz chce zwykłej pomocy. | Uszanuj zakres prośby. |
+| NW46 | Za brak poprawy obwiniono podopiecznego. | Nie oceniaj jego sumienia ani winy. |
+| NW47 | Wsparcie ma zastępować plan leczenia. | Zachowaj właściwe role. |
+| NW48 | W faktycznym nagłym zagrożeniu oczekuje się na obrzęd. | Natychmiast wezwać właściwą pomoc. |
+
+**Warsztat:** przygotuj dwa fikcyjne komunikaty: jeden dla osoby proszącej o rozmowę o nadziei, drugi dla osoby proszącej tylko o praktyczne wsparcie. W każdym wskaż dobrowolność, możliwość odmowy, granicę odpowiedzialności oraz właściwy kontakt. Nie wykonuj rzeczywistych obrzędów, nie wydawaj rokowań. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK. [Skutki sakramentu namaszczenia chorych, 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html). EN, odczyt 30.12.2026.
@@ -160,3 +175,5 @@ Parafrazy, karty, diagram i scenariusz autorskie; recenzja teologiczna i pastora
 8. KKK. [Article 5, nr 1499](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5.index.html) i [podstawy, nr 1500–1501](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
 
 9. KKK. [Christ the physician, nr 1503–1505](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
+
+10. KKK. [Namaszczenie chorych w ekonomii zbawienia, nr 1506–1507](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne, recenzja teologiczna i pastoralna otwarta.
