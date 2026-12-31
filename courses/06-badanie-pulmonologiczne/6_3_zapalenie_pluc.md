@@ -89,7 +89,22 @@ Bruns i wsp. [6] obserwowali 119 hospitalizowanych osób z pozaszpitalnym zapale
 
 **Warsztat:** w 25 fikcyjnych raportach 18 wskazuje datę, 17 źródło, 13 obie informacje; kompletność obu pól: 52%, tylko data: pięć, tylko źródło: cztery, żadne: trzy. Nie są to dane z badania [6]. Opracuj krótką notę z trzema perspektywami i ograniczeniami porównania. Nie badaj osób, nie interpretuj indywidualnych wyników klinicznych, nie zmieniaj leczenia.
 
-[H5P — cztery pola opisu przebiegu](h5p/06_03_cztery_pola_przebiegu_zapalenia_pluc.h5p): trzy pytania z objaśnieniami i autorska czteroklatkowa infografika GIF (3,2 s, bez pętli). Alternatywa tekstowa: data, źródło, wynik i ograniczenie; karty ZP1–ZP6. Pakiet content-only, wymaga bibliotek z manifestu. Import i dostępność w Moodle pozostają do sprawdzenia. Grafika SVG własna.
+[H5P — cztery pola opisu przebiegu](h5p/06_03_cztery_pola_przebiegu_zapalenia_pluc.h5p): trzy pytania z objaśnieniami i autorska czteroklatkowa infografika GIF (3,2 s, bez pętli). Alternatywa tekstowa: data, źródło, wynik i ograniczenie; karty ZP1–ZP12. Pakiet content-only, wymaga bibliotek z manifestu. Import i dostępność w Moodle pozostają do sprawdzenia. Grafika SVG własna.
+
+## 7.1. Stacja F — ustępowanie objawów a powrót do codzienności
+
+W badaniu Marrie i wsp. [7] uczestniczyło 399 osób leczonych ambulatoryjnie z powodu pozaszpitalnego zapalenia płuc. Autorzy śledzili zmiany pięciu zgłaszanych objawów, w tym zmęczenia i kaszlu. Według przyjętej definicji 67% analizowanych osób osiągnęło ustąpienie objawów do 14. dnia. Mediana czasu powrotu do pracy wynosiła sześć dni, lecz jest to osobny punkt końcowy i nie oznacza ustąpienia choroby ani gotowości każdej osoby do aktywności. Badanie z 2004 r. dotyczy konkretnej populacji, nie jest współczesnym harmonogramem leczenia ani instrukcją samooceny. Zachowujemy datę pomiaru, definicję wyniku i zgłoszone przez osobę trudności.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| ZP7 | Medianę powrotu do pracy nazwano datą powrotu wszystkich. | Rozróżnij statystykę i indywidualny przebieg. |
+| ZP8 | Ustąpienie objawów według skali uznano za potwierdzenie prawidłowego RTG. | Rozdziel punkty końcowe. |
+| ZP9 | Liczebność zapisów w kolejnych dniach uznano za odrębne osoby. | Zachowaj powiązanie czasowe. |
+| ZP10 | Dawny wynik przedstawiono jako zalecenie aktualnej terapii. | Ustal datę i rodzaj materiału. |
+| ZP11 | Brak odpowiedzi w późniejszym raporcie nazwano brakiem dolegliwości. | Zapisz niewiadomą. |
+| ZP12 | Rzeczywiste nagłe pogorszenie ma czekać na kolejny planowy raport. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj dwa fikcyjne opisy tego samego okresu: relację o funkcjonowaniu i zapis z konsultacji. Oddziel czas, źródło, wynik i ograniczenie. Nie odtwarzaj skali badawczej ani nie ustalaj terminu powrotu do aktywności. H5P pozostaje powiązany.
 
 ## Bibliografia
 
@@ -102,3 +117,5 @@ Bruns i wsp. [6] obserwowali 119 hospitalizowanych osób z pozaszpitalnym zapale
 Dostęp: 24.12.2026. Do niezależnej recenzji pulmonologicznej i próby importu Moodle.
 
 6. Bruns AHW, Oosterheert JJ, El Moussaoui R, Opmeer BC, Hoepelman AIM, Prins JM. Pneumonia recovery; discrepancies in perspectives of the radiologist, physician and patient. J Gen Intern Med. 2010;25(3):203–206. [PMID 19967464](https://pubmed.ncbi.nlm.nih.gov/19967464/); [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2839328/). DOI 10.1007/s11606-009-1182-7. Odczyt 31.12.2026; odsyłacz bez reprodukcji, autorskie ćwiczenia.
+
+7. Marrie TJ, Beecroft MD, Herman-Gnjidic Z. Resolution of symptoms in patients with community-acquired pneumonia treated on an ambulatory basis. J Infect. 2004;49(4):302–309. [PMID 15474628](https://pubmed.ncbi.nlm.nih.gov/15474628/), DOI 10.1016/j.jinf.2003.11.013. Kanada, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
