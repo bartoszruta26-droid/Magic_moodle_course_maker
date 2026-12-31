@@ -96,6 +96,21 @@ Podręcznik [OpenStax, Introduction to Philosophy, §2.4](https://openstax.org/b
 
 **Warsztat:** przeanalizuj fikcyjny cytat „Plan będzie dostępny” z pominiętym warunkiem „jeżeli zakończy się sprawdzenie”. Odtwórz zakres zdania i sporządź dwa zapisy: jeden o twierdzeniu źródłowym, drugi o aktualnym statusie weryfikacji. Nie zmieniaj logiki ani punktacji lekcji. Dotychczasowy H5P pozostaje powiązany. Źródło EN, odczyt 30.12.2026; parafraza i ćwiczenia autorskie.
 
+## Dodatkowy wybór G: siła wniosku a rodzaj rozumowania
+
+[OpenStax, Introduction to Philosophy, §5.4](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences) rozróżnia dedukcję, indukcję i abdukcję. W poprawnej dedukcji prawdziwość przesłanek zapewnia prawdziwość wniosku; sama forma nie wykazuje jednak, że przesłanki rzeczywiście są prawdziwe. Indukcja wykorzystuje obserwacje do uzasadniania uogólnienia, a abdukcja proponuje wyjaśnienie danych. Dwa ostatnie rodzaje wnioskowania wymagają ostrożności wobec możliwych wyjątków albo alternatywnych wyjaśnień.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| B31 | Wszystkie karty A są niebieskie, ta karta jest A. | Wniosek: jest niebieska, pod warunkiem prawdziwości przesłanek. |
+| B32 | Pięć obejrzanych kart jest niebieskich, więc każda karta na świecie jest niebieska. | Nieuzasadnione uogólnienie z ograniczonej próby. |
+| B33 | Lampka nie świeci, więc zapewne nie ma zasilania. | Hipoteza wyjaśniająca; rozważ również inne przyczyny. |
+| B34 | Wniosek ma poprawną formę, więc przesłanki nie wymagają sprawdzenia. | Oddziel formę i prawdziwość przesłanek. |
+| B35 | Hipotezę nazwano dowodem bez niezależnej kontroli. | Zapisz warunkowość wniosku. |
+| B36 | Osobę skrytykowano zamiast rozumowania. | Omów argument, nie godność rozmówcy. |
+
+**Warsztat:** wybierz B32 lub B33. Dodaj jedno alternatywne wyjaśnienie albo możliwy wyjątek. Uzasadnij zmianę stopnia pewności wniosku w dwóch zdaniach. Nie zmieniamy konfiguracji lekcji, punktacji ani H5P. Źródło EN, odczyt 31.12.2026; parafraza i scenariusze autorskie.
+
 W projekcie lekcji przewidziano powrót do pytania lub przejście dalej. Skorzystaj z przycisków dostępnych po wdrożeniu. Nie zmieniono zasad oceniania; ich rzeczywiste działanie wymaga pilotażu Moodle.
 
 Źródła odczytano 27.12.2026, 28.12.2026 i 29.12.2026 (Arystoteles, Metafizyka IV), EN; odsyłacze bez reprodukcji tekstów. Arystoteles, De interpretatione 6–7, wersje EN i grecka, odczyt 29.12.2026.
