@@ -56,7 +56,7 @@ W modelowych 30 parach raportów 21 posiada oznaczenie metody, 19 etapu, a 15 ob
    
 Pracę w parach ocenia się za poprawność oznaczenia źródła, chronologii, jakości i granic wnioskowania oraz bezpieczne przekazanie niepewności. Po jednym punkcie za każde z pięciu kryteriów; druga próba polega na poprawieniu własnego zapisu. Nie jest to kwalifikacja zawodowa ani wynik medyczny.
 
-[H5P — cztery pola raportu](cztery_pola_opisu.h5p): trzy interaktywne pytania z objaśnieniami oraz autorska animacja czterech numerowanych pól, 3,2 s bez pętli. Alternatywa tekstowa: tabela pól i karty OC1–OC42. Pakiet content-only wymaga bibliotek z manifestu; próba importu i renderowania w Moodle otwarta.
+[H5P — cztery pola raportu](cztery_pola_opisu.h5p): trzy interaktywne pytania z objaśnieniami oraz autorska animacja czterech numerowanych pól, 3,2 s bez pętli. Alternatywa tekstowa: tabela pól i karty OC1–OC48. Pakiet content-only wymaga bibliotek z manifestu; próba importu i renderowania w Moodle otwarta.
 
 ## Stacja D — populacja odniesienia i precyzja wyników
 
@@ -133,6 +133,21 @@ Van Dijk i wsp. [6] uwzględnili 22 publikacje w metaanalizie parametrów perfuz
 
 **Ćwiczenie:** na schemacie syntetycznym trzy osoby mają po cztery opisane segmenty. Jest 12 obserwacji segmentowych, ale tylko trzy osoby; nie przyjmuj niezależności obserwacji wewnątrz osoby. Przygotuj metrykę wersji źródła, jednostki analizy, miary i ograniczenia. Nie wykonuj prób ani nie ustalaj wskazań terapeutycznych. H5P pozostaje powiązany.
 
+## Stacja I — wynik diagnostyczny a przebieg ścieżki opieki
+
+W wieloośrodkowej próbie randomizowanej CRESCENT-II [8] przydzielono 268 osób do strategii diagnostycznej wykorzystującej tomografię serca lub do standardowej strategii badań czynnościowych. Jednym z ocenianych wyników była częstość przeprowadzenia inwazyjnej koronarografii bez wskazania do rewaskularyzacji określonego w badaniu. Autorzy odnotowali takie zdarzenie u 2/130 osób w pierwszej grupie oraz 10/138 w drugiej. Wynik dotyczy całej zdefiniowanej ścieżki diagnostycznej, a nie trafności pojedynczego odczytu obrazu, bezpieczeństwa każdej metody lub skuteczności samej terapii. Nie przenosimy historycznych kryteriów kwalifikacyjnych na osoby zgłaszające dzisiaj objawy.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| OC43 | 2/130 nazwano czułością obrazowania. | Rozpoznaj rzeczywisty punkt końcowy. |
+| OC44 | Wynik całej strategii nazwano wynikiem jednego badania. | Rozdziel zakres porównania. |
+| OC45 | Odmienne mianowniki zastąpiono liczbą 268 w obu grupach. | Zachowaj podział grup. |
+| OC46 | Wynik dotyczący procedur uznano za dowód redukcji śmiertelności. | Rozróżnij wyniki organizacyjne i zdrowotne. |
+| OC47 | Kryterium z historycznej próby przedstawiono jako aktualne zalecenie. | Sprawdź datę i przeznaczenie źródła. |
+| OC48 | Realne zagrożenie ma czekać na wybór metody. | Nie opóźniaj właściwej pomocy. |
+
+**Ćwiczenie:** 2/130 ≈ 1,5%, 10/138 ≈ 7,2%. Różnica około 5,7 punktu procentowego dotyczy wskazanego wyniku z badania. Nie jest to prawdopodobieństwo dla konkretnego chorego. Zapisz rodzaj wyniku, okres, mianowniki i ograniczenie. Nie wykonuj badań ani nie kwalifikuj do procedur. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Danad I, Raijmakers PG, Driessen RS i wsp. Comparison of coronary CT angiography, SPECT, PET, and hybrid imaging for diagnosis of ischemic heart disease determined by fractional flow reserve. JAMA Cardiol. 2017;2(10):1100–1107. [PMID 28813561](https://pubmed.ncbi.nlm.nih.gov/28813561/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5710451/), DOI 10.1001/jamacardio.2017.2471. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze i animacja własne, bez reprodukcji obrazowania.
@@ -147,5 +162,7 @@ Van Dijk i wsp. [6] uwzględnili 22 publikacje w metaanalizie parametrów perfuz
 
 6. Van Dijk R, et al. Diagnostic performance of semi-quantitative and quantitative stress CMR perfusion analysis: a meta-analysis. J Cardiovasc Magn Reson. 2017;19:92. [PMID 29178905](https://pubmed.ncbi.nlm.nih.gov/29178905/).
 7. Publisher correction to the same article. J Cardiovasc Magn Reson. 2018;20:3. [PMID 29301584](https://pubmed.ncbi.nlm.nih.gov/29301584/). Odczyt obu źródeł 31.12.2026.
+
+8. Comprehensive Cardiac CT With Myocardial Perfusion Imaging Versus Functional Testing in Suspected Coronary Artery Disease: The Multicenter, Randomized CRESCENT-II Trial. [PMID 29248657](https://pubmed.ncbi.nlm.nih.gov/29248657/). Odczyt 31.12.2026.
 
 Niezależna recenzja kardiologiczna i pedagogiczna, uzgodnienie wersji oraz import Moodle otwarte.
