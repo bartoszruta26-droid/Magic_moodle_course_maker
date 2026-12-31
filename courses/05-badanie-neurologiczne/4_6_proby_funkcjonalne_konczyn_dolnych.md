@@ -1417,3 +1417,18 @@ W modelowym raporcie pozostaw brak metryki wieku i kategorii tabeli normatywnej.
 ---
 
 **Zastrzeżenie dydaktyczne:** materiał służy kształceniu w zakresie badania neurologicznego i oceny funkcjonalnej. Nie stanowi samodzielnego algorytmu rozpoznawania ani leczenia. Testy należy wykonywać z uwzględnieniem stanu pacjenta, kompetencji badającego, lokalnych procedur i aktualnych wytycznych. W razie nagłego deficytu neurologicznego, objawów naczyniowych, zagrożenia oddechowego lub ostrego urazu priorytetem jest bezpieczeństwo i pilna pomoc medyczna.
+
+## 31. Pracownia porównywalności warunków prób kończyn dolnych
+
+Franco i wsp. [PMID 31884844](https://pubmed.ncbi.nlm.nih.gov/31884844/) porównali wyniki próby pięciokrotnego wstawania u 18 osób po udarze i 18 dopasowanych zdrowych osób, z wykorzystaniem dwóch rodzajów krzeseł. Wyniki zależały od cech krzesła; różnice między analizowanymi liczbami powtórzeń nie osiągały istotności statystycznej w tym projekcie. Nie wynika z tego równoważność wszystkich warunków ani możliwość pominięcia dokumentacji wyposażenia. W innym badaniu [PMID 38472993](https://pubmed.ncbi.nlm.nih.gov/38472993/) obserwowano 56 osób po udarze ambulatoryjnie, a model wykorzystujący wynik przy przyjęciu wyjaśniał 57,7% wariancji wyniku przy wypisie. Udział wyjaśnionej wariancji nie jest odsetkiem uczestników, u których poprawnie przewidziano przyszłość. Nie stosujemy modelu do indywidualnych decyzji klinicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FD1 | Dwa wyniki uzyskane przy innym wyposażeniu potraktowano jak identyczne warunki. | Zachowaj różnicę w metryce. |
+| FD2 | 18 osób po udarze nazwano całą próbą 36 osób. | Odróżnij grupę od próby. |
+| FD3 | Brak istotnej różnicy uznano za potwierdzenie równoważności. | Rozpoznaj odmienność hipotez. |
+| FD4 | 57,7% wariancji nazwano odsetkiem samodzielnych osób. | Zachowaj właściwą miarę. |
+| FD5 | Wynik z gabinetu zastąpił opis codziennej aktywności. | Rozdziel funkcję i uczestnictwo. |
+| FD6 | W realnym przypadku pojawia się nagły niedowład. | Natychmiast wezwać 112/999, nie rozpoczynać prób. |
+
+**Ćwiczenie:** modelowe 12 kart zawiera dziewięć opisów warunków, osiem dat i siedem obu pól. Oba: 58,3%; co najmniej jedno: 83,3%. To kompletność zapisów, nie miara sprawności. Wypełnij cztery pola opisu metody, warunków, czasu i statusu. Pracujemy na fikcyjnych raportach, nie odtwarzamy prób na osobach. [H5P: cztery pola wyniku funkcjonalnego](h5p/04_06_cztery_pola_wyniku_funkcjonalnego.h5p) zachowany. Źródła EN, odczyt abstraktów 31.12.2026; recenzja kliniczna i import Moodle otwarte.
