@@ -70,9 +70,32 @@ W modelowym spisie dwie etykiety są kompletne, jedna częściowo czytelna, a cz
 | OP11 | It is safe for everyone. | Nie składaj nieuzasadnionej obietnicy. |
 | OP12 | Could you clarify the ingredients? | Uprzejme pytanie o wyjaśnienie składu. |
 
+### Stacja C — uprzejme pytanie o etykietę i status
+
+Cambridge English Grammar Today [3] pokazuje, że konstrukcje z could, can oraz would you mind umożliwiają formułowanie próśb z różnym stopniem bezpośredniości. W komunikacji zawodowej ważne jest nie tylko uprzejme brzmienie, lecz także jednoznaczne zaznaczenie, czego jeszcze nie wiadomo. Wyrażenie Could you check the label? jest prośbą o sprawdzenie, nie potwierdzeniem wykonania kontroli. Zdanie I cannot confirm the information oznacza ograniczenie wiedzy, a nie stwierdzenie, że produkt ma wadę.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OP13 | Could you show me the label, please? | Czy można mi pokazać etykietę? |
+| OP14 | Would you mind reading the batch number? | Czy można odczytać numer partii? |
+| OP15 | I cannot confirm the information. | Nie mogę potwierdzić informacji. |
+| OP16 | The request has been sent. | Prośba została wysłana; nie oznacza otrzymania odpowiedzi. |
+| OP17 | Could you clarify which container you mean? | Czy można wyjaśnić, o który pojemnik chodzi? |
+| OP18 | The product is certainly suitable. | To nieuzasadnione zapewnienie bez oceny; nie używaj go. |
+
+**Dialog modelowy (EN/PL):**
+
+A: Could you clarify which bottle contains the lotion? — Czy można wyjaśnić, w której butelce jest balsam?
+
+B: The label on the second bottle is unreadable. — Etykieta na drugiej butelce jest nieczytelna.
+
+A: Thank you. I will record the information as unverified. — Dziękuję. Zapiszę informację jako niezweryfikowaną.
+
+**Warsztat:** przygotuj trzy alternatywne pytania o fikcyjne etykiety, jedno z could, drugie z can i trzecie z would you mind. Rozróżnij prośbę, odpowiedź i potwierdzony status. Nie stosuj preparatów ani nie składaj obietnic zdrowotnych. H5P pozostaje powiązany.
+
 ## 4. Zadanie końcowe
 
-W fikcyjnym rejestrze 12 opakowań dziewięć ma potwierdzoną czytelność etykiety, sześć potwierdzony numer partii, pięć oba pola. Oblicz udział kompletnych rekordów: 5/12 × 100% ≈ 41,7%. To miara kompletności zapisu, nie bezpieczeństwa produktów. Przygotuj dwujęzyczny raport czterech pola: nazwa, opakowanie, informacje źródłowe, status. Wpisz pytanie wyjaśniające brak. Nie wykorzystuj realnych danych klientów.
+W fikcyjnym rejestrze 12 opakowań dziewięć ma potwierdzoną czytelność etykiety, sześć potwierdzony numer partii, pięć oba pola. Oblicz udział kompletnych rekordów: 5/12 × 100% ≈ 41,7%. To miara kompletności zapisu, nie bezpieczeństwa produktów. Przygotuj dwujęzyczny raport czterech pól: nazwa, opakowanie, informacje źródłowe, status. Wpisz pytanie wyjaśniające brak. Nie wykorzystuj realnych danych klientów.
 
 [H5P — Oil, lotion, cream, powder](07_02_02_cztery_pola_opisu_produktu.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela słownictwa i karty OP1–OP12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
@@ -82,6 +105,8 @@ Po dwa punkty za poprawne słownictwo, gramatykę, rozróżnienie źródła, sta
 
 1. Cambridge Dictionary. [Much, many, a lot of, lots of](https://dictionary.cambridge.org/grammar/british-grammar/much-many-a-lot-of-lots-of-quantifiers). EN, odczyt 31.12.2026.
 2. Parlament Europejski i Rada. [Rozporządzenie (WE) nr 1223/2009 dotyczące produktów kosmetycznych, art. 19](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex%3A32009R1223). EN, odczyt 31.12.2026; przed zastosowaniem sprawdzić aktualną wersję skonsolidowaną i właściwe przepisy.
+
+3. Cambridge Dictionary. [Requests](https://dictionary.cambridge.org/grammar/british-grammar/requests), EN, odczyt 31.12.2026. Parafraza autorska; dialog i przykłady syntetyczne.
 
 Parafrazy, przykłady, karty, diagram i grafiki autorskie. Zastąpiono nieadekwatny ogólny szablon masażu treścią językową. Recenzja językowa, BHP i prawna otwarte.
 
