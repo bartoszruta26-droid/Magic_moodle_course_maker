@@ -118,9 +118,24 @@ Projekt usprawnienia organizacyjnego opisany przez Angah i wsp. [8] integrował 
 
 **Warsztat:** dla fikcyjnych 200 osób, 80 zakończonych ankiet i 12 potwierdzonych realizacji pomocy oblicz odpowiednio 40% kompletności ankiet i 6% osób z potwierdzoną realizacją. Nie wyprowadzaj z tych liczb wskaźnika skuteczności pomocy: nie znamy liczby osób uprawnionych do konkretnego świadczenia. Proponowany zapis ma zawierać także okres i definicję mianownika. Nie używaj rzeczywistej dokumentacji.
 
+## Stacja I — uwarunkowania organizacyjne wywiadu
+
+Gupta i wsp. [9] przeprowadzili jakościową ocenę wdrożenia narzędzia SPARK w pięciu poradniach w pięciu prowincjach Kanady. W wywiadach i dyskusjach grupowych uczestniczyło 49 pracowników, osób udzielających świadczeń lub zarządzających. Wskazywano m.in. istotność wsparcia kierownictwa, przygotowania zespołu i dostępnych materiałów, a także bariery czasu, technologii, języka oraz prywatności. To perspektywa personelu w określonym projekcie, nie odsetek potrzeb zdrowotnych pacjentów ani dowód skuteczności narzędzia w Polsce. Model organizacyjny należy odróżniać od indywidualnej relacji osoby.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SH49 | 49 uczestników opisano jako pacjentów. | Zachowaj rzeczywistą grupę badania. |
+| SH50 | Problem techniczny nazwano odmową osoby. | Rozdziel przyczyny i status. |
+| SH51 | Materiał dostępny w systemie oznaczono jako dostępny każdemu. | Sprawdź bariery językowe i sposób korzystania. |
+| SH52 | Szkolenie personelu nazwano potwierdzonym wynikiem pomocy. | Oddziel działanie i rezultat. |
+| SH53 | Formularz rozszerzono o pola bez uzasadnienia celu. | Ogranicz zakres informacji. |
+| SH54 | Realne zagrożenie ma czekać na zmianę organizacji. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj modelowy opis procesu z zasobami, działaniem, udokumentowanym wynikiem i niewiadomą. Przykład: przeszkolenie zespołu nie potwierdza jeszcze przekazania wsparcia osobie. W fikcyjnej karcie odnotuj także odpowiedzialnego odbiorcę informacji i możliwość odmowy. Nie zbieraj danych rzeczywistych.
+
 ## Samoocena
 
-[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH48. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
+[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH54. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
 
 Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatności, rozróżnienie mianowników oraz wskazanie ograniczenia wniosku. Oceniane są syntetyczne zapisy, nie historia życiowa uczestnika. Wykorzystaj źródła z [rozdziału](rozdzial.md). Dalsza rozbudowa i niezależna recenzja otwarte.
 
@@ -137,3 +152,5 @@ Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatno�
 7. Davis VH, Qiang JR, MacCarthy IA i wsp. Perspectives on Using Artificial Intelligence to Derive Social Determinants of Health Data From Medical Records in Canada: Large Multijurisdictional Qualitative Study. J Med Internet Res. 2025;27:e52244. [PMID 40053728](https://pubmed.ncbi.nlm.nih.gov/40053728/). Kanada, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 8. Angah N, Meedzan B, Pruzinsky N i wsp. Leveraging Technology and Workflow Optimization for Health-Related Social Needs Screening: An Improvement Project at a Large Health System. Jt Comm J Qual Patient Saf. 2024;50(1):24–33. [PMID 38087722](https://pubmed.ncbi.nlm.nih.gov/38087722/). DOI 10.1016/j.jcjq.2023.11.001. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. Gupta A, O’Rourke JJ, Kosowan L i wsp. Primary care provider and clinic staff perspectives on the collection of demographic and social needs data in primary care clinics across five Canadian provinces. Fam Med Community Health. 2026;14(1):e003686. [Pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12933759/), DOI 10.1136/fmch-2025-003686. Kanada, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
