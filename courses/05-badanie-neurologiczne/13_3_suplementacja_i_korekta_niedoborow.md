@@ -1262,3 +1262,20 @@ W modelowych kartach wykorzystujemy jedynie abstrakcyjne opisy etykiet. Nie usta
 | SN6 | Oznaczenie poniżej UL uznano za dowód braku ryzyka. | Nie wykluczać indywidualnego działania niepożądanego na tej podstawie. |
 
 Po dwa punkty za kartę i cztery za uzasadnienie ograniczeń. [H5P — cztery pola ekspozycji](h5p/13_03_cztery_pola_ekspozycji.h5p): klikana infografika, slajdy, krótka animacja i trzy pytania; alternatywa tekstowa: SN1–6. Grafiki autorskie, wspólny schemat kart; recenzja neurologiczna, farmaceutyczna i pilotaż Moodle pozostają otwarte. Źródła odczytano 28.12.2026.
+
+### 26.1. Pracownia krytycznego odczytu zgłoszeń bezpieczeństwa
+
+Van Hunsel i wsp. przedstawili serię 90 spontanicznych zgłoszeń do holenderskiego ośrodka Lareb dotyczących preparatów z witaminą B6 i objawów kwalifikowanych do szerokiej kategorii neuropatii obwodowej. Informacja o stężeniu B6 była dostępna w 36 zgłoszeniach. W tej serii nie wykazano statystycznej zależności między deklarowaną dawką a stężeniem we krwi. To materiał służący ocenie sygnału bezpieczeństwa, a nie oszacowaniu częstości neuropatii wśród wszystkich stosujących produkty. Brakuje mianownika wszystkich osób narażonych oraz danych potrzebnych do samodzielnego rozstrzygnięcia o przyczynach u konkretnej osoby.
+
+| Karta | Wniosek ucznia | Korekta |
+|---|---|---|
+| SN7 | 90 zgłoszeń to 90 osób z potwierdzoną przyczyną. | Liczba zgłoszeń i rozstrzygnięcia kliniczne nie są równoważne. |
+| SN8 | Średnie stężenie z 36 kart dotyczy całej serii. | Zachowaj mianownik dostępnych wyników. |
+| SN9 | Brak wykazanej korelacji dowodzi braku toksyczności. | Nie utożsamiaj wyniku analizy z wykluczeniem ryzyka. |
+| SN10 | Z liczby zgłoszeń można obliczyć zapadalność. | Brakuje liczebności populacji narażonej. |
+| SN11 | Produkt deklarowany oznacza udokumentowaną ekspozycję. | Rozdziel nazwy, etykiety, relacje i daty. |
+| SN12 | Sygnał holenderski jest indywidualnym rozpoznaniem. | Przekaż ograniczenia; potrzebna ocena właściwego zespołu. |
+
+**Ćwiczenie:** oblicz kompletność jednego pola: 36/90 = 40%; w pozostałych 54 zgłoszeniach nie podano stężenia. Nie przypisuj brakom wartości zerowej ani prawidłowej. Ułóż dwa oddzielne zdania: jedno o danych w publikacji i drugie o ograniczeniu ich przenoszenia na pacjenta. Na schemacie z istniejącego H5P sprawdź, w którym polu odnotować źródło, a w którym niepewność. Nie wyznaczaj ekspozycji próbnej ani nie zmieniaj leczenia.
+
+**Źródło:** van Hunsel F, van de Koppel S, van Puijenbroek E, Kant A. Vitamin B6 in Health Supplements and Neuropathy: Case Series Assessment of Spontaneously Reported Cases. Drug Saf. 2018;41(9):859–869. [PMID 29737502](https://pubmed.ncbi.nlm.nih.gov/29737502/), DOI 10.1007/s40264-018-0664-0. Holandia, EN; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja specjalistyczna pozostaje otwarta.
