@@ -58,10 +58,27 @@ NIOSH [5] zaleca zachowanie znaczenia braku odpowiedzi w zbieraniu informacji o 
 
 **Warsztat:** pośród 20 sztucznych kart w 12 znajduje się opis zawodu, w trzech zapisano niewiedzę, w dwóch odmowę, a trzy pozostały puste bez wyjaśnienia. Oblicz kompletność opisu (60%) oraz częstość udokumentowanego rodzaju braku (5/20, 25%). Trzy puste karty pozostają niewyjaśnione. Nie sumuj niewiedzy i odmowy jako dowodu braku pracy. Nie pytaj o prywatne zatrudnienie i nie oceniaj chorób zawodowych.
 
-**Samoocena:** [H5P cztery pola](wywiad_zawodowy.h5p), trzy pytania i czterostopniowa animacja. Alternatywa tekstowa: karty WZ1–WZ24. Po dwa punkty za poprawne źródło, czas, czynność i opis braku. Nie zmieniamy konfiguracji kursu ani nie orzekamy o zdrowiu uczestników.
+## Stacja E. Okres kalendarzowy i łączny czas wykonywania zawodu
+
+Przewodnik NIOSH dotyczący danych zawodowych w dokumentacji zdrowotnej [6] rozróżnia czas od rozpoczęcia określonej aktywności zawodowej od łącznego okresu jej rzeczywistego wykonywania. W definicji najdłużej wykonywanego zawodu uwzględnia się różne okresy tej samej pracy, bez wliczania przerw. Takie ujęcie może obejmować kilka organizacji. Jest to definicja pola informatycznego w konkretnym amerykańskim standardzie, a nie polska reguła naliczania stażu, uprawnień lub czasu narażenia. Informację przekazaną przez osobę oznaczamy jako relację; nie przedstawiamy jej jako weryfikacji dokumentów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WZ25 | Początek zawodu w 2014 r., przerwa trzyletnia. | Nie utożsamiaj czasu kalendarzowego z łącznym czasem pracy. |
+| WZ26 | Zmieniono organizację, ale rodzaj czynności pozostał ten sam. | Zachowaj historię poszczególnych stanowisk. |
+| WZ27 | Okres pracy nie ma daty zakończenia. | Nie przypisuj aktualnego zatrudnienia bez potwierdzenia. |
+| WZ28 | Dwie aktywności nakładają się w czasie. | Rozróżnij czas kalendarzowy i sumę godzin; nie licz automatycznie podwójnie. |
+| WZ29 | Okres pracy nazwano okresem pewnej ekspozycji. | Zachowaj odrębne informacje. |
+| WZ30 | Dane z formularza USA uznano za dokument polskiego stażu. | Wskaż granice zastosowania. |
+
+**Warsztat:** fikcyjna osoba wykonywała zawód A od początku 2014 do początku 2018 oraz od początku 2021 do początku 2023. Łącznie sześć lat, mimo dziewięcioletniego odstępu kalendarzowego. Przygotuj oś czasu z wyraźnie oznaczoną przerwą. To rachunek na danych modelowych, nie dowód narażenia ani orzeczenie zawodowe.
+
+**Samoocena:** [H5P cztery pola](wywiad_zawodowy.h5p), trzy pytania i czterostopniowa animacja. Alternatywa tekstowa: karty WZ1–WZ30. Po dwa punkty za poprawne źródło, czas, czynność i opis braku. Nie zmieniamy konfiguracji kursu ani nie orzekamy o zdrowiu uczestników.
 
 Źródła i ograniczenia: [rozdział teoretyczny](rozdzial.md). Cel 2500–3500 słów łącznie, minimum połowa praktyki; dalsze uzupełnienie i niezależna recenzja. H5P wymaga bibliotek z manifestu, import i renderowanie w Moodle niezweryfikowane.
 
 4. NIOSH. [Occupational Data for Health](https://www.cdc.gov/niosh/ehr/odh/), aktualizacja 28.10.2026, EN; odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 5. NIOSH. [Collecting Data: Occupation and Industry Data](https://www.cdc.gov/niosh/occupation-industry-data/about-data/collecting/index.html), EN; odczyt 31.12.2026. Parafraza autorska; ćwiczenia syntetyczne. Nie zastępuje wymogów ochrony danych i dokumentacji w Polsce.
+
+6. NIOSH. [A Guide to the Collection of Occupational Data for Health: Tips for Health IT System Developers](https://www.cdc.gov/niosh/docs/2022-101/pdf/2022-101.pdf#page=16), publikacja 2022-101, EN; odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie zastępuje polskiego prawa.
