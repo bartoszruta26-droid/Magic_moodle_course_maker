@@ -158,6 +158,21 @@ Regardt i wsp. [10] opisali proces uzgodnienia podstawowego zestawu domen wpływ
 
 **Warsztat:** opracuj modelową mapę trzech umownych domen, potencjalnych źródeł informacji i statusu dostępności. Zaznacz, że wybór domeny nie zatwierdza jeszcze narzędzia. Nie wykonuj pomiarów, nie zalecaj terapii. H5P pozostaje powiązany.
 
+## 12. Stacja — trafność treści narzędzia i zrozumiałość pytań
+
+Esfandiary i wsp. [11] badali trafność treści siedmiu narzędzi raportowania wyników przez osoby z idiopatycznymi miopatiami zapalnymi. Dwudziestu pacjentów uczestniczyło w wywiadach poznawczych dotyczących zrozumiałości oraz adekwatności treści. Ponad 70% uczestników oceniło poszczególne narzędzia jako jasne i zrozumiałe, a autorzy wskazali konieczność dalszej oceny, czy objawy mięśniowe wymagają odrębnej domeny. To badanie nie stanowi dowodu, że dowolny przekład instrumentu jest zwalidowany, ani że narzędzie odzwierciedla wszystkie potrzeby każdej osoby. Nie reprodukujemy instrumentów, nie oceniamy zdrowia uczestników i nie dobieramy leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MF61 | Siedem instrumentów nazwano siedmioma populacjami. | Rozdziel jednostki. |
+| MF62 | Zrozumiałość utożsamiono z pełną trafnością każdej właściwości pomiarowej. | Zachowaj różne aspekty walidacji. |
+| MF63 | Wnioski dwudziestu osób uznano za uniwersalne. | Wskaż próbę i ograniczenie uogólnienia. |
+| MF64 | Dosłowny przekład nazwano zwalidowaną wersją. | Sprawdź dowody adekwatności językowej. |
+| MF65 | Niezrozumiałą odpowiedź przypisano cechom osoby. | Zapisz barierę komunikacyjną bez oceniania. |
+| MF66 | Wynik ćwiczenia nazwano podstawą leczenia. | Nie; właściwy zespół kliniczny. |
+
+**Warsztat:** opracuj opis dwóch abstrakcyjnych, autorskich pytań dotyczących organizacji konsultacji. Wskaż, czy są jednoznaczne, odpowiadają celowi oraz pozwalają wyrazić brak wiedzy. Nie kopiuj pytań z narzędzi klinicznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Jensen KY, Alcazar J, Aagaard P i wsp. [Premature ageing in myositis: Impairments in physical function, muscle power and body composition](https://pubmed.ncbi.nlm.nih.gov/42762544/). Semin Arthritis Rheum. 2026;81:153073. DOI: 10.1016/j.semarthrit.2026.153073. [Kopenhaski profil publikacji i pełny tekst CC BY](https://researchprofiles.ku.dk/en/publications/premature-ageing-in-myositis-impairments-in-physical-function-mus/). EN, odczyt 30.12.2026. Parafraza autorska; bez reprodukcji tabel i instrumentów.
@@ -181,3 +196,5 @@ Recenzja kliniczna, pedagogiczna, uzgodnienie wersji rozdziału i import Moodle 
 9. Kelly AH, Singh-Grewal D, Sumpton D i wsp. Range and consistency of outcome measures reported in randomised trials in dermatomyositis: a systematic review. Clin Exp Rheumatol. 2022. [PMID 35225217](https://pubmed.ncbi.nlm.nih.gov/35225217/), DOI 10.55563/clinexprheumatol/3izscd. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 10. Regardt M, Mecoli CA, Park JK i wsp. OMERACT 2018 Modified Patient-reported Outcome Domain Core Set in the Life Impact Area for Adult Idiopathic Inflammatory Myopathies. J Rheumatol. 2019;46(10):1351–1354. [PMID 30770504](https://pubmed.ncbi.nlm.nih.gov/30770504/), DOI 10.3899/jrheum.181065. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Esfandiary T, Park JK, Alexanderson H i wsp. Assessing the content validity of patient-reported outcome measures in adult myositis: A report from the OMERACT myositis working group. Semin Arthritis Rheum. 2020;50(5):943–948. [PMID 32906029](https://pubmed.ncbi.nlm.nih.gov/32906029/), DOI 10.1016/j.semarthrit.2020.06.006. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
