@@ -56,7 +56,7 @@ W modelowych 30 parach raportów 21 posiada oznaczenie metody, 19 etapu, a 15 ob
    
 Pracę w parach ocenia się za poprawność oznaczenia źródła, chronologii, jakości i granic wnioskowania oraz bezpieczne przekazanie niepewności. Po jednym punkcie za każde z pięciu kryteriów; druga próba polega na poprawieniu własnego zapisu. Nie jest to kwalifikacja zawodowa ani wynik medyczny.
 
-[H5P — cztery pola raportu](cztery_pola_opisu.h5p): trzy interaktywne pytania z objaśnieniami oraz autorska animacja czterech numerowanych pól, 3,2 s bez pętli. Alternatywa tekstowa: tabela pól i karty OC1–OC18. Pakiet content-only wymaga bibliotek z manifestu; próba importu i renderowania w Moodle otwarta.
+[H5P — cztery pola raportu](cztery_pola_opisu.h5p): trzy interaktywne pytania z objaśnieniami oraz autorska animacja czterech numerowanych pól, 3,2 s bez pętli. Alternatywa tekstowa: tabela pól i karty OC1–OC24. Pakiet content-only wymaga bibliotek z manifestu; próba importu i renderowania w Moodle otwarta.
 
 ## Stacja D — populacja odniesienia i precyzja wyników
 
@@ -73,10 +73,27 @@ W prospektywnym badaniu PACIFIC 2 [2] uczestniczyło 189 osób po zawale mięśn
 
 **Ćwiczenie:** różnica punktowa PET i SPECT wynosi 10 punktów procentowych. Samo odjęcie oszacowań nie wyznacza przedziału ufności różnicy ani nie uwzględnia sparowanego projektu. Opisz metodę, populację, miarę, precyzję i ograniczenie. Nie wykorzystuj danych do kwalifikacji pacjenta do badania.
 
+## Stacja E — nieocenialne dane i jednostka analizy
+
+Van Diemen i wsp. [3] przedstawili analizę uzupełniającą projektu PACIFIC 2. Rozpatrywano 189 osób, a obliczenie wskaźnika QFR podjęto dla 488 naczyń posiadających dostępne dane porównawcze FFR. Udało się uzyskać wynik dla 334 naczyń u 166 osób. Te liczby dotyczą odrębnych poziomów analizy. Nie wszystkie naczynia oceniane w projekcie weszły do końcowego porównania. Trafność obliczona w zbiorze z dostępnymi wynikami nie opisuje automatycznie możliwości uzyskania wyniku dla całej grupy. Ponieważ jest to analiza uzupełniająca PACIFIC 2, nie traktujemy jej jako dodatkowych 189 niezależnych uczestników w stosunku do publikacji [2]. Nie wykonujemy żadnych procedur ani obliczeń wskaźników klinicznych.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| OC19 | 334 naczynia nazwano 334 osobami. | Rozdziel jednostki. |
+| OC20 | Nieudane obliczenie uznano za wynik prawidłowy. | Zachowaj status nieocenialny. |
+| OC21 | Liczbę dostępnych wyników podano bez liczby prób. | Ujawnij właściwy mianownik. |
+| OC22 | Dwie publikacje PACIFIC 2 zsumowano jako niezależne grupy. | Sprawdź powiązanie analiz. |
+| OC23 | Miara trafności zastąpiła informację o wykonalności. | Rozdziel oba punkty końcowe. |
+| OC24 | W rzeczywistym zagrożeniu oczekuje się na brakujący raport. | Nie opóźniaj właściwej pomocy. |
+
+**Ćwiczenie:** 334/488 ≈ 68,4%; w 154 z podjętych obliczeń nie uzyskano wyniku. Nie oznacza to 31,6% rozpoznań ujemnych. Przygotuj krótkie przekazanie z czterech pól: metoda, etap, jakość i granice. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Danad I, Raijmakers PG, Driessen RS i wsp. Comparison of coronary CT angiography, SPECT, PET, and hybrid imaging for diagnosis of ischemic heart disease determined by fractional flow reserve. JAMA Cardiol. 2017;2(10):1100–1107. [PMID 28813561](https://pubmed.ncbi.nlm.nih.gov/28813561/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5710451/), DOI 10.1001/jamacardio.2017.2471. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze i animacja własne, bez reprodukcji obrazowania.
 
 2. Driessen RS, van Diemen PA, Raijmakers PG i wsp. Functional stress imaging to predict abnormal coronary fractional flow reserve: the PACIFIC 2 study. Eur Heart J. 2022;43(33):3118–3128. [PMID 35708168](https://pubmed.ncbi.nlm.nih.gov/35708168/), DOI 10.1093/eurheartj/ehac286. EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+3. van Diemen PA, de Winter RW, Schumacher SP i wsp. The diagnostic performance of quantitative flow ratio and perfusion imaging in patients with prior coronary artery disease. Eur Heart J Cardiovasc Imaging. 2023;25(1):116–126. [PMID 37578007](https://pubmed.ncbi.nlm.nih.gov/37578007/), DOI 10.1093/ehjci/jead197. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Niezależna recenzja kardiologiczna i pedagogiczna, uzgodnienie wersji oraz import Moodle otwarte.
