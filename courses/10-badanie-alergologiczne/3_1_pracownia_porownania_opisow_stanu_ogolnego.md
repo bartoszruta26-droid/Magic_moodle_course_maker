@@ -113,9 +113,24 @@ De Silva i wsp. [6] uwzględnili 50 badań obejmujących 18 449 uczestników w p
 
 **Ćwiczenie:** z 50 badań 29 stanowiły próby randomizowane (58%). Wynik dotyczy struktury zbioru publikacji, a nie odsetka prawidłowych rozpoznań. Napisz dwa zdania: co rzeczywiście wiadomo i czego nie można wywnioskować. H5P pozostaje powiązany.
 
+## 5.3. Stacja G — regionalny rejestr i wielonarządowość opisu
+
+W polskim badaniu [7] analizowano 382 przypadki anafilaksji odnotowane w rejestrze województwa zachodniopomorskiego. Autorzy opisali różnorodne manifestacje kliniczne i wskazali, że ponad 20% osób nie miało objawów skórnych. Wniosek metodologiczny dotyczy ograniczenia pojedynczej cechy oraz doboru przypadków: regionalny rejestr nie jest reprezentatywną próbą całego kraju, a odsetek pozbawiony szerszego kontekstu nie wystarcza do indywidualnego rozpoznania. Brak zmian skórnych nie może być podstawą do opóźniania pomocy w rzeczywistym zagrożeniu. Nie odtwarzamy procedur alergologicznych ani nie prowokujemy objawów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SO37 | 382 przypadki nazwano wszystkimi mieszkańcami regionu z alergią. | Zachowaj dobór rejestru. |
+| SO38 | „Ponad 20%” zastąpiono dokładną liczbą osób. | Nie rekonstruuj niepodanej liczebności. |
+| SO39 | Brak objawu skórnego uznano za dowód braku pilności. | Uwzględnij cały kontekst i nie odkładaj pomocy. |
+| SO40 | Wcześniejszy opis uznano za aktualny bez sprawdzenia daty. | Zachowaj chronologię. |
+| SO41 | Relację osoby przedstawiono jako potwierdzony wynik badania. | Rozdziel źródła. |
+| SO42 | W realnym zagrożeniu oczekuje się na określenie przyczyny. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** rozpisz dwa fikcyjne opisy objawów z odmiennych źródeł. W każdej karcie odnotuj, co oceniono, czego nie oceniono oraz co wymaga dalszego wyjaśnienia. H5P pozostaje powiązany.
+
 ## 6. Samoocena H5P
 
-[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
+[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
 
 ## Źródła
 
@@ -129,5 +144,7 @@ De Silva i wsp. [6] uwzględnili 50 badań obejmujących 18 449 uczestników w p
 5. Loprinzi Brauer CE, Motosue MS, Li JT i wsp. Prospective Validation of the NIAID/FAAN Criteria for Emergency Department Diagnosis of Anaphylaxis. J Allergy Clin Immunol Pract. 2016;4(6):1220–1226. [PMID 27406968](https://pubmed.ncbi.nlm.nih.gov/27406968/), DOI 10.1016/j.jaip.2016.06.003. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 6. de Silva D, Singh C, Muraro A i wsp. Diagnosing, managing and preventing anaphylaxis: Systematic review. Allergy. 2021;76(5):1493–1506. [PMID 32880997](https://pubmed.ncbi.nlm.nih.gov/32880997/), DOI 10.1111/all.14580. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+7. Clinical Manifestations and Causes of Anaphylaxis. Analysis of 382 Cases from the Anaphylaxis Registry in West Pomerania Province in Poland. [PMID 32316622](https://pubmed.ncbi.nlm.nih.gov/32316622/). Polska, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Parafrazy, diagram, karty i grafiki autorskie. Main i oryginalny rozdział niezmienione. Recenzja kliniczna i pedagogiczna, import Moodle otwarte.
