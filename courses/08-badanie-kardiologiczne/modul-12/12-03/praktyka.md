@@ -56,7 +56,7 @@ W modelowych 30 parach raportów 21 posiada oznaczenie metody, 19 etapu, a 15 ob
    
 Pracę w parach ocenia się za poprawność oznaczenia źródła, chronologii, jakości i granic wnioskowania oraz bezpieczne przekazanie niepewności. Po jednym punkcie za każde z pięciu kryteriów; druga próba polega na poprawieniu własnego zapisu. Nie jest to kwalifikacja zawodowa ani wynik medyczny.
 
-[H5P — cztery pola raportu](cztery_pola_opisu.h5p): trzy interaktywne pytania z objaśnieniami oraz autorska animacja czterech numerowanych pól, 3,2 s bez pętli. Alternatywa tekstowa: tabela pól i karty OC1–OC36. Pakiet content-only wymaga bibliotek z manifestu; próba importu i renderowania w Moodle otwarta.
+[H5P — cztery pola raportu](cztery_pola_opisu.h5p): trzy interaktywne pytania z objaśnieniami oraz autorska animacja czterech numerowanych pól, 3,2 s bez pętli. Alternatywa tekstowa: tabela pól i karty OC1–OC42. Pakiet content-only wymaga bibliotek z manifestu; próba importu i renderowania w Moodle otwarta.
 
 ## Stacja D — populacja odniesienia i precyzja wyników
 
@@ -118,6 +118,21 @@ Konsensus ekspertów SCMR z 2025 r. [5] dotyczy standaryzacji pozyskiwania i ana
 
 **Warsztat:** w 16 syntetycznych raportach 11 ma wersję metody, 10 informację o jakości, siedem obie. Kompletność obu: 43,75%; przynajmniej jednego: 87,5%. To miara zapisu, nie dokładność obrazowania. Wskaż informacje potrzebne do porównania, bez interpretacji obrazów osób, ustawiania aparatury lub ustalania postępowania. H5P pozostaje powiązany.
 
+## Stacja H — poziom analizy i korekta źródła
+
+Van Dijk i wsp. [6] uwzględnili 22 publikacje w metaanalizie parametrów perfuzji CMR. Odrębnie zestawiano wyniki na poziomie segmentu, terytorium unaczynienia i pacjenta. Oceniano różne standardy odniesienia, parametry oraz protokoły. Autorzy wskazali znaczną heterogeniczność badań i potrzebę standaryzacji. Nie można zatem traktować liczby segmentów jako liczby niezależnych osób ani porównywać wskaźników z odmiennych jednostek bez opisu sposobu agregacji. W 2018 r. wydawca opublikował korektę dotyczącą zamiany rycin 8–11 [7]; do nauki należy wskazać poprawioną wersję publikacji. Nie kopiujemy rycin.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| OC37 | Liczbę publikacji uznano za liczbę osób. | Zachowaj jednostkę. |
+| OC38 | Wynik na poziomie segmentów uznano za wynik na poziomie pacjentów. | Rozdziel poziomy agregacji. |
+| OC39 | Porównanie różnych odniesień opisano jako identyczny projekt. | Wskaż standard odniesienia. |
+| OC40 | Wykorzystano starszą rycinę bez sprawdzenia erraty. | Zweryfikuj aktualną wersję dokumentu. |
+| OC41 | Heterogeniczność zignorowano, ponieważ wyliczono oszacowanie zbiorcze. | Uwzględnij ograniczenia metaanalizy. |
+| OC42 | Porównanie publikacji nazwano kwalifikacją do badania. | Pozostaw decyzję właściwemu zespołowi. |
+
+**Ćwiczenie:** na schemacie syntetycznym trzy osoby mają po cztery opisane segmenty. Jest 12 obserwacji segmentowych, ale tylko trzy osoby; nie przyjmuj niezależności obserwacji wewnątrz osoby. Przygotuj metrykę wersji źródła, jednostki analizy, miary i ograniczenia. Nie wykonuj prób ani nie ustalaj wskazań terapeutycznych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Danad I, Raijmakers PG, Driessen RS i wsp. Comparison of coronary CT angiography, SPECT, PET, and hybrid imaging for diagnosis of ischemic heart disease determined by fractional flow reserve. JAMA Cardiol. 2017;2(10):1100–1107. [PMID 28813561](https://pubmed.ncbi.nlm.nih.gov/28813561/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5710451/), DOI 10.1001/jamacardio.2017.2471. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze i animacja własne, bez reprodukcji obrazowania.
@@ -129,5 +144,8 @@ Konsensus ekspertów SCMR z 2025 r. [5] dotyczy standaryzacji pozyskiwania i ana
 4. Hoek R, Borodzicz-Jazdzyk S, van Diemen PA i wsp. Diagnostic performance of quantitative perfusion cardiac magnetic resonance imaging in patients with prior coronary artery disease. Eur Heart J Cardiovasc Imaging. 2025;26(2):207–217. [PMID 39382154](https://pubmed.ncbi.nlm.nih.gov/39382154/). DOI 10.1093/ehjci/jeae262. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 5. Chiribiri A, Arai AE, DiBella E i wsp. Society for cardiovascular magnetic resonance expert consensus statement on quantitative myocardial perfusion cardiovascular magnetic resonance imaging. J Cardiovasc Magn Reson. 2025;27(2):101940. [PMID 40784605](https://pubmed.ncbi.nlm.nih.gov/40784605/). DOI 10.1016/j.jocmr.2025.101940. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+6. Van Dijk R, et al. Diagnostic performance of semi-quantitative and quantitative stress CMR perfusion analysis: a meta-analysis. J Cardiovasc Magn Reson. 2017;19:92. [PMID 29178905](https://pubmed.ncbi.nlm.nih.gov/29178905/).
+7. Publisher correction to the same article. J Cardiovasc Magn Reson. 2018;20:3. [PMID 29301584](https://pubmed.ncbi.nlm.nih.gov/29301584/). Odczyt obu źródeł 31.12.2026.
 
 Niezależna recenzja kardiologiczna i pedagogiczna, uzgodnienie wersji oraz import Moodle otwarte.
