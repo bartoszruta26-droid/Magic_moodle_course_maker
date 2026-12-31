@@ -78,7 +78,22 @@ W pracy Whybra i wsp. [8] w ramach IBSI porównywano implementacje filtrów stos
 
 **Rachunek:** w abstrakcyjnym modelu 12 konfiguracji ma udokumentowaną wersję algorytmu, 10 ma opis metody wstępnego przetwarzania, osiem oba pola. Przy 16 konfiguracjach kompletność obu pól wynosi 50%; co najmniej jednego 14/16 = 87,5%. Nie oznacza to odsetka klinicznie poprawnych wyników. Uczestnik przygotowuje czteropolową metrykę: metoda, warunki, jednostka, granica wnioskowania. Nie obsługujemy obrazów pacjentów ani nie skanujemy uczestników.
 
-**Samoocena:** [H5P — cztery pola opisu obrazowania](h5p/11_03_cztery_pola_opisu_obrazowania.h5p), trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana 3,2 s. Karty OB1–OB6 stanowią alternatywę tekstową. Import, działanie bibliotek H5P i dostępność pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów.
+**Samoocena:** [H5P — cztery pola opisu obrazowania](h5p/11_03_cztery_pola_opisu_obrazowania.h5p), trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana 3,2 s. Karty OB1–OB12 stanowią alternatywę tekstową. Import, działanie bibliotek H5P i dostępność pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów.
+
+## 7. Pracownia E — zgodność implementacji a zamienność wyników
+
+Lei i wsp. [9] porównali sześć publicznie dostępnych programów radiomicznych i jedno środowisko opracowane lokalnie, wykorzystując fantomy i wartości referencyjne IBSI. Badano 173 cechy z 11 klas. W publikacji zwrócono uwagę na różnice zakresu implementacji oraz odchylenia wyników, w tym w obszarze cech morfologicznych i różnych sposobów dyskretyzacji. Sama zgodność nazw cech nie oznacza, że dwie implementacje zwrócą identyczną liczbę. Weryfikacja w kontrolowanych warunkach nie jest dowodem trafności modelu klinicznego poza tymi warunkami. Do porównania raportów potrzebna jest metryka wersji oprogramowania, definicji cechy i przetwarzania danych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OB7 | 173 cechy nazwano 173 pacjentami. | Rozdziel jednostki. |
+| OB8 | Brak implementacji cechy zapisano jako wartość zero. | Oznacz brak możliwego obliczenia. |
+| OB9 | Identyczna nazwa uznana za identyczny sposób obliczenia. | Sprawdź operacyjną definicję. |
+| OB10 | Zgodność z fantomem nazwano trafnością rozpoznania. | Oddziel test techniczny i kliniczną walidację. |
+| OB11 | Po zmianie wersji programu porównano wartości bez metadanych. | Zapisz ograniczenie porównania. |
+| OB12 | Wartość cechy wykorzystano do samodzielnej kwalifikacji pacjenta do leczenia. | Decyzję pozostaw uprawnionemu zespołowi. |
+
+**Ćwiczenie:** w modelowych dwóch narzędziach pierwsze obsługuje osiem cech, drugie sześć, pięć jest wspólnych; razem dostępnych jest dziewięć różnych cech. Nie wynika z tego zgodność wartości pięciu wspólnych cech. Zapisz nazwę, wersję, status implementacji i ograniczenie. Nie uruchamiaj oprogramowania na danych pacjentów i nie wykonuj badań obrazowych. H5P pozostaje powiązany.
 
 ## Bibliografia
 
@@ -91,5 +106,7 @@ W pracy Whybra i wsp. [8] w ramach IBSI porównywano implementacje filtrów stos
 7. ACR. [Manual on Contrast Media](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual).
 
 8. Whybra P, et al. The Image Biomarker Standardization Initiative: Standardized Convolutional Filters for Reproducible Radiomics and Enhanced Clinical Insights. Radiology. 2024;310(2):e231319. [PMID 38319168](https://pubmed.ncbi.nlm.nih.gov/38319168/). Odczyt 31.12.2026. Parafraza autorska; grafika i karty syntetyczne, animacja ze wspólnego szablonu edukacyjnego.
+
+9. Lei M, et al. Benchmarking Various Radiomic Toolkit Features While Applying the Image Biomarker Standardization Initiative toward Clinical Translation of Radiomic Analysis. J Digit Imaging. 2021;34(5):1156–1170. [PMID 34545475](https://pubmed.ncbi.nlm.nih.gov/34545475/). Odczyt 31.12.2026.
 
 *Przed publikacją: niezależna recenzja kliniczna i radiologiczna oraz próba importu Moodle.*
