@@ -84,9 +84,24 @@ W szwedzkim badaniu walidacyjnym [5] uczestniczyło 25 dzieci w wieku 6–8 lat 
 
 **Ćwiczenie na modelowych listach:** dokument A wymienia cztery pozycje, dokument B pięć, trzy są wspólne. Suma różnych pozycji to 4 + 5 − 3 = 6. Nie ustalamy ilości spożytej ani potrzeb żywieniowych na podstawie list. Uczestnik przygotowuje neutralną informację, wskazując źródło, czas i niewiadomą. Bez zbierania rzeczywistych danych o dzieciach, ważenia żywności lub wprowadzania zasad żywienia.
 
+### Pracownia porównawcza: odstęp między zdarzeniem i rozmową
+
+W badaniu Baxter i wsp. [6] analizowano relacje 374 uczniów czwartej klasy w sześciu warunkach wywiadu, różniących się zakresem okresu i porą rozmowy. Autorzy porównali opis szkolnego śniadania i obiadu z wcześniej zaobserwowanymi zdarzeniami. Krótszy odstęp między zdarzeniem a rozmową sprzyjał większej zgodności relacji z obserwacją. Wynik nie oznacza, że każdy starszy opis jest fałszywy lub że pojedyncza niedokładność dowodzi nieuczciwości. W ćwiczeniu nie zbieramy informacji o rzeczywistym żywieniu dzieci, lecz uczymy się opisywać czas, zakres oraz warunki uzyskania danych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| M | Relacja obejmuje poprzedni dzień kalendarzowy. | Nie utożsamiaj jej automatycznie z ostatnimi 24 godzinami. |
+| N | W opisie brakuje pory rozmowy. | Zapisz ograniczenie porównania odstępu czasowego. |
+| O | Uczestnika oceniono przez pryzmat luk pamięciowych. | Unikaj osądu intencji i zdolności dziecka. |
+| P | Dwa posiłki z badania uznano za cały tydzień. | Zachowaj rzeczywisty zakres. |
+| Q | Z sześciu warunków wywiadu wyprowadzono sześć niezależnych populacji. | Rozróżnij grupę badawczą i warunki. |
+| R | W notatce wpisano zdarzenie, którego źródło nie potwierdziło. | Oznacz brak potwierdzenia. |
+
+**Warsztat:** fikcyjny dokument A opisuje zdarzenie o 10:00 i sporządzenie notatki o 12:00 tego dnia. Dokument B opisuje to samo zdarzenie, ale sporządzono go następnego dnia o 10:00. Odstępy wynoszą odpowiednio 2 i 24 godziny. Różnica to 22 godziny. Nie obliczaj z tego prawdopodobieństwa pomyłki; opisz jedynie różnice warunków zbierania danych. H5P pozostaje powiązany.
+
 ### Interaktywna samoocena
 
-[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–L powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
+[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–R powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
 
 **Cel redakcyjny:** 2500–3500 słów. Kolejne rozszerzenia: porównanie narzędzi ankietowych, różnice między raportem jednodniowym a opisem rutyny, dostępność i uwarunkowania społeczne, bez wykonywania wywiadów na rzeczywistych dzieciach.
 
@@ -98,5 +113,7 @@ W szwedzkim badaniu walidacyjnym [5] uczestniczyło 25 dzieci w wieku 6–8 lat 
 4. WHO. [Infant and young child feeding](https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding). Materiał informacyjny, odsyłacz.
 
 5. Validity of self-reported lunch recalls in Swedish school children aged 6–8 years. [PMID 24047239](https://pubmed.ncbi.nlm.nih.gov/24047239/). Dostęp 31.12.2026.
+
+6. Baxter SD, Guinn CH, Royer JA i wsp. Accuracy of children's school-breakfast reports and school-lunch reports (in 24-h dietary recalls) differs by retention interval. Eur J Clin Nutr. 2009;63(12):1394–1403. [PMID 19756033](https://pubmed.ncbi.nlm.nih.gov/19756033/), DOI 10.1038/ejcn.2009.107. Dostęp 31.12.2026.
 
 Źródła zweryfikowano 31.12.2026. Grafika SVG i karty są autorskie; GIF stanowi wspólny szablon edukacyjny. Recenzja specjalistyczna i pilotaż Moodle pozostają otwarte.
