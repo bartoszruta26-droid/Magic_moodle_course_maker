@@ -1293,3 +1293,20 @@ Zaliczenie: 12 punktów za karty, 6 za trzy poprawne pary rachunków, 2 za wskaz
 Źródło 11. FDA. [Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda), 2007, EN, część 6 pkt 1–2. Odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
 
 > Rozdział pozostaje projektem do niezależnego przeglądu klinicznego i metodologicznego oraz walidacji Moodle.
+
+## 30. Pracownia: przepływ uczestników i brak standardu odniesienia
+
+STARD 2015, objaśnienia pozycji 15, 16 i 19, [12] rozróżniają raportowanie wyników niejednoznacznych, brakujących danych i przepływu uczestników w badaniu dokładności diagnostycznej. Brak standardu odniesienia może uniemożliwić przypisanie kategorii prawdziwie dodatniej lub ujemnej. Jeżeli decyzja o weryfikacji zależy od wyniku badanego testu, może powstać obciążenie związane z częściowym potwierdzaniem wyników. Sama kompletność tabeli końcowej nie pozwala stwierdzić, czy uwzględniono wszystkich kwalifikujących się uczestników. Pracujemy na abstrakcyjnych liczbach i nie oceniamy rzeczywistych badań hormonalnych.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| DR7 | Brak badania odniesienia zapisano jako nieobecny stan. | Zachowaj niewiadomą. |
+| DR8 | Wykluczenia przed analizą pominięto w schemacie. | Rozdziel etapy i mianowniki. |
+| DR9 | Wynik pośredni i brak wyniku mają wspólną etykietę. | Odróżnij statusy. |
+| DR10 | Potwierdzono tylko niektóre wyniki, uznano za pełną weryfikację. | Wskaż ograniczenie doboru. |
+| DR11 | Sposób postępowania z brakami zdecydowano po analizie i nazwano zaplanowanym. | Zachowaj rzeczywisty moment decyzji. |
+| DR12 | Wskaźnik kompletności nazwano czułością diagnostyczną. | Rozróżnij rodzaje miar. |
+
+**Warsztat:** w fikcyjnym projekcie 120 rekordów spełnia warunki włączenia. W 100 dostępny jest wynik badanej metody, w 90 odnotowano standard odniesienia, oba wyniki istnieją dla 80 rekordów. Zatem 40 nie ma pary danych, a 80/120 = 66,7% stanowi kompletność par. Nie można obliczyć czułości bez dodatkowych kategorii i uzasadnienia sposobu doboru. Narysuj diagram przepływu, zachowując rzeczywiste mianowniki. Nie wykonuj badań osób ani nie podejmuj decyzji klinicznych. H5P pozostaje powiązany.
+
+12. STARD 2015 guidelines for reporting diagnostic accuracy studies: explanation and elaboration. [BMJ Open 2016;6:e012799](https://bmjopen.bmj.com/content/6/11/e012799), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna i metodologiczna otwarta.
