@@ -163,9 +163,24 @@ Darchini-Maragheh, Tang i Sinclair [9] w przeglądzie rozpoznawczym dotyczącym 
 
 **Ćwiczenie:** 163/315 ≈ 51,7%; 45/145 ≈ 31,0%. Różnica wynosi około 20,7 punktu procentowego, ale zbiory nie są niezależne. To częstość zastosowania instrumentów, nie skuteczność leczenia. Nie badaj osób ani nie reprodukuj skal. H5P pozostaje powiązany.
 
+## 3.8. Stacja J — język i kontekst kulturowy pomiaru
+
+W badaniu jakościowym przeprowadzonym w Japonii [10] uczestniczyło 15 dorosłych z historią znacznej utraty włosów w przebiegu łysienia plackowatego oraz siedmiu dermatologów. Autorzy oceniali zrozumiałość i znaczenie wybranych miar wyników klinicznych oraz relacji pacjentów, porównując wyniki z wcześniejszymi wywiadami w Ameryce Północnej. Zbieżność ustaleń nie oznacza, że każda wersja językowa narzędzia ma potwierdzone wszystkie właściwości psychometryczne. Nie przenosimy wniosków automatycznie na inne schorzenia, dzieci ani inne zakresy utraty włosów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UW55 | 15 pacjentów i siedmiu lekarzy opisano jako 22 pacjentów. | Rozdziel grupy uczestników. |
+| UW56 | Przekład uznano za pełną walidację narzędzia. | Sprawdź dowody adekwatne do wersji. |
+| UW57 | Wywiad jakościowy przedstawiono jako pomiar skuteczności terapii. | Ustal projekt i rzeczywisty cel badania. |
+| UW58 | Wynik z Japonii przeniesiono bez ograniczeń na inną populację. | Zapisz kontekst oraz granice wnioskowania. |
+| UW59 | Ocenę klinicysty podstawiono w miejsce relacji osoby. | Zachowaj oba źródła odrębnie. |
+| UW60 | Uczestnika proszono o udostępnienie prywatnej fotografii. | Użyj schematu fikcyjnego. |
+
+**Ćwiczenie:** przygotuj dwie wersje neutralnego opisu fikcyjnego raportu: pierwszą dla specjalisty, drugą w prostym języku. W każdej zachowaj identyczny zakres, datę, źródło i ograniczenie. Partner wskazuje, czy znaczenie pozostało takie samo. Nie tłumaczymy ani nie kopiujemy chronionych formularzy, nie oceniamy stanu zdrowia uczestników. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW54. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW60. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Prowadzący przyznaje po dwa punkty za poprawną identyfikację pola, wskazanie ograniczenia, zachowanie jednostki, neutralne przekazanie i ochronę prywatności. Uczeń poprawia błędną interpretację w tym samym fikcyjnym raporcie. Nie dołącza prawdziwych danych medycznych. Rozdział uzupełniający rozwijamy do 2500–3500 słów, minimum połowę przeznaczając na praktykę. Niezależna recenzja dermatologiczna pozostaje otwarta.
 
@@ -189,3 +204,5 @@ EN, odczyt abstraktów 31.12.2026. Parafrazy, karty, diagram i animacja autorski
 8. Klassen AF, Mansouri J, Kaur M i wsp. Development and validation of a patient-reported outcome measure for hair loss treatment: The HAIR-Q. J Cosmet Dermatol. 2024;23(11):3705–3715. [PMID 39013033](https://pubmed.ncbi.nlm.nih.gov/39013033/), DOI 10.1111/jocd.16465. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. Darchini-Maragheh E, Tang GT, Sinclair R. Outcome measure instruments for the assessment and treatment of androgenetic alopecia: a scoping review. Clin Exp Dermatol. 2026;51(12):2227–2232. [PMID 42335872](https://pubmed.ncbi.nlm.nih.gov/42335872/), DOI 10.1093/ced/llag267. Australia, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. Dermatologist and Patient Perceptions of Treatment Success in Alopecia Areata and Evaluation of Clinical Outcome Assessments in Japan. [PMID 33464474](https://pubmed.ncbi.nlm.nih.gov/33464474/). Japonia, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
