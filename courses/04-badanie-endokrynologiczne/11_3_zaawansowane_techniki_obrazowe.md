@@ -78,7 +78,7 @@ W pracy Whybra i wsp. [8] w ramach IBSI porównywano implementacje filtrów stos
 
 **Rachunek:** w abstrakcyjnym modelu 12 konfiguracji ma udokumentowaną wersję algorytmu, 10 ma opis metody wstępnego przetwarzania, osiem oba pola. Przy 16 konfiguracjach kompletność obu pól wynosi 50%; co najmniej jednego 14/16 = 87,5%. Nie oznacza to odsetka klinicznie poprawnych wyników. Uczestnik przygotowuje czteropolową metrykę: metoda, warunki, jednostka, granica wnioskowania. Nie obsługujemy obrazów pacjentów ani nie skanujemy uczestników.
 
-**Samoocena:** [H5P — cztery pola opisu obrazowania](h5p/11_03_cztery_pola_opisu_obrazowania.h5p), trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana 3,2 s. Karty OB1–OB24 stanowią alternatywę tekstową. Import, działanie bibliotek H5P i dostępność pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów.
+**Samoocena:** [H5P — cztery pola opisu obrazowania](h5p/11_03_cztery_pola_opisu_obrazowania.h5p), trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana 3,2 s. Karty OB1–OB42 stanowią alternatywę tekstową. Import, działanie bibliotek H5P i dostępność pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## 7. Pracownia E — zgodność implementacji a zamienność wyników
 
@@ -155,6 +155,21 @@ Agosti i wsp. [13] w przeglądzie z 2025 r. uwzględnili 49 publikacji dotycząc
 
 **Warsztat:** 6/49 ≈ 12,2% publikacji miało walidację zewnętrzną, a 22/49 ≈ 44,9% raportowało wskazane AUC. Odsetki dotyczą różnych właściwości badań; nie są wzajemnie rozłączne. Nie określaj indywidualnych rokowań ani nie dobieraj procedur. H5P pozostaje powiązany.
 
+## 12. Pracownia J — zbiór treningowy, testowy i odmienny cel predykcji
+
+W retrospektywnym badaniu Sathya i wsp. [14] wykorzystano obrazy MRI 222 osób z guzami neuroendokrynnymi przysadki, dzieląc dane na 149 przypadków treningowych i 73 testowe. Porównywano modele dla dwóch odrębnych pytań klasyfikacyjnych. W zbiorze testowym najlepsze raportowane AUC wynosiły odpowiednio 0,84 i 0,76. Autorzy wskazali konieczność dalszej walidacji klinicznej. Wartości AUC nie są odsetkiem poprawnych diagnoz ani oszacowaniem ryzyka konkretnej osoby. Zbiór testowy w obrębie jednego projektu nie stanowi sam przez się dowodu niezależnej walidacji zewnętrznej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OB37 | Dane treningowe nazwano danymi niezależnej oceny. | Oddziel funkcje zbiorów. |
+| OB38 | AUC jednego celu przypisano drugiemu. | Sprawdź dokładne pytanie klasyfikacyjne. |
+| OB39 | Wszystkie 222 przypadki opisano jako próbę testową. | Zachowaj rzeczywisty podział. |
+| OB40 | Wynik uzyskany w jednym projekcie nazwano ostatecznym dowodem zamienności. | Wskaż potrzebę dalszych badań. |
+| OB41 | Przegląd i potencjalnie zawarte w nim badanie dodano do jednej kohorty. | Ustal pokrywanie danych. |
+| OB42 | Wynik modelu zastosowano do indywidualnej decyzji zabiegowej. | Nie zastępuj właściwej oceny klinicznej. |
+
+**Warsztat:** 73/222 ≈ 32,9% przypadków w zbiorze testowym; 149/222 ≈ 67,1% w treningowym. Proporcje podziału danych nie są wskaźnikami trafności modelu. Przygotuj metrykę zakresu pytania, pochodzenia danych, miary i niewiadomej. H5P pozostaje powiązany; nie przetwarzamy obrazów pacjentów i nie dokonujemy decyzji klinicznych.
+
 ## Bibliografia
 
 1. ETA. [Clinical Practice Guidelines for thyroid nodule management](https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/). 2023.
@@ -176,5 +191,7 @@ Agosti i wsp. [13] w przeglądzie z 2025 r. uwzględnili 49 publikacji dotycząc
 12. Won SY, Lee N, Park YW i wsp. Quality reporting of radiomics analysis in pituitary adenomas: promoting clinical translation. Br J Radiol. 2022;95(1139):20220401. [PMID 36018049](https://pubmed.ncbi.nlm.nih.gov/36018049/), DOI 10.1259/bjr.20220401. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 13. Agosti E, Mangili M, Panciani PP i wsp. Radiomics in Pituitary Adenomas: A Systematic Review of Clinical Applications and Predictive Models. J Clin Med. 2025;14(18):6595. [PMID 41010799](https://pubmed.ncbi.nlm.nih.gov/41010799/), DOI 10.3390/jcm14186595. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
+14. Sathya A, Goyal-Honavar A, Chacko AG i wsp. Is radiomics a useful addition to magnetic resonance imaging in the preoperative classification of PitNETs? Acta Neurochir (Wien). 2024;166:91. [PMID 38376544](https://pubmed.ncbi.nlm.nih.gov/38376544/), DOI 10.1007/s00701-024-05977-4. Indie, EN; odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 *Przed publikacją: niezależna recenzja kliniczna i radiologiczna oraz próba importu Moodle.*
