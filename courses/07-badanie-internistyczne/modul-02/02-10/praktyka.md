@@ -118,7 +118,24 @@ ILO [9] przedstawia ICSE-18 jako klasyfikację statystyczną miejsc pracy wedłu
 
 **Warsztat:** zestaw modelowy zawiera 20 rekordów miejsc pracy; 15 opisano w obu osiach klasyfikacji, trzy tylko w jednej, a dwa w żadnej. Pełność dwuwymiarowego zapisu wynosi 75%, dostępność przynajmniej jednej osi 90%. To odsetki rekordów, nie osób, ponieważ jedna osoba może mieć więcej niż jedno zajęcie. Sporządź metrykę źródła, wersji klasyfikacji i jednostki analizy. Nie zbieraj prywatnych danych o zatrudnieniu i nie dokonuj oceny prawnej ani medycznej.
 
-**Samoocena:** [H5P cztery pola](wywiad_zawodowy.h5p), trzy pytania i czterostopniowa animacja. Alternatywa tekstowa: karty WZ1–WZ48. Po dwa punkty za poprawne źródło, czas, czynność i opis braku. Nie zmieniamy konfiguracji kursu ani nie orzekamy o zdrowiu uczestników.
+## Stacja I. Godziny typowe, faktyczne i wynagradzane
+
+ILOSTAT [10] rozróżnia czas rzeczywiście przepracowany w określonym okresie odniesienia i czas zwykle przepracowywany. Definicje statystyczne uwzględniają między innymi aktywności bezpośrednio związane z wykonywaniem pracy, działania pomocnicze oraz niektóre krótkie przerwy i przestoje. Czas wynagradzany może obejmować okresy, w których czynności nie były wykonywane. W dokumentacji wywiadu zawodowego te trzy pojęcia nie powinny być traktowane zamiennie. Równie ważne jest rozróżnienie między łącznym czasem pracy a czasem wykonywania jednej określonej czynności. Nie wyprowadzamy z tych danych indywidualnego oszacowania narażenia, zdolności do pracy ani rozstrzygnięcia o zgodności z polskim prawem. Wymogi prawa pracy zależą od regulacji właściwych danej sytuacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WZ49 | Tygodniowy czas typowy przepisano jako faktyczny czas z zeszłego tygodnia. | Zachowaj dwie odrębne zmienne. |
+| WZ50 | Czas płatnego urlopu uznano za czas rzeczywistej czynności. | Rozróżnij czas wynagradzany i wykonywany. |
+| WZ51 | Cały dzień pracy przypisano jednemu zadaniu, choć nie opisano rozkładu czasu. | Nie utożsamiaj czasu pracy z czasem zadania. |
+| WZ52 | Dwie aktywności w jednej godzinie zsumowano jako dwie godziny kalendarzowe. | Sprawdź nakładanie przedziałów i jednostki. |
+| WZ53 | Dane jednej niezwykłej zmiany nazwano rutyną. | Oznacz okres odniesienia i zmienność. |
+| WZ54 | Brak danych o godzinach dodatkowej pracy utożsamiono z zerem. | Zapisz status nieznany. |
+
+**Warsztat liczbowy:** karta modelowa wskazuje zwykle 40 godzin pracy tygodniowo, a w określonym tygodniu 32 godziny faktyczne. Różnica wynosi osiem godzin, ale przyczyny w tym przypadku nie podano. W obrębie 32 godzin określono 10 godzin zadania A, 12 godzin zadania B bez nakładania się i 10 godzin bez dokładniejszego opisu. Nie przypisuj ostatnich godzin do któregoś zadania ani nie wyliczaj z nich ekspozycji. Sporządź metrykę zawierającą nazwę wskaźnika, źródło, tydzień odniesienia i ograniczenie.
+
+**Ćwiczenie przekazania:** sformułuj dwa zdania dla fikcyjnego zespołu. Pierwsze opisuje ustalone wartości, drugie wskazuje pytanie o to, czego dokument nie zawiera. W kolejnym wariancie zamień brak danych na odnotowaną odmowę udzielenia odpowiedzi i popraw notatkę, zachowując różnicę. Nie zbieraj danych uczestników ani nie oceniaj ich warunków zatrudnienia. Oceniana jest umiejętność przedstawienia danych bez wykraczania poza ich zakres.
+
+**Samoocena:** [H5P cztery pola](wywiad_zawodowy.h5p), trzy pytania i czterostopniowa animacja. Alternatywa tekstowa: karty WZ1–WZ54. Po dwa punkty za poprawne źródło, czas, czynność i opis braku. Nie zmieniamy konfiguracji kursu ani nie orzekamy o zdrowiu uczestników.
 
 Źródła i ograniczenia: [rozdział teoretyczny](rozdzial.md). Cel 2500–3500 słów łącznie, minimum połowa praktyki; dalsze uzupełnienie i niezależna recenzja. H5P wymaga bibliotek z manifestu, import i renderowanie w Moodle niezweryfikowane.
 
@@ -133,3 +150,5 @@ ILO [9] przedstawia ICSE-18 jako klasyfikację statystyczną miejsc pracy wedłu
 8. International Labour Organization. [International Standard Classification of Occupations (ISCO)](https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Klasyfikacja statystyczna nie zastępuje wymogów prawnych ani oceny medycyny pracy.
 
 9. International Labour Organization. [International Classifications of Status at Work and Status in Employment (ICSE and ICSaW)](https://ilostat.ilo.org/methods/concepts-and-definitions/classification-status-at-work/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Klasyfikacja statystyczna nie rozstrzyga obowiązków prawnych ani medycznych.
+
+10. International Labour Organization. [Wages and Working Time Statistics (COND database)](https://ilostat.ilo.org/databases/cond/description/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Definicje statystyczne nie rozstrzygają indywidualnych obowiązków prawnych ani stanu zdrowia.
