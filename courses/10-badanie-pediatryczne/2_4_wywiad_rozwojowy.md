@@ -85,11 +85,26 @@ Sheldrick, Neger i Perrin [7] analizowali kompletne dane 451 spośród 465 rodzi
 
 **Warsztat:** 108/451 ≈ 23,9% to udział kompletnych odpowiedzi zawierających obawy w tej próbie. W fikcyjnym formularzu zachowaj osobno relację i status dokumentu. Nie reprodukuj narzędzi, nie przeprowadzaj badań osób. H5P pozostaje powiązany.
 
+### Stacja E — wyniki przeglądu a możliwość przenoszenia narzędzi
+
+Przegląd systematyczny dotyczący narzędzi identyfikowania trudności rozwojowych w krajach o wysokich dochodach [8] objął 52 artykuły po wyszukaniu 2078 publikacji. Wskazano niejednorodną trafność narzędzi w różnych krajach i kulturach oraz ograniczoną liczbę badań dotyczących dalszego postępowania po wyniku przesiewowym. Czytelny formularz nie musi być zwalidowanym przekładem, a wykonalność badania nie dowodzi jego trafności. W warsztacie nie wybieramy instrumentu dla konkretnego dziecka i nie interpretujemy wyników klinicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WR25 | 2078 rekordów nazwano końcową liczbą artykułów. | Odróżnij wyszukiwanie i włączenie 52 prac. |
+| WR26 | Tłumaczenie nazwano walidacją językową. | Oddziel przekład od dowodów właściwości pomiarowych. |
+| WR27 | Łatwość użycia utożsamiono z wysoką trafnością. | Zachowaj różne miary. |
+| WR28 | Zapis wyniku przesiewu uznano za wykonaną konsultację. | Rozdziel poszczególne statusy. |
+| WR29 | Różnicę języka potraktowano jako deficyt dziecka. | Nie wyciągaj takiego wniosku z bariery komunikacyjnej. |
+| WR30 | W realnym nagłym zagrożeniu oczekuje się na analizę formularza. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** opracuj tabelę porównawczą dwóch wymyślonych formularzy: wersja, zakres językowy, cel, podstawa i nieustalone elementy. 52/2078 ≈ 2,5% to udział włączonych artykułów w zapisach wyszukiwania tego przeglądu, nie skuteczność przesiewu. Nie reprodukuj żadnego narzędzia. H5P pozostaje powiązany.
+
 ## 2.4.3. Przypadek i samoocena
 
 **Ćwiczenie:** w 16 fikcyjnych kartach 12 zawiera czas, 10 źródło i osiem oba. Obie informacje: 50%; co najmniej jedna: 87,5%. Dwie karty nie zawierają żadnej. Jest to miara kompletności dokumentacji, nie odsetek dzieci z zaburzeniami rozwoju. W kolejnej karcie opisz pytanie o kontekst, preferowaną formę rozmowy i właściwego adresata pytania. Nie przeprowadzaj zadań rozwojowych na osobach.
 
-[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Nie ocenia się osób ani rodziny; oceniamy wyłącznie fikcyjną dokumentację. Docelowo 2500–3500 słów, minimum połowa praktyki. Recenzja pediatryczna otwarta.
 
@@ -106,3 +121,5 @@ EN, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukc
 6. Schlichte-Seaberg L, Vangala S, Porras-Javier L i wsp. Shared Understanding Between Parents and Clinicians Regarding Developmental Screening and Referrals. Acad Pediatr. 2026;26(2):103121. [PMID 40789368](https://pubmed.ncbi.nlm.nih.gov/40789368/), DOI 10.1016/j.acap.2025.103121. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 7. Sheldrick RC, Neger EN, Perrin EC. Concerns about development, behavior, and learning among parents seeking pediatric care. J Dev Behav Pediatr. 2012;33(2):156–160. [PMID 22183104](https://pubmed.ncbi.nlm.nih.gov/22183104/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3272101/), DOI 10.1097/DBP.0b013e3182420f4a. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. Developmental screening tools for identification of children with developmental difficulties in high-income countries: a systematic review. [PMID 39816889](https://pubmed.ncbi.nlm.nih.gov/39816889/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
