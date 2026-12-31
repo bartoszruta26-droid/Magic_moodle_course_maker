@@ -151,6 +151,21 @@ Analiza dwóch randomizowanych prób cyfrowego programu medytacyjnego [11] opisa
 
 **Ćwiczenie:** oblicz 88/315 ≈ 27,9% i 40/396 ≈ 10,1%. To odsetki w dwóch odrębnych próbach, a nie oszacowanie efektu między grupami losowymi. Zapisz źródło, czas, definicję zdarzenia i ograniczenie. Nie wykonuj rzeczywistych praktyk, nie wywołuj dyskomfortu ani nie dobieraj leczenia.
 
+## 7.7. Pracownia J — dyskomfort, ograniczenie funkcji i długotrwała szkoda
+
+Matko i Van Dam [12] w przeglądzie z 2026 r. zwracają uwagę na różnice w definiowaniu i opisywaniu niepożądanych doświadczeń związanych z medytacją. Przytoczone w literaturze zakresy zgłaszanych zdarzeń oraz ograniczeń funkcjonalnych zależą od populacji, sposobu zbierania danych i definicji. Nie można z nich wyprowadzić jednego uniwersalnego odsetka ryzyka wszystkich praktyk. Autorzy wskazują niepewność dotyczącą rozróżnienia przejściowego dyskomfortu i trwałej szkody. W sytuacji zgłaszania trudności należy traktować relację osoby poważnie, nie uznając pogorszenia za obowiązkowy etap rozwoju. Nie przeprowadzamy rzeczywistych sesji ani oceny klinicznej w ramach ćwiczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| RE37 | Różne definicje zdarzeń potraktowano jako jedną miarę. | Zachowaj definicje źródeł. |
+| RE38 | Zakres między badaniami nazwano indywidualnym prawdopodobieństwem. | Rozróżnij poziomy wnioskowania. |
+| RE39 | Przeżycie chwilowego dyskomfortu i ograniczenie funkcjonowania zapisano identycznie. | Rozdziel opis, czas i wpływ. |
+| RE40 | Uczestnika nakłania się do kontynuacji mimo zgłoszenia trudności. | Uszanuj możliwość przerwania i potrzebę pomocy. |
+| RE41 | Brak oceny odległej nazwano brakiem trwałych skutków. | Zapisz niewiadomą. |
+| RE42 | W realnym zagrożeniu oczekuje się na konsultację organizatora. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki relacji z odmiennym czasem, znaczeniem dla codzienności i statusem dalszego wyjaśnienia. Nie porównuj odsetków bez definicji, nie uogólniaj przyczyn. Nie wywołuj dyskomfortu ani nie udzielaj indywidualnych zaleceń terapeutycznych. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. NCCIH. Relaxation Techniques: What You Need To Know. [Informacje](https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know).
@@ -170,5 +185,7 @@ Analiza dwóch randomizowanych prób cyfrowego programu medytacyjnego [11] opisa
 10. Baer R, Crane C, Montero-Marin J i wsp. Frequency of Self-reported Unpleasant Events and Harm in a Mindfulness-Based Program in Two General Population Samples. Mindfulness (N Y). 2021;12(3):763–774. [PMID 33747251](https://pubmed.ncbi.nlm.nih.gov/33747251/). DOI 10.1007/s12671-020-01547-8. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 11. Prevalence and Predictors of Self-Reported Adverse Experiences in Digital Meditation Training: 2 Randomized Controlled Trials. [PMID 42284591](https://pubmed.ncbi.nlm.nih.gov/42284591/). Odczyt 31.12.2026.
+
+12. Matko K, Van Dam NT. Beyond serenity: Adverse effects of meditation and mindfulness in clinical practice. Curr Opin Psychol. 2026;67:102197. [PMID 41176868](https://pubmed.ncbi.nlm.nih.gov/41176868/), DOI 10.1016/j.copsyc.2025.102197. Odczyt 31.12.2026.
 
 Materiał programu czteroletniego do niezależnej recenzji i próby importu Moodle.
