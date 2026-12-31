@@ -1429,3 +1429,21 @@ W pierwszej fikcyjnej karcie zapisano, że ruch występuje w określonym kontek�
 
 [21]: https://doi.org/10.1002/mds.27121
 [22]: https://doi.org/10.1002/mds.30220
+
+
+## 31. Pracownia porównywania zapisów zdalnych i bezpośrednich
+
+Newton i wsp. [23] porównali oceny nagrań zdalnych i wykonanych na miejscu w badaniu 11 osób z wcześniej rozpoznanym drżeniem samoistnym i 15 uczestników z grupy kontrolnej. Uzyskano ważoną kappa 0,67 oraz średnią zgodność procentową 63,7%; przy mniej nasilonym drżeniu zgodność była niższa. Wyniki dotyczą małego badania i porównania dwóch form zapisu, a nie samodzielnej oceny przyczyny ruchów na podstawie przypadkowego filmu. Ograniczony kadr albo słabsza widoczność ruchu nie dowodzą, że ruch nie występuje. Chronimy prywatność osoby i rozdzielamy obserwację, źródło, kontekst oraz status wniosku.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| RM7 | Kappa 0,67 uznana za 67% trafności rozpoznań. | Oddziel miarę zgodności od trafności. |
+| RM8 | Wszystkie nagrania nazwano odrębnymi uczestnikami. | Rozdziel nagrania i osoby. |
+| RM9 | Nieczytelny ruch zapisano jako nieobecny. | Oznacz ograniczenie obserwacji. |
+| RM10 | Wynik małej próby przeniesiono na każdy rodzaj ruchu. | Zachowaj zakres i kontekst walidacji. |
+| RM11 | Uczestnika proszono o udostępnienie prywatnego filmu. | Zastosuj wyłącznie fikcyjne opisy. |
+| RM12 | W rzeczywistym nagłym zagrożeniu oczekuje się na film. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** porównaj dwie fikcyjne notatki, jedną z niepełnym opisem kadru. Wskaż datę, źródło, zakres widoczności i niewiadomą. Nie wykonuj prób ruchowych ani badań, nie publikuj nagrań. H5P pozostaje powiązany.
+
+[23] Newton D, McGurn M, Hernandez DI i wsp. Through the Looking Glass: Remote Versus In-Person Videotaped Neurologic Assessment of Essential Tremor. Mov Disord Clin Pract. 2022;9(1):87–90. [PMID 35005070](https://pubmed.ncbi.nlm.nih.gov/35005070/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8721827/), DOI 10.1002/mdc3.13373. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja neurologiczna otwarta.
