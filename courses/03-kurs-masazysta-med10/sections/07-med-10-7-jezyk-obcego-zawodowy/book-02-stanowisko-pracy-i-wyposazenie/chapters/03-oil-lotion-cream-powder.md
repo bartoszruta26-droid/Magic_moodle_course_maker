@@ -93,11 +93,36 @@ A: Thank you. I will record the information as unverified. — Dziękuję. Zapis
 
 **Warsztat:** przygotuj trzy alternatywne pytania o fikcyjne etykiety, jedno z could, drugie z can i trzecie z would you mind. Rozróżnij prośbę, odpowiedź i potwierdzony status. Nie stosuj preparatów ani nie składaj obietnic zdrowotnych. H5P pozostaje powiązany.
 
+### Stacja D — opakowanie, substancja i informacja
+
+Cambridge Grammar [4] pokazuje, że przy rzeczownikach niepoliczalnych można określić ilość przez nazwę pojemnika lub jednostki. W języku zawodowym ważne jest rozróżnienie produktu i opakowania. Oil opisuje substancję, a bottle jest policzalnym pojemnikiem. Podobnie information jest zwykle niepoliczalne, ale można policzyć fields (pola formularza), records (rekordy) lub documents (dokumenty). Nie oznacza to, że dwa opakowania zawierają tę samą ilość substancji albo mają ten sam skład.
+
+| Karta | Materiał do poprawy (fikcyjny) | Odpowiedź wzorcowa |
+|---|---|---|
+| OP19 | Three bottle of oil. | Three bottles of oil — trzy butelki oleju. |
+| OP20 | Two information are missing. | Two pieces of information are missing — brakuje dwóch informacji. |
+| OP21 | How many cream is left? | How much cream is left? — ile kremu zostało? |
+| OP22 | How much jars are sealed? | How many jars are sealed? — ile słoiczków jest zamkniętych? |
+| OP23 | Some equipment are missing. | Some equipment is missing — brakuje części wyposażenia. |
+| OP24 | The two containers are identical, so the ingredients are identical. | Identical containers do not confirm identical ingredients — identyczne opakowania nie potwierdzają identycznego składu. |
+
+**Dialog modelowy (EN/PL):**
+
+A: How many containers are listed? — Ile pojemników zapisano w wykazie?
+
+B: Four containers, but one label is incomplete. — Cztery pojemniki, lecz jedna etykieta jest niekompletna.
+
+A: Do we have the missing information? — Czy mamy brakującą informację?
+
+B: Not yet. The information is unverified. — Jeszcze nie. Informacja nie została zweryfikowana.
+
+**Warsztat:** przygotuj cztery fikcyjne zdania opisujące liczbę opakowań oraz dwa opisujące nieznaną ilość substancji. Partner sprawdza poprawność liczby i zgodności czasownika. Nie używaj prawdziwych produktów ani nie zalecaj ich zastosowania.
+
 ## 4. Zadanie końcowe
 
 W fikcyjnym rejestrze 12 opakowań dziewięć ma potwierdzoną czytelność etykiety, sześć potwierdzony numer partii, pięć oba pola. Oblicz udział kompletnych rekordów: 5/12 × 100% ≈ 41,7%. To miara kompletności zapisu, nie bezpieczeństwa produktów. Przygotuj dwujęzyczny raport czterech pól: nazwa, opakowanie, informacje źródłowe, status. Wpisz pytanie wyjaśniające brak. Nie wykorzystuj realnych danych klientów.
 
-[H5P — Oil, lotion, cream, powder](07_02_02_cztery_pola_opisu_produktu.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela słownictwa i karty OP1–OP12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — Oil, lotion, cream, powder](07_02_02_cztery_pola_opisu_produktu.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela słownictwa i karty OP1–OP24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne słownictwo, gramatykę, rozróżnienie źródła, status i neutralne wyjaśnienie. Nie podawaj zaleceń stosowania, dawek ani technik zabiegowych. Zaliczenie tego ćwiczenia nie nadaje kwalifikacji państwowej. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki językowej.
 
@@ -107,6 +132,8 @@ Po dwa punkty za poprawne słownictwo, gramatykę, rozróżnienie źródła, sta
 2. Parlament Europejski i Rada. [Rozporządzenie (WE) nr 1223/2009 dotyczące produktów kosmetycznych, art. 19](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex%3A32009R1223). EN, odczyt 31.12.2026; przed zastosowaniem sprawdzić aktualną wersję skonsolidowaną i właściwe przepisy.
 
 3. Cambridge Dictionary. [Requests](https://dictionary.cambridge.org/grammar/british-grammar/requests), EN, odczyt 31.12.2026. Parafraza autorska; dialog i przykłady syntetyczne.
+
+4. Cambridge Dictionary. [Nouns: countable and uncountable](https://dictionary.cambridge.org/uk/grammar/british-grammar/countable-uncountable), EN, odczyt 31.12.2026. Parafraza autorska; dialog i przykłady syntetyczne.
 
 Parafrazy, przykłady, karty, diagram i grafiki autorskie. Zastąpiono nieadekwatny ogólny szablon masażu treścią językową. Recenzja językowa, BHP i prawna otwarte.
 
