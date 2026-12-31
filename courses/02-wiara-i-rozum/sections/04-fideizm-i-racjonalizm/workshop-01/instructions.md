@@ -290,6 +290,23 @@ OpenStax (§5.5) porządkuje błędy nieformalne według rodzaju problemu: zwią
 **Warsztat:** wybierz dwie karty. Napisz zwięzły komentarz z czterech elementów: fragment, rodzaj problemu, powód i propozycja naprawy. Uzasadnij, czego korekta jeszcze nie dowodzi. Nie zmieniamy skali, wag ani progów aktywności Workshop. H5P pozostaje powiązany.
 
 
+## Etap 15. Anzelmiańskie poszukiwanie rozumienia: zakres tezy i jej racji
+
+W encyklice *Fides et ratio*, nr 42 [13], Jan Paweł II przedstawia myśl Anzelma z Canterbury: pierwszeństwo wiary nie wyklucza samodzielnych poszukiwań intelektualnych. Dokument odróżnia możliwość racjonalnego zrozumienia określonej prawdy od pełnego objęcia jej sposobu istnienia. W warsztacie analizujemy interpretację przedstawioną przez encyklikę; nie utożsamiamy jej automatycznie z każdym historycznym argumentem Anzelma.
+
+**Próba recenzji:** uczestnik pisze, że skoro pewna rzeczywistość nie jest całkowicie poznawalna, wszelkie dotyczące jej rozumowanie jest bezcelowe. Recenzent powinien odtworzyć ukrytą przesłankę: badanie ma wartość tylko wtedy, gdy jest w stanie rozstrzygnąć wszystko. Następnie ocenia tę przesłankę niezależnie od deklaracji religijnych autora.
+
+| Karta | Fikcyjna interpretacja | Korekta |
+|---|---|---|
+| WI19 | Częściowe rozumienie utożsamiono z całkowitym poznaniem. | Rozdziel zakresy twierdzeń. |
+| WI20 | Pierwszeństwo wiary uznano za zakaz filozofowania. | Sprawdź ujęcie nr 42. |
+| WI21 | Jedno zdanie encykliki nazwano pełnym wykładem Anzelma. | Zachowaj różnicę źródeł i zakresów. |
+| WI22 | Brak kompletnego wyjaśnienia oznacza fałsz tezy. | Wskaż brakujące uzasadnienie takiego przejścia. |
+| WI23 | Zgodę z wnioskiem przyjęto za dowód poprawności argumentu. | Oceń przesłanki i formę osobno. |
+| WI24 | Od uczestnika żąda się ujawnienia jego przekonań. | Oceniaj tekst ćwiczenia, respektuj prywatność. |
+
+**Zastosowanie:** opracuj jeden komentarz w formie: interpretacja, fragment źródła, ograniczenie, pytanie do dalszego badania. Porównaj dwa komentarze przy użyciu dotychczasowej rubryki. Nie wprowadzaj nowych progów ani zmian konfiguracji. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio, nr 52–55. 1998. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
@@ -312,4 +329,6 @@ OpenStax (§5.5) porządkuje błędy nieformalne według rodzaju problemu: zwią
 
 12. OpenStax. [Introduction to Philosophy, §5.5 Informal Fallacies](https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies), EN, odczyt 30.12.2026. Odsyłacz do podręcznika, przykłady autorskie.
 
-Źródła sprawdzono 24, 26, 27, 28 i 30.12.2026. Scenariusze, rubryki i przykłady są autorskie. Konieczne: niezależna recenzja filozoficzna, konfiguracja Workshop oraz import i pilotaż z fikcyjnymi kontami. Nie wykonano żadnego z tych etapów technicznych.
+13. Jan Paweł II. [Fides et ratio, nr 42](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), 1998, PL; odczyt 31.12.2026. Parafraza autorska.
+
+Źródła sprawdzono 24, 26, 27, 28, 30 i 31.12.2026. Scenariusze, rubryki i przykłady są autorskie. Konieczne: niezależna recenzja filozoficzna, konfiguracja Workshop oraz import i pilotaż z fikcyjnymi kontami. Nie wykonano żadnego z tych etapów technicznych.
