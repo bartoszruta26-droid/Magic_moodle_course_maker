@@ -71,3 +71,18 @@ Powiązane materiały: [Czym jest prawda?](page-01-czym-jest-prawda.md), [Prawo 
 | Uczestnika proszono o przedstawienie własnej krzywdy. | Stosować wyłącznie fikcyjne przypadki. |
 
 **Warsztat:** przygotuj cztery krótkie noty o modelowym zdarzeniu: obserwację, niepotwierdzoną relację, sprostowanie oraz uzasadnione przekazanie do właściwej osoby. Oznacz sposób ochrony prywatności i granicę wniosku. Źródło [łacińskie](https://www.vatican.va/archive/catechism_lt/p3s2c2a8_lt.htm) i angielskie odczytano 31.12.2026. Parafraza autorska; ocena formacyjna, konfiguracja kursu niezmieniona.
+
+## 7. Pracownia porównawcza: informacja publiczna i wiarygodność przekazu
+
+[KKK 2493–2497](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/v_the_use_of_the_social_communications_media.index.html) opisuje rolę środków społecznego przekazu w życiu wspólnoty. W szczególności paragraf 2494 łączy rzetelność informacji z miłością, sprawiedliwością i dobrem wspólnym, a 2496 zwraca uwagę na potrzebę świadomego korzystania z przekazu. Zastosowanie tych zasad w sieci wymaga zachowania kontekstu, daty i źródła. Popularność, liczba polubień ani atrakcyjna grafika nie potwierdzają prawdziwości twierdzenia. Obowiązek poszanowania prawdy nie znosi ochrony prywatności.
+
+| Fikcyjna sytuacja | Rozwiązanie do dyskusji |
+|---|---|
+| Stary materiał przedstawiono jako aktualne wydarzenie. | Zachować datę i sprawdzić kontekst. |
+| Nagłówek nadał niepewnej hipotezie ton pewności. | Przywrócić rzeczywisty status informacji. |
+| Tłumaczenie skrócono tak, że zmieniło sens. | Porównać tekst z oryginałem. |
+| Wielokrotne udostępnienie uznano za niezależne potwierdzenia. | Sprawdzić pochodzenie przekazu. |
+| Publiczny wpis zawiera niepotrzebne dane osób. | Chronić godność i prywatność. |
+| Grupa odmawia sprostowania błędu. | Przygotować uczciwą korektę ze źródłem. |
+
+**Warsztat:** opracuj dwie fikcyjne wersje krótkiej wiadomości: pierwszą jako materiał niepotwierdzony, drugą po udokumentowanym wyjaśnieniu. Partner zaznacza źródło, datę, zakres i zmianę statusu. Nie publikuj prawdziwych danych ani nie wysyłaj wiadomości. Wybierz [mapę weryfikacji H5P](h5p-01/mapa-weryfikacji.h5p) do powtórzenia odróżniania twierdzeń od dowodów; nie zmieniamy konfiguracji oceniania. Tekst oficjalny EN odczytano 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
