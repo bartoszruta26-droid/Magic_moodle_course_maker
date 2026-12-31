@@ -264,6 +264,21 @@ WCAG 2.2, kryteria 3.3.1 i 3.3.3 [20], odróżniają identyfikowanie błędu dan
 
 **Warsztat:** opracuj modelową treść dwóch komunikatów, jednego o rzeczywistym błędzie formatu i drugiego potwierdzającego dobrowolne pominięcie. Sprawdź, czy nie wymuszają danych osobowych i czy różnią się znaczeniem bez używania kolorów. Nie zmieniaj konfiguracji ankiety, ocen ani reguł zaliczenia; próba importu i test z technologiami wspomagającymi pozostają otwarte. H5P pozostaje powiązany.
 
+## 17. Stacja J — komunikat o stanie procesu i dostępność
+
+WCAG 2.2, kryterium 4.1.3 [21], dotyczy informacji o stanie procesu lub wyniku czynności, która pojawia się bez zmiany kontekstu. Taki komunikat powinien być udostępniony technologiom wspomagającym przez właściwą rolę lub właściwość, bez konieczności przenoszenia na niego fokusu. Samo wyświetlenie krótkiej informacji wizualnej nie potwierdza jej dostępności. W hipotetycznej ewaluacji kursu odróżniamy wskazanie stanu od faktycznego zapisu odpowiedzi: komunikat sukcesu musi odpowiadać potwierdzonemu zakończeniu operacji. Należy również zachować dobrowolność formularza.
+
+| Karta | Modelowy problem | Kierunek poprawy |
+|---|---|---|
+| QF31 | Pojawia się ikona bez opisu potwierdzenia. | Zaplanuj czytelną informację tekstową. |
+| QF32 | Stan oczekiwania nazwano zakończeniem zapisu. | Zachowaj rzeczywisty stan operacji. |
+| QF33 | Informację wizualną uznano za dostępną dla czytnika ekranu. | Zaplanuj test technologii wspomagającej. |
+| QF34 | Każde dobrowolne pominięcie generuje ostrzeżenie o błędzie. | Rozróżnij prawidłowe pominięcie i problem techniczny. |
+| QF35 | Powtórzenie zapisu tworzy drugi rekord. | Zaplanuj weryfikację poprzedniego wyniku. |
+| QF36 | W komunikacie sukcesu wyświetlono treść osobistej odpowiedzi. | Ogranicz go do informacji potrzebnej użytkownikowi. |
+
+**Warsztat:** opracuj modelowe komunikaty „Trwa zapis”, „Zapis potwierdzony” i „Nie udało się potwierdzić zapisu”. Ustal, na podstawie jakiego zdarzenia wolno wybrać każdy z nich. Nie testujemy rzeczywistych formularzy ani nie ingerujemy w konfigurację Moodle, ocen i zaliczeń. Odbiór docelowej dostępności pozostaje otwarty; H5P bez zmian.
+
 ## Źródła
 
 1. MoodleDocs. [Survey activity](https://docs.moodle.org/403/en/Survey_activity).
@@ -295,5 +310,7 @@ WCAG 2.2, kryteria 3.3.1 i 3.3.3 [20], odróżniają identyfikowanie błędu dan
 19. W3C WAI. [Tables Tutorial](https://www.w3.org/WAI/tutorials/tables/) · [Caption & Summary](https://www.w3.org/WAI/tutorials/tables/caption-summary/), EN, odczyt 30.12.2026.
 
 20. W3C WAI. [Understanding SC 3.3.1](https://www.w3.org/WAI/WCAG22/Understanding/error-identification) oraz [Understanding SC 3.3.3](https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+21. W3C WAI. [Understanding SC 4.1.3: Status Messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie deklarujemy zgodności bez testu.
 
 Źródła sprawdzone 24–30.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
