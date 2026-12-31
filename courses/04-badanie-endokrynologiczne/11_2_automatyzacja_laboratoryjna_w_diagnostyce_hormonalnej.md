@@ -96,7 +96,22 @@ CDC w materiałach programu HoSt [7] rozróżnia średnią różnicę wyników m
 
 **Ćwiczenie:** dla dwóch fikcyjnych różnic w jednostkach symbolicznych −8 i +8 średnia podpisana wynosi 0, średnia różnic bezwzględnych 8. Dla pary −2 i +2 średnia podpisana również wynosi 0, ale średnia różnic bezwzględnych 2. Żadna wartość nie jest progiem klinicznym. Zapisz analit, metodę, datę i ograniczenie raportu.
 
-[H5P — cztery pola opisu automatyzacji](h5p/11_02_cztery_pola_opisu_automatyzacji.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa: AL1–AL6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[H5P — cztery pola opisu automatyzacji](h5p/11_02_cztery_pola_opisu_automatyzacji.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa: AL1–AL12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+
+## 8. Pracownia E — podejrzenie interferencji a jej potwierdzenie
+
+Przegląd Ghazala i wsp. [8] dotyczący zakłóceń oznaczeń immunochemicznych opisuje możliwość wystąpienia błędu zarówno dodatniego, jak i ujemnego. Autorzy wskazują, że współczesne systemy pomiarowe nie są całkowicie wolne od takich zdarzeń. Rozbieżność między raportami jest podstawą do wyjaśnienia, nie dowodem konkretnej przyczyny. W warsztacie nie manipulujemy próbkami, nie odtwarzamy procedur laboratoryjnych i nie zalecamy zmian leczenia. Zachowujemy wynik oryginalny, metodę, status oraz pytanie do odpowiedzialnego laboratorium.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AL7 | Każde podejrzenie interferencji zapisano jako potwierdzone. | Zachowaj status sprawy i źródło hipotezy. |
+| AL8 | Wszystkie zakłócenia przypisano jednemu kierunkowi błędu. | Nie uogólniaj mechanizmu bez dowodów. |
+| AL9 | W raporcie po aktualizacji zniknęła wersja metody. | Zapisz brak i zachowaj historię. |
+| AL10 | Wynik uzyskany drugą metodą nadpisał pierwszy zapis. | Zachowaj oba źródła i ograniczenie porównania. |
+| AL11 | Zmianę technologii uznano za gwarancję braku zakłóceń. | Sprawdź dowody dotyczące konkretnej metody. |
+| AL12 | Realne zagrożenie ma czekać na potwierdzenie hipotezy. | Natychmiast wezwać właściwą pomoc. |
+
+**Ćwiczenie:** w 16 fikcyjnych rekordach 11 ma udokumentowaną metodę, dziewięć status konsultacji, siedem oba. Kompletność obu pól to 43,75%; nie jest to częstość interferencji. Zapisz pytanie wyjaśniające brak, nie koryguj samodzielnie wyników. H5P pozostaje powiązany.
 
 ## Bibliografia
 
@@ -108,5 +123,7 @@ CDC w materiałach programu HoSt [7] rozróżnia średnią różnicę wyników m
 6. WHO. [Formulate and start monitoring internal quality controls](https://extranet.who.int/lqsi/content/formulate-and-start-monitoring-internal-quality-controls).
 
 7. CDC. [HoSt FAQs — mean bias and sample bias](https://www.cdc.gov/clinical-standardization-programs/php/hormones/host-faqs.html). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. Ghazal K, Brabant S, Prie D, Piketty ML. Hormone Immunoassay Interference: A 2021 Update. Ann Lab Med. 2022;42(1):3–23. [PMID 34374345](https://pubmed.ncbi.nlm.nih.gov/34374345/), DOI 10.3343/alm.2022.42.1.3. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 *Przed publikacją wymagana niezależna recenzja laboratoryjna i kliniczna oraz próba importu Moodle.*
