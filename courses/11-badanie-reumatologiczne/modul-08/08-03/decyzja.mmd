@@ -1,0 +1,10 @@
+flowchart TD
+ A["Wywiad i badanie"] --> B{"Podejrzenie ostrego uszkodzenia narządu?"}
+ B -->|Tak| C["Pilna ocena bez czekania na serologię"]
+ B -->|Nie| D{"Objawy sugerują chorobę układową?"}
+ D -->|Nie| E["Wyjaśnij ograniczenia izolowanego ANA"]
+ D -->|Tak| F["Sprawdź metodę ANA i dobierz badania celowane"]
+ F --> G{"Czy wynik odpowiada objawom?"}
+ G -->|Tak| H["Oceń zajęcie narządów i zaplanuj konsultację"]
+ G -->|Nie| I["Sprawdź skład panelu i inne przyczyny"]
+ E -->|Nowe objawy| A
