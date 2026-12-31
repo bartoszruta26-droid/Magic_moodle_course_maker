@@ -91,9 +91,24 @@ Häuser i Kosek [6] w artykule przeglądowym z 2026 r. rozważają aktualne spor
 
 **Warsztat:** przygotuj trzy odrębne rubryki: termin opisujący mechanizm, nazwa rozpoznania z dokumentu i brak danych. Wymyśl modelową kartę, w której użyto tych pojęć zamiennie, a następnie popraw ją bez dopisywania nowych twierdzeń. Nie wykonuj prób sensorycznych, nie ustalaj rozpoznania i nie dobieraj leczenia.
 
+## 3.4. Stacja F. Metoda odróżniania cech a walidacja
+
+Przegląd systematyczny metod różnicowania kategorii mechanistycznych bólu mięśniowo-szkieletowego [7] zidentyfikował 200 metod zgrupowanych w pięciu obszarach. Wśród ograniczeń wskazano nakładanie się wyników w prezentacjach mieszanych oraz to, że część metod służyła odróżnianiu jedynie dwóch kategorii, bez oceny trzeciej. Nie wynika z tego, że liczba zgromadzonych metod jest miarą pewności rozpoznań. Porównanie dwóch kategorii nie wykazuje automatycznie przydatności do rozróżnienia trzech. W analizie dokumentu zachowujemy rzeczywisty przedmiot porównania, metodę oraz status oceny jej właściwości.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| MB25 | Dwieście metod nazwano liczbą przebadanych osób. | Rozdziel jednostki. |
+| MB26 | Porównanie dwóch kategorii rozszerzono na trzecią. | Wskaż brak oceny trzeciej. |
+| MB27 | Nakładanie cech potraktowano jako niemożliwe. | Zachowaj możliwość obrazu mieszanego. |
+| MB28 | Opis metody nazwano dowodem jej walidacji. | Sprawdź rodzaj danych. |
+| MB29 | Z samego wyniku narzędzia wyprowadzono pewną przyczynę. | Zachowaj ograniczenia wnioskowania. |
+| MB30 | W ramach kursu chce się odtworzyć próby czuciowe. | Użyj wyłącznie fikcyjnych raportów. |
+
+**Warsztat:** skonstruuj tabelę trzech umownych kategorii A, B i C. Raport pierwszy dotyczy A i B, drugi B i C; żaden nie bada wprost relacji A i C. Wskaż dwa pokryte pytania i jedno nieustalone. Nie przyznawaj etykiet klinicznych, nie wykonuj badań uczestników i nie dobieraj leczenia.
+
 ## 4. Ćwiczenie interaktywne H5P
 
-[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D i E. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
+[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D, E i F. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
 
 ## Źródła
 
@@ -106,5 +121,7 @@ Häuser i Kosek [6] w artykule przeglądowym z 2026 r. rozważają aktualne spor
 5. Kosek E. The concept of nociplastic pain-where to from here? Pain. 2024;165(11S):S50–S57. [PMID 39560415](https://pubmed.ncbi.nlm.nih.gov/39560415/), DOI 10.1097/j.pain.0000000000003305. Odczyt 31.12.2026. Przegląd, nie walidacja kart ani źródło ich fikcyjnych danych.
 
 6. Häuser W, Kosek E. Nociplastic Pain: Facts, Controversies and Future Tasks. Eur J Pain. 2026;30(1):e70175. [PMID 41294344](https://pubmed.ncbi.nlm.nih.gov/41294344/), DOI 10.1002/ejp.70175. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
+7. Methods to discriminate between mechanism-based categories of pain experienced in the musculoskeletal system: a systematic review. [PMID 33136983](https://pubmed.ncbi.nlm.nih.gov/33136983/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi walidacji niniejszych kart.
 
 Wymagana niezależna recenzja kliniczna i pedagogiczna. Grafika i przypadki autorskie; nie wykorzystują danych pacjentów.
