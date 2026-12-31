@@ -1585,3 +1585,19 @@ W syntetycznym arkuszu wynik 10→12 i 24→26 daje w obu przypadkach surową r�
 - Miyata K, Kondo Y, Bando K, Hara T, Takahashi Y. Structural Validity of the Mini-Balance Evaluation Systems Test in Individuals With Spinocerebellar Ataxia: A Rasch Analysis Study. Arch Phys Med Rehabil. 2024. [PMID 38218308](https://pubmed.ncbi.nlm.nih.gov/38218308/).
 - NICE. [NG249, §1.1.1 oraz uzasadnienie](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations); EN. Odsyłacze bez reprodukcji dokumentów, wnioski do niezależnego przeglądu neurologicznego i fizjoterapeutycznego.
 
+## 28. Pracownia: wykrywalna zmiana i zmiana ważna dla osoby
+
+W prospektywnym badaniu osób po udarze korzystających z rehabilitacji ambulatoryjnej [19] oceniano minimalną wykrywalną zmianę Mini-BESTest oraz minimalną zmianę ważną klinicznie. Wykorzystano oszacowanie błędu pomiaru, a także niezależne oceny zmiany dokonywane przez fizjoterapeutów i uczestników. Są to odrębne pytania: czy obserwowana różnica wykracza poza oszacowany błąd oraz czy jest odczuwalna i istotna dla funkcjonowania. Nie należy przenosić grupowych oszacowań automatycznie na inne populacje, protokoły lub cele. Z samej zmiany punktacji przed i po rehabilitacji nie można również wyprowadzić pewnego wniosku przyczynowego o konkretnej interwencji.
+
+| Karta | Modelowy materiał | Kierunek rozwiązania |
+|---|---|---|
+| RD7 | Minimalną wykrywalną zmianę nazwano miarą dobrostanu. | Rozdziel miarę błędu i znaczenie zmiany. |
+| RD8 | Opinia fizjoterapeuty zastąpiła wypowiedź osoby. | Zapisz odrębne źródła. |
+| RD9 | Wynik populacji po udarze rozszerzono na każdą chorobę neurologiczną. | Zachowaj zakres populacji. |
+| RD10 | Pominięto warunki i odstęp czasu między zapisami. | Oznacz ograniczenie porównania. |
+| RD11 | Zmianę punktacji nazwano pewnym efektem jednej interwencji. | Rozróżnij obserwację i przyczynowość. |
+| RD12 | Nagłe pogorszenie w rzeczywistości ma czekać na test. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj cztery fikcyjne opisy: wynik liczbowy, zakres niepewności, relację o funkcjonowaniu i odrębną ocenę osoby uprawnionej. Wyjaśnij, dlaczego żadne pole nie zastępuje automatycznie pozostałych. Nie stosuj klinicznych progów, nie wykonuj badań równowagi, nie oceniaj indywidualnego ryzyka upadku i nie wybieraj leczenia.
+
+19. **A prospective study to establish the minimal clinically important difference of the Mini-BESTest in individuals with stroke.** [PMID 34128411](https://pubmed.ncbi.nlm.nih.gov/34128411/), odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Niezależna recenzja kliniczna otwarta.
