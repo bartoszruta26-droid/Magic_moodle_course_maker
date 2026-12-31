@@ -143,11 +143,36 @@ B: Not from this list. — Nie na podstawie tego wykazu.
 
 **Warsztat:** przygotuj trzy opisy tego samego syntetycznego rejestru: twierdzenie o tym, co odczytano, pytanie o brakujący wpis i przeczenie ograniczone do dostępnego źródła. Partner wskazuje, czy każde zdanie opisuje dokument, przedmiot czy ocenę. Nie oceniaj przydatności produktów wyłącznie na podstawie gramatyki.
 
+### Stacja F — may, might i could: opisywanie możliwości bez udawania pewności
+
+Cambridge English Grammar Today [7] omawia użycie could, may i might do wyrażania możliwości. Nie istnieje jeden ścisły procent prawdopodobieństwa przypisany każdemu z tych słów. Ich odcień zależy od kontekstu. W dokumentacji stanowiska używamy ich, gdy wskazujemy możliwość wymagającą wyjaśnienia, a nie potwierdzony fakt. The label might be incomplete nie znaczy The label is incomplete. Podobnie The product may contain X nie jest potwierdzeniem składu ani podstawą do formułowania obietnic bezpieczeństwa. Uczestnik zachowuje oryginalną etykietę i status informacji, a nie dopisuje brakujących danych namiastką pewności.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OP31 | The label might be incomplete. | Etykieta może być niepełna. |
+| OP32 | The bottle may be incorrectly labelled. | Butelka może być błędnie oznakowana. |
+| OP33 | The two records could refer to the same container. | Dwa wpisy mogą dotyczyć tego samego pojemnika. |
+| OP34 | It may contains oil. | It may contain oil — po czasowniku modalnym forma podstawowa. |
+| OP35 | We might could find the batch number. | We might find the batch number — nie łącz dwóch modalnych w tej konstrukcji. |
+| OP36 | The label may be incorrect, therefore it is incorrect. | Możliwość nie jest potwierdzeniem; sprawdź źródło. |
+
+**Dialog modelowy (EN/PL):**
+
+A: Could these records refer to one jar of cream? — Czy te wpisy mogą dotyczyć jednego słoiczka kremu?
+
+B: They might. The batch number is missing from one record. — Możliwe. W jednym wpisie brakuje numeru partii.
+
+A: Can we confirm that now? — Czy możemy to teraz potwierdzić?
+
+B: Not yet. We need clarification. — Jeszcze nie. Potrzebujemy wyjaśnienia.
+
+**Warsztat:** przygotuj trzy opisy fikcyjnych opakowań: pierwsze stwierdzenie potwierdzone, drugie możliwe, trzecie nieustalone. Partner wskazuje, które informacje pochodzą ze źródła, a które są hipotezą. Nie stosuj preparatów i nie obiecuj efektów zdrowotnych.
+
 ## 4. Zadanie końcowe
 
 W fikcyjnym rejestrze 12 opakowań dziewięć ma potwierdzoną czytelność etykiety, sześć potwierdzony numer partii, pięć oba pola. Oblicz udział kompletnych rekordów: 5/12 × 100% ≈ 41,7%. To miara kompletności zapisu, nie bezpieczeństwa produktów. Przygotuj dwujęzyczny raport czterech pól: nazwa, opakowanie, informacje źródłowe, status. Wpisz pytanie wyjaśniające brak. Nie wykorzystuj realnych danych klientów.
 
-[H5P — Oil, lotion, cream, powder](07_02_02_cztery_pola_opisu_produktu.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela słownictwa i karty OP1–OP30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — Oil, lotion, cream, powder](07_02_02_cztery_pola_opisu_produktu.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela słownictwa i karty OP1–OP36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne słownictwo, gramatykę, rozróżnienie źródła, status i neutralne wyjaśnienie. Nie podawaj zaleceń stosowania, dawek ani technik zabiegowych. Zaliczenie tego ćwiczenia nie nadaje kwalifikacji państwowej. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki językowej.
 
@@ -162,6 +187,8 @@ Po dwa punkty za poprawne słownictwo, gramatykę, rozróżnienie źródła, sta
 
 5. Cambridge Dictionary. [Some and any](https://dictionary.cambridge.org/grammar/british-grammar/some-and-any), EN, odczyt 31.12.2026.
 6. Cambridge Dictionary. [Any, część Not any and no](https://dictionary.cambridge.org/grammar/british-grammar/any), EN, odczyt 31.12.2026. Parafrazy autorskie; przykłady syntetyczne.
+
+7. Cambridge Dictionary. [Could, may and might](https://dictionary.cambridge.org/grammar/british-grammar/could-may-and-might) oraz [Modality: forms](https://dictionary.cambridge.org/grammar/british-grammar/modality-forms). EN, odczyt 31.12.2026. Parafrazy autorskie; przykłady syntetyczne.
 
 Parafrazy, przykłady, karty, diagram i grafiki autorskie. Zastąpiono nieadekwatny ogólny szablon masażu treścią językową. Recenzja językowa, BHP i prawna otwarte.
 
