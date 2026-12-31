@@ -149,6 +149,21 @@ W *Fratelli tutti* 114–117 [8] Franciszek przedstawia solidarność jako zadan
 
 **Warsztat:** opracuj modelowy plan dostępności szkolenia dla nowych uczestników. Wskaż jedną możliwą barierę organizacyjną, sposób anonimowego zgłoszenia i sposób potwierdzenia rezultatu. Nie wymagaj deklaracji wiary ani osobistych danych. H5P pozostaje powiązany.
 
+## 12. Pracownia I. Sprawiedliwy dostęp do wspólnych zasobów
+
+W *Fratelli tutti* 118–120 [9] Franciszek rozwija nauczanie o równej godności człowieka, powszechnym przeznaczeniu dóbr oraz odpowiedzialności społecznej związanej z własnością. W środowisku szkoły i pracy warto przyjrzeć się zasadom dostępu do materiałów, wyposażenia i możliwości rozwoju. Wspólny cel nie upoważnia do dowolnego rozporządzania cudzym mieniem ani do ujawniania prywatnych informacji. Rozróżniamy ogólną zasadę moralną, regulamin instytucji i aktualne prawo; nie rozstrzygamy indywidualnych sporów.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| SP49 | Sprzęt szkoleniowy jest dostępny jedynie uprzywilejowanej grupie bez jasnych kryteriów. | Ustal przejrzyste zasady korzystania. |
+| SP50 | Wspólne przeznaczenie dóbr uznano za dowolność zabierania cudzych rzeczy. | Zachowaj granice prawa i odpowiedzialności. |
+| SP51 | Dostęp do pomocy wymaga deklaracji wyznania. | Oceniaj zasadność potrzeby, nie przekonania. |
+| SP52 | Informacja o dostępności nie obejmuje uczestników z barierą językową. | Rozważ równoważny sposób przekazu. |
+| SP53 | O przydziale zasobów decyduje osoba nieznająca potrzeb użytkowników. | Uwzględnij głos zainteresowanych. |
+| SP54 | Plan dostępu uznano za wykonane działanie. | Oddziel decyzję od potwierdzonego rezultatu. |
+
+**Warsztat:** opracuj plan korzystania z fikcyjnej biblioteki materiałów szkoleniowych. Wskaż wspólny cel, jawne kryteria, zasady korzystania i osobę odpowiedzialną za wyjaśnienie trudności. Nie stosuj danych rzeczywistych ani nie wymuszaj deklaracji wiary. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1807. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN, odczyt 30.12.2026.
@@ -165,3 +180,5 @@ W *Fratelli tutti* 114–117 [8] Franciszek przedstawia solidarność jako zadan
 7. KKK 1939–1942. [Human Solidarity](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html), [ES](https://www.vatican.va/archive/catechism_sp/p3s1c2a3_sp.html). EN/ES, odczyt 31.12.2026. Parafrazy, scenariusze autorskie; recenzja teologiczna i pedagogiczna otwarta.
 
 8. Franciszek. *Fratelli tutti*, 114–117. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. Franciszek. *Fratelli tutti*, 118–120. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
