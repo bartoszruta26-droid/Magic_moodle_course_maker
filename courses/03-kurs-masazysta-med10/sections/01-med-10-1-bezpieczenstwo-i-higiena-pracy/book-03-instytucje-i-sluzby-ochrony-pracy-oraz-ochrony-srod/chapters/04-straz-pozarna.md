@@ -57,9 +57,26 @@ Alternatywa tekstowa: w rzeczywistym zagrożeniu alarmowanie i wezwanie pomocy m
 
 **Rachunek:** w 18 fikcyjnych kartach 12 zawiera datę, dziesięć źródło, osiem oba. Oba pola: 8/18 ≈ 44,4%, co najmniej jedno: 14/18 ≈ 77,8%. To kompletność dokumentacji, nie odsetek bezpiecznych obiektów.
 
+## 4.1. Pracownia C — dialog szkoleniowy z dyspozytorem, bez wykonywania połączenia
+
+Oficjalny poradnik numeru 112 [4] wskazuje, że zgłoszenie dotyczy sytuacji wymagającej natychmiastowych działań służb. Współpraca z operatorem obejmuje możliwie precyzyjne określenie miejsca, opis zdarzenia i odpowiedzi na pytania; należy pozostawać dostępnym na ewentualny kontakt zwrotny. Informacja ma pomagać w udzieleniu właściwej pomocy, nie potwierdzać samodzielnie przyczyny pożaru ani zakresu działań ratowniczych.
+
+W scenariuszu papierowym jeden uczestnik odczytuje opis sytuacji, drugi porównuje go z czteropolową kartą z rozdziału. Nie wybiera się numeru alarmowego i nie korzysta z rzeczywistych adresów czy danych klientów. W realnym zagrożeniu najpierw należy wezwać właściwą pomoc oraz postępować zgodnie ze wskazaniami operatora i służb; ćwiczenie nie może tego opóźniać.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SP13 | Dwie wersje adresu różnią się numerem budynku. | Przekaż ustalone informacje i uczciwie zaznacz niewiadomą. |
+| SP14 | Nieznaną liczbę osób wpisano jako zero. | Rozróżnij brak danych i potwierdzony brak osób. |
+| SP15 | Osoba odczytuje przygotowaną kartę, pomijając pytanie operatora. | W rzeczywistym zgłoszeniu odpowiadaj na pytania operatora. |
+| SP16 | Połączenie próbne ma sprawdzić dostępność numeru. | W szkoleniu nie inicjuj prawdziwego połączenia. |
+| SP17 | Potwierdzenie odbioru zgłoszenia uznano za zakończenie działań. | Rozdziel etapy i nie dopisuj wyniku. |
+| SP18 | Niepilną informację administracyjną kieruje się na 112. | Skorzystaj z właściwego zwykłego kontaktu. |
+
+Zadanie porównawcze: uzupełnij fikcyjny dialog tak, aby rozróżniał fakty, brak danych oraz dalsze pytania. Po ćwiczeniu sprawdź, czy tekst jest zwięzły i czy nie stwarza fałszywego poczucia bezpieczeństwa. Ocenie podlega zrozumiałość informacji, nie symulowana sprawność ratownicza.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP18. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeństwa i dostępności. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę przeznaczyć na praktykę. Zaliczenie ćwiczeń nie nadaje kwalifikacji państwowej ani nie zastępuje szkolenia przeciwpożarowego.
 
@@ -68,6 +85,8 @@ Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeńst
 1. Ustawa o Państwowej Straży Pożarnej, art. 1. [Tekst jednolity Dz.U. 2026 poz. 1473](https://eli.gov.pl/api/acts/DU/2026/1473/text.pdf#page=5).
 2. KG PSP. [Pożary](https://www.gov.pl/web/kgpsp/pozary).
 3. KG PSP. [Bezpieczna ewakuacja](https://www.gov.pl/web/kgpsp/bezpieczna-ewakuacja-).
+
+4. MSWiA, Numer alarmowy 112. [Jak zgłaszać?](https://www.gov.pl/web/numer-alarmowy-112/jak-zglaszac). Odczyt 31.12.2026.
 
 PL, odczyt 31.12.2026. Parafrazy, karty, diagram i scenariusze autorskie; przed rzeczywistym zastosowaniem sprawdzić aktualne przepisy i instrukcje. Usunięto nieadekwatny ogólny szablon technik masażu. Recenzja BHP i prawna otwarte.
 
