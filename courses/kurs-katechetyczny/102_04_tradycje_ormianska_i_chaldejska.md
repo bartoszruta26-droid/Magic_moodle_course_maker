@@ -1,0 +1,69 @@
+# 102.4. Tradycje ormiańska i chaldejska
+
+Opracowanie katechetyczne do niezależnego przeglądu teologicznego i kanonicznego. Celem jest poznanie dwóch tradycji chrześcijaństwa wschodniego, szacunek wobec ich dziedzictwa oraz odpowiedzialna lektura źródeł. Pracujemy na fikcyjnych opisach, nie sprawujemy obrzędów, nie rozstrzygamy przynależności rzeczywistych osób ani ich uprawnień do sakramentów.
+
+## 1. Kościół, obrządek i tradycja
+
+W świetle CCEO 27–28 [1] pojęcie Kościoła sui iuris dotyczy wspólnoty wiernych połączonej hierarchią i uznanej przez najwyższą władzę Kościoła; obrządek oznacza dziedzictwo liturgiczne, duchowe, teologiczne i dyscyplinarne zakorzenione w historii i kulturze. W kanonie 28 §2 wymieniono rodziny tradycji aleksandryjską, antiocheńską, ormiańską, chaldejską i konstantynopolitańską. W katechezie nie należy mylić tego wykazu z liczbą konkretnych Kościołów sui iuris. Katechizm, 1203–1206 [2], wiąże wielość tradycji liturgicznych z jednością misterium Chrystusa. Różnorodność nie jest hierarchią wartości narodów i nie usprawiedliwia pogardy wobec drugiego człowieka.
+
+| Pojęcie | Znaczenie dydaktyczne |
+|---|---|
+| Tradycja ormiańska | Historyczne dziedzictwo ormiańskiego chrześcijaństwa. |
+| Kościół ormiańskokatolicki | Odrębny katolicki Kościół wschodni. |
+| Ormiański Kościół Apostolski | Odrębna wspólnota tradycji ormiańskiej, partner ekumeniczny. |
+| Tradycja chaldejska | Wschodniosyryjskie dziedzictwo liturgiczne i duchowe. |
+| Chaldejski Kościół katolicki | Odrębny katolicki Kościół wschodni. |
+| Asyryjski Kościół Wschodu | Odrębny Kościół posiadający bliskie historyczne dziedzictwo. |
+
+![Cztery pola rozpoznawania tradycji](media/102_04_cztery_pola_tradycji.svg)
+
+## 2. Tradycja ormiańska — pamięć, język i wspólnota
+
+W watykańskim opracowaniu historycznym z 2016 r. [3] przedstawiono rozwój chrześcijaństwa w Armenii oraz znaczenie powstania alfabetu ormiańskiego, związanego z Mesropem Masztocem. Możliwość przekładu tekstów na język miejscowy była ważna dla przekazywania wiary i kultury. W historii pojawiały się również podziały i odrębne drogi instytucjonalne. Dokument opisuje rozwój katolickiego patriarchatu ormiańskiego w XVIII stuleciu; nie jest to data początku całego chrześcijaństwa ormiańskiego.
+
+Wspólne dziedzictwo jest podstawą dialogu, lecz nie należy zacierać różnic między Kościołem ormiańskokatolickim i Ormiańskim Kościołem Apostolskim. W komunikacie Jana Pawła II i Karekina II z 2000 r. [4] uznano wartość wspólnego pochodzenia i dziedzictwa sakramentalnego. W katechezie jest to zaproszenie do rzetelnej znajomości historii oraz współpracy i szacunku. Nie jest upoważnieniem do samodzielnego rozstrzygania każdej kwestii sakramentalnej.
+
+## 3. Tradycja chaldejska — dziedzictwo wschodniosyryjskie
+
+Chaldejski Kościół katolicki należy do rodziny wschodniosyryjskiej. W przemówieniu do patriarchy Asyryjskiego Kościoła Wschodu z 2022 r. [5] Franciszek wskazuje wspólne dziedzictwo teologiczne, liturgiczne i misyjne oraz znaczenie dialogu. Bliskość tych tradycji nie oznacza pełnej jedności instytucjonalnej. W dokumencie Stolicy Apostolskiej z 2001 r. [6] omówiono anaforę Addaja i Mariego i szczególne uregulowanie duszpasterskie dotyczące dwóch wymienionych Kościołów. Trzeba zachować zakres, adresatów i uwarunkowania dokumentu. Nie przenosimy jego ustaleń na wszystkie Kościoły lub każdą indywidualną sytuację.
+
+W poznawaniu tradycji warto szukać odpowiednich materiałów instytucjonalnych, odróżniać opis historyczny od normy prawnej, a wątpliwości przekazywać właściwemu duszpasterzowi lub kanoniście. Nie utożsamiamy narodowości, języka ani nazwiska z przynależnością kościelną konkretnej osoby.
+
+## 4. Pracownia A — czytanie źródeł
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| OT1 | Historia alfabetu ormiańskiego została uznana za definicję Kościoła sui iuris. | Rozdziel dziedzictwo i podmiot kościelny. |
+| OT2 | Wspólnoty ormiańskokatolicka i apostolska mają być nazwane identycznie. | Zachowaj właściwe nazwy i kontekst ekumeniczny. |
+| OT3 | Szczególny dokument z 2001 r. przeniesiono na wszystkie Kościoły. | Sprawdź adresatów i zakres. |
+| OT4 | Obecność języka syryjskiego utożsamiono z przynależnością. | Nie wnioskuj o konkretnej osobie z samego języka. |
+| OT5 | Ustalenie historyczne nazwano współczesnym przepisem. | Rozróżnij rodzaje źródeł. |
+| OT6 | Studentowi nakazano ujawnić przynależność religijną. | Zachowaj prywatność i dobrowolność. |
+
+**Warsztat:** opracuj porównawcze noty dotyczące dwu tradycji, używając czterech pól: Kościół, tradycja, dokument z datą, granice wnioskowania. Partner wskazuje jedno uzasadnione podobieństwo i jeden obszar niewiadomy. Nie rozstrzygamy rzeczywistych spraw duszpasterskich.
+
+~~~mermaid
+flowchart TD
+ A[Nazwa wspolnoty] --> B[Tradycja i dziedzictwo]
+ B --> C[Rodzaj i data zrodla]
+ C --> D[Zakres i ograniczenia]
+~~~
+
+Alternatywa tekstowa: najpierw ustalamy nazwę wspólnoty, następnie dziedzictwo, źródło i zakres informacji.
+
+## 5. H5P i samoocena
+
+[H5P — cztery pola tradycji](h5p/102_04_cztery_pola_tradycji.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: tabela pojęć i karty OT1–OT6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+
+Po dwa punkty za poprawną nazwę, rozróżnienie tradycji, wskazanie źródła i zachowanie granic interpretacji. Ocenia się argumentację, nie przynależność wyznaniową. Cel 2500–3500 słów, minimum połowa praktyki; niezależna recenzja teologiczna i kanoniczna.
+
+## Źródła
+
+1. CCEO, kan. 27–28. [Tekst łaciński](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html).
+2. KKK 1203–1206. [Liturgical Diversity and the Unity of the Mystery](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_2.html).
+3. Sala Stampa, 23.06.2016. [A brief history of the Church in Armenia](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2016/06/23/160623b.html).
+4. Jan Paweł II i Karekin II, 9.11.2000. [Joint communiqué](https://www.vatican.va/content/john-paul-ii/en/speeches/2000/oct-dec/documents/hf_jp-ii_spe_20001109_john-paul-ii-karekin-ii.html).
+5. Franciszek, 19.11.2022. [Przemówienie do patriarchy Asyryjskiego Kościoła Wschodu](https://www.vatican.va/content/francesco/en/speeches/2022/november/documents/20221119-patriarca-chiesa-assira.html).
+6. Stolica Apostolska, 25.10.2001. [Disposizioni fra la Chiesa Caldea e la Chiesa Assira dell’Oriente](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2001/10/25/0586/01717.html).
+
+LA/EN/IT, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukcji dokumentów lub tekstów liturgicznych.
