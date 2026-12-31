@@ -132,6 +132,21 @@ W [Fratelli tutti, 207](https://www.vatican.va/content/francesco/pl/encyclicals/
 
 **Warsztat:** opracuj modelową korektę fikcyjnej tablicy ogłoszeń, wskazując fakt, źródło, zakres i sposób naprawy. Porównaj ją z nieproporcjonalnym komunikatem zawierającym ocenę osoby. Nie wysyłaj żadnych rzeczywistych wiadomości. H5P i konfiguracja ocen pozostają bez zmian. Źródło PL, odczyt 31.12.2026.
 
+## Pracownia końcowa VIII. Przekonanie, świadectwo i dialog bez przymusu
+
+W [Lumen fidei, 34](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html) Franciszek wiąże prawdę wiary z miłością, pokorą oraz możliwością dialogu bez przymusu. W kontekście edukacyjnym oznacza to odróżnienie przedstawienia stanowiska od wymuszania akceptacji. Można starannie uzasadniać twierdzenie i odpowiadać na krytyczne pytania, pozostawiając rozmówcy wolność sądu. Niezależnie od światopoglądu uczymy się sprawdzać, czy źródło rzeczywiście wspiera przytoczoną tezę. Pokora nie polega na zacieraniu różnicy między faktem a opinią ani na tolerowaniu krzywdy w imię pozornej zgody.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| Z43 | Uznanie argumentu ma być warunkiem otrzymania pomocy. | Nie uzależniaj pomocy od deklaracji. |
+| Z44 | Uczestnika proszono o zmianę zdania bez wyjaśnienia racji. | Przedstaw argument i przestrzeń na pytania. |
+| Z45 | Wspólne działanie utożsamiono z identycznym światopoglądem. | Rozdziel współpracę i przekonania. |
+| Z46 | Stanowisko autora przedstawiono jako własne bez oznaczenia źródła. | Zapisz pochodzenie i zakres parafrazy. |
+| Z47 | Spór o fakt rozstrzygnięto presją grupy. | Weryfikuj dane niezależnie od nacisku. |
+| Z48 | Rozmówcę uznano za niewartego szacunku z powodu różnicy zdań. | Oddziel godność i ocenę argumentu. |
+
+**Warsztat:** przygotuj krótką odpowiedź na fikcyjne pytanie o prawdę, wskazując źródło argumentu oraz jedno zagadnienie otwarte. Zaproponuj rozwiązanie wspólnego zadania, które nie wymaga przyjęcia jednolitej deklaracji. Nie naruszaj prywatności, nie wysyłaj wiadomości. H5P i konfiguracja ocen bez zmian; odczyt źródła 31.12.2026.
+
 Po zakończeniu użyj przewidzianego w lekcji przycisku kończącego. Samo odczytanie tej strony nie potwierdza uzyskania oceny, ukończenia kursu ani przyznania ECTS. Właściwe warunki poda organizator po weryfikacji konfiguracji.
 
 Źródła odczytano 27–30.12.2026, EN/ES; linki bez reprodukcji.
