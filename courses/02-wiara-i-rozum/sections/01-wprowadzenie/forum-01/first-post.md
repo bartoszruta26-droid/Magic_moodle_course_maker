@@ -219,6 +219,21 @@ W *Fides et ratio* 99 [14] Jan Paweł II zwraca uwagę na rolę refleksji filozo
 
 **Warsztat:** przygotuj dwa modelowe objaśnienia jednego terminu: pierwsze specjalistyczne, drugie przystępne. Wskaż zachowany sens i jedno ograniczenie objaśnienia. H5P pozostaje powiązany; nie zmieniamy liczby wymaganych postów, punktacji ani konfiguracji forum.
 
+## 15. Pracownia wzajemnej wymiany pytań i metod
+
+W *Fides et ratio* 101 [15] Jan Paweł II opisuje historyczne spotkanie filozofii i teologii jako źródło rozwoju refleksji obu dziedzin. W perspektywie katolickiej teologia zachowuje odniesienie do wiary, równocześnie korzystając z argumentacji rozumowej. Filozofia może podejmować nowe pytania inspirowane dyskursem teologicznym, a następnie badać ich uzasadnienie właściwymi metodami. To odrębne zadania od przedstawiania historycznej zależności między tekstami. Wymiana nie oznacza, że wszystkie przesłanki jednego rodzaju argumentacji są automatycznie przyjęte w drugim. W forum oceniana jest rekonstrukcja i jasność uzasadnień, a nie osobiste przekonania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| A43 | Historyczny wpływ idei utożsamiono z dowodem prawdziwości. | Rozdziel genezę i uzasadnienie. |
+| A44 | Filozoficzne pytanie nazwano automatycznie tezami doktrynalnymi. | Określ przedmiot i metodę. |
+| A45 | Użycie tego samego terminu dowodzi tożsamości argumentów. | Porównaj znaczenia i przesłanki. |
+| A46 | Rozmówca zadaje pytanie, ale nie deklaruje zgody. | Uznaj możliwość uczciwego dialogu bez przymusu. |
+| A47 | Komentarz do źródła przedstawiono jako orzeczenie autora. | Zachowaj prawidłową atrybucję. |
+| A48 | Wspólny dorobek pomylono z jednomyślnością wszystkich jego twórców. | Rozróżnij wpływ, spór i uzgodniony wniosek. |
+
+**Warsztat:** przygotuj dwie fikcyjne wypowiedzi o tym samym pytaniu: historyczną i filozoficzną. Dołącz metrykę źródła, główną przesłankę oraz jedną granicę wniosku. Zapisz neutralne pytanie do drugiej osoby. Nie publikuj rzeczywistych postów, nie zmieniaj reguł forum; H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Augustyn z Hippony. De doctrina christiana, II, 40. https://www.newadvent.org/fathers/12022.htm
@@ -244,3 +259,5 @@ Odsyłacze [9–10] odczytano 27.12.2026. Źródła sprawdzono podczas opracowyw
 13. Jan Paweł II. [Fides et ratio, 97](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 1998, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 14. Jan Paweł II. *Fides et ratio*, 99. [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), [FR](https://www.vatican.va/content/john-paul-ii/fr/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), 1998, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+15. Jan Paweł II. [Fides et ratio, 101](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 1998; odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
