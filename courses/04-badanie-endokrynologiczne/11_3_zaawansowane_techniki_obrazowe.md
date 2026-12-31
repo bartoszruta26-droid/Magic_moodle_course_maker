@@ -78,7 +78,7 @@ W pracy Whybra i wsp. [8] w ramach IBSI porównywano implementacje filtrów stos
 
 **Rachunek:** w abstrakcyjnym modelu 12 konfiguracji ma udokumentowaną wersję algorytmu, 10 ma opis metody wstępnego przetwarzania, osiem oba pola. Przy 16 konfiguracjach kompletność obu pól wynosi 50%; co najmniej jednego 14/16 = 87,5%. Nie oznacza to odsetka klinicznie poprawnych wyników. Uczestnik przygotowuje czteropolową metrykę: metoda, warunki, jednostka, granica wnioskowania. Nie obsługujemy obrazów pacjentów ani nie skanujemy uczestników.
 
-**Samoocena:** [H5P — cztery pola opisu obrazowania](h5p/11_03_cztery_pola_opisu_obrazowania.h5p), trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana 3,2 s. Karty OB1–OB18 stanowią alternatywę tekstową. Import, działanie bibliotek H5P i dostępność pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów.
+**Samoocena:** [H5P — cztery pola opisu obrazowania](h5p/11_03_cztery_pola_opisu_obrazowania.h5p), trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana 3,2 s. Karty OB1–OB24 stanowią alternatywę tekstową. Import, działanie bibliotek H5P i dostępność pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## 7. Pracownia E — zgodność implementacji a zamienność wyników
 
@@ -110,6 +110,21 @@ Paquier i wsp. [10] porównali trzy platformy radiomiczne, wykorzystując cyfrow
 
 **Warsztat:** w fikcyjnej karcie 12 cech jest dostępnych w obu narzędziach, a osiem spełnia założone kryterium zgodności. To 8/12 ≈ 66,7% cech, nie odsetek prawidłowych rozpoznań. Przygotuj opis modalności, wersji, definicji cechy i ograniczeń wyniku. Nie wykonuj rzeczywistych pomiarów obrazowych. H5P pozostaje powiązany.
 
+## 9. Pracownia G — konsensus ekspertów a odtwarzalność segmentacji
+
+Kocak i wsp. [11] analizowali retrospektywnie trzy zbiory obrazowe obejmujące po 30 przypadków raka piersi, raka nerki i makrogruczolaka przysadki. W segmentacji uczestniczyło 12 oceniających. Porównywano między innymi zgodność cech radiomicznych uzyskiwanych po uzgodnieniach segmentacji. Przy przyjętym przez autorów rygorystycznym kryterium uwzględniającym dolną granicę przedziału ufności ICC co najmniej 61% cech nie spełniało warunku odtwarzalności w analizie pomiędzy konsensusami. Nie oznacza to, że 61% osób otrzymało błędne rozpoznanie. Sam konsensus nie gwarantuje odtwarzalności obliczeń i nie zastępuje walidacji klinicznej w konkretnym zadaniu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OB19 | Liczbę cech niespełniających kryterium nazwano liczbą błędnie rozpoznanych osób. | Rozdziel jednostki i punkty końcowe. |
+| OB20 | Uzgodnioną segmentację uznano za niezależny wzorzec histologiczny. | Sprawdź rodzaj odniesienia. |
+| OB21 | Odtwarzalność przy jednej modalności rozszerzono na pozostałe. | Zachowaj warunki i ograniczenia. |
+| OB22 | Zmianę osoby oceniającej pominięto w metryce. | Wskaż pochodzenie segmentacji. |
+| OB23 | Dolną granicę przedziału ufności utożsamiono z oszacowaniem punktowym. | Rozróżnij te informacje. |
+| OB24 | Wynik techniczny zamieniono we wskazanie do leczenia. | Pozostaw decyzję kompetentnemu zespołowi. |
+
+**Warsztat:** opracuj metrykę trzech fikcyjnych segmentacji tego samego obiektu; oznacz wersję, autorstwo, modalność i sposób porównania. Nie wykonuj segmentacji danych pacjentów i nie dobieraj czynności klinicznych. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. ETA. [Clinical Practice Guidelines for thyroid nodule management](https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/). 2023.
@@ -125,5 +140,7 @@ Paquier i wsp. [10] porównali trzy platformy radiomiczne, wykorzystując cyfrow
 9. Lei M, et al. Benchmarking Various Radiomic Toolkit Features While Applying the Image Biomarker Standardization Initiative toward Clinical Translation of Radiomic Analysis. J Digit Imaging. 2021;34(5):1156–1170. [PMID 34545475](https://pubmed.ncbi.nlm.nih.gov/34545475/). Odczyt 31.12.2026.
 
 10. Paquier Z, Chao SL, Acquisto A i wsp. Radiomics software comparison using digital phantom and patient data: IBSI-compliance does not guarantee concordance of feature values. Biomed Phys Eng Express. 2022;8(6). [PMID 36049399](https://pubmed.ncbi.nlm.nih.gov/36049399/), DOI 10.1088/2057-1976/ac8e6f. Odczyt 31.12.2026.
+
+11. Kocak B, Yardimci AH, Nazli MA i wsp. REliability of consensus-based segMentatIoN in raDiomic feature reproducibility (REMIND): A word of caution. Eur J Radiol. 2023;165:110893. [PMID 37285646](https://pubmed.ncbi.nlm.nih.gov/37285646/), DOI 10.1016/j.ejrad.2023.110893. Odczyt 31.12.2026.
 
 *Przed publikacją: niezależna recenzja kliniczna i radiologiczna oraz próba importu Moodle.*
