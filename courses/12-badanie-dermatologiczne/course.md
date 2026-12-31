@@ -310,6 +310,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 12.3.2. Typowe lokalizacje
 - 12.3.3. Ograniczenie transmisji
 
+[Teoria](modul-12/12-03/rozdzial.md)
+
 ## Moduł 13. Badania dodatkowe
 
 ### 13.1. Mikrobiologia
