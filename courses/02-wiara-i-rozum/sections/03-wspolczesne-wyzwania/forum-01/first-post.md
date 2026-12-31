@@ -225,3 +225,18 @@ W [OpenStax Introduction to Philosophy, §5.2](https://openstax.org/books/introd
 | M6 | Błąd logiczny rozmówcy uznano za dowód niższej wartości osoby. | Oceniaj rozumowanie, nie godność. |
 
 **Ćwiczenie:** wybierz M1 albo M2; narysuj dwie kategorie, wskaż ich możliwe przecięcie i zapisz przykład, w którym przesłanki są prawdziwe, a wniosek fałszywy. Następnie zaproponuj brakującą przesłankę, nie przyjmując jej automatycznie za fakt. Zachowaj różnicę między krytyką wniosku a szacunkiem dla jego autora. Źródła EN, odczyt 31.12.2026; karty autorskie. Waga, konfiguracja forum oraz [animowana mapa](h5p/mapa_twierdzenia_nauka_wiara.h5p) bez zmian. Recenzja i Moodle otwarte.
+
+## 15. Runda — obserwacja pośrednia i niezależne sprawdzanie wyjaśnień
+
+[NASA: What's a transit?](https://science.nasa.gov/exoplanets/whats-a-transit/) przedstawia metodę wnioskowania o planetach na podstawie zmian jasności gwiazdy. W [opisie odkrywania i potwierdzania planet](https://science.nasa.gov/universe/exoplanets/how-do-you-find-and-confirm-a-planet-10-things-about-the-search-for-exoplanets/) wyjaśniono również, dlaczego należy uwzględniać inne możliwe przyczyny obserwowanego sygnału, np. zjawiska związane z instrumentem albo gwiazdę towarzyszącą. Nie jest to dowód, że obserwacja pośrednia jest bezwartościowa. Jej wartość zależy od metody, dostępnych danych i tego, czy rozważono alternatywne wyjaśnienia. Pytanie o istnienie planety pozostaje empiryczne, a pytanie o sens lub podstawy istnienia świata ma odrębny zakres filozoficzny.
+
+| Karta | Materiał modelowy | Korekta |
+|---|---|---|
+| EX1 | Pojedynczy spadek jasności uznano za potwierdzoną planetę. | Rozdziel sygnał i jego wyjaśnienie. |
+| EX2 | Brak bezpośredniej fotografii nazwano brakiem dowodów. | Sprawdź dowody pośrednie. |
+| EX3 | Powtórzenie tekstu o obserwacji nazwano odrębnym pomiarem. | Ustal źródło danych. |
+| EX4 | Artefakt instrumentu uznano bez weryfikacji za fakt. | Zachowaj hipotezę i jej status. |
+| EX5 | Odkrycie nazwano rozstrzygnięciem każdego pytania metafizycznego. | Rozróżnij pytania. |
+| EX6 | Krytykę wniosku utożsamiono z krytyką wiary osoby. | Oceniaj przesłanki i metodę. |
+
+**Ćwiczenie:** w fikcyjnej serii 100, 98, 100 obserwowana różnica wynosi dwa umowne punkty, nie jest to obserwacja rzeczywistej gwiazdy. Zaproponuj alternatywne wyjaśnienie, źródło dalszej weryfikacji oraz pytanie filozoficzne. Źródła EN, odczyt 31.12.2026. H5P, waga i konfiguracja forum bez zmian; recenzja i Moodle otwarte.
