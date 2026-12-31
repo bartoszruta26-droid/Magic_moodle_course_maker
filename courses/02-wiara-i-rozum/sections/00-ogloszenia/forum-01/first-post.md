@@ -208,6 +208,21 @@ W ćwiczeniu nie zbieramy danych rzeczywistych studentów i nie zmieniamy sposob
 
 Uczestnik przygotowuje neutralny modelowy komunikat bez haseł i cudzych danych. Prowadzący planuje próbę uprawnień odpowiednich ról; test nie został wykonany. Źródło odczytano 29.12.2026. Oceny i konfiguracja bez zmian.
 
+## 13. Warsztat przewidywalnego dostępu do pomocy
+
+[WCAG 2.2, 3.2.6](https://www.w3.org/WAI/WCAG22/Understanding/consistent-help.html) dotyczy spójnego położenia powtarzanych mechanizmów pomocy w obrębie zbioru stron. Wymóg odnosi się do ich kolejności względem pozostałej treści, z uwzględnieniem zmian inicjowanych przez użytkownika. Nie ustanawia obowiązku zapewnienia pomocy przez całą dobę ani umieszczania jej na każdej stronie. Dydaktycznie warto zapewnić przewidywalny dostęp do kontaktu z prowadzącym i instrukcji rozwiązywania problemów. Nie zastępujemy pomocy merytorycznej instrukcją techniczną; oba kanały mają odmienne funkcje.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| OR37 | Pomoc pojawia się w różnych miejscach podobnych stron. | Sprawdź spójność względnej kolejności. |
+| OR38 | Kanał merytoryczny nazwano wsparciem logowania. | Rozróżnij cele kontaktu. |
+| OR39 | Projekt deklaruje dostępność człowieka przez całą dobę bez danych. | Podaj wyłącznie potwierdzone godziny. |
+| OR40 | Użytkownik zmienia orientację ekranu. | Oceń spójność właściwego wariantu. |
+| OR41 | Zgłoszenie wymaga przesłania hasła. | Zastąp bezpiecznym opisem problemu. |
+| OR42 | Makieta została uznana za wynik testu wszystkich ról. | Rozdziel plan i wykonanie. |
+
+**Warsztat:** rozpisz fikcyjne trzy strony z powtarzanym odsyłaczem do pomocy. Wskaż spójność kolejności, właściwego adresata i zakres dostępności. Nie wysyłaj zgłoszeń i nie zmieniaj konfiguracji kursu. H5P pozostaje powiązany; rzeczywisty test Moodle otwarty. Źródło odczytano 31.12.2026.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio. 1998. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
