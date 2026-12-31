@@ -96,7 +96,7 @@ CDC w materiałach programu HoSt [7] rozróżnia średnią różnicę wyników m
 
 **Ćwiczenie:** dla dwóch fikcyjnych różnic w jednostkach symbolicznych −8 i +8 średnia podpisana wynosi 0, średnia różnic bezwzględnych 8. Dla pary −2 i +2 średnia podpisana również wynosi 0, ale średnia różnic bezwzględnych 2. Żadna wartość nie jest progiem klinicznym. Zapisz analit, metodę, datę i ograniczenie raportu.
 
-[H5P — cztery pola opisu automatyzacji](h5p/11_02_cztery_pola_opisu_automatyzacji.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa: AL1–AL18. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[H5P — cztery pola opisu automatyzacji](h5p/11_02_cztery_pola_opisu_automatyzacji.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa: AL1–AL24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## 8. Pracownia E — podejrzenie interferencji a jej potwierdzenie
 
@@ -128,6 +128,21 @@ W badaniu przekrojowym z północnej Danii [9] porównano automatyczne oznaczeni
 
 **Ćwiczenie:** w 18 fikcyjnych rekordach 12 zawiera wersję metody, 10 kontekst i osiem oba. Oba: 44,4%, co najmniej jedno: 77,8%. To kompletność dokumentacji, nie trafność laboratoryjna. H5P pozostaje powiązany.
 
+## 10. Pracownia G — trwały ślad weryfikacji i granice pojedynczej metody
+
+Beel i wsp. [11] w przeglądzie z grudnia 2026 r. wskazują, że rozbieżności hormonalne mogą mieć źródło przedanalityczne, analityczne lub interpretacyjne; nie ma jednej procedury wykluczającej wszystkie interferencje. Podkreślają konieczność współpracy personelu klinicznego i laboratoryjnego, jasnego oznaczania niepewności oraz trwałej dokumentacji. Polskie opracowanie Paczkowskiej i wsp. [12] również opisuje różne możliwe powody niespójnych wyników tarczycowych. Przeglądy nie ustanawiają uniwersalnej częstości błędów. W edukacji odróżniamy hipotezę o niezgodności od potwierdzonego ustalenia i od dokonanego sprostowania. Nie wykonujemy badań, nie manipulujemy próbkami i nie modyfikujemy leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AL19 | Jedno wyjaśnienie nazwano wykluczeniem wszystkich możliwych błędów. | Ogranicz do udokumentowanego zakresu. |
+| AL20 | Przegląd przypadków potraktowano jako pomiar częstości w populacji. | Sprawdź projekt i mianownik. |
+| AL21 | Sprostowanie nadpisało pierwotny zapis bez historii. | Zachowaj wersje i datę. |
+| AL22 | Ustalenie laboratoryjne jest potwierdzone, lecz brak statusu przekazania. | Rozdziel ustalenie i komunikację. |
+| AL23 | Rozbieżność nazwana została rozpoznaniem. | Zachowaj hipotezę i odpowiedzialność uprawnionego zespołu. |
+| AL24 | W realnym zagrożeniu oczekuje się na odpowiedź laboratorium. | Nie opóźniaj wezwania 112/999. |
+
+**Ćwiczenie:** przygotuj modelowy rejestr 24 syntetycznych raportów. W 17 jest status weryfikacji, w 14 data sprostowania, w 10 obie informacje. Kompletność obu pól to 41,7%, nie częstość interferencji. Wskaż ograniczenia, właściwe źródło i dalszy adresat pytania. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. WHO. [Laboratory Quality Stepwise Implementation: Quality Management](https://extranet.who.int/lqsi/content/quality-management).
@@ -143,5 +158,8 @@ W badaniu przekrojowym z północnej Danii [9] porównano automatyczne oznaczeni
 
 9. Agreement between routinely used immunoassays for thyroid function testing in non-pregnant and pregnant adults. Clin Endocrinol (Oxf). [PMID 38630936](https://pubmed.ncbi.nlm.nih.gov/38630936/), DOI 10.1111/cen.15062.
 10. 2026 ETA guideline on interference in immunoassay measurements used in assessment of thyroid function. [PMID 42466561](https://pubmed.ncbi.nlm.nih.gov/42466561/), DOI 10.1530/ETJ-26-0011. EN, abstrakty odczytano 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
+
+11. Beel A, Constantinescu SM, Maiter D, Gruson D. False endocrine diagnoses due to biochemical pitfalls: Recognition, investigation and prevention. Best Pract Res Clin Endocrinol Metab. 2026;102195, ahead of print. [PMID 43199304](https://pubmed.ncbi.nlm.nih.gov/43199304/), DOI 10.1016/j.beem.2026.102195.
+12. Paczkowska K, Otlewska A, Loska O i wsp. Laboratory interference in the thyroid function test. Endokrynol Pol. 2020;71(6):551–560. [PMID 33378071](https://pubmed.ncbi.nlm.nih.gov/33378071/), DOI 10.5603/EP.a2020.0079. Polska, EN. Abstrakty odczytano 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
 
 *Przed publikacją wymagana niezależna recenzja laboratoryjna i kliniczna oraz próba importu Moodle.*
