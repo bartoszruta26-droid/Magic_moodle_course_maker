@@ -119,7 +119,22 @@ Artykuły 23–26 ustawy o prawach pacjenta oraz objaśnienia RPP [8] wskazują 
 
 **Warsztat:** przygotuj cztery fikcyjne metryki zgłoszeń, bez nazwisk, diagnoz i danych identyfikacyjnych. Ustal odbiorcę, zakres, źródło potwierdzenia tożsamości lub upoważnienia oraz status obsługi. Nie twórz rzeczywistych dokumentów upoważniających ani nie udostępniaj danych. Oceniana jest poprawność rozróżnienia etapów, a nie rzeczywista kwalifikacja prawna.
 
-[H5P — cztery pola informacji](h5p/105_01_cztery_pola_opisu_uprawnien.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana. Alternatywa tekstowa: karty PM1–PM18. Pakiet content-only wymaga bibliotek z manifestu, import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
+## 8.4. Pracownia G — tajemnica informacji i ograniczony zakres przekazania
+
+Artykuły 13–14 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta [9] dotyczą ochrony informacji związanych z pacjentem, uzyskanych w związku z wykonywaniem zawodu medycznego. Ustawa przewiduje określone wyjątki od tajemnicy, między innymi w sytuacji zagrożenia życia lub zdrowia oraz gdy niezbędne jest przekazanie wiadomości osobom wykonującym zawód medyczny uczestniczącym w świadczeniu. Nie oznacza to dowolnego dostępu każdej osoby pracującej w placówce do wszystkich materiałów. Należy odróżniać rolę odbiorcy, cel, podstawę i niezbędny zakres informacji. W kursie nie rozstrzygamy podstawy prawnej konkretnego ujawnienia ani nie udostępniamy prawdziwych danych. Ewentualne wyjątki i szczególne okoliczności wymagają odniesienia do aktualnych przepisów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PM19 | Pracownik ma dostęp techniczny i uznaje go za uprawnienie do czytania. | Rozdziel dostęp techniczny i podstawę prawną. |
+| PM20 | Zgodę na ograniczony zakres rozszerzono na wszystkie informacje. | Zachowaj granice zgody. |
+| PM21 | Fikcyjna karta ma zawierać dane rzeczywistego pacjenta. | Stosuj wyłącznie dane syntetyczne. |
+| PM22 | Uczestnictwo w świadczeniu uznano za dowolność udostępniania. | Rozróżnij rolę odbiorcy i niezbędność informacji. |
+| PM23 | Brak odnotowanej podstawy zastąpiono domysłem. | Przekaż sprawę odpowiedzialnej osobie. |
+| PM24 | Zagrożenie ma czekać na uzupełnienie arkusza. | W sytuacji faktycznego zagrożenia nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** skonstruuj cztery fikcyjne wnioski o dostęp do abstrakcyjnego dokumentu, w każdym odnotowując odbiorcę, cel, deklarowany zakres i status weryfikacji. Nie przygotowuj rzeczywistych upoważnień, nie przesyłaj danych, nie orzekaj o uprawnieniach konkretnej osoby.
+
+[H5P — cztery pola informacji](h5p/105_01_cztery_pola_opisu_uprawnien.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana. Alternatywa tekstowa: karty PM1–PM24. Pakiet content-only wymaga bibliotek z manifestu, import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
 ## 9. Źródła
 
@@ -134,5 +149,7 @@ Artykuły 23–26 ustawy o prawach pacjenta oraz objaśnienia RPP [8] wskazują 
 7. Ustawa o prawach pacjenta, art. 16–18, [Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html); RPP, [Prawo do wyrażania zgody na udzielenie świadczeń zdrowotnych](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych). Odczyt 31.12.2026. Przed zastosowaniem sprawdzić późniejsze zmiany i właściwe przepisy szczególne. Parafraza autorska.
 
 8. Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, art. 23–26, [tekst ujednolicony](https://eli.gov.pl/api/acts/DU/2009/417/text/U/D20090417Lj.pdf); RPP, [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej). PL, odczyt 31.12.2026. Parafraza autorska; przed zastosowaniem sprawdzić aktualne przepisy.
+
+9. Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, art. 13–14, [tekst ujednolicony](https://isap.sejm.gov.pl/isap.Nsf/download.xsp/WDU20240000581/U/D20240581Lj.pdf#page=7). Odczyt 31.12.2026. Parafraza autorska; przed zastosowaniem sprawdzić aktualną wersję prawa.
 
 Przed publikacją konieczne sprawdzenie aktualności przepisów, recenzja prawna i walidacja importu Moodle.
