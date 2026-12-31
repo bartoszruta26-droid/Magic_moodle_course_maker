@@ -1400,3 +1400,20 @@ Rzetelna dokumentacja jest wyrazem szacunku dla prawdy, odpowiedzialności zawod
 ---
 
 **Uwaga dydaktyczna:** rozdział przedstawia zasady ogólne i przykłady edukacyjne. W konkretnej sprawie należy sprawdzić aktualny tekst przepisów, przepisy szczególne dla danego zawodu i rodzaju świadczenia, regulamin organizacyjny podmiotu, procedury ochrony danych oraz zakres nadanych upoważnień. Wątpliwości prawne wymagają konsultacji z osobą odpowiedzialną za prawa pacjenta, inspektorem ochrony danych lub obsługą prawną.
+
+## 32. Pracownia dokumentacyjna: prawo do kopii danych i zrozumiałość informacji
+
+W wyroku z 26 października 2023 r. w sprawie C-307/22 Trybunał Sprawiedliwości UE [35] objaśnił art. 12 i 15 RODO w kontekście wniosku pacjenta do osoby udzielającej świadczeń. Pierwsza kopia danych osobowych co do zasady jest bezpłatna; pacjent nie musi uzasadniać wniosku o dostęp określonym celem. W razie gdy jest to konieczne do zrozumienia danych, uprawnienie obejmuje pełną kopię dokumentów zawierających te dane. Odróżniamy podstawę RODO od polskich przepisów dotyczących udostępniania dokumentacji medycznej. Nie wywodzimy z wyroku automatycznego uprawnienia dowolnej osoby trzeciej ani nie rozstrzygamy indywidualnych roszczeń lub opłat.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| PRK1 | Zażądano podania powodów wniosku o dostęp na podstawie RODO. | Rozpoznaj zakres wyroku. |
+| PRK2 | Pierwszą kopię opisano jako z definicji odpłatną. | Sprawdź podstawę i właściwe zasady. |
+| PRK3 | Sam wykaz wyizolowanych symboli uznano za wystarczająco zrozumiały. | Ustal potrzebny kontekst dokumentu. |
+| PRK4 | Prawo osoby dotyczącej danych przeniesiono na dowolnego odbiorcę. | Zachowaj zakres uprawnienia. |
+| PRK5 | Wniosek utożsamiono z dokonanym udostępnieniem. | Zachowaj status czynności. |
+| PRK6 | Karta szkoleniowa ma rozstrzygać rzeczywisty spór. | Przekaż sprawę do właściwego podmiotu lub obsługi prawnej. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki zgłoszeń bez danych osobowych. W każdym rozróżnij deklarowaną podstawę, zakres, odbiorcę i status. Wskaż, czy do rozumienia informacji potrzebny jest kontekst dokumentu, bez przesyłania jakiejkolwiek dokumentacji. H5P pozostaje powiązany; niezależna recenzja prawna i neurologiczna otwarte.
+
+35. TSUE. Wyrok z 26.10.2023, FT przeciwko DW, C-307/22. [Tekst wyroku](https://juris.curia.europa.eu/juris/document/document.jsf?docid=279125&doclang=EN&mode=req&part=1), EN; [komunikat PL](https://curia.europa.eu/site/upload/docs/application/pdf/2023-10/cp230161pl.pdf#page=1), odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Sprawdzić aktualne przepisy i orzecznictwo przed zastosowaniem.
