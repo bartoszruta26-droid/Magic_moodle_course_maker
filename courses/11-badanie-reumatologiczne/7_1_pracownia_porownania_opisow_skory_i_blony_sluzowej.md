@@ -77,9 +77,24 @@ Billings i wsp. [3] porównali klasyfikacje AECG 2002 oraz ACR/EULAR 2016 w koho
 
 **Warsztat:** dwie sztuczne metody przypisują kategorię X odpowiednio 10 i 12 kartom spośród 20. Nie znamy przecięcia zbiorów, więc nie znamy liczby rozbieżności indywidualnych. Zaproponuj tabelę czterech możliwych par oznaczeń. Nie wprowadzaj rzeczywistych danych klinicznych, nie stosuj kryteriów ani nie ustalaj leczenia.
 
+## 4.3. Stacja F. Różnice czułości i swoistości w kohorcie zewnętrznej
+
+Tsuboi i wsp. [4] porównali cztery zestawy kryteriów w grupie 499 osób z rozpoznanym lub podejrzewanym pierwotnym zespołem Sjögrena w dziesięciu japońskich szpitalach. Punktem odniesienia była ocena lekarza prowadzącego; 302 przypadki uznano za chorobę, 197 za jej brak. Dla ACR/EULAR 2016 autorzy uzyskali większą czułość, ale mniejszą swoistość niż dla pozostałych porównywanych zestawów. Wynik nie dowodzi automatycznej wyższości jednego narzędzia w każdym zastosowaniu. Interpretacja zależy od celu, populacji i punktu odniesienia. Nie reprodukujemy kryteriów, nie testujemy uczestników i nie ustalamy rozpoznań.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SM19 | Większą czułość nazwano większą swoistością. | Rozdziel miary. |
+| SM20 | Wartości dla japońskiej kohorty uznano za identyczne wszędzie. | Zachowaj kontekst populacji. |
+| SM21 | Ocena lekarza została opisana jako niezależne biologiczne potwierdzenie wszystkich przyczyn. | Określ przyjęte odniesienie. |
+| SM22 | 302 osoby nazwano odsetkiem zachorowań w całym kraju. | Wskaż dobór próby. |
+| SM23 | Wyniki z kilku zestawów kryteriów zsumowano jako niezależne przypadki. | Zachowaj strukturę danych tych samych uczestników. |
+| SM24 | Wynik publikacji wykorzystano do rozpoznania u uczestnika. | Nie podejmuj takiej oceny. |
+
+**Warsztat:** 302/499 ≈ 60,5% i 197/499 ≈ 39,5% określają kategorie odniesienia w analizowanej kohorcie. To nie czułość, swoistość ani rozpowszechnienie w populacji ogólnej. Uczestnik odróżnia liczebność kohorty, definicję porównania, zakres danych oraz ograniczenie wniosku. Nie wykorzystuje danych klinicznych i nie ustala leczenia.
+
 ## 5. H5P i samoocena
 
-[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM18. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
+[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM24. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
 
 ## Źródła
 
@@ -88,3 +103,5 @@ Billings i wsp. [3] porównali klasyfikacje AECG 2002 oraz ACR/EULAR 2016 w koho
 2. **Validation of the ACR-EULAR criteria for primary Sjögren's syndrome in a Dutch prospective diagnostic cohort.** [PMID 29444331](https://pubmed.ncbi.nlm.nih.gov/29444331/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji kryteriów. Recenzja kliniczna otwarta.
 
 3. Billings M, Amin Hadavand M, Alevizos I. Comparative analysis of the 2016 ACR-EULAR and the 2002 AECG classification criteria for Sjögren's syndrome: Findings from the NIH cohort. Oral Dis. 2018;24(1–2):184–190. [PMID 29480635](https://pubmed.ncbi.nlm.nih.gov/29480635/), DOI 10.1111/odi.12772. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji kryteriów.
+
+4. Tsuboi H i wsp. Comparison of performance of the 2016 ACR-EULAR classification criteria for primary Sjögren's syndrome with other sets of criteria in Japanese patients. Ann Rheum Dis. 2017;76:1980–1985. [PMID 28330998](https://pubmed.ncbi.nlm.nih.gov/28330998/), DOI 10.1136/annrheumdis-2016-210758. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne, bez reprodukcji kryteriów.
