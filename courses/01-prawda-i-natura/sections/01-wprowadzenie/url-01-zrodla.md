@@ -116,3 +116,18 @@ W [Dei verbum 12](https://www.vatican.va/archive/hist_councils/ii_vatican_counci
 | Technikę odczytu zastosowano w celu osądzenia osoby. | Oceniaj argumentację, nie osobistą wiarę. |
 
 **Warsztat:** opracuj cztery pola metryki fragmentu: rodzaj wypowiedzi, miejsce w dokumencie, sens uzasadniony kontekstem i zakres własnego wniosku. Zastosuj schemat do krótkiego fikcyjnego tekstu opisowego oraz metafory stworzonej przez prowadzącego. Nie cytuj niezweryfikowanego tłumaczenia. Praca nie zastępuje egzegezy ani recenzji teologicznej. Źródło EN, odczyt 31.12.2026; parafraza autorska; H5P i konfiguracja oceniania bez zmian.
+
+## 10. Pracownia porównawcza: przekaz, nauczanie i komentarz
+
+[Dei verbum 8–10](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) przedstawia w katolickim ujęciu współzależność Pisma Świętego, Tradycji i Urzędu Nauczycielskiego Kościoła. Urząd Nauczycielski służy przekazanemu słowu Bożemu, nie stawia się ponad nim. [KKK 85–95](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/artcile_2/iii_the_interpretation_of_the_heritage_of_faith.index.html) objaśnia m.in. rolę nauczania i pogłębiania rozumienia depozytu wiary. Prywatna refleksja może pomagać w lekturze, lecz sama nie jest dokumentem Magisterium. W analizie trzeba rozpoznawać rodzaj tekstu i jego przedmiot. Nie przedstawiamy autorskich twierdzeń religijnych jako oficjalnego nauczania Kościoła.
+
+| Fikcyjna sytuacja | Rozwiązanie do dyskusji |
+|---|---|
+| Własny komentarz nazwano dokumentem soborowym. | Ustal autorstwo i rodzaj wypowiedzi. |
+| Parafraza ma być dosłownym cytatem. | Rozdziel formy przytoczenia. |
+| Przywołano jedynie nagłówek zamiast fragmentu. | Wskaż dokładny paragraf. |
+| Z procesu pogłębiania rozumienia wyprowadzono dowolność treści. | Sprawdź kontekst nauczania. |
+| Tekst prywatny uznano za źródło publicznego urzędu. | Rozdziel treść i skutki instytucjonalne. |
+| Dyskusję wykorzystano do wymuszania osobistych deklaracji. | Zapewnij dobrowolność i fikcyjne przypadki. |
+
+**Warsztat:** przygotuj trzy modelowe podpisy: dokument źródłowy, parafraza i pytanie interpretacyjne. Partner ma ustalić, czy w każdym zachowano autora, rodzaj i zakres twierdzenia. Oceniaj argumentację, nie wiarę osoby. Źródła EN, odczyt 01.01.2027; parafraza autorska. Nie zmieniamy konfiguracji Moodle ani zasad oceniania.
