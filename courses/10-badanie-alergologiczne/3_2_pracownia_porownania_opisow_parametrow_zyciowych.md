@@ -137,6 +137,21 @@ W retrospektywnym badaniu Khanna i wsp. [7] analizowano 10 800 punktów danych p
 
 **Warsztat:** anonimowe, niekliniczne zestawy A i B: A obejmuje trzy fikcyjne obiekty i po cztery zapisy, B dwa obiekty i po trzy zapisy. Łącznie 18 zapisów pochodzi z pięciu obiektów. Udział A wynosi 12/18 = 66,7% zapisów, lecz 3/5 = 60% obiektów. Zapisz oba wyniki wraz z jednostką i ograniczeniem; nie są to pomiary saturacji ani dane pacjentów. Nie wykonuj pomiarów, nie oceniaj pigmentacji i nie testuj sprzętu.
 
+## Stanowisko I. Temperatura: miejsce pomiaru i miara zgodności
+
+W badaniu prospektywnym w japońskim oddziale intensywnej terapii [8] porównano zapisy temperatury z różnych miejsc pomiaru u 73 ciężko chorych osób. Autorzy ocenili średnie różnice i rozrzut, stosując analizę zgodności Bland–Altmana. Wyniki zależały od metody i przyjętego odniesienia. Nawet jeśli raportowany średni błąd jest niewielki, poszczególne pomiary mogą istotnie się różnić. Nie można tworzyć automatycznej poprawki na podstawie średniej grupowej. Wyniki badania oddziałowego nie stanowią instrukcji pomiarowej dla innych populacji ani dla rozpoznawania przyczyny reakcji alergicznej.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ43 | Temperaturę podano bez miejsca pomiaru. | Oznacz brak metryki. |
+| PZ44 | Odczyty różnych metod opisano jako jeden trend. | Najpierw ustal porównywalność. |
+| PZ45 | Średni błąd nazwano błędem każdej osoby. | Rozróżnij średnią i rozrzut. |
+| PZ46 | Badanie na OIT przedstawiono jako ocenę dowolnej populacji. | Zachowaj zakres. |
+| PZ47 | Zmianę metody pomiaru uznano za potwierdzenie zmiany stanu zdrowia. | Rozdziel czynnik metodyczny i wniosek kliniczny. |
+| PZ48 | Pilne zagrożenie ma czekać na uzupełnienie metryki. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** dwa sztuczne zestawy różnic w jednostkach umownych: A −2, 0, 2; B −4, 0, 4. Średnie są równe zero, ale zakres A wynosi 4 jednostki, B 8. Wyjaśnij różnicę między odchyleniem średnim a zmiennością. Nie są to dane temperatury; nie wykonuj badań, nie koryguj odczytów i nie dobieraj postępowania.
+
 ## Interaktywna powtórka
 
 [Pobierz pakiet H5P](h5p/03_02_cztery_pola_opisu_parametrow_zyciowych.h5p): trzy pytania decyzyjne z informacją zwrotną oraz animacja porządku czterech pól. Alternatywą tekstową są tabele i karty powyżej. Weryfikacja importu w Moodle pozostaje do wykonania.
@@ -156,3 +171,5 @@ W retrospektywnym badaniu Khanna i wsp. [7] analizowano 10 800 punktów danych p
 6. **Pulse Oximeter Performance and Skin Pigment: Comparison of 34 Oximeters Using Current and Emerging Regulatory Frameworks.** [PMID 42012940](https://pubmed.ncbi.nlm.nih.gov/42012940/), odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Kryteria przedstawiono w kontekście publikacji, nie jako aktualną wykładnię prawną. Niezależna recenzja otwarta.
 
 7. Khanna AK, Beard J, Lamminmäki S i wsp. Assessment of skin pigmentation-related bias in pulse oximetry readings among adults. J Clin Monit Comput. 2024;38:113–120. [PMID 37882880](https://pubmed.ncbi.nlm.nih.gov/37882880/), DOI 10.1007/s10877-023-01095-1. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Niezależna recenzja otwarta.
+
+8. Accuracy of recorded body temperature of critically ill patients related to measurement site: a prospective observational study. [PMID 22934864](https://pubmed.ncbi.nlm.nih.gov/22934864/). EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi instrukcji pomiarowej, niezależna recenzja kliniczna otwarta.
