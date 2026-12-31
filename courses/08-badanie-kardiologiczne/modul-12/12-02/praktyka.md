@@ -149,6 +149,21 @@ Heiberg i wsp. [9] analizowali dane 214 pacjentów z dwóch wieloośrodkowych pr
 
 **Ćwiczenie:** porównaj dwa fikcyjne raporty opisowe, z których jeden nie podaje wersji algorytmu. Oznacz zakres porównania, brakujące metadane i pytanie do właściwego specjalisty. Nie analizuj rzeczywistych obrazów. H5P pozostaje powiązany.
 
+## 12. Stacja J — powtarzalność poszczególnych cech i granice agregacji
+
+Raisi-Estabragh i wsp. [10] analizowali 54 pary badań CMR test–retest z wieloośrodkowego zbioru obejmującego różne systemy. Z każdego badania wyprowadzano 280 cech radiomicznych, a ich powtarzalność różniła się nawet wewnątrz tej samej kategorii. Dobre właściwości części cech nie oznaczają równoważności całej kategorii ani potwierdzonej trafności rozpoznania. Autorzy wskazali konieczność dalszej oceny użyteczności klinicznej w większych zbiorach. W ćwiczeniu nie wykonuje się segmentacji ani analizy obrazów medycznych. Porównujemy wyłącznie fikcyjne tabele metadanych i jakości pomiaru.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| MR49 | 54 pary nazwano 108 niezależnymi uczestnikami. | Rozdziel pary i osoby. |
+| MR50 | 280 cech uznano za liczbę rozpoznań. | Rozpoznaj jednostkę. |
+| MR51 | Powtarzalność jednej cechy przypisano całej kategorii. | Zachowaj poziom agregacji. |
+| MR52 | Wysoki ICC uznano za dowód skutecznego leczenia. | Oddziel miarę techniczną i kliniczną. |
+| MR53 | Rodzaj analizy zaginął przy eksporcie. | Oznacz ograniczenie i wyjaśnij. |
+| MR54 | W realnym zagrożeniu oczekuje się na obliczenie. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w dwóch fikcyjnych kategoriach po 10 cech w pierwszej osiem, a w drugiej trzy spełniają umowny warunek jakości. Łącznie 11/20 = 55%. Nie jest to trafność diagnostyczna. Zachowaj osobne kategorie i statusy. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Schulz-Menger J i wsp. Standardized image interpretation and post-processing in cardiovascular magnetic resonance — 2020 update. J Cardiovasc Magn Reson. 2020;22:19. [PMID 32160925](https://pubmed.ncbi.nlm.nih.gov/32160925/), DOI 10.1186/s12968-020-00610-6.
@@ -169,3 +184,5 @@ EN, abstrakty odczytano 30.12.2026. Parafrazy, diagram, animacja i scenariusze a
 8. Yamlome P, Jordan JH. Effect of magnetic field strength and segmentation variability on the reproducibility and repeatability of radiomic texture features in cardiovascular magnetic resonance parametric mapping. Int J Cardiovasc Imaging. 2025;41(2):325–337. [PMID 39776324](https://pubmed.ncbi.nlm.nih.gov/39776324/), DOI 10.1007/s10554-024-03312-7. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. Heiberg E, Engblom H, Carlsson M i wsp. Infarct quantification with cardiovascular magnetic resonance using "standard deviation from remote" is unreliable: validation in multi-centre multi-vendor data. J Cardiovasc Magn Reson. 2022;24(1):53. [PMID 36336693](https://pubmed.ncbi.nlm.nih.gov/36336693/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9639305/), DOI 10.1186/s12968-022-00888-8. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. Raisi-Estabragh Z, Gkontra P, Jaggi A i wsp. Repeatability of Cardiac Magnetic Resonance Radiomics: A Multi-Centre Multi-Vendor Test-Retest Study. Front Cardiovasc Med. 2020;7:586236. [PMID 33344517](https://pubmed.ncbi.nlm.nih.gov/33344517/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7738466/), DOI 10.3389/fcvm.2020.586236. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
