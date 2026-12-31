@@ -43,7 +43,7 @@ Dwóch studentów analizuje przypadek konfliktu przy planowaniu fikcyjnego wydar
 
 Ocena formacyjna: po dwa punkty za poprawne rozróżnienie faktu i interpretacji, uwzględnienie obu celów, rozpoznanie ograniczeń zgody i bezpieczny następny krok. Nie ocenia się osobistych przekonań ani historii uczestnika.
 
-[H5P — cztery pola opisu konfliktu](h5p/85_04_cztery_pola_opisu_konfliktu.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela i karty KF1–KF42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+[H5P — cztery pola opisu konfliktu](h5p/85_04_cztery_pola_opisu_konfliktu.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela i karty KF1–KF54. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
 ## 5. Stacja C — pozorna zgoda a sprawiedliwe rozwiązanie
 
@@ -150,6 +150,21 @@ We *Fratelli tutti* 236–237 [8] Franciszek przedstawia niebezpieczeństwo spro
 
 **Warsztat:** opracuj modelową kartę zwykłej pomyłki organizacyjnej z trzema niezależnymi rubrykami: ustalone zdarzenie, proponowana korekta, sprawdzenie rezultatu. Zaproponuj neutralne objaśnienie pojęcia przebaczenia bez wymogu osobistych zwierzeń. Nie prowadź realnej mediacji ani nie inscenizuj krzywdy. H5P pozostaje powiązany.
 
+## 12. Stacja J — łagodność jako sposób rozmowy, nie rezygnacja z ochrony
+
+W *Fratelli tutti* 238–239 [9] Franciszek wskazuje na ewangeliczne odrzucenie narzucania własnej woli siłą i sposób traktowania rozmówców oparty na łagodności. W praktyce dydaktycznej odróżniamy rzeczową korektę twierdzenia, wyznaczenie granic i próbę poniżenia drugiej osoby. Można stanowczo powiedzieć, że określone działanie jest niedopuszczalne, nie podejmując odwetu ani nie kwestionując godności człowieka. Łagodność nie wymaga prowadzenia rozmowy w warunkach zagrożenia. Nie oznacza też, że osoba pokrzywdzona musi samodzielnie zajmować się rozwiązaniem konfliktu.
+
+| Karta | Modelowa sytuacja | Rozwiązanie |
+|---|---|---|
+| KF49 | Zmianę ustalenia zakomunikowano przez obelgę. | Zastąp ocenę osoby opisem problemu. |
+| KF50 | Spokojną odmowę nazwano agresją. | Rozróżnij wyznaczenie granicy i przemoc. |
+| KF51 | Upomnienie ma przyjąć postać publicznego zawstydzenia. | Poszukaj rzeczowej formy korekty. |
+| KF52 | Wymuszono rozmowę pod pozorem łagodności. | Zachowaj dobrowolność i bezpieczeństwo. |
+| KF53 | Nierzetelne twierdzenie przeoczono, aby uniknąć różnicy zdań. | Sprawdź źródło i popraw informację bez poniżania. |
+| KF54 | Wezwanie pomocy w realnym zagrożeniu nazwano nieuprzejmym. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj trzy modelowe odpowiedzi na pomyłkę dotyczącą terminu: prośbę o wyjaśnienie, rzeczowe sprostowanie oraz stanowczą granicę wobec obraźliwego języka. Zachowaj fakty, brak oskarżeń i potrzebę jasnej odpowiedzialności. Nie odgrywaj przemocy, nie prowadź realnej mediacji, nie wymagaj deklaracji przebaczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. *Fratelli tutti*, 226–229. 2020. [Tekst polski](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze, diagram i animacja własne.
@@ -167,3 +182,5 @@ We *Fratelli tutti* 236–237 [8] Franciszek przedstawia niebezpieczeństwo spro
 7. Franciszek. [Fratelli tutti, 233–235](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i pedagogiczna otwarta.
 
 8. Franciszek. [Fratelli tutti, 236–237](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i pedagogiczna otwarta.
+
+9. Franciszek. [Fratelli tutti, 238–239](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i pedagogiczna otwarta.
