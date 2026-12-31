@@ -62,12 +62,29 @@ W prospektywnej holenderskiej kohorcie diagnostycznej [2] zbadano zgodność kry
 
 **Warsztat:** 114/129 ≈ 88,4% początkowej kohorty znalazło się w analizie. Pozostałe 15 osób nie stanowi zbioru „negatywnych wyników”. Uczestnik sporządza metrykę rodzaju źródła, zakresu populacji, punktu odniesienia i granicy wniosku. Nie odtwarza kryteriów, nie wykonuje badań i nie ustala leczenia.
 
+## 4.2. Stacja E. Liczebności kategorii a zgodność indywidualnych przypisań
+
+Billings i wsp. [3] porównali klasyfikacje AECG 2002 oraz ACR/EULAR 2016 w kohorcie NIH obejmującej 1303 osoby przyjęte z powodu klinicznego podejrzenia zespołu Sjögrena. Zgodnie z pierwszym zestawem 701 osób zostało zaklasyfikowanych jako mające zespół Sjögrena, zgodnie z drugim 714. Sama różnica liczebności nie określa, ilu uczestników sklasyfikowano odmiennie. Zbliżone liczby mogą ukrywać różnice w przyporządkowaniu poszczególnych osób. Do oceny zgodności potrzebne są dane dotyczące tych samych uczestników i definicje obu kategorii. Nie jest to podstawa do indywidualnego rozpoznania ani zastosowania kryteriów w dowolnym kontekście.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SM13 | Różnicę 13 osób uznano za liczbę wszystkich niezgodnych przypisań. | Potrzebna jest tabela par. |
+| SM14 | Dwie klasyfikacje zastosowane w tej samej kohorcie zsumowano jako niezależne osoby. | Zachowaj strukturę danych. |
+| SM15 | Wersję z 2002 r. utożsamiono z wersją 2016. | Zapisz datę i rodzaj klasyfikacji. |
+| SM16 | Wyniki dla różnych podgrup nazwano identycznymi. | Sprawdź zakres. |
+| SM17 | Liczebności klasyfikacji uznano za rozpowszechnienie w kraju. | Wskaż dobór kohorty. |
+| SM18 | Dane wykorzystano do rozpoznania u uczestnika kursu. | Poprzestań na dokumentacji fikcyjnej. |
+
+**Warsztat:** dwie sztuczne metody przypisują kategorię X odpowiednio 10 i 12 kartom spośród 20. Nie znamy przecięcia zbiorów, więc nie znamy liczby rozbieżności indywidualnych. Zaproponuj tabelę czterech możliwych par oznaczeń. Nie wprowadzaj rzeczywistych danych klinicznych, nie stosuj kryteriów ani nie ustalaj leczenia.
+
 ## 5. H5P i samoocena
 
-[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM12. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
+[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM18. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
 
 ## Źródła
 
 1. Shiboski CH, Shiboski SC, Seror R i wsp. 2016 American College of Rheumatology/European League Against Rheumatism classification criteria for primary Sjögren's syndrome: A consensus and data-driven methodology involving three international patient cohorts. Ann Rheum Dis. 2017;76(1):9–16. [PMID 27789466](https://pubmed.ncbi.nlm.nih.gov/27789466/), DOI 10.1136/annrheumdis-2016-210571. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze i grafika autorskie, bez reprodukcji skali, punktacji ani kryteriów kwalifikacyjnych.
 
 2. **Validation of the ACR-EULAR criteria for primary Sjögren's syndrome in a Dutch prospective diagnostic cohort.** [PMID 29444331](https://pubmed.ncbi.nlm.nih.gov/29444331/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji kryteriów. Recenzja kliniczna otwarta.
+
+3. Billings M, Amin Hadavand M, Alevizos I. Comparative analysis of the 2016 ACR-EULAR and the 2002 AECG classification criteria for Sjögren's syndrome: Findings from the NIH cohort. Oral Dis. 2018;24(1–2):184–190. [PMID 29480635](https://pubmed.ncbi.nlm.nih.gov/29480635/), DOI 10.1111/odi.12772. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji kryteriów.
