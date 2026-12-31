@@ -134,6 +134,21 @@ KKK 1939–1942 [7] wskazuje solidarność jako konsekwencję ludzkiego i chrze�
 
 **Warsztat:** opracuj modelowy plan pomocy grupowej, wskazując wspólne kryterium, równoważne formy wsparcia i możliwość odmowy. Ustal sposób zgłoszenia bariery bez ujawniania danych. H5P pozostaje powiązany.
 
+## 11. Pracownia H. Solidarność przekraczająca granice własnej grupy
+
+W *Fratelli tutti* 114–117 [8] Franciszek przedstawia solidarność jako zadanie wychowania i formacji oraz postawę wykraczającą poza sporadyczne gesty. Zwraca uwagę na strukturalne przyczyny nierówności i godność każdej osoby niezależnie od jej pochodzenia czy przekonań. W szkolnym i zawodowym warsztacie można pytać, kto w rzeczywistości ma możliwość udziału w danym działaniu, a nie tylko kto formalnie należy do grupy. Nie należy jednak zastępować wysłuchania osoby działaniem wbrew jej woli. Ogólna nauka moralna nie przesądza wyniku konkretnego sporu prawnego.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| SP43 | Pomoc przysługuje wyłącznie członkom grupy zaprzyjaźnionej z organizatorem. | Rozważ sprawiedliwość kryteriów i zasięg wsparcia. |
+| SP44 | Jednorazowy gest zastępuje plan usunięcia powtarzającej się bariery. | Oceń także przyczyny organizacyjne. |
+| SP45 | Nowy pracownik nie otrzymuje dostępnej instrukcji. | Zaplanuj równoważny sposób przekazu. |
+| SP46 | Dziecko ma ujawnić historię rodziny, by otrzymać pomoc. | Nie uzależniaj dostępu od prywatnych zwierzeń. |
+| SP47 | Pomoc została oznaczona jako wykonana, choć nie potwierdzono jej dostępu. | Zachowaj rzeczywisty status. |
+| SP48 | Sprawiedliwość utożsamiono z oceną wyznania uczestnika. | Oceniaj zadanie i kryteria, nie przekonania. |
+
+**Warsztat:** opracuj modelowy plan dostępności szkolenia dla nowych uczestników. Wskaż jedną możliwą barierę organizacyjną, sposób anonimowego zgłoszenia i sposób potwierdzenia rezultatu. Nie wymagaj deklaracji wiary ani osobistych danych. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1807. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN, odczyt 30.12.2026.
@@ -148,3 +163,5 @@ KKK 1939–1942 [7] wskazuje solidarność jako konsekwencję ludzkiego i chrze�
 6. KKK 1934–1938. [Equality and Differences Among Men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html), [tekst łaciński](https://www.vatican.va/archive/catechism_lt/p3s1c2a3_lt.htm). EN/LA, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pedagogiczna otwarta.
 
 7. KKK 1939–1942. [Human Solidarity](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html), [ES](https://www.vatican.va/archive/catechism_sp/p3s1c2a3_sp.html). EN/ES, odczyt 31.12.2026. Parafrazy, scenariusze autorskie; recenzja teologiczna i pedagogiczna otwarta.
+
+8. Franciszek. *Fratelli tutti*, 114–117. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
