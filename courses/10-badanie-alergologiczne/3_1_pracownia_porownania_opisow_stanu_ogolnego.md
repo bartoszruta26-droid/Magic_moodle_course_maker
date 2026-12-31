@@ -68,9 +68,24 @@ Przeczytaj streszczenie prospektywnego badania z Odense [3]. W latach 2013–201
 
 **Ćwiczenie liczbowe:** w syntetycznych 20 kartach 12 zawiera wynik obserwacji, pięć zapis o nieprzeprowadzonej ocenie, trzy nie zawierają żadnego zapisu. Udział kart z wynikiem to 60%, nie odsetek osób bez objawów. Samoocena: poprawnie nazwij mianownik oraz trzy odmienne statusy, a następnie uzasadnij bez odgadywania rozpoznania.
 
-## 5. Samoocena H5P
+## 5. Stacja D — kod w rejestrze a potwierdzony przypadek
 
-[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO18. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
+W badaniu walidacyjnym w stanie Waszyngton [4] porównano kody rozpoznania anafilaksji z oceną dokumentacji przez dwóch lekarzy. Wśród 239 potencjalnych zdarzeń posiadających taki kod dodatnia wartość predykcyjna dla potwierdzonych przypadków wyniosła 64% (przedział ufności 58–70%). To wynik dla określonej bazy, doboru zdarzeń i przyjętego odniesienia, nie uniwersalny prawdopodobny wynik każdego kontaktu medycznego. Brak kodu również nie gwarantuje braku choroby. W materiałach dydaktycznych kod jest polem dokumentacji, a nie samodzielnym narzędziem rozpoznania lub oceny pilności.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SO19 | Kod administracyjny uznano za ostateczne ustalenie. | Rozdziel kod i wynik oceny dokumentacji. |
+| SO20 | 64% przypisano wszystkim osobom odwiedzającym szpital. | Wskaż mianownik i dobór zdarzeń. |
+| SO21 | Brak kodu nazwano dowodem braku zagrożenia. | Zachowaj granice informacji. |
+| SO22 | Przedział ufności odczytano jako zakres indywidualnych doznań. | Rozróżnij oszacowanie grupowe i doświadczenie osoby. |
+| SO23 | Korekta kodu automatycznie nadpisała chronologię. | Zachowaj historię rekordu. |
+| SO24 | W realnym zagrożeniu oczekuje się na klasyfikację administracyjną. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w 25 fikcyjnych rekordach 16 ma kod, 14 źródło oceny, 10 obydwa. Kompletność obu pól wynosi 40%; co najmniej jedno — 80%. To miara dokumentacyjna, nie trafność rozpoznania. Określ, które pola potrzebują wyjaśnienia, bez podejmowania decyzji medycznej.
+
+## 6. Samoocena H5P
+
+[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
 
 ## Źródła
 
@@ -78,5 +93,7 @@ Przeczytaj streszczenie prospektywnego badania z Odense [3]. W latach 2013–201
 2. Anaphylaxis in Adolescent/Adult Patients Treated in the Emergency Department: Differences Between Initial Impressions and the Definitive Diagnosis. [PMID 26310044](https://pubmed.ncbi.nlm.nih.gov/26310044/), EN, abstrakt odczytano 31.12.2026.
 
 3. Ruiz Oropeza A, Lassen A, Halken S, Bindslev-Jensen C, Mortz CG. Anaphylaxis in an emergency care setting: a one year prospective study in children and adults. Scand J Trauma Resusc Emerg Med. 2017;25:111. [PMID 29166906](https://pubmed.ncbi.nlm.nih.gov/29166906/), EN, odczyt 31.12.2026.
+
+4. Identification and Validation of Anaphylaxis Using Electronic Health Data in a Population-based Setting. [PMID 33591057](https://pubmed.ncbi.nlm.nih.gov/33591057/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Parafrazy, diagram, karty i grafiki autorskie. Main i oryginalny rozdział niezmienione. Recenzja kliniczna i pedagogiczna, import Moodle otwarte.
