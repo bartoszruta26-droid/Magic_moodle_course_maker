@@ -134,9 +134,24 @@ Artykuł 9 ustawy o ochronie przeciwpożarowej [8] wskazuje obowiązek niezwłoc
 
 **Warsztat:** rozpisz dwa odrębne dokumenty: fikcyjne zawiadomienie z opisem ustalonych danych oraz późniejszą notatkę organizacyjną z datą i statusem. Omów różnicę między ostrzeżeniem, odebraniem informacji i zakończeniem sprawy. Nie wykorzystuj prawdziwych danych klientów, adresów ani urządzeń przeciwpożarowych. H5P pozostaje powiązany.
 
+## 4.6. Pracownia H — aktualność instrukcji bezpieczeństwa pożarowego
+
+W §6 rozporządzenia w sprawie ochrony przeciwpożarowej budynków, innych obiektów budowlanych i terenów [9] opisano zakres instrukcji bezpieczeństwa pożarowego, zasady jej aktualizacji oraz wyłączenia od obowiązku posiadania instrukcji. Co do zasady instrukcję podlegającą temu przepisowi aktualizuje się co najmniej raz na dwa lata, a także w przypadku zmian użytkowania lub technologii wpływających na ochronę przeciwpożarową. W dokumentacyjnym ćwiczeniu nie przesądzamy, czy obowiązek dotyczy konkretnego gabinetu. Ocenę rzeczywistej klasyfikacji, warunków oraz aktualności przepisów pozostawiamy właściwej osobie.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SP43 | Instrukcję dla innego obiektu nazwano obowiązującą lokalnie. | Ustal zakres dokumentu. |
+| SP44 | Termin regularnej aktualizacji uznano za jedyny powód zmiany. | Uwzględnij także istotne zmiany warunków. |
+| SP45 | Brak instrukcji automatycznie uznano za naruszenie prawa. | Sprawdź zakres i wyjątki przepisu. |
+| SP46 | Projekt aktualizacji nazwano przyjętą wersją. | Zapisz status weryfikacji. |
+| SP47 | Pracownik ma samodzielnie poświadczyć zgodność obiektu. | Zachowaj granice kompetencji. |
+| SP48 | Dokumentacja ma opóźniać pomoc w realnym zagrożeniu. | Bezpieczeństwo i wezwanie pomocy mają pierwszeństwo. |
+
+**Warsztat:** przygotuj modelowy rejestr trzech wersji instrukcji z datami, statusem, zakresem oraz osobą odpowiedzialną za wyjaśnienie. Nie określaj parametrów rzeczywistego obiektu i nie uruchamiaj wyposażenia; nie wykonuj testowych połączeń ani prób alarmowych. Ćwiczenie nie stanowi przeglądu technicznego lub prawnego. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP48. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeństwa i dostępności. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę przeznaczyć na praktykę. Zaliczenie ćwiczeń nie nadaje kwalifikacji państwowej ani nie zastępuje szkolenia przeciwpożarowego.
 
@@ -155,6 +170,8 @@ Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeńst
 7. KG PSP. [FAQ — prewencja przeciwpożarowa](https://www.gov.pl/web/kgpsp/prewencja-faq), odczyt 31.12.2026. Przy rzeczywistym zastosowaniu sprawdzić aktualne przepisy i dokumentację obiektu.
 
 8. Ustawa o ochronie przeciwpożarowej, art. 9. [Tekst ujednolicony Dz.U. 2025 poz. 188, stan pliku 07.07.2026](https://eli.gov.pl/api/acts/DU/2025/188/text/U/D20250188Lj.pdf#page=15), odczyt 31.12.2026; sprawdzić aktualne zmiany przed zastosowaniem.
+
+9. MSWiA. Rozporządzenie w sprawie ochrony przeciwpożarowej budynków, innych obiektów budowlanych i terenów, §6, [tekst jednolity Dz.U. 2023 poz. 822](https://eli.gov.pl/api/acts/DU/2023/822/text.pdf#page=7). Odczyt 31.12.2026; przed zastosowaniem sprawdzić późniejsze zmiany.
 
 PL, odczyt 31.12.2026. Parafrazy, karty, diagram i scenariusze autorskie; przed rzeczywistym zastosowaniem sprawdzić aktualne przepisy i instrukcje. Usunięto nieadekwatny ogólny szablon technik masażu. Recenzja BHP i prawna otwarte.
 
