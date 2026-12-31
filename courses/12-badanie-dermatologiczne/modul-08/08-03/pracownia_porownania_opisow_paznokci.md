@@ -47,12 +47,29 @@ flowchart TD
 
 Opis alternatywny: sprawdzenie źródła, lokalizacji, metody i statusu poprzedza porównanie. Niewyjaśniona rozbieżność pozostaje widoczna.
 
+## 3.1. Stacja C — czułość i brak niezależnego punktu odniesienia
+
+Vadali i wsp. [2] uwzględnili w metaanalizie 23 badania obejmujące 4404 osoby poddane badaniom histochemicznym w kierunku grzybicy paznokci. Podano oszacowania czułości PAS 0,84 (95% CI 0,78–0,88) i GMS 0,73 (95% CI 0,67–0,78). Badania dotyczące paznokci nie miały odrębnego standardu odniesienia, dlatego nie obliczono swoistości. Wnioskowanie o rozpoznaniu indywidualnym wymaga innych informacji. Nie należy zamieniać braku oszacowania swoistości w wartość zero lub 100%. Przegląd może obejmować wcześniejsze badania pierwotne [1]; bez weryfikacji nie sumujemy uczestników.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| PN7 | Liczbę publikacji nazwano liczbą osób. | Zachowaj obie jednostki. |
+| PN8 | Czułość 84% przedstawiono jako swoistość. | Oddziel miary. |
+| PN9 | Nieoszacowaną swoistość zapisano jako zero. | Oznacz brak możliwego oszacowania. |
+| PN10 | Przedział ufności nazwano zakresem wyników każdego pacjenta. | Rozróżnij oszacowanie zbiorcze i wynik jednostkowy. |
+| PN11 | Przegląd i badanie pierwotne zsumowano bez kontroli pokrywania danych. | Nie zakładaj niezależności. |
+| PN12 | Wynik publikacji nazwano zaleceniem leczenia. | Pozostaw decyzję uprawnionemu zespołowi. |
+
+**Warsztat:** różnica punktowa oszacowań czułości to 0,11, czyli 11 punktów procentowych. Samo odjęcie nie określa precyzji różnicy i nie daje podstawy do obliczenia wartości predykcyjnej. Opracuj zwięzłe streszczenie projektu z zaznaczeniem nieobliczalnej swoistości. Nie wykonuj badań, nie pobieraj materiału i nie wybieraj leczenia. H5P pozostaje powiązany.
+
 ## 4. Samoocena
 
-[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN6. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
+[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN12. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
 
 Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie granic wnioskowania. Nie ocenia się wyglądu ani zdrowia uczestników. Docelowo 2500–3500 słów, co najmniej połowa praktyki; niezależna recenzja dermatologiczna pozostaje wymagana.
 
 ## Bibliografia
 
 1. Barzilai A, Greenbaum H, Huszar M i wsp. The Role of Histological Examination of Nail Clipping in the Diagnosis of Onychomycosis. Isr Med Assoc J. 2023;25(2):117–121. [PMID 36841980](https://pubmed.ncbi.nlm.nih.gov/36841980/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz i grafika autorskie.
+
+2. Vadali MV, Gener MA, Fraga GR. Histochemistry Testing for Cutaneous Fungal Infections: A Meta-Analysis. J Cutan Pathol. 2025. [PMID 40464442](https://pubmed.ncbi.nlm.nih.gov/40464442/). DOI 10.1111/cup.14826. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
