@@ -214,6 +214,21 @@ Schemat autorski. Wersja tekstowa: A dotyczy właściwych metod dyscypliny i rze
 **Warsztat:** przygotuj dwa zdania używające słowa autonomia w różnych znaczeniach. Zamień je na precyzyjne parafrazy i sprawdź, czy pierwotna pozorna sprzeczność pozostaje. Przedstaw różnicę w parach, bez obowiązku ujawniania osobistych przekonań. Interaktywny H5P pozostaje powiązany.
 
 
+## 15. Pracownia J. Interpretacja źródła i rozumienie treści wiary
+
+W *Fides et ratio* 97 [13] Jan Paweł II odróżnia interpretację źródeł teologicznych od dalszego wysiłku rozumienia treści Objawienia. W przedstawionej przez encyklikę perspektywie katolickiej filozofia bytu wspomaga teologię w racjonalnym ujmowaniu jej pytań. Nie jest to stwierdzenie, że każda metoda filozoficzna jest identyczna z egzegezą ani że każde twierdzenie teologiczne można wyprowadzić z pomiaru empirycznego. Dokument krytykuje redukcję prawd wiary do samych reguł działania, nie zaś samą rolę praktyki moralnej. W pracy akademickiej można rzetelnie zrekonstruować to stanowisko niezależnie od własnych przekonań.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| AR13 | Wypisane zdanie nazwano pełnym rozumieniem dokumentu. | Sprawdź kontekst i przedmiot tezy. |
+| AR14 | Interpretację tekstu utożsamiono z pomiarem fizycznym. | Rozróżnij rodzaje uzasadnienia. |
+| AR15 | Krytykę redukcji wiary do praktyki uznano za odrzucenie etyki. | Zachowaj dokładny zakres krytyki. |
+| AR16 | Powołanie się na filozofię ma zastąpić znajomość źródeł. | Rozdziel, a następnie powiąż oba etapy. |
+| AR17 | Parafrazę przedstawiono jako własny argument bez źródła. | Zaznacz autorstwo i interpretację. |
+| AR18 | Ocenę studenta uzależniono od deklaracji religijnej. | Oceniaj rozumienie i argumentację. |
+
+**Warsztat:** opracuj dwie osobne notatki do tego samego ustępu: jego tezę oraz pytanie filozoficzne, którego rozstrzygnięcie wymaga dodatkowego uzasadnienia. Porównaj je z kartami AR13–AR18. Nie zmieniaj zasad zaliczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK [155–165, The Characteristics of Faith](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html).
@@ -228,5 +243,7 @@ Schemat autorski. Wersja tekstowa: A dotyczy właściwych metod dyscypliny i rze
 9. Rafael. [Szkoła ateńska, domena publiczna](https://commons.wikimedia.org/wiki/File:Escola_de_Atenas.jpg).
 
 12. Sobór Watykański II. [Gaudium et spes, 36](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), EN, 1965. Odczyt 30.12.2026; parafraza i autorski schemat.
+
+13. Jan Paweł II. [Fides et ratio, 97](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 Dostęp 26.12.2026. Usunięto niezweryfikowany cytat przypisany Akwinacie i uproszczone etykiety stanowisk; zachowano cztery modele oraz perspektywę tomistyczną. Materiał do niezależnej recenzji; pakiet H5P zapisano, a test jego działania i import Moodle pozostają otwarte.
