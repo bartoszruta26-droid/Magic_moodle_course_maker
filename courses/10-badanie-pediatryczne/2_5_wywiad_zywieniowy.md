@@ -69,9 +69,24 @@ W syntetycznym arkuszu do celów dydaktycznych zaplanowano siedem rubryk dzienny
 
 Po rozwiązaniu kart uczestnik przedstawia podsumowanie w 60 sekund. Oceniający przyznaje po jednym punkcie za identyfikację źródła, okresu, poprawne odnotowanie braku, neutralny język i wskazanie granicy kompetencji. Krytyczny błąd to dopisywanie zaleceń żywieniowych na podstawie fikcji lub ujawnianie danych rzeczywistych dzieci. W razie realnego gwałtownego pogorszenia, trudności z oddychaniem lub utraty przytomności potrzebna jest natychmiastowa pomoc medyczna, a nie kontynuowanie formularza.
 
+### Pracownia porównawcza: posiłek poza domem i różne źródła relacji
+
+W szwedzkim badaniu walidacyjnym [5] uczestniczyło 25 dzieci w wieku 6–8 lat z jednej szkoły. Porównywano relacje dzieci i nauczycieli dotyczące jednego posiłku szkolnego z metodą odniesienia. Dzieci uzyskały wysoki udział prawidłowo wskazanych pozycji żywności, a w relacjach nauczycieli zaobserwowano większe systematyczne rozbieżności ilościowe. Rodzice w większości nie posiadali informacji o posiłku spożytym poza domem. Jest to małe badanie jednego posiłku, nie dowód nieomylności dzieci ani nierzetelności opiekunów. Nie uogólniamy wyniku na całodniowe żywienie lub inne grupy wieku.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| G | Opiekun był nieobecny przy posiłku i nie zna jego przebiegu. | Zachowaj status nieustalony. |
+| H | Relację dziecka skorygowano wyłącznie dlatego, że jest młodsze. | Uwzględnij źródło i warunki obserwacji, bez automatycznego odrzucania. |
+| I | Jednorazową relację uznano za typowy tydzień. | Oddziel pojedynczy dzień i rutynę. |
+| J | Różnicę źródeł nazwano dowodem kłamstwa. | Nie przypisuj intencji; zaznacz rozbieżność. |
+| K | Dane jednej szkoły uogólniono na wszystkie dzieci. | Zachowaj dobór próby. |
+| L | W fikcyjnej karcie zapis nie podaje, czy pozycja została podana czy spożyta. | Zapisz ograniczenie porównania. |
+
+**Ćwiczenie na modelowych listach:** dokument A wymienia cztery pozycje, dokument B pięć, trzy są wspólne. Suma różnych pozycji to 4 + 5 − 3 = 6. Nie ustalamy ilości spożytej ani potrzeb żywieniowych na podstawie list. Uczestnik przygotowuje neutralną informację, wskazując źródło, czas i niewiadomą. Bez zbierania rzeczywistych danych o dzieciach, ważenia żywności lub wprowadzania zasad żywienia.
+
 ### Interaktywna samoocena
 
-[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–F powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
+[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–L powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
 
 **Cel redakcyjny:** 2500–3500 słów. Kolejne rozszerzenia: porównanie narzędzi ankietowych, różnice między raportem jednodniowym a opisem rutyny, dostępność i uwarunkowania społeczne, bez wykonywania wywiadów na rzeczywistych dzieciach.
 
@@ -81,5 +96,7 @@ Po rozwiązaniu kart uczestnik przedstawia podsumowanie w 60 sekund. Oceniający
 2. NICE. Faltering growth: recognition and management of faltering growth in children. NG75, zalecenia 1.2.6–1.2.12. [Wytyczna](https://www.nice.org.uk/guidance/ng75/chapter/recommendations). Odsyłacz do źródła, bez reprodukcji.
 3. NICE. Faltering growth. QS197, quality statement 2. [Standard](https://www.nice.org.uk/guidance/qs197). Odsyłacz do źródła.
 4. WHO. [Infant and young child feeding](https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding). Materiał informacyjny, odsyłacz.
+
+5. Validity of self-reported lunch recalls in Swedish school children aged 6–8 years. [PMID 24047239](https://pubmed.ncbi.nlm.nih.gov/24047239/). Dostęp 31.12.2026.
 
 Źródła zweryfikowano 31.12.2026. Grafika SVG i karty są autorskie; GIF stanowi wspólny szablon edukacyjny. Recenzja specjalistyczna i pilotaż Moodle pozostają otwarte.
