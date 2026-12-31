@@ -2067,3 +2067,19 @@ W dwunastu modelowych raportach dziewięć podaje miejsce, osiem określa rodzaj
 
 [H5P: cztery pola opisu DXA](h5p/05_08_cztery_pola_opisu_dxa.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnym feedbackiem; wspólny autorski schemat graficzny. Tabela to alternatywa tekstowa. Pakiet content-only do pilotażu, bez potwierdzenia renderowania lub importu Moodle.
 
+## 26b. Pracownia syntezy: zakres lokalizacji w szczególnej populacji
+
+W stanowiskach ISCD dla dorosłych z 2023 r. osobno omówiono densytometrię u dorosłych z następstwami urazu rdzenia kręgowego powodującymi trwałe zaburzenia ruchowe lub czuciowe. Dokument wskazuje określone lokalizacje kończyny dolnej oraz ograniczenia wykorzystywania segmentów wyodrębnionych ze skanu całego ciała do obserwacji zmian. Nie oznacza to, że każdemu pacjentowi można przypisać taki sam protokół ani że na podstawie pojedynczego raportu wolno zlecić dodatkowe obrazowanie. Należy odróżniać populację, cel opisu, lokalizację oraz rodzaj pozyskania danych. W tym ćwiczeniu nie wykonujemy skanów ani nie ustalamy kwalifikacji do badania.
+
+| Karta | Materiał modelowy | Kierunek rozwiązania |
+|---|---|---|
+| DXA-H7 | Opis szczególnej populacji przedstawiono jako zalecenie dla wszystkich dorosłych. | Zachowaj zakres stanowiska. |
+| DXA-H8 | W raporcie widnieje nazwa kończyny bez dokładnego ROI. | Oznacz brak lokalizacji. |
+| DXA-H9 | Wartość z segmentu skanu całego ciała utożsamiono z dedykowanym pomiarem. | Rozróżnij sposób pozyskania danych. |
+| DXA-H10 | W dokumentacji brakuje informacji o bazie referencyjnej. | Nie przypisuj klasyfikacji bez podstawy. |
+| DXA-H11 | Raport służący innemu celowi wykorzystano do oceny zmiany w czasie. | Sprawdź cel i porównywalność. |
+| DXA-H12 | Brak odpowiedniego raportu zastąpiono domysłem o trybie badania. | Jawnie opisz niewiadomą i skieruj pytanie do uprawnionego zespołu. |
+
+**Warsztat:** przygotuj cztery pola dla trzech fikcyjnych raportów: populacja, cel, lokalizacja, sposób pozyskania danych. W jednej karcie pozostaw brak ROI, w drugiej brak informacji o metodzie, w trzeciej różne cele dwóch dokumentów. Wskaż ograniczenia bez przypisywania rozpoznania. Nie interpretuj obrazów rzeczywistych osób.
+
+Źródło: [ISCD Official Adult Positions, DXA in Patients with Spinal Cord Injury](https://iscd.org/official-positions-2023/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. H5P pozostaje powiązany. Niezależna recenzja kliniczna otwarta.
