@@ -43,8 +43,25 @@ Model Occupational Data for Health (ODH) NIOSH [4] rozróżnia zajęcie wykonywa
 
 **Warsztat:** w modelowej metryce A zajęcie trwało sześć lat, B cztery lata, a C dwa lata i nadal trwa. Najdłużej wykonywana praca to A, aktualna to C. Nie sumuj równoległych okresów bez kontroli ich pokrywania. Przygotuj tabelę z datą, zawodem, branżą i statusem. Nie ustalaj szkodliwości warunków, nie testuj narażenia i nie wydawaj orzeczeń.
 
-**Samoocena:** [H5P cztery pola](wywiad_zawodowy.h5p), trzy pytania i czterostopniowa animacja. Alternatywa tekstowa: karty WZ1–WZ18. Po dwa punkty za poprawne źródło, czas, czynność i opis braku. Nie zmieniamy konfiguracji kursu ani nie orzekamy o zdrowiu uczestników.
+## Stacja D. Nieznane, nieudzielone i nieudokumentowane
+
+NIOSH [5] zaleca zachowanie znaczenia braku odpowiedzi w zbieraniu informacji o zawodzie i branży: odróżnia sytuację, kiedy respondent nie zna odpowiedzi, od sytuacji, kiedy jej nie udziela. Opis słowny pozwala zachować szczegóły niewidoczne w ogólnej kategorii. W kursie ćwiczymy tę zasadę na kartach fikcyjnych. Nie uzupełniamy przeszłości zawodowej domysłem, nie zmuszamy do ujawniania informacji i nie traktujemy amerykańskich reguł zbierania danych jako polskiego obowiązku prawnego.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WZ19 | Osoba nie zna dawnego profilu działalności firmy. | Oznacz informację jako nieznaną. |
+| WZ20 | Osoba nie chce odpowiedzieć na pytanie o zawód. | Zapisz nieudzielenie odpowiedzi, nie brak pracy. |
+| WZ21 | Pole w archiwalnym formularzu jest puste. | Nieustalona przyczyna braku danych. |
+| WZ22 | Zawód opisany nietypowym sformułowaniem. | Zachowaj oryginalny opis i ewentualne wyjaśnienie. |
+| WZ23 | Ogólny kod pokrywa kilka różnych czynności. | Nie nadpisuj nim szczegółów. |
+| WZ24 | Dwie wersje zapisu wskazują różne przyczyny braku. | Zachowaj źródło i sprawdź wersję. |
+
+**Warsztat:** pośród 20 sztucznych kart w 12 znajduje się opis zawodu, w trzech zapisano niewiedzę, w dwóch odmowę, a trzy pozostały puste bez wyjaśnienia. Oblicz kompletność opisu (60%) oraz częstość udokumentowanego rodzaju braku (5/20, 25%). Trzy puste karty pozostają niewyjaśnione. Nie sumuj niewiedzy i odmowy jako dowodu braku pracy. Nie pytaj o prywatne zatrudnienie i nie oceniaj chorób zawodowych.
+
+**Samoocena:** [H5P cztery pola](wywiad_zawodowy.h5p), trzy pytania i czterostopniowa animacja. Alternatywa tekstowa: karty WZ1–WZ24. Po dwa punkty za poprawne źródło, czas, czynność i opis braku. Nie zmieniamy konfiguracji kursu ani nie orzekamy o zdrowiu uczestników.
 
 Źródła i ograniczenia: [rozdział teoretyczny](rozdzial.md). Cel 2500–3500 słów łącznie, minimum połowa praktyki; dalsze uzupełnienie i niezależna recenzja. H5P wymaga bibliotek z manifestu, import i renderowanie w Moodle niezweryfikowane.
 
 4. NIOSH. [Occupational Data for Health](https://www.cdc.gov/niosh/ehr/odh/), aktualizacja 28.10.2026, EN; odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+5. NIOSH. [Collecting Data: Occupation and Industry Data](https://www.cdc.gov/niosh/occupation-industry-data/about-data/collecting/index.html), EN; odczyt 31.12.2026. Parafraza autorska; ćwiczenia syntetyczne. Nie zastępuje wymogów ochrony danych i dokumentacji w Polsce.
