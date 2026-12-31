@@ -1,0 +1,58 @@
+# 8.3. Pracownia porównania opisów aparatu paznokciowego
+
+Materiał uzupełniający do [oryginalnego rozdziału](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/b33bd2cac04008e4d57990182edae65b0896ba51/courses/12-badanie-dermatologiczne/modul-08/08-03/rozdzial.md) oraz [pracowni](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/b33bd2cac04008e4d57990182edae65b0896ba51/courses/12-badanie-dermatologiczne/modul-08/08-03/praktyka.md) na main, przypiętych do wersji odczytanej 31.12.2026. Nie zastępuje ich i nie zmienia oryginalnego programu. Pracownia dokumentacyjna korzysta wyłącznie z fikcyjnych tekstów. Nie wykonuje się zabiegów, oceny osób ani pobierania materiału do badań. 
+
+## 1. Cztery pola dokumentacji
+
+W aparacie paznokciowym odrębne struktury, m.in. macierz, płytka, łożysko, wały i okolica wolnego brzegu, mają odmienne znaczenie dla opisu. W ćwiczeniu nie przypisujemy etiologii zmianie na podstawie samego słowa „pogrubienie”, „biel” lub „bruzda”. Uczestnik rozróżnia charakter opisu, czas powstania oraz źródło dokumentu. Obserwacja wyglądu i wynik laboratoryjny odpowiadają na różne pytania. Nie zakłada się, że brak odnotowanej zmiany oznacza brak choroby. W rzeczywistej opiece potrzebę dalszych badań i pilność ocenia właściwy specjalista.
+
+![Cztery pola porównywania opisów](cztery_pola_opisu_paznokci.svg)
+
+| Pole | Co sprawdzić | Przykład wyłącznie dokumentacyjny |
+|---|---|---|
+| Lokalizacja | Strona, palec, struktura | Lewa dłoń, drugi palec, opis płytki |
+| Czas | Data opisu i okres zgłaszanych zmian | Relacja z tygodnia poprzedzającego wizytę |
+| Metoda | Relacja, opis, zdjęcie, wynik pracowni | Opis słowny bez zweryfikowanego obrazu |
+| Status | Potwierdzony zapis, rozbieżność, brak danych | Wynik laboratoryjny nieudostępniony |
+
+Schemat organizuje informację dla oceniającego, nie służy obliczaniu prawdopodobieństwa konkretnej choroby. W opisie należy zachować odrębne źródła i nie podmieniać oznaczeń palca wtedy, gdy dokumenty nie są zgodne.
+
+## 2. Stacja A — dwa źródła informacji, jedna niewiadoma
+
+W badaniu Barzilai i wsp. [1] analizowano materiał paznokciowy od 39 pacjentów: 34 osoby z dodatnią hodowlą i pięć z paznokciami opisanymi jako prawidłowe. W grupie 34 wynik badań histologicznych był dodatni w 30 przypadkach, a badania bezpośredniego KOH w 29. To mała, dobrana grupa. Wynik nie wyznacza częstości grzybicy w populacji i nie informuje o właściwym postępowaniu dla pojedynczej osoby. Nie należy traktować tych dwóch liczników jako liczby odrębnych pacjentów. Obie metody odnosiły się do tej samej grupy, a samo podsumowanie liczb nie wskazuje par wyników poszczególnych osób.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| PN1 | 30 dodatnich wyników i 29 innych dodano jako 59 pacjentów. | Zachowaj wspólną grupę i odrębne statusy metod. |
+| PN2 | Brak publikacji raportu z laboratorium nazwano wynikiem ujemnym. | Zapisz brak informacji. |
+| PN3 | Dwa opisy dotyczą różnych palców. | Nie utożsamiaj zmian. |
+| PN4 | Wartość z dobranej próby uogólniono na wszystkie osoby. | Wskaż ograniczenia doboru. |
+| PN5 | Opis wyglądu nazwano potwierdzoną etiologią. | Oddziel obserwację od rozpoznania. |
+| PN6 | Realne gwałtowne pogorszenie ma czekać na uzupełnienie karty. | Nie opóźniaj właściwej pomocy; w faktycznym zagrożeniu 112/999. |
+
+**Rachunek:** 30/34 ≈ 88,2%, 29/34 ≈ 85,3%, różnica około 2,9 punktu procentowego. Nie oznacza to różnicy trafności w każdej populacji. Do wyliczenia liczby par zgodnych potrzeba informacji indywidualnych, których te dwie sumy nie dostarczają. Nie pobieraj ani nie przetwarzaj rzeczywistego materiału.
+
+## 3. Stacja B — porównanie chronologii
+
+Na pierwszej syntetycznej karcie opisano zmienioną płytkę prawego palca wskazującego, na drugiej zapisano zmianę po lewej stronie. Oba dokumenty mają tę samą datę, lecz brak wspólnego identyfikatora. Zadanie nie polega na ustalaniu, który pacjent miał określoną chorobę, lecz na wykryciu różnicy lokalizacji. Uczestnik zachowuje oba zapisy, oznacza niewiadomą i proponuje wyjaśnienie rozbieżności przez odpowiedzialną osobę. Jeśli daty się różnią, należy zachować okres obserwacji, a nie automatycznie utożsamiać kolejność wpisów z przebiegiem choroby.
+
+~~~mermaid
+flowchart TD
+ A[Źródło i data] --> B[Lokalizacja]
+ B --> C[Metoda i status]
+ C --> D{Czy zapisy są porównywalne?}
+ D -->|Tak| E[Opis porównania bez diagnozy]
+ D -->|Nie| F[Zachowanie rozbieżności]
+~~~
+
+Opis alternatywny: sprawdzenie źródła, lokalizacji, metody i statusu poprzedza porównanie. Niewyjaśniona rozbieżność pozostaje widoczna.
+
+## 4. Samoocena
+
+[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN6. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
+
+Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie granic wnioskowania. Nie ocenia się wyglądu ani zdrowia uczestników. Docelowo 2500–3500 słów, co najmniej połowa praktyki; niezależna recenzja dermatologiczna pozostaje wymagana.
+
+## Bibliografia
+
+1. Barzilai A, Greenbaum H, Huszar M i wsp. The Role of Histological Examination of Nail Clipping in the Diagnosis of Onychomycosis. Isr Med Assoc J. 2023;25(2):117–121. [PMID 36841980](https://pubmed.ncbi.nlm.nih.gov/36841980/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz i grafika autorskie.
