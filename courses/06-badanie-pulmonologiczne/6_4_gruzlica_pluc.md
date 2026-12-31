@@ -92,6 +92,25 @@ Objawy takie jak żółtaczka, ciemny mocz z towarzyszącymi objawami ogólnymi,
 
 Dla każdej karty zapisz kategorię informacji, stopień pilności, brakujące dane i odbiorcę przekazu. W sprawach nadzoru epidemiologicznego i obowiązkowych zgłoszeń postępuje się zgodnie z aktualnymi polskimi przepisami i rolą zawodową; nie organizuj samodzielnego śledzenia osób ani publicznego ujawniania danych [3,5].
 
+## 5.1. Pracownia D — definicje nadzoru i zmiana statusu dokumentacji
+
+W skonsolidowanych wytycznych dotyczących danych nadzoru WHO [6] rozróżnia przypadki potwierdzone bakteriologicznie i przypadki rozpoznane klinicznie przez właściwego pracownika medycznego. Zmiana kategorii może być potrzebna, jeżeli później dostępny jest wynik spełniający właściwe kryteria. Definicje służą między innymi uporządkowaniu raportowania i nie mogą zastępować indywidualnej oceny ani polskich wymogów zgłaszania. Rejestr przypadków nie jest odpowiednikiem liczby próbek, wyników laboratoryjnych czy wizyt. Przy każdym zapisie zachowujemy źródło, czas, status i ograniczenia, bez samodzielnej kwalifikacji rzeczywistych osób.
+
+![Cztery pola dokumentacji](media/06_04_cztery_pola_opisu_gruzlicy.svg)
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TB1 | Późniejsze potwierdzenie dodano jako drugi niezależny przypadek. | Ustal powiązanie rekordów i wersji. |
+| TB2 | Liczbę wyników laboratoryjnych uznano za liczbę osób. | Rozdziel jednostki. |
+| TB3 | Raport bez ostatecznego statusu nazwano ujemnym. | Zapisz brak potwierdzenia. |
+| TB4 | Definicję nadzoru uznano za indywidualne rozpoznanie uczestnika. | Zachowaj granice zastosowania. |
+| TB5 | Zmianę statusu raportu nazwano nowym zdarzeniem chorobowym. | Rozróżnij zmianę zapisu i przebieg choroby. |
+| TB6 | W rzeczywistym zagrożeniu odkłada się wezwanie pomocy. | Nie opóźniaj właściwego działania. |
+
+**Warsztat:** przygotuj cztery fikcyjne identyfikatory dokumentów, w tym dwa dotyczące tej samej sprawy z różnymi datami. W zbiorze 12 rekordów osiem ma pełną metrykę wersji, a cztery nie. Kompletność wynosi 66,7%; to nie odsetek zachorowań ani wskaźnik wykrywalności. Nie zbieraj próbek, nie kontaktuj się z rzeczywistymi pacjentami, nie wysyłaj zgłoszeń i nie ustalaj leczenia.
+
+[Interaktywna pracownia H5P](h5p/06_04_cztery_pola_opisu_gruzlicy.h5p) — trzy pytania decyzyjne z objaśnieniami i animacja czterech etapów. Odpowiednik tekstowy: karty TB1–TB6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+
 ## 6. Kontrola wiedzy i kryteria oceny
 
 1. Czy dodatni IGRA potwierdza czynną gruźlicę? **Nie.**
@@ -110,5 +129,7 @@ Rubryka: wywiad i bezpieczeństwo 4 pkt, interpretacja badań 4 pkt, chronologia
 3. Główny Inspektorat Sanitarny. Gruźlica. [Informacje publiczne](https://www.gov.pl/web/gis/gruzlica).
 4. World Health Organization. WHO guidelines on tuberculosis infection prevention and control. Geneva: WHO; 2019. [Wytyczne](https://iris.who.int/bitstream/handle/10665/311259/9789241550512-eng.pdf).
 5. Wojewódzka Stacja Sanitarno-Epidemiologiczna w Szczecinie. Gruźlica. [Informacje o nadzorze w Polsce](https://www.gov.pl/web/wsse-szczecin/gruzlica).
+
+6. WHO. [Consolidated guidance on tuberculosis data generation and use](https://iris.who.int/bitstream/handle/10665/376612/9789240075290-eng.pdf#page=22), tabela 3.4, EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Sprawdzić aktualną wersję definicji i przepisy krajowe przed zastosowaniem.
 
 Źródła sprawdzono 24.12.2026. Niezależna recenzja kliniczna, aktualizacja lokalnych procedur i próba importu Moodle pozostają wymagane. Następny punkt programu: 6.5. Rak płuca.
