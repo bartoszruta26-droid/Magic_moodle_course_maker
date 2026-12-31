@@ -116,11 +116,26 @@ Wasserlauf i wsp. [6] badali 30 osób z wcześniej rozpoznanym migotaniem przeds
 
 **Warsztat:** 35/70 = 50% epizodów w przytoczonym zestawieniu wystąpiło podczas noszenia urządzenia, 21/35 = 60% tych epizodów zostało wykrytych alertem. Są to oddzielne pytania badawcze. Nie wykonuj pomiarów, nie interpretuj rzeczywistych zapisów i nie dobieraj leczenia.
 
+## Stanowisko H. Estymacja wyników a obserwacja rzeczywista
+
+W kolejnej analizie Fitbit Heart Study [7] uwzględniono 1057 uczestników z powiadomieniem, którzy nosili i zwrócili monitor EKG. Autorzy ocenili nawroty powiadomień oraz oszacowali potencjalną wykrywalność migotania przedsionków przy różnych konfiguracjach obserwacji. Odsetek ponownych powiadomień nie jest odsetkiem nowych, potwierdzonych rozpoznań. Oszacowanie potencjalnych wyników określonej strategii różni się od bezpośrednio zebranego wyniku niezależnej randomizowanej próby tej strategii. Warto zachować informację o doborze podgrupy, założeniach analizy, horyzoncie czasowym oraz niepewności. Nie wykorzystujemy tej publikacji do wyboru czasu monitorowania dla konkretnej osoby.
+
+| Karta | Materiał do oceny | Odpowiedź |
+|---|---|---|
+| DS37 | Ponowne powiadomienia nazwano nowymi rozpoznaniami. | Rozdziel status potwierdzenia. |
+| DS38 | Oszacowany wynik nazwano bezpośrednią obserwacją. | Sprawdź rodzaj danych. |
+| DS39 | Analizowaną podgrupę utożsamiono z całą rekrutacją. | Zachowaj mianownik. |
+| DS40 | Wartość dla określonego horyzontu przypisano dowolnemu okresowi. | Wskaż ograniczenie czasowe. |
+| DS41 | Przedział ufności zastąpiono pewnością. | Zachowaj niepewność oszacowania. |
+| DS42 | Wynik publikacji wykorzystano do ustalenia monitorowania u kursanta. | Nie dokonuj decyzji klinicznych. |
+
+**Warsztat:** przygotuj dwie fikcyjne metryki dotyczące abstrakcyjnego zdarzenia X: w zbiorze A odnotowano 12 spośród 40 zdarzeń oczekiwanych w modelowym rejestrze, w zbiorze B model przewiduje 45%. Wynik 30% z A i estymacja 45% z B nie są automatycznie porównaniem skuteczności. Zapisz rodzaj danych, mianownik, cel i ograniczenie. Nie wykorzystuj realnych zapisów EKG ani nie ustalaj czasu monitorowania. W przypadku rzeczywistego zagrożenia nie opóźniaj właściwej pomocy.
+
 ## Warsztat podsumowujący
 
 W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz kompletność obu pól (37,5%) i liczbę kart z przynajmniej jednym polem (12). Nie jest to miara trafności klinicznej ani wynik badania pacjentów. Przygotuj notę dla fikcyjnego zespołu zawierającą pytanie, źródło, wynik i ograniczenie. Nie wykorzystuj prawdziwych danych medycznych, genetycznych ani rodzinnych.
 
-[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS36. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
+[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS42. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
@@ -135,3 +150,5 @@ W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz komplet
 5. Lubitz SA i wsp. Detection of Atrial Fibrillation in a Large Population Using Wearable Devices: The Fitbit Heart Study. Circulation. 2022;146:1415–1424. [PMID 36148649](https://pubmed.ncbi.nlm.nih.gov/36148649/). EN, odczyt 31.12.2026. Parafraza autorska; ćwiczenia dokumentacyjne, nie instrukcja kliniczna.
 
 6. Wasserlauf J i wsp. Accuracy of the Apple watch for detection of AF: A multicenter experience. J Cardiovasc Electrophysiol. 2023;34:1103–1107. [PMID 36942773](https://pubmed.ncbi.nlm.nih.gov/36942773/), DOI 10.1111/jce.15892. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
+
+7. Lubitz SA, McConnell MV, Selvaggi C i wsp. Wearable Irregular Heart Rhythm Detection Recurrences and Electrocardiographic Atrial Fibrillation Confirmation: The Fitbit Heart Study. Circ Arrhythm Electrophysiol. 2025;18(7):e013565. [PMID 40557492](https://pubmed.ncbi.nlm.nih.gov/40557492/), DOI 10.1161/CIRCEP.124.013565. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez rekomendacji czasu monitorowania.
