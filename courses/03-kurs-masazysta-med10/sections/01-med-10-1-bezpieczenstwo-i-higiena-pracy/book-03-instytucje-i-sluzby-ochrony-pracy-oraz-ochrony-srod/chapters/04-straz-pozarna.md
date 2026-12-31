@@ -179,11 +179,26 @@ Artykuł 23 ustawy o Państwowej Straży Pożarnej [11] określa ramy działań 
 
 **Warsztat:** przygotuj neutralne zestawienie fikcyjnych ustaleń z datą, źródłem, zakresem i statusem dalszego wyjaśnienia. Przedstaw różnicę między zgłoszoną nieprawidłowością a zweryfikowanym rezultatem. Nie uruchamiaj wyposażenia, nie kontaktuj się ze służbami w celach testowych i nie wydawaj opinii prawnej. H5P pozostaje powiązany.
 
+## 4.9. Pracownia K — protokół, decyzja i potwierdzenie wykonania
+
+Artykuł 26 ustawy o PSP [12] przewiduje kompetencję komendanta powiatowego lub miejskiego do wydania decyzji administracyjnej w razie stwierdzenia naruszeń przeciwpożarowych. Wyróżnia obowiązek usunięcia uchybień w wyznaczonym czasie oraz, w określonych sytuacjach zagrożenia, ograniczenia dotyczące prac lub użytkowania, które podlegają natychmiastowemu wykonaniu. Protokół opisujący ustalenia nie jest tym samym co decyzja, a potwierdzenie odbioru dokumentu nie dowodzi usunięcia uchybień. Uczymy się rozpoznawać rodzaj dokumentu, jego zakres oraz odpowiedzialnego odbiorcę, nie sporządzać aktów urzędowych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SP61 | Notatka wewnętrzna otrzymała nazwę decyzji PSP. | Zachowaj rzeczywiste źródło dokumentu. |
+| SP62 | Protokół ustaleń uznano za potwierdzenie zakończenia prac. | Odróżnij stan stwierdzony i wynik dalszych działań. |
+| SP63 | Każdy dokument ma rzekomo identyczny termin wykonania. | Sprawdź treść, zakres i właściwy przepis. |
+| SP64 | Ograniczenie dotyczące części obiektu rozszerzono bez podstawy. | Zachowaj dokładny zakres; skieruj pytanie do właściwej osoby. |
+| SP65 | Plan usunięcia uchybień oznaczono jako wykonany. | Wymagaj odrębnego potwierdzenia wyniku. |
+| SP66 | W rzeczywistym zagrożeniu oczekuje się na interpretację protokołu. | Bezpieczeństwo i niezwłoczne wezwanie pomocy mają pierwszeństwo. |
+
+**Warsztat:** przygotuj neutralną tabelę modelowych statusów: ustalenie, decyzja, plan realizacji, udokumentowany rezultat. Uczestnik rozpoznaje różnicę między nimi, nie rozstrzyga legalności lub sposobu zaskarżenia prawdziwej decyzji. Nie wykorzystujemy oznaczeń urzędowych, nie wykonujemy kontroli budynków ani prób alarmowych, nie kontaktujemy się ze służbami podczas ćwiczenia. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP60. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP66. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
-Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeństwa i dostępności. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę przeznaczyć na praktykę. Zaliczenie ćwiczeń nie nadaje kwalifikacji państwowej ani nie zastępuje szkolenia przeciwpożarowego.
+Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeństwa i dostępności. Cel objętości 2500–3500 słów osiągnięty, minimum połowę przeznaczyć na praktykę. Zaliczenie ćwiczeń nie nadaje kwalifikacji państwowej ani nie zastępuje szkolenia przeciwpożarowego.
 
 ## Źródła
 
@@ -206,6 +221,8 @@ Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeńst
 10. MSWiA. Rozporządzenie w sprawie ochrony przeciwpożarowej budynków, innych obiektów budowlanych i terenów, §17, [tekst jednolity Dz.U. 2023 poz. 822](https://eli.gov.pl/api/acts/DU/2023/822/text.html). Odczyt 31.12.2026; sprawdzić późniejsze zmiany przed zastosowaniem.
 
 11. Ustawa o Państwowej Straży Pożarnej, art. 23, [tekst jednolity Dz.U. 2026 poz. 1473](https://eli.gov.pl/eli/DU/2026/1473), [fragment oficjalnego PDF](https://eli.gov.pl/api/acts/DU/2026/1473/text/O/D20261473.pdf#page=17). Odczyt 31.12.2026; sprawdzić późniejsze zmiany przed zastosowaniem.
+
+12. Ustawa o Państwowej Straży Pożarnej, art. 26, [tekst jednolity Dz.U. 2026 poz. 1473](https://eli.gov.pl/api/acts/DU/2026/1473/text.pdf#page=18). Odczyt 31.12.2026; sprawdzić późniejsze zmiany przed zastosowaniem.
 
 PL, odczyt 31.12.2026. Parafrazy, karty, diagram i scenariusze autorskie; przed rzeczywistym zastosowaniem sprawdzić aktualne przepisy i instrukcje. Usunięto nieadekwatny ogólny szablon technik masażu. Recenzja BHP i prawna otwarte.
 
