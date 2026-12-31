@@ -152,6 +152,21 @@ W badaniu pomiarowym Dueck i wsp. [11] oceniano właściwości wersji PRO-CTCAE 
 
 **Warsztat:** 940/975 ≈ 96,4%, 852/940 ≈ 90,6%. Nazwij mianowniki zgodnie z raportem; nie odejmuj tych odsetków jako zmiany skuteczności. Przygotuj opis metryki uwzględniający etap badania, źródło i niewiadomą. Nie odtwarzaj pozycji narzędzia, nie zbieraj danych pacjentów i nie zmieniaj leczenia.
 
+## 11. Pracownia G — zakres treści narzędzia pomiarowego
+
+Badanie dotyczące trafności treści zestawów pozycji PRO-CTCAE w radioterapii [12] wykorzystało wywiady z 389 osobami leczonymi w związku z różnymi obszarami anatomicznymi. Autorzy ocenili, czy biblioteka narzędzia odzwierciedlała zgłaszane przez uczestników objawy. Zidentyfikowali również pojęcia wymagające uzupełnienia lub większej szczegółowości. Trafność treści oznacza tu pytanie o adekwatność pokrycia badanego obszaru, nie o pewność rozpoznania ani przewidywanie wyniku terapii. Zestawu dostosowanego do jednej populacji nie należy traktować jako kompletnego wykazu doświadczeń wszystkich osób.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| G1 | Opis nie mieści się w dostępnych kategoriach. | Zachowaj tekst źródłowy, nie wymuszaj niedopasowanej etykiety. |
+| G2 | Narzędzie opracowano dla określonej grupy, a użyto w innej. | Wskaż granicę przenoszenia wniosków. |
+| G3 | Brak odpowiedniej kategorii nazwano brakiem objawu. | Rozróżnij ograniczenie formularza i sytuację osoby. |
+| G4 | Trafność treści uznano za pomiar skuteczności leczenia. | Oddziel cele badań. |
+| G5 | Dwa zestawy zawierają różne zakresy informacji. | Porównaj definicje i dokumentację wersji. |
+| G6 | Uczestnika proszono o wybór kategorii wbrew jego opisowi. | Zachowaj sens relacji i uwzględnij możliwość odpowiedzi otwartej. |
+
+**Warsztat:** w modelowych osiemnastu rekordach czternaście zawiera zgodne z opisem przyporządkowanie, dwa wyłącznie swobodny opis, dwa są puste. Kompletność przyporządkowania wynosi 14/18 = 77,8%; obecność informacji opisowej lub kategorialnej 16/18 = 88,9%. Nie jest to trafność kliniczna ani częstość objawów. Zapisz źródło, zakres, wersję i luki. Nie odtwarzaj pozycji narzędzia, nie monitoruj realnych pacjentów; H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. NCI. [Anemia and Cancer Treatment](https://www.cancer.gov/about-cancer/treatment/side-effects/anemia).
@@ -169,5 +184,7 @@ W badaniu pomiarowym Dueck i wsp. [11] oceniano właściwości wersji PRO-CTCAE 
 10. Basch E, Jia X, Heller G i wsp. Adverse symptom event reporting by patients vs clinicians: relationships with clinical outcomes. J Natl Cancer Inst. 2009;101(23):1624–1632. [PMID 19920223](https://pubmed.ncbi.nlm.nih.gov/19920223/), doi:10.1093/jnci/djp386. Dostęp 31.12.2026.
 
 11. Dueck AC i wsp. Validity and Reliability of the US National Cancer Institute's Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE). [PMID 26270597](https://pubmed.ncbi.nlm.nih.gov/26270597/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC4857599/). Odczyt 31.12.2026. Badanie właściwości pomiarowych; bez reprodukcji pozycji.
+
+12. Content Validity of Anatomic Site-Specific Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE) Item Sets for Assessment of Acute Symptomatic Toxicities in Radiation Oncology. [PMID 30102201](https://pubmed.ncbi.nlm.nih.gov/30102201/), 2018. Odczyt 31.12.2026; parafraza bez reprodukcji pozycji.
 
 Źródła odszukano 24.12.2026. Diagram, scenariusze i karty autorskie. Niezależna recenzja, dalsze rozwinięcie modułu i import Moodle pozostają otwarte.
