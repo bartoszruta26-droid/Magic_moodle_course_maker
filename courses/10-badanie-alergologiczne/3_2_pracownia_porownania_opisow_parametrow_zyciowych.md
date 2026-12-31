@@ -122,6 +122,21 @@ Badanie porównawcze 34 pulsoksymetrów [6] analizowało, jak ta sama grupa urz�
 
 **Warsztat:** 28/34 ≈ 82,4%, 22/34 ≈ 64,7%. Są to proporcje modeli według dwóch określonych kryteriów w badaniu, nie odsetki prawidłowych wskazań pojedynczego urządzenia. Przygotuj tabelę wersji wymagań, jednostek i ograniczeń wniosku. Nie oceniaj zdrowia uczestników ani ich pigmentacji.
 
+## Stanowisko H. Powtarzane odczyty i jednostka analizy
+
+W retrospektywnym badaniu Khanna i wsp. [7] analizowano 10 800 punktów danych pochodzących od 131 uczestników dziewięciu badań. Znacznie większa liczba punktów niż osób oznacza, że nie wolno utożsamiać obserwacji z niezależnymi uczestnikami. Odsetek punktów przypisanych do danej grupy nie jest automatycznie odsetkiem osób w tej grupie. Wnioski badania dotyczą konkretnych sensorów, populacji i warunków pomiaru; nie pozwalają wyliczyć indywidualnej korekty ani przenieść wyników na inne urządzenia. Nie odtwarzamy procedury.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ37 | 10 800 punktów nazwano 10 800 osobami. | Rozdziel jednostki. |
+| PZ38 | Jedną osobę z wieloma odczytami policzono wielokrotnie. | Ustal identyfikator i powiązania obserwacji. |
+| PZ39 | Odsetek punktów nazwano odsetkiem uczestników. | Wskaż właściwy mianownik. |
+| PZ40 | Wynik jednego sensora uogólniono na wszystkie urządzenia. | Zachowaj zakres badania. |
+| PZ41 | Znak średniej różnicy uznano za znak każdego błędu. | Rozróżnij średnią i poszczególne wartości. |
+| PZ42 | Porównanie literatury wykorzystano do zmiany odczytu konkretnej osoby. | Nie dokonuj korekty ani oceny klinicznej w ćwiczeniu. |
+
+**Warsztat:** anonimowe, niekliniczne zestawy A i B: A obejmuje trzy fikcyjne obiekty i po cztery zapisy, B dwa obiekty i po trzy zapisy. Łącznie 18 zapisów pochodzi z pięciu obiektów. Udział A wynosi 12/18 = 66,7% zapisów, lecz 3/5 = 60% obiektów. Zapisz oba wyniki wraz z jednostką i ograniczeniem; nie są to pomiary saturacji ani dane pacjentów. Nie wykonuj pomiarów, nie oceniaj pigmentacji i nie testuj sprzętu.
+
 ## Interaktywna powtórka
 
 [Pobierz pakiet H5P](h5p/03_02_cztery_pola_opisu_parametrow_zyciowych.h5p): trzy pytania decyzyjne z informacją zwrotną oraz animacja porządku czterech pól. Alternatywą tekstową są tabele i karty powyżej. Weryfikacja importu w Moodle pozostaje do wykonania.
@@ -139,3 +154,5 @@ Badanie porównawcze 34 pulsoksymetrów [6] analizowało, jak ta sama grupa urz�
 5. Leeb G, Auchus I, Law T i wsp. The performance of 11 fingertip pulse oximeters during hypoxemia in healthy human participants with varied, quantified skin pigment. EBioMedicine. 2024;102:105051. [PMID 38458110](https://pubmed.ncbi.nlm.nih.gov/38458110/), DOI 10.1016/j.ebiom.2024.105051. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
 
 6. **Pulse Oximeter Performance and Skin Pigment: Comparison of 34 Oximeters Using Current and Emerging Regulatory Frameworks.** [PMID 42012940](https://pubmed.ncbi.nlm.nih.gov/42012940/), odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Kryteria przedstawiono w kontekście publikacji, nie jako aktualną wykładnię prawną. Niezależna recenzja otwarta.
+
+7. Khanna AK, Beard J, Lamminmäki S i wsp. Assessment of skin pigmentation-related bias in pulse oximetry readings among adults. J Clin Monit Comput. 2024;38:113–120. [PMID 37882880](https://pubmed.ncbi.nlm.nih.gov/37882880/), DOI 10.1007/s10877-023-01095-1. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Niezależna recenzja otwarta.
