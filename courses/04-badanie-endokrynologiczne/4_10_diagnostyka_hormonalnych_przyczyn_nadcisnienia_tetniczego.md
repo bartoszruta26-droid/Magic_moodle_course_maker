@@ -1073,6 +1073,21 @@ Weryfikacja dokumentu: cztery pola i sześć kart, bez wykonywania prób, podawa
 
 Odczyt 28.12.2026, EN, odsyłacze bez reprodukcji ryciny.
 
+## 23. Pracownia porównawcza — zgodność raportów zależy od kryteriów interpretacyjnych
+
+Sam i wsp. [14] ocenili dokumentację 342 osób z pierwotnym aldosteronizmem, u których wykonano AVS w wyspecjalizowanym ośrodku. Wykazali, że odsetek rozbieżności między obrazowaniem i oceną lateralizacji w AVS zmieniał się w zależności od przyjętych kryteriów interpretacji (22–28%). Wartości te opisują wybraną grupę i definicje zastosowane w badaniu retrospektywnym. Nie stanowią indywidualnego prawdopodobieństwa błędu ani podstawy kwalifikacji do zabiegu. Opis struktury, wynik pomiarowy i specjalistyczny wniosek czynnościowy powinny pozostać rozróżnione nawet wtedy, gdy dokumenty mają tę samą datę.
+
+| Karta | Modelowa rozbieżność | Kierunek rozwiązania |
+|---|---|---|
+| PA7 | Dwa raporty używają różnych kryteriów zgodności. | Zachowaj ich definicje, nie łącz odsetków. |
+| PA8 | Opis anatomiczny oznaczono jako bezpośredni dowód wydzielania. | Popraw rodzaj informacji. |
+| PA9 | Brak oceny czynnościowej oznaczono jako wynik ujemny. | Zapisz niewiadomą. |
+| PA10 | Wartość 22–28% przedstawiono jako ryzyko u każdej osoby. | Ogranicz wniosek do badanego zbioru. |
+| PA11 | Rozbieżność uznano za błąd jednej osoby bez sprawdzenia warunków. | Rozdziel źródło, kryteria i kontekst. |
+| PA12 | W rzeczywistym nagłym zagrożeniu oczekuje się na ponowny raport. | Nie opóźniaj wezwania 112/999. |
+
+**Warsztat:** w 30 syntetycznych parach raportów 24 zawierają datę, 20 nazwę metody, 18 oba pola. Oba pola: 60%; tylko data: sześć; tylko metoda: dwa; żadne: cztery. To audyt dokumentacji, nie pomiar zgodności klinicznej ani dane badania [14]. Nie wykonuj procedur, nie interpretuj wyników konkretnych pacjentów i nie zmieniaj leczenia. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. Adler GK, Stowasser M, Correa RR, Khan N, Kline G, McGowan MJ, Mulatero P, Murad MH, Touyz RM, Vaidya A, Williams TA, Yang J, Young WF, Zennaro MC, Brito JP. Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline. *Journal of Clinical Endocrinology & Metabolism*. 2025;110(9):2453–2495. doi: [10.1210/clinem/dgaf284](https://doi.org/10.1210/clinem/dgaf284). Opublikowano 14 lipca 2025 r.; korekta: *JCEM*. 2025;110(11):e3933–e3934. doi: [10.1210/clinem/dgaf472](https://doi.org/10.1210/clinem/dgaf472). [Pełny tekst wytycznych](https://academic.oup.com/jcem/article/110/9/2453/8196671).
@@ -1089,5 +1104,7 @@ Odczyt 28.12.2026, EN, odsyłacze bez reprodukcji ryciny.
 
 12. Endocrine Society. [Primary Aldosteronism, zalecenie 4][12], 2025, EN.
 13. Endocrine Society. [Figure 2, algorithm for management][13], EN.
+
+14. Sam D, Kline GA, So B, Leung AA. Discordance Between Imaging and Adrenal Vein Sampling in Primary Aldosteronism Irrespective of Interpretation Criteria. J Clin Endocrinol Metab. 2019;104(6):1900–1906. [PMID 30590677](https://pubmed.ncbi.nlm.nih.gov/30590677/), DOI 10.1210/jc.2018-02089. Kanada, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 **Uwaga dotycząca piśmiennictwa:** wytyczne mogą być aktualizowane, a część progów diagnostycznych zależy od metody analitycznej i populacji. Przed zastosowaniem klinicznym należy sprawdzić pełny tekst rekomendacji, erraty, jednostki, instrukcję laboratorium i lokalny algorytm. W razie rozbieżności decyzję podejmuje lekarz odpowiedniej specjalności, uwzględniając bezpieczeństwo pacjenta.
