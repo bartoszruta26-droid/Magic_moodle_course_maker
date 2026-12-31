@@ -1258,3 +1258,20 @@ W 20 umownych kartach 15 określa cel pomiaru, 13 populację lub warunki odniesi
 22. [Clinimetric properties of the Timed Up and Go Test for patients with stroke: a systematic review](https://pubmed.ncbi.nlm.nih.gov/24985387/), 2014, EN. Odczyt obu 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
 > Projekt rozdziału wymaga niezależnego przeglądu klinicznego i fizjoterapeutycznego oraz testów Moodle.
+
+## 27. Pracownia: rzetelność względna i bezwzględna nie są zamienne
+
+W przeglądzie systematycznym dotyczącym BBS [23] uwzględniono jedenaście badań z 668 uczestnikami. Autorzy opisali wysoką zgodność względną w ocenach, ale zróżnicowaną rzetelność bezwzględną zależnie od zakresu wyników. Dla grup o średnim wyniku poniżej określonej części skali nie znaleziono danych pozwalających oszacować rzetelność bezwzględną. Wysoka wartość ICC sama w sobie nie oznacza niewielkiej różnicy pomiędzy każdym powtórzonym wynikiem. Minimalna wykrywalna zmiana i minimalna zmiana istotna dla osoby również nie są pojęciami równoważnymi. Nie wolno zatem przenosić wartości pomiarowych na każdą populację neurologiczną ani wyciągać z nich indywidualnych wniosków o bezpieczeństwie chodu.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SF7 | Wysoki ICC nazwano brakiem błędu bezwzględnego. | Rozdziel właściwości pomiarowe. |
+| SF8 | Wynik średni grupy utożsamiono z wynikiem każdego uczestnika. | Zachowaj poziom agregacji. |
+| SF9 | Brak danych z jednej części skali nazwano potwierdzeniem rzetelności. | Oznacz lukę dowodową. |
+| SF10 | MDC nazwano automatycznym dowodem istotności dla pacjenta. | Rozróżnij wykrywalność i znaczenie zmiany. |
+| SF11 | Wartość z odmiennej populacji uznano za wiążącą dla każdej osoby. | Wskaż ograniczenie przenoszenia. |
+| SF12 | Planowa próba ma zostać wykonana pomimo nagłego pogorszenia. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** zestaw fikcyjne wartości z dwóch hipotetycznych narzędzi mierzących abstrakcyjną cechę X. W A różnica pomiędzy powtórzeniami wynosi 1 jednostkę, w B 3 jednostki; bez informacji o rozrzucie, konstrukcie i warunkach nie porównuj rzetelności na podstawie tych dwóch danych. Przygotuj metrykę przedmiotu, populacji, miary i ograniczenia. Nie przeprowadzaj prób ruchowych ani testów równowagi, nie interpretuj rzeczywistych wyników i nie dobieraj leczenia.
+
+23. The Berg Balance Scale has high intra- and inter-rater reliability but absolute reliability varies across the scale: a systematic review. [PMID 23663794](https://pubmed.ncbi.nlm.nih.gov/23663794/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania skali. Niezależna recenzja kliniczna otwarta.
