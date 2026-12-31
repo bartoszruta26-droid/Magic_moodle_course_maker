@@ -1245,6 +1245,21 @@ Brown i wsp. [12] porównali aldosteron uzyskiwany metodą immunologiczną i LC-
 
 Druga stacja: uczestnik opisuje dwa fikcyjne raporty, zachowując metrykę, datę, wersję i nieustalone pola. Nie wykonuje pobrań, testów dynamicznych, korekty leków ani kwalifikacji do leczenia. Oceniana jest zgodność rachunku i rozumienie granic. [H5P: cztery pola metryki reniny](h5p/06_04_cztery_pola_metryki_reniny.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, autorski GIF 3,2 s i trzy zadania z wyjaśnieniami. Wspólny abstrakcyjny schemat graficzny, opisy dla tematu; alternatywa tabela MN1–MN6, pakiet content-only, renderowanie i import otwarte. Uzupełnienie do niezależnego przeglądu klinicznego.
 
+### 24.2. Pracownia porównawcza: kohorta walidacyjna i przedmiot testu
+
+W prospektywnym badaniu EURINE-ACT [13] spośród 2169 zrekrutowanych osób w analizie końcowej uwzględniono 2017 dorosłych z 14 specjalistycznych ośrodków. U 98 spośród analizowanych uczestników potwierdzono raka kory nadnercza zgodnie z przyjętym standardem odniesienia. Badanie oceniało właściwości metod obrazowych i metabolomiki steroidowej osobno oraz łącznie. Punkt końcowy dotyczył określonej choroby, nie wszystkich możliwych nieprawidłowości hormonalnych. Wynik jednej strategii nie ustanawia pewnej diagnozy u osoby ani nie zastępuje odrębnej oceny czynności hormonalnej. Nie odtwarzamy progów i nie kwalifikujemy do żadnej procedury.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| MN7 | Liczbę zrekrutowanych uznano za liczebność analizy końcowej. | Rozróżnij etapy. |
+| MN8 | Wynik dla rozpoznania raka kory nadnercza przeniesiono na każdy rodzaj zaburzenia hormonalnego. | Zachowaj przedmiot badania. |
+| MN9 | Metodę łączoną opisano jako pojedynczy test. | Zachowaj zakres strategii badawczej. |
+| MN10 | Udział potwierdzonych przypadków uznano za czułość. | Rozdziel miary i mianowniki. |
+| MN11 | Modelowy wynik zastosowano do oceny realnego pacjenta. | Nie podejmuj takiej interpretacji. |
+| MN12 | Nagłe rzeczywiste pogorszenie ma czekać na uzupełnienie danych badawczych. | Natychmiast uzyskaj właściwą pomoc. |
+
+**Warsztat:** 2017/2169 ≈ 93,0% zrekrutowanych uwzględniono w analizie, zaś 98/2017 ≈ 4,9% analizowanych spełniało przyjęty standard odniesienia dla wskazanej choroby. Są to proporcje w tej kohorcie, nie miary trafności testu ani szacunek ryzyka u konkretnej osoby. Przygotuj metrykę etapu, populacji, punktu końcowego i granicy uogólnienia. Nie wykonuj badań, nie pobieraj próbek i nie modyfikuj leczenia.
+
 ## 25. Bibliografia i wiarygodne źródła
 
 Poniższe źródła stanowią podstawę dydaktyczną. Przed zastosowaniem zaleceń w praktyce należy sprawdzić aktualizacje, lokalne procedury, zakres rejestracji testów i metody laboratorium.
@@ -1262,6 +1277,8 @@ Poniższe źródła stanowią podstawę dydaktyczną. Przed zastosowaniem zalece
 
 11. Correction to: Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline. JCEM. 2025;110(11):e3933–e3934. [doi:10.1210/clinem/dgaf472](https://doi.org/10.1210/clinem/dgaf472), EN, publikacja 29.08.2025. Odsyłacz bez reprodukcji ryciny.
 12. Brown JM, Auchus RJ, Honzel B, Luther JM, Yozamp N, Vaidya A. Recalibrating Interpretations of Aldosterone Assays Across the Physiologic Range. J Endocr Soc. 2022;6(6):bvac049. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35475027/), EN, abstrakt. Odczyt 28.12.2026.
+
+13. Bancos I i wsp. Urine steroid metabolomics for the differential diagnosis of adrenal incidentalomas in the EURINE-ACT study: a prospective test validation study. Lancet Diabetes Endocrinol. 2020. [PMID 32711725](https://pubmed.ncbi.nlm.nih.gov/32711725/), DOI 10.1016/S2213-8587(20)30218-7. EN, odczyt 31.12.2026. Artykuł dostępny na CC BY 4.0 według rekordu PubMed; odsyłacz i parafraza bez reprodukcji grafik.
 
 ### Materiały źródłowe online
 
