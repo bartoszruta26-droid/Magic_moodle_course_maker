@@ -74,6 +74,7 @@
    - 2.5.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.5.3. Przypadek kliniczny, dokumentacja i samoocena
 2.6. Wywiad rodzinny i genetyczny
+   - [Materiał praktyczny](2_6_wywiad_rodzinny_i_genetyczny.md) · [H5P](h5p/02_06_cztery_pola_opisu_wywiadu_rodzinnego.h5p) — do recenzji
    - 2.6.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 2.6.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.6.3. Przypadek kliniczny, dokumentacja i samoocena
