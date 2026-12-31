@@ -190,9 +190,33 @@ W języku angielskim strona bierna pozwala wysunąć przedmiot czynności na pie
 
 **Dialog:** „Has the wedge been identified?” — „The label is being checked, but the model has not been confirmed.” — „Who recorded the original entry?” Przetłumacz i przekształć ostatnie pytanie na stronę bierną: „By whom was the original entry recorded?”. Następnie uzasadnij, dlaczego w zwykłej rozmowie naturalniejsze jest pytanie w stronie czynnej. Ćwiczenie dotyczy wyłącznie fikcyjnej dokumentacji, nie rzeczywistej kontroli wyposażenia.
 
+## 4.6. Pracownia H — mowa zależna i pochodzenie wiadomości
+
+W angielskiej mowie zależnej przekazujemy treść wypowiedzi, często dostosowując zaimki, czas i określenia miejsca do nowej sytuacji [14,15]. Czasownik *say* nie przyjmuje bezpośrednio osoby jako dopełnienia, natomiast *tell* w typowej relacji o wypowiedzi wymaga wskazania adresata. W pytaniach zależnych stosuje się szyk oznajmujący. Dla dokumentacji zawodowej najistotniejsze jest zachowanie źródła i czasu informacji: relacja pracownika nie stanowi samodzielnego potwierdzenia stanu sprzętu. Nie wolno zamieniać pytania o przydatność w deklarację, że przydatność sprawdzono.
+
+| Autorski przykład EN | PL |
+|---|---|
+| The supplier said that the label had changed. | Dostawca powiedział, że etykieta się zmieniła. |
+| The assistant told us that the cover was missing. | Asystent poinformował nas o braku pokrowca. |
+| She asked whether the bolster was listed. | Zapytała, czy wałek figuruje w wykazie. |
+| He asked when the catalogue had been updated. | Zapytał, kiedy zaktualizowano katalog. |
+| The note says that the model is unknown. | W notatce wskazano, że model jest nieznany. |
+| We have not independently verified this description. | Nie zweryfikowaliśmy niezależnie tego opisu. |
+
+| Karta | Materiał do poprawy | Odpowiedź wzorcowa |
+|---|---|---|
+| PB37 | She said me the cover was missing. | She told me the cover was missing. |
+| PB38 | He told that the label had changed. | He said that the label had changed. |
+| PB39 | She asked where was the pillow. | She asked where the pillow was. |
+| PB40 | He asked is the wedge listed. | He asked whether the wedge was listed. |
+| PB41 | „The supplier said…” przepisano jako osobiste potwierdzenie. | Zachowaj źródło relacji. |
+| PB42 | Nieznaną datę zastąpiono słowem „today”. | Oznacz datę jako nieustaloną. |
+
+**Dialog:** „Has the cover been identified?” — „The supplier said that the model was listed, but we have not independently verified it.” — „Could we check the current document?” Przetłumacz i przygotuj zapis pytania w mowie zależnej. Ćwiczenie dotyczy tylko fikcyjnego katalogu; nie sprawdzaj rzeczywistego sprzętu ani nie stosuj go u pacjentów.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB36. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
+[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB42. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
 
 Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów. Dalszy cel 2500–3500 słów, co najmniej połowa ćwiczeń. Nie należy traktować tego kursu jako państwowego potwierdzenia kwalifikacji.
 
@@ -216,6 +240,9 @@ Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów
 
 12. Cambridge English Grammar Today. [Passive: forms](https://dictionary.cambridge.org/grammar/british-grammar/passive-forms).
 13. Cambridge English Grammar Today. [Passive voice](https://dictionary.cambridge.org/grammar/british-grammar/passive-voice).
+
+14. Cambridge English Grammar Today. [Reported speech: indirect speech](https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech).
+15. Cambridge English Grammar Today. [Reported speech: reporting verbs](https://dictionary.cambridge.org/grammar/british-grammar/reporting-verbs).
 
 EN, odczyt 31.12.2026. Parafrazy, tłumaczenia, przykłady, karty i dialogi autorskie. Nieadekwatny ogólny szablon masażu zastąpiono specjalistycznym materiałem językowym. 
 
