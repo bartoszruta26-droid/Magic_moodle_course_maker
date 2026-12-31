@@ -87,7 +87,22 @@ W randomizowanej próbie NAVIGATOR [8], obejmującej 1061 uczestników z ciężk
 
 **Warsztat:** dla dwóch fikcyjnych rejestrów zdarzeń neutralnych oblicz częstości: A = 12 zdarzeń na 24 jednostki czasu, B = 9 na 18. Obie wynoszą 0,5 na jednostkę czasu, mimo różnych liczników. Nie są to dane medyczne ani prognozy. Zapisz cztery pola metryki i omów, jak można wyjaśnić znaczenie miary bez składania obietnic pacjentowi.
 
-[Interaktywny H5P](h5p/09_04_cztery_pola_opisu_terapii.h5p): trzy pytania decyzyjne z objaśnieniami, animowana sekwencja czterech pól. Alternatywa tekstowa: tabela TC1–TC6. Pakiet content-only do testu importu, renderowania oraz dostępności w Moodle. Cel redakcyjny 2500–3500 słów, niezależna recenzja kliniczna otwarta.
+[Interaktywny H5P](h5p/09_04_cztery_pola_opisu_terapii.h5p): trzy pytania decyzyjne z objaśnieniami, animowana sekwencja czterech pól. Alternatywa tekstowa: tabele TC1–TC12. Pakiet content-only do testu importu, renderowania oraz dostępności w Moodle. Cel redakcyjny 2500–3500 słów, niezależna recenzja kliniczna otwarta.
+
+## 6B. Pracownia F: przedłużone badanie i osobolata
+
+DESTINATION [9] było przedłużeniem dwóch wcześniejszych badań, NAVIGATOR i SOURCE. Ocena obejmowała okres do 104 tygodni łącznie z badaniami macierzystymi; rekrutacja do przedłużenia uwzględniała spełnienie określonych warunków uczestnictwa. W publikacji główne punkty końcowe bezpieczeństwa wyrażano z uwzględnieniem czasu ekspozycji. Nie należy dodawać liczebności publikacji macierzystej i przedłużenia jako niezależnych grup osób. Wskaźnik na 100 osobolat nie jest odsetkiem osób, których dotyczyło zdarzenie. Przed obliczeniem należy sprawdzić, co dokładnie stanowi licznik i czas w definicji autorów. Wyniki badań finansowanych przez producentów wymagają oceny w ich kontekście.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TC7 | Próbę macierzystą i przedłużenie zsumowano jako niezależne kohorty. | Sprawdź wspólnych uczestników. |
+| TC8 | 104 tygodnie nazwano okresem dodatkowym po zakończeniu wcześniejszego badania. | Zachowaj rzeczywistą oś czasu. |
+| TC9 | Wskaźnik na 100 osobolat nazwano procentem osób. | Rozróżnij jednostki i definicje. |
+| TC10 | Brak rejestracji zdarzenia uznano za potwierdzenie bezpieczeństwa. | Zachowaj lukę. |
+| TC11 | Wynik bezpieczeństwa grupy nazwano gwarancją dla pojedynczej osoby. | Wskaż ograniczenia. |
+| TC12 | Zadanie szkoleniowe zastępuje konsultację leczenia. | Nie podejmuj decyzji klinicznych. |
+
+**Warsztat:** dwa neutralne rejestry zdarzeń A i B zawierają odpowiednio 12 zdarzeń na 24 umowne osobolata oraz 18 na 60. Przy tej samodzielnie zdefiniowanej miarze częstości dają 50 i 30 zdarzeń na 100 osobolat. To fikcyjny rachunek, nie estymacja wyników DESTINATION ani odsetek osób. Nie dobieraj leku i nie dokonuj zmian terapii.
 
 ## 7. Ocena
 
@@ -104,5 +119,7 @@ Kryteria po 0–2: rozróżnienie klas i ról, kompletność danych, arytmetyka,
 7. ATS/ERS/JRS/ALAT. IPF (an Update) and Progressive Pulmonary Fibrosis in Adults. 2022. [Wytyczne](https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/).
 
 8. **Tezepelumab in Adults and Adolescents with Severe, Uncontrolled Asthma.** [PMID 33979488](https://pubmed.ncbi.nlm.nih.gov/33979488/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi rekomendacji terapii.
+
+9. Long-term safety and efficacy of tezepelumab in people with severe, uncontrolled asthma (DESTINATION): a randomised, placebo-controlled extension study. [PMID 36702146](https://pubmed.ncbi.nlm.nih.gov/36702146/), 2023. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi rekomendacji terapii.
 
 Dostęp: 24.12.2026. Do niezależnej recenzji pulmonologicznej i próby importu Moodle.
