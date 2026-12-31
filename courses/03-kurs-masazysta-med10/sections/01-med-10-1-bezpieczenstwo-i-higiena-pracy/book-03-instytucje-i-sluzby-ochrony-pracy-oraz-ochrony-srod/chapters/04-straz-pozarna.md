@@ -89,9 +89,24 @@ Artykuł 4 ustawy o ochronie przeciwpożarowej [5] obejmuje obowiązki związane
 
 **Warsztat:** opracuj modelową mapę trzech kategorii: zadanie, odpowiedzialny odbiorca i potwierdzony status. Zaznacz, gdzie potrzebny jest aktualny dokument lub ustalenie właściwego specjalisty. Nie wchodź do rzeczywistych pomieszczeń technicznych, nie dotykaj urządzeń i nie wykonuj czynności kontrolnych. Oceniana jest poprawność rozpoznania ról, nie zgodność prawna rzeczywistego obiektu.
 
+## 4.3. Pracownia E — zapobieganie zagrożeniom i granice odpowiedzialności
+
+Artykuł 3 ustawy o ochronie przeciwpożarowej [6] obejmuje obowiązek zabezpieczenia użytkowanego środowiska lub obiektu przed zagrożeniami przez korzystające z niego podmioty. Zasady ponoszenia odpowiedzialności za naruszenia wynikają także z innych przepisów. Na stanowisku dydaktycznym odróżniamy obowiązek zapobiegania zagrożeniom od kompetencji do wydawania decyzji administracyjnych i dokonywania specjalistycznych ocen. Nie rozstrzygamy indywidualnych przypadków odpowiedzialności prawnej.
+
+| Karta | Materiał fikcyjny | Odpowiedź wzorcowa |
+|---|---|---|
+| SP25 | Współużytkownik obiektu uznaje, że bezpieczeństwo dotyczy wyłącznie PSP. | Wskazać obowiązek prewencji także po stronie korzystających. |
+| SP26 | Obowiązek zabezpieczenia nazwano potwierdzeniem skuteczności zabezpieczeń. | Rozdzielić normę od weryfikacji stanu. |
+| SP27 | Uczestnik otrzymał zgłoszenie dotyczące wspólnej przestrzeni. | Zapisać fakt i przekazać właściwemu odbiorcy. |
+| SP28 | Karta ma zawierać ocenę winy pracownika bez ustalonych faktów. | Nie przypisywać odpowiedzialności na podstawie domysłu. |
+| SP29 | Potwierdzono wysłanie informacji, brak odpowiedzi. | Nie uznawać sprawy za rozwiązaną. |
+| SP30 | Spór organizacyjny przesłania realne zagrożenie. | Bezpieczeństwo ludzi i wezwanie pomocy mają pierwszeństwo. |
+
+**Ćwiczenie:** na fikcyjnej tablicy zgłoszeń odnotuj datę, źródło, odpowiedzialnego odbiorcę, ustalony status i niewiadomą. Na 20 kartach 15 ma potwierdzenie przekazania, 12 potwierdzenie rozwiązania, w tym 10 oba pola. Oba pola: 10/20 = 50%; samo przekazanie: 5/20 = 25%. Nie ustalaj na tej podstawie poziomu bezpieczeństwa obiektu. Nie przeprowadzaj rzeczywistych kontroli lub testów alarmów; ocenie podlega komunikacja, kompletność zapisu oraz właściwe rozróżnienie kompetencji.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeństwa i dostępności. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę przeznaczyć na praktykę. Zaliczenie ćwiczeń nie nadaje kwalifikacji państwowej ani nie zastępuje szkolenia przeciwpożarowego.
 
@@ -104,6 +119,8 @@ Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeńst
 4. MSWiA, Numer alarmowy 112. [Jak zgłaszać?](https://www.gov.pl/web/numer-alarmowy-112/jak-zglaszac). Odczyt 31.12.2026.
 
 5. Ustawa o ochronie przeciwpożarowej, art. 4 ust. 1, 1a i 2. [Tekst ujednolicony, Dz.U. 2025 poz. 188, stan pliku 07.07.2026](https://eli.gov.pl/api/acts/DU/2025/188/text/U/D20250188Lj.pdf#page=3), odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualne zmiany.
+
+6. Ustawa o ochronie przeciwpożarowej, art. 3. [Dz.U. 2025 poz. 188, tekst jednolity](https://eli.gov.pl/api/acts/DU/2025/188/text/T/D20250188L.pdf#page=3), odczyt 31.12.2026. Przed zastosowaniem sprawdzić późniejsze zmiany w ELI.
 
 PL, odczyt 31.12.2026. Parafrazy, karty, diagram i scenariusze autorskie; przed rzeczywistym zastosowaniem sprawdzić aktualne przepisy i instrukcje. Usunięto nieadekwatny ogólny szablon technik masażu. Recenzja BHP i prawna otwarte.
 
