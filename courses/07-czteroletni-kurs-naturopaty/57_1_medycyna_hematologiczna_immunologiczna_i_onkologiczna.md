@@ -137,6 +137,21 @@ W badaniu podłużnym Bascha i wsp. [10] uczestniczyły 163 osoby leczone z powo
 
 **Warsztat:** różnica kompletności 95% − 80% wynosi 15 punktów procentowych. Nie jest to różnica trafności klinicznej ani miara poprawy zdrowia. Przygotuj tabelę zawierającą typ źródła, jednostkę, moment zgłoszenia i rozbieżności. Nie prowadzimy rzeczywistego monitorowania, nie oceniamy stanu chorych i nie zmieniamy leczenia. Interaktywne H5P pozostaje powiązane.
 
+## 10. Pracownia F — walidacja narzędzia a efekt interwencji
+
+W badaniu pomiarowym Dueck i wsp. [11] oceniano właściwości wersji PRO-CTCAE przeznaczonej do zgłaszania objawowych zdarzeń niepożądanych przez osoby dorosłe w trakcie leczenia onkologicznego. W pierwszej wizycie odpowiednie pozycje wypełniło 940 spośród 975 uczestników, a w drugiej 852 spośród 940. Badacze analizowali między innymi trafność, rzetelność i zdolność narzędzia do odzwierciedlania zmian. Walidacja pomiaru nie jest dowodem skuteczności terapii ani podstawą do samodzielnej oceny indywidualnych objawów. Wynik należy rozumieć w kontekście badanej populacji i metod porównania.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| F1 | Walidację narzędzia nazwano testem skuteczności leczenia. | Rozróżnij cele badań. |
+| F2 | Liczbę uczestników drugiej wizyty podzielono przez liczbę pierwszej rekrutacji, opisując ją jako odsetek retencji od pierwszej wizyty. | Sprawdź mianownik i nazwę miary. |
+| F3 | Rzetelność pomiaru uznano za dowód nieomylności. | Oddziel powtarzalność i trafność. |
+| F4 | Wynik dorosłych w leczeniu onkologicznym rozciągnięto na dzieci. | Zachowaj zakres populacji. |
+| F5 | Brak odpowiedzi przepisano jako brak objawu. | Zachowaj brak informacji. |
+| F6 | Wypełnienie formularza uznano za potwierdzenie oceny klinicznej. | Oddziel rejestrację i decyzję osoby uprawnionej. |
+
+**Warsztat:** 940/975 ≈ 96,4%, 852/940 ≈ 90,6%. Nazwij mianowniki zgodnie z raportem; nie odejmuj tych odsetków jako zmiany skuteczności. Przygotuj opis metryki uwzględniający etap badania, źródło i niewiadomą. Nie odtwarzaj pozycji narzędzia, nie zbieraj danych pacjentów i nie zmieniaj leczenia.
+
 ## Bibliografia
 
 1. NCI. [Anemia and Cancer Treatment](https://www.cancer.gov/about-cancer/treatment/side-effects/anemia).
@@ -152,5 +167,7 @@ W badaniu podłużnym Bascha i wsp. [10] uczestniczyły 163 osoby leczone z powo
 9. Basch E, et al. Patient versus clinician symptom reporting using the National Cancer Institute Common Terminology Criteria for Adverse Events: results of a questionnaire-based study. Lancet Oncol. 2006;7(11):903–9. [PMID 17081915](https://pubmed.ncbi.nlm.nih.gov/17081915/). Dostęp 31.12.2026.
 
 10. Basch E, Jia X, Heller G i wsp. Adverse symptom event reporting by patients vs clinicians: relationships with clinical outcomes. J Natl Cancer Inst. 2009;101(23):1624–1632. [PMID 19920223](https://pubmed.ncbi.nlm.nih.gov/19920223/), doi:10.1093/jnci/djp386. Dostęp 31.12.2026.
+
+11. Dueck AC i wsp. Validity and Reliability of the US National Cancer Institute's Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE). [PMID 26270597](https://pubmed.ncbi.nlm.nih.gov/26270597/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC4857599/). Odczyt 31.12.2026. Badanie właściwości pomiarowych; bez reprodukcji pozycji.
 
 Źródła odszukano 24.12.2026. Diagram, scenariusze i karty autorskie. Niezależna recenzja, dalsze rozwinięcie modułu i import Moodle pozostają otwarte.
