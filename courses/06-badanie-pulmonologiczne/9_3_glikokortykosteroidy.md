@@ -105,7 +105,7 @@ flowchart TD
  D --> E[Uzgodnienie z wlasciwym zespolem]
 ~~~
 
-[H5P — cztery pola opisu glikokortykosteroidów](h5p/09_03_cztery_pola_opisu_glikokortykosteroidow.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty GK1–GK12. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna otwarta.
+[H5P — cztery pola opisu glikokortykosteroidów](h5p/09_03_cztery_pola_opisu_glikokortykosteroidow.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty GK1–GK18. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna otwarta.
 
 ## 8. Pracownia E — częstość stosowania a udział w łącznej ekspozycji
 
@@ -122,6 +122,21 @@ Skov i wsp. [6] przeanalizowali duńskie rejestry dotyczące 318 950 osób w wie
 
 **Ćwiczenie:** w abstrakcyjnym modelu 20 użytkowników wygenerowało 100 jednostek liczby zdarzeń; dwie osoby odpowiadają za 45 jednostek. To 10% użytkowników i 45% zdarzeń. Dane syntetyczne nie są ilością leku, dawką ani wynikiem zdrowotnym. H5P pozostaje powiązany.
 
+## 9. Pracownia F — porównania rejestrowe między krajami
+
+Lehtimäki i wsp. [7] analizowali rejestry wydawania leków w Danii, Finlandii i Szwecji w 2018 r. Na podstawie algorytmu odnoszącego się do zarejestrowanych kombinacji leków oszacowali udział osób z astmą przypisanych do określonych kategorii intensywności terapii. Dla kategorii odpowiadających stopniom 4–5 ówczesnej GINA wartości wynosiły odpowiednio 19%, 15% i 16%. Są to oszacowania na podstawie rejestrów i definicji badania, nie bezpośrednia kliniczna ocena ciężkości u każdej osoby. Różnice systemów ewidencji, populacji i praktyki leczenia mogą ograniczać porównywalność. W publikacji ujawniono również powiązania części autorów z przemysłem farmaceutycznym. Nie wyprowadzamy zaleceń terapii z częstości wydawania leków.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GK13 | Dane z 2018 r. opisano jako współczesny stan. | Zachowaj okres obserwacji. |
+| GK14 | Kategorię rejestrową nazwano rozpoznaniem ciężkości astmy. | Rozdziel metodykę i kliniczną ocenę. |
+| GK15 | Wskaźniki trzech krajów uśredniono bez populacji. | Sprawdź mianowniki i wagi. |
+| GK16 | Wydanie leku utożsamiono z udokumentowanym przyjęciem. | Zachowaj odrębne statusy. |
+| GK17 | Konflikt interesów pominięto w metryce. | Odnotuj ujawnione powiązania. |
+| GK18 | W realnym nagłym zagrożeniu oczekuje się na porównanie rejestru. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** różnica 19% − 15% to cztery punkty procentowe. Nie jest to różnica skuteczności terapii. Opracuj modelową metrykę źródła, okresu, populacji i ograniczeń bez przeliczania dawek lub proponowania leczenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. GINA. *Summary Guide for Asthma Management and Prevention*. 2026. [Przewodnik](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf).
@@ -134,3 +149,5 @@ Skov i wsp. [6] przeanalizowali duńskie rejestry dotyczące 318 950 osób w wie
 5. Longitudinal patterns of intermittent oral corticosteroid therapy for asthma in the United Kingdom. [PMID 38524787](https://pubmed.ncbi.nlm.nih.gov/38524787/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 6. Skov IR, Henriksen DP, Madsen H, Pottegård A, Davidsen JR. Changes in oral corticosteroid use in asthma treatment-A 20-year Danish nationwide drug utilisation study. Basic Clin Pharmacol Toxicol. 2022;130(1):122–131. [PMID 34709724](https://pubmed.ncbi.nlm.nih.gov/34709724/), DOI 10.1111/bcpt.13680. EN/Dania, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+7. Lehtimäki L, Arvidsson M, Erdemli B i wsp. Regional variation in intensity of inhaled asthma medication and oral corticosteroid use in Denmark, Finland, and Sweden. Eur Clin Respir J. 2022;9(1):2066815. [PMID 35529252](https://pubmed.ncbi.nlm.nih.gov/35529252/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9067971/), DOI 10.1080/20018525.2022.2066815. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
