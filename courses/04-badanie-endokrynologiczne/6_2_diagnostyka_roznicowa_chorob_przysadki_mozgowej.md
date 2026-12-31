@@ -1541,4 +1541,21 @@ Po dwa punkty za kartę i cztery za rachunek wraz z ograniczeniami. Nie rozstrzy
 21. Kuo M i wsp. [Prospective Evaluation of Incidental Pituitary Imaging Findings in the Sella Turcica](https://pubmed.ncbi.nlm.nih.gov/33392424/). J Endocr Soc. 2021;5(2):bvaa186. doi:10.1210/jendso/bvaa186, EN.
 22. Campi I i wsp. [2026 ETA guideline on interference in immunoassay measurements used in assessment of thyroid function](https://pubmed.ncbi.nlm.nih.gov/42466561/). Eur Thyroid J. 2026;15(4). doi:10.1530/ETJ-26-0011, EN. Odczyt obu 28.12.2026, odsyłacze bez reprodukcji dokumentów.
 
+## 31. Pracownia: czas obserwacji i różne punkty końcowe
+
+W prospektywnym badaniu obserwacyjnym [23] śledzono 118 osób z obrazem klinicznym nieczynnych hormonalnie gruczolaków przysadki o określonym zakresie wielkości. Mediana czasu obserwacji wynosiła 3,9 roku, a 72% grupy miało zmiany zaliczone do makrogruczolaków. Autorzy odnotowali możliwość wystąpienia zmian wielkości i interwencji na różnych etapach obserwacji. Nie można zatem utożsamiać czasu obserwacji z czasem do powiększenia zmiany ani przypisać każdej osobie mediany grupy. Wynik dotyczy wybranej kohorty obserwacyjnej, nie stanowi testu porównującego skuteczność dwóch sposobów leczenia i nie wyznacza harmonogramu indywidualnych badań. W pracowni nie korzystamy z rzeczywistych obrazów i nie zlecamy diagnostyki.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PR7 | Medianę obserwacji przypisano każdej osobie. | Rozróżnij miarę grupową i indywidualną historię. |
+| PR8 | Czas obserwacji nazwano czasem do zdarzenia. | Zachowaj definicję punktu końcowego. |
+| PR9 | Zmianę wielkości utożsamiono z decyzją o operacji. | Rozdziel dwa rodzaje zdarzeń. |
+| PR10 | Wyniki kohorty wybranej według kryteriów rozszerzono na wszystkie znaleziska. | Zachowaj zakres populacji. |
+| PR11 | Obserwację zakończoną bez informacji o wyniku nazwano brakiem zdarzenia w przyszłości. | Wskaż granicę czasu dostępnych danych. |
+| PR12 | Nagłe rzeczywiste pogorszenie ma czekać na kolejny planowy wpis. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** zestaw trzy fikcyjne metryki raportów o neutralnej kategorii X. Jedna zawiera czas ostatniej obserwacji, druga czas od początku do zdarzenia, trzecia nie ma daty końcowej. Nazwij każde pole i wyjaśnij, dlaczego nie wolno obliczać średniej z niejednorodnych miar. Nie orzekaj o ryzyku, nie dobieraj badań ani nie zmieniaj leczenia.
+
+23. **Prospective Observational Study of 118 Clinically Nonfunctioning Pituitary Adenomas.** [PMID 41419180](https://pubmed.ncbi.nlm.nih.gov/41419180/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
+
 > Projekt rozdziału wymaga niezależnego przeglądu klinicznego i metodologicznego oraz walidacji Moodle.
