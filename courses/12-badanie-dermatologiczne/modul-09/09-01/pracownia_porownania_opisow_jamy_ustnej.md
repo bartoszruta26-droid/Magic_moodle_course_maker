@@ -1,0 +1,55 @@
+# 9.1. Pracownia porównania opisów jamy ustnej
+
+*Materiał uzupełniający [rozdział teoretyczny 9.1](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/96239602865d49b2f7f143d12100cf5a7e04d2dc/courses/12-badanie-dermatologiczne/modul-09/09-01/rozdzial.md) i jego odrębną pracownię. Projekt do recenzji klinicznej. Wszystkie karty są fikcyjne. Nie wykonujemy oględzin uczestników, nie fotografujemy ich, nie dobieramy leczenia.*
+
+## Cel
+
+W dermatologii opis błon śluzowych jest ważnym nośnikiem informacji, ale nie stanowi samodzielnego rozpoznania. Rozmowa, zapis obserwacji oraz dokumentacja dodatkowa mogą dotyczyć różnych momentów i zawierać różne szczegóły. Zadanie warsztatowe polega na porównaniu dokumentów bez przypisywania im pewności, której nie mają. W badaniu szwedzkim obejmującym 6448 dorosłych pacjentów [1] odnotowano zmiany błony śluzowej u 950 osób. Autorzy oceniali również zgodność rozpoznań sformułowanych przez lekarzy dentystów i specjalistów na podstawie fotografii. Zgodność oceniających nie oznacza potwierdzenia rozpoznania u każdej osoby ani trafności wobec każdej możliwej metody odniesienia. Wyniki dotyczą badanej populacji i sposobu zbierania danych.
+
+![Cztery pola opisu jamy ustnej](cztery_pola_opisu_jamy_ustnej.svg)
+
+## Stanowisko A. Rozróżnij lokalizację, czas i źródło
+
+| Pole | Modelowy zapis | Problem do rozpoznania |
+|---|---|---|
+| Lokalizacja | W opisie wskazano wewnętrzną powierzchnię wargi. | Nie zastępuj miejsca potoczną nazwą choroby. |
+| Chronologia | Relacja dotyczy poprzednich siedmiu dni, wpis powstał dziś. | Oddziel daty. |
+| Źródło | Opis pochodzi z wypowiedzi osoby. | Nie przepisuj go jako obserwacji klinicysty. |
+| Granica | Brak odrębnej dokumentacji o zmianach. | Brak danych nie dowodzi braku zmian. |
+
+**Warsztat:** prowadzący udostępnia trzy sztuczne opisy: pierwszy zawiera wyłącznie lokalizację, drugi datę relacji, a trzeci odsyłacz do nieudokumentowanej fotografii. Uczestnik uzupełnia metrykę, zaznaczając niewiadome zamiast domysłów. Nie poszukuje zdjęć innych osób ani nie wykonuje badania. W rzeczywistym nagłym zagrożeniu zdrowia właściwa pomoc ma pierwszeństwo przed uzupełnianiem danych.
+
+## Stanowisko B. Komunikacja i jakość dokumentacji
+
+~~~mermaid
+flowchart TD
+ A[Odczytaj fikcyjny dokument] --> B[Oznacz miejsce i czas]
+ B --> C[Zachowaj źródło]
+ C --> D[Wskaż brak danych i granicę wniosku]
+ D --> E[Przekaż odpowiedzialnemu odbiorcy]
+~~~
+
+Opis alternatywny: od metryki dokumentu do ustalenia granic wniosku. Schemat nie stanowi ścieżki diagnostycznej.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| JU1 | Dwa wpisy z różnych dat nazwano jedną obserwacją. | Zachowaj chronologię. |
+| JU2 | Potoczne określenie osoby przepisano jako rozpoznanie. | Rozróżnij relację i wniosek. |
+| JU3 | Dwie fotografie bez zgodnej metryki uznano za porównywalne. | Oznacz ograniczenie porównania. |
+| JU4 | Zgodność oceniających przedstawiono jako nieomylną diagnozę. | Rozróżnij zgodność i trafność. |
+| JU5 | Zdjęcie ma zostać udostępnione bez potrzeby i zgody. | Chroń dane, użyj materiałów fikcyjnych. |
+| JU6 | Uzupełnienie karty ma opóźnić właściwą pomoc. | Nie odraczaj reakcji na rzeczywiste zagrożenie. |
+
+## Stanowisko C. Rachunek kompletności
+
+W sztucznym archiwum 24 kart, 18 posiada opis lokalizacji, 15 zawiera datę, a 12 obie informacje. Kompletność obu pól wynosi 50%; przynajmniej jedno pole jest obecne w 21/24 kart, czyli 87,5%. Nie są to dane o częstości zmian ani o jakości klinicznych rozpoznań. Przygotuj krótkie przekazanie zawierające nazwę pola, źródło, datę i lukę. Nie oceniaj stanu zdrowia uczestników.
+
+## H5P
+
+[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU6. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+
+## Źródła
+
+1. **The morbidity of oral mucosal lesions in an adult Swedish population.** [PMID 23792308](https://pubmed.ncbi.nlm.nih.gov/23792308/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi walidacji kart ani instrukcji badania.
+
+Oryginalny rozdział i pliki głównej gałęzi zachowano. Grafika i przypadki autorskie; recenzja kliniczna pozostaje otwarta.
