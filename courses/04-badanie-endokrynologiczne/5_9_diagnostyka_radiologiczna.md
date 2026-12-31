@@ -797,6 +797,21 @@ W stacji analizujemy wyłącznie modelowe, tekstowe raporty. Nie wykonujemy bada
 
 [H5P: cztery pola opisu złamania](h5p/05_09_cztery_pola_opisu_zlamania.h5p) — numerowana plansza, cztery wybierane etapy, autorski GIF 3,2 s i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela. [ACR, warianty 1–3](https://acsearch.acr.org/docs/70545/Narrative/) odczytano 28.12.2026. Pakiet content-only, render i Moodle otwarte; niezależna ocena kliniczna wymagana.
 
+### 17.2. Pracownia dokumentacyjna: dojrzałość szkieletowa a zakres wniosku
+
+W przeglądzie systematycznym dotyczącym zgodności wieku kalendarzowego i oceny dojrzałości szkieletowej metodą Greulicha i Pyle’a [13] podkreślono znaczne zróżnicowanie indywidualne i różnice pomiędzy badaniami. Zbliżone średnie w określonych grupach wiekowych nie oznaczają równości obu informacji u poszczególnych osób. Nie można stosować wyniku jako samodzielnego dowodu wieku chronologicznego, pełnoletności lub przyszłego wzrostu. Ocena dojrzałości w endokrynologii wymaga uwzględnienia celu, metody, kontekstu klinicznego i ograniczeń odniesienia. W niniejszym ćwiczeniu nie analizuje się zdjęć dzieci i nie szacuje wieku ani indywidualnych rokowań.
+
+| Karta | Materiał modelowy | Kierunek rozwiązania |
+|---|---|---|
+| RK7 | Średnią zgodność grupową zamieniono na gwarancję indywidualną. | Rozróżnij poziomy wnioskowania. |
+| RK8 | W raporcie brakuje metody oceny. | Oznacz ograniczenie porównania. |
+| RK9 | Dokumenty z różnych populacji uznano za bezpośrednio równoważne. | Sprawdź zakres badań. |
+| RK10 | Dwa rodzaje wieku opisano jednym polem. | Zachowaj odrębne znaczenia. |
+| RK11 | Wynik z obrazu uznano za dowód statusu prawnego. | Nie dokonuj takiej kwalifikacji. |
+| RK12 | Z niepełnych danych wyprowadzono pewną prognozę rozwoju. | Pozostaw interpretację właściwemu specjaliście. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki zawierające nazwę parametru, metodę, datę i granicę wniosku. Zaznacz różnicę między brakiem danych, nieporównywalnością i niepewnością. Nie wykonuj rzeczywistych badań ani nie wykorzystuj zdjęć uczestników. H5P pozostaje powiązany.
+
 ## 18. Pytania kontrolne
 
 1. Dlaczego radiogram jest obrazem projekcyjnym?
@@ -1011,6 +1026,8 @@ Poniższe źródła stanowią podstawę do dalszej nauki. Artykuły przeglądowe
 10. Grados F i wsp. **Radiographic methods for evaluating osteoporotic vertebral fractures.** Joint Bone Spine. 2009;76(3):241–247. DOI: [10.1016/j.jbspin.2008.07.017](https://doi.org/10.1016/j.jbspin.2008.07.017). Przegląd metod oceny złamań kręgów.
 11. American College of Radiology. **ACR Appropriateness Criteria: Management of Vertebral Compression Fractures.** [Warianty kliniczne](https://acsearch.acr.org/docs/70545/Narrative/), odczyt 28.12.2026. Kryteria doboru obrazowania w złamaniach kompresyjnych kręgów; należy sprawdzić aktualną wersję dokumentu dla konkretnego scenariusza klinicznego.
 12. International Commission on Radiological Protection. **The 2007 Recommendations of the International Commission on Radiological Protection.** ICRP Publication 103. Ann ICRP. 2007;37(2–4). DOI: [10.1016/j.icrp.2007.10.003](https://doi.org/10.1016/j.icrp.2007.10.003). Podstawy ochrony radiologicznej i zasady uzasadnienia oraz optymalizacji.
+
+13. A systematic review of the agreement between chronological age and skeletal age based on the Greulich and Pyle atlas. [PMID 30377790](https://pubmed.ncbi.nlm.nih.gov/30377790/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Wynik nie służy indywidualnej ocenie wieku.
 
 ### Uwagi do korzystania ze źródeł
 
