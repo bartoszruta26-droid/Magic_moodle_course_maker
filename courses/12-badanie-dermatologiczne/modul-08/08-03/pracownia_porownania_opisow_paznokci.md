@@ -152,9 +152,24 @@ Litz i Cavagnolo [8] w badaniu jednoośrodkowym ocenili 176 izolatów hodowlanyc
 
 **Warsztat:** 65/66 ≈ 98,5% izolatów dermatofitów w opisanej części badania. Nie jest to odsetek prawidłowych rozpoznań u 550 osób. Przygotuj tabelę zawierającą typ materiału, jednostkę, zakres wykrywania i ograniczenia. Nie wykonuj pobrań, hodowli ani testów u ludzi. H5P pozostaje powiązany.
 
+## 3.8. Stacja J — złożony wzorzec odniesienia i znaczenie mianownika
+
+Bao i wsp. [9] przeanalizowali 204 próbki kliniczne z podejrzeniem grzybicy paznokci. Przyjęty w badaniu wzorzec dodatni obejmował dodatni wynik badania KOH, hodowli lub obu tych metod. Oszacowania czułości i swoistości badanych metod odnosiły się właśnie do tej definicji, nie do niezależnego rozstrzygnięcia stanu biologicznego w każdej osobie. Wzorzec złożony trzeba interpretować zgodnie z regułą łączenia wyników. Nie wolno przenosić wartości pomiarowych na inny test, laboratorium czy grupę bez dodatkowych dowodów. Źródło [8] jest przywołane w bibliografii [9]; samo cytowanie nie dowodzi pokrywania próby, ale wymaga zachowania ostrożności.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| PN49 | Wzorzec z dodatnim wynikiem dowolnej z dwóch metod nazwano wymogiem dwóch dodatnich wyników. | Rozróżnij logiczne „lub” i „oraz”. |
+| PN50 | Czułość względem przyjętego wzorca uznano za bezwzględną nieomylność. | Wskaż definicję odniesienia. |
+| PN51 | Liczbę próbek nazwano liczbą unikalnych osób. | Zachowaj rzeczywistą jednostkę. |
+| PN52 | Ujemny wynik wzorca utożsamiono z pewnym brakiem infekcji. | Uwzględnij ograniczenia metody. |
+| PN53 | Wyniki różnych porównań zsumowano bez sprawdzenia zakresu. | Sprawdź wspólne dane i definicje. |
+| PN54 | Z karty ma wynikać indywidualny wybór terapii. | Decyzję pozostaw uprawnionemu zespołowi. |
+
+**Warsztat:** w abstrakcyjnym modelu 20 kart siedem ma etykietę A, dziewięć B, pięć obie. Reguła „A lub B” obejmuje 7 + 9 − 5 = 11 kart, „A oraz B” obejmuje pięć. To model operacji na zbiorach, nie raport kliniczny. Nie pobieraj ani nie przetwarzaj próbek. H5P pozostaje powiązany.
+
 ## 4. Samoocena
 
-[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN48. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
+[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN54. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
 
 Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie granic wnioskowania. Nie ocenia się wyglądu ani zdrowia uczestników. Docelowo 2500–3500 słów, co najmniej połowa praktyki; niezależna recenzja dermatologiczna pozostaje wymagana.
 
@@ -175,3 +190,5 @@ Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie gra
 7. Piraccini BM, Starace M, Rubin AI i wsp. Onychomycosis: Recommendations for Diagnosis, Assessment of Treatment Efficacy, and Specialist Referral. The CONSONANCE Consensus Project. Dermatol Ther (Heidelb). 2022;12(4):885–898. [PMID 35262878](https://pubmed.ncbi.nlm.nih.gov/35262878/), DOI 10.1007/s13555-022-00698-x. Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne, niezależna recenzja otwarta.
 
 8. Litz CE, Cavagnolo RZ. Polymerase chain reaction in the diagnosis of onychomycosis: a large, single-institute study. Br J Dermatol. 2010;163(3):511–514. [PMID 20491764](https://pubmed.ncbi.nlm.nih.gov/20491764/), DOI 10.1111/j.1365-2133.2010.09852.x. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
+
+9. Bao F, Fan Y, Sun L i wsp. Comparison of fungal fluorescent staining and ITS rDNA PCR-based sequencing with conventional methods for the diagnosis of onychomycosis. J Eur Acad Dermatol Venereol. 2018;32(6):1017–1021. [PMID 29405481](https://pubmed.ncbi.nlm.nih.gov/29405481/), DOI 10.1111/jdv.14843. Chiny, EN; odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne, bez wskazań indywidualnych.
