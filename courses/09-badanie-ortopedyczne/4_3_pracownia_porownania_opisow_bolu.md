@@ -84,9 +84,24 @@ Southerst i wsp. [5] badali dwa formaty map bólu u 80 osób z ostrymi dolegliwo
 
 **Rachunek:** w dwóch abstrakcyjnych zestawieniach po 20 kart zgodność surowa wynosi 18/20 = 90% i 12/20 = 60%. Różnica wynosi 30 punktów procentowych. Do obliczenia kappa potrzebne są dodatkowe dane dotyczące rozkładów kategorii. Nie jest to miara kliniczna. Zapisz rodzaj porównania, źródło, datę i ograniczenie, bez wykonywania badań osób.
 
-## 6. Samoocena H5P
+## 6. Pracownia E — mapa a przypisywanie stanu psychicznego
 
-[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+Badanie duńskie [6] obejmowało 15 345 osób z przewlekłym bólem dolnego odcinka pleców. Analizowano cyfrowe rysunki wykonane przez pacjentów oraz zmienne dotyczące bólu, funkcjonowania i zdrowia psychicznego. Większy obszar zaznaczenia wiązał się z dłuższym czasem trwania bólu, większym natężeniem bólu kończyny i ograniczeniami funkcjonowania. Autorzy nie znaleźli podstaw do traktowania rozległego zaznaczenia jako niezależnego wskaźnika cierpienia psychicznego. Związek statystyczny w określonej populacji nie pozwala wnioskować o przyczynie dolegliwości konkretnej osoby. Warsztat ocenia język opisu i poszanowanie godności; nie przeprowadza oceny psychologicznej.
+
+| Karta | Materiał modelowy | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| BO25 | Rozległy rysunek nazwano dowodem wymyślania bólu. | Usuń stygmatyzującą interpretację; zachowaj relację osoby. |
+| BO26 | Zależność grupową zamieniono w regułę jednostkową. | Ogranicz wniosek do badanej populacji. |
+| BO27 | Nie podano formatu mapy. | Oznacz brakujące metadane. |
+| BO28 | Dwie odmienne relacje uznano za sprzeczne rozpoznania. | Oddziel relację i ocenę. |
+| BO29 | Uczestnika proszono o ujawnienie osobistych doświadczeń. | Pracuj wyłącznie na danych fikcyjnych. |
+| BO30 | W realnym zagrożeniu oczekuje się na interpretację rysunku. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** przygotuj neutralną wersję fikcyjnego zdania „duży obszar, więc powód psychiczny”. Przykład: „Zaznaczono większy obszar niż w poprzednim zapisie; warunki porównania i znaczenie wymagają wyjaśnienia”. Wskaż, czego nie wiadomo, bez przypisywania intencji ani diagnozy.
+
+## 7. Samoocena H5P
+
+[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakresu interpretacji. Nie wykonuje się rzeczywistych badań ani nie wyznacza progów, diagnozy czy leczenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
@@ -99,5 +114,7 @@ Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakres
 4. Hassett AL et al. Initial validation of the electronic form of the Michigan Body Map. [PMID 31857372](https://pubmed.ncbi.nlm.nih.gov/31857372/), EN, abstrakt odczytano 31.12.2026.
 
 5. Southerst D, Stupar M, Côté P, Mior S, Stern P. The reliability of measuring pain distribution and location using body pain diagrams in patients with acute whiplash-associated disorders. J Manipulative Physiol Ther. 2013;36(7):395–402. [PMID 23891480](https://pubmed.ncbi.nlm.nih.gov/23891480/), DOI 10.1016/j.jmpt.2013.05.023. EN, abstrakt odczytano 31.12.2026.
+
+6. Exploring the association between patient-drawn pain diagrams and psychological and physical health variables: A large-scale study of patients with low back pain. Eur J Pain. [PMID 39113466](https://pubmed.ncbi.nlm.nih.gov/39113466/), DOI 10.1002/ejp.4711. EN/Dania, abstrakt odczytano 31.12.2026.
 
 Parafrazy, przykłady, diagram i grafiki autorskie; bez reprodukcji map klinicznych. Main i rozdział oryginalny niezmienione. Recenzja kliniczna i test Moodle otwarte.
