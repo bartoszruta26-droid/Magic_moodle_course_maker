@@ -122,6 +122,21 @@ Każda para kursantów dostaje sześć fikcyjnych kart z dwiema relacjami. Zadan
 
 **Rachunek kompletności:** 400 ÷ 435 × 100 = 91,95% kompletnych par (po zaokrągleniu 92%). Pozostałe 35 par nie jest zbiorem obserwacji zgodnych ani niezgodnych. W arkuszu odnotuj mianownik przed obliczeniem wskaźnika. Instruktor przyznaje punkt za każde poprawne rozróżnienie źródła, czasu i rodzaju danych oraz jeden za uczciwe opisanie granicy wnioskowania. Nie ocenia się stanu zdrowia uczestników.
 
+## 9. Pracownia E — perspektywa pacjenta i zespołu w czasie
+
+W badaniu podłużnym Bascha i wsp. [10] uczestniczyły 163 osoby leczone z powodu raka płuca. Porównywano niezależne opisy objawów sporządzane przez osoby leczone i ich klinicystów podczas kolejnych wizyt. Odsetek wizyt z raportem klinicysty wynosił 95%, a z raportem pacjenta 80%. Autorzy wskazali, że relacje pacjentów lepiej odpowiadały niektórym miarom codziennego stanu zdrowia, natomiast zapisy klinicystów wykazywały silniejsze związki z wybranymi zdarzeniami klinicznymi. Nie jest to dowód, że jedno źródło jest zawsze lepsze. Badanie ma powiązania autorskie i tematyczne z [9]; bez sprawdzenia danych uczestników nie sumujemy liczebności jako niezależnych.
+
+| Karta | Modelowy zapis | Oczekiwane rozwiązanie |
+|---|---|---|
+| E1 | Odsetek wizyt z formularzem nazwano odsetkiem pacjentów. | Rozdziel jednostki. |
+| E2 | Brak odpowiedzi przedstawiono jako nieobecność dolegliwości. | Zapisz brak danych. |
+| E3 | Zbieżność z kwestionariuszem jakości życia nazwano prognozą przeżycia. | Rozróżnij cele i rodzaje miar. |
+| E4 | Źródła z różnych momentów połączono w jeden wynik. | Zachowaj daty i zakres czasu. |
+| E5 | Wniosek obserwacyjny przedstawiono jako efekt leczenia. | Nie przypisuj związku przyczynowego. |
+| E6 | Pilna sytuacja ma czekać na uzupełnienie formularza. | W rzeczywistym zagrożeniu natychmiast wezwać właściwą pomoc. |
+
+**Warsztat:** różnica kompletności 95% − 80% wynosi 15 punktów procentowych. Nie jest to różnica trafności klinicznej ani miara poprawy zdrowia. Przygotuj tabelę zawierającą typ źródła, jednostkę, moment zgłoszenia i rozbieżności. Nie prowadzimy rzeczywistego monitorowania, nie oceniamy stanu chorych i nie zmieniamy leczenia. Interaktywne H5P pozostaje powiązane.
+
 ## Bibliografia
 
 1. NCI. [Anemia and Cancer Treatment](https://www.cancer.gov/about-cancer/treatment/side-effects/anemia).
@@ -135,5 +150,7 @@ Każda para kursantów dostaje sześć fikcyjnych kart z dwiema relacjami. Zadan
 8. Basch E, et al. Symptom monitoring with electronic patient-reported outcomes during cancer treatment: final results of the PRO-TECT cluster-randomized trial. 2025. [PubMed PMID 39920394](https://pubmed.ncbi.nlm.nih.gov/39920394/). Dostęp 31.12.2026.
 
 9. Basch E, et al. Patient versus clinician symptom reporting using the National Cancer Institute Common Terminology Criteria for Adverse Events: results of a questionnaire-based study. Lancet Oncol. 2006;7(11):903–9. [PMID 17081915](https://pubmed.ncbi.nlm.nih.gov/17081915/). Dostęp 31.12.2026.
+
+10. Basch E, Jia X, Heller G i wsp. Adverse symptom event reporting by patients vs clinicians: relationships with clinical outcomes. J Natl Cancer Inst. 2009;101(23):1624–1632. [PMID 19920223](https://pubmed.ncbi.nlm.nih.gov/19920223/), doi:10.1093/jnci/djp386. Dostęp 31.12.2026.
 
 Źródła odszukano 24.12.2026. Diagram, scenariusze i karty autorskie. Niezależna recenzja, dalsze rozwinięcie modułu i import Moodle pozostają otwarte.
