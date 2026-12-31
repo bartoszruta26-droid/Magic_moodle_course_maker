@@ -260,6 +260,21 @@ W *Fides et ratio*, nr 84 [10] Jan Paweł II odnosi się do hermeneutyki i anali
 W swoim fikcyjnym przykładzie rozpisz trzy poziomy: określenie znaczenia terminu, twierdzenie i podstawę przyjęcia tego twierdzenia. Następnie zapisz możliwe zastrzeżenie bez przypisywania autorowi cudzych poglądów. Wybierz dwie karty jako autokontrolę szkicu; nie zmieniamy limitu 1000 słów, rubryki ani wagi. H5P pozostaje powiązany.
 
 
+## 16. Pracownia: kontekst historyczny a ocena argumentu
+
+W *Fides et ratio*, nr 87 [11], Jan Paweł II rozróżnia potrzebę odczytania dawnej doktryny w jej kontekście od uzależnienia prawdziwości twierdzenia wyłącznie od wymagań epoki. W pracy analitycznej nie wystarcza ani stwierdzenie, że argument jest dawny, ani to, że był wpływowy. Należy odtworzyć jego znaczenie w określonych warunkach i osobno ocenić przesłanki oraz przejście do wniosku. Porównania między autorami wymagają wskazania, gdzie ulegają zmianie używane pojęcia.
+
+| Karta | Modelowy zapis w eseju | Korekta |
+|---|---|---|
+| A41 | Dawność tekstu potraktowano jako dowód jego fałszu. | Wskaż przesłanki, które wymagają oceny. |
+| A42 | Popularność poglądu w epoce uznano za dowód prawdziwości. | Oddziel recepcję od uzasadnienia. |
+| A43 | Dzisiejsze znaczenie terminu przypisano autorowi bez sprawdzenia. | Zbadaj użycie w źródle. |
+| A44 | Dwa dzieła różnych epok potraktowano jako jeden głos. | Oznacz autorów i zakres twierdzeń. |
+| A45 | Kontekst historyczny uznano za zbędny. | Wyjaśnij, co wnosi do rozumienia fragmentu. |
+| A46 | Recenzent wymaga deklaracji wiary zamiast rekonstrukcji. | Oceniaj argumentację i źródła. |
+
+**Autokontrola:** wybierz jedno zdanie ze szkicu i dopisz jego metrykę, kontekst, parafrazę oraz podstawę oceny. Zaznacz, czego sam kontekst nie rozstrzyga. Nie modyfikujemy limitu 1000 słów, wagi ani rubryki; dodatkowy warsztat nie wymaga odrębnego oddania pracy.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
@@ -278,5 +293,7 @@ W swoim fikcyjnym przykładzie rozpisz trzy poziomy: określenie znaczenia termi
 9. Tomasz z Akwinu. [Summa theologiae I, q. 19, a. 8](https://www.newadvent.org/summa/1019.htm), EN, przekład, odczyt 29.12.2026. Odsyłacze bez reprodukcji.
 
 10. Jan Paweł II. [Fides et ratio, nr 84](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 30.12.2026. Parafraza i autorskie przykłady.
+
+11. Jan Paweł II. [Fides et ratio, nr 87](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 31.12.2026. Parafraza i autorskie przykłady.
 
 **Status:** brak niezależnej recenzji i testu importu Moodle; diagram ma opis alternatywny.
