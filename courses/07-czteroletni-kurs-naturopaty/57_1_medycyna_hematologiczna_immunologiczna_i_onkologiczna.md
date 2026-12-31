@@ -182,6 +182,21 @@ W badaniu rozwoju narzędzia PRO-CTCAE [13] zastosowano wywiady poznawcze z osob
 
 **Warsztat:** przygotuj cztery fikcyjne zapisy dotyczące neutralnych zadań edukacyjnych. W dwóch jednoznacznie określono przedział czasu, w trzecim są dwie interpretacje, w czwartym brak opisu czasu. Uzupełnienie pola bez wyjaśnienia nie zwiększa jakości informacji; kompletność jednoznacznych zapisów wynosi 2/4 = 50%. Zapisz, jak można wyjaśnić znaczenie bez sugerowania odpowiedzi. Nie dotyczy to pacjentów ani oceny zdrowia; nie prowadzimy rzeczywistego monitorowania i nie zmieniamy leczenia.
 
+## 13. Pracownia I — uzgodniony zestaw a jakość porównania grup
+
+Dueck i wsp. [14] w opracowaniu metodologicznym dotyczącym PRO-CTCAE zwracają uwagę na wcześniejsze zaplanowanie zakresu pytań oraz jego spójność między ramionami badania klinicznego. Podkreślają także znaczenie stanu wyjściowego i kompletności odpowiedzi. Porównanie różnych zestawów pozycji może prowadzić do różnicy wynikającej ze sposobu zbierania informacji, a nie z badanego zjawiska. Nie oznacza to, że każda zbiorcza statystyka jest klinicznie uzasadniona ani że każde uzupełnienie danych wolno traktować jako brak objawu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| I1 | Grupy otrzymały różne formularze bez wyjaśnienia. | Zachowaj wersje i zakres. |
+| I2 | Pytania dobrano po obejrzeniu wyników, opisując dobór jako zaplanowany. | Sprawdź datę i plan. |
+| I3 | Braki w danych uznano za wartości zerowe. | Rozdziel niewiadomą i zapisaną odpowiedź. |
+| I4 | Brak informacji wyjściowej uznano za dowód nowego objawu. | Zachowaj ograniczenie chronologii. |
+| I5 | Wskaźnik kompletności nazwano miarą skuteczności terapii. | Ustal przedmiot pomiaru. |
+| I6 | Formularz szkoleniowy ma zastąpić ocenę specjalisty. | Poprzestań na ćwiczeniu dokumentacyjnym. |
+
+**Warsztat:** dwie fikcyjne grupy mają po 20 kart neutralnego zadania, w A odnotowano dane w 18 kartach, w B w 15. Kompletność wynosi 90% i 75%; różnica 15 punktów procentowych. Ustal, że łączna kompletność to 33/40 = 82,5%, ale nie wolno wnioskować o różnicy badanego zjawiska bez sprawdzenia zakresu i braków. Nie odtwarzamy pozycji narzędzia, nie monitorujemy pacjentów i nie dobieramy terapii.
+
 ## Bibliografia
 
 1. NCI. [Anemia and Cancer Treatment](https://www.cancer.gov/about-cancer/treatment/side-effects/anemia).
@@ -203,5 +218,7 @@ W badaniu rozwoju narzędzia PRO-CTCAE [13] zastosowano wywiady poznawcze z osob
 12. Content Validity of Anatomic Site-Specific Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE) Item Sets for Assessment of Acute Symptomatic Toxicities in Radiation Oncology. [PMID 30102201](https://pubmed.ncbi.nlm.nih.gov/30102201/), 2018. Odczyt 31.12.2026; parafraza bez reprodukcji pozycji.
 
 13. Cognitive interviewing of the US National Cancer Institute's Patient-Reported Outcomes version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE). [PMID 23868457](https://pubmed.ncbi.nlm.nih.gov/23868457/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji pozycji.
+
+14. Dueck AC, Thanarajasingam G, Rogak L i wsp. Methods for implementing and reporting the Patient-Reported Outcomes version of the Common Terminology Criteria for Adverse Events to measure patient-reported adverse events in cancer clinical trials. Cancer. 2025;131 Suppl 2:e35951. [PMID 41123546](https://pubmed.ncbi.nlm.nih.gov/41123546/), DOI 10.1002/cncr.35951. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne, bez reprodukcji pozycji.
 
 Źródła odszukano 24.12.2026. Diagram, scenariusze i karty autorskie. Niezależna recenzja, dalsze rozwinięcie modułu i import Moodle pozostają otwarte.
