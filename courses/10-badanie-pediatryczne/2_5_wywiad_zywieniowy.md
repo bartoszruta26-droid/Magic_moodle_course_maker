@@ -99,9 +99,24 @@ W badaniu Baxter i wsp. [6] analizowano relacje 374 uczniów czwartej klasy w sz
 
 **Warsztat:** fikcyjny dokument A opisuje zdarzenie o 10:00 i sporządzenie notatki o 12:00 tego dnia. Dokument B opisuje to samo zdarzenie, ale sporządzono go następnego dnia o 10:00. Odstępy wynoszą odpowiednio 2 i 24 godziny. Różnica to 22 godziny. Nie obliczaj z tego prawdopodobieństwa pomyłki; opisz jedynie różnice warunków zbierania danych. H5P pozostaje powiązany.
 
+### Pracownia porównawcza: wyniki przeglądu i różne metody odniesienia
+
+Sharman i wsp. [7] uwzględnili 45 badań dotyczących relacji żywieniowych dzieci w wieku 6–12 lat uzyskiwanych w rozmowie bez pomocy rodziców. Porównywano je z odpowiednimi metodami odniesienia. W przeglądzie istotnym czynnikiem okazał się odstęp czasu między zdarzeniem i rozmową; wskazano również znaczenie różnic w grupach wiekowych i uwarunkowań odpowiedzi. Wynik dotyczy jakości metody zbierania danych, nie wartości osoby udzielającej odpowiedzi. Nie wynika z niego, że relacja dziecka jest zawsze poprawna albo zawsze błędna. Przegląd może obejmować badanie [6]; nie sumujemy danych źródeł jako niezależnych bez sprawdzenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| S | 45 badań nazwano 45 dziećmi. | Rozdziel jednostki. |
+| T | Wnioski dla wieku 6–12 lat zastosowano do niemowląt. | Zachowaj zakres populacji. |
+| U | Relację samodzielną utożsamiono z odpowiedzią opiekuna. | Rozróżnij źródła. |
+| V | Każdy brak pamięci przedstawiono jako nieuczciwość. | Oddziel ograniczenie metody od intencji. |
+| W | Przegląd i badanie pierwotne dodano bez kontroli pokrywania danych. | Sprawdź wspólne publikacje. |
+| X | W ćwiczeniu chce się oceniać rzeczywiste żywienie dzieci. | Użyj fikcyjnych opisów. |
+
+**Warsztat:** zestaw trzy modelowe metryki relacji: samodzielna wypowiedź, zapis osoby obecnej przy zdarzeniu i późniejsza notatka. Dla każdej ustal źródło, czas, zakres oraz brak. Wyjaśnij, dlaczego te dokumenty nie mogą być użyte do indywidualnych zaleceń żywieniowych. Nie zbieraj danych dzieci, nie przeliczaj kalorii i nie prowadź obserwacji posiłków. H5P pozostaje powiązany.
+
 ### Interaktywna samoocena
 
-[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–R powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
+[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–X powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
 
 **Cel redakcyjny:** 2500–3500 słów. Kolejne rozszerzenia: porównanie narzędzi ankietowych, różnice między raportem jednodniowym a opisem rutyny, dostępność i uwarunkowania społeczne, bez wykonywania wywiadów na rzeczywistych dzieciach.
 
@@ -115,5 +130,7 @@ W badaniu Baxter i wsp. [6] analizowano relacje 374 uczniów czwartej klasy w sz
 5. Validity of self-reported lunch recalls in Swedish school children aged 6–8 years. [PMID 24047239](https://pubmed.ncbi.nlm.nih.gov/24047239/). Dostęp 31.12.2026.
 
 6. Baxter SD, Guinn CH, Royer JA i wsp. Accuracy of children's school-breakfast reports and school-lunch reports (in 24-h dietary recalls) differs by retention interval. Eur J Clin Nutr. 2009;63(12):1394–1403. [PMID 19756033](https://pubmed.ncbi.nlm.nih.gov/19756033/), DOI 10.1038/ejcn.2009.107. Dostęp 31.12.2026.
+
+7. Sharman SJ, Skouteris H, Powell MB, Watson B. Factors Related to the Accuracy of Self-Reported Dietary Intake of Children Aged 6 to 12 Years Elicited with Interviews: A Systematic Review. J Acad Nutr Diet. 2016;116(1):76–114. [PMID 26482094](https://pubmed.ncbi.nlm.nih.gov/26482094/), DOI 10.1016/j.jand.2015.08.024. Odczyt 31.12.2026.
 
 Źródła zweryfikowano 31.12.2026. Grafika SVG i karty są autorskie; GIF stanowi wspólny szablon edukacyjny. Recenzja specjalistyczna i pilotaż Moodle pozostają otwarte.
