@@ -1038,4 +1038,21 @@ Po dwa punkty za kartę i cztery za rozróżnienie zgodności, trafności i gran
 
 Źródła EN, odczyt 28.12.2026; odsyłacze bez reprodukcji tabel i grafik.
 
+## 27. Pracownia — różne jednostki analizy i nakładanie się obserwacji
+
+Hasvik, Haugen i Grøvle [15] analizowali 51 osób z bólem korzeniowym związanym z przepukliną krążka międzykręgowego, wybranych z 91 osób spełniających kryteria udziału. W standardowej ocenie przynajmniej jedną nieprawidłową cechę stwierdzono u 45 z 51 osób; obniżenie czucia u 41, wzmożone doznania u 18. Te kategorie nie są rozłączne. Dalsza ocena, w odmiennym protokole, wykazała dodatkowe nieprawidłowości u trzech osób. Nie jest to próba reprezentatywna dla każdej osoby z dolegliwościami kończyn ani porównanie z niezależnym standardem rozpoznania wszystkich chorób. Nie przenosimy zasad badania do samodzielnych ćwiczeń na uczestnikach.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| TD7 | 91 osób opisano jako końcową próbę analizy. | Rozróżnij kwalifikację i udział 51 osób. |
+| TD8 | 41 i 18 dodano jako rozłączne grupy. | Uwzględnij możliwość współwystępowania cech. |
+| TD9 | Wynik 45/51 nazwano czułością wobec wszystkich chorób. | Zachowaj punkt końcowy i populację. |
+| TD10 | Dodatkowy protokół nazwano identycznym powtórzeniem. | Rozróżnij zakres metody. |
+| TD11 | Brak oceny przedstawiono jako prawidłowy wynik. | Zachowaj brak informacji. |
+| TD12 | W realnym nagłym zagrożeniu oczekuje się na szczegółową ocenę. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** 45/51 ≈ 88,2% odnosi się do odsetka uczestników z przynajmniej jedną opisaną cechą w standardowej ocenie. Nie jest miarą trafności dla dowolnej populacji. W fikcyjnej tabeli oznacz jednostkę, wersję metody i ograniczenie wniosku. Nie wykonujemy bodźców ani nie stawiamy rozpoznań. H5P pozostaje powiązany.
+
+15. Hasvik E, Haugen AJ, Grøvle L. Pinprick and Light Touch Are Adequate to Establish Sensory Dysfunction in Patients with Lumbar Radicular Pain and Disc Herniation. Clin Orthop Relat Res. 2021;479(4):651–663. [PMID 33394605](https://pubmed.ncbi.nlm.nih.gov/33394605/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8083833/). Norwegia, EN, odczyt 31.12.2026. Parafraza autorska; ćwiczenia syntetyczne.
+
 **Koniec rozdziału 5.3. Czucie dotyku.**
