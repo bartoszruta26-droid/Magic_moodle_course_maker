@@ -121,9 +121,24 @@ W badaniu Delphi Shraim i wsp. [8] uczestniczyło 49 międzynarodowych ekspertó
 
 **Warsztat:** 196/292 ≈ 67,1% cech osiągnęło konsensus według metody badania. Pozostałe 96 nie oznacza liczby błędów klinicznych. Przygotuj metrykę zawierającą rodzaj źródła, przedmiot uzgodnienia, wynik i wymagane dalsze potwierdzenie. Nie wykonuj prób, nie wywołuj bólu i nie dobieraj leczenia.
 
+## 3.6. Stacja H. Zgodność oceniających a niezależne potwierdzenie
+
+W badaniu systemu klasyfikacji mechanizmów bólu w praktyce fizjoterapeutycznej [9] porównywano kategorie przypisane przez przeszkolonych terapeutów z kategoriami wyprowadzonymi z modelu statystycznego wykorzystującego zgromadzone dane. W obliczeniach miar diagnostycznych za punkt odniesienia przyjęto klasyfikację terapeuty. To ważne ograniczenie: zgodność z takim odniesieniem nie oznacza bezpośredniego potwierdzenia biologicznego mechanizmu. Kategorii badanych w tej pracy nie należy również automatycznie utożsamiać z późniejszą terminologią IASP.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| MB37 | Zgodność modelu i terapeuty nazwano dowodem rzeczywistej etiologii. | Określ przyjęty punkt odniesienia. |
+| MB38 | Różne klasyfikacje z różnych lat uznano za identyczne. | Sprawdź definicje i zakres. |
+| MB39 | Wynik uzyskany dla jednej kategorii przypisano wszystkim. | Rozdziel miary dla poszczególnych kategorii. |
+| MB40 | Przeszkolonych oceniających utożsamiono z dowolnymi użytkownikami. | Zachowaj kontekst badania. |
+| MB41 | Statystyczną zgodność nazwano dowodem poprawy zdrowia. | Rozdziel zgodność i wynik zdrowotny. |
+| MB42 | Kartę szkoleniową wykorzystano do rozpoznania u uczestnika. | Ogranicz ćwiczenie do dokumentów. |
+
+**Warsztat:** dwa fikcyjne zespoły opisujące materiał o nieklinicznych kategoriach A, B i C uzgodniły 18 spośród 24 etykiet. Zgodność bezwzględna wynosi 75%. Gdyby część odpowiedzi została uzgodniona przypadkowo, do oszacowania zgodności ponad przypadek potrzeba pełnej tabeli przypisań. Bez niezależnego punktu odniesienia nie możemy ocenić trafności etykiet. Zachowaj odrębne wyniki obu zespołów; nie przeprowadzaj badania uczestników ani nie ustalaj rozpoznania.
+
 ## 4. Ćwiczenie interaktywne H5P
 
-[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D, E, F i G. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
+[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D, E, F, G i H. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
 
 ## Źródła
 
@@ -140,5 +155,7 @@ W badaniu Delphi Shraim i wsp. [8] uczestniczyło 49 międzynarodowych ekspertó
 7. Methods to discriminate between mechanism-based categories of pain experienced in the musculoskeletal system: a systematic review. [PMID 33136983](https://pubmed.ncbi.nlm.nih.gov/33136983/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi walidacji niniejszych kart.
 
 8. Shraim MA, Sluka KA, Sterling M i wsp. Features and methods to discriminate between mechanism-based categories of pain experienced in the musculoskeletal system: a Delphi expert consensus study. Pain. 2022;163(9):1812–1828. [PMID 35319501](https://pubmed.ncbi.nlm.nih.gov/35319501/), DOI 10.1097/j.pain.0000000000002577. Odczyt 31.12.2026; parafraza bez reprodukcji listy cech.
+
+9. Validation of a pain mechanism classification system (PMCS) in physical therapy practice. [PMID 27582618](https://pubmed.ncbi.nlm.nih.gov/27582618/). Odczyt abstraktu 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi walidacji tych scenariuszy.
 
 Wymagana niezależna recenzja kliniczna i pedagogiczna. Grafika i przypadki autorskie; nie wykorzystują danych pacjentów.
