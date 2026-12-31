@@ -276,6 +276,21 @@ Wybierz dwie karty. Napisz dwa krótkie akapity porównujące wersję [polską][
 [12]: https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 [13]: https://www.vatican.va/content/john-paul-ii/la/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 
+## 19. Pracownia M: trwałość pojęć i uzasadnienie interpretacji
+
+W nr 96 *Fides et ratio* [12] Jan Paweł II podejmuje kwestię trwałej wartości pojęć używanych w definicjach soborowych. W perspektywie dokumentu zmienność języka i kontekstu kulturowego nie przesądza o niemożliwości poznania trwałej prawdy. Potrzeba jednak starannego badania znaczeń i ich związku z treścią. Kursant powinien w eseju rozdzielić wyjaśnienie słowa, interpretację pojęcia oraz argument dotyczący tezy. Nie jest wystarczające, że dwa teksty używają tego samego wyrazu: mogą posługiwać się nim w różnych sensach. Podobnie różne słowa mogą przekazywać tę samą myśl. Weryfikacja interpretacji wymaga wskazania rzeczywistych podstaw i pozostaje otwarta na rzeczową korektę.
+
+| Karta | Materiał modelowy | Kierunek rozwiązania |
+|---|---|---|
+| M1 | Identyczny termin występuje w tekstach z różnych epok. | Ustal znaczenie w każdym kontekście. |
+| M2 | Dwie wersje językowe wyrażają podobną treść. | Porównaj znaczenia, nie liczbę wyrazów. |
+| M3 | Zmianę słownictwa utożsamiono z obaleniem tezy. | Zbadaj rzeczywistą treść argumentu. |
+| M4 | Pozycję teologiczną nazwano wynikiem pomiaru laboratoryjnego. | Rozróżnij rodzaje uzasadnienia. |
+| M5 | Własną definicję przypisano autorowi źródła. | Zaznacz autorstwo interpretacji. |
+| M6 | Uczestnika oceniono także za osobiste przekonanie. | Oceniaj analizę i argumentację. |
+
+**Warsztat:** wybierz dwa fikcyjne zdania o pojęciu odpowiedzialności, z których jedno dotyczy zobowiązania, drugie przyczynienia się do zdarzenia. Wypisz oba znaczenia, wskaż nieuprawnione utożsamienie i sformułuj jedno neutralne pytanie wyjaśniające. Źródło PL/LA [12,13], odczyt 31.12.2026. Parafraza autorska; oceny i konfiguracja H5P pozostają bez zmian.
+
 ## Bibliografia
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 158–159. https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
