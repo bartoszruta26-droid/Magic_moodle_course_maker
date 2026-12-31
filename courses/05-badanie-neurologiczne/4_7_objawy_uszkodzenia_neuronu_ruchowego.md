@@ -1240,3 +1240,21 @@ W dwóch fikcyjnych notatkach zapisano kolejno trudność z jedną czynnością 
 [Interaktywna pracownia: cztery pola historii ruchowej](h5p/04_07_cztery_pola_postepu.h5p) – autorska klikana infografika, krótka animacja i trzy pytania z objaśnieniami. Alternatywa tekstowa: karty NR1–6. Pakiet wymaga testu renderowania i dostępności w Moodle. Po dwa punkty za każdą kartę, bez rzeczywistych badań i ocen klinicznych. Niezależna recenzja neurologiczna otwarta.
 
 [17]: https://www.nice.org.uk/guidance/ng42/chapter/recommendations
+
+
+## 26. Pracownia porównania osi czasu opieki i rozpoznania
+
+Falcão de Campos i wsp. [18] opisali kohortę 1405 osób z rozpoznanym stwardnieniem zanikowym bocznym (SLA, ALS) w pięciu ośrodkach z Turcji, Niemiec, Polski i Portugalii. Mediana czasu od pierwszych objawów do rozpoznania wynosiła 11 miesięcy, choć czas do pierwszego kontaktu medycznego różnił się między ośrodkami. Nie jest to zalecany okres oczekiwania ani kryterium rozpoznania. Badano osoby z ustalonym rozpoznaniem, więc wynik nie określa prawdopodobieństwa SLA u osoby z pojedynczym objawem. W świetle NICE NG42 [17] zachowujemy zasadę właściwego kierowania bez zwłoki, nie czekamy na osiągnięcie mediany ani komplet objawów.
+
+| Karta | Dane modelowe | Właściwe rozstrzygnięcie |
+|---|---|---|
+| NR7 | Data pierwszego kontaktu została wpisana jako początek objawów. | Rozdziel daty i źródła. |
+| NR8 | Mediana 11 miesięcy została nazwana terminem zalecanej konsultacji. | To opis kohorty, nie normatywny czas oczekiwania. |
+| NR9 | Podobny czas rozpoznań w ośrodkach uznano za identyczność dróg opieki. | Zachowaj osobne etapy i kontekst. |
+| NR10 | Wczesny kontakt przypisano automatycznie jako przyczynę opóźnienia. | Nie utożsamiaj związku statystycznego z przyczyną. |
+| NR11 | Jedno zgłoszenie potraktowano jako potwierdzenie rozpoznania. | Zachowaj status i potrzebę właściwej oceny. |
+| NR12 | W realnym zagrożeniu oddychania oczekuje się na termin wizyty. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** w fikcyjnej karcie zapisano początek zgłoszonej trudności 1 lutego, pierwszy kontakt 1 marca, kontakt specjalistyczny 1 kwietnia. Rozróżnij odcinki czasu i wskaż nieustalone elementy. Nie obliczaj ryzyka indywidualnej choroby. Nie wykonuj rzeczywistych badań. H5P pozostaje powiązany.
+
+[18] Falcão de Campos C, Gromicho M, Uysal H i wsp. Trends in the diagnostic delay and pathway for amyotrophic lateral sclerosis patients across different countries. Front Neurol. 2023;13:1064619. [PMID 36733448](https://pubmed.ncbi.nlm.nih.gov/36733448/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9886675/), DOI 10.3389/fneur.2022.1064619. EN, w tym WUM, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja neurologiczna otwarta.
