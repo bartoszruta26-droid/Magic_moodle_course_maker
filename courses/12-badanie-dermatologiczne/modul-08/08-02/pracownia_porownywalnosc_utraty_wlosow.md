@@ -148,9 +148,24 @@ Klassen i wsp. [8] przedstawili opracowanie HAIR-Q, narzędzia pomiarowego dotyc
 
 **Ćwiczenie:** dwa fikcyjne zapisy zawierają opis obrazu oraz relację o satysfakcji. Zestaw ich daty i zakresy bez tworzenia wspólnej skali ani interpretowania rozbieżności jako diagnozy. H5P pozostaje powiązany.
 
+## 3.7. Stacja I — częstość użycia instrumentu a jego właściwości
+
+Darchini-Maragheh, Tang i Sinclair [9] w przeglądzie rozpoznawczym dotyczącym łysienia androgenowego uwzględnili 315 badań i zidentyfikowali 12 instrumentów opartych na ocenie klinicysty. Zastosowanie takich instrumentów odnotowano w 163 spośród 315 badań oraz 45 spośród 145 prób klinicznych. Autorzy wskazali niejednolitość pomiarów i małe wykorzystanie relacji pacjentów. Częstość stosowania instrumentu nie potwierdza jego trafności, przydatności w każdej populacji ani zdolności odróżniania przyczyn utraty włosów. Przegląd rozpoznawczy mapuje dowody, nie ustanawia indywidualnej diagnozy.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UW49 | 315 badań nazwano liczbą przyrządów. | Rozdziel publikacje i instrumenty. |
+| UW50 | Odsetek 45/145 przypisano całemu zbiorowi. | Zachowaj mianownik prób klinicznych. |
+| UW51 | Popularność skali uznano za dowód jej trafności. | Oddziel użycie od właściwości pomiarowych. |
+| UW52 | Ocenę wyglądu utożsamiono z relacją o jakości życia. | Zachowaj różne domeny. |
+| UW53 | Narzędzie z badania skopiowano bez licencji. | Zastosuj odsyłacz i autorskie karty. |
+| UW54 | Opis dokumentacyjny nazwano rozpoznaniem. | Pozostaw ocenę kliniczną właściwemu specjaliście. |
+
+**Ćwiczenie:** 163/315 ≈ 51,7%; 45/145 ≈ 31,0%. Różnica wynosi około 20,7 punktu procentowego, ale zbiory nie są niezależne. To częstość zastosowania instrumentów, nie skuteczność leczenia. Nie badaj osób ani nie reprodukuj skal. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW48. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW54. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Prowadzący przyznaje po dwa punkty za poprawną identyfikację pola, wskazanie ograniczenia, zachowanie jednostki, neutralne przekazanie i ochronę prywatności. Uczeń poprawia błędną interpretację w tym samym fikcyjnym raporcie. Nie dołącza prawdziwych danych medycznych. Rozdział uzupełniający rozwijamy do 2500–3500 słów, minimum połowę przeznaczając na praktykę. Niezależna recenzja dermatologiczna pozostaje otwarta.
 
@@ -172,3 +187,5 @@ EN, odczyt abstraktów 31.12.2026. Parafrazy, karty, diagram i animacja autorski
 7. He W, Tang J, Pan J i wsp. Development of a New Grading Scale for Evaluating Overall Hair Density. J Cosmet Dermatol. 2026;25(2):e70710. [PMID 41652813](https://pubmed.ncbi.nlm.nih.gov/41652813/), DOI 10.1111/jocd.70710. Chiny, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 8. Klassen AF, Mansouri J, Kaur M i wsp. Development and validation of a patient-reported outcome measure for hair loss treatment: The HAIR-Q. J Cosmet Dermatol. 2024;23(11):3705–3715. [PMID 39013033](https://pubmed.ncbi.nlm.nih.gov/39013033/), DOI 10.1111/jocd.16465. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. Darchini-Maragheh E, Tang GT, Sinclair R. Outcome measure instruments for the assessment and treatment of androgenetic alopecia: a scoping review. Clin Exp Dermatol. 2026;51(12):2227–2232. [PMID 42335872](https://pubmed.ncbi.nlm.nih.gov/42335872/), DOI 10.1093/ced/llag267. Australia, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
