@@ -1030,4 +1030,21 @@ Ocena zadania powinna uwzględniać poprawność rozumowania, bezpieczeństwo pa
 
 ---
 
+## 28. Pracownia dokumentacyjna — liczba oznaczeń a liczba pacjentów
+
+Badanie dotyczące interferencji oznaczeń metodą elektrochemiluminescencyjną [12] opisywało dane z lat 2019–2023. W analizowanym zbiorze u 283 spośród 124 615 osób wystąpiło podejrzenie interferencji wymagające dalszego wyjaśnienia. Raportowano osobne liczby oznaczeń TSH, FT4 i FT3 oraz potwierdzonych przypadków interferencji. Mianowniki nie były jednakowe. Nie należy dzielić liczby odnotowanych przypadków danego oznaczenia przez dowolną liczbę osób lub wszystkich badań, a tym bardziej przedstawiać wyniku jako uniwersalnej częstości problemu dla wszystkich metod. Badanie dotyczy określonej platformy i sposobu wykrywania rozbieżności. Rozbieżność jest sygnałem do specjalistycznego wyjaśnienia, nie dowodem określonej interferencji.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| TR1 | Podejrzenie interferencji nazwano potwierdzeniem. | Rozdziel etapy oceny. |
+| TR2 | Wszystkie oznaczenia traktowano jako różnych pacjentów. | Zachowaj jednostkę i możliwe powtórzenia. |
+| TR3 | Wynik jednej metody rozszerzono na każdą platformę. | Wskaż ograniczenia zastosowania. |
+| TR4 | Nieudokumentowaną metodę zastąpiono domysłem. | Zapisz brak informacji. |
+| TR5 | Niski wskaźnik grupowy uznano za wykluczenie problemu jednostkowego. | Zachowaj poziom wnioskowania. |
+| TR6 | Faktyczne nagłe zagrożenie ma czekać na wyjaśnienie rozbieżności. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** zestaw fikcyjne metryki trzech oznaczeń: nazwa zmiennej, identyfikator metody, źródło dokumentu, czas i status. W 20 kartach 16 ma nazwę metody i 12 datę, oba pola zawiera 10 kart. Kompletność obu wynosi 50%. Nie są to dane pacjentów ani częstość zaburzeń. Nie pobieraj próbek, nie testuj interferencji i nie zmieniaj leczenia.
+
+12. **Interference in thyroid function tests using the electrochemiluminescence immunoassay.** [PMID 41871538](https://pubmed.ncbi.nlm.nih.gov/41871538/), odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Niezależna recenzja kliniczna otwarta.
+
 **Zastrzeżenie końcowe:** Materiał służy edukacji. Nie zastępuje konsultacji lekarskiej, pełnych wytycznych ani indywidualnej oceny klinicznej. W razie podejrzenia stanu nagłego należy wdrożyć właściwe postępowanie ratunkowe, a nie kontynuować planową diagnostykę.
