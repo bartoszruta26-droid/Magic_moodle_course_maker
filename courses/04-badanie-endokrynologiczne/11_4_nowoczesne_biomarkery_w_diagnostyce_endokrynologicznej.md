@@ -100,6 +100,34 @@ W zasobie FDA/NIH BEST [6] wyjaśniono, że potwierdzenie biomarkera jako zwalid
 
 [H5P: cztery pola biomarkera](h5p/11_04_cztery_pola_opisu_biomarkera.h5p) — trzy pytania decyzyjne z objaśnieniami i animacja czterech etapów. Odpowiednik tekstowy: BM1–BM6. Pakiet content-only wymaga bibliotek z manifestu; import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
+## 6. Stacja F. Prognostyczny czy predykcyjny?
+
+FDA/NIH BEST [7] wskazuje, że obserwacja różnic między osobami otrzymującymi jedną terapię zwykle nie rozstrzyga, czy marker różnicuje efekt tej terapii. Potrzeba porównania efektu interwencji z kontrolą w grupach wyodrębnionych według markera, z uwzględnieniem niepewności.
+
+### Arkusz czterech pól
+
+Fikcyjny, abstrakcyjny wynik Y w punktach; wyższy wynik jest korzystniejszy wyłącznie w tym ćwiczeniu. A i B to anonimowe strategie matematyczne, nie leczenie ani rzeczywisty test.
+
+| Zbiór | Marker | A | B | Różnica A − B |
+|---|---|---:|---:|---:|
+| I | X+ | 74 | 64 | 10 |
+| I | X− | 54 | 44 | 10 |
+| II | X+ | 74 | 54 | 20 |
+| II | X− | 54 | 54 | 0 |
+
+W zbiorze I kontrast różnic wynosi 10 − 10 = 0 punktów, w II 20 − 0 = 20 punktów. W pierwszym przykładzie status X wiąże się z poziomem Y, ale nie z dodatkową różnicą A względem B. W drugim należy zbadać potencjalne zróżnicowanie efektu. Same średnie bez liczebności, rozrzutu i projektu badania nie potwierdzają interakcji.
+
+| Karta | Błąd w podsumowaniu | Korekta |
+|---|---|---|
+| PR1 | Opisano wyłącznie grupę A. | Brakuje porównania. |
+| PR2 | W zbiorze I ogłoszono różne efekty A. | Oblicz kontrasty wewnątrz podgrup. |
+| PR3 | 20 punktów nazwano istotnością statystyczną. | Brakuje miary niepewności. |
+| PR4 | Wynik syntetyczny przeniesiono na tarczycę. | Brak danych klinicznych. |
+| PR5 | Dwa progi markera uznano za wymienne. | Ustal wersję definicji grup. |
+| PR6 | Wybrany po analizie podział nazwano wcześniej zaplanowanym. | Sprawdź plan i chronologię. |
+
+Zaliczenie: dwa poprawne kontrasty, sześć uwag i jedno zdanie o ograniczeniach. Żadnego wniosku o indywidualnym leczeniu, rozpoznaniu lub przydatności rzeczywistego panelu.
+
 ## Bibliografia
 
 1. FDA/NIH Biomarker Working Group. [BEST: Validation](https://www.ncbi.nlm.nih.gov/books/NBK464453/).
@@ -109,5 +137,7 @@ W zasobie FDA/NIH BEST [6] wyjaśniono, że potwierdzenie biomarkera jako zwalid
 5. ENETS. [Guidelines and Standards of Care](https://www.enets.org/guidelines.html).
 
 6. FDA/NIH Biomarker Working Group. [BEST: Validated Surrogate Endpoint](https://www.ncbi.nlm.nih.gov/books/NBK453484/). EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
+7. FDA/NIH Biomarker Working Group. [BEST: Understanding Prognostic versus Predictive Biomarkers](https://www.ncbi.nlm.nih.gov/books/NBK402284/). EN, odczyt 31.12.2026, odsyłacz do źródła i autorskie liczby.
 
 Dostęp 25.12.2026. Do recenzji klinicznej i próby importu Moodle.
