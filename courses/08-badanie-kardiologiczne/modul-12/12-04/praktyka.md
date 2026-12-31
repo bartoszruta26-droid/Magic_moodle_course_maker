@@ -71,11 +71,26 @@ W wytycznych ESC z 2024 r. dotyczących migotania przedsionków [3] rozróżnia 
 
 **Warsztat:** przygotuj cztery fikcyjne metryki, w których oznaczysz rodzaj sygnału, czas, status potwierdzenia i ograniczenie. Rozdziel opis alertu od zweryfikowanego raportu. Wśród 12 kart osiem zawiera nazwę metody i pięć potwierdzony czas; oba pola mają cztery. Kompletność obu: 4/12 = 33,3%; co najmniej jedno: 9/12 = 75%. To wskaźnik kompletności dokumentacji, nie skuteczności wykrywania arytmii. Nie wykorzystuj realnych danych urządzeń ani nie dokonuj interpretacji klinicznej.
 
+## Stanowisko E. Mianowniki, opóźnienie i kompletność obserwacji
+
+W Apple Heart Study [4] zrekrutowano 419 297 uczestników, z których 2161 otrzymało powiadomienie o nieregularnym tętnie. W analizowalnych późniejszych zapisach EKG pochodzących od 450 osób stwierdzono migotanie przedsionków u 34% tej podgrupy. Odrębnym pytaniem była zgodność kolejnego alertu z równocześnie rejestrowanym EKG. Nie można zatem utożsamiać proporcji osób powiadomionych, odsetka późniejszych potwierdzeń w wybranej podgrupie i wartości predykcyjnej alertu podczas równoczesnej obserwacji. Brak późniejszego zapisu nie oznacza braku arytmii. Wynik dotyczy określonej metody, urządzenia i projektu, nie wszystkich urządzeń ani indywidualnej diagnozy.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| DS19 | Liczbę powiadomionych nazwano liczbą potwierdzonych rozpoznań. | Rozdziel etapy. |
+| DS20 | Mianownikiem odsetka potwierdzeń uczyniono wszystkich uczestników. | Zachowaj podgrupę z analizowalnym zapisem. |
+| DS21 | Późniejsze EKG potraktowano jako równoczesne z pierwszym alertem. | Oznacz odrębne czasowo źródła. |
+| DS22 | Braki obserwacji opisano jako wyniki ujemne. | Zachowaj status nieustalony. |
+| DS23 | Wynik jednego urządzenia rozszerzono na wszystkie algorytmy. | Wskaż ograniczenie metody. |
+| DS24 | Nagłe rzeczywiste dolegliwości mają czekać na wynik urządzenia. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** 2161/419297 ≈ 0,52% uczestników otrzymało alert, natomiast 450/2161 ≈ 20,8% powiadomionych dostarczyło analizowalny późniejszy zapis. To dwa odmienne wskaźniki procesu, nie czułość diagnostyczna. Sporządź metrykę etapu, mianownika, źródła i ograniczeń wniosku. Nie wykorzystuj realnych danych urządzeń, nie wykonuj badań i nie dobieraj leczenia.
+
 ## Warsztat podsumowujący
 
 W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz kompletność obu pól (37,5%) i liczbę kart z przynajmniej jednym polem (12). Nie jest to miara trafności klinicznej ani wynik badania pacjentów. Przygotuj notę dla fikcyjnego zespołu zawierającą pytanie, źródło, wynik i ograniczenie. Nie wykorzystuj prawdziwych danych medycznych, genetycznych ani rodzinnych.
 
-[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS18. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
+[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS24. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
@@ -84,3 +99,5 @@ W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz komplet
 2. Arbelo E i wsp. 2023 ESC Guidelines for the management of cardiomyopathies. Eur Heart J. 2023;44:3503–3626. [Wytyczne, rozdział 6.8](https://academic.oup.com/eurheartj/article/44/37/3503/7246608), DOI 10.1093/eurheartj/ehad194. Odczyt 31.12.2026, EN; parafraza autorska; scenariusze syntetyczne. Sprawdzić aktualizacje przed użyciem.
 
 3. Van Gelder IC, Rienstra M, Bunting KV i wsp. 2024 ESC Guidelines for the management of atrial fibrillation developed in collaboration with EACTS. Eur Heart J. 2024;45:3314–3414. [Wytyczne, rozdziały 3.2 i 10](https://academic.oup.com/eurheartj/article/45/36/3314/7738779), DOI 10.1093/eurheartj/ehae176. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Sprawdzić aktualizacje przed użyciem.
+
+4. Perez MV, Mahaffey KW, Hedlin H i wsp. Large-Scale Assessment of a Smartwatch to Identify Atrial Fibrillation. N Engl J Med. 2019;381:1909–1917. [PMID 31722151](https://pubmed.ncbi.nlm.nih.gov/31722151/), DOI 10.1056/NEJMoa1901183. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
