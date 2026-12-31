@@ -1212,6 +1212,21 @@ D. Zastąpić badanie ostrym bodźcem bez zgody
 
 ---
 
+### Pracownia dokumentacyjna: poziom opisany a lokalizacja ustalona w obrazowaniu (20 minut)
+
+Retrospektywna seria Hellmanna i współpracowników z dwóch ośrodków obejmowała 12 wybranych osób, u których wystąpił piersiowy poziom zaburzeń czucia z niedowładem kończyn dolnych, a pierwsze obrazowanie odcinka piersiowego nie wyjaśniło objawów. W późniejszej diagnostyce stwierdzono zmiany w odcinku szyjnym rdzenia lub mózgu; osiem osób miało zmianę uciskową, cztery demielinizacyjną [20]. To celowo dobrana grupa, nie reprezentatywna próba wszystkich osób ze zmianami czucia. Wynik pokazuje możliwość rozbieżności, a nie jej częstość w populacji.
+
+| Fikcyjna karta | Oczekiwany element notatki |
+|---|---|
+| A. Zgłoszenie „od klatki w dół”, bez ustalonej granicy | Przytoczyć relację, odróżnić od wyniku badania. |
+| B. W raporcie obrazowym brak zmiany w opisywanym obszarze | Zaznaczyć zakres badania, nie wykluczać wszystkich przyczyn. |
+| C. Dwie mapy z różnymi oznaczeniami strony | Nie scalać bez wyjaśnienia legendy i autora. |
+| D. Opis poziomu i opis zmiany pochodzą z różnych dat | Zachować chronologię. |
+| E. W publikacji 8 z 12 osób miało ucisk | Udział w wybranej serii nie jest ryzykiem u nowej osoby. |
+| F. Brak danych o późniejszej ocenie | Odnotować niewiadomą, nie dopisywać rozpoznania. |
+
+W arkuszu kursanci zapisują: źródło, obszar, datę, granicę wniosku. Obliczenie 8/12 = 66,7% dotyczy jedynie tej wyselekcjonowanej serii; nie służy obliczaniu prawdopodobieństwa ucisku u pacjenta. Oceniający sprawdza poprawność komunikatu oraz oddzielenie opisu od hipotezy. Bez wykonywania badań na uczestnikach; w razie rzeczywistych nagłych objawów należy korzystać z pilnej pomocy medycznej.
+
 ## 21. Bibliografia i źródła
 
 1. Sánchez JR, Asuncion RMD. Neurologic Exam. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; aktualizacja 13 grudnia 2025. National Center for Biotechnology Information.  
@@ -1268,6 +1283,8 @@ D. Zastąpić badanie ostrym bodźcem bez zgody
 
 18. NICE. [NG127, Recommendations for adults aged over 16](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), EN, odczyt 28.12.2026.
 19. ASIA/ISCoS. [ISNCSCI Worksheet, 9th edition 2026](https://asia-spinalinjury.org/wp-content/uploads/2026/07/ASIA-ISCOS-Worksheet-Both-Sides_11_2026.pdf), EN, CC BY-NC-ND 4.0; odsyłacz do oficjalnego arkusza, bez reprodukcji; odczyt 28.12.2026.
+
+20. Hellmann MA, Djaldetti R, Luckman J, Dabby R. Thoracic sensory level as a false localizing sign in cervical spinal cord and brain lesions. Clin Neurol Neurosurg. 2013;115(1):54–6. [PMID 22575059](https://pubmed.ncbi.nlm.nih.gov/22575059/). Dostęp 31.12.2026.
 
 ### Materiały do nauki obrazowej i praktycznej
 
