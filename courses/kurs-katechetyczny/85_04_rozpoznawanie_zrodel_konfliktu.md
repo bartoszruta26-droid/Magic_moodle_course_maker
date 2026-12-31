@@ -43,7 +43,7 @@ Dwóch studentów analizuje przypadek konfliktu przy planowaniu fikcyjnego wydar
 
 Ocena formacyjna: po dwa punkty za poprawne rozróżnienie faktu i interpretacji, uwzględnienie obu celów, rozpoznanie ograniczeń zgody i bezpieczny następny krok. Nie ocenia się osobistych przekonań ani historii uczestnika.
 
-[H5P — cztery pola opisu konfliktu](h5p/85_04_cztery_pola_opisu_konfliktu.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela i karty KF1–KF36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+[H5P — cztery pola opisu konfliktu](h5p/85_04_cztery_pola_opisu_konfliktu.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela i karty KF1–KF42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
 ## 5. Stacja C — pozorna zgoda a sprawiedliwe rozwiązanie
 
@@ -120,6 +120,21 @@ W *Fratelli tutti* 231–232 [6] Franciszek odróżnia rolę instytucji w budowa
 
 **Warsztat:** opracuj modelową kartę odpowiedzialności przy zmianie daty wydarzenia. Rozróżnij uzgodnienie, komunikację, wykonanie oraz sprawdzenie rezultatu. Nie organizuj rzeczywistych mediacji ani nie odgrywaj przemocy. H5P pozostaje powiązany.
 
+## 10. Stacja H — wykluczenie jako źródło napięć
+
+W *Fratelli tutti* 233–235 [7] Franciszek ukazuje budowanie pokoju w związku z uznawaniem godności i udziału osób ubogich oraz marginalizowanych. Wskazuje, że krzywdzące uogólnienia i długotrwałe wykluczenie sprzyjają napięciom. W dydaktyce stosujemy zasadę rozróżnienia między konkretnym zachowaniem, okolicznościami utrudniającymi udział i godnością człowieka. Uznanie nierównego dostępu nie oznacza usprawiedliwiania przemocy ani przerzucania odpowiedzialności na osobę pokrzywdzoną. Nie organizujemy przymusowego spotkania stron.
+
+| Karta | Modelowa sytuacja | Rozwiązanie |
+|---|---|---|
+| KF37 | Termin spotkania wyklucza część grupy. | Ustal barierę i możliwy dostępny wariant. |
+| KF38 | Nieobecność uznano za brak zainteresowania. | Nie przypisuj intencji bez danych. |
+| KF39 | Trudność finansową nazwano wadą charakteru. | Rozdziel okoliczność i godność. |
+| KF40 | Formularz jest dostępny tylko w jednej trudnej formie. | Zapewnij równoważny sposób przekazania potrzeb. |
+| KF41 | Zgłoszenie krzywdy potraktowano jako zagrożenie dla reputacji grupy. | Nie utrudniaj ochrony i właściwego zgłoszenia. |
+| KF42 | W realnym zagrożeniu oczekuje się na zgodę wspólnoty. | Natychmiast uzyskaj właściwą pomoc. |
+
+**Warsztat:** opracuj modelowy opis zmiany organizacyjnej z trzema polami: bariera, zgłoszona potrzeba i możliwa korekta. Sprawdź, czy rozwiązanie szanuje prawo odmowy i nie wymaga prywatnych zwierzeń. Nie prowadź realnej mediacji. Oceniaj adekwatność rozwiązania, nie osobiste przekonania uczestnika. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. *Fratelli tutti*, 226–229. 2020. [Tekst polski](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze, diagram i animacja własne.
@@ -133,3 +148,5 @@ W *Fratelli tutti* 231–232 [6] Franciszek odróżnia rolę instytucji w budowa
 5. Franciszek. *Fratelli tutti*, 246–249. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne, recenzja otwarta.
 
 6. Franciszek. [Fratelli tutti, 231–232](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusz fikcyjny, recenzja teologiczna i pedagogiczna otwarta.
+
+7. Franciszek. [Fratelli tutti, 233–235](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i pedagogiczna otwarta.
