@@ -61,9 +61,24 @@ Publikacja Kosek i wsp. [3] przedstawia kryteria kliniczne i stopniowanie przewl
 
 **Warsztat:** przygotuj trzy modelowe zdania: relacja osoby, hipoteza mechanizmu i zakres potrzebnego potwierdzenia. Oceniający sprawdza, czy nie wprowadzono rozpoznania, którego karta nie dokumentuje. Nie wykonuj prób na osobach, nie wywołuj bólu ani nie wybieraj sposobu leczenia. Cel dalszej rozbudowy 2500–3500 słów; H5P pozostaje powiązany.
 
+## 3.2. Stacja D. Cecha nieswoista i błąd logiczny
+
+Kosek [5] w przeglądzie z 2024 r. zwraca uwagę, że nadwrażliwość bólowa może towarzyszyć bólowi nocyplastycznemu, ale nie jest dla niego swoista. Wniosek oparty na cesze wspólnej dla kilku zjawisk wymaga dodatkowego uzasadnienia. Uczestnik odróżnia takie cechy od definicji mechanizmu oraz od wyniku niezależnej oceny klinicznej. W fikcyjnym archiwum możemy opisać, jakie pojęcia stosuje autor raportu, lecz nie nadajemy rozpoznania na podstawie samych kart.
+
+| Karta | Materiał do oceny | Model odpowiedzi |
+|---|---|---|
+| MB13 | „Cecha występuje często” przepisano jako „cecha występuje wyłącznie w tej kategorii”. | Częstość nie dowodzi swoistości. |
+| MB14 | Autor zapisał dwa możliwe mechanizmy. | Zachowaj obie hipotezy i wskazany stopień pewności. |
+| MB15 | Przegląd literatury potraktowano jak badanie konkretnej osoby. | Oddziel rodzaj publikacji od informacji indywidualnej. |
+| MB16 | Brak opisu nadwrażliwości nazwano dowodem jej nieobecności. | Brak danych nie jest wynikiem ujemnym. |
+| MB17 | Termin mechanizmu zamieniono na nazwę jednej choroby. | Rozróżnij klasyfikację i rozpoznanie. |
+| MB18 | Z karty usunięto wypowiedź o dolegliwościach, ponieważ nie pasowała do hipotezy. | Zachowaj relację i niepewność. |
+
+**Ćwiczenie liczbowe:** w sztucznym archiwum 24 kart, 8 z hipotezą A ma wspólną cechę X, a 7 z hipotezą B również zawiera X. Nie podano liczebności grup A i B ani sposobu przypisania hipotez. Czy można obliczyć swoistość? Nie. Brakuje niezależnego punktu odniesienia, kompletu danych i ustalonych mianowników. To przykład logiki porównania, nie wynik badania pacjentów. Nie wykonujemy żadnych prób sensorycznych.
+
 ## 4. Ćwiczenie interaktywne H5P
 
-[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A i C. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
+[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C i D. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
 
 ## Źródła
 
@@ -72,5 +87,7 @@ Publikacja Kosek i wsp. [3] przedstawia kryteria kliniczne i stopniowanie przewl
 
 3. Kosek E, Clauw D, Nijs J i wsp. Chronic nociplastic pain affecting the musculoskeletal system: clinical criteria and grading system. Pain. 2021;162(11):2629–2634. [PMID 33974577](https://pubmed.ncbi.nlm.nih.gov/33974577/), DOI 10.1097/j.pain.0000000000002324. Odczyt 31.12.2026.
 4. Nociplastic Pain Criteria or Recognition of Central Sensitization? Pain Phenotyping in the Past, Present and Future. [PMID 34361986](https://pubmed.ncbi.nlm.nih.gov/34361986/), DOI 10.3390/jcm10153203. Odczyt 31.12.2026.
+
+5. Kosek E. The concept of nociplastic pain-where to from here? Pain. 2024;165(11S):S50–S57. [PMID 39560415](https://pubmed.ncbi.nlm.nih.gov/39560415/), DOI 10.1097/j.pain.0000000000003305. Odczyt 31.12.2026. Przegląd, nie walidacja kart ani źródło ich fikcyjnych danych.
 
 Wymagana niezależna recenzja kliniczna i pedagogiczna. Grafika i przypadki autorskie; nie wykorzystują danych pacjentów.
