@@ -305,6 +305,21 @@ W *Fides et ratio*, nr 89 [13], Jan Paweł II krytykuje redukcję wyborów do do
 
 **Autokontrola:** w fikcyjnej grupie 12 osób osiem wybiera propozycję A. Wynik wynosi 66,7% głosów; nie rozstrzyga samodzielnie moralnej wartości działania. Zapisz osobno regułę proceduralną, opis wyniku i przesłankę normatywną, której należałoby bronić. Nie zmieniaj limitu 1000 słów, rubryki ani wagi zadania. H5P pozostaje powiązany.
 
+## 19. Pracownia: prawda i wolność w rekonstrukcji argumentu
+
+W *Fides et ratio*, nr 90 [14], Jan Paweł II przedstawia krytykę nihilizmu, wiążąc w katolickiej perspektywie filozoficzną refleksję nad bytem, prawdą, godnością człowieka i wolnością. W eseju warto odróżnić definicję stanowiska, uzasadnienie jego krytyki i wniosek dotyczący życia moralnego. Nie wynika z tego, że każda osoba wyrażająca wątpliwość wobec argumentu traci godność lub nie jest zdolna do racjonalnej rozmowy. Rekonstrukcja źródła i własna refleksja powinny mieć jawne granice.
+
+| Karta | Modelowy zapis w eseju | Korekta |
+|---|---|---|
+| A59 | Wątpliwość wobec pojedynczej przesłanki uznano za nihilizm. | Rozróżnij tezę i zakres negacji. |
+| A60 | Krytykę poglądu zastąpiono osądem osoby. | Wskaż przedmiot argumentacji. |
+| A61 | Prawdziwość stwierdzono na podstawie samego przekonania autora. | Przedstaw przesłanki. |
+| A62 | Własną ocenę wolności przypisano encyklice. | Oznacz interpretację. |
+| A63 | Wniosek moralny sformułowano bez objaśnienia przejścia od przesłanek. | Uzupełnij tok rozumowania. |
+| A64 | Zaliczenie uzależniono od deklaracji religijnej. | Oceniaj jakość argumentacji. |
+
+**Autokontrola:** przygotuj trzy zdania o fikcyjnym sporze filozoficznym: definicję tezy, parafrazę uzasadnienia i własne zastrzeżenie. Sprawdź, czy żadne zdanie nie przypisuje rozmówcy poglądu, którego nie wyraził. Nie zmieniamy limitu 1000 słów, wagi ani rubryki. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
@@ -329,5 +344,7 @@ W *Fides et ratio*, nr 89 [13], Jan Paweł II krytykuje redukcję wyborów do do
 12. Jan Paweł II. [Fides et ratio, nr 88](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 13. Jan Paweł II. [Fides et ratio, nr 89](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+14. Jan Paweł II. [Fides et ratio, nr 90](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
 
 **Status:** brak niezależnej recenzji i testu importu Moodle; diagram ma opis alternatywny.
