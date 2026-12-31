@@ -1157,6 +1157,21 @@ W dwunastu modelowych kartach dziesięć wskazuje zakres zadania, osiem podaje o
 
 [H5P: cztery pola opisu koordynacji](h5p/06_04_cztery_pola_opisu_koordynacji.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnym feedbackiem; wspólny autorski schemat graficzny. Tabela stanowi alternatywę tekstową. Pakiet content-only do pilotażu, bez potwierdzenia renderowania i importu Moodle.
 
+## 24b. Pracownia: pojedyncza pozycja skali a zmienność pełnego wyniku
+
+Badanie podłużne [PMID 38822840](https://pubmed.ncbi.nlm.nih.gov/38822840/) z 2024 r. objęło 850 osób z czterech kohort ataksji rdzeniowo-móżdżkowych i 3431 obserwacji. Autorzy analizowali zróżnicowane tempo zmian skali SARA i poszczególnych jej elementów. Wkład elementów dotyczących chodu, postawy i kończyn nie był jednakowy na każdym etapie choroby. W badanych populacjach nie znaleziono jednej modyfikacji struktury skali, która polepszałaby jej zdolność wykrywania zmian we wszystkich grupach. Nie oznacza to, że można samodzielnie usuwać pozycje, zmieniać ich punktację lub wyznaczać indywidualne rokowanie na podstawie pojedynczego wyniku.
+
+| Karta | Materiał modelowy | Kierunek rozwiązania |
+|---|---|---|
+| KD7 | 3431 obserwacji nazwano liczbą niezależnych osób. | Odróżnij obserwacje i uczestników. |
+| KD8 | Wynik jednej pozycji utożsamiono z pełną skalą. | Zachowaj rzeczywisty zakres oceny. |
+| KD9 | Wniosek dotyczący jednego stadium przeniesiono na wszystkie. | Sprawdź badany etap i populację. |
+| KD10 | Brak zmiany w jednej pozycji uznano za dowód braku jakiejkolwiek progresji. | Rozróżnij cechę pomiarową i stan osoby. |
+| KD11 | Zmianę struktury narzędzia nazwano automatycznie zwalidowaną. | Nie modyfikuj skali w ćwiczeniu. |
+| KD12 | Pojedynczy wynik ma stanowić indywidualną prognozę. | Zachowaj ograniczenia wnioskowania. |
+
+**Warsztat:** przygotuj osiem fikcyjnych rekordów z czterech symbolicznych identyfikatorów, po dwa dla każdego. Liczba obserwacji wynosi osiem, a liczba osób w modelu cztery. Nie są to dane medyczne ani wyniki SARA. Zapisz zakres, czas, wersję i ograniczenia każdego dokumentu. Nie wykonujemy prób na uczestnikach ani nie przyznajemy punktów klinicznych. H5P pozostaje powiązany. Źródło EN, odczyt 31.12.2026; parafraza bez reprodukcji skali, recenzja neurologiczna otwarta.
+
 ## 25. Bibliografia i materiały źródłowe
 
 1. National Institutes of Health, National Database for Autism Research / NDA. **Scale for the Assessment and Rating of Ataxia (SARA), data structure and item definitions.**  
