@@ -1,55 +1,74 @@
 # 1.3.3. Straż Pożarna
 
-*Rozdział szczegółowy (podrozdział) tematu 1.3 — Instytucje i służby ochrony pracy oraz ochrony środowiska*
+> MED.10, temat 1.3. Materiał do niezależnego przeglądu BHP i ochrony przeciwpożarowej. Nie zastępuje instrukcji bezpieczeństwa pożarowego obiektu, szkolenia stanowiskowego, decyzji właściwego organu ani kwalifikacji zawodowej. Pracujemy na fikcyjnych dokumentach. Nie wzniecamy ognia, nie uruchamiamy alarmów i nie przeprowadzamy rzeczywistych akcji ratowniczych.
 
-## Dlaczego to ważne
+## 1. Rola Państwowej Straży Pożarnej
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Ustawa o Państwowej Straży Pożarnej [1], art. 1, określa PSP jako zawodową formację realizującą zadania związane z pożarami, klęskami żywiołowymi i innymi miejscowymi zagrożeniami. Wśród jej zadań znajduje się rozpoznawanie zagrożeń i prowadzenie działań ratowniczych. Dla osoby wykonującej masaż kwestia ta dotyczy organizacji bezpiecznego miejsca pracy, ochrony osób korzystających z gabinetu oraz właściwej współpracy z odpowiedzialnymi służbami. Nie oznacza nabycia uprawnień strażaka, rzeczoznawcy ani osoby upoważnionej do kontroli.
 
-## Istota zagadnienia — ujęcie systematyczne
+Przed rozpoczęciem pracy znaczenie mają aktualne zasady obowiązujące w danym budynku. Zakres obowiązków administratora, pracodawcy, pracownika i właściwych organów nie jest identyczny. Lokal usługowy, placówka medyczna i duży obiekt publiczny mogą mieć różne uwarunkowania. Materiał szkoleniowy nie jest decyzją dopuszczającą obiekt do użytkowania. Zmiana wystroju, układu wyposażenia lub przeznaczenia pomieszczeń może wymagać wyjaśnienia przez osoby kompetentne.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+| Pole | Co rozróżniamy | Przykład fikcyjny |
+|---|---|---|
+| Miejsce | Adres, kondygnacja, pomieszczenie | Pokój oznaczony innym numerem w dwu planach |
+| Zagrożenie | Obserwacja, zgłoszenie, niewiadoma | Relacja o dymie, nieustalone źródło |
+| Osoby | Dostępność pomocy i informacja o osobach | Potrzeba wsparcia w bezpiecznym wyjściu |
+| Status | Alarmowanie, przekazanie, potwierdzenie | Zgłoszenie przyjęte, dalsze ustalenia otwarte |
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+## 2. Priorytety bezpieczeństwa i komunikacja
 
-## Metodyka postępowania — krok po kroku
+Informacja KG PSP dotycząca pożarów [2] wskazuje na konieczność niezwłocznego zaalarmowania zagrożonych osób i wezwania pomocy pod numerem 112. W rzeczywistej sytuacji nie należy tracić czasu na kompletowanie szkoleniowego formularza. Należy kierować się bezpieczeństwem ludzi, zaleceniami operatora i służb oraz właściwą instrukcją ewakuacji obiektu; nie wracać do zagrożonego pomieszczenia po przedmioty ani nie narażać się na zadymienie. Oficjalne zalecenia dotyczące ewakuacji [3] są uzupełnieniem szkolenia stanowiskowego.
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+Gabinet masażu może przyjmować osoby z różnymi potrzebami komunikacyjnymi lub ruchowymi. Nie wolno zakładać, że każdy w jednakowy sposób odczyta oznaczenia, usłyszy komunikat lub samodzielnie pokona drogę wyjścia. Planowanie dostępności i pomocy wymaga wiedzy o obiekcie oraz odpowiednio przygotowanego personelu. W ćwiczeniu nie wykonujemy transferów osób, nie blokujemy wyjść i nie odtwarzamy zadymienia.
 
-## Scenariusz sytuacyjny (studium przypadku)
+```mermaid
+flowchart TD
+ A[Zgloszenie zagrozenia] --> B[Alarmowanie i pomoc 112]
+ B --> C[Bezpieczenstwo ludzi zgodnie z instrukcja]
+ C --> D[Przekazanie potwierdzonych informacji sluzbom]
+ D --> E[Dokumentacja po zapewnieniu bezpieczenstwa]
+```
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+Alternatywa tekstowa: w rzeczywistym zagrożeniu alarmowanie i wezwanie pomocy mają pierwszeństwo. Przebieg ewakuacji zależy od sytuacji i instrukcji obiektu. Nie jest to procedura dla ratownika.
 
-## Najczęstsze błędy początkujących
+## 3. Pracownia A — poprawna informacja bez zgadywania
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SP1 | W opisie brakuje numeru pomieszczenia. | Podaj ustalone informacje i oznacz niewiadomą. |
+| SP2 | Obserwację dymu nazwano potwierdzoną przyczyną. | Odróżnij obserwację od przypuszczenia. |
+| SP3 | Uznano, że alarm zgłosiła już inna osoba. | Nie opieraj bezpieczeństwa na domyśle. |
+| SP4 | W realnym pożarze pracownik chce najpierw zakończyć masaż. | Nie odkładaj alarmowania i właściwej pomocy. |
+| SP5 | Uczestnika proszono o realny telefon próbny na 112. | Nie dzwoń w ramach ćwiczenia. |
+| SP6 | Kursant nazywa swoją notę dokumentem PSP. | Zachowaj granice kompetencji. |
 
-## Pytania utrwalające
+**Warsztat:** przygotuj cztery fikcyjne opisy miejsca, zdarzenia, osób i statusu. Wyodrębnij informację potwierdzoną od tej, której brakuje. W symulacji na papierze partner sprawdza czytelność; nie wykonuj prawdziwego zgłoszenia i nie używaj rzeczywistego adresu.
 
-1. Omów mechanizmy leżące u podstaw: Straż Pożarna. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+## 4. Pracownia B — dokumentacja i dostępność
 
-## Słowniczek minimalny
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SP7 | Aktualność planu oceniono z samego wyglądu grafiki. | Sprawdź datę i źródło. |
+| SP8 | Dostępność wyjścia wywnioskowano z planu sprzed remontu. | Zapisz potrzebę właściwej oceny. |
+| SP9 | Dokument nie uwzględnia alternatywnej komunikacji. | Przekaż potrzebę organizatorowi. |
+| SP10 | Potwierdzenie odczytania planu nazwano zaliczonym szkoleniem. | Rozdziel czynności. |
+| SP11 | Fikcyjna karta ma zawierać prawdziwe dane klientów. | Użyj danych syntetycznych. |
+| SP12 | Dokumentacja ma opóźniać pomoc. | Nie opóźniaj właściwej pomocy. |
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+**Rachunek:** w 18 fikcyjnych kartach 12 zawiera datę, dziesięć źródło, osiem oba. Oba pola: 8/18 ≈ 44,4%, co najmniej jedno: 14/18 ≈ 77,8%. To kompletność dokumentacji, nie odsetek bezpiecznych obiektów.
 
----
+## 5. H5P i samoocena
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+
+Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeństwa i dostępności. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę przeznaczyć na praktykę. Zaliczenie ćwiczeń nie nadaje kwalifikacji państwowej ani nie zastępuje szkolenia przeciwpożarowego.
+
+## Źródła
+
+1. Ustawa o Państwowej Straży Pożarnej, art. 1. [Tekst jednolity Dz.U. 2026 poz. 1473](https://eli.gov.pl/api/acts/DU/2026/1473/text.pdf#page=5).
+2. KG PSP. [Pożary](https://www.gov.pl/web/kgpsp/pozary).
+3. KG PSP. [Bezpieczna ewakuacja](https://www.gov.pl/web/kgpsp/bezpieczna-ewakuacja-).
+
+PL, odczyt 31.12.2026. Parafrazy, karty, diagram i scenariusze autorskie; przed rzeczywistym zastosowaniem sprawdzić aktualne przepisy i instrukcje. Usunięto nieadekwatny ogólny szablon technik masażu. Recenzja BHP i prawna otwarte.
 
 <!-- subch-v2 -->
