@@ -173,6 +173,21 @@ Esfandiary i wsp. [11] badali trafność treści siedmiu narzędzi raportowania 
 
 **Warsztat:** opracuj opis dwóch abstrakcyjnych, autorskich pytań dotyczących organizacji konsultacji. Wskaż, czy są jednoznaczne, odpowiadają celowi oraz pozwalają wyrazić brak wiedzy. Nie kopiuj pytań z narzędzi klinicznych. H5P pozostaje powiązany.
 
+## 13. Stacja — głos dziecka i perspektywa opiekuna
+
+Ardalan i wsp. [12] ocenili krótkie formularze PROMIS w młodzieńczych miopatiach zapalnych. Włączono 75 uczestników; relację własną uzyskano w odpowiedniej grupie wiekowej (57 osób), natomiast formularze rodzicielskie zastosowano u wszystkich 75. Współczynniki zgodności ocen dziecka i opiekuna różniły się zależnie od domeny. Mała próba oraz niska aktywność choroby ograniczały część analiz. Nie wynika z tego, że relacja jednej osoby jest mniej wartościowa, ani że wersje dla dorosłych i dzieci są wymienne. Obie perspektywy wymagają zachowania właściwego źródła i kontekstu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MF67 | 57 relacji dzieci i 75 rodziców zsumowano jako niezależne przypadki. | Uwzględnij powiązanie odpowiedzi. |
+| MF68 | Odmienność ocen nazwano błędem dziecka. | Nie przypisuj winy; zachowaj perspektywy. |
+| MF69 | Wynik jednej domeny uogólniono na wszystkie. | Sprawdź badany konstrukt. |
+| MF70 | Wysoka kompletność odpowiedzi zastąpiła dowód trafności. | Rozróżnij właściwości pomiarowe. |
+| MF71 | Brak relacji własnej uzupełniono domysłem. | Zapisz brak i warunki dostępności. |
+| MF72 | Modelowy raport uznano za podstawę zmiany terapii. | Nie; właściwa ocena specjalistyczna. |
+
+**Ćwiczenie:** 57/75 = 76% uczestników miało zastosowaną wersję samoopisową; nie jest to miara zgodności ani częstości objawów. W dwóch fikcyjnych rekordach zapisz osobno perspektywę dziecka i opiekuna, datę, wersję oraz niewiadomą. Nie wykorzystuj autentycznych historii dzieci, nie kopiuj instrumentów, nie wykonuj badań i nie dobieraj leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Jensen KY, Alcazar J, Aagaard P i wsp. [Premature ageing in myositis: Impairments in physical function, muscle power and body composition](https://pubmed.ncbi.nlm.nih.gov/42762544/). Semin Arthritis Rheum. 2026;81:153073. DOI: 10.1016/j.semarthrit.2026.153073. [Kopenhaski profil publikacji i pełny tekst CC BY](https://researchprofiles.ku.dk/en/publications/premature-ageing-in-myositis-impairments-in-physical-function-mus/). EN, odczyt 30.12.2026. Parafraza autorska; bez reprodukcji tabel i instrumentów.
@@ -198,3 +213,5 @@ Recenzja kliniczna, pedagogiczna, uzgodnienie wersji rozdziału i import Moodle 
 10. Regardt M, Mecoli CA, Park JK i wsp. OMERACT 2018 Modified Patient-reported Outcome Domain Core Set in the Life Impact Area for Adult Idiopathic Inflammatory Myopathies. J Rheumatol. 2019;46(10):1351–1354. [PMID 30770504](https://pubmed.ncbi.nlm.nih.gov/30770504/), DOI 10.3899/jrheum.181065. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 11. Esfandiary T, Park JK, Alexanderson H i wsp. Assessing the content validity of patient-reported outcome measures in adult myositis: A report from the OMERACT myositis working group. Semin Arthritis Rheum. 2020;50(5):943–948. [PMID 32906029](https://pubmed.ncbi.nlm.nih.gov/32906029/), DOI 10.1016/j.semarthrit.2020.06.006. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+12. Ardalan K, Marques MC, Cella D i wsp. Psychometric properties of patient-reported outcomes measurement information system (PROMIS) fixed short forms in Juvenile Myositis. Semin Arthritis Rheum. 2025;71:152649. [PMID 39933204](https://pubmed.ncbi.nlm.nih.gov/39933204/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11890175/), DOI 10.1016/j.semarthrit.2025.152649. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
