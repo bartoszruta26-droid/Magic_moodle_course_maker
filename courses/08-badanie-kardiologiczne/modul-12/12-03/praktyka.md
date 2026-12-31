@@ -148,6 +148,21 @@ W wieloośrodkowej próbie randomizowanej CRESCENT-II [8] przydzielono 268 osób
 
 **Ćwiczenie:** 2/130 ≈ 1,5%, 10/138 ≈ 7,2%. Różnica około 5,7 punktu procentowego dotyczy wskazanego wyniku z badania. Nie jest to prawdopodobieństwo dla konkretnego chorego. Zapisz rodzaj wyniku, okres, mianowniki i ograniczenie. Nie wykonuj badań ani nie kwalifikuj do procedur. H5P pozostaje powiązany.
 
+## Stacja J — ukończenie protokołu i jednostka analizy
+
+W międzynarodowym, dziewięcioośrodkowym badaniu SPECIFIC [9] uczestniczyły ośrodki z Europy (w tym Polski), Japonii i USA. Spośród 132 zakwalifikowanych osób 114 ukończyło zestaw badań przewidziany w protokole. Podstawowe porównanie diagnostyczne odnosiło się do naczyń wieńcowych, a nie do osób; opisano 289 naczyń. W dwóch ocenianych strategiach porównania raportowano różnice czułości i swoistości. Wykonalność pełnego protokołu, trafność na poziomie naczynia oraz wyniki zdrowotne mają inne znaczenie. W publikacji ujawniono również wsparcie ze strony producentów technologii i powiązania autorów. Nie wykorzystujemy protokołu do samodzielnego doboru badań.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| OC49 | 289 naczyń nazwano 289 uczestnikami. | Rozdziel jednostki. |
+| OC50 | Brak ukończenia protokołu nazwano wynikiem ujemnym. | Zapisz niekompletność. |
+| OC51 | Udział ukończonych badań nazwano czułością. | Rozróżnij rodzaje wskaźników. |
+| OC52 | Wynik z wielu ośrodków uznano za gwarancję trafności każdej pracowni. | Zachowaj ograniczenia wdrożenia. |
+| OC53 | W metryce źródła pominięto ujawnione finansowanie. | Odnotuj informację i oceniaj metodykę. |
+| OC54 | Wniosek naukowy zamieniono w indywidualne wskazanie do procedury. | Pozostaw decyzję właściwemu zespołowi. |
+
+**Warsztat:** 114/132 ≈ 86,4% badanych ukończyło pełny zestaw, a 18 nie. Wynik nie określa dokładności diagnostycznej ani przyczyn nieukończenia. Przygotuj metrykę źródła, jednostki analizy, kompletności i ograniczenia. Nie wykonuj badań, nie dobieraj parametrów obrazowania ani leczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Danad I, Raijmakers PG, Driessen RS i wsp. Comparison of coronary CT angiography, SPECT, PET, and hybrid imaging for diagnosis of ischemic heart disease determined by fractional flow reserve. JAMA Cardiol. 2017;2(10):1100–1107. [PMID 28813561](https://pubmed.ncbi.nlm.nih.gov/28813561/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5710451/), DOI 10.1001/jamacardio.2017.2471. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze i animacja własne, bez reprodukcji obrazowania.
@@ -164,5 +179,7 @@ W wieloośrodkowej próbie randomizowanej CRESCENT-II [8] przydzielono 268 osób
 7. Publisher correction to the same article. J Cardiovasc Magn Reson. 2018;20:3. [PMID 29301584](https://pubmed.ncbi.nlm.nih.gov/29301584/). Odczyt obu źródeł 31.12.2026.
 
 8. Comprehensive Cardiac CT With Myocardial Perfusion Imaging Versus Functional Testing in Suspected Coronary Artery Disease: The Multicenter, Randomized CRESCENT-II Trial. [PMID 29248657](https://pubmed.ncbi.nlm.nih.gov/29248657/). Odczyt 31.12.2026.
+
+9. Nous FMA, Geisler T, Kruk MBP i wsp. Dynamic Myocardial Perfusion CT for the Detection of Hemodynamically Significant Coronary Artery Disease. JACC Cardiovasc Imaging. 2022;15(1):75–87. [PMID 34538630](https://pubmed.ncbi.nlm.nih.gov/34538630/), DOI 10.1016/j.jcmg.2021.07.021. Odczyt 31.12.2026.
 
 Niezależna recenzja kardiologiczna i pedagogiczna, uzgodnienie wersji oraz import Moodle otwarte.
