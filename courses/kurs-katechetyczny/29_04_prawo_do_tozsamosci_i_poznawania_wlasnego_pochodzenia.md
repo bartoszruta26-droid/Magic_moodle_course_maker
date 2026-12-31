@@ -156,9 +156,24 @@ Artykuł 14 Konwencji [10] odnosi się do wolności myśli, sumienia i religii d
 
 **Warsztat:** przygotuj dwa równorzędne polecenia: jedno dotyczące wiedzy o nauczaniu Kościoła, drugie analizy fikcyjnej historii tożsamości. W obu oceniaj poprawność pojęć, nie wyznanie ucznia. Nie zbieraj prywatnych informacji i nie wymuszaj wypowiedzi.
 
+## 6.8. Pracownia ciągłości wychowania i poszanowania historii
+
+Artykuł 20 Konwencji [11] odnosi się do szczególnej ochrony przez państwo oraz odpowiedniej opieki zastępczej w sytuacji, gdy dziecko nie może pozostawać w środowisku rodzinnym. Przy rozpatrywaniu rozwiązań uwzględnia się znaczenie ciągłości wychowania oraz pochodzenia etnicznego, religijnego, kulturowego i językowego dziecka. W katechezie oznacza to potrzebę szacunku dla złożonych historii, bez żądania ich publicznego ujawnienia. Nie oznacza uprawnienia prowadzącego do orzekania o pieczy zastępczej, ustalania statusu prawnego lub pozyskiwania dokumentacji. Ochrony dziecka nie wolno uzależniać od wykazania określonej historii rodzinnej.
+
+| Karta | Sytuacja modelowa | Rozwiązanie |
+|---|---|---|
+| TO49 | Dziecko w pieczy zastępczej chce użyć fikcyjnej biografii. | Uznaj równoważny udział. |
+| TO50 | Grupa oczekuje wyjaśnienia przyczyn zmiany opieki. | Nie wymagaj ujawniania prywatnych danych. |
+| TO51 | W języku zajęć pominięto potrzeby komunikacyjne. | Zapewnij prostsze objaśnienia lub przekład. |
+| TO52 | Zmianę miejsca zamieszkania nazwano utratą godności. | Rozdziel okoliczności i wartość dziecka. |
+| TO53 | Prowadzący chce sam rozstrzygać wybór formy opieki. | Wskaż granice kompetencji. |
+| TO54 | W sytuacji faktycznego zagrożenia dziecka oczekuje się na zakończenie zajęć. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** opracuj modelową aktywność o ciągłości historii bohatera literackiego, uwzględniając jego język, relacje i tradycje. Zaproponuj równorzędną wersję tekstową i graficzną. Oceniaj rozumienie pojęć, nie pochodzenie uczestników ani ich przekonania. Nie rozstrzygaj indywidualnych spraw rodzinnych.
+
 ## 7. H5P i kryteria oceny
 
-[H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO48. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
+[H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO54. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
 
 ## Źródła
 
@@ -181,3 +196,5 @@ Odczyt 30.12.2026. Parafrazy i karty autorskie; recenzja teologiczna, pedagogicz
 9. UNICEF. [Convention on the Rights of the Child, art. 13](https://www.unicef.org/child-rights-convention/convention-text), odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 10. UNICEF. [Convention on the Rights of the Child, art. 14](https://www.unicef.org/child-rights-convention/convention-text), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne, recenzja prawna i pedagogiczna otwarta.
+
+11. UNICEF. [Convention on the Rights of the Child, art. 20](https://www.unicef.org/child-rights-convention/convention-text). Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja prawna i pedagogiczna otwarta.
