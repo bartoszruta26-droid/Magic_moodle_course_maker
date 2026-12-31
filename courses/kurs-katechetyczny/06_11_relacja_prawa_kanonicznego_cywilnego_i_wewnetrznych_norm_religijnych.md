@@ -108,7 +108,7 @@ Kan. 94–95 CIC [6] rozróżniają statuty ustanawiane zgodnie z prawem dla okr
 
 **Warsztat:** opracuj cztery pola fikcyjnej metryki normy: źródło, adresat, kompetencja, skutek. Przedstaw dwóm grupom dokument oznaczony jako projekt i dokument oznaczony jako przyjęty regulamin. Nie przypisuj projektowi skutku obowiązującego prawa. W razie wątpliwości nazwij ją i określ, kto mógłby jej wyjaśnić. Kryterium oceny to poprawność klasyfikacji, nie deklaracja wiary.
 
-[H5P — cztery pola opisu normy](h5p/06_11_cztery_pola_opisu_normy.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: metryka oraz karty SN1–SN6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+[H5P — cztery pola opisu normy](h5p/06_11_cztery_pola_opisu_normy.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: metryka oraz karty SN1–SN36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
 ## 6B. Pracownia urzędu, powierzenia zadania i zakresu władzy
 
@@ -170,6 +170,21 @@ Kan. 20–22 CIC [11] dotyczą m.in. relacji późniejszej normy do wcześniejsz
 
 **Warsztat:** rozpisz dwa fikcyjne przepisy, ich daty i zakresy; zapisz możliwą zgodność, nierozstrzygnięte pytanie oraz źródło wymagające weryfikacji. Nie wydawaj rzeczywistych orzeczeń. H5P pozostaje powiązany.
 
+## 6F. Pracownia wykładni autentycznej i skutków interpretacji
+
+W kan. 16 CIC [12] uprawnienie do autentycznej wykładni prawa przypisano prawodawcy lub temu, komu prawodawca powierzył taką kompetencję. Interpretacja wydana w formie ustawy ma moc prawa i wymaga promulgacji. Kanon rozróżnia jej działanie w czasie w zależności od tego, czy jedynie objaśnia pewne już znaczenie, czy ogranicza, rozszerza lub wyjaśnia wątpliwą normę. Interpretacja zawarta w indywidualnym wyroku lub akcie administracyjnym ma odmienny zakres skutków. Nie każdy tekst nazwany interpretacją autentyczną jest nią w sensie kanonicznym. Nie przesądzamy statusu żadnego realnego aktu lub osoby; stosowanie prawa wymaga kompetentnej oceny.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SN31 | Prywatny komentarz nazwano autentyczną wykładnią. | Ustal źródło i umocowanie. |
+| SN32 | Opinię dotyczącą indywidualnej sprawy rozciągnięto na wszystkich. | Sprawdź rodzaj aktu i zakres. |
+| SN33 | Każdej wykładni przypisano skutek wsteczny. | Rozróżnij treść interpretacji i warunki kan. 16. |
+| SN34 | Projekt dokumentu przedstawiono jako promulgowaną ustawę. | Sprawdź publikację i status. |
+| SN35 | Wewnętrzny komentarz wspólnoty nazwano prawem państwowym. | Zachowaj odrębne porządki. |
+| SN36 | Uczestnika oceniono za wątpliwość dotyczącą kompetencji. | Umożliw rzeczowe wyjaśnienie. |
+
+**Warsztat:** zestaw trzy fikcyjne metryki: komentarz dydaktyczny, interpretacja o nieustalonej podstawie i opis indywidualnego aktu. Wskaż adresata, źródło, kompetencję i zakres skutku. Nie sporządzaj aktów urzędowych i nie wydawaj orzeczeń. H5P pozostaje powiązany.
+
 ## 7. Źródła
 
 1. Konstytucja Rzeczypospolitej Polskiej z 2 kwietnia 1997 r., art. 25, 53. [Tekst urzędowy](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19970780483/U/D19970483Lj.pdf).
@@ -190,3 +205,5 @@ Kan. 20–22 CIC [11] dotyczą m.in. relacji późniejszej normy do wcześniejsz
 10. CIC. [Kan. 17–19, Ecclesiastical laws](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
 
 11. CIC. [Kan. 20–22, Ecclesiastical laws](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
+
+12. CIC. [Kan. 16 §1–3, Ecclesiastical laws](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
