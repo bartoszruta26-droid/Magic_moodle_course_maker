@@ -1,0 +1,12 @@
+flowchart TD
+ A["Kaszel lub duszność"] --> B{"Ciężka duszność, sinica lub zaburzenia świadomości?"}
+ B -->|Tak| C["Wezwij pomoc i rozpocznij ABCDE"]
+ B -->|Nie| D{"Nagłe pogorszenie, krwioplucie lub ból w klatce?"}
+ D -->|Tak| E["Natychmiastowa ocena lekarska"]
+ E -->|Niestabilność| C
+ D -->|Nie| F["Wywiad, częstość oddechów, SpO₂ i osłuchiwanie"]
+ F --> G{"Nowe objawy lub spadek wydolności?"}
+ G -->|Tak| H["Przekaż lekarzowi i ustal dalszą diagnostykę"]
+ G -->|Nie| I["Sprawdź plan kontroli i ryzyko choroby płuc"]
+ H --> J["Ustal termin i objawy alarmowe"]
+ I --> J
