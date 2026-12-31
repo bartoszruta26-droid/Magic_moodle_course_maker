@@ -76,9 +76,24 @@ Kosek [5] w przeglądzie z 2024 r. zwraca uwagę, że nadwrażliwość bólowa m
 
 **Ćwiczenie liczbowe:** w sztucznym archiwum 24 kart, 8 z hipotezą A ma wspólną cechę X, a 7 z hipotezą B również zawiera X. Nie podano liczebności grup A i B ani sposobu przypisania hipotez. Czy można obliczyć swoistość? Nie. Brakuje niezależnego punktu odniesienia, kompletu danych i ustalonych mianowników. To przykład logiki porównania, nie wynik badania pacjentów. Nie wykonujemy żadnych prób sensorycznych.
 
+## 3.3. Stacja E. Spór terminologiczny i nakładanie się mechanizmów
+
+Häuser i Kosek [6] w artykule przeglądowym z 2026 r. rozważają aktualne spory wokół pojęcia bólu nocyplastycznego. Rozróżniają opis mechanistyczny, przewlekły ból pierwotny i sensytyzację ośrodkową. Omawiają też możliwość współwystępowania różnych składowych bólu oraz potrzebę dalszych badań kryteriów. Jest to dyskusja naukowa, a nie nowe formalne kryterium kliniczne lub dowód, że dotychczasowe stanowiska automatycznie przestały obowiązywać. Nie przedstawiamy nieznanej przyczyny jako potwierdzonego mechanizmu. W ćwiczeniu jedna karta może zawierać więcej niż jedną hipotezę i wszystkie wymagają właściwego oznaczenia.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| MB19 | Brak ustalonej etiologii nazwano bólem nocyplastycznym. | Nie zastępuj nieznanej przyczyny etykietą. |
+| MB20 | Sensytyzację ośrodkową utożsamiono z klasyfikacją kliniczną. | Rozróżnij poziomy opisu. |
+| MB21 | Równoległe hipotezy uznano za logicznie niemożliwe. | Zachowaj możliwość współwystępowania. |
+| MB22 | Publikację dyskusyjną nazwano nową obowiązującą normą. | Wskaż rodzaj źródła. |
+| MB23 | Niewiadomą w raporcie przedstawiono jako nieistotną. | Zapisz granice interpretacji. |
+| MB24 | Uczestnika oceniono na podstawie zgłaszanych dolegliwości. | Stosuj wyłącznie fikcyjne opisy. |
+
+**Warsztat:** przygotuj trzy odrębne rubryki: termin opisujący mechanizm, nazwa rozpoznania z dokumentu i brak danych. Wymyśl modelową kartę, w której użyto tych pojęć zamiennie, a następnie popraw ją bez dopisywania nowych twierdzeń. Nie wykonuj prób sensorycznych, nie ustalaj rozpoznania i nie dobieraj leczenia.
+
 ## 4. Ćwiczenie interaktywne H5P
 
-[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C i D. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
+[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D i E. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
 
 ## Źródła
 
@@ -89,5 +104,7 @@ Kosek [5] w przeglądzie z 2024 r. zwraca uwagę, że nadwrażliwość bólowa m
 4. Nociplastic Pain Criteria or Recognition of Central Sensitization? Pain Phenotyping in the Past, Present and Future. [PMID 34361986](https://pubmed.ncbi.nlm.nih.gov/34361986/), DOI 10.3390/jcm10153203. Odczyt 31.12.2026.
 
 5. Kosek E. The concept of nociplastic pain-where to from here? Pain. 2024;165(11S):S50–S57. [PMID 39560415](https://pubmed.ncbi.nlm.nih.gov/39560415/), DOI 10.1097/j.pain.0000000000003305. Odczyt 31.12.2026. Przegląd, nie walidacja kart ani źródło ich fikcyjnych danych.
+
+6. Häuser W, Kosek E. Nociplastic Pain: Facts, Controversies and Future Tasks. Eur J Pain. 2026;30(1):e70175. [PMID 41294344](https://pubmed.ncbi.nlm.nih.gov/41294344/), DOI 10.1002/ejp.70175. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 Wymagana niezależna recenzja kliniczna i pedagogiczna. Grafika i przypadki autorskie; nie wykorzystują danych pacjentów.
