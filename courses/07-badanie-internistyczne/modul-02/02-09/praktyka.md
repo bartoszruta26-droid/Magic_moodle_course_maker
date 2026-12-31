@@ -148,9 +148,24 @@ W trójetapowym nierandomizowanym projekcie IMAGINE [10] porównywano sposoby ko
 
 **Warsztat:** przygotuj neutralne objaśnienie celu wywiadu i możliwości odmowy. W modelowym raporcie rozdziel zwrot formularza, akceptację skierowania i potwierdzony kontakt. Nie zbieraj danych rzeczywistych, nie obiecuj świadczeń ani nie wyprowadzaj indywidualnych prognoz.
 
+## Stacja K — przygotowanie komunikatu a sprawdzenie jego działania
+
+W pierwszej fazie projektu IMAGINE Broaddus-Shea i wsp. [11] przeprowadzili wywiady z dziesięcioma pracownikami oraz dwudziestoma pacjentami w zachodnim Kolorado. Uczestnicy akcentowali potrzebę przejrzystego wyjaśniania celu rozmowy o potrzebach społecznych, ochrony prywatności, poszanowania autonomii oraz uwzględnienia barier utrudniających uzyskanie wsparcia. Etap jakościowy służył przygotowaniu komunikatów, które następnie oceniano w projekcie opisanym w [10]. Nie należy liczyć obu publikacji jako niezależnych potwierdzeń skuteczności komunikatu. Rozmowa o preferencjach jest odrębnym etapem od pomiaru realizacji wsparcia. W ćwiczeniu nie zbieramy informacji o rzeczywistych potrzebach uczestników.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SH61 | Dziesięciu pracowników opisano jako pacjentów. | Rozdziel grupy uczestników. |
+| SH62 | Oczekiwanie jasnej komunikacji nazwano wynikiem pomiaru skuteczności. | Rozróżnij przygotowanie i ocenę. |
+| SH63 | Odmowę odpowiedzi uznano za przeszkodę, którą należy pokonać naciskiem. | Zachowaj dobrowolność. |
+| SH64 | Rozmówcy obiecano pełną pomoc bez potwierdzenia dostępności. | Przekaż rzeczywisty zakres informacji. |
+| SH65 | Dwa etapy jednego projektu zsumowano jako niezależne próby. | Zachowaj powiązanie publikacji. |
+| SH66 | W rzeczywistym zagrożeniu oczekuje się na ankietę. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** opracuj dwa modelowe komunikaty. Pierwszy wyjaśnia cel, granice zapisu i możliwość odmowy; drugi wskazuje status ewentualnego przekazania sprawy. Przy ocenie sprawdź, czy obydwa komunikaty są zrozumiałe, nie obiecują niepotwierdzonego rezultatu i nie wywierają presji. Zapisz osobno planowaną formę kontaktu, potwierdzony odbiór oraz brakujące informacje. W modelowym audycie przygotowanie trzech komunikatów nie oznacza trzech zrealizowanych świadczeń; potrzebny jest odrębny zapis wyniku.
+
 ## Samoocena
 
-[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH60. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
+[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH66. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
 
 Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatności, rozróżnienie mianowników oraz wskazanie ograniczenia wniosku. Oceniane są syntetyczne zapisy, nie historia życiowa uczestnika. Wykorzystaj źródła z [rozdziału](rozdzial.md). Dalsza rozbudowa i niezależna recenzja otwarte.
 
@@ -171,3 +186,5 @@ Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatno�
 9. Gupta A, O’Rourke JJ, Kosowan L i wsp. Primary care provider and clinic staff perspectives on the collection of demographic and social needs data in primary care clinics across five Canadian provinces. Fam Med Community Health. 2026;14(1):e003686. [Pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12933759/), DOI 10.1136/fmch-2025-003686. Kanada, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 10. Nederveld AL, Duarte KF, Rice JD, Richie A, Broaddus-Shea ET. IMAGINE: A Trial of Messaging Strategies for Social Needs Screening and Referral. Am J Prev Med. 2022. [PMID 35987528](https://pubmed.ncbi.nlm.nih.gov/35987528/). DOI 10.1016/j.amepre.2022.04.025. USA, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Broaddus-Shea ET, et al. Implementing health-related social needs screening in western Colorado primary care practices: Qualitative research to inform improved communication with patients. Health Soc Care Community. 2022;30(5):e3075–e3085. [PMID 35170822](https://pubmed.ncbi.nlm.nih.gov/35170822/). Odczyt 31.12.2026.
