@@ -88,7 +88,22 @@ NIOSH opisuje kodowanie zawodu i branży jako przypisywanie ustandaryzowanych ka
 
 **Warsztat:** z dwudziestu fikcyjnych rekordów piętnaście ma opis i kod, trzy wyłącznie opis, a dwa nie mają żadnego z tych pól. Kompletność opisu wynosi 18/20 = 90%, a kodu 15/20 = 75%. Wśród opisanych rekordów kod ma 15/18 = 83,3%. Każdy wskaźnik wymaga innego mianownika lub licznika. Nie są to dane o chorobach zawodowych, jakości automatycznej klasyfikacji ani bezpieczeństwie stanowisk. Kursant zapisuje w tabeli opis, kod, nazwę schematu, wersję, status weryfikacji i źródło. Nie wprowadza prawdziwych danych do zewnętrznych usług.
 
-**Samoocena:** [H5P cztery pola](wywiad_zawodowy.h5p), trzy pytania i czterostopniowa animacja. Alternatywa tekstowa: karty WZ1–WZ36. Po dwa punkty za poprawne źródło, czas, czynność i opis braku. Nie zmieniamy konfiguracji kursu ani nie orzekamy o zdrowiu uczestników.
+## Stacja G. Zajęcie, grupa zawodowa i kwalifikacje
+
+Międzynarodowa Organizacja Pracy [8] opisuje ISCO-08 jako klasyfikację zawodów według charakteru wykonywanych zadań oraz wymaganych umiejętności. Konkretna praca osoby może należeć do szerszej grupy zawodowej, która obejmuje zajęcia o podobnych głównych obowiązkach. Grupa nie opisuje automatycznie każdego zadania, warunków środowiskowych ani indywidualnych uprawnień danej osoby. W porównaniach międzynarodowych potrzebne jest jawne odniesienie do wersji klasyfikacji i odpowiednich tablic powiązań. Posługujemy się wyłącznie modelowymi kategoriami, bez przypisywania kodów rzeczywistym osobom.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WZ37 | Osoby należące do jednej grupy wykonują odmienne obowiązki dodatkowe. | Zachowaj indywidualne opisy. |
+| WZ38 | Tytuł stanowiska wykorzystano jako dowód posiadania licencji. | Rozdziel nazewnictwo i prawne kwalifikacje. |
+| WZ39 | Umiejętności wymagane przez grupę utożsamiono z faktycznym przygotowaniem osoby. | Wskaż ograniczenie klasyfikacji. |
+| WZ40 | Dwa dokumenty z różnych państw używają innych klasyfikacji. | Sprawdź mapę powiązań i wersje. |
+| WZ41 | Ogólną grupę zawodową nazwano potwierdzoną ekspozycją. | Rozdziel klasyfikację i fakty środowiskowe. |
+| WZ42 | Zmianę kodu po aktualizacji nazwano zmianą pracy. | Zachowaj opis zadania oraz metrykę wersji. |
+
+**Warsztat:** przygotuj cztery fikcyjne opisy dwóch różnych grup zawodowych, po dwa w każdej. W trzech opisach odnotowano dodatkową czynność, a w jednym jej status pozostaje nieznany. Kompletność pola wynosi 3/4 = 75%. Nie jest to odsetek osób wykonujących określoną pracę ani miara narażenia. Sporządź tabelę rozdzielającą konkretne zadanie, szerszą kategorię, wersję schematu oraz niewiadomą. Nie wykorzystuj realnych danych pracowników ani nie wydawaj orzeczeń.
+
+**Samoocena:** [H5P cztery pola](wywiad_zawodowy.h5p), trzy pytania i czterostopniowa animacja. Alternatywa tekstowa: karty WZ1–WZ42. Po dwa punkty za poprawne źródło, czas, czynność i opis braku. Nie zmieniamy konfiguracji kursu ani nie orzekamy o zdrowiu uczestników.
 
 Źródła i ograniczenia: [rozdział teoretyczny](rozdzial.md). Cel 2500–3500 słów łącznie, minimum połowa praktyki; dalsze uzupełnienie i niezależna recenzja. H5P wymaga bibliotek z manifestu, import i renderowanie w Moodle niezweryfikowane.
 
@@ -99,3 +114,5 @@ NIOSH opisuje kodowanie zawodu i branży jako przypisywanie ustandaryzowanych ka
 6. NIOSH. [A Guide to the Collection of Occupational Data for Health: Tips for Health IT System Developers](https://www.cdc.gov/niosh/docs/2022-101/pdf/2022-101.pdf#page=16), publikacja 2022-101, EN; odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie zastępuje polskiego prawa.
 
 7. NIOSH. [Coding Data](https://www.cdc.gov/niosh/occupation-industry-data/about-data/coding/index.html), 4.12.2024, EN; odczyt 31.12.2026. Parafraza autorska, przypadki fikcyjne; standardy amerykańskie nie zastępują polskiej klasyfikacji ani regulacji.
+
+8. International Labour Organization. [International Standard Classification of Occupations (ISCO)](https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Klasyfikacja statystyczna nie zastępuje wymogów prawnych ani oceny medycyny pracy.
