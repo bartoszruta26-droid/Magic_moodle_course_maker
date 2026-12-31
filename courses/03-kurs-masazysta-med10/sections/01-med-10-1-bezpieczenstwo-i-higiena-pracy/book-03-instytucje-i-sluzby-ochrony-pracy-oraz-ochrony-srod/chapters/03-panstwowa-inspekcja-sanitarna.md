@@ -89,6 +89,21 @@ W art. 27 ustawy o PIS [8] wskazano różnicę między nakazem usunięcia stwier
 
 **Symulacja:** opracuj modelowy rejestr trzech uchybień z odrębnymi polami: obserwacja, źródło ustalenia, właściwa osoba, termin wynikający z potwierdzonego dokumentu i status wykonania. W jednym przypadku termin jest nieznany, w drugim wykonanie niepotwierdzone, a w trzecim zapis zamknięty tylko administracyjnie. Nie odtwarzaj decyzji urzędowych, nie wysyłaj dokumentów. Uzgodnij pytania do osoby uprawnionej i zapisz ograniczenia. H5P pozostaje powiązany.
 
+## 4.3. Pracownia E — poufność i rozróżnienie powiadomień
+
+Artykuł 29a ustawy o PIS [9] dotyczy ochrony prawnie chronionych tajemnic kontrolowanego, pozyskanych przez organy podczas kontroli, i określa wyjątki związane z ochroną człowieka oraz postępowaniem sądowym lub prokuratorskim. Nie jest podstawą do samodzielnego publikowania dokumentacji przez kursanta. Artykuł 30 przewiduje zawiadomienia właściwych podmiotów o określonych istotnych uchybieniach oraz obowiązek przekazania inspektorowi przez adresata informacji o podjętych i wykonanych czynnościach w ciągu 30 dni od otrzymania zawiadomienia. Nie jest to ogólny termin usuwania wszystkich uchybień. Artykuł 31 reguluje wpisy pokontrolne dokonywane przez upoważnionych pracowników. Konkretna sprawa wymaga sprawdzenia aktualnego prawa i dokumentów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PS25 | Dokument kontroli skopiowano do otwartej grupy kursu. | W ćwiczeniu zastosuj wyłącznie fikcyjne dane. |
+| PS26 | Termin informowania z art. 30 nazwano uniwersalnym terminem naprawy. | Odróżnij obowiązki i podstawy prawne. |
+| PS27 | Datę sporządzenia zawiadomienia utożsamiono z datą otrzymania. | Zapisz oba zdarzenia osobno. |
+| PS28 | Kursant samodzielnie sporządza wpis w imieniu organu. | Zachowaj granice kompetencji. |
+| PS29 | Wniosek o informację nazwano potwierdzeniem wykonania działań. | Rozdziel statusy. |
+| PS30 | W bezpośrednim zagrożeniu oczekuje się na termin odpowiedzi. | Nie opóźniaj właściwej pomocy. |
+
+**Symulacja:** uporządkuj fikcyjne dokumenty według daty otrzymania, rodzaju, adresata oraz statusu. Wyjaśnij różnicę między notatką, zawiadomieniem i potwierdzonym działaniem. Nie wysyłaj dokumentów ani nie obliczaj wiążących terminów rzeczywistej sprawy. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
 [H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS6. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
@@ -107,6 +122,8 @@ Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompeten
 7. WSSE Poznań. [Zadania i kompetencje](https://www.gov.pl/web/wsse-poznan/zadania-i-kompetencje). PL, odczyt 31.12.2026.
 
 8. Ustawa o PIS, art. 27 ust. 1–2 oraz 31a. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany. Parafraza autorska; scenariusz syntetyczny.
+
+9. Ustawa o PIS, art. 29a, 30 i 31. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany. Parafraza autorska; scenariusz syntetyczny.
 
 PL, odczyt 31.12.2026. Parafrazy, przykłady, grafiki i diagram autorskie. Usunięto nieadekwatny ogólny szablon techniki masażu. Recenzja BHP i prawna otwarte.
 
