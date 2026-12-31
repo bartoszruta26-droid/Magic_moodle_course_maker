@@ -1,0 +1,72 @@
+# 8.2. Utrata włosów — pracownia porównywalności dokumentacji
+
+> Materiał dodatkowy do analizy obrazów syntetycznych i fikcyjnych raportów. Nie zastępuje konsultacji dermatologicznej ani nie służy do wykonywania badania, rozpoznania lub leczenia u uczestników. Nie kopiujemy zdjęć pacjentów, nie pobieramy próbek ani nie prowadzimy rzeczywistej oceny włosów.
+
+Punkt odniesienia: istniejący [rozdział 8.2 na main](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/518c7c3b42a58730b8a0d85011c568b21c47bb6f/courses/12-badanie-dermatologiczne/modul-08/08-02/rozdzial.md) oraz [warsztaty podstawowe](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/518c7c3b42a58730b8a0d85011c568b21c47bb6f/courses/12-badanie-dermatologiczne/modul-08/08-02/praktyka.md). Opracowanie jest uzupełnieniem z odrębnej pracowni; nie zastępuje istniejącej teorii i praktyki.
+
+## 1. Cel i granica porównania
+
+Dwie fotografie pokazujące inną ilość widocznej skóry nie muszą oznaczać zmiany liczby mieszków, grubości łodyg ani utraty włosów. Osoba może opisywać przerzedzenie, łamliwość lub większą ilość włosów na szczotce. Każda relacja dotyczy innego aspektu problemu i wymaga zachowania własnej chronologii. Ocena dokumentacji polega na sprawdzeniu, czy obrazy i ich opisy dotyczą porównywalnej okolicy, czasu i sposobu rejestracji. Nie można z niej wyprowadzać rozpoznania na podstawie pojedynczej fotografii.
+
+Takwale i wsp. [1] opracowali trzy główne zestawy protokołów fotograficznych zależnie od obrazu utraty włosów, wykorzystując opublikowane skale i konsultacje zespołu dermatologów. Nie są to trzy kategorie rozpoznania obejmujące wszystkich pacjentów ani uniwersalny algorytm leczenia. W tym ćwiczeniu nie odtwarzamy protokołu klinicznego. Uczymy się zauważać, dlaczego identyfikacja rodzaju widoku i konsekwencja dokumentacji wpływają na możliwość porównania.
+
+| Pole | Co zapisujemy w fikcyjnym raporcie | Czego nie wnioskujemy |
+|---|---|---|
+| Obszar | Nazwa okolicy, strona, zakres widoczny | Stan miejsc poza kadrem |
+| Czas | Data rejestracji i data relacjonowanej zmiany | Dokładny początek procesu z samej fotografii |
+| Kadr | Widok, informacja o zmianie oświetlenia lub powiększenia | Rzeczywista gęstość włosów z różnicy obrazu |
+| Status | Odczytane informacje, ograniczenia i pytanie do klinicysty | Rozpoznanie bez właściwej oceny |
+
+```mermaid
+flowchart TD
+ A[Relacja i pochodzenie obrazu] --> B[Obszar i czas]
+ B --> C[Kadr i warunki]
+ C --> D{Czy dane sa porownywalne?}
+ D -->|Tak w danym zakresie| E[Zapis opisowy]
+ D -->|Nie lub niewiadoma| F[Ograniczenie i pytanie]
+ E --> G[Ocena uprawnionego zespolu]
+ F --> G
+```
+
+Alternatywa tekstowa: opisz źródło, obszar, datę, kadr i ograniczenia; jeśli porównanie jest niemożliwe, zachowaj niewiadomą i skieruj pytanie do właściwego specjalisty.
+
+## 2. Stacja A — dwa fikcyjne obrazy tej samej okolicy
+
+Prowadzący przygotowuje jedynie schematy geometryczne. W modelu A cienkie kreski przedstawiają włosy przy przedziałku. W modelu B zmieniono szerokość białej przestrzeni i kontrast, ale nie opisano sposobu powstania obrazu. Zadanie nie polega na ustalaniu liczby włosów. Student tworzy trzy zdania: obserwację, ograniczenie, pytanie. Przykład: „B ma większą jasną powierzchnię w przedstawionym kadrze. Warunki rejestracji nie są podane. Czy dostępne są porównywalne opisy tej samej okolicy?”. Nie dodaje twierdzenia o postępie choroby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UW1 | Zdjęcie z przodu porównano z widokiem z góry. | Zapisz różne widoki; nie obliczaj zmiany. |
+| UW2 | Jasną powierzchnię uznano za utratę mieszków. | Oddziel cechę obrazu od wniosku biologicznego. |
+| UW3 | Data otrzymania pliku zastąpiła datę wykonania. | Zachowaj osobne daty. |
+| UW4 | Obszar zasłonięty nazwano wolnym od zmian. | Oznacz brak możliwości oceny. |
+| UW5 | Odmowę fotografowania zapisano jako nieprzestrzeganie zaleceń. | Respektuj autonomię; zapisz wyłącznie uzgodniony zakres. |
+| UW6 | Nasilające się rzeczywiste dolegliwości mają czekać na ćwiczenie. | Zorganizuj właściwą konsultację; w nagłym zagrożeniu 112/999. |
+
+## 3. Stacja B — jakość zapisu a wynik kliniczny
+
+W projekcie poprawy jakości dokumentacji [2] przed wprowadzeniem materiału szkoleniowego 16 spośród 50 kart spełniało kryteria optymalnych zdjęć. W późniejszej próbie 33 spośród 50 miało prawidłowe zdjęcia obejmujące co najmniej trzy widoki. Różnica odsetków wynosiła 34 punkty procentowe. Jest to porównanie dokumentacji w dwóch próbach, a nie odsetek poprawy odrostu włosów. Badanie nie jest równoznaczne z losową próbą kliniczną. Nie wnioskujemy o skuteczności konkretnej terapii.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UW7 | 32% i 66% opisano jako zmianę liczby włosów. | Przywróć rzeczywisty punkt końcowy. |
+| UW8 | 34 punkty procentowe nazwano 34% wzrostu względnego. | Rozróżnij obie miary. |
+| UW9 | Dwie próby nazwano powtórnymi pomiarami wszystkich tych samych osób. | Brak podstaw do takiego założenia. |
+| UW10 | Liczbę widoków uznano za liczbę rozpoznań. | Zachowaj jednostkę. |
+| UW11 | Nieczytelny plik oceniono jako prawidłowy. | Zaznacz niewiadomą i ograniczenie techniczne. |
+| UW12 | Modelowa karta ma zastąpić badanie kliniczne. | Nie; wyłącznie ćwiczenie dokumentacyjne. |
+
+**Rachunek:** 16/50 = 32%, 33/50 = 66%, różnica 17 zapisów w równolicznych próbach. Zmiana względna względem 32% wynosi 106,25%. Nie utożsamiaj jej ze zmianą stanu zdrowia. W fikcyjnej karcie dopisz kryterium kompletności i sposób liczenia.
+
+## 4. H5P i samoocena
+
+[Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+
+Prowadzący przyznaje po dwa punkty za poprawną identyfikację pola, wskazanie ograniczenia, zachowanie jednostki, neutralne przekazanie i ochronę prywatności. Uczeń poprawia błędną interpretację w tym samym fikcyjnym raporcie. Nie dołącza prawdziwych danych medycznych. Rozdział uzupełniający rozwijamy do 2500–3500 słów, minimum połowę przeznaczając na praktykę. Niezależna recenzja dermatologiczna pozostaje otwarta.
+
+## Źródła
+
+1. Takwale A, Arthur E, Pearce J i wsp. A practical guide to the standardization of hair loss photography for clinicians. Clin Exp Dermatol. 2025;50(3):564–572. [PMID 39152787](https://pubmed.ncbi.nlm.nih.gov/39152787/), DOI 10.1093/ced/llae341.
+2. Standardization of Clinical Photos for Tracking Management of Hair Loss in Dermatology Clinics. [PMID 40772607](https://pubmed.ncbi.nlm.nih.gov/40772607/).
+
+EN, odczyt abstraktów 31.12.2026. Parafrazy, karty, diagram i animacja autorskie; bez reprodukcji fotografii lub formularzy.
