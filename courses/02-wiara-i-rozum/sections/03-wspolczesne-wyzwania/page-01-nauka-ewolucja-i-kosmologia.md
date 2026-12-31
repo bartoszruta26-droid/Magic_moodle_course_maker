@@ -250,6 +250,21 @@ Zapisz w dwóch zdaniach, czym różni się poprawienie rysunku od zmiany hipote
 
 **Ćwiczenie:** dwa fikcyjne oszacowania wynoszą 12 ± 2 i 15 ± 2 w umownych jednostkach. Przedziały 10–14 i 13–17 częściowo się pokrywają. Nie są to dane astronomiczne ani test istotności. Zaproponuj dwa pytania o metodę i jedną granicę wniosku. Materiał źródłowy EN odczytano 30.12.2026; parafraza bez reprodukcji grafik. Istniejące H5P pozostaje powiązane.
 
+## 16. Warsztat K. Soczewkowanie grawitacyjne — obraz a liczba źródeł
+
+[NASA — Hubble Sees Supernova Split into Four Images by Cosmic Lens](https://science.nasa.gov/missions/hubble/hubble-sees-supernova-split-into-four-images-by-cosmic-lens/) przedstawia przypadek wielu obrazów jednego odległego wybuchu gwiazdy. Rozkład masy na drodze światła wpływa na jego obserwowaną trajektorię; różne drogi mogą odpowiadać różnym opóźnieniom. Obraz teleskopu nie jest więc zawsze bezpośrednim licznikiem odrębnych obiektów. Uczestnik odróżnia pomiar obrazu, wnioskowanie fizyczne oraz pytanie filozoficzne o poznawalność świata.
+
+| Karta | Modelowy argument | Korekta |
+|---|---|---|
+| SO1 | Cztery obrazy nazwano czterema wybuchami. | Sprawdź model i identyfikację źródła. |
+| SO2 | Zmianę kształtu obrazu przypisano zmianie samego źródła. | Rozważ wpływ pośredniczącego układu fizycznego. |
+| SO3 | Obrazy uznano za jednoczesne bez sprawdzenia czasu. | Zachowaj różnice w drodze i czasie obserwacji. |
+| SO4 | Schemat dydaktyczny nazwano zdjęciem teleskopowym. | Podaj typ materiału i ograniczenia. |
+| SO5 | Niepewność modelu utożsamiono z dowolnością interpretacji. | Wskaż dane potrzebne do porównania hipotez. |
+| SO6 | Opis fizyczny uznano za automatyczne rozstrzygnięcie metafizyczne. | Ujawnij dodatkową przesłankę filozoficzną. |
+
+**Ćwiczenie:** w fikcyjnej karcie zapisano cztery obrazy A1–A4 przypisane jednemu źródłu A oraz dwa obrazy B1–B2 przypisane źródłu B. Liczba obrazów wynosi sześć, liczba modelowych źródeł dwa. Narysuj tabelę przyporządkowania i wskaż, co się zmieni, jeżeli identyfikacja jednego obrazu pozostanie niepewna. To abstrakcyjny przykład, nie dane z teleskopu. Materiał NASA EN odczytano 31.12.2026, odsyłacz bez kopiowania zdjęcia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. Jan Paweł II. Fides et ratio. Encyklika; 14 IX 1998, nr 34 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
