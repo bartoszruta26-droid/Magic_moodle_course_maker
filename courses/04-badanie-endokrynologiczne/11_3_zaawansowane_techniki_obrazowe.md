@@ -61,6 +61,25 @@ W realnych badaniach bezpieczeństwo pola magnetycznego, implantów i kontrastu 
 
 Karta raportu EDU: identyfikator, narząd, pytanie, technika, faza, jednostki, ograniczenia, brakujące metadane, wskazanie osoby odpowiedzialnej. Punktacja 0–2 za dobór pytania, metodę, poprawność rachunków, ograniczenia, bezpieczeństwo i eskalację. Próg 10/12 z zaliczonym bezpieczeństwem. Materiał nie nadaje kwalifikacji do obrazowania.
 
+## 6. Pracownia D — standaryzacja filtrowania obrazów i granice odtwarzalności
+
+W pracy Whybra i wsp. [8] w ramach IBSI porównywano implementacje filtrów stosowanych w radiomice. W pierwszej fazie 15 zespołów opracowało 33 referencyjne obrazy przefiltrowane dla 36 konfiguracji; w drugiej 11 zespołów ustalało wartości odniesienia dla cech obliczanych na obrazie TK w określonych warunkach. Opracowanie wartości referencyjnych ma znaczenie dla odtwarzalności technicznej, nie stanowi jednak walidacji diagnostycznej konkretnej cechy w endokrynologii. Rozróżnienie jest istotne, ponieważ zgodność obliczeń nie gwarantuje prawidłowej interpretacji biologicznej, a porównanie cech wymaga znajomości przetwarzania danych.
+
+![Cztery pola porównywalności obrazów](media/11_03_cztery_pola_opisu_obrazowania.svg)
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| OB1 | 15 zespołów nazwano liczbą pacjentów. | Zachowaj jednostkę analizy. |
+| OB2 | Wynik testu fantomu uznano za czułość diagnostyczną. | Rozdziel weryfikację techniczną i kliniczną. |
+| OB3 | Dwa algorytmy mają odmienną konfigurację, lecz porównano wartości bez metadanych. | Zapisz ograniczenie porównywalności. |
+| OB4 | Pierwszą i drugą fazę uznano za niezależne kohorty pacjentów. | Sprawdź projekt i charakter danych. |
+| OB5 | Brak opisu wersji programu zastąpiono wersją najnowszą. | Oznacz niewiadomą. |
+| OB6 | Wynik radiomiczny nazwano bezpośrednim pomiarem hormonu. | Rozróżnij cechę obrazu i badanie biochemiczne. |
+
+**Rachunek:** w abstrakcyjnym modelu 12 konfiguracji ma udokumentowaną wersję algorytmu, 10 ma opis metody wstępnego przetwarzania, osiem oba pola. Przy 16 konfiguracjach kompletność obu pól wynosi 50%; co najmniej jednego 14/16 = 87,5%. Nie oznacza to odsetka klinicznie poprawnych wyników. Uczestnik przygotowuje czteropolową metrykę: metoda, warunki, jednostka, granica wnioskowania. Nie obsługujemy obrazów pacjentów ani nie skanujemy uczestników.
+
+**Samoocena:** [H5P — cztery pola opisu obrazowania](h5p/11_03_cztery_pola_opisu_obrazowania.h5p), trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana 3,2 s. Karty OB1–OB6 stanowią alternatywę tekstową. Import, działanie bibliotek H5P i dostępność pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów.
+
 ## Bibliografia
 
 1. ETA. [Clinical Practice Guidelines for thyroid nodule management](https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/). 2023.
@@ -70,5 +89,7 @@ Karta raportu EDU: identyfikator, narząd, pytanie, technika, faza, jednostki, o
 5. [Image Biomarker Standardisation Initiative](https://ibsi.readthedocs.io/en/latest/).
 6. ACR. [MR Safety Resources](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/radiology-safety/mr-safety).
 7. ACR. [Manual on Contrast Media](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual).
+
+8. Whybra P, et al. The Image Biomarker Standardization Initiative: Standardized Convolutional Filters for Reproducible Radiomics and Enhanced Clinical Insights. Radiology. 2024;310(2):e231319. [PMID 38319168](https://pubmed.ncbi.nlm.nih.gov/38319168/). Odczyt 31.12.2026. Parafraza autorska; grafika i karty syntetyczne, animacja ze wspólnego szablonu edukacyjnego.
 
 *Przed publikacją: niezależna recenzja kliniczna i radiologiczna oraz próba importu Moodle.*
