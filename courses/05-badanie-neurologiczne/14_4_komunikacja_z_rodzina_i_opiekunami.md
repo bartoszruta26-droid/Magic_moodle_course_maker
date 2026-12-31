@@ -1625,3 +1625,19 @@ W modelowym rejestrze 12 komunikatów 9 wskazuje rok i adresata, 8 etap naboru, 
 
 **Dodatkowe źródła, odczyt 28.12.2026:** [MRPiPS, konkurs NGO 2027](https://www.gov.pl/web/rodzina/otwarty-konkurs-ofert-w-ramach-programu-resortowego-ministra-rodziny-pracy-i-polityki-spolecznej-opieka-wytchnieniowa-dla-organizacji-pozarzadowych--edycja-2027), PL; [GOPS Jasło, rozeznanie potrzeb](https://samorzad.gov.pl/web/gops-jaslo/opieka-wytchnieniowa--edycja-2027), PL; [NICE NG150, §1.3.14](https://www.nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869#page=16), EN. Odsyłacze bez reprodukcji dokumentów; niezależna recenzja kliniczna, społeczna i prawna otwarta.
 
+## 32. Pracownia informacji: potrzeby opiekuna i osoby wspieranej
+
+NICE NG150, zalecenia 1.2.8 oraz 1.3.6–1.3.12, opisuje możliwość odrębnej, poufnej rozmowy z opiekunem oraz dostosowanie formy właściwej oceny do jego potrzeb. Połączenie oceny obu osób może być rozważane, jeśli obie tego chcą; nie należy zakładać z góry gotowości lub możliwości wykonywania określonych zadań opiekuńczych. Są to zalecenia brytyjskie, nie polska podstawa prawna przyznania świadczenia. W dydaktyce odróżniamy rolę opiekuna, jego własne potrzeby, preferencje osoby wspieranej i zakres informacji, które można przekazać uprawnionemu zespołowi.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| OW7 | W planie wpisano dostępność bliskiej osoby bez uzgodnienia. | Zapisz brak potwierdzenia, nie domniemaj gotowości. |
+| OW8 | Opiekun zgłasza własną potrzebę odpoczynku, a dokument opisuje jedynie stan pacjenta. | Zachowaj odrębne perspektywy. |
+| OW9 | Wymagana forma komunikacji jest niedostępna dla opiekuna. | Wskaż potrzebę równoważnego sposobu kontaktu. |
+| OW10 | Wspólną rozmowę uznano za zgodę na ujawnienie wszystkich danych. | Rozróżnij udział i podstawę udostępnienia. |
+| OW11 | Brytyjską wytyczną przedstawiono jako decyzję przyznającą świadczenie w Polsce. | Wskaż granice stosowania źródła. |
+| OW12 | Realne zagrożenie ma czekać na potwierdzenie zastępstwa. | Natychmiast uzyskaj właściwą pomoc. |
+
+**Warsztat:** przygotuj dwie odrębne fikcyjne metryki zgłoszonych potrzeb, określ dostępną formę kontaktu i rzeczywisty stan uzgodnień. Nie kontaktuj się z rzeczywistymi rodzinami, nie przetwarzaj danych i nie przyznawaj świadczeń. H5P pozostaje powiązany.
+
+Źródło: [NICE NG150, s. 12–15](https://www.nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869#page=15), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna, społeczna i prawna otwarta.
