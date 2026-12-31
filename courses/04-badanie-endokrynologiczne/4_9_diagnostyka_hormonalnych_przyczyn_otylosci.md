@@ -1189,6 +1189,21 @@ W aktualizacji [ADA Standards of Care 2027, rozdział 2][10] wskazano nakładani
 
 Po dwa punkty za kartę i cztery za wskazanie ograniczeń oraz zachowanie neutralnego języka. Nie dobieramy terapii, badań i dawek, nie wykonujemy pomiarów. [H5P: cztery pola oceny otyłości i glikemii](h5p/04_09_cztery_pola_otylosci.h5p) — cztery hotspoty, cztery obrazy do samodzielnego przewijania, autorski GIF 3,2 s bez zapętlenia i trzy pytania decyzyjne. Tabela stanowi alternatywę tekstową. Pakiet content-only, zależności w manifeście, recenzja kliniczna i odtwarzanie Moodle otwarte.
 
+## 24. Pracownia: BMI, nadmiar tkanki tłuszczowej i zakres definicji
+
+Komisja Lancet Diabetes & Endocrinology [12] w 2025 r. przedstawiła uzgodnioną propozycję rozróżnienia otyłości klinicznej i przedklinicznej. Wskazała ograniczenia BMI jako samodzielnego opisu zdrowia człowieka i odrębne znaczenie nadmiernej ilości tkanki tłuszczowej, funkcjonowania narządów oraz codziennych aktywności. Jest to propozycja konsensusowa, nie dowód, że określony wynik BMI oznacza przyczynę hormonalną lub że każdy system ochrony zdrowia przyjął identyczne definicje. W 2026 r. Endocrine Society [13] poddało ramy komisji odrębnej ocenie, uwzględniając m.in. możliwość wdrożenia i kwestię równego dostępu. Rozdzielamy pojęcia: wskaźnik antropometryczny, udokumentowaną ocenę funkcjonalną, klasyfikację choroby oraz ustalenie jej etiologii. Żadnej z tych informacji nie wolno utożsamiać z wartością osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OT7 | Pojedynczy BMI nazwano obrazem całej funkcji narządów. | Zachowaj zakres wskaźnika. |
+| OT8 | Propozycję komisji nazwano obowiązującym wszędzie prawem. | Podaj źródło, datę i rodzaj dokumentu. |
+| OT9 | Ograniczenie aktywności przypisano automatycznie jednemu czynnikowi. | Oddziel relację, ocenę i nieustaloną przyczynę. |
+| OT10 | Brak opisu funkcjonalnego uznano za potwierdzenie prawidłowej funkcji. | Zapisz brak informacji. |
+| OT11 | Ocenę medyczną zastąpiono osądem wyglądu. | Zachowaj neutralny język i godność. |
+| OT12 | W realnym zagrożeniu oczekuje się na klasyfikację. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** zestaw dwa fikcyjne opisy dokumentów, w których zapisano różne źródła i daty. Oznacz nazwę klasyfikacji, zakres wniosku i niewiadomą. Nie mierz uczestników, nie ustalaj indywidualnych rozpoznań, terapii ani diet. H5P pozostaje powiązany.
+
 ## Piśmiennictwo
 
 1. Pasquali R, Casanueva FF, Haluzik M, van Hulsteijn LT, Ledoux S, Monteiro MP, Salvador J, Santini F, Toplak H, Dekkers OM. European Society of Endocrinology Clinical Practice Guideline: Endocrine work-up in obesity. *European Journal of Endocrinology*. 2020;182(1):G1–G32. doi: [10.1530/EJE-19-0893](https://doi.org/10.1530/EJE-19-0893). Pełny tekst: [Oxford Academic](https://academic.oup.com/ejendo/article/182/1/G1/6653910).
@@ -1208,3 +1223,6 @@ Po dwa punkty za kartę i cztery za wskazanie ograniczeń oraz zachowanie neutra
 Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów.
 
 **Uwaga redakcyjna:** progi diagnostyczne i zakresy referencyjne należy każdorazowo weryfikować w aktualnych wytycznych, dokumentacji metody laboratoryjnej i lokalnych procedurach. W razie rozbieżności pierwszeństwo ma aktualna, właściwa dla danej populacji rekomendacja kliniczna oraz indywidualna ocena specjalisty.
+
+12. Rubino F, Cummings DE, Eckel RH i wsp. Definition and diagnostic criteria of clinical obesity. Lancet Diabetes Endocrinol. 2025;13(3):221–262. [PMID 39824205](https://pubmed.ncbi.nlm.nih.gov/39824205/), DOI 10.1016/S2213-8587(24)00316-4; [sprostowanie PMID 40015811](https://pubmed.ncbi.nlm.nih.gov/40015811/).
+13. Defining disease or delaying care? A conceptual and clinical appraisal of the Lancet obesity framework. [PMID 41925581](https://pubmed.ncbi.nlm.nih.gov/41925581/), DOI 10.1210/clinem/dgag097. EN, abstrakty odczytano 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny, niezależna recenzja kliniczna otwarta.
