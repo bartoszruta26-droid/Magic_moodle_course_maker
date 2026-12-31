@@ -111,6 +111,21 @@ Podręcznik [OpenStax, Introduction to Philosophy, §2.4](https://openstax.org/b
 
 **Warsztat:** wybierz B32 lub B33. Dodaj jedno alternatywne wyjaśnienie albo możliwy wyjątek. Uzasadnij zmianę stopnia pewności wniosku w dwóch zdaniach. Nie zmieniamy konfiguracji lekcji, punktacji ani H5P. Źródło EN, odczyt 31.12.2026; parafraza i scenariusze autorskie.
 
+## Dodatkowy wybór H: rekonstrukcja argumentu bez zmiany jego sensu
+
+[OpenStax, Introduction to Philosophy, §5.3](https://openstax.org/books/introduction-philosophy/pages/5-3-arguments) omawia rozumowanie jako zespół racji przemawiających za wnioskiem. Przy analizie oddzielamy treść przesłanek od ich rzeczywistej zdolności uzasadniania konkluzji. Aby uczciwie ocenić cudzą wypowiedź, najpierw przedstawmy jej argument w możliwie przejrzystej formie. Jeśli konieczne jest dopowiedzenie niewyrażonej przesłanki, zaznaczamy, że to nasza rekonstrukcja, a nie cytat. Właśnie dzięki takiemu rozróżnieniu rozmówca może sprostować nasze rozumienie bez potrzeby porzucania całego stanowiska.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| B37 | „Wszystkie prace złożono terminowo, dlatego nie trzeba poprawiać harmonogramu”. | Oddziel przesłankę od oceny potrzeby zmiany. |
+| B38 | W rozmowie pominięto warunek istotny dla wniosku. | Zachowaj warunek w rekonstrukcji. |
+| B39 | Własną dodatkową przesłankę zapisano jako cytat autora. | Oznacz ją jako interpretację. |
+| B40 | Przesłanka jest prawdziwa, lecz nie uzasadnia wniosku. | Oceń związek logiczny, nie samą prawdziwość. |
+| B41 | Autor podał dwa argumenty, a streszczenie zachowało tylko jeden. | Wskaż ograniczenie streszczenia. |
+| B42 | W argumentacji wykryto błąd i przypisano osobie nieuczciwość. | Oddziel krytykę argumentu od oceny intencji. |
+
+**Warsztat:** rozpisz kartę B37 w dwóch wersjach: najpierw dosłowny sens, następnie hipotetyczne dodatkowe założenie o kryteriach zmiany harmonogramu. Wskaż różnicę między tymi wersjami, podaj przykład sytuacji, w której terminowość nie wystarcza do uzasadnienia wniosku, i zaproponuj pytanie wyjaśniające. Konfiguracja, oceny i H5P pozostają bez zmian. Źródło EN, odczyt 31.12.2026; parafraza i ćwiczenia autorskie.
+
 W projekcie lekcji przewidziano powrót do pytania lub przejście dalej. Skorzystaj z przycisków dostępnych po wdrożeniu. Nie zmieniono zasad oceniania; ich rzeczywiste działanie wymaga pilotażu Moodle.
 
 Źródła odczytano 27.12.2026, 28.12.2026 i 29.12.2026 (Arystoteles, Metafizyka IV), EN; odsyłacze bez reprodukcji tekstów. Arystoteles, De interpretatione 6–7, wersje EN i grecka, odczyt 29.12.2026.
