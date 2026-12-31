@@ -98,6 +98,21 @@ Keret i wsp. [6] ocenili właściwości pomiarowe SF-36 u 105 osób z idiopatycz
 
 **Ćwiczenie:** dwie modelowe serie A=(2,4,6) i B=(2,5,7) różnią się przy drugim i trzecim zapisie. Wskaż daty, źródło i jednostkę; liczby umowne nie są wynikami SF-36. Nie ustalaj progów. H5P pozostaje powiązany.
 
+## 8. Stacja — rozbieżności perspektyw osoby i specjalisty
+
+Keret i wsp. [7] w przekrojowej analizie 50 osób z idiopatycznymi miopatiami zapalnymi wykazali rozbieżności pomiędzy globalnymi ocenami aktywności choroby dokonywanymi przez pacjenta i lekarza u 30% badanych, stosując wcześniej określoną definicję rozbieżności. W analizie oceny pacjentów były silnie związane m.in. z funkcjonowaniem i zmęczeniem, podczas gdy ocena lekarza wiązała się głównie z aktywnością choroby mięśni. Są to powiązania w tej próbie, a nie podstawa przypisywania racji jednej stronie. Różne perspektywy mogą odzwierciedlać odmienne aspekty tego samego doświadczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MF37 | Rozbieżność nazwana błędem pacjenta. | Rozdziel perspektywy i ustal zakres. |
+| MF38 | Jedną miarę zastąpiono drugą. | Zachowaj odrębne wyniki. |
+| MF39 | 30% opisano jako uniwersalny odsetek wszystkich chorych. | Ogranicz do konkretnej próby. |
+| MF40 | Związek zmęczenia z oceną uznano za dowód przyczyny. | Zachowaj ograniczenia przekrojowego projektu. |
+| MF41 | Relację o bólu pominięto, bo inne dane są stabilne. | Zachowaj relację i pytanie do właściwego zespołu. |
+| MF42 | Wyniki kart mają zmienić leczenie. | Nie; ćwiczenie wyłącznie dokumentacyjne. |
+
+**Warsztat:** przygotuj notę dla fikcyjnego przypadku: odczuwana trudność, zakres profesjonalnej oceny, źródło rozbieżności, pytanie do uzgodnienia. W badanej próbie 30% z 50 to 15 osób; nie przenoś tej liczby na indywidualne ryzyko. Nie odtwarzaj skal, nie wykonuj badań i nie zalecaj terapii. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Jensen KY, Alcazar J, Aagaard P i wsp. [Premature ageing in myositis: Impairments in physical function, muscle power and body composition](https://pubmed.ncbi.nlm.nih.gov/42762544/). Semin Arthritis Rheum. 2026;81:153073. DOI: 10.1016/j.semarthrit.2026.153073. [Kopenhaski profil publikacji i pełny tekst CC BY](https://researchprofiles.ku.dk/en/publications/premature-ageing-in-myositis-impairments-in-physical-function-mus/). EN, odczyt 30.12.2026. Parafraza autorska; bez reprodukcji tabel i instrumentów.
@@ -113,3 +128,5 @@ Recenzja kliniczna, pedagogiczna, uzgodnienie wersji rozdziału i import Moodle 
 5. Feldon M, Noroozi Farhadi P, Brunner HI i wsp. Predictors of Reduced Health-Related Quality of Life in Adult Patients With Idiopathic Inflammatory Myopathies. Arthritis Care Res (Hoboken). 2017;69(11):1743–1750. [PMID 28118525](https://pubmed.ncbi.nlm.nih.gov/28118525/), DOI 10.1002/acr.23198. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 6. Keret S, Aggarwal A, Almackenzie M i wsp. Short Form-36 psychometric properties in idiopathic inflammatory myopathies: reliability, validity and responsiveness. Rheumatology (Oxford). 2025;64(8):4695–4702. [PMID 40279268](https://pubmed.ncbi.nlm.nih.gov/40279268/), DOI 10.1093/rheumatology/keaf219. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+7. Keret S, Saygin D, Moghadam-Kia S i wsp. Discordance between patient- and physician-reported disease activity in adult idiopathic inflammatory myopathy. Rheumatology (Oxford). 2023;62(12):3957–3961. [PMID 37348555](https://pubmed.ncbi.nlm.nih.gov/37348555/), DOI 10.1093/rheumatology/kead316. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
