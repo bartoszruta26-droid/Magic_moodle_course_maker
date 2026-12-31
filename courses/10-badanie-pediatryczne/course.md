@@ -69,6 +69,7 @@
    - 2.4.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.4.3. Przypadek kliniczny, dokumentacja i samoocena
 2.5. Wywiad żywieniowy
+   - [Materiał praktyczny](2_5_wywiad_zywieniowy.md) · [H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p) — do recenzji
    - 2.5.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 2.5.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.5.3. Przypadek kliniczny, dokumentacja i samoocena

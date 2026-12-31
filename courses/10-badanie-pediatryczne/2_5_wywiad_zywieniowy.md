@@ -1,0 +1,85 @@
+# 2.5. Wywiad żywieniowy dziecka – rzetelna rozmowa, zapis i interpretacja danych
+
+**Status:** roboczy materiał dydaktyczny do niezależnej recenzji pediatrycznej i dietetycznej. Pracownia obejmuje wyłącznie fikcyjne dokumenty. Nie służy obliczaniu osobistych potrzeb energetycznych, diagnozowaniu, modyfikowaniu żywienia dziecka ani wprowadzaniu ograniczeń pokarmowych. Szczegółowa ocena oraz zalecenia należą do zespołu posiadającego właściwe kwalifikacje.
+
+## 2.5.1. Podstawy teoretyczne i odrębności wieku rozwojowego
+
+Wywiad żywieniowy jest opisem doświadczeń i warunków związanych z odżywianiem. Łączy informacje o sposobie karmienia, okolicznościach posiłków, zmianach w czasie, dostępności żywności, samodzielności i zgłaszanych trudnościach. Nie jest samodzielnym testem rozpoznającym chorobę. Wynik należy rozumieć wraz z informacjami o rozwoju, stanie zdrowia i kontekście rodzinnym.
+
+Wiek uczestnika zmienia znaczenie odpowiedzi: u niemowlęcia relacja zwykle pochodzi od opiekuna, w wieku szkolnym można uzyskać również relację samego dziecka, a u nastolatka szczególnego znaczenia nabierają prywatność, język wolny od stygmatyzacji i autonomia adekwatna do wieku. Dokument WHO z 2023 r. dotyczy żywienia uzupełniającego w przedziale 6–23 miesięcy [1]. Nie jest uniwersalnym dokumentem dla wszystkich grup wieku. NICE NG75 zaleca przy obawach o wzrastanie kompleksowe zebranie informacji o żywieniu i rozwoju; ewentualna bezpośrednia obserwacja wymaga odpowiednich kompetencji [2]. Uczestnicy kursu nie obserwują rzeczywistych dzieci.
+
+| Etap rozwoju | Przykładowy przedmiot rozmowy | Granica wnioskowania |
+|---|---|---|
+| Niemowlę | Kto opiekuje się dzieckiem, jakie są okoliczności i trudności podczas karmienia | Relacja nie jest pomiarem rzeczywistej ilości spożytej. |
+| Małe dziecko | Zmienność między dniami, dostępność posiłków i kontekst wspólnego stołu | Pojedyncza odmowa nie dowodzi choroby. |
+| Wiek szkolny | Różnice między domem, szkołą i innymi miejscami | Nie przypisywać rodzinie informacji pochodzącej od szkoły. |
+| Nastolatek | Własna perspektywa, bezpieczeństwo rozmowy, zgłaszane obawy | Nie wymuszać ujawniania wrażliwych danych publicznie. |
+
+## 2.5.2. Pracownia praktyczna: dokumentacja i bezpieczeństwo
+
+**Cel:** w ciągu 25 minut uczestnik przekształca niespójny opis fikcyjnej rodziny w czytelne, neutralne podsumowanie, bez dopisywania brakujących faktów. Pary pracują na identycznych kartach, następnie porównują uzyskane notatki.
+
+![Cztery pola wywiadu żywieniowego](media/02_05_cztery_pola_wywiadu_zywieniowego.svg)
+
+### Cztery pola zapisu
+
+1. **Kontekst:** wiek, otoczenie, osoba obecna przy posiłku i cel rozmowy. Rozmowa zaczyna się od potrzeb rodziny, nie od oceny jej stylu życia.
+2. **Źródło:** kto przekazał informację? Opis produktu na opakowaniu jest czymś innym niż wspomnienie opiekuna, a zapisana porcja czymś innym niż ilość faktycznie zjedzona.
+3. **Czas:** data sporządzenia notatki i okres, którego dotyczą dane. Zmiana rutyny w tygodniu choroby nie jest automatycznie reprezentatywna dla całego miesiąca.
+4. **Granica:** które informacje są pewne, zgłoszone, nieporównywalne lub brakujące? Nie zamieniaj zapisu „nie wiadomo” na „nie występuje”.
+
+```mermaid
+flowchart TD
+ A["Fikcyjne relacje o posiłkach"] --> B["Kontekst i pochodzenie"]
+ B --> C["Okres i kompletność"]
+ C --> D["Rozbieżności: zachowaj obie wersje"]
+ C --> E["Spójne dane: podsumuj"]
+ D --> F["Pytanie do właściwego specjalisty"]
+ E --> F
+```
+
+Alternatywa tekstowa: najpierw ustalenie kontekstu i autora, potem okresu, kompletności oraz ewentualnych rozbieżności; na końcu przekazanie zwięzłej notatki, nie rozpoznania.
+
+### Przykład arkusza
+
+| Pole | Fikcyjna wersja A | Fikcyjna wersja B |
+|---|---|---|
+| Miejsce | Dom | Szkoła |
+| Źródło | Opiekun | Notatka szkolna |
+| Czas | Sobota | Poniedziałek |
+| Opis | „Zjadł część obiadu” | „Podano obiad” |
+| Wniosek do przekazania | Nieznana dokładna ilość | Nieznane spożycie |
+
+Zadanie: sporządzić dwa zdania, które zachowują oba źródła. Przykład: „Opiekun opisuje sobotni posiłek jako częściowo spożyty, bez ilości. Poniedziałkowa notatka szkolna potwierdza jedynie podanie posiłku”. Nie wolno obliczać średniej z nieznanych wartości ani przypisywać im zera. Szczególnie ważne jest rozróżnienie posiłku zaoferowanego, dostępnego i spożytego.
+
+### Pracownia rachunkowa
+
+W syntetycznym arkuszu do celów dydaktycznych zaplanowano siedem rubryk dziennych. Pięć zawiera opis; dwie są puste. Kompletność zapisu wynosi 5/7 × 100 = 71,4%. Nie oznacza to, że dziecko zjadło 71,4% posiłków, ani że pozostałe dwa dni były bez żywności. Podaj mianownik, kryterium kompletnego zapisu i okres. Powtórz ćwiczenie, gdy jedna z pięciu rubryk opisuje dwa dni: liczba wypełnionych rubryk pozostaje pięć, ale liczba dni objętych relacją wymaga wyjaśnienia.
+
+## 2.5.3. Przypadki dokumentacyjne, samoocena i komunikacja
+
+| Karta | Fikcyjna okoliczność | Oczekiwane rozwiązanie |
+|---|---|---|
+| A | Opiekun mówi „zawsze”, lecz opisuje tylko weekend | Zapisać konkretny przedział; nie rozszerzać obserwacji. |
+| B | Dziecko i opiekun różnie opisują posiłek | Zachować obie perspektywy; nie rozstrzygać bez danych. |
+| C | Formularz nie przewiduje odpowiedzi „nie wiem” | Oznaczyć brak danych jawnie. |
+| D | Zapis używa nieokreślonej miary „miska” | Zachować oryginalną miarę, nie przyjmować pojemności. |
+| E | W notatce nazwano rodzinę „niezdyscyplinowaną” | Zastąpić ocenę konkretnym zgłoszonym faktem. |
+| F | Źródło dotyczy dzieci 6–23 miesięcy, karta wieku szkolnego | Nie rozszerzać wytycznej poza jej zakres. |
+
+Po rozwiązaniu kart uczestnik przedstawia podsumowanie w 60 sekund. Oceniający przyznaje po jednym punkcie za identyfikację źródła, okresu, poprawne odnotowanie braku, neutralny język i wskazanie granicy kompetencji. Krytyczny błąd to dopisywanie zaleceń żywieniowych na podstawie fikcji lub ujawnianie danych rzeczywistych dzieci. W razie realnego gwałtownego pogorszenia, trudności z oddychaniem lub utraty przytomności potrzebna jest natychmiastowa pomoc medyczna, a nie kontynuowanie formularza.
+
+### Interaktywna samoocena
+
+[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–F powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
+
+**Cel redakcyjny:** 2500–3500 słów. Kolejne rozszerzenia: porównanie narzędzi ankietowych, różnice między raportem jednodniowym a opisem rutyny, dostępność i uwarunkowania społeczne, bez wykonywania wywiadów na rzeczywistych dzieciach.
+
+## Bibliografia
+
+1. World Health Organization. WHO guideline for complementary feeding of infants and young children 6–23 months of age. Geneva: WHO; 2023. [Dokument](https://www.who.int/publications/i/item/9789240081864). CC BY-NC-SA 3.0 IGO, odsyłacz bez reprodukcji.
+2. NICE. Faltering growth: recognition and management of faltering growth in children. NG75, zalecenia 1.2.6–1.2.12. [Wytyczna](https://www.nice.org.uk/guidance/ng75/chapter/recommendations). Odsyłacz do źródła, bez reprodukcji.
+3. NICE. Faltering growth. QS197, quality statement 2. [Standard](https://www.nice.org.uk/guidance/qs197). Odsyłacz do źródła.
+4. WHO. [Infant and young child feeding](https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding). Materiał informacyjny, odsyłacz.
+
+Źródła zweryfikowano 31.12.2026. Grafika SVG i karty są autorskie; GIF stanowi wspólny szablon edukacyjny. Recenzja specjalistyczna i pilotaż Moodle pozostają otwarte.
