@@ -141,9 +141,24 @@ Artykuł 13 Konwencji [9] dotyczy swobody wypowiedzi, w tym poszukiwania, odbier
 
 **Warsztat:** przygotuj trzy równoważne prezentacje fikcyjnej historii: krótkie opowiadanie, komiks i kartę pojęć. W każdej wskaż informację potwierdzoną, niewiadomą i granicę prywatności. Porównaj rezultaty bez oceniania osobistych przekonań. Uczestnik może zmienić formę bez podawania powodu.
 
+## 6.7. Pracownia tożsamości, sumienia i dojrzewania
+
+Artykuł 14 Konwencji [10] odnosi się do wolności myśli, sumienia i religii dziecka, a zarazem poszanowania praw i obowiązków rodziców lub opiekunów w zakresie prowadzenia dziecka stosownie do jego rozwijających się zdolności. Przewiduje także uwarunkowania ewentualnych ograniczeń manifestowania przekonań. W odniesieniu do katechezy odróżniamy nauczanie treści religijnych od wymogu ujawniania osobistej wiary lub doświadczeń rodzinnych. Prawo do tożsamości nie jest podstawą do publicznego wymuszania deklaracji. Nie rozstrzygamy indywidualnych sporów dotyczących wychowania.
+
+| Karta | Sytuacja modelowa | Rozwiązanie |
+|---|---|---|
+| TO43 | Uczeń chce zadać pytanie o przedstawioną doktrynę. | Zapewnij neutralne, rzeczowe objaśnienie. |
+| TO44 | Uczestnika oceniono za brak deklaracji przekonań. | Rozdziel wiedzę i osobiste sumienie. |
+| TO45 | Prawo opiekuna nazwano nieograniczoną kontrolą. | Uwzględnij rozwijające się zdolności i granice prawa. |
+| TO46 | Uczeń posłużył się neutralnym przykładem. | Uznaj równoważność formy. |
+| TO47 | Prowadzący chce sam rozstrzygać spór rodzinny. | Wskaż granice roli i właściwe wsparcie. |
+| TO48 | Informację o przekonaniach dziecka upubliczniono bez potrzeby. | Szanuj prywatność. |
+
+**Warsztat:** przygotuj dwa równorzędne polecenia: jedno dotyczące wiedzy o nauczaniu Kościoła, drugie analizy fikcyjnej historii tożsamości. W obu oceniaj poprawność pojęć, nie wyznanie ucznia. Nie zbieraj prywatnych informacji i nie wymuszaj wypowiedzi.
+
 ## 7. H5P i kryteria oceny
 
-[H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO42. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
+[H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO48. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
 
 ## Źródła
 
@@ -164,3 +179,5 @@ Odczyt 30.12.2026. Parafrazy i karty autorskie; recenzja teologiczna, pedagogicz
 8. ONZ. Convention on the Rights of the Child, art. 2. [Tekst EN](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=2), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. UNICEF. [Convention on the Rights of the Child, art. 13](https://www.unicef.org/child-rights-convention/convention-text), odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
+
+10. UNICEF. [Convention on the Rights of the Child, art. 14](https://www.unicef.org/child-rights-convention/convention-text), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne, recenzja prawna i pedagogiczna otwarta.
