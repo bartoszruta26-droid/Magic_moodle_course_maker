@@ -176,6 +176,21 @@ Arne i wsp. [10] analizowali wyniki z dokumentacji pacjentów w szwedzkim region
 
 **Ćwiczenie:** 316/533≈59,3%, 241/533≈45,2%. Są to udziały dostępności odmiennych informacji w podgrupie, nie odsetki prawidłowych rozpoznań. Przygotuj fikcyjną metrykę źródła, zakresu, jednostki i czasu, nie wykonując prób oddechowych. H5P pozostaje powiązany.
 
+### Pracownia jakości zapisu i interpretacji
+
+Rothnie i wsp. [11] analizowali zapisy spirometryczne z bazy brytyjskiej podstawowej opieki zdrowotnej. Uzyskano zapisy 306 pacjentów; 221 wykonano w placówkach podstawowej opieki, a 218 z tych 221 uznano za odpowiedniej jakości technicznej. Autorzy zauważyli, że jakość przeprowadzenia pomiaru nie przekładała się automatycznie na poprawność jego interpretacji. W ćwiczeniu nie wykonuje się spirometrii ani nie ustala kryteriów diagnostycznych. Rozdzielamy istnienie zapisu, potwierdzony zakres kontroli jakości, jego interpretację i ostateczne rozpoznanie właściwego zespołu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PC43 | 306 zapisów nazwano liczbą zapisów z podstawowej opieki. | Zachowaj podgrupę. |
+| PC44 | Wynik kontroli jakości oznaczono jako potwierdzenie rozpoznania. | Rozdziel właściwości zapisu i interpretację. |
+| PC45 | W systemie jest liczba, ale brak raportu. | Nie zastępuj nieznanych metadanych domysłem. |
+| PC46 | Porównanie jednej bazy uznano za uniwersalny wynik wszystkich placówek. | Ogranicz do konkretnego badania. |
+| PC47 | Brak odczytu nazwano prawidłowym wynikiem. | Zachowaj niewiadomą. |
+| PC48 | W rzeczywistym zagrożeniu oczekuje się na interpretację pliku. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** oblicz 218/221 ≈ 98,6% jako udział zapisów odpowiedniej jakości w określonej podgrupie, nie jako odsetek poprawnych diagnoz. W fikcyjnym rejestrze oznacz datę, źródło, status kontroli jakości oraz status interpretacji. Nie przeprowadzaj prób oddechowych ani nie zmieniaj leczenia. H5P pozostaje powiązany.
+
 ### Interaktywna pracownia H5P
 
 [POChP — cztery pola opisu raportu](h5p/06_02_cztery_pola_opisu_pochp.h5p): klikalna infografika, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty PC1–PC6. Pakiet content-only wymaga odpowiednich bibliotek; import, renderowanie, dostępność oraz niezależna recenzja pozostają otwarte.
@@ -200,3 +215,5 @@ Arne i wsp. [10] analizowali wyniki z dokumentacji pacjentów w szwedzkim region
 9. Habteslassie D, Khorramnia S, Muruganandan S i wsp. Missed diagnosis or misdiagnosis: how often do hospitalised patients with a diagnosis of chronic obstructive pulmonary disease have spirometry that supports the diagnosis? Intern Med J. 2023;53(4):510–516. [PMID 34719093](https://pubmed.ncbi.nlm.nih.gov/34719093/), DOI 10.1111/imj.15607. EN/Australia, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 10. Arne M, Lisspers K, Ställberg B i wsp. How often is diagnosis of COPD confirmed with spirometry? Respir Med. 2010;104(4):550–556. [PMID 19931443](https://pubmed.ncbi.nlm.nih.gov/19931443/), DOI 10.1016/j.rmed.2009.10.023. EN/Szwecja, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Rothnie KJ, Chandan JS, Goss HG i wsp. Validity and interpretation of spirometric recordings to diagnose COPD in UK primary care. Int J Chron Obstruct Pulmon Dis. 2017;12:1663–1668. [PMID 28652719](https://pubmed.ncbi.nlm.nih.gov/28652719/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5473480/), DOI 10.2147/COPD.S133891. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
