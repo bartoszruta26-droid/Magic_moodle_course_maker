@@ -114,9 +114,24 @@ Sharman i wsp. [7] uwzględnili 45 badań dotyczących relacji żywieniowych dzi
 
 **Warsztat:** zestaw trzy modelowe metryki relacji: samodzielna wypowiedź, zapis osoby obecnej przy zdarzeniu i późniejsza notatka. Dla każdej ustal źródło, czas, zakres oraz brak. Wyjaśnij, dlaczego te dokumenty nie mogą być użyte do indywidualnych zaleceń żywieniowych. Nie zbieraj danych dzieci, nie przeliczaj kalorii i nie prowadź obserwacji posiłków. H5P pozostaje powiązany.
 
+### Pracownia porównawcza: korelacja a zgodność
+
+Metaanaliza Merson, Pezdek i Saywitz [8] obejmowała 32 próby z 23 badań nad relacjami żywieniowymi dzieci. Autorzy przedstawili łączną korelację Pearsona r = 0,48 między relacjami dzieci a niezależnymi danymi odniesienia; wynik zależał między innymi od metody walidacji i udziału opiekuna. Nie jest to odsetek poprawnych odpowiedzi ani dowód, że można wykorzystywać dwa narzędzia zamiennie. Korelacja opisuje współzmienność wyników, nie bezpośrednio ich zgodność. Również wynik dotyczący grupy nie jest podstawą do oceniania konkretnej osoby.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| Y | r = 0,48 przepisano jako 48% dokładności. | Rozróżnij rodzaj statystyki. |
+| Z | 32 próby uznano za 32 badania. | Zachowaj jednostkę analizy. |
+| AA | Zależność od metody pominięto w streszczeniu. | Wskaż warunki porównania. |
+| AB | Brak istotności statystycznej jednego moderatora nazwano dowodem braku wpływu. | Nie utożsamiaj braku rozstrzygnięcia z dowodem równoważności. |
+| AC | Grupowy wynik przypisano konkretnemu dziecku. | Rozróżnij populację i indywidualny opis. |
+| AD | Wysoką korelację uznano za identyczność wartości. | Porównaj także różnice między metodami. |
+
+**Warsztat:** dwie autorskie serie punktów kompletności fikcyjnych formularzy to A = 1, 2, 3, 4 oraz B = 2, 3, 4, 5. Korelacja jest idealnie dodatnia, lecz w każdym przypadku B przewyższa A o jeden punkt. Wniosek: współzmienność nie wystarcza do ustalenia zgodności. Nie są to dane o posiłkach, masie ciała ani potrzebach żywieniowych. H5P pozostaje powiązany.
+
 ### Interaktywna samoocena
 
-[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–X powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
+[Otwórz pakiet H5P](h5p/02_05_cztery_pola_wywiadu_zywieniowego.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karty A–AD powyżej. Import i działanie na urządzeniu mobilnym pozostają do sprawdzenia.
 
 **Cel redakcyjny:** 2500–3500 słów. Kolejne rozszerzenia: porównanie narzędzi ankietowych, różnice między raportem jednodniowym a opisem rutyny, dostępność i uwarunkowania społeczne, bez wykonywania wywiadów na rzeczywistych dzieciach.
 
@@ -132,5 +147,7 @@ Sharman i wsp. [7] uwzględnili 45 badań dotyczących relacji żywieniowych dzi
 6. Baxter SD, Guinn CH, Royer JA i wsp. Accuracy of children's school-breakfast reports and school-lunch reports (in 24-h dietary recalls) differs by retention interval. Eur J Clin Nutr. 2009;63(12):1394–1403. [PMID 19756033](https://pubmed.ncbi.nlm.nih.gov/19756033/), DOI 10.1038/ejcn.2009.107. Dostęp 31.12.2026.
 
 7. Sharman SJ, Skouteris H, Powell MB, Watson B. Factors Related to the Accuracy of Self-Reported Dietary Intake of Children Aged 6 to 12 Years Elicited with Interviews: A Systematic Review. J Acad Nutr Diet. 2016;116(1):76–114. [PMID 26482094](https://pubmed.ncbi.nlm.nih.gov/26482094/), DOI 10.1016/j.jand.2015.08.024. Odczyt 31.12.2026.
+
+8. Merson B, Pezdek K, Saywitz K. A meta-analysis of children's self-reports of dietary intake. Psychol Health. 2017;32(2):186–203. [PMID 27804317](https://pubmed.ncbi.nlm.nih.gov/27804317/), DOI 10.1080/08870446.2016.1250274. Odczyt 31.12.2026. Wynik grupowy, nie narzędzie do indywidualnej oceny.
 
 Źródła zweryfikowano 31.12.2026. Grafika SVG i karty są autorskie; GIF stanowi wspólny szablon edukacyjny. Recenzja specjalistyczna i pilotaż Moodle pozostają otwarte.
