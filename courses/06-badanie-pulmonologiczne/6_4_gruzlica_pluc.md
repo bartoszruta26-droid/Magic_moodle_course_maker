@@ -109,7 +109,22 @@ W skonsolidowanych wytycznych dotyczących danych nadzoru WHO [6] rozróżnia pr
 
 **Warsztat:** przygotuj cztery fikcyjne identyfikatory dokumentów, w tym dwa dotyczące tej samej sprawy z różnymi datami. W zbiorze 12 rekordów osiem ma pełną metrykę wersji, a cztery nie. Kompletność wynosi 66,7%; to nie odsetek zachorowań ani wskaźnik wykrywalności. Nie zbieraj próbek, nie kontaktuj się z rzeczywistymi pacjentami, nie wysyłaj zgłoszeń i nie ustalaj leczenia.
 
-[Interaktywna pracownia H5P](h5p/06_04_cztery_pola_opisu_gruzlicy.h5p) — trzy pytania decyzyjne z objaśnieniami i animacja czterech etapów. Odpowiednik tekstowy: karty TB1–TB6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[Interaktywna pracownia H5P](h5p/06_04_cztery_pola_opisu_gruzlicy.h5p) — trzy pytania decyzyjne z objaśnieniami i animacja czterech etapów. Odpowiednik tekstowy: karty TB1–TB12. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+
+## 5.2. Pracownia E — zgłoszone przypadki a szacowana zapadalność
+
+Global Tuberculosis Report 2026 WHO [7] porównuje liczbę osób z nowo rozpoznanym i zgłoszonym epizodem gruźlicy z estymacją liczby zachorowań. Dla 2025 r. na świecie odnotowano 8,38 mln zgłoszeń tego rodzaju przy szacowanych 10,56 mln nowych epizodów choroby. Raport podaje pokrycie około 79% z przedziałem niepewności 74–86%. Różnica może wynikać z niedostatecznego rozpoznawania i niepełnego raportowania; nie są to dwa niezależne zbiory osób. Metryki WHO GHO [8] odróżniają liczbę zgłoszeń od szacowanej zapadalności na 100 tys. ludności w roku. Różne jednostki i wersje szeregu czasowego trzeba zachować jawnie. Nie interpretujemy tych wskaźników jako indywidualnego ryzyka.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| TB7 | Zgłoszenie nazwano każdym zdarzeniem chorobowym. | Zachowaj definicję. |
+| TB8 | Liczbę przypadków przedstawiono jako wskaźnik na 100 tys. | Rozróżnij jednostki. |
+| TB9 | Szacunek zapadalności nazwano dokładnym spisem osób. | Wskaż przedział niepewności. |
+| TB10 | Dwa wydania raportu potraktowano jako jedną niezmienną serię. | Korzystaj z porównywalnego szeregu czasowego. |
+| TB11 | Różnicę między zgłoszeniami i estymacją przypisano jednej przyczynie. | Uwzględnij ograniczenia nadzoru. |
+| TB12 | Dane zbiorowe użyto do rozpoznania uczestnika. | Nie podejmuj takiej oceny. |
+
+**Warsztat:** 8,38/10,56 ≈ 79,36%; różnica 10,56 − 8,38 = 2,18 mln (po zaokrągleniu około 2,2 mln). Obliczenia opierają się na zaokrąglonych danych raportu, nie zastępują jego analizy niepewności. Zachowaj rok, jednostkę, zakres i źródło. Nie zbieraj próbek ani realnych danych kontaktowych, nie dokonuj zgłoszeń i nie dobieraj leczenia.
 
 ## 6. Kontrola wiedzy i kryteria oceny
 
@@ -131,5 +146,8 @@ Rubryka: wywiad i bezpieczeństwo 4 pkt, interpretacja badań 4 pkt, chronologia
 5. Wojewódzka Stacja Sanitarno-Epidemiologiczna w Szczecinie. Gruźlica. [Informacje o nadzorze w Polsce](https://www.gov.pl/web/wsse-szczecin/gruzlica).
 
 6. WHO. [Consolidated guidance on tuberculosis data generation and use](https://iris.who.int/bitstream/handle/10665/376612/9789240075290-eng.pdf#page=22), tabela 3.4, EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Sprawdzić aktualną wersję definicji i przepisy krajowe przed zastosowaniem.
+
+7. WHO. [Global tuberculosis report 2026, 2.3 TB treatment: coverage and outcomes](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-diagnosis-and-treatment/2-3-tb-treatment-coverage-outcomes). EN, 2026, odczyt 01.01.2027, odsyłacz bez reprodukcji wykresu.
+8. WHO GHO. [TB case notifications](https://www.who.int/data/gho/data/indicators/indicator-details/gho/tuberculosis---new-and-relapse-cases) i [TB incidence rate](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/incidence-of-tuberculosis-%28per-100-000-population-per-year%29). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
 
 Źródła sprawdzono 24.12.2026. Niezależna recenzja kliniczna, aktualizacja lokalnych procedur i próba importu Moodle pozostają wymagane. Następny punkt programu: 6.5. Rak płuca.
