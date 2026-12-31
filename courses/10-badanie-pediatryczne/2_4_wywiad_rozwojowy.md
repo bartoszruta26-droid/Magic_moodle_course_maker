@@ -130,11 +130,26 @@ Han i wsp. [10] zidentyfikowali 67 miar jakości dotyczących przesiewu rozwojow
 
 **Warsztat:** w 20 fikcyjnych rekordach 16 ma zapisany plan, 11 potwierdzenie późniejszego kontaktu, 10 obydwa. Oba pola to 50% rekordów, a nie odsetek dzieci z poprawą zdrowia. Nie badaj osób; H5P pozostaje powiązany.
 
+### Stacja H — dokumentacja elektroniczna i ślad dalszej opieki
+
+Jensen i wsp. [11] w 2009 r. ocenili wykonalność pomiaru jakości przesiewu rozwojowego w sześciu amerykańskich organizacjach posiadających dokumentację elektroniczną. Wszystkie mogły określać odsetki przesiewu oraz śledzić zapisy wyników wskazujących na potrzebę dalszej oceny; większość miała ograniczenia w pozyskiwaniu bardziej złożonych informacji o koordynacji opieki. Wyniki dotyczą ówczesnych systemów, nie obecnych możliwości konkretnego oprogramowania. Sam status w interfejsie nie jest dowodem wykonania czynności.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WR43 | Formularz posiada pole „skierowanie”, ale brak śladu jego przekazania. | Rozdziel plan i potwierdzony etap. |
+| WR44 | Wskaźnik obejmuje wizyty, a opis mówi o dzieciach. | Ustal jednostkę i mianownik. |
+| WR45 | Brak pola w interfejsie uznano za brak obaw. | Oznacz ograniczenie danych. |
+| WR46 | Wynik badania z 2009 r. przypisano wszystkim obecnym systemom. | Zachowaj czas i zakres badania. |
+| WR47 | Opiekun opisuje konsultację, której nie ma w systemie. | Zachowaj źródła osobno. |
+| WR48 | Rzeczywiste zagrożenie wymaga natychmiastowej pomocy. | Nie odkładaj wezwania 112/999 dla uzupełnienia formularza. |
+
+**Warsztat:** w 24 fikcyjnych wpisach 18 zawiera zapis planu, 12 potwierdzenie kontaktu, dziewięć oba pola. Kompletność dwóch pól to 37,5%; tylko plan: dziewięć; tylko kontakt: trzy; żadnego: trzy. To audyt rekordów, nie miara rozwoju dziecka. Nie badaj osób ani nie kopiuj narzędzi. H5P pozostaje powiązany.
+
 ## 2.4.3. Przypadek i samoocena
 
 **Ćwiczenie:** w 16 fikcyjnych kartach 12 zawiera czas, 10 źródło i osiem oba. Obie informacje: 50%; co najmniej jedna: 87,5%. Dwie karty nie zawierają żadnej. Jest to miara kompletności dokumentacji, nie odsetek dzieci z zaburzeniami rozwoju. W kolejnej karcie opisz pytanie o kontekst, preferowaną formę rozmowy i właściwego adresata pytania. Nie przeprowadzaj zadań rozwojowych na osobach.
 
-[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR48. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Nie ocenia się osób ani rodziny; oceniamy wyłącznie fikcyjną dokumentację. Docelowo 2500–3500 słów, minimum połowa praktyki. Recenzja pediatryczna otwarta.
 
@@ -157,3 +172,5 @@ EN, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukc
 9. Rah SS, Jung M, Lee K i wsp. Systematic Review and Meta-analysis: Real-World Accuracy of Children's Developmental Screening Tests. J Am Acad Child Adolesc Psychiatry. 2023;62(10):1095–1109. [PMID 36592715](https://pubmed.ncbi.nlm.nih.gov/36592715/), DOI 10.1016/j.jaac.2022.12.014. Korea Południowa, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 10. Han G, Lambert JO, Bethell CD i wsp. Pediatric Quality Measures in Developmental Screening and Follow-Up. Pediatrics. 2026;157(6):e2025075334. [PMID 42161368](https://pubmed.ncbi.nlm.nih.gov/42161368/), DOI 10.1542/peds.2025-075334. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Jensen RE, Chan KS, Weiner JP, Fowles JB, Neale SM. Implementing electronic health record-based quality measures for developmental screening. Pediatrics. 2009;124(4):e648–e654. [PMID 19786425](https://pubmed.ncbi.nlm.nih.gov/19786425/), DOI 10.1542/peds.2008-3091. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
