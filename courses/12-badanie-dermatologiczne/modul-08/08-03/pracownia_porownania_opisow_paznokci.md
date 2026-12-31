@@ -137,9 +137,24 @@ Projekt CONSONANCE [7] wykorzystał ankietę wśród członków European Nail So
 
 **Warsztat:** przygotuj modelowy opis dokumentu, w którym odnotowano zmianę wyglądu, ale nie ma danych mykologicznych. Zapisz osobno informację, brak oraz pytanie do osoby uprawnionej do dalszej oceny. Nie pobieraj ani nie przetwarzaj próbek. H5P pozostaje powiązany.
 
+## 3.7. Stacja I — zakres wykrywania i odsetek dodatnich wyników
+
+Litz i Cavagnolo [8] w badaniu jednoośrodkowym ocenili 176 izolatów hodowlanych oraz 550 próbek paznokci pochodzących od 550 osób z podejrzeniem grzybicy. W części dotyczącej izolatów badana metoda PCR wykryła 65 z 66 izolatów dermatofitów i nie wykryła 110 pozostałych izolatów, należących do innych grup grzybów. W części dotyczącej materiału klinicznego raportowano różne odsetki dodatnich wyników czterech metod. Odsetek dodatnich wyników nie stanowi samodzielnej miary czułości klinicznej, a właściwości konkretnego testu laboratoryjnego nie muszą odpowiadać wszystkim innym implementacjom PCR. Uczymy się czytania zakresu źródła, nie procedury pobierania lub analizy materiału.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| PN43 | 176 izolatów dodano do 550 osób jako jedną populację pacjentów. | Rozdziel jednostki i części badania. |
+| PN44 | Brak wykrycia innych grup uznano za brak jakichkolwiek grzybów. | Uwzględnij zakres testu. |
+| PN45 | Odsetek dodatnich wyników nazwano czułością. | Wskaż potrzebę właściwego odniesienia. |
+| PN46 | Wyniki z 2010 r. przypisano każdemu współczesnemu testowi PCR. | Zachowaj wersję i zakres metody. |
+| PN47 | Różnicę odsetków przedstawiono jako efekt leczenia. | Rozróżnij punkt końcowy badania. |
+| PN48 | Kursant ma odtworzyć badanie laboratoryjne. | Użyj jedynie fikcyjnych raportów. |
+
+**Warsztat:** 65/66 ≈ 98,5% izolatów dermatofitów w opisanej części badania. Nie jest to odsetek prawidłowych rozpoznań u 550 osób. Przygotuj tabelę zawierającą typ materiału, jednostkę, zakres wykrywania i ograniczenia. Nie wykonuj pobrań, hodowli ani testów u ludzi. H5P pozostaje powiązany.
+
 ## 4. Samoocena
 
-[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN42. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
+[H5P — cztery pola opisu paznokcia](cztery_pola_opisu_paznokci.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz sekwencję animowaną czterech numerowanych etapów. Alternatywa tekstowa: tabela pól i karty PN1–PN48. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta. 
 
 Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie granic wnioskowania. Nie ocenia się wyglądu ani zdrowia uczestników. Docelowo 2500–3500 słów, co najmniej połowa praktyki; niezależna recenzja dermatologiczna pozostaje wymagana.
 
@@ -158,3 +173,5 @@ Za każdą kartę przyznaj dwa punkty za poprawność źródła i zachowanie gra
 6. Bigge S, Bigge B. Molecular and Conventional Tests in Onychomycosis: A Systematic Review of Paired Diagnostic Discordance and Clinical Interpretation. Cureus. 2026;18(9):e117135. [PMID 42959638](https://pubmed.ncbi.nlm.nih.gov/42959638/). Odczyt 31.12.2026.
 
 7. Piraccini BM, Starace M, Rubin AI i wsp. Onychomycosis: Recommendations for Diagnosis, Assessment of Treatment Efficacy, and Specialist Referral. The CONSONANCE Consensus Project. Dermatol Ther (Heidelb). 2022;12(4):885–898. [PMID 35262878](https://pubmed.ncbi.nlm.nih.gov/35262878/), DOI 10.1007/s13555-022-00698-x. Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne, niezależna recenzja otwarta.
+
+8. Litz CE, Cavagnolo RZ. Polymerase chain reaction in the diagnosis of onychomycosis: a large, single-institute study. Br J Dermatol. 2010;163(3):511–514. [PMID 20491764](https://pubmed.ncbi.nlm.nih.gov/20491764/), DOI 10.1111/j.1365-2133.2010.09852.x. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
