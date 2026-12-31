@@ -92,11 +92,31 @@ Opis: dowody są oceniane, zanim zostaną wykorzystane w decyzji. Nie omija się
 
 Oddaj pytanie PICO, dwie tabele obliczeń, notatkę o ryzyku błędu, dwa ograniczenia zastosowania oraz streszczenie wniosku w języku zrozumiałym dla pacjenta. Ocena 0–4 za każdy obszar; próg 16/20. Niezaliczenie następuje niezależnie od punktów, jeśli uczestnik wymyśla dane, ukrywa szkody lub proponuje odstawienie standardowej terapii na podstawie ćwiczenia.
 
+## 8. Pracownia D — definicja wyniku i plan analizy
+
+CONSORT 2025, punkt 14 [5], wymaga opisania wcześniej określonych wyników głównych i dodatkowych. Każdy punkt końcowy należy rozumieć wraz z jego zmienną, metryką na poziomie uczestnika, sposobem agregacji i terminem pomiaru. Przykładowo „zmiana od wartości początkowej” nie jest równoważna wartości końcowej, a mediana nie jest średnią. Punkt 26 [6] dotyczy przedstawiania liczebności analiz oraz oszacowań efektu i ich precyzji. Sama zmiana dokumentacji po rozpoczęciu badania nie dowodzi nierzetelności; potrzebne są chronologia i uzasadnienie. Nie wykorzystujemy fikcyjnych danych do zalecania realnej terapii.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| EB1 | Wynik główny określono dopiero po obejrzeniu danych. | Sprawdź datę i sposób uzasadnienia zmiany. |
+| EB2 | Średnią zmianę nazwano średnią końcową. | Zachowaj metrykę. |
+| EB3 | Tydzień 4 zestawiono bezpośrednio z tygodniem 12. | Ujmij okno czasowe i ograniczenie. |
+| EB4 | Wynik dodatkowy nazwano jedynym planowanym wynikiem głównym. | Porównaj protokół i raport. |
+| EB5 | Brak oszacowania szkód uznano za brak szkód. | Zapisz brak informacji. |
+| EB6 | Przedział ufności zastąpiono samą wartością p. | Zachowaj wielkość efektu i niepewność. |
+
+**Ćwiczenie:** fikcyjne pary wyników A: (2,4), (5,6), (7,7). Średnia wartości końcowych wynosi 17/3 ≈ 5,67, natomiast średnia zmian 3/3 = 1. Obliczenia mają różne znaczenie. Przygotuj cztery pola metryki wyniku, wskaż dane brakujące i zapisz zakres wniosku.
+
+[H5P — cztery pola opisu badania](h5p/104_01_cztery_pola_opisu_badania.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: karty EB1–EB6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+
 ## Piśmiennictwo
 
 1. SPIRIT–CONSORT. SPIRIT 2025 and CONSORT 2025 Statements [Internet]. [cyt. 24.12.2026]. https://www.consort-spirit.org/published-statements
 2. Higgins JP, Li T, Deeks JJ, eds. Chapter 6: Choosing effect measures and computing estimates of effect. In: Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane; 2024. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06
 3. Higgins JP, Savović J, Page MJ, Elbers RG, Sterne JAC. Chapter 8: Assessing risk of bias in a randomized trial. In: Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane; 2024. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08
 4. Page MJ, McKenzie JE, Bossuyt PM, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ. 2021;372:n71. doi:10.1136/bmj.n71. https://www.prisma-statement.org/prisma-2020-statement
+
+5. CONSORT 2025. [Item 14: Outcomes](https://www.consort-spirit.org/item14-outcomes).
+6. CONSORT 2025. [Item 26: Numbers analysed](https://www.consort-spirit.org/item-26-numbers-analysed). EN, odczyt 31.12.2026. Parafrazy, dane, grafiki i ćwiczenia autorskie.
 
 **Status:** opracowanie praktyczne do niezależnego audytu metodologicznego i importu Moodle.
