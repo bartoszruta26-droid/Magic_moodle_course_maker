@@ -73,7 +73,22 @@ Przewodnik NIOSH dotyczący danych zawodowych w dokumentacji zdrowotnej [6] rozr
 
 **Warsztat:** fikcyjna osoba wykonywała zawód A od początku 2014 do początku 2018 oraz od początku 2021 do początku 2023. Łącznie sześć lat, mimo dziewięcioletniego odstępu kalendarzowego. Przygotuj oś czasu z wyraźnie oznaczoną przerwą. To rachunek na danych modelowych, nie dowód narażenia ani orzeczenie zawodowe.
 
-**Samoocena:** [H5P cztery pola](wywiad_zawodowy.h5p), trzy pytania i czterostopniowa animacja. Alternatywa tekstowa: karty WZ1–WZ30. Po dwa punkty za poprawne źródło, czas, czynność i opis braku. Nie zmieniamy konfiguracji kursu ani nie orzekamy o zdrowiu uczestników.
+## Stacja F. Zapis pierwotny a wersja zakodowana
+
+NIOSH opisuje kodowanie zawodu i branży jako przypisywanie ustandaryzowanych kategorii liczbowych do opisów słownych [7]. W Stanach Zjednoczonych funkcjonują różne klasyfikacje, m.in. NAICS, SOC i klasyfikacje spisowe. Kodowanie ułatwia opracowania zbiorcze, ale nie jest pomiarem rzeczywistych warunków pracy. Kod i jego system to odrębne informacje: ta sama liczba w dwóch schematach nie musi oznaczać tego samego. W naszej pracowni stosujemy wyłącznie fikcyjne etykiety, bez przesyłania danych poza kurs.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WZ31 | Słowny opis zajęcia zawiera dodatkową czynność; kod obejmuje tylko ogólną kategorię. | Zachowaj opis oraz kod, nie usuwaj szczegółu. |
+| WZ32 | Kategoria branży została wpisana w pole zawodu. | Rozdziel zmienne, oznacz korektę. |
+| WZ33 | W tabeli są identyczne kody z dwóch różnych klasyfikacji. | Sprawdź system i wersję przed porównaniem. |
+| WZ34 | Automatyczny koder zwrócił dwie propozycje. | Oznacz niepewność, nie przedstawiaj wyboru jako zweryfikowanego. |
+| WZ35 | Nie udało się przypisać kodu. | Nie zastępuj nieznanego kodu stwierdzeniem braku zatrudnienia. |
+| WZ36 | Po zmianie słownika zmieniła się kategoria, ale opis jest identyczny. | Oddziel aktualizację klasyfikacji od zmiany sytuacji osoby. |
+
+**Warsztat:** z dwudziestu fikcyjnych rekordów piętnaście ma opis i kod, trzy wyłącznie opis, a dwa nie mają żadnego z tych pól. Kompletność opisu wynosi 18/20 = 90%, a kodu 15/20 = 75%. Wśród opisanych rekordów kod ma 15/18 = 83,3%. Każdy wskaźnik wymaga innego mianownika lub licznika. Nie są to dane o chorobach zawodowych, jakości automatycznej klasyfikacji ani bezpieczeństwie stanowisk. Kursant zapisuje w tabeli opis, kod, nazwę schematu, wersję, status weryfikacji i źródło. Nie wprowadza prawdziwych danych do zewnętrznych usług.
+
+**Samoocena:** [H5P cztery pola](wywiad_zawodowy.h5p), trzy pytania i czterostopniowa animacja. Alternatywa tekstowa: karty WZ1–WZ36. Po dwa punkty za poprawne źródło, czas, czynność i opis braku. Nie zmieniamy konfiguracji kursu ani nie orzekamy o zdrowiu uczestników.
 
 Źródła i ograniczenia: [rozdział teoretyczny](rozdzial.md). Cel 2500–3500 słów łącznie, minimum połowa praktyki; dalsze uzupełnienie i niezależna recenzja. H5P wymaga bibliotek z manifestu, import i renderowanie w Moodle niezweryfikowane.
 
@@ -82,3 +97,5 @@ Przewodnik NIOSH dotyczący danych zawodowych w dokumentacji zdrowotnej [6] rozr
 5. NIOSH. [Collecting Data: Occupation and Industry Data](https://www.cdc.gov/niosh/occupation-industry-data/about-data/collecting/index.html), EN; odczyt 31.12.2026. Parafraza autorska; ćwiczenia syntetyczne. Nie zastępuje wymogów ochrony danych i dokumentacji w Polsce.
 
 6. NIOSH. [A Guide to the Collection of Occupational Data for Health: Tips for Health IT System Developers](https://www.cdc.gov/niosh/docs/2022-101/pdf/2022-101.pdf#page=16), publikacja 2022-101, EN; odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie zastępuje polskiego prawa.
+
+7. NIOSH. [Coding Data](https://www.cdc.gov/niosh/occupation-industry-data/about-data/coding/index.html), 4.12.2024, EN; odczyt 31.12.2026. Parafraza autorska, przypadki fikcyjne; standardy amerykańskie nie zastępują polskiej klasyfikacji ani regulacji.
