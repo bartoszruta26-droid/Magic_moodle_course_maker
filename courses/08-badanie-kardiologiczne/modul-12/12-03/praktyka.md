@@ -163,6 +163,21 @@ W międzynarodowym, dziewięcioośrodkowym badaniu SPECIFIC [9] uczestniczyły o
 
 **Warsztat:** 114/132 ≈ 86,4% badanych ukończyło pełny zestaw, a 18 nie. Wynik nie określa dokładności diagnostycznej ani przyczyn nieukończenia. Przygotuj metrykę źródła, jednostki analizy, kompletności i ograniczenia. Nie wykonuj badań, nie dobieraj parametrów obrazowania ani leczenia. H5P pozostaje powiązany.
 
+## Stacja K — różne miary trafności w badaniu sparowanym
+
+W prospektywnym jednoośrodkowym badaniu ReASSESS [10] porównano FFR wyprowadzony z angiografii TK i perfuzję SPECT u 143 osób ze stabilnymi objawami oraz określonym zakresem zmian w tętnicach wieńcowych. W odniesieniu do inwazyjnego FFR autorzy raportowali na poziomie osoby czułość 91% i 41%, swoistość 55% i 86%, a ogólną trafność 70% i 68%. Dla różnicy ogólnej trafności nie wykazano istotności statystycznej. Wniosek dotyczący jednej właściwości pomiarowej nie jest sprzeczny z innym wynikiem dla odrębnej właściwości. Brak wykazanej różnicy trafności nie stanowi jednak dowodu równoważności metod we wszystkich populacjach ani samodzielnego wskazania do procedury.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| OC55 | Obie metody mają odrębne wyniki, więc liczba osób została podwojona. | Zachowaj strukturę sparowanego porównania. |
+| OC56 | Wyższa czułość została nazwana wyższą swoistością. | Rozdziel miary. |
+| OC57 | Brak istotności różnicy trafności nazwano dowodem równoważności. | Rozróżnij hipotezy. |
+| OC58 | Wyniki podano bez określenia standardu odniesienia. | Wskaż zastosowane odniesienie. |
+| OC59 | Wyniki wybranej grupy rozszerzono na wszystkie przypadki bólu w klatce. | Zachowaj zakres populacji. |
+| OC60 | Dane z badania wykorzystano do samodzielnej kwalifikacji chorego. | Pozostaw decyzję właściwemu zespołowi. |
+
+**Warsztat:** różnice punktowe przedstawionych czułości i swoistości wynoszą odpowiednio 50 i 31 punktów procentowych (w przeciwnych kierunkach). Nie wyznaczaj indywidualnego ryzyka ani nie rekonstruuj tabeli sparowanych obserwacji z zaokrąglonych wskaźników. Przygotuj metrykę źródła, populacji, miary i ograniczeń. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Danad I, Raijmakers PG, Driessen RS i wsp. Comparison of coronary CT angiography, SPECT, PET, and hybrid imaging for diagnosis of ischemic heart disease determined by fractional flow reserve. JAMA Cardiol. 2017;2(10):1100–1107. [PMID 28813561](https://pubmed.ncbi.nlm.nih.gov/28813561/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5710451/), DOI 10.1001/jamacardio.2017.2471. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze i animacja własne, bez reprodukcji obrazowania.
@@ -181,5 +196,7 @@ W międzynarodowym, dziewięcioośrodkowym badaniu SPECIFIC [9] uczestniczyły o
 8. Comprehensive Cardiac CT With Myocardial Perfusion Imaging Versus Functional Testing in Suspected Coronary Artery Disease: The Multicenter, Randomized CRESCENT-II Trial. [PMID 29248657](https://pubmed.ncbi.nlm.nih.gov/29248657/). Odczyt 31.12.2026.
 
 9. Nous FMA, Geisler T, Kruk MBP i wsp. Dynamic Myocardial Perfusion CT for the Detection of Hemodynamically Significant Coronary Artery Disease. JACC Cardiovasc Imaging. 2022;15(1):75–87. [PMID 34538630](https://pubmed.ncbi.nlm.nih.gov/34538630/), DOI 10.1016/j.jcmg.2021.07.021. Odczyt 31.12.2026.
+
+10. Sand NPR, Veien KT, Nielsen SS i wsp. Prospective Comparison of FFR Derived From Coronary CT Angiography With SPECT Perfusion Imaging in Stable Coronary Artery Disease: The ReASSESS Study. JACC Cardiovasc Imaging. 2018;11(11):1640–1650. [PMID 29909103](https://pubmed.ncbi.nlm.nih.gov/29909103/), DOI 10.1016/j.jcmg.2018.05.004. Odczyt 31.12.2026.
 
 Niezależna recenzja kardiologiczna i pedagogiczna, uzgodnienie wersji oraz import Moodle otwarte.
