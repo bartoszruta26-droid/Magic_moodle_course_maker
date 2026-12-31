@@ -56,7 +56,7 @@ W modelowych 30 parach raportów 21 posiada oznaczenie metody, 19 etapu, a 15 ob
    
 Pracę w parach ocenia się za poprawność oznaczenia źródła, chronologii, jakości i granic wnioskowania oraz bezpieczne przekazanie niepewności. Po jednym punkcie za każde z pięciu kryteriów; druga próba polega na poprawieniu własnego zapisu. Nie jest to kwalifikacja zawodowa ani wynik medyczny.
 
-[H5P — cztery pola raportu](cztery_pola_opisu.h5p): trzy interaktywne pytania z objaśnieniami oraz autorska animacja czterech numerowanych pól, 3,2 s bez pętli. Alternatywa tekstowa: tabela pól i karty OC1–OC24. Pakiet content-only wymaga bibliotek z manifestu; próba importu i renderowania w Moodle otwarta.
+[H5P — cztery pola raportu](cztery_pola_opisu.h5p): trzy interaktywne pytania z objaśnieniami oraz autorska animacja czterech numerowanych pól, 3,2 s bez pętli. Alternatywa tekstowa: tabela pól i karty OC1–OC30. Pakiet content-only wymaga bibliotek z manifestu; próba importu i renderowania w Moodle otwarta.
 
 ## Stacja D — populacja odniesienia i precyzja wyników
 
@@ -88,6 +88,21 @@ Van Diemen i wsp. [3] przedstawili analizę uzupełniającą projektu PACIFIC 2.
 
 **Ćwiczenie:** 334/488 ≈ 68,4%; w 154 z podjętych obliczeń nie uzyskano wyniku. Nie oznacza to 31,6% rozpoznań ujemnych. Przygotuj krótkie przekazanie z czterech pól: metoda, etap, jakość i granice. H5P pozostaje powiązany.
 
+## Stacja F — czułość, swoistość i trafność w analizie uzupełniającej
+
+Hoek i wsp. [4] w analizie uzupełniającej PACIFIC-2 uwzględnili 145 osób po zawale lub przezskórnej interwencji wieńcowej z objawami przewlekłego zespołu wieńcowego. Porównano ilościowe obrazowanie perfuzji CMR, ocenę wzrokową CMR i PET względem FFR. Autorzy podali czułości odpowiednio 66%, 67% i 80%, a swoistości 60%, 62% i 63%. Dla porównania czułości ilościowego CMR i PET wskazali p=0,015, natomiast nie wykazali istotnej różnicy ogólnej trafności. To odmienne miary; nie ma sprzeczności między tymi dwoma stwierdzeniami. Analiza pochodzi z projektu opisanego w [2,3], więc nie traktujemy jej uczestników jako kolejnej niezależnej próby. Nie stosujemy wartości badawczych do kwalifikacji klinicznej.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| OC25 | 66% czułości nazwano 66% trafności. | Oddziel definicje miar. |
+| OC26 | Brak istotnej różnicy trafności uznano za równoważność. | Nie utożsamiaj hipotez. |
+| OC27 | 145 uczestników dodano do liczebności całego PACIFIC-2. | Uwzględnij zależność analiz. |
+| OC28 | Wyniki z osób po interwencji przypisano całej populacji. | Zachowaj kontekst. |
+| OC29 | Porównanie czułości uznano za dowód korzyści terapeutycznej. | Rozdziel punkt końcowy badania i rezultat opieki. |
+| OC30 | Realne nagłe zagrożenie ma czekać na wybór metody. | Nie opóźniaj właściwej pomocy. |
+
+**Ćwiczenie:** różnica punktowa czułości 80% − 66% = 14 punktów procentowych. Nie odtwarzaj tabely par wyników z zaokrąglonych oszacowań i nie ustalaj decyzji klinicznych. Opisz populację, miarę, odniesienie i brakujące informacje. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Danad I, Raijmakers PG, Driessen RS i wsp. Comparison of coronary CT angiography, SPECT, PET, and hybrid imaging for diagnosis of ischemic heart disease determined by fractional flow reserve. JAMA Cardiol. 2017;2(10):1100–1107. [PMID 28813561](https://pubmed.ncbi.nlm.nih.gov/28813561/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5710451/), DOI 10.1001/jamacardio.2017.2471. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze i animacja własne, bez reprodukcji obrazowania.
@@ -95,5 +110,7 @@ Van Diemen i wsp. [3] przedstawili analizę uzupełniającą projektu PACIFIC 2.
 2. Driessen RS, van Diemen PA, Raijmakers PG i wsp. Functional stress imaging to predict abnormal coronary fractional flow reserve: the PACIFIC 2 study. Eur Heart J. 2022;43(33):3118–3128. [PMID 35708168](https://pubmed.ncbi.nlm.nih.gov/35708168/), DOI 10.1093/eurheartj/ehac286. EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 3. van Diemen PA, de Winter RW, Schumacher SP i wsp. The diagnostic performance of quantitative flow ratio and perfusion imaging in patients with prior coronary artery disease. Eur Heart J Cardiovasc Imaging. 2023;25(1):116–126. [PMID 37578007](https://pubmed.ncbi.nlm.nih.gov/37578007/), DOI 10.1093/ehjci/jead197. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+4. Hoek R, Borodzicz-Jazdzyk S, van Diemen PA i wsp. Diagnostic performance of quantitative perfusion cardiac magnetic resonance imaging in patients with prior coronary artery disease. Eur Heart J Cardiovasc Imaging. 2025;26(2):207–217. [PMID 39382154](https://pubmed.ncbi.nlm.nih.gov/39382154/). DOI 10.1093/ehjci/jeae262. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Niezależna recenzja kardiologiczna i pedagogiczna, uzgodnienie wersji oraz import Moodle otwarte.
