@@ -89,7 +89,22 @@ Rzecznik Praw Pacjenta [6] wyjaśnia znaczenie informacji przekazywanej w sposó
 
 **Warsztat:** opracuj modelową instrukcję organizacyjną dotyczącą kontaktu z właściwym punktem opieki w dwóch formach: tekstowej i graficznej. Zapisz odbiorcę, zakres, źródło i potwierdzony status. Ćwiczenie nie dotyczy prawdziwych danych medycznych ani oceny zdolności pacjentów do wyrażania zgody.
 
-[H5P — cztery pola informacji](h5p/105_01_cztery_pola_opisu_uprawnien.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana. Alternatywa tekstowa: karty PM1–PM6. Pakiet content-only wymaga bibliotek z manifestu, import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
+## 8.2. Pracownia E — zakres zgody i sposób jej dokumentowania
+
+Artykuły 16–18 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta oraz objaśnienia RPP [7] pozwalają odróżnić prawo do świadomej zgody lub odmowy od formy dokumentowania tej decyzji. Forma zależy między innymi od rodzaju świadczenia; przy zabiegach operacyjnych i metodach stwarzających podwyższone ryzyko przewidziano szczególne wymagania. Nie każde podpisanie dokumentu oznacza świadomą zgodę na dowolną późniejszą czynność. Nie można również zastępować własnej niewiedzy o uprawnieniach automatycznym założeniem, że zgoda istnieje. W kursie nie uzyskujemy rzeczywistych zgód, nie kwalifikujemy świadczenia i nie rozstrzygamy, kto jest prawnie uprawniony w konkretnej sytuacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PM7 | Podpis na liście obecności nazwano zgodą na świadczenie. | Rozróżnij cele dokumentów. |
+| PM8 | Zgodę na jedną czynność rozszerzono na inny zakres. | Nie wykraczaj poza ustalony zakres. |
+| PM9 | Brak odnotowanej odpowiedzi nazwano akceptacją. | Nie przypisuj decyzji bez podstawy. |
+| PM10 | Nieznany rodzaj świadczenia przypisano do jednej uniwersalnej formy zgody. | Wskaż potrzebę prawidłowej kwalifikacji przez uprawniony zespół. |
+| PM11 | Zmianę preferencji pominięto, bo wcześniejszy formularz podpisano. | Zachowaj aktualną informację i właściwą ścieżkę wyjaśnienia. |
+| PM12 | W realnym nagłym zagrożeniu oczekuje się na ćwiczeniowy formularz. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki: udzielona informacja, zakres proponowanej czynności, odnotowana decyzja i niewiadoma. Dla każdej wskaż, kto może wyjaśnić problem. Nie twórz rzeczywistych formularzy zgody ani nie zbieraj danych medycznych. Rozdziel edukację, uprawnienie i odpowiedzialność prawną.
+
+[H5P — cztery pola informacji](h5p/105_01_cztery_pola_opisu_uprawnien.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana. Alternatywa tekstowa: karty PM1–PM12. Pakiet content-only wymaga bibliotek z manifestu, import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
 ## 9. Źródła
 
@@ -100,5 +115,7 @@ Rzecznik Praw Pacjenta [6] wyjaśnia znaczenie informacji przekazywanej w sposó
 5. Ustawa z 22.10.2026 r. o zmianie ustawy o działalności leczniczej oraz ustawy o systemie informacji w ochronie zdrowia, Dz.U. 2026 poz. 1607. https://eli.gov.pl/eli/DU/2026/1607
 
 6. Rzecznik Praw Pacjenta. [Prawo pacjenta do informacji – fundament świadomego leczenia](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia). PL, odczyt 31.12.2026. Parafraza autorska; grafika poniżej jest autorska, nie reprodukuje materiału RPP.
+
+7. Ustawa o prawach pacjenta, art. 16–18, [Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html); RPP, [Prawo do wyrażania zgody na udzielenie świadczeń zdrowotnych](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych). Odczyt 31.12.2026. Przed zastosowaniem sprawdzić późniejsze zmiany i właściwe przepisy szczególne. Parafraza autorska.
 
 Przed publikacją konieczne sprawdzenie aktualności przepisów, recenzja prawna i walidacja importu Moodle.
