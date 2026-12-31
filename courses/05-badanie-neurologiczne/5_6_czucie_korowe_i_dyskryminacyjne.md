@@ -1164,6 +1164,21 @@ Uczestnik otrzymuje trzy fikcyjne opisy: wynik pojedynczej próby bez odnotowany
 | CK5 | Dwa wyniki pochodzą z innych warunków uwagi i czasu. | Nie przypisywać różnicy jednej przyczynie. |
 | CK6 | W scenariuszu występuje nagły nowy deficyt ogniskowy. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
 
-Po dwa punkty za kartę i cztery za uzasadnienie granicy wniosku. [H5P — cztery pola opisu czucia korowego](h5p/05_06_cztery_pola_opisu_czucia_korowego.h5p) zawiera klikaną infografikę, slajdy, animację i trzy pytania; alternatywa tekstowa: CK1–6. Grafiki autorskie, wspólny schemat kart; recenzja neurologiczna i test Moodle pozostają otwarte. Źródło odczytano 28.12.2026.
+Po dwa punkty za kartę i cztery za uzasadnienie granicy wniosku. [H5P — cztery pola opisu czucia korowego](h5p/05_06_cztery_pola_opisu_czucia_korowego.h5p) zawiera klikaną infografikę, slajdy, animację i trzy pytania; alternatywa tekstowa: CK1–CK12. Grafiki autorskie, wspólny schemat kart; recenzja neurologiczna i test Moodle pozostają otwarte. Źródło odczytano 28.12.2026.
+
+## 27. Pracownia danych — obserwacja funkcjonalna i własna relacja
+
+W pracy [Unilateral Spatial Neglect May Not Be Detected by Performance-Based Functional Neglect Assessment](https://pubmed.ncbi.nlm.nih.gov/38350038/) (2024, PMID 38350038; abstrakt odczytano 31.12.2026) opisano rozbieżności między oceną funkcjonalną przez terapeutę a samoopisem osób po udarze. W badanej grupie 48 osób sklasyfikowano jako bez zaniedbywania według oceny terapeuty; 30 spośród nich zgłaszało objawy w części samoopisowej narzędzia. Wynik pokazuje potrzebę zachowania obu perspektyw, nie rozstrzyga natomiast, która relacja jest prawidłowa u konkretnej osoby. Przy analizie danych trzeba uwzględnić warunki i ograniczenia odpowiedzi. Samoocena nie zastępuje uprawnionej oceny klinicznej, a brak trudności odnotowanych w obserwacji nie powinien automatycznie unieważniać relacji osoby.
+
+| Karta | Fikcyjna interpretacja do poprawy | Rozwiązanie |
+|---|---|---|
+| CK7 | 30/48 nazwano odsetkiem wszystkich osób po udarze. | Zachowaj mianownik podgrupy. |
+| CK8 | Rozbieżność nazwana została dowodem kłamstwa. | Nie przypisuj intencji. |
+| CK9 | Samoopis przedstawiono jako wynik oceny terapeuty. | Oznacz źródła osobno. |
+| CK10 | Brak oceny jednego zadania zapisano jako wynik ujemny. | Zachowaj nieocenialność. |
+| CK11 | Odsetek lokalny utożsamiono z trafnością testu. | Rozdziel miary i projekt. |
+| CK12 | Nagły rzeczywisty deficyt ma czekać na uzgodnienie opisów. | Natychmiast wezwać właściwą pomoc 112/999. |
+
+**Ćwiczenie:** 30/48 = 62,5% podgrupy opisanej w publikacji. Pozostałe 18 osób nie znajduje się w liczniku zgłaszających objawy; nie rekonstruujemy indywidualnych odpowiedzi. W modelowym raporcie rozdziel źródła, warunki obserwacji, okres i niewiadome. Nie odtwarzaj narzędzia, nie badaj uczestników i nie ustalaj rozpoznania. Recenzja kliniczna pozostaje otwarta.
 
 **Koniec rozdziału 5.6. Czucie korowe i dyskryminacyjne.**
