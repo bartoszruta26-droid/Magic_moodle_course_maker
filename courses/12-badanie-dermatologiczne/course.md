@@ -294,6 +294,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 12.1.2. Blaszki łuszczące się
 - 12.1.3. Pokrzywka
 
+[Teoria](modul-12/12-01/rozdzial.md)
+
 ### 12.2. Podejrzenie zakażenia
 
 - 12.2.1. Zmiany ropne
