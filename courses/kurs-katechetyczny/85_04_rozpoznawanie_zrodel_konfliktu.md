@@ -43,7 +43,7 @@ Dwóch studentów analizuje przypadek konfliktu przy planowaniu fikcyjnego wydar
 
 Ocena formacyjna: po dwa punkty za poprawne rozróżnienie faktu i interpretacji, uwzględnienie obu celów, rozpoznanie ograniczeń zgody i bezpieczny następny krok. Nie ocenia się osobistych przekonań ani historii uczestnika.
 
-[H5P — cztery pola opisu konfliktu](h5p/85_04_cztery_pola_opisu_konfliktu.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela i karty KF1–KF30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+[H5P — cztery pola opisu konfliktu](h5p/85_04_cztery_pola_opisu_konfliktu.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela i karty KF1–KF36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
 ## 5. Stacja C — pozorna zgoda a sprawiedliwe rozwiązanie
 
@@ -105,6 +105,21 @@ W *Fratelli tutti* 246–249 [5] Franciszek odrzuca narzucanie pojednania, przyp
 
 **Warsztat:** przygotuj oś czasu fikcyjnej pomyłki organizacyjnej, jej sprostowania i uzgodnionego sposobu zapobiegania. Rozdziel potwierdzone zdarzenia od interpretacji. Wskaż wartość naprawy i uczciwej pamięci. Nie inscenizuj krzywd; w realnym zagrożeniu nie opóźniaj właściwej pomocy. H5P pozostaje powiązany.
 
+## 9. Stacja G — odpowiedzialność instytucjonalna i codzienne budowanie pokoju
+
+W *Fratelli tutti* 231–232 [6] Franciszek odróżnia rolę instytucji w budowaniu pokoju od codziennego zaangażowania osób. Porozumienie formalne nie oznacza jeszcze zmiany zachowania, podobnie jak deklaracja dobrej woli nie zastępuje odpowiedzialnych procedur ochrony. Przy zwykłym sporze organizacyjnym można określić, kto odpowiada za komunikację, decyzję i jej zweryfikowanie. W przypadku krzywdy lub zagrożenia nie należy sprowadzać pomocy do negocjacji między osobą pokrzywdzoną a sprawcą. Nie wymaga się od nikogo kontaktu ani przebaczenia w określonym terminie.
+
+| Karta | Sytuacja modelowa | Rozwiązanie |
+|---|---|---|
+| KF31 | Przyjęto ustalenie, ale nie odnotowano jego realizacji. | Rozdziel plan i potwierdzony wynik. |
+| KF32 | Osobiste zapewnienie zastąpiło właściwą procedurę ochrony. | Zachowaj odrębne role. |
+| KF33 | Organizator nie zaprosił grupy dotkniętej zmianą terminu. | Umożliw równoważne przekazanie potrzeb. |
+| KF34 | Głosowanie ma rozstrzygać o zgłoszeniu krzywdy. | Nie zastępuj właściwej pomocy decyzją grupy. |
+| KF35 | Żądano kontaktu jako dowodu dobrej woli. | Szanuj odmowę i bezpieczeństwo. |
+| KF36 | Zgłoszenie realnego zagrożenia ma czekać na porozumienie. | Natychmiast uzyskaj właściwą pomoc. |
+
+**Warsztat:** opracuj modelową kartę odpowiedzialności przy zmianie daty wydarzenia. Rozróżnij uzgodnienie, komunikację, wykonanie oraz sprawdzenie rezultatu. Nie organizuj rzeczywistych mediacji ani nie odgrywaj przemocy. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. *Fratelli tutti*, 226–229. 2020. [Tekst polski](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze, diagram i animacja własne.
@@ -116,3 +131,5 @@ W *Fratelli tutti* 246–249 [5] Franciszek odrzuca narzucanie pojednania, przyp
 4. Franciszek. *Fratelli tutti*, 252–254. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 5. Franciszek. *Fratelli tutti*, 246–249. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne, recenzja otwarta.
+
+6. Franciszek. [Fratelli tutti, 231–232](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusz fikcyjny, recenzja teologiczna i pedagogiczna otwarta.
