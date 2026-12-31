@@ -77,6 +77,21 @@ Shi i wsp. [3] w metaanalizie obejmującej 32 badania (6505 uczestników) omawia
 
 **Warsztat:** dwa autorskie zestawy abstrakcyjnych różnic w jednostkach umownych to A = −1, 0, 1 i B = −5, 0, 5. Obie średnie wynoszą zero, lecz drugi zestaw ma większy rozrzut. Nie są to wyniki saturacji ani propozycja oceny dokładności urządzenia. Wyjaśnij różnicę pojęć na papierze, bez wykonywania pomiarów i decyzji klinicznych.
 
+## Stanowisko E. Wskaźnik saturacji i częstość tętna jako odrębne pomiary
+
+Singh i wsp. [4] w metaanalizie z 2024 r. uwzględnili 23 badania pulsoksymetryczne oraz cztery badania urządzeń noszonych dotyczące częstości tętna. W tych dwóch obszarach stosowano odmienne metody odniesienia i miary oceny. Choć obie wielkości mogą być szacowane na podstawie sygnału fotopletyzmograficznego, ich jednostki, znaczenie i źródła błędu nie są zamienne. Nie przenosimy oszacowania dokładności jednej wielkości na drugą. W ocenie indywidualnej nie wykorzystujemy średnich grupowych jako stałej poprawki. Badania [2–4] mogą zawierać wspólne publikacje.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ19 | Wyniki dwóch różnych parametrów dodano jako jedną serię. | Rozdziel zmienne i jednostki. |
+| PZ20 | Miary dokładności saturacji przeniesiono na częstość tętna. | Sprawdź punkt końcowy i odniesienie. |
+| PZ21 | Liczbę par pomiarów uznano za liczbę osób. | Zachowaj strukturę danych. |
+| PZ22 | Łączny wynik z różnych urządzeń przypisano dowolnemu modelowi. | Wskaż ograniczenia uogólnienia. |
+| PZ23 | Średni błąd wykorzystano jako korektę pojedynczej wartości. | Nie dokonuj korekty na tej podstawie. |
+| PZ24 | Objawy nagłego zagrożenia pominięto z powodu wskazania urządzenia. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki: oznacz parametr, jednostkę, metodę odniesienia i model urządzenia. Wyjaśnij, dlaczego 23 i cztery to liczby badań dotyczących różnych pytań. Nie wykonuj rzeczywistych pomiarów, nie oceniaj pigmentacji i nie testuj dokładności urządzeń na osobach.
+
 ## Interaktywna powtórka
 
 [Pobierz pakiet H5P](h5p/03_02_cztery_pola_opisu_parametrow_zyciowych.h5p): trzy pytania decyzyjne z informacją zwrotną oraz animacja porządku czterech pól. Alternatywą tekstową są tabele i karty powyżej. Weryfikacja importu w Moodle pozostaje do wykonania.
@@ -88,3 +103,5 @@ Shi i wsp. [3] w metaanalizie obejmującej 32 badania (6505 uczestników) omawia
 2. Effect of skin tone on the accuracy of the estimation of arterial oxygen saturation by pulse oximetry: a systematic review. [PMID 38368234](https://pubmed.ncbi.nlm.nih.gov/38368234/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
 
 3. Shi C, Goodall M, Dumville J i wsp. The accuracy of pulse oximetry in measuring oxygen saturation by levels of skin pigmentation: a systematic review and meta-analysis. BMC Med. 2022;20:267. [PMID 35971142](https://pubmed.ncbi.nlm.nih.gov/35971142/), DOI 10.1186/s12916-022-02452-8. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
+
+4. Singh S, Bennett MR, Chen C i wsp. Impact of Skin Pigmentation on Pulse Oximetry Blood Oxygenation and Wearable Pulse Rate Accuracy: Systematic Review and Meta-Analysis. J Med Internet Res. 2024;26:e62769. [PMID 39388258](https://pubmed.ncbi.nlm.nih.gov/39388258/), DOI 10.2196/62769. Odczyt 31.12.2026; parafraza autorska, scenariusze syntetyczne. Recenzja kliniczna otwarta.
