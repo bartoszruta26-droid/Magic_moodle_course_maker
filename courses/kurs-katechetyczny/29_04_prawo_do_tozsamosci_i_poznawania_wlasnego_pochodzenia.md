@@ -126,9 +126,24 @@ Artykuł 2 Konwencji [8] wymaga od państw ochrony praw dziecka bez dyskryminacj
 
 **Warsztat:** przygotuj wspólną rubrykę oceny dwóch fikcyjnych zadań. Przyznaj po jednym punkcie za rozróżnienie godności i informacji, wskazanie znaczenia prywatności, rozpoznanie stygmatyzacji i podanie neutralnego uzasadnienia. Maksimum cztery punkty w obu wariantach. Nie oceniaj deklaracji religijnych, informacji o rodzinie ani decyzji o nieujawnianiu danych. Po zakończeniu sprawdź, czy obie formy rzeczywiście umożliwiają osiągnięcie tych samych celów.
 
+## 6.6. Pracownia informacji i swobody wypowiedzi
+
+Artykuł 13 Konwencji [9] dotyczy swobody wypowiedzi, w tym poszukiwania, odbierania i przekazywania informacji w różnych formach. Przewiduje także ustawowe, konieczne ograniczenia służące między innymi ochronie praw innych osób. Na zajęciach odróżniamy możliwość zadawania pytań od obowiązku publicznego opowiadania o własnej rodzinie. Zagadnienie tożsamości można badać na przykładzie fikcyjnej biografii, tekstu literackiego lub anonimowej karty pojęć. Żadna forma ćwiczenia nie upoważnia do ujawnienia cudzych danych ani samodzielnego rozstrzygnięcia dostępu do akt.
+
+| Karta | Sytuacja modelowa | Rozwiązanie |
+|---|---|---|
+| TO37 | Uczennica wybiera rysunek zamiast wypowiedzi ustnej. | Oceń rozumienie pojęć niezależnie od formy. |
+| TO38 | Pytanie o pochodzenie pozostaje bez odpowiedzi. | Przyznaj brak wiedzy i zapewnij możliwość bezpiecznej rozmowy. |
+| TO39 | Uczeń chce opublikować cudze dane rodzinne. | Odróżnij swobodę wypowiedzi od prywatności innych. |
+| TO40 | Polecenie wymaga osobistego wyznania. | Zaproponuj równorzędny wariant neutralny. |
+| TO41 | Nieznajomość języka utrudnia zadanie. | Umożliw korzystanie z prostych wyjaśnień i przekładu. |
+| TO42 | Pytanie uznano za dowód braku szacunku. | Oceń treść pytania bez przypisywania motywów. |
+
+**Warsztat:** przygotuj trzy równoważne prezentacje fikcyjnej historii: krótkie opowiadanie, komiks i kartę pojęć. W każdej wskaż informację potwierdzoną, niewiadomą i granicę prywatności. Porównaj rezultaty bez oceniania osobistych przekonań. Uczestnik może zmienić formę bez podawania powodu.
+
 ## 7. H5P i kryteria oceny
 
-[H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO36. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
+[H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO42. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
 
 ## Źródła
 
@@ -147,3 +162,5 @@ Odczyt 30.12.2026. Parafrazy i karty autorskie; recenzja teologiczna, pedagogicz
 7. ONZ. Convention on the Rights of the Child, art. 3 i 8. [Tekst EN](https://www.ohchr.org/sites/default/files/crc.pdf#page=2), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja prawna i pedagogiczna otwarta.
 
 8. ONZ. Convention on the Rights of the Child, art. 2. [Tekst EN](https://www.ohchr.org/Documents/ProfessionalInterest/crc.pdf#page=2), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. UNICEF. [Convention on the Rights of the Child, art. 13](https://www.unicef.org/child-rights-convention/convention-text), odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
