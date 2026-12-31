@@ -1160,6 +1160,23 @@ Nie posługujemy się prawdziwymi wariantami, sekwencjami ani danymi genetycznym
 | GO5 | Panel nie obejmuje wskazanego typu zmiany. | Udokumentować ograniczenie, nie twierdzić, że zmianę wykluczono. |
 | GO6 | Laboratorium zmieniło klasyfikację, zachowano jedynie stary raport. | Zachować historię, nowe potwierdzenie i właściwą ścieżkę komunikacji. |
 
-Po dwa punkty za kartę oraz cztery za uzasadnienie różnic między zakresem metody, wynikiem i kliniczną interpretacją. [H5P — cztery pola wyniku genetycznego](h5p/04_11_cztery_pola_wyniku_genetycznego.h5p) łączy klikaną infografikę, slajdy, animację i trzy pytania; alternatywa tekstowa: GO1–6. Grafiki autorskie, wspólny schemat kart; niezależna recenzja genetyczna i kliniczna oraz test Moodle pozostają otwarte. Źródła odczytano 28.12.2026.
+Po dwa punkty za kartę oraz cztery za uzasadnienie różnic między zakresem metody, wynikiem i kliniczną interpretacją. [H5P — cztery pola wyniku genetycznego](h5p/04_11_cztery_pola_wyniku_genetycznego.h5p) łączy klikaną infografikę, slajdy, animację i trzy pytania; alternatywa tekstowa: GO1–GO12. Grafiki autorskie, wspólny schemat kart; niezależna recenzja genetyczna i kliniczna oraz test Moodle pozostają otwarte. Źródła odczytano 28.12.2026.
+
+## 23. Pracownia — wersje klasyfikacji i zdarzenia aktualizacyjne
+
+Kobayashi i wsp. [15] analizowali dane z badań genetycznych wykonywanych w latach 2015–2023 w kierunku chorób dziedzicznych, badań nosicielstwa i przesiewu profilaktycznego. Wśród 2 051 736 obserwowanych wariantów ponownie sklasyfikowano 94 453 (4,60%). Ponieważ część wariantów zmieniała kategorię wielokrotnie, odnotowano 105 172 zdarzenia ponownej klasyfikacji. Liczba zdarzeń, liczba wariantów i liczba badanych osób nie są zatem wymienne. Wynik nie jest odsetkiem osób, u których rozpoznano nowotwór, ani prognozą zmiany kategorii konkretnego wariantu w guzie endokrynnym. Nie klasyfikujemy rzeczywistych zmian genetycznych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| GO7 | Liczbę zdarzeń nazwano liczbą unikatowych wariantów. | Uwzględnij wielokrotne aktualizacje. |
+| GO8 | 4,60% nazwano odsetkiem pacjentów z nowotworem. | Zachowaj właściwy mianownik. |
+| GO9 | Raport z wcześniejszą wersją uznano za aktualny mimo nowego dokumentu. | Porównaj daty i zachowaj ślad zmiany. |
+| GO10 | Kategorię niepewną uznano za podstawę leczenia. | Nie wyprowadzaj takiej decyzji z nieustalonej klasyfikacji. |
+| GO11 | Wynik germinalny utożsamiono z raportem somatycznym. | Rozdziel materiał, cel i źródło. |
+| GO12 | Brak potwierdzenia przekazania zmienionej informacji pominięto. | Zapisz status i właściwy kontakt. |
+
+**Warsztat:** 105 172 − 94 453 = 10 719 zdarzeń ponad liczbę wariantów objętych zmianą; nie oznacza to tylu dodatkowych pacjentów. Sporządź fikcyjny rejestr wersji, źródeł, klasyfikacji i statusu przekazania. Nie używaj realnych sekwencji ani danych rodzinnych, nie wydawaj zaleceń leczenia. H5P pozostaje powiązany.
+
+15. Kobayashi Y, Chen E, Facio FM i wsp. Clinical Variant Reclassification in Hereditary Disease Genetic Testing. JAMA Netw Open. 2024;7(11):e2444526. [PMID 39504018](https://pubmed.ncbi.nlm.nih.gov/39504018/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusze syntetyczne, recenzja genetyczna i kliniczna otwarta.
 
 **Koniec rozdziału 4.11.**
