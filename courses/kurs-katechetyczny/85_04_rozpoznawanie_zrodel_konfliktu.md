@@ -165,6 +165,21 @@ W *Fratelli tutti* 238–239 [9] Franciszek wskazuje na ewangeliczne odrzucenie 
 
 **Warsztat:** przygotuj trzy modelowe odpowiedzi na pomyłkę dotyczącą terminu: prośbę o wyjaśnienie, rzeczowe sprostowanie oraz stanowczą granicę wobec obraźliwego języka. Zachowaj fakty, brak oskarżeń i potrzebę jasnej odpowiedzialności. Nie odgrywaj przemocy, nie prowadź realnej mediacji, nie wymagaj deklaracji przebaczenia. H5P pozostaje powiązany.
 
+## 13. Stacja K — wierność przekonaniom i powstrzymanie eskalacji
+
+W *Fratelli tutti* 240 [10] Franciszek objaśnia trudny tekst Mt 10,34–36 w jego kontekście jako wezwanie do wierności mimo możliwych przeciwności, a nie do poszukiwania sporów. W praktyce katechetycznej nie wolno utożsamiać zgodności przekonań z obowiązkiem podporządkowania się człowiekowi. Rozmowa może służyć wyjaśnieniu różnicy zdań, ale nie każda rozbieżność musi zostać zakończona jednomyślną deklaracją. Poszanowanie drugiej osoby obejmuje jej możliwość odmowy i bezpiecznego wycofania się.
+
+| Karta | Modelowa sytuacja | Rozwiązanie |
+|---|---|---|
+| KF55 | Z pojedynczego zdania biblijnego wyprowadzono nakaz szukania sporów. | Przeczytaj kontekst i objaśnienie encykliki. |
+| KF56 | Różnicę zdań nazwano powodem do poniżenia. | Oddziel przekonanie od godności rozmówcy. |
+| KF57 | Zgodę na termin zajęć uznano za deklarację wiary. | Rozdziel decyzję organizacyjną i duchową. |
+| KF58 | Uczestnika oceniono za odmowę odpowiedzi na pytanie osobiste. | Zachowaj dobrowolność odpowiedzi. |
+| KF59 | Prośbę o poprawę informacji nazwano nieposłuszeństwem. | Sprawdź treść i źródło twierdzenia. |
+| KF60 | W sytuacji realnego zagrożenia oczekuje się rozmowy ze sprawcą. | Nie wymuszaj kontaktu; zapewnij właściwą pomoc. |
+
+**Warsztat:** opracuj dwie neutralne odpowiedzi na fikcyjne różnice dotyczące terminu spotkania: sformułowanie własnej preferencji i przyjęcie odmiennego wyboru bez osądzania osoby. Uzasadnij, dlaczego żadne z nich nie jest deklaracją oceny cudzego sumienia. Nie wykorzystuj realnych konfliktów rodzinnych ani nie wymagaj deklaracji wiary lub przebaczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. *Fratelli tutti*, 226–229. 2020. [Tekst polski](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze, diagram i animacja własne.
@@ -184,3 +199,5 @@ W *Fratelli tutti* 238–239 [9] Franciszek wskazuje na ewangeliczne odrzucenie 
 8. Franciszek. [Fratelli tutti, 236–237](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i pedagogiczna otwarta.
 
 9. Franciszek. [Fratelli tutti, 238–239](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i pedagogiczna otwarta.
+
+10. Franciszek. [Fratelli tutti, 240](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne, recenzja teologiczna i pedagogiczna otwarta.
