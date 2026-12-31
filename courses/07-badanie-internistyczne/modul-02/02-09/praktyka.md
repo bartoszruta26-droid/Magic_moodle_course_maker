@@ -43,12 +43,29 @@ Hare i wsp. [3] przeprowadzili 54 wywiady jakościowe wśród osób, które wype
 
 **Warsztat:** opracuj modelowe dwie drogi przekazania tej samej fikcyjnej informacji: formularz tekstowy i opis ustny zapisany jako relacja. Ustal, czy obie formy pozwalają zachować źródło, prywatność, możliwość odmowy i status dalszego kontaktu. Nie zbieraj danych uczestników ani nie obiecuj świadczeń.
 
+## Stacja D — głos osoby i opiekuna oraz zakres uprawnienia
+
+Brown i wsp. [4] zidentyfikowali 16 artykułów dotyczących perspektywy pacjentów i opiekunów w amerykańskich placówkach ochrony zdrowia. Trzynaście badań dotyczyło perspektywy pacjentów, a dziewięć perspektywy dorosłych opiekunów; zbiory częściowo się pokrywały. Większość publikacji zajmujących się akceptowalnością opisywała ją pozytywnie, lecz uczestnicy wyrażali także obawy dotyczące udostępniania informacji oraz uprzedzeń. Nie należy traktować akceptowalności jako zgody każdej osoby na każdy sposób zbierania danych. Wnioski z badań amerykańskich nie potwierdzają działania określonej procedury w Polsce.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SH19 | 13 i 9 zsumowano jako 22 odrębne artykuły. | Uwzględnij pokrywanie zbiorów. |
+| SH20 | Relację opiekuna podpisano jako wypowiedź pacjenta. | Zachowaj osobne źródła. |
+| SH21 | Ogólną akceptowalność nazwano jednostkową zgodą. | Rozróżnij poziomy wnioskowania. |
+| SH22 | Nie ustalono zakresu dostępu do danych. | Zapisz wątpliwość i ogranicz udostępnianie. |
+| SH23 | Stereotyp zastąpił informację źródłową. | Zachowaj neutralny opis, nie przypisuj cech. |
+| SH24 | W realnym zagrożeniu oczekuje się na ankietę. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** przy założeniu, że wszystkie 16 artykułów należało przynajmniej do jednej kategorii, 13 + 9 − 16 = 6 artykułów należało do obu. To liczba publikacji, nie liczba osób. Opracuj zwięzłe streszczenie projektu, zachowując obawy uczestników i ograniczenia uogólnienia.
+
 ## Samoocena
 
-[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH18. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
+[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH24. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
 
 Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatności, rozróżnienie mianowników oraz wskazanie ograniczenia wniosku. Oceniane są syntetyczne zapisy, nie historia życiowa uczestnika. Wykorzystaj źródła z [rozdziału](rozdzial.md). Dalsza rozbudowa i niezależna recenzja otwarte.
 
 ## Źródło uzupełniające
 
 3. Hare AJ, Honig K, Cronholm PF i wsp. Patient perspectives on technology-based approaches to social needs screening. Am J Manag Care. 2023;29(1):e18–e23. [PMID 36716160](https://pubmed.ncbi.nlm.nih.gov/36716160/), DOI 10.37765/ajmc.2023.89309. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+4. Brown EM, Loomba V, De Marchis E, Aceves B, Molina M, Gottlieb LM. Patient and Patient Caregiver Perspectives on Social Screening: A Review of the Literature. J Am Board Fam Med. 2023;36(1):66–78. [PMID 36759136](https://pubmed.ncbi.nlm.nih.gov/36759136/), DOI 10.3122/jabfm.2022.220211R1. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
