@@ -85,11 +85,32 @@ Zaplanuj anonimową ankietę z trzema pytaniami: „Czy wiesz, gdzie sprawdzić 
 
 Arkusz projektu zawiera: cel, odbiorców, źródła wraz z datą, bariery, sposób przekazania informacji, odpowiedzialność, kryteria bezpieczeństwa i mierniki. Pięć kryteriów po 0–4 pkt: trafność źródeł, rozumienie profilaktyki, prawidłowe obliczenia, dostępność i bezpieczeństwo. Próg 16/20 bez błędu krytycznego: pomijania objawów alarmowych, zalecania niezwalidowanej diagnostyki lub zbierania zbędnych danych zdrowotnych. Prowadzący omawia błędy na danych syntetycznych i nie ocenia rzeczywistego stanu zdrowia uczestników.
 
+## 7.1. Pracownia D — dostępność informacji i kompetencje zdrowotne
+
+WHO [5] wskazuje, że zdolność korzystania z informacji zdrowotnych zależy zarówno od umiejętności osoby, jak i warunków stwarzanych przez organizacje. Nieczytelne komunikaty, utrudniony kontakt i brak równoważnych kanałów mogą ograniczać dostęp nawet u osób zainteresowanych profilaktyką. W projekcie szkoleniowym trzeba ocenić nie tylko to, czy informację opublikowano, lecz czy można ją znaleźć, zrozumieć i wykorzystać bez zbędnych barier. Nie sprawdzamy zdolności uczestników do udzielania zgody i nie zbieramy informacji zdrowotnych.
+
+![Cztery pola projektu profilaktycznego](media/24_01_cztery_pola_opisu_profilaktyki.svg)
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| PR1 | Opublikowanie ulotki uznano za dotarcie do wszystkich. | Rozróżnij dostęp i publikację. |
+| PR2 | Wyłącznie kod QR prowadzi do informacji. | Zaplanuj również równoważną formę tekstową. |
+| PR3 | Brak odpowiedzi nazwano brakiem zainteresowania. | Zachowaj status nieustalony. |
+| PR4 | Liczbę uczestników nazwano liczbą osób zdrowszych. | Oddziel miarę procesu i wynik zdrowotny. |
+| PR5 | Program reklamowany jako obowiązkowy nie ma zweryfikowanego źródła. | Zweryfikuj datę i warunki. |
+| PR6 | Udział wymaga ujawnienia prywatnej historii. | Usuń zbędną barierę. |
+
+**Warsztat:** przygotuj dwie formy fikcyjnej informacji o miejscu konsultacji: krótki tekst oraz plakat z opisem alternatywnym. W 24 modelowych kartach 18 zawiera odsyłacz do źródła, 15 kontakt, 12 oba pola. Kompletność obu: 50%; co najmniej jedno: 87,5%. Nie potwierdza to skuteczności klinicznej ani dostępności samej placówki.
+
+[Interaktywna pracownia H5P](h5p/24_01_cztery_pola_opisu_profilaktyki.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: karty PR1–PR6. Pakiet content-only, zależności w manifeście; próbny import i test dostępności otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+
 ## 8. Bibliografia (Vancouver)
 
 1. World Health Organization. Ottawa charter for health promotion. 1986. https://www.who.int/publications/i/item/ottawa-charter-for-health-promotion
 2. Centrum e-Zdrowia. Program Moje Zdrowie [Internet]. https://pacjent.gov.pl/program-moje-zdrowie/
 3. NIZP PZH–PIB. Program Szczepień Ochronnych w 2027 roku [Internet]. https://szczepienia.pzh.gov.pl/kalendarz-szczepien-2027/
 4. WHO Regional Office for Europe. Screening programmes: a short guide. Increase effectiveness, maximize benefits and minimize harm. 2020. https://www.who.int/publications/i/item/9789289054782
+
+5. WHO. [Health literacy](https://www.who.int/news-room/fact-sheets/detail/health-literacy). EN, 22.12.2025; odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji fotografii.
 
 Źródła sprawdzono 24.12.2026. Status: opracowanie do niezależnej recenzji merytorycznej oraz importu Moodle; żadnych realnych badań lub działań profilaktycznych nie wykonano.
