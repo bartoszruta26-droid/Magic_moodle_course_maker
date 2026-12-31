@@ -328,6 +328,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 13.2.2. Wybór ogniska
 - 13.2.3. Dane dla patomorfologa
 
+[Teoria](modul-13/13-02/rozdzial.md)
+
 ### 13.3. Alergologia
 
 - 13.3.1. Testy płatkowe
