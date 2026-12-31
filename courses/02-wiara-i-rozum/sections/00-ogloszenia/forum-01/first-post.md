@@ -223,6 +223,21 @@ Uczestnik przygotowuje neutralny modelowy komunikat bez haseł i cudzych danych.
 
 **Warsztat:** rozpisz fikcyjne trzy strony z powtarzanym odsyłaczem do pomocy. Wskaż spójność kolejności, właściwego adresata i zakres dostępności. Nie wysyłaj zgłoszeń i nie zmieniaj konfiguracji kursu. H5P pozostaje powiązany; rzeczywisty test Moodle otwarty. Źródło odczytano 31.12.2026.
 
+## 14. Warsztat: znaczenie nagłówków i etykiet
+
+[WCAG 2.2, 2.4.6][16] dotyczy opisowego charakteru istniejących nagłówków i etykiet. Użytkownik powinien rozumieć przeznaczenie elementu, a nie odgadywać go na podstawie położenia. Jest to odrębne wymaganie od technicznego oznaczenia hierarchii nagłówków i od nazwy dostępnościowej elementu sterującego. W projekcie ogłoszenia warto odróżnić informacje organizacyjne, kryteria pracy, terminy i pomoc. Nie deklarujemy dostępności całej platformy na podstawie jednej poprawnej makiety.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| OR43 | Trzy sekcje mają nagłówek „Ważne”. | Zapisz odrębny cel każdej sekcji. |
+| OR44 | Formularz posiada etykietę „Dane”, lecz oczekuje tytułu pracy. | Sprecyzuj oczekiwaną informację. |
+| OR45 | Nagłówek „Oceny” prowadzi do instrukcji nawigacji. | Dopasuj nazwę do treści. |
+| OR46 | Czytelny wizualnie tytuł uznano za dowód poprawnej hierarchii semantycznej. | Zaplanuj odrębną kontrolę struktury. |
+| OR47 | Skrót nie jest rozwinięty i utrudnia rozpoznanie celu. | Dodać zrozumiałą etykietę. |
+| OR48 | Z makiety wyprowadzono certyfikat zgodności WCAG. | Rozróżnij przygotowanie i wynik testów. |
+
+**Warsztat:** przygotuj cztery fikcyjne nagłówki informacji kursowych oraz trzy etykiety formularza. Przeczytaj je po kolei bez treści między nimi. Ustal, czy wskazują właściwe cele i nie wymagają domysłów. Nie zmieniaj faktycznych formularzy, wag ani terminów kursu. H5P orientacyjne pozostaje powiązane; rzeczywisty test Moodle otwarty.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio. 1998. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
@@ -250,5 +265,8 @@ Uczestnik przygotowuje neutralny modelowy komunikat bez haseł i cudzych danych.
 
 15. W3C WAI. [Understanding SC 2.4.4: Link Purpose (In Context)][15], EN; odczyt 28.12.2026.
 [15]: https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html
+
+16. W3C WAI. [Understanding SC 2.4.6: Headings and Labels][16], EN, odczyt 31.12.2026.
+[16]: https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html
 
 Źródła wcześniejsze sprawdzono 24.12.2026, nowe 27.12.2026. Odsyłacze bez powielania grafiki. Projekt ogłoszenia do przeglądu i konfiguracji, nie został opublikowany w Moodle.
