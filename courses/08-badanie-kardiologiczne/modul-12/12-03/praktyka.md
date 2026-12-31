@@ -56,7 +56,7 @@ W modelowych 30 parach raportów 21 posiada oznaczenie metody, 19 etapu, a 15 ob
    
 Pracę w parach ocenia się za poprawność oznaczenia źródła, chronologii, jakości i granic wnioskowania oraz bezpieczne przekazanie niepewności. Po jednym punkcie za każde z pięciu kryteriów; druga próba polega na poprawieniu własnego zapisu. Nie jest to kwalifikacja zawodowa ani wynik medyczny.
 
-[H5P — cztery pola raportu](cztery_pola_opisu.h5p): trzy interaktywne pytania z objaśnieniami oraz autorska animacja czterech numerowanych pól, 3,2 s bez pętli. Alternatywa tekstowa: tabela pól i karty OC1–OC30. Pakiet content-only wymaga bibliotek z manifestu; próba importu i renderowania w Moodle otwarta.
+[H5P — cztery pola raportu](cztery_pola_opisu.h5p): trzy interaktywne pytania z objaśnieniami oraz autorska animacja czterech numerowanych pól, 3,2 s bez pętli. Alternatywa tekstowa: tabela pól i karty OC1–OC36. Pakiet content-only wymaga bibliotek z manifestu; próba importu i renderowania w Moodle otwarta.
 
 ## Stacja D — populacja odniesienia i precyzja wyników
 
@@ -103,6 +103,21 @@ Hoek i wsp. [4] w analizie uzupełniającej PACIFIC-2 uwzględnili 145 osób po 
 
 **Ćwiczenie:** różnica punktowa czułości 80% − 66% = 14 punktów procentowych. Nie odtwarzaj tabely par wyników z zaokrąglonych oszacowań i nie ustalaj decyzji klinicznych. Opisz populację, miarę, odniesienie i brakujące informacje. H5P pozostaje powiązany.
 
+## Stacja G — standard metody a możliwość porównywania raportów
+
+Konsensus ekspertów SCMR z 2025 r. [5] dotyczy standaryzacji pozyskiwania i analizowania danych ilościowego obrazowania perfuzji CMR. Autorzy przedstawiają również kwestie wymagające dalszego rozwoju, w tym zapewnienie wiarygodności i porównywalności informacji pomiędzy ośrodkami i systemami. Automatyzacja analizy może być użyteczna, ale nie wystarcza do wykazania zamienności wyników z różnych technologii. W dydaktyce rozróżniamy wersję metody, źródło dokumentu, status jakości i rodzaj raportu. Konsensus to zalecenia ekspertów dotyczące określonej dziedziny, nie samodzielny wynik kliniczny ani obietnica skuteczności terapii.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| OC31 | Automatyczny wynik uznano za niezależny od sposobu pozyskania danych. | Sprawdź metrykę źródła i ograniczenia. |
+| OC32 | Raport bez wersji metody porównano z poprzednim. | Oznacz brak potrzebnej informacji. |
+| OC33 | Konsensus nazwano pojedynczą próbą randomizowaną. | Rozpoznaj rodzaj publikacji. |
+| OC34 | Plan standaryzacji uznano za potwierdzoną zgodność każdej pracowni. | Oddziel zalecenie od wdrożenia. |
+| OC35 | Nieocenialny fragment włączono jako prawidłowy. | Zachowaj status nieocenialności. |
+| OC36 | Realne zagrożenie ma czekać na uzgodnienie wersji. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** w 16 syntetycznych raportach 11 ma wersję metody, 10 informację o jakości, siedem obie. Kompletność obu: 43,75%; przynajmniej jednego: 87,5%. To miara zapisu, nie dokładność obrazowania. Wskaż informacje potrzebne do porównania, bez interpretacji obrazów osób, ustawiania aparatury lub ustalania postępowania. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Danad I, Raijmakers PG, Driessen RS i wsp. Comparison of coronary CT angiography, SPECT, PET, and hybrid imaging for diagnosis of ischemic heart disease determined by fractional flow reserve. JAMA Cardiol. 2017;2(10):1100–1107. [PMID 28813561](https://pubmed.ncbi.nlm.nih.gov/28813561/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5710451/), DOI 10.1001/jamacardio.2017.2471. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze i animacja własne, bez reprodukcji obrazowania.
@@ -112,5 +127,7 @@ Hoek i wsp. [4] w analizie uzupełniającej PACIFIC-2 uwzględnili 145 osób po 
 3. van Diemen PA, de Winter RW, Schumacher SP i wsp. The diagnostic performance of quantitative flow ratio and perfusion imaging in patients with prior coronary artery disease. Eur Heart J Cardiovasc Imaging. 2023;25(1):116–126. [PMID 37578007](https://pubmed.ncbi.nlm.nih.gov/37578007/), DOI 10.1093/ehjci/jead197. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 4. Hoek R, Borodzicz-Jazdzyk S, van Diemen PA i wsp. Diagnostic performance of quantitative perfusion cardiac magnetic resonance imaging in patients with prior coronary artery disease. Eur Heart J Cardiovasc Imaging. 2025;26(2):207–217. [PMID 39382154](https://pubmed.ncbi.nlm.nih.gov/39382154/). DOI 10.1093/ehjci/jeae262. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+5. Chiribiri A, Arai AE, DiBella E i wsp. Society for cardiovascular magnetic resonance expert consensus statement on quantitative myocardial perfusion cardiovascular magnetic resonance imaging. J Cardiovasc Magn Reson. 2025;27(2):101940. [PMID 40784605](https://pubmed.ncbi.nlm.nih.gov/40784605/). DOI 10.1016/j.jocmr.2025.101940. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Niezależna recenzja kardiologiczna i pedagogiczna, uzgodnienie wersji oraz import Moodle otwarte.
