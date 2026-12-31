@@ -1336,3 +1336,19 @@ Uczestnik otrzymuje sześć fikcyjnych rekordów, bez wykonywania prób i bez us
 | WP6 | W scenariuszu pojawia się nagły deficyt i podejrzenie urazu. | Nie opóźniać właściwej pomocy; w faktycznym zagrożeniu 112/999. |
 
 Po dwa punkty za kartę i cztery za uzasadnienie porównywalności. Alternatywa tekstowa dla schematu: najpierw sprawdza się zagrożenia, następnie metrykę oraz wiarygodność; przy alarmie nie wykonuje się kolejnych prób. [H5P — cztery pola porównywalności](h5p/05_05_cztery_pola_porownywalnosci.h5p) łączy klikaną infografikę, slajdy, animację i trzy pytania. Grafiki autorskie, wspólny schemat kart; import, renderowanie i niezależna recenzja neurologiczna otwarte.
+
+## 27. Pracownia danych — powtarzalność a wartość diagnostyczna
+
+Badanie [Test-retest and time dependent variation and diagnostic values of vibratory sensation determined by biothesiometer and the Rydel-Seiffer tuning fork](https://pubmed.ncbi.nlm.nih.gov/34087955/) (2021, PMID 34087955; abstrakt odczytano 31.12.2026) opisuje względnie małą zmienność powtórzeń obu metod, ale umiarkowaną wartość diagnostyczną w badanej grupie. Dla kamertonu stopniowanego autorzy podali czułość 58% i swoistość 74%, dla biotezjometru odpowiednio 47% i 77%. Są to wyniki konkretnego projektu, nie uniwersalne parametry narzędzi. Powtarzalny pomiar może być niewystarczający do rozróżnienia stanów klinicznych; podobna wartość dwóch wskaźników nie dowodzi zamienności skal.
+
+| Karta | Fikcyjna interpretacja do poprawy | Rozwiązanie |
+|---|---|---|
+| WP7 | Powtórzone odczyty są podobne, więc rozpoznanie jest pewne. | Oddziel powtarzalność od trafności. |
+| WP8 | Czułość 58% nazwano odsetkiem wszystkich osób z wynikiem dodatnim. | Mianownik dotyczy osób ze stanem według odniesienia. |
+| WP9 | Swoistość 74% nazwano prawdopodobieństwem braku choroby po ujemnym wyniku. | Odróżnij swoistość od NPV. |
+| WP10 | Wartości dwóch urządzeń zamieniono bez sprawdzenia jednostek. | Zachowaj pierwotne metryki. |
+| WP11 | Niewiarygodny odczyt kodowano jako prawidłowy. | Zapisz brak wiarygodnego wyniku. |
+| WP12 | Przy nagłym pogorszeniu planuje się kolejne próby. | Nie opóźniaj właściwej pomocy; w faktycznym zagrożeniu 112/999. |
+
+**Ćwiczenie liczbowe:** w syntetycznych 100 rekordach ze stanem według odniesienia i 100 bez niego, modelowe 58% czułości i 74% swoistości daje 58 TP, 42 FN, 74 TN i 26 FP. Nie jest to odtworzenie próby badania ani zalecenie stosowania określonej wartości granicznej. Przy tak skonstruowanym zbiorze PPV = 58/84, około 69%, co zależy od proporcji grup. Oceniany jest poprawny mianownik, nie rozpoznanie. Nie wykonujemy żadnych prób na osobach. Zapis wymaga niezależnej recenzji neurologicznej.
+
