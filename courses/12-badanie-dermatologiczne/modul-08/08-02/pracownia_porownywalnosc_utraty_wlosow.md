@@ -133,9 +133,24 @@ He i wsp. [7] opisali opracowanie nowej skali ogólnej gęstości włosów na po
 
 **Ćwiczenie:** w modelowym zbiorze 24 obrazów po trzy odnoszą się do każdej z ośmiu fikcyjnych postaci. Liczba obrazów wynosi 24, liczba postaci osiem. Porównując dane, zachowaj powiązania i informację o wersji. Nie analizuj fotografii rzeczywistych osób ani nie wyznaczaj progów. H5P pozostaje powiązany.
 
+## 3.6. Stacja H — perspektywa osoby a cechy obrazu
+
+Klassen i wsp. [8] przedstawili opracowanie HAIR-Q, narzędzia pomiarowego dotyczącego zadowolenia z włosów z perspektywy osoby. Projekt obejmował udział pacjentów i ekspertów, a w analizie psychometrycznej 390 odpowiedzi zredukowano wersję 22-elementową do 14 elementów. Współczynnik ICC 0,94 uzyskano w podgrupie 97 uczestników. Rzetelność powtórnego pomiaru nie jest odsetkiem trafnych rozpoznań, a zadowolenie z włosów nie jest bezpośrednim pomiarem liczby mieszków. Nie reprodukujemy instrumentu, jego pytań ani zasad punktacji. W warsztacie ćwiczymy rozróżnianie domen informacji i zachowanie głosu osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UW43 | 390 odpowiedzi nazwano liczbą osób w analizie powtórnej. | Zachowaj podgrupę 97 uczestników. |
+| UW44 | ICC 0,94 uznano za 94% trafności rozpoznania. | Rozdziel właściwości pomiarowe. |
+| UW45 | Zadowolenie osoby utożsamiono z gęstością włosów. | Zachowaj odrębne domeny. |
+| UW46 | Odpowiedź osoby zastąpiono oceną wyglądu zdjęcia. | Zachowaj jej własną relację. |
+| UW47 | Narzędzie zacytowano w całości bez ustalenia licencji. | Wybierz autorskie ćwiczenie. |
+| UW48 | Różnicę opinii nazwano dowodem niewiarygodności osoby. | Dokumentuj neutralnie, bez osądu. |
+
+**Ćwiczenie:** dwa fikcyjne zapisy zawierają opis obrazu oraz relację o satysfakcji. Zestaw ich daty i zakresy bez tworzenia wspólnej skali ani interpretowania rozbieżności jako diagnozy. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW48. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Prowadzący przyznaje po dwa punkty za poprawną identyfikację pola, wskazanie ograniczenia, zachowanie jednostki, neutralne przekazanie i ochronę prywatności. Uczeń poprawia błędną interpretację w tym samym fikcyjnym raporcie. Nie dołącza prawdziwych danych medycznych. Rozdział uzupełniający rozwijamy do 2500–3500 słów, minimum połowę przeznaczając na praktykę. Niezależna recenzja dermatologiczna pozostaje otwarta.
 
@@ -155,3 +170,5 @@ EN, odczyt abstraktów 31.12.2026. Parafrazy, karty, diagram i animacja autorski
 6. Ma R, Ni C, Lin J i wsp. Establishment and validation of a hair fall atlas for Chinese men based on trichoscopy. Int J Cosmet Sci. 2026;48(3):657–666. [PMID 41447192](https://pubmed.ncbi.nlm.nih.gov/41447192/), DOI 10.1111/ics.70043. Chiny, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 7. He W, Tang J, Pan J i wsp. Development of a New Grading Scale for Evaluating Overall Hair Density. J Cosmet Dermatol. 2026;25(2):e70710. [PMID 41652813](https://pubmed.ncbi.nlm.nih.gov/41652813/), DOI 10.1111/jocd.70710. Chiny, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. Klassen AF, Mansouri J, Kaur M i wsp. Development and validation of a patient-reported outcome measure for hair loss treatment: The HAIR-Q. J Cosmet Dermatol. 2024;23(11):3705–3715. [PMID 39013033](https://pubmed.ncbi.nlm.nih.gov/39013033/), DOI 10.1111/jocd.16465. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
