@@ -151,6 +151,21 @@ Lloyd i wsp. [10] uwzględnili 42 publikacje wykorzystujące 17 różnych narzę
 
 **Warsztat:** 5/17 ≈ 29,4% narzędzi było swoistych dla zapalenia płuc. To udział narzędzi w przeglądzie, nie częstość choroby. Wskaż konstrukty, populację, zakres i niewiadome. Nie odtwarzaj kwestionariuszy, nie przeprowadzaj badań osób ani nie ustalaj leczenia. H5P pozostaje powiązany.
 
+## 7.5. Stacja J — punkt końcowy i narzędzie pomiarowe
+
+Mathioudakis i wsp. [11] w przeglądzie 280 randomizowanych prób dotyczących postępowania w zapaleniu płuc zidentyfikowali 43 odrębne punkty końcowe oraz 108 narzędzi pomiarowych po wyłączeniu niewalidowanych skal i kwestionariuszy. W niemal wszystkich próbach uwzględniano wyniki kliniczne lub fizjologiczne (97,5%), znacznie rzadziej wpływ na życie (11,8%). Są to odsetki badań raportujących określone domeny, a nie odsetki uczestników z poprawą. Różne sposoby określenia tej samej domeny mogą ograniczać możliwość zestawienia wyników. Oceniając spójność badań, nie powinno się usuwać perspektywy osoby chorej tylko dlatego, że rzadziej ją raportowano.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| ZP31 | 280 prób nazwano 280 uczestnikami. | Rozdziel jednostki. |
+| ZP32 | 43 punkty końcowe uznano za 43 narzędzia. | Rozróżnij przedmiot i metodę pomiaru. |
+| ZP33 | 11,8% nazwano odsetkiem osób z ograniczeniem funkcjonowania. | Wskaż rzeczywisty mianownik. |
+| ZP34 | Dwie różne definicje wyniku potraktowano jako tożsame. | Ustal znaczenie, czas i metodę. |
+| ZP35 | Brak raportowania uznano za brak problemu zdrowotnego. | Zachowaj lukę dowodową. |
+| ZP36 | Rejestrację wyniku wykorzystano do samodzielnego doboru terapii. | Decyzję pozostaw uprawnionemu zespołowi. |
+
+**Warsztat:** różnica częstości raportowania dwóch domen wynosi 97,5 − 11,8 = 85,7 punktu procentowego. Nie jest różnicą efektów leczenia. Przygotuj tabelę fikcyjnych raportów z nazwą domeny, definicją, momentem i narzędziem. Nie odtwarzaj kwestionariuszy i nie oceniaj stanu osób. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. CDC. About Pneumonia. Aktualizacja 2026. [Źródło](https://www.cdc.gov/pneumonia/about/).
@@ -170,3 +185,5 @@ Dostęp: 24.12.2026. Do niezależnej recenzji pulmonologicznej i próby importu 
 9. Han JH, et al. Community-acquired pneumonia in hospitalized adults: long-term morbidities and their risk factors. BMC Infect Dis. 2025;25:826. [PMID 40597744](https://pubmed.ncbi.nlm.nih.gov/40597744/). Odczyt 31.12.2026.
 
 10. Lloyd M, Callander E, Karahalios A i wsp. Patient-reported outcome measures in community-acquired pneumonia: a systematic review of application and content validity. BMJ Open Respir Res. 2019;6(1):e000398. [PMID 31258915](https://pubmed.ncbi.nlm.nih.gov/31258915/), DOI 10.1136/bmjresp-2018-000398. Odczyt 31.12.2026.
+
+11. Mathioudakis AG, Fally M, Hansel J i wsp. Clinical trials of pneumonia management assess heterogeneous outcomes and measurement instruments. J Clin Epidemiol. 2023;164:88–95. [PMID 37898460](https://pubmed.ncbi.nlm.nih.gov/37898460/), DOI 10.1016/j.jclinepi.2023.10.011. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
