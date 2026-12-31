@@ -115,11 +115,26 @@ Rah i wsp. [9] w przeglądzie z metaanalizą uwzględnili 56 badań, 17 narzędz
 
 **Warsztat:** przygotuj cztery pola porównania dwóch wymyślonych publikacji: narzędzie, populacja, porównanie i wynik. Jedna publikacja opisuje 10 miar z pięciu badań; druga pięć miar z trzech badań. Nie dodawaj ich bez sprawdzenia nakładania się źródeł. Nie reprodukuj skal, nie oceniaj rzeczywistych dzieci. H5P pozostaje powiązany.
 
+### Stacja G — wskaźnik jakości a dalsza opieka
+
+Han i wsp. [10] zidentyfikowali 67 miar jakości dotyczących przesiewu rozwojowego i 61 miar dotyczących dalszej opieki w Stanach Zjednoczonych. Dowody odnoszące się do rzetelności, trafności i użyteczności dotyczyły różnych podzbiorów, które mogą się pokrywać. Bariery obejmowały m.in. pozyskiwanie danych z dokumentacji elektronicznej i ograniczenia zasobów. Autorzy wskazali, że niewiele dowodów dotyczy redukowania nierówności w dostępie dzięki wdrożeniu tych miar. Nie jest to opis polskiej procedury. Kompletność dokumentacji nie jest automatycznie potwierdzeniem wykonania dalszej konsultacji ani poprawy zdrowia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WR37 | 67 miar nazwano liczbą zbadanych dzieci. | Rozdziel jednostki projektu. |
+| WR38 | Uzupełnienie pola „plan” uznano za wykonaną konsultację. | Zachowaj status i źródło potwierdzenia. |
+| WR39 | Liczby miar z dowodami różnych właściwości dodano jako rozłączne. | Sprawdź nakładanie się podzbiorów. |
+| WR40 | Amerykański wskaźnik przedstawiono jako polski obowiązek. | Zachowaj zakres geograficzny i podstawę. |
+| WR41 | Lepszą kompletność uznano za likwidację nierówności. | Oddziel proces od udokumentowanych skutków. |
+| WR42 | Realne zagrożenie ma czekać na wskaźnik. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** w 20 fikcyjnych rekordach 16 ma zapisany plan, 11 potwierdzenie późniejszego kontaktu, 10 obydwa. Oba pola to 50% rekordów, a nie odsetek dzieci z poprawą zdrowia. Nie badaj osób; H5P pozostaje powiązany.
+
 ## 2.4.3. Przypadek i samoocena
 
 **Ćwiczenie:** w 16 fikcyjnych kartach 12 zawiera czas, 10 źródło i osiem oba. Obie informacje: 50%; co najmniej jedna: 87,5%. Dwie karty nie zawierają żadnej. Jest to miara kompletności dokumentacji, nie odsetek dzieci z zaburzeniami rozwoju. W kolejnej karcie opisz pytanie o kontekst, preferowaną formę rozmowy i właściwego adresata pytania. Nie przeprowadzaj zadań rozwojowych na osobach.
 
-[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Nie ocenia się osób ani rodziny; oceniamy wyłącznie fikcyjną dokumentację. Docelowo 2500–3500 słów, minimum połowa praktyki. Recenzja pediatryczna otwarta.
 
@@ -140,3 +155,5 @@ EN, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukc
 8. Developmental screening tools for identification of children with developmental difficulties in high-income countries: a systematic review. [PMID 39816889](https://pubmed.ncbi.nlm.nih.gov/39816889/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. Rah SS, Jung M, Lee K i wsp. Systematic Review and Meta-analysis: Real-World Accuracy of Children's Developmental Screening Tests. J Am Acad Child Adolesc Psychiatry. 2023;62(10):1095–1109. [PMID 36592715](https://pubmed.ncbi.nlm.nih.gov/36592715/), DOI 10.1016/j.jaac.2022.12.014. Korea Południowa, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. Han G, Lambert JO, Bethell CD i wsp. Pediatric Quality Measures in Developmental Screening and Follow-Up. Pediatrics. 2026;157(6):e2025075334. [PMID 42161368](https://pubmed.ncbi.nlm.nih.gov/42161368/), DOI 10.1542/peds.2025-075334. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
