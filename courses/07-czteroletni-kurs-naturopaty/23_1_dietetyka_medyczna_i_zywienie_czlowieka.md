@@ -73,6 +73,25 @@ flowchart TD
 
 Karta: cel i zgoda, preferencje, dostępność, potwierdzone ograniczenia, dane z etykiety, sygnały alarmowe, odbiorca konsultacji, rzeczywisty krok. Po 0–2 pkt za neutralność rozmowy, rozpoznanie funkcji składników, bezpieczeństwo żywności, rozpoznanie granic klinicznych oraz komunikację. Minimum 8/10 bez krytycznego błędu, np. polecania próby spożycia alergenu.
 
+## 8.1. Pracownia D — czytelna etykieta a twierdzenie reklamowe
+
+Artykuły 7 i 9 rozporządzenia UE 1169/2011 [6] rozróżniają rzetelność informacji o żywności i wykaz wymaganych danych, z uwzględnieniem wyjątków przewidzianych w przepisach. Deklaracja reklamowa, nazwa produktu, skład i informacja o warunkach użycia mają odrębne funkcje. Nie oceniamy legalności konkretnego opakowania bez właściwego kontekstu i aktualnych przepisów. Celem ćwiczenia jest poprawne rozpoznanie, co zostało podane, czego brakuje oraz jakie pytanie pozostaje otwarte.
+
+![Cztery pola etykiety: źródło, skład, warunki, niewiadome](media/23_01_cztery_pola_etykiety.svg)
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| DZ1 | Nazwę handlową utożsamiono z pełnym składem. | Sprawdź odrębną informację źródłową. |
+| DZ2 | Slogan opisano jako potwierdzony efekt leczniczy. | Oddziel reklamę od wiarygodnego dowodu. |
+| DZ3 | Nieczytelne pole nazwano brakiem alergenu. | Zachowaj status nieustalony. |
+| DZ4 | Informację sprzed zmiany etykiety zastosowano do nowej wersji. | Ustal datę i wersję dokumentu. |
+| DZ5 | Materiał obrazkowy nie ma alternatywy tekstowej. | Zaplanuj czytelny opis dostępny bez grafiki. |
+| DZ6 | Uczestnika proszono o rzeczywistą próbę spożycia. | Pracuj wyłącznie na fikcyjnych kartach. |
+
+**Ćwiczenie:** w 12 modelowych rekordach osiem zawiera opis składu, dziewięć warunki przechowywania, sześć oba pola. Kompletność obu: 6/12 = 50%; przynajmniej jedno: 11/12 ≈ 91,7%. To jakość dokumentacji, nie bezpieczeństwo produktu. Przygotuj krótkie, neutralne przekazanie braków bez zalecania określonej diety.
+
+[H5P — cztery pola etykiety](h5p/23_01_cztery_pola_opisu_etykiety.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz animowaną infografikę czterech numerowanych etapów (3,2 s bez zapętlenia). Alternatywa tekstowa: karty DZ1–DZ6 i opis czterech pól. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
+
 ## 9. Piśmiennictwo
 
 1. WHO. Healthy diet. https://www.who.int/news-room/fact-sheets/detail/healthy-diet
@@ -81,4 +100,6 @@ Karta: cel i zgoda, preferencje, dostępność, potwierdzone ograniczenia, dane 
 4. WHO. Five keys to safer food manual. https://www.who.int/publications/i/item/9789241594639
 5. NICE. Nutrition support for adults. CG32. https://www.nice.org.uk/guidance/cg32/chapter/Recommendations
 
-Dostęp 24.12.2026. Przed publikacją niezależna recenzja kliniczna i walidacja Moodle.
+6. Parlament Europejski i Rada. [Rozporządzenie (UE) nr 1169/2011, art. 7 i 9](https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=pl), PL; odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualną wersję skonsolidowaną. Parafraza autorska; scenariusz syntetyczny.
+
+Dostęp 24.12.2026 i 31.12.2026. Przed publikacją niezależna recenzja kliniczna i walidacja Moodle.
