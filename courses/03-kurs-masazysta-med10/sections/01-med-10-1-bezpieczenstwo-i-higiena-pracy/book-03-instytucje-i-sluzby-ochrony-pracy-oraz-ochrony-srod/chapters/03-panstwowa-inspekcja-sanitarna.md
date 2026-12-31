@@ -164,9 +164,24 @@ W tekście jednolitym ustawy o PIS z 2024 r. [14] art. 3 wymienia działania zwi
 
 **Symulacja:** opracuj opis trzech fikcyjnych zapisów: planowane wyposażenie, uzgodnienie o określonym zakresie i późniejsza obserwacja. Wskaż ich daty, źródła, status oraz pytanie wymagające wyjaśnienia. Nie oceniaj realnego lokalu ani nie wysyłaj dokumentów. H5P pozostaje powiązany.
 
+## 4.8. Pracownia J — działalność oświatowo-zdrowotna i odpowiedzialność za informację
+
+Artykuł 6 ustawy o PIS w tekście jednolitym z 2024 r. [15] odnosi się do działalności edukacyjnej na rzecz zdrowia, w tym wspierania profilaktyki i udzielania informacji o ochronie zdrowia przed zagrożeniami środowiskowymi. Odróżniaj tę funkcję od formalnej kontroli i rozstrzygnięć administracyjnych. Materiał edukacyjny uzyskany od instytucji nie dowodzi automatycznie zgodności stanowiska pracy z wymaganiami dotyczącymi konkretnej działalności. Zanim na takiej informacji oprze się praktykę, należy sprawdzić aktualność, zakres adresatów i obowiązujące przepisy.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PS55 | Plakat profilaktyczny nazwano decyzją urzędową. | Zidentyfikuj rodzaj i funkcję dokumentu. |
+| PS56 | Materiał z innej branży przedstawiono jako wiążący dla gabinetu. | Sprawdź adresatów i podstawę prawną. |
+| PS57 | Odbyte zajęcia uznano za dowód wykonania wszystkich zabezpieczeń. | Oddziel edukację od potwierdzonego stanu. |
+| PS58 | Stary wydruk nie ma daty aktualizacji. | Oznacz ograniczenie i sprawdź oficjalne źródło. |
+| PS59 | Kursant chce podpisać notę jako inspektor. | Nie przypisuj sobie cudzej kompetencji. |
+| PS60 | W realnym zagrożeniu oczekuje się na zakończenie zajęć. | Nie opóźniaj właściwej pomocy. |
+
+**Symulacja:** opracuj modelową kartę materiału informacyjnego: tytuł, autor instytucjonalny, data, adresaci, cel, status weryfikacji. Druga osoba otrzymuje celowo niekompletną kopię i wskazuje niewiadome. Ułóż dwa krótkie neutralne pytania do odpowiedniej instytucji, których nie wysyłamy w ramach ćwiczenia. W 15 fikcyjnych dokumentach dziewięć zawiera datę, 11 źródło, siedem obydwa. Kompletność obu pól to 7/15 ≈ 46,7%; tylko data: dwa, tylko źródło: cztery, żadne: dwa. Jest to wskaźnik jakości dokumentacji, nie wynik kontroli. Nie używaj realnych danych, nie wystawiaj zaświadczeń ani decyzji. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS54. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
+[H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS60. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
 
 Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompetencji. Błąd polegający na przypisaniu sobie władzy urzędowej lub opóźnianiu pomocy wymaga ponownego omówienia. Docelowo 2500–3500 słów, minimum połowa poświęcona praktyce dokumentacyjnej. Materiał nie nadaje kwalifikacji państwowej ani nie zastępuje rzeczywistego szkolenia BHP.
 
@@ -193,6 +208,8 @@ Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompeten
 13. Ustawa o PIS, [historyczny tekst Dz.U. 1998 poz. 575](https://eli.gov.pl/api/acts/DU/1998/575/text.html), odczyt 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
 
 14. Ustawa o PIS, art. 3–4. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany. Parafraza autorska; scenariusz syntetyczny.
+
+15. Ustawa o PIS, art. 6. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany. Parafraza autorska; scenariusz syntetyczny.
 
 PL, odczyt 31.12.2026. Parafrazy, przykłady, grafiki i diagram autorskie. Usunięto nieadekwatny ogólny szablon techniki masażu. Recenzja BHP i prawna otwarte.
 
