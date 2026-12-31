@@ -142,6 +142,8 @@
 
 ### 2.11. Ocena zdrowia psychicznego i emocjonalnego
 
+[Materiał](modul-02/02-11/rozdzial.md) · [Praktyka](modul-02/02-11/praktyka.md) · [H5P](modul-02/02-11/zdrowie_psychiczne.h5p)
+
 - Nastrój, stres i jakość życia
 - Objawy lękowe i depresyjne
 
