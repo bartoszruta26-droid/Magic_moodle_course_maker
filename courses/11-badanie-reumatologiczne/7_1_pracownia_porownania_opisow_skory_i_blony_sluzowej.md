@@ -47,10 +47,27 @@ W grupie dwudziestu fikcyjnych kart trzynaście zawiera opis śluzówki, jedena�
 
 Przygotuj trzy zwięzłe noty: pierwszą zawierającą jedynie zgłoszone doświadczenie, drugą wynik obserwacji z innego źródła, trzecią pytanie do osoby uprawnionej do dalszej oceny. Nie wykorzystuj prawdziwych danych, zdjęć ani informacji o zdrowiu uczestników. W razie rzeczywistego zagrożenia zdrowia lub życia natychmiast uzyskaj właściwą pomoc. Nie wykonuj obserwacji klinicznych w ramach pracowni.
 
+## 4.1. Stacja D. Walidacja zewnętrzna a rozpoznanie indywidualne
+
+W prospektywnej holenderskiej kohorcie diagnostycznej [2] zbadano zgodność kryteriów klasyfikacyjnych ACR/EULAR z oceną zespołu ekspertów. Spośród 129 skierowanych osób w analizie uwzględniono 114 po zastosowaniu kryteriów wyłączenia. Autorzy raportowali między innymi zgodność bezwzględną 87% w określonym wariancie porównania. Nie jest to dowód doskonałego dopasowania kategorii ani odsetek poprawnych rozpoznań niezależnych od przyjętego punktu odniesienia. Wynik kohorty osób skierowanych z powodu podejrzenia choroby nie jest estymacją jej rozpowszechnienia w populacji ogólnej. Badanie klasyfikacji stanowi odrębne zadanie od decyzji klinicznych.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SM7 | W analizie użyto mianownika pierwotnej rekrutacji zamiast próby analizowanej. | Sprawdź kryteria i jednostkę analizy. |
+| SM8 | Zgodność z oceną ekspertów nazwano bezbłędnym rozpoznaniem. | Wskaż punkt odniesienia i ograniczenia. |
+| SM9 | Wniosek dla skierowanej kohorty rozszerzono na całą populację. | Zachowaj zakres próby. |
+| SM10 | Odmienny wynik dwóch metod nazwano sprzecznością relacji pacjenta. | Rozdziel metody i doświadczenie osoby. |
+| SM11 | Brak badania opisano jako wynik ujemny. | Oznacz niewiadomą. |
+| SM12 | Ćwiczenie ma posłużyć diagnozowaniu uczestników. | Korzystaj wyłącznie z fikcyjnych zapisów. |
+
+**Warsztat:** 114/129 ≈ 88,4% początkowej kohorty znalazło się w analizie. Pozostałe 15 osób nie stanowi zbioru „negatywnych wyników”. Uczestnik sporządza metrykę rodzaju źródła, zakresu populacji, punktu odniesienia i granicy wniosku. Nie odtwarza kryteriów, nie wykonuje badań i nie ustala leczenia.
+
 ## 5. H5P i samoocena
 
-[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM6. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
+[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM12. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
 
 ## Źródła
 
 1. Shiboski CH, Shiboski SC, Seror R i wsp. 2016 American College of Rheumatology/European League Against Rheumatism classification criteria for primary Sjögren's syndrome: A consensus and data-driven methodology involving three international patient cohorts. Ann Rheum Dis. 2017;76(1):9–16. [PMID 27789466](https://pubmed.ncbi.nlm.nih.gov/27789466/), DOI 10.1136/annrheumdis-2016-210571. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze i grafika autorskie, bez reprodukcji skali, punktacji ani kryteriów kwalifikacyjnych.
+
+2. **Validation of the ACR-EULAR criteria for primary Sjögren's syndrome in a Dutch prospective diagnostic cohort.** [PMID 29444331](https://pubmed.ncbi.nlm.nih.gov/29444331/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji kryteriów. Recenzja kliniczna otwarta.
