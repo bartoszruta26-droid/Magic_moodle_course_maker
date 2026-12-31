@@ -98,9 +98,24 @@ Loprinzi Brauer i wsp. [5] w prospektywnym badaniu oddziału ratunkowego uwzglę
 
 **Warsztat:** przedstaw dwa mianowniki i zakres każdego wniosku w krótkiej notatce. Nie wykonuj prób, nie rozpoznawaj stanu klinicznego ani nie zmieniaj leczenia. H5P pozostaje powiązany.
 
+## 5.2. Stacja F — pewność dowodów i niejednorodność badań
+
+De Silva i wsp. [6] uwzględnili 50 badań obejmujących 18 449 uczestników w przeglądzie systematycznym przygotowanym dla EAACI. Ze względu na różnice między badaniami wyniki zestawiono opisowo, bez metaanalizy. Pewność dostępnych dowodów dotyczących natychmiastowej użyteczności wybranych kryteriów rozpoznania oceniono jako bardzo niską. Nie oznacza to, że można zignorować objawy lub odłożyć wezwanie pomocy. W pracowni oddzielamy ograniczenia dowodu naukowego od pilności rzeczywistej sytuacji; w nagłym zagrożeniu wzywamy 112/999.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SO31 | Wszystkie 50 prac nazwano próbami randomizowanymi. | Sprawdź typy projektów. |
+| SO32 | Łączną liczbę osób przypisano jednemu pytaniu diagnostycznemu. | Ustal zakres poszczególnych analiz. |
+| SO33 | Brak metaanalizy nazwano brakiem jakichkolwiek danych. | Rozróżnij syntezę opisową i ilościową. |
+| SO34 | Niską pewność dowodów nazwano dowodem nieskuteczności pomocy. | Nie wyciągaj takiego wniosku. |
+| SO35 | Przegląd nazwano indywidualnym rozpoznaniem. | Zachowaj poziom wnioskowania. |
+| SO36 | W prawdziwym zagrożeniu oczekuje się na wybór kryteriów. | Natychmiast wezwać właściwą pomoc. |
+
+**Ćwiczenie:** z 50 badań 29 stanowiły próby randomizowane (58%). Wynik dotyczy struktury zbioru publikacji, a nie odsetka prawidłowych rozpoznań. Napisz dwa zdania: co rzeczywiście wiadomo i czego nie można wywnioskować. H5P pozostaje powiązany.
+
 ## 6. Samoocena H5P
 
-[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
+[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
 
 ## Źródła
 
@@ -112,5 +127,7 @@ Loprinzi Brauer i wsp. [5] w prospektywnym badaniu oddziału ratunkowego uwzglę
 4. Identification and Validation of Anaphylaxis Using Electronic Health Data in a Population-based Setting. [PMID 33591057](https://pubmed.ncbi.nlm.nih.gov/33591057/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 5. Loprinzi Brauer CE, Motosue MS, Li JT i wsp. Prospective Validation of the NIAID/FAAN Criteria for Emergency Department Diagnosis of Anaphylaxis. J Allergy Clin Immunol Pract. 2016;4(6):1220–1226. [PMID 27406968](https://pubmed.ncbi.nlm.nih.gov/27406968/), DOI 10.1016/j.jaip.2016.06.003. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+6. de Silva D, Singh C, Muraro A i wsp. Diagnosing, managing and preventing anaphylaxis: Systematic review. Allergy. 2021;76(5):1493–1506. [PMID 32880997](https://pubmed.ncbi.nlm.nih.gov/32880997/), DOI 10.1111/all.14580. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Parafrazy, diagram, karty i grafiki autorskie. Main i oryginalny rozdział niezmienione. Recenzja kliniczna i pedagogiczna, import Moodle otwarte.
