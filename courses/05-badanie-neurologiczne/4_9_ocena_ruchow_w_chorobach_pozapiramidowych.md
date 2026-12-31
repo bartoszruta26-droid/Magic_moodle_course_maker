@@ -1395,3 +1395,21 @@ Podczas zajęć praktycznych warto uczyć uczestników rozdzielania trzech etap�
 Warto ćwiczyć tę kolejność na nagraniach i przypadkach klinicznych, zawsze z poszanowaniem prywatności pacjenta. Nagranie może być materiałem dydaktycznym wyłącznie po uzyskaniu właściwej zgody i zabezpieczeniu danych.
 
 Najwyższą jakość badania osiąga się nie przez liczbę wykonanych prób, lecz przez trafny dobór zadań, powtarzalną technikę, uważną obserwację i uczciwe przedstawienie ograniczeń. Rzetelność kliniczna wymaga pokory wobec danych, szacunku dla pacjenta i gotowości do ponownego rozważenia hipotezy, gdy przebieg choroby nie odpowiada wcześniejszym oczekiwaniom.
+
+
+## 29. Pracownia porównywania właściwości miar zastygania chodu
+
+W przeglądzie wykorzystującym ramy COSMIN [25] oceniono 19 badań dotyczących siedmiu narzędzi: trzech opartych na relacjach pacjentów i czterech narzędzi obiektywnego pomiaru. Dziesięć badań analizowało Freezing of Gait Questionnaire. Autorzy wskazali, że nie ustalono trafności treściowej ani niezmienniczości pomiarowej dla żadnego z ocenianych narzędzi. Oznacza to ograniczenie dowodów, a nie twierdzenie, że wszystkie narzędzia są całkowicie bezużyteczne. Wyniki przeglądu nie upoważniają do samodzielnego przeprowadzania prób na osobach, interpretowania indywidualnych punktacji ani wywoływania zastygania chodu. Używamy tylko fikcyjnych opisów dokumentacji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| EP1 | Dziewiętnaście badań nazwano dziewiętnastoma narzędziami. | Rozdziel liczbę badań i liczbę miar. |
+| EP2 | Zgodność powtórzeń uznano za dowód trafności treściowej. | Właściwości pomiarowe opisują różne kwestie. |
+| EP3 | Niewiadomą w zakresie niezmienniczości uznano za dowód różnic między grupami. | Brak dowodu nie ustala kierunku ani wielkości różnicy. |
+| EP4 | Ocenę relacjonowaną przez osobę zastąpiono pojedynczą obserwacją. | Zachowaj źródło, kontekst i zakres każdego zapisu. |
+| EP5 | Uczestnika proszono o odtworzenie rzeczywistej sytuacji ryzyka. | Pracuj tylko na materiałach syntetycznych. |
+| EP6 | Nagłe pogorszenie ma czekać na uzupełnienie skali. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+**Warsztat:** zestaw dwie fikcyjne karty: jedna zawiera relację dotyczącą poprzedniego tygodnia, druga pojedynczą obserwację z innego dnia. Zapisz różne okresy, źródła, ograniczenia i pytanie do właściwego specjalisty. Nie obliczaj wyników klinicznych ani nie reprodukuj skal. [H5P — cztery pola zastygania chodu](h5p/04_09_cztery_pola_zastygania_chodu.h5p) pozostaje powiązany; niezależna weryfikacja kliniczna i test Moodle otwarte.
+
+25. Measurement Properties of Assessments of Freezing of Gait Severity in People With Parkinson Disease: A COSMIN Review. [PMID 33444444](https://pubmed.ncbi.nlm.nih.gov/33444444/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
