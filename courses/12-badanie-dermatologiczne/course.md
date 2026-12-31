@@ -320,6 +320,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 13.1.2. Badanie mykologiczne
 - 13.1.3. Interpretacja posiewu
 
+[Teoria](modul-13/13-01/rozdzial.md)
+
 ### 13.2. Histopatologia
 
 - 13.2.1. Wskazania do biopsji
