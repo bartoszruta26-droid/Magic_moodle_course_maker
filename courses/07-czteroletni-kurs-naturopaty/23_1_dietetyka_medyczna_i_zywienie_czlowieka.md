@@ -90,7 +90,22 @@ Artykuły 7 i 9 rozporządzenia UE 1169/2011 [6] rozróżniają rzetelność inf
 
 **Ćwiczenie:** w 12 modelowych rekordach osiem zawiera opis składu, dziewięć warunki przechowywania, sześć oba pola. Kompletność obu: 6/12 = 50%; przynajmniej jedno: 11/12 ≈ 91,7%. To jakość dokumentacji, nie bezpieczeństwo produktu. Przygotuj krótkie, neutralne przekazanie braków bez zalecania określonej diety.
 
-[H5P — cztery pola etykiety](h5p/23_01_cztery_pola_opisu_etykiety.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz animowaną infografikę czterech numerowanych etapów (3,2 s bez zapętlenia). Alternatywa tekstowa: karty DZ1–DZ6 i opis czterech pól. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
+[H5P — cztery pola etykiety](h5p/23_01_cztery_pola_opisu_etykiety.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz animowaną infografikę czterech numerowanych etapów (3,2 s bez zapętlenia). Alternatywa tekstowa: karty DZ1–DZ12 i opis czterech pól. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
+
+## 8.2. Pracownia E — oznaczanie alergenów i brak informacji
+
+Artykuł 21 rozporządzenia UE 1169/2011 [7] określa sposób wskazywania substancji wymienionych w załączniku II w wykazie składników, w tym wyróżnienie ich nazw. Przewiduje także zasadę oznaczenia w przypadku braku wykazu oraz określone wyjątki. Nie wynika z tego, że każda substancja mogąca wywołać reakcję u konkretnej osoby musi należeć do wykazu załącznika II. Tekst etykiety, sposób jego wyróżnienia i rzeczywisty skład produktu należy odróżniać. Na kartach dydaktycznych nie rozstrzygamy zgodności konkretnego produktu z prawem i nie potwierdzamy jego bezpieczeństwa dla osoby z alergią.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| DZ7 | Wyróżnienie składnika utracono w kopii tekstowej. | Zachowaj informację i sprawdź oryginał. |
+| DZ8 | Brak wykazu składników uznano za brak alergenów. | Poszukaj właściwego oznaczenia; nie zgaduj. |
+| DZ9 | Przy zmianie receptury zachowano starszą fotografię etykiety. | Ustal wersję i datę. |
+| DZ10 | Niepodaną informację zastąpiono stwierdzeniem „bezpieczne”. | Zachowaj brak potwierdzenia. |
+| DZ11 | Wykaz prawny utożsamiono z listą wszystkich indywidualnych alergii. | Rozróżnij zakres przepisu i potrzeby osoby. |
+| DZ12 | Uczestnika proszono o próbę spożycia w celu rozstrzygnięcia niepewności. | Nie wykonuj prób; pracuj na kartach. |
+
+**Warsztat:** przygotuj modelowy opis trzech fikcyjnych opakowań: jedno z czytelnym wykazem, drugie z częściowo nieczytelnym oznaczeniem i trzecie z brakiem danych. Dla każdej karty zapisz źródło, datę, status informacji i pytanie do właściwego odbiorcy. Nie planuj diety, nie przeliczaj kalorii i nie prowadź degustacji. H5P pozostaje powiązany.
 
 ## 9. Piśmiennictwo
 
@@ -101,5 +116,7 @@ Artykuły 7 i 9 rozporządzenia UE 1169/2011 [6] rozróżniają rzetelność inf
 5. NICE. Nutrition support for adults. CG32. https://www.nice.org.uk/guidance/cg32/chapter/Recommendations
 
 6. Parlament Europejski i Rada. [Rozporządzenie (UE) nr 1169/2011, art. 7 i 9](https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=pl), PL; odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualną wersję skonsolidowaną. Parafraza autorska; scenariusz syntetyczny.
+
+7. Parlament Europejski i Rada. [Rozporządzenie (UE) nr 1169/2011, art. 21, wersja skonsolidowana 1.04.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A02011R1169-20250401), PL, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny. Przed zastosowaniem sprawdzić aktualną wersję.
 
 Dostęp 24.12.2026 i 31.12.2026. Przed publikacją niezależna recenzja kliniczna i walidacja Moodle.
