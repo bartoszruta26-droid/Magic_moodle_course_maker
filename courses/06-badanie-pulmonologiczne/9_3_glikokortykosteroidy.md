@@ -105,7 +105,7 @@ flowchart TD
  D --> E[Uzgodnienie z wlasciwym zespolem]
 ~~~
 
-[H5P — cztery pola opisu glikokortykosteroidów](h5p/09_03_cztery_pola_opisu_glikokortykosteroidow.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty GK1–GK36. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna otwarta.
+[H5P — cztery pola opisu glikokortykosteroidów](h5p/09_03_cztery_pola_opisu_glikokortykosteroidow.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty GK1–GK48. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają otwarte. Cel objętości 2500–3500 słów osiągnięty; dalsza recenzja merytoryczna. Niezależna recenzja kliniczna otwarta.
 
 ## 8. Pracownia E — częstość stosowania a udział w łącznej ekspozycji
 
@@ -197,6 +197,21 @@ Patel i wsp. [11] w przeglądzie systematycznym dotyczącym potencjalnych ogóln
 
 **Warsztat:** 2/13 ≈ 15,4% badań to próby, 11/13 ≈ 84,6% to badania obserwacyjne. Wskaźniki odnoszą się do publikacji, a nie liczby osób czy zdarzeń. Zapisz osobno brak badań, różnice wyników i możliwe zakłócenia. H5P pozostaje powiązany.
 
+## 14. Pracownia K — odmienny dobór badań i punktów końcowych
+
+Metaanaliza Shang i wsp. [12] z 2022 r. uwzględniła 86 randomizowanych prób z udziałem 51 538 osób. Uwzględniano porównania wziewnych glikokortykosteroidów z placebo lub innymi lekami. Autorzy odnotowali większą częstość niektórych miejscowych zdarzeń niepożądanych, natomiast dla części innych punktów końcowych nie wykazano istotnych różnic. Wcześniejszy przegląd [11] miał inny zakres, obejmował także projekty obserwacyjne i koncentrował się na wybranych efektach ogólnoustrojowych. Nie wystarczy porównać liczby prac, aby rozstrzygnąć ich sprzeczność. Nie można też z braku istotnej różnicy wnioskować o nieobecności każdego potencjalnego działania niepożądanego w dowolnym okresie.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GK43 | 86 prób porównano z 13 pracami jako prosty ranking jakości. | Sprawdź kryteria włączenia i przedmiot oceny. |
+| GK44 | Łączną liczebność przypisano każdemu punktowi końcowemu. | Sprawdź liczebność danej analizy. |
+| GK45 | Brak istotności nazwano brakiem wszelkiego ryzyka. | Zachowaj granice dowodu. |
+| GK46 | Dwa przeglądy dodano bez kontroli pokrywających się badań. | Sprawdź wspólne publikacje. |
+| GK47 | Wynik o miejscowym działaniu nazwano wynikiem o wszystkich narządach. | Rozdziel zakresy punktów końcowych. |
+| GK48 | Na podstawie metaanalizy zmieniono indywidualny plan leków. | Nie dokonuj zmian w ramach ćwiczenia. |
+
+**Warsztat:** przygotuj tabelę porównawczą obu przeglądów: rok, typy badań, kryteria, miary i niewiadome. Zapisz, dlaczego 51 538 stanowi łączną liczebność uczestników prób w [12], a nie mianownik każdego szczegółowego wyniku. Nie przeliczaj dawek, nie oceniaj ani nie modyfikuj realnego leczenia.
+
 ## Bibliografia
 
 1. GINA. *Summary Guide for Asthma Management and Prevention*. 2026. [Przewodnik](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf).
@@ -219,3 +234,5 @@ Patel i wsp. [11] w przeglądzie systematycznym dotyczącym potencjalnych ogóln
 10. Watanabe K, Horita N, Hara Y, Kobayashi N, Kaneko T. Use of Systemic Corticosteroids for Reasons Other than Asthma in Subjects with Asthma. Respiration. 2022;101(2):109–115. [PMID 34515214](https://pubmed.ncbi.nlm.nih.gov/34515214/), DOI 10.1159/000518461. Japonia, EN; odczyt 31.12.2026.
 
 11. Patel R, Naqvi SA, Griffiths C, Bloom CI. Systemic adverse effects from inhaled corticosteroid use in asthma: a systematic review. BMJ Open Respir Res. 2020;7:e000756. [PMID 33268342](https://pubmed.ncbi.nlm.nih.gov/33268342/), DOI 10.1136/bmjresp-2020-000756, [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC7713222/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
+
+12. Shang W, Wang G, Wang Y, Han D. The safety of long-term use of inhaled corticosteroids in patients with asthma: A systematic review and meta-analysis. Clin Immunol. 2022;236:108960. [PMID 35218965](https://pubmed.ncbi.nlm.nih.gov/35218965/), DOI 10.1016/j.clim.2022.108960. Chiny, EN; odczyt 31.12.2026. Parafraza autorska, bez zaleceń indywidualnych.
