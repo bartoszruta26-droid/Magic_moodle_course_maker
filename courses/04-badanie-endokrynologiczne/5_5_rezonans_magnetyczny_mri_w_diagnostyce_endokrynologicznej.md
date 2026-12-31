@@ -1396,6 +1396,21 @@ Konsensus Pituitary Society z 2025 r. wskazuje na konieczność rozpatrywania ob
 
 W 16 modelowych raportach 12 wskazuje datę obrazowania, 10 określa odrębny status oceny funkcji, osiem oba pola. Oba: 50%; co najmniej jedno: 87,5%. Dwa wpisy nie mają żadnego. Jest to audyt kompletności, nie określenie częstości niedoczynności przysadki ani skuteczności obrazowania. [H5P: cztery pola kontroli MRI](h5p/05_05_cztery_pola_kontroli_mri.h5p): hotspoty, cztery wybierane obrazy, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa: tabela. Pięć PNG skompresowano bezstratnie; pakiet content-only, render i Moodle otwarte.
 
+## 27b. Pracownia dokumentacyjna: częstość zdarzeń i czas obserwacji w badaniach przysadki
+
+W wieloośrodkowej retrospektywnej kohorcie brytyjskiego konsorcjum [19] przeanalizowano dane 949 osób z nieczynnymi hormonalnie makrogruczolakami przysadki, których początkowym sposobem postępowania była obserwacja. W publikacji podano częstość powiększania się zmiany wynoszącą 9,8 zdarzenia na 100 osobolat oraz osobne oszacowania skumulowanego prawdopodobieństwa w wybranych okresach. Jednostka osobolat uwzględnia łączny czas pozostawania w obserwacji; nie jest liczbą osób. Wyniki tej kohorty nie opisują każdej zmiany przysadki i nie służą wyznaczaniu indywidualnych terminów kontroli. W opisie należy rozdzielić obraz, zmiany hormonalne i zgłaszane objawy, zachowując daty poszczególnych źródeł.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MR7 | Częstość na 100 osobolat nazwano odsetkiem wszystkich pacjentów. | Rozróżnij jednostki i czas. |
+| MR8 | Wynik makrogruczolaków przeniesiono na każdy incydentalny mikrogruczolak. | Zachowaj kryterium grupy. |
+| MR9 | Badanie retrospektywne nazwano próbą randomizowaną. | Wskaż rzeczywisty typ projektu. |
+| MR10 | Pięcioletnie oszacowanie utożsamiono z wynikiem po pierwszej kontroli. | Rozdziel horyzonty obserwacji. |
+| MR11 | W raporcie obrazowym brak danych hormonalnych zapisano jako prawidłowe wyniki. | Nie imputuj danych spoza zakresu. |
+| MR12 | Faktyczne gwałtowne pogorszenie ma czekać na planowy raport. | Nie opóźniaj właściwej pomocy. |
+
+**Rachunek:** w abstrakcyjnym modelu 5 zdarzeń w 80 osobolatach daje 6,25 zdarzenia na 100 osobolat. To ćwiczenie jednostek, nie ryzyko indywidualne. Kursant rozpoznaje czas, jednostkę, zakres raportu i niewiadomą. Nie kwalifikuje do MRI ani nie ustala terminów czy leczenia. 
+
 ## 28. Bibliografia i wiarygodne źródła
 
 1. Fleseriu Maria, Gurnell Mark, McCormack Ann, Fukuoka Hidenori, Glezer Andrea, Langlois Fabienne, Schwartz Theodore H., Greenman Yona, Agrawal Nidhi, Akirov Amit, Bancos Irina, Capatina Cristina, Castinetti Frederic, Catalino Michael, Christ-Crain Mirjam, Das Liza, Drincic Andjela, Freda Pamela U., Gadelha Monica, Giustina Andrea, Hanzu Felicia, Ho Ken K.Y., Isand Kristina, Mallea-Gil Susana, Mamelak Adam N., Marcus Hani J., Uygur Meliha Melin, Molitch Mark, Nachtigall Lisa B., Nowak Elisabeth, Pereira Alberto M., Pineyro Maria M., Shafiq Ismat, Syro Luis, Takahashi Yutaka, Varlamov Elena V., Vila Greisa, Zada Gabriel, Karavitaki Niki, Melmed Shlomo. Pituitary incidentaloma: a Pituitary Society international consensus guideline statement. *Nature Reviews Endocrinology*. 2025;21:638–655. DOI: 10.1038/s41574-025-01134-8. Dostęp: https://doi.org/10.1038/s41574-025-01134-8
@@ -1433,6 +1448,8 @@ W 16 modelowych raportach 12 wskazuje datę obrazowania, 10 określa odrębny st
 17. Fleseriu Maria, Auchus Richard, Bancos Irina, Ben-Shlomo Anat, Bertherat Jerome, Biermasz Nienke R., Boguszewski Cesar L., Bronstein Marcello D., Buchfelder Michael, Carmichael John D., Casanueva Felipe F., Castinetti Frederic, Chanson Philippe, Findling James, Gadelha Monica, Geer Eliza B., Giustina Andrea, Grossman Ashley, Gurnell Mark, Ho Ken, Ioachimescu Adriana G., Kaiser Ursula B., Karavitaki Niki, Katznelson Laurence, Kelly Daniel F., Lacroix Andre, McCormack Ann, Melmed Shlomo, Molitch Mark, Mortini Pietro, Newell-Price John, Nieman Lynnette, Pereira Alberto M., Petersenn Stephan, Pivonello Rosario, Raff Hershel, Reincke Martin, Salvatori Roberto, Scaroni Carla, Shimon Ilan, Stratakis Constantine A., Swearingen Brooke, Tabarin Antoine, Takahashi Yutaka, Theodoropoulou Marily, Tsagarakis Stylianos, Valassi Elena, Varlamov Elena V., Vila Greisa, Wass John, Webb Susan M., Zatelli Maria C., Biller Beverly M. K. Consensus on diagnosis and management of Cushing’s disease: a guideline update. *The Lancet Diabetes & Endocrinology*. 2021;9(12):847–875. DOI: 10.1016/S2213-8587(21)00235-7. Dostęp: https://doi.org/10.1016/S2213-8587(21)00235-7
 
 18. Zarei Fariba, Nematollahi Farideh, Jalil Asadolah, Zeinali-Rafsanjani Banafsheh, Saeedi-Moghadam Mahdi. Rethinking MRI Protocols for Pituitary Microadenomas: Prioritizing Non-Contrast Imaging for Safe Follow-Up. *Tomography*. 2025;11(9):105. DOI: 10.3390/tomography11090105. Dostęp: https://doi.org/10.3390/tomography11090105
+
+19. Conservatively managed non-functioning pituitary macroadenomas-cohort study from the UK Non-functioning Pituitary Adenoma Consortium. [PMID 40305776](https://pubmed.ncbi.nlm.nih.gov/40305776/). Odczyt 31.12.2026.
 
 ---
 
