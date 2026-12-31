@@ -62,6 +62,21 @@ W przeglądzie systematycznym dotyczącym wpływu koloru skóry na dokładność
 
 **Warsztat:** 11/44 × 100 = 25% badań bezpośrednio oceniało kolor skóry. Nie jest to odsetek osób z błędnym pomiarem. Dla każdej modelowej karty określ jednostkę, metodę, populację oraz zakres niepewności. Nie zbieraj danych uczestników, nie odtwarzaj eksperymentów i nie podejmuj decyzji klinicznych.
 
+## Stanowisko D. Średnia różnica i rozrzut
+
+Shi i wsp. [3] w metaanalizie obejmującej 32 badania (6505 uczestników) omawiali różnice między SpO₂ szacowaną przez pulsoksymetr a SaO₂ oznaczaną metodą odniesienia. Odróżniali błąd średni od zmienności różnic i podkreślili, że przeciętnie niewielka rozbieżność nie gwarantuje dokładności pojedynczego odczytu. Nie ustalamy korekt indywidualnych na podstawie średnich grupowych ani nie oceniamy uczestników według pigmentacji skóry. Przegląd [3] może obejmować część prac z przeglądu [2]; nie sumujemy danych bez oceny ich pochodzenia.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ13 | Średnią różnicę uznano za identyczny błąd każdego odczytu. | Rozróżnij średnią i rozrzut. |
+| PZ14 | Wartości SpO₂ i SaO₂ zapisano jako ten sam rodzaj pomiaru. | Rozróżnij metody. |
+| PZ15 | Dwa przeglądy zsumowano bez kontroli publikacji wspólnych. | Sprawdź pokrywanie danych. |
+| PZ16 | Wynik ze szpitala rozszerzono na każde urządzenie domowe. | Zachowaj zakres warunków. |
+| PZ17 | Średnią różnicę wykorzystano jako poprawkę indywidualną. | Nie dokonuj korekty na tej podstawie. |
+| PZ18 | Zły stan rzeczywisty zignorowano ze względu na średni wynik. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** dwa autorskie zestawy abstrakcyjnych różnic w jednostkach umownych to A = −1, 0, 1 i B = −5, 0, 5. Obie średnie wynoszą zero, lecz drugi zestaw ma większy rozrzut. Nie są to wyniki saturacji ani propozycja oceny dokładności urządzenia. Wyjaśnij różnicę pojęć na papierze, bez wykonywania pomiarów i decyzji klinicznych.
+
 ## Interaktywna powtórka
 
 [Pobierz pakiet H5P](h5p/03_02_cztery_pola_opisu_parametrow_zyciowych.h5p): trzy pytania decyzyjne z informacją zwrotną oraz animacja porządku czterech pól. Alternatywą tekstową są tabele i karty powyżej. Weryfikacja importu w Moodle pozostaje do wykonania.
@@ -71,3 +86,5 @@ W przeglądzie systematycznym dotyczącym wpływu koloru skóry na dokładność
 1. US Food and Drug Administration. Pulse Oximeters [Internet]. [cyt. 2026-12-31]. Dostęp: https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters. Odsyłacz do informacji FDA, bez kopiowania ilustracji. Wspomniane tam zalecenia ze stycznia 2025 r. są opisane jako projekt, nie jako ostateczna norma.
 
 2. Effect of skin tone on the accuracy of the estimation of arterial oxygen saturation by pulse oximetry: a systematic review. [PMID 38368234](https://pubmed.ncbi.nlm.nih.gov/38368234/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
+
+3. Shi C, Goodall M, Dumville J i wsp. The accuracy of pulse oximetry in measuring oxygen saturation by levels of skin pigmentation: a systematic review and meta-analysis. BMC Med. 2022;20:267. [PMID 35971142](https://pubmed.ncbi.nlm.nih.gov/35971142/), DOI 10.1186/s12916-022-02452-8. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
