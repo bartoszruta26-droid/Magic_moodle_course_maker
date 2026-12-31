@@ -43,7 +43,7 @@ Dwóch studentów analizuje przypadek konfliktu przy planowaniu fikcyjnego wydar
 
 Ocena formacyjna: po dwa punkty za poprawne rozróżnienie faktu i interpretacji, uwzględnienie obu celów, rozpoznanie ograniczeń zgody i bezpieczny następny krok. Nie ocenia się osobistych przekonań ani historii uczestnika.
 
-[H5P — cztery pola opisu konfliktu](h5p/85_04_cztery_pola_opisu_konfliktu.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela i karty KF1–KF24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+[H5P — cztery pola opisu konfliktu](h5p/85_04_cztery_pola_opisu_konfliktu.h5p): klikalna mapa, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela i karty KF1–KF30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
 ## 5. Stacja C — pozorna zgoda a sprawiedliwe rozwiązanie
 
@@ -90,6 +90,21 @@ W punkcie 252 encykliki [4] Franciszek łączy dążenie do sprawiedliwości z t
 
 **Warsztat:** przygotuj dwa modelowe komunikaty dotyczące pomyłki organizacyjnej. Pierwszy wyjaśnia, co się stało, drugi opisuje naprawę i sposób zapobieżenia powtórzeniu. Oceń je w trzech kategoriach: sprawdzalność, szacunek i adekwatność działania. Nie używaj rzeczywistych danych ani nie wymagaj deklaracji przebaczenia. H5P pozostaje powiązany.
 
+## 8. Stacja F — pamięć, świadectwo i odpowiedzialność
+
+W *Fratelli tutti* 246–249 [5] Franciszek odrzuca narzucanie pojednania, przypomina znaczenie zachowania pamięci o krzywdach i wskazuje potrzebę przekazywania świadectwa kolejnym pokoleniom. Pamięć ma wspierać szacunek dla godności człowieka i zapobiegać powtarzaniu krzywd, nie służyć zbiorowej zemście. W katechezie odróżniamy pamięć historyczną, osobiste wspomnienie, ustalone fakty i aktualną ocenę odpowiedzialności. Nie wymagamy od nikogo ujawniania traumatycznych doświadczeń. Zachowanie prawdziwych informacji nie oznacza dowolności rozpowszechniania prywatnych danych.
+
+| Karta | Sytuacja modelowa | Rozwiązanie |
+|---|---|---|
+| KF25 | Z protokołu usunięto zapis o wcześniejszej pomyłce. | Zachowaj rzetelną historię korekty. |
+| KF26 | Za dawne działanie jednej osoby obciążono całą grupę. | Nie przenoś odpowiedzialności bez podstaw. |
+| KF27 | Przemilczenie uznano za warunek pokoju. | Rozróżnij bezpieczeństwo, prawdę i dobrowolne pojednanie. |
+| KF28 | Uczestnika proszono o publiczne przedstawienie krzywdy. | Nie wymagaj ujawniania przeżyć. |
+| KF29 | W opisie wydarzenia pominięto działania osób pomagających. | Uwzględnij potwierdzone przykłady solidarności. |
+| KF30 | Dostęp do pomocy uzależniono od deklaracji przebaczenia. | Nie stawiaj takich warunków. |
+
+**Warsztat:** przygotuj oś czasu fikcyjnej pomyłki organizacyjnej, jej sprostowania i uzgodnionego sposobu zapobiegania. Rozdziel potwierdzone zdarzenia od interpretacji. Wskaż wartość naprawy i uczciwej pamięci. Nie inscenizuj krzywd; w realnym zagrożeniu nie opóźniaj właściwej pomocy. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. *Fratelli tutti*, 226–229. 2020. [Tekst polski](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze, diagram i animacja własne.
@@ -99,3 +114,5 @@ W punkcie 252 encykliki [4] Franciszek łączy dążenie do sprawiedliwości z t
 3. Franciszek. *Fratelli tutti*, 250–251. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja otwarta.
 
 4. Franciszek. *Fratelli tutti*, 252–254. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+5. Franciszek. *Fratelli tutti*, 246–249. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne, recenzja otwarta.
