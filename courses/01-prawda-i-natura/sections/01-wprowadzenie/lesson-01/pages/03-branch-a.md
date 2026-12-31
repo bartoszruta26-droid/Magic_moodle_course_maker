@@ -119,6 +119,21 @@ W [OpenStax, Introductory Statistics 2e, §1.2](https://openstax.org/books/intro
 
 **Warsztat:** opracuj dwie neutralne odpowiedzi do fikcyjnej prośby o informację: jedną przekazującą dane ogólne, drugą wyjaśniającą ograniczenie ujawnienia. Podaj powód bez powtarzania treści poufnej. Nie zbieramy rzeczywistych danych uczestników. Źródło odczytano 31.12.2026. H5P pozostaje powiązany, bez zmiany przejść lekcji i punktacji.
 
+## Dodatkowy wybór H: konieczność, wystarczalność i kontrprzykład
+
+[OpenStax, §5.2](https://openstax.org/books/introduction-philosophy/pages/5-2-logical-statements) omawia warunki konieczne i wystarczające oraz znaczenie kontrprzykładów. Gdy w przyjętym modelu A wystarcza do B, z samego B nie wynika jeszcze A. Warunek konieczny musi być spełniony, aby zaszło określone zdarzenie, lecz sam może nie wystarczać do jego wystąpienia. W codziennym rozumowaniu mylenie tych ról prowadzi do pozornie przekonujących, ale niepoprawnych wniosków. Przykład fikcyjny: do przyjęcia zgłoszenia wymagany jest numer, jednak samo posiadanie numeru nie oznacza jeszcze przyjęcia. Nie jest to opis rzeczywistej procedury prawnej.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| A43 | Każdy trójkąt jest wielokątem; figura jest wielokątem. | Nie musi być trójkątem. |
+| A44 | Zgłoszenie przyjęte ma numer; dokument ma numer. | Nie wynika z tego przyjęcie. |
+| A45 | Wystarczający warunek nazwano jedynym możliwym. | Sprawdź alternatywy. |
+| A46 | Warunek konieczny nazwano wystarczającym. | Poszukaj modelowego kontrprzykładu. |
+| A47 | Brak potrzebnego dokumentu uznano za dowód intencji osoby. | Oddziel stan dokumentacji i zamiar. |
+| A48 | Przykład obalający uogólnienie zignorowano. | Popraw zakres tezy. |
+
+**Warsztat:** skonstruuj fikcyjny warunek przyjęcia zadania, wskaż jego poprzednik i następnik, a potem sprawdź, czy odwrotny kierunek wynikania ma podstawę. Zaproponuj kontrprzykład i skorygowane zdanie. Nie zmieniaj reguł zaliczenia rzeczywistego kursu. Źródło EN, odczyt 31.12.2026; parafraza i ćwiczenia autorskie. H5P pozostaje powiązany.
+
 Poprawna odpowiedź jest początkiem uzasadnienia, nie końcem refleksji. Przejdź do podsumowania przyciskiem przygotowanym w lekcji. Na podstawie plików źródłowych nie można jeszcze potwierdzić, że przycisk działa po imporcie.
 
 Dodatkowe źródło: [Tomasz z Akwinu, Summa theologiae, I, q. 16, a. 1](https://www.newadvent.org/summa/1016.htm), EN, odczyt 28.12.2026.
