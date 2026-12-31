@@ -140,6 +140,21 @@ W CIC kan. 131 §3, 133 oraz 137–142 [9] rozróżnia się dowód delegowania, 
 
 **Warsztat:** porównaj trzy fikcyjne opisy: zadanie jednorazowe, funkcję organizacyjną i dokument o niezidentyfikowanej podstawie. Oddziel adresata, przedmiot, czas, źródło i niewiadomą. Nie wystawiaj nominacji, pełnomocnictw ani zaświadczeń; nie rozstrzygaj indywidualnych kompetencji. H5P pozostaje powiązany.
 
+## 6D. Pracownia wykładni normy i odrębności porządków
+
+CIC kan. 17–19 [10] wskazują różne reguły wykładni prawa kościelnego. Punktem wyjścia jest znaczenie słów w tekście i jego kontekście; przy utrzymującej się niejasności znaczenie mają m.in. przepisy równoległe i cel normy. Przepisy ograniczające swobodne korzystanie z praw, ustanawiające kary lub wyjątki podlegają ścisłej interpretacji. Kanon 19 dotyczy uzupełniania określonych luk w sprawach innych niż karne. Nie oznacza to upoważnienia katechety do samodzielnego stanowienia prawa, rozstrzygania sporów ani wiążącego nadawania znaczenia przepisom cywilnym. W przykładach uczymy się identyfikowania rodzaju wykładni i granicy roli.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SN19 | Pojedyncze słowo oderwano od całego przepisu. | Odczytaj tekst i kontekst. |
+| SN20 | Wyjątek stał się regułą wszystkich sytuacji. | Sprawdź zakres i ścisłą wykładnię. |
+| SN21 | Lukę w normie karnej wypełniono dowolną analogią. | Uwzględnij wyłączenie spraw karnych z kan. 19. |
+| SN22 | Prywatny komentarz nazwano autentyczną wykładnią. | Rozróżnij autora i kompetencję. |
+| SN23 | Wykładnię prawa kościelnego przeniesiono na każdy przepis państwowy. | Zachowaj odrębne porządki. |
+| SN24 | Uczestnika oceniono za zadanie pytania o normę. | Oceniaj rzetelność uzasadnienia, nie przekonania. |
+
+**Warsztat:** zestaw trzy fikcyjne zdania z hipotetycznego regulaminu, nazwij zakres, źródło i pytanie otwarte. Nie twórz rzeczywistych aktów. H5P pozostaje powiązany.
+
 ## 7. Źródła
 
 1. Konstytucja Rzeczypospolitej Polskiej z 2 kwietnia 1997 r., art. 25, 53. [Tekst urzędowy](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19970780483/U/D19970483Lj.pdf).
@@ -156,3 +171,5 @@ W CIC kan. 131 §3, 133 oraz 137–142 [9] rozróżnia się dowód delegowania, 
 Źródła pierwotne sprawdzono 24.12.2026, uzupełnienie 30.12.2026. Następny punkt programu: 6.12. Zasady rozwiązywania konfliktów norm. Przed publikacją wymagane są recenzja merytoryczna i próba importu Moodle.
 
 9. CIC. [Kan. 131, 133, 135, 137–142](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann129-144_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
+
+10. CIC. [Kan. 17–19, Ecclesiastical laws](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
