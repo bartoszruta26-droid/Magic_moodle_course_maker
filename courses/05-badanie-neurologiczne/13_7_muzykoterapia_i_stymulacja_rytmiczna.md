@@ -1306,6 +1306,21 @@ Wytyczna APTA dotycząca fizjoterapii w chorobie Parkinsona (2022, sekcja Extern
 
 W modelowych 20 zestawach 15 zawiera pomiar w warunku wskazówki, osiem pomiar kontrolny, sześć oba. Oba: 30%, co najmniej jedno: 85%. Są to wskaźniki kompletności danych, nie skuteczności terapii. [H5P: cztery pola oceny efektu](h5p/13_07_cztery_pola_oceny_efektu.h5p) — hotspoty, cztery obrazy, autorski bezdźwięczny GIF i trzy zadania z wyjaśnieniami. Alternatywa: tabela. Nie użyto muzyki, nagrań ani melodii; render i import otwarte.
 
+## 21b. Pracownia danych: wynik po interwencji a obserwacja odległa
+
+W randomizowanej próbie krzyżowej RESCUE uczestniczyły 153 osoby z chorobą Parkinsona. Porównywano różną kolejność okresów fizjoterapii domowej ze wskazówkami rytmicznymi oraz okresów bez takiego treningu, a następnie prowadzono obserwację bez treningu. Autorzy odnotowali niewielkie korzystne zmiany w wybranych miarach chodu po interwencji; utrzymywanie się efektów oraz wyniki funkcjonalne były ograniczone [27]. Nie jest to dowód, że odtwarzanie dowolnej muzyki odtwarza badaną interwencję. W projekcie krzyżowym ta sama osoba może dostarczyć wyniki w więcej niż jednym okresie, dlatego nie wolno sumować liczebności okresów jako niezależnych uczestników.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| R7 | Dwa okresy udziału nazwano dwiema różnymi osobami. | Rozróżnij uczestnika i obserwację. |
+| R8 | Poprawę parametru podczas interwencji opisano jako trwałą. | Wskaż moment odległej oceny. |
+| R9 | Zmianę miary chodu nazwano poprawą jakości życia. | Zachowaj odrębne punkty końcowe. |
+| R10 | Badaną interwencję utożsamiono z dowolnym utworem. | Zachowaj definicję badanej metody. |
+| R11 | Średni wynik przypisano każdej osobie. | Rozróżnij oszacowanie zbiorcze i zmienność indywidualną. |
+| R12 | Późniejszy raport tej samej próby dodano jako niezależną kohortę. | Sprawdź identyfikator projektu i pokrywanie uczestników. |
+
+**Ćwiczenie:** w modelowych pięciu fikcyjnych rekordach po dwa okresy zapisano jako dziesięć obserwacji, lecz nadal dotyczy to pięciu osób. Nie obliczamy skuteczności klinicznej z liczby rekordów. Opracuj podsumowanie projektu, momentu pomiaru, punktu końcowego i ograniczenia. Bez muzyki, odtwarzania dźwięku, stymulacji lub treningu chodu uczestników.
+
 ## 22. Bibliografia i źródła edukacyjne
 
 ### 22.1. Definicje, standardy i metody
@@ -1360,6 +1375,8 @@ W modelowych 20 zestawach 15 zawiera pomiar w warunku wskazówki, osiem pomiar k
 ---
 
 26. Osborne JA i wsp. Physical Therapist Management of Parkinson Disease: A Clinical Practice Guideline From the American Physical Therapy Association. Phys Ther. 2022;102(4):pzab302. [Sekcja External Cueing](https://academic.oup.com/ptj/article/102/4/pzab302/6485202), EN; odsyłacz do źródła, odczyt 28.12.2026.
+
+27. Nieuwboer A, et al. Cueing training in the home improves gait-related mobility in Parkinson's disease: the RESCUE trial. J Neurol Neurosurg Psychiatry. 2007;78(2):134–40. [PMID 17229744](https://pubmed.ncbi.nlm.nih.gov/17229744/). Dostęp 31.12.2026.
 
 ## 23. Podsumowanie kliniczne
 
