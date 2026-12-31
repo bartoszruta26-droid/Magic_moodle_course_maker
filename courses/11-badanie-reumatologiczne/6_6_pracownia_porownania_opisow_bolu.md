@@ -90,9 +90,24 @@ Moreton i wsp. [4] badali właściwości painDETECT i S-LANSS u osób z chorobą
 
 **Warsztat:** w 24 fikcyjnych parach zapisów 18 ma zgodne etykiety, czyli 75% surowej zgodności. Bez rozkładu poszczególnych etykiet nie ustalamy współczynnika kappa. Przygotuj opis różnic i niewiadomych z zachowaniem źródeł. Nie oceniaj osób i nie ustalaj progów. H5P pozostaje powiązany.
 
+## 3.3. Stacja E — tłumaczenie i walidacja wersji językowej
+
+Migliore i wsp. [5] badali włoskie adaptacje LANSS i painDETECT w grupie 100 pacjentów, dobranych z dwóch kategorii klinicznych po 50 osób. Adaptacja obejmowała m.in. porównanie przekładów przez osoby kompetentne językowo i weryfikację wersji przez ekspertów. Autorzy przedstawili odrębne oszacowania rzetelności powtórzeń (ICC odpowiednio 0,76 oraz 0,96) i zgodności z odniesieniem. Wyniki nie przesądzają o właściwościach dowolnego automatycznego tłumaczenia ani o częstości określonej kategorii bólu w populacji. W ćwiczeniu nie tłumaczymy pozycji chronionych kwestionariuszy i nie odtwarzamy procedur badawczych.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| RB25 | Włoska walidacja została przypisana dowolnej wersji polskiej. | Sprawdź zweryfikowaną wersję i zakres. |
+| RB26 | ICC 0,96 nazwano 96% trafnych rozpoznań. | Rozdziel powtarzalność i trafność. |
+| RB27 | Dwie równo dobrane grupy uznano za naturalną częstość obu stanów. | Uwzględnij sposób doboru. |
+| RB28 | Przekład maszynowy nazwano adaptacją zwalidowaną. | Nie zastępuj walidacji deklaracją. |
+| RB29 | Niejasne słowo zinterpretowano jako brak dolegliwości. | Zachowaj źródło i niewiadomą. |
+| RB30 | Wynik ćwiczenia nazwano decyzją o leczeniu. | Pozostaw decyzję uprawnionemu zespołowi. |
+
+**Warsztat:** zestaw dwa fikcyjne opisy codziennej trudności w odmiennych językach, bez używania kwestionariuszy. Wskaż podobne znaczenie, różnice i nieustaloną interpretację. Nie oceniaj osób z powodu różnic językowych; nie ustalaj progów. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB24. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
+[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB30. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
 
 Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpiecznego przekazania. Uczestnik poprawia błędny opis zamiast dopisywać diagnozę. Docelowy zakres pracowni: 2500–3500 słów; co najmniej połowa praktyki. Niezależna recenzja reumatologiczna i dydaktyczna przed publikacją.
 
@@ -104,5 +119,7 @@ Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpieczne
 3. Bittencourt JV, Bezerra MC, Pina MR i wsp. Use of the painDETECT to discriminate musculoskeletal pain phenotypes. Arch Physiother. 2022;12(1):7. [PMID 35172904](https://pubmed.ncbi.nlm.nih.gov/35172904/), DOI 10.1186/s40945-022-00129-2. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 4. Moreton BJ, Tew V, das Nair R i wsp. Pain phenotype in patients with knee osteoarthritis: classification and measurement properties of painDETECT and self-report Leeds assessment of neuropathic symptoms and signs scale in a cross-sectional study. Arthritis Care Res (Hoboken). 2015;67(4):519–528. [PMID 25155472](https://pubmed.ncbi.nlm.nih.gov/25155472/). DOI 10.1002/acr.22431. EN, abstrakt odczytano 31.12.2026.
+
+5. Migliore A, Gigliucci G, Moretti A i wsp. Cross Cultural Adaptation and Validation of Italian Version of the Leeds Assessment of Neuropathic Symptoms and Signs Scale and Pain DETECT Questionnaire for the Distinction between Nociceptive and Neuropathic Pain. Pain Res Manag. 2021;2021:6623651. [PMID 34012496](https://pubmed.ncbi.nlm.nih.gov/34012496/). DOI 10.1155/2021/6623651. Włochy, EN; abstrakt odczytano 31.12.2026.
 
 Parafrazy, siatki, karty, grafiki i animacja autorskie; bez reprodukcji skal i materiałów pacjentów.
