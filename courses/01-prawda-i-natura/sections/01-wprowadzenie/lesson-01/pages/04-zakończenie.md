@@ -102,6 +102,21 @@ Jan Paweł II w [Fides et ratio, nr 25](https://www.vatican.va/content/john-paul
 
 **Warsztat:** opracuj modelową notę o błędnie ogłoszonej godzinie spotkania. Rozdziel zweryfikowany fakt, nadal otwarte pytanie, dobro adresatów i możliwy sposób sprostowania. Nie wymuszamy osobistej deklaracji ani nie wysyłamy wiadomości. H5P i konfiguracja ocen pozostają bez zmian. Źródło odczytano 31.12.2026.
 
+## Pracownia końcowa VI. Zaufanie i możliwość sprawdzenia
+
+W [Fides et ratio, 31–32](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) Jan Paweł II opisuje znaczenie wiedzy uzyskiwanej od innych oraz osobowej relacji zaufania. Nie każde twierdzenie poznajemy przez samodzielny eksperyment. Zarazem wiarygodność rozmówcy i zakres sprawdzenia konkretnej informacji nie są tym samym. W praktyce dydaktycznej odróżniaj świadectwo bezpośrednie, relację pośrednią, dokument oraz wniosek wyprowadzony z dokumentu. Możesz szanować osobę i jednocześnie pytać o ograniczenia jej wiedzy.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| Z31 | Trzy komunikaty powtarzają ten sam dokument. | Oznacz jedno pierwotne źródło. |
+| Z32 | Ceniony nauczyciel pamięta termin sprzed roku. | Sprawdź bieżący harmonogram. |
+| Z33 | Wykaz zgłoszeń zawiera osiem pozycji. | Nie utożsamiaj wpisów z ośmioma osobami. |
+| Z34 | Nieznany autor podaje poprawny odnośnik. | Zweryfikuj źródło niezależnie od reputacji autora. |
+| Z35 | Uczestnik odmawia ujawnienia osobistej historii. | Szanuj prywatność; ćwicz na fikcyjnym przykładzie. |
+| Z36 | Rozbieżność zmienia zakres wcześniejszego wniosku. | Zapisz korektę i wyjaśnij dlaczego. |
+
+**Warsztat:** przygotuj tabelę trzech syntetycznych źródeł o terminie wydarzenia. Dla każdego podaj autora instytucjonalnego, datę, podstawę i granicę wniosku. Narysuj strzałki zależności między źródłami, aby pokazać powtórzenia. Oceniaj jakość argumentacji, nie osobiste deklaracje wiary. Nie zmieniaj konfiguracji ocen. H5P pozostaje powiązany. Źródło odczytano 31.12.2026.
+
 Po zakończeniu użyj przewidzianego w lekcji przycisku kończącego. Samo odczytanie tej strony nie potwierdza uzyskania oceny, ukończenia kursu ani przyznania ECTS. Właściwe warunki poda organizator po weryfikacji konfiguracji.
 
 Źródła odczytano 27–30.12.2026, EN/ES; linki bez reprodukcji.
