@@ -140,6 +140,21 @@ Won i wsp. [12] przeanalizowali jakość raportowania dwudziestu badań radiomic
 
 **Warsztat:** 2/20 × 100 = 10% publikacji z odnotowaną walidacją zewnętrzną. Opracuj metrykę fikcyjnego raportu: populacja, pochodzenie danych, wersja narzędzia i możliwość niezależnego sprawdzenia. Nie wykonuj analizy obrazów pacjentów ani nie dobieraj procedur medycznych. H5P pozostaje powiązany.
 
+## 11. Pracownia I — różne cele predykcji i heterogeniczność badań
+
+Agosti i wsp. [13] w przeglądzie z 2025 r. uwzględnili 49 publikacji dotyczących radiomiki MRI gruczolaków przysadki. Większość (43) miała charakter retrospektywny. Autorzy odnotowali 22 badania z raportowanym AUC co najmniej 0,85 w zbiorze testowym, ale zewnętrzną walidację prowadzono tylko w sześciu badaniach. Ze względu na zróżnicowanie materiału nie wykonano metaanalizy. Różnice celów predykcji, populacji i metod nie pozwalają potraktować wskazanych wartości jako jednego wyniku klinicznego. Oba przeglądy [12,13] mogą obejmować wspólne publikacje; nie dodajemy ich liczebności bez sprawdzenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OB31 | 22/49 badań nazwano odsetkiem prawidłowych rozpoznań. | Rozdziel jednostki. |
+| OB32 | AUC z różnych celów predykcji uśredniono bez kontroli. | Ustal punkt końcowy i porównywalność. |
+| OB33 | Opisowy przegląd nazwano metaanalizą. | Zachowaj rzeczywistą metodę. |
+| OB34 | Wynik zbioru testowego utożsamiono z walidacją zewnętrzną. | Sprawdź pochodzenie danych. |
+| OB35 | Dwa przeglądy zsumowano jako niezależne kohorty. | Uwzględnij pokrywanie źródeł. |
+| OB36 | Uczestnika proszono o interpretację rzeczywistych obrazów. | Posługuj się fikcyjną metryką. |
+
+**Warsztat:** 6/49 ≈ 12,2% publikacji miało walidację zewnętrzną, a 22/49 ≈ 44,9% raportowało wskazane AUC. Odsetki dotyczą różnych właściwości badań; nie są wzajemnie rozłączne. Nie określaj indywidualnych rokowań ani nie dobieraj procedur. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. ETA. [Clinical Practice Guidelines for thyroid nodule management](https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/). 2023.
@@ -159,5 +174,7 @@ Won i wsp. [12] przeanalizowali jakość raportowania dwudziestu badań radiomic
 11. Kocak B, Yardimci AH, Nazli MA i wsp. REliability of consensus-based segMentatIoN in raDiomic feature reproducibility (REMIND): A word of caution. Eur J Radiol. 2023;165:110893. [PMID 37285646](https://pubmed.ncbi.nlm.nih.gov/37285646/), DOI 10.1016/j.ejrad.2023.110893. Odczyt 31.12.2026.
 
 12. Won SY, Lee N, Park YW i wsp. Quality reporting of radiomics analysis in pituitary adenomas: promoting clinical translation. Br J Radiol. 2022;95(1139):20220401. [PMID 36018049](https://pubmed.ncbi.nlm.nih.gov/36018049/), DOI 10.1259/bjr.20220401. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
+
+13. Agosti E, Mangili M, Panciani PP i wsp. Radiomics in Pituitary Adenomas: A Systematic Review of Clinical Applications and Predictive Models. J Clin Med. 2025;14(18):6595. [PMID 41010799](https://pubmed.ncbi.nlm.nih.gov/41010799/), DOI 10.3390/jcm14186595. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 *Przed publikacją: niezależna recenzja kliniczna i radiologiczna oraz próba importu Moodle.*
