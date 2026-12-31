@@ -1537,3 +1537,18 @@ Rozdział ma charakter dydaktyczny i wymaga okresowej aktualizacji wraz ze zmian
 Modele SPIKES, NURSE, Three-Talk, teach-back i ICF są narzędziami wspierającymi myślenie i praktykę. Nie zastępują indywidualnej oceny, wiedzy klinicznej ani obowiązków prawnych. Żaden model nie powinien być stosowany mechanicznie, jeśli jego użycie pogarsza bezpieczeństwo, zrozumienie lub podmiotowość pacjenta.
 
 Najważniejszą zasadą pozostaje rozmowa, w której pacjent jest traktowany jako osoba posiadająca własną historię, wartości i cele, a personel przekazuje informacje zgodne z wiedzą, rozpoznaje granice pewności i bierze odpowiedzialność za jasność uzgodnionego planu.
+
+## 31. Pracownia porównawcza: udział rozmówcy w jakości komunikacji
+
+W kontrolowanym badaniu Kagan i wsp. (2001, [PMID 11407567](https://pubmed.ncbi.nlm.nih.gov/11407567/)) dwadzieścia osób przygotowano do wspierania rozmowy z osobami z przewlekłą afazją, a dwadzieścia stanowiło grupę porównawczą bez szkolenia. Wyniki ocen obejmowały umiejętności partnerów rozmowy i udział osób z afazją w komunikacji. Materiał pokazuje, że warunki interakcji mogą wpływać na to, jakie możliwości komunikacyjne stają się widoczne. Nie jest to dowód, że trudności językowe wykluczają rozumienie, ani że wspierana rozmowa automatycznie rozstrzyga zdolność do świadomej decyzji. Ocena prawna lub kliniczna wymaga odpowiednich kompetencji i indywidualnych okoliczności.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KO1 | Trudność w wypowiadaniu słów nazwano brakiem rozumienia. | Oddziel formę ekspresji od rozumienia. |
+| KO2 | Partner odpowiedział za osobę bez potwierdzenia jej zamiaru. | Zachowaj źródło wypowiedzi i potrzebę dostępnej komunikacji. |
+| KO3 | Zmianę jakości rozmowy przypisano wyłącznie zmianie stanu neurologicznego. | Uwzględnij okoliczności i rolę rozmówcy. |
+| KO4 | Wynik badania jednej grupy uogólniono na wszystkie osoby. | Zachowaj zakres populacji i metod. |
+| KO5 | Udział w rozmowie przedstawiono jako potwierdzenie wszystkich decyzji. | Rozdziel uczestnictwo, rozumienie i zgodę. |
+| KO6 | Ocena ma opierać się na fikcyjnej karcie. | Pozostaw rzeczywistą ocenę uprawnionemu zespołowi. |
+
+**Warsztat:** przygotuj dwa modelowe streszczenia tej samej fikcyjnej rozmowy: jedno wskazujące wyłącznie wypowiedzi osoby, drugie również zakres pomocy rozmówcy. Zapisz brakujące informacje i neutralne pytanie do odpowiedzialnego zespołu. Nie przeprowadzaj testów mowy, funkcji poznawczych ani zdolności decyzyjnej na uczestnikach. Dotychczasowy H5P pozostaje powiązany. Źródło EN, odczyt 31.12.2026; parafraza autorska. Recenzja neurologiczna, logopedyczna i prawna otwarta.
