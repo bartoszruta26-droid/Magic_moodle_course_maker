@@ -143,6 +143,21 @@ W przeglądzie Kelly i wsp. [9] uwzględniono 20 randomizowanych badań dotyczą
 
 **Ćwiczenie:** 17+13+4=34 domeny. Cztery domeny wyników zgłaszanych przez osoby to około 11,8% domen, nie odsetek pacjentów. W fikcyjnym zestawieniu odróżnij nazwę domeny, konkretne narzędzie, datę i źródło oceny. Nie odtwarzaj kwestionariuszy ani nie przeprowadzaj badań osób. H5P pozostaje powiązany.
 
+## 11. Stacja — konsensus domen a wybór narzędzia pomiarowego
+
+Regardt i wsp. [10] opisali proces uzgodnienia podstawowego zestawu domen wpływu miopatii na życie dorosłych podczas spotkania OMERACT 2018. Zestaw poparty przez ponad 85% głosujących obejmował m.in. objawy mięśniowe, zmęczenie, aktywność fizyczną i ból; dla niektórych innych domen przewidziano określone okoliczności oceny. W artykule wybór narzędzi do pomiaru domen wskazano jako kolejny krok. Konsensus o tym, co jest ważne, nie stanowi dowodu, że dowolny formularz właściwie mierzy to zagadnienie. Nie zastępuje też głosu konkretnej osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| MF55 | Ponad 85% poparcia nazwano odsetkiem pacjentów z bólem. | Oddziel głosowanie i częstość objawu. |
+| MF56 | Uzgodnioną domenę utożsamiono z konkretnym narzędziem. | Rozróżnij przedmiot pomiaru i sposób pomiaru. |
+| MF57 | Warunkową domenę uznano za nieważną. | Zachowaj zakres i okoliczności. |
+| MF58 | Konsensus został przedstawiony jako dowód skuteczności terapii. | Oddziel metodologię i wynik badania. |
+| MF59 | Priorytet grupowy ma zastąpić relację osoby. | Zachowaj odrębne źródła. |
+| MF60 | Kursant ma odtworzyć pełny kwestionariusz bez weryfikacji licencji. | Nie kopiuj instrumentu; użyj fikcyjnych kart. |
+
+**Warsztat:** opracuj modelową mapę trzech umownych domen, potencjalnych źródeł informacji i statusu dostępności. Zaznacz, że wybór domeny nie zatwierdza jeszcze narzędzia. Nie wykonuj pomiarów, nie zalecaj terapii. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Jensen KY, Alcazar J, Aagaard P i wsp. [Premature ageing in myositis: Impairments in physical function, muscle power and body composition](https://pubmed.ncbi.nlm.nih.gov/42762544/). Semin Arthritis Rheum. 2026;81:153073. DOI: 10.1016/j.semarthrit.2026.153073. [Kopenhaski profil publikacji i pełny tekst CC BY](https://researchprofiles.ku.dk/en/publications/premature-ageing-in-myositis-impairments-in-physical-function-mus/). EN, odczyt 30.12.2026. Parafraza autorska; bez reprodukcji tabel i instrumentów.
@@ -164,3 +179,5 @@ Recenzja kliniczna, pedagogiczna, uzgodnienie wersji rozdziału i import Moodle 
 8. Mecoli CA, Park JK, Alexanderson H i wsp. Perceptions of Patients, Caregivers, and Healthcare Providers of Idiopathic Inflammatory Myopathies: An International OMERACT Study. J Rheumatol. 2019;46(1):106–111. [PMID 30219767](https://pubmed.ncbi.nlm.nih.gov/30219767/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7497902/), DOI 10.3899/jrheum.180353. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. Kelly AH, Singh-Grewal D, Sumpton D i wsp. Range and consistency of outcome measures reported in randomised trials in dermatomyositis: a systematic review. Clin Exp Rheumatol. 2022. [PMID 35225217](https://pubmed.ncbi.nlm.nih.gov/35225217/), DOI 10.55563/clinexprheumatol/3izscd. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. Regardt M, Mecoli CA, Park JK i wsp. OMERACT 2018 Modified Patient-reported Outcome Domain Core Set in the Life Impact Area for Adult Idiopathic Inflammatory Myopathies. J Rheumatol. 2019;46(10):1351–1354. [PMID 30770504](https://pubmed.ncbi.nlm.nih.gov/30770504/), DOI 10.3899/jrheum.181065. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
