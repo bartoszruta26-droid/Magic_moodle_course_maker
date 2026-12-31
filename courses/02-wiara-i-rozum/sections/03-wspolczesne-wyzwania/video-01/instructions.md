@@ -232,6 +232,25 @@ Czeska publikacja ESA [17] opisuje mapę mikrofalowego promieniowania tła przyg
 [19]: https://www.esa.int/es/media/revealing-the-cosmic-microwave-background-with-planck
 [20]: https://www.esa.int/ESA_Multimedia/Videos/2018/07/The_legacy_of_Planck/%28lang%29/es
 
+### Pracownia porównawcza: rozdzielczość kątowa a obszar mapy
+
+Na stronie NASA [21] zestawiono fragmenty map mikrofalowego promieniowania tła z trzech misji: COBE, WMAP i Planck. Opis wydawcy określa powierzchnię każdego zaprezentowanego fragmentu jako 10 stopni kwadratowych i wskazuje coraz większą szczegółowość map w kolejnych misjach. Rozdzielczość kątowa dotyczy zdolności rozróżniania szczegółów na niebie. Nie należy jej utożsamiać z powierzchnią prezentowanego fragmentu, wiekiem obserwowanego zjawiska ani dokładnością każdej wartości wyprowadzonej z modelu.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| R1 | Rozmiar fragmentu nazwano rozdzielczością instrumentu. | Rozdziel obszar i szczegółowość. |
+| R2 | 10 stopni kwadratowych zapisano jako długość boku 10 stopni. | Zachowaj jednostkę powierzchni kątowej. |
+| R3 | Więcej szczegółów uznano za dowód zmiany nieba między misjami. | Sprawdź wpływ obserwacji i przetwarzania. |
+| R4 | Wartość koloru potraktowano jak barwę widzianą okiem. | Sprawdź legendę i charakter wielkości mierzonej. |
+| R5 | Z porównania grafiki wyprowadzono pewny wniosek metafizyczny. | Oddziel argument empiryczny od filozoficznego. |
+| R6 | Uczestnika bez dostępu do ilustracji wyłączono z warsztatu. | Wykorzystaj opis tekstowy wydawcy. |
+
+**Ćwiczenie:** dla każdej misji uzupełnij cztery rubryki: źródło, obszar, rozdzielczość, granica wnioskowania. Jeżeli źródło nie podaje określonej wartości, nie wymyślaj jej. Porównanie map pokazuje przykładowy proces rozwoju wiedzy empirycznej, ale nie jest samo w sobie odpowiedzią na pytanie o sens istnienia.
+
+**Samoocena:** [H5P — cztery pola opisu rozdzielczości](cztery_pola_opisu_rozdzielczosci.h5p), trzy interaktywne pytania z objaśnieniami i animowaną sekwencją; tekstowy odpowiednik stanowią karty R1–R6. Pakiet wymaga testu importu. Nie pobierano grafiki NASA; odsyłacz i opis wystarczają do wykonania zadania.
+
+[21]: https://science.nasa.gov/photojournal/the-universe-comes-into-sharper-focus/
+
 ## 4. Zadanie końcowe
 
 Napisz 250–400 słów w trzech częściach: (1) co historyczny wywiad pozwala ustalić, (2) czego sam w sobie nie dowodzi, (3) jak można prowadzić rozmowę naukowca z filozofem lub teologiem bez przypisywania któremukolwiek poglądów, których nie wyraził. 
@@ -279,5 +298,7 @@ Wykonaj po lekturze [03.01 – Nauka, ewolucja i kosmologia](../page-01-nauka-ew
 
 19. ESA. [Revealing the cosmic microwave background with Planck][19], karta katalogowa ES/EN, 2013.
 20. ESA. [The legacy of Planck][20], karta katalogowa ES/EN, 2018. Odczyt opisów 30.12.2026; bez kopiowania filmów lub grafik.
+
+21. NASA Science Photojournal. [The Universe Comes into Sharper Focus][21], EN, odczyt 31.12.2026. Odsyłacz bez reprodukcji grafiki.
 
 **Status:** karta edukacyjna do recenzji i konfiguracji Moodle; nie zawiera kopii filmu ani obietnicy dostępności zewnętrznej usługi.
