@@ -134,7 +134,22 @@ Artykuły 13–14 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta [9] dotycz
 
 **Warsztat:** skonstruuj cztery fikcyjne wnioski o dostęp do abstrakcyjnego dokumentu, w każdym odnotowując odbiorcę, cel, deklarowany zakres i status weryfikacji. Nie przygotowuj rzeczywistych upoważnień, nie przesyłaj danych, nie orzekaj o uprawnieniach konkretnej osoby.
 
-[H5P — cztery pola informacji](h5p/105_01_cztery_pola_opisu_uprawnien.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana. Alternatywa tekstowa: karty PM1–PM24. Pakiet content-only wymaga bibliotek z manifestu, import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
+## 8.5. Pracownia H — sposób udostępnienia i ewidencja
+
+Artykuł 27 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta [10] określa różne formy udostępniania dokumentacji, w tym wgląd, kopię i przekaz elektroniczny. W określonych przypadkach wydanie oryginału podlega osobnym warunkom. Ustęp 3 odnosi się do cyfrowego odwzorowania dokumentacji papierowej przy spełnieniu określonej przesłanki organizacyjnej. Ustęp 4 przewiduje prowadzenie wykazu udostępnionej dokumentacji. Forma udostępnienia nie rozstrzyga sama o podstawie prawnej, uprawnieniu odbiorcy ani zakresie informacji. W pracowni wykorzystujemy fikcyjne metryki, a rzeczywiste wnioski przekazujemy właściwemu podmiotowi.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PM25 | Wgląd utożsamiono z przekazaniem oryginału. | Rozróżnij formy. |
+| PM26 | Wysłanie wniosku nazwano udostępnieniem. | Zapisz aktualny etap. |
+| PM27 | Dostępność kanału elektronicznego uznano za upoważnienie odbiorcy. | Oddziel technikę i podstawę prawną. |
+| PM28 | Zakres wydanych dokumentów pozostaje nieznany. | Oznacz brak i przekaż do wyjaśnienia. |
+| PM29 | Ewidencję szkoleniową zamieniono w rejestr pacjentów. | Użyj wyłącznie fikcyjnych danych. |
+| PM30 | Wydanie dokumentu uznano za prawo do dalszej publikacji. | Zachowaj ograniczenia dostępu. |
+
+**Warsztat:** skonstruuj trzy wiersze modelowego rejestru dla abstrakcyjnych plików A, B i C. Oznacz sposób udostępnienia, zakres, odbiorcę, datę i status. W jednym wierszu wyłącznie zaplanowano udostępnienie; nie oznaczaj czynności jako wykonanej. Nie twórz rzeczywistej ewidencji, nie udostępniaj danych i nie rozstrzygaj indywidualnych uprawnień.
+
+[H5P — cztery pola informacji](h5p/105_01_cztery_pola_opisu_uprawnien.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana. Alternatywa tekstowa: karty PM1–PM30. Pakiet content-only wymaga bibliotek z manifestu, import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
 ## 9. Źródła
 
@@ -151,5 +166,7 @@ Artykuły 13–14 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta [9] dotycz
 8. Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, art. 23–26, [tekst ujednolicony](https://eli.gov.pl/api/acts/DU/2009/417/text/U/D20090417Lj.pdf); RPP, [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej). PL, odczyt 31.12.2026. Parafraza autorska; przed zastosowaniem sprawdzić aktualne przepisy.
 
 9. Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, art. 13–14, [tekst ujednolicony](https://isap.sejm.gov.pl/isap.Nsf/download.xsp/WDU20240000581/U/D20240581Lj.pdf#page=7). Odczyt 31.12.2026. Parafraza autorska; przed zastosowaniem sprawdzić aktualną wersję prawa.
+
+10. Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, art. 27 ust. 1–4, [Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html). Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
 
 Przed publikacją konieczne sprawdzenie aktualności przepisów, recenzja prawna i walidacja importu Moodle.
