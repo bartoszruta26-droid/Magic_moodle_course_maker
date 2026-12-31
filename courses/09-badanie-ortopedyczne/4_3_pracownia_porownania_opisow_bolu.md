@@ -189,9 +189,24 @@ Ali i wsp. [12] przeprowadzili wywiady jakościowe z 15 osobami wykonującymi za
 
 **Warsztat:** opracuj fikcyjny dialog w dwóch wariantach: opis tekstowy i kartę schematu. Zaznacz, gdzie obie formy przekazują podobne informacje, a gdzie każda wymaga wyjaśnienia. Nie twórz rzeczywistych map bólu, nie przeprowadzaj badania ani nie wnioskuj o rozpoznaniu. H5P pozostaje powiązany.
 
+## 7.6. Pracownia L — sposób podziału schematu i definicja miary
+
+Historyczne badanie Margolisa i wsp. [13] obejmowało rysunki 101 osób zgłaszających przewlekły ból. Kodowano obecność oznaczeń w 45 regionach ciała, uzyskując wysoką zgodność oceniających. Praca ilustruje przydatność jasno zdefiniowanego sposobu podziału schematu do porównywania zapisów, ale nie rozstrzyga o przyczynie dolegliwości ani nie potwierdza wnioskowania o psychice osoby na podstawie rysunku. Nie odtwarzamy historycznego schematu ani punktacji; wykorzystujemy wyłącznie abstrakcyjne siatki.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO67 | 45 regionów nazwano 45 osobami. | Rozdziel jednostki. |
+| BO68 | Zgodność oceniających utożsamiono z trafnością diagnozy. | Zachowaj różnicę między właściwościami. |
+| BO69 | Dwa regiony o odmiennej powierzchni uznano za jednakową powierzchnię zaznaczenia. | Porównaj definicję oraz sposób podziału siatki. |
+| BO70 | Wysoki wynik ilościowy nazwano dowodem stanu psychicznego. | Nie przypisuj diagnozy na podstawie mapy. |
+| BO71 | Nieznaną legendę zastąpiono współczesną. | Zapisz niewiadomą i wersję schematu. |
+| BO72 | Różnicę w kodowaniu uznano za zmianę zdrowia. | Rozróżnij zmianę zapisu i zmianę doświadczenia. |
+
+**Ćwiczenie:** dwa fikcyjne regiony zaznaczono na schemacie o ośmiu polach, a dwa na schemacie o czterech. Udziały liczby pól to 25% i 50%; bez informacji o powierzchni i granicach nie możemy porównać obszaru. Zachowaj metrykę wersji, jednostkę, zakres i niewiadomą. Praca nie obejmuje oceny osób ani procedur diagnostycznych. H5P pozostaje powiązany.
+
 ## 8. Samoocena H5P
 
-[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO66. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO72. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakresu interpretacji. Nie wykonuje się rzeczywistych badań ani nie wyznacza progów, diagnozy czy leczenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
@@ -218,5 +233,7 @@ Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakres
 11. Ali SM, Selby DA, Bourke D i wsp. Feasibility and acceptability to use a smartphone-based manikin for daily longitudinal self-reporting of chronic pain. Digit Health. 2023;9:20552076231194544. [PMID 37599898](https://pubmed.ncbi.nlm.nih.gov/37599898/). DOI 10.1177/20552076231194544. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 12. Ali SM, Elsayed S, Lee RR i wsp. Clinical utility of digital pain drawings captured by people living with musculoskeletal pain conditions: a qualitative study. Br J Pain. 2025;19(5):326–336. [PMID 40386250](https://pubmed.ncbi.nlm.nih.gov/40386250/). DOI 10.1177/20494637251343227. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+13. Margolis RB, Tait RC, Krause SJ. A rating system for use with patient pain drawings. Pain. 1986;24(1):57–65. [PMID 2937007](https://pubmed.ncbi.nlm.nih.gov/2937007/). Odczyt 31.12.2026.
 
 Parafrazy, przykłady, diagram i grafiki autorskie; bez reprodukcji map klinicznych. Main i rozdział oryginalny niezmienione. Recenzja kliniczna i test Moodle otwarte.
