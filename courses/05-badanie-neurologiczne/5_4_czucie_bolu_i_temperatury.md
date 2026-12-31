@@ -1059,3 +1059,20 @@ W warsztacie kursant otrzymuje wyłącznie fikcyjne opisy zapisów. Nie stosuje 
 | BT6 | Nagła niedoczulica z zaburzeniami mowy. | W sytuacji faktycznej natychmiast uruchomić pomoc 112/999; nie wykonywać rutynowych prób. |
 
 W modelowym zestawie dziesięciu opisów cztery zawierają zjawiska dodatnie, pięć ujemne, dwa oba. Co najmniej jedno zjawisko zapisano w 7/10 dokumentów, w trzech nie zapisano żadnego. To audyt opisu dokumentów, nie estymacja częstości neuropatii. Po dwa punkty za kartę i cztery za rachunek oraz wskazanie ograniczenia. [H5P: cztery pola opisu czucia](h5p/05_04_cztery_pola_opisu_czucia.h5p) zawiera mapę z punktami, cztery plansze, autorską animację 3,2 s i trzy pytania; alternatywa tekstowa powyżej. Pakiet wymaga niezależnego pilotażu i oceny klinicznej. Źródło IASP, EN, ma również wersje m.in. japońską i niemiecką, odczyt 28.12.2026; odsyłacz bez reprodukcji dokumentu.
+
+### 24.1. Pracownia porównania informacji objawowej, funkcjonalnej i strukturalnej
+
+Devigili i wsp. przedstawili w 2019 r. ponowną ocenę 150 osób z neuropatią czuciową oraz odrębną prospektywną walidację, do której włączono 352 nowych uczestników z podejrzeniem neuropatii czuciowej. W punkcie początkowym drugiego badania 149 osób uzyskało rozpoznanie neuropatii włókien cienkich zgodnie z przyjętym sposobem oceny. Autorzy podkreślili wartość zestawienia obrazu klinicznego, danych funkcjonalnych i strukturalnych. Pojedynczy wynik nie opisuje wszystkich tych domen, a zgłaszane odczucia nie mogą być ignorowane dlatego, że dany pomiar jest prawidłowy. Odsetek rozpoznań w selekcjonowanej grupie nie jest częstością choroby w populacji ogólnej.
+
+| Karta | Modelowy zapis | Właściwa interpretacja |
+|---|---|---|
+| BT7 | 150 osób i 352 nowych uczestników opisano jako jedną próbę walidacyjną. | Zachowaj odrębne etapy badania. |
+| BT8 | 149 rozpoznań podzielono przez sumę obu grup. | Użyj właściwego mianownika 352. |
+| BT9 | Objaw i wynik badania strukturalnego nazwano tą samą miarą. | Rozdziel domeny i źródła. |
+| BT10 | Jeden prawidłowy dokument uznano za dowód braku dolegliwości. | Zachowaj relację i ograniczenie danych. |
+| BT11 | Brak zapisu o temperaturze wypełniono słowem „norma”. | Oznacz niewiadomą. |
+| BT12 | W realnym nagłym zagrożeniu oczekuje się na interpretację raportu. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** 149/352 ≈ 42,3% (źródło podaje 42,4%). Obliczenie dotyczy rozpoznań na początku walidacji; nie jest miarą czułości ani prawdopodobieństwem u osoby spoza próby. Przedstaw cztery pola dokumentacji, oddzielając źródło oceny od wniosku. Nie stosuj bodźców, nie przeprowadzaj badań i nie kwalifikuj do procedur. H5P pozostaje powiązany.
+
+**Źródło:** Devigili G, Rinaldo S, Lombardi R i wsp. Diagnostic criteria for small fibre neuropathy in clinical practice and research. Brain. 2019;142(12):3728–3736. [PMID 31665231](https://pubmed.ncbi.nlm.nih.gov/31665231/), DOI 10.1093/brain/awz333. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja neurologiczna otwarta.
