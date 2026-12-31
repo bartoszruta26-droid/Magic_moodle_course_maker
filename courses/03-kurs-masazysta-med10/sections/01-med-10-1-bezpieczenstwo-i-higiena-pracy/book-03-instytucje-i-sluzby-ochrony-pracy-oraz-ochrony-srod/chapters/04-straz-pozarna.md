@@ -119,9 +119,24 @@ W materiałach prewencyjnych KG PSP [7] zwrócono uwagę na konieczność dostos
 
 **Warsztat:** przygotuj tabelę fikcyjnych komunikatów dostępnych w różnych formach. Wskaż adresata, źródło, datę, ograniczenie oraz właściwą rolę do wyjaśnienia. Nie wykonuj transferów, prób alarmowych, blokowania przejść ani rzeczywistych zgłoszeń. Oceniana jest poprawność dokumentacji i rozpoznawanie barier, nie gotowość obiektu do ewakuacji.
 
+## 4.5. Pracownia G — zawiadomienie o zagrożeniu a zapis administracyjny
+
+Artykuł 9 ustawy o ochronie przeciwpożarowej [8] wskazuje obowiązek niezwłocznego ostrzeżenia osób znajdujących się w obszarze zagrożenia oraz zawiadomienia właściwego podmiotu, gdy zauważono pożar, klęskę żywiołową lub inne miejscowe zagrożenie. To odrębne zadanie od sporządzenia notatki dla przełożonego. W realnej sytuacji pierwszeństwo ma bezpieczeństwo ludzi, wezwanie pomocy i zastosowanie wskazówek służb; nie należy narażać siebie na niebezpieczeństwo. W dydaktyce korzystamy wyłącznie z opisów papierowych, nie uruchamiamy urządzeń i nie wykonujemy połączeń testowych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SP37 | Sam wpis w rejestrze uznano za ostrzeżenie zagrożonych. | Rozróżnij udokumentowanie od przekazania ostrzeżenia. |
+| SP38 | Zgłoszenie ma czekać na potwierdzenie przełożonego. | W realnym zagrożeniu nie opóźniaj właściwej pomocy. |
+| SP39 | Potwierdzenie wysłania uznano za potwierdzenie odebrania. | Zapisz rzeczywisty status. |
+| SP40 | W niepełnym opisie podano nieznaną przyczynę jako pewną. | Przekazuj fakty i niewiadome. |
+| SP41 | W ćwiczeniu proponuje się prawdziwy telefon do służb. | Użyj fikcyjnego dialogu bez połączenia. |
+| SP42 | Karta ma stanowić dowód zgodności realnego obiektu z przepisami. | Ćwiczenie nie zastępuje specjalistycznej oceny. |
+
+**Warsztat:** rozpisz dwa odrębne dokumenty: fikcyjne zawiadomienie z opisem ustalonych danych oraz późniejszą notatkę organizacyjną z datą i statusem. Omów różnicę między ostrzeżeniem, odebraniem informacji i zakończeniem sprawy. Nie wykorzystuj prawdziwych danych klientów, adresów ani urządzeń przeciwpożarowych. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola informacji o zdarzeniu](01_03_03_cztery_pola_strazy_pozarnej.h5p): trzy interaktywne pytania z objaśnieniami oraz animowana infografika czterech numerowanych etapów, 3,2 s bez zapętlenia. Alternatywa tekstowa: tabela pól i karty SP1–SP42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeństwa i dostępności. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę przeznaczyć na praktykę. Zaliczenie ćwiczeń nie nadaje kwalifikacji państwowej ani nie zastępuje szkolenia przeciwpożarowego.
 
@@ -138,6 +153,8 @@ Po dwa punkty za rozpoznanie właściwej roli, źródła, statusu, bezpieczeńst
 6. Ustawa o ochronie przeciwpożarowej, art. 3. [Dz.U. 2025 poz. 188, tekst jednolity](https://eli.gov.pl/api/acts/DU/2025/188/text/T/D20250188L.pdf#page=3), odczyt 31.12.2026. Przed zastosowaniem sprawdzić późniejsze zmiany w ELI.
 
 7. KG PSP. [FAQ — prewencja przeciwpożarowa](https://www.gov.pl/web/kgpsp/prewencja-faq), odczyt 31.12.2026. Przy rzeczywistym zastosowaniu sprawdzić aktualne przepisy i dokumentację obiektu.
+
+8. Ustawa o ochronie przeciwpożarowej, art. 9. [Tekst ujednolicony Dz.U. 2025 poz. 188, stan pliku 07.07.2026](https://eli.gov.pl/api/acts/DU/2025/188/text/U/D20250188Lj.pdf#page=15), odczyt 31.12.2026; sprawdzić aktualne zmiany przed zastosowaniem.
 
 PL, odczyt 31.12.2026. Parafrazy, karty, diagram i scenariusze autorskie; przed rzeczywistym zastosowaniem sprawdzić aktualne przepisy i instrukcje. Usunięto nieadekwatny ogólny szablon technik masażu. Recenzja BHP i prawna otwarte.
 
