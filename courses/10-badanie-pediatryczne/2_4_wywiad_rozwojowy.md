@@ -70,6 +70,21 @@ Schlichte-Seaberg i wsp. [6] analizowali zgodność relacji rodziców z dokument
 
 **Warsztat:** przygotuj dwie fikcyjne wersje zapisu wizyty i czteropolową notę uzgodnienia: źródło, data, treść, status. Dołącz pytanie o zrozumienie dalszego kontaktu. Nie oceniaj dziecka, nie wyznaczaj ścieżki diagnostycznej ani nie żądaj prawdziwych danych. H5P pozostaje powiązany.
 
+### Stacja D — brak zgłoszonych obaw i zakres przesiewu
+
+Sheldrick, Neger i Perrin [7] analizowali kompletne dane 451 spośród 465 rodziców dzieci rekrutowanych w placówkach pediatrycznych w Bostonie. 108 rodziców deklarowało przynajmniej jedną obawę dotyczącą rozwoju, zachowania lub uczenia się dziecka. Wśród rodziców, którzy nie zgłaszali obaw, 18% dzieci uzyskało wynik sygnalizujący ryzyko w co najmniej jednym z wykorzystanych narzędzi przesiewowych. Nie jest to odsetek potwierdzonych diagnoz. Nie należy bagatelizować relacji rodzica ani zakładać, że brak obaw lub brak odpowiedzi jest tożsamy z brakiem trudności. Szczególną uwagę poświęcamy właściwemu opisowi źródła i warunków.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WR19 | Wszystkie 465 osób nazwano końcową próbą analizy. | Rozróżnij rekrutację i kompletne dane. |
+| WR20 | Brak obaw nazwano dowodem prawidłowego rozwoju. | Ogranicz do treści zgłoszenia. |
+| WR21 | Wynik przesiewu uznano za ostateczną diagnozę. | Oddziel etapy oceny. |
+| WR22 | Odsetek 18% przypisano wszystkim rodzinom. | Sprawdź mianownik i populację. |
+| WR23 | Brak odpowiedzi przypisano winie opiekuna. | Nie zgaduj motywacji; zapewnij dostępne wyjaśnienie. |
+| WR24 | Nagłe rzeczywiste zagrożenie ma czekać na uzupełnienie karty. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** 108/451 ≈ 23,9% to udział kompletnych odpowiedzi zawierających obawy w tej próbie. W fikcyjnym formularzu zachowaj osobno relację i status dokumentu. Nie reprodukuj narzędzi, nie przeprowadzaj badań osób. H5P pozostaje powiązany.
+
 ## 2.4.3. Przypadek i samoocena
 
 **Ćwiczenie:** w 16 fikcyjnych kartach 12 zawiera czas, 10 źródło i osiem oba. Obie informacje: 50%; co najmniej jedna: 87,5%. Dwie karty nie zawierają żadnej. Jest to miara kompletności dokumentacji, nie odsetek dzieci z zaburzeniami rozwoju. W kolejnej karcie opisz pytanie o kontekst, preferowaną formę rozmowy i właściwego adresata pytania. Nie przeprowadzaj zadań rozwojowych na osobach.
@@ -89,3 +104,5 @@ Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Nie ocenia
 EN, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukcji instrumentów przesiewowych.
 
 6. Schlichte-Seaberg L, Vangala S, Porras-Javier L i wsp. Shared Understanding Between Parents and Clinicians Regarding Developmental Screening and Referrals. Acad Pediatr. 2026;26(2):103121. [PMID 40789368](https://pubmed.ncbi.nlm.nih.gov/40789368/), DOI 10.1016/j.acap.2025.103121. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+7. Sheldrick RC, Neger EN, Perrin EC. Concerns about development, behavior, and learning among parents seeking pediatric care. J Dev Behav Pediatr. 2012;33(2):156–160. [PMID 22183104](https://pubmed.ncbi.nlm.nih.gov/22183104/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3272101/), DOI 10.1097/DBP.0b013e3182420f4a. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
