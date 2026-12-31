@@ -55,6 +55,25 @@ Utwórz fikcyjną kartę konsultacji: cel i uzasadnienie, źródło dowodów, pr
 | Osoba odczuwa przymus śledzenia każdej zmiany sygnału | Wstrzymaj proponowane ćwiczenie, omów potrzebę wsparcia klinicznego. |
 | Nie wiadomo, kto ma dostęp do zapisu | Nie przekazuj danych do czasu wyjaśnienia zasad ochrony informacji. |
 
+## 6.1. Pracownia IV — zmiana przed i po a porównanie grup
+
+W randomizowanej próbie Schönenberga i wsp. [4] 118 dorosłych z ADHD przydzielono do trzech grup: neurofeedbacku, procedury pozorowanej i terapii metapoznawczej. Analiza objęła łącznie 113 uczestników. Autorzy odnotowali poprawę zgłaszanych objawów w przebiegu obserwacji, ale nie wykazali przewagi neurofeedbacku nad porównywanymi warunkami. Przedział ufności różnicy między neurofeedbackiem a procedurą pozorowaną obejmował zero. Brak wykazanej przewagi nie jest automatycznie formalnym dowodem równoważności. Wynik dotyczy określonej populacji, protokołu, miary i warunków badania; nie uogólniamy go na wszystkie zastosowania biofeedbacku. W ćwiczeniu nie odtwarzamy protokołu i nie wykorzystujemy procedury pozorowanej na uczestnikach.
+
+![Cztery pola opisu biofeedbacku](media/70_01_cztery_pola_opisu_biofeedbacku.svg)
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| BF1 | Poprawa w jednej grupie nazwana przewagą nad kontrolą. | Porównaj grupy odrębnie. |
+| BF2 | Brak istotnej różnicy uznano za dowód identyczności. | Rozróżnij pytanie o przewagę i równoważność. |
+| BF3 | Włączonych do analizy utożsamiono z całą rekrutacją. | Sprawdź mianownik etapu. |
+| BF4 | Wynik objawowy utożsamiono ze zmianą sygnału EEG. | Rozdziel miary. |
+| BF5 | Wynik u dorosłych rozszerzono na dzieci. | Zachowaj zakres badania. |
+| BF6 | Wynik badania ma zastąpić leczenie rzeczywistej osoby. | Nie dokonuj takiej zmiany. |
+
+**Warsztat:** 113/118 ≈ 95,8% osób przydzielonych do grup uwzględniono w analizie zdefiniowanej w publikacji. Nie jest to odsetek poprawy. W modelowym zadaniu edukacyjnym dwie grupy zwiększają średni wynik kompletności kart o trzy punkty. Poprawa zachodzi w obu; sama zmiana nie dowodzi przewagi jednego sposobu pracy. Sporządź metrykę populacji, punktu końcowego, rodzaju porównania i niewiadomej. Nie stosuj klinicznego EEG, nie oceniaj stanu zdrowia uczestników i nie modyfikuj terapii.
+
+[Interaktywny H5P](h5p/70_01_cztery_pola_opisu_biofeedbacku.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Odpowiednik tekstowy: BF1–BF6. Pakiet content-only do pilotażu w Moodle; cel rozbudowy 2500–3500 słów.
+
 ## 7. Karta wyników i ocena
 
 Data | sygnał i jednostka | jakość | powód nieinterpretowania | kontekst | cel funkcjonalny | ograniczenie | dalsza konsultacja. Punktacja 12: poprawne rozróżnienia 2, rozpoznanie jakości 2, rachunki 3, ocena dowodów 2, prywatność 1, bezpieczne skierowanie 2. Krytyczny błąd: diagnoza na podstawie pojedynczego wykresu albo obietnica zastąpienia terapii.
@@ -64,6 +83,6 @@ Data | sygnał i jednostka | jakość | powód nieinterpretowania | kontekst | c
 1. NCCIH. Headaches: What You Need To Know. [NIH](https://www.nccih.nih.gov/health/headaches-what-you-need-to-know).
 2. NCCIH. ADHD and Complementary Health Approaches: What the Science Says. [NIH](https://www.nccih.nih.gov/health/providers/digest/adhd-and-complementary-health-approaches-science).
 3. Neurofeedback for Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-Analysis. [PubMed PMID 39661381](https://pubmed.ncbi.nlm.nih.gov/39661381/).
-4. Neurofeedback, sham neurofeedback, and cognitive-behavioural group therapy in adults with attention deficit hyperactivity disorder: a triple-blind, randomised, controlled trial. [PubMed PMID 28803030](https://pubmed.ncbi.nlm.nih.gov/28803030/).
+4. Schönenberg M i wsp. Neurofeedback, sham neurofeedback, and cognitive-behavioural group therapy in adults with attention deficit hyperactivity disorder: a triple-blind, randomised, controlled trial. [PubMed PMID 28803030](https://pubmed.ncbi.nlm.nih.gov/28803030/), DOI 10.1016/S2215-0366(17)30291-2. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 Recenzja kliniczna i próbny import Moodle pozostają otwarte.
