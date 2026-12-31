@@ -86,6 +86,25 @@ flowchart TD
 
 Opis alternatywny: nazwa produktu, etykieta i przeznaczenie, obserwowany stan, fakt lub brak informacji, przekazanie odpowiedzialnej osobie.
 
+## 6A. Pracownia językowa: liczba sztuk a ilość materiału
+
+W angielskim rzeczowniki policzalne, takie jak *pad* i *pack*, można łączyć bezpośrednio z liczebnikiem. Natomiast *equipment* i *information* w typowym użyciu są niepoliczalne [5]. Jeżeli chcemy policzyć elementy wyposażenia, wskazujemy jednostkę, np. *three items of equipment*. Różnica ma praktyczne znaczenie w formularzu: „three packs” nie mówi jeszcze, ile podkładów zawierają opakowania. Pytanie *How many pads are listed?* dotyczy sztuk, a *How much information is missing?* ilości informacji.
+
+| Karta | Dane modelowe | Wzorcowa odpowiedź |
+|---|---|---|
+| Q1 | W wykazie są cztery podkłady. | Four pads are listed. |
+| Q2 | Dwie pozycje wyposażenia bez numeru. | Two items of equipment have no recorded number. |
+| Q3 | Trzy opakowania po 15 sztuk, jedno po 20. | The labels indicate 65 pads in four packs. |
+| Q4 | Brak informacji o podkładzie C. | Information about pad C is missing. |
+| Q5 | Zamówiono osiem opakowań, dostawę zapisano jako pięć. | Eight packs were ordered; five are recorded as delivered. |
+| Q6 | Opis zawiera dwa niejasne zdania. | Two statements in the description need clarification. |
+
+**Ćwiczenie A – sprawdzenie jednostek.** Dla Q3 oblicz 3 × 15 + 20 = 65. Kto powie „four pads”, pomyli opakowania ze sztukami. Dla Q5 różnica między zamówieniem i zapisaną dostawą wynosi trzy opakowania. Bez informacji o liczbie sztuk w opakowaniu nie można obliczyć brakującej liczby podkładów. Zapisz oba wyniki po angielsku, uwzględniając źródło danych.
+
+**Ćwiczenie B – korekta językowa.** Zmień *two equipments* na *two items of equipment*, a *three informations* na *three pieces of information* albo *three statements*, zależnie od kontekstu. W zdaniu *How much packs?* zastosuj *How many packs?*. Prowadzący ocenia zgodność gramatyczną osobno od poprawności rachunku. Na koniec partner przedstawia jedno zdanie z celowo brakującą jednostką. Osoba odpowiadająca nie zgaduje, tylko pyta: *Do you mean packs or individual pads?*
+
+Karty są fikcyjnymi zapisami do nauki języka, nie oceną stanu wyposażenia ani zaleceniem jego użycia.
+
 ## 7. H5P i samoocena
 
 [Otwórz interaktywny H5P](07_02_04_cztery_pola_opisu_podkladu.h5p): trzy pytania w języku angielskim z wyjaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: słowniczek, tabele A–C oraz karty DP1–DP6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta.
@@ -98,6 +117,8 @@ Po dwa punkty za poprawną nazwę, rozróżnienie właściwości, rzeczywisty st
 2. Cambridge Dictionary. [Single-use](https://dictionary.cambridge.org/dictionary/english/single-use), [disposable](https://dictionary.cambridge.org/dictionary/english/disposable), EN, odczyt 31.12.2026.
 3. CDC. [Core Infection Prevention and Control Practices](https://www.cdc.gov/infection-control/hcp/core-practices/index.html), EN, odczyt 31.12.2026.
 4. CDC. [Recommendations for Environmental Infection Control](https://www.cdc.gov/infection-control/hcp/environmental-control/recommendations.html), EN, odczyt 31.12.2026.
+
+5. Cambridge English Grammar Today. [Nouns: countable and uncountable](https://dictionary.cambridge.org/grammar/british-grammar/nouns-uncountable-and-countable), EN, odczyt 31.12.2026.
 
 Parafrazy, przykłady, karty i grafika autorskie; bez reprodukcji definicji lub etykiet producentów. Źródła CDC dotyczą kontekstu amerykańskiego i nie stanowią wykładni polskich przepisów.
 
