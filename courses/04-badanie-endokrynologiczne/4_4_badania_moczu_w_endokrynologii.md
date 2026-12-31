@@ -1554,4 +1554,19 @@ Uczestnik powinien:
 
 ---
 
+## Pracownia dodatkowa — przewidywane wydalanie a pomiar
+
+W brazylijskim badaniu przekrojowym 978 dorosłych [PMID 43146404](https://pubmed.ncbi.nlm.nih.gov/43146404/) zestawiono zmierzone wydalanie kreatyniny z ośmioma równaniami predykcyjnymi. Najwyższy współczynnik zgodności Lina (CCC) w tym porównaniu wyniósł 0,683; wszystkie równania wykazywały szerokie granice zgodności i istotną skalę błędów indywidualnych. Autorzy odróżnili przydatność możliwego oszacowania na poziomie populacji od wymienności z pomiarem u konkretnej osoby. Przegląd systematyczny [PMID 26726000](https://pubmed.ncbi.nlm.nih.gov/26726000/) wykazał ograniczenia metod oceny kompletności dobowych zbiórek, w tym opartych na kreatyninie. Modelowy wynik nie jest dowodem kompletności zbiórki. Nie wyznaczamy tu progów ani korekt indywidualnych wyników klinicznych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| KR7 | Osiem równań nazwano ośmioma osobami. | Rozdziel metody i uczestników. |
+| KR8 | CCC 0,683 nazwano odsetkiem prawidłowych próbek. | Zachowaj znaczenie współczynnika. |
+| KR9 | Zbliżoną średnią uznano za pełną zgodność indywidualną. | Sprawdź również rozrzut różnic. |
+| KR10 | Przewidywane wydalanie opisano jako zmierzone. | Zachowaj źródło i rodzaj wartości. |
+| KR11 | Brak danych o zbiórce dopisano na podstawie równania. | Oznacz ograniczenie i właściwego adresata pytania. |
+| KR12 | Realne zagrożenie ma czekać na rachunek. | Natychmiast wezwać właściwą pomoc. |
+
+**Ćwiczenie:** dwie fikcyjne serie A=(10,20,30) i B=(20,20,20) mają średnią 20, lecz różnice par wynoszą +10, 0 i −10. To dane umowne: równe średnie nie oznaczają zgodności poszczególnych pomiarów. Oznacz metodę, jednostkę, okres i status. [H5P — cztery pola kreatyninurii](h5p/04_04_cztery_pola_kreatyninurii.h5p) zachowany. Źródła EN, odczyt abstraktów 31.12.2026; recenzja kliniczna i import Moodle otwarte.
+
 **Koniec rozdziału 4.4. Badania moczu w endokrynologii.**
