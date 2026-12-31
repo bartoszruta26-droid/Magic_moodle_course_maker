@@ -1438,3 +1438,19 @@ Pracujemy na syntetycznych raportach. Na karcie A wpisano kategorię ACR i wymia
 Po dwa punkty za kartę i cztery za wskazanie pochodzenia i granic informacji. [H5P — cztery pola opisu USG](h5p/05_02_cztery_pola_opisu_usg.h5p): klikalna plansza, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia, trzy zadania i indywidualne objaśnienia. Tekstowa alternatywa: tabela. Pakiet content-only; pilotaż i renderowanie Moodle wymagają testu.
 
 Źródło: ACR, [TI-RADS FAQ, 111, 115–116](https://radssupport.acr.org/support/solutions/articles/11000071474-acr-ti-rads-faq), EN. Odczyt 28.12.2026, odsyłacz bez reprodukcji dokumentu.
+
+## 33. Pracownia porównywania opisów USG — zgodność między oceniającymi
+
+Metaanaliza [Systematic Review and Meta-Analysis of American College of Radiology TI-RADS Inter-Reader Reliability for Risk Stratification of Thyroid Nodules](https://pubmed.ncbi.nlm.nih.gov/35646667/) (2022, PMID 35646667, odczyt abstraktu 31.12.2026) objęła 13 badań i 5238 guzków. Zgodność oceniających zależała od cechy: dla składu autorzy podali κ=0,58 (95% CI 0,53–0,63), dla brzegów κ=0,34 (95% CI 0,24–0,44). Ogólna zgodność klasyfikacji była umiarkowana. Kappa jest miarą zgodności skorygowanej o zgodność oczekiwaną przypadkowo w przyjętym modelu, nie odsetkiem prawidłowych rozpoznań. Wyniki zbiorcze nie rozstrzygają, który opis konkretnej zmiany jest poprawny.
+
+| Karta | Fikcyjny zapis | Rozwiązanie |
+|---|---|---|
+| UZ7 | Kappa 0,34 opisano jako 34% przypadków raka. | Rozdziel miarę zgodności od częstości choroby. |
+| UZ8 | Dwa opisy różnią się oceną brzegów. | Zachowaj oba i wskaż potrzebę uzgodnienia przez uprawnionego specjalistę. |
+| UZ9 | 5238 guzków nazwano 5238 pacjentami. | Zachowaj jednostkę analizy podaną w pracy. |
+| UZ10 | Kategorie z odmiennych systemów zapisano jako identyczny wynik. | Ujawnij system i jego wersję. |
+| UZ11 | Przedział ufności zastąpiono pojedynczym odsetkiem pewności. | Zachowaj oszacowanie i przedział. |
+| UZ12 | Przy nagłym ciężkim pogorszeniu planuje się porównywanie raportów. | Nie opóźniaj właściwej pomocy; w faktycznym zagrożeniu 112/999. |
+
+**Ćwiczenie:** na 20 syntetycznych parach opisów 15 przypisano do tej samej kategorii; surowa zgodność wynosi 75%. Bez rozkładu poszczególnych kategorii nie wyliczymy kappa. Należy odnotować, czy obie oceny dotyczą tego samego obrazu, zmiany, skali i wersji klasyfikacji. Pracujemy na tekstach fikcyjnych, nie oceniamy obrazów pacjentów i nie podejmujemy decyzji o procedurach. Niezależna recenzja kliniczna pozostaje wymagana.
+
