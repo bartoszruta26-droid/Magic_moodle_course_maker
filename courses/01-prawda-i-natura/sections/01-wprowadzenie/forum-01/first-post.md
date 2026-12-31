@@ -56,7 +56,7 @@ Katechizm Kościoła Katolickiego w nr 2488–2492 [1] odróżnia szacunek dla p
 
 Wybierz kartę albo wymyśl własny bezpieczny przykład, bez rozpowszechniania danych innych osób. W co najmniej 150 słowach przedstaw sytuację, własne rozumowanie, uzasadnienie oraz jedno pytanie otwarte. W dwóch komentarzach wskaż, co rozumiesz z argumentu rozmówcy, z czym się zgadzasz lub nie zgadzasz i dlaczego. Nie przypisuj mu poglądów, których nie wyraził. W przypadku niepewności co do faktu poproś o źródło. Nie wymagamy osobistych zwierzeń, ujawniania historii rodzinnej, zdrowotnej ani przekonań religijnych. Forum nie jest z definicji publiczne: dostęp zależy od konfiguracji i ról Moodle.
 
-[H5P: cztery pola dialogu o prawdzie](h5p/cztery_pola_dialogu.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: PD1–PD6. To dobrowolny materiał przygotowawczy, nie dodatkowe kryterium zaliczenia. Pakiet content-only wymaga sprawdzenia bibliotek, renderowania oraz dostępności w Moodle.
+[H5P: cztery pola dialogu o prawdzie](h5p/cztery_pola_dialogu.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: PD1–PD24. To dobrowolny materiał przygotowawczy, nie dodatkowe kryterium zaliczenia. Pakiet content-only wymaga sprawdzenia bibliotek, renderowania oraz dostępności w Moodle.
 
 ## Pracownia II: weryfikacja wiadomości i odpowiedzialna korekta
 
@@ -89,6 +89,21 @@ W *Fratelli tutti* 198–203 [4] Franciszek przedstawia dialog jako praktykę s�
 
 **Próba odpowiedzi:** „Zgadzamy się, że nie wolno wprowadzać ludzi w błąd. Różnimy się w ocenie proponowanego sposobu sprawdzenia informacji. Czy możemy najpierw ustalić źródło i dopiero potem porównać rozwiązania?” Zastanów się, jak zachować własne stanowisko bez przypisywania rozmówcy złej woli. Ćwiczenie jest przygotowaniem do istniejącego zadania forum, nie zmienia terminów ani ocen. H5P pozostaje powiązany.
 
+## Pracownia IV: prawda i godność jako podstawa wspólnej decyzji
+
+W *Fratelli tutti* 206–208 [5] Franciszek wiąże poszukiwanie trwałych podstaw moralnych z szacunkiem dla godności człowieka i sprzeciwem wobec manipulowania prawdą dla doraźnej korzyści. Dla dyskusji o prawdzie oznacza to potrzebę odróżnienia faktów empirycznych, ocen moralnych i wspólnego działania. Głos większości nie rozstrzyga prawdziwości faktu, a troska o prawdę nie uprawnia do poniżania osoby. W ćwiczeniu nie wymagamy osobistych deklaracji ani ujawniania prywatnych sporów.
+
+| Karta | Fikcyjna sytuacja | Kierunek analizy |
+|---|---|---|
+| PD19 | Wygoda grupy ma usprawiedliwić przeinaczenie danych. | Oddziel korzyść i prawdziwość twierdzenia. |
+| PD20 | Głosowanie uznano za dowód istnienia faktu. | Poproś o niezależne uzasadnienie. |
+| PD21 | Odmienne zdanie nazwano utratą godności. | Oddziel osobę od argumentu. |
+| PD22 | Ogólną zasadę przedstawiono bez uwzględnienia okoliczności. | Ustal przedmiot i zakres zastosowania. |
+| PD23 | Uczestnika proszono o ujawnienie prywatnej krzywdy. | Wybierz fikcyjny wariant. |
+| PD24 | Grupa nie uzgodniła wszystkich ocen. | Wskaż kwestię otwartą i możliwy zakres współpracy. |
+
+**Próba odpowiedzi:** wskaż w fikcyjnym sporze jeden fakt do sprawdzenia, jedną zasadę moralną i jedno możliwe wspólne działanie. Dopisz życzliwe pytanie, które nie zakłada intencji rozmówcy. Karty są materiałem przygotowawczym, nie nowym warunkiem zaliczenia forum.
+
 ## Źródła
 
 1. KKK 2488–2492, [Respect for the Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), EN, odczyt 30.12.2026.
@@ -97,6 +112,8 @@ W *Fratelli tutti* 198–203 [4] Franciszek przedstawia dialog jako praktykę s�
 3. Franciszek. [Orędzie na LII Światowy Dzień Środków Społecznego Przekazu](https://www.vatican.va/content/francesco/pl/messages/communications/documents/papa-francesco_20180124_messaggio-comunicazioni-sociali.html), 24.01.2018, PL; [wersja EN](https://www.vatican.va/content/francesco/en/messages/communications/documents/papa-francesco_20180124_messaggio-comunicazioni-sociali.html), odczyt 30.12.2026. Parafraza i autorskie przykłady.
 
 4. Franciszek. *Fratelli tutti*, nr 198–203. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze fikcyjne.
+
+5. Franciszek. [Fratelli tutti, nr 206–208](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 Karty autorskie; nie zmieniono terminów, minimum słów ani liczby komentarzy. Recenzja teologiczna i pedagogiczna oraz test Moodle pozostają otwarte.
 
