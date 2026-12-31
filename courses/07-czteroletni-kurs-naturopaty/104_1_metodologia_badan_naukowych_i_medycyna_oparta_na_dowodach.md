@@ -107,7 +107,7 @@ CONSORT 2025, punkt 14 [5], wymaga opisania wcześniej określonych wyników gł
 
 **Ćwiczenie:** fikcyjne pary wyników A: (2,4), (5,6), (7,7). Średnia wartości końcowych wynosi 17/3 ≈ 5,67, natomiast średnia zmian 3/3 = 1. Obliczenia mają różne znaczenie. Przygotuj cztery pola metryki wyniku, wskaż dane brakujące i zapisz zakres wniosku.
 
-[H5P — cztery pola opisu badania](h5p/104_01_cztery_pola_opisu_badania.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: karty EB1–EB18. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola opisu badania](h5p/104_01_cztery_pola_opisu_badania.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: karty EB1–EB24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 ## 9. Pracownia E — ślad zmian protokołu i analizy
 
@@ -126,7 +126,7 @@ CONSORT 2025, punkt 10 [7], wymaga opisania istotnych zmian w badaniu po jego ro
 
 ## 10. Pracownia F — dostęp do protokołu i planu analizy statystycznej
 
-Punkt 5 CONSORT 2025 [8] dotyczy wskazania miejsca, w którym czytelnik może uzyskać protokół badania oraz plan analizy statystycznej. Plan może stanowić odrębny dokument albo część protokołu. Dostęp do publikacji wyników nie zawsze zapewnia dostęp do tych dokumentów. W audycie należy porównać zakres, datę, wersję i sposób udostępnienia, odróżniając rejestrację badania od pełnego protokołu. Sam fakt opublikowania dokumentów nie dowodzi, że metody były właściwe ani że plan nie był później zmieniany.
+Punkt 3 CONSORT 2025 [8] dotyczy wskazania miejsca, w którym czytelnik może uzyskać protokół badania oraz plan analizy statystycznej. Plan może stanowić odrębny dokument albo część protokołu. Dostęp do publikacji wyników nie zawsze zapewnia dostęp do tych dokumentów. W audycie należy porównać zakres, datę, wersję i sposób udostępnienia, odróżniając rejestrację badania od pełnego protokołu. Sam fakt opublikowania dokumentów nie dowodzi, że metody były właściwe ani że plan nie był później zmieniany.
 
 | Karta | Materiał modelowy | Odpowiedź wzorcowa |
 |---|---|---|
@@ -138,6 +138,21 @@ Punkt 5 CONSORT 2025 [8] dotyczy wskazania miejsca, w którym czytelnik może uz
 | EB18 | Uczestnika proszono o rzeczywiste dane pacjentów do audytu. | Użyj wyłącznie syntetycznych dokumentów. |
 
 **Warsztat:** przygotuj cztery fikcyjne dossier. W trzech dostępny jest protokół, w dwóch plan analizy, a w jednym oba. Kompletność obu dokumentów wynosi 25%; dostępność przynajmniej jednego wynosi 100%. Nie są to odsetki prawidłowych metod. Zadbaj o identyfikator dokumentu, datę, wersję oraz status dostępu. H5P pozostaje powiązany.
+
+## 11. Pracownia G — udostępnianie danych, słownika i kodu
+
+Punkt 4 CONSORT 2025 [9] dotyczy informacji o możliwości dostępu do danych indywidualnych pozbawionych identyfikatorów, słownika danych, kodu statystycznego i innych materiałów. Odpowiadająca temu zasada planowania dostępu jest opisana w punkcie 6 SPIRIT 2025 [10]. Rozróżnienie jest ważne: protokół może zapowiadać udostępnienie, podczas gdy raport powinien wskazywać rzeczywisty sposób dostępu. Warunki dostępu mogą być uzasadnione ochroną informacji, ograniczeniami zgody i ryzykiem ponownej identyfikacji uczestników. Przejrzystość nie oznacza obowiązku publicznego ujawniania prywatnych danych ani automatycznego potwierdzenia wyników.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| EB19 | Zapowiedź udostępnienia nazwano zrealizowanym dostępem. | Rozdziel plan i status. |
+| EB20 | Plik danych nie zawiera słownika. | Zapisz brak definicji zmiennych. |
+| EB21 | Kod analizy przedstawiono jako dowód wykonania replikacji. | Potrzebny jest niezależnie potwierdzony wynik. |
+| EB22 | Dostęp warunkowy nazwano dostępem publicznym. | Zachowaj zasady dostępu. |
+| EB23 | Usunięcie nazwy osoby uznano za gwarancję anonimowości. | Uwzględnij ryzyko ponownej identyfikacji. |
+| EB24 | W ćwiczeniu proponuje się publikację rzeczywistych danych. | Użyj wyłącznie danych syntetycznych. |
+
+**Warsztat:** z 12 fikcyjnych dossier siedem zawiera słownik, osiem kod, pięć oba. Oba: 41,7%, przynajmniej jedno: 83,3%. To kompletność materiałów, nie wskaźnik poprawności analiz. Ustal sposób dostępu, wersję, warunki i ograniczenia, bez prób dostępu do rzeczywistych danych. H5P pozostaje powiązany.
 
 ## Piśmiennictwo
 
@@ -151,6 +166,9 @@ Punkt 5 CONSORT 2025 [8] dotyczy wskazania miejsca, w którym czytelnik może uz
 
 7. CONSORT 2025. [Item 10: Changes to trial protocol](https://www.consort-spirit.org/item10-changestotrialprotocol). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
-8. CONSORT 2025. [Item 5: Access to protocol](https://www.consort-spirit.org/item5-accesstoprotocol). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+8. CONSORT 2025. [Item 3: Access to trial protocol](https://www.consort-spirit.org/item3-accesstotrialprotocol). EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. CONSORT 2025. [Item 4: Data sharing](https://www.consort-spirit.org/item4-datasharing); [lista kontrolna CONSORT 2025](https://www.bmj.com/content/389/bmj-2024-081123).
+10. SPIRIT 2025. [Item 6: Data sharing](https://www.consort-spirit.org/item6-datasharing). EN, odczyt 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny. Uściślono w pracowni F numer punktu CONSORT według oficjalnej listy.
 
 **Status:** opracowanie praktyczne do niezależnego audytu metodologicznego i importu Moodle.
