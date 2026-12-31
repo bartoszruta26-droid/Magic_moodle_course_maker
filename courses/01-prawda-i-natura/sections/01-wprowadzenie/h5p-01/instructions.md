@@ -82,3 +82,19 @@ C. Usunąć wszystkie informacje o ograniczeniach. — Niepoprawna. Ograniczenia
 ## Dodatkowy moduł – sześć decyzji prawa naturalnego
 
 [Sześć decyzji](szesc_decyzji_prawa_naturalnego.h5p) zachowuje infografikę, animację, wybierane etapy oraz sześć pytań; 18 objaśnień rozwinięto osobno. Na podstawie [KKK 1951–1952](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1.html) oraz [1954–1960](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html) rozdzielamy moralne uzasadnienie, treść norm, kompetencję, źródło i odpowiedzialność za praktyczne skutki. Wariant tekstowy: zaproponuj odpowiedź na sześć sytuacji: korzystny błąd, nierówne kryterium, sprzeczny termin, utożsamienie osądu z prawem, presja ujawnienia przekonań oraz zagrożenie dla pojedynczej osoby. Nie twórz rzeczywistych decyzji prawnych, nie wymuszaj zwierzeń, nie oceniaj sumienia. Zachowano klucz, punktację i siedem pozostałych zasobów pakietu; kontrola CRC. Źródła odczytano 29.12.2026. Recenzja, renderowanie i import do Moodle otwarte.
+
+## Pracownia odbioru H5P — równa możliwość wykonania zadania
+
+Przy ocenie argumentacji istotne jest, aby sposób korzystania z interakcji nie uniemożliwiał przedstawienia odpowiedzi. WCAG 2.2, kryteria 2.1.1, 2.1.2 i 2.4.7, określają dostępność funkcji klawiaturą, możliwość opuszczenia komponentu i widoczność wskaźnika skupienia. [W3C: WCAG 2.2](https://www.w3.org/TR/WCAG22/), odczyt 31.12.2026. Alternatywa tekstowa pozwala przećwiczyć tę samą decyzję bez animacji, lecz nie stanowi dowodu, że właściwa interakcja H5P spełnia wszystkie kryteria dostępności.
+
+| Karta | Modelowy problem | Kierunek poprawy projektu |
+|---|---|---|
+| PH1 | Interaktywny punkt otwiera się wyłącznie wskaźnikiem myszy. | Zaplanuj sprawdzenie obsługi klawiaturą. |
+| PH2 | Po wejściu do planszy nie można jej opuścić klawiszami. | Zaplanuj próbę wyjścia i powrotu do strony. |
+| PH3 | Nie widać elementu, na którym skupiona jest klawiatura. | Sprawdź widoczność fokusu. |
+| PH4 | Poprawną odpowiedź wyróżnia jedynie kolor. | Zapewnij równoważne tekstowe objaśnienie. |
+| PH5 | Wariant tekstowy zmienia poprawną odpowiedź. | Uzgodnij sens zadania i informację zwrotną. |
+| PH6 | Odczyt archiwum ZIP uznano za test dostępności. | Oddziel kontrolę pakietu i próbę renderowania. |
+
+**Ćwiczenie:** porównaj tekstową odpowiedź na wybraną tezę z odpowiednim pytaniem H5P. Oceń równoważność celu, wyboru i objaśnienia, bez oceniania światopoglądu. Przy przyszłym pilotażu odnotuj środowisko, czynność, oczekiwanie i wynik. Nie zmieniaj punktacji ani konfiguracji Moodle. Pakiety zachowane; audyt dostępności pozostaje otwarty.
+
