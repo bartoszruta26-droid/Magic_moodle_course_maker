@@ -1241,6 +1241,8 @@ D. zastępowanie badań laboratoryjnych obrazowaniem
 
 11. Desgagnés N, King JA, Kline GA, Seiden-Long I, Leung AA. Use of Albumin-Adjusted Calcium Measurements in Clinical Practice. JAMA Netw Open. 2025. doi:10.1001/jamanetworkopen.2024.55251. [PubMed PMID 39836424](https://pubmed.ncbi.nlm.nih.gov/39836424/), EN, odczyt 28.12.2026.
 
+12. Gauci C i wsp. Pitfalls of measuring total blood calcium in patients with CKD. J Am Soc Nephrol. 2008. [PMID 18400941](https://pubmed.ncbi.nlm.nih.gov/18400941/), DOI 10.1681/ASN.2007040449. Odczyt 01.01.2027.
+
 ## 30. Uwagi o aktualizacji treści
 
 Wytyczne mogą być aktualizowane, a zakresy referencyjne i algorytmy różnią się między laboratoriami i populacjami. Przed wykorzystaniem materiału w praktyce należy sprawdzić najnowsze dokumenty towarzystw naukowych, charakterystykę stosowanych testów, polskie zalecenia i procedury placówki. Szczególnie ważne jest odróżnienie zaleceń dotyczących profilaktyki w populacji ogólnej od diagnostyki i leczenia pacjenta z potwierdzonym zaburzeniem gospodarki wapniowo-fosforanowej.
@@ -1269,3 +1271,20 @@ Badanie przekrojowe Desgagnés i wsp. [11] z Alberty objęło 22 658 dorosłych,
 Dla dwóch fikcyjnych raportów zapisz, jaka metoda została użyta, czy wynik jest pomiarem czy obliczeniem, jaki jest zakres odniesienia i czego nadal nie wiadomo. Nie wykonujemy badań, nie pobieramy próbek ani nie rozstrzygamy leczenia. Oceniana jest poprawność rachunku i interpretacji literatury.
 
 [H5P: cztery pola opisu wapnia](h5p/06_05_cztery_pola_opisu_wapnia.h5p) — klikalna plansza, cztery etapy i animacja z tekstową alternatywą: metoda → typ wyniku → zakres → ograniczenia. Trzy zadania z feedbackiem, do pilotażu Moodle.
+
+## 32. Pracownia porównawcza: czynność nerek i ograniczenia obliczenia
+
+Gauci i wsp. [12] ocenili zgodność klasyfikacji wapnia całkowitego, zarówno nieskorygowanego, jak i skorygowanego względem albuminy, z oznaczeniem wapnia zjonizowanego w grupie 691 osób z przewlekłą chorobą nerek w stadiach 3–5. W tej kohorcie zgodność obu sposobów klasyfikacji z wynikiem odniesienia była ograniczona, a korekta względem albuminy nie poprawiła przewidywania wyniku zjonizowanego. Autorzy opisali dodatkowe powiązania błędnej klasyfikacji z parametrami metabolicznymi. Jest to badanie określonej populacji, nie uniwersalny przelicznik ani zalecenie samodzielnych zmian leczenia. Warto rozdzielać metrykę laboratorium, warunki kliniczne i typ wyniku.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| WP7 | Wynik dotyczy CKD 3–5, a opisano go jako wynik populacji zdrowej. | Zachowaj dobór kohorty. |
+| WP8 | Obliczenie nazwano pomiarem. | Rozróżnij rodzaj wyniku. |
+| WP9 | Uznano, że uwzględnienie albuminy automatycznie rozwiązuje wszystkie problemy. | Sprawdź dowód i ograniczenie metody. |
+| WP10 | Brak informacji o jednostce zastąpiono domysłem. | Oznacz lukę. |
+| WP11 | Różnicę klasyfikacji uznano za wynik leczenia. | Oddziel zgodność metod i efekt kliniczny. |
+| WP12 | Realne zagrożenie ma czekać na obliczony wynik. | Natychmiast uzyskaj właściwą pomoc. |
+
+**Warsztat:** fikcyjny zbiór 20 neutralnych kart zawiera 15 zgodnych oznaczeń w trzech umownych kategoriach. Zgodność wynosi 75%, jednak bez odrębnych liczników nie znamy czułości dla żadnej kategorii. Zapisz metrykę źródła, rodzaju wyniku, populacji i granicy wniosku. Nie są to dane laboratoryjne, nie obliczamy korekt klinicznych i nie ustalamy postępowania.
+
+Źródło: Gauci C i wsp. Pitfalls of measuring total blood calcium in patients with CKD. J Am Soc Nephrol. 2008. [PMID 18400941](https://pubmed.ncbi.nlm.nih.gov/18400941/), DOI 10.1681/ASN.2007040449. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. H5P zachowany; niezależna recenzja kliniczna i import Moodle otwarte.
