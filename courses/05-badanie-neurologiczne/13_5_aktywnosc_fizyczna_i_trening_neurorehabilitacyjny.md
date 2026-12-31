@@ -1299,3 +1299,21 @@ W modelowym audycie oceniamy za każdą kartę poprawny mianownik, rozdzielenie 
 
 - Hoffmann TC, et al. Better reporting of interventions: TIDieR checklist and guide. BMJ. 2014;348:g1687. https://doi.org/10.1136/bmj.g1687
 - Slade SC, Dionne CE, Underwood M, Buchbinder R. Consensus on Exercise Reporting Template (CERT): Explanation and Elaboration Statement. Br J Sports Med. 2016;50:1428–1437. https://doi.org/10.1136/bjsports-2016-096651
+
+## 29. Pracownia krytycznego czytania badań — ukończenie programu i realizacja sesji
+
+Przegląd zakresowy [Adherence to exercise rehabilitation programmes in stroke survivors](https://pubmed.ncbi.nlm.nih.gov/41098374/) (PMID 41098374; odczyt abstraktu 31.12.2026) uwzględnił 37 raportów badań i 1347 uczestników po udarze. W 29 raportach opisano ukończenie interwencji przez uczestników; w 16 można było ustalić informacje o realizacji poszczególnych sesji, a w 12 z tych 16 oceniano frekwencję. Tylko jedna praca oceniała realizację ćwiczeń po okresie interwencji, według definicji autorów. Różne sposoby operacjonalizacji uczestnictwa ograniczają porównania raportowanych wskaźników. Liczba publikacji nie jest liczbą osób uczestniczących w treningu.
+
+### Sześć kart do analizy
+
+| Karta | Materiał fikcyjny | Rozwiązanie |
+|---|---|---|
+| R7 | 29/37 raportów opisano jako 78% wszystkich uczestników. | Mianownikiem są raporty. |
+| R8 | Ukończenie programu nazwano wykonaniem wszystkich sesji. | Rozdziel miary realizacji. |
+| R9 | Frekwencja została utożsamiona z wykonaniem ćwiczeń w ustalony sposób. | Podaj, co udokumentowano. |
+| R10 | Brak danych po interwencji nazwano brakiem aktywności. | Zapisz status nieustalony. |
+| R11 | Wyższa frekwencja została uznana za wynik poprawy funkcji. | Odróżnij proces i rezultat. |
+| R12 | W realnym nagłym zagrożeniu oczekuje się na wyliczenie wskaźnika. | Nie opóźniaj właściwej pomocy; 112/999. |
+
+**Rachunek dokumentacyjny:** 16/37 ≈ 43,2%, natomiast 12/16 = 75%. Pierwszy odsetek dotyczy raportów z informacją o sesjach w całym zbiorze, drugi raportów wykorzystujących frekwencję w tej podgrupie. Nie informują o tolerancji, bezpieczeństwie ani skuteczności ćwiczeń u danej osoby. Własny model zapisu zawiera odrębne pola planu, uczestnictwa, zmian programu oraz wyniku, z uzasadnieniem każdego mianownika. Nie wykonujemy żadnej próby wysiłkowej ani nie dobieramy obciążenia. Recenzja neurologiczna i fizjoterapeutyczna otwarta.
+
