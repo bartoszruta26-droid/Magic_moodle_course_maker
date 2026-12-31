@@ -79,9 +79,24 @@ Artykuł 22 ustawy o dozorze technicznym [4] rozróżnia między innymi kwalifik
 
 **Warsztat:** fikcyjny wykaz obejmuje 12 rekordów; osiem ma pole zakresu, dziewięć datę, sześć oba pola. Kompletność obu wynosi 50%; co najmniej jednego 11/12, czyli 91,7%. Nie obliczamy odsetka osób z ważnymi kwalifikacjami, bo nie zweryfikowano dokumentów. Uczestnik sporządza neutralną listę braków i wskazuje uprawnionego odbiorcę, bez używania prawdziwych danych osobowych. To analiza dokumentacyjna, nie procedura obsługi, naprawy ani kontroli technicznej.
 
+## 5B. Stanowisko E — wstrzymanie eksploatacji i rozróżnienie decyzji
+
+Artykuł 18 ustawy o dozorze technicznym [5] przewiduje decyzje właściwego organu dotyczące wstrzymania eksploatacji, a w określonych przypadkach również wycofania urządzenia z obrotu oraz wstrzymania jego wytwarzania. Ponowne dopuszczenie podlega właściwym zasadom określonym w ustawie. Wewnętrzne organizacyjne wstrzymanie pracy ze względu na zagrożenie różni się od decyzji jednostki dozoru; jedno nie zastępuje drugiego. Pracownik ma rozpoznawać potrzebę bezpiecznej reakcji i przekazać informację odpowiedzialnej osobie, a nie samodzielnie podejmować czynności zastrzeżone. W kursie nie wydajemy decyzji, nie naprawiamy urządzeń i nie wykonujemy prób ponownego uruchomienia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UD13 | Wewnętrzne oznaczenie przerwy nazwano decyzją urzędową. | Rozdziel rodzaj i autora dokumentu. |
+| UD14 | Wniosek o ponowną ocenę opisano jako zgodę na uruchomienie. | Zachowaj status postępowania. |
+| UD15 | Wizytę serwisową nazwano automatycznym uchyleniem decyzji. | Nie utożsamiaj czynności naprawczej i rozstrzygnięcia. |
+| UD16 | Decyzję dla innego urządzenia przypisano bieżącemu. | Sprawdź identyfikator i zakres. |
+| UD17 | Brak informacji o zakończeniu postępowania uznano za pozwolenie. | Zachowaj niewiadomą. |
+| UD18 | W obliczu rzeczywistego zagrożenia proponuje się kontynuację zajęć. | Nie kontynuuj niebezpiecznej czynności, uzyskaj właściwą pomoc. |
+
+**Warsztat:** rozpisz trzy fikcyjne etapy: zgłoszenie problemu, zapis planowanej naprawy, potwierdzenie właściwego rozstrzygnięcia. W jednej karcie brakuje trzeciego pola. Oznacz status, nie zastępując brakującego dokumentu stwierdzeniem o bezpieczeństwie. Nie sporządzaj dokumentów naśladujących decyzje urzędowe, nie testuj sprzętu i nie kontaktuj się z rzeczywistym UDT.
+
 ## 6. H5P i samoocena
 
-[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD12. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
+[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD18. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
 
 Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz odpowiedzialnego odbiorcy przyznaj po dwa punkty. Wynik ćwiczenia nie uprawnia do obsługi ani napraw urządzeń i nie zastępuje państwowej kwalifikacji MED.10. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
@@ -92,6 +107,8 @@ Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz
 3. UDT. [Badania techniczne urządzeń](https://www.udt.gov.pl/uslugi-udt/dozor-techniczny/badania-techniczne-urzadzen). Odczyt 31.12.2026.
 
 4. Ustawa o dozorze technicznym, art. 22 ust. 2–3a. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text/U/D20241194Lj.pdf), odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualny stan prawny i przepisy wykonawcze.
+
+5. Ustawa o dozorze technicznym, art. 18. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text/U/D20241194Lj.pdf#page=11), odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję prawa.
 
 Parafrazy, karty, diagram i grafika autorskie; przed publikacją wymagana recenzja BHP i prawna.
 
