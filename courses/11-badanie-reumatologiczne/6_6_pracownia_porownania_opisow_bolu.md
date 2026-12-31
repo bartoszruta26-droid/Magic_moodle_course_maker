@@ -120,9 +120,24 @@ Mathieson i wsp. [6] uwzględnili 37 badań w przeglądzie właściwości kwesti
 
 **Warsztat:** przygotuj dwie metryki źródeł z datą, rodzajem dokumentu, zakresem oraz ograniczeniem. Bez odtwarzania kwestionariuszy, ustalania progów lub testowania uczestników. Nie sumuj liczebności przeglądów i zawartych w nich badań pierwotnych. H5P pozostaje powiązany.
 
+## 3.5. Stacja G — aktualność walidacji i zmieniające się kryteria
+
+Mesaroli i wsp. [8] w przeglądzie narracyjnym z systematycznym wyszukiwaniem zidentyfikowali 12 publikacji dotyczących trafności narzędzia LANSS. Zwrócili uwagę na zmianę definicji bólu neuropatycznego i kryteriów diagnostycznych od czasu powstania części badań, przez co wcześniejsze wyniki mogą mieć ograniczoną aktualność. W sześciu pozostałych badaniach trafności względem kryterium zakresy raportowanych wartości były szerokie. Autorzy postulowali dalszą ocenę zrozumiałości i znaczenia pozycji narzędzia. To przykład ciągłości procesu walidacji; nie uzasadnia samodzielnej zmiany kwestionariusza ani jego progów. Publikacja odwołuje się również do prac [4,6], więc nie sumujemy danych bez ustalenia pokrywania się źródeł.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| RB37 | Dawne kryterium odniesienia uznano za niezmienne. | Zachowaj jego datę i wersję. |
+| RB38 | Zakres wyników różnych badań nazwano przedziałem ufności. | Rozróżnij te miary. |
+| RB39 | Przegląd i cytowaną pracę pierwotną dodano jako niezależne próby. | Sprawdź pokrywanie danych. |
+| RB40 | Zmianę kryterium utożsamiono z błędem osoby opisującej ból. | Oddziel własność metody i relację osoby. |
+| RB41 | Postulat dalszej walidacji uznano za zakończony test nowej wersji. | Zapisz status niepotwierdzony. |
+| RB42 | Uczestnika proszono o przerobienie realnego kwestionariusza klinicznego. | Pracuj wyłącznie na syntetycznej metryce. |
+
+**Warsztat:** przygotuj tabelę wersji narzędzia, standardu odniesienia, populacji i daty. Nie kopiuj pytań, nie przeprowadzaj badań osób ani nie wyznaczaj leczenia. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB36. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
+[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB42. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
 
 Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpiecznego przekazania. Uczestnik poprawia błędny opis zamiast dopisywać diagnozę. Docelowy zakres pracowni: 2500–3500 słów; co najmniej połowa praktyki. Niezależna recenzja reumatologiczna i dydaktyczna przed publikacją.
 
@@ -139,5 +154,7 @@ Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpieczne
 
 6. Mathieson S, et al. Neuropathic pain screening questionnaires have limited measurement properties. A systematic review. J Clin Epidemiol. 2015;68(8):957–66. [PMID 25895961](https://pubmed.ncbi.nlm.nih.gov/25895961/).
 7. Joint European Academy of Neurology-European Pain Federation-Neuropathic Pain Special Interest Group of the International Association for the Study of Pain guidelines on neuropathic pain assessment. 2023. [PMID 37253688](https://pubmed.ncbi.nlm.nih.gov/37253688/). Odczyt obu źródeł 31.12.2026.
+
+8. Mesaroli G, Perruccio AV, Davidge KM, Stinson J. Maintaining validity of neuropathic pain screening tools over time: challenges and opportunities. J Patient Rep Outcomes. 2026;10:139. [PMID 42243582](https://pubmed.ncbi.nlm.nih.gov/42243582/). Odczyt 31.12.2026.
 
 Parafrazy, siatki, karty, grafiki i animacja autorskie; bez reprodukcji skal i materiałów pacjentów.
