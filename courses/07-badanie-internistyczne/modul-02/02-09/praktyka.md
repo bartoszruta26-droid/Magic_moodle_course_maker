@@ -73,9 +73,24 @@ W badaniu jakościowym [5] obejmującym 32 osoby z amerykańskich populacji Blac
 
 **Warsztat:** opracuj modelową mapę odpowiedzialności z czterema polami: zgłoszona potrzeba, źródło, możliwe wsparcie, status. Wskaż, które informacje wymagają potwierdzenia, bez obiecywania świadczenia. Nie zbieraj danych osobowych.
 
+## Stacja F — prywatność, użyteczność informacji i możliwość odmowy
+
+Switzer-Rodriguez i wsp. [6] przeprowadzili wywiady jakościowe z 195 osobami dorosłymi dobranymi celowo w czterech prowincjach Kanady. Uczestnicy wyrażali ogólną otwartość na rozmowy o potrzebach społecznych, podkreślając jednak ochronę prywatności, zaufanie, jasne przeznaczenie danych oraz potrzebę odpowiedniego przygotowania personelu. Nie można przyjąć, że otwartość na rozmowę oznacza zgodę na zbieranie każdego rodzaju informacji. Badanie opisuje zróżnicowane perspektywy, nie reprezentatywny odsetek całej populacji. W warunkach polskich należy także uwzględnić właściwe przepisy i organizację opieki.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SH31 | Uczestnik pyta, w jakim celu zapisuje się informacje. | Wyjaśnij cel i zakres, nie przypisuj mu podejrzliwości. |
+| SH32 | Odmowę odpowiedzi oznaczono jako brak potrzeby. | Rozdziel te statusy. |
+| SH33 | Wszystkich 195 respondentów opisano jako próbę losową. | Przywróć informację o doborze celowym. |
+| SH34 | Zgodę na rozmowę utożsamiono z nieograniczonym dostępem do zapisu. | Ogranicz wykorzystanie do uzasadnionego zakresu. |
+| SH35 | Brak potwierdzenia dostępności świadczenia pominięto. | Oznacz niewiadomą i nie obiecuj rezultatu. |
+| SH36 | W realnym zagrożeniu oczekuje się na wypełnienie kwestionariusza. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** opracuj fikcyjny komunikat o celu zbierania informacji, możliwości zadawania pytań i alternatywnym sposobie udziału. Oddziel status odpowiedzi od ewentualnej potrzeby. Nie zbieraj rzeczywistych danych o sytuacji życiowej.
+
 ## Samoocena
 
-[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH30. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
+[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH36. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
 
 Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatności, rozróżnienie mianowników oraz wskazanie ograniczenia wniosku. Oceniane są syntetyczne zapisy, nie historia życiowa uczestnika. Wykorzystaj źródła z [rozdziału](rozdzial.md). Dalsza rozbudowa i niezależna recenzja otwarte.
 
@@ -86,3 +101,5 @@ Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatno�
 4. Brown EM, Loomba V, De Marchis E, Aceves B, Molina M, Gottlieb LM. Patient and Patient Caregiver Perspectives on Social Screening: A Review of the Literature. J Am Board Fam Med. 2023;36(1):66–78. [PMID 36759136](https://pubmed.ncbi.nlm.nih.gov/36759136/), DOI 10.3122/jabfm.2022.220211R1. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 5. Perspectives on Health-Related Social Needs Screening in Primary Care Among Black and Latine Patients. [PMID 40875229](https://pubmed.ncbi.nlm.nih.gov/40875229/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+6. Switzer-Rodriguez A, Qiang J, Gill B i wsp. Perspectives on standardized screening for social needs in primary care: a qualitative study. Prim Health Care Res Dev. 2026;27:e109. [PMID 42805785](https://pubmed.ncbi.nlm.nih.gov/42805785/), DOI 10.1017/S1463423626101467. Kanada, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
