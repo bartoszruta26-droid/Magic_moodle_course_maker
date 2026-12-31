@@ -75,9 +75,24 @@ Bittencourt i wsp. [3] w badaniu przekrojowym 308 osób z bólem mięśniowo-szk
 
 **Ćwiczenie:** 173 + 69 + 66 = 308. Udział kategorii niejednoznacznej wynosi 69/308 ≈ 22,4%. To struktura badanej grupy, nie częstość choroby w populacji. W modelowym raporcie oznacz narzędzie, datę, zakres oraz brakujące potwierdzenie. H5P pozostaje powiązany.
 
+## 3.2. Stacja D — zgodność klasyfikacji różnych narzędzi
+
+Moreton i wsp. [4] badali właściwości painDETECT i S-LANSS u osób z chorobą zwyrodnieniową kolana, analizując dwie grupy (192 oraz 77 osób) o różnym zakresie zbieranych danych. Mimo związku wyników kwestionariuszy zgodność klasyfikacji była ograniczona (κ 0,33–0,46). Autorzy zaznaczyli niepewność co do przydatności narzędzi w przewidywaniu wyników leczenia. Współczynnik kappa odnosi się do zgodności, nie określa odsetka pacjentów z rozpoznanym mechanizmem ani nie dowodzi zamienności skal. W ćwiczeniu nie stosuje się tych kwestionariuszy i nie odtwarza ich pozycji.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| RB19 | Kappa 0,33 nazwano 33% osób z neuropatią. | Zachowaj znaczenie miary zgodności. |
+| RB20 | Różniące się klasyfikacje uznano za błąd pacjenta. | Zachowaj oba wyniki, bez obwiniania. |
+| RB21 | Dwie grupy miały różne procedury, lecz opisano je jako jednolitą próbę. | Wskaż zakres danych każdej grupy. |
+| RB22 | Korelację utożsamiono z zgodnością kategorii. | Rozdziel miary. |
+| RB23 | Wynik przypisano wszystkim chorobom reumatologicznym. | Zachowaj badaną populację. |
+| RB24 | Z klasyfikacji wyprowadzono wybór leczenia. | Pozostaw decyzję uprawnionemu zespołowi. |
+
+**Warsztat:** w 24 fikcyjnych parach zapisów 18 ma zgodne etykiety, czyli 75% surowej zgodności. Bez rozkładu poszczególnych etykiet nie ustalamy współczynnika kappa. Przygotuj opis różnic i niewiadomych z zachowaniem źródeł. Nie oceniaj osób i nie ustalaj progów. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB18. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
+[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB24. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
 
 Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpiecznego przekazania. Uczestnik poprawia błędny opis zamiast dopisywać diagnozę. Docelowy zakres pracowni: 2500–3500 słów; co najmniej połowa praktyki. Niezależna recenzja reumatologiczna i dydaktyczna przed publikacją.
 
@@ -87,5 +102,7 @@ Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpieczne
 2. Exploring the association between patient-drawn pain diagrams and psychological and physical health variables: a large-scale study of patients with low back pain. [PMID 39113466](https://pubmed.ncbi.nlm.nih.gov/39113466/). Dania, EN; abstrakt odczytano 31.12.2026.
 
 3. Bittencourt JV, Bezerra MC, Pina MR i wsp. Use of the painDETECT to discriminate musculoskeletal pain phenotypes. Arch Physiother. 2022;12(1):7. [PMID 35172904](https://pubmed.ncbi.nlm.nih.gov/35172904/), DOI 10.1186/s40945-022-00129-2. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+4. Moreton BJ, Tew V, das Nair R i wsp. Pain phenotype in patients with knee osteoarthritis: classification and measurement properties of painDETECT and self-report Leeds assessment of neuropathic symptoms and signs scale in a cross-sectional study. Arthritis Care Res (Hoboken). 2015;67(4):519–528. [PMID 25155472](https://pubmed.ncbi.nlm.nih.gov/25155472/). DOI 10.1002/acr.22431. EN, abstrakt odczytano 31.12.2026.
 
 Parafrazy, siatki, karty, grafiki i animacja autorskie; bez reprodukcji skal i materiałów pacjentów.
