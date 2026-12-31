@@ -1223,3 +1223,18 @@ Materiał wyłącznie do analizy fikcyjnych raportów przez uczestników; nie wy
 ### Stacja B. Audyt metadanych
 
 W 16 modelowych kartach 12 zawiera wersję narzędzia, 10 warunki, 8 obydwie informacje. Obie: 50%; co najmniej jedna: 14/16 = 87,5%. Dwie karty nie mają żadnej. To rachunek kompletności, nie miara sprawności ręki. [H5P: mapa porównywalności](h5p/04_05_mapa_porownywalnosci_proby.h5p), autorska klikana infografika, krótki czteroklatkowy GIF bez zapętlenia i trzy decyzje; alternatywa tekstowa: tabela FG1–FG6. Pakiet wymaga testu renderowania Moodle. Źródła odczytano 27.12.2026, odsyłacze bez kopiowania formularzy. Recenzja kliniczna otwarta.
+
+## 29. Warsztat dodatkowy – korelacja, powtarzalność i zakres skali
+
+Nijland i współpracownicy porównali ARAT oraz WMFT u 40 osób po udarze. W publikacji [PMID 20603702](https://pubmed.ncbi.nlm.nih.gov/20603702/) podano korelacje rang Spearmana 0,70–0,86 oraz współczynniki ICC dla ocen wewnątrz- i międzyoceniających 0,92–0,97. Wykresy Bland–Altmana wskazywały na mniejszą stabilność sposobu punktowania WMFT niż ARAT w badanej próbie. Nie stwierdzono efektów podłogi i sufitu według przyjętej przez autorów definicji. Inne badanie podłużne [PMID 19556333](https://pubmed.ncbi.nlm.nih.gov/19556333/) objęło 53 osoby, z których 35 ukończyło wszystkie pomiary; wykazało takie efekty w ARAT, WMFT i STREAM na co najmniej jednym etapie obserwacji. Nie wykorzystano w nim czasowego komponentu WMFT. Wyniki nie są sprzeczne automatycznie: różnią się populacje, okresy obserwacji, zakres miar i sposób analizy. Nie wolno przeliczać skali na inną na podstawie samej korelacji.
+
+| Karta | Fikcyjna interpretacja | Korekta |
+|---|---|---|
+| FG7 | ICC 0,95 oznacza 95% poprawy sprawności. | To współczynnik rzetelności, nie zmiana kliniczna. |
+| FG8 | Korelacja 0,86 uzasadnia zamianę narzędzi. | Zbieżność rang nie gwarantuje zgodności wyników. |
+| FG9 | Maksymalny wynik oznacza pełną samodzielność. | Możliwy efekt sufitu, a codzienne uczestnictwo wymaga osobnego opisu. |
+| FG10 | Wyniki 35 osób nazwano pełnym zbiorem 53. | Podaj liczebność na każdym etapie. |
+| FG11 | Pominięty komponent czasowy dopisano jako równy zero. | Zachowaj brak i rzeczywisty wariant narzędzia. |
+| FG12 | Nagły niedowład jest powodem do dalszego testowania. | W realnym przypadku priorytetem jest natychmiastowa pomoc 112/999. |
+
+**Ćwiczenie:** oblicz odsetek ukończenia obserwacji 35/53 = 66,0%; 18 osób nie ukończyło wszystkich pomiarów. Nie wyprowadzaj przyczyny z samej liczby. Nazwij źródło, wersję miary, jej jednostkę i ograniczenie. Wyjaśnij różnicę między rzetelnością a zgodnością w dwóch zdaniach. Pracuj wyłącznie na fikcyjnych raportach, nie odtwarzaj testów ani nie oceniaj uczestników. H5P z poprzedniej stacji zachowany; weryfikacja kliniczna, renderowanie Moodle i pilotaż otwarte. Źródła EN, odczyt abstraktów 31.12.2026.
