@@ -186,9 +186,24 @@ Artykuł 30 Konwencji [12] chroni możliwość uczestnictwa dziecka należącego
 
 **Warsztat:** przygotuj dwa modelowe opisy fikcyjnego bohatera, w którym język domowy i język szkoły nie są identyczne. W pierwszym odróżnij jego doświadczenie kulturowe od opinii narratora; w drugim zaproponuj dostępne objaśnienie pojęcia katechetycznego. Oceń ścisłość, szacunek i brak domysłów. Nie twórz rejestru przynależności uczestników.
 
+## 6.10. Pracownia celów edukacji: szacunek dla tożsamości i rozwój zdolności
+
+Artykuł 29 Konwencji [13] łączy cele edukacji z rozwojem osobowości i zdolności dziecka, poszanowaniem praw człowieka, rodziców, własnej kultury, języka oraz innych kultur. W katechezie można przedstawiać określoną tradycję religijną, ucząc jednocześnie szacunku do osoby i jej historii. Nie należy jednak uzależniać oceny rozumienia treści od ujawnienia sytuacji rodzinnej. Wymóg osiągnięcia celu edukacyjnego jest odrębny od wyboru sposobu, w jaki uczeń pokazuje swoje rozumienie. Bezpieczna organizacja zajęć umożliwia więc równoważne zadania bez osobistych deklaracji i bez gromadzenia danych o pochodzeniu.
+
+| Karta | Sytuacja modelowa | Rozwiązanie |
+|---|---|---|
+| TO61 | Uczeń może poprawnie wyjaśnić pojęcie na podstawie fikcji. | Oceń rozumienie niezależnie od historii rodzinnej. |
+| TO62 | Zainteresowania ucznia są odmienne od zainteresowań grupy. | Uwzględnij różne możliwości rozwijania zdolności. |
+| TO63 | Szacunek dla rodziców utożsamiono z zakazem szukania pomocy w razie krzywdy. | Nie utrudniaj ochrony dziecka. |
+| TO64 | Własną tradycję przedstawiono jako powód poniżania innej osoby. | Rozdziel przekonania i sposób traktowania człowieka. |
+| TO65 | Wypowiedź w innym języku oceniono jako brak wiedzy. | Zapewnij równoważną dostępną formę. |
+| TO66 | Organizator zbiera prywatne biografie w celu oceny. | Użyj neutralnych materiałów. |
+
+**Warsztat:** opracuj wspólną rubrykę do oceny dwóch fikcyjnych zadań, w tym odpowiedzi tekstowej i graficznej. Oceń poprawność pojęć, szacunek, dostrzeżenie granic prywatności i uzasadnienie. Nie oceniaj osobistej religijności, pochodzenia ani znajomości danych rodzinnych.
+
 ## 7. H5P i kryteria oceny
 
-[H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO60. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
+[H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO66. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Cel objętości 2500–3500 słów osiągnięty; recenzja pozostaje otwarta.
 
 ## Źródła
 
@@ -215,3 +230,5 @@ Odczyt 30.12.2026. Parafrazy i karty autorskie; recenzja teologiczna, pedagogicz
 11. UNICEF. [Convention on the Rights of the Child, art. 20](https://www.unicef.org/child-rights-convention/convention-text). Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja prawna i pedagogiczna otwarta.
 
 12. UNICEF. [Convention on the Rights of the Child, art. 30](https://www.unicef.org/child-rights-convention/convention-text). Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja prawna i pedagogiczna otwarta.
+
+13. UNICEF. [Convention on the Rights of the Child, art. 29](https://www.unicef.org/child-rights-convention/convention-text). Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja prawna i pedagogiczna otwarta.
