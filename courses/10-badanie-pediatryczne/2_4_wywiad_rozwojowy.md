@@ -190,11 +190,26 @@ Matsuura i wsp. [14] opisali projekt poprawy jakości u dzieci w wieku 8–33 mi
 
 **Warsztat:** przygotuj cztery fikcyjne etapy: zgłoszone obawy, udokumentowany plan, potwierdzony kontakt, odnotowany rezultat. Przy 30 kartach z planem i 12 potwierdzonych kontaktach kompletność kontaktu wynosi 40% pośród kart z planem. Nie wynika z niej skuteczność interwencji. Nie przetwarzaj danych dzieci ani nie przeprowadzaj zadań przesiewowych. 
 
+### Stacja L — przegląd przeglądów i granice pewności
+
+Arefadib i wsp. [15] zidentyfikowali 13 przeglądów dotyczących 38 odrębnych narzędzi przesiewu rozwojowego u dzieci w wieku 0–6 lat. Dziewięć narzędzi miało dane wystarczające do metaanalizy, a dla trzech spośród nich dostępne były więcej niż dwie niezależne próby. Autorzy opisują ograniczoną dokładność i znaczną niejednorodność oszacowań. Wnioski dotyczą zbioru danych przeglądu, nie indywidualnego rozpoznania ani przesądzenia o wartości każdego elementu opieki. Przeglądy [8,9,15] mogą obejmować wspólne badania pierwotne; nie sumujemy ich liczebności jako odrębnych prób. W ćwiczeniu nie wykonujemy przesiewu u dzieci.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WR67 | 38 narzędzi nazwano liczbą dzieci. | Zachowaj jednostkę analizy. |
+| WR68 | Brak danych do metaanalizy nazwano dowodem nieskuteczności. | Rozdziel brak wystarczających danych i wynik oceny. |
+| WR69 | Przeglądy zsumowano bez sprawdzenia wspólnych badań. | Uwzględnij możliwość pokrywania. |
+| WR70 | Rozbieżność oszacowań pominięto w streszczeniu. | Zachowaj niejednorodność i ograniczenia. |
+| WR71 | Wynik formularza nazwano indywidualną diagnozą. | Pozostaw ocenę właściwemu specjaliście. |
+| WR72 | Realne zagrożenie ma czekać na wybór narzędzia. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** 9/38 ≈ 23,7% narzędzi miało wystarczające dane do metaanalizy. To miara dostępności danych, nie odsetek prawidłowych rozpoznań. Przygotuj krótkie streszczenie wskazujące jednostkę, zakres wieku, niepewność i granicę zastosowania. Nie odtwarzaj kwestionariuszy ani nie oceniaj dziecka. 
+
 ## 2.4.3. Przypadek i samoocena
 
 **Ćwiczenie:** w 16 fikcyjnych kartach 12 zawiera czas, 10 źródło i osiem oba. Obie informacje: 50%; co najmniej jedna: 87,5%. Dwie karty nie zawierają żadnej. Jest to miara kompletności dokumentacji, nie odsetek dzieci z zaburzeniami rozwoju. W kolejnej karcie opisz pytanie o kontekst, preferowaną formę rozmowy i właściwego adresata pytania. Nie przeprowadzaj zadań rozwojowych na osobach.
 
-[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR66. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR72. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Nie ocenia się osób ani rodziny; oceniamy wyłącznie fikcyjną dokumentację. Docelowo 2500–3500 słów, minimum połowa praktyki. Recenzja pediatryczna otwarta.
 
@@ -225,3 +240,5 @@ EN, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukc
 13. Prevalence and Variation of Developmental Screening and Surveillance in Early Childhood. [PMID 29987317](https://pubmed.ncbi.nlm.nih.gov/29987317/). USA, EN; abstrakt z indeksu odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 14. Matsuura Y, Richter F, Block G, Rosen C, Katz C. Survey of Well-being of Young Children: Implementation and Impact on Care Quality. Pediatr Qual Saf. 2025;10(5):e843. [PMID 40880776](https://pubmed.ncbi.nlm.nih.gov/40880776/). DOI 10.1097/pq9.0000000000000843. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+15. Arefadib N, Stewart B, Crespo-Gonzalez C i wsp. Umbrella Review and Meta-Analysis: Screening Tools for the Identification of Developmental Delay in Early Childhood. J Am Acad Child Adolesc Psychiatry. 2026;65(7):886–901. [PMID 40975434](https://pubmed.ncbi.nlm.nih.gov/40975434/). DOI 10.1016/j.jaac.2025.09.011. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
