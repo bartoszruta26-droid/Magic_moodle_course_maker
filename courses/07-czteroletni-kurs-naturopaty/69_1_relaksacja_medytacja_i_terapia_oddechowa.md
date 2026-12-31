@@ -74,7 +74,7 @@ Britton i wsp. [6] analizowali doświadczenia 96 uczestników trzech wariantów 
 
 **Warsztat:** przygotuj cztery fikcyjne pola zapisu: cel, dobrowolny wybór, odnotowany status, właściwa pomoc. Odróżnij zgłoszony dyskomfort od wpływu na funkcjonowanie i od braku danych. Nie przeprowadzaj ćwiczeń oddechowych ani medytacyjnych podczas tej stacji, nie dobieraj leczenia.
 
-[H5P — relaksacja, cel, wybór, status i pomoc](h5p/69_01_cztery_pola_opisu_relaksacji.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty RE1–RE18. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Docelowo 2500–3500 słów.
+[H5P — relaksacja, cel, wybór, status i pomoc](h5p/69_01_cztery_pola_opisu_relaksacji.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty RE1–RE24. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Docelowo 2500–3500 słów.
 
 ## 7.2. Pracownia E — raportowanie szkód w przeglądach badań
 
@@ -106,6 +106,21 @@ Goldberg i wsp. [8] zestawili 44 metaanalizy badań randomizowanych dotyczących
 
 **Warsztat:** opracuj modelową tabelę dwóch syntetycznych publikacji, określając populację, porównanie, miernik korzyści i sposób raportowania szkód. Przy brakującym polu wpisz „nieustalone”, nie zero. Nie wykonuj rzeczywistych ćwiczeń, nie wywołuj dyskomfortu i nie zalecaj terapii. H5P pozostaje powiązany.
 
+## 7.4. Pracownia G — chwilowe doświadczenie i późniejsze funkcjonowanie
+
+W badaniu wykorzystującym wielokrotne zapisy doświadczeń w ciągu dnia [9] uczestniczyły 82 osoby wcześniej niepraktykujące medytacji. Autorzy odrębnie analizowali zmiany chwilowe w trakcie programu i utrzymujące się zmiany codziennego funkcjonowania po jego zakończeniu. W tej próbie 87% miało przynajmniej jedno chwilowe niekorzystne doświadczenie według przyjętej miary, 25% odnotowało niekorzystną zmianę po interwencji. Nie wykazano, że pierwsza miara przewiduje drugą. Wartości odnoszą się do konkretnego projektu i definicji, nie są prawdopodobieństwem szkody dla każdej osoby. Nie należy bagatelizować dyskomfortu ani interpretować go jako koniecznego etapu poprawy.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| RE19 | Chwilowe odczucie utożsamiono z trwałym pogorszeniem. | Rozdziel okno czasowe i punkt końcowy. |
+| RE20 | Dwa odsetki dodano jako rozłączne grupy. | Ustal pokrywanie się kategorii. |
+| RE21 | Wartość 87% przypisano wszystkim technikom. | Zachowaj zakres i definicję badania. |
+| RE22 | Brak wykazanej zależności nazwano gwarancją braku szkód. | Uwzględnij ograniczenie wnioskowania. |
+| RE23 | Osobie odmawia się przerwania aktywności. | Szanuj wybór i nie wywieraj nacisku. |
+| RE24 | Realne zagrożenie ma czekać na zapis obserwacji. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj modelowy formularz dwóch różnych okresów, zachowując źródło i wpływ na funkcję. Wymień dwa brakujące pola, których nie wolno zastępować domysłem. Nie przeprowadzaj rzeczywistych ćwiczeń ani nie wywołuj dyskomfortu. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. NCCIH. Relaxation Techniques: What You Need To Know. [Informacje](https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know).
@@ -119,5 +134,7 @@ Goldberg i wsp. [8] zestawili 44 metaanalizy badań randomizowanych dotyczących
 7. Farias M, Maraldi E, Wallenkampf KC, Lucchetti G. Adverse events in meditation practices and meditation-based therapies: a systematic review. Acta Psychiatr Scand. 2020;142(5):374–393. [PMID 32820538](https://pubmed.ncbi.nlm.nih.gov/32820538/), DOI 10.1111/acps.13225. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 8. Goldberg SB, Riordan KM, Sun S, Davidson RJ. The Empirical Status of Mindfulness-Based Interventions: A Systematic Review of 44 Meta-Analyses of Randomized Controlled Trials. Perspect Psychol Sci. 2022;17(1):108–130. [PMID 33593124](https://pubmed.ncbi.nlm.nih.gov/33593124/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8364929/), DOI 10.1177/1745691620968771. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. First, do no harm: An intensive experience sampling study of adverse effects to mindfulness training. [PMID 34385088](https://pubmed.ncbi.nlm.nih.gov/34385088/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Materiał programu czteroletniego do niezależnej recenzji i próby importu Moodle.
