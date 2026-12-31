@@ -133,9 +133,24 @@ Gupta i wsp. [9] przeprowadzili jakościową ocenę wdrożenia narzędzia SPARK 
 
 **Warsztat:** przygotuj modelowy opis procesu z zasobami, działaniem, udokumentowanym wynikiem i niewiadomą. Przykład: przeszkolenie zespołu nie potwierdza jeszcze przekazania wsparcia osobie. W fikcyjnej karcie odnotuj także odpowiedzialnego odbiorcę informacji i możliwość odmowy. Nie zbieraj danych rzeczywistych.
 
+## Stacja J — sposób wyjaśniania celu i odrębne wyniki
+
+W trójetapowym nierandomizowanym projekcie IMAGINE [10] porównywano sposoby komunikacji dotyczącej potrzeb społecznych w trzech poradniach w Kolorado. Etap z ustnym wyjaśnianiem celu był związany w dwóch poradniach z mniejszymi szansami uzyskania zwrotu formularza, lecz wśród odpowiadających osób z rozpoznanymi potrzebami z większymi szansami zaakceptowania skierowania do pomocy (OR 2,1; 95% CI 1,1–4,0). Iloraz szans nie jest ilorazem prawdopodobieństw. Zaakceptowanie skierowania nie oznacza otrzymania pomocy, a powiązanie w projekcie nierandomizowanym nie przesądza o przyczynowości. Dobrowolność odpowiedzi pozostaje istotna niezależnie od wskaźników organizacyjnych.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SH55 | OR 2,1 nazwano 210% osób otrzymujących pomoc. | Rozróżnij iloraz szans i odsetek. |
+| SH56 | Akceptację skierowania nazwano zrealizowanym świadczeniem. | Zachowaj odrębne etapy. |
+| SH57 | Brak odpowiedzi uznano za brak potrzeby. | Zapisz niewiadomą. |
+| SH58 | Badanie nierandomizowane nazwano dowodem przyczynowym. | Zachowaj ograniczenie projektu. |
+| SH59 | Wyższą kompletność uznano za ważniejszą od dobrowolności. | Szanuj możliwość odmowy. |
+| SH60 | W realnym zagrożeniu oczekuje się na odpowiedź ankietową. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj neutralne objaśnienie celu wywiadu i możliwości odmowy. W modelowym raporcie rozdziel zwrot formularza, akceptację skierowania i potwierdzony kontakt. Nie zbieraj danych rzeczywistych, nie obiecuj świadczeń ani nie wyprowadzaj indywidualnych prognoz.
+
 ## Samoocena
 
-[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH54. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
+[H5P — cztery pola opisu wywiadu społecznego](sh.h5p): klikalna mapa, cztery etapy infografiki, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty SH1–SH60. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają do sprawdzenia.
 
 Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatności, rozróżnienie mianowników oraz wskazanie ograniczenia wniosku. Oceniane są syntetyczne zapisy, nie historia życiowa uczestnika. Wykorzystaj źródła z [rozdziału](rozdzial.md). Dalsza rozbudowa i niezależna recenzja otwarte.
 
@@ -154,3 +169,5 @@ Po dwa punkty za poprawne rozdzielenie źródła i statusu, zachowanie prywatno�
 8. Angah N, Meedzan B, Pruzinsky N i wsp. Leveraging Technology and Workflow Optimization for Health-Related Social Needs Screening: An Improvement Project at a Large Health System. Jt Comm J Qual Patient Saf. 2024;50(1):24–33. [PMID 38087722](https://pubmed.ncbi.nlm.nih.gov/38087722/). DOI 10.1016/j.jcjq.2023.11.001. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. Gupta A, O’Rourke JJ, Kosowan L i wsp. Primary care provider and clinic staff perspectives on the collection of demographic and social needs data in primary care clinics across five Canadian provinces. Fam Med Community Health. 2026;14(1):e003686. [Pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12933759/), DOI 10.1136/fmch-2025-003686. Kanada, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. Nederveld AL, Duarte KF, Rice JD, Richie A, Broaddus-Shea ET. IMAGINE: A Trial of Messaging Strategies for Social Needs Screening and Referral. Am J Prev Med. 2022. [PMID 35987528](https://pubmed.ncbi.nlm.nih.gov/35987528/). DOI 10.1016/j.amepre.2022.04.025. USA, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
