@@ -1174,6 +1174,21 @@ W modelu technicznym dwa fikcyjne odczyty tej samej nazwanej wielkości wynoszą
 
 [H5P: cztery pola porównania PET](h5p/05_07_cztery_pola_porownania_pet.h5p) — numerowana plansza z hotspotami, cztery etapy, GIF 3,2 s bez zapętlenia i trzy decyzje z indywidualnym feedbackiem. Wspólny autorski schemat graficzny, tabela jako alternatywa tekstowa. Pakiet content-only do pilotażu, bez potwierdzenia renderowania i importu Moodle.
 
+## 25b. Pracownia porównawcza: zakres narządu i standard odniesienia
+
+Seith i wsp. [19] przeanalizowali retrospektywnie porównanie obrazów PET/CT i PET/MRI u 29 osób z guzami neuroendokrynnymi. Odczyty dwóch oceniających dotyczyły wykrywania zmian w jamie brzusznej; jako odniesienie wykorzystano wspólną ocenę obu metod wraz z badaniami kontrolnymi. Wyniki różniły się zależnie od lokalizacji zmian, a całościowe wskaźniki wykrycia nie stanowiły dowodu jednakowej skuteczności w każdym narządzie. Odniesienie wykorzystujące oceniane metody należy odróżnić od całkowicie niezależnego wzorca histopatologicznego. W niniejszym ćwiczeniu nie dobieramy technik, nie interpretujemy obrazów pacjentów i nie wykonujemy ekspozycji.
+
+| Karta | Modelowy zapis | Wniosek dokumentacyjny |
+|---|---|---|
+| PET7 | 29 uczestników i dwa odczyty uznano za 58 niezależnych osób. | Rozdziel liczbę osób i odczytów. |
+| PET8 | Wynik zbiorczy przypisano każdej lokalizacji. | Zachowaj podział narządowy. |
+| PET9 | Konsensus odczytów nazwano niezależną histopatologią. | Sprawdź standard odniesienia. |
+| PET10 | Starsze dane nazwano gwarancją dla każdego współczesnego aparatu. | Uwzględnij wersje i okres badania. |
+| PET11 | W raporcie brakuje informacji o lokalizacji, przyjęto ją domyślnie. | Zachowaj niewiadomą. |
+| PET12 | Wniosek porównawczy przedstawiono jako decyzję terapeutyczną. | Pozostaw decyzję właściwemu zespołowi. |
+
+**Warsztat:** przygotuj fikcyjną tabelę trzech lokalizacji, dwóch odczytów i wspólnej metryki odniesienia. W modelowym zbiorze 12 zmian osiem ma zgodne opisy w obu dokumentach (66,7%). Nie jest to czułość, liczba osób ani wynik histopatologiczny. Wskaż ograniczenia porównania i brak danych. H5P pozostaje powiązany.
+
 ## 26. Bibliografia i wiarygodne źródła
 
 Poniższe pozycje stanowią podstawę dydaktyczną. Przed zastosowaniem w praktyce należy sprawdzić aktualną wersję wytycznych, rejestrację preparatu, lokalną dostępność i przepisy krajowe.
@@ -1196,5 +1211,7 @@ Poniższe pozycje stanowią podstawę dydaktyczną. Przed zastosowaniem w prakty
 16. National Cancer Institute. [Neuroendocrine Tumors](https://www.cancer.gov/types/neuroendocrine-tumors). Informacje o klasyfikacji i diagnostyce NEN.
 17. European Society of Endocrinology. [Clinical practice guidelines](https://www.ese-hormones.org/). Zalecenia dotyczące chorób endokrynologicznych, w tym PPGL i nowotworów endokrynnych.
 18. International Agency for Research on Cancer. [WHO Classification of Tumours](https://tumourclassification.iarc.who.int/). Klasyfikacja nowotworów, w tym guzów endokrynnych i neuroendokrynnych.
+
+19. Seith F, Schraml C, Reischl G i wsp. Fast non-enhanced abdominal examination protocols in PET/MRI for patients with neuroendocrine tumors (NET): comparison to multiphase contrast-enhanced PET/CT. Radiol Med. 2018. [PMID 29961229](https://pubmed.ncbi.nlm.nih.gov/29961229/), DOI 10.1007/s11547-018-0917-0. Odczyt 31.12.2026.
 
 **Uwaga końcowa:** rozdział jest materiałem edukacyjnym. Nie zastępuje lokalnych procedur medycyny nuklearnej, aktualnych charakterystyk produktów leczniczych, przepisów ochrony radiologicznej, konsultacji specjalistycznej ani indywidualnej decyzji klinicznej.
