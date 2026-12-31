@@ -1419,6 +1419,21 @@ Prowadzący przekazuje dwa fikcyjne raporty: w jednym opisano zakres badania du�
 [31]: https://www.aanem.org/docs/default-source/documents/aanem/advocacy/consensus-statement-small-fiber-neuropathy.pdf#page=1
 [32]: https://education.aanem.org/AssetListing/Expert-Clinical-Perspectives-Managing-Normal-Electrodiagnostic-Tests-in-Symptomatic-Patients-An-Evidence-Informed-Approach/Article-32579
 
+## 32. Pracownia danych odniesienia i jednostek analizy
+
+Ryan i wsp. [PMID 31032944](https://pubmed.ncbi.nlm.nih.gov/31032944/) przeanalizowali 1918 prawidłowych badań przewodnictwa nerwowego u 1849 różnych pacjentów pediatrycznych. Wyniki zestawiono w dziesięciu przedziałach wieku, od okresu noworodkowego do wieku poniżej 18 lat. Praca dotyczyła wartości odniesienia dla konkretnych nerwów i metryk. Z kolei grupa AANEM [PMID 27238640](https://pubmed.ncbi.nlm.nih.gov/27238640/) przeszukała literaturę dla 11 rutynowo badanych nerwów w populacji dorosłej; po ocenie ponad 7500 artykułów dla dziesięciu nerwów znaleziono po jednym badaniu spełniającym wszystkie kryteria jakości. Wyraźne są ograniczenia przenoszenia wartości odniesienia między populacjami i metodami. Nie stosujemy tutaj żadnych progów rozpoznania ani nie wyliczamy indywidualnych korekt.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| ED7 | 1918 badań nazwano liczbą dzieci. | Rozdziel liczbę badań i osób. |
+| ED8 | Każdy dodatkowy zapis uznano za osobnego pacjenta. | Zachowaj możliwość powtarzanych pomiarów. |
+| ED9 | Wartość odniesienia dla dorosłych przeniesiono bezpośrednio na niemowlę. | Sprawdź populację źródłową i zakres metody. |
+| ED10 | Ponad 7500 artykułów uznano za liczbę zatwierdzonych źródeł. | Rozdziel wyszukiwanie i selekcję. |
+| ED11 | Nieznaną metodę zastąpiono domyślną metodą innej pracowni. | Oznacz brak metadanych. |
+| ED12 | Nowy ciężki deficyt ma czekać na planowy raport. | W realnym zagrożeniu natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** różnica liczby badań i osób w kohorcie wynosi 69; nie dowodzi, że dokładnie 69 osób poddano ponownemu badaniu. Przygotuj metrykę dwóch fikcyjnych raportów: populacja odniesienia, metoda, jednostka, wersja źródła i ograniczenie. Nie wykonuj stymulacji, nakłuć ani prób na osobach. [H5P: cztery pola opisu EDX](h5p/12_04_cztery_pola_opisu_edx.h5p) zachowany. Źródła EN, abstrakty odczytano 31.12.2026. Recenzja kliniczna i import Moodle otwarte.
+
 ## Informacja końcowa
 
 Materiał ma charakter dydaktyczny i nie zastępuje pełnych standardów wykonywania badań ani indywidualnej decyzji klinicznej. W praktyce należy stosować aktualne wersje wytycznych, normy własnej pracowni i obowiązujące przepisy. W stanach nagłych priorytetem jest pilna pomoc medyczna, a nie oczekiwanie na planowe badanie elektrodiagnostyczne.
