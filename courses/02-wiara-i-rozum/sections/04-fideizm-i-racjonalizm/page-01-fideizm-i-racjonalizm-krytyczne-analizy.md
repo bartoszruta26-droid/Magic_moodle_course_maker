@@ -284,6 +284,21 @@ W *Fides et ratio* 77 [10] Jan Paweł II opisuje filozofię jako ważne wsparcie
 
 **Warsztat:** przygotuj dwie krótkie noty o tym samym pojęciu, jedną rekonstruującą argument filozoficzny, drugą objaśniającą jego zastosowanie w stanowisku teologicznym. Podaj wspólne założenie, jedno ograniczenie i pytanie, które należy jeszcze wyjaśnić. Zachowaj dotychczasowe zasady oceniania, konfigurację i H5P.
 
+## 17. Pracownia M. Dane empiryczne, wyjaśnienie i pytanie o fundament
+
+W *Fides et ratio* 83 [11] Jan Paweł II postuluje filozofię, która nie ogranicza się do opisu faktów empirycznych, lecz podejmuje także pytania o ostateczne podstawy rzeczywistości. W tym stanowisku metafizyka ma znaczenie dla refleksji nad osobą i dobrem moralnym. Nie jest to twierdzenie o tym, że obserwacje przyrodnicze są nieważne, ani samodzielny dowód dowolnej tezy metafizycznej. W pracy argumentacyjnej określamy poziom pytania i dobieramy odpowiednie racje. Rozstrzygnięcie twierdzenia empirycznego wymaga danych właściwego rodzaju, a przejście od tych danych do wniosku filozoficznego wymaga ujawnienia dodatkowych założeń.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| FG13 | Opis pomiaru nazwano pełnym wyjaśnieniem sensu istnienia. | Rozdziel zakres pytań. |
+| FG14 | Pytanie metafizyczne potraktowano jak protokół pomiarowy. | Ustal typ argumentu. |
+| FG15 | Wniosek filozoficzny przedstawiono jako bezpośrednio odczytany z danych. | Wskaż potrzebne przesłanki. |
+| FG16 | Wątpliwość wobec jednego argumentu nazwano odrzuceniem wszelkiego poznania. | Nie rozszerzaj wniosku. |
+| FG17 | Pogląd encykliki nazwano zgodą wszystkich filozofów. | Odnotuj autora i zakres źródła. |
+| FG18 | W dyskusji oceniono uczestnika zamiast przesłanki. | Oceniaj argument, szanuj osobę. |
+
+**Warsztat:** przygotuj trzy odrębne noty o fikcyjnym zjawisku: obserwacja, wyjaśnienie przyrodnicze i pytanie filozoficzne o założenia wyjaśnienia. Do każdej dopisz rodzaj racji, który może ją uzasadniać. Wyjaśnij, dlaczego żadne z pól nie zastępuje automatycznie pozostałych. Zadanie nie wymaga prywatnych deklaracji i nie zmienia ocen.
+
 ## Bibliografia
 
 1. Jan Paweł II. Fides et ratio. 14.09.1998, zwłaszcza części II, IV i V. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
@@ -301,5 +316,7 @@ W *Fides et ratio* 77 [10] Jan Paweł II opisuje filozofię jako ważne wsparcie
 9. Sobór Watykański II. [Dei Verbum, nr 12](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html), EN, 1965, ponowny odczyt 30.12.2026. Parafraza i przykłady autorskie.
 
 10. Jan Paweł II. [Fides et ratio, nr 77](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 1998, odczyt 31.12.2026. Parafraza autorska.
+
+11. Jan Paweł II. [Fides et ratio, nr 83](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 1998, odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 Dostęp do źródeł 23–26.12.2026. Materiał do niezależnej recenzji filozoficznej i teologicznej oraz próbnego importu Moodle. Dodano zweryfikowany odsyłacz do grafiki historycznej; nie dodano niezweryfikowanego nagrania.
