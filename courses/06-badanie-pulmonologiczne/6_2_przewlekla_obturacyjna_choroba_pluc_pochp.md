@@ -191,9 +191,24 @@ Rothnie i wsp. [11] analizowali zapisy spirometryczne z bazy brytyjskiej podstaw
 
 **Ćwiczenie:** oblicz 218/221 ≈ 98,6% jako udział zapisów odpowiedniej jakości w określonej podgrupie, nie jako odsetek poprawnych diagnoz. W fikcyjnym rejestrze oznacz datę, źródło, status kontroli jakości oraz status interpretacji. Nie przeprowadzaj prób oddechowych ani nie zmieniaj leczenia. H5P pozostaje powiązany.
 
+### Pracownia porównywania dokumentacji między systemami opieki
+
+Stone i wsp. [12] przeanalizowali zapisy 56 764 pacjentów z 305 placówek podstawowej opieki w czterech krajach Zjednoczonego Królestwa. Autorzy podkreślają, że odmienna jakość kodowania zdarzeń i różnice rzeczywistej opieki mogą wspólnie wpływać na obserwowane wskaźniki. Brak ustrukturyzowanego kodu nie dowodzi braku działania; informacja bywa zapisana innym kodem lub opisowo. Nie należy jednak zastępować niepotwierdzonego zdarzenia założeniem, że się odbyło. W warsztacie nie dokonujemy oceny pacjenta ani nie modyfikujemy leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PC49 | 305 placówek nazwano liczbą pacjentów. | Rozdziel jednostki. |
+| PC50 | Brak kodu utożsamiono z niewykonanym świadczeniem. | Oznacz brak potwierdzenia, sprawdź źródło. |
+| PC51 | Dane z 2017 r. uznano za aktualny audyt wszystkich placówek. | Zachowaj okres i zakres. |
+| PC52 | Iloraz szans nazwano różnicą punktów procentowych. | Rozdziel miary. |
+| PC53 | Różnicę w rejestracji danych uznano za bezpośrednią miarę zdrowia. | Ogranicz wniosek do punktu końcowego. |
+| PC54 | W realnym zagrożeniu oczekuje się na odczyt raportu. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w dwóch fikcyjnych placówkach po 20 kart, 12 i osiem ma oznaczenie kodem. Wskaźniki 60% i 40% różnią się o 20 punktów procentowych. Nie rozstrzygają, jakie świadczenia rzeczywiście wykonano. Zapisz dodatkowe pytanie o treść opisową i okres obserwacji.
+
 ### Interaktywna pracownia H5P
 
-[POChP — cztery pola opisu raportu](h5p/06_02_cztery_pola_opisu_pochp.h5p): klikalna infografika, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty PC1–PC6. Pakiet content-only wymaga odpowiednich bibliotek; import, renderowanie, dostępność oraz niezależna recenzja pozostają otwarte.
+[POChP — cztery pola opisu raportu](h5p/06_02_cztery_pola_opisu_pochp.h5p): klikalna infografika, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty PC1–PC54. Pakiet content-only wymaga odpowiednich bibliotek; import, renderowanie, dostępność oraz niezależna recenzja pozostają otwarte.
 
 ## Bibliografia
 
@@ -217,3 +232,5 @@ Rothnie i wsp. [11] analizowali zapisy spirometryczne z bazy brytyjskiej podstaw
 10. Arne M, Lisspers K, Ställberg B i wsp. How often is diagnosis of COPD confirmed with spirometry? Respir Med. 2010;104(4):550–556. [PMID 19931443](https://pubmed.ncbi.nlm.nih.gov/19931443/), DOI 10.1016/j.rmed.2009.10.023. EN/Szwecja, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 11. Rothnie KJ, Chandan JS, Goss HG i wsp. Validity and interpretation of spirometric recordings to diagnose COPD in UK primary care. Int J Chron Obstruct Pulmon Dis. 2017;12:1663–1668. [PMID 28652719](https://pubmed.ncbi.nlm.nih.gov/28652719/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5473480/), DOI 10.2147/COPD.S133891. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+12. Stone PW, Hickman K, Holmes S, Feary JR, Quint JK. Comparison of COPD primary care in England, Scotland, Wales, and Northern Ireland. NPJ Prim Care Respir Med. 2022;32:46. [PMID 36280669](https://pubmed.ncbi.nlm.nih.gov/36280669/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9592607/), DOI 10.1038/s41533-022-00305-8. EN; odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
