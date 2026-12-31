@@ -69,7 +69,30 @@ Pytania z kluczem: Czy każda różnica między regulaminami jest konfliktem pra
 
 Rubryka: źródła 4 pkt, rozpoznanie zakresów 4, znajomość ograniczeń 4, ochrona godności 4, właściwa droga konsultacji 4. Minimum 16/20 bez błędu krytycznego, np. nakazu ukrywania krzywdy, ujawnienia danych bez podstawy lub przypisania sobie kompetencji organu.
 
-## 6. Bibliografia
+## 6. Laboratorium D: zwyczaj a obowiązująca norma
+
+Nie każda regularna czynność jest zwyczajem o skutkach kanonicznych. W Kościele łacińskim kan. 23–28 CIC przewidują szczególne warunki uznawania zwyczaju za źródło prawa [6]. Dlatego w analizie konfliktu trzeba odróżnić zwyczaj opisowy (co ludzie robią), zwyczaj interpretacyjny (jak rozumieją przepis) i twierdzenie o mocy normatywnej. Ostatnie wymaga wykazania przesłanek, a nie tylko przywołania długiej historii.
+
+![Cztery pola analizy zwyczaju](media/06_12_cztery_pola_opisu_zwyczaju.svg)
+
+W fikcyjnej wspólnocie uczestnicy od dawna przychodzą wcześniej na spotkanie, aby przygotować pomieszczenie. Koordynator twierdzi, że naruszenie tego zwyczaju jest przestępstwem kanonicznym. Grupa bada osobno: czy istnieje określona norma, czy adresat wyraził zgodę na obowiązki organizacyjne, czy koordynator ma kompetencję do określenia ich skutków i czy wskazano jakąkolwiek podstawę sankcji. Sam opis praktyki nie wystarcza do przypisania odpowiedzialności karnej.
+
+| Karta | Materiał fikcyjny | Zadanie zespołu | Wzorcowy wynik |
+|---|---|---|---|
+| D1 | Spotkania zawsze rozpoczynają się modlitwą. | Odróżnij tradycję od nakazu prawnego. | Fakt regularności; status prawny nieustalony. |
+| D2 | Grupa od pięciu lat stosuje sposób prowadzenia zebrań. | Sprawdź intencję wprowadzenia prawa. | Upływ pięciu lat nie rozstrzyga o mocy normy. |
+| D3 | Praktyka narusza godność człowieka i jest usprawiedliwiana dawnością. | Wyznacz granicę uzasadnienia. | Nie można usprawiedliwiać krzywdy powtarzaniem praktyki; sprawa wymaga ochrony i konsultacji. |
+| D4 | Zespół ma protokół zatwierdzenia, ale nie wiadomo, kto go wydał. | Ustal źródło kompetencji. | Niepełna dokumentacja; bez domniemywania zatwierdzenia. |
+| D5 | Praktyka trwa od trzydziestu lat, lecz była przerwana. | Odróżnij upływ czasu kalendarzowego od ciągłości. | Brak podstaw do automatycznego zaliczenia okresu. |
+| D6 | Dawny zwyczaj jest wskazówką interpretacji niejasnego przepisu. | Odróżnij interpretację od uchylenia przepisu. | Kan. 27 wskazuje rolę interpretacyjną zwyczaju, nie pozwala zastąpić badania podstawy prawnej. |
+
+Kan. 24 §1 wyklucza nabycie mocy prawa przez zwyczaj sprzeczny z prawem Bożym. Kan. 25 wymaga m.in. odpowiedniej wspólnoty i zamiaru wprowadzenia prawa; kan. 26 rozróżnia szczególne zatwierdzenie i przesłankę czasu. Przewidziana tam reguła trzydziestu pełnych, nieprzerwanych lat stosowania nie jest jedynym warunkiem i nie powinna być używana w oderwaniu od pozostałych przepisów. Dla każdej karty uczestnik wpisuje cztery pola z infografiki, a następnie wskazuje informację, której jeszcze brakuje.
+
+### Ćwiczenie interaktywne i omówienie
+
+[Otwórz pakiet H5P: zwyczaj i norma](h5p/06_12_cztery_pola_opisu_zwyczaju.h5p). Trzy pytania sprawdzają rozpoznanie przesłanek, rozróżnienie intencji od regularności i granicę prawa Bożego. Animacja przeprowadza uczestnika przez cztery pola. Alternatywą bez animacji są karty D1–D6 powyżej. Po rozwiązaniu wybierz jedną kartę, uzasadnij odpowiedź numerem kanonu i nazwij brakujące dane. Nie rozstrzygaj w ramach ćwiczenia statusu rzeczywistych wspólnot ani indywidualnych uprawnień.
+
+## 7. Bibliografia
 
 1. Katechizm Kościoła Katolickiego, 1786–1789. [Wybór zgodny z sumieniem](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html).
 2. Konstytucja Rzeczypospolitej Polskiej z 2.04.1997, art. 8, 25, 53, 87–91. [Tekst urzędowy](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19970780483/U/D19970483Lj.pdf).
@@ -77,4 +100,6 @@ Rubryka: źródła 4 pkt, rozpoznanie zakresów 4, znajomość ograniczeń 4, oc
 4. Codex Iuris Canonici. Liber II, can. 220–223. [Tekst](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html).
 5. Katechizm Kościoła Katolickiego, 2238–2243. [Władza i odpowiedzialność obywatelska](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/v_the_authorities_in_civil_society.html).
 
-Źródła sprawdzono 24.12.2026. Materiał wymaga niezależnej recenzji teologicznej i prawnej oraz próby importu Moodle. Kolejny temat: 7.1. Człowiek jako osoba, a nie przedmiot władzy.
+6. Codex Iuris Canonici. Liber I, can. 23–28. [Zwyczaj](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann23-28_en.html), zweryfikowano 31.12.2026.
+
+Źródła 1–5 sprawdzono 24.12.2026. Materiał wymaga niezależnej recenzji teologicznej i prawnej oraz próby importu Moodle. Kolejny temat: 7.1. Człowiek jako osoba, a nie przedmiot władzy.
