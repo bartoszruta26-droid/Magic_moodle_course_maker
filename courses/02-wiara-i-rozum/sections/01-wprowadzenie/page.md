@@ -229,6 +229,21 @@ W *Fides et ratio* 97 [13] Jan Paweł II odróżnia interpretację źródeł teo
 
 **Warsztat:** opracuj dwie osobne notatki do tego samego ustępu: jego tezę oraz pytanie filozoficzne, którego rozstrzygnięcie wymaga dodatkowego uzasadnienia. Porównaj je z kartami AR13–AR18. Nie zmieniaj zasad zaliczenia. H5P pozostaje powiązany.
 
+## 16. Pracownia K. Rozumowanie moralne i sąd sumienia
+
+W *Fides et ratio* 98 [14] Jan Paweł II wiąże teologię moralną z filozoficzną refleksją nad prawdą o dobru. Z perspektywy dokumentu sąd sumienia nie sprowadza się do arbitralnego ustanawiania kryteriów dobra i zła, lecz obejmuje rozumne odniesienie zasad do konkretnej sytuacji. W analizie akademickiej należy rozdzielić opis faktów, przyjętą zasadę moralną i argument uzasadniający zastosowanie tej zasady. Nie wszystkie trudności można rozwiązać przez pojedynczą regułę, a rozbieżność opinii nie dowodzi sama w sobie nieuczciwości rozmówcy. Można zrekonstruować stanowisko encykliki bez wymuszania osobistych deklaracji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| AR19 | Opis zdarzenia uznano za gotową ocenę moralną. | Wskaż potrzebną przesłankę normatywną. |
+| AR20 | Własną preferencję nazwano uniwersalną zasadą bez argumentu. | Rozróżnij typ twierdzenia. |
+| AR21 | Dwie strony stosują różne znaczenie pojęcia dobra. | Ustal znaczenie przed porównaniem. |
+| AR22 | Krytykę subiektywizmu utożsamiono z negacją godności osoby. | Wróć do zakresu tekstu. |
+| AR23 | Odpowiedzialność przypisano bez znajomości okoliczności. | Zapisz brakujące informacje. |
+| AR24 | Zaliczenie ćwiczenia wymaga osobistego wyznania. | Oceniaj rozumienie źródła i uzasadnienie. |
+
+**Warsztat:** rozpisz dwa fikcyjne argumenty dotyczące podziału czasu zajęć. W każdym wskaż fakt, zasadę, wniosek i warunek korekty. Porównaj je na podstawie treści, nie przekonań autorów. Nie zmieniaj kryteriów zaliczenia ani H5P.
+
 ## Źródła
 
 1. KKK [155–165, The Characteristics of Faith](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html).
@@ -245,5 +260,7 @@ W *Fides et ratio* 97 [13] Jan Paweł II odróżnia interpretację źródeł teo
 12. Sobór Watykański II. [Gaudium et spes, 36](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), EN, 1965. Odczyt 30.12.2026; parafraza i autorski schemat.
 
 13. Jan Paweł II. [Fides et ratio, 97](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
+
+14. Jan Paweł II. [Fides et ratio, 98](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 Dostęp 26.12.2026. Usunięto niezweryfikowany cytat przypisany Akwinacie i uproszczone etykiety stanowisk; zachowano cztery modele oraz perspektywę tomistyczną. Materiał do niezależnej recenzji; pakiet H5P zapisano, a test jego działania i import Moodle pozostają otwarte.
