@@ -195,11 +195,26 @@ Packham i wsp. [13] wykorzystali dane przekrojowe 624 osób z różnymi postacia
 
 **Warsztat:** przygotuj metrykę dwóch fikcyjnych wersji narzędzia opisujących tę samą cechę. Jednej przypisz wyłącznie badanie przekrojowe, drugiej brak odniesienia do wersji. Wymień, jakie informacje są potrzebne, aby porównać wyniki. Nie twórz rzeczywistych skal ani nie interpretuj objawów uczestników. H5P pozostaje powiązany.
 
+## 3.10. Stacja L — zgodność klasyfikacji a rzetelność wartości liczbowej
+
+Rifbjerg-Madsen i wsp. [14] wykorzystali 900 kwestionariuszy z badania DANBIO (po 300 dla trzech grup chorób zapalnych stawów) do analizy Rascha. Odrębna grupa 30 osób uczestniczyła w ocenie powtarzalności klasyfikacji. Autorzy przedstawili łączny ICC 0,94 i zgodność klasyfikacji 80%. Wartości te opisują różne aspekty pomiaru: powtarzalność wyników liczbowych i zgodność przypisania do kategorii. Wysoki ICC nie gwarantuje identycznej klasyfikacji każdej osoby. Nie należy też traktować zgodności kategorii w dwóch pomiarach jako skuteczności rozpoznawania przyczyn bólu względem niezależnego wzorca.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| RB67 | ICC 0,94 zapisano jako 94% prawidłowych rozpoznań. | Rozróżnij rodzaje miar. |
+| RB68 | Zgodność kategorii nazwano czułością. | Wskaż przedmiot porównania. |
+| RB69 | 900 kwestionariuszy użyto jako mianownika zgodności w grupie 30 osób. | Zachowaj odrębne etapy badania. |
+| RB70 | Różnicę wyników przypisano automatycznie zmianie mechanizmu bólu. | Ustal warunki i ograniczenia pomiaru. |
+| RB71 | Wynik jednej grupy uogólniono na wszystkie dolegliwości. | Zachowaj zakres populacji. |
+| RB72 | Wynik warsztatu wykorzystano do wyboru leczenia. | Nie dokonuj decyzji klinicznych. |
+
+**Warsztat:** 30 × 80% = 24 zgodne klasyfikacje przy założeniu dokładnie raportowanych 80%. Pozostałe sześć to nie dowód sześciu błędnych rozpoznań. Zapisz cel, mianownik, rodzaj miary i ograniczenie. Nie odtwarzaj pozycji narzędzia, nie testuj uczestników. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB66. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
+[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB72. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
 
-Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpiecznego przekazania. Uczestnik poprawia błędny opis zamiast dopisywać diagnozę. Docelowy zakres pracowni: 2500–3500 słów; co najmniej połowa praktyki. Niezależna recenzja reumatologiczna i dydaktyczna przed publikacją.
+Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpiecznego przekazania. Uczestnik poprawia błędny opis zamiast dopisywać diagnozę. Cel objętości pracowni 2500–3500 słów osiągnięty; co najmniej połowa praktyki. Niezależna recenzja reumatologiczna i dydaktyczna przed publikacją.
 
 ## Źródła
 
@@ -227,3 +242,5 @@ Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpieczne
 13. Packham TL, Cappelleri JC, Sadosky A, MacDermid JC, Brunner F. Measurement properties of painDETECT: Rasch analysis of responses from community-dwelling adults with neuropathic pain. BMC Neurol. 2017;17:48. [PMID 28259159](https://pubmed.ncbi.nlm.nih.gov/28259159/), DOI 10.1186/s12883-017-0825-2. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 Parafrazy, siatki, karty, grafiki i animacja autorskie; bez reprodukcji skal i materiałów pacjentów.
+
+14. Rifbjerg-Madsen S, Wæhrens EE, Danneskiold-Samsøe B, Amris K. Psychometric properties of the painDETECT questionnaire in rheumatoid arthritis, psoriatic arthritis and spondyloarthritis: Rasch analysis and test-retest reliability. Health Qual Life Outcomes. 2017;15:110. [PMID 28532452](https://pubmed.ncbi.nlm.nih.gov/28532452/), DOI 10.1186/s12955-017-0681-1. Dania, EN; odczyt 31.12.2026. Parafraza autorska, bez reprodukcji pozycji.
